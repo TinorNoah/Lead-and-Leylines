@@ -1,5 +1,7 @@
 "use client";
 
+import { memo } from "react";
+
 import { cn } from "@/lib/utils";
 
 type Props = {
@@ -10,21 +12,23 @@ type Props = {
   onClick: () => void;
 };
 
-export function TagChip({ tag, count, active, title, onClick }: Props) {
+export const TagChip = memo(function TagChip({ tag, count, active, title, onClick }: Props) {
   return (
     <button
       type="button"
       title={title}
       onClick={onClick}
       className={cn(
-        "rounded border px-2 py-1 font-mono text-[11px] transition",
+        "inline-flex items-center gap-1 rounded-sm border px-2 py-0.5 font-mono text-[11px] transition-colors",
         active
-          ? "border-primary bg-accent-soft text-primary"
-          : "border-card-border bg-chip text-muted hover:border-card-border-active hover:text-foreground",
+          ? "border-antwerp bg-antwerp text-white"
+          : "border-rule bg-surface text-muted hover:border-rule-strong hover:text-foreground",
       )}
     >
-      #{tag}
-      {typeof count === "number" ? <span className="ml-1 opacity-70">{count}</span> : null}
+      <span>#{tag}</span>
+      {typeof count === "number" ? (
+        <span className={active ? "opacity-85" : "opacity-65"}>{count}</span>
+      ) : null}
     </button>
   );
-}
+});

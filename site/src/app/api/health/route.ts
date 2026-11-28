@@ -1,18 +1,18 @@
 import { NextResponse } from "next/server";
 
-import { getCatalogSnapshot } from "@/lib/source";
+import { getReleaseSnapshot } from "@/lib/source";
 
 export const runtime = "nodejs";
 export const dynamic = "force-dynamic";
 
 export async function GET() {
   try {
-    const snapshot = await getCatalogSnapshot();
+    const snapshot = await getReleaseSnapshot();
     return NextResponse.json({
       ok: true,
-      mod_count: snapshot.catalog.mod_count,
+      mod_count: snapshot.mods.length,
+      releaseTag: snapshot.releaseTag,
       source: snapshot.source,
-      commit: snapshot.commit?.sha ?? null,
       fetchedAt: snapshot.fetchedAt,
     });
   } catch (error) {

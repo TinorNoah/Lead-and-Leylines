@@ -1,5 +1,14 @@
 import { createHmac, timingSafeEqual } from "node:crypto";
 
+import { isPackReleaseTag } from "./release";
+
+const ACCEPTED_RELEASE_ACTIONS = new Set([
+  "published",
+  "prereleased",
+  "released",
+  "edited",
+]);
+
 export function verifyGitHubSignature(
   rawBody: string,
   signatureHeader: string | null,
@@ -17,24 +26,23 @@ export function verifyGitHubSignature(
   return timingSafeEqual(left, right);
 }
 
-export function extractPushSha(payload: unknown, branch: string): string | null {
+export function extractReleaseTag(payload: unknown): string | null {
   if (!payload || typeof payload !== "object") {
     return null;
   }
   const body = payload as {
-    ref?: string;
-    after?: string;
+    action?: string;
+    release?: {
+      tag_name?: string;
+      draft?: boolean;
+    };
   };
-  if (body.ref !== `refs/heads/${branch}`) {
+  if (!body.action || !ACCEPTED_RELEASE_ACTIONS.has(body.action)) {
     return null;
   }
-  const after = body.after || "";
-  if (!/^[0-9a-f]{40}$/i.test(after)) {
+  if (!body.release || body.release.draft) {
     return null;
   }
-  // GitHub uses all-zeros for branch deletes.
-  if (/^0+$/.test(after)) {
-    return null;
-  }
-  return after.toLowerCase();
+  const tag = body.release.tag_name?.trim() || "";
+  return isPackReleaseTag(tag) ? tag : null;
 }

@@ -1,14 +1,15 @@
 "use client";
 
+import { TagChip } from "@/components/TagChip";
 import { Input } from "@/components/ui/input";
 import { ToggleGroup, ToggleGroupItem } from "@/components/ui/toggle-group";
-import { TagChip } from "@/components/TagChip";
+import type { CategorySummary } from "@/lib/types";
 import { cn } from "@/lib/utils";
-import type { CatalogCategory } from "@/lib/types";
 
 type Props = {
-  categories: CatalogCategory[];
+  categories: CategorySummary[];
   categoryCounts: Map<string, number>;
+  totalModCount: number;
   selectedCategory: string;
   selectedSide: string;
   selectedTags: string[];
@@ -21,11 +22,13 @@ type Props = {
   onToggleTag: (tag: string) => void;
   onClearTags: () => void;
   className?: string;
+  showSideFilter?: boolean;
 };
 
 export function FilterSidebar({
   categories,
   categoryCounts,
+  totalModCount,
   selectedCategory,
   selectedSide,
   selectedTags,
@@ -38,100 +41,111 @@ export function FilterSidebar({
   onToggleTag,
   onClearTags,
   className,
+  showSideFilter = false,
 }: Props) {
-  const filteredTags = tagCounts.filter(([tag]) =>
-    tag.toLowerCase().includes(tagQuery.trim().toLowerCase()),
-  );
+  const normalizedTagQuery = tagQuery.trim().toLowerCase();
+  const filteredTags = normalizedTagQuery
+    ? tagCounts.filter(([tag]) => tag.toLowerCase().includes(normalizedTagQuery))
+    : tagCounts;
+
+  const contextualAllCount = [...categoryCounts.values()].reduce((sum, n) => sum + n, 0);
 
   return (
     <aside
       className={cn(
-        "flex h-fit flex-col gap-5 rounded border border-card-border bg-card/90 p-4 lg:sticky lg:top-20 lg:max-h-[calc(100vh-5.5rem)] lg:overflow-y-auto lg:overscroll-contain lg:[scrollbar-width:thin]",
+        "flex h-fit flex-col gap-5 rounded-sm border border-rule bg-surface p-4 lg:sticky lg:top-20 lg:max-h-[calc(100vh-6rem)] lg:overflow-y-auto lg:overscroll-contain lg:[scrollbar-width:thin]",
         className,
       )}
     >
-      <div>
-        <div className="mb-2 font-mono text-[10px] uppercase tracking-[0.2em] text-muted">
-          Categories
+      {showSideFilter ? (
+        <div>
+          <div className="mb-2 text-xs font-semibold text-foreground">Side</div>
+          <ToggleGroup
+            type="single"
+            value={selectedSide || "any"}
+            onValueChange={(value) => {
+              if (!value || value === "any") onSide("");
+              else onSide(value);
+            }}
+            className="grid grid-cols-4 gap-1 rounded-sm border border-rule bg-background p-1"
+          >
+            {(["any", "both", "client", "server"] as const).map((side) => (
+              <ToggleGroupItem key={side} value={side} className="capitalize">
+                {side === "any" ? "All" : side}
+              </ToggleGroupItem>
+            ))}
+          </ToggleGroup>
         </div>
-        <div className="flex max-h-[min(40vh,22rem)] flex-col gap-1 overflow-y-auto overscroll-contain pr-1 [scrollbar-width:thin]">
+      ) : null}
+
+      <div>
+        <div className="mb-2 flex items-center justify-between">
+          <span className="text-xs font-semibold text-foreground">Categories</span>
+          <span className="font-mono text-[11px] text-muted">{categories.length}</span>
+        </div>
+        <div className="flex max-h-[min(42vh,24rem)] flex-col gap-0.5 overflow-y-auto overscroll-contain pr-1 [scrollbar-width:thin]">
           <button
             type="button"
             onClick={() => onCategory("")}
             className={cn(
-              "flex items-center justify-between rounded px-2 py-1.5 text-left text-sm",
+              "flex items-center justify-between rounded-sm px-2.5 py-1.5 text-left text-[13px] transition-colors",
               !selectedCategory
-                ? "bg-accent-soft text-primary"
-                : "text-foreground hover:bg-chip",
+                ? "bg-antwerp text-white font-medium"
+                : "text-foreground hover:bg-surface-alt",
             )}
           >
-            <span>All mods</span>
-            <span className="font-mono text-[11px] text-muted">
-              {[...categoryCounts.values()].reduce((sum, n) => sum + n, 0)}
+            <span>All categories</span>
+            <span className={cn("font-mono text-[11px]", !selectedCategory ? "opacity-85" : "text-muted")}>
+              {contextualAllCount || totalModCount}
             </span>
           </button>
-          {categories.map((category) => (
-            <button
-              key={category.slug}
-              type="button"
-              onClick={() => onCategory(category.slug)}
-              className={cn(
-                "flex items-center justify-between rounded px-2 py-1.5 text-left text-sm",
-                selectedCategory === category.slug
-                  ? "bg-accent-soft text-primary"
-                  : "text-foreground hover:bg-chip",
-              )}
-            >
-              <span className="truncate pr-2">{category.title}</span>
-              <span className="font-mono text-[11px] text-muted">
-                {categoryCounts.get(category.slug) ?? 0}
-              </span>
-            </button>
-          ))}
+          {categories.map((category) => {
+            const count = categoryCounts.get(category.slug) ?? 0;
+            const active = selectedCategory === category.slug;
+            return (
+              <button
+                key={category.slug}
+                type="button"
+                onClick={() => onCategory(active ? "" : category.slug)}
+                className={cn(
+                  "flex items-center justify-between rounded-sm px-2.5 py-1.5 text-left text-[13px] transition-colors",
+                  active
+                    ? "bg-antwerp text-white font-medium"
+                    : count === 0
+                      ? "text-muted/55 hover:bg-surface-alt hover:text-muted"
+                      : "text-foreground hover:bg-surface-alt",
+                )}
+              >
+                <span className="truncate pr-2">{category.title}</span>
+                <span className={cn("font-mono text-[11px]", active ? "opacity-85" : "text-muted")}>
+                  {count}
+                </span>
+              </button>
+            );
+          })}
         </div>
       </div>
 
       <div>
-        <div className="mb-2 font-mono text-[10px] uppercase tracking-[0.2em] text-muted">
-          Side
-        </div>
-        <ToggleGroup
-          type="single"
-          value={selectedSide || "any"}
-          onValueChange={(value) => {
-            if (!value || value === "any") onSide("");
-            else onSide(value);
-          }}
-          className="grid grid-cols-4 gap-1 rounded border border-card-border bg-[#111a18] p-1"
-        >
-          {(["any", "both", "client", "server"] as const).map((side) => (
-            <ToggleGroupItem key={side} value={side} className="capitalize">
-              {side}
-            </ToggleGroupItem>
-          ))}
-        </ToggleGroup>
-      </div>
-
-      <div>
-        <div className="mb-2 flex items-center justify-between font-mono text-[10px] uppercase tracking-[0.2em] text-muted">
-          <span>Tags</span>
+        <div className="mb-2 flex items-center justify-between">
+          <span className="text-xs font-semibold text-foreground">Tags</span>
           {selectedTags.length > 0 ? (
             <button
               type="button"
-              className="normal-case tracking-normal text-secondary"
+              className="font-mono text-[11px] text-vermilion hover:underline"
               onClick={onClearTags}
             >
-              clear
+              Clear ({selectedTags.length})
             </button>
           ) : null}
         </div>
         <Input
           value={tagQuery}
           onChange={(event) => onTagQueryChange(event.target.value)}
-          placeholder="Filter tag names…"
-          className="mb-2 h-9"
+          placeholder="Filter tags…"
+          className="mb-2.5 h-8 text-xs"
         />
-        <div className="flex max-h-[min(40vh,22rem)] flex-wrap content-start gap-2 overflow-y-auto overscroll-contain pr-1 [scrollbar-width:thin]">
+        <div className="flex max-h-[min(36vh,20rem)] flex-wrap content-start gap-1.5 overflow-y-auto overscroll-contain pr-1 [scrollbar-width:thin]">
           {filteredTags.map(([tag, count]) => (
             <TagChip
               key={tag}

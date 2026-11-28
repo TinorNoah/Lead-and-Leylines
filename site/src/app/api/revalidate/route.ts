@@ -1,16 +1,15 @@
-import { revalidatePath, revalidateTag } from "next/cache";
+import { revalidatePath } from "next/cache";
 import { NextResponse } from "next/server";
 
-import { CATALOG_CACHE_TAG } from "@/lib/catalog";
-import { getCatalogSnapshot } from "@/lib/source";
+import { getReleaseSnapshot } from "@/lib/catalog";
 import { siteConfig } from "@/lib/env";
-import { extractPushSha, verifyGitHubSignature } from "@/lib/webhook";
+import { extractReleaseTag, verifyGitHubSignature } from "@/lib/webhook";
 
 export const runtime = "nodejs";
 export const dynamic = "force-dynamic";
 
 export async function POST(request: Request) {
-  const { revalidateSecret, githubBranch } = siteConfig();
+  const { revalidateSecret } = siteConfig();
   if (!revalidateSecret) {
     return NextResponse.json({ error: "revalidate disabled" }, { status: 503 });
   }
@@ -25,7 +24,7 @@ export async function POST(request: Request) {
   if (event === "ping") {
     return NextResponse.json({ ok: true, event: "ping" });
   }
-  if (event !== "push") {
+  if (event !== "release") {
     return NextResponse.json({ ok: true, ignored: event }, { status: 202 });
   }
 
@@ -36,21 +35,20 @@ export async function POST(request: Request) {
     return NextResponse.json({ error: "invalid json" }, { status: 400 });
   }
 
-  const sha = extractPushSha(payload, githubBranch);
-  if (!sha) {
-    return NextResponse.json({ ok: true, ignored: "branch or sha" }, { status: 202 });
+  const tag = extractReleaseTag(payload);
+  if (!tag) {
+    return NextResponse.json({ ok: true, ignored: "release action or tag" }, { status: 202 });
   }
 
-  const snapshot = await getCatalogSnapshot({ force: true, sha });
-  revalidateTag(CATALOG_CACHE_TAG, "max");
+  const snapshot = await getReleaseSnapshot({ force: true, expectedTag: tag });
   revalidatePath("/");
   revalidatePath("/api/mods");
 
   return NextResponse.json({
     ok: true,
-    sha: snapshot.commit?.sha ?? sha,
+    releaseTag: snapshot.releaseTag,
     source: snapshot.source,
-    mod_count: snapshot.catalog.mod_count,
-    revalidated: ["/", "/api/mods", CATALOG_CACHE_TAG],
+    mod_count: snapshot.mods.length,
+    revalidated: ["/", "/api/mods"],
   });
 }

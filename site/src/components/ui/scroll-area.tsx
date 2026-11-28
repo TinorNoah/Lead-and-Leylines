@@ -37,7 +37,7 @@ export function ScrollBar({
       )}
       {...props}
     >
-      <ScrollAreaPrimitive.ScrollAreaThumb className="relative flex-1 rounded-full bg-card-border" />
+      <ScrollAreaPrimitive.ScrollAreaThumb className="relative flex-1 rounded-full bg-rule-strong" />
     </ScrollAreaPrimitive.ScrollAreaScrollbar>
   );
 }

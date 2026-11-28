@@ -1,76 +1,133 @@
+"use client";
+
+import { memo } from "react";
+
+import { Badge } from "@/components/ui/badge";
 import { monogram, sideLabel } from "@/lib/format";
 import type { EnrichedMod } from "@/lib/types";
-import { Badge } from "@/components/ui/badge";
 import { cn } from "@/lib/utils";
 
 type Props = {
   mods: EnrichedMod[];
   selectedFile?: string;
   onOpen: (mod: EnrichedMod) => void;
+  onTagClick?: (tag: string) => void;
 };
 
-export function ModList({ mods, selectedFile, onOpen }: Props) {
+const SIDE_DOT: Record<string, string> = {
+  both: "bg-cossack",
+  client: "bg-antwerp",
+  server: "bg-ocher",
+};
+
+const SIDE_BADGE_VARIANT: Record<string, "cossack" | "antwerp" | "ocher"> = {
+  both: "cossack",
+  client: "antwerp",
+  server: "ocher",
+};
+
+const ModListRow = memo(function ModListRow({
+  mod,
+  selected,
+  onOpen,
+  onTagClick,
+}: {
+  mod: EnrichedMod;
+  selected: boolean;
+  onOpen: (mod: EnrichedMod) => void;
+  onTagClick?: (tag: string) => void;
+}) {
+  const dot = SIDE_DOT[mod.side] ?? "bg-slate";
+  const sideVariant = SIDE_BADGE_VARIANT[mod.side] ?? "cossack";
+
   return (
-    <div className="overflow-hidden rounded border border-card-border bg-card">
+    <tr
+      tabIndex={0}
+      onClick={() => onOpen(mod)}
+      onKeyDown={(event) => {
+        if (event.key === "Enter" || event.key === " ") {
+          event.preventDefault();
+          onOpen(mod);
+        }
+      }}
+      className={cn(
+        "cursor-pointer border-t border-rule align-top transition-colors focus-visible:bg-surface-alt focus-visible:outline-none",
+        selected ? "bg-antwerp-soft/45" : "hover:bg-surface-alt/55",
+      )}
+    >
+      <td className="px-3.5 py-2.5">
+        <div className="flex items-center gap-2.5">
+          <span className={cn("h-2 w-2 shrink-0 rounded-full", dot)} aria-hidden />
+          {mod.iconUrl ? (
+            // eslint-disable-next-line @next/next/no-img-element
+            <img
+              src={mod.iconUrl}
+              alt=""
+              width={30}
+              height={30}
+              loading="lazy"
+              decoding="async"
+              className="h-7.5 w-7.5 shrink-0 rounded-sm border border-rule bg-background object-cover"
+            />
+          ) : (
+            <div className="flex h-7.5 w-7.5 shrink-0 items-center justify-center rounded-sm border border-rule bg-surface-alt font-display text-[11px] font-medium text-foreground">
+              {monogram(mod.name)}
+            </div>
+          )}
+          <span className="font-medium text-foreground">{mod.name}</span>
+        </div>
+      </td>
+      <td className="whitespace-nowrap px-3.5 py-2.5 text-muted">{mod.category_title}</td>
+      <td className="whitespace-nowrap px-3.5 py-2.5">
+        <Badge variant={sideVariant}>{sideLabel(mod.side)}</Badge>
+      </td>
+      <td className="max-w-md px-3.5 py-2.5 text-muted">
+        <span className="line-clamp-2">{mod.blurb || mod.summary || "—"}</span>
+      </td>
+      <td className="px-3.5 py-2.5">
+        <div className="flex flex-wrap gap-1">
+          {mod.manual_tags.slice(0, 3).map((tag) => (
+            <button
+              key={tag}
+              type="button"
+              onClick={(event) => {
+                event.stopPropagation();
+                onTagClick?.(tag);
+              }}
+              className="rounded-sm border border-rule bg-background px-1.5 py-0.5 font-mono text-[11px] text-muted transition-colors hover:border-antwerp hover:text-antwerp"
+            >
+              #{tag}
+            </button>
+          ))}
+        </div>
+      </td>
+    </tr>
+  );
+});
+
+export function ModList({ mods, selectedFile, onOpen, onTagClick }: Props) {
+  return (
+    <div className="overflow-hidden rounded-sm border border-rule bg-surface">
       <div className="overflow-x-auto">
         <table className="min-w-full text-left text-sm">
-          <thead className="border-b border-card-border bg-[#141d1b] font-mono text-[11px] uppercase tracking-wider text-muted">
+          <thead className="border-b border-rule bg-surface-alt/70 font-mono text-[11px] text-muted">
             <tr>
-              <th className="px-4 py-3 font-medium">Mod</th>
-              <th className="px-4 py-3 font-medium">Category</th>
-              <th className="px-4 py-3 font-medium">Side</th>
-              <th className="px-4 py-3 font-medium">Summary</th>
-              <th className="px-4 py-3 font-medium">Tags</th>
+              <th className="px-3.5 py-2.5 font-medium">Mod</th>
+              <th className="px-3.5 py-2.5 font-medium">Category</th>
+              <th className="px-3.5 py-2.5 font-medium">Side</th>
+              <th className="px-3.5 py-2.5 font-medium">Summary</th>
+              <th className="px-3.5 py-2.5 font-medium">Tags</th>
             </tr>
           </thead>
           <tbody>
             {mods.map((mod) => (
-              <tr
+              <ModListRow
                 key={mod.file}
-                className={cn(
-                  "cursor-pointer border-t border-card-border/70 align-top transition hover:bg-card-elevated",
-                  selectedFile === mod.file && "bg-accent-soft",
-                )}
-                onClick={() => onOpen(mod)}
-              >
-                <td className="px-4 py-3">
-                  <div className="flex items-center gap-2">
-                    {mod.iconUrl ? (
-                      // eslint-disable-next-line @next/next/no-img-element
-                      <img
-                        src={mod.iconUrl}
-                        alt=""
-                        loading="lazy"
-                        decoding="async"
-                        className="h-8 w-8 rounded border border-card-border object-cover"
-                      />
-                    ) : (
-                      <div className="flex h-8 w-8 items-center justify-center rounded border border-card-border bg-chip text-[10px] font-semibold text-primary">
-                        {monogram(mod.name)}
-                      </div>
-                    )}
-                    <div className="min-w-0">
-                      <div className="truncate font-medium text-foreground">{mod.name}</div>
-                    </div>
-                  </div>
-                </td>
-                <td className="px-4 py-3 text-muted">{mod.category_title}</td>
-                <td className="px-4 py-3">
-                  <Badge variant={mod.side === "both" ? "moss" : "muted"}>{sideLabel(mod.side)}</Badge>
-                </td>
-                <td className="max-w-xs px-4 py-3 text-muted">
-                  <span className="line-clamp-2">{mod.blurb || mod.summary || "—"}</span>
-                </td>
-                <td className="px-4 py-3">
-                  <div className="flex flex-wrap gap-1">
-                    {mod.manual_tags.slice(0, 4).map((tag) => (
-                      <span key={tag} className="font-mono text-[11px] text-secondary">
-                        #{tag}
-                      </span>
-                    ))}
-                  </div>
-                </td>
-              </tr>
+                mod={mod}
+                selected={selectedFile === mod.file}
+                onOpen={onOpen}
+                onTagClick={onTagClick}
+              />
             ))}
           </tbody>
         </table>

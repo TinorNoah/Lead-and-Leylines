@@ -2,18 +2,8 @@ import { siteConfig } from "./env";
 import type { ReleaseChannel, ReleaseChannels, ReleaseInfo } from "./types";
 
 const FETCH_TIMEOUT_MS = 8_000;
-const RELEASE_CACHE_TTL_MS = 60_000;
 
-type ReleaseCache = {
-  fetchedAt: number;
-  channels: ReleaseChannels;
-};
-
-const globalReleaseState = globalThis as typeof globalThis & {
-  __llReleaseCache?: ReleaseCache;
-};
-
-type GitHubReleaseBody = {
+export type GitHubReleaseEntry = {
   tag_name?: string;
   name?: string;
   html_url?: string;
@@ -21,11 +11,21 @@ type GitHubReleaseBody = {
   draft?: boolean;
 };
 
-function authHeaders(): HeadersInit {
+export type ReleaseCheckResult =
+  | { status: "not_modified" }
+  | {
+      status: "ok";
+      channels: ReleaseChannels;
+      latestTag: string | null;
+      etag: string | null;
+    };
+
+function authHeaders(extra?: Record<string, string>): HeadersInit {
   const { githubToken } = siteConfig();
   const headers: Record<string, string> = {
     Accept: "application/vnd.github+json",
     "User-Agent": "lead-and-leylines-mod-browser",
+    ...extra,
   };
   if (githubToken) {
     headers.Authorization = `Bearer ${githubToken}`;
@@ -41,7 +41,7 @@ export function isPackReleaseTag(tag: string): boolean {
   return /^v\d+\.\d+\.\d+$/.test(tag);
 }
 
-function channelLabel(channel: ReleaseChannel): string {
+export function channelLabel(channel: ReleaseChannel): string {
   switch (channel) {
     case "release":
       return "Release";
@@ -54,11 +54,9 @@ function channelLabel(channel: ReleaseChannel): string {
   }
 }
 
-export { channelLabel };
-
-function toReleaseInfo(body: GitHubReleaseBody, channel: ReleaseChannel): ReleaseInfo | null {
+function toReleaseInfo(body: GitHubReleaseEntry, channel: ReleaseChannel): ReleaseInfo | null {
   const tag = body.tag_name?.trim();
-  if (!tag || !isPackReleaseTag(tag) || !body.html_url) {
+  if (!tag || body.draft || !isPackReleaseTag(tag) || !body.html_url) {
     return null;
   }
   const version = versionFromTag(tag);
@@ -86,104 +84,130 @@ export function releaseFromPackVersion(
   };
 }
 
-async function fetchJson(url: string, signal: AbortSignal): Promise<unknown | null> {
-  const response = await fetch(url, {
-    headers: authHeaders(),
-    signal,
-    next: { revalidate: 600 },
-  });
-  if (!response.ok) {
-    console.warn("github release fetch", url, response.status);
-    return null;
+/**
+ * Derive official release, newest pre-release, and the newest published pack tag
+ * from GitHub releases (ordered newest-first).
+ */
+export function pickReleaseChannels(
+  releases: GitHubReleaseEntry[],
+  latestOfficial?: GitHubReleaseEntry | null,
+  fallbackVersion?: string,
+): { channels: ReleaseChannels; latestTag: string | null } {
+  const validEntries = releases.filter(
+    (entry) =>
+      entry &&
+      !entry.draft &&
+      typeof entry.tag_name === "string" &&
+      isPackReleaseTag(entry.tag_name.trim()) &&
+      Boolean(entry.html_url),
+  );
+
+  let official: ReleaseInfo | null =
+    latestOfficial && typeof latestOfficial === "object"
+      ? toReleaseInfo(latestOfficial, "release")
+      : null;
+
+  if (!official) {
+    const firstStable = validEntries.find((entry) => !entry.prerelease);
+    if (firstStable) {
+      official = toReleaseInfo(firstStable, "release");
+    }
   }
-  return response.json();
+
+  let prerelease: ReleaseInfo | null = null;
+  for (const entry of validEntries) {
+    if (!entry.prerelease) continue;
+    const info = toReleaseInfo(entry, "prerelease");
+    if (!info) continue;
+    if (official && info.tag === official.tag) continue;
+    prerelease = info;
+    break;
+  }
+
+  if (!prerelease && fallbackVersion) {
+    const fallbackTag = `v${fallbackVersion}`;
+    if (!official || official.tag !== fallbackTag) {
+      prerelease = releaseFromPackVersion(fallbackVersion, "prerelease");
+    }
+  }
+
+  let channels: ReleaseChannels;
+  if (!official && !prerelease && fallbackVersion) {
+    channels = {
+      official: releaseFromPackVersion(fallbackVersion, "release"),
+      prerelease: null,
+    };
+  } else {
+    channels = { official, prerelease };
+  }
+
+  const newestValidTag = validEntries[0]?.tag_name?.trim() ?? null;
+  const latestTag =
+    newestValidTag ??
+    prerelease?.tag ??
+    official?.tag ??
+    (fallbackVersion ? `v${fallbackVersion}` : null);
+
+  return { channels, latestTag };
 }
 
-/**
- * Official = GitHub "Latest" (non-prerelease).
- * Pre-release = newest published prerelease that is not the same tag as official.
- */
-export async function fetchReleaseChannels(
+export async function checkGitHubReleases(
+  etag: string | null,
   fallbackVersion?: string,
-): Promise<ReleaseChannels> {
-  const cached = globalReleaseState.__llReleaseCache;
-  if (cached && Date.now() - cached.fetchedAt < RELEASE_CACHE_TTL_MS) {
-    return cached.channels;
-  }
-
+): Promise<ReleaseCheckResult> {
   const { githubRepo } = siteConfig();
   const controller = new AbortController();
   const timer = setTimeout(() => controller.abort(), FETCH_TIMEOUT_MS);
+
   try {
-    const [latestBody, listBody] = await Promise.all([
-      fetchJson(`https://api.github.com/repos/${githubRepo}/releases/latest`, controller.signal),
-      fetchJson(
-        `https://api.github.com/repos/${githubRepo}/releases?per_page=20`,
-        controller.signal,
-      ),
-    ]);
+    const headers = authHeaders(etag ? { "If-None-Match": etag } : undefined);
+    const listResponse = await fetch(
+      `https://api.github.com/repos/${githubRepo}/releases?per_page=20`,
+      { headers, signal: controller.signal, cache: "no-store" },
+    );
 
-    const official =
-      latestBody && typeof latestBody === "object"
-        ? toReleaseInfo(latestBody as GitHubReleaseBody, "release")
-        : null;
+    if (listResponse.status === 304) {
+      return { status: "not_modified" };
+    }
+    if (!listResponse.ok) {
+      throw new Error(`github releases ${listResponse.status}`);
+    }
 
-    let prerelease: ReleaseInfo | null = null;
-    if (Array.isArray(listBody)) {
-      for (const entry of listBody) {
-        if (!entry || typeof entry !== "object") {
-          continue;
+    const listBody = (await listResponse.json()) as unknown;
+    const releases = Array.isArray(listBody) ? (listBody as GitHubReleaseEntry[]) : [];
+    const nextEtag = listResponse.headers.get("etag");
+
+    const hasStableInPage = releases.some(
+      (entry) =>
+        entry &&
+        !entry.draft &&
+        !entry.prerelease &&
+        typeof entry.tag_name === "string" &&
+        isPackReleaseTag(entry.tag_name.trim()),
+    );
+
+    let latestOfficial: GitHubReleaseEntry | null = null;
+    if (!hasStableInPage) {
+      try {
+        const latestResponse = await fetch(
+          `https://api.github.com/repos/${githubRepo}/releases/latest`,
+          { headers: authHeaders(), signal: controller.signal, cache: "no-store" },
+        );
+        if (latestResponse.ok) {
+          latestOfficial = (await latestResponse.json()) as GitHubReleaseEntry;
         }
-        const body = entry as GitHubReleaseBody;
-        if (body.draft || !body.prerelease) {
-          continue;
-        }
-        const info = toReleaseInfo(body, "prerelease");
-        if (!info) {
-          continue;
-        }
-        if (official && info.tag === official.tag) {
-          continue;
-        }
-        prerelease = info;
-        break;
+      } catch {
+        // Optional fallback if repo only has prereleases.
       }
     }
 
-    if (!prerelease && fallbackVersion) {
-      const fallbackTag = `v${fallbackVersion}`;
-      if (!official || official.tag !== fallbackTag) {
-        prerelease = releaseFromPackVersion(fallbackVersion, "prerelease");
-      }
-    }
-
-    let channels: ReleaseChannels;
-    if (!official && !prerelease && fallbackVersion) {
-      channels = {
-        official: releaseFromPackVersion(fallbackVersion, "release"),
-        prerelease: null,
-      };
-    } else {
-      channels = { official, prerelease };
-    }
-
-    globalReleaseState.__llReleaseCache = {
-      fetchedAt: Date.now(),
+    const { channels, latestTag } = pickReleaseChannels(releases, latestOfficial, fallbackVersion);
+    return {
+      status: "ok",
       channels,
+      latestTag,
+      etag: nextEtag,
     };
-    return channels;
-  } catch (error) {
-    console.warn("github releases failed", error);
-    if (cached) {
-      return cached.channels;
-    }
-    if (fallbackVersion) {
-      return {
-        official: null,
-        prerelease: releaseFromPackVersion(fallbackVersion, "prerelease"),
-      };
-    }
-    return { official: null, prerelease: null };
   } finally {
     clearTimeout(timer);
   }
