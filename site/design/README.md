@@ -1,61 +1,42 @@
 # Site design references
 
-Stitch mocks and the conventions for turning them into site code.
+Conventions and palette tokens for the Lead and Leylines mod browser (`site/`).
 
-`stitch-screen` is the skill that drives the loop (generate → reference → implement → verify → gate). This file is the reference it links to: what the theme actually is, which primitives exist, and the brand rules that decide disputes.
+## Theme — Sanzo Wada (*A Dictionary of Color Combinations*)
 
-## Files
+Built around **Combination #140** (*Slate Color*, *Antwerp Blue*, *Golden Yellow*) and **Combination #5** (*Cossack Green*), pairing archival mineral paper in light mode with a nocturne slate plate in dark mode. Tokens are defined in `src/app/globals.css` via CSS variables and `@theme inline`.
 
-| File | Surface |
-|---|---|
-| `cards-view.png` | Mod grid, desktop |
-| `list-view.png` | Dense table, desktop |
-| `detail-drawer.png` | Radix sheet, desktop |
-| `mobile-filters.png` | Vaul drawer, mobile |
-| `emblem.svg` / `emblem.png` | Pack emblem (favicon) |
-
-Screenshots are the diff target during verification, not a spec. Overwrite a file when a screen is redesigned rather than adding `-v2` copies.
-
-## Loop
-
-1. Generate one screen in Stitch (narrow prompt, name it after the surface).
-2. Export to `stitch/<name>.png`.
-3. Implement in `site/src/components/` against the theme below.
-4. `cd site && bun run dev`.
-5. Screenshot at 390x844 and 1440x900 with the `playwright` MCP.
-6. Diff against the reference, iterate.
-7. `bun run lint && bun run test`.
-
-## Theme — Leyline Cartographer
-
-Amber and moss on forest ink. Defined in `src/app/globals.css` as CSS variables re-exported through Tailwind v4 `@theme inline`, so reference them as Tailwind utilities, never as raw hex.
+### Light Mode (Archival Mineral Paper, default)
 
 | Role | Token | Value |
 |---|---|---|
-| Page | `bg-background` | `#0c1513` |
-| Surface | `bg-card`, `bg-card-elevated` | `#18211f`, `#1c2b28` |
-| Border | `border-card-border`, `border-card-border-active` | `#2c403c`, `#3a544f` |
-| Amber | `text-primary`, `text-primary-bright` | `#dfb16c`, `#fdcc85` |
-| Moss | `text-secondary`, `text-secondary-dim` | `#84d8a7`, `#489b6f` |
-| Text | `text-foreground`, `text-muted`, `text-muted-foreground` | `#dbe5e1`, `#9aa8a2`, `#d2c4b4` |
-| Fills | `bg-accent-soft`, `bg-moss-soft`, `bg-chip` | amber 12%, moss 16%, `#162220` |
-| Alert | `text-danger` | `#d04f4f` |
-| Glow | `shadow-[var(--ley-glow)]` | amber 22% bloom |
+| Page | `bg-background` | `#edefea` |
+| Surface | `bg-surface` | `#f7f8f5` |
+| Inset / hover | `bg-surface-alt` | `#e2e6df` |
+| Ink | `text-foreground`, `text-muted` | `#111e26`, `#4e5e66` |
+| Hairlines | `border-rule`, `border-rule-strong` | `#cbd2cc`, `#9ba8ae` |
+| Slate Color | `slate` | `#34454c` |
+| Antwerp Blue (primary interactive / `client`) | `antwerp`, `bg-antwerp-soft` | `#007190`, `10%` |
+| Yellow Ocher (pre-release / `server`) | `ocher`, `ocher-deep`, `bg-ocher-soft` | `#e2b540`, `#9c6808`, `18%` |
+| Cossack Green (official release / `both`) | `cossack`, `bg-cossack-soft` | `#3b6e3a`, `12%` |
+| Vermilion (reset / clear) | `vermilion` | `#c45339` |
 
-Type: `font-display` (Playfair Display, headings), `font-sans` (Plus Jakarta Sans, body), `font-mono` (JetBrains Mono, tags and metadata).
+### Dark Mode (Nocturne Slate Plate, `[data-theme="dark"]`)
 
-A Stitch screen will carry its own hex values and CSS variables. Translate them — a near-match on the wrong token drifts from the palette the moment anything else on the page changes. If a mock asks for a colour that has no token, that is usually a sign the mock is wrong, not that a token is missing.
+| Role | Token | Value |
+|---|---|---|
+| Page / Surface / Inset | `background`, `surface`, `surface-alt` | `#12191d`, `#192328`, `#212e35` |
+| Ink | `foreground`, `muted` | `#e8ece9`, `#99aab2` |
+| Antwerp Blue | `antwerp` | `#39a4c2` |
+| Yellow Ocher | `ocher`, `ocher-deep` | `#e2b540`, `#f0c65a` |
+| Cossack Green | `cossack` | `#64ad62` |
+
+Type: `font-display` (`Newsreader`), `font-sans` (`IBM Plex Sans`), `font-mono` (`IBM Plex Mono`).
 
 ## Primitives
 
-`src/components/ui/` — `Button`, `Badge` (variants: `default`, `moss`, `muted`, `outline`), `Input`, `ScrollArea`, `Sheet` (Radix Dialog), `ToggleGroup`. Compose with `cn` from `@/lib/utils`.
-
-Reuse these before adding anything. Mobile filters use the Vaul `Drawer`; the desktop detail panel uses `ui/sheet`. A new dependency needs a reason — library swaps are fine when they match the theme, not just to satisfy a mock.
+`src/components/ui/` — `Badge` (`default`, `cossack`, `antwerp`, `ocher`, `muted`, `outline`), `Button`, `Input`, `ScrollArea`, `Sheet` (Radix Dialog), `ToggleGroup`. Compose with `cn` from `@/lib/utils`. Mobile filters use the Vaul `Drawer`.
 
 ## Brand
 
-Player-first browse: search, filters, full category/tag nav, card/list views, detail drawer, no accounts. Earthy and atmospheric, easy to scan. It is a mod browser, not a SaaS dashboard — if a generated screen looks like an admin console, it is wrong.
-
-Data comes from `docs/installed/catalog.json` fetched at runtime. Do not invent mods to fill a layout; empty and loading states are part of the design.
-
-Background particles are fine only when they respect `prefers-reduced-motion`.
+Player-first mod index: instant search, contextual category/tag/side counts, progressive rendering, Cards / List / Grouped views, Prev/Next detail drawer, Paper / Slate theme toggle, no accounts, no canvas particles or heavy blur.

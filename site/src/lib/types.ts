@@ -45,19 +45,18 @@ export type CatalogCategory = {
   groups: CatalogGroup[];
 };
 
+export type CategorySummary = {
+  slug: string;
+  title: string;
+  intro: string;
+};
+
 export type CatalogPayload = {
   pack: PackInfo;
   tags: Record<string, string>;
   categories: CatalogCategory[];
   mods: CatalogMod[];
   mod_count: number;
-};
-
-export type CommitInfo = {
-  sha: string;
-  message: string;
-  date: string;
-  url: string;
 };
 
 export type ReleaseChannel = "release" | "prerelease";
@@ -87,9 +86,14 @@ export type EnrichedMod = CatalogMod & {
   storeUrl: string | null;
 };
 
-export type CatalogSnapshot = {
-  catalog: CatalogPayload;
-  commit: CommitInfo | null;
-  source: "github" | "data" | "seed";
+export type ReleaseCacheSnapshot = {
+  releaseTag: string;
+  channels: ReleaseChannels;
+  pack: PackInfo;
+  tags: Record<string, string>;
+  categories: CategorySummary[];
+  mods: EnrichedMod[];
+  source: "github-release" | "cache" | "seed";
   fetchedAt: string;
+  releasesEtag: string | null;
 };

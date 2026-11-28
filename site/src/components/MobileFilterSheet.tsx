@@ -4,13 +4,14 @@ import { Drawer } from "vaul";
 
 import { FilterSidebar } from "@/components/FilterSidebar";
 import { Button } from "@/components/ui/button";
-import type { CatalogCategory } from "@/lib/types";
+import type { CategorySummary } from "@/lib/types";
 
 type Props = {
   open: boolean;
   onOpenChange: (open: boolean) => void;
   resultCount: number;
-  categories: CatalogCategory[];
+  totalModCount: number;
+  categories: CategorySummary[];
   categoryCounts: Map<string, number>;
   selectedCategory: string;
   selectedSide: string;
@@ -32,25 +33,29 @@ export function MobileFilterSheet(props: Props) {
   return (
     <Drawer.Root open={open} onOpenChange={onOpenChange}>
       <Drawer.Portal>
-        <Drawer.Overlay className="fixed inset-0 z-50 bg-black/60" />
-        <Drawer.Content className="fixed inset-x-0 bottom-0 z-50 flex max-h-[88vh] flex-col rounded-t-lg border border-card-border bg-card-elevated outline-none">
-          <div className="mx-auto mt-3 h-1.5 w-12 rounded-full bg-card-border" />
-          <div className="flex items-center justify-between px-4 pb-2 pt-3">
-            <Drawer.Title className="font-display text-xl text-primary">
-              Filter Ley-Vault
+        <Drawer.Overlay className="fixed inset-0 z-50 bg-black/45" />
+        <Drawer.Content className="fixed inset-x-0 bottom-0 z-50 flex max-h-[88vh] flex-col rounded-t-lg border-t border-rule bg-surface outline-none">
+          <div className="mx-auto mt-3 h-1.5 w-12 rounded-full bg-rule-strong" />
+          <div className="flex items-center justify-between border-b border-rule px-4 pb-3 pt-2">
+            <Drawer.Title className="font-display text-xl font-medium text-foreground">
+              Filter mods
             </Drawer.Title>
             <button
               type="button"
-              className="font-mono text-xs text-secondary underline"
+              className="font-mono text-xs text-vermilion hover:underline"
               onClick={onReset}
             >
-              Reset
+              Reset all
             </button>
           </div>
-          <div className="overflow-y-auto px-4 pb-4">
-            <FilterSidebar {...filterProps} className="border-0 bg-transparent p-0" />
+          <div className="overflow-y-auto px-4 py-4">
+            <FilterSidebar
+              {...filterProps}
+              showSideFilter
+              className="border-0 bg-transparent p-0"
+            />
           </div>
-          <div className="border-t border-card-border p-4">
+          <div className="border-t border-rule p-4">
             <Button className="w-full" onClick={() => onOpenChange(false)}>
               Show {resultCount} matching mods
             </Button>

@@ -1,68 +1,73 @@
 @import "tailwindcss";
 
 :root {
-  --background: #0c1513;
-  --foreground: #dbe5e1;
-  --muted: #9aa8a2;
-  --muted-foreground: #d2c4b4;
-  --card: #18211f;
-  --card-elevated: #1c2b28;
-  --card-border: #2c403c;
-  --card-border-active: #3a544f;
-  --primary: #dfb16c;
-  --primary-bright: #fdcc85;
-  --primary-foreground: #0c1513;
-  --secondary: #84d8a7;
-  --secondary-dim: #489b6f;
-  --secondary-foreground: #003921;
-  --accent: #dfb16c;
-  --accent-soft: rgba(223, 177, 108, 0.12);
-  --moss-soft: rgba(72, 155, 111, 0.16);
-  --danger: #d04f4f;
-  --chip: #162220;
-  --ring: #dfb16c;
-  --ley-glow: 0 0 16px -2px rgba(223, 177, 108, 0.22);
+  --bg: #edefea;
+  --surface: #f7f8f5;
+  --surface-alt: #e2e6df;
+  --ink: #111e26;
+  --ink-muted: #4e5e66;
+  --rule: #cbd2cc;
+  --rule-strong: #9ba8ae;
+  --wada-slate: #34454c;
+  --wada-antwerp: #007190;
+  --wada-antwerp-soft: rgba(0, 113, 144, 0.1);
+  --wada-ocher: #e2b540;
+  --wada-ocher-deep: #9c6808;
+  --wada-ocher-soft: rgba(226, 181, 64, 0.18);
+  --wada-cossack: #3b6e3a;
+  --wada-cossack-soft: rgba(67, 119, 66, 0.12);
+  --wada-vermilion: #c45339;
+}
+
+[data-theme="dark"] {
+  --bg: #12191d;
+  --surface: #192328;
+  --surface-alt: #212e35;
+  --ink: #e8ece9;
+  --ink-muted: #99aab2;
+  --rule: #2b3b43;
+  --rule-strong: #425862;
+  --wada-slate: #4d646e;
+  --wada-antwerp: #39a4c2;
+  --wada-antwerp-soft: rgba(57, 164, 194, 0.16);
+  --wada-ocher: #e2b540;
+  --wada-ocher-deep: #f0c65a;
+  --wada-ocher-soft: rgba(226, 181, 64, 0.16);
+  --wada-cossack: #64ad62;
+  --wada-cossack-soft: rgba(100, 173, 98, 0.16);
+  --wada-vermilion: #e07157;
 }
 
 @theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --color-muted: var(--muted);
-  --color-muted-foreground: var(--muted-foreground);
-  --color-card: var(--card);
-  --color-card-elevated: var(--card-elevated);
-  --color-card-border: var(--card-border);
-  --color-card-border-active: var(--card-border-active);
-  --color-primary: var(--primary);
-  --color-primary-bright: var(--primary-bright);
-  --color-primary-foreground: var(--primary-foreground);
-  --color-secondary: var(--secondary);
-  --color-secondary-dim: var(--secondary-dim);
-  --color-secondary-foreground: var(--secondary-foreground);
-  --color-accent: var(--accent);
-  --color-accent-soft: var(--accent-soft);
-  --color-moss-soft: var(--moss-soft);
-  --color-danger: var(--danger);
-  --color-chip: var(--chip);
-  --color-ring: var(--ring);
-  --font-sans: var(--font-jakarta);
-  --font-display: var(--font-playfair);
-  --font-mono: var(--font-jetbrains);
-}
-
-body {
-  background-color: var(--background);
-  background-image:
-    radial-gradient(1000px 520px at 8% -8%, rgba(223, 177, 108, 0.1), transparent 55%),
-    radial-gradient(900px 480px at 100% 0%, rgba(72, 155, 111, 0.1), transparent 50%);
-  background-attachment: fixed;
-  background-repeat: no-repeat;
-  color: var(--foreground);
-  min-height: 100vh;
+  --color-background: var(--bg);
+  --color-surface: var(--surface);
+  --color-surface-alt: var(--surface-alt);
+  --color-foreground: var(--ink);
+  --color-muted: var(--ink-muted);
+  --color-rule: var(--rule);
+  --color-rule-strong: var(--rule-strong);
+  --color-slate: var(--wada-slate);
+  --color-antwerp: var(--wada-antwerp);
+  --color-antwerp-soft: var(--wada-antwerp-soft);
+  --color-ocher: var(--wada-ocher);
+  --color-ocher-deep: var(--wada-ocher-deep);
+  --color-ocher-soft: var(--wada-ocher-soft);
+  --color-cossack: var(--wada-cossack);
+  --color-cossack-soft: var(--wada-cossack-soft);
+  --color-vermilion: var(--wada-vermilion);
+  --font-sans: var(--font-plex-sans);
+  --font-display: var(--font-newsreader);
+  --font-mono: var(--font-plex-mono);
 }
 
 * {
   box-sizing: border-box;
+}
+
+body {
+  background-color: var(--bg);
+  color: var(--ink);
+  min-height: 100vh;
 }
 
 a {
@@ -71,9 +76,9 @@ a {
 }
 
 ::selection {
-  background: rgba(223, 177, 108, 0.35);
+  background: var(--wada-ocher-soft);
 }
 
 .font-display {
-  font-family: var(--font-playfair), ui-serif, Georgia, serif;
+  font-family: var(--font-newsreader), ui-serif, Georgia, serif;
 }

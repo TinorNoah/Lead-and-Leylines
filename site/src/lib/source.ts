@@ -2,32 +2,44 @@ import { promises as fs } from "node:fs";
 import path from "node:path";
 
 import { siteConfig } from "./env";
-import type { CatalogPayload, CatalogSnapshot, CommitInfo } from "./types";
+import { enrichMod, resolveModMetadata } from "./metadata";
+import { checkGitHubReleases, releaseFromPackVersion } from "./release";
+import type {
+  CatalogPayload,
+  CategorySummary,
+  ModMetadata,
+  ReleaseCacheSnapshot,
+  ReleaseChannels,
+} from "./types";
 
-const MIN_REFRESH_GAP_MS = 30_000;
 const FETCH_TIMEOUT_MS = 10_000;
+const DISK_CACHE_FILE = "release-cache.json";
 
-type MemoryState = {
-  snapshot: CatalogSnapshot | null;
-  commitEtag: string | null;
-  inFlight: Promise<CatalogSnapshot> | null;
-  lastRefreshAttemptAt: number;
+type ReleaseMemoryState = {
+  snapshot: ReleaseCacheSnapshot | null;
+  serializedApiJson: string | null;
+  serializedTag: string | null;
+  lastCheckedAt: number;
+  inFlight: Promise<ReleaseCacheSnapshot> | null;
+  bgCheck: Promise<void> | null;
 };
 
 const globalState = globalThis as typeof globalThis & {
-  __llCatalogState?: MemoryState;
+  __llReleaseCacheState?: ReleaseMemoryState;
 };
 
-function state(): MemoryState {
-  if (!globalState.__llCatalogState) {
-    globalState.__llCatalogState = {
+function state(): ReleaseMemoryState {
+  if (!globalState.__llReleaseCacheState) {
+    globalState.__llReleaseCacheState = {
       snapshot: null,
-      commitEtag: null,
+      serializedApiJson: null,
+      serializedTag: null,
+      lastCheckedAt: 0,
       inFlight: null,
-      lastRefreshAttemptAt: 0,
+      bgCheck: null,
     };
   }
-  return globalState.__llCatalogState;
+  return globalState.__llReleaseCacheState;
 }
 
 function isCatalogPayload(value: unknown): value is CatalogPayload {
@@ -41,282 +53,288 @@ function isCatalogPayload(value: unknown): value is CatalogPayload {
   );
 }
 
-async function readJsonFile(filePath: string): Promise<CatalogPayload | null> {
+function isReleaseCacheSnapshot(value: unknown): value is ReleaseCacheSnapshot {
+  if (!value || typeof value !== "object") return false;
+  const candidate = value as ReleaseCacheSnapshot;
+  return (
+    typeof candidate.releaseTag === "string" &&
+    candidate.releaseTag.length > 0 &&
+    candidate.pack != null &&
+    Array.isArray(candidate.mods) &&
+    Array.isArray(candidate.categories) &&
+    candidate.tags != null &&
+    candidate.channels != null
+  );
+}
+
+export function shouldRefreshCatalogForRelease(
+  currentTag: string | null,
+  nextTag: string | null,
+): boolean {
+  return Boolean(nextTag && nextTag !== currentTag);
+}
+
+async function readJsonFile<T>(
+  filePath: string,
+  guard: (v: unknown) => v is T,
+): Promise<T | null> {
   try {
     const raw = await fs.readFile(filePath, "utf8");
     const parsed = JSON.parse(raw) as unknown;
-    return isCatalogPayload(parsed) ? parsed : null;
+    return guard(parsed) ? parsed : null;
   } catch {
     return null;
   }
 }
 
-async function writeThrough(catalog: CatalogPayload): Promise<void> {
+async function writeDiskCache(snapshot: ReleaseCacheSnapshot): Promise<void> {
   const { dataDir } = siteConfig();
   try {
     await fs.mkdir(dataDir, { recursive: true });
-    const target = path.join(dataDir, "catalog.json");
+    const target = path.join(dataDir, DISK_CACHE_FILE);
     const temp = `${target}.tmp`;
-    await fs.writeFile(temp, JSON.stringify(catalog));
+    await fs.writeFile(temp, JSON.stringify(snapshot));
     await fs.rename(temp, target);
   } catch (error) {
-    console.warn("catalog write-through failed", error);
+    console.warn("release cache write failed", error);
   }
 }
 
-async function loadLocalFallback(): Promise<CatalogSnapshot | null> {
-  const { dataDir, seedPath } = siteConfig();
-  const dataPath = path.join(dataDir, "catalog.json");
-  const fromData = await readJsonFile(dataPath);
-  if (fromData) {
-    return {
-      catalog: fromData,
-      commit: null,
-      source: "data",
-      fetchedAt: new Date().toISOString(),
-    };
-  }
-  const fromSeed = await readJsonFile(seedPath);
-  if (fromSeed) {
-    return {
-      catalog: fromSeed,
-      commit: null,
-      source: "seed",
-      fetchedAt: new Date().toISOString(),
-    };
-  }
-  // Dev fallback: repo-relative seed when running outside Docker.
-  const localSeed = path.join(process.cwd(), "seed", "catalog.json");
-  const fromLocal = await readJsonFile(localSeed);
-  if (fromLocal) {
-    return {
-      catalog: fromLocal,
-      commit: null,
-      source: "seed",
-      fetchedAt: new Date().toISOString(),
-    };
-  }
-  const repoSeed = path.join(process.cwd(), "..", "docs", "installed", "catalog.json");
-  const fromRepo = await readJsonFile(repoSeed);
-  if (fromRepo) {
-    return {
-      catalog: fromRepo,
-      commit: null,
-      source: "seed",
-      fetchedAt: new Date().toISOString(),
-    };
+async function loadSeedCatalog(): Promise<CatalogPayload | null> {
+  const { seedPath } = siteConfig();
+  const candidates = [
+    seedPath,
+    path.join(process.cwd(), "seed", "catalog.json"),
+    path.join(process.cwd(), "..", "docs", "installed", "catalog.json"),
+  ];
+  for (const candidate of candidates) {
+    const parsed = await readJsonFile(candidate, isCatalogPayload);
+    if (parsed) return parsed;
   }
   return null;
 }
 
-function authHeaders(): Record<string, string> {
-  const { githubToken } = siteConfig();
-  const headers: Record<string, string> = {
-    Accept: "application/vnd.github+json",
-    "User-Agent": "lead-and-leylines-mod-browser",
-  };
-  if (githubToken) {
-    headers.Authorization = `Bearer ${githubToken}`;
-  }
-  return headers;
-}
-
-async function fetchWithTimeout(
-  url: string,
-  init: RequestInit = {},
-  opts: { revalidate?: number } = {},
-): Promise<Response> {
-  const controller = new AbortController();
-  const timer = setTimeout(() => controller.abort(), FETCH_TIMEOUT_MS);
-  const revalidate = opts.revalidate ?? 600;
-  try {
-    return await fetch(url, {
-      ...init,
-      signal: controller.signal,
-      // Align with page/API ISR — no-store would force every route dynamic.
-      next: { revalidate },
-    });
-  } finally {
-    clearTimeout(timer);
-  }
-}
-
-async function fetchCommit(
-  sha?: string,
-  opts: { revalidate?: number } = {},
-): Promise<{ commit: CommitInfo; etag: string | null }> {
+async function fetchCatalogForRef(ref: string): Promise<CatalogPayload> {
   const { githubRepo, githubBranch } = siteConfig();
-  const memory = state();
-  const ref = sha && /^[0-9a-f]{40}$/i.test(sha) ? sha : githubBranch;
-  const url = `https://api.github.com/repos/${githubRepo}/commits/${ref}`;
-  const headers: Record<string, string> = { ...authHeaders() };
-  if (!sha && memory.commitEtag) {
-    headers["If-None-Match"] = memory.commitEtag;
+  const refsToTry = ref === githubBranch ? [ref] : [ref, githubBranch];
+  let lastError: unknown = null;
+
+  for (const targetRef of refsToTry) {
+    const controller = new AbortController();
+    const timer = setTimeout(() => controller.abort(), FETCH_TIMEOUT_MS);
+    try {
+      const url = `https://raw.githubusercontent.com/${githubRepo}/${targetRef}/docs/installed/catalog.json`;
+      const response = await fetch(url, {
+        headers: { "User-Agent": "lead-and-leylines-mod-browser" },
+        signal: controller.signal,
+        cache: "no-store",
+      });
+      if (!response.ok) {
+        lastError = new Error(`raw catalog ${response.status} at ${targetRef}`);
+        continue;
+      }
+      const parsed = (await response.json()) as unknown;
+      if (!isCatalogPayload(parsed)) {
+        lastError = new Error(`raw catalog invalid at ${targetRef}`);
+        continue;
+      }
+      return parsed;
+    } catch (error) {
+      lastError = error;
+    } finally {
+      clearTimeout(timer);
+    }
   }
-  const response = await fetchWithTimeout(url, { headers }, opts);
-  if (response.status === 304 && memory.snapshot?.commit) {
-    return { commit: memory.snapshot.commit, etag: memory.commitEtag };
-  }
-  if (!response.ok) {
-    throw new Error(`github commit ${response.status}`);
-  }
-  const body = (await response.json()) as {
-    sha: string;
-    html_url: string;
-    commit: { message: string; committer?: { date?: string }; author?: { date?: string } };
-  };
-  const commit: CommitInfo = {
-    sha: body.sha,
-    message: (body.commit.message || "").split("\n")[0] ?? "",
-    date: body.commit.committer?.date || body.commit.author?.date || "",
-    url: body.html_url,
-  };
-  return { commit, etag: response.headers.get("etag") };
+
+  throw lastError instanceof Error ? lastError : new Error("catalog fetch failed");
 }
 
-async function fetchCatalogAtSha(
-  sha: string,
-  opts: { revalidate?: number } = {},
-): Promise<CatalogPayload> {
-  const { githubRepo } = siteConfig();
-  const url = `https://raw.githubusercontent.com/${githubRepo}/${sha}/docs/installed/catalog.json`;
-  const response = await fetchWithTimeout(
-    url,
-    {
-      headers: { "User-Agent": "lead-and-leylines-mod-browser" },
-    },
-    opts,
-  );
-  if (!response.ok) {
-    throw new Error(`raw catalog ${response.status}`);
-  }
-  const parsed = (await response.json()) as unknown;
-  if (!isCatalogPayload(parsed)) {
-    throw new Error("raw catalog payload invalid");
-  }
-  return parsed;
+function toCategorySummaries(catalog: CatalogPayload): CategorySummary[] {
+  return catalog.categories.map((category) => ({
+    slug: category.slug,
+    title: category.title,
+    intro: category.intro,
+  }));
 }
 
-async function refreshFromGitHub(
-  forcedSha?: string,
-  opts: { bypassNextCache?: boolean } = {},
-): Promise<CatalogSnapshot> {
-  const memory = state();
-  // Webhook / force refresh must bypass Next Data Cache.
-  const fetchOpts = opts.bypassNextCache || forcedSha ? { revalidate: 0 } : { revalidate: 600 };
-  const { commit, etag } = await fetchCommit(forcedSha, fetchOpts);
-  if (
-    !forcedSha &&
-    memory.snapshot?.commit?.sha === commit.sha &&
-    memory.snapshot.source === "github"
-  ) {
-    memory.commitEtag = etag;
-    memory.snapshot = { ...memory.snapshot, fetchedAt: new Date().toISOString() };
-    return memory.snapshot;
-  }
-  const catalog = await fetchCatalogAtSha(commit.sha, fetchOpts);
-  await writeThrough(catalog);
-  const snapshot: CatalogSnapshot = {
-    catalog,
-    commit,
-    source: "github",
+function buildSnapshot(params: {
+  catalog: CatalogPayload;
+  releaseTag: string;
+  channels: ReleaseChannels;
+  source: ReleaseCacheSnapshot["source"];
+  releasesEtag: string | null;
+  metaMap: Record<string, ModMetadata>;
+}): ReleaseCacheSnapshot {
+  return {
+    releaseTag: params.releaseTag,
+    channels: params.channels,
+    pack: params.catalog.pack,
+    tags: params.catalog.tags,
+    categories: toCategorySummaries(params.catalog),
+    mods: params.catalog.mods.map((mod) => enrichMod(mod, params.metaMap)),
+    source: params.source,
     fetchedAt: new Date().toISOString(),
+    releasesEtag: params.releasesEtag,
   };
+}
+
+function setMemorySnapshot(snapshot: ReleaseCacheSnapshot, checkedAt: number): void {
+  const memory = state();
   memory.snapshot = snapshot;
-  memory.commitEtag = etag;
+  memory.lastCheckedAt = checkedAt;
+  memory.serializedApiJson = null;
+  memory.serializedTag = null;
+}
+
+async function syncFromGitHub(options: {
+  current: ReleaseCacheSnapshot | null;
+  force: boolean;
+  expectedTag?: string;
+}): Promise<ReleaseCacheSnapshot> {
+  const { githubBranch } = siteConfig();
+  const current = options.current;
+  const fallbackVersion = current?.pack.version;
+  const check = await checkGitHubReleases(
+    options.force ? null : (current?.releasesEtag ?? null),
+    fallbackVersion,
+  );
+
+  if (check.status === "not_modified" && current && !options.expectedTag) {
+    state().lastCheckedAt = Date.now();
+    return current;
+  }
+
+  const nextChannels = check.status === "ok" ? check.channels : current?.channels;
+  const nextEtag = check.status === "ok" ? check.etag : (current?.releasesEtag ?? null);
+  const targetTag =
+    options.expectedTag ||
+    (check.status === "ok" ? check.latestTag : null) ||
+    current?.releaseTag ||
+    null;
+
+  if (
+    !options.force &&
+    current &&
+    current.source !== "seed" &&
+    !shouldRefreshCatalogForRelease(current.releaseTag, targetTag)
+  ) {
+    const channelsChanged =
+      nextChannels && JSON.stringify(nextChannels) !== JSON.stringify(current.channels);
+    const etagChanged = nextEtag !== current.releasesEtag;
+    if (channelsChanged || etagChanged) {
+      const updated: ReleaseCacheSnapshot = {
+        ...current,
+        channels: nextChannels ?? current.channels,
+        releasesEtag: nextEtag,
+      };
+      setMemorySnapshot(updated, Date.now());
+      await writeDiskCache(updated);
+      return updated;
+    }
+    state().lastCheckedAt = Date.now();
+    return current;
+  }
+
+  const ref = targetTag || githubBranch;
+  const catalog = await fetchCatalogForRef(ref);
+  const resolvedTag = targetTag || `v${catalog.pack.version}`;
+  const channels: ReleaseChannels = nextChannels ?? {
+    official: null,
+    prerelease: releaseFromPackVersion(catalog.pack.version, "prerelease"),
+  };
+  const metaMap = await resolveModMetadata(catalog.mods);
+
+  const snapshot = buildSnapshot({
+    catalog,
+    releaseTag: resolvedTag,
+    channels,
+    source: "github-release",
+    releasesEtag: nextEtag,
+    metaMap,
+  });
+
+  setMemorySnapshot(snapshot, Date.now());
+  await writeDiskCache(snapshot);
   return snapshot;
 }
 
-export async function getCatalogSnapshot(options?: {
-  force?: boolean;
-  sha?: string;
-}): Promise<CatalogSnapshot> {
+function scheduleBackgroundReleaseCheck(): void {
   const memory = state();
-  const { cacheTtlSeconds } = siteConfig();
+  if (memory.bgCheck) return;
+  memory.lastCheckedAt = Date.now();
+  memory.bgCheck = syncFromGitHub({ current: memory.snapshot, force: false })
+    .then(() => undefined)
+    .catch((error) => {
+      console.warn("background release check failed", error);
+    })
+    .finally(() => {
+      memory.bgCheck = null;
+    });
+}
+
+export async function getReleaseSnapshot(options?: {
+  force?: boolean;
+  expectedTag?: string;
+}): Promise<ReleaseCacheSnapshot> {
+  const memory = state();
+  const { cacheTtlSeconds, dataDir } = siteConfig();
+  const force = Boolean(options?.force || options?.expectedTag);
   const now = Date.now();
-  const forceRefresh = Boolean(options?.force || options?.sha);
 
-  // Coalesce before any await so concurrent callers share one refresh.
-  if (memory.inFlight) {
-    return memory.inFlight;
-  }
-
-  if (!memory.snapshot) {
-    // Synchronously claim the in-flight slot, then load local + optional GitHub.
-    memory.lastRefreshAttemptAt = now;
-    memory.inFlight = (async () => {
-      try {
-        const local = await loadLocalFallback();
-        if (local) {
-          memory.snapshot = local;
-        }
-        try {
-          return await refreshFromGitHub(options?.sha, {
-            bypassNextCache: forceRefresh,
-          });
-        } catch (error) {
-          console.error("catalog refresh failed", error);
-          if (memory.snapshot) {
-            return memory.snapshot;
-          }
-          if (local) {
-            return local;
-          }
-          throw error;
-        }
-      } finally {
-        memory.inFlight = null;
-      }
-    })();
-    return memory.inFlight;
-  }
-
-  const parsedFetchedAt = Date.parse(memory.snapshot.fetchedAt || "");
-  const ageMs = Number.isFinite(parsedFetchedAt)
-    ? now - parsedFetchedAt
-    : Number.POSITIVE_INFINITY;
-  const freshEnough =
-    !forceRefresh &&
-    memory.snapshot.source === "github" &&
-    ageMs < cacheTtlSeconds * 1000;
-
-  if (freshEnough) {
-    return memory.snapshot;
-  }
-
-  if (
-    !forceRefresh &&
-    now - memory.lastRefreshAttemptAt < MIN_REFRESH_GAP_MS
-  ) {
-    return memory.snapshot;
-  }
-
-  memory.lastRefreshAttemptAt = now;
-
-  // Have a usable snapshot already — refresh in the background so the page
-  // never waits on GitHub for a routine poll.
-  if (!forceRefresh && memory.snapshot) {
-    if (!memory.inFlight) {
-      memory.inFlight = (async () => {
-        try {
-          return await refreshFromGitHub(options?.sha);
-        } catch (error) {
-          console.error("catalog refresh failed", error);
-          return memory.snapshot!;
-        } finally {
-          memory.inFlight = null;
-        }
-      })();
+  if (!force && memory.snapshot) {
+    if (now - memory.lastCheckedAt >= cacheTtlSeconds * 1000) {
+      scheduleBackgroundReleaseCheck();
     }
     return memory.snapshot;
   }
 
+  if (memory.inFlight) {
+    return memory.inFlight;
+  }
+
   memory.inFlight = (async () => {
     try {
-      return await refreshFromGitHub(options?.sha, { bypassNextCache: true });
-    } catch (error) {
-      console.error("catalog refresh failed", error);
-      return memory.snapshot!;
+      if (!force) {
+        const diskPath = path.join(dataDir, DISK_CACHE_FILE);
+        const disk = await readJsonFile(diskPath, isReleaseCacheSnapshot);
+        if (disk) {
+          const cached: ReleaseCacheSnapshot = { ...disk, source: "cache" };
+          setMemorySnapshot(cached, 0);
+          scheduleBackgroundReleaseCheck();
+          return cached;
+        }
+      }
+
+      try {
+        return await syncFromGitHub({
+          current: memory.snapshot,
+          force,
+          expectedTag: options?.expectedTag,
+        });
+      } catch (error) {
+        console.warn("github release sync failed, using local fallback", error);
+        if (memory.snapshot) {
+          return memory.snapshot;
+        }
+        const seed = await loadSeedCatalog();
+        if (!seed) {
+          throw error;
+        }
+        const metaMap = await resolveModMetadata(seed.mods, { skipNetwork: true });
+        const fallback = buildSnapshot({
+          catalog: seed,
+          releaseTag: `v${seed.pack.version}`,
+          channels: {
+            official: null,
+            prerelease: releaseFromPackVersion(seed.pack.version, "prerelease"),
+          },
+          source: "seed",
+          releasesEtag: null,
+          metaMap,
+        });
+        setMemorySnapshot(fallback, now);
+        return fallback;
+      }
     } finally {
       memory.inFlight = null;
     }
@@ -325,12 +343,41 @@ export async function getCatalogSnapshot(options?: {
   return memory.inFlight;
 }
 
-/** Test helper: clear in-memory state between unit tests. */
-export function resetCatalogStateForTests(): void {
-  globalState.__llCatalogState = {
+export async function getSerializedModsApiResponse(): Promise<{
+  json: string;
+  etag: string;
+  snapshot: ReleaseCacheSnapshot;
+}> {
+  const snapshot = await getReleaseSnapshot();
+  const memory = state();
+  if (!memory.serializedApiJson || memory.serializedTag !== snapshot.releaseTag) {
+    memory.serializedApiJson = JSON.stringify({
+      pack: snapshot.pack,
+      releaseTag: snapshot.releaseTag,
+      channels: snapshot.channels,
+      mod_count: snapshot.mods.length,
+      tags: snapshot.tags,
+      categories: snapshot.categories,
+      mods: snapshot.mods,
+      source: snapshot.source,
+      fetchedAt: snapshot.fetchedAt,
+    });
+    memory.serializedTag = snapshot.releaseTag;
+  }
+  return {
+    json: memory.serializedApiJson,
+    etag: `W/"${snapshot.releaseTag}"`,
+    snapshot,
+  };
+}
+
+export function resetReleaseCacheForTests(): void {
+  globalState.__llReleaseCacheState = {
     snapshot: null,
-    commitEtag: null,
+    serializedApiJson: null,
+    serializedTag: null,
+    lastCheckedAt: 0,
     inFlight: null,
-    lastRefreshAttemptAt: 0,
+    bgCheck: null,
   };
 }
