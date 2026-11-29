@@ -1,0 +1,106 @@
+{
+  "type": "gateways:normal",
+  "size": "large",
+  "color": "#AA00FF",
+  "waves": [
+    {
+      "max_wave_time": 1800,
+      "setup_time": 120,
+      "entities": [
+        {
+          "type": "gateways:standard",
+          "count": 2,
+          "entity": "fdbosses:fire_malkuth_warrior"
+        },
+        {
+          "type": "gateways:standard",
+          "count": 2,
+          "entity": "fdbosses:ice_malkuth_warrior"
+        }
+      ],
+      "rewards": []
+    },
+    {
+      "max_wave_time": 2400,
+      "setup_time": 140,
+      "entities": [
+        {
+          "type": "gateways:standard",
+          "count": 1,
+          "entity": "armageddon_mod:the_famine"
+        },
+        {
+          "type": "gateways:standard",
+          "count": 1,
+          "entity": "armageddon_mod:the_chaos"
+        },
+        {
+          "type": "gateways:standard",
+          "count": 1,
+          "entity": "armageddon_mod:the_discord"
+        }
+      ],
+      "rewards": []
+    },
+    {
+      "max_wave_time": 2400,
+      "setup_time": 140,
+      "entities": [
+        {
+          "type": "gateways:standard",
+          "count": 1,
+          "entity": "singulo:echo_sentinel"
+        }
+      ],
+      "rewards": []
+    },
+    {
+      "max_wave_time": 3600,
+      "setup_time": 160,
+      "entities": [
+        {
+          "type": "gateways:standard",
+          "count": 1,
+          "entity": "armageddon_mod:nyxaris_the_veil_of_oblivion"
+        }
+      ],
+      "modifiers": [
+        {
+          "type": "gateways:attribute",
+          "attribute": "minecraft:generic.max_health",
+          "operation": "add_multiplied_total",
+          "value": 0.75
+        },
+        {
+          "type": "gateways:attribute",
+          "attribute": "minecraft:generic.attack_damage",
+          "operation": "add_multiplied_total",
+          "value": 0.35
+        }
+      ],
+      "rewards": [
+        {
+          "type": "gateways:stack",
+          "stack": {
+            "id": "kubejs:sovereigns_crown",
+            "count": 1
+          }
+        },
+        {
+          "type": "gateways:command",
+          "command": "advancement grant <summoner> only lead_leylines:act2_sovereigns_crown",
+          "desc": "Awakens The Sovereign's Crown & Act III"
+        }
+      ]
+    }
+  ],
+  "rewards": [],
+  "failures": [
+    {
+      "type": "gateways:explosion",
+      "strength": 5,
+      "fire": true,
+      "block_damage": false
+    }
+  ]
+}

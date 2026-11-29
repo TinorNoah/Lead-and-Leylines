@@ -24,6 +24,13 @@ Each mod is listed once. Decision notes stay in [`docs/mods/`](../mods/manifest.
 |---|---|---|---|---|
 | Mowzie's Mobs | `mowziesmobs-1.21.1-1.8.2.jar` | both | `core`, `boss` | Mowzie's bosses and their guards. |
 
+## L_Ender's Cataclysm
+
+| Mod | File | Side | Tags | What it adds |
+|---|---|---|---|---|
+| L_Ender 's Cataclysm | `L_Ender's Cataclysm 1.21.1-3.33.jar` | both | `core`, `boss`, `world-data` | Massive boss dungeons, ancient bosses, and high-tier weapons. |
+| Lionfish API | `lionfishapi-3.1.jar` | both | `library`, `boss` | Animation library L_Ender's Cataclysm needs. |
+
 ## Other bosses
 
 | Mod | File | Side | Tags | What it adds |

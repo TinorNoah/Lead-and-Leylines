@@ -1,0 +1,315 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "circle"
+	filename: "lore_and_relics"
+	group: "2000000000000070"
+	icon: { count: 1, id: "kubejs:lore_datapad_bastion" }
+	id: "2000000000001184"
+	images: [ ]
+	order_index: 0
+	quest_links: [ ]
+	quests: [
+		{
+			id: "2000000000001185"
+			rewards: [
+				{
+					auto: "disabled"
+					id: "2000000000001187"
+					type: "xp"
+					xp: 100
+				}
+			]
+			tasks: [
+				{
+					id: "2000000000001186"
+					item: { count: 1, id: "kubejs:lore_datapad_bastion" }
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["2000000000001185"]
+			id: "2000000000001188"
+			rewards: [
+				{
+					auto: "disabled"
+					id: "200000000000118A"
+					type: "xp"
+					xp: 150
+				}
+			]
+			tasks: [
+				{
+					id: "2000000000001189"
+					item: { count: 1, id: "kubejs:lore_datapad_keepers" }
+					type: "item"
+				}
+			]
+			x: 2.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["2000000000001188"]
+			id: "200000000000118B"
+			rewards: [
+				{
+					auto: "disabled"
+					id: "200000000000118D"
+					type: "xp"
+					xp: 200
+				}
+			]
+			tasks: [
+				{
+					id: "200000000000118C"
+					item: { count: 1, id: "kubejs:lore_tablet_verdant" }
+					type: "item"
+				}
+			]
+			x: 4.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["200000000000118B"]
+			id: "200000000000118E"
+			rewards: [
+				{
+					auto: "disabled"
+					id: "2000000000001190"
+					type: "xp"
+					xp: 250
+				}
+			]
+			tasks: [
+				{
+					id: "200000000000118F"
+					item: { count: 1, id: "kubejs:lore_tablet_crucible" }
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["200000000000118E"]
+			id: "2000000000001191"
+			rewards: [
+				{
+					auto: "disabled"
+					id: "2000000000001193"
+					type: "xp"
+					xp: 300
+				}
+			]
+			tasks: [
+				{
+					id: "2000000000001192"
+					item: { count: 1, id: "kubejs:lore_datapad_chromatic" }
+					type: "item"
+				}
+			]
+			x: 8.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["2000000000001191"]
+			hide_until_deps_complete: true
+			id: "2000000000001194"
+			rewards: [
+				{
+					auto: "disabled"
+					id: "2000000000001196"
+					type: "xp"
+					xp: 500
+				}
+			]
+			tasks: [
+				{
+					id: "2000000000001195"
+					item: { count: 1, id: "kubejs:lore_datapad_failure" }
+					type: "item"
+				}
+			]
+			x: 10.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["2000000000001194"]
+			hide_until_deps_complete: true
+			id: "2000000000001197"
+			rewards: [
+				{
+					auto: "disabled"
+					id: "2000000000001199"
+					type: "xp"
+					xp: 600
+				}
+			]
+			tasks: [
+				{
+					id: "2000000000001198"
+					item: { count: 1, id: "kubejs:lore_tablet_dominion" }
+					type: "item"
+				}
+			]
+			x: 12.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["2000000000001197"]
+			hide_until_deps_complete: true
+			id: "200000000000119A"
+			rewards: [
+				{
+					auto: "disabled"
+					id: "200000000000119C"
+					type: "xp"
+					xp: 1000
+				}
+			]
+			tasks: [
+				{
+					id: "200000000000119B"
+					item: { count: 1, id: "kubejs:lore_datapad_ark" }
+					type: "item"
+				}
+			]
+			x: 14.0d
+			y: 0.0d
+		}
+		{
+			id: "200000000000119D"
+			optional: true
+			rewards: [
+				{
+					auto: "disabled"
+					exclude_from_claim_all: true
+					id: "20000000000011A2"
+					table_id: 2305843009213696256L
+					type: "random"
+				}
+				{
+					auto: "disabled"
+					id: "20000000000011A3"
+					type: "xp"
+					xp: 500
+				}
+			]
+			tasks: [
+				{
+					id: "200000000000119E"
+					item: { count: 1, id: "armageddon_mod:iron_colossus_relic" }
+					type: "item"
+				}
+				{
+					id: "200000000000119F"
+					item: { count: 1, id: "armageddon_mod:goblin_lord_relic" }
+					type: "item"
+				}
+				{
+					id: "20000000000011A0"
+					item: { count: 1, id: "armageddon_mod:arion_relic" }
+					type: "item"
+				}
+				{
+					id: "20000000000011A1"
+					item: { count: 1, id: "armageddon_mod:eldorath_relic" }
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 2.5d
+		}
+		{
+			dependencies: ["200000000000119D"]
+			id: "20000000000011A4"
+			optional: true
+			rewards: [
+				{
+					auto: "disabled"
+					exclude_from_claim_all: true
+					id: "20000000000011A9"
+					table_id: 2305843009213696336L
+					type: "random"
+				}
+				{
+					auto: "disabled"
+					id: "20000000000011AA"
+					type: "xp"
+					xp: 1500
+				}
+			]
+			tasks: [
+				{
+					id: "20000000000011A5"
+					item: { count: 1, id: "armageddon_mod:zoranth_relic" }
+					type: "item"
+				}
+				{
+					id: "20000000000011A6"
+					item: { count: 1, id: "armageddon_mod:elvenite_paladin_relic" }
+					type: "item"
+				}
+				{
+					id: "20000000000011A7"
+					item: { count: 1, id: "armageddon_mod:vaedric_the_fallen_wanderer_relic" }
+					type: "item"
+				}
+				{
+					id: "20000000000011A8"
+					item: { count: 1, id: "armageddon_mod:bringer_of_doom_relic" }
+					type: "item"
+				}
+			]
+			x: 4.0d
+			y: 2.5d
+		}
+		{
+			dependencies: ["20000000000011A4"]
+			hide_until_deps_complete: true
+			id: "20000000000011AB"
+			optional: true
+			rewards: [
+				{
+					auto: "disabled"
+					exclude_from_claim_all: true
+					id: "20000000000011B0"
+					table_id: 2305843009213696336L
+					type: "random"
+				}
+				{
+					auto: "disabled"
+					id: "20000000000011B1"
+					type: "xp"
+					xp: 5000
+				}
+			]
+			tasks: [
+				{
+					id: "20000000000011AC"
+					item: { count: 1, id: "armageddon_mod:the_calamities_relic_1" }
+					type: "item"
+				}
+				{
+					id: "20000000000011AD"
+					item: { count: 1, id: "armageddon_mod:sanghor_lord_of_the_blood_relic" }
+					type: "item"
+				}
+				{
+					id: "20000000000011AE"
+					item: { count: 1, id: "armageddon_mod:zoranth_newborn_of_the_zenith_relic" }
+					type: "item"
+				}
+				{
+					id: "20000000000011AF"
+					item: { count: 1, id: "armageddon_mod:nyxaris_the_veil_of_oblivion_relic" }
+					type: "item"
+				}
+			]
+			x: 8.0d
+			y: 2.5d
+		}
+	]
+}}

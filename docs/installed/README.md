@@ -11,10 +11,10 @@ The searchable browser UI lives in [`site/`](../../site/README.md) (Docker / Dok
 | Category | Mods | What you'll find |
 |---|---:|---|
 | [Weapons](weapons.md) | 41 | Guns, gun packs, and the addons that change those guns. |
-| [Combat](combat.md) | 18 | How the player fights in melee and moves. |
-| [Bosses](bosses.md) | 9 | Boss mods and any structure addons that rebuild their arenas. |
-| [Mobs](mobs.md) | 25 | Creatures, wildlife, and the libraries those mods need. |
-| [Structures](structures.md) | 45 | Dungeons, villages, and the tools that space or label them. |
+| [Combat](combat.md) | 19 | How the player fights in melee and moves. |
+| [Bosses](bosses.md) | 11 | Boss mods and any structure addons that rebuild their arenas. |
+| [Mobs](mobs.md) | 26 | Creatures, wildlife, and the libraries those mods need. |
+| [Structures](structures.md) | 48 | Dungeons, villages, and the tools that space or label them. |
 | [Biomes](biomes.md) | 16 | Overworld and cave biome sets. |
 | [The Nether](nether.md) | 13 | Nether biomes, structures, and mobs. |
 | [The End](end.md) | 6 | End biomes and the End expansion. |
@@ -31,9 +31,9 @@ The searchable browser UI lives in [`site/`](../../site/README.md) (Docker / Dok
 | [Transport](transport.md) | 18 | Fast travel, item pipes, and routers. |
 | [Resources](resources.md) | 8 | Ores, unification, and chemistry. |
 | [Building](building.md) | 32 | Building tools and decoration. |
-| [Exploration](exploration.md) | 7 | Maps and dimensions. |
+| [Exploration](exploration.md) | 9 | Maps and dimensions. |
 | [FTB](ftb.md) | 11 | Claims, teams, quests, and the shared FTB library. |
-| [Gameplay](gameplay.md) | 16 | Small world and inventory changes. |
+| [Gameplay](gameplay.md) | 19 | Small world and inventory changes. |
 | [Recipes and overlays](info.md) | 31 | JEI, Jade, and tooltip frames. |
 | [Rendering](rendering.md) | 28 | Shaders, entity models, and client render optimizers. |
 | [Client](client.md) | 32 | Client-only comfort. |
@@ -41,4 +41,4 @@ The searchable browser UI lives in [`site/`](../../site/README.md) (Docker / Dok
 | [Stability](stability.md) | 11 | Crash isolation, leak patches, and network fixes. |
 | [Libraries](libraries.md) | 19 | Shared libraries used by more than one mod family. |
 
-611 entries, each listed once.
+623 entries, each listed once.

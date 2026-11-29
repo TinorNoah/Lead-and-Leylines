@@ -4,5 +4,5 @@
 	default_quest_shape: "circle"
 	default_reward_team: false
 	fallback_locale: "en_us"
-	icon: { count: 1, id: "modern_industrialization:guidebook" }
+	icon: { count: 1, id: "kubejs:leyline_anchor_core" }
 }

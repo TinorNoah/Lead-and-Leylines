@@ -53,11 +53,14 @@ Each mod is listed once. Decision notes stay in [`docs/mods/`](../mods/manifest.
 | Moog's Structure Lib (moogs_structures) | `MoogsStructureLib-neoforge-1.21.1-3.4.2.jar` | both | `library`, `structure`, `worldgen` | Library Moog's structures need. |
 | Luki's Ancient Cities | `lukis-ancient-cities-v1.2.jar` | both | `addon`, `structure`, `worldgen`, `world-data` | New ancient city layouts. |
 | Luki's Woodland Mansions | `lukis-woodland-mansions-v1.0-1.21-1.21.4.jar` | both | `addon`, `structure`, `worldgen`, `world-data` | New woodland mansion layouts. |
-| The Lost Cities | `lostcities-1.21-8.4.6.jar` | both | `core`, `structure`, `worldgen`, `world-data` | Ruined city worldgen. |
+| The Lost Cities | `lostcities-1.21-8.4.8.jar` | both | `core`, `structure`, `worldgen`, `world-data` | Ruined city worldgen. |
 | [LC²H] \| Lost Cities: Multithreaded | `lc2h-omni-4.3.1-LTS.jar` | both | `addon`, `structure`, `worldgen`, `world-data` | Multithreaded Lost Cities generation. |
 | [QAPI] \| Quantified API | `quantified api-omni-2.2.4.jar` | both | `library`, `structure`, `worldgen` | Library Lost Cities: Multithreaded needs. |
 | Compat Structure | `compatstructures-1.0.3.jar` | both | `compat`, `structure`, `worldgen`, `world-data` | Structures that bridge other structure mods. |
 | Compat API | `compatapi-1.0.3.jar` | both | `library`, `structure` | Library Compat Structure needs. |
+| Towns and Towers | `t_and_t-fabric-neoforge-1.13.11.jar` | both | `core`, `structure`, `worldgen`, `world-data` | Architectural biome villages, keeps, pillager outposts, and ships. |
+| Cristel Lib | `cristellib-neoforge-1.21.1-3.1.7.jar` | both | `library`, `structure`, `worldgen` | Structure library Towns and Towers needs. |
+| Medieval Buildings - New Structures! | `medieval_buildings-1.21.1-1.1.1-neoforge.jar` | both | `addon`, `structure`, `worldgen`, `world-data` | Medieval castles, fortresses, and dungeons across the Overworld. |
 
 ## Spacing and labels
 

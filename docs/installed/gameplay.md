@@ -8,7 +8,7 @@ Each mod is listed once. Decision notes stay in [`docs/mods/`](../mods/manifest.
 
 | Mod | File | Side | Tags | What it adds |
 |---|---|---|---|---|
-| Curios API | `curios-neoforge-9.6.0-1.21.1.jar` | both | `core`, `gameplay` | Extra equipment slots. Trinket API for the pack. |
+| Curios API | `curios-neoforge-9.6.1-1.21.1.jar` | both | `core`, `gameplay` | Extra equipment slots. Trinket API for the pack. |
 | Artifacts | `artifacts-neoforge-13.2.5.jar` | both | `core`, `gameplay` | Trinkets that use Curios. |
 | Cosmetic Armor Reworked | `cosmeticarmorreworked-1.21.1-v1-neoforge.jar` | both | `addon`, `gameplay` | Cosmetic armor over real armor. |
 | Comforts | `comforts-neoforge-9.0.5+1.21.1.jar` | both | `core`, `gameplay` | Sleeping bags and hammocks. |
@@ -24,3 +24,11 @@ Each mod is listed once. Decision notes stay in [`docs/mods/`](../mods/manifest.
 | Get It Together, Drops! | `getittogetherdrops-neoforge-1.21.5-1.4.jar` | both | `addon`, `gameplay` | Dropped stacks merge by tag. |
 | Hey Berry! SHUT UP | `heyberryshutup-1.21.0-2.0.4.jar` | both | `addon`, `gameplay` | Villagers stop taking berry bush damage. |
 | Tool Belt | `ToolBelt-1.21.1-2.2.10.jar` | both | `addon`, `gameplay` | A second belt for tools and weapons. |
+
+## NPCs and hub
+
+| Mod | File | Side | Tags | What it adds |
+|---|---|---|---|---|
+| Easy NPC | `easy_npc_bundle-neoforge-1.21.1-7.21.0.jar` | both | `core`, `gameplay` | Custom interactive NPCs with dialogues, skins, and shops. |
+| Easy NPC: Core | `easy_npc-neoforge-1.21.1-7.21.0.jar` | both | `library`, `gameplay` | Core runtime library Easy NPC needs. |
+| Easy NPC: Config UI | `easy_npc_config_ui-neoforge-1.21.1-7.21.0.jar` | both | `addon`, `gameplay` | Configuration interface for Easy NPC. |

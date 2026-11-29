@@ -8,7 +8,7 @@ Each mod is listed once. Decision notes stay in [`docs/mods/`](../mods/manifest.
 
 | Mod | File | Side | Tags | What it adds |
 |---|---|---|---|---|
-| AE2 Network Analyser | `AE2NetworkAnalyzer-1.21-2.1.5-neoforge.jar` | both | `addon`, `tech`, `ae2` | Visual analyser for ME networks. |
+| AE2 Network Analyser | `AE2NetworkAnalyzer-1.21-2.1.6-neoforge.jar` | both | `addon`, `tech`, `ae2` | Visual analyser for ME networks. |
 | Applied Industrialization | `Applied-Industrialization-1.4.4.jar` | both | `addon`, `tech`, `ae2`, `modern-industrialization` | AE2 blocks for Modern Industrialization. |
 | Applied Energistics 2 | `appliedenergistics2-19.2.20.jar` | both | `core`, `tech`, `storage`, `ae2` | ME networks and autocrafting. |
 | Glodium | `Glodium-1.21-2.2-neoforge.jar` | both | `library`, `tech`, `storage`, `ae2` | Library Applied Flux and ExtendedAE need. |
@@ -34,7 +34,7 @@ Each mod is listed once. Decision notes stay in [`docs/mods/`](../mods/manifest.
 | Schematic Energistics | `schematicenergistics-1.21.1-1.5.6.jar` | both | `addon`, `tech`, `storage`, `ae2` | Schematic cannon linked to the network. |
 | Applied Mekanistics | `Applied-Mekanistics-1.6.3.jar` | both | `addon`, `tech`, `storage`, `ae2`, `mekanism` | Mekanism machines on ME networks. |
 | Applied Flux | `AppliedFlux-1.21-2.1.7-neoforge.jar` | both | `addon`, `tech`, `storage`, `ae2` | FE power in ME networks. |
-| ME Requester | `merequester-neoforge-1.21.1-1.5.0.jar` | both | `addon`, `tech`, `storage`, `ae2`, `world-data` | Keeps items and fluids stocked in the ME system. |
+| ME Requester | `merequester-neoforge-1.21.1-1.5.1.jar` | both | `addon`, `tech`, `storage`, `ae2`, `world-data` | Keeps items and fluids stocked in the ME system. |
 | Soulplied Energistics | `soulplied_energistics-1.0.3.jar` | both | `addon`, `tech`, `storage`, `ae2` | Moves Industrial Foregoing souls through an ME network. |
 | Applied Soul | `appliedsoul-1.21.1-2.1.0-hotfix.jar` | both | `addon`, `tech`, `storage`, `ae2` | ME disks for Industrial Foregoing souls. |
 | Applied Construction Sticks | `appliedsticks-1.21.1-1.2.1.jar` | both | `compat`, `building`, `ae2` | Construction sticks that pull items from Applied Energistics. |

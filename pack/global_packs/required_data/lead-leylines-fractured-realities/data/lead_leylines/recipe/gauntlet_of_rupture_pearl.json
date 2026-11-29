@@ -1,0 +1,19 @@
+{
+  "type": "gateways:gate_recipe",
+  "group": "gateways",
+  "pattern": [
+    "DCD",
+    "TKT",
+    "DCD"
+  ],
+  "key": {
+    "D": { "item": "kubejs:dormant_sovereigns_crown" },
+    "C": { "item": "armageddon_mod:the_corrupted_tear" },
+    "T": { "item": "forbidden_arcanus:eternal_stella" },
+    "K": { "item": "minecraft:ender_pearl" }
+  },
+  "result": {
+    "id": "gateways:gate_pearl"
+  },
+  "gateway": "lead_leylines:gauntlet_of_rupture"
+}

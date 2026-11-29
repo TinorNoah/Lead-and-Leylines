@@ -510,7 +510,7 @@ Added on request, after a compatibility pass. Required libraries that were not a
 | Soulplied Energistics | `soulplied_energistics-1.0.3.jar` | 1143614 / 8333758 | Soul transfer on ME networks. |
 | Applied Soul | `appliedsoul-1.21.1-2.1.0-hotfix.jar` | 1337114 / 8711537 | ME disks for those souls. AE2 19.2.18 satisfies `[19.2.15,)`. |
 | Ryzer Gen | `ryzergen-0.2.2-alpha.jar` | 1713781 / 9234306 | Separate fission reactor. Alpha. Sits beside HBM. |
-| TaCZ Refit | `tacz_refit-1.21.1-v006.jar` | 1545968 / 9319967 | Updated file has no CurseForge API download. Pinned to the CDN URL so the installer and the mrpack export can fetch it. |
+| TaCZ Refit | `tacz_refit-1.21.1-v0.06.1-HOTFIX.jar` | Modrinth `rtlk7K8U` / `YaHhWic1` (same jar as CurseForge 1545968 / 9509371) | CurseForge API download is disabled (`downloadUrl = None`), so `tacz-refit.pw.toml` tracks Modrinth instead of a raw CDN URL. Updated for TaCZ 1.2.0 (`AttachmentRenderMixin`, `FallbackMountMixin`, and `AimMountMixin` descriptor fixes). |
 
 Removed 2026-11-14:
 
@@ -786,6 +786,25 @@ Restored by this change: 7 disabled recipes under `lead-leylines-load-fixes/data
 The loader bump was not optional: Almanac and Let Me Despawn (as `letmedespawn`) now require NeoForge `[21.1.262,)` and Elite X Quality Guns `[21.1.259,)`, so `21.1.252` no longer satisfies the updated jars.
 
 **Eight of the updated files are API-excluded on CurseForge** (`downloadUrl: null` — the authors disabled third-party API downloads on those uploads), so they are pinned to the CurseForge CDN as `[download] url`, the same pattern as Simply More and Overgeared: Fresh Animations `v1.11.1`, Entity Culling `1.11.3`, Subtle Effects `1.15.1`, Epic Fight × Twilight Forest Compat `1.1.8`, Tactical Breaching `1.0.7`, Not Enough Patterns `0.8.1`, Iron's Spells: Create Additions `1.4`, and the Cyberpunk 2077 Point Blank pack `1.20.2`. Each URL was derived from its file id (`files/{id/1000}/{id%1000}/{name}`) and the downloaded bytes matched the sha1 packwiz had already recorded. Keeping `metadata:curseforge` was not an option: the `.mrpack` export aborted and `packwiz-installer` would refuse the file. Consequence: those eight no longer appear in `packwiz update --all` (no `[update]` block) and their jars are embedded in `overrides/mods/` of the CurseForge client zip. Revisit if an author re-enables API downloads, or move to Modrinth metadata where the version exists (Entity Culling, Subtle Effects, Cyberpunk 2077 pack and Fresh Animations all have it).
+
+## 2026-11-29 Fractured Realities Batch 1 wave
+
+Added on `feat/fractured-realities-phase9` for the Fractured Realities progression plan. All 12 jars (`8` requested mods + `4` required dependencies) pass the GPU blocks-atlas audit (zero bare `"source": "entity"` directories) and boot cleanly in `scripts/smoke_test.py` (`docs/smoke-runs/2026-11-29T041914Z.md`: `86.3s` boot, `20.0 TPS`, `2.7 ms` MSPT, `0` "Can't keep up" over 289 chunks).
+
+| Mod | Pinned file | Source | `side` | Category | Why | Required deps | Config | Date added |
+|---|---|---|---|---|---|---|---|---|
+| Deeper and Darker | `deeperdarker-neoforge-1.21.1-1.4.1.jar` | CurseForge 659011 / 8201775 | both | exploration | Adds **The Otherside** dimension, Ancient City portal expansion, and Warden gear for Tier 4. World data. | none | defaults | 2026-11-29 |
+| Eternal Starlight | `eternalstarlight-0.9.1+1.21.1+neoforge.jar` | CurseForge 1080592 / 8931080 | both | exploration | Adds the **Starlight** astral dimension, bosses, and magic gear for Tier 6 (Act II). World data. | none | defaults | 2026-11-29 |
+| L_Ender's Cataclysm | `L_Ender's Cataclysm 1.21.1-3.33.jar` | CurseForge 551586 / 8931182 | both | bosses | Major boss dungeons and endgame weapons across Overworld/Nether/End tiers. World data. | Lionfish API | defaults | 2026-11-29 |
+| Lionfish API | `lionfishapi-3.1.jar` | CurseForge 1001614 / 8345326 | both | library | Required animation library for L_Ender's Cataclysm. | none | defaults | 2026-11-29 |
+| Easy NPC | `easy_npc_bundle-neoforge-1.21.1-7.21.0.jar` | CurseForge 559312 / 9760457 (CDN URL pin; `allowModDistribution = false`) | both | gameplay | Reactive Liaison NPCs in the Bastion Zero hub. World data. | Easy NPC: Core, Easy NPC: Config UI | defaults | 2026-11-29 |
+| Easy NPC: Core | `easy_npc-neoforge-1.21.1-7.21.0.jar` | CurseForge 1308987 / 9760380 | both | library | Required core runtime for Easy NPC. | none | defaults | 2026-11-29 |
+| Easy NPC: Config UI | `easy_npc_config_ui-neoforge-1.21.1-7.21.0.jar` | CurseForge 1214728 / 9760417 | both | gameplay | Required configuration UI for Easy NPC. | Easy NPC: Core | defaults | 2026-11-29 |
+| Towns and Towers | `t_and_t-fabric-neoforge-1.13.11.jar` | CurseForge 626761 / 8657120 | both | structures | Architectural biome towns, keeps, outposts, and ships contrasting with The Lost Cities. World data. | Cristel Lib | defaults | 2026-11-29 |
+| Cristel Lib | `cristellib-neoforge-1.21.1-3.1.7.jar` | CurseForge 856996 / 8241767 | both | library | Required structure library for Towns and Towers. | none | defaults | 2026-11-29 |
+| Medieval Buildings - New Structures! | `medieval_buildings-1.21.1-1.1.1-neoforge.jar` | CurseForge 924590 / 6952841 | both | structures | Medieval castles, fortresses, and garrisons for collided Overworld regions. World data. | none | defaults | 2026-11-29 |
+| Marvel Superheroes | `marvel-2.1.0-pre6-1.21.1-neoforge.jar` | CurseForge 475642 / 6739364 | both | combat | Craftable Marvel superhero suits, weapons, and abilities gated across Tiers 1–8. World data. | none | defaults | 2026-11-29 |
+| In Control! | `incontrol-1.21-10.3.1.jar` | CurseForge 257356 / 9321501 | both | mobs | Re-added for Phase 9 dynamic tier, biome, and spawn-distance mob rules (will be populated with non-empty rules). | none | pending spawn rules | 2026-11-29 |
 
 ## Credits / Attribution
 

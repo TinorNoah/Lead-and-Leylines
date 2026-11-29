@@ -1,6 +1,6 @@
 # To do
 
-The single list of open work. Details live in the linked docs — this file is the index, not a duplicate.
+The single list of open work. Details live in the linked docs — this file is the index, not a duplicate. For the **Fractured Realities** full pack design, implemented progression ledger, and future mod-wave roadmap, see [`docs/plan/README.md`](plan/README.md).
 
 ## Needs your input (blocking)
 

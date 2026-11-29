@@ -1,5 +1,4 @@
 {
-	chapter_group.1000000000000010.title: "Getting Started"
 	chapter.1000000000000501.title: "Getting Started"
 	chapter.1000000000000501.chapter_subtitle: "Tips for the confluence"
 	quest.1000000000000502.title: "Welcome"
@@ -10,7 +9,6 @@
 	]
 	chapter.1000000000000012.title: "Steam Age"
 	chapter.1000000000000012.chapter_subtitle: "Bronze, coke, and steel"
-	chapter_group.1000000000000011.title: "Technology"
 	quest.1000000000000013.title: "MI Guidebook"
 	quest.1000000000000013.quest_desc: [
 		"The guidebook is the mod's own manual for ports and multiblock shapes. Recipes stay in JEI."
@@ -193,5 +191,796 @@
 	quest.1000000000000426.title: "Rubber Sheet"
 	quest.1000000000000426.quest_desc: [
 		"Rubber sheets show up in cables and seals. Make a stack once oil chemistry is online."
+	]
+
+	chapter.1000000000000601.title: "Useful Mods"
+	chapter.1000000000000601.chapter_subtitle: "Small helpers, big comfort"
+	reward_table.10000000000006F0.title: "Useful Supplies"
+	image.1000000000000781.title: "Travel \\& Exploration"
+	image.1000000000000782.title: "Building \\& Gadgets"
+	image.1000000000000783.title: "Storage \\& Logistics"
+	image.1000000000000784.title: "Power \\& Redstone"
+	image.1000000000000785.title: "Farming, Mobs \\& Combat"
+	image.1000000000000786.title: "Survival, Gear \\& Pack QoL"
+	quest.1000000000000602.title: "Useful Mods"
+	quest.1000000000000602.quest_subtitle: "Small helpers across six wings"
+	quest.1000000000000602.quest_desc: [
+		"Lead and Leylines packs dozens of small utility, travel, building, storage, power, farming, and quality-of-life mods alongside the major tech and magic trees."
+		"Every quest in these six categorized wings is open from day one with zero gating — craft an item or check off a QoL tip whenever it fits your playthrough."
+		"Reminder: you start with an Iron Backpack in your inventory, and the Getting Started chapter hands out an Akashic Tome to hold every mod guidebook in one item."
+	]
+	task.1000000000000608.title: "Any Waystone"
+	quest.1000000000000605.title: "Waystones"
+	quest.1000000000000605.quest_subtitle: "Permanent teleport beacons"
+	quest.1000000000000605.quest_desc: [
+		"Craft or discover Waystones in villages to unlock permanent teleport anchors across dimensions."
+		"Activate a Waystone once to add it to your list, or link same-colored Sharestones and pairs of Warp Plates for dedicated point-to-point teleporters."
+	]
+	quest.1000000000000609.title: "Warp Stone"
+	quest.1000000000000609.quest_subtitle: "Pocket recall to any waystone"
+	quest.1000000000000609.quest_desc: [
+		"Hold right-click with a Warp Stone to warp back to any activated Waystone from anywhere in the world; it recharges on a cooldown."
+		"Early on, single-use Warp Scrolls, Return Scrolls, and Bound Scrolls offer cheaper one-shot recall."
+	]
+	task.1000000000000610.title: "Any Elevator"
+	quest.100000000000060D.title: "OpenBlocks Elevators"
+	quest.100000000000060D.quest_subtitle: "Instant vertical floor travel"
+	quest.100000000000060D.quest_desc: [
+		"Stack Elevator blocks vertically between floors of your base or mineshaft — jump to go up, sneak to go down."
+		"Any dye color works, and right-clicking an Elevator with almost any solid block camouflages it to match your floor."
+	]
+	quest.1000000000000611.title: "Tempad"
+	quest.1000000000000611.quest_subtitle: "Walkable Timedoors \\& Chronon power"
+	quest.1000000000000611.quest_desc: [
+		"Save coordinates with Location Cards or a Chronomark and open walkable Timedoors to saved spots or other players — even across dimensions."
+		"Dungeon Tempad loot is disabled in this pack, so craft yours directly. Keep it charged with a Chronon Generator, Chronometer, or Metronome, and equip it in a Curios belt or bracelet slot."
+	]
+	quest.1000000000000615.title: "Nature's Compass"
+	quest.1000000000000615.quest_subtitle: "Locate any modded biome"
+	quest.1000000000000615.quest_desc: [
+		"Right-click to pick any biome from Terralith, Oh The Biomes We've Gone, Regions Unexplored, BetterNether, or BetterEnd and follow the needle straight there."
+	]
+	quest.1000000000000619.title: "Explorer's Compass"
+	quest.1000000000000619.quest_subtitle: "Locate dungeons \\& structures"
+	quest.1000000000000619.quest_desc: [
+		"Search for vanilla and modded structures by name and follow the pointer to the nearest matching landmark."
+		"Tip: stand inside any structure and run /wits in chat to see its exact structure ID."
+	]
+	task.1000000000000620.title: "Any Sleeping Bag"
+	quest.100000000000061D.title: "Comforts: Sleeping Bags"
+	quest.100000000000061D.quest_subtitle: "Camp anywhere without moving spawn"
+	quest.100000000000061D.quest_desc: [
+		"Sleeping Bags let you pass the night in the field without overwriting your home bed respawn point."
+		"Want to skip daytime into night instead? Craft a Hammock and hang it between two Rope and Nail anchors. In multiplayer, only 50 percent of online players need to sleep."
+	]
+	task.1000000000000624.title: "Any Construction Stick"
+	quest.1000000000000621.title: "Construction Sticks"
+	quest.1000000000000621.quest_subtitle: "Extend walls \\& floors in one click"
+	quest.1000000000000621.quest_desc: [
+		"Right-click a face to extend matching blocks outward in lines, walls, or floors (Wood through Netherite tiers)."
+		"Attach Templates like Angel, Replacement, Destruction, Unbreakable, or Battery — and link a stick inside an AE2 Wireless Access Point (Applied Construction Sticks) to build directly from your ME network."
+	]
+	task.1000000000000628.title: "Any Building Gadget"
+	quest.1000000000000625.title: "Building Gadgets"
+	quest.1000000000000625.quest_subtitle: "Copy-paste, exchange \\& clear terrain"
+	quest.1000000000000625.quest_desc: [
+		"Five FE-powered tools for fast base building: Building, Exchanging, Copy-Paste, Cut-Paste, and Destruction Gadgets, plus a Template Manager to save and share blueprints."
+		"Remember to keep them charged via a Charging Station or wireless Flux Controller."
+	]
+	task.100000000000062C.title: "Any Mining Gadget"
+	quest.1000000000000629.title: "Mining Gadgets"
+	quest.1000000000000629.quest_subtitle: "Upgradable FE laser excavator"
+	quest.1000000000000629.quest_desc: [
+		"Craft a Mining Gadget (MK1, MK2, or MK3) and slot modules at a Modification Table: 3x3 mining, Silk Touch, Fortune I-III, Magnet, Freezing, Void Junk, Range, Efficiency, and Light Placer."
+	]
+	quest.100000000000062D.title: "Tape Measure"
+	quest.100000000000062D.quest_subtitle: "Measure rooms \\& multiblocks"
+	quest.100000000000062D.quest_desc: [
+		"Right-click two blocks with the Tape Measure to read exact X, Y, Z dimensions and block volume before laying out factory floors or multiblocks."
+	]
+	quest.1000000000000631.title: "Multibuilder Tool"
+	quest.1000000000000631.quest_subtitle: "Place multiblocks in one click"
+	quest.1000000000000631.quest_desc: [
+		"Select a multiblock structure in the Multibuilder Tool GUI and place the entire structure in one click using blocks from its internal inventory — or pull and request missing pieces via an AE2 Wireless Terminal."
+		"Hold F on a structure you built to dismantle it cleanly back into storage."
+	]
+	quest.1000000000000635.title: "Pipe Connector"
+	quest.1000000000000635.quest_subtitle: "Auto-route pipe \\& cable runs"
+	quest.1000000000000635.quest_desc: [
+		"Hold a pipe or cable item in your off-hand, Sneak + Right-Click a start and end block with the Pipe Connector, and Sneak + Scroll to adjust depth."
+		"It previews and lays the full pipe path cleanly around walls and floors."
+	]
+	quest.1000000000000639.title: "Crystalix Wand \\& Glass"
+	quest.1000000000000639.quest_subtitle: "Tunable color \\& pass-through glass"
+	quest.1000000000000639.quest_desc: [
+		"Craft Crystalix Glass (Clear, Bordered, or Regular) and use the Crystalix Wand to configure color, lighting, dark/light-blocking, player/mob pass-through, and redstone conduction across placed glass."
+	]
+	task.1000000000000640.title: "Any Glassential Utility Glass"
+	quest.100000000000063D.title: "Glassential Utility Glass"
+	quest.100000000000063D.quest_subtitle: "Ethereal, dark \\& redstone glass"
+	quest.100000000000063D.quest_desc: [
+		"Functional glass for farms and secret doors: Ethereal lets players walk through while blocking mobs, Reverse Ethereal flips it, Tinted Ethereal blocks light for mob rooms, and Luminous or Redstone Glass adds clean utility."
+	]
+	task.1000000000000644.title: "Laser Source or Fence Source"
+	quest.1000000000000641.title: "Laser Bridges \\& Doors"
+	quest.1000000000000641.quest_subtitle: "Redstone-powered laser walkways"
+	quest.1000000000000641.quest_desc: [
+		"Power a Laser Source or Laser Fence Source with redstone to project a retractable bridge or security door; beam length scales with redstone signal strength."
+		"Crafted from iron ingots, glass, and an end crystal — check JEI for the exact grid."
+	]
+	quest.1000000000000645.title: "Packing Tape"
+	quest.1000000000000645.quest_subtitle: "Move filled chests intact"
+	quest.1000000000000645.quest_desc: [
+		"Keep paper in your inventory and right-click a chest or machine container with Packing Tape to box it up with its contents intact."
+		"Place the Packaged Block down anywhere to unpack it."
+	]
+	task.100000000000064C.title: "Any Trash Can"
+	quest.1000000000000649.title: "Trash Cans"
+	quest.1000000000000649.quest_subtitle: "Void items, fluids \\& excess FE"
+	quest.1000000000000649.quest_desc: [
+		"Dispose of cobble, unwanted fluid byproducts, or excess FE power safely using Item, Liquid, Energy, or Ultimate Trash Cans."
+		"Each can includes whitelist/blacklist filtering and rate controls."
+	]
+	quest.100000000000064D.title: "Dimensional Chest"
+	quest.100000000000064D.quest_subtitle: "Color-linked cross-dimension storage"
+	quest.100000000000064D.quest_desc: [
+		"Share an inventory across any distance and dimension using color-coded frequencies."
+		"Link a Dimensional Tablet to reach that same chest remotely from your hand."
+	]
+	quest.1000000000000651.title: "Dimensional Tank"
+	quest.1000000000000651.quest_subtitle: "Cross-dimension fluid transport"
+	quest.1000000000000651.quest_desc: [
+		"Pipe Nether lava, water, steam, or oil products into a Dimensional Tank and pull them out anywhere in the Overworld or End on the matching frequency."
+	]
+	quest.1000000000000655.title: "Tool Belt"
+	quest.1000000000000655.quest_subtitle: "Radial hot-swap for tools \\& weapons"
+	quest.1000000000000655.quest_desc: [
+		"Wear a Tool Belt to free up hotbar slots and open a quick radial swap wheel (check Key Binds for Tool Belt's Swap Tool key)."
+		"Combine the belt with Belt Pouches in an anvil to expand it up to 9 slots."
+	]
+	quest.1000000000000659.title: "Simple Conveyor Belts"
+	quest.1000000000000659.quest_subtitle: "Lag-light belts with smart filters"
+	quest.1000000000000659.quest_desc: [
+		"Click two inventories with a Conveyor Belt to automatically attach Conveyor Item Chutes and span a belt between them (use Conveyor Supports for bends)."
+		"Right-click a chute with any item — or an FTB Smart Filter — to filter what it extracts."
+	]
+	quest.100000000000065D.title: "TrashSlot \\& Quick Pack"
+	quest.100000000000065D.quest_subtitle: "In-inventory trash \\& bundle packing"
+	quest.100000000000065D.quest_desc: [
+		"TrashSlot places a built-in trash slot right inside your inventory screen (even saving the last trashed item if you misclick; check Controls to toggle it)."
+		"Quick Pack makes packing and unpacking bundles effortless right inside inventory grids."
+	]
+	quest.1000000000000660.title: "Charging Station"
+	quest.1000000000000660.quest_subtitle: "Early-game fuel-to-FE charger"
+	quest.1000000000000660.quest_desc: [
+		"Burn coal, charcoal, or wood to charge Building Gadgets, Mining Gadgets, and FE tools before your main power grid is online."
+	]
+	quest.1000000000000664.title: "Flux Plug \\& Point"
+	quest.1000000000000664.quest_subtitle: "Lossless wireless FE networks"
+	quest.1000000000000664.quest_desc: [
+		"Make Flux Dust by dropping redstone below a block of obsidian over bedrock and left-clicking the obsidian (check JEI for full details)."
+		"Attach a Flux Plug to your generators and Flux Points to machines for unlimited, lossless wireless FE across dimensions."
+	]
+	quest.1000000000000669.title: "Flux Controller"
+	quest.1000000000000669.quest_subtitle: "Wireless inventory \\& Curios charging"
+	quest.1000000000000669.quest_desc: [
+		"Place one Flux Controller on your network to enable wireless charging for your hotbar, armor, Curios, Mining Gadgets, and Building Gadgets anywhere in any dimension."
+	]
+	quest.100000000000066D.title: "Demagnetizer"
+	quest.100000000000066D.quest_subtitle: "Keep magnets from ruining setups"
+	quest.100000000000066D.quest_desc: [
+		"Place a Demagnetizer near in-world crafting drops, Create belts, or mob farms to prevent player magnets from pulling items inside its configurable box."
+		"Toggle the range outline in its GUI, or apply a redstone signal to disable it."
+	]
+	task.1000000000000674.title: "Any Microchip"
+	quest.1000000000000671.title: "Little Big Redstone"
+	quest.1000000000000671.quest_subtitle: "Full logic circuits in one block"
+	quest.1000000000000671.quest_desc: [
+		"Pack logic gates, timers, pulses, comparators, and latches inside a single Microchip block using a Logic Array, and save or copy designs onto Floppy Disks."
+		"Check JEI or its built-in GuideME manual for every logic component."
+	]
+	task.1000000000000678.title: "Any Botany Pot"
+	quest.1000000000000675.title: "Botany Pots \\& Trees"
+	quest.1000000000000675.quest_subtitle: "Zero-lag single-block crop \\& tree farms"
+	quest.1000000000000675.quest_desc: [
+		"Grow vanilla and modded crops, flowers, and even full trees (Botany Trees is installed) inside a single decorative pot."
+		"Upgrade to a Hopper Botany Pot above a chest or drawer to harvest and replant automatically with minimal server tick cost."
+	]
+	task.100000000000067C.title: "Any Magnum Torch"
+	quest.1000000000000679.title: "Magnum Torches"
+	quest.1000000000000679.quest_subtitle: "Chunk-scale spawn protection"
+	quest.1000000000000679.quest_desc: [
+		"Block natural mob spawns around your base without littering torches everywhere: Diamond blocks hostile monsters (4x2 chunks), Emerald blocks passive/ambient animals (8x4 chunks), and Amethyst blocks aquatic/cave creatures (4x2 chunks)."
+		"Hold Shift over any Magnum Torch in your inventory to inspect its exact bounds."
+	]
+	task.1000000000000681.title: "Any Animal Pen"
+	quest.100000000000067D.title: "Animal Pens \\& Cages"
+	quest.100000000000067D.quest_subtitle: "Lag-free livestock in a single block"
+	quest.100000000000067D.quest_desc: [
+		"Right-click animals with an Animal Cage (Aquatic Jar for fish/axolotls, Avian Net for bees/birds) and place them inside an Animal Pen, Aquarium, or Aviary."
+		"Breed, shear, milk, and gather drops from one block without AI pathing lag."
+	]
+	quest.1000000000000682.title: "Mob Masher \\& Fans"
+	quest.1000000000000682.quest_subtitle: "Automated player-kill mob farming"
+	quest.1000000000000682.quest_desc: [
+		"The Mob Masher counts as a player kill so mobs drop XP and rare loot, and accepts Sharpness, Looting, Beheading, Fire, Smite, and Bane upgrades."
+		"Pair with Mob Fans (plus Width/Height/Speed upgrades) and Dreadful Dirt from GM Chicken Feed to build compact mob farms."
+	]
+	quest.1000000000000686.title: "Absorption Hopper \\& XP"
+	quest.1000000000000686.quest_subtitle: "Vacuum drops \\& fluid XP"
+	quest.1000000000000686.quest_desc: [
+		"Vacuums items and XP orbs through solid walls in a configurable range, pushing items into adjacent storage and liquid XP into a Singularity Tank."
+		"Tap liquid XP out with an XP Tap, or freeze it into Solid XP with an XP Solidifier. Use a Mob Swab + Nutritious/GM Chicken Feed to target specific mobs."
+	]
+	quest.100000000000068A.title: "Target Dummy"
+	quest.100000000000068A.quest_subtitle: "Test DPS, firearms \\& spell builds"
+	quest.100000000000068A.quest_desc: [
+		"Place a Target Dummy to see exact per-hit damage and DPS numbers — dress it in armor or mob heads to benchmark TaCZ firearms, Point Blank guns, Iron's Spells, and Apotheosis builds."
+	]
+	quest.100000000000068E.title: "Gateways to Eternity"
+	quest.100000000000068E.quest_subtitle: "Summon timed mob wave arenas"
+	quest.100000000000068E.quest_desc: [
+		"Craft a Gate Pearl (Blaze, Enderman, Slime, Overworldian Nights, Hellish Fortress, and more) and right-click open ground to summon timed monster waves."
+		"Clear every wave before the timer expires or mobs wander too far to claim concentrated Gateway rewards."
+	]
+	quest.1000000000000692.title: "Spice of Life: Food Book"
+	quest.1000000000000692.quest_subtitle: "Earn +10 bonus hearts from food variety"
+	quest.1000000000000692.quest_desc: [
+		"Eating unique foods permanently raises your max health: gain +2 hearts at 5, 10, 15, 20, and 25 unique foods (+10 bonus hearts total)."
+		"Craft the Food Book to track what you have already eaten, while AppleSkin displays hunger and saturation values on every food tooltip."
+	]
+	task.1000000000000699.title: "Any Artifact"
+	quest.1000000000000696.title: "Artifacts Trinkets"
+	quest.1000000000000696.quest_subtitle: "Explore campsites \\& mimics for relics"
+	quest.1000000000000696.quest_desc: [
+		"Artifacts cannot be crafted — hunt underground campsites, Mimics, and dungeon chests for Curios relics granting double jumps, night vision, sprint speed, water walking, and more."
+	]
+	quest.100000000000069A.title: "ParCool Parkour"
+	quest.100000000000069A.quest_subtitle: "Vault, wall-run, dodge \\& zip-line"
+	quest.100000000000069A.quest_desc: [
+		"ParCool adds parkour moves like vaulting, wall-running, breakfalls, dodging (Left Alt pack default), and crawling, plus craftable Zipline Ropes and Grappling Hooks."
+		"Craft the ParCool Guide or open ParCool's settings menu to enable or tweak individual moves."
+	]
+	quest.100000000000069E.title: "Death Ghost, Elytra \\& Cosmetics"
+	quest.100000000000069E.quest_subtitle: "One-click death recovery \\& Curios armor"
+	quest.100000000000069E.quest_desc: [
+		"Graveless leaves a ghost holding your items at your death spot along with a Spirit Compass — right-click the ghost for a clean one-click restore."
+		"Elytra Slot lets you wear an Elytra in your Curios Back slot alongside a chestplate, and Cosmetic Armor Reworked lets you display any armor look over your real gear."
+	]
+	quest.10000000000006A1.title: "FTB Ultimine \\& Harvest with Ease"
+	quest.10000000000006A1.quest_subtitle: "Vein-mine \\& right-click crop harvest"
+	quest.10000000000006A1.quest_desc: [
+		"Hold Tab (pack default) while mining to vein-mine ore veins, fell trees, or dig tunnels; Sneak + Scroll while holding Tab to switch Ultimine shapes (also works with Create tools)."
+		"Right-click mature crops with Harvest with Ease to harvest and replant automatically."
+	]
+	quest.10000000000006A4.title: "FTB Chunks, Essentials, Lootr \\& WITS"
+	quest.10000000000006A4.quest_subtitle: "Claims, /home commands \\& shared chests"
+	quest.10000000000006A4.quest_desc: [
+		"Press F8 to open FTB Chunks and claim land (Shift-Click claimed chunks to force-load). FTB Essentials provides /sethome, /home, /back, /tpa, and /rtp commands."
+		"Golden Lootr chests give every player their own private loot roll — leave them intact for friends. Run /wits inside any ruin to see its structure ID."
+	]
+	quest.10000000000006A7.title: "Crafting, Inventory \\& Bridging QoL"
+	quest.10000000000006A7.quest_subtitle: "Smart inventory \\& building helpers"
+	quest.10000000000006A7.quest_desc: [
+		"Visual Workbench keeps items on your crafting table; Polymorph resolves conflicting recipes; Crafting Tweaks adds rotate/balance/clear buttons."
+		"Mouse Tweaks + Inventory Essentials handle drag/scroll moving, hotbar tool/block auto-refill, and Space+Click armor swaps. Clean Swing Through Grass, FuelGoesHere, Fast Item Frames, and Bridging Mod work passively."
+	]
+	quest.10000000000006AA.title: "Sound Muffler, Maps \\& Overlays"
+	quest.10000000000006AA.quest_subtitle: "Mute noisy machines \\& view light levels"
+	quest.10000000000006AA.quest_desc: [
+		"Click the Extreme Sound Muffler icon in your inventory to mute loud generators, portals, or guns globally or by radius."
+		"More Overlays toggles spawn light levels (F7) and highlights JEI searches inside chests (note: chunk borders default F9 may overlap Ars Nouveau — check Controls). Xaero's World Map (M), Waypoints (F10), and Another Config Manager complete your HUD toolkit."
+	]
+	chapter_group.1000000000000010.title: "Bastion Zero"
+	chapter_group.2000000000000010.title: "Act I: The Repair"
+	chapter_group.2000000000000020.title: "Act II: Dominion"
+	chapter_group.2000000000000030.title: "Act III: The Ark"
+	chapter_group.1000000000000011.title: "Science \\& Industry"
+	chapter_group.2000000000000040.title: "Arcane \\& Forbidden"
+	chapter_group.2000000000000050.title: "Arsenal, Bosses \\& Worlds"
+	chapter_group.2000000000000060.title: "Fracture Powers"
+	chapter_group.2000000000000070.title: "Lore Codex \\& Museum"
+	reward_table.2000000000000900.title: "Fracture Supply Bag"
+	reward_table.2000000000000950.title: "Fracture Mastery Cache"
+	chapter.2000000000001000.title: "Ch 1: Fallen Metropolis"
+	chapter.2000000000001000.chapter_subtitle: "Tiers 0-1: Bastion Zero, Iron, Gold \\& Emerald"
+	quest.2000000000001001.title: "Arrival at Bastion Zero"
+	quest.2000000000001001.quest_subtitle: "The Ruined Crossroads"
+	quest.2000000000001001.quest_desc: [
+		"Seven realities slammed together here. Bastion Zero's 96-block safe-zone keeps hostiles out while you scavenge the surrounding Lost Cities and medieval towns."
+		"Speak to Commander Vance, Archivist Lyra, Warden Kael, and Dr. Aris Solis. Six Reality Keystones are needed to repair the Shattered Rift Anchor."
+	]
+	quest.2000000000001005.title: "Brass \\& Kinetic Salvage"
+	quest.2000000000001005.quest_subtitle: "Create + Steam prep"
+	quest.2000000000001005.quest_desc: [
+		"Armageddon's Keepers pin denser metals into inert slag. Use Create's Andesite Alloy and Brass alongside Modern Industrialization's Steam Age to break the first seal."
+	]
+	quest.200000000000100A.title: "Forge the Iron Remote"
+	quest.200000000000100A.quest_subtitle: "Cross-mod summoner"
+	quest.200000000000100A.quest_desc: [
+		"Craft Armageddon's Iron Remote using Create Andesite, Brass, and Copper. Summon The Iron Colossus on open ground away from Bastion Zero."
+	]
+	quest.200000000000100D.title: "The Iron Keeper"
+	quest.200000000000100D.quest_subtitle: "Unlocks Iron \\& Outer Lost Cities"
+	quest.200000000000100D.quest_desc: [
+		"Defeat The Iron Colossus! Breaking the Iron Seal unlocks Iron gear, TaCZ firearms, Marvel's Suit Table, and the Outer Lost Cities dimension."
+	]
+	quest.2000000000001012.title: "Outer Metropolis"
+	quest.2000000000001012.quest_subtitle: "Enter lostcities:lostcity"
+	quest.2000000000001012.quest_desc: [
+		"The Outer Lost Cities dimension is now unlocked. Scavenge skyscrapers for tactical loot, early Marvel components, and Create/MI scrap."
+	]
+	quest.2000000000001016.title: "The Gold Keeper"
+	quest.2000000000001016.quest_subtitle: "Strange Coin -> Goblin Lord"
+	quest.2000000000001016.quest_desc: [
+		"Craft a Strange Coin and defeat The Goblin Lord to unlock Gold, Ars Nouveau Novice spellcraft, and Apotheosis Frontier tier."
+	]
+	quest.200000000000101B.title: "The Emerald Totem"
+	quest.200000000000101B.quest_subtitle: "Ars Source + MI Steel"
+	quest.200000000000101B.quest_desc: [
+		"Combine MI Steel Plates, Ars Nouveau Source Gems, Colossal Iron, and the Iron Colossus Relic (kept) to craft the Emerald Totem."
+	]
+	quest.200000000000101E.title: "Arion, Emerald Keeper"
+	quest.200000000000101E.quest_subtitle: "Unlocks Emerald \\& The Verdant Veil"
+	quest.200000000000101E.quest_desc: [
+		"Slay Arion, Tyrant of the Emerald Wrath! His defeat unlocks Emerald gear and shatters the portal seal to The Twilight Forest."
+	]
+	chapter.2000000000001022.title: "Ch 2: The Verdant Veil"
+	chapter.2000000000001022.chapter_subtitle: "Tier 2: Twilight Forest, Dragons \\& Eldorath"
+	quest.2000000000001023.title: "Into the Verdant Veil"
+	quest.2000000000001023.quest_subtitle: "Enter The Twilight Forest"
+	quest.2000000000001023.quest_desc: [
+		"Build a standard Twilight Forest portal and step inside. The Emerald Seal has fallen, granting access to Twilight dungeons and Spellbooks of Twilight."
+	]
+	quest.2000000000001027.title: "Twilight Lich"
+	quest.2000000000001027.quest_subtitle: "Required for Builder Stone"
+	quest.2000000000001027.quest_desc: [
+		"Progress through the Naga to slay the Twilight Lich. His trophy is an essential catalyst for Eldorath's Builder Stone."
+	]
+	quest.200000000000102B.title: "Ruler of the Land"
+	quest.200000000000102B.quest_subtitle: "Twilight Endgame Trophy"
+	quest.200000000000102B.quest_desc: [
+		"Conquer the Hydra, Ur-Ghast, Snow Queen, and climb to the Final Castle plateau to defeat the Ruler of the Land."
+	]
+	quest.200000000000102F.title: "Frozen \\& Storm Wyrms"
+	quest.200000000000102F.quest_subtitle: "Ice \\& Lightning Dragon Hearts"
+	quest.200000000000102F.quest_desc: [
+		"Hunt Ice Dragons in frozen peaks (>1,500 blocks from Bastion Zero) and Lightning Dragons on storm ridges. Fire Dragons await in The Nether."
+	]
+	quest.2000000000001034.title: "Keystone II: Verdant Crown"
+	quest.2000000000001034.quest_subtitle: "2/6 Anchor Keystones"
+	quest.2000000000001034.quest_desc: [
+		"Fuse all three Dragon Hearts, the Twilight Ruler Trophy, Ars Wilden Tribute, Aquamirae Abyssal Amethyst, and Mowzie's Wrought Axe into Keystone II."
+	]
+	quest.2000000000001038.title: "Craft the Builder Stone"
+	quest.2000000000001038.quest_subtitle: "Twilight + Ars + MI + Dragonbone"
+	quest.2000000000001038.quest_desc: [
+		"Combine the Twilight Lich Trophy, Ars Source Gem Block, MI Steel Machine Casing, Create Precision Mechanism, Ice \\& Fire Dragonbone, and Arion's Relic (kept)."
+	]
+	quest.200000000000103B.title: "Eldorath, Overworld Conqueror"
+	quest.200000000000103B.quest_subtitle: "Unlocks Diamond, Nether \\& Collision #1"
+	quest.200000000000103B.quest_desc: [
+		"Defeat Eldorath the Ancient Builder! This breaks the Nether Seal, unlocks Diamond gear, and triggers Reality Collision #1."
+	]
+	chapter.200000000000103F.title: "Ch 3: The Scorched Crucible"
+	chapter.200000000000103F.chapter_subtitle: "Tier 3: The Nether, Fire Dragons, Oil \\& Blood"
+	quest.2000000000001040.title: "The Scorched Crucible"
+	quest.2000000000001040.quest_subtitle: "Enter The Nether"
+	quest.2000000000001040.quest_desc: [
+		"With Eldorath defeated, step through into the Amplified Nether. Beware: Ice \\& Fire Fire Dragons and TaCZ Armed Piglins roam these volcanic depths."
+	]
+	quest.2000000000001044.title: "Nether Gauntlet"
+	quest.2000000000001044.quest_subtitle: "BOMD Blazing Eye"
+	quest.2000000000001044.quest_desc: [
+		"Locate and defeat the Nether Gauntlet from Bosses of Mass Destruction to claim a Blazing Eye."
+	]
+	quest.2000000000001048.title: "Blood \\& Arcanus"
+	quest.2000000000001048.quest_subtitle: "Neo Vitae + Forbidden \\& Arcanus"
+	quest.2000000000001048.quest_desc: [
+		"Build a Neo Vitae Blood Altar up to an Apprentice Blood Orb and gather Forbidden \\& Arcanus Mundabitur Dust for Hephaestus rituals."
+	]
+	quest.200000000000104D.title: "Fiery Wither Skull"
+	quest.200000000000104D.quest_subtitle: "Cross-mod Netherite Summoner"
+	quest.200000000000104D.quest_desc: [
+		"Bind a Blazing Eye, Blood Orb, Mundabitur Dust, Twilight Fiery Ingot, and Eldorath's Relic (kept) to summon Zoranth, the Forgotten One."
+	]
+	quest.2000000000001050.title: "Zoranth, Netherite Keeper"
+	quest.2000000000001050.quest_subtitle: "Unlocks Netherite, Deeper Down \\& Otherside"
+	quest.2000000000001050.quest_desc: [
+		"Defeat Zoranth, the Forgotten One! Netherite gear unlocks alongside Spectrum's Deeper Down and Deeper \\& Darker's Otherside."
+	]
+	quest.2000000000001054.title: "Keystone III: Crucible Seal"
+	quest.2000000000001054.quest_subtitle: "3/6 Anchor Keystones"
+	quest.2000000000001054.quest_desc: [
+		"Combine Zoranth's Relic (kept), a Blazing Eye, Mundabitur Dust, Neo Vitae Master Blood Orb, and Iron's Spells Legendary Ink \\& Cinder Essence."
+	]
+	chapter.2000000000001058.title: "Ch 4: The Chromatic Abyss"
+	chapter.2000000000001058.chapter_subtitle: "Tier 4: Spectrum, Otherside, Qliphoth \\& Digital Storage"
+	quest.2000000000001059.title: "Spectrum: Deeper Down"
+	quest.2000000000001059.quest_subtitle: "Enter spectrum:deeper_down"
+	quest.2000000000001059.quest_desc: [
+		"Awaken Spectrum's amethyst/citrine/topaz pedestal progression and descend into Deeper Down for Shimmerstone, Onyx, and Midnight Aberrations."
+	]
+	quest.200000000000105D.title: "The Otherside"
+	quest.200000000000105D.quest_subtitle: "Slay Warden -> deeperdarker:otherside"
+	quest.200000000000105D.quest_desc: [
+		"Conquer Luki's Ancient Cities, slay The Warden for a Heart of the Deep, and open the portal to Deeper and Darker's Otherside."
+	]
+	quest.2000000000001061.title: "Digital Storage Gate"
+	quest.2000000000001061.quest_subtitle: "AE2 or Refined Storage Controller"
+	quest.2000000000001061.quest_desc: [
+		"Both AE2 and Refined Storage Controllers require MI Electronic Circuits, Reinforced Echo Shards, and Elvenite (or pick your network once Elvenite drops)."
+	]
+	quest.2000000000001065.title: "Sci-Fi Firearms"
+	quest.2000000000001065.quest_subtitle: "Voltex Nanites -> Point Blank"
+	quest.2000000000001065.quest_desc: [
+		"Combine MI Electronic Circuits, Voltex Carbon Composite, IF Plastic, and a TaCZ Gunsmith Table to unlock Vic's Point Blank Gun Printer."
+	]
+	quest.2000000000001069.title: "Qliphoth Awakening"
+	quest.2000000000001069.quest_subtitle: "Malkuth, Chesed, Geburah"
+	quest.2000000000001069.quest_desc: [
+		"Hunt down the Qliphoth Awakening bosses to secure a Fire and Ice Core and Justice Core."
+	]
+	quest.200000000000106E.title: "Titan's Insignia"
+	quest.200000000000106E.quest_subtitle: "Summon The Elvenite Paladin"
+	quest.200000000000106E.quest_desc: [
+		"Craft Titan's Insignia from Reinforced Echo Shards, MI Electronic Circuits, Qliphoth Fire \\& Ice Core, Spectrum Shimmerstone/Onyx, and Zoranth's Relic (kept)."
+	]
+	quest.2000000000001071.title: "The Elvenite Keeper"
+	quest.2000000000001071.quest_subtitle: "Unlocks Elvenite \\& The End"
+	quest.2000000000001071.quest_desc: [
+		"Defeat The Elvenite Paladin! Unlocks Elvenite gear and grants passage to The End once you craft Empowered Eyes of Fracture."
+	]
+	quest.2000000000001075.title: "Keystones I \\& IV"
+	quest.2000000000001075.quest_subtitle: "Bastion Core + Chromatic Prism"
+	quest.2000000000001075.quest_desc: [
+		"With Point Blank unlocked and Qliphoth + Spectrum conquered, craft both Keystone I: Bastion Core and Keystone IV: Chromatic Prism."
+	]
+	quest.200000000000107A.title: "Empowered Eye of Fracture"
+	quest.200000000000107A.quest_subtitle: "Open the End Portal"
+	quest.200000000000107A.quest_desc: [
+		"Infuse Ender Eyes with Onyx, Reinforced Echo Shards, Elvenite, and Electronic Circuits to activate the Stronghold End Portal."
+	]
+	chapter.200000000000107D.title: "Ch 5: The Astral Shatter"
+	chapter.200000000000107D.chapter_subtitle: "Tier 5 Climax: The End, Vaedric \\& The Anchor"
+	quest.200000000000107E.title: "The Astral Shatter"
+	quest.200000000000107E.quest_subtitle: "Enter The End"
+	quest.200000000000107E.quest_desc: [
+		"Step into Nullscape \\& BetterEnd's shattered End islands. Defeating the Ender Dragon triggers Reality Collision #2."
+	]
+	quest.2000000000001083.title: "Obsidilith \\& End Alloys"
+	quest.2000000000001083.quest_subtitle: "BOMD + BetterEnd Aeternium"
+	quest.2000000000001083.quest_desc: [
+		"Defeat BOMD's Obsidilith for an Obsidian Heart and refine BetterEnd Aeternium Ingots."
+	]
+	quest.2000000000001088.title: "Polonium \\& Black Holes"
+	quest.2000000000001088.quest_subtitle: "Mekanism + Oritech + Cataclysm"
+	quest.2000000000001088.quest_desc: [
+		"Push Mekanism to Polonium Pellets, Oritech to Energite \\& Black Hole Blocks, and raid Cataclysm for Ignitium and Cursium."
+	]
+	quest.200000000000108E.title: "Vaedric, Voiderite Keeper"
+	quest.200000000000108E.quest_subtitle: "Wanderer's Fallen Shard"
+	quest.200000000000108E.quest_desc: [
+		"Craft Wanderer's Fallen Shard and slay Vaedric, the Fallen Wanderer in The End to unlock Voiderite."
+	]
+	quest.2000000000001093.title: "Keystones V \\& VI"
+	quest.2000000000001093.quest_subtitle: "All 6 Keystones Complete"
+	quest.2000000000001093.quest_desc: [
+		"Forge Keystone V: Singularity Heart and Keystone VI: Apex Catalyst (using Cataclysm, Marvel Vibranium/Adamantium, and Vaedric's Relic)."
+	]
+	quest.2000000000001098.title: "The Leyline Anchor Core"
+	quest.2000000000001098.quest_subtitle: "Ready to repair the Fracture?"
+	quest.2000000000001098.quest_desc: [
+		"Combine all Six Reality Keystones with MI Digital Circuits and Aeternium into the Leyline Anchor Core, then forge The Key of Doom."
+	]
+	quest.200000000000109C.title: "[ACT I CLIMAX] The Convergence Breach"
+	quest.200000000000109C.quest_subtitle: "Squad Recommended — Ignite the Anchor"
+	quest.200000000000109C.quest_desc: [
+		"Craft the Convergence Breach Gate Pearl from the Leyline Anchor Core + Key of Doom and activate it in a clear arena!"
+		"WARNING: Repairing the Anchor does not go as planned..."
+	]
+	chapter.20000000000010A2.title: "Ch 6: Hardmode \\& Starlight"
+	chapter.20000000000010A2.chapter_subtitle: "Act II Revealed — The Calamities \\& First Six Seals"
+	quest.20000000000010A3.title: "The Hardmode Reckoning"
+	quest.20000000000010A3.quest_subtitle: "Sigil of Calamity"
+	quest.20000000000010A3.quest_desc: [
+		"The Anchor shattered instead of healing the world. Armageddon Hardmode is loose — we cannot mend a dying core, so we must dominate it long enough to build an Ark."
+		"Craft the Sigil of Calamity and break The Calamities (Famine, Chaos, Discord)."
+	]
+	quest.20000000000010A9.title: "The Starlight Frontier"
+	quest.20000000000010A9.quest_subtitle: "Enter eternal_starlight:starlight"
+	quest.20000000000010A9.quest_desc: [
+		"Slaying The Calamities tore open Eternal Starlight. Step into the astral realm and harvest Aethersent Ingots."
+	]
+	quest.20000000000010AE.title: "Fracture Seals I-III"
+	quest.20000000000010AE.quest_subtitle: "Iron, Gold, Emerald"
+	quest.20000000000010AE.quest_desc: [
+		"Begin forging the Twelve Fracture Seals using Overworld/Twilight relics (kept as catalysts) and high-tier materials."
+	]
+	quest.20000000000010B4.title: "Fracture Seals IV-VI"
+	quest.20000000000010B4.quest_subtitle: "Diamond, Netherite, Elvenite"
+	quest.20000000000010B4.quest_desc: [
+		"Bind Dragonsteel, Archmage Blood Orbs, Spectrum Bedrock Dust, and Iron's Eldritch Manuscripts into Seals IV-VI."
+	]
+	chapter.20000000000010BA.title: "Ch 7: Blood, Zenith \\& The Crown"
+	chapter.20000000000010BA.chapter_subtitle: "Tier 7 Climax — Sanghor, Zoranth Zenith, Nyxaris"
+	quest.20000000000010BB.title: "Sanghor, Lord of Blood"
+	quest.20000000000010BB.quest_subtitle: "Unlocks Bloody Tier \\& Conservatory"
+	quest.20000000000010BB.quest_desc: [
+		"Craft the Cocoon of Blood and defeat Sanghor, Lord of Blood to unlock Spectrum's Conservatory."
+	]
+	quest.20000000000010C0.title: "Zoranth, Newborn of Zenith"
+	quest.20000000000010C0.quest_subtitle: "The Sun Emblem"
+	quest.20000000000010C0.quest_desc: [
+		"Craft The Sun Emblem and defeat the Sun Keeper to unlock Helionite."
+	]
+	quest.20000000000010C5.title: "Black Holes \\& Starlight Cores"
+	quest.20000000000010C5.quest_subtitle: "Singulo + CelesTech"
+	quest.20000000000010C5.quest_desc: [
+		"Hunt Singulo's Androids/Echo Sentinel for an Awakening Echo Core and build CelesTech's Nebula Core."
+	]
+	quest.20000000000010CA.title: "Nyxaris, Veil of Oblivion"
+	quest.20000000000010CA.quest_subtitle: "The Shadow Keeper"
+	quest.20000000000010CA.quest_desc: [
+		"Craft The Corrupted Tear and defeat Nyxaris, the final Hardmode Keeper."
+	]
+	quest.20000000000010CF.title: "Fracture Seals VII-XII"
+	quest.20000000000010CF.quest_subtitle: "Complete all 12 Dominion Seals"
+	quest.20000000000010CF.quest_desc: [
+		"Forge the remaining six Fracture Seals (Voiderite, Doom, Calamity, Blood, Zenith, Oblivion)."
+	]
+	quest.20000000000010D8.title: "Dormant Sovereign's Crown"
+	quest.20000000000010D8.quest_subtitle: "Bind the Seals"
+	quest.20000000000010D8.quest_desc: [
+		"Bind the Fracture Seals with Forbidden \\& Arcanus's Eternal Stella and Seal of Cataclysm into the Dormant Sovereign's Crown."
+	]
+	quest.20000000000010DB.title: "[ACT II CLIMAX] Gauntlet of Rupture"
+	quest.20000000000010DB.quest_subtitle: "Squad Recommended — Awaken the Crown"
+	quest.20000000000010DB.quest_desc: [
+		"Craft the Gauntlet of Rupture Gate Pearl and survive the 4-wave Dominion Trial!"
+		"Victory awakens The Sovereign's Crown and opens the Orbital Launch Corridor (Act III: The Ark)!"
+	]
+	chapter.20000000000010E1.title: "Ch 8: The Orbital Frontier"
+	chapter.20000000000010E1.chapter_subtitle: "Act III Revealed — HBM Space, Black Holes \\& Ark Subsystems"
+	quest.20000000000010E2.title: "Orbital Launch Corridor"
+	quest.20000000000010E2.quest_subtitle: "HBM Rocketry \\& Orbit"
+	quest.20000000000010E2.quest_desc: [
+		"With The Sovereign's Crown stabilizing Bastion Zero's sky, craft HBM's Rocket Launch Pad \\& Rocket Assembly and launch into Orbit!"
+	]
+	quest.20000000000010E7.title: "Off-World Metallurgy"
+	quest.20000000000010E7.quest_subtitle: "Desh \\& Schrabidium"
+	quest.20000000000010E7.quest_desc: [
+		"Mine and refine Reinhardt's HBM planetary alloys (Desh \\& Schrabidium) across Mun/Duna/Eve expeditions."
+	]
+	quest.20000000000010EC.title: "Antimatter \\& Quantum Hulls"
+	quest.20000000000010EC.quest_subtitle: "Mekanism SPS + MI Quantum + Replication"
+	quest.20000000000010EC.quest_desc: [
+		"Scale up Mekanism's SPS for Antimatter Pellets, MI's Quantum Machine Hulls \\& Singularities, Replication, and Just Dire Things' Paradox Machine."
+	]
+	quest.20000000000010F3.title: "Singularity Containment"
+	quest.20000000000010F3.quest_subtitle: "Singulo Artificial Star \\& Ergosphere"
+	quest.20000000000010F3.quest_desc: [
+		"Defeat Singulo's Ergosphere Leviathan and complete your Rotating Black Hole to obtain the Awakened Ergosphere Core and Artificial Star Core."
+	]
+	quest.20000000000010F8.title: "Ark Hull \\& Singularity Engine"
+	quest.20000000000010F8.quest_subtitle: "Subsystems 1 \\& 2"
+	quest.20000000000010F8.quest_desc: [
+		"Compile the Ark's Hull \\& Defense Grid and Dual-Singularity Engine."
+	]
+	quest.20000000000010FC.title: "Biosphere Archive \\& Apex Genome"
+	quest.20000000000010FC.quest_subtitle: "Subsystems 3 \\& 4"
+	quest.20000000000010FC.quest_desc: [
+		"Compile the Leyline Biosphere Archive and Sovereign's Apex Genome."
+	]
+	chapter.2000000000001100.title: "Ch 9: Zero-Point Purge"
+	chapter.2000000000001100.chapter_subtitle: "True Finale \\& Post-Game Omniversal Mastery"
+	quest.2000000000001101.title: "Reality Recompiler Core"
+	quest.2000000000001101.quest_subtitle: "All 4 Ark Subsystems Combined"
+	quest.2000000000001101.quest_desc: [
+		"Bind all four Ark Subsystems with Antimatter, MI Quantum Circuits, Singulo's Artificial Star Core, and The Sovereign's Crown (kept)."
+	]
+	quest.2000000000001104.title: "[TRUE FINALE] Zero-Point Purge"
+	quest.2000000000001104.quest_subtitle: "Squad Recommended — Compile the New Confluence"
+	quest.2000000000001104.quest_desc: [
+		"Craft the Zero-Point Purge Gate Pearl and face the dying universe's immune system: Singulo Androids, Zoranth Zenith \\& Sanghor, and the Dual Boss Finale (Ergosphere Leviathan + Nyxaris)!"
+		"Victory grants the Omniversal Core and stabilizes the Confluence forever."
+	]
+	quest.2000000000001109.title: "Post-Game: Omniversal Mastery"
+	quest.2000000000001109.quest_subtitle: "MI Replicator \\& Creative Storage"
+	quest.2000000000001109.quest_desc: [
+		"Use your Omniversal Core (kept as catalyst!) to craft the Modern Industrialization Replicator and Refined Storage Creative Controller, or duplicate Sovereign's Crowns for your whole team!"
+	]
+	chapter.200000000000110D.title: "Create, Storage \\& Travel"
+	chapter.200000000000110D.chapter_subtitle: "Kinetics, Digital Networks \\& Tempad"
+	quest.200000000000110E.title: "Create Precision \\& Heavy Industry"
+	quest.200000000000110E.quest_subtitle: "Create + TFMG + Alloyed"
+	quest.200000000000110E.quest_desc: [
+		"Build Create's Mechanical Crafters and Precision Mechanisms — used in early Iron Remotes, Builder Stones, and Keystone I."
+	]
+	quest.2000000000001113.title: "Applied Energistics 2"
+	quest.2000000000001113.quest_subtitle: "Gated by MI Electronic Circuits \\& Elvenite"
+	quest.2000000000001113.quest_desc: [
+		"Once you reach Tier 4 (Spectrum + Otherside + Elvenite), craft the ME Controller and scale into ExtendedAE / AdvancedAE / MEGA Cells."
+	]
+	quest.2000000000001118.title: "Refined Storage"
+	quest.2000000000001118.quest_subtitle: "Parallel Digital Storage Path"
+	quest.2000000000001118.quest_desc: [
+		"Prefer Refined Storage? Its Controller shares the exact same Tier 4 gate (MI Electronic Circuit + Reinforced Echo Shard + Elvenite) and unlocks ExtraStorage \\& Quartz Arsenal."
+	]
+	quest.200000000000111C.title: "Tempad Travel"
+	quest.200000000000111C.quest_subtitle: "Gated to Tier 5 — Respects Dimension Locks"
+	quest.200000000000111C.quest_desc: [
+		"Craft the Tempad using AE2 Singularities, Ars Warp Scrolls, and an Obsidian Heart. Remember: it cannot bypass sealed dimensions until their Keeper falls!"
+	]
+	chapter.2000000000001120.title: "Nuclear, Singularity \\& Space"
+	chapter.2000000000001120.chapter_subtitle: "Mekanism, Oritech, Voltex, Ryzer, Alchemistry, HBM \\& Singulo"
+	quest.2000000000001121.title: "Voltex \\& Ryzer Gen"
+	quest.2000000000001121.quest_subtitle: "Tier 4 Nanites \\& Compact Fission"
+	quest.2000000000001121.quest_desc: [
+		"Voltex Carbon Composite unlocks Point Blank guns, while Ryzer Gen provides compact modular fission before Mekanism and HBM."
+	]
+	quest.2000000000001126.title: "Mekanism \\& Oritech"
+	quest.2000000000001126.quest_subtitle: "Shared Forge Energy Ecosystem"
+	quest.2000000000001126.quest_desc: [
+		"Both Mekanism (Fission -> Polonium -> Antimatter) and Oritech (Particle Accelerator -> Black Hole) run on shared FE alongside MI's EU converter."
+	]
+	quest.200000000000112B.title: "Alchemistry"
+	quest.200000000000112B.quest_subtitle: "Tier 5 Matter Transmutation"
+	quest.200000000000112B.quest_desc: [
+		"Dissolve bulk compounds into raw elements — note that Armageddon-gated metals and gems cannot be synthesized cheaply via Combiners."
+	]
+	quest.2000000000001130.title: "Singulo \\& CelesTech"
+	quest.2000000000001130.quest_subtitle: "Black Holes, Androids \\& Star-Harvesting"
+	quest.2000000000001130.quest_desc: [
+		"Conquer Singulo's rotating black holes and shoot down stars with CelesTech for Nebula Cores \\& Quasar Crowns."
+	]
+	chapter.2000000000001135.title: "Arcane \\& Forbidden Arts"
+	chapter.2000000000001135.chapter_subtitle: "Ars Nouveau, Iron's Spells, Spectrum, Neo Vitae, F\\&A \\& Apotheosis"
+	quest.2000000000001136.title: "Ars Nouveau \\& Addons"
+	quest.2000000000001136.quest_subtitle: "Source Magic \\& Spellcrafting"
+	quest.2000000000001136.quest_desc: [
+		"Unlocked after the Gold Keeper: progress from Source Gems (needed for Emerald Totem \\& Builder Stone) to an Archmage Spell Book and Create/AE2 Source automation."
+	]
+	quest.200000000000113B.title: "Iron's Spells \\& Sub-Schools"
+	quest.200000000000113B.quest_subtitle: "Twilight, Aquamirae \\& Eldritch"
+	quest.200000000000113B.quest_desc: [
+		"Collect Arcane Essence and progress through Twilight, Aquamirae (Mana Sub Zero), and Ancient Cities to craft an Eldritch Manuscript."
+	]
+	quest.2000000000001140.title: "Neo Vitae (Blood Magic)"
+	quest.2000000000001140.quest_subtitle: "Blood Altars \\& Demon Dungeon"
+	quest.2000000000001140.quest_desc: [
+		"Build your Blood Altar in Tier 3 (Nether) up to an Archmage Blood Orb — mandatory for Fiery Wither Skulls, Keystone III, and Seal V."
+	]
+	quest.2000000000001145.title: "Forbidden \\& Arcanus"
+	quest.2000000000001145.quest_subtitle: "Hephaestus Forge \\& Eternal Stella"
+	quest.2000000000001145.quest_desc: [
+		"Master Aureal and Mundabitur Dust to forge the Eternal Stella — required to bind the Dormant Sovereign's Crown and Ark Biosphere."
+	]
+	quest.200000000000114A.title: "Spectrum: Hidden Colors"
+	quest.200000000000114A.quest_subtitle: "Deeper Down \\& The Conservatory"
+	quest.200000000000114A.quest_desc: [
+		"Unlock Spectrum in Tier 4 to harvest Shimmerstone, Onyx, Midnight Aberrations, and Bedrock Dust."
+	]
+	quest.200000000000114F.title: "Apotheosis \\& Fallen Gems"
+	quest.200000000000114F.quest_subtitle: "World Tiers \\& Godforged Pearls"
+	quest.200000000000114F.quest_desc: [
+		"Raise your Apotheosis World Tier alongside Keepers to farm Mythic affixes, socket gems into swords/guns/spellbooks, and craft Godforged Pearls."
+	]
+	chapter.2000000000001153.title: "Arsenal \\& Boss Bounty Board"
+	chapter.2000000000001153.chapter_subtitle: "Firearms, Jets, Cataclysm, Mowzie, Aquamirae \\& BOMD"
+	quest.2000000000001154.title: "Tier 1-3: TaCZ Firearms"
+	quest.2000000000001154.quest_subtitle: "Modern Ballistic Arsenal"
+	quest.2000000000001154.quest_desc: [
+		"Unlocked after The Iron Colossus: build the TaCZ Gunsmith Table and equip Curios Ammo Boxes alongside Epic Fight first-person aiming."
+	]
+	quest.2000000000001158.title: "Tier 4: Vic's Point Blank"
+	quest.2000000000001158.quest_subtitle: "Cyberpunk, Half-Life \\& Gun Gale"
+	quest.2000000000001158.quest_desc: [
+		"Upgrade your armory with Voltex Carbon Composite + MI Electronic Circuits to craft the Point Blank Printer (also required for Keystone I!)."
+	]
+	quest.200000000000115C.title: "Tier 5: Heavy Warfare \\& SKY ACES"
+	quest.200000000000115C.quest_subtitle: "Vehicles \\& Deployable Airbase"
+	quest.200000000000115C.quest_desc: [
+		"Unlock Superb Warfare's Vehicle Assembling Table and craft SKY ACES' Deployable Military Airbase (right-click on flat Overworld land)."
+	]
+	quest.2000000000001161.title: "Overworld \\& Ocean Bounties"
+	quest.2000000000001161.quest_subtitle: "Mowzie's Mobs + Aquamirae"
+	quest.2000000000001161.quest_desc: [
+		"Hunt the Ferrous Wroughtnaut for his Wrought Axe and brave Aquamirae's Ice Maze for Captain Cornelia's Abyssal Amethyst."
+	]
+	quest.2000000000001166.title: "L_Ender's Cataclysm"
+	quest.2000000000001166.quest_subtitle: "Ignitium \\& Cursium Mastery"
+	quest.2000000000001166.quest_desc: [
+		"Conquer Ignis, Leviathan, Ender Guardian, Maledictus, and Harbinger! Ignitium \\& Cursium feed the Key of Doom, Keystone VI, and Ark Apex Genome."
+	]
+	quest.200000000000116B.title: "Tri-Dragonsteel Forging"
+	quest.200000000000116B.quest_subtitle: "Fire, Ice \\& Lightning Dragonsteel"
+	quest.200000000000116B.quest_desc: [
+		"Tame or harvest all three Ice \\& Fire Dragon forges to smelt Fire, Ice, and Lightning Dragonsteel — required for Fracture Seals IV \\& V!"
+	]
+	chapter.2000000000001171.title: "Fracture Powers"
+	chapter.2000000000001171.chapter_subtitle: "Marvel Superheroes + Hidden Live Reality Collisions"
+	quest.2000000000001172.title: "Terra-Prime Hero Salvage"
+	quest.2000000000001172.quest_subtitle: "Marvel Suit Table (Tier 1)"
+	quest.2000000000001172.quest_desc: [
+		"Dr. Aris Solis stabilized salvaged hero tech from Terra-Prime's ruins. Craft the Suit Table using Colossal Iron, MI Steel Casings, and Source Gems."
+		"All Marvel suits respect Armageddon's armor tier tags — upgrade Keepers to equip stronger suits!"
+	]
+	quest.2000000000001176.title: "Vibranium \\& Adamantium"
+	quest.2000000000001176.quest_subtitle: "Late-Game Hero Metallurgy"
+	quest.2000000000001176.quest_desc: [
+		"Refine Vibranium and Adamantium to craft endgame Marvel suits — mandatory inputs for Keystone VI, Fracture Seal XII, and the Ark Apex Genome."
+	]
+	quest.200000000000117B.title: "[COLLISION #1] Foreign Arcane Resonance"
+	quest.200000000000117B.quest_subtitle: "Unlocked after Eldorath falls"
+	quest.200000000000117B.quest_desc: [
+		"Eldorath's collapse caused a fresh reality collision! Dr. Aris detected foreign Grimoire \\& Cursed Energy wavelengths bleeding into Bastion Zero (ready for future anime power modules)."
+	]
+	quest.200000000000117E.title: "[COLLISION #2] Orbital Signal Detected"
+	quest.200000000000117E.quest_subtitle: "Unlocked after Ender Dragon falls"
+	quest.200000000000117E.quest_desc: [
+		"An extraterrestrial crash-pod signal just streaked across the Astral Shatter! Dr. Aris is calibrating a Bio-DNA Containment Slot (ready for future Omnitrix modules)."
+	]
+	quest.2000000000001181.title: "[COLLISION #3] Spiritual Surge"
+	quest.2000000000001181.quest_subtitle: "Unlocked after Anchor Collapse"
+	quest.2000000000001181.quest_desc: [
+		"The Rift Anchor's failure tore open a high-magicule spirit realm alongside Eternal Starlight (ready for future Hardmode/Tensura power modules)."
+	]
+	chapter.2000000000001184.title: "Lore Codex \\& Relic Museum"
+	chapter.2000000000001184.chapter_subtitle: "Recovered Logs \\& All 12 Keeper Relics"
+	quest.2000000000001185.title: "Datapad #01: Bastion Zero"
+	quest.2000000000001185.quest_subtitle: "Right-click to read"
+	quest.2000000000001185.quest_desc: [
+		"Commander Vance's arrival report from Bastion Zero."
+	]
+	quest.2000000000001188.title: "Datapad #02: The Twelve Seals"
+	quest.2000000000001188.quest_subtitle: "Right-click to read"
+	quest.2000000000001188.quest_desc: [
+		"Warden Kael's briefing on Armageddon's Keepers."
+	]
+	quest.200000000000118B.title: "Tablet #03: The Verdant Veil"
+	quest.200000000000118B.quest_subtitle: "Right-click to read"
+	quest.200000000000118B.quest_desc: [
+		"Archivist Lyra's Twilight Forest \\& Dragon notes."
+	]
+	quest.200000000000118E.title: "Tablet #04: Scorched Crucible"
+	quest.200000000000118E.quest_subtitle: "Right-click to read"
+	quest.200000000000118E.quest_desc: [
+		"Ancient infernal forge inscription from the Nether."
+	]
+	quest.2000000000001191.title: "Datapad #05: Chromatic Bleed"
+	quest.2000000000001191.quest_subtitle: "Right-click to read"
+	quest.2000000000001191.quest_desc: [
+		"Dr. Aris Solis's report on Spectrum and The Otherside."
+	]
+	quest.2000000000001194.title: "Emergency Log #06: Collapse"
+	quest.2000000000001194.quest_subtitle: "Act II Reveal"
+	quest.2000000000001194.quest_desc: [
+		"Transcript of the Rift Anchor's catastrophic overload."
+	]
+	quest.2000000000001197.title: "Tablet #07: Crown of Dominion"
+	quest.2000000000001197.quest_subtitle: "Twelve Fracture Seals"
+	quest.2000000000001197.quest_desc: [
+		"Forging instructions for The Sovereign's Crown."
+	]
+	quest.200000000000119A.title: "Project Chronos #08: The Ark"
+	quest.200000000000119A.quest_subtitle: "Act III Reveal"
+	quest.200000000000119A.quest_desc: [
+		"Orbital Ark schematics unlocked by The Sovereign's Crown."
+	]
+	quest.200000000000119D.title: "Overworld Keeper Relics"
+	quest.200000000000119D.quest_subtitle: "Iron, Gold, Arion, Eldorath"
+	quest.200000000000119D.quest_desc: [
+		"Collect all four Overworld Armageddon Keeper Relics."
+	]
+	quest.20000000000011A4.title: "Nether \\& End Relics"
+	quest.20000000000011A4.quest_subtitle: "Zoranth, Elvenite, Vaedric, Doom"
+	quest.20000000000011A4.quest_desc: [
+		"Collect all four Prologue Finale Keeper Relics."
+	]
+	quest.20000000000011AB.title: "Hardmode Dominion Relics"
+	quest.20000000000011AB.quest_subtitle: "Calamities, Sanghor, Zenith, Nyxaris"
+	quest.20000000000011AB.quest_desc: [
+		"Complete the Relic Museum with all four Hardmode Keeper Relics."
 	]
 }

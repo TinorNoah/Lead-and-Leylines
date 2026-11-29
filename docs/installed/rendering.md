@@ -8,18 +8,18 @@ Each mod is listed once. Decision notes stay in [`docs/mods/`](../mods/manifest.
 
 | Mod | File | Side | Tags | What it adds |
 |---|---|---|---|---|
-| Sodium | `sodium-neoforge-0.8.13+mc1.21.1.jar` | client | `core`, `rendering`, `optimizer` | Renderer. |
+| Sodium | `sodium-neoforge-0.8.14-beta.2-mc1.21.1.jar` | client | `core`, `rendering`, `optimizer` | Renderer. |
 | Iris Shaders | `iris-neoforge-1.8.14-beta.1+mc1.21.1.jar` | client | `core`, `rendering`, `optimizer` | Shader loader for Sodium. |
 | Euphoria Patches | `EuphoriaPatcher-1.11.2-r5.10-neoforge.jar` | client | `core`, `rendering` | Shader patch set for Iris. |
-| Sodium Extra | `sodium-extra-neoforge-0.9.5+mc1.21.1.jar` | client | `core`, `rendering`, `optimizer` | Extra Sodium options. |
+| Sodium Extra | `sodium-extra-neoforge-0.9.6-beta.1-mc1.21.1.jar` | client | `core`, `rendering`, `optimizer` | Extra Sodium options. |
 | Colorwheel | `colorwheel-neoforge-1.3.2-mc1.21.1.jar` | client | `addon`, `rendering`, `optimizer` | Create rendering path for Iris. |
 | Colorwheel Patcher | `colorwheel_patcher-neoforge-1.0.5+mc1.21.1.jar` | client | `addon`, `rendering`, `optimizer` | Patcher Colorwheel needs. |
 | ImmediatelyFast | `ImmediatelyFast-NeoForge-1.6.15+1.21.1.jar` | client | `core`, `rendering`, `optimizer` | Faster immediate-mode rendering. |
 | Entity Culling Fabric/Forge | `entityculling-neoforge-1.11.3-mc1.21.1.jar` | client | `core`, `rendering`, `optimizer` | Skips entities you cannot see. |
 | MoreCulling | `moreculling-neoforge-1.21.1-1.0.11.jar` | client | `addon`, `rendering`, `optimizer` | Extra block-face culling. |
-| Flerovium | `flerovium-neoforge-1.21.1-1.2.0-all.jar` | client | `addon`, `rendering`, `optimizer` | Cheaper block-entity rendering. |
-| BadOptimizations | `BadOptimizations-2.4.1-1.21.1.jar` | client | `addon`, `rendering`, `optimizer` | Skips client work that does not change. |
-| AsyncParticles | `AsyncParticles-21.1.4.13-1.21.1.jar` | client | `addon`, `rendering`, `optimizer` | Particle rendering off the main thread. |
+| Flerovium | `flerovium-neoforge-1.21.1-1.2.1-all.jar` | client | `addon`, `rendering`, `optimizer` | Cheaper block-entity rendering. |
+| BadOptimizations | `BadOptimizations-3.0.0-1.20.6-1.21.8.jar` | client | `addon`, `rendering`, `optimizer` | Skips client work that does not change. |
+| AsyncParticles | `AsyncParticles-21.1.4.14-1.21.1.jar` | client | `addon`, `rendering`, `optimizer` | Particle rendering off the main thread. |
 | Particle Rain | `particlerain-4.0.4-1.21.1-neoforge.jar` | client | `addon`, `rendering` | Weather drawn with particles. |
 | Subtle Effects | `SubtleEffects-neoforge-1.21.1-1.15.1.jar` | client | `addon`, `rendering` | Extra ambient particles and sounds. |
 | GeckolibBetterFPS | `gbf-1.21.1-1.0.2.jar` | client | `addon`, `rendering`, `optimizer` | Cheaper GeckoLib animations. |

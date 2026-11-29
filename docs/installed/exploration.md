@@ -20,3 +20,5 @@ Each mod is listed once. Decision notes stay in [`docs/mods/`](../mods/manifest.
 | Twilight Forest Bosses Resurrection | `tfbr-1.21.1-4.2.2.jar` | both | `addon`, `exploration`, `twilight-forest`, `world-data` | Respawn Twilight Forest bosses. |
 | Twilight Forest - Dungeons & Villages | `tf_dnv-neoforge-2.0.3.jar` | both | `addon`, `exploration`, `twilight-forest`, `world-data` | Twilight Forest villages and dungeons. |
 | Twilight Endgame | `TwilightEndgame-1.0.0-1.21.1.jar` | both | `addon`, `exploration`, `twilight-forest`, `world-data` | Ruler of the Land boss at the Final Castle plateau. |
+| Deeper and Darker | `deeperdarker-neoforge-1.21.1-1.4.1.jar` | both | `core`, `exploration`, `worldgen`, `world-data` | The Otherside sculk dimension, Warden gear, and Ancient City expansion. |
+| Eternal Starlight | `eternalstarlight-0.9.1+1.21.1+neoforge.jar` | both | `core`, `exploration`, `worldgen`, `world-data` | Starlight astral dimension with unique biomes, bosses, and magic gear. |

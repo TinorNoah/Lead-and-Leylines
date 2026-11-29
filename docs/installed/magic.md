@@ -20,7 +20,7 @@ Each mod is listed once. Decision notes stay in [`docs/mods/`](../mods/manifest.
 | Create: Wizardry | `create_wizardry-1.21.1-0.5.1-pre1.jar` | both | `addon`, `magic`, `ars-nouveau`, `create` | Create machines for Ars Nouveau. |
 | Ars Énergistique | `arseng-2.1.1-beta.jar` | both | `addon`, `magic`, `ars-nouveau`, `ae2` | Ars sources in Applied Energistics. |
 | Ars Nouveau Refresh | `Ars Nouveau Refresh 1.2.0.zip` | client | `resource-pack`, `magic`, `ars-nouveau` | Resource pack. Refreshed Ars item textures. |
-| Not Enough Glyphs | `not_enough_glyphs-1.21.1-4.6.2.jar` | both | `addon`, `magic`, `ars-nouveau`, `world-data` | More Ars glyphs. |
+| Not Enough Glyphs | `not_enough_glyphs-1.21.1-4.6.4.jar` | both | `addon`, `magic`, `ars-nouveau`, `world-data` | More Ars glyphs. |
 
 ## Iron's Spells
 
@@ -29,7 +29,7 @@ Each mod is listed once. Decision notes stay in [`docs/mods/`](../mods/manifest.
 | Iron's Spells 'n Spellbooks | `irons_spellbooks-1.21.1-3.16.4.jar` | both | `core`, `magic`, `irons-spells` | Spellbooks. Pinned to 3.16.3 so the Create addon keeps working. |
 | Iron's Lib | `irons_lib-1.21.1-2.4.0.jar` | both | `library`, `magic` | Library Iron's Spells needs. |
 | Ace's Spell Utils | `aces_spell_utils-1.2.7.5-1.21.1.jar` | both | `library`, `magic`, `irons-spells`, `twilight-forest` | Library the Twilight spellbooks need. |
-| AzureLib | `azurelib-neo-1.21.1-3.2.8.jar` | both | `library`, `magic`, `irons-spells`, `twilight-forest` | Library the Twilight spellbooks load at runtime. |
+| AzureLib | `azurelib-neo-1.21.1-3.2.9.jar` | both | `library`, `magic`, `irons-spells`, `twilight-forest` | Library the Twilight spellbooks load at runtime. |
 | Spellbooks Of Twilight : Iron's Spells x The Twilight Forest Addon | `twilight_spellbooks-0.0.4.jar` | both | `addon`, `magic`, `irons-spells`, `twilight-forest` | Twilight Forest spells. |
 | Iron's Spells 'N Spellbooks: Create Additions | `ISS-Create-Additions-1.4.jar` | both | `addon`, `magic`, `create`, `irons-spells` | Create spell tools. |
 | Farmer's Spell 'n Spell Book | `farmers-spell-n-spellbook-1.0.7.1-1.21.1.jar` | both | `addon`, `magic`, `irons-spells`, `farmers-delight`, `food` | Farmer's Delight spells. |

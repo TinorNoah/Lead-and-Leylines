@@ -1,0 +1,42 @@
+[
+  {
+    "when": "position",
+    "dimension": "minecraft:overworld",
+    "hostile": true,
+    "maxspawndist": 96,
+    "result": "deny"
+  },
+  {
+    "when": "onjoin",
+    "dimension": "minecraft:overworld",
+    "mob": [
+      "iceandfire:ice_dragon",
+      "iceandfire:lightning_dragon"
+    ],
+    "maxspawndist": 1500,
+    "result": "deny"
+  },
+  {
+    "when": "position",
+    "dimension": "minecraft:overworld",
+    "mod": [
+      "armedskeletons",
+      "born_in_chaos_v1",
+      "tacz_bandits"
+    ],
+    "maxspawndist": 800,
+    "random": 0.5,
+    "result": "deny"
+  },
+  {
+    "when": "position",
+    "dimension": "minecraft:the_nether",
+    "hostile": true,
+    "maxcount": {
+      "amount": 45,
+      "hostile": true,
+      "perplayer": true
+    },
+    "result": "deny"
+  }
+]

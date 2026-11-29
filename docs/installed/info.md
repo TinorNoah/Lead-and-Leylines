@@ -17,7 +17,7 @@ Each mod is listed once. Decision notes stay in [`docs/mods/`](../mods/manifest.
 | Smithing Template Viewer for JEI/EMI | `smithingtemplateviewer-1.0.4.jar` | client | `addon`, `info`, `jei` | Smithing templates in JEI. |
 | Not Enough Recipe Book [NERB] | `nerb-neoforge-0.6.2-1.21.1.jar` | both | `addon`, `info`, `jei` | Removes the vanilla recipe book. |
 | Just Enough Threads [JEI Startup Optimize] | `justenoughthreads-0.14.9-1.21.1.jar` | client | `addon`, `info`, `jei`, `optimizer` | Builds the JEI search index off the main thread. |
-| ShatterLib \| OctoLib | `OctoLib-NEOFORGE-0.6.3.2-1.21.jar` | both | `library`, `info` | Library Not Enough Recipe Book uses. |
+| ShatterLib \| OctoLib | `OctoLib-NEOFORGE-0.6.3.3-1.21.jar` | both | `library`, `info` | Library Not Enough Recipe Book uses. |
 
 ## Looking at the world
 
@@ -37,7 +37,7 @@ Each mod is listed once. Decision notes stay in [`docs/mods/`](../mods/manifest.
 
 | Mod | File | Side | Tags | What it adds |
 |---|---|---|---|---|
-| Tooltip Overhaul | `tooltipoverhaul-neoforge-1.21.1-2.1.0.jar` | client | `core`, `info` | Item-tooltip frame. |
+| Tooltip Overhaul | `tooltipoverhaul-neoforge-1.21.1-2.1.1.jar` | client | `core`, `info` | Item-tooltip frame. |
 | Better Advanced Tooltips | `better-advanced-tooltips-2101.1.0-build.5.jar` | client | `addon`, `info` | Advanced tooltip details. Required by current KubeJS. |
 | TagTooltips | `tagtooltips-neoforge-1.21.1-1.2.0.jar` | client | `addon`, `info` | Hold a key to list item tags inside that frame. |
 | Item Borders [Neo/Forge] | `ItemBorders-1.21-neoforge-1.2.5.jar` | client | `addon`, `info` | Rarity borders on item slots. |

@@ -1,0 +1,100 @@
+{
+	id: "10000000000006F0"
+	loot_size: 1
+	order_index: 1
+	rewards: [
+		{
+			count: 4
+			id: "10000000000006F1"
+			item: { count: 1, id: "waystones:warp_dust" }
+		}
+		{
+			count: 2
+			id: "10000000000006F2"
+			item: { count: 1, id: "waystones:warp_scroll" }
+		}
+		{
+			count: 2
+			id: "10000000000006F3"
+			item: { count: 1, id: "waystones:return_scroll" }
+		}
+		{
+			count: 1
+			id: "10000000000006F4"
+			item: { count: 1, id: "packingtape:tape" }
+		}
+		{
+			count: 8
+			id: "10000000000006F5"
+			item: { count: 1, id: "fluxnetworks:flux_dust" }
+		}
+		{
+			count: 2
+			id: "10000000000006F6"
+			item: { count: 1, id: "fluxnetworks:flux_core" }
+		}
+		{
+			count: 1
+			id: "10000000000006F7"
+			item: { count: 1, id: "toolbelt:pouch" }
+		}
+		{
+			count: 2
+			id: "10000000000006F8"
+			item: { count: 1, id: "belts:belt" }
+		}
+		{
+			count: 2
+			id: "10000000000006F9"
+			item: { count: 1, id: "belts:chute" }
+		}
+		{
+			count: 1
+			id: "10000000000006FA"
+			item: { count: 1, id: "mob_grinding_utils:mob_swab" }
+		}
+		{
+			count: 4
+			id: "10000000000006FB"
+			item: { count: 1, id: "mob_grinding_utils:solid_xp_baby" }
+		}
+		{
+			count: 1
+			id: "10000000000006FC"
+			item: { count: 1, id: "animal_pen:animal_cage" }
+		}
+		{
+			count: 16
+			id: "10000000000006FD"
+			item: { count: 1, id: "crystalix:clear_crystalix_glass" }
+		}
+		{
+			count: 8
+			id: "10000000000006FE"
+			item: { count: 1, id: "glassential:glass_ethereal" }
+		}
+		{
+			count: 2
+			id: "10000000000006FF"
+			item: { count: 1, id: "tempad:location_card" }
+			weight: 0.6f
+		}
+		{
+			count: 16
+			id: "1000000000000700"
+			item: { count: 1, id: "little_big_redstone:redstone_bit" }
+			weight: 0.8f
+		}
+		{
+			count: 4
+			id: "1000000000000701"
+			item: { count: 1, id: "minecraft:ender_pearl" }
+		}
+		{
+			count: 8
+			id: "1000000000000702"
+			item: { count: 1, id: "minecraft:experience_bottle" }
+		}
+	]
+	use_title: true
+}

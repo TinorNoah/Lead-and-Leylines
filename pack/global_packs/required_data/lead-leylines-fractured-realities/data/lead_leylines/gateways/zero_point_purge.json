@@ -1,0 +1,99 @@
+{
+  "type": "gateways:normal",
+  "size": "large",
+  "color": "#FFAA00",
+  "waves": [
+    {
+      "max_wave_time": 2400,
+      "setup_time": 120,
+      "entities": [
+        {
+          "type": "gateways:standard",
+          "count": 2,
+          "entity": "singulo:axe_android"
+        },
+        {
+          "type": "gateways:standard",
+          "count": 2,
+          "entity": "singulo:bit_android"
+        },
+        {
+          "type": "gateways:standard",
+          "count": 3,
+          "entity": "celestech:combat_drone"
+        }
+      ],
+      "rewards": []
+    },
+    {
+      "max_wave_time": 3000,
+      "setup_time": 160,
+      "entities": [
+        {
+          "type": "gateways:standard",
+          "count": 1,
+          "entity": "armageddon_mod:zoranth_newborn_of_the_zenith"
+        },
+        {
+          "type": "gateways:standard",
+          "count": 1,
+          "entity": "armageddon_mod:sanghor_lord_of_blood"
+        }
+      ],
+      "rewards": []
+    },
+    {
+      "max_wave_time": 4800,
+      "setup_time": 180,
+      "entities": [
+        {
+          "type": "gateways:standard",
+          "count": 1,
+          "entity": "singulo:ergosphere_leviathan"
+        },
+        {
+          "type": "gateways:standard",
+          "count": 1,
+          "entity": "armageddon_mod:nyxaris_the_veil_of_oblivion"
+        }
+      ],
+      "modifiers": [
+        {
+          "type": "gateways:attribute",
+          "attribute": "minecraft:generic.max_health",
+          "operation": "add_multiplied_total",
+          "value": 1.0
+        },
+        {
+          "type": "gateways:attribute",
+          "attribute": "minecraft:generic.attack_damage",
+          "operation": "add_multiplied_total",
+          "value": 0.5
+        }
+      ],
+      "rewards": [
+        {
+          "type": "gateways:stack",
+          "stack": {
+            "id": "kubejs:omniversal_core",
+            "count": 1
+          }
+        },
+        {
+          "type": "gateways:command",
+          "command": "advancement grant <summoner> only lead_leylines:act3_omniversal_victory",
+          "desc": "Compiles the New Confluence"
+        }
+      ]
+    }
+  ],
+  "rewards": [],
+  "failures": [
+    {
+      "type": "gateways:explosion",
+      "strength": 6,
+      "fire": true,
+      "block_damage": false
+    }
+  ]
+}

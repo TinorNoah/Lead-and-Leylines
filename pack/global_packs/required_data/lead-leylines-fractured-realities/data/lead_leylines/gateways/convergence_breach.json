@@ -1,0 +1,106 @@
+{
+  "type": "gateways:normal",
+  "size": "large",
+  "color": "#55FFFF",
+  "waves": [
+    {
+      "max_wave_time": 1200,
+      "setup_time": 100,
+      "entities": [
+        {
+          "type": "gateways:standard",
+          "count": 6,
+          "entity": "minecraft:pillager"
+        },
+        {
+          "type": "gateways:standard",
+          "count": 4,
+          "entity": "minecraft:vindicator"
+        }
+      ],
+      "rewards": []
+    },
+    {
+      "max_wave_time": 1500,
+      "setup_time": 120,
+      "entities": [
+        {
+          "type": "gateways:standard",
+          "count": 4,
+          "entity": "born_in_chaos_v1:bonescaller"
+        },
+        {
+          "type": "gateways:standard",
+          "count": 3,
+          "entity": "born_in_chaos_v1:dark_vortex"
+        }
+      ],
+      "rewards": []
+    },
+    {
+      "max_wave_time": 1800,
+      "setup_time": 120,
+      "entities": [
+        {
+          "type": "gateways:standard",
+          "count": 2,
+          "entity": "singulo:blade_android"
+        },
+        {
+          "type": "gateways:standard",
+          "count": 2,
+          "entity": "singulo:gunner_android"
+        }
+      ],
+      "rewards": []
+    },
+    {
+      "max_wave_time": 2400,
+      "setup_time": 140,
+      "entities": [
+        {
+          "type": "gateways:standard",
+          "count": 1,
+          "entity": "armageddon_mod:bringer_of_doom"
+        }
+      ],
+      "modifiers": [
+        {
+          "type": "gateways:attribute",
+          "attribute": "minecraft:generic.max_health",
+          "operation": "add_multiplied_total",
+          "value": 0.5
+        },
+        {
+          "type": "gateways:attribute",
+          "attribute": "minecraft:generic.attack_damage",
+          "operation": "add_multiplied_total",
+          "value": 0.25
+        }
+      ],
+      "rewards": [
+        {
+          "type": "gateways:stack",
+          "stack": {
+            "id": "kubejs:shattered_anchor_fragment",
+            "count": 1
+          }
+        },
+        {
+          "type": "gateways:command",
+          "command": "advancement grant <summoner> only lead_leylines:act1_anchor_failed",
+          "desc": "Unlocks Act II: Dominion"
+        }
+      ]
+    }
+  ],
+  "rewards": [],
+  "failures": [
+    {
+      "type": "gateways:explosion",
+      "strength": 4,
+      "fire": true,
+      "block_damage": false
+    }
+  ]
+}

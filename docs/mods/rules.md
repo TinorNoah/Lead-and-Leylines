@@ -52,7 +52,7 @@ Hard rules for adding, removing, updating, or configuring mods. Read before any 
 - Apotheosis 8.9.0 travels with Apokinetics 1.0.12, Compats 0.2.6, irons_apothic 2.2.8.
 - Tesseract API 1.12.21 + MI 2.5.13 + EI 1.16.5 + BK's Armaments `5.0.0-neoforge`: exact-pinned by `leylines_patches`.
 - Building Gadgets 21.1.1 with Logistics Networks 1.18.0.
-- Projects with `allowModDistribution = false` (Simply More, Overgeared: Universal Compatibility, Farmer's Spell 'n Spell Book, Fresh Animations Extensions) use a direct CurseForge CDN `[download] url`, not `metadata:curseforge`, or `packwiz-installer` aborts.
+- Projects with `allowModDistribution = false` (Simply More, Overgeared: Universal Compatibility, Farmer's Spell 'n Spell Book, Fresh Animations Extensions, Easy NPC) use a direct CurseForge CDN `[download] url`, not `metadata:curseforge`, or `packwiz-installer` aborts.
 
 ## Sides that matter
 

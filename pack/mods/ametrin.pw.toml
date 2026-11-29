@@ -1,13 +1,13 @@
 name = "Ametrin API"
-filename = "ametrin-1.21.1-0.2.4.jar"
+filename = "ametrin-1.21.1-1.2.3.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "be316bd98342bfb4681995e771c1a0da14ffef37"
+hash = "d414c83421c41df4175eeb6c78eb0dfd9fd01ec3"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 5608814
+file-id = 9778882
 project-id = 670599

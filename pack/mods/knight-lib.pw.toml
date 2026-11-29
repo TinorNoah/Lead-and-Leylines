@@ -1,13 +1,13 @@
 name = "Knight Lib"
-filename = "knightlib-neoforge-1.21.1-2.0.5.jar"
+filename = "knightlib-neoforge-1.21.1-2.1.0.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "8afd733e7fc49db40686f411e0e2a41ac7619256"
+hash = "68271a2ed163636f4e8e1613853e4ee8748aa59a"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 9190296
+file-id = 9760679
 project-id = 1105855

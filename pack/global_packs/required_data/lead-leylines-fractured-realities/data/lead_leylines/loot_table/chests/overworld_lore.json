@@ -1,0 +1,26 @@
+{
+  "type": "minecraft:chest",
+  "pools": [
+    {
+      "rolls": 1,
+      "conditions": [
+        {
+          "condition": "minecraft:random_chance",
+          "chance": 0.14
+        }
+      ],
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "kubejs:lore_datapad_bastion",
+          "weight": 3
+        },
+        {
+          "type": "minecraft:item",
+          "name": "kubejs:lore_datapad_keepers",
+          "weight": 2
+        }
+      ]
+    }
+  ]
+}

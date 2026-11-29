@@ -1,0 +1,26 @@
+{
+  "type": "minecraft:chest",
+  "pools": [
+    {
+      "rolls": 1,
+      "conditions": [
+        {
+          "condition": "minecraft:random_chance",
+          "chance": 0.16
+        }
+      ],
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "kubejs:lore_tablet_crucible",
+          "weight": 3
+        },
+        {
+          "type": "minecraft:item",
+          "name": "kubejs:lore_datapad_failure",
+          "weight": 1
+        }
+      ]
+    }
+  ]
+}
