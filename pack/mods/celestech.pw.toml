@@ -1,13 +1,13 @@
 name = "CelesTech"
-filename = "celestech-0.1.2-hotfix-alpha-1.21.1-neoforge.jar"
+filename = "celestech-0.1.9-alpha-1.21.1-neoforge.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "d6cb4e128fd215fcc58bfbf5c1af65cb58effad8"
+hash = "c4440d4943f8848c5ed333775bb2d758e10f081b"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 9705284
+file-id = 9836641
 project-id = 1797008

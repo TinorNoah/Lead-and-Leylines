@@ -1,0 +1,10 @@
+{
+  "replace": false,
+  "entries": [
+    "lead_leylines:overworld_lore",
+    "lead_leylines:verdant_lore",
+    "lead_leylines:crucible_lore",
+    "lead_leylines:chromatic_lore",
+    "lead_leylines:end_lore"
+  ]
+}

@@ -1,0 +1,212 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "circle"
+	filename: "act1_verdant_veil"
+	group: "2000000000000010"
+	icon: { count: 1, id: "twilight_endgame:ruler_trophy" }
+	id: "2000000000001022"
+	images: [ ]
+	order_index: 1
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["200000000000101E"]
+			id: "2000000000001023"
+			rewards: [
+				{
+					auto: "disabled"
+					count: 1
+					id: "2000000000001025"
+					item: { count: 1, id: "kubejs:lore_tablet_verdant" }
+					type: "item"
+				}
+				{
+					auto: "disabled"
+					id: "2000000000001026"
+					type: "xp"
+					xp: 300
+				}
+			]
+			tasks: [
+				{
+					dimension: "twilightforest:twilight_forest"
+					id: "2000000000001024"
+					type: "dimension"
+				}
+			]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["2000000000001023"]
+			id: "2000000000001027"
+			rewards: [
+				{
+					auto: "disabled"
+					exclude_from_claim_all: true
+					id: "2000000000001029"
+					table_id: 2305843009213696256L
+					type: "random"
+				}
+				{
+					auto: "disabled"
+					id: "200000000000102A"
+					type: "xp"
+					xp: 400
+				}
+			]
+			tasks: [
+				{
+					id: "2000000000001028"
+					item: { count: 1, id: "twilightforest:lich_trophy" }
+					type: "item"
+				}
+			]
+			x: 2.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["2000000000001027"]
+			id: "200000000000102B"
+			rewards: [
+				{
+					auto: "disabled"
+					exclude_from_claim_all: true
+					id: "200000000000102D"
+					table_id: 2305843009213696256L
+					type: "random"
+				}
+				{
+					auto: "disabled"
+					id: "200000000000102E"
+					type: "xp"
+					xp: 600
+				}
+			]
+			tasks: [
+				{
+					id: "200000000000102C"
+					item: { count: 1, id: "twilight_endgame:ruler_trophy" }
+					type: "item"
+				}
+			]
+			x: 4.0d
+			y: -1.5d
+		}
+		{
+			dependencies: ["2000000000001023"]
+			id: "200000000000102F"
+			rewards: [
+				{
+					auto: "disabled"
+					exclude_from_claim_all: true
+					id: "2000000000001032"
+					table_id: 2305843009213696256L
+					type: "random"
+				}
+				{
+					auto: "disabled"
+					id: "2000000000001033"
+					type: "xp"
+					xp: 500
+				}
+			]
+			tasks: [
+				{
+					id: "2000000000001030"
+					item: { count: 1, id: "iceandfire:ice_dragon_heart" }
+					type: "item"
+				}
+				{
+					id: "2000000000001031"
+					item: { count: 1, id: "iceandfire:lightning_dragon_heart" }
+					type: "item"
+				}
+			]
+			x: 4.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["200000000000102B", "200000000000102F"]
+			id: "2000000000001034"
+			rewards: [
+				{
+					auto: "disabled"
+					exclude_from_claim_all: true
+					id: "2000000000001036"
+					table_id: 2305843009213696336L
+					type: "random"
+				}
+				{
+					auto: "disabled"
+					id: "2000000000001037"
+					type: "xp"
+					xp: 800
+				}
+			]
+			shape: "rsquare"
+			size: 1.2d
+			tasks: [
+				{
+					id: "2000000000001035"
+					item: { count: 1, id: "kubejs:keystone_verdant_crown" }
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["2000000000001027"]
+			id: "2000000000001038"
+			rewards: [
+				{
+					auto: "disabled"
+					id: "200000000000103A"
+					type: "xp"
+					xp: 400
+				}
+			]
+			tasks: [
+				{
+					id: "2000000000001039"
+					item: { count: 1, id: "armageddon_mod:builder_stone" }
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["2000000000001038"]
+			id: "200000000000103B"
+			rewards: [
+				{
+					auto: "disabled"
+					exclude_from_claim_all: true
+					id: "200000000000103D"
+					table_id: 2305843009213696336L
+					type: "random"
+				}
+				{
+					auto: "disabled"
+					id: "200000000000103E"
+					type: "xp"
+					xp: 1000
+				}
+			]
+			shape: "hexagon"
+			size: 1.35d
+			tasks: [
+				{
+					advancement: "armageddon_mod:overworld_conqueror"
+					criterion: ""
+					id: "200000000000103C"
+					type: "advancement"
+				}
+			]
+			x: 8.0d
+			y: -2.0d
+		}
+	]
+}}

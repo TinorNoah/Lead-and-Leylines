@@ -24,9 +24,9 @@ Each mod is listed once. Decision notes stay in [`docs/mods/`](../mods/manifest.
 | Additional Lights | `additional_lights-neoforge-1.21-2.1.10.jar` | both | `addon`, `building`, `world-data` | Lantern, torch, and lamp variants. |
 | FramedBlocks | `FramedBlocks-10.6.3.jar` | both | `addon`, `building`, `world-data` | Picture frames for any block. |
 | Visual Workbench | `VisualWorkbench-v21.1.2-1.21.1-NeoForge.jar` | both | `addon`, `building` | Items stay on the crafting table. |
-| Amendments | `amendments-1.21-2.2.7-neoforge.jar` | both | `core`, `building` | Lanterns, hanging signs, and small block tweaks. |
-| Supplementaries | `supplementaries-1.21.1-4.1.3-neoforge.jar` | both | `core`, `building` | Jars, ropes, signs, and furniture. |
-| Moonlight Lib | `moonlight-1.21.1-3.8.3-neoforge.jar` | both | `library`, `building` | Moonlight library Supplementaries and Amendments use. |
+| Amendments | `amendments-1.21-2.3.1-neoforge.jar` | both | `core`, `building` | Lanterns, hanging signs, and small block tweaks. |
+| Supplementaries | `supplementaries-1.21.1-4.1.4-neoforge.jar` | both | `core`, `building` | Jars, ropes, signs, and furniture. |
+| Moonlight Lib | `moonlight-1.21.1-3.8.5-neoforge.jar` | both | `library`, `building` | Moonlight library Supplementaries and Amendments use. |
 | Glassential Renewed | `Glassential-renewed-1.21.1-3.4.7.jar` | both | `addon`, `building`, `world-data` | More glass types. |
 | Measurements | `Measurements-neoforge-1.21.1-3.0.3.jar` | both | `addon`, `building` | Tape measure. |
 | Mining Gadgets | `mininggadgets-1.18.8.jar` | both | `addon`, `building`, `world-data` | Laser mining gadgets. |

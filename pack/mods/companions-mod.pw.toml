@@ -1,13 +1,13 @@
 name = "Companions!"
-filename = "companions-neoforge-1.21.1-1.3.8.jar"
+filename = "companions-neoforge-1.21.1-1.3.9.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "bbe03a7ca8cd7e5a0bb3fa047410b5194a67ee0a"
+hash = "bb37311f222da6ce53aca399a5436b486456c63a"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 9640009
+file-id = 9732364
 project-id = 1300341

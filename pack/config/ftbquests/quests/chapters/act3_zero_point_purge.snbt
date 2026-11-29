@@ -1,0 +1,102 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "circle"
+	filename: "act3_zero_point_purge"
+	group: "2000000000000030"
+	hide_quest_until_deps_complete: true
+	icon: { count: 1, id: "kubejs:omniversal_core" }
+	id: "2000000000001100"
+	images: [ ]
+	order_index: 1
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["20000000000010F8", "20000000000010FC"]
+			id: "2000000000001101"
+			rewards: [
+				{
+					auto: "disabled"
+					id: "2000000000001103"
+					type: "xp"
+					xp: 8000
+				}
+			]
+			shape: "gear"
+			size: 1.35d
+			tasks: [
+				{
+					id: "2000000000001102"
+					item: { count: 1, id: "kubejs:reality_recompiler_core" }
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["2000000000001101"]
+			id: "2000000000001104"
+			rewards: [
+				{
+					auto: "disabled"
+					exclude_from_claim_all: true
+					id: "2000000000001107"
+					table_id: 2305843009213696336L
+					type: "random"
+				}
+				{
+					auto: "disabled"
+					id: "2000000000001108"
+					type: "xp"
+					xp: 15000
+				}
+			]
+			shape: "octagon"
+			size: 1.6d
+			tasks: [
+				{
+					id: "2000000000001105"
+					item: { count: 1, id: "kubejs:omniversal_core" }
+					type: "item"
+				}
+				{
+					advancement: "lead_leylines:act3_omniversal_victory"
+					criterion: ""
+					id: "2000000000001106"
+					type: "advancement"
+				}
+			]
+			x: 3.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["2000000000001104"]
+			id: "2000000000001109"
+			optional: true
+			rewards: [
+				{
+					auto: "disabled"
+					id: "200000000000110C"
+					type: "xp"
+					xp: 10000
+				}
+			]
+			shape: "rsquare"
+			size: 1.25d
+			tasks: [
+				{
+					id: "200000000000110A"
+					item: { count: 1, id: "modern_industrialization:replicator" }
+					type: "item"
+				}
+				{
+					id: "200000000000110B"
+					item: { count: 1, id: "refinedstorage:creative_controller" }
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: 0.0d
+		}
+	]
+}}

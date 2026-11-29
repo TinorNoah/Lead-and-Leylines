@@ -1,0 +1,248 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "circle"
+	filename: "act1_fallen_metropolis"
+	group: "2000000000000010"
+	icon: { count: 1, id: "armageddon_mod:iron_remote" }
+	id: "2000000000001000"
+	images: [ ]
+	order_index: 0
+	quest_links: [ ]
+	quests: [
+		{
+			id: "2000000000001001"
+			rewards: [
+				{
+					auto: "disabled"
+					count: 1
+					id: "2000000000001003"
+					item: { count: 1, id: "kubejs:lore_datapad_bastion" }
+					type: "item"
+				}
+				{
+					auto: "disabled"
+					id: "2000000000001004"
+					type: "xp"
+					xp: 100
+				}
+			]
+			shape: "gear"
+			size: 1.3d
+			tasks: [
+				{
+					id: "2000000000001002"
+					type: "checkmark"
+				}
+			]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["2000000000001001"]
+			id: "2000000000001005"
+			rewards: [
+				{
+					auto: "disabled"
+					exclude_from_claim_all: true
+					id: "2000000000001008"
+					table_id: 2305843009213696256L
+					type: "random"
+				}
+				{
+					auto: "disabled"
+					id: "2000000000001009"
+					type: "xp"
+					xp: 150
+				}
+			]
+			tasks: [
+				{
+					id: "2000000000001006"
+					item: { count: 8, id: "create:andesite_alloy" }
+					type: "item"
+				}
+				{
+					id: "2000000000001007"
+					item: { count: 4, id: "create:brass_ingot" }
+					type: "item"
+				}
+			]
+			x: 2.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["2000000000001005"]
+			id: "200000000000100A"
+			rewards: [
+				{
+					auto: "disabled"
+					id: "200000000000100C"
+					type: "xp"
+					xp: 150
+				}
+			]
+			tasks: [
+				{
+					id: "200000000000100B"
+					item: { count: 1, id: "armageddon_mod:iron_remote" }
+					type: "item"
+				}
+			]
+			x: 4.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["200000000000100A"]
+			id: "200000000000100D"
+			rewards: [
+				{
+					auto: "disabled"
+					count: 1
+					id: "200000000000100F"
+					item: { count: 1, id: "kubejs:lore_datapad_keepers" }
+					type: "item"
+				}
+				{
+					auto: "disabled"
+					exclude_from_claim_all: true
+					id: "2000000000001010"
+					table_id: 2305843009213696256L
+					type: "random"
+				}
+				{
+					auto: "disabled"
+					id: "2000000000001011"
+					type: "xp"
+					xp: 300
+				}
+			]
+			shape: "hexagon"
+			size: 1.25d
+			tasks: [
+				{
+					advancement: "armageddon_mod:the_iron_keeper"
+					criterion: ""
+					id: "200000000000100E"
+					type: "advancement"
+				}
+			]
+			x: 6.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["200000000000100D"]
+			id: "2000000000001012"
+			optional: true
+			rewards: [
+				{
+					auto: "disabled"
+					exclude_from_claim_all: true
+					id: "2000000000001014"
+					table_id: 2305843009213696256L
+					type: "random"
+				}
+				{
+					auto: "disabled"
+					id: "2000000000001015"
+					type: "xp"
+					xp: 250
+				}
+			]
+			tasks: [
+				{
+					dimension: "lostcities:lostcity"
+					id: "2000000000001013"
+					type: "dimension"
+				}
+			]
+			x: 6.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["200000000000100D"]
+			id: "2000000000001016"
+			rewards: [
+				{
+					auto: "disabled"
+					exclude_from_claim_all: true
+					id: "2000000000001019"
+					table_id: 2305843009213696256L
+					type: "random"
+				}
+				{
+					auto: "disabled"
+					id: "200000000000101A"
+					type: "xp"
+					xp: 350
+				}
+			]
+			tasks: [
+				{
+					id: "2000000000001017"
+					item: { count: 1, id: "armageddon_mod:strange_coin" }
+					type: "item"
+				}
+				{
+					advancement: "armageddon_mod:the_gold_keeper"
+					criterion: ""
+					id: "2000000000001018"
+					type: "advancement"
+				}
+			]
+			x: 8.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["2000000000001016"]
+			id: "200000000000101B"
+			rewards: [
+				{
+					auto: "disabled"
+					id: "200000000000101D"
+					type: "xp"
+					xp: 250
+				}
+			]
+			tasks: [
+				{
+					id: "200000000000101C"
+					item: { count: 1, id: "armageddon_mod:emerald_totem" }
+					type: "item"
+				}
+			]
+			x: 10.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["200000000000101B"]
+			id: "200000000000101E"
+			rewards: [
+				{
+					auto: "disabled"
+					exclude_from_claim_all: true
+					id: "2000000000001020"
+					table_id: 2305843009213696256L
+					type: "random"
+				}
+				{
+					auto: "disabled"
+					id: "2000000000001021"
+					type: "xp"
+					xp: 500
+				}
+			]
+			shape: "hexagon"
+			size: 1.3d
+			tasks: [
+				{
+					advancement: "armageddon_mod:the_emerald_keeper"
+					criterion: ""
+					id: "200000000000101F"
+					type: "advancement"
+				}
+			]
+			x: 12.0d
+			y: 0.0d
+		}
+	]
+}}

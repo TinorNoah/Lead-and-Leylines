@@ -1,0 +1,48 @@
+{
+	id: "2000000000000900"
+	loot_size: 1
+	order_index: 2
+	rewards: [
+		{
+			count: 4
+			id: "2000000000000901"
+			item: { count: 1, id: "farmersdelight:beef_stew" }
+		}
+		{
+			count: 4
+			id: "2000000000000902"
+			item: { count: 1, id: "waystones:warp_dust" }
+		}
+		{
+			count: 8
+			id: "2000000000000903"
+			item: { count: 1, id: "minecraft:experience_bottle" }
+		}
+		{
+			count: 32
+			id: "2000000000000904"
+			item: { count: 1, id: "minecraft:torch" }
+		}
+		{
+			count: 4
+			id: "2000000000000905"
+			item: { count: 1, id: "create:brass_ingot" }
+		}
+		{
+			count: 8
+			id: "2000000000000906"
+			item: { count: 1, id: "create:andesite_alloy" }
+		}
+		{
+			count: 4
+			id: "2000000000000907"
+			item: { count: 1, id: "ars_nouveau:source_gem" }
+		}
+		{
+			count: 4
+			id: "2000000000000908"
+			item: { count: 1, id: "minecraft:golden_apple" }
+		}
+	]
+	use_title: true
+}

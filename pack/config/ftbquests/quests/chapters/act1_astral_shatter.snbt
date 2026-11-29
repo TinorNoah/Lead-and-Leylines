@@ -1,0 +1,260 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "circle"
+	filename: "act1_astral_shatter"
+	group: "2000000000000010"
+	icon: { count: 1, id: "kubejs:leyline_anchor_core" }
+	id: "200000000000107D"
+	images: [ ]
+	order_index: 4
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["200000000000107A"]
+			id: "200000000000107E"
+			rewards: [
+				{
+					auto: "disabled"
+					exclude_from_claim_all: true
+					id: "2000000000001081"
+					table_id: 2305843009213696336L
+					type: "random"
+				}
+				{
+					auto: "disabled"
+					id: "2000000000001082"
+					type: "xp"
+					xp: 1500
+				}
+			]
+			tasks: [
+				{
+					dimension: "minecraft:the_end"
+					id: "200000000000107F"
+					type: "dimension"
+				}
+				{
+					advancement: "minecraft:end/kill_dragon"
+					criterion: ""
+					id: "2000000000001080"
+					type: "advancement"
+				}
+			]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["200000000000107E"]
+			id: "2000000000001083"
+			rewards: [
+				{
+					auto: "disabled"
+					exclude_from_claim_all: true
+					id: "2000000000001086"
+					table_id: 2305843009213696336L
+					type: "random"
+				}
+				{
+					auto: "disabled"
+					id: "2000000000001087"
+					type: "xp"
+					xp: 1200
+				}
+			]
+			tasks: [
+				{
+					id: "2000000000001084"
+					item: { count: 1, id: "bosses_of_mass_destruction:obsidian_heart" }
+					type: "item"
+				}
+				{
+					id: "2000000000001085"
+					item: { count: 1, id: "betterend:aeternium_ingot" }
+					type: "item"
+				}
+			]
+			x: 2.0d
+			y: -1.5d
+		}
+		{
+			dependencies: ["200000000000107E"]
+			id: "2000000000001088"
+			rewards: [
+				{
+					auto: "disabled"
+					exclude_from_claim_all: true
+					id: "200000000000108C"
+					table_id: 2305843009213696336L
+					type: "random"
+				}
+				{
+					auto: "disabled"
+					id: "200000000000108D"
+					type: "xp"
+					xp: 1500
+				}
+			]
+			tasks: [
+				{
+					id: "2000000000001089"
+					item: { count: 1, id: "mekanism:pellet_polonium" }
+					type: "item"
+				}
+				{
+					id: "200000000000108A"
+					item: { count: 1, id: "oritech:black_hole_block" }
+					type: "item"
+				}
+				{
+					id: "200000000000108B"
+					item: { count: 1, id: "cataclysm:ignitium_ingot" }
+					type: "item"
+				}
+			]
+			x: 2.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["2000000000001083", "2000000000001088"]
+			id: "200000000000108E"
+			rewards: [
+				{
+					auto: "disabled"
+					exclude_from_claim_all: true
+					id: "2000000000001091"
+					table_id: 2305843009213696336L
+					type: "random"
+				}
+				{
+					auto: "disabled"
+					id: "2000000000001092"
+					type: "xp"
+					xp: 2000
+				}
+			]
+			shape: "hexagon"
+			size: 1.3d
+			tasks: [
+				{
+					id: "200000000000108F"
+					item: { count: 1, id: "armageddon_mod:wanderers_fallen_shard" }
+					type: "item"
+				}
+				{
+					advancement: "armageddon_mod:the_voiderite_keeper"
+					criterion: ""
+					id: "2000000000001090"
+					type: "advancement"
+				}
+			]
+			x: 4.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["200000000000108E"]
+			id: "2000000000001093"
+			rewards: [
+				{
+					auto: "disabled"
+					exclude_from_claim_all: true
+					id: "2000000000001096"
+					table_id: 2305843009213696336L
+					type: "random"
+				}
+				{
+					auto: "disabled"
+					id: "2000000000001097"
+					type: "xp"
+					xp: 2000
+				}
+			]
+			shape: "rsquare"
+			size: 1.2d
+			tasks: [
+				{
+					id: "2000000000001094"
+					item: { count: 1, id: "kubejs:keystone_singularity_heart" }
+					type: "item"
+				}
+				{
+					id: "2000000000001095"
+					item: { count: 1, id: "kubejs:keystone_apex_catalyst" }
+					type: "item"
+				}
+			]
+			x: 6.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["2000000000001093", "2000000000001075", "2000000000001054", "2000000000001034"]
+			id: "2000000000001098"
+			rewards: [
+				{
+					auto: "disabled"
+					id: "200000000000109B"
+					type: "xp"
+					xp: 2500
+				}
+			]
+			shape: "gear"
+			size: 1.35d
+			tasks: [
+				{
+					id: "2000000000001099"
+					item: { count: 1, id: "kubejs:leyline_anchor_core" }
+					type: "item"
+				}
+				{
+					id: "200000000000109A"
+					item: { count: 1, id: "armageddon_mod:the_key_of_doom" }
+					type: "item"
+				}
+			]
+			x: 8.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["2000000000001098"]
+			id: "200000000000109C"
+			rewards: [
+				{
+					auto: "disabled"
+					count: 1
+					id: "200000000000109F"
+					item: { count: 1, id: "kubejs:lore_datapad_failure" }
+					type: "item"
+				}
+				{
+					auto: "disabled"
+					exclude_from_claim_all: true
+					id: "20000000000010A0"
+					table_id: 2305843009213696336L
+					type: "random"
+				}
+				{
+					auto: "disabled"
+					id: "20000000000010A1"
+					type: "xp"
+					xp: 5000
+				}
+			]
+			shape: "octagon"
+			size: 1.5d
+			tasks: [
+				{
+					id: "200000000000109D"
+					item: { count: 1, id: "kubejs:shattered_anchor_fragment" }
+					type: "item"
+				}
+				{
+					advancement: "lead_leylines:act1_anchor_failed"
+					criterion: ""
+					id: "200000000000109E"
+					type: "advancement"
+				}
+			]
+			x: 11.0d
+			y: 0.0d
+		}
+	]
+}}

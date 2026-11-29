@@ -1,0 +1,204 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "circle"
+	filename: "magic_arcane_schools"
+	group: "2000000000000040"
+	icon: { count: 1, id: "ars_nouveau:archmage_spell_book" }
+	id: "2000000000001135"
+	images: [ ]
+	order_index: 0
+	quest_links: [ ]
+	quests: [
+		{
+			id: "2000000000001136"
+			rewards: [
+				{
+					auto: "disabled"
+					exclude_from_claim_all: true
+					id: "2000000000001139"
+					table_id: 2305843009213696256L
+					type: "random"
+				}
+				{
+					auto: "disabled"
+					id: "200000000000113A"
+					type: "xp"
+					xp: 400
+				}
+			]
+			tasks: [
+				{
+					id: "2000000000001137"
+					item: { count: 1, id: "ars_nouveau:source_gem" }
+					type: "item"
+				}
+				{
+					id: "2000000000001138"
+					item: { count: 1, id: "ars_nouveau:archmage_spell_book" }
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: -1.5d
+		}
+		{
+			id: "200000000000113B"
+			rewards: [
+				{
+					auto: "disabled"
+					exclude_from_claim_all: true
+					id: "200000000000113E"
+					table_id: 2305843009213696256L
+					type: "random"
+				}
+				{
+					auto: "disabled"
+					id: "200000000000113F"
+					type: "xp"
+					xp: 400
+				}
+			]
+			tasks: [
+				{
+					id: "200000000000113C"
+					item: { count: 1, id: "irons_spellbooks:arcane_essence" }
+					type: "item"
+				}
+				{
+					id: "200000000000113D"
+					item: { count: 1, id: "irons_spellbooks:eldritch_manuscript" }
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["2000000000001136"]
+			id: "2000000000001140"
+			rewards: [
+				{
+					auto: "disabled"
+					exclude_from_claim_all: true
+					id: "2000000000001143"
+					table_id: 2305843009213696336L
+					type: "random"
+				}
+				{
+					auto: "disabled"
+					id: "2000000000001144"
+					type: "xp"
+					xp: 700
+				}
+			]
+			tasks: [
+				{
+					id: "2000000000001141"
+					item: { count: 1, id: "neovitae:blood_orb_apprentice" }
+					type: "item"
+				}
+				{
+					id: "2000000000001142"
+					item: { count: 1, id: "neovitae:blood_orb_archmage" }
+					type: "item"
+				}
+			]
+			x: 2.5d
+			y: -1.5d
+		}
+		{
+			dependencies: ["200000000000113B"]
+			id: "2000000000001145"
+			rewards: [
+				{
+					auto: "disabled"
+					exclude_from_claim_all: true
+					id: "2000000000001148"
+					table_id: 2305843009213696336L
+					type: "random"
+				}
+				{
+					auto: "disabled"
+					id: "2000000000001149"
+					type: "xp"
+					xp: 700
+				}
+			]
+			tasks: [
+				{
+					id: "2000000000001146"
+					item: { count: 1, id: "forbidden_arcanus:mundabitur_dust" }
+					type: "item"
+				}
+				{
+					id: "2000000000001147"
+					item: { count: 1, id: "forbidden_arcanus:eternal_stella" }
+					type: "item"
+				}
+			]
+			x: 2.5d
+			y: 1.5d
+		}
+		{
+			dependencies: ["2000000000001140"]
+			id: "200000000000114A"
+			rewards: [
+				{
+					auto: "disabled"
+					exclude_from_claim_all: true
+					id: "200000000000114D"
+					table_id: 2305843009213696336L
+					type: "random"
+				}
+				{
+					auto: "disabled"
+					id: "200000000000114E"
+					type: "xp"
+					xp: 900
+				}
+			]
+			tasks: [
+				{
+					id: "200000000000114B"
+					item: { count: 1, id: "spectrum:shimmerstone_gem" }
+					type: "item"
+				}
+				{
+					id: "200000000000114C"
+					item: { count: 1, id: "spectrum:bedrock_dust" }
+					type: "item"
+				}
+			]
+			x: 5.0d
+			y: -1.5d
+		}
+		{
+			dependencies: ["2000000000001145"]
+			id: "200000000000114F"
+			rewards: [
+				{
+					auto: "disabled"
+					exclude_from_claim_all: true
+					id: "2000000000001151"
+					table_id: 2305843009213696336L
+					type: "random"
+				}
+				{
+					auto: "disabled"
+					id: "2000000000001152"
+					type: "xp"
+					xp: 800
+				}
+			]
+			tasks: [
+				{
+					id: "2000000000001150"
+					item: { count: 1, id: "apotheosis:godforged_pearl" }
+					type: "item"
+				}
+			]
+			x: 5.0d
+			y: 1.5d
+		}
+	]
+}}

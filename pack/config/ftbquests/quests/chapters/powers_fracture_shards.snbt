@@ -1,0 +1,145 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "circle"
+	filename: "powers_fracture_shards"
+	group: "2000000000000060"
+	icon: { count: 1, id: "marvel:vibranium_ingot" }
+	id: "2000000000001171"
+	images: [ ]
+	order_index: 0
+	quest_links: [ ]
+	quests: [
+		{
+			id: "2000000000001172"
+			rewards: [
+				{
+					auto: "disabled"
+					exclude_from_claim_all: true
+					id: "2000000000001174"
+					table_id: 2305843009213696256L
+					type: "random"
+				}
+				{
+					auto: "disabled"
+					id: "2000000000001175"
+					type: "xp"
+					xp: 350
+				}
+			]
+			tasks: [
+				{
+					id: "2000000000001173"
+					item: { count: 1, id: "marvel:suit_table" }
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["2000000000001172"]
+			id: "2000000000001176"
+			rewards: [
+				{
+					auto: "disabled"
+					exclude_from_claim_all: true
+					id: "2000000000001179"
+					table_id: 2305843009213696336L
+					type: "random"
+				}
+				{
+					auto: "disabled"
+					id: "200000000000117A"
+					type: "xp"
+					xp: 1000
+				}
+			]
+			tasks: [
+				{
+					id: "2000000000001177"
+					item: { count: 1, id: "marvel:vibranium_ingot" }
+					type: "item"
+				}
+				{
+					id: "2000000000001178"
+					item: { count: 1, id: "marvel:adamantium_ingot" }
+					type: "item"
+				}
+			]
+			x: 2.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["200000000000103B"]
+			hide_until_deps_complete: true
+			id: "200000000000117B"
+			optional: true
+			rewards: [
+				{
+					auto: "disabled"
+					id: "200000000000117D"
+					type: "xp"
+					xp: 500
+				}
+			]
+			tasks: [
+				{
+					advancement: "lead_leylines:collision_1_nether"
+					criterion: ""
+					id: "200000000000117C"
+					type: "advancement"
+				}
+			]
+			x: 0.0d
+			y: 2.5d
+		}
+		{
+			dependencies: ["200000000000107E"]
+			hide_until_deps_complete: true
+			id: "200000000000117E"
+			optional: true
+			rewards: [
+				{
+					auto: "disabled"
+					id: "2000000000001180"
+					type: "xp"
+					xp: 750
+				}
+			]
+			tasks: [
+				{
+					advancement: "lead_leylines:collision_2_orbital"
+					criterion: ""
+					id: "200000000000117F"
+					type: "advancement"
+				}
+			]
+			x: 2.5d
+			y: 2.5d
+		}
+		{
+			dependencies: ["200000000000109C"]
+			hide_until_deps_complete: true
+			id: "2000000000001181"
+			optional: true
+			rewards: [
+				{
+					auto: "disabled"
+					id: "2000000000001183"
+					type: "xp"
+					xp: 1000
+				}
+			]
+			tasks: [
+				{
+					advancement: "lead_leylines:act1_anchor_failed"
+					criterion: ""
+					id: "2000000000001182"
+					type: "advancement"
+				}
+			]
+			x: 5.0d
+			y: 2.5d
+		}
+	]
+}}

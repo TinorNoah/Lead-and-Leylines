@@ -1,0 +1,1444 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "diamond"
+	filename: "useful_mods"
+	group: "1000000000000010"
+	icon: { count: 1, id: "waystones:warp_stone" }
+	id: "1000000000000601"
+	images: [
+		{
+			alpha: 185
+			color: 2845872
+			height: 0.72d
+			id: "1000000000000781"
+			image: "ftbquests:textures/shapes/rsquare/background.png"
+			order: -1
+			rotation: 0.0d
+			text_h_align: "middle"
+			text_inset: 12
+			text_on_image: true
+			text_shadow: true
+			text_v_align: "middle"
+			width: 4.6d
+			x: -4.25d
+			y: -6.25d
+		}
+		{
+			alpha: 185
+			color: 12024095
+			height: 0.72d
+			id: "1000000000000782"
+			image: "ftbquests:textures/shapes/rsquare/background.png"
+			order: -1
+			rotation: 0.0d
+			text_h_align: "middle"
+			text_inset: 12
+			text_on_image: true
+			text_shadow: true
+			text_v_align: "middle"
+			width: 4.6d
+			x: 4.25d
+			y: -7.25d
+		}
+		{
+			alpha: 185
+			color: 3114330
+			height: 0.72d
+			id: "1000000000000783"
+			image: "ftbquests:textures/shapes/rsquare/background.png"
+			order: -1
+			rotation: 0.0d
+			text_h_align: "middle"
+			text_inset: 12
+			text_on_image: true
+			text_shadow: true
+			text_v_align: "middle"
+			width: 4.6d
+			x: -6.25d
+			y: -1.75d
+		}
+		{
+			alpha: 185
+			color: 12922928
+			height: 0.72d
+			id: "1000000000000784"
+			image: "ftbquests:textures/shapes/rsquare/background.png"
+			order: -1
+			rotation: 0.0d
+			text_h_align: "middle"
+			text_inset: 12
+			text_on_image: true
+			text_shadow: true
+			text_v_align: "middle"
+			width: 4.6d
+			x: 6.25d
+			y: -1.75d
+		}
+		{
+			alpha: 185
+			color: 7030465
+			height: 0.72d
+			id: "1000000000000785"
+			image: "ftbquests:textures/shapes/rsquare/background.png"
+			order: -1
+			rotation: 0.0d
+			text_h_align: "middle"
+			text_inset: 12
+			text_on_image: true
+			text_shadow: true
+			text_v_align: "middle"
+			width: 4.8d
+			x: -4.25d
+			y: 2.75d
+		}
+		{
+			alpha: 185
+			color: 2914939
+			height: 0.72d
+			id: "1000000000000786"
+			image: "ftbquests:textures/shapes/rsquare/background.png"
+			order: -1
+			rotation: 0.0d
+			text_h_align: "middle"
+			text_inset: 12
+			text_on_image: true
+			text_shadow: true
+			text_v_align: "middle"
+			width: 4.8d
+			x: 4.25d
+			y: 2.75d
+		}
+		{
+			alpha: 200
+			color: 15844367
+			height: 0.7d
+			id: "1000000000000787"
+			image: "ftbquests:textures/gui/arrow_right.png"
+			order: -1
+			rotation: -135.0d
+			width: 0.7d
+			x: -1.1d
+			y: -1.1d
+		}
+		{
+			alpha: 200
+			color: 15844367
+			height: 0.7d
+			id: "1000000000000788"
+			image: "ftbquests:textures/gui/arrow_right.png"
+			order: -1
+			rotation: -45.0d
+			width: 0.7d
+			x: 1.1d
+			y: -1.1d
+		}
+		{
+			alpha: 200
+			color: 15844367
+			height: 0.7d
+			id: "1000000000000789"
+			image: "ftbquests:textures/gui/arrow_right.png"
+			order: -1
+			rotation: 180.0d
+			width: 0.7d
+			x: -1.55d
+			y: 0.0d
+		}
+		{
+			alpha: 200
+			color: 15844367
+			height: 0.7d
+			id: "100000000000078A"
+			image: "ftbquests:textures/gui/arrow_right.png"
+			order: -1
+			rotation: 0.0d
+			width: 0.7d
+			x: 1.55d
+			y: 0.0d
+		}
+		{
+			alpha: 200
+			color: 15844367
+			height: 0.7d
+			id: "100000000000078B"
+			image: "ftbquests:textures/gui/arrow_right.png"
+			order: -1
+			rotation: 135.0d
+			width: 0.7d
+			x: -1.1d
+			y: 1.1d
+		}
+		{
+			alpha: 200
+			color: 15844367
+			height: 0.7d
+			id: "100000000000078C"
+			image: "ftbquests:textures/gui/arrow_right.png"
+			order: -1
+			rotation: 45.0d
+			width: 0.7d
+			x: 1.1d
+			y: 1.1d
+		}
+	]
+	order_index: 1
+	quest_links: [ ]
+	quests: [
+		{
+			icon: { count: 1, id: "waystones:warp_stone" }
+			id: "1000000000000602"
+			rewards: [
+				{
+					auto: "disabled"
+					id: "1000000000000603"
+					type: "xp"
+					xp: 50
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [
+				{
+					id: "1000000000000604"
+					type: "checkmark"
+				}
+			]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			icon: { count: 1, id: "waystones:waystone" }
+			id: "1000000000000605"
+			rewards: [
+				{
+					auto: "disabled"
+					exclude_from_claim_all: true
+					id: "1000000000000606"
+					table_id: 1152921504606848752L
+					type: "random"
+				}
+				{
+					auto: "disabled"
+					id: "1000000000000607"
+					type: "xp"
+					xp: 100
+				}
+			]
+			tasks: [
+				{
+					id: "1000000000000608"
+					item: {
+						components: {
+							"ftbfiltersystem:filter": "ftbfiltersystem:item_tag(waystones:waystones)"
+						}
+						count: 1
+						id: "ftbfiltersystem:smart_filter"
+					}
+					type: "item"
+				}
+			]
+			x: -5.0d
+			y: -5.25d
+		}
+		{
+			id: "1000000000000609"
+			rewards: [
+				{
+					auto: "disabled"
+					exclude_from_claim_all: true
+					id: "100000000000060A"
+					table_id: 1152921504606848752L
+					type: "random"
+				}
+				{
+					auto: "disabled"
+					id: "100000000000060B"
+					type: "xp"
+					xp: 100
+				}
+			]
+			tasks: [
+				{
+					id: "100000000000060C"
+					item: { count: 1, id: "waystones:warp_stone" }
+					type: "item"
+				}
+			]
+			x: -3.5d
+			y: -5.25d
+		}
+		{
+			icon: { count: 1, id: "elevatorid:elevator_white" }
+			id: "100000000000060D"
+			rewards: [
+				{
+					auto: "disabled"
+					exclude_from_claim_all: true
+					id: "100000000000060E"
+					table_id: 1152921504606848752L
+					type: "random"
+				}
+				{
+					auto: "disabled"
+					id: "100000000000060F"
+					type: "xp"
+					xp: 100
+				}
+			]
+			tasks: [
+				{
+					id: "1000000000000610"
+					item: {
+						components: {
+							"ftbfiltersystem:filter": "ftbfiltersystem:item_tag(elevatorid:elevators)"
+						}
+						count: 1
+						id: "ftbfiltersystem:smart_filter"
+					}
+					type: "item"
+				}
+			]
+			x: -5.75d
+			y: -4.5d
+		}
+		{
+			id: "1000000000000611"
+			rewards: [
+				{
+					auto: "disabled"
+					exclude_from_claim_all: true
+					id: "1000000000000612"
+					table_id: 1152921504606848752L
+					type: "random"
+				}
+				{
+					auto: "disabled"
+					id: "1000000000000613"
+					type: "xp"
+					xp: 150
+				}
+			]
+			tasks: [
+				{
+					id: "1000000000000614"
+					item: { count: 1, id: "tempad:tempad" }
+					type: "item"
+				}
+			]
+			x: -4.25d
+			y: -4.5d
+		}
+		{
+			id: "1000000000000615"
+			rewards: [
+				{
+					auto: "disabled"
+					exclude_from_claim_all: true
+					id: "1000000000000616"
+					table_id: 1152921504606848752L
+					type: "random"
+				}
+				{
+					auto: "disabled"
+					id: "1000000000000617"
+					type: "xp"
+					xp: 100
+				}
+			]
+			tasks: [
+				{
+					id: "1000000000000618"
+					item: { count: 1, id: "naturescompass:naturescompass" }
+					type: "item"
+				}
+			]
+			x: -2.75d
+			y: -4.5d
+		}
+		{
+			id: "1000000000000619"
+			rewards: [
+				{
+					auto: "disabled"
+					exclude_from_claim_all: true
+					id: "100000000000061A"
+					table_id: 1152921504606848752L
+					type: "random"
+				}
+				{
+					auto: "disabled"
+					id: "100000000000061B"
+					type: "xp"
+					xp: 100
+				}
+			]
+			tasks: [
+				{
+					id: "100000000000061C"
+					item: { count: 1, id: "explorerscompass:explorerscompass" }
+					type: "item"
+				}
+			]
+			x: -5.0d
+			y: -3.75d
+		}
+		{
+			icon: { count: 1, id: "comforts:sleeping_bag_red" }
+			id: "100000000000061D"
+			rewards: [
+				{
+					auto: "disabled"
+					exclude_from_claim_all: true
+					id: "100000000000061E"
+					table_id: 1152921504606848752L
+					type: "random"
+				}
+				{
+					auto: "disabled"
+					id: "100000000000061F"
+					type: "xp"
+					xp: 75
+				}
+			]
+			tasks: [
+				{
+					id: "1000000000000620"
+					item: {
+						components: {
+							"ftbfiltersystem:filter": "ftbfiltersystem:item_tag(comforts:sleeping_bags)"
+						}
+						count: 1
+						id: "ftbfiltersystem:smart_filter"
+					}
+					type: "item"
+				}
+			]
+			x: -3.5d
+			y: -3.75d
+		}
+		{
+			icon: { count: 1, id: "constructionstick:diamond_stick" }
+			id: "1000000000000621"
+			rewards: [
+				{
+					auto: "disabled"
+					exclude_from_claim_all: true
+					id: "1000000000000622"
+					table_id: 1152921504606848752L
+					type: "random"
+				}
+				{
+					auto: "disabled"
+					id: "1000000000000623"
+					type: "xp"
+					xp: 100
+				}
+			]
+			tasks: [
+				{
+					id: "1000000000000624"
+					item: {
+						components: {
+							"ftbfiltersystem:filter": "ftbfiltersystem:item_tag(constructionstick:construction_sticks)"
+						}
+						count: 1
+						id: "ftbfiltersystem:smart_filter"
+					}
+					type: "item"
+				}
+			]
+			x: 4.25d
+			y: -6.25d
+		}
+		{
+			icon: { count: 1, id: "buildinggadgets2:gadget_building" }
+			id: "1000000000000625"
+			rewards: [
+				{
+					auto: "disabled"
+					exclude_from_claim_all: true
+					id: "1000000000000626"
+					table_id: 1152921504606848752L
+					type: "random"
+				}
+				{
+					auto: "disabled"
+					id: "1000000000000627"
+					type: "xp"
+					xp: 150
+				}
+			]
+			tasks: [
+				{
+					id: "1000000000000628"
+					item: {
+						components: {
+							"ftbfiltersystem:filter": "ftbfiltersystem:or(ftbfiltersystem:item(buildinggadgets2:gadget_building)ftbfiltersystem:item(buildinggadgets2:gadget_exchanging)ftbfiltersystem:item(buildinggadgets2:gadget_copy_paste)ftbfiltersystem:item(buildinggadgets2:gadget_cut_paste)ftbfiltersystem:item(buildinggadgets2:gadget_destruction))"
+						}
+						count: 1
+						id: "ftbfiltersystem:smart_filter"
+					}
+					type: "item"
+				}
+			]
+			x: 3.5d
+			y: -5.5d
+		}
+		{
+			icon: { count: 1, id: "mininggadgets:mininggadget" }
+			id: "1000000000000629"
+			rewards: [
+				{
+					auto: "disabled"
+					exclude_from_claim_all: true
+					id: "100000000000062A"
+					table_id: 1152921504606848752L
+					type: "random"
+				}
+				{
+					auto: "disabled"
+					id: "100000000000062B"
+					type: "xp"
+					xp: 150
+				}
+			]
+			tasks: [
+				{
+					id: "100000000000062C"
+					item: {
+						components: {
+							"ftbfiltersystem:filter": "ftbfiltersystem:or(ftbfiltersystem:item(mininggadgets:mininggadget_simple)ftbfiltersystem:item(mininggadgets:mininggadget_fancy)ftbfiltersystem:item(mininggadgets:mininggadget))"
+						}
+						count: 1
+						id: "ftbfiltersystem:smart_filter"
+					}
+					type: "item"
+				}
+			]
+			x: 5.0d
+			y: -5.5d
+		}
+		{
+			id: "100000000000062D"
+			rewards: [
+				{
+					auto: "disabled"
+					exclude_from_claim_all: true
+					id: "100000000000062E"
+					table_id: 1152921504606848752L
+					type: "random"
+				}
+				{
+					auto: "disabled"
+					id: "100000000000062F"
+					type: "xp"
+					xp: 75
+				}
+			]
+			tasks: [
+				{
+					id: "1000000000000630"
+					item: { count: 1, id: "measurements:tape_measure" }
+					type: "item"
+				}
+			]
+			x: 2.75d
+			y: -4.75d
+		}
+		{
+			id: "1000000000000631"
+			rewards: [
+				{
+					auto: "disabled"
+					exclude_from_claim_all: true
+					id: "1000000000000632"
+					table_id: 1152921504606848752L
+					type: "random"
+				}
+				{
+					auto: "disabled"
+					id: "1000000000000633"
+					type: "xp"
+					xp: 150
+				}
+			]
+			tasks: [
+				{
+					id: "1000000000000634"
+					item: { count: 1, id: "mbtool:mbtool" }
+					type: "item"
+				}
+			]
+			x: 4.25d
+			y: -4.75d
+		}
+		{
+			id: "1000000000000635"
+			rewards: [
+				{
+					auto: "disabled"
+					exclude_from_claim_all: true
+					id: "1000000000000636"
+					table_id: 1152921504606848752L
+					type: "random"
+				}
+				{
+					auto: "disabled"
+					id: "1000000000000637"
+					type: "xp"
+					xp: 100
+				}
+			]
+			tasks: [
+				{
+					id: "1000000000000638"
+					item: { count: 1, id: "pipe_connector:pipe_connector" }
+					type: "item"
+				}
+			]
+			x: 5.75d
+			y: -4.75d
+		}
+		{
+			id: "1000000000000639"
+			rewards: [
+				{
+					auto: "disabled"
+					exclude_from_claim_all: true
+					id: "100000000000063A"
+					table_id: 1152921504606848752L
+					type: "random"
+				}
+				{
+					auto: "disabled"
+					id: "100000000000063B"
+					type: "xp"
+					xp: 100
+				}
+			]
+			tasks: [
+				{
+					id: "100000000000063C"
+					item: { count: 1, id: "crystalix:crystalix_wand" }
+					type: "item"
+				}
+			]
+			x: 3.5d
+			y: -4.0d
+		}
+		{
+			icon: { count: 1, id: "glassential:glass_ethereal" }
+			id: "100000000000063D"
+			rewards: [
+				{
+					auto: "disabled"
+					exclude_from_claim_all: true
+					id: "100000000000063E"
+					table_id: 1152921504606848752L
+					type: "random"
+				}
+				{
+					auto: "disabled"
+					id: "100000000000063F"
+					type: "xp"
+					xp: 100
+				}
+			]
+			tasks: [
+				{
+					id: "1000000000000640"
+					item: {
+						components: {
+							"ftbfiltersystem:filter": "ftbfiltersystem:or(ftbfiltersystem:item(glassential:glass_ethereal)ftbfiltersystem:item(glassential:glass_ethereal_reverse)ftbfiltersystem:item(glassential:glass_dark_ethereal)ftbfiltersystem:item(glassential:glass_dark_ethereal_reverse)ftbfiltersystem:item(glassential:glass_ghostly)ftbfiltersystem:item(glassential:glass_light)ftbfiltersystem:item(glassential:glass_redstone))"
+						}
+						count: 1
+						id: "ftbfiltersystem:smart_filter"
+					}
+					type: "item"
+				}
+			]
+			x: 5.0d
+			y: -4.0d
+		}
+		{
+			icon: { count: 1, id: "laserbridges:laser_source_block" }
+			id: "1000000000000641"
+			rewards: [
+				{
+					auto: "disabled"
+					exclude_from_claim_all: true
+					id: "1000000000000642"
+					table_id: 1152921504606848752L
+					type: "random"
+				}
+				{
+					auto: "disabled"
+					id: "1000000000000643"
+					type: "xp"
+					xp: 150
+				}
+			]
+			tasks: [
+				{
+					id: "1000000000000644"
+					item: {
+						components: {
+							"ftbfiltersystem:filter": "ftbfiltersystem:or(ftbfiltersystem:item(laserbridges:laser_source_block)ftbfiltersystem:item(laserbridges:laser_fence_source_block))"
+						}
+						count: 1
+						id: "ftbfiltersystem:smart_filter"
+					}
+					type: "item"
+				}
+			]
+			x: 4.25d
+			y: -3.25d
+		}
+		{
+			id: "1000000000000645"
+			rewards: [
+				{
+					auto: "disabled"
+					exclude_from_claim_all: true
+					id: "1000000000000646"
+					table_id: 1152921504606848752L
+					type: "random"
+				}
+				{
+					auto: "disabled"
+					id: "1000000000000647"
+					type: "xp"
+					xp: 75
+				}
+			]
+			tasks: [
+				{
+					id: "1000000000000648"
+					item: { count: 1, id: "packingtape:tape" }
+					type: "item"
+				}
+			]
+			x: -7.0d
+			y: -0.75d
+		}
+		{
+			icon: { count: 1, id: "trashcans:ultimate_trash_can" }
+			id: "1000000000000649"
+			rewards: [
+				{
+					auto: "disabled"
+					exclude_from_claim_all: true
+					id: "100000000000064A"
+					table_id: 1152921504606848752L
+					type: "random"
+				}
+				{
+					auto: "disabled"
+					id: "100000000000064B"
+					type: "xp"
+					xp: 100
+				}
+			]
+			tasks: [
+				{
+					id: "100000000000064C"
+					item: {
+						components: {
+							"ftbfiltersystem:filter": "ftbfiltersystem:or(ftbfiltersystem:item(trashcans:item_trash_can)ftbfiltersystem:item(trashcans:liquid_trash_can)ftbfiltersystem:item(trashcans:energy_trash_can)ftbfiltersystem:item(trashcans:ultimate_trash_can))"
+						}
+						count: 1
+						id: "ftbfiltersystem:smart_filter"
+					}
+					type: "item"
+				}
+			]
+			x: -5.5d
+			y: -0.75d
+		}
+		{
+			id: "100000000000064D"
+			rewards: [
+				{
+					auto: "disabled"
+					exclude_from_claim_all: true
+					id: "100000000000064E"
+					table_id: 1152921504606848752L
+					type: "random"
+				}
+				{
+					auto: "disabled"
+					id: "100000000000064F"
+					type: "xp"
+					xp: 150
+				}
+			]
+			tasks: [
+				{
+					id: "1000000000000650"
+					item: { count: 1, id: "dimstorage:dimensional_chest" }
+					type: "item"
+				}
+			]
+			x: -7.75d
+			y: 0.0d
+		}
+		{
+			id: "1000000000000651"
+			rewards: [
+				{
+					auto: "disabled"
+					exclude_from_claim_all: true
+					id: "1000000000000652"
+					table_id: 1152921504606848752L
+					type: "random"
+				}
+				{
+					auto: "disabled"
+					id: "1000000000000653"
+					type: "xp"
+					xp: 150
+				}
+			]
+			tasks: [
+				{
+					id: "1000000000000654"
+					item: { count: 1, id: "dimstorage:dimensional_tank" }
+					type: "item"
+				}
+			]
+			x: -6.25d
+			y: 0.0d
+		}
+		{
+			id: "1000000000000655"
+			rewards: [
+				{
+					auto: "disabled"
+					exclude_from_claim_all: true
+					id: "1000000000000656"
+					table_id: 1152921504606848752L
+					type: "random"
+				}
+				{
+					auto: "disabled"
+					id: "1000000000000657"
+					type: "xp"
+					xp: 100
+				}
+			]
+			tasks: [
+				{
+					id: "1000000000000658"
+					item: { count: 1, id: "toolbelt:belt" }
+					type: "item"
+				}
+			]
+			x: -4.75d
+			y: 0.0d
+		}
+		{
+			id: "1000000000000659"
+			rewards: [
+				{
+					auto: "disabled"
+					exclude_from_claim_all: true
+					id: "100000000000065A"
+					table_id: 1152921504606848752L
+					type: "random"
+				}
+				{
+					auto: "disabled"
+					id: "100000000000065B"
+					type: "xp"
+					xp: 100
+				}
+			]
+			tasks: [
+				{
+					id: "100000000000065C"
+					item: { count: 1, id: "belts:belt" }
+					type: "item"
+				}
+			]
+			x: -7.0d
+			y: 0.75d
+		}
+		{
+			icon: { count: 1, id: "minecraft:bundle" }
+			id: "100000000000065D"
+			rewards: [
+				{
+					auto: "disabled"
+					id: "100000000000065E"
+					type: "xp"
+					xp: 50
+				}
+			]
+			shape: "rsquare"
+			tasks: [
+				{
+					id: "100000000000065F"
+					type: "checkmark"
+				}
+			]
+			x: -5.5d
+			y: 0.75d
+		}
+		{
+			id: "1000000000000660"
+			rewards: [
+				{
+					auto: "disabled"
+					exclude_from_claim_all: true
+					id: "1000000000000661"
+					table_id: 1152921504606848752L
+					type: "random"
+				}
+				{
+					auto: "disabled"
+					id: "1000000000000662"
+					type: "xp"
+					xp: 100
+				}
+			]
+			tasks: [
+				{
+					id: "1000000000000663"
+					item: { count: 1, id: "charginggadgets:charging_station" }
+					type: "item"
+				}
+			]
+			x: 5.5d
+			y: -0.75d
+		}
+		{
+			icon: { count: 1, id: "fluxnetworks:flux_plug" }
+			id: "1000000000000664"
+			rewards: [
+				{
+					auto: "disabled"
+					exclude_from_claim_all: true
+					id: "1000000000000665"
+					table_id: 1152921504606848752L
+					type: "random"
+				}
+				{
+					auto: "disabled"
+					id: "1000000000000666"
+					type: "xp"
+					xp: 150
+				}
+			]
+			tasks: [
+				{
+					id: "1000000000000667"
+					item: { count: 1, id: "fluxnetworks:flux_plug" }
+					type: "item"
+				}
+				{
+					id: "1000000000000668"
+					item: { count: 1, id: "fluxnetworks:flux_point" }
+					type: "item"
+				}
+			]
+			x: 7.0d
+			y: -0.75d
+		}
+		{
+			id: "1000000000000669"
+			rewards: [
+				{
+					auto: "disabled"
+					exclude_from_claim_all: true
+					id: "100000000000066A"
+					table_id: 1152921504606848752L
+					type: "random"
+				}
+				{
+					auto: "disabled"
+					id: "100000000000066B"
+					type: "xp"
+					xp: 150
+				}
+			]
+			tasks: [
+				{
+					id: "100000000000066C"
+					item: { count: 1, id: "fluxnetworks:flux_controller" }
+					type: "item"
+				}
+			]
+			x: 6.25d
+			y: 0.0d
+		}
+		{
+			id: "100000000000066D"
+			rewards: [
+				{
+					auto: "disabled"
+					exclude_from_claim_all: true
+					id: "100000000000066E"
+					table_id: 1152921504606848752L
+					type: "random"
+				}
+				{
+					auto: "disabled"
+					id: "100000000000066F"
+					type: "xp"
+					xp: 100
+				}
+			]
+			tasks: [
+				{
+					id: "1000000000000670"
+					item: { count: 1, id: "demagnetizer:demagnetizer" }
+					type: "item"
+				}
+			]
+			x: 5.5d
+			y: 0.75d
+		}
+		{
+			icon: { count: 1, id: "little_big_redstone:red_microchip" }
+			id: "1000000000000671"
+			rewards: [
+				{
+					auto: "disabled"
+					exclude_from_claim_all: true
+					id: "1000000000000672"
+					table_id: 1152921504606848752L
+					type: "random"
+				}
+				{
+					auto: "disabled"
+					id: "1000000000000673"
+					type: "xp"
+					xp: 100
+				}
+			]
+			tasks: [
+				{
+					id: "1000000000000674"
+					item: {
+						components: {
+							"ftbfiltersystem:filter": "ftbfiltersystem:item_tag(little_big_redstone:microchips)"
+						}
+						count: 1
+						id: "ftbfiltersystem:smart_filter"
+					}
+					type: "item"
+				}
+			]
+			x: 7.0d
+			y: 0.75d
+		}
+		{
+			icon: { count: 1, id: "botanypots:terracotta_hopper_botany_pot" }
+			id: "1000000000000675"
+			rewards: [
+				{
+					auto: "disabled"
+					exclude_from_claim_all: true
+					id: "1000000000000676"
+					table_id: 1152921504606848752L
+					type: "random"
+				}
+				{
+					auto: "disabled"
+					id: "1000000000000677"
+					type: "xp"
+					xp: 100
+				}
+			]
+			tasks: [
+				{
+					id: "1000000000000678"
+					item: {
+						components: {
+							"ftbfiltersystem:filter": "ftbfiltersystem:item_tag(botanypots:botany_pots)"
+						}
+						count: 1
+						id: "ftbfiltersystem:smart_filter"
+					}
+					type: "item"
+				}
+			]
+			x: -5.0d
+			y: 3.75d
+		}
+		{
+			icon: { count: 1, id: "magnumtorch:diamond_magnum_torch" }
+			id: "1000000000000679"
+			rewards: [
+				{
+					auto: "disabled"
+					exclude_from_claim_all: true
+					id: "100000000000067A"
+					table_id: 1152921504606848752L
+					type: "random"
+				}
+				{
+					auto: "disabled"
+					id: "100000000000067B"
+					type: "xp"
+					xp: 100
+				}
+			]
+			tasks: [
+				{
+					id: "100000000000067C"
+					item: {
+						components: {
+							"ftbfiltersystem:filter": "ftbfiltersystem:or(ftbfiltersystem:item(magnumtorch:diamond_magnum_torch)ftbfiltersystem:item(magnumtorch:emerald_magnum_torch)ftbfiltersystem:item(magnumtorch:amethyst_magnum_torch))"
+						}
+						count: 1
+						id: "ftbfiltersystem:smart_filter"
+					}
+					type: "item"
+				}
+			]
+			x: -3.5d
+			y: 3.75d
+		}
+		{
+			icon: { count: 1, id: "animal_pen:animal_cage" }
+			id: "100000000000067D"
+			rewards: [
+				{
+					auto: "disabled"
+					exclude_from_claim_all: true
+					id: "100000000000067E"
+					table_id: 1152921504606848752L
+					type: "random"
+				}
+				{
+					auto: "disabled"
+					id: "100000000000067F"
+					type: "xp"
+					xp: 100
+				}
+			]
+			tasks: [
+				{
+					id: "1000000000000680"
+					item: { count: 1, id: "animal_pen:animal_cage" }
+					type: "item"
+				}
+				{
+					id: "1000000000000681"
+					item: {
+						components: {
+							"ftbfiltersystem:filter": "ftbfiltersystem:item_tag(animal_pen:animal_pens)"
+						}
+						count: 1
+						id: "ftbfiltersystem:smart_filter"
+					}
+					type: "item"
+				}
+			]
+			x: -5.75d
+			y: 4.5d
+		}
+		{
+			id: "1000000000000682"
+			rewards: [
+				{
+					auto: "disabled"
+					exclude_from_claim_all: true
+					id: "1000000000000683"
+					table_id: 1152921504606848752L
+					type: "random"
+				}
+				{
+					auto: "disabled"
+					id: "1000000000000684"
+					type: "xp"
+					xp: 150
+				}
+			]
+			tasks: [
+				{
+					id: "1000000000000685"
+					item: { count: 1, id: "mob_grinding_utils:saw" }
+					type: "item"
+				}
+			]
+			x: -4.25d
+			y: 4.5d
+		}
+		{
+			id: "1000000000000686"
+			rewards: [
+				{
+					auto: "disabled"
+					exclude_from_claim_all: true
+					id: "1000000000000687"
+					table_id: 1152921504606848752L
+					type: "random"
+				}
+				{
+					auto: "disabled"
+					id: "1000000000000688"
+					type: "xp"
+					xp: 150
+				}
+			]
+			tasks: [
+				{
+					id: "1000000000000689"
+					item: { count: 1, id: "mob_grinding_utils:absorption_hopper" }
+					type: "item"
+				}
+			]
+			x: -2.75d
+			y: 4.5d
+		}
+		{
+			id: "100000000000068A"
+			rewards: [
+				{
+					auto: "disabled"
+					exclude_from_claim_all: true
+					id: "100000000000068B"
+					table_id: 1152921504606848752L
+					type: "random"
+				}
+				{
+					auto: "disabled"
+					id: "100000000000068C"
+					type: "xp"
+					xp: 100
+				}
+			]
+			tasks: [
+				{
+					id: "100000000000068D"
+					item: { count: 1, id: "dummmmmmy:target_dummy" }
+					type: "item"
+				}
+			]
+			x: -5.0d
+			y: 5.25d
+		}
+		{
+			id: "100000000000068E"
+			rewards: [
+				{
+					auto: "disabled"
+					exclude_from_claim_all: true
+					id: "100000000000068F"
+					table_id: 1152921504606848752L
+					type: "random"
+				}
+				{
+					auto: "disabled"
+					id: "1000000000000690"
+					type: "xp"
+					xp: 150
+				}
+			]
+			tasks: [
+				{
+					id: "1000000000000691"
+					item: { count: 1, id: "gateways:gate_pearl" }
+					type: "item"
+				}
+			]
+			x: -3.5d
+			y: 5.25d
+		}
+		{
+			id: "1000000000000692"
+			rewards: [
+				{
+					auto: "disabled"
+					exclude_from_claim_all: true
+					id: "1000000000000693"
+					table_id: 1152921504606848752L
+					type: "random"
+				}
+				{
+					auto: "disabled"
+					id: "1000000000000694"
+					type: "xp"
+					xp: 75
+				}
+			]
+			tasks: [
+				{
+					id: "1000000000000695"
+					item: { count: 1, id: "solcarrot:food_book" }
+					type: "item"
+				}
+			]
+			x: 2.75d
+			y: 3.75d
+		}
+		{
+			icon: { count: 1, id: "artifacts:cloud_in_a_bottle" }
+			id: "1000000000000696"
+			rewards: [
+				{
+					auto: "disabled"
+					exclude_from_claim_all: true
+					id: "1000000000000697"
+					table_id: 1152921504606848752L
+					type: "random"
+				}
+				{
+					auto: "disabled"
+					id: "1000000000000698"
+					type: "xp"
+					xp: 150
+				}
+			]
+			tasks: [
+				{
+					id: "1000000000000699"
+					item: {
+						components: {
+							"ftbfiltersystem:filter": "ftbfiltersystem:item_tag(artifacts:artifacts)"
+						}
+						count: 1
+						id: "ftbfiltersystem:smart_filter"
+					}
+					type: "item"
+				}
+			]
+			x: 4.25d
+			y: 3.75d
+		}
+		{
+			id: "100000000000069A"
+			rewards: [
+				{
+					auto: "disabled"
+					exclude_from_claim_all: true
+					id: "100000000000069B"
+					table_id: 1152921504606848752L
+					type: "random"
+				}
+				{
+					auto: "disabled"
+					id: "100000000000069C"
+					type: "xp"
+					xp: 75
+				}
+			]
+			tasks: [
+				{
+					id: "100000000000069D"
+					item: { count: 1, id: "parcool:parcool_guide" }
+					type: "item"
+				}
+			]
+			x: 5.75d
+			y: 3.75d
+		}
+		{
+			icon: { count: 1, id: "graveless:spirit_compass" }
+			id: "100000000000069E"
+			rewards: [
+				{
+					auto: "disabled"
+					id: "100000000000069F"
+					type: "xp"
+					xp: 50
+				}
+			]
+			shape: "rsquare"
+			tasks: [
+				{
+					id: "10000000000006A0"
+					type: "checkmark"
+				}
+			]
+			x: 3.5d
+			y: 4.5d
+		}
+		{
+			icon: { count: 1, id: "minecraft:diamond_pickaxe" }
+			id: "10000000000006A1"
+			rewards: [
+				{
+					auto: "disabled"
+					id: "10000000000006A2"
+					type: "xp"
+					xp: 50
+				}
+			]
+			shape: "rsquare"
+			tasks: [
+				{
+					id: "10000000000006A3"
+					type: "checkmark"
+				}
+			]
+			x: 5.0d
+			y: 4.5d
+		}
+		{
+			icon: { count: 1, id: "lootr:lootr_chest" }
+			id: "10000000000006A4"
+			rewards: [
+				{
+					auto: "disabled"
+					id: "10000000000006A5"
+					type: "xp"
+					xp: 50
+				}
+			]
+			shape: "rsquare"
+			tasks: [
+				{
+					id: "10000000000006A6"
+					type: "checkmark"
+				}
+			]
+			x: 2.75d
+			y: 5.25d
+		}
+		{
+			icon: { count: 1, id: "minecraft:crafting_table" }
+			id: "10000000000006A7"
+			rewards: [
+				{
+					auto: "disabled"
+					id: "10000000000006A8"
+					type: "xp"
+					xp: 50
+				}
+			]
+			shape: "rsquare"
+			tasks: [
+				{
+					id: "10000000000006A9"
+					type: "checkmark"
+				}
+			]
+			x: 4.25d
+			y: 5.25d
+		}
+		{
+			icon: { count: 1, id: "minecraft:note_block" }
+			id: "10000000000006AA"
+			rewards: [
+				{
+					auto: "disabled"
+					id: "10000000000006AB"
+					type: "xp"
+					xp: 50
+				}
+			]
+			shape: "rsquare"
+			tasks: [
+				{
+					id: "10000000000006AC"
+					type: "checkmark"
+				}
+			]
+			x: 5.75d
+			y: 5.25d
+		}
+	]
+}

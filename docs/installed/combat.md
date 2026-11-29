@@ -31,3 +31,9 @@ Each mod is listed once. Decision notes stay in [`docs/mods/`](../mods/manifest.
 | ParCool! ~ Minecraft Parkour ~ | `ParCool-1.21.1-4.0.2.0.jar` | both | `core`, `melee` | Parkour: dodge, wall run, crawl. |
 | ParCool+ Compatibility++  | `ParCool-CompatibilityAddon-1.21.1-3.4.3.3-1.2.1.jar` | both | `compat`, `melee` | ParCool bridges to other mods. |
 | Punchy! - First person animations | `punchy-3.2b-neoforge-1.21.1.jar` | client | `core`, `melee` | First-person punch animation. Hidden while Epic Fight mode is on. |
+
+## Superpowers
+
+| Mod | File | Side | Tags | What it adds |
+|---|---|---|---|---|
+| Marvel Superheroes | `marvel-2.1.0-pre6-1.21.1-neoforge.jar` | both | `core`, `melee`, `world-data` | Craftable Marvel superhero suits, weapons, and abilities. |

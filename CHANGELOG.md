@@ -19,6 +19,27 @@ Minecraft 1.20.1 Forge history lives on branch `forge-1.20.1` (tag `archive/forg
 
 ### Removed
 
+## [0.3.0] - 2026-11-30
+
+### Added
+
+- Added the **Deeper and Darker** (`The Otherside` dimension) and **Eternal Starlight** (`Starlight` dimension) realms, **L_Ender's Cataclysm** (+ Lionfish API) boss dungeons, **Towns and Towers** (+ Cristel Lib) and **Medieval Buildings** settlements, **Easy NPC** (+ Core & Config UI) for hub NPCs, **Marvel Superheroes** craftable hero suits and abilities, and **In Control!** for progression-based spawn tuning.
+- Added the **Fractured Realities** core progression infrastructure: Almost Unified ore/material config, Armageddon tier-tag gating across modded tools/armor, 29 custom KubeJS progression & collectible lore items, cross-mod & Tri-Act endgame recipes (Keystones, 12 Fracture Seals, Sovereign's Crown, Chronos-Singularity Ark, and Post-Game Creative unlocks), bypass-proof dimension locks with live Reality Collision alerts, three Gateways to Eternity finale events, and Overworld/Nether spawn tuning rules.
+- Added the full **Fractured Realities** FTB Quests campaign (9 chapter groups, 15 new main/side/lore chapters with progressive hidden reveals for Act II: Dominion, Act III: The Ark, and Live Reality Collisions, plus 2 balanced reward tables) and configured **The Lost Cities** `rarecities` Overworld profile alongside `lostcities:lostcity`.
+- Gated **Apotheosis** World Tiers (`Frontier`, `Ascent`, `Summit`, `Pinnacle`) behind Armageddon Keeper milestones, extended anti-bypass gates to Just Dire Things' `Time Wand`, AE2/Refined Storage interdimensional wireless boosters, and `Infinity Storage` drives, and added collectible Lore Datapad & Tablet bonus drops to structure chests across the Overworld, Nether, Deep Dark, and End.
+- Added the **Useful Mods** FTB Quests chapter under Getting Started, introducing the pack's small utility, travel, building, storage, power, farming, and quality-of-life mods in a categorized constellation with a Useful Supplies reward table.
+
+### Changed
+
+- Updated 60 mods to their latest CurseForge releases (respecting existing JEI, Ars Elemental, and Berezka's library pins).
+
+### Fixed
+
+- Updated `[TaCZ] Refit` to `v0.06.1-HOTFIX` to fix a client crash when rendering TaCZ gun attachments on TaCZ 1.2.0.
+- Fixed the Target Dummy (`dummmmmmy:target_dummy`) item texture showing missing purple-black squares due to TaCZ Runtime Compat's `dummy` ResourceLocation filter.
+- Updated Lead and Leylines Patches to 0.2.5: retires the obsolete Singulo JEI null-result patch (fixed upstream in Singulo 0.23.2) so the pack loads cleanly with Singulo 0.23.2, guards CelesTech's Holotableta wiki against recipes with null results, and bridges Sodium 0.8.14-beta.2's `VertexBufferWriter.push` → `sodium$push` rename for GeckolibBetterFPS, Create Better FPS, and Iceberg.
+- Fixed broken block tag references in `minecraft:needs_stone_tool` (from Industrial Foregoing Extra) and `smartstock:farmer_harvestable` (`#c:crops`) so tool-tier tags load cleanly without Load My F***ing Tags warnings.
+
 ## [0.2.10] - 2026-11-27
 
 ### Added

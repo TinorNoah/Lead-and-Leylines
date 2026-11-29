@@ -161,6 +161,12 @@ mods = [
   { file = "punchy.pw.toml", blurb = "First-person punch animation. Hidden while Epic Fight mode is on.", tags = ["core", "melee"] },
 ]
 
+[[category.group]]
+name = "Superpowers"
+mods = [
+  { file = "marvel-superheroes.pw.toml", blurb = "Craftable Marvel superhero suits, weapons, and abilities.", tags = ["core", "melee", "world-data"] },
+]
+
 [[category]]
 slug = "bosses"
 title = "Bosses"
@@ -184,6 +190,13 @@ mods = [
 name = "Mowzie's Mobs"
 mods = [
   { file = "mowzies-mobs.pw.toml", blurb = "Mowzie's bosses and their guards.", tags = ["core", "boss"] },
+]
+
+[[category.group]]
+name = "L_Ender's Cataclysm"
+mods = [
+  { file = "lendercataclysm.pw.toml", blurb = "Massive boss dungeons, ancient bosses, and high-tier weapons.", tags = ["core", "boss", "world-data"] },
+  { file = "lionfish-api.pw.toml", blurb = "Animation library L_Ender's Cataclysm needs.", tags = ["library", "boss"] },
 ]
 
 [[category.group]]
@@ -246,6 +259,7 @@ mods = [
   { file = "mob-grinding-utils.pw.toml", blurb = "Mob farm machines and spikes.", tags = ["core", "mob", "world-data"] },
   { file = "mob-grinding-utils-vanillafied.pw.toml", blurb = "Resource pack. Vanilla-styled Mob Grinding Utils textures.", tags = ["resource-pack", "mob"] },
   { file = "buff-mobs.pw.toml", blurb = "Makes mobs harder, per mob type.", tags = ["addon", "mob"] },
+  { file = "in-control.pw.toml", blurb = "Configurable mob spawn rules by tier, biome, and distance.", tags = ["addon", "mob"] },
 { file = "animal-pens.pw.toml", blurb = "Stores farm animals in pens so they stop ticking.", tags = ["addon", "mob", "optimizer"] },
 { file = "magnum-torch.pw.toml", blurb = "Torch that blocks mob spawns over a large area.", tags = ["addon", "mob", "gameplay"] },
   { file = "grim-soul-industries.pw.toml", blurb = "Laser grinders, mob capture, and virtual farms.", tags = ["core", "mob", "tech", "world-data"] },
@@ -309,6 +323,9 @@ mods = [
   { file = "quantified-api.pw.toml", blurb = "Library Lost Cities: Multithreaded needs.", tags = ["library", "structure", "worldgen"] },
   { file = "compat-structure.pw.toml", blurb = "Structures that bridge other structure mods.", tags = ["compat", "structure", "worldgen", "world-data"] },
   { file = "compat-api.pw.toml", blurb = "Library Compat Structure needs.", tags = ["library", "structure"] },
+  { file = "towns-and-towers.pw.toml", blurb = "Architectural biome villages, keeps, pillager outposts, and ships.", tags = ["core", "structure", "worldgen", "world-data"] },
+  { file = "cristel-lib.pw.toml", blurb = "Structure library Towns and Towers needs.", tags = ["library", "structure", "worldgen"] },
+  { file = "medieval-buildings.pw.toml", blurb = "Medieval castles, fortresses, and dungeons across the Overworld.", tags = ["addon", "structure", "worldgen", "world-data"] },
 ]
 
 [[category.group]]
@@ -942,6 +959,8 @@ mods = [
   { file = "tw-resurrection.pw.toml", blurb = "Respawn Twilight Forest bosses.", tags = ["addon", "exploration", "twilight-forest", "world-data"] },
   { file = "twilight-forest-dungeons-villages.pw.toml", blurb = "Twilight Forest villages and dungeons.", tags = ["addon", "exploration", "twilight-forest", "world-data"] },
   { file = "twilight-endgame.pw.toml", blurb = "Ruler of the Land boss at the Final Castle plateau.", tags = ["addon", "exploration", "twilight-forest", "world-data"] },
+  { file = "deeperdarker.pw.toml", blurb = "The Otherside sculk dimension, Warden gear, and Ancient City expansion.", tags = ["core", "exploration", "worldgen", "world-data"] },
+  { file = "eternal-starlight.pw.toml", blurb = "Starlight astral dimension with unique biomes, bosses, and magic gear.", tags = ["core", "exploration", "worldgen", "world-data"] },
 ]
 
 [[category]]
@@ -989,6 +1008,14 @@ mods = [
   { file = "get-it-together-drops.pw.toml", blurb = "Dropped stacks merge by tag.", tags = ["addon", "gameplay"] },
   { file = "heyberryshutup.pw.toml", blurb = "Villagers stop taking berry bush damage.", tags = ["addon", "gameplay"] },
   { file = "tool-belt.pw.toml", blurb = "A second belt for tools and weapons.", tags = ["addon", "gameplay"] },
+]
+
+[[category.group]]
+name = "NPCs and hub"
+mods = [
+  { file = "easy-npc.pw.toml", blurb = "Custom interactive NPCs with dialogues, skins, and shops.", tags = ["core", "gameplay"] },
+  { file = "easy-npc-core.pw.toml", blurb = "Core runtime library Easy NPC needs.", tags = ["library", "gameplay"] },
+  { file = "easy-npc-config-ui.pw.toml", blurb = "Configuration interface for Easy NPC.", tags = ["addon", "gameplay"] },
 ]
 
 [[category]]

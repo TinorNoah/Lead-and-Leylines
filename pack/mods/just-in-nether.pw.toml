@@ -1,13 +1,13 @@
 name = "Just-In NETHER"
-filename = "just_in_nether-1.2.4-neoforge-1.21.1.jar"
+filename = "just_in_nether-1.2.5-neoforge-1.21.1.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "8882097d47b9d2e2a8a226f4e0a89edd0b0a8ca4"
+hash = "d6814b383efab1bc030566d241a4826001f1fe50"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 9507865
+file-id = 9731041
 project-id = 1074911
