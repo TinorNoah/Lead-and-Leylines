@@ -13,6 +13,10 @@ type Props = {
   onHoverMod?: (mod: EnrichedMod | null) => void;
 };
 
+function round2(n: number): number {
+  return Math.round(n * 100) / 100;
+}
+
 export function LeylineGraph2D({ graph, mode, onSelectMod, onHoverMod }: Props) {
   const [hoveredId, setHoveredId] = useState<string | null>(null);
 
@@ -26,8 +30,8 @@ export function LeylineGraph2D({ graph, mode, onSelectMod, onHoverMod }: Props) 
       const ring = idx < 10 ? 78 : idx < 22 ? 128 : 168;
       return {
         node,
-        sx: 320 + Math.cos(angle) * ring * 1.45,
-        sy: 170 + Math.sin(angle) * ring * 0.78,
+        sx: round2(320 + Math.cos(angle) * ring * 1.45),
+        sy: round2(170 + Math.sin(angle) * ring * 0.78),
       };
     });
     const posMap = new Map(projected.map((p) => [p.node.id, p]));
@@ -92,7 +96,7 @@ export function LeylineGraph2D({ graph, mode, onSelectMod, onHoverMod }: Props) 
         const isHovered = hoveredId === node.id;
         const inChain = activeChain?.nodeIds.has(node.id) ?? false;
         const dimmed = Boolean(activeChain) && !inChain;
-        const radius = Math.min(8.5, 3.2 + Math.sqrt(node.degree) * 1.15);
+        const radius = round2(Math.min(9.5, Math.max(3.2, 3.2 + Math.log1p(node.downstreamCount) * 2.1)));
 
         return (
           <g

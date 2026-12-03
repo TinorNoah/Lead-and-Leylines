@@ -6,7 +6,7 @@ import { memo, useEffect, useLayoutEffect, useRef, useState } from "react";
 
 import { ModIcon } from "@/components/ModIcon";
 import { Badge } from "@/components/ui/badge";
-import { sideLabel } from "@/lib/format";
+import { displayName, sideLabel } from "@/lib/format";
 import type { DualityMode } from "@/lib/preferences";
 import type { EnrichedMod } from "@/lib/types";
 import { cn } from "@/lib/utils";
@@ -100,7 +100,7 @@ const ModListRow = memo(function ModListRow({
           <div className="flex h-7.5 w-7.5 shrink-0 items-center justify-center overflow-hidden rounded-sm border border-rule bg-surface-alt">
             <ModIcon name={mod.name} iconUrl={mod.iconUrl} size={30} textClassName="text-[11px]" />
           </div>
-          <span className="truncate font-medium text-foreground">{mod.name}</span>
+          <span className="truncate font-medium text-foreground">{displayName(mod.name)}</span>
         </div>
       </div>
       <div role="cell" className="truncate px-3.5 py-2.5 text-muted">

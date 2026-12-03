@@ -11,6 +11,7 @@ import {
 } from "../src/lib/chunks.ts";
 import { getCategoryTheme } from "../src/lib/categoryThemes.ts";
 import { computeLeylineGraph, getDependencyChain, parseDependencyEdges } from "../src/lib/dependencies.ts";
+import { displayName } from "../src/lib/format.ts";
 import { missingFetchableMods } from "../src/lib/metadata.ts";
 import { isPackReleaseTag, pickReleaseChannels } from "../src/lib/release.ts";
 import { computeRangeDiff, diffModCatalogs, type ReleaseHistoryEntry } from "../src/lib/releaseDiff.ts";
@@ -353,9 +354,14 @@ function testDependencyGraph() {
 
   const graph = computeLeylineGraph(mods);
   assert.equal(graph.nodes.length, 3);
+  assert.ok(graph.boundingRadius > 0);
+  assert.ok(graph.topHubIds.length > 0 && graph.topHubIds.length <= 14);
   for (const node of graph.nodes) {
     assert.ok(Number.isFinite(node.x) && Number.isFinite(node.y) && Number.isFinite(node.z));
+    assert.ok(node.downstreamCount >= 0);
   }
+  const ae2Node = graph.nodes.find((n) => n.id === "ae2.pw.toml");
+  assert.equal(ae2Node?.downstreamCount, 1);
   const chain = getDependencyChain("applied-flux.pw.toml", graph, 2);
   assert.ok(chain.nodeIds.has("ae2.pw.toml"));
   assert.ok(chain.nodeIds.has("glodium.pw.toml"));
@@ -455,6 +461,26 @@ async function testSnapshotReEnrichment() {
   }
 }
 
+function testDisplayName() {
+  assert.equal(displayName("[EMF] Entity Model Features [Fabric & Forge]"), "Entity Model Features");
+  assert.equal(displayName("[ETF] Entity Texture Features - [Fabric & Forge]"), "Entity Texture Features");
+  assert.equal(displayName("[JET] Just Enough TaCZ"), "Just Enough TaCZ");
+  assert.equal(displayName("[NEOFORGE] Epic Fight Client Tweaks"), "Epic Fight Client Tweaks");
+  assert.equal(displayName("[LC²H] | Lost Cities: Multithreaded"), "Lost Cities: Multithreaded");
+  assert.equal(displayName("YUNG's Better Dungeons (NeoForge) [1.20.4 - 1.21.1 ONLY]"), "YUNG's Better Dungeons");
+  assert.equal(displayName("FerriteCore ((Neo)Forge)"), "FerriteCore");
+  assert.equal(displayName("Aquamirae 🧩 (Neo)Forge"), "Aquamirae");
+  assert.equal(displayName("Awesome Dungeon The End edition - Neoforge"), "Awesome Dungeon The End edition");
+  assert.equal(displayName("[SBW] Superb Warfare"), "Superb Warfare");
+  assert.equal(displayName("[TaCZ] Timeless and Classics Zero Guns"), "Timeless and Classics Zero Guns");
+  assert.equal(displayName("[TaCZ] CS+"), "[TaCZ] CS+");
+  assert.equal(displayName("[TaCZ] [SBW] Tactical Breaching"), "[TaCZ] [SBW] Tactical Breaching");
+  assert.equal(displayName("Kotlin for Forge"), "Kotlin for Forge");
+  assert.equal(displayName("Hephaestus Forge"), "Hephaestus Forge");
+  assert.equal(displayName("Just Enough Items (JEI)"), "Just Enough Items (JEI)");
+  assert.equal(displayName("Pam's HarvestCraft 2 - Crops"), "Pam's HarvestCraft 2 - Crops");
+}
+
 testChunks();
 testWebhook();
 testPackReleaseTags();
@@ -465,5 +491,6 @@ testSgaScramble();
 testCategoryThemes();
 testDependencyGraph();
 testReleaseDiff();
+testDisplayName();
 await testSnapshotReEnrichment();
 console.log("unit tests passed");

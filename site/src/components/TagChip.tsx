@@ -27,7 +27,7 @@ export const TagChip = memo(function TagChip({ tag, count, active, title, onClic
     >
       <span>#{tag}</span>
       {typeof count === "number" ? (
-        <span className={active ? "opacity-85" : "opacity-65"}>{count}</span>
+        <span className={active ? "opacity-90" : "opacity-85"}>{count}</span>
       ) : null}
     </button>
   );

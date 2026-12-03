@@ -15,6 +15,7 @@ import { MinecraftTooltip, useMinecraftTooltip } from "@/components/MinecraftToo
 import { MobileFilterSheet } from "@/components/MobileFilterSheet";
 import { ModDetailDrawer, type ModConnections } from "@/components/ModDetailDrawer";
 import { ModList } from "@/components/ModList";
+import type { CardDensity } from "@/components/ModCard";
 import { ReleaseTimeline } from "@/components/ReleaseTimeline";
 import { VirtualizedModGrid, type GroupedSection } from "@/components/VirtualizedModGrid";
 import { Button } from "@/components/ui/button";
@@ -89,6 +90,34 @@ function getServerViewPrefSnapshot(): ViewMode | null {
   return null;
 }
 
+function parseDensityOrNull(value: string | null): CardDensity | null {
+  if (value === "compact" || value === "comfortable") {
+    return value;
+  }
+  return null;
+}
+
+function subscribeDensityPref(callback: () => void): () => void {
+  window.addEventListener("storage", callback);
+  window.addEventListener("ll-density-change", callback);
+  return () => {
+    window.removeEventListener("storage", callback);
+    window.removeEventListener("ll-density-change", callback);
+  };
+}
+
+function getDensityPrefSnapshot(): CardDensity | null {
+  try {
+    return parseDensityOrNull(localStorage.getItem("ll-density"));
+  } catch {
+    return null;
+  }
+}
+
+function getServerDensityPrefSnapshot(): CardDensity | null {
+  return null;
+}
+
 function parseSort(value: string | null): SortMode {
   if (value === "name" || value === "category" || value === "side" || value === "relevance") {
     return value;
@@ -121,6 +150,13 @@ export function CatalogBrowser({
     getServerViewPrefSnapshot,
   );
   const view: ViewMode = explicitView ?? savedView ?? "cards";
+
+  const savedDensity = useSyncExternalStore(
+    subscribeDensityPref,
+    getDensityPrefSnapshot,
+    getServerDensityPrefSnapshot,
+  );
+  const density: CardDensity = savedDensity ?? "comfortable";
 
   const [sort, setSort] = useState<SortMode>(() => parseSort(initialQueryParams?.sort ?? null));
   const [selectedModFile, setSelectedModFile] = useState(
@@ -352,6 +388,19 @@ export function CatalogBrowser({
     [hideTooltip],
   );
 
+  const handleDensityChange = useCallback(
+    (next: CardDensity) => {
+      hideTooltip();
+      try {
+        localStorage.setItem("ll-density", next);
+        window.dispatchEvent(new Event("ll-density-change"));
+      } catch {
+        // Ignore storage errors.
+      }
+    },
+    [hideTooltip],
+  );
+
   const resetFilters = useCallback(() => {
     setQuery("");
     setTagQuery("");
@@ -379,17 +428,13 @@ export function CatalogBrowser({
   const filterTransitionKey = `${query}|${selectedCategory}|${selectedSide}|${selectedTags.join(",")}|${sort}`;
 
   const filterProps = {
-    categories,
-    categoryCounts: queryResult.categoryCounts,
-    totalModCount: mods.length,
-    selectedCategory,
     selectedSide,
+    sideCounts: queryResult.sideCounts,
     selectedTags,
     tagCounts,
     tagVocabulary,
     tagQuery,
     onTagQueryChange: setTagQuery,
-    onCategory: setSelectedCategory,
     onSide: setSelectedSide,
     onToggleTag: toggleTag,
     onClearTags: () => setSelectedTags([]),
@@ -410,6 +455,16 @@ export function CatalogBrowser({
                 behavior: reducedMotion ? "auto" : "smooth",
               })
             }
+          />
+
+          <CategoryCarousel
+            categories={categories}
+            categoryCounts={queryResult.categoryCounts}
+            mods={mods}
+            downstream={leylineGraph.downstream}
+            totalModCount={mods.length}
+            selectedCategory={selectedCategory}
+            onSelectCategory={setSelectedCategory}
           />
 
           {/* Sticky toolbar */}
@@ -436,8 +491,8 @@ export function CatalogBrowser({
                       triggerEasterEgg("reality-collision");
                     }
                   }}
-                  placeholder="Search mods, tags, descriptions, jar names…"
-                  className="h-10 pl-9 pr-36"
+                  placeholder="Search mods, tags, or jar names…"
+                  className="h-10 pl-9 pr-24"
                   autoComplete="off"
                   spellCheck={false}
                 />
@@ -467,9 +522,6 @@ export function CatalogBrowser({
                       /
                     </kbd>
                   )}
-                  <span className="font-mono text-xs tabular-nums text-muted">
-                    <AnimatedCounter value={filtered.length} duration={260} />/{mods.length}
-                  </span>
                 </div>
               </form>
 
@@ -489,16 +541,24 @@ export function CatalogBrowser({
                     ] as const
                   ).map(([value, label, count]) => {
                     const active = selectedSide === value;
+                    const numericCount = count ?? 0;
+                    const disabled = value !== "" && numericCount === 0 && !active;
                     return (
                       <button
                         key={label}
                         type="button"
-                        onClick={() => setSelectedSide(value)}
+                        disabled={disabled}
+                        aria-disabled={disabled || undefined}
+                        onClick={() => {
+                          if (!disabled) setSelectedSide(value);
+                        }}
                         className={cn(
                           "relative inline-flex items-center gap-1 rounded-sm px-2.5 py-1 text-xs font-medium transition-colors",
                           active
                             ? "text-accent-contrast"
-                            : "text-muted hover:text-foreground",
+                            : disabled
+                              ? "cursor-not-allowed text-muted/45 opacity-45"
+                              : "text-muted hover:text-foreground",
                         )}
                       >
                         {active ? (
@@ -512,17 +572,17 @@ export function CatalogBrowser({
                         <span
                           className={cn(
                             "relative z-10 font-mono text-[10px] tabular-nums",
-                            active ? "opacity-85" : "opacity-65",
+                            active ? "opacity-90" : "opacity-85",
                           )}
                         >
-                          {count ?? 0}
+                          {numericCount}
                         </span>
                       </button>
                     );
                   })}
                 </div>
 
-                <div className="flex items-center gap-2">
+                <div className="flex flex-wrap items-center gap-2">
                   <label className="sr-only" htmlFor="sort-select">
                     Sort mods
                   </label>
@@ -603,56 +663,140 @@ export function CatalogBrowser({
                       );
                     })}
                   </div>
+
+                  {/* Card density toggle */}
+                  <div
+                    role="group"
+                    aria-label="Card density"
+                    className="flex rounded-sm border border-rule bg-surface p-0.5"
+                  >
+                    {(
+                      [
+                        ["comfortable", "Comfortable"],
+                        ["compact", "Compact"],
+                      ] as const
+                    ).map(([densityKey, label]) => {
+                      const active = density === densityKey;
+                      return (
+                        <button
+                          key={densityKey}
+                          type="button"
+                          aria-pressed={active}
+                          onClick={() => handleDensityChange(densityKey)}
+                          className={cn(
+                            "relative inline-flex items-center rounded-sm px-2 py-1 text-xs font-medium transition-colors",
+                            active
+                              ? "text-accent-contrast"
+                              : "text-muted hover:text-foreground",
+                          )}
+                        >
+                          {active ? (
+                            <motion.span
+                              layoutId="active-density-pill"
+                              transition={modeTransition}
+                              className="absolute inset-0 rounded-sm bg-accent"
+                            />
+                          ) : null}
+                          <span className="relative z-10">{label}</span>
+                        </button>
+                      );
+                    })}
+                  </div>
                 </div>
               </div>
             </div>
 
-            {/* Mobile quick-scroll category strip */}
-            <div className="mt-2.5 flex w-full max-w-full min-w-0 gap-1.5 overflow-x-auto pb-0.5 [scrollbar-width:none] lg:hidden">
-              <button
-                type="button"
-                onClick={() => setSelectedCategory("")}
-                className={cn(
-                  "shrink-0 rounded-sm border px-2.5 py-1 text-xs font-medium transition-colors",
-                  !selectedCategory
-                    ? "border-accent bg-accent text-accent-contrast"
-                    : "border-rule bg-surface text-muted",
-                )}
+            {/* Result count & active-filter chips */}
+            <div className="mt-2.5 flex flex-wrap items-center gap-1.5 text-xs">
+              <span
+                aria-live="polite"
+                className="inline-flex items-center gap-1 rounded-sm border border-rule bg-surface px-2 py-0.5 font-mono text-[11px] font-medium tabular-nums text-foreground"
               >
-                All categories
-              </button>
-              {categories.map((category) => {
-                const count = queryResult.categoryCounts.get(category.slug) ?? 0;
-                const active = selectedCategory === category.slug;
-                return (
-                  <button
-                    key={category.slug}
+                <AnimatedCounter value={filtered.length} duration={260} />/{mods.length}
+                <span className="text-muted">mods</span>
+              </span>
+
+              <AnimatePresence initial={false}>
+                {selectedCategory ? (
+                  <motion.button
+                    key="chip-category"
+                    layout
+                    initial={{ opacity: 0, scale: 0.92 }}
+                    animate={{ opacity: 1, scale: 1 }}
+                    exit={{ opacity: 0, scale: 0.92 }}
                     type="button"
-                    onClick={() => setSelectedCategory(active ? "" : category.slug)}
-                    className={cn(
-                      "shrink-0 rounded-sm border px-2.5 py-1 text-xs transition-colors",
-                      active
-                        ? "border-accent bg-accent text-accent-contrast font-medium"
-                        : count === 0
-                          ? "border-rule bg-surface text-muted/50"
-                          : "border-rule bg-surface text-foreground",
-                    )}
+                    aria-label={`Clear category filter ${activeCategoryTitle}`}
+                    onClick={() => setSelectedCategory("")}
+                    className="inline-flex items-center gap-1 rounded-sm border border-accent-border bg-accent-soft px-2 py-0.5 font-medium text-accent-text transition-colors hover:bg-accent/20"
                   >
-                    {category.title}{" "}
-                    <span className="font-mono text-[10px] opacity-75">{count}</span>
-                  </button>
-                );
-              })}
+                    <span>
+                      Category:{" "}
+                      <EnchantedText text={activeCategoryTitle} triggerOnChange duration={380} />
+                    </span>
+                    <X className="h-3 w-3" />
+                  </motion.button>
+                ) : null}
+                {selectedSide ? (
+                  <motion.button
+                    key="chip-side"
+                    layout
+                    initial={{ opacity: 0, scale: 0.92 }}
+                    animate={{ opacity: 1, scale: 1 }}
+                    exit={{ opacity: 0, scale: 0.92 }}
+                    type="button"
+                    aria-label={`Clear side filter ${selectedSide}`}
+                    onClick={() => setSelectedSide("")}
+                    className="inline-flex items-center gap-1 rounded-sm border border-accent-border bg-accent-soft px-2 py-0.5 font-medium capitalize text-accent-text transition-colors hover:bg-accent/20"
+                  >
+                    <span>Side: {selectedSide}</span>
+                    <X className="h-3 w-3" />
+                  </motion.button>
+                ) : null}
+                {selectedTags.map((tag) => (
+                  <motion.button
+                    key={`chip-tag-${tag}`}
+                    layout
+                    initial={{ opacity: 0, scale: 0.92 }}
+                    animate={{ opacity: 1, scale: 1 }}
+                    exit={{ opacity: 0, scale: 0.92 }}
+                    type="button"
+                    aria-label={`Remove tag filter ${tag}`}
+                    onClick={() => toggleTag(tag)}
+                    className="inline-flex items-center gap-1 rounded-sm border border-accent-border bg-accent-soft px-2 py-0.5 font-mono text-accent-text transition-colors hover:bg-accent/20"
+                  >
+                    <span>#{tag}</span>
+                    <X className="h-3 w-3" />
+                  </motion.button>
+                ))}
+                {query.trim() ? (
+                  <motion.button
+                    key="chip-query"
+                    layout
+                    initial={{ opacity: 0, scale: 0.92 }}
+                    animate={{ opacity: 1, scale: 1 }}
+                    exit={{ opacity: 0, scale: 0.92 }}
+                    type="button"
+                    aria-label={`Clear search filter ${query.trim()}`}
+                    onClick={() => setQuery("")}
+                    className="inline-flex items-center gap-1 rounded-sm border border-rule bg-surface px-2 py-0.5 text-foreground transition-colors hover:border-rule-strong"
+                  >
+                    <span>&ldquo;{query.trim()}&rdquo;</span>
+                    <X className="h-3 w-3" />
+                  </motion.button>
+                ) : null}
+              </AnimatePresence>
+
+              {activeFilterCount > 1 ? (
+                <button
+                  type="button"
+                  onClick={resetFilters}
+                  className="ml-1 font-mono text-[11px] text-vermilion hover:underline"
+                >
+                  Clear all
+                </button>
+              ) : null}
             </div>
           </div>
-
-          <CategoryCarousel
-            categories={categories}
-            categoryCounts={queryResult.categoryCounts}
-            totalModCount={mods.length}
-            selectedCategory={selectedCategory}
-            onSelectCategory={setSelectedCategory}
-          />
 
           {/* Main layout */}
           <div className="mt-5 grid grid-cols-[minmax(0,1fr)] gap-6 lg:grid-cols-[260px_minmax(0,1fr)]">
@@ -661,87 +805,6 @@ export function CatalogBrowser({
             </div>
 
             <section className="min-w-0 space-y-4">
-              <AnimatePresence initial={false}>
-                {activeFilterCount > 0 ? (
-                  <motion.div
-                    initial={{ opacity: 0, y: -6 }}
-                    animate={{ opacity: 1, y: 0 }}
-                    exit={{ opacity: 0, y: -6 }}
-                    transition={modeTransition}
-                    className="flex flex-wrap items-center gap-1.5 rounded-sm border border-rule bg-surface px-3 py-2 text-xs"
-                  >
-                    <span className="font-mono text-muted">Active:</span>
-                    {selectedCategory ? (
-                      <motion.button
-                        layout
-                        initial={{ opacity: 0, scale: 0.92 }}
-                        animate={{ opacity: 1, scale: 1 }}
-                        exit={{ opacity: 0, scale: 0.92 }}
-                        type="button"
-                        onClick={() => setSelectedCategory("")}
-                        className="inline-flex items-center gap-1 rounded-sm border border-accent-border bg-accent-soft px-2 py-0.5 font-medium text-accent-text"
-                      >
-                        <span>
-                          Category:{" "}
-                          <EnchantedText text={activeCategoryTitle} triggerOnChange duration={380} />
-                        </span>
-                        <X className="h-3 w-3" />
-                      </motion.button>
-                    ) : null}
-                    {selectedSide ? (
-                      <motion.button
-                        layout
-                        initial={{ opacity: 0, scale: 0.92 }}
-                        animate={{ opacity: 1, scale: 1 }}
-                        exit={{ opacity: 0, scale: 0.92 }}
-                        type="button"
-                        onClick={() => setSelectedSide("")}
-                        className="inline-flex items-center gap-1 rounded-sm border border-accent-border bg-accent-soft px-2 py-0.5 font-medium text-accent-text capitalize"
-                      >
-                        <span>Side: {selectedSide}</span>
-                        <X className="h-3 w-3" />
-                      </motion.button>
-                    ) : null}
-                    {selectedTags.map((tag) => (
-                      <motion.button
-                        key={tag}
-                        layout
-                        initial={{ opacity: 0, scale: 0.92 }}
-                        animate={{ opacity: 1, scale: 1 }}
-                        exit={{ opacity: 0, scale: 0.92 }}
-                        type="button"
-                        onClick={() => toggleTag(tag)}
-                        className="inline-flex items-center gap-1 rounded-sm border border-accent-border bg-accent-soft px-2 py-0.5 font-mono text-accent-text"
-                      >
-                        <span>#{tag}</span>
-                        <X className="h-3 w-3" />
-                      </motion.button>
-                    ))}
-                    {query.trim() ? (
-                      <motion.button
-                        layout
-                        initial={{ opacity: 0, scale: 0.92 }}
-                        animate={{ opacity: 1, scale: 1 }}
-                        exit={{ opacity: 0, scale: 0.92 }}
-                        type="button"
-                        onClick={() => setQuery("")}
-                        className="inline-flex items-center gap-1 rounded-sm border border-rule bg-background px-2 py-0.5 text-foreground"
-                      >
-                        <span>&ldquo;{query.trim()}&rdquo;</span>
-                        <X className="h-3 w-3" />
-                      </motion.button>
-                    ) : null}
-                    <button
-                      type="button"
-                      onClick={resetFilters}
-                      className="ml-auto font-mono text-vermilion hover:underline"
-                    >
-                      Clear all
-                    </button>
-                  </motion.div>
-                ) : null}
-              </AnimatePresence>
-
               <AnimatePresence mode="wait" initial={false}>
                 {filtered.length === 0 ? (
                   <motion.div
@@ -771,6 +834,7 @@ export function CatalogBrowser({
                     <VirtualizedModGrid
                       view="cards"
                       mode={mode}
+                      density={density}
                       filterTransitionKey={filterTransitionKey}
                       mods={filtered}
                       grouped={[]}
@@ -813,6 +877,7 @@ export function CatalogBrowser({
                     <VirtualizedModGrid
                       view="grouped"
                       mode={mode}
+                      density={density}
                       filterTransitionKey={filterTransitionKey}
                       mods={filtered}
                       grouped={grouped}

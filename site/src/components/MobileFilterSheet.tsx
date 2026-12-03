@@ -4,23 +4,18 @@ import { Drawer } from "vaul";
 
 import { FilterSidebar } from "@/components/FilterSidebar";
 import { Button } from "@/components/ui/button";
-import type { CategorySummary } from "@/lib/types";
 
 type Props = {
   open: boolean;
   onOpenChange: (open: boolean) => void;
   resultCount: number;
-  totalModCount: number;
-  categories: CategorySummary[];
-  categoryCounts: Map<string, number>;
-  selectedCategory: string;
   selectedSide: string;
+  sideCounts: Record<string, number>;
   selectedTags: string[];
   tagCounts: Array<[string, number]>;
   tagVocabulary: Record<string, string>;
   tagQuery: string;
   onTagQueryChange: (value: string) => void;
-  onCategory: (slug: string) => void;
   onSide: (side: string) => void;
   onToggleTag: (tag: string) => void;
   onClearTags: () => void;
@@ -52,7 +47,6 @@ export function MobileFilterSheet(props: Props) {
             <FilterSidebar
               {...filterProps}
               showSideFilter
-              layoutIdPrefix="mobile-sidebar"
               className="border-0 bg-transparent p-0"
             />
           </div>

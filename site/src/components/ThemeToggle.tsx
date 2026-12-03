@@ -1,8 +1,18 @@
 "use client";
 
 import Image from "next/image";
-import { History, Moon, Sparkles, Sun, Wrench, Zap } from "lucide-react";
-import { useRef } from "react";
+import {
+  ExternalLink,
+  History,
+  Moon,
+  Settings,
+  Sparkles,
+  Sun,
+  Tag,
+  Wrench,
+  Zap,
+} from "lucide-react";
+import { useEffect, useRef, useState } from "react";
 
 import { openReleaseTimeline, triggerEasterEgg } from "@/lib/easterEggs";
 import {
@@ -10,7 +20,12 @@ import {
   useReducedMotionPreference,
   useThemePreference,
 } from "@/lib/preferences";
+import type { ReleaseChannel, ReleaseInfo } from "@/lib/types";
 import { cn } from "@/lib/utils";
+
+function channelLabel(channel: ReleaseChannel): string {
+  return channel === "prerelease" ? "Pre-release" : "Release";
+}
 
 export function HeaderEmblemButton() {
   const clicksRef = useRef<{ count: number; lastAt: number }>({ count: 0, lastAt: 0 });
@@ -42,10 +57,65 @@ export function HeaderEmblemButton() {
   );
 }
 
-export function ThemeToggle() {
+function DesktopReleasePill({ release }: { release: ReleaseInfo }) {
+  const isPrerelease = release.channel === "prerelease";
+  return (
+    <a
+      href={release.url}
+      target="_blank"
+      rel="noreferrer"
+      className="inline-flex h-7 shrink-0 items-center gap-1.5 whitespace-nowrap rounded-sm border border-rule/75 bg-background/60 px-2 font-mono text-[11px] text-muted transition-colors hover:border-rule-strong hover:text-foreground focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent"
+    >
+      <span
+        aria-hidden
+        className={cn(
+          "h-1.5 w-1.5 rounded-full",
+          isPrerelease ? "bg-ocher" : "bg-cossack",
+        )}
+      />
+      <span>v{release.version}</span>
+      <span className="hidden xl:inline opacity-75">{channelLabel(release.channel)}</span>
+      <ExternalLink className="h-2.5 w-2.5 shrink-0 opacity-55" />
+    </a>
+  );
+}
+
+export function ThemeToggle({
+  official = null,
+  prerelease = null,
+}: {
+  official?: ReleaseInfo | null;
+  prerelease?: ReleaseInfo | null;
+}) {
   const [theme, setTheme] = useThemePreference();
   const [mode, setMode] = useModePreference();
   const [reducedPref, setReducedPref, effectiveReduced] = useReducedMotionPreference();
+  const [menuOpen, setMenuOpen] = useState(false);
+
+  const menuContainerRef = useRef<HTMLDivElement>(null);
+
+  useEffect(() => {
+    if (!menuOpen) return;
+    const onPointerDown = (event: MouseEvent) => {
+      if (
+        menuContainerRef.current &&
+        !menuContainerRef.current.contains(event.target as Node)
+      ) {
+        setMenuOpen(false);
+      }
+    };
+    const onKeyDown = (event: KeyboardEvent) => {
+      if (event.key === "Escape") {
+        setMenuOpen(false);
+      }
+    };
+    document.addEventListener("mousedown", onPointerDown);
+    window.addEventListener("keydown", onKeyDown);
+    return () => {
+      document.removeEventListener("mousedown", onPointerDown);
+      window.removeEventListener("keydown", onKeyDown);
+    };
+  }, [menuOpen]);
 
   const toggleTheme = () => setTheme(theme === "dark" ? "light" : "dark");
 
@@ -60,12 +130,20 @@ export function ThemeToggle() {
   };
 
   return (
-    <div className="flex flex-wrap items-center gap-1.5">
-      {/* Lead / Leyline duality toggle */}
+    <div className="flex shrink-0 items-center gap-3 lg:gap-5">
+      {/* Cluster 1: Low-weight release links on desktop (>=1024px) */}
+      {prerelease || official ? (
+        <div className="hidden items-center gap-1.5 lg:flex">
+          {prerelease ? <DesktopReleasePill release={prerelease} /> : null}
+          {official ? <DesktopReleasePill release={official} /> : null}
+        </div>
+      ) : null}
+
+      {/* Cluster 2: Visually dominant Lead / Leyline duality toggle */}
       <div
         role="group"
         aria-label="Duality mode"
-        className="inline-flex h-8 items-center rounded-sm border border-rule bg-background p-0.5 font-mono text-xs"
+        className="inline-flex h-9 shrink-0 items-center rounded-sm border border-accent-border/80 bg-background p-0.5 font-mono text-xs shadow-xs"
       >
         <button
           type="button"
@@ -73,13 +151,13 @@ export function ThemeToggle() {
           aria-pressed={mode === "lead"}
           title="Lead mode — industrial brass & blueprint grid"
           className={cn(
-            "inline-flex h-full items-center gap-1 rounded-[2px] px-2 transition-colors",
+            "inline-flex h-full items-center gap-1.5 rounded-[2px] px-3 transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent",
             mode === "lead"
-              ? "bg-accent font-medium text-accent-contrast"
+              ? "bg-accent font-semibold text-accent-contrast shadow-xs"
               : "text-muted hover:text-foreground",
           )}
         >
-          <Wrench className="h-3 w-3" />
+          <Wrench className="h-3.5 w-3.5" />
           <span>Lead</span>
         </button>
         <button
@@ -88,61 +166,147 @@ export function ThemeToggle() {
           aria-pressed={mode === "leyline"}
           title="Leyline mode — arcane violet & astral glow"
           className={cn(
-            "inline-flex h-full items-center gap-1 rounded-[2px] px-2 transition-colors",
+            "inline-flex h-full items-center gap-1.5 rounded-[2px] px-3 transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent",
             mode === "leyline"
-              ? "bg-accent font-medium text-accent-contrast"
+              ? "bg-accent font-semibold text-accent-contrast shadow-xs"
               : "text-muted hover:text-foreground",
           )}
         >
-          <Sparkles className="h-3 w-3" />
+          <Sparkles className="h-3.5 w-3.5" />
           <span>Leyline</span>
         </button>
       </div>
 
-      {/* Release timeline button */}
-      <button
-        type="button"
-        onClick={openReleaseTimeline}
-        title="Open release timeline & mod diff"
-        className="inline-flex h-8 items-center gap-1.5 rounded-sm border border-rule bg-surface px-2.5 font-mono text-xs text-muted transition-colors hover:border-accent-border hover:text-foreground"
-      >
-        <History className="h-3.5 w-3.5 text-accent-text" />
-        <span className="hidden sm:inline">Timeline</span>
-      </button>
+      {/* Cluster 3: Far-right settings menu (Timeline, Motion, Paper/Slate, + mobile releases) */}
+      <div ref={menuContainerRef} className="relative shrink-0">
+        <button
+          type="button"
+          onClick={() => setMenuOpen((prev) => !prev)}
+          aria-label="Settings and tools"
+          aria-haspopup="menu"
+          aria-expanded={menuOpen}
+          title="Settings: Timeline, Motion, Paper/Slate"
+          className={cn(
+            "inline-flex h-9 w-9 items-center justify-center rounded-sm border transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent",
+            menuOpen
+              ? "border-accent-border bg-accent-soft text-accent-text"
+              : "border-rule bg-surface text-muted hover:border-rule-strong hover:text-foreground",
+          )}
+        >
+          <Settings className="h-4 w-4" />
+        </button>
 
-      {/* Reduced motion toggle */}
-      <button
-        type="button"
-        onClick={toggleReducedMotion}
-        aria-pressed={effectiveReduced}
-        aria-label={effectiveReduced ? "Disable reduced motion" : "Enable reduced motion"}
-        title={effectiveReduced ? "Reduced motion: ON" : "Reduced motion: OFF"}
-        className={cn(
-          "inline-flex h-8 items-center gap-1 rounded-sm border px-2 font-mono text-xs transition-colors",
-          effectiveReduced
-            ? "border-accent-border bg-accent-soft text-accent-text"
-            : "border-rule bg-surface text-muted hover:border-rule-strong hover:text-foreground",
-        )}
-      >
-        <Zap className="h-3.5 w-3.5" />
-        <span className="hidden md:inline">{effectiveReduced ? "Still" : "Motion"}</span>
-      </button>
+        {menuOpen ? (
+          <div
+            role="menu"
+            aria-label="Header settings menu"
+            className="absolute right-0 top-full z-40 mt-2 w-56 rounded-sm border border-rule-strong bg-surface p-1.5 shadow-xl"
+          >
+            <button
+              type="button"
+              role="menuitem"
+              onClick={() => {
+                setMenuOpen(false);
+                openReleaseTimeline();
+              }}
+              className="flex w-full items-center justify-between rounded-sm px-2.5 py-2 text-left text-xs text-foreground transition-colors hover:bg-surface-alt"
+            >
+              <span className="inline-flex items-center gap-2 font-medium">
+                <History className="h-3.5 w-3.5 text-accent-text" />
+                <span>Timeline</span>
+              </span>
+              <span className="font-mono text-[10px] text-muted">Diff</span>
+            </button>
 
-      {/* Paper / Slate light-dark toggle */}
-      <button
-        type="button"
-        onClick={toggleTheme}
-        aria-label={theme === "dark" ? "Switch to Paper light mode" : "Switch to Slate dark mode"}
-        title={theme === "dark" ? "Switch to Paper mode" : "Switch to Slate dark mode"}
-        className="inline-flex h-8 items-center gap-1.5 rounded-sm border border-rule bg-surface px-2.5 font-mono text-xs text-muted transition-colors hover:border-rule-strong hover:text-foreground"
-      >
-        {theme === "dark" ? (
-          <Sun className="h-3.5 w-3.5 text-ocher" />
-        ) : (
-          <Moon className="h-3.5 w-3.5 text-antwerp" />
-        )}
-        <span>{theme === "dark" ? "Paper" : "Slate"}</span>
-      </button>
+            <button
+              type="button"
+              role="menuitem"
+              onClick={toggleReducedMotion}
+              className="flex w-full items-center justify-between rounded-sm px-2.5 py-2 text-left text-xs text-foreground transition-colors hover:bg-surface-alt"
+            >
+              <span className="inline-flex items-center gap-2 font-medium">
+                <Zap className="h-3.5 w-3.5 text-accent-text" />
+                <span>Motion</span>
+              </span>
+              <span
+                className={cn(
+                  "rounded-sm border px-1.5 py-0.5 font-mono text-[10px]",
+                  effectiveReduced
+                    ? "border-accent-border bg-accent-soft text-accent-text"
+                    : "border-rule bg-background text-muted",
+                )}
+              >
+                {effectiveReduced ? "Reduced" : "Full"}
+              </span>
+            </button>
+
+            <button
+              type="button"
+              role="menuitem"
+              onClick={toggleTheme}
+              className="flex w-full items-center justify-between rounded-sm px-2.5 py-2 text-left text-xs text-foreground transition-colors hover:bg-surface-alt"
+            >
+              <span className="inline-flex items-center gap-2 font-medium">
+                {theme === "dark" ? (
+                  <Sun className="h-3.5 w-3.5 text-ocher" />
+                ) : (
+                  <Moon className="h-3.5 w-3.5 text-antwerp" />
+                )}
+                <span>{theme === "dark" ? "Paper" : "Slate"}</span>
+              </span>
+              <span className="font-mono text-[10px] text-muted">
+                {theme === "dark" ? "Light" : "Dark"}
+              </span>
+            </button>
+
+            {prerelease || official ? (
+              <>
+                <div role="separator" className="my-1.5 border-t border-rule lg:hidden" />
+                <div
+                  role="presentation"
+                  className="px-2.5 pb-1 font-mono text-[10px] uppercase tracking-wider text-muted lg:hidden"
+                >
+                  Releases
+                </div>
+                {prerelease ? (
+                  <a
+                    role="menuitem"
+                    href={prerelease.url}
+                    target="_blank"
+                    rel="noreferrer"
+                    onClick={() => setMenuOpen(false)}
+                    className="flex w-full items-center justify-between rounded-sm px-2.5 py-2 font-mono text-[11px] text-foreground transition-colors hover:bg-surface-alt lg:hidden"
+                  >
+                    <span className="inline-flex items-center gap-2">
+                      <Tag className="h-3 w-3 text-ocher" />
+                      <span>v{prerelease.version}</span>
+                      <span className="text-muted">{channelLabel(prerelease.channel)}</span>
+                    </span>
+                    <ExternalLink className="h-3 w-3 text-muted" />
+                  </a>
+                ) : null}
+                {official ? (
+                  <a
+                    role="menuitem"
+                    href={official.url}
+                    target="_blank"
+                    rel="noreferrer"
+                    onClick={() => setMenuOpen(false)}
+                    className="flex w-full items-center justify-between rounded-sm px-2.5 py-2 font-mono text-[11px] text-foreground transition-colors hover:bg-surface-alt lg:hidden"
+                  >
+                    <span className="inline-flex items-center gap-2">
+                      <Tag className="h-3 w-3 text-cossack" />
+                      <span>v{official.version}</span>
+                      <span className="text-muted">{channelLabel(official.channel)}</span>
+                    </span>
+                    <ExternalLink className="h-3 w-3 text-muted" />
+                  </a>
+                ) : null}
+              </>
+            ) : null}
+          </div>
+        ) : null}
+      </div>
     </div>
   );
 }
