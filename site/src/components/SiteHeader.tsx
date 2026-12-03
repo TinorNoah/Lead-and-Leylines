@@ -1,7 +1,8 @@
-import Image from "next/image";
 import { ExternalLink, Tag } from "lucide-react";
 
-import { ThemeToggle } from "@/components/ThemeToggle";
+import { AnimatedCounter } from "@/components/AnimatedCounter";
+import { EnchantedText } from "@/components/EnchantedText";
+import { HeaderEmblemButton, ThemeToggle } from "@/components/ThemeToggle";
 import { channelLabel } from "@/lib/release";
 import type { PackInfo, ReleaseInfo } from "@/lib/types";
 
@@ -38,18 +39,16 @@ export function SiteHeader({ pack, modCount, official, prerelease }: Props) {
     <header className="border-b border-rule bg-surface">
       <div className="mx-auto flex w-full max-w-[1440px] flex-col gap-4 px-4 py-5 sm:flex-row sm:items-center sm:justify-between sm:px-6 lg:px-8">
         <div className="flex items-start gap-3.5 sm:items-center">
-          <Image
-            src="/emblem.svg"
-            alt=""
-            width={44}
-            height={44}
-            className="mt-0.5 shrink-0 sm:mt-0"
-            priority
-          />
+          <HeaderEmblemButton />
           <div>
-            <div className="flex flex-wrap items-baseline gap-x-3 gap-y-1">
-              <h1 className="font-display text-2xl font-medium tracking-tight text-foreground sm:text-[28px]">
-                Lead &amp; Leylines
+            <div className="flex flex-col gap-x-3 gap-y-0.5 sm:flex-row sm:items-baseline">
+              <h1 className="font-display text-2xl font-medium leading-[1.2] tracking-tight text-foreground sm:text-[28px]">
+                <EnchantedText
+                  text="Lead & Leylines"
+                  triggerOnHover
+                  scrambleOnEasterEgg
+                  duration={620}
+                />
               </h1>
               <span className="text-sm text-muted">Installed mod index</span>
             </div>
@@ -67,7 +66,7 @@ export function SiteHeader({ pack, modCount, official, prerelease }: Props) {
                 {pack.loader} {pack.loader_version}
               </span>
               <span className="rounded-sm border border-rule bg-background px-1.5 py-0.5">
-                {modCount} mods
+                <AnimatedCounter value={modCount} animateOnMount duration={700} /> mods
               </span>
             </div>
           </div>

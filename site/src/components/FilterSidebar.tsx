@@ -1,5 +1,7 @@
 "use client";
 
+import { motion } from "motion/react";
+
 import { TagChip } from "@/components/TagChip";
 import { Input } from "@/components/ui/input";
 import { ToggleGroup, ToggleGroupItem } from "@/components/ui/toggle-group";
@@ -23,6 +25,7 @@ type Props = {
   onClearTags: () => void;
   className?: string;
   showSideFilter?: boolean;
+  layoutIdPrefix?: string;
 };
 
 export function FilterSidebar({
@@ -42,6 +45,7 @@ export function FilterSidebar({
   onClearTags,
   className,
   showSideFilter = false,
+  layoutIdPrefix = "sidebar",
 }: Props) {
   const normalizedTagQuery = tagQuery.trim().toLowerCase();
   const filteredTags = normalizedTagQuery
@@ -88,14 +92,26 @@ export function FilterSidebar({
             type="button"
             onClick={() => onCategory("")}
             className={cn(
-              "flex items-center justify-between rounded-sm px-2.5 py-1.5 text-left text-[13px] transition-colors",
+              "relative flex items-center justify-between rounded-sm px-2.5 py-1.5 text-left text-[13px] transition-colors",
               !selectedCategory
-                ? "bg-antwerp text-white font-medium"
+                ? "font-medium text-accent-contrast"
                 : "text-foreground hover:bg-surface-alt",
             )}
           >
-            <span>All categories</span>
-            <span className={cn("font-mono text-[11px]", !selectedCategory ? "opacity-85" : "text-muted")}>
+            {!selectedCategory ? (
+              <motion.span
+                layoutId={`${layoutIdPrefix}-active-cat`}
+                className="absolute inset-0 rounded-sm bg-accent"
+                transition={{ type: "spring", stiffness: 450, damping: 34 }}
+              />
+            ) : null}
+            <span className="relative z-10">All categories</span>
+            <span
+              className={cn(
+                "relative z-10 font-mono text-[11px]",
+                !selectedCategory ? "opacity-85" : "text-muted",
+              )}
+            >
               {contextualAllCount || totalModCount}
             </span>
           </button>
@@ -108,16 +124,28 @@ export function FilterSidebar({
                 type="button"
                 onClick={() => onCategory(active ? "" : category.slug)}
                 className={cn(
-                  "flex items-center justify-between rounded-sm px-2.5 py-1.5 text-left text-[13px] transition-colors",
+                  "relative flex items-center justify-between rounded-sm px-2.5 py-1.5 text-left text-[13px] transition-colors",
                   active
-                    ? "bg-antwerp text-white font-medium"
+                    ? "font-medium text-accent-contrast"
                     : count === 0
                       ? "text-muted/55 hover:bg-surface-alt hover:text-muted"
                       : "text-foreground hover:bg-surface-alt",
                 )}
               >
-                <span className="truncate pr-2">{category.title}</span>
-                <span className={cn("font-mono text-[11px]", active ? "opacity-85" : "text-muted")}>
+                {active ? (
+                  <motion.span
+                    layoutId={`${layoutIdPrefix}-active-cat`}
+                    className="absolute inset-0 rounded-sm bg-accent"
+                    transition={{ type: "spring", stiffness: 450, damping: 34 }}
+                  />
+                ) : null}
+                <span className="relative z-10 truncate pr-2">{category.title}</span>
+                <span
+                  className={cn(
+                    "relative z-10 font-mono text-[11px]",
+                    active ? "opacity-85" : "text-muted",
+                  )}
+                >
                   {count}
                 </span>
               </button>

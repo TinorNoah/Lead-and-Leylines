@@ -15,8 +15,8 @@ Each mod is listed once. Decision notes stay in [`docs/mods/`](../mods/manifest.
 | Mekanism Extras | `mekanism_extras-1.21.1-1.4.2.jar` | both | `addon`, `tech`, `mekanism` | Extra factories and machines. |
 | Mekanism Elements | `MekanismElements-1.21.1-3.0.19-NeoForge.jar` | both | `addon`, `tech`, `mekanism` | More materials. |
 | Mekanism:More Machine | `mekmm-1.21.1-1.4.2.jar` | both | `addon`, `tech`, `mekanism` | More machine tiers. |
-| Mekanism: Ponders | `mekanism_ponders-1.0.4-1.21.1.jar` | client | `addon`, `tech`, `mekanism` | Create-style ponders for Mekanism. |
-| MekaGenJei (Mekanism Generator addon) | `mekagenjei-1.2.jar` | client | `addon`, `tech`, `mekanism`, `jei` | Generator recipes in JEI. |
-| MekaJadeUpgrades (Mekanism addon) | `mekajadeupgrade-1.5-21.1.jar` | both | `addon`, `tech`, `mekanism`, `jade` | Jade labels for Mekanism upgrades. |
-| Just Enough Mekanism Multiblocks | `JustEnoughMekanismMultiblocks-1.21.1-7.23.jar` | client | `addon`, `tech`, `mekanism`, `jei` | Multiblock preview in JEI. |
-| Mekanism Curios | `mekanismcurios-1.21.1-1.2.1.jar` | both | `addon`, `tech`, `mekanism` | Portable QIO in a Curios slot. |
+| Mekanism: Ponders | `mekanism_ponders-1.0.4-1.21.1.jar` | client | `compat`, `tech`, `create`, `mekanism` | Create-style ponders for Mekanism. |
+| MekaGenJei (Mekanism Generator addon) | `mekagenjei-1.2.jar` | client | `compat`, `tech`, `jei`, `mekanism` | Generator recipes in JEI. |
+| MekaJadeUpgrades (Mekanism addon) | `mekajadeupgrade-1.5-21.1.jar` | both | `compat`, `tech`, `jade`, `mekanism` | Jade labels for Mekanism upgrades. |
+| Just Enough Mekanism Multiblocks | `JustEnoughMekanismMultiblocks-1.21.1-7.23.jar` | client | `compat`, `tech`, `jei`, `mekanism` | Multiblock preview in JEI. |
+| Mekanism Curios | `mekanismcurios-1.21.1-1.2.1.jar` | both | `compat`, `tech`, `mekanism` | Portable QIO in a Curios slot. |

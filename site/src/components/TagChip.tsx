@@ -19,9 +19,9 @@ export const TagChip = memo(function TagChip({ tag, count, active, title, onClic
       title={title}
       onClick={onClick}
       className={cn(
-        "inline-flex items-center gap-1 rounded-sm border px-2 py-0.5 font-mono text-[11px] transition-colors",
+        "inline-flex min-h-[24px] items-center gap-1 rounded-sm border px-2 py-0.5 font-mono text-[11px] transition-colors",
         active
-          ? "border-antwerp bg-antwerp text-white"
+          ? "border-accent bg-accent text-accent-contrast"
           : "border-rule bg-surface text-muted hover:border-rule-strong hover:text-foreground",
       )}
     >

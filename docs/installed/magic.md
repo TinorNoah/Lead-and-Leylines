@@ -8,17 +8,16 @@ Each mod is listed once. Decision notes stay in [`docs/mods/`](../mods/manifest.
 
 | Mod | File | Side | Tags | What it adds |
 |---|---|---|---|---|
-| Ars Polymorphia | `ars_polymorphia-1.0.4.jar` | both | `addon`, `magic`, `ars-nouveau` | Polymorph support for Ars storage lecterns. |
-| Ars Unification | `ars_unification-1.2.23.jar` | both | `addon`, `magic`, `ars-nouveau` | Lets Ars Nouveau craft from other mods' recipes. |
+| Ars Polymorphia | `ars_polymorphia-1.0.4.jar` | both | `compat`, `magic`, `ars-nouveau` | Polymorph support for Ars storage lecterns. |
+| Ars Unification | `ars_unification-1.2.23.jar` | both | `compat`, `magic`, `ars-nouveau` | Lets Ars Nouveau craft from other mods' recipes. |
 | Ars Nouveau | `ars_nouveau-1.21.1-5.13.5.jar` | both | `core`, `magic`, `ars-nouveau` | Spellcrafting. |
 | Ars Additions | `ars_additions-1.21.1-21.3.0.jar` | both | `addon`, `magic`, `ars-nouveau` | Extra Ars blocks and items. |
 | Ars Elemental | `ars_elemental-1.21.1-0.7.10.4.jar` | both | `addon`, `magic`, `ars-nouveau` | Elemental spells. |
 | Ars Elemancy | `ars_elemancy-1.21.1-1.18.3.jar` | both | `addon`, `magic`, `ars-nouveau` | Dual-element gear. |
 | Ars Controle | `ars_controle-1.21.1-1.6.16.jar` | both | `addon`, `magic`, `ars-nouveau` | Spell control and filters. |
-| Ars Creo | `ars_creo-1.21.1-5.4.0.jar` | both | `addon`, `magic`, `ars-nouveau`, `create` | Ars machines on Create. |
-| Ars Technica | `ars_technica-1.21.1-2.7.6.jar` | both | `addon`, `magic`, `ars-nouveau`, `create` | Ars tools on Create. |
-| Create: Wizardry | `create_wizardry-1.21.1-0.5.1-pre1.jar` | both | `addon`, `magic`, `ars-nouveau`, `create` | Create machines for Ars Nouveau. |
-| Ars Énergistique | `arseng-2.1.1-beta.jar` | both | `addon`, `magic`, `ars-nouveau`, `ae2` | Ars sources in Applied Energistics. |
+| Ars Creo | `ars_creo-1.21.1-5.4.0.jar` | both | `compat`, `magic`, `create`, `ars-nouveau` | Ars machines on Create. |
+| Ars Technica | `ars_technica-1.21.1-2.7.6.jar` | both | `compat`, `magic`, `create`, `ars-nouveau` | Ars tools on Create. |
+| Ars Énergistique | `arseng-2.1.1-beta.jar` | both | `compat`, `magic`, `ae2`, `ars-nouveau` | Ars sources in Applied Energistics. |
 | Ars Nouveau Refresh | `Ars Nouveau Refresh 1.2.0.zip` | client | `resource-pack`, `magic`, `ars-nouveau` | Resource pack. Refreshed Ars item textures. |
 | Not Enough Glyphs | `not_enough_glyphs-1.21.1-4.6.4.jar` | both | `addon`, `magic`, `ars-nouveau`, `world-data` | More Ars glyphs. |
 
@@ -27,17 +26,18 @@ Each mod is listed once. Decision notes stay in [`docs/mods/`](../mods/manifest.
 | Mod | File | Side | Tags | What it adds |
 |---|---|---|---|---|
 | Iron's Spells 'n Spellbooks | `irons_spellbooks-1.21.1-3.16.4.jar` | both | `core`, `magic`, `irons-spells` | Spellbooks. Pinned to 3.16.3 so the Create addon keeps working. |
-| Iron's Lib | `irons_lib-1.21.1-2.4.0.jar` | both | `library`, `magic` | Library Iron's Spells needs. |
+| Iron's Lib | `irons_lib-1.21.1-2.4.0.jar` | both | `library`, `magic`, `irons-spells` | Library Iron's Spells needs. |
 | Ace's Spell Utils | `aces_spell_utils-1.2.7.5-1.21.1.jar` | both | `library`, `magic`, `irons-spells`, `twilight-forest` | Library the Twilight spellbooks need. |
 | AzureLib | `azurelib-neo-1.21.1-3.2.9.jar` | both | `library`, `magic`, `irons-spells`, `twilight-forest` | Library the Twilight spellbooks load at runtime. |
 | Spellbooks Of Twilight : Iron's Spells x The Twilight Forest Addon | `twilight_spellbooks-0.0.4.jar` | both | `addon`, `magic`, `irons-spells`, `twilight-forest` | Twilight Forest spells. |
-| Iron's Spells 'N Spellbooks: Create Additions | `ISS-Create-Additions-1.4.jar` | both | `addon`, `magic`, `create`, `irons-spells` | Create spell tools. |
-| Farmer's Spell 'n Spell Book | `farmers-spell-n-spellbook-1.0.7.1-1.21.1.jar` | both | `addon`, `magic`, `irons-spells`, `farmers-delight`, `food` | Farmer's Delight spells. |
+| Iron's Spells 'N Spellbooks: Create Additions | `ISS-Create-Additions-1.4.jar` | both | `compat`, `magic`, `create`, `irons-spells` | Create spell tools. |
+| Farmer's Spell 'n Spell Book | `farmers-spell-n-spellbook-1.0.7.1-1.21.1.jar` | both | `compat`, `magic`, `food`, `farmers-delight`, `irons-spells` | Farmer's Delight spells. |
 | Apotheosis x Iron's Spellbooks Compat | `irons_apothic-2.2.8.jar` | both | `compat`, `magic`, `apotheosis`, `irons-spells` | Apotheosis gear for these spells. |
 | FamiliarsLib | `familiarslib-1.21.1-2.1.jar` | both | `library`, `magic`, `irons-spells` | Library Alshanex's Familiars needs. |
 | Alshanex's Familiars | `alshanex_familiars-1.21.1_v5.1.jar` | both | `addon`, `magic`, `irons-spells`, `world-data` | Tameable familiars for Iron's Spells. |
 | HazentouveLib | `hazentouvelib-1.0.14.jar` | both | `library`, `magic`, `irons-spells` | Library Mana Sub Zero needs. |
-| Mana Sub Zero | `mana_sub_zero-1.0.0.jar` | both | `addon`, `magic`, `irons-spells`, `world-data` | Aquamirae spells for Iron's Spells. |
+| Mana Sub Zero | `mana_sub_zero-1.0.0.jar` | both | `compat`, `magic`, `irons-spells`, `world-data` | Aquamirae spells for Iron's Spells. |
+| Create: Wizardry | `create_wizardry-1.21.1-0.5.1-pre1.jar` | both | `compat`, `magic`, `create`, `irons-spells` | Create compatibility and automation for Iron's Spells 'n Spellbooks. |
 
 ## Apotheosis
 
@@ -53,8 +53,8 @@ Each mod is listed once. Decision notes stay in [`docs/mods/`](../mods/manifest.
 | Apothic Compats | `apothic_compats-0.2.6.1.jar` | both | `compat`, `magic`, `apotheosis` | Apotheosis loot data for other mods. |
 | Apotheosis No Flight | `apotheosisnoflight-1.21.1-1.0.0.jar` | both | `addon`, `magic`, `apotheosis` | Turns off flight potions and charms. |
 | Apotheosis Balance Configurator | `apotheosis_balance-1.21.1-2.1.0.jar` | both | `addon`, `magic`, `apotheosis` | Affix numbers in a config. |
-| Apothic Tooltip Cleanup | `apothic_tooltip_cleanup-1.3.0.jar` | client | `addon`, `magic`, `apotheosis` | Shorter affix lines. Client only. Tooltip Overhaul still draws the frame. |
-| Create: Apokinetics | `apokinetics-1.0.12.jar` | both | `addon`, `magic`, `apotheosis` | Apotheosis on Create machines. |
+| Apothic Tooltip Cleanup | `apothic_tooltip_cleanup-1.3.0.jar` | client | `addon`, `magic`, `info`, `apotheosis` | Shorter affix lines. Client only. Tooltip Overhaul still draws the frame. |
+| Create: Apokinetics | `apokinetics-1.0.12.jar` | both | `compat`, `magic`, `create`, `apotheosis` | Apotheosis on Create machines. |
 
 ## Spectrum
 
@@ -64,7 +64,7 @@ Each mod is listed once. Decision notes stay in [`docs/mods/`](../mods/manifest.
 | Revelationary | `revelationary-neoforge-1.5.2+1.21.1.jar` | both | `library`, `magic` | Library Spectrum needs. |
 | Modonomicon | `modonomicon-1.21.1-neoforge-1.123.1.jar` | both | `library`, `magic` | In-game book Spectrum uses. |
 | Lodestone | `lodestone-1.21.1-1.8.2.jar` | both | `library`, `magic` | Library Spectrum needs. |
-| SpectrumJEI | `SpectrumJEI-21.1.11.1+neoforge.jar` | client | `addon`, `magic`, `jei` | Spectrum recipes in JEI. |
+| SpectrumJEI | `SpectrumJEI-21.1.11.1+neoforge.jar` | client | `compat`, `magic`, `jei` | Spectrum recipes in JEI. |
 
 ## Forbidden and Arcanus
 

@@ -15,9 +15,11 @@ Each mod is listed once. Decision notes stay in [`docs/mods/`](../mods/manifest.
 | Check Engine | `checkengine-neoforge-1.21.1-0.25.0.jar` | both | `core`, `stability` | Explains a crash, a missing mod, or a broken recipe before launch. |
 | CrashExploitFixer | `crashexploitfixer-neoforge-2.0.0+1.21.4.jar` | both | `core`, `stability` | Blocks known crash exploits. |
 | Login Protection | `logprot-1.21.1-3.6.jar` | both | `core`, `stability` | Login flood protection. |
-| Load My F***ing Tags | `lmft-1.1.1+1.21.9-neoforge.jar` | both | `addon`, `stability` | A bad tag entry no longer wipes the whole tag. |
+| Load My F***ing Tags | `lmft-1.1.1+1.21.9-neoforge.jar` | both | `core`, `stability` | A bad tag entry no longer wipes the whole tag. |
 | Connectivity | `connectivity-1.21.1-7.7.jar` | both | `core`, `stability` | Fixes login timeouts, oversized payloads, and ghostblocks. |
-| fix GPU memory leak | `gpumemleakfix-1.21-1.8.jar` | client | `addon`, `stability` | Fixes a client GPU memory leak. |
+| fix GPU memory leak | `gpumemleakfix-1.21-1.8.jar` | client | `core`, `stability` | Fixes a client GPU memory leak. |
+| Too Fast | `toofast-1.21.0-0.4.3.6.jar` | both | `core`, `stability` | Fixes 'moved too quickly' player rubber-banding on fast movement. |
+| Crash Assistant | `CrashAssistant-neoforge-1.20.6-1.21.4-1.11.12.jar` | client | `core`, `stability`, `client-qol` | Post-crash GUI that analyzes logs and points to likely mod causes. |
 
 ## Lead and Leylines Patches
 

@@ -10,20 +10,20 @@ Each mod is listed once. Decision notes stay in [`docs/mods/`](../mods/manifest.
 |---|---|---|---|---|
 | Curios API | `curios-neoforge-9.6.1-1.21.1.jar` | both | `core`, `gameplay` | Extra equipment slots. Trinket API for the pack. |
 | Artifacts | `artifacts-neoforge-13.2.5.jar` | both | `core`, `gameplay` | Trinkets that use Curios. |
-| Cosmetic Armor Reworked | `cosmeticarmorreworked-1.21.1-v1-neoforge.jar` | both | `addon`, `gameplay` | Cosmetic armor over real armor. |
+| Cosmetic Armor Reworked | `cosmeticarmorreworked-1.21.1-v1-neoforge.jar` | both | `core`, `gameplay` | Cosmetic armor over real armor. |
 | Comforts | `comforts-neoforge-9.0.5+1.21.1.jar` | both | `core`, `gameplay` | Sleeping bags and hammocks. |
 | Graveless | `graveless-neoforge-1.21.1-1.3.7.jar` | both | `core`, `gameplay` | A ghost holds your items at the death site for a one-click restore. |
-| Akashic Tome | `AkashicTome-1.8-30.jar` | both | `addon`, `gameplay` | One book that holds other books. |
+| Akashic Tome | `AkashicTome-1.8-30.jar` | both | `core`, `gameplay` | One book that holds other books. |
 | Polymorph | `polymorph-neoforge-1.2.0+1.21.1.jar` | both | `core`, `gameplay` | Picks which recipe crafts when several conflict. |
-| Crafting Tweaks | `craftingtweaks-neoforge-1.21.1-21.1.11.jar` | both | `addon`, `gameplay` | Inventory crafting buttons. |
-| Clean Swing Through Grass | `cleanswing-1.10-1.21.jar` | both | `addon`, `gameplay` | Attacks pass through grass. |
-| Accelerated Decay | `accelerated-decay-neoforge-21.0.0.jar` | both | `addon`, `gameplay` | Items and corpses despawn faster. |
-| Too Fast | `toofast-1.21.0-0.4.3.6.jar` | both | `addon`, `gameplay` | Speeds up a few vanilla waits. |
-| Fast Item Frames | `FastItemFrames-v21.1.6-1.21.1-NeoForge.jar` | both | `addon`, `gameplay`, `world-data` | Faster, colorable, and invisible item frames. |
-| Fuel Goes Here | `fuelgoeshere-1.21.1-1.2.0.jar` | both | `addon`, `gameplay` | Fuel goes to the fuel slot even when it is smeltable. |
-| Get It Together, Drops! | `getittogetherdrops-neoforge-1.21.5-1.4.jar` | both | `addon`, `gameplay` | Dropped stacks merge by tag. |
-| Hey Berry! SHUT UP | `heyberryshutup-1.21.0-2.0.4.jar` | both | `addon`, `gameplay` | Villagers stop taking berry bush damage. |
-| Tool Belt | `ToolBelt-1.21.1-2.2.10.jar` | both | `addon`, `gameplay` | A second belt for tools and weapons. |
+| Crafting Tweaks | `craftingtweaks-neoforge-1.21.1-21.1.11.jar` | both | `core`, `gameplay` | Inventory crafting buttons. |
+| Clean Swing Through Grass | `cleanswing-1.10-1.21.jar` | both | `core`, `gameplay` | Attacks pass through grass. |
+| Accelerated Decay | `accelerated-decay-neoforge-21.0.0.jar` | both | `core`, `gameplay` | Speeds up tree leaf decay after chopping trunks. |
+| Fast Item Frames | `FastItemFrames-v21.1.6-1.21.1-NeoForge.jar` | both | `core`, `gameplay`, `world-data` | Faster, colorable, and invisible item frames. |
+| Fuel Goes Here | `fuelgoeshere-1.21.1-1.2.0.jar` | both | `core`, `gameplay` | Fuel goes to the fuel slot even when it is smeltable. |
+| Get It Together, Drops! | `getittogetherdrops-neoforge-1.21.5-1.4.jar` | both | `core`, `gameplay` | Dropped stacks merge by tag. |
+| Hey Berry! SHUT UP | `heyberryshutup-1.21.0-2.0.4.jar` | both | `core`, `gameplay` | Villagers stop taking berry bush damage. |
+| Tool Belt | `ToolBelt-1.21.1-2.2.10.jar` | both | `core`, `gameplay` | A second belt for tools and weapons. |
+| Visual Workbench | `VisualWorkbench-v21.1.2-1.21.1-NeoForge.jar` | both | `core`, `gameplay` | Items stay on the crafting table. |
 
 ## NPCs and hub
 

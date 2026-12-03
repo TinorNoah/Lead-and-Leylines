@@ -12,9 +12,9 @@ Each mod is listed once. Decision notes stay in [`docs/mods/`](../mods/manifest.
 | Modern Industrialization | `Modern-Industrialization-2.5.13.jar` | both | `core`, `tech`, `modern-industrialization`, `world-data` | A separate factory tech tree. |
 | Extended Industrialization | `extended-industrialization-1.16.5-1.21.1.jar` | both | `addon`, `tech`, `modern-industrialization`, `world-data` | Extra Modern Industrialization machines. |
 | Solar Industrialization | `solar_industrialization-1.0.8.jar` | both | `addon`, `tech`, `modern-industrialization` | Solar panels for Modern Industrialization. |
-| Modern Industrialization Structure Viewer | `miviewer-1.1.5.jar` | both | `addon`, `tech`, `modern-industrialization` | In-world MI multiblock preview. |
+| Modern Industrialization Structure Viewer | `miviewer-1.1.5.jar` | both | `addon`, `tech`, `jei`, `modern-industrialization` | In-world MI multiblock preview. |
 | LDLib | `ldlib2-neoforge-1.21.1-2.2.47-all.jar` | both | `library`, `tech`, `modern-industrialization` | Library the MI structure viewer needs. |
-| Modern Industrial Routers | `modernindustrialrouters-2.1.1.jar` | both | `addon`, `tech`, `modern-industrialization`, `transport` | Router upgrades for Modern Industrialization energy. |
+| Modern Industrial Routers | `modernindustrialrouters-2.1.1.jar` | both | `compat`, `tech`, `transport`, `modern-industrialization` | Router upgrades for Modern Industrialization energy. |
 
 ## Oritech
 
@@ -34,13 +34,11 @@ Each mod is listed once. Decision notes stay in [`docs/mods/`](../mods/manifest.
 
 | Mod | File | Side | Tags | What it adds |
 |---|---|---|---|---|
-| Charging Gadgets | `charginggadgets-1.14.1.jar` | both | `addon`, `tech` | Charges tools and gadgets. |
+| Charging Gadgets | `charginggadgets-1.14.1.jar` | both | `core`, `tech` | Charges tools and gadgets. |
 | Flux Networks | `FluxNetworks-1.21.1-8.0.0.jar` | both | `core`, `tech`, `world-data` | Wireless energy networks. |
-
-## Nautec
-
-| Mod | File | Side | Tags | What it adds |
-|---|---|---|---|---|
+| Mining Gadgets | `mininggadgets-1.18.8.jar` | both | `core`, `tech`, `world-data` | Upgradable Forge Energy laser mining tools. |
+| Little Big Redstone | `little-big-redstone-1.9.14-1.21.1.jar` | both | `core`, `tech`, `world-data` | Packs a redstone circuit into one block. |
+| Tesseract API (NeoForge) | `tesseract-api-neoforge-1.12.21-1.21.1.jar` | both | `library`, `tech` | Library Little Big Redstone uses. |
 
 ## Voltex
 

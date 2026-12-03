@@ -83,7 +83,8 @@ List each packwiz file **once**. Put a mod in the category that matches what pla
 | `Rechiseled: Applied Energistics 2` | Building (Rechiseled) | Rechiseled gains AE2 blocks |
 | `Sophisticated Backpacks: Ars Compat` | Storage (Sophisticated) | Sophisticated gains Ars items — the other seven Sophisticated bridges are there too |
 | `Ars Énergistique` | Magic (Ars Nouveau) | Ars gains AE2 storage, so the bridge is not an AE2 row |
-| `Ars Creo`, `Ars Technica`, `Create: Wizardry` | Magic (Ars Nouveau) | All three Create×Ars bridges sit together; keep them together |
+| `Ars Creo`, `Ars Technica` | Magic (Ars Nouveau) | Both Create×Ars bridges sit together |
+| `Create: Wizardry` | Magic (Iron's Spells) | Create compatibility for Iron's Spells 'n Spellbooks |
 | `Applied TaCZ`, `[TaCZ] Applied Ammo Box` | Weapons (TaCZ) | TaCZ is the parent |
 | `Epic Fight × Iron's Spells` | Combat (Epic Fight) | Epic Fight gains the cast animation |
 

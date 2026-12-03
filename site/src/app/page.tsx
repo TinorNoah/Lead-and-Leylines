@@ -1,15 +1,34 @@
-import { Suspense } from "react";
 import { connection } from "next/server";
 
-import { CatalogBrowser } from "@/components/CatalogBrowser";
+import { CatalogBrowser, type InitialQueryParams } from "@/components/CatalogBrowser";
 import { SiteHeader } from "@/components/SiteHeader";
 import { getReleaseSnapshot } from "@/lib/catalog";
 
 export const revalidate = 600;
 
-export default async function HomePage() {
+type PageProps = {
+  searchParams: Promise<Record<string, string | string[] | undefined>>;
+};
+
+function firstParam(val: string | string[] | undefined): string | null {
+  if (typeof val === "string") return val;
+  if (Array.isArray(val) && typeof val[0] === "string") return val[0];
+  return null;
+}
+
+export default async function HomePage({ searchParams }: PageProps) {
   await connection();
-  const snapshot = await getReleaseSnapshot();
+  const [snapshot, resolvedParams] = await Promise.all([getReleaseSnapshot(), searchParams]);
+
+  const initialQueryParams: InitialQueryParams = {
+    q: firstParam(resolvedParams.q),
+    category: firstParam(resolvedParams.category),
+    side: firstParam(resolvedParams.side),
+    tags: firstParam(resolvedParams.tags),
+    view: firstParam(resolvedParams.view),
+    sort: firstParam(resolvedParams.sort),
+    mod: firstParam(resolvedParams.mod),
+  };
 
   return (
     <div className="min-h-screen overflow-x-clip">
@@ -19,15 +38,16 @@ export default async function HomePage() {
         official={snapshot.channels.official}
         prerelease={snapshot.channels.prerelease}
       />
-      <Suspense fallback={<div className="mx-auto max-w-[1440px] p-8 text-sm text-muted">Loading mod index…</div>}>
+      <main>
         <CatalogBrowser
           mods={snapshot.mods}
           categories={snapshot.categories}
           tagVocabulary={snapshot.tags}
           releaseTag={snapshot.releaseTag}
           source={snapshot.source}
+          initialQueryParams={initialQueryParams}
         />
-      </Suspense>
+      </main>
     </div>
   );
 }

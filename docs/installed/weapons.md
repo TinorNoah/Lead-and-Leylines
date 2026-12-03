@@ -11,7 +11,7 @@ Each mod is listed once. Decision notes stay in [`docs/mods/`](../mods/manifest.
 | Simply Swords [Fabric & Forge] | `simplyswords-neoforge-1.70.2-1.21.1.jar` | both | `core`, `melee`, `world-data` | Katanas, spears, glaives, rapiers, and more. |
 | Simply More | `simplymore-forge-1.3.0_alpha.jar` | both | `addon`, `melee`, `world-data` | More Simply Swords weapon types. |
 | Simply Tooltips | `SimplyTooltips-neoforge-0.1.5.jar` | both | `addon`, `melee` | Simply Swords weapon tooltips. Renders only tagged Simply Swords items. |
-| simplyswords create lines | `simplyswords_create_lines-1.0.5-neoforge-1.21.1.jar` | both | `addon`, `melee`, `create`, `world-data` | Create production lines for Simply Swords weapons. |
+| simplyswords create lines | `simplyswords_create_lines-1.0.5-neoforge-1.21.1.jar` | both | `compat`, `melee`, `create`, `world-data` | Create production lines for Simply Swords weapons. |
 
 ## Timeless and Classics Zero
 
@@ -24,23 +24,23 @@ Each mod is listed once. Decision notes stay in [`docs/mods/`](../mods/manifest.
 | TaCZ Pack Upgrader | `tacz-pack-upgrader-2.1.3.jar` | both | `addon`, `guns`, `tacz` | Updates older gun-pack data. |
 | [TaCZ] Refit \| Recipe and Stats Editor | `tacz_refit-1.21.1-v0.06.1-HOTFIX.jar` | both | `addon`, `guns`, `tacz` | Recipe and stat editor. |
 | [TaCZ]  Curios For Ammo Box | `curios_for_ammo_box-1.21.1-1.2.1.jar` | both | `addon`, `guns`, `tacz` | Ammo box on a Curios slot. |
-| [TaCZ] Applied Ammo Box | `applied_ammo_box-1.21.1-1.2.4.jar` | both | `addon`, `guns`, `tacz` | Applied Energistics ammo box. |
-| Applied TaCZ | `AppliedTaCZ-1.21.1-19.1.0.jar` | both | `addon`, `guns`, `tacz` | Crafts and stores TaCZ guns in Applied Energistics. |
-| Create: Timeless and Classics Zero [TaCZ] Unofficial Port | `tacz_c-1.0.2+neoforge.1.21.1.jar` | both | `addon`, `guns`, `tacz`, `create` | Create recipes for TaCZ. |
+| [TaCZ] Applied Ammo Box | `applied_ammo_box-1.21.1-1.2.4.jar` | both | `compat`, `guns`, `ae2`, `tacz` | Applied Energistics ammo box. |
+| Applied TaCZ | `AppliedTaCZ-1.21.1-19.1.0.jar` | both | `compat`, `guns`, `ae2`, `tacz` | Crafts and stores TaCZ guns in Applied Energistics. |
+| Create: Timeless and Classics Zero [TaCZ] Unofficial Port | `tacz_c-1.0.2+neoforge.1.21.1.jar` | both | `compat`, `guns`, `create`, `tacz` | Create recipes for TaCZ. |
 | TACZ / Jade Compatibility \|Timeless and classics Zero addon | `tacz-jade-1.21.1-neoforge-1.0.0.jar` | client | `compat`, `guns`, `tacz`, `jade` | Jade labels for guns. |
-| [JET] Just Enough TaCZ | `just_enough_tacz-1.2.0.jar` | client | `addon`, `guns`, `tacz`, `jei` | Gun recipes in JEI. |
+| [JET] Just Enough TaCZ | `just_enough_tacz-1.2.0.jar` | client | `addon`, `guns`, `tacz` | Config to disable or hide specific TaCZ guns and addon packs without editing zips. |
 | Berezka's library | `berezka_api-1.2.9.5-fix-neoforge-1.21.1.jar` | both | `library`, `guns`, `tacz` | Library Just Enough TaCZ needs. |
 | EMF Compat: TACZ | `emf_compat_tacz_neoforge_1.21.1_1.1.0.jar` | client | `compat`, `guns`, `tacz` | Entity Model Features support for guns. |
-| Don't Punch My TACZ | `dont-punch-my-tacz-v0.5.2-1.21.1-neo.jar` | client | `addon`, `guns`, `tacz` | Hides Punchy fists while a gun is held. |
+| Don't Punch My TACZ | `dont-punch-my-tacz-v0.5.2-1.21.1-neo.jar` | client | `compat`, `guns`, `tacz` | Hides Punchy fists while a gun is held. |
 | Epic Fight × TacZ First-Person Compat | `epictaczcompat_1.21.1_0.6.0.jar` | client | `compat`, `guns`, `tacz`, `epic-fight` | First-person TaCZ aim while Epic Fight is installed. |
-| Apotheosis Modern Ragnarok: Zero | `apotheosis_modern_ragnarok-neoforge-1.21.1-tacz1.2.0-8.0.0.jar` | both | `addon`, `guns`, `tacz`, `apotheosis` | Apotheosis affixes on TaCZ guns. |
+| Apotheosis Modern Ragnarok: Zero | `apotheosis_modern_ragnarok-neoforge-1.21.1-tacz1.2.0-8.0.0.jar` | both | `compat`, `guns`, `apotheosis`, `tacz` | Apotheosis affixes on TaCZ guns. |
 | TACZ Armed Pillagers | `pillagerguns-neoforge-1.21.1-1.1.0.jar` | both | `addon`, `guns`, `tacz` | Pillagers spawn with guns. |
 | TACZ Armed Piglins | `armedpiglins-neoforge-1.21.1-1.0.0.jar` | both | `addon`, `guns`, `tacz` | Piglins spawn with guns. |
 | TACZ Armed Skeletons | `armedskeletons-neoforge-1.21.1-1.0.0.jar` | both | `addon`, `guns`, `tacz` | Skeletons spawn with guns. |
 | TACZ Bandits | `tacz_bandits-1.3.jar` | both | `addon`, `guns`, `tacz` | Gun-using bandits. |
 | TACZ Turrets | `tacz_turrets-neoforge-4.4.1-1.21.1.jar` | both | `addon`, `guns`, `tacz` | Placeable gun turrets. |
 | [TaCZ] [SBW] Tactical Breaching | `tactical_breaching-tacz-sbw-neoforge-1.21.1-1.0.7.jar` | both | `addon`, `guns`, `tacz` | Door-breaching charges. |
-| Elite X Quality Guns (TACZ) | `Elite X Quality Guns NeoForge v6.1 - 1.21.1 Hotfix.jar` | both | `content-pack`, `guns`, `tacz` | Extra gun set. |
+| Elite X Quality Guns (TACZ) | `Elite X Quality Guns NeoForge v6.1 - 1.21.1 Hotfix.jar` | both | `addon`, `guns`, `tacz` | Extra gun set. |
 | [UNOFFICIAL] LesRaisins Tactical Equipements | `LesRaisins-Tactical-Equipements-1.21.1-0.4.3.jar` | both | `addon`, `guns`, `tacz` | LesRaisins tactical gear. |
 | [TaCZ] CS+ | `csplus-1.3.1-hotfix2.zip` | both | `content-pack`, `guns`, `tacz` | CS+ gun pack. |
 | [TaCZ]MCS2 gunpack | `MCS2_Gunpack_v1.0.4_AWP_tacz1.1.4_hotfix3.zip` | both | `content-pack`, `guns`, `tacz` | MCS2 gun pack. |

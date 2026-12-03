@@ -14,7 +14,7 @@ export function ToggleGroupItem({
   return (
     <ToggleGroupPrimitive.Item
       className={cn(
-        "inline-flex flex-1 items-center justify-center rounded-sm px-2.5 py-1 text-xs font-medium text-muted transition-colors hover:text-foreground data-[state=on]:bg-antwerp data-[state=on]:text-white",
+        "inline-flex flex-1 items-center justify-center rounded-sm px-2.5 py-1 text-xs font-medium text-muted transition-colors hover:text-foreground data-[state=on]:bg-accent data-[state=on]:text-accent-contrast",
         className,
       )}
       {...props}

@@ -1,0 +1,2657 @@
+{
+  "generatedAt": "2026-12-03T02:10:56.888Z",
+  "entries": [
+    {
+      "tag": "v0.1.7",
+      "version": "0.1.7",
+      "date": "2026-09-25",
+      "url": "https://github.com/TinorNoah/Lead-and-Leylines/releases/tag/v0.1.7",
+      "modCount": 451,
+      "added": [],
+      "removed": []
+    },
+    {
+      "tag": "v0.1.8",
+      "version": "0.1.8",
+      "date": "2026-09-25",
+      "url": "https://github.com/TinorNoah/Lead-and-Leylines/releases/tag/v0.1.8",
+      "modCount": 451,
+      "added": [],
+      "removed": []
+    },
+    {
+      "tag": "v0.1.9",
+      "version": "0.1.9",
+      "date": "2026-09-26",
+      "url": "https://github.com/TinorNoah/Lead-and-Leylines/releases/tag/v0.1.9",
+      "modCount": 481,
+      "added": [
+        {
+          "file": "beautiful-enchanted-books.pw.toml",
+          "name": "Beautiful Enchanted Books [MOD EDITION] | 6.0 UPDATE!",
+          "category": "info",
+          "category_title": "Recipes and overlays",
+          "side": "client"
+        },
+        {
+          "file": "betterend-neoforge.pw.toml",
+          "name": "BetterEnd: New Dawn",
+          "category": "end",
+          "category_title": "The End",
+          "side": "both"
+        },
+        {
+          "file": "betterf3.pw.toml",
+          "name": "BetterF3",
+          "category": "info",
+          "category_title": "Recipes and overlays",
+          "side": "client"
+        },
+        {
+          "file": "chipped.pw.toml",
+          "name": "Chipped",
+          "category": "building",
+          "category_title": "Building",
+          "side": "both"
+        },
+        {
+          "file": "colourful-everywhere.pw.toml",
+          "name": "Colourful Everywhere",
+          "category": "client",
+          "category_title": "Client",
+          "side": "client"
+        },
+        {
+          "file": "enchant-icons-countxd.pw.toml",
+          "name": "Enchant Icons",
+          "category": "info",
+          "category_title": "Recipes and overlays",
+          "side": "client"
+        },
+        {
+          "file": "enchantment-descriptions.pw.toml",
+          "name": "Enchantment Descriptions",
+          "category": "info",
+          "category_title": "Recipes and overlays",
+          "side": "client"
+        },
+        {
+          "file": "farmers-cutting-betterend.pw.toml",
+          "name": "Farmer's Cutting: BetterEnd",
+          "category": "food",
+          "category_title": "Food",
+          "side": "both"
+        },
+        {
+          "file": "fast-item-frames.pw.toml",
+          "name": "Fast Item Frames",
+          "category": "gameplay",
+          "category_title": "Gameplay",
+          "side": "both"
+        },
+        {
+          "file": "fusion-connected-textures.pw.toml",
+          "name": "Fusion (Connected Textures)",
+          "category": "rendering",
+          "category_title": "Rendering",
+          "side": "client"
+        },
+        {
+          "file": "fusion-3d-items.pw.toml",
+          "name": "Fusion 3D Items",
+          "category": "rendering",
+          "category_title": "Rendering",
+          "side": "client"
+        },
+        {
+          "file": "fusion-connected-glass.pw.toml",
+          "name": "Fusion Connected Glass",
+          "category": "rendering",
+          "category_title": "Rendering",
+          "side": "client"
+        },
+        {
+          "file": "fzzy-config.pw.toml",
+          "name": "Fzzy Config",
+          "category": "libraries",
+          "category_title": "Libraries",
+          "side": "both"
+        },
+        {
+          "file": "handcrafted.pw.toml",
+          "name": "Handcrafted",
+          "category": "building",
+          "category_title": "Building",
+          "side": "both"
+        },
+        {
+          "file": "interdimensional-wireless-transmitter.pw.toml",
+          "name": "Interdimensional Wireless Transmitter",
+          "category": "refined-storage",
+          "category_title": "Refined Storage",
+          "side": "both"
+        },
+        {
+          "file": "loot-journal-neoforge.pw.toml",
+          "name": "Loot Journal: Pickup Notifier [NeoForge Edition]",
+          "category": "info",
+          "category_title": "Recipes and overlays",
+          "side": "client"
+        },
+        {
+          "file": "lukis-ancient-cities.pw.toml",
+          "name": "Luki's Ancient Cities",
+          "category": "structures",
+          "category_title": "Structures",
+          "side": "both"
+        },
+        {
+          "file": "lukis-woodland-mansions.pw.toml",
+          "name": "Luki's Woodland Mansions",
+          "category": "structures",
+          "category_title": "Structures",
+          "side": "both"
+        },
+        {
+          "file": "macaws-doors.pw.toml",
+          "name": "Macaw's Doors",
+          "category": "building",
+          "category_title": "Building",
+          "side": "both"
+        },
+        {
+          "file": "macaws-fences-and-walls.pw.toml",
+          "name": "Macaw's Fences and Walls",
+          "category": "building",
+          "category_title": "Building",
+          "side": "both"
+        },
+        {
+          "file": "macaws-furniture.pw.toml",
+          "name": "Macaw's Furniture",
+          "category": "building",
+          "category_title": "Building",
+          "side": "both"
+        },
+        {
+          "file": "macaws-windows.pw.toml",
+          "name": "Macaw's Windows",
+          "category": "building",
+          "category_title": "Building",
+          "side": "both"
+        },
+        {
+          "file": "particle-rain.pw.toml",
+          "name": "Particle Rain",
+          "category": "rendering",
+          "category_title": "Rendering",
+          "side": "client"
+        },
+        {
+          "file": "subtle-effects.pw.toml",
+          "name": "Subtle Effects",
+          "category": "rendering",
+          "category_title": "Rendering",
+          "side": "client"
+        },
+        {
+          "file": "twilight-forest-dungeons-villages.pw.toml",
+          "name": "Twilight Forest - Dungeons & Villages",
+          "category": "exploration",
+          "category_title": "Exploration",
+          "side": "both"
+        },
+        {
+          "file": "tw-resurrection.pw.toml",
+          "name": "Twilight Forest Bosses Resurrection",
+          "category": "exploration",
+          "category_title": "Exploration",
+          "side": "both"
+        },
+        {
+          "file": "visual-workbench.pw.toml",
+          "name": "Visual Workbench",
+          "category": "building",
+          "category_title": "Building",
+          "side": "both"
+        },
+        {
+          "file": "yungs-better-desert-temples-neoforge.pw.toml",
+          "name": "YUNG's Better Desert Temples (NeoForge) [1.20.4 - 1.21.1 ONLY]",
+          "category": "structures",
+          "category_title": "Structures",
+          "side": "both"
+        },
+        {
+          "file": "yungs-better-dungeons-neoforge.pw.toml",
+          "name": "YUNG's Better Dungeons (NeoForge) [1.20.4 - 1.21.1 ONLY]",
+          "category": "structures",
+          "category_title": "Structures",
+          "side": "both"
+        },
+        {
+          "file": "yungs-better-end-island-neoforge.pw.toml",
+          "name": "YUNG's Better End Island (NeoForge) [1.20.4 - 1.21.1 ONLY]",
+          "category": "structures",
+          "category_title": "Structures",
+          "side": "both"
+        },
+        {
+          "file": "yungs-better-ocean-monuments-neoforge.pw.toml",
+          "name": "YUNG's Better Ocean Monuments (NeoForge) [1.20.4 - 1.21.1 ONLY]",
+          "category": "structures",
+          "category_title": "Structures",
+          "side": "both"
+        },
+        {
+          "file": "yungs-better-strongholds-neoforge.pw.toml",
+          "name": "YUNG's Better Strongholds (NeoForge) [1.20.4 - 1.21.1 ONLY]",
+          "category": "structures",
+          "category_title": "Structures",
+          "side": "both"
+        }
+      ],
+      "removed": [
+        {
+          "file": "tacz-x-gunslightsaddon-addon.pw.toml",
+          "name": "TaCZ x Guns Lights Addon [NEW] 2.9.0",
+          "category": "weapons",
+          "category_title": "Weapons",
+          "side": "both"
+        },
+        {
+          "file": "tacz-blueprints-reforged.pw.toml",
+          "name": "TaCZ: Blueprints Reforged",
+          "category": "weapons",
+          "category_title": "Weapons",
+          "side": "both"
+        }
+      ]
+    },
+    {
+      "tag": "v0.1.10",
+      "version": "0.1.10",
+      "date": "2026-09-26",
+      "url": "https://github.com/TinorNoah/Lead-and-Leylines/releases/tag/v0.1.10",
+      "modCount": 570,
+      "added": [
+        {
+          "file": "agritech-evolved.pw.toml",
+          "name": "Agritech: Evolved (ATE)",
+          "category": "farming",
+          "category_title": "Farming",
+          "side": "both"
+        },
+        {
+          "file": "applied-construction-sticks.pw.toml",
+          "name": "Applied Construction Sticks",
+          "category": "applied-energistics",
+          "category_title": "Applied Energistics",
+          "side": "both"
+        },
+        {
+          "file": "atlas-api.pw.toml",
+          "name": "Atlas API",
+          "category": "magic",
+          "category_title": "Magic",
+          "side": "both"
+        },
+        {
+          "file": "better-advanced-tooltips.pw.toml",
+          "name": "Better Advanced Tooltips",
+          "category": "info",
+          "category_title": "Recipes and overlays",
+          "side": "client"
+        },
+        {
+          "file": "bmaddon.pw.toml",
+          "name": "BloodMagic AE2 Addition(and NeoVitae)",
+          "category": "applied-energistics",
+          "category_title": "Applied Energistics",
+          "side": "both"
+        },
+        {
+          "file": "buff-mobs.pw.toml",
+          "name": "BuffMobs",
+          "category": "mobs",
+          "category_title": "Mobs",
+          "side": "both"
+        },
+        {
+          "file": "charging-gadgets.pw.toml",
+          "name": "Charging Gadgets",
+          "category": "automation",
+          "category_title": "Automation",
+          "side": "both"
+        },
+        {
+          "file": "construction-sticks.pw.toml",
+          "name": "Construction Sticks",
+          "category": "building",
+          "category_title": "Building",
+          "side": "both"
+        },
+        {
+          "file": "create-big-cannons.pw.toml",
+          "name": "Create Big Cannons",
+          "category": "create",
+          "category_title": "Create",
+          "side": "both"
+        },
+        {
+          "file": "create-big-cannons-advanced-technologies.pw.toml",
+          "name": "Create Big Cannons: Advanced Technologies",
+          "category": "create",
+          "category_title": "Create",
+          "side": "both"
+        },
+        {
+          "file": "createnuclear.pw.toml",
+          "name": "Create Nuclear",
+          "category": "create",
+          "category_title": "Create",
+          "side": "both"
+        },
+        {
+          "file": "create-ore-excavation.pw.toml",
+          "name": "Create Ore Excavation",
+          "category": "create",
+          "category_title": "Create",
+          "side": "both"
+        },
+        {
+          "file": "create-alloyed.pw.toml",
+          "name": "Create: Alloyed",
+          "category": "create",
+          "category_title": "Create",
+          "side": "both"
+        },
+        {
+          "file": "create-applied-kinetics.pw.toml",
+          "name": "Create: Applied Kinetics",
+          "category": "create",
+          "category_title": "Create",
+          "side": "both"
+        },
+        {
+          "file": "create-aquatic-ambitions.pw.toml",
+          "name": "Create: Aquatic Ambitions",
+          "category": "create",
+          "category_title": "Create",
+          "side": "both"
+        },
+        {
+          "file": "bellsandwhistles.pw.toml",
+          "name": "Create: Bells & Whistles",
+          "category": "create",
+          "category_title": "Create",
+          "side": "both"
+        },
+        {
+          "file": "create-blaze-burner-fuels.pw.toml",
+          "name": "Create: Blaze Burner Fuels",
+          "category": "create",
+          "category_title": "Create",
+          "side": "both"
+        },
+        {
+          "file": "create-central-kitchen.pw.toml",
+          "name": "Create: Central Kitchen",
+          "category": "create",
+          "category_title": "Create",
+          "side": "both"
+        },
+        {
+          "file": "create-connected.pw.toml",
+          "name": "Create: Connected",
+          "category": "create",
+          "category_title": "Create",
+          "side": "both"
+        },
+        {
+          "file": "create-diesel-generators.pw.toml",
+          "name": "Create: Diesel Generators",
+          "category": "create",
+          "category_title": "Create",
+          "side": "both"
+        },
+        {
+          "file": "create-dragons-plus.pw.toml",
+          "name": "Create: Dragons Plus",
+          "category": "create",
+          "category_title": "Create",
+          "side": "both"
+        },
+        {
+          "file": "dynamic-village.pw.toml",
+          "name": "Create: Dynamic Village",
+          "category": "create",
+          "category_title": "Create",
+          "side": "both"
+        },
+        {
+          "file": "create-enchantable-machinery.pw.toml",
+          "name": "Create: Enchantable Machinery",
+          "category": "create",
+          "category_title": "Create",
+          "side": "both"
+        },
+        {
+          "file": "create-enchantment-industry.pw.toml",
+          "name": "Create: Enchantment Industry",
+          "category": "create",
+          "category_title": "Create",
+          "side": "both"
+        },
+        {
+          "file": "create-fast-schematiccannon.pw.toml",
+          "name": "Create: Fast SchematicCannon",
+          "category": "create",
+          "category_title": "Create",
+          "side": "both"
+        },
+        {
+          "file": "create-integrated-farming.pw.toml",
+          "name": "Create: Integrated Farming",
+          "category": "create",
+          "category_title": "Create",
+          "side": "both"
+        },
+        {
+          "file": "create-metalwork.pw.toml",
+          "name": "Create: Metalwork",
+          "category": "create",
+          "category_title": "Create",
+          "side": "both"
+        },
+        {
+          "file": "create-new-age.pw.toml",
+          "name": "Create: New Age",
+          "category": "create",
+          "category_title": "Create",
+          "side": "both"
+        },
+        {
+          "file": "create-shimmer.pw.toml",
+          "name": "Create: Shimmer",
+          "category": "create",
+          "category_title": "Create",
+          "side": "both"
+        },
+        {
+          "file": "create-industry.pw.toml",
+          "name": "Create: The Factory Must Grow",
+          "category": "create",
+          "category_title": "Create",
+          "side": "both"
+        },
+        {
+          "file": "create-wizardry.pw.toml",
+          "name": "Create: Wizardry",
+          "category": "create",
+          "category_title": "Create",
+          "side": "both"
+        },
+        {
+          "file": "dimstorage.pw.toml",
+          "name": "DimStorage",
+          "category": "storage",
+          "category_title": "Storage",
+          "side": "both"
+        },
+        {
+          "file": "extended-industrialization.pw.toml",
+          "name": "Extended Industrialization",
+          "category": "automation",
+          "category_title": "Automation",
+          "side": "both"
+        },
+        {
+          "file": "extreme-sound-muffler.pw.toml",
+          "name": "Extreme sound muffler - (Neo)Forge",
+          "category": "client",
+          "category_title": "Client",
+          "side": "client"
+        },
+        {
+          "file": "flux-networks.pw.toml",
+          "name": "Flux Networks",
+          "category": "automation",
+          "category_title": "Automation",
+          "side": "both"
+        },
+        {
+          "file": "glassential-renewed.pw.toml",
+          "name": "Glassential Renewed",
+          "category": "building",
+          "category_title": "Building",
+          "side": "both"
+        },
+        {
+          "file": "inventory-essentials.pw.toml",
+          "name": "Inventory Essentials",
+          "category": "client",
+          "category_title": "Client",
+          "side": "client"
+        },
+        {
+          "file": "inventory-profiles-next.pw.toml",
+          "name": "Inventory Profiles Next",
+          "category": "client",
+          "category_title": "Client",
+          "side": "client"
+        },
+        {
+          "file": "irons-jewelry.pw.toml",
+          "name": "Iron's Gems 'n Jewelry",
+          "category": "magic",
+          "category_title": "Magic",
+          "side": "both"
+        },
+        {
+          "file": "jade-sable-compat.pw.toml",
+          "name": "Jade Sable Compat",
+          "category": "info",
+          "category_title": "Recipes and overlays",
+          "side": "client"
+        },
+        {
+          "file": "just-dire-things.pw.toml",
+          "name": "Just Dire Things",
+          "category": "automation",
+          "category_title": "Automation",
+          "side": "both"
+        },
+        {
+          "file": "kubejs.pw.toml",
+          "name": "KubeJS",
+          "category": "libraries",
+          "category_title": "Libraries",
+          "side": "both"
+        },
+        {
+          "file": "kubejs-additions.pw.toml",
+          "name": "KubeJS Additions",
+          "category": "libraries",
+          "category_title": "Libraries",
+          "side": "both"
+        },
+        {
+          "file": "kubejs-botany-pots.pw.toml",
+          "name": "KubeJS Botany Pots",
+          "category": "farming",
+          "category_title": "Farming",
+          "side": "both"
+        },
+        {
+          "file": "kubejs-create.pw.toml",
+          "name": "KubeJS Create",
+          "category": "libraries",
+          "category_title": "Libraries",
+          "side": "both"
+        },
+        {
+          "file": "kubejs-irons-spells.pw.toml",
+          "name": "KubeJS Iron's Spells",
+          "category": "magic",
+          "category_title": "Magic",
+          "side": "both"
+        },
+        {
+          "file": "kubejs-mekanism.pw.toml",
+          "name": "KubeJS Mekanism",
+          "category": "mekanism",
+          "category_title": "Mekanism",
+          "side": "both"
+        },
+        {
+          "file": "ldlib.pw.toml",
+          "name": "LDLib",
+          "category": "automation",
+          "category_title": "Automation",
+          "side": "both"
+        },
+        {
+          "file": "libipn.pw.toml",
+          "name": "libIPN",
+          "category": "client",
+          "category_title": "Client",
+          "side": "client"
+        },
+        {
+          "file": "little-big-redstone.pw.toml",
+          "name": "Little Big Redstone",
+          "category": "building",
+          "category_title": "Building",
+          "side": "both"
+        },
+        {
+          "file": "lmft.pw.toml",
+          "name": "Load My F***ing Tags",
+          "category": "stability",
+          "category_title": "Stability",
+          "side": "both"
+        },
+        {
+          "file": "loot-integrations-when-dungeons-arise.pw.toml",
+          "name": "Loot Integrations: When Dungeons Arise & Co",
+          "category": "structures",
+          "category_title": "Structures",
+          "side": "both"
+        },
+        {
+          "file": "lootjs.pw.toml",
+          "name": "LootJS: KubeJS Addon",
+          "category": "libraries",
+          "category_title": "Libraries",
+          "side": "both"
+        },
+        {
+          "file": "mcjtylib.pw.toml",
+          "name": "McJtyLib",
+          "category": "transport",
+          "category_title": "Transport",
+          "side": "both"
+        },
+        {
+          "file": "merequester.pw.toml",
+          "name": "ME Requester",
+          "category": "applied-energistics",
+          "category_title": "Applied Energistics",
+          "side": "both"
+        },
+        {
+          "file": "measurements.pw.toml",
+          "name": "Measurements",
+          "category": "building",
+          "category_title": "Building",
+          "side": "both"
+        },
+        {
+          "file": "mekanism-curios.pw.toml",
+          "name": "Mekanism Curios",
+          "category": "mekanism",
+          "category_title": "Mekanism",
+          "side": "both"
+        },
+        {
+          "file": "mekanistic-routers.pw.toml",
+          "name": "Mekanistic Routers",
+          "category": "transport",
+          "category_title": "Transport",
+          "side": "both"
+        },
+        {
+          "file": "mining-gadgets.pw.toml",
+          "name": "Mining Gadgets",
+          "category": "building",
+          "category_title": "Building",
+          "side": "both"
+        },
+        {
+          "file": "mob-grinding-utils.pw.toml",
+          "name": "Mob Grinding Utils",
+          "category": "mobs",
+          "category_title": "Mobs",
+          "side": "both"
+        },
+        {
+          "file": "mob-grinding-utils-vanillafied.pw.toml",
+          "name": "Mob Grinding Utils: Vanillafied (16px)",
+          "category": "mobs",
+          "category_title": "Mobs",
+          "side": "client"
+        },
+        {
+          "file": "modern-dynamics.pw.toml",
+          "name": "Modern Dynamics",
+          "category": "transport",
+          "category_title": "Transport",
+          "side": "both"
+        },
+        {
+          "file": "modern-industrial-routers.pw.toml",
+          "name": "Modern Industrial Routers",
+          "category": "automation",
+          "category_title": "Automation",
+          "side": "both"
+        },
+        {
+          "file": "modern-industrialization.pw.toml",
+          "name": "Modern Industrialization",
+          "category": "automation",
+          "category_title": "Automation",
+          "side": "both"
+        },
+        {
+          "file": "modern-industrialization-structure-viewer.pw.toml",
+          "name": "Modern Industrialization Structure Viewer",
+          "category": "automation",
+          "category_title": "Automation",
+          "side": "both"
+        },
+        {
+          "file": "modular-routers.pw.toml",
+          "name": "Modular Routers",
+          "category": "transport",
+          "category_title": "Transport",
+          "side": "both"
+        },
+        {
+          "file": "moremousetweaks.pw.toml",
+          "name": "More Mouse Tweaks",
+          "category": "client",
+          "category_title": "Client",
+          "side": "client"
+        },
+        {
+          "file": "mru.pw.toml",
+          "name": "MRU",
+          "category": "client",
+          "category_title": "Client",
+          "side": "client"
+        },
+        {
+          "file": "multi-builder-tool.pw.toml",
+          "name": "Multi Builder Tool",
+          "category": "building",
+          "category_title": "Building",
+          "side": "both"
+        },
+        {
+          "file": "neovitae.pw.toml",
+          "name": "Neo Vitae",
+          "category": "magic",
+          "category_title": "Magic",
+          "side": "both"
+        },
+        {
+          "file": "not-enough-glyphs.pw.toml",
+          "name": "Not Enough Glyphs",
+          "category": "magic",
+          "category_title": "Magic",
+          "side": "both"
+        },
+        {
+          "file": "notenoughrecipebook.pw.toml",
+          "name": "Not Enough Recipe Book [NERB]",
+          "category": "info",
+          "category_title": "Recipes and overlays",
+          "side": "both"
+        },
+        {
+          "file": "observable.pw.toml",
+          "name": "Observable",
+          "category": "performance",
+          "category_title": "Performance",
+          "side": "both"
+        },
+        {
+          "file": "openblocks-elevator.pw.toml",
+          "name": "OpenBlocks Elevator",
+          "category": "transport",
+          "category_title": "Transport",
+          "side": "both"
+        },
+        {
+          "file": "ponder.pw.toml",
+          "name": "Ponder for KubeJS",
+          "category": "libraries",
+          "category_title": "Libraries",
+          "side": "both"
+        },
+        {
+          "file": "rechiseled.pw.toml",
+          "name": "Rechiseled",
+          "category": "building",
+          "category_title": "Building",
+          "side": "both"
+        },
+        {
+          "file": "rechiseled-applied-energistics-2.pw.toml",
+          "name": "Rechiseled: Applied Energistics 2",
+          "category": "building",
+          "category_title": "Building",
+          "side": "both"
+        },
+        {
+          "file": "rechiseled-chipped.pw.toml",
+          "name": "Rechiseled: Chipped",
+          "category": "building",
+          "category_title": "Building",
+          "side": "both"
+        },
+        {
+          "file": "rechiseled-create.pw.toml",
+          "name": "Rechiseled: Create",
+          "category": "building",
+          "category_title": "Building",
+          "side": "both"
+        },
+        {
+          "file": "recipe-essentials-forge-fabric.pw.toml",
+          "name": "Recipe Essentials",
+          "category": "client",
+          "category_title": "Client",
+          "side": "client"
+        },
+        {
+          "file": "rftools-base.pw.toml",
+          "name": "RFTools Base",
+          "category": "transport",
+          "category_title": "Transport",
+          "side": "both"
+        },
+        {
+          "file": "rhino.pw.toml",
+          "name": "Rhino",
+          "category": "libraries",
+          "category_title": "Libraries",
+          "side": "both"
+        },
+        {
+          "file": "ritchies-projectile-library.pw.toml",
+          "name": "Ritchie's Projectile Library",
+          "category": "create",
+          "category_title": "Create",
+          "side": "both"
+        },
+        {
+          "file": "shatterbyte-lib.pw.toml",
+          "name": "ShatterLib | OctoLib",
+          "category": "info",
+          "category_title": "Recipes and overlays",
+          "side": "both"
+        },
+        {
+          "file": "simple-conveyor-belts.pw.toml",
+          "name": "Simple Conveyor Belts",
+          "category": "transport",
+          "category_title": "Transport",
+          "side": "both"
+        },
+        {
+          "file": "solar-industrialization.pw.toml",
+          "name": "Solar Industrialization",
+          "category": "automation",
+          "category_title": "Automation",
+          "side": "both"
+        },
+        {
+          "file": "sound-physics-remastered.pw.toml",
+          "name": "Sound Physics Remastered",
+          "category": "client",
+          "category_title": "Client",
+          "side": "client"
+        },
+        {
+          "file": "sound.pw.toml",
+          "name": "Sound​s",
+          "category": "client",
+          "category_title": "Client",
+          "side": "client"
+        },
+        {
+          "file": "tempad.pw.toml",
+          "name": "Tempad",
+          "category": "transport",
+          "category_title": "Transport",
+          "side": "both"
+        },
+        {
+          "file": "tesseract-api-neoforge.pw.toml",
+          "name": "Tesseract API (NeoForge)",
+          "category": "building",
+          "category_title": "Building",
+          "side": "both"
+        },
+        {
+          "file": "xnet.pw.toml",
+          "name": "XNet",
+          "category": "transport",
+          "category_title": "Transport",
+          "side": "both"
+        }
+      ],
+      "removed": [
+        {
+          "file": "pipez.pw.toml",
+          "name": "Pipez",
+          "category": "transport",
+          "category_title": "Transport",
+          "side": "both"
+        },
+        {
+          "file": "pipez-lag-fix.pw.toml",
+          "name": "Pipez Lag Fix",
+          "category": "transport",
+          "category_title": "Transport",
+          "side": "both"
+        }
+      ]
+    },
+    {
+      "tag": "v0.1.11",
+      "version": "0.1.11",
+      "date": "2026-09-26",
+      "url": "https://github.com/TinorNoah/Lead-and-Leylines/releases/tag/v0.1.11",
+      "modCount": 565,
+      "added": [],
+      "removed": [
+        {
+          "file": "bmaddon.pw.toml",
+          "name": "BloodMagic AE2 Addition(and NeoVitae)",
+          "category": "applied-energistics",
+          "category_title": "Applied Energistics",
+          "side": "both"
+        },
+        {
+          "file": "carbon-config.pw.toml",
+          "name": "Carbon Config",
+          "category": "performance",
+          "category_title": "Performance",
+          "side": "both"
+        },
+        {
+          "file": "chunkpregenerator.pw.toml",
+          "name": "Chunk-Pregenerator",
+          "category": "performance",
+          "category_title": "Performance",
+          "side": "both"
+        },
+        {
+          "file": "jei-worldgen.pw.toml",
+          "name": "JEI / REI / EMI WorldGen",
+          "category": "info",
+          "category_title": "Recipes and overlays",
+          "side": "both"
+        },
+        {
+          "file": "neovitae.pw.toml",
+          "name": "Neo Vitae",
+          "category": "magic",
+          "category_title": "Magic",
+          "side": "both"
+        }
+      ]
+    },
+    {
+      "tag": "v0.1.12",
+      "version": "0.1.12",
+      "date": "2026-09-27",
+      "url": "https://github.com/TinorNoah/Lead-and-Leylines/releases/tag/v0.1.12",
+      "modCount": 556,
+      "added": [],
+      "removed": [
+        {
+          "file": "alexs-caves-continued.pw.toml",
+          "name": "Alex's Caves Continued",
+          "category": "biomes",
+          "category_title": "Biomes",
+          "side": "both"
+        },
+        {
+          "file": "alexs-caves-continued-delight.pw.toml",
+          "name": "Alex's Caves Continued Delight",
+          "category": "biomes",
+          "category_title": "Biomes",
+          "side": "both"
+        },
+        {
+          "file": "alexs-caves-spellbooks.pw.toml",
+          "name": "Alex's Caves: Spellbooks",
+          "category": "biomes",
+          "category_title": "Biomes",
+          "side": "both"
+        },
+        {
+          "file": "integrated-api.pw.toml",
+          "name": "Integrated API",
+          "category": "structures",
+          "category_title": "Structures",
+          "side": "both"
+        },
+        {
+          "file": "integrated-bosses-of-mass-destruction.pw.toml",
+          "name": "Integrated Bosses of Mass Destruction",
+          "category": "bosses",
+          "category_title": "Bosses",
+          "side": "both"
+        },
+        {
+          "file": "integrated-mowzies-mobs.pw.toml",
+          "name": "Integrated Mowzie's Mobs",
+          "category": "bosses",
+          "category_title": "Bosses",
+          "side": "both"
+        },
+        {
+          "file": "integrated-patches.pw.toml",
+          "name": "Integrated Patches",
+          "category": "structures",
+          "category_title": "Structures",
+          "side": "both"
+        },
+        {
+          "file": "quark.pw.toml",
+          "name": "Quark",
+          "category": "gameplay",
+          "category_title": "Gameplay",
+          "side": "both"
+        },
+        {
+          "file": "zeta.pw.toml",
+          "name": "Zeta",
+          "category": "gameplay",
+          "category_title": "Gameplay",
+          "side": "both"
+        }
+      ]
+    },
+    {
+      "tag": "v0.1.13",
+      "version": "0.1.13",
+      "date": "2026-09-27",
+      "url": "https://github.com/TinorNoah/Lead-and-Leylines/releases/tag/v0.1.13",
+      "modCount": 556,
+      "added": [],
+      "removed": []
+    },
+    {
+      "tag": "v0.1.14",
+      "version": "0.1.14",
+      "date": "2026-09-27",
+      "url": "https://github.com/TinorNoah/Lead-and-Leylines/releases/tag/v0.1.14",
+      "modCount": 556,
+      "added": [],
+      "removed": []
+    },
+    {
+      "tag": "v0.1.15",
+      "version": "0.1.15",
+      "date": "2026-09-27",
+      "url": "https://github.com/TinorNoah/Lead-and-Leylines/releases/tag/v0.1.15",
+      "modCount": 554,
+      "added": [],
+      "removed": [
+        {
+          "file": "box-of-structures-legendary-monsters.pw.toml",
+          "name": "Box of Structures: Legendary Monsters",
+          "category": "bosses",
+          "category_title": "Bosses",
+          "side": "both"
+        },
+        {
+          "file": "legendary-monsters.pw.toml",
+          "name": "Legendary Monsters",
+          "category": "bosses",
+          "category_title": "Bosses",
+          "side": "both"
+        }
+      ]
+    },
+    {
+      "tag": "v0.1.16",
+      "version": "0.1.16",
+      "date": "2026-09-27",
+      "url": "https://github.com/TinorNoah/Lead-and-Leylines/releases/tag/v0.1.16",
+      "modCount": 553,
+      "added": [],
+      "removed": [
+        {
+          "file": "apothic-category-compat.pw.toml",
+          "name": "Apothic Category Compat",
+          "category": "magic",
+          "category_title": "Magic",
+          "side": "both"
+        }
+      ]
+    },
+    {
+      "tag": "v0.1.17",
+      "version": "0.1.17",
+      "date": "2026-09-27",
+      "url": "https://github.com/TinorNoah/Lead-and-Leylines/releases/tag/v0.1.17",
+      "modCount": 549,
+      "added": [],
+      "removed": [
+        {
+          "file": "amt.pw.toml",
+          "name": "[AMT] | Alex's Mobs: Tweaks",
+          "category": "mobs",
+          "category_title": "Mobs",
+          "side": "both"
+        },
+        {
+          "file": "alexs-mobs-continued.pw.toml",
+          "name": "Alex's Mobs Continued",
+          "category": "mobs",
+          "category_title": "Mobs",
+          "side": "both"
+        },
+        {
+          "file": "alexs-mobs-continued-farmers-delight-refabricated.pw.toml",
+          "name": "Alex's Mobs Continued Delight",
+          "category": "mobs",
+          "category_title": "Mobs",
+          "side": "both"
+        },
+        {
+          "file": "codxlib.pw.toml",
+          "name": "Codxlib",
+          "category": "mobs",
+          "category_title": "Mobs",
+          "side": "both"
+        }
+      ]
+    },
+    {
+      "tag": "v0.1.18",
+      "version": "0.1.18",
+      "date": "2026-09-28",
+      "url": "https://github.com/TinorNoah/Lead-and-Leylines/releases/tag/v0.1.18",
+      "modCount": 549,
+      "added": [
+        {
+          "file": "just-enough-threads.pw.toml",
+          "name": "Just Enough Threads [JEI Startup Optimize]",
+          "category": "info",
+          "category_title": "Recipes and overlays",
+          "side": "client"
+        }
+      ],
+      "removed": [
+        {
+          "file": "jeioptimizer.pw.toml",
+          "name": "JEIOptimizer",
+          "category": "info",
+          "category_title": "Recipes and overlays",
+          "side": "client"
+        }
+      ]
+    },
+    {
+      "tag": "v0.1.19",
+      "version": "0.1.19",
+      "date": "2026-09-28",
+      "url": "https://github.com/TinorNoah/Lead-and-Leylines/releases/tag/v0.1.19",
+      "modCount": 549,
+      "added": [],
+      "removed": []
+    },
+    {
+      "tag": "v0.1.20",
+      "version": "0.1.20",
+      "date": "2026-09-30",
+      "url": "https://github.com/TinorNoah/Lead-and-Leylines/releases/tag/v0.1.20",
+      "modCount": 540,
+      "added": [
+        {
+          "file": "leylines-patches.pw.toml",
+          "name": "Lead and Leylines Patches",
+          "category": "stability",
+          "category_title": "Stability",
+          "side": "both"
+        }
+      ],
+      "removed": [
+        {
+          "file": "create-aeronautics-climbable-ropes.pw.toml",
+          "name": "Climbable Ropes for Create Aeronautics",
+          "category": "transport",
+          "category_title": "Transport",
+          "side": "both"
+        },
+        {
+          "file": "create-xaeros-map.pw.toml",
+          "name": "Create - Xaero's map",
+          "category": "transport",
+          "category_title": "Transport",
+          "side": "client"
+        },
+        {
+          "file": "create-aeronautics.pw.toml",
+          "name": "Create Aeronautics",
+          "category": "transport",
+          "category_title": "Transport",
+          "side": "both"
+        },
+        {
+          "file": "create-aeronautics-x-curios-api-compat.pw.toml",
+          "name": "Create Aeronautics x Curios API Compat",
+          "category": "transport",
+          "category_title": "Transport",
+          "side": "both"
+        },
+        {
+          "file": "create-aeronautics-mekanism-compatibility.pw.toml",
+          "name": "Create Aeronautics: Mekanism Compatibility",
+          "category": "transport",
+          "category_title": "Transport",
+          "side": "both"
+        },
+        {
+          "file": "irons-spells-n-spellbooks-aeronautics.pw.toml",
+          "name": "Iron's Spells x Aeronautics Compat",
+          "category": "magic",
+          "category_title": "Magic",
+          "side": "both"
+        },
+        {
+          "file": "jade-sable-compat.pw.toml",
+          "name": "Jade Sable Compat",
+          "category": "info",
+          "category_title": "Recipes and overlays",
+          "side": "client"
+        },
+        {
+          "file": "point-blank-aeronautics-compat.pw.toml",
+          "name": "Point Blank Aeronautics compat",
+          "category": "weapons",
+          "category_title": "Weapons",
+          "side": "both"
+        },
+        {
+          "file": "sable.pw.toml",
+          "name": "Sable",
+          "category": "transport",
+          "category_title": "Transport",
+          "side": "both"
+        },
+        {
+          "file": "tacz-aeronautics-compat.pw.toml",
+          "name": "TACZ Aeronautics compat",
+          "category": "weapons",
+          "category_title": "Weapons",
+          "side": "both"
+        }
+      ]
+    },
+    {
+      "tag": "v0.1.21",
+      "version": "0.1.21",
+      "date": "2026-09-30",
+      "url": "https://github.com/TinorNoah/Lead-and-Leylines/releases/tag/v0.1.21",
+      "modCount": 539,
+      "added": [],
+      "removed": [
+        {
+          "file": "just-enough-threads.pw.toml",
+          "name": "Just Enough Threads [JEI Startup Optimize]",
+          "category": "info",
+          "category_title": "Recipes and overlays",
+          "side": "client"
+        }
+      ]
+    },
+    {
+      "tag": "v0.1.22",
+      "version": "0.1.22",
+      "date": "2026-09-30",
+      "url": "https://github.com/TinorNoah/Lead-and-Leylines/releases/tag/v0.1.22",
+      "modCount": 539,
+      "added": [],
+      "removed": []
+    },
+    {
+      "tag": "v0.1.23",
+      "version": "0.1.23",
+      "date": "2026-10-02",
+      "url": "https://github.com/TinorNoah/Lead-and-Leylines/releases/tag/v0.1.23",
+      "modCount": 604,
+      "added": [
+        {
+          "file": "additional-lights.pw.toml",
+          "name": "Additional Lights",
+          "category": "building",
+          "category_title": "Building",
+          "side": "both"
+        },
+        {
+          "file": "ae2-network-analyser.pw.toml",
+          "name": "AE2 Network Analyser",
+          "category": "applied-energistics",
+          "category_title": "Applied Energistics",
+          "side": "both"
+        },
+        {
+          "file": "ai-improvements.pw.toml",
+          "name": "AI Improvements: Performance Tuning",
+          "category": "mobs",
+          "category_title": "Mobs",
+          "side": "both"
+        },
+        {
+          "file": "applied-industrialization.pw.toml",
+          "name": "Applied Industrialization",
+          "category": "applied-energistics",
+          "category_title": "Applied Energistics",
+          "side": "both"
+        },
+        {
+          "file": "ars-polymorphia.pw.toml",
+          "name": "Ars Polymorphia",
+          "category": "magic",
+          "category_title": "Magic",
+          "side": "both"
+        },
+        {
+          "file": "ars-unification.pw.toml",
+          "name": "Ars Unification",
+          "category": "magic",
+          "category_title": "Magic",
+          "side": "both"
+        },
+        {
+          "file": "ati-structures.pw.toml",
+          "name": "ATi Structures",
+          "category": "structures",
+          "category_title": "Structures",
+          "side": "both"
+        },
+        {
+          "file": "awesome-dungeon-edition-ocean.pw.toml",
+          "name": "Awesome Dungeon Ocean",
+          "category": "structures",
+          "category_title": "Structures",
+          "side": "both"
+        },
+        {
+          "file": "awesome-dungeon-the-end-neoforge.pw.toml",
+          "name": "Awesome Dungeon The End edition - Neoforge",
+          "category": "end",
+          "category_title": "The End",
+          "side": "both"
+        },
+        {
+          "file": "better-fps-render-distance.pw.toml",
+          "name": "Better Fps - Render Distance",
+          "category": "rendering",
+          "category_title": "Rendering",
+          "side": "client"
+        },
+        {
+          "file": "borderless.pw.toml",
+          "name": "Borderless Window",
+          "category": "client",
+          "category_title": "Client",
+          "side": "client"
+        },
+        {
+          "file": "chunk-sending-forge-fabric.pw.toml",
+          "name": "Chunk Sending",
+          "category": "performance",
+          "category_title": "Performance",
+          "side": "both"
+        },
+        {
+          "file": "connectivity.pw.toml",
+          "name": "Connectivity",
+          "category": "stability",
+          "category_title": "Stability",
+          "side": "both"
+        },
+        {
+          "file": "creeper-overhaul.pw.toml",
+          "name": "Creeper Overhaul",
+          "category": "mobs",
+          "category_title": "Mobs",
+          "side": "both"
+        },
+        {
+          "file": "creeperhost-presents-steves-carts.pw.toml",
+          "name": "CreeperHost Presents Steve's Carts",
+          "category": "transport",
+          "category_title": "Transport",
+          "side": "both"
+        },
+        {
+          "file": "enderman-overhaul.pw.toml",
+          "name": "Enderman Overhaul",
+          "category": "mobs",
+          "category_title": "Mobs",
+          "side": "both"
+        },
+        {
+          "file": "epic-structures-dungeons.pw.toml",
+          "name": "Epic Structures: Dungeons",
+          "category": "structures",
+          "category_title": "Structures",
+          "side": "both"
+        },
+        {
+          "file": "epic-structures-igloo.pw.toml",
+          "name": "Epic Structures: Igloo",
+          "category": "structures",
+          "category_title": "Structures",
+          "side": "both"
+        },
+        {
+          "file": "fast-async-world-save-forge-fabric.pw.toml",
+          "name": "Fast Async World Save[Forge/Neo/Fabric]",
+          "category": "performance",
+          "category_title": "Performance",
+          "side": "both"
+        },
+        {
+          "file": "fix-gpu-memory-leak.pw.toml",
+          "name": "fix GPU memory leak",
+          "category": "stability",
+          "category_title": "Stability",
+          "side": "client"
+        },
+        {
+          "file": "flickerfix.pw.toml",
+          "name": "FlickerFix",
+          "category": "client",
+          "category_title": "Client",
+          "side": "client"
+        },
+        {
+          "file": "framedblocks.pw.toml",
+          "name": "FramedBlocks",
+          "category": "building",
+          "category_title": "Building",
+          "side": "both"
+        },
+        {
+          "file": "ftb-ranks-forge.pw.toml",
+          "name": "FTB Ranks (NeoForge)",
+          "category": "ftb",
+          "category_title": "FTB",
+          "side": "both"
+        },
+        {
+          "file": "fuelgoeshere.pw.toml",
+          "name": "Fuel Goes Here",
+          "category": "gameplay",
+          "category_title": "Gameplay",
+          "side": "both"
+        },
+        {
+          "file": "gateways-to-eternity.pw.toml",
+          "name": "Gateways to Eternity",
+          "category": "structures",
+          "category_title": "Structures",
+          "side": "both"
+        },
+        {
+          "file": "get-it-together-drops.pw.toml",
+          "name": "Get It Together, Drops!",
+          "category": "gameplay",
+          "category_title": "Gameplay",
+          "side": "both"
+        },
+        {
+          "file": "gravitational-modulating-additional-unit.pw.toml",
+          "name": "Gravitational Modulating Additional Unit",
+          "category": "mekanism",
+          "category_title": "Mekanism",
+          "side": "both"
+        },
+        {
+          "file": "heyberryshutup.pw.toml",
+          "name": "Hey Berry! SHUT UP",
+          "category": "gameplay",
+          "category_title": "Gameplay",
+          "side": "both"
+        },
+        {
+          "file": "im-fast.pw.toml",
+          "name": "I'm Fast",
+          "category": "gameplay",
+          "category_title": "Gameplay",
+          "side": "both"
+        },
+        {
+          "file": "in-control.pw.toml",
+          "name": "In Control!",
+          "category": "gameplay",
+          "category_title": "Gameplay",
+          "side": "both"
+        },
+        {
+          "file": "industrialization-overdrive.pw.toml",
+          "name": "Industrialization Overdrive",
+          "category": "automation",
+          "category_title": "Automation",
+          "side": "both"
+        },
+        {
+          "file": "invasive-optimizations.pw.toml",
+          "name": "Invasive Optimizations",
+          "category": "performance",
+          "category_title": "Performance",
+          "side": "both"
+        },
+        {
+          "file": "iris-search.pw.toml",
+          "name": "Iris & Oculus Search",
+          "category": "rendering",
+          "category_title": "Rendering",
+          "side": "client"
+        },
+        {
+          "file": "just-enough-professions-jep.pw.toml",
+          "name": "Just Enough Professions (JEP)",
+          "category": "info",
+          "category_title": "Recipes and overlays",
+          "side": "client"
+        },
+        {
+          "file": "just-enough-threads.pw.toml",
+          "name": "Just Enough Threads [JEI Startup Optimize]",
+          "category": "info",
+          "category_title": "Recipes and overlays",
+          "side": "client"
+        },
+        {
+          "file": "keybind-bundles.pw.toml",
+          "name": "KeyBind Bundles",
+          "category": "client",
+          "category_title": "Client",
+          "side": "client"
+        },
+        {
+          "file": "keybindspurger.pw.toml",
+          "name": "KeybindsPurger",
+          "category": "client",
+          "category_title": "Client",
+          "side": "client"
+        },
+        {
+          "file": "leaky.pw.toml",
+          "name": "Leaky - Item Lag Fix",
+          "category": "performance",
+          "category_title": "Performance",
+          "side": "both"
+        },
+        {
+          "file": "logistics-network.pw.toml",
+          "name": "Logistics Network",
+          "category": "transport",
+          "category_title": "Transport",
+          "side": "both"
+        },
+        {
+          "file": "loot-integrations-ati-structures-epic-structures.pw.toml",
+          "name": "Loot Integrations: ATi Structures, Epic Structures Villages & Witch Huts",
+          "category": "structures",
+          "category_title": "Structures",
+          "side": "both"
+        },
+        {
+          "file": "loot-integrations-awesome-dungeon.pw.toml",
+          "name": "Loot Integrations: Awesome Dungeon",
+          "category": "structures",
+          "category_title": "Structures",
+          "side": "both"
+        },
+        {
+          "file": "loot-integrations-born-in-chaos.pw.toml",
+          "name": "Loot Integrations: Born in Chaos",
+          "category": "structures",
+          "category_title": "Structures",
+          "side": "both"
+        },
+        {
+          "file": "loot-integrations-ice-and-fire.pw.toml",
+          "name": "Loot Integrations: Ice and Fire",
+          "category": "structures",
+          "category_title": "Structures",
+          "side": "both"
+        },
+        {
+          "file": "vanilla-loot-addon-for-loot-integrations.pw.toml",
+          "name": "Loot Integrations: Randomized Loot Compatibility",
+          "category": "structures",
+          "category_title": "Structures",
+          "side": "both"
+        },
+        {
+          "file": "loot-integrations-yggdrasils.pw.toml",
+          "name": "Loot Integrations: Yggdrasils",
+          "category": "structures",
+          "category_title": "Structures",
+          "side": "both"
+        },
+        {
+          "file": "macaws-lights-and-lamps.pw.toml",
+          "name": "Macaw's Lights and Lamps",
+          "category": "building",
+          "category_title": "Building",
+          "side": "both"
+        },
+        {
+          "file": "macaws-paths-and-pavings.pw.toml",
+          "name": "Macaw's Paths and Pavings",
+          "category": "building",
+          "category_title": "Building",
+          "side": "both"
+        },
+        {
+          "file": "macaws-stairs.pw.toml",
+          "name": "Macaw's Stairs",
+          "category": "building",
+          "category_title": "Building",
+          "side": "both"
+        },
+        {
+          "file": "mmmmmmmmmmmm.pw.toml",
+          "name": "MmmMmmMmmMmm (Target Dummy)",
+          "category": "building",
+          "category_title": "Building",
+          "side": "both"
+        },
+        {
+          "file": "modern-industrialization-extended-integrations.pw.toml",
+          "name": "Modern Industrialization Extended Integrations",
+          "category": "automation",
+          "category_title": "Automation",
+          "side": "both"
+        },
+        {
+          "file": "more-overlays-updated.pw.toml",
+          "name": "More Overlays Updated",
+          "category": "info",
+          "category_title": "Recipes and overlays",
+          "side": "client"
+        },
+        {
+          "file": "no-chat-reports.pw.toml",
+          "name": "No Chat Reports",
+          "category": "client",
+          "category_title": "Client",
+          "side": "both"
+        },
+        {
+          "file": "overgeared.pw.toml",
+          "name": "Overgeared",
+          "category": "weapons",
+          "category_title": "Weapons",
+          "side": "both"
+        },
+        {
+          "file": "overgeared-jei-compat.pw.toml",
+          "name": "Overgeared JEI Compat",
+          "category": "weapons",
+          "category_title": "Weapons",
+          "side": "both"
+        },
+        {
+          "file": "overgeared-x-ice-and-fire.pw.toml",
+          "name": "Overgeared x Ice and Fire",
+          "category": "weapons",
+          "category_title": "Weapons",
+          "side": "both"
+        },
+        {
+          "file": "overgeared-universal-compatibility.pw.toml",
+          "name": "Overgeared: Universal Compatibility",
+          "category": "weapons",
+          "category_title": "Weapons",
+          "side": "both"
+        },
+        {
+          "file": "overgearedxsimplyswords-1-21-1.pw.toml",
+          "name": "OvergearedXSimplySwords (NeoForge)",
+          "category": "weapons",
+          "category_title": "Weapons",
+          "side": "both"
+        },
+        {
+          "file": "overgearium.pw.toml",
+          "name": "Overgearium",
+          "category": "weapons",
+          "category_title": "Weapons",
+          "side": "both"
+        },
+        {
+          "file": "polylib.pw.toml",
+          "name": "PolyLib",
+          "category": "transport",
+          "category_title": "Transport",
+          "side": "both"
+        },
+        {
+          "file": "refined-storage-curios-integration.pw.toml",
+          "name": "Refined Storage - Curios Integration",
+          "category": "refined-storage",
+          "category_title": "Refined Storage",
+          "side": "both"
+        },
+        {
+          "file": "simply-more.pw.toml",
+          "name": "Simply More",
+          "category": "weapons",
+          "category_title": "Weapons",
+          "side": "both"
+        },
+        {
+          "file": "simply-swords.pw.toml",
+          "name": "Simply Swords [Fabric & Forge]",
+          "category": "weapons",
+          "category_title": "Weapons",
+          "side": "both"
+        },
+        {
+          "file": "simply-tooltips.pw.toml",
+          "name": "Simply Tooltips",
+          "category": "weapons",
+          "category_title": "Weapons",
+          "side": "both"
+        },
+        {
+          "file": "simplyswords-create-lines.pw.toml",
+          "name": "simplyswords create lines",
+          "category": "weapons",
+          "category_title": "Weapons",
+          "side": "both"
+        },
+        {
+          "file": "structure-essentials-forge-fabric.pw.toml",
+          "name": "Structure Essentials",
+          "category": "exploration",
+          "category_title": "Exploration",
+          "side": "both"
+        },
+        {
+          "file": "yggdrasils.pw.toml",
+          "name": "Yggdrasils",
+          "category": "structures",
+          "category_title": "Structures",
+          "side": "both"
+        },
+        {
+          "file": "yung-structures-addon-for-loot-integrations.pw.toml",
+          "name": "Yung Structures Addon for Loot Integrations",
+          "category": "structures",
+          "category_title": "Structures",
+          "side": "both"
+        }
+      ],
+      "removed": [
+        {
+          "file": "disconnect-packet-fix.pw.toml",
+          "name": "Disconnect Packet Fix",
+          "category": "stability",
+          "category_title": "Stability",
+          "side": "both"
+        },
+        {
+          "file": "packet-fixer.pw.toml",
+          "name": "Packet Fixer",
+          "category": "stability",
+          "category_title": "Stability",
+          "side": "both"
+        }
+      ]
+    },
+    {
+      "tag": "v0.1.24",
+      "version": "0.1.24",
+      "date": "2026-10-03",
+      "url": "https://github.com/TinorNoah/Lead-and-Leylines/releases/tag/v0.1.24",
+      "modCount": 592,
+      "added": [
+        {
+          "file": "applied-oritech.pw.toml",
+          "name": "Applied Oritech",
+          "category": "automation",
+          "category_title": "Automation",
+          "side": "both"
+        },
+        {
+          "file": "oritech.pw.toml",
+          "name": "Oritech",
+          "category": "automation",
+          "category_title": "Automation",
+          "side": "both"
+        },
+        {
+          "file": "oritech-things.pw.toml",
+          "name": "Oritech Things",
+          "category": "automation",
+          "category_title": "Automation",
+          "side": "both"
+        }
+      ],
+      "removed": [
+        {
+          "file": "create-regions-unexplored-compat-crushing.pw.toml",
+          "name": "Create Regions Unexplored Compat: Crushing",
+          "category": "create",
+          "category_title": "Create",
+          "side": "both"
+        },
+        {
+          "file": "create-oh-the-biomes-weve-gone-compat.pw.toml",
+          "name": "Create: Oh The Biomes We've Gone Compat",
+          "category": "create",
+          "category_title": "Create",
+          "side": "both"
+        },
+        {
+          "file": "create-sophisticated-backpacks-compat.pw.toml",
+          "name": "Create: Sophisticated Backpacks Compat",
+          "category": "storage",
+          "category_title": "Storage",
+          "side": "both"
+        },
+        {
+          "file": "darksleep.pw.toml",
+          "name": "DarkSleep - RPG Sleep Percentage",
+          "category": "gameplay",
+          "category_title": "Gameplay",
+          "side": "both"
+        },
+        {
+          "file": "farmers-cutting-betterend.pw.toml",
+          "name": "Farmer's Cutting: BetterEnd",
+          "category": "food",
+          "category_title": "Food",
+          "side": "both"
+        },
+        {
+          "file": "farmers-cutting-betternether.pw.toml",
+          "name": "Farmer's Cutting: BetterNether",
+          "category": "food",
+          "category_title": "Food",
+          "side": "both"
+        },
+        {
+          "file": "farmers-cutting-oh-the-biomes-weve-gone.pw.toml",
+          "name": "Farmer's Cutting: Oh The Biomes We've Gone",
+          "category": "food",
+          "category_title": "Food",
+          "side": "both"
+        },
+        {
+          "file": "farmers-cutting-regions-unexplored.pw.toml",
+          "name": "Farmer's Cutting: Regions Unexplored",
+          "category": "food",
+          "category_title": "Food",
+          "side": "both"
+        },
+        {
+          "file": "farmers-cutting-twilight-forest.pw.toml",
+          "name": "Farmer's Cutting: Twilight Forest",
+          "category": "food",
+          "category_title": "Food",
+          "side": "both"
+        },
+        {
+          "file": "overgeared.pw.toml",
+          "name": "Overgeared",
+          "category": "weapons",
+          "category_title": "Weapons",
+          "side": "both"
+        },
+        {
+          "file": "overgeared-jei-compat.pw.toml",
+          "name": "Overgeared JEI Compat",
+          "category": "weapons",
+          "category_title": "Weapons",
+          "side": "both"
+        },
+        {
+          "file": "overgeared-x-ice-and-fire.pw.toml",
+          "name": "Overgeared x Ice and Fire",
+          "category": "weapons",
+          "category_title": "Weapons",
+          "side": "both"
+        },
+        {
+          "file": "overgeared-universal-compatibility.pw.toml",
+          "name": "Overgeared: Universal Compatibility",
+          "category": "weapons",
+          "category_title": "Weapons",
+          "side": "both"
+        },
+        {
+          "file": "overgearedxsimplyswords-1-21-1.pw.toml",
+          "name": "OvergearedXSimplySwords (NeoForge)",
+          "category": "weapons",
+          "category_title": "Weapons",
+          "side": "both"
+        },
+        {
+          "file": "overgearium.pw.toml",
+          "name": "Overgearium",
+          "category": "weapons",
+          "category_title": "Weapons",
+          "side": "both"
+        }
+      ]
+    },
+    {
+      "tag": "v0.1.25",
+      "version": "0.1.25",
+      "date": "2026-10-09",
+      "url": "https://github.com/TinorNoah/Lead-and-Leylines/releases/tag/v0.1.25",
+      "modCount": 588,
+      "added": [
+        {
+          "file": "neapolitan.pw.toml",
+          "name": "Neapolitan",
+          "category": "food",
+          "category_title": "Food",
+          "side": "both"
+        }
+      ],
+      "removed": [
+        {
+          "file": "inventory-profiles-next.pw.toml",
+          "name": "Inventory Profiles Next",
+          "category": "client",
+          "category_title": "Client",
+          "side": "client"
+        },
+        {
+          "file": "libipn.pw.toml",
+          "name": "libIPN",
+          "category": "client",
+          "category_title": "Client",
+          "side": "client"
+        },
+        {
+          "file": "modern-industrialization-extended-integrations.pw.toml",
+          "name": "Modern Industrialization Extended Integrations",
+          "category": "automation",
+          "category_title": "Automation",
+          "side": "both"
+        },
+        {
+          "file": "pattern-converter.pw.toml",
+          "name": "Pattern Converter",
+          "category": "applied-energistics",
+          "category_title": "Applied Energistics",
+          "side": "both"
+        },
+        {
+          "file": "smooth-chunk-save.pw.toml",
+          "name": "Server Performance - Smooth Chunk Save",
+          "category": "performance",
+          "category_title": "Performance",
+          "side": "both"
+        }
+      ]
+    },
+    {
+      "tag": "v0.1.26",
+      "version": "0.1.26",
+      "date": "2026-10-10",
+      "url": "https://github.com/TinorNoah/Lead-and-Leylines/releases/tag/v0.1.26",
+      "modCount": 588,
+      "added": [],
+      "removed": []
+    },
+    {
+      "tag": "v0.1.27",
+      "version": "0.1.27",
+      "date": "2026-10-24",
+      "url": "https://github.com/TinorNoah/Lead-and-Leylines/releases/tag/v0.1.27",
+      "modCount": 588,
+      "added": [],
+      "removed": []
+    },
+    {
+      "tag": "v0.2.0",
+      "version": "0.2.0",
+      "date": "2026-10-25",
+      "url": "https://github.com/TinorNoah/Lead-and-Leylines/releases/tag/v0.2.0",
+      "modCount": 609,
+      "added": [
+        {
+          "file": "superb-warfare.pw.toml",
+          "name": "[SBW] Superb Warfare",
+          "category": "weapons",
+          "category_title": "Weapons",
+          "side": "both"
+        },
+        {
+          "file": "animal-pens.pw.toml",
+          "name": "Animal Pens",
+          "category": "mobs",
+          "category_title": "Mobs",
+          "side": "both"
+        },
+        {
+          "file": "another-config-manager.pw.toml",
+          "name": "Another Config Manager",
+          "category": "client",
+          "category_title": "Client",
+          "side": "client"
+        },
+        {
+          "file": "collective.pw.toml",
+          "name": "Collective",
+          "category": "client",
+          "category_title": "Client",
+          "side": "client"
+        },
+        {
+          "file": "deimos-fabric-forge-neoforge.pw.toml",
+          "name": "Deimos Lib",
+          "category": "building",
+          "category_title": "Building",
+          "side": "both"
+        },
+        {
+          "file": "endfield-industry.pw.toml",
+          "name": "Endfield Industry",
+          "category": "automation",
+          "category_title": "Automation",
+          "side": "both"
+        },
+        {
+          "file": "graveless.pw.toml",
+          "name": "Graveless",
+          "category": "gameplay",
+          "category_title": "Gameplay",
+          "side": "both"
+        },
+        {
+          "file": "grim-pipe-industries.pw.toml",
+          "name": "Grim Pipe Industries",
+          "category": "transport",
+          "category_title": "Transport",
+          "side": "both"
+        },
+        {
+          "file": "grim-soul-industries.pw.toml",
+          "name": "Grim Soul Industries",
+          "category": "mobs",
+          "category_title": "Mobs",
+          "side": "both"
+        },
+        {
+          "file": "grim-storage-industries.pw.toml",
+          "name": "Grim Storage Industries",
+          "category": "storage",
+          "category_title": "Storage",
+          "side": "both"
+        },
+        {
+          "file": "growth-accelerator-tiers.pw.toml",
+          "name": "Growth Accelerator Tiers",
+          "category": "applied-energistics",
+          "category_title": "Applied Energistics",
+          "side": "both"
+        },
+        {
+          "file": "hephaestus-forge.pw.toml",
+          "name": "Hephaestus Forge",
+          "category": "resources",
+          "category_title": "Resources",
+          "side": "both"
+        },
+        {
+          "file": "hephaestus-tools.pw.toml",
+          "name": "Hephaestus Tools",
+          "category": "resources",
+          "category_title": "Resources",
+          "side": "both"
+        },
+        {
+          "file": "laser-bridges-doors.pw.toml",
+          "name": "Laser Bridges & Doors [Fabric/Forge/NeoForge]",
+          "category": "building",
+          "category_title": "Building",
+          "side": "both"
+        },
+        {
+          "file": "magnum-torch.pw.toml",
+          "name": "Magnum Torch",
+          "category": "mobs",
+          "category_title": "Mobs",
+          "side": "both"
+        },
+        {
+          "file": "neovitae.pw.toml",
+          "name": "Neo Vitae",
+          "category": "magic",
+          "category_title": "Magic",
+          "side": "both"
+        },
+        {
+          "file": "pipe-connector.pw.toml",
+          "name": "Pipe Connector",
+          "category": "transport",
+          "category_title": "Transport",
+          "side": "both"
+        },
+        {
+          "file": "reinhardts-hbm-neoforgeport.pw.toml",
+          "name": "Reinhardt's HBM NeoforgePort",
+          "category": "automation",
+          "category_title": "Automation",
+          "side": "both"
+        },
+        {
+          "file": "replication.pw.toml",
+          "name": "Replication",
+          "category": "storage",
+          "category_title": "Storage",
+          "side": "both"
+        },
+        {
+          "file": "simple-menu.pw.toml",
+          "name": "Simple Menu",
+          "category": "client",
+          "category_title": "Client",
+          "side": "client"
+        },
+        {
+          "file": "singulo.pw.toml",
+          "name": "Singulo",
+          "category": "automation",
+          "category_title": "Automation",
+          "side": "both"
+        },
+        {
+          "file": "fighter-jets-overhaul.pw.toml",
+          "name": "SKY ACES",
+          "category": "transport",
+          "category_title": "Transport",
+          "side": "both"
+        },
+        {
+          "file": "smartstock.pw.toml",
+          "name": "Smartstock",
+          "category": "storage",
+          "category_title": "Storage",
+          "side": "both"
+        },
+        {
+          "file": "tool-belt.pw.toml",
+          "name": "Tool Belt",
+          "category": "gameplay",
+          "category_title": "Gameplay",
+          "side": "both"
+        },
+        {
+          "file": "voltex.pw.toml",
+          "name": "Voltex",
+          "category": "automation",
+          "category_title": "Automation",
+          "side": "both"
+        }
+      ],
+      "removed": [
+        {
+          "file": "cerulean.pw.toml",
+          "name": "Cerulean",
+          "category": "performance",
+          "category_title": "Performance",
+          "side": "both"
+        },
+        {
+          "file": "epitaphs.pw.toml",
+          "name": "Epitaphs",
+          "category": "gameplay",
+          "category_title": "Gameplay",
+          "side": "both"
+        },
+        {
+          "file": "im-fast.pw.toml",
+          "name": "I'm Fast",
+          "category": "gameplay",
+          "category_title": "Gameplay",
+          "side": "both"
+        },
+        {
+          "file": "txnilib.pw.toml",
+          "name": "TxniLib",
+          "category": "performance",
+          "category_title": "Performance",
+          "side": "both"
+        }
+      ]
+    },
+    {
+      "tag": "v0.2.1",
+      "version": "0.2.1",
+      "date": "2026-10-25",
+      "url": "https://github.com/TinorNoah/Lead-and-Leylines/releases/tag/v0.2.1",
+      "modCount": 608,
+      "added": [],
+      "removed": [
+        {
+          "file": "endfield-industry.pw.toml",
+          "name": "Endfield Industry",
+          "category": "automation",
+          "category_title": "Automation",
+          "side": "both"
+        }
+      ]
+    },
+    {
+      "tag": "v0.2.2",
+      "version": "0.2.2",
+      "date": "2026-10-26",
+      "url": "https://github.com/TinorNoah/Lead-and-Leylines/releases/tag/v0.2.2",
+      "modCount": 623,
+      "added": [
+        {
+          "file": "alshanexs-familiars.pw.toml",
+          "name": "Alshanex's Familiars",
+          "category": "magic",
+          "category_title": "Magic",
+          "side": "both"
+        },
+        {
+          "file": "applied-soul.pw.toml",
+          "name": "Applied Soul",
+          "category": "applied-energistics",
+          "category_title": "Applied Energistics",
+          "side": "both"
+        },
+        {
+          "file": "check-engine.pw.toml",
+          "name": "Check Engine",
+          "category": "stability",
+          "category_title": "Stability",
+          "side": "both"
+        },
+        {
+          "file": "epic-fight-bks-poise-stance.pw.toml",
+          "name": "Epic Fight: BK's Poise & Stance",
+          "category": "combat",
+          "category_title": "Combat",
+          "side": "both"
+        },
+        {
+          "file": "epic-fight-bks-armaments.pw.toml",
+          "name": "Epic Fight:BK's Armaments",
+          "category": "combat",
+          "category_title": "Combat",
+          "side": "both"
+        },
+        {
+          "file": "epic-fight-bks-weapon-skills.pw.toml",
+          "name": "Epic Fight:BK's Weapon Skills",
+          "category": "combat",
+          "category_title": "Combat",
+          "side": "both"
+        },
+        {
+          "file": "familiarslib.pw.toml",
+          "name": "FamiliarsLib",
+          "category": "magic",
+          "category_title": "Magic",
+          "side": "both"
+        },
+        {
+          "file": "gambling-craft.pw.toml",
+          "name": "Gambling Craft",
+          "category": "gameplay",
+          "category_title": "Gameplay",
+          "side": "both"
+        },
+        {
+          "file": "hazentouvelib.pw.toml",
+          "name": "HazentouveLib",
+          "category": "magic",
+          "category_title": "Magic",
+          "side": "both"
+        },
+        {
+          "file": "industrial-foregoing.pw.toml",
+          "name": "Industrial Foregoing",
+          "category": "automation",
+          "category_title": "Automation",
+          "side": "both"
+        },
+        {
+          "file": "industrial-foregoing-extra.pw.toml",
+          "name": "Industrial Foregoing Extra",
+          "category": "automation",
+          "category_title": "Automation",
+          "side": "both"
+        },
+        {
+          "file": "industrial-foregoing-souls.pw.toml",
+          "name": "Industrial Foregoing Souls",
+          "category": "automation",
+          "category_title": "Automation",
+          "side": "both"
+        },
+        {
+          "file": "mana-sub-zero.pw.toml",
+          "name": "Mana Sub Zero",
+          "category": "magic",
+          "category_title": "Magic",
+          "side": "both"
+        },
+        {
+          "file": "ryzer-gen.pw.toml",
+          "name": "Ryzer Gen",
+          "category": "automation",
+          "category_title": "Automation",
+          "side": "both"
+        },
+        {
+          "file": "soulplied-energistics.pw.toml",
+          "name": "Soulplied Energistics",
+          "category": "applied-energistics",
+          "category_title": "Applied Energistics",
+          "side": "both"
+        }
+      ],
+      "removed": []
+    },
+    {
+      "tag": "v0.2.3",
+      "version": "0.2.3",
+      "date": "2026-10-27",
+      "url": "https://github.com/TinorNoah/Lead-and-Leylines/releases/tag/v0.2.3",
+      "modCount": 623,
+      "added": [],
+      "removed": []
+    },
+    {
+      "tag": "v0.2.4",
+      "version": "0.2.4",
+      "date": "2026-10-30",
+      "url": "https://github.com/TinorNoah/Lead-and-Leylines/releases/tag/v0.2.4",
+      "modCount": 623,
+      "added": [],
+      "removed": []
+    },
+    {
+      "tag": "v0.2.5",
+      "version": "0.2.5",
+      "date": "2026-11-05",
+      "url": "https://github.com/TinorNoah/Lead-and-Leylines/releases/tag/v0.2.5",
+      "modCount": 623,
+      "added": [],
+      "removed": []
+    },
+    {
+      "tag": "v0.2.6",
+      "version": "0.2.6",
+      "date": "2026-11-14",
+      "url": "https://github.com/TinorNoah/Lead-and-Leylines/releases/tag/v0.2.6",
+      "modCount": 609,
+      "added": [
+        {
+          "file": "timeless-and-classics-zero.pw.toml",
+          "name": "[TaCZ] Timeless and Classics Zero Guns",
+          "category": "weapons",
+          "category_title": "Weapons",
+          "side": "both"
+        }
+      ],
+      "removed": [
+        {
+          "file": "tacz-1-21-1.pw.toml",
+          "name": "[UNOFFICIAL] TaCZ NeoForge Port",
+          "category": "weapons",
+          "category_title": "Weapons",
+          "side": "both"
+        },
+        {
+          "file": "ai-improvements.pw.toml",
+          "name": "AI Improvements: Performance Tuning",
+          "category": "mobs",
+          "category_title": "Mobs",
+          "side": "both"
+        },
+        {
+          "file": "fastboot.pw.toml",
+          "name": "FastBoot",
+          "category": "client",
+          "category_title": "Client",
+          "side": "client"
+        },
+        {
+          "file": "gambling-craft.pw.toml",
+          "name": "Gambling Craft",
+          "category": "gameplay",
+          "category_title": "Gameplay",
+          "side": "both"
+        },
+        {
+          "file": "in-control.pw.toml",
+          "name": "In Control!",
+          "category": "gameplay",
+          "category_title": "Gameplay",
+          "side": "both"
+        },
+        {
+          "file": "kubejs-additions.pw.toml",
+          "name": "KubeJS Additions",
+          "category": "libraries",
+          "category_title": "Libraries",
+          "side": "both"
+        },
+        {
+          "file": "kubejs-botany-pots.pw.toml",
+          "name": "KubeJS Botany Pots",
+          "category": "farming",
+          "category_title": "Farming",
+          "side": "both"
+        },
+        {
+          "file": "kubejs-create.pw.toml",
+          "name": "KubeJS Create",
+          "category": "libraries",
+          "category_title": "Libraries",
+          "side": "both"
+        },
+        {
+          "file": "kubejs-irons-spells.pw.toml",
+          "name": "KubeJS Iron's Spells",
+          "category": "magic",
+          "category_title": "Magic",
+          "side": "both"
+        },
+        {
+          "file": "kubejs-mekanism.pw.toml",
+          "name": "KubeJS Mekanism",
+          "category": "mekanism",
+          "category_title": "Mekanism",
+          "side": "both"
+        },
+        {
+          "file": "lootjs.pw.toml",
+          "name": "LootJS: KubeJS Addon",
+          "category": "libraries",
+          "category_title": "Libraries",
+          "side": "both"
+        },
+        {
+          "file": "memorymod.pw.toml",
+          "name": "MemGuard",
+          "category": "stability",
+          "category_title": "Stability",
+          "side": "both"
+        },
+        {
+          "file": "ponder.pw.toml",
+          "name": "Ponder for KubeJS",
+          "category": "libraries",
+          "category_title": "Libraries",
+          "side": "both"
+        },
+        {
+          "file": "recipe-essentials-forge-fabric.pw.toml",
+          "name": "Recipe Essentials",
+          "category": "client",
+          "category_title": "Client",
+          "side": "client"
+        },
+        {
+          "file": "structure-essentials-forge-fabric.pw.toml",
+          "name": "Structure Essentials",
+          "category": "exploration",
+          "category_title": "Exploration",
+          "side": "both"
+        }
+      ]
+    },
+    {
+      "tag": "v0.2.7",
+      "version": "0.2.7",
+      "date": "2026-11-14",
+      "url": "https://github.com/TinorNoah/Lead-and-Leylines/releases/tag/v0.2.7",
+      "modCount": 609,
+      "added": [
+        {
+          "file": "player-animation-library.pw.toml",
+          "name": "Player Animation Library",
+          "category": "libraries",
+          "category_title": "Libraries",
+          "side": "both"
+        }
+      ],
+      "removed": [
+        {
+          "file": "ice-and-fire-x-epic-fight.pw.toml",
+          "name": "Ice and Fire X Epic Fight",
+          "category": "combat",
+          "category_title": "Combat",
+          "side": "both"
+        }
+      ]
+    },
+    {
+      "tag": "v0.2.8",
+      "version": "0.2.8",
+      "date": "2026-11-20",
+      "url": "https://github.com/TinorNoah/Lead-and-Leylines/releases/tag/v0.2.8",
+      "modCount": 610,
+      "added": [
+        {
+          "file": "celestech.pw.toml",
+          "name": "CelesTech",
+          "category": "automation",
+          "category_title": "Automation",
+          "side": "both"
+        }
+      ],
+      "removed": []
+    },
+    {
+      "tag": "v0.2.9",
+      "version": "0.2.9",
+      "date": "2026-11-21",
+      "url": "https://github.com/TinorNoah/Lead-and-Leylines/releases/tag/v0.2.9",
+      "modCount": 610,
+      "added": [],
+      "removed": []
+    },
+    {
+      "tag": "v0.2.10",
+      "version": "0.2.10",
+      "date": "2026-11-27",
+      "url": "https://github.com/TinorNoah/Lead-and-Leylines/releases/tag/v0.2.10",
+      "modCount": 611,
+      "added": [
+        {
+          "file": "twilight-endgame.pw.toml",
+          "name": "Twilight Endgame",
+          "category": "exploration",
+          "category_title": "Exploration",
+          "side": "both"
+        }
+      ],
+      "removed": []
+    },
+    {
+      "tag": "v0.3.0",
+      "version": "0.3.0",
+      "date": "2026-11-30",
+      "url": "https://github.com/TinorNoah/Lead-and-Leylines/releases/tag/v0.3.0",
+      "modCount": 623,
+      "added": [
+        {
+          "file": "cristel-lib.pw.toml",
+          "name": "Cristel Lib",
+          "category": "structures",
+          "category_title": "Structures",
+          "side": "both"
+        },
+        {
+          "file": "deeperdarker.pw.toml",
+          "name": "Deeper and Darker",
+          "category": "exploration",
+          "category_title": "Exploration",
+          "side": "both"
+        },
+        {
+          "file": "easy-npc.pw.toml",
+          "name": "Easy NPC",
+          "category": "gameplay",
+          "category_title": "Gameplay",
+          "side": "both"
+        },
+        {
+          "file": "easy-npc-config-ui.pw.toml",
+          "name": "Easy NPC: Config UI",
+          "category": "gameplay",
+          "category_title": "Gameplay",
+          "side": "both"
+        },
+        {
+          "file": "easy-npc-core.pw.toml",
+          "name": "Easy NPC: Core",
+          "category": "gameplay",
+          "category_title": "Gameplay",
+          "side": "both"
+        },
+        {
+          "file": "eternal-starlight.pw.toml",
+          "name": "Eternal Starlight",
+          "category": "exploration",
+          "category_title": "Exploration",
+          "side": "both"
+        },
+        {
+          "file": "in-control.pw.toml",
+          "name": "In Control!",
+          "category": "mobs",
+          "category_title": "Mobs",
+          "side": "both"
+        },
+        {
+          "file": "lendercataclysm.pw.toml",
+          "name": "L_Ender 's Cataclysm",
+          "category": "bosses",
+          "category_title": "Bosses",
+          "side": "both"
+        },
+        {
+          "file": "lionfish-api.pw.toml",
+          "name": "Lionfish API",
+          "category": "bosses",
+          "category_title": "Bosses",
+          "side": "both"
+        },
+        {
+          "file": "marvel-superheroes.pw.toml",
+          "name": "Marvel Superheroes",
+          "category": "combat",
+          "category_title": "Combat",
+          "side": "both"
+        },
+        {
+          "file": "medieval-buildings.pw.toml",
+          "name": "Medieval Buildings - New Structures!",
+          "category": "structures",
+          "category_title": "Structures",
+          "side": "both"
+        },
+        {
+          "file": "towns-and-towers.pw.toml",
+          "name": "Towns and Towers",
+          "category": "structures",
+          "category_title": "Structures",
+          "side": "both"
+        }
+      ],
+      "removed": []
+    }
+  ]
+}

@@ -186,6 +186,36 @@ function setMemorySnapshot(snapshot: ReleaseCacheSnapshot, checkedAt: number): v
   memory.serializedTag = null;
 }
 
+export async function enrichSnapshotIfMissingMetadata(
+  snapshot: ReleaseCacheSnapshot,
+  options?: { persist?: boolean },
+): Promise<ReleaseCacheSnapshot> {
+  const metaMap = await resolveModMetadata(snapshot.mods);
+  let changed = false;
+  const enrichedMods = snapshot.mods.map((mod) => {
+    const next = enrichMod(mod, metaMap);
+    if (
+      next.iconUrl !== mod.iconUrl ||
+      next.summary !== mod.summary ||
+      next.storeUrl !== mod.storeUrl
+    ) {
+      changed = true;
+    }
+    return next;
+  });
+
+  if (!changed) return snapshot;
+
+  const updated: ReleaseCacheSnapshot = {
+    ...snapshot,
+    mods: enrichedMods,
+  };
+  if (options?.persist !== false) {
+    await writeDiskCache(updated);
+  }
+  return updated;
+}
+
 async function syncFromGitHub(options: {
   current: ReleaseCacheSnapshot | null;
   force: boolean;
@@ -221,10 +251,12 @@ async function syncFromGitHub(options: {
     const channelsChanged =
       nextChannels && JSON.stringify(nextChannels) !== JSON.stringify(current.channels);
     const etagChanged = nextEtag !== current.releasesEtag;
-    if (channelsChanged || etagChanged) {
+    const reEnriched = await enrichSnapshotIfMissingMetadata(current, { persist: false });
+    const metadataChanged = reEnriched !== current;
+    if (channelsChanged || etagChanged || metadataChanged) {
       const updated: ReleaseCacheSnapshot = {
-        ...current,
-        channels: nextChannels ?? current.channels,
+        ...reEnriched,
+        channels: nextChannels ?? reEnriched.channels,
         releasesEtag: nextEtag,
       };
       setMemorySnapshot(updated, Date.now());
@@ -298,7 +330,10 @@ export async function getReleaseSnapshot(options?: {
         const diskPath = path.join(dataDir, DISK_CACHE_FILE);
         const disk = await readJsonFile(diskPath, isReleaseCacheSnapshot);
         if (disk) {
-          const cached: ReleaseCacheSnapshot = { ...disk, source: "cache" };
+          const cached: ReleaseCacheSnapshot = await enrichSnapshotIfMissingMetadata({
+            ...disk,
+            source: "cache",
+          });
           setMemorySnapshot(cached, 0);
           scheduleBackgroundReleaseCheck();
           return cached;
