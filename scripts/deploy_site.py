@@ -172,7 +172,13 @@ def check_health(health_url: str, retries: int = 6) -> None:
         return
     for attempt in range(1, retries + 1):
         try:
-            req = urllib.request.Request(health_url, headers={"Accept": "application/json"})
+            req = urllib.request.Request(
+                health_url,
+                headers={
+                    "Accept": "application/json",
+                    "User-Agent": "lead-and-leylines-deploy/1.0",
+                },
+            )
             with urllib.request.urlopen(req, timeout=10) as resp:
                 body = resp.read().decode("utf-8", errors="replace").strip()
                 if resp.status == 200:
