@@ -52,6 +52,7 @@ export function MobileFilterSheet(props: Props) {
             <FilterSidebar
               {...filterProps}
               showSideFilter
+              layoutIdPrefix="mobile-sidebar"
               className="border-0 bg-transparent p-0"
             />
           </div>

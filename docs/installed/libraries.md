@@ -25,6 +25,17 @@ Each mod is listed once. Decision notes stay in [`docs/mods/`](../mods/manifest.
 | Prickle | `prickle-neoforge-1.21.1-21.1.11.jar` | both | `library` | Library Botany Pots, Botany Trees, AttributeFix, Fallen Gems, and Enchantment Descriptions use. |
 | Placebo | `Placebo-1.21.1-9.9.4.jar` | both | `library` | Library the Fast mods and Apotheosis use. |
 | Cupboard | `cupboard-1.21.1-4.2.jar` | both | `library` | Library Fast Async World Save, Loot Integrations, Clickable Advancements, and Login Protection use. |
+| Titanium | `titanium-1.21-4.0.56.jar` | both | `library` | Library Functional Storage needs. |
+| SuperMartijn642's Core Lib | `supermartijn642corelib-1.1.26b-neoforge-mc1.21.jar` | both | `library` | Library Trash Cans needs. |
+| SuperMartijn642's Config Lib | `supermartijn642configlib-1.1.8-neoforge-mc1.21.jar` | both | `library` | Config library Trash Cans needs. |
+| McJtyLib | `mcjtylib-1.21-9.0.23.jar` | both | `library` | Library McJty mods need. |
+| Resourceful Config | `resourcefulconfig-neoforge-1.21-3.0.11.jar` | both | `library` | Library Structure Layout Optimizer needs. |
+| GuideME | `guideme-21.1.22.jar` | both | `library` | In-game guide AE2, Modern Industrialization, and Little Big Redstone use. |
+| Blueprint | `blueprint-1.21.1-8.2.0.jar` | both | `library` | Library Unusual End and Neapolitan need. |
+| Collective | `collective-1.21.1-8.88.jar` | client | `library` | Serilum's shared config and utility library. |
+| BCLib: New Dawn | `bclib-21.0.30.jar` | both | `library` | Library BetterNether uses. |
+| WorldWeaver: New Dawn | `worldweaver-21.0.32.jar` | both | `library` | Library BetterNether worldgen uses. |
+| WunderLib: New Dawn | `wunderlib-21.0.11.jar` | both | `library` | Library BetterNether uses. |
 
 ## KubeJS
 

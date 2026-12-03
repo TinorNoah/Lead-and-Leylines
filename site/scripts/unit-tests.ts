@@ -9,11 +9,18 @@ import {
   modrinthRequestUrls,
   toCurseForgeModIds,
 } from "../src/lib/chunks.ts";
+import { getCategoryTheme } from "../src/lib/categoryThemes.ts";
+import { computeLeylineGraph, getDependencyChain, parseDependencyEdges } from "../src/lib/dependencies.ts";
 import { missingFetchableMods } from "../src/lib/metadata.ts";
 import { isPackReleaseTag, pickReleaseChannels } from "../src/lib/release.ts";
+import { computeRangeDiff, diffModCatalogs, type ReleaseHistoryEntry } from "../src/lib/releaseDiff.ts";
 import { buildSearchIndex, queryMods } from "../src/lib/search.ts";
-import { shouldRefreshCatalogForRelease } from "../src/lib/source.ts";
-import type { EnrichedMod } from "../src/lib/types.ts";
+import { scrambleFrame, toSgaRunes } from "../src/lib/sga.ts";
+import {
+  enrichSnapshotIfMissingMetadata,
+  shouldRefreshCatalogForRelease,
+} from "../src/lib/source.ts";
+import type { EnrichedMod, ReleaseCacheSnapshot } from "../src/lib/types.ts";
 import { extractReleaseTag, verifyGitHubSignature } from "../src/lib/webhook.ts";
 
 function testChunks() {
@@ -258,10 +265,205 @@ function testSearchIndex() {
   assert.equal(techFiltered.sideCounts.client, 0);
 }
 
+function testSgaScramble() {
+  const runes = toSgaRunes("Lead & Leylines");
+  assert.equal(runes.length, "Lead & Leylines".length);
+  assert.notEqual(runes, "Lead & Leylines");
+  assert.equal(scrambleFrame("Create", 0, 0), toSgaRunes("Create"));
+  assert.equal(scrambleFrame("Create", 1, 99), "Create");
+  const mid = scrambleFrame("Create", 0.5, 4);
+  assert.equal(mid.slice(0, 3), "Cre");
+  assert.equal(mid.length, 6);
+}
+
+function testCategoryThemes() {
+  assert.equal(getCategoryTheme("nether").preset, "nether-embers");
+  assert.equal(getCategoryTheme("end").preset, "end-particles");
+  assert.equal(getCategoryTheme("magic").preset, "magic-runes");
+  assert.equal(getCategoryTheme("weapons").preset, "weapons-casings");
+  assert.equal(getCategoryTheme("create").preset, "create-cogs");
+  assert.equal(getCategoryTheme("", "lead").preset, "archive-motes");
+  assert.equal(getCategoryTheme("", "leyline").preset, "archive-motes");
+}
+
+function testDependencyGraph() {
+  const mods: EnrichedMod[] = [
+    {
+      file: "ae2.pw.toml",
+      name: "Applied Energistics 2",
+      filename: "ae2.jar",
+      side: "both",
+      folder: "mods",
+      kind: "mod",
+      source: "curseforge",
+      project_id: 1,
+      blurb: "Digital ME storage network.",
+      tags: ["ae2"],
+      manual_tags: ["ae2"],
+      category: "applied-energistics",
+      category_title: "Applied Energistics",
+      group: "Core",
+      iconUrl: null,
+      summary: null,
+      storeUrl: null,
+    },
+    {
+      file: "applied-flux.pw.toml",
+      name: "Applied Flux",
+      filename: "appflux.jar",
+      side: "both",
+      folder: "mods",
+      kind: "mod",
+      source: "curseforge",
+      project_id: 2,
+      blurb: "FE energy cells for AE2 networks.",
+      tags: ["ae2"],
+      manual_tags: ["ae2"],
+      category: "applied-energistics",
+      category_title: "Applied Energistics",
+      group: "Addons",
+      iconUrl: null,
+      summary: null,
+      storeUrl: null,
+    },
+    {
+      file: "glodium.pw.toml",
+      name: "Glodium",
+      filename: "glodium.jar",
+      side: "both",
+      folder: "mods",
+      kind: "mod",
+      source: "curseforge",
+      project_id: 3,
+      blurb: "Library Applied Flux needs.",
+      tags: ["library"],
+      manual_tags: ["library"],
+      category: "libraries",
+      category_title: "Libraries",
+      group: "Core",
+      iconUrl: null,
+      summary: null,
+      storeUrl: null,
+    },
+  ];
+
+  const edges = parseDependencyEdges(mods);
+  assert.ok(edges.some((e) => e.source === "applied-flux.pw.toml" && e.target === "ae2.pw.toml"));
+  assert.ok(edges.some((e) => e.source === "applied-flux.pw.toml" && e.target === "glodium.pw.toml" && e.kind === "library"));
+
+  const graph = computeLeylineGraph(mods);
+  assert.equal(graph.nodes.length, 3);
+  for (const node of graph.nodes) {
+    assert.ok(Number.isFinite(node.x) && Number.isFinite(node.y) && Number.isFinite(node.z));
+  }
+  const chain = getDependencyChain("applied-flux.pw.toml", graph, 2);
+  assert.ok(chain.nodeIds.has("ae2.pw.toml"));
+  assert.ok(chain.nodeIds.has("glodium.pw.toml"));
+}
+
+function testReleaseDiff() {
+  const m1 = { file: "a.pw.toml", name: "Alpha", category: "tech", category_title: "Tech", side: "both" };
+  const m2 = { file: "b.pw.toml", name: "Beta", category: "magic", category_title: "Magic", side: "both" };
+  const m3 = { file: "c.pw.toml", name: "Gamma", category: "client", category_title: "Client", side: "client" };
+
+  const d1 = diffModCatalogs([m1], [m1, m2]);
+  assert.equal(d1.added.length, 1);
+  assert.equal(d1.added[0]?.file, "b.pw.toml");
+  assert.equal(d1.removed.length, 0);
+  assert.equal(d1.netDelta, 1);
+
+  const entries: ReleaseHistoryEntry[] = [
+    { tag: "v0.1.0", version: "0.1.0", date: "2026-10-01", url: "#", modCount: 1, added: [], removed: [] },
+    { tag: "v0.2.0", version: "0.2.0", date: "2026-10-10", url: "#", modCount: 2, added: [m2], removed: [] },
+    { tag: "v0.3.0", version: "0.3.0", date: "2026-10-20", url: "#", modCount: 2, added: [m3], removed: [m2] },
+  ];
+
+  // m2 was added in v0.2.0 and removed in v0.3.0 -> net diff v0.1.0 -> v0.3.0 is only +m3.
+  const range = computeRangeDiff(entries, "v0.1.0", "v0.3.0");
+  assert.ok(range);
+  assert.deepEqual(range.added.map((m) => m.file), ["c.pw.toml"]);
+  assert.deepEqual(range.removed, []);
+  assert.equal(range.netDelta, 1);
+}
+
+async function testSnapshotReEnrichment() {
+  const { resetMetaStateForTests } = await import("../src/lib/metadata.ts");
+  const fs = await import("node:fs");
+  const os = await import("node:os");
+  const path = await import("node:path");
+
+  const tmpDir = fs.mkdtempSync(path.join(os.tmpdir(), "ll-meta-test-"));
+  const prevDataDir = process.env.DATA_DIR;
+  process.env.DATA_DIR = tmpDir;
+  resetMetaStateForTests();
+
+  fs.writeFileSync(
+    path.join(tmpDir, "meta-cache.json"),
+    JSON.stringify({
+      updatedAt: "2026-12-03T00:00:00Z",
+      entries: {
+        "curseforge:223794": {
+          iconUrl: "https://media.forgecdn.net/avatars/ae2.png",
+          summary: "ME storage.",
+          url: "https://www.curseforge.com/minecraft/mc-mods/applied-energistics-2",
+        },
+      },
+    }),
+  );
+
+  const staleSnapshot: ReleaseCacheSnapshot = {
+    releaseTag: "v0.3.0",
+    channels: { official: null, prerelease: null },
+    pack: { name: "Lead and Leylines", version: "0.3.0", minecraft: "1.21.1", loader: "neoforge", loader_version: "21.1.219" },
+    tags: {},
+    categories: [],
+    mods: [
+      {
+        file: "ae2.pw.toml",
+        name: "Applied Energistics 2",
+        filename: "ae2.jar",
+        side: "both",
+        folder: "mods",
+        kind: "mod",
+        source: "curseforge",
+        project_id: 223794,
+        blurb: "Digital ME storage.",
+        tags: [],
+        manual_tags: [],
+        category: "applied-energistics",
+        category_title: "Applied Energistics",
+        group: "Core",
+        iconUrl: null,
+        summary: null,
+        storeUrl: null,
+      },
+    ],
+    source: "cache",
+    fetchedAt: "2026-12-03T00:00:00Z",
+    releasesEtag: null,
+  };
+
+  try {
+    const healed = await enrichSnapshotIfMissingMetadata(staleSnapshot, { persist: false });
+    assert.equal(healed.mods[0]?.iconUrl, "https://media.forgecdn.net/avatars/ae2.png");
+    assert.equal(healed.mods[0]?.summary, "ME storage.");
+  } finally {
+    resetMetaStateForTests();
+    if (prevDataDir === undefined) delete process.env.DATA_DIR;
+    else process.env.DATA_DIR = prevDataDir;
+    fs.rmSync(tmpDir, { recursive: true, force: true });
+  }
+}
+
 testChunks();
 testWebhook();
 testPackReleaseTags();
 testPickReleaseChannels();
 testReleaseCacheBehavior();
 testSearchIndex();
+testSgaScramble();
+testCategoryThemes();
+testDependencyGraph();
+testReleaseDiff();
+await testSnapshotReEnrichment();
 console.log("unit tests passed");

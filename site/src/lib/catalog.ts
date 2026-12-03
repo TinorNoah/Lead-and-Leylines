@@ -1,4 +1,5 @@
 export {
+  enrichSnapshotIfMissingMetadata,
   getReleaseSnapshot,
   getSerializedModsApiResponse,
   resetReleaseCacheForTests,

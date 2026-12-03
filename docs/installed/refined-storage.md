@@ -13,6 +13,8 @@ Each mod is listed once. Decision notes stay in [`docs/mods/`](../mods/manifest.
 | ExtraStorage | `ExtraStorage-1.21.1-5.1.0.jar` | both | `addon`, `tech`, `storage`, `refined-storage` | Larger disks and crafters. |
 | EdivadLib | `EdivadLib-1.21-3.0.0.jar` | both | `library`, `tech`, `storage`, `refined-storage` | Library ExtraStorage needs. |
 | Interdimensional Wireless Transmitter | `interdimensionalwirelesstransmitter-neoforge-1.21.1-0.1.5.jar` | both | `addon`, `tech`, `storage`, `refined-storage` | Wireless transmitter that reaches every dimension. |
-| Refined Storage - JEI Integration | `refinedstorage-jei-integration-neoforge-1.0.0.jar` | client | `addon`, `tech`, `storage`, `refined-storage`, `jei` | Recipes in JEI. |
-| Refined Storage - Mekanism Integration | `refinedstorage-mekanism-integration-1.2.0.jar` | both | `addon`, `tech`, `storage`, `refined-storage`, `mekanism` | Mekanism chemicals in the grid. |
-| Refined Storage - Curios Integration | `refinedstorage-curios-integration-1.0.0.jar` | both | `addon`, `tech`, `storage`, `refined-storage` | Worn network items in Curios slots. |
+| Refined Storage - JEI Integration | `refinedstorage-jei-integration-neoforge-1.0.0.jar` | client | `compat`, `tech`, `storage`, `jei`, `refined-storage` | Recipes in JEI. |
+| Refined Storage - Mekanism Integration | `refinedstorage-mekanism-integration-1.2.0.jar` | both | `compat`, `tech`, `storage`, `mekanism`, `refined-storage` | Mekanism chemicals in the grid. |
+| Refined Storage - Curios Integration | `refinedstorage-curios-integration-1.0.0.jar` | both | `compat`, `tech`, `storage`, `refined-storage` | Worn network items in Curios slots. |
+| Extra Disks | `ExtraDisks-1.21.1-4.0.15.jar` | both | `addon`, `tech`, `storage`, `refined-storage` | Larger storage disks for Refined Storage. |
+| Cable Tiers | `cabletiers-neoforge-1.21.1-0.6.15.jar` | both | `addon`, `tech`, `storage`, `refined-storage` | Faster exporters, importers, constructors, and autocrafters for Refined Storage. |
