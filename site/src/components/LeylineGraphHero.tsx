@@ -146,7 +146,7 @@ export function LeylineGraphHero({
       </div>
 
       {/* Left HUD scrim */}
-      <div className="pointer-events-none absolute inset-y-0 left-0 w-full bg-gradient-to-r from-surface via-surface/92 to-transparent md:w-[54%]" />
+      <div className="pointer-events-none absolute inset-y-0 left-0 w-full bg-gradient-to-r from-surface via-surface/94 to-transparent md:w-[50%]" />
 
       {/* Left HUD content */}
       <div className="relative z-10 flex h-full max-w-lg flex-col justify-between p-4 sm:p-6">
@@ -219,7 +219,10 @@ export function LeylineGraphHero({
 
       <button
         type="button"
-        onClick={() => setCollapsed(true)}
+        onClick={() => {
+          setHoveredInfo(null);
+          setCollapsed(true);
+        }}
         aria-label="Collapse Leyline Graph"
         title="Collapse graph"
         className="absolute right-3 top-3 z-10 inline-flex items-center gap-1 rounded-sm border border-rule bg-surface/90 px-2 py-1 font-mono text-[11px] text-muted transition-colors hover:border-rule-strong hover:text-foreground"

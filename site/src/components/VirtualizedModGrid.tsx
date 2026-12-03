@@ -5,7 +5,7 @@ import { motion } from "motion/react";
 import { useEffect, useLayoutEffect, useMemo, useRef, useState } from "react";
 
 import { EnchantedText } from "@/components/EnchantedText";
-import { ModCard } from "@/components/ModCard";
+import { ModCard, type CardDensity } from "@/components/ModCard";
 import type { DualityMode } from "@/lib/preferences";
 import type { CategorySummary, EnrichedMod } from "@/lib/types";
 
@@ -20,6 +20,7 @@ export type GroupedSection = {
 type Props = {
   view: "cards" | "grouped";
   mode: DualityMode;
+  density: CardDensity;
   filterTransitionKey: string;
   mods: EnrichedMod[];
   grouped: GroupedSection[];
@@ -38,7 +39,8 @@ type VirtualRowItem =
   | { kind: "group-header"; key: string; name: string; count: number }
   | { kind: "card-row"; key: string; items: EnrichedMod[] };
 
-const CARD_ROW_ESTIMATE = 192;
+const CARD_ROW_ESTIMATE_COMFORTABLE = 198;
+const CARD_ROW_ESTIMATE_COMPACT = 120;
 
 function getColsForWidth(width: number): number {
   if (width >= 1280) return 3;
@@ -76,6 +78,7 @@ function renderCategoryIntro(
 export function VirtualizedModGrid({
   view,
   mode,
+  density,
   filterTransitionKey,
   mods,
   grouped,
@@ -152,14 +155,17 @@ export function VirtualizedModGrid({
     return out;
   }, [view, mods, grouped, cols]);
 
+  const cardRowEstimate =
+    density === "compact" ? CARD_ROW_ESTIMATE_COMPACT : CARD_ROW_ESTIMATE_COMFORTABLE;
+
   const virtualizer = useWindowVirtualizer({
     count: rows.length,
     estimateSize: (index) => {
       const item = rows[index];
-      if (!item) return CARD_ROW_ESTIMATE;
+      if (!item) return cardRowEstimate;
       if (item.kind === "category-header") return 88;
       if (item.kind === "group-header") return 42;
-      return CARD_ROW_ESTIMATE;
+      return cardRowEstimate;
     },
     overscan: 4,
     scrollMargin,
@@ -167,7 +173,7 @@ export function VirtualizedModGrid({
 
   useEffect(() => {
     virtualizer.measure();
-  }, [cols, view, rows.length, virtualizer]);
+  }, [cols, view, density, rows.length, virtualizer]);
 
   const rowTransition =
     mode === "lead"
@@ -237,6 +243,7 @@ export function VirtualizedModGrid({
                     <ModCard
                       key={mod.file}
                       mod={mod}
+                      density={density}
                       selected={selectedFile === mod.file}
                       tiltEnabled={tiltEnabled}
                       onOpen={onOpen}

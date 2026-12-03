@@ -15,6 +15,7 @@ export type GraphNode = {
   y: number;
   z: number;
   degree: number;
+  downstreamCount: number;
 };
 
 export type LeylineGraph = {
@@ -23,6 +24,8 @@ export type LeylineGraph = {
   nodeIndexById: Map<string, number>;
   upstream: Map<string, string[]>;
   downstream: Map<string, string[]>;
+  topHubIds: string[];
+  boundingRadius: number;
 };
 
 export type DependencyChain = {
@@ -225,7 +228,7 @@ export function computeLeylineGraph(mods: EnrichedMod[]): LeylineGraph {
   const upstream = new Map<string, string[]>();
   const downstream = new Map<string, string[]>();
 
-  // Assign deterministic category anchors on a golden-angle sphere.
+  // Assign deterministic category anchors on a golden-angle ellipsoid.
   const uniqueCategories = [...new Set(mods.map((m) => m.category))].sort();
   const catAnchor = new Map<string, [number, number, number]>();
   const golden = Math.PI * (3 - Math.sqrt(5));
@@ -233,8 +236,8 @@ export function computeLeylineGraph(mods: EnrichedMod[]): LeylineGraph {
     const y = 1 - (i / Math.max(1, uniqueCategories.length - 1)) * 2;
     const r = Math.sqrt(Math.max(0, 1 - y * y));
     const theta = golden * i;
-    const radius = 5.4;
-    catAnchor.set(cat, [Math.cos(theta) * r * radius, y * radius * 0.72, Math.sin(theta) * r * radius]);
+    const radius = 6.2;
+    catAnchor.set(cat, [Math.cos(theta) * r * radius, y * radius * 0.78, Math.sin(theta) * r * radius]);
   });
 
   const n = mods.length;
@@ -258,20 +261,21 @@ export function computeLeylineGraph(mods: EnrichedMod[]): LeylineGraph {
     anchorZ[i] = anchor[2];
 
     const h = hashString(mod.file);
-    const jx = ((h & 0xff) / 255 - 0.5) * 2.4;
-    const jy = (((h >> 8) & 0xff) / 255 - 0.5) * 2.4;
-    const jz = (((h >> 16) & 0xff) / 255 - 0.5) * 2.4;
+    const jx = ((h & 0xff) / 255 - 0.5) * 1.25;
+    const jy = (((h >> 8) & 0xff) / 255 - 0.5) * 1.25;
+    const jz = (((h >> 16) & 0xff) / 255 - 0.5) * 1.25;
     px[i] = anchor[0] + jx;
     py[i] = anchor[1] + jy;
     pz[i] = anchor[2] + jz;
   }
 
-  const edgePairs: Array<[number, number]> = [];
+  const edgePairs: Array<[number, number, boolean]> = [];
   for (const edge of edges) {
     const si = nodeIndexById.get(edge.source);
     const ti = nodeIndexById.get(edge.target);
     if (si === undefined || ti === undefined) continue;
-    edgePairs.push([si, ti]);
+    const sameCategory = mods[si]!.category === mods[ti]!.category;
+    edgePairs.push([si, ti, sameCategory]);
     degrees[si] += 1;
     degrees[ti] += 1;
 
@@ -283,7 +287,7 @@ export function computeLeylineGraph(mods: EnrichedMod[]): LeylineGraph {
 
   // Deterministic velocity-verlet simulation using a 3D spatial grid bucket (cellSize = 3.5)
   // so repulsion checks stay near O(N) (<15ms for 623 nodes).
-  const iterations = 28;
+  const iterations = 36;
   const cellSize = 3.5;
   const invCell = 1 / cellSize;
   const grid = new Map<number, number[]>();
@@ -323,7 +327,7 @@ export function computeLeylineGraph(mods: EnrichedMod[]): LeylineGraph {
               const dz = pz[i]! - pz[j]!;
               const d2 = dx * dx + dy * dy + dz * dz + 0.08;
               if (d2 > 12.25) continue;
-              const rep = 0.055 / d2;
+              const rep = 0.048 / d2;
               const fx = dx * rep;
               const fy = dy * rep;
               const fz = dz * rep;
@@ -339,14 +343,16 @@ export function computeLeylineGraph(mods: EnrichedMod[]): LeylineGraph {
       }
     }
 
-    // Spring attraction along edges
+    // Spring attraction along edges: stronger intra-category to preserve ecosystem islands
     for (let e = 0; e < edgePairs.length; e += 1) {
-      const [si, ti] = edgePairs[e]!;
+      const [si, ti, sameCategory] = edgePairs[e]!;
       const dx = px[ti]! - px[si]!;
       const dy = py[ti]! - py[si]!;
       const dz = pz[ti]! - pz[si]!;
       const dist = Math.sqrt(dx * dx + dy * dy + dz * dz) + 0.001;
-      const pull = (dist - 1.65) * 0.035;
+      const targetDist = sameCategory ? 1.25 : 2.3;
+      const strength = sameCategory ? 0.042 : 0.011;
+      const pull = (dist - targetDist) * strength;
       const fx = (dx / dist) * pull;
       const fy = (dy / dist) * pull;
       const fz = (dz / dist) * pull;
@@ -358,16 +364,39 @@ export function computeLeylineGraph(mods: EnrichedMod[]): LeylineGraph {
       vz[ti] -= fz;
     }
 
-    // Category cluster pull + gentle center gravity + damping
+    // Strong category cluster pull + gentle center gravity + damping
     for (let i = 0; i < n; i += 1) {
-      vx[i] = (vx[i]! + (anchorX[i]! - px[i]!) * 0.024 - px[i]! * 0.006) * 0.78;
-      vy[i] = (vy[i]! + (anchorY[i]! - py[i]!) * 0.024 - py[i]! * 0.006) * 0.78;
-      vz[i] = (vz[i]! + (anchorZ[i]! - pz[i]!) * 0.024 - pz[i]! * 0.006) * 0.78;
+      vx[i] = (vx[i]! + (anchorX[i]! - px[i]!) * 0.068 - px[i]! * 0.004) * 0.76;
+      vy[i] = (vy[i]! + (anchorY[i]! - py[i]!) * 0.068 - py[i]! * 0.004) * 0.76;
+      vz[i] = (vz[i]! + (anchorZ[i]! - pz[i]!) * 0.068 - pz[i]! * 0.004) * 0.76;
       px[i] += vx[i]!;
       py[i] += vy[i]!;
       pz[i] += vz[i]!;
     }
   }
+
+  // Re-center graph around origin and measure bounding sphere for camera framing.
+  let sumX = 0;
+  let sumY = 0;
+  let sumZ = 0;
+  for (let i = 0; i < n; i += 1) {
+    sumX += px[i]!;
+    sumY += py[i]!;
+    sumZ += pz[i]!;
+  }
+  const cx = n > 0 ? sumX / n : 0;
+  const cy = n > 0 ? sumY / n : 0;
+  const cz = n > 0 ? sumZ / n : 0;
+
+  let maxR2 = 0;
+  for (let i = 0; i < n; i += 1) {
+    px[i] -= cx;
+    py[i] -= cy;
+    pz[i] -= cz;
+    const r2 = px[i]! * px[i]! + py[i]! * py[i]! + pz[i]! * pz[i]!;
+    if (r2 > maxR2) maxR2 = r2;
+  }
+  const boundingRadius = Math.sqrt(maxR2) + 0.45;
 
   const nodes: GraphNode[] = mods.map((mod, i) => ({
     id: mod.file,
@@ -376,7 +405,18 @@ export function computeLeylineGraph(mods: EnrichedMod[]): LeylineGraph {
     y: py[i]!,
     z: pz[i]!,
     degree: degrees[i]!,
+    downstreamCount: downstream.get(mod.file)?.length ?? 0,
   }));
+
+  const topHubIds = [...nodes]
+    .sort(
+      (a, b) =>
+        b.downstreamCount - a.downstreamCount ||
+        b.degree - a.degree ||
+        a.mod.name.localeCompare(b.mod.name),
+    )
+    .slice(0, 14)
+    .map((node) => node.id);
 
   return {
     nodes,
@@ -384,6 +424,8 @@ export function computeLeylineGraph(mods: EnrichedMod[]): LeylineGraph {
     nodeIndexById,
     upstream,
     downstream,
+    topHubIds,
+    boundingRadius,
   };
 }
 

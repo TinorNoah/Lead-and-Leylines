@@ -86,24 +86,39 @@ export function MinecraftTooltip({ anchor }: { anchor: TooltipAnchor | null }) {
     if (!anchor || !boxRef.current) return;
     const tip = boxRef.current.getBoundingClientRect();
     const pad = 12;
+    const gap = 10;
     const vw = window.innerWidth;
     const vh = window.innerHeight;
+    const r = anchor.rect;
 
-    // Prefer right side of card/row; flip left if clipped.
-    let x = anchor.rect.right + 12;
-    if (x + tip.width + pad > vw) {
-      x = anchor.rect.left - tip.width - 12;
-    }
-    if (x < pad) {
-      x = Math.max(pad, Math.min(vw - tip.width - pad, anchor.rect.left + 12));
+    const clampX = (val: number) => Math.max(pad, Math.min(vw - tip.width - pad, val));
+    const clampY = (val: number) => Math.max(pad, Math.min(vh - tip.height - pad, val));
+
+    // Try right -> left -> below -> above so the tooltip never covers the hovered card.
+    const candidates: Array<{ x: number; y: number }> = [
+      { x: r.right + gap, y: clampY(r.top) },
+      { x: r.left - tip.width - gap, y: clampY(r.top) },
+      { x: clampX(r.left), y: r.bottom + gap },
+      { x: clampX(r.left), y: r.top - tip.height - gap },
+    ];
+
+    const fitsInViewport = (c: { x: number; y: number }) =>
+      c.x >= pad && c.x + tip.width + pad <= vw && c.y >= pad && c.y + tip.height + pad <= vh;
+
+    const overlapArea = (c: { x: number; y: number }) => {
+      const ix = Math.max(0, Math.min(c.x + tip.width, r.right) - Math.max(c.x, r.left));
+      const iy = Math.max(0, Math.min(c.y + tip.height, r.bottom) - Math.max(c.y, r.top));
+      return ix * iy;
+    };
+
+    let chosen = candidates.find((c) => fitsInViewport(c) && overlapArea(c) === 0);
+    if (!chosen) {
+      chosen = candidates
+        .map((c) => ({ x: clampX(c.x), y: clampY(c.y) }))
+        .sort((a, b) => overlapArea(a) - overlapArea(b))[0]!;
     }
 
-    let y = anchor.rect.top;
-    if (y + tip.height + pad > vh) {
-      y = Math.max(pad, vh - tip.height - pad);
-    }
-
-    setCoords({ x, y });
+    setCoords(chosen);
   }, [anchor]);
 
   if (!anchor || typeof document === "undefined") return null;

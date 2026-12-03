@@ -191,23 +191,17 @@ a {
     inset -1px -1px 0 rgba(255, 255, 255, 0.08);
 }
 
-/* Minecraft-style obsidian hover tooltip */
+/* Minecraft-style obsidian hover tooltip (100% opaque background + purple gradient border) */
 .mc-tooltip {
-  background: rgba(16, 0, 16, 0.94);
+  background:
+    linear-gradient(#100010, #100010) padding-box,
+    linear-gradient(180deg, #5000ff 0%, #28007f 100%) border-box;
+  background-color: #100010;
   color: #f4f1ea;
-  border: 2px solid #2b0057;
+  border: 2px solid transparent;
   box-shadow:
-    0 0 0 2px rgba(16, 0, 16, 0.96),
-    inset 0 0 0 1px rgba(120, 62, 255, 0.6),
-    0 14px 32px rgba(0, 0, 0, 0.45);
-}
-
-html:not([data-mode="leyline"]) .mc-tooltip {
-  border-color: #6b4e14;
-  box-shadow:
-    0 0 0 2px rgba(16, 12, 8, 0.96),
-    inset 0 0 0 1px rgba(212, 168, 79, 0.6),
-    0 14px 32px rgba(0, 0, 0, 0.45);
+    0 0 0 2px #100010,
+    0 14px 32px rgba(0, 0, 0, 0.58);
 }
 
 /* Reality Collision easter egg pulse */
