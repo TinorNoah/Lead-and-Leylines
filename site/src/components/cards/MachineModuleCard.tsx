@@ -420,42 +420,41 @@ export const MachineModuleCard = memo(function MachineModuleCard({
           transform: hinging && !reducedMotion ? "perspective(720px) rotateX(-12deg)" : "none",
           transition: reducedMotion ? "none" : "transform 120ms var(--ease-mode)",
         }}
-        className="relative z-10 my-1 flex flex-1 items-center justify-between gap-2.5"
+        className="relative z-10 my-1 flex flex-1 flex-col justify-between gap-1.5"
       >
-        <div className="min-w-0 flex-1 space-y-1.5">
-          <div className="flex items-center gap-2.5">
-            <div className="inv-slot-icon flex h-10 w-10 shrink-0 items-center justify-center overflow-hidden border border-rule-strong bg-background/90">
-              <ModIcon
-                name={mod.name}
-                iconUrl={mod.iconUrl}
-                category={mod.category}
-                size={40}
-                decorative
-                textClassName="text-xs"
-              />
-            </div>
-            <div className="min-w-0">
-              <div className="font-mono text-[9px] uppercase tracking-wider text-accent-text">
-                {mod.category_title} · {meta.role}
-              </div>
-              <h3 className="line-clamp-1 font-lead-display text-[19px] font-bold uppercase leading-tight tracking-wide text-foreground group-hover:text-accent-text">
-                {title}
-              </h3>
-            </div>
+        <div className="flex items-center gap-2.5">
+          <div className="inv-slot-icon flex h-9 w-9 shrink-0 items-center justify-center overflow-hidden border border-rule-strong bg-background/90">
+            <ModIcon
+              name={mod.name}
+              iconUrl={mod.iconUrl}
+              category={mod.category}
+              size={36}
+              decorative
+              textClassName="text-xs"
+            />
           </div>
-
-          <p className="line-clamp-2 min-h-[2.4em] text-[12.5px] leading-snug text-muted">
-            {description}
-          </p>
+          <div className="min-w-0 flex-1">
+            <div className="truncate font-mono text-[9px] uppercase tracking-wider text-accent-text">
+              {mod.category_title} · {meta.role}
+            </div>
+            <h3 className="line-clamp-1 font-lead-display text-[18px] font-bold uppercase leading-tight tracking-wide text-foreground group-hover:text-accent-text">
+              {title}
+            </h3>
+          </div>
         </div>
 
-        {/* Meshing Gear Train in corner */}
-        <div className={cn("shrink-0", compact ? "w-16" : "w-20")}>
-          <GearTrainSvg
-            seed={meta.seed}
-            accent={meta.role === "library" ? "var(--mat-pcb-trace)" : "var(--accent)"}
-            className="h-auto w-full"
-          />
+        <div className="flex items-center justify-between gap-2">
+          <p className="line-clamp-2 min-h-[2.4em] flex-1 text-[12px] leading-snug text-muted">
+            {description}
+          </p>
+          {/* Meshing Gear Train in corner */}
+          <div className={cn("shrink-0", compact ? "w-14" : "w-[74px]")}>
+            <GearTrainSvg
+              seed={meta.seed}
+              accent={meta.role === "library" ? "var(--mat-pcb-trace)" : "var(--accent)"}
+              className="h-auto w-full"
+            />
+          </div>
         </div>
       </div>
 

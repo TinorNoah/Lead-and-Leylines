@@ -81,7 +81,7 @@ export function DesignLabClient({
       { label: "Core · Weapons · Relics", test: (m) => m.file === "timeless-and-classics-zero.pw.toml" },
       { label: "Core · Forge · Arcana", test: (m) => m.file === "irons-spells-n-spellbooks.pw.toml" },
       { label: "Addon · Wild Farming", test: (m) => cardMetaMap.get(m.file)?.housing === "farming" && cardMetaMap.get(m.file)?.role === "addon" },
-      { label: "Library · Bare PCB", test: (m) => cardMetaMap.get(m.file)?.role === "library" },
+      { label: "Library · Bare PCB", test: (m) => m.category === "libraries" && cardMetaMap.get(m.file)?.role === "library" },
       { label: "Client · CRT Ghosts", test: (m) => cardMetaMap.get(m.file)?.role === "client" },
       { label: "Core · Realms Heptagon", test: (m) => cardMetaMap.get(m.file)?.school === "Realms" },
     ];

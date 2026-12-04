@@ -151,6 +151,10 @@ export function schoolTokenVar(school: LeylineSchool): string {
   }
 }
 
+function shortenTerm(text: string, max = 14): string {
+  return text.length > max ? `${text.slice(0, max - 1)}…` : text;
+}
+
 function buildArcaneFormula(
   name: string,
   school: LeylineSchool,
@@ -161,22 +165,22 @@ function buildArcaneFormula(
   const leftShort =
     dependsOnNames.length === 0
       ? school
-      : dependsOnNames.length <= 2
-        ? dependsOnNames.join(" ✦ ")
-        : `${dependsOnNames.slice(0, 2).join(" ✦ ")} +${dependsOnNames.length - 2}`;
+      : dependsOnNames.length === 1
+        ? shortenTerm(dependsOnNames[0]!, 14)
+        : `${shortenTerm(dependsOnNames[0]!, 11)} +${dependsOnNames.length - 1}`;
 
   const rightShort =
     dependentNames.length === 0
-      ? "Standalone Focus"
+      ? "Standalone"
       : dependentNames.length === 1
-        ? dependentNames[0]!
-        : `${dependentNames.length} bound mods`;
+        ? shortenTerm(dependentNames[0]!, 14)
+        : `${dependentNames.length} addons`;
 
   const leftFull = dependsOnNames.length > 0 ? dependsOnNames.join(" ✦ ") : `${school} Origin`;
   const rightFull = dependentNames.length > 0 ? dependentNames.join(" · ") : "Standalone Focus";
 
   return {
-    short: `${leftShort} ⟶ ${shortName} ⟶ ${rightShort}`,
+    short: `${leftShort} ⟶ ${shortenTerm(shortName, 16)} ⟶ ${rightShort}`,
     full: `${leftFull} ⟶ ${shortName} ⟶ ${rightFull}`,
   };
 }

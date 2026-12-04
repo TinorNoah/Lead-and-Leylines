@@ -196,7 +196,7 @@ export function getSigilGeometry(params: {
   }
 
   const particles = sgaGlyphs.slice(0, 3).map((g, i) => ({
-    x: round2(52 + i * 44 + ((seed >> i) % 12)),
+    x: round2(52 + i * 44 + ((seed >>> i) % 12)),
     y: round2(86 - (i % 2) * 18),
     path: g.path,
   }));

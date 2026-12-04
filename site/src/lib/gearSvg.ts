@@ -62,7 +62,8 @@ function buildSpurGearPath(teeth: number, pitchR: number, moduleSize: number): s
  * and inverse teeth velocity ratios (`-z1/z2`) seeded per mod.
  */
 export function getGearTrainGeometry(seed: number): GearTrainGeometry {
-  const hit = GEAR_CACHE.get(seed);
+  const s = seed >>> 0;
+  const hit = GEAR_CACHE.get(s);
   if (hit) return hit;
 
   const moduleSize = 2.5;
@@ -70,10 +71,10 @@ export function getGearTrainGeometry(seed: number): GearTrainGeometry {
   const teethOptions2 = [8, 10, 12];
   const teethOptions3 = [8, 10];
 
-  const z1 = teethOptions1[seed % teethOptions1.length]!;
-  const z2 = teethOptions2[(seed >> 3) % teethOptions2.length]!;
-  const hasThird = (seed & 1) === 1;
-  const z3 = teethOptions3[(seed >> 6) % teethOptions3.length]!;
+  const z1 = teethOptions1[s % teethOptions1.length]!;
+  const z2 = teethOptions2[(s >>> 3) % teethOptions2.length]!;
+  const hasThird = (s & 1) === 1;
+  const z3 = teethOptions3[(s >>> 6) % teethOptions3.length]!;
 
   const r1 = (moduleSize * z1) / 2;
   const r2 = (moduleSize * z2) / 2;
@@ -81,7 +82,7 @@ export function getGearTrainGeometry(seed: number): GearTrainGeometry {
 
   const cx1 = 30;
   const cy1 = 44;
-  const angle12 = ((-32 + ((seed >> 4) % 24)) * Math.PI) / 180;
+  const angle12 = ((-32 + ((s >>> 4) % 24)) * Math.PI) / 180;
   const d12 = r1 + r2 + 0.3;
   const cx2 = round2(cx1 + d12 * Math.cos(angle12));
   const cy2 = round2(cy1 + d12 * Math.sin(angle12));
@@ -113,7 +114,7 @@ export function getGearTrainGeometry(seed: number): GearTrainGeometry {
   ];
 
   if (hasThird) {
-    const angle23 = ((45 + ((seed >> 7) % 28)) * Math.PI) / 180;
+    const angle23 = ((45 + ((s >>> 7) % 28)) * Math.PI) / 180;
     const d23 = r2 + r3 + 0.3;
     const cx3 = round2(cx2 + d23 * Math.cos(angle23));
     const cy3 = round2(cy2 + d23 * Math.sin(angle23));
@@ -129,8 +130,8 @@ export function getGearTrainGeometry(seed: number): GearTrainGeometry {
     });
   }
 
-  const out: GearTrainGeometry = { seed, gears };
+  const out: GearTrainGeometry = { seed: s, gears };
   if (GEAR_CACHE.size > 2000) GEAR_CACHE.clear();
-  GEAR_CACHE.set(seed, out);
+  GEAR_CACHE.set(s, out);
   return out;
 }
