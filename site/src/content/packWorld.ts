@@ -8,13 +8,27 @@ export type FracturedRealmNode = {
   act: "Act I" | "Act II" | "Act III";
   keeperGate: string;
   leadSector: string;
+  gridCoord: string;
   summary: string;
-  x: number; // 0..100 SVG map percentage
-  y: number; // 0..100 SVG map percentage
+  x: number; // 0..100 spiral star chart X
+  y: number; // 0..100 spiral star chart Y
+  tx: number; // 0..100 tactical sector grid X
+  ty: number; // 0..100 tactical sector grid Y
   spoiler?: boolean;
 };
 
-export const FRACTURED_REALMS: FracturedRealmNode[] = [
+function spiralPoint(index: number, total: number): { x: number; y: number } {
+  // Smooth golden-spiral outward path from Bastion Zero (center) to orbital moons (rim)
+  const t = index / Math.max(1, total - 1);
+  const angle = -Math.PI * 0.4 + t * Math.PI * 3.1;
+  const radius = 8 + t * 35;
+  return {
+    x: Math.round((50 + radius * Math.cos(angle)) * 100) / 100,
+    y: Math.round((50 + radius * Math.sin(angle)) * 100) / 100,
+  };
+}
+
+const RAW_REALMS: Array<Omit<FracturedRealmNode, "x" | "y" | "tx" | "ty" | "gridCoord">> = [
   {
     id: "overworld",
     dimensionId: "minecraft:overworld",
@@ -24,8 +38,6 @@ export const FRACTURED_REALMS: FracturedRealmNode[] = [
     keeperGate: "Unlocked Day 1 · Safe zone within 96m",
     leadSector: "SECTOR A-00",
     summary: "Rare Lost Cities ruins, Towns & Towers, Create starter shafts, and four Easy NPC hub liaisons.",
-    x: 12,
-    y: 52,
   },
   {
     id: "lostcity",
@@ -33,11 +45,9 @@ export const FRACTURED_REALMS: FracturedRealmNode[] = [
     name: "The Lost Metropolis",
     tier: "Tier 1",
     act: "Act I",
-    keeperGate: "The Iron Colossus (armageddon_mod:the_iron_keeper)",
+    keeperGate: "Defeat The Iron Colossus",
     leadSector: "SECTOR A-01",
     summary: "Dense sunken skyscrapers, TaCZ gun benches, MI Steam Foundries, and Marvel Suit Table.",
-    x: 24,
-    y: 34,
   },
   {
     id: "twilight",
@@ -45,11 +55,9 @@ export const FRACTURED_REALMS: FracturedRealmNode[] = [
     name: "The Twilight Forest",
     tier: "Tier 2",
     act: "Act I",
-    keeperGate: "Arion (armageddon_mod:the_emerald_keeper)",
+    keeperGate: "Defeat Arion of the Canopy",
     leadSector: "SECTOR B-02",
     summary: "Eternal twilight canopies, Twilight Endgame's Final Castle, dragons, and Ars Nouveau source rituals.",
-    x: 35,
-    y: 66,
   },
   {
     id: "nether",
@@ -57,11 +65,9 @@ export const FRACTURED_REALMS: FracturedRealmNode[] = [
     name: "The Nether",
     tier: "Tier 3",
     act: "Act I",
-    keeperGate: "Eldorath (armageddon_mod:overworld_conqueror)",
+    keeperGate: "Defeat Eldorath",
     leadSector: "SECTOR C-03",
     summary: "BetterNether & Incendium brimstone vaults, crude oil pockets, and Collision #1 Nether Breach.",
-    x: 47,
-    y: 26,
   },
   {
     id: "demon-dungeon",
@@ -69,11 +75,9 @@ export const FRACTURED_REALMS: FracturedRealmNode[] = [
     name: "Neo Vitae Demon Dungeon",
     tier: "Tier 3",
     act: "Act I",
-    keeperGate: "Eldorath (armageddon_mod:overworld_conqueror)",
+    keeperGate: "Defeat Eldorath",
     leadSector: "SECTOR C-04",
     summary: "Labyrinthine blood-ritual vaults powering Tier 3 fiery reagents and crimson catalysts.",
-    x: 52,
-    y: 48,
   },
   {
     id: "deeper-down",
@@ -81,11 +85,9 @@ export const FRACTURED_REALMS: FracturedRealmNode[] = [
     name: "Spectrum Deeper Down",
     tier: "Tier 4",
     act: "Act I",
-    keeperGate: "Zoranth (armageddon_mod:the_netherite_keeper)",
+    keeperGate: "Defeat Zoranth",
     leadSector: "SECTOR D-05",
     summary: "Subterranean chromatic veins, onyx shards, and AE2 / Refined Storage controller progression.",
-    x: 60,
-    y: 72,
   },
   {
     id: "otherside",
@@ -93,11 +95,9 @@ export const FRACTURED_REALMS: FracturedRealmNode[] = [
     name: "The Otherside (Deep Dark)",
     tier: "Tier 4",
     act: "Act I",
-    keeperGate: "Zoranth (armageddon_mod:the_netherite_keeper)",
+    keeperGate: "Defeat Zoranth",
     leadSector: "SECTOR D-06",
     summary: "Deeper and Darker's sculk abyss, Reinforced Echo Shards, and Qliphoth Awakening gates.",
-    x: 68,
-    y: 44,
   },
   {
     id: "the-end",
@@ -108,8 +108,6 @@ export const FRACTURED_REALMS: FracturedRealmNode[] = [
     keeperGate: "Elvenite Paladin → Vaedric",
     leadSector: "SECTOR E-07",
     summary: "BetterEnd, Nullscape, Mekanism Polonium lines, SKY ACES F-22 hangars, and the Anchor Twist.",
-    x: 76,
-    y: 24,
   },
   {
     id: "starlight",
@@ -117,11 +115,9 @@ export const FRACTURED_REALMS: FracturedRealmNode[] = [
     name: "Eternal Starlight",
     tier: "Tier 6",
     act: "Act II",
-    keeperGate: "The Calamities (armageddon_mod:the_cataclysm_keeper)",
+    keeperGate: "Defeat The Calamities",
     leadSector: "CLASSIFIED F-08",
     summary: "Alien starlit wilderness unlocked after Act I failure; Aethersent alloys & Time Wand.",
-    x: 82,
-    y: 62,
     spoiler: true,
   },
   {
@@ -130,27 +126,149 @@ export const FRACTURED_REALMS: FracturedRealmNode[] = [
     name: "Spectrum Conservatory",
     tier: "Tier 7",
     act: "Act II",
-    keeperGate: "Sanghor (armageddon_mod:the_blood_keeper)",
+    keeperGate: "Defeat Sanghor",
     leadSector: "CLASSIFIED F-09",
     summary: "Endgame chromatic sanctuary feeding Seals X–XII and Sovereign's Crown.",
-    x: 88,
-    y: 40,
     spoiler: true,
   },
   {
-    id: "hbm-planets",
-    dimensionId: "reinhardtshbm:orbit + 10 bodies",
-    name: "11 HBM Orbital & Planetary Bodies",
-    tier: "Tiers 8–9",
+    id: "hbm-orbit",
+    dimensionId: "reinhardtshbm:orbit",
+    name: "Earth Orbit Station",
+    tier: "Tier 8",
     act: "Act III",
-    keeperGate: "Sovereign's Crown (lead_leylines:act2_sovereigns_crown)",
-    leadSector: "ORBITAL G-10..20",
-    summary: "orbit, mun, minmus, duna, ike, dres, eve, laythe, moho, tekto, and thatmo anchored around Singulo.",
-    x: 92,
-    y: 16,
+    keeperGate: "Forge Sovereign's Crown",
+    leadSector: "ORBITAL G-10",
+    summary: "Zero-gravity orbital staging frame for deep-space rocket launches and Singulo relays.",
+    spoiler: true,
+  },
+  {
+    id: "hbm-mun",
+    dimensionId: "reinhardtshbm:mun",
+    name: "Mun",
+    tier: "Tier 8",
+    act: "Act III",
+    keeperGate: "Forge Sovereign's Crown",
+    leadSector: "ORBITAL G-11",
+    summary: "Tidal cratered moon rich in Helium-3 veins and starter orbital alloy regolith.",
+    spoiler: true,
+  },
+  {
+    id: "hbm-minmus",
+    dimensionId: "reinhardtshbm:minmus",
+    name: "Minmus",
+    tier: "Tier 8",
+    act: "Act III",
+    keeperGate: "Forge Sovereign's Crown",
+    leadSector: "ORBITAL G-12",
+    summary: "Crystalline brine flats supplying cryogenic propellants and light vacuum frames.",
+    spoiler: true,
+  },
+  {
+    id: "hbm-duna",
+    dimensionId: "reinhardtshbm:duna",
+    name: "Duna",
+    tier: "Tier 8",
+    act: "Act III",
+    keeperGate: "Forge Sovereign's Crown",
+    leadSector: "ORBITAL G-13",
+    summary: "Rust-storm desert world yielding Desh ingots and mid-orbit Ark thruster cores.",
+    spoiler: true,
+  },
+  {
+    id: "hbm-ike",
+    dimensionId: "reinhardtshbm:ike",
+    name: "Ike",
+    tier: "Tier 8",
+    act: "Act III",
+    keeperGate: "Forge Sovereign's Crown",
+    leadSector: "ORBITAL G-14",
+    summary: "Tidal shepherd moon in Duna orbit rich in dense heavy-metal isotopes.",
+    spoiler: true,
+  },
+  {
+    id: "hbm-dres",
+    dimensionId: "reinhardtshbm:dres",
+    name: "Dres",
+    tier: "Tier 8",
+    act: "Act III",
+    keeperGate: "Forge Sovereign's Crown",
+    leadSector: "ORBITAL G-15",
+    summary: "Deep belt dwarf body harvested for precision Schrabidium and neutron reflectors.",
+    spoiler: true,
+  },
+  {
+    id: "hbm-eve",
+    dimensionId: "reinhardtshbm:eve",
+    name: "Eve",
+    tier: "Tier 8",
+    act: "Act III",
+    keeperGate: "Forge Sovereign's Crown",
+    leadSector: "ORBITAL G-16",
+    summary: "High-gravity purple super-world with dense atmospheric pressure cores.",
+    spoiler: true,
+  },
+  {
+    id: "hbm-laythe",
+    dimensionId: "reinhardtshbm:laythe",
+    name: "Laythe",
+    tier: "Tier 8",
+    act: "Act III",
+    keeperGate: "Forge Sovereign's Crown",
+    leadSector: "ORBITAL G-17",
+    summary: "Tidal oceanic moon housing Ark cooling condensers and synthetic fusion isotopes.",
+    spoiler: true,
+  },
+  {
+    id: "hbm-moho",
+    dimensionId: "reinhardtshbm:moho",
+    name: "Moho",
+    tier: "Tier 9",
+    act: "Act III",
+    keeperGate: "Zero-Point Purge Preparation",
+    leadSector: "ORBITAL G-18",
+    summary: "Scorched inner-orbit forge sphere radiating solar plasma for Ark subsystems.",
+    spoiler: true,
+  },
+  {
+    id: "hbm-tekto",
+    dimensionId: "reinhardtshbm:tekto",
+    name: "Tekto",
+    tier: "Tier 9",
+    act: "Act III",
+    keeperGate: "Zero-Point Purge Preparation",
+    leadSector: "ORBITAL G-19",
+    summary: "Polymer-haze outer moon supplying exotic solvents and Singulo containment lattices.",
+    spoiler: true,
+  },
+  {
+    id: "hbm-thatmo",
+    dimensionId: "reinhardtshbm:thatmo",
+    name: "Thatmo",
+    tier: "Tier 9",
+    act: "Act III",
+    keeperGate: "Omniversal Recompiler Core",
+    leadSector: "ORBITAL G-20",
+    summary: "Frozen outermost frontier anchoring the final Ark navigation assembly.",
     spoiler: true,
   },
 ];
+
+const COLS_7 = ["A", "B", "C", "D", "E", "F", "G"] as const;
+
+export const FRACTURED_REALMS: FracturedRealmNode[] = RAW_REALMS.map((realm, idx) => {
+  const sp = spiralPoint(idx, RAW_REALMS.length);
+  const col = idx % 7;
+  const row = Math.floor(idx / 7);
+  return {
+    ...realm,
+    gridCoord: `${COLS_7[col]!}-${row + 1}`,
+    tx: Math.round((11 + col * 13) * 100) / 100,
+    ty: Math.round((22 + row * 28) * 100) / 100,
+    x: sp.x,
+    y: sp.y,
+  };
+});
 
 export type KeeperBestiaryEntry = {
   id: string;

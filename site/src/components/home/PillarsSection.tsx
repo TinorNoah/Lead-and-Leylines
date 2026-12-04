@@ -6,15 +6,54 @@ import { ArrowUpRight } from "lucide-react";
 import { useEffect, useRef, useState } from "react";
 
 import { MediaSlotFrame } from "@/components/home/MediaSlotFrame";
+import { SigilCircuitSvg } from "@/components/SigilCircuitSvg";
 import { Button } from "@/components/ui/button";
 import type { ModeCopy } from "@/content/modes";
 import { PILLARS } from "@/content/packStory";
+type PackPillar = (typeof PILLARS)[number];
 import { getCategoryTheme } from "@/lib/categoryThemes";
 import { displayName } from "@/lib/format";
 import type { AvailableMediaMap } from "@/lib/mediaSlots";
+import type { LeylineSchool } from "@/lib/modMeta";
 import { useMediaQuery, type DualityMode } from "@/lib/preferences";
 import type { EnrichedMod } from "@/lib/types";
 import { cn } from "@/lib/utils";
+
+const PILLAR_SCHOOL_MAP: Record<string, LeylineSchool> = {
+  automation: "Craft",
+  firearms: "Relics",
+  combat: "Relics",
+  magic: "Arcana",
+  storage: "Craft",
+  farming: "Wild",
+};
+
+function LeylineChapterSigil({ pillar, mods }: { pillar: PackPillar; mods: EnrichedMod[] }) {
+  const school = PILLAR_SCHOOL_MAP[pillar.id] ?? "Arcana";
+  let seed = 1337;
+  for (let i = 0; i < pillar.id.length; i += 1) {
+    seed = (seed * 33 + pillar.id.charCodeAt(i)) >>> 0;
+  }
+  return (
+    <div className="flex items-center justify-center rounded-xl border border-rule/80 bg-background/55 py-5">
+      <div className="relative h-40 w-40">
+        <SigilCircuitSvg
+          seed={seed}
+          school={school}
+          role="core"
+          dependencyCount={3}
+          dependentCount={Math.max(4, mods.length * 3)}
+          name={pillar.leylineTitle}
+          showParticles={false}
+          className="h-full w-full"
+        />
+        <span className="pointer-events-none absolute inset-0 flex items-center justify-center font-ley-display text-2xl font-semibold italic text-accent-text">
+          {pillar.indexLeyline}
+        </span>
+      </div>
+    </div>
+  );
+}
 
 type Props = {
   mode: DualityMode;
@@ -297,19 +336,23 @@ export function PillarsSection({
                             </Link>
                           </div>
 
-                          <MediaSlotFrame
-                            src={pillar.screenshotSlot}
-                            alt={pillar.screenshotAlt}
-                            hasAsset={Boolean(availableMedia[pillar.screenshotSlot])}
-                            mode="leyline"
-                            variant="pillar"
-                            label={`Plate ${pillar.indexLeyline}`}
-                            caption={pillar.screenshotAlt}
-                            mods={pillarMods}
-                            compact
-                            maxHeightClass="max-h-[245px]"
-                            sizes="(max-width: 1024px) 100vw, 640px"
-                          />
+                          {availableMedia[pillar.screenshotSlot] ? (
+                            <MediaSlotFrame
+                              src={pillar.screenshotSlot}
+                              alt={pillar.screenshotAlt}
+                              hasAsset
+                              mode="leyline"
+                              variant="pillar"
+                              label={`Plate ${pillar.indexLeyline}`}
+                              caption={pillar.screenshotAlt}
+                              mods={pillarMods}
+                              compact
+                              maxHeightClass="max-h-[245px]"
+                              sizes="(max-width: 1024px) 100vw, 640px"
+                            />
+                          ) : (
+                            <LeylineChapterSigil pillar={pillar} mods={pillarMods} />
+                          )}
 
                           <div>
                             <h3 className="mode-display text-2xl text-foreground">
@@ -361,18 +404,22 @@ export function PillarsSection({
               return (
                 <div key={pillar.id} className="space-y-4">
                   <article className="grid grid-cols-1 items-center gap-5 py-2 md:grid-cols-[0.95fr_1.05fr]">
-                    <MediaSlotFrame
-                      src={pillar.screenshotSlot}
-                      alt={pillar.screenshotAlt}
-                      hasAsset={Boolean(availableMedia[pillar.screenshotSlot])}
-                      mode="leyline"
-                      variant="pillar"
-                      label={`Plate ${pillar.indexLeyline}`}
-                      mods={pillarMods}
-                      compact
-                      maxHeightClass="max-h-[240px]"
-                      sizes="(max-width: 768px) 100vw, 45vw"
-                    />
+                    {availableMedia[pillar.screenshotSlot] ? (
+                      <MediaSlotFrame
+                        src={pillar.screenshotSlot}
+                        alt={pillar.screenshotAlt}
+                        hasAsset
+                        mode="leyline"
+                        variant="pillar"
+                        label={`Plate ${pillar.indexLeyline}`}
+                        mods={pillarMods}
+                        compact
+                        maxHeightClass="max-h-[240px]"
+                        sizes="(max-width: 768px) 100vw, 45vw"
+                      />
+                    ) : (
+                      <LeylineChapterSigil pillar={pillar} mods={pillarMods} />
+                    )}
                     <div className="space-y-3">
                       <div className="flex items-baseline justify-between gap-2">
                         <span className="font-ley-display text-3xl font-semibold italic text-accent-text">

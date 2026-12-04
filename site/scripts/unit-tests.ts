@@ -730,7 +730,7 @@ function testPass3And4MetadataAndWorld() {
   assert.equal(fpsMeta?.role, "client");
   assert.equal(fpsMeta?.housing, "client");
 
-  assert.ok(FRACTURED_REALMS.length >= 11);
+  assert.equal(FRACTURED_REALMS.length, 21);
   assert.ok(KEEPER_BESTIARY.length >= 10);
   assert.equal(DOCTRINE_QUIZ.length, 3);
   assert.equal(CHANGELOG_ENTRIES.length, 5);

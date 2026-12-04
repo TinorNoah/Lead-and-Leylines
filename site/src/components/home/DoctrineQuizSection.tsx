@@ -1,13 +1,14 @@
 "use client";
 
 import Link from "next/link";
-import { ArrowRight, CheckCircle2, RotateCcw, Sparkles, Stamp, Wrench } from "lucide-react";
+import { ArrowRight, RotateCcw, Sparkles, Stamp, Wrench } from "lucide-react";
 import { useState } from "react";
 
 import { ModIcon } from "@/components/ModIcon";
+import { SigilCircuitSvg } from "@/components/SigilCircuitSvg";
 import { DOCTRINE_QUIZ, QUIZ_RECOMMENDATIONS } from "@/content/packWorld";
 import { displayName } from "@/lib/format";
-import type { DualityMode } from "@/lib/preferences";
+import { useReducedMotionPreference, type DualityMode } from "@/lib/preferences";
 import { playUiSound } from "@/lib/sound";
 import type { EnrichedMod } from "@/lib/types";
 import { cn } from "@/lib/utils";
@@ -18,9 +19,14 @@ type Props = {
   onApplyDoctrine?: (rec: DualityMode) => void;
 };
 
-/** 3-question interactive Doctrine Quiz styled as Lead Requisition LL-01 or Leylines Tarot Draw. */
+/**
+ * Interactive 3-question Doctrine Quiz:
+ * - Leylines: true face-down Sigil Circuit tarot cards that flip 180° face-up on pick
+ * - Lead: Machine Module rocker-switch panels with mechanical lever throw & LED indicator
+ */
 export function DoctrineQuizSection({ mode, modsByFile, onApplyDoctrine }: Props) {
   const [answers, setAnswers] = useState<Partial<Record<string, DualityMode>>>({});
+  const [, , reducedMotion] = useReducedMotionPreference();
   const isLead = mode === "lead";
 
   const answeredCount = DOCTRINE_QUIZ.filter((q) => Boolean(answers[q.id])).length;
@@ -42,7 +48,7 @@ export function DoctrineQuizSection({ mode, modsByFile, onApplyDoctrine }: Props
     const nextAnswers = { ...answers, [questionId]: choice };
     setAnswers(nextAnswers);
     const nextDone = DOCTRINE_QUIZ.every((q) => Boolean(nextAnswers[q.id]));
-    playUiSound(mode, nextDone ? "complete" : "click");
+    playUiSound(mode, nextDone ? "complete" : "flip");
   };
 
   const reset = () => {
@@ -63,21 +69,21 @@ export function DoctrineQuizSection({ mode, modsByFile, onApplyDoctrine }: Props
       <div className="flex flex-wrap items-end justify-between gap-4 border-b border-rule/80 pb-4">
         <div className="space-y-1.5">
           <p className="font-mono text-xs uppercase tracking-wider text-accent-text">
-            {isLead ? "FORM LL-01 // DOCTRINE TRIAGE" : "Divination Spread // Three Arcana"}
+            {isLead ? "FORM LL-01 // SWITCHBOARD CALIBRATION" : "Three-Arcana Tarot Spread"}
           </p>
           <h2 id="doctrine-quiz-heading" className="mode-display text-3xl text-foreground sm:text-4xl">
-            {isLead ? "Loadout Requisition Quiz" : "Consult Your Doctrine"}
+            {isLead ? "Loadout Switchboard Quiz" : "Draw Your Three Cards"}
           </h2>
           <p className="max-w-2xl text-[15px] text-muted">
             {isLead
-              ? "Answer three field-deployment prompts to compute your optimal starter spine and first Quest chapters."
-              : "Draw three cards across sanctuary, armaments, and routing to reveal which current awaits you."}
+              ? "Throw one switch lever per bay to configure your recommended starter chassis and quest route."
+              : "Choose one face-down Sigil Card from each pair to reveal whether your run leans Iron or Arcana."}
           </p>
         </div>
 
         <div className="flex items-center gap-2 font-mono text-xs">
           <span className="mode-badge border border-rule bg-background px-2.5 py-1 text-foreground">
-            {answeredCount}/{DOCTRINE_QUIZ.length} {isLead ? "SIGNED" : "DRAWN"}
+            {answeredCount}/{DOCTRINE_QUIZ.length} {isLead ? "THROWN" : "REVEALED"}
           </span>
           {answeredCount > 0 ? (
             <button
@@ -95,6 +101,11 @@ export function DoctrineQuizSection({ mode, modsByFile, onApplyDoctrine }: Props
       <div className="mt-6 grid grid-cols-1 gap-5 lg:grid-cols-3">
         {DOCTRINE_QUIZ.map((question, qIdx) => {
           const current = answers[question.id];
+          const options = [
+            ["lead", question.leadChoice, Wrench, "Lead Switch"] as const,
+            ["leyline", question.leylineChoice, Sparkles, "Leyline Sigil"] as const,
+          ];
+
           return (
             <fieldset
               key={question.id}
@@ -107,47 +118,130 @@ export function DoctrineQuizSection({ mode, modsByFile, onApplyDoctrine }: Props
                 {isLead ? question.leadPrompt : question.leylinePrompt}
               </legend>
 
-              <div className="space-y-2.5">
-                {(
-                  [
-                    ["lead", question.leadChoice, Wrench, isLead ? "OPTION A · IRON" : "Path of Brass"],
-                    ["leyline", question.leylineChoice, Sparkles, isLead ? "OPTION B · AETHER" : "Path of Rune"],
-                  ] as const
-                ).map(([choiceMode, copy, Icon, tag]) => {
-                  const selected = current === choiceMode;
-                  return (
-                    <button
-                      key={choiceMode}
-                      type="button"
-                      aria-pressed={selected}
-                      onClick={() => choose(question.id, choiceMode)}
-                      className={cn(
-                        "w-full cursor-pointer border p-3 text-left transition-all focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent",
-                        isLead ? "" : "rounded-xl",
-                        selected
-                          ? "border-accent bg-accent-soft shadow-xs"
-                          : "border-rule bg-surface hover:border-rule-strong",
-                      )}
-                    >
-                      <div className="flex items-center justify-between gap-2">
-                        <span className="inline-flex items-center gap-1.5 font-mono text-[10px] uppercase tracking-wider text-accent-text">
-                          <Icon className="h-3 w-3" aria-hidden="true" />
-                          <span>{tag}</span>
-                        </span>
-                        {selected ? (
-                          <CheckCircle2 className="h-3.5 w-3.5 text-accent-text" aria-hidden="true" />
-                        ) : (
-                          <span className="font-mono text-[10px] text-muted">
-                            {String(qIdx + 1).padStart(2, "0")}
-                          </span>
+              {isLead ? (
+                /* Lead Mode: Machine Module Rocker Switch Bay */
+                <div className="space-y-3">
+                  {options.map(([choiceMode, copy]) => {
+                    const selected = current === choiceMode;
+                    return (
+                      <button
+                        key={choiceMode}
+                        type="button"
+                        aria-pressed={selected}
+                        onClick={() => choose(question.id, choiceMode)}
+                        className={cn(
+                          "group flex w-full cursor-pointer items-center justify-between gap-3 border p-3 text-left transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent",
+                          selected
+                            ? "border-accent bg-accent-soft"
+                            : "border-rule bg-surface hover:border-rule-strong",
                         )}
+                      >
+                        <div className="min-w-0">
+                          <div className="flex items-center gap-2">
+                            <span
+                              aria-hidden="true"
+                              className={cn(
+                                "h-2.5 w-2.5 rounded-full border border-black/30",
+                                selected ? "bg-mode-secondary shadow-[0_0_8px_var(--mode-secondary)]" : "bg-rule-strong/50",
+                              )}
+                            />
+                            <span className="font-mono text-[10px] uppercase tracking-wider text-accent-text">
+                              {choiceMode === "lead" ? "BUS A · IRON" : "BUS B · AETHER"}
+                            </span>
+                          </div>
+                          <p className="mt-1 text-sm font-semibold text-foreground">{copy.title}</p>
+                          <p className="mt-0.5 text-xs leading-relaxed text-muted">{copy.detail}</p>
+                        </div>
+
+                        {/* Mechanical Rocker Toggle Lever */}
+                        <div
+                          aria-hidden="true"
+                          className={cn(
+                            "flex h-9 w-12 shrink-0 flex-col items-center justify-between rounded-[2px] border border-rule-strong bg-background p-1",
+                          )}
+                        >
+                          <span className="font-mono text-[8px] text-muted">{selected ? "ON" : "OFF"}</span>
+                          <span
+                            className={cn(
+                              "h-3.5 w-8 rounded-[1px] border border-black/40 transition-transform",
+                              reducedMotion ? "" : "duration-150",
+                              selected
+                                ? "-translate-y-0.5 bg-accent shadow-xs"
+                                : "translate-y-0.5 bg-surface-alt",
+                            )}
+                          />
+                        </div>
+                      </button>
+                    );
+                  })}
+                </div>
+              ) : (
+                /* Leylines Mode: Real Two-Card Tarot Draw (Face-down -> 180deg flip on choice) */
+                <div className="grid grid-cols-2 gap-3">
+                  {options.map(([choiceMode, copy], oIdx) => {
+                    const selected = current === choiceMode;
+                    const faceUp = selected;
+                    const school = choiceMode === "lead" ? "Craft" : "Arcana";
+
+                    return (
+                      <div key={choiceMode} className="arcana-flip-scene h-[214px]">
+                        <button
+                          type="button"
+                          aria-pressed={selected}
+                          onClick={() => choose(question.id, choiceMode)}
+                          className="relative h-full w-full cursor-pointer text-left focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent"
+                        >
+                          <div
+                            className="arcana-flip-inner h-full w-full"
+                            data-flipped={faceUp ? "true" : "false"}
+                          >
+                            {/* FACE DOWN BACK */}
+                            <div className="arcana-face flex h-full w-full flex-col items-center justify-between rounded-xl border border-accent-border/55 bg-surface p-3 text-center shadow-sm transition-colors hover:border-accent">
+                              <span className="font-mono text-[10px] uppercase tracking-widest text-accent-text">
+                                Draw {["I", "II", "III"][qIdx]} · {oIdx === 0 ? "α" : "ω"}
+                              </span>
+                              <div className="h-24 w-24">
+                                <SigilCircuitSvg
+                                  seed={qIdx * 101 + oIdx * 43 + 17}
+                                  school={school}
+                                  role="addon"
+                                  dependencyCount={2}
+                                  dependentCount={3}
+                                  name={copy.title}
+                                  showParticles={false}
+                                  className="h-full w-full"
+                                />
+                              </div>
+                              <span className="font-ley-display text-xs italic text-muted">
+                                {copy.title}
+                              </span>
+                            </div>
+
+                            {/* REVEALED FRONT */}
+                            <div className="arcana-face-back absolute inset-0 flex h-full w-full flex-col justify-between rounded-xl border-2 border-accent bg-accent-soft/85 p-3 text-left shadow-md">
+                              <div className="flex items-center justify-between font-mono text-[10px] text-accent-text">
+                                <span>{school}</span>
+                                <span>CHOSEN ✦</span>
+                              </div>
+                              <div>
+                                <p className="font-ley-display text-base font-semibold leading-tight text-foreground">
+                                  {copy.title}
+                                </p>
+                                <p className="mt-1.5 text-[11px] leading-snug text-muted">
+                                  {copy.detail}
+                                </p>
+                              </div>
+                              <span className="font-mono text-[9px] uppercase tracking-wider text-accent-text">
+                                {choiceMode === "lead" ? "Path of Iron" : "Path of Ley"}
+                              </span>
+                            </div>
+                          </div>
+                        </button>
                       </div>
-                      <p className="mt-1.5 text-sm font-semibold text-foreground">{copy.title}</p>
-                      <p className="mt-1 text-xs leading-relaxed text-muted">{copy.detail}</p>
-                    </button>
-                  );
-                })}
-              </div>
+                    );
+                  })}
+                </div>
+              )}
             </fieldset>
           );
         })}
