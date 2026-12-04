@@ -11,7 +11,9 @@
  *   22px section subhead | 30-46px section heading | 42-68px hero display
  */
 
-:root {
+:root,
+[data-mode="lead"],
+[data-theme="light"][data-mode="lead"] {
   /* Spacing grid (8px base) */
   --space-1: 8px;
   --space-2: 16px;
@@ -107,7 +109,8 @@
 }
 
 /* Lead Dark — Gunmetal, Brass & Hazard Orange */
-[data-theme="dark"] {
+[data-theme="dark"],
+[data-theme="dark"][data-mode="lead"] {
   --bg: #111417;
   --surface: #181d21;
   --surface-alt: #21282e;
@@ -175,7 +178,8 @@
 }
 
 /* Leyline Light — Grimoire Vellum, Indigo Violet & Deep Teal */
-[data-mode="leyline"] {
+[data-mode="leyline"],
+[data-theme="light"][data-mode="leyline"] {
   --bg: #f3efe6;
   --surface: #faf7f0;
   --surface-alt: #ebe5d8;
