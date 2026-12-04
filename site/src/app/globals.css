@@ -106,6 +106,14 @@
   --mat-foil-a: rgba(133, 88, 9, 0.14);
   --mat-foil-b: rgba(15, 98, 124, 0.14);
   --mat-ghost-bg: rgba(245, 243, 236, 0.72);
+  --mat-gold-leaf: #a67412;
+  --mat-pcb-bg: linear-gradient(180deg, #e2e8e0 0%, #d5ddd2 100%);
+  --mat-pcb-trace: #346b54;
+  --school-arcana: #5a36b8;
+  --school-craft: #855809;
+  --school-realms: #0c6e67;
+  --school-relics: #a8321b;
+  --school-wild: #2f6e3b;
 }
 
 /* Lead Dark — Gunmetal, Brass & Hazard Orange */
@@ -175,6 +183,14 @@
   --mat-foil-a: rgba(214, 166, 66, 0.18);
   --mat-foil-b: rgba(94, 194, 166, 0.15);
   --mat-ghost-bg: rgba(24, 29, 33, 0.65);
+  --mat-gold-leaf: #e2b857;
+  --mat-pcb-bg: linear-gradient(180deg, #10241d 0%, #0b1914 100%);
+  --mat-pcb-trace: #3ea87e;
+  --school-arcana: #a685ff;
+  --school-craft: #d6a642;
+  --school-realms: #4fdcc7;
+  --school-relics: #ff8447;
+  --school-wild: #6ec477;
 }
 
 /* Leyline Light — Grimoire Vellum, Indigo Violet & Deep Teal */
@@ -240,6 +256,14 @@
   --mat-foil-a: rgba(90, 54, 184, 0.18);
   --mat-foil-b: rgba(12, 110, 103, 0.16);
   --mat-ghost-bg: rgba(250, 247, 240, 0.72);
+  --mat-gold-leaf: #9c7212;
+  --mat-pcb-bg: linear-gradient(180deg, #e5e8df 0%, #d8ded1 100%);
+  --mat-pcb-trace: #2b6650;
+  --school-arcana: #5a36b8;
+  --school-craft: #8b5d0b;
+  --school-realms: #0c6e67;
+  --school-relics: #a83c1e;
+  --school-wild: #2c6d42;
 }
 
 /* Leyline Dark — Deep Indigo, Violet, Aurora Teal & Pale Gold */
@@ -288,6 +312,14 @@
   --mat-foil-a: rgba(166, 133, 255, 0.24);
   --mat-foil-b: rgba(79, 220, 199, 0.2);
   --mat-ghost-bg: rgba(20, 18, 38, 0.62);
+  --mat-gold-leaf: #e7c774;
+  --mat-pcb-bg: linear-gradient(180deg, #122126 0%, #0d171c 100%);
+  --mat-pcb-trace: #4fdcc7;
+  --school-arcana: #b191ff;
+  --school-craft: #e7c774;
+  --school-realms: #4fdcc7;
+  --school-relics: #ff8e62;
+  --school-wild: #73d68b;
 }
 
 @theme inline {

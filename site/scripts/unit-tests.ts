@@ -27,10 +27,11 @@ import {
 import { HERO_MEDIA_SLOTS, PILLAR_MEDIA_SLOTS } from "../src/lib/mediaSlots.ts";
 import {
   buildModCardMetaMap,
-  FEATURED_LEGENDARY_FILES,
+  FEATURED_PILLAR_FILES,
   parseModVersion,
   toRoman,
 } from "../src/lib/modMeta.ts";
+import { MOD_META_BY_FILE, MOD_META_TOTAL } from "../src/data/mod-meta.ts";
 import { getCategoryTheme, getGraphNodeHex } from "../src/lib/categoryThemes.ts";
 import { computeLeylineGraph, getDependencyChain, parseDependencyEdges } from "../src/lib/dependencies.ts";
 import { displayName } from "../src/lib/format.ts";
@@ -656,14 +657,26 @@ function testPass2ContentAndSlots() {
   assert.ok(CAMPAIGN_METRICS.tiers === 10 && PROGRESSION_STAGES.length === 4);
 }
 
-function testPass3MetadataAndWorld() {
+function testPass3And4MetadataAndWorld() {
   assert.equal(parseModVersion("create-1.21.1-6.0.10.jar"), "6.0.10");
   assert.equal(parseModVersion("Mekanism-1.21.1-10.7.19.85.jar"), "10.7.19.85");
   assert.equal(parseModVersion("efct-1.0.7.jar"), "1.0.7");
+  assert.equal(parseModVersion("reinhardtshbm-R26112201.jar"), "R26112201");
   assert.equal(toRoman(1), "I");
   assert.equal(toRoman(14), "XIV");
-  assert.equal(toRoman(78), "LXXVIII");
-  assert.equal(FEATURED_LEGENDARY_FILES.size, 8);
+  assert.equal(toRoman(623), "DCXXIII");
+  assert.equal(FEATURED_PILLAR_FILES.size, 8);
+  assert.equal(MOD_META_TOTAL, 623);
+
+  // Verify every library in MOD_META_BY_FILE is never grouped under "Wild" and every index is unique.
+  const seenIdx = new Set<number>();
+  for (const [file, entry] of Object.entries(MOD_META_BY_FILE)) {
+    assert.ok(!seenIdx.has(entry.index), `Duplicate index ${entry.index} on ${file}`);
+    seenIdx.add(entry.index);
+    if (entry.role === "library") {
+      assert.notEqual(entry.school, "Wild", `Library ${file} mapped to Wild`);
+    }
+  }
 
   const sampleMods: EnrichedMod[] = [
     {
@@ -709,12 +722,13 @@ function testPass3MetadataAndWorld() {
   const metaMap = buildModCardMetaMap(sampleMods, graph);
   const createMeta = metaMap.get("create.pw.toml");
   const fpsMeta = metaMap.get("create-better-fps.pw.toml");
-  assert.ok(createMeta?.isFeaturedLegendary);
+  assert.ok(createMeta?.isFeaturedPillar);
   assert.equal(createMeta?.role, "core");
-  assert.equal(createMeta?.partNumber, "MOD-0002");
+  assert.equal(createMeta?.housing, "tech");
+  assert.equal(createMeta?.school, "Craft");
   assert.equal(createMeta?.version, "6.0.10");
-  assert.equal(fpsMeta?.role, "client-tweak");
-  assert.equal(fpsMeta?.partNumber, "MOD-0001");
+  assert.equal(fpsMeta?.role, "client");
+  assert.equal(fpsMeta?.housing, "client");
 
   assert.ok(FRACTURED_REALMS.length >= 11);
   assert.ok(KEEPER_BESTIARY.length >= 10);
@@ -734,6 +748,6 @@ testDependencyGraph();
 testReleaseDiff();
 testDisplayName();
 testPass2ContentAndSlots();
-testPass3MetadataAndWorld();
+testPass3And4MetadataAndWorld();
 await testSnapshotReEnrichment();
 console.log("unit tests passed");
