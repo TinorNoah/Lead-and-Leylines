@@ -124,7 +124,7 @@ export function KeeperBestiarySection({ mode, showSpoilers, onToggleSpoilers }: 
                   <div className="text-right font-mono text-[10px]">
                     <div className="text-accent-text">{isLead ? keeper.threatClass : keeper.tier}</div>
                     {keeper.spoiler ? (
-                      <span className="inline-flex items-center gap-1 text-mode-signal">
+                      <span className="inline-flex items-center gap-1 text-mode-signal-text">
                         <Lock className="h-2.5 w-2.5" aria-hidden="true" />
                         <span>Act II–III</span>
                       </span>
@@ -149,7 +149,7 @@ export function KeeperBestiarySection({ mode, showSpoilers, onToggleSpoilers }: 
 
                 {masked ? (
                   <div className="space-y-1.5 border border-dashed border-rule-strong bg-background/60 p-2.5 text-xs text-muted">
-                    <div className="flex items-center gap-1 font-mono text-[10px] text-mode-signal">
+                    <div className="flex items-center gap-1 font-mono text-[10px] text-mode-signal-text">
                       <ShieldAlert className="h-3 w-3" aria-hidden="true" />
                       <span>{keeper.tier} · SPOILER SEAL</span>
                     </div>

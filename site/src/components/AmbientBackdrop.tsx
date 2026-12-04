@@ -2,7 +2,7 @@
 
 import { useEffect, useRef } from "react";
 
-import { useModePreference, useReducedMotionPreference, useThemePreference } from "@/lib/preferences";
+import { useEffectsTier } from "@/lib/effectsTier";
 
 type DustMote = {
   x: number;
@@ -27,14 +27,17 @@ const GEARS: GearSpec[] = [
   { xRatio: 0.78, yRatio: 0.82, r: 76, teeth: 12, speed: 0.055 },
 ];
 
+/**
+ * Single shared ambient canvas for the site backdrop (gears/sparks in Lead, aurora/stars in Leylines).
+ * Reads `data-mode` and `data-theme` via MutationObserver so mode/theme switches never re-render React.
+ * Disabled completely on the `"lite"` effects tier (`prefers-reduced-motion`, `saveData`, or `<= 4` cores).
+ */
 export function AmbientBackdrop() {
   const canvasRef = useRef<HTMLCanvasElement>(null);
-  const [mode] = useModePreference();
-  const [theme] = useThemePreference();
-  const [, , reducedMotion] = useReducedMotionPreference();
+  const tier = useEffectsTier();
 
   useEffect(() => {
-    if (reducedMotion) return;
+    if (tier === "lite") return;
     const canvas = canvasRef.current;
     if (!canvas) return;
     const ctx = canvas.getContext("2d");
@@ -47,35 +50,58 @@ export function AmbientBackdrop() {
     let height = 0;
     let lastDraw = 0;
 
-    const readColors = () => {
-      const cs = getComputedStyle(document.documentElement);
+    const readDomState = () => {
+      const root = document.documentElement;
+      const mode = root.getAttribute("data-mode") === "leyline" ? "leyline" : "lead";
+      const theme = root.getAttribute("data-theme") === "light" ? "light" : "dark";
+      const cs = getComputedStyle(root);
       return {
-        accent: cs.getPropertyValue("--accent").trim() || "#d6a642",
-        secondary: cs.getPropertyValue("--mode-secondary").trim() || "#5ec2a6",
-        signal: cs.getPropertyValue("--mode-signal").trim() || "#ea6b2b",
-        rule: cs.getPropertyValue("--rule-strong").trim() || "#46535e",
+        mode,
+        theme,
+        accent: cs.getPropertyValue("--accent").trim() || "#D4A537",
+        secondary: cs.getPropertyValue("--mode-secondary").trim() || "#3F9A86",
+        signal: cs.getPropertyValue("--mode-signal").trim() || "#FF7A1A",
+        rule: cs.getPropertyValue("--rule-strong").trim() || "#4A5661",
       };
     };
 
-    let colors = readColors();
+    let state = readDomState();
     const motes: DustMote[] = Array.from({ length: 34 }, (_, i) => ({
       x: ((i * 197) % 1000) / 1000,
       y: ((i * 313) % 1000) / 1000,
       vx: ((i % 5) - 2) * 0.004 + 0.003,
-      vy: mode === "lead" ? 0.003 + (i % 3) * 0.0015 : -0.004 - (i % 4) * 0.002,
-      r: mode === "lead" ? 1.1 + (i % 3) * 0.6 : 1 + (i % 4) * 0.65,
+      vy: 0.003 + (i % 3) * 0.0015,
+      r: 1 + (i % 4) * 0.65,
       alpha: 0.14 + (i % 5) * 0.06,
     }));
 
+    const syncMoteDirections = () => {
+      for (let i = 0; i < motes.length; i += 1) {
+        const m = motes[i]!;
+        m.vy = state.mode === "lead" ? 0.003 + (i % 3) * 0.0015 : -0.004 - (i % 4) * 0.002;
+        m.r = state.mode === "lead" ? 1.1 + (i % 3) * 0.6 : 1 + (i % 4) * 0.65;
+      }
+    };
+    syncMoteDirections();
+
     const resize = () => {
-      const dpr = Math.min(window.devicePixelRatio || 1, 1.5);
+      const dpr = Math.min(window.devicePixelRatio || 1, 2);
       width = window.innerWidth;
       height = window.innerHeight;
       canvas.width = Math.max(1, Math.floor(width * dpr));
       canvas.height = Math.max(1, Math.floor(height * dpr));
       ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
-      colors = readColors();
+      state = readDomState();
     };
+
+    const attrObserver = new MutationObserver(() => {
+      state = readDomState();
+      syncMoteDirections();
+    });
+    attrObserver.observe(document.documentElement, {
+      attributes: true,
+      attributeFilter: ["data-mode", "data-theme"],
+    });
 
     const drawGear = (cx: number, cy: number, r: number, teeth: number, angle: number, color: string) => {
       ctx.save();
@@ -83,7 +109,7 @@ export function AmbientBackdrop() {
       ctx.rotate(angle);
       ctx.strokeStyle = color;
       ctx.lineWidth = 1;
-      ctx.globalAlpha = theme === "light" ? 0.08 : 0.1;
+      ctx.globalAlpha = state.theme === "light" ? 0.08 : 0.1;
 
       ctx.beginPath();
       ctx.arc(0, 0, r * 0.72, 0, Math.PI * 2);
@@ -107,7 +133,6 @@ export function AmbientBackdrop() {
       if (disposed || document.visibilityState === "hidden") return;
       rafId = requestAnimationFrame(frame);
 
-      // Throttle subtly (~28fps) so ambient motion never competes with interactive work.
       if (now - lastDraw < 34) return;
       const dt = Math.min(0.08, (now - (lastDraw || now)) / 1000);
       lastDraw = now;
@@ -115,24 +140,23 @@ export function AmbientBackdrop() {
       ctx.clearRect(0, 0, width, height);
       const t = now * 0.001;
 
-      if (mode === "lead") {
+      if (state.mode === "lead") {
         for (const gear of GEARS) {
-          drawGear(width * gear.xRatio, height * gear.yRatio, gear.r, gear.teeth, t * gear.speed, colors.rule);
+          drawGear(width * gear.xRatio, height * gear.yRatio, gear.r, gear.teeth, t * gear.speed, state.rule);
         }
         for (const m of motes) {
           m.x = (m.x + m.vx * dt + 1) % 1;
           m.y = (m.y + m.vy * dt + 1) % 1;
-          ctx.fillStyle = m.r > 1.8 ? colors.accent : colors.signal;
-          ctx.globalAlpha = m.alpha * (theme === "light" ? 0.5 : 0.85);
+          ctx.fillStyle = m.r > 1.8 ? state.accent : state.signal;
+          ctx.globalAlpha = m.alpha * (state.theme === "light" ? 0.5 : 0.85);
           ctx.fillRect(m.x * width, m.y * height, m.r * 1.4, m.r * 1.4);
         }
       } else {
-        // Gentle aurora wave + drifting starlight
         ctx.save();
-        ctx.globalAlpha = theme === "light" ? 0.07 : 0.11;
+        ctx.globalAlpha = state.theme === "light" ? 0.07 : 0.11;
         const grad = ctx.createLinearGradient(0, height * 0.08, width, height * 0.38);
-        grad.addColorStop(0, colors.accent);
-        grad.addColorStop(0.5, colors.secondary);
+        grad.addColorStop(0, state.accent);
+        grad.addColorStop(0.5, state.secondary);
         grad.addColorStop(1, "transparent");
         ctx.fillStyle = grad;
         ctx.beginPath();
@@ -152,8 +176,8 @@ export function AmbientBackdrop() {
           m.x = (m.x + m.vx * dt + 1) % 1;
           m.y = (m.y + m.vy * dt + 1) % 1;
           const twinkle = 0.65 + 0.35 * Math.sin(t * 1.4 + i);
-          ctx.fillStyle = i % 3 === 0 ? colors.secondary : colors.accent;
-          ctx.globalAlpha = m.alpha * twinkle * (theme === "light" ? 0.45 : 0.9);
+          ctx.fillStyle = i % 3 === 0 ? state.secondary : state.accent;
+          ctx.globalAlpha = m.alpha * twinkle * (state.theme === "light" ? 0.45 : 0.9);
           ctx.beginPath();
           ctx.arc(m.x * width, m.y * height, m.r, 0, Math.PI * 2);
           ctx.fill();
@@ -195,6 +219,7 @@ export function AmbientBackdrop() {
     return () => {
       disposed = true;
       cancelAnimationFrame(rafId);
+      attrObserver.disconnect();
       if (idleTimer !== null) {
         if (win.cancelIdleCallback) win.cancelIdleCallback(idleTimer);
         else window.clearTimeout(idleTimer);
@@ -202,9 +227,9 @@ export function AmbientBackdrop() {
       window.removeEventListener("resize", resize);
       document.removeEventListener("visibilitychange", onVisibility);
     };
-  }, [mode, theme, reducedMotion]);
+  }, [tier]);
 
-  if (reducedMotion) return null;
+  if (tier === "lite") return null;
 
   return (
     <canvas

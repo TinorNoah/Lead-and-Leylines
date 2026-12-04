@@ -5,11 +5,10 @@ import { useEffect, useMemo, useRef, useState } from "react";
 
 import { ModIcon } from "@/components/ModIcon";
 import { getModeContent } from "@/content/modes";
-import { getCategoryTheme, type ParticlePreset } from "@/lib/categoryThemes";
+import { getCategoryTheme } from "@/lib/categoryThemes";
 import {
   useModePreference,
   useReducedMotionPreference,
-  useThemePreference,
 } from "@/lib/preferences";
 import type { CategorySummary, EnrichedMod } from "@/lib/types";
 import { cn } from "@/lib/utils";
@@ -50,141 +49,6 @@ function wrapIndex(idx: number, total: number): number {
   return ((idx % total) + total) % total;
 }
 
-function AmbientParticleBackdrop({
-  preset,
-  accent,
-  secondary,
-  active,
-  siteTheme,
-}: {
-  preset: ParticlePreset;
-  accent: string;
-  secondary: string;
-  active: boolean;
-  siteTheme: "light" | "dark";
-}) {
-  const canvasRef = useRef<HTMLCanvasElement>(null);
-
-  useEffect(() => {
-    if (!active) return;
-    const canvas = canvasRef.current;
-    if (!canvas) return;
-    const ctx = canvas.getContext("2d");
-    if (!ctx) return;
-
-    const particles = Array.from({ length: 48 }, (_, i) => {
-      const s1 = Math.sin(i * 12.9898) * 43758.5453;
-      const r1 = s1 - Math.floor(s1);
-      const s2 = Math.sin((i + 37) * 78.233) * 43758.5453;
-      const r2 = s2 - Math.floor(s2);
-      const s3 = Math.sin((i + 91) * 39.425) * 43758.5453;
-      const r3 = s3 - Math.floor(s3);
-      return {
-        x: r1,
-        y: r2,
-        size: 1.6 + r3 * 2.4,
-        speed: 0.14 + r2 * 0.28,
-        phase: r1 * Math.PI * 2,
-        alt: i % 3 === 0,
-      };
-    });
-
-    const syncSize = () => {
-      const dpr = Math.min(window.devicePixelRatio || 1, 2);
-      const rect = canvas.getBoundingClientRect();
-      const w = Math.max(1, Math.floor(rect.width * dpr));
-      const h = Math.max(1, Math.floor(rect.height * dpr));
-      if (canvas.width !== w || canvas.height !== h) {
-        canvas.width = w;
-        canvas.height = h;
-      }
-    };
-
-    syncSize();
-    let sizeRaf = 0;
-    const ro = new ResizeObserver(() => {
-      cancelAnimationFrame(sizeRaf);
-      sizeRaf = requestAnimationFrame(syncSize);
-    });
-    ro.observe(canvas);
-
-    let raf = 0;
-    const start = performance.now();
-
-    const draw = (now: number) => {
-      const t = (now - start) / 1000;
-      const w = canvas.width;
-      const h = canvas.height;
-      const dpr = Math.min(window.devicePixelRatio || 1, 2);
-      ctx.clearRect(0, 0, w, h);
-
-      for (const p of particles) {
-        let px = p.x * w;
-        let py = p.y * h;
-        let radius = p.size * dpr;
-
-        if (preset === "nether-embers") {
-          py = (((p.y - t * p.speed * 0.22) % 1) + 1) % 1 * h;
-          px += Math.sin(t * 1.4 + p.phase) * 14 * dpr;
-          radius *= 0.8 + 0.3 * Math.sin(t * 4 + p.phase);
-        } else if (preset === "weapons-casings") {
-          py = (((p.y + t * p.speed * 0.2) % 1) + 1) % 1 * h;
-          px += Math.cos(t * 0.9 + p.phase) * 8 * dpr;
-        } else if (preset === "magic-runes" || preset === "end-particles") {
-          px += Math.cos(t * 0.65 + p.phase) * 18 * dpr;
-          py += Math.sin(t * 0.85 + p.phase) * 12 * dpr;
-        } else {
-          px += Math.cos(t * 0.4 + p.phase) * 10 * dpr;
-          py += Math.sin(t * 0.55 * p.speed + p.phase) * 10 * dpr;
-        }
-
-        ctx.save();
-        ctx.translate(px, py);
-        ctx.fillStyle = p.alt ? secondary : accent;
-        ctx.globalAlpha = siteTheme === "dark" ? 0.34 : 0.26;
-
-        if (preset === "create-cogs") {
-          ctx.rotate(t * (p.alt ? 1.1 : -1.1) + p.phase);
-          ctx.strokeStyle = p.alt ? secondary : accent;
-          ctx.lineWidth = 1.4 * dpr;
-          ctx.strokeRect(-radius, -radius, radius * 2, radius * 2);
-        } else if (preset === "magic-runes") {
-          ctx.rotate(t * 0.8 + p.phase);
-          ctx.beginPath();
-          ctx.moveTo(0, -radius * 1.3);
-          ctx.lineTo(radius * 1.1, 0);
-          ctx.lineTo(0, radius * 1.3);
-          ctx.lineTo(-radius * 1.1, 0);
-          ctx.closePath();
-          ctx.fill();
-        } else {
-          ctx.beginPath();
-          ctx.arc(0, 0, radius, 0, Math.PI * 2);
-          ctx.fill();
-        }
-        ctx.restore();
-      }
-
-      raf = requestAnimationFrame(draw);
-    };
-
-    raf = requestAnimationFrame(draw);
-    return () => {
-      cancelAnimationFrame(raf);
-      cancelAnimationFrame(sizeRaf);
-      ro.disconnect();
-    };
-  }, [preset, accent, secondary, active, siteTheme]);
-
-  return (
-    <canvas
-      ref={canvasRef}
-      aria-hidden
-      className="pointer-events-none absolute inset-0 h-full w-full"
-    />
-  );
-}
-
 export function CategoryCarousel({
   categories,
   categoryCounts,
@@ -196,7 +60,6 @@ export function CategoryCarousel({
 }: Props) {
   const containerRef = useRef<HTMLElement>(null);
   const cardRefs = useRef<Array<HTMLButtonElement | null>>([]);
-  const [inView, setInView] = useState(true);
   const [previewState, setPreviewState] = useState<{
     baseCategory: string;
     index: number;
@@ -226,7 +89,6 @@ export function CategoryCarousel({
   const suppressNextClickRef = useRef(false);
 
   const [mode] = useModePreference();
-  const [siteTheme] = useThemePreference();
   const [, , reducedMotion] = useReducedMotionPreference();
   const carouselCopy = getModeContent(mode).modsPage;
 
@@ -290,19 +152,6 @@ export function CategoryCarousel({
     [activeEntry.slug, mode],
   );
   const isPreviewing = activeEntry.slug !== selectedCategory;
-
-  useEffect(() => {
-    const el = containerRef.current;
-    if (!el) return;
-    const io = new IntersectionObserver(
-      (entries) => {
-        setInView(entries.some((e) => e.isIntersecting));
-      },
-      { rootMargin: "120px" },
-    );
-    io.observe(el);
-    return () => io.disconnect();
-  }, []);
 
   useEffect(() => {
     const d = dragRef.current;
@@ -530,15 +379,13 @@ export function CategoryCarousel({
         onPointerCancel={finishDrag}
         className="relative flex h-[214px] w-full cursor-grab touch-pan-y select-none items-center justify-center overflow-hidden px-4 active:cursor-grabbing sm:h-[228px]"
       >
-        {!reducedMotion ? (
-          <AmbientParticleBackdrop
-            preset={activeTheme.preset}
-            accent={activeTheme.accent}
-            secondary={activeTheme.secondary}
-            active={inView}
-            siteTheme={siteTheme}
-          />
-        ) : null}
+        <div
+          aria-hidden="true"
+          className="pointer-events-none absolute inset-0 opacity-60"
+          style={{
+            background: `radial-gradient(ellipse 55% 75% at 50% 50%, color-mix(in srgb, ${activeTheme.accent} 16%, transparent), transparent 72%)`,
+          }}
+        />
 
         <div className="relative flex h-full w-full items-center justify-center [-webkit-mask-image:linear-gradient(to_right,transparent_0%,black_7%,black_93%,transparent_100%)] [mask-image:linear-gradient(to_right,transparent_0%,black_7%,black_93%,transparent_100%)]">
           {items.map((item, idx) => {

@@ -1,10 +1,46 @@
 "use client";
 
-import { useSyncExternalStore } from "react";
+import {
+  createContext,
+  createElement,
+  useContext,
+  useSyncExternalStore,
+  type ReactNode,
+} from "react";
 
 export type SiteTheme = "light" | "dark";
 export type DualityMode = "lead" | "leyline";
 export type ReducedMotionPref = "system" | "on" | "off";
+
+type PreferencesSnapshot = {
+  initialMode: DualityMode;
+  initialTheme: SiteTheme;
+};
+
+const PreferencesContext = createContext<PreferencesSnapshot>({
+  initialMode: "lead",
+  initialTheme: "dark",
+});
+
+export function PreferencesProvider({
+  initialMode,
+  initialTheme,
+  children,
+}: PreferencesSnapshot & { children: ReactNode }) {
+  return createElement(
+    PreferencesContext.Provider,
+    { value: { initialMode, initialTheme } },
+    children,
+  );
+}
+
+function writePreferenceCookie(name: string, value: string): void {
+  try {
+    document.cookie = `${name}=${encodeURIComponent(value)}; Path=/; Max-Age=31536000; SameSite=Lax`;
+  } catch {
+    // Ignore cookie errors in restricted contexts.
+  }
+}
 
 function subscribeDataAttr(attr: string, callback: () => void): () => void {
   const observer = new MutationObserver(callback);
@@ -16,18 +52,16 @@ function subscribeDataAttr(attr: string, callback: () => void): () => void {
 }
 
 export function useThemePreference(): [SiteTheme, (next: SiteTheme) => void] {
+  const { initialTheme } = useContext(PreferencesContext);
   const theme = useSyncExternalStore<SiteTheme>(
     (cb) => subscribeDataAttr("data-theme", cb),
-    () => (document.documentElement.getAttribute("data-theme") === "dark" ? "dark" : "light"),
-    () => "light",
+    () => (document.documentElement.getAttribute("data-theme") === "light" ? "light" : "dark"),
+    () => initialTheme,
   );
 
   function setTheme(next: SiteTheme) {
-    if (next === "dark") {
-      document.documentElement.setAttribute("data-theme", "dark");
-    } else {
-      document.documentElement.removeAttribute("data-theme");
-    }
+    document.documentElement.setAttribute("data-theme", next);
+    writePreferenceCookie("ll-theme", next);
     try {
       localStorage.setItem("ll-theme", next);
     } catch {
@@ -39,14 +73,16 @@ export function useThemePreference(): [SiteTheme, (next: SiteTheme) => void] {
 }
 
 export function useModePreference(): [DualityMode, (next: DualityMode) => void] {
+  const { initialMode } = useContext(PreferencesContext);
   const mode = useSyncExternalStore<DualityMode>(
     (cb) => subscribeDataAttr("data-mode", cb),
     () => (document.documentElement.getAttribute("data-mode") === "leyline" ? "leyline" : "lead"),
-    () => "lead",
+    () => initialMode,
   );
 
   function setMode(next: DualityMode) {
     document.documentElement.setAttribute("data-mode", next);
+    writePreferenceCookie("ll-mode", next);
     try {
       localStorage.setItem("ll-mode", next);
     } catch {

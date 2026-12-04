@@ -407,7 +407,7 @@ export function RealmMapSection({ mode, showSpoilers, onToggleSpoilers }: Props)
 
             {masked ? (
               <div className="space-y-3 border border-dashed border-accent-border bg-background/70 p-4">
-                <div className="flex items-center gap-2 font-mono text-xs text-mode-signal">
+                <div className="flex items-center gap-2 font-mono text-xs text-mode-signal-text">
                   <Lock className="h-4 w-4" aria-hidden="true" />
                   <span>{isLead ? "CLASSIFIED ORBITAL TELEMETRY" : "Veiled in Astral Mist"}</span>
                 </div>

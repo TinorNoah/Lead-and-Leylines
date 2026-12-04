@@ -26,9 +26,9 @@ export function WhatsNewSection({ mode, copy, official, prerelease }: Props) {
     CHANGELOG_ENTRIES.find((e) => e.version === selectedVer) ?? CHANGELOG_ENTRIES[0]!;
 
   const dispatchLines: Array<{ tag: string; tone: string; text: string }> = [
-    ...activeEntry.added.map((text) => ({ tag: "ADD", tone: "text-mode-secondary", text })),
+    ...activeEntry.added.map((text) => ({ tag: "ADD", tone: "text-mode-secondary-text", text })),
     ...activeEntry.changed.map((text) => ({ tag: "CHG", tone: "text-accent-text", text })),
-    ...activeEntry.fixed.map((text) => ({ tag: "FIX", tone: "text-mode-signal", text })),
+    ...activeEntry.fixed.map((text) => ({ tag: "FIX", tone: "text-mode-signal-text", text })),
     ...activeEntry.removed.map((text) => ({ tag: "REM", tone: "text-muted", text })),
   ];
 

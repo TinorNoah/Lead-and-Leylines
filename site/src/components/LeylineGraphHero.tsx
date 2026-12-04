@@ -227,30 +227,25 @@ export function LeylineGraphHero({
           aria-label={`Interactive ${copy.graphAriaKind} showing ${graph.nodes.length} mods, ${graph.edges.length} links, and top hubs: ${topHubs.slice(0, 6).map((h) => displayName(h.mod.name)).join(", ")}. Use Left and Right arrow keys to cycle hubs, Enter to inspect.`}
           className="hero-graph-stage relative h-[250px] border-t border-rule outline-none focus-visible:ring-2 focus-visible:ring-inset focus-visible:ring-accent min-[700px]:h-[clamp(280px,45vw,420px)] min-[1100px]:h-full min-[1100px]:min-h-[520px] min-[1100px]:border-l min-[1100px]:border-t-0"
         >
-          {/* Decorative mode-reactive frame (drafting circles / astrolabe rings / corner marks) */}
-          {siteTheme === "light" || mode === "leyline" ? (
-            <svg
-              viewBox="0 0 400 400"
-              aria-hidden
-              className={cn(
-                "pointer-events-none absolute inset-0 m-auto h-[84%] w-[84%]",
-                siteTheme === "light"
-                  ? "text-foreground opacity-[0.08]"
-                  : "text-accent-text opacity-[0.14]",
-              )}
-            >
-              <circle cx="200" cy="200" r="176" fill="none" stroke="currentColor" strokeWidth="0.75" strokeDasharray="3 5" />
-              <circle cx="200" cy="200" r="128" fill="none" stroke="currentColor" strokeWidth="0.75" />
-              <circle cx="200" cy="200" r="78" fill="none" stroke="currentColor" strokeWidth="0.6" strokeDasharray="2 4" />
-            </svg>
-          ) : (
-            <div aria-hidden className="pointer-events-none absolute inset-3">
-              <span className="absolute left-0 top-0 h-2.5 w-2.5 border-l border-t border-accent-border/45" />
-              <span className="absolute right-0 top-0 h-2.5 w-2.5 border-r border-t border-accent-border/45" />
-              <span className="absolute bottom-0 left-0 h-2.5 w-2.5 border-b border-l border-accent-border/45" />
-              <span className="absolute bottom-0 right-0 h-2.5 w-2.5 border-b border-r border-accent-border/45" />
-            </div>
-          )}
+          {/* Decorative mode-reactive frame rendered purely via CSS attributes so SSR & client never diverge */}
+          <svg
+            viewBox="0 0 400 400"
+            aria-hidden
+            className="pointer-events-none absolute inset-0 m-auto hidden h-[84%] w-[84%] text-accent-text opacity-[0.12] [html[data-mode='leyline']_&]:block [html[data-theme='light']_&]:block [html[data-theme='light']_&]:text-foreground [html[data-theme='light']_&]:opacity-[0.08]"
+          >
+            <circle cx="200" cy="200" r="176" fill="none" stroke="currentColor" strokeWidth="0.75" strokeDasharray="3 5" />
+            <circle cx="200" cy="200" r="128" fill="none" stroke="currentColor" strokeWidth="0.75" />
+            <circle cx="200" cy="200" r="78" fill="none" stroke="currentColor" strokeWidth="0.6" strokeDasharray="2 4" />
+          </svg>
+          <div
+            aria-hidden
+            className="pointer-events-none absolute inset-3 [html[data-mode='leyline']_&]:hidden [html[data-theme='light']_&]:hidden"
+          >
+            <span className="absolute left-0 top-0 h-2.5 w-2.5 border-l border-t border-accent-border/45" />
+            <span className="absolute right-0 top-0 h-2.5 w-2.5 border-r border-t border-accent-border/45" />
+            <span className="absolute bottom-0 left-0 h-2.5 w-2.5 border-b border-l border-accent-border/45" />
+            <span className="absolute bottom-0 right-0 h-2.5 w-2.5 border-b border-r border-accent-border/45" />
+          </div>
 
           {/* Static real-layout SVG poster rendered immediately on SSR and for mobile/reduced-motion */}
           <div
@@ -262,7 +257,6 @@ export function LeylineGraphHero({
             <LeylineGraph2D
               graph={graph}
               mode={mode}
-              siteTheme={siteTheme}
               highlightedId={focusedHubId}
               onSelectMod={onSelectMod}
               onHoverMod={(mod) =>

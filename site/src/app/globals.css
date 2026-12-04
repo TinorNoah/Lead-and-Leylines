@@ -1,16 +1,14 @@
 @import "tailwindcss";
 
 /*
- * Lead & Leylines — Two-Identity Design Token System
+ * Lead & Leylines — Two-Identity Design Token System (Pass 5)
  * ---------------------------------------------------------------------------
  * 8px Spacing Scale:
  *   --space-1: 8px   --space-2: 16px  --space-3: 24px  --space-4: 32px
  *   --space-6: 48px  --space-8: 64px  --space-10: 80px --space-12: 96px
- * Strict Type Scale:
- *   12px mono meta | 13px UI controls/chips | 15px body | 17px card title
- *   22px section subhead | 30-46px section heading | 42-68px hero display
  */
 
+/* TOKEN_BLOCK:lead-light */
 :root,
 [data-mode="lead"],
 [data-theme="light"][data-mode="lead"] {
@@ -25,44 +23,49 @@
   --space-12: 96px;
 
   /* Lead Light — Blueprint Paper & Machined Brass */
-  --bg: #eae8e0;
-  --surface: #f5f3ec;
-  --surface-alt: #e1dfd5;
-  --ink: #14191e;
-  --ink-muted: #4a555e;
-  --rule: #c6c3b6;
-  --rule-strong: #8d8b7e;
+  --bg: #F3F0E7;
+  --surface: #E9E4D6;
+  --surface-alt: #DED8C8;
+  --ink: #1B2633;
+  --ink-muted: #46515B;
+  --rule: #C5BFA8;
+  --rule-strong: #878272;
 
-  --wada-slate: #34454c;
-  --wada-antwerp: #0f627c;
+  --wada-slate: #34454C;
+  --wada-antwerp: #0F627C;
   --wada-antwerp-soft: rgba(15, 98, 124, 0.12);
-  --wada-ocher: #855809;
-  --wada-ocher-deep: #6d4604;
-  --wada-ocher-soft: rgba(133, 88, 9, 0.14);
-  --wada-cossack: #2f6235;
-  --wada-cossack-soft: rgba(47, 98, 53, 0.12);
-  --wada-vermilion: #b83c09;
+  --wada-ocher: #8C6210;
+  --wada-ocher-deep: #6D4A07;
+  --wada-ocher-soft: rgba(140, 98, 16, 0.14);
+  --wada-cossack: #2F7566;
+  --wada-cossack-soft: rgba(47, 117, 102, 0.12);
+  --wada-vermilion: #C4520A;
 
-  --brass: #855809;
-  --brass-soft: rgba(133, 88, 9, 0.13);
-  --brass-deep: #6d4604;
-  --ley-violet: #5a36b8;
-  --ley-cyan: #0c6e67;
-  --ley-soft: rgba(90, 54, 184, 0.11);
+  --brass: #8C6210;
+  --brass-soft: rgba(140, 98, 16, 0.13);
+  --brass-deep: #6D4A07;
+  --ley-violet: #5B3DC8;
+  --ley-cyan: #1E8C78;
+  --ley-soft: rgba(91, 61, 200, 0.11);
 
-  --mode-secondary: #1f5e4e;
-  --mode-secondary-soft: rgba(31, 94, 78, 0.12);
-  --mode-signal: #b83c09;
-  --mode-signal-soft: rgba(184, 60, 9, 0.12);
+  --mode-secondary: #2F7566;
+  --mode-secondary-text: #225B4F;
+  --mode-secondary-soft: rgba(47, 117, 102, 0.12);
+  --mode-signal: #C4520A;
+  --mode-signal-text: #A24106;
+  --mode-signal-soft: rgba(196, 82, 10, 0.12);
 
-  --accent: #855809;
-  --accent-text: #6d4604;
-  --accent-soft: rgba(133, 88, 9, 0.12);
-  --accent-border: rgba(133, 88, 9, 0.48);
-  --accent-contrast: #ffffff;
+  --metal: #5E6870;
+  --rarity-core: #8C6210;
+
+  --accent: #8C6210;
+  --accent-text: #6D4A07;
+  --accent-soft: rgba(140, 98, 16, 0.12);
+  --accent-border: rgba(140, 98, 16, 0.48);
+  --accent-contrast: #FFFFFF;
 
   --grid-line: rgba(52, 69, 76, 0.065);
-  --grid-major: rgba(133, 88, 9, 0.095);
+  --grid-major: rgba(140, 98, 16, 0.095);
 
   /* Mode Typography, Shape, Shadow & Motion — defaults to Lead */
   --font-mode-display: var(--font-lead-display);
@@ -77,10 +80,10 @@
 
   --shadow-card:
     inset 0 1px 0 rgba(255, 255, 255, 0.55),
-    0 2px 0 rgba(20, 25, 30, 0.08);
+    0 2px 0 rgba(27, 38, 51, 0.08);
   --shadow-card-hover:
     inset 0 1px 0 rgba(255, 255, 255, 0.65),
-    0 6px 16px rgba(20, 25, 30, 0.12);
+    0 6px 16px rgba(27, 38, 51, 0.12);
 
   --section-pad: 64px;
   --motion-fast: 110ms;
@@ -88,132 +91,212 @@
   --motion-slow: 320ms;
   --ease-mode: cubic-bezier(0.2, 0.9, 0.2, 1);
 
-  --graph-link: #34454c;
-  --graph-highlight: #b83c09;
-  --graph-pulse: #855809;
-  --graph-halo: #14191e;
-  --graph-ring: #f5f3ec;
-  --graph-surface: #f5f3ec;
-  --graph-dim: #c6c3b6;
+  --graph-link: #34454C;
+  --graph-highlight: #C4520A;
+  --graph-pulse: #8C6210;
+  --graph-halo: #1B2633;
+  --graph-ring: #E9E4D6;
+  --graph-surface: #E9E4D6;
+  --graph-dim: #C5BFA8;
+  --graph-link-opacity: 0.34;
 
-  /* Card Materials — Light Lead (Drafting Paper, Brass & Bare Steel) */
+  /* Light Graph Category Colors */
+  --graph-cat-nether: #dd5518;
+  --graph-cat-end: #7d0fe6;
+  --graph-cat-magic: #390fe6;
+  --graph-cat-weapons: #c9962b;
+  --graph-cat-combat: #be5037;
+  --graph-cat-bosses: #be5037;
+  --graph-cat-create: #b88228;
+  --graph-cat-automation: #a87b1e;
+  --graph-cat-mekanism: #097390;
+  --graph-cat-applied-energistics: #5e37bd;
+  --graph-cat-refined-storage: #097390;
+  --graph-cat-transport: #a87b1e;
+  --graph-cat-biomes: #357434;
+  --graph-cat-farming: #357434;
+  --graph-cat-food: #be5037;
+  --graph-cat-seasons: #4ea94c;
+  --graph-cat-structures: #9a670a;
+  --graph-cat-exploration: #097390;
+  --graph-cat-mobs: #be5037;
+  --graph-cat-storage: #a87b1e;
+  --graph-cat-resources: #9a670a;
+  --graph-cat-building: #2f596a;
+  --graph-cat-ftb: #097390;
+  --graph-cat-gameplay: #357434;
+  --graph-cat-info: #097390;
+  --graph-cat-rendering: #38a0bd;
+  --graph-cat-client: #097390;
+  --graph-cat-performance: #357434;
+  --graph-cat-stability: #2f596a;
+  --graph-cat-libraries: #3a6b81;
+
+  /* Card Materials — Light Lead */
   --mat-brass-bg: linear-gradient(180deg, #faf6ea 0%, #efe6cf 100%);
-  --mat-brass-border: #855809;
+  --mat-brass-border: #8C6210;
   --mat-steel-bg: linear-gradient(180deg, #edece5 0%, #dedcd2 100%);
-  --mat-steel-border: #6f7a82;
-  --mat-parchment-bg: #f6f0e2;
-  --mat-parchment-border: #b39e7a;
-  --mat-foil-a: rgba(133, 88, 9, 0.14);
-  --mat-foil-b: rgba(15, 98, 124, 0.14);
-  --mat-ghost-bg: rgba(245, 243, 236, 0.72);
-  --mat-gold-leaf: #a67412;
+  --mat-steel-border: #5E6870;
+  --mat-slab-bg: linear-gradient(168deg, #F5F2EA 0%, #E7E0EE 100%);
+  --mat-slab-border: #8F84AD;
+  --mat-slab-groove: #CEC5DC;
+  --mat-ghost-bg: rgba(233, 228, 214, 0.72);
   --mat-pcb-bg: linear-gradient(180deg, #e2e8e0 0%, #d5ddd2 100%);
-  --mat-pcb-trace: #346b54;
-  --school-arcana: #5a36b8;
-  --school-craft: #855809;
-  --school-realms: #0c6e67;
-  --school-relics: #a8321b;
-  --school-wild: #2f6e3b;
+  --mat-pcb-trace: #2F7566;
+
+  /* School Accents (Light contrast-safe) */
+  --school-arcana: #5B3DC8;
+  --school-craft: #9A4C16;
+  --school-realms: #146C5C;
+  --school-relics: #B02741;
+  --school-wild: #256C36;
+  --school-lore: #50567A;
 }
 
 /* Lead Dark — Gunmetal, Brass & Hazard Orange */
+/* TOKEN_BLOCK:lead-dark */
 [data-theme="dark"],
 [data-theme="dark"][data-mode="lead"] {
-  --bg: #111417;
-  --surface: #181d21;
-  --surface-alt: #21282e;
-  --ink: #e9edf0;
-  --ink-muted: #9aa8b2;
-  --rule: #2d363e;
-  --rule-strong: #46535e;
+  --bg: #121518;
+  --surface: #1C2126;
+  --surface-alt: #252C33;
+  --ink: #E8E4DA;
+  --ink-muted: #9BA5AE;
+  --rule: #2F3840;
+  --rule-strong: #4A5661;
 
-  --wada-slate: #647b87;
-  --wada-antwerp: #56bdd8;
+  --wada-slate: #647B87;
+  --wada-antwerp: #56BDD8;
   --wada-antwerp-soft: rgba(86, 189, 216, 0.15);
-  --wada-ocher: #d6a642;
-  --wada-ocher-deep: #f0c45d;
-  --wada-ocher-soft: rgba(214, 166, 66, 0.16);
-  --wada-cossack: #64ad62;
-  --wada-cossack-soft: rgba(100, 173, 98, 0.16);
-  --wada-vermilion: #ff8447;
+  --wada-ocher: #D4A537;
+  --wada-ocher-deep: #F0C45D;
+  --wada-ocher-soft: rgba(212, 165, 55, 0.16);
+  --wada-cossack: #3F9A86;
+  --wada-cossack-soft: rgba(63, 154, 134, 0.16);
+  --wada-vermilion: #FF7A1A;
 
-  --brass: #d6a642;
-  --brass-soft: rgba(214, 166, 66, 0.16);
-  --brass-deep: #f0c45d;
-  --ley-violet: #a685ff;
-  --ley-cyan: #4fdcc7;
+  --brass: #D4A537;
+  --brass-soft: rgba(212, 165, 55, 0.16);
+  --brass-deep: #F0C45D;
+  --ley-violet: #A685FF;
+  --ley-cyan: #4FE3C1;
   --ley-soft: rgba(166, 133, 255, 0.16);
 
-  --mode-secondary: #5ec2a6;
-  --mode-secondary-soft: rgba(94, 194, 166, 0.14);
-  --mode-signal: #ff8447;
-  --mode-signal-soft: rgba(234, 107, 43, 0.16);
+  --mode-secondary: #3F9A86;
+  --mode-secondary-text: #56B8A2;
+  --mode-secondary-soft: rgba(63, 154, 134, 0.14);
+  --mode-signal: #FF7A1A;
+  --mode-signal-text: #FF8E3C;
+  --mode-signal-soft: rgba(255, 122, 26, 0.16);
 
-  --accent: #d6a642;
-  --accent-text: #f0c45d;
-  --accent-soft: rgba(214, 166, 66, 0.15);
-  --accent-border: rgba(214, 166, 66, 0.5);
-  --accent-contrast: #111417;
+  --metal: #8C969F;
+  --rarity-core: #D4A537;
 
-  --grid-line: rgba(154, 168, 178, 0.05);
-  --grid-major: rgba(214, 166, 66, 0.085);
+  --accent: #D4A537;
+  --accent-text: #E8BC52;
+  --accent-soft: rgba(212, 165, 55, 0.15);
+  --accent-border: rgba(212, 165, 55, 0.5);
+  --accent-contrast: #121518;
+
+  --grid-line: rgba(155, 165, 174, 0.05);
+  --grid-major: rgba(212, 165, 55, 0.085);
 
   --shadow-card:
     inset 0 1px 0 rgba(255, 255, 255, 0.04),
-    0 2px 0 #090b0d;
+    0 2px 0 #090B0D;
   --shadow-card-hover:
-    inset 0 1px 0 rgba(214, 166, 66, 0.12),
+    inset 0 1px 0 rgba(212, 165, 55, 0.12),
     0 12px 24px rgba(0, 0, 0, 0.36);
 
-  --graph-link: #d6a642;
-  --graph-highlight: #ff8447;
-  --graph-pulse: #f0c45d;
-  --graph-halo: #f0c45d;
-  --graph-ring: #181d21;
-  --graph-surface: #181d21;
-  --graph-dim: #2a323c;
+  --graph-link: #D4A537;
+  --graph-highlight: #FF7A1A;
+  --graph-pulse: #F0C45D;
+  --graph-halo: #F0C45D;
+  --graph-ring: #1C2126;
+  --graph-surface: #1C2126;
+  --graph-dim: #2B333B;
+  --graph-link-opacity: 0.28;
 
-  /* Card Materials — Dark Lead (Gunmetal, Hammered Brass & Machined Steel) */
-  --mat-brass-bg: linear-gradient(165deg, #211f1a 0%, #171b1e 72%);
-  --mat-brass-border: rgba(214, 166, 66, 0.62);
-  --mat-steel-bg: linear-gradient(180deg, #1b2126 0%, #15191d 100%);
-  --mat-steel-border: #3d4954;
-  --mat-parchment-bg: #1e2124;
-  --mat-parchment-border: #4a555e;
-  --mat-foil-a: rgba(214, 166, 66, 0.18);
-  --mat-foil-b: rgba(94, 194, 166, 0.15);
-  --mat-ghost-bg: rgba(24, 29, 33, 0.65);
-  --mat-gold-leaf: #e2b857;
-  --mat-pcb-bg: linear-gradient(180deg, #10241d 0%, #0b1914 100%);
-  --mat-pcb-trace: #3ea87e;
-  --school-arcana: #a685ff;
-  --school-craft: #d6a642;
-  --school-realms: #4fdcc7;
-  --school-relics: #ff8447;
-  --school-wild: #6ec477;
+  /* Dark Graph Category Colors */
+  --graph-cat-nether: #e96d34;
+  --graph-cat-end: #a858f4;
+  --graph-cat-magic: #8266f5;
+  --graph-cat-weapons: #d7a946;
+  --graph-cat-combat: #cc6851;
+  --graph-cat-bosses: #cc6851;
+  --graph-cat-create: #d7a147;
+  --graph-cat-automation: #ddaa41;
+  --graph-cat-mekanism: #2cc7f2;
+  --graph-cat-applied-energistics: #7551cc;
+  --graph-cat-refined-storage: #2cc7f2;
+  --graph-cat-transport: #ddaa41;
+  --graph-cat-biomes: #66b964;
+  --graph-cat-farming: #66b964;
+  --graph-cat-food: #cc6851;
+  --graph-cat-seasons: #66b964;
+  --graph-cat-structures: #f2ac2c;
+  --graph-cat-exploration: #2cc7f2;
+  --graph-cat-mobs: #cc6851;
+  --graph-cat-storage: #ddaa41;
+  --graph-cat-resources: #f2ac2c;
+  --graph-cat-building: #64a1b9;
+  --graph-cat-ftb: #2cc7f2;
+  --graph-cat-gameplay: #66b964;
+  --graph-cat-info: #2cc7f2;
+  --graph-cat-rendering: #52b1cc;
+  --graph-cat-client: #2cc7f2;
+  --graph-cat-performance: #66b964;
+  --graph-cat-stability: #64a1b9;
+  --graph-cat-libraries: #64a0b9;
+
+  /* Card Materials — Dark Lead */
+  --mat-brass-bg: linear-gradient(165deg, #24211A 0%, #191D21 72%);
+  --mat-brass-border: rgba(212, 165, 55, 0.62);
+  --mat-steel-bg: linear-gradient(180deg, #1E242A 0%, #161A1F 100%);
+  --mat-steel-border: #3E4A56;
+  --mat-slab-bg: linear-gradient(168deg, #1C1636 0%, #130F26 100%);
+  --mat-slab-border: #4F4582;
+  --mat-slab-groove: #0B0818;
+  --mat-ghost-bg: rgba(28, 33, 38, 0.68);
+  --mat-pcb-bg: linear-gradient(180deg, #12261F 0%, #0C1A15 100%);
+  --mat-pcb-trace: #3F9A86;
+
+  /* School Accents (Dark) */
+  --school-arcana: #A685FF;
+  --school-craft: #E08A4F;
+  --school-realms: #4FE3C1;
+  --school-relics: #EB6E82;
+  --school-wild: #7BD389;
+  --school-lore: #9AA0C8;
 }
 
-/* Leyline Light — Grimoire Vellum, Indigo Violet & Deep Teal */
+/* Leyline Light — Moonstone Vellum, Deep Violet & Teal */
+/* TOKEN_BLOCK:leyline-light */
 [data-mode="leyline"],
 [data-theme="light"][data-mode="leyline"] {
-  --bg: #f3efe6;
-  --surface: #faf7f0;
-  --surface-alt: #ebe5d8;
-  --ink: #1e192b;
-  --ink-muted: #554b68;
-  --rule: #d3cab9;
-  --rule-strong: #9d927e;
+  --bg: #F5F1E8;
+  --surface: #ECE6F4;
+  --surface-alt: #E1D9EC;
+  --ink: #241A45;
+  --ink-muted: #4C456B;
+  --rule: #CDC3DF;
+  --rule-strong: #8F84AD;
 
-  --accent: #5a36b8;
-  --accent-text: #48279e;
-  --accent-soft: rgba(90, 54, 184, 0.11);
-  --accent-border: rgba(90, 54, 184, 0.42);
-  --accent-contrast: #ffffff;
+  --accent: #5B3DC8;
+  --accent-text: #492DA8;
+  --accent-soft: rgba(91, 61, 200, 0.11);
+  --accent-border: rgba(91, 61, 200, 0.42);
+  --accent-contrast: #FFFFFF;
 
-  --mode-secondary: #0c6e67;
-  --mode-secondary-soft: rgba(12, 110, 103, 0.11);
-  --mode-signal: #805b09;
-  --mode-signal-soft: rgba(128, 91, 9, 0.11);
+  --mode-secondary: #1E8C78;
+  --mode-secondary-text: #146858;
+  --mode-secondary-soft: rgba(30, 140, 120, 0.11);
+  --mode-signal: #B8336F;
+  --mode-signal-text: #9B255B;
+  --mode-signal-soft: rgba(184, 51, 111, 0.11);
+
+  --metal: #7A7FA6;
+  --rarity-core: #A8781E;
 
   --font-mode-display: var(--font-ley-display);
   --display-transform: none;
@@ -226,11 +309,11 @@
   --radius-badge: 999px;
 
   --shadow-card:
-    0 1px 3px rgba(30, 25, 43, 0.06),
-    0 8px 24px -14px rgba(90, 54, 184, 0.18);
+    0 1px 3px rgba(36, 26, 69, 0.06),
+    0 8px 24px -14px rgba(91, 61, 200, 0.18);
   --shadow-card-hover:
-    0 4px 12px rgba(30, 25, 43, 0.08),
-    0 16px 32px -12px rgba(90, 54, 184, 0.24);
+    0 4px 12px rgba(36, 26, 69, 0.08),
+    0 16px 32px -12px rgba(91, 61, 200, 0.24);
 
   --section-pad: 80px;
   --motion-fast: 200ms;
@@ -238,88 +321,90 @@
   --motion-slow: 620ms;
   --ease-mode: cubic-bezier(0.22, 1, 0.36, 1);
 
-  --graph-link: #48279e;
-  --graph-highlight: #0c6e67;
-  --graph-pulse: #5a36b8;
-  --graph-halo: #1e192b;
-  --graph-ring: #faf7f0;
-  --graph-surface: #faf7f0;
-  --graph-dim: #d3cab9;
+  --graph-link: #5B3DC8;
+  --graph-highlight: #1E8C78;
+  --graph-pulse: #B8336F;
+  --graph-halo: #241A45;
+  --graph-ring: #ECE6F4;
+  --graph-surface: #ECE6F4;
+  --graph-dim: #CDC3DF;
+  --graph-link-opacity: 0.34;
 
-  /* Card Materials — Light Leylines (Illuminated Vellum & Gilded Foil) */
-  --mat-brass-bg: linear-gradient(160deg, #fffdf7 0%, #f1ead8 100%);
-  --mat-brass-border: rgba(128, 91, 9, 0.55);
-  --mat-steel-bg: linear-gradient(180deg, #f4efe4 0%, #e7dfd0 100%);
-  --mat-steel-border: #9d927e;
-  --mat-parchment-bg: linear-gradient(180deg, #f7f1e3 0%, #ece3cf 100%);
-  --mat-parchment-border: #b8aa8f;
-  --mat-foil-a: rgba(90, 54, 184, 0.18);
-  --mat-foil-b: rgba(12, 110, 103, 0.16);
-  --mat-ghost-bg: rgba(250, 247, 240, 0.72);
-  --mat-gold-leaf: #9c7212;
-  --mat-pcb-bg: linear-gradient(180deg, #e5e8df 0%, #d8ded1 100%);
-  --mat-pcb-trace: #2b6650;
-  --school-arcana: #5a36b8;
-  --school-craft: #8b5d0b;
-  --school-realms: #0c6e67;
-  --school-relics: #a83c1e;
-  --school-wild: #2c6d42;
+  /* Light Leylines Runestone Slabs (Moonstone & Pale Vellum-Stone) */
+  --mat-slab-bg: linear-gradient(168deg, #F8F4EC 0%, #E7DFF1 100%);
+  --mat-slab-border: #8F84AD;
+  --mat-slab-groove: #C9BEDB;
+  --mat-ghost-bg: rgba(236, 230, 244, 0.72);
+  --mat-foil-a: rgba(91, 61, 200, 0.16);
+  --mat-foil-b: rgba(30, 140, 120, 0.14);
+
+  /* School Accents (AA on #ECE6F4 / #F5F1E8) */
+  --school-arcana: #5B3DC8;
+  --school-craft: #9A4C16;
+  --school-realms: #146C5C;
+  --school-relics: #B02741;
+  --school-wild: #256C36;
+  --school-lore: #50567A;
 }
 
-/* Leyline Dark — Deep Indigo, Violet, Aurora Teal & Pale Gold */
+/* Leyline Dark — Obsidian Indigo, Violet, Aurora Teal & Moonlight Silver */
+/* TOKEN_BLOCK:leyline-dark */
 [data-theme="dark"][data-mode="leyline"] {
-  --bg: #0c0b18;
-  --surface: #141226;
-  --surface-alt: #1d1a36;
-  --ink: #eeeaf8;
-  --ink-muted: #a8a0c8;
-  --rule: #2d2850;
-  --rule-strong: #4a427a;
+  --bg: #0E0A1C;
+  --surface: #181230;
+  --surface-alt: #221B42;
+  --ink: #ECE8FF;
+  --ink-muted: #A9A6C8;
+  --rule: #312958;
+  --rule-strong: #4F4582;
 
-  --accent: #a685ff;
-  --accent-text: #cbb5ff;
+  --accent: #A685FF;
+  --accent-text: #C4AEFF;
   --accent-soft: rgba(166, 133, 255, 0.16);
   --accent-border: rgba(166, 133, 255, 0.45);
-  --accent-contrast: #0c0b18;
+  --accent-contrast: #0E0A1C;
 
-  --mode-secondary: #4fdcc7;
-  --mode-secondary-soft: rgba(79, 220, 199, 0.14);
-  --mode-signal: #e7c774;
-  --mode-signal-soft: rgba(231, 199, 116, 0.14);
+  --mode-secondary: #4FE3C1;
+  --mode-secondary-text: #65EBCB;
+  --mode-secondary-soft: rgba(79, 227, 193, 0.14);
+  --mode-signal: #FF7AB6;
+  --mode-signal-text: #FF94C4;
+  --mode-signal-soft: rgba(255, 122, 182, 0.15);
+
+  --metal: #C9CCE6;
+  --rarity-core: #F2C46D;
 
   --shadow-card:
     0 0 0 1px rgba(166, 133, 255, 0.08),
     0 12px 30px -14px rgba(166, 133, 255, 0.3);
   --shadow-card-hover:
     0 0 0 1px rgba(166, 133, 255, 0.22),
-    0 18px 36px -12px rgba(79, 220, 199, 0.25);
+    0 18px 36px -12px rgba(79, 227, 193, 0.25);
 
-  --graph-link: #a685ff;
-  --graph-highlight: #4fdcc7;
-  --graph-pulse: #e7c774;
-  --graph-halo: #e7c774;
-  --graph-ring: #141226;
-  --graph-surface: #141226;
-  --graph-dim: #2d2850;
+  --graph-link: #A685FF;
+  --graph-highlight: #4FE3C1;
+  --graph-pulse: #FF7AB6;
+  --graph-halo: #C9CCE6;
+  --graph-ring: #181230;
+  --graph-surface: #181230;
+  --graph-dim: #312958;
+  --graph-link-opacity: 0.28;
 
-  /* Card Materials — Dark Leylines (Obsidian Grimoire, Indigo Vellum & Iridescent Foil) */
-  --mat-brass-bg: linear-gradient(160deg, #1b1734 0%, #131124 72%);
-  --mat-brass-border: rgba(231, 199, 116, 0.55);
-  --mat-steel-bg: linear-gradient(180deg, #18152d 0%, #121022 100%);
-  --mat-steel-border: #4a427a;
-  --mat-parchment-bg: linear-gradient(180deg, #1a172b 0%, #151223 100%);
-  --mat-parchment-border: rgba(231, 199, 116, 0.32);
-  --mat-foil-a: rgba(166, 133, 255, 0.24);
-  --mat-foil-b: rgba(79, 220, 199, 0.2);
-  --mat-ghost-bg: rgba(20, 18, 38, 0.62);
-  --mat-gold-leaf: #e7c774;
-  --mat-pcb-bg: linear-gradient(180deg, #122126 0%, #0d171c 100%);
-  --mat-pcb-trace: #4fdcc7;
-  --school-arcana: #b191ff;
-  --school-craft: #e7c774;
-  --school-realms: #4fdcc7;
-  --school-relics: #ff8e62;
-  --school-wild: #73d68b;
+  /* Dark Leylines Runestone Slabs (Obsidian & Basalt) */
+  --mat-slab-bg: linear-gradient(168deg, #1E173B 0%, #120D24 100%);
+  --mat-slab-border: #4A407A;
+  --mat-slab-groove: #090612;
+  --mat-ghost-bg: rgba(24, 18, 48, 0.62);
+  --mat-foil-a: rgba(166, 133, 255, 0.22);
+  --mat-foil-b: rgba(79, 227, 193, 0.18);
+
+  /* School Accents */
+  --school-arcana: #A685FF;
+  --school-craft: #E08A4F;
+  --school-realms: #4FE3C1;
+  --school-relics: #E0566B;
+  --school-wild: #7BD389;
+  --school-lore: #9AA0C8;
 }
 
 @theme inline {
@@ -346,9 +431,13 @@
   --color-ley-cyan: var(--ley-cyan);
   --color-ley-soft: var(--ley-soft);
   --color-mode-secondary: var(--mode-secondary);
+  --color-mode-secondary-text: var(--mode-secondary-text);
   --color-mode-secondary-soft: var(--mode-secondary-soft);
   --color-mode-signal: var(--mode-signal);
+  --color-mode-signal-text: var(--mode-signal-text);
   --color-mode-signal-soft: var(--mode-signal-soft);
+  --color-metal: var(--metal);
+  --color-rarity-core: var(--rarity-core);
   --color-accent: var(--accent);
   --color-accent-text: var(--accent-text);
   --color-accent-soft: var(--accent-soft);
@@ -359,6 +448,7 @@
   --font-lead-display: var(--font-lead-display);
   --font-ley-display: var(--font-ley-display);
   --font-mono: var(--font-plex-mono);
+  --font-sga: var(--font-sga), monospace;
 }
 
 @layer base {
@@ -403,6 +493,10 @@ html[data-mode="leyline"] body {
 
 .font-display {
   font-family: var(--font-mode-display), ui-sans-serif, Georgia, serif;
+}
+
+.font-sga {
+  font-family: "SGA-Subset", var(--font-plex-mono), monospace;
 }
 
 /* Mode-aware geometry & card helpers */
@@ -452,24 +546,24 @@ html[data-mode="leyline"] body {
 /* Hero graph pane world-reactive backdrop */
 .hero-graph-stage {
   background-color: var(--surface);
-  background-image: radial-gradient(circle at 54% 50%, rgba(17, 30, 38, 0.03), transparent 70%);
+  background-image: radial-gradient(circle at 54% 50%, rgba(27, 38, 51, 0.03), transparent 70%);
 }
 
 [data-theme="dark"]:not([data-mode="leyline"]) .hero-graph-stage {
-  background-color: rgba(17, 20, 23, 0.66);
+  background-color: rgba(18, 21, 24, 0.72);
   background-image:
-    radial-gradient(circle at 54% 50%, rgba(214, 166, 66, 0.14), transparent 68%),
-    linear-gradient(to right, rgba(214, 166, 66, 0.06) 1px, transparent 1px),
-    linear-gradient(to bottom, rgba(214, 166, 66, 0.06) 1px, transparent 1px);
+    radial-gradient(circle at 54% 50%, rgba(212, 165, 55, 0.14), transparent 68%),
+    linear-gradient(to right, rgba(212, 165, 55, 0.06) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(212, 165, 55, 0.06) 1px, transparent 1px);
   background-size: 100% 100%, 24px 24px, 24px 24px;
 }
 
 [data-theme="dark"][data-mode="leyline"] .hero-graph-stage {
-  background-color: rgba(12, 11, 24, 0.7);
+  background-color: rgba(14, 10, 28, 0.72);
   background-image: radial-gradient(
     circle at 54% 48%,
     rgba(166, 133, 255, 0.2),
-    rgba(79, 220, 199, 0.08) 44%,
+    rgba(79, 227, 193, 0.08) 44%,
     transparent 74%
   );
 }
@@ -483,7 +577,7 @@ html[data-mode="leyline"] body {
 .inv-slot-icon {
   border-radius: var(--radius-control);
   box-shadow:
-    inset 2px 2px 0 rgba(17, 30, 38, 0.14),
+    inset 2px 2px 0 rgba(27, 38, 51, 0.14),
     inset -1px -1px 0 rgba(255, 255, 255, 0.4);
 }
 
@@ -493,7 +587,7 @@ html[data-mode="leyline"] body {
     inset -1px -1px 0 rgba(255, 255, 255, 0.08);
 }
 
-/* Minecraft-style obsidian hover tooltip (100% opaque background + purple gradient border) */
+/* Minecraft-style obsidian hover tooltip (Leylines purple border; Lead amber terminal readout) */
 .mc-tooltip {
   background:
     linear-gradient(#100010, #100010) padding-box,
@@ -504,6 +598,190 @@ html[data-mode="leyline"] body {
   box-shadow:
     0 0 0 2px #100010,
     0 14px 32px rgba(0, 0, 0, 0.58);
+}
+
+.mc-tooltip-accent {
+  color: #ffe082;
+}
+
+html:not([data-mode="leyline"]) .mc-tooltip,
+[data-mode="lead"] .mc-tooltip {
+  background:
+    repeating-linear-gradient(
+      to bottom,
+      rgba(212, 165, 55, 0.04) 0px,
+      rgba(212, 165, 55, 0.04) 2px,
+      transparent 3px,
+      transparent 5px
+    ),
+    linear-gradient(#0c0f12, #12161b) padding-box;
+  background-color: #0e1216;
+  color: #f0c45d;
+  border: 1.5px solid #d4a537;
+  box-shadow:
+    0 0 0 1px #090b0d,
+    inset 0 1px 0 rgba(212, 165, 55, 0.25),
+    0 14px 30px rgba(0, 0, 0, 0.62);
+}
+
+html:not([data-mode="leyline"]) .mc-tooltip .mc-tooltip-accent,
+[data-mode="lead"] .mc-tooltip .mc-tooltip-accent {
+  color: #ff9c54;
+}
+
+/* Custom themed scrollbar */
+.ll-scrollbar {
+  scrollbar-width: thin;
+  scrollbar-color: var(--rule-strong) transparent;
+}
+
+.ll-scrollbar::-webkit-scrollbar {
+  width: 7px;
+  height: 7px;
+}
+
+.ll-scrollbar::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.ll-scrollbar::-webkit-scrollbar-thumb {
+  background-color: var(--rule-strong);
+  border-radius: var(--radius-control);
+}
+
+.ll-scrollbar::-webkit-scrollbar-thumb:hover {
+  background-color: var(--accent);
+}
+
+/* Content-visibility rendering optimization for off-screen sections and cards */
+.cv-section {
+  content-visibility: auto;
+  contain-intrinsic-size: auto 520px;
+}
+
+.cv-card {
+  content-visibility: auto;
+  contain-intrinsic-size: auto 260px;
+}
+
+/* Progressive CSS scroll reveal where animation-timeline: view() is supported */
+@supports (animation-timeline: view()) {
+  @keyframes ll-scroll-fade {
+    from {
+      opacity: 0.72;
+      transform: translateY(14px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+
+  .scroll-reveal-view {
+    animation: ll-scroll-fade linear both;
+    animation-timeline: view();
+    animation-range: entry 0% cover 22%;
+  }
+}
+
+/* Runestone Conduit slab surface + grain overlay */
+.runestone-slab {
+  background: var(--mat-slab-bg);
+  border-color: var(--mat-slab-border);
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.12),
+    inset 0 -2px 6px rgba(0, 0, 0, 0.22),
+    var(--shadow-card);
+}
+
+[data-theme="light"] .runestone-slab {
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.75),
+    inset 0 -2px 6px rgba(36, 26, 69, 0.08),
+    var(--shadow-card);
+}
+
+.runestone-grain {
+  background-image: url("/textures/stone-grain.png");
+  background-repeat: repeat;
+  background-size: 128px 128px;
+}
+
+/* View Transitions API — Mode Switch Transitions */
+@keyframes vt-iris-in {
+  from {
+    clip-path: circle(0px at var(--vt-x, 78%) var(--vt-y, 44px));
+  }
+  to {
+    clip-path: circle(var(--vt-r, 150vmax) at var(--vt-x, 78%) var(--vt-y, 44px));
+  }
+}
+
+@keyframes vt-forge-open {
+  0% {
+    clip-path: inset(50% 0 50% 0);
+  }
+  38% {
+    clip-path: inset(50% 0 50% 0);
+  }
+  82% {
+    clip-path: inset(0 0 0 0);
+  }
+  100% {
+    clip-path: inset(0 0 0 0);
+  }
+}
+
+@keyframes vt-fade-in {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+html[data-vt-dir]::view-transition-old(root),
+html[data-vt-dir]::view-transition-new(root) {
+  animation-duration: 780ms;
+  animation-fill-mode: both;
+  mix-blend-mode: normal;
+}
+
+html[data-vt-dir="to-leyline"]::view-transition-old(root) {
+  animation: none;
+  z-index: 1;
+}
+
+html[data-vt-dir="to-leyline"]::view-transition-new(root) {
+  animation-name: vt-iris-in;
+  animation-duration: 820ms;
+  animation-timing-function: cubic-bezier(0.22, 1, 0.36, 1);
+  z-index: 2;
+}
+
+html[data-vt-dir="to-lead"]::view-transition-old(root) {
+  animation: none;
+  z-index: 1;
+}
+
+html[data-vt-dir="to-lead"]::view-transition-new(root) {
+  animation-name: vt-forge-open;
+  animation-duration: 780ms;
+  animation-timing-function: cubic-bezier(0.2, 0.9, 0.2, 1);
+  z-index: 2;
+}
+
+html[data-vt-dir="reduced"]::view-transition-old(root) {
+  animation: none;
+  z-index: 1;
+}
+
+html[data-vt-dir="reduced"]::view-transition-new(root) {
+  animation-name: vt-fade-in;
+  animation-duration: 150ms;
+  animation-timing-function: linear;
+  z-index: 2;
 }
 
 /* Reality Collision easter egg pulse */
@@ -528,7 +806,7 @@ html[data-collision="true"] body {
   animation: graph-trace-pulse 1.1s linear infinite;
 }
 
-/* Signature Card & Pass-3 Effects */
+/* Signature Card & Quiz 3D Flip Effects */
 @keyframes brass-glint {
   0% { transform: translateX(-140%) skewX(-18deg); opacity: 0; }
   30% { opacity: 0.7; }
@@ -590,20 +868,20 @@ html[data-collision="true"] body {
     to bottom,
     transparent 0px,
     transparent 3px,
-    rgba(214, 166, 66, 0.045) 4px
+    rgba(212, 165, 55, 0.045) 4px
   );
 }
 
-/* Fused Easter Egg (7x emblem clicks): blend brass schematics + leyline luminescence */
+/* Fused Easter Egg (7x emblem clicks) */
 html[data-fused="true"] {
-  --mode-secondary: #4fdcc7;
-  --accent-border: rgba(79, 220, 199, 0.52);
+  --mode-secondary: #4FE3C1;
+  --accent-border: rgba(79, 227, 193, 0.52);
 }
 
 html[data-fused="true"] .mode-card {
   box-shadow:
-    inset 0 1px 0 rgba(214, 166, 66, 0.16),
-    0 0 18px -6px rgba(79, 220, 199, 0.25);
+    inset 0 1px 0 rgba(212, 165, 55, 0.16),
+    0 0 18px -6px rgba(79, 227, 193, 0.25);
 }
 
 /* Reduced motion enforcement */

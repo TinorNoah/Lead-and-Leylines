@@ -2,17 +2,14 @@
 
 import { useMemo, useState } from "react";
 
-import { getGraphNodeHex } from "@/lib/categoryThemes";
 import { getDependencyChain, type LeylineGraph } from "@/lib/dependencies";
 import { displayName } from "@/lib/format";
-import { readGraphTokens } from "@/lib/graphTokens";
-import { useReducedMotionPreference, type DualityMode, type SiteTheme } from "@/lib/preferences";
+import { useReducedMotionPreference, type DualityMode } from "@/lib/preferences";
 import type { EnrichedMod } from "@/lib/types";
 
 type Props = {
   graph: LeylineGraph;
   mode: DualityMode;
-  siteTheme?: SiteTheme;
   onSelectMod: (mod: EnrichedMod) => void;
   onHoverMod?: (mod: EnrichedMod | null) => void;
   highlightedId?: string | null;
@@ -60,7 +57,6 @@ function buildConstellationPath(
 export function LeylineGraph2D({
   graph,
   mode,
-  siteTheme = "dark",
   onSelectMod,
   onHoverMod,
   highlightedId = null,
@@ -169,13 +165,12 @@ export function LeylineGraph2D({
     [activeId, graph],
   );
 
-  const tokens = useMemo(() => readGraphTokens(mode, siteTheme), [mode, siteTheme]);
-  const isLight = siteTheme === "light";
-  const linkBaseColor = tokens.link;
-  const highlightColor = tokens.highlight;
-  const pulseColor = tokens.pulse;
-  const accentRing = tokens.halo;
-  const strokeRing = tokens.ring;
+  // Every color is a CSS custom property so SSR and client HTML match across all themes.
+  const linkBaseColor = "var(--graph-link)";
+  const highlightColor = "var(--graph-highlight)";
+  const pulseColor = "var(--graph-pulse)";
+  const accentRing = "var(--graph-halo)";
+  const strokeRing = "var(--graph-ring)";
 
   return (
     <svg
@@ -198,7 +193,7 @@ export function LeylineGraph2D({
               fill="none"
               stroke={highlighted ? highlightColor : linkBaseColor}
               strokeWidth={highlighted ? 1.85 : isLead ? 1.0 : 0.95}
-              strokeOpacity={dimmed ? 0.08 : highlighted ? 0.92 : isLight ? 0.34 : 0.28}
+              strokeOpacity={dimmed ? 0.08 : highlighted ? 0.92 : "var(--graph-link-opacity)"}
             />
             {highlighted && !reducedMotion ? (
               <path
@@ -228,9 +223,9 @@ export function LeylineGraph2D({
         const inChain = activeChain?.nodeIds.has(node.id) ?? false;
         const dimmed = Boolean(activeChain) && !inChain;
         const isHub = node.downstreamCount >= 3 || node.degree >= 5;
-        const catHex = getGraphNodeHex(node.mod.category, mode, siteTheme);
+        const catVar = `var(--graph-cat-${node.mod.category}, var(--accent))`;
         const radius = isHovered ? round2(r + 2) : r;
-        const fill = inChain ? highlightColor : catHex;
+        const fill = inChain ? highlightColor : catVar;
         const fillOpacity = dimmed ? 0.16 : isHovered ? 1 : isHub ? 0.98 : 0.88;
         const stroke = inChain ? strokeRing : isHub ? accentRing : strokeRing;
 
@@ -287,7 +282,6 @@ export function LeylineGraph2D({
                   fillOpacity={fillOpacity}
                   stroke={stroke}
                   strokeWidth={inChain ? 1.4 : isHub ? 1.5 : 0.7}
-                  className={!isLead && !reducedMotion && !activeChain ? "animate-pulse" : undefined}
                 />
               </>
             )}

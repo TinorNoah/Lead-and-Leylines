@@ -210,7 +210,7 @@ export function BrandWordmark({ text = "Lead & Leylines", className }: Props) {
                     <span
                       className={cn(
                         "flex h-[1.22em] items-center justify-center leading-none",
-                        isAmp ? "text-mode-secondary" : "text-accent-text",
+                        isAmp ? "text-mode-secondary-text" : "text-accent-text",
                       )}
                     >
                       {ch}
@@ -236,7 +236,7 @@ export function BrandWordmark({ text = "Lead & Leylines", className }: Props) {
                     "inline-block will-change-transform transition-[color,filter] duration-300",
                     hovered
                       ? isAmp
-                        ? "text-mode-signal drop-shadow-[0_0_8px_var(--mode-signal-soft)]"
+                        ? "text-mode-signal-text drop-shadow-[0_0_8px_var(--mode-signal-soft)]"
                         : "text-accent-text drop-shadow-[0_0_8px_var(--accent-soft)]"
                       : isAmp
                         ? "text-accent-text"

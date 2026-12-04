@@ -110,7 +110,6 @@ export function ExploreModsSection({
               <LeylineGraph2D
                 graph={graph}
                 mode={mode}
-                siteTheme={siteTheme}
                 onSelectMod={(mod) => {
                   router.push(`/mods?mod=${encodeURIComponent(mod.file)}`);
                 }}

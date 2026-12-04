@@ -92,7 +92,7 @@ export function ProgressionSection({
                           {stage.tiers}
                         </span>
                         {stage.spoiler ? (
-                          <span className="inline-flex items-center gap-1 text-mode-signal">
+                          <span className="inline-flex items-center gap-1 text-mode-signal-text">
                             <Lock className="h-3 w-3" aria-hidden="true" />
                             <span>Classified</span>
                           </span>
@@ -213,7 +213,7 @@ export function ProgressionSection({
                       </span>
                       <span className="text-muted">{stage.actLabel}</span>
                       {stage.spoiler ? (
-                        <span className="inline-flex items-center gap-1 text-mode-signal">
+                        <span className="inline-flex items-center gap-1 text-mode-signal-text">
                           <Lock className="h-3 w-3" aria-hidden="true" />
                           <span>Veiled</span>
                         </span>
