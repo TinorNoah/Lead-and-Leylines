@@ -1,6 +1,5 @@
 "use client";
 
-import { animate, spring, stagger, waapi } from "animejs";
 import { Monitor } from "lucide-react";
 import { memo, useCallback, useEffect, useMemo, useRef, useState } from "react";
 
@@ -8,6 +7,7 @@ import type { CardProps } from "@/components/cards/types";
 import { ModIcon } from "@/components/ModIcon";
 import { MiniSchoolCrystal, RunestoneConduitSvg } from "@/components/RunestoneConduitSvg";
 import { getModDescription } from "@/content/modDescriptions";
+import { loadAnime } from "@/lib/anime";
 import { displayName } from "@/lib/format";
 import { schoolTokenVar } from "@/lib/modMeta";
 import { useReducedMotionPreference } from "@/lib/preferences";
@@ -73,7 +73,10 @@ export const RunestoneConduitCard = memo(function RunestoneConduitCard({
     touchOriginRef.current = null;
   }, []);
 
+  const hoverTokenRef = useRef(0);
+
   const stopAnims = useCallback(() => {
+    hoverTokenRef.current += 1;
     for (const a of animsRef.current) a.pause();
     animsRef.current = [];
     for (const w of waapiAnimsRef.current) w.cancel();
@@ -122,76 +125,9 @@ export const RunestoneConduitCard = memo(function RunestoneConduitCard({
     if (!card) return;
 
     stopAnims();
+    const token = hoverTokenRef.current;
 
-    // 1. Mana floods grooves from edge ports toward the crystal (~500ms staggered)
-    const flows = Array.from(card.querySelectorAll<SVGPathElement>("[data-conduit-flow]"));
-    const glows = Array.from(card.querySelectorAll<SVGPathElement>("[data-conduit-glow]"));
-    for (const p of [...flows, ...glows]) {
-      const len = Number(p.dataset.len ?? "140");
-      p.style.strokeDashoffset = String(len);
-      p.style.willChange = "stroke-dashoffset, opacity";
-    }
-    if (flows.length > 0) {
-      animsRef.current.push(
-        animate(flows, {
-          strokeDashoffset: 0,
-          opacity: isLibrary ? [0, 0.7] : [0, 0.98],
-          duration: 500,
-          delay: stagger(60),
-          ease: "outCubic",
-        }),
-      );
-    }
-    if (glows.length > 0) {
-      animsRef.current.push(
-        animate(glows, {
-          strokeDashoffset: 0,
-          opacity: isLibrary ? [0, 0.16] : [0, 0.3],
-          duration: 520,
-          delay: stagger(60),
-          ease: "outCubic",
-        }),
-      );
-    }
-
-    // 2. Crystal ignites off main thread via WAAPI
-    if (crystalRef.current) {
-      crystalRef.current.style.willChange = "transform";
-      waapiAnimsRef.current.push(
-        waapi.animate(crystalRef.current, {
-          scale: [1, 1.07, 1.03],
-          duration: 380,
-          ease: "out(3)",
-        }),
-      );
-    }
-
-    // 3. Three small runes orbit the crystal gently
-    const orbit = card.querySelector<SVGGElement>("[data-orbit-ring]");
-    if (orbit) {
-      orbit.style.willChange = "transform";
-      orbitRef.current = animate(orbit, {
-        rotate: [0, 360],
-        duration: 5200,
-        ease: "linear",
-        loop: true,
-      });
-    }
-
-    // 4. Mana phials swell with a soft spring
-    const phials = Array.from(card.querySelectorAll<HTMLElement>("[data-phial-fill]"));
-    if (phials.length > 0) {
-      for (const ph of phials) ph.style.willChange = "transform";
-      animsRef.current.push(
-        animate(phials, {
-          scaleY: [0.35, 1],
-          delay: stagger(45),
-          ease: spring({ stiffness: 220, damping: 16 }),
-        }),
-      );
-    }
-
-    // 5. SGA incantation decodes letter by letter into readable Latin
+    // 5. SGA incantation decodes letter by letter into readable Latin immediately on hover
     let step = 0;
     setDecodedCount(0);
     decodeTimerRef.current = window.setInterval(() => {
@@ -202,6 +138,78 @@ export const RunestoneConduitCard = memo(function RunestoneConduitCard({
         decodeTimerRef.current = null;
       }
     }, Math.max(18, Math.round(320 / Math.max(1, incantationChars.length))));
+
+    void loadAnime().then(({ animate, spring, stagger, waapi }) => {
+      if (hoverTokenRef.current !== token || !card.isConnected) return;
+
+      // 1. Mana floods grooves from edge ports toward the crystal (~500ms staggered)
+      const flows = Array.from(card.querySelectorAll<SVGPathElement>("[data-conduit-flow]"));
+      const glows = Array.from(card.querySelectorAll<SVGPathElement>("[data-conduit-glow]"));
+      for (const p of [...flows, ...glows]) {
+        const len = Number(p.dataset.len ?? "140");
+        p.style.strokeDashoffset = String(len);
+        p.style.willChange = "stroke-dashoffset, opacity";
+      }
+      if (flows.length > 0) {
+        animsRef.current.push(
+          animate(flows, {
+            strokeDashoffset: 0,
+            opacity: isLibrary ? [0, 0.7] : [0, 0.98],
+            duration: 500,
+            delay: stagger(60),
+            ease: "outCubic",
+          }),
+        );
+      }
+      if (glows.length > 0) {
+        animsRef.current.push(
+          animate(glows, {
+            strokeDashoffset: 0,
+            opacity: isLibrary ? [0, 0.16] : [0, 0.3],
+            duration: 520,
+            delay: stagger(60),
+            ease: "outCubic",
+          }),
+        );
+      }
+
+      // 2. Crystal ignites off main thread via WAAPI
+      if (crystalRef.current) {
+        crystalRef.current.style.willChange = "transform";
+        waapiAnimsRef.current.push(
+          waapi.animate(crystalRef.current, {
+            scale: [1, 1.07, 1.03],
+            duration: 380,
+            ease: "out(3)",
+          }),
+        );
+      }
+
+      // 3. Three small runes orbit the crystal gently
+      const orbit = card.querySelector<SVGGElement>("[data-orbit-ring]");
+      if (orbit) {
+        orbit.style.willChange = "transform";
+        orbitRef.current = animate(orbit, {
+          rotate: [0, 360],
+          duration: 5200,
+          ease: "linear",
+          loop: true,
+        });
+      }
+
+      // 4. Mana phials swell with a soft spring
+      const phials = Array.from(card.querySelectorAll<HTMLElement>("[data-phial-fill]"));
+      if (phials.length > 0) {
+        for (const ph of phials) ph.style.willChange = "transform";
+        animsRef.current.push(
+          animate(phials, {
+            scaleY: [0.35, 1],
+            delay: stagger(45),
+            ease: spring({ stiffness: 220, damping: 16 }),
+          }),
+        );
+      }
+    });
   }, [incantationChars.length, isLibrary, reducedMotion, stopAnims]);
 
   useEffect(() => {

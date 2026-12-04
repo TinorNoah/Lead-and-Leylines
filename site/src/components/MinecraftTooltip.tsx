@@ -1,14 +1,16 @@
 "use client";
 
-import {
-  computePosition,
-  flip,
-  offset,
-  shift,
-  type VirtualElement,
-} from "@floating-ui/dom";
+import type { VirtualElement } from "@floating-ui/dom";
 import { useCallback, useEffect, useLayoutEffect, useRef, useState } from "react";
 import { createPortal } from "react-dom";
+
+let floatingUiPromise: Promise<typeof import("@floating-ui/dom")> | null = null;
+function loadFloatingUi() {
+  if (!floatingUiPromise) {
+    floatingUiPromise = import("@floating-ui/dom");
+  }
+  return floatingUiPromise;
+}
 
 import type { HoverTriggerKind } from "@/components/cards/types";
 import type { EnrichedMod } from "@/lib/types";
@@ -143,6 +145,9 @@ export function MinecraftTooltip({
             },
           }
         : anchor.el;
+
+      const { computePosition, offset, flip, shift } = await loadFloatingUi();
+      if (disposed || !anchor.el.isConnected) return;
 
       const result = await computePosition(reference, tip, {
         strategy: "fixed",

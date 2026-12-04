@@ -3,14 +3,14 @@
 import { Eye, EyeOff, Lock, ShieldAlert } from "lucide-react";
 import { useState } from "react";
 
-import type { ModeCopy } from "@/content/modes";
+import type { ModeHomeCopy } from "@/content/homeModes";
 import { PROGRESSION_STAGES } from "@/content/packStory";
 import type { DualityMode } from "@/lib/preferences";
 import { cn } from "@/lib/utils";
 
 type Props = {
   mode: DualityMode;
-  copy: ModeCopy["home"]["progression"];
+  copy: ModeHomeCopy["progression"];
   showSpoilers?: boolean;
   onToggleSpoilers?: () => void;
 };

@@ -1,7 +1,6 @@
 "use client";
 
 import * as DialogPrimitive from "@radix-ui/react-dialog";
-import { animate } from "animejs";
 import { Check, ChevronLeft, ChevronRight, Copy, Cpu, ExternalLink, GitBranch, Monitor, Sparkles, X } from "lucide-react";
 import { useEffect, useLayoutEffect, useMemo, useRef, useState } from "react";
 
@@ -10,9 +9,9 @@ import { ModIcon } from "@/components/ModIcon";
 import { getCrystalClipPath, RunestoneConduitSvg } from "@/components/RunestoneConduitSvg";
 import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
-import { ScrollArea } from "@/components/ui/scroll-area";
 import { getModDescription } from "@/content/modDescriptions";
 import { getModeContent } from "@/content/modes";
+import { loadAnime } from "@/lib/anime";
 import { displayName, sideLabel } from "@/lib/format";
 import { buildModCardMetaMap, schoolTokenVar, type ModCardMeta } from "@/lib/modMeta";
 import { useModePreference, useReducedMotionPreference, type DualityMode } from "@/lib/preferences";
@@ -119,41 +118,46 @@ export function ModDetailDrawer({
     if (!open || !mod || reducedMotion) return;
     const panel = panelRef.current;
     const flyer = flyerRef.current;
+    let cancelled = false;
     const cleanups: Array<() => void> = [];
 
-    if (panel) {
-      const a = animate(panel, {
-        translateX: [40, 0],
-        opacity: [0.6, 1],
-        duration: mode === "lead" ? 210 : 320,
-        ease: mode === "lead" ? "outQuad" : "outCubic",
-      });
-      cleanups.push(() => a.pause());
-    }
+    void loadAnime().then(({ animate }) => {
+      if (cancelled) return;
+      if (panel && panel.isConnected) {
+        const a = animate(panel, {
+          translateX: [40, 0],
+          opacity: [0.6, 1],
+          duration: mode === "lead" ? 210 : 320,
+          ease: mode === "lead" ? "outQuad" : "outCubic",
+        });
+        cleanups.push(() => a.pause());
+      }
 
-    if (flyer && originRect) {
-      const destRect = crystalDestRef.current?.getBoundingClientRect();
-      const targetX = destRect
-        ? destRect.left + destRect.width / 2 - (originRect.left + originRect.width / 2)
-        : window.innerWidth - (mode === "leyline" ? 540 : 420) - originRect.left;
-      const targetY = destRect
-        ? destRect.top + destRect.height / 2 - (originRect.top + originRect.height / 2)
-        : 185 - originRect.top;
+      if (flyer && flyer.isConnected && originRect) {
+        const destRect = crystalDestRef.current?.getBoundingClientRect();
+        const targetX = destRect
+          ? destRect.left + destRect.width / 2 - (originRect.left + originRect.width / 2)
+          : window.innerWidth - (mode === "leyline" ? 540 : 420) - originRect.left;
+        const targetY = destRect
+          ? destRect.top + destRect.height / 2 - (originRect.top + originRect.height / 2)
+          : 185 - originRect.top;
 
-      flyer.style.opacity = "0.96";
-      flyer.style.transform = "translate(0px, 0px) scale(1)";
-      const f = animate(flyer, {
-        translateX: [0, targetX],
-        translateY: [0, targetY],
-        scale: [1, 1.15, 0.92],
-        opacity: [0.96, 0.96, 0],
-        duration: mode === "leyline" ? 380 : 240,
-        ease: "outCubic",
-      });
-      cleanups.push(() => f.pause());
-    }
+        flyer.style.opacity = "0.96";
+        flyer.style.transform = "translate(0px, 0px) scale(1)";
+        const f = animate(flyer, {
+          translateX: [0, targetX],
+          translateY: [0, targetY],
+          scale: [1, 1.15, 0.92],
+          opacity: [0.96, 0.96, 0],
+          duration: mode === "leyline" ? 380 : 240,
+          ease: "outCubic",
+        });
+        cleanups.push(() => f.pause());
+      }
+    });
 
     return () => {
+      cancelled = true;
       for (const fn of cleanups) fn();
     };
   }, [open, mod, mode, originRect, reducedMotion]);
@@ -306,7 +310,7 @@ export function ModDetailDrawer({
               </DialogPrimitive.Description>
             </div>
 
-            <ScrollArea className="ll-scrollbar flex-1 px-5 py-4">
+            <div className="ll-scrollbar flex-1 overflow-y-auto px-5 py-4">
               {mode === "lead" ? (
                 <div className="space-y-5">
                   <div className="flex items-start gap-4 border border-rule bg-background/70 p-3.5">
@@ -749,7 +753,7 @@ export function ModDetailDrawer({
                   </div>
                 </div>
               )}
-            </ScrollArea>
+            </div>
 
             <DialogPrimitive.Close
               className="absolute right-3.5 top-3.5 rounded-sm p-1.5 text-muted transition-colors hover:bg-surface-alt hover:text-foreground focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent"

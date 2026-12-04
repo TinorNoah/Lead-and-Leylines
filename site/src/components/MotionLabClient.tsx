@@ -1,6 +1,5 @@
 "use client";
 
-import { animate } from "animejs";
 import { Play, RefreshCw, Sparkles, Wrench } from "lucide-react";
 import { useCallback, useRef, useState } from "react";
 
@@ -8,6 +7,7 @@ import { EnchantedText } from "@/components/EnchantedText";
 import { ModeTransitionStageVisual } from "@/components/ModeTransitionLayer";
 import { MorphingEmblem } from "@/components/MorphingEmblem";
 import { Button } from "@/components/ui/button";
+import { loadAnime } from "@/lib/anime";
 import { playModeSwitchAnimation, switchModeWithTransition } from "@/lib/modeTransition";
 import { runHeroIntro, runMicroAction, runScrollReveal } from "@/lib/motionPresets";
 import { useModePreference, useReducedMotionPreference, type DualityMode } from "@/lib/preferences";
@@ -135,28 +135,31 @@ export function MotionLabClient() {
     (el: SVGCircleElement | null, mode: DualityMode, id: MotionCardId) => {
       if (!el) return;
       const reduced = isReducedFor(id);
-      if (reduced) {
-        animate(el, { opacity: [0.3, 1, 0.4], duration: 150 });
-        return;
-      }
-      if (mode === "lead") {
-        animate(el, {
-          cx: [22, 110, 110, 218],
-          cy: [72, 72, 28, 28],
-          opacity: [0, 1, 1, 0],
-          duration: 640,
-          ease: "linear",
-        });
-      } else {
-        animate(el, {
-          cx: [22, 120, 218],
-          cy: [72, 18, 32],
-          r: [4, 6.5, 4],
-          opacity: [0, 1, 0],
-          duration: 920,
-          ease: "inOutQuad",
-        });
-      }
+      void loadAnime().then(({ animate }) => {
+        if (!el.isConnected) return;
+        if (reduced) {
+          animate(el, { opacity: [0.3, 1, 0.4], duration: 150 });
+          return;
+        }
+        if (mode === "lead") {
+          animate(el, {
+            cx: [22, 110, 110, 218],
+            cy: [72, 72, 28, 28],
+            opacity: [0, 1, 1, 0],
+            duration: 640,
+            ease: "linear",
+          });
+        } else {
+          animate(el, {
+            cx: [22, 120, 218],
+            cy: [72, 18, 32],
+            r: [4, 6.5, 4],
+            opacity: [0, 1, 0],
+            duration: 920,
+            ease: "inOutQuad",
+          });
+        }
+      });
     },
     [isReducedFor],
   );
@@ -167,10 +170,13 @@ export function MotionLabClient() {
       if (!strip) return;
       const page = nextPage ?? (leyPageOffset + 1) % 3;
       setLeyPageOffset(page);
-      animate(strip, {
-        x: -(page * 148),
-        duration: reduced ? 120 : 520,
-        ease: reduced ? "linear" : "outCubic",
+      void loadAnime().then(({ animate }) => {
+        if (!strip.isConnected) return;
+        animate(strip, {
+          x: -(page * 148),
+          duration: reduced ? 120 : 520,
+          ease: reduced ? "linear" : "outCubic",
+        });
       });
     },
     [leyPageOffset],

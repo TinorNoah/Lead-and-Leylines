@@ -5,7 +5,6 @@ import { useRouter } from "next/navigation";
 import { useEffect, useMemo, useState } from "react";
 
 import { ClosingSceneSection } from "@/components/home/ClosingSceneSection";
-import { ExploreModsSection } from "@/components/home/ExploreModsSection";
 import { FaqCreditsSection } from "@/components/home/FaqCreditsSection";
 import { GettingStartedSection } from "@/components/home/GettingStartedSection";
 import { HeroSection } from "@/components/home/HeroSection";
@@ -15,33 +14,48 @@ import { SectionOrnament } from "@/components/home/SectionOrnament";
 import { SectionProgressRail } from "@/components/home/SectionProgressRail";
 import { TwoPathsSection } from "@/components/home/TwoPathsSection";
 import { WhatsNewSection } from "@/components/home/WhatsNewSection";
+import { getHomeModeContent } from "@/content/homeModes";
 import { MODE_CONTENT, getModeContent } from "@/content/modes";
-import { computeLeylineGraph } from "@/lib/dependencies";
 import type { AvailableMediaMap } from "@/lib/mediaSlots";
-import { buildModCardMetaMap } from "@/lib/modMeta";
 import { useModePreference, useReducedMotionPreference } from "@/lib/preferences";
 import type { EnrichedMod, PackInfo, ReleaseInfo } from "@/lib/types";
 import { cn } from "@/lib/utils";
 
+const ExploreModsSection = dynamic(
+  () => import("@/components/home/ExploreModsSection").then((m) => m.ExploreModsSection),
+  {
+    ssr: false,
+    loading: () => <div id="explore-mods" className="cv-section min-h-[540px]" aria-hidden="true" />,
+  },
+);
+
 const DoctrineQuizSection = dynamic(
   () => import("@/components/home/DoctrineQuizSection").then((m) => m.DoctrineQuizSection),
+  { ssr: false, loading: () => <div className="cv-section min-h-[380px]" aria-hidden="true" /> },
 );
 
 const RealmMapSection = dynamic(
   () => import("@/components/home/RealmMapSection").then((m) => m.RealmMapSection),
+  { ssr: false, loading: () => <div className="cv-section min-h-[420px]" aria-hidden="true" /> },
 );
 
 const KeeperBestiarySection = dynamic(
   () => import("@/components/home/KeeperBestiarySection").then((m) => m.KeeperBestiarySection),
+  { ssr: false, loading: () => <div className="cv-section min-h-[420px]" aria-hidden="true" /> },
 );
 
 const PullAModWidget = dynamic(
   () => import("@/components/PullAModWidget").then((m) => m.PullAModWidget),
+  {
+    ssr: false,
+    loading: () => <div className="min-h-[260px]" aria-hidden="true" />,
+  },
 );
 
 const ScreenshotGallerySection = dynamic(
   () =>
     import("@/components/home/ScreenshotGallerySection").then((m) => m.ScreenshotGallerySection),
+  { ssr: false, loading: () => <div className="cv-section min-h-[340px]" aria-hidden="true" /> },
 );
 
 const ReleaseTimeline = dynamic(
@@ -71,9 +85,8 @@ export function HomeShowcase({ pack, mods, official, prerelease, availableMedia 
   const [showSpoilers, setShowSpoilers] = useState(false);
 
   const copy = getModeContent(mode);
-  const graph = useMemo(() => computeLeylineGraph(mods), [mods]);
+  const homeCopy = getHomeModeContent(mode);
   const modsByFile = useMemo(() => new Map(mods.map((m) => [m.file, m])), [mods]);
-  const cardMetaMap = useMemo(() => buildModCardMetaMap(mods, graph), [mods, graph]);
 
   useEffect(() => {
     const handler = () => {
@@ -96,7 +109,7 @@ export function HomeShowcase({ pack, mods, official, prerelease, availableMedia 
       <SectionProgressRail mode={mode} />
         <HeroSection
           mode={mode}
-          copy={copy.home.hero}
+          copy={homeCopy.hero}
           pack={pack}
           modCount={mods.length}
           availableMedia={availableMedia}
@@ -107,7 +120,7 @@ export function HomeShowcase({ pack, mods, official, prerelease, availableMedia 
 
         <TwoPathsSection
           mode={mode}
-          copy={copy.home.twoPaths}
+          copy={homeCopy.twoPaths}
           setMode={setMode}
           reducedMotion={reducedMotion}
           modsByFile={modsByFile}
@@ -120,7 +133,7 @@ export function HomeShowcase({ pack, mods, official, prerelease, availableMedia 
 
         <PillarsSection
           mode={mode}
-          copy={copy.home.pillars}
+          copy={homeCopy.pillars}
           modsByFile={modsByFile}
           availableMedia={availableMedia}
           reducedMotion={reducedMotion}
@@ -130,7 +143,7 @@ export function HomeShowcase({ pack, mods, official, prerelease, availableMedia 
 
         <ProgressionSection
           mode={mode}
-          copy={copy.home.progression}
+          copy={homeCopy.progression}
           showSpoilers={showSpoilers}
           onToggleSpoilers={() => setShowSpoilers((prev) => !prev)}
         />
@@ -157,13 +170,13 @@ export function HomeShowcase({ pack, mods, official, prerelease, availableMedia 
 
         <SectionOrnament mode={mode} code="04" />
 
-        <GettingStartedSection mode={mode} copy={copy.home.gettingStarted} pack={pack} />
+        <GettingStartedSection mode={mode} copy={homeCopy.gettingStarted} pack={pack} />
 
         <SectionOrnament mode={mode} code="05" />
 
         <WhatsNewSection
           mode={mode}
-          copy={copy.home.whatsNew}
+          copy={homeCopy.whatsNew}
           official={official}
           prerelease={prerelease}
         />
@@ -172,18 +185,17 @@ export function HomeShowcase({ pack, mods, official, prerelease, availableMedia 
 
         <ExploreModsSection
           mode={mode}
-          copy={copy.home.explore}
+          copy={homeCopy.explore}
           modsPageCopy={copy.modsPage}
-          graph={graph}
-          modsByFile={modsByFile}
+          mods={mods}
           modCount={mods.length}
         />
 
-        <PullAModWidget mods={mods} cardMetaMap={cardMetaMap} modeOverride={mode} />
+        <PullAModWidget mods={mods} modeOverride={mode} />
 
         <SectionOrnament mode={mode} code="07" />
 
-        <FaqCreditsSection mode={mode} copy={copy.home.faq} />
+        <FaqCreditsSection mode={mode} copy={homeCopy.faq} />
 
         <ClosingSceneSection mode={mode} pack={pack} modCount={mods.length} />
 

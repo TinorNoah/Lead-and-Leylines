@@ -6,7 +6,7 @@ import { useRef } from "react";
 
 import { ModIcon } from "@/components/ModIcon";
 import { MediaSlotFrame } from "@/components/home/MediaSlotFrame";
-import type { ModeCopy } from "@/content/modes";
+import type { ModeHomeCopy } from "@/content/homeModes";
 import { displayName } from "@/lib/format";
 import { HERO_MEDIA_SLOTS, type AvailableMediaMap } from "@/lib/mediaSlots";
 import { switchModeWithTransition } from "@/lib/modeTransition";
@@ -16,7 +16,7 @@ import { cn } from "@/lib/utils";
 
 type Props = {
   mode: DualityMode;
-  copy: ModeCopy["home"]["twoPaths"];
+  copy: ModeHomeCopy["twoPaths"];
   setMode: (next: DualityMode) => void;
   reducedMotion: boolean;
   modsByFile: Map<string, EnrichedMod>;

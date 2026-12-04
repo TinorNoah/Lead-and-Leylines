@@ -82,13 +82,26 @@ export default async function RootLayout({ children }: LayoutProps<"/">) {
       suppressHydrationWarning
       style={
         {
-          "--font-lead-display": '"Barlow Condensed", ui-sans-serif, system-ui, sans-serif',
-          "--font-ley-display": '"Cormorant Garamond", Georgia, serif',
+          "--font-lead-display":
+            '"Barlow Condensed", "Barlow Condensed Fallback", ui-sans-serif, system-ui, sans-serif',
+          "--font-ley-display":
+            '"Cormorant Garamond", "Cormorant Garamond Fallback", Georgia, serif',
         } as React.CSSProperties
       }
       className={`${plexSans.variable} ${plexMono.variable} h-full antialiased`}
     >
       <head>
+        <link
+          rel="preload"
+          as="font"
+          type="font/woff2"
+          crossOrigin="anonymous"
+          href={
+            initialMode === "leyline"
+              ? "/fonts/cormorant-garamond-latin.woff2"
+              : "/fonts/barlow-condensed-700-latin.woff2"
+          }
+        />
         <link rel="preconnect" href="https://media.forgecdn.net" crossOrigin="anonymous" />
         <link rel="preconnect" href="https://cdn.modrinth.com" crossOrigin="anonymous" />
         <style dangerouslySetInnerHTML={{ __html: activeFontCss }} />

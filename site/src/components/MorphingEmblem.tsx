@@ -1,8 +1,8 @@
 "use client";
 
-import { animate, createTimeline, svg, type Timeline } from "animejs";
 import { useEffect, useId, useRef } from "react";
 
+import { loadAnime } from "@/lib/anime";
 import type { DualityMode } from "@/lib/preferences";
 import { cn } from "@/lib/utils";
 
@@ -35,10 +35,11 @@ export function MorphingEmblem({
   const innerLeyRef = useRef<SVGPathElement>(null);
   const rotorRef = useRef<SVGGElement>(null);
 
-  const tlRef = useRef<Timeline | null>(null);
+  const tlRef = useRef<{ pause: () => void } | null>(null);
   const rotDegRef = useRef(0);
   const didMountRef = useRef(false);
   const activeTargetRef = useRef<DualityMode>(mode);
+  const morphTokenRef = useRef(0);
 
   const runMorph = (targetMode: DualityMode, instant: boolean) => {
     const outerEl = outerMorphRef.current;
@@ -48,6 +49,7 @@ export function MorphingEmblem({
     const innerTarget = targetMode === "leyline" ? innerLeyRef.current : innerLeadRef.current;
     if (!outerEl || !innerEl || !outerTarget || !innerTarget) return;
 
+    const token = ++morphTokenRef.current;
     tlRef.current?.pause();
     tlRef.current = null;
     activeTargetRef.current = targetMode;
@@ -56,46 +58,50 @@ export function MorphingEmblem({
       outerEl.setAttribute("d", targetMode === "leyline" ? LEY_OUTER_PATH : LEAD_OUTER_PATH);
       innerEl.setAttribute("d", targetMode === "leyline" ? LEY_INNER_PATH : LEAD_INNER_PATH);
       if (rotorEl) {
-        animate(rotorEl, { rotate: rotDegRef.current, duration: 0 });
+        rotorEl.style.transform = `rotate(${rotDegRef.current}deg)`;
       }
       return;
     }
 
     const toLey = targetMode === "leyline";
     rotDegRef.current += toLey ? 180 : -180;
+    const rotDeg = rotDegRef.current;
 
-    const tl = createTimeline({
-      defaults: { duration: 760 },
-    });
+    void loadAnime().then(({ createTimeline, svg }) => {
+      if (morphTokenRef.current !== token || !outerEl.isConnected || !innerEl.isConnected) return;
+      const tl = createTimeline({
+        defaults: { duration: 760 },
+      });
 
-    tl.add(
-      outerEl,
-      {
-        d: svg.morphTo(outerTarget, 0.35),
-        ease: toLey ? "outCubic" : "outBack(1.55)",
-      },
-      0,
-    ).add(
-      innerEl,
-      {
-        d: svg.morphTo(innerTarget, 0.35),
-        ease: toLey ? "outCubic" : "outBack(1.75)",
-      },
-      0,
-    );
-
-    if (rotorEl) {
       tl.add(
-        rotorEl,
+        outerEl,
         {
-          rotate: rotDegRef.current,
-          ease: toLey ? "outCubic" : "outBack(1.8)",
+          d: svg.morphTo(outerTarget, 0.35),
+          ease: toLey ? "outCubic" : "outBack(1.55)",
+        },
+        0,
+      ).add(
+        innerEl,
+        {
+          d: svg.morphTo(innerTarget, 0.35),
+          ease: toLey ? "outCubic" : "outBack(1.75)",
         },
         0,
       );
-    }
 
-    tlRef.current = tl;
+      if (rotorEl) {
+        tl.add(
+          rotorEl,
+          {
+            rotate: rotDeg,
+            ease: toLey ? "outCubic" : "outBack(1.8)",
+          },
+          0,
+        );
+      }
+
+      tlRef.current = tl;
+    });
   };
 
   useEffect(() => {

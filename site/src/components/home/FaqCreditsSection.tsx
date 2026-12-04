@@ -1,13 +1,13 @@
 import { ChevronDown } from "lucide-react";
 
-import type { ModeCopy } from "@/content/modes";
+import type { ModeHomeCopy } from "@/content/homeModes";
 import { FAQ_ITEMS, PACK_CREDITS } from "@/content/packStory";
 import type { DualityMode } from "@/lib/preferences";
 import { cn } from "@/lib/utils";
 
 type Props = {
   mode: DualityMode;
-  copy: ModeCopy["home"]["faq"];
+  copy: ModeHomeCopy["faq"];
 };
 
 export function FaqCreditsSection({ mode, copy }: Props) {

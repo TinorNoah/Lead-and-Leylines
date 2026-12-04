@@ -9,6 +9,14 @@ let sgaLoaded = false;
 
 export const LEAD_FONT_CSS = `
 @font-face {
+  font-family: "Barlow Condensed Fallback";
+  src: local("Arial Narrow"), local("Arial");
+  size-adjust: 78%;
+  ascent-override: 100%;
+  descent-override: 22%;
+  line-gap-override: 0%;
+}
+@font-face {
   font-family: "Barlow Condensed";
   font-style: normal;
   font-weight: 600;
@@ -25,6 +33,14 @@ export const LEAD_FONT_CSS = `
 `;
 
 export const LEYLINE_FONT_CSS = `
+@font-face {
+  font-family: "Cormorant Garamond Fallback";
+  src: local("Georgia"), local("Times New Roman");
+  size-adjust: 88%;
+  ascent-override: 94%;
+  descent-override: 24%;
+  line-gap-override: 0%;
+}
 @font-face {
   font-family: "Cormorant Garamond";
   font-style: normal;

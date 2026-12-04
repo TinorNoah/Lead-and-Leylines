@@ -13,7 +13,7 @@ import { KeeperBestiarySection } from "@/components/home/KeeperBestiarySection";
 import { RealmMapSection } from "@/components/home/RealmMapSection";
 import { ScreenshotGallerySection } from "@/components/home/ScreenshotGallerySection";
 import { WhatsNewSection } from "@/components/home/WhatsNewSection";
-import { MODE_CONTENT } from "@/content/modes";
+import { HOME_MODE_CONTENT } from "@/content/homeModes";
 import { computeLeylineGraph } from "@/lib/dependencies";
 import { triggerEasterEgg } from "@/lib/easterEggs";
 import { displayName } from "@/lib/format";
@@ -335,7 +335,7 @@ export function DesignLabClient({
                 />
                 <WhatsNewSection
                   mode={m}
-                  copy={MODE_CONTENT[m].home.whatsNew}
+                  copy={HOME_MODE_CONTENT[m].whatsNew}
                   official={official}
                   prerelease={prerelease}
                 />

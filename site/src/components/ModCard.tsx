@@ -4,6 +4,7 @@ import dynamic from "next/dynamic";
 import { memo, useMemo } from "react";
 
 import type { CardProps, HoverTriggerKind } from "@/components/cards/types";
+export { prefetchCardModule } from "@/lib/cardPrefetch";
 import { buildModCardMetaMap, type ModCardMeta } from "@/lib/modMeta";
 import { useModePreference, type DualityMode } from "@/lib/preferences";
 import type { EnrichedMod } from "@/lib/types";
@@ -15,19 +16,6 @@ const MachineModuleCard = dynamic<CardProps>(() =>
 const RunestoneConduitCard = dynamic<CardProps>(() =>
   import("@/components/cards/RunestoneConduitCard").then((m) => m.RunestoneConduitCard),
 );
-
-const prefetchedModes = new Set<DualityMode>();
-
-/** Prefetch the inactive mode's card bundle on idle or toggle hover. */
-export function prefetchCardModule(mode: DualityMode): void {
-  if (prefetchedModes.has(mode)) return;
-  prefetchedModes.add(mode);
-  if (mode === "leyline") {
-    void import("@/components/cards/RunestoneConduitCard");
-  } else {
-    void import("@/components/cards/MachineModuleCard");
-  }
-}
 
 export type CardDensity = "comfortable" | "compact";
 

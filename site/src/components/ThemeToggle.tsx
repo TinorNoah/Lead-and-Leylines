@@ -21,10 +21,11 @@ import { useEffect, useRef, useState } from "react";
 
 import { MorphingEmblem } from "@/components/MorphingEmblem";
 import { getModeContent } from "@/content/modes";
+import { prefetchAnime } from "@/lib/anime";
+import { prefetchCardModule } from "@/lib/cardPrefetch";
 import { openReleaseTimeline, triggerEasterEgg } from "@/lib/easterEggs";
 import { prefetchModeFonts } from "@/lib/fontLoader";
 import { switchModeWithTransition } from "@/lib/modeTransition";
-import { prefetchCardModule } from "@/components/ModCard";
 import {
   useModePreference,
   useReducedMotionPreference,
@@ -235,10 +236,12 @@ export function ThemeToggle({
           onMouseEnter={() => {
             prefetchModeFonts("lead");
             prefetchCardModule("lead");
+            prefetchAnime();
           }}
           onFocus={() => {
             prefetchModeFonts("lead");
             prefetchCardModule("lead");
+            prefetchAnime();
           }}
           onClick={() => handleModeButtonClick("lead", leadBtnRef.current)}
           aria-pressed={mode === "lead"}
@@ -259,10 +262,12 @@ export function ThemeToggle({
           onMouseEnter={() => {
             prefetchModeFonts("leyline");
             prefetchCardModule("leyline");
+            prefetchAnime();
           }}
           onFocus={() => {
             prefetchModeFonts("leyline");
             prefetchCardModule("leyline");
+            prefetchAnime();
           }}
           onClick={() => handleModeButtonClick("leyline", leyBtnRef.current)}
           aria-pressed={mode === "leyline"}

@@ -1,8 +1,15 @@
 "use client";
 
-import { computePosition, flip, offset, shift } from "@floating-ui/dom";
 import { useEffect, useRef, useState } from "react";
 import { createPortal } from "react-dom";
+
+let floatingUiPromise: Promise<typeof import("@floating-ui/dom")> | null = null;
+function loadFloatingUi() {
+  if (!floatingUiPromise) {
+    floatingUiPromise = import("@floating-ui/dom");
+  }
+  return floatingUiPromise;
+}
 
 const TOOLTIP_DELAY_MS = 250;
 const LONG_PRESS_MS = 450;
@@ -129,14 +136,17 @@ export function SiteTooltipLayer() {
   useEffect(() => {
     if (!tip || !boxRef.current || !tip.el.isConnected) return;
     let cancelled = false;
-    void computePosition(tip.el, boxRef.current, {
-      strategy: "fixed",
-      placement: "top",
-      middleware: [offset(8), flip({ padding: 10 }), shift({ padding: 10 })],
-    }).then((pos) => {
-      if (!cancelled) {
-        setCoords({ x: Math.round(pos.x), y: Math.round(pos.y) });
-      }
+    void loadFloatingUi().then(({ computePosition, offset, flip, shift }) => {
+      if (cancelled || !boxRef.current || !tip.el.isConnected) return;
+      return computePosition(tip.el, boxRef.current, {
+        strategy: "fixed",
+        placement: "top",
+        middleware: [offset(8), flip({ padding: 10 }), shift({ padding: 10 })],
+      }).then((pos) => {
+        if (!cancelled) {
+          setCoords({ x: Math.round(pos.x), y: Math.round(pos.y) });
+        }
+      });
     });
     return () => {
       cancelled = true;

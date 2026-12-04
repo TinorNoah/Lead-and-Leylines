@@ -10,6 +10,7 @@ import {
   toCurseForgeModIds,
 } from "../src/lib/chunks.ts";
 import { CURATED_MOD_DESCRIPTIONS } from "../src/content/modDescriptions.ts";
+import { HOME_MODE_CONTENT } from "../src/content/homeModes.ts";
 import { MODE_CONTENT } from "../src/content/modes.ts";
 import {
   CAMPAIGN_METRICS,
@@ -627,13 +628,14 @@ function testDisplayName() {
 function testPass2ContentAndSlots() {
   for (const key of ["lead", "leyline"] as const) {
     const m = MODE_CONTENT[key];
+    const h = HOME_MODE_CONTENT[key];
     assert.ok(m.header.navModsSub.length > 0);
     assert.ok(m.header.navInstallSub.length > 0);
     assert.ok(m.header.navReleasesSub.length > 0);
-    assert.ok(m.home.hero.primarySub.length > 0);
-    assert.ok(m.home.hero.secondarySub.length > 0);
-    assert.ok(m.home.hero.serverSub.length > 0);
-    assert.ok(m.home.hero.discordSub.length > 0);
+    assert.ok(h.hero.primarySub.length > 0);
+    assert.ok(h.hero.secondarySub.length > 0);
+    assert.ok(h.hero.serverSub.length > 0);
+    assert.ok(h.hero.discordSub.length > 0);
     assert.ok(m.modsPage.graphAriaKind.length > 0);
   }
 

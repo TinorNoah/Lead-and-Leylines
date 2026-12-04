@@ -8,7 +8,7 @@ import { AnimatedCounter } from "@/components/AnimatedCounter";
 import { LoadRevealOverlay } from "@/components/LoadRevealOverlay";
 import { MediaSlotFrame } from "@/components/home/MediaSlotFrame";
 import { Button } from "@/components/ui/button";
-import type { ModeCopy } from "@/content/modes";
+import type { ModeHomeCopy } from "@/content/homeModes";
 import { CAMPAIGN_METRICS } from "@/content/packStory";
 import { playModeLoadReveal } from "@/lib/loadReveal";
 import { HERO_MEDIA_SLOTS, type AvailableMediaMap } from "@/lib/mediaSlots";
@@ -18,7 +18,7 @@ import { cn } from "@/lib/utils";
 
 type Props = {
   mode: DualityMode;
-  copy: ModeCopy["home"]["hero"];
+  copy: ModeHomeCopy["hero"];
   pack: PackInfo;
   modCount: number;
   availableMedia: AvailableMediaMap;

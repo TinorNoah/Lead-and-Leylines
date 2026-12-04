@@ -1,11 +1,11 @@
 "use client";
 
-import { animate } from "animejs";
 import { memo, useCallback, useEffect, useRef, useState } from "react";
 
 import { GearTrainSvg } from "@/components/GearTrainSvg";
 import { ModIcon } from "@/components/ModIcon";
 import { getModDescription } from "@/content/modDescriptions";
+import { loadAnime } from "@/lib/anime";
 import { displayName } from "@/lib/format";
 import { useReducedMotionPreference } from "@/lib/preferences";
 import { cn } from "@/lib/utils";
@@ -71,7 +71,10 @@ export const MachineModuleCard = memo(function MachineModuleCard({
     meta.dependentCount === 0 ? 1 : Math.ceil(Math.log2(meta.dependentCount + 1)),
   );
 
+  const hoverTokenRef = useRef(0);
+
   const stopAnims = useCallback(() => {
+    hoverTokenRef.current += 1;
     for (const anim of animsRef.current) {
       anim.pause();
     }
@@ -100,51 +103,55 @@ export const MachineModuleCard = memo(function MachineModuleCard({
     if (!card) return;
 
     stopAnims();
+    const token = hoverTokenRef.current;
 
-    if (lampRef.current) {
-      animsRef.current.push(
-        animate(lampRef.current, {
-          opacity: [0.35, 1, 0.25, 1],
-          duration: 300,
-          ease: "steps(2)",
-        }),
-      );
-    }
+    void loadAnime().then(({ animate }) => {
+      if (hoverTokenRef.current !== token || !card.isConnected) return;
+      if (lampRef.current) {
+        animsRef.current.push(
+          animate(lampRef.current, {
+            opacity: [0.35, 1, 0.25, 1],
+            duration: 300,
+            ease: "steps(2)",
+          }),
+        );
+      }
 
-    if (needleRef.current) {
-      animsRef.current.push(
-        animate(needleRef.current, {
-          rotate: dialTargetDeg,
-          duration: 420,
-          ease: "outBack(1.6)",
-        }),
-      );
-    }
+      if (needleRef.current) {
+        animsRef.current.push(
+          animate(needleRef.current, {
+            rotate: dialTargetDeg,
+            duration: 420,
+            ease: "outBack(1.6)",
+          }),
+        );
+      }
 
-    const gears = Array.from(card.querySelectorAll<SVGElement>("[data-gear-idx]"));
-    for (const g of gears) {
-      const ratio = Number(g.dataset.gearRatio ?? "1");
-      animsRef.current.push(
-        animate(g, {
-          rotate: `+=${Math.round(360 * ratio)}`,
-          duration: 4200,
-          ease: "steps(18)",
-          loop: true,
-        }),
-      );
-    }
+      const gears = Array.from(card.querySelectorAll<SVGElement>("[data-gear-idx]"));
+      for (const g of gears) {
+        const ratio = Number(g.dataset.gearRatio ?? "1");
+        animsRef.current.push(
+          animate(g, {
+            rotate: `+=${Math.round(360 * ratio)}`,
+            duration: 4200,
+            ease: "steps(18)",
+            loop: true,
+          }),
+        );
+      }
 
-    if (conveyorRef.current && mod.manual_tags.length > 2) {
-      animsRef.current.push(
-        animate(conveyorRef.current, {
-          translateX: [
-            { to: -26, duration: 900, ease: "inOutQuad" },
-            { to: 0, duration: 750, ease: "outQuad" },
-          ],
-          delay: 140,
-        }),
-      );
-    }
+      if (conveyorRef.current && mod.manual_tags.length > 2) {
+        animsRef.current.push(
+          animate(conveyorRef.current, {
+            translateX: [
+              { to: -26, duration: 900, ease: "inOutQuad" },
+              { to: 0, duration: 750, ease: "outQuad" },
+            ],
+            delay: 140,
+          }),
+        );
+      }
+    });
   }, [dialTargetDeg, mod.manual_tags.length, reducedMotion, stopAnims]);
 
   const clearLongPress = useCallback(() => {

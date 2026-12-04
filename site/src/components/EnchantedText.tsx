@@ -1,8 +1,8 @@
 "use client";
 
-import { animate } from "animejs";
 import { useCallback, useEffect, useRef } from "react";
 
+import { loadAnime } from "@/lib/anime";
 import { useModePreference, useReducedMotionPreference } from "@/lib/preferences";
 import { scrambleFrame } from "@/lib/sga";
 
@@ -34,6 +34,7 @@ export function EnchantedText({
 }: Props) {
   const spanRef = useRef<HTMLSpanElement>(null);
   const animRef = useRef<{ revert: () => void } | null>(null);
+  const tokenRef = useRef(0);
   const didMountRef = useRef(false);
   const [mode] = useModePreference();
   const [, , reducedMotion] = useReducedMotionPreference();
@@ -46,29 +47,33 @@ export function EnchantedText({
       return;
     }
 
+    const token = ++tokenRef.current;
     animRef.current?.revert();
-    const proxy = { p: 0 };
-    let tick = 0;
-    let lastStepAt = -Infinity;
+    void loadAnime().then(({ animate }) => {
+      if (tokenRef.current !== token || !spanRef.current) return;
+      const proxy = { p: 0 };
+      let tick = 0;
+      let lastStepAt = -Infinity;
 
-    animRef.current = animate(proxy, {
-      p: [0, 1],
-      duration,
-      ease: "outCubic",
-      onUpdate: () => {
-        const now = performance.now();
-        if (now - lastStepAt < 55 && proxy.p < 0.99) return;
-        lastStepAt = now;
-        tick += 1;
-        if (spanRef.current) {
-          spanRef.current.textContent = scrambleFrame(text, proxy.p, tick, "leyline");
-        }
-      },
-      onComplete: () => {
-        if (spanRef.current) {
-          spanRef.current.textContent = text;
-        }
-      },
+      animRef.current = animate(proxy, {
+        p: [0, 1],
+        duration,
+        ease: "outCubic",
+        onUpdate: () => {
+          const now = performance.now();
+          if (now - lastStepAt < 55 && proxy.p < 0.99) return;
+          lastStepAt = now;
+          tick += 1;
+          if (spanRef.current) {
+            spanRef.current.textContent = scrambleFrame(text, proxy.p, tick, "leyline");
+          }
+        },
+        onComplete: () => {
+          if (spanRef.current) {
+            spanRef.current.textContent = text;
+          }
+        },
+      });
     });
   }, [duration, mode, reducedMotion, text]);
 

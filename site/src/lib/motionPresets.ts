@@ -1,5 +1,4 @@
-import { animate, createTimeline, stagger } from "animejs";
-
+import { loadAnime } from "@/lib/anime";
 import type { DualityMode } from "@/lib/preferences";
 
 export function runHeroIntro(
@@ -27,52 +26,60 @@ export function runHeroIntro(
   }
 
   const isLead = mode === "lead";
-  const tl = createTimeline();
+  let cancelled = false;
+  let activeTl: { pause: () => void } | null = null;
 
-  if (items.length > 0) {
-    tl.add(
-      items,
-      isLead
-        ? {
-            opacity: [0.88, 1],
-            x: [-14, 0],
-            delay: stagger(45),
-            duration: 240,
-            ease: "outQuad",
-          }
-        : {
-            opacity: [0.85, 1],
-            y: [12, 0],
-            delay: stagger(65),
-            duration: 360,
-            ease: "outCubic",
-          },
-      0,
-    );
-  }
+  void loadAnime().then(({ createTimeline, stagger }) => {
+    if (cancelled) return;
+    const tl = createTimeline();
+    activeTl = tl;
 
-  if (media) {
-    tl.add(
-      media,
-      isLead
-        ? {
-            opacity: [0.15, 1],
-            x: [22, 0],
-            duration: 340,
-            ease: "outBack(1.3)",
-          }
-        : {
-            opacity: [0, 1],
-            scale: [0.96, 1],
-            duration: 620,
-            ease: "outCubic",
-          },
-      80,
-    );
-  }
+    if (items.length > 0) {
+      tl.add(
+        items,
+        isLead
+          ? {
+              opacity: [0.88, 1],
+              x: [-14, 0],
+              delay: stagger(45),
+              duration: 240,
+              ease: "outQuad",
+            }
+          : {
+              opacity: [0.85, 1],
+              y: [12, 0],
+              delay: stagger(65),
+              duration: 360,
+              ease: "outCubic",
+            },
+        0,
+      );
+    }
+
+    if (media) {
+      tl.add(
+        media,
+        isLead
+          ? {
+              opacity: [0.15, 1],
+              x: [22, 0],
+              duration: 340,
+              ease: "outBack(1.3)",
+            }
+          : {
+              opacity: [0, 1],
+              scale: [0.96, 1],
+              duration: 620,
+              ease: "outCubic",
+            },
+        80,
+      );
+    }
+  });
 
   return () => {
-    tl.pause();
+    cancelled = true;
+    activeTl?.pause();
     for (const el of items) {
       el.style.opacity = "1";
       el.style.transform = "";
@@ -101,17 +108,24 @@ export function runScrollReveal(
   }
 
   const isLead = mode === "lead";
-  const anim = animate(list, {
-    opacity: [0, 1],
-    y: isLead ? [12, 0] : [22, 0],
-    scale: isLead ? [0.985, 1] : [0.97, 1],
-    delay: stagger(isLead ? 45 : 75),
-    duration: isLead ? 240 : 520,
-    ease: isLead ? "outQuad" : "outCubic",
+  let cancelled = false;
+  let activeAnim: { pause: () => void } | null = null;
+
+  void loadAnime().then(({ animate, stagger }) => {
+    if (cancelled) return;
+    activeAnim = animate(list, {
+      opacity: [0, 1],
+      y: isLead ? [12, 0] : [22, 0],
+      scale: isLead ? [0.985, 1] : [0.97, 1],
+      delay: stagger(isLead ? 45 : 75),
+      duration: isLead ? 240 : 520,
+      ease: isLead ? "outQuad" : "outCubic",
+    });
   });
 
   return () => {
-    anim.pause();
+    cancelled = true;
+    activeAnim?.pause();
     for (const el of list) {
       el.style.opacity = "1";
       el.style.transform = "";
@@ -124,35 +138,42 @@ export function runMicroAction(
   mode: DualityMode,
   reducedMotion = false,
 ): () => void {
-  if (reducedMotion) {
-    const anim = animate(targetEl, {
-      opacity: [0.7, 1],
-      duration: 140,
-      ease: "linear",
-    });
-    return () => anim.pause();
-  }
+  let cancelled = false;
+  let activeAnim: { pause: () => void } | null = null;
 
-  const isLead = mode === "lead";
-  const anim = animate(
-    targetEl,
-    isLead
-      ? {
-          scale: [1, 0.96, 1.02, 1],
-          x: [0, 2, 0],
-          duration: 210,
-          ease: "outBack(1.7)",
-        }
-      : {
-          scale: [1, 1.03, 1],
-          y: [0, -5, 0],
-          duration: 460,
-          ease: "outCubic",
-        },
-  );
+  void loadAnime().then(({ animate }) => {
+    if (cancelled) return;
+    if (reducedMotion) {
+      activeAnim = animate(targetEl, {
+        opacity: [0.7, 1],
+        duration: 140,
+        ease: "linear",
+      });
+      return;
+    }
+
+    const isLead = mode === "lead";
+    activeAnim = animate(
+      targetEl,
+      isLead
+        ? {
+            scale: [1, 0.96, 1.02, 1],
+            x: [0, 2, 0],
+            duration: 210,
+            ease: "outBack(1.7)",
+          }
+        : {
+            scale: [1, 1.03, 1],
+            y: [0, -5, 0],
+            duration: 460,
+            ease: "outCubic",
+          },
+    );
+  });
 
   return () => {
-    anim.pause();
+    cancelled = true;
+    activeAnim?.pause();
     targetEl.style.transform = "";
   };
 }

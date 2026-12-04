@@ -1,16 +1,16 @@
 "use client";
 
-import { animate, onScroll } from "animejs";
+import dynamic from "next/dynamic";
 import Link from "next/link";
 import { ArrowUpRight } from "lucide-react";
 import { useEffect, useRef, useState } from "react";
 
 import { MediaSlotFrame } from "@/components/home/MediaSlotFrame";
-import { RunestoneConduitSvg } from "@/components/RunestoneConduitSvg";
 import { Button } from "@/components/ui/button";
-import type { ModeCopy } from "@/content/modes";
+import type { ModeHomeCopy } from "@/content/homeModes";
 import { PILLARS } from "@/content/packStory";
 type PackPillar = (typeof PILLARS)[number];
+import { loadAnime } from "@/lib/anime";
 import { getCategoryTheme } from "@/lib/categoryThemes";
 import { displayName } from "@/lib/format";
 import type { AvailableMediaMap } from "@/lib/mediaSlots";
@@ -27,6 +27,11 @@ const PILLAR_SCHOOL_MAP: Record<string, LeylineSchool> = {
   storage: "Craft",
   farming: "Wild",
 };
+
+const RunestoneConduitSvg = dynamic(
+  () => import("@/components/RunestoneConduitSvg").then((m) => m.RunestoneConduitSvg),
+  { ssr: false, loading: () => <div className="h-28 w-full" aria-hidden="true" /> },
+);
 
 function LeylineChapterSigil({ pillar, mods }: { pillar: PackPillar; mods: EnrichedMod[] }) {
   const school = PILLAR_SCHOOL_MAP[pillar.id] ?? "Arcana";
@@ -60,7 +65,7 @@ function LeylineChapterSigil({ pillar, mods }: { pillar: PackPillar; mods: Enric
 
 type Props = {
   mode: DualityMode;
-  copy: ModeCopy["home"]["pillars"];
+  copy: ModeHomeCopy["pillars"];
   modsByFile: Map<string, EnrichedMod>;
   availableMedia: AvailableMediaMap;
   reducedMotion: boolean;
@@ -113,19 +118,23 @@ export function PillarsSection({
     const stripEl = stripRef.current;
     if (!outerEl || !viewportEl || !stripEl) return;
 
+    let cancelled = false;
     let anim: { revert: () => void } | null = null;
     let rafId = 0;
 
+    let animeMods: { animate: typeof import("animejs").animate; onScroll: typeof import("animejs").onScroll } | null = null;
+
     const bindScroll = () => {
+      if (cancelled || !animeMods) return;
       anim?.revert();
       stripEl.style.transform = "";
       const maxShift = Math.max(0, stripEl.scrollWidth - viewportEl.clientWidth);
       if (maxShift <= 8) return;
 
-      anim = animate(stripEl, {
+      anim = animeMods.animate(stripEl, {
         x: [0, -maxShift],
         ease: "linear",
-        autoplay: onScroll({
+        autoplay: animeMods.onScroll({
           target: outerEl,
           enter: "top top",
           leave: "bottom bottom",
@@ -139,7 +148,12 @@ export function PillarsSection({
       });
     };
 
-    bindScroll();
+    void loadAnime().then((m) => {
+      if (cancelled) return;
+      animeMods = m;
+      bindScroll();
+    });
+
     const ro = new ResizeObserver(() => {
       cancelAnimationFrame(rafId);
       rafId = requestAnimationFrame(bindScroll);
@@ -148,6 +162,7 @@ export function PillarsSection({
     ro.observe(stripEl);
 
     return () => {
+      cancelled = true;
       cancelAnimationFrame(rafId);
       ro.disconnect();
       anim?.revert();

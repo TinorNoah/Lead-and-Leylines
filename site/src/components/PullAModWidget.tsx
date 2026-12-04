@@ -5,7 +5,7 @@ import { Cog, Dices, ExternalLink, Shuffle, Sparkles } from "lucide-react";
 import { useEffect, useMemo, useRef, useState } from "react";
 
 import { ModCard } from "@/components/ModCard";
-import type { ModCardMeta } from "@/lib/modMeta";
+import { buildModCardMetaMap, type ModCardMeta } from "@/lib/modMeta";
 import { useModePreference, useReducedMotionPreference, type DualityMode } from "@/lib/preferences";
 import { playUiSound } from "@/lib/sound";
 import type { EnrichedMod } from "@/lib/types";
@@ -13,7 +13,7 @@ import { cn } from "@/lib/utils";
 
 type Props = {
   mods: EnrichedMod[];
-  cardMetaMap: Map<string, ModCardMeta>;
+  cardMetaMap?: Map<string, ModCardMeta>;
   modeOverride?: DualityMode;
   compact?: boolean;
   onSelectMod?: (mod: EnrichedMod) => void;
@@ -34,6 +34,10 @@ export function PullAModWidget({
   const [, , reducedMotion] = useReducedMotionPreference();
   const mode = modeOverride ?? siteMode;
   const isLead = mode === "lead";
+  const resolvedMetaMap = useMemo(
+    () => cardMetaMap ?? buildModCardMetaMap(mods),
+    [cardMetaMap, mods],
+  );
 
   const [bucket, setBucket] = useState<PullCategory>("all");
   const [rolling, setRolling] = useState(false);
@@ -190,7 +194,7 @@ export function PullAModWidget({
         <div className="w-full max-w-md shrink-0">
           <ModCard
             mod={currentMod}
-            meta={cardMetaMap.get(currentMod.file)}
+            meta={resolvedMetaMap.get(currentMod.file)}
             modeOverride={mode}
             density="compact"
             onOpen={openPicked}

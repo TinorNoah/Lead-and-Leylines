@@ -3,7 +3,7 @@
 import { ExternalLink, History, ScrollText, Sparkles, Terminal } from "lucide-react";
 import { useState } from "react";
 
-import type { ModeCopy } from "@/content/modes";
+import type { ModeHomeCopy } from "@/content/homeModes";
 import { CHANGELOG_ENTRIES } from "@/content/packWorld";
 import { openReleaseTimeline } from "@/lib/easterEggs";
 import type { DualityMode } from "@/lib/preferences";
@@ -12,7 +12,7 @@ import { cn } from "@/lib/utils";
 
 type Props = {
   mode: DualityMode;
-  copy: ModeCopy["home"]["whatsNew"];
+  copy: ModeHomeCopy["whatsNew"];
   official: ReleaseInfo | null;
   prerelease: ReleaseInfo | null;
 };

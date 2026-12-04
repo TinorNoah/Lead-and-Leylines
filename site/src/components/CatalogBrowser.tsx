@@ -2,19 +2,15 @@
 
 import dynamic from "next/dynamic";
 import { Command as CommandIcon, LayoutGrid, List, Rows3, Search, Shuffle, SlidersHorizontal, X } from "lucide-react";
-import { MotionConfig } from "motion/react";
 import { useCallback, useEffect, useMemo, useRef, useState, useSyncExternalStore } from "react";
 
-import { CategoryCarousel } from "@/components/CategoryCarousel";
 import { EnchantedText } from "@/components/EnchantedText";
 import { FeaturedShowcaseRow } from "@/components/FeaturedShowcaseRow";
 import { FilterSidebar } from "@/components/FilterSidebar";
 import { LeylineGraphHero } from "@/components/LeylineGraphHero";
 import { MinecraftTooltip, useMinecraftTooltip } from "@/components/MinecraftTooltip";
-import { MobileFilterSheet } from "@/components/MobileFilterSheet";
 import type { CardDensity } from "@/components/ModCard";
-import { ModDetailDrawer, type ModConnections } from "@/components/ModDetailDrawer";
-import { ModList } from "@/components/ModList";
+import type { ModConnections } from "@/components/ModDetailDrawer";
 import {
   VirtualizedModGrid,
   type DensityScrollAnchor,
@@ -23,7 +19,6 @@ import {
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { getModeContent } from "@/content/modes";
-import { computeLeylineGraph } from "@/lib/dependencies";
 import { triggerEasterEgg } from "@/lib/easterEggs";
 import { buildModCardMetaMap, FEATURED_PILLAR_FILES } from "@/lib/modMeta";
 import {
@@ -35,6 +30,34 @@ import {
 import { buildSearchIndex, queryMods, type SortMode } from "@/lib/search";
 import type { CategorySummary, EnrichedMod } from "@/lib/types";
 import { cn } from "@/lib/utils";
+
+const CategoryCarousel = dynamic(
+  () => import("@/components/CategoryCarousel").then((m) => m.CategoryCarousel),
+  {
+    ssr: false,
+    loading: () => (
+      <section className="mode-card mt-4 overflow-hidden border border-rule bg-surface/85" aria-hidden="true">
+        <div className="h-[45px] border-b border-rule" />
+        <div className="h-[214px] sm:h-[228px]" />
+      </section>
+    ),
+  },
+);
+
+const ModDetailDrawer = dynamic(
+  () => import("@/components/ModDetailDrawer").then((m) => m.ModDetailDrawer),
+  { ssr: false },
+);
+
+const MobileFilterSheet = dynamic(
+  () => import("@/components/MobileFilterSheet").then((m) => m.MobileFilterSheet),
+  { ssr: false },
+);
+
+const ModList = dynamic(
+  () => import("@/components/ModList").then((m) => m.ModList),
+  { ssr: false },
+);
 
 const CommandPalette = dynamic(
   () => import("@/components/CommandPalette").then((m) => m.CommandPalette),
@@ -261,18 +284,26 @@ export function CatalogBrowser({
 
   const modByFile = useMemo(() => new Map(mods.map((m) => [m.file, m])), [mods]);
   const [pullOpen, setPullOpen] = useState(false);
-  const leylineGraph = useMemo(() => computeLeylineGraph(mods), [mods]);
-  const cardMetaMap = useMemo(
-    () => buildModCardMetaMap(mods, leylineGraph),
-    [mods, leylineGraph],
-  );
+  const cardMetaMap = useMemo(() => buildModCardMetaMap(mods), [mods]);
+  const downstreamMap = useMemo(() => {
+    const map = new Map<string, string[]>();
+    for (const [id, m] of cardMetaMap.entries()) {
+      map.set(id, [...m.dependents]);
+    }
+    return map;
+  }, [cardMetaMap]);
   const downstreamCountMap = useMemo(() => {
     const counts = new Map<string, number>();
-    for (const [id, deps] of leylineGraph.downstream.entries()) {
-      counts.set(id, deps.length);
+    for (const [id, m] of cardMetaMap.entries()) {
+      counts.set(id, m.dependentCount);
     }
     return counts;
-  }, [leylineGraph.downstream]);
+  }, [cardMetaMap]);
+  const totalEdgesCount = useMemo(() => {
+    let total = 0;
+    for (const m of cardMetaMap.values()) total += m.dependencyCount;
+    return total;
+  }, [cardMetaMap]);
   const searchIndex = useMemo(
     () => buildSearchIndex(mods, downstreamCountMap),
     [mods, downstreamCountMap],
@@ -413,8 +444,9 @@ export function CatalogBrowser({
 
   const selectedModConnections: ModConnections | null = useMemo(() => {
     if (!selectedMod) return null;
-    const upIds = leylineGraph.upstream.get(selectedMod.file) ?? [];
-    const downIds = leylineGraph.downstream.get(selectedMod.file) ?? [];
+    const meta = cardMetaMap.get(selectedMod.file);
+    const upIds = meta?.dependsOn ?? [];
+    const downIds = meta?.dependents ?? [];
     const upstream = upIds
       .map((id) => modByFile.get(id))
       .filter((m): m is EnrichedMod => Boolean(m));
@@ -422,14 +454,17 @@ export function CatalogBrowser({
       .map((id) => modByFile.get(id))
       .filter((m): m is EnrichedMod => Boolean(m));
     return { upstream, downstream };
-  }, [selectedMod, leylineGraph, modByFile]);
+  }, [selectedMod, cardMetaMap, modByFile]);
 
   const getTooltipCounts = useCallback(
-    (file: string) => ({
-      upstream: leylineGraph.upstream.get(file)?.length ?? 0,
-      downstream: leylineGraph.downstream.get(file)?.length ?? 0,
-    }),
-    [leylineGraph],
+    (file: string) => {
+      const meta = cardMetaMap.get(file);
+      return {
+        upstream: meta?.dependencyCount ?? 0,
+        downstream: meta?.dependentCount ?? 0,
+      };
+    },
+    [cardMetaMap],
   );
 
   const toggleTag = useCallback((tag: string) => {
@@ -598,10 +633,11 @@ export function CatalogBrowser({
   };
 
   return (
-    <MotionConfig reducedMotion={reducedMotion ? "always" : "user"}>
       <div className="mx-auto w-full max-w-[1440px] px-4 pb-16 sm:px-6 lg:px-8">
         <LeylineGraphHero
-          graph={leylineGraph}
+          mods={mods}
+          modCount={mods.length}
+          edgeCount={totalEdgesCount}
           categoryCount={categories.length}
           onSelectMod={(mod) => openMod(mod, null)}
           onJumpToIndex={() =>
@@ -615,7 +651,7 @@ export function CatalogBrowser({
           categories={categories}
           categoryCounts={queryResult.categoryCounts}
           mods={mods}
-          downstream={leylineGraph.downstream}
+          downstream={downstreamMap}
           totalModCount={mods.length}
           selectedCategory={selectedCategory}
           onSelectCategory={setSelectedCategory}
@@ -1028,66 +1064,70 @@ export function CatalogBrowser({
 
         <MinecraftTooltip anchor={tooltipAnchor} getCounts={getTooltipCounts} />
 
-        <ModDetailDrawer
-          mod={selectedMod}
-          meta={selectedMod ? cardMetaMap.get(selectedMod.file) ?? null : null}
-          open={Boolean(selectedMod)}
-          originRect={drawerOriginRect}
-          returnFocusEl={drawerReturnFocusEl}
-          breadcrumb={drawerTrail}
-          onBreadcrumbClick={(crumb, idx) => {
-            setDrawerTrail((prev) => prev.slice(0, idx + 1));
-            setSelectedModFile(crumb.file);
-            pushModUrl(crumb.file);
-          }}
-          onOpenChange={(open) => {
-            if (!open) {
+        {selectedMod ? (
+          <ModDetailDrawer
+            mod={selectedMod}
+            meta={cardMetaMap.get(selectedMod.file) ?? null}
+            open
+            originRect={drawerOriginRect}
+            returnFocusEl={drawerReturnFocusEl}
+            breadcrumb={drawerTrail}
+            onBreadcrumbClick={(crumb, idx) => {
+              setDrawerTrail((prev) => prev.slice(0, idx + 1));
+              setSelectedModFile(crumb.file);
+              pushModUrl(crumb.file);
+            }}
+            onOpenChange={(open) => {
+              if (!open) {
+                closeDrawer();
+              }
+            }}
+            tagVocabulary={tagVocabulary}
+            connections={selectedModConnections}
+            onSelectMod={(rel) => openMod(rel, null, null, true)}
+            onTagClick={(tag) => {
+              toggleTag(tag);
               closeDrawer();
+            }}
+            onCategoryClick={(slug) => {
+              setSelectedCategory(slug);
+              closeDrawer();
+            }}
+            onPrev={
+              selectedIndex > 0
+                ? () => {
+                    const prevMod = filtered[selectedIndex - 1]!;
+                    setDrawerTrail([prevMod]);
+                    setSelectedModFile(prevMod.file);
+                    pushModUrl(prevMod.file);
+                  }
+                : undefined
             }
-          }}
-          tagVocabulary={tagVocabulary}
-          connections={selectedModConnections}
-          onSelectMod={(rel) => openMod(rel, null, null, true)}
-          onTagClick={(tag) => {
-            toggleTag(tag);
-            closeDrawer();
-          }}
-          onCategoryClick={(slug) => {
-            setSelectedCategory(slug);
-            closeDrawer();
-          }}
-          onPrev={
-            selectedIndex > 0
-              ? () => {
-                  const prevMod = filtered[selectedIndex - 1]!;
-                  setDrawerTrail([prevMod]);
-                  setSelectedModFile(prevMod.file);
-                  pushModUrl(prevMod.file);
-                }
-              : undefined
-          }
-          onNext={
-            selectedIndex >= 0 && selectedIndex < filtered.length - 1
-              ? () => {
-                  const nextMod = filtered[selectedIndex + 1]!;
-                  setDrawerTrail([nextMod]);
-                  setSelectedModFile(nextMod.file);
-                  pushModUrl(nextMod.file);
-                }
-              : undefined
-          }
-          positionLabel={
-            selectedIndex >= 0 ? `${selectedIndex + 1} / ${filtered.length}` : undefined
-          }
-        />
+            onNext={
+              selectedIndex >= 0 && selectedIndex < filtered.length - 1
+                ? () => {
+                    const nextMod = filtered[selectedIndex + 1]!;
+                    setDrawerTrail([nextMod]);
+                    setSelectedModFile(nextMod.file);
+                    pushModUrl(nextMod.file);
+                  }
+                : undefined
+            }
+            positionLabel={
+              selectedIndex >= 0 ? `${selectedIndex + 1} / ${filtered.length}` : undefined
+            }
+          />
+        ) : null}
 
-        <MobileFilterSheet
-          open={mobileFiltersOpen}
-          onOpenChange={setMobileFiltersOpen}
-          resultCount={filtered.length}
-          onReset={resetFilters}
-          {...filterProps}
-        />
+        {mobileFiltersOpen ? (
+          <MobileFilterSheet
+            open
+            onOpenChange={setMobileFiltersOpen}
+            resultCount={filtered.length}
+            onReset={resetFilters}
+            {...filterProps}
+          />
+        ) : null}
 
         {paletteMounted ? (
           <CommandPalette
@@ -1120,6 +1160,5 @@ export function CatalogBrowser({
 
         <EasterEggOverlay />
       </div>
-    </MotionConfig>
   );
 }

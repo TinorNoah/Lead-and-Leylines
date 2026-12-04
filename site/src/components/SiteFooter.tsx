@@ -4,7 +4,7 @@ import Link from "next/link";
 import { ExternalLink, History } from "lucide-react";
 
 import { getModeContent } from "@/content/modes";
-import { PACK_CREDITS } from "@/content/packStory";
+import { PACK_CREDITS } from "@/content/credits";
 import { openReleaseTimeline } from "@/lib/easterEggs";
 import { useModePreference } from "@/lib/preferences";
 import type { PackInfo } from "@/lib/types";
@@ -82,7 +82,7 @@ export function SiteFooter({ pack, modCount, releaseTag, source }: Props) {
 
         <div className="space-y-2.5 text-sm">
           <h2 className="font-mono text-xs uppercase tracking-wider text-muted">
-            {copy.home.faq.creditsTitle}
+            {mode === "lead" ? "Engineering & Pack Credits" : "Keepers & Builders"}
           </h2>
           <ul className="space-y-2 text-muted">
             {PACK_CREDITS.map((credit) => (

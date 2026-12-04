@@ -1,3 +1,4 @@
+import precomputedLayout from "@/data/graph-layout.json";
 import type { EnrichedMod } from "@/lib/types";
 
 export type DependencyEdgeKind = "library" | "addon" | "compat" | "ecosystem";
@@ -236,7 +237,63 @@ export function parseDependencyEdges(mods: EnrichedMod[]): DependencyEdge[] {
   return edges;
 }
 
-export function computeLeylineGraph(mods: EnrichedMod[]): LeylineGraph {
+export function computeLeylineGraph(
+  mods: EnrichedMod[],
+  options?: { forceRecompute?: boolean },
+): LeylineGraph {
+  const layout = precomputedLayout as unknown as {
+    boundingRadius: number;
+    topHubIds: string[];
+    edges: Array<[string, string, DependencyEdgeKind]>;
+    coords: Record<string, [number, number, number, number, number, number, number, number]>;
+  };
+
+  if (
+    !options?.forceRecompute &&
+    mods.length > 100 &&
+    mods.length === Object.keys(layout.coords).length &&
+    mods.every((m) => Boolean(layout.coords[m.file]))
+  ) {
+    const nodeIndexById = new Map<string, number>();
+    const upstream = new Map<string, string[]>();
+    const downstream = new Map<string, string[]>();
+
+    const nodes: GraphNode[] = mods.map((mod, i) => {
+      nodeIndexById.set(mod.file, i);
+      const [x, y, z, cx, cy, cz, degree, downstreamCount] = layout.coords[mod.file]!;
+      return {
+        id: mod.file,
+        mod,
+        x,
+        y,
+        z,
+        constellationX: cx,
+        constellationY: cy,
+        constellationZ: cz,
+        degree,
+        downstreamCount,
+      };
+    });
+
+    const edges: DependencyEdge[] = layout.edges.map(([source, target, kind]) => {
+      if (!upstream.has(source)) upstream.set(source, []);
+      upstream.get(source)!.push(target);
+      if (!downstream.has(target)) downstream.set(target, []);
+      downstream.get(target)!.push(source);
+      return { source, target, kind };
+    });
+
+    return {
+      nodes,
+      edges,
+      nodeIndexById,
+      upstream,
+      downstream,
+      topHubIds: layout.topHubIds,
+      boundingRadius: layout.boundingRadius,
+    };
+  }
+
   const edges = parseDependencyEdges(mods);
   const nodeIndexById = new Map<string, number>();
   const upstream = new Map<string, string[]>();

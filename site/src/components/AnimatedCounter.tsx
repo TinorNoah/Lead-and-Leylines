@@ -1,6 +1,5 @@
 "use client";
 
-import { animate } from "animejs";
 import { useEffect, useRef } from "react";
 
 import { useModePreference, useReducedMotionPreference } from "@/lib/preferences";
@@ -50,31 +49,32 @@ export function AnimatedCounter({
       return;
     }
 
-    const proxy = { n: from };
-    const anim = animate(proxy, {
-      n: value,
-      duration: mode === "lead" ? Math.min(duration, 260) : duration,
-      ease: mode === "lead" ? "linear" : "outExpo",
-      onUpdate: () => {
-        if (spanRef.current) {
-          const rounded =
-            mode === "lead" && Math.abs(value - from) > 20
-              ? Math.round(proxy.n / 4) * 4
-              : Math.round(proxy.n);
-          spanRef.current.textContent = String(rounded);
-        }
-      },
-      onComplete: () => {
-        prevValueRef.current = value;
-        if (spanRef.current) {
-          spanRef.current.textContent = String(value);
-        }
-      },
-    });
+    const totalMs = mode === "lead" ? Math.min(duration, 260) : duration;
+    const startAt = performance.now();
+    let rafId = 0;
 
+    const tick = (now: number) => {
+      const p = Math.min(1, (now - startAt) / Math.max(1, totalMs));
+      const eased = mode === "lead" ? p : p === 1 ? 1 : 1 - Math.pow(2, -10 * p);
+      const current = from + (value - from) * eased;
+      if (spanRef.current) {
+        const rounded =
+          mode === "lead" && Math.abs(value - from) > 20 && p < 1
+            ? Math.round(current / 4) * 4
+            : Math.round(current);
+        spanRef.current.textContent = String(rounded);
+      }
+      if (p < 1) {
+        rafId = requestAnimationFrame(tick);
+      } else {
+        prevValueRef.current = value;
+      }
+    };
+
+    rafId = requestAnimationFrame(tick);
     return () => {
+      cancelAnimationFrame(rafId);
       prevValueRef.current = value;
-      anim.revert();
     };
   }, [value, duration, animateOnMount, reducedMotion, mode]);
 

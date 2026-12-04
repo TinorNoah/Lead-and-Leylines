@@ -1,7 +1,5 @@
 "use client";
 
-import { createTimeline, spring, stagger } from "animejs";
-
 import type { DualityMode } from "@/lib/preferences";
 
 export type LoadRevealController = {
@@ -10,7 +8,8 @@ export type LoadRevealController = {
 };
 
 /**
- * Orchestrates the Pass-5 hero load reveal on `/` (or inside `/design-lab` preview).
+ * Orchestrates the Pass-5 hero load reveal on `/` (or inside `/design-lab` preview)
+ * using native Web Animations API (WAAPI) so zero heavy animation runtime loads at boot.
  * Animates ONLY clip-path, transform, and opacity; keeps `<h1>` visible within <= 300ms.
  */
 export function playModeLoadReveal(
@@ -30,7 +29,25 @@ export function playModeLoadReveal(
   const ctas = Array.from(heroEl.querySelectorAll<HTMLElement>("[data-hero-cta]"));
   const media = heroEl.querySelector<HTMLElement>("[data-hero-media]");
 
+  const running: Animation[] = [];
+  let timer: number | null = null;
+  let decodeTimer: number | null = null;
+
+  const track = (el: Element | null | undefined, keyframes: Keyframe[], opts: KeyframeAnimationOptions) => {
+    if (!el || typeof el.animate !== "function") return;
+    running.push(el.animate(keyframes, { fill: "both", ...opts }));
+  };
+
   const clearInlineStyles = () => {
+    for (const anim of running) {
+      try {
+        anim.cancel();
+      } catch {
+        // Ignore already finished animations.
+      }
+    }
+    running.length = 0;
+
     for (const el of [...words, ...stats, ...ctas]) {
       el.style.opacity = "";
       el.style.transform = "";
@@ -50,23 +67,11 @@ export function playModeLoadReveal(
     }
   };
 
-  let timer: number | null = null;
-  let decodeTimer: number | null = null;
-  const tl = createTimeline({
-    onComplete: () => {
-      if (settled) return;
-      settled = true;
-      clearInlineStyles();
-      onComplete?.();
-    },
-  });
-
   const settleImmediately = () => {
     if (settled) return;
     settled = true;
     if (timer !== null) window.clearTimeout(timer);
     if (decodeTimer !== null) window.clearInterval(decodeTimer);
-    tl.pause();
     clearInlineStyles();
     onComplete?.();
   };
@@ -75,25 +80,9 @@ export function playModeLoadReveal(
     if (overlayEl) {
       overlayEl.style.display = "block";
       overlayEl.style.opacity = "1";
-      tl.add(
-        overlayEl,
-        {
-          opacity: [1, 0],
-          duration: 150,
-          ease: "linear",
-        },
-        0,
-      );
+      track(overlayEl, [{ opacity: 1 }, { opacity: 0 }], { duration: 150, easing: "linear" });
     } else {
-      tl.add(
-        heroEl,
-        {
-          opacity: [0.65, 1],
-          duration: 150,
-          ease: "linear",
-        },
-        0,
-      );
+      track(heroEl, [{ opacity: 0.65 }, { opacity: 1 }], { duration: 150, easing: "linear" });
     }
     timer = window.setTimeout(settleImmediately, 170);
     return { skip: settleImmediately, dispose: settleImmediately };
@@ -109,93 +98,99 @@ export function playModeLoadReveal(
       const shutterTop = overlayEl.querySelector<HTMLElement>("[data-lr-shutter-top]");
       const shutterBot = overlayEl.querySelector<HTMLElement>("[data-lr-shutter-bot]");
 
-      if (plotter) {
-        tl.add(plotter, { scaleX: [0, 1], opacity: [0.4, 1, 0], duration: 280, ease: "outQuad" }, 0);
-      }
-      if (gridBox) {
-        tl.add(
-          gridBox,
-          {
-            clipPath: ["inset(46% 46% 46% 46%)", "inset(0% 0% 0% 0%)"],
-            opacity: [0.95, 0.95, 0],
-            duration: 420,
-            ease: "outCubic",
-          },
-          60,
-        );
-      }
-      if (shutterTop) {
-        tl.add(shutterTop, { translateY: ["0%", "-105%"], duration: 340, ease: "inOutQuart" }, 180);
-      }
-      if (shutterBot) {
-        tl.add(shutterBot, { translateY: ["0%", "105%"], duration: 340, ease: "inOutQuart" }, 180);
-      }
-      tl.add(overlayEl, { opacity: [1, 0], duration: 180, ease: "linear" }, 460);
+      track(
+        plotter,
+        [
+          { transform: "scaleX(0)", opacity: 0.4 },
+          { transform: "scaleX(1)", opacity: 1, offset: 0.65 },
+          { transform: "scaleX(1)", opacity: 0 },
+        ],
+        { duration: 280, easing: "cubic-bezier(0.25, 1, 0.5, 1)" },
+      );
+      track(
+        gridBox,
+        [
+          { clipPath: "inset(46% 46% 46% 46%)", opacity: 0.95 },
+          { clipPath: "inset(0% 0% 0% 0%)", opacity: 0.95, offset: 0.72 },
+          { clipPath: "inset(0% 0% 0% 0%)", opacity: 0 },
+        ],
+        { duration: 420, delay: 60, easing: "cubic-bezier(0.33, 1, 0.68, 1)" },
+      );
+      track(
+        shutterTop,
+        [{ transform: "translateY(0%)" }, { transform: "translateY(-105%)" }],
+        { duration: 340, delay: 180, easing: "cubic-bezier(0.77, 0, 0.175, 1)" },
+      );
+      track(
+        shutterBot,
+        [{ transform: "translateY(0%)" }, { transform: "translateY(105%)" }],
+        { duration: 340, delay: 180, easing: "cubic-bezier(0.77, 0, 0.175, 1)" },
+      );
+      track(overlayEl, [{ opacity: 1 }, { opacity: 0 }], {
+        duration: 180,
+        delay: 460,
+        easing: "linear",
+      });
     }
 
-    // Word-by-word stamp with press-thunk overshoot starting at 260ms so h1 is visible <= 300ms
-    if (words.length > 0) {
-      for (const w of words) w.style.willChange = "transform, opacity";
-      tl.add(
-        words,
+    words.forEach((w, idx) => {
+      w.style.willChange = "transform, opacity";
+      track(
+        w,
+        [
+          { opacity: 0.25, transform: "translateY(10px) scale(0.96)" },
+          { opacity: 1, transform: "translateY(-2px) scale(1.03)", offset: 0.68 },
+          { opacity: 1, transform: "translateY(0px) scale(1)" },
+        ],
         {
-          opacity: [0.25, 1],
-          translateY: [10, -2, 0],
-          scale: [0.96, 1.03, 1],
           duration: 320,
-          delay: stagger(55),
-          ease: "outBack(1.8)",
+          delay: 240 + idx * 55,
+          easing: "cubic-bezier(0.34, 1.56, 0.64, 1)",
         },
-        240,
       );
-    }
+    });
 
-    if (stats.length > 0) {
-      for (const s of stats) s.style.willChange = "transform, opacity";
-      tl.add(
-        stats,
-        {
-          opacity: [0.2, 1],
-          translateY: [-8, 0],
-          duration: 280,
-          delay: stagger(65),
-          ease: "outCubic",
-        },
-        520,
+    stats.forEach((s, idx) => {
+      s.style.willChange = "transform, opacity";
+      track(
+        s,
+        [
+          { opacity: 0.2, transform: "translateY(-8px)" },
+          { opacity: 1, transform: "translateY(0px)" },
+        ],
+        { duration: 280, delay: 520 + idx * 65, easing: "cubic-bezier(0.33, 1, 0.68, 1)" },
       );
-    }
+    });
 
-    if (ctas.length > 0) {
-      for (const c of ctas) c.style.willChange = "transform, opacity";
-      tl.add(
-        ctas,
+    ctas.forEach((c, idx) => {
+      c.style.willChange = "transform, opacity";
+      track(
+        c,
+        [
+          { opacity: 0.2, transform: "translateX(-10px) scale(0.97)" },
+          { opacity: 1, transform: "translateX(0px) scale(1)" },
+        ],
         {
-          opacity: [0.2, 1],
-          translateX: [-10, 0],
-          scale: [0.97, 1],
           duration: 260,
-          delay: stagger(55),
-          ease: "outBack(1.4)",
+          delay: 780 + idx * 55,
+          easing: "cubic-bezier(0.34, 1.45, 0.64, 1)",
         },
-        780,
       );
-    }
+    });
 
     if (media) {
-      media.style.willChange = "clip-path, transform, opacity";
-      tl.add(
+      media.style.willChange = "clip-path, opacity";
+      track(
         media,
-        {
-          opacity: [0.25, 1],
-          clipPath: ["inset(0% 100% 0% 0%)", "inset(0% 0% 0% 0%)"],
-          duration: 460,
-          ease: "outCubic",
-        },
-        560,
+        [
+          { opacity: 0.25, clipPath: "inset(0% 100% 0% 0%)" },
+          { opacity: 1, clipPath: "inset(0% 0% 0% 0%)" },
+        ],
+        { duration: 460, delay: 560, easing: "cubic-bezier(0.33, 1, 0.68, 1)" },
       );
     }
 
-    timer = window.setTimeout(settleImmediately, 1650);
+    timer = window.setTimeout(settleImmediately, 1600);
   } else {
     // Leylines: "Rift opening" (~1750ms)
     if (overlayEl) {
@@ -206,59 +201,48 @@ export function playModeLoadReveal(
       const ring = overlayEl.querySelector<SVGElement>("[data-lr-rune-ring]");
       const aurora = overlayEl.querySelector<HTMLElement>("[data-lr-aurora]");
 
-      if (spark) {
-        tl.add(
-          spark,
-          {
-            scale: [0.2, 1.5, 0.4],
-            opacity: [0, 1, 0],
-            duration: 360,
-            ease: "outCubic",
-          },
-          0,
-        );
-      }
-      if (iris) {
-        tl.add(
-          iris,
-          {
-            clipPath: ["circle(0% at 50% 50%)", "circle(85% at 50% 50%)"],
-            opacity: [0.95, 0],
-            duration: 580,
-            ease: "outExpo",
-          },
-          100,
-        );
-      }
-      if (ring) {
-        tl.add(
-          ring,
-          {
-            scale: [0.35, 1.35],
-            rotate: [0, 48],
-            opacity: [0, 0.9, 0],
-            duration: 720,
-            ease: "outCubic",
-          },
-          80,
-        );
-      }
-      if (aurora) {
-        tl.add(
-          aurora,
-          {
-            opacity: [0, 0.65, 0],
-            scale: [0.9, 1.08],
-            duration: 900,
-            ease: "outSine",
-          },
-          220,
-        );
-      }
-      tl.add(overlayEl, { opacity: [1, 0], duration: 240, ease: "linear" }, 620);
+      track(
+        spark,
+        [
+          { transform: "scale(0.2)", opacity: 0 },
+          { transform: "scale(1.5)", opacity: 1, offset: 0.45 },
+          { transform: "scale(0.4)", opacity: 0 },
+        ],
+        { duration: 360, easing: "cubic-bezier(0.33, 1, 0.68, 1)" },
+      );
+      track(
+        iris,
+        [
+          { clipPath: "circle(0% at 50% 50%)", opacity: 0.95 },
+          { clipPath: "circle(85% at 50% 50%)", opacity: 0 },
+        ],
+        { duration: 580, delay: 100, easing: "cubic-bezier(0.16, 1, 0.3, 1)" },
+      );
+      track(
+        ring,
+        [
+          { transform: "scale(0.35) rotate(0deg)", opacity: 0 },
+          { transform: "scale(1.05) rotate(32deg)", opacity: 0.9, offset: 0.5 },
+          { transform: "scale(1.35) rotate(48deg)", opacity: 0 },
+        ],
+        { duration: 720, delay: 80, easing: "cubic-bezier(0.33, 1, 0.68, 1)" },
+      );
+      track(
+        aurora,
+        [
+          { opacity: 0, transform: "scale(0.9)" },
+          { opacity: 0.65, transform: "scale(1.02)", offset: 0.45 },
+          { opacity: 0, transform: "scale(1.08)" },
+        ],
+        { duration: 900, delay: 220, easing: "ease-out" },
+      );
+      track(overlayEl, [{ opacity: 1 }, { opacity: 0 }], {
+        duration: 240,
+        delay: 620,
+        easing: "linear",
+      });
     }
 
-    // SGA-to-Latin decode on headline words (keeps h1 readable within <= 300ms)
     if (words.length > 0) {
       for (const w of words) {
         w.style.willChange = "opacity, transform";
@@ -275,63 +259,56 @@ export function playModeLoadReveal(
         }
       }, 95);
 
-      tl.add(
-        words,
-        {
-          opacity: [0.45, 1],
-          translateY: [8, 0],
-          duration: 360,
-          delay: stagger(55),
-          ease: "outCubic",
-        },
-        200,
-      );
+      words.forEach((w, wIdx) => {
+        track(
+          w,
+          [
+            { opacity: 0.45, transform: "translateY(8px)" },
+            { opacity: 1, transform: "translateY(0px)" },
+          ],
+          { duration: 360, delay: 200 + wIdx * 55, easing: "cubic-bezier(0.33, 1, 0.68, 1)" },
+        );
+      });
     }
 
-    if (stats.length > 0) {
-      for (const s of stats) s.style.willChange = "transform, opacity";
-      tl.add(
-        stats,
-        {
-          opacity: [0.25, 1],
-          translateY: [10, 0],
-          duration: 420,
-          delay: stagger(75),
-          ease: "outCubic",
-        },
-        540,
+    stats.forEach((s, idx) => {
+      s.style.willChange = "transform, opacity";
+      track(
+        s,
+        [
+          { opacity: 0.25, transform: "translateY(10px)" },
+          { opacity: 1, transform: "translateY(0px)" },
+        ],
+        { duration: 420, delay: 540 + idx * 75, easing: "cubic-bezier(0.33, 1, 0.68, 1)" },
       );
-    }
+    });
 
-    if (ctas.length > 0) {
-      for (const c of ctas) c.style.willChange = "transform, opacity";
-      tl.add(
-        ctas,
-        {
-          opacity: [0.2, 1],
-          scale: [0.94, 1],
-          delay: stagger(65),
-          ease: spring({ stiffness: 200, damping: 18 }),
-        },
-        820,
+    ctas.forEach((c, idx) => {
+      c.style.willChange = "transform, opacity";
+      track(
+        c,
+        [
+          { opacity: 0.2, transform: "scale(0.94)" },
+          { opacity: 1, transform: "scale(1.02)", offset: 0.65 },
+          { opacity: 1, transform: "scale(1)" },
+        ],
+        { duration: 420, delay: 820 + idx * 65, easing: "cubic-bezier(0.22, 1, 0.36, 1)" },
       );
-    }
+    });
 
     if (media) {
       media.style.willChange = "clip-path, opacity";
-      tl.add(
+      track(
         media,
-        {
-          opacity: [0.2, 1],
-          clipPath: ["circle(12% at 50% 50%)", "circle(100% at 50% 50%)"],
-          duration: 620,
-          ease: "outCubic",
-        },
-        560,
+        [
+          { opacity: 0.2, clipPath: "circle(12% at 50% 50%)" },
+          { opacity: 1, clipPath: "circle(100% at 50% 50%)" },
+        ],
+        { duration: 620, delay: 560, easing: "cubic-bezier(0.33, 1, 0.68, 1)" },
       );
     }
 
-    timer = window.setTimeout(settleImmediately, 1800);
+    timer = window.setTimeout(settleImmediately, 1780);
   }
 
   return {

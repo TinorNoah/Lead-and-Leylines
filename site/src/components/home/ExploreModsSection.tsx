@@ -9,25 +9,26 @@ import { useEffect, useMemo, useRef, useState } from "react";
 import { LeylineGraph2D } from "@/components/LeylineGraph2D";
 import { ModCard } from "@/components/ModCard";
 import { Button } from "@/components/ui/button";
+import type { ModeHomeCopy } from "@/content/homeModes";
 import type { ModeCopy } from "@/content/modes";
-import type { LeylineGraph } from "@/lib/dependencies";
+import { computeLeylineGraph } from "@/lib/dependencies";
+import { useEffectsTier } from "@/lib/effectsTier";
 import { displayName } from "@/lib/format";
 import { buildModCardMetaMap } from "@/lib/modMeta";
-import { useMediaQuery, useReducedMotionPreference, useThemePreference } from "@/lib/preferences";
+import { useMediaQuery } from "@/lib/preferences";
 import type { DualityMode } from "@/lib/preferences";
 import type { EnrichedMod } from "@/lib/types";
 
-const LeylineGraphScene = dynamic(
-  () => import("@/components/LeylineGraphScene").then((m) => m.LeylineGraphScene),
+const LeylineGraphCanvas = dynamic(
+  () => import("@/components/LeylineGraphCanvas").then((m) => m.LeylineGraphCanvas),
   { ssr: false },
 );
 
 type Props = {
   mode: DualityMode;
-  copy: ModeCopy["home"]["explore"];
+  copy: ModeHomeCopy["explore"];
   modsPageCopy: ModeCopy["modsPage"];
-  graph: LeylineGraph;
-  modsByFile: Map<string, EnrichedMod>;
+  mods: EnrichedMod[];
   modCount: number;
 };
 
@@ -35,8 +36,7 @@ export function ExploreModsSection({
   mode,
   copy,
   modsPageCopy,
-  graph,
-  modsByFile,
+  mods,
   modCount,
 }: Props) {
   const router = useRouter();
@@ -49,9 +49,11 @@ export function ExploreModsSection({
     downstream: number;
   } | null>(null);
 
-  const [siteTheme] = useThemePreference();
-  const [, , reducedMotion] = useReducedMotionPreference();
-  const canUseWebGL = useMediaQuery("(min-width: 700px)", false);
+  const tier = useEffectsTier();
+  const canUseCanvas = useMediaQuery("(min-width: 700px)", false);
+
+  const graph = useMemo(() => computeLeylineGraph(mods), [mods]);
+  const modsByFile = useMemo(() => new Map(mods.map((m) => [m.file, m])), [mods]);
 
   useEffect(() => {
     const el = sectionRef.current;
@@ -68,7 +70,8 @@ export function ExploreModsSection({
     return () => io.disconnect();
   }, []);
 
-  const show3D = nearViewport && canUseWebGL && !reducedMotion;
+  const showInteractiveCanvas =
+    nearViewport && canUseCanvas && tier === "full" && graph.nodes.length > 300;
 
   const featuredMods = useMemo(
     () =>
@@ -78,10 +81,7 @@ export function ExploreModsSection({
     [modsByFile, modsPageCopy.featuredModFiles],
   );
 
-  const cardMetaMap = useMemo(
-    () => buildModCardMetaMap(Array.from(modsByFile.values()), graph),
-    [modsByFile, graph],
-  );
+  const cardMetaMap = useMemo(() => buildModCardMetaMap(mods, graph), [mods, graph]);
 
   return (
     <section id="explore-mods" ref={sectionRef} aria-labelledby="explore-mods-heading" className="cv-section space-y-6">
@@ -106,7 +106,7 @@ export function ExploreModsSection({
       <div className="mode-card hero-graph-stage relative h-[360px] overflow-hidden border border-rule sm:h-[420px]">
         {nearViewport ? (
           <>
-            <div className={show3D && sceneReady ? "pointer-events-none absolute inset-0 opacity-0 transition-opacity duration-300" : "absolute inset-0"}>
+            <div className={showInteractiveCanvas && sceneReady ? "pointer-events-none absolute inset-0 opacity-0 transition-opacity duration-300" : "absolute inset-0"}>
               <LeylineGraph2D
                 graph={graph}
                 mode={mode}
@@ -127,12 +127,11 @@ export function ExploreModsSection({
               />
             </div>
 
-            {show3D ? (
+            {showInteractiveCanvas ? (
               <div className={sceneReady ? "absolute inset-0 opacity-100 transition-opacity duration-300" : "pointer-events-none absolute inset-0 opacity-0"}>
-                <LeylineGraphScene
+                <LeylineGraphCanvas
                   graph={graph}
                   mode={mode}
-                  siteTheme={siteTheme}
                   active={nearViewport}
                   onSelectMod={(mod) => {
                     router.push(`/mods?mod=${encodeURIComponent(mod.file)}`);

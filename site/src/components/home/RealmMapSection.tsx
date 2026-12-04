@@ -1,10 +1,10 @@
 "use client";
 
-import { animate } from "animejs";
 import { Eye, Lock, Radar, Sparkles } from "lucide-react";
 import { useEffect, useMemo, useRef, useState } from "react";
 
 import { FRACTURED_REALMS, type FracturedRealmNode } from "@/content/packWorld";
+import { loadAnime } from "@/lib/anime";
 import { useReducedMotionPreference, type DualityMode } from "@/lib/preferences";
 import { cn } from "@/lib/utils";
 
@@ -94,40 +94,54 @@ export function RealmMapSection({ mode, showSpoilers, onToggleSpoilers }: Props)
     const svg = svgRef.current;
     if (!el || !svg) return;
 
+    let cancelled = false;
     const io = new IntersectionObserver(
       (entries) => {
         if (!entries.some((e) => e.isIntersecting) || hasDrawnRef.current) return;
         hasDrawnRef.current = true;
-        const lines = svg.querySelectorAll<SVGPathElement>("[data-spiral-arc]");
-        lines.forEach((line, idx) => {
-          const len = line.getTotalLength();
-          line.style.strokeDasharray = String(len);
-          line.style.strokeDashoffset = String(len);
-          animate(line, {
-            strokeDashoffset: 0,
-            duration: 520,
-            delay: idx * 35,
-            ease: "outQuad",
+        void loadAnime().then(({ animate }) => {
+          if (cancelled || !svg.isConnected) return;
+          const lines = svg.querySelectorAll<SVGPathElement>("[data-spiral-arc]");
+          lines.forEach((line, idx) => {
+            const len = line.getTotalLength();
+            line.style.strokeDasharray = String(len);
+            line.style.strokeDashoffset = String(len);
+            animate(line, {
+              strokeDashoffset: 0,
+              duration: 520,
+              delay: idx * 35,
+              ease: "outQuad",
+            });
           });
         });
       },
       { threshold: 0.2 },
     );
     io.observe(el);
-    return () => io.disconnect();
+    return () => {
+      cancelled = true;
+      io.disconnect();
+    };
   }, [isLead, reducedMotion]);
 
   // Lead subtle radar sweep arm (paused on reduced motion)
   useEffect(() => {
     if (!isLead || reducedMotion || !sweepRef.current) return;
-    const anim = animate(sweepRef.current, {
-      rotate: 360,
-      duration: 9000,
-      ease: "linear",
-      loop: true,
+    const sweepEl = sweepRef.current;
+    let cancelled = false;
+    let anim: { pause: () => void } | null = null;
+    void loadAnime().then(({ animate }) => {
+      if (cancelled || !sweepEl.isConnected) return;
+      anim = animate(sweepEl, {
+        rotate: 360,
+        duration: 9000,
+        ease: "linear",
+        loop: true,
+      });
     });
     return () => {
-      anim.pause();
+      cancelled = true;
+      anim?.pause();
     };
   }, [isLead, reducedMotion]);
 

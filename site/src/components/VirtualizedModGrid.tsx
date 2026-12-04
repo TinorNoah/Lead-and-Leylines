@@ -1,12 +1,12 @@
 "use client";
 
 import { useWindowVirtualizer } from "@tanstack/react-virtual";
-import { animate, stagger } from "animejs";
 import { useEffect, useLayoutEffect, useMemo, useRef, useState } from "react";
 
 import type { HoverTriggerKind } from "@/components/cards/types";
 import { EnchantedText } from "@/components/EnchantedText";
 import { ModCard, type CardDensity } from "@/components/ModCard";
+import { loadAnime } from "@/lib/anime";
 import { buildModCardMetaMap, type ModCardMeta } from "@/lib/modMeta";
 import { useModePreference, useReducedMotionPreference, type DualityMode } from "@/lib/preferences";
 import type { CategorySummary, EnrichedMod } from "@/lib/types";
@@ -239,15 +239,21 @@ export function VirtualizedModGrid({
     const targets = Array.from(container.querySelectorAll<HTMLElement>("[data-mod-file]")).slice(0, 12);
     if (targets.length === 0) return;
 
-    const anim = animate(targets, {
-      opacity: [0.55, 1],
-      translateY: [10, 0],
-      duration: 210,
-      delay: stagger(12, { from: "center" }),
-      ease: "outQuad",
+    let cancelled = false;
+    let activeAnim: { pause: () => void } | null = null;
+    void loadAnime().then(({ animate, stagger }) => {
+      if (cancelled || !container.isConnected) return;
+      activeAnim = animate(targets, {
+        opacity: [0.55, 1],
+        translateY: [10, 0],
+        duration: 210,
+        delay: stagger(12, { from: "center" }),
+        ease: "outQuad",
+      });
     });
     return () => {
-      anim.pause();
+      cancelled = true;
+      activeAnim?.pause();
     };
   }, [filterSig, mods.length, reducedMotion]);
 

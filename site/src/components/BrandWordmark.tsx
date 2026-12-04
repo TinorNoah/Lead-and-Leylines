@@ -1,8 +1,8 @@
 "use client";
 
-import { animate, stagger } from "animejs";
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 
+import { loadAnime } from "@/lib/anime";
 import { useModePreference, useReducedMotionPreference } from "@/lib/preferences";
 import { playUiSound } from "@/lib/sound";
 import { cn } from "@/lib/utils";
@@ -29,10 +29,12 @@ export function BrandWordmark({ text = "Lead & Leylines", className }: Props) {
   const [hovered, setHovered] = useState(false);
   const [mode] = useModePreference();
   const [, , reducedMotion] = useReducedMotionPreference();
+  const hoverTokenRef = useRef(0);
 
   const chars = useMemo(() => [...text], [text]);
 
   const stopAnims = useCallback(() => {
+    hoverTokenRef.current += 1;
     wordAnimRef.current?.pause();
     lineAnimRef.current?.pause();
   }, []);
@@ -58,45 +60,49 @@ export function BrandWordmark({ text = "Lead & Leylines", className }: Props) {
       if (!root) return;
 
       stopAnims();
+      const token = hoverTokenRef.current;
       if (playAudio) playUiSound(mode, "click");
 
-      if (mode === "lead") {
-        const reels = root.querySelectorAll<HTMLElement>("[data-brand-reel]");
-        if (reels.length > 0) {
-          wordAnimRef.current = animate(reels, {
-            translateY: "-50%",
-            duration: 540,
-            delay: stagger(42),
-            ease: "outBack(1.35)",
+      void loadAnime().then(({ animate, stagger }) => {
+        if (hoverTokenRef.current !== token || !root.isConnected) return;
+        if (mode === "lead") {
+          const reels = root.querySelectorAll<HTMLElement>("[data-brand-reel]");
+          if (reels.length > 0) {
+            wordAnimRef.current = animate(reels, {
+              translateY: "-50%",
+              duration: 540,
+              delay: stagger(42),
+              ease: "outBack(1.35)",
+            });
+          }
+          if (lineRef.current) {
+            lineAnimRef.current = animate(lineRef.current, {
+              scaleX: 1,
+              duration: 620,
+              ease: "outCubic",
+            });
+          }
+          return;
+        }
+
+        const glyphs = root.querySelectorAll<HTMLElement>("[data-brand-glyph]");
+        if (glyphs.length > 0) {
+          wordAnimRef.current = animate(glyphs, {
+            translateY: [
+              { to: -3.5, duration: 340, ease: "outSine" },
+              { to: 0, duration: 380, ease: "inOutSine" },
+            ],
+            delay: stagger(50),
           });
         }
         if (lineRef.current) {
           lineAnimRef.current = animate(lineRef.current, {
             scaleX: 1,
-            duration: 620,
+            duration: 650,
             ease: "outCubic",
           });
         }
-        return;
-      }
-
-      const glyphs = root.querySelectorAll<HTMLElement>("[data-brand-glyph]");
-      if (glyphs.length > 0) {
-        wordAnimRef.current = animate(glyphs, {
-          translateY: [
-            { to: -3.5, duration: 340, ease: "outSine" },
-            { to: 0, duration: 380, ease: "inOutSine" },
-          ],
-          delay: stagger(50),
-        });
-      }
-      if (lineRef.current) {
-        lineAnimRef.current = animate(lineRef.current, {
-          scaleX: 1,
-          duration: 650,
-          ease: "outCubic",
-        });
-      }
+      });
     },
     [mode, reducedMotion, stopAnims],
   );
@@ -108,42 +114,46 @@ export function BrandWordmark({ text = "Lead & Leylines", className }: Props) {
     if (!root) return;
 
     stopAnims();
+    const token = hoverTokenRef.current;
 
-    if (mode === "lead") {
-      const reels = root.querySelectorAll<HTMLElement>("[data-brand-reel]");
-      if (reels.length > 0) {
-        wordAnimRef.current = animate(reels, {
-          translateY: "0%",
-          duration: 440,
-          delay: stagger(24, { from: "last" }),
+    void loadAnime().then(({ animate, stagger }) => {
+      if (hoverTokenRef.current !== token || !root.isConnected) return;
+      if (mode === "lead") {
+        const reels = root.querySelectorAll<HTMLElement>("[data-brand-reel]");
+        if (reels.length > 0) {
+          wordAnimRef.current = animate(reels, {
+            translateY: "0%",
+            duration: 440,
+            delay: stagger(24, { from: "last" }),
+            ease: "outQuad",
+          });
+        }
+        if (lineRef.current) {
+          lineAnimRef.current = animate(lineRef.current, {
+            scaleX: 0,
+            duration: 380,
+            ease: "outQuad",
+          });
+        }
+        return;
+      }
+
+      const glyphs = root.querySelectorAll<HTMLElement>("[data-brand-glyph]");
+      if (glyphs.length > 0) {
+        wordAnimRef.current = animate(glyphs, {
+          translateY: 0,
+          duration: 360,
           ease: "outQuad",
         });
       }
       if (lineRef.current) {
         lineAnimRef.current = animate(lineRef.current, {
           scaleX: 0,
-          duration: 380,
+          duration: 420,
           ease: "outQuad",
         });
       }
-      return;
-    }
-
-    const glyphs = root.querySelectorAll<HTMLElement>("[data-brand-glyph]");
-    if (glyphs.length > 0) {
-      wordAnimRef.current = animate(glyphs, {
-        translateY: 0,
-        duration: 360,
-        ease: "outQuad",
-      });
-    }
-    if (lineRef.current) {
-      lineAnimRef.current = animate(lineRef.current, {
-        scaleX: 0,
-        duration: 420,
-        ease: "outQuad",
-      });
-    }
+    });
   }, [mode, reducedMotion, stopAnims]);
 
   // Also trigger calmly on keyboard focus of the enclosing header link and on pack easter eggs.

@@ -3,7 +3,7 @@
 import { Check, Copy, Cpu, HardDrive, MessageSquare, Server, Terminal } from "lucide-react";
 import { useState } from "react";
 
-import type { ModeCopy } from "@/content/modes";
+import type { ModeHomeCopy } from "@/content/homeModes";
 import { CAMPAIGN_METRICS, JVM_ARGS_SNIPPET, LAUNCHER_GUIDES } from "@/content/packStory";
 import type { DualityMode } from "@/lib/preferences";
 import type { PackInfo } from "@/lib/types";
@@ -11,7 +11,7 @@ import { cn } from "@/lib/utils";
 
 type Props = {
   mode: DualityMode;
-  copy: ModeCopy["home"]["gettingStarted"];
+  copy: ModeHomeCopy["gettingStarted"];
   pack: PackInfo;
 };
 
