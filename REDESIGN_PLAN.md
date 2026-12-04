@@ -1,0 +1,75 @@
+# Lead & Leylines Website Redesign Plan
+
+> Working branch: `redesign/two-identities` (branched from `main` @ `58d510f`)
+
+---
+
+## 1. Current Component & Architecture Map (`site/`)
+
+| Area | Files | Current Role |
+|---|---|---|
+| **App Routes** | [`site/src/app/layout.tsx`](site/src/app/layout.tsx), [`page.tsx`](site/src/app/page.tsx), [`category/[slug]/page.tsx`](site/src/app/category/[slug]/page.tsx), [`opengraph-image.tsx`](site/src/app/opengraph-image.tsx), [`icon.svg`](site/src/app/icon.svg) | Single-route app (`/`) rendering `SiteHeader` + `CatalogBrowser` directly; `Newsreader`, `IBM Plex Sans`, `IBM Plex Mono` fonts; pre-paint theme/mode/reduced-motion init script. |
+| **API Routes** | [`api/health/route.ts`](site/src/app/api/health/route.ts), [`api/mods/route.ts`](site/src/app/api/mods/route.ts), [`api/releases/route.ts`](site/src/app/api/releases/route.ts), [`api/revalidate/route.ts`](site/src/app/api/revalidate/route.ts) | Live GitHub release + CurseForge/Modrinth metadata hydration and disk snapshot caching (`catalog.json` seed fallback). |
+| **Header / Controls** | [`SiteHeader.tsx`](site/src/components/SiteHeader.tsx), [`ThemeToggle.tsx`](site/src/components/ThemeToggle.tsx), [`EnchantedText.tsx`](site/src/components/EnchantedText.tsx), [`EasterEggOverlay.tsx`](site/src/components/EasterEggOverlay.tsx) | Header with emblem easter egg (5 clicks -> `level-30`), release pills, `Lead / Leyline` toggle, Settings menu (`Motion`, `Paper/Slate`). |
+| **Dependency Hero** | [`LeylineGraphHero.tsx`](site/src/components/LeylineGraphHero.tsx), [`LeylineGraphScene.tsx`](site/src/components/LeylineGraphScene.tsx), [`LeylineGraph2D.tsx`](site/src/components/LeylineGraph2D.tsx) | 3D React Three Fiber + instanced shader constellation over 2D SVG poster; top 12 ecosystem hubs, chain hover highlighting. |
+| **Catalog & Views** | [`CatalogBrowser.tsx`](site/src/components/CatalogBrowser.tsx), [`CategoryCarousel.tsx`](site/src/components/CategoryCarousel.tsx), [`FilterSidebar.tsx`](site/src/components/FilterSidebar.tsx), [`MobileFilterSheet.tsx`](site/src/components/MobileFilterSheet.tsx), [`VirtualizedModGrid.tsx`](site/src/components/VirtualizedModGrid.tsx), [`ModCard.tsx`](site/src/components/ModCard.tsx), [`ModList.tsx`](site/src/components/ModList.tsx), [`ModDetailDrawer.tsx`](site/src/components/ModDetailDrawer.tsx), [`MinecraftTooltip.tsx`](site/src/components/MinecraftTooltip.tsx), [`CommandPalette.tsx`](site/src/components/CommandPalette.tsx), [`ReleaseTimeline.tsx`](site/src/components/ReleaseTimeline.tsx) | Full 623-mod browser: coverflow carousel, sticky search/filter/sort/view/density toolbar, tag sidebar, virtualized Cards/List/Grouped views, `⌘K` palette, `?mod=` URL drawer, and interactive Release Diff modal. |
+| **Libs & Data** | [`catalog.ts`](site/src/lib/catalog.ts), [`search.ts`](site/src/lib/search.ts), [`dependencies.ts`](site/src/lib/dependencies.ts), [`categoryThemes.ts`](site/src/lib/categoryThemes.ts), [`preferences.ts`](site/src/lib/preferences.ts), [`sga.ts`](site/src/lib/sga.ts), [`format.ts`](site/src/lib/format.ts), [`releaseDiff.ts`](site/src/lib/releaseDiff.ts), [`data/release-history.json`](site/src/data/release-history.json) | Static/cached snapshot loading, multi-signal ranked search, dependency edge parser, deterministic graph clustering, localStorage/DOM-attribute preference store. |
+
+---
+
+## 2. Two-Identity Token Architecture (`site/src/app/globals.css` + `layout.tsx`)
+
+Both identities (`data-mode="lead" | "leyline"`) and both themes (`data-theme="dark" | "light"`) are driven completely by semantic CSS custom properties mapped into Tailwind `@theme inline`:
+
+| Token Dimension | **Lead** (*Field Service Manual / Engineering Blueprint*) | **Leylines** (*Grimoire / Star Chart*) |
+|---|---|---|
+| **Dark Ground / Surface** | `#111417` gunmetal / `#181d21` steel plate / `#21282e` | `#0c0b18` deep indigo / `#141226` astral / `#1d1a36` |
+| **Light Ground / Surface** | `#eae8e0` blueprint stock / `#f5f3ec` | `#f3efe6` warm vellum / `#faf7f0` |
+| **Accents & Signals** | Brass `#d6a642` (`#8a5d0c` light), Oxidized Copper `#4f9e87`, Hazard Orange `#ea6b2b` | Arcane Violet `#a685ff` (`#5a36b8` light), Aurora Teal `#4fdcc7`, Pale Gold `#e7c774` |
+| **Display Typography** | `Barlow Condensed` (600–700, uppercase stencil tracking) | `Cormorant Garamond` (500–700, expressive italic + drop caps) |
+| **Body & Mono** | `IBM Plex Sans` + `IBM Plex Mono` | `IBM Plex Sans` + `IBM Plex Mono` |
+| **Geometry & Shadows** | `2px` card radius, `1px` badge radius, hairline rules, corner rivets/ticks, stamped edge shadow (`0 2px 0 #090b0d`) | `14px` card radius, `999px` pill badges, ornamental frames & star runes, soft ambient violet shadow |
+| **Backdrop Texture** | 24px / 96px millimeter blueprint grid | Drifting radial aurora/violet nebula (no grid) |
+| **Motion Tokens** | `--motion-fast: 110ms`, `--motion-base: 190ms`, `--motion-slow: 320ms`, `--ease-mode: cubic-bezier(0.2, 0.9, 0.2, 1)` (snappy mechanical shutters & stepped gear counters) | `--motion-fast: 200ms`, `--motion-base: 380ms`, `--motion-slow: 620ms`, `--ease-mode: cubic-bezier(0.22, 1, 0.36, 1)` (fluid spring & mask-bleed reveals) |
+| **Dependency Graph** | Right-angled orthogonal schematic traces + chamfered/octagonal nodes | Curved Bezier astral links with traveling pulse + glowing star nodes |
+| **Spacing & Type Scale** | Strict 8px grid (`--space-1: 8px` … `--space-12: 96px`), min `12px` mono-meta, `13px` UI, `15px` body, responsive clamp display hierarchy | Same 8px structural base with higher vertical breathing room (`--section-pad`) |
+
+---
+
+## 3. Route Map
+
+- `/` — **Narrative Showcase Homepage**: 8 scroll-driven sections (Hero, Interactive Two-Paths Switcher, 6 Gameplay Pillars, 10-Tier Tri-Act Progression with spoiler guard, Getting Started & Launcher Install Guide, v0.3.0 What's New, Lazy Dependency Graph Showpiece + Index Teaser, FAQ & Credits). Bookmark compatibility: legacy query links (`/?q=`, `/?category=`, `/?side=`, `/?tags=`, `/?mod=`) server-redirect to `/mods?...`.
+- `/mods` — **Full 623-Mod Catalog & Dependency Index**: Existing search, filter chips, Realm Carousel, single-row `>= 1024px` toolbar, exception-only side badges (`client-only` / `server-only`), curated player-facing descriptions, virtualized Cards/List/Grouped views, `⌘K` palette, `?mod=` drawer, plus `/mods/loading.tsx` skeleton.
+- `/category/[slug]` — Redirects to `/mods?category=<slug>`.
+- `/api/og?mode=lead|leyline` — Mode-specific dynamic Open Graph images + static `/opengraph-image`.
+- `/favicon-lead.svg` & `/favicon-leyline.svg` — Dynamic favicon synced to active mode (`ModeHeadSync` + inline pre-paint script).
+
+---
+
+## 4. Verified Modpack Facts (with File References)
+
+- **Pack identity & versions**: `Lead and Leylines` v`0.3.0`, Minecraft `1.21.1`, `NeoForge 21.1.267`, packwiz `1.1.0`, author `TinorNoah`, MIT pack files ([`pack/pack.toml`](pack/pack.toml), [`README.md`](README.md)).
+- **Catalog size**: `623` installed mods across `30` categories ([`docs/installed/catalog.json`](docs/installed/catalog.json)).
+- **Quests**: `20` FTB Quests chapters (`177` quests) across `9` chapter groups covering `Bastion Zero`, `Act I: The Repair`, `Act II: Dominion` (hidden until Act I failure), `Act III: The Ark` (hidden until Sovereign's Crown), `Science & Industry`, `Arcane & Forbidden`, `Arsenal, Bosses & Worlds`, `Fracture Powers`, and `Lore Codex & Museum` ([`pack/config/ftbquests/quests/chapter_groups.snbt`](pack/config/ftbquests/quests/chapter_groups.snbt), [`docs/plan/quests-and-content-map.md`](docs/plan/quests-and-content-map.md)).
+- **Progression & Locks**: `10` linear tiers (`Tier 0`–`Tier 9`) gated by Armageddon Keepers, `20+` locked dimensions via `EntityTravelToDimensionEvent`, `6` Reality Keystones -> `Convergence Breach` -> **Anchor Collapse Twist** -> `12` Fracture Seals -> `Gauntlet of Rupture` -> `4` Ark Subsystems across `11` Reinhardt's HBM planetary bodies + Singulo black hole -> `Zero-Point Purge` -> `Omniversal Core`, plus `29` custom KubeJS items and `8` collectible lore logs ([`docs/plan/story-and-realities.md`](docs/plan/story-and-realities.md), [`docs/plan/progression-and-gates.md`](docs/plan/progression-and-gates.md), [`docs/plan/endgame-tri-act.md`](docs/plan/endgame-tri-act.md)).
+- **Requirements & JVM**: **Java 21**; **8–9 GB** RAM on 16 GB machines, **10–12 GB** on 24–32 GB+ or with shaders (never 12 GB on 16 GB systems; dedicated server reserves 2 GB below container cap); exact G1GC tuning flags with `5×` login/read timeouts (`-Dfml.loginTimeout=150 -Dfml.readTimeout=150`) ([`README.md`](README.md), [`pack/user_jvm_args.txt`](pack/user_jvm_args.txt)).
+- **v0.3.0 Highlights**: Added Deeper and Darker (`The Otherside`), Eternal Starlight (`Starlight`), L_Ender's Cataclysm, Towns and Towers, Medieval Buildings, Easy NPC, Marvel Superheroes, In Control!, full Fractured Realities campaign, Lost Cities `rarecities` Overworld profile, Apotheosis Keeper-gated World Tiers, and 60 mod updates ([`CHANGELOG.md`](CHANGELOG.md)).
+
+---
+
+## 5. Missing Assets & Owner-Input TODOs
+
+1. **In-game Screenshots** (rendered with clear TODO drop-in slots):
+   - `/public/screens/pillar-automation.webp`
+   - `/public/screens/pillar-firearms.webp`
+   - `/public/screens/pillar-combat.webp`
+   - `/public/screens/pillar-magic.webp`
+   - `/public/screens/pillar-storage.webp`
+   - `/public/screens/pillar-farming.webp`
+   *(Note: `/public/screens/hero-keyart.jpg` is sourced directly from existing pack artwork [`pack/config/serilum/simplemenu/background/background.png`](pack/config/serilum/simplemenu/background/background.png).)*
+2. **Trailer Media**: Gameplay trailer embed / YouTube URL (`TODO` slot in Hero modal/action).
+3. **Community & Distribution Links** (`TODO` placeholders in Hero / Getting Started / Footer):
+   - Public server join address (deliberately omitted; private test panel details are never placed in repo/public code)
+   - Official Discord server invite URL
+   - Public CurseForge modpack listing URL (currently distributed via GitHub Releases `.mrpack` / `.zip` and Prism `packwiz serve`)
+   - Co-author / contributor credits list beyond `TinorNoah`
