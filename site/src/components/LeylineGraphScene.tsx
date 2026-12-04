@@ -40,16 +40,18 @@ class GraphErrorBoundary extends Component<
 const NODE_DUMMY = new THREE.Object3D();
 const SCRATCH_COLOR = new THREE.Color();
 const SCRATCH_VEC = new THREE.Vector3();
-const SEGMENTS_PER_EDGE = 4;
+const SEGMENTS_PER_EDGE = 10;
 
 const CIRCLE_VERTEX_SHADER = /* glsl */ `
   attribute vec3 aNodeColor;
   attribute float aNodeAlpha;
   attribute float aNodeHub;
+  attribute float aNodePhase;
   varying vec2 vQuadUv;
   varying vec3 vColor;
   varying float vAlpha;
   varying float vHub;
+  varying float vPhase;
   varying float vFogDepth;
 
   void main() {
@@ -57,6 +59,7 @@ const CIRCLE_VERTEX_SHADER = /* glsl */ `
     vColor = aNodeColor;
     vAlpha = aNodeAlpha;
     vHub = aNodeHub;
+    vPhase = aNodePhase;
 
     vec4 worldOrigin = instanceMatrix * vec4(0.0, 0.0, 0.0, 1.0);
     float scale = length(instanceMatrix[0].xyz);
@@ -75,10 +78,12 @@ const CIRCLE_FRAGMENT_SHADER = /* glsl */ `
   uniform float uFogFar;
   uniform float uIsLight;
   uniform float uIsLead;
+  uniform float uTime;
   varying vec2 vQuadUv;
   varying vec3 vColor;
   varying float vAlpha;
   varying float vHub;
+  varying float vPhase;
   varying float vFogDepth;
 
   void main() {
@@ -88,27 +93,35 @@ const CIRCLE_FRAGMENT_SHADER = /* glsl */ `
     float dist = mix(circleDist, octDist, uIsLead);
     if (dist > 1.0) discard;
 
-    float mask = smoothstep(1.0, mix(0.84, 0.91, uIsLead), dist);
-    float hubLift = mix(1.0, 1.18, vHub * (1.0 - uIsLight));
-    float core = mix(1.0 + smoothstep(0.65, 0.0, dist) * 0.2, 1.0, uIsLight) * hubLift;
+    float mask = smoothstep(1.0, mix(0.76, 0.91, uIsLead), dist);
+    float twinkle = mix(0.78 + 0.22 * sin(uTime * 1.45 + vPhase), 1.0, uIsLead);
+    float hubLift = mix(1.0, 1.24, vHub * (1.0 - uIsLight));
+    float core = mix(1.0 + smoothstep(0.65, 0.0, dist) * 0.28, 1.0, uIsLight) * hubLift * twinkle;
+    float halo = (1.0 - uIsLead) * smoothstep(0.98, 0.42, dist) * 0.26 * vHub * twinkle;
     float ring = smoothstep(0.70, 0.80, dist) * smoothstep(0.98, 0.88, dist) * vHub;
     float fogFactor = smoothstep(uFogNear, uFogFar, vFogDepth);
 
-    vec3 baseRgb = vColor * core;
-    vec3 rimColor = uAccentColor * mix(1.18, 1.0, uIsLight);
+    vec3 baseRgb = vColor * core + uAccentColor * halo;
+    vec3 rimColor = uAccentColor * mix(1.2, 1.0, uIsLight);
     vec3 nodeRgb = mix(baseRgb, rimColor, ring * 0.85);
     vec3 rgb = mix(nodeRgb, uFogColor, fogFactor * 0.78);
-    float alpha = mask * max(vAlpha, ring * 0.9) * (1.0 - fogFactor * 0.45);
+    float alpha = mask * max(vAlpha * twinkle, max(ring * 0.9, halo)) * (1.0 - fogFactor * 0.45);
     if (alpha < 0.01) discard;
 
     gl_FragColor = vec4(rgb, alpha);
   }
 `;
 
+function nodePos(node: GraphNode, mode: DualityMode): [number, number, number] {
+  return mode === "leyline"
+    ? [node.constellationX, node.constellationY, node.constellationZ]
+    : [node.x, node.y, node.z];
+}
+
 function nodeRadiusFor(node: GraphNode, boundingRadius: number): number {
   const scaleFactor = Math.max(0.95, boundingRadius / 8.5);
-  const base = 0.11 + Math.log1p(node.downstreamCount) * 0.082;
-  return Math.min(0.46, Math.max(0.11, base)) * scaleFactor;
+  const base = 0.11 + Math.log1p(node.downstreamCount) * 0.085;
+  return Math.min(0.48, Math.max(0.11, base)) * scaleFactor;
 }
 
 function writeEdgeSegments(
@@ -121,56 +134,64 @@ function writeEdgeSegments(
     const si = graph.nodeIndexById.get(edge.source);
     const ti = graph.nodeIndexById.get(edge.target);
     if (si === undefined || ti === undefined) return;
-    const a = graph.nodes[si]!;
-    const b = graph.nodes[ti]!;
+    const [ax, ay, az] = nodePos(graph.nodes[si]!, mode);
+    const [bx, by, bz] = nodePos(graph.nodes[ti]!, mode);
     const base = i * SEGMENTS_PER_EDGE * 6;
 
     if (isLead) {
-      // Orthogonal CAD/schematic elbow segments: A -> (midX, a.y, a.z) -> (midX, b.y, a.z) -> (midX, b.y, b.z) -> B
-      const mx = (a.x + b.x) * 0.5;
+      // Orthogonal CAD/schematic elbow segments padded into the 10-segment buffer.
+      const mx = (ax + bx) * 0.5;
       const pts: Array<[number, number, number]> = [
-        [a.x, a.y, a.z],
-        [mx, a.y, a.z],
-        [mx, b.y, a.z],
-        [mx, b.y, b.z],
-        [b.x, b.y, b.z],
+        [ax, ay, az],
+        [mx, ay, az],
+        [mx, by, az],
+        [mx, by, bz],
+        [bx, by, bz],
       ];
       for (let s = 0; s < SEGMENTS_PER_EDGE; s += 1) {
-        const p0 = pts[s]!;
-        const p1 = pts[s + 1]!;
+        const p0 = pts[Math.min(s, 3)]!;
+        const p1 = pts[Math.min(s + 1, 4)]!;
         const o = base + s * 6;
-        positions[o] = p0[0];
-        positions[o + 1] = p0[1];
-        positions[o + 2] = p0[2];
-        positions[o + 3] = p1[0];
-        positions[o + 4] = p1[1];
-        positions[o + 5] = p1[2];
+        if (s >= 4) {
+          positions[o] = bx;
+          positions[o + 1] = by;
+          positions[o + 2] = bz;
+          positions[o + 3] = bx;
+          positions[o + 4] = by;
+          positions[o + 5] = bz;
+        } else {
+          positions[o] = p0[0];
+          positions[o + 1] = p0[1];
+          positions[o + 2] = p0[2];
+          positions[o + 3] = p1[0];
+          positions[o + 4] = p1[1];
+          positions[o + 5] = p1[2];
+        }
       }
     } else {
-      // Smooth curved quadratic constellation arc bowed gently outward in 3D space.
-      const mx = (a.x + b.x) * 0.5;
-      const my = (a.y + b.y) * 0.5;
-      const mz = (a.z + b.z) * 0.5;
-      const dx = b.x - a.x;
-      const dy = b.y - a.y;
-      const dz = b.z - a.z;
+      // Smooth 10-segment curved quadratic constellation arc bowed outward in 3D space.
+      const mx = (ax + bx) * 0.5;
+      const my = (ay + by) * 0.5;
+      const mz = (az + bz) * 0.5;
+      const dx = bx - ax;
+      const dy = by - ay;
+      const dz = bz - az;
       const len = Math.sqrt(dx * dx + dy * dy + dz * dz) || 1;
       const dir = i % 2 === 0 ? 1 : -1;
-      const sag = Math.min(1.8, len * 0.16) * dir;
-      // Perpendicular normal approximated cleanly in XY/Z
+      const sag = Math.min(2.3, len * 0.2) * dir;
       const cx = mx - (dy / len) * sag;
       const cy = my + (dx / len) * sag;
       const cz = mz + (dz / len) * sag * 0.35;
 
-      let prevX = a.x;
-      let prevY = a.y;
-      let prevZ = a.z;
+      let prevX = ax;
+      let prevY = ay;
+      let prevZ = az;
       for (let s = 1; s <= SEGMENTS_PER_EDGE; s += 1) {
         const t = s / SEGMENTS_PER_EDGE;
         const u = 1 - t;
-        const nx = u * u * a.x + 2 * u * t * cx + t * t * b.x;
-        const ny = u * u * a.y + 2 * u * t * cy + t * t * b.y;
-        const nz = u * u * a.z + 2 * u * t * cz + t * t * b.z;
+        const nx = u * u * ax + 2 * u * t * cx + t * t * bx;
+        const ny = u * u * ay + 2 * u * t * cy + t * t * by;
+        const nz = u * u * az + 2 * u * t * cz + t * t * bz;
         const o = base + (s - 1) * 6;
         positions[o] = prevX;
         positions[o + 1] = prevY;
@@ -273,17 +294,20 @@ function GraphWorld({
     }
   }, [graph, mode]);
 
-  const { nodeColorArray, nodeAlphaArray, nodeHubArray } = useMemo(() => {
+  const { nodeColorArray, nodeAlphaArray, nodeHubArray, nodePhaseArray } = useMemo(() => {
     const count = graph.nodes.length;
     const hubs = new Float32Array(count);
+    const phases = new Float32Array(count);
     for (let i = 0; i < count; i += 1) {
       const node = graph.nodes[i]!;
       hubs[i] = node.downstreamCount >= 3 || node.degree >= 5 ? 1 : 0;
+      phases[i] = (i * 1.6180339) % (Math.PI * 2);
     }
     return {
       nodeColorArray: new Float32Array(count * 3),
       nodeAlphaArray: new Float32Array(count).fill(1),
       nodeHubArray: hubs,
+      nodePhaseArray: phases,
     };
   }, [graph.nodes]);
 
@@ -295,6 +319,7 @@ function GraphWorld({
       uFogFar: { value: fogFar },
       uIsLight: { value: isLight ? 1 : 0 },
       uIsLead: { value: isLead ? 1 : 0 },
+      uTime: { value: 0 },
     }),
     // eslint-disable-next-line react-hooks/exhaustive-deps
     [],
@@ -317,7 +342,8 @@ function GraphWorld({
     if (!visualMesh || !hitMesh) return;
 
     graph.nodes.forEach((node, i) => {
-      NODE_DUMMY.position.set(node.x, node.y, node.z);
+      const [nx, ny, nz] = nodePos(node, mode);
+      NODE_DUMMY.position.set(nx, ny, nz);
       const radius = nodeRadiusFor(node, graphRadius);
       NODE_DUMMY.scale.setScalar(radius);
       NODE_DUMMY.updateMatrix();
@@ -330,7 +356,7 @@ function GraphWorld({
 
     visualMesh.instanceMatrix.needsUpdate = true;
     hitMesh.instanceMatrix.needsUpdate = true;
-  }, [graph, graphRadius]);
+  }, [graph, graphRadius, mode]);
 
   useEffect(() => {
     const visualMesh = visualMeshRef.current;
@@ -427,6 +453,10 @@ function GraphWorld({
     g.rotation.x = THREE.MathUtils.damp(g.rotation.x, orbitRef.current.pitch, isLead ? 10 : 6, delta);
     g.updateMatrixWorld();
 
+    if (shaderRef.current) {
+      shaderRef.current.uniforms.uTime!.value = state.clock.elapsedTime;
+    }
+
     if (lineMatRef.current) {
       if (hoveredIndex !== null) {
         // Spark pulse on Lead circuits vs glowing ley-light throb on Leyline constellation chains
@@ -455,7 +485,8 @@ function GraphWorld({
         continue;
       }
 
-      SCRATCH_VEC.set(entry.node.x, entry.node.y, entry.node.z).applyMatrix4(g.matrixWorld);
+      const [hx, hy, hz] = nodePos(entry.node, mode);
+      SCRATCH_VEC.set(hx, hy, hz).applyMatrix4(g.matrixWorld);
       SCRATCH_VEC.project(camera);
 
       if (SCRATCH_VEC.z < -1 || SCRATCH_VEC.z > 1) {
@@ -541,6 +572,7 @@ function GraphWorld({
             <instancedBufferAttribute attach="attributes-aNodeColor" args={[nodeColorArray, 3]} />
             <instancedBufferAttribute attach="attributes-aNodeAlpha" args={[nodeAlphaArray, 1]} />
             <instancedBufferAttribute attach="attributes-aNodeHub" args={[nodeHubArray, 1]} />
+            <instancedBufferAttribute attach="attributes-aNodePhase" args={[nodePhaseArray, 1]} />
           </planeGeometry>
           <shaderMaterial
             ref={shaderRef}

@@ -142,7 +142,7 @@ export function PillarsSection({
           </span>
         </div>
 
-        <div className="grid grid-cols-1 gap-4 lg:grid-cols-12">
+        <div className="grid grid-cols-1 gap-4 md:grid-cols-2 lg:grid-cols-12">
           {PILLARS.map((pillar, idx) => {
             const isHeroTile = idx < 2;
             const catTheme = getCategoryTheme(pillar.categorySlug, "lead");
@@ -155,28 +155,29 @@ export function PillarsSection({
                 key={pillar.id}
                 className={cn(
                   "mode-card group flex flex-col justify-between overflow-hidden border border-rule border-t-[3px] bg-surface",
-                  isHeroTile ? "lg:col-span-6 p-5" : "lg:col-span-3 p-4",
+                  isHeroTile ? "lg:col-span-6 p-4 sm:p-5" : "lg:col-span-3 p-4",
                 )}
                 style={{ borderTopColor: catTheme.accent }}
               >
                 <div>
-                  <div className="flex items-center justify-between gap-2 border-b border-rule pb-2.5 font-mono text-xs">
+                  <div className="flex items-center justify-between gap-2 border-b border-rule pb-2 font-mono text-xs">
                     <span className="font-semibold text-accent-text">{pillar.indexLead}</span>
                     <span className="truncate text-muted">
                       {pillar.categorySlug.toUpperCase()}
                     </span>
                   </div>
 
-                  <div className="mt-3">
+                  <div className="mt-2.5">
                     <MediaSlotFrame
                       src={pillar.screenshotSlot}
                       alt={pillar.screenshotAlt}
                       hasAsset={Boolean(availableMedia[pillar.screenshotSlot])}
                       mode="lead"
+                      variant="pillar"
                       label={pillar.indexLead}
                       mods={pillarMods}
                       compact={!isHeroTile}
-                      maxHeightClass={isHeroTile ? "max-h-[240px]" : "max-h-[148px]"}
+                      maxHeightClass={isHeroTile ? "max-h-[220px]" : "max-h-[148px]"}
                       sizes={isHeroTile ? "(max-width: 1024px) 100vw, 46vw" : "(max-width: 1024px) 100vw, 23vw"}
                     />
                   </div>
@@ -301,9 +302,11 @@ export function PillarsSection({
                             alt={pillar.screenshotAlt}
                             hasAsset={Boolean(availableMedia[pillar.screenshotSlot])}
                             mode="leyline"
+                            variant="pillar"
                             label={`Plate ${pillar.indexLeyline}`}
                             caption={pillar.screenshotAlt}
                             mods={pillarMods}
+                            compact
                             maxHeightClass="max-h-[245px]"
                             sizes="(max-width: 1024px) 100vw, 640px"
                           />
@@ -363,8 +366,10 @@ export function PillarsSection({
                       alt={pillar.screenshotAlt}
                       hasAsset={Boolean(availableMedia[pillar.screenshotSlot])}
                       mode="leyline"
+                      variant="pillar"
                       label={`Plate ${pillar.indexLeyline}`}
                       mods={pillarMods}
+                      compact
                       maxHeightClass="max-h-[240px]"
                       sizes="(max-width: 768px) 100vw, 45vw"
                     />

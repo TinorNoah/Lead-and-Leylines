@@ -72,10 +72,13 @@ export function LeylineGraph2D({
 
   const { projectedNodes, projectedEdges, labelPositions } = useMemo(() => {
     const raw = graph.nodes.map((node) => {
-      const rx = node.x * COS_Y - node.z * SIN_Y;
-      const rz = node.x * SIN_Y + node.z * COS_Y;
-      const ry = node.y * COS_X - rz * SIN_X;
-      const depth = node.y * SIN_X + rz * COS_X;
+      const nx = mode === "leyline" ? node.constellationX : node.x;
+      const ny = mode === "leyline" ? node.constellationY : node.y;
+      const nz = mode === "leyline" ? node.constellationZ : node.z;
+      const rx = nx * COS_Y - nz * SIN_Y;
+      const rz = nx * SIN_Y + nz * COS_Y;
+      const ry = ny * COS_X - rz * SIN_X;
+      const depth = ny * SIN_X + rz * COS_X;
       return { node, rx, ry, depth };
     });
 
@@ -159,7 +162,7 @@ export function LeylineGraph2D({
     }
 
     return { projectedNodes: mapped, projectedEdges: edges, labelPositions: labels };
-  }, [graph]);
+  }, [graph, mode]);
 
   const activeChain = useMemo(
     () => (activeId ? getDependencyChain(activeId, graph, 2) : null),
@@ -205,6 +208,15 @@ export function LeylineGraph2D({
                 strokeWidth={2.2}
                 strokeLinecap={isLead ? "square" : "round"}
                 className="graph-pulse-edge"
+              />
+            ) : !isLead && highlighted ? (
+              <path
+                d={d}
+                fill="none"
+                stroke={pulseColor}
+                strokeOpacity={0.35}
+                strokeWidth={4.5}
+                strokeLinecap="round"
               />
             ) : null}
           </g>
@@ -256,18 +268,16 @@ export function LeylineGraph2D({
                 {isHub && !dimmed ? (
                   <>
                     <circle
-                      r={round2(radius + 3.2)}
+                      r={round2(radius + 3.4 + Math.min(3, node.downstreamCount * 0.25))}
                       fill="none"
                       stroke={accentRing}
-                      strokeOpacity={0.5}
-                      strokeWidth={0.9}
+                      strokeOpacity={inChain ? 0.85 : 0.48}
+                      strokeWidth={inChain ? 1.3 : 0.9}
                     />
                     <circle
-                      r={round2(radius + 6)}
-                      fill="none"
-                      stroke={pulseColor}
-                      strokeOpacity={0.22}
-                      strokeWidth={0.7}
+                      r={round2(radius + 6.8 + Math.min(4, node.downstreamCount * 0.3))}
+                      fill={pulseColor}
+                      fillOpacity={inChain ? 0.22 : 0.08}
                     />
                   </>
                 ) : null}
@@ -277,6 +287,7 @@ export function LeylineGraph2D({
                   fillOpacity={fillOpacity}
                   stroke={stroke}
                   strokeWidth={inChain ? 1.4 : isHub ? 1.5 : 0.7}
+                  className={!isLead && !reducedMotion && !activeChain ? "animate-pulse" : undefined}
                 />
               </>
             )}

@@ -4,6 +4,7 @@ import Link from "next/link";
 import { Compass, Download, Film, Layers, MessageSquare, Play, Server, X } from "lucide-react";
 import { useEffect, useRef, useState } from "react";
 
+import { AnimatedCounter } from "@/components/AnimatedCounter";
 import { EnchantedText } from "@/components/EnchantedText";
 import { MediaSlotFrame } from "@/components/home/MediaSlotFrame";
 import { Button } from "@/components/ui/button";
@@ -141,39 +142,67 @@ export function HeroSection({
             {copy.pitch}
           </p>
 
-          {/* Player-meaningful stats: recessed spec grid in Lead vs open pip-divided telemetry in Leylines */}
+          {/* Player-meaningful stats: display-size condensed numerals (Lead) vs large serif numerals (Leylines) with count-up */}
           <dl
             data-hero-intro
             className={cn(
-              "mt-6 grid grid-cols-2 gap-3.5 py-4 sm:gap-4 lg:grid-cols-4",
+              "mt-6 grid grid-cols-2 gap-4 py-4 sm:gap-5 lg:grid-cols-4",
               isLead
                 ? "border-y border-rule bg-background/45 px-4"
                 : "border-t border-rule/80 px-0 pt-5",
             )}
           >
             <div className="min-w-0">
-              <dt className="font-mono text-xs uppercase tracking-wider text-muted">Installed Mods</dt>
-              <dd className="mode-display mt-1 whitespace-nowrap text-[clamp(1.1rem,1.55vw,1.6rem)] leading-tight tabular-nums text-foreground">
-                {modCount}
+              <dd
+                className={cn(
+                  "mode-display text-[clamp(1.85rem,3vw,2.65rem)] leading-none tabular-nums text-foreground",
+                  isLead ? "font-lead-display font-bold" : "font-ley-display font-semibold italic",
+                )}
+              >
+                <AnimatedCounter value={modCount} animateOnMount duration={560} />
               </dd>
+              <dt className="mt-1.5 font-mono text-[11px] uppercase tracking-wider text-muted">
+                {isLead ? "INSTALLED MODS // JAR" : "Bound Tomes & Mods"}
+              </dt>
             </div>
             <div className="min-w-0">
-              <dt className="font-mono text-xs uppercase tracking-wider text-muted">Dual Doctrines</dt>
-              <dd className="mode-display mt-1 whitespace-nowrap text-[clamp(1.1rem,1.55vw,1.6rem)] leading-tight tabular-nums text-foreground">
-                {CAMPAIGN_METRICS.paths} Paths
+              <dd
+                className={cn(
+                  "mode-display text-[clamp(1.85rem,3vw,2.65rem)] leading-none tabular-nums text-foreground",
+                  isLead ? "font-lead-display font-bold" : "font-ley-display font-semibold italic",
+                )}
+              >
+                <AnimatedCounter value={CAMPAIGN_METRICS.paths} animateOnMount duration={360} />
               </dd>
+              <dt className="mt-1.5 font-mono text-[11px] uppercase tracking-wider text-muted">
+                {isLead ? "DUAL DOCTRINES // PATHS" : "Paths · Lead & Leyline"}
+              </dt>
             </div>
             <div className="min-w-0">
-              <dt className="font-mono text-xs uppercase tracking-wider text-muted">FTB Quests</dt>
-              <dd className="mode-display mt-1 whitespace-nowrap text-[clamp(1.1rem,1.55vw,1.6rem)] leading-tight tabular-nums text-foreground">
-                {CAMPAIGN_METRICS.chapters} Chapters
+              <dd
+                className={cn(
+                  "mode-display text-[clamp(1.85rem,3vw,2.65rem)] leading-none tabular-nums text-foreground",
+                  isLead ? "font-lead-display font-bold" : "font-ley-display font-semibold italic",
+                )}
+              >
+                <AnimatedCounter value={CAMPAIGN_METRICS.chapters} animateOnMount duration={460} />
               </dd>
+              <dt className="mt-1.5 font-mono text-[11px] uppercase tracking-wider text-muted">
+                {isLead ? "FTB QUEST CHAPTERS" : "Chronicle Chapters"}
+              </dt>
             </div>
             <div className="min-w-0">
-              <dt className="font-mono text-xs uppercase tracking-wider text-muted">Progression</dt>
-              <dd className="mode-display mt-1 whitespace-nowrap text-[clamp(1.1rem,1.55vw,1.6rem)] leading-tight tabular-nums text-foreground">
-                {CAMPAIGN_METRICS.tiers} Tiers
+              <dd
+                className={cn(
+                  "mode-display text-[clamp(1.85rem,3vw,2.65rem)] leading-none tabular-nums text-foreground",
+                  isLead ? "font-lead-display font-bold" : "font-ley-display font-semibold italic",
+                )}
+              >
+                <AnimatedCounter value={CAMPAIGN_METRICS.tiers} animateOnMount duration={420} />
               </dd>
+              <dt className="mt-1.5 font-mono text-[11px] uppercase tracking-wider text-muted">
+                {isLead ? "PROGRESSION // TIERS" : "Keeper-Sealed Tiers"}
+              </dt>
             </div>
           </dl>
 

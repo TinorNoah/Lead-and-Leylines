@@ -14,6 +14,7 @@ type Props = {
   alt: string;
   hasAsset?: boolean;
   mode: DualityMode;
+  variant?: "hero" | "pillar" | "banner";
   label: string;
   caption?: string;
   mods?: EnrichedMod[];
@@ -30,6 +31,7 @@ export function MediaSlotFrame({
   alt,
   hasAsset = false,
   mode,
+  variant = "hero",
   label,
   caption,
   mods = [],
@@ -41,13 +43,18 @@ export function MediaSlotFrame({
   children,
 }: Props) {
   const isLead = mode === "lead";
+  const isCompactEmptyPillar = !hasAsset && variant === "pillar";
 
   return (
     <div
       className={cn(
-        "relative w-full aspect-[16/9] overflow-hidden border bg-background",
+        "relative w-full overflow-hidden border bg-background",
+        isCompactEmptyPillar
+          ? compact
+            ? "h-[76px]"
+            : "h-[98px] sm:h-[108px]"
+          : cn("aspect-[16/9]", maxHeightClass),
         isLead ? "rounded-[2px] border-rule-strong" : "rounded-[12px] border-rule",
-        maxHeightClass,
         className,
       )}
     >

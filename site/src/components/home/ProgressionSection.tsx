@@ -244,8 +244,8 @@ export function ProgressionSection({ mode, copy }: Props) {
                         >
                           {stage.capstone}
                         </blockquote>
-                        <div className={cn("flex flex-wrap gap-1.5 pt-1", !isRight && "md:justify-end")}>
-                          {stage.systems.map((sys) => (
+                        <div className="flex flex-wrap items-center justify-start gap-1.5 pt-1">
+                          {stage.systems.slice(0, 3).map((sys) => (
                             <span
                               key={sys}
                               className="mode-badge border border-rule bg-surface/80 px-2.5 py-0.5 font-mono text-xs text-foreground"
@@ -253,6 +253,14 @@ export function ProgressionSection({ mode, copy }: Props) {
                               {sys}
                             </span>
                           ))}
+                          {stage.systems.length > 3 ? (
+                            <span
+                              title={stage.systems.slice(3).join(", ")}
+                              className="mode-badge border border-accent-border bg-accent-soft px-2 py-0.5 font-mono text-xs text-accent-text"
+                            >
+                              +{stage.systems.length - 3}
+                            </span>
+                          ) : null}
                         </div>
                       </>
                     )}
