@@ -4,7 +4,10 @@ import { memo, useCallback, useEffect, useRef } from "react";
 
 import { ModIcon } from "@/components/ModIcon";
 import { Badge } from "@/components/ui/badge";
-import { displayName, sideLabel } from "@/lib/format";
+import { getModDescription } from "@/content/modDescriptions";
+import { getCategoryTheme } from "@/lib/categoryThemes";
+import { displayName } from "@/lib/format";
+import { useModePreference } from "@/lib/preferences";
 import type { EnrichedMod } from "@/lib/types";
 import { cn } from "@/lib/utils";
 
@@ -21,16 +24,9 @@ type Props = {
   onHoverEnd?: () => void;
 };
 
-const SIDE_RAIL: Record<string, string> = {
-  both: "border-l-[3px] border-l-cossack",
-  client: "border-l-[3px] border-l-antwerp",
-  server: "border-l-[3px] border-l-ocher",
-};
-
-const SIDE_BADGE_VARIANT: Record<string, "cossack" | "antwerp" | "ocher"> = {
-  both: "cossack",
-  client: "antwerp",
-  server: "ocher",
+const EXCEPTION_BADGE: Record<string, { label: string; variant: "antwerp" | "ocher" }> = {
+  client: { label: "client-only", variant: "antwerp" },
+  server: { label: "server-only", variant: "ocher" },
 };
 
 export const ModCard = memo(function ModCard({
@@ -45,11 +41,12 @@ export const ModCard = memo(function ModCard({
 }: Props) {
   const cardRef = useRef<HTMLElement>(null);
   const rafRef = useRef<number | null>(null);
+  const [mode] = useModePreference();
 
   const compact = density === "compact";
-  const rail = SIDE_RAIL[mod.side] ?? "border-l-[3px] border-l-slate";
-  const sideVariant = SIDE_BADGE_VARIANT[mod.side] ?? "cossack";
-  const description = mod.blurb || mod.summary || "No description provided.";
+  const categoryAccent = getCategoryTheme(mod.category, mode).accent;
+  const sideException = EXCEPTION_BADGE[mod.side];
+  const description = getModDescription(mod);
   const title = displayName(mod.name);
 
   useEffect(() => {
@@ -119,10 +116,10 @@ export const ModCard = memo(function ModCard({
           handleOpen();
         }
       }}
+      style={{ borderLeftWidth: "3px", borderLeftColor: categoryAccent }}
       className={cn(
-        "inv-slot-card group relative flex h-full w-full min-w-0 cursor-pointer flex-col overflow-hidden rounded-sm border border-rule bg-surface text-left transition-[border-color,background-color,box-shadow,transform] duration-150 ease-out will-change-transform hover:-translate-y-0.5 hover:shadow-[0_10px_22px_rgba(0,0,0,0.22)] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent",
+        "inv-slot-card group relative flex h-full w-full min-w-0 cursor-pointer flex-col overflow-hidden border border-rule bg-surface text-left transition-[border-color,background-color,box-shadow,transform] duration-150 ease-out will-change-transform hover:-translate-y-0.5 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent",
         compact ? "min-h-[108px] gap-1.5 px-3 py-2.5" : "min-h-[188px] gap-3 p-4",
-        rail,
         selected
           ? "border-accent bg-accent-soft/45"
           : "hover:border-accent-border hover:bg-surface-alt/50",
@@ -138,14 +135,26 @@ export const ModCard = memo(function ModCard({
         }}
       />
 
-      {/* Corner rivets / rune ticks */}
-      <span aria-hidden className="pointer-events-none absolute right-2 top-2 h-1 w-1 rounded-full bg-rule-strong/65 group-hover:bg-accent" />
-      <span aria-hidden className="pointer-events-none absolute bottom-2 right-2 h-1 w-1 rounded-full bg-rule-strong/65 group-hover:bg-accent" />
+      {/* Corner rivets (Lead) or diamond rune ticks (Leyline) */}
+      <span
+        aria-hidden
+        className={cn(
+          "pointer-events-none absolute right-2 top-2 h-1.5 w-1.5 bg-rule-strong/65 group-hover:bg-accent",
+          mode === "lead" ? "rounded-none" : "rotate-45 rounded-[1px]",
+        )}
+      />
+      <span
+        aria-hidden
+        className={cn(
+          "pointer-events-none absolute bottom-2 right-2 h-1.5 w-1.5 bg-rule-strong/65 group-hover:bg-accent",
+          mode === "lead" ? "rounded-none" : "rotate-45 rounded-[1px]",
+        )}
+      />
 
       <div className={cn("relative flex items-start", compact ? "gap-2.5" : "gap-3")}>
         <div
           className={cn(
-            "inv-slot-icon relative flex shrink-0 items-center justify-center overflow-hidden rounded-[3px] border border-rule-strong/70 bg-background",
+            "inv-slot-icon relative flex shrink-0 items-center justify-center overflow-hidden border border-rule-strong/70 bg-background",
             compact ? "h-8 w-8" : "h-11 w-11",
           )}
         >
@@ -173,12 +182,14 @@ export const ModCard = memo(function ModCard({
               compact ? "mt-1" : "mt-1.5",
             )}
           >
-            <Badge variant={sideVariant} className="text-xs">
-              {sideLabel(mod.side)}
-            </Badge>
             <Badge variant="outline" className="text-xs">
               {mod.category_title}
             </Badge>
+            {sideException ? (
+              <Badge variant={sideException.variant} className="text-xs">
+                {sideException.label}
+              </Badge>
+            ) : null}
           </div>
         </div>
       </div>

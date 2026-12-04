@@ -5,7 +5,10 @@ import { memo, useEffect, useLayoutEffect, useRef, useState } from "react";
 
 import { ModIcon } from "@/components/ModIcon";
 import { Badge } from "@/components/ui/badge";
-import { displayName, sideLabel } from "@/lib/format";
+import { getModDescription } from "@/content/modDescriptions";
+import { getCategoryTheme } from "@/lib/categoryThemes";
+import { displayName } from "@/lib/format";
+import { useModePreference } from "@/lib/preferences";
 import type { EnrichedMod } from "@/lib/types";
 import { cn } from "@/lib/utils";
 
@@ -18,19 +21,12 @@ type Props = {
   onHoverEnd?: () => void;
 };
 
-const SIDE_DOT: Record<string, string> = {
-  both: "bg-cossack",
-  client: "bg-antwerp",
-  server: "bg-ocher",
+const EXCEPTION_BADGE: Record<string, { label: string; variant: "antwerp" | "ocher" }> = {
+  client: { label: "client-only", variant: "antwerp" },
+  server: { label: "server-only", variant: "ocher" },
 };
 
-const SIDE_BADGE_VARIANT: Record<string, "cossack" | "antwerp" | "ocher"> = {
-  both: "cossack",
-  client: "antwerp",
-  server: "ocher",
-};
-
-const ROW_COLS = "grid-cols-[minmax(220px,1.3fr)_minmax(130px,0.75fr)_92px_minmax(220px,1.5fr)_minmax(150px,0.85fr)]";
+const ROW_COLS = "grid-cols-[minmax(220px,1.3fr)_minmax(130px,0.75fr)_104px_minmax(220px,1.5fr)_minmax(150px,0.85fr)]";
 
 const ModListRow = memo(function ModListRow({
   mod,
@@ -48,8 +44,9 @@ const ModListRow = memo(function ModListRow({
   onHoverEnd?: () => void;
 }) {
   const rowRef = useRef<HTMLDivElement>(null);
-  const dot = SIDE_DOT[mod.side] ?? "bg-slate";
-  const sideVariant = SIDE_BADGE_VARIANT[mod.side] ?? "cossack";
+  const [mode] = useModePreference();
+  const catColor = getCategoryTheme(mod.category, mode).accent;
+  const sideException = EXCEPTION_BADGE[mod.side];
 
   const handleOpen = () => {
     onHoverEnd?.();
@@ -76,15 +73,19 @@ const ModListRow = memo(function ModListRow({
         }
       }}
       className={cn(
-        "grid cursor-pointer items-center border-t border-rule text-sm transition-colors focus-visible:bg-surface-alt focus-visible:outline-none",
+        "grid cursor-pointer items-center border-t border-rule text-sm transition-colors focus-visible:bg-surface-alt focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-inset focus-visible:ring-accent",
         ROW_COLS,
         selected ? "bg-accent-soft/45" : "hover:bg-surface-alt/55",
       )}
     >
       <div role="cell" className="min-w-0 px-3.5 py-2.5">
         <div className="flex items-center gap-2.5">
-          <span className={cn("h-2 w-2 shrink-0 rounded-full", dot)} aria-hidden />
-          <div className="flex h-8 w-8 shrink-0 items-center justify-center overflow-hidden rounded-sm border border-rule bg-surface-alt">
+          <span
+            className="h-2 w-2 shrink-0 rounded-full"
+            style={{ backgroundColor: catColor }}
+            aria-hidden
+          />
+          <div className="inv-slot-icon flex h-8 w-8 shrink-0 items-center justify-center overflow-hidden border border-rule bg-surface-alt">
             <ModIcon
               name={mod.name}
               iconUrl={mod.iconUrl}
@@ -100,12 +101,16 @@ const ModListRow = memo(function ModListRow({
         {mod.category_title}
       </div>
       <div role="cell" className="px-3.5 py-2.5">
-        <Badge variant={sideVariant} className="text-xs">
-          {sideLabel(mod.side)}
-        </Badge>
+        {sideException ? (
+          <Badge variant={sideException.variant} className="text-xs">
+            {sideException.label}
+          </Badge>
+        ) : (
+          <span className="font-mono text-xs text-muted">—</span>
+        )}
       </div>
       <div role="cell" className="min-w-0 px-3.5 py-2.5 text-muted">
-        <span className="line-clamp-2 text-[14px]">{mod.blurb || mod.summary || "—"}</span>
+        <span className="line-clamp-2 text-[14px]">{getModDescription(mod)}</span>
       </div>
       <div role="cell" className="px-3.5 py-2.5">
         <div className="flex flex-wrap gap-1">

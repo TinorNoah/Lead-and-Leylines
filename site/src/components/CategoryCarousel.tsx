@@ -4,6 +4,7 @@ import { ChevronLeft, ChevronRight, Sparkles } from "lucide-react";
 import { useEffect, useMemo, useRef, useState } from "react";
 
 import { ModIcon } from "@/components/ModIcon";
+import { getModeContent } from "@/content/modes";
 import { getCategoryTheme, type ParticlePreset } from "@/lib/categoryThemes";
 import {
   useModePreference,
@@ -227,6 +228,7 @@ export function CategoryCarousel({
   const [mode] = useModePreference();
   const [siteTheme] = useThemePreference();
   const [, , reducedMotion] = useReducedMotionPreference();
+  const carouselCopy = getModeContent(mode).modsPage;
 
   const items: CarouselEntry[] = useMemo(() => {
     const depScore = (m: EnrichedMod) => downstream.get(m.file)?.length ?? 0;
@@ -470,15 +472,15 @@ export function CategoryCarousel({
   return (
     <section
       ref={containerRef}
-      aria-label="Category realm selector"
-      className="mt-4 overflow-hidden rounded-sm border border-rule bg-surface/85"
+      aria-label={carouselCopy.carouselTitle}
+      className="mode-card mt-4 overflow-hidden border border-rule bg-surface/85"
     >
       <div className="flex items-center justify-between border-b border-rule px-3.5 py-2 text-xs">
         <div className="flex items-center gap-2 font-mono">
           <Sparkles className="h-3.5 w-3.5 text-accent-text" aria-hidden />
-          <span className="font-medium text-foreground">Realm Carousel</span>
+          <span className="font-medium text-foreground">{carouselCopy.carouselTitle}</span>
           <span className="hidden text-muted sm:inline">·</span>
-          <span className="hidden rounded-sm border border-accent-border/60 bg-accent-soft px-1.5 py-0.5 text-xs italic text-accent-text sm:inline">
+          <span className="mode-badge hidden border border-accent-border/60 bg-accent-soft px-2 py-0.5 text-xs italic text-accent-text sm:inline">
             {activeTheme.label}
           </span>
         </div>

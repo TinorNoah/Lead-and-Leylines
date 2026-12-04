@@ -1,16 +1,16 @@
 "use client";
 
 import dynamic from "next/dynamic";
-import { ArrowDown, ChevronDown, ChevronUp, Command as CommandIcon, GitBranch } from "lucide-react";
+import { ArrowDown, ChevronDown, ChevronUp, GitBranch } from "lucide-react";
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 
 import { EnchantedText } from "@/components/EnchantedText";
 import { LeylineGraph2D } from "@/components/LeylineGraph2D";
 import { Button } from "@/components/ui/button";
+import { getModeContent } from "@/content/modes";
 import type { LeylineGraph } from "@/lib/dependencies";
 import { displayName } from "@/lib/format";
 import {
-  useIsApplePlatform,
   useMediaQuery,
   useModePreference,
   useReducedMotionPreference,
@@ -28,7 +28,6 @@ type Props = {
   graph: LeylineGraph;
   categoryCount: number;
   onSelectMod: (mod: EnrichedMod) => void;
-  onOpenPalette: () => void;
   onJumpToIndex: () => void;
 };
 
@@ -36,7 +35,6 @@ export function LeylineGraphHero({
   graph,
   categoryCount,
   onSelectMod,
-  onOpenPalette,
   onJumpToIndex,
 }: Props) {
   const containerRef = useRef<HTMLElement>(null);
@@ -54,8 +52,8 @@ export function LeylineGraphHero({
   const [mode] = useModePreference();
   const [siteTheme] = useThemePreference();
   const [, , reducedMotion] = useReducedMotionPreference();
-  const isApple = useIsApplePlatform();
   const canUseWebGL = useMediaQuery("(min-width: 700px)", false);
+  const copy = getModeContent(mode).modsPage;
 
   const topHubs = useMemo(() => {
     return graph.topHubIds
@@ -135,12 +133,12 @@ export function LeylineGraphHero({
     return (
       <section
         ref={containerRef}
-        aria-label="Leyline dependency constellation"
-        className="mt-4 flex items-center justify-between rounded-sm border border-rule bg-surface px-4 py-2 text-xs"
+        aria-label={copy.graphCollapsedLabel}
+        className="mode-card mt-4 flex items-center justify-between border border-rule bg-surface px-4 py-2 text-xs"
       >
         <div className="flex items-center gap-2 font-mono text-muted">
           <GitBranch className="h-3.5 w-3.5 text-accent-text" />
-          <span className="font-medium text-foreground">Leyline Graph</span>
+          <span className="font-medium text-foreground">{copy.graphCollapsedLabel}</span>
           <span className="hidden sm:inline">
             · {graph.nodes.length} mods · {graph.edges.length} links
           </span>
@@ -148,9 +146,9 @@ export function LeylineGraphHero({
         <button
           type="button"
           onClick={() => setCollapsed(false)}
-          className="inline-flex items-center gap-1 font-mono text-accent-text hover:underline"
+          className="inline-flex cursor-pointer items-center gap-1 font-mono text-accent-text hover:underline"
         >
-          <span>Expand constellation</span>
+          <span>Expand</span>
           <ChevronDown className="h-3.5 w-3.5" />
         </button>
       </section>
@@ -160,69 +158,61 @@ export function LeylineGraphHero({
   return (
     <section
       ref={containerRef}
-      aria-label="Leyline dependency constellation"
-      className="relative mt-4 overflow-hidden rounded-sm border border-rule bg-surface"
+      aria-label={copy.graphCollapsedLabel}
+      className="mode-card relative mt-4 overflow-hidden border border-rule bg-surface"
     >
-      <div className="grid grid-cols-1 min-[1100px]:min-h-[520px] min-[1100px]:grid-cols-[minmax(0,5fr)_minmax(0,7fr)]">
-        {/* Copy / Stats / CTAs column (never overlaps graph canvas) */}
+      <div className="grid grid-cols-1 min-[1100px]:min-h-[470px] min-[1100px]:grid-cols-[minmax(0,5fr)_minmax(0,7fr)]">
+        {/* Copy / Stats / CTA column (never overlaps graph canvas) */}
         <div className="flex flex-col justify-center p-5 sm:p-7 min-[1100px]:p-9">
           <div className="max-w-[520px]">
-            <div className="inline-flex items-center gap-1.5 rounded-sm border border-accent-border bg-accent-soft px-2.5 py-0.5 font-mono text-xs text-accent-text">
+            <div className="mode-badge inline-flex items-center gap-1.5 border border-accent-border bg-accent-soft px-2.5 py-0.5 font-mono text-xs text-accent-text">
               <GitBranch className="h-3.5 w-3.5" />
-              <span>{mode === "lead" ? "Brass Blueprint Topology" : "Leyline Resonance Graph"}</span>
+              <span>{copy.graphKicker}</span>
             </div>
 
-            <h1 className="mt-3 font-display text-[clamp(30px,3.4vw,46px)] font-medium leading-[1.08] tracking-tight text-foreground">
+            <h1 className="mode-display mt-3 text-[clamp(30px,3.4vw,46px)] leading-[1.06] text-foreground">
               <EnchantedText
-                text={mode === "lead" ? "Precision Gearwork & Ordnance" : "Arcane Conduits & Leylines"}
+                text={copy.graphHeadline}
                 triggerOnChange
-                duration={500}
+                duration={420}
               />
             </h1>
 
             <p className="mt-3 text-[15px] leading-relaxed text-muted">
-              Explore mod dependencies, library roots, and addon ecosystems parsed live from the pack manifest. Hover or cycle nodes to trace chains, or click any node to inspect.
+              {copy.graphSubhead}
             </p>
 
             {/* Editorial SSR-exact stat strip right under copy */}
             <dl className="mt-6 flex flex-wrap items-center gap-x-6 gap-y-3 border-y border-rule/80 py-3.5">
               <div>
-                <dt className="font-mono text-xs uppercase tracking-wider text-muted">Mods</dt>
-                <dd className="mt-1 font-display text-2xl font-medium leading-none tabular-nums text-foreground sm:text-[28px]">
+                <dt className="font-mono text-xs uppercase tracking-wider text-muted">Modules</dt>
+                <dd className="mode-display mt-1 text-2xl leading-none tabular-nums text-foreground sm:text-[28px]">
                   {graph.nodes.length}
                 </dd>
               </div>
               <div aria-hidden className="h-8 w-px bg-rule" />
               <div>
                 <dt className="font-mono text-xs uppercase tracking-wider text-muted">Links</dt>
-                <dd className="mt-1 font-display text-2xl font-medium leading-none tabular-nums text-foreground sm:text-[28px]">
+                <dd className="mode-display mt-1 text-2xl leading-none tabular-nums text-foreground sm:text-[28px]">
                   {graph.edges.length}
                 </dd>
               </div>
               <div aria-hidden className="h-8 w-px bg-rule" />
               <div>
-                <dt className="font-mono text-xs uppercase tracking-wider text-muted">Categories</dt>
-                <dd className="mt-1 font-display text-2xl font-medium leading-none tabular-nums text-foreground sm:text-[28px]">
+                <dt className="font-mono text-xs uppercase tracking-wider text-muted">
+                  {mode === "lead" ? "Subsystems" : "Realms"}
+                </dt>
+                <dd className="mode-display mt-1 text-2xl leading-none tabular-nums text-foreground sm:text-[28px]">
                   {categoryCount}
                 </dd>
               </div>
             </dl>
 
-            {/* CTAs directly under stats */}
+            {/* Single CTA directly under stats (⌘K stays solely in toolbar) */}
             <div className="mt-5 flex flex-wrap items-center gap-2.5">
               <Button type="button" size="sm" onClick={onJumpToIndex}>
                 <ArrowDown className="h-3.5 w-3.5" />
-                <span>Browse Index</span>
-              </Button>
-              <Button
-                type="button"
-                variant="outline"
-                size="sm"
-                onClick={onOpenPalette}
-                className="hidden [@media(hover:hover)]:inline-flex"
-              >
-                <CommandIcon className="h-3.5 w-3.5" />
-                <span>{isApple ? "⌘K Search" : "Ctrl K Search"}</span>
+                <span>Jump to Filter Bar</span>
               </Button>
             </div>
           </div>
@@ -318,9 +308,9 @@ export function LeylineGraphHero({
               setSceneReady(false);
               setCollapsed(true);
             }}
-            aria-label="Collapse Leyline Graph"
+            aria-label={`Collapse ${copy.graphCollapsedLabel}`}
             title="Collapse graph"
-            className="absolute right-3 top-3 z-10 inline-flex cursor-pointer items-center gap-1 rounded-sm border border-rule bg-surface/90 px-2.5 py-1 font-mono text-xs text-muted transition-colors hover:border-rule-strong hover:text-foreground"
+            className="mode-control absolute right-3 top-3 z-10 inline-flex cursor-pointer items-center gap-1 border border-rule bg-surface/90 px-2.5 py-1 font-mono text-xs text-muted transition-colors hover:border-rule-strong hover:text-foreground"
           >
             <span className="hidden sm:inline">Collapse</span>
             <ChevronUp className="h-3.5 w-3.5" />
@@ -328,7 +318,7 @@ export function LeylineGraphHero({
 
           {/* Non-shifting hover readout or quiet orbit hint pinned bottom-left of graph pane */}
           {hoveredInfo ? (
-            <div className="pointer-events-none absolute bottom-3 left-3 right-3 z-10 rounded-sm border border-accent-border bg-surface/95 px-3 py-2 text-xs shadow-md backdrop-blur-[2px] sm:right-auto sm:max-w-[320px]">
+            <div className="mode-control pointer-events-none absolute bottom-3 left-3 right-3 z-10 border border-accent-border bg-surface/95 px-3 py-2 text-xs shadow-md backdrop-blur-[2px] sm:right-auto sm:max-w-[320px]">
               <div className="flex items-center justify-between gap-2">
                 <span className="truncate font-display text-sm font-medium text-foreground">
                   {displayName(hoveredInfo.mod.name)}
@@ -344,7 +334,7 @@ export function LeylineGraphHero({
             </div>
           ) : (
             <div className="pointer-events-none absolute bottom-3 left-3 z-10 hidden font-mono text-xs text-muted min-[700px]:block">
-              Drag to orbit · Hover to trace · Click to inspect
+              {copy.graphHint}
             </div>
           )}
 

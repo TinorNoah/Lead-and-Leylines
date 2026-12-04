@@ -21,11 +21,13 @@ import {
 } from "@/components/VirtualizedModGrid";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
+import { getModeContent } from "@/content/modes";
 import { computeLeylineGraph } from "@/lib/dependencies";
 import { triggerEasterEgg } from "@/lib/easterEggs";
 import {
   useIsApplePlatform,
   useMediaQuery,
+  useModePreference,
   useReducedMotionPreference,
 } from "@/lib/preferences";
 import { buildSearchIndex, queryMods, type SortMode } from "@/lib/search";
@@ -61,8 +63,8 @@ type Props = {
   mods: EnrichedMod[];
   categories: CategorySummary[];
   tagVocabulary: Record<string, string>;
-  releaseTag: string;
-  source: string;
+  releaseTag?: string;
+  source?: string;
   initialQueryParams?: InitialQueryParams;
 };
 
@@ -168,8 +170,6 @@ export function CatalogBrowser({
   mods,
   categories,
   tagVocabulary,
-  releaseTag,
-  source,
   initialQueryParams,
 }: Props) {
   const [query, setQuery] = useState(() => initialQueryParams?.q ?? "");
@@ -242,8 +242,10 @@ export function CatalogBrowser({
   const searchRef = useRef<HTMLInputElement>(null);
   const toolbarRef = useRef<HTMLDivElement>(null);
 
+  const [mode] = useModePreference();
   const [, , reducedMotion] = useReducedMotionPreference();
   const isApple = useIsApplePlatform();
+  const copy = getModeContent(mode).modsPage;
   const isFinePointer = useMediaQuery("(hover: hover) and (pointer: fine)", false);
   const interactiveMotion = !reducedMotion;
   const { tooltipAnchor, scheduleTooltip, hideTooltip } = useMinecraftTooltip(
@@ -582,7 +584,6 @@ export function CatalogBrowser({
           graph={leylineGraph}
           categoryCount={categories.length}
           onSelectMod={(mod) => openMod(mod, null)}
-          onOpenPalette={openCommandPalette}
           onJumpToIndex={() =>
             toolbarRef.current?.scrollIntoView({
               behavior: reducedMotion ? "auto" : "smooth",
@@ -600,14 +601,14 @@ export function CatalogBrowser({
           onSelectCategory={setSelectedCategory}
         />
 
-        {/* Sticky toolbar */}
+        {/* Sticky single-row toolbar at >= 1024px */}
         <div
           ref={toolbarRef}
           className="sticky top-0 z-20 -mx-4 mt-4 border-b border-rule bg-background/95 px-4 py-3 backdrop-blur-sm sm:-mx-6 sm:px-6 lg:-mx-8 lg:px-8"
         >
-          <div className="flex flex-col gap-2.5 lg:flex-row lg:items-center lg:justify-between">
+          <div className="flex flex-col gap-2 lg:flex-row lg:flex-nowrap lg:items-center lg:gap-2">
             <form
-              className="relative flex-1"
+              className="relative min-w-0 flex-1"
               onSubmit={(event) => {
                 event.preventDefault();
                 searchRef.current?.blur();
@@ -624,20 +625,12 @@ export function CatalogBrowser({
                     triggerEasterEgg("reality-collision");
                   }
                 }}
-                placeholder="Search mods, tags, or jar names…"
-                className="h-10 pl-9 pr-24 text-[14px]"
+                placeholder={copy.searchPlaceholder}
+                className="mode-control h-9 pl-9 pr-14 text-[13px] xl:h-10 xl:text-[14px]"
                 autoComplete="off"
                 spellCheck={false}
               />
               <div className="absolute right-2.5 top-1/2 flex -translate-y-1/2 items-center gap-1.5">
-                {hasSearchQuery ? (
-                  <span
-                    aria-hidden
-                    className="hidden max-w-[110px] truncate rounded-sm border border-accent-border/60 bg-accent-soft px-1.5 py-0.5 font-mono text-xs text-accent-text sm:inline-block"
-                  >
-                    <EnchantedText text={query.trim()} triggerOnChange duration={340} />
-                  </span>
-                ) : null}
                 {query ? (
                   <button
                     type="button"
@@ -658,12 +651,12 @@ export function CatalogBrowser({
               </div>
             </form>
 
-            <div className="flex flex-wrap items-center justify-between gap-2 lg:justify-end">
-              {/* Desktop side filter pills (hide zero-count options unless active) */}
+            <div className="flex flex-wrap items-center justify-between gap-1.5 lg:flex-nowrap lg:justify-end">
+              {/* Desktop side filter pills */}
               <div
                 role="group"
                 aria-label="Filter by mod side"
-                className="hidden items-center rounded-sm border border-rule bg-surface p-0.5 md:flex"
+                className="mode-control hidden shrink-0 items-center border border-rule bg-surface p-0.5 md:flex"
               >
                 {(
                   [
@@ -685,7 +678,7 @@ export function CatalogBrowser({
                       aria-pressed={active}
                       onClick={() => setSelectedSide(value)}
                       className={cn(
-                        "inline-flex items-center gap-1.5 rounded-sm px-2.5 py-1 text-[13px] font-medium transition-colors",
+                        "mode-control inline-flex cursor-pointer items-center gap-1 px-2 py-1 text-[13px] font-medium transition-colors",
                         active
                           ? "bg-accent text-accent-contrast"
                           : "text-muted hover:text-foreground",
@@ -694,7 +687,7 @@ export function CatalogBrowser({
                       <span>{label}</span>
                       <span
                         className={cn(
-                          "font-mono text-xs tabular-nums",
+                          "hidden font-mono text-xs tabular-nums xl:inline",
                           active ? "opacity-90" : "opacity-85",
                         )}
                       >
@@ -705,7 +698,7 @@ export function CatalogBrowser({
                 })}
               </div>
 
-              <div className="flex flex-wrap items-center gap-2">
+              <div className="flex flex-wrap items-center gap-1.5 lg:flex-nowrap">
                 <label className="sr-only" htmlFor="sort-select">
                   Sort mods
                 </label>
@@ -718,7 +711,7 @@ export function CatalogBrowser({
                       setSort(nextVal as SortMode);
                     }
                   }}
-                  className="h-8 rounded-sm border border-rule bg-surface px-2.5 text-[13px] font-medium text-foreground outline-none focus:border-accent"
+                  className="mode-control h-8 shrink-0 border border-rule bg-surface px-2 text-[13px] font-medium text-foreground outline-none focus:border-accent"
                 >
                   {hasSearchQuery ? (
                     <option value="__best_match">Sort: Best match</option>
@@ -735,7 +728,7 @@ export function CatalogBrowser({
                   size="sm"
                   onClick={openCommandPalette}
                   title={`Open command palette (${isApple ? "⌘K" : "Ctrl K"})`}
-                  className="hidden gap-1.5 font-mono text-xs [@media(hover:hover)]:inline-flex"
+                  className="hidden h-8 shrink-0 gap-1 px-2 font-mono text-xs [@media(hover:hover)]:inline-flex"
                 >
                   {isApple ? (
                     <>
@@ -757,7 +750,7 @@ export function CatalogBrowser({
                   <SlidersHorizontal className="h-3.5 w-3.5" />
                   <span>Filters</span>
                   {activeFilterCount > 0 ? (
-                    <span className="rounded-sm bg-accent px-1.5 py-0.2 font-mono text-xs text-accent-contrast">
+                    <span className="mode-badge bg-accent px-1.5 py-0.2 font-mono text-xs text-accent-contrast">
                       {activeFilterCount}
                     </span>
                   ) : null}
@@ -766,7 +759,7 @@ export function CatalogBrowser({
                 <div
                   role="group"
                   aria-label="View mode"
-                  className="flex rounded-sm border border-rule bg-surface p-0.5"
+                  className="mode-control flex shrink-0 border border-rule bg-surface p-0.5"
                 >
                   {(
                     [
@@ -781,17 +774,18 @@ export function CatalogBrowser({
                         key={viewKey}
                         type="button"
                         title={label}
+                        aria-label={label}
                         aria-pressed={active}
                         onClick={() => handleViewChange(viewKey)}
                         className={cn(
-                          "inline-flex items-center gap-1.5 rounded-sm px-2.5 py-1 text-[13px] font-medium transition-colors",
+                          "mode-control inline-flex cursor-pointer items-center gap-1.5 px-2 py-1 text-[13px] font-medium transition-colors",
                           active
                             ? "bg-accent text-accent-contrast"
                             : "text-muted hover:text-foreground",
                         )}
                       >
                         <Icon className="h-3.5 w-3.5" />
-                        <span className="hidden sm:inline">{label}</span>
+                        <span className="hidden xl:inline">{label}</span>
                       </button>
                     );
                   })}
@@ -801,29 +795,31 @@ export function CatalogBrowser({
                 <div
                   role="group"
                   aria-label="Card density"
-                  className="flex rounded-sm border border-rule bg-surface p-0.5"
+                  className="mode-control flex shrink-0 border border-rule bg-surface p-0.5"
                 >
                   {(
                     [
-                      ["comfortable", "Comfortable"],
-                      ["compact", "Compact"],
+                      ["comfortable", "Comfy", "Comfortable"],
+                      ["compact", "Compact", "Compact"],
                     ] as const
-                  ).map(([densityKey, label]) => {
+                  ).map(([densityKey, shortLabel, fullLabel]) => {
                     const active = density === densityKey;
                     return (
                       <button
                         key={densityKey}
                         type="button"
+                        aria-label={`${fullLabel} density`}
                         aria-pressed={active}
                         onClick={() => handleDensityChange(densityKey)}
                         className={cn(
-                          "inline-flex items-center rounded-sm px-2 py-1 text-[13px] font-medium transition-colors",
+                          "mode-control inline-flex cursor-pointer items-center px-2 py-1 text-[13px] font-medium transition-colors",
                           active
                             ? "bg-accent text-accent-contrast"
                             : "text-muted hover:text-foreground",
                         )}
                       >
-                        {label}
+                        <span className="xl:hidden">{shortLabel}</span>
+                        <span className="hidden xl:inline">{fullLabel}</span>
                       </button>
                     );
                   })}
@@ -915,13 +911,16 @@ export function CatalogBrowser({
           <section aria-label="Filtered mods" className="min-w-0 space-y-4">
             <h2 className="sr-only">Mod Catalog</h2>
             {filtered.length === 0 ? (
-              <div className="rounded-sm border border-dashed border-rule-strong bg-surface p-10 text-center">
-                <p className="font-display text-lg text-foreground">No mods match these filters</p>
-                <p className="mt-1 text-sm text-muted">
-                  Try clearing a category, side, or tag filter.
+              <div className="mode-card relative border border-dashed border-rule-strong bg-surface p-10 text-center">
+                <p className="font-mono text-xs uppercase tracking-wider text-accent-text">
+                  {mode === "lead" ? "STATUS // 0 MATCHES" : "No Stars Aligned"}
                 </p>
-                <Button variant="outline" size="sm" className="mt-4" onClick={resetFilters}>
-                  Reset filters
+                <p className="mode-display mt-2 text-2xl text-foreground">{copy.emptyTitle}</p>
+                <p className="mx-auto mt-1.5 max-w-md text-sm text-muted">
+                  {copy.emptyBody}
+                </p>
+                <Button variant="outline" size="sm" className="mt-5" onClick={resetFilters}>
+                  {copy.emptyReset}
                 </Button>
               </div>
             ) : view === "cards" ? (
@@ -966,21 +965,6 @@ export function CatalogBrowser({
                 onHoverEnd={hideTooltip}
               />
             )}
-
-            <footer className="mt-8 flex flex-wrap items-center justify-between gap-3 border-t border-rule pt-4 font-mono text-xs text-muted">
-              <div className="flex items-center gap-2">
-                <span className="inline-flex items-center gap-1" aria-hidden>
-                  <span className="h-2.5 w-2.5 rounded-[1px] bg-[#34454c]" />
-                  <span className="h-2.5 w-2.5 rounded-[1px] bg-[#007190]" />
-                  <span className="h-2.5 w-2.5 rounded-[1px] bg-[#e2b540]" />
-                  <span className="h-2.5 w-2.5 rounded-[1px] bg-[#437742]" />
-                </span>
-                <span>Palette from Sanzo Wada Combinations #140 &amp; #5</span>
-              </div>
-              <div>
-                Cached at {releaseTag} ({source}) — updates on new GitHub pre-release
-              </div>
-            </footer>
           </section>
         </div>
 

@@ -17,7 +17,7 @@ type Props = {
 
 export function SiteHeader({ pack, modCount, official, prerelease }: Props) {
   return (
-    <header className="sticky top-0 z-30 border-b border-rule bg-surface/95 backdrop-blur-md">
+    <header className="relative z-30 border-b border-rule bg-surface/95">
       <div className="mx-auto flex w-full max-w-[1440px] items-center justify-between gap-2 px-3 py-2.5 sm:gap-3 sm:px-6 sm:py-3 lg:px-8">
         <div className="flex min-w-0 flex-1 items-center gap-2.5 sm:gap-3.5">
           <HeaderEmblemButton />

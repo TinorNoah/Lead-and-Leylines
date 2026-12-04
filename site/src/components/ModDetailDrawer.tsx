@@ -10,6 +10,8 @@ import { ModIcon } from "@/components/ModIcon";
 import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
 import { ScrollArea } from "@/components/ui/scroll-area";
+import { getModDescription } from "@/content/modDescriptions";
+import { getModeContent } from "@/content/modes";
 import { displayName, sideLabel } from "@/lib/format";
 import { useModePreference, useReducedMotionPreference } from "@/lib/preferences";
 import type { EnrichedMod } from "@/lib/types";
@@ -37,10 +39,9 @@ type Props = {
   positionLabel?: string;
 };
 
-const SIDE_BADGE_VARIANT: Record<string, "cossack" | "antwerp" | "ocher"> = {
-  both: "cossack",
-  client: "antwerp",
-  server: "ocher",
+const EXCEPTION_BADGE: Record<string, { label: string; variant: "antwerp" | "ocher" }> = {
+  client: { label: "client-only", variant: "antwerp" },
+  server: { label: "server-only", variant: "ocher" },
 };
 
 export function ModDetailDrawer({
@@ -63,7 +64,10 @@ export function ModDetailDrawer({
   const [copiedFile, setCopiedFile] = useState<string | null>(null);
   const [mode] = useModePreference();
   const [, , reducedMotion] = useReducedMotionPreference();
+  const copy = getModeContent(mode).modsPage;
   const copied = Boolean(mod && copiedFile === mod.file);
+  const description = mod ? getModDescription(mod) : "";
+  const sideException = mod ? EXCEPTION_BADGE[mod.side] : undefined;
 
   useEffect(() => {
     if (!open) return;
@@ -233,7 +237,7 @@ export function ModDetailDrawer({
                     <EnchantedText text={mod.name} triggerOnChange duration={380} />
                   </DialogPrimitive.Title>
                   <DialogPrimitive.Description className="text-[15px] text-muted">
-                    {mod.blurb || mod.summary || "No summary available."}
+                    {description}
                   </DialogPrimitive.Description>
                 </div>
 
@@ -247,7 +251,7 @@ export function ModDetailDrawer({
                       transition={{ duration: reducedMotion ? 0.01 : 0.12 }}
                     >
                       <div className="flex items-start gap-4">
-                        <div className="inv-slot-icon flex h-16 w-16 shrink-0 items-center justify-center overflow-hidden rounded-sm border border-rule-strong bg-background">
+                        <div className="inv-slot-icon flex h-16 w-16 shrink-0 items-center justify-center overflow-hidden border border-rule-strong bg-background">
                           <ModIcon
                             name={mod.name}
                             iconUrl={mod.iconUrl}
@@ -259,16 +263,16 @@ export function ModDetailDrawer({
 
                         <div className="space-y-2">
                           <div className="flex flex-wrap gap-1.5">
-                            <Badge variant={SIDE_BADGE_VARIANT[mod.side] ?? "cossack"}>
-                              {sideLabel(mod.side)}
-                            </Badge>
                             <button
                               type="button"
                               onClick={() => onCategoryClick?.(mod.category)}
-                              className="rounded-sm border border-rule bg-background px-2 py-0.5 font-mono text-xs text-foreground transition-colors hover:border-accent-border hover:text-accent-text"
+                              className="mode-badge cursor-pointer border border-rule bg-background px-2 py-0.5 font-mono text-xs text-foreground transition-colors hover:border-accent-border hover:text-accent-text"
                             >
                               {mod.category_title}
                             </button>
+                            {sideException ? (
+                              <Badge variant={sideException.variant}>{sideException.label}</Badge>
+                            ) : null}
                             <Badge variant="default">{mod.source}</Badge>
                           </div>
                           <p className="text-sm text-muted">
@@ -277,7 +281,7 @@ export function ModDetailDrawer({
                         </div>
                       </div>
 
-                      {mod.summary && mod.summary !== mod.blurb ? (
+                      {mod.summary && mod.summary !== mod.blurb && mod.summary !== description ? (
                         <div className="mt-6">
                           <h3 className="text-xs font-semibold text-foreground">Store description</h3>
                           <p className="mt-1.5 text-[15px] leading-relaxed text-muted">{mod.summary}</p>
@@ -293,7 +297,7 @@ export function ModDetailDrawer({
                               type="button"
                               title={tagVocabulary[tag]}
                               onClick={() => onTagClick?.(tag)}
-                              className="rounded-sm border border-rule bg-background px-2 py-1 font-sans text-xs font-medium text-muted transition-colors hover:border-accent-border hover:text-accent-text"
+                              className="mode-badge cursor-pointer border border-rule bg-background px-2 py-1 font-sans text-xs font-medium text-muted transition-colors hover:border-accent-border hover:text-accent-text"
                             >
                               {tag}
                             </button>
@@ -303,15 +307,15 @@ export function ModDetailDrawer({
 
                       {connections &&
                       (connections.upstream.length > 0 || connections.downstream.length > 0) ? (
-                        <div className="mt-6 space-y-3 rounded-sm border border-rule bg-background/70 p-3.5">
+                        <div className="mode-control mt-6 space-y-3 border border-rule bg-background/70 p-3.5">
                           <div className="flex items-center gap-1.5 text-xs font-semibold text-foreground">
                             <GitBranch className="h-3.5 w-3.5 text-accent-text" />
-                            <span>Leyline Connections</span>
+                            <span>{copy.drawerConnectionsTitle}</span>
                           </div>
                           {connections.upstream.length > 0 ? (
                             <div>
                               <div className="font-mono text-xs uppercase tracking-wider text-muted">
-                                Requires / Integrates with ({connections.upstream.length})
+                                {copy.drawerUpstreamLabel} ({connections.upstream.length})
                               </div>
                               <div className="mt-1.5 flex flex-wrap gap-1.5">
                                 {connections.upstream.map((rel) => (
@@ -319,7 +323,7 @@ export function ModDetailDrawer({
                                     key={rel.file}
                                     type="button"
                                     onClick={() => onSelectMod?.(rel)}
-                                    className="rounded-sm border border-accent-border/60 bg-accent-soft px-2 py-0.5 text-xs font-medium text-accent-text transition-colors hover:border-accent"
+                                    className="mode-badge cursor-pointer border border-accent-border/60 bg-accent-soft px-2 py-0.5 text-xs font-medium text-accent-text transition-colors hover:border-accent"
                                   >
                                     {displayName(rel.name)}
                                   </button>
@@ -330,7 +334,7 @@ export function ModDetailDrawer({
                           {connections.downstream.length > 0 ? (
                             <div>
                               <div className="font-mono text-xs uppercase tracking-wider text-muted">
-                                Addons &amp; Dependents ({connections.downstream.length})
+                                {copy.drawerDownstreamLabel} ({connections.downstream.length})
                               </div>
                               <div className="mt-1.5 flex flex-wrap gap-1.5">
                                 {connections.downstream.map((rel) => (
@@ -338,7 +342,7 @@ export function ModDetailDrawer({
                                     key={rel.file}
                                     type="button"
                                     onClick={() => onSelectMod?.(rel)}
-                                    className="rounded-sm border border-rule bg-surface px-2 py-0.5 text-xs font-medium text-foreground transition-colors hover:border-accent-border hover:text-accent-text"
+                                    className="mode-badge cursor-pointer border border-rule bg-surface px-2 py-0.5 text-xs font-medium text-foreground transition-colors hover:border-accent-border hover:text-accent-text"
                                   >
                                     {displayName(rel.name)}
                                   </button>
@@ -349,7 +353,7 @@ export function ModDetailDrawer({
                         </div>
                       ) : null}
 
-                      <div className="mt-6 space-y-2.5 rounded-sm border border-rule bg-surface-alt/55 p-3.5 font-mono text-xs">
+                      <div className="mode-control mt-6 space-y-2.5 border border-rule bg-surface-alt/55 p-3.5 font-mono text-xs">
                         <div className="flex items-center justify-between gap-2">
                           <div className="min-w-0">
                             <span className="text-muted">Jar file: </span>
@@ -359,11 +363,11 @@ export function ModDetailDrawer({
                             type="button"
                             onClick={copyFilename}
                             aria-label="Copy jar filename"
-                            className="inline-flex shrink-0 items-center gap-1 rounded-sm border border-rule bg-surface px-2 py-1 text-xs text-foreground transition-colors hover:border-rule-strong"
+                            className="mode-control inline-flex shrink-0 cursor-pointer items-center gap-1 border border-rule bg-surface px-2 py-1 text-xs text-foreground transition-colors hover:border-rule-strong"
                           >
                             {copied ? (
                               <>
-                                <Check className="h-3 w-3 text-cossack" />
+                                <Check className="h-3 w-3 text-mode-secondary" />
                                 <span>Copied</span>
                               </>
                             ) : (
@@ -379,6 +383,11 @@ export function ModDetailDrawer({
                           <span className="break-all text-foreground">{mod.file}</span>
                         </div>
                         <div>
+                          <span className="text-muted">Side: </span>
+                          <span className="text-foreground">
+                            {mod.side === "both" ? "Client + Server" : sideLabel(mod.side)}
+                          </span>
+                          <span className="mx-2 text-rule-strong">/</span>
                           <span className="text-muted">Kind: </span>
                           <span className="text-foreground">{mod.kind}</span>
                           <span className="mx-2 text-rule-strong">/</span>

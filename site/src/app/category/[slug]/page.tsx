@@ -6,5 +6,5 @@ type Props = {
 
 export default async function CategoryPage({ params }: Props) {
   const { slug } = await params;
-  redirect(`/?category=${encodeURIComponent(slug)}`);
+  redirect(`/mods?category=${encodeURIComponent(slug)}`);
 }
