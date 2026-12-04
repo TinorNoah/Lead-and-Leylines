@@ -114,3 +114,38 @@ Both identities (`data-mode="lead" | "leyline"`) and both themes (`data-theme="d
   - `/mods` Mobile: Performance **97**, Accessibility **97**, Best Practices **100**, SEO **100**
   - `/mods` Desktop: Performance **100**, Accessibility **97**, Best Practices **100**, SEO **100**
 - **Pass 3 Visual Captures (`docs/screens/pass-3/`)**: `before-*` and `after-*` PNGs across `/` (`1440`, `768`, `360`), `/mods`, drawers, `404`, `/design-lab`, plus 4 interaction GIFs (`card-hover-click.gif`, `doctrine-quiz.gif`, `realm-map.gif`, `pull-a-mod.gif`).
+
+---
+
+## 8. Pass 4: Sigil Circuit & Machine Module Cards + Homepage Review Fixes
+
+### Metadata Audit (`site/scripts/generate-mod-meta.ts`, `site/scripts/audit-mod-meta.ts`, `site/src/data/mod-meta.ts`)
+- Generated deterministic `MOD_META_BY_FILE` (`MOD_META_TOTAL = 623`) with manifest `index` (`1..623`), `role` (`core: 239`, `addon: 182`, `client: 107`, `library: 95`), `side`, `category`, `school` (`Craft: 223`, `Arcana: 183`, `Relics: 91`, `Realms: 80`, `Wild: 46`), resolved `dependsOn[]`, `dependents[]`, `parent`, `version`, and FNV-1a 32-bit `seed` (always shifted with unsigned `>>>`).
+- Verified `bun run audit:mod-meta` findings across all 623 entries:
+  - `Missing from MOD_META_BY_FILE`: `0` | `Duplicate indexes`: `0` | `Duplicate seeds`: `0`
+  - `Libraries mapped to Wild`: `0` (all 95 library mods mapped to deterministic non-Wild schools)
+  - `Unversioned filenames`: `4` (`epic-fight-x-punchy-neo.pw.toml`, `born-in-configuration.pw.toml`, `mob-grinding-utils-vanillafied.pw.toml`, `better-sophisticated-backpack-upgrades-bsbu.pw.toml`)
+  - `Addons without resolved parent`: `2` (`awesome-dungeon-the-end-neoforge.pw.toml`, `lc2h.pw.toml`)
+  - `Short/terse descriptions (<24 chars)`: `122` (surfaced cleanly in `audit:mod-meta` output for future copy passes)
+
+### Design Rationale: Data-to-Visual Encoding
+- **Uniform Grid & Featured Rail (`FeaturedShowcaseRow.tsx`, `VirtualizedModGrid.tsx`, `ModCard.tsx`, `CatalogBrowser.tsx`, `ExploreModsSection.tsx`)**: Extracted featured keystone mods into a separate horizontal rail (`Core Pillars` in Lead / `Major Arcana` in Leylines) above a strictly uniform 1/2/3/4-column `@tanstack/react-virtual` grid (`<640` / `>=640` / `>=1024` / `>=1440`, `0px` row height variance). Eliminated unlabelled fake gauges and arbitrary text stamps (`CH //`, `CAL //`, `CAT //`) and clamped card copy to 2 lines.
+- **Leylines "Sigil Circuit" (`SigilCircuitCard.tsx`, `SigilCircuitSvg.tsx`, `sigilSvg.ts`, `sgaGlyphs.ts`)**: `aspect-[4/5]` living magic circle parameterized from `seed`, `role`, `school`, `dependsOn`, and `dependents` — outer Roman `toRoman(index)` (`Tome N of 623`), concentric rings (`core`: 3, `addon`: 2, `library`/`client`: 1), inscribed school polygon (Arcana triangle, Craft hexagram, Realms heptagon, Relics diamond, Wild pentagon), geometric chord spokes + orbital nodes per link, subtle SGA glyphs, optional `+addons` orbit badge, hover rotation + ember/leyline sparks, and bottom 1-line transmutation formula (`formulaShort`, full names in tooltip) inside CSS container tokens `--mat-gold-leaf` and `--school-*`.
+- **Lead "Machine Module" (`MachineModuleCard.tsx`, `GearTrainSvg.tsx`, `gearSvg.ts`)**: `aspect-[5/4]` precision modular spec enclosure with housing variants (`core`: brushed aluminum + 4 screws + corner bevel, `addon`: side seam + `COUPLING -> parent` strap + `SHAFT LOCK`, `library`: bare PCB substrate + silkscreen trace aesthetic, `client`: dashed CRT bezel ghosting), status LED (`both` phosphor vs `client` amber), 270° RPM dependents dial + accessible label, OLED version pill, top-right `#index` + heatsink bars, left-rail input pins + right-rail output pin header (`<= 7` + `+N`), meshing `1..3` involute `<GearTrainSvg>` driving the mod name's dependency complexity, and role/category/parent tag pills.
+- **Mode List & Drawer (`ModList.tsx`, `ModDetailDrawer.tsx`)**: Simplified Lead BOM rows and Leylines Codex Index rows to crisp single-line summaries without fake gauges, and updated the Leylines drawer header with an animated `<SigilCircuitSvg>` crest alongside Lead's Technical Datasheet.
+- **Homepage Review Fixes (`DoctrineQuizSection.tsx`, `RealmMapSection.tsx`, `KeeperBestiarySection.tsx`, `PillarsSection.tsx`, `packWorld.ts`)**:
+  - Replaced plain quiz buttons with 3 face-down tarot sigil card flips in Leylines and latching mechanical rocker-switch bays in Lead.
+  - Expanded `FRACTURED_REALMS` to all `21` real dimensions (`docs/plan/progression-and-gates.md`) plotted on a Golden Spiral star chart with curved ley-lines & mist-veiled spoiler zones (Leylines) and a tactical 7-column radar grid (Lead), matching displayed realm counts (`21`).
+  - Hid raw `armageddon_mod:*` advancement strings behind dev-only tooltips while adding Threat-Plate Emblems (Lead) and Keeper Sigils (Leylines).
+  - Replaced empty Leylines pillar frames with procedural `LeylineChapterSigil` emblems.
+
+### Verified Pass 4 Checks, Captures & Lighthouse Scores (`127.0.0.1:3001`)
+- **Tooling & Build**: `bun run audit:mod-meta`, `bun run test`, `bun run lint`, `./node_modules/.bin/tsc --noEmit`, and `./node_modules/.bin/next build --webpack` all exited `0`.
+- **Route Gating**: Production `/design-lab` -> `404`, `/motion-lab` -> `404`; Dev server (`/design-lab` & `/motion-lab`) -> `200`.
+- **Playwright QA (`pass4-qa.mjs`)**: `0` console errors, `0` page errors, `0` horizontal overflow across `360/768/1024/1440/1920` × `/` & `/mods` × `lead/leyline`, uniform card heights verified (`0px` delta across both modes), responsive grid columns `1/2/3/4` at `360/768/1024/1440`, `reducedMotionStatic: true`, interactive tarot flip & rocker switches verified, and zero raw advancement IDs or legacy fake stamps present.
+- **Lighthouse (Production Standalone)**:
+  - `/` Mobile: Performance **98**, Accessibility **97**, Best Practices **100**, SEO **100**
+  - `/` Desktop: Performance **100**, Accessibility **97**, Best Practices **100**, SEO **100**
+  - `/mods` Mobile: Performance **98**, Accessibility **97**, Best Practices **100**, SEO **100**
+  - `/mods` Desktop: Performance **100**, Accessibility **97**, Best Practices **100**, SEO **100**
+- **Pass 4 Visual Captures (`docs/screens/pass-4/`)**: `card-machine-module-closeup.png`, `card-sigil-circuit-closeup.png`, `design-lab-4theme-1440.png`, `home-fixes-lead-1440.png`, `home-fixes-leyline-1440.png`, `mods-lead-dark-1440.png`, `mods-lead-light-1440.png`, `mods-leyline-dark-1440.png`, `mods-leyline-light-1440.png`, plus `machine-module-hover-click.gif` and `sigil-card-hover-click.gif`.
