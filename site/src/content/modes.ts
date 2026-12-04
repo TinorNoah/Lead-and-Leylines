@@ -33,7 +33,7 @@ export type ModeCopy = {
     twoPaths: {
       kicker: string;
       title: string;
-      leadIntro: string;
+      intro: string;
     };
     pillars: {
       kicker: string;
@@ -153,7 +153,7 @@ const LEYLINE_SUBTITLES: CategorySubtitleMap = {
   gameplay: "Tomes & Talismans",
   info: "Scrying Overlays",
   rendering: "Prism & Lantern Light",
-  client: "scribe Cursors",
+  client: "Scribe Cursors",
   performance: "Smooth Weave",
   stability: "Ward & Seal Patches",
   libraries: "Root Grimoires",

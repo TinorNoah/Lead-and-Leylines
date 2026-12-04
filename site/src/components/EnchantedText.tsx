@@ -3,7 +3,7 @@
 import { animate } from "animejs";
 import { useCallback, useEffect, useRef } from "react";
 
-import { useReducedMotionPreference } from "@/lib/preferences";
+import { useModePreference, useReducedMotionPreference } from "@/lib/preferences";
 import { scrambleFrame } from "@/lib/sga";
 
 type Props = {
@@ -30,6 +30,7 @@ export function EnchantedText({
   const spanRef = useRef<HTMLSpanElement>(null);
   const animRef = useRef<{ revert: () => void } | null>(null);
   const didMountRef = useRef(false);
+  const [mode] = useModePreference();
   const [, , reducedMotion] = useReducedMotionPreference();
 
   const runScramble = useCallback(() => {
@@ -47,11 +48,11 @@ export function EnchantedText({
     animRef.current = animate(proxy, {
       p: [0, 1],
       duration,
-      ease: "outCubic",
+      ease: mode === "lead" ? "outQuad" : "outCubic",
       onUpdate: () => {
         tick += 1;
         if (spanRef.current) {
-          spanRef.current.textContent = scrambleFrame(text, proxy.p, tick);
+          spanRef.current.textContent = scrambleFrame(text, proxy.p, tick, mode);
         }
       },
       onComplete: () => {
@@ -60,7 +61,7 @@ export function EnchantedText({
         }
       },
     });
-  }, [duration, reducedMotion, text]);
+  }, [duration, mode, reducedMotion, text]);
 
   useEffect(() => {
     if (!didMountRef.current) {

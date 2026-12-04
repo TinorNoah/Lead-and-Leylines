@@ -284,14 +284,16 @@ function testSearchIndex() {
 }
 
 function testSgaScramble() {
-  const runes = toSgaRunes("Lead & Leylines");
-  assert.equal(runes.length, "Lead & Leylines".length);
-  assert.notEqual(runes, "Lead & Leylines");
-  assert.equal(scrambleFrame("Create", 0, 0), toSgaRunes("Create"));
-  assert.equal(scrambleFrame("Create", 1, 99), "Create");
-  const mid = scrambleFrame("Create", 0.5, 4);
-  assert.equal(mid.slice(0, 3), "Cre");
-  assert.equal(mid.length, 6);
+  const runes = toSgaRunes("Lead");
+  assert.equal(runes, "LEAD");
+  assert.equal(scrambleFrame("Create", 0, 0, "lead").length, 6);
+  assert.equal(scrambleFrame("Create", 0, 0, "leyline").length, 6);
+  assert.equal(scrambleFrame("Create", 1, 99, "lead"), "Create");
+  const midLead = scrambleFrame("Create", 0.5, 4, "lead");
+  assert.equal(midLead.slice(0, 3), "Cre");
+  assert.equal(midLead.length, 6);
+  // Spaces & punctuation are preserved deterministically without broken glyphs
+  assert.equal(scrambleFrame("Lead & Leylines", 0, 1, "leyline")[5], "&");
 }
 
 function testCategoryThemes() {

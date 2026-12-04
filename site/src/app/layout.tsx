@@ -7,6 +7,7 @@ import {
 } from "next/font/google";
 
 import { ModeHeadSync } from "@/components/ModeHeadSync";
+import { ModeTransitionLayer } from "@/components/ModeTransitionLayer";
 
 import "./globals.css";
 
@@ -80,6 +81,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
       </head>
       <body className="flex min-h-full flex-col font-sans">
         <ModeHeadSync />
+        <ModeTransitionLayer />
         {children}
       </body>
     </html>

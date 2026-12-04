@@ -1,6 +1,8 @@
 "use client";
 
 import Image from "next/image";
+import Link from "next/link";
+import { usePathname } from "next/navigation";
 import {
   ExternalLink,
   History,
@@ -14,7 +16,9 @@ import {
 } from "lucide-react";
 import { useEffect, useRef, useState } from "react";
 
+import { getModeContent } from "@/content/modes";
 import { openReleaseTimeline, triggerEasterEgg } from "@/lib/easterEggs";
+import { switchModeWithTransition } from "@/lib/modeTransition";
 import {
   useModePreference,
   useReducedMotionPreference,
@@ -29,6 +33,16 @@ function channelLabel(channel: ReleaseChannel): string {
 
 export function HeaderEmblemButton() {
   const clicksRef = useRef<{ count: number; lastAt: number }>({ count: 0, lastAt: 0 });
+  const [spinDeg, setSpinDeg] = useState(0);
+  const [mode] = useModePreference();
+  const [, , reducedMotion] = useReducedMotionPreference();
+
+  useEffect(() => {
+    if (reducedMotion) return;
+    const handler = () => setSpinDeg((prev) => prev + 180);
+    window.addEventListener("ll-mode-transition", handler);
+    return () => window.removeEventListener("ll-mode-transition", handler);
+  }, [reducedMotion]);
 
   const handleClick = () => {
     const now = Date.now();
@@ -49,10 +63,21 @@ export function HeaderEmblemButton() {
     <button
       type="button"
       onClick={handleClick}
-      aria-label="Lead and Leylines emblem"
-      className="h-9 w-9 shrink-0 rounded-sm transition-transform active:scale-95 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent sm:h-11 sm:w-11"
+      aria-label="Lead and Leylines compass emblem"
+      style={{
+        transform: reducedMotion ? undefined : `rotate(${spinDeg}deg)`,
+        transition: reducedMotion ? undefined : "transform 680ms var(--ease-mode)",
+      }}
+      className="mode-control h-9 w-9 shrink-0 cursor-pointer border border-rule bg-background/70 p-0.5 active:scale-95 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent sm:h-11 sm:w-11"
     >
-      <Image src="/emblem.svg" alt="" width={44} height={44} priority className="h-full w-full" />
+      <Image
+        src={mode === "leyline" ? "/favicon-leyline.svg" : "/favicon-lead.svg"}
+        alt=""
+        width={44}
+        height={44}
+        priority
+        className="h-full w-full"
+      />
     </button>
   );
 }
@@ -64,19 +89,56 @@ function DesktopReleasePill({ release }: { release: ReleaseInfo }) {
       href={release.url}
       target="_blank"
       rel="noreferrer"
-      className="inline-flex h-8 shrink-0 items-center gap-1.5 whitespace-nowrap rounded-sm border border-rule/75 bg-background/60 px-2.5 font-mono text-xs text-muted transition-colors hover:border-rule-strong hover:text-foreground focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent"
+      className="mode-control hidden h-8 shrink-0 items-center gap-1.5 whitespace-nowrap border border-rule/80 bg-background/60 px-2.5 font-mono text-xs text-muted transition-colors hover:border-rule-strong hover:text-foreground focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent xl:inline-flex"
     >
       <span
         aria-hidden
         className={cn(
           "h-1.5 w-1.5 rounded-full",
-          isPrerelease ? "bg-ocher" : "bg-cossack",
+          isPrerelease ? "bg-mode-signal" : "bg-mode-secondary",
         )}
       />
       <span>v{release.version}</span>
-      <span className="hidden xl:inline opacity-85">{channelLabel(release.channel)}</span>
-      <ExternalLink className="h-3 w-3 shrink-0 opacity-65" />
     </a>
+  );
+}
+
+export function HeaderPrimaryNav() {
+  const pathname = usePathname();
+  const [mode] = useModePreference();
+  const copy = getModeContent(mode);
+
+  const navItems = [
+    { href: "/", label: copy.header.navOverview, active: pathname === "/" },
+    { href: "/mods", label: copy.header.navMods, active: pathname.startsWith("/mods") },
+    { href: "/#getting-started", label: copy.header.navInstall, active: false },
+  ];
+
+  return (
+    <nav aria-label="Primary site navigation" className="hidden items-center gap-1 md:flex">
+      {navItems.map((item) => (
+        <Link
+          key={item.href}
+          href={item.href}
+          className={cn(
+            "mode-control inline-flex h-8 items-center px-2.5 text-[13px] font-medium transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent",
+            item.active
+              ? "border border-accent-border bg-accent-soft text-accent-text"
+              : "text-muted hover:bg-surface-alt hover:text-foreground",
+          )}
+        >
+          {item.label}
+        </Link>
+      ))}
+      <button
+        type="button"
+        onClick={openReleaseTimeline}
+        className="mode-control inline-flex h-8 cursor-pointer items-center gap-1.5 px-2.5 text-[13px] font-medium text-muted transition-colors hover:bg-surface-alt hover:text-foreground focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent"
+      >
+        <History className="h-3.5 w-3.5 text-accent-text" />
+        <span>{copy.header.navReleases}</span>
+      </button>
+    </nav>
   );
 }
 
@@ -87,12 +149,16 @@ export function ThemeToggle({
   official?: ReleaseInfo | null;
   prerelease?: ReleaseInfo | null;
 }) {
+  const pathname = usePathname();
   const [theme, setTheme] = useThemePreference();
   const [mode, setMode] = useModePreference();
   const [reducedPref, setReducedPref, effectiveReduced] = useReducedMotionPreference();
   const [menuOpen, setMenuOpen] = useState(false);
 
+  const copy = getModeContent(mode);
   const menuContainerRef = useRef<HTMLDivElement>(null);
+  const leadBtnRef = useRef<HTMLButtonElement>(null);
+  const leyBtnRef = useRef<HTMLButtonElement>(null);
 
   useEffect(() => {
     if (!menuOpen) return;
@@ -130,36 +196,24 @@ export function ThemeToggle({
   };
 
   return (
-    <div className="flex shrink-0 items-center gap-2 sm:gap-3 lg:gap-4">
-      {/* Cluster 1: Single Releases modal button + desktop release pills */}
-      <div className="hidden items-center gap-1.5 md:flex">
-        <button
-          type="button"
-          onClick={openReleaseTimeline}
-          className="inline-flex h-8 shrink-0 items-center gap-1.5 whitespace-nowrap rounded-sm border border-rule bg-background/80 px-2.5 text-[13px] font-medium text-foreground transition-colors hover:border-rule-strong hover:bg-surface-alt focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent"
-        >
-          <History className="h-3.5 w-3.5 text-accent-text" />
-          <span>Releases</span>
-        </button>
-        <div className="hidden items-center gap-1.5 lg:flex">
-          {prerelease ? <DesktopReleasePill release={prerelease} /> : null}
-          {official ? <DesktopReleasePill release={official} /> : null}
-        </div>
-      </div>
+    <div className="flex shrink-0 items-center gap-2 sm:gap-2.5">
+      {prerelease ? <DesktopReleasePill release={prerelease} /> : null}
+      {official ? <DesktopReleasePill release={official} /> : null}
 
-      {/* Cluster 2: Visually dominant Lead / Leyline duality toggle */}
+      {/* Visually dominant Lead / Leyline doctrine switch with View Transitions */}
       <div
         role="group"
-        aria-label="Duality mode"
-        className="inline-flex h-9 shrink-0 items-center rounded-sm border border-accent-border/80 bg-background p-0.5 text-[13px] shadow-xs"
+        aria-label="Identity doctrine"
+        className="mode-control inline-flex h-9 shrink-0 items-center border border-accent-border/80 bg-background p-0.5 text-[13px] shadow-xs"
       >
         <button
+          ref={leadBtnRef}
           type="button"
-          onClick={() => setMode("lead")}
+          onClick={() => switchModeWithTransition("lead", setMode, leadBtnRef.current, effectiveReduced)}
           aria-pressed={mode === "lead"}
-          title="Lead mode — industrial brass & blueprint grid"
+          title="Lead Doctrine — industrial blueprint & ballistics"
           className={cn(
-            "inline-flex h-full items-center gap-1 rounded-[2px] px-2.5 transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent sm:gap-1.5 sm:px-3",
+            "mode-control inline-flex h-full cursor-pointer items-center gap-1 px-2.5 transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent sm:gap-1.5 sm:px-3",
             mode === "lead"
               ? "bg-accent font-semibold text-accent-contrast shadow-xs"
               : "text-muted hover:text-foreground",
@@ -169,12 +223,13 @@ export function ThemeToggle({
           <span>Lead</span>
         </button>
         <button
+          ref={leyBtnRef}
           type="button"
-          onClick={() => setMode("leyline")}
+          onClick={() => switchModeWithTransition("leyline", setMode, leyBtnRef.current, effectiveReduced)}
           aria-pressed={mode === "leyline"}
-          title="Leyline mode — arcane violet & astral glow"
+          title="Leyline Codex — grimoire & astral star chart"
           className={cn(
-            "inline-flex h-full items-center gap-1 rounded-[2px] px-2.5 transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent sm:gap-1.5 sm:px-3",
+            "mode-control inline-flex h-full cursor-pointer items-center gap-1 px-2.5 transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent sm:gap-1.5 sm:px-3",
             mode === "leyline"
               ? "bg-accent font-semibold text-accent-contrast shadow-xs"
               : "text-muted hover:text-foreground",
@@ -185,17 +240,16 @@ export function ThemeToggle({
         </button>
       </div>
 
-      {/* Cluster 3: Far-right settings menu (Motion, Paper/Slate, + <1024px Releases) */}
+      {/* Settings & narrow-screen drawer menu */}
       <div ref={menuContainerRef} className="relative shrink-0">
         <button
           type="button"
           onClick={() => setMenuOpen((prev) => !prev)}
-          aria-label="Settings and tools"
+          aria-label="Navigation, theme, and motion settings"
           aria-haspopup="menu"
           aria-expanded={menuOpen}
-          title="Settings: Motion, Paper/Slate"
           className={cn(
-            "inline-flex h-9 w-9 items-center justify-center rounded-sm border transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent",
+            "mode-control inline-flex h-9 w-9 cursor-pointer items-center justify-center border transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent",
             menuOpen
               ? "border-accent-border bg-accent-soft text-accent-text"
               : "border-rule bg-surface text-muted hover:border-rule-strong hover:text-foreground",
@@ -207,14 +261,67 @@ export function ThemeToggle({
         {menuOpen ? (
           <div
             role="menu"
-            aria-label="Header settings menu"
-            className="absolute right-0 top-full z-40 mt-2 w-56 rounded-sm border border-rule-strong bg-surface p-1.5 shadow-xl"
+            aria-label="Site settings and navigation"
+            className="mode-card absolute right-0 top-full z-40 mt-2 w-60 border border-rule-strong bg-surface p-1.5 shadow-xl"
           >
+            {/* Mobile primary nav links */}
+            <div className="md:hidden">
+              <div
+                role="presentation"
+                className="px-2.5 pb-1 pt-1 font-mono text-xs uppercase tracking-wider text-muted"
+              >
+                Navigate
+              </div>
+              <Link
+                role="menuitem"
+                href="/"
+                onClick={() => setMenuOpen(false)}
+                className={cn(
+                  "mode-control flex w-full items-center justify-between px-2.5 py-2 text-[13px] font-medium transition-colors hover:bg-surface-alt",
+                  pathname === "/" ? "text-accent-text" : "text-foreground",
+                )}
+              >
+                <span>{copy.header.navOverview}</span>
+              </Link>
+              <Link
+                role="menuitem"
+                href="/mods"
+                onClick={() => setMenuOpen(false)}
+                className={cn(
+                  "mode-control flex w-full items-center justify-between px-2.5 py-2 text-[13px] font-medium transition-colors hover:bg-surface-alt",
+                  pathname.startsWith("/mods") ? "text-accent-text" : "text-foreground",
+                )}
+              >
+                <span>{copy.header.navMods}</span>
+              </Link>
+              <Link
+                role="menuitem"
+                href="/#getting-started"
+                onClick={() => setMenuOpen(false)}
+                className="mode-control flex w-full items-center justify-between px-2.5 py-2 text-[13px] font-medium text-foreground transition-colors hover:bg-surface-alt"
+              >
+                <span>{copy.header.navInstall}</span>
+              </Link>
+              <button
+                type="button"
+                role="menuitem"
+                onClick={() => {
+                  setMenuOpen(false);
+                  openReleaseTimeline();
+                }}
+                className="mode-control flex w-full items-center justify-between px-2.5 py-2 text-left text-[13px] font-medium text-foreground transition-colors hover:bg-surface-alt"
+              >
+                <span>{copy.header.navReleases}</span>
+                <History className="h-3.5 w-3.5 text-accent-text" />
+              </button>
+              <div role="separator" className="my-1.5 border-t border-rule" />
+            </div>
+
             <button
               type="button"
               role="menuitem"
               onClick={toggleReducedMotion}
-              className="flex w-full items-center justify-between rounded-sm px-2.5 py-2 text-left text-[13px] text-foreground transition-colors hover:bg-surface-alt"
+              className="mode-control flex w-full cursor-pointer items-center justify-between px-2.5 py-2 text-left text-[13px] text-foreground transition-colors hover:bg-surface-alt"
             >
               <span className="inline-flex items-center gap-2 font-medium">
                 <Zap className="h-3.5 w-3.5 text-accent-text" />
@@ -222,7 +329,7 @@ export function ThemeToggle({
               </span>
               <span
                 className={cn(
-                  "rounded-sm border px-1.5 py-0.5 font-mono text-xs",
+                  "mode-badge border px-2 py-0.5 font-mono text-xs",
                   effectiveReduced
                     ? "border-accent-border bg-accent-soft text-accent-text"
                     : "border-rule bg-background text-muted",
@@ -236,75 +343,65 @@ export function ThemeToggle({
               type="button"
               role="menuitem"
               onClick={toggleTheme}
-              className="flex w-full items-center justify-between rounded-sm px-2.5 py-2 text-left text-[13px] text-foreground transition-colors hover:bg-surface-alt"
+              className="mode-control flex w-full cursor-pointer items-center justify-between px-2.5 py-2 text-left text-[13px] text-foreground transition-colors hover:bg-surface-alt"
             >
               <span className="inline-flex items-center gap-2 font-medium">
                 {theme === "dark" ? (
-                  <Sun className="h-3.5 w-3.5 text-ocher" />
+                  <Sun className="h-3.5 w-3.5 text-accent-text" />
                 ) : (
-                  <Moon className="h-3.5 w-3.5 text-antwerp" />
+                  <Moon className="h-3.5 w-3.5 text-mode-secondary" />
                 )}
-                <span>{theme === "dark" ? "Paper" : "Slate"}</span>
+                <span>{theme === "dark" ? "Paper (Light)" : "Dark Slate"}</span>
               </span>
               <span className="font-mono text-xs text-muted">
                 {theme === "dark" ? "Light" : "Dark"}
               </span>
             </button>
 
-            <div role="separator" className="my-1.5 border-t border-rule lg:hidden" />
-            <div
-              role="presentation"
-              className="px-2.5 pb-1 font-mono text-xs uppercase tracking-wider text-muted lg:hidden"
-            >
-              Releases
-            </div>
-            <button
-              type="button"
-              role="menuitem"
-              onClick={() => {
-                setMenuOpen(false);
-                openReleaseTimeline();
-              }}
-              className="flex w-full items-center justify-between rounded-sm px-2.5 py-2 text-left text-[13px] text-foreground transition-colors hover:bg-surface-alt md:hidden"
-            >
-              <span className="inline-flex items-center gap-2 font-medium">
-                <History className="h-3.5 w-3.5 text-accent-text" />
-                <span>Release diff</span>
-              </span>
-            </button>
-            {prerelease ? (
-              <a
-                role="menuitem"
-                href={prerelease.url}
-                target="_blank"
-                rel="noreferrer"
-                onClick={() => setMenuOpen(false)}
-                className="flex w-full items-center justify-between rounded-sm px-2.5 py-2 font-mono text-xs text-foreground transition-colors hover:bg-surface-alt lg:hidden"
-              >
-                <span className="inline-flex items-center gap-2">
-                  <Tag className="h-3 w-3 text-ocher" />
-                  <span>v{prerelease.version}</span>
-                  <span className="text-muted">{channelLabel(prerelease.channel)}</span>
-                </span>
-                <ExternalLink className="h-3 w-3 text-muted" />
-              </a>
-            ) : null}
-            {official ? (
-              <a
-                role="menuitem"
-                href={official.url}
-                target="_blank"
-                rel="noreferrer"
-                onClick={() => setMenuOpen(false)}
-                className="flex w-full items-center justify-between rounded-sm px-2.5 py-2 font-mono text-xs text-foreground transition-colors hover:bg-surface-alt lg:hidden"
-              >
-                <span className="inline-flex items-center gap-2">
-                  <Tag className="h-3 w-3 text-cossack" />
-                  <span>v{official.version}</span>
-                  <span className="text-muted">{channelLabel(official.channel)}</span>
-                </span>
-                <ExternalLink className="h-3 w-3 text-muted" />
-              </a>
+            {prerelease || official ? (
+              <div className="xl:hidden">
+                <div role="separator" className="my-1.5 border-t border-rule" />
+                <div
+                  role="presentation"
+                  className="px-2.5 pb-1 font-mono text-xs uppercase tracking-wider text-muted"
+                >
+                  GitHub Releases
+                </div>
+                {prerelease ? (
+                  <a
+                    role="menuitem"
+                    href={prerelease.url}
+                    target="_blank"
+                    rel="noreferrer"
+                    onClick={() => setMenuOpen(false)}
+                    className="mode-control flex w-full items-center justify-between px-2.5 py-2 font-mono text-xs text-foreground transition-colors hover:bg-surface-alt"
+                  >
+                    <span className="inline-flex items-center gap-2">
+                      <Tag className="h-3 w-3 text-mode-signal" />
+                      <span>v{prerelease.version}</span>
+                      <span className="text-muted">{channelLabel(prerelease.channel)}</span>
+                    </span>
+                    <ExternalLink className="h-3 w-3 text-muted" />
+                  </a>
+                ) : null}
+                {official ? (
+                  <a
+                    role="menuitem"
+                    href={official.url}
+                    target="_blank"
+                    rel="noreferrer"
+                    onClick={() => setMenuOpen(false)}
+                    className="mode-control flex w-full items-center justify-between px-2.5 py-2 font-mono text-xs text-foreground transition-colors hover:bg-surface-alt"
+                  >
+                    <span className="inline-flex items-center gap-2">
+                      <Tag className="h-3 w-3 text-mode-secondary" />
+                      <span>v{official.version}</span>
+                      <span className="text-muted">{channelLabel(official.channel)}</span>
+                    </span>
+                    <ExternalLink className="h-3 w-3 text-muted" />
+                  </a>
+                ) : null}
+              </div>
             ) : null}
           </div>
         ) : null}
