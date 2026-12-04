@@ -37,7 +37,7 @@ export function MobileFilterSheet(props: Props) {
             </Drawer.Title>
             <button
               type="button"
-              className="font-mono text-xs text-vermilion hover:underline"
+              className="text-xs font-medium text-muted hover:text-foreground hover:underline"
               onClick={onReset}
             >
               Reset all

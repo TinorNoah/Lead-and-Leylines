@@ -2,12 +2,11 @@
 
 import * as DialogPrimitive from "@radix-ui/react-dialog";
 import { ArrowRight, ExternalLink, History, Minus, Plus, Search, X } from "lucide-react";
-import { useEffect, useMemo, useState } from "react";
+import { useEffect, useMemo, useRef, useState } from "react";
 
-import { AnimatedCounter } from "@/components/AnimatedCounter";
 import { Badge } from "@/components/ui/badge";
 import { Input } from "@/components/ui/input";
-import { sideLabel } from "@/lib/format";
+import { displayName, sideLabel } from "@/lib/format";
 import { computeRangeDiff, type ReleaseHistoryEntry } from "@/lib/releaseDiff";
 import type { EnrichedMod } from "@/lib/types";
 import { cn } from "@/lib/utils";
@@ -16,7 +15,7 @@ type Props = {
   open: boolean;
   onOpenChange: (open: boolean) => void;
   modsByFile: Map<string, EnrichedMod>;
-  onSelectMod: (mod: EnrichedMod) => void;
+  onSelectMod: (mod: EnrichedMod, triggerEl?: HTMLElement | null) => void;
 };
 
 const SIDE_BADGE_VARIANT: Record<string, "cossack" | "antwerp" | "ocher"> = {
@@ -31,6 +30,7 @@ export function ReleaseTimeline({ open, onOpenChange, modsByFile, onSelectMod }:
   const [fromTag, setFromTag] = useState("");
   const [toTag, setToTag] = useState("");
   const [filterText, setFilterText] = useState("");
+  const railRef = useRef<HTMLDivElement>(null);
 
   const loading = open && entries.length === 0 && !error;
 
@@ -64,6 +64,18 @@ export function ReleaseTimeline({ open, onOpenChange, modsByFile, onSelectMod }:
     };
   }, [open, entries.length]);
 
+  // Auto-scroll release rail to the rightmost (latest) release when opened or loaded.
+  useEffect(() => {
+    if (!open || entries.length === 0) return;
+    const raf = requestAnimationFrame(() => {
+      const rail = railRef.current;
+      if (rail) {
+        rail.scrollLeft = rail.scrollWidth;
+      }
+    });
+    return () => cancelAnimationFrame(raf);
+  }, [open, entries.length]);
+
   const diff = useMemo(() => {
     if (entries.length === 0) return null;
     return computeRangeDiff(entries, fromTag, toTag);
@@ -95,6 +107,9 @@ export function ReleaseTimeline({ open, onOpenChange, modsByFile, onSelectMod }:
     );
   }, [diff, queryLower]);
 
+  const showAdded = filteredAdded.length > 0;
+  const showRemoved = filteredRemoved.length > 0;
+
   return (
     <DialogPrimitive.Root open={open} onOpenChange={onOpenChange}>
       <DialogPrimitive.Portal>
@@ -110,7 +125,7 @@ export function ReleaseTimeline({ open, onOpenChange, modsByFile, onSelectMod }:
                 Release Timeline &amp; Mod Diff
               </DialogPrimitive.Title>
               <DialogPrimitive.Description className="mt-0.5 text-sm text-muted">
-                Compare installed mods between any two pack releases. Click a release chip to inspect its delta.
+                Compare installed mods between any two pack releases. Click a release chip or mod row to inspect.
               </DialogPrimitive.Description>
             </div>
             <DialogPrimitive.Close
@@ -132,8 +147,8 @@ export function ReleaseTimeline({ open, onOpenChange, modsByFile, onSelectMod }:
               </div>
             ) : entries.length > 0 ? (
               <div className="space-y-5">
-                {/* Interactive horizontal version rail */}
-                <div className="flex gap-2 overflow-x-auto pb-2 [scrollbar-width:thin]">
+                {/* Interactive horizontal version rail (auto-scrolled to latest) */}
+                <div ref={railRef} className="flex gap-2 overflow-x-auto pb-2 [scrollbar-width:thin]">
                   {entries.map((entry, idx) => {
                     const isTo = diff?.toEntry.tag === entry.tag;
                     const isFrom = diff?.fromEntry.tag === entry.tag;
@@ -152,7 +167,7 @@ export function ReleaseTimeline({ open, onOpenChange, modsByFile, onSelectMod }:
                           }
                         }}
                         className={cn(
-                          "flex w-[124px] shrink-0 flex-col justify-between rounded-sm border p-2.5 text-left transition-colors",
+                          "flex w-[132px] shrink-0 flex-col justify-between rounded-sm border p-2.5 text-left transition-colors",
                           isTo
                             ? "border-accent bg-accent-soft/65"
                             : isFrom
@@ -162,16 +177,16 @@ export function ReleaseTimeline({ open, onOpenChange, modsByFile, onSelectMod }:
                       >
                         <div className="flex items-center justify-between gap-1 font-mono text-xs">
                           <span className="font-semibold text-foreground">{entry.tag}</span>
-                          <span className="text-[10px] text-muted">{entry.modCount}</span>
+                          <span className="text-xs text-muted">{entry.modCount}</span>
                         </div>
-                        <div className="mt-1 font-mono text-[10px] text-muted">{entry.date}</div>
+                        <div className="mt-1 font-mono text-xs text-muted">{entry.date}</div>
                         <div className="mt-2 h-1.5 w-full overflow-hidden rounded-full bg-surface-alt">
                           <div
                             className="h-full bg-accent"
                             style={{ width: `${barPct}%` }}
                           />
                         </div>
-                        <div className="mt-1.5 flex items-center gap-1.5 font-mono text-[10px]">
+                        <div className="mt-1.5 flex items-center gap-1.5 font-mono text-xs">
                           {entry.added.length > 0 ? (
                             <span className="text-cossack">+{entry.added.length}</span>
                           ) : null}
@@ -179,7 +194,7 @@ export function ReleaseTimeline({ open, onOpenChange, modsByFile, onSelectMod }:
                             <span className="text-vermilion">-{entry.removed.length}</span>
                           ) : null}
                           {entry.added.length === 0 && entry.removed.length === 0 ? (
-                            <span className="text-muted">no mod Δ</span>
+                            <span className="text-muted">No changes</span>
                           ) : null}
                         </div>
                       </button>
@@ -237,11 +252,11 @@ export function ReleaseTimeline({ open, onOpenChange, modsByFile, onSelectMod }:
                       <div className="flex items-center gap-2 font-mono text-xs">
                         <span className="inline-flex items-center gap-1 rounded-sm border border-cossack/40 bg-cossack-soft px-2 py-1 text-cossack">
                           <Plus className="h-3 w-3" />
-                          <AnimatedCounter value={diff.added.length} duration={260} /> added
+                          <span>{diff.added.length} added</span>
                         </span>
                         <span className="inline-flex items-center gap-1 rounded-sm border border-vermilion/40 bg-surface px-2 py-1 text-vermilion">
                           <Minus className="h-3 w-3" />
-                          <AnimatedCounter value={diff.removed.length} duration={260} /> removed
+                          <span>{diff.removed.length} removed</span>
                         </span>
                         <span className="rounded-sm border border-rule bg-surface px-2 py-1 text-foreground">
                           Δ {diff.netDelta >= 0 ? `+${diff.netDelta}` : diff.netDelta}
@@ -259,88 +274,119 @@ export function ReleaseTimeline({ open, onOpenChange, modsByFile, onSelectMod }:
                       />
                     </div>
 
-                    <div className="grid gap-4 md:grid-cols-2">
-                      {/* Added */}
-                      <div className="rounded-sm border border-rule bg-background p-3.5">
-                        <div className="mb-2.5 flex items-center justify-between border-b border-rule pb-2">
-                          <span className="font-mono text-xs font-semibold text-cossack">
-                            Added ({filteredAdded.length})
-                          </span>
-                        </div>
-                        {filteredAdded.length === 0 ? (
-                          <p className="py-6 text-center text-xs text-muted">
-                            No mods added in this range.
-                          </p>
-                        ) : (
-                          <ul className="max-h-64 space-y-1.5 overflow-y-auto pr-1 [scrollbar-width:thin]">
-                            {filteredAdded.map((item) => {
-                              const liveMod = modsByFile.get(item.file);
-                              return (
-                                <li key={item.file}>
-                                  <button
-                                    type="button"
-                                    disabled={!liveMod}
-                                    onClick={() => {
-                                      if (!liveMod) return;
-                                      onOpenChange(false);
-                                      onSelectMod(liveMod);
-                                    }}
-                                    className="flex w-full items-center justify-between gap-2 rounded-sm border border-rule/70 bg-surface px-2.5 py-1.5 text-left text-xs transition-colors hover:border-cossack/60 disabled:cursor-default disabled:opacity-75"
-                                  >
-                                    <div className="min-w-0">
-                                      <div className="truncate font-medium text-foreground">
-                                        {item.name}
-                                      </div>
-                                      <div className="truncate font-mono text-[10px] text-muted">
-                                        {item.category_title}
-                                      </div>
-                                    </div>
-                                    <Badge variant={SIDE_BADGE_VARIANT[item.side] ?? "cossack"}>
-                                      {sideLabel(item.side)}
-                                    </Badge>
-                                  </button>
-                                </li>
-                              );
-                            })}
-                          </ul>
-                        )}
+                    {!showAdded && !showRemoved ? (
+                      <div className="rounded-sm border border-rule bg-background p-6 text-center text-sm text-muted">
+                        No mod changes in this range.
                       </div>
+                    ) : (
+                      <div className="grid gap-4 md:grid-cols-2">
+                        {showAdded ? (
+                          <div
+                            className={cn(
+                              "rounded-sm border border-rule bg-background p-3.5",
+                              !showRemoved && "md:col-span-2",
+                            )}
+                          >
+                            <div className="mb-2.5 flex items-center justify-between border-b border-rule pb-2">
+                              <span className="font-mono text-xs font-semibold text-cossack">
+                                Added ({filteredAdded.length})
+                              </span>
+                            </div>
+                            <ul className="max-h-64 space-y-1.5 overflow-y-auto pr-1 [scrollbar-width:thin]">
+                              {filteredAdded.map((item) => {
+                                const liveMod = modsByFile.get(item.file);
+                                return (
+                                  <li key={item.file}>
+                                    <button
+                                      type="button"
+                                      disabled={!liveMod}
+                                      onClick={(e) => {
+                                        if (!liveMod) return;
+                                        onOpenChange(false);
+                                        onSelectMod(liveMod, e.currentTarget);
+                                      }}
+                                      className="flex w-full cursor-pointer items-center justify-between gap-2 rounded-sm border border-rule/70 bg-surface px-2.5 py-2 text-left text-xs transition-colors hover:border-cossack/60 disabled:cursor-default disabled:opacity-75"
+                                    >
+                                      <div className="min-w-0">
+                                        <div className="truncate font-medium text-foreground">
+                                          {displayName(item.name)}
+                                        </div>
+                                        <div className="truncate font-mono text-xs text-muted">
+                                          {item.category_title}
+                                        </div>
+                                      </div>
+                                      <Badge variant={SIDE_BADGE_VARIANT[item.side] ?? "cossack"}>
+                                        {sideLabel(item.side)}
+                                      </Badge>
+                                    </button>
+                                  </li>
+                                );
+                              })}
+                            </ul>
+                          </div>
+                        ) : null}
 
-                      {/* Removed */}
-                      <div className="rounded-sm border border-rule bg-background p-3.5">
-                        <div className="mb-2.5 flex items-center justify-between border-b border-rule pb-2">
-                          <span className="font-mono text-xs font-semibold text-vermilion">
-                            Removed ({filteredRemoved.length})
-                          </span>
-                        </div>
-                        {filteredRemoved.length === 0 ? (
-                          <p className="py-6 text-center text-xs text-muted">
-                            No mods removed in this range.
-                          </p>
-                        ) : (
-                          <ul className="max-h-64 space-y-1.5 overflow-y-auto pr-1 [scrollbar-width:thin]">
-                            {filteredRemoved.map((item) => (
-                              <li
-                                key={item.file}
-                                className="flex items-center justify-between gap-2 rounded-sm border border-rule/70 bg-surface px-2.5 py-1.5 text-xs"
-                              >
-                                <div className="min-w-0">
-                                  <div className="truncate font-medium text-foreground">
-                                    {item.name}
-                                  </div>
-                                  <div className="truncate font-mono text-[10px] text-muted">
-                                    {item.category_title}
-                                  </div>
-                                </div>
-                                <Badge variant={SIDE_BADGE_VARIANT[item.side] ?? "muted"}>
-                                  {sideLabel(item.side)}
-                                </Badge>
-                              </li>
-                            ))}
-                          </ul>
-                        )}
+                        {showRemoved ? (
+                          <div
+                            className={cn(
+                              "rounded-sm border border-rule bg-background p-3.5",
+                              !showAdded && "md:col-span-2",
+                            )}
+                          >
+                            <div className="mb-2.5 flex items-center justify-between border-b border-rule pb-2">
+                              <span className="font-mono text-xs font-semibold text-vermilion">
+                                Removed ({filteredRemoved.length})
+                              </span>
+                            </div>
+                            <ul className="max-h-64 space-y-1.5 overflow-y-auto pr-1 [scrollbar-width:thin]">
+                              {filteredRemoved.map((item) => {
+                                const liveMod = modsByFile.get(item.file);
+                                return (
+                                  <li key={item.file}>
+                                    {liveMod ? (
+                                      <button
+                                        type="button"
+                                        onClick={(e) => {
+                                          onOpenChange(false);
+                                          onSelectMod(liveMod, e.currentTarget);
+                                        }}
+                                        className="flex w-full cursor-pointer items-center justify-between gap-2 rounded-sm border border-rule/70 bg-surface px-2.5 py-2 text-left text-xs transition-colors hover:border-vermilion/60"
+                                      >
+                                        <div className="min-w-0">
+                                          <div className="truncate font-medium text-foreground">
+                                            {displayName(item.name)}
+                                          </div>
+                                          <div className="truncate font-mono text-xs text-muted">
+                                            {item.category_title}
+                                          </div>
+                                        </div>
+                                        <Badge variant={SIDE_BADGE_VARIANT[item.side] ?? "muted"}>
+                                          {sideLabel(item.side)}
+                                        </Badge>
+                                      </button>
+                                    ) : (
+                                      <div className="flex items-center justify-between gap-2 rounded-sm border border-rule/70 bg-surface px-2.5 py-2 text-xs">
+                                        <div className="min-w-0">
+                                          <div className="truncate font-medium text-foreground">
+                                            {displayName(item.name)}
+                                          </div>
+                                          <div className="truncate font-mono text-xs text-muted">
+                                            {item.category_title}
+                                          </div>
+                                        </div>
+                                        <Badge variant={SIDE_BADGE_VARIANT[item.side] ?? "muted"}>
+                                          {sideLabel(item.side)}
+                                        </Badge>
+                                      </div>
+                                    )}
+                                  </li>
+                                );
+                              })}
+                            </ul>
+                          </div>
+                        ) : null}
                       </div>
-                    </div>
+                    )}
                   </>
                 ) : null}
               </div>

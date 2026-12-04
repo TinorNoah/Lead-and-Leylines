@@ -3,7 +3,6 @@
 import { useCallback, useEffect, useLayoutEffect, useRef, useState } from "react";
 import { createPortal } from "react-dom";
 
-import { sideLabel } from "@/lib/format";
 import type { EnrichedMod } from "@/lib/types";
 
 type TooltipAnchor = {
@@ -17,7 +16,13 @@ const SIDE_RARITY_COLOR: Record<string, string> = {
   server: "#ffaa00",
 };
 
-const HOVER_DELAY_MS = 220;
+const SIDE_DETAIL_LABEL: Record<string, string> = {
+  both: "Client + Server",
+  client: "Client only",
+  server: "Server only",
+};
+
+const HOVER_DELAY_MS = 350;
 
 export function useMinecraftTooltip(enabled: boolean) {
   const [active, setActive] = useState<TooltipAnchor | null>(null);
@@ -78,7 +83,13 @@ export function useMinecraftTooltip(enabled: boolean) {
   };
 }
 
-export function MinecraftTooltip({ anchor }: { anchor: TooltipAnchor | null }) {
+export function MinecraftTooltip({
+  anchor,
+  getCounts,
+}: {
+  anchor: TooltipAnchor | null;
+  getCounts?: (file: string) => { upstream: number; downstream: number };
+}) {
   const boxRef = useRef<HTMLDivElement>(null);
   const [coords, setCoords] = useState<{ x: number; y: number } | null>(null);
 
@@ -86,7 +97,7 @@ export function MinecraftTooltip({ anchor }: { anchor: TooltipAnchor | null }) {
     if (!anchor || !boxRef.current) return;
     const tip = boxRef.current.getBoundingClientRect();
     const pad = 12;
-    const gap = 10;
+    const gap = 8;
     const vw = window.innerWidth;
     const vh = window.innerHeight;
     const r = anchor.rect;
@@ -94,13 +105,21 @@ export function MinecraftTooltip({ anchor }: { anchor: TooltipAnchor | null }) {
     const clampX = (val: number) => Math.max(pad, Math.min(vw - tip.width - pad, val));
     const clampY = (val: number) => Math.max(pad, Math.min(vh - tip.height - pad, val));
 
-    // Try right -> left -> below -> above so the tooltip never covers the hovered card.
-    const candidates: Array<{ x: number; y: number }> = [
-      { x: r.right + gap, y: clampY(r.top) },
-      { x: r.left - tip.width - gap, y: clampY(r.top) },
-      { x: clampX(r.left), y: r.bottom + gap },
-      { x: clampX(r.left), y: r.top - tip.height - gap },
+    // Anchor to the side with the most open space (preferring right/left margins before above/below)
+    const spaceRight = vw - r.right - pad;
+    const spaceLeft = r.left - pad;
+    const spaceBelow = vh - r.bottom - pad;
+    const spaceAbove = r.top - pad;
+    const alignedX = clampX(r.left + Math.max(0, (r.width - tip.width) / 2));
+
+    const scoredCandidates: Array<{ x: number; y: number; clearance: number }> = [
+      { x: r.right + gap, y: clampY(r.top), clearance: spaceRight - tip.width },
+      { x: r.left - tip.width - gap, y: clampY(r.top), clearance: spaceLeft - tip.width },
+      { x: alignedX, y: r.bottom + gap, clearance: spaceBelow - tip.height },
+      { x: alignedX, y: r.top - tip.height - gap, clearance: spaceAbove - tip.height },
     ];
+    scoredCandidates.sort((a, b) => b.clearance - a.clearance);
+    const candidates: Array<{ x: number; y: number }> = scoredCandidates.map(({ x, y }) => ({ x, y }));
 
     const fitsInViewport = (c: { x: number; y: number }) =>
       c.x >= pad && c.x + tip.width + pad <= vw && c.y >= pad && c.y + tip.height + pad <= vh;
@@ -125,9 +144,7 @@ export function MinecraftTooltip({ anchor }: { anchor: TooltipAnchor | null }) {
 
   const { mod } = anchor;
   const rarityColor = SIDE_RARITY_COLOR[mod.side] ?? "#55ff55";
-  const description = mod.summary && mod.summary !== mod.blurb
-    ? `${mod.blurb} — ${mod.summary}`
-    : mod.blurb || mod.summary || "No description provided.";
+  const counts = getCounts?.(mod.file) ?? { upstream: 0, downstream: 0 };
 
   return createPortal(
     <div
@@ -138,38 +155,39 @@ export function MinecraftTooltip({ anchor }: { anchor: TooltipAnchor | null }) {
         top: coords ? `${coords.y}px` : "-9999px",
         opacity: coords ? 1 : 0,
       }}
-      className="mc-tooltip pointer-events-none fixed z-50 w-[300px] max-w-[calc(100vw-24px)] rounded-[2px] px-3 py-2.5 text-left transition-opacity duration-75"
+      className="mc-tooltip pointer-events-none fixed z-50 w-[280px] max-w-[280px] rounded-[2px] px-3 py-2.5 text-left transition-opacity duration-120"
     >
       <div
-        className="font-display text-[15px] font-semibold leading-snug"
+        className="font-mono text-sm font-semibold leading-snug tracking-tight"
         style={{ color: rarityColor }}
       >
         {mod.name}
       </div>
-      <div className="mt-0.5 font-mono text-[11px] text-[#aaaaaa]">
-        {mod.category_title} · {mod.group} · {sideLabel(mod.side)}
-      </div>
 
-      <p className="mt-2 line-clamp-4 text-[12px] leading-relaxed text-[#e8e6df]">
-        {description}
-      </p>
-
-      {mod.manual_tags.length > 0 ? (
-        <div className="mt-2 flex flex-wrap gap-1">
-          {mod.manual_tags.slice(0, 5).map((tag) => (
-            <span
-              key={tag}
-              className="rounded-[2px] border border-white/15 bg-white/5 px-1.5 py-0.2 font-mono text-[10px] text-[#c7b8ff]"
-            >
-              #{tag}
-            </span>
-          ))}
+      <dl className="mt-2 space-y-1 border-t border-white/15 pt-1.5 font-mono text-xs text-[#d6d2c8]">
+        <div className="flex items-center justify-between gap-2">
+          <dt className="text-[#9b9b9b]">Loader side</dt>
+          <dd>{SIDE_DETAIL_LABEL[mod.side] ?? mod.side}</dd>
         </div>
-      ) : null}
+        <div className="flex items-center justify-between gap-2">
+          <dt className="text-[#9b9b9b]">Group</dt>
+          <dd className="truncate">{mod.group}</dd>
+        </div>
+        <div className="flex items-center justify-between gap-2">
+          <dt className="text-[#9b9b9b]">Dependencies</dt>
+          <dd>
+            {counts.upstream} req · {counts.downstream} dep
+          </dd>
+        </div>
+        <div className="flex items-center justify-between gap-2">
+          <dt className="text-[#9b9b9b]">Source</dt>
+          <dd className="capitalize">{mod.source}</dd>
+        </div>
+      </dl>
 
-      <div className="mt-2 border-t border-white/15 pt-1.5 font-mono text-[10px] text-[#9b9b9b]">
-        <span className="truncate block">{mod.filename}</span>
-        <span className="text-[#ffe082]">Click slot to inspect</span>
+      <div className="mt-2 border-t border-white/15 pt-1.5 font-mono text-xs text-[#9b9b9b]">
+        <span className="block truncate text-[#e8e6df]">{mod.filename}</span>
+        <span className="text-[#ffe082]">Click to inspect details</span>
       </div>
     </div>,
     document.body,

@@ -9,7 +9,7 @@ import {
   modrinthRequestUrls,
   toCurseForgeModIds,
 } from "../src/lib/chunks.ts";
-import { getCategoryTheme } from "../src/lib/categoryThemes.ts";
+import { getCategoryTheme, getGraphNodeHex } from "../src/lib/categoryThemes.ts";
 import { computeLeylineGraph, getDependencyChain, parseDependencyEdges } from "../src/lib/dependencies.ts";
 import { displayName } from "../src/lib/format.ts";
 import { missingFetchableMods } from "../src/lib/metadata.ts";
@@ -228,7 +228,21 @@ function testSearchIndex() {
     },
   ];
 
-  const index = buildSearchIndex(mods);
+  const downstreamCounts = new Map<string, number>([
+    ["ae2.pw.toml", 8],
+    ["create.pw.toml", 15],
+  ]);
+  const index = buildSearchIndex(mods, downstreamCounts);
+
+  // Featured sort orders by downstream dependent count descending
+  const featuredAll = queryMods(index, {
+    query: "",
+    category: "",
+    side: "",
+    tags: [],
+    sort: "featured",
+  });
+  assert.equal(featuredAll.mods[0]?.name, "Create");
 
   // Multi-word query + ranking
   const digitalAe = queryMods(index, {
@@ -236,7 +250,7 @@ function testSearchIndex() {
     category: "",
     side: "",
     tags: [],
-    sort: "relevance",
+    sort: "featured",
   });
   assert.equal(digitalAe.mods.length, 1);
   assert.equal(digitalAe.mods[0]?.name, "Applied Energistics 2");
@@ -247,7 +261,7 @@ function testSearchIndex() {
     category: "",
     side: "",
     tags: [],
-    sort: "relevance",
+    sort: "featured",
   });
   assert.equal(shorthand.mods[0]?.name, "Applied Energistics 2");
 
@@ -285,6 +299,24 @@ function testCategoryThemes() {
   assert.equal(getCategoryTheme("create").preset, "create-cogs");
   assert.equal(getCategoryTheme("", "lead").preset, "archive-motes");
   assert.equal(getCategoryTheme("", "leyline").preset, "archive-motes");
+
+  const hexLuminance = (hex: string) => {
+    const r = Number.parseInt(hex.slice(1, 3), 16) / 255;
+    const g = Number.parseInt(hex.slice(3, 5), 16) / 255;
+    const b = Number.parseInt(hex.slice(5, 7), 16) / 255;
+    return (Math.max(r, g, b) + Math.min(r, g, b)) / 2;
+  };
+
+  for (const slug of ["stability", "biomes", "magic", "weapons", "create", "mekanism", ""]) {
+    const darkHex = getGraphNodeHex(slug, "lead", "dark");
+    const lightHex = getGraphNodeHex(slug, "leyline", "light");
+    assert.match(darkHex, /^#[0-9a-f]{6}$/);
+    assert.match(lightHex, /^#[0-9a-f]{6}$/);
+    const darkL = hexLuminance(darkHex);
+    const lightL = hexLuminance(lightHex);
+    assert.ok(darkL >= 0.54 && darkL <= 0.74, `unexpected dark lightness ${darkL} for ${slug}`);
+    assert.ok(lightL >= 0.28 && lightL <= 0.5, `unexpected light lightness ${lightL} for ${slug}`);
+  }
 }
 
 function testDependencyGraph() {
@@ -365,6 +397,72 @@ function testDependencyGraph() {
   const chain = getDependencyChain("applied-flux.pw.toml", graph, 2);
   assert.ok(chain.nodeIds.has("ae2.pw.toml"));
   assert.ok(chain.nodeIds.has("glodium.pw.toml"));
+
+  // Regression: "AE2 addons" in Kotlin blurb must NOT create AE2 -> Kotlin edge,
+  // and generic category groups like "Client" must not make "Client Tweaks" a flagship hub.
+  const regressionMods: EnrichedMod[] = [
+    mods[0]!,
+    {
+      file: "kotlin.pw.toml",
+      name: "Kotlin for Forge",
+      filename: "kotlin.jar",
+      side: "both",
+      folder: "mods",
+      kind: "mod",
+      source: "curseforge",
+      project_id: 4,
+      blurb: "Kotlin runtime. AE2 addons and Fzzy Config need it.",
+      tags: ["library"],
+      manual_tags: ["library"],
+      category: "libraries",
+      category_title: "Libraries",
+      group: "Shared libraries",
+      iconUrl: null,
+      summary: null,
+      storeUrl: null,
+    },
+    {
+      file: "clienttweaks.pw.toml",
+      name: "Client Tweaks",
+      filename: "ct.jar",
+      side: "client",
+      folder: "mods",
+      kind: "mod",
+      source: "curseforge",
+      project_id: 5,
+      blurb: "Helpful client tweaks.",
+      tags: ["client"],
+      manual_tags: ["client"],
+      category: "client",
+      category_title: "Client",
+      group: "Client",
+      iconUrl: null,
+      summary: null,
+      storeUrl: null,
+    },
+    {
+      file: "mouse-tweaks.pw.toml",
+      name: "Mouse Tweaks",
+      filename: "mt.jar",
+      side: "client",
+      folder: "mods",
+      kind: "mod",
+      source: "curseforge",
+      project_id: 6,
+      blurb: "Wheel item scrolling.",
+      tags: ["client"],
+      manual_tags: ["client"],
+      category: "client",
+      category_title: "Client",
+      group: "Client",
+      iconUrl: null,
+      summary: null,
+      storeUrl: null,
+    },
+  ];
+  const regEdges = parseDependencyEdges(regressionMods);
+  assert.ok(!regEdges.some((e) => e.source === "ae2.pw.toml" && e.target === "kotlin.pw.toml"));
+  assert.ok(!regEdges.some((e) => e.source === "mouse-tweaks.pw.toml" && e.target === "clienttweaks.pw.toml"));
 }
 
 function testReleaseDiff() {

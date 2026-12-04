@@ -21,12 +21,29 @@ const plexMono = IBM_Plex_Mono({
   weight: ["400", "500"],
 });
 
+const SITE_URL = process.env.NEXT_PUBLIC_SITE_URL || "https://leadandlines.brainafk.in";
+
 export const metadata: Metadata = {
-  title: "Lead and Leylines · Mod Index",
-  description: "Browse, search, and filter every mod in the Lead and Leylines pack.",
+  metadataBase: new URL(SITE_URL),
+  title: "Lead & Leylines · Mod Index",
+  description:
+    "Interactive mod index, dependency constellation, and release diff for the Lead & Leylines NeoForge modpack.",
   icons: {
     icon: [{ url: "/emblem.svg", type: "image/svg+xml" }],
     apple: [{ url: "/emblem.svg", type: "image/svg+xml" }],
+  },
+  openGraph: {
+    type: "website",
+    title: "Lead & Leylines · Mod Index",
+    description:
+      "Browse all installed NeoForge mods, trace library/addon dependencies, and inspect release diffs.",
+    siteName: "Lead & Leylines",
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Lead & Leylines · Mod Index",
+    description:
+      "Browse all installed NeoForge mods, trace library/addon dependencies, and inspect release diffs.",
   },
 };
 
@@ -40,6 +57,8 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
       className={`${newsreader.variable} ${plexSans.variable} ${plexMono.variable} h-full antialiased`}
     >
       <head>
+        <link rel="preconnect" href="https://media.forgecdn.net" crossOrigin="anonymous" />
+        <link rel="preconnect" href="https://cdn.modrinth.com" crossOrigin="anonymous" />
         <script dangerouslySetInnerHTML={{ __html: THEME_INIT_SCRIPT }} />
       </head>
       <body className="flex min-h-full flex-col font-sans">{children}</body>

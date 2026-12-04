@@ -217,3 +217,69 @@ export function getCategoryTheme(
         secondary: "#007190",
       };
 }
+
+function rgbToHsl(r: number, g: number, b: number): [number, number, number] {
+  const max = Math.max(r, g, b);
+  const min = Math.min(r, g, b);
+  const l = (max + min) / 2;
+  if (max === min) return [0, 0, l];
+  const d = max - min;
+  const s = l > 0.5 ? d / (2 - max - min) : d / (max + min);
+  let h = 0;
+  if (max === r) h = (g - b) / d + (g < b ? 6 : 0);
+  else if (max === g) h = (b - r) / d + 2;
+  else h = (r - g) / d + 4;
+  return [h / 6, s, l];
+}
+
+function hslToHex(h: number, s: number, l: number): string {
+  const hue2rgb = (p: number, q: number, t: number) => {
+    let u = t;
+    if (u < 0) u += 1;
+    if (u > 1) u -= 1;
+    if (u < 1 / 6) return p + (q - p) * 6 * u;
+    if (u < 1 / 2) return q;
+    if (u < 2 / 3) return p + (q - p) * (2 / 3 - u) * 6;
+    return p;
+  };
+  let r: number;
+  let g: number;
+  let b: number;
+  if (s === 0) {
+    r = g = b = l;
+  } else {
+    const q = l < 0.5 ? l * (1 + s) : l + s - l * s;
+    const p = 2 * l - q;
+    r = hue2rgb(p, q, h + 1 / 3);
+    g = hue2rgb(p, q, h);
+    b = hue2rgb(p, q, h - 1 / 3);
+  }
+  const toByte = (v: number) => Math.round(Math.max(0, Math.min(1, v)) * 255).toString(16).padStart(2, "0");
+  return `#${toByte(r)}${toByte(g)}${toByte(b)}`;
+}
+
+/**
+ * Derive a high-contrast category color for dependency graph nodes so dark slate/green
+ * categories stay visible on dark surfaces and bright tones stay crisp on Paper.
+ */
+export function getGraphNodeHex(
+  slug: string,
+  mode: "lead" | "leyline",
+  siteTheme: "light" | "dark",
+): string {
+  const raw = getCategoryTheme(slug, mode).accent.replace("#", "");
+  if (raw.length !== 6) {
+    return siteTheme === "dark" ? "#d4a84f" : "#7a540b";
+  }
+  const r = Number.parseInt(raw.slice(0, 2), 16) / 255;
+  const g = Number.parseInt(raw.slice(2, 4), 16) / 255;
+  const b = Number.parseInt(raw.slice(4, 6), 16) / 255;
+  const [h, s, l] = rgbToHsl(r, g, b);
+
+  const clampedS = s > 0 ? Math.max(0.38, Math.min(0.88, s)) : 0;
+  const clampedL =
+    siteTheme === "dark"
+      ? Math.max(0.56, Math.min(0.72, l))
+      : Math.max(0.3, Math.min(0.48, l));
+  return hslToHex(h, clampedS, clampedL);
+}

@@ -32,13 +32,19 @@ export default async function HomePage({ searchParams }: PageProps) {
 
   return (
     <div className="min-h-screen overflow-x-clip">
+      <a
+        href="#main-content"
+        className="sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-50 focus:rounded-sm focus:border focus:border-accent-border focus:bg-surface focus:px-3 focus:py-2 focus:text-sm focus:font-medium focus:text-foreground focus:shadow-lg"
+      >
+        Skip to mod index
+      </a>
       <SiteHeader
         pack={snapshot.pack}
         modCount={snapshot.mods.length}
         official={snapshot.channels.official}
         prerelease={snapshot.channels.prerelease}
       />
-      <main>
+      <main id="main-content" tabIndex={-1} className="outline-none">
         <CatalogBrowser
           mods={snapshot.mods}
           categories={snapshot.categories}

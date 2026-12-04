@@ -44,6 +44,11 @@ function circularDelta(index: number, center: number, total: number): number {
   return d;
 }
 
+function wrapIndex(idx: number, total: number): number {
+  if (total <= 0) return 0;
+  return ((idx % total) + total) % total;
+}
+
 function AmbientParticleBackdrop({
   preset,
   accent,
@@ -66,7 +71,7 @@ function AmbientParticleBackdrop({
     const ctx = canvas.getContext("2d");
     if (!ctx) return;
 
-    const particles = Array.from({ length: 44 }, (_, i) => {
+    const particles = Array.from({ length: 48 }, (_, i) => {
       const s1 = Math.sin(i * 12.9898) * 43758.5453;
       const r1 = s1 - Math.floor(s1);
       const s2 = Math.sin((i + 37) * 78.233) * 43758.5453;
@@ -95,7 +100,11 @@ function AmbientParticleBackdrop({
     };
 
     syncSize();
-    const ro = new ResizeObserver(syncSize);
+    let sizeRaf = 0;
+    const ro = new ResizeObserver(() => {
+      cancelAnimationFrame(sizeRaf);
+      sizeRaf = requestAnimationFrame(syncSize);
+    });
     ro.observe(canvas);
 
     let raf = 0;
@@ -161,6 +170,7 @@ function AmbientParticleBackdrop({
     raf = requestAnimationFrame(draw);
     return () => {
       cancelAnimationFrame(raf);
+      cancelAnimationFrame(sizeRaf);
       ro.disconnect();
     };
   }, [preset, accent, secondary, active, siteTheme]);
@@ -190,6 +200,29 @@ export function CategoryCarousel({
     baseCategory: string;
     index: number;
   } | null>(null);
+  const [dragFloatOffset, setDragFloatOffset] = useState<number>(0);
+  const [isDragging, setIsDragging] = useState(false);
+
+  const dragRef = useRef<{
+    active: boolean;
+    pointerId: number | null;
+    startX: number;
+    lastX: number;
+    lastTime: number;
+    velocityCardsPerMs: number;
+    moved: boolean;
+    inertiaRaf: number | null;
+  }>({
+    active: false,
+    pointerId: null,
+    startX: 0,
+    lastX: 0,
+    lastTime: 0,
+    velocityCardsPerMs: 0,
+    moved: false,
+    inertiaRaf: null,
+  });
+  const suppressNextClickRef = useRef(false);
 
   const [mode] = useModePreference();
   const [siteTheme] = useThemePreference();
@@ -247,12 +280,14 @@ export function CategoryCarousel({
       ? previewState.index
       : selectedIndex;
 
-  const activeEntry = items[activeIndex] ?? items[0]!;
+  const visualCenter = activeIndex + dragFloatOffset;
+  const centeredNearestIdx = wrapIndex(Math.round(visualCenter), items.length);
+  const activeEntry = items[centeredNearestIdx] ?? items[0]!;
   const activeTheme = useMemo(
     () => getCategoryTheme(activeEntry.slug, mode),
     [activeEntry.slug, mode],
   );
-  const isPreviewing = activeIndex !== selectedIndex;
+  const isPreviewing = activeEntry.slug !== selectedCategory;
 
   useEffect(() => {
     const el = containerRef.current;
@@ -267,38 +302,169 @@ export function CategoryCarousel({
     return () => io.disconnect();
   }, []);
 
-  const rotateBy = (delta: number, applyImmediately: boolean, focusMoved = false) => {
-    if (items.length === 0) return;
-    const nextIdx = (activeIndex + delta + items.length) % items.length;
-    if (applyImmediately) {
-      setPreviewState(null);
-      onSelectCategory(items[nextIdx]!.slug);
-    } else {
-      setPreviewState({ baseCategory: selectedCategory, index: nextIdx });
+  useEffect(() => {
+    const d = dragRef.current;
+    return () => {
+      if (d.inertiaRaf !== null) cancelAnimationFrame(d.inertiaRaf);
+    };
+  }, []);
+
+  const stopInertia = () => {
+    if (dragRef.current.inertiaRaf !== null) {
+      cancelAnimationFrame(dragRef.current.inertiaRaf);
+      dragRef.current.inertiaRaf = null;
     }
-    if (focusMoved) {
+  };
+
+  const applyEntry = (slug: string) => {
+    stopInertia();
+    setDragFloatOffset(0);
+    setPreviewState(null);
+    onSelectCategory(slug);
+  };
+
+  // Header < / > buttons immediately rotate & apply the adjacent category.
+  const stepAndApply = (delta: number) => {
+    if (items.length === 0) return;
+    const nextIdx = wrapIndex(activeIndex + delta, items.length);
+    const nextItem = items[nextIdx];
+    if (nextItem) applyEntry(nextItem.slug);
+  };
+
+  // Keyboard Left/Right rotates preview focus without prematurely changing URL/filters; Enter applies.
+  const rotatePreview = (delta: number, moveFocus = false) => {
+    if (items.length === 0) return;
+    stopInertia();
+    setDragFloatOffset(0);
+    const nextIdx = wrapIndex(activeIndex + delta, items.length);
+    setPreviewState({ baseCategory: selectedCategory, index: nextIdx });
+    if (moveFocus) {
       requestAnimationFrame(() => {
         cardRefs.current[nextIdx]?.focus({ preventScroll: true });
       });
     }
   };
 
-  const applyEntry = (slug: string) => {
-    setPreviewState(null);
-    onSelectCategory(slug);
-  };
-
   const handleStageKeyDown = (event: React.KeyboardEvent<HTMLDivElement>) => {
     if (event.key === "ArrowLeft") {
       event.preventDefault();
-      rotateBy(-1, false, true);
+      rotatePreview(-1, true);
     } else if (event.key === "ArrowRight") {
       event.preventDefault();
-      rotateBy(1, false, true);
+      rotatePreview(1, true);
     } else if (event.key === "Enter") {
       event.preventDefault();
       applyEntry(activeEntry.slug);
     }
+  };
+
+  const handlePointerDown = (event: React.PointerEvent<HTMLDivElement>) => {
+    if (event.button !== 0 && event.pointerType === "mouse") return;
+    stopInertia();
+    suppressNextClickRef.current = false;
+    const now = performance.now();
+    dragRef.current = {
+      active: true,
+      pointerId: event.pointerId,
+      startX: event.clientX,
+      lastX: event.clientX,
+      lastTime: now,
+      velocityCardsPerMs: 0,
+      moved: false,
+      inertiaRaf: null,
+    };
+  };
+
+  const handlePointerMove = (event: React.PointerEvent<HTMLDivElement>) => {
+    const d = dragRef.current;
+    if (!d.active || d.pointerId !== event.pointerId) return;
+
+    const totalDx = event.clientX - d.startX;
+    if (Math.abs(totalDx) > 10 && !d.moved) {
+      d.moved = true;
+      suppressNextClickRef.current = true;
+      setIsDragging(true);
+      try {
+        event.currentTarget.setPointerCapture(event.pointerId);
+      } catch {
+        // Ignore if capture is unsupported.
+      }
+    }
+
+    if (!d.moved) return;
+
+    const now = performance.now();
+    const dt = Math.max(1, now - d.lastTime);
+    const stepDx = event.clientX - d.lastX;
+    // ~210px horizontal drag = 1 card step
+    const instVel = -stepDx / 210 / dt;
+    d.velocityCardsPerMs = d.velocityCardsPerMs * 0.5 + instVel * 0.5;
+    d.lastX = event.clientX;
+    d.lastTime = now;
+
+    setDragFloatOffset(-totalDx / 210);
+  };
+
+  const finishDrag = (event: React.PointerEvent<HTMLDivElement>) => {
+    const d = dragRef.current;
+    if (!d.active || d.pointerId !== event.pointerId) return;
+    d.active = false;
+
+    if (event.currentTarget.hasPointerCapture?.(event.pointerId)) {
+      try {
+        event.currentTarget.releasePointerCapture(event.pointerId);
+      } catch {
+        // Ignore.
+      }
+    }
+
+    if (!d.moved) {
+      suppressNextClickRef.current = false;
+      setIsDragging(false);
+      return;
+    }
+
+    if (event.type === "pointercancel") {
+      setIsDragging(false);
+      setDragFloatOffset(0);
+      suppressNextClickRef.current = false;
+      return;
+    }
+
+    // Inertia coast + snap to nearest card, then apply on settle
+    let floatOffset = -(event.clientX - d.startX) / 210;
+    let vel = reducedMotion ? 0 : d.velocityCardsPerMs * 16; // per ~16ms frame
+    vel = Math.max(-0.55, Math.min(0.55, vel));
+
+    const finishSnap = (finalOffset: number) => {
+      const targetIdx = wrapIndex(Math.round(activeIndex + finalOffset), items.length);
+      setIsDragging(false);
+      setDragFloatOffset(0);
+      setPreviewState(null);
+      const target = items[targetIdx];
+      if (target) onSelectCategory(target.slug);
+      window.setTimeout(() => {
+        suppressNextClickRef.current = false;
+      }, 60);
+    };
+
+    if (Math.abs(vel) < 0.025 || reducedMotion) {
+      finishSnap(floatOffset);
+      return;
+    }
+
+    const stepInertia = () => {
+      floatOffset += vel;
+      vel *= 0.9;
+      setDragFloatOffset(floatOffset);
+      if (Math.abs(vel) < 0.015) {
+        d.inertiaRaf = null;
+        finishSnap(floatOffset);
+        return;
+      }
+      d.inertiaRaf = requestAnimationFrame(stepInertia);
+    };
+    d.inertiaRaf = requestAnimationFrame(stepInertia);
   };
 
   return (
@@ -312,42 +478,55 @@ export function CategoryCarousel({
           <Sparkles className="h-3.5 w-3.5 text-accent-text" aria-hidden />
           <span className="font-medium text-foreground">Realm Carousel</span>
           <span className="hidden text-muted sm:inline">·</span>
-          <span className="hidden rounded-sm border border-accent-border/60 bg-accent-soft px-1.5 py-0.5 text-[11px] italic text-accent-text sm:inline">
+          <span className="hidden rounded-sm border border-accent-border/60 bg-accent-soft px-1.5 py-0.5 text-xs italic text-accent-text sm:inline">
             {activeTheme.label}
           </span>
         </div>
 
         <div className="flex items-center gap-1.5">
-          <span className="mr-1 font-mono text-[11px] text-muted">
-            {activeEntry.title}
-          </span>
+          {isPreviewing ? (
+            <button
+              type="button"
+              onClick={() => applyEntry(activeEntry.slug)}
+              className="mr-1 rounded-sm border border-accent-border bg-accent-soft px-2 py-0.5 font-mono text-xs text-accent-text hover:bg-accent/20"
+            >
+              Apply {activeEntry.title}
+            </button>
+          ) : (
+            <span className="mr-1 font-mono text-xs text-muted">
+              {activeEntry.title}
+            </span>
+          )}
           <button
             type="button"
             aria-label="Previous category"
-            onClick={() => rotateBy(-1, true)}
-            className="inline-flex h-7 w-7 items-center justify-center rounded-sm border border-rule bg-background text-foreground transition-colors hover:border-accent-border hover:text-accent-text focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent"
+            onClick={() => stepAndApply(-1)}
+            className="inline-flex h-7 w-7 cursor-pointer items-center justify-center rounded-sm border border-rule bg-background text-foreground transition-colors hover:border-accent-border hover:text-accent-text focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent"
           >
             <ChevronLeft className="h-3.5 w-3.5" />
           </button>
           <button
             type="button"
             aria-label="Next category"
-            onClick={() => rotateBy(1, true)}
-            className="inline-flex h-7 w-7 items-center justify-center rounded-sm border border-rule bg-background text-foreground transition-colors hover:border-accent-border hover:text-accent-text focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent"
+            onClick={() => stepAndApply(1)}
+            className="inline-flex h-7 w-7 cursor-pointer items-center justify-center rounded-sm border border-rule bg-background text-foreground transition-colors hover:border-accent-border hover:text-accent-text focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent"
           >
             <ChevronRight className="h-3.5 w-3.5" />
           </button>
         </div>
       </div>
 
-      {/* CSS 3D Coverflow Stage */}
+      {/* CSS 3D Coverflow Stage (pointer drag + touch swipe + buttons + keyboard) */}
       <div
         role="region"
         aria-roledescription="carousel"
-        aria-label="Browse category realms. Use Left and Right arrows to rotate, Enter to apply."
+        aria-label="Browse category realms. Click any category card to filter, drag or swipe to browse, or use Left and Right arrows with Enter."
         onKeyDown={handleStageKeyDown}
-        style={{ perspective: reducedMotion ? "none" : "1150px" }}
-        className="relative flex h-[206px] w-full select-none items-center justify-center overflow-hidden px-4 sm:h-[222px]"
+        onPointerDown={handlePointerDown}
+        onPointerMove={handlePointerMove}
+        onPointerUp={finishDrag}
+        onPointerCancel={finishDrag}
+        className="relative flex h-[214px] w-full cursor-grab touch-pan-y select-none items-center justify-center overflow-hidden px-4 active:cursor-grabbing sm:h-[228px]"
       >
         {!reducedMotion ? (
           <AmbientParticleBackdrop
@@ -359,27 +538,28 @@ export function CategoryCarousel({
           />
         ) : null}
 
-        <div
-          className="relative flex h-full w-full items-center justify-center"
-          style={{ transformStyle: reducedMotion ? "flat" : "preserve-3d" }}
-        >
+        <div className="relative flex h-full w-full items-center justify-center [-webkit-mask-image:linear-gradient(to_right,transparent_0%,black_7%,black_93%,transparent_100%)] [mask-image:linear-gradient(to_right,transparent_0%,black_7%,black_93%,transparent_100%)]">
           {items.map((item, idx) => {
-            const delta = circularDelta(idx, activeIndex, items.length);
+            const delta = circularDelta(idx, visualCenter, items.length);
             const absDelta = Math.abs(delta);
-            if (absDelta > 3) return null;
+            if (absDelta > 3.2) return null;
 
-            const isCenter = delta === 0;
+            const isCenter = idx === centeredNearestIdx && Math.abs(dragFloatOffset) < 0.35;
             const isApplied = item.slug === selectedCategory;
             const theme = getCategoryTheme(item.slug, mode);
 
+            const sign = delta === 0 ? 0 : Math.sign(delta);
             const tx =
-              delta === 0
-                ? 0
-                : Math.sign(delta) * (276 + (absDelta - 1) * 188);
-            const tz = isCenter ? 24 : -48 * absDelta;
-            const rotY = reducedMotion || isCenter ? 0 : -delta * 14;
+              absDelta <= 1
+                ? delta * 276
+                : sign * (276 + (absDelta - 1) * 188);
+            const scale = isCenter ? 1 : Math.max(0.76, 0.9 - (absDelta - 1) * 0.08);
+            const rotY = reducedMotion || isCenter ? 0 : Math.max(-28, Math.min(28, -delta * 16));
             const opacity =
-              absDelta === 0 ? 1 : absDelta === 1 ? 0.94 : absDelta === 2 ? 0.78 : 0.48;
+              absDelta < 0.4 ? 1 : absDelta <= 1.2 ? 0.88 : absDelta <= 2.2 ? 0.68 : 0.55;
+            const cardTransform = reducedMotion
+              ? `translate3d(${tx}px, 0, 0) scale(${scale})`
+              : `perspective(1150px) translate3d(${tx}px, 0, 0) rotateY(${rotY}deg) scale(${scale})`;
 
             return (
               <button
@@ -388,20 +568,29 @@ export function CategoryCarousel({
                   cardRefs.current[idx] = el;
                 }}
                 type="button"
-                tabIndex={isCenter ? 0 : -1}
+                tabIndex={idx === centeredNearestIdx ? 0 : -1}
                 aria-pressed={isApplied}
-                onClick={() => applyEntry(item.slug)}
+                onClick={(event) => {
+                  if (suppressNextClickRef.current) {
+                    event.preventDefault();
+                    return;
+                  }
+                  applyEntry(item.slug);
+                }}
                 style={{
-                  transform: `translate3d(${tx}px, 0, ${tz}px) rotateY(${rotY}deg)`,
-                  zIndex: 30 - absDelta * 5,
+                  transform: cardTransform,
+                  zIndex: Math.round(30 - absDelta * 5),
                   opacity,
                   borderTopColor: isCenter || isApplied ? theme.accent : undefined,
+                  transition: isDragging
+                    ? "none"
+                    : "transform 320ms cubic-bezier(0.22, 1, 0.36, 1), opacity 220ms ease, border-color 180ms ease",
                 }}
                 className={cn(
-                  "inv-slot-card absolute flex flex-col justify-between rounded-sm border border-t-[3px] text-left transition-[transform,opacity,border-color,background-color,box-shadow] duration-300 ease-out focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent focus-visible:ring-offset-2 focus-visible:ring-offset-surface",
+                  "inv-slot-card absolute flex cursor-pointer flex-col justify-between rounded-sm border border-t-[3px] text-left focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent focus-visible:ring-offset-2 focus-visible:ring-offset-surface",
                   isCenter
-                    ? "h-[172px] w-[300px] bg-surface p-4 shadow-md sm:h-[182px] sm:w-[356px]"
-                    : "hidden h-[138px] w-[184px] bg-surface/95 p-3.5 hover:border-rule-strong sm:flex",
+                    ? "h-[176px] w-[300px] bg-surface p-4 shadow-md sm:h-[186px] sm:w-[356px]"
+                    : "hidden h-[142px] w-[184px] bg-surface/95 p-3.5 hover:border-rule-strong sm:flex",
                   isApplied
                     ? "border-accent-border ring-1 ring-accent-border/45"
                     : "border-rule",
@@ -411,20 +600,20 @@ export function CategoryCarousel({
                   <>
                     <div className="flex items-start justify-between gap-2">
                       <div className="min-w-0">
-                        <h3 className="truncate font-display text-lg font-medium leading-tight text-foreground">
+                        <h2 className="truncate font-display text-lg font-medium leading-tight text-foreground">
                           {item.title}
-                        </h3>
+                        </h2>
                         <div className="mt-0.5 font-sans text-xs italic text-accent-text">
                           {theme.label}
                         </div>
                       </div>
                       <div className="flex shrink-0 flex-col items-end gap-1">
-                        <span className="rounded-sm border border-rule bg-background px-2 py-0.5 font-mono text-[11px] font-medium tabular-nums text-foreground">
+                        <span className="rounded-sm border border-rule bg-background px-2 py-0.5 font-mono text-xs font-medium tabular-nums text-foreground">
                           {item.count} mods
                         </span>
                         {isPreviewing ? (
-                          <span className="font-mono text-[10px] text-accent-text">
-                            Enter to apply
+                          <span className="font-mono text-xs text-accent-text">
+                            Click / Enter
                           </span>
                         ) : null}
                       </div>
@@ -445,14 +634,15 @@ export function CategoryCarousel({
                             <ModIcon
                               name={mod.name}
                               iconUrl={mod.iconUrl}
+                              category={mod.category}
                               size={28}
-                              textClassName="text-[10px]"
+                              textClassName="text-xs"
                             />
                           </span>
                         ))}
                       </div>
                       {item.count > item.topMods.length ? (
-                        <span className="font-mono text-[11px] text-muted">
+                        <span className="font-mono text-xs text-muted">
                           +{item.count - item.topMods.length}
                         </span>
                       ) : null}
@@ -466,7 +656,7 @@ export function CategoryCarousel({
                         style={{ backgroundColor: theme.accent }}
                         aria-hidden
                       />
-                      <span className="font-mono text-[12px] tabular-nums text-muted">
+                      <span className="font-mono text-xs tabular-nums text-muted">
                         {item.count}
                       </span>
                     </div>
@@ -474,7 +664,7 @@ export function CategoryCarousel({
                       <div className="line-clamp-2 font-display text-[15px] font-medium leading-tight text-foreground">
                         {item.title}
                       </div>
-                      <div className="mt-1.5 truncate font-mono text-[12.5px] uppercase tracking-wide text-muted">
+                      <div className="mt-1.5 truncate font-sans text-xs uppercase tracking-wide text-muted">
                         {theme.label}
                       </div>
                     </div>
@@ -484,15 +674,6 @@ export function CategoryCarousel({
             );
           })}
         </div>
-
-        <div
-          aria-hidden
-          className="pointer-events-none absolute inset-y-0 left-0 z-40 w-10 bg-gradient-to-r from-surface/95 to-transparent"
-        />
-        <div
-          aria-hidden
-          className="pointer-events-none absolute inset-y-0 right-0 z-40 w-10 bg-gradient-to-l from-surface/95 to-transparent"
-        />
       </div>
     </section>
   );

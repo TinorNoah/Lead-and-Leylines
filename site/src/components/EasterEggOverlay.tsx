@@ -150,7 +150,7 @@ export function EasterEggOverlay() {
                 <X className="h-3.5 w-3.5" />
               </button>
             </div>
-            <p className="mt-1 font-mono text-[11px] text-[#e8e6df]">{toast.subtitle}</p>
+            <p className="mt-1 font-mono text-xs text-[#e8e6df]">{toast.subtitle}</p>
           </motion.div>
         ) : null}
       </AnimatePresence>

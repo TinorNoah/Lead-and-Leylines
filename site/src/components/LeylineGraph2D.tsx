@@ -2,80 +2,161 @@
 
 import { useMemo, useState } from "react";
 
+import { getGraphNodeHex } from "@/lib/categoryThemes";
 import { getDependencyChain, type LeylineGraph } from "@/lib/dependencies";
-import type { DualityMode } from "@/lib/preferences";
+import { displayName } from "@/lib/format";
+import type { DualityMode, SiteTheme } from "@/lib/preferences";
 import type { EnrichedMod } from "@/lib/types";
 
 type Props = {
   graph: LeylineGraph;
   mode: DualityMode;
+  siteTheme?: SiteTheme;
   onSelectMod: (mod: EnrichedMod) => void;
   onHoverMod?: (mod: EnrichedMod | null) => void;
+  highlightedId?: string | null;
 };
 
 function round2(n: number): number {
   return Math.round(n * 100) / 100;
 }
 
-export function LeylineGraph2D({ graph, mode, onSelectMod, onHoverMod }: Props) {
-  const [hoveredId, setHoveredId] = useState<string | null>(null);
+const VIEW_W = 680;
+const VIEW_H = 460;
+const PAD_X = 36;
+const PAD_Y = 30;
 
-  const { hubNodes, hubEdges } = useMemo(() => {
-    const sorted = [...graph.nodes]
-      .sort((a, b) => b.degree - a.degree || a.mod.name.localeCompare(b.mod.name))
-      .slice(0, 34);
-    const idSet = new Set(sorted.map((n) => n.id));
-    const projected = sorted.map((node, idx) => {
-      const angle = (idx / sorted.length) * Math.PI * 2;
-      const ring = idx < 10 ? 78 : idx < 22 ? 128 : 168;
-      return {
-        node,
-        sx: round2(320 + Math.cos(angle) * ring * 1.45),
-        sy: round2(170 + Math.sin(angle) * ring * 0.78),
-      };
+// Deterministic isometric rotation matching the initial 3D camera orientation.
+const YAW = 0.35;
+const PITCH = 0.16;
+const COS_Y = Math.cos(YAW);
+const SIN_Y = Math.sin(YAW);
+const COS_X = Math.cos(PITCH);
+const SIN_X = Math.sin(PITCH);
+
+export function LeylineGraph2D({
+  graph,
+  mode,
+  siteTheme = "dark",
+  onSelectMod,
+  onHoverMod,
+  highlightedId = null,
+}: Props) {
+  const [hoveredId, setHoveredId] = useState<string | null>(null);
+  const activeId = hoveredId ?? highlightedId;
+
+  const { projectedNodes, projectedEdges, labelPositions } = useMemo(() => {
+    const raw = graph.nodes.map((node) => {
+      const rx = node.x * COS_Y - node.z * SIN_Y;
+      const rz = node.x * SIN_Y + node.z * COS_Y;
+      const ry = node.y * COS_X - rz * SIN_X;
+      const depth = node.y * SIN_X + rz * COS_X;
+      return { node, rx, ry, depth };
     });
-    const posMap = new Map(projected.map((p) => [p.node.id, p]));
+
+    let minX = Infinity;
+    let maxX = -Infinity;
+    let minY = Infinity;
+    let maxY = -Infinity;
+    for (const item of raw) {
+      if (item.rx < minX) minX = item.rx;
+      if (item.rx > maxX) maxX = item.rx;
+      if (item.ry < minY) minY = item.ry;
+      if (item.ry > maxY) maxY = item.ry;
+    }
+
+    const spanX = Math.max(1, maxX - minX);
+    const spanY = Math.max(1, maxY - minY);
+    const scale = Math.min((VIEW_W - PAD_X * 2) / spanX, (VIEW_H - PAD_Y * 2) / spanY);
+    const midX = (minX + maxX) / 2;
+    const midY = (minY + maxY) / 2;
+
+    const mapped = raw
+      .map(({ node, rx, ry, depth }) => ({
+        node,
+        depth,
+        sx: round2(VIEW_W / 2 + (rx - midX) * scale),
+        sy: round2(VIEW_H / 2 - (ry - midY) * scale),
+        r: round2(Math.min(11.5, Math.max(3.0, 3.0 + Math.log1p(node.downstreamCount) * 2.3))),
+      }))
+      // Painter's order: far nodes first
+      .sort((a, b) => a.depth - b.depth);
+
+    const byId = new Map(mapped.map((m) => [m.node.id, m]));
     const edges = graph.edges
-      .map((edge, index) => ({ edge, index }))
-      .filter(({ edge }) => idSet.has(edge.source) && idSet.has(edge.target))
-      .map(({ edge, index }) => ({
+      .map((edge, index) => ({
         index,
         edge,
-        from: posMap.get(edge.source)!,
-        to: posMap.get(edge.target)!,
-      }));
+        from: byId.get(edge.source),
+        to: byId.get(edge.target),
+      }))
+      .filter(
+        (item): item is {
+          index: number;
+          edge: typeof item.edge;
+          from: NonNullable<typeof item.from>;
+          to: NonNullable<typeof item.to>;
+        } => Boolean(item.from && item.to),
+      );
 
-    return { hubNodes: projected, hubEdges: edges };
+    // Label top 12 hubs with greedy bounding-box collision avoidance (4px padding).
+    const top12Ids = graph.topHubIds.slice(0, 12);
+    const placed: Array<{ left: number; right: number; top: number; bottom: number }> = [];
+    const labels = new Map<string, { lx: number; ly: number; text: string }>();
+
+    for (const id of top12Ids) {
+      const p = byId.get(id);
+      if (!p) continue;
+      const text = displayName(p.node.mod.name);
+      const boxW = Math.max(48, text.length * 7.1 + 14);
+      const boxH = 18;
+      const lx = round2(Math.max(boxW / 2 + 8, Math.min(VIEW_W - boxW / 2 - 8, p.sx)));
+      const preferBelow = p.sy < 54;
+      const ly = round2(preferBelow ? p.sy + p.r + 14 : p.sy - p.r - 9);
+
+      const candidate = {
+        left: lx - boxW / 2 - 4,
+        right: lx + boxW / 2 + 4,
+        top: ly - boxH / 2 - 4,
+        bottom: ly + boxH / 2 + 4,
+      };
+
+      const collides = placed.some(
+        (box) =>
+          candidate.left < box.right &&
+          candidate.right > box.left &&
+          candidate.top < box.bottom &&
+          candidate.bottom > box.top,
+      );
+      if (collides) continue;
+
+      placed.push(candidate);
+      labels.set(id, { lx, ly, text });
+    }
+
+    return { projectedNodes: mapped, projectedEdges: edges, labelPositions: labels };
   }, [graph]);
 
   const activeChain = useMemo(
-    () => (hoveredId ? getDependencyChain(hoveredId, graph, 2) : null),
-    [hoveredId, graph],
+    () => (activeId ? getDependencyChain(activeId, graph, 2) : null),
+    [activeId, graph],
   );
 
-  const primaryColor = mode === "leyline" ? "#a78bfa" : "#d4a84f";
-  const secondaryColor = mode === "leyline" ? "#22d3ee" : "#39a4c2";
+  const isLight = siteTheme === "light";
+  const linkBaseColor = isLight ? "#2b2a26" : mode === "leyline" ? "#8b6ef3" : "#c99b42";
+  const highlightColor = isLight ? "#005f78" : mode === "leyline" ? "#22d3ee" : "#e2b540";
+  const accentRing = isLight ? "#2b2a26" : mode === "leyline" ? "#c4b5fd" : "#f0c65a";
+  const strokeRing = isLight ? "#f7f8f5" : "#192328";
 
   return (
     <svg
-      viewBox="0 0 640 340"
+      viewBox={`0 0 ${VIEW_W} ${VIEW_H}`}
+      preserveAspectRatio="xMidYMid meet"
       className="h-full w-full select-none"
       role="img"
-      aria-label="Interactive Leyline mod dependency constellation"
+      aria-label={`Static dependency constellation of ${graph.nodes.length} mods and ${graph.edges.length} links`}
     >
-      <defs>
-        <radialGradient id="ley-constellation-glow" cx="55%" cy="50%" r="55%">
-          <stop offset="0%" stopColor={primaryColor} stopOpacity="0.16" />
-          <stop offset="100%" stopColor={primaryColor} stopOpacity="0" />
-        </radialGradient>
-      </defs>
-      <rect width="640" height="340" fill="url(#ley-constellation-glow)" />
-
-      {/* Subtle orbital rings */}
-      <ellipse cx="320" cy="170" rx="115" ry="62" fill="none" stroke="currentColor" strokeOpacity="0.08" />
-      <ellipse cx="320" cy="170" rx="220" ry="120" fill="none" stroke="currentColor" strokeOpacity="0.06" />
-
-      {hubEdges.map(({ edge, from, to, index }) => {
+      {projectedEdges.map(({ edge, from, to, index }) => {
         const highlighted = activeChain?.edgeIndices.has(index) ?? false;
         const dimmed = Boolean(activeChain) && !highlighted;
         return (
@@ -85,18 +166,19 @@ export function LeylineGraph2D({ graph, mode, onSelectMod, onHoverMod }: Props) 
             y1={from.sy}
             x2={to.sx}
             y2={to.sy}
-            stroke={highlighted ? secondaryColor : primaryColor}
+            stroke={highlighted ? highlightColor : linkBaseColor}
             strokeWidth={highlighted ? 1.8 : 0.9}
-            strokeOpacity={dimmed ? 0.08 : highlighted ? 0.9 : 0.28}
+            strokeOpacity={dimmed ? 0.08 : highlighted ? 0.9 : isLight ? 0.35 : 0.28}
           />
         );
       })}
 
-      {hubNodes.map(({ node, sx, sy }) => {
-        const isHovered = hoveredId === node.id;
+      {projectedNodes.map(({ node, sx, sy, r }) => {
+        const isHovered = activeId === node.id;
         const inChain = activeChain?.nodeIds.has(node.id) ?? false;
         const dimmed = Boolean(activeChain) && !inChain;
-        const radius = round2(Math.min(9.5, Math.max(3.2, 3.2 + Math.log1p(node.downstreamCount) * 2.1)));
+        const isHub = node.downstreamCount >= 3 || node.degree >= 5;
+        const catHex = getGraphNodeHex(node.mod.category, mode, siteTheme);
 
         return (
           <g
@@ -113,28 +195,40 @@ export function LeylineGraph2D({ graph, mode, onSelectMod, onHoverMod }: Props) 
             }}
             onClick={() => onSelectMod(node.mod)}
           >
+            <circle r={round2(r + 5)} fill="transparent" />
             <circle
-              r={radius + 6}
-              fill="transparent"
+              r={isHovered ? round2(r + 2) : r}
+              fill={inChain ? highlightColor : catHex}
+              fillOpacity={dimmed ? 0.16 : isHovered ? 1 : isHub ? 0.98 : 0.88}
+              stroke={inChain ? strokeRing : isHub ? accentRing : strokeRing}
+              strokeWidth={inChain ? 1.4 : isHub ? 1.6 : 0.7}
             />
-            <circle
-              r={isHovered ? radius + 2 : radius}
-              fill={inChain ? secondaryColor : primaryColor}
-              fillOpacity={dimmed ? 0.22 : isHovered ? 1 : 0.82}
-              stroke="var(--bg)"
-              strokeWidth={1.2}
-            />
-            {node.degree >= 5 || isHovered || inChain ? (
-              <text
-                y={radius + 11}
-                textAnchor="middle"
-                className="fill-foreground font-mono text-[9px]"
-                opacity={dimmed ? 0.2 : 0.88}
-              >
-                {node.mod.name.slice(0, 18)}
-              </text>
-            ) : null}
           </g>
+        );
+      })}
+
+      {projectedNodes.map(({ node }) => {
+        const label = labelPositions.get(node.id);
+        if (!label) return null;
+        const inChain = activeChain?.nodeIds.has(node.id) ?? false;
+        const dimmed = Boolean(activeChain) && !inChain;
+        if (dimmed) return null;
+
+        return (
+          <text
+            key={`lbl-${node.id}`}
+            x={label.lx}
+            y={label.ly}
+            textAnchor="middle"
+            paintOrder="stroke"
+            stroke={strokeRing}
+            strokeWidth={3.2}
+            strokeLinejoin="round"
+            className="pointer-events-none fill-foreground font-mono text-xs font-medium"
+            opacity={activeChain ? 1 : 0.9}
+          >
+            {label.text}
+          </text>
         );
       })}
     </svg>

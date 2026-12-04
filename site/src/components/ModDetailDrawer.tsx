@@ -10,7 +10,7 @@ import { ModIcon } from "@/components/ModIcon";
 import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
 import { ScrollArea } from "@/components/ui/scroll-area";
-import { sideLabel } from "@/lib/format";
+import { displayName, sideLabel } from "@/lib/format";
 import { useModePreference, useReducedMotionPreference } from "@/lib/preferences";
 import type { EnrichedMod } from "@/lib/types";
 
@@ -23,6 +23,9 @@ type Props = {
   mod: EnrichedMod | null;
   open: boolean;
   originRect?: { left: number; top: number; width: number; height: number } | null;
+  returnFocusEl?: HTMLElement | null;
+  breadcrumb?: EnrichedMod[];
+  onBreadcrumbClick?: (mod: EnrichedMod, index: number) => void;
   onOpenChange: (open: boolean) => void;
   tagVocabulary: Record<string, string>;
   connections?: ModConnections | null;
@@ -44,6 +47,9 @@ export function ModDetailDrawer({
   mod,
   open,
   originRect,
+  returnFocusEl = null,
+  breadcrumb = [],
+  onBreadcrumbClick,
   onOpenChange,
   tagVocabulary,
   connections,
@@ -55,22 +61,9 @@ export function ModDetailDrawer({
   positionLabel,
 }: Props) {
   const [copiedFile, setCopiedFile] = useState<string | null>(null);
-  const [navDir, setNavDir] = useState<1 | -1>(1);
   const [mode] = useModePreference();
   const [, , reducedMotion] = useReducedMotionPreference();
   const copied = Boolean(mod && copiedFile === mod.file);
-
-  const handlePrev = () => {
-    if (!onPrev) return;
-    setNavDir(-1);
-    onPrev();
-  };
-
-  const handleNext = () => {
-    if (!onNext) return;
-    setNavDir(1);
-    onNext();
-  };
 
   useEffect(() => {
     if (!open) return;
@@ -86,11 +79,9 @@ export function ModDetailDrawer({
       }
       if (event.key === "ArrowLeft" && onPrev) {
         event.preventDefault();
-        setNavDir(-1);
         onPrev();
       } else if (event.key === "ArrowRight" && onNext) {
         event.preventDefault();
-        setNavDir(1);
         onNext();
       }
     }
@@ -117,12 +108,6 @@ export function ModDetailDrawer({
     : mode === "lead"
       ? { type: "spring" as const, stiffness: 380, damping: 34, mass: 0.85 }
       : { duration: 0.3, ease: [0.22, 1, 0.36, 1] as const };
-
-  const targetIconLeft =
-    typeof window !== "undefined"
-      ? Math.max(24, window.innerWidth - Math.min(512, window.innerWidth) + 20)
-      : 940;
-  const targetIconTop = 136;
 
   return (
     <DialogPrimitive.Root open={open} onOpenChange={onOpenChange}>
@@ -152,8 +137,8 @@ export function ModDetailDrawer({
                   borderRadius: 4,
                 }}
                 animate={{
-                  left: targetIconLeft,
-                  top: targetIconTop,
+                  left: "calc(100vw - min(512px, 100vw) + 20px)",
+                  top: 136,
                   width: 64,
                   height: 64,
                   opacity: 0,
@@ -162,11 +147,26 @@ export function ModDetailDrawer({
                 transition={drawerTransition}
                 className="pointer-events-none fixed z-[60] overflow-hidden border border-accent bg-surface shadow-lg"
               >
-                <ModIcon name={mod.name} iconUrl={mod.iconUrl} size={64} textClassName="text-sm" />
+                <ModIcon
+                  name={mod.name}
+                  iconUrl={mod.iconUrl}
+                  category={mod.category}
+                  size={64}
+                  textClassName="text-sm"
+                />
               </motion.div>
             ) : null}
 
-            <DialogPrimitive.Content asChild forceMount>
+            <DialogPrimitive.Content
+              asChild
+              forceMount
+              onCloseAutoFocus={(event) => {
+                if (returnFocusEl && returnFocusEl.isConnected) {
+                  event.preventDefault();
+                  returnFocusEl.focus({ preventScroll: true });
+                }
+              }}
+            >
               <motion.div
                 initial={reducedMotion ? { opacity: 1 } : { x: "100%", opacity: 0.85 }}
                 animate={{ x: 0, opacity: 1 }}
@@ -175,12 +175,12 @@ export function ModDetailDrawer({
                 className="fixed inset-y-0 right-0 z-50 flex h-full w-full max-w-lg flex-col border-l border-rule bg-surface shadow-2xl outline-none"
               >
                 <div className="flex flex-col gap-1.5 border-b border-rule px-5 py-4 pr-12">
-                  <div className="flex items-center justify-between gap-2">
+                  <div className="flex flex-wrap items-center justify-between gap-2">
                     <div className="flex items-center gap-1.5">
                       <button
                         type="button"
                         disabled={!onPrev}
-                        onClick={handlePrev}
+                        onClick={onPrev}
                         aria-label="Previous mod"
                         className="inline-flex h-7 w-7 items-center justify-center rounded-sm border border-rule bg-background text-foreground transition-colors hover:border-rule-strong disabled:opacity-35"
                       >
@@ -189,23 +189,50 @@ export function ModDetailDrawer({
                       <button
                         type="button"
                         disabled={!onNext}
-                        onClick={handleNext}
+                        onClick={onNext}
                         aria-label="Next mod"
                         className="inline-flex h-7 w-7 items-center justify-center rounded-sm border border-rule bg-background text-foreground transition-colors hover:border-rule-strong disabled:opacity-35"
                       >
                         <ChevronRight className="h-4 w-4" />
                       </button>
                       {positionLabel ? (
-                        <span className="ml-1 font-mono text-[11px] tabular-nums text-muted">
+                        <span className="ml-1 font-mono text-xs tabular-nums text-muted">
                           {positionLabel}
                         </span>
                       ) : null}
                     </div>
                   </div>
+
+                  {breadcrumb.length > 1 ? (
+                    <nav aria-label="Mod navigation trail" className="mt-1 flex flex-wrap items-center gap-1 text-xs text-muted">
+                      {breadcrumb.map((crumb, idx) => {
+                        const isLast = idx === breadcrumb.length - 1;
+                        return (
+                          <span key={`${crumb.file}-${idx}`} className="inline-flex items-center gap-1">
+                            {idx > 0 ? <span aria-hidden>/</span> : null}
+                            {isLast ? (
+                              <span className="font-medium text-foreground">
+                                {displayName(crumb.name)}
+                              </span>
+                            ) : (
+                              <button
+                                type="button"
+                                onClick={() => onBreadcrumbClick?.(crumb, idx)}
+                                className="underline decoration-rule-strong underline-offset-2 hover:text-accent-text"
+                              >
+                                {displayName(crumb.name)}
+                              </button>
+                            )}
+                          </span>
+                        );
+                      })}
+                    </nav>
+                  ) : null}
+
                   <DialogPrimitive.Title className="mt-1 font-display text-2xl font-medium text-foreground">
                     <EnchantedText text={mod.name} triggerOnChange duration={380} />
                   </DialogPrimitive.Title>
-                  <DialogPrimitive.Description className="text-sm text-muted">
+                  <DialogPrimitive.Description className="text-[15px] text-muted">
                     {mod.blurb || mod.summary || "No summary available."}
                   </DialogPrimitive.Description>
                 </div>
@@ -214,22 +241,20 @@ export function ModDetailDrawer({
                   <AnimatePresence mode="wait" initial={false}>
                     <motion.div
                       key={mod.file}
-                      initial={
-                        reducedMotion
-                          ? { opacity: 1 }
-                          : { opacity: 0, x: navDir * 18 }
-                      }
-                      animate={{ opacity: 1, x: 0 }}
-                      exit={
-                        reducedMotion
-                          ? { opacity: 0 }
-                          : { opacity: 0, x: navDir * -18 }
-                      }
-                      transition={{ duration: reducedMotion ? 0.01 : 0.16 }}
+                      initial={{ opacity: reducedMotion ? 1 : 0 }}
+                      animate={{ opacity: 1 }}
+                      exit={{ opacity: reducedMotion ? 1 : 0 }}
+                      transition={{ duration: reducedMotion ? 0.01 : 0.12 }}
                     >
                       <div className="flex items-start gap-4">
                         <div className="inv-slot-icon flex h-16 w-16 shrink-0 items-center justify-center overflow-hidden rounded-sm border border-rule-strong bg-background">
-                          <ModIcon name={mod.name} iconUrl={mod.iconUrl} size={64} textClassName="text-lg" />
+                          <ModIcon
+                            name={mod.name}
+                            iconUrl={mod.iconUrl}
+                            category={mod.category}
+                            size={64}
+                            textClassName="text-lg"
+                          />
                         </div>
 
                         <div className="space-y-2">
@@ -240,7 +265,7 @@ export function ModDetailDrawer({
                             <button
                               type="button"
                               onClick={() => onCategoryClick?.(mod.category)}
-                              className="rounded-sm border border-rule bg-background px-2 py-0.5 font-mono text-[11px] text-foreground transition-colors hover:border-accent-border hover:text-accent-text"
+                              className="rounded-sm border border-rule bg-background px-2 py-0.5 font-mono text-xs text-foreground transition-colors hover:border-accent-border hover:text-accent-text"
                             >
                               {mod.category_title}
                             </button>
@@ -255,7 +280,7 @@ export function ModDetailDrawer({
                       {mod.summary && mod.summary !== mod.blurb ? (
                         <div className="mt-6">
                           <h3 className="text-xs font-semibold text-foreground">Store description</h3>
-                          <p className="mt-1.5 text-sm leading-relaxed text-muted">{mod.summary}</p>
+                          <p className="mt-1.5 text-[15px] leading-relaxed text-muted">{mod.summary}</p>
                         </div>
                       ) : null}
 
@@ -268,9 +293,9 @@ export function ModDetailDrawer({
                               type="button"
                               title={tagVocabulary[tag]}
                               onClick={() => onTagClick?.(tag)}
-                              className="rounded-sm border border-rule bg-background px-2 py-1 font-mono text-[11px] text-muted transition-colors hover:border-accent-border hover:text-accent-text"
+                              className="rounded-sm border border-rule bg-background px-2 py-1 font-sans text-xs font-medium text-muted transition-colors hover:border-accent-border hover:text-accent-text"
                             >
-                              #{tag}
+                              {tag}
                             </button>
                           ))}
                         </div>
@@ -285,7 +310,7 @@ export function ModDetailDrawer({
                           </div>
                           {connections.upstream.length > 0 ? (
                             <div>
-                              <div className="font-mono text-[10px] uppercase tracking-wider text-muted">
+                              <div className="font-mono text-xs uppercase tracking-wider text-muted">
                                 Requires / Integrates with ({connections.upstream.length})
                               </div>
                               <div className="mt-1.5 flex flex-wrap gap-1.5">
@@ -294,9 +319,9 @@ export function ModDetailDrawer({
                                     key={rel.file}
                                     type="button"
                                     onClick={() => onSelectMod?.(rel)}
-                                    className="rounded-sm border border-accent-border/60 bg-accent-soft px-2 py-0.5 font-mono text-[11px] text-accent-text transition-colors hover:border-accent"
+                                    className="rounded-sm border border-accent-border/60 bg-accent-soft px-2 py-0.5 text-xs font-medium text-accent-text transition-colors hover:border-accent"
                                   >
-                                    {rel.name}
+                                    {displayName(rel.name)}
                                   </button>
                                 ))}
                               </div>
@@ -304,7 +329,7 @@ export function ModDetailDrawer({
                           ) : null}
                           {connections.downstream.length > 0 ? (
                             <div>
-                              <div className="font-mono text-[10px] uppercase tracking-wider text-muted">
+                              <div className="font-mono text-xs uppercase tracking-wider text-muted">
                                 Addons &amp; Dependents ({connections.downstream.length})
                               </div>
                               <div className="mt-1.5 flex flex-wrap gap-1.5">
@@ -313,9 +338,9 @@ export function ModDetailDrawer({
                                     key={rel.file}
                                     type="button"
                                     onClick={() => onSelectMod?.(rel)}
-                                    className="rounded-sm border border-rule bg-surface px-2 py-0.5 font-mono text-[11px] text-foreground transition-colors hover:border-accent-border hover:text-accent-text"
+                                    className="rounded-sm border border-rule bg-surface px-2 py-0.5 text-xs font-medium text-foreground transition-colors hover:border-accent-border hover:text-accent-text"
                                   >
-                                    {rel.name}
+                                    {displayName(rel.name)}
                                   </button>
                                 ))}
                               </div>
@@ -334,7 +359,7 @@ export function ModDetailDrawer({
                             type="button"
                             onClick={copyFilename}
                             aria-label="Copy jar filename"
-                            className="inline-flex shrink-0 items-center gap-1 rounded-sm border border-rule bg-surface px-2 py-1 text-[11px] text-foreground transition-colors hover:border-rule-strong"
+                            className="inline-flex shrink-0 items-center gap-1 rounded-sm border border-rule bg-surface px-2 py-1 text-xs text-foreground transition-colors hover:border-rule-strong"
                           >
                             {copied ? (
                               <>
