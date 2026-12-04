@@ -69,36 +69,36 @@ function packCardRows(
     return out;
   }
 
-  let currentRow: EnrichedMod[] = [];
-  let usedCols = 0;
-  for (const mod of mods) {
-    const span = metaMap.get(mod.file)?.isFeaturedLegendary ? 2 : 1;
-    if (usedCols + span > cols && currentRow.length > 0) {
-      out.push({
-        kind: "card-row",
-        key: `${keyPrefix}-${currentRow[0]?.file ?? out.length}-${cols}`,
-        items: currentRow,
-      });
-      currentRow = [];
-      usedCols = 0;
+  const consumed = new Array<boolean>(mods.length).fill(false);
+  for (let i = 0; i < mods.length; i++) {
+    if (consumed[i]) continue;
+    const mod = mods[i]!;
+    consumed[i] = true;
+    const rowItems: EnrichedMod[] = [mod];
+    let usedCols = metaMap.get(mod.file)?.isFeaturedLegendary ? 2 : 1;
+
+    while (usedCols < cols) {
+      const remaining = cols - usedCols;
+      let fillIdx = -1;
+      for (let j = i + 1; j < mods.length; j++) {
+        if (consumed[j]) continue;
+        const nextSpan = metaMap.get(mods[j]!.file)?.isFeaturedLegendary ? 2 : 1;
+        if (nextSpan <= remaining) {
+          fillIdx = j;
+          break;
+        }
+      }
+      if (fillIdx === -1) break;
+      consumed[fillIdx] = true;
+      const filler = mods[fillIdx]!;
+      rowItems.push(filler);
+      usedCols += metaMap.get(filler.file)?.isFeaturedLegendary ? 2 : 1;
     }
-    currentRow.push(mod);
-    usedCols += span;
-    if (usedCols >= cols) {
-      out.push({
-        kind: "card-row",
-        key: `${keyPrefix}-${currentRow[0]?.file ?? out.length}-${cols}`,
-        items: currentRow,
-      });
-      currentRow = [];
-      usedCols = 0;
-    }
-  }
-  if (currentRow.length > 0) {
+
     out.push({
       kind: "card-row",
-      key: `${keyPrefix}-${currentRow[0]?.file ?? out.length}-${cols}`,
-      items: currentRow,
+      key: `${keyPrefix}-${rowItems[0]?.file ?? out.length}-${cols}`,
+      items: rowItems,
     });
   }
   return out;

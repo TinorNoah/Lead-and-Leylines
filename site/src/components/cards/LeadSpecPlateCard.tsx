@@ -132,7 +132,7 @@ export const LeadSpecPlateCard = memo(function LeadSpecPlateCard({
       }}
       style={roleStyle}
       className={cn(
-        "lead-glint-sweep group relative flex h-full w-full min-w-0 cursor-pointer flex-col justify-between overflow-hidden rounded-[2px] border text-left transition-[transform,box-shadow,border-color] duration-150 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent",
+        "lead-glint-sweep group relative flex h-full w-full min-w-0 scroll-mt-32 cursor-pointer flex-col justify-between overflow-hidden rounded-[2px] border text-left transition-[transform,box-shadow,border-color] duration-150 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent",
         !reducedMotion && "hover:-translate-y-0.5 hover:shadow-[0_6px_0_rgba(9,11,13,0.45)]",
         slidingOut && !reducedMotion && "translate-x-3 opacity-85",
         meta.role === "client-tweak" ? "border-dashed border-rule-strong" : "border-rule",

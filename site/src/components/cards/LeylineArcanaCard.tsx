@@ -115,7 +115,7 @@ export const LeylineArcanaCard = memo(function LeylineArcanaCard({
       onPointerMove={handlePointerMove}
       onPointerLeave={handlePointerLeave}
       className={cn(
-        "arcana-flip-scene group relative h-full w-full min-w-0 transition-transform duration-200 will-change-transform",
+        "arcana-flip-scene group relative h-full w-full min-w-0 scroll-mt-32 transition-transform duration-200 will-change-transform",
         compact ? "min-h-[164px]" : featured ? "min-h-[282px]" : "min-h-[282px]",
       )}
     >
@@ -139,6 +139,7 @@ export const LeylineArcanaCard = memo(function LeylineArcanaCard({
           style={cardSurfaceStyle}
           className={cn(
             "arcana-face relative flex h-full w-full cursor-pointer flex-col justify-between overflow-hidden rounded-[14px] border text-left focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent",
+            flipped && "pointer-events-none",
             meta.role === "client-tweak"
               ? "border-dashed border-rule-strong/75 backdrop-blur-xs"
               : meta.role === "addon"
@@ -294,7 +295,10 @@ export const LeylineArcanaCard = memo(function LeylineArcanaCard({
         {/* BACK FACE — Lore, Constellation Details & Open Tome */}
         <div
           aria-hidden={!flipped}
-          className="arcana-face-back absolute inset-0 flex h-full w-full flex-col justify-between overflow-hidden rounded-[14px] border border-accent-border bg-surface p-4 text-left shadow-xl"
+          className={cn(
+            "arcana-face-back absolute inset-0 flex h-full w-full flex-col justify-between overflow-hidden rounded-[14px] border border-accent-border bg-surface p-4 text-left shadow-xl",
+            flipped ? "pointer-events-auto" : "pointer-events-none",
+          )}
         >
           <div className="space-y-2.5">
             <div className="flex items-center justify-between border-b border-rule pb-2 font-mono text-xs">

@@ -8,6 +8,13 @@ import { detectAvailableMediaSlots } from "@/lib/mediaSlots.server";
 
 export const dynamic = "force-dynamic";
 
+export async function generateMetadata() {
+  if (process.env.NODE_ENV === "production") {
+    notFound();
+  }
+  return { title: "Pass 3 Design Lab" };
+}
+
 export default async function DesignLabPage() {
   if (process.env.NODE_ENV === "production") {
     notFound();

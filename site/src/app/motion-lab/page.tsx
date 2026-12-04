@@ -7,6 +7,13 @@ import { getReleaseSnapshot } from "@/lib/catalog";
 
 export const dynamic = "force-dynamic";
 
+export async function generateMetadata() {
+  if (process.env.NODE_ENV === "production") {
+    notFound();
+  }
+  return { title: "Motion Lab" };
+}
+
 export default async function MotionLabPage() {
   if (process.env.NODE_ENV === "production") {
     notFound();

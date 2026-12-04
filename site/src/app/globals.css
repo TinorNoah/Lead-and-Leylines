@@ -534,6 +534,14 @@ html[data-collision="true"] body {
   transform: rotateY(180deg);
 }
 
+.arcana-flip-inner[data-flipped="true"] .arcana-face {
+  pointer-events: none;
+}
+
+.arcana-flip-inner:not([data-flipped="true"]) .arcana-face-back {
+  pointer-events: none;
+}
+
 .arcana-face {
   backface-visibility: hidden;
   -webkit-backface-visibility: hidden;

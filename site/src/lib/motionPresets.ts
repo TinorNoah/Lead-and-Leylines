@@ -34,17 +34,17 @@ export function runHeroIntro(
       items,
       isLead
         ? {
-            opacity: [0, 1],
-            x: [-18, 0],
-            delay: stagger(55),
-            duration: 280,
+            opacity: [0.88, 1],
+            x: [-14, 0],
+            delay: stagger(45),
+            duration: 240,
             ease: "outQuad",
           }
         : {
-            opacity: [0, 1],
-            y: [18, 0],
-            delay: stagger(85),
-            duration: 540,
+            opacity: [0.85, 1],
+            y: [12, 0],
+            delay: stagger(65),
+            duration: 360,
             ease: "outCubic",
           },
       0,
