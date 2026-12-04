@@ -12,7 +12,7 @@ export async function generateMetadata() {
   if (process.env.NODE_ENV === "production") {
     notFound();
   }
-  return { title: "Pass 3 Design Lab" };
+  return { title: "Pass 5 Design Lab" };
 }
 
 export default async function DesignLabPage() {
@@ -33,6 +33,7 @@ export default async function DesignLabPage() {
       />
       <main id="main-content" tabIndex={-1} className="flex-1 outline-none">
         <DesignLabClient
+          pack={snapshot.pack}
           mods={snapshot.mods}
           tagVocabulary={snapshot.tags}
           official={snapshot.channels.official}

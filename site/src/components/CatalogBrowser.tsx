@@ -281,6 +281,18 @@ export function CatalogBrowser({
   const { tooltipAnchor, scheduleTooltip, hideTooltip } = useMinecraftTooltip(
     isFinePointer && interactiveMotion,
   );
+  const prefetchedDrawerRef = useRef(false);
+  const handleCardHoverStart = useCallback(
+    (mod: EnrichedMod, el: HTMLElement | null, kind?: import("@/components/cards/types").HoverTriggerKind) => {
+      if (!prefetchedDrawerRef.current) {
+        prefetchedDrawerRef.current = true;
+        void import("@/components/ModDetailDrawer");
+        void import("@/lib/anime");
+      }
+      scheduleTooltip(mod, el, kind);
+    },
+    [scheduleTooltip],
+  );
 
   const modByFile = useMemo(() => new Map(mods.map((m) => [m.file, m])), [mods]);
   const [pullOpen, setPullOpen] = useState(false);
@@ -989,7 +1001,7 @@ export function CatalogBrowser({
                 selectedFile={selectedModFile}
                 onOpen={openMod}
                 onTagClick={toggleTag}
-                onHoverStart={scheduleTooltip}
+                onHoverStart={handleCardHoverStart}
                 onHoverEnd={hideTooltip}
               />
             ) : null}
@@ -1028,7 +1040,7 @@ export function CatalogBrowser({
                 onOpen={openMod}
                 onTagClick={toggleTag}
                 onSelectCategory={setSelectedCategory}
-                onHoverStart={scheduleTooltip}
+                onHoverStart={handleCardHoverStart}
                 onHoverEnd={hideTooltip}
               />
             ) : view === "list" ? (
@@ -1038,7 +1050,7 @@ export function CatalogBrowser({
                 selectedFile={selectedModFile}
                 onOpen={openMod}
                 onTagClick={toggleTag}
-                onHoverStart={scheduleTooltip}
+                onHoverStart={handleCardHoverStart}
                 onHoverEnd={hideTooltip}
               />
             ) : (
@@ -1055,7 +1067,7 @@ export function CatalogBrowser({
                 onOpen={openMod}
                 onTagClick={toggleTag}
                 onSelectCategory={setSelectedCategory}
-                onHoverStart={scheduleTooltip}
+                onHoverStart={handleCardHoverStart}
                 onHoverEnd={hideTooltip}
               />
             )}

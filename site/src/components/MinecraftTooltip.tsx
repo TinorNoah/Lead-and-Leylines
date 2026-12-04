@@ -38,6 +38,7 @@ const HOVER_DELAY_MS = 250;
 export function useMinecraftTooltip(enabled: boolean) {
   const [active, setActive] = useState<TooltipAnchor | null>(null);
   const timerRef = useRef<number | null>(null);
+  const focusShownAtRef = useRef<number>(0);
 
   const clearTimer = useCallback(() => {
     if (timerRef.current !== null) {
@@ -59,11 +60,12 @@ export function useMinecraftTooltip(enabled: boolean) {
         setActive({ mod, el, kind });
         return;
       }
-      if (!enabled) return;
       if (kind === "focus") {
+        focusShownAtRef.current = Date.now();
         setActive({ mod, el, kind });
         return;
       }
+      if (!enabled) return;
       timerRef.current = window.setTimeout(() => {
         setActive({ mod, el, kind });
       }, HOVER_DELAY_MS);
@@ -74,7 +76,12 @@ export function useMinecraftTooltip(enabled: boolean) {
   useEffect(() => {
     const onScroll = () => {
       clearTimer();
-      setActive(null);
+      setActive((prev) => {
+        if (prev?.kind === "focus" && Date.now() - focusShownAtRef.current < 220) {
+          return prev;
+        }
+        return null;
+      });
     };
     const onPointerDown = (event: PointerEvent) => {
       if (event.pointerType === "touch") {

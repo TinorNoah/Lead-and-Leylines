@@ -81,7 +81,7 @@ Checked against `site/src/app/globals.css` across all 4 `mode × theme` token se
 | Leylines Dark | school-arcana on surface (`--school-arcana` / `--surface`) | `#A685FF` | `#181230` | **6.35:1** | AA text (4.5:1) | PASS |
 | Leylines Dark | school-craft on surface (`--school-craft` / `--surface`) | `#E08A4F` | `#181230` | **6.78:1** | AA text (4.5:1) | PASS |
 | Leylines Dark | school-realms on surface (`--school-realms` / `--surface`) | `#4FE3C1` | `#181230` | **11.21:1** | AA text (4.5:1) | PASS |
-| Leylines Dark | school-relics on surface (`--school-relics` / `--surface`) | `#EB6E82` | `#181230` | **6.07:1** | AA text (4.5:1) | PASS |
+| Leylines Dark | school-relics on surface (`--school-relics` / `--surface`) | `#E0566B` | `#181230` | **4.89:1** | AA text (4.5:1) | PASS |
 | Leylines Dark | school-wild on surface (`--school-wild` / `--surface`) | `#7BD389` | `#181230` | **9.86:1** | AA text (4.5:1) | PASS |
 | Leylines Dark | school-lore on surface (`--school-lore` / `--surface`) | `#9AA0C8` | `#181230` | **7.05:1** | AA text (4.5:1) | PASS |
 
