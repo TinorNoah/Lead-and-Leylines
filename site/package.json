@@ -9,6 +9,7 @@
     "check:contrast": "bun scripts/check-contrast.ts",
     "gen:mod-meta": "bun scripts/generate-mod-meta.ts",
     "gen:sga-font": "bun scripts/generate-sga-font.ts",
+    "gen:sprites": "bun scripts/generate-svg-sprites.ts",
     "audit:mod-meta": "bun scripts/audit-mod-meta.ts",
     "start": "bun --bun next start",
     "lint": "eslint",

@@ -11,7 +11,7 @@ type Props = {
   accent?: string;
 };
 
-/** Corner meshing spur-gear train SVG driven by deterministic seeded tooth counts. */
+/** Corner meshing spur-gear train SVG referencing precomputed `#ll-gear-z*` sprite symbols. */
 export function GearTrainSvg({ seed, className, accent = "var(--accent)" }: Props) {
   const train = useMemo(() => getGearTrainGeometry(seed), [seed]);
 
@@ -28,20 +28,16 @@ export function GearTrainSvg({ seed, className, accent = "var(--accent)" }: Prop
             data-gear-ratio={gear.ratio}
             transform={`rotate(${gear.phaseDeg})`}
           >
-            <path
-              d={gear.path}
+            <use
+              href={`#ll-gear-z${gear.teeth}`}
+              x="-40"
+              y="-40"
+              width="80"
+              height="80"
               fill={idx === 0 ? accent : "var(--surface-alt)"}
               fillOpacity={idx === 0 ? 0.28 : 0.9}
               stroke={idx === 0 ? accent : "var(--rule-strong)"}
               strokeWidth="1.15"
-            />
-            <circle
-              cx="0"
-              cy="0"
-              r={gear.boreR}
-              fill="var(--surface)"
-              stroke="var(--rule-strong)"
-              strokeWidth="1"
             />
           </g>
         </g>

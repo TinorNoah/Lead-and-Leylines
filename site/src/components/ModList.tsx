@@ -3,11 +3,12 @@
 import { useWindowVirtualizer } from "@tanstack/react-virtual";
 import { memo, useEffect, useLayoutEffect, useMemo, useRef, useState } from "react";
 
+import type { HoverTriggerKind } from "@/components/cards/types";
 import { ModIcon } from "@/components/ModIcon";
-import { SigilCircuitSvg } from "@/components/SigilCircuitSvg";
+import { MiniSchoolCrystal } from "@/components/RunestoneConduitSvg";
 import { getModDescription } from "@/content/modDescriptions";
 import { displayName } from "@/lib/format";
-import { buildModCardMetaMap, type ModCardMeta } from "@/lib/modMeta";
+import { buildModCardMetaMap, schoolTokenVar, type ModCardMeta } from "@/lib/modMeta";
 import { useModePreference, type DualityMode } from "@/lib/preferences";
 import type { EnrichedMod } from "@/lib/types";
 import { cn } from "@/lib/utils";
@@ -19,14 +20,19 @@ type Props = {
   selectedFile?: string;
   onOpen: (mod: EnrichedMod, originRect?: DOMRect | null, triggerEl?: HTMLElement | null) => void;
   onTagClick?: (tag: string) => void;
-  onHoverStart?: (mod: EnrichedMod, el: HTMLElement | null) => void;
+  onHoverStart?: (mod: EnrichedMod, el: HTMLElement | null, kind?: HoverTriggerKind) => void;
   onHoverEnd?: () => void;
 };
 
 const LEAD_ROW_COLS =
   "grid-cols-[84px_minmax(220px,1.25fr)_120px_132px_104px_minmax(150px,0.9fr)]";
 const LEYLINE_ROW_COLS =
-  "grid-cols-[100px_minmax(210px,1.2fr)_110px_124px_minmax(220px,1.4fr)_minmax(140px,0.8fr)]";
+  "grid-cols-[110px_minmax(220px,1.25fr)_110px_112px_minmax(220px,1.4fr)_minmax(140px,0.8fr)]";
+
+function computePhialCount(dependentCount: number): number {
+  if (dependentCount <= 0) return 1;
+  return Math.min(5, Math.max(1, Math.ceil(Math.log2(dependentCount + 1) * 0.82)));
+}
 
 const ModListRow = memo(function ModListRow({
   mod,
@@ -44,12 +50,14 @@ const ModListRow = memo(function ModListRow({
   selected: boolean;
   onOpen: (mod: EnrichedMod, originRect?: DOMRect | null, triggerEl?: HTMLElement | null) => void;
   onTagClick?: (tag: string) => void;
-  onHoverStart?: (mod: EnrichedMod, el: HTMLElement | null) => void;
+  onHoverStart?: (mod: EnrichedMod, el: HTMLElement | null, kind?: HoverTriggerKind) => void;
   onHoverEnd?: () => void;
 }) {
   const rowRef = useRef<HTMLDivElement>(null);
   const isClient = mod.side === "client";
   const title = displayName(mod.name);
+  const schoolColor = schoolTokenVar(meta.school);
+  const phialsLit = computePhialCount(meta.dependentCount);
 
   const handleOpen = () => {
     onHoverEnd?.();
@@ -66,10 +74,12 @@ const ModListRow = memo(function ModListRow({
         onClick={handleOpen}
         onPointerEnter={(event) => {
           if (event.pointerType === "mouse") {
-            onHoverStart?.(mod, rowRef.current);
+            onHoverStart?.(mod, rowRef.current, "hover");
           }
         }}
         onPointerLeave={() => onHoverEnd?.()}
+        onFocus={() => onHoverStart?.(mod, rowRef.current, "focus")}
+        onBlur={() => onHoverEnd?.()}
         onKeyDown={(event) => {
           if (event.key === "Enter" || event.key === " ") {
             event.preventDefault();
@@ -84,13 +94,13 @@ const ModListRow = memo(function ModListRow({
       >
         <div role="cell" className="flex items-center gap-2 px-3.5 py-2.5 font-mono text-[11px] text-accent-text">
           <span
-            title={isClient ? "Client-only module" : "Required on client & server"}
+            data-tooltip={isClient ? "Client-only module" : "Required on client & server"}
             style={{
               backgroundColor: isClient ? "var(--wada-antwerp)" : "var(--mode-secondary)",
             }}
             className="h-2.5 w-2.5 shrink-0 rounded-full"
           />
-          <span title={`Index ${meta.index} of ${meta.total}`}>{meta.partNumber}</span>
+          <span data-tooltip={`Index ${meta.index} of ${meta.total}`}>{meta.partNumber}</span>
         </div>
         <div role="cell" className="min-w-0 px-3.5 py-2.5">
           <div className="flex items-center gap-2.5">
@@ -113,10 +123,10 @@ const ModListRow = memo(function ModListRow({
         <div role="cell" className="truncate px-3.5 py-2.5 font-mono text-xs uppercase text-muted">
           {meta.role} · {meta.housing}
         </div>
-        <div role="cell" title={`Linked modules: ${meta.dependentCount}`} className="px-3.5 py-2.5 font-mono text-xs text-foreground">
+        <div role="cell" data-tooltip={`Linked modules: ${meta.dependentCount}`} className="px-3.5 py-2.5 font-mono text-xs text-foreground">
           Linked: {meta.dependentCount}
         </div>
-        <div role="cell" title={`Version ${meta.version}`} className="truncate px-3.5 py-2.5 font-mono text-xs text-accent-text">
+        <div role="cell" data-tooltip={`Version ${meta.version}`} className="truncate px-3.5 py-2.5 font-mono text-xs text-accent-text">
           {meta.version}
         </div>
         <div role="cell" className="px-3.5 py-2.5">
@@ -149,10 +159,12 @@ const ModListRow = memo(function ModListRow({
       onClick={handleOpen}
       onPointerEnter={(event) => {
         if (event.pointerType === "mouse") {
-          onHoverStart?.(mod, rowRef.current);
+          onHoverStart?.(mod, rowRef.current, "hover");
         }
       }}
       onPointerLeave={() => onHoverEnd?.()}
+      onFocus={() => onHoverStart?.(mod, rowRef.current, "focus")}
+      onBlur={() => onHoverEnd?.()}
       onKeyDown={(event) => {
         if (event.key === "Enter" || event.key === " ") {
           event.preventDefault();
@@ -165,26 +177,13 @@ const ModListRow = memo(function ModListRow({
         selected ? "bg-accent-soft/45" : "hover:bg-surface-alt/55",
       )}
     >
-      <div role="cell" title={meta.romanTooltip} className="flex items-center gap-2 px-3.5 py-2.5 font-display text-sm italic text-accent-text">
-        <div className="h-6 w-6 shrink-0">
-          <SigilCircuitSvg
-            seed={meta.seed}
-            school={meta.school}
-            role={meta.role}
-            dependencyCount={meta.dependencyCount}
-            dependentCount={meta.dependentCount}
-            name={title}
-            simplified
-            desaturated={meta.role === "library"}
-            showParticles={false}
-            className="h-6 w-6"
-          />
-        </div>
+      <div role="cell" data-tooltip={meta.romanTooltip} className="flex items-center gap-2 px-3.5 py-2.5 font-ley-display text-sm font-semibold text-accent-text">
+        <MiniSchoolCrystal school={meta.school} core={meta.role === "core"} className="h-5 w-5" />
         <span className="truncate">{meta.romanNumeral}</span>
       </div>
       <div role="cell" className="min-w-0 px-3.5 py-2.5">
         <div className="flex items-center gap-2.5">
-          <div className="flex h-8 w-8 shrink-0 items-center justify-center overflow-hidden rounded-full border border-accent-border/60 bg-surface-alt">
+          <div className="flex h-8 w-8 shrink-0 items-center justify-center overflow-hidden rounded-lg border border-accent-border/60 bg-surface-alt">
             <ModIcon
               name={mod.name}
               iconUrl={mod.iconUrl}
@@ -194,20 +193,38 @@ const ModListRow = memo(function ModListRow({
               textClassName="text-xs"
             />
           </div>
-          <span className="line-clamp-2 font-display text-[17px] font-medium text-foreground">
+          <span className="line-clamp-1 font-ley-display text-[17px] font-semibold text-foreground">
             {title}
           </span>
         </div>
       </div>
-      <div role="cell" className="px-3.5 py-2.5 font-mono text-xs text-muted">
-        <span className="inline-flex rounded-full border border-rule bg-background px-2 py-0.5 text-[11px] text-foreground">
+      <div role="cell" className="px-3.5 py-2.5 font-mono text-xs">
+        <span
+          style={{ color: schoolColor }}
+          className="inline-flex rounded-full border border-rule bg-background px-2 py-0.5 text-[11px]"
+        >
           {meta.school}
         </span>
       </div>
-      <div role="cell" className="px-3.5 py-2.5 font-mono text-xs text-accent-text">
-        {meta.dependentCount} out · {meta.dependencyCount} in
+      <div role="cell" data-tooltip={`Linked tomes: ${meta.dependentCount}`} className="flex items-center gap-2 px-3.5 py-2.5 font-mono text-xs text-muted">
+        <span className="inline-flex items-end gap-[2px]">
+          {Array.from({ length: 5 }, (_, idx) => {
+            const lit = idx < phialsLit;
+            return (
+              <span
+                key={idx}
+                style={{
+                  height: `${7 + idx * 1.3}px`,
+                  backgroundColor: lit ? schoolColor : "var(--rule)",
+                }}
+                className={cn("w-[3px] rounded-[1px]", lit ? "opacity-90" : "opacity-35")}
+              />
+            );
+          })}
+        </span>
+        <span className="tabular-nums">{meta.dependentCount}</span>
       </div>
-      <div role="cell" className="min-w-0 px-3.5 py-2.5 font-display italic text-muted">
+      <div role="cell" className="min-w-0 px-3.5 py-2.5 font-ley-display not-italic text-muted">
         <span className="line-clamp-1 text-[14px]">{getModDescription(mod)}</span>
       </div>
       <div role="cell" className="px-3.5 py-2.5">
@@ -278,7 +295,7 @@ export function ModList({
 
   return (
     <div className="overflow-hidden rounded-sm border border-rule bg-surface">
-      <div className="overflow-x-auto">
+      <div className="ll-scrollbar overflow-x-auto">
         <div role="table" aria-label="Mod list" className="min-w-[840px]">
           <div
             role="rowgroup"
@@ -295,10 +312,10 @@ export function ModList({
               </div>
             ) : (
               <div role="row" className={cn("grid", LEYLINE_ROW_COLS)}>
-                <div role="columnheader" className="px-3.5 py-2.5 font-medium">Sigil / #</div>
+                <div role="columnheader" className="px-3.5 py-2.5 font-medium">Crystal / #</div>
                 <div role="columnheader" className="px-3.5 py-2.5 font-medium">Tome Entry</div>
                 <div role="columnheader" className="px-3.5 py-2.5 font-medium">School</div>
-                <div role="columnheader" className="px-3.5 py-2.5 font-medium">Arcane Links</div>
+                <div role="columnheader" className="px-3.5 py-2.5 font-medium">Mana Phials</div>
                 <div role="columnheader" className="px-3.5 py-2.5 font-medium">Summary</div>
                 <div role="columnheader" className="px-3.5 py-2.5 font-medium">Runes</div>
               </div>

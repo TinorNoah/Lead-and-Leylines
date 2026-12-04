@@ -1,13 +1,33 @@
 "use client";
 
+import dynamic from "next/dynamic";
 import { memo, useMemo } from "react";
 
-import { MachineModuleCard } from "@/components/cards/MachineModuleCard";
-import { SigilCircuitCard } from "@/components/cards/SigilCircuitCard";
 import type { CardProps, HoverTriggerKind } from "@/components/cards/types";
 import { buildModCardMetaMap, type ModCardMeta } from "@/lib/modMeta";
 import { useModePreference, type DualityMode } from "@/lib/preferences";
 import type { EnrichedMod } from "@/lib/types";
+
+const MachineModuleCard = dynamic<CardProps>(() =>
+  import("@/components/cards/MachineModuleCard").then((m) => m.MachineModuleCard),
+);
+
+const RunestoneConduitCard = dynamic<CardProps>(() =>
+  import("@/components/cards/RunestoneConduitCard").then((m) => m.RunestoneConduitCard),
+);
+
+const prefetchedModes = new Set<DualityMode>();
+
+/** Prefetch the inactive mode's card bundle on idle or toggle hover. */
+export function prefetchCardModule(mode: DualityMode): void {
+  if (prefetchedModes.has(mode)) return;
+  prefetchedModes.add(mode);
+  if (mode === "leyline") {
+    void import("@/components/cards/RunestoneConduitCard");
+  } else {
+    void import("@/components/cards/MachineModuleCard");
+  }
+}
 
 export type CardDensity = "comfortable" | "compact";
 
@@ -57,7 +77,7 @@ export const ModCard = memo(function ModCard({
   };
 
   if (mode === "leyline") {
-    return <SigilCircuitCard {...cardProps} />;
+    return <RunestoneConduitCard {...cardProps} />;
   }
   return <MachineModuleCard {...cardProps} />;
 });

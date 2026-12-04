@@ -23,7 +23,7 @@ const catalog = JSON.parse(
 const missingFromMeta: string[] = [];
 const unversionedMods: Array<{ file: string; filename: string }> = [];
 const addonsWithoutParent: Array<{ file: string; name: string; category: string }> = [];
-const libraryInWild: string[] = [];
+const libraryNotLore: string[] = [];
 const terseBlurbs: Array<{ file: string; blurb: string }> = [];
 const seenIndexes = new Map<number, string>();
 const duplicateIndexes: number[] = [];
@@ -59,8 +59,8 @@ for (const mod of catalog.mods) {
   if (meta.role === "addon" && !meta.parent) {
     addonsWithoutParent.push({ file: mod.file, name: mod.name, category: mod.category });
   }
-  if (meta.role === "library" && meta.school === "Wild") {
-    libraryInWild.push(mod.file);
+  if (meta.role === "library" && meta.school !== "Lore") {
+    libraryNotLore.push(mod.file);
   }
 
   const effectiveDesc = CURATED_MOD_DESCRIPTIONS[mod.file] ?? mod.blurb;
@@ -69,13 +69,13 @@ for (const mod of catalog.mods) {
   }
 }
 
-console.log("=== Pass 4 mod-meta Audit Report ===");
+console.log("=== Pass 5 mod-meta Audit Report ===");
 console.log(`Catalog entries: ${catalog.mods.length} | Generated entries: ${MOD_META_TOTAL}`);
 console.log("Role breakdown:", Object.fromEntries(roleCounts.entries()));
 console.log("School breakdown:", Object.fromEntries(schoolCounts.entries()));
 console.log(`Missing from MOD_META_BY_FILE: ${missingFromMeta.length}`);
 console.log(`Duplicate indexes: ${duplicateIndexes.length} | Duplicate seeds: ${duplicateSeeds.length}`);
-console.log(`Libraries mapped to Wild: ${libraryInWild.length}`);
+console.log(`Libraries not mapped to Lore: ${libraryNotLore.length}`);
 console.log(`Unversioned filenames: ${unversionedMods.length}`);
 for (const u of unversionedMods) {
   console.log(`  - [unversioned] ${u.file} (${u.filename})`);

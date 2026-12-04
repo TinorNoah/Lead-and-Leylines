@@ -3,6 +3,7 @@ import localFont from "next/font/local";
 import { cookies } from "next/headers";
 
 import { AmbientBackdrop } from "@/components/AmbientBackdrop";
+import { CardSvgSprite } from "@/components/CardSvgSprite";
 import { ModeHeadSync } from "@/components/ModeHeadSync";
 import { ModeTransitionLayer } from "@/components/ModeTransitionLayer";
 import { SiteTooltipLayer } from "@/components/SiteTooltipLayer";
@@ -95,6 +96,7 @@ export default async function RootLayout({ children }: LayoutProps<"/">) {
       </head>
       <body className="flex min-h-full flex-col font-sans">
         <PreferencesProvider initialMode={initialMode} initialTheme={initialTheme}>
+          <CardSvgSprite />
           <AmbientBackdrop />
           <ModeHeadSync />
           <ModeFontPrefetcher initialMode={initialMode} />

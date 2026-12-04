@@ -668,13 +668,13 @@ function testPass3And4MetadataAndWorld() {
   assert.equal(FEATURED_PILLAR_FILES.size, 8);
   assert.equal(MOD_META_TOTAL, 623);
 
-  // Verify every library in MOD_META_BY_FILE is never grouped under "Wild" and every index is unique.
+  // Verify every library in MOD_META_BY_FILE maps to the Lore school and every index is unique.
   const seenIdx = new Set<number>();
   for (const [file, entry] of Object.entries(MOD_META_BY_FILE)) {
     assert.ok(!seenIdx.has(entry.index), `Duplicate index ${entry.index} on ${file}`);
     seenIdx.add(entry.index);
     if (entry.role === "library") {
-      assert.notEqual(entry.school, "Wild", `Library ${file} mapped to Wild`);
+      assert.equal(entry.school, "Lore", `Library ${file} must map to Lore`);
     }
   }
 

@@ -148,6 +148,8 @@ export function schoolTokenVar(school: LeylineSchool): string {
       return "var(--school-relics)";
     case "Wild":
       return "var(--school-wild)";
+    case "Lore":
+      return "var(--school-lore)";
   }
 }
 
@@ -167,7 +169,9 @@ function buildArcaneFormula(
       ? school
       : dependsOnNames.length === 1
         ? shortenTerm(dependsOnNames[0]!, 14)
-        : `${shortenTerm(dependsOnNames[0]!, 11)} +${dependsOnNames.length - 1}`;
+        : dependsOnNames.length === 2
+          ? `${shortenTerm(dependsOnNames[0]!, 10)} ✦ ${shortenTerm(dependsOnNames[1]!, 10)}`
+          : `${shortenTerm(dependsOnNames[0]!, 10)} ✦ ${shortenTerm(dependsOnNames[1]!, 9)} +${dependsOnNames.length - 2}`;
 
   const rightShort =
     dependentNames.length === 0
@@ -209,7 +213,8 @@ export function buildModCardMetaMap(
             ? "addon"
             : "core");
 
-    const school: LeylineSchool = pre?.school ?? "Arcana";
+    const school: LeylineSchool =
+      pre?.school ?? (role === "library" ? "Lore" : "Arcana");
 
     // Merge precomputed links with live graph links (deduped) so synthetic test lists also get exact edges.
     const liveUp = graph?.upstream.get(mod.file) ?? [];

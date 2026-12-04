@@ -1,10 +1,11 @@
 "use client";
 
 import { Eye, Lock, ShieldAlert } from "lucide-react";
+import { useState } from "react";
 
-import { SigilCircuitSvg } from "@/components/SigilCircuitSvg";
+import { MiniSchoolCrystal } from "@/components/RunestoneConduitSvg";
 import { KEEPER_BESTIARY } from "@/content/packWorld";
-import type { LeylineSchool } from "@/lib/modMeta";
+import { schoolTokenVar, type LeylineSchool } from "@/lib/modMeta";
 import type { DualityMode } from "@/lib/preferences";
 import { cn } from "@/lib/utils";
 
@@ -14,32 +15,61 @@ type Props = {
   onToggleSpoilers: () => void;
 };
 
-const TIER_SCHOOLS: readonly LeylineSchool[] = ["Craft", "Relics", "Wild", "Realms", "Arcana"];
+const TIER_SCHOOLS: readonly LeylineSchool[] = [
+  "Craft",
+  "Relics",
+  "Wild",
+  "Realms",
+  "Arcana",
+  "Lore",
+];
 
-function ThreatPlateEmblem({ index, masked }: { index: number; masked: boolean }) {
+// 10 distinct stamped threat-plate geometries (one per Keeper in Lead mode)
+const THREAT_PLATES: readonly { hull: string; inner: string }[] = [
+  { hull: "M18 2 L32 10 V26 L18 34 L4 26 V10 Z", inner: "M18 8 L26 18 L18 28 L10 18 Z" },
+  { hull: "M4 6 H32 L28 30 H8 Z", inner: "M10 12 H26 V24 H10 Z" },
+  { hull: "M18 2 L34 18 L18 34 L2 18 Z", inner: "M18 9 L27 18 L18 27 L9 18 Z" },
+  { hull: "M6 4 H30 L34 18 L30 32 H6 L2 18 Z", inner: "M11 10 H25 V26 H11 Z" },
+  { hull: "M18 3 L33 12 L27 32 H9 L3 12 Z", inner: "M18 9 L26 16 L22 27 H14 L10 16 Z" },
+  { hull: "M10 3 H26 L33 10 V26 L26 33 H10 L3 26 V10 Z", inner: "M13 13 H23 V23 H13 Z" },
+  { hull: "M3 10 L18 2 L33 10 L29 31 L18 34 L7 31 Z", inner: "M10 14 H26 L18 27 Z" },
+  { hull: "M5 5 H31 V23 L18 34 L5 23 Z", inner: "M11 10 H25 V20 L18 27 L11 20 Z" },
+  { hull: "M18 2 L24 12 L34 14 L26 23 L28 34 L18 28 L8 34 L10 23 L2 14 L12 12 Z", inner: "M18 11 L23 19 L18 26 L13 19 Z" },
+  { hull: "M4 4 H32 V32 H4 Z", inner: "M18 7 L29 18 L18 29 L7 18 Z" },
+];
+
+function ThreatPlateEmblem({
+  index,
+  masked,
+  active,
+}: {
+  index: number;
+  masked: boolean;
+  active: boolean;
+}) {
+  const shape = THREAT_PLATES[index % THREAT_PLATES.length]!;
   return (
-    <svg viewBox="0 0 36 36" aria-hidden="true" className="h-8 w-8 shrink-0">
-      <polygon
-        points="18,2 32,10 32,26 18,34 4,26 4,10"
+    <svg viewBox="0 0 36 36" aria-hidden="true" className="h-9 w-9 shrink-0">
+      <path
+        d={shape.hull}
         fill="var(--surface-alt)"
-        stroke={masked ? "var(--mode-signal)" : "var(--accent)"}
+        stroke={masked ? "var(--mode-signal)" : active ? "var(--accent-text)" : "var(--accent)"}
         strokeWidth="1.5"
       />
-      <circle
-        cx="18"
-        cy="18"
-        r="7"
+      <path
+        d={shape.inner}
         fill="none"
         stroke="var(--rule-strong)"
         strokeWidth="1"
-        strokeDasharray="2 2"
+        strokeDasharray={active ? undefined : "2 2"}
       />
       <text
         x="18"
         y="21"
         textAnchor="middle"
-        fontSize="8.5"
+        fontSize="8"
         fontFamily="var(--font-mono)"
+        fontWeight="700"
         fill="var(--foreground)"
       >
         {masked ? "??" : String(index + 1).padStart(2, "0")}
@@ -48,11 +78,67 @@ function ThreatPlateEmblem({ index, masked }: { index: number; masked: boolean }
   );
 }
 
+// 10 distinct carved runestone sigils (Leylines mode)
+function RunestoneKeeperEmblem({
+  index,
+  school,
+  masked,
+  active,
+}: {
+  index: number;
+  school: LeylineSchool;
+  masked: boolean;
+  active: boolean;
+}) {
+  const color = masked ? "var(--rule-strong)" : schoolTokenVar(school);
+  const spokes = 3 + (index % 5);
+  return (
+    <div
+      className={cn(
+        "runestone-slab relative flex h-10 w-10 shrink-0 items-center justify-center overflow-hidden rounded-lg border transition-colors",
+        active && !masked && "border-accent",
+      )}
+    >
+      <div aria-hidden="true" className="runestone-grain pointer-events-none absolute inset-0 opacity-45" />
+      <svg
+        viewBox="0 0 40 40"
+        aria-hidden="true"
+        className="pointer-events-none absolute inset-0 h-full w-full"
+      >
+        {Array.from({ length: spokes }, (_, sIdx) => {
+          const deg = (sIdx / spokes) * 360 + index * 18;
+          const rad = (deg * Math.PI) / 180;
+          const x2 = Math.round((20 + Math.cos(rad) * 18) * 10) / 10;
+          const y2 = Math.round((20 + Math.sin(rad) * 18) * 10) / 10;
+          return (
+            <line
+              key={sIdx}
+              x1="20"
+              y1="20"
+              x2={x2}
+              y2={y2}
+              stroke={color}
+              strokeOpacity={active ? 0.85 : 0.35}
+              strokeWidth="1.1"
+            />
+          );
+        })}
+      </svg>
+      <MiniSchoolCrystal
+        school={school}
+        core={!masked && index >= 7}
+        className="relative z-10 h-5 w-5"
+      />
+    </div>
+  );
+}
+
 /**
- * 10 Armageddon & Endgame Keeper bosses rendered with Lead Threat-Plate Emblems
- * or Leylines Major Arcana Sigils. Raw internal advancement IDs stay hidden in dev-only tooltips.
+ * 10 Armageddon & Endgame Keeper bosses rendered with 10 unique Lead Threat-Plate Emblems
+ * or 10 unique Leylines carved Runestone Sigils, with keyboard-operable hover/focus insight reveals.
  */
 export function KeeperBestiarySection({ mode, showSpoilers, onToggleSpoilers }: Props) {
+  const [revealedId, setRevealedId] = useState<string | null>(null);
   const isLead = mode === "lead";
   const isDev = process.env.NODE_ENV !== "production";
 
@@ -68,8 +154,8 @@ export function KeeperBestiarySection({ mode, showSpoilers, onToggleSpoilers }: 
           </h2>
           <p className="text-[15px] text-muted">
             {isLead
-              ? "Every tier advancement and dimensional portal locks behind an Armageddon Keeper. Later Hardmode dossiers remain redacted by default."
-              : "Ten Major Arcana sentinels stand between Bastion Zero and the Omniversal Recompiler Core."}
+              ? "Every tier advancement and dimensional portal locks behind an Armageddon Keeper. Hover or focus any dossier to inspect its clearance gate."
+              : "Ten Major Arcana sentinels stand between Bastion Zero and the Omniversal Recompiler Core. Hover or focus a tablet to trace its seal."}
           </p>
         </div>
 
@@ -88,37 +174,48 @@ export function KeeperBestiarySection({ mode, showSpoilers, onToggleSpoilers }: 
         {KEEPER_BESTIARY.map((keeper, idx) => {
           const masked = Boolean(keeper.spoiler && !showSpoilers);
           const keeperSchool = TIER_SCHOOLS[idx % TIER_SCHOOLS.length]!;
+          const active = revealedId === keeper.id;
 
           return (
             <article
               key={keeper.id}
-              title={isDev && !masked ? `Dev Advancement ID: ${keeper.advancementId}` : undefined}
+              tabIndex={0}
+              data-revealed={active ? "true" : "false"}
+              onMouseEnter={() => setRevealedId(keeper.id)}
+              onMouseLeave={() => setRevealedId((prev) => (prev === keeper.id ? null : prev))}
+              onFocus={() => setRevealedId(keeper.id)}
+              onBlur={() => setRevealedId((prev) => (prev === keeper.id ? null : prev))}
+              onClick={() => setRevealedId((prev) => (prev === keeper.id ? null : keeper.id))}
+              onKeyDown={(e) => {
+                if (e.key === "Enter" || e.key === " ") {
+                  e.preventDefault();
+                  setRevealedId((prev) => (prev === keeper.id ? null : keeper.id));
+                }
+              }}
+              data-tooltip={isDev && !masked ? `Dev Advancement ID: ${keeper.advancementId}` : undefined}
               className={cn(
-                "flex flex-col justify-between border p-4 transition-colors",
+                "group relative flex cursor-pointer flex-col justify-between overflow-hidden border p-4 outline-none transition-[border-color,box-shadow] duration-200 focus-visible:ring-2 focus-visible:ring-accent",
                 isLead
                   ? "border-rule bg-surface hover:border-accent-border"
-                  : "rounded-2xl border-rule/80 bg-surface/85 hover:border-accent-border/75",
+                  : "runestone-slab rounded-2xl hover:border-accent-border",
+                active && "border-accent shadow-[var(--shadow-card-hover)]",
               )}
             >
-              <div className="space-y-3">
+              {!isLead ? (
+                <div aria-hidden="true" className="runestone-grain pointer-events-none absolute inset-0 opacity-40" />
+              ) : null}
+
+              <div className="relative z-10 space-y-3">
                 <div className="flex items-center justify-between gap-2">
                   {isLead ? (
-                    <ThreatPlateEmblem index={idx} masked={masked} />
+                    <ThreatPlateEmblem index={idx} masked={masked} active={active} />
                   ) : (
-                    <div className="h-9 w-9 shrink-0">
-                      <SigilCircuitSvg
-                        seed={idx * 7919 + 313}
-                        school={keeperSchool}
-                        role="core"
-                        dependencyCount={2}
-                        dependentCount={idx + 2}
-                        name={keeper.name}
-                        simplified
-                        desaturated={masked}
-                        showParticles={false}
-                        className="h-9 w-9"
-                      />
-                    </div>
+                    <RunestoneKeeperEmblem
+                      index={idx}
+                      school={keeperSchool}
+                      masked={masked}
+                      active={active}
+                    />
                   )}
 
                   <div className="text-right font-mono text-[10px]">
@@ -156,12 +253,19 @@ export function KeeperBestiarySection({ mode, showSpoilers, onToggleSpoilers }: 
                     <p>Unlock above to reveal Acts II–III endgame Keeper intel.</p>
                   </div>
                 ) : (
-                  <p className="text-xs leading-relaxed text-muted">{keeper.lore}</p>
+                  <p className={cn("text-xs leading-relaxed text-muted", !isLead && "font-ley-display text-[13.5px] not-italic")}>
+                    {keeper.lore}
+                  </p>
                 )}
               </div>
 
-              <div className="mt-4 border-t border-rule/80 pt-2.5 font-mono text-[10px] text-muted">
+              <div className="relative z-10 mt-4 border-t border-rule/80 pt-2.5 font-mono text-[10px] text-muted">
                 <div className="truncate text-foreground/85">{keeper.realm}</div>
+                {active && !masked ? (
+                  <div className="mt-1.5 border-t border-dashed border-accent-border/50 pt-1.5 text-accent-text">
+                    {isLead ? `GATE // ${keeper.tier}` : `SEAL // ${keeperSchool} Focus`}
+                  </div>
+                ) : null}
               </div>
             </article>
           );

@@ -5,7 +5,7 @@ import { parseDependencyEdges } from "../src/lib/dependencies.ts";
 import type { CatalogPayload, EnrichedMod } from "../src/lib/types.ts";
 
 type ModRole = "core" | "library" | "addon" | "client";
-type LeylineSchool = "Arcana" | "Craft" | "Realms" | "Relics" | "Wild";
+type LeylineSchool = "Arcana" | "Craft" | "Realms" | "Relics" | "Wild" | "Lore";
 
 export type GeneratedModMetaEntry = {
   index: number;
@@ -226,25 +226,10 @@ function main() {
 
     let school: LeylineSchool = initialSchool.get(mod.file)!;
     if (role === "library") {
-      const counts = new Map<LeylineSchool, number>();
-      for (const depFile of dependents) {
-        const depSchool = initialSchool.get(depFile);
-        if (depSchool && preliminaryRole.get(depFile) !== "library") {
-          counts.set(depSchool, (counts.get(depSchool) ?? 0) + 1);
-        }
-      }
-      let bestSchool: LeylineSchool = "Arcana";
-      let bestCount = 0;
-      for (const [candidate, count] of counts.entries()) {
-        if (candidate === "Wild") continue;
-        if (count > bestCount) {
-          bestCount = count;
-          bestSchool = candidate;
-        }
-      }
-      school = bestSchool;
+      school = "Lore";
     } else if (role === "addon" && parent && ["libraries", "info", "client"].includes(mod.category)) {
-      school = initialSchool.get(parent) ?? school;
+      const parentSchool = initialSchool.get(parent);
+      school = parentSchool ?? school;
     }
 
     orderedEntries.push([
@@ -270,7 +255,7 @@ function main() {
     "// Run `cd site && bun run gen:mod-meta` after catalog updates. Never edit manually.",
     "",
     'export type GeneratedModRole = "core" | "library" | "addon" | "client";',
-    'export type GeneratedLeylineSchool = "Arcana" | "Craft" | "Realms" | "Relics" | "Wild";',
+    'export type GeneratedLeylineSchool = "Arcana" | "Craft" | "Realms" | "Relics" | "Wild" | "Lore";',
     "",
     "export type GeneratedModMeta = {",
     "  index: number;",

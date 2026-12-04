@@ -6,7 +6,7 @@ import { ArrowUpRight } from "lucide-react";
 import { useEffect, useRef, useState } from "react";
 
 import { MediaSlotFrame } from "@/components/home/MediaSlotFrame";
-import { SigilCircuitSvg } from "@/components/SigilCircuitSvg";
+import { RunestoneConduitSvg } from "@/components/RunestoneConduitSvg";
 import { Button } from "@/components/ui/button";
 import type { ModeCopy } from "@/content/modes";
 import { PILLARS } from "@/content/packStory";
@@ -35,21 +35,24 @@ function LeylineChapterSigil({ pillar, mods }: { pillar: PackPillar; mods: Enric
     seed = (seed * 33 + pillar.id.charCodeAt(i)) >>> 0;
   }
   return (
-    <div className="flex items-center justify-center rounded-xl border border-rule/80 bg-background/55 py-5">
-      <div className="relative h-40 w-40">
-        <SigilCircuitSvg
+    <div className="runestone-slab relative flex items-center justify-center overflow-hidden rounded-xl border p-4">
+      <div aria-hidden="true" className="runestone-grain pointer-events-none absolute inset-0 opacity-50" />
+      <div className="relative z-10 w-full max-w-[240px]">
+        <RunestoneConduitSvg
           seed={seed}
           school={school}
           role="core"
           dependencyCount={3}
           dependentCount={Math.max(4, mods.length * 3)}
-          name={pillar.leylineTitle}
-          showParticles={false}
-          className="h-full w-full"
+          active
+          reducedMotion
+          className="h-28 w-full"
+          iconSlot={
+            <span className="font-ley-display text-lg font-semibold text-accent-text">
+              {pillar.indexLeyline}
+            </span>
+          }
         />
-        <span className="pointer-events-none absolute inset-0 flex items-center justify-center font-ley-display text-2xl font-semibold italic text-accent-text">
-          {pillar.indexLeyline}
-        </span>
       </div>
     </div>
   );

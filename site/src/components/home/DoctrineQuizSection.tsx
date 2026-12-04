@@ -5,7 +5,7 @@ import { ArrowRight, RotateCcw, Sparkles, Stamp, Wrench } from "lucide-react";
 import { useState } from "react";
 
 import { ModIcon } from "@/components/ModIcon";
-import { SigilCircuitSvg } from "@/components/SigilCircuitSvg";
+import { RunestoneConduitSvg } from "@/components/RunestoneConduitSvg";
 import { DOCTRINE_QUIZ, QUIZ_RECOMMENDATIONS } from "@/content/packWorld";
 import { displayName } from "@/lib/format";
 import { useReducedMotionPreference, type DualityMode } from "@/lib/preferences";
@@ -195,43 +195,50 @@ export function DoctrineQuizSection({ mode, modsByFile, onApplyDoctrine }: Props
                             className="arcana-flip-inner h-full w-full"
                             data-flipped={faceUp ? "true" : "false"}
                           >
-                            {/* FACE DOWN BACK */}
-                            <div className="arcana-face flex h-full w-full flex-col items-center justify-between rounded-xl border border-accent-border/55 bg-surface p-3 text-center shadow-sm transition-colors hover:border-accent">
-                              <span className="font-mono text-[10px] uppercase tracking-widest text-accent-text">
+                            {/* FACE DOWN RUNESTONE TABLET */}
+                            <div className="arcana-face runestone-slab relative flex h-full w-full flex-col items-center justify-between overflow-hidden rounded-xl border p-3 text-center transition-colors hover:border-accent">
+                              <div aria-hidden="true" className="runestone-grain pointer-events-none absolute inset-0 opacity-45" />
+                              <span className="relative z-10 font-mono text-[10px] uppercase tracking-widest text-accent-text">
                                 Draw {["I", "II", "III"][qIdx]} · {oIdx === 0 ? "α" : "ω"}
                               </span>
-                              <div className="h-24 w-24">
-                                <SigilCircuitSvg
+                              <div className="relative z-10 w-full">
+                                <RunestoneConduitSvg
                                   seed={qIdx * 101 + oIdx * 43 + 17}
                                   school={school}
                                   role="addon"
                                   dependencyCount={2}
                                   dependentCount={3}
-                                  name={copy.title}
-                                  showParticles={false}
-                                  className="h-full w-full"
+                                  active={selected}
+                                  reducedMotion={reducedMotion}
+                                  className="h-24 w-full"
+                                  iconSlot={
+                                    <span className="font-sga text-xs text-accent-text">
+                                      {oIdx === 0 ? "I" : "V"}
+                                    </span>
+                                  }
                                 />
                               </div>
-                              <span className="font-ley-display text-xs italic text-muted">
+                              <span className="relative z-10 font-ley-display text-xs font-medium not-italic text-muted">
                                 {copy.title}
                               </span>
                             </div>
 
                             {/* REVEALED FRONT */}
-                            <div className="arcana-face-back absolute inset-0 flex h-full w-full flex-col justify-between rounded-xl border-2 border-accent bg-accent-soft/85 p-3 text-left shadow-md">
-                              <div className="flex items-center justify-between font-mono text-[10px] text-accent-text">
+                            <div className="arcana-face-back runestone-slab absolute inset-0 flex h-full w-full flex-col justify-between overflow-hidden rounded-xl border-2 border-accent p-3 text-left shadow-md">
+                              <div aria-hidden="true" className="runestone-grain pointer-events-none absolute inset-0 opacity-35" />
+                              <div className="relative z-10 flex items-center justify-between font-mono text-[10px] text-accent-text">
                                 <span>{school}</span>
-                                <span>CHOSEN ✦</span>
+                                <span>ATTUNED ✦</span>
                               </div>
-                              <div>
+                              <div className="relative z-10">
                                 <p className="font-ley-display text-base font-semibold leading-tight text-foreground">
                                   {copy.title}
                                 </p>
-                                <p className="mt-1.5 text-[11px] leading-snug text-muted">
+                                <p className="mt-1.5 font-ley-display text-[12px] not-italic leading-snug text-muted">
                                   {copy.detail}
                                 </p>
                               </div>
-                              <span className="font-mono text-[9px] uppercase tracking-wider text-accent-text">
+                              <span className="relative z-10 font-mono text-[9px] uppercase tracking-wider text-accent-text">
                                 {choiceMode === "lead" ? "Path of Iron" : "Path of Ley"}
                               </span>
                             </div>

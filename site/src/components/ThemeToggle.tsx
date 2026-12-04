@@ -24,6 +24,7 @@ import { getModeContent } from "@/content/modes";
 import { openReleaseTimeline, triggerEasterEgg } from "@/lib/easterEggs";
 import { prefetchModeFonts } from "@/lib/fontLoader";
 import { switchModeWithTransition } from "@/lib/modeTransition";
+import { prefetchCardModule } from "@/components/ModCard";
 import {
   useModePreference,
   useReducedMotionPreference,
@@ -231,8 +232,14 @@ export function ThemeToggle({
         <button
           ref={leadBtnRef}
           type="button"
-          onMouseEnter={() => prefetchModeFonts("lead")}
-          onFocus={() => prefetchModeFonts("lead")}
+          onMouseEnter={() => {
+            prefetchModeFonts("lead");
+            prefetchCardModule("lead");
+          }}
+          onFocus={() => {
+            prefetchModeFonts("lead");
+            prefetchCardModule("lead");
+          }}
           onClick={() => handleModeButtonClick("lead", leadBtnRef.current)}
           aria-pressed={mode === "lead"}
           title="Lead Doctrine — industrial blueprint & ballistics"
@@ -249,8 +256,14 @@ export function ThemeToggle({
         <button
           ref={leyBtnRef}
           type="button"
-          onMouseEnter={() => prefetchModeFonts("leyline")}
-          onFocus={() => prefetchModeFonts("leyline")}
+          onMouseEnter={() => {
+            prefetchModeFonts("leyline");
+            prefetchCardModule("leyline");
+          }}
+          onFocus={() => {
+            prefetchModeFonts("leyline");
+            prefetchCardModule("leyline");
+          }}
           onClick={() => handleModeButtonClick("leyline", leyBtnRef.current)}
           aria-pressed={mode === "leyline"}
           title="Leyline Codex — grimoire & astral star chart"
