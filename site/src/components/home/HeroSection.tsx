@@ -5,12 +5,13 @@ import { Compass, Download, Film, Layers, MessageSquare, Play, Server, X } from 
 import { useEffect, useRef, useState } from "react";
 
 import { AnimatedCounter } from "@/components/AnimatedCounter";
+import { LoadRevealOverlay } from "@/components/LoadRevealOverlay";
 import { MediaSlotFrame } from "@/components/home/MediaSlotFrame";
 import { Button } from "@/components/ui/button";
 import type { ModeCopy } from "@/content/modes";
 import { CAMPAIGN_METRICS } from "@/content/packStory";
+import { playModeLoadReveal } from "@/lib/loadReveal";
 import { HERO_MEDIA_SLOTS, type AvailableMediaMap } from "@/lib/mediaSlots";
-import { runHeroIntro } from "@/lib/motionPresets";
 import type { DualityMode } from "@/lib/preferences";
 import type { PackInfo } from "@/lib/types";
 import { cn } from "@/lib/utils";
@@ -33,6 +34,7 @@ export function HeroSection({
   reducedMotion,
 }: Props) {
   const sectionRef = useRef<HTMLElement>(null);
+  const revealOverlayRef = useRef<HTMLDivElement>(null);
   const [trailerSlotOpen, setTrailerSlotOpen] = useState(false);
   const isLead = mode === "lead";
 
@@ -46,7 +48,32 @@ export function HeroSection({
   useEffect(() => {
     const el = sectionRef.current;
     if (!el) return;
-    return runHeroIntro(el, mode, reducedMotion);
+    let seen = false;
+    try {
+      seen = sessionStorage.getItem("ll-load-reveal-seen") === "1";
+      sessionStorage.setItem("ll-load-reveal-seen", "1");
+    } catch {
+      // Ignore storage errors.
+    }
+    if (seen) return;
+
+    const ctrl = playModeLoadReveal(el, revealOverlayRef.current, mode, {
+      reducedMotion,
+    });
+
+    const skip = () => ctrl.skip();
+    window.addEventListener("pointerdown", skip, { once: true, passive: true });
+    window.addEventListener("keydown", skip, { once: true });
+    window.addEventListener("wheel", skip, { once: true, passive: true });
+    window.addEventListener("touchmove", skip, { once: true, passive: true });
+
+    return () => {
+      window.removeEventListener("pointerdown", skip);
+      window.removeEventListener("keydown", skip);
+      window.removeEventListener("wheel", skip);
+      window.removeEventListener("touchmove", skip);
+      ctrl.dispose();
+    };
   }, [mode, reducedMotion]);
 
   return (
@@ -60,6 +87,7 @@ export function HeroSection({
           : "px-1 py-6 sm:px-4 sm:py-10 lg:px-8",
       )}
     >
+      <LoadRevealOverlay overlayRef={revealOverlayRef} mode={mode} />
       {/* Mode-specific background frame ornament */}
       {isLead ? (
         <>
@@ -160,7 +188,7 @@ export function HeroSection({
                 : "border-t border-rule/80 px-0 pt-5",
             )}
           >
-            <div className="min-w-0">
+            <div data-hero-stat className="min-w-0">
               <dd
                 className={cn(
                   "mode-display text-[clamp(1.85rem,3vw,2.65rem)] leading-none tabular-nums text-foreground",
@@ -173,7 +201,7 @@ export function HeroSection({
                 {isLead ? "INSTALLED MODS // JAR" : "Bound Tomes & Mods"}
               </dt>
             </div>
-            <div className="min-w-0">
+            <div data-hero-stat className="min-w-0">
               <dd
                 className={cn(
                   "mode-display text-[clamp(1.85rem,3vw,2.65rem)] leading-none tabular-nums text-foreground",
@@ -186,7 +214,7 @@ export function HeroSection({
                 {isLead ? "DUAL DOCTRINES // PATHS" : "Paths · Lead & Leyline"}
               </dt>
             </div>
-            <div className="min-w-0">
+            <div data-hero-stat className="min-w-0">
               <dd
                 className={cn(
                   "mode-display text-[clamp(1.85rem,3vw,2.65rem)] leading-none tabular-nums text-foreground",
@@ -199,7 +227,7 @@ export function HeroSection({
                 {isLead ? "FTB QUEST CHAPTERS" : "Chronicle Chapters"}
               </dt>
             </div>
-            <div className="min-w-0">
+            <div data-hero-stat className="min-w-0">
               <dd
                 className={cn(
                   "mode-display text-[clamp(1.85rem,3vw,2.65rem)] leading-none tabular-nums text-foreground",
@@ -216,7 +244,7 @@ export function HeroSection({
 
           {/* Primary CTAs with explicit plain-language sub-labels (readable within 2 seconds) */}
           <div data-hero-intro className="mt-6 grid grid-cols-1 gap-2.5 sm:grid-cols-2">
-            <Button asChild size="default" className="h-auto min-h-[50px] justify-start px-3.5 py-2 text-left">
+            <Button data-hero-cta asChild size="default" className="h-auto min-h-[50px] justify-start px-3.5 py-2 text-left">
               <a href="#getting-started" className="flex w-full items-center gap-3">
                 <Download className="h-4 w-4 shrink-0" aria-hidden="true" />
                 <span className="min-w-0">
@@ -226,7 +254,7 @@ export function HeroSection({
               </a>
             </Button>
 
-            <Button asChild variant="secondary" size="default" className="h-auto min-h-[50px] justify-start px-3.5 py-2 text-left">
+            <Button data-hero-cta asChild variant="secondary" size="default" className="h-auto min-h-[50px] justify-start px-3.5 py-2 text-left">
               <Link href="/mods" className="flex w-full items-center gap-3">
                 <Layers className="h-4 w-4 shrink-0" aria-hidden="true" />
                 <span className="min-w-0">
@@ -236,7 +264,7 @@ export function HeroSection({
               </Link>
             </Button>
 
-            <Button asChild variant="outline" size="default" className="h-auto min-h-[48px] justify-start px-3.5 py-2 text-left">
+            <Button data-hero-cta asChild variant="outline" size="default" className="h-auto min-h-[48px] justify-start px-3.5 py-2 text-left">
               <a href="#server-info" className="flex w-full items-center gap-3">
                 <Server className="h-4 w-4 shrink-0 text-accent-text" aria-hidden="true" />
                 <span className="min-w-0">
@@ -246,7 +274,7 @@ export function HeroSection({
               </a>
             </Button>
 
-            <Button asChild variant="outline" size="default" className="h-auto min-h-[48px] justify-start px-3.5 py-2 text-left">
+            <Button data-hero-cta asChild variant="outline" size="default" className="h-auto min-h-[48px] justify-start px-3.5 py-2 text-left">
               <a href="#server-info" className="flex w-full items-center gap-3">
                 <MessageSquare className="h-4 w-4 shrink-0 text-accent-text" aria-hidden="true" />
                 <span className="min-w-0">
