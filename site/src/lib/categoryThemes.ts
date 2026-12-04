@@ -1,3 +1,5 @@
+import { MODE_CONTENT } from "@/content/modes";
+
 export type ParticlePreset =
   | "nether-embers"
   | "end-particles"
@@ -200,21 +202,26 @@ export function getCategoryTheme(
   slug: string,
   mode: "lead" | "leyline" = "lead",
 ): CategoryTheme {
+  const modeSubtitles = MODE_CONTENT[mode]?.categorySubtitles ?? MODE_CONTENT.lead.categorySubtitles;
   if (slug && PRESET_MAP[slug]) {
-    return PRESET_MAP[slug]!;
+    const base = PRESET_MAP[slug]!;
+    return {
+      ...base,
+      label: modeSubtitles[slug] ?? base.label,
+    };
   }
   return mode === "leyline"
     ? {
         preset: "archive-motes",
-        label: "Leyline Motes",
-        accent: "#7c5cff",
-        secondary: "#22d3ee",
+        label: modeSubtitles[""] ?? "Astral Concordance",
+        accent: "#a685ff",
+        secondary: "#4fdcc7",
       }
     : {
         preset: "archive-motes",
-        label: "Brass Filings",
-        accent: "#a87b1e",
-        secondary: "#007190",
+        label: modeSubtitles[""] ?? "Full Manifest Spec",
+        accent: "#d6a642",
+        secondary: "#5ec2a6",
       };
 }
 

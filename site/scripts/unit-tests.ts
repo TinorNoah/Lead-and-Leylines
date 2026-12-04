@@ -9,6 +9,9 @@ import {
   modrinthRequestUrls,
   toCurseForgeModIds,
 } from "../src/lib/chunks.ts";
+import { CURATED_MOD_DESCRIPTIONS } from "../src/content/modDescriptions.ts";
+import { MODE_CONTENT } from "../src/content/modes.ts";
+import { CAMPAIGN_METRICS, PILLARS, PROGRESSION_STAGES } from "../src/content/packStory.ts";
 import { getCategoryTheme, getGraphNodeHex } from "../src/lib/categoryThemes.ts";
 import { computeLeylineGraph, getDependencyChain, parseDependencyEdges } from "../src/lib/dependencies.ts";
 import { displayName } from "../src/lib/format.ts";
@@ -317,6 +320,26 @@ function testCategoryThemes() {
     assert.ok(darkL >= 0.54 && darkL <= 0.74, `unexpected dark lightness ${darkL} for ${slug}`);
     assert.ok(lightL >= 0.28 && lightL <= 0.5, `unexpected light lightness ${lightL} for ${slug}`);
   }
+
+  // Distinct subtitles per mode across all 30 categories and zero mode-copy leakage.
+  const leadSubs = MODE_CONTENT.lead.categorySubtitles;
+  const leySubs = MODE_CONTENT.leyline.categorySubtitles;
+  assert.equal(Object.keys(leadSubs).length, 31);
+  assert.equal(Object.keys(leySubs).length, 31);
+  for (const slug of Object.keys(leadSubs)) {
+    assert.notEqual(leadSubs[slug], leySubs[slug], `subtitle must differ for ${slug}`);
+    assert.ok(!/leyline|grimoire/i.test(leadSubs[slug]!), `leaked leyline copy in Lead subtitle: ${leadSubs[slug]}`);
+    assert.ok(!/brass|ordnance|blueprint/i.test(leySubs[slug]!), `leaked lead copy in Leyline subtitle: ${leySubs[slug]}`);
+  }
+  assert.notEqual(MODE_CONTENT.lead.modsPage.drawerConnectionsTitle, MODE_CONTENT.leyline.modsPage.drawerConnectionsTitle);
+  assert.ok(!/leyline/i.test(MODE_CONTENT.lead.modsPage.drawerConnectionsTitle));
+
+  // Verify >= 40 curated player-facing descriptions & complete pack story sections.
+  assert.ok(Object.keys(CURATED_MOD_DESCRIPTIONS).length >= 50);
+  assert.equal(CAMPAIGN_METRICS.chapters, 20);
+  assert.equal(CAMPAIGN_METRICS.quests, 177);
+  assert.equal(PILLARS.length, 6);
+  assert.equal(PROGRESSION_STAGES.length, 4);
 }
 
 function testDependencyGraph() {
