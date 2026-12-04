@@ -5,8 +5,10 @@ import { Check, Sparkles, Wrench } from "lucide-react";
 import { useRef } from "react";
 
 import { ModIcon } from "@/components/ModIcon";
+import { MediaSlotFrame } from "@/components/home/MediaSlotFrame";
 import type { ModeCopy } from "@/content/modes";
 import { displayName } from "@/lib/format";
+import { HERO_MEDIA_SLOTS, type AvailableMediaMap } from "@/lib/mediaSlots";
 import { switchModeWithTransition } from "@/lib/modeTransition";
 import type { DualityMode } from "@/lib/preferences";
 import type { EnrichedMod } from "@/lib/types";
@@ -20,6 +22,7 @@ type Props = {
   modsByFile: Map<string, EnrichedMod>;
   leadFeaturedFiles: string[];
   leylineFeaturedFiles: string[];
+  availableMedia: AvailableMediaMap;
 };
 
 export function TwoPathsSection({
@@ -30,6 +33,7 @@ export function TwoPathsSection({
   modsByFile,
   leadFeaturedFiles,
   leylineFeaturedFiles,
+  availableMedia,
 }: Props) {
   const leadCardRef = useRef<HTMLButtonElement>(null);
   const leyCardRef = useRef<HTMLButtonElement>(null);
@@ -40,8 +44,8 @@ export function TwoPathsSection({
       ref: leadCardRef,
       icon: Wrench,
       sealSrc: "/assets/seal-lead.svg",
-      bannerSrc: "/screens/hero-lead.jpg",
-      bannerAlt: "Industrial brass foundry and rifle workbench scene representing the Lead doctrine",
+      bannerSrc: HERO_MEDIA_SLOTS.lead,
+      bannerAlt: "Lead engineering doctrine preview featuring Create, Mekanism, AE2, and TaCZ systems",
       title: "Lead — Brass, Steel & Ballistics",
       eyebrow: "DOCTRINE A // FIELD SERVICE MANUAL",
       summary:
@@ -54,8 +58,8 @@ export function TwoPathsSection({
       ref: leyCardRef,
       icon: Sparkles,
       sealSrc: "/assets/seal-leyline.svg",
-      bannerSrc: "/screens/hero-leyline.jpg",
-      bannerAlt: "Aurora-lit shattered observatory and glowing arcane pedestal representing the Leylines codex",
+      bannerSrc: HERO_MEDIA_SLOTS.leyline,
+      bannerAlt: "Leylines arcane codex preview featuring Ars Nouveau, Iron's Spells, Apotheosis, and Twilight Forest",
       title: "Leylines — Arcana, Realms & Relics",
       eyebrow: "Chapter B · Illuminated Grimoire",
       summary:
@@ -101,45 +105,42 @@ export function TwoPathsSection({
               )}
             >
               <div>
-                {/* Visual doctrine banner + bespoke SVG seal */}
-                <div className="relative aspect-[21/9] w-full overflow-hidden border-b border-rule bg-background">
-                  <Image
+                {/* Mode banner frame + bespoke SVG seal */}
+                <div className="relative border-b border-rule p-3 pb-0">
+                  <MediaSlotFrame
                     src={card.bannerSrc}
                     alt={card.bannerAlt}
-                    fill
-                    sizes="(max-width: 1024px) 100vw, 48vw"
-                    className="object-cover transition-transform duration-500 group-hover:scale-[1.03]"
-                  />
-                  <div
-                    aria-hidden
-                    className="absolute inset-0 bg-gradient-to-t from-black/75 via-black/25 to-black/15"
-                  />
-                  <div className="absolute bottom-3 left-4 right-4 flex items-center justify-between gap-3">
-                    <span className="inline-flex items-center gap-2 font-mono text-xs text-white/90">
+                    hasAsset={Boolean(availableMedia[card.bannerSrc])}
+                    mode={card.key}
+                    label={card.eyebrow}
+                    maxHeightClass="max-h-[168px]"
+                    sizes="(max-width: 1024px) 100vw, 46vw"
+                    compact
+                  >
+                    <div className="absolute bottom-2.5 right-2.5 z-20 flex items-center gap-2">
                       <Image
                         src={card.sealSrc}
                         alt=""
                         aria-hidden="true"
-                        width={32}
-                        height={32}
-                        className="h-8 w-8 shrink-0 drop-shadow"
+                        width={28}
+                        height={28}
+                        className="h-7 w-7 shrink-0 drop-shadow"
                       />
-                      <span>{card.eyebrow}</span>
-                    </span>
-                    <span
-                      className={cn(
-                        "mode-badge inline-flex items-center gap-1 px-2.5 py-0.5 font-mono text-xs",
-                        active
-                          ? "bg-accent font-semibold text-accent-contrast"
-                          : "border border-white/25 bg-black/65 text-white backdrop-blur-xs",
-                      )}
-                    >
-                      {active ? <Check className="h-3 w-3" /> : <Icon className="h-3 w-3" />}
-                      <span>
-                        {active ? "Active Lens" : `Switch to ${card.key === "lead" ? "Lead" : "Leyline"}`}
+                      <span
+                        className={cn(
+                          "mode-badge inline-flex items-center gap-1 px-2.5 py-0.5 font-mono text-xs",
+                          active
+                            ? "bg-accent font-semibold text-accent-contrast"
+                            : "border border-rule-strong bg-surface/95 text-foreground backdrop-blur-xs",
+                        )}
+                      >
+                        {active ? <Check className="h-3 w-3" /> : <Icon className="h-3 w-3" />}
+                        <span>
+                          {active ? "Active Lens" : `Switch to ${card.key === "lead" ? "Lead" : "Leyline"}`}
+                        </span>
                       </span>
-                    </span>
-                  </div>
+                    </div>
+                  </MediaSlotFrame>
                 </div>
 
                 <div className="p-5 sm:p-6">

@@ -15,6 +15,7 @@ import { TwoPathsSection } from "@/components/home/TwoPathsSection";
 import { WhatsNewSection } from "@/components/home/WhatsNewSection";
 import { MODE_CONTENT, getModeContent } from "@/content/modes";
 import { computeLeylineGraph } from "@/lib/dependencies";
+import type { AvailableMediaMap } from "@/lib/mediaSlots";
 import { useModePreference, useReducedMotionPreference } from "@/lib/preferences";
 import type { EnrichedMod, PackInfo, ReleaseInfo } from "@/lib/types";
 import { cn } from "@/lib/utils";
@@ -34,9 +35,10 @@ type Props = {
   mods: EnrichedMod[];
   official: ReleaseInfo | null;
   prerelease: ReleaseInfo | null;
+  availableMedia: AvailableMediaMap;
 };
 
-export function HomeShowcase({ pack, mods, official, prerelease }: Props) {
+export function HomeShowcase({ pack, mods, official, prerelease, availableMedia }: Props) {
   const router = useRouter();
   const [mode, setMode] = useModePreference();
   const [, , reducedMotion] = useReducedMotionPreference();
@@ -64,7 +66,13 @@ export function HomeShowcase({ pack, mods, official, prerelease }: Props) {
           mode === "lead" ? "gap-14 sm:gap-16" : "gap-16 sm:gap-20",
         )}
       >
-        <HeroSection mode={mode} copy={copy.home.hero} pack={pack} modCount={mods.length} />
+        <HeroSection
+          mode={mode}
+          copy={copy.home.hero}
+          pack={pack}
+          modCount={mods.length}
+          availableMedia={availableMedia}
+        />
 
         <TwoPathsSection
           mode={mode}
@@ -74,9 +82,16 @@ export function HomeShowcase({ pack, mods, official, prerelease }: Props) {
           modsByFile={modsByFile}
           leadFeaturedFiles={MODE_CONTENT.lead.modsPage.featuredModFiles}
           leylineFeaturedFiles={MODE_CONTENT.leyline.modsPage.featuredModFiles}
+          availableMedia={availableMedia}
         />
 
-        <PillarsSection mode={mode} copy={copy.home.pillars} modsByFile={modsByFile} />
+        <PillarsSection
+          mode={mode}
+          copy={copy.home.pillars}
+          modsByFile={modsByFile}
+          availableMedia={availableMedia}
+          reducedMotion={reducedMotion}
+        />
 
         <ProgressionSection mode={mode} copy={copy.home.progression} />
 

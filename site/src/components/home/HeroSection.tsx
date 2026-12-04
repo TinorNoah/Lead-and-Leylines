@@ -1,14 +1,15 @@
 "use client";
 
-import Image from "next/image";
 import Link from "next/link";
-import { ArrowRight, Compass, Download, Film, MessageSquare, Server, X } from "lucide-react";
+import { ArrowRight, Compass, Download, Film, MessageSquare, Play, Server, X } from "lucide-react";
 import { useState } from "react";
 
 import { EnchantedText } from "@/components/EnchantedText";
+import { MediaSlotFrame } from "@/components/home/MediaSlotFrame";
 import { Button } from "@/components/ui/button";
 import type { ModeCopy } from "@/content/modes";
 import { CAMPAIGN_METRICS } from "@/content/packStory";
+import { HERO_MEDIA_SLOTS, type AvailableMediaMap } from "@/lib/mediaSlots";
 import type { DualityMode } from "@/lib/preferences";
 import type { PackInfo } from "@/lib/types";
 import { cn } from "@/lib/utils";
@@ -18,22 +19,18 @@ type Props = {
   copy: ModeCopy["home"]["hero"];
   pack: PackInfo;
   modCount: number;
+  availableMedia: AvailableMediaMap;
 };
 
-export function HeroSection({ mode, copy, pack, modCount }: Props) {
+export function HeroSection({ mode, copy, pack, modCount, availableMedia }: Props) {
   const [trailerSlotOpen, setTrailerSlotOpen] = useState(false);
-  const [showBastionKeyArt, setShowBastionKeyArt] = useState(false);
   const isLead = mode === "lead";
-  const heroSrc = showBastionKeyArt
-    ? "/screens/hero-keyart.jpg"
-    : isLead
-      ? "/screens/hero-lead.jpg"
-      : "/screens/hero-leyline.jpg";
-  const heroAlt = showBastionKeyArt
-    ? "Lead & Leylines Bastion Zero key artwork showing modern rifles beside ruined arcane arches under an aurora sky"
-    : isLead
-      ? "Fortified industrial foundry bunker with interlocking brass cogwheels, copper pipes, molten blast furnace, and a rifle workbench"
-      : "Shattered gothic stone observatory and glowing rune causeway beneath an aurora-teal and starlit indigo sky";
+  // Real in-game capture drop-in slots: /public/screens/hero-lead.webp & /public/screens/hero-leyline.webp
+  const heroSrc = isLead ? HERO_MEDIA_SLOTS.lead : HERO_MEDIA_SLOTS.leyline;
+  const heroHasAsset = Boolean(availableMedia[heroSrc]);
+  const heroAlt = isLead
+    ? "In-game Lead & Leylines bastion industrial capture featuring rotary factories, machinery, and firearms"
+    : "In-game Lead & Leylines arcane citadel vista beneath auroras and starlit fracture sky";
 
   return (
     <section
@@ -169,73 +166,52 @@ export function HeroSection({ mode, copy, pack, modCount }: Props) {
           </div>
         </div>
 
-        {/* Media / Trailer / Official Pack Painting Frame */}
+        {/* Media / Real In-Game Capture & Trailer Poster Slot */}
         <div className={cn("space-y-2.5", !isLead && "lg:order-2")}>
-          <div
-            className={cn(
-              "mode-card relative aspect-[16/9] overflow-hidden border border-rule-strong bg-background",
-            )}
+          <MediaSlotFrame
+            src={heroSrc}
+            alt={heroAlt}
+            hasAsset={heroHasAsset}
+            mode={mode}
+            label={isLead ? "CAPTURE // BASTION-01" : "Plate I · Bastion Vista"}
+            caption={
+              isLead
+                ? "Industrial Bastion capture ready for hero-lead.webp drop-in."
+                : "Arcane convergence horizon capture ready for hero-leyline.webp drop-in."
+            }
+            maxHeightClass="max-h-[340px]"
+            sizes="(max-width: 1024px) 100vw, 48vw"
+            priority
           >
-            <Image
-              src={heroSrc}
-              alt={heroAlt}
-              fill
-              priority
-              sizes="(max-width: 1024px) 100vw, 48vw"
-              className="object-cover transition-opacity duration-300"
-            />
-            <div
-              aria-hidden
-              className={cn(
-                "absolute inset-0",
-                isLead
-                  ? "bg-gradient-to-tr from-black/55 via-transparent to-black/20"
-                  : "bg-gradient-to-t from-[#0c0b18]/70 via-transparent to-[#4fdcc7]/10",
-              )}
-            />
-
-            {/* Top frame metadata strip */}
-            <div className="absolute left-3 right-3 top-3 flex items-center justify-between gap-2">
-              <span className="mode-badge border border-white/20 bg-black/70 px-2.5 py-0.5 font-mono text-xs text-white backdrop-blur-xs">
-                {isLead ? "ARCHIVE CAPTURE // BASTION-01" : "Illuminated Plate · Bastion Causeway"}
-              </span>
+            {/* Top frame trailer trigger */}
+            <div className="absolute right-3 top-3 z-20 flex items-center gap-2">
               <button
                 type="button"
                 onClick={() => setTrailerSlotOpen((prev) => !prev)}
-                className="mode-control inline-flex cursor-pointer items-center gap-1.5 border border-accent-border bg-black/75 px-2.5 py-1 font-mono text-xs text-white transition-colors hover:bg-black/90 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent"
+                className="mode-control inline-flex cursor-pointer items-center gap-1.5 border border-accent-border bg-surface/95 px-2.5 py-1 font-mono text-xs text-foreground shadow-sm transition-colors hover:border-accent hover:text-accent-text focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent"
               >
                 {trailerSlotOpen ? <X className="h-3.5 w-3.5" /> : <Film className="h-3.5 w-3.5 text-accent-text" />}
-                <span>{trailerSlotOpen ? "Close Slot" : copy.trailerLabel}</span>
+                <span>{trailerSlotOpen ? "Close Trailer" : copy.trailerLabel}</span>
               </button>
             </div>
 
             {trailerSlotOpen ? (
-              <div className="absolute inset-0 z-10 flex flex-col items-center justify-center bg-black/85 p-6 text-center text-white backdrop-blur-xs">
-                <Film className="h-8 w-8 text-accent-text" />
-                <p className="mt-3 font-display text-xl text-white">
-                  Gameplay Trailer Slot [TODO]
+              <div className="absolute inset-0 z-10 flex flex-col items-center justify-center bg-background/95 p-6 text-center backdrop-blur-xs">
+                <div className="mode-control flex h-12 w-12 items-center justify-center border border-accent-border bg-accent-soft text-accent-text">
+                  <Play className="h-5 w-5 fill-current" aria-hidden="true" />
+                </div>
+                <p className="mt-3 font-display text-xl text-foreground">
+                  Gameplay Trailer · Coming Soon
                 </p>
-                <p className="mt-1.5 max-w-sm text-sm text-zinc-300">
-                  No trailer video file is checked into the repository yet. Drop a hosted YouTube embed or `/public/screens/trailer.mp4` here once recorded.
+                {/* Drop /public/screens/trailer.mp4 or configure YouTube embed URL here once recorded */}
+                <p className="mt-1.5 max-w-sm text-sm text-muted">
+                  Campaign footage is in production. A hosted gameplay reel will attach to this poster frame before launch.
                 </p>
               </div>
             ) : null}
-          </div>
+          </MediaSlotFrame>
 
-          <div className="flex flex-wrap items-center justify-between gap-2">
-            <p className="font-mono text-xs text-muted">{copy.mediaCaption}</p>
-            <button
-              type="button"
-              onClick={() => setShowBastionKeyArt((prev) => !prev)}
-              className="mode-badge cursor-pointer border border-rule bg-background px-2.5 py-0.5 font-mono text-xs text-muted transition-colors hover:border-accent-border hover:text-foreground"
-            >
-              {showBastionKeyArt
-                ? isLead
-                  ? "Show Foundry Plate"
-                  : "Show Observatory Plate"
-                : "Show Bastion Painting"}
-            </button>
-          </div>
+          <p className="font-mono text-xs text-muted">{copy.mediaCaption}</p>
         </div>
       </div>
     </section>

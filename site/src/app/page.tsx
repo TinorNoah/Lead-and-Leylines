@@ -5,6 +5,7 @@ import { HomeShowcase } from "@/components/home/HomeShowcase";
 import { SiteFooter } from "@/components/SiteFooter";
 import { SiteHeader } from "@/components/SiteHeader";
 import { getReleaseSnapshot } from "@/lib/catalog";
+import { detectAvailableMediaSlots } from "@/lib/mediaSlots.server";
 
 export const revalidate = 600;
 
@@ -15,6 +16,7 @@ type PageProps = {
 export default async function HomePage({ searchParams }: PageProps) {
   await connection();
   const [resolvedParams, snapshot] = await Promise.all([searchParams, getReleaseSnapshot()]);
+  const availableMedia = detectAvailableMediaSlots();
 
   // Preserve legacy root bookmarks (?category=, ?q=, ?mod=, etc.) by forwarding cleanly to /mods.
   const queryKeys = ["q", "category", "side", "tags", "view", "sort", "mod"];
@@ -52,6 +54,7 @@ export default async function HomePage({ searchParams }: PageProps) {
           mods={snapshot.mods}
           official={snapshot.channels.official}
           prerelease={snapshot.channels.prerelease}
+          availableMedia={availableMedia}
         />
       </main>
       <SiteFooter

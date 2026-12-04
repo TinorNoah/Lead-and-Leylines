@@ -1,3 +1,5 @@
+import { PILLAR_MEDIA_SLOTS } from "@/lib/mediaSlots";
+
 export type HeroStat = {
   id: string;
   leadLabel: string;
@@ -80,7 +82,8 @@ export const PILLARS: PillarItem[] = [
       "mekanism.pw.toml",
       "oritech.pw.toml",
     ],
-    screenshotSlot: "/screens/pillar-automation.jpg",
+    // Drop-in capture slot: /public/screens/pillar-automation.webp
+    screenshotSlot: PILLAR_MEDIA_SLOTS.automation,
     screenshotAlt: "Monumental clockwork and steam factory hall with brass gears, copper conveyor belts, and pressurized turbines.",
   },
   {
@@ -101,7 +104,8 @@ export const PILLARS: PillarItem[] = [
       "superb-warfare.pw.toml",
       "sky-aces.pw.toml",
     ],
-    screenshotSlot: "/screens/pillar-firearms.jpg",
+    // Drop-in capture slot: /public/screens/pillar-firearms.webp
+    screenshotSlot: PILLAR_MEDIA_SLOTS.firearms,
     screenshotAlt: "Concrete military armory workbench with tactical rifles and optics looking out at a fighter aircraft silhouette.",
   },
   {
@@ -122,7 +126,8 @@ export const PILLARS: PillarItem[] = [
       "lendercataclysm.pw.toml",
       "armageddon.pw.toml",
     ],
-    screenshotSlot: "/screens/pillar-combat.jpg",
+    // Drop-in capture slot: /public/screens/pillar-combat.webp
+    screenshotSlot: PILLAR_MEDIA_SLOTS.combat,
     screenshotAlt: "Cloaked swordsman mid-dodge battling a towering armored obsidian colossus inside a ruined basalt arena.",
   },
   {
@@ -143,7 +148,8 @@ export const PILLARS: PillarItem[] = [
       "apotheosis.pw.toml",
       "spectrum.pw.toml",
     ],
-    screenshotSlot: "/screens/pillar-magic.jpg",
+    // Drop-in capture slot: /public/screens/pillar-magic.webp
+    screenshotSlot: PILLAR_MEDIA_SLOTS.magic,
     screenshotAlt: "Levitating open grimoire radiating concentric violet spell rings and aurora energy ribbons inside an ancient stone sanctum.",
   },
   {
@@ -164,7 +170,8 @@ export const PILLARS: PillarItem[] = [
       "sophisticated-backpacks.pw.toml",
       "xnet.pw.toml",
     ],
-    screenshotSlot: "/screens/pillar-storage.jpg",
+    // Drop-in capture slot: /public/screens/pillar-storage.webp
+    screenshotSlot: PILLAR_MEDIA_SLOTS.storage,
     screenshotAlt: "Subterranean digital storage nexus lined with glowing cyan and fluix-violet crystal server drives.",
   },
   {
@@ -185,7 +192,8 @@ export const PILLARS: PillarItem[] = [
       "pams-harvestcraft-2-crops.pw.toml",
       "oh-the-biomes-weve-gone.pw.toml",
     ],
-    screenshotSlot: "/screens/pillar-farming.jpg",
+    // Drop-in capture slot: /public/screens/pillar-farming.webp
+    screenshotSlot: PILLAR_MEDIA_SLOTS.farming,
     screenshotAlt: "Lantern-lit timber homestead beside golden autumn wheat terraces, orchards, raised planters, and snow-dusted peaks.",
   },
 ];
