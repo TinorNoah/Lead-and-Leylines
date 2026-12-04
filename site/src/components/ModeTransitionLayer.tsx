@@ -1,128 +1,126 @@
 "use client";
 
-import { useEffect, useRef } from "react";
+import { useEffect, useRef, useState } from "react";
 
-import type { ModeTransitionDetail } from "@/lib/modeTransition";
-import { useReducedMotionPreference } from "@/lib/preferences";
+import {
+  clearActiveTransitionTarget,
+  playModeSwitchAnimation,
+  type ModeTransitionDetail,
+} from "@/lib/modeTransition";
+import type { DualityMode } from "@/lib/preferences";
+import { cn } from "@/lib/utils";
 
-type Particle = {
-  x: number;
-  y: number;
-  vx: number;
-  vy: number;
-  rot: number;
-  vRot: number;
-  size: number;
-  color: string;
-  shape: "plate" | "mote";
-};
+const PLATE_INDICES = Array.from({ length: 24 }, (_, i) => i);
+const MOTE_INDICES = Array.from({ length: 24 }, (_, i) => i);
+
+export function ModeTransitionStageVisual({
+  targetMode,
+  contained = false,
+}: {
+  targetMode: DualityMode;
+  contained?: boolean;
+}) {
+  const isLey = targetMode === "leyline";
+  return (
+    <>
+      <div
+        data-mt-veil
+        className={cn(
+          "absolute inset-0 opacity-0",
+          isLey ? "bg-[#0c0b18]/85" : "bg-[#111417]/85",
+        )}
+      />
+
+      {/* 6x4 Brass / Steel grid plates */}
+      <div className="absolute inset-0 grid grid-cols-6 grid-rows-4 gap-1.5 p-2 sm:gap-2.5 sm:p-4">
+        {PLATE_INDICES.map((i) => (
+          <div
+            key={i}
+            data-mt-plate
+            className="opacity-0 border border-[#d6a642]/55 bg-[#181d21]/90 shadow-[inset_0_1px_0_rgba(240,196,93,0.28)]"
+          >
+            <div className="flex h-full items-start justify-between p-1.5">
+              <span className="h-1 w-1 bg-[#ea6b2b]/80" />
+              <span className="h-1 w-1 bg-[#d6a642]/75" />
+            </div>
+          </div>
+        ))}
+      </div>
+
+      {/* 24 Swirling Leyline motes */}
+      <div className="absolute inset-0 overflow-hidden">
+        {MOTE_INDICES.map((i) => {
+          const leftPct = 14 + ((i * 29) % 72);
+          const topPct = 16 + ((i * 37) % 68);
+          const size = contained ? 6 + (i % 3) * 3 : 8 + (i % 4) * 4;
+          const color =
+            i % 3 === 0 ? "#a685ff" : i % 3 === 1 ? "#4fdcc7" : "#e7c774";
+          return (
+            <span
+              key={i}
+              data-mt-mote
+              style={{
+                left: `${leftPct}%`,
+                top: `${topPct}%`,
+                width: `${size}px`,
+                height: `${size}px`,
+                backgroundColor: color,
+                boxShadow: `0 0 ${size * 2}px ${color}`,
+              }}
+              className="absolute -translate-x-1/2 -translate-y-1/2 rounded-full opacity-0"
+            />
+          );
+        })}
+      </div>
+    </>
+  );
+}
 
 export function ModeTransitionLayer() {
-  const canvasRef = useRef<HTMLCanvasElement>(null);
-  const [, , reducedMotion] = useReducedMotionPreference();
+  const stageRef = useRef<HTMLDivElement>(null);
+  const cancelRef = useRef<(() => void) | null>(null);
+  const [activeTarget, setActiveTarget] = useState<DualityMode | null>(null);
 
   useEffect(() => {
-    if (reducedMotion) return;
-
-    let rafId = 0;
-
     const handler = (event: Event) => {
-      const custom = event as CustomEvent<ModeTransitionDetail>;
-      const detail = custom.detail;
-      const canvas = canvasRef.current;
-      if (!canvas || !detail) return;
-      const ctx = canvas.getContext("2d");
-      if (!ctx) return;
+      const detail = (event as CustomEvent<ModeTransitionDetail>).detail;
+      const stageEl = stageRef.current;
+      if (!detail || !stageEl) return;
 
-      cancelAnimationFrame(rafId);
+      detail.claim();
+      cancelRef.current?.();
+      setActiveTarget(detail.to);
 
-      const dpr = Math.min(window.devicePixelRatio || 1, 2);
-      const width = window.innerWidth;
-      const height = window.innerHeight;
-      canvas.width = Math.max(1, Math.floor(width * dpr));
-      canvas.height = Math.max(1, Math.floor(height * dpr));
-      ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
-
-      const toLey = detail.to === "leyline";
-      const colors = toLey
-        ? ["#a685ff", "#4fdcc7", "#e7c774", "#d6a642"]
-        : ["#d6a642", "#ea6b2b", "#4f9e87", "#9aa8b2"];
-
-      const particles: Particle[] = Array.from({ length: 34 }, (_, i) => {
-        const angle = (i / 34) * Math.PI * 2 + ((i * 7) % 5) * 0.12;
-        const speed = 130 + ((i * 37) % 210);
-        return {
-          x: detail.x,
-          y: detail.y,
-          vx: Math.cos(angle) * speed * (toLey ? 1 : -0.85),
-          vy: Math.sin(angle) * speed * (toLey ? 1 : -0.85) + (toLey ? -24 : 36),
-          rot: i * 0.4,
-          vRot: (i % 2 === 0 ? 1 : -1) * (2.5 + (i % 4)),
-          size: 4 + (i % 5) * 2.1,
-          color: colors[i % colors.length]!,
-          shape: toLey ? (i % 3 === 0 ? "plate" : "mote") : i % 4 === 0 ? "mote" : "plate",
-        };
+      cancelRef.current = playModeSwitchAnimation(stageEl, detail.to, {
+        reducedMotion: detail.reducedMotion,
+        onMidpoint: () => {
+          detail.commitMode();
+        },
+        onComplete: () => {
+          clearActiveTransitionTarget(detail.id);
+          setActiveTarget(null);
+          cancelRef.current = null;
+        },
       });
-
-      const start = performance.now();
-      const durationMs = 680;
-
-      const step = (now: number) => {
-        const elapsed = now - start;
-        const t = Math.min(1, elapsed / durationMs);
-        ctx.clearRect(0, 0, width, height);
-
-        const alphaFade = t < 0.25 ? t / 0.25 : 1 - (t - 0.25) / 0.75;
-        const dt = 0.016;
-
-        for (const p of particles) {
-          p.x += p.vx * dt;
-          p.y += p.vy * dt;
-          p.vx *= toLey ? 0.96 : 0.93;
-          p.vy *= toLey ? 0.96 : 0.93;
-          p.rot += p.vRot * dt;
-
-          ctx.save();
-          ctx.translate(p.x, p.y);
-          ctx.rotate(p.rot);
-          ctx.globalAlpha = Math.max(0, Math.min(0.75, alphaFade * 0.75));
-
-          if (p.shape === "plate") {
-            ctx.fillStyle = p.color;
-            ctx.fillRect(-p.size / 2, -p.size / 2, p.size, p.size * 0.7);
-          } else {
-            ctx.fillStyle = p.color;
-            ctx.beginPath();
-            ctx.arc(0, 0, p.size * 0.45, 0, Math.PI * 2);
-            ctx.fill();
-          }
-          ctx.restore();
-        }
-
-        if (t < 1) {
-          rafId = requestAnimationFrame(step);
-        } else {
-          ctx.clearRect(0, 0, width, height);
-        }
-      };
-
-      rafId = requestAnimationFrame(step);
     };
 
     window.addEventListener("ll-mode-transition", handler);
     return () => {
-      cancelAnimationFrame(rafId);
+      cancelRef.current?.();
       window.removeEventListener("ll-mode-transition", handler);
     };
-  }, [reducedMotion]);
-
-  if (reducedMotion) return null;
+  }, []);
 
   return (
-    <canvas
-      ref={canvasRef}
-      aria-hidden
-      className="pointer-events-none fixed inset-0 z-[80] h-full w-full"
-    />
+    <div
+      ref={stageRef}
+      aria-hidden="true"
+      className={cn(
+        "pointer-events-none fixed inset-0 z-[85] overflow-hidden",
+        activeTarget ? "visible" : "invisible",
+      )}
+    >
+      <ModeTransitionStageVisual targetMode={activeTarget ?? "leyline"} />
+    </div>
   );
 }

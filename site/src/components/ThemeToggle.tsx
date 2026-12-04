@@ -1,6 +1,5 @@
 "use client";
 
-import Image from "next/image";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import {
@@ -16,6 +15,7 @@ import {
 } from "lucide-react";
 import { useEffect, useRef, useState } from "react";
 
+import { MorphingEmblem } from "@/components/MorphingEmblem";
 import { getModeContent } from "@/content/modes";
 import { openReleaseTimeline, triggerEasterEgg } from "@/lib/easterEggs";
 import { switchModeWithTransition } from "@/lib/modeTransition";
@@ -33,16 +33,8 @@ function channelLabel(channel: ReleaseChannel): string {
 
 export function HeaderEmblemButton() {
   const clicksRef = useRef<{ count: number; lastAt: number }>({ count: 0, lastAt: 0 });
-  const [spinDeg, setSpinDeg] = useState(0);
   const [mode] = useModePreference();
   const [, , reducedMotion] = useReducedMotionPreference();
-
-  useEffect(() => {
-    if (reducedMotion) return;
-    const handler = () => setSpinDeg((prev) => prev + 180);
-    window.addEventListener("ll-mode-transition", handler);
-    return () => window.removeEventListener("ll-mode-transition", handler);
-  }, [reducedMotion]);
 
   const handleClick = () => {
     const now = Date.now();
@@ -64,21 +56,9 @@ export function HeaderEmblemButton() {
       type="button"
       onClick={handleClick}
       aria-label="Lead and Leylines compass emblem"
-      style={{
-        transform: reducedMotion ? undefined : `rotate(${spinDeg}deg)`,
-        transition: reducedMotion ? undefined : "transform 680ms var(--ease-mode)",
-      }}
       className="mode-control h-9 w-9 shrink-0 cursor-pointer border border-rule bg-background/70 p-0.5 active:scale-95 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent sm:h-11 sm:w-11"
     >
-      <Image
-        src={mode === "leyline" ? "/assets/seal-leyline.svg" : "/assets/seal-lead.svg"}
-        alt=""
-        aria-hidden="true"
-        width={44}
-        height={44}
-        priority
-        className="h-full w-full"
-      />
+      <MorphingEmblem mode={mode} reducedMotion={reducedMotion} />
     </button>
   );
 }

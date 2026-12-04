@@ -85,9 +85,6 @@
   --motion-base: 190ms;
   --motion-slow: 320ms;
   --ease-mode: cubic-bezier(0.2, 0.9, 0.2, 1);
-
-  --vt-old-anim: vt-lead-out;
-  --vt-new-anim: vt-lead-in;
 }
 
 /* Lead Dark — Gunmetal, Brass & Hazard Orange */
@@ -182,9 +179,6 @@
   --motion-base: 380ms;
   --motion-slow: 620ms;
   --ease-mode: cubic-bezier(0.22, 1, 0.36, 1);
-
-  --vt-old-anim: vt-ley-out;
-  --vt-new-anim: vt-ley-in;
 }
 
 /* Leyline Dark — Deep Indigo, Violet, Aurora Teal & Pale Gold */
@@ -398,47 +392,6 @@ html[data-mode="leyline"] body {
   box-shadow:
     0 0 0 2px #100010,
     0 14px 32px rgba(0, 0, 0, 0.58);
-}
-
-/* View Transitions API signature theme morph */
-@keyframes vt-ley-out {
-  from { opacity: 1; filter: blur(0px); }
-  to { opacity: 0; filter: blur(2px); }
-}
-
-@keyframes vt-ley-in {
-  from {
-    opacity: 0;
-    clip-path: circle(0% at var(--vt-x, 78%) var(--vt-y, 44px));
-  }
-  to {
-    opacity: 1;
-    clip-path: circle(150% at var(--vt-x, 78%) var(--vt-y, 44px));
-  }
-}
-
-@keyframes vt-lead-out {
-  from { opacity: 1; }
-  to { opacity: 0; }
-}
-
-@keyframes vt-lead-in {
-  from {
-    opacity: 0;
-    clip-path: inset(0 0 100% 0);
-  }
-  to {
-    opacity: 1;
-    clip-path: inset(0 0 0% 0);
-  }
-}
-
-::view-transition-old(root) {
-  animation: var(--vt-old-anim) 420ms ease-out both;
-}
-
-::view-transition-new(root) {
-  animation: var(--vt-new-anim) 640ms var(--ease-mode) both;
 }
 
 /* Reality Collision easter egg pulse */
