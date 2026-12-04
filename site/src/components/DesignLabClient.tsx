@@ -66,21 +66,35 @@ export function DesignLabClient({
   const cardMetaMap = useMemo(() => buildModCardMetaMap(mods, graph), [mods, graph]);
   const modsByFile = useMemo(() => new Map(mods.map((m) => [m.file, m])), [mods]);
 
-  // Sample real mods spanning roles: core (create), library, client-only, and addon
+  // 8 curated real sample mods covering every role (core, library, addon, client),
+  // every Lead housing (tech, weapons, storage, farming, client, library, forge),
+  // and every Leylines school (Arcana, Craft, Realms, Relics, Wild).
   const sampleMods = useMemo(() => {
-    const picked: EnrichedMod[] = [];
-    const featured = mods.find((m) => m.file === "create.pw.toml") ?? mods[0];
-    if (featured) picked.push(featured);
-    const lib = mods.find((m) => m.category === "libraries");
-    if (lib) picked.push(lib);
-    const clientMod = mods.find((m) => m.side === "client");
-    if (clientMod) picked.push(clientMod);
-    const addon = mods.find(
-      (m) => (graph.upstream.get(m.file)?.length ?? 0) > 0 && !picked.some((p) => p.file === m.file),
-    );
-    if (addon) picked.push(addon);
-    return picked;
-  }, [mods, graph]);
+    const pick = (pred: (m: EnrichedMod) => boolean, used: Set<string>) =>
+      mods.find((m) => !used.has(m.file) && pred(m));
+
+    const used = new Set<string>();
+    const chosen: Array<{ mod: EnrichedMod; label: string }> = [];
+    const specs: Array<{ label: string; test: (m: EnrichedMod) => boolean }> = [
+      { label: "Core · Tech · Craft", test: (m) => m.file === "create.pw.toml" },
+      { label: "Core · Storage · Craft", test: (m) => m.file === "applied-energistics-2.pw.toml" },
+      { label: "Core · Weapons · Relics", test: (m) => m.file === "timeless-and-classics-zero.pw.toml" },
+      { label: "Core · Forge · Arcana", test: (m) => m.file === "irons-spells-n-spellbooks.pw.toml" },
+      { label: "Addon · Wild Farming", test: (m) => cardMetaMap.get(m.file)?.housing === "farming" && cardMetaMap.get(m.file)?.role === "addon" },
+      { label: "Library · Bare PCB", test: (m) => cardMetaMap.get(m.file)?.role === "library" },
+      { label: "Client · CRT Ghosts", test: (m) => cardMetaMap.get(m.file)?.role === "client" },
+      { label: "Core · Realms Heptagon", test: (m) => cardMetaMap.get(m.file)?.school === "Realms" },
+    ];
+
+    for (const s of specs) {
+      const found = pick(s.test, used) ?? pick(() => true, used);
+      if (found) {
+        used.add(found.file);
+        chosen.push({ mod: found, label: s.label });
+      }
+    }
+    return chosen;
+  }, [mods, cardMetaMap]);
 
   // Drawer preview state
   const [drawerMod, setDrawerMod] = useState<EnrichedMod | null>(null);
@@ -90,7 +104,7 @@ export function DesignLabClient({
   const [cursorAccent, setCursorAccent] = useState(false);
   const [cursorPos, setCursorPos] = useState<{ x: number; y: number }>({ x: 0, y: 0 });
   const [loadoutFiles, setLoadoutFiles] = useState<string[]>(() =>
-    sampleMods.slice(0, 3).map((m) => m.file),
+    sampleMods.slice(0, 3).map((entry) => entry.mod.file),
   );
   const [fusedActive, setFusedActive] = useState(false);
 
@@ -144,10 +158,10 @@ export function DesignLabClient({
             DEV WORKBENCH // NOT SHIPPED IN PRODUCTION
           </p>
           <h1 className="mode-display text-3xl text-foreground sm:text-4xl">
-            Pass 3 Design Lab ({mods.length} Live Mods)
+            Pass 4 Design Lab ({mods.length} Live Mods)
           </h1>
           <p className="text-sm text-muted">
-            Side-by-side 4-theme verification matrix for signature cards, drawers, Part C sections, and stretch prototypes.
+            Side-by-side 4-theme matrix for Machine Module &amp; Sigil Circuit cards (8 variants), drawers, tables, and homepage fixes.
           </p>
         </div>
 
@@ -210,9 +224,9 @@ export function DesignLabClient({
         ))}
       </div>
 
-      {/* Scope 1: 4-Panel Mode x Theme Signature Card Matrix */}
+      {/* Scope 1: 4-Panel Mode x Theme Signature Card Matrix (8 real role/category variants) */}
       {scope === "cards" ? (
-        <div key={replaySeed} className="grid grid-cols-1 gap-6 xl:grid-cols-2">
+        <div className="grid grid-cols-1 gap-6">
           {MATRIX_COMBOS.map((combo) => (
             <section
               key={`${combo.mode}-${combo.theme}`}
@@ -220,7 +234,7 @@ export function DesignLabClient({
               data-theme={combo.theme}
               className="rounded-xl border border-rule bg-background p-5 text-foreground shadow-sm"
             >
-              <div className="mb-4 flex items-center justify-between border-b border-rule pb-2.5 font-mono text-xs">
+              <div className="mb-4 flex flex-wrap items-center justify-between gap-2 border-b border-rule pb-2.5 font-mono text-xs">
                 <span className="inline-flex items-center gap-1.5 font-semibold text-accent-text">
                   {combo.mode === "lead" ? (
                     <Wrench className="h-3.5 w-3.5" aria-hidden="true" />
@@ -229,17 +243,20 @@ export function DesignLabClient({
                   )}
                   <span>{combo.title}</span>
                 </span>
-                <span className="text-muted">Core · Library · Client · Addon</span>
+                <span className="text-muted">8 Variants · Core · Addon · Library · Client · Tech/Weapons/Storage/Farming/Forge</span>
               </div>
 
-              <div className="grid grid-cols-1 gap-3 sm:grid-cols-2">
-                {sampleMods.map((mod, idx) => (
-                  <div key={mod.file} className={idx === 0 ? "sm:col-span-2" : undefined}>
+              <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-4">
+                {sampleMods.map(({ mod, label }) => (
+                  <div key={mod.file} className="space-y-1.5">
+                    <div className="font-mono text-[10px] uppercase tracking-wider text-muted">
+                      {label}
+                    </div>
                     <ModCard
                       mod={mod}
                       meta={cardMetaMap.get(mod.file)}
                       modeOverride={combo.mode}
-                      featured={idx === 0}
+                      replaySignal={replaySeed}
                       onOpen={(m) => {
                         setDrawerMode(combo.mode);
                         setDrawerMod(m);
@@ -272,7 +289,7 @@ export function DesignLabClient({
                       type="button"
                       onClick={() => {
                         setDrawerMode(m);
-                        setDrawerMod(sampleMods[0]!);
+                        setDrawerMod(sampleMods[0]!.mod);
                       }}
                       className="mode-control cursor-pointer bg-accent px-3 py-1 font-mono text-xs font-semibold text-accent-contrast"
                     >
@@ -281,7 +298,7 @@ export function DesignLabClient({
                   ) : null}
                 </div>
                 <ModList
-                  mods={sampleMods}
+                  mods={sampleMods.map((entry) => entry.mod)}
                   cardMetaMap={cardMetaMap}
                   modeOverride={m}
                   onOpen={(mod) => {

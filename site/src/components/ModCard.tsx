@@ -2,8 +2,8 @@
 
 import { memo, useMemo } from "react";
 
-import { LeadSpecPlateCard, type CardProps } from "@/components/cards/LeadSpecPlateCard";
-import { LeylineArcanaCard } from "@/components/cards/LeylineArcanaCard";
+import { MachineModuleCard } from "@/components/cards/MachineModuleCard";
+import { SigilCircuitCard, type CardProps } from "@/components/cards/SigilCircuitCard";
 import { buildModCardMetaMap, type ModCardMeta } from "@/lib/modMeta";
 import { useModePreference, type DualityMode } from "@/lib/preferences";
 import type { EnrichedMod } from "@/lib/types";
@@ -15,9 +15,8 @@ type Props = {
   meta?: ModCardMeta;
   modeOverride?: DualityMode;
   selected?: boolean;
-  featured?: boolean;
-  tiltEnabled?: boolean;
   density?: CardDensity;
+  replaySignal?: number;
   onOpen: (mod: EnrichedMod, originRect?: DOMRect | null, triggerEl?: HTMLElement | null) => void;
   onTagClick?: (tag: string) => void;
   onHoverStart?: (mod: EnrichedMod, el: HTMLElement | null) => void;
@@ -29,9 +28,8 @@ export const ModCard = memo(function ModCard({
   meta,
   modeOverride,
   selected = false,
-  featured = false,
-  tiltEnabled = true,
   density = "comfortable",
+  replaySignal = 0,
   onOpen,
   onTagClick,
   onHoverStart,
@@ -49,18 +47,16 @@ export const ModCard = memo(function ModCard({
     mod,
     meta: resolvedMeta,
     selected,
-    featured,
     density,
-    tiltEnabled,
+    replaySignal,
     onOpen,
     onTagClick,
     onHoverStart,
     onHoverEnd,
   };
 
-  return mode === "lead" ? (
-    <LeadSpecPlateCard {...cardProps} />
-  ) : (
-    <LeylineArcanaCard {...cardProps} />
-  );
+  if (mode === "leyline") {
+    return <SigilCircuitCard {...cardProps} />;
+  }
+  return <MachineModuleCard {...cardProps} />;
 });

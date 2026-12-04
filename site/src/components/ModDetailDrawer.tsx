@@ -1,12 +1,13 @@
 "use client";
 
 import * as DialogPrimitive from "@radix-ui/react-dialog";
-import { Check, ChevronLeft, ChevronRight, Copy, Cpu, ExternalLink, GitBranch, Monitor, Shield, Sparkles, X } from "lucide-react";
+import { Check, ChevronLeft, ChevronRight, Copy, Cpu, ExternalLink, GitBranch, Monitor, Sparkles, X } from "lucide-react";
 import { AnimatePresence, motion } from "motion/react";
 import { useEffect, useMemo, useState } from "react";
 
 import { EnchantedText } from "@/components/EnchantedText";
 import { ModIcon } from "@/components/ModIcon";
+import { SigilCircuitSvg } from "@/components/SigilCircuitSvg";
 import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
 import { ScrollArea } from "@/components/ui/scroll-area";
@@ -229,10 +230,13 @@ export function ModDetailDrawer({
                     </div>
 
                     {resolvedMeta ? (
-                      <span className="font-mono text-[11px] uppercase tracking-[0.12em] text-accent-text">
+                      <span
+                        title={mode === "leyline" ? resolvedMeta.romanTooltip : `Manifest #${resolvedMeta.index} of ${resolvedMeta.total}`}
+                        className="font-mono text-[11px] uppercase tracking-[0.12em] text-accent-text"
+                      >
                         {mode === "lead"
                           ? `DATASHEET · ${resolvedMeta.partNumber}`
-                          : `FOLIO ${resolvedMeta.romanNumeral} · ${resolvedMeta.schoolSigil}`}
+                          : `FOLIO ${resolvedMeta.romanNumeral} · ${resolvedMeta.school}`}
                       </span>
                     ) : null}
                   </div>
@@ -362,24 +366,22 @@ export function ModDetailDrawer({
                               {resolvedMeta ? (
                                 <dl className="grid grid-cols-2 gap-2 border border-rule bg-background/60 p-3.5 font-mono text-xs">
                                   <div>
-                                    <dt className="text-[10px] uppercase tracking-wider text-muted">Part Serial</dt>
-                                    <dd className="mt-0.5 font-semibold text-foreground">{resolvedMeta.partNumber}</dd>
-                                  </div>
-                                  <div>
-                                    <dt className="text-[10px] uppercase tracking-wider text-muted">Metric Class</dt>
-                                    <dd className="mt-0.5 inline-flex items-center gap-1 font-semibold text-foreground">
-                                      {resolvedMeta.categoryMetric.kind === "weapons" ? (
-                                        <Shield className="h-3 w-3 text-accent-text" aria-hidden="true" />
-                                      ) : (
-                                        <Cpu className="h-3 w-3 text-accent-text" aria-hidden="true" />
-                                      )}
-                                      {resolvedMeta.categoryMetric.label}
+                                    <dt className="text-[10px] uppercase tracking-wider text-muted">Manifest Index</dt>
+                                    <dd className="mt-0.5 font-semibold text-foreground">
+                                      {resolvedMeta.partNumber} / {resolvedMeta.total}
                                     </dd>
                                   </div>
                                   <div>
-                                    <dt className="text-[10px] uppercase tracking-wider text-muted">Downstream Load</dt>
+                                    <dt className="text-[10px] uppercase tracking-wider text-muted">Housing Class</dt>
+                                    <dd className="mt-0.5 inline-flex items-center gap-1 font-semibold uppercase text-foreground">
+                                      <Cpu className="h-3 w-3 text-accent-text" aria-hidden="true" />
+                                      {resolvedMeta.housing} · {resolvedMeta.role}
+                                    </dd>
+                                  </div>
+                                  <div>
+                                    <dt className="text-[10px] uppercase tracking-wider text-muted">Linked Modules</dt>
                                     <dd className="mt-0.5 font-semibold text-foreground">
-                                      {resolvedMeta.dependentCount} dependents · {resolvedMeta.dependencyCount} reqs
+                                      {resolvedMeta.dependentCount} out · {resolvedMeta.dependencyCount} in
                                     </dd>
                                   </div>
                                   <div>
@@ -532,21 +534,45 @@ export function ModDetailDrawer({
                           <div className="space-y-5 sm:pr-4">
                             <div className="flex flex-col items-center rounded-xl border border-rule bg-background/65 p-5 text-center">
                               {resolvedMeta ? (
-                                <span className="inline-flex items-center gap-1 font-mono text-[11px] uppercase tracking-[0.16em] text-accent-text">
+                                <span
+                                  title={resolvedMeta.romanTooltip}
+                                  className="inline-flex items-center gap-1 font-mono text-[11px] uppercase tracking-[0.16em] text-accent-text"
+                                >
                                   <Sparkles className="h-3 w-3" aria-hidden="true" />
-                                  Arcana {resolvedMeta.romanNumeral} · {resolvedMeta.schoolSigil}
+                                  {resolvedMeta.romanNumeral} · {resolvedMeta.school}
                                 </span>
                               ) : null}
-                              <div className="mt-3 flex h-20 w-20 items-center justify-center rounded-full border-2 border-accent-border bg-surface shadow-sm">
-                                <ModIcon
-                                  name={mod.name}
-                                  iconUrl={mod.iconUrl}
-                                  category={mod.category}
-                                  size={64}
-                                  decorative
-                                  textClassName="text-lg"
-                                />
+                              <div className="relative mt-2 flex h-32 w-32 items-center justify-center">
+                                {resolvedMeta ? (
+                                  <SigilCircuitSvg
+                                    seed={resolvedMeta.seed}
+                                    school={resolvedMeta.school}
+                                    role={resolvedMeta.role}
+                                    dependencyCount={resolvedMeta.dependencyCount}
+                                    dependentCount={resolvedMeta.dependentCount}
+                                    name={displayName(mod.name)}
+                                    desaturated={resolvedMeta.role === "library"}
+                                    showParticles={false}
+                                    className="h-full w-full"
+                                  />
+                                ) : null}
+                                <div className="pointer-events-none absolute flex h-12 w-12 items-center justify-center overflow-hidden rounded-full shadow-md">
+                                  <ModIcon
+                                    name={mod.name}
+                                    iconUrl={mod.iconUrl}
+                                    category={mod.category}
+                                    size={48}
+                                    decorative
+                                    className="rounded-full"
+                                    textClassName="text-base"
+                                  />
+                                </div>
                               </div>
+                              {resolvedMeta ? (
+                                <p title={resolvedMeta.formulaFull} className="mt-1 max-w-full truncate font-mono text-[10px] text-muted">
+                                  {resolvedMeta.formulaFull}
+                                </p>
+                              ) : null}
                               <div className="mt-3 flex flex-wrap justify-center gap-1.5">
                                 <button
                                   type="button"

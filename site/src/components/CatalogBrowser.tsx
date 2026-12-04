@@ -7,6 +7,7 @@ import { useCallback, useEffect, useMemo, useRef, useState, useSyncExternalStore
 
 import { CategoryCarousel } from "@/components/CategoryCarousel";
 import { EnchantedText } from "@/components/EnchantedText";
+import { FeaturedShowcaseRow } from "@/components/FeaturedShowcaseRow";
 import { FilterSidebar } from "@/components/FilterSidebar";
 import { LeylineGraphHero } from "@/components/LeylineGraphHero";
 import { MinecraftTooltip, useMinecraftTooltip } from "@/components/MinecraftTooltip";
@@ -936,6 +937,18 @@ export function CatalogBrowser({
 
           <section aria-label="Filtered mods" className="min-w-0 space-y-4">
             <h2 className="sr-only">Mod Catalog</h2>
+            {activeFilterCount === 0 && view === "cards" ? (
+              <FeaturedShowcaseRow
+                mode={mode}
+                mods={mods}
+                cardMetaMap={cardMetaMap}
+                selectedFile={selectedModFile}
+                onOpen={openMod}
+                onTagClick={toggleTag}
+                onHoverStart={scheduleTooltip}
+                onHoverEnd={hideTooltip}
+              />
+            ) : null}
             {pullOpen ? (
               <PullAModWidget
                 mods={mods}

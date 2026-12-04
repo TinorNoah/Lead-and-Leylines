@@ -1,12 +1,11 @@
 "use client";
 
 import { useWindowVirtualizer } from "@tanstack/react-virtual";
-import { Monitor } from "lucide-react";
 import { memo, useEffect, useLayoutEffect, useMemo, useRef, useState } from "react";
 
 import { ModIcon } from "@/components/ModIcon";
+import { SigilCircuitSvg } from "@/components/SigilCircuitSvg";
 import { getModDescription } from "@/content/modDescriptions";
-import { getCategoryTheme } from "@/lib/categoryThemes";
 import { displayName } from "@/lib/format";
 import { buildModCardMetaMap, type ModCardMeta } from "@/lib/modMeta";
 import { useModePreference, type DualityMode } from "@/lib/preferences";
@@ -25,9 +24,9 @@ type Props = {
 };
 
 const LEAD_ROW_COLS =
-  "grid-cols-[104px_minmax(220px,1.25fr)_minmax(115px,0.65fr)_136px_96px_minmax(150px,0.9fr)]";
+  "grid-cols-[84px_minmax(220px,1.25fr)_120px_132px_104px_minmax(150px,0.9fr)]";
 const LEYLINE_ROW_COLS =
-  "grid-cols-[72px_minmax(210px,1.2fr)_116px_124px_minmax(220px,1.4fr)_minmax(140px,0.8fr)]";
+  "grid-cols-[100px_minmax(210px,1.2fr)_110px_124px_minmax(220px,1.4fr)_minmax(140px,0.8fr)]";
 
 const ModListRow = memo(function ModListRow({
   mod,
@@ -49,11 +48,8 @@ const ModListRow = memo(function ModListRow({
   onHoverEnd?: () => void;
 }) {
   const rowRef = useRef<HTMLDivElement>(null);
-  const catColor = getCategoryTheme(mod.category, mode).accent;
-  const litSegs =
-    meta.dependentCount === 0
-      ? 0
-      : Math.min(6, Math.max(1, Math.ceil(Math.log2(meta.dependentCount + 1) * 1.1)));
+  const isClient = mod.side === "client";
+  const title = displayName(mod.name);
 
   const handleOpen = () => {
     onHoverEnd?.();
@@ -86,12 +82,18 @@ const ModListRow = memo(function ModListRow({
           selected ? "bg-accent-soft/45" : "hover:bg-surface-alt/55",
         )}
       >
-        <div role="cell" className="px-3.5 py-2.5 font-mono text-[11px] text-accent-text">
-          {meta.partNumber}
+        <div role="cell" className="flex items-center gap-2 px-3.5 py-2.5 font-mono text-[11px] text-accent-text">
+          <span
+            title={isClient ? "Client-only module" : "Required on client & server"}
+            style={{
+              backgroundColor: isClient ? "var(--wada-antwerp)" : "var(--mode-secondary)",
+            }}
+            className="h-2.5 w-2.5 shrink-0 rounded-full"
+          />
+          <span title={`Index ${meta.index} of ${meta.total}`}>{meta.partNumber}</span>
         </div>
         <div role="cell" className="min-w-0 px-3.5 py-2.5">
           <div className="flex items-center gap-2.5">
-            <span className="h-3 w-1 shrink-0" style={{ backgroundColor: catColor }} aria-hidden />
             <div className="inv-slot-icon flex h-8 w-8 shrink-0 items-center justify-center overflow-hidden border border-rule bg-surface-alt">
               <ModIcon
                 name={mod.name}
@@ -103,36 +105,18 @@ const ModListRow = memo(function ModListRow({
               />
             </div>
             <div className="min-w-0">
-              <div className="flex items-center gap-1.5">
-                <span className="truncate font-medium text-foreground">{displayName(mod.name)}</span>
-                {mod.side === "client" ? (
-                  <Monitor className="h-3.5 w-3.5 shrink-0 text-mode-secondary" aria-label="Client-only mod" />
-                ) : null}
-              </div>
+              <span className="block truncate font-medium text-foreground">{title}</span>
               <p className="truncate text-xs text-muted">{getModDescription(mod)}</p>
             </div>
           </div>
         </div>
-        <div role="cell" className="truncate px-3.5 py-2.5 font-mono text-xs text-muted">
-          {mod.category_title}
+        <div role="cell" className="truncate px-3.5 py-2.5 font-mono text-xs uppercase text-muted">
+          {meta.role} · {meta.housing}
         </div>
-        <div role="cell" className="px-3.5 py-2.5">
-          <div className="flex items-center gap-1.5">
-            <div className="flex items-center gap-0.5" aria-hidden>
-              {Array.from({ length: 6 }).map((_, idx) => (
-                <span
-                  key={idx}
-                  className={cn(
-                    "h-2 w-1.5",
-                    idx < litSegs ? "bg-accent" : "bg-rule/70",
-                  )}
-                />
-              ))}
-            </div>
-            <span className="font-mono text-[11px] uppercase text-muted">{meta.role}</span>
-          </div>
+        <div role="cell" title={`Linked modules: ${meta.dependentCount}`} className="px-3.5 py-2.5 font-mono text-xs text-foreground">
+          Linked: {meta.dependentCount}
         </div>
-        <div role="cell" className="truncate px-3.5 py-2.5 font-mono text-xs text-foreground/85">
+        <div role="cell" title={`Version ${meta.version}`} className="truncate px-3.5 py-2.5 font-mono text-xs text-accent-text">
           {meta.version}
         </div>
         <div role="cell" className="px-3.5 py-2.5">
@@ -181,8 +165,22 @@ const ModListRow = memo(function ModListRow({
         selected ? "bg-accent-soft/45" : "hover:bg-surface-alt/55",
       )}
     >
-      <div role="cell" className="px-3.5 py-2.5 font-display text-base italic text-accent-text">
-        {meta.romanNumeral}
+      <div role="cell" title={meta.romanTooltip} className="flex items-center gap-2 px-3.5 py-2.5 font-display text-sm italic text-accent-text">
+        <div className="h-6 w-6 shrink-0">
+          <SigilCircuitSvg
+            seed={meta.seed}
+            school={meta.school}
+            role={meta.role}
+            dependencyCount={meta.dependencyCount}
+            dependentCount={meta.dependentCount}
+            name={title}
+            simplified
+            desaturated={meta.role === "library"}
+            showParticles={false}
+            className="h-6 w-6"
+          />
+        </div>
+        <span className="truncate">{meta.romanNumeral}</span>
       </div>
       <div role="cell" className="min-w-0 px-3.5 py-2.5">
         <div className="flex items-center gap-2.5">
@@ -197,20 +195,20 @@ const ModListRow = memo(function ModListRow({
             />
           </div>
           <span className="line-clamp-2 font-display text-[17px] font-medium text-foreground">
-            {displayName(mod.name)}
+            {title}
           </span>
         </div>
       </div>
       <div role="cell" className="px-3.5 py-2.5 font-mono text-xs text-muted">
         <span className="inline-flex rounded-full border border-rule bg-background px-2 py-0.5 text-[11px] text-foreground">
-          {meta.schoolSigil}
+          {meta.school}
         </span>
       </div>
       <div role="cell" className="px-3.5 py-2.5 font-mono text-xs text-accent-text">
-        {meta.dependentCount} stars · {meta.dependencyCount} threads
+        {meta.dependentCount} out · {meta.dependencyCount} in
       </div>
       <div role="cell" className="min-w-0 px-3.5 py-2.5 font-display italic text-muted">
-        <span className="line-clamp-2 text-[14px]">{getModDescription(mod)}</span>
+        <span className="line-clamp-1 text-[14px]">{getModDescription(mod)}</span>
       </div>
       <div role="cell" className="px-3.5 py-2.5">
         <div className="flex flex-wrap gap-1">
@@ -288,20 +286,20 @@ export function ModList({
           >
             {mode === "lead" ? (
               <div role="row" className={cn("grid", LEAD_ROW_COLS)}>
-                <div role="columnheader" className="px-3.5 py-2.5 font-medium">Part #</div>
-                <div role="columnheader" className="px-3.5 py-2.5 font-medium">Component</div>
-                <div role="columnheader" className="px-3.5 py-2.5 font-medium">Subsystem</div>
-                <div role="columnheader" className="px-3.5 py-2.5 font-medium">Load & Role</div>
+                <div role="columnheader" className="px-3.5 py-2.5 font-medium">Lamp / #</div>
+                <div role="columnheader" className="px-3.5 py-2.5 font-medium">Module</div>
+                <div role="columnheader" className="px-3.5 py-2.5 font-medium">Housing</div>
+                <div role="columnheader" className="px-3.5 py-2.5 font-medium">Dial Links</div>
                 <div role="columnheader" className="px-3.5 py-2.5 font-medium">Version</div>
                 <div role="columnheader" className="px-3.5 py-2.5 font-medium">Tags</div>
               </div>
             ) : (
               <div role="row" className={cn("grid", LEYLINE_ROW_COLS)}>
-                <div role="columnheader" className="px-3.5 py-2.5 font-medium">Folio</div>
+                <div role="columnheader" className="px-3.5 py-2.5 font-medium">Sigil / #</div>
                 <div role="columnheader" className="px-3.5 py-2.5 font-medium">Tome Entry</div>
                 <div role="columnheader" className="px-3.5 py-2.5 font-medium">School</div>
-                <div role="columnheader" className="px-3.5 py-2.5 font-medium">Constellation</div>
-                <div role="columnheader" className="px-3.5 py-2.5 font-medium">Inscription</div>
+                <div role="columnheader" className="px-3.5 py-2.5 font-medium">Arcane Links</div>
+                <div role="columnheader" className="px-3.5 py-2.5 font-medium">Summary</div>
                 <div role="columnheader" className="px-3.5 py-2.5 font-medium">Runes</div>
               </div>
             )}
