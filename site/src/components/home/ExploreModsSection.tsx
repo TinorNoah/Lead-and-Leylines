@@ -4,15 +4,15 @@ import dynamic from "next/dynamic";
 import Link from "next/link";
 import { useRouter } from "next/navigation";
 import { ArrowRight } from "lucide-react";
-import { useEffect, useRef, useState } from "react";
+import { useEffect, useMemo, useRef, useState } from "react";
 
 import { LeylineGraph2D } from "@/components/LeylineGraph2D";
-import { ModIcon } from "@/components/ModIcon";
+import { ModCard } from "@/components/ModCard";
 import { Button } from "@/components/ui/button";
-import { getModDescription } from "@/content/modDescriptions";
 import type { ModeCopy } from "@/content/modes";
 import type { LeylineGraph } from "@/lib/dependencies";
 import { displayName } from "@/lib/format";
+import { buildModCardMetaMap } from "@/lib/modMeta";
 import { useMediaQuery, useReducedMotionPreference, useThemePreference } from "@/lib/preferences";
 import type { DualityMode } from "@/lib/preferences";
 import type { EnrichedMod } from "@/lib/types";
@@ -70,9 +70,18 @@ export function ExploreModsSection({
 
   const show3D = nearViewport && canUseWebGL && !reducedMotion;
 
-  const featuredMods = modsPageCopy.featuredModFiles
-    .map((file) => modsByFile.get(file))
-    .filter((m): m is EnrichedMod => Boolean(m));
+  const featuredMods = useMemo(
+    () =>
+      modsPageCopy.featuredModFiles
+        .map((file) => modsByFile.get(file))
+        .filter((m): m is EnrichedMod => Boolean(m)),
+    [modsByFile, modsPageCopy.featuredModFiles],
+  );
+
+  const cardMetaMap = useMemo(
+    () => buildModCardMetaMap(Array.from(modsByFile.values()), graph),
+    [modsByFile, graph],
+  );
 
   return (
     <section ref={sectionRef} aria-labelledby="explore-mods-heading" className="space-y-6">
@@ -148,36 +157,18 @@ export function ExploreModsSection({
         </div>
       </div>
 
-      {/* 6 Featured Mode-Specific Mod Teasers */}
+      {/* Featured Mode-Specific Signature Cards */}
       <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-3">
         {featuredMods.map((mod) => (
-          <Link
+          <ModCard
             key={mod.file}
-            href={`/mods?mod=${encodeURIComponent(mod.file)}`}
-            className="mode-card group flex items-start gap-3.5 border border-rule bg-surface p-4 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent"
-          >
-            <div className="inv-slot-icon flex h-11 w-11 shrink-0 items-center justify-center overflow-hidden border border-rule-strong bg-background">
-              <ModIcon
-                name={mod.name}
-                iconUrl={mod.iconUrl}
-                category={mod.category}
-                size={44}
-                decorative
-                textClassName="text-xs"
-              />
-            </div>
-            <div className="min-w-0">
-              <div className="flex items-center justify-between gap-2">
-                <h3 className="truncate font-display text-lg font-medium text-foreground group-hover:text-accent-text">
-                  {displayName(mod.name)}
-                </h3>
-                <span className="font-mono text-xs text-muted">{mod.category_title}</span>
-              </div>
-              <p className="mt-1 line-clamp-3 text-sm leading-relaxed text-muted">
-                {getModDescription(mod)}
-              </p>
-            </div>
-          </Link>
+            mod={mod}
+            meta={cardMetaMap.get(mod.file)}
+            modeOverride={mode}
+            onOpen={(m) => {
+              router.push(`/mods?mod=${encodeURIComponent(m.file)}`);
+            }}
+          />
         ))}
       </div>
     </section>

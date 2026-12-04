@@ -24,6 +24,7 @@ import { Input } from "@/components/ui/input";
 import { getModeContent } from "@/content/modes";
 import { computeLeylineGraph } from "@/lib/dependencies";
 import { triggerEasterEgg } from "@/lib/easterEggs";
+import { buildModCardMetaMap } from "@/lib/modMeta";
 import {
   useIsApplePlatform,
   useMediaQuery,
@@ -254,6 +255,10 @@ export function CatalogBrowser({
 
   const modByFile = useMemo(() => new Map(mods.map((m) => [m.file, m])), [mods]);
   const leylineGraph = useMemo(() => computeLeylineGraph(mods), [mods]);
+  const cardMetaMap = useMemo(
+    () => buildModCardMetaMap(mods, leylineGraph),
+    [mods, leylineGraph],
+  );
   const downstreamCountMap = useMemo(() => {
     const counts = new Map<string, number>();
     for (const [id, deps] of leylineGraph.downstream.entries()) {
@@ -929,6 +934,7 @@ export function CatalogBrowser({
                 density={density}
                 mods={filtered}
                 grouped={[]}
+                cardMetaMap={cardMetaMap}
                 selectedFile={selectedModFile}
                 tiltEnabled={isFinePointer && interactiveMotion}
                 validCategorySlugs={validCategorySlugs}
@@ -942,6 +948,7 @@ export function CatalogBrowser({
             ) : view === "list" ? (
               <ModList
                 mods={filtered}
+                cardMetaMap={cardMetaMap}
                 selectedFile={selectedModFile}
                 onOpen={openMod}
                 onTagClick={toggleTag}
@@ -954,6 +961,7 @@ export function CatalogBrowser({
                 density={density}
                 mods={filtered}
                 grouped={grouped}
+                cardMetaMap={cardMetaMap}
                 selectedFile={selectedModFile}
                 tiltEnabled={isFinePointer && interactiveMotion}
                 validCategorySlugs={validCategorySlugs}
@@ -972,6 +980,7 @@ export function CatalogBrowser({
 
         <ModDetailDrawer
           mod={selectedMod}
+          meta={selectedMod ? cardMetaMap.get(selectedMod.file) ?? null : null}
           open={Boolean(selectedMod)}
           originRect={drawerOriginRect}
           returnFocusEl={drawerReturnFocusEl}
