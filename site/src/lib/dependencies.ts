@@ -36,24 +36,29 @@ export type DependencyChain = {
 };
 
 const ALIAS_PATTERNS: Array<{ pattern: RegExp; targetNames: string[] }> = [
-  { pattern: /\bae2\b/i, targetNames: ["applied energistics 2"] },
-  { pattern: /\bmi\b/i, targetNames: ["modern industrialization"] },
-  { pattern: /\btacz\b/i, targetNames: ["timeless and classics zero"] },
-  { pattern: /\bjei\b/i, targetNames: ["just enough items"] },
-  { pattern: /\bemi\b/i, targetNames: ["emi"] },
-  { pattern: /\bjade\b/i, targetNames: ["jade"] },
-  { pattern: /\bbomd\b/i, targetNames: ["bosses of mass destruction"] },
-  { pattern: /\bftb\b/i, targetNames: ["ftb library"] },
-  { pattern: /\brs\b/i, targetNames: ["refined storage"] },
-  { pattern: /\bmekanism\b/i, targetNames: ["mekanism"] },
-  { pattern: /\boritech\b/i, targetNames: ["oritech"] },
-  { pattern: /\bcreate\b/i, targetNames: ["create"] },
-  { pattern: /\bars nouveau\b/i, targetNames: ["ars nouveau"] },
-  { pattern: /\biron'?s spells?\b/i, targetNames: ["iron's spells 'n spellbooks"] },
-  { pattern: /\bcataclysm\b/i, targetNames: ["l_ender's cataclysm"] },
+  { pattern: /\bae2\b(?!\s+addons?\b)/i, targetNames: ["applied energistics 2"] },
+  { pattern: /\bmi\b(?!\s+addons?\b)/i, targetNames: ["modern industrialization"] },
+  {
+    pattern: /\btacz\b(?!\s+addons?\b)|timeless and classics zero/i,
+    targetNames: ["[tacz] timeless and classics zero guns", "timeless and classics zero"],
+  },
+  { pattern: /\bsbw\b(?!\s+addons?\b)/i, targetNames: ["[sbw] superb warfare", "superb warfare"] },
+  { pattern: /\bjei\b(?!\s+addons?\b)/i, targetNames: ["just enough items (jei)", "just enough items"] },
+  { pattern: /\bemi\b(?!\s+addons?\b)/i, targetNames: ["emi"] },
+  { pattern: /\bjade\b(?!\s+addons?\b)/i, targetNames: ["jade"] },
+  { pattern: /\bbomd\b/i, targetNames: ["bosses of mass destruction [forge | neoforge]", "bosses of mass destruction"] },
+  { pattern: /\bftb\b/i, targetNames: ["ftb library (neoforge)", "ftb library"] },
+  { pattern: /\brs\b(?!\s+addons?\b)/i, targetNames: ["refined storage"] },
+  { pattern: /\bmekanism\b(?!\s+addons?\b)/i, targetNames: ["mekanism"] },
+  { pattern: /\boritech\b(?!\s+addons?\b)/i, targetNames: ["oritech"] },
+  { pattern: /\bcreate\b(?!\s+addons?\b)/i, targetNames: ["create"] },
+  { pattern: /\bars nouveau\b(?!\s+addons?\b)/i, targetNames: ["ars nouveau"] },
+  { pattern: /\biron'?s spells?\b(?!\s+addons?\b)/i, targetNames: ["iron's spells 'n spellbooks"] },
+  { pattern: /\bcataclysm\b/i, targetNames: ["l_ender 's cataclysm", "l_ender's cataclysm"] },
   { pattern: /\bsodium\b/i, targetNames: ["sodium"] },
   { pattern: /\biris\b/i, targetNames: ["iris shaders"] },
   { pattern: /\bcurios\b/i, targetNames: ["curios api"] },
+  { pattern: /\bcloth\s+config\b/i, targetNames: ["cloth config api (fabric/forge/neoforge)", "cloth config api"] },
   { pattern: /\bgeckolib\b/i, targetNames: ["geckolib"] },
   { pattern: /\bkubejs\b/i, targetNames: ["kubejs"] },
 ];
@@ -195,7 +200,9 @@ export function parseDependencyEdges(mods: EnrichedMod[]): DependencyEdge[] {
 
   for (const groupMods of byGroup.values()) {
     if (groupMods.length < 2) continue;
-    const groupNameLower = groupMods[0]!.group.toLowerCase();
+    const sample = groupMods[0]!;
+    const groupNameLower = sample.group.toLowerCase();
+    const catNameLower = sample.category.replace(/-/g, " ").toLowerCase();
     const aliasForGroup = ALIAS_PATTERNS.find((a) => a.pattern.test(groupNameLower));
     const aliasTarget = aliasForGroup
       ? aliasForGroup.targetNames
@@ -203,11 +210,15 @@ export function parseDependencyEdges(mods: EnrichedMod[]): DependencyEdge[] {
           .find((m) => m && groupMods.some((gm) => gm.file === m.file))
       : undefined;
 
+    // Never link catch-all category groups (like "Client" or "Building") to an incidental prefix match.
+    const isCategoryBucket = groupNameLower === catNameLower || groupNameLower === sample.category_title.toLowerCase();
     const flagship =
       aliasTarget ??
-      groupMods.find((m) => m.name.toLowerCase() === groupNameLower) ??
-      groupMods.find((m) => m.name.toLowerCase().startsWith(groupNameLower)) ??
-      [...groupMods].sort((a, b) => a.name.length - b.name.length)[0]!;
+      (isCategoryBucket
+        ? undefined
+        : groupMods.find((m) => m.name.toLowerCase() === groupNameLower) ??
+          groupMods.find((m) => m.name.toLowerCase().startsWith(`${groupNameLower} `)));
+    if (!flagship) continue;
 
     for (const member of groupMods) {
       if (member.file === flagship.file) continue;

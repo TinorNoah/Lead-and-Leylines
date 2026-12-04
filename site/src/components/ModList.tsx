@@ -1,21 +1,18 @@
 "use client";
 
 import { useWindowVirtualizer } from "@tanstack/react-virtual";
-import { motion } from "motion/react";
 import { memo, useEffect, useLayoutEffect, useRef, useState } from "react";
 
 import { ModIcon } from "@/components/ModIcon";
 import { Badge } from "@/components/ui/badge";
 import { displayName, sideLabel } from "@/lib/format";
-import type { DualityMode } from "@/lib/preferences";
 import type { EnrichedMod } from "@/lib/types";
 import { cn } from "@/lib/utils";
 
 type Props = {
   mods: EnrichedMod[];
-  mode: DualityMode;
   selectedFile?: string;
-  onOpen: (mod: EnrichedMod, originRect?: DOMRect | null) => void;
+  onOpen: (mod: EnrichedMod, originRect?: DOMRect | null, triggerEl?: HTMLElement | null) => void;
   onTagClick?: (tag: string) => void;
   onHoverStart?: (mod: EnrichedMod, el: HTMLElement | null) => void;
   onHoverEnd?: () => void;
@@ -33,11 +30,10 @@ const SIDE_BADGE_VARIANT: Record<string, "cossack" | "antwerp" | "ocher"> = {
   server: "ocher",
 };
 
-const ROW_COLS = "grid-cols-[minmax(200px,1.2fr)_minmax(130px,0.75fr)_96px_minmax(220px,1.5fr)_minmax(160px,0.9fr)]";
+const ROW_COLS = "grid-cols-[minmax(220px,1.3fr)_minmax(130px,0.75fr)_92px_minmax(220px,1.5fr)_minmax(150px,0.85fr)]";
 
 const ModListRow = memo(function ModListRow({
   mod,
-  mode,
   selected,
   onOpen,
   onTagClick,
@@ -45,9 +41,8 @@ const ModListRow = memo(function ModListRow({
   onHoverEnd,
 }: {
   mod: EnrichedMod;
-  mode: DualityMode;
   selected: boolean;
-  onOpen: (mod: EnrichedMod, originRect?: DOMRect | null) => void;
+  onOpen: (mod: EnrichedMod, originRect?: DOMRect | null, triggerEl?: HTMLElement | null) => void;
   onTagClick?: (tag: string) => void;
   onHoverStart?: (mod: EnrichedMod, el: HTMLElement | null) => void;
   onHoverEnd?: () => void;
@@ -58,21 +53,13 @@ const ModListRow = memo(function ModListRow({
 
   const handleOpen = () => {
     onHoverEnd?.();
-    onOpen(mod, rowRef.current?.getBoundingClientRect() ?? null);
+    onOpen(mod, rowRef.current?.getBoundingClientRect() ?? null, rowRef.current);
   };
 
-  const transition =
-    mode === "lead"
-      ? { type: "spring" as const, stiffness: 420, damping: 34, mass: 0.8 }
-      : { duration: 0.25, ease: [0.22, 1, 0.36, 1] as const };
-
   return (
-    <motion.div
+    <div
       ref={rowRef}
-      layout="position"
-      initial={{ opacity: 0.7 }}
-      animate={{ opacity: 1 }}
-      transition={transition}
+      data-mod-file={mod.file}
       role="row"
       tabIndex={0}
       onClick={handleOpen}
@@ -97,20 +84,28 @@ const ModListRow = memo(function ModListRow({
       <div role="cell" className="min-w-0 px-3.5 py-2.5">
         <div className="flex items-center gap-2.5">
           <span className={cn("h-2 w-2 shrink-0 rounded-full", dot)} aria-hidden />
-          <div className="flex h-7.5 w-7.5 shrink-0 items-center justify-center overflow-hidden rounded-sm border border-rule bg-surface-alt">
-            <ModIcon name={mod.name} iconUrl={mod.iconUrl} size={30} textClassName="text-[11px]" />
+          <div className="flex h-8 w-8 shrink-0 items-center justify-center overflow-hidden rounded-sm border border-rule bg-surface-alt">
+            <ModIcon
+              name={mod.name}
+              iconUrl={mod.iconUrl}
+              category={mod.category}
+              size={32}
+              textClassName="text-xs"
+            />
           </div>
-          <span className="truncate font-medium text-foreground">{displayName(mod.name)}</span>
+          <span className="line-clamp-2 font-medium text-foreground">{displayName(mod.name)}</span>
         </div>
       </div>
       <div role="cell" className="truncate px-3.5 py-2.5 text-muted">
         {mod.category_title}
       </div>
       <div role="cell" className="px-3.5 py-2.5">
-        <Badge variant={sideVariant}>{sideLabel(mod.side)}</Badge>
+        <Badge variant={sideVariant} className="text-xs">
+          {sideLabel(mod.side)}
+        </Badge>
       </div>
       <div role="cell" className="min-w-0 px-3.5 py-2.5 text-muted">
-        <span className="line-clamp-2 text-[13px]">{mod.blurb || mod.summary || "—"}</span>
+        <span className="line-clamp-2 text-[14px]">{mod.blurb || mod.summary || "—"}</span>
       </div>
       <div role="cell" className="px-3.5 py-2.5">
         <div className="flex flex-wrap gap-1">
@@ -122,20 +117,19 @@ const ModListRow = memo(function ModListRow({
                 event.stopPropagation();
                 onTagClick?.(tag);
               }}
-              className="rounded-sm border border-rule bg-background px-1.5 py-0.5 font-mono text-[11px] text-muted transition-colors hover:border-accent-border hover:text-accent-text"
+              className="rounded-sm border border-rule bg-background px-2 py-0.5 text-xs font-medium text-muted transition-colors hover:border-accent-border hover:text-accent-text"
             >
-              #{tag}
+              {tag}
             </button>
           ))}
         </div>
       </div>
-    </motion.div>
+    </div>
   );
 });
 
 export function ModList({
   mods,
-  mode,
   selectedFile,
   onOpen,
   onTagClick,
@@ -150,18 +144,15 @@ export function ModList({
     if (!el) return;
     const update = () => setScrollMargin(el.offsetTop);
     update();
-    const ro = new ResizeObserver(update);
-    ro.observe(el);
     window.addEventListener("resize", update, { passive: true });
     return () => {
-      ro.disconnect();
       window.removeEventListener("resize", update);
     };
   }, []);
 
   const virtualizer = useWindowVirtualizer({
     count: mods.length,
-    estimateSize: () => 56,
+    estimateSize: () => 58,
     overscan: 8,
     scrollMargin,
   });
@@ -178,7 +169,7 @@ export function ModList({
         <div role="table" aria-label="Mod list" className="min-w-[780px]">
           <div
             role="rowgroup"
-            className="border-b border-rule bg-surface-alt/70 font-mono text-[11px] text-muted"
+            className="border-b border-rule bg-surface-alt/70 font-mono text-xs text-muted"
           >
             <div role="row" className={cn("grid", ROW_COLS)}>
               <div role="columnheader" className="px-3.5 py-2.5 font-medium">
@@ -226,7 +217,6 @@ export function ModList({
                 >
                   <ModListRow
                     mod={mod}
-                    mode={mode}
                     selected={selectedFile === mod.file}
                     onOpen={onOpen}
                     onTagClick={onTagClick}

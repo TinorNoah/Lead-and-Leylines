@@ -15,7 +15,7 @@ type Props = {
   selected?: boolean;
   tiltEnabled?: boolean;
   density?: CardDensity;
-  onOpen: (mod: EnrichedMod, originRect?: DOMRect | null) => void;
+  onOpen: (mod: EnrichedMod, originRect?: DOMRect | null, triggerEl?: HTMLElement | null) => void;
   onTagClick?: (tag: string) => void;
   onHoverStart?: (mod: EnrichedMod, el: HTMLElement | null) => void;
   onHoverEnd?: () => void;
@@ -65,7 +65,6 @@ export const ModCard = memo(function ModCard({
       const rect = el.getBoundingClientRect();
       const px = Math.max(0, Math.min(1, (event.clientX - rect.left) / Math.max(1, rect.width)));
       const py = Math.max(0, Math.min(1, (event.clientY - rect.top) / Math.max(1, rect.height)));
-      // Subtle max ~4deg tilt + raised lift
       const rotY = (px - 0.5) * 8;
       const rotX = (0.5 - py) * 8;
 
@@ -101,12 +100,13 @@ export const ModCard = memo(function ModCard({
 
   const handleOpen = useCallback(() => {
     onHoverEnd?.();
-    onOpen(mod, cardRef.current?.getBoundingClientRect() ?? null);
+    onOpen(mod, cardRef.current?.getBoundingClientRect() ?? null, cardRef.current);
   }, [mod, onHoverEnd, onOpen]);
 
   return (
     <article
       ref={cardRef}
+      data-mod-file={mod.file}
       role="button"
       tabIndex={0}
       onClick={handleOpen}
@@ -121,7 +121,7 @@ export const ModCard = memo(function ModCard({
       }}
       className={cn(
         "inv-slot-card group relative flex h-full w-full min-w-0 cursor-pointer flex-col overflow-hidden rounded-sm border border-rule bg-surface text-left transition-[border-color,background-color,box-shadow,transform] duration-150 ease-out will-change-transform hover:-translate-y-0.5 hover:shadow-[0_10px_22px_rgba(0,0,0,0.22)] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent",
-        compact ? "min-h-[102px] gap-1 px-2.5 py-2" : "min-h-[184px] gap-3 p-4",
+        compact ? "min-h-[108px] gap-1.5 px-3 py-2.5" : "min-h-[188px] gap-3 p-4",
         rail,
         selected
           ? "border-accent bg-accent-soft/45"
@@ -142,18 +142,19 @@ export const ModCard = memo(function ModCard({
       <span aria-hidden className="pointer-events-none absolute right-2 top-2 h-1 w-1 rounded-full bg-rule-strong/65 group-hover:bg-accent" />
       <span aria-hidden className="pointer-events-none absolute bottom-2 right-2 h-1 w-1 rounded-full bg-rule-strong/65 group-hover:bg-accent" />
 
-      <div className={cn("relative flex items-start", compact ? "gap-2" : "gap-3")}>
+      <div className={cn("relative flex items-start", compact ? "gap-2.5" : "gap-3")}>
         <div
           className={cn(
             "inv-slot-icon relative flex shrink-0 items-center justify-center overflow-hidden rounded-[3px] border border-rule-strong/70 bg-background",
-            compact ? "h-7 w-7" : "h-11 w-11",
+            compact ? "h-8 w-8" : "h-11 w-11",
           )}
         >
           <ModIcon
             name={mod.name}
             iconUrl={mod.iconUrl}
-            size={compact ? 28 : 44}
-            textClassName={compact ? "text-[11px]" : "text-sm"}
+            category={mod.category}
+            size={compact ? 32 : 44}
+            textClassName="text-xs"
           />
         </div>
 
@@ -161,21 +162,21 @@ export const ModCard = memo(function ModCard({
           <h3
             className={cn(
               "line-clamp-2 font-display font-medium text-foreground group-hover:text-accent-text",
-              compact ? "text-[14.5px] leading-tight" : "text-[17px] leading-snug",
+              compact ? "text-[15px] leading-tight" : "text-[17px] leading-snug",
             )}
           >
             {title}
           </h3>
           <div
             className={cn(
-              "flex flex-wrap items-center gap-1",
-              compact ? "mt-0.5" : "mt-1.5 gap-1.5",
+              "flex flex-wrap items-center gap-1.5",
+              compact ? "mt-1" : "mt-1.5",
             )}
           >
-            <Badge variant={sideVariant} className={compact ? "px-1.5 py-0 text-[10px]" : undefined}>
+            <Badge variant={sideVariant} className="text-xs">
               {sideLabel(mod.side)}
             </Badge>
-            <Badge variant="outline" className={compact ? "px-1.5 py-0 text-[10px]" : undefined}>
+            <Badge variant="outline" className="text-xs">
               {mod.category_title}
             </Badge>
           </div>
@@ -185,7 +186,7 @@ export const ModCard = memo(function ModCard({
       <p
         className={cn(
           "relative text-muted",
-          compact ? "line-clamp-1 text-[12px] leading-snug" : "line-clamp-2 text-[13.5px] leading-relaxed",
+          compact ? "line-clamp-1 text-[13px] leading-snug" : "line-clamp-2 text-[15px] leading-relaxed",
         )}
       >
         {description}
@@ -206,12 +207,9 @@ export const ModCard = memo(function ModCard({
                 event.stopPropagation();
                 onTagClick?.(tag);
               }}
-              className={cn(
-                "inline-flex min-h-[24px] shrink-0 items-center rounded-sm border border-rule bg-background font-mono text-[11px] text-muted transition-colors hover:border-accent-border hover:text-accent-text",
-                compact ? "px-1.5 py-0" : "px-2 py-0.5",
-              )}
+              className="inline-flex min-h-[26px] shrink-0 items-center rounded-sm border border-rule bg-background px-2 py-0.5 font-sans text-xs font-medium text-muted transition-colors hover:border-accent-border hover:text-accent-text"
             >
-              #{tag}
+              {tag}
             </button>
           ))}
         </div>

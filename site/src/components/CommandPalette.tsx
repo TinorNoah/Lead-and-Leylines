@@ -2,7 +2,6 @@
 
 import * as Dialog from "@radix-ui/react-dialog";
 import { Command } from "cmdk";
-import Fuse from "fuse.js";
 import {
   Compass,
   Hash,
@@ -18,16 +17,17 @@ import {
   Wrench,
   Zap,
 } from "lucide-react";
-import { useMemo, useState } from "react";
+import { useEffect, useMemo, useState } from "react";
 
 import { ModIcon } from "@/components/ModIcon";
 import { Badge } from "@/components/ui/badge";
-import { sideLabel } from "@/lib/format";
+import { displayName, sideLabel } from "@/lib/format";
 import {
   useModePreference,
   useReducedMotionPreference,
   useThemePreference,
 } from "@/lib/preferences";
+import { queryMods, type SearchIndex } from "@/lib/search";
 import type { CategorySummary, EnrichedMod } from "@/lib/types";
 import { cn } from "@/lib/utils";
 
@@ -36,7 +36,7 @@ type ViewMode = "cards" | "list" | "grouped";
 type Props = {
   open: boolean;
   onOpenChange: (open: boolean) => void;
-  mods: EnrichedMod[];
+  searchIndex: SearchIndex;
   categories: CategorySummary[];
   categoryCounts: Map<string, number>;
   tagCounts: Array<[string, number]>;
@@ -60,7 +60,7 @@ const SIDE_BADGE_VARIANT: Record<string, "cossack" | "antwerp" | "ocher"> = {
 export function CommandPalette({
   open,
   onOpenChange,
-  mods,
+  searchIndex,
   categories,
   categoryCounts,
   tagCounts,
@@ -79,32 +79,28 @@ export function CommandPalette({
   const [mode, setMode] = useModePreference();
   const [reducedPref, setReducedPref, effectiveReduced] = useReducedMotionPreference();
 
-  const fuse = useMemo(
-    () =>
-      new Fuse(mods, {
-        keys: [
-          { name: "name", weight: 0.45 },
-          { name: "manual_tags", weight: 0.2 },
-          { name: "category_title", weight: 0.15 },
-          { name: "blurb", weight: 0.12 },
-          { name: "filename", weight: 0.08 },
-        ],
-        threshold: 0.35,
-        ignoreLocation: true,
-        minMatchCharLength: 1,
-      }),
-    [mods],
-  );
-
   const trimmed = search.trim();
   const lower = trimmed.toLowerCase();
 
   const modResults = useMemo(() => {
-    if (!trimmed) return mods.slice(0, 6);
-    return fuse
-      .search(trimmed, { limit: 10 })
-      .map((hit) => hit.item);
-  }, [fuse, mods, trimmed]);
+    return queryMods(searchIndex, {
+      query: trimmed,
+      category: "",
+      side: "",
+      tags: [],
+      sort: "featured",
+    }).mods.slice(0, trimmed ? 10 : 8);
+  }, [searchIndex, trimmed]);
+
+  useEffect(() => {
+    if (!open) return;
+    for (const mod of modResults.slice(0, 8)) {
+      if (!mod.iconUrl) continue;
+      const img = new window.Image();
+      img.decoding = "async";
+      img.src = mod.iconUrl;
+    }
+  }, [open, modResults]);
 
   const categoryResults = useMemo(() => {
     if (!lower) return categories.slice(0, 5);
@@ -273,7 +269,7 @@ export function CommandPalette({
                 className="w-full bg-transparent text-sm text-foreground placeholder:text-muted outline-none"
                 autoFocus
               />
-              <kbd className="shrink-0 rounded-sm border border-rule bg-surface px-1.5 py-0.5 font-mono text-[10px] text-muted">
+              <kbd className="shrink-0 rounded-sm border border-rule bg-surface px-1.5 py-0.5 font-mono text-xs text-muted">
                 ESC
               </kbd>
             </div>
@@ -286,7 +282,7 @@ export function CommandPalette({
               {secretMatch && onTriggerEasterEgg ? (
                 <Command.Group
                   heading="Arcane Resonance"
-                  className="mb-2 [&_[cmdk-group-heading]]:px-2 [&_[cmdk-group-heading]]:py-1 [&_[cmdk-group-heading]]:font-mono [&_[cmdk-group-heading]]:text-[10px] [&_[cmdk-group-heading]]:uppercase [&_[cmdk-group-heading]]:tracking-wider [&_[cmdk-group-heading]]:text-accent-text"
+                  className="mb-2 [&_[cmdk-group-heading]]:px-2 [&_[cmdk-group-heading]]:py-1 [&_[cmdk-group-heading]]:font-mono [&_[cmdk-group-heading]]:text-xs [&_[cmdk-group-heading]]:uppercase [&_[cmdk-group-heading]]:tracking-wider [&_[cmdk-group-heading]]:text-accent-text"
                 >
                   <Command.Item
                     value={`secret-${secretMatch}`}
@@ -299,15 +295,15 @@ export function CommandPalette({
                         ? "Ignite Brass Overclock (Lead surge)"
                         : "Invoke Leyline Confluence (Reality Collision)"}
                     </span>
-                    <span className="font-mono text-[11px] text-accent-text">Trigger</span>
+                    <span className="font-mono text-xs text-accent-text">Trigger</span>
                   </Command.Item>
                 </Command.Group>
               ) : null}
 
               {modResults.length > 0 ? (
                 <Command.Group
-                  heading={trimmed ? "Mods (Fuse fuzzy match)" : "Featured Mods"}
-                  className="mb-2 [&_[cmdk-group-heading]]:px-2 [&_[cmdk-group-heading]]:py-1 [&_[cmdk-group-heading]]:font-mono [&_[cmdk-group-heading]]:text-[10px] [&_[cmdk-group-heading]]:uppercase [&_[cmdk-group-heading]]:tracking-wider [&_[cmdk-group-heading]]:text-muted"
+                  heading={trimmed ? "Mods" : "Featured Mods"}
+                  className="mb-2 [&_[cmdk-group-heading]]:px-2 [&_[cmdk-group-heading]]:py-1 [&_[cmdk-group-heading]]:font-mono [&_[cmdk-group-heading]]:text-xs [&_[cmdk-group-heading]]:uppercase [&_[cmdk-group-heading]]:tracking-wider [&_[cmdk-group-heading]]:text-muted"
                 >
                   {modResults.map((mod) => (
                     <Command.Item
@@ -317,11 +313,17 @@ export function CommandPalette({
                       className="flex cursor-pointer items-center gap-3 rounded-sm px-2.5 py-2 text-left text-sm transition-colors aria-selected:bg-accent-soft aria-selected:text-foreground"
                     >
                       <span className="flex h-7 w-7 shrink-0 items-center justify-center overflow-hidden rounded-sm border border-rule bg-surface-alt">
-                        <ModIcon name={mod.name} iconUrl={mod.iconUrl} size={28} textClassName="text-[11px]" />
+                        <ModIcon
+                          name={mod.name}
+                          iconUrl={mod.iconUrl}
+                          category={mod.category}
+                          size={28}
+                          textClassName="text-xs"
+                        />
                       </span>
                       <div className="min-w-0 flex-1">
                         <div className="flex items-center gap-2">
-                          <span className="truncate font-medium text-foreground">{mod.name}</span>
+                          <span className="truncate font-medium text-foreground">{displayName(mod.name)}</span>
                           <Badge variant={SIDE_BADGE_VARIANT[mod.side] ?? "cossack"}>
                             {sideLabel(mod.side)}
                           </Badge>
@@ -338,7 +340,7 @@ export function CommandPalette({
               {categoryResults.length > 0 ? (
                 <Command.Group
                   heading="Categories"
-                  className="mb-2 [&_[cmdk-group-heading]]:px-2 [&_[cmdk-group-heading]]:py-1 [&_[cmdk-group-heading]]:font-mono [&_[cmdk-group-heading]]:text-[10px] [&_[cmdk-group-heading]]:uppercase [&_[cmdk-group-heading]]:tracking-wider [&_[cmdk-group-heading]]:text-muted"
+                  className="mb-2 [&_[cmdk-group-heading]]:px-2 [&_[cmdk-group-heading]]:py-1 [&_[cmdk-group-heading]]:font-mono [&_[cmdk-group-heading]]:text-xs [&_[cmdk-group-heading]]:uppercase [&_[cmdk-group-heading]]:tracking-wider [&_[cmdk-group-heading]]:text-muted"
                 >
                   {categoryResults.map((cat) => (
                     <Command.Item
@@ -359,7 +361,7 @@ export function CommandPalette({
               {tagResults.length > 0 ? (
                 <Command.Group
                   heading="Tags"
-                  className="mb-2 [&_[cmdk-group-heading]]:px-2 [&_[cmdk-group-heading]]:py-1 [&_[cmdk-group-heading]]:font-mono [&_[cmdk-group-heading]]:text-[10px] [&_[cmdk-group-heading]]:uppercase [&_[cmdk-group-heading]]:tracking-wider [&_[cmdk-group-heading]]:text-muted"
+                  className="mb-2 [&_[cmdk-group-heading]]:px-2 [&_[cmdk-group-heading]]:py-1 [&_[cmdk-group-heading]]:font-mono [&_[cmdk-group-heading]]:text-xs [&_[cmdk-group-heading]]:uppercase [&_[cmdk-group-heading]]:tracking-wider [&_[cmdk-group-heading]]:text-muted"
                 >
                   {tagResults.map(([tag, count]) => (
                     <Command.Item
@@ -386,7 +388,7 @@ export function CommandPalette({
               {actions.length > 0 ? (
                 <Command.Group
                   heading="Actions"
-                  className="[&_[cmdk-group-heading]]:px-2 [&_[cmdk-group-heading]]:py-1 [&_[cmdk-group-heading]]:font-mono [&_[cmdk-group-heading]]:text-[10px] [&_[cmdk-group-heading]]:uppercase [&_[cmdk-group-heading]]:tracking-wider [&_[cmdk-group-heading]]:text-muted"
+                  className="[&_[cmdk-group-heading]]:px-2 [&_[cmdk-group-heading]]:py-1 [&_[cmdk-group-heading]]:font-mono [&_[cmdk-group-heading]]:text-xs [&_[cmdk-group-heading]]:uppercase [&_[cmdk-group-heading]]:tracking-wider [&_[cmdk-group-heading]]:text-muted"
                 >
                   {actions.map((action) => {
                     const Icon = action.icon;

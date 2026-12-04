@@ -5,6 +5,7 @@ import { Bloom, EffectComposer } from "@react-three/postprocessing";
 import { Component, type ReactNode, useEffect, useMemo, useRef, useState } from "react";
 import * as THREE from "three";
 
+import { getGraphNodeHex } from "@/lib/categoryThemes";
 import { getDependencyChain, type GraphNode, type LeylineGraph } from "@/lib/dependencies";
 import { displayName } from "@/lib/format";
 import type { DualityMode, SiteTheme } from "@/lib/preferences";
@@ -15,8 +16,10 @@ type Props = {
   mode: DualityMode;
   siteTheme: SiteTheme;
   active: boolean;
+  externalHoveredId?: string | null;
   onSelectMod: (mod: EnrichedMod) => void;
   onHoverChange: (info: { mod: EnrichedMod; upstream: number; downstream: number } | null) => void;
+  onReady?: () => void;
 };
 
 class GraphErrorBoundary extends Component<
@@ -39,16 +42,18 @@ const SCRATCH_VEC = new THREE.Vector3();
 const CIRCLE_VERTEX_SHADER = /* glsl */ `
   attribute vec3 aNodeColor;
   attribute float aNodeAlpha;
+  attribute float aNodeHub;
   varying vec2 vQuadUv;
   varying vec3 vColor;
   varying float vAlpha;
+  varying float vHub;
   varying float vFogDepth;
-  varying float vNdcX;
 
   void main() {
     vQuadUv = position.xy;
     vColor = aNodeColor;
     vAlpha = aNodeAlpha;
+    vHub = aNodeHub;
 
     vec4 worldOrigin = instanceMatrix * vec4(0.0, 0.0, 0.0, 1.0);
     float scale = length(instanceMatrix[0].xyz);
@@ -56,40 +61,37 @@ const CIRCLE_VERTEX_SHADER = /* glsl */ `
     vec4 mvPos = mvOrigin + vec4(position.xy * scale, 0.0, 0.0);
 
     vFogDepth = -mvPos.z;
-    vec4 clipPos = projectionMatrix * mvPos;
-    vNdcX = clipPos.x / max(0.0001, clipPos.w);
-    gl_Position = clipPos;
+    gl_Position = projectionMatrix * mvPos;
   }
 `;
 
 const CIRCLE_FRAGMENT_SHADER = /* glsl */ `
   uniform vec3 uFogColor;
+  uniform vec3 uAccentColor;
   uniform float uFogNear;
   uniform float uFogFar;
-  uniform float uHasChain;
+  uniform float uIsLight;
   varying vec2 vQuadUv;
   varying vec3 vColor;
   varying float vAlpha;
+  varying float vHub;
   varying float vFogDepth;
-  varying float vNdcX;
 
   void main() {
     float dist = length(vQuadUv);
     if (dist > 1.0) discard;
 
-    // Antialiased smooth circle with subtle core sheen
     float circleMask = smoothstep(1.0, 0.84, dist);
-    float core = 1.0 + smoothstep(0.65, 0.0, dist) * 0.22;
-
-    // Depth fog fade
+    float hubLift = mix(1.0, 1.18, vHub * (1.0 - uIsLight));
+    float core = mix(1.0 + smoothstep(0.65, 0.0, dist) * 0.2, 1.0, uIsLight) * hubLift;
+    float ring = smoothstep(0.70, 0.80, dist) * smoothstep(0.98, 0.88, dist) * vHub;
     float fogFactor = smoothstep(uFogNear, uFogFar, vFogDepth);
 
-    // Keep left side behind hero copy calm unless tracing a hover chain
-    float heroZone = smoothstep(-0.32, 0.14, vNdcX);
-    float leftAtten = mix(mix(0.15, 1.0, heroZone), 1.0, uHasChain);
-
-    vec3 rgb = mix(vColor * core, uFogColor, fogFactor * 0.82);
-    float alpha = circleMask * vAlpha * leftAtten * (1.0 - fogFactor * 0.55);
+    vec3 baseRgb = vColor * core;
+    vec3 rimColor = uAccentColor * mix(1.18, 1.0, uIsLight);
+    vec3 nodeRgb = mix(baseRgb, rimColor, ring * 0.85);
+    vec3 rgb = mix(nodeRgb, uFogColor, fogFactor * 0.78);
+    float alpha = circleMask * max(vAlpha, ring * 0.9) * (1.0 - fogFactor * 0.45);
     if (alpha < 0.01) discard;
 
     gl_FragColor = vec4(rgb, alpha);
@@ -98,8 +100,8 @@ const CIRCLE_FRAGMENT_SHADER = /* glsl */ `
 
 function nodeRadiusFor(node: GraphNode, boundingRadius: number): number {
   const scaleFactor = Math.max(0.95, boundingRadius / 8.5);
-  const base = 0.088 + Math.log1p(node.downstreamCount) * 0.072;
-  return Math.min(0.38, Math.max(0.088, base)) * scaleFactor;
+  const base = 0.11 + Math.log1p(node.downstreamCount) * 0.082;
+  return Math.min(0.46, Math.max(0.11, base)) * scaleFactor;
 }
 
 function GraphWorld({
@@ -131,27 +133,28 @@ function GraphWorld({
 
   const { camera, size } = useThree();
 
-  const surfaceHex = siteTheme === "dark" ? "#192328" : "#f7f8f5";
+  const isLight = siteTheme === "light";
+  const surfaceHex = isLight ? "#f7f8f5" : "#192328";
+  const accentHex = isLight ? "#2b2a26" : mode === "leyline" ? "#c4b5fd" : "#f0c65a";
   const graphRadius = Math.max(4, graph.boundingRadius);
-  const graphOffsetX = graphRadius * 0.36;
 
-  // Dynamically compute camera distance so bounding sphere fits with ~8% margin on all viewports.
+  // Dynamically fit bounding sphere inside the graph column with tight full-frame padding.
   const { camZ, fogNear, fogFar } = useMemo(() => {
     const persp = camera as THREE.PerspectiveCamera;
     const vFov = THREE.MathUtils.degToRad(persp.fov || 40);
-    const aspect = Math.max(1.1, size.width / Math.max(1, size.height));
+    const aspect = Math.max(0.85, size.width / Math.max(1, size.height));
     const vTan = Math.tan(vFov / 2);
     const hTan = vTan * aspect;
-    const pad = 1.08;
+    const pad = 0.98;
     const distV = (graphRadius * pad) / vTan;
-    const distH = ((graphRadius + Math.abs(graphOffsetX) * 0.65) * pad) / hTan;
+    const distH = (graphRadius * pad) / hTan;
     const z = Math.max(distV, distH);
     return {
       camZ: z,
-      fogNear: Math.max(1, z - graphRadius * 0.28),
-      fogFar: z + graphRadius * 1.4,
+      fogNear: Math.max(1, z - graphRadius * 0.25),
+      fogFar: z + graphRadius * 1.45,
     };
-  }, [camera, size.width, size.height, graphRadius, graphOffsetX]);
+  }, [camera, size.width, size.height, graphRadius]);
 
   useEffect(() => {
     const persp = camera as THREE.PerspectiveCamera;
@@ -192,23 +195,28 @@ function GraphWorld({
     return { linePositions: positions, lineColors: colors };
   }, [graph]);
 
-  // Allocate instanced shader attributes for smooth circle rendering.
-  const { nodeColorArray, nodeAlphaArray } = useMemo(() => {
+  const { nodeColorArray, nodeAlphaArray, nodeHubArray } = useMemo(() => {
     const count = graph.nodes.length;
+    const hubs = new Float32Array(count);
+    for (let i = 0; i < count; i += 1) {
+      const node = graph.nodes[i]!;
+      hubs[i] = node.downstreamCount >= 3 || node.degree >= 5 ? 1 : 0;
+    }
     return {
       nodeColorArray: new Float32Array(count * 3),
       nodeAlphaArray: new Float32Array(count).fill(1),
+      nodeHubArray: hubs,
     };
-  }, [graph.nodes.length]);
+  }, [graph.nodes]);
 
   const shaderUniforms = useMemo(
     () => ({
       uFogColor: { value: new THREE.Color(surfaceHex) },
+      uAccentColor: { value: new THREE.Color(accentHex) },
       uFogNear: { value: fogNear },
       uFogFar: { value: fogFar },
-      uHasChain: { value: 0 },
+      uIsLight: { value: isLight ? 1 : 0 },
     }),
-    // Recreate once on mount; updated smoothly via useEffect below.
     // eslint-disable-next-line react-hooks/exhaustive-deps
     [],
   );
@@ -217,12 +225,12 @@ function GraphWorld({
     const mat = shaderRef.current;
     if (!mat) return;
     mat.uniforms.uFogColor!.value.set(surfaceHex);
+    mat.uniforms.uAccentColor!.value.set(accentHex);
     mat.uniforms.uFogNear!.value = fogNear;
     mat.uniforms.uFogFar!.value = fogFar;
-    mat.uniforms.uHasChain!.value = chain ? 1 : 0;
-  }, [surfaceHex, fogNear, fogFar, chain]);
+    mat.uniforms.uIsLight!.value = isLight ? 1 : 0;
+  }, [surfaceHex, accentHex, fogNear, fogFar, isLight]);
 
-  // Update node transforms once when graph changes.
   useEffect(() => {
     const visualMesh = visualMeshRef.current;
     const hitMesh = hitMeshRef.current;
@@ -235,7 +243,6 @@ function GraphWorld({
       NODE_DUMMY.updateMatrix();
       visualMesh.setMatrixAt(i, NODE_DUMMY.matrix);
 
-      // Slightly larger invisible hit sphere for comfortable hover targeting.
       NODE_DUMMY.scale.setScalar(radius * 1.35);
       NODE_DUMMY.updateMatrix();
       hitMesh.setMatrixAt(i, NODE_DUMMY.matrix);
@@ -245,47 +252,32 @@ function GraphWorld({
     hitMesh.instanceMatrix.needsUpdate = true;
   }, [graph, graphRadius]);
 
-  // Update node & edge colors when hover chain or theme/mode changes.
   useEffect(() => {
     const visualMesh = visualMeshRef.current;
     const lines = linesRef.current;
     if (!visualMesh || !lines) return;
 
-    const dark = siteTheme === "dark";
-    const baseHex = mode === "leyline" ? (dark ? "#8b6ef3" : "#5b38b5") : dark ? "#c99b42" : "#9c6808";
-    const hubRgb: [number, number, number] =
-      mode === "leyline"
-        ? dark
-          ? [0.22, 1.38, 1.65]
-          : [0.06, 0.65, 0.88]
-        : dark
-          ? [0.28, 1.24, 1.48]
-          : [0.08, 0.58, 0.78];
-    const dimHex = dark ? "#2a3840" : "#b8c2bc";
+    const dimHex = isLight ? "#b8c2bc" : "#2a3840";
 
     graph.nodes.forEach((node, i) => {
       let alpha = 0.92;
       if (chain) {
         if (hoveredIndex === i) {
-          SCRATCH_COLOR.setRGB(1.85, 1.45, 0.65);
+          if (isLight) SCRATCH_COLOR.set("#005f78");
+          else SCRATCH_COLOR.setRGB(1.85, 1.45, 0.65);
           alpha = 1.0;
         } else if (chain.nodeIds.has(node.id)) {
-          if (mode === "leyline") {
-            SCRATCH_COLOR.setRGB(0.38, 1.5, 1.85);
-          } else {
-            SCRATCH_COLOR.setRGB(1.55, 1.18, 0.42);
-          }
+          if (isLight) SCRATCH_COLOR.set(mode === "leyline" ? "#4c2c9e" : "#8a5a08");
+          else if (mode === "leyline") SCRATCH_COLOR.setRGB(0.38, 1.5, 1.85);
+          else SCRATCH_COLOR.setRGB(1.55, 1.18, 0.42);
           alpha = 1.0;
         } else {
           SCRATCH_COLOR.set(dimHex);
-          alpha = 0.22;
+          alpha = isLight ? 0.28 : 0.18;
         }
-      } else if (node.downstreamCount >= 3 || node.degree >= 5) {
-        SCRATCH_COLOR.setRGB(hubRgb[0], hubRgb[1], hubRgb[2]);
-        alpha = 0.98;
       } else {
-        SCRATCH_COLOR.set(baseHex);
-        alpha = 0.85;
+        SCRATCH_COLOR.set(getGraphNodeHex(node.mod.category, mode, siteTheme));
+        alpha = node.downstreamCount >= 3 || node.degree >= 5 ? 1.0 : 0.9;
       }
 
       const offset = i * 3;
@@ -307,9 +299,9 @@ function GraphWorld({
         const offset = i * 6;
         if (chain) {
           if (chain.edgeIndices.has(i)) {
-            const r = mode === "leyline" ? 0.32 : 1.4;
-            const g = mode === "leyline" ? 1.35 : 1.05;
-            const b = mode === "leyline" ? 1.7 : 0.38;
+            const r = isLight ? 0.0 : mode === "leyline" ? 0.32 : 1.4;
+            const g = isLight ? 0.37 : mode === "leyline" ? 1.35 : 1.05;
+            const b = isLight ? 0.47 : mode === "leyline" ? 1.7 : 0.38;
             arr[offset] = r;
             arr[offset + 1] = g;
             arr[offset + 2] = b;
@@ -317,7 +309,7 @@ function GraphWorld({
             arr[offset + 4] = g;
             arr[offset + 5] = b;
           } else {
-            const v = dark ? 0.14 : 0.72;
+            const v = isLight ? 0.72 : 0.14;
             arr[offset] = v;
             arr[offset + 1] = v;
             arr[offset + 2] = v;
@@ -325,6 +317,14 @@ function GraphWorld({
             arr[offset + 4] = v;
             arr[offset + 5] = v;
           }
+        } else if (isLight) {
+          // Ink #2b2a26 links on Paper for high contrast
+          arr[offset] = 0.169;
+          arr[offset + 1] = 0.165;
+          arr[offset + 2] = 0.149;
+          arr[offset + 3] = 0.169;
+          arr[offset + 4] = 0.165;
+          arr[offset + 5] = 0.149;
         } else {
           const r = mode === "leyline" ? 0.48 : 0.72;
           const g = mode === "leyline" ? 0.44 : 0.56;
@@ -339,9 +339,9 @@ function GraphWorld({
       });
       lineColorAttr.needsUpdate = true;
     }
-  }, [graph, chain, hoveredIndex, mode, siteTheme, nodeColorArray, nodeAlphaArray]);
+  }, [graph, chain, hoveredIndex, mode, siteTheme, isLight, nodeColorArray, nodeAlphaArray]);
 
-  const placedCoordsRef = useRef<Array<[number, number]>>([]);
+  const placedCoordsRef = useRef<Array<[number, number, number]>>([]);
 
   useFrame((_, delta) => {
     const g = rootRef.current;
@@ -353,11 +353,11 @@ function GraphWorld({
     g.rotation.x = THREE.MathUtils.damp(g.rotation.x, orbitRef.current.pitch, 7, delta);
     g.updateMatrixWorld();
 
-    // Project top hub labels directly onto DOM refs (zero React re-renders per frame).
+    // Project top 12 hub labels directly onto DOM refs with bounding collision avoidance.
     const placed = placedCoordsRef.current;
     placed.length = 0;
-    const minSafeX = Math.max(360, size.width * 0.44);
-    const maxSafeX = size.width - 74;
+    const minSafeX = 58;
+    const maxSafeX = size.width - 58;
 
     for (let k = 0; k < hubEntries.length; k += 1) {
       const el = labelElsRef.current[k];
@@ -384,10 +384,11 @@ function GraphWorld({
         continue;
       }
 
+      const halfW = Math.max(46, Math.min(100, displayName(entry.node.mod.name).length * 4 + 14));
       let collides = false;
       for (let p = 0; p < placed.length; p += 1) {
-        const [px, py] = placed[p]!;
-        if (Math.abs(sx - px) < 98 && Math.abs(sy - py) < 22) {
+        const [px, py, pHalfW] = placed[p]!;
+        if (Math.abs(sx - px) < halfW + pHalfW + 4 && Math.abs(sy - py) < 28) {
           collides = true;
           break;
         }
@@ -397,9 +398,9 @@ function GraphWorld({
         continue;
       }
 
-      placed.push([sx, sy]);
+      placed.push([sx, sy, halfW]);
       el.style.transform = `translate3d(${sx.toFixed(1)}px, ${sy.toFixed(1)}px, 0) translate(-50%, -145%)`;
-      el.style.opacity = chain ? "1" : "0.88";
+      el.style.opacity = chain ? "1" : "0.9";
     }
   });
 
@@ -427,7 +428,7 @@ function GraphWorld({
   return (
     <>
       <fog attach="fog" args={[surfaceHex, fogNear, fogFar]} />
-      <group ref={rootRef} position={[graphOffsetX, 0, 0]}>
+      <group ref={rootRef} position={[0, 0, 0]}>
         <lineSegments ref={linesRef}>
           <bufferGeometry>
             <bufferAttribute attach="attributes-position" args={[linePositions, 3]} />
@@ -436,7 +437,8 @@ function GraphWorld({
           <lineBasicMaterial
             vertexColors
             transparent
-            opacity={hoveredIndex !== null ? 0.85 : siteTheme === "dark" ? 0.28 : 0.4}
+            opacity={hoveredIndex !== null ? 0.85 : isLight ? 0.36 : 0.28}
+            blending={THREE.NormalBlending}
             toneMapped={false}
           />
         </lineSegments>
@@ -450,6 +452,7 @@ function GraphWorld({
           <planeGeometry args={[2, 2]}>
             <instancedBufferAttribute attach="attributes-aNodeColor" args={[nodeColorArray, 3]} />
             <instancedBufferAttribute attach="attributes-aNodeAlpha" args={[nodeAlphaArray, 1]} />
+            <instancedBufferAttribute attach="attributes-aNodeHub" args={[nodeHubArray, 1]} />
           </planeGeometry>
           <shaderMaterial
             ref={shaderRef}
@@ -462,7 +465,7 @@ function GraphWorld({
           />
         </instancedMesh>
 
-        {/* Invisible spherical raycast proxies matching billboard scale */}
+        {/* Invisible spherical raycast proxies */}
         <instancedMesh
           ref={hitMeshRef}
           args={[undefined, undefined, graph.nodes.length]}
@@ -484,17 +487,26 @@ export function LeylineGraphScene({
   mode,
   siteTheme,
   active,
+  externalHoveredId = null,
   onSelectMod,
   onHoverChange,
+  onReady,
 }: Props) {
-  const [hoveredIndex, setHoveredIndex] = useState<number | null>(null);
+  const [pointerHoveredIndex, setPointerHoveredIndex] = useState<number | null>(null);
   const orbitRef = useRef({ yaw: 0.35, pitch: 0.16, dragging: false });
   const dragStartRef = useRef({ x: 0, y: 0, yaw: 0.35, pitch: 0.16 });
   const labelElsRef = useRef<Array<HTMLSpanElement | null>>([]);
+  const readyFiredRef = useRef(false);
+
+  const externalIndex =
+    externalHoveredId !== null && externalHoveredId !== undefined
+      ? (graph.nodeIndexById.get(externalHoveredId) ?? null)
+      : null;
+  const hoveredIndex = pointerHoveredIndex ?? externalIndex;
 
   const hubEntries = useMemo(() => {
     const out: Array<{ index: number; node: GraphNode }> = [];
-    for (const id of graph.topHubIds) {
+    for (const id of graph.topHubIds.slice(0, 12)) {
       const idx = graph.nodeIndexById.get(id);
       if (idx === undefined) continue;
       const node = graph.nodes[idx];
@@ -562,6 +574,12 @@ export function LeylineGraphScene({
           frameloop={active ? "always" : "never"}
           camera={{ position: [0, 0, 22], fov: 40 }}
           gl={{ alpha: true, antialias: false, powerPreference: "high-performance" }}
+          onCreated={() => {
+            if (!readyFiredRef.current) {
+              readyFiredRef.current = true;
+              onReady?.();
+            }
+          }}
         >
           <GraphWorld
             graph={graph}
@@ -571,23 +589,18 @@ export function LeylineGraphScene({
             hoveredIndex={hoveredIndex}
             hubEntries={hubEntries}
             labelElsRef={labelElsRef}
-            onHoverIndex={setHoveredIndex}
+            onHoverIndex={setPointerHoveredIndex}
             onSelectMod={onSelectMod}
           />
-          <EffectComposer multisampling={0}>
-            <Bloom
-              mipmapBlur
-              luminanceThreshold={1.02}
-              intensity={0.55}
-            />
-          </EffectComposer>
+          {siteTheme === "dark" ? (
+            <EffectComposer multisampling={0}>
+              <Bloom mipmapBlur luminanceThreshold={1.08} intensity={0.46} />
+            </EffectComposer>
+          ) : null}
         </Canvas>
 
-        {/* Crisp HTML labels for top dependency hubs (zero overlap with left hero text) */}
-        <div
-          aria-hidden
-          className="pointer-events-none absolute inset-0 overflow-hidden"
-        >
+        {/* Crisp HTML labels for top 12 dependency hubs */}
+        <div aria-hidden className="pointer-events-none absolute inset-0 overflow-hidden">
           {hubEntries.map((entry, idx) => (
             <span
               key={entry.node.id}
@@ -595,7 +608,7 @@ export function LeylineGraphScene({
                 labelElsRef.current[idx] = el;
               }}
               style={{ opacity: 0 }}
-              className="absolute left-0 top-0 whitespace-nowrap rounded-[2px] border border-rule/70 bg-surface/85 px-1.5 py-0.5 font-mono text-[10px] font-medium text-foreground shadow-sm backdrop-blur-[2px] transition-opacity duration-150"
+              className="absolute left-0 top-0 whitespace-nowrap rounded-[2px] border border-rule/80 bg-surface/90 px-1.5 py-0.5 font-mono text-xs font-medium text-foreground shadow-sm backdrop-blur-[2px] transition-opacity duration-150"
             >
               {displayName(entry.node.mod.name)}
             </span>

@@ -41,6 +41,7 @@ export function FilterSidebar({
 
   return (
     <aside
+      aria-label="Tag filters"
       className={cn(
         "flex h-fit flex-col gap-5 rounded-sm border border-rule bg-surface p-4 lg:sticky lg:top-24 lg:max-h-[calc(100vh-7rem)] lg:overflow-y-auto lg:overscroll-contain lg:[scrollbar-width:thin]",
         className,
@@ -48,7 +49,7 @@ export function FilterSidebar({
     >
       {showSideFilter ? (
         <div>
-          <div className="mb-2 text-xs font-semibold text-foreground">Side</div>
+          <h2 className="mb-2 text-xs font-semibold text-foreground">Side</h2>
           <ToggleGroup
             type="single"
             value={selectedSide || "any"}
@@ -57,26 +58,19 @@ export function FilterSidebar({
                 onSide("");
                 return;
               }
-              const count = sideCounts?.[value === "any" ? "all" : value] ?? 0;
+              const count = sideCounts?.[value] ?? 0;
               if (count > 0) onSide(value);
             }}
-            className="grid grid-cols-4 gap-1 rounded-sm border border-rule bg-background p-1"
+            className="flex flex-wrap gap-1 rounded-sm border border-rule bg-background p-1"
           >
             {(["any", "both", "client", "server"] as const).map((side) => {
               const count = sideCounts?.[side === "any" ? "all" : side];
               const isSelected = (selectedSide || "any") === side;
-              const isDisabled = side !== "any" && sideCounts !== undefined && count === 0 && !isSelected;
+              if (side !== "any" && sideCounts !== undefined && count === 0 && !isSelected) {
+                return null;
+              }
               return (
-                <ToggleGroupItem
-                  key={side}
-                  value={side}
-                  disabled={isDisabled}
-                  aria-disabled={isDisabled || undefined}
-                  className={cn(
-                    "capitalize",
-                    isDisabled && "cursor-not-allowed opacity-40 hover:text-muted",
-                  )}
-                >
+                <ToggleGroupItem key={side} value={side} className="text-[13px] capitalize">
                   {side === "any" ? "All" : side}
                 </ToggleGroupItem>
               );
@@ -87,11 +81,11 @@ export function FilterSidebar({
 
       <div>
         <div className="mb-2 flex items-center justify-between">
-          <span className="text-xs font-semibold text-foreground">Tags</span>
+          <h2 className="text-xs font-semibold uppercase tracking-wide text-foreground">Tags</h2>
           {selectedTags.length > 0 ? (
             <button
               type="button"
-              className="font-mono text-[11px] text-vermilion hover:underline"
+              className="text-xs font-medium text-muted hover:text-foreground hover:underline"
               onClick={onClearTags}
             >
               Clear ({selectedTags.length})
@@ -102,7 +96,7 @@ export function FilterSidebar({
           value={tagQuery}
           onChange={(event) => onTagQueryChange(event.target.value)}
           placeholder="Filter tags…"
-          className="mb-2.5 h-8 text-xs"
+          className="mb-2.5 h-8 text-[13px]"
         />
         <div className="flex max-h-[min(56vh,30rem)] flex-wrap content-start gap-1.5 overflow-y-auto overscroll-contain pr-1 [scrollbar-width:thin]">
           {filteredTags.map(([tag, count]) => (

@@ -1,6 +1,6 @@
 import type { EnrichedMod } from "./types";
 
-export type SortMode = "relevance" | "name" | "category" | "side";
+export type SortMode = "featured" | "name" | "category" | "side";
 
 export type IndexedMod = {
   mod: EnrichedMod;
@@ -13,6 +13,7 @@ export type IndexedMod = {
   filenameLower: string;
   tagsSet: Set<string>;
   tagsJoined: string;
+  featuredScore: number;
 };
 
 export type SearchIndex = {
@@ -34,9 +35,17 @@ export type QueryResult = {
   sideCounts: Record<string, number>;
 };
 
-export function buildSearchIndex(mods: EnrichedMod[]): SearchIndex {
+export function buildSearchIndex(
+  mods: EnrichedMod[],
+  downstreamCounts?: Map<string, number>,
+): SearchIndex {
   const entries: IndexedMod[] = mods.map((mod) => {
     const nameLower = mod.name.toLowerCase();
+    const depCount = downstreamCounts?.get(mod.file) ?? 0;
+    const isCore = mod.manual_tags.includes("core") || mod.tags.includes("core");
+    const featuredScore =
+      depCount * 10 + (isCore ? 25 : 0) + (mod.iconUrl ? 2 : 0);
+
     return {
       mod,
       nameLower,
@@ -48,6 +57,7 @@ export function buildSearchIndex(mods: EnrichedMod[]): SearchIndex {
       filenameLower: mod.filename.toLowerCase(),
       tagsSet: new Set(mod.tags),
       tagsJoined: mod.tags.join(" ").toLowerCase(),
+      featuredScore,
     };
   });
   return { entries, mods };
@@ -144,24 +154,26 @@ export function queryMods(index: SearchIndex, options: QueryOptions): QueryResul
     return true;
   });
 
-  const effectiveSort: SortMode =
-    trimmed && options.sort === "relevance"
-      ? "relevance"
-      : !trimmed && options.sort === "relevance"
-        ? "name"
-        : options.sort;
-
   finalScored.sort((a, b) => {
-    if (effectiveSort === "relevance") {
+    if (tokens.length > 0) {
       if (b.score !== a.score) return b.score - a.score;
+      if (b.entry.featuredScore !== a.entry.featuredScore) {
+        return b.entry.featuredScore - a.entry.featuredScore;
+      }
       return a.entry.mod.name.localeCompare(b.entry.mod.name);
     }
-    if (effectiveSort === "category") {
+    if (options.sort === "featured") {
+      if (b.entry.featuredScore !== a.entry.featuredScore) {
+        return b.entry.featuredScore - a.entry.featuredScore;
+      }
+      return a.entry.mod.name.localeCompare(b.entry.mod.name);
+    }
+    if (options.sort === "category") {
       const cat = a.entry.mod.category_title.localeCompare(b.entry.mod.category_title);
       if (cat !== 0) return cat;
       return a.entry.mod.name.localeCompare(b.entry.mod.name);
     }
-    if (effectiveSort === "side") {
+    if (options.sort === "side") {
       const side = a.entry.mod.side.localeCompare(b.entry.mod.side);
       if (side !== 0) return side;
       return a.entry.mod.name.localeCompare(b.entry.mod.name);

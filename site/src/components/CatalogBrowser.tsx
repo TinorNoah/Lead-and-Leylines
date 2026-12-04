@@ -1,35 +1,51 @@
 "use client";
 
+import dynamic from "next/dynamic";
 import { Command as CommandIcon, LayoutGrid, List, Rows3, Search, SlidersHorizontal, X } from "lucide-react";
-import { AnimatePresence, LayoutGroup, MotionConfig, motion } from "motion/react";
+import { MotionConfig } from "motion/react";
 import { useCallback, useEffect, useMemo, useRef, useState, useSyncExternalStore } from "react";
 
-import { AnimatedCounter } from "@/components/AnimatedCounter";
 import { CategoryCarousel } from "@/components/CategoryCarousel";
-import { CommandPalette } from "@/components/CommandPalette";
-import { EasterEggOverlay } from "@/components/EasterEggOverlay";
 import { EnchantedText } from "@/components/EnchantedText";
 import { FilterSidebar } from "@/components/FilterSidebar";
 import { LeylineGraphHero } from "@/components/LeylineGraphHero";
 import { MinecraftTooltip, useMinecraftTooltip } from "@/components/MinecraftTooltip";
 import { MobileFilterSheet } from "@/components/MobileFilterSheet";
+import type { CardDensity } from "@/components/ModCard";
 import { ModDetailDrawer, type ModConnections } from "@/components/ModDetailDrawer";
 import { ModList } from "@/components/ModList";
-import type { CardDensity } from "@/components/ModCard";
-import { ReleaseTimeline } from "@/components/ReleaseTimeline";
-import { VirtualizedModGrid, type GroupedSection } from "@/components/VirtualizedModGrid";
+import {
+  VirtualizedModGrid,
+  type DensityScrollAnchor,
+  type GroupedSection,
+} from "@/components/VirtualizedModGrid";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { computeLeylineGraph } from "@/lib/dependencies";
 import { triggerEasterEgg } from "@/lib/easterEggs";
 import {
+  useIsApplePlatform,
   useMediaQuery,
-  useModePreference,
   useReducedMotionPreference,
 } from "@/lib/preferences";
 import { buildSearchIndex, queryMods, type SortMode } from "@/lib/search";
 import type { CategorySummary, EnrichedMod } from "@/lib/types";
 import { cn } from "@/lib/utils";
+
+const CommandPalette = dynamic(
+  () => import("@/components/CommandPalette").then((m) => m.CommandPalette),
+  { ssr: false },
+);
+
+const ReleaseTimeline = dynamic(
+  () => import("@/components/ReleaseTimeline").then((m) => m.ReleaseTimeline),
+  { ssr: false },
+);
+
+const EasterEggOverlay = dynamic(
+  () => import("@/components/EasterEggOverlay").then((m) => m.EasterEggOverlay),
+  { ssr: false },
+);
 
 export type InitialQueryParams = {
   q?: string | null;
@@ -119,10 +135,33 @@ function getServerDensityPrefSnapshot(): CardDensity | null {
 }
 
 function parseSort(value: string | null): SortMode {
-  if (value === "name" || value === "category" || value === "side" || value === "relevance") {
+  if (value === "name" || value === "category" || value === "side" || value === "featured") {
     return value;
   }
-  return "relevance";
+  return "featured";
+}
+
+function buildNextUrl(fields: {
+  query: string;
+  selectedCategory: string;
+  selectedSide: string;
+  selectedTags: string[];
+  view: ViewMode;
+  sort: SortMode;
+  selectedModFile: string;
+}): string {
+  const params = new URLSearchParams();
+  const trimmed = fields.query.trim();
+  if (trimmed) params.set("q", trimmed);
+  if (fields.selectedCategory) params.set("category", fields.selectedCategory);
+  if (fields.selectedSide) params.set("side", fields.selectedSide);
+  if (fields.selectedTags.length > 0) params.set("tags", fields.selectedTags.join(","));
+  if (fields.view !== "cards") params.set("view", fields.view);
+  if (fields.sort !== "featured") params.set("sort", fields.sort);
+  if (fields.selectedModFile) params.set("mod", fields.selectedModFile);
+
+  const qs = params.toString();
+  return qs ? `${window.location.pathname}?${qs}` : window.location.pathname;
 }
 
 export function CatalogBrowser({
@@ -162,6 +201,11 @@ export function CatalogBrowser({
   const [selectedModFile, setSelectedModFile] = useState(
     () => initialQueryParams?.mod ?? "",
   );
+  const [drawerTrail, setDrawerTrail] = useState<EnrichedMod[]>(() => {
+    const initialFile = initialQueryParams?.mod ?? "";
+    const match = initialFile ? mods.find((m) => m.file === initialFile) : undefined;
+    return match ? [match] : [];
+  });
 
   const [tagQuery, setTagQuery] = useState("");
   const [mobileFiltersOpen, setMobileFiltersOpen] = useState(false);
@@ -175,6 +219,9 @@ export function CatalogBrowser({
     width: number;
     height: number;
   } | null>(null);
+  const [drawerReturnFocusEl, setDrawerReturnFocusEl] = useState<HTMLElement | null>(null);
+
+  const scrollAnchorRef = useRef<DensityScrollAnchor | null>(null);
 
   const openCommandPalette = useCallback(() => {
     setPaletteMounted(true);
@@ -195,37 +242,57 @@ export function CatalogBrowser({
   const searchRef = useRef<HTMLInputElement>(null);
   const toolbarRef = useRef<HTMLDivElement>(null);
 
-  const [mode] = useModePreference();
   const [, , reducedMotion] = useReducedMotionPreference();
+  const isApple = useIsApplePlatform();
   const isFinePointer = useMediaQuery("(hover: hover) and (pointer: fine)", false);
   const interactiveMotion = !reducedMotion;
   const { tooltipAnchor, scheduleTooltip, hideTooltip } = useMinecraftTooltip(
     isFinePointer && interactiveMotion,
   );
 
-  const modeTransition = useMemo(
-    () =>
-      mode === "lead"
-        ? { type: "spring" as const, stiffness: 420, damping: 34, mass: 0.8 }
-        : { duration: 0.32, ease: [0.22, 1, 0.36, 1] as const },
-    [mode],
+  const modByFile = useMemo(() => new Map(mods.map((m) => [m.file, m])), [mods]);
+  const leylineGraph = useMemo(() => computeLeylineGraph(mods), [mods]);
+  const downstreamCountMap = useMemo(() => {
+    const counts = new Map<string, number>();
+    for (const [id, deps] of leylineGraph.downstream.entries()) {
+      counts.set(id, deps.length);
+    }
+    return counts;
+  }, [leylineGraph.downstream]);
+  const searchIndex = useMemo(
+    () => buildSearchIndex(mods, downstreamCountMap),
+    [mods, downstreamCountMap],
   );
 
-  // Keep state synced if user hits browser Back/Forward.
+  // Sync state when navigating Back/Forward in browser history.
   useEffect(() => {
     function onPopState() {
       const params = new URLSearchParams(window.location.search);
+      const nextModFile = params.get("mod") ?? "";
       setQuery(params.get("q") ?? "");
       setSelectedCategory(params.get("category") ?? "");
       setSelectedSide(params.get("side") ?? "");
       setSelectedTags(parseList(params.get("tags")));
       setExplicitView(parseViewOrNull(params.get("view")));
       setSort(parseSort(params.get("sort")));
-      setSelectedModFile(params.get("mod") ?? "");
+      setSelectedModFile(nextModFile);
+      if (!nextModFile) {
+        setDrawerTrail([]);
+        setDrawerOriginRect(null);
+      } else {
+        const match = modByFile.get(nextModFile);
+        if (match) {
+          setDrawerTrail((prev) =>
+            prev.some((m) => m.file === nextModFile)
+              ? prev.slice(0, prev.findIndex((m) => m.file === nextModFile) + 1)
+              : [match],
+          );
+        }
+      }
     }
     window.addEventListener("popstate", onPopState);
     return () => window.removeEventListener("popstate", onPopState);
-  }, []);
+  }, [modByFile]);
 
   // Keyboard shortcuts: Cmd/Ctrl+K toggles command palette; '/' focuses inline search.
   useEffect(() => {
@@ -254,31 +321,24 @@ export function CatalogBrowser({
     return () => window.removeEventListener("keydown", onKeyDown);
   }, []);
 
-  // Sync URL cleanly via history.replaceState (zero Next.js RSC roundtrips).
+  // Debounced URL sync for search/filters via replaceState (preserves ?mod=).
   useEffect(() => {
     const handle = window.setTimeout(() => {
-      const params = new URLSearchParams();
-      const trimmed = query.trim();
-      if (trimmed) params.set("q", trimmed);
-      if (selectedCategory) params.set("category", selectedCategory);
-      if (selectedSide) params.set("side", selectedSide);
-      if (selectedTags.length > 0) params.set("tags", selectedTags.join(","));
-      if (view !== "cards") params.set("view", view);
-      if (sort !== "relevance") params.set("sort", sort);
-      if (selectedModFile) params.set("mod", selectedModFile);
-
-      const qs = params.toString();
-      const nextUrl = qs ? `${window.location.pathname}?${qs}` : window.location.pathname;
+      const nextUrl = buildNextUrl({
+        query,
+        selectedCategory,
+        selectedSide,
+        selectedTags,
+        view,
+        sort,
+        selectedModFile,
+      });
       if (`${window.location.pathname}${window.location.search}` !== nextUrl) {
         window.history.replaceState(null, "", nextUrl);
       }
     }, URL_SYNC_DEBOUNCE_MS);
     return () => window.clearTimeout(handle);
   }, [query, selectedCategory, selectedSide, selectedTags, view, sort, selectedModFile]);
-
-  const searchIndex = useMemo(() => buildSearchIndex(mods), [mods]);
-  const leylineGraph = useMemo(() => computeLeylineGraph(mods), [mods]);
-  const modByFile = useMemo(() => new Map(mods.map((m) => [m.file, m])), [mods]);
 
   const queryResult = useMemo(
     () =>
@@ -350,15 +410,56 @@ export function CatalogBrowser({
     return { upstream, downstream };
   }, [selectedMod, leylineGraph, modByFile]);
 
+  const getTooltipCounts = useCallback(
+    (file: string) => ({
+      upstream: leylineGraph.upstream.get(file)?.length ?? 0,
+      downstream: leylineGraph.downstream.get(file)?.length ?? 0,
+    }),
+    [leylineGraph],
+  );
+
   const toggleTag = useCallback((tag: string) => {
     setSelectedTags((prev) =>
       prev.includes(tag) ? prev.filter((item) => item !== tag) : [...prev, tag],
     );
   }, []);
 
+  const pushModUrl = useCallback(
+    (modFile: string) => {
+      const nextUrl = buildNextUrl({
+        query,
+        selectedCategory,
+        selectedSide,
+        selectedTags,
+        view,
+        sort,
+        selectedModFile: modFile,
+      });
+      if (`${window.location.pathname}${window.location.search}` !== nextUrl) {
+        window.history.pushState(null, "", nextUrl);
+      }
+    },
+    [query, selectedCategory, selectedSide, selectedTags, view, sort],
+  );
+
   const openMod = useCallback(
-    (mod: EnrichedMod, originRect?: DOMRect | null) => {
+    (
+      mod: EnrichedMod,
+      originRect?: DOMRect | null,
+      triggerEl?: HTMLElement | null,
+      inDrawer = false,
+    ) => {
       hideTooltip();
+      if (!inDrawer) {
+        const trigger =
+          triggerEl ??
+          (document.activeElement instanceof HTMLElement ? document.activeElement : null);
+        setDrawerReturnFocusEl(trigger);
+        setDrawerTrail([mod]);
+      } else {
+        setDrawerTrail((prev) => [...prev, mod]);
+      }
+
       setDrawerOriginRect(
         originRect
           ? {
@@ -370,9 +471,28 @@ export function CatalogBrowser({
           : null,
       );
       setSelectedModFile(mod.file);
+      pushModUrl(mod.file);
     },
-    [hideTooltip],
+    [hideTooltip, pushModUrl],
   );
+
+  const closeDrawer = useCallback(() => {
+    setSelectedModFile("");
+    setDrawerOriginRect(null);
+    setDrawerTrail([]);
+    const nextUrl = buildNextUrl({
+      query,
+      selectedCategory,
+      selectedSide,
+      selectedTags,
+      view,
+      sort,
+      selectedModFile: "",
+    });
+    if (`${window.location.pathname}${window.location.search}` !== nextUrl) {
+      window.history.replaceState(null, "", nextUrl);
+    }
+  }, [query, selectedCategory, selectedSide, selectedTags, view, sort]);
 
   const handleViewChange = useCallback(
     (next: ViewMode) => {
@@ -391,6 +511,22 @@ export function CatalogBrowser({
   const handleDensityChange = useCallback(
     (next: CardDensity) => {
       hideTooltip();
+      if (next !== density) {
+        const toolbarBottom = toolbarRef.current?.getBoundingClientRect().bottom ?? 0;
+        const cards = Array.from(
+          document.querySelectorAll<HTMLElement>("[data-mod-file]"),
+        );
+        const anchorCard = cards.find((el) => {
+          const r = el.getBoundingClientRect();
+          return r.bottom > toolbarBottom + 4;
+        });
+        if (anchorCard?.dataset.modFile) {
+          scrollAnchorRef.current = {
+            file: anchorCard.dataset.modFile,
+            topOffset: anchorCard.getBoundingClientRect().top,
+          };
+        }
+      }
       try {
         localStorage.setItem("ll-density", next);
         window.dispatchEvent(new Event("ll-density-change"));
@@ -398,7 +534,7 @@ export function CatalogBrowser({
         // Ignore storage errors.
       }
     },
-    [hideTooltip],
+    [density, hideTooltip],
   );
 
   const resetFilters = useCallback(() => {
@@ -419,13 +555,12 @@ export function CatalogBrowser({
     [categories],
   );
 
+  const hasSearchQuery = query.trim().length > 0;
   const activeFilterCount =
     (selectedCategory ? 1 : 0) +
     (selectedSide ? 1 : 0) +
     selectedTags.length +
-    (query.trim() ? 1 : 0);
-
-  const filterTransitionKey = `${query}|${selectedCategory}|${selectedSide}|${selectedTags.join(",")}|${sort}`;
+    (hasSearchQuery ? 1 : 0);
 
   const filterProps = {
     selectedSide,
@@ -442,553 +577,506 @@ export function CatalogBrowser({
 
   return (
     <MotionConfig reducedMotion={reducedMotion ? "always" : "user"}>
-      <LayoutGroup id="catalog-views">
-        <div className="mx-auto w-full max-w-[1440px] px-4 pb-16 sm:px-6 lg:px-8">
-          <LeylineGraphHero
-            graph={leylineGraph}
-            categoryCount={categories.length}
-            onSelectMod={(mod) => openMod(mod, null)}
-            onOpenPalette={openCommandPalette}
-            onOpenTimeline={openTimeline}
-            onJumpToIndex={() =>
-              toolbarRef.current?.scrollIntoView({
-                behavior: reducedMotion ? "auto" : "smooth",
-              })
-            }
-          />
+      <div className="mx-auto w-full max-w-[1440px] px-4 pb-16 sm:px-6 lg:px-8">
+        <LeylineGraphHero
+          graph={leylineGraph}
+          categoryCount={categories.length}
+          onSelectMod={(mod) => openMod(mod, null)}
+          onOpenPalette={openCommandPalette}
+          onJumpToIndex={() =>
+            toolbarRef.current?.scrollIntoView({
+              behavior: reducedMotion ? "auto" : "smooth",
+            })
+          }
+        />
 
-          <CategoryCarousel
-            categories={categories}
-            categoryCounts={queryResult.categoryCounts}
-            mods={mods}
-            downstream={leylineGraph.downstream}
-            totalModCount={mods.length}
-            selectedCategory={selectedCategory}
-            onSelectCategory={setSelectedCategory}
-          />
+        <CategoryCarousel
+          categories={categories}
+          categoryCounts={queryResult.categoryCounts}
+          mods={mods}
+          downstream={leylineGraph.downstream}
+          totalModCount={mods.length}
+          selectedCategory={selectedCategory}
+          onSelectCategory={setSelectedCategory}
+        />
 
-          {/* Sticky toolbar */}
-          <div
-            ref={toolbarRef}
-            className="sticky top-0 z-20 -mx-4 mt-4 border-b border-rule bg-background/95 px-4 py-3 backdrop-blur-sm sm:-mx-6 sm:px-6 lg:-mx-8 lg:px-8"
-          >
-            <div className="flex flex-col gap-2.5 lg:flex-row lg:items-center lg:justify-between">
-              <form
-                className="relative flex-1"
-                onSubmit={(event) => {
-                  event.preventDefault();
-                  searchRef.current?.blur();
+        {/* Sticky toolbar */}
+        <div
+          ref={toolbarRef}
+          className="sticky top-0 z-20 -mx-4 mt-4 border-b border-rule bg-background/95 px-4 py-3 backdrop-blur-sm sm:-mx-6 sm:px-6 lg:-mx-8 lg:px-8"
+        >
+          <div className="flex flex-col gap-2.5 lg:flex-row lg:items-center lg:justify-between">
+            <form
+              className="relative flex-1"
+              onSubmit={(event) => {
+                event.preventDefault();
+                searchRef.current?.blur();
+              }}
+            >
+              <Search className="pointer-events-none absolute left-3 top-1/2 h-4 w-4 -translate-y-1/2 text-muted" />
+              <Input
+                ref={searchRef}
+                value={query}
+                onChange={(event) => {
+                  const next = event.target.value;
+                  setQuery(next);
+                  if (next.trim().toLowerCase() === "/leyline") {
+                    triggerEasterEgg("reality-collision");
+                  }
                 }}
+                placeholder="Search mods, tags, or jar names…"
+                className="h-10 pl-9 pr-24 text-[14px]"
+                autoComplete="off"
+                spellCheck={false}
+              />
+              <div className="absolute right-2.5 top-1/2 flex -translate-y-1/2 items-center gap-1.5">
+                {hasSearchQuery ? (
+                  <span
+                    aria-hidden
+                    className="hidden max-w-[110px] truncate rounded-sm border border-accent-border/60 bg-accent-soft px-1.5 py-0.5 font-mono text-xs text-accent-text sm:inline-block"
+                  >
+                    <EnchantedText text={query.trim()} triggerOnChange duration={340} />
+                  </span>
+                ) : null}
+                {query ? (
+                  <button
+                    type="button"
+                    aria-label="Clear search"
+                    onClick={() => {
+                      setQuery("");
+                      searchRef.current?.focus();
+                    }}
+                    className="rounded-sm p-1 text-muted hover:bg-surface-alt hover:text-foreground"
+                  >
+                    <X className="h-3.5 w-3.5" />
+                  </button>
+                ) : (
+                  <kbd className="hidden rounded-sm border border-rule bg-surface px-1.5 py-0.5 font-mono text-xs text-muted sm:inline">
+                    /
+                  </kbd>
+                )}
+              </div>
+            </form>
+
+            <div className="flex flex-wrap items-center justify-between gap-2 lg:justify-end">
+              {/* Desktop side filter pills (hide zero-count options unless active) */}
+              <div
+                role="group"
+                aria-label="Filter by mod side"
+                className="hidden items-center rounded-sm border border-rule bg-surface p-0.5 md:flex"
               >
-                <Search className="pointer-events-none absolute left-3 top-1/2 h-4 w-4 -translate-y-1/2 text-muted" />
-                <Input
-                  ref={searchRef}
-                  value={query}
+                {(
+                  [
+                    ["", "All", queryResult.sideCounts.all],
+                    ["both", "Both", queryResult.sideCounts.both],
+                    ["client", "Client", queryResult.sideCounts.client],
+                    ["server", "Server", queryResult.sideCounts.server],
+                  ] as const
+                ).map(([value, label, count]) => {
+                  const active = selectedSide === value;
+                  const numericCount = count ?? 0;
+                  if (value !== "" && numericCount === 0 && !active) {
+                    return null;
+                  }
+                  return (
+                    <button
+                      key={label}
+                      type="button"
+                      aria-pressed={active}
+                      onClick={() => setSelectedSide(value)}
+                      className={cn(
+                        "inline-flex items-center gap-1.5 rounded-sm px-2.5 py-1 text-[13px] font-medium transition-colors",
+                        active
+                          ? "bg-accent text-accent-contrast"
+                          : "text-muted hover:text-foreground",
+                      )}
+                    >
+                      <span>{label}</span>
+                      <span
+                        className={cn(
+                          "font-mono text-xs tabular-nums",
+                          active ? "opacity-90" : "opacity-85",
+                        )}
+                      >
+                        {numericCount}
+                      </span>
+                    </button>
+                  );
+                })}
+              </div>
+
+              <div className="flex flex-wrap items-center gap-2">
+                <label className="sr-only" htmlFor="sort-select">
+                  Sort mods
+                </label>
+                <select
+                  id="sort-select"
+                  value={hasSearchQuery ? "__best_match" : sort}
                   onChange={(event) => {
-                    const next = event.target.value;
-                    setQuery(next);
-                    if (next.trim().toLowerCase() === "/leyline") {
-                      triggerEasterEgg("reality-collision");
+                    const nextVal = event.target.value;
+                    if (nextVal !== "__best_match") {
+                      setSort(nextVal as SortMode);
                     }
                   }}
-                  placeholder="Search mods, tags, or jar names…"
-                  className="h-10 pl-9 pr-24"
-                  autoComplete="off"
-                  spellCheck={false}
-                />
-                <div className="absolute right-2.5 top-1/2 flex -translate-y-1/2 items-center gap-1.5">
-                  {query.trim() ? (
-                    <span
-                      aria-hidden
-                      className="hidden max-w-[110px] truncate rounded-sm border border-accent-border/60 bg-accent-soft px-1.5 py-0.5 font-mono text-[10px] text-accent-text sm:inline-block"
-                    >
-                      <EnchantedText text={query.trim()} triggerOnChange duration={340} />
+                  className="h-8 rounded-sm border border-rule bg-surface px-2.5 text-[13px] font-medium text-foreground outline-none focus:border-accent"
+                >
+                  {hasSearchQuery ? (
+                    <option value="__best_match">Sort: Best match</option>
+                  ) : null}
+                  <option value="featured">Sort: Featured</option>
+                  <option value="name">Sort: Name A–Z</option>
+                  <option value="category">Sort: Category</option>
+                  <option value="side">Sort: Side</option>
+                </select>
+
+                <Button
+                  type="button"
+                  variant="outline"
+                  size="sm"
+                  onClick={openCommandPalette}
+                  title={`Open command palette (${isApple ? "⌘K" : "Ctrl K"})`}
+                  className="hidden gap-1.5 font-mono text-xs [@media(hover:hover)]:inline-flex"
+                >
+                  {isApple ? (
+                    <>
+                      <CommandIcon className="h-3.5 w-3.5 text-accent-text" />
+                      <span>K</span>
+                    </>
+                  ) : (
+                    <span>Ctrl K</span>
+                  )}
+                </Button>
+
+                <Button
+                  type="button"
+                  variant="outline"
+                  size="sm"
+                  className="text-[13px] lg:hidden"
+                  onClick={() => setMobileFiltersOpen(true)}
+                >
+                  <SlidersHorizontal className="h-3.5 w-3.5" />
+                  <span>Filters</span>
+                  {activeFilterCount > 0 ? (
+                    <span className="rounded-sm bg-accent px-1.5 py-0.2 font-mono text-xs text-accent-contrast">
+                      {activeFilterCount}
                     </span>
                   ) : null}
-                  {query ? (
-                    <button
-                      type="button"
-                      aria-label="Clear search"
-                      onClick={() => {
-                        setQuery("");
-                        searchRef.current?.focus();
-                      }}
-                      className="rounded-sm p-1 text-muted hover:bg-surface-alt hover:text-foreground"
-                    >
-                      <X className="h-3.5 w-3.5" />
-                    </button>
-                  ) : (
-                    <kbd className="hidden rounded-sm border border-rule bg-surface px-1.5 py-0.5 font-mono text-[10px] text-muted sm:inline">
-                      /
-                    </kbd>
-                  )}
-                </div>
-              </form>
+                </Button>
 
-              <div className="flex flex-wrap items-center justify-between gap-2 lg:justify-end">
-                {/* Desktop side filter pills */}
                 <div
                   role="group"
-                  aria-label="Filter by mod side"
-                  className="hidden items-center rounded-sm border border-rule bg-surface p-0.5 md:flex"
+                  aria-label="View mode"
+                  className="flex rounded-sm border border-rule bg-surface p-0.5"
                 >
                   {(
                     [
-                      ["", "All", queryResult.sideCounts.all],
-                      ["both", "Both", queryResult.sideCounts.both],
-                      ["client", "Client", queryResult.sideCounts.client],
-                      ["server", "Server", queryResult.sideCounts.server],
+                      ["cards", LayoutGrid, "Cards"],
+                      ["list", List, "List"],
+                      ["grouped", Rows3, "Grouped"],
                     ] as const
-                  ).map(([value, label, count]) => {
-                    const active = selectedSide === value;
-                    const numericCount = count ?? 0;
-                    const disabled = value !== "" && numericCount === 0 && !active;
+                  ).map(([viewKey, Icon, label]) => {
+                    const active = view === viewKey;
                     return (
                       <button
-                        key={label}
+                        key={viewKey}
                         type="button"
-                        disabled={disabled}
-                        aria-disabled={disabled || undefined}
-                        onClick={() => {
-                          if (!disabled) setSelectedSide(value);
-                        }}
+                        title={label}
+                        aria-pressed={active}
+                        onClick={() => handleViewChange(viewKey)}
                         className={cn(
-                          "relative inline-flex items-center gap-1 rounded-sm px-2.5 py-1 text-xs font-medium transition-colors",
+                          "inline-flex items-center gap-1.5 rounded-sm px-2.5 py-1 text-[13px] font-medium transition-colors",
                           active
-                            ? "text-accent-contrast"
-                            : disabled
-                              ? "cursor-not-allowed text-muted/45 opacity-45"
-                              : "text-muted hover:text-foreground",
+                            ? "bg-accent text-accent-contrast"
+                            : "text-muted hover:text-foreground",
                         )}
                       >
-                        {active ? (
-                          <motion.span
-                            layoutId="active-side-pill"
-                            transition={modeTransition}
-                            className="absolute inset-0 rounded-sm bg-accent"
-                          />
-                        ) : null}
-                        <span className="relative z-10">{label}</span>
-                        <span
-                          className={cn(
-                            "relative z-10 font-mono text-[10px] tabular-nums",
-                            active ? "opacity-90" : "opacity-85",
-                          )}
-                        >
-                          {numericCount}
-                        </span>
+                        <Icon className="h-3.5 w-3.5" />
+                        <span className="hidden sm:inline">{label}</span>
                       </button>
                     );
                   })}
                 </div>
 
-                <div className="flex flex-wrap items-center gap-2">
-                  <label className="sr-only" htmlFor="sort-select">
-                    Sort mods
-                  </label>
-                  <select
-                    id="sort-select"
-                    value={sort}
-                    onChange={(event) => setSort(event.target.value as SortMode)}
-                    className="h-8 rounded-sm border border-rule bg-surface px-2.5 text-xs font-medium text-foreground outline-none focus:border-accent"
-                  >
-                    <option value="relevance">
-                      {query.trim() ? "Sort: Relevance" : "Sort: A–Z"}
-                    </option>
-                    <option value="name">Sort: Name A–Z</option>
-                    <option value="category">Sort: Category</option>
-                    <option value="side">Sort: Side</option>
-                  </select>
-
-                  <Button
-                    type="button"
-                    variant="outline"
-                    size="sm"
-                    onClick={openCommandPalette}
-                    title="Open command palette (⌘K)"
-                    className="gap-1.5 font-mono text-xs"
-                  >
-                    <CommandIcon className="h-3.5 w-3.5 text-accent-text" />
-                    <span className="hidden sm:inline">K</span>
-                  </Button>
-
-                  <Button
-                    type="button"
-                    variant="outline"
-                    size="sm"
-                    className="lg:hidden"
-                    onClick={() => setMobileFiltersOpen(true)}
-                  >
-                    <SlidersHorizontal className="h-3.5 w-3.5" />
-                    <span>Filters</span>
-                    {activeFilterCount > 0 ? (
-                      <span className="rounded-sm bg-accent px-1.5 py-0.2 font-mono text-[10px] text-accent-contrast">
-                        {activeFilterCount}
-                      </span>
-                    ) : null}
-                  </Button>
-
-                  <div className="flex rounded-sm border border-rule bg-surface p-0.5">
-                    {(
-                      [
-                        ["cards", LayoutGrid, "Cards"],
-                        ["list", List, "List"],
-                        ["grouped", Rows3, "Grouped"],
-                      ] as const
-                    ).map(([viewKey, Icon, label]) => {
-                      const active = view === viewKey;
-                      return (
-                        <button
-                          key={viewKey}
-                          type="button"
-                          title={label}
-                          onClick={() => handleViewChange(viewKey)}
-                          className={cn(
-                            "relative inline-flex items-center gap-1.5 rounded-sm px-2.5 py-1 text-xs font-medium transition-colors",
-                            active
-                              ? "text-accent-contrast"
-                              : "text-muted hover:text-foreground",
-                          )}
-                        >
-                          {active ? (
-                            <motion.span
-                              layoutId="active-view-pill"
-                              transition={modeTransition}
-                              className="absolute inset-0 rounded-sm bg-accent"
-                            />
-                          ) : null}
-                          <Icon className="relative z-10 h-3.5 w-3.5" />
-                          <span className="relative z-10 hidden sm:inline">{label}</span>
-                        </button>
-                      );
-                    })}
-                  </div>
-
-                  {/* Card density toggle */}
-                  <div
-                    role="group"
-                    aria-label="Card density"
-                    className="flex rounded-sm border border-rule bg-surface p-0.5"
-                  >
-                    {(
-                      [
-                        ["comfortable", "Comfortable"],
-                        ["compact", "Compact"],
-                      ] as const
-                    ).map(([densityKey, label]) => {
-                      const active = density === densityKey;
-                      return (
-                        <button
-                          key={densityKey}
-                          type="button"
-                          aria-pressed={active}
-                          onClick={() => handleDensityChange(densityKey)}
-                          className={cn(
-                            "relative inline-flex items-center rounded-sm px-2 py-1 text-xs font-medium transition-colors",
-                            active
-                              ? "text-accent-contrast"
-                              : "text-muted hover:text-foreground",
-                          )}
-                        >
-                          {active ? (
-                            <motion.span
-                              layoutId="active-density-pill"
-                              transition={modeTransition}
-                              className="absolute inset-0 rounded-sm bg-accent"
-                            />
-                          ) : null}
-                          <span className="relative z-10">{label}</span>
-                        </button>
-                      );
-                    })}
-                  </div>
+                {/* Card density toggle */}
+                <div
+                  role="group"
+                  aria-label="Card density"
+                  className="flex rounded-sm border border-rule bg-surface p-0.5"
+                >
+                  {(
+                    [
+                      ["comfortable", "Comfortable"],
+                      ["compact", "Compact"],
+                    ] as const
+                  ).map(([densityKey, label]) => {
+                    const active = density === densityKey;
+                    return (
+                      <button
+                        key={densityKey}
+                        type="button"
+                        aria-pressed={active}
+                        onClick={() => handleDensityChange(densityKey)}
+                        className={cn(
+                          "inline-flex items-center rounded-sm px-2 py-1 text-[13px] font-medium transition-colors",
+                          active
+                            ? "bg-accent text-accent-contrast"
+                            : "text-muted hover:text-foreground",
+                        )}
+                      >
+                        {label}
+                      </button>
+                    );
+                  })}
                 </div>
               </div>
             </div>
+          </div>
 
-            {/* Result count & active-filter chips */}
-            <div className="mt-2.5 flex flex-wrap items-center gap-1.5 text-xs">
-              <span
-                aria-live="polite"
-                className="inline-flex items-center gap-1 rounded-sm border border-rule bg-surface px-2 py-0.5 font-mono text-[11px] font-medium tabular-nums text-foreground"
+          {/* Result count & active-filter chips */}
+          <div className="mt-2.5 flex flex-wrap items-center gap-1.5 text-xs">
+            <span
+              aria-live="polite"
+              className="inline-flex items-center gap-1 rounded-sm border border-rule bg-surface px-2.5 py-0.5 font-mono text-xs font-medium tabular-nums text-foreground"
+            >
+              {filtered.length}/{mods.length}
+              <span className="text-muted">mods</span>
+            </span>
+
+            {selectedCategory ? (
+              <button
+                type="button"
+                aria-label={`Clear category filter ${activeCategoryTitle}`}
+                onClick={() => setSelectedCategory("")}
+                className="inline-flex items-center gap-1 rounded-sm border border-accent-border bg-accent-soft px-2 py-0.5 text-[13px] font-medium text-accent-text transition-colors hover:bg-accent/20"
               >
-                <AnimatedCounter value={filtered.length} duration={260} />/{mods.length}
-                <span className="text-muted">mods</span>
-              </span>
+                <span>
+                  Category:{" "}
+                  <EnchantedText text={activeCategoryTitle} triggerOnChange duration={380} />
+                </span>
+                <X className="h-3.5 w-3.5" />
+              </button>
+            ) : null}
 
-              <AnimatePresence initial={false}>
-                {selectedCategory ? (
-                  <motion.button
-                    key="chip-category"
-                    layout
-                    initial={{ opacity: 0, scale: 0.92 }}
-                    animate={{ opacity: 1, scale: 1 }}
-                    exit={{ opacity: 0, scale: 0.92 }}
-                    type="button"
-                    aria-label={`Clear category filter ${activeCategoryTitle}`}
-                    onClick={() => setSelectedCategory("")}
-                    className="inline-flex items-center gap-1 rounded-sm border border-accent-border bg-accent-soft px-2 py-0.5 font-medium text-accent-text transition-colors hover:bg-accent/20"
-                  >
-                    <span>
-                      Category:{" "}
-                      <EnchantedText text={activeCategoryTitle} triggerOnChange duration={380} />
-                    </span>
-                    <X className="h-3 w-3" />
-                  </motion.button>
-                ) : null}
-                {selectedSide ? (
-                  <motion.button
-                    key="chip-side"
-                    layout
-                    initial={{ opacity: 0, scale: 0.92 }}
-                    animate={{ opacity: 1, scale: 1 }}
-                    exit={{ opacity: 0, scale: 0.92 }}
-                    type="button"
-                    aria-label={`Clear side filter ${selectedSide}`}
-                    onClick={() => setSelectedSide("")}
-                    className="inline-flex items-center gap-1 rounded-sm border border-accent-border bg-accent-soft px-2 py-0.5 font-medium capitalize text-accent-text transition-colors hover:bg-accent/20"
-                  >
-                    <span>Side: {selectedSide}</span>
-                    <X className="h-3 w-3" />
-                  </motion.button>
-                ) : null}
-                {selectedTags.map((tag) => (
-                  <motion.button
-                    key={`chip-tag-${tag}`}
-                    layout
-                    initial={{ opacity: 0, scale: 0.92 }}
-                    animate={{ opacity: 1, scale: 1 }}
-                    exit={{ opacity: 0, scale: 0.92 }}
-                    type="button"
-                    aria-label={`Remove tag filter ${tag}`}
-                    onClick={() => toggleTag(tag)}
-                    className="inline-flex items-center gap-1 rounded-sm border border-accent-border bg-accent-soft px-2 py-0.5 font-mono text-accent-text transition-colors hover:bg-accent/20"
-                  >
-                    <span>#{tag}</span>
-                    <X className="h-3 w-3" />
-                  </motion.button>
-                ))}
-                {query.trim() ? (
-                  <motion.button
-                    key="chip-query"
-                    layout
-                    initial={{ opacity: 0, scale: 0.92 }}
-                    animate={{ opacity: 1, scale: 1 }}
-                    exit={{ opacity: 0, scale: 0.92 }}
-                    type="button"
-                    aria-label={`Clear search filter ${query.trim()}`}
-                    onClick={() => setQuery("")}
-                    className="inline-flex items-center gap-1 rounded-sm border border-rule bg-surface px-2 py-0.5 text-foreground transition-colors hover:border-rule-strong"
-                  >
-                    <span>&ldquo;{query.trim()}&rdquo;</span>
-                    <X className="h-3 w-3" />
-                  </motion.button>
-                ) : null}
-              </AnimatePresence>
+            {selectedSide ? (
+              <button
+                type="button"
+                aria-label={`Clear side filter ${selectedSide}`}
+                onClick={() => setSelectedSide("")}
+                className="inline-flex items-center gap-1 rounded-sm border border-accent-border bg-accent-soft px-2 py-0.5 text-[13px] font-medium capitalize text-accent-text transition-colors hover:bg-accent/20"
+              >
+                <span>Side: {selectedSide}</span>
+                <X className="h-3.5 w-3.5" />
+              </button>
+            ) : null}
 
-              {activeFilterCount > 1 ? (
-                <button
-                  type="button"
-                  onClick={resetFilters}
-                  className="ml-1 font-mono text-[11px] text-vermilion hover:underline"
-                >
-                  Clear all
-                </button>
-              ) : null}
-            </div>
+            {selectedTags.map((tag) => (
+              <button
+                key={`chip-tag-${tag}`}
+                type="button"
+                aria-label={`Remove tag filter ${tag}`}
+                onClick={() => toggleTag(tag)}
+                className="inline-flex items-center gap-1 rounded-sm border border-accent-border bg-accent-soft px-2 py-0.5 text-[13px] font-medium text-accent-text transition-colors hover:bg-accent/20"
+              >
+                <span>{tag}</span>
+                <X className="h-3.5 w-3.5" />
+              </button>
+            ))}
+
+            {hasSearchQuery ? (
+              <button
+                type="button"
+                aria-label={`Clear search filter ${query.trim()}`}
+                onClick={() => setQuery("")}
+                className="inline-flex items-center gap-1 rounded-sm border border-rule bg-surface px-2 py-0.5 text-[13px] text-foreground transition-colors hover:border-rule-strong"
+              >
+                <span>&ldquo;{query.trim()}&rdquo;</span>
+                <X className="h-3.5 w-3.5" />
+              </button>
+            ) : null}
+
+            {activeFilterCount > 1 ? (
+              <button
+                type="button"
+                onClick={resetFilters}
+                className="ml-1 rounded-sm px-2 py-0.5 text-[13px] font-medium text-muted transition-colors hover:bg-surface-alt hover:text-foreground"
+              >
+                Clear all
+              </button>
+            ) : null}
           </div>
-
-          {/* Main layout */}
-          <div className="mt-5 grid grid-cols-[minmax(0,1fr)] gap-6 lg:grid-cols-[260px_minmax(0,1fr)]">
-            <div className="hidden lg:block">
-              <FilterSidebar {...filterProps} />
-            </div>
-
-            <section className="min-w-0 space-y-4">
-              <AnimatePresence mode="wait" initial={false}>
-                {filtered.length === 0 ? (
-                  <motion.div
-                    key="empty"
-                    initial={{ opacity: 0, y: 8 }}
-                    animate={{ opacity: 1, y: 0 }}
-                    exit={{ opacity: 0, y: -8 }}
-                    transition={modeTransition}
-                    className="rounded-sm border border-dashed border-rule-strong bg-surface p-10 text-center"
-                  >
-                    <p className="font-display text-lg text-foreground">No mods match these filters</p>
-                    <p className="mt-1 text-sm text-muted">
-                      Try clearing a category, side, or tag filter.
-                    </p>
-                    <Button variant="outline" size="sm" className="mt-4" onClick={resetFilters}>
-                      Reset filters
-                    </Button>
-                  </motion.div>
-                ) : view === "cards" ? (
-                  <motion.div
-                    key="view-cards"
-                    initial={{ opacity: 0, y: 8 }}
-                    animate={{ opacity: 1, y: 0 }}
-                    exit={{ opacity: 0, y: -6 }}
-                    transition={modeTransition}
-                  >
-                    <VirtualizedModGrid
-                      view="cards"
-                      mode={mode}
-                      density={density}
-                      filterTransitionKey={filterTransitionKey}
-                      mods={filtered}
-                      grouped={[]}
-                      selectedFile={selectedModFile}
-                      tiltEnabled={isFinePointer && interactiveMotion}
-                      validCategorySlugs={validCategorySlugs}
-                      onOpen={openMod}
-                      onTagClick={toggleTag}
-                      onSelectCategory={setSelectedCategory}
-                      onHoverStart={scheduleTooltip}
-                      onHoverEnd={hideTooltip}
-                    />
-                  </motion.div>
-                ) : view === "list" ? (
-                  <motion.div
-                    key="view-list"
-                    initial={{ opacity: 0, y: 8 }}
-                    animate={{ opacity: 1, y: 0 }}
-                    exit={{ opacity: 0, y: -6 }}
-                    transition={modeTransition}
-                  >
-                    <ModList
-                      mods={filtered}
-                      mode={mode}
-                      selectedFile={selectedModFile}
-                      onOpen={openMod}
-                      onTagClick={toggleTag}
-                      onHoverStart={scheduleTooltip}
-                      onHoverEnd={hideTooltip}
-                    />
-                  </motion.div>
-                ) : (
-                  <motion.div
-                    key="view-grouped"
-                    initial={{ opacity: 0, y: 8 }}
-                    animate={{ opacity: 1, y: 0 }}
-                    exit={{ opacity: 0, y: -6 }}
-                    transition={modeTransition}
-                  >
-                    <VirtualizedModGrid
-                      view="grouped"
-                      mode={mode}
-                      density={density}
-                      filterTransitionKey={filterTransitionKey}
-                      mods={filtered}
-                      grouped={grouped}
-                      selectedFile={selectedModFile}
-                      tiltEnabled={isFinePointer && interactiveMotion}
-                      validCategorySlugs={validCategorySlugs}
-                      onOpen={openMod}
-                      onTagClick={toggleTag}
-                      onSelectCategory={setSelectedCategory}
-                      onHoverStart={scheduleTooltip}
-                      onHoverEnd={hideTooltip}
-                    />
-                  </motion.div>
-                )}
-              </AnimatePresence>
-
-              <footer className="mt-8 flex flex-wrap items-center justify-between gap-3 border-t border-rule pt-4 font-mono text-xs text-muted">
-                <div className="flex items-center gap-2">
-                  <span className="inline-flex items-center gap-1" aria-hidden>
-                    <span className="h-2.5 w-2.5 rounded-[1px] bg-[#34454c]" />
-                    <span className="h-2.5 w-2.5 rounded-[1px] bg-[#007190]" />
-                    <span className="h-2.5 w-2.5 rounded-[1px] bg-[#e2b540]" />
-                    <span className="h-2.5 w-2.5 rounded-[1px] bg-[#437742]" />
-                  </span>
-                  <span>Palette from Sanzo Wada Combinations #140 &amp; #5</span>
-                </div>
-                <div>
-                  Cached at {releaseTag} ({source}) — updates on new GitHub pre-release
-                </div>
-              </footer>
-            </section>
-          </div>
-
-          <MinecraftTooltip anchor={tooltipAnchor} />
-
-          <ModDetailDrawer
-            mod={selectedMod}
-            open={Boolean(selectedMod)}
-            originRect={drawerOriginRect}
-            onOpenChange={(open) => {
-              if (!open) {
-                setSelectedModFile("");
-                setDrawerOriginRect(null);
-              }
-            }}
-            tagVocabulary={tagVocabulary}
-            connections={selectedModConnections}
-            onSelectMod={(rel) => openMod(rel, null)}
-            onTagClick={(tag) => {
-              toggleTag(tag);
-              setSelectedModFile("");
-            }}
-            onCategoryClick={(slug) => {
-              setSelectedCategory(slug);
-              setSelectedModFile("");
-            }}
-            onPrev={
-              selectedIndex > 0
-                ? () => setSelectedModFile(filtered[selectedIndex - 1]!.file)
-                : undefined
-            }
-            onNext={
-              selectedIndex >= 0 && selectedIndex < filtered.length - 1
-                ? () => setSelectedModFile(filtered[selectedIndex + 1]!.file)
-                : undefined
-            }
-            positionLabel={
-              selectedIndex >= 0 ? `${selectedIndex + 1} / ${filtered.length}` : undefined
-            }
-          />
-
-          <MobileFilterSheet
-            open={mobileFiltersOpen}
-            onOpenChange={setMobileFiltersOpen}
-            resultCount={filtered.length}
-            onReset={resetFilters}
-            {...filterProps}
-          />
-
-          {paletteMounted ? (
-            <CommandPalette
-              open={paletteOpen}
-              onOpenChange={setPaletteOpen}
-              mods={mods}
-              categories={categories}
-              categoryCounts={queryResult.categoryCounts}
-              tagCounts={tagCounts}
-              tagVocabulary={tagVocabulary}
-              onSelectMod={openMod}
-              onSelectCategory={setSelectedCategory}
-              onToggleTag={toggleTag}
-              onChangeView={handleViewChange}
-              onChangeSide={setSelectedSide}
-              onResetFilters={resetFilters}
-              onOpenTimeline={openTimeline}
-              onTriggerEasterEgg={(kind) => triggerEasterEgg(kind)}
-            />
-          ) : null}
-
-          {timelineMounted ? (
-            <ReleaseTimeline
-              open={timelineOpen}
-              onOpenChange={setTimelineOpen}
-              modsByFile={modByFile}
-              onSelectMod={(mod) => openMod(mod, null)}
-            />
-          ) : null}
-
-          <EasterEggOverlay />
         </div>
-      </LayoutGroup>
+
+        {/* Main layout */}
+        <div className="mt-5 grid grid-cols-[minmax(0,1fr)] gap-6 lg:grid-cols-[260px_minmax(0,1fr)]">
+          <div className="hidden lg:block">
+            <FilterSidebar {...filterProps} />
+          </div>
+
+          <section aria-label="Filtered mods" className="min-w-0 space-y-4">
+            <h2 className="sr-only">Mod Catalog</h2>
+            {filtered.length === 0 ? (
+              <div className="rounded-sm border border-dashed border-rule-strong bg-surface p-10 text-center">
+                <p className="font-display text-lg text-foreground">No mods match these filters</p>
+                <p className="mt-1 text-sm text-muted">
+                  Try clearing a category, side, or tag filter.
+                </p>
+                <Button variant="outline" size="sm" className="mt-4" onClick={resetFilters}>
+                  Reset filters
+                </Button>
+              </div>
+            ) : view === "cards" ? (
+              <VirtualizedModGrid
+                view="cards"
+                density={density}
+                mods={filtered}
+                grouped={[]}
+                selectedFile={selectedModFile}
+                tiltEnabled={isFinePointer && interactiveMotion}
+                validCategorySlugs={validCategorySlugs}
+                scrollAnchorRef={scrollAnchorRef}
+                onOpen={openMod}
+                onTagClick={toggleTag}
+                onSelectCategory={setSelectedCategory}
+                onHoverStart={scheduleTooltip}
+                onHoverEnd={hideTooltip}
+              />
+            ) : view === "list" ? (
+              <ModList
+                mods={filtered}
+                selectedFile={selectedModFile}
+                onOpen={openMod}
+                onTagClick={toggleTag}
+                onHoverStart={scheduleTooltip}
+                onHoverEnd={hideTooltip}
+              />
+            ) : (
+              <VirtualizedModGrid
+                view="grouped"
+                density={density}
+                mods={filtered}
+                grouped={grouped}
+                selectedFile={selectedModFile}
+                tiltEnabled={isFinePointer && interactiveMotion}
+                validCategorySlugs={validCategorySlugs}
+                scrollAnchorRef={scrollAnchorRef}
+                onOpen={openMod}
+                onTagClick={toggleTag}
+                onSelectCategory={setSelectedCategory}
+                onHoverStart={scheduleTooltip}
+                onHoverEnd={hideTooltip}
+              />
+            )}
+
+            <footer className="mt-8 flex flex-wrap items-center justify-between gap-3 border-t border-rule pt-4 font-mono text-xs text-muted">
+              <div className="flex items-center gap-2">
+                <span className="inline-flex items-center gap-1" aria-hidden>
+                  <span className="h-2.5 w-2.5 rounded-[1px] bg-[#34454c]" />
+                  <span className="h-2.5 w-2.5 rounded-[1px] bg-[#007190]" />
+                  <span className="h-2.5 w-2.5 rounded-[1px] bg-[#e2b540]" />
+                  <span className="h-2.5 w-2.5 rounded-[1px] bg-[#437742]" />
+                </span>
+                <span>Palette from Sanzo Wada Combinations #140 &amp; #5</span>
+              </div>
+              <div>
+                Cached at {releaseTag} ({source}) — updates on new GitHub pre-release
+              </div>
+            </footer>
+          </section>
+        </div>
+
+        <MinecraftTooltip anchor={tooltipAnchor} getCounts={getTooltipCounts} />
+
+        <ModDetailDrawer
+          mod={selectedMod}
+          open={Boolean(selectedMod)}
+          originRect={drawerOriginRect}
+          returnFocusEl={drawerReturnFocusEl}
+          breadcrumb={drawerTrail}
+          onBreadcrumbClick={(crumb, idx) => {
+            setDrawerTrail((prev) => prev.slice(0, idx + 1));
+            setSelectedModFile(crumb.file);
+            pushModUrl(crumb.file);
+          }}
+          onOpenChange={(open) => {
+            if (!open) {
+              closeDrawer();
+            }
+          }}
+          tagVocabulary={tagVocabulary}
+          connections={selectedModConnections}
+          onSelectMod={(rel) => openMod(rel, null, null, true)}
+          onTagClick={(tag) => {
+            toggleTag(tag);
+            closeDrawer();
+          }}
+          onCategoryClick={(slug) => {
+            setSelectedCategory(slug);
+            closeDrawer();
+          }}
+          onPrev={
+            selectedIndex > 0
+              ? () => {
+                  const prevMod = filtered[selectedIndex - 1]!;
+                  setDrawerTrail([prevMod]);
+                  setSelectedModFile(prevMod.file);
+                  pushModUrl(prevMod.file);
+                }
+              : undefined
+          }
+          onNext={
+            selectedIndex >= 0 && selectedIndex < filtered.length - 1
+              ? () => {
+                  const nextMod = filtered[selectedIndex + 1]!;
+                  setDrawerTrail([nextMod]);
+                  setSelectedModFile(nextMod.file);
+                  pushModUrl(nextMod.file);
+                }
+              : undefined
+          }
+          positionLabel={
+            selectedIndex >= 0 ? `${selectedIndex + 1} / ${filtered.length}` : undefined
+          }
+        />
+
+        <MobileFilterSheet
+          open={mobileFiltersOpen}
+          onOpenChange={setMobileFiltersOpen}
+          resultCount={filtered.length}
+          onReset={resetFilters}
+          {...filterProps}
+        />
+
+        {paletteMounted ? (
+          <CommandPalette
+            open={paletteOpen}
+            onOpenChange={setPaletteOpen}
+            searchIndex={searchIndex}
+            categories={categories}
+            categoryCounts={queryResult.categoryCounts}
+            tagCounts={tagCounts}
+            tagVocabulary={tagVocabulary}
+            onSelectMod={(mod) => openMod(mod, null)}
+            onSelectCategory={setSelectedCategory}
+            onToggleTag={toggleTag}
+            onChangeView={handleViewChange}
+            onChangeSide={setSelectedSide}
+            onResetFilters={resetFilters}
+            onOpenTimeline={openTimeline}
+            onTriggerEasterEgg={(kind) => triggerEasterEgg(kind)}
+          />
+        ) : null}
+
+        {timelineMounted ? (
+          <ReleaseTimeline
+            open={timelineOpen}
+            onOpenChange={setTimelineOpen}
+            modsByFile={modByFile}
+            onSelectMod={(mod, triggerEl) => openMod(mod, null, triggerEl)}
+          />
+        ) : null}
+
+        <EasterEggOverlay />
+      </div>
     </MotionConfig>
   );
 }
