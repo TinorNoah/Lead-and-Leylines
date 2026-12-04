@@ -71,7 +71,7 @@ export function HeaderEmblemButton() {
       className="mode-control h-9 w-9 shrink-0 cursor-pointer border border-rule bg-background/70 p-0.5 active:scale-95 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent sm:h-11 sm:w-11"
     >
       <Image
-        src={mode === "leyline" ? "/favicon-leyline.svg" : "/favicon-lead.svg"}
+        src={mode === "leyline" ? "/assets/seal-leyline.svg" : "/assets/seal-lead.svg"}
         alt=""
         width={44}
         height={44}

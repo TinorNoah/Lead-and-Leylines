@@ -18,7 +18,7 @@ export type PillarItem = {
   highlightTags: string[];
   modFiles: string[];
   screenshotSlot: string;
-  screenshotTodo: string;
+  screenshotAlt: string;
 };
 
 export type ProgressionStage = {
@@ -80,8 +80,8 @@ export const PILLARS: PillarItem[] = [
       "mekanism.pw.toml",
       "oritech.pw.toml",
     ],
-    screenshotSlot: "/screens/pillar-automation.webp",
-    screenshotTodo: "TODO: Drop 16:9 Create/MI factory floor screenshot at site/public/screens/pillar-automation.webp",
+    screenshotSlot: "/screens/pillar-automation.jpg",
+    screenshotAlt: "Monumental clockwork and steam factory hall with brass gears, copper conveyor belts, and pressurized turbines.",
   },
   {
     id: "firearms",
@@ -101,8 +101,8 @@ export const PILLARS: PillarItem[] = [
       "superb-warfare.pw.toml",
       "sky-aces.pw.toml",
     ],
-    screenshotSlot: "/screens/pillar-firearms.webp",
-    screenshotTodo: "TODO: Drop TaCZ armory / SKY ACES airfield capture at site/public/screens/pillar-firearms.webp",
+    screenshotSlot: "/screens/pillar-firearms.jpg",
+    screenshotAlt: "Concrete military armory workbench with tactical rifles and optics looking out at a fighter aircraft silhouette.",
   },
   {
     id: "combat",
@@ -122,8 +122,8 @@ export const PILLARS: PillarItem[] = [
       "lendercataclysm.pw.toml",
       "armageddon.pw.toml",
     ],
-    screenshotSlot: "/screens/pillar-combat.webp",
-    screenshotTodo: "TODO: Drop Epic Fight / Cataclysm boss arena screenshot at site/public/screens/pillar-combat.webp",
+    screenshotSlot: "/screens/pillar-combat.jpg",
+    screenshotAlt: "Cloaked swordsman mid-dodge battling a towering armored obsidian colossus inside a ruined basalt arena.",
   },
   {
     id: "magic",
@@ -143,8 +143,8 @@ export const PILLARS: PillarItem[] = [
       "apotheosis.pw.toml",
       "spectrum.pw.toml",
     ],
-    screenshotSlot: "/screens/pillar-magic.webp",
-    screenshotTodo: "TODO: Drop Ars Nouveau / Iron's Spells altar screenshot at site/public/screens/pillar-magic.webp",
+    screenshotSlot: "/screens/pillar-magic.jpg",
+    screenshotAlt: "Levitating open grimoire radiating concentric violet spell rings and aurora energy ribbons inside an ancient stone sanctum.",
   },
   {
     id: "storage",
@@ -164,8 +164,8 @@ export const PILLARS: PillarItem[] = [
       "sophisticated-backpacks.pw.toml",
       "xnet.pw.toml",
     ],
-    screenshotSlot: "/screens/pillar-storage.webp",
-    screenshotTodo: "TODO: Drop AE2 / storage Nexus room screenshot at site/public/screens/pillar-storage.webp",
+    screenshotSlot: "/screens/pillar-storage.jpg",
+    screenshotAlt: "Subterranean digital storage nexus lined with glowing cyan and fluix-violet crystal server drives.",
   },
   {
     id: "farming",
@@ -185,8 +185,8 @@ export const PILLARS: PillarItem[] = [
       "pams-harvestcraft-2-crops.pw.toml",
       "oh-the-biomes-weve-gone.pw.toml",
     ],
-    screenshotSlot: "/screens/pillar-farming.webp",
-    screenshotTodo: "TODO: Drop seasonal homestead / farm capture at site/public/screens/pillar-farming.webp",
+    screenshotSlot: "/screens/pillar-farming.jpg",
+    screenshotAlt: "Lantern-lit timber homestead beside golden autumn wheat terraces, orchards, raised planters, and snow-dusted peaks.",
   },
 ];
 

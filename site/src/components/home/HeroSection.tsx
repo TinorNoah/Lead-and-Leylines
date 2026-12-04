@@ -22,7 +22,18 @@ type Props = {
 
 export function HeroSection({ mode, copy, pack, modCount }: Props) {
   const [trailerSlotOpen, setTrailerSlotOpen] = useState(false);
+  const [showBastionKeyArt, setShowBastionKeyArt] = useState(false);
   const isLead = mode === "lead";
+  const heroSrc = showBastionKeyArt
+    ? "/screens/hero-keyart.jpg"
+    : isLead
+      ? "/screens/hero-lead.jpg"
+      : "/screens/hero-leyline.jpg";
+  const heroAlt = showBastionKeyArt
+    ? "Lead & Leylines Bastion Zero key artwork showing modern rifles beside ruined arcane arches under an aurora sky"
+    : isLead
+      ? "Fortified industrial foundry bunker with interlocking brass cogwheels, copper pipes, molten blast furnace, and a rifle workbench"
+      : "Shattered gothic stone observatory and glowing rune causeway beneath an aurora-teal and starlit indigo sky";
 
   return (
     <section
@@ -166,12 +177,12 @@ export function HeroSection({ mode, copy, pack, modCount }: Props) {
             )}
           >
             <Image
-              src="/screens/hero-keyart.jpg"
-              alt="Lead & Leylines Bastion Zero key artwork showing modern rifles beside ruined arcane arches under an aurora sky"
+              src={heroSrc}
+              alt={heroAlt}
               fill
               priority
               sizes="(max-width: 1024px) 100vw, 48vw"
-              className="object-cover"
+              className="object-cover transition-opacity duration-300"
             />
             <div
               aria-hidden
@@ -211,7 +222,20 @@ export function HeroSection({ mode, copy, pack, modCount }: Props) {
             ) : null}
           </div>
 
-          <p className="font-mono text-xs text-muted">{copy.mediaCaption}</p>
+          <div className="flex flex-wrap items-center justify-between gap-2">
+            <p className="font-mono text-xs text-muted">{copy.mediaCaption}</p>
+            <button
+              type="button"
+              onClick={() => setShowBastionKeyArt((prev) => !prev)}
+              className="mode-badge cursor-pointer border border-rule bg-background px-2.5 py-0.5 font-mono text-xs text-muted transition-colors hover:border-accent-border hover:text-foreground"
+            >
+              {showBastionKeyArt
+                ? isLead
+                  ? "Show Foundry Plate"
+                  : "Show Observatory Plate"
+                : "Show Bastion Painting"}
+            </button>
+          </div>
         </div>
       </div>
     </section>

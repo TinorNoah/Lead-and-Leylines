@@ -1,7 +1,8 @@
 "use client";
 
+import Image from "next/image";
 import Link from "next/link";
-import { ArrowUpRight, Camera } from "lucide-react";
+import { ArrowUpRight } from "lucide-react";
 
 import { ModIcon } from "@/components/ModIcon";
 import type { ModeCopy } from "@/content/modes";
@@ -48,45 +49,46 @@ export function PillarsSection({ mode, copy, modsByFile }: Props) {
             <article
               key={pillar.id}
               className={cn(
-                "mode-card flex flex-col justify-between overflow-hidden border border-rule bg-surface",
-                isLead ? "border-t-[3px]" : "p-1",
+                "mode-card group flex flex-col justify-between overflow-hidden border border-rule bg-surface",
+                isLead && "border-t-[3px]",
               )}
               style={isLead ? { borderTopColor: catTheme.accent } : undefined}
             >
               <div>
-                {/* Labeled real-screenshot drop-in slot */}
-                <div
-                  className={cn(
-                    "relative flex aspect-[16/9] flex-col items-center justify-center border-b border-rule bg-surface-alt/70 px-5 text-center",
-                    !isLead && "rounded-t-[10px]",
-                  )}
-                >
+                {/* Cohesive 16:9 illustration frame with mod icon overlay */}
+                <div className="relative aspect-[16/9] overflow-hidden border-b border-rule bg-background">
+                  <Image
+                    src={pillar.screenshotSlot}
+                    alt={pillar.screenshotAlt}
+                    fill
+                    sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw"
+                    className="object-cover transition-transform duration-500 group-hover:scale-[1.03]"
+                  />
                   <div
                     aria-hidden
-                    className="pointer-events-none absolute inset-0 opacity-25"
-                    style={{
-                      background: `radial-gradient(circle at 50% 45%, ${catTheme.accent}, transparent 72%)`,
-                    }}
+                    className="absolute inset-0 bg-gradient-to-t from-black/75 via-black/15 to-transparent"
                   />
-                  <div className="relative flex flex-wrap items-center justify-center gap-2">
-                    {pillarMods.map((mod) => (
-                      <span
-                        key={mod.file}
-                        className="inv-slot-icon inline-flex h-10 w-10 items-center justify-center overflow-hidden border border-rule-strong bg-background shadow-sm"
-                      >
-                        <ModIcon
-                          name={mod.name}
-                          iconUrl={mod.iconUrl}
-                          category={mod.category}
-                          size={40}
-                          textClassName="text-xs"
-                        />
-                      </span>
-                    ))}
-                  </div>
-                  <div className="mode-badge relative mt-3 inline-flex items-center gap-1.5 border border-rule bg-surface/90 px-2.5 py-1 font-mono text-xs text-muted">
-                    <Camera className="h-3.5 w-3.5 text-accent-text" aria-hidden />
-                    <span>{pillar.screenshotSlot} [TODO]</span>
+                  <div className="absolute bottom-2.5 left-3 right-3 flex items-center justify-between gap-2">
+                    <div className="flex items-center gap-1.5">
+                      {pillarMods.map((mod) => (
+                        <span
+                          key={mod.file}
+                          title={displayName(mod.name)}
+                          className="inv-slot-icon inline-flex h-8 w-8 items-center justify-center overflow-hidden border border-white/25 bg-black/75 backdrop-blur-xs"
+                        >
+                          <ModIcon
+                            name={mod.name}
+                            iconUrl={mod.iconUrl}
+                            category={mod.category}
+                            size={32}
+                            textClassName="text-xs"
+                          />
+                        </span>
+                      ))}
+                    </div>
+                    <span className="mode-badge border border-white/25 bg-black/70 px-2 py-0.5 font-mono text-xs text-white/90 backdrop-blur-xs">
+                      {isLead ? pillar.indexLead : `Plate ${pillar.indexLeyline}`}
+                    </span>
                   </div>
                 </div>
 

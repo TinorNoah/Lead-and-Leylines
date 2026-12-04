@@ -1,5 +1,6 @@
 "use client";
 
+import Image from "next/image";
 import { Check, Sparkles, Wrench } from "lucide-react";
 import { useRef } from "react";
 
@@ -38,6 +39,9 @@ export function TwoPathsSection({
       key: "lead" as const,
       ref: leadCardRef,
       icon: Wrench,
+      sealSrc: "/assets/seal-lead.svg",
+      bannerSrc: "/screens/hero-lead.jpg",
+      bannerAlt: "Industrial brass foundry and rifle workbench scene representing the Lead doctrine",
       title: "Lead — Brass, Steel & Ballistics",
       eyebrow: "DOCTRINE A // FIELD SERVICE MANUAL",
       summary:
@@ -49,6 +53,9 @@ export function TwoPathsSection({
       key: "leyline" as const,
       ref: leyCardRef,
       icon: Sparkles,
+      sealSrc: "/assets/seal-leyline.svg",
+      bannerSrc: "/screens/hero-leyline.jpg",
+      bannerAlt: "Aurora-lit shattered observatory and glowing arcane pedestal representing the Leylines codex",
       title: "Leylines — Arcana, Realms & Relics",
       eyebrow: "Chapter B · Illuminated Grimoire",
       summary:
@@ -86,47 +93,71 @@ export function TwoPathsSection({
                 switchModeWithTransition(card.key, setMode, card.ref.current, reducedMotion)
               }
               className={cn(
-                "mode-card group relative flex cursor-pointer flex-col justify-between border p-6 text-left focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent",
+                "mode-card group relative flex cursor-pointer flex-col justify-between overflow-hidden border text-left focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent",
                 card.key === "lead" ? "rounded-[2px]" : "rounded-[14px]",
                 active
                   ? "border-accent bg-surface ring-1 ring-accent-border"
-                  : "border-rule bg-surface/75 hover:border-rule-strong hover:bg-surface",
+                  : "border-rule bg-surface/80 hover:border-rule-strong hover:bg-surface",
               )}
             >
               <div>
-                <div className="flex items-center justify-between gap-2">
-                  <span className="inline-flex items-center gap-1.5 font-mono text-xs text-muted">
-                    <Icon className="h-3.5 w-3.5 text-accent-text" aria-hidden />
-                    <span>{card.eyebrow}</span>
-                  </span>
-                  <span
-                    className={cn(
-                      "mode-badge inline-flex items-center gap-1 px-2.5 py-0.5 font-mono text-xs",
-                      active
-                        ? "bg-accent font-semibold text-accent-contrast"
-                        : "border border-rule bg-background text-muted group-hover:text-foreground",
-                    )}
-                  >
-                    {active ? <Check className="h-3 w-3" /> : null}
-                    <span>{active ? "Active Lens" : `Switch to ${card.key === "lead" ? "Lead" : "Leyline"}`}</span>
-                  </span>
+                {/* Visual doctrine banner + bespoke SVG seal */}
+                <div className="relative aspect-[21/9] w-full overflow-hidden border-b border-rule bg-background">
+                  <Image
+                    src={card.bannerSrc}
+                    alt={card.bannerAlt}
+                    fill
+                    sizes="(max-width: 1024px) 100vw, 48vw"
+                    className="object-cover transition-transform duration-500 group-hover:scale-[1.03]"
+                  />
+                  <div
+                    aria-hidden
+                    className="absolute inset-0 bg-gradient-to-t from-black/75 via-black/25 to-black/15"
+                  />
+                  <div className="absolute bottom-3 left-4 right-4 flex items-center justify-between gap-3">
+                    <span className="inline-flex items-center gap-2 font-mono text-xs text-white/90">
+                      <Image
+                        src={card.sealSrc}
+                        alt=""
+                        width={32}
+                        height={32}
+                        className="h-8 w-8 shrink-0 drop-shadow"
+                      />
+                      <span>{card.eyebrow}</span>
+                    </span>
+                    <span
+                      className={cn(
+                        "mode-badge inline-flex items-center gap-1 px-2.5 py-0.5 font-mono text-xs",
+                        active
+                          ? "bg-accent font-semibold text-accent-contrast"
+                          : "border border-white/25 bg-black/65 text-white backdrop-blur-xs",
+                      )}
+                    >
+                      {active ? <Check className="h-3 w-3" /> : <Icon className="h-3 w-3" />}
+                      <span>
+                        {active ? "Active Lens" : `Switch to ${card.key === "lead" ? "Lead" : "Leyline"}`}
+                      </span>
+                    </span>
+                  </div>
                 </div>
 
-                <h3
-                  className={cn(
-                    "mt-3 text-2xl text-foreground",
-                    card.key === "lead"
-                      ? "font-lead-display font-bold uppercase tracking-wide"
-                      : "font-ley-display font-semibold italic",
-                  )}
-                >
-                  {card.title}
-                </h3>
+                <div className="p-5 sm:p-6">
+                  <h3
+                    className={cn(
+                      "text-2xl text-foreground",
+                      card.key === "lead"
+                        ? "font-lead-display font-bold uppercase tracking-wide"
+                        : "font-ley-display font-semibold italic",
+                    )}
+                  >
+                    {card.title}
+                  </h3>
 
-                <p className="mt-2.5 text-[15px] leading-relaxed text-muted">{card.summary}</p>
+                  <p className="mt-2 text-[15px] leading-relaxed text-muted">{card.summary}</p>
+                </div>
               </div>
 
-              <div className="mt-5 space-y-3 border-t border-rule pt-4">
+              <div className="space-y-3 border-t border-rule px-5 py-4 sm:px-6">
                 <div className="flex flex-wrap gap-1.5">
                   {card.highlights.map((item) => (
                     <span

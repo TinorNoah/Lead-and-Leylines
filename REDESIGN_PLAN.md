@@ -57,18 +57,16 @@ Both identities (`data-mode="lead" | "leyline"`) and both themes (`data-theme="d
 
 ---
 
-## 5. Missing Assets & Owner-Input TODOs
+## 5. Assets & Owner-Input TODOs
 
-1. **In-game Screenshots** (rendered with clear TODO drop-in slots):
-   - `/public/screens/pillar-automation.webp`
-   - `/public/screens/pillar-firearms.webp`
-   - `/public/screens/pillar-combat.webp`
-   - `/public/screens/pillar-magic.webp`
-   - `/public/screens/pillar-storage.webp`
-   - `/public/screens/pillar-farming.webp`
-   *(Note: `/public/screens/hero-keyart.jpg` is sourced directly from existing pack artwork [`pack/config/serilum/simplemenu/background/background.png`](pack/config/serilum/simplemenu/background/background.png).)*
-2. **Trailer Media**: Gameplay trailer embed / YouTube URL (`TODO` slot in Hero modal/action).
-3. **Community & Distribution Links** (`TODO` placeholders in Hero / Getting Started / Footer):
+1. **Completed Illustrations & Seals** (`site/public/screens/` & `site/public/assets/`):
+   - `/screens/hero-lead.jpg` (Lead Foundry & Gunsmith Bunker)
+   - `/screens/hero-leyline.jpg` (Leyline Observatory & Aurora Causeway)
+   - `/screens/hero-keyart.jpg` (Pack title screen painting from [`pack/config/serilum/simplemenu/background/background.png`](pack/config/serilum/simplemenu/background/background.png))
+   - `/screens/pillar-{automation,firearms,combat,magic,storage,farming}.jpg` (All 6 pillar illustrations)
+   - `/assets/seal-{lead,leyline}.svg` & `/favicon-{lead,leyline}.svg`
+2. **Remaining Owner TODOs**:
+   - Gameplay trailer video embed / YouTube URL (`TODO` slot in Hero modal)
    - Public server join address (deliberately omitted; private test panel details are never placed in repo/public code)
    - Official Discord server invite URL
    - Public CurseForge modpack listing URL (currently distributed via GitHub Releases `.mrpack` / `.zip` and Prism `packwiz serve`)
