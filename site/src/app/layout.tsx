@@ -1,40 +1,34 @@
 import type { Metadata } from "next";
-import {
-  Barlow_Condensed,
-  Cormorant_Garamond,
-  IBM_Plex_Mono,
-  IBM_Plex_Sans,
-} from "next/font/google";
+import localFont from "next/font/local";
+import { cookies } from "next/headers";
 
 import { AmbientBackdrop } from "@/components/AmbientBackdrop";
 import { ModeHeadSync } from "@/components/ModeHeadSync";
 import { ModeTransitionLayer } from "@/components/ModeTransitionLayer";
+import {
+  LEAD_FONT_CSS,
+  LEYLINE_FONT_CSS,
+  ModeFontPrefetcher,
+} from "@/lib/fontLoader";
+import { PreferencesProvider, type DualityMode, type SiteTheme } from "@/lib/preferences";
 
 import "./globals.css";
 
-const barlowCondensed = Barlow_Condensed({
-  variable: "--font-lead-display",
-  subsets: ["latin"],
-  weight: ["500", "600", "700"],
-});
-
-const cormorantGaramond = Cormorant_Garamond({
-  variable: "--font-ley-display",
-  subsets: ["latin"],
-  style: ["normal", "italic"],
-  weight: ["500", "600", "700"],
-});
-
-const plexSans = IBM_Plex_Sans({
+const plexSans = localFont({
+  src: "../fonts/ibm-plex-sans-latin.woff2",
   variable: "--font-plex-sans",
-  subsets: ["latin"],
-  weight: ["400", "500", "600"],
+  weight: "400 600",
+  style: "normal",
+  display: "swap",
 });
 
-const plexMono = IBM_Plex_Mono({
+const plexMono = localFont({
+  src: [
+    { path: "../fonts/ibm-plex-mono-400-latin.woff2", weight: "400", style: "normal" },
+    { path: "../fonts/ibm-plex-mono-500-latin.woff2", weight: "500", style: "normal" },
+  ],
   variable: "--font-plex-mono",
-  subsets: ["latin"],
-  weight: ["400", "500"],
+  display: "swap",
 });
 
 const SITE_URL = process.env.NEXT_PUBLIC_SITE_URL || "https://leadandlines.brainafk.in";
@@ -66,25 +60,46 @@ export const metadata: Metadata = {
   },
 };
 
-const THEME_INIT_SCRIPT = `(function(){try{var d=document.documentElement;var t=localStorage.getItem("ll-theme");if(t==="dark"||(!t&&window.matchMedia("(prefers-color-scheme:dark)").matches)){d.setAttribute("data-theme","dark");}var m=localStorage.getItem("ll-mode")==="leyline"?"leyline":"lead";d.setAttribute("data-mode",m);var rm=localStorage.getItem("ll-reduced-motion");if(rm==="on"){d.setAttribute("data-reduced-motion","true");}else if(rm==="off"){d.setAttribute("data-reduced-motion","false");}var ic=document.querySelector('link[rel="icon"]');if(ic){ic.setAttribute("href",m==="leyline"?"/favicon-leyline.svg":"/favicon-lead.svg");}}catch(e){}})();`;
+const THEME_INIT_SCRIPT = `(function(){try{var d=document.documentElement;var c=document.cookie;var hasT=/(?:^|;\\s*)ll-theme=/.test(c);var hasM=/(?:^|;\\s*)ll-mode=/.test(c);if(!hasT){var t=localStorage.getItem("ll-theme");if(!t){t=window.matchMedia("(prefers-color-scheme:dark)").matches?"dark":"light";}d.setAttribute("data-theme",t);document.cookie="ll-theme="+t+"; Path=/; Max-Age=31536000; SameSite=Lax";}if(!hasM){var m=localStorage.getItem("ll-mode")==="leyline"?"leyline":"lead";d.setAttribute("data-mode",m);document.cookie="ll-mode="+m+"; Path=/; Max-Age=31536000; SameSite=Lax";}var rm=localStorage.getItem("ll-reduced-motion");if(rm==="on"){d.setAttribute("data-reduced-motion","true");}else if(rm==="off"){d.setAttribute("data-reduced-motion","false");}var curM=d.getAttribute("data-mode")==="leyline"?"leyline":"lead";var ic=document.querySelector('link[rel="icon"]');if(ic){ic.setAttribute("href",curM==="leyline"?"/favicon-leyline.svg":"/favicon-lead.svg");}}catch(e){}})();`;
 
-export default function RootLayout({ children }: LayoutProps<"/">) {
+export default async function RootLayout({ children }: LayoutProps<"/">) {
+  const cookieStore = await cookies();
+  const initialMode: DualityMode =
+    cookieStore.get("ll-mode")?.value === "leyline" ? "leyline" : "lead";
+  const initialTheme: SiteTheme =
+    cookieStore.get("ll-theme")?.value === "light" ? "light" : "dark";
+
+  const activeFontCss =
+    initialMode === "leyline" ? LEYLINE_FONT_CSS : LEAD_FONT_CSS;
+
   return (
     <html
       lang="en"
+      data-mode={initialMode}
+      data-theme={initialTheme}
       suppressHydrationWarning
-      className={`${barlowCondensed.variable} ${cormorantGaramond.variable} ${plexSans.variable} ${plexMono.variable} h-full antialiased`}
+      style={
+        {
+          "--font-lead-display": '"Barlow Condensed", ui-sans-serif, system-ui, sans-serif',
+          "--font-ley-display": '"Cormorant Garamond", Georgia, serif',
+        } as React.CSSProperties
+      }
+      className={`${plexSans.variable} ${plexMono.variable} h-full antialiased`}
     >
       <head>
         <link rel="preconnect" href="https://media.forgecdn.net" crossOrigin="anonymous" />
         <link rel="preconnect" href="https://cdn.modrinth.com" crossOrigin="anonymous" />
+        <style dangerouslySetInnerHTML={{ __html: activeFontCss }} />
         <script dangerouslySetInnerHTML={{ __html: THEME_INIT_SCRIPT }} />
       </head>
       <body className="flex min-h-full flex-col font-sans">
-        <AmbientBackdrop />
-        <ModeHeadSync />
-        <ModeTransitionLayer />
-        {children}
+        <PreferencesProvider initialMode={initialMode} initialTheme={initialTheme}>
+          <AmbientBackdrop />
+          <ModeHeadSync />
+          <ModeFontPrefetcher initialMode={initialMode} />
+          <ModeTransitionLayer />
+          {children}
+        </PreferencesProvider>
       </body>
     </html>
   );

@@ -22,6 +22,7 @@ import { useEffect, useRef, useState } from "react";
 import { MorphingEmblem } from "@/components/MorphingEmblem";
 import { getModeContent } from "@/content/modes";
 import { openReleaseTimeline, triggerEasterEgg } from "@/lib/easterEggs";
+import { prefetchModeFonts } from "@/lib/fontLoader";
 import { switchModeWithTransition } from "@/lib/modeTransition";
 import {
   useModePreference,
@@ -230,6 +231,8 @@ export function ThemeToggle({
         <button
           ref={leadBtnRef}
           type="button"
+          onMouseEnter={() => prefetchModeFonts("lead")}
+          onFocus={() => prefetchModeFonts("lead")}
           onClick={() => handleModeButtonClick("lead", leadBtnRef.current)}
           aria-pressed={mode === "lead"}
           title="Lead Doctrine — industrial blueprint & ballistics"
@@ -246,6 +249,8 @@ export function ThemeToggle({
         <button
           ref={leyBtnRef}
           type="button"
+          onMouseEnter={() => prefetchModeFonts("leyline")}
+          onFocus={() => prefetchModeFonts("leyline")}
           onClick={() => handleModeButtonClick("leyline", leyBtnRef.current)}
           aria-pressed={mode === "leyline"}
           title="Leyline Codex — grimoire & astral star chart"
