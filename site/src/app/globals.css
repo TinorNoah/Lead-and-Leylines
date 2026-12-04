@@ -1,93 +1,219 @@
 @import "tailwindcss";
 
+/*
+ * Lead & Leylines — Two-Identity Design Token System
+ * ---------------------------------------------------------------------------
+ * 8px Spacing Scale:
+ *   --space-1: 8px   --space-2: 16px  --space-3: 24px  --space-4: 32px
+ *   --space-6: 48px  --space-8: 64px  --space-10: 80px --space-12: 96px
+ * Strict Type Scale:
+ *   12px mono meta | 13px UI controls/chips | 15px body | 17px card title
+ *   22px section subhead | 30-46px section heading | 42-68px hero display
+ */
+
 :root {
-  --bg: #edefea;
-  --surface: #f7f8f5;
-  --surface-alt: #e2e6df;
-  --ink: #111e26;
-  --ink-muted: #4e5e66;
-  --rule: #cbd2cc;
-  --rule-strong: #9ba8ae;
+  /* Spacing grid (8px base) */
+  --space-1: 8px;
+  --space-2: 16px;
+  --space-3: 24px;
+  --space-4: 32px;
+  --space-6: 48px;
+  --space-8: 64px;
+  --space-10: 80px;
+  --space-12: 96px;
+
+  /* Lead Light — Blueprint Paper & Machined Brass */
+  --bg: #eae8e0;
+  --surface: #f5f3ec;
+  --surface-alt: #e1dfd5;
+  --ink: #14191e;
+  --ink-muted: #4a555e;
+  --rule: #c6c3b6;
+  --rule-strong: #8d8b7e;
+
   --wada-slate: #34454c;
-  --wada-antwerp: #007190;
-  --wada-antwerp-soft: rgba(0, 113, 144, 0.1);
-  --wada-ocher: #e2b540;
-  --wada-ocher-deep: #9c6808;
-  --wada-ocher-soft: rgba(226, 181, 64, 0.18);
-  --wada-cossack: #3b6e3a;
-  --wada-cossack-soft: rgba(67, 119, 66, 0.12);
-  --wada-vermilion: #c45339;
+  --wada-antwerp: #0f627c;
+  --wada-antwerp-soft: rgba(15, 98, 124, 0.12);
+  --wada-ocher: #855809;
+  --wada-ocher-deep: #6d4604;
+  --wada-ocher-soft: rgba(133, 88, 9, 0.14);
+  --wada-cossack: #2f6235;
+  --wada-cossack-soft: rgba(47, 98, 53, 0.12);
+  --wada-vermilion: #b83c09;
 
-  /* Duality tokens: Lead (industrial brass) & Leylines (arcane violet-cyan) */
-  --brass: #a87b1e;
-  --brass-soft: rgba(168, 123, 30, 0.14);
-  --brass-deep: #7a540b;
-  --lead-steel: #34454c;
-  --ley-violet: #5b38b5;
-  --ley-cyan: #007190;
-  --ley-glow: rgba(91, 56, 181, 0.22);
-  --ley-soft: rgba(91, 56, 181, 0.11);
+  --brass: #855809;
+  --brass-soft: rgba(133, 88, 9, 0.13);
+  --brass-deep: #6d4604;
+  --ley-violet: #5a36b8;
+  --ley-cyan: #0c6e67;
+  --ley-soft: rgba(90, 54, 184, 0.11);
 
-  /* Active mode-reactive accent (defaults to Lead) */
-  --accent: #8c6210;
-  --accent-text: #7a540b;
-  --accent-soft: rgba(168, 123, 30, 0.14);
-  --accent-border: rgba(168, 123, 30, 0.45);
+  --mode-secondary: #1f5e4e;
+  --mode-secondary-soft: rgba(31, 94, 78, 0.12);
+  --mode-signal: #b83c09;
+  --mode-signal-soft: rgba(184, 60, 9, 0.12);
+
+  --accent: #855809;
+  --accent-text: #6d4604;
+  --accent-soft: rgba(133, 88, 9, 0.12);
+  --accent-border: rgba(133, 88, 9, 0.48);
   --accent-contrast: #ffffff;
-  --grid-line: rgba(52, 69, 76, 0.055);
-  --grid-major: rgba(168, 123, 30, 0.085);
+
+  --grid-line: rgba(52, 69, 76, 0.065);
+  --grid-major: rgba(133, 88, 9, 0.095);
+
+  /* Mode Typography, Shape, Shadow & Motion — defaults to Lead */
+  --font-mode-display: var(--font-lead-display);
+  --display-transform: uppercase;
+  --display-style: normal;
+  --display-tracking: 0.025em;
+  --heading-weight: 700;
+
+  --radius-card: 2px;
+  --radius-control: 2px;
+  --radius-badge: 1px;
+
+  --shadow-card:
+    inset 0 1px 0 rgba(255, 255, 255, 0.55),
+    0 2px 0 rgba(20, 25, 30, 0.08);
+  --shadow-card-hover:
+    inset 0 1px 0 rgba(255, 255, 255, 0.65),
+    0 6px 16px rgba(20, 25, 30, 0.12);
+
+  --section-pad: 64px;
+  --motion-fast: 110ms;
+  --motion-base: 190ms;
+  --motion-slow: 320ms;
+  --ease-mode: cubic-bezier(0.2, 0.9, 0.2, 1);
+
+  --vt-old-anim: vt-lead-out;
+  --vt-new-anim: vt-lead-in;
 }
 
+/* Lead Dark — Gunmetal, Brass & Hazard Orange */
 [data-theme="dark"] {
-  --bg: #12191d;
-  --surface: #192328;
-  --surface-alt: #212e35;
-  --ink: #e8ece9;
-  --ink-muted: #99aab2;
-  --rule: #2b3b43;
-  --rule-strong: #425862;
-  --wada-slate: #4d646e;
+  --bg: #111417;
+  --surface: #181d21;
+  --surface-alt: #21282e;
+  --ink: #e9edf0;
+  --ink-muted: #9aa8b2;
+  --rule: #2d363e;
+  --rule-strong: #46535e;
+
+  --wada-slate: #647b87;
   --wada-antwerp: #56bdd8;
-  --wada-antwerp-soft: rgba(86, 189, 216, 0.16);
-  --wada-ocher: #e2b540;
-  --wada-ocher-deep: #f0c65a;
-  --wada-ocher-soft: rgba(226, 181, 64, 0.16);
+  --wada-antwerp-soft: rgba(86, 189, 216, 0.15);
+  --wada-ocher: #d6a642;
+  --wada-ocher-deep: #f0c45d;
+  --wada-ocher-soft: rgba(214, 166, 66, 0.16);
   --wada-cossack: #64ad62;
   --wada-cossack-soft: rgba(100, 173, 98, 0.16);
-  --wada-vermilion: #e07157;
+  --wada-vermilion: #ff8447;
 
-  --brass: #d4a84f;
-  --brass-soft: rgba(212, 168, 79, 0.16);
-  --brass-deep: #f0c65a;
-  --lead-steel: #68838f;
-  --ley-violet: #a78bfa;
-  --ley-cyan: #22d3ee;
-  --ley-glow: rgba(167, 139, 250, 0.28);
-  --ley-soft: rgba(167, 139, 250, 0.16);
+  --brass: #d6a642;
+  --brass-soft: rgba(214, 166, 66, 0.16);
+  --brass-deep: #f0c45d;
+  --ley-violet: #a685ff;
+  --ley-cyan: #4fdcc7;
+  --ley-soft: rgba(166, 133, 255, 0.16);
 
-  --accent: #d4a84f;
-  --accent-text: #f0c65a;
-  --accent-soft: rgba(212, 168, 79, 0.16);
-  --accent-border: rgba(212, 168, 79, 0.45);
-  --accent-contrast: #12191d;
-  --grid-line: rgba(153, 170, 178, 0.045);
-  --grid-major: rgba(212, 168, 79, 0.075);
+  --mode-secondary: #5ec2a6;
+  --mode-secondary-soft: rgba(94, 194, 166, 0.14);
+  --mode-signal: #ff8447;
+  --mode-signal-soft: rgba(234, 107, 43, 0.16);
+
+  --accent: #d6a642;
+  --accent-text: #f0c45d;
+  --accent-soft: rgba(214, 166, 66, 0.15);
+  --accent-border: rgba(214, 166, 66, 0.5);
+  --accent-contrast: #111417;
+
+  --grid-line: rgba(154, 168, 178, 0.05);
+  --grid-major: rgba(214, 166, 66, 0.085);
+
+  --shadow-card:
+    inset 0 1px 0 rgba(255, 255, 255, 0.04),
+    0 2px 0 #090b0d;
+  --shadow-card-hover:
+    inset 0 1px 0 rgba(214, 166, 66, 0.12),
+    0 12px 24px rgba(0, 0, 0, 0.36);
 }
 
+/* Leyline Light — Grimoire Vellum, Indigo Violet & Deep Teal */
 [data-mode="leyline"] {
-  --accent: #5b38b5;
-  --accent-text: #5b38b5;
-  --accent-soft: rgba(91, 56, 181, 0.11);
-  --accent-border: rgba(91, 56, 181, 0.42);
+  --bg: #f3efe6;
+  --surface: #faf7f0;
+  --surface-alt: #ebe5d8;
+  --ink: #1e192b;
+  --ink-muted: #554b68;
+  --rule: #d3cab9;
+  --rule-strong: #9d927e;
+
+  --accent: #5a36b8;
+  --accent-text: #48279e;
+  --accent-soft: rgba(90, 54, 184, 0.11);
+  --accent-border: rgba(90, 54, 184, 0.42);
   --accent-contrast: #ffffff;
+
+  --mode-secondary: #0c6e67;
+  --mode-secondary-soft: rgba(12, 110, 103, 0.11);
+  --mode-signal: #805b09;
+  --mode-signal-soft: rgba(128, 91, 9, 0.11);
+
+  --font-mode-display: var(--font-ley-display);
+  --display-transform: none;
+  --display-style: italic;
+  --display-tracking: -0.015em;
+  --heading-weight: 600;
+
+  --radius-card: 14px;
+  --radius-control: 10px;
+  --radius-badge: 999px;
+
+  --shadow-card:
+    0 1px 3px rgba(30, 25, 43, 0.06),
+    0 8px 24px -14px rgba(90, 54, 184, 0.18);
+  --shadow-card-hover:
+    0 4px 12px rgba(30, 25, 43, 0.08),
+    0 16px 32px -12px rgba(90, 54, 184, 0.24);
+
+  --section-pad: 80px;
+  --motion-fast: 200ms;
+  --motion-base: 380ms;
+  --motion-slow: 620ms;
+  --ease-mode: cubic-bezier(0.22, 1, 0.36, 1);
+
+  --vt-old-anim: vt-ley-out;
+  --vt-new-anim: vt-ley-in;
 }
 
+/* Leyline Dark — Deep Indigo, Violet, Aurora Teal & Pale Gold */
 [data-theme="dark"][data-mode="leyline"] {
-  --accent: #a78bfa;
-  --accent-text: #c4b5fd;
-  --accent-soft: rgba(167, 139, 250, 0.16);
-  --accent-border: rgba(167, 139, 250, 0.45);
-  --accent-contrast: #12191d;
+  --bg: #0c0b18;
+  --surface: #141226;
+  --surface-alt: #1d1a36;
+  --ink: #eeeaf8;
+  --ink-muted: #a8a0c8;
+  --rule: #2d2850;
+  --rule-strong: #4a427a;
+
+  --accent: #a685ff;
+  --accent-text: #cbb5ff;
+  --accent-soft: rgba(166, 133, 255, 0.16);
+  --accent-border: rgba(166, 133, 255, 0.45);
+  --accent-contrast: #0c0b18;
+
+  --mode-secondary: #4fdcc7;
+  --mode-secondary-soft: rgba(79, 220, 199, 0.14);
+  --mode-signal: #e7c774;
+  --mode-signal-soft: rgba(231, 199, 116, 0.14);
+
+  --shadow-card:
+    0 0 0 1px rgba(166, 133, 255, 0.08),
+    0 12px 30px -14px rgba(166, 133, 255, 0.3);
+  --shadow-card-hover:
+    0 0 0 1px rgba(166, 133, 255, 0.22),
+    0 18px 36px -12px rgba(79, 220, 199, 0.25);
 }
 
 @theme inline {
@@ -113,13 +239,19 @@
   --color-ley-violet: var(--ley-violet);
   --color-ley-cyan: var(--ley-cyan);
   --color-ley-soft: var(--ley-soft);
+  --color-mode-secondary: var(--mode-secondary);
+  --color-mode-secondary-soft: var(--mode-secondary-soft);
+  --color-mode-signal: var(--mode-signal);
+  --color-mode-signal-soft: var(--mode-signal-soft);
   --color-accent: var(--accent);
   --color-accent-text: var(--accent-text);
   --color-accent-soft: var(--accent-soft);
   --color-accent-border: var(--accent-border);
   --color-accent-contrast: var(--accent-contrast);
   --font-sans: var(--font-plex-sans);
-  --font-display: var(--font-newsreader);
+  --font-display: var(--font-mode-display);
+  --font-lead-display: var(--font-lead-display);
+  --font-ley-display: var(--font-ley-display);
   --font-mono: var(--font-plex-mono);
 }
 
@@ -133,7 +265,7 @@ body {
   min-height: 100vh;
 }
 
-/* Lead blueprint millimeter grid */
+/* Lead: blueprint millimeter grid */
 html:not([data-mode="leyline"]) body {
   background-image:
     linear-gradient(to right, var(--grid-major) 1px, transparent 1px),
@@ -143,37 +275,13 @@ html:not([data-mode="leyline"]) body {
   background-size: 96px 96px, 96px 96px, 24px 24px, 24px 24px;
 }
 
-/* Leyline subtle astral veil */
+/* Leyline: astral nebula veil (never grid) */
 html[data-mode="leyline"] body {
   background-image:
-    radial-gradient(ellipse 80% 45% at 20% 0%, var(--ley-soft), transparent 65%),
-    radial-gradient(ellipse 65% 40% at 85% 15%, var(--wada-antwerp-soft), transparent 60%);
+    radial-gradient(ellipse 75% 48% at 18% 0%, var(--ley-soft), transparent 66%),
+    radial-gradient(ellipse 62% 42% at 88% 12%, var(--mode-secondary-soft), transparent 62%),
+    radial-gradient(ellipse 50% 35% at 50% 85%, var(--mode-signal-soft), transparent 70%);
   background-attachment: fixed;
-}
-
-/* Hero graph pane world-reactive backdrop */
-.hero-graph-stage {
-  background-color: var(--surface);
-  background-image: radial-gradient(circle at 54% 50%, rgba(17, 30, 38, 0.03), transparent 70%);
-}
-
-[data-theme="dark"]:not([data-mode="leyline"]) .hero-graph-stage {
-  background-color: rgba(18, 25, 29, 0.55);
-  background-image:
-    radial-gradient(circle at 54% 50%, rgba(212, 168, 79, 0.14), transparent 68%),
-    linear-gradient(to right, rgba(212, 168, 79, 0.06) 1px, transparent 1px),
-    linear-gradient(to bottom, rgba(212, 168, 79, 0.06) 1px, transparent 1px);
-  background-size: 100% 100%, 24px 24px, 24px 24px;
-}
-
-[data-theme="dark"][data-mode="leyline"] .hero-graph-stage {
-  background-color: rgba(18, 22, 34, 0.6);
-  background-image: radial-gradient(
-    circle at 54% 48%,
-    rgba(167, 139, 250, 0.18),
-    rgba(34, 211, 238, 0.06) 44%,
-    transparent 72%
-  );
 }
 
 a {
@@ -186,25 +294,86 @@ a {
 }
 
 .font-display {
-  font-family: var(--font-newsreader), ui-serif, Georgia, serif;
+  font-family: var(--font-mode-display), ui-sans-serif, Georgia, serif;
+}
+
+/* Mode-aware geometry & card helpers */
+.mode-card {
+  border-radius: var(--radius-card);
+  box-shadow: var(--shadow-card);
+  transition:
+    border-color var(--motion-fast) var(--ease-mode),
+    background-color var(--motion-fast) var(--ease-mode),
+    box-shadow var(--motion-base) var(--ease-mode),
+    transform var(--motion-fast) var(--ease-mode);
+}
+
+.mode-card:hover {
+  box-shadow: var(--shadow-card-hover);
+}
+
+.mode-control {
+  border-radius: var(--radius-control);
+}
+
+.mode-badge {
+  border-radius: var(--radius-badge);
+}
+
+.mode-display {
+  font-family: var(--font-mode-display), ui-sans-serif, Georgia, serif;
+  font-weight: var(--heading-weight);
+  font-style: var(--display-style);
+  text-transform: var(--display-transform);
+  letter-spacing: var(--display-tracking);
+}
+
+/* Decorative drop cap in Leyline editorial paragraphs */
+[data-mode="leyline"] .mode-dropcap::first-letter {
+  font-family: var(--font-ley-display), Georgia, serif;
+  font-style: italic;
+  font-weight: 700;
+  font-size: 2.35em;
+  line-height: 0.85;
+  float: left;
+  padding-right: 0.14em;
+  padding-top: 0.06em;
+  color: var(--accent-text);
+}
+
+/* Hero graph pane world-reactive backdrop */
+.hero-graph-stage {
+  background-color: var(--surface);
+  background-image: radial-gradient(circle at 54% 50%, rgba(17, 30, 38, 0.03), transparent 70%);
+}
+
+[data-theme="dark"]:not([data-mode="leyline"]) .hero-graph-stage {
+  background-color: rgba(17, 20, 23, 0.66);
+  background-image:
+    radial-gradient(circle at 54% 50%, rgba(214, 166, 66, 0.14), transparent 68%),
+    linear-gradient(to right, rgba(214, 166, 66, 0.06) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(214, 166, 66, 0.06) 1px, transparent 1px);
+  background-size: 100% 100%, 24px 24px, 24px 24px;
+}
+
+[data-theme="dark"][data-mode="leyline"] .hero-graph-stage {
+  background-color: rgba(12, 11, 24, 0.7);
+  background-image: radial-gradient(
+    circle at 54% 48%,
+    rgba(166, 133, 255, 0.2),
+    rgba(79, 220, 199, 0.08) 44%,
+    transparent 74%
+  );
 }
 
 /* Inventory-slot recessed bevel */
 .inv-slot-card {
-  box-shadow:
-    inset 0 1px 0 rgba(255, 255, 255, 0.25),
-    inset 0 -1px 0 rgba(17, 30, 38, 0.08),
-    0 1px 2px rgba(17, 30, 38, 0.05);
-}
-
-[data-theme="dark"] .inv-slot-card {
-  box-shadow:
-    inset 0 1px 0 rgba(255, 255, 255, 0.05),
-    inset 0 -1px 0 rgba(0, 0, 0, 0.35),
-    0 2px 6px rgba(0, 0, 0, 0.22);
+  border-radius: var(--radius-card);
+  box-shadow: var(--shadow-card);
 }
 
 .inv-slot-icon {
+  border-radius: var(--radius-control);
   box-shadow:
     inset 2px 2px 0 rgba(17, 30, 38, 0.14),
     inset -1px -1px 0 rgba(255, 255, 255, 0.4);
@@ -229,17 +398,52 @@ a {
     0 14px 32px rgba(0, 0, 0, 0.58);
 }
 
+/* View Transitions API signature theme morph */
+@keyframes vt-ley-out {
+  from { opacity: 1; filter: blur(0px); }
+  to { opacity: 0; filter: blur(2px); }
+}
+
+@keyframes vt-ley-in {
+  from {
+    opacity: 0;
+    clip-path: circle(0% at var(--vt-x, 78%) var(--vt-y, 44px));
+  }
+  to {
+    opacity: 1;
+    clip-path: circle(150% at var(--vt-x, 78%) var(--vt-y, 44px));
+  }
+}
+
+@keyframes vt-lead-out {
+  from { opacity: 1; }
+  to { opacity: 0; }
+}
+
+@keyframes vt-lead-in {
+  from {
+    opacity: 0;
+    clip-path: inset(0 0 100% 0);
+  }
+  to {
+    opacity: 1;
+    clip-path: inset(0 0 0% 0);
+  }
+}
+
+::view-transition-old(root) {
+  animation: var(--vt-old-anim) 420ms ease-out both;
+}
+
+::view-transition-new(root) {
+  animation: var(--vt-new-anim) 640ms var(--ease-mode) both;
+}
+
 /* Reality Collision easter egg pulse */
 @keyframes reality-collision-pulse {
-  0%, 100% {
-    filter: none;
-  }
-  25% {
-    filter: hue-rotate(18deg) saturate(1.18);
-  }
-  65% {
-    filter: hue-rotate(-14deg) saturate(1.12);
-  }
+  0%, 100% { filter: none; }
+  25% { filter: hue-rotate(18deg) saturate(1.18); }
+  65% { filter: hue-rotate(-14deg) saturate(1.12); }
 }
 
 html[data-collision="true"] body {

@@ -1,12 +1,26 @@
 import type { Metadata } from "next";
-import { IBM_Plex_Mono, IBM_Plex_Sans, Newsreader } from "next/font/google";
+import {
+  Barlow_Condensed,
+  Cormorant_Garamond,
+  IBM_Plex_Mono,
+  IBM_Plex_Sans,
+} from "next/font/google";
+
+import { ModeHeadSync } from "@/components/ModeHeadSync";
 
 import "./globals.css";
 
-const newsreader = Newsreader({
-  variable: "--font-newsreader",
+const barlowCondensed = Barlow_Condensed({
+  variable: "--font-lead-display",
   subsets: ["latin"],
-  weight: ["400", "500", "600"],
+  weight: ["500", "600", "700"],
+});
+
+const cormorantGaramond = Cormorant_Garamond({
+  variable: "--font-ley-display",
+  subsets: ["latin"],
+  style: ["normal", "italic"],
+  weight: ["500", "600", "700"],
 });
 
 const plexSans = IBM_Plex_Sans({
@@ -25,43 +39,49 @@ const SITE_URL = process.env.NEXT_PUBLIC_SITE_URL || "https://leadandlines.brain
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
-  title: "Lead & Leylines · Mod Index",
+  title: {
+    default: "Lead & Leylines · NeoForge 1.21.1 Campaign Modpack",
+    template: "%s · Lead & Leylines",
+  },
   description:
-    "Interactive mod index, dependency constellation, and release diff for the Lead & Leylines NeoForge modpack.",
+    "Two doctrines collide across twenty fractured realms: rotary gearwork & firearms meet arcane spellcraft in a 10-tier NeoForge 1.21.1 campaign.",
   icons: {
-    icon: [{ url: "/emblem.svg", type: "image/svg+xml" }],
-    apple: [{ url: "/emblem.svg", type: "image/svg+xml" }],
+    icon: [{ url: "/favicon-lead.svg", type: "image/svg+xml" }],
+    apple: [{ url: "/favicon-lead.svg", type: "image/svg+xml" }],
   },
   openGraph: {
     type: "website",
-    title: "Lead & Leylines · Mod Index",
+    title: "Lead & Leylines · NeoForge 1.21.1 Modpack",
     description:
-      "Browse all installed NeoForge mods, trace library/addon dependencies, and inspect release diffs.",
+      "623 mods forged into one 10-tier campaign: progression roadmap, install guide, release diffs, and full searchable mod index.",
     siteName: "Lead & Leylines",
   },
   twitter: {
     card: "summary_large_image",
-    title: "Lead & Leylines · Mod Index",
+    title: "Lead & Leylines · NeoForge 1.21.1 Modpack",
     description:
-      "Browse all installed NeoForge mods, trace library/addon dependencies, and inspect release diffs.",
+      "Explore the Lead & Leylines two-identity campaign, install requirements, progression tiers, and full mod index.",
   },
 };
 
-const THEME_INIT_SCRIPT = `(function(){try{var d=document.documentElement;var t=localStorage.getItem("ll-theme");if(t==="dark"||(!t&&window.matchMedia("(prefers-color-scheme:dark)").matches)){d.setAttribute("data-theme","dark");}var m=localStorage.getItem("ll-mode");d.setAttribute("data-mode",m==="leyline"?"leyline":"lead");var rm=localStorage.getItem("ll-reduced-motion");if(rm==="on"){d.setAttribute("data-reduced-motion","true");}else if(rm==="off"){d.setAttribute("data-reduced-motion","false");}}catch(e){}})();`;
+const THEME_INIT_SCRIPT = `(function(){try{var d=document.documentElement;var t=localStorage.getItem("ll-theme");if(t==="dark"||(!t&&window.matchMedia("(prefers-color-scheme:dark)").matches)){d.setAttribute("data-theme","dark");}var m=localStorage.getItem("ll-mode")==="leyline"?"leyline":"lead";d.setAttribute("data-mode",m);var rm=localStorage.getItem("ll-reduced-motion");if(rm==="on"){d.setAttribute("data-reduced-motion","true");}else if(rm==="off"){d.setAttribute("data-reduced-motion","false");}var ic=document.querySelector('link[rel="icon"]');if(ic){ic.setAttribute("href",m==="leyline"?"/favicon-leyline.svg":"/favicon-lead.svg");}}catch(e){}})();`;
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
     <html
       lang="en"
       suppressHydrationWarning
-      className={`${newsreader.variable} ${plexSans.variable} ${plexMono.variable} h-full antialiased`}
+      className={`${barlowCondensed.variable} ${cormorantGaramond.variable} ${plexSans.variable} ${plexMono.variable} h-full antialiased`}
     >
       <head>
         <link rel="preconnect" href="https://media.forgecdn.net" crossOrigin="anonymous" />
         <link rel="preconnect" href="https://cdn.modrinth.com" crossOrigin="anonymous" />
         <script dangerouslySetInnerHTML={{ __html: THEME_INIT_SCRIPT }} />
       </head>
-      <body className="flex min-h-full flex-col font-sans">{children}</body>
+      <body className="flex min-h-full flex-col font-sans">
+        <ModeHeadSync />
+        {children}
+      </body>
     </html>
   );
 }

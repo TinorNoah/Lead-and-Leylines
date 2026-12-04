@@ -7,15 +7,15 @@ export const size = {
 export const contentType = "image/png";
 
 const NODES = [
-  { x: 830, y: 185, r: 22, color: "#22d3ee" },
-  { x: 960, y: 265, r: 19, color: "#d4a84f" },
-  { x: 760, y: 315, r: 18, color: "#a78bfa" },
-  { x: 895, y: 385, r: 16, color: "#22d3ee" },
-  { x: 1045, y: 175, r: 14, color: "#a78bfa" },
-  { x: 1065, y: 395, r: 15, color: "#d4a84f" },
-  { x: 730, y: 455, r: 13, color: "#64ad62" },
-  { x: 980, y: 485, r: 14, color: "#56bdd8" },
-  { x: 910, y: 120, r: 12, color: "#e2b540" },
+  { x: 830, y: 185, r: 22, color: "#4fdcc7" },
+  { x: 960, y: 265, r: 19, color: "#d6a642" },
+  { x: 760, y: 315, r: 18, color: "#a685ff" },
+  { x: 895, y: 385, r: 16, color: "#4fdcc7" },
+  { x: 1045, y: 175, r: 14, color: "#a685ff" },
+  { x: 1065, y: 395, r: 15, color: "#ea6b2b" },
+  { x: 730, y: 455, r: 13, color: "#4f9e87" },
+  { x: 980, y: 485, r: 14, color: "#4fdcc7" },
+  { x: 910, y: 120, r: 12, color: "#e7c774" },
 ];
 
 const EDGES: Array<[number, number]> = [
@@ -40,8 +40,8 @@ export default function OpenGraphImage() {
           width: "100%",
           height: "100%",
           display: "flex",
-          backgroundColor: "#12191d",
-          color: "#e8ece9",
+          backgroundColor: "#111417",
+          color: "#e9edf0",
           position: "relative",
           padding: "64px",
           fontFamily: "sans-serif",
@@ -63,7 +63,7 @@ export default function OpenGraphImage() {
                 y1={a.y}
                 x2={b.x}
                 y2={b.y}
-                stroke="#425862"
+                stroke="#46535e"
                 strokeWidth="2.5"
               />
             );
@@ -75,7 +75,7 @@ export default function OpenGraphImage() {
               cy={n.y}
               r={n.r}
               fill={n.color}
-              stroke="#192328"
+              stroke="#181d21"
               strokeWidth="4"
             />
           ))}
@@ -90,12 +90,12 @@ export default function OpenGraphImage() {
           }}
         >
           <div style={{ display: "flex", alignItems: "center", gap: "12px" }}>
-            <div style={{ width: 18, height: 18, backgroundColor: "#34454c" }} />
-            <div style={{ width: 18, height: 18, backgroundColor: "#007190" }} />
-            <div style={{ width: 18, height: 18, backgroundColor: "#e2b540" }} />
-            <div style={{ width: 18, height: 18, backgroundColor: "#437742" }} />
-            <span style={{ fontSize: 22, color: "#99aab2", marginLeft: 8 }}>
-              NeoForge 1.21.1 Modpack
+            <div style={{ width: 18, height: 18, backgroundColor: "#d6a642" }} />
+            <div style={{ width: 18, height: 18, backgroundColor: "#4f9e87" }} />
+            <div style={{ width: 18, height: 18, backgroundColor: "#a685ff" }} />
+            <div style={{ width: 18, height: 18, backgroundColor: "#ea6b2b" }} />
+            <span style={{ fontSize: 22, color: "#9aa8b2", marginLeft: 8 }}>
+              NeoForge 1.21.1 · 623 Mods · 10 Tiers
             </span>
           </div>
 
@@ -103,15 +103,15 @@ export default function OpenGraphImage() {
             <div style={{ fontSize: 68, fontWeight: 700, lineHeight: 1.05, color: "#f3f6f4" }}>
               Lead &amp; Leylines
             </div>
-            <div style={{ fontSize: 28, color: "#99aab2", lineHeight: 1.4 }}>
-              Browse installed mods, trace dependency constellations, and inspect release diffs.
+            <div style={{ fontSize: 28, color: "#9aa8b2", lineHeight: 1.4 }}>
+              Two doctrines collide across twenty fractured realities — precision brass ordnance meets astral sorcery.
             </div>
           </div>
 
-          <div style={{ display: "flex", gap: "16px", fontSize: 22, color: "#d4a84f" }}>
-            <span>Brass Ordinance</span>
-            <span style={{ color: "#425862" }}>·</span>
-            <span style={{ color: "#a78bfa" }}>Arcane Conduits</span>
+          <div style={{ display: "flex", gap: "16px", fontSize: 22, color: "#d6a642" }}>
+            <span>Brass &amp; Ordnance</span>
+            <span style={{ color: "#46535e" }}>·</span>
+            <span style={{ color: "#a685ff" }}>Arcane Conduits</span>
           </div>
         </div>
       </div>
