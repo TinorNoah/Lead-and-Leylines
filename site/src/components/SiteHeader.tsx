@@ -24,9 +24,9 @@ export function SiteHeader({ pack, modCount, official, prerelease }: Props) {
           <div className="min-w-0">
             <Link
               href="/"
-              className="group inline-flex items-baseline gap-2 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent"
+              className="group flex min-w-0 items-baseline gap-2 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent"
             >
-              <span className="mode-display truncate text-lg leading-[1.15] text-foreground sm:text-2xl">
+              <span className="mode-display truncate text-base leading-[1.15] text-foreground sm:text-2xl">
                 <EnchantedText
                   text="Lead & Leylines"
                   triggerOnHover

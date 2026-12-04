@@ -105,25 +105,25 @@ export function HeroSection({ mode, copy, pack, modCount }: Props) {
           >
             <div>
               <dt className="font-mono text-xs uppercase tracking-wider text-muted">Installed Mods</dt>
-              <dd className="mode-display mt-1 text-2xl tabular-nums text-foreground sm:text-3xl">
+              <dd className="mode-display mt-1 whitespace-nowrap text-xl tabular-nums text-foreground sm:text-3xl">
                 {modCount}
               </dd>
             </div>
             <div>
               <dt className="font-mono text-xs uppercase tracking-wider text-muted">Dual Doctrines</dt>
-              <dd className="mode-display mt-1 text-2xl tabular-nums text-foreground sm:text-3xl">
+              <dd className="mode-display mt-1 whitespace-nowrap text-xl tabular-nums text-foreground sm:text-3xl">
                 {CAMPAIGN_METRICS.paths} Paths
               </dd>
             </div>
             <div>
               <dt className="font-mono text-xs uppercase tracking-wider text-muted">FTB Quests</dt>
-              <dd className="mode-display mt-1 text-2xl tabular-nums text-foreground sm:text-3xl">
+              <dd className="mode-display mt-1 whitespace-nowrap text-xl tabular-nums text-foreground sm:text-3xl">
                 {CAMPAIGN_METRICS.chapters} Chapters
               </dd>
             </div>
             <div>
               <dt className="font-mono text-xs uppercase tracking-wider text-muted">Progression</dt>
-              <dd className="mode-display mt-1 text-2xl tabular-nums text-foreground sm:text-3xl">
+              <dd className="mode-display mt-1 whitespace-nowrap text-xl tabular-nums text-foreground sm:text-3xl">
                 {CAMPAIGN_METRICS.tiers} Tiers
               </dd>
             </div>

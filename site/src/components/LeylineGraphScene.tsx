@@ -10,6 +10,7 @@ import { getDependencyChain, type GraphNode, type LeylineGraph } from "@/lib/dep
 import { displayName } from "@/lib/format";
 import type { DualityMode, SiteTheme } from "@/lib/preferences";
 import type { EnrichedMod } from "@/lib/types";
+import { cn } from "@/lib/utils";
 
 type Props = {
   graph: LeylineGraph;
@@ -38,6 +39,7 @@ class GraphErrorBoundary extends Component<
 const NODE_DUMMY = new THREE.Object3D();
 const SCRATCH_COLOR = new THREE.Color();
 const SCRATCH_VEC = new THREE.Vector3();
+const SEGMENTS_PER_EDGE = 4;
 
 const CIRCLE_VERTEX_SHADER = /* glsl */ `
   attribute vec3 aNodeColor;
@@ -71,6 +73,7 @@ const CIRCLE_FRAGMENT_SHADER = /* glsl */ `
   uniform float uFogNear;
   uniform float uFogFar;
   uniform float uIsLight;
+  uniform float uIsLead;
   varying vec2 vQuadUv;
   varying vec3 vColor;
   varying float vAlpha;
@@ -78,10 +81,13 @@ const CIRCLE_FRAGMENT_SHADER = /* glsl */ `
   varying float vFogDepth;
 
   void main() {
-    float dist = length(vQuadUv);
+    float circleDist = length(vQuadUv);
+    float boxDist = max(abs(vQuadUv.x), abs(vQuadUv.y));
+    float octDist = max(boxDist * 0.94, (abs(vQuadUv.x) + abs(vQuadUv.y)) * 0.72);
+    float dist = mix(circleDist, octDist, uIsLead);
     if (dist > 1.0) discard;
 
-    float circleMask = smoothstep(1.0, 0.84, dist);
+    float mask = smoothstep(1.0, mix(0.84, 0.91, uIsLead), dist);
     float hubLift = mix(1.0, 1.18, vHub * (1.0 - uIsLight));
     float core = mix(1.0 + smoothstep(0.65, 0.0, dist) * 0.2, 1.0, uIsLight) * hubLift;
     float ring = smoothstep(0.70, 0.80, dist) * smoothstep(0.98, 0.88, dist) * vHub;
@@ -91,7 +97,7 @@ const CIRCLE_FRAGMENT_SHADER = /* glsl */ `
     vec3 rimColor = uAccentColor * mix(1.18, 1.0, uIsLight);
     vec3 nodeRgb = mix(baseRgb, rimColor, ring * 0.85);
     vec3 rgb = mix(nodeRgb, uFogColor, fogFactor * 0.78);
-    float alpha = circleMask * max(vAlpha, ring * 0.9) * (1.0 - fogFactor * 0.45);
+    float alpha = mask * max(vAlpha, ring * 0.9) * (1.0 - fogFactor * 0.45);
     if (alpha < 0.01) discard;
 
     gl_FragColor = vec4(rgb, alpha);
@@ -102,6 +108,81 @@ function nodeRadiusFor(node: GraphNode, boundingRadius: number): number {
   const scaleFactor = Math.max(0.95, boundingRadius / 8.5);
   const base = 0.11 + Math.log1p(node.downstreamCount) * 0.082;
   return Math.min(0.46, Math.max(0.11, base)) * scaleFactor;
+}
+
+function writeEdgeSegments(
+  graph: LeylineGraph,
+  mode: DualityMode,
+  positions: Float32Array,
+): void {
+  const isLead = mode === "lead";
+  graph.edges.forEach((edge, i) => {
+    const si = graph.nodeIndexById.get(edge.source);
+    const ti = graph.nodeIndexById.get(edge.target);
+    if (si === undefined || ti === undefined) return;
+    const a = graph.nodes[si]!;
+    const b = graph.nodes[ti]!;
+    const base = i * SEGMENTS_PER_EDGE * 6;
+
+    if (isLead) {
+      // Orthogonal CAD/schematic elbow segments: A -> (midX, a.y, a.z) -> (midX, b.y, a.z) -> (midX, b.y, b.z) -> B
+      const mx = (a.x + b.x) * 0.5;
+      const pts: Array<[number, number, number]> = [
+        [a.x, a.y, a.z],
+        [mx, a.y, a.z],
+        [mx, b.y, a.z],
+        [mx, b.y, b.z],
+        [b.x, b.y, b.z],
+      ];
+      for (let s = 0; s < SEGMENTS_PER_EDGE; s += 1) {
+        const p0 = pts[s]!;
+        const p1 = pts[s + 1]!;
+        const o = base + s * 6;
+        positions[o] = p0[0];
+        positions[o + 1] = p0[1];
+        positions[o + 2] = p0[2];
+        positions[o + 3] = p1[0];
+        positions[o + 4] = p1[1];
+        positions[o + 5] = p1[2];
+      }
+    } else {
+      // Smooth curved quadratic constellation arc bowed gently outward in 3D space.
+      const mx = (a.x + b.x) * 0.5;
+      const my = (a.y + b.y) * 0.5;
+      const mz = (a.z + b.z) * 0.5;
+      const dx = b.x - a.x;
+      const dy = b.y - a.y;
+      const dz = b.z - a.z;
+      const len = Math.sqrt(dx * dx + dy * dy + dz * dz) || 1;
+      const dir = i % 2 === 0 ? 1 : -1;
+      const sag = Math.min(1.8, len * 0.16) * dir;
+      // Perpendicular normal approximated cleanly in XY/Z
+      const cx = mx - (dy / len) * sag;
+      const cy = my + (dx / len) * sag;
+      const cz = mz + (dz / len) * sag * 0.35;
+
+      let prevX = a.x;
+      let prevY = a.y;
+      let prevZ = a.z;
+      for (let s = 1; s <= SEGMENTS_PER_EDGE; s += 1) {
+        const t = s / SEGMENTS_PER_EDGE;
+        const u = 1 - t;
+        const nx = u * u * a.x + 2 * u * t * cx + t * t * b.x;
+        const ny = u * u * a.y + 2 * u * t * cy + t * t * b.y;
+        const nz = u * u * a.z + 2 * u * t * cz + t * t * b.z;
+        const o = base + (s - 1) * 6;
+        positions[o] = prevX;
+        positions[o + 1] = prevY;
+        positions[o + 2] = prevZ;
+        positions[o + 3] = nx;
+        positions[o + 4] = ny;
+        positions[o + 5] = nz;
+        prevX = nx;
+        prevY = ny;
+        prevZ = nz;
+      }
+    }
+  });
 }
 
 function GraphWorld({
@@ -129,16 +210,23 @@ function GraphWorld({
   const visualMeshRef = useRef<THREE.InstancedMesh>(null);
   const hitMeshRef = useRef<THREE.InstancedMesh>(null);
   const linesRef = useRef<THREE.LineSegments>(null);
+  const lineMatRef = useRef<THREE.LineBasicMaterial>(null);
   const shaderRef = useRef<THREE.ShaderMaterial>(null);
 
   const { camera, size } = useThree();
 
   const isLight = siteTheme === "light";
-  const surfaceHex = isLight ? "#f7f8f5" : "#192328";
-  const accentHex = isLight ? "#2b2a26" : mode === "leyline" ? "#c4b5fd" : "#f0c65a";
+  const isLead = mode === "lead";
+  const surfaceHex = isLight ? (isLead ? "#f5f3ec" : "#faf7f0") : isLead ? "#181d21" : "#141226";
+  const accentHex = isLight
+    ? isLead
+      ? "#14191e"
+      : "#1e192b"
+    : isLead
+      ? "#f0c45d"
+      : "#e7c774";
   const graphRadius = Math.max(4, graph.boundingRadius);
 
-  // Dynamically fit bounding sphere inside the graph column with tight full-frame padding.
   const { camZ, fogNear, fogFar } = useMemo(() => {
     const persp = camera as THREE.PerspectiveCamera;
     const vFov = THREE.MathUtils.degToRad(persp.fov || 40);
@@ -171,29 +259,23 @@ function GraphWorld({
     [hoveredNode, graph],
   );
 
-  // Build static line vertex positions + mutable color buffer.
   const { linePositions, lineColors } = useMemo(() => {
     const count = graph.edges.length;
-    const positions = new Float32Array(count * 6);
-    const colors = new Float32Array(count * 6);
-
-    graph.edges.forEach((edge, i) => {
-      const si = graph.nodeIndexById.get(edge.source);
-      const ti = graph.nodeIndexById.get(edge.target);
-      if (si === undefined || ti === undefined) return;
-      const a = graph.nodes[si]!;
-      const b = graph.nodes[ti]!;
-      const offset = i * 6;
-      positions[offset] = a.x;
-      positions[offset + 1] = a.y;
-      positions[offset + 2] = a.z;
-      positions[offset + 3] = b.x;
-      positions[offset + 4] = b.y;
-      positions[offset + 5] = b.z;
-    });
-
+    const positions = new Float32Array(count * SEGMENTS_PER_EDGE * 6);
+    const colors = new Float32Array(count * SEGMENTS_PER_EDGE * 6);
+    writeEdgeSegments(graph, mode, positions);
     return { linePositions: positions, lineColors: colors };
-  }, [graph]);
+  }, [graph, mode]);
+
+  useEffect(() => {
+    const lines = linesRef.current;
+    if (!lines) return;
+    const posAttr = lines.geometry.getAttribute("position") as THREE.BufferAttribute | undefined;
+    if (posAttr) {
+      writeEdgeSegments(graph, mode, posAttr.array as Float32Array);
+      posAttr.needsUpdate = true;
+    }
+  }, [graph, mode]);
 
   const { nodeColorArray, nodeAlphaArray, nodeHubArray } = useMemo(() => {
     const count = graph.nodes.length;
@@ -216,6 +298,7 @@ function GraphWorld({
       uFogNear: { value: fogNear },
       uFogFar: { value: fogFar },
       uIsLight: { value: isLight ? 1 : 0 },
+      uIsLead: { value: isLead ? 1 : 0 },
     }),
     // eslint-disable-next-line react-hooks/exhaustive-deps
     [],
@@ -229,7 +312,8 @@ function GraphWorld({
     mat.uniforms.uFogNear!.value = fogNear;
     mat.uniforms.uFogFar!.value = fogFar;
     mat.uniforms.uIsLight!.value = isLight ? 1 : 0;
-  }, [surfaceHex, accentHex, fogNear, fogFar, isLight]);
+    mat.uniforms.uIsLead!.value = isLead ? 1 : 0;
+  }, [surfaceHex, accentHex, fogNear, fogFar, isLight, isLead]);
 
   useEffect(() => {
     const visualMesh = visualMeshRef.current;
@@ -257,17 +341,17 @@ function GraphWorld({
     const lines = linesRef.current;
     if (!visualMesh || !lines) return;
 
-    const dimHex = isLight ? "#b8c2bc" : "#2a3840";
+    const dimHex = isLight ? "#c6c3b6" : "#2a323c";
 
     graph.nodes.forEach((node, i) => {
       let alpha = 0.92;
       if (chain) {
         if (hoveredIndex === i) {
-          if (isLight) SCRATCH_COLOR.set("#005f78");
+          if (isLight) SCRATCH_COLOR.set(isLead ? "#b83c09" : "#0c6e67");
           else SCRATCH_COLOR.setRGB(1.85, 1.45, 0.65);
           alpha = 1.0;
         } else if (chain.nodeIds.has(node.id)) {
-          if (isLight) SCRATCH_COLOR.set(mode === "leyline" ? "#4c2c9e" : "#8a5a08");
+          if (isLight) SCRATCH_COLOR.set(isLead ? "#855809" : "#48279e");
           else if (mode === "leyline") SCRATCH_COLOR.setRGB(0.38, 1.5, 1.85);
           else SCRATCH_COLOR.setRGB(1.55, 1.18, 0.42);
           alpha = 1.0;
@@ -296,39 +380,32 @@ function GraphWorld({
     if (lineColorAttr) {
       const arr = lineColorAttr.array as Float32Array;
       graph.edges.forEach((_, i) => {
-        const offset = i * 6;
+        const edgeBase = i * SEGMENTS_PER_EDGE * 6;
+        let r: number;
+        let g: number;
+        let b: number;
         if (chain) {
           if (chain.edgeIndices.has(i)) {
-            const r = isLight ? 0.0 : mode === "leyline" ? 0.32 : 1.4;
-            const g = isLight ? 0.37 : mode === "leyline" ? 1.35 : 1.05;
-            const b = isLight ? 0.47 : mode === "leyline" ? 1.7 : 0.38;
-            arr[offset] = r;
-            arr[offset + 1] = g;
-            arr[offset + 2] = b;
-            arr[offset + 3] = r;
-            arr[offset + 4] = g;
-            arr[offset + 5] = b;
+            r = isLight ? (isLead ? 0.72 : 0.05) : isLead ? 1.4 : 0.32;
+            g = isLight ? (isLead ? 0.24 : 0.43) : isLead ? 1.05 : 1.35;
+            b = isLight ? (isLead ? 0.04 : 0.4) : isLead ? 0.38 : 1.7;
           } else {
             const v = isLight ? 0.72 : 0.14;
-            arr[offset] = v;
-            arr[offset + 1] = v;
-            arr[offset + 2] = v;
-            arr[offset + 3] = v;
-            arr[offset + 4] = v;
-            arr[offset + 5] = v;
+            r = v;
+            g = v;
+            b = v;
           }
         } else if (isLight) {
-          // Ink #2b2a26 links on Paper for high contrast
-          arr[offset] = 0.169;
-          arr[offset + 1] = 0.165;
-          arr[offset + 2] = 0.149;
-          arr[offset + 3] = 0.169;
-          arr[offset + 4] = 0.165;
-          arr[offset + 5] = 0.149;
+          r = 0.18;
+          g = 0.17;
+          b = 0.16;
         } else {
-          const r = mode === "leyline" ? 0.48 : 0.72;
-          const g = mode === "leyline" ? 0.44 : 0.56;
-          const b = mode === "leyline" ? 0.85 : 0.24;
+          r = isLead ? 0.72 : 0.48;
+          g = isLead ? 0.56 : 0.44;
+          b = isLead ? 0.24 : 0.85;
+        }
+        for (let s = 0; s < SEGMENTS_PER_EDGE; s += 1) {
+          const offset = edgeBase + s * 6;
           arr[offset] = r;
           arr[offset + 1] = g;
           arr[offset + 2] = b;
@@ -339,21 +416,31 @@ function GraphWorld({
       });
       lineColorAttr.needsUpdate = true;
     }
-  }, [graph, chain, hoveredIndex, mode, siteTheme, isLight, nodeColorArray, nodeAlphaArray]);
+  }, [graph, chain, hoveredIndex, mode, siteTheme, isLight, isLead, nodeColorArray, nodeAlphaArray]);
 
   const placedCoordsRef = useRef<Array<[number, number, number]>>([]);
 
-  useFrame((_, delta) => {
+  useFrame((state, delta) => {
     const g = rootRef.current;
     if (!g) return;
     if (!orbitRef.current.dragging && hoveredIndex === null) {
-      orbitRef.current.yaw += delta * 0.1;
+      orbitRef.current.yaw += delta * (isLead ? 0.075 : 0.1);
     }
-    g.rotation.y = THREE.MathUtils.damp(g.rotation.y, orbitRef.current.yaw, 7, delta);
-    g.rotation.x = THREE.MathUtils.damp(g.rotation.x, orbitRef.current.pitch, 7, delta);
+    g.rotation.y = THREE.MathUtils.damp(g.rotation.y, orbitRef.current.yaw, isLead ? 10 : 6, delta);
+    g.rotation.x = THREE.MathUtils.damp(g.rotation.x, orbitRef.current.pitch, isLead ? 10 : 6, delta);
     g.updateMatrixWorld();
 
-    // Project top 12 hub labels directly onto DOM refs with bounding collision avoidance.
+    if (lineMatRef.current) {
+      if (hoveredIndex !== null) {
+        lineMatRef.current.opacity = 0.86;
+      } else if (!isLead && !isLight) {
+        // Gentle astral pulse along Leyline constellation links
+        lineMatRef.current.opacity = 0.27 + Math.sin(state.clock.elapsedTime * 1.6) * 0.05;
+      } else {
+        lineMatRef.current.opacity = isLight ? 0.34 : 0.28;
+      }
+    }
+
     const placed = placedCoordsRef.current;
     placed.length = 0;
     const minSafeX = 58;
@@ -435,15 +522,16 @@ function GraphWorld({
             <bufferAttribute attach="attributes-color" args={[lineColors, 3]} />
           </bufferGeometry>
           <lineBasicMaterial
+            ref={lineMatRef}
             vertexColors
             transparent
-            opacity={hoveredIndex !== null ? 0.85 : isLight ? 0.36 : 0.28}
+            opacity={hoveredIndex !== null ? 0.85 : isLight ? 0.34 : 0.28}
             blending={THREE.NormalBlending}
             toneMapped={false}
           />
         </lineSegments>
 
-        {/* Crisp antialiased billboard circle nodes */}
+        {/* Crisp antialiased billboard nodes (octagonal pads in Lead, stars in Leyline) */}
         <instancedMesh
           ref={visualMeshRef}
           args={[undefined, undefined, graph.nodes.length]}
@@ -594,7 +682,7 @@ export function LeylineGraphScene({
           />
           {siteTheme === "dark" ? (
             <EffectComposer multisampling={0}>
-              <Bloom mipmapBlur luminanceThreshold={1.08} intensity={0.46} />
+              <Bloom mipmapBlur luminanceThreshold={1.08} intensity={mode === "leyline" ? 0.52 : 0.36} />
             </EffectComposer>
           ) : null}
         </Canvas>
@@ -608,7 +696,10 @@ export function LeylineGraphScene({
                 labelElsRef.current[idx] = el;
               }}
               style={{ opacity: 0 }}
-              className="absolute left-0 top-0 whitespace-nowrap rounded-[2px] border border-rule/80 bg-surface/90 px-1.5 py-0.5 font-mono text-xs font-medium text-foreground shadow-sm backdrop-blur-[2px] transition-opacity duration-150"
+              className={cn(
+                "mode-badge absolute left-0 top-0 whitespace-nowrap border border-rule/80 bg-surface/90 px-2 py-0.5 text-xs font-medium text-foreground shadow-sm backdrop-blur-[2px] transition-opacity duration-150",
+                mode === "lead" ? "font-mono uppercase tracking-tight" : "font-display italic",
+              )}
             >
               {displayName(entry.node.mod.name)}
             </span>

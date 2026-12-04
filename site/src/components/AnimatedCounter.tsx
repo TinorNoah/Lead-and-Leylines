@@ -3,7 +3,7 @@
 import { animate } from "animejs";
 import { useEffect, useRef } from "react";
 
-import { useReducedMotionPreference } from "@/lib/preferences";
+import { useModePreference, useReducedMotionPreference } from "@/lib/preferences";
 import { cn } from "@/lib/utils";
 
 type Props = {
@@ -22,6 +22,7 @@ export function AnimatedCounter({
   const spanRef = useRef<HTMLSpanElement>(null);
   const prevValueRef = useRef(animateOnMount ? 0 : value);
   const didMountRef = useRef(false);
+  const [mode] = useModePreference();
   const [, , reducedMotion] = useReducedMotionPreference();
 
   useEffect(() => {
@@ -52,11 +53,15 @@ export function AnimatedCounter({
     const proxy = { n: from };
     const anim = animate(proxy, {
       n: value,
-      duration,
-      ease: "outExpo",
+      duration: mode === "lead" ? Math.min(duration, 260) : duration,
+      ease: mode === "lead" ? "linear" : "outExpo",
       onUpdate: () => {
         if (spanRef.current) {
-          spanRef.current.textContent = String(Math.round(proxy.n));
+          const rounded =
+            mode === "lead" && Math.abs(value - from) > 20
+              ? Math.round(proxy.n / 4) * 4
+              : Math.round(proxy.n);
+          spanRef.current.textContent = String(rounded);
         }
       },
       onComplete: () => {
@@ -71,7 +76,7 @@ export function AnimatedCounter({
       prevValueRef.current = value;
       anim.revert();
     };
-  }, [value, duration, animateOnMount, reducedMotion]);
+  }, [value, duration, animateOnMount, reducedMotion, mode]);
 
   return (
     <span ref={spanRef} className={cn("tabular-nums", className)}>
