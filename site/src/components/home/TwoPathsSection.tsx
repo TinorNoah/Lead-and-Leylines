@@ -119,6 +119,7 @@ export function TwoPathsSection({
                       <Image
                         src={card.sealSrc}
                         alt=""
+                        aria-hidden="true"
                         width={32}
                         height={32}
                         className="h-8 w-8 shrink-0 drop-shadow"

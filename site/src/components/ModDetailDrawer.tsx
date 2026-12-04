@@ -156,6 +156,7 @@ export function ModDetailDrawer({
                   iconUrl={mod.iconUrl}
                   category={mod.category}
                   size={64}
+                  decorative
                   textClassName="text-sm"
                 />
               </motion.div>
@@ -257,6 +258,7 @@ export function ModDetailDrawer({
                             iconUrl={mod.iconUrl}
                             category={mod.category}
                             size={64}
+                            decorative
                             textClassName="text-lg"
                           />
                         </div>

@@ -73,6 +73,7 @@ export function HeaderEmblemButton() {
       <Image
         src={mode === "leyline" ? "/assets/seal-leyline.svg" : "/assets/seal-lead.svg"}
         alt=""
+        aria-hidden="true"
         width={44}
         height={44}
         priority

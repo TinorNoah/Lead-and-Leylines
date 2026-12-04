@@ -110,31 +110,31 @@ export function HeroSection({ mode, copy, pack, modCount }: Props) {
           {/* Player-meaningful stats grounded in repo facts */}
           <dl
             className={cn(
-              "mt-6 grid grid-cols-2 gap-4 border-y border-rule py-4 sm:grid-cols-4",
+              "mt-6 grid grid-cols-2 gap-3.5 border-y border-rule py-4 sm:gap-4 lg:grid-cols-4",
               isLead ? "bg-background/45 px-4" : "px-1",
             )}
           >
-            <div>
+            <div className="min-w-0">
               <dt className="font-mono text-xs uppercase tracking-wider text-muted">Installed Mods</dt>
-              <dd className="mode-display mt-1 whitespace-nowrap text-xl tabular-nums text-foreground sm:text-3xl">
+              <dd className="mode-display mt-1 text-[clamp(1.15rem,2.1vw,1.875rem)] leading-tight tabular-nums text-foreground">
                 {modCount}
               </dd>
             </div>
-            <div>
+            <div className="min-w-0">
               <dt className="font-mono text-xs uppercase tracking-wider text-muted">Dual Doctrines</dt>
-              <dd className="mode-display mt-1 whitespace-nowrap text-xl tabular-nums text-foreground sm:text-3xl">
+              <dd className="mode-display mt-1 text-[clamp(1.15rem,2.1vw,1.875rem)] leading-tight tabular-nums text-foreground">
                 {CAMPAIGN_METRICS.paths} Paths
               </dd>
             </div>
-            <div>
+            <div className="min-w-0">
               <dt className="font-mono text-xs uppercase tracking-wider text-muted">FTB Quests</dt>
-              <dd className="mode-display mt-1 whitespace-nowrap text-xl tabular-nums text-foreground sm:text-3xl">
+              <dd className="mode-display mt-1 text-[clamp(1.15rem,2.1vw,1.875rem)] leading-tight tabular-nums text-foreground">
                 {CAMPAIGN_METRICS.chapters} Chapters
               </dd>
             </div>
-            <div>
+            <div className="min-w-0">
               <dt className="font-mono text-xs uppercase tracking-wider text-muted">Progression</dt>
-              <dd className="mode-display mt-1 whitespace-nowrap text-xl tabular-nums text-foreground sm:text-3xl">
+              <dd className="mode-display mt-1 text-[clamp(1.15rem,2.1vw,1.875rem)] leading-tight tabular-nums text-foreground">
                 {CAMPAIGN_METRICS.tiers} Tiers
               </dd>
             </div>

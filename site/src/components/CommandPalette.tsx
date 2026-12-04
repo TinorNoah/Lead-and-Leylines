@@ -327,6 +327,7 @@ export function CommandPalette({
                             iconUrl={mod.iconUrl}
                             category={mod.category}
                             size={28}
+                            decorative
                             textClassName="text-xs"
                           />
                         </span>

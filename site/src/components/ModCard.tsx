@@ -163,6 +163,7 @@ export const ModCard = memo(function ModCard({
             iconUrl={mod.iconUrl}
             category={mod.category}
             size={compact ? 32 : 44}
+            decorative
             textClassName="text-xs"
           />
         </div>
@@ -197,7 +198,7 @@ export const ModCard = memo(function ModCard({
       <p
         className={cn(
           "relative text-muted",
-          compact ? "line-clamp-1 text-[13px] leading-snug" : "line-clamp-2 text-[15px] leading-relaxed",
+          compact ? "line-clamp-2 text-[13px] leading-snug" : "line-clamp-3 text-[15px] leading-relaxed",
         )}
       >
         {description}

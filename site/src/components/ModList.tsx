@@ -91,6 +91,7 @@ const ModListRow = memo(function ModListRow({
               iconUrl={mod.iconUrl}
               category={mod.category}
               size={32}
+              decorative
               textClassName="text-xs"
             />
           </div>
@@ -110,7 +111,7 @@ const ModListRow = memo(function ModListRow({
         )}
       </div>
       <div role="cell" className="min-w-0 px-3.5 py-2.5 text-muted">
-        <span className="line-clamp-2 text-[14px]">{getModDescription(mod)}</span>
+        <span className="line-clamp-3 text-[14px]">{getModDescription(mod)}</span>
       </div>
       <div role="cell" className="px-3.5 py-2.5">
         <div className="flex flex-wrap gap-1">

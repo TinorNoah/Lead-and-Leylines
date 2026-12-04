@@ -162,6 +162,7 @@ export function ExploreModsSection({
                 iconUrl={mod.iconUrl}
                 category={mod.category}
                 size={44}
+                decorative
                 textClassName="text-xs"
               />
             </div>
@@ -172,7 +173,7 @@ export function ExploreModsSection({
                 </h3>
                 <span className="font-mono text-xs text-muted">{mod.category_title}</span>
               </div>
-              <p className="mt-1 line-clamp-2 text-sm leading-relaxed text-muted">
+              <p className="mt-1 line-clamp-3 text-sm leading-relaxed text-muted">
                 {getModDescription(mod)}
               </p>
             </div>

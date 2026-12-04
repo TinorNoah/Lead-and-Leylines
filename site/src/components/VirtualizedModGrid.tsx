@@ -41,8 +41,8 @@ type VirtualRowItem =
   | { kind: "group-header"; key: string; name: string; count: number }
   | { kind: "card-row"; key: string; items: EnrichedMod[] };
 
-const CARD_ROW_ESTIMATE_COMFORTABLE = 204;
-const CARD_ROW_ESTIMATE_COMPACT = 124;
+const CARD_ROW_ESTIMATE_COMFORTABLE = 224;
+const CARD_ROW_ESTIMATE_COMPACT = 136;
 
 function getColsForWidth(width: number): number {
   if (width >= 1280) return 3;

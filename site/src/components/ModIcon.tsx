@@ -3,6 +3,7 @@
 import { useState } from "react";
 
 import { getCategoryTheme } from "@/lib/categoryThemes";
+import { displayName } from "@/lib/format";
 import { cn } from "@/lib/utils";
 
 type Props = {
@@ -10,11 +11,20 @@ type Props = {
   iconUrl: string | null;
   category?: string;
   size: number;
+  decorative?: boolean;
   className?: string;
   textClassName?: string;
 };
 
-export function ModIcon({ name, iconUrl, category = "", size, className, textClassName }: Props) {
+export function ModIcon({
+  name,
+  iconUrl,
+  category = "",
+  size,
+  decorative = false,
+  className,
+  textClassName,
+}: Props) {
   const [failedUrl, setFailedUrl] = useState<string | null>(null);
   const showImage = Boolean(iconUrl) && failedUrl !== iconUrl;
 
@@ -23,7 +33,8 @@ export function ModIcon({ name, iconUrl, category = "", size, className, textCla
       // eslint-disable-next-line @next/next/no-img-element
       <img
         src={iconUrl}
-        alt=""
+        alt={decorative ? "" : `${displayName(name)} icon`}
+        aria-hidden={decorative ? true : undefined}
         width={size}
         height={size}
         loading="lazy"
