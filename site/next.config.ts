@@ -1,14 +1,21 @@
 import type { NextConfig } from "next";
+import { PHASE_PRODUCTION_BUILD } from "next/constants";
 
-const nextConfig: NextConfig = {
-  output: "standalone",
-  poweredByHeader: false,
-  images: {
-    remotePatterns: [
-      { protocol: "https", hostname: "media.forgecdn.net" },
-      { protocol: "https", hostname: "cdn.modrinth.com" },
-    ],
-  },
-};
+import { reportAssetAvailability } from "./scripts/check-assets";
 
-export default nextConfig;
+export default function nextConfig(phase: string): NextConfig {
+  if (phase === PHASE_PRODUCTION_BUILD) {
+    reportAssetAvailability();
+  }
+
+  return {
+    output: "standalone",
+    poweredByHeader: false,
+    images: {
+      remotePatterns: [
+        { protocol: "https", hostname: "media.forgecdn.net" },
+        { protocol: "https", hostname: "cdn.modrinth.com" },
+      ],
+    },
+  };
+}

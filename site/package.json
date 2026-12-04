@@ -5,6 +5,7 @@
   "scripts": {
     "dev": "bun --bun next dev",
     "build": "bun --bun next build",
+    "check:assets": "bun scripts/check-assets.ts",
     "start": "bun --bun next start",
     "lint": "eslint",
     "test": "bun scripts/unit-tests.ts"

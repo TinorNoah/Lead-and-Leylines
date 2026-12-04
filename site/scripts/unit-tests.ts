@@ -18,7 +18,19 @@ import {
   PILLARS,
   PROGRESSION_STAGES,
 } from "../src/content/packStory.ts";
+import {
+  CHANGELOG_ENTRIES,
+  DOCTRINE_QUIZ,
+  FRACTURED_REALMS,
+  KEEPER_BESTIARY,
+} from "../src/content/packWorld.ts";
 import { HERO_MEDIA_SLOTS, PILLAR_MEDIA_SLOTS } from "../src/lib/mediaSlots.ts";
+import {
+  buildModCardMetaMap,
+  FEATURED_LEGENDARY_FILES,
+  parseModVersion,
+  toRoman,
+} from "../src/lib/modMeta.ts";
 import { getCategoryTheme, getGraphNodeHex } from "../src/lib/categoryThemes.ts";
 import { computeLeylineGraph, getDependencyChain, parseDependencyEdges } from "../src/lib/dependencies.ts";
 import { displayName } from "../src/lib/format.ts";
@@ -644,6 +656,72 @@ function testPass2ContentAndSlots() {
   assert.ok(CAMPAIGN_METRICS.tiers === 10 && PROGRESSION_STAGES.length === 4);
 }
 
+function testPass3MetadataAndWorld() {
+  assert.equal(parseModVersion("create-1.21.1-6.0.10.jar"), "6.0.10");
+  assert.equal(parseModVersion("Mekanism-1.21.1-10.7.19.85.jar"), "10.7.19.85");
+  assert.equal(parseModVersion("efct-1.0.7.jar"), "1.0.7");
+  assert.equal(toRoman(1), "I");
+  assert.equal(toRoman(14), "XIV");
+  assert.equal(toRoman(78), "LXXVIII");
+  assert.equal(FEATURED_LEGENDARY_FILES.size, 8);
+
+  const sampleMods: EnrichedMod[] = [
+    {
+      file: "create.pw.toml",
+      name: "Create",
+      filename: "create-1.21.1-6.0.10.jar",
+      side: "both",
+      folder: "mods",
+      kind: "mod",
+      source: "curseforge",
+      project_id: 328085,
+      blurb: "Kinetic contraptions.",
+      tags: ["core", "tech", "create"],
+      manual_tags: ["core", "tech", "create"],
+      category: "create",
+      category_title: "Create",
+      group: "Create",
+      iconUrl: null,
+      summary: null,
+      storeUrl: null,
+    },
+    {
+      file: "create-better-fps.pw.toml",
+      name: "Create Better FPS",
+      filename: "createbetterfps-1.21.1-1.1.5.jar",
+      side: "client",
+      folder: "mods",
+      kind: "mod",
+      source: "curseforge",
+      project_id: 999,
+      blurb: "Optimizer.",
+      tags: ["client-qol"],
+      manual_tags: ["client-qol"],
+      category: "create",
+      category_title: "Create",
+      group: "Create",
+      iconUrl: null,
+      summary: null,
+      storeUrl: null,
+    },
+  ];
+  const graph = computeLeylineGraph(sampleMods);
+  const metaMap = buildModCardMetaMap(sampleMods, graph);
+  const createMeta = metaMap.get("create.pw.toml");
+  const fpsMeta = metaMap.get("create-better-fps.pw.toml");
+  assert.ok(createMeta?.isFeaturedLegendary);
+  assert.equal(createMeta?.role, "core");
+  assert.equal(createMeta?.partNumber, "MOD-0002");
+  assert.equal(createMeta?.version, "6.0.10");
+  assert.equal(fpsMeta?.role, "client-tweak");
+  assert.equal(fpsMeta?.partNumber, "MOD-0001");
+
+  assert.ok(FRACTURED_REALMS.length >= 11);
+  assert.ok(KEEPER_BESTIARY.length >= 10);
+  assert.equal(DOCTRINE_QUIZ.length, 3);
+  assert.equal(CHANGELOG_ENTRIES.length, 5);
+}
+
 testChunks();
 testWebhook();
 testPackReleaseTags();
@@ -656,5 +734,6 @@ testDependencyGraph();
 testReleaseDiff();
 testDisplayName();
 testPass2ContentAndSlots();
+testPass3MetadataAndWorld();
 await testSnapshotReEnrichment();
 console.log("unit tests passed");
