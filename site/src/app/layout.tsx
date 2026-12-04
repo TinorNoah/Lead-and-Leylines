@@ -6,6 +6,7 @@ import {
   IBM_Plex_Sans,
 } from "next/font/google";
 
+import { AmbientBackdrop } from "@/components/AmbientBackdrop";
 import { ModeHeadSync } from "@/components/ModeHeadSync";
 import { ModeTransitionLayer } from "@/components/ModeTransitionLayer";
 
@@ -80,6 +81,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
         <script dangerouslySetInnerHTML={{ __html: THEME_INIT_SCRIPT }} />
       </head>
       <body className="flex min-h-full flex-col font-sans">
+        <AmbientBackdrop />
         <ModeHeadSync />
         <ModeTransitionLayer />
         {children}

@@ -1,8 +1,8 @@
 "use client";
 
 import Link from "next/link";
-import { ArrowRight, Compass, Download, Film, MessageSquare, Play, Server, X } from "lucide-react";
-import { useState } from "react";
+import { Compass, Download, Film, Layers, MessageSquare, Play, Server, X } from "lucide-react";
+import { useEffect, useRef, useState } from "react";
 
 import { EnchantedText } from "@/components/EnchantedText";
 import { MediaSlotFrame } from "@/components/home/MediaSlotFrame";
@@ -10,6 +10,7 @@ import { Button } from "@/components/ui/button";
 import type { ModeCopy } from "@/content/modes";
 import { CAMPAIGN_METRICS } from "@/content/packStory";
 import { HERO_MEDIA_SLOTS, type AvailableMediaMap } from "@/lib/mediaSlots";
+import { runHeroIntro } from "@/lib/motionPresets";
 import type { DualityMode } from "@/lib/preferences";
 import type { PackInfo } from "@/lib/types";
 import { cn } from "@/lib/utils";
@@ -20,11 +21,21 @@ type Props = {
   pack: PackInfo;
   modCount: number;
   availableMedia: AvailableMediaMap;
+  reducedMotion: boolean;
 };
 
-export function HeroSection({ mode, copy, pack, modCount, availableMedia }: Props) {
+export function HeroSection({
+  mode,
+  copy,
+  pack,
+  modCount,
+  availableMedia,
+  reducedMotion,
+}: Props) {
+  const sectionRef = useRef<HTMLElement>(null);
   const [trailerSlotOpen, setTrailerSlotOpen] = useState(false);
   const isLead = mode === "lead";
+
   // Real in-game capture drop-in slots: /public/screens/hero-lead.webp & /public/screens/hero-leyline.webp
   const heroSrc = isLead ? HERO_MEDIA_SLOTS.lead : HERO_MEDIA_SLOTS.leyline;
   const heroHasAsset = Boolean(availableMedia[heroSrc]);
@@ -32,44 +43,68 @@ export function HeroSection({ mode, copy, pack, modCount, availableMedia }: Prop
     ? "In-game Lead & Leylines bastion industrial capture featuring rotary factories, machinery, and firearms"
     : "In-game Lead & Leylines arcane citadel vista beneath auroras and starlit fracture sky";
 
+  useEffect(() => {
+    const el = sectionRef.current;
+    if (!el) return;
+    return runHeroIntro(el, mode, reducedMotion);
+  }, [mode, reducedMotion]);
+
   return (
     <section
+      ref={sectionRef}
       aria-labelledby="home-hero-heading"
       className={cn(
-        "relative overflow-hidden border border-rule bg-surface/95",
-        isLead ? "mode-card p-5 sm:p-8 lg:p-10" : "mode-card px-5 py-8 sm:px-10 sm:py-12 lg:px-12",
+        "relative overflow-hidden",
+        isLead
+          ? "mode-card border border-rule bg-surface/95 p-5 sm:p-8 lg:p-10"
+          : "px-1 py-6 sm:px-4 sm:py-10 lg:px-8",
       )}
     >
       {/* Mode-specific background frame ornament */}
       {isLead ? (
-        <div aria-hidden className="pointer-events-none absolute inset-3">
-          <span className="absolute left-0 top-0 h-3 w-3 border-l-2 border-t-2 border-accent" />
-          <span className="absolute right-0 top-0 h-3 w-3 border-r-2 border-t-2 border-accent" />
-          <span className="absolute bottom-0 left-0 h-3 w-3 border-b-2 border-l-2 border-accent" />
-          <span className="absolute bottom-0 right-0 h-3 w-3 border-b-2 border-r-2 border-accent" />
-        </div>
+        <>
+          <div aria-hidden="true" className="pointer-events-none absolute inset-3">
+            <span className="absolute left-0 top-0 h-3 w-3 border-l-2 border-t-2 border-accent" />
+            <span className="absolute right-0 top-0 h-3 w-3 border-r-2 border-t-2 border-accent" />
+            <span className="absolute bottom-0 left-0 h-3 w-3 border-b-2 border-l-2 border-accent" />
+            <span className="absolute bottom-0 right-0 h-3 w-3 border-b-2 border-r-2 border-accent" />
+          </div>
+          {/* Blueprint millimeter top tick bar */}
+          <div
+            aria-hidden="true"
+            className="mb-4 flex items-center justify-between border-b border-rule/80 pb-2 font-mono text-[11px] uppercase tracking-widest text-muted"
+          >
+            <span>DWG-01 // CAMPAIGN SPECIFICATION</span>
+            <span className="hidden sm:inline">REV {pack.version} · SCALE 1:1</span>
+          </div>
+        </>
       ) : (
         <svg
-          aria-hidden
+          aria-hidden="true"
           viewBox="0 0 600 600"
-          className="pointer-events-none -right-24 -top-24 absolute h-[420px] w-[420px] text-accent opacity-[0.07]"
+          className="pointer-events-none -right-24 -top-24 absolute h-[440px] w-[440px] text-accent opacity-[0.08]"
         >
           <circle cx="300" cy="300" r="240" fill="none" stroke="currentColor" strokeWidth="1" strokeDasharray="4 6" />
           <circle cx="300" cy="300" r="170" fill="none" stroke="currentColor" strokeWidth="1.2" />
-          <path d="M300 40 L316 284 L560 300 L316 316 L300 560 L284 316 L40 300 L284 284 Z" fill="none" stroke="currentColor" strokeWidth="1" />
+          <path
+            d="M300 40 L316 284 L560 300 L316 316 L300 560 L284 316 L40 300 L284 284 Z"
+            fill="none"
+            stroke="currentColor"
+            strokeWidth="1"
+          />
         </svg>
       )}
 
       <div
         className={cn(
-          "relative grid grid-cols-1 items-center gap-8 lg:gap-10",
-          isLead ? "lg:grid-cols-[1.08fr_0.92fr]" : "lg:grid-cols-[0.95fr_1.05fr]",
+          "relative grid grid-cols-1 items-center gap-8 lg:gap-12",
+          isLead ? "lg:grid-cols-[1.08fr_0.92fr]" : "lg:grid-cols-[1.04fr_0.96fr]",
         )}
       >
-        <div className={cn(!isLead && "lg:order-1")}>
-          <div className="flex flex-wrap items-center gap-2 font-mono text-xs">
+        <div>
+          <div data-hero-intro className="flex flex-wrap items-center gap-2 font-mono text-xs">
             <span className="mode-badge inline-flex items-center gap-1.5 border border-accent-border bg-accent-soft px-2.5 py-0.5 text-accent-text">
-              <Compass className="h-3.5 w-3.5" aria-hidden />
+              <Compass className="h-3.5 w-3.5" aria-hidden="true" />
               <span>{copy.kicker}</span>
             </span>
             <span className="mode-badge border border-rule bg-background px-2 py-0.5 text-foreground">
@@ -84,18 +119,20 @@ export function HeroSection({ mode, copy, pack, modCount, availableMedia }: Prop
           </div>
 
           <h1
+            data-hero-intro
             id="home-hero-heading"
             className={cn(
               "mode-display mt-4 leading-[1.02] text-foreground",
               isLead
                 ? "text-[clamp(36px,5vw,60px)]"
-                : "text-[clamp(38px,5.2vw,64px)]",
+                : "text-[clamp(40px,5.4vw,68px)]",
             )}
           >
             <EnchantedText text={copy.headline} triggerOnChange duration={420} />
           </h1>
 
           <p
+            data-hero-intro
             className={cn(
               "mt-4 max-w-[54ch] text-[15px] leading-relaxed text-muted sm:text-base",
               !isLead && "mode-dropcap",
@@ -104,11 +141,14 @@ export function HeroSection({ mode, copy, pack, modCount, availableMedia }: Prop
             {copy.pitch}
           </p>
 
-          {/* Player-meaningful stats grounded in repo facts */}
+          {/* Player-meaningful stats: recessed spec grid in Lead vs open pip-divided telemetry in Leylines */}
           <dl
+            data-hero-intro
             className={cn(
-              "mt-6 grid grid-cols-2 gap-3.5 border-y border-rule py-4 sm:gap-4 lg:grid-cols-4",
-              isLead ? "bg-background/45 px-4" : "px-1",
+              "mt-6 grid grid-cols-2 gap-3.5 py-4 sm:gap-4 lg:grid-cols-4",
+              isLead
+                ? "border-y border-rule bg-background/45 px-4"
+                : "border-t border-rule/80 px-0 pt-5",
             )}
           >
             <div className="min-w-0">
@@ -137,37 +177,60 @@ export function HeroSection({ mode, copy, pack, modCount, availableMedia }: Prop
             </div>
           </dl>
 
-          {/* Primary CTAs as crisp graphic buttons */}
-          <div className="mt-6 flex flex-wrap items-center gap-2.5">
-            <Button asChild size="default">
-              <a href="#getting-started">
-                <Download className="h-4 w-4" />
-                <span>{copy.primaryCta}</span>
+          {/* Primary CTAs with explicit plain-language sub-labels (readable within 2 seconds) */}
+          <div data-hero-intro className="mt-6 grid grid-cols-1 gap-2.5 sm:grid-cols-2">
+            <Button asChild size="default" className="h-auto min-h-[50px] justify-start px-3.5 py-2 text-left">
+              <a href="#getting-started" className="flex w-full items-center gap-3">
+                <Download className="h-4 w-4 shrink-0" aria-hidden="true" />
+                <span className="min-w-0">
+                  <span className="block text-sm font-semibold leading-tight">{copy.primaryCta}</span>
+                  <span className="mt-0.5 block font-mono text-[11px] opacity-85">{copy.primarySub}</span>
+                </span>
               </a>
             </Button>
-            <Button asChild variant="secondary" size="default">
-              <Link href="/mods">
-                <span>{copy.secondaryCta}</span>
-                <ArrowRight className="h-4 w-4" />
+
+            <Button asChild variant="secondary" size="default" className="h-auto min-h-[50px] justify-start px-3.5 py-2 text-left">
+              <Link href="/mods" className="flex w-full items-center gap-3">
+                <Layers className="h-4 w-4 shrink-0" aria-hidden="true" />
+                <span className="min-w-0">
+                  <span className="block text-sm font-semibold leading-tight">{copy.secondaryCta}</span>
+                  <span className="mt-0.5 block font-mono text-[11px] opacity-85">{copy.secondarySub}</span>
+                </span>
               </Link>
             </Button>
-            <Button asChild variant="outline" size="default">
-              <a href="#server-info">
-                <Server className="h-3.5 w-3.5" />
-                <span>{copy.serverCta}</span>
+
+            <Button asChild variant="outline" size="default" className="h-auto min-h-[48px] justify-start px-3.5 py-2 text-left">
+              <a href="#server-info" className="flex w-full items-center gap-3">
+                <Server className="h-4 w-4 shrink-0 text-accent-text" aria-hidden="true" />
+                <span className="min-w-0">
+                  <span className="block text-sm font-medium leading-tight">{copy.serverCta}</span>
+                  <span className="mt-0.5 block font-mono text-[11px] text-muted">{copy.serverSub}</span>
+                </span>
               </a>
             </Button>
-            <Button asChild variant="outline" size="default">
-              <a href="#server-info">
-                <MessageSquare className="h-3.5 w-3.5" />
-                <span>{copy.discordCta}</span>
+
+            <Button asChild variant="outline" size="default" className="h-auto min-h-[48px] justify-start px-3.5 py-2 text-left">
+              <a href="#server-info" className="flex w-full items-center gap-3">
+                <MessageSquare className="h-4 w-4 shrink-0 text-accent-text" aria-hidden="true" />
+                <span className="min-w-0">
+                  <span className="block text-sm font-medium leading-tight">{copy.discordCta}</span>
+                  <span className="mt-0.5 block font-mono text-[11px] text-muted">{copy.discordSub}</span>
+                </span>
               </a>
             </Button>
           </div>
         </div>
 
-        {/* Media / Real In-Game Capture & Trailer Poster Slot */}
-        <div className={cn("space-y-2.5", !isLead && "lg:order-2")}>
+        {/* Media / Real In-Game Capture & Styled Trailer Poster Frame */}
+        <div data-hero-media className={cn("relative space-y-2.5", !isLead && "lg:pl-4")}>
+          {isLead ? (
+            <div aria-hidden="true" className="hidden items-center gap-2 font-mono text-[11px] text-accent-text lg:flex">
+              <span>FIG 01</span>
+              <span className="h-px flex-1 bg-accent-border" />
+              <span>──▶</span>
+            </div>
+          ) : null}
+
           <MediaSlotFrame
             src={heroSrc}
             alt={heroAlt}
@@ -176,8 +239,8 @@ export function HeroSection({ mode, copy, pack, modCount, availableMedia }: Prop
             label={isLead ? "CAPTURE // BASTION-01" : "Plate I · Bastion Vista"}
             caption={
               isLead
-                ? "Industrial Bastion capture ready for hero-lead.webp drop-in."
-                : "Arcane convergence horizon capture ready for hero-leyline.webp drop-in."
+                ? "In-game Lead industrial capture slot — press Trailer Reel to preview poster frame."
+                : "In-game Leylines vista slot — open the Vision Reel below."
             }
             maxHeightClass="max-h-[340px]"
             sizes="(max-width: 1024px) 100vw, 48vw"
@@ -190,22 +253,30 @@ export function HeroSection({ mode, copy, pack, modCount, availableMedia }: Prop
                 onClick={() => setTrailerSlotOpen((prev) => !prev)}
                 className="mode-control inline-flex cursor-pointer items-center gap-1.5 border border-accent-border bg-surface/95 px-2.5 py-1 font-mono text-xs text-foreground shadow-sm transition-colors hover:border-accent hover:text-accent-text focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent"
               >
-                {trailerSlotOpen ? <X className="h-3.5 w-3.5" /> : <Film className="h-3.5 w-3.5 text-accent-text" />}
-                <span>{trailerSlotOpen ? "Close Trailer" : copy.trailerLabel}</span>
+                {trailerSlotOpen ? (
+                  <X className="h-3.5 w-3.5" aria-hidden="true" />
+                ) : (
+                  <Play className="h-3.5 w-3.5 fill-current text-accent-text" aria-hidden="true" />
+                )}
+                <span>{trailerSlotOpen ? "Close Poster" : copy.trailerLabel}</span>
               </button>
             </div>
 
             {trailerSlotOpen ? (
               <div className="absolute inset-0 z-10 flex flex-col items-center justify-center bg-background/95 p-6 text-center backdrop-blur-xs">
-                <div className="mode-control flex h-12 w-12 items-center justify-center border border-accent-border bg-accent-soft text-accent-text">
-                  <Play className="h-5 w-5 fill-current" aria-hidden="true" />
+                <div className="mode-control flex h-14 w-14 items-center justify-center border border-accent-border bg-accent-soft text-accent-text shadow-md">
+                  <Play className="ml-0.5 h-6 w-6 fill-current" aria-hidden="true" />
                 </div>
-                <p className="mt-3 font-display text-xl text-foreground">
+                <div className="mt-3 inline-flex items-center gap-1.5 font-mono text-xs uppercase tracking-wider text-accent-text">
+                  <Film className="h-3.5 w-3.5" aria-hidden="true" />
+                  <span>Trailer Poster Frame</span>
+                </div>
+                <p className="mt-1 font-display text-xl text-foreground">
                   Gameplay Trailer · Coming Soon
                 </p>
-                {/* Drop /public/screens/trailer.mp4 or configure YouTube embed URL here once recorded */}
+                {/* Drop /public/screens/trailer.mp4 or YouTube embed URL once trailer footage ships */}
                 <p className="mt-1.5 max-w-sm text-sm text-muted">
-                  Campaign footage is in production. A hosted gameplay reel will attach to this poster frame before launch.
+                  Campaign trailer footage is in post-production. A direct stream or video embed attaches here for launch.
                 </p>
               </div>
             ) : null}

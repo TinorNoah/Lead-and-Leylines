@@ -11,7 +11,14 @@ import {
 } from "../src/lib/chunks.ts";
 import { CURATED_MOD_DESCRIPTIONS } from "../src/content/modDescriptions.ts";
 import { MODE_CONTENT } from "../src/content/modes.ts";
-import { CAMPAIGN_METRICS, PILLARS, PROGRESSION_STAGES } from "../src/content/packStory.ts";
+import {
+  CAMPAIGN_METRICS,
+  FAQ_ITEMS,
+  LAUNCHER_GUIDES,
+  PILLARS,
+  PROGRESSION_STAGES,
+} from "../src/content/packStory.ts";
+import { HERO_MEDIA_SLOTS, PILLAR_MEDIA_SLOTS } from "../src/lib/mediaSlots.ts";
 import { getCategoryTheme, getGraphNodeHex } from "../src/lib/categoryThemes.ts";
 import { computeLeylineGraph, getDependencyChain, parseDependencyEdges } from "../src/lib/dependencies.ts";
 import { displayName } from "../src/lib/format.ts";
@@ -604,6 +611,39 @@ function testDisplayName() {
   assert.equal(displayName("Pam's HarvestCraft 2 - Crops"), "Pam's HarvestCraft 2 - Crops");
 }
 
+function testPass2ContentAndSlots() {
+  for (const key of ["lead", "leyline"] as const) {
+    const m = MODE_CONTENT[key];
+    assert.ok(m.header.navModsSub.length > 0);
+    assert.ok(m.header.navInstallSub.length > 0);
+    assert.ok(m.header.navReleasesSub.length > 0);
+    assert.ok(m.home.hero.primarySub.length > 0);
+    assert.ok(m.home.hero.secondarySub.length > 0);
+    assert.ok(m.home.hero.serverSub.length > 0);
+    assert.ok(m.home.hero.discordSub.length > 0);
+    assert.ok(m.modsPage.graphAriaKind.length > 0);
+  }
+
+  for (const slot of [...Object.values(HERO_MEDIA_SLOTS), ...Object.values(PILLAR_MEDIA_SLOTS)]) {
+    assert.ok(slot.startsWith("/screens/") && slot.endsWith(".webp"));
+  }
+
+  for (const pillar of PILLARS) {
+    assert.ok(!pillar.leadSummary.includes("[TODO"));
+    assert.ok(!pillar.leylineSummary.includes("[TODO"));
+  }
+  for (const guide of LAUNCHER_GUIDES) {
+    assert.ok(!guide.badge.includes("[TODO"));
+    for (const s of guide.steps) {
+      assert.ok(!s.includes("[TODO"));
+    }
+  }
+  for (const faq of FAQ_ITEMS) {
+    assert.ok(!faq.a.includes("[TODO"));
+  }
+  assert.ok(CAMPAIGN_METRICS.tiers === 10 && PROGRESSION_STAGES.length === 4);
+}
+
 testChunks();
 testWebhook();
 testPackReleaseTags();
@@ -615,5 +655,6 @@ testCategoryThemes();
 testDependencyGraph();
 testReleaseDiff();
 testDisplayName();
+testPass2ContentAndSlots();
 await testSnapshotReEnrichment();
 console.log("unit tests passed");

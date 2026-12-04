@@ -90,9 +90,9 @@ export function HeaderPrimaryNav() {
   const copy = getModeContent(mode);
 
   const navItems = [
-    { href: "/", label: copy.header.navOverview, active: pathname === "/" },
-    { href: "/mods", label: copy.header.navMods, active: pathname.startsWith("/mods") },
-    { href: "/#getting-started", label: copy.header.navInstall, active: false },
+    { href: "/", label: copy.header.navOverview, sub: copy.header.navOverviewSub, active: pathname === "/" },
+    { href: "/mods", label: copy.header.navMods, sub: copy.header.navModsSub, active: pathname.startsWith("/mods") },
+    { href: "/#getting-started", label: copy.header.navInstall, sub: copy.header.navInstallSub, active: false },
   ];
 
   return (
@@ -102,22 +102,28 @@ export function HeaderPrimaryNav() {
           key={item.href}
           href={item.href}
           className={cn(
-            "mode-control inline-flex h-8 items-center px-2.5 text-[13px] font-medium transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent",
+            "mode-control inline-flex flex-col items-start whitespace-nowrap px-2 py-1 leading-tight transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent lg:px-2.5",
             item.active
               ? "border border-accent-border bg-accent-soft text-accent-text"
               : "text-muted hover:bg-surface-alt hover:text-foreground",
           )}
         >
-          {item.label}
+          <span className="text-[13px] font-medium leading-none">{item.label}</span>
+          <span className="mt-0.5 font-mono text-[10px] leading-none opacity-80">{item.sub}</span>
         </Link>
       ))}
       <button
         type="button"
         onClick={openReleaseTimeline}
-        className="mode-control inline-flex h-8 cursor-pointer items-center gap-1.5 px-2.5 text-[13px] font-medium text-muted transition-colors hover:bg-surface-alt hover:text-foreground focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent"
+        className="mode-control inline-flex cursor-pointer flex-col items-start whitespace-nowrap px-2 py-1 leading-tight text-muted transition-colors hover:bg-surface-alt hover:text-foreground focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent lg:px-2.5"
       >
-        <History className="h-3.5 w-3.5 text-accent-text" />
-        <span>{copy.header.navReleases}</span>
+        <span className="inline-flex items-center gap-1 text-[13px] font-medium leading-none">
+          <History className="h-3 w-3 text-accent-text" aria-hidden="true" />
+          <span>{copy.header.navReleases}</span>
+        </span>
+        <span className="mt-0.5 font-mono text-[10px] leading-none opacity-80">
+          {copy.header.navReleasesSub}
+        </span>
       </button>
     </nav>
   );
@@ -263,6 +269,7 @@ export function ThemeToggle({
                 )}
               >
                 <span>{copy.header.navOverview}</span>
+                <span className="font-mono text-xs text-muted">{copy.header.navOverviewSub}</span>
               </Link>
               <Link
                 role="menuitem"
@@ -274,6 +281,7 @@ export function ThemeToggle({
                 )}
               >
                 <span>{copy.header.navMods}</span>
+                <span className="font-mono text-xs text-muted">{copy.header.navModsSub}</span>
               </Link>
               <Link
                 role="menuitem"
@@ -282,6 +290,7 @@ export function ThemeToggle({
                 className="mode-control flex w-full items-center justify-between px-2.5 py-2 text-[13px] font-medium text-foreground transition-colors hover:bg-surface-alt"
               >
                 <span>{copy.header.navInstall}</span>
+                <span className="font-mono text-xs text-muted">{copy.header.navInstallSub}</span>
               </Link>
               <button
                 type="button"
@@ -293,7 +302,10 @@ export function ThemeToggle({
                 className="mode-control flex w-full items-center justify-between px-2.5 py-2 text-left text-[13px] font-medium text-foreground transition-colors hover:bg-surface-alt"
               >
                 <span>{copy.header.navReleases}</span>
-                <History className="h-3.5 w-3.5 text-accent-text" />
+                <span className="inline-flex items-center gap-1.5 font-mono text-xs text-muted">
+                  <span>{copy.header.navReleasesSub}</span>
+                  <History className="h-3.5 w-3.5 text-accent-text" />
+                </span>
               </button>
               <div role="separator" className="my-1.5 border-t border-rule" />
             </div>

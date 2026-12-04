@@ -11,6 +11,7 @@ import { GettingStartedSection } from "@/components/home/GettingStartedSection";
 import { HeroSection } from "@/components/home/HeroSection";
 import { PillarsSection } from "@/components/home/PillarsSection";
 import { ProgressionSection } from "@/components/home/ProgressionSection";
+import { SectionOrnament } from "@/components/home/SectionOrnament";
 import { TwoPathsSection } from "@/components/home/TwoPathsSection";
 import { WhatsNewSection } from "@/components/home/WhatsNewSection";
 import { MODE_CONTENT, getModeContent } from "@/content/modes";
@@ -62,8 +63,10 @@ export function HomeShowcase({ pack, mods, official, prerelease, availableMedia 
     <MotionConfig reducedMotion={reducedMotion ? "always" : "user"}>
       <div
         className={cn(
-          "mx-auto flex w-full max-w-[1440px] flex-col px-4 py-8 sm:px-6 lg:px-8",
-          mode === "lead" ? "gap-14 sm:gap-16" : "gap-16 sm:gap-20",
+          "mx-auto flex w-full max-w-[1440px] flex-col py-8",
+          mode === "lead"
+            ? "gap-10 px-4 sm:gap-12 sm:px-6 lg:px-8"
+            : "gap-12 px-5 sm:gap-16 sm:px-8 lg:px-14",
         )}
       >
         <HeroSection
@@ -72,7 +75,10 @@ export function HomeShowcase({ pack, mods, official, prerelease, availableMedia 
           pack={pack}
           modCount={mods.length}
           availableMedia={availableMedia}
+          reducedMotion={reducedMotion}
         />
+
+        <SectionOrnament mode={mode} code="01" />
 
         <TwoPathsSection
           mode={mode}
@@ -85,6 +91,8 @@ export function HomeShowcase({ pack, mods, official, prerelease, availableMedia 
           availableMedia={availableMedia}
         />
 
+        <SectionOrnament mode={mode} code="02" />
+
         <PillarsSection
           mode={mode}
           copy={copy.home.pillars}
@@ -93,11 +101,24 @@ export function HomeShowcase({ pack, mods, official, prerelease, availableMedia 
           reducedMotion={reducedMotion}
         />
 
+        <SectionOrnament mode={mode} code="03" />
+
         <ProgressionSection mode={mode} copy={copy.home.progression} />
+
+        <SectionOrnament mode={mode} code="04" />
 
         <GettingStartedSection mode={mode} copy={copy.home.gettingStarted} pack={pack} />
 
-        <WhatsNewSection copy={copy.home.whatsNew} official={official} prerelease={prerelease} />
+        <SectionOrnament mode={mode} code="05" />
+
+        <WhatsNewSection
+          mode={mode}
+          copy={copy.home.whatsNew}
+          official={official}
+          prerelease={prerelease}
+        />
+
+        <SectionOrnament mode={mode} code="06" />
 
         <ExploreModsSection
           mode={mode}
@@ -108,7 +129,9 @@ export function HomeShowcase({ pack, mods, official, prerelease, availableMedia 
           modCount={mods.length}
         />
 
-        <FaqCreditsSection copy={copy.home.faq} />
+        <SectionOrnament mode={mode} code="07" />
+
+        <FaqCreditsSection mode={mode} copy={copy.home.faq} />
 
         {timelineMounted ? (
           <ReleaseTimeline

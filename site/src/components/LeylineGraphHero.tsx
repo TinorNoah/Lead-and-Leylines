@@ -224,7 +224,7 @@ export function LeylineGraphHero({
           onKeyDown={handleHubKeyDown}
           onBlur={() => setFocusedHubId(null)}
           role="img"
-          aria-label={`Interactive dependency constellation showing ${graph.nodes.length} mods, ${graph.edges.length} links, and top hubs: ${topHubs.slice(0, 6).map((h) => displayName(h.mod.name)).join(", ")}. Use Left and Right arrow keys to cycle hubs, Enter to inspect.`}
+          aria-label={`Interactive ${copy.graphAriaKind} showing ${graph.nodes.length} mods, ${graph.edges.length} links, and top hubs: ${topHubs.slice(0, 6).map((h) => displayName(h.mod.name)).join(", ")}. Use Left and Right arrow keys to cycle hubs, Enter to inspect.`}
           className="hero-graph-stage relative h-[250px] border-t border-rule outline-none focus-visible:ring-2 focus-visible:ring-inset focus-visible:ring-accent min-[700px]:h-[clamp(280px,45vw,420px)] min-[1100px]:h-full min-[1100px]:min-h-[520px] min-[1100px]:border-l min-[1100px]:border-t-0"
         >
           {/* Decorative mode-reactive frame (drafting circles / astrolabe rings / corner marks) */}

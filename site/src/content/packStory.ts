@@ -299,11 +299,11 @@ export const LAUNCHER_GUIDES: LauncherGuide[] = [
   {
     id: "curseforge",
     name: "CurseForge App",
-    badge: "TODO: Listing Pending",
-    statusNote: "Public CurseForge project listing is not live yet (alpha stage on GitHub Releases).",
+    badge: "Coming Soon",
+    statusNote: "Public CurseForge project listing is coming soon (currently distributed via GitHub Releases).",
     steps: [
-      "Public store slug & one-click CurseForge install link will appear here once v1.0 / store publishing goes live [TODO].",
-      "Until then, import the GitHub Release `.zip` via ATLauncher or Prism Launcher with Java 21.",
+      "A public CurseForge one-click install listing will appear here once store publishing opens.",
+      "Until then, import the GitHub Release `.zip` or `.mrpack` via ATLauncher or Prism Launcher with Java 21.",
     ],
   },
 ];
@@ -341,7 +341,7 @@ export const FAQ_ITEMS: FaqEntry[] = [
   },
   {
     q: "Where do multiplayer teams get the public server IP and Discord link?",
-    a: "TODO: Community Discord invite and public server host details are pending owner publication. Dedicated server configs ship in `server/run.sh` for self-hosting.",
+    a: "Community Discord invite and public server hosting are coming soon. Self-hosted dedicated server configs ship directly in the repository's `server/run.sh` overlay and GitHub Release server zips.",
   },
   {
     q: "Why does the modpack carry its own compatibility mod (`leylines_patches`)?",

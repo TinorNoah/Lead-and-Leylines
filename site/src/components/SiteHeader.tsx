@@ -38,7 +38,7 @@ export function SiteHeader({ pack, modCount, official, prerelease }: Props) {
                 v{pack.version} · {pack.minecraft}
               </span>
             </Link>
-            <div className="mt-0.5 hidden items-center gap-2 font-mono text-xs text-muted sm:flex">
+            <div className="mt-0.5 hidden items-center gap-2 font-mono text-xs text-muted lg:flex">
               <span>{pack.loader} {pack.loader_version}</span>
               <span aria-hidden>·</span>
               <span>{modCount} mods</span>

@@ -2,14 +2,25 @@ import { ChevronDown } from "lucide-react";
 
 import type { ModeCopy } from "@/content/modes";
 import { FAQ_ITEMS, PACK_CREDITS } from "@/content/packStory";
+import type { DualityMode } from "@/lib/preferences";
+import { cn } from "@/lib/utils";
 
 type Props = {
+  mode: DualityMode;
   copy: ModeCopy["home"]["faq"];
 };
 
-export function FaqCreditsSection({ copy }: Props) {
+export function FaqCreditsSection({ mode, copy }: Props) {
+  const isLead = mode === "lead";
+
   return (
-    <section aria-labelledby="faq-heading" className="grid grid-cols-1 gap-8 lg:grid-cols-[1.2fr_0.8fr]">
+    <section
+      aria-labelledby="faq-heading"
+      className={cn(
+        "grid grid-cols-1 gap-8",
+        isLead ? "lg:grid-cols-[1.2fr_0.8fr]" : "lg:grid-cols-[0.95fr_1.05fr] lg:gap-12",
+      )}
+    >
       <div className="space-y-4">
         <div className="space-y-2">
           <p className="font-mono text-xs uppercase tracking-wider text-accent-text">{copy.kicker}</p>
@@ -18,17 +29,30 @@ export function FaqCreditsSection({ copy }: Props) {
           </h2>
         </div>
 
-        <div className="space-y-2.5">
+        <div className={cn(isLead ? "space-y-2.5" : "divide-y divide-rule border-y border-rule")}>
           {FAQ_ITEMS.map((item) => (
             <details
               key={item.q}
-              className="mode-card group border border-rule bg-surface px-4 py-3 open:border-accent-border"
+              className={cn(
+                "group",
+                isLead
+                  ? "mode-card border border-rule bg-surface px-4 py-3 open:border-accent-border"
+                  : "py-3.5",
+              )}
             >
               <summary className="flex cursor-pointer list-none items-center justify-between gap-3 text-[15px] font-medium text-foreground">
                 <span>{item.q}</span>
-                <ChevronDown className="h-4 w-4 shrink-0 text-muted transition-transform group-open:rotate-180" />
+                <ChevronDown
+                  className="h-4 w-4 shrink-0 text-muted transition-transform group-open:rotate-180"
+                  aria-hidden="true"
+                />
               </summary>
-              <p className="mt-2.5 border-t border-rule/80 pt-2.5 text-sm leading-relaxed text-muted">
+              <p
+                className={cn(
+                  "mt-2.5 text-sm leading-relaxed text-muted",
+                  isLead ? "border-t border-rule/80 pt-2.5" : "border-l-2 border-accent/60 pl-3.5",
+                )}
+              >
                 {item.a}
               </p>
             </details>
@@ -46,19 +70,26 @@ export function FaqCreditsSection({ copy }: Props) {
           </h3>
         </div>
 
-        <div className="space-y-3">
+        <div className={cn(isLead ? "space-y-3" : "space-y-4 border-l border-rule pl-5")}>
           {PACK_CREDITS.map((credit) => (
             <a
               key={credit.name}
               href={credit.link}
               target="_blank"
               rel="noreferrer"
-              className="mode-card block border border-rule bg-surface p-4 transition-colors hover:border-accent-border"
+              className={cn(
+                "block transition-colors",
+                isLead
+                  ? "mode-card border border-rule bg-surface p-4 hover:border-accent-border"
+                  : "py-1 hover:text-accent-text",
+              )}
             >
               <div className="font-mono text-xs uppercase tracking-wider text-accent-text">
                 {credit.role}
               </div>
-              <div className="mt-1 font-display text-xl text-foreground">{credit.name}</div>
+              <div className={cn("mt-1 font-display text-xl text-foreground", !isLead && "italic")}>
+                {credit.name}
+              </div>
               <p className="mt-1 text-sm leading-relaxed text-muted">{credit.detail}</p>
             </a>
           ))}

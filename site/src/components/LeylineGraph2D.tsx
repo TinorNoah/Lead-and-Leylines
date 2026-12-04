@@ -5,7 +5,8 @@ import { useMemo, useState } from "react";
 import { getGraphNodeHex } from "@/lib/categoryThemes";
 import { getDependencyChain, type LeylineGraph } from "@/lib/dependencies";
 import { displayName } from "@/lib/format";
-import type { DualityMode, SiteTheme } from "@/lib/preferences";
+import { readGraphTokens } from "@/lib/graphTokens";
+import { useReducedMotionPreference, type DualityMode, type SiteTheme } from "@/lib/preferences";
 import type { EnrichedMod } from "@/lib/types";
 
 type Props = {
@@ -65,6 +66,7 @@ export function LeylineGraph2D({
   highlightedId = null,
 }: Props) {
   const [hoveredId, setHoveredId] = useState<string | null>(null);
+  const [, , reducedMotion] = useReducedMotionPreference();
   const activeId = hoveredId ?? highlightedId;
   const isLead = mode === "lead";
 
@@ -164,29 +166,13 @@ export function LeylineGraph2D({
     [activeId, graph],
   );
 
+  const tokens = useMemo(() => readGraphTokens(mode, siteTheme), [mode, siteTheme]);
   const isLight = siteTheme === "light";
-  const linkBaseColor = isLight
-    ? isLead
-      ? "#34454c"
-      : "#48279e"
-    : isLead
-      ? "#d6a642"
-      : "#a685ff";
-  const highlightColor = isLight
-    ? isLead
-      ? "#b83c09"
-      : "#0c6e67"
-    : isLead
-      ? "#ff8447"
-      : "#4fdcc7";
-  const accentRing = isLight
-    ? isLead
-      ? "#14191e"
-      : "#1e192b"
-    : isLead
-      ? "#f0c45d"
-      : "#e7c774";
-  const strokeRing = isLight ? (isLead ? "#f5f3ec" : "#faf7f0") : isLead ? "#181d21" : "#141226";
+  const linkBaseColor = tokens.link;
+  const highlightColor = tokens.highlight;
+  const pulseColor = tokens.pulse;
+  const accentRing = tokens.halo;
+  const strokeRing = tokens.ring;
 
   return (
     <svg
@@ -203,14 +189,25 @@ export function LeylineGraph2D({
           ? buildSchematicPath(from.sx, from.sy, to.sx, to.sy)
           : buildConstellationPath(from.sx, from.sy, to.sx, to.sy, index);
         return (
-          <path
-            key={`${edge.source}-${edge.target}`}
-            d={d}
-            fill="none"
-            stroke={highlighted ? highlightColor : linkBaseColor}
-            strokeWidth={highlighted ? 1.85 : isLead ? 1.0 : 0.95}
-            strokeOpacity={dimmed ? 0.08 : highlighted ? 0.92 : isLight ? 0.34 : 0.28}
-          />
+          <g key={`${edge.source}-${edge.target}`}>
+            <path
+              d={d}
+              fill="none"
+              stroke={highlighted ? highlightColor : linkBaseColor}
+              strokeWidth={highlighted ? 1.85 : isLead ? 1.0 : 0.95}
+              strokeOpacity={dimmed ? 0.08 : highlighted ? 0.92 : isLight ? 0.34 : 0.28}
+            />
+            {highlighted && !reducedMotion ? (
+              <path
+                d={d}
+                fill="none"
+                stroke={pulseColor}
+                strokeWidth={2.2}
+                strokeLinecap={isLead ? "square" : "round"}
+                className="graph-pulse-edge"
+              />
+            ) : null}
+          </g>
         );
       })}
 
@@ -257,13 +254,22 @@ export function LeylineGraph2D({
             ) : (
               <>
                 {isHub && !dimmed ? (
-                  <circle
-                    r={round2(radius + 2.8)}
-                    fill="none"
-                    stroke={accentRing}
-                    strokeOpacity={0.55}
-                    strokeWidth={0.9}
-                  />
+                  <>
+                    <circle
+                      r={round2(radius + 3.2)}
+                      fill="none"
+                      stroke={accentRing}
+                      strokeOpacity={0.5}
+                      strokeWidth={0.9}
+                    />
+                    <circle
+                      r={round2(radius + 6)}
+                      fill="none"
+                      stroke={pulseColor}
+                      strokeOpacity={0.22}
+                      strokeWidth={0.7}
+                    />
+                  </>
                 ) : null}
                 <circle
                   r={radius}

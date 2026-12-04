@@ -14,9 +14,13 @@ export type ModeCopy = {
   header: {
     brandSubtitle: string;
     navOverview: string;
+    navOverviewSub: string;
     navMods: string;
+    navModsSub: string;
     navInstall: string;
+    navInstallSub: string;
     navReleases: string;
+    navReleasesSub: string;
   };
   home: {
     hero: {
@@ -24,9 +28,13 @@ export type ModeCopy = {
       headline: string;
       pitch: string;
       primaryCta: string;
+      primarySub: string;
       secondaryCta: string;
+      secondarySub: string;
       serverCta: string;
+      serverSub: string;
       discordCta: string;
+      discordSub: string;
       trailerLabel: string;
       mediaCaption: string;
     };
@@ -77,6 +85,7 @@ export type ModeCopy = {
     graphHeadline: string;
     graphSubhead: string;
     graphCollapsedLabel: string;
+    graphAriaKind: string;
     graphHint: string;
     carouselTitle: string;
     searchPlaceholder: string;
@@ -173,9 +182,13 @@ export const MODE_CONTENT: Record<DualityMode, ModeCopy> = {
     header: {
       brandSubtitle: "Campaign & Spec Index",
       navOverview: "Overview",
+      navOverviewSub: "Pack story",
       navMods: "Mod Spec",
+      navModsSub: "623 mods",
       navInstall: "Deploy",
+      navInstallSub: "Install guide",
       navReleases: "Changelog",
+      navReleasesSub: "Version diff",
     },
     home: {
       hero: {
@@ -184,9 +197,13 @@ export const MODE_CONTENT: Record<DualityMode, ModeCopy> = {
         pitch:
           "Twenty fractured dimensions slammed onto one ruined anchor world. Build rotary factories, chamber modern firearms, wire digital logistics, and engineer an Ark that breaks out of orbit.",
         primaryCta: "Install & Launch",
+        primarySub: "Download & Java 21",
         secondaryCta: "Inspect Mod Spec",
+        secondarySub: "Browse 623 mods",
         serverCta: "Server Spec",
+        serverSub: "Multiplayer · Coming soon",
         discordCta: "Comms Relay",
+        discordSub: "Discord · Coming soon",
         trailerLabel: "Gameplay Trailer Reel",
         mediaCaption: "FIG 01 // Bastion Zero perimeter — rifles beside shattered stone.",
       },
@@ -245,6 +262,7 @@ export const MODE_CONTENT: Record<DualityMode, ModeCopy> = {
       graphSubhead:
         "Inspect module links, library roots, and factory ecosystems parsed from the manifest. Hover a node to trace its circuit or click to inspect.",
       graphCollapsedLabel: "Linkage Schematic",
+      graphAriaKind: "circuit schematic",
       graphHint: "Drag to orbit · Hover to trace circuit · Click node to inspect",
       carouselTitle: "Subsystem Selector",
       searchPlaceholder: "Search modules, tags, or jar filenames…",
@@ -278,9 +296,13 @@ export const MODE_CONTENT: Record<DualityMode, ModeCopy> = {
     header: {
       brandSubtitle: "World Chronicle & Compendium",
       navOverview: "Chronicle",
+      navOverviewSub: "Overview",
       navMods: "Compendium",
+      navModsSub: "623 mods",
       navInstall: "Summon",
+      navInstallSub: "Install guide",
       navReleases: "Annals",
+      navReleasesSub: "Releases",
     },
     home: {
       hero: {
@@ -289,9 +311,13 @@ export const MODE_CONTENT: Record<DualityMode, ModeCopy> = {
         pitch:
           "A runaway convergence slammed steel cities against twilit forests, brimstone depths, and starlit voids. Weave glyphs, bind Keepers into Fracture Seals, and survive the sky.",
         primaryCta: "Begin Your Campaign",
+        primarySub: "Install & play guide",
         secondaryCta: "Open Mod Compendium",
+        secondarySub: "Browse 623 mods",
         serverCta: "Gather at the Hub",
+        serverSub: "Multiplayer · Coming soon",
         discordCta: "Seek the Conclave",
+        discordSub: "Discord · Coming soon",
         trailerLabel: "Campaign Vision Reel",
         mediaCaption: "Plate I · Auroras fracture above the overgrown Bastion causeway.",
       },
@@ -350,6 +376,7 @@ export const MODE_CONTENT: Record<DualityMode, ModeCopy> = {
       graphSubhead:
         "Follow dependency constellations, core tomes, and addon orbits woven from the pack manifest. Hover any star to illuminate its lineage.",
       graphCollapsedLabel: "Astral Star Chart",
+      graphAriaKind: "dependency constellation",
       graphHint: "Drag to turn · Hover star to trace constellation · Click to open tome",
       carouselTitle: "Realm Selector",
       searchPlaceholder: "Seek tomes, tags, enchantments, or jar names…",

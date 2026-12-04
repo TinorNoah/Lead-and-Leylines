@@ -8,6 +8,7 @@ import * as THREE from "three";
 import { getGraphNodeHex } from "@/lib/categoryThemes";
 import { getDependencyChain, type GraphNode, type LeylineGraph } from "@/lib/dependencies";
 import { displayName } from "@/lib/format";
+import { readGraphTokens } from "@/lib/graphTokens";
 import type { DualityMode, SiteTheme } from "@/lib/preferences";
 import type { EnrichedMod } from "@/lib/types";
 import { cn } from "@/lib/utils";
@@ -217,14 +218,9 @@ function GraphWorld({
 
   const isLight = siteTheme === "light";
   const isLead = mode === "lead";
-  const surfaceHex = isLight ? (isLead ? "#f5f3ec" : "#faf7f0") : isLead ? "#181d21" : "#141226";
-  const accentHex = isLight
-    ? isLead
-      ? "#14191e"
-      : "#1e192b"
-    : isLead
-      ? "#f0c45d"
-      : "#e7c774";
+  const tokens = useMemo(() => readGraphTokens(mode, siteTheme), [mode, siteTheme]);
+  const surfaceHex = tokens.surface;
+  const accentHex = tokens.halo;
   const graphRadius = Math.max(4, graph.boundingRadius);
 
   const { camZ, fogNear, fogFar } = useMemo(() => {
@@ -341,19 +337,22 @@ function GraphWorld({
     const lines = linesRef.current;
     if (!visualMesh || !lines) return;
 
-    const dimHex = isLight ? "#c6c3b6" : "#2a323c";
+    const dimHex = tokens.dim;
+    const linkCol = new THREE.Color(tokens.link);
+    const hlCol = new THREE.Color(tokens.highlight);
+    const pulseCol = new THREE.Color(tokens.pulse);
+    const dimCol = new THREE.Color(tokens.dim);
 
     graph.nodes.forEach((node, i) => {
       let alpha = 0.92;
       if (chain) {
         if (hoveredIndex === i) {
-          if (isLight) SCRATCH_COLOR.set(isLead ? "#b83c09" : "#0c6e67");
-          else SCRATCH_COLOR.setRGB(1.85, 1.45, 0.65);
+          if (isLight) SCRATCH_COLOR.copy(hlCol);
+          else SCRATCH_COLOR.copy(pulseCol).multiplyScalar(1.45);
           alpha = 1.0;
         } else if (chain.nodeIds.has(node.id)) {
-          if (isLight) SCRATCH_COLOR.set(isLead ? "#855809" : "#48279e");
-          else if (mode === "leyline") SCRATCH_COLOR.setRGB(0.38, 1.5, 1.85);
-          else SCRATCH_COLOR.setRGB(1.55, 1.18, 0.42);
+          if (isLight) SCRATCH_COLOR.copy(hlCol);
+          else SCRATCH_COLOR.copy(hlCol).multiplyScalar(1.35);
           alpha = 1.0;
         } else {
           SCRATCH_COLOR.set(dimHex);
@@ -379,6 +378,7 @@ function GraphWorld({
     const lineColorAttr = lines.geometry.getAttribute("color") as THREE.BufferAttribute | undefined;
     if (lineColorAttr) {
       const arr = lineColorAttr.array as Float32Array;
+      const boost = isLight ? 1 : 1.35;
       graph.edges.forEach((_, i) => {
         const edgeBase = i * SEGMENTS_PER_EDGE * 6;
         let r: number;
@@ -386,23 +386,20 @@ function GraphWorld({
         let b: number;
         if (chain) {
           if (chain.edgeIndices.has(i)) {
-            r = isLight ? (isLead ? 0.72 : 0.05) : isLead ? 1.4 : 0.32;
-            g = isLight ? (isLead ? 0.24 : 0.43) : isLead ? 1.05 : 1.35;
-            b = isLight ? (isLead ? 0.04 : 0.4) : isLead ? 0.38 : 1.7;
+            const c = i % 2 === 0 ? hlCol : pulseCol;
+            r = c.r * boost;
+            g = c.g * boost;
+            b = c.b * boost;
           } else {
-            const v = isLight ? 0.72 : 0.14;
-            r = v;
-            g = v;
-            b = v;
+            r = dimCol.r;
+            g = dimCol.g;
+            b = dimCol.b;
           }
-        } else if (isLight) {
-          r = 0.18;
-          g = 0.17;
-          b = 0.16;
         } else {
-          r = isLead ? 0.72 : 0.48;
-          g = isLead ? 0.56 : 0.44;
-          b = isLead ? 0.24 : 0.85;
+          const factor = isLight ? 0.55 : 0.85;
+          r = linkCol.r * factor;
+          g = linkCol.g * factor;
+          b = linkCol.b * factor;
         }
         for (let s = 0; s < SEGMENTS_PER_EDGE; s += 1) {
           const offset = edgeBase + s * 6;
@@ -416,7 +413,7 @@ function GraphWorld({
       });
       lineColorAttr.needsUpdate = true;
     }
-  }, [graph, chain, hoveredIndex, mode, siteTheme, isLight, isLead, nodeColorArray, nodeAlphaArray]);
+  }, [graph, chain, hoveredIndex, mode, siteTheme, isLight, nodeColorArray, nodeAlphaArray, tokens]);
 
   const placedCoordsRef = useRef<Array<[number, number, number]>>([]);
 
@@ -432,7 +429,10 @@ function GraphWorld({
 
     if (lineMatRef.current) {
       if (hoveredIndex !== null) {
-        lineMatRef.current.opacity = 0.86;
+        // Spark pulse on Lead circuits vs glowing ley-light throb on Leyline constellation chains
+        const freq = isLead ? 9.5 : 4.2;
+        const amp = isLead ? 0.12 : 0.14;
+        lineMatRef.current.opacity = 0.76 + Math.sin(state.clock.elapsedTime * freq) * amp;
       } else if (!isLead && !isLight) {
         // Gentle astral pulse along Leyline constellation links
         lineMatRef.current.opacity = 0.27 + Math.sin(state.clock.elapsedTime * 1.6) * 0.05;

@@ -21,6 +21,7 @@ export function GettingStartedSection({ mode, copy, pack }: Props) {
 
   const selectedLauncher =
     LAUNCHER_GUIDES.find((l) => l.id === launcherId) ?? LAUNCHER_GUIDES[0]!;
+  const isLead = mode === "lead";
 
   async function copyJvmArgs() {
     try {
@@ -42,11 +43,16 @@ export function GettingStartedSection({ mode, copy, pack }: Props) {
         <p className="text-[15px] leading-relaxed text-muted">{copy.intro}</p>
       </div>
 
-      {/* Hardware & Runtime Specification Strip */}
-      <div className="grid grid-cols-1 gap-4 md:grid-cols-3">
-        <div className="mode-card border border-rule bg-surface p-5">
+      {/* Hardware & Runtime Specification Strip (boxed blueprint in Lead, open column rules in Leylines) */}
+      <div
+        className={cn(
+          "grid grid-cols-1 gap-4 md:grid-cols-3",
+          !isLead && "divide-y divide-rule/80 border-y border-rule/80 py-5 md:divide-x md:divide-y-0",
+        )}
+      >
+        <div className={cn(isLead ? "mode-card border border-rule bg-surface p-5" : "py-2 md:pr-5")}>
           <div className="flex items-center gap-2 font-mono text-xs uppercase tracking-wider text-accent-text">
-            <HardDrive className="h-4 w-4" aria-hidden />
+            <HardDrive className="h-4 w-4" aria-hidden="true" />
             <span>Measured Heap Allocation</span>
           </div>
           <p className="mode-display mt-2 text-3xl text-foreground">
@@ -57,9 +63,9 @@ export function GettingStartedSection({ mode, copy, pack }: Props) {
           </p>
         </div>
 
-        <div className="mode-card border border-rule bg-surface p-5">
+        <div className={cn(isLead ? "mode-card border border-rule bg-surface p-5" : "py-2 md:px-5")}>
           <div className="flex items-center gap-2 font-mono text-xs uppercase tracking-wider text-accent-text">
-            <Cpu className="h-4 w-4" aria-hidden />
+            <Cpu className="h-4 w-4" aria-hidden="true" />
             <span>Runtime &amp; Loader</span>
           </div>
           <p className="mode-display mt-2 text-3xl text-foreground">
@@ -70,21 +76,34 @@ export function GettingStartedSection({ mode, copy, pack }: Props) {
           </p>
         </div>
 
-        <div className="mode-card border border-rule bg-surface p-5" id="server-info">
+        <div
+          id="server-info"
+          className={cn(isLead ? "mode-card border border-rule bg-surface p-5" : "py-2 md:pl-5")}
+        >
           <div className="flex items-center gap-2 font-mono text-xs uppercase tracking-wider text-accent-text">
-            <Server className="h-4 w-4" aria-hidden />
+            <Server className="h-4 w-4" aria-hidden="true" />
             <span>Multiplayer &amp; Community</span>
           </div>
           <p className="mode-display mt-2 text-2xl text-foreground">Dedicated Server &amp; Discord</p>
-          <div className="mt-2 space-y-2 text-sm text-muted">
+          <div className="mt-2 space-y-2.5 text-sm text-muted">
             <p>
-              Server zip uses `server/run.sh` (G1GC, 2 GB headroom, 5x sync timeout).
+              Self-hosted dedicated server zips ship with `server/run.sh` (G1GC, 2 GB headroom, 5x sync timeout).
             </p>
-            <div className="mode-control border border-dashed border-rule-strong bg-background/70 px-3 py-2 font-mono text-xs text-foreground">
-              <div>Server IP: <span className="text-mode-signal">[TODO: public server host]</span></div>
-              <div className="mt-1 flex items-center gap-1.5">
-                <MessageSquare className="h-3 w-3 text-accent-text" />
-                <span>Discord: <span className="text-mode-signal">[TODO: invite URL]</span></span>
+            <div className="mode-control space-y-1.5 border border-rule bg-background/70 px-3 py-2.5 font-mono text-xs text-foreground">
+              <div className="flex items-center justify-between gap-2">
+                <span className="text-muted">Public Server IP</span>
+                <span className="mode-badge border border-accent-border bg-accent-soft px-2 py-0.5 text-accent-text">
+                  Coming soon
+                </span>
+              </div>
+              <div className="flex items-center justify-between gap-2">
+                <span className="inline-flex items-center gap-1.5 text-muted">
+                  <MessageSquare className="h-3 w-3 text-accent-text" aria-hidden="true" />
+                  <span>Official Discord</span>
+                </span>
+                <span className="mode-badge border border-accent-border bg-accent-soft px-2 py-0.5 text-accent-text">
+                  Coming soon
+                </span>
               </div>
             </div>
           </div>
