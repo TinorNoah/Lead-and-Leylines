@@ -78,6 +78,7 @@ export function HeroSection({
 
   return (
     <section
+      id="hero"
       ref={sectionRef}
       aria-labelledby="home-hero-heading"
       className={cn(

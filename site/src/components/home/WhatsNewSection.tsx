@@ -34,8 +34,10 @@ export function WhatsNewSection({ mode, copy, official, prerelease }: Props) {
 
   return (
     <section
+      id="whats-new"
       aria-labelledby="whats-new-heading"
       className={cn(
+        "cv-section",
         isLead
           ? "mode-card border border-rule bg-surface p-6 sm:p-8"
           : "rounded-2xl border border-accent-border/45 bg-surface/80 p-6 sm:p-8",

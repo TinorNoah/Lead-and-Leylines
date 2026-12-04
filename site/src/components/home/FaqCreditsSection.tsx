@@ -15,9 +15,10 @@ export function FaqCreditsSection({ mode, copy }: Props) {
 
   return (
     <section
+      id="faq-credits"
       aria-labelledby="faq-heading"
       className={cn(
-        "grid grid-cols-1 gap-8",
+        "cv-section grid grid-cols-1 gap-8",
         isLead ? "lg:grid-cols-[1.2fr_0.8fr]" : "lg:grid-cols-[0.95fr_1.05fr] lg:gap-12",
       )}
     >

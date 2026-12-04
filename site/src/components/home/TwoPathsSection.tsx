@@ -70,7 +70,7 @@ export function TwoPathsSection({
   ];
 
   return (
-    <section aria-labelledby="two-paths-heading" className="space-y-6">
+    <section id="two-paths" aria-labelledby="two-paths-heading" className="cv-section space-y-6">
       <div className="max-w-3xl space-y-2">
         <p className="font-mono text-xs uppercase tracking-wider text-accent-text">{copy.kicker}</p>
         <h2 id="two-paths-heading" className="mode-display text-3xl text-foreground sm:text-4xl">

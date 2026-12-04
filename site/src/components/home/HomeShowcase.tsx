@@ -2,9 +2,9 @@
 
 import dynamic from "next/dynamic";
 import { useRouter } from "next/navigation";
-import { MotionConfig } from "motion/react";
 import { useEffect, useMemo, useState } from "react";
 
+import { ClosingSceneSection } from "@/components/home/ClosingSceneSection";
 import { ExploreModsSection } from "@/components/home/ExploreModsSection";
 import { FaqCreditsSection } from "@/components/home/FaqCreditsSection";
 import { GettingStartedSection } from "@/components/home/GettingStartedSection";
@@ -12,6 +12,7 @@ import { HeroSection } from "@/components/home/HeroSection";
 import { PillarsSection } from "@/components/home/PillarsSection";
 import { ProgressionSection } from "@/components/home/ProgressionSection";
 import { SectionOrnament } from "@/components/home/SectionOrnament";
+import { SectionProgressRail } from "@/components/home/SectionProgressRail";
 import { TwoPathsSection } from "@/components/home/TwoPathsSection";
 import { WhatsNewSection } from "@/components/home/WhatsNewSection";
 import { MODE_CONTENT, getModeContent } from "@/content/modes";
@@ -84,15 +85,15 @@ export function HomeShowcase({ pack, mods, official, prerelease, availableMedia 
   }, []);
 
   return (
-    <MotionConfig reducedMotion={reducedMotion ? "always" : "user"}>
-      <div
-        className={cn(
-          "mx-auto flex w-full max-w-[1440px] flex-col py-8",
-          mode === "lead"
-            ? "gap-10 px-4 sm:gap-12 sm:px-6 lg:px-8"
-            : "gap-12 px-5 sm:gap-16 sm:px-8 lg:px-14",
-        )}
-      >
+    <div
+      className={cn(
+        "mx-auto flex w-full max-w-[1440px] flex-col py-8",
+        mode === "lead"
+          ? "gap-10 px-4 sm:gap-12 sm:px-6 lg:px-8 lg:pr-14 min-[1560px]:pr-8"
+          : "gap-12 px-5 sm:gap-16 sm:px-8 lg:px-14 lg:pr-16 min-[1560px]:pr-14",
+      )}
+    >
+      <SectionProgressRail mode={mode} />
         <HeroSection
           mode={mode}
           copy={copy.home.hero}
@@ -184,6 +185,8 @@ export function HomeShowcase({ pack, mods, official, prerelease, availableMedia 
 
         <FaqCreditsSection mode={mode} copy={copy.home.faq} />
 
+        <ClosingSceneSection mode={mode} pack={pack} modCount={mods.length} />
+
         {timelineMounted ? (
           <ReleaseTimeline
             open={timelineOpen}
@@ -197,6 +200,5 @@ export function HomeShowcase({ pack, mods, official, prerelease, availableMedia 
 
         <EasterEggOverlay />
       </div>
-    </MotionConfig>
   );
 }

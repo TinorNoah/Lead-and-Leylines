@@ -170,7 +170,7 @@ export function PillarsSection({
   if (isLead) {
     // Lead Mode: Dense Bento Spec Grid (2 large tiles + 4 compact tiles >=1024px, 1 col on mobile)
     return (
-      <section aria-labelledby="pillars-heading" className="space-y-6">
+      <section id="pillars" aria-labelledby="pillars-heading" className="cv-section space-y-6">
         <div className="flex flex-wrap items-end justify-between gap-4 border-b border-rule pb-4">
           <div className="max-w-3xl space-y-2">
             <p className="font-mono text-xs uppercase tracking-wider text-accent-text">{copy.kicker}</p>
@@ -273,7 +273,7 @@ export function PillarsSection({
 
   // Leylines Mode: Pinned horizontal grimoire scroll (>=1024px & full motion), vertical stack on mobile/reduced motion
   return (
-    <section aria-labelledby="pillars-heading" className="space-y-6">
+    <section id="pillars" aria-labelledby="pillars-heading" className="space-y-6">
       {usePinnedScroll ? (
         <div ref={pinOuterRef} className="relative h-[290vh]">
           <div className="sticky top-16 flex flex-col gap-5 py-4">

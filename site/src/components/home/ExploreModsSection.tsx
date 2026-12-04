@@ -84,7 +84,7 @@ export function ExploreModsSection({
   );
 
   return (
-    <section ref={sectionRef} aria-labelledby="explore-mods-heading" className="space-y-6">
+    <section id="explore-mods" ref={sectionRef} aria-labelledby="explore-mods-heading" className="cv-section space-y-6">
       <div className="flex flex-wrap items-end justify-between gap-4">
         <div className="max-w-3xl space-y-2">
           <p className="font-mono text-xs uppercase tracking-wider text-accent-text">{copy.kicker}</p>
