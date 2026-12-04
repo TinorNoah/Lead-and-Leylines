@@ -17,9 +17,31 @@ import { WhatsNewSection } from "@/components/home/WhatsNewSection";
 import { MODE_CONTENT, getModeContent } from "@/content/modes";
 import { computeLeylineGraph } from "@/lib/dependencies";
 import type { AvailableMediaMap } from "@/lib/mediaSlots";
+import { buildModCardMetaMap } from "@/lib/modMeta";
 import { useModePreference, useReducedMotionPreference } from "@/lib/preferences";
 import type { EnrichedMod, PackInfo, ReleaseInfo } from "@/lib/types";
 import { cn } from "@/lib/utils";
+
+const DoctrineQuizSection = dynamic(
+  () => import("@/components/home/DoctrineQuizSection").then((m) => m.DoctrineQuizSection),
+);
+
+const RealmMapSection = dynamic(
+  () => import("@/components/home/RealmMapSection").then((m) => m.RealmMapSection),
+);
+
+const KeeperBestiarySection = dynamic(
+  () => import("@/components/home/KeeperBestiarySection").then((m) => m.KeeperBestiarySection),
+);
+
+const PullAModWidget = dynamic(
+  () => import("@/components/PullAModWidget").then((m) => m.PullAModWidget),
+);
+
+const ScreenshotGallerySection = dynamic(
+  () =>
+    import("@/components/home/ScreenshotGallerySection").then((m) => m.ScreenshotGallerySection),
+);
 
 const ReleaseTimeline = dynamic(
   () => import("@/components/ReleaseTimeline").then((m) => m.ReleaseTimeline),
@@ -45,10 +67,12 @@ export function HomeShowcase({ pack, mods, official, prerelease, availableMedia 
   const [, , reducedMotion] = useReducedMotionPreference();
   const [timelineMounted, setTimelineMounted] = useState(false);
   const [timelineOpen, setTimelineOpen] = useState(false);
+  const [showSpoilers, setShowSpoilers] = useState(false);
 
   const copy = getModeContent(mode);
   const graph = useMemo(() => computeLeylineGraph(mods), [mods]);
   const modsByFile = useMemo(() => new Map(mods.map((m) => [m.file, m])), [mods]);
+  const cardMetaMap = useMemo(() => buildModCardMetaMap(mods, graph), [mods, graph]);
 
   useEffect(() => {
     const handler = () => {
@@ -103,7 +127,32 @@ export function HomeShowcase({ pack, mods, official, prerelease, availableMedia 
 
         <SectionOrnament mode={mode} code="03" />
 
-        <ProgressionSection mode={mode} copy={copy.home.progression} />
+        <ProgressionSection
+          mode={mode}
+          copy={copy.home.progression}
+          showSpoilers={showSpoilers}
+          onToggleSpoilers={() => setShowSpoilers((prev) => !prev)}
+        />
+
+        <DoctrineQuizSection
+          mode={mode}
+          modsByFile={modsByFile}
+          onApplyDoctrine={(recMode) => setMode(recMode)}
+        />
+
+        <RealmMapSection
+          mode={mode}
+          showSpoilers={showSpoilers}
+          onToggleSpoilers={() => setShowSpoilers((prev) => !prev)}
+        />
+
+        <KeeperBestiarySection
+          mode={mode}
+          showSpoilers={showSpoilers}
+          onToggleSpoilers={() => setShowSpoilers((prev) => !prev)}
+        />
+
+        <ScreenshotGallerySection mode={mode} availableMedia={availableMedia} />
 
         <SectionOrnament mode={mode} code="04" />
 
@@ -128,6 +177,8 @@ export function HomeShowcase({ pack, mods, official, prerelease, availableMedia 
           modsByFile={modsByFile}
           modCount={mods.length}
         />
+
+        <PullAModWidget mods={mods} cardMetaMap={cardMetaMap} modeOverride={mode} />
 
         <SectionOrnament mode={mode} code="07" />
 

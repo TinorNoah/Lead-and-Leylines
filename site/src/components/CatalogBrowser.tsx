@@ -1,7 +1,7 @@
 "use client";
 
 import dynamic from "next/dynamic";
-import { Command as CommandIcon, LayoutGrid, List, Rows3, Search, SlidersHorizontal, X } from "lucide-react";
+import { Command as CommandIcon, LayoutGrid, List, Rows3, Search, Shuffle, SlidersHorizontal, X } from "lucide-react";
 import { MotionConfig } from "motion/react";
 import { useCallback, useEffect, useMemo, useRef, useState, useSyncExternalStore } from "react";
 
@@ -47,6 +47,11 @@ const ReleaseTimeline = dynamic(
 
 const EasterEggOverlay = dynamic(
   () => import("@/components/EasterEggOverlay").then((m) => m.EasterEggOverlay),
+  { ssr: false },
+);
+
+const PullAModWidget = dynamic(
+  () => import("@/components/PullAModWidget").then((m) => m.PullAModWidget),
   { ssr: false },
 );
 
@@ -254,6 +259,7 @@ export function CatalogBrowser({
   );
 
   const modByFile = useMemo(() => new Map(mods.map((m) => [m.file, m])), [mods]);
+  const [pullOpen, setPullOpen] = useState(false);
   const leylineGraph = useMemo(() => computeLeylineGraph(mods), [mods]);
   const cardMetaMap = useMemo(
     () => buildModCardMetaMap(mods, leylineGraph),
@@ -843,6 +849,21 @@ export function CatalogBrowser({
               <span className="text-muted">mods</span>
             </span>
 
+            <button
+              type="button"
+              aria-pressed={pullOpen}
+              onClick={() => setPullOpen((prev) => !prev)}
+              className={cn(
+                "mode-control ml-auto inline-flex cursor-pointer items-center gap-1.5 border px-2.5 py-0.5 font-mono text-xs transition-colors",
+                pullOpen
+                  ? "border-accent bg-accent-soft text-accent-text"
+                  : "border-rule bg-surface text-muted hover:border-accent-border hover:text-accent-text",
+              )}
+            >
+              <Shuffle className="h-3 w-3" aria-hidden="true" />
+              <span>{mode === "lead" ? "Pull-a-Mod" : "Draw Random"}</span>
+            </button>
+
             {selectedCategory ? (
               <button
                 type="button"
@@ -915,6 +936,14 @@ export function CatalogBrowser({
 
           <section aria-label="Filtered mods" className="min-w-0 space-y-4">
             <h2 className="sr-only">Mod Catalog</h2>
+            {pullOpen ? (
+              <PullAModWidget
+                mods={mods}
+                cardMetaMap={cardMetaMap}
+                compact
+                onSelectMod={(mod) => openMod(mod)}
+              />
+            ) : null}
             {filtered.length === 0 ? (
               <div className="mode-card relative border border-dashed border-rule-strong bg-surface p-10 text-center">
                 <p className="font-mono text-xs uppercase tracking-wider text-accent-text">

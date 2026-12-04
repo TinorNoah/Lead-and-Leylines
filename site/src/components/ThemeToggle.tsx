@@ -11,6 +11,8 @@ import {
   Sparkles,
   Sun,
   Tag,
+  Volume2,
+  VolumeX,
   Wrench,
   X,
   Zap,
@@ -25,7 +27,9 @@ import {
   useModePreference,
   useReducedMotionPreference,
   useThemePreference,
+  type DualityMode,
 } from "@/lib/preferences";
+import { playUiSound, useSoundPreference } from "@/lib/sound";
 import type { ReleaseChannel, ReleaseInfo } from "@/lib/types";
 import { cn } from "@/lib/utils";
 
@@ -143,6 +147,7 @@ export function ThemeToggle({
   const [theme, setTheme] = useThemePreference();
   const [mode, setMode] = useModePreference();
   const [reducedPref, setReducedPref, effectiveReduced] = useReducedMotionPreference();
+  const [soundEnabled, setSoundEnabled] = useSoundPreference();
   const [menuOpen, setMenuOpen] = useState(false);
   const [navOpen, setNavOpen] = useState(false);
 
@@ -152,6 +157,7 @@ export function ThemeToggle({
   const navContainerRef = useRef<HTMLDivElement>(null);
   const leadBtnRef = useRef<HTMLButtonElement>(null);
   const leyBtnRef = useRef<HTMLButtonElement>(null);
+  const rapidClicksRef = useRef<number[]>([]);
 
   useEffect(() => {
     if (!menuOpen && !navOpen) return;
@@ -178,7 +184,27 @@ export function ThemeToggle({
     };
   }, [menuOpen, navOpen]);
 
-  const toggleTheme = () => setTheme(theme === "dark" ? "light" : "dark");
+  const toggleTheme = () => {
+    playUiSound(mode, "click");
+    setTheme(theme === "dark" ? "light" : "dark");
+  };
+
+  const handleModeButtonClick = (targetMode: DualityMode, buttonEl: HTMLElement | null) => {
+    const now = Date.now();
+    rapidClicksRef.current = [...rapidClicksRef.current.filter((t) => now - t < 4000), now];
+    if (rapidClicksRef.current.length >= 7) {
+      rapidClicksRef.current = [];
+      const currentlyFused = document.documentElement.getAttribute("data-fused") === "true";
+      if (currentlyFused) {
+        document.documentElement.removeAttribute("data-fused");
+      } else {
+        document.documentElement.setAttribute("data-fused", "true");
+        triggerEasterEgg("fused");
+      }
+    }
+    playUiSound(targetMode, "click");
+    switchModeWithTransition(targetMode, setMode, buttonEl, effectiveReduced);
+  };
 
   const toggleReducedMotion = () => {
     if (reducedPref === "on") {
@@ -204,7 +230,7 @@ export function ThemeToggle({
         <button
           ref={leadBtnRef}
           type="button"
-          onClick={() => switchModeWithTransition("lead", setMode, leadBtnRef.current, effectiveReduced)}
+          onClick={() => handleModeButtonClick("lead", leadBtnRef.current)}
           aria-pressed={mode === "lead"}
           title="Lead Doctrine — industrial blueprint & ballistics"
           className={cn(
@@ -220,7 +246,7 @@ export function ThemeToggle({
         <button
           ref={leyBtnRef}
           type="button"
-          onClick={() => switchModeWithTransition("leyline", setMode, leyBtnRef.current, effectiveReduced)}
+          onClick={() => handleModeButtonClick("leyline", leyBtnRef.current)}
           aria-pressed={mode === "leyline"}
           title="Leyline Codex — grimoire & astral star chart"
           className={cn(
@@ -433,6 +459,36 @@ export function ThemeToggle({
               </span>
               <span className="font-mono text-xs text-muted">
                 {theme === "dark" ? "Light" : "Dark"}
+              </span>
+            </button>
+
+            <button
+              type="button"
+              role="menuitem"
+              onClick={() => {
+                const next = !soundEnabled;
+                setSoundEnabled(next);
+                if (next) playUiSound(mode, "complete");
+              }}
+              className="mode-control flex w-full cursor-pointer items-center justify-between px-2.5 py-2 text-left text-[13px] text-foreground transition-colors hover:bg-surface-alt"
+            >
+              <span className="inline-flex items-center gap-2 font-medium">
+                {soundEnabled ? (
+                  <Volume2 className="h-3.5 w-3.5 text-accent-text" />
+                ) : (
+                  <VolumeX className="h-3.5 w-3.5 text-muted" />
+                )}
+                <span>UI Sound</span>
+              </span>
+              <span
+                className={cn(
+                  "mode-badge border px-2 py-0.5 font-mono text-xs",
+                  soundEnabled
+                    ? "border-accent-border bg-accent-soft text-accent-text"
+                    : "border-rule bg-background text-muted",
+                )}
+              >
+                {soundEnabled ? "On" : "Off"}
               </span>
             </button>
 

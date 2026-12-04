@@ -32,6 +32,10 @@ const EGG_META: Record<EasterEggKind, { title: string; subtitle: string }> = {
     title: "Leyline Confluence Achieved",
     subtitle: "Act III astral conduits synchronized",
   },
+  fused: {
+    title: "Fused Doctrine Unlocked",
+    subtitle: "Lead brass plates and Leyline luminescence merged across components.",
+  },
 };
 
 const XP_ORBS = [
@@ -151,6 +155,20 @@ export function EasterEggOverlay() {
               </button>
             </div>
             <p className="mt-1 font-mono text-xs text-[#e8e6df]">{toast.subtitle}</p>
+            {toast.kind === "fused" ? (
+              <div className="mt-2.5 flex justify-end">
+                <button
+                  type="button"
+                  onClick={() => {
+                    document.documentElement.removeAttribute("data-fused");
+                    setToast(null);
+                  }}
+                  className="cursor-pointer rounded-sm border border-[#4fdcc7]/60 bg-[#4fdcc7]/15 px-2.5 py-1 font-mono text-[11px] font-semibold text-[#4fdcc7] hover:bg-[#4fdcc7]/25"
+                >
+                  Reset mode
+                </button>
+              </div>
+            ) : null}
           </motion.div>
         ) : null}
       </AnimatePresence>

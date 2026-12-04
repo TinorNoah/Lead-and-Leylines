@@ -11,12 +11,22 @@ import { cn } from "@/lib/utils";
 type Props = {
   mode: DualityMode;
   copy: ModeCopy["home"]["progression"];
+  showSpoilers?: boolean;
+  onToggleSpoilers?: () => void;
 };
 
 const ROMAN = ["I", "II", "III", "IV"];
 
-export function ProgressionSection({ mode, copy }: Props) {
-  const [showSpoilers, setShowSpoilers] = useState(false);
+export function ProgressionSection({
+  mode,
+  copy,
+  showSpoilers: controlledSpoilers,
+  onToggleSpoilers,
+}: Props) {
+  const [internalSpoilers, setInternalSpoilers] = useState(false);
+  const showSpoilers = controlledSpoilers ?? internalSpoilers;
+  const toggleSpoilers =
+    onToggleSpoilers ?? (() => setInternalSpoilers((prev) => !prev));
   const isLead = mode === "lead";
 
   return (
@@ -32,7 +42,7 @@ export function ProgressionSection({ mode, copy }: Props) {
 
         <button
           type="button"
-          onClick={() => setShowSpoilers((prev) => !prev)}
+          onClick={toggleSpoilers}
           aria-pressed={showSpoilers}
           className="mode-control inline-flex cursor-pointer items-center gap-2 border border-accent-border bg-accent-soft px-3.5 py-2 font-mono text-xs font-medium text-accent-text transition-colors hover:bg-accent/20 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent"
         >

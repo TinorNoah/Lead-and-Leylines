@@ -1,6 +1,7 @@
 import Link from "next/link";
 
 import { EnchantedText } from "@/components/EnchantedText";
+import { ScrollProgressIndicator } from "@/components/ScrollProgressIndicator";
 import {
   HeaderEmblemButton,
   HeaderPrimaryNav,
@@ -52,6 +53,7 @@ export function SiteHeader({ pack, modCount, official, prerelease }: Props) {
 
         <ThemeToggle official={official} prerelease={prerelease} />
       </div>
+      <ScrollProgressIndicator />
     </header>
   );
 }
