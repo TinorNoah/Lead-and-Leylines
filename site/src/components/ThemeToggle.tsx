@@ -96,7 +96,7 @@ export function HeaderPrimaryNav() {
   ];
 
   return (
-    <nav aria-label="Primary site navigation" className="hidden items-center gap-1 md:flex">
+    <nav aria-label="Primary site navigation" className="hidden items-center gap-1 lg:flex">
       {navItems.map((item) => (
         <Link
           key={item.href}
@@ -191,7 +191,7 @@ export function ThemeToggle({
       <div
         role="group"
         aria-label="Identity doctrine"
-        className="mode-control inline-flex h-9 shrink-0 items-center border border-accent-border/80 bg-background p-0.5 text-[13px] shadow-xs"
+        className="mode-control inline-flex h-8 shrink-0 items-center border border-accent-border/80 bg-background p-0.5 text-xs shadow-xs sm:h-9 sm:text-[13px]"
       >
         <button
           ref={leadBtnRef}
@@ -200,13 +200,13 @@ export function ThemeToggle({
           aria-pressed={mode === "lead"}
           title="Lead Doctrine — industrial blueprint & ballistics"
           className={cn(
-            "mode-control inline-flex h-full cursor-pointer items-center gap-1 px-2.5 transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent sm:gap-1.5 sm:px-3",
+            "mode-control inline-flex h-full cursor-pointer items-center gap-1 px-2 transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent sm:gap-1.5 sm:px-3",
             mode === "lead"
               ? "bg-accent font-semibold text-accent-contrast shadow-xs"
               : "text-muted hover:text-foreground",
           )}
         >
-          <Wrench className="h-3.5 w-3.5" />
+          <Wrench className="h-3 w-3 sm:h-3.5 sm:w-3.5" aria-hidden="true" />
           <span>Lead</span>
         </button>
         <button
@@ -216,13 +216,13 @@ export function ThemeToggle({
           aria-pressed={mode === "leyline"}
           title="Leyline Codex — grimoire & astral star chart"
           className={cn(
-            "mode-control inline-flex h-full cursor-pointer items-center gap-1 px-2.5 transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent sm:gap-1.5 sm:px-3",
+            "mode-control inline-flex h-full cursor-pointer items-center gap-1 px-2 transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent sm:gap-1.5 sm:px-3",
             mode === "leyline"
               ? "bg-accent font-semibold text-accent-contrast shadow-xs"
               : "text-muted hover:text-foreground",
           )}
         >
-          <Sparkles className="h-3.5 w-3.5" />
+          <Sparkles className="h-3 w-3 sm:h-3.5 sm:w-3.5" aria-hidden="true" />
           <span>Leyline</span>
         </button>
       </div>
@@ -251,8 +251,8 @@ export function ThemeToggle({
             aria-label="Site settings and navigation"
             className="mode-card absolute right-0 top-full z-40 mt-2 w-60 border border-rule-strong bg-surface p-1.5 shadow-xl"
           >
-            {/* Mobile primary nav links */}
-            <div className="md:hidden">
+            {/* Mobile & tablet primary nav links */}
+            <div className="lg:hidden">
               <div
                 role="presentation"
                 className="px-2.5 pb-1 pt-1 font-mono text-xs uppercase tracking-wider text-muted"

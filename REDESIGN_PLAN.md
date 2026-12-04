@@ -57,17 +57,32 @@ Both identities (`data-mode="lead" | "leyline"`) and both themes (`data-theme="d
 
 ---
 
-## 5. Assets & Owner-Input TODOs
+## 5. Assets & Owner-Input TODOs (Pass 2 Updated)
 
-1. **Completed Illustrations & Seals** (`site/public/screens/` & `site/public/assets/`):
-   - `/screens/hero-lead.jpg` (Lead Foundry & Gunsmith Bunker)
-   - `/screens/hero-leyline.jpg` (Leyline Observatory & Aurora Causeway)
-   - `/screens/hero-keyart.jpg` (Pack title screen painting from [`pack/config/serilum/simplemenu/background/background.png`](pack/config/serilum/simplemenu/background/background.png))
-   - `/screens/pillar-{automation,firearms,combat,magic,storage,farming}.jpg` (All 6 pillar illustrations)
-   - `/assets/seal-{lead,leyline}.svg` & `/favicon-{lead,leyline}.svg`
-2. **Remaining Owner TODOs**:
-   - Gameplay trailer video embed / YouTube URL (`TODO` slot in Hero modal)
-   - Public server join address (deliberately omitted; private test panel details are never placed in repo/public code)
-   - Official Discord server invite URL
-   - Public CurseForge modpack listing URL (currently distributed via GitHub Releases `.mrpack` / `.zip` and Prism `packwiz serve`)
+1. **Bespoke Brand SVGs** (`site/public/assets/` & `site/public/`):
+   - `site/public/assets/seal-lead.svg` & `site/public/assets/seal-leyline.svg` + live `MorphingEmblem` component (`svg.morphTo`)
+   - `site/public/favicon-lead.svg` & `site/public/favicon-leyline.svg`
+2. **Missing Real In-Game Capture Slots** (`site/src/lib/mediaSlots.ts` + `site/src/lib/mediaSlots.server.ts`):
+   - AI-generated illustrations were removed per Pass 2 feedback; components automatically render `<Image>` once real captures are dropped at:
+     - `/public/screens/hero-lead.webp` (Lead hero industrial / ballistics capture)
+     - `/public/screens/hero-leyline.webp` (Leylines hero magic / realm vista)
+     - `/public/screens/pillar-automation.webp`
+     - `/public/screens/pillar-firearms.webp`
+     - `/public/screens/pillar-combat.webp`
+     - `/public/screens/pillar-magic.webp`
+     - `/public/screens/pillar-storage.webp`
+     - `/public/screens/pillar-farming.webp`
+   - Trailer video slot in `HeroSection.tsx` (currently renders a styled trailer poster-frame `"Coming Soon"` state):
+     - `/public/screens/trailer.mp4` or a hosted YouTube embed URL
+3. **Copy & Details Needing Owner Input (Unconfirmed / Absent in Repos)**:
+   - Public multiplayer server IP / hostname (`Coming soon` badge in `#server-info` & FAQ; private test server details are intentionally excluded from public copy per repo policy)
+   - Official community Discord server invite URL (`Coming soon` badge in `#server-info` & FAQ)
+   - Public CurseForge modpack listing URL (currently `Coming Soon` badge in `LAUNCHER_GUIDES`)
    - Co-author / contributor credits list beyond `TinorNoah`
+
+---
+
+## 6. Pass 2 Summary
+
+- **Bug Fixes**: Fixed Hero stats collision at `768px` (`grid-cols-2 lg:grid-cols-4`, responsive `clamp()`), audited all 42+ `<ModIcon>` & `<Image>` elements (`alt="{Mod name} icon"` for standalone icons, `alt="" aria-hidden="true"` when adjacent to mod names), expanded truncated descriptions to 3 lines (`line-clamp-3`) across cards/teasers/rows with full copy in `ModDetailDrawer`, added the dev-only `/motion-lab` workbench (`NODE_ENV !== "production"` -> 404 in prod, 200 in dev with 14 individual Replay + Reduced-motion controls), and wired an interruptible ~820ms `animejs` theme switch (`ModeTransitionLayer` + `MorphingEmblem` `svg.morphTo`, 150ms reduced-motion cross-fade).
+- **Pillars & Structural Divergence**: Replaced Lead's Pillars stack with a `lg:grid-cols-12` engineered bento grid (`2 large + 4 compact`) and Leylines with a pinned horizontal grimoire scroll (`animejs` `onScroll`, vertical ornament stack on `<1024px` or reduced motion); separated Lead's blueprint spec sheet Hero + bus-rail Progression from Leylines' borderless editorial Hero + winding constellation timeline; added idle-initialized `AmbientBackdrop` (rotating gears/dust vs drifting stars/aurora, paused on hidden tab / disabled on reduced motion) and `SectionOrnament` dividers; unified dependency graph colors and hover pulses (`brass spark` vs `ley-light` arcs) behind `readGraphTokens()`; added plain-language sub-labels to primary CTAs and nav links; verified before/after screenshots and `theme-switch.gif` in `docs/screens/pass-2/`.

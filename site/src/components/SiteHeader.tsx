@@ -26,7 +26,7 @@ export function SiteHeader({ pack, modCount, official, prerelease }: Props) {
               href="/"
               className="group flex min-w-0 items-baseline gap-2 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent"
             >
-              <span className="mode-display truncate text-base leading-[1.15] text-foreground sm:text-2xl">
+              <span className="mode-display truncate text-sm leading-[1.15] text-foreground min-[400px]:text-base sm:text-xl lg:text-2xl">
                 <EnchantedText
                   text="Lead & Leylines"
                   triggerOnHover
@@ -45,7 +45,7 @@ export function SiteHeader({ pack, modCount, official, prerelease }: Props) {
             </div>
           </div>
 
-          <div className="ml-2 hidden border-l border-rule pl-3 md:block">
+          <div className="ml-2 hidden border-l border-rule pl-3 lg:block">
             <HeaderPrimaryNav />
           </div>
         </div>

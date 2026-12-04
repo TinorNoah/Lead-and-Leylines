@@ -79,6 +79,7 @@ export function ModeTransitionStageVisual({
 export function ModeTransitionLayer() {
   const stageRef = useRef<HTMLDivElement>(null);
   const cancelRef = useRef<(() => void) | null>(null);
+  const failsafeTimerRef = useRef<number | null>(null);
   const [activeTarget, setActiveTarget] = useState<DualityMode | null>(null);
 
   useEffect(() => {
@@ -89,23 +90,39 @@ export function ModeTransitionLayer() {
 
       detail.claim();
       cancelRef.current?.();
+      if (failsafeTimerRef.current !== null) {
+        window.clearTimeout(failsafeTimerRef.current);
+      }
       setActiveTarget(detail.to);
+
+      const finish = () => {
+        if (failsafeTimerRef.current !== null) {
+          window.clearTimeout(failsafeTimerRef.current);
+          failsafeTimerRef.current = null;
+        }
+        clearActiveTransitionTarget(detail.id);
+        setActiveTarget(null);
+        cancelRef.current = null;
+      };
 
       cancelRef.current = playModeSwitchAnimation(stageEl, detail.to, {
         reducedMotion: detail.reducedMotion,
         onMidpoint: () => {
           detail.commitMode();
         },
-        onComplete: () => {
-          clearActiveTransitionTarget(detail.id);
-          setActiveTarget(null);
-          cancelRef.current = null;
-        },
+        onComplete: finish,
       });
+
+      failsafeTimerRef.current = window.setTimeout(() => {
+        detail.commitMode();
+        cancelRef.current?.();
+        finish();
+      }, detail.reducedMotion ? 260 : 1050);
     };
 
     window.addEventListener("ll-mode-transition", handler);
     return () => {
+      if (failsafeTimerRef.current !== null) window.clearTimeout(failsafeTimerRef.current);
       cancelRef.current?.();
       window.removeEventListener("ll-mode-transition", handler);
     };
