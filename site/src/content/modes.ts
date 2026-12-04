@@ -356,7 +356,7 @@ export const MODE_CONTENT: Record<DualityMode, ModeCopy> = {
       },
       explore: {
         kicker: "Chapter VI · Astral Constellations",
-        title: "Chart of 623 Bound Tome & Relics",
+        title: "Chart of 623 Bound Tomes & Relics",
         intro:
           "Trace how spell schools, boss realms, and ancient tinkerings orbit their core libraries across the pack star chart.",
         catalogCta: "Browse Full 623-Mod Compendium",

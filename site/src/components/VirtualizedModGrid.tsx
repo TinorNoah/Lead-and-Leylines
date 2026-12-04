@@ -4,6 +4,7 @@ import { useWindowVirtualizer } from "@tanstack/react-virtual";
 import { animate, stagger } from "animejs";
 import { useEffect, useLayoutEffect, useMemo, useRef, useState } from "react";
 
+import type { HoverTriggerKind } from "@/components/cards/types";
 import { EnchantedText } from "@/components/EnchantedText";
 import { ModCard, type CardDensity } from "@/components/ModCard";
 import { buildModCardMetaMap, type ModCardMeta } from "@/lib/modMeta";
@@ -37,7 +38,7 @@ type Props = {
   onOpen: (mod: EnrichedMod, originRect?: DOMRect | null, triggerEl?: HTMLElement | null) => void;
   onTagClick: (tag: string) => void;
   onSelectCategory: (slug: string) => void;
-  onHoverStart: (mod: EnrichedMod, el: HTMLElement | null) => void;
+  onHoverStart: (mod: EnrichedMod, el: HTMLElement | null, kind?: HoverTriggerKind) => void;
   onHoverEnd: () => void;
 };
 
@@ -66,8 +67,8 @@ function packUniformRows(
 
 function getColsForWidth(width: number): number {
   if (width >= 1440) return 4;
-  if (width >= 1024) return 3;
-  if (width >= 640) return 2;
+  if (width >= 900) return 3;
+  if (width >= 600) return 2;
   return 1;
 }
 
@@ -178,10 +179,12 @@ export function VirtualizedModGrid({
 
   const cardRowEstimate =
     density === "compact"
-      ? 208
+      ? activeMode === "leyline"
+        ? 124
+        : 186
       : activeMode === "leyline"
-        ? 356
-        : 256;
+        ? 336
+        : 224;
 
   const virtualizer = useWindowVirtualizer({
     count: rows.length,
@@ -291,7 +294,7 @@ export function VirtualizedModGrid({
                   <span className="font-mono text-xs text-muted">{row.count}</span>
                 </div>
               ) : (
-                <div className="grid grid-cols-1 gap-4 pb-4 sm:grid-cols-2 lg:grid-cols-3 min-[1440px]:grid-cols-4">
+                <div className="grid grid-cols-1 gap-4 pb-4 min-[600px]:grid-cols-2 min-[900px]:grid-cols-3 min-[1440px]:grid-cols-4">
                   {row.items.map((mod) => (
                     <ModCard
                       key={mod.file}

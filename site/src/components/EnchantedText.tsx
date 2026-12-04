@@ -17,10 +17,15 @@ type Props = {
   scrambleOnEasterEgg?: boolean;
 };
 
+/**
+ * Mode-aware text reveal:
+ * - Lead: never outputs random ASCII glyph garble; renders crisp plain text immediately.
+ * - Leylines: smooth left-to-right decode from astral glyphs when triggered (instant under reduced motion).
+ */
 export function EnchantedText({
   text,
   className,
-  duration = 760,
+  duration = 640,
   triggerOnMount = false,
   triggerOnHover = false,
   triggerOnChange = false,
@@ -36,7 +41,7 @@ export function EnchantedText({
   const runScramble = useCallback(() => {
     const el = spanRef.current;
     if (!el) return;
-    if (reducedMotion) {
+    if (reducedMotion || mode === "lead") {
       el.textContent = text;
       return;
     }
@@ -49,14 +54,14 @@ export function EnchantedText({
     animRef.current = animate(proxy, {
       p: [0, 1],
       duration,
-      ease: mode === "lead" ? "outQuad" : "outCubic",
+      ease: "outCubic",
       onUpdate: () => {
         const now = performance.now();
         if (now - lastStepAt < 55 && proxy.p < 0.99) return;
         lastStepAt = now;
         tick += 1;
         if (spanRef.current) {
-          spanRef.current.textContent = scrambleFrame(text, proxy.p, tick, mode);
+          spanRef.current.textContent = scrambleFrame(text, proxy.p, tick, "leyline");
         }
       },
       onComplete: () => {

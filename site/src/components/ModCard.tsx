@@ -3,7 +3,8 @@
 import { memo, useMemo } from "react";
 
 import { MachineModuleCard } from "@/components/cards/MachineModuleCard";
-import { SigilCircuitCard, type CardProps } from "@/components/cards/SigilCircuitCard";
+import { SigilCircuitCard } from "@/components/cards/SigilCircuitCard";
+import type { CardProps, HoverTriggerKind } from "@/components/cards/types";
 import { buildModCardMetaMap, type ModCardMeta } from "@/lib/modMeta";
 import { useModePreference, type DualityMode } from "@/lib/preferences";
 import type { EnrichedMod } from "@/lib/types";
@@ -19,7 +20,7 @@ type Props = {
   replaySignal?: number;
   onOpen: (mod: EnrichedMod, originRect?: DOMRect | null, triggerEl?: HTMLElement | null) => void;
   onTagClick?: (tag: string) => void;
-  onHoverStart?: (mod: EnrichedMod, el: HTMLElement | null) => void;
+  onHoverStart?: (mod: EnrichedMod, el: HTMLElement | null, kind?: HoverTriggerKind) => void;
   onHoverEnd?: () => void;
 };
 

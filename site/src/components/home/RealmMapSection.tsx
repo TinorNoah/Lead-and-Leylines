@@ -64,10 +64,19 @@ export function RealmMapSection({ mode, showSpoilers, onToggleSpoilers }: Props)
   const hasDrawnRef = useRef(false);
 
   const [selectedId, setSelectedId] = useState<string>(FRACTURED_REALMS[0]!.id);
+  const [veiledExpanded, setVeiledExpanded] = useState(false);
   const [, , reducedMotion] = useReducedMotionPreference();
   const isLead = mode === "lead";
 
   const realmCount = FRACTURED_REALMS.length; // 21 real dimensions
+  const veiledRealms = useMemo(
+    () => FRACTURED_REALMS.filter((r) => Boolean(r.spoiler)),
+    [],
+  );
+  const openRealms = useMemo(
+    () => FRACTURED_REALMS.filter((r) => !r.spoiler),
+    [],
+  );
   const selected =
     FRACTURED_REALMS.find((r) => r.id === selectedId) ?? FRACTURED_REALMS[0]!;
   const masked = Boolean(selected.spoiler && !showSpoilers);
@@ -357,9 +366,9 @@ export function RealmMapSection({ mode, showSpoilers, onToggleSpoilers }: Props)
             )}
           </svg>
 
-          {/* Compact accessible selector strip covering all 21 dimensions */}
+          {/* Compact accessible selector strip: collapse veiled realms into one expandable chip */}
           <div className="mt-2 flex flex-wrap gap-1 border-t border-rule/80 pt-3">
-            {FRACTURED_REALMS.map((realm, idx) => {
+            {(showSpoilers || veiledExpanded ? FRACTURED_REALMS : openRealms).map((realm, idx) => {
               const active = realm.id === selected.id;
               const veiled = Boolean(realm.spoiler && !showSpoilers);
               return (
@@ -379,6 +388,21 @@ export function RealmMapSection({ mode, showSpoilers, onToggleSpoilers }: Props)
                 </button>
               );
             })}
+            {!showSpoilers && veiledRealms.length > 0 ? (
+              <button
+                type="button"
+                aria-expanded={veiledExpanded}
+                onClick={() => setVeiledExpanded((prev) => !prev)}
+                className={cn(
+                  "cursor-pointer border border-dashed border-accent-border bg-accent-soft px-2 py-0.5 font-mono text-[10px] font-medium text-accent-text transition-colors hover:bg-accent/20",
+                  !isLead && "rounded-full px-2.5",
+                )}
+              >
+                {veiledExpanded
+                  ? "Collapse veiled realms"
+                  : `+${veiledRealms.length} veiled realms`}
+              </button>
+            ) : null}
           </div>
         </div>
 

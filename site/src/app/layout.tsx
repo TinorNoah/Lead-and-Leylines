@@ -5,6 +5,7 @@ import { cookies } from "next/headers";
 import { AmbientBackdrop } from "@/components/AmbientBackdrop";
 import { ModeHeadSync } from "@/components/ModeHeadSync";
 import { ModeTransitionLayer } from "@/components/ModeTransitionLayer";
+import { SiteTooltipLayer } from "@/components/SiteTooltipLayer";
 import {
   LEAD_FONT_CSS,
   LEYLINE_FONT_CSS,
@@ -98,6 +99,7 @@ export default async function RootLayout({ children }: LayoutProps<"/">) {
           <ModeHeadSync />
           <ModeFontPrefetcher initialMode={initialMode} />
           <ModeTransitionLayer />
+          <SiteTooltipLayer />
           {children}
         </PreferencesProvider>
       </body>

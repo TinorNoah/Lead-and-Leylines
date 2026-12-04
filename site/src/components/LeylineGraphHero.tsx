@@ -4,7 +4,6 @@ import dynamic from "next/dynamic";
 import { ArrowDown, ChevronDown, ChevronUp, GitBranch } from "lucide-react";
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 
-import { EnchantedText } from "@/components/EnchantedText";
 import { LeylineGraph2D } from "@/components/LeylineGraph2D";
 import { Button } from "@/components/ui/button";
 import { getModeContent } from "@/content/modes";
@@ -171,11 +170,7 @@ export function LeylineGraphHero({
             </div>
 
             <h1 className="mode-display mt-3 text-[clamp(30px,3.4vw,46px)] leading-[1.06] text-foreground">
-              <EnchantedText
-                text={copy.graphHeadline}
-                triggerOnChange
-                duration={420}
-              />
+              {copy.graphHeadline}
             </h1>
 
             <p className="mt-3 text-[15px] leading-relaxed text-muted">

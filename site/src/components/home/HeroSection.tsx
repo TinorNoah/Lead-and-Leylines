@@ -5,7 +5,6 @@ import { Compass, Download, Film, Layers, MessageSquare, Play, Server, X } from 
 import { useEffect, useRef, useState } from "react";
 
 import { AnimatedCounter } from "@/components/AnimatedCounter";
-import { EnchantedText } from "@/components/EnchantedText";
 import { MediaSlotFrame } from "@/components/home/MediaSlotFrame";
 import { Button } from "@/components/ui/button";
 import type { ModeCopy } from "@/content/modes";
@@ -129,7 +128,16 @@ export function HeroSection({
                 : "text-[clamp(40px,5.4vw,68px)]",
             )}
           >
-            <EnchantedText text={copy.headline} triggerOnChange duration={420} />
+            {copy.headline.split(" ").map((word, idx, arr) => (
+              <span
+                key={`${word}-${idx}`}
+                data-lead-word=""
+                className="inline-block"
+              >
+                {word}
+                {idx < arr.length - 1 ? "\u00A0" : ""}
+              </span>
+            ))}
           </h1>
 
           <p

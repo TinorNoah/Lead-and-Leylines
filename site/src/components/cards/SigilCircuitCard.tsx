@@ -4,6 +4,7 @@ import { animate, stagger } from "animejs";
 import { Monitor } from "lucide-react";
 import { memo, useCallback, useEffect, useRef, useState } from "react";
 
+import type { CardProps } from "@/components/cards/types";
 import { ModIcon } from "@/components/ModIcon";
 import { SigilCircuitSvg } from "@/components/SigilCircuitSvg";
 import { getModDescription } from "@/content/modDescriptions";
@@ -12,18 +13,6 @@ import { schoolTokenVar, type ModCardMeta } from "@/lib/modMeta";
 import { useReducedMotionPreference } from "@/lib/preferences";
 import type { EnrichedMod } from "@/lib/types";
 import { cn } from "@/lib/utils";
-
-export type CardProps = {
-  mod: EnrichedMod;
-  meta: ModCardMeta;
-  selected?: boolean;
-  density?: "comfortable" | "compact";
-  replaySignal?: number;
-  onOpen: (mod: EnrichedMod, originRect?: DOMRect | null, triggerEl?: HTMLElement | null) => void;
-  onTagClick?: (tag: string) => void;
-  onHoverStart?: (mod: EnrichedMod, el: HTMLElement | null) => void;
-  onHoverEnd?: () => void;
-};
 
 type ActiveAnim = { pause: () => void };
 

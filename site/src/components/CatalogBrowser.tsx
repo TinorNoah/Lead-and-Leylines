@@ -25,7 +25,7 @@ import { Input } from "@/components/ui/input";
 import { getModeContent } from "@/content/modes";
 import { computeLeylineGraph } from "@/lib/dependencies";
 import { triggerEasterEgg } from "@/lib/easterEggs";
-import { buildModCardMetaMap } from "@/lib/modMeta";
+import { buildModCardMetaMap, FEATURED_PILLAR_FILES } from "@/lib/modMeta";
 import {
   useIsApplePlatform,
   useMediaQuery,
@@ -575,6 +575,14 @@ export function CatalogBrowser({
     (selectedSide ? 1 : 0) +
     selectedTags.length +
     (hasSearchQuery ? 1 : 0);
+  const showFeaturedRail = activeFilterCount === 0 && view === "cards";
+  const gridMods = useMemo(
+    () =>
+      showFeaturedRail
+        ? filtered.filter((m) => !FEATURED_PILLAR_FILES.has(m.file))
+        : filtered,
+    [filtered, showFeaturedRail],
+  );
 
   const filterProps = {
     selectedSide,
@@ -846,8 +854,8 @@ export function CatalogBrowser({
               aria-live="polite"
               className="inline-flex items-center gap-1 rounded-sm border border-rule bg-surface px-2.5 py-0.5 font-mono text-xs font-medium tabular-nums text-foreground"
             >
-              {filtered.length}/{mods.length}
-              <span className="text-muted">mods</span>
+              {showFeaturedRail ? `${gridMods.length} below · ${filtered.length - gridMods.length} featured` : `${filtered.length}/${mods.length}`}
+              {!showFeaturedRail ? <span className="text-muted">mods</span> : null}
             </span>
 
             <button
@@ -930,14 +938,14 @@ export function CatalogBrowser({
         </div>
 
         {/* Main layout */}
-        <div className="mt-5 grid grid-cols-[minmax(0,1fr)] gap-6 lg:grid-cols-[260px_minmax(0,1fr)]">
+        <div className="mt-5 grid grid-cols-[minmax(0,1fr)] gap-6 lg:grid-cols-[232px_minmax(0,1fr)] xl:grid-cols-[256px_minmax(0,1fr)]">
           <div className="hidden lg:block">
             <FilterSidebar {...filterProps} />
           </div>
 
           <section aria-label="Filtered mods" className="min-w-0 space-y-4">
             <h2 className="sr-only">Mod Catalog</h2>
-            {activeFilterCount === 0 && view === "cards" ? (
+            {showFeaturedRail ? (
               <FeaturedShowcaseRow
                 mode={mode}
                 mods={mods}
@@ -974,7 +982,7 @@ export function CatalogBrowser({
               <VirtualizedModGrid
                 view="cards"
                 density={density}
-                mods={filtered}
+                mods={gridMods}
                 grouped={[]}
                 cardMetaMap={cardMetaMap}
                 selectedFile={selectedModFile}

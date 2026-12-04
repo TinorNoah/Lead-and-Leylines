@@ -10,7 +10,7 @@ import { displayName } from "@/lib/format";
 import { useReducedMotionPreference } from "@/lib/preferences";
 import { cn } from "@/lib/utils";
 
-import type { CardProps } from "@/components/cards/SigilCircuitCard";
+import type { CardProps } from "@/components/cards/types";
 
 type ActiveAnim = { pause: () => void };
 
@@ -50,6 +50,9 @@ export const MachineModuleCard = memo(function MachineModuleCard({
   const conveyorRef = useRef<HTMLDivElement>(null);
   const animsRef = useRef<ActiveAnim[]>([]);
   const clickTimerRef = useRef<number | null>(null);
+  const longPressTimerRef = useRef<number | null>(null);
+  const longPressFiredRef = useRef(false);
+  const touchOriginRef = useRef<{ x: number; y: number } | null>(null);
 
   const [hinging, setHinging] = useState(false);
   const [, , reducedMotion] = useReducedMotionPreference();
@@ -57,6 +60,8 @@ export const MachineModuleCard = memo(function MachineModuleCard({
   const compact = density === "compact";
   const title = displayName(mod.name);
   const description = getModDescription(mod);
+  const visibleTags =
+    mod.manual_tags.length > 0 ? mod.manual_tags.slice(0, 4) : [mod.category, meta.role];
 
   // Analog dial sweeps from -115deg (0 links) to +115deg (~64+ dependents, log2 scale)
   const dialTargetDeg =
@@ -142,12 +147,21 @@ export const MachineModuleCard = memo(function MachineModuleCard({
     }
   }, [dialTargetDeg, mod.manual_tags.length, reducedMotion, stopAnims]);
 
+  const clearLongPress = useCallback(() => {
+    if (longPressTimerRef.current !== null) {
+      window.clearTimeout(longPressTimerRef.current);
+      longPressTimerRef.current = null;
+    }
+    touchOriginRef.current = null;
+  }, []);
+
   useEffect(() => {
     return () => {
       stopAnims();
+      clearLongPress();
       if (clickTimerRef.current !== null) window.clearTimeout(clickTimerRef.current);
     };
-  }, [stopAnims]);
+  }, [clearLongPress, stopAnims]);
 
   useEffect(() => {
     if (replaySignal > 0 && !reducedMotion) {
@@ -206,17 +220,52 @@ export const MachineModuleCard = memo(function MachineModuleCard({
       data-machine-module=""
       role="button"
       tabIndex={0}
-      onClick={handleOpen}
-      onMouseEnter={() => {
-        startHoverMotion();
-        onHoverStart?.(mod, cardRef.current);
+      onClick={() => {
+        if (longPressFiredRef.current) {
+          longPressFiredRef.current = false;
+          return;
+        }
+        handleOpen();
       }}
-      onMouseLeave={() => {
+      onPointerEnter={(event) => {
+        if (event.pointerType === "touch") return;
+        startHoverMotion();
+        onHoverStart?.(mod, cardRef.current, "hover");
+      }}
+      onPointerLeave={(event) => {
+        if (event.pointerType === "touch") return;
         resetInstruments();
         onHoverEnd?.();
       }}
-      onFocus={() => startHoverMotion()}
-      onBlur={() => resetInstruments()}
+      onPointerDown={(event) => {
+        if (event.pointerType !== "touch") return;
+        longPressFiredRef.current = false;
+        touchOriginRef.current = { x: event.clientX, y: event.clientY };
+        if (longPressTimerRef.current !== null) window.clearTimeout(longPressTimerRef.current);
+        longPressTimerRef.current = window.setTimeout(() => {
+          longPressTimerRef.current = null;
+          longPressFiredRef.current = true;
+          onHoverStart?.(mod, cardRef.current, "touch");
+        }, 440);
+      }}
+      onPointerMove={(event) => {
+        if (event.pointerType !== "touch" || !touchOriginRef.current) return;
+        const dist = Math.hypot(
+          event.clientX - touchOriginRef.current.x,
+          event.clientY - touchOriginRef.current.y,
+        );
+        if (dist > 10) clearLongPress();
+      }}
+      onPointerUp={clearLongPress}
+      onPointerCancel={clearLongPress}
+      onFocus={() => {
+        startHoverMotion();
+        onHoverStart?.(mod, cardRef.current, "focus");
+      }}
+      onBlur={() => {
+        resetInstruments();
+        onHoverEnd?.();
+      }}
       onKeyDown={(event) => {
         if (event.key === "Enter" || event.key === " ") {
           event.preventDefault();
@@ -225,8 +274,8 @@ export const MachineModuleCard = memo(function MachineModuleCard({
       }}
       style={housingStyle}
       className={cn(
-        "group relative flex h-full w-full min-w-0 scroll-mt-32 cursor-pointer flex-col justify-between overflow-hidden rounded-[3px] border text-left transition-[border-color,box-shadow] duration-150 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent",
-        compact ? "min-h-[192px] px-4 py-3" : "aspect-[5/4] px-4 py-3.5",
+        "group relative flex h-full w-full min-w-0 scroll-mt-32 cursor-pointer flex-col justify-between gap-2.5 overflow-hidden rounded-[3px] border text-left transition-[border-color,box-shadow] duration-150 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent cv-card",
+        compact ? "px-3.5 py-2.5 gap-2" : "px-4 py-3.5",
         meta.role === "client" && "border-dashed border-rule-strong",
         selected && "ring-2 ring-accent",
       )}
@@ -420,7 +469,7 @@ export const MachineModuleCard = memo(function MachineModuleCard({
           transform: hinging && !reducedMotion ? "perspective(720px) rotateX(-12deg)" : "none",
           transition: reducedMotion ? "none" : "transform 120ms var(--ease-mode)",
         }}
-        className="relative z-10 my-1 flex flex-1 flex-col justify-between gap-1.5"
+        className="relative z-10 flex flex-col gap-2"
       >
         <div className="flex items-center gap-2.5">
           <div className="inv-slot-icon flex h-9 w-9 shrink-0 items-center justify-center overflow-hidden border border-rule-strong bg-background/90">
@@ -462,7 +511,7 @@ export const MachineModuleCard = memo(function MachineModuleCard({
       <div className="relative z-10 flex items-center justify-between gap-2 overflow-hidden border-t border-rule/80 pt-1.5">
         <div className="min-w-0 flex-1 overflow-hidden">
           <div ref={conveyorRef} className="flex items-center gap-1 whitespace-nowrap">
-            {mod.manual_tags.slice(0, 4).map((tag) => (
+            {visibleTags.map((tag) => (
               <button
                 key={tag}
                 type="button"
@@ -479,11 +528,11 @@ export const MachineModuleCard = memo(function MachineModuleCard({
         </div>
 
         {meta.housing === "farming" ? (
-          <span aria-hidden="true" title="Boiler grille housing" className="font-mono text-[9px] text-muted">
+          <span aria-hidden="true" data-tooltip="Boiler grille housing" className="font-mono text-[9px] text-muted">
             [||] BOILER
           </span>
         ) : meta.housing === "forge" ? (
-          <span aria-hidden="true" title="Forge-plate housing" className="font-mono text-[9px] text-mode-signal">
+          <span aria-hidden="true" data-tooltip="Forge-plate housing" className="font-mono text-[9px] text-mode-signal-text">
             ◆ FORGE
           </span>
         ) : null}

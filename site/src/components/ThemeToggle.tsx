@@ -460,7 +460,15 @@ export function ThemeToggle({
                 ) : (
                   <Moon className="h-3.5 w-3.5 text-mode-secondary" />
                 )}
-                <span>{theme === "dark" ? "Paper (Light)" : "Dark Slate"}</span>
+                <span>
+                  {theme === "dark"
+                    ? isLead
+                      ? "Blueprint Light"
+                      : "Moonstone Light"
+                    : isLead
+                      ? "Gunmetal Dark"
+                      : "Obsidian Dark"}
+                </span>
               </span>
               <span className="font-mono text-xs text-muted">
                 {theme === "dark" ? "Light" : "Dark"}
