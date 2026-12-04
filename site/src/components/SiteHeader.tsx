@@ -1,6 +1,6 @@
 import Link from "next/link";
 
-import { EnchantedText } from "@/components/EnchantedText";
+import { BrandWordmark } from "@/components/BrandWordmark";
 import { ScrollProgressIndicator } from "@/components/ScrollProgressIndicator";
 import {
   HeaderEmblemButton,
@@ -27,13 +27,8 @@ export function SiteHeader({ pack, modCount, official, prerelease }: Props) {
               href="/"
               className="group flex min-w-0 items-baseline gap-2 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent"
             >
-              <span className="mode-display truncate text-sm leading-[1.15] text-foreground min-[400px]:text-base sm:text-lg lg:text-2xl">
-                <EnchantedText
-                  text="Lead & Leylines"
-                  triggerOnHover
-                  scrambleOnEasterEgg
-                  duration={480}
-                />
+              <span className="mode-display text-sm leading-[1.15] text-foreground min-[400px]:text-base sm:text-lg lg:text-2xl">
+                <BrandWordmark text="Lead & Leylines" />
               </span>
               <span className="mode-badge hidden border border-rule bg-background px-1.5 py-0.5 font-mono text-xs text-muted xl:inline-block">
                 v{pack.version} · {pack.minecraft}

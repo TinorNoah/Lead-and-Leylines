@@ -20,7 +20,7 @@ type Props = {
 export function EnchantedText({
   text,
   className,
-  duration = 560,
+  duration = 760,
   triggerOnMount = false,
   triggerOnHover = false,
   triggerOnChange = false,
@@ -44,12 +44,16 @@ export function EnchantedText({
     animRef.current?.revert();
     const proxy = { p: 0 };
     let tick = 0;
+    let lastStepAt = -Infinity;
 
     animRef.current = animate(proxy, {
       p: [0, 1],
       duration,
       ease: mode === "lead" ? "outQuad" : "outCubic",
       onUpdate: () => {
+        const now = performance.now();
+        if (now - lastStepAt < 55 && proxy.p < 0.99) return;
+        lastStepAt = now;
         tick += 1;
         if (spanRef.current) {
           spanRef.current.textContent = scrambleFrame(text, proxy.p, tick, mode);
