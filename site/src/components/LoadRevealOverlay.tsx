@@ -20,26 +20,26 @@ export function LoadRevealOverlay({
         ref={overlayRef}
         aria-hidden="true"
         style={{ display: "none" }}
-        className="pointer-events-none absolute inset-0 z-30 overflow-hidden bg-[#121518]"
+        className="pointer-events-none absolute inset-0 z-40 overflow-hidden bg-transparent"
       >
         {/* Expanding blueprint frame + grid */}
         <div
           data-lr-grid=""
           style={{
             backgroundImage:
-              "linear-gradient(to right, rgba(212,165,55,0.12) 1px, transparent 1px), linear-gradient(to bottom, rgba(212,165,55,0.12) 1px, transparent 1px)",
+              "linear-gradient(to right, rgba(212,165,55,0.16) 1px, transparent 1px), linear-gradient(to bottom, rgba(212,165,55,0.16) 1px, transparent 1px)",
             backgroundSize: "32px 32px",
           }}
-          className="absolute inset-0 border-2 border-[#D4A537]/60"
+          className="absolute inset-0 border-2 border-[#D4A537]/75 bg-[#121518]/35"
         />
 
         {/* Top & bottom hazard-chevron blast shutters */}
         <div
           data-lr-shutter-top=""
-          className="absolute inset-x-0 top-0 h-1/2 border-b-2 border-[#D4A537] bg-[#161A1F]"
+          className="absolute inset-x-0 top-0 h-1/2 border-b-2 border-[#D4A537] bg-[#161A1F] shadow-[0_8px_24px_rgba(0,0,0,0.45)]"
         >
           <div
-            className="absolute inset-x-0 bottom-0 h-3 opacity-85"
+            className="absolute inset-x-0 bottom-0 h-3.5 opacity-90"
             style={{
               backgroundImage:
                 "repeating-linear-gradient(-45deg, #D4A537 0 10px, #121518 10px 20px)",
@@ -48,10 +48,10 @@ export function LoadRevealOverlay({
         </div>
         <div
           data-lr-shutter-bot=""
-          className="absolute inset-x-0 bottom-0 h-1/2 border-t-2 border-[#D4A537] bg-[#161A1F]"
+          className="absolute inset-x-0 bottom-0 h-1/2 border-t-2 border-[#D4A537] bg-[#161A1F] shadow-[0_-8px_24px_rgba(0,0,0,0.45)]"
         >
           <div
-            className="absolute inset-x-0 top-0 h-3 opacity-85"
+            className="absolute inset-x-0 top-0 h-3.5 opacity-90"
             style={{
               backgroundImage:
                 "repeating-linear-gradient(-45deg, #D4A537 0 10px, #121518 10px 20px)",
@@ -63,7 +63,7 @@ export function LoadRevealOverlay({
         <div
           data-lr-plotter=""
           style={{ transformOrigin: "left center" }}
-          className="absolute left-0 right-0 top-1/2 h-[2px] -translate-y-1/2 bg-[#FF7A1A] shadow-[0_0_16px_#FF7A1A]"
+          className="absolute left-0 right-0 top-1/2 h-[3px] -translate-y-1/2 bg-[#FF7A1A] shadow-[0_0_20px_2px_#FF7A1A]"
         />
       </div>
     );
@@ -74,24 +74,30 @@ export function LoadRevealOverlay({
       ref={overlayRef}
       aria-hidden="true"
       style={{ display: "none" }}
-      className="pointer-events-none absolute inset-0 z-30 overflow-hidden bg-[#0E0A1C]"
+      className="pointer-events-none absolute inset-0 z-40 overflow-hidden bg-transparent"
     >
+      {/* Initial obsidian rift veil that parts cleanly as the iris opens */}
+      <div
+        data-lr-veil=""
+        className="absolute inset-0 bg-[#0E0A1C]"
+      />
+
       {/* Aurora bleed */}
       <div
         data-lr-aurora=""
         style={{
           background:
-            "radial-gradient(ellipse 70% 55% at 50% 45%, rgba(166,133,255,0.34), rgba(79,227,193,0.18) 52%, transparent 78%)",
+            "radial-gradient(ellipse 75% 60% at 50% 45%, rgba(166,133,255,0.42), rgba(79,227,193,0.24) 52%, transparent 78%)",
         }}
         className="absolute inset-0"
       />
 
-      {/* Iris vignette */}
+      {/* Expanding rift iris ring */}
       <div
         data-lr-iris=""
         style={{
           background:
-            "radial-gradient(circle at 50% 50%, transparent 0%, rgba(14,10,28,0.85) 55%, #0E0A1C 100%)",
+            "radial-gradient(circle at 50% 50%, rgba(236,232,255,0.12) 0%, rgba(166,133,255,0.42) 40%, rgba(79,227,193,0.38) 58%, rgba(14,10,28,0.88) 76%, transparent 92%)",
         }}
         className="absolute inset-0"
       />
@@ -100,15 +106,15 @@ export function LoadRevealOverlay({
       <svg
         data-lr-rune-ring=""
         viewBox="0 0 200 200"
-        className="absolute left-1/2 top-1/2 h-56 w-56 -translate-x-1/2 -translate-y-1/2 text-[#A685FF]"
+        className="absolute left-1/2 top-1/2 h-60 w-60 -translate-x-1/2 -translate-y-1/2 text-[#A685FF]"
       >
         <circle
           cx="100"
           cy="100"
-          r="84"
+          r="86"
           fill="none"
           stroke="currentColor"
-          strokeWidth="1.5"
+          strokeWidth="1.8"
           strokeDasharray="6 4"
         />
         <circle
@@ -117,14 +123,21 @@ export function LoadRevealOverlay({
           r="64"
           fill="none"
           stroke="#4FE3C1"
-          strokeWidth="1.2"
+          strokeWidth="1.4"
+        />
+        <polygon
+          points="100,18 112,88 182,100 112,112 100,182 88,112 18,100 88,88"
+          fill="none"
+          stroke="#ECE8FF"
+          strokeOpacity="0.45"
+          strokeWidth="1"
         />
       </svg>
 
       {/* Center point of light */}
       <div
         data-lr-spark=""
-        className="absolute left-1/2 top-1/2 h-5 w-5 -translate-x-1/2 -translate-y-1/2 rounded-full bg-[#ECE8FF] shadow-[0_0_28px_10px_#A685FF]"
+        className="absolute left-1/2 top-1/2 h-6 w-6 -translate-x-1/2 -translate-y-1/2 rounded-full bg-[#ECE8FF] shadow-[0_0_32px_12px_#A685FF]"
       />
     </div>
   );

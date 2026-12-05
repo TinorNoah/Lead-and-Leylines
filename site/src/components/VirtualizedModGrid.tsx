@@ -183,7 +183,7 @@ export function VirtualizedModGrid({
         ? 124
         : 186
       : activeMode === "leyline"
-        ? 336
+        ? 382
         : 224;
 
   const virtualizer = useWindowVirtualizer({

@@ -27,11 +27,13 @@ import {
 } from "../src/content/packWorld.ts";
 import { HERO_MEDIA_SLOTS, PILLAR_MEDIA_SLOTS } from "../src/lib/mediaSlots.ts";
 import {
+  buildArcaneFormula,
   buildModCardMetaMap,
   FEATURED_PILLAR_FILES,
   parseModVersion,
   toRoman,
 } from "../src/lib/modMeta.ts";
+import { RUNESTONE_TEMPLATES, SLAB_CLIP_PATHS } from "../src/data/runestone-templates.ts";
 import { MOD_META_BY_FILE, MOD_META_TOTAL } from "../src/data/mod-meta.ts";
 import { getCategoryTheme, getGraphNodeHex } from "../src/lib/categoryThemes.ts";
 import { computeLeylineGraph, getDependencyChain, parseDependencyEdges } from "../src/lib/dependencies.ts";
@@ -738,6 +740,63 @@ function testPass3And4MetadataAndWorld() {
   assert.equal(CHANGELOG_ENTRIES.length, 5);
 }
 
+function testPass6FormulaAndRunestoneV2() {
+  // Formula footer never shows school as a fake dependency
+  assert.equal(buildArcaneFormula([], []).short, "Standalone");
+  assert.equal(buildArcaneFormula([], ["Addon A"]).short, "Foundation · 1 addon");
+  assert.equal(
+    buildArcaneFormula([], ["A", "B", "C"]).short,
+    "Foundation · 3 addons",
+  );
+  assert.equal(
+    buildArcaneFormula(["Create", "GeckoLib"], []).short,
+    "Requires Create +1",
+  );
+  assert.equal(
+    buildArcaneFormula(["Mekanism", "Curios"], ["A", "B", "C", "D"]).short,
+    "Mekanism +1 · 4 addons",
+  );
+
+  // Runestone v2: 24 templates (4 per school x 6), 4 chipped-corner clip paths, zero orthogonal 90-degree routing
+  assert.equal(RUNESTONE_TEMPLATES.length, 24);
+  assert.equal(SLAB_CLIP_PATHS.length, 4);
+
+  const bySchool = new Map<string, number>();
+  for (const tpl of RUNESTONE_TEMPLATES) {
+    bySchool.set(tpl.school, (bySchool.get(tpl.school) ?? 0) + 1);
+    assert.ok(tpl.inPorts.length === 4 && tpl.outPorts.length === 4);
+    const edges = new Set([...tpl.inPorts, ...tpl.outPorts].map((p) => p.edge));
+    assert.ok(edges.size >= 3, `${tpl.id} must place ports across perimeter edges`);
+
+    for (const d of [tpl.staticDecorD, ...tpl.flowGrooves.map((g) => g.d)]) {
+      assert.ok(!/\b[HV]\b/.test(d), `Orthogonal H/V command not allowed in Leylines: ${tpl.id}`);
+      const pts: Array<[number, number]> = [];
+      for (const m of d.matchAll(/([ML])\s*(-?\d+(?:\.\d+)?)\s+(-?\d+(?:\.\d+)?)/g)) {
+        pts.push([Number(m[2]), Number(m[3])]);
+      }
+      for (let i = 2; i < pts.length; i += 1) {
+        const dx1 = pts[i - 1]![0] - pts[i - 2]![0];
+        const dy1 = pts[i - 1]![1] - pts[i - 2]![1];
+        const dx2 = pts[i]![0] - pts[i - 1]![0];
+        const dy2 = pts[i]![1] - pts[i - 1]![1];
+        const len1 = Math.hypot(dx1, dy1);
+        const len2 = Math.hypot(dx2, dy2);
+        if (len1 > 1 && len2 > 1) {
+          const dot = (dx1 * dx2 + dy1 * dy2) / (len1 * len2);
+          assert.ok(
+            Math.abs(dot) > 0.05,
+            `Orthogonal 90-deg turn detected in ${tpl.id}: ${d}`,
+          );
+        }
+      }
+    }
+  }
+  assert.equal(bySchool.size, 6);
+  for (const count of bySchool.values()) {
+    assert.equal(count, 4);
+  }
+}
+
 testChunks();
 testWebhook();
 testPackReleaseTags();
@@ -751,5 +810,6 @@ testReleaseDiff();
 testDisplayName();
 testPass2ContentAndSlots();
 testPass3And4MetadataAndWorld();
+testPass6FormulaAndRunestoneV2();
 await testSnapshotReEnrichment();
 console.log("unit tests passed");

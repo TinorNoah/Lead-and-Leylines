@@ -12,7 +12,7 @@ export async function generateMetadata() {
   if (process.env.NODE_ENV === "production") {
     notFound();
   }
-  return { title: "Pass 5 Design Lab" };
+  return { title: "Pass 6 Design Lab" };
 }
 
 export default async function DesignLabPage() {

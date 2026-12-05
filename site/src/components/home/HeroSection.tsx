@@ -10,7 +10,7 @@ import { MediaSlotFrame } from "@/components/home/MediaSlotFrame";
 import { Button } from "@/components/ui/button";
 import type { ModeHomeCopy } from "@/content/homeModes";
 import { CAMPAIGN_METRICS } from "@/content/packStory";
-import { playModeLoadReveal } from "@/lib/loadReveal";
+import { playModeLoadReveal, type LoadRevealController } from "@/lib/loadReveal";
 import { HERO_MEDIA_SLOTS, type AvailableMediaMap } from "@/lib/mediaSlots";
 import type { DualityMode } from "@/lib/preferences";
 import type { PackInfo } from "@/lib/types";
@@ -35,6 +35,7 @@ export function HeroSection({
 }: Props) {
   const sectionRef = useRef<HTMLElement>(null);
   const revealOverlayRef = useRef<HTMLDivElement>(null);
+  const playedRef = useRef(false);
   const [trailerSlotOpen, setTrailerSlotOpen] = useState(false);
   const isLead = mode === "lead";
 
@@ -47,32 +48,79 @@ export function HeroSection({
 
   useEffect(() => {
     const el = sectionRef.current;
-    if (!el) return;
-    let seen = false;
+    if (!el || playedRef.current) return;
+
+    let forceReveal = false;
     try {
-      seen = sessionStorage.getItem("ll-load-reveal-seen") === "1";
-      sessionStorage.setItem("ll-load-reveal-seen", "1");
+      forceReveal = new URLSearchParams(window.location.search).get("reveal") === "1";
     } catch {
-      // Ignore storage errors.
+      // Ignore URL parsing errors.
+    }
+
+    let seen = false;
+    if (!forceReveal) {
+      try {
+        seen = sessionStorage.getItem("ll-load-reveal-seen") === "1";
+      } catch {
+        // Ignore storage errors.
+      }
     }
     if (seen) return;
 
-    const ctrl = playModeLoadReveal(el, revealOverlayRef.current, mode, {
-      reducedMotion,
+    let disposed = false;
+    let ctrl: LoadRevealController | null = null;
+    let skipBindTimer: number | null = null;
+    let listenersAttached = false;
+
+    const markSeen = () => {
+      playedRef.current = true;
+      try {
+        sessionStorage.setItem("ll-load-reveal-seen", "1");
+      } catch {
+        // Ignore storage errors.
+      }
+    };
+
+    const onSkipEvent = (event: Event) => {
+      if (!event.isTrusted) return;
+      ctrl?.skip();
+    };
+
+    const detachSkipListeners = () => {
+      if (!listenersAttached) return;
+      listenersAttached = false;
+      window.removeEventListener("pointerdown", onSkipEvent);
+      window.removeEventListener("keydown", onSkipEvent);
+      window.removeEventListener("wheel", onSkipEvent);
+      window.removeEventListener("touchmove", onSkipEvent);
+    };
+
+    const rafId = window.requestAnimationFrame(() => {
+      if (disposed) return;
+      ctrl = playModeLoadReveal(el, revealOverlayRef.current, mode, {
+        reducedMotion,
+        onComplete: () => {
+          detachSkipListeners();
+          markSeen();
+        },
+      });
+
+      skipBindTimer = window.setTimeout(() => {
+        if (disposed) return;
+        listenersAttached = true;
+        window.addEventListener("pointerdown", onSkipEvent, { once: true, passive: true });
+        window.addEventListener("keydown", onSkipEvent, { once: true });
+        window.addEventListener("wheel", onSkipEvent, { once: true, passive: true });
+        window.addEventListener("touchmove", onSkipEvent, { once: true, passive: true });
+      }, 180);
     });
 
-    const skip = () => ctrl.skip();
-    window.addEventListener("pointerdown", skip, { once: true, passive: true });
-    window.addEventListener("keydown", skip, { once: true });
-    window.addEventListener("wheel", skip, { once: true, passive: true });
-    window.addEventListener("touchmove", skip, { once: true, passive: true });
-
     return () => {
-      window.removeEventListener("pointerdown", skip);
-      window.removeEventListener("keydown", skip);
-      window.removeEventListener("wheel", skip);
-      window.removeEventListener("touchmove", skip);
-      ctrl.dispose();
+      disposed = true;
+      window.cancelAnimationFrame(rafId);
+      if (skipBindTimer !== null) window.clearTimeout(skipBindTimer);
+      detachSkipListeners();
+      ctrl?.dispose();
     };
   }, [mode, reducedMotion]);
 

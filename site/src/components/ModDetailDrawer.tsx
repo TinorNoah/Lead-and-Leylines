@@ -6,7 +6,7 @@ import { useEffect, useLayoutEffect, useMemo, useRef, useState } from "react";
 
 import { EnchantedText } from "@/components/EnchantedText";
 import { ModIcon } from "@/components/ModIcon";
-import { getCrystalClipPath, RunestoneConduitSvg } from "@/components/RunestoneConduitSvg";
+import { RunestoneConduitSvg } from "@/components/RunestoneConduitSvg";
 import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
 import { getModDescription } from "@/content/modDescriptions";
@@ -192,16 +192,15 @@ export function ModDetailDrawer({
                 top: originRect.top,
                 width: Math.max(40, Math.min(64, originRect.width)),
                 height: Math.max(40, Math.min(64, originRect.height)),
-                clipPath:
-                  mode === "leyline" && resolvedMeta
-                    ? getCrystalClipPath(resolvedMeta.school)
-                    : undefined,
                 borderColor:
                   mode === "leyline" && resolvedMeta
                     ? schoolTokenVar(resolvedMeta.school)
                     : "var(--accent)",
               }}
-              className="pointer-events-none fixed z-[65] flex items-center justify-center overflow-hidden border bg-surface shadow-lg"
+              className={cn(
+                "pointer-events-none fixed z-[65] flex items-center justify-center overflow-hidden border bg-surface shadow-lg",
+                mode === "leyline" ? "rounded-[10px]" : "rounded-[2px]",
+              )}
             >
               <ModIcon
                 name={mod.name}
@@ -209,6 +208,7 @@ export function ModDetailDrawer({
                 category={mod.category}
                 size={56}
                 decorative
+                className={mode === "leyline" ? "rounded-[7px] object-contain p-0.5" : undefined}
                 textClassName="text-sm"
               />
             </div>
@@ -583,8 +583,9 @@ export function ModDetailDrawer({
                             dependentCount={resolvedMeta.dependentCount}
                             active
                             reducedMotion
+                            crystalSize={72}
                             crystalRef={crystalDestRef}
-                            className="h-[116px] w-full"
+                            className="h-[132px] w-full"
                             iconSlot={
                               <ModIcon
                                 name={mod.name}
@@ -592,6 +593,7 @@ export function ModDetailDrawer({
                                 category={mod.category}
                                 size={44}
                                 decorative
+                                className="rounded-[6px] object-contain"
                                 textClassName="text-base"
                               />
                             }

@@ -161,7 +161,7 @@ export function LeylineGraphHero({
           <svg
             viewBox="0 0 400 400"
             aria-hidden
-            className="pointer-events-none absolute inset-0 m-auto hidden h-[84%] w-[84%] text-accent-text opacity-[0.12] [html[data-mode='leyline']_&]:block [html[data-theme='light']_&]:block [html[data-theme='light']_&]:text-foreground [html[data-theme='light']_&]:opacity-[0.08]"
+            className="pointer-events-none absolute inset-0 m-auto hidden h-[84%] w-[84%] text-accent-text opacity-[0.12] [html[data-mode='leyline']_&]:block [html[data-mode='leyline'][data-theme='light']_&]:text-foreground [html[data-mode='leyline'][data-theme='light']_&]:opacity-[0.08]"
           >
             <circle
               cx="200"
@@ -185,7 +185,7 @@ export function LeylineGraphHero({
           </svg>
           <div
             aria-hidden
-            className="pointer-events-none absolute inset-3 [html[data-mode='leyline']_&]:hidden [html[data-theme='light']_&]:hidden"
+            className="pointer-events-none absolute inset-3 [html[data-mode='leyline']_&]:hidden"
           >
             <span className="absolute left-0 top-0 h-2.5 w-2.5 border-l border-t border-accent-border/45" />
             <span className="absolute right-0 top-0 h-2.5 w-2.5 border-r border-t border-accent-border/45" />

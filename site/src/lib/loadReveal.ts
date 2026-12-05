@@ -67,12 +67,17 @@ export function playModeLoadReveal(
     }
   };
 
-  const settleImmediately = () => {
+  const cleanupOnly = () => {
     if (settled) return;
     settled = true;
     if (timer !== null) window.clearTimeout(timer);
     if (decodeTimer !== null) window.clearInterval(decodeTimer);
     clearInlineStyles();
+  };
+
+  const settleImmediately = () => {
+    if (settled) return;
+    cleanupOnly();
     onComplete?.();
   };
 
@@ -85,7 +90,7 @@ export function playModeLoadReveal(
       track(heroEl, [{ opacity: 0.65 }, { opacity: 1 }], { duration: 150, easing: "linear" });
     }
     timer = window.setTimeout(settleImmediately, 170);
-    return { skip: settleImmediately, dispose: settleImmediately };
+    return { skip: settleImmediately, dispose: cleanupOnly };
   }
 
   if (mode === "lead") {
@@ -101,7 +106,7 @@ export function playModeLoadReveal(
       track(
         plotter,
         [
-          { transform: "scaleX(0)", opacity: 0.4 },
+          { transform: "scaleX(0)", opacity: 0.5 },
           { transform: "scaleX(1)", opacity: 1, offset: 0.65 },
           { transform: "scaleX(1)", opacity: 0 },
         ],
@@ -111,24 +116,24 @@ export function playModeLoadReveal(
         gridBox,
         [
           { clipPath: "inset(46% 46% 46% 46%)", opacity: 0.95 },
-          { clipPath: "inset(0% 0% 0% 0%)", opacity: 0.95, offset: 0.72 },
+          { clipPath: "inset(0% 0% 0% 0%)", opacity: 0.95, offset: 0.68 },
           { clipPath: "inset(0% 0% 0% 0%)", opacity: 0 },
         ],
-        { duration: 420, delay: 60, easing: "cubic-bezier(0.33, 1, 0.68, 1)" },
+        { duration: 480, delay: 40, easing: "cubic-bezier(0.33, 1, 0.68, 1)" },
       );
       track(
         shutterTop,
-        [{ transform: "translateY(0%)" }, { transform: "translateY(-105%)" }],
-        { duration: 340, delay: 180, easing: "cubic-bezier(0.77, 0, 0.175, 1)" },
+        [{ transform: "translateY(0%)" }, { transform: "translateY(-106%)" }],
+        { duration: 380, delay: 180, easing: "cubic-bezier(0.77, 0, 0.175, 1)" },
       );
       track(
         shutterBot,
-        [{ transform: "translateY(0%)" }, { transform: "translateY(105%)" }],
-        { duration: 340, delay: 180, easing: "cubic-bezier(0.77, 0, 0.175, 1)" },
+        [{ transform: "translateY(0%)" }, { transform: "translateY(106%)" }],
+        { duration: 380, delay: 180, easing: "cubic-bezier(0.77, 0, 0.175, 1)" },
       );
       track(overlayEl, [{ opacity: 1 }, { opacity: 0 }], {
         duration: 180,
-        delay: 460,
+        delay: 540,
         easing: "linear",
       });
     }
@@ -196,49 +201,59 @@ export function playModeLoadReveal(
     if (overlayEl) {
       overlayEl.style.display = "block";
       overlayEl.style.opacity = "1";
+      const veil = overlayEl.querySelector<HTMLElement>("[data-lr-veil]");
       const spark = overlayEl.querySelector<HTMLElement>("[data-lr-spark]");
       const iris = overlayEl.querySelector<HTMLElement>("[data-lr-iris]");
       const ring = overlayEl.querySelector<SVGElement>("[data-lr-rune-ring]");
       const aurora = overlayEl.querySelector<HTMLElement>("[data-lr-aurora]");
 
       track(
+        veil,
+        [
+          { opacity: 0.96 },
+          { opacity: 0.92, offset: 0.28 },
+          { opacity: 0 },
+        ],
+        { duration: 540, easing: "cubic-bezier(0.22, 1, 0.36, 1)" },
+      );
+      track(
         spark,
         [
           { transform: "scale(0.2)", opacity: 0 },
-          { transform: "scale(1.5)", opacity: 1, offset: 0.45 },
-          { transform: "scale(0.4)", opacity: 0 },
+          { transform: "scale(1.6)", opacity: 1, offset: 0.45 },
+          { transform: "scale(0.35)", opacity: 0 },
         ],
-        { duration: 360, easing: "cubic-bezier(0.33, 1, 0.68, 1)" },
+        { duration: 380, easing: "cubic-bezier(0.33, 1, 0.68, 1)" },
       );
       track(
         iris,
         [
-          { clipPath: "circle(0% at 50% 50%)", opacity: 0.95 },
-          { clipPath: "circle(85% at 50% 50%)", opacity: 0 },
+          { clipPath: "circle(0% at 50% 50%)", opacity: 0.98 },
+          { clipPath: "circle(92% at 50% 50%)", opacity: 0 },
         ],
-        { duration: 580, delay: 100, easing: "cubic-bezier(0.16, 1, 0.3, 1)" },
+        { duration: 640, delay: 80, easing: "cubic-bezier(0.16, 1, 0.3, 1)" },
       );
       track(
         ring,
         [
           { transform: "scale(0.35) rotate(0deg)", opacity: 0 },
-          { transform: "scale(1.05) rotate(32deg)", opacity: 0.9, offset: 0.5 },
-          { transform: "scale(1.35) rotate(48deg)", opacity: 0 },
+          { transform: "scale(1.08) rotate(32deg)", opacity: 0.95, offset: 0.5 },
+          { transform: "scale(1.4) rotate(52deg)", opacity: 0 },
         ],
-        { duration: 720, delay: 80, easing: "cubic-bezier(0.33, 1, 0.68, 1)" },
+        { duration: 760, delay: 80, easing: "cubic-bezier(0.33, 1, 0.68, 1)" },
       );
       track(
         aurora,
         [
           { opacity: 0, transform: "scale(0.9)" },
-          { opacity: 0.65, transform: "scale(1.02)", offset: 0.45 },
+          { opacity: 0.72, transform: "scale(1.02)", offset: 0.45 },
           { opacity: 0, transform: "scale(1.08)" },
         ],
-        { duration: 900, delay: 220, easing: "ease-out" },
+        { duration: 920, delay: 200, easing: "ease-out" },
       );
       track(overlayEl, [{ opacity: 1 }, { opacity: 0 }], {
-        duration: 240,
-        delay: 620,
+        duration: 220,
+        delay: 700,
         easing: "linear",
       });
     }
@@ -313,6 +328,6 @@ export function playModeLoadReveal(
 
   return {
     skip: settleImmediately,
-    dispose: settleImmediately,
+    dispose: cleanupOnly,
   };
 }

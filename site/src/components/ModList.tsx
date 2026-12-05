@@ -5,7 +5,7 @@ import { memo, useEffect, useLayoutEffect, useMemo, useRef, useState } from "rea
 
 import type { HoverTriggerKind } from "@/components/cards/types";
 import { ModIcon } from "@/components/ModIcon";
-import { MiniSchoolCrystal } from "@/components/RunestoneConduitSvg";
+import { ManaVialsSvg, MiniSchoolCrystal } from "@/components/RunestoneConduitSvg";
 import { getModDescription } from "@/content/modDescriptions";
 import { displayName } from "@/lib/format";
 import { buildModCardMetaMap, schoolTokenVar, type ModCardMeta } from "@/lib/modMeta";
@@ -28,11 +28,6 @@ const LEAD_ROW_COLS =
   "grid-cols-[84px_minmax(220px,1.25fr)_120px_132px_104px_minmax(150px,0.9fr)]";
 const LEYLINE_ROW_COLS =
   "grid-cols-[110px_minmax(220px,1.25fr)_110px_112px_minmax(220px,1.4fr)_minmax(140px,0.8fr)]";
-
-function computePhialCount(dependentCount: number): number {
-  if (dependentCount <= 0) return 1;
-  return Math.min(5, Math.max(1, Math.ceil(Math.log2(dependentCount + 1) * 0.82)));
-}
 
 const ModListRow = memo(function ModListRow({
   mod,
@@ -57,7 +52,6 @@ const ModListRow = memo(function ModListRow({
   const isClient = mod.side === "client";
   const title = displayName(mod.name);
   const schoolColor = schoolTokenVar(meta.school);
-  const phialsLit = computePhialCount(meta.dependentCount);
 
   const handleOpen = () => {
     onHoverEnd?.();
@@ -207,21 +201,11 @@ const ModListRow = memo(function ModListRow({
         </span>
       </div>
       <div role="cell" data-tooltip={`Linked tomes: ${meta.dependentCount}`} className="flex items-center gap-2 px-3.5 py-2.5 font-mono text-xs text-muted">
-        <span className="inline-flex items-end gap-[2px]">
-          {Array.from({ length: 5 }, (_, idx) => {
-            const lit = idx < phialsLit;
-            return (
-              <span
-                key={idx}
-                style={{
-                  height: `${7 + idx * 1.3}px`,
-                  backgroundColor: lit ? schoolColor : "var(--rule)",
-                }}
-                className={cn("w-[3px] rounded-[1px]", lit ? "opacity-90" : "opacity-35")}
-              />
-            );
-          })}
-        </span>
+        <ManaVialsSvg
+          school={meta.school}
+          dependentCount={meta.dependentCount}
+          className="h-[18px] w-[54px]"
+        />
         <span className="tabular-nums">{meta.dependentCount}</span>
       </div>
       <div role="cell" className="min-w-0 px-3.5 py-2.5 font-ley-display not-italic text-muted">

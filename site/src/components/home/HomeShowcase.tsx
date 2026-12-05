@@ -17,6 +17,7 @@ import { WhatsNewSection } from "@/components/home/WhatsNewSection";
 import { getHomeModeContent } from "@/content/homeModes";
 import { MODE_CONTENT, getModeContent } from "@/content/modes";
 import type { AvailableMediaMap } from "@/lib/mediaSlots";
+import { switchModeWithTransition } from "@/lib/modeTransition";
 import { useModePreference, useReducedMotionPreference } from "@/lib/preferences";
 import type { EnrichedMod, PackInfo, ReleaseInfo } from "@/lib/types";
 import { cn } from "@/lib/utils";
@@ -151,7 +152,9 @@ export function HomeShowcase({ pack, mods, official, prerelease, availableMedia 
         <DoctrineQuizSection
           mode={mode}
           modsByFile={modsByFile}
-          onApplyDoctrine={(recMode) => setMode(recMode)}
+          onApplyDoctrine={(recMode) =>
+            switchModeWithTransition(recMode, setMode, null, reducedMotion)
+          }
         />
 
         <RealmMapSection

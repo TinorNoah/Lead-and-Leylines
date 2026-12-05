@@ -22,7 +22,8 @@ import { prefetchModeFonts } from "@/lib/fontLoader";
 import { playModeLoadReveal, type LoadRevealController } from "@/lib/loadReveal";
 import type { AvailableMediaMap } from "@/lib/mediaSlots";
 import { buildModCardMetaMap, type LeylineSchool, type ModRole } from "@/lib/modMeta";
-import { playModeSwitchAnimation, switchModeWithTransition } from "@/lib/modeTransition";
+import { switchModeWithTransition } from "@/lib/modeTransition";
+import { playModeSwitchAnimation } from "@/lib/modeTransitionCanvas";
 import {
   useModePreference,
   useReducedMotionPreference,
@@ -84,8 +85,11 @@ export function DesignLabClient({
 
   const [scope, setScope] = useState<LabScope>("cards");
   const [replaySeed, setReplaySeed] = useState(0);
+  const [schoolReplaySeeds, setSchoolReplaySeeds] = useState<Partial<Record<LeylineSchool, number>>>({});
   const [previewSpoilers, setPreviewSpoilers] = useState(false);
   const [matrixTheme, setMatrixTheme] = useState<SiteTheme>("dark");
+  const [showBothThemes, setShowBothThemes] = useState(true);
+  const [greyscaleMode, setGreyscaleMode] = useState(false);
 
   useEffect(() => {
     prefetchModeFonts("lead");
@@ -96,31 +100,34 @@ export function DesignLabClient({
   const cardMetaMap = useMemo(() => buildModCardMetaMap(mods, graph), [mods, graph]);
   const modsByFile = useMemo(() => new Map(mods.map((m) => [m.file, m])), [mods]);
 
-  // Curated mods guaranteeing representation of all 6 schools and all 4 rarities.
-  const schoolSamples = useMemo(() => {
-    const used = new Set<string>();
+  // Full 6 schools x 4 rarities (24-cell) matrix using real catalog mods (cloning role only if a cell is empty in catalog).
+  const fullMatrix = useMemo(() => {
     return ALL_SCHOOLS.map((school) => {
-      const found =
-        mods.find(
+      const usedInSchool = new Set<string>();
+      const cells = ALL_RARITIES.map((role) => {
+        const exact = mods.find(
           (m) =>
-            !used.has(m.file) &&
+            !usedInSchool.has(m.file) &&
             cardMetaMap.get(m.file)?.school === school &&
-            (school === "Lore" || cardMetaMap.get(m.file)?.role === "core"),
-        ) ??
-        mods.find((m) => !used.has(m.file) && cardMetaMap.get(m.file)?.school === school) ??
-        mods[0]!;
-      used.add(found.file);
-      return { school, mod: found, meta: cardMetaMap.get(found.file)! };
-    });
-  }, [mods, cardMetaMap]);
-
-  const raritySamples = useMemo(() => {
-    const used = new Set<string>();
-    return ALL_RARITIES.map((role) => {
-      const found =
-        mods.find((m) => !used.has(m.file) && cardMetaMap.get(m.file)?.role === role) ?? mods[0]!;
-      used.add(found.file);
-      return { role, mod: found, meta: cardMetaMap.get(found.file)! };
+            cardMetaMap.get(m.file)?.role === role,
+        );
+        const schoolFallback =
+          exact ??
+          mods.find((m) => !usedInSchool.has(m.file) && cardMetaMap.get(m.file)?.school === school) ??
+          mods.find((m) => cardMetaMap.get(m.file)?.school === school) ??
+          mods[0]!;
+        usedInSchool.add(schoolFallback.file);
+        const baseMeta = cardMetaMap.get(schoolFallback.file)!;
+        const cellMeta = exact
+          ? baseMeta
+          : {
+              ...baseMeta,
+              school,
+              role,
+            };
+        return { role, mod: schoolFallback, meta: cellMeta };
+      });
+      return { school, cells };
     });
   }, [mods, cardMetaMap]);
 
@@ -239,18 +246,18 @@ export function DesignLabClient({
   }, []);
 
   return (
-    <div className="mx-auto w-full max-w-[1440px] space-y-8 px-4 py-8 sm:px-6 lg:px-8">
+    <div data-design-lab="" className="mx-auto w-full max-w-[1440px] space-y-8 px-4 py-8 sm:px-6 lg:px-8">
       {/* Header & Global Controls */}
       <div className="mode-card flex flex-wrap items-center justify-between gap-4 border border-rule bg-surface p-6">
         <div className="space-y-1">
           <p className="font-mono text-xs uppercase tracking-wider text-accent-text">
-            DEV WORKBENCH // PASS 5 QA &amp; VISUAL MATRIX (404 IN PRODUCTION)
+            DEV WORKBENCH // PASS 6 QA &amp; VISUAL MATRIX (404 IN PRODUCTION)
           </p>
           <h1 className="mode-display text-3xl text-foreground sm:text-4xl">
-            Lead &amp; Leylines Pass-5 Design Lab
+            Lead &amp; Leylines Pass-6 Design Lab
           </h1>
           <p className="text-sm text-muted">
-            All 6 Runestone schools, all 4 rarities, 4 theme×mode matrices, blueprint/rift load reveals, View Transitions, tooltips, and closing scenes.
+            Runestone Conduit v2 (6 schools × 4 rarities in both themes), greyscale silhouette check, live reveals, View Transitions, tooltips, and closing scenes.
           </p>
         </div>
 
@@ -338,84 +345,128 @@ export function DesignLabClient({
           ))}
         </div>
 
-        <button
-          type="button"
-          onClick={() => setMatrixTheme((t) => (t === "dark" ? "light" : "dark"))}
-          className="mode-control cursor-pointer border border-rule bg-surface px-3 py-1.5 font-mono text-xs text-foreground hover:border-accent-border"
-        >
-          School/Reveal Theme: {matrixTheme.toUpperCase()}
-        </button>
+        <div className="flex flex-wrap items-center gap-2">
+          <button
+            type="button"
+            onClick={() => setGreyscaleMode((g) => !g)}
+            className={cn(
+              "mode-control cursor-pointer border px-3 py-1.5 font-mono text-xs transition-colors",
+              greyscaleMode
+                ? "border-accent-border bg-accent-soft text-accent-text"
+                : "border-rule bg-surface text-muted hover:text-foreground",
+            )}
+          >
+            Greyscale Silhouettes: {greyscaleMode ? "ON" : "OFF"}
+          </button>
+
+          <button
+            type="button"
+            onClick={() => setShowBothThemes((b) => !b)}
+            className={cn(
+              "mode-control cursor-pointer border px-3 py-1.5 font-mono text-xs transition-colors",
+              showBothThemes
+                ? "border-accent-border bg-accent-soft text-accent-text"
+                : "border-rule bg-surface text-muted hover:text-foreground",
+            )}
+          >
+            Themes: {showBothThemes ? "BOTH (Dark + Light)" : matrixTheme.toUpperCase()}
+          </button>
+
+          {!showBothThemes ? (
+            <button
+              type="button"
+              onClick={() => setMatrixTheme((t) => (t === "dark" ? "light" : "dark"))}
+              className="mode-control cursor-pointer border border-rule bg-surface px-3 py-1.5 font-mono text-xs text-foreground hover:border-accent-border"
+            >
+              Toggle {matrixTheme === "dark" ? "Light" : "Dark"}
+            </button>
+          ) : null}
+        </div>
       </div>
 
-      {/* TAB 1: RUNESTONE SCHOOLS + RARITIES + 4-THEME MATRIX */}
+      {/* TAB 1: RUNESTONE v2 (6 SCHOOLS x 4 RARITIES IN BOTH THEMES) + 4-THEME MATRIX */}
       {scope === "cards" ? (
         <div className="space-y-8">
-          <section
-            data-mode="leyline"
-            data-theme={matrixTheme}
-            className="rounded-xl border border-rule bg-background p-5 text-foreground shadow-sm"
-          >
-            <div className="mb-4 flex flex-wrap items-center justify-between gap-2 border-b border-rule pb-3">
-              <div>
-                <p className="font-mono text-xs uppercase tracking-wider text-accent-text">
-                  LEYLINE CONDUIT MATRIX // {matrixTheme.toUpperCase()} THEME
-                </p>
-                <h2 className="mode-display text-2xl text-foreground">
-                  All 6 Runestone Schools &amp; Groove Families
-                </h2>
-              </div>
-              <span className="font-mono text-xs text-muted">
-                Arcana · Craft · Realms · Relics · Wild · Lore
-              </span>
-            </div>
-
-            <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-3">
-              {schoolSamples.map(({ school, mod, meta }) => (
-                <div key={school} className="space-y-1.5">
-                  <div className="flex items-center justify-between font-mono text-[11px] uppercase tracking-wider text-muted">
-                    <span>School: {school}</span>
-                    <span>
-                      {meta.role} · T{meta.romanNumeral}
-                    </span>
-                  </div>
-                  <ModCard
-                    mod={mod}
-                    meta={meta}
-                    modeOverride="leyline"
-                    replaySignal={replaySeed}
-                    onOpen={(m, rect) => openSampleDrawer(m, "leyline", rect)}
-                  />
+          {(showBothThemes ? (["dark", "light"] as const) : [matrixTheme]).map((themeVariant) => (
+            <section
+              key={themeVariant}
+              data-mode="leyline"
+              data-theme={themeVariant}
+              className="rounded-xl border border-rule bg-background p-5 text-foreground shadow-sm"
+            >
+              <div className="mb-5 flex flex-wrap items-center justify-between gap-2 border-b border-rule pb-3">
+                <div>
+                  <p className="font-mono text-xs uppercase tracking-wider text-accent-text">
+                    RUNESTONE CONDUIT V2 MATRIX // {themeVariant.toUpperCase()} THEME (6 SCHOOLS × 4 RARITIES)
+                  </p>
+                  <h2 className="mode-display text-2xl text-foreground">
+                    {themeVariant === "dark"
+                      ? "Obsidian Slabs & Luminous Grooves"
+                      : "Moonstone Slabs & Ink-Dark Grooves"}
+                  </h2>
                 </div>
-              ))}
-            </div>
-
-            <div className="mt-7 border-t border-rule pt-5">
-              <div className="mb-3 flex items-center justify-between">
-                <h3 className="mode-display text-xl text-foreground">
-                  All 4 Runestone Rarities (Core Gold Inlay · Library Dormant · Addon Edge Exit · Client Ghost-Glass)
-                </h3>
+                <span className="font-mono text-xs text-muted">
+                  Core (Gold #F2C46D) · Library (Dormant) · Addon (Bottom Exit) · Client (Ghost)
+                </span>
               </div>
-              <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-4">
-                {raritySamples.map(({ role, mod, meta }) => (
-                  <div key={role} className="space-y-1.5">
-                    <div className="flex items-center justify-between font-mono text-[11px] uppercase tracking-wider text-accent-text">
-                      <span>Rarity: {role}</span>
-                      <span>{meta.school}</span>
+
+              <div className={cn("space-y-7", greyscaleMode && "grayscale contrast-125")}>
+                {fullMatrix.map(({ school, cells }) => {
+                  const rowReplay = replaySeed + (schoolReplaySeeds[school] ?? 0);
+                  return (
+                    <div key={`${themeVariant}-${school}`} className="space-y-2.5">
+                      <div className="flex flex-wrap items-center justify-between gap-2 border-b border-rule/60 pb-1.5">
+                        <div className="flex items-center gap-2.5 font-mono text-xs uppercase tracking-wider">
+                          <span className="font-semibold text-accent-text">School: {school}</span>
+                          <span className="text-muted">4 Rarities</span>
+                        </div>
+                        <button
+                          type="button"
+                          onClick={() =>
+                            setSchoolReplaySeeds((prev) => ({
+                              ...prev,
+                              [school]: (prev[school] ?? 0) + 1,
+                            }))
+                          }
+                          className="inline-flex cursor-pointer items-center gap-1 rounded border border-rule bg-surface px-2 py-0.5 font-mono text-[11px] text-foreground hover:border-accent-border hover:text-accent-text"
+                        >
+                          <RotateCcw className="h-3 w-3" />
+                          <span>Replay {school}</span>
+                        </button>
+                      </div>
+
+                      <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-4">
+                        {cells.map(({ role, mod, meta }) => (
+                          <div
+                            key={`${themeVariant}-${school}-${role}`}
+                            className="flex flex-col gap-1.5"
+                          >
+                            <div className="flex items-center justify-between font-mono text-[11px] uppercase tracking-wider text-muted">
+                              <span>
+                                {school} · {role}
+                              </span>
+                              <span>{meta.romanNumeral}</span>
+                            </div>
+                            <div className="min-h-0 flex-1">
+                              <ModCard
+                                mod={mod}
+                                meta={meta}
+                                modeOverride="leyline"
+                                replaySignal={rowReplay}
+                                onOpen={(m, rect) => openSampleDrawer(m, "leyline", rect)}
+                              />
+                            </div>
+                          </div>
+                        ))}
+                      </div>
                     </div>
-                    <ModCard
-                      mod={mod}
-                      meta={meta}
-                      modeOverride="leyline"
-                      replaySignal={replaySeed}
-                      onOpen={(m, rect) => openSampleDrawer(m, "leyline", rect)}
-                    />
-                  </div>
-                ))}
+                  );
+                })}
               </div>
-            </div>
-          </section>
+            </section>
+          ))}
 
-          {/* Side-by-side 4-theme matrix comparing Lead Machine Module vs Leylines Runestone Conduit */}
+          {/* Side-by-side 4-theme matrix comparing Lead Machine Module vs Leylines Runestone Conduit v2 */}
           <div className="grid grid-cols-1 gap-6 xl:grid-cols-2">
             {MATRIX_COMBOS.map((combo) => (
               <section
@@ -434,20 +485,23 @@ export function DesignLabClient({
                     <h2 className="mode-display text-xl text-foreground">{combo.title}</h2>
                   </div>
                   <span className="font-mono text-xs text-muted">
-                    {combo.mode === "lead" ? "Machine Module (Fixed)" : "Runestone Conduit"}
+                    {combo.mode === "lead" ? "Machine Module (Fixed)" : "Runestone Conduit v2"}
                   </span>
                 </div>
 
                 <div className="grid grid-cols-1 gap-4 sm:grid-cols-2">
                   {matrixMods.slice(0, 2).map((mod) => (
-                    <ModCard
-                      key={`${combo.mode}-${combo.theme}-${mod.file}`}
-                      mod={mod}
-                      meta={cardMetaMap.get(mod.file)}
-                      modeOverride={combo.mode}
-                      replaySignal={replaySeed}
-                      onOpen={(m, rect) => openSampleDrawer(m, combo.mode, rect)}
-                    />
+                    <div key={`${combo.mode}-${combo.theme}-${mod.file}`} className="flex flex-col">
+                      <div className="min-h-0 flex-1">
+                        <ModCard
+                          mod={mod}
+                          meta={cardMetaMap.get(mod.file)}
+                          modeOverride={combo.mode}
+                          replaySignal={replaySeed}
+                          onOpen={(m, rect) => openSampleDrawer(m, combo.mode, rect)}
+                        />
+                      </div>
+                    </div>
                   ))}
                 </div>
               </section>

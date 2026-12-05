@@ -6,7 +6,7 @@ import {
 
 /**
  * Shared hidden SVG sprite sheet mounted once in RootLayout.
- * Cards reference static carved Runestone grooves, crystal cuts, and Lead spur gears via `<use>`.
+ * Cards reference static carved Runestone v2 grooves, crystal cuts, glass phials, and Lead spur gears via `<use>`.
  */
 export function CardSvgSprite() {
   return (
@@ -32,30 +32,64 @@ export function CardSvgSprite() {
           </symbol>
         ))}
 
-        {/* Leylines Runestone static carved base groove templates (30 total) */}
-        {RUNESTONE_TEMPLATES.map((tpl) => (
-          <symbol key={tpl.id} id={`rs-base-${tpl.id}`} viewBox="0 0 260 132">
-            <path
-              d={tpl.haloRingD}
-              fill="none"
-              stroke="currentColor"
-              strokeWidth="0.9"
-              strokeDasharray="2 4"
-              opacity="0.32"
-            />
-            {[...tpl.leftGrooves, ...tpl.rightGrooves].map((g, idx) => (
+        {/* Leylines Runestone v2 carved inset groove templates (24 total: 6 schools x 4 variants) */}
+        {RUNESTONE_TEMPLATES.map((tpl) => {
+          const allGroovesD = [
+            tpl.staticDecorD,
+            ...tpl.flowGrooves.map((g) => g.d),
+          ]
+            .filter(Boolean)
+            .join(" ");
+          const portRecessD = [...tpl.inPorts, ...tpl.outPorts]
+            .map((p) => `M ${p.x} ${p.y - 3.5} L ${p.x + 3.5} ${p.y} L ${p.x} ${p.y + 3.5} L ${p.x - 3.5} ${p.y} Z`)
+            .join(" ");
+
+          return (
+            <symbol key={tpl.id} id={`rs-base-${tpl.id}`} viewBox="0 0 260 156">
+              {/* 1. Inner stone shadow edge */}
               <path
-                key={idx}
-                d={g.d}
+                d={allGroovesD}
+                transform="translate(-0.6, -0.7)"
                 fill="none"
-                stroke="currentColor"
-                strokeWidth="3.6"
+                stroke="var(--slab-groove-shadow)"
+                strokeWidth="4.2"
                 strokeLinecap="round"
                 strokeLinejoin="round"
               />
-            ))}
-          </symbol>
-        ))}
+              {/* 2. 1px bevelled catchlight edge */}
+              <path
+                d={allGroovesD}
+                transform="translate(0.8, 0.9)"
+                fill="none"
+                stroke="var(--slab-groove-highlight)"
+                strokeWidth="1.25"
+                strokeLinecap="round"
+                strokeLinejoin="round"
+              />
+              {/* 3. Carved dark core channel */}
+              <path
+                d={allGroovesD}
+                fill="none"
+                stroke="var(--slab-groove-core)"
+                strokeWidth="2.75"
+                strokeLinecap="round"
+                strokeLinejoin="round"
+              />
+              {/* 4. Faint obsidian resting luminescence (zero in light moonstone) */}
+              <path
+                d={allGroovesD}
+                fill="none"
+                stroke="currentColor"
+                strokeOpacity="var(--slab-groove-rest-opacity, 0.1)"
+                strokeWidth="1.0"
+                strokeLinecap="round"
+                strokeLinejoin="round"
+              />
+              {/* Perimeter socket recesses */}
+              <path d={portRecessD} fill="var(--slab-groove-core)" opacity="0.65" />
+            </symbol>
+          );
+        })}
 
         {/* Leylines 6 school faceted crystal cuts + mini list glyphs */}
         {Object.values(RUNESTONE_CRYSTALS).map((crystal) => {
@@ -68,15 +102,17 @@ export function CardSvgSprite() {
                   fill="currentColor"
                   fillOpacity="0.18"
                   stroke="currentColor"
-                  strokeWidth="2.4"
+                  strokeWidth="2.2"
                   strokeLinejoin="round"
                 />
+                <polygon points={crystal.crownPoints} fill="#ffffff" fillOpacity="0.15" />
+                <polygon points={crystal.pavilionPoints} fill="#000000" fillOpacity="0.2" />
                 <polygon
                   points={crystal.innerPoints}
                   fill="currentColor"
-                  fillOpacity="0.12"
+                  fillOpacity="0.14"
                   stroke="currentColor"
-                  strokeOpacity="0.7"
+                  strokeOpacity="0.8"
                   strokeWidth="1.2"
                   strokeLinejoin="round"
                 />
@@ -86,7 +122,7 @@ export function CardSvgSprite() {
                     d={d}
                     fill="none"
                     stroke="currentColor"
-                    strokeOpacity="0.55"
+                    strokeOpacity="0.6"
                     strokeWidth="1.1"
                   />
                 ))}
@@ -105,6 +141,26 @@ export function CardSvgSprite() {
             </g>
           );
         })}
+
+        {/* Shared glass mana vial shell (meniscus liquid sits inside per card) */}
+        <symbol id="rs-vial-glass" viewBox="0 0 12 22">
+          <path
+            d="M 3.8 1.5 H 8.2 M 4.6 1.5 V 5.8 Q 1.6 7.8 1.6 12 V 17.8 Q 1.6 20.6 6 20.6 Q 10.4 20.6 10.4 17.8 V 12 Q 10.4 7.8 7.4 5.8 V 1.5"
+            fill="none"
+            stroke="var(--rule-strong)"
+            strokeWidth="1.15"
+            strokeLinecap="round"
+            strokeLinejoin="round"
+          />
+          <path
+            d="M 3.3 9.2 V 17.4"
+            fill="none"
+            stroke="#ffffff"
+            strokeOpacity="0.48"
+            strokeWidth="0.95"
+            strokeLinecap="round"
+          />
+        </symbol>
       </defs>
     </svg>
   );

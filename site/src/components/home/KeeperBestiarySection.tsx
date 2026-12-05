@@ -5,6 +5,7 @@ import { useState } from "react";
 
 import { MiniSchoolCrystal } from "@/components/RunestoneConduitSvg";
 import { KEEPER_BESTIARY } from "@/content/packWorld";
+import { getRunestoneTemplate, getSlabClipPath } from "@/data/runestone-templates";
 import { schoolTokenVar, type LeylineSchool } from "@/lib/modMeta";
 import type { DualityMode } from "@/lib/preferences";
 import { cn } from "@/lib/utils";
@@ -78,7 +79,7 @@ function ThreatPlateEmblem({
   );
 }
 
-// 10 distinct carved runestone sigils (Leylines mode)
+// 10 distinct v2 carved runestone sigils (Leylines mode — school groove silhouette + crystal)
 function RunestoneKeeperEmblem({
   index,
   school,
@@ -90,45 +91,48 @@ function RunestoneKeeperEmblem({
   masked: boolean;
   active: boolean;
 }) {
-  const color = masked ? "var(--rule-strong)" : schoolTokenVar(school);
-  const spokes = 3 + (index % 5);
+  const isCore = !masked && index >= 7;
+  const color = masked ? "var(--rule-strong)" : isCore ? "#F2C46D" : schoolTokenVar(school);
+  const tpl = getRunestoneTemplate(school, index + 11);
+  const clip = getSlabClipPath(index);
+
   return (
     <div
+      style={{ clipPath: clip }}
       className={cn(
-        "runestone-slab relative flex h-10 w-10 shrink-0 items-center justify-center overflow-hidden rounded-lg border transition-colors",
-        active && !masked && "border-accent",
+        "relative h-11 w-11 shrink-0 p-[1.5px]",
+        active && !masked ? "bg-accent" : isCore ? "bg-[#F2C46D]/70" : "runestone-slab-shell",
       )}
     >
-      <div aria-hidden="true" className="runestone-grain pointer-events-none absolute inset-0 opacity-45" />
-      <svg
-        viewBox="0 0 40 40"
-        aria-hidden="true"
-        className="pointer-events-none absolute inset-0 h-full w-full"
+      <div
+        style={{ clipPath: clip }}
+        className="runestone-slab-inner relative flex h-full w-full items-center justify-center overflow-hidden"
       >
-        {Array.from({ length: spokes }, (_, sIdx) => {
-          const deg = (sIdx / spokes) * 360 + index * 18;
-          const rad = (deg * Math.PI) / 180;
-          const x2 = Math.round((20 + Math.cos(rad) * 18) * 10) / 10;
-          const y2 = Math.round((20 + Math.sin(rad) * 18) * 10) / 10;
-          return (
-            <line
-              key={sIdx}
-              x1="20"
-              y1="20"
-              x2={x2}
-              y2={y2}
+        <div aria-hidden="true" className="runestone-grain pointer-events-none absolute inset-0 opacity-35" />
+        <svg
+          viewBox="0 0 260 156"
+          aria-hidden="true"
+          className="pointer-events-none absolute inset-0 h-full w-full"
+          style={{ color, opacity: active ? 0.95 : 0.65 }}
+        >
+          <use href={`#rs-base-${tpl.id}`} x="0" y="0" width="260" height="156" />
+          {active && !masked ? (
+            <path
+              d={tpl.flowGrooves.slice(0, 2).map((g) => g.d).join(" ")}
+              fill="none"
               stroke={color}
-              strokeOpacity={active ? 0.85 : 0.35}
-              strokeWidth="1.1"
+              strokeWidth="4"
+              strokeLinecap="round"
+              opacity="0.78"
             />
-          );
-        })}
-      </svg>
-      <MiniSchoolCrystal
-        school={school}
-        core={!masked && index >= 7}
-        className="relative z-10 h-5 w-5"
-      />
+          ) : null}
+        </svg>
+        <MiniSchoolCrystal
+          school={school}
+          core={isCore}
+          className="relative z-10 h-5 w-5"
+        />
+      </div>
     </div>
   );
 }
@@ -193,16 +197,27 @@ export function KeeperBestiarySection({ mode, showSpoilers, onToggleSpoilers }: 
                 }
               }}
               data-tooltip={isDev && !masked ? `Dev Advancement ID: ${keeper.advancementId}` : undefined}
+              style={!isLead ? { clipPath: getSlabClipPath(idx) } : undefined}
               className={cn(
-                "group relative flex cursor-pointer flex-col justify-between overflow-hidden border p-4 outline-none transition-[border-color,box-shadow] duration-200 focus-visible:ring-2 focus-visible:ring-accent",
+                "group relative flex cursor-pointer flex-col justify-between overflow-hidden outline-none transition-[border-color,box-shadow] duration-200 focus-visible:ring-2 focus-visible:ring-accent",
                 isLead
-                  ? "border-rule bg-surface hover:border-accent-border"
-                  : "runestone-slab rounded-2xl hover:border-accent-border",
-                active && "border-accent shadow-[var(--shadow-card-hover)]",
+                  ? "border border-rule bg-surface p-4 hover:border-accent-border"
+                  : "runestone-slab-shell p-[1.5px]",
+                isLead && active && "border-accent shadow-[var(--shadow-card-hover)]",
               )}
             >
+              <div
+                style={!isLead ? { clipPath: getSlabClipPath(idx) } : undefined}
+                className={cn(
+                  "relative flex h-full w-full flex-col justify-between",
+                  !isLead && "runestone-slab-inner p-4",
+                )}
+              >
               {!isLead ? (
-                <div aria-hidden="true" className="runestone-grain pointer-events-none absolute inset-0 opacity-40" />
+                <>
+                  <div aria-hidden="true" className="runestone-grain pointer-events-none absolute inset-0 opacity-30" />
+                  <div aria-hidden="true" className="pointer-events-none absolute inset-[5px] border border-rule/45" />
+                </>
               ) : null}
 
               <div className="relative z-10 space-y-3">
@@ -266,6 +281,7 @@ export function KeeperBestiarySection({ mode, showSpoilers, onToggleSpoilers }: 
                     {isLead ? `GATE // ${keeper.tier}` : `SEAL // ${keeperSchool} Focus`}
                   </div>
                 ) : null}
+              </div>
               </div>
             </article>
           );

@@ -1,6 +1,6 @@
 "use client";
 
-import { memo, useCallback, useEffect, useRef, useState } from "react";
+import { memo, useCallback, useEffect, useMemo, useRef, useState } from "react";
 
 import { GearTrainSvg } from "@/components/GearTrainSvg";
 import { ModIcon } from "@/components/ModIcon";
@@ -47,7 +47,7 @@ export const MachineModuleCard = memo(function MachineModuleCard({
   const hatchRef = useRef<HTMLDivElement>(null);
   const lampRef = useRef<HTMLSpanElement>(null);
   const needleRef = useRef<SVGLineElement>(null);
-  const conveyorRef = useRef<HTMLDivElement>(null);
+  const tagRowRef = useRef<HTMLDivElement>(null);
   const animsRef = useRef<ActiveAnim[]>([]);
   const clickTimerRef = useRef<number | null>(null);
   const longPressTimerRef = useRef<number | null>(null);
@@ -55,13 +55,57 @@ export const MachineModuleCard = memo(function MachineModuleCard({
   const touchOriginRef = useRef<{ x: number; y: number } | null>(null);
 
   const [hinging, setHinging] = useState(false);
+  const [tagRowWidth, setTagRowWidth] = useState(170);
   const [, , reducedMotion] = useReducedMotionPreference();
 
   const compact = density === "compact";
   const title = displayName(mod.name);
   const description = getModDescription(mod);
-  const visibleTags =
-    mod.manual_tags.length > 0 ? mod.manual_tags.slice(0, 4) : [mod.category, meta.role];
+  const allTags = useMemo(
+    () => (mod.manual_tags.length > 0 ? mod.manual_tags : [mod.category, meta.role]),
+    [mod.manual_tags, mod.category, meta.role],
+  );
+
+  useEffect(() => {
+    const el = tagRowRef.current;
+    if (!el) return;
+    const measure = () => {
+      const w = el.clientWidth;
+      if (w > 0) setTagRowWidth(w);
+    };
+    measure();
+    if (typeof ResizeObserver === "undefined") return;
+    const ro = new ResizeObserver(measure);
+    ro.observe(el);
+    return () => ro.disconnect();
+  }, []);
+
+  const { fittedTags, hiddenTags } = useMemo(() => {
+    const gapPx = 4;
+    const overflowChipPx = 34;
+    const fitted: string[] = [];
+    let usedPx = 0;
+
+    for (let i = 0; i < allTags.length; i += 1) {
+      const tag = allTags[i]!;
+      const chipPx = Math.ceil(tag.length * 6.2) + 16;
+      const hasMoreAfter = i < allTags.length - 1;
+      const reservePx = hasMoreAfter ? overflowChipPx + gapPx : 0;
+      const needed = (fitted.length > 0 ? gapPx : 0) + chipPx;
+
+      if (fitted.length === 0 || usedPx + needed + reservePx <= tagRowWidth) {
+        fitted.push(tag);
+        usedPx += needed;
+      } else {
+        break;
+      }
+    }
+
+    return {
+      fittedTags: fitted,
+      hiddenTags: allTags.slice(fitted.length),
+    };
+  }, [allTags, tagRowWidth]);
 
   // Analog dial sweeps from -115deg (0 links) to +115deg (~64+ dependents, log2 scale)
   const dialTargetDeg =
@@ -94,7 +138,6 @@ export const MachineModuleCard = memo(function MachineModuleCard({
         g.style.transform = g.getAttribute("transform") ?? "";
       }
     }
-    if (conveyorRef.current) conveyorRef.current.style.transform = "translateX(0px)";
   }, [dialTargetDeg, reducedMotion, stopAnims]);
 
   const startHoverMotion = useCallback(() => {
@@ -139,20 +182,8 @@ export const MachineModuleCard = memo(function MachineModuleCard({
           }),
         );
       }
-
-      if (conveyorRef.current && mod.manual_tags.length > 2) {
-        animsRef.current.push(
-          animate(conveyorRef.current, {
-            translateX: [
-              { to: -26, duration: 900, ease: "inOutQuad" },
-              { to: 0, duration: 750, ease: "outQuad" },
-            ],
-            delay: 140,
-          }),
-        );
-      }
     });
-  }, [dialTargetDeg, mod.manual_tags.length, reducedMotion, stopAnims]);
+  }, [dialTargetDeg, reducedMotion, stopAnims]);
 
   const clearLongPress = useCallback(() => {
     if (longPressTimerRef.current !== null) {
@@ -281,7 +312,7 @@ export const MachineModuleCard = memo(function MachineModuleCard({
       }}
       style={housingStyle}
       className={cn(
-        "group relative flex h-full w-full min-w-0 scroll-mt-32 cursor-pointer flex-col justify-between gap-2.5 overflow-hidden rounded-[3px] border text-left transition-[border-color,box-shadow] duration-150 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent cv-card",
+        "group relative flex h-full w-full min-w-0 scroll-mt-32 cursor-pointer flex-col justify-between gap-2.5 overflow-hidden rounded-[3px] border text-left transition-[border-color,box-shadow] duration-150 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent",
         compact ? "px-3.5 py-2.5 gap-2" : "px-4 py-3.5",
         meta.role === "client" && "border-dashed border-rule-strong",
         selected && "ring-2 ring-accent",
@@ -364,7 +395,7 @@ export const MachineModuleCard = memo(function MachineModuleCard({
 
       {/* Top Instrument Panel: Status Lamp, Analog Dependents Dial, Version Nixie, Housing Marks & Vents */}
       <div className="relative z-10 flex items-center justify-between gap-2 border-b border-rule/80 pb-2">
-        <div className="flex items-center gap-2">
+        <div className="flex min-w-0 flex-1 items-center gap-1.5">
           {/* Status Lamp */}
           <span
             ref={lampRef}
@@ -382,7 +413,7 @@ export const MachineModuleCard = memo(function MachineModuleCard({
           <div
             title={`Linked modules: ${meta.dependentCount}`}
             aria-label={`Linked modules: ${meta.dependentCount}`}
-            className="flex items-center gap-1 border border-rule bg-background/85 px-1.5 py-0.5"
+            className="flex shrink-0 items-center gap-1 border border-rule bg-background/85 px-1.5 py-0.5"
           >
             <svg viewBox="0 0 28 18" className="h-3.5 w-5" aria-hidden="true">
               <path
@@ -414,14 +445,15 @@ export const MachineModuleCard = memo(function MachineModuleCard({
 
           {/* Recessed Nixie / LCD Version Readout */}
           <span
+            data-tooltip={`Installed version: ${meta.version}`}
             title={`Installed version: ${meta.version}`}
-            className="max-w-[82px] truncate border border-black/35 bg-[#0c0e10] px-1.5 py-0.5 font-mono text-[10px] tracking-tight text-[#f0c45d] shadow-inner"
+            className="min-w-0 max-w-[74px] flex-initial truncate border border-black/35 bg-[#0c0e10] px-1.5 py-0.5 font-mono text-[10px] tracking-tight text-[#f0c45d] shadow-inner"
           >
             {meta.version}
           </span>
         </div>
 
-        <div className="flex items-center gap-1.5">
+        <div className="flex shrink-0 items-center gap-1.5 whitespace-nowrap">
           {/* Category housing hardware indicator */}
           {meta.housing === "storage" ? (
             <div title={`Storage drive bay (${meta.dependentCount} linked)`} className="flex items-center gap-0.5">
@@ -514,32 +546,39 @@ export const MachineModuleCard = memo(function MachineModuleCard({
         </div>
       </div>
 
-      {/* Bottom Mini Tag Conveyor & Housing Footer */}
-      <div className="relative z-10 flex items-center justify-between gap-2 overflow-hidden border-t border-rule/80 pt-1.5">
-        <div className="min-w-0 flex-1 overflow-hidden">
-          <div ref={conveyorRef} className="flex items-center gap-1 whitespace-nowrap">
-            {visibleTags.map((tag) => (
-              <button
-                key={tag}
-                type="button"
-                onClick={(event) => {
-                  event.stopPropagation();
-                  onTagClick?.(tag);
-                }}
-                className="cursor-pointer border border-rule bg-background/85 px-1.5 py-0.5 font-mono text-[10px] text-muted transition-colors hover:border-accent-border hover:text-accent-text"
-              >
-                {tag}
-              </button>
-            ))}
-          </div>
+      {/* Bottom Tag Row & Housing Footer */}
+      <div className="relative z-10 flex items-center justify-between gap-2 border-t border-rule/80 pt-1.5">
+        <div ref={tagRowRef} className="flex min-w-0 flex-1 items-center gap-1 overflow-hidden">
+          {fittedTags.map((tag) => (
+            <button
+              key={tag}
+              type="button"
+              onClick={(event) => {
+                event.stopPropagation();
+                onTagClick?.(tag);
+              }}
+              className="min-w-0 shrink-0 cursor-pointer truncate border border-rule bg-background/85 px-1.5 py-0.5 font-mono text-[10px] text-muted transition-colors hover:border-accent-border hover:text-accent-text"
+            >
+              {tag}
+            </button>
+          ))}
+          {hiddenTags.length > 0 ? (
+            <span
+              data-tooltip={`More tags: ${hiddenTags.join(", ")}`}
+              title={`More tags: ${hiddenTags.join(", ")}`}
+              className="shrink-0 border border-rule bg-background/85 px-1.5 py-0.5 font-mono text-[10px] text-accent-text"
+            >
+              +{hiddenTags.length}
+            </span>
+          ) : null}
         </div>
 
         {meta.housing === "farming" ? (
-          <span aria-hidden="true" data-tooltip="Boiler grille housing" className="font-mono text-[9px] text-muted">
+          <span aria-hidden="true" data-tooltip="Boiler grille housing" className="shrink-0 whitespace-nowrap font-mono text-[9px] text-muted">
             [||] BOILER
           </span>
         ) : meta.housing === "forge" ? (
-          <span aria-hidden="true" data-tooltip="Forge-plate housing" className="font-mono text-[9px] text-mode-signal-text">
+          <span aria-hidden="true" data-tooltip="Forge-plate housing" className="shrink-0 whitespace-nowrap font-mono text-[9px] text-mode-signal-text">
             ◆ FORGE
           </span>
         ) : null}

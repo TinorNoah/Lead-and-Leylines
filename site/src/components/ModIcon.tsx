@@ -37,7 +37,6 @@ export function ModIcon({
         aria-hidden={decorative ? true : undefined}
         width={size}
         height={size}
-        loading="lazy"
         decoding="async"
         onError={() => setFailedUrl(iconUrl)}
         className={cn("h-full w-full object-cover", className)}

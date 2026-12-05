@@ -153,43 +153,58 @@ export function schoolTokenVar(school: LeylineSchool): string {
   }
 }
 
-function shortenTerm(text: string, max = 14): string {
+function shortenTerm(text: string, max = 16): string {
   return text.length > max ? `${text.slice(0, max - 1)}…` : text;
 }
 
-function buildArcaneFormula(
-  name: string,
-  school: LeylineSchool,
+export function buildArcaneFormula(
   dependsOnNames: string[],
   dependentNames: string[],
 ): { short: string; full: string } {
-  const shortName = displayName(name);
-  const leftShort =
-    dependsOnNames.length === 0
-      ? school
-      : dependsOnNames.length === 1
-        ? shortenTerm(dependsOnNames[0]!, 14)
-        : dependsOnNames.length === 2
-          ? `${shortenTerm(dependsOnNames[0]!, 10)} ✦ ${shortenTerm(dependsOnNames[1]!, 10)}`
-          : `${shortenTerm(dependsOnNames[0]!, 10)} ✦ ${shortenTerm(dependsOnNames[1]!, 9)} +${dependsOnNames.length - 2}`;
+  if (dependsOnNames.length === 0 && dependentNames.length === 0) {
+    return { short: "Standalone", full: "Standalone" };
+  }
 
-  const rightShort =
-    dependentNames.length === 0
-      ? "Standalone"
-      : dependentNames.length === 1
-        ? shortenTerm(dependentNames[0]!, 14)
-        : `${dependentNames.length} addons`;
+  if (dependsOnNames.length === 0) {
+    const count = dependentNames.length;
+    const noun = count === 1 ? "addon" : "addons";
+    const list = dependentNames.slice(0, 8).join(", ");
+    const extra = count > 8 ? ` +${count - 8} more` : "";
+    return {
+      short: `Foundation · ${count} ${noun}`,
+      full: `Foundation · ${count} ${noun}: ${list}${extra}`,
+    };
+  }
 
-  const leftFull = dependsOnNames.length > 0 ? dependsOnNames.join(" ✦ ") : `${school} Origin`;
-  const rightFull = dependentNames.length > 0 ? dependentNames.join(" · ") : "Standalone Focus";
+  const primaryDep = shortenTerm(dependsOnNames[0]!, dependentNames.length === 0 ? 18 : 15);
+  const depOverflow = dependsOnNames.length > 1 ? ` +${dependsOnNames.length - 1}` : "";
 
+  if (dependentNames.length === 0) {
+    return {
+      short: `Requires ${primaryDep}${depOverflow}`,
+      full: `Requires ${dependsOnNames.join(", ")}`,
+    };
+  }
+
+  const count = dependentNames.length;
+  const noun = count === 1 ? "addon" : "addons";
+  const list = dependentNames.slice(0, 6).join(", ");
+  const extra = count > 6 ? ` +${count - 6} more` : "";
   return {
-    short: `${leftShort} ⟶ ${shortenTerm(shortName, 16)} ⟶ ${rightShort}`,
-    full: `${leftFull} ⟶ ${shortName} ⟶ ${rightFull}`,
+    short: `${primaryDep}${depOverflow} · ${count} ${noun}`,
+    full: `Requires ${dependsOnNames.join(", ")} · Used by ${count} ${noun} (${list}${extra})`,
   };
 }
 
-/** Build deterministic per-mod Pass 4 metadata backed by static manifest table + live graph links. */
+function resolveRole(mod: EnrichedMod, preRole?: ModRole): ModRole {
+  if (preRole) return preRole;
+  if (mod.category === "libraries" || mod.manual_tags.includes("library")) return "library";
+  if (mod.side === "client" || mod.category === "client") return "client";
+  if (mod.manual_tags.includes("addon") || mod.manual_tags.includes("compat")) return "addon";
+  return "core";
+}
+
+/** Build deterministic per-mod Pass 4/6 metadata backed by static manifest table + live graph links. */
 export function buildModCardMetaMap(
   mods: EnrichedMod[],
   graph?: LeylineGraph,
@@ -203,15 +218,7 @@ export function buildModCardMetaMap(
     const index = pre?.index ?? fallbackIdx + 1;
     const seed = pre?.seed ?? hashFile(mod.file);
 
-    const role: ModRole =
-      pre?.role ??
-      (mod.category === "libraries" || mod.manual_tags.includes("library")
-        ? "library"
-        : mod.side === "client" || mod.category === "client"
-          ? "client"
-          : mod.manual_tags.includes("addon") || mod.manual_tags.includes("compat")
-            ? "addon"
-            : "core");
+    const role = resolveRole(mod, pre?.role);
 
     const school: LeylineSchool =
       pre?.school ?? (role === "library" ? "Lore" : "Arcana");
@@ -219,10 +226,28 @@ export function buildModCardMetaMap(
     // Merge precomputed links with live graph links (deduped) so synthetic test lists also get exact edges.
     const liveUp = graph?.upstream.get(mod.file) ?? [];
     const liveDown = graph?.downstream.get(mod.file) ?? [];
-    const dependsOn =
+    const rawDependsOn =
       liveUp.length > 0 || !pre ? liveUp : pre.dependsOn.filter((id) => byFile.has(id));
     const dependents =
       liveDown.length > 0 || !pre ? liveDown : pre.dependents.filter((id) => byFile.has(id));
+
+    // Rank dependencies by importance: non-library mods first, then higher hub dependentCount, then name.
+    const dependsOn = rawDependsOn.slice().sort((a, b) => {
+      const modA = byFile.get(a);
+      const modB = byFile.get(b);
+      const preA = MOD_META_BY_FILE[a];
+      const preB = MOD_META_BY_FILE[b];
+      const roleA = modA ? resolveRole(modA, preA?.role) : (preA?.role ?? "core");
+      const roleB = modB ? resolveRole(modB, preB?.role) : (preB?.role ?? "core");
+      const libDiff = (roleA === "library" ? 1 : 0) - (roleB === "library" ? 1 : 0);
+      if (libDiff !== 0) return libDiff;
+      const depCountA = graph?.downstream.get(a)?.length ?? preA?.dependents.length ?? 0;
+      const depCountB = graph?.downstream.get(b)?.length ?? preB?.dependents.length ?? 0;
+      if (depCountB !== depCountA) return depCountB - depCountA;
+      const nameA = modA ? displayName(modA.name) : a;
+      const nameB = modB ? displayName(modB.name) : b;
+      return nameA.localeCompare(nameB);
+    });
 
     const parentFile =
       role === "addon"
@@ -242,7 +267,7 @@ export function buildModCardMetaMap(
       return target ? displayName(target.name) : id.replace(/\.pw\.toml$/, "");
     });
 
-    const formula = buildArcaneFormula(mod.name, school, dependsOnNames, dependentNames);
+    const formula = buildArcaneFormula(dependsOnNames, dependentNames);
 
     out.set(mod.file, {
       index,

@@ -5,8 +5,13 @@ import { memo, useCallback, useEffect, useMemo, useRef, useState } from "react";
 
 import type { CardProps } from "@/components/cards/types";
 import { ModIcon } from "@/components/ModIcon";
-import { MiniSchoolCrystal, RunestoneConduitSvg } from "@/components/RunestoneConduitSvg";
+import {
+  ManaVialsSvg,
+  MiniSchoolCrystal,
+  RunestoneConduitSvg,
+} from "@/components/RunestoneConduitSvg";
 import { getModDescription } from "@/content/modDescriptions";
+import { getSlabClipPath } from "@/data/runestone-templates";
 import { loadAnime } from "@/lib/anime";
 import { displayName } from "@/lib/format";
 import { schoolTokenVar } from "@/lib/modMeta";
@@ -15,15 +20,11 @@ import { cn } from "@/lib/utils";
 
 type ActiveAnim = { pause: () => void };
 
-function computePhialFillCount(dependentCount: number): number {
-  if (dependentCount <= 0) return 1;
-  return Math.min(5, Math.max(1, Math.ceil(Math.log2(dependentCount + 1) * 0.82)));
-}
-
 /**
- * Leylines Pass-5 Card ("Runestone Conduit"):
- * Carved basalt/moonstone slab with seeded ley-grooves, edge ports, faceted school crystal socket,
- * log-scale mana phials, SGA-to-Latin incantation band, upright serif description, and formula footer.
+ * Leylines Pass-6 Card ("Runestone Conduit v2"):
+ * Chipped-corner carved moonstone/obsidian slab with bevelled SGA border, low-opacity stone grain,
+ * radial/organic school groove silhouettes, 1.5x faceted school crystal, 1-5 glass mana vials in bottom row,
+ * SGA-to-Latin incantation decode, upright serif description, and formula footer.
  */
 export const RunestoneConduitCard = memo(function RunestoneConduitCard({
   mod,
@@ -55,10 +56,10 @@ export const RunestoneConduitCard = memo(function RunestoneConduitCard({
   const title = displayName(mod.name);
   const description = getModDescription(mod);
   const schoolColor = schoolTokenVar(meta.school);
-  const phialsLit = computePhialFillCount(meta.dependentCount);
   const isCore = meta.role === "core";
   const isLibrary = meta.role === "library";
   const isClient = meta.role === "client";
+  const slabClip = getSlabClipPath(meta.seed);
 
   const incantationChars = useMemo(() => {
     const clean = title.slice(0, 22);
@@ -93,7 +94,7 @@ export const RunestoneConduitCard = memo(function RunestoneConduitCard({
     stopAnims();
     setDecodedCount(0);
     const card = cardRef.current;
-    if (!card) return;
+    if (!card || reducedMotion) return;
     for (const path of card.querySelectorAll<SVGPathElement>(
       "[data-conduit-flow], [data-conduit-glow]",
     )) {
@@ -110,11 +111,11 @@ export const RunestoneConduitCard = memo(function RunestoneConduitCard({
     if (crystalRef.current) {
       crystalRef.current.style.willChange = "";
     }
-    for (const bar of card.querySelectorAll<HTMLElement>("[data-phial-fill]")) {
-      bar.style.transform = "";
-      bar.style.willChange = "";
+    for (const vial of card.querySelectorAll<SVGPathElement>("[data-phial-fill]")) {
+      vial.style.transform = "";
+      vial.style.willChange = "";
     }
-  }, [stopAnims]);
+  }, [reducedMotion, stopAnims]);
 
   const startHoverMotion = useCallback(() => {
     if (reducedMotion) {
@@ -127,7 +128,7 @@ export const RunestoneConduitCard = memo(function RunestoneConduitCard({
     stopAnims();
     const token = hoverTokenRef.current;
 
-    // 5. SGA incantation decodes letter by letter into readable Latin immediately on hover
+    // 5. SGA incantation decodes letter by letter into readable Latin
     let step = 0;
     setDecodedCount(0);
     decodeTimerRef.current = window.setInterval(() => {
@@ -142,7 +143,7 @@ export const RunestoneConduitCard = memo(function RunestoneConduitCard({
     void loadAnime().then(({ animate, spring, stagger, waapi }) => {
       if (hoverTokenRef.current !== token || !card.isConnected) return;
 
-      // 1. Mana floods grooves from edge ports toward the crystal (~500ms staggered)
+      // 1. Mana floods grooves along the school's directional path
       const flows = Array.from(card.querySelectorAll<SVGPathElement>("[data-conduit-flow]"));
       const glows = Array.from(card.querySelectorAll<SVGPathElement>("[data-conduit-glow]"));
       for (const p of [...flows, ...glows]) {
@@ -154,9 +155,9 @@ export const RunestoneConduitCard = memo(function RunestoneConduitCard({
         animsRef.current.push(
           animate(flows, {
             strokeDashoffset: 0,
-            opacity: isLibrary ? [0, 0.7] : [0, 0.98],
-            duration: 500,
-            delay: stagger(60),
+            opacity: isLibrary ? [0, 0.68] : [0, 0.96],
+            duration: 520,
+            delay: stagger(65),
             ease: "outCubic",
           }),
         );
@@ -166,14 +167,13 @@ export const RunestoneConduitCard = memo(function RunestoneConduitCard({
           animate(glows, {
             strokeDashoffset: 0,
             opacity: isLibrary ? [0, 0.16] : [0, 0.3],
-            duration: 520,
-            delay: stagger(60),
+            duration: 540,
             ease: "outCubic",
           }),
         );
       }
 
-      // 2. Crystal ignites off main thread via WAAPI
+      // 2. Crystal ignites and its light spreads across the stone
       if (crystalRef.current) {
         crystalRef.current.style.willChange = "transform";
         waapiAnimsRef.current.push(
@@ -185,7 +185,7 @@ export const RunestoneConduitCard = memo(function RunestoneConduitCard({
         );
       }
 
-      // 3. Three small runes orbit the crystal gently
+      // 3. Three runes orbit smoothly
       const orbit = card.querySelector<SVGGElement>("[data-orbit-ring]");
       if (orbit) {
         orbit.style.willChange = "transform";
@@ -197,12 +197,12 @@ export const RunestoneConduitCard = memo(function RunestoneConduitCard({
         });
       }
 
-      // 4. Mana phials swell with a soft spring
-      const phials = Array.from(card.querySelectorAll<HTMLElement>("[data-phial-fill]"));
-      if (phials.length > 0) {
-        for (const ph of phials) ph.style.willChange = "transform";
+      // 4. Glass vials swell with a soft spring
+      const vials = Array.from(card.querySelectorAll<SVGPathElement>("[data-phial-fill]"));
+      if (vials.length > 0) {
+        for (const v of vials) v.style.willChange = "transform";
         animsRef.current.push(
-          animate(phials, {
+          animate(vials, {
             scaleY: [0.35, 1],
             delay: stagger(45),
             ease: spring({ stiffness: 220, damping: 16 }),
@@ -251,7 +251,7 @@ export const RunestoneConduitCard = memo(function RunestoneConduitCard({
   const inOverflow = Math.max(0, meta.dependencyCount - 4);
   const outOverflow = Math.max(0, meta.dependentCount - 4);
 
-  // Compact density: slim codex row with mini crystal glyph, numeral, school & phials
+  // Compact density: slim codex row with mini crystal glyph, numeral, school & glass vials
   if (compact) {
     return (
       <article
@@ -291,72 +291,69 @@ export const RunestoneConduitCard = memo(function RunestoneConduitCard({
             handleOpen();
           }
         }}
+        style={{ clipPath: slabClip }}
         className={cn(
-          "group relative flex h-full w-full min-w-0 cursor-pointer flex-col justify-between gap-2 overflow-hidden rounded-[12px] border px-3.5 py-2.5 text-left transition-[border-color,box-shadow] duration-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent cv-card",
+          "group relative flex h-full w-full min-w-0 cursor-pointer flex-col justify-between gap-2 overflow-hidden p-[1.5px] text-left focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent",
           isClient
-            ? "border-dashed border-rule-strong/80 bg-[var(--mat-ghost-bg)] backdrop-blur-xs"
-            : "runestone-slab hover:border-accent-border",
-          isCore && "border-[var(--rarity-core)]/55",
+            ? "bg-rule-strong/55"
+            : isCore
+              ? "bg-[#F2C46D]/60"
+              : "runestone-slab-shell",
           selected && "ring-2 ring-accent",
         )}
       >
-        <div aria-hidden="true" className="runestone-grain pointer-events-none absolute inset-0 opacity-45" />
-        <div className="relative z-10 flex items-center justify-between gap-2">
-          <div className="flex min-w-0 items-center gap-2">
-            <MiniSchoolCrystal school={meta.school} core={isCore} />
-            <span
-              data-tooltip={meta.romanTooltip}
-              className="font-ley-display text-xs font-semibold text-accent-text"
-            >
-              {meta.romanNumeral}
-            </span>
-            <span
-              style={{ color: schoolColor }}
-              className="truncate rounded-full border border-rule/80 bg-background/75 px-2 py-0.5 font-mono text-[10px]"
-            >
-              {meta.school}
-            </span>
-          </div>
+        <div
+          style={{ clipPath: slabClip }}
+          className={cn(
+            "relative flex h-full w-full flex-col justify-between gap-2 px-3.5 py-2.5",
+            isClient ? "bg-[var(--mat-ghost-bg)] backdrop-blur-xs" : "runestone-slab-inner",
+          )}
+        >
+          <div aria-hidden="true" className="runestone-grain pointer-events-none absolute inset-0 opacity-30" />
+          <div className="relative z-10 flex items-center justify-between gap-2">
+            <div className="flex min-w-0 items-center gap-2">
+              <MiniSchoolCrystal school={meta.school} core={isCore} />
+              <span
+                data-tooltip={meta.romanTooltip}
+                className="font-ley-display text-xs font-semibold text-accent-text"
+              >
+                {meta.romanNumeral}
+              </span>
+              <span
+                style={{ color: schoolColor }}
+                className="truncate rounded-full border border-rule/80 bg-background/75 px-2 py-0.5 font-mono text-[10px]"
+              >
+                {meta.school}
+              </span>
+            </div>
 
-          {/* Mini 5-phial indicator */}
-          <div
-            data-tooltip={`Linked tomes: ${meta.dependentCount}`}
-            className="flex shrink-0 items-end gap-[2px]"
-          >
-            {Array.from({ length: 5 }, (_, idx) => {
-              const lit = idx < phialsLit;
-              return (
-                <span
-                  key={idx}
-                  style={{
-                    height: `${7 + idx * 1.4}px`,
-                    backgroundColor: lit ? schoolColor : "var(--rule)",
-                  }}
-                  className={cn("w-[3px] rounded-[1px]", lit ? "opacity-90" : "opacity-35")}
-                />
-              );
-            })}
-          </div>
-        </div>
-
-        <div className="relative z-10 flex items-center gap-2.5">
-          <div className="h-8 w-8 shrink-0 overflow-hidden rounded-lg border border-rule-strong/70 bg-background/80">
-            <ModIcon
-              name={mod.name}
-              iconUrl={mod.iconUrl}
-              category={mod.category}
-              size={32}
-              decorative
-              textClassName="text-xs"
+            <ManaVialsSvg
+              school={meta.school}
+              dependentCount={meta.dependentCount}
+              active={active || reducedMotion}
+              className="h-[18px] w-[56px]"
             />
           </div>
-          <div className="min-w-0 flex-1">
-            <h3 className="line-clamp-1 font-ley-display text-[17px] font-semibold leading-tight text-foreground group-hover:text-accent-text">
-              {title}
-            </h3>
-            <p className="line-clamp-1 font-ley-display text-[13px] not-italic text-muted">
-              {description}
-            </p>
+
+          <div className="relative z-10 flex items-center gap-2.5">
+            <div className="h-8 w-8 shrink-0 overflow-hidden rounded-lg border border-rule-strong/70 bg-background/80">
+              <ModIcon
+                name={mod.name}
+                iconUrl={mod.iconUrl}
+                category={mod.category}
+                size={32}
+                decorative
+                textClassName="text-xs"
+              />
+            </div>
+            <div className="min-w-0 flex-1">
+              <h3 className="line-clamp-1 font-ley-display text-[17px] font-semibold leading-tight text-foreground group-hover:text-accent-text">
+                {title}
+              </h3>
+              <p className="line-clamp-1 font-ley-display text-[13px] not-italic text-muted">
+                {description}
+              </p>
+            </div>
           </div>
         </div>
       </article>
@@ -428,187 +425,185 @@ export const RunestoneConduitCard = memo(function RunestoneConduitCard({
           handleOpen();
         }
       }}
+      style={{ clipPath: slabClip }}
       className={cn(
-        "group relative flex h-full w-full min-w-0 scroll-mt-32 cursor-pointer flex-col justify-between gap-2 overflow-hidden rounded-[14px] border p-3.5 text-left transition-[border-color,box-shadow] duration-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent cv-card",
+        "group relative flex h-full w-full min-w-0 scroll-mt-32 cursor-pointer p-[1.5px] text-left focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent",
         isClient
-          ? "border-dashed border-rule-strong/80 bg-[var(--mat-ghost-bg)] backdrop-blur-xs"
-          : "runestone-slab hover:border-accent-border",
-        isCore && "border-[var(--rarity-core)]/65",
+          ? "bg-rule-strong/55"
+          : isCore
+            ? "runestone-slab-shell bg-[#F2C46D]/65"
+            : "runestone-slab-shell",
         isLibrary && "opacity-95",
         selected && "ring-2 ring-accent",
       )}
     >
-      {/* Cached static stone grain texture */}
+      {/* Inner carved stone face with matching chipped-corner clipPath */}
       <div
-        aria-hidden="true"
+        style={{ clipPath: slabClip }}
         className={cn(
-          "runestone-grain pointer-events-none absolute inset-0",
-          isClient ? "opacity-25" : "opacity-55",
+          "relative flex h-full w-full flex-col justify-between gap-2 overflow-hidden p-3.5",
+          isClient
+            ? "bg-[var(--mat-ghost-bg)] backdrop-blur-xs"
+            : "runestone-slab-inner",
         )}
-      />
-
-      {/* Bevelled inner carved border */}
-      <div
-        aria-hidden="true"
-        className={cn(
-          "pointer-events-none absolute inset-[5px] rounded-[10px] border",
-          isCore ? "border-[var(--rarity-core)]/30" : "border-rule/45",
-        )}
-      />
-
-      {/* Left / Right Edge Port Overflow Badges */}
-      {inOverflow > 0 ? (
-        <span
-          data-tooltip={`Requires (${meta.dependencyCount}): ${meta.dependsOnNames.join(", ")}`}
-          className="absolute left-1.5 top-[41%] z-20 rounded bg-surface/90 px-1 font-mono text-[9px] text-accent-text"
-        >
-          +{inOverflow}
-        </span>
-      ) : null}
-      {outOverflow > 0 ? (
-        <span
-          data-tooltip={`Linked tomes (${meta.dependentCount}): ${meta.dependentNames.slice(0, 8).join(", ")}`}
-          className="absolute right-1.5 top-[41%] z-20 rounded bg-surface/90 px-1 font-mono text-[9px] text-mode-secondary-text"
-        >
-          +{outOverflow}
-        </span>
-      ) : null}
-
-      {/* Header Strip: Roman Numeral + School Pill + Client Icon + 5 Mana Phials */}
-      <div className="relative z-10 flex items-center justify-between gap-2">
-        <div className="flex items-center gap-1.5">
-          <span
-            data-tooltip={meta.romanTooltip}
-            className="font-ley-display text-[13px] font-semibold tracking-wide text-accent-text"
-          >
-            {meta.romanNumeral}
-          </span>
-          <span
-            style={{ color: schoolColor }}
-            className="rounded-full border border-rule/80 bg-background/80 px-2 py-0.5 font-mono text-[10px] font-medium"
-          >
-            {meta.school}
-          </span>
-          {isClient ? (
-            <span
-              data-tooltip="Client-only mod"
-              aria-label="Client-only mod"
-              className="inline-flex items-center rounded-full border border-antwerp/40 bg-antwerp-soft px-1.5 py-0.5 text-antwerp"
-            >
-              <Monitor className="h-3 w-3" aria-hidden="true" />
-            </span>
-          ) : null}
-        </div>
-
-        {/* 1-5 Log-Scale Mana Phials */}
-        <div
-          data-tooltip={`Linked tomes: ${meta.dependentCount}`}
-          aria-label={`Linked tomes: ${meta.dependentCount}`}
-          className="flex items-end gap-[3px] rounded-md border border-rule/75 bg-background/70 px-1.5 py-1"
-        >
-          {Array.from({ length: 5 }, (_, idx) => {
-            const lit = idx < phialsLit;
-            return (
-              <span
-                key={idx}
-                className="relative flex h-3.5 w-[4px] items-end overflow-hidden rounded-[1.5px] border border-rule-strong/60 bg-surface-alt/80"
-              >
-                {lit ? (
-                  <span
-                    data-phial-fill=""
-                    style={{
-                      height: `${55 + idx * 10}%`,
-                      transformOrigin: "bottom center",
-                      backgroundColor: isCore && idx === 4 ? "var(--rarity-core)" : schoolColor,
-                      opacity: active ? 1 : 0.72,
-                    }}
-                    className="w-full"
-                  />
-                ) : null}
-              </span>
-            );
-          })}
-        </div>
-      </div>
-
-      {/* Carved Conduit Grooves + Upper-Third Faceted Attunement Crystal */}
-      <div
-        style={{
-          transform: clicking && !reducedMotion ? "scale(1.06)" : "scale(1)",
-          transition: reducedMotion ? "none" : "transform 115ms var(--ease-mode)",
-        }}
-        className="relative z-10 -mx-1"
       >
-        <RunestoneConduitSvg
-          seed={meta.seed}
-          school={meta.school}
-          role={meta.role}
-          dependencyCount={meta.dependencyCount}
-          dependentCount={meta.dependentCount}
-          active={active}
-          reducedMotion={reducedMotion}
-          crystalRef={crystalRef}
-          className="h-[118px] w-full"
-          iconSlot={
-            <ModIcon
-              name={mod.name}
-              iconUrl={mod.iconUrl}
-              category={mod.category}
-              size={42}
-              decorative
-              textClassName="text-xs"
-            />
-          }
-        />
-      </div>
-
-      {/* Incantation Band (SGA -> Latin decode on hover) + Readable Title + Upright Serif Description */}
-      <div className="relative z-10 space-y-1 text-center">
+        {/* Cached static stone grain texture at low opacity */}
         <div
           aria-hidden="true"
-          className="h-4 overflow-hidden truncate text-[10px] tracking-[0.18em] text-accent-text/80"
+          className={cn(
+            "runestone-grain pointer-events-none absolute inset-0",
+            isClient ? "opacity-20" : "opacity-35",
+          )}
+        />
+
+        {/* Bevelled inner carved border with centered SGA rune band */}
+        <div
+          aria-hidden="true"
+          className={cn(
+            "pointer-events-none absolute inset-[5px] border",
+            isCore ? "border-[#F2C46D]/35" : "border-rule/50",
+            isClient && "border-dashed",
+          )}
         >
-          {incantationChars.map((ch, idx) => {
-            const decoded = reducedMotion || idx < decodedCount;
-            return (
-              <span
-                key={idx}
-                className={decoded ? "font-mono text-foreground/85" : "font-sga"}
-              >
-                {ch}
-              </span>
-            );
-          })}
+          <span className="font-sga absolute left-1/2 top-0 -translate-x-1/2 -translate-y-1/2 bg-surface/95 px-1.5 text-[7px] tracking-[0.28em] text-muted/70">
+            LEYLINE
+          </span>
         </div>
 
-        <h3 className="line-clamp-1 font-ley-display text-[19px] font-semibold leading-tight text-foreground transition-colors group-hover:text-accent-text">
-          {title}
-        </h3>
-
-        <p className="line-clamp-2 min-h-[2.5em] font-ley-display text-[14px] font-medium not-italic leading-snug text-muted">
-          {description}
-        </p>
-      </div>
-
-      {/* Formula Footer or Addon Tether */}
-      <div className="relative z-10 border-t border-rule/75 pt-1.5 text-center">
-        {meta.role === "addon" && meta.parentName ? (
-          <div
-            data-tooltip={`Addon tethered to ${meta.parentName} · ${meta.formulaFull}`}
-            className="flex items-center justify-center gap-1.5 font-mono text-[10px] text-accent-text"
+        {/* Perimeter Port Overflow Badges */}
+        {inOverflow > 0 ? (
+          <span
+            data-tooltip={`Requires (${meta.dependencyCount}): ${meta.dependsOnNames.join(", ")}`}
+            className="absolute left-2 top-[41%] z-20 rounded bg-surface/90 px-1 font-mono text-[9px] text-accent-text"
           >
-            <span aria-hidden="true" className="h-px flex-1 bg-accent/55" />
-            <span className="max-w-[78%] truncate">↳ {meta.parentName}</span>
-            <span aria-hidden="true" className="h-px flex-1 bg-accent/55" />
+            +{inOverflow}
+          </span>
+        ) : null}
+        {outOverflow > 0 ? (
+          <span
+            data-tooltip={`Linked tomes (${meta.dependentCount}): ${meta.dependentNames.slice(0, 8).join(", ")}`}
+            className="absolute right-2 top-[41%] z-20 rounded bg-surface/90 px-1 font-mono text-[9px] text-mode-secondary-text"
+          >
+            +{outOverflow}
+          </span>
+        ) : null}
+
+        {/* Header Strip: Roman Numeral + School Chip + Optional Client Icon */}
+        <div className="relative z-10 flex items-center justify-between gap-2 pt-0.5">
+          <div className="flex min-w-0 items-center gap-1.5">
+            <span
+              data-tooltip={meta.romanTooltip}
+              className="font-ley-display text-[13px] font-semibold tracking-wide text-accent-text"
+            >
+              {meta.romanNumeral}
+            </span>
+            <span
+              style={{ color: schoolColor }}
+              className="rounded-full border border-rule/80 bg-background/80 px-2 py-0.5 font-mono text-[10px] font-medium"
+            >
+              {meta.school}
+            </span>
+            {isClient ? (
+              <span
+                data-tooltip="Client-only mod"
+                aria-label="Client-only mod"
+                className="inline-flex items-center rounded-full border border-antwerp/40 bg-antwerp-soft px-1.5 py-0.5 text-antwerp"
+              >
+                <Monitor className="h-3 w-3" aria-hidden="true" />
+              </span>
+            ) : null}
           </div>
-        ) : (
-          <p
-            data-tooltip={meta.formulaFull}
-            className="truncate font-mono text-[10px] text-muted"
+
+          <span className="font-mono text-[9px] uppercase tracking-widest text-muted/80">
+            {meta.role}
+          </span>
+        </div>
+
+        {/* Carved Runestone Conduit v2 + 1.5x Faceted School Crystal */}
+        <div
+          style={{
+            transform: clicking && !reducedMotion ? "scale(1.04)" : "scale(1)",
+            transition: reducedMotion ? "none" : "transform 115ms var(--ease-mode)",
+          }}
+          className="relative z-10 -mx-1"
+        >
+          <RunestoneConduitSvg
+            seed={meta.seed}
+            school={meta.school}
+            role={meta.role}
+            dependencyCount={meta.dependencyCount}
+            dependentCount={meta.dependentCount}
+            active={active}
+            reducedMotion={reducedMotion}
+            crystalSize={94}
+            crystalRef={crystalRef}
+            className="h-[152px] w-full"
+            iconSlot={
+              <ModIcon
+                name={mod.name}
+                iconUrl={mod.iconUrl}
+                category={mod.category}
+                size={44}
+                decorative
+                className="rounded-[6px] object-contain"
+                textClassName="text-sm"
+              />
+            }
+          />
+        </div>
+
+        {/* Incantation Band (SGA -> Latin decode on hover) + Readable Title + Upright Serif Description */}
+        <div className="relative z-10 space-y-1 text-center">
+          <div
+            aria-hidden="true"
+            className="h-4 overflow-hidden truncate text-[10px] tracking-[0.18em] text-accent-text/80"
           >
-            {meta.formulaShort}
+            {incantationChars.map((ch, idx) => {
+              const decoded = reducedMotion || idx < decodedCount;
+              return (
+                <span
+                  key={idx}
+                  className={decoded ? "font-mono text-foreground/85" : "font-sga"}
+                >
+                  {ch}
+                </span>
+              );
+            })}
+          </div>
+
+          <h3 className="line-clamp-1 font-ley-display text-[19px] font-semibold leading-tight text-foreground transition-colors group-hover:text-accent-text">
+            {title}
+          </h3>
+
+          <p className="line-clamp-2 min-h-[2.5em] font-ley-display text-[14px] font-medium not-italic leading-snug text-muted">
+            {description}
           </p>
-        )}
+        </div>
+
+        {/* Bottom Row: Clean Formula Footer / Addon Tether + 1-5 Glass Mana Vials */}
+        <div className="relative z-10 flex items-center justify-between gap-2 border-t border-rule/75 pt-1.5">
+          {meta.role === "addon" && meta.parentName ? (
+            <div
+              data-tooltip={`Addon tethered to ${meta.parentName} · ${meta.formulaFull}`}
+              className="flex min-w-0 flex-1 items-center gap-1.5 font-mono text-[10px] text-accent-text"
+            >
+              <span className="truncate">↳ {meta.parentName}</span>
+            </div>
+          ) : (
+            <p
+              data-tooltip={meta.formulaFull}
+              className="min-w-0 flex-1 truncate font-mono text-[10px] text-muted"
+            >
+              {meta.formulaShort}
+            </p>
+          )}
+
+          <ManaVialsSvg
+            school={meta.school}
+            dependentCount={meta.dependentCount}
+            active={active || reducedMotion}
+          />
+        </div>
       </div>
     </article>
   );

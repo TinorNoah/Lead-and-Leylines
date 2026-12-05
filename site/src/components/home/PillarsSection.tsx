@@ -51,7 +51,8 @@ function LeylineChapterSigil({ pillar, mods }: { pillar: PackPillar; mods: Enric
           dependentCount={Math.max(4, mods.length * 3)}
           active
           reducedMotion
-          className="h-28 w-full"
+          crystalSize={68}
+          className="h-32 w-full"
           iconSlot={
             <span className="font-ley-display text-lg font-semibold text-accent-text">
               {pillar.indexLeyline}
