@@ -29,7 +29,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from envfile import load_env_file
-from pack_artifacts import build_server_mods_zip, export_client_artifacts
+from pack_artifacts import build_server_mods_parts, export_client_artifacts
 from publish_stores import (
     create_github_release,
     dispatch_store_publish,
@@ -348,6 +348,7 @@ def main() -> None:
         return
     url = ""
     paths: dict[str, Path] | None = None
+    server_parts: list[Path] = []
     if gh_token:
         paths = export_client_artifacts(pack)
         zip_path = paths["client_zip"]
@@ -355,7 +356,7 @@ def main() -> None:
         if not zip_path.is_file() or not mrpack_path.is_file():
             raise SystemExit("packwiz export did not produce zip and mrpack")
         print(f"exporting server mods zip -> {paths['server_zip'].name}")
-        build_server_mods_zip(pack, paths["server_zip"])
+        server_parts = build_server_mods_parts(pack, paths["server_zip"])
         if git_output(["status", "--porcelain"]):
             raise SystemExit("packwiz export dirtied the tree; commit the refresh and rerun")
         run(["git", "push", "origin", "HEAD"])
@@ -379,13 +380,14 @@ def main() -> None:
         upload_github_asset(
             owner=owner, repo=repo, release_id=release_id, path=mrpack_path, token=gh_token
         )
-        upload_github_asset(
-            owner=owner,
-            repo=repo,
-            release_id=release_id,
-            path=paths["server_zip"],
-            token=gh_token,
-        )
+        for part in server_parts:
+            upload_github_asset(
+                owner=owner,
+                repo=repo,
+                release_id=release_id,
+                path=part,
+                token=gh_token,
+            )
         print(f"github release {url}")
     if not args.skip_server:
         deploy_server()

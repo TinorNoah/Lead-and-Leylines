@@ -4536,7 +4536,7 @@ metafile = true
 
 [[files]]
 file = "mods/ambientsounds.pw.toml"
-hash = "85bcba09006f69d4773850fce25726435e1aa429f2d495931f4364624db2d808"
+hash = "99f0f59dde17be1b469b4953651ad59f32f241a276bcdc5738bba2fe676c96f4"
 metafile = true
 
 [[files]]
@@ -5436,7 +5436,7 @@ metafile = true
 
 [[files]]
 file = "mods/creativecore.pw.toml"
-hash = "1284134a268c1d328ad7f0e7e49302c8d45f4bdf93830312a5a9463b19310108"
+hash = "5e76c1f9276187f5b547cbfd55a08f19d7ec426fc8223a1609e774bec06f5a99"
 metafile = true
 
 [[files]]

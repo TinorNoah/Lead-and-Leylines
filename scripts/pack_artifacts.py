@@ -27,6 +27,8 @@ GLOBAL_PACKS_DIR = PACK_DIR / "global_packs"
 KUBEJS_DIR = PACK_DIR / "kubejs"
 # Instance folders that are not mods/: Point Blank zips, TaCZ gun-pack jars.
 SIDED_FOLDERS = ("pointblank", "tacz")
+MRPACK_EXTERNAL_FOLDERS = ("mods", "resourcepacks", "shaderpacks", "tacz", "pointblank")
+MAX_GITHUB_SERVER_ZIP_BYTES = 1_800_000_000
 DIST_DIR = ROOT / "dist"
 LOCAL_MOD_CACHE = ROOT / ".cache" / "mod-files"
 USER_AGENT = "LeadAndLeylines-deploy/1.0 (packwiz local share)"
@@ -131,6 +133,109 @@ def _demo_embed_pack_icon() -> None:
                 assert saved.read(path) == b"png-bytes"
 
 
+def _curseforge_override_index_entries() -> dict[str, dict[str, object]]:
+    """Map mrpack ``overrides/<folder>/<filename>`` paths to CurseForge CDN index entries."""
+    mapping: dict[str, dict[str, object]] = {}
+    for folder in MRPACK_EXTERNAL_FOLDERS:
+        directory = PACK_DIR / folder
+        if not directory.is_dir():
+            continue
+        for meta_path in sorted(directory.glob("*.pw.toml")):
+            data = tomllib.loads(meta_path.read_text(encoding="utf-8"))
+            download = data.get("download") or {}
+            if download.get("mode") != "metadata:curseforge":
+                continue
+            cf = (data.get("update") or {}).get("curseforge") or {}
+            file_id = cf.get("file-id")
+            filename = str(data.get("filename") or "")
+            if not file_id or not filename:
+                continue
+            fid = int(file_id)
+            side = str(data.get("side") or "both").lower()
+            hash_format = str(download.get("hash-format") or "").lower().replace("-", "")
+            expected_sha1 = str(download.get("hash") or "").lower() if hash_format == "sha1" else ""
+            override_path = f"overrides/{folder}/{filename}"
+            mapping[override_path] = {
+                "path": f"{folder}/{filename}",
+                "url": (
+                    "https://mediafilez.forgecdn.net/files/"
+                    f"{fid // 1000}/{fid % 1000}/{urllib.parse.quote(filename)}"
+                ),
+                "expected_sha1": expected_sha1,
+                "env": {
+                    "client": "required" if side in {"client", "both"} else "unsupported",
+                    "server": "required" if side in {"server", "both"} else "unsupported",
+                },
+            }
+    return mapping
+
+
+def externalize_curseforge_mrpack_overrides(
+    mrpack: Path,
+    entries_by_override: dict[str, dict[str, object]] | None = None,
+) -> int:
+    """Move metadata:curseforge jars out of mrpack overrides/ into modrinth.index.json."""
+    mapping = (
+        entries_by_override
+        if entries_by_override is not None
+        else _curseforge_override_index_entries()
+    )
+    if not mapping:
+        return 0
+    with zipfile.ZipFile(mrpack) as archive:
+        index = json.loads(archive.read("modrinth.index.json"))
+        existing_paths = {entry.get("path") for entry in index.get("files", [])}
+        to_externalize: list[tuple[str, dict[str, object]]] = []
+        for info in archive.infolist():
+            name = info.filename.replace("\\", "/")
+            spec = mapping.get(name)
+            if spec and spec["path"] not in existing_paths:
+                to_externalize.append((name, spec))
+        if not to_externalize:
+            return 0
+        moved = 0
+        saved_bytes = 0
+        moved_overrides: set[str] = set()
+        for override_name, spec in to_externalize:
+            data = archive.read(override_name)
+            sha1 = hashlib.sha1(data).hexdigest()
+            expected_sha1 = str(spec.get("expected_sha1") or "")
+            if expected_sha1 and sha1 != expected_sha1:
+                print(
+                    f"warning: keeping {override_name} in overrides (sha1 mismatch: {sha1} != {expected_sha1})"
+                )
+                continue
+            sha512 = hashlib.sha512(data).hexdigest()
+            index.setdefault("files", []).append(
+                {
+                    "path": spec["path"],
+                    "hashes": {"sha1": sha1, "sha512": sha512},
+                    "env": spec["env"],
+                    "downloads": [spec["url"]],
+                    "fileSize": len(data),
+                }
+            )
+            moved_overrides.add(override_name)
+            moved += 1
+            saved_bytes += len(data)
+        if not moved:
+            return 0
+        rewritten = mrpack.with_suffix(".mrpack.tmp")
+        with zipfile.ZipFile(rewritten, "w", compression=zipfile.ZIP_DEFLATED) as out:
+            for item in archive.infolist():
+                norm = item.filename.replace("\\", "/")
+                if norm == "modrinth.index.json" or norm in moved_overrides:
+                    continue
+                out.writestr(item, archive.read(item.filename))
+            out.writestr("modrinth.index.json", json.dumps(index, indent=2))
+    rewritten.replace(mrpack)
+    print(
+        f"externalized {moved} CurseForge entries into modrinth.index.json "
+        f"({saved_bytes / (1024 * 1024):.1f} MiB removed from mrpack overrides)"
+    )
+    return moved
+
+
 def bundle_unresolvable_mods(mrpack: Path) -> list[str]:
     """Move CurseForge-only mods from the mrpack index into overrides/mods/.
 
@@ -196,6 +301,7 @@ def export_client_artifacts(pack: dict[str, str]) -> dict[str, Path]:
         "-o",
         str(paths["mrpack"]),
     )
+    externalize_curseforge_mrpack_overrides(paths["mrpack"])
     bundle_unresolvable_mods(paths["mrpack"])
     icon = PACK_DIR / "icon.png"
     if icon.is_file():
@@ -381,10 +487,46 @@ def _copy_or_download(cache: ModFileCache, meta: dict[str, str], dest: Path) -> 
     return True
 
 
-def build_server_mods_zip(pack: dict[str, str], dest: Path) -> Path:
-    work = DIST_DIR / "_server-build"
-    if work.exists():
-        shutil.rmtree(work)
+def _part_path(dest: Path, index: int) -> Path:
+    if index <= 1:
+        return dest
+    return dest.with_name(f"{dest.stem}-part{index}{dest.suffix}")
+
+
+def _write_zip_parts(
+    work: Path, dest: Path, max_part_bytes: int | None = None
+) -> list[Path]:
+    dest.parent.mkdir(parents=True, exist_ok=True)
+    if dest.exists():
+        dest.unlink()
+    for stale in dest.parent.glob(f"{dest.stem}-part*{dest.suffix}"):
+        stale.unlink()
+
+    files = sorted(
+        (p for p in work.rglob("*") if p.is_file()),
+        key=lambda p: p.relative_to(work).as_posix(),
+    )
+    buckets: list[list[Path]] = [[]]
+    current_bytes = 0
+    for file_path in files:
+        size = file_path.stat().st_size
+        if max_part_bytes and buckets[-1] and current_bytes + size > max_part_bytes:
+            buckets.append([])
+            current_bytes = 0
+        buckets[-1].append(file_path)
+        current_bytes += size
+
+    written: list[Path] = []
+    for index, bucket in enumerate(buckets, start=1):
+        part = _part_path(dest, index)
+        with zipfile.ZipFile(part, "w", compression=zipfile.ZIP_DEFLATED) as archive:
+            for file_path in bucket:
+                archive.write(file_path, file_path.relative_to(work).as_posix())
+        written.append(part)
+    return written
+
+
+def _assemble_server_tree(pack: dict[str, str], work: Path) -> tuple[int, int, int, int]:
     mods_out = work / "mods"
     mods_out.mkdir(parents=True)
 
@@ -447,20 +589,32 @@ def build_server_mods_zip(pack: dict[str, str], dest: Path) -> Path:
     if included == 0:
         print("  no server/both mods; writing an empty server-mods zip")
 
-    dest.parent.mkdir(parents=True, exist_ok=True)
-    if dest.exists():
-        dest.unlink()
-    with zipfile.ZipFile(dest, "w", compression=zipfile.ZIP_DEFLATED) as archive:
-        for file_path in work.rglob("*"):
-            if file_path.is_file():
-                archive.write(file_path, file_path.relative_to(work).as_posix())
+    return included, extra, skipped_client, downloaded
+
+
+def build_server_mods_parts(
+    pack: dict[str, str],
+    dest: Path,
+    *,
+    max_part_bytes: int | None = MAX_GITHUB_SERVER_ZIP_BYTES,
+) -> list[Path]:
+    work = DIST_DIR / "_server-build"
+    if work.exists():
+        shutil.rmtree(work)
+    included, extra, skipped_client, downloaded = _assemble_server_tree(pack, work)
+    parts = _write_zip_parts(work, dest, max_part_bytes=max_part_bytes)
     shutil.rmtree(work)
+    part_label = f" in {len(parts)} parts" if len(parts) > 1 else ""
     print(
-        f"server mods zip {dest.name} ({included} jars, {extra} pack files, "
+        f"server mods zip {dest.name}{part_label} ({included} jars, {extra} pack files, "
         f"skipped {skipped_client} client-only, "
         f"{included + extra - downloaded} cached, {downloaded} downloaded)"
     )
-    return dest
+    return parts
+
+
+def build_server_mods_zip(pack: dict[str, str], dest: Path) -> Path:
+    return build_server_mods_parts(pack, dest, max_part_bytes=None)[0]
 
 
 def atlauncher_instructions(paths: dict[str, Path]) -> str:
@@ -486,5 +640,48 @@ def build_all() -> tuple[dict[str, str], dict[str, Path]]:
     return pack, paths
 
 
+def _demo_externalize_and_split() -> None:
+    with tempfile.TemporaryDirectory() as tmp:
+        root = Path(tmp)
+        mrpack = root / "pack.mrpack"
+        jar_bytes = b"dummy-jar-bytes"
+        jar_sha1 = hashlib.sha1(jar_bytes).hexdigest()
+        with zipfile.ZipFile(mrpack, "w") as out:
+            out.writestr("modrinth.index.json", json.dumps({"files": []}))
+            out.writestr("overrides/mods/test.jar", jar_bytes)
+            out.writestr("overrides/config/keep.toml", "k = 1\n")
+        moved = externalize_curseforge_mrpack_overrides(
+            mrpack,
+            {
+                "overrides/mods/test.jar": {
+                    "path": "mods/test.jar",
+                    "url": "https://mediafilez.forgecdn.net/files/1234/567/test.jar",
+                    "expected_sha1": jar_sha1,
+                    "env": {"client": "required", "server": "required"},
+                }
+            },
+        )
+        assert moved == 1
+        with zipfile.ZipFile(mrpack) as saved:
+            names = set(saved.namelist())
+            assert "overrides/mods/test.jar" not in names
+            assert "overrides/config/keep.toml" in names
+            idx = json.loads(saved.read("modrinth.index.json"))
+            assert len(idx["files"]) == 1
+            assert idx["files"][0]["path"] == "mods/test.jar"
+            assert idx["files"][0]["hashes"]["sha1"] == jar_sha1
+
+        work = root / "work"
+        (work / "mods").mkdir(parents=True)
+        (work / "mods" / "a.jar").write_bytes(b"a" * 600)
+        (work / "mods" / "b.jar").write_bytes(b"b" * 600)
+        parts = _write_zip_parts(work, root / "server-mods.zip", max_part_bytes=800)
+        assert [p.name for p in parts] == ["server-mods.zip", "server-mods-part2.zip"]
+        assert len(_write_zip_parts(work, root / "server-mods.zip", max_part_bytes=None)) == 1
+        assert not (root / "server-mods-part2.zip").exists()
+
+
 if __name__ == "__main__":
     _demo_embed_pack_icon()
+    _demo_externalize_and_split()
+    print("pack_artifacts self-check passed")
