@@ -1,10 +1,14 @@
 "use client";
 
 import { useWindowVirtualizer } from "@tanstack/react-virtual";
-import { useLayoutEffect, useMemo, useRef, useState } from "react";
+import { useEffect, useLayoutEffect, useMemo, useRef, useState } from "react";
 
+import type { HoverTriggerKind } from "@/components/cards/types";
 import { EnchantedText } from "@/components/EnchantedText";
 import { ModCard, type CardDensity } from "@/components/ModCard";
+import { loadAnime } from "@/lib/anime";
+import { buildModCardMetaMap, type ModCardMeta } from "@/lib/modMeta";
+import { useModePreference, useReducedMotionPreference, type DualityMode } from "@/lib/preferences";
 import type { CategorySummary, EnrichedMod } from "@/lib/types";
 
 export type GroupedSection = {
@@ -25,14 +29,16 @@ type Props = {
   density: CardDensity;
   mods: EnrichedMod[];
   grouped: GroupedSection[];
+  cardMetaMap?: Map<string, ModCardMeta>;
+  modeOverride?: DualityMode;
   selectedFile?: string;
-  tiltEnabled: boolean;
+  tiltEnabled?: boolean;
   validCategorySlugs: Set<string>;
   scrollAnchorRef?: React.MutableRefObject<DensityScrollAnchor | null>;
   onOpen: (mod: EnrichedMod, originRect?: DOMRect | null, triggerEl?: HTMLElement | null) => void;
   onTagClick: (tag: string) => void;
   onSelectCategory: (slug: string) => void;
-  onHoverStart: (mod: EnrichedMod, el: HTMLElement | null) => void;
+  onHoverStart: (mod: EnrichedMod, el: HTMLElement | null, kind?: HoverTriggerKind) => void;
   onHoverEnd: () => void;
 };
 
@@ -41,12 +47,28 @@ type VirtualRowItem =
   | { kind: "group-header"; key: string; name: string; count: number }
   | { kind: "card-row"; key: string; items: EnrichedMod[] };
 
-const CARD_ROW_ESTIMATE_COMFORTABLE = 204;
-const CARD_ROW_ESTIMATE_COMPACT = 124;
+function packUniformRows(
+  mods: EnrichedMod[],
+  cols: number,
+  density: CardDensity,
+  keyPrefix: string,
+): VirtualRowItem[] {
+  const out: VirtualRowItem[] = [];
+  for (let i = 0; i < mods.length; i += cols) {
+    const slice = mods.slice(i, i + cols);
+    out.push({
+      kind: "card-row",
+      key: `${keyPrefix}-${slice[0]?.file ?? i}-${cols}-${density}`,
+      items: slice,
+    });
+  }
+  return out;
+}
 
 function getColsForWidth(width: number): number {
-  if (width >= 1280) return 3;
-  if (width >= 640) return 2;
+  if (width >= 1440) return 4;
+  if (width >= 900) return 3;
+  if (width >= 600) return 2;
   return 1;
 }
 
@@ -82,8 +104,9 @@ export function VirtualizedModGrid({
   density,
   mods,
   grouped,
+  cardMetaMap,
+  modeOverride,
   selectedFile,
-  tiltEnabled,
   validCategorySlugs,
   scrollAnchorRef,
   onOpen,
@@ -93,8 +116,18 @@ export function VirtualizedModGrid({
   onHoverEnd,
 }: Props) {
   const listRef = useRef<HTMLDivElement>(null);
+  const prevFilterSigRef = useRef<string | null>(null);
   const [cols, setCols] = useState<number>(3);
   const [scrollMargin, setScrollMargin] = useState<number>(0);
+  const [siteMode] = useModePreference();
+  const [, , reducedMotion] = useReducedMotionPreference();
+  const activeMode = modeOverride ?? siteMode;
+
+  const fallbackMetaMap = useMemo(
+    () => (cardMetaMap ? null : buildModCardMetaMap(mods)),
+    [cardMetaMap, mods],
+  );
+  const resolvedMetaMap = cardMetaMap ?? fallbackMetaMap!;
 
   useLayoutEffect(() => {
     const el = listRef.current;
@@ -114,16 +147,7 @@ export function VirtualizedModGrid({
 
   const rows: VirtualRowItem[] = useMemo(() => {
     if (view === "cards") {
-      const out: VirtualRowItem[] = [];
-      for (let i = 0; i < mods.length; i += cols) {
-        const slice = mods.slice(i, i + cols);
-        out.push({
-          kind: "card-row",
-          key: `cards-${slice[0]?.file ?? i}-${cols}`,
-          items: slice,
-        });
-      }
-      return out;
+      return packUniformRows(mods, cols, density, "cards");
     }
 
     const out: VirtualRowItem[] = [];
@@ -140,21 +164,27 @@ export function VirtualizedModGrid({
           name: group.name,
           count: group.mods.length,
         });
-        for (let i = 0; i < group.mods.length; i += cols) {
-          const slice = group.mods.slice(i, i + cols);
-          out.push({
-            kind: "card-row",
-            key: `grp-row-${section.category.slug}-${group.name}-${slice[0]?.file ?? i}-${cols}`,
-            items: slice,
-          });
-        }
+        out.push(
+          ...packUniformRows(
+            group.mods,
+            cols,
+            density,
+            `grp-row-${section.category.slug}-${group.name}`,
+          ),
+        );
       }
     }
     return out;
-  }, [view, mods, grouped, cols]);
+  }, [view, mods, grouped, cols, density]);
 
   const cardRowEstimate =
-    density === "compact" ? CARD_ROW_ESTIMATE_COMPACT : CARD_ROW_ESTIMATE_COMFORTABLE;
+    density === "compact"
+      ? activeMode === "leyline"
+        ? 124
+        : 186
+      : activeMode === "leyline"
+        ? 382
+        : 224;
 
   const virtualizer = useWindowVirtualizer({
     count: rows.length,
@@ -197,6 +227,35 @@ export function VirtualizedModGrid({
     });
     return () => cancelAnimationFrame(raf);
   }, [density, rows, scrollAnchorRef, virtualizer]);
+
+  const filterSig = `${view}:${density}:${mods.length}:${mods[0]?.file ?? ""}:${mods[mods.length - 1]?.file ?? ""}`;
+
+  useEffect(() => {
+    const prevSig = prevFilterSigRef.current;
+    prevFilterSigRef.current = filterSig;
+    if (prevSig === null || prevSig === filterSig || reducedMotion || mods.length === 0) return;
+    const container = listRef.current;
+    if (!container) return;
+    const targets = Array.from(container.querySelectorAll<HTMLElement>("[data-mod-file]")).slice(0, 12);
+    if (targets.length === 0) return;
+
+    let cancelled = false;
+    let activeAnim: { pause: () => void } | null = null;
+    void loadAnime().then(({ animate, stagger }) => {
+      if (cancelled || !container.isConnected) return;
+      activeAnim = animate(targets, {
+        opacity: [0.55, 1],
+        translateY: [10, 0],
+        duration: 210,
+        delay: stagger(12, { from: "center" }),
+        ease: "outQuad",
+      });
+    });
+    return () => {
+      cancelled = true;
+      activeAnim?.pause();
+    };
+  }, [filterSig, mods.length, reducedMotion]);
 
   const virtualItems = virtualizer.getVirtualItems();
 
@@ -241,14 +300,15 @@ export function VirtualizedModGrid({
                   <span className="font-mono text-xs text-muted">{row.count}</span>
                 </div>
               ) : (
-                <div className="grid grid-cols-[minmax(0,1fr)] gap-3 pb-3 sm:grid-cols-2 xl:grid-cols-3">
+                <div className="grid grid-cols-1 gap-4 pb-4 min-[600px]:grid-cols-2 min-[900px]:grid-cols-3 min-[1440px]:grid-cols-4">
                   {row.items.map((mod) => (
                     <ModCard
                       key={mod.file}
                       mod={mod}
+                      meta={resolvedMetaMap.get(mod.file)}
+                      modeOverride={modeOverride}
                       density={density}
                       selected={selectedFile === mod.file}
-                      tiltEnabled={tiltEnabled}
                       onOpen={onOpen}
                       onTagClick={onTagClick}
                       onHoverStart={onHoverStart}

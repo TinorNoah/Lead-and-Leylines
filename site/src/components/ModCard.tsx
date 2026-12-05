@@ -1,219 +1,71 @@
 "use client";
 
-import { memo, useCallback, useEffect, useRef } from "react";
+import dynamic from "next/dynamic";
+import { memo, useMemo } from "react";
 
-import { ModIcon } from "@/components/ModIcon";
-import { Badge } from "@/components/ui/badge";
-import { displayName, sideLabel } from "@/lib/format";
+import type { CardProps, HoverTriggerKind } from "@/components/cards/types";
+export { prefetchCardModule } from "@/lib/cardPrefetch";
+import { buildModCardMetaMap, type ModCardMeta } from "@/lib/modMeta";
+import { useModePreference, type DualityMode } from "@/lib/preferences";
 import type { EnrichedMod } from "@/lib/types";
-import { cn } from "@/lib/utils";
+
+const MachineModuleCard = dynamic<CardProps>(() =>
+  import("@/components/cards/MachineModuleCard").then((m) => m.MachineModuleCard),
+);
+
+const RunestoneConduitCard = dynamic<CardProps>(() =>
+  import("@/components/cards/RunestoneConduitCard").then((m) => m.RunestoneConduitCard),
+);
 
 export type CardDensity = "comfortable" | "compact";
 
 type Props = {
   mod: EnrichedMod;
+  meta?: ModCardMeta;
+  modeOverride?: DualityMode;
   selected?: boolean;
-  tiltEnabled?: boolean;
   density?: CardDensity;
+  replaySignal?: number;
   onOpen: (mod: EnrichedMod, originRect?: DOMRect | null, triggerEl?: HTMLElement | null) => void;
   onTagClick?: (tag: string) => void;
-  onHoverStart?: (mod: EnrichedMod, el: HTMLElement | null) => void;
+  onHoverStart?: (mod: EnrichedMod, el: HTMLElement | null, kind?: HoverTriggerKind) => void;
   onHoverEnd?: () => void;
-};
-
-const SIDE_RAIL: Record<string, string> = {
-  both: "border-l-[3px] border-l-cossack",
-  client: "border-l-[3px] border-l-antwerp",
-  server: "border-l-[3px] border-l-ocher",
-};
-
-const SIDE_BADGE_VARIANT: Record<string, "cossack" | "antwerp" | "ocher"> = {
-  both: "cossack",
-  client: "antwerp",
-  server: "ocher",
 };
 
 export const ModCard = memo(function ModCard({
   mod,
-  selected,
-  tiltEnabled = true,
+  meta,
+  modeOverride,
+  selected = false,
   density = "comfortable",
+  replaySignal = 0,
   onOpen,
   onTagClick,
   onHoverStart,
   onHoverEnd,
 }: Props) {
-  const cardRef = useRef<HTMLElement>(null);
-  const rafRef = useRef<number | null>(null);
+  const [siteMode] = useModePreference();
+  const mode = modeOverride ?? siteMode;
 
-  const compact = density === "compact";
-  const rail = SIDE_RAIL[mod.side] ?? "border-l-[3px] border-l-slate";
-  const sideVariant = SIDE_BADGE_VARIANT[mod.side] ?? "cossack";
-  const description = mod.blurb || mod.summary || "No description provided.";
-  const title = displayName(mod.name);
-
-  useEffect(() => {
-    return () => {
-      if (rafRef.current !== null) cancelAnimationFrame(rafRef.current);
-    };
-  }, []);
-
-  const handlePointerMove = useCallback(
-    (event: React.PointerEvent<HTMLElement>) => {
-      if (!tiltEnabled || event.pointerType !== "mouse" || !cardRef.current) return;
-      const el = cardRef.current;
-      const rect = el.getBoundingClientRect();
-      const px = Math.max(0, Math.min(1, (event.clientX - rect.left) / Math.max(1, rect.width)));
-      const py = Math.max(0, Math.min(1, (event.clientY - rect.top) / Math.max(1, rect.height)));
-      const rotY = (px - 0.5) * 8;
-      const rotX = (0.5 - py) * 8;
-
-      if (rafRef.current !== null) cancelAnimationFrame(rafRef.current);
-      rafRef.current = requestAnimationFrame(() => {
-        el.style.transform = `perspective(700px) rotateX(${rotX.toFixed(2)}deg) rotateY(${rotY.toFixed(2)}deg) translateY(-2px)`;
-        el.style.setProperty("--mx", `${(px * 100).toFixed(1)}%`);
-        el.style.setProperty("--my", `${(py * 100).toFixed(1)}%`);
-      });
-    },
-    [tiltEnabled],
+  const resolvedMeta = useMemo(
+    () => meta ?? buildModCardMetaMap([mod]).get(mod.file)!,
+    [meta, mod],
   );
 
-  const handlePointerLeave = useCallback(() => {
-    if (rafRef.current !== null) {
-      cancelAnimationFrame(rafRef.current);
-      rafRef.current = null;
-    }
-    if (cardRef.current) {
-      cardRef.current.style.transform = "";
-    }
-    onHoverEnd?.();
-  }, [onHoverEnd]);
+  const cardProps: CardProps = {
+    mod,
+    meta: resolvedMeta,
+    selected,
+    density,
+    replaySignal,
+    onOpen,
+    onTagClick,
+    onHoverStart,
+    onHoverEnd,
+  };
 
-  const handlePointerEnter = useCallback(
-    (event: React.PointerEvent<HTMLElement>) => {
-      if (event.pointerType === "mouse") {
-        onHoverStart?.(mod, cardRef.current);
-      }
-    },
-    [mod, onHoverStart],
-  );
-
-  const handleOpen = useCallback(() => {
-    onHoverEnd?.();
-    onOpen(mod, cardRef.current?.getBoundingClientRect() ?? null, cardRef.current);
-  }, [mod, onHoverEnd, onOpen]);
-
-  return (
-    <article
-      ref={cardRef}
-      data-mod-file={mod.file}
-      role="button"
-      tabIndex={0}
-      onClick={handleOpen}
-      onPointerEnter={handlePointerEnter}
-      onPointerMove={handlePointerMove}
-      onPointerLeave={handlePointerLeave}
-      onKeyDown={(event) => {
-        if (event.key === "Enter" || event.key === " ") {
-          event.preventDefault();
-          handleOpen();
-        }
-      }}
-      className={cn(
-        "inv-slot-card group relative flex h-full w-full min-w-0 cursor-pointer flex-col overflow-hidden rounded-sm border border-rule bg-surface text-left transition-[border-color,background-color,box-shadow,transform] duration-150 ease-out will-change-transform hover:-translate-y-0.5 hover:shadow-[0_10px_22px_rgba(0,0,0,0.22)] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent",
-        compact ? "min-h-[108px] gap-1.5 px-3 py-2.5" : "min-h-[188px] gap-3 p-4",
-        rail,
-        selected
-          ? "border-accent bg-accent-soft/45"
-          : "hover:border-accent-border hover:bg-surface-alt/50",
-      )}
-    >
-      {/* Dynamic pointer specular sheen (fine pointer hover) */}
-      <span
-        aria-hidden
-        className="pointer-events-none absolute inset-0 opacity-0 transition-opacity duration-200 group-hover:opacity-100"
-        style={{
-          background:
-            "radial-gradient(240px circle at var(--mx, 50%) var(--my, 35%), var(--accent-soft), transparent 72%)",
-        }}
-      />
-
-      {/* Corner rivets / rune ticks */}
-      <span aria-hidden className="pointer-events-none absolute right-2 top-2 h-1 w-1 rounded-full bg-rule-strong/65 group-hover:bg-accent" />
-      <span aria-hidden className="pointer-events-none absolute bottom-2 right-2 h-1 w-1 rounded-full bg-rule-strong/65 group-hover:bg-accent" />
-
-      <div className={cn("relative flex items-start", compact ? "gap-2.5" : "gap-3")}>
-        <div
-          className={cn(
-            "inv-slot-icon relative flex shrink-0 items-center justify-center overflow-hidden rounded-[3px] border border-rule-strong/70 bg-background",
-            compact ? "h-8 w-8" : "h-11 w-11",
-          )}
-        >
-          <ModIcon
-            name={mod.name}
-            iconUrl={mod.iconUrl}
-            category={mod.category}
-            size={compact ? 32 : 44}
-            textClassName="text-xs"
-          />
-        </div>
-
-        <div className="min-w-0 flex-1 pr-2">
-          <h3
-            className={cn(
-              "line-clamp-2 font-display font-medium text-foreground group-hover:text-accent-text",
-              compact ? "text-[15px] leading-tight" : "text-[17px] leading-snug",
-            )}
-          >
-            {title}
-          </h3>
-          <div
-            className={cn(
-              "flex flex-wrap items-center gap-1.5",
-              compact ? "mt-1" : "mt-1.5",
-            )}
-          >
-            <Badge variant={sideVariant} className="text-xs">
-              {sideLabel(mod.side)}
-            </Badge>
-            <Badge variant="outline" className="text-xs">
-              {mod.category_title}
-            </Badge>
-          </div>
-        </div>
-      </div>
-
-      <p
-        className={cn(
-          "relative text-muted",
-          compact ? "line-clamp-1 text-[13px] leading-snug" : "line-clamp-2 text-[15px] leading-relaxed",
-        )}
-      >
-        {description}
-      </p>
-
-      {mod.manual_tags.length > 0 ? (
-        <div
-          className={cn(
-            "relative mt-auto flex gap-1.5",
-            compact ? "flex-nowrap overflow-hidden pt-0.5" : "flex-wrap pt-1",
-          )}
-        >
-          {mod.manual_tags.slice(0, 3).map((tag) => (
-            <button
-              key={tag}
-              type="button"
-              onClick={(event) => {
-                event.stopPropagation();
-                onTagClick?.(tag);
-              }}
-              className="inline-flex min-h-[26px] shrink-0 items-center rounded-sm border border-rule bg-background px-2 py-0.5 font-sans text-xs font-medium text-muted transition-colors hover:border-accent-border hover:text-accent-text"
-            >
-              {tag}
-            </button>
-          ))}
-        </div>
-      ) : null}
-    </article>
-  );
+  if (mode === "leyline") {
+    return <RunestoneConduitCard {...cardProps} />;
+  }
+  return <MachineModuleCard {...cardProps} />;
 });

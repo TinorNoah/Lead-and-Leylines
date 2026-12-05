@@ -21,7 +21,9 @@ import { useEffect, useMemo, useState } from "react";
 
 import { ModIcon } from "@/components/ModIcon";
 import { Badge } from "@/components/ui/badge";
-import { displayName, sideLabel } from "@/lib/format";
+import { getModDescription } from "@/content/modDescriptions";
+import { displayName } from "@/lib/format";
+import { switchModeWithTransition } from "@/lib/modeTransition";
 import {
   useModePreference,
   useReducedMotionPreference,
@@ -51,10 +53,9 @@ type Props = {
   onTriggerEasterEgg?: (kind: "overclock" | "confluence") => void;
 };
 
-const SIDE_BADGE_VARIANT: Record<string, "cossack" | "antwerp" | "ocher"> = {
-  both: "cossack",
-  client: "antwerp",
-  server: "ocher",
+const EXCEPTION_BADGE: Record<string, { label: string; variant: "antwerp" | "ocher" }> = {
+  client: { label: "client-only", variant: "antwerp" },
+  server: { label: "server-only", variant: "ocher" },
 };
 
 export function CommandPalette({
@@ -126,7 +127,13 @@ export function CommandPalette({
         label: mode === "lead" ? "Switch to Leyline mode (arcane)" : "Switch to Lead mode (brass)",
         keywords: "mode theme lead leyline duality brass magic",
         icon: mode === "lead" ? Sparkles : Wrench,
-        run: () => setMode(mode === "lead" ? "leyline" : "lead"),
+        run: () =>
+          switchModeWithTransition(
+            mode === "lead" ? "leyline" : "lead",
+            setMode,
+            null,
+            effectiveReduced,
+          ),
       },
       {
         id: "action-theme",
@@ -305,35 +312,39 @@ export function CommandPalette({
                   heading={trimmed ? "Mods" : "Featured Mods"}
                   className="mb-2 [&_[cmdk-group-heading]]:px-2 [&_[cmdk-group-heading]]:py-1 [&_[cmdk-group-heading]]:font-mono [&_[cmdk-group-heading]]:text-xs [&_[cmdk-group-heading]]:uppercase [&_[cmdk-group-heading]]:tracking-wider [&_[cmdk-group-heading]]:text-muted"
                 >
-                  {modResults.map((mod) => (
-                    <Command.Item
-                      key={mod.file}
-                      value={`mod:${mod.file}`}
-                      onSelect={() => closeAndRun(() => onSelectMod(mod))}
-                      className="flex cursor-pointer items-center gap-3 rounded-sm px-2.5 py-2 text-left text-sm transition-colors aria-selected:bg-accent-soft aria-selected:text-foreground"
-                    >
-                      <span className="flex h-7 w-7 shrink-0 items-center justify-center overflow-hidden rounded-sm border border-rule bg-surface-alt">
-                        <ModIcon
-                          name={mod.name}
-                          iconUrl={mod.iconUrl}
-                          category={mod.category}
-                          size={28}
-                          textClassName="text-xs"
-                        />
-                      </span>
-                      <div className="min-w-0 flex-1">
-                        <div className="flex items-center gap-2">
-                          <span className="truncate font-medium text-foreground">{displayName(mod.name)}</span>
-                          <Badge variant={SIDE_BADGE_VARIANT[mod.side] ?? "cossack"}>
-                            {sideLabel(mod.side)}
-                          </Badge>
+                  {modResults.map((mod) => {
+                    const sideException = EXCEPTION_BADGE[mod.side];
+                    return (
+                      <Command.Item
+                        key={mod.file}
+                        value={`mod:${mod.file}`}
+                        onSelect={() => closeAndRun(() => onSelectMod(mod))}
+                        className="mode-control flex cursor-pointer items-center gap-3 px-2.5 py-2 text-left text-sm transition-colors aria-selected:bg-accent-soft aria-selected:text-foreground"
+                      >
+                        <span className="inv-slot-icon flex h-7 w-7 shrink-0 items-center justify-center overflow-hidden border border-rule bg-surface-alt">
+                          <ModIcon
+                            name={mod.name}
+                            iconUrl={mod.iconUrl}
+                            category={mod.category}
+                            size={28}
+                            decorative
+                            textClassName="text-xs"
+                          />
+                        </span>
+                        <div className="min-w-0 flex-1">
+                          <div className="flex items-center gap-2">
+                            <span className="truncate font-medium text-foreground">{displayName(mod.name)}</span>
+                            {sideException ? (
+                              <Badge variant={sideException.variant}>{sideException.label}</Badge>
+                            ) : null}
+                          </div>
+                          <p className="truncate text-xs text-muted">
+                            {mod.category_title} — {getModDescription(mod)}
+                          </p>
                         </div>
-                        <p className="truncate text-xs text-muted">
-                          {mod.category_title} — {mod.blurb || mod.summary || mod.filename}
-                        </p>
-                      </div>
-                    </Command.Item>
-                  ))}
+                      </Command.Item>
+                    );
+                  })}
                 </Command.Group>
               ) : null}
 

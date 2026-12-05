@@ -2,16 +2,14 @@
 
 import { useMemo, useState } from "react";
 
-import { getGraphNodeHex } from "@/lib/categoryThemes";
 import { getDependencyChain, type LeylineGraph } from "@/lib/dependencies";
 import { displayName } from "@/lib/format";
-import type { DualityMode, SiteTheme } from "@/lib/preferences";
+import { useReducedMotionPreference, type DualityMode } from "@/lib/preferences";
 import type { EnrichedMod } from "@/lib/types";
 
 type Props = {
   graph: LeylineGraph;
   mode: DualityMode;
-  siteTheme?: SiteTheme;
   onSelectMod: (mod: EnrichedMod) => void;
   onHoverMod?: (mod: EnrichedMod | null) => void;
   highlightedId?: string | null;
@@ -34,23 +32,49 @@ const SIN_Y = Math.sin(YAW);
 const COS_X = Math.cos(PITCH);
 const SIN_X = Math.sin(PITCH);
 
+function buildSchematicPath(x1: number, y1: number, x2: number, y2: number): string {
+  const mx = round2((x1 + x2) / 2);
+  return `M ${x1} ${y1} L ${mx} ${y1} L ${mx} ${y2} L ${x2} ${y2}`;
+}
+
+function buildConstellationPath(
+  x1: number,
+  y1: number,
+  x2: number,
+  y2: number,
+  index: number,
+): string {
+  const dx = x2 - x1;
+  const dy = y2 - y1;
+  const len = Math.sqrt(dx * dx + dy * dy) || 1;
+  const dir = index % 2 === 0 ? 1 : -1;
+  const bend = Math.min(34, len * 0.16) * dir;
+  const cx = round2((x1 + x2) / 2 - (dy / len) * bend);
+  const cy = round2((y1 + y2) / 2 + (dx / len) * bend);
+  return `M ${x1} ${y1} Q ${cx} ${cy} ${x2} ${y2}`;
+}
+
 export function LeylineGraph2D({
   graph,
   mode,
-  siteTheme = "dark",
   onSelectMod,
   onHoverMod,
   highlightedId = null,
 }: Props) {
   const [hoveredId, setHoveredId] = useState<string | null>(null);
+  const [, , reducedMotion] = useReducedMotionPreference();
   const activeId = hoveredId ?? highlightedId;
+  const isLead = mode === "lead";
 
   const { projectedNodes, projectedEdges, labelPositions } = useMemo(() => {
     const raw = graph.nodes.map((node) => {
-      const rx = node.x * COS_Y - node.z * SIN_Y;
-      const rz = node.x * SIN_Y + node.z * COS_Y;
-      const ry = node.y * COS_X - rz * SIN_X;
-      const depth = node.y * SIN_X + rz * COS_X;
+      const nx = mode === "leyline" ? node.constellationX : node.x;
+      const ny = mode === "leyline" ? node.constellationY : node.y;
+      const nz = mode === "leyline" ? node.constellationZ : node.z;
+      const rx = nx * COS_Y - nz * SIN_Y;
+      const rz = nx * SIN_Y + nz * COS_Y;
+      const ry = ny * COS_X - rz * SIN_X;
+      const depth = ny * SIN_X + rz * COS_X;
       return { node, rx, ry, depth };
     });
 
@@ -79,7 +103,6 @@ export function LeylineGraph2D({
         sy: round2(VIEW_H / 2 - (ry - midY) * scale),
         r: round2(Math.min(11.5, Math.max(3.0, 3.0 + Math.log1p(node.downstreamCount) * 2.3))),
       }))
-      // Painter's order: far nodes first
       .sort((a, b) => a.depth - b.depth);
 
     const byId = new Map(mapped.map((m) => [m.node.id, m]));
@@ -135,18 +158,19 @@ export function LeylineGraph2D({
     }
 
     return { projectedNodes: mapped, projectedEdges: edges, labelPositions: labels };
-  }, [graph]);
+  }, [graph, mode]);
 
   const activeChain = useMemo(
     () => (activeId ? getDependencyChain(activeId, graph, 2) : null),
     [activeId, graph],
   );
 
-  const isLight = siteTheme === "light";
-  const linkBaseColor = isLight ? "#2b2a26" : mode === "leyline" ? "#8b6ef3" : "#c99b42";
-  const highlightColor = isLight ? "#005f78" : mode === "leyline" ? "#22d3ee" : "#e2b540";
-  const accentRing = isLight ? "#2b2a26" : mode === "leyline" ? "#c4b5fd" : "#f0c65a";
-  const strokeRing = isLight ? "#f7f8f5" : "#192328";
+  // Every color is a CSS custom property so SSR and client HTML match across all themes.
+  const linkBaseColor = "var(--graph-link)";
+  const highlightColor = "var(--graph-highlight)";
+  const pulseColor = "var(--graph-pulse)";
+  const accentRing = "var(--graph-halo)";
+  const strokeRing = "var(--graph-ring)";
 
   return (
     <svg
@@ -154,22 +178,43 @@ export function LeylineGraph2D({
       preserveAspectRatio="xMidYMid meet"
       className="h-full w-full select-none"
       role="img"
-      aria-label={`Static dependency constellation of ${graph.nodes.length} mods and ${graph.edges.length} links`}
+      aria-label={`Static dependency diagram of ${graph.nodes.length} mods and ${graph.edges.length} links`}
     >
       {projectedEdges.map(({ edge, from, to, index }) => {
         const highlighted = activeChain?.edgeIndices.has(index) ?? false;
         const dimmed = Boolean(activeChain) && !highlighted;
+        const d = isLead
+          ? buildSchematicPath(from.sx, from.sy, to.sx, to.sy)
+          : buildConstellationPath(from.sx, from.sy, to.sx, to.sy, index);
         return (
-          <line
-            key={`${edge.source}-${edge.target}`}
-            x1={from.sx}
-            y1={from.sy}
-            x2={to.sx}
-            y2={to.sy}
-            stroke={highlighted ? highlightColor : linkBaseColor}
-            strokeWidth={highlighted ? 1.8 : 0.9}
-            strokeOpacity={dimmed ? 0.08 : highlighted ? 0.9 : isLight ? 0.35 : 0.28}
-          />
+          <g key={`${edge.source}-${edge.target}`}>
+            <path
+              d={d}
+              fill="none"
+              stroke={highlighted ? highlightColor : linkBaseColor}
+              strokeWidth={highlighted ? 1.85 : isLead ? 1.0 : 0.95}
+              strokeOpacity={dimmed ? 0.08 : highlighted ? 0.92 : "var(--graph-link-opacity)"}
+            />
+            {highlighted && !reducedMotion ? (
+              <path
+                d={d}
+                fill="none"
+                stroke={pulseColor}
+                strokeWidth={2.2}
+                strokeLinecap={isLead ? "square" : "round"}
+                className="graph-pulse-edge"
+              />
+            ) : !isLead && highlighted ? (
+              <path
+                d={d}
+                fill="none"
+                stroke={pulseColor}
+                strokeOpacity={0.35}
+                strokeWidth={4.5}
+                strokeLinecap="round"
+              />
+            ) : null}
+          </g>
         );
       })}
 
@@ -178,7 +223,11 @@ export function LeylineGraph2D({
         const inChain = activeChain?.nodeIds.has(node.id) ?? false;
         const dimmed = Boolean(activeChain) && !inChain;
         const isHub = node.downstreamCount >= 3 || node.degree >= 5;
-        const catHex = getGraphNodeHex(node.mod.category, mode, siteTheme);
+        const catVar = `var(--graph-cat-${node.mod.category}, var(--accent))`;
+        const radius = isHovered ? round2(r + 2) : r;
+        const fill = inChain ? highlightColor : catVar;
+        const fillOpacity = dimmed ? 0.16 : isHovered ? 1 : isHub ? 0.98 : 0.88;
+        const stroke = inChain ? strokeRing : isHub ? accentRing : strokeRing;
 
         return (
           <g
@@ -196,13 +245,46 @@ export function LeylineGraph2D({
             onClick={() => onSelectMod(node.mod)}
           >
             <circle r={round2(r + 5)} fill="transparent" />
-            <circle
-              r={isHovered ? round2(r + 2) : r}
-              fill={inChain ? highlightColor : catHex}
-              fillOpacity={dimmed ? 0.16 : isHovered ? 1 : isHub ? 0.98 : 0.88}
-              stroke={inChain ? strokeRing : isHub ? accentRing : strokeRing}
-              strokeWidth={inChain ? 1.4 : isHub ? 1.6 : 0.7}
-            />
+            {isLead ? (
+              <rect
+                x={round2(-radius * 0.92)}
+                y={round2(-radius * 0.92)}
+                width={round2(radius * 1.84)}
+                height={round2(radius * 1.84)}
+                rx={1.2}
+                transform={isHub ? "rotate(45)" : undefined}
+                fill={fill}
+                fillOpacity={fillOpacity}
+                stroke={stroke}
+                strokeWidth={inChain ? 1.4 : isHub ? 1.6 : 0.7}
+              />
+            ) : (
+              <>
+                {isHub && !dimmed ? (
+                  <>
+                    <circle
+                      r={round2(radius + 3.4 + Math.min(3, node.downstreamCount * 0.25))}
+                      fill="none"
+                      stroke={accentRing}
+                      strokeOpacity={inChain ? 0.85 : 0.48}
+                      strokeWidth={inChain ? 1.3 : 0.9}
+                    />
+                    <circle
+                      r={round2(radius + 6.8 + Math.min(4, node.downstreamCount * 0.3))}
+                      fill={pulseColor}
+                      fillOpacity={inChain ? 0.22 : 0.08}
+                    />
+                  </>
+                ) : null}
+                <circle
+                  r={radius}
+                  fill={fill}
+                  fillOpacity={fillOpacity}
+                  stroke={stroke}
+                  strokeWidth={inChain ? 1.4 : isHub ? 1.5 : 0.7}
+                />
+              </>
+            )}
           </g>
         );
       })}
@@ -224,8 +306,8 @@ export function LeylineGraph2D({
             stroke={strokeRing}
             strokeWidth={3.2}
             strokeLinejoin="round"
-            className="pointer-events-none fill-foreground font-mono text-xs font-medium"
-            opacity={activeChain ? 1 : 0.9}
+            className={cnLabelClass(isLead)}
+            opacity={activeChain ? 1 : 0.92}
           >
             {label.text}
           </text>
@@ -233,4 +315,10 @@ export function LeylineGraph2D({
       })}
     </svg>
   );
+}
+
+function cnLabelClass(isLead: boolean): string {
+  return isLead
+    ? "pointer-events-none fill-foreground font-mono text-xs font-medium uppercase"
+    : "pointer-events-none fill-foreground font-display text-[13px] font-semibold italic";
 }

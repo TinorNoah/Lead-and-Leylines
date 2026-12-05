@@ -1,3 +1,4 @@
+import precomputedLayout from "@/data/graph-layout.json";
 import type { EnrichedMod } from "@/lib/types";
 
 export type DependencyEdgeKind = "library" | "addon" | "compat" | "ecosystem";
@@ -14,6 +15,9 @@ export type GraphNode = {
   x: number;
   y: number;
   z: number;
+  constellationX: number;
+  constellationY: number;
+  constellationZ: number;
   degree: number;
   downstreamCount: number;
 };
@@ -233,7 +237,63 @@ export function parseDependencyEdges(mods: EnrichedMod[]): DependencyEdge[] {
   return edges;
 }
 
-export function computeLeylineGraph(mods: EnrichedMod[]): LeylineGraph {
+export function computeLeylineGraph(
+  mods: EnrichedMod[],
+  options?: { forceRecompute?: boolean },
+): LeylineGraph {
+  const layout = precomputedLayout as unknown as {
+    boundingRadius: number;
+    topHubIds: string[];
+    edges: Array<[string, string, DependencyEdgeKind]>;
+    coords: Record<string, [number, number, number, number, number, number, number, number]>;
+  };
+
+  if (
+    !options?.forceRecompute &&
+    mods.length > 100 &&
+    mods.length === Object.keys(layout.coords).length &&
+    mods.every((m) => Boolean(layout.coords[m.file]))
+  ) {
+    const nodeIndexById = new Map<string, number>();
+    const upstream = new Map<string, string[]>();
+    const downstream = new Map<string, string[]>();
+
+    const nodes: GraphNode[] = mods.map((mod, i) => {
+      nodeIndexById.set(mod.file, i);
+      const [x, y, z, cx, cy, cz, degree, downstreamCount] = layout.coords[mod.file]!;
+      return {
+        id: mod.file,
+        mod,
+        x,
+        y,
+        z,
+        constellationX: cx,
+        constellationY: cy,
+        constellationZ: cz,
+        degree,
+        downstreamCount,
+      };
+    });
+
+    const edges: DependencyEdge[] = layout.edges.map(([source, target, kind]) => {
+      if (!upstream.has(source)) upstream.set(source, []);
+      upstream.get(source)!.push(target);
+      if (!downstream.has(target)) downstream.set(target, []);
+      downstream.get(target)!.push(source);
+      return { source, target, kind };
+    });
+
+    return {
+      nodes,
+      edges,
+      nodeIndexById,
+      upstream,
+      downstream,
+      topHubIds: layout.topHubIds,
+      boundingRadius: layout.boundingRadius,
+    };
+  }
+
   const edges = parseDependencyEdges(mods);
   const nodeIndexById = new Map<string, number>();
   const upstream = new Map<string, string[]>();
@@ -409,15 +469,32 @@ export function computeLeylineGraph(mods: EnrichedMod[]): LeylineGraph {
   }
   const boundingRadius = Math.sqrt(maxR2) + 0.45;
 
-  const nodes: GraphNode[] = mods.map((mod, i) => ({
-    id: mod.file,
-    mod,
-    x: px[i]!,
-    y: py[i]!,
-    z: pz[i]!,
-    degree: degrees[i]!,
-    downstreamCount: downstream.get(mod.file)?.length ?? 0,
-  }));
+  const catIndexMap = new Map(uniqueCategories.map((c, idx) => [c, idx]));
+
+  const nodes: GraphNode[] = mods.map((mod, i) => {
+    const downCount = downstream.get(mod.file)?.length ?? 0;
+    const catIdx = catIndexMap.get(mod.category) ?? 0;
+    const h = hashString(mod.file);
+    // Distinct celestial spiral constellation layout grouped into arched galactic arms per category.
+    const armAngle = (catIdx / Math.max(1, uniqueCategories.length)) * Math.PI * 2;
+    const radialNorm = downCount >= 3 ? 0.25 + (h % 30) / 100 : 0.45 + ((h >> 6) % 50) / 100;
+    const armRadius = 8.4 * radialNorm;
+    const theta = armAngle + armRadius * 0.24 + (((h >> 12) % 100) / 100 - 0.5) * 0.38;
+    const waveY = Math.sin(armAngle * 2 + armRadius * 0.45) * 3.1 + (((h >> 18) % 100) / 100 - 0.5) * 1.4;
+
+    return {
+      id: mod.file,
+      mod,
+      x: px[i]!,
+      y: py[i]!,
+      z: pz[i]!,
+      constellationX: Math.cos(theta) * armRadius,
+      constellationY: waveY,
+      constellationZ: Math.sin(theta) * armRadius,
+      degree: degrees[i]!,
+      downstreamCount: downCount,
+    };
+  });
 
   const topHubIds = [...nodes]
     .sort(

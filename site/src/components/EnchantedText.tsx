@@ -1,9 +1,9 @@
 "use client";
 
-import { animate } from "animejs";
 import { useCallback, useEffect, useRef } from "react";
 
-import { useReducedMotionPreference } from "@/lib/preferences";
+import { loadAnime } from "@/lib/anime";
+import { useModePreference, useReducedMotionPreference } from "@/lib/preferences";
 import { scrambleFrame } from "@/lib/sga";
 
 type Props = {
@@ -17,10 +17,15 @@ type Props = {
   scrambleOnEasterEgg?: boolean;
 };
 
+/**
+ * Mode-aware text reveal:
+ * - Lead: never outputs random ASCII glyph garble; renders crisp plain text immediately.
+ * - Leylines: smooth left-to-right decode from astral glyphs when triggered (instant under reduced motion).
+ */
 export function EnchantedText({
   text,
   className,
-  duration = 560,
+  duration = 640,
   triggerOnMount = false,
   triggerOnHover = false,
   triggerOnChange = false,
@@ -29,38 +34,48 @@ export function EnchantedText({
 }: Props) {
   const spanRef = useRef<HTMLSpanElement>(null);
   const animRef = useRef<{ revert: () => void } | null>(null);
+  const tokenRef = useRef(0);
   const didMountRef = useRef(false);
+  const [mode] = useModePreference();
   const [, , reducedMotion] = useReducedMotionPreference();
 
   const runScramble = useCallback(() => {
     const el = spanRef.current;
     if (!el) return;
-    if (reducedMotion) {
+    if (reducedMotion || mode === "lead") {
       el.textContent = text;
       return;
     }
 
+    const token = ++tokenRef.current;
     animRef.current?.revert();
-    const proxy = { p: 0 };
-    let tick = 0;
+    void loadAnime().then(({ animate }) => {
+      if (tokenRef.current !== token || !spanRef.current) return;
+      const proxy = { p: 0 };
+      let tick = 0;
+      let lastStepAt = -Infinity;
 
-    animRef.current = animate(proxy, {
-      p: [0, 1],
-      duration,
-      ease: "outCubic",
-      onUpdate: () => {
-        tick += 1;
-        if (spanRef.current) {
-          spanRef.current.textContent = scrambleFrame(text, proxy.p, tick);
-        }
-      },
-      onComplete: () => {
-        if (spanRef.current) {
-          spanRef.current.textContent = text;
-        }
-      },
+      animRef.current = animate(proxy, {
+        p: [0, 1],
+        duration,
+        ease: "outCubic",
+        onUpdate: () => {
+          const now = performance.now();
+          if (now - lastStepAt < 55 && proxy.p < 0.99) return;
+          lastStepAt = now;
+          tick += 1;
+          if (spanRef.current) {
+            spanRef.current.textContent = scrambleFrame(text, proxy.p, tick, "leyline");
+          }
+        },
+        onComplete: () => {
+          if (spanRef.current) {
+            spanRef.current.textContent = text;
+          }
+        },
+      });
     });
-  }, [duration, reducedMotion, text]);
+  }, [duration, mode, reducedMotion, text]);
 
   useEffect(() => {
     if (!didMountRef.current) {

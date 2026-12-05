@@ -9,6 +9,32 @@ import {
   modrinthRequestUrls,
   toCurseForgeModIds,
 } from "../src/lib/chunks.ts";
+import { CURATED_MOD_DESCRIPTIONS } from "../src/content/modDescriptions.ts";
+import { HOME_MODE_CONTENT } from "../src/content/homeModes.ts";
+import { MODE_CONTENT } from "../src/content/modes.ts";
+import {
+  CAMPAIGN_METRICS,
+  FAQ_ITEMS,
+  LAUNCHER_GUIDES,
+  PILLARS,
+  PROGRESSION_STAGES,
+} from "../src/content/packStory.ts";
+import {
+  CHANGELOG_ENTRIES,
+  DOCTRINE_QUIZ,
+  FRACTURED_REALMS,
+  KEEPER_BESTIARY,
+} from "../src/content/packWorld.ts";
+import { HERO_MEDIA_SLOTS, PILLAR_MEDIA_SLOTS } from "../src/lib/mediaSlots.ts";
+import {
+  buildArcaneFormula,
+  buildModCardMetaMap,
+  FEATURED_PILLAR_FILES,
+  parseModVersion,
+  toRoman,
+} from "../src/lib/modMeta.ts";
+import { RUNESTONE_TEMPLATES, SLAB_CLIP_PATHS } from "../src/data/runestone-templates.ts";
+import { MOD_META_BY_FILE, MOD_META_TOTAL } from "../src/data/mod-meta.ts";
 import { getCategoryTheme, getGraphNodeHex } from "../src/lib/categoryThemes.ts";
 import { computeLeylineGraph, getDependencyChain, parseDependencyEdges } from "../src/lib/dependencies.ts";
 import { displayName } from "../src/lib/format.ts";
@@ -281,14 +307,16 @@ function testSearchIndex() {
 }
 
 function testSgaScramble() {
-  const runes = toSgaRunes("Lead & Leylines");
-  assert.equal(runes.length, "Lead & Leylines".length);
-  assert.notEqual(runes, "Lead & Leylines");
-  assert.equal(scrambleFrame("Create", 0, 0), toSgaRunes("Create"));
-  assert.equal(scrambleFrame("Create", 1, 99), "Create");
-  const mid = scrambleFrame("Create", 0.5, 4);
-  assert.equal(mid.slice(0, 3), "Cre");
-  assert.equal(mid.length, 6);
+  const runes = toSgaRunes("Lead");
+  assert.equal(runes, "LEAD");
+  assert.equal(scrambleFrame("Create", 0, 0, "lead").length, 6);
+  assert.equal(scrambleFrame("Create", 0, 0, "leyline").length, 6);
+  assert.equal(scrambleFrame("Create", 1, 99, "lead"), "Create");
+  const midLead = scrambleFrame("Create", 0.5, 4, "lead");
+  assert.equal(midLead.slice(0, 3), "Cre");
+  assert.equal(midLead.length, 6);
+  // Spaces & punctuation are preserved deterministically without broken glyphs
+  assert.equal(scrambleFrame("Lead & Leylines", 0, 1, "leyline")[5], "&");
 }
 
 function testCategoryThemes() {
@@ -317,6 +345,26 @@ function testCategoryThemes() {
     assert.ok(darkL >= 0.54 && darkL <= 0.74, `unexpected dark lightness ${darkL} for ${slug}`);
     assert.ok(lightL >= 0.28 && lightL <= 0.5, `unexpected light lightness ${lightL} for ${slug}`);
   }
+
+  // Distinct subtitles per mode across all 30 categories and zero mode-copy leakage.
+  const leadSubs = MODE_CONTENT.lead.categorySubtitles;
+  const leySubs = MODE_CONTENT.leyline.categorySubtitles;
+  assert.equal(Object.keys(leadSubs).length, 31);
+  assert.equal(Object.keys(leySubs).length, 31);
+  for (const slug of Object.keys(leadSubs)) {
+    assert.notEqual(leadSubs[slug], leySubs[slug], `subtitle must differ for ${slug}`);
+    assert.ok(!/leyline|grimoire/i.test(leadSubs[slug]!), `leaked leyline copy in Lead subtitle: ${leadSubs[slug]}`);
+    assert.ok(!/brass|ordnance|blueprint/i.test(leySubs[slug]!), `leaked lead copy in Leyline subtitle: ${leySubs[slug]}`);
+  }
+  assert.notEqual(MODE_CONTENT.lead.modsPage.drawerConnectionsTitle, MODE_CONTENT.leyline.modsPage.drawerConnectionsTitle);
+  assert.ok(!/leyline/i.test(MODE_CONTENT.lead.modsPage.drawerConnectionsTitle));
+
+  // Verify >= 40 curated player-facing descriptions & complete pack story sections.
+  assert.ok(Object.keys(CURATED_MOD_DESCRIPTIONS).length >= 50);
+  assert.equal(CAMPAIGN_METRICS.chapters, 20);
+  assert.equal(CAMPAIGN_METRICS.quests, 177);
+  assert.equal(PILLARS.length, 6);
+  assert.equal(PROGRESSION_STAGES.length, 4);
 }
 
 function testDependencyGraph() {
@@ -579,6 +627,176 @@ function testDisplayName() {
   assert.equal(displayName("Pam's HarvestCraft 2 - Crops"), "Pam's HarvestCraft 2 - Crops");
 }
 
+function testPass2ContentAndSlots() {
+  for (const key of ["lead", "leyline"] as const) {
+    const m = MODE_CONTENT[key];
+    const h = HOME_MODE_CONTENT[key];
+    assert.ok(m.header.navModsSub.length > 0);
+    assert.ok(m.header.navInstallSub.length > 0);
+    assert.ok(m.header.navReleasesSub.length > 0);
+    assert.ok(h.hero.primarySub.length > 0);
+    assert.ok(h.hero.secondarySub.length > 0);
+    assert.ok(h.hero.serverSub.length > 0);
+    assert.ok(h.hero.discordSub.length > 0);
+    assert.ok(m.modsPage.graphAriaKind.length > 0);
+  }
+
+  for (const slot of [...Object.values(HERO_MEDIA_SLOTS), ...Object.values(PILLAR_MEDIA_SLOTS)]) {
+    assert.ok(slot.startsWith("/screens/") && slot.endsWith(".webp"));
+  }
+
+  for (const pillar of PILLARS) {
+    assert.ok(!pillar.leadSummary.includes("[TODO"));
+    assert.ok(!pillar.leylineSummary.includes("[TODO"));
+  }
+  for (const guide of LAUNCHER_GUIDES) {
+    assert.ok(!guide.badge.includes("[TODO"));
+    for (const s of guide.steps) {
+      assert.ok(!s.includes("[TODO"));
+    }
+  }
+  for (const faq of FAQ_ITEMS) {
+    assert.ok(!faq.a.includes("[TODO"));
+  }
+  assert.ok(CAMPAIGN_METRICS.tiers === 10 && PROGRESSION_STAGES.length === 4);
+}
+
+function testPass3And4MetadataAndWorld() {
+  assert.equal(parseModVersion("create-1.21.1-6.0.10.jar"), "6.0.10");
+  assert.equal(parseModVersion("Mekanism-1.21.1-10.7.19.85.jar"), "10.7.19.85");
+  assert.equal(parseModVersion("efct-1.0.7.jar"), "1.0.7");
+  assert.equal(parseModVersion("reinhardtshbm-R26112201.jar"), "R26112201");
+  assert.equal(toRoman(1), "I");
+  assert.equal(toRoman(14), "XIV");
+  assert.equal(toRoman(623), "DCXXIII");
+  assert.equal(FEATURED_PILLAR_FILES.size, 8);
+  assert.equal(MOD_META_TOTAL, 623);
+
+  // Verify every library in MOD_META_BY_FILE maps to the Lore school and every index is unique.
+  const seenIdx = new Set<number>();
+  for (const [file, entry] of Object.entries(MOD_META_BY_FILE)) {
+    assert.ok(!seenIdx.has(entry.index), `Duplicate index ${entry.index} on ${file}`);
+    seenIdx.add(entry.index);
+    if (entry.role === "library") {
+      assert.equal(entry.school, "Lore", `Library ${file} must map to Lore`);
+    }
+  }
+
+  const sampleMods: EnrichedMod[] = [
+    {
+      file: "create.pw.toml",
+      name: "Create",
+      filename: "create-1.21.1-6.0.10.jar",
+      side: "both",
+      folder: "mods",
+      kind: "mod",
+      source: "curseforge",
+      project_id: 328085,
+      blurb: "Kinetic contraptions.",
+      tags: ["core", "tech", "create"],
+      manual_tags: ["core", "tech", "create"],
+      category: "create",
+      category_title: "Create",
+      group: "Create",
+      iconUrl: null,
+      summary: null,
+      storeUrl: null,
+    },
+    {
+      file: "create-better-fps.pw.toml",
+      name: "Create Better FPS",
+      filename: "createbetterfps-1.21.1-1.1.5.jar",
+      side: "client",
+      folder: "mods",
+      kind: "mod",
+      source: "curseforge",
+      project_id: 999,
+      blurb: "Optimizer.",
+      tags: ["client-qol"],
+      manual_tags: ["client-qol"],
+      category: "create",
+      category_title: "Create",
+      group: "Create",
+      iconUrl: null,
+      summary: null,
+      storeUrl: null,
+    },
+  ];
+  const graph = computeLeylineGraph(sampleMods);
+  const metaMap = buildModCardMetaMap(sampleMods, graph);
+  const createMeta = metaMap.get("create.pw.toml");
+  const fpsMeta = metaMap.get("create-better-fps.pw.toml");
+  assert.ok(createMeta?.isFeaturedPillar);
+  assert.equal(createMeta?.role, "core");
+  assert.equal(createMeta?.housing, "tech");
+  assert.equal(createMeta?.school, "Craft");
+  assert.equal(createMeta?.version, "6.0.10");
+  assert.equal(fpsMeta?.role, "client");
+  assert.equal(fpsMeta?.housing, "client");
+
+  assert.equal(FRACTURED_REALMS.length, 21);
+  assert.ok(KEEPER_BESTIARY.length >= 10);
+  assert.equal(DOCTRINE_QUIZ.length, 3);
+  assert.equal(CHANGELOG_ENTRIES.length, 5);
+}
+
+function testPass6FormulaAndRunestoneV2() {
+  // Formula footer never shows school as a fake dependency
+  assert.equal(buildArcaneFormula([], []).short, "Standalone");
+  assert.equal(buildArcaneFormula([], ["Addon A"]).short, "Foundation · 1 addon");
+  assert.equal(
+    buildArcaneFormula([], ["A", "B", "C"]).short,
+    "Foundation · 3 addons",
+  );
+  assert.equal(
+    buildArcaneFormula(["Create", "GeckoLib"], []).short,
+    "Requires Create +1",
+  );
+  assert.equal(
+    buildArcaneFormula(["Mekanism", "Curios"], ["A", "B", "C", "D"]).short,
+    "Mekanism +1 · 4 addons",
+  );
+
+  // Runestone v2: 24 templates (4 per school x 6), 4 chipped-corner clip paths, zero orthogonal 90-degree routing
+  assert.equal(RUNESTONE_TEMPLATES.length, 24);
+  assert.equal(SLAB_CLIP_PATHS.length, 4);
+
+  const bySchool = new Map<string, number>();
+  for (const tpl of RUNESTONE_TEMPLATES) {
+    bySchool.set(tpl.school, (bySchool.get(tpl.school) ?? 0) + 1);
+    assert.ok(tpl.inPorts.length === 4 && tpl.outPorts.length === 4);
+    const edges = new Set([...tpl.inPorts, ...tpl.outPorts].map((p) => p.edge));
+    assert.ok(edges.size >= 3, `${tpl.id} must place ports across perimeter edges`);
+
+    for (const d of [tpl.staticDecorD, ...tpl.flowGrooves.map((g) => g.d)]) {
+      assert.ok(!/\b[HV]\b/.test(d), `Orthogonal H/V command not allowed in Leylines: ${tpl.id}`);
+      const pts: Array<[number, number]> = [];
+      for (const m of d.matchAll(/([ML])\s*(-?\d+(?:\.\d+)?)\s+(-?\d+(?:\.\d+)?)/g)) {
+        pts.push([Number(m[2]), Number(m[3])]);
+      }
+      for (let i = 2; i < pts.length; i += 1) {
+        const dx1 = pts[i - 1]![0] - pts[i - 2]![0];
+        const dy1 = pts[i - 1]![1] - pts[i - 2]![1];
+        const dx2 = pts[i]![0] - pts[i - 1]![0];
+        const dy2 = pts[i]![1] - pts[i - 1]![1];
+        const len1 = Math.hypot(dx1, dy1);
+        const len2 = Math.hypot(dx2, dy2);
+        if (len1 > 1 && len2 > 1) {
+          const dot = (dx1 * dx2 + dy1 * dy2) / (len1 * len2);
+          assert.ok(
+            Math.abs(dot) > 0.05,
+            `Orthogonal 90-deg turn detected in ${tpl.id}: ${d}`,
+          );
+        }
+      }
+    }
+  }
+  assert.equal(bySchool.size, 6);
+  for (const count of bySchool.values()) {
+    assert.equal(count, 4);
+  }
+}
+
 testChunks();
 testWebhook();
 testPackReleaseTags();
@@ -590,5 +808,8 @@ testCategoryThemes();
 testDependencyGraph();
 testReleaseDiff();
 testDisplayName();
+testPass2ContentAndSlots();
+testPass3And4MetadataAndWorld();
+testPass6FormulaAndRunestoneV2();
 await testSnapshotReEnrichment();
 console.log("unit tests passed");

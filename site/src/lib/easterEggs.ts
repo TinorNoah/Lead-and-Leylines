@@ -1,4 +1,9 @@
-export type EasterEggKind = "reality-collision" | "level-30" | "overclock" | "confluence";
+export type EasterEggKind =
+  | "reality-collision"
+  | "level-30"
+  | "overclock"
+  | "confluence"
+  | "fused";
 
 export const KONAMI_SEQUENCE = [
   "arrowup",
