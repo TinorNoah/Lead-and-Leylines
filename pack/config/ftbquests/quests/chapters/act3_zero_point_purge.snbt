@@ -89,11 +89,6 @@
 					item: { count: 1, id: "modern_industrialization:replicator" }
 					type: "item"
 				}
-				{
-					id: "200000000000110B"
-					item: { count: 1, id: "refinedstorage:creative_controller" }
-					type: "item"
-				}
 			]
 			x: 6.0d
 			y: 0.0d

@@ -1,0 +1,13 @@
+name = "Create Mek Heat"
+filename = "create_mek_heat-0.5.1-beta.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "3a120bea9dc5285b5deb757087ab5a2047dce02a"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9605616
+project-id = 1804148

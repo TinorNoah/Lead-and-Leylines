@@ -16,7 +16,7 @@ Each mod is listed once. Decision notes stay in [`docs/mods/`](../mods/manifest.
 | Just Enough Resources (JER) | `JustEnoughResources-NeoForge-1.21.1-1.6.0.66.jar` | client | `addon`, `info`, `jei` | Mob drops and dungeon loot in JEI. |
 | Smithing Template Viewer for JEI/EMI | `smithingtemplateviewer-1.0.4.jar` | client | `addon`, `info`, `jei` | Smithing templates in JEI. |
 | Not Enough Recipe Book [NERB] | `nerb-neoforge-0.6.2-1.21.1.jar` | both | `core`, `info`, `optimizer`, `jei` | Removes the vanilla recipe book. |
-| Just Enough Threads [JEI Startup Optimize] | `justenoughthreads-0.14.9-1.21.1.jar` | client | `addon`, `info`, `jei`, `optimizer` | Builds the JEI search index off the main thread. |
+| Just Enough Threads [JEI Startup Optimize] | `justenoughthreads-0.14.10-1.21.1.jar` | client | `addon`, `info`, `jei`, `optimizer` | Builds the JEI search index off the main thread. |
 | ShatterLib \| OctoLib | `OctoLib-NEOFORGE-0.6.3.3-1.21.jar` | both | `library`, `info` | Library Not Enough Recipe Book uses. |
 
 ## Looking at the world
@@ -45,7 +45,7 @@ Each mod is listed once. Decision notes stay in [`docs/mods/`](../mods/manifest.
 | Enchantment Descriptions | `enchdesc-neoforge-1.21.1-21.1.11.jar` | client | `core`, `info` | What each enchantment does, on the item tooltip. |
 | Beautiful Enchanted Books [MOD EDITION] \| 6.0 UPDATE! | `BEB-NeoForge-1.21-6.0.0.jar` | client | `core`, `info` | Enchanted books use theme textures. |
 | Enchant Icons | `enchant icons 1.21 v1.3.zip` | client | `resource-pack`, `info` | Resource pack. Icons next to enchantment names. |
-| Loot Journal: Pickup Notifier [NeoForge Edition] | `loot_journal-neoforge-1.21.1-6.2.2.jar` | client | `core`, `info` | Animated pickup notifier for looted items. |
+| Loot Journal: Pickup Notifier 🧩 NeoForge | `loot_journal-7.0.0-1.21.1-neoforge.jar` | client | `core`, `info` | Animated pickup notifier for looted items. |
 | Equipment Compare [Neo/Forge] | `EquipmentCompare-1.21.1-neoforge-1.3.13.jar` | client | `core`, `info` | Shift-compare armor and tools. |
 | Iceberg [Neo/Forge] | `Iceberg-1.21.1-neoforge-1.3.2.jar` | both | `library`, `info` | Library Equipment Compare and Item Borders use. |
 | Prism [Neo/Forge] | `Prism-1.21.1-neoforge-1.0.11.jar` | both | `library`, `info` | Library Item Borders uses. |

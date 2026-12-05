@@ -1,0 +1,13 @@
+name = "Eternal Hunts [Cataclysm & Mowzie's Mobs & Born in Chaos]"
+filename = "eternal_hunts-0.3.2.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "68bbce0059ede9f5f067b6d808627a216688a47e"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9394167
+project-id = 1550839

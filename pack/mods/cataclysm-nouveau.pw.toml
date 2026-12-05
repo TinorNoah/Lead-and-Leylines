@@ -1,0 +1,13 @@
+name = "Cataclysm & Nouveau"
+filename = "cataclysm-nouveau-0.1.7-mc1.21.1-neoforge.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "8ee43e25487f4cffaa671a2ef4bc193ae760a257"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9505593
+project-id = 1767646

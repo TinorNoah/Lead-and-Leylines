@@ -13,11 +13,17 @@ Minecraft 1.20.1 Forge history lives on branch `forge-1.20.1` (tag `archive/forg
 
 ### Added
 
+- Added 47 new content, combat, magic, and tech integrations (plus 13 required libraries): **Zelda: Hyrule Terrors**, **Mythic Upgrades**, **Celestial Artifacts**, **Celestial Enchantments**, **Excessive Utilities**, **Deeper Additional Structures**, **Hazen 'N Stuff**, **Kaelo's Gems**, **Mana Unifier**, **Ars Conflux** boss glyph bridges (**BOMD**, **Aquamirae**, **Mowzie**, **Cataclysm**), **L_Ender's Cataclysm** crossovers (**Cataclysm of Chaos**, **Mowzie's Cataclysm**, **Cataclysm's Rise**, **Simply Swords: Cataclysm**, **Apothic Cataclysm**, **Eternal Hunts**, **Cataclysm: SpellBosses**, **Cataclysm epicfight stun compat**, **Apothic Category Compat**), **TaCZ** addons (**Tijōn's Epic Arsenal**, **ArcaneMag**, **Bullet Proof Enchant**), **Mekanism** expansions (**Additions**, **Atomic Additions**, **Robit Workforce**, **Mek Energistics**, **TFMG Compat**, **ReplicateMekanism**, **Create Mek Heat**, **More Thermal Evaporation**, **XNet Gases**, **Mekanism:Utilities**, **MekaJade Upgrades Fixed**), **AE2** & **Singulo** expansions (**BloodMagic AE2 Addition**, **Replication AE2 Bridge**, **Applied Create**, **MI AE2 Pattern Provider**, **OmniSequence: Transfinite**, **UFO FUTURE**, **Forever Production Monitor**, **Crazy AE**, **Applied Singulo**, **Singulo Arsenal**), **Modern Industrialization Extended Integrations**, and **Industrial Foregoing: Additional**.
+
 ### Changed
+
+- Updated non-pinned mods to their latest 1.21.1 NeoForge releases while holding **Modern Industrialization** (`2.5.13`), **Tesseract API** (`1.12.21`), and **Sophisticated Tactical Backpacks** (`2.1.0`) alongside **JEI**, **Ars Elemental**, and **Berezka's library** for compatibility.
 
 ### Fixed
 
 ### Removed
+
+- Removed **The Lost Cities** (`LC²H`, `Quantified API`, `lostcities:lostcity` dimension, and Overworld `rarecities` worldgen), **Refined Storage** and all 9 of its addons/integrations (leaving **Applied Energistics 2** as the digital storage system), all **Macaw's** decor mods, **FramedBlocks**, **MekaJadeUpgrades** (replaced by **MekaJade Upgrades Fixed**), and **Epic Fight × TaCZ First Person Compat** (replaced by **Tijōn's Epic Arsenal**).
 
 ## [0.3.0] - 2026-11-30
 

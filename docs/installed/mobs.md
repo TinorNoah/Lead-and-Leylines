@@ -42,6 +42,7 @@ Each mod is listed once. Decision notes stay in [`docs/mods/`](../mods/manifest.
 | Myths & Legends | `mythsandlegends-1.1.0.jar` | both | `core`, `mob` | Folklore creatures, relics, and structures. |
 | Olympus! | `olympusmythology-neoforge-1.21.1-1.1.3.jar` | both | `core`, `mob` | Greek artifacts, mobs, and structures. |
 | Archaion: Echoes of the Fallen | `archaion-1.21.1-1.4.4.jar` | both | `core`, `mob` | Fallen-age mobs and structures. |
+| Zelda: Hyrule Terrors | `Hyrule_Terrors-neoforge-2.7.0-1.21.1.jar` | both | `core`, `mob`, `melee`, `world-data` | Zelda-inspired BOTW/TOTK mobs, bosses, armor, and iconic weapons. |
 
 ## Mob difficulty and farms
 

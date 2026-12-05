@@ -1,0 +1,8 @@
+name = "Cataclysm of Chaos"
+filename = "cataclysm_of_chaos-1.3.1-neoforge-1.21.1.jar"
+side = "both"
+
+[download]
+url = "https://edge.forgecdn.net/files/9946/378/cataclysm_of_chaos-1.3.1-neoforge-1.21.1.jar"
+hash-format = "sha1"
+hash = "ba0d452e80a3efef6093d5b35b00c97d17bf1261"

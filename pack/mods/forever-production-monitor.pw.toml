@@ -1,0 +1,13 @@
+name = "Forever Production Monitor"
+filename = "ForeverProductionMonitor-1.21.1-NeoForge-5.0.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "b7342224dfd14d5723603bbde446600f278b27d9"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9117280
+project-id = 1712463

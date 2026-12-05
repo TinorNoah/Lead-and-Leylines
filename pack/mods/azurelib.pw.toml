@@ -1,13 +1,13 @@
 name = "AzureLib"
-filename = "azurelib-neo-1.21.1-3.2.9.jar"
+filename = "azurelib-neo-1.21.1-3.2.10.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "3950c660033b982ea715f21f399e2b097ad342d8"
+hash = "c534a49c4f66f363157cbe1a26b343aea3106461"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 9829279
+file-id = 9880523
 project-id = 817423

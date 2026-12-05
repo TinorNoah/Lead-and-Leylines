@@ -1,0 +1,13 @@
+name = "BOMD & Nouveau"
+filename = "bomd-nouveau-0.1.3-mc1.21.1-neoforge.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "aff22176036d395d8107a151d3165b1560548189"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9470024
+project-id = 1739402

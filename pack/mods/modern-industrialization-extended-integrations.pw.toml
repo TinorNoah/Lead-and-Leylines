@@ -1,0 +1,13 @@
+name = "Modern Industrialization Extended Integrations"
+filename = "miei-1.21.1-1.0.19.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "b5a735ddebff6c38c481a837311fddd1123511b2"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9874812
+project-id = 1681995

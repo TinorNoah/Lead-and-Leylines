@@ -8,7 +8,7 @@ Each mod is listed once. Decision notes stay in [`docs/mods/`](../mods/manifest.
 
 | Mod | File | Side | Tags | What it adds |
 |---|---|---|---|---|
-| Waystones | `waystones-neoforge-1.21.1-21.1.47.jar` | both | `core`, `transport` | Teleport stones. |
+| Waystones | `waystones-neoforge-1.21.1-21.1.48.jar` | both | `core`, `transport` | Teleport stones. |
 | Elytra Slot | `elytraslot-neoforge-9.0.2+1.21.1.jar` | both | `core`, `transport` | Elytra in a Curios slot. |
 | OpenBlocks Elevator | `elevatorid-neoforge-1.21.1-1.11.4.jar` | both | `core`, `transport`, `world-data` | Elevator blocks. Jump or sneak to change floors. |
 | Tempad | `tempad-1.21.1-3.0.4-all.jar` | both | `core`, `transport`, `world-data` | Pocket time-door travel. |
@@ -18,7 +18,7 @@ Each mod is listed once. Decision notes stay in [`docs/mods/`](../mods/manifest.
 
 | Mod | File | Side | Tags | What it adds |
 |---|---|---|---|---|
-| SKY ACES | `f22raptor-neoforge-1.21.1-1.36.0.jar` | both | `core`, `transport`, `world-data` | Fighter jets, warbirds, helicopters, warships, and submarines, with a campaign. |
+| SKY ACES | `f22raptor-neoforge-1.21.1-1.43.0.jar` | both | `core`, `transport`, `world-data` | Fighter jets, warbirds, helicopters, warships, and submarines, with a campaign. |
 
 ## Pipes
 
@@ -27,7 +27,8 @@ Each mod is listed once. Decision notes stay in [`docs/mods/`](../mods/manifest.
 | Logistics Network | `logisticsnetworks-1.21.1-1.18.1.jar` | both | `core`, `transport`, `tech` | Item, fluid, and energy logistics network. |
 | Modern Dynamics | `Modern-Dynamics-0.9.6.jar` | both | `core`, `transport` | Item and fluid pipes. |
 | XNet | `xnet-1.21-7.0.9.jar` | both | `core`, `transport`, `world-data` | Channel-based item, fluid, and energy networks. |
-| RFTools Base | `rftoolsbase-1.21-6.0.12.jar` | both | `library`, `transport` | Base blocks XNet needs. |
+| XNet Gases | `xnetgases-1.21.1-6.0.2.jar` | both | `compat`, `transport`, `mekanism` | Mekanism chemical channels for XNet. |
+| RFTools Base | `rftoolsbase-1.21-6.0.13.jar` | both | `library`, `transport` | Base blocks XNet needs. |
 | Simple Conveyor Belts | `belts-neoforge-0.2.2.jar` | both | `core`, `transport` | Simple item conveyor belts. |
 | Pipe Connector | `pipe_connector-neoforge-0.5.29.jar` | both | `core`, `transport` | Lays pipe runs automatically along a selected route. |
 | Grim Pipe Industries | `grimpipes-1.5.1.jar` | both | `core`, `transport`, `tech` | Item, fluid, energy, and chemical pipes. |

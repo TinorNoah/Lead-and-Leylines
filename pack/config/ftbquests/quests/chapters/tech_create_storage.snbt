@@ -75,34 +75,6 @@
 			y: -1.5d
 		}
 		{
-			dependencies: ["200000000000110E"]
-			id: "2000000000001118"
-			rewards: [
-				{
-					auto: "disabled"
-					exclude_from_claim_all: true
-					id: "200000000000111A"
-					table_id: 2305843009213696336L
-					type: "random"
-				}
-				{
-					auto: "disabled"
-					id: "200000000000111B"
-					type: "xp"
-					xp: 600
-				}
-			]
-			tasks: [
-				{
-					id: "2000000000001119"
-					item: { count: 1, id: "refinedstorage:controller" }
-					type: "item"
-				}
-			]
-			x: 2.5d
-			y: 1.5d
-		}
-		{
 			dependencies: ["2000000000001113"]
 			id: "200000000000111C"
 			optional: true

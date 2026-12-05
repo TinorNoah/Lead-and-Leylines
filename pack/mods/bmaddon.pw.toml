@@ -1,0 +1,13 @@
+name = "BloodMagic AE2 Addition(and NeoVitae)"
+filename = "bmaddon1.21.1-beta2.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "ae0c90dc354485ff9d07d9d611eb623286a84cc5"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9982081
+project-id = 1526330

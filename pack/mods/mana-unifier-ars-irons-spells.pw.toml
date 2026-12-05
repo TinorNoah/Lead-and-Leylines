@@ -1,0 +1,13 @@
+name = "Mana Unifier (Ars & Iron's Spells)"
+filename = "ManaUnifier-2.0.5.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "7b9c0ff20c55754b1650f600eb2d3d16d66c07e9"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9354737
+project-id = 1768147

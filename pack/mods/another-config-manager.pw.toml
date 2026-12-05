@@ -1,6 +1,6 @@
 name = "Another Config Manager"
 filename = "another_config_manager-1.1.0.0.0-neoforge-1.21.1.jar"
-side = "client"
+side = "both"
 
 [download]
 hash-format = "sha1"

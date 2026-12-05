@@ -131,35 +131,6 @@
 		}
 		{
 			dependencies: ["200000000000100D"]
-			id: "2000000000001012"
-			optional: true
-			rewards: [
-				{
-					auto: "disabled"
-					exclude_from_claim_all: true
-					id: "2000000000001014"
-					table_id: 2305843009213696256L
-					type: "random"
-				}
-				{
-					auto: "disabled"
-					id: "2000000000001015"
-					type: "xp"
-					xp: 250
-				}
-			]
-			tasks: [
-				{
-					dimension: "lostcities:lostcity"
-					id: "2000000000001013"
-					type: "dimension"
-				}
-			]
-			x: 6.0d
-			y: -2.0d
-		}
-		{
-			dependencies: ["200000000000100D"]
 			id: "2000000000001016"
 			rewards: [
 				{

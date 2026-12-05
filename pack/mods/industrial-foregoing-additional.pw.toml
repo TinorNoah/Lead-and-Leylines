@@ -1,0 +1,8 @@
+name = "Industrial Foregoing: Additional"
+filename = "industrialforegoingadditional-1.2.2.jar"
+side = "both"
+
+[download]
+url = "https://edge.forgecdn.net/files/8624/805/industrialforegoingadditional-1.2.2.jar"
+hash-format = "sha1"
+hash = "0b78199ee004b515ba605bf257b0b6e985afd0d8"

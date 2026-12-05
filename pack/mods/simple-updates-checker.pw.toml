@@ -1,0 +1,13 @@
+name = "Simple Updates Checker"
+filename = "SimpleUpdatesChecker-1.21.1-1.0.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "f11e6c7ae8544e223e6c2ddd1e18b21529e2ad65"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9235503
+project-id = 1742631

@@ -1,0 +1,13 @@
+name = "Zelda: Hyrule Terrors"
+filename = "Hyrule_Terrors-neoforge-2.7.0-1.21.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "fd4cc285dd4043470c1dc0d41ec54ab13bb008a6"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 10050756
+project-id = 1216095

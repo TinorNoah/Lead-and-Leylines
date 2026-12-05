@@ -1,0 +1,13 @@
+name = "Celestial Enchantments"
+filename = "celestial_enchantments-2.0.0.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "e0447690410ca6c599ab12cb2bcff48be2e04534"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9810334
+project-id = 988897

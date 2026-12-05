@@ -25,7 +25,7 @@ Each mod is listed once. Decision notes stay in [`docs/mods/`](../mods/manifest.
 | Create Big Cannons | `createbigcannons-5.11.7+mc.1.21.1.jar` | both | `addon`, `tech`, `create`, `world-data` | Create artillery. |
 | Ritchie's Projectile Library | `ritchiesprojectilelib-2.1.2-mc.1.21.1-neoforge.jar` | both | `library`, `tech`, `create` | Library Create Big Cannons needs. |
 | Create Big Cannons: Advanced Technologies | `cbc_at_Neoforge_1.21.1_0.1.4c.jar` | both | `addon`, `tech`, `create` | Extra Big Cannons munitions and machines. |
-| Create: Connected | `create_connected-1.3.3-mc1.21.1.jar` | both | `addon`, `tech`, `create` | Extra Create kinetics and logistics. |
+| Create: Connected | `create_connected-1.3.4-mc1.21.1.jar` | both | `addon`, `tech`, `create` | Extra Create kinetics and logistics. |
 | Create Ore Excavation | `createoreexcavation-1.21-1.6.8.jar` | both | `addon`, `tech`, `create`, `worldgen` | Drill veins of ore with Create. |
 | Create: Diesel Generators | `createdieselgenerators-1.21.1-1.3.16.jar` | both | `addon`, `tech`, `create`, `world-data` | Diesel engines and fuels for Create. |
 | Create: Aquatic Ambitions | `create_aquatic_ambitions-1.21.1-2.0.4.jar` | both | `addon`, `tech`, `create` | Create underwater processing. |
@@ -35,7 +35,7 @@ Each mod is listed once. Decision notes stay in [`docs/mods/`](../mods/manifest.
 | Create: Alloyed | `alloyed-3.0.12+1.21.1-neoforge.jar` | both | `addon`, `tech`, `create`, `world-data` | Steel and bronze for Create. |
 | Create: Applied Kinetics | `createappliedkinetics-1.5.6-1.21.1.jar` | both | `compat`, `tech`, `create`, `ae2` | Create kinetics for Applied Energistics. |
 | Create Nuclear | `createnuclear-2.0.2-neoforge.jar` | both | `addon`, `tech`, `create`, `world-data` | Create nuclear power. |
-| Create: Metalwork | `createmetalwork-neoforge-1.21.1-3.1.0.jar` | both | `addon`, `tech`, `create` | Extra Create metal blocks and parts. |
+| Create: Metalwork | `createmetalwork-neoforge-1.21.1-3.2.0.jar` | both | `addon`, `tech`, `create` | Extra Create metal blocks and parts. |
 | Create: Shimmer | `create-shimmer-1.3.1.jar` | both | `compat`, `tech`, `create`, `twilight-forest` | Compatibility bridge between Create and The Twilight Forest. |
-| Create: Fast SchematicCannon | `CreateFastSchematicCannon-2.6.1-neoforge-1.21.1.jar` | both | `addon`, `tech`, `create` | Faster Create schematic cannons. |
-| Create: Blaze Burner Fuels | `create_blaze_burner_fuels-1.0.2-neoforge-1.21.1.jar` | both | `addon`, `tech`, `create` | More blaze burner fuels. |
+| Create: Fast SchematicCannon | `CreateFastSchematicCannon-2.6.3-neoforge-1.21.1.jar` | both | `addon`, `tech`, `create` | Faster Create schematic cannons. |
+| Create: Blaze Burner Fuels | `create_blaze_burner_fuels-1.0.3-neoforge-1.21.1.jar` | both | `addon`, `tech`, `create` | More blaze burner fuels. |

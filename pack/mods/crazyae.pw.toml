@@ -1,0 +1,13 @@
+name = "Crazy AE"
+filename = "CrazyAE-1.21.1-1.0.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "0608f79ce28328dabdc74b985ddcb56fa811ccc2"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9360488
+project-id = 1111042

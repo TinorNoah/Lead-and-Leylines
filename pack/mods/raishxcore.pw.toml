@@ -1,0 +1,13 @@
+name = "RaishxCore"
+filename = "raishxcore-0.2.3.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "09f092907222f579e154e4a41e2aa76a36e210e9"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9670136
+project-id = 1702233

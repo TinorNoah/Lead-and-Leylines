@@ -1,0 +1,13 @@
+name = "ArcaneMag - TaCZ × Iron's Spells Addon"
+filename = "arcane_mag-1.21.1-1.1.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "fff25d7b65c30b235356031c2be0056d871f9b27"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 8870209
+project-id = 1612220

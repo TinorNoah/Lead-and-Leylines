@@ -1,0 +1,8 @@
+name = "Cataclysm: SpellBosses"
+filename = "Cataclysm-SpellBosses-NeoForge-1.21.1-1.20.jar"
+side = "both"
+
+[download]
+url = "https://edge.forgecdn.net/files/9709/874/Cataclysm-SpellBosses-NeoForge-1.21.1-1.20.jar"
+hash-format = "sha1"
+hash = "51935da941adc573f8541ff2319b21ddfdfdfb65"

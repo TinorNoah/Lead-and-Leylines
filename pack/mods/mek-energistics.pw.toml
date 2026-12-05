@@ -1,0 +1,13 @@
+name = "Mek Energistics"
+filename = "mekenergistics-3.1.0.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "7718ac133c8ea849dfd0fd39fdc3523b8d4744f8"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9666689
+project-id = 1564287

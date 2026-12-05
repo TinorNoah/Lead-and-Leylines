@@ -1,0 +1,13 @@
+name = "OmniSequence: Transfinite"
+filename = "omnisequence-transfinite-21.3.0.8.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "7ec0ffce507dba65d481f7c314d10ae29e3fb6ec"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 10048484
+project-id = 1624558

@@ -8,10 +8,10 @@ Each mod is listed once. Decision notes stay in [`docs/mods/`](../mods/manifest.
 
 | Mod | File | Side | Tags | What it adds |
 |---|---|---|---|---|
-| Sodium | `sodium-neoforge-0.8.14-beta.2-mc1.21.1.jar` | client | `core`, `rendering`, `optimizer` | Renderer. |
+| Sodium | `sodium-neoforge-0.8.14-beta.3-mc1.21.1.jar` | client | `core`, `rendering`, `optimizer` | Renderer. |
 | Iris Shaders | `iris-neoforge-1.8.14-beta.1+mc1.21.1.jar` | client | `core`, `rendering`, `optimizer` | Shader loader for Sodium. |
-| Euphoria Patches | `EuphoriaPatcher-1.11.2-r5.10-neoforge.jar` | client | `core`, `rendering` | Shader patch set for Iris. |
-| Sodium Extra | `sodium-extra-neoforge-0.9.6-beta.1-mc1.21.1.jar` | client | `core`, `rendering`, `optimizer` | Extra Sodium options. |
+| Euphoria Patches | `EuphoriaPatcher-1.11.3-r5.10.1-neoforge.jar` | client | `core`, `rendering` | Shader patch set for Iris. |
+| Sodium Extra | `sodium-extra-neoforge-0.9.6-beta.2-mc1.21.1.jar` | client | `core`, `rendering`, `optimizer` | Extra Sodium options. |
 | Colorwheel | `colorwheel-neoforge-1.3.2-mc1.21.1.jar` | client | `compat`, `rendering`, `optimizer`, `create` | Create rendering path for Iris. |
 | Colorwheel Patcher | `colorwheel_patcher-neoforge-1.0.5+mc1.21.1.jar` | client | `addon`, `rendering`, `optimizer` | Patcher Colorwheel needs. |
 | ImmediatelyFast | `ImmediatelyFast-NeoForge-1.6.15+1.21.1.jar` | client | `core`, `rendering`, `optimizer` | Faster immediate-mode rendering. |
@@ -29,7 +29,7 @@ Each mod is listed once. Decision notes stay in [`docs/mods/`](../mods/manifest.
 
 | Mod | File | Side | Tags | What it adds |
 |---|---|---|---|---|
-| Fusion (Connected Textures) | `fusion-1.3.16-neoforge-mc1.21.1.jar` | client | `core`, `rendering` | Connected textures for resource packs. |
+| Fusion (Connected Textures) | `fusion-1.3.17-neoforge-mc1.21.1.jar` | client | `core`, `rendering` | Connected textures for resource packs. |
 | Fusion 3D Items | `Fusion 3D Items v1.0.1 for Minecraft 1.20-1.21.8.zip` | client | `resource-pack`, `rendering` | Resource pack. 3D item models. |
 | Fusion Connected Glass | `Fusion Connected Glass v1.0.1 for Minecraft 1.20-1.21.8.zip` | client | `resource-pack`, `rendering` | Resource pack. Glass textures connect. |
 
@@ -37,11 +37,11 @@ Each mod is listed once. Decision notes stay in [`docs/mods/`](../mods/manifest.
 
 | Mod | File | Side | Tags | What it adds |
 |---|---|---|---|---|
-| [EMF] Entity Model Features [Fabric & Forge] | `entity_model_features-3.3.12-1.21-neoforge.jar` | client | `core`, `rendering` | Custom entity models. Some mobs stay on vanilla models while Epic Fight is in. |
-| [ETF] Entity Texture Features - [Fabric & Forge] | `entity_texture_features-7.2.7-1.21-neoforge.jar` | client | `core`, `rendering` | Custom entity textures. EMF needs this. |
+| [EMF] Entity Model Features [Fabric & Forge] | `entity_model_features-3.3.15-1.21-neoforge.jar` | client | `core`, `rendering` | Custom entity models. Some mobs stay on vanilla models while Epic Fight is in. |
+| [ETF] Entity Texture Features - [Fabric & Forge] | `entity_texture_features-7.2.8-1.21-neoforge.jar` | client | `core`, `rendering` | Custom entity textures. EMF needs this. |
 | EMF Compat: Core | `emf_compat_core_neoforge_1.21.1_2.4.0.jar` | client | `library`, `rendering` | EMF compat library. |
 | Fresh Animations | `FreshAnimations_v1.11.1_1.20+.zip` | client | `resource-pack`, `rendering` | Resource pack. Fresh Animations. |
-| Fresh Animations: Extensions | `FA-All_Extensions-v1.10.1.zip` | client | `resource-pack`, `rendering` | Resource pack. Fresh Animations extensions. |
+| Fresh Animations: Extensions | `FA-All_Extensions-v1.10.2.zip` | client | `resource-pack`, `rendering` | Resource pack. Fresh Animations extensions. |
 | Darkest Ages Mobs | `Darkest_Ages_Mobs-1.21.1_1.2.1.zip` | client | `resource-pack`, `rendering` | Resource pack. Darkest Ages mobs. |
 | Darkest Ages Mobs + Fresh Animations | `Darkest_Ages_Mobs+FA-1.21.1_1.2.1.zip` | client | `resource-pack`, `rendering` | Resource pack. Darkest Ages plus Fresh Animations. |
 | Boss Refreshed | `boss-refreshed-v2-1.19-1.21.zip` | client | `resource-pack`, `rendering` | Resource pack. Dragon, wither, warden, and elder guardian models. |

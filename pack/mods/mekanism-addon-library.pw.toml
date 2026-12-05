@@ -1,0 +1,13 @@
+name = "Mekanism Addon Library"
+filename = "mek_addon_lib-1.21.1-1.0.13.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "338f9457c8077cc90e253e1976a3ea221bcb7928"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 8744214
+project-id = 1607060
