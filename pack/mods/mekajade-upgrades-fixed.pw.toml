@@ -1,0 +1,13 @@
+name = "MekaJade Upgrades Fixed"
+filename = "mekajadeupgrades_fixed-1.0.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "a330b035fa13300e3371cd6c1e1e157a40a708d6"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9208844
+project-id = 1704421

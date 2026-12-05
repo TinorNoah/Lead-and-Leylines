@@ -2,7 +2,7 @@
 
 Target is whatever Minecraft + NeoForge are in [`pack/pack.toml`](../../pack/pack.toml). Re-check store pages before a file bump.
 
-**Status:** Create, FTB extras, Twilight Forest, Lost Cities, Aquamirae, Supplementaries, AE2, RS, Mekanism, Ars, Farmer's Delight, Spectrum, TaCZ guns, Vic's Point Blank, Epic Fight + ParCool, Ice and Fire CE. Remaining Create kitchen addons: [deferred.md](deferred.md).
+**Status:** Create, FTB extras, Twilight Forest, Aquamirae, Supplementaries, AE2, Mekanism, Ars, Farmer's Delight, Spectrum, TaCZ guns, Vic's Point Blank, Epic Fight + ParCool, Ice and Fire CE, Excessive Utilities, Zelda: Hyrule Terrors, Celestial Artifacts/Enchantments. Lost Cities, Refined Storage, Macaw's, and FramedBlocks are out. Remaining Create kitchen addons: [deferred.md](deferred.md).
 
 ## Chosen
 
@@ -15,7 +15,7 @@ Target is whatever Minecraft + NeoForge are in [`pack/pack.toml`](../../pack/pac
 | FTB Quests | `ftb-quests-neoforge-2101.1.36.jar` | both | Quest book. World data. ARR. |
 | The Twilight Forest | `twilightforest-1.21.1-4.8.3345-universal.jar` | both | Dimension. World data. Thread-safety addon still 1.20.1-only. Bosses Resurrection, Dungeons & Villages, and Twilight Endgame (Final Castle boss) are in. |
 | Twilight Endgame | `TwilightEndgame-1.0.0-1.21.1.jar` | both | Ruler of the Land at the Final Castle plateau. World data. |
-| The Lost Cities | `lostcities-1.21-8.4.4.jar` | both | City generation. World data. LC²H 4.2.3-LTS is in for multithreaded gen. |
+| The Lost Cities | — | — | Removed 2026-12-05 on request (alongside LC²H and Quantified API). |
 | Aquamirae | `aquamirae-neoforge-1.21.1-7.2.10.jar` | both | Ocean structures, boss, and items. World data. Requires GeckoLib and Fragmentum. Modrinth pin. |
 | Supplementaries | `supplementaries-1.21.1-3.9.9-neoforge.jar` | both | Decor and utility blocks. World data. Moonlight. |
 | Knight Lib | `knightlib-neoforge-1.21.1-2.0.3.jar` | both | Required by Olympus!. |
@@ -29,10 +29,7 @@ Target is whatever Minecraft + NeoForge are in [`pack/pack.toml`](../../pack/pac
 | Crystalix | `crystalix-3.0.1.jar` | both | Colored glass. World data. Framed Blocks optional, not installed. |
 | Chipped | `chipped-neoforge-1.21.1-4.0.2.jar` | both | Block variants. World data. ARR. Resourceful Lib + Athena. Block Variants stays the biome-wood set. |
 | Handcrafted | `handcrafted-neoforge-1.21.1-4.0.3.jar` | both | Furniture. World data. Terrarium Licence. Resourceful Lib. |
-| Macaw's Doors | `mcw-doors-1.1.5-mc1.21.1neoforge.jar` | both | Extra doors. World data. MIT. |
-| Macaw's Windows | `mcw-mcwwindows-2.4.2-mc1.21.1neoforge.jar` | both | Windows, blinds, shutters, and curtains. World data. ARR. |
-| Macaw's Fences and Walls | `mcw-mcwfences-1.2.1-mc1.21.1neoforge.jar` | both | Fences, walls, and gates. World data. MIT. |
-| Macaw's Furniture | `mcw-furniture-3.4.1-mc1.21.1neoforge.jar` | both | Furniture beside Supplementaries and Handcrafted. World data. ARR. |
+| Macaw's + FramedBlocks | — | — | Removed 2026-12-05 on request (all 7 Macaw's mods + FramedBlocks). |
 | Fusion (Connected Textures) | `fusion-1.3.15b-neoforge-mc1.21.1.jar` | client | Connected textures. ARR. Client only. Fusion 3D Items and Fusion Connected Glass are forced resource packs. Continuity stays out. |
 | Artifacts | `artifacts-neoforge-13.2.5.jar` | both | Exploration curios. World data. Curios integration is in the jar. |
 | Graveless | `graveless-neoforge-1.21.1-1.3.7.jar` | both | Replaces Epitaphs (2026-10-25). A ghost holds the dropped items at the death site; one click restores them. |
@@ -53,9 +50,9 @@ Target is whatever Minecraft + NeoForge are in [`pack/pack.toml`](../../pack/pac
 | FTB Essentials | `ftb-essentials-neoforge-2101.1.10.jar` | both | `/home` and related commands. ARR. |
 | FTB Ultimine | `ftb-ultimine-neoforge-2101.1.15.jar` | both | Vein mine. ARR. |
 | Farmer's Delight | `FarmersDelight-1.21.1-1.3.4.jar` | both | Kitchen. World data. Corn Delight, My Nether's Delight, Twilight's Flavors, Farmer's Cutting cutting-board recipes (ported to `lead-leylines-compat-recipes`, mods removed), Spice of Life Carrot, Autochef's Delight, Barbeque's Delight. Delightful still has no 1.21.1 NF file. |
-| Applied Energistics 2 | `appliedenergistics2-19.2.17.jar` | both | ME network. World data. GuideME, ExtendedAE, AdvancedAE, AE Additions, AE2 Things (beta), MEGA Things, WTLib, Applied Mekanistics, AEInfinityBooster, Crafting Tree, Schematic Energistics, Not Enough Patterns, AE2 Utility, Universal Press, Infinity Drives, Ars Énergistique (beta). |
-| Refined Storage | `refinedstorage-neoforge-2.0.9.jar` | both | RS 2. World data. Quartz Arsenal, Cable Tiers, Extra Disks (beta), ExtraStorage, Interdimensional Wireless Transmitter. |
-| Mekanism | `Mekanism-1.21.1-10.7.19.85.jar` | both | Machines. World data. Generators, Tools, More Machine, Extras, Elements (Patchouli), RS/Soph backpacks compat. Covers dropped (Sodium 0.8.13 mixin crash). |
+| Applied Energistics 2 | `appliedenergistics2-19.2.20.jar` | both | ME network. World data. GuideME, ExtendedAE, AdvancedAE, AE Additions, AE2 Things (beta), MEGA Things, WTLib, Applied Mekanistics, Mek Energistics, AEInfinityBooster, Crafting Tree, Schematic Energistics, Not Enough Patterns, AE2 Utility, Universal Press, Infinity Drives, Ars Énergistique (beta), BloodMagic AE2 Addition, Replication AE2 Bridge, Applied Create, MI AE2 Pattern Provider, OmniSequence: Transfinite, UFO FUTURE, Forever Production Monitor, Crazy AE, Applied Singulo. |
+| Refined Storage | — | — | Removed 2026-12-05 on request (all 10 RS mods/addons; EdivadLib stays for DimStorage). |
+| Mekanism | `Mekanism-1.21.1-10.7.19.85.jar` | both | Machines. World data. Generators, Tools, Additions, More Machine, Extras, Elements (Patchouli), Atomic Additions, Robit Workforce, More Thermal Evaporation, Mekanism:Utilities, TFMG Compat, ReplicateMekanism, Create Mek Heat, XNet Gases, MekaJade Upgrades Fixed, Mekanistic Routers, Soph backpacks compat. Covers dropped (Sodium 0.8.13 mixin crash). |
 | Ars Nouveau | `ars_nouveau-1.21.1-5.13.1.jar` | both | Spellcrafting. World data. Additions, Creo, Elemental, Elemancy, Controle, Technica, Flavors & Delight, Énergistique. Refresh is a forced client texture pack. |
 | Spectrum | `spectrum-1.12.7-1.21.1-neo.jar` | both | Progression magic. World data. Revelationary + Modonomicon. |
 | Alchemistry | `alchemistry-1.21.1-2.4.5.jar` | both | Chemistry. World data. AlchemyLib + ChemLib. |

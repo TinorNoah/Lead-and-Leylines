@@ -1,0 +1,13 @@
+name = "Replication AE2 Bridge"
+filename = "rep_ae2_bridge-3.2.0.4.0-neoforge-1.21.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "b401c2f861e5f15b0c4547659e2106dc954d3139"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 10025726
+project-id = 1264781

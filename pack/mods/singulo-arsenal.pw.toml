@@ -1,0 +1,8 @@
+name = "Singulo Arsenal"
+filename = "Singulo-Arsenal-0.3.3-1.21.1N.jar"
+side = "both"
+
+[download]
+url = "https://edge.forgecdn.net/files/9820/898/Singulo-Arsenal-0.3.3-1.21.1N.jar"
+hash-format = "sha1"
+hash = "b0ce5ac32ea0cd9b9ff0b7a17ea7a2ab1432f2fc"

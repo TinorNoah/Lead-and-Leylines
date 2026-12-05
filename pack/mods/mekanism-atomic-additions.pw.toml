@@ -1,0 +1,8 @@
+name = "Mekanism: Atomic Additions"
+filename = "AtomicAdditions-1.21.1-1.1.1.jar"
+side = "both"
+
+[download]
+url = "https://edge.forgecdn.net/files/9866/234/AtomicAdditions-1.21.1-1.1.1.jar"
+hash-format = "sha1"
+hash = "644db179e80e88a802be70d19c6704823e2fe750"

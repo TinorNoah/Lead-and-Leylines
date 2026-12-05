@@ -1,0 +1,13 @@
+name = "Tijōn's Epic Arsenal [TACZ + EF]"
+filename = "epicarsenal-1.0.5-mc1.21.1-neoforge.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "3432a2c723ca4f623f183d9cf1ec072c0f086310"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9595737
+project-id = 1426104

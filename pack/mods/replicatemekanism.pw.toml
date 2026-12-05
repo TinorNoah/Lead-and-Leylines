@@ -1,0 +1,13 @@
+name = "ReplicateMekanism"
+filename = "replicatemekanism-neoforge-1.21.1-1.5.6.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "0553c222ff4a6c326175cdf56a1633f0b19fce4b"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9625473
+project-id = 1562720

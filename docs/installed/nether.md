@@ -8,7 +8,7 @@ Each mod is listed once. Decision notes stay in [`docs/mods/`](../mods/manifest.
 
 | Mod | File | Side | Tags | What it adds |
 |---|---|---|---|---|
-| BetterNether: New Dawn | `BetterNether-21.0.31.jar` | both | `core`, `worldgen`, `nether`, `world-data` | Nether biomes and blocks. |
+| BetterNether: New Dawn | `BetterNether-21.0.32.jar` | both | `core`, `worldgen`, `nether`, `world-data` | Nether biomes and blocks. |
 | Amplified Nether | `Amplified_Nether_26.2_v1.2.16.jar` | both | `core`, `worldgen`, `nether`, `world-data` | Taller Nether terrain. |
 | Eternal Nether | `EternalNether-v21.1.3-1.21.1-NeoForge.jar` | both | `core`, `worldgen`, `nether`, `world-data` | Extra Nether biomes. |
 | Infernal Expansion Redux | `infernalexp-neoforge-1.21.1-0.3.22.jar` | both | `core`, `worldgen`, `nether`, `world-data` | Nether biomes and mobs. |

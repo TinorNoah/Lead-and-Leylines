@@ -6,10 +6,6 @@ const ServerPlayer = Java.loadClass('net.minecraft.server.level.ServerPlayer')
 const ResourceLocation = Java.loadClass('net.minecraft.resources.ResourceLocation')
 
 const DIMENSION_LOCKS = {
-  'lostcities:lostcity': {
-    adv: 'armageddon_mod:the_iron_keeper',
-    msg: 'The Metropolis Rift is sealed. Defeat The Iron Colossus to unlock the Outer Lost Cities.',
-  },
   'twilightforest:twilight_forest': {
     adv: 'armageddon_mod:the_emerald_keeper',
     msg: 'The Emerald Seal binds the Verdant Veil. Defeat Arion, Tyrant of the Emerald Wrath.',

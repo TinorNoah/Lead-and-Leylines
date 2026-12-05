@@ -12,12 +12,12 @@ Copied from [`pack/pack.toml`](pack/pack.toml). Change that file when bumping; d
 |---|---|
 | Pack | Lead and Leylines |
 | Author | TinorNoah |
-| Pack version | 0.3.0 |
+| Pack version | 0.3.1 |
 | Minecraft | 1.21.1 |
 | Mod loader | NeoForge 21.1.267 |
 | Java | 21 (`pack/user_jvm_args.txt`: `-XX:+UseG1GC`) |
 | Packwiz format | packwiz:1.1.0 |
-| Mods | Performance stack plus Create, Mekanism and Modern Industrialization, FTB Quests, logistics (XNet, Modern Dynamics), storage (Applied Energistics 2, Refined Storage), JEI, biomes, Jade, and worldgen (see [docs/mods/manifest.md](docs/mods/manifest.md)) |
+| Mods | Performance stack plus Create, Mekanism and Modern Industrialization, FTB Quests, logistics (XNet, Modern Dynamics), storage (Applied Energistics 2), JEI, biomes, Jade, and worldgen (see [docs/mods/manifest.md](docs/mods/manifest.md)) |
 
 A git tag `vX.Y.Z` must match pack version `X.Y.Z`. Tags `v0.0.1`–`v0.0.9` already shipped as 1.20.1 Forge; do not reuse them. The first 1.21.1 NeoForge GitHub/store ship is `v0.1.0`.
 

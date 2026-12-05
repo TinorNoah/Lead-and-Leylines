@@ -1,0 +1,13 @@
+name = "Mekanism The Factory Must Grow Compatibility"
+filename = "mekanism_tfmg_compat-0.4-1.21.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "c9d5b74e44335f32014feac0b42eed35df1f184a"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 8334108
+project-id = 1087826

@@ -1028,20 +1028,6 @@
       "priority": 50
     },
     {
-      "id": "ll_ns_refinedstorage",
-      "texture": "tooltipoverhaul:textures/overlay/battle_frame.png",
-      "namespace": "refinedstorage",
-      "gradientType": "custom",
-      "borderType": "gradient",
-      "gradientColors": [
-        "#6168D8",
-        "#31368C",
-        "#151847"
-      ],
-      "specialEffect": "fireflies_2",
-      "priority": 50
-    },
-    {
       "id": "ll_ns_ars_nouveau",
       "texture": "tooltipoverhaul:textures/overlay/cavemen_frame.png",
       "namespace": "ars_nouveau",

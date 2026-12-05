@@ -1,0 +1,8 @@
+name = "TACZ Bullet Proof Enchant"
+filename = "bulletarmorenchant-2.1-1.21.1.jar"
+side = "both"
+
+[download]
+url = "https://edge.forgecdn.net/files/9940/661/bulletarmorenchant-2.1-1.21.1.jar"
+hash-format = "sha1"
+hash = "7ccc1c335ea204355ec040a6629888aa433d89fc"

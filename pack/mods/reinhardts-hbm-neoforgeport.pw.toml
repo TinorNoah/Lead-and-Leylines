@@ -1,13 +1,13 @@
 name = "Reinhardt's HBM NeoforgePort"
-filename = "reinhardtshbm-R26112201.jar"
+filename = "reinhardtshbm-R26120201.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "9bcef58dbb0f5d0a54b4101d1c0fb356cd82e3a2"
+hash = "5edd72f0e672085ea37dee6f27a6faa53b3b7183"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 9742864
+file-id = 9960288
 project-id = 1695029

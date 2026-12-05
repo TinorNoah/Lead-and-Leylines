@@ -12,10 +12,10 @@ Each mod is listed once. Decision notes stay in [`docs/mods/`](../mods/manifest.
 | Colorful Hearts | `colorfulhearts-neoforge-1.21.1-10.5.9.jar` | client | `core`, `client-qol` | Heart colors. |
 | Colourful Everywhere | `colourfuleverywhere-1.21-1.3.6.jar` | client | `core`, `client-qol` | Recolours GUIs with shader presets (NeoForge OptiGUI stand-in). |
 | Simple Menu | `simplemenu-1.21.1-2.4.jar` | client | `core`, `client-qol` | Draws the pack's title art behind the vanilla menu buttons. |
-| Client Tweaks | `clienttweaks-neoforge-1.21.1-21.1.15.jar` | both | `core`, `client-qol` | Small client annoyance toggles. |
+| Client Tweaks | `clienttweaks-neoforge-1.21.1-21.1.16.jar` | both | `core`, `client-qol` | Small client annoyance toggles. |
 | Bad Wither No Cookie - Reloaded | `bwncr-neoforge-1.21.1-3.20.4.jar` | client | `core`, `client-qol` | Mutes wither, dragon, and raid music. |
 | Default Options | `defaultoptions-neoforge-1.21.1-21.1.8.jar` | client | `core`, `client-qol` | Applies pack keybinds and options. |
-| Controlling | `Controlling-neoforge-1.21.1-19.0.5.jar` | client | `core`, `client-qol` | Search keybinds. |
+| Controlling | `Controlling-neoforge-1.21.1-19.0.7.jar` | client | `core`, `client-qol` | Search keybinds. |
 | Mouse Tweaks | `MouseTweaks-neoforge-mc1.21-2.26.1.jar` | client | `core`, `client-qol` | Drag and scroll item moving. |
 | More Mouse Tweaks | `moremousetweaks-neoforge-1.1.1+1.21.1.jar` | client | `addon`, `client-qol` | More mouse inventory moves beside Mouse Tweaks. |
 | Inventory Essentials | `inventoryessentials-neoforge-1.21.1-21.1.20.jar` | client | `core`, `client-qol` | Hotbar tool and block auto-refill plus armor-set swap. |
@@ -34,7 +34,7 @@ Each mod is listed once. Decision notes stay in [`docs/mods/`](../mods/manifest.
 | ResourcePackCached | `rpc-1.3.0+1.21-1.21.11-neoforge.jar` | client | `core`, `client-qol`, `optimizer` | Caches resource-pack loading. |
 | Async Logger | `asynclogger-2.2.3+1.21.1-neoforge.jar` | client | `core`, `client-qol`, `optimizer` | Logging off the client thread. |
 | AmbientSounds 6 | `AmbientSounds_NEOFORGE_v6.3.11_mc1.21.1.jar` | both | `core`, `client-qol` | Ambient soundscapes. |
-| CreativeCore | `CreativeCore_NEOFORGE_v2.13.56_mc1.21.1.jar` | both | `library`, `client-qol` | Library AmbientSounds uses. |
+| CreativeCore | `CreativeCore_NEOFORGE_v2.13.57_mc1.21.1.jar` | both | `library`, `client-qol` | Library AmbientSounds uses. |
 | NeoAuth | `NeoAuth-1.21.1-1.0.1.jar` | client | `core`, `client-qol` | Microsoft auth helper. |
 | Global Packs | `globalpacks-neoforge-1.21.1-21.0.6.jar` | both | `core`, `client-qol` | Loads the pack's required resource and data packs. |
-| Another Config Manager | `another_config_manager-1.1.0.0.0-neoforge-1.21.1.jar` | client | `core`, `client-qol` | In-game browser and editor for every mod config. |
+| Another Config Manager | `another_config_manager-1.1.0.0.0-neoforge-1.21.1.jar` | both | `core`, `client-qol` | In-game browser and editor for every mod config. Required on servers by Iskandert's Library. |

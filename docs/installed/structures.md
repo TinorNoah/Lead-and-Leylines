@@ -43,18 +43,15 @@ Each mod is listed once. Decision notes stay in [`docs/mods/`](../mods/manifest.
 
 | Mod | File | Side | Tags | What it adds |
 |---|---|---|---|---|
-| Epic Structures: Villages  | `epic-structures-villages-2.0.0.jar` | both | `core`, `structure`, `worldgen`, `world-data` | Rebuilt villages. |
+| Epic Structures: Villages  | `Epic-Villages-2.0.1.jar` | both | `core`, `structure`, `worldgen`, `world-data` | Rebuilt villages. |
 | Epic Structures: Witch Huts | `Epic Witch Huts v1.3.1.jar` | both | `core`, `structure`, `worldgen`, `world-data` | Rebuilt witch huts. |
 | Epic Structures: Jungle Temples | `Epic Jungle Temples v1.0.2.jar` | both | `core`, `structure`, `worldgen`, `world-data` | Rebuilt jungle temples. |
 | Epic Structures: Igloo | `epic-structures-igloo-1.0.5 1.21+ 26+.jar` | both | `core`, `structure`, `worldgen`, `world-data` | Cozy igloos of varying sizes. |
 | Create: Sky Village | `create_sky_village-0.0.38 NeoForge 1.21.1.jar` | both | `addon`, `structure`, `worldgen`, `create`, `world-data` | Villages made of Create blocks. |
 | MMR - Moog's Mineshafts Reimagined | `MoogsMineshaftsReimagined-universal-1.21-1.1.0.jar` | both | `core`, `structure`, `worldgen`, `world-data` | Rebuilt mineshafts. |
-| Moog's Structure Lib (moogs_structures) | `MoogsStructureLib-neoforge-1.21.1-3.4.2.jar` | both | `library`, `structure`, `worldgen` | Library Moog's structures need. |
+| Moog's Structure Lib (moogs_structures) | `MoogsStructureLib-neoforge-1.21.1-4.1.0.jar` | both | `library`, `structure`, `worldgen` | Library Moog's structures need. |
 | Luki's Ancient Cities | `lukis-ancient-cities-v1.2.jar` | both | `core`, `structure`, `worldgen`, `world-data` | New ancient city layouts. |
 | Luki's Woodland Mansions | `lukis-woodland-mansions-v1.0-1.21-1.21.4.jar` | both | `core`, `structure`, `worldgen`, `world-data` | New woodland mansion layouts. |
-| The Lost Cities | `lostcities-1.21-8.4.8.jar` | both | `core`, `structure`, `worldgen`, `world-data` | Ruined city worldgen. |
-| [LC²H] \| Lost Cities: Multithreaded | `lc2h-omni-4.3.1-LTS.jar` | both | `addon`, `structure`, `worldgen`, `world-data` | Multithreaded Lost Cities generation. |
-| [QAPI] \| Quantified API | `quantified api-omni-2.2.4.jar` | both | `library`, `structure`, `worldgen` | Library Lost Cities: Multithreaded needs. |
 | Compat Structure | `compatstructures-1.0.3.jar` | both | `compat`, `structure`, `worldgen`, `world-data` | Structures that bridge other structure mods. |
 | Compat API | `compatapi-1.0.3.jar` | both | `library`, `structure` | Library Compat Structure needs. |
 | Towns and Towers | `t_and_t-fabric-neoforge-1.13.11.jar` | both | `core`, `structure`, `worldgen`, `world-data` | Architectural biome villages, keeps, pillager outposts, and ships. |

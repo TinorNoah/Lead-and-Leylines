@@ -1,0 +1,13 @@
+name = "Modern Industrialization AE2 Pattern Provider"
+filename = "mi_ae2_pattern_provider-1.3.6-1.21.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "495fbdb8d0d9124c273bf5dfbbf5184b27f15435"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9588367
+project-id = 1786281

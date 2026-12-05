@@ -1,0 +1,13 @@
+name = "Mekanism:Utilities"
+filename = "mekanism_utilities-1.21.1-1.4.10.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "52c7576b5337d2571aaf2adb7bc98c574280a54d"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 8836880
+project-id = 1547038

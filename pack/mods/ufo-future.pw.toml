@@ -1,0 +1,13 @@
+name = "UFO FUTURE"
+filename = "ufo-3.0.5.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "8008bb9df3675bf0927f81b20acca33ec5bfadfe"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9760881
+project-id = 1372445

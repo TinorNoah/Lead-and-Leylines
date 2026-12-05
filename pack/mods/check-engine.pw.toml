@@ -1,13 +1,13 @@
 name = "Check Engine"
-filename = "checkengine-neoforge-1.21.1-0.25.0.jar"
+filename = "checkengine-neoforge-1.21.1-0.26.0.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "f132497e2eda4d108948f5063e663d0a3a573716"
+hash = "5ba557ae8f69860862e8982020ed1d80d8c1a4c4"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 9851378
+file-id = 9966418
 project-id = 1730396

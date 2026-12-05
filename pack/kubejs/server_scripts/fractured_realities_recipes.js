@@ -43,7 +43,7 @@ ServerEvents.recipes(event => {
     D: 'bosses_of_mass_destruction:obsidian_heart',
   }).id('lead_leylines:gated_alchemistry_combiner')
 
-  // Gate AE2 & Refined Storage Controllers to Tier 4 (Chromatic Abyss / Electric)
+  // Gate AE2 Controller to Tier 4 (Chromatic Abyss / Electric)
   event.remove({ output: 'ae2:controller' })
   event.shaped('ae2:controller', [
     'SES',
@@ -55,19 +55,6 @@ ServerEvents.recipes(event => {
     C: 'modern_industrialization:electronic_circuit',
     X: 'deeperdarker:reinforced_echo_shard',
   }).id('lead_leylines:gated_ae2_controller')
-
-  event.remove({ output: 'refinedstorage:controller' })
-  event.shaped('refinedstorage:controller', [
-    'QEQ',
-    'CXC',
-    'QMQ',
-  ], {
-    Q: 'refinedstorage:quartz_enriched_iron',
-    E: 'armageddon_mod:elvenite_ingot',
-    C: 'modern_industrialization:electronic_circuit',
-    X: 'deeperdarker:reinforced_echo_shard',
-    M: 'refinedstorage:machine_casing',
-  }).id('lead_leylines:gated_rs_controller')
 
   // Gate Marvel Suit Table (Tier 1: Terra-Prime)
   event.remove({ output: 'marvel:suit_table' })
@@ -221,20 +208,6 @@ ServerEvents.recipes(event => {
     N: 'minecraft:nether_star',
     Q: 'modern_industrialization:quantum_circuit',
   }).id('lead_leylines:gated_aeinfinity_dimension_card')
-
-  // Gate Refined Storage Interdimensional Wireless Transmitter (keep coloring/* dye recipes)
-  event.remove({ id: 'interdimensionalwirelesstransmitter:interdimensional_wireless_transmitter' })
-  event.shaped('interdimensionalwirelesstransmitter:interdimensional_wireless_transmitter', [
-    'WHW',
-    'AEA',
-    'WQW',
-  ], {
-    W: 'refinedstorage:wireless_transmitter',
-    H: 'armageddon_mod:helionite_ingot',
-    A: 'mekanism:pellet_antimatter',
-    E: 'minecraft:elytra',
-    Q: 'modern_industrialization:quantum_circuit',
-  }).id('lead_leylines:gated_rs_interdim_transmitter')
 
   // Gate Infinity Storage Drives (Tier 7: Blood/Zenith & Antimatter)
   event.remove({ id: 'infinitystorage:empty_infinity_drive' })
@@ -660,17 +633,6 @@ ServerEvents.recipes(event => {
     S: 'modern_industrialization:singularity',
     R: 'replication:replicator',
   }).keepIngredient('kubejs:omniversal_core').id('lead_leylines:postgame_mi_replicator')
-
-  event.shaped('refinedstorage:creative_controller', [
-    'OEO',
-    'QCQ',
-    'OEO',
-  ], {
-    O: 'kubejs:omniversal_core',
-    E: 'advanced_ae:quantum_core',
-    Q: 'modern_industrialization:quantum_circuit',
-    C: 'refinedstorage:controller',
-  }).keepIngredient('kubejs:omniversal_core').id('lead_leylines:postgame_rs_creative_controller')
 
   // Allow cloning Sovereign's Crown for multiplayer teammates once awakened
   event.shaped('kubejs:sovereigns_crown', [

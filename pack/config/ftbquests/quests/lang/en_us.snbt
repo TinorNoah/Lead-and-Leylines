@@ -487,7 +487,7 @@
 	quest.2000000000001001.title: "Arrival at Bastion Zero"
 	quest.2000000000001001.quest_subtitle: "The Ruined Crossroads"
 	quest.2000000000001001.quest_desc: [
-		"Seven realities slammed together here. Bastion Zero's 96-block safe-zone keeps hostiles out while you scavenge the surrounding Lost Cities and medieval towns."
+		"Seven realities slammed together here. Bastion Zero's 96-block safe-zone keeps hostiles out while you scavenge the surrounding ruins and medieval towns."
 		"Speak to Commander Vance, Archivist Lyra, Warden Kael, and Dr. Aris Solis. Six Reality Keystones are needed to repair the Shattered Rift Anchor."
 	]
 	quest.2000000000001005.title: "Brass \\& Kinetic Salvage"
@@ -501,14 +501,9 @@
 		"Craft Armageddon's Iron Remote using Create Andesite, Brass, and Copper. Summon The Iron Colossus on open ground away from Bastion Zero."
 	]
 	quest.200000000000100D.title: "The Iron Keeper"
-	quest.200000000000100D.quest_subtitle: "Unlocks Iron \\& Outer Lost Cities"
+	quest.200000000000100D.quest_subtitle: "Unlocks Iron \\& TaCZ Firearms"
 	quest.200000000000100D.quest_desc: [
-		"Defeat The Iron Colossus! Breaking the Iron Seal unlocks Iron gear, TaCZ firearms, Marvel's Suit Table, and the Outer Lost Cities dimension."
-	]
-	quest.2000000000001012.title: "Outer Metropolis"
-	quest.2000000000001012.quest_subtitle: "Enter lostcities:lostcity"
-	quest.2000000000001012.quest_desc: [
-		"The Outer Lost Cities dimension is now unlocked. Scavenge skyscrapers for tactical loot, early Marvel components, and Create/MI scrap."
+		"Defeat The Iron Colossus! Breaking the Iron Seal unlocks Iron gear, TaCZ firearms, and Marvel's Suit Table."
 	]
 	quest.2000000000001016.title: "The Gold Keeper"
 	quest.2000000000001016.quest_subtitle: "Strange Coin -> Goblin Lord"
@@ -607,9 +602,9 @@
 		"Conquer Luki's Ancient Cities, slay The Warden for a Heart of the Deep, and open the portal to Deeper and Darker's Otherside."
 	]
 	quest.2000000000001061.title: "Digital Storage Gate"
-	quest.2000000000001061.quest_subtitle: "AE2 or Refined Storage Controller"
+	quest.2000000000001061.quest_subtitle: "AE2 ME Controller"
 	quest.2000000000001061.quest_desc: [
-		"Both AE2 and Refined Storage Controllers require MI Electronic Circuits, Reinforced Echo Shards, and Elvenite (or pick your network once Elvenite drops)."
+		"The AE2 ME Controller requires MI Electronic Circuits, Reinforced Echo Shards, and Elvenite."
 	]
 	quest.2000000000001065.title: "Sci-Fi Firearms"
 	quest.2000000000001065.quest_subtitle: "Voltex Nanites -> Point Blank"
@@ -786,9 +781,9 @@
 		"Victory grants the Omniversal Core and stabilizes the Confluence forever."
 	]
 	quest.2000000000001109.title: "Post-Game: Omniversal Mastery"
-	quest.2000000000001109.quest_subtitle: "MI Replicator \\& Creative Storage"
+	quest.2000000000001109.quest_subtitle: "MI Replicator \\& Crown Cloning"
 	quest.2000000000001109.quest_desc: [
-		"Use your Omniversal Core (kept as catalyst!) to craft the Modern Industrialization Replicator and Refined Storage Creative Controller, or duplicate Sovereign's Crowns for your whole team!"
+		"Use your Omniversal Core (kept as catalyst!) to craft the Modern Industrialization Replicator, or duplicate Sovereign's Crowns for your whole team!"
 	]
 	chapter.200000000000110D.title: "Create, Storage \\& Travel"
 	chapter.200000000000110D.chapter_subtitle: "Kinetics, Digital Networks \\& Tempad"
@@ -801,11 +796,6 @@
 	quest.2000000000001113.quest_subtitle: "Gated by MI Electronic Circuits \\& Elvenite"
 	quest.2000000000001113.quest_desc: [
 		"Once you reach Tier 4 (Spectrum + Otherside + Elvenite), craft the ME Controller and scale into ExtendedAE / AdvancedAE / MEGA Cells."
-	]
-	quest.2000000000001118.title: "Refined Storage"
-	quest.2000000000001118.quest_subtitle: "Parallel Digital Storage Path"
-	quest.2000000000001118.quest_desc: [
-		"Prefer Refined Storage? Its Controller shares the exact same Tier 4 gate (MI Electronic Circuit + Reinforced Echo Shard + Elvenite) and unlocks ExtraStorage \\& Quartz Arsenal."
 	]
 	quest.200000000000111C.title: "Tempad Travel"
 	quest.200000000000111C.quest_subtitle: "Gated to Tier 5 — Respects Dimension Locks"

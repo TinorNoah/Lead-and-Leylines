@@ -1,0 +1,13 @@
+name = "AE2AddonLib"
+filename = "AE2AddonLib-1.0.3-1.21.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "acabed2096609ecd5467f08d86c9b0d09d7d93c6"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 7222312
+project-id = 1366135

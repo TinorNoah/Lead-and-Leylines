@@ -1,0 +1,13 @@
+name = "Mythic Upgrades"
+filename = "mythicupgrades-neoforge-1.21.1-5.1.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "d07cdff6f50222eb5f6810322b08719f75fe1aa9"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 8999833
+project-id = 663567

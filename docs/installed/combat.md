@@ -23,6 +23,8 @@ Each mod is listed once. Decision notes stay in [`docs/mods/`](../mods/manifest.
 | Epic Fight: BK's Poise & Stance | `epicfight_poise-5.0.0-neoforge.jar` | both | `addon`, `melee`, `epic-fight` | Replaces Epic Fight stagger with a poise bar. |
 | Epic Fight:BK's Weapon Skills | `bks_weapon_arts-3.0.0-neoforge.jar` | both | `addon`, `melee`, `epic-fight` | Swappable weapon skills for Epic Fight. |
 | Epic Fight:BK's Armaments | `er_animations-5.0.0-neoforge.jar` | both | `addon`, `melee`, `epic-fight` | Extra Epic Fight weapons and movesets. |
+| Cataclysm epicfight stun compat | `cataclysm_epicfight_stun_compat-neoforge-1.0.jar` | both | `compat`, `melee`, `boss`, `epic-fight` | Applies Epic Fight hit-stun to L_Ender's Cataclysm boss attacks. |
+| epicfight global stun | `epicfight_globalstun-1.21.1-1.1.jar` | both | `library`, `melee`, `epic-fight` | Global Epic Fight stun library used by Cataclysm stun compat. |
 
 ## Movement
 

@@ -19,7 +19,7 @@ Hard rules for adding, removing, updating, or configuring mods. Read before any 
 | Structure / biome finder | Explorer's Compass / Nature's Compass | Structure Compass |
 | Trinkets | Curios | Accessories (and Spell Engine stacks needing it) |
 | Logistics | Modern Dynamics, XNet (+ McJtyLib / RFTools Base), Simple Conveyor Belts, Modular Routers | Pipez, Pipez Lag Fix |
-| Storage | AE2 **and** Refined Storage (keep both); Flux Networks beside Applied Flux | — |
+| Storage | AE2 (+ Flux Networks beside Applied Flux) | Refined Storage |
 | Pregen | `/neoforge generate` + Bye?Pregen! | Chunk Pregenerator, Carbon Config, Noisium / NoisiumForked |
 | Melee / movement | Epic Fight + ParCool | Better Combat, Epic Fight Nightfall (+ Invincible Lib), Fresh Moves, Fresh Animations Player Extension |
 | Guns | Official 1.21.1 TaCZ (CF 1028108) + Vic's Point Blank | Warzone pack (encrypted), TaCZ Blueprints Reforged, TaCZ Gunslights / lights, Immersive Ballistic, TaCZ Tweaks, Point Blank: Recipe / Jelly / Interaction |
@@ -50,13 +50,14 @@ Hard rules for adding, removing, updating, or configuring mods. Read before any 
 - Ars Elemental 0.7.10.4: 0.7.11.2 bundles Sauce that crashes dedicated servers.
 - Berezka's library on the 1.2.9.5 fix, not the beta.
 - Apotheosis 8.9.0 travels with Apokinetics 1.0.12, Compats 0.2.6, irons_apothic 2.2.8.
-- Tesseract API 1.12.21 + MI 2.5.13 + EI 1.16.5 + BK's Armaments `5.0.0-neoforge`: exact-pinned by `leylines_patches`.
+- Tesseract API 1.12.21 + MI 2.5.13 + EI 1.16.5 + BK's Armaments `5.0.0-neoforge` + Sophisticated Tactical Backpacks `2.1.0`: exact-pinned by `leylines_patches`.
 - Building Gadgets 21.1.1 with Logistics Networks 1.18.0.
-- Projects with `allowModDistribution = false` (Simply More, Overgeared: Universal Compatibility, Farmer's Spell 'n Spell Book, Fresh Animations Extensions, Easy NPC) use a direct CurseForge CDN `[download] url`, not `metadata:curseforge`, or `packwiz-installer` aborts.
+- Projects with `allowModDistribution = false` (Simply More, Overgeared: Universal Compatibility, Farmer's Spell 'n Spell Book, Fresh Animations Extensions, Easy NPC, Mekanism: Atomic Additions, TACZ Bullet Proof Enchant, Cataclysm of Chaos, Simply Swords: Cataclysm, Cataclysm: SpellBosses, Applied Singulo, Singulo Arsenal, Industrial Foregoing: Additional) use a direct CurseForge CDN `[download] url`, not `metadata:curseforge`, or `packwiz-installer` aborts.
+- Kept out: Infinity Cave (`minecraft = [1.21,1.21.1)` excludes 1.21.1 + overrides Overworld `dimension_type` / `noise_settings`), Create Nuclear & Mekanism: Radiation (1.0 crashes `DEDICATED_SERVER` via `RuntimeDistCleaner` on `Screen` inside `CnmRadiationMod`), Cataclysmic Arsenal (deferred — 82.6 MB + 5 SLM/shader libs).
 
 ## Sides that matter
 
-- `both`: JEI, MezzConfig, JEI QuickCraft, JEI Stuff, Connectivity, `leylines_patches`, KubeJS, server-logic optimizers.
+- `both`: JEI, MezzConfig, JEI QuickCraft, JEI Stuff, Connectivity, `leylines_patches`, KubeJS, server-logic optimizers, Another Config Manager (required on servers by Iskandert's Library / Replication AE2 Bridge).
 - `client`: Epic Fight × Curios Compat (loads client classes on servers), Inventory Essentials, Just Enough Threads.
 
 ## Configs to keep

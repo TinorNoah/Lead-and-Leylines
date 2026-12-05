@@ -12,6 +12,7 @@ Each mod is listed once. Decision notes stay in [`docs/mods/`](../mods/manifest.
 | Simply More | `simplymore-forge-1.3.0_alpha.jar` | both | `addon`, `melee`, `world-data` | More Simply Swords weapon types. |
 | Simply Tooltips | `SimplyTooltips-neoforge-0.1.5.jar` | both | `addon`, `melee` | Simply Swords weapon tooltips. Renders only tagged Simply Swords items. |
 | simplyswords create lines | `simplyswords_create_lines-1.0.5-neoforge-1.21.1.jar` | both | `compat`, `melee`, `create`, `world-data` | Create production lines for Simply Swords weapons. |
+| Simply Swords: Cataclysm | `simplycataclysm-1.0.2+1.21.1+neoforge.jar` | both | `compat`, `melee`, `world-data` | Cataclysm-themed Simply Swords weapons. |
 
 ## Timeless and Classics Zero
 
@@ -32,13 +33,15 @@ Each mod is listed once. Decision notes stay in [`docs/mods/`](../mods/manifest.
 | Berezka's library | `berezka_api-1.2.9.5-fix-neoforge-1.21.1.jar` | both | `library`, `guns`, `tacz` | Library Just Enough TaCZ needs. |
 | EMF Compat: TACZ | `emf_compat_tacz_neoforge_1.21.1_1.1.0.jar` | client | `compat`, `guns`, `tacz` | Entity Model Features support for guns. |
 | Don't Punch My TACZ | `dont-punch-my-tacz-v0.5.2-1.21.1-neo.jar` | client | `compat`, `guns`, `tacz` | Hides Punchy fists while a gun is held. |
-| Epic Fight × TacZ First-Person Compat | `epictaczcompat_1.21.1_0.6.0.jar` | client | `compat`, `guns`, `tacz`, `epic-fight` | First-person TaCZ aim while Epic Fight is installed. |
+| Tijōn's Epic Arsenal [TACZ + EF] | `epicarsenal-1.0.5-mc1.21.1-neoforge.jar` | both | `compat`, `guns`, `epic-fight`, `tacz` | Epic Fight combat movesets, aiming, and animations for TaCZ firearms. |
+| ArcaneMag - TaCZ × Iron's Spells Addon | `arcane_mag-1.21.1-1.1.1.jar` | both | `compat`, `guns`, `magic`, `irons-spells`, `tacz` | Triggers Iron's Spells casts and mana magazines from TaCZ guns. |
+| TACZ Bullet Proof Enchant | `bulletarmorenchant-2.1-1.21.1.jar` | both | `addon`, `guns`, `tacz` | Bullet Proof armor enchantment that reduces TaCZ firearm damage. |
 | Apotheosis Modern Ragnarok: Zero | `apotheosis_modern_ragnarok-neoforge-1.21.1-tacz1.2.0-8.0.0.jar` | both | `compat`, `guns`, `apotheosis`, `tacz` | Apotheosis affixes on TaCZ guns. |
 | TACZ Armed Pillagers | `pillagerguns-neoforge-1.21.1-1.1.0.jar` | both | `addon`, `guns`, `tacz` | Pillagers spawn with guns. |
 | TACZ Armed Piglins | `armedpiglins-neoforge-1.21.1-1.0.0.jar` | both | `addon`, `guns`, `tacz` | Piglins spawn with guns. |
 | TACZ Armed Skeletons | `armedskeletons-neoforge-1.21.1-1.0.0.jar` | both | `addon`, `guns`, `tacz` | Skeletons spawn with guns. |
 | TACZ Bandits | `tacz_bandits-1.3.jar` | both | `addon`, `guns`, `tacz` | Gun-using bandits. |
-| TACZ Turrets | `tacz_turrets-neoforge-4.4.1-1.21.1.jar` | both | `addon`, `guns`, `tacz` | Placeable gun turrets. |
+| TACZ Turrets | `tacz_turrets-neoforge-4.6.0-1.21.1.jar` | both | `addon`, `guns`, `tacz` | Placeable gun turrets. |
 | [TaCZ] [SBW] Tactical Breaching | `tactical_breaching-tacz-sbw-neoforge-1.21.1-1.0.7.jar` | both | `addon`, `guns`, `tacz` | Door-breaching charges. |
 | Elite X Quality Guns (TACZ) | `Elite X Quality Guns NeoForge v6.1 - 1.21.1 Hotfix.jar` | both | `addon`, `guns`, `tacz` | Extra gun set. |
 | [UNOFFICIAL] LesRaisins Tactical Equipements | `LesRaisins-Tactical-Equipements-1.21.1-0.4.3.jar` | both | `addon`, `guns`, `tacz` | LesRaisins tactical gear. |

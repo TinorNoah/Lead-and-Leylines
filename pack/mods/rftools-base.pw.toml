@@ -1,13 +1,13 @@
 name = "RFTools Base"
-filename = "rftoolsbase-1.21-6.0.12.jar"
+filename = "rftoolsbase-1.21-6.0.13.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "a1d4b4ad94623def2c2ac824b9dfcffee090ac7c"
+hash = "220c27749dea01932948355c374adda2b5ede368"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 9753020
+file-id = 9869096
 project-id = 326041

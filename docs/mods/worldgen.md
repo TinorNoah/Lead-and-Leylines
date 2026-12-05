@@ -2,7 +2,7 @@
 
 Target is whatever Minecraft + NeoForge are in [`pack/pack.toml`](../../pack/pack.toml). Re-check store pages before a file bump.
 
-**Status:** Lithostitched, Terralith, Nullscape, Regions Unexplored, Oh The Biomes We've Gone, Feature Recycler, structure mods, Lost Cities, Bye?Pregen! for generation cost. Tectonic is out.
+**Status:** Lithostitched, Terralith, Nullscape, Regions Unexplored, Oh The Biomes We've Gone, Feature Recycler, structure mods, Mythic Upgrades, Deeper Additional Structures, Bye?Pregen! for generation cost. Tectonic and Lost Cities are out.
 
 ## Chosen
 
@@ -47,9 +47,9 @@ Target is whatever Minecraft + NeoForge are in [`pack/pack.toml`](../../pack/pac
 | Amplified Nether | `Amplified_Nether_26.2_v1.2.16.jar` | both | Taller Nether terrain. World data. |
 | Infernal Expansion Redux | `infernalexp-neoforge-1.21.1-0.3.16.jar` | both | Nether biomes/content. World data. Requires Lithostitched and GeckoLib. More Nether biome mods: [nether.md](nether.md). |
 | Countered's Terrain Slabs | `terrain_slabs-neoforge-3.1.2.jar` | both | Smooth terrain slabs. World data. Architectury already in. |
-| The Lost Cities | `lostcities-1.21-8.4.4.jar` | both | City worlds. World data. |
-| LC²H [Lost Cities: Multithreaded] | `lc2h-omni-4.2.4-LTS.jar` | both | Async city gen on top of Lost Cities 8.4.4. Quantified API required. C2ME is now also in. |
-| Quantified API | `quantified api-omni-2.2.3.jar` | both | LC²H scheduler, forced CPU (`enableGpuAcceleration=false`, `CPU_ONLY` in `pack/config/QuantifiedAPI/`). No Vulkan probe, no `libvulkan.so.1` spam. |
+| The Lost Cities / LC²H / Quantified API | — | — | Removed 2026-12-05 on request (`lostcities:lostcity` + Overworld `rarecities` removed; configs deleted). |
+| Mythic Upgrades | `mythicupgrades-neoforge-1.21.1-5.1.1.jar` | both | Cave crystal biomes, mythic gems, Netherite upgrades, and potions. World data. Cloth Config required. |
+| Deeper Additional Structures | `deeper_additional_structures_1.0.2.jar` | both | Extra structures in Deeper and Darker's Otherside dimension. World data. |
 | BiomeSpy | `biomespy-neoforge-1.21.1-1.3.3.jar` | both | Faster `/locate`. TerraBlender-aware. Does not change generated biomes. |
 | Bye?Pregen! | `byepregen-1.21.1-1.1.2.5.jar` | both | Generation MSPT. See [performance.md](performance.md). |
 | Feature Recycler | `Feature-Recycler-neoforge-2.0.0.jar` | both | Breaks Minecraft feature-order cycles so Terralith + Oh The Biomes We've Gone can generate. ARR. Not a second structure-spacing mod. |
@@ -90,3 +90,4 @@ Terralith 2.6.2 + Oh The Biomes We've Gone 2.6.0 hit `IllegalStateException: Fea
 | FastNoise | Dropped | Compatible with ByePregen unless RTF is also in. Exclusive Tectonic-era smoke: no CPS gain vs Tectonic-only baseline. |
 | Chunky | Dropped for now | Use NeoForge `/neoforge generate` for operator pregen. Chunky was in a freeze report only as the pregen driver, not the root cause. |
 | Chunk Pregenerator | Removed 2026-09-26 | Non-daemon `Pregen Chunk Task Queue` threads hang dedicated-server stop after saves finish. Carbon Config removed with it. |
+| Infinity Cave | Rejected 2026-12-05 | `neoforge.mods.toml` pins `minecraft = [1.21,1.21.1)` (excludes `1.21.1`) and overrides Overworld `dimension_type` / `noise_settings` to Y=-128. |

@@ -1,0 +1,13 @@
+name = "Mekanism Robit Workforce"
+filename = "mekrobits-NEOFORGE-1.0.0-1.21.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "10fb8b9f1988a9ad840375f6e46af9941adba536"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9750932
+project-id = 1823497

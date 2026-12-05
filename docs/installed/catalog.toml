@@ -69,6 +69,7 @@ mods = [
   { file = "simply-more.pw.toml", blurb = "More Simply Swords weapon types.", tags = ["addon", "melee", "world-data"] },
   { file = "simply-tooltips.pw.toml", blurb = "Simply Swords weapon tooltips. Renders only tagged Simply Swords items.", tags = ["addon", "melee"] },
   { file = "simplyswords-create-lines.pw.toml", blurb = "Create production lines for Simply Swords weapons.", tags = ["compat", "melee", "create", "world-data"] },
+  { file = "simply-swords-cataclysm.pw.toml", blurb = "Cataclysm-themed Simply Swords weapons.", tags = ["compat", "melee", "world-data"] },
 ]
 
 [[category.group]]
@@ -89,7 +90,9 @@ mods = [
   { file = "berezka-library.pw.toml", blurb = "Library Just Enough TaCZ needs.", tags = ["library", "guns", "tacz"] },
   { file = "emf-compat-tacz.pw.toml", blurb = "Entity Model Features support for guns.", tags = ["compat", "guns", "tacz"] },
   { file = "dont-punch-my-tacz.pw.toml", blurb = "Hides Punchy fists while a gun is held.", tags = ["compat", "guns", "tacz"] },
-  { file = "epic-fight-tacz-first-person-compat.pw.toml", blurb = "First-person TaCZ aim while Epic Fight is installed.", tags = ["compat", "guns", "tacz", "epic-fight"] },
+  { file = "tijons-epic-arsenal-tacz.pw.toml", blurb = "Epic Fight combat movesets, aiming, and animations for TaCZ firearms.", tags = ["compat", "guns", "epic-fight", "tacz"] },
+  { file = "arcanemag.pw.toml", blurb = "Triggers Iron's Spells casts and mana magazines from TaCZ guns.", tags = ["compat", "guns", "magic", "irons-spells", "tacz"] },
+  { file = "tacz-bullet-proof-enchant.pw.toml", blurb = "Bullet Proof armor enchantment that reduces TaCZ firearm damage.", tags = ["addon", "guns", "tacz"] },
   { file = "apotheosis-modern-ragnarok.pw.toml", blurb = "Apotheosis affixes on TaCZ guns.", tags = ["compat", "guns", "apotheosis", "tacz"] },
   { file = "tacz-armed-pillagers.pw.toml", blurb = "Pillagers spawn with guns.", tags = ["addon", "guns", "tacz"] },
   { file = "tacz-armed-piglins.pw.toml", blurb = "Piglins spawn with guns.", tags = ["addon", "guns", "tacz"] },
@@ -151,6 +154,8 @@ mods = [
   { file = "epic-fight-bks-poise-stance.pw.toml", blurb = "Replaces Epic Fight stagger with a poise bar.", tags = ["addon", "melee", "epic-fight"] },
   { file = "epic-fight-bks-weapon-skills.pw.toml", blurb = "Swappable weapon skills for Epic Fight.", tags = ["addon", "melee", "epic-fight"] },
   { file = "epic-fight-bks-armaments.pw.toml", blurb = "Extra Epic Fight weapons and movesets.", tags = ["addon", "melee", "epic-fight"] },
+  { file = "cataclysm-epicfight-stun-compat.pw.toml", blurb = "Applies Epic Fight hit-stun to L_Ender's Cataclysm boss attacks.", tags = ["compat", "melee", "boss", "epic-fight"] },
+  { file = "epicfight-global-stun.pw.toml", blurb = "Global Epic Fight stun library used by Cataclysm stun compat.", tags = ["library", "melee", "epic-fight"] },
 ]
 
 [[category.group]]
@@ -198,6 +203,12 @@ name = "L_Ender's Cataclysm"
 mods = [
   { file = "lendercataclysm.pw.toml", blurb = "Massive boss dungeons, ancient bosses, and high-tier weapons.", tags = ["core", "boss", "world-data"] },
   { file = "lionfish-api.pw.toml", blurb = "Animation library L_Ender's Cataclysm needs.", tags = ["library", "boss"] },
+  { file = "mowzies-cataclysm.pw.toml", blurb = "Bridges Mowzie's Mobs and L_Ender's Cataclysm.", tags = ["compat", "boss", "world-data"] },
+  { file = "cataclysm-of-chaos.pw.toml", blurb = "Bridges Born in Chaos and L_Ender's Cataclysm gear, eyes, and loot.", tags = ["compat", "boss", "mob", "world-data"] },
+  { file = "cataclysms-rise.pw.toml", blurb = "Bridges Bosses' Rise and L_Ender's Cataclysm.", tags = ["compat", "boss", "epic-fight", "world-data"] },
+  { file = "apothic-cataclysm.pw.toml", blurb = "Lets Apotheosis bosses wield Cataclysm weapons after boss kills.", tags = ["compat", "boss", "apotheosis"] },
+  { file = "eternal-hunts-cataclysm-mowzies-mobs-born-in-chaos.pw.toml", blurb = "Cross-mod content and integration for Cataclysm, Mowzie's Mobs, and Born in Chaos.", tags = ["compat", "boss", "mob", "world-data"] },
+  { file = "cataclysm-spellbosses.pw.toml", blurb = "Iron's Spells summoning spells for Cataclysm bosses.", tags = ["compat", "boss", "magic", "irons-spells"] },
 ]
 
 [[category.group]]
@@ -253,6 +264,7 @@ mods = [
   { file = "myths-n-legends.pw.toml", blurb = "Folklore creatures, relics, and structures.", tags = ["core", "mob"] },
   { file = "olympus-mythology.pw.toml", blurb = "Greek artifacts, mobs, and structures.", tags = ["core", "mob"] },
   { file = "archaion.pw.toml", blurb = "Fallen-age mobs and structures.", tags = ["core", "mob"] },
+  { file = "hyrule-terrors.pw.toml", blurb = "Zelda-inspired BOTW/TOTK mobs, bosses, armor, and iconic weapons.", tags = ["core", "mob", "melee", "world-data"] },
 ]
 
 [[category.group]]
@@ -319,9 +331,6 @@ mods = [
   { file = "moogs-structure-lib.pw.toml", blurb = "Library Moog's structures need.", tags = ["library", "structure", "worldgen"] },
   { file = "lukis-ancient-cities.pw.toml", blurb = "New ancient city layouts.", tags = ["core", "structure", "worldgen", "world-data"] },
   { file = "lukis-woodland-mansions.pw.toml", blurb = "New woodland mansion layouts.", tags = ["core", "structure", "worldgen", "world-data"] },
-  { file = "the-lost-cities.pw.toml", blurb = "Ruined city worldgen.", tags = ["core", "structure", "worldgen", "world-data"] },
-  { file = "lc2h.pw.toml", blurb = "Multithreaded Lost Cities generation.", tags = ["addon", "structure", "worldgen", "world-data"] },
-  { file = "quantified-api.pw.toml", blurb = "Library Lost Cities: Multithreaded needs.", tags = ["library", "structure", "worldgen"] },
   { file = "compat-structure.pw.toml", blurb = "Structures that bridge other structure mods.", tags = ["compat", "structure", "worldgen", "world-data"] },
   { file = "compat-api.pw.toml", blurb = "Library Compat Structure needs.", tags = ["library", "structure"] },
   { file = "towns-and-towers.pw.toml", blurb = "Architectural biome villages, keeps, pillager outposts, and ships.", tags = ["core", "structure", "worldgen", "world-data"] },
@@ -361,6 +370,7 @@ mods = [
 name = "Caves"
 mods = [
   { file = "yungs-cave-biomes.pw.toml", blurb = "Cave biome set from YUNG.", tags = ["core", "worldgen", "yungs", "world-data"] },
+  { file = "mythic-upgrades.pw.toml", blurb = "Cave crystal biomes, mythic gems, Netherite upgrades, and potions.", tags = ["core", "worldgen", "resources", "world-data"] },
 ]
 
 [[category.group]]
@@ -426,6 +436,11 @@ mods = [
   { file = "ars-energistique.pw.toml", blurb = "Ars sources in Applied Energistics.", tags = ["compat", "magic", "ae2", "ars-nouveau"] },
   { file = "ars-nouveau-refresh.pw.toml", blurb = "Resource pack. Refreshed Ars item textures.", tags = ["resource-pack", "magic", "ars-nouveau"] },
   { file = "not-enough-glyphs.pw.toml", blurb = "More Ars glyphs.", tags = ["addon", "magic", "ars-nouveau", "world-data"] },
+  { file = "ars-conflux.pw.toml", blurb = "Library powering boss-ability Ars Nouveau glyph addons.", tags = ["library", "magic", "ars-nouveau"] },
+  { file = "bomd-nouveau.pw.toml", blurb = "Bosses of Mass Destruction boss powers as Ars Nouveau glyphs.", tags = ["compat", "magic", "boss", "ars-nouveau"] },
+  { file = "aquamirae-nouveau.pw.toml", blurb = "Aquamirae deep-sea powers as Ars Nouveau glyphs.", tags = ["compat", "magic", "boss", "ars-nouveau"] },
+  { file = "mowzie-nouveau.pw.toml", blurb = "Mowzie's Mobs abilities as Ars Nouveau glyphs.", tags = ["compat", "magic", "boss", "ars-nouveau"] },
+  { file = "cataclysm-nouveau.pw.toml", blurb = "L_Ender's Cataclysm boss attacks as Ars Nouveau glyphs.", tags = ["compat", "magic", "boss", "ars-nouveau"] },
 ]
 
 [[category.group]]
@@ -444,6 +459,10 @@ mods = [
   { file = "hazentouvelib.pw.toml", blurb = "Library Mana Sub Zero needs.", tags = ["library", "magic", "irons-spells"] },
   { file = "mana-sub-zero.pw.toml", blurb = "Aquamirae spells for Iron's Spells.", tags = ["compat", "magic", "irons-spells", "world-data"] },
   { file = "create-wizardry.pw.toml", blurb = "Create compatibility and automation for Iron's Spells 'n Spellbooks.", tags = ["compat", "magic", "create", "irons-spells"] },
+  { file = "mana-unifier-ars-irons-spells.pw.toml", blurb = "Unifies Ars Nouveau and Iron's Spells mana pools and shared buffs.", tags = ["compat", "magic", "ars-nouveau", "irons-spells"] },
+  { file = "hazen-n-stuff.pw.toml", blurb = "Iron's Spells armor sets, curios, and spellcasting equipment.", tags = ["addon", "magic", "irons-spells", "world-data"] },
+  { file = "soul-fire-d.pw.toml", blurb = "Soul fire library required by Hazen 'N Stuff.", tags = ["library", "magic", "irons-spells"] },
+  { file = "prometheus.pw.toml", blurb = "Library required by Soul fire'd.", tags = ["library", "magic", "irons-spells"] },
 ]
 
 [[category.group]]
@@ -461,6 +480,16 @@ mods = [
   { file = "apotheosis-balance-configurator.pw.toml", blurb = "Affix numbers in a config.", tags = ["addon", "magic", "apotheosis"] },
   { file = "apothic-tooltip-cleanup.pw.toml", blurb = "Shorter affix lines. Client only. Tooltip Overhaul still draws the frame.", tags = ["addon", "magic", "info", "apotheosis"] },
   { file = "apokinetics.pw.toml", blurb = "Apotheosis on Create machines.", tags = ["compat", "magic", "create", "apotheosis"] },
+  { file = "kaelos-gems-apotheosis-addon.pw.toml", blurb = "48 socketable Apotheosis gems and runeword resonances.", tags = ["addon", "magic", "apotheosis", "world-data"] },
+  { file = "apothic-category-compat.pw.toml", blurb = "Apotheosis loot categories for Cataclysm, Twilight Forest, and Epic Fight.", tags = ["compat", "magic", "apotheosis"] },
+]
+
+[[category.group]]
+name = "Celestial"
+mods = [
+  { file = "celestial-core.pw.toml", blurb = "Library Celestial Artifacts and Celestial Enchantments need.", tags = ["library", "magic"] },
+  { file = "celestial-artifacts.pw.toml", blurb = "84+ combat artifacts and Curios accessories.", tags = ["core", "magic", "melee"] },
+  { file = "celestial-enchantments.pw.toml", blurb = "81 combat and adventure enchantments.", tags = ["core", "magic"] },
 ]
 
 [[category.group]]
@@ -562,7 +591,7 @@ mods = [
 [[category]]
 slug = "storage"
 title = "Storage"
-intro = """Backpacks, chests, and trash. Digital storage is in [Applied Energistics](applied-energistics.md) and [Refined Storage](refined-storage.md)."""
+intro = """Backpacks, chests, and trash. Digital storage is in [Applied Energistics](applied-energistics.md)."""
 
 [[category.group]]
 name = "Sophisticated Backpacks"
@@ -574,7 +603,6 @@ mods = [
   
   { file = "sophisticated-backpacks-jade-compatibility.pw.toml", blurb = "Jade labels on backpacks.", tags = ["compat", "storage", "jade", "sophisticated"] },
   { file = "sophisticated-backpacks-ars-compat-sophisticated.pw.toml", blurb = "Ars items in Sophisticated Backpacks.", tags = ["compat", "storage", "sophisticated", "ars-nouveau"] },
-  { file = "sophisticated-backpacks-rs-bridge-quick-deposit.pw.toml", blurb = "Deposit a backpack into Refined Storage.", tags = ["compat", "storage", "refined-storage", "sophisticated"] },
   { file = "mekanism-sophisticated-backpacks-compat-chemical.pw.toml", blurb = "Mekanism chemical tanks in backpacks.", tags = ["compat", "storage", "mekanism", "sophisticated"] },
   { file = "sophisticated-inventory-interactions.pw.toml", blurb = "Extra inventory clicks.", tags = ["addon", "storage", "sophisticated"] },
   { file = "sophisticated-item-actions.pw.toml", blurb = "Item actions on backpack slots.", tags = ["addon", "storage", "sophisticated"] },
@@ -601,12 +629,15 @@ mods = [
   { file = "trash-cans.pw.toml", blurb = "Void trash cans.", tags = ["core", "storage"] },
   { file = "trashslot.pw.toml", blurb = "Trash slot in the inventory.", tags = ["core", "storage"] },
   { file = "dimstorage.pw.toml", blurb = "Dimensional chests and tanks.", tags = ["core", "storage", "world-data"] },
+  { file = "edivadlib.pw.toml", blurb = "Library DimStorage needs.", tags = ["library", "storage"] },
 ]
 
 [[category.group]]
 name = "Replication"
 mods = [
   { file = "replication.pw.toml", blurb = "Scans items and replicates them through a matter network.", tags = ["core", "storage", "tech"] },
+  { file = "replication-ae2-bridge.pw.toml", blurb = "Connects Replication matter networks to Applied Energistics 2.", tags = ["compat", "storage", "tech", "ae2"] },
+  { file = "iskanderts-library.pw.toml", blurb = "Library Replication AE2 Bridge needs.", tags = ["library", "storage", "tech"] },
 ]
 
 [[category.group]]
@@ -648,41 +679,33 @@ mods = [
   { file = "ae2-utility.pw.toml", blurb = "Extra AE utilities.", tags = ["addon", "tech", "storage", "ae2"] },
   { file = "ae2-universal-press.pw.toml", blurb = "One press that prints every processor.", tags = ["addon", "tech", "storage", "ae2"] },
   { file = "aeinfinitybooster.pw.toml", blurb = "Infinite wireless range.", tags = ["addon", "tech", "storage", "ae2"] },
-  { file = "infinity-drives.pw.toml", blurb = "Infinite water, lava, and cobblestone drives.", tags = ["addon", "tech", "storage", "ae2", "refined-storage"] },
+  { file = "infinity-drives.pw.toml", blurb = "Infinite water, lava, and cobblestone drives.", tags = ["addon", "tech", "storage", "ae2"] },
   { file = "schematic-energistics.pw.toml", blurb = "Schematic cannon linked to the network.", tags = ["compat", "tech", "storage", "create", "ae2"] },
   { file = "applied-mekanistics.pw.toml", blurb = "Mekanism machines on ME networks.", tags = ["compat", "tech", "storage", "mekanism", "ae2"] },
+  { file = "mek-energistics.pw.toml", blurb = "AE2-connected Mekanism machines for ME autocrafting.", tags = ["compat", "tech", "storage", "mekanism", "ae2"] },
   { file = "applied-flux.pw.toml", blurb = "FE power in ME networks.", tags = ["addon", "tech", "storage", "ae2"] },
   { file = "merequester.pw.toml", blurb = "Keeps items and fluids stocked in the ME system.", tags = ["addon", "tech", "storage", "ae2", "world-data"] },
   { file = "soulplied-energistics.pw.toml", blurb = "Moves Industrial Foregoing souls through an ME network.", tags = ["compat", "tech", "storage", "ae2"] },
   { file = "applied-soul.pw.toml", blurb = "ME disks for Industrial Foregoing souls.", tags = ["compat", "tech", "storage", "ae2"] },
   { file = "applied-construction-sticks.pw.toml", blurb = "Construction sticks that pull items from Applied Energistics.", tags = ["compat", "building", "ae2"] },
   { file = "growth-accelerator-tiers.pw.toml", blurb = "Extra AE2 growth accelerator tiers.", tags = ["addon", "tech", "storage", "ae2"] },
-]
-
-[[category]]
-slug = "refined-storage"
-title = "Refined Storage"
-intro = """Disks, grids, autocrafting, and the addons that extend them, including the wireless crafting grid. The backpack deposit bridge is in [Storage](storage.md). Applied Energistics is in [Applied Energistics](applied-energistics.md)."""
-
-[[category.group]]
-name = "Refined Storage"
-mods = [
-  { file = "refined-storage.pw.toml", blurb = "Disks, grids, and autocrafting.", tags = ["core", "tech", "storage", "refined-storage"] },
-  { file = "refined-storage-quartz-arsenal.pw.toml", blurb = "Wireless crafting grid for Refined Storage networks.", tags = ["addon", "tech", "storage", "refined-storage"] },
-  { file = "extrastorage.pw.toml", blurb = "Larger disks and crafters.", tags = ["addon", "tech", "storage", "refined-storage"] },
-  { file = "edivadlib.pw.toml", blurb = "Library ExtraStorage needs.", tags = ["library", "tech", "storage", "refined-storage"] },
-  { file = "interdimensional-wireless-transmitter.pw.toml", blurb = "Wireless transmitter that reaches every dimension.", tags = ["addon", "tech", "storage", "refined-storage"] },
-  { file = "refined-storage-jei-integration.pw.toml", blurb = "Recipes in JEI.", tags = ["compat", "tech", "storage", "jei", "refined-storage"] },
-  { file = "refined-storage-mekanism-integration.pw.toml", blurb = "Mekanism chemicals in the grid.", tags = ["compat", "tech", "storage", "mekanism", "refined-storage"] },
-  { file = "refined-storage-curios-integration.pw.toml", blurb = "Worn network items in Curios slots.", tags = ["compat", "tech", "storage", "refined-storage"] },
-  { file = "extra-disks.pw.toml", blurb = "Larger storage disks for Refined Storage.", tags = ["addon", "tech", "storage", "refined-storage"] },
-  { file = "cable-tiers.pw.toml", blurb = "Faster exporters, importers, constructors, and autocrafters for Refined Storage.", tags = ["addon", "tech", "storage", "refined-storage"] },
+  { file = "bmaddon.pw.toml", blurb = "Blood-powered Neo Vitae automation for ME networks.", tags = ["compat", "tech", "magic", "ae2"] },
+  { file = "applied-create.pw.toml", blurb = "Stores Create rotational stress and automates Mechanical Crafters via AE2.", tags = ["compat", "tech", "create", "ae2"] },
+  { file = "modern-industrialization-ae2-pattern-provider.pw.toml", blurb = "AE2 pattern provider hatch for Extended Industrialization processing arrays.", tags = ["compat", "tech", "modern-industrialization", "ae2"] },
+  { file = "omnisequence-transfinite.pw.toml", blurb = "Endgame ExtendedAE addon with molecular rewriting, transfinite storage, and quantum multiblocks.", tags = ["addon", "tech", "storage", "ae2", "world-data"] },
+  { file = "applied-enhancements.pw.toml", blurb = "Library OmniSequence: Transfinite needs.", tags = ["library", "tech", "ae2"] },
+  { file = "ufo-future.pw.toml", blurb = "Endgame AE2 multiblocks, BigInteger/Infinity cells, and RF stellar gear.", tags = ["addon", "tech", "storage", "ae2", "world-data"] },
+  { file = "raishxcore.pw.toml", blurb = "Library UFO FUTURE needs.", tags = ["library", "tech", "ae2"] },
+  { file = "ae2addonlib.pw.toml", blurb = "Library UFO FUTURE needs.", tags = ["library", "tech", "ae2"] },
+  { file = "forever-production-monitor.pw.toml", blurb = "AE2 network diagnostics HUD, storage monitor, and 3D network map.", tags = ["addon", "tech", "info", "ae2"] },
+  { file = "crazyae.pw.toml", blurb = "Endgame AE2 quality-of-life blocks and crafting upgrades.", tags = ["addon", "tech", "storage", "ae2", "world-data"] },
+  { file = "simple-updates-checker.pw.toml", blurb = "Library Crazy AE needs.", tags = ["library", "tech", "ae2"] },
 ]
 
 [[category]]
 slug = "mekanism"
 title = "Mekanism"
-intro = """Machines, factories, gases, and tools. The AE2 and Refined Storage bridges are on those pages. The Create vehicle bridge is in [Transport](transport.md)."""
+intro = """Machines, factories, gases, and tools. The AE2 bridges are in [Applied Energistics](applied-energistics.md). The Create vehicle bridge is in [Transport](transport.md)."""
 
 [[category.group]]
 name = "Mekanism"
@@ -691,12 +714,21 @@ mods = [
   { file = "mekanism.pw.toml", blurb = "Machines, ore processing, and gases.", tags = ["core", "tech", "mekanism"] },
   { file = "mekanism-generators.pw.toml", blurb = "Power generators.", tags = ["core", "tech", "mekanism"] },
   { file = "mekanism-tools.pw.toml", blurb = "Mekanism armor and tools.", tags = ["core", "tech", "mekanism"] },
+  { file = "mekanism-additions.pw.toml", blurb = "Balloons, obsidian TNT, and armored mobs.", tags = ["core", "tech", "mekanism", "world-data"] },
   { file = "mekanism-extras.pw.toml", blurb = "Extra factories and machines.", tags = ["addon", "tech", "mekanism"] },
   { file = "mekanism-elements.pw.toml", blurb = "More materials.", tags = ["addon", "tech", "mekanism"] },
   { file = "mekanism-more-machine.pw.toml", blurb = "More machine tiers.", tags = ["addon", "tech", "mekanism"] },
+  { file = "mekanism-atomic-additions.pw.toml", blurb = "Up to 16x Mekanism ore multiplication.", tags = ["addon", "tech", "mekanism", "world-data"] },
+  { file = "mekanism-robit-workforce.pw.toml", blurb = "Job cards so Mekanism Robits haul items and farm autonomously.", tags = ["addon", "tech", "mekanism"] },
+  { file = "morethermalevaporation.pw.toml", blurb = "Higher-tier Thermal Evaporation multiblocks.", tags = ["addon", "tech", "mekanism", "world-data"] },
+  { file = "mekanism-utilities.pw.toml", blurb = "Extra Mekanism utility items and modules.", tags = ["addon", "tech", "mekanism", "world-data"] },
+  { file = "mekanism-addon-library.pw.toml", blurb = "Library Mekanism:Utilities needs.", tags = ["library", "tech", "mekanism"] },
+  { file = "mekanism-the-factory-must-grow-compatibility.pw.toml", blurb = "Compatibility recipes between Mekanism and Create: TFMG.", tags = ["compat", "tech", "create", "mekanism"] },
+  { file = "replicatemekanism.pw.toml", blurb = "Replicate Mekanism resources and chemicals.", tags = ["compat", "tech", "storage", "mekanism"] },
+  { file = "create-mek-heat.pw.toml", blurb = "Converts Mekanism fission superheated sodium into Create steam heat.", tags = ["compat", "tech", "create", "mekanism"] },
   { file = "mekanism-ponders.pw.toml", blurb = "Create-style ponders for Mekanism.", tags = ["compat", "tech", "create", "mekanism"] },
   { file = "mekagenjei-mekanism-generator-addon.pw.toml", blurb = "Generator recipes in JEI.", tags = ["compat", "tech", "jei", "mekanism"] },
-  { file = "mekajadeupgrades.pw.toml", blurb = "Jade labels for Mekanism upgrades.", tags = ["compat", "tech", "jade", "mekanism"] },
+  { file = "mekajade-upgrades-fixed.pw.toml", blurb = "Jade labels for Mekanism machine upgrades.", tags = ["compat", "tech", "jade", "mekanism"] },
   { file = "just-enough-mekanism-multiblocks.pw.toml", blurb = "Multiblock preview in JEI.", tags = ["compat", "tech", "jei", "mekanism"] },
   { file = "mekanism-curios.pw.toml", blurb = "Portable QIO in a Curios slot.", tags = ["compat", "tech", "mekanism"] },
 ]
@@ -758,6 +790,7 @@ mods = [
   { file = "modern-industrialization-structure-viewer.pw.toml", blurb = "In-world MI multiblock preview.", tags = ["addon", "tech", "jei", "modern-industrialization"] },
   { file = "ldlib.pw.toml", blurb = "Library the MI structure viewer needs.", tags = ["library", "tech", "modern-industrialization"] },
   { file = "modern-industrial-routers.pw.toml", blurb = "Router upgrades for Modern Industrialization energy.", tags = ["compat", "tech", "transport", "modern-industrialization"] },
+  { file = "modern-industrialization-extended-integrations.pw.toml", blurb = "Multiblock hatches bridging MI with Replication, Create stress, Mekanism chemicals, and Tempad chronons.", tags = ["addon", "tech", "modern-industrialization"] },
 ]
 
 [[category.group]]
@@ -795,6 +828,8 @@ mods = [
 name = "Singulo"
 mods = [
   { file = "singulo.pw.toml", blurb = "Thermocouples up to rotating black holes, multiblocks, gravity tools, and a factory monitor.", tags = ["core", "tech", "world-data"] },
+  { file = "applied-singulo.pw.toml", blurb = "Connects Singulo android automation to AE2 autocrafting.", tags = ["compat", "tech", "ae2"] },
+  { file = "singulo-arsenal.pw.toml", blurb = "Superconductor and black-hole weapons, armor, and upgrades for Singulo.", tags = ["addon", "tech", "melee", "world-data"] },
 ]
 
 [[category.group]]
@@ -809,6 +844,14 @@ mods = [
   { file = "industrial-foregoing.pw.toml", blurb = "Machines for farming, mobs, and resources.", tags = ["core", "tech", "world-data"] },
   { file = "industrial-foregoing-souls.pw.toml", blurb = "Warden souls that speed Industrial Foregoing machines.", tags = ["addon", "tech", "world-data"] },
   { file = "industrial-foregoing-extra.pw.toml", blurb = "More Industrial Foregoing machines.", tags = ["addon", "tech", "world-data"] },
+  { file = "industrial-foregoing-additional.pw.toml", blurb = "Additional machines and tiers for Industrial Foregoing.", tags = ["addon", "tech", "world-data"] },
+]
+
+[[category.group]]
+name = "Excessive Utilities"
+mods = [
+  { file = "excessive-utilities.pw.toml", blurb = "Modern Extra Utilities remake with Grid Power, generators, and The Depths dimension.", tags = ["core", "tech", "worldgen", "world-data"] },
+  { file = "aaron.pw.toml", blurb = "Library Excessive Utilities needs.", tags = ["library", "tech"] },
 ]
 
 [[category.group]]
@@ -850,6 +893,7 @@ mods = [
   { file = "logistics-network.pw.toml", blurb = "Item, fluid, and energy logistics network.", tags = ["core", "transport", "tech"] },
   { file = "modern-dynamics.pw.toml", blurb = "Item and fluid pipes.", tags = ["core", "transport"] },
   { file = "xnet.pw.toml", blurb = "Channel-based item, fluid, and energy networks.", tags = ["core", "transport", "world-data"] },
+  { file = "xnet-gases.pw.toml", blurb = "Mekanism chemical channels for XNet.", tags = ["compat", "transport", "mekanism"] },
   { file = "rftools-base.pw.toml", blurb = "Base blocks XNet needs.", tags = ["library", "transport"] },
   { file = "simple-conveyor-belts.pw.toml", blurb = "Simple item conveyor belts.", tags = ["core", "transport"] },
   { file = "pipe-connector.pw.toml", blurb = "Lays pipe runs automatically along a selected route.", tags = ["core", "transport"] },
@@ -896,15 +940,7 @@ mods = [
   { file = "crystalix.pw.toml", blurb = "Colored glass.", tags = ["core", "building"] },
   { file = "chipped.pw.toml", blurb = "Block variants from a mason's table.", tags = ["core", "building"] },
   { file = "handcrafted.pw.toml", blurb = "Chairs, tables, and other furniture.", tags = ["core", "building"] },
-  { file = "macaws-doors.pw.toml", blurb = "More door styles.", tags = ["core", "building"] },
-  { file = "macaws-windows.pw.toml", blurb = "Windows, blinds, shutters, and curtains.", tags = ["core", "building"] },
-  { file = "macaws-fences-and-walls.pw.toml", blurb = "More fences, walls, and gates.", tags = ["core", "building"] },
-  { file = "macaws-furniture.pw.toml", blurb = "Wardrobes, couches, desks, and other furniture.", tags = ["core", "building"] },
-  { file = "macaws-lights-and-lamps.pw.toml", blurb = "Lamps, torches, and street lights.", tags = ["core", "building"] },
-  { file = "macaws-stairs.pw.toml", blurb = "Stairs, handrails, and balconies.", tags = ["core", "building"] },
-  { file = "macaws-paths-and-pavings.pw.toml", blurb = "Paths and pavings.", tags = ["core", "building", "world-data"] },
   { file = "additional-lights.pw.toml", blurb = "Lantern, torch, and lamp variants.", tags = ["core", "building", "world-data"] },
-  { file = "framedblocks.pw.toml", blurb = "Camouflaged architectural shapes (slopes, stairs, doors) that take any block's texture.", tags = ["core", "building", "world-data"] },
   { file = "amendments.pw.toml", blurb = "Lanterns, hanging signs, and small block tweaks.", tags = ["core", "building"] },
   { file = "supplementaries.pw.toml", blurb = "Jars, ropes, signs, and furniture.", tags = ["core", "building"] },
   { file = "selene.pw.toml", blurb = "Moonlight library Supplementaries and Amendments use.", tags = ["library", "building"] },
@@ -926,7 +962,7 @@ mods = [
 [[category]]
 slug = "exploration"
 title = "Exploration"
-intro = """Maps and dimensions. Biome and structure finders are in [Biomes](biomes.md). Lost Cities is in [Structures](structures.md)."""
+intro = """Maps and dimensions. Biome and structure finders are in [Biomes](biomes.md)."""
 
 [[category.group]]
 name = "Maps"
@@ -944,6 +980,7 @@ mods = [
   { file = "twilight-forest-dungeons-villages.pw.toml", blurb = "Twilight Forest villages and dungeons.", tags = ["addon", "exploration", "twilight-forest", "world-data"] },
   { file = "twilight-endgame.pw.toml", blurb = "Ruler of the Land boss at the Final Castle plateau.", tags = ["addon", "exploration", "twilight-forest", "world-data"] },
   { file = "deeperdarker.pw.toml", blurb = "The Otherside sculk dimension, Warden gear, and Ancient City expansion.", tags = ["core", "exploration", "worldgen", "world-data"] },
+  { file = "deeper-additional-structures.pw.toml", blurb = "Extra structures in Deeper and Darker's Otherside dimension.", tags = ["addon", "structure", "worldgen", "world-data"] },
   { file = "eternal-starlight.pw.toml", blurb = "Starlight astral dimension with unique biomes, bosses, and magic gear.", tags = ["core", "exploration", "worldgen", "world-data"] },
 ]
 
@@ -1142,7 +1179,7 @@ mods = [
   { file = "creativecore.pw.toml", blurb = "Library AmbientSounds uses.", tags = ["library", "client-qol"] },
   { file = "neoauth.pw.toml", blurb = "Microsoft auth helper.", tags = ["core", "client-qol"] },
   { file = "globalpacks.pw.toml", blurb = "Loads the pack's required resource and data packs.", tags = ["core", "client-qol"] },
-  { file = "another-config-manager.pw.toml", blurb = "In-game browser and editor for every mod config.", tags = ["core", "client-qol"] },
+  { file = "another-config-manager.pw.toml", blurb = "In-game browser and editor for every mod config. Required on servers by Iskandert's Library.", tags = ["core", "client-qol"] },
 ]
 
 [[category]]

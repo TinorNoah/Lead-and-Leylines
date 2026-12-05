@@ -793,6 +793,7 @@ Added on `feat/fractured-realities-phase9` for the Fractured Realities progressi
 
 | Mod | Pinned file | Source | `side` | Category | Why | Required deps | Config | Date added |
 |---|---|---|---|---|---|---|---|---|
+| 2026-12-05 Cleanup, Expansion & Update Wave | See [2026-12-05 wave](#2026-12-05-roster-cleanup-expansion-and-update-wave) | both/client | Removed Lost Cities stack (3), Refined Storage stack (10, keeping EdivadLib for DimStorage), Macaw's (7) + FramedBlocks (1), MekaJadeUpgrades (replaced), Epic Fight × TaCZ First Person Compat (replaced). Added 47 requested mods + 13 required deps (60 new jars). Pinned MI `2.5.13`, Tesseract API `1.12.21`, and Sophisticated Tactical Backpacks `2.1.0` for `leylines_patches` `0.2.5`; updated remaining non-pinned mods. |
 | Deeper and Darker | `deeperdarker-neoforge-1.21.1-1.4.1.jar` | CurseForge 659011 / 8201775 | both | exploration | Adds **The Otherside** dimension, Ancient City portal expansion, and Warden gear for Tier 4. World data. | none | defaults | 2026-11-29 |
 | Eternal Starlight | `eternalstarlight-0.9.1+1.21.1+neoforge.jar` | CurseForge 1080592 / 8931080 | both | exploration | Adds the **Starlight** astral dimension, bosses, and magic gear for Tier 6 (Act II). World data. | none | defaults | 2026-11-29 |
 | L_Ender's Cataclysm | `L_Ender's Cataclysm 1.21.1-3.33.jar` | CurseForge 551586 / 8931182 | both | bosses | Major boss dungeons and endgame weapons across Overworld/Nether/End tiers. World data. | Lionfish API | defaults | 2026-11-29 |
@@ -805,6 +806,26 @@ Added on `feat/fractured-realities-phase9` for the Fractured Realities progressi
 | Medieval Buildings - New Structures! | `medieval_buildings-1.21.1-1.1.1-neoforge.jar` | CurseForge 924590 / 6952841 | both | structures | Medieval castles, fortresses, and garrisons for collided Overworld regions. World data. | none | defaults | 2026-11-29 |
 | Marvel Superheroes | `marvel-2.1.0-pre6-1.21.1-neoforge.jar` | CurseForge 475642 / 6739364 | both | combat | Craftable Marvel superhero suits, weapons, and abilities gated across Tiers 1–8. World data. | none | defaults | 2026-11-29 |
 | In Control! | `incontrol-1.21-10.3.1.jar` | CurseForge 257356 / 9321501 | both | mobs | Re-added for Phase 9 dynamic tier, biome, and spawn-distance mob rules (will be populated with non-empty rules). | none | pending spawn rules | 2026-11-29 |
+
+## 2026-12-05 Roster cleanup, expansion, and update wave
+
+- **Removed (23):**
+  - Lost Cities stack: `the-lost-cities`, `lc2h`, `quantified-api` (plus `pack/config/lostcities/`, `pack/config/QuantifiedAPI/`, and `lostcities:lostcity` KubeJS/quest references).
+  - Refined Storage stack: `refined-storage`, `refined-storage-quartz-arsenal`, `extrastorage`, `interdimensional-wireless-transmitter`, `refined-storage-jei-integration`, `refined-storage-mekanism-integration`, `refined-storage-curios-integration`, `extra-disks`, `cable-tiers`, `sophisticated-backpacks-rs-bridge-quick-deposit` (`edivadlib` retained for `dimstorage`; KubeJS/quest/Tooltip Overhaul RS references removed).
+  - Building decor: `macaws-doors`, `macaws-windows`, `macaws-fences-and-walls`, `macaws-furniture`, `macaws-lights-and-lamps`, `macaws-stairs`, `macaws-paths-and-pavings`, `framedblocks`.
+  - Swapped out: `mekajadeupgrades` (replaced by `MekaJade Upgrades Fixed` `1704421`) and `epic-fight-tacz-first-person-compat` (replaced by `Tijōn's Epic Arsenal` `1426104`).
+- **Added (60 new jars: 47 requested + 13 required deps, all `side = "both"`):**
+  - Mekanism / Tech: `Modern Industrialization Extended Integrations`, `Mekanism: Atomic Additions` (CDN URL), `MekaJade Upgrades Fixed`, `Mekanism Robit Workforce`, `Mek Energistics`, `Mekanism TFMG Compat`, `ReplicateMekanism`, `Create Mek Heat`, `Mekanism: More Thermal Evaporation`, `XNet Gases`, `Mekanism:Utilities` (+ `Mekanism Addon Library`, `Mekanism Additions`).
+  - AE2 / Singulo / Automation: `BloodMagic AE2 Addition`, `Replication AE2 Bridge` (+ `Iskandert's Library`; `Another Config Manager` moved to `side = "both"`), `Applied Create`, `MI AE2 Pattern Provider`, `OmniSequence: Transfinite` (+ `Applied Enhancements`), `UFO FUTURE` (+ `RaishxCore`, `AE2AddonLib`), `Forever Production Monitor`, `Crazy AE` (+ `Simple Updates Checker`), `Applied Singulo` (CDN URL), `Singulo Arsenal` (CDN URL), `Industrial Foregoing: Additional` (CDN URL), `Excessive Utilities` (+ `Aaron`).
+  - Magic / Combat / Bosses / Worldgen: `BOMD & Nouveau`, `Aquamirae & Nouveau`, `Mowzie & Nouveau`, `Cataclysm & Nouveau` (+ `Ars Conflux`), `Mana Unifier`, `Hazen 'N Stuff` (+ `Soul fire'd`, `Prometheus`), `Kaelo's Gems`, `Apothic Category Compat`, `Apothic Cataclysm`, `TACZ Bullet Proof Enchant` (CDN URL), `Tijōn's Epic Arsenal`, `ArcaneMag` (`1353462` unofficial TaCZ dep stripped; uses official TaCZ 1.2.0), `Cataclysm of Chaos` (CDN URL), `Mowzie's Cataclysm`, `Cataclysm's Rise`, `Simply Swords: Cataclysm` (CDN URL), `Eternal Hunts`, `Cataclysm: SpellBosses` (CDN URL), `Cataclysm epicfight stun compat` (+ `epicfight global stun`), `Zelda: Hyrule Terrors`, `Mythic Upgrades`, `Celestial Artifacts`, `Celestial Enchantments` (+ `Celestial Core`), `Deeper Additional Structures`.
+- **Pinned & Updated:**
+  - Newly pinned `modern-industrialization` (`2.5.13`), `tesseract-api-neoforge` (`1.12.21`), and `sophisticated-tactical-backpacks` (`2.1.0`) to preserve `leylines_patches` `0.2.5` compatibility alongside existing `jei`, `ars-elemental`, and `berezka-library` pins.
+  - Ran `packwiz update --all -y` across remaining non-pinned mods (`Fresh Animations: Extensions` restored to direct CDN URL for `FA-All_Extensions-v1.10.2.zip`).
+- **Left out / Deferred:**
+  - Already installed (5): `Mekanistic Routers`, `Smartstock`, `Apotheosis x Iron's Spellbooks Compat`, `Enchantment Descriptions`, `RS - Mekanism Integration` (removed with RS).
+  - `Infinity Cave` (`951204`): `minecraft = [1.21,1.21.1)` excludes `1.21.1` and overrides Overworld `dimension_type` / `noise_settings`.
+  - `Create Nuclear & Mekanism: Radiation` (`1840451`): `1.0` crashes on `DEDICATED_SERVER` via `RuntimeDistCleaner` (`CnmRadiationMod.lambda$new$0` references `net.minecraft.client.gui.screens.Screen`).
+  - `Cataclysmic Arsenal - Epic Fight` (`1282968`): deferred (82.6 MB jar + 5 SLM/shader dependencies).
 
 ## Credits / Attribution
 

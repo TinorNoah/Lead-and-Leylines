@@ -14,7 +14,7 @@ Each mod is listed once. Decision notes stay in [`docs/mods/`](../mods/manifest.
 | Invasive Optimizations | `invasiveopts-1.0.27.jar` | both | `core`, `optimizer` | Deeper optimizations for other mods. |
 | Lithium (Fabric/NeoForge) | `lithium-neoforge-0.15.4+mc1.21.1.jar` | both | `core`, `optimizer` | Gameplay and tick optimizer. |
 | FerriteCore ((Neo)Forge) | `ferritecore-7.0.3-neoforge.jar` | both | `core`, `optimizer` | Lower memory use. |
-| ModernFix | `modernfix-neoforge-5.27.27+mc1.21.1.jar` | both | `core`, `optimizer` | Launch and mixin fixes. |
+| ModernFix | `modernfix-neoforge-5.28.0-mc1.21.1.jar` | both | `core`, `optimizer` | Launch and mixin fixes. |
 | Concurrent Chunk Management Engine | `c2me-neoforge-mc1.21.1-0.4.0-alpha.0.124.jar` | both | `core`, `optimizer` | Threaded chunk generation. |
 | Bye?Pregen! | `byepregen-1.21.1-1.2.0.0.jar` | both | `core`, `optimizer` | Faster chunk generation. Do not add Noisium beside it. |
 | Ksyxis | `Ksyxis-1.4.6.jar` | both | `core`, `optimizer` | Faster world join. |
@@ -28,4 +28,4 @@ Each mod is listed once. Decision notes stay in [`docs/mods/`](../mods/manifest.
 | Duplicationless | `duplicationless-1.21.1-1.2.1.jar` | both | `library`, `optimizer` | Library Fluidium needs. Also blocks a few dupe paths. |
 | Observable | `observable-5.4.4.jar` | both | `core`, `optimizer` | In-game lag profiler. |
 | quick pack | `quick-pack-neoforge-1.5.2-1.21.1.jar` | both | `core`, `optimizer` | Speeds up datapack and resourcepack zip loading. |
-| BadOptimizations | `BadOptimizations-3.0.0-1.20.6-1.21.8.jar` | client | `core`, `optimizer` | Client performance tweaks outside rendering (lightmap, sky, telemetry, HUD). |
+| BadOptimizations | `BadOptimizations-3.0.1-1.20.6-1.21.8.jar` | client | `core`, `optimizer` | Client performance tweaks outside rendering (lightmap, sky, telemetry, HUD). |
