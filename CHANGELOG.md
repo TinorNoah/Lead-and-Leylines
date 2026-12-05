@@ -18,6 +18,7 @@ Minecraft 1.20.1 Forge history lives on branch `forge-1.20.1` (tag `archive/forg
 ### Fixed
 
 - Fixed a client startup `@Redirect` conflict on hotbar selection (`Minecraft.handleKeybinds` `Inventory.selected`) between **Vic's Point Blank** (`2.2.0`) and **OmniSequence: Transfinite** (`21.3.0.8`) via `leylines_patches` `0.2.6`.
+- Updated **SpectrumJEI** (`21.1.12` → `21.1.12.1`) to fix a malformed JEI dependency `versionRange` (`[19.54)`) in its `neoforge.mods.toml` that broke client pre-loading.
 
 ### Removed
 
