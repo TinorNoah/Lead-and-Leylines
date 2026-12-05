@@ -13,13 +13,21 @@ Minecraft 1.20.1 Forge history lives on branch `forge-1.20.1` (tag `archive/forg
 
 ### Added
 
+### Changed
+
+### Fixed
+
+### Removed
+
+## [0.3.1] - 2026-12-06
+
+### Added
+
 - Added 47 new content, combat, magic, and tech integrations (plus 13 required libraries): **Zelda: Hyrule Terrors**, **Mythic Upgrades**, **Celestial Artifacts**, **Celestial Enchantments**, **Excessive Utilities**, **Deeper Additional Structures**, **Hazen 'N Stuff**, **Kaelo's Gems**, **Mana Unifier**, **Ars Conflux** boss glyph bridges (**BOMD**, **Aquamirae**, **Mowzie**, **Cataclysm**), **L_Ender's Cataclysm** crossovers (**Cataclysm of Chaos**, **Mowzie's Cataclysm**, **Cataclysm's Rise**, **Simply Swords: Cataclysm**, **Apothic Cataclysm**, **Eternal Hunts**, **Cataclysm: SpellBosses**, **Cataclysm epicfight stun compat**, **Apothic Category Compat**), **TaCZ** addons (**Tijōn's Epic Arsenal**, **ArcaneMag**, **Bullet Proof Enchant**), **Mekanism** expansions (**Additions**, **Atomic Additions**, **Robit Workforce**, **Mek Energistics**, **TFMG Compat**, **ReplicateMekanism**, **Create Mek Heat**, **More Thermal Evaporation**, **XNet Gases**, **Mekanism:Utilities**, **MekaJade Upgrades Fixed**), **AE2** & **Singulo** expansions (**BloodMagic AE2 Addition**, **Replication AE2 Bridge**, **Applied Create**, **MI AE2 Pattern Provider**, **OmniSequence: Transfinite**, **UFO FUTURE**, **Forever Production Monitor**, **Crazy AE**, **Applied Singulo**, **Singulo Arsenal**), **Modern Industrialization Extended Integrations**, and **Industrial Foregoing: Additional**.
 
 ### Changed
 
 - Updated non-pinned mods to their latest 1.21.1 NeoForge releases while holding **Modern Industrialization** (`2.5.13`), **Tesseract API** (`1.12.21`), and **Sophisticated Tactical Backpacks** (`2.1.0`) alongside **JEI**, **Ars Elemental**, and **Berezka's library** for compatibility.
-
-### Fixed
 
 ### Removed
 
