@@ -1,13 +1,13 @@
 name = "SpectrumJEI"
-filename = "SpectrumJEI-21.1.12-neoforge.jar"
+filename = "SpectrumJEI-21.1.12.1-neoforge.jar"
 side = "client"
 
 [download]
 hash-format = "sha1"
-hash = "9047bc1480a49eb6918e1e26004fa61e5d8c7851"
+hash = "465e3c069492f97a27f26fc04f64238ff5f457cc"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 10031400
+file-id = 10067779
 project-id = 1258607

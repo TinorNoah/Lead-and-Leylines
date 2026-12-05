@@ -83,7 +83,7 @@ Each mod is listed once. Decision notes stay in [`docs/mods/`](../mods/manifest.
 | Revelationary | `revelationary-neoforge-1.5.2+1.21.1.jar` | both | `library`, `magic` | Library Spectrum needs. |
 | Modonomicon | `modonomicon-1.21.1-neoforge-1.123.2.jar` | both | `library`, `magic` | In-game book Spectrum uses. |
 | Lodestone | `lodestone-1.21.1-1.8.2.jar` | both | `library`, `magic` | Library Spectrum needs. |
-| SpectrumJEI | `SpectrumJEI-21.1.12-neoforge.jar` | client | `compat`, `magic`, `jei` | Spectrum recipes in JEI. |
+| SpectrumJEI | `SpectrumJEI-21.1.12.1-neoforge.jar` | client | `compat`, `magic`, `jei` | Spectrum recipes in JEI. |
 
 ## Forbidden and Arcanus
 
