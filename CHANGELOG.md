@@ -19,6 +19,12 @@ Minecraft 1.20.1 Forge history lives on branch `forge-1.20.1` (tag `archive/forg
 
 ### Removed
 
+## [0.3.3] - 2026-12-06
+
+### Fixed
+
+- Pinned **Sodium** to `0.8.14-beta.2` (with **Sodium Extra** `0.9.6-beta.1`) so clients load cleanly alongside **Iceberg** `1.3.2` and **TaCZ**'s bundled **SimpleBedrockModel** `2.6.3`, while keeping **Flerovium** `1.2.1` and `leylines_patches`'s `VertexBufferWriter` bridge.
+
 ## [0.3.2] - 2026-12-06
 
 ### Changed
