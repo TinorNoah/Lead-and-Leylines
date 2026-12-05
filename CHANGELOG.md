@@ -19,6 +19,13 @@ Minecraft 1.20.1 Forge history lives on branch `forge-1.20.1` (tag `archive/forg
 
 ### Removed
 
+## [0.3.2] - 2026-12-06
+
+### Changed
+
+- Moved **AmbientSounds** and **CreativeCore** to client-only (`side = "client"`), reducing dedicated-server footprint by ~82 MB.
+- Externalized CurseForge mod references in exported `.mrpack` files into `modrinth.index.json` (shrinking `.mrpack` from >2 GB to ~101 MB) and added automatic multi-part splitting for large server packs.
+
 ## [0.3.1] - 2026-12-06
 
 ### Added

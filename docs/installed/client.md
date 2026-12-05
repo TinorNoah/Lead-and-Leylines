@@ -33,8 +33,8 @@ Each mod is listed once. Decision notes stay in [`docs/mods/`](../mods/manifest.
 | Better Compatibility Checker | `better-compatability-checker-neoforge-21.1.8.jar` | both | `core`, `client-qol`, `stability` | Clearer incompatibility screen. |
 | ResourcePackCached | `rpc-1.3.0+1.21-1.21.11-neoforge.jar` | client | `core`, `client-qol`, `optimizer` | Caches resource-pack loading. |
 | Async Logger | `asynclogger-2.2.3+1.21.1-neoforge.jar` | client | `core`, `client-qol`, `optimizer` | Logging off the client thread. |
-| AmbientSounds 6 | `AmbientSounds_NEOFORGE_v6.3.11_mc1.21.1.jar` | both | `core`, `client-qol` | Ambient soundscapes. |
-| CreativeCore | `CreativeCore_NEOFORGE_v2.13.57_mc1.21.1.jar` | both | `library`, `client-qol` | Library AmbientSounds uses. |
+| AmbientSounds 6 | `AmbientSounds_NEOFORGE_v6.3.11_mc1.21.1.jar` | client | `core`, `client-qol` | Ambient soundscapes. |
+| CreativeCore | `CreativeCore_NEOFORGE_v2.13.57_mc1.21.1.jar` | client | `library`, `client-qol` | Library AmbientSounds uses. |
 | NeoAuth | `NeoAuth-1.21.1-1.0.1.jar` | client | `core`, `client-qol` | Microsoft auth helper. |
 | Global Packs | `globalpacks-neoforge-1.21.1-21.0.6.jar` | both | `core`, `client-qol` | Loads the pack's required resource and data packs. |
 | Another Config Manager | `another_config_manager-1.1.0.0.0-neoforge-1.21.1.jar` | both | `core`, `client-qol` | In-game browser and editor for every mod config. Required on servers by Iskandert's Library. |

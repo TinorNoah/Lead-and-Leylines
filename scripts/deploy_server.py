@@ -24,7 +24,12 @@ from typing import Any
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from envfile import load_env_file
-from pack_artifacts import atlauncher_instructions, build_all, dist_paths
+from pack_artifacts import (
+    atlauncher_instructions,
+    build_server_mods_parts,
+    dist_paths,
+    export_client_artifacts,
+)
 from publish_stores import github_download_url, github_release_by_tag, replace_github_release_asset
 from wings import Wings, node_configuration, wings_base_url
 from read_pack_versions import PACK_TOML, read_pack
@@ -548,42 +553,63 @@ def origin_owner_repo() -> tuple[str, str]:
     return parts[0], parts[1]
 
 
-def existing_github_server_zip(pack: dict[str, str]) -> tuple[str, int] | None:
-    """Return the download URL and size when this pack version already has a server zip."""
+def _server_part_index(name: str, base_path: Path) -> int | None:
+    if name == base_path.name:
+        return 1
+    prefix = f"{base_path.stem}-part"
+    if name.startswith(prefix) and name.endswith(base_path.suffix):
+        middle = name[len(prefix) : -len(base_path.suffix)]
+        if middle.isdigit():
+            return int(middle)
+    return None
+
+
+def existing_github_server_zips(pack: dict[str, str]) -> list[tuple[str, int, str]]:
+    """Return [(url, size, name), ...] when this pack version already has server zip(s)."""
     token = env("GH_TOKEN") or env("GITHUB_TOKEN")
     if not token:
-        return None
+        return []
     owner, repo = origin_owner_repo()
     tag = f"v{pack['pack_version']}"
-    filename = dist_paths(pack)["server_zip"].name
+    base_path = dist_paths(pack)["server_zip"]
     try:
         release = github_release_by_tag(owner=owner, repo=repo, tag=tag, token=token)
     except SystemExit as exc:
         if "HTTP 404" not in str(exc):
             raise
         print(f"GitHub Release {tag} is not published")
-        return None
+        return []
+    found: list[tuple[int, str, int, str]] = []
     for asset in release.get("assets") or []:
         if not isinstance(asset, dict):
             continue
-        if str(asset.get("name") or "") != filename:
+        name = str(asset.get("name") or "")
+        part_num = _server_part_index(name, base_path)
+        if part_num is None:
             continue
         size = int(asset.get("size") or 0)
         if size <= 0:
-            break
-        print(
-            f"GitHub Release {tag} already has {filename} ({size} bytes); "
-            "skipping pack build"
-        )
-        return github_download_url(owner=owner, repo=repo, tag=tag, filename=filename), size
-    print(f"GitHub Release {tag} has no {filename}")
-    return None
+            continue
+        url = github_download_url(owner=owner, repo=repo, tag=tag, filename=name)
+        found.append((part_num, url, size, name))
+    if not found:
+        print(f"GitHub Release {tag} has no {base_path.name}")
+        return []
+    found.sort(key=lambda item: item[0])
+    total = sum(item[2] for item in found)
+    print(
+        f"GitHub Release {tag} already has {len(found)} server zip(s) "
+        f"({total} bytes); skipping pack build"
+    )
+    return [(url, size, name) for _part, url, size, name in found]
 
 
-def publish_server_zip_to_github(pack: dict[str, str], zip_path: Path) -> str:
+def publish_server_zips_to_github(
+    pack: dict[str, str], parts: list[Path]
+) -> list[tuple[str, int, str]]:
     token = env("GH_TOKEN") or env("GITHUB_TOKEN")
-    if not zip_path.is_file():
-        raise SystemExit(f"server mods zip missing: {zip_path}")
+    if not parts or not all(part.is_file() for part in parts):
+        raise SystemExit(f"server mods zip missing: {parts}")
     if not token:
         raise SystemExit(
             "GH_TOKEN is required. Attach the server-mods zip to the GitHub Release "
@@ -591,10 +617,14 @@ def publish_server_zip_to_github(pack: dict[str, str], zip_path: Path) -> str:
         )
     owner, repo = origin_owner_repo()
     tag = f"v{pack['pack_version']}"
-    print(f"attaching {zip_path.name} to GitHub Release {tag}")
-    return replace_github_release_asset(
-        owner=owner, repo=repo, tag=tag, path=zip_path, token=token
-    )
+    uploaded: list[tuple[str, int, str]] = []
+    for part in parts:
+        print(f"attaching {part.name} to GitHub Release {tag}")
+        url = replace_github_release_asset(
+            owner=owner, repo=repo, tag=tag, path=part, token=token
+        )
+        uploaded.append((url, part.stat().st_size, part.name))
+    return uploaded
 
 
 def connect_wings(client: PanelClient, node: dict[str, Any], server: dict[str, Any]) -> Wings:
@@ -701,8 +731,7 @@ _demo_world_folders()
 def upload_server_mods(
     wings: Wings,
     *,
-    github_url: str,
-    zip_size: int,
+    server_zips: list[tuple[str, int, str]],
     expect_jars: bool,
     keep_world: bool,
 ) -> None:
@@ -719,7 +748,8 @@ def upload_server_mods(
         except SystemExit:
             print("  continuing; Wings did not report offline")
 
-    print(f"server mods zip on GitHub ({zip_size} bytes)")
+    total_size = sum(size for _url, size, _name in server_zips)
+    print(f"server mods zip on GitHub ({len(server_zips)} part(s), {total_size} bytes)")
     if keep_world:
         print("keeping the existing world")
     else:
@@ -727,27 +757,30 @@ def upload_server_mods(
     # Wipe whole folders: extraction overwrites by name, so a renamed file in
     # mods/, pointblank/ or tacz/ would otherwise survive and duplicate content.
     wings.delete(["mods", "pointblank", "tacz", SERVER_MODS_REMOTE])
-    print("Pelican pulling the server-mods zip from the GitHub Release")
-    try:
-        wings.pull_file(
-            github_url,
-            root="/",
-            file_name=SERVER_MODS_REMOTE,
-            foreground=True,
-            timeout=1800,
+    for index, (github_url, _size, asset_name) in enumerate(server_zips, start=1):
+        print(
+            f"Pelican pulling {asset_name} ({index}/{len(server_zips)}) from the GitHub Release"
         )
-    except SystemExit as exc:
-        print(f"  GitHub pull failed ({exc}); retrying via redirect target")
-        wings.pull_file(
-            _follow_redirects(github_url),
-            root="/",
-            file_name=SERVER_MODS_REMOTE,
-            foreground=True,
-            timeout=1800,
-        )
-    print("decompressing server mods zip")
-    wings.decompress(SERVER_MODS_REMOTE)
-    wings.delete([SERVER_MODS_REMOTE])
+        try:
+            wings.pull_file(
+                github_url,
+                root="/",
+                file_name=SERVER_MODS_REMOTE,
+                foreground=True,
+                timeout=1800,
+            )
+        except SystemExit as exc:
+            print(f"  GitHub pull failed ({exc}); retrying via redirect target")
+            wings.pull_file(
+                _follow_redirects(github_url),
+                root="/",
+                file_name=SERVER_MODS_REMOTE,
+                foreground=True,
+                timeout=1800,
+            )
+        print(f"decompressing {asset_name}")
+        wings.decompress(SERVER_MODS_REMOTE)
+        wings.delete([SERVER_MODS_REMOTE])
     wings.write_file("/eula.txt", b"eula=true\n", "text/plain")
     write_overlay(wings)
     _wait_for_mods(wings, expect_jars=expect_jars)
@@ -917,7 +950,7 @@ def deploy_from_local(
             "before Pelican can pull it. Set GH_TOKEN in .env and never commit it."
         )
 
-    existing = existing_github_server_zip(pack)
+    existing = existing_github_server_zips(pack)
     if args.dry_run:
         if args.keep_world:
             print("dry-run: would keep the existing world")
@@ -936,15 +969,15 @@ def deploy_from_local(
         return
 
     if existing:
-        github_url, zip_size = existing
-        expect_jars = zip_size > 1024
+        server_zips = existing
+        expect_jars = sum(size for _url, size, _name in server_zips) > 1024
     else:
         print("building local pack artifacts")
-        _pack, paths = build_all()
+        paths = export_client_artifacts(pack)
+        parts = build_server_mods_parts(pack, paths["server_zip"])
         print(atlauncher_instructions(paths))
-        github_url = publish_server_zip_to_github(pack, paths["server_zip"])
-        zip_size = paths["server_zip"].stat().st_size
-        expect_jars = zip_has_jars(paths["server_zip"])
+        server_zips = publish_server_zips_to_github(pack, parts)
+        expect_jars = any(zip_has_jars(part) for part in parts)
 
     description = (
         f"{server_name} test server. Pelican pulls the GitHub Release server-mods zip."
@@ -996,8 +1029,7 @@ def deploy_from_local(
 
     upload_server_mods(
         wings,
-        github_url=github_url,
-        zip_size=zip_size,
+        server_zips=server_zips,
         expect_jars=expect_jars,
         keep_world=args.keep_world,
     )
