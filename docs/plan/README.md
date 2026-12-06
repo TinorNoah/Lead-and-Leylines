@@ -54,6 +54,7 @@ If you are picking up work on this pack, read in this order:
 | Document | Covers |
 |---|---|
 | [`story-and-realities.md`](story-and-realities.md) | The Fracture lore, tone, all 7 Collided Realities + Fracture Shards, Bastion Zero hub rules, Live Reality Collision hooks, and all 8 collectible Lore items. |
+| [`bosses-mobs-dungeons.md`](bosses-mobs-dungeons.md) | Complete jar-verified roster of all dimensions, bosses/minibosses, mobs, and 638 structures/dungeons across all installed mods. |
 | [`endgame-tri-act.md`](endgame-tri-act.md) | Full Tri-Act endgame architecture (Act I Repair → Failure Twist → Act II Dominion → Act III Chronos-Singularity Ark → Post-Game), custom items, recipes, Gateways, and flow diagram. |
 | [`progression-and-gates.md`](progression-and-gates.md) | Linear Tiers 0–9 breakdown, all 20 locked dimensions, Armageddon gear tag mappings, Apotheosis World Tier locks, anti-bypass recipe gates, Almost Unified, and `In Control!` rules. |
 | [`quests-and-content-map.md`](quests-and-content-map.md) | FTB Quests chapter groups, all 20 chapters, ID ranges, `&` escaping rule, hidden Collision quest IDs for future waves, and full cross-mod cluster integration map. |

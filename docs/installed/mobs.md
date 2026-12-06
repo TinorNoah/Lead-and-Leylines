@@ -8,7 +8,7 @@ Each mod is listed once. Decision notes stay in [`docs/mods/`](../mods/manifest.
 
 | Mod | File | Side | Tags | What it adds |
 |---|---|---|---|---|
-| IceAndFire Community Edition | `IceAndFireCE-2.2.2-1.21.1-neoforge.jar` | both | `core`, `mob` | Dragons. Community Edition. |
+| IceAndFire Community Edition | `IceAndFireCE-2.2.2-1.21.1-neoforge.jar` | both | `core`, `mob`, `boss`, `world-data` | Dragons, mythical creatures, Dread Queen, and lairs. Community Edition. |
 | Jupiter | `jupiter-2.3.7-1.21.1-neoforge.jar` | both | `library`, `mob` | Library Ice and Fire needs. |
 | Uranus | `uranus-3.0-beta.1.jar` | both | `library`, `mob` | Library Ice and Fire needs. |
 
@@ -16,8 +16,8 @@ Each mod is listed once. Decision notes stay in [`docs/mods/`](../mods/manifest.
 
 | Mod | File | Side | Tags | What it adds |
 |---|---|---|---|---|
-| Illager Invasion | `IllagerInvasion-v21.1.6-1.21.1-NeoForge.jar` | both | `core`, `mob` | More illager types. Extensible Enums is inside this jar. |
-| Born in Chaos | `born_in_chaos_[Neoforge]_1.21.1_1.7.6.jar` | both | `core`, `mob` | Chaos mobs and infected ore. |
+| Illager Invasion | `IllagerInvasion-v21.1.6-1.21.1-NeoForge.jar` | both | `core`, `mob`, `boss`, `world-data` | 12 illager types, the Invoker boss, and 5 illager structures. |
+| Born in Chaos | `born_in_chaos_[Neoforge]_1.21.1_1.7.6.jar` | both | `core`, `mob`, `boss`, `world-data` | 50+ chaos mobs, Lord Pumpkinhead boss, structures, and infected ore. |
 | Born In Configuration | `borninconfig-NEO.jar` | both | `addon`, `mob` | Config screen for Born in Chaos. |
 | Born in Chaos Jade compat | `infected_ore_info-1.1.0.jar` | both | `compat`, `mob`, `jade` | Jade shows infected diamond ore as diamond ore. |
 | Mutant Monsters | `MutantMonsters-v21.1.1-1.21.1-NeoForge.jar` | both | `core`, `mob` | Mutant versions of vanilla mobs, some boss-sized. |
@@ -29,7 +29,7 @@ Each mod is listed once. Decision notes stay in [`docs/mods/`](../mods/manifest.
 | Creeper Overhaul | `CreeperOverhaul-neoforge-1.21.1-4.0.6.jar` | both | `core`, `mob`, `world-data` | Overhauled creepers. |
 | Enderman Overhaul | `endermanoverhaul-neoforge-1.21.1-2.0.3.jar` | both | `core`, `mob`, `world-data` | Overhauled endermen. |
 | Critters and Companions | `crittersandcompanions-neoforge-1.21.1-2.7.0.jar` | both | `core`, `mob` | Small wildlife and pets. |
-| Companions! | `companions-neoforge-1.21.1-1.3.9.jar` | both | `core`, `mob` | Companion creatures. |
+| Companions! | `companions-neoforge-1.21.1-1.3.9.jar` | both | `core`, `mob`, `boss`, `world-data` | Tameable companion creatures, 5 structures, and the Sacred Pontiff boss. |
 | Knight Lib | `knightlib-neoforge-1.21.1-2.1.1.jar` | both | `library`, `mob` | Library Companions and Olympus share. |
 | Spawn | `spawn-4.0.8-1.21.1.jar` | both | `core`, `mob` | Extra spawn structures and mobs, including the dodo island. |
 | Teal Lib | `teallib-1.3.teal.jar` | both | `library`, `mob` | Library Spawn needs. |
@@ -39,10 +39,10 @@ Each mod is listed once. Decision notes stay in [`docs/mods/`](../mods/manifest.
 
 | Mod | File | Side | Tags | What it adds |
 |---|---|---|---|---|
-| Myths & Legends | `mythsandlegends-1.1.0.jar` | both | `core`, `mob` | Folklore creatures, relics, and structures. |
+| Myths & Legends | `mythsandlegends-1.1.0.jar` | both | `core`, `mob`, `boss`, `world-data` | Folklore creatures, 3 bosses (Black Charro, Cogwork Construct, Warborn Aegis), relics, and structures. |
 | Olympus! | `olympusmythology-neoforge-1.21.1-1.1.3.jar` | both | `core`, `mob` | Greek artifacts, mobs, and structures. |
-| Archaion: Echoes of the Fallen | `archaion-1.21.1-1.4.4.jar` | both | `core`, `mob` | Fallen-age mobs and structures. |
-| Zelda: Hyrule Terrors | `Hyrule_Terrors-neoforge-2.7.0-1.21.1.jar` | both | `core`, `mob`, `melee`, `world-data` | Zelda-inspired BOTW/TOTK mobs, bosses, armor, and iconic weapons. |
+| Archaion: Echoes of the Fallen | `archaion-1.21.1-1.4.4.jar` | both | `core`, `mob`, `boss`, `world-data` | Fallen-age deepslate mobs, Ancient Keep, Archaic Raid, and Last of Deepslate boss. |
+| Zelda: Hyrule Terrors | `Hyrule_Terrors-neoforge-2.7.0-1.21.1.jar` | both | `core`, `mob`, `boss`, `melee`, `world-data` | Zelda-inspired BOTW/TOTK mobs, bosses, armor, and iconic weapons. |
 
 ## Mob difficulty and farms
 

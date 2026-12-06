@@ -357,6 +357,118 @@ file = "global_packs/required_data/darkloot/pack.mcmeta"
 hash = "0a076d50e7cb01d83157daa898dce17c22e3a4ba065a86fc16a4ecf2cffcef21"
 
 [[files]]
+file = "global_packs/required_data/lead-leylines-big-lost-city/data/big_lost_city/tags/worldgen/structure/spawn_landmarks.json"
+hash = "2267f039b95ab3918d2e961bfc303d54c8fdf306f70f2ad3a50a9412bb1135da"
+
+[[files]]
+file = "global_packs/required_data/lead-leylines-big-lost-city/data/big_lost_city/worldgen/structure/blackskyscraper.json"
+hash = "c4bb078075e3c8ff998f3d0efc5659c8193159255e2f49df99d7140f181fcc4b"
+
+[[files]]
+file = "global_packs/required_data/lead-leylines-big-lost-city/data/big_lost_city/worldgen/structure/ferriswheel.json"
+hash = "ea41b7df1248fc7c2cdf5eefd6e0cd76244268464a2975ee004ea9337979ce03"
+
+[[files]]
+file = "global_packs/required_data/lead-leylines-big-lost-city/data/big_lost_city/worldgen/structure/house_1.json"
+hash = "85dd86758b7d7bdedf6271fec1fa7615f41630b89b78eeb5ac74225a237a271a"
+
+[[files]]
+file = "global_packs/required_data/lead-leylines-big-lost-city/data/big_lost_city/worldgen/structure/house_2.json"
+hash = "41a0d5333e18fcd750759de73c368e5b768ee643ee3bfbc25cd93c885144b2cb"
+
+[[files]]
+file = "global_packs/required_data/lead-leylines-big-lost-city/data/big_lost_city/worldgen/structure/house_3.json"
+hash = "378fd93215eb01177731637209e1e605643466ca68663325f99c6df2e8c73f21"
+
+[[files]]
+file = "global_packs/required_data/lead-leylines-big-lost-city/data/big_lost_city/worldgen/structure/powerplant.json"
+hash = "584d27b2e92aaa1774f310d360412fc9d126889fbc280610f493028c4e4ffc93"
+
+[[files]]
+file = "global_packs/required_data/lead-leylines-big-lost-city/data/big_lost_city/worldgen/structure/redskyscraper.json"
+hash = "a2bc422b19c7109d0a5a2423736001c925deaf35c1b505ed8e1b6f65e1228d64"
+
+[[files]]
+file = "global_packs/required_data/lead-leylines-big-lost-city/data/big_lost_city/worldgen/structure/ruindedredskyscraper.json"
+hash = "d0fe791d8e1a49ac24d7a48a0485ccbdd027c2e15af1a71429fd64076eb8901b"
+
+[[files]]
+file = "global_packs/required_data/lead-leylines-big-lost-city/data/big_lost_city/worldgen/structure/ruinedblackskyscraper.json"
+hash = "0600bf5d09795523ee5c62f95775e567c6f5dbd72a77317916fcadbc5e3f941e"
+
+[[files]]
+file = "global_packs/required_data/lead-leylines-big-lost-city/data/big_lost_city/worldgen/structure/ruinedskyscraper.json"
+hash = "f0856e4c7281f649d780eac5356d5f42095d0b3715ca77b2b64f9de6a1736d59"
+
+[[files]]
+file = "global_packs/required_data/lead-leylines-big-lost-city/data/big_lost_city/worldgen/structure/store_1.json"
+hash = "c3e38f116aead48b70d9fd6810de5fdc546946110a0ed4e61cec61407de76a91"
+
+[[files]]
+file = "global_packs/required_data/lead-leylines-big-lost-city/data/big_lost_city/worldgen/structure/tallskyscraper.json"
+hash = "5f773bbe17c68c8652e7dc6195dd919fa2417886f35598ad5986dae9065a6bf8"
+
+[[files]]
+file = "global_packs/required_data/lead-leylines-big-lost-city/data/big_lost_city/worldgen/structure/warehouse.json"
+hash = "67e1331510ab044f6cbbfa4a3d9747bbd807f7898a89499c8ffb286b35c186da"
+
+[[files]]
+file = "global_packs/required_data/lead-leylines-big-lost-city/data/big_lost_city/worldgen/structure_set/blackskyscraper.json"
+hash = "d2bc934c47d65ab98e791cae03cb12f50e1009ec93a52b4372c21b5b675df3b9"
+
+[[files]]
+file = "global_packs/required_data/lead-leylines-big-lost-city/data/big_lost_city/worldgen/structure_set/ferriswheel.json"
+hash = "afbf22209472bedee2571d7795be4dc7b90da1a82008a7648597dd895efcfa08"
+
+[[files]]
+file = "global_packs/required_data/lead-leylines-big-lost-city/data/big_lost_city/worldgen/structure_set/house_1.json"
+hash = "e30f199e7e5e196d785855da5879ccd3596e1a90e2bc07fbdd601ee456799e8a"
+
+[[files]]
+file = "global_packs/required_data/lead-leylines-big-lost-city/data/big_lost_city/worldgen/structure_set/house_2.json"
+hash = "29d54903fd75a3ad5a48ab0a2bf923e7a0984a8083a34721078889a96f3532da"
+
+[[files]]
+file = "global_packs/required_data/lead-leylines-big-lost-city/data/big_lost_city/worldgen/structure_set/house_3.json"
+hash = "53aaa4043667be44d35a9349a73e3e3a6224bfc45b9bf898981e7aec74a8c1ce"
+
+[[files]]
+file = "global_packs/required_data/lead-leylines-big-lost-city/data/big_lost_city/worldgen/structure_set/powerplant.json"
+hash = "d7e5718b213b6d82fa58cf4ce1c67b759d36ef6ca645a91f9a319a84e0de6340"
+
+[[files]]
+file = "global_packs/required_data/lead-leylines-big-lost-city/data/big_lost_city/worldgen/structure_set/redskyscraper.json"
+hash = "4a7b491ea65691de6f2579b855915aa78d8d7dd05c3fd39174a003d6d7fe0398"
+
+[[files]]
+file = "global_packs/required_data/lead-leylines-big-lost-city/data/big_lost_city/worldgen/structure_set/ruindedredskyscraper.json"
+hash = "8f522fb7590a2b057cfebd14d101ab2a5df2e71465b47ba59dddd396f18895ba"
+
+[[files]]
+file = "global_packs/required_data/lead-leylines-big-lost-city/data/big_lost_city/worldgen/structure_set/ruinedblackskyscraper.json"
+hash = "858885e232fd1913ff10897b3b74ff6d5855452088946df3415ad5562ef88230"
+
+[[files]]
+file = "global_packs/required_data/lead-leylines-big-lost-city/data/big_lost_city/worldgen/structure_set/ruinedskyscraper.json"
+hash = "8a76b25c6a928332493ccf392518207cc4c728aef4355b080bacc0e3d4b20c0a"
+
+[[files]]
+file = "global_packs/required_data/lead-leylines-big-lost-city/data/big_lost_city/worldgen/structure_set/store_1.json"
+hash = "2ba33ae17e547b509529d5f82c3c71b718401b9fe15f0e3233bb78d4d2675928"
+
+[[files]]
+file = "global_packs/required_data/lead-leylines-big-lost-city/data/big_lost_city/worldgen/structure_set/tallskyscraper.json"
+hash = "2447e24476ef65b1b394fd48becbe0849f4f808b60d364420c8f087016f4c698"
+
+[[files]]
+file = "global_packs/required_data/lead-leylines-big-lost-city/data/big_lost_city/worldgen/structure_set/warehouse.json"
+hash = "d05e4fb7832ebd7527c51cbe05390ee98554ac629d4d5a7652f24e9ac30e7367"
+
+[[files]]
+file = "global_packs/required_data/lead-leylines-big-lost-city/pack.mcmeta"
+hash = "bc473880d910fc3c5d1601f678f512bf00ad830cded6174a096a4f6daeb7e5ae"
+
+[[files]]
 file = "global_packs/required_data/lead-leylines-compat-recipes/data/create/recipe/milling/advanced_alchemy_upgrade.json"
 hash = "891d65d89041e2611f7820136a1116190f63b98c61677d4fe3eee45248f02665"
 
@@ -4381,6 +4493,10 @@ file = "kubejs/server_scripts/armageddon_gear_tags.js"
 hash = "372c3ff841f521ad094b4753724cba76e79a377c0f8823723ba719f1688f0299"
 
 [[files]]
+file = "kubejs/server_scripts/big_lost_city_spawn.js"
+hash = "c54c063ebceae149be26d6cc4c6c67784e283a35557b6239dc213bbee3f2b2d2"
+
+[[files]]
 file = "kubejs/server_scripts/deployable_airbase.js"
 hash = "21aff0db60d6a68f96b05d506ef4c39ddff2cd75372842fef2c6c8b22b21cdd4"
 
@@ -4942,6 +5058,11 @@ metafile = true
 [[files]]
 file = "mods/betterp2p.pw.toml"
 hash = "a9e8c66888341f9a7f088cda96072f1c569092729ef890bbf925c4a2ef2130b9"
+metafile = true
+
+[[files]]
+file = "mods/big-lost-city.pw.toml"
+hash = "a8752f2a8469cc0f529f35ffc6fa37c8ea76c9f37be8a33a3425e21728e7babe"
 metafile = true
 
 [[files]]

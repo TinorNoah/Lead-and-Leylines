@@ -32,3 +32,9 @@ Each mod is listed once. Decision notes stay in [`docs/mods/`](../mods/manifest.
 | Easy NPC | `easy_npc_bundle-neoforge-1.21.1-7.21.0.jar` | both | `core`, `gameplay` | Custom interactive NPCs with dialogues, skins, and shops. |
 | Easy NPC: Core | `easy_npc-neoforge-1.21.1-7.21.0.jar` | both | `library`, `gameplay` | Core runtime library Easy NPC needs. |
 | Easy NPC: Config UI | `easy_npc_config_ui-neoforge-1.21.1-7.21.0.jar` | both | `addon`, `gameplay` | Configuration interface for Easy NPC. |
+
+## Pack utilities
+
+| Mod | File | Side | Tags | What it adds |
+|---|---|---|---|---|
+| Global Packs | `globalpacks-neoforge-1.21.1-21.0.6.jar` | both | `core`, `gameplay` | Loads the pack's required resource and data packs. |

@@ -10,7 +10,7 @@ Each mod is listed once. Decision notes stay in [`docs/mods/`](../mods/manifest.
 |---|---|---|---|---|
 | Ars Polymorphia | `ars_polymorphia-1.0.4.jar` | both | `compat`, `magic`, `ars-nouveau` | Polymorph support for Ars storage lecterns. |
 | Ars Unification | `ars_unification-1.2.23.jar` | both | `compat`, `magic`, `ars-nouveau` | Lets Ars Nouveau craft from other mods' recipes. |
-| Ars Nouveau | `ars_nouveau-1.21.1-5.14.0.jar` | both | `core`, `magic`, `ars-nouveau` | Spellcrafting. |
+| Ars Nouveau | `ars_nouveau-1.21.1-5.14.0.jar` | both | `core`, `magic`, `boss`, `ars-nouveau` | Spellcrafting, familiars, glyphs, and the Wilden Chimera boss. |
 | Ars Additions | `ars_additions-1.21.1-21.3.0.jar` | both | `addon`, `magic`, `ars-nouveau` | Extra Ars blocks and items. |
 | Ars Elemental | `ars_elemental-1.21.1-0.7.12.1.jar` | both | `addon`, `magic`, `ars-nouveau` | Elemental spells. |
 | Ars Elemancy | `ars_elemancy-1.21.1-1.18.3.jar` | both | `addon`, `magic`, `ars-nouveau` | Dual-element gear. |
@@ -30,7 +30,7 @@ Each mod is listed once. Decision notes stay in [`docs/mods/`](../mods/manifest.
 
 | Mod | File | Side | Tags | What it adds |
 |---|---|---|---|---|
-| Iron's Spells 'n Spellbooks | `irons_spellbooks-1.21.1-3.16.4.jar` | both | `core`, `magic`, `irons-spells` | Spellbooks. Pinned to 3.16.3 so the Create addon keeps working. |
+| Iron's Spells 'n Spellbooks | `irons_spellbooks-1.21.1-3.16.4.jar` | both | `core`, `magic`, `boss`, `irons-spells` | RPG spellcasting, spellbooks, wizard towers, catacombs, and bosses. |
 | Iron's Lib | `irons_lib-1.21.1-2.4.0.jar` | both | `library`, `magic`, `irons-spells` | Library Iron's Spells needs. |
 | Ace's Spell Utils | `aces_spell_utils-1.2.7.5-1.21.1.jar` | both | `library`, `magic`, `irons-spells`, `twilight-forest` | Library the Twilight spellbooks need. |
 | AzureLib | `azurelib-neo-1.21.1-3.2.10.jar` | both | `library`, `magic`, `irons-spells`, `twilight-forest` | Library the Twilight spellbooks load at runtime. |
@@ -79,7 +79,7 @@ Each mod is listed once. Decision notes stay in [`docs/mods/`](../mods/manifest.
 
 | Mod | File | Side | Tags | What it adds |
 |---|---|---|---|---|
-| Spectrum | `spectrum-1.13.0-1.21.1-neo.jar` | both | `core`, `magic` | Progression magic. |
+| Spectrum | `spectrum-1.13.0-1.21.1-neo.jar` | both | `core`, `magic`, `boss`, `world-data` | Progression magic with dimensions, ruins, and the Monstrosity boss. |
 | Revelationary | `revelationary-neoforge-1.5.2+1.21.1.jar` | both | `library`, `magic` | Library Spectrum needs. |
 | Modonomicon | `modonomicon-1.21.1-neoforge-1.123.2.jar` | both | `library`, `magic` | In-game book Spectrum uses. |
 | Lodestone | `lodestone-1.21.1-1.8.2.jar` | both | `library`, `magic` | Library Spectrum needs. |
@@ -91,7 +91,12 @@ Each mod is listed once. Decision notes stay in [`docs/mods/`](../mods/manifest.
 |---|---|---|---|---|
 | Forbidden and Arcanus | `forbidden_arcanus-1.21.1-2.6.2.jar` | both | `core`, `magic` | Magic blocks, tools, and mobs. |
 | Valhelsia Core | `valhelsia_core-neoforge-1.21.1-1.1.6.jar` | both | `library`, `magic` | Library Forbidden and Arcanus needs. |
-| Neo Vitae | `neovitae-1.21.1-1.1.55.jar` | both | `core`, `magic`, `world-data` | Blood altars, sigils, sentient armour, and a demon dungeon. |
+
+## Neo Vitae (Blood Magic)
+
+| Mod | File | Side | Tags | What it adds |
+|---|---|---|---|---|
+| Neo Vitae | `neovitae-1.21.1-1.1.55.jar` | both | `core`, `magic`, `boss`, `world-data` | Blood altars, sigils, sentient armor, Daemonium mobs, and a demon dungeon dimension. |
 
 ## Jewelry
 

@@ -16,7 +16,6 @@ Each mod is listed once. Decision notes stay in [`docs/mods/`](../mods/manifest.
 | Additional Lights | `additional_lights-neoforge-1.21-2.1.10.jar` | both | `core`, `building`, `world-data` | Lantern, torch, and lamp variants. |
 | Amendments | `amendments-1.21-2.3.5-neoforge.jar` | both | `core`, `building` | Lanterns, hanging signs, and small block tweaks. |
 | Supplementaries | `supplementaries-1.21.1-4.1.4-neoforge.jar` | both | `core`, `building` | Jars, ropes, signs, and furniture. |
-| Moonlight Lib | `moonlight-1.21.1-3.9.2-neoforge.jar` | both | `library`, `building` | Moonlight library Supplementaries and Amendments use. |
 | Glassential Renewed | `Glassential-renewed-1.21.1-3.4.8.jar` | both | `core`, `building`, `world-data` | More glass types. |
 | Measurements | `Measurements-neoforge-1.21.1-3.0.3.jar` | both | `core`, `building` | Tape measure. |
 | Construction Sticks | `ConstructionSticks-1.21.1-1.5.1.jar` | both | `core`, `building`, `world-data` | Extend and fill blocks with sticks. |

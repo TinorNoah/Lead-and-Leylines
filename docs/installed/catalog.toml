@@ -40,7 +40,6 @@ jei = "Just Enough Items related."
 jade = "Jade overlay related."
 create = "Create and its addons."
 ae2 = "Applied Energistics 2."
-refined-storage = "Refined Storage."
 mekanism = "Mekanism."
 epic-fight = "Epic Fight combat."
 apotheosis = "Apotheosis affixes and gems."
@@ -94,10 +93,10 @@ mods = [
   { file = "arcanemag.pw.toml", blurb = "Triggers Iron's Spells casts and mana magazines from TaCZ guns.", tags = ["compat", "guns", "magic", "irons-spells", "tacz"] },
   { file = "tacz-bullet-proof-enchant.pw.toml", blurb = "Bullet Proof armor enchantment that reduces TaCZ firearm damage.", tags = ["addon", "guns", "tacz"] },
   { file = "apotheosis-modern-ragnarok.pw.toml", blurb = "Apotheosis affixes on TaCZ guns.", tags = ["compat", "guns", "apotheosis", "tacz"] },
-  { file = "tacz-armed-pillagers.pw.toml", blurb = "Pillagers spawn with guns.", tags = ["addon", "guns", "tacz"] },
-  { file = "tacz-armed-piglins.pw.toml", blurb = "Piglins spawn with guns.", tags = ["addon", "guns", "tacz"] },
-  { file = "tacz-armed-skeletons.pw.toml", blurb = "Skeletons spawn with guns.", tags = ["addon", "guns", "tacz"] },
-  { file = "tacz-bandits.pw.toml", blurb = "Gun-using bandits.", tags = ["addon", "guns", "tacz"] },
+  { file = "tacz-armed-pillagers.pw.toml", blurb = "Pillagers spawn with guns.", tags = ["addon", "guns", "mob", "tacz"] },
+  { file = "tacz-armed-piglins.pw.toml", blurb = "Piglins spawn with guns.", tags = ["addon", "guns", "mob", "tacz"] },
+  { file = "tacz-armed-skeletons.pw.toml", blurb = "Skeletons spawn with guns.", tags = ["addon", "guns", "mob", "tacz"] },
+  { file = "tacz-bandits.pw.toml", blurb = "Gun-using bandits.", tags = ["addon", "guns", "mob", "tacz"] },
   { file = "tacz-turrets.pw.toml", blurb = "Placeable gun turrets.", tags = ["addon", "guns", "tacz"] },
   { file = "tacz-tactical-breaching.pw.toml", blurb = "Door-breaching charges.", tags = ["addon", "guns", "tacz"] },
   { file = "elite-x-quality-guns.pw.toml", blurb = "Extra gun set.", tags = ["addon", "guns", "tacz"] },
@@ -122,13 +121,6 @@ mods = [
 name = "Superb Warfare"
 mods = [
   { file = "superb-warfare.pw.toml", blurb = "Guns, cannons, and ground vehicles. A third firearm system beside TaCZ and Point Blank.", tags = ["core", "guns", "transport", "world-data"] },
-]
-
-[[category.group]]
-name = "Armageddon"
-mods = [
-  { file = "armageddon.pw.toml", blurb = "Tiered weapons and armor.", tags = ["core", "melee"] },
-  { file = "armageddon-tooltips.pw.toml", blurb = "Labels which Armageddon tier a tool is.", tags = ["addon", "melee"] },
 ]
 
 [[category]]
@@ -164,19 +156,31 @@ mods = [
   { file = "parcool.pw.toml", blurb = "Parkour: dodge, wall run, crawl.", tags = ["core", "melee"] },
   { file = "parcool-compatibility-addon-neoforge-edition.pw.toml", blurb = "ParCool bridges to other mods.", tags = ["compat", "melee"] },
   { file = "punchy.pw.toml", blurb = "First-person punch animation. Hidden while Epic Fight mode is on.", tags = ["core", "melee"] },
+]
+
+[[category.group]]
+name = "Combat training"
+mods = [
   { file = "mmmmmmmmmmmm.pw.toml", blurb = "Placeable target dummy with armor slots and live damage numbers.", tags = ["core", "melee", "info", "world-data"] },
 ]
 
 [[category.group]]
 name = "Superpowers"
 mods = [
-  { file = "marvel-superheroes.pw.toml", blurb = "Craftable Marvel superhero suits, weapons, and abilities.", tags = ["core", "melee", "world-data"] },
+  { file = "marvel-superheroes.pw.toml", blurb = "Craftable Marvel suits, Hydra bases, and villain bosses (Red Skull, Baron Zemo, Winter Soldier).", tags = ["core", "melee", "boss", "world-data"] },
 ]
 
 [[category]]
 slug = "bosses"
 title = "Bosses"
 intro = """Boss mods and any structure addons that rebuild their arenas. Bosses' Rise is an Epic Fight boss pack; the rest of Epic Fight is in [Combat](combat.md)."""
+
+[[category.group]]
+name = "Armageddon"
+mods = [
+  { file = "armageddon.pw.toml", blurb = "Progression-gating boss chain (12+ Keepers & Calamities) with tiered weapons and armor.", tags = ["core", "boss", "melee", "world-data"] },
+  { file = "armageddon-tooltips.pw.toml", blurb = "Labels which Armageddon tier a tool or armor piece belongs to.", tags = ["addon", "boss", "info"] },
+]
 
 [[category.group]]
 name = "Bosses of Mass Destruction"
@@ -203,11 +207,11 @@ name = "L_Ender's Cataclysm"
 mods = [
   { file = "lendercataclysm.pw.toml", blurb = "Massive boss dungeons, ancient bosses, and high-tier weapons.", tags = ["core", "boss", "world-data"] },
   { file = "lionfish-api.pw.toml", blurb = "Animation library L_Ender's Cataclysm needs.", tags = ["library", "boss"] },
-  { file = "mowzies-cataclysm.pw.toml", blurb = "Bridges Mowzie's Mobs and L_Ender's Cataclysm.", tags = ["compat", "boss", "world-data"] },
+  { file = "mowzies-cataclysm.pw.toml", blurb = "Adds locator Eyes and cross-mod integration between Mowzie's Mobs and L_Ender's Cataclysm.", tags = ["compat", "boss", "world-data"] },
   { file = "cataclysm-of-chaos.pw.toml", blurb = "Bridges Born in Chaos and L_Ender's Cataclysm gear, eyes, and loot.", tags = ["compat", "boss", "mob", "world-data"] },
-  { file = "cataclysms-rise.pw.toml", blurb = "Bridges Bosses' Rise and L_Ender's Cataclysm.", tags = ["compat", "boss", "epic-fight", "world-data"] },
+  { file = "cataclysms-rise.pw.toml", blurb = "Adds locator Eyes and cross-mod integration between Bosses' Rise and L_Ender's Cataclysm.", tags = ["compat", "boss", "epic-fight", "world-data"] },
   { file = "apothic-cataclysm.pw.toml", blurb = "Lets Apotheosis bosses wield Cataclysm weapons after boss kills.", tags = ["compat", "boss", "apotheosis"] },
-  { file = "eternal-hunts-cataclysm-mowzies-mobs-born-in-chaos.pw.toml", blurb = "Cross-mod content and integration for Cataclysm, Mowzie's Mobs, and Born in Chaos.", tags = ["compat", "boss", "mob", "world-data"] },
+  { file = "eternal-hunts-cataclysm-mowzies-mobs-born-in-chaos.pw.toml", blurb = "Boss souls, summoners, and Curios accessories bridging Cataclysm, Mowzie's Mobs, and Born in Chaos.", tags = ["compat", "boss", "mob", "world-data"] },
   { file = "cataclysm-spellbosses.pw.toml", blurb = "Iron's Spells summoning spells for Cataclysm bosses.", tags = ["compat", "boss", "magic", "irons-spells"] },
 ]
 
@@ -215,8 +219,6 @@ mods = [
 name = "Other bosses"
 mods = [
   { file = "aquamirae.pw.toml", blurb = "Ocean bosses and the maze.", tags = ["core", "boss"] },
-  { file = "fragmentum-neoforge.pw.toml", blurb = "Library Aquamirae needs.", tags = ["library", "boss"] },
-  { file = "illager-arena.pw.toml", blurb = "Desert arena of illager bosses.", tags = ["core", "boss"] },
   { file = "bossesrise.pw.toml", blurb = "Extra boss fights that use Epic Fight movesets.", tags = ["core", "boss", "epic-fight"] },
   { file = "gateways-to-eternity.pw.toml", blurb = "Summonable combat portals with waves of monsters, bosses, and loot rewards.", tags = ["core", "boss", "world-data"] },
 ]
@@ -230,7 +232,7 @@ intro = """Creatures, wildlife, and the libraries those mods need. Guns on mobs 
 [[category.group]]
 name = "Ice and Fire"
 mods = [
-  { file = "iceandfire-ce.pw.toml", blurb = "Dragons. Community Edition.", tags = ["core", "mob"] },
+  { file = "iceandfire-ce.pw.toml", blurb = "Dragons, mythical creatures, Dread Queen, and lairs. Community Edition.", tags = ["core", "mob", "boss", "world-data"] },
   { file = "jupiter.pw.toml", blurb = "Library Ice and Fire needs.", tags = ["library", "mob"] },
   { file = "uranus.pw.toml", blurb = "Library Ice and Fire needs.", tags = ["library", "mob"] },
 ]
@@ -238,8 +240,8 @@ mods = [
 [[category.group]]
 name = "Illagers and chaos"
 mods = [
-  { file = "illager-invasion.pw.toml", blurb = "More illager types. Extensible Enums is inside this jar.", tags = ["core", "mob"] },
-  { file = "born-in-chaos.pw.toml", blurb = "Chaos mobs and infected ore.", tags = ["core", "mob"] },
+  { file = "illager-invasion.pw.toml", blurb = "12 illager types, the Invoker boss, and 5 illager structures.", tags = ["core", "mob", "boss", "world-data"] },
+  { file = "born-in-chaos.pw.toml", blurb = "50+ chaos mobs, Lord Pumpkinhead boss, structures, and infected ore.", tags = ["core", "mob", "boss", "world-data"] },
   { file = "born-in-configuration.pw.toml", blurb = "Config screen for Born in Chaos.", tags = ["addon", "mob"] },
   { file = "born-in-chaos-jade-compat.pw.toml", blurb = "Jade shows infected diamond ore as diamond ore.", tags = ["compat", "mob", "jade"] },
   { file = "mutant-monsters.pw.toml", blurb = "Mutant versions of vanilla mobs, some boss-sized.", tags = ["core", "mob"] },
@@ -251,7 +253,7 @@ mods = [
   { file = "creeper-overhaul.pw.toml", blurb = "Overhauled creepers.", tags = ["core", "mob", "world-data"] },
   { file = "enderman-overhaul.pw.toml", blurb = "Overhauled endermen.", tags = ["core", "mob", "world-data"] },
   { file = "critters-and-companions.pw.toml", blurb = "Small wildlife and pets.", tags = ["core", "mob"] },
-  { file = "companions-mod.pw.toml", blurb = "Companion creatures.", tags = ["core", "mob"] },
+  { file = "companions-mod.pw.toml", blurb = "Tameable companion creatures, 5 structures, and the Sacred Pontiff boss.", tags = ["core", "mob", "boss", "world-data"] },
   { file = "knight-lib.pw.toml", blurb = "Library Companions and Olympus share.", tags = ["library", "mob"] },
   { file = "spawn-mod.pw.toml", blurb = "Extra spawn structures and mobs, including the dodo island.", tags = ["core", "mob"] },
   { file = "teallib.pw.toml", blurb = "Library Spawn needs.", tags = ["library", "mob"] },
@@ -261,10 +263,10 @@ mods = [
 [[category.group]]
 name = "Folklore"
 mods = [
-  { file = "myths-n-legends.pw.toml", blurb = "Folklore creatures, relics, and structures.", tags = ["core", "mob"] },
+  { file = "myths-n-legends.pw.toml", blurb = "Folklore creatures, 3 bosses (Black Charro, Cogwork Construct, Warborn Aegis), relics, and structures.", tags = ["core", "mob", "boss", "world-data"] },
   { file = "olympus-mythology.pw.toml", blurb = "Greek artifacts, mobs, and structures.", tags = ["core", "mob"] },
-  { file = "archaion.pw.toml", blurb = "Fallen-age mobs and structures.", tags = ["core", "mob"] },
-  { file = "hyrule-terrors.pw.toml", blurb = "Zelda-inspired BOTW/TOTK mobs, bosses, armor, and iconic weapons.", tags = ["core", "mob", "melee", "world-data"] },
+  { file = "archaion.pw.toml", blurb = "Fallen-age deepslate mobs, Ancient Keep, Archaic Raid, and Last of Deepslate boss.", tags = ["core", "mob", "boss", "world-data"] },
+  { file = "hyrule-terrors.pw.toml", blurb = "Zelda-inspired BOTW/TOTK mobs, bosses, armor, and iconic weapons.", tags = ["core", "mob", "boss", "melee", "world-data"] },
 ]
 
 [[category.group]]
@@ -288,7 +290,6 @@ intro = """Dungeons, villages, and the tools that space or label them. Boss aren
 name = "YUNG's"
 mods = [
   { file = "yungs-api-neoforge.pw.toml", blurb = "Library the YUNG structure mods need.", tags = ["library", "structure", "worldgen", "yungs"] },
-  { file = "yungs-better-caves.pw.toml", blurb = "Rebuilt caves.", tags = ["core", "structure", "worldgen", "yungs", "world-data"] },
   { file = "yungs-better-dungeons-neoforge.pw.toml", blurb = "Rebuilt vanilla dungeons.", tags = ["core", "structure", "worldgen", "yungs", "world-data"] },
   { file = "yungs-better-strongholds-neoforge.pw.toml", blurb = "Rebuilt strongholds.", tags = ["core", "structure", "worldgen", "yungs", "world-data"] },
   { file = "yungs-better-ocean-monuments-neoforge.pw.toml", blurb = "Rebuilt ocean monuments.", tags = ["core", "structure", "worldgen", "yungs", "world-data"] },
@@ -303,7 +304,8 @@ mods = [
   { file = "when-dungeons-arise-seven-seas.pw.toml", blurb = "Ocean dungeons for When Dungeons Arise.", tags = ["addon", "structure", "worldgen", "world-data"] },
   { file = "loot-integrations.pw.toml", blurb = "Library that mixes mod loot into structure chests.", tags = ["library", "structure", "world-data"] },
   { file = "loot-integrations-when-dungeons-arise.pw.toml", blurb = "Modded loot in When Dungeons Arise chests.", tags = ["addon", "structure", "worldgen", "world-data"] },
-  { file = "dungeon-now-loading-1-21-1-port.pw.toml", blurb = "Unofficial port of Dungeon Now Loading.", tags = ["core", "structure", "worldgen", "world-data"] },
+  { file = "dungeon-now-loading-1-21-1-port.pw.toml", blurb = "Labyrinth and Temple of Duality dungeons with 3 bosses (Chaos Spawner, Fairkeeper Boros & Ouros).", tags = ["core", "structure", "boss", "worldgen", "world-data"] },
+  { file = "illager-arena.pw.toml", blurb = "Giant desert Illager arena filled with vanilla illagers and loot.", tags = ["core", "structure", "worldgen", "world-data"] },
   { file = "awesome-dungeon.pw.toml", blurb = "Extra dungeon set.", tags = ["core", "structure", "worldgen", "world-data"] },
   { file = "library-ferret.pw.toml", blurb = "Library Awesome Dungeon needs.", tags = ["library", "structure", "worldgen"] },
   { file = "awesome-dungeon-edition-ocean.pw.toml", blurb = "Ocean dungeons for Awesome Dungeon.", tags = ["addon", "structure", "worldgen", "world-data"] },
@@ -327,6 +329,7 @@ mods = [
   { file = "epic-structures-jungle-temples.pw.toml", blurb = "Rebuilt jungle temples.", tags = ["core", "structure", "worldgen", "world-data"] },
   { file = "epic-structures-igloo.pw.toml", blurb = "Cozy igloos of varying sizes.", tags = ["core", "structure", "worldgen", "world-data"] },
   { file = "create-sky-village.pw.toml", blurb = "Villages made of Create blocks.", tags = ["addon", "structure", "worldgen", "create", "world-data"] },
+  { file = "dynamic-village.pw.toml", blurb = "Create-themed village buildings and villager professions.", tags = ["addon", "structure", "worldgen", "create", "world-data"] },
   { file = "mmr-moogs-mineshafts-reimagined.pw.toml", blurb = "Rebuilt mineshafts.", tags = ["core", "structure", "worldgen", "world-data"] },
   { file = "moogs-structure-lib.pw.toml", blurb = "Library Moog's structures need.", tags = ["library", "structure", "worldgen"] },
   { file = "lukis-ancient-cities.pw.toml", blurb = "New ancient city layouts.", tags = ["core", "structure", "worldgen", "world-data"] },
@@ -336,6 +339,7 @@ mods = [
   { file = "towns-and-towers.pw.toml", blurb = "Architectural biome villages, keeps, pillager outposts, and ships.", tags = ["core", "structure", "worldgen", "world-data"] },
   { file = "cristel-lib.pw.toml", blurb = "Structure library Towns and Towers needs.", tags = ["library", "structure", "worldgen"] },
   { file = "medieval-buildings.pw.toml", blurb = "Medieval castles, fortresses, and dungeons across the Overworld.", tags = ["core", "structure", "worldgen", "world-data"] },
+  { file = "big-lost-city.pw.toml", blurb = "42 abandoned modern and apocalyptic city ruins (skyscrapers, houses, powerplant, warehouses, cars, and props).", tags = ["core", "structure", "worldgen", "world-data"] },
 ]
 
 [[category.group]]
@@ -369,6 +373,7 @@ mods = [
 [[category.group]]
 name = "Caves"
 mods = [
+  { file = "yungs-better-caves.pw.toml", blurb = "Overhauled cave generation and carvers from YUNG.", tags = ["core", "worldgen", "yungs", "world-data"] },
   { file = "yungs-cave-biomes.pw.toml", blurb = "Cave biome set from YUNG.", tags = ["core", "worldgen", "yungs", "world-data"] },
   { file = "mythic-upgrades.pw.toml", blurb = "Cave crystal biomes, mythic gems, Netherite upgrades, and potions.", tags = ["core", "worldgen", "resources", "world-data"] },
 ]
@@ -395,7 +400,7 @@ mods = [
   { file = "infernal-expansion-redux.pw.toml", blurb = "Nether biomes and mobs.", tags = ["core", "worldgen", "nether", "world-data"] },
   { file = "jadens-nether-expansion.pw.toml", blurb = "Nether biomes, mobs, and blocks.", tags = ["core", "worldgen", "nether", "world-data"] },
   { file = "elysium-api.pw.toml", blurb = "Library Jaden's Nether Expansion needs.", tags = ["library", "worldgen", "nether"] },
-  { file = "nether-remastered.pw.toml", blurb = "Nether structures and mobs.", tags = ["core", "worldgen", "nether", "world-data"] },
+  { file = "nether-remastered.pw.toml", blurb = "Gates Nether portal entry behind four collectible Seal of the Underworld pieces.", tags = ["core", "worldgen", "nether", "world-data"] },
   { file = "just-in-nether.pw.toml", blurb = "Small Nether additions.", tags = ["core", "worldgen", "nether", "world-data"] },
   { file = "nether-villager-trader.pw.toml", blurb = "Nether trading.", tags = ["core", "worldgen", "nether", "world-data"] },
   { file = "yungs-better-nether-fortresses-neoforge.pw.toml", blurb = "Rebuilt nether fortresses.", tags = ["core", "structure", "worldgen", "nether", "yungs", "world-data"] },
@@ -409,7 +414,7 @@ intro = """End biomes and the End expansion. The rebuilt central dragon-fight is
 [[category.group]]
 name = "The End"
 mods = [
-  { file = "unusual-end.pw.toml", blurb = "End biomes, mobs, and structures.", tags = ["core", "worldgen", "end", "world-data"] },
+  { file = "unusual-end.pw.toml", blurb = "End biomes, mobs, structures, and 2 bosses (Endstone Golem, Enderblob Queen).", tags = ["core", "worldgen", "end", "boss", "world-data"] },
   { file = "nullscape.pw.toml", blurb = "End islands and biome look.", tags = ["core", "worldgen", "end", "world-data"] },
   { file = "betterend-neoforge.pw.toml", blurb = "BetterEnd biomes, mobs, and gear. Shares New Dawn libs with BetterNether.", tags = ["core", "worldgen", "end", "world-data"] },
   { file = "yungs-better-end-island-neoforge.pw.toml", blurb = "Rebuilt the central End island dragon fight.", tags = ["core", "structure", "worldgen", "end", "yungs", "world-data"] },
@@ -426,7 +431,7 @@ name = "Ars Nouveau"
 mods = [
   { file = "ars-polymorphia.pw.toml", blurb = "Polymorph support for Ars storage lecterns.", tags = ["compat", "magic", "ars-nouveau"] },
   { file = "ars-unification.pw.toml", blurb = "Lets Ars Nouveau craft from other mods' recipes.", tags = ["compat", "magic", "ars-nouveau"] },
-  { file = "ars-nouveau.pw.toml", blurb = "Spellcrafting.", tags = ["core", "magic", "ars-nouveau"] },
+  { file = "ars-nouveau.pw.toml", blurb = "Spellcrafting, familiars, glyphs, and the Wilden Chimera boss.", tags = ["core", "magic", "boss", "ars-nouveau"] },
   { file = "ars-additions.pw.toml", blurb = "Extra Ars blocks and items.", tags = ["addon", "magic", "ars-nouveau"] },
   { file = "ars-elemental.pw.toml", blurb = "Elemental spells.", tags = ["addon", "magic", "ars-nouveau"] },
   { file = "ars-elemancy.pw.toml", blurb = "Dual-element gear.", tags = ["addon", "magic", "ars-nouveau"] },
@@ -446,7 +451,7 @@ mods = [
 [[category.group]]
 name = "Iron's Spells"
 mods = [
-  { file = "irons-spells-n-spellbooks.pw.toml", blurb = "Spellbooks. Pinned to 3.16.3 so the Create addon keeps working.", tags = ["core", "magic", "irons-spells"] },
+  { file = "irons-spells-n-spellbooks.pw.toml", blurb = "RPG spellcasting, spellbooks, wizard towers, catacombs, and bosses.", tags = ["core", "magic", "boss", "irons-spells"] },
   { file = "irons-lib.pw.toml", blurb = "Library Iron's Spells needs.", tags = ["library", "magic", "irons-spells"] },
   { file = "aces-spell-utils.pw.toml", blurb = "Library the Twilight spellbooks need.", tags = ["library", "magic", "irons-spells", "twilight-forest"] },
   { file = "azurelib.pw.toml", blurb = "Library the Twilight spellbooks load at runtime.", tags = ["library", "magic", "irons-spells", "twilight-forest"] },
@@ -495,7 +500,7 @@ mods = [
 [[category.group]]
 name = "Spectrum"
 mods = [
-  { file = "spectrum.pw.toml", blurb = "Progression magic.", tags = ["core", "magic"] },
+  { file = "spectrum.pw.toml", blurb = "Progression magic with dimensions, ruins, and the Monstrosity boss.", tags = ["core", "magic", "boss", "world-data"] },
   { file = "revelationary.pw.toml", blurb = "Library Spectrum needs.", tags = ["library", "magic"] },
   { file = "modonomicon.pw.toml", blurb = "In-game book Spectrum uses.", tags = ["library", "magic"] },
   { file = "lodestone.pw.toml", blurb = "Library Spectrum needs.", tags = ["library", "magic"] },
@@ -507,7 +512,12 @@ name = "Forbidden and Arcanus"
 mods = [
   { file = "forbidden-arcanus.pw.toml", blurb = "Magic blocks, tools, and mobs.", tags = ["core", "magic"] },
   { file = "valhelsia-core.pw.toml", blurb = "Library Forbidden and Arcanus needs.", tags = ["library", "magic"] },
-  { file = "neovitae.pw.toml", blurb = "Blood altars, sigils, sentient armour, and a demon dungeon.", tags = ["core", "magic", "world-data"] },
+]
+
+[[category.group]]
+name = "Neo Vitae (Blood Magic)"
+mods = [
+  { file = "neovitae.pw.toml", blurb = "Blood altars, sigils, sentient armor, Daemonium mobs, and a demon dungeon dimension.", tags = ["core", "magic", "boss", "world-data"] },
 ]
 
 [[category.group]]
@@ -570,7 +580,6 @@ mods = [
   { file = "botany-trees.pw.toml", blurb = "Grows trees in pots.", tags = ["core", "farming"] },
   { file = "harvest-with-ease.pw.toml", blurb = "Harvest crops in an area.", tags = ["core", "farming"] },
   { file = "agritech-evolved.pw.toml", blurb = "Farming machines and crop processing.", tags = ["core", "farming", "tech", "world-data"] },
-  { file = "cobweb.pw.toml", blurb = "Library Harvest with ease needs.", tags = ["library", "farming"] },
 ]
 
 [[category]]
@@ -764,7 +773,6 @@ mods = [
   { file = "create-diesel-generators.pw.toml", blurb = "Diesel engines and fuels for Create.", tags = ["addon", "tech", "create", "world-data"] },
   { file = "create-aquatic-ambitions.pw.toml", blurb = "Create underwater processing.", tags = ["addon", "tech", "create"] },
   { file = "create-industry.pw.toml", blurb = "Heavy Create factory machines (TFMG).", tags = ["addon", "tech", "create", "world-data"] },
-  { file = "dynamic-village.pw.toml", blurb = "Create-themed villages.", tags = ["addon", "tech", "create", "worldgen"] },
   { file = "create-enchantable-machinery.pw.toml", blurb = "Enchant Create machines.", tags = ["addon", "tech", "create"] },
   { file = "create-alloyed.pw.toml", blurb = "Steel and bronze for Create.", tags = ["addon", "tech", "create", "world-data"] },
   { file = "create-applied-kinetics.pw.toml", blurb = "Create kinetics for Applied Energistics.", tags = ["compat", "tech", "create", "ae2"] },
@@ -827,7 +835,7 @@ mods = [
 [[category.group]]
 name = "Singulo"
 mods = [
-  { file = "singulo.pw.toml", blurb = "Thermocouples up to rotating black holes, multiblocks, gravity tools, and a factory monitor.", tags = ["core", "tech", "world-data"] },
+  { file = "singulo.pw.toml", blurb = "Thermocouples up to rotating black holes, androids, 7 ruin structures, and 6 ruin bosses.", tags = ["core", "tech", "boss", "world-data"] },
   { file = "applied-singulo.pw.toml", blurb = "Connects Singulo android automation to AE2 autocrafting.", tags = ["compat", "tech", "ae2"] },
   { file = "singulo-arsenal.pw.toml", blurb = "Superconductor and black-hole weapons, armor, and upgrades for Singulo.", tags = ["addon", "tech", "melee", "world-data"] },
 ]
@@ -863,7 +871,7 @@ mods = [
 [[category.group]]
 name = "HBM's Nuclear Tech"
 mods = [
-  { file = "reinhardts-hbm-neoforgeport.pw.toml", blurb = "Nuclear reactors, radiation, and heavy industry. NeoForge port.", tags = ["core", "tech", "world-data"] },
+  { file = "reinhardts-hbm-neoforgeport.pw.toml", blurb = "Nuclear reactors, radiation, 11 space dimensions, legacy ruins, and bosses. NeoForge port.", tags = ["core", "tech", "boss", "world-data"] },
 ]
 
 [[category]]
@@ -878,7 +886,6 @@ mods = [
   { file = "elytra-slot.pw.toml", blurb = "Elytra in a Curios slot.", tags = ["core", "transport"] },
   { file = "openblocks-elevator.pw.toml", blurb = "Elevator blocks. Jump or sneak to change floors.", tags = ["core", "transport", "world-data"] },
   { file = "tempad.pw.toml", blurb = "Pocket time-door travel.", tags = ["core", "transport", "world-data"] },
-  { file = "caelus.pw.toml", blurb = "Elytra flight library Elytra Slot needs.", tags = ["library", "transport"] },
 ]
 
 [[category.group]]
@@ -895,6 +902,7 @@ mods = [
   { file = "xnet.pw.toml", blurb = "Channel-based item, fluid, and energy networks.", tags = ["core", "transport", "world-data"] },
   { file = "xnet-gases.pw.toml", blurb = "Mekanism chemical channels for XNet.", tags = ["compat", "transport", "mekanism"] },
   { file = "rftools-base.pw.toml", blurb = "Base blocks XNet needs.", tags = ["library", "transport"] },
+  { file = "mcjtylib.pw.toml", blurb = "Library XNet and RFTools Base need.", tags = ["library", "transport"] },
   { file = "simple-conveyor-belts.pw.toml", blurb = "Simple item conveyor belts.", tags = ["core", "transport"] },
   { file = "pipe-connector.pw.toml", blurb = "Lays pipe runs automatically along a selected route.", tags = ["core", "transport"] },
   { file = "grim-pipe-industries.pw.toml", blurb = "Item, fluid, energy, and chemical pipes.", tags = ["core", "transport", "tech"] },
@@ -903,10 +911,15 @@ mods = [
 [[category.group]]
 name = "Routers"
 mods = [
-  { file = "creeperhost-presents-steves-carts.pw.toml", blurb = "Customisable minecarts for automation.", tags = ["core", "transport", "tech", "world-data"] },
-  { file = "polylib.pw.toml", blurb = "Library Steve's Carts needs.", tags = ["library", "transport", "tech"] },
   { file = "modular-routers.pw.toml", blurb = "Programmable item routers.", tags = ["core", "transport", "world-data"] },
   { file = "mekanistic-routers.pw.toml", blurb = "Mekanism modules for Modular Routers.", tags = ["compat", "transport", "mekanism"] },
+]
+
+[[category.group]]
+name = "Steve's Carts"
+mods = [
+  { file = "creeperhost-presents-steves-carts.pw.toml", blurb = "Customisable minecarts for automation.", tags = ["core", "transport", "tech", "world-data"] },
+  { file = "polylib.pw.toml", blurb = "Library Steve's Carts needs.", tags = ["library", "transport", "tech"] },
 ]
 
 [[category]]
@@ -925,6 +938,7 @@ mods = [
   { file = "netherite-tweaks.pw.toml", blurb = "Fixes Ancient Debris spawning in modded Nether biomes.", tags = ["core", "resources", "nether", "worldgen"] },
   { file = "hephaestus-forge.pw.toml", blurb = "Melts down ores and gear into molten material.", tags = ["core", "resources", "world-data"] },
   { file = "hephaestus-tools.pw.toml", blurb = "Modular tools cast in the Hephaestus Forge.", tags = ["addon", "resources", "melee"] },
+  { file = "player-animation-library.pw.toml", blurb = "ZigyTheBird player animation API Hephaestus Tools needs.", tags = ["library", "resources"] },
 ]
 
 [[category]]
@@ -943,7 +957,6 @@ mods = [
   { file = "additional-lights.pw.toml", blurb = "Lantern, torch, and lamp variants.", tags = ["core", "building", "world-data"] },
   { file = "amendments.pw.toml", blurb = "Lanterns, hanging signs, and small block tweaks.", tags = ["core", "building"] },
   { file = "supplementaries.pw.toml", blurb = "Jars, ropes, signs, and furniture.", tags = ["core", "building"] },
-  { file = "selene.pw.toml", blurb = "Moonlight library Supplementaries and Amendments use.", tags = ["library", "building"] },
   { file = "glassential-renewed.pw.toml", blurb = "More glass types.", tags = ["core", "building", "world-data"] },
   { file = "measurements.pw.toml", blurb = "Tape measure.", tags = ["core", "building"] },
   { file = "construction-sticks.pw.toml", blurb = "Extend and fill blocks with sticks.", tags = ["core", "building", "world-data"] },
@@ -975,13 +988,13 @@ mods = [
 [[category.group]]
 name = "Dimensions"
 mods = [
-  { file = "the-twilight-forest.pw.toml", blurb = "Twilight Forest dimension.", tags = ["core", "exploration", "twilight-forest"] },
+  { file = "the-twilight-forest.pw.toml", blurb = "Twilight Forest dimension.", tags = ["core", "exploration", "boss", "twilight-forest"] },
   { file = "tw-resurrection.pw.toml", blurb = "Respawn Twilight Forest bosses.", tags = ["addon", "exploration", "twilight-forest", "world-data"] },
   { file = "twilight-forest-dungeons-villages.pw.toml", blurb = "Twilight Forest villages and dungeons.", tags = ["addon", "exploration", "twilight-forest", "world-data"] },
-  { file = "twilight-endgame.pw.toml", blurb = "Ruler of the Land boss at the Final Castle plateau.", tags = ["addon", "exploration", "twilight-forest", "world-data"] },
-  { file = "deeperdarker.pw.toml", blurb = "The Otherside sculk dimension, Warden gear, and Ancient City expansion.", tags = ["core", "exploration", "worldgen", "world-data"] },
+  { file = "twilight-endgame.pw.toml", blurb = "Ruler of the Land boss at the Final Castle plateau.", tags = ["addon", "exploration", "boss", "twilight-forest", "world-data"] },
+  { file = "deeperdarker.pw.toml", blurb = "The Otherside sculk dimension, Warden gear, and Ancient City expansion.", tags = ["core", "exploration", "boss", "worldgen", "world-data"] },
   { file = "deeper-additional-structures.pw.toml", blurb = "Extra structures in Deeper and Darker's Otherside dimension.", tags = ["addon", "structure", "worldgen", "world-data"] },
-  { file = "eternal-starlight.pw.toml", blurb = "Starlight astral dimension with unique biomes, bosses, and magic gear.", tags = ["core", "exploration", "worldgen", "world-data"] },
+  { file = "eternal-starlight.pw.toml", blurb = "Starlight astral dimension with unique biomes, bosses, and magic gear.", tags = ["core", "exploration", "boss", "worldgen", "world-data"] },
 ]
 
 [[category]]
@@ -1037,6 +1050,12 @@ mods = [
   { file = "easy-npc.pw.toml", blurb = "Custom interactive NPCs with dialogues, skins, and shops.", tags = ["core", "gameplay"] },
   { file = "easy-npc-core.pw.toml", blurb = "Core runtime library Easy NPC needs.", tags = ["library", "gameplay"] },
   { file = "easy-npc-config-ui.pw.toml", blurb = "Configuration interface for Easy NPC.", tags = ["addon", "gameplay"] },
+]
+
+[[category.group]]
+name = "Pack utilities"
+mods = [
+  { file = "globalpacks.pw.toml", blurb = "Loads the pack's required resource and data packs.", tags = ["core", "gameplay"] },
 ]
 
 [[category]]
@@ -1172,13 +1191,12 @@ mods = [
   { file = "sound-physics-remastered.pw.toml", blurb = "Reverb and occlusion for sounds.", tags = ["core", "client-qol"] },
   { file = "searchables.pw.toml", blurb = "Search and autocomplete library Controlling and other UI mods use.", tags = ["library", "client-qol"] },
   { file = "better-modlist-neoforge.pw.toml", blurb = "Clearer mods screen.", tags = ["core", "client-qol"] },
-  { file = "better-compatibility-checker.pw.toml", blurb = "Clearer incompatibility screen.", tags = ["core", "client-qol", "stability"] },
   { file = "resourcepackcached.pw.toml", blurb = "Caches resource-pack loading.", tags = ["core", "client-qol", "optimizer"] },
   { file = "asynclogger.pw.toml", blurb = "Logging off the client thread.", tags = ["core", "client-qol", "optimizer"] },
   { file = "ambientsounds.pw.toml", blurb = "Ambient soundscapes.", tags = ["core", "client-qol"] },
   { file = "creativecore.pw.toml", blurb = "Library AmbientSounds uses.", tags = ["library", "client-qol"] },
   { file = "neoauth.pw.toml", blurb = "Microsoft auth helper.", tags = ["core", "client-qol"] },
-  { file = "globalpacks.pw.toml", blurb = "Loads the pack's required resource and data packs.", tags = ["core", "client-qol"] },
+  { file = "collective.pw.toml", blurb = "Serilum's shared config and utility library Simple Menu uses.", tags = ["library", "client-qol"] },
   { file = "another-config-manager.pw.toml", blurb = "In-game browser and editor for every mod config. Required on servers by Iskandert's Library.", tags = ["core", "client-qol"] },
 ]
 
@@ -1233,6 +1251,7 @@ mods = [
   { file = "fix-gpu-memory-leak.pw.toml", blurb = "Fixes a client GPU memory leak.", tags = ["core", "stability"] },
   { file = "too-fast.pw.toml", blurb = "Fixes 'moved too quickly' player rubber-banding on fast movement.", tags = ["core", "stability"] },
   { file = "crash-assistant.pw.toml", blurb = "Post-crash GUI that analyzes logs and points to likely mod causes.", tags = ["core", "stability", "client-qol"] },
+  { file = "better-compatibility-checker.pw.toml", blurb = "Clearer incompatibility screen and version check.", tags = ["core", "stability"] },
 ]
 
 [[category.group]]
@@ -1251,32 +1270,33 @@ name = "Shared libraries"
 mods = [
   { file = "architectury-api.pw.toml", blurb = "API the FTB mods and several others share.", tags = ["library"] },
   { file = "cloth-config.pw.toml", blurb = "Config screens.", tags = ["library"] },
-  { file = "fzzy-config.pw.toml", blurb = "Config library Subtle Effects uses.", tags = ["library"] },
+  { file = "fzzy-config.pw.toml", blurb = "Config library Subtle Effects and Simply Swords use.", tags = ["library"] },
   { file = "yacl.pw.toml", blurb = "Config screens. Critters and Companions, Structurify, and Variants & Ventures use it.", tags = ["library"] },
   { file = "geckolib.pw.toml", blurb = "Animation library. Many mob, magic, and gun mods use it.", tags = ["library"] },
   { file = "playeranimator.pw.toml", blurb = "Player animation library. ParCool, Iron's Spells, climbable ropes, and LesRaisins use it.", tags = ["library"] },
-  { file = "player-animation-library.pw.toml", blurb = "ZigyTheBird player animation API. Hephaestus Tools needs it.", tags = ["library"] },
   { file = "kotlin-for-forge.pw.toml", blurb = "Kotlin runtime. AE2 addons, Better P2P, Fzzy Config, Observable, and Tempad need it.", tags = ["library"] },
   { file = "aaa-particles.pw.toml", blurb = "Effekseer particle engine. Epic Fight, Archaion, and Gunsmith Lib use it.", tags = ["library"] },
   { file = "bookshelf.pw.toml", blurb = "Library Botany Pots, Botany Trees, AttributeFix, and Enchantment Descriptions use.", tags = ["library"] },
   { file = "balm.pw.toml", blurb = "Library Waystones, TrashSlot, Crafting Tweaks, and Client Tweaks use.", tags = ["library"] },
-  { file = "athena.pw.toml", blurb = "Connected textures Chipped uses.", tags = ["library"] },
+  { file = "athena.pw.toml", blurb = "Connected textures library Chipped, Oritech, and AllTheOres use.", tags = ["library"] },
   { file = "resourceful-lib.pw.toml", blurb = "Library Variants & Ventures, Chipped, and Handcrafted use.", tags = ["library"] },
   { file = "puzzles-lib.pw.toml", blurb = "Library Mutant Monsters, Illager Invasion, Eternal Nether, Visual Workbench, and Fast Item Frames use.", tags = ["library"] },
   { file = "prickle.pw.toml", blurb = "Library Botany Pots, Botany Trees, AttributeFix, Fallen Gems, and Enchantment Descriptions use.", tags = ["library"] },
   { file = "placebo.pw.toml", blurb = "Library the Fast mods and Apotheosis use.", tags = ["library"] },
   { file = "cupboard.pw.toml", blurb = "Library Fast Async World Save, Loot Integrations, Clickable Advancements, and Login Protection use.", tags = ["library"] },
-  { file = "titanium.pw.toml", blurb = "Library Functional Storage needs.", tags = ["library"] },
-  { file = "supermartijn642s-core-lib.pw.toml", blurb = "Library Trash Cans needs.", tags = ["library"] },
-  { file = "supermartijn642s-config-lib.pw.toml", blurb = "Config library Trash Cans needs.", tags = ["library"] },
-  { file = "mcjtylib.pw.toml", blurb = "Library McJty mods need.", tags = ["library"] },
+  { file = "titanium.pw.toml", blurb = "Library Functional Storage, Industrial Foregoing, and Replication share.", tags = ["library"] },
+  { file = "supermartijn642s-core-lib.pw.toml", blurb = "Library Trash Cans, Rechiseled, and SuperMartijn642 mods use.", tags = ["library"] },
+  { file = "supermartijn642s-config-lib.pw.toml", blurb = "Config library Trash Cans, Rechiseled, and SuperMartijn642 mods use.", tags = ["library"] },
   { file = "resourceful-config.pw.toml", blurb = "Library Structure Layout Optimizer needs.", tags = ["library"] },
   { file = "guideme.pw.toml", blurb = "In-game guide AE2, Modern Industrialization, and Little Big Redstone use.", tags = ["library"] },
   { file = "blueprint.pw.toml", blurb = "Library Unusual End and Neapolitan need.", tags = ["library"] },
-  { file = "collective.pw.toml", blurb = "Serilum's shared config and utility library.", tags = ["library"] },
-  { file = "bclib-neoforge.pw.toml", blurb = "Library BetterNether uses.", tags = ["library"] },
-  { file = "worldweaver-neoforge.pw.toml", blurb = "Library BetterNether worldgen uses.", tags = ["library"] },
-  { file = "wunderlib-neoforge.pw.toml", blurb = "Library BetterNether uses.", tags = ["library"] },
+  { file = "bclib-neoforge.pw.toml", blurb = "Library BetterNether and BetterEnd use.", tags = ["library"] },
+  { file = "worldweaver-neoforge.pw.toml", blurb = "Library BetterNether and BetterEnd worldgen use.", tags = ["library"] },
+  { file = "wunderlib-neoforge.pw.toml", blurb = "Library BetterNether and BetterEnd use.", tags = ["library"] },
+  { file = "fragmentum-neoforge.pw.toml", blurb = "Obscuria library Aquamirae and Loot Journal share.", tags = ["library"] },
+  { file = "cobweb.pw.toml", blurb = "Crystal Nest API shared by Harvest with Ease, Soul Fire'd, and Prometheus.", tags = ["library"] },
+  { file = "caelus.pw.toml", blurb = "Elytra flight API shared by Elytra Slot and Hazen 'N Stuff.", tags = ["library"] },
+  { file = "selene.pw.toml", blurb = "Moonlight library Supplementaries, Amendments, and Target Dummy share.", tags = ["library"] },
 ]
 
 [[category.group]]
