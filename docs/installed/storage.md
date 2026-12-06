@@ -10,7 +10,7 @@ Each mod is listed once. Decision notes stay in [`docs/mods/`](../mods/manifest.
 |---|---|---|---|---|
 | Sophisticated Core | `sophisticatedcore-1.21.1-1.5.44.2506.jar` | both | `library`, `storage`, `sophisticated` | Shared library for Backpacks and Storage. |
 | Sophisticated Backpacks | `sophisticatedbackpacks-1.21.1-3.26.23.2263.jar` | both | `core`, `storage`, `sophisticated` | Upgradable backpacks. |
-| Sophisticated Tactical Backpacks (And Ammo Reload Upgrade) | `militarybackpack-2.1.0.jar` | both | `compat`, `storage`, `guns`, `tacz`, `sophisticated` | Tactical backpacks and an ammo reload upgrade. |
+| Sophisticated Tactical Backpacks (And Ammo Reload Upgrade) | `militarybackpack-2.2.0.jar` | both | `compat`, `storage`, `guns`, `tacz`, `sophisticated` | Tactical backpacks and an ammo reload upgrade. |
 | Sophisticated Backpacks Create Integration | `sophisticatedbackpackscreateintegration-1.21.1-0.2.3.194.jar` | both | `compat`, `storage`, `create`, `sophisticated` | Create inventory on backpacks. |
 | Sophisticated Backpacks / Jade \| Compatibility | `jade-sophisticated-backpacks-1.21.1-neoforge-1.0.2.jar` | client | `compat`, `storage`, `jade`, `sophisticated` | Jade labels on backpacks. |
 | Sophisticated Backpacks: Ars Compat   \|   Sophisticated Backpacks Ars-Nouveau Compatibility | `arssophisticatedcompat-0.3.0.jar` | both | `compat`, `storage`, `sophisticated`, `ars-nouveau` | Ars items in Sophisticated Backpacks. |

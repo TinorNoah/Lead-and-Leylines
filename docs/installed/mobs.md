@@ -30,7 +30,7 @@ Each mod is listed once. Decision notes stay in [`docs/mods/`](../mods/manifest.
 | Enderman Overhaul | `endermanoverhaul-neoforge-1.21.1-2.0.3.jar` | both | `core`, `mob`, `world-data` | Overhauled endermen. |
 | Critters and Companions | `crittersandcompanions-neoforge-1.21.1-2.7.0.jar` | both | `core`, `mob` | Small wildlife and pets. |
 | Companions! | `companions-neoforge-1.21.1-1.3.9.jar` | both | `core`, `mob` | Companion creatures. |
-| Knight Lib | `knightlib-neoforge-1.21.1-2.1.0.jar` | both | `library`, `mob` | Library Companions and Olympus share. |
+| Knight Lib | `knightlib-neoforge-1.21.1-2.1.1.jar` | both | `library`, `mob` | Library Companions and Olympus share. |
 | Spawn | `spawn-4.0.8-1.21.1.jar` | both | `core`, `mob` | Extra spawn structures and mobs, including the dodo island. |
 | Teal Lib | `teallib-1.3.teal.jar` | both | `library`, `mob` | Library Spawn needs. |
 | Variants&Ventures | `variantsandventures-neoforge-1.0.30-mc1.21.1.jar` | both | `core`, `mob` | Variants of vanilla mobs. |

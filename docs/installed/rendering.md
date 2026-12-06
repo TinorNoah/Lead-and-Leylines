@@ -12,7 +12,7 @@ Each mod is listed once. Decision notes stay in [`docs/mods/`](../mods/manifest.
 | Iris Shaders | `iris-neoforge-1.8.14-beta.1+mc1.21.1.jar` | client | `core`, `rendering`, `optimizer` | Shader loader for Sodium. |
 | Euphoria Patches | `EuphoriaPatcher-1.11.3-r5.10.1-neoforge.jar` | client | `core`, `rendering` | Shader patch set for Iris. |
 | Sodium Extra | `sodium-extra-neoforge-0.9.6-beta.1-mc1.21.1.jar` | client | `core`, `rendering`, `optimizer` | Extra Sodium options. |
-| Colorwheel | `colorwheel-neoforge-1.3.2-mc1.21.1.jar` | client | `compat`, `rendering`, `optimizer`, `create` | Create rendering path for Iris. |
+| Colorwheel | `colorwheel-neoforge-1.3.3-mc1.21.1.jar` | client | `compat`, `rendering`, `optimizer`, `create` | Create rendering path for Iris. |
 | Colorwheel Patcher | `colorwheel_patcher-neoforge-1.0.5+mc1.21.1.jar` | client | `addon`, `rendering`, `optimizer` | Patcher Colorwheel needs. |
 | ImmediatelyFast | `ImmediatelyFast-NeoForge-1.6.15+1.21.1.jar` | client | `core`, `rendering`, `optimizer` | Faster immediate-mode rendering. |
 | Entity Culling Fabric/Forge | `entityculling-neoforge-1.11.3-mc1.21.1.jar` | client | `core`, `rendering`, `optimizer` | Skips entities you cannot see. |
