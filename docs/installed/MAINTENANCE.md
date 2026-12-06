@@ -52,7 +52,6 @@ List each packwiz file **once**. Put a mod in the category that matches what pla
 | Season clock | `seasons` |
 | Backpacks / drawers / trash | `storage` |
 | AE2 and AE-only addons | `applied-energistics` |
-| Refined Storage and RS-only addons | `refined-storage` |
 | Mekanism machines / tools | `mekanism` |
 | Create kinetics (not ships) | `create` |
 | A separate factory or automation mod | `automation` |
@@ -109,7 +108,7 @@ Never write two role tags on one row (`core` + `addon`, `library` + `compat`); `
 
 ### 4. Theme and ecosystem tags
 
-Add the category’s theme tag when it fits (`guns`, `magic`, `tech`, `optimizer`, …) and ecosystem tags when the mod clearly belongs to one (`tacz`, `point-blank`, `create`, `ae2`, `refined-storage`, `mekanism`, `epic-fight`, `apotheosis`, `ars-nouveau`, `irons-spells`, `jei`, `jade`, `yungs`, `farmers-delight`, `harvestcraft`, `sophisticated`, `twilight-forest`, `modern-industrialization`, `oritech`, `ftb`). The ecosystem tag is how a mod is still found after a bridge moves to its parent’s page, so add it even when the row lives elsewhere.
+Add the category’s theme tag when it fits (`guns`, `magic`, `tech`, `optimizer`, …) and ecosystem tags when the mod clearly belongs to one (`tacz`, `point-blank`, `create`, `ae2`, `mekanism`, `epic-fight`, `apotheosis`, `ars-nouveau`, `irons-spells`, `jei`, `jade`, `yungs`, `farmers-delight`, `harvestcraft`, `sophisticated`, `twilight-forest`, `modern-industrialization`, `oritech`, `ftb`). The ecosystem tag is how a mod is still found after a bridge moves to its parent’s page, so add it even when the row lives elsewhere.
 
 Order matters: the browser shows only the **first three** manual tags on a card, so write **role → theme → ecosystem(s)** and keep the parent’s ecosystem last.
 

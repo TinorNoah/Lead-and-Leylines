@@ -48,6 +48,7 @@ Target is whatever Minecraft + NeoForge are in [`pack/pack.toml`](../../pack/pac
 | Infernal Expansion Redux | `infernalexp-neoforge-1.21.1-0.3.16.jar` | both | Nether biomes/content. World data. Requires Lithostitched and GeckoLib. More Nether biome mods: [nether.md](nether.md). |
 | Countered's Terrain Slabs | `terrain_slabs-neoforge-3.1.2.jar` | both | Smooth terrain slabs. World data. Architectury already in. |
 | The Lost Cities / LC²H / Quantified API | — | — | Removed 2026-12-05 on request (`lostcities:lostcity` + Overworld `rarecities` removed; configs deleted). |
+| Big Lost City - Apocalyptic Structures! | `big_lost_city-1.0.1-neoforge-1.21.1.jar` | both | 42 standalone apocalyptic city ruins (`#c:is_plains` + `24/12` pre-Structurify spacing override in `lead-leylines-big-lost-city/`, and KubeJS spawns new worlds beside a `big_lost_city:spawn_landmarks` building). |
 | Mythic Upgrades | `mythicupgrades-neoforge-1.21.1-5.1.1.jar` | both | Cave crystal biomes, mythic gems, Netherite upgrades, and potions. World data. Cloth Config required. |
 | Deeper Additional Structures | `deeper_additional_structures_1.0.2.jar` | both | Extra structures in Deeper and Darker's Otherside dimension. World data. |
 | BiomeSpy | `biomespy-neoforge-1.21.1-1.3.3.jar` | both | Faster `/locate`. TerraBlender-aware. Does not change generated biomes. |
@@ -66,6 +67,8 @@ Twilight Forest: [content.md](content.md).
 `lead-leylines-nether-fire-dragons/` moves fire dragon roosts and caves onto the same Nether biome tags. Ice and lightning dragons stay on their own biome tags. Structurify's global multiplier is 2.0, so those structure sets are also twice as far apart in new chunks.
 
 `lead-leylines-no-vanilla-stone/` removes Terralith's disabled `ore_andesite_*`, `ore_diorite_*`, and `ore_granite_*` placed features from overworld biome lists (plus Ars Elemental biomes that still reference them). Those features already had `count: 0`. Stone still comes from Terralith. Keep `vanilla_stone_gen` off.
+
+`lead-leylines-big-lost-city/` widens the 13 major `big_lost_city` buildings (6 skyscrapers, 3 houses, powerplant, warehouse, store, ferris wheel) from vanilla-only plains lists to `#c:is_plains`, lowers their pre-Structurify `structure_set` spacing/separation to `24/12` (`48/24` after Structurify `2.0x`), and tags 9 major landmarks in `big_lost_city:spawn_landmarks` so `pack/kubejs/server_scripts/big_lost_city_spawn.js` sets new world spawn beside the nearest ruin.
 
 The RU override datapack drops `minecraft:block_predicate_filter` steps whose predicate is `lithostitched:in_structure` from: `patch/ash_vents_inferno`, `patch/cave_bioshrooms`, `patch/dropleaf`, `patch/prismarite_cluster`, `patch/redstone_bud`, `patch/redstone_bulb`, `special/lava_fall`, `special/overworld_lava_delta`. That predicate joins a chunk future on a worldgen worker; dedicated servers freeze in `ChunkMap.processUnloads` / “Saving worlds”. Reproduced **without** ByePregen or C2ME (ATM10 Aeronautics dump, Lithostitched beta4; same predicate in beta6). Those eight features can now place inside structures.
 

@@ -30,7 +30,6 @@ Each mod is listed once. Decision notes stay in [`docs/mods/`](../mods/manifest.
 | Create: Diesel Generators | `createdieselgenerators-1.21.1-1.3.16.jar` | both | `addon`, `tech`, `create`, `world-data` | Diesel engines and fuels for Create. |
 | Create: Aquatic Ambitions | `create_aquatic_ambitions-1.21.1-2.0.4.jar` | both | `addon`, `tech`, `create` | Create underwater processing. |
 | Create: The Factory Must Grow | `tfmg-1.2.2.jar` | both | `addon`, `tech`, `create`, `world-data` | Heavy Create factory machines (TFMG). |
-| Create: Dynamic Village | `dynamicvillage-0.9-1.21.1.jar` | both | `addon`, `tech`, `create`, `worldgen` | Create-themed villages. |
 | Create: Enchantable Machinery | `createenchantablemachinery-3.6.0+mc1.21.1-neoforge.jar` | both | `addon`, `tech`, `create` | Enchant Create machines. |
 | Create: Alloyed | `alloyed-3.0.12+1.21.1-neoforge.jar` | both | `addon`, `tech`, `create`, `world-data` | Steel and bronze for Create. |
 | Create: Applied Kinetics | `createappliedkinetics-1.5.6-1.21.1.jar` | both | `compat`, `tech`, `create`, `ae2` | Create kinetics for Applied Energistics. |

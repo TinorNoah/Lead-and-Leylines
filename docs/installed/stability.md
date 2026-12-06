@@ -20,6 +20,7 @@ Each mod is listed once. Decision notes stay in [`docs/mods/`](../mods/manifest.
 | fix GPU memory leak | `gpumemleakfix-1.21-1.8.jar` | client | `core`, `stability` | Fixes a client GPU memory leak. |
 | Too Fast | `toofast-1.21.0-0.4.3.6.jar` | both | `core`, `stability` | Fixes 'moved too quickly' player rubber-banding on fast movement. |
 | Crash Assistant | `CrashAssistant-neoforge-1.20.6-1.21.4-1.11.12.jar` | client | `core`, `stability`, `client-qol` | Post-crash GUI that analyzes logs and points to likely mod causes. |
+| Better Compatibility Checker | `better-compatability-checker-neoforge-21.1.8.jar` | both | `core`, `stability` | Clearer incompatibility screen and version check. |
 
 ## Lead and Leylines Patches
 

@@ -51,7 +51,7 @@ Each mod is listed once. Decision notes stay in [`docs/mods/`](../mods/manifest.
 
 | Mod | File | Side | Tags | What it adds |
 |---|---|---|---|---|
-| Singulo | `Singulo-0.23.2-1.21.1N.jar` | both | `core`, `tech`, `world-data` | Thermocouples up to rotating black holes, multiblocks, gravity tools, and a factory monitor. |
+| Singulo | `Singulo-0.23.2-1.21.1N.jar` | both | `core`, `tech`, `boss`, `world-data` | Thermocouples up to rotating black holes, androids, 7 ruin structures, and 6 ruin bosses. |
 | Applied Singulo | `Applied-Singulo-0.2.2-1.21.1N.jar` | both | `compat`, `tech`, `ae2` | Connects Singulo android automation to AE2 autocrafting. |
 | Singulo Arsenal | `Singulo-Arsenal-0.3.3-1.21.1N.jar` | both | `addon`, `tech`, `melee`, `world-data` | Superconductor and black-hole weapons, armor, and upgrades for Singulo. |
 
@@ -87,4 +87,4 @@ Each mod is listed once. Decision notes stay in [`docs/mods/`](../mods/manifest.
 
 | Mod | File | Side | Tags | What it adds |
 |---|---|---|---|---|
-| Reinhardt's HBM NeoforgePort | `reinhardtshbm-R26120201.jar` | both | `core`, `tech`, `world-data` | Nuclear reactors, radiation, and heavy industry. NeoForge port. |
+| Reinhardt's HBM NeoforgePort | `reinhardtshbm-R26120201.jar` | both | `core`, `tech`, `boss`, `world-data` | Nuclear reactors, radiation, 11 space dimensions, legacy ruins, and bosses. NeoForge port. |

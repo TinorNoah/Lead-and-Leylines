@@ -9,7 +9,6 @@ Each mod is listed once. Decision notes stay in [`docs/mods/`](../mods/manifest.
 | Mod | File | Side | Tags | What it adds |
 |---|---|---|---|---|
 | YUNG's API (NeoForge) [1.20.4-1.21.1 ONLY] | `YungsApi-1.21.1-NeoForge-5.1.9.jar` | both | `library`, `structure`, `worldgen`, `yungs` | Library the YUNG structure mods need. |
-| YUNG's Better Caves (Forge/NeoForge) | `YungsBetterCaves-1.21.1-NeoForge-3.1.6.jar` | both | `core`, `structure`, `worldgen`, `yungs`, `world-data` | Rebuilt caves. |
 | YUNG's Better Dungeons (NeoForge) [1.20.4 - 1.21.1 ONLY] | `YungsBetterDungeons-1.21.1-NeoForge-5.1.4.jar` | both | `core`, `structure`, `worldgen`, `yungs`, `world-data` | Rebuilt vanilla dungeons. |
 | YUNG's Better Strongholds (NeoForge) [1.20.4 - 1.21.1 ONLY] | `YungsBetterStrongholds-1.21.1-NeoForge-5.1.3.jar` | both | `core`, `structure`, `worldgen`, `yungs`, `world-data` | Rebuilt strongholds. |
 | YUNG's Better Ocean Monuments (NeoForge) [1.20.4 - 1.21.1 ONLY] | `YungsBetterOceanMonuments-1.21.1-NeoForge-4.1.2.jar` | both | `core`, `structure`, `worldgen`, `yungs`, `world-data` | Rebuilt ocean monuments. |
@@ -24,7 +23,8 @@ Each mod is listed once. Decision notes stay in [`docs/mods/`](../mods/manifest.
 | When Dungeons Arise - Seven Seas | `DungeonsAriseSevenSeas-1.21.x-1.0.4-neoforge.jar` | both | `addon`, `structure`, `worldgen`, `world-data` | Ocean dungeons for When Dungeons Arise. |
 | Loot Integrations | `lootintegrations-1.21.1-4.9.jar` | both | `library`, `structure`, `world-data` | Library that mixes mod loot into structure chests. |
 | Loot Integrations: When Dungeons Arise & Co | `lootintegration_wda-1.8.jar` | both | `addon`, `structure`, `worldgen`, `world-data` | Modded loot in When Dungeons Arise chests. |
-| Dungeon Now Loading Tricky Trials Port | `dungeonnowloading-neoforge-1.21.1-2.11.6.jar` | both | `core`, `structure`, `worldgen`, `world-data` | Unofficial port of Dungeon Now Loading. |
+| Dungeon Now Loading Tricky Trials Port | `dungeonnowloading-neoforge-1.21.1-2.11.6.jar` | both | `core`, `structure`, `boss`, `worldgen`, `world-data` | Labyrinth and Temple of Duality dungeons with 3 bosses (Chaos Spawner, Fairkeeper Boros & Ouros). |
+| Illager Arena | `illager_arena-1.0.1-neoforge-1.21.1.jar` | both | `core`, `structure`, `worldgen`, `world-data` | Giant desert Illager arena filled with vanilla illagers and loot. |
 | Awesome Dungeon | `awesomedungeon-neoforge-1.21.1-3.2.0.jar` | both | `core`, `structure`, `worldgen`, `world-data` | Extra dungeon set. |
 | Library Ferret | `libraryferret-neoforge-1.21.1-4.0.0.jar` | both | `library`, `structure`, `worldgen` | Library Awesome Dungeon needs. |
 | Awesome Dungeon Ocean | `awesomedungeonocean-neoforge-1.21.1-3.3.0.jar` | both | `addon`, `structure`, `worldgen`, `world-data` | Ocean dungeons for Awesome Dungeon. |
@@ -48,6 +48,7 @@ Each mod is listed once. Decision notes stay in [`docs/mods/`](../mods/manifest.
 | Epic Structures: Jungle Temples | `Epic Jungle Temples v1.0.2.jar` | both | `core`, `structure`, `worldgen`, `world-data` | Rebuilt jungle temples. |
 | Epic Structures: Igloo | `epic-structures-igloo-1.0.5 1.21+ 26+.jar` | both | `core`, `structure`, `worldgen`, `world-data` | Cozy igloos of varying sizes. |
 | Create: Sky Village | `create_sky_village-0.0.38 NeoForge 1.21.1.jar` | both | `addon`, `structure`, `worldgen`, `create`, `world-data` | Villages made of Create blocks. |
+| Create: Dynamic Village | `dynamicvillage-0.9-1.21.1.jar` | both | `addon`, `structure`, `worldgen`, `create`, `world-data` | Create-themed village buildings and villager professions. |
 | MMR - Moog's Mineshafts Reimagined | `MoogsMineshaftsReimagined-universal-1.21-1.2.0.jar` | both | `core`, `structure`, `worldgen`, `world-data` | Rebuilt mineshafts. |
 | Moog's Structure Lib (moogs_structures) | `MoogsStructureLib-neoforge-1.21.1-4.1.0.jar` | both | `library`, `structure`, `worldgen` | Library Moog's structures need. |
 | Luki's Ancient Cities | `lukis-ancient-cities-v1.2.jar` | both | `core`, `structure`, `worldgen`, `world-data` | New ancient city layouts. |
@@ -57,6 +58,7 @@ Each mod is listed once. Decision notes stay in [`docs/mods/`](../mods/manifest.
 | Towns and Towers | `t_and_t-fabric-neoforge-1.13.11.jar` | both | `core`, `structure`, `worldgen`, `world-data` | Architectural biome villages, keeps, pillager outposts, and ships. |
 | Cristel Lib | `cristellib-neoforge-1.21.1-3.1.7.jar` | both | `library`, `structure`, `worldgen` | Structure library Towns and Towers needs. |
 | Medieval Buildings - New Structures! | `medieval_buildings-1.21.1-1.1.1-neoforge.jar` | both | `core`, `structure`, `worldgen`, `world-data` | Medieval castles, fortresses, and dungeons across the Overworld. |
+| Big Lost City - Apocalyptic Structures! | `big_lost_city-1.0.1-neoforge-1.21.1.jar` | both | `core`, `structure`, `worldgen`, `world-data` | 42 abandoned modern and apocalyptic city ruins (skyscrapers, houses, powerplant, warehouses, cars, and props). |
 
 ## Spacing and labels
 

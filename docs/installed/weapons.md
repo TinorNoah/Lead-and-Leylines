@@ -37,10 +37,10 @@ Each mod is listed once. Decision notes stay in [`docs/mods/`](../mods/manifest.
 | ArcaneMag - TaCZ × Iron's Spells Addon | `arcane_mag-1.21.1-1.1.1.jar` | both | `compat`, `guns`, `magic`, `irons-spells`, `tacz` | Triggers Iron's Spells casts and mana magazines from TaCZ guns. |
 | TACZ Bullet Proof Enchant | `bulletarmorenchant-2.1-1.21.1.jar` | both | `addon`, `guns`, `tacz` | Bullet Proof armor enchantment that reduces TaCZ firearm damage. |
 | Apotheosis Modern Ragnarok: Zero | `apotheosis_modern_ragnarok-neoforge-1.21.1-tacz1.2.0-8.0.0.jar` | both | `compat`, `guns`, `apotheosis`, `tacz` | Apotheosis affixes on TaCZ guns. |
-| TACZ Armed Pillagers | `pillagerguns-neoforge-1.21.1-1.1.0.jar` | both | `addon`, `guns`, `tacz` | Pillagers spawn with guns. |
-| TACZ Armed Piglins | `armedpiglins-neoforge-1.21.1-1.0.0.jar` | both | `addon`, `guns`, `tacz` | Piglins spawn with guns. |
-| TACZ Armed Skeletons | `armedskeletons-neoforge-1.21.1-1.0.0.jar` | both | `addon`, `guns`, `tacz` | Skeletons spawn with guns. |
-| TACZ Bandits | `tacz_bandits-1.3.jar` | both | `addon`, `guns`, `tacz` | Gun-using bandits. |
+| TACZ Armed Pillagers | `pillagerguns-neoforge-1.21.1-1.1.0.jar` | both | `addon`, `guns`, `mob`, `tacz` | Pillagers spawn with guns. |
+| TACZ Armed Piglins | `armedpiglins-neoforge-1.21.1-1.0.0.jar` | both | `addon`, `guns`, `mob`, `tacz` | Piglins spawn with guns. |
+| TACZ Armed Skeletons | `armedskeletons-neoforge-1.21.1-1.0.0.jar` | both | `addon`, `guns`, `mob`, `tacz` | Skeletons spawn with guns. |
+| TACZ Bandits | `tacz_bandits-1.3.jar` | both | `addon`, `guns`, `mob`, `tacz` | Gun-using bandits. |
 | TACZ Turrets | `tacz_turrets-neoforge-4.6.0-1.21.1.jar` | both | `addon`, `guns`, `tacz` | Placeable gun turrets. |
 | [TaCZ] [SBW] Tactical Breaching | `tactical_breaching-tacz-sbw-neoforge-1.21.1-1.0.7.jar` | both | `addon`, `guns`, `tacz` | Door-breaching charges. |
 | Elite X Quality Guns (TACZ) | `Elite X Quality Guns NeoForge v6.1 - 1.21.1 Hotfix.jar` | both | `addon`, `guns`, `tacz` | Extra gun set. |
@@ -65,10 +65,3 @@ Each mod is listed once. Decision notes stay in [`docs/mods/`](../mods/manifest.
 | Mod | File | Side | Tags | What it adds |
 |---|---|---|---|---|
 | [SBW] Superb Warfare | `superbwarfare-0.8.9.2-hotfix-mc1.21.1-e0c2b27f.jar` | both | `core`, `guns`, `transport`, `world-data` | Guns, cannons, and ground vehicles. A third firearm system beside TaCZ and Point Blank. |
-
-## Armageddon
-
-| Mod | File | Side | Tags | What it adds |
-|---|---|---|---|---|
-| Armageddon | `Armageddon-for-NeoForge-1.21.1-v3.3.0d-Polished.jar` | both | `core`, `melee` | Tiered weapons and armor. |
-| Armageddon Tooltips | `armageddontooltips-1.0.0.jar` | both | `addon`, `melee` | Labels which Armageddon tier a tool is. |

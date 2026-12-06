@@ -1,0 +1,14 @@
+{
+  "replace": false,
+  "values": [
+    "big_lost_city:tallskyscraper",
+    "big_lost_city:blackskyscraper",
+    "big_lost_city:redskyscraper",
+    "big_lost_city:ruinedskyscraper",
+    "big_lost_city:ruinedblackskyscraper",
+    "big_lost_city:ruindedredskyscraper",
+    "big_lost_city:powerplant",
+    "big_lost_city:warehouse",
+    "big_lost_city:store_1"
+  ]
+}

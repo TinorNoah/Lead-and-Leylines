@@ -14,7 +14,7 @@ Each mod is listed once. Decision notes stay in [`docs/mods/`](../mods/manifest.
 | Infernal Expansion Redux | `infernalexp-neoforge-1.21.1-0.3.22.jar` | both | `core`, `worldgen`, `nether`, `world-data` | Nether biomes and mobs. |
 | Jaden's Nether Expansion | `Jadens-Nether-Expansion-2.4.1.jar` | both | `core`, `worldgen`, `nether`, `world-data` | Nether biomes, mobs, and blocks. |
 | Elysium API | `ElysiumAPI-1.21.1-2.0.1.jar` | both | `library`, `worldgen`, `nether` | Library Jaden's Nether Expansion needs. |
-| Nether Remastered | `nether_remastered-2.6-neoforge-1.21.1.jar` | both | `core`, `worldgen`, `nether`, `world-data` | Nether structures and mobs. |
+| Nether Remastered | `nether_remastered-2.6-neoforge-1.21.1.jar` | both | `core`, `worldgen`, `nether`, `world-data` | Gates Nether portal entry behind four collectible Seal of the Underworld pieces. |
 | Just-In NETHER | `just_in_nether-1.2.5-neoforge-1.21.1.jar` | both | `core`, `worldgen`, `nether`, `world-data` | Small Nether additions. |
 | Nether Villager Trader | `nethervillagertrader-2.0.0-neoforge-1.21.1.jar` | both | `core`, `worldgen`, `nether`, `world-data` | Nether trading. |
 | YUNG's Better Nether Fortresses (NeoForge) [1.20.4 - 1.21.1 ONLY] | `YungsBetterNetherFortresses-1.21.1-NeoForge-3.1.5.jar` | both | `core`, `structure`, `worldgen`, `nether`, `yungs`, `world-data` | Rebuilt nether fortresses. |

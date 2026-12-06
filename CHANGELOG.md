@@ -15,6 +15,18 @@ Minecraft 1.20.1 Forge history lives on branch `forge-1.20.1` (tag `archive/forg
 
 ### Changed
 
+### Fixed
+
+### Removed
+
+## [0.3.4] - 2026-12-06
+
+### Added
+
+- Added **Big Lost City - Apocalyptic Structures!** (`42` abandoned modern/apocalyptic structures in the Overworld), widened its buildings to modded plains biomes, and set new world spawn beside a Big Lost City landmark.
+
+### Changed
+
 - Unpinned and updated **Modern Industrialization** (`2.5.14`), **Tesseract API** (`1.12.24`), **Sophisticated Tactical Backpacks** (`2.2.0`, native TaCZ `1.2.0` compatibility; retired patch in `leylines_patches` `0.2.7`), **Ars Elemental** (`0.7.12.1`, upstream Sauce fix), and **JEI** (`19.76.1.484`).
 - Updated **Blueprint** (`8.2.1`), **Colorwheel** (`1.3.3`), **Construction Sticks** (`1.5.1`), **Epic Structures: Dungeons** (`1.2.8`), **SKY ACES / Fighter Jets Overhaul** (`1.47.0`), **Industrialization Overdrive** (`1.15.3`), **Knight Lib** (`2.1.1`), **LDLib2** (`2.2.49`), **Moog's Mineshafts Reimagined** (`1.2.0`), and **Reinhardt's HBM** (`R26120201` build `10068358`).
 
@@ -22,8 +34,6 @@ Minecraft 1.20.1 Forge history lives on branch `forge-1.20.1` (tag `archive/forg
 
 - Fixed a client startup `@Redirect` conflict on hotbar selection (`Minecraft.handleKeybinds` `Inventory.selected`) between **Vic's Point Blank** (`2.2.0`) and **OmniSequence: Transfinite** (`21.3.0.8`) via `leylines_patches` `0.2.6`.
 - Updated **SpectrumJEI** (`21.1.12` → `21.1.12.1`) to fix a malformed JEI dependency `versionRange` (`[19.54)`) in its `neoforge.mods.toml` that broke client pre-loading.
-
-### Removed
 
 ## [0.3.3] - 2026-12-06
 
