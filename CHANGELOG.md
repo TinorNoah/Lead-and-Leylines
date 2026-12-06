@@ -17,9 +17,13 @@ Minecraft 1.20.1 Forge history lives on branch `forge-1.20.1` (tag `archive/forg
 
 ### Fixed
 
-- Fixed **Point Blank** official gun packs (Half-Life, Gun Gale, Extended Edition) and **`[TaCZ]` MCS2** in CurseForge `.zip` exports so launchers place them into `pointblank/` and `tacz/` instead of missing those registries when joining a server.
-
 ### Removed
+
+## [0.3.6] - 2026-12-06
+
+### Fixed
+
+- Fixed **Point Blank** official gun packs (Half-Life, Gun Gale, Extended Edition) and **`[TaCZ]` MCS2** in CurseForge `.zip` exports so launchers place them into `pointblank/` and `tacz/` instead of missing those registries when joining a server.
 
 ## [0.3.5] - 2026-12-06
 
