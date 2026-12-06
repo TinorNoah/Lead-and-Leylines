@@ -69,6 +69,8 @@ mods = [
   { file = "simply-tooltips.pw.toml", blurb = "Simply Swords weapon tooltips. Renders only tagged Simply Swords items.", tags = ["addon", "melee"] },
   { file = "simplyswords-create-lines.pw.toml", blurb = "Create production lines for Simply Swords weapons.", tags = ["compat", "melee", "create", "world-data"] },
   { file = "simply-swords-cataclysm.pw.toml", blurb = "Cataclysm-themed Simply Swords weapons.", tags = ["compat", "melee", "world-data"] },
+  { file = "simply-bows.pw.toml", blurb = "Unique bows with special abilities from the Simply Swords family.", tags = ["addon", "melee", "world-data"] },
+  { file = "simply-entity-equipment.pw.toml", blurb = "Data-driven system letting mobs spawn with Simply Swords and Simply Bows equipment.", tags = ["addon", "melee"] },
 ]
 
 [[category.group]]
@@ -235,6 +237,7 @@ mods = [
   { file = "iceandfire-ce.pw.toml", blurb = "Dragons, mythical creatures, Dread Queen, and lairs. Community Edition.", tags = ["core", "mob", "boss", "world-data"] },
   { file = "jupiter.pw.toml", blurb = "Library Ice and Fire needs.", tags = ["library", "mob"] },
   { file = "uranus.pw.toml", blurb = "Library Ice and Fire needs.", tags = ["library", "mob"] },
+  { file = "true-dovah.pw.toml", blurb = "Resource pack. Skyrim-inspired dragon, item, and block textures for Ice and Fire.", tags = ["resource-pack", "mob", "boss"] },
 ]
 
 [[category.group]]
@@ -618,6 +621,7 @@ mods = [
   { file = "sophisticated-jei-index.pw.toml", blurb = "JEI index of backpack contents.", tags = ["compat", "storage", "jei", "sophisticated"] },
   { file = "yukamis-sophisticated-backpack-tab.pw.toml", blurb = "Adds the equipped Sophisticated Backpack as a quick-access inventory tab.", tags = ["addon", "storage", "sophisticated"] },
   { file = "better-sophisticated-backpack-upgrades-bsbu.pw.toml", blurb = "Resource pack. Upgrade icons.", tags = ["resource-pack", "storage", "sophisticated"] },
+  { file = "create-sophisticated-backpacks.pw.toml", blurb = "Resource pack. Create-styled models and textures for Sophisticated Backpacks.", tags = ["resource-pack", "storage", "sophisticated"] },
   { file = "demagnetizer.pw.toml", blurb = "Blocks Sophisticated backpack magnet pickup in a configured area.", tags = ["addon", "storage", "sophisticated"] },
 ]
 
@@ -1195,6 +1199,7 @@ mods = [
   { file = "asynclogger.pw.toml", blurb = "Logging off the client thread.", tags = ["core", "client-qol", "optimizer"] },
   { file = "ambientsounds.pw.toml", blurb = "Ambient soundscapes.", tags = ["core", "client-qol"] },
   { file = "creativecore.pw.toml", blurb = "Library AmbientSounds uses.", tags = ["library", "client-qol"] },
+  { file = "ambience-sounds-pack.pw.toml", blurb = "Resource pack. Revamped vanilla footsteps, water, and mob sound effects.", tags = ["resource-pack", "client-qol"] },
   { file = "neoauth.pw.toml", blurb = "Microsoft auth helper.", tags = ["core", "client-qol"] },
   { file = "collective.pw.toml", blurb = "Serilum's shared config and utility library Simple Menu uses.", tags = ["library", "client-qol"] },
   { file = "another-config-manager.pw.toml", blurb = "In-game browser and editor for every mod config. Required on servers by Iskandert's Library.", tags = ["core", "client-qol"] },

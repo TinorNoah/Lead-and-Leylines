@@ -170,7 +170,7 @@ hash = "d49d1b6a168f76756b78eda51729dcc2bab77747f7b972afa68568ce0c84b194"
 
 [[files]]
 file = "config/global_packs.toml"
-hash = "eea0c9ab36f5d93d30fdd7387d01a566a9f687f268233c99974ecbbc832baedb"
+hash = "f989d360e9870e85b2e9685fc88de7333422dc00fce36525b6e7af90ff5699e6"
 
 [[files]]
 file = "config/grimsoul-common.toml"
@@ -6507,7 +6507,7 @@ metafile = true
 
 [[files]]
 file = "mods/loot-journal-neoforge.pw.toml"
-hash = "673418d797deeb25f6c735e10352ed128c277fd07c55eebeff11893a0a27c787"
+hash = "3b9e34251fc06c7eb35429b585ee8c2c5a6a84becdf69ef66b6299fa2dcd70f1"
 metafile = true
 
 [[files]]
@@ -7181,6 +7181,16 @@ hash = "28145ab8fca3f0ed056f5517bc4fbc5d9b380d587856e0ca8d156647d5344f71"
 metafile = true
 
 [[files]]
+file = "mods/simply-bows.pw.toml"
+hash = "c9a418dad2dc8b6cdf4a0c976db0135f31bffa2a9d2cb09786e2a5a4bf516767"
+metafile = true
+
+[[files]]
+file = "mods/simply-entity-equipment.pw.toml"
+hash = "809b5c55dc1c6f1831a403565b016801b5d58902fcd1752d9b240b7a24cf4938"
+metafile = true
+
+[[files]]
 file = "mods/simply-more.pw.toml"
 hash = "fc137559de1915a4c1d476b51c60d35838c274ddb7e6899cb4d62cbf5eb6d28a"
 metafile = true
@@ -7746,6 +7756,11 @@ hash = "d60c5ac95ca6a59bade329a6f5efc8e28f8f0c40d9a286fc35f1728202a7cb6e"
 metafile = true
 
 [[files]]
+file = "resourcepacks/ambience-sounds-pack.pw.toml"
+hash = "2b18b7fb5cf89605bd326615acad635e7f32bbd57992cea9664d01960c694de9"
+metafile = true
+
+[[files]]
 file = "resourcepacks/ars-nouveau-refresh.pw.toml"
 hash = "b9d89c71d9c41a1e9ca2037ee62b373b40214c75a34144994224d438171afc1a"
 metafile = true
@@ -7758,6 +7773,11 @@ metafile = true
 [[files]]
 file = "resourcepacks/boss-refreshed.pw.toml"
 hash = "755c5a793dec281cbb3bab65e5477d7da7bb92144a80225befb8005dc8ab6980"
+metafile = true
+
+[[files]]
+file = "resourcepacks/create-sophisticated-backpacks.pw.toml"
+hash = "6d50763f6a2c30b5173748a7181f8e3be4636bccc0eee5c83a345c873f3e0f7f"
 metafile = true
 
 [[files]]
@@ -7811,6 +7831,11 @@ hash = "89c8595f39c210b3a05356c86f822f82512ee0d6ffb165950f0bc2657b7329a7"
 metafile = true
 
 [[files]]
+file = "resourcepacks/true-dovah.pw.toml"
+hash = "1ad88431ea393367fa0a41ff42ac3cce09d804cdcc8dad1d94cf92521425e9e2"
+metafile = true
+
+[[files]]
 file = "shaderpacks/bsl-shaders.pw.toml"
 hash = "b34a8fe09536b089aaab8f625bda116047271e3cb44a7c9f5c2eea7aaadc4f30"
 metafile = true
@@ -7832,7 +7857,7 @@ metafile = true
 
 [[files]]
 file = "tacz/tacz-cs.pw.toml"
-hash = "5b4bd1a55b2c872873785c24e29651f72876dd4d9361b7c202571e547acfc226"
+hash = "a3f65bd27b270f2683275c482b217b8349d008b761fea26fda044d68e3c261e6"
 metafile = true
 
 [[files]]

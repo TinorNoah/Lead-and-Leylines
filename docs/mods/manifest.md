@@ -265,7 +265,7 @@ First 1.21.1 NeoForge wave: performance and client smoothness. Second wave: Extr
 | [UNOFFICIAL] LesRaisins Tactical Equipements | `LesRaisins-Tactical-Equipements-1.21.1-0.4.3.jar` | CurseForge 1432620 / 8745260 | both | combat | Tactical gear pack. | TaCZ | defaults | 2026-09-22 |
 | MCS2 gun pack | `MCS2_Gunpack_v1.0.4_AWP_tacz1.1.4_hotfix3.zip` | CurseForge 1113043 / 6083203 | both | combat | CS2-style guns. Zip in `pack/tacz/` for Pack Upgrader. Addon jar 1285238 is 1.20.1-only and does not load. | TaCZ, Pack Upgrader | defaults | 2026-09-23 |
 | Daffa's Arsenal | `daffas_arsenal-3.7.1.1.jar` | CurseForge 1254350 / 8862167 | both | combat | 1.20.1 gun pack in `pack/tacz/`. Forge creative-tab classes stay out of `mods/`. World data. | TaCZ, Pack Upgrader | defaults | 2026-09-23 |
-| CS+ | `csplus-1.3.1-hotfix2.zip` | CurseForge 1623678 / 8867307 | both | combat | Counter-Strike gun pack. CurseForge file is a 1.20.1 jar; local name is `.zip` so Pack Upgrader reads root `gunpack.meta.json`. World data. | TaCZ, Pack Upgrader | defaults | 2026-09-23 |
+| CS+ | `csplus-1.3.1-hotfix2.zip` | CurseForge 1623678 / 8867307 (direct CDN URL pin; no CurseForge manifest entry) | both | combat | Counter-Strike gun pack. Direct CDN URL (`csplus-1.3.1-hotfix2.jar`) pinned to `.zip` filename without `metadata:curseforge` so CurseForge zips place `overrides/tacz/csplus-1.3.1-hotfix2.zip` in `tacz/` instead of installing the 1.20.1 Forge jar into `mods/`, and `.mrpack` downloads the `.jar` URL into `tacz/csplus-1.3.1-hotfix2.zip` so Pack Upgrader reads root `gunpack.meta.json`. World data. | TaCZ, Pack Upgrader | defaults | 2026-09-23 |
 | Vic's Point Blank | `pointblank-neoforge-1.21-2.2.0.jar` | CurseForge 961053 / 8855569 | both | combat | Guns beside TaCZ. World data. GeckoLib `[4.9.2,)`. | GeckoLib | defaults | 2026-09-23 |
 | Point Blank Extended Edition | `pbext-ext 1.0.zip` | CurseForge 1403532 / 7327102 | both | combat | Official gun pack in `pack/pointblank/`. | Point Blank | defaults | 2026-09-23 |
 | Point Blank Gun Gale Pack | `ggo-ext 1.0.zip` | CurseForge 1379446 / 7191282 | both | combat | Official Gun Gale pack in `pack/pointblank/`. | Point Blank | defaults | 2026-09-23 |
@@ -412,7 +412,7 @@ First 1.21.1 NeoForge wave: performance and client smoothness. Second wave: Extr
 | Particle Rain | `particlerain-4.0.0-beta.11+1.21.1-neoforge.jar` | CurseForge 421897 / 8720770 | client | renderer | Weather particles. | none | defaults | 2026-09-26 |
 | Fzzy Config | `fzzy_config-0.7.7+1.21+neoforge.jar` | CurseForge 1005914 / 8883390 | both | library | Required by Subtle Effects. Kotlin for Forge already in. | Kotlin for Forge | defaults | 2026-09-26 |
 | Subtle Effects | `SubtleEffects-neoforge-1.21.1-1.14.3.jar` | CurseForge 1023913 / 8008312 | client | renderer | Ambient particles and sounds. | Fzzy Config | defaults | 2026-09-26 |
-| Loot Journal (NeoForge) | `loot_journal-neoforge-1.21.1-6.2.2.jar` | CurseForge 1120395 / 8922056 | client | QoL | Pickup notifier. | Fragmentum | defaults | 2026-09-26 |
+| Loot Journal (NeoForge) | `loot_journal-7.0.0-1.21.1-neoforge.jar` | CurseForge 1120395 / 9938462 | both | QoL | Pickup notifier; `7.0.0` registers non-optional Fragmentum play payloads. | Fragmentum | defaults | 2026-09-26 |
 | Beautiful Enchanted Books | `BEB-NeoForge-1.21-6.0.0.jar` | CurseForge 1083202 / 7268159 | client | QoL | Enchanted book textures. | none | defaults | 2026-09-26 |
 | Enchant Icons | `enchant icons 1.21 v1.3.zip` | CurseForge 861241 / 5424546 | client | resource pack | Enchantment name icons. | none | Global Packs required | 2026-09-26 |
 | BetterF3 | `BetterF3-11.0.3-NeoForge-1.21.1.jar` | CurseForge 401648 / 5873258 | client | QoL | Debug HUD. | Cloth Config | defaults | 2026-09-26 |
@@ -802,6 +802,11 @@ Added on `feat/fractured-realities-phase9` for the Fractured Realities progressi
 | Easy NPC: Core | `easy_npc-neoforge-1.21.1-7.21.0.jar` | CurseForge 1308987 / 9760380 | both | library | Required core runtime for Easy NPC. | none | defaults | 2026-11-29 |
 | Easy NPC: Config UI | `easy_npc_config_ui-neoforge-1.21.1-7.21.0.jar` | CurseForge 1214728 / 9760417 | both | gameplay | Required configuration UI for Easy NPC. | Easy NPC: Core | defaults | 2026-11-29 |
 | Big Lost City - Apocalyptic Structures! | `big_lost_city-1.0.1-neoforge-1.21.1.jar` | CurseForge 1472594 / 8110093 | both | structures | 42 standalone abandoned modern/apocalyptic city ruins (skyscrapers, powerplant, warehouses, houses, props); pack datapack widens buildings to `#c:is_plains` + `24/12` pre-Structurify spacing (`48/24` effective) and KubeJS sets new world spawn beside a `big_lost_city:spawn_landmarks` building. | none | `lead-leylines-big-lost-city/` + `big_lost_city_spawn.js` | 2026-12-06 |
+| Simply Bows | `SimplyBows-neoforge-0.1.4.jar` | CurseForge 1475770 / 8715244 | both | weapons | Unique bows with special abilities in the Simply Swords family. World data. | Architectury API, Simply Tooltips, Fzzy Config (all in) | defaults | 2026-12-06 |
+| Simply Entity Equipment | `simplyentityequipment-neoforge-0.1.0-1.21.1.jar` | CurseForge 1643238 / 8715532 | both | weapons | Data-driven living-entity equipment spawner with built-in Simply Swords (`>= 1.70.0`) and Simply Bows hooks. | Architectury API | defaults | 2026-12-06 |
+| True Dovah | `True Dovah.zip` | CurseForge 1306763 / 6768497 | client | resource pack | Skyrim-inspired textures for Ice and Fire (`338` matched dragon/item/block assets in CE 2.2.2; older 1.20.1 armor model paths ignored). | Ice and Fire CE | `global_packs.toml` | 2026-12-06 |
+| Create Style Sophisticated Backpacks | `CreateSophBackpacks.zip` | CurseForge 899330 / 7707479 (CDN URL pin; `allowModDistribution = false`) | client | resource pack | Create-styled models and textures for Sophisticated Backpacks; ordered before `Better SB Upgrades.zip` so BSBU upgrade icons stay intact. | Sophisticated Backpacks | `global_packs.toml` | 2026-12-06 |
+| AmbientSound6 Sounds Pack | `AmbientSound6_R16.zip` | CurseForge 1153791 / 9927923 | client | resource pack | Standalone vanilla `sounds.json` replacement (`82` revamped footsteps/water/mob sounds) layered alongside AmbientSounds 6. | none | `global_packs.toml` | 2026-12-06 |
 | Towns and Towers | `t_and_t-fabric-neoforge-1.13.11.jar` | CurseForge 626761 / 8657120 | both | structures | Architectural biome towns, keeps, outposts, and ships contrasting with The Lost Cities. World data. | Cristel Lib | defaults | 2026-11-29 |
 | Cristel Lib | `cristellib-neoforge-1.21.1-3.1.7.jar` | CurseForge 856996 / 8241767 | both | library | Required structure library for Towns and Towers. | none | defaults | 2026-11-29 |
 | Medieval Buildings - New Structures! | `medieval_buildings-1.21.1-1.1.1-neoforge.jar` | CurseForge 924590 / 6952841 | both | structures | Medieval castles, fortresses, and garrisons for collided Overworld regions. World data. | none | defaults | 2026-11-29 |
@@ -896,7 +901,7 @@ Added on `feat/fractured-realities-phase9` for the Fractured Realities progressi
 | TaCZ unofficial port and addons | See CurseForge pages | Mix of MIT/ARR; unofficial 1.21.1 port | CurseForge metadata; do not embed ARR jars. |
 | MCS2 gun pack | See CurseForge page | ARR | CurseForge metadata. Zip stays in `pack/tacz/`. Do not ship MCS2Gun-addon 1285238 (encrypted 1.20.1 Forge jar). |
 | Daffa's Arsenal | DaffaTheOne | CC-BY-NC-4.0; inner pack header says all rights reserved | CurseForge metadata in `pack/tacz/`. Do not embed the jar. |
-| CS+ | lolokeia | CC BY-NC-4.0 | CurseForge metadata in `pack/tacz/`. Do not embed the jar. |
+| CS+ | lolokeia | CC BY-NC-4.0 | Direct CDN URL in `pack/tacz/` (CC BY-NC-4.0, credit lolokeia); embedded in `overrides/tacz/` of CurseForge zips because CurseForge `classId=6` would otherwise install the 1.20.1 Forge jar into `mods/`. |
 | Vic's Point Blank and official packs | vic4games | ARR | CurseForge metadata; do not embed the jars or zips. |
 | Cyberpunk 2077 Guns for Vic's Point Blank | TheScepticBlock | ARR; no third-party distribution | CurseForge metadata only; do not embed the zip. |
 | Epic Fight, ParCool, Ice and Fire CE, BetterNether New Dawn, Jaden's Nether, and related addons | See CurseForge pages | Mix of MIT/ARR | CurseForge metadata; do not embed ARR jars. |
@@ -980,6 +985,10 @@ Added on `feat/fractured-realities-phase9` for the Fractured Realities progressi
 | Create Oritech Compat (recipes ported, mod removed) | FixedDolphin927 (fixdol) | MIT | The mod is **not** shipped. Its 18 Create recipes were ported into `pack/global_packs/required_data/lead-leylines-oritech-create-compat/` and corrected for 1.21.1, so credit the author for the recipe design even though no jar is distributed. Do not re-add the mod while the datapack is in place — the datapack owns this content. |
 | Automation and QoL wave (KubeJS build 368, Modern Industrialization, Just Dire Things, routers, jewelry, glyphs, sounds) | See each CurseForge page | Mix of licenses; MRU is ARR | CurseForge metadata; do not embed ARR jars. |
 | Big Lost City - Apocalyptic Structures! | Flashh, Leonxkingx, MadeBySanny | CurseForge `allowModDistribution = true`; jar `neoforge.mods.toml` lists `"Not specified"` | CurseForge reference; credit authors. |
+| Simply Bows, Simply Entity Equipment | Sweenus, Hootea | Timefall Development License 1.2 / Timefall Development License | CurseForge metadata only; credit authors. |
+| True Dovah | See CurseForge project `1306763` | CurseForge `allowModDistribution = true` | CurseForge reference. |
+| Create Style Sophisticated Backpacks | LopyLima / See CurseForge project `899330` | `allowModDistribution = false` (CDN URL pin) | Direct CDN URL in `pack/resourcepacks/`; embeds in CurseForge `.zip` overrides. |
+| AmbientSound6 Sounds Pack | See CurseForge project `1153791` | CurseForge `allowModDistribution = true` | CurseForge reference. |
 
 ## Future / Deferred Mods
 

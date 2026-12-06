@@ -19,6 +19,19 @@ Minecraft 1.20.1 Forge history lives on branch `forge-1.20.1` (tag `archive/forg
 
 ### Removed
 
+## [0.3.5] - 2026-12-06
+
+### Added
+
+- Added **Simply Bows** (`0.1.4`) and **Simply Entity Equipment** (`0.1.0-1.21.1`) for unique bows and custom Simply-series mob equipment.
+- Added resource packs **True Dovah** (Ice and Fire dragon/item/block textures), **Create Style Sophisticated Backpacks** (`CreateSophBackpacks.zip`, layered before BSBU so BSBU upgrade icons remain active), and **AmbientSound6 Sounds Pack** (`AmbientSound6_R16.zip`).
+
+### Fixed
+
+- Shipped **Loot Journal** on both client and server so players can join servers without a missing-channel mismatch.
+- Fixed **[TaCZ] CS+** in CurseForge `.zip` and `.mrpack` exports so it installs into `tacz/` as a `.zip` instead of attempting to install a 1.20.1 Forge `.jar` into `mods/` or hitting a 403 CDN URL.
+- Updated stale filenames in `global_packs.toml` (`FA-All_Extensions-v1.10.2.zip`, `Icon-Xaero-s-1.23.zip`) so Fresh Animations extensions (Details + Emissive) and Xaero icons force-enable properly.
+
 ## [0.3.4] - 2026-12-06
 
 ### Added

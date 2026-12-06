@@ -11,6 +11,7 @@ Each mod is listed once. Decision notes stay in [`docs/mods/`](../mods/manifest.
 | IceAndFire Community Edition | `IceAndFireCE-2.2.2-1.21.1-neoforge.jar` | both | `core`, `mob`, `boss`, `world-data` | Dragons, mythical creatures, Dread Queen, and lairs. Community Edition. |
 | Jupiter | `jupiter-2.3.7-1.21.1-neoforge.jar` | both | `library`, `mob` | Library Ice and Fire needs. |
 | Uranus | `uranus-3.0-beta.1.jar` | both | `library`, `mob` | Library Ice and Fire needs. |
+| True Dovah | `True Dovah.zip` | client | `resource-pack`, `mob`, `boss` | Resource pack. Skyrim-inspired dragon, item, and block textures for Ice and Fire. |
 
 ## Illagers and chaos
 

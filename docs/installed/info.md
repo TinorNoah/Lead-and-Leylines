@@ -45,7 +45,7 @@ Each mod is listed once. Decision notes stay in [`docs/mods/`](../mods/manifest.
 | Enchantment Descriptions | `enchdesc-neoforge-1.21.1-21.1.11.jar` | client | `core`, `info` | What each enchantment does, on the item tooltip. |
 | Beautiful Enchanted Books [MOD EDITION] \| 6.0 UPDATE! | `BEB-NeoForge-1.21-6.0.0.jar` | client | `core`, `info` | Enchanted books use theme textures. |
 | Enchant Icons | `enchant icons 1.21 v1.3.zip` | client | `resource-pack`, `info` | Resource pack. Icons next to enchantment names. |
-| Loot Journal: Pickup Notifier 🧩 NeoForge | `loot_journal-7.0.0-1.21.1-neoforge.jar` | client | `core`, `info` | Animated pickup notifier for looted items. |
+| Loot Journal: Pickup Notifier 🧩 NeoForge | `loot_journal-7.0.0-1.21.1-neoforge.jar` | both | `core`, `info` | Animated pickup notifier for looted items. |
 | Equipment Compare [Neo/Forge] | `EquipmentCompare-1.21.1-neoforge-1.3.13.jar` | client | `core`, `info` | Shift-compare armor and tools. |
 | Iceberg [Neo/Forge] | `Iceberg-1.21.1-neoforge-1.3.2.jar` | both | `library`, `info` | Library Equipment Compare and Item Borders use. |
 | Prism [Neo/Forge] | `Prism-1.21.1-neoforge-1.0.11.jar` | both | `library`, `info` | Library Item Borders uses. |

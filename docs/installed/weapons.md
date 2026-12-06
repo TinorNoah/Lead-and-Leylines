@@ -13,6 +13,8 @@ Each mod is listed once. Decision notes stay in [`docs/mods/`](../mods/manifest.
 | Simply Tooltips | `SimplyTooltips-neoforge-0.1.5.jar` | both | `addon`, `melee` | Simply Swords weapon tooltips. Renders only tagged Simply Swords items. |
 | simplyswords create lines | `simplyswords_create_lines-1.0.5-neoforge-1.21.1.jar` | both | `compat`, `melee`, `create`, `world-data` | Create production lines for Simply Swords weapons. |
 | Simply Swords: Cataclysm | `simplycataclysm-1.0.2+1.21.1+neoforge.jar` | both | `compat`, `melee`, `world-data` | Cataclysm-themed Simply Swords weapons. |
+| Simply Bows | `SimplyBows-neoforge-0.1.4.jar` | both | `addon`, `melee`, `world-data` | Unique bows with special abilities from the Simply Swords family. |
+| Simply Entity Equipment | `simplyentityequipment-neoforge-0.1.0-1.21.1.jar` | both | `addon`, `melee` | Data-driven system letting mobs spawn with Simply Swords and Simply Bows equipment. |
 
 ## Timeless and Classics Zero
 
