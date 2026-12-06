@@ -7742,17 +7742,17 @@ metafile = true
 
 [[files]]
 file = "pointblank/point-blank-official-extension-half-life-pack.pw.toml"
-hash = "9885e93d182afd058976bdabc6832269659896acffd21063206d9197006cd37a"
+hash = "f519bf63128b6192363e84542d8414e9b48cf31cf1b274d273527b52a4447bd7"
 metafile = true
 
 [[files]]
 file = "pointblank/point-blank-official-gun-gale-pack.pw.toml"
-hash = "9be77e8b31fabdd0cce6775649f4daa6eb08a7efc0caaa6cee4e322ad549b7c5"
+hash = "65b65af95fe8cddd25dc73a8fe5d1add91beffbe4dfdcbf619c02d4c835ca287"
 metafile = true
 
 [[files]]
 file = "pointblank/point-blank-official-point-blank-extended-edition.pw.toml"
-hash = "d60c5ac95ca6a59bade329a6f5efc8e28f8f0c40d9a286fc35f1728202a7cb6e"
+hash = "a82770f3eb1ad66a97a633916399daffceeab3c4d8e5c8823a974cfb8e0b63c8"
 metafile = true
 
 [[files]]
@@ -7862,7 +7862,7 @@ metafile = true
 
 [[files]]
 file = "tacz/tacz-mcs2-gunpack.pw.toml"
-hash = "413c2ebe2d68c6e5a9807069f6bdb5db629046778e3dcbd48713c79b77fdc550"
+hash = "c0bdf4805d1ef510467b99249c13a18159c3cfb7efe33e3036e2377ec032417d"
 metafile = true
 
 [[files]]
