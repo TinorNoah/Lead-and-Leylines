@@ -34,6 +34,7 @@ Each mod is listed once. Decision notes stay in [`docs/mods/`](../mods/manifest.
 | Async Logger | `asynclogger-2.2.3+1.21.1-neoforge.jar` | client | `core`, `client-qol`, `optimizer` | Logging off the client thread. |
 | AmbientSounds 6 | `AmbientSounds_NEOFORGE_v6.3.11_mc1.21.1.jar` | client | `core`, `client-qol` | Ambient soundscapes. |
 | CreativeCore | `CreativeCore_NEOFORGE_v2.13.57_mc1.21.1.jar` | client | `library`, `client-qol` | Library AmbientSounds uses. |
+| AmbientSound6 Sounds Pack | `AmbientSound6_R16.zip` | client | `resource-pack`, `client-qol` | Resource pack. Revamped vanilla footsteps, water, and mob sound effects. |
 | NeoAuth | `NeoAuth-1.21.1-1.0.1.jar` | client | `core`, `client-qol` | Microsoft auth helper. |
 | Collective | `collective-1.21.1-8.88.jar` | client | `library`, `client-qol` | Serilum's shared config and utility library Simple Menu uses. |
 | Another Config Manager | `another_config_manager-1.1.0.0.0-neoforge-1.21.1.jar` | both | `core`, `client-qol` | In-game browser and editor for every mod config. Required on servers by Iskandert's Library. |

@@ -20,6 +20,7 @@ Each mod is listed once. Decision notes stay in [`docs/mods/`](../mods/manifest.
 | Sophisticated JEI Index | `sophisticated_jei_index-1.2.5-1.21.1.jar` | client | `compat`, `storage`, `jei`, `sophisticated` | JEI index of backpack contents. |
 | Yukami's Sophisticated Backpack Tab | `yukamibackpacktab-1.21.1-2.2.0-neoforge.jar` | client | `addon`, `storage`, `sophisticated` | Adds the equipped Sophisticated Backpack as a quick-access inventory tab. |
 | Better Sophisticated Backpack Upgrades (BSBU) | `Better SB Upgrades.zip` | client | `resource-pack`, `storage`, `sophisticated` | Resource pack. Upgrade icons. |
+| Create Style Sophisticated Backpacks | `CreateSophBackpacks.zip` | client | `resource-pack`, `storage`, `sophisticated` | Resource pack. Create-styled models and textures for Sophisticated Backpacks. |
 | Demagnetizer | `demagnetizer-neoforge-0.2.0-beta.1.jar` | both | `addon`, `storage`, `sophisticated` | Blocks Sophisticated backpack magnet pickup in a configured area. |
 
 ## Sophisticated Storage

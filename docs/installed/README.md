@@ -10,10 +10,10 @@ The searchable browser UI lives in [`site/`](../../site/README.md) (Docker / Dok
 
 | Category | Mods | What you'll find |
 |---|---:|---|
-| [Weapons](weapons.md) | 42 | Guns, gun packs, and the addons that change those guns. |
+| [Weapons](weapons.md) | 44 | Guns, gun packs, and the addons that change those guns. |
 | [Combat](combat.md) | 22 | How the player fights in melee and moves. |
 | [Bosses](bosses.md) | 18 | Boss mods and any structure addons that rebuild their arenas. |
-| [Mobs](mobs.md) | 27 | Creatures, wildlife, and the libraries those mods need. |
+| [Mobs](mobs.md) | 28 | Creatures, wildlife, and the libraries those mods need. |
 | [Structures](structures.md) | 45 | Dungeons, villages, and the tools that space or label them. |
 | [Biomes](biomes.md) | 15 | Overworld and cave biome sets. |
 | [The Nether](nether.md) | 10 | Nether biomes, structures, and mobs. |
@@ -22,7 +22,7 @@ The searchable browser UI lives in [`site/`](../../site/README.md) (Docker / Dok
 | [Food](food.md) | 16 | Kitchens and cooking, including the food addons that other mods bring (Ars Nouveau, Twilight Forest, Jaden's Nether Expansion). |
 | [Farming](farming.md) | 4 | Pots and area harvest. |
 | [Seasons](seasons.md) | 5 | The season clock. |
-| [Storage](storage.md) | 28 | Backpacks, chests, and trash. |
+| [Storage](storage.md) | 29 | Backpacks, chests, and trash. |
 | [Applied Energistics](applied-energistics.md) | 40 | ME storage and autocrafting. |
 | [Mekanism](mekanism.md) | 21 | Machines, factories, gases, and tools. |
 | [Create](create.md) | 30 | Contraptions and kinetics, including trains. |
@@ -35,9 +35,9 @@ The searchable browser UI lives in [`site/`](../../site/README.md) (Docker / Dok
 | [Gameplay](gameplay.md) | 20 | Small world and inventory changes. |
 | [Recipes and overlays](info.md) | 31 | JEI, Jade, and tooltip frames. |
 | [Rendering](rendering.md) | 27 | Shaders, entity models, and client render optimizers. |
-| [Client](client.md) | 29 | Client-only comfort. |
+| [Client](client.md) | 30 | Client-only comfort. |
 | [Performance](performance.md) | 21 | Tick, memory, and chunk-saving work that runs on the server and in singleplayer. |
 | [Stability](stability.md) | 14 | Crash isolation, leak patches, and network fixes. |
 | [Libraries](libraries.md) | 31 | Shared libraries used by more than one mod family. |
 
-661 entries, each listed once.
+666 entries, each listed once.

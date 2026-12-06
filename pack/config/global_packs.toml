@@ -15,7 +15,7 @@ log_pack_ids = false
 # This config allows you to add or remove folders or single files as Data-/Resourcepacks
 # For that simply specify the file path to the folder/file relative to your <instance> folder
 #
-# The 13 zips below log a FileAlreadyExistsException each launch: Global Packs calls
+# The 16 zips below log a FileAlreadyExistsException each launch: Global Packs calls
 # Files.createDirectories() on every path it is handed, and these are files, not folders. The
 # packs still register and load, so the errors are cosmetic. Do not "fix" them by pointing the
 # packwiz filename at global_packs/required_resources/ instead: packwiz's CurseForge export does
@@ -30,18 +30,21 @@ log_pack_ids = false
 required = [
     "global_packs/required_resources/",
     "resourcepacks/FreshAnimations_v1.11.1_1.20+.zip",
-    "resourcepacks/FA-All_Extensions-v1.10.1.zip",
+    "resourcepacks/FA-All_Extensions-v1.10.2.zip",
     "resourcepacks/Darkest_Ages_Mobs-1.21.1_1.2.1.zip",
     "resourcepacks/Darkest_Ages_Mobs+FA-1.21.1_1.2.1.zip",
-    "resourcepacks/Icon Xaero's 1.22.zip",
+    "resourcepacks/Icon-Xaero-s-1.23.zip",
     "resourcepacks/[1.6] Enhanced Boss Bars.zip",
     "resourcepacks/Ars Nouveau Refresh 1.2.0.zip",
+    "resourcepacks/CreateSophBackpacks.zip",
     "resourcepacks/Better SB Upgrades.zip",
     "resourcepacks/boss-refreshed-v2-1.19-1.21.zip",
     "resourcepacks/Fusion 3D Items v1.0.1 for Minecraft 1.20-1.21.8.zip",
     "resourcepacks/Fusion Connected Glass v1.0.1 for Minecraft 1.20-1.21.8.zip",
     "resourcepacks/enchant icons 1.21 v1.3.zip",
     "resourcepacks/Mob Grinding Utils Vanillafied.zip",
+    "resourcepacks/True Dovah.zip",
+    "resourcepacks/AmbientSound6_R16.zip",
 ]
 # Check game log if log_pack_ids is set to true, you need to add the full IDs listed in there.
 # Search for "# Listing Resource Packs #" inside the log
