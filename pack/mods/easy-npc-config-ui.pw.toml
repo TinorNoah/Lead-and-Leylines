@@ -1,6 +1,7 @@
 name = "Easy NPC: Config UI"
 filename = "easy_npc_config_ui-neoforge-1.21.1-7.21.0.jar"
 side = "both"
+pin = true
 
 [download]
 hash-format = "sha1"

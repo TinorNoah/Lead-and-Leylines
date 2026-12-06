@@ -1,13 +1,13 @@
 name = "Blueprint"
-filename = "blueprint-1.21.1-8.2.0.jar"
+filename = "blueprint-1.21.1-8.2.1.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "b947d5faef872a3f4c856a814c994d70f2065666"
+hash = "ed8f5dfe26795e0f59f8c9156ca19feb9c7ef370"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 8819375
+file-id = 10067952
 project-id = 382216

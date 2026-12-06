@@ -31,7 +31,7 @@ Each mod is listed once. Decision notes stay in [`docs/mods/`](../mods/manifest.
 | McJtyLib | `mcjtylib-1.21-9.0.23.jar` | both | `library` | Library McJty mods need. |
 | Resourceful Config | `resourcefulconfig-neoforge-1.21-3.0.11.jar` | both | `library` | Library Structure Layout Optimizer needs. |
 | GuideME | `guideme-21.1.22.jar` | both | `library` | In-game guide AE2, Modern Industrialization, and Little Big Redstone use. |
-| Blueprint | `blueprint-1.21.1-8.2.0.jar` | both | `library` | Library Unusual End and Neapolitan need. |
+| Blueprint | `blueprint-1.21.1-8.2.1.jar` | both | `library` | Library Unusual End and Neapolitan need. |
 | Collective | `collective-1.21.1-8.88.jar` | client | `library` | Serilum's shared config and utility library. |
 | BCLib: New Dawn | `bclib-21.0.31.jar` | both | `library` | Library BetterNether uses. |
 | WorldWeaver: New Dawn | `worldweaver-21.0.34.jar` | both | `library` | Library BetterNether worldgen uses. |

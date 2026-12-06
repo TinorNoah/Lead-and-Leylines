@@ -46,12 +46,11 @@ Hard rules for adding, removing, updating, or configuring mods. Read before any 
 
 ## Pins and holds
 
-- JEI stays on 19.57.0.450: 19.69+ breaks Reinhardt's HBM `JeiFluidHelperMixin` (client crash). Recheck HBM before moving JEI. JEI Structures needs 19.70+, so it waits too.
-- Ars Elemental 0.7.10.4: 0.7.11.2 bundles Sauce that crashes dedicated servers.
 - Berezka's library on the 1.2.9.5 fix, not the beta.
 - Apotheosis 8.9.0 travels with Apokinetics 1.0.12, Compats 0.2.6, irons_apothic 2.2.8.
-- Tesseract API 1.12.21 + MI 2.5.13 + EI 1.16.5 + BK's Armaments `5.0.0-neoforge` + Sophisticated Tactical Backpacks `2.1.0`: exact-pinned by `leylines_patches`.
+- Tesseract API 1.12.24 + MI 2.5.14 + EI 1.16.5 + BK's Armaments `5.0.0-neoforge`: exact-pinned by `leylines_patches` (`0.2.7`).
 - Building Gadgets 21.1.1 with Logistics Networks 1.18.0.
+- Easy NPC triplet (`easy-npc`, `easy-npc-core`, `easy-npc-config-ui`) stays on `7.21.0` until CurseForge project `1308987` (Easy NPC: Core) publishes `7.22.2`.
 - Sodium stays on `0.8.14-beta.2` (+ Sodium Extra `0.9.6-beta.1`) while Iceberg is `1.3.2` and TaCZ bundles SimpleBedrockModel `2.6.3`: Sodium `0.8.14-beta.3` adds hard `neoforge.mods.toml` `incompatible` blocks for `iceberg (,1.3.3)` and `simplebedrockmodel (,2.6.4)`, which FML enforces before `leylines_patches` can load its `VertexBufferWriter` bridge. Keeps Flerovium `1.2.1` (`[0.8.14-beta.2,0.9)`).
 - Projects with `allowModDistribution = false` (Simply More, Overgeared: Universal Compatibility, Farmer's Spell 'n Spell Book, Fresh Animations Extensions, Easy NPC, Mekanism: Atomic Additions, TACZ Bullet Proof Enchant, Cataclysm of Chaos, Simply Swords: Cataclysm, Cataclysm: SpellBosses, Applied Singulo, Singulo Arsenal, Industrial Foregoing: Additional) use a direct CurseForge CDN `[download] url`, not `metadata:curseforge`, or `packwiz-installer` aborts.
 - Kept out: Infinity Cave (`minecraft = [1.21,1.21.1)` excludes 1.21.1 + overrides Overworld `dimension_type` / `noise_settings`), Create Nuclear & Mekanism: Radiation (1.0 crashes `DEDICATED_SERVER` via `RuntimeDistCleaner` on `Screen` inside `CnmRadiationMod`), Cataclysmic Arsenal (deferred — 82.6 MB + 5 SLM/shader libs).

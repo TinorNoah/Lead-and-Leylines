@@ -12,7 +12,7 @@ Each mod is listed once. Decision notes stay in [`docs/mods/`](../mods/manifest.
 | Ars Unification | `ars_unification-1.2.23.jar` | both | `compat`, `magic`, `ars-nouveau` | Lets Ars Nouveau craft from other mods' recipes. |
 | Ars Nouveau | `ars_nouveau-1.21.1-5.14.0.jar` | both | `core`, `magic`, `ars-nouveau` | Spellcrafting. |
 | Ars Additions | `ars_additions-1.21.1-21.3.0.jar` | both | `addon`, `magic`, `ars-nouveau` | Extra Ars blocks and items. |
-| Ars Elemental | `ars_elemental-1.21.1-0.7.10.4.jar` | both | `addon`, `magic`, `ars-nouveau` | Elemental spells. |
+| Ars Elemental | `ars_elemental-1.21.1-0.7.12.1.jar` | both | `addon`, `magic`, `ars-nouveau` | Elemental spells. |
 | Ars Elemancy | `ars_elemancy-1.21.1-1.18.3.jar` | both | `addon`, `magic`, `ars-nouveau` | Dual-element gear. |
 | Ars Controle | `ars_controle-1.21.1-1.6.16.jar` | both | `addon`, `magic`, `ars-nouveau` | Spell control and filters. |
 | Ars Creo | `ars_creo-1.21.1-5.4.0.jar` | both | `compat`, `magic`, `create`, `ars-nouveau` | Ars machines on Create. |

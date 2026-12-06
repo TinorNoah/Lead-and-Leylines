@@ -19,7 +19,7 @@ Each mod is listed once. Decision notes stay in [`docs/mods/`](../mods/manifest.
 | Moonlight Lib | `moonlight-1.21.1-3.9.2-neoforge.jar` | both | `library`, `building` | Moonlight library Supplementaries and Amendments use. |
 | Glassential Renewed | `Glassential-renewed-1.21.1-3.4.8.jar` | both | `core`, `building`, `world-data` | More glass types. |
 | Measurements | `Measurements-neoforge-1.21.1-3.0.3.jar` | both | `core`, `building` | Tape measure. |
-| Construction Sticks | `ConstructionSticks-1.21.1-1.5.0.jar` | both | `core`, `building`, `world-data` | Extend and fill blocks with sticks. |
+| Construction Sticks | `ConstructionSticks-1.21.1-1.5.1.jar` | both | `core`, `building`, `world-data` | Extend and fill blocks with sticks. |
 | Rechiseled | `rechiseled-1.2.6-neoforge-mc1.21.jar` | both | `core`, `building`, `world-data` | Chisel blocks with connected textures. |
 | Rechiseled: Chipped | `rechiseled_chipped-2.0-1.21.1.jar` | both | `compat`, `building` | Chisel Chipped variants in Rechiseled. |
 | Rechiseled: Create | `rechiseledcreate-1.1.1-neoforge-mc1.21.jar` | both | `compat`, `building`, `create` | Rechiseled variants for Create blocks. |

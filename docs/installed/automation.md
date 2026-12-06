@@ -8,12 +8,12 @@ Each mod is listed once. Decision notes stay in [`docs/mods/`](../mods/manifest.
 
 | Mod | File | Side | Tags | What it adds |
 |---|---|---|---|---|
-| Industrialization Overdrive | `industrialization_overdrive-1.15.2-1.21.1.jar` | both | `addon`, `tech`, `modern-industrialization` | Extra Modern Industrialization machines. |
-| Modern Industrialization | `Modern-Industrialization-2.5.13.jar` | both | `core`, `tech`, `modern-industrialization`, `world-data` | A separate factory tech tree. |
+| Industrialization Overdrive | `industrialization_overdrive-1.15.3-1.21.1.jar` | both | `addon`, `tech`, `modern-industrialization` | Extra Modern Industrialization machines. |
+| Modern Industrialization | `Modern-Industrialization-2.5.14.jar` | both | `core`, `tech`, `modern-industrialization`, `world-data` | A separate factory tech tree. |
 | Extended Industrialization | `extended-industrialization-1.16.5-1.21.1.jar` | both | `addon`, `tech`, `modern-industrialization`, `world-data` | Extra Modern Industrialization machines. |
 | Solar Industrialization | `solar_industrialization-1.0.8.jar` | both | `addon`, `tech`, `modern-industrialization` | Solar panels for Modern Industrialization. |
 | Modern Industrialization Structure Viewer | `miviewer-1.1.5.jar` | both | `addon`, `tech`, `jei`, `modern-industrialization` | In-world MI multiblock preview. |
-| LDLib | `ldlib2-neoforge-1.21.1-2.2.48-all.jar` | both | `library`, `tech`, `modern-industrialization` | Library the MI structure viewer needs. |
+| LDLib | `ldlib2-neoforge-1.21.1-2.2.49-all.jar` | both | `library`, `tech`, `modern-industrialization` | Library the MI structure viewer needs. |
 | Modern Industrial Routers | `modernindustrialrouters-2.1.1.jar` | both | `compat`, `tech`, `transport`, `modern-industrialization` | Router upgrades for Modern Industrialization energy. |
 | Modern Industrialization Extended Integrations | `miei-1.21.1-1.0.19.jar` | both | `addon`, `tech`, `modern-industrialization` | Multiblock hatches bridging MI with Replication, Create stress, Mekanism chemicals, and Tempad chronons. |
 
@@ -39,7 +39,7 @@ Each mod is listed once. Decision notes stay in [`docs/mods/`](../mods/manifest.
 | Flux Networks | `FluxNetworks-1.21.1-8.0.0.jar` | both | `core`, `tech`, `world-data` | Wireless energy networks. |
 | Mining Gadgets | `mininggadgets-1.18.8.jar` | both | `core`, `tech`, `world-data` | Upgradable Forge Energy laser mining tools. |
 | Little Big Redstone | `little-big-redstone-1.9.15-1.21.1.jar` | both | `core`, `tech`, `world-data` | Packs a redstone circuit into one block. |
-| Tesseract API (NeoForge) | `tesseract-api-neoforge-1.12.21-1.21.1.jar` | both | `library`, `tech` | Library Little Big Redstone uses. |
+| Tesseract API (NeoForge) | `tesseract-api-neoforge-1.12.24-1.21.1.jar` | both | `library`, `tech` | Library Little Big Redstone uses. |
 
 ## Voltex
 

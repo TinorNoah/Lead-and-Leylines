@@ -1,13 +1,13 @@
 name = "SKY ACES"
-filename = "f22raptor-neoforge-1.21.1-1.43.0.jar"
+filename = "f22raptor-neoforge-1.21.1-1.47.0.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "a201e0f535b5bd701dd79bc9b357d5d9127e26cd"
+hash = "8578160f74569de95646c60c15932a091502ce68"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 10044476
+file-id = 10069769
 project-id = 1696628
