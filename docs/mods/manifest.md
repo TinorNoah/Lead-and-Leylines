@@ -265,7 +265,7 @@ First 1.21.1 NeoForge wave: performance and client smoothness. Second wave: Extr
 | [UNOFFICIAL] LesRaisins Tactical Equipements | `LesRaisins-Tactical-Equipements-1.21.1-0.4.3.jar` | CurseForge 1432620 / 8745260 | both | combat | Tactical gear pack. | TaCZ | defaults | 2026-09-22 |
 | MCS2 gun pack | `MCS2_Gunpack_v1.0.4_AWP_tacz1.1.4_hotfix3.zip` | CurseForge 1113043 / 6083203 | both | combat | CS2-style guns. Zip in `pack/tacz/` for Pack Upgrader. Addon jar 1285238 is 1.20.1-only and does not load. | TaCZ, Pack Upgrader | defaults | 2026-09-23 |
 | Daffa's Arsenal | `daffas_arsenal-3.7.1.1.jar` | CurseForge 1254350 / 8862167 | both | combat | 1.20.1 gun pack in `pack/tacz/`. Forge creative-tab classes stay out of `mods/`. World data. | TaCZ, Pack Upgrader | defaults | 2026-09-23 |
-| CS+ | `csplus-1.3.1-hotfix2.zip` | CurseForge 1623678 / 8867307 | both | combat | Counter-Strike gun pack. CurseForge file is a 1.20.1 jar; local name is `.zip` so Pack Upgrader reads root `gunpack.meta.json`. World data. | TaCZ, Pack Upgrader | defaults | 2026-09-23 |
+| CS+ | `csplus-1.3.1-hotfix2.zip` | CurseForge 1623678 / 8867307 (direct CDN URL pin; no CurseForge manifest entry) | both | combat | Counter-Strike gun pack. Direct CDN URL (`csplus-1.3.1-hotfix2.jar`) pinned to `.zip` filename without `metadata:curseforge` so CurseForge zips place `overrides/tacz/csplus-1.3.1-hotfix2.zip` in `tacz/` instead of installing the 1.20.1 Forge jar into `mods/`, and `.mrpack` downloads the `.jar` URL into `tacz/csplus-1.3.1-hotfix2.zip` so Pack Upgrader reads root `gunpack.meta.json`. World data. | TaCZ, Pack Upgrader | defaults | 2026-09-23 |
 | Vic's Point Blank | `pointblank-neoforge-1.21-2.2.0.jar` | CurseForge 961053 / 8855569 | both | combat | Guns beside TaCZ. World data. GeckoLib `[4.9.2,)`. | GeckoLib | defaults | 2026-09-23 |
 | Point Blank Extended Edition | `pbext-ext 1.0.zip` | CurseForge 1403532 / 7327102 | both | combat | Official gun pack in `pack/pointblank/`. | Point Blank | defaults | 2026-09-23 |
 | Point Blank Gun Gale Pack | `ggo-ext 1.0.zip` | CurseForge 1379446 / 7191282 | both | combat | Official Gun Gale pack in `pack/pointblank/`. | Point Blank | defaults | 2026-09-23 |
@@ -412,7 +412,7 @@ First 1.21.1 NeoForge wave: performance and client smoothness. Second wave: Extr
 | Particle Rain | `particlerain-4.0.0-beta.11+1.21.1-neoforge.jar` | CurseForge 421897 / 8720770 | client | renderer | Weather particles. | none | defaults | 2026-09-26 |
 | Fzzy Config | `fzzy_config-0.7.7+1.21+neoforge.jar` | CurseForge 1005914 / 8883390 | both | library | Required by Subtle Effects. Kotlin for Forge already in. | Kotlin for Forge | defaults | 2026-09-26 |
 | Subtle Effects | `SubtleEffects-neoforge-1.21.1-1.14.3.jar` | CurseForge 1023913 / 8008312 | client | renderer | Ambient particles and sounds. | Fzzy Config | defaults | 2026-09-26 |
-| Loot Journal (NeoForge) | `loot_journal-neoforge-1.21.1-6.2.2.jar` | CurseForge 1120395 / 8922056 | client | QoL | Pickup notifier. | Fragmentum | defaults | 2026-09-26 |
+| Loot Journal (NeoForge) | `loot_journal-7.0.0-1.21.1-neoforge.jar` | CurseForge 1120395 / 9938462 | both | QoL | Pickup notifier; `7.0.0` registers non-optional Fragmentum play payloads. | Fragmentum | defaults | 2026-09-26 |
 | Beautiful Enchanted Books | `BEB-NeoForge-1.21-6.0.0.jar` | CurseForge 1083202 / 7268159 | client | QoL | Enchanted book textures. | none | defaults | 2026-09-26 |
 | Enchant Icons | `enchant icons 1.21 v1.3.zip` | CurseForge 861241 / 5424546 | client | resource pack | Enchantment name icons. | none | Global Packs required | 2026-09-26 |
 | BetterF3 | `BetterF3-11.0.3-NeoForge-1.21.1.jar` | CurseForge 401648 / 5873258 | client | QoL | Debug HUD. | Cloth Config | defaults | 2026-09-26 |
@@ -896,7 +896,7 @@ Added on `feat/fractured-realities-phase9` for the Fractured Realities progressi
 | TaCZ unofficial port and addons | See CurseForge pages | Mix of MIT/ARR; unofficial 1.21.1 port | CurseForge metadata; do not embed ARR jars. |
 | MCS2 gun pack | See CurseForge page | ARR | CurseForge metadata. Zip stays in `pack/tacz/`. Do not ship MCS2Gun-addon 1285238 (encrypted 1.20.1 Forge jar). |
 | Daffa's Arsenal | DaffaTheOne | CC-BY-NC-4.0; inner pack header says all rights reserved | CurseForge metadata in `pack/tacz/`. Do not embed the jar. |
-| CS+ | lolokeia | CC BY-NC-4.0 | CurseForge metadata in `pack/tacz/`. Do not embed the jar. |
+| CS+ | lolokeia | CC BY-NC-4.0 | Direct CDN URL in `pack/tacz/` (CC BY-NC-4.0, credit lolokeia); embedded in `overrides/tacz/` of CurseForge zips because CurseForge `classId=6` would otherwise install the 1.20.1 Forge jar into `mods/`. |
 | Vic's Point Blank and official packs | vic4games | ARR | CurseForge metadata; do not embed the jars or zips. |
 | Cyberpunk 2077 Guns for Vic's Point Blank | TheScepticBlock | ARR; no third-party distribution | CurseForge metadata only; do not embed the zip. |
 | Epic Fight, ParCool, Ice and Fire CE, BetterNether New Dawn, Jaden's Nether, and related addons | See CurseForge pages | Mix of MIT/ARR | CurseForge metadata; do not embed ARR jars. |

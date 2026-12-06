@@ -57,7 +57,7 @@ Hard rules for adding, removing, updating, or configuring mods. Read before any 
 
 ## Sides that matter
 
-- `both`: JEI, MezzConfig, JEI QuickCraft, JEI Stuff, Connectivity, `leylines_patches`, KubeJS, server-logic optimizers, Another Config Manager (required on servers by Iskandert's Library / Replication AE2 Bridge).
+- `both`: JEI, MezzConfig, JEI QuickCraft, JEI Stuff, Connectivity, `leylines_patches`, KubeJS, server-logic optimizers, Another Config Manager (required on servers by Iskandert's Library / Replication AE2 Bridge), Loot Journal (`7.0.0` registers non-optional Fragmentum play payloads).
 - `client`: Epic Fight × Curios Compat (loads client classes on servers), Inventory Essentials, Just Enough Threads, AmbientSounds, CreativeCore.
 
 ## Configs to keep

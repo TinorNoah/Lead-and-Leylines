@@ -1,6 +1,6 @@
 name = "Loot Journal: Pickup Notifier 🧩 NeoForge"
 filename = "loot_journal-7.0.0-1.21.1-neoforge.jar"
-side = "client"
+side = "both"
 
 [download]
 hash-format = "sha1"

@@ -92,7 +92,7 @@ Target is whatever Minecraft + NeoForge are in [`pack/pack.toml`](../../pack/pac
 | Enchantment Descriptions | `enchdesc-neoforge-1.21.1-21.1.11.jar` | client | Enchantment tooltip lines. Bookshelf + Prickle. Apothic inlined descriptions are on. |
 | Beautiful Enchanted Books | `BEB-NeoForge-1.21-6.0.0.jar` | client | Enchanted book textures. |
 | Enchant Icons | `enchant icons 1.21 v1.3.zip` | client | Resource pack. Enchantment name icons. Global Packs required. |
-| Loot Journal (NeoForge) | `loot_journal-neoforge-1.21.1-6.2.2.jar` | client | Pickup notifier. Fragmentum. |
+| Loot Journal (NeoForge) | `loot_journal-7.0.0-1.21.1-neoforge.jar` | both | Pickup notifier; registers non-optional Fragmentum play payloads so the server needs it too. Fragmentum. |
 | BetterF3 | `BetterF3-11.0.3-NeoForge-1.21.1.jar` | client | Debug HUD. Cloth Config. |
 | Colourful Everywhere | `colourfuleverywhere-1.21-1.3.6.jar` | client | Shader GUI recolor. NeoForge stand-in for Colourful Containers + OptiGUI. |
 | Fast Item Frames | `FastItemFrames-v21.1.6-1.21.1-NeoForge.jar` | both | Faster item frames. World data. Puzzles Lib. |

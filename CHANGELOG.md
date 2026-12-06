@@ -17,6 +17,9 @@ Minecraft 1.20.1 Forge history lives on branch `forge-1.20.1` (tag `archive/forg
 
 ### Fixed
 
+- Shipped **Loot Journal** on both client and server so players can join servers without a missing-channel mismatch.
+- Fixed **[TaCZ] CS+** in CurseForge `.zip` and `.mrpack` exports so it installs into `tacz/` as a `.zip` instead of attempting to install a 1.20.1 Forge `.jar` into `mods/` or hitting a 403 CDN URL.
+
 ### Removed
 
 ## [0.3.4] - 2026-12-06

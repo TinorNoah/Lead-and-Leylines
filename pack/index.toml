@@ -6507,7 +6507,7 @@ metafile = true
 
 [[files]]
 file = "mods/loot-journal-neoforge.pw.toml"
-hash = "673418d797deeb25f6c735e10352ed128c277fd07c55eebeff11893a0a27c787"
+hash = "3b9e34251fc06c7eb35429b585ee8c2c5a6a84becdf69ef66b6299fa2dcd70f1"
 metafile = true
 
 [[files]]
@@ -7832,7 +7832,7 @@ metafile = true
 
 [[files]]
 file = "tacz/tacz-cs.pw.toml"
-hash = "5b4bd1a55b2c872873785c24e29651f72876dd4d9361b7c202571e547acfc226"
+hash = "a3f65bd27b270f2683275c482b217b8349d008b761fea26fda044d68e3c261e6"
 metafile = true
 
 [[files]]
