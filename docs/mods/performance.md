@@ -2,7 +2,7 @@
 
 Target is whatever Minecraft + NeoForge are in [`pack/pack.toml`](../../pack/pack.toml). Re-check store pages before a file bump.
 
-**Status:** first 1.21.1 NeoForge wave installed (2026-09-17). Extra/culling, ByePregen, C2ME (alpha, no OpenCL), Complementary/BSL + Euphoria.
+**Status:** Verified against `v0.3.6` (`pack/pack.toml`: Minecraft `1.21.1`, NeoForge `21.1.267`). Full audit, baseline, multi-pack research, and optimization roadmap live in [`docs/audit/`](../audit/audit.md).
 
 ## Side (packwiz)
 
@@ -16,47 +16,47 @@ Target is whatever Minecraft + NeoForge are in [`pack/pack.toml`](../../pack/pac
 
 | Mod | Pinned file | `side` | Why |
 |---|---|---|---|
-| Sodium | `sodium-neoforge-0.8.13+mc1.21.1.jar` | client | Official CaffeineMC renderer on NeoForge. Replaces Embeddium. |
-| Iris Shaders | `iris-neoforge-1.8.14-beta.1+mc1.21.1.jar` | client | Official shaders for Sodium 0.8.x. Oculus has no 1.21.1 NeoForge file. Beta; known block-entity shadow quirk vs Iris 1.8.12+Sodium 0.6.13, which cannot pair with 0.8.13. |
+| Sodium | `sodium-neoforge-0.8.14-beta.2-mc1.21.1.jar` | client | Official CaffeineMC renderer on NeoForge (pinned before `0.8.14-beta.3` `iceberg`/`simplebedrockmodel` incompat blocks). Replaces Embeddium. |
+| Iris Shaders | `iris-neoforge-1.8.14-beta.1+mc1.21.1.jar` | client | Official shaders for Sodium 0.8.x. Oculus has no 1.21.1 NeoForge file. |
 | Lithium | `lithium-neoforge-0.15.4+mc1.21.1.jar` | both | Official server/gameplay optimizer. Replaces Radium. |
-| FerriteCore | `ferritecore-7.0.3-neoforge.jar` | both | Memory. |
-| ModernFix | `modernfix-neoforge-5.27.24+mc1.21.1.jar` | both | Launch and general mixins. Defaults. |
-| ImmediatelyFast | `ImmediatelyFast-NeoForge-1.6.14+1.21.1.jar` | client | Immediate-mode / HUD rendering. |
-| FastWorkbench | `FastWorkbench-1.21.1-9.1.3.jar` | both | Crafting screen / recipe lookup. Requires Placebo. Visual Workbench 21.1.2 is also in; its 21.0.2 release fixed the FastWorkbench crafting-menu crash. |
+| FerriteCore | `ferritecore-7.0.3-neoforge.jar` | both | Memory (`ferritecore-mixin.toml`). |
+| ModernFix | `modernfix-neoforge-5.28.0-mc1.21.1.jar` | both | Launch and mixin fixes (`mixin.perf.dynamic_resources=true`). |
+| ImmediatelyFast | `ImmediatelyFast-NeoForge-1.6.15+1.21.1.jar` | client | Immediate-mode / HUD rendering. |
+| FastWorkbench | `FastWorkbench-1.21.1-9.1.3.jar` | both | Crafting screen / recipe lookup. Requires Placebo. Visual Workbench is also in. |
 | FastFurnace | `FastFurnace-1.21.1-9.0.1.jar` | both | Furnace tick. Requires Placebo. |
 | FastSuite | `FastSuite-1.21.1-6.0.7.jar` | both | Recipe manager. Requires Placebo. |
-| Placebo | `Placebo-1.21.1-9.9.2.jar` | both | Library for the Fast* mods. |
-| Let Me Despawn | `letmedespawn-1.21.x-neoforge-1.5.0.jar` | both | Persistent pickup-mobs despawn. Requires Almanac Lib. Server logic, so `both` for singleplayer. |
-| Almanac Lib | `Almanac-1.21.1-2-neoforge-1.5.2.jar` | both | Required by Let Me Despawn. |
-| Neruina | `neruina-3.3.3+1.21.1-neoforge.jar` | both | Isolates ticking entity crashes. Requires Configurable. |
-| Configurable | `configurable-3.5.2+1.21.1-neoforge.jar` | both | Required by Neruina. |
+| Placebo | `Placebo-1.21.1-9.9.4.jar` | both | Library for the Fast* mods and Apotheosis. |
+| Let Me Despawn | `letmedespawn-neoforge-1.21.1-1.26.11.1.jar` | both | Persistent pickup-mobs despawn. Requires Almanac. Server logic, so `both` for singleplayer. |
+| Almanac | `almanac-neoforge-1.21.1-1.26.11.1.jar` | both | Required by Let Me Despawn. |
+| Neruina | `neruina-3.3.5+1.21.1-neoforge.jar` | both | Isolates ticking entity crashes. Requires Configurable. |
+| Configurable | `configurable-3.5.3+1.21.1-neoforge.jar` | both | Required by Neruina. |
 | Clumps | `Clumps-neoforge-1.21.1-19.0.0.1.jar` | both | XP orb merge. |
-| AllTheLeaks | `alltheleaks-1.1.13+1.21.1-neoforge.jar` | both | Known leak patches. `ingredientDedupe` is switched off in `config/alltheleaks.json`: it locks Ingredient ItemStacks and Replication writes `minecraft:damage` onto tool ingredients, which threw 4372 `ATLUnsupportedOperation` exceptions and left 2425 recipes uncalculated. Every other key stays on. |
+| AllTheLeaks | `alltheleaks-1.1.16-1.21.1-neoforge.jar` | both | Known leak patches. `ingredientDedupe` is switched off in `config/alltheleaks.json` due to Replication (`ATLUnsupportedOperation`). |
 | Cupboard | `cupboard-1.21.1-4.2.jar` | both | Required by Connectivity, Fast Async World Save, Chunk Sending, Leaky, Loot Integrations, Login Protection, Clickable Advancements. |
-| BadOptimizations | `BadOptimizations-2.4.1-1.21.1.jar` | client | Client-side lightmap, block-entity renderer, and empty-overlay skip work (`enable_sky_color_caching: false` in `pack/config/badoptimizations.txt` so Epic Fight `FakeLevel` does not NPE). |
-| Dynamic FPS | `dynamic-fps-3.11.4+minecraft-1.21.0-neoforge.jar` | client | Lowers FPS when unfocused. File lists 1.21.1. |
-| Crash Assistant | `CrashAssistant-neoforge-1.20.6-1.21.4-1.11.12.jar` | client | Crash dump helper. Dedicated boot log: client-only, no-op on server. |
-| Entity Culling | `entityculling-neoforge-1.11.2-mc1.21.1.jar` | client | Occlusion culling. Custom tr7zw license; referenced via CurseForge, not bundled. |
-| Sodium Extra | `sodium-extra-neoforge-0.9.4+mc1.21.1.jar` | client | Official Extra for Sodium 0.8.13 (fog, particles, FPS overlay). Not Chloride. |
-| Animal Pens | `animal_pen-neoforge-1.21-2.5.2.jar` | both | 2026-10-25. Penned animals stop ticking while staying interactive, so large farms cost nothing. Required dep Architectury is already in. Penned entities cannot be used as a mob-farm kill loop, and captures skip nothing else — verify in game before relying on it for dragons or bosses. |
-| Flerovium | `flerovium-neoforge-1.21.1-1.2.0-all.jar` | client | Item/entity/particle draw. Not Better Block Entities. |
-| AsyncParticles | `AsyncParticles-21.1.4.5+1.21.1.jar` | client | Particle thread. Not Particle Core. Coexists with AAA Particles (Effekseer). |
-| Particle Rain | `particlerain-4.0.0-beta.11+1.21.1-neoforge.jar` | client | Weather particles. |
-| Subtle Effects | `SubtleEffects-neoforge-1.21.1-1.14.3.jar` | client | Ambient particles and sounds. Fzzy Config. |
-| More Culling | `moreculling-neoforge-1.21.1-1.0.10.jar` | client | Extra block/entity culling next to Entity Culling. Cloth Config required. See [configs.md](configs.md) for Extra leaf overlap. |
+| BadOptimizations | `BadOptimizations-3.0.1-1.20.6-1.21.8.jar` | client | Client-side lightmap, block-entity renderer, and empty-overlay skip work (`enable_sky_color_caching: false` in `pack/config/badoptimizations.txt` so Epic Fight `FakeLevel` does not NPE). |
+| Dynamic FPS | `dynamic-fps-3.11.4+minecraft-1.21.0-neoforge.jar` | client | Lowers FPS when unfocused. |
+| Crash Assistant | `CrashAssistant-neoforge-1.20.6-1.21.4-1.11.12.jar` | client | Crash dump helper (`client`-only). |
+| Entity Culling | `entityculling-neoforge-1.11.3-mc1.21.1.jar` | client | Occlusion culling. |
+| Sodium Extra | `sodium-extra-neoforge-0.9.6-beta.1-mc1.21.1.jar` | client | Official Extra for Sodium `0.8.14-beta.2` (fog, particles, FPS overlay). Not Chloride. |
+| Animal Pens | `animal_pen-neoforge-1.21-2.5.2.jar` | both | Penned animals stop ticking while staying interactive. Required dep Architectury is already in. |
+| Flerovium | `flerovium-neoforge-1.21.1-1.2.1-all.jar` | client | Item/entity/particle draw. Not Better Block Entities. |
+| AsyncParticles | `AsyncParticles-21.1.4.14-1.21.1.jar` | client | Particle thread. Not Particle Core. Coexists with AAA Particles (Effekseer). |
+| Particle Rain | `particlerain-4.0.4-1.21.1-neoforge.jar` | client | Weather particles. |
+| Subtle Effects | `SubtleEffects-neoforge-1.21.1-1.15.1.jar` | client | Ambient particles and sounds. Fzzy Config. |
+| More Culling | `moreculling-neoforge-1.21.1-1.0.11.jar` | client | Extra block/entity culling next to Entity Culling. Cloth Config required. See [configs.md](configs.md) for leaf overlap. |
 | Cloth Config | `cloth-config-15.0.140-neoforge.jar` | both | More Culling (and optional AsyncParticles) GUI. |
 | Fzzy Config | `fzzy_config-0.7.7+1.21+neoforge.jar` | both | Required by Subtle Effects. |
-| Structure Layout Optimizer | `structure_layout_optimizer-neoforge-1.0.12.jar` | both | Jigsaw/NBT structure gen. Resourceful Config required. |
+| Structure Layout Optimizer | `structure_layout_optimizer-neoforge-1.0.13.jar` | both | Jigsaw/NBT structure gen. Resourceful Config required. |
 | Resourceful Config | `resourcefulconfig-neoforge-1.21-3.0.11.jar` | both | SLO dependency. |
 | Ksyxis | `Ksyxis-1.4.6.jar` | both | Unloads unused spawn chunks. |
-| Connectivity | `connectivity-1.21.1-7.7.jar` | both | Network packet/login-timeout fix (replaced Disconnect Packet Fix and Packet Fixer on 2026-10-01). |
-| quick pack | `quick-pack-neoforge-1.5.1+1.21.1.jar` | both | Faster zip datapack/resourcepack parse. Complements ModernFix. |
+| Connectivity | `connectivity-1.21.1-7.7.jar` | both | Network packet/login-timeout fix. |
+| quick pack | `quick-pack-neoforge-1.5.2-1.21.1.jar` | both | Faster zip datapack/resourcepack parse. Complements ModernFix. |
 | CrashExploitFixer | `crashexploitfixer-neoforge-2.0.0+1.21.4.jar` | both | Crash-exploit filter; file tags 1.21.1–1.21.4. |
-| Async Logger | `asynclogger-2.2.2+1.21.1-neoforge.jar` | client | Async log writes. |
-| ResourcePackCached | `rpc-1.2.5+1.20.5-1.21.4-neoforge.jar` | client | Keeps server resource packs across rejoins. |
+| Async Logger | `asynclogger-2.2.3+1.21.1-neoforge.jar` | client | Async log writes. |
+| ResourcePackCached | `rpc-1.3.0+1.21-1.21.11-neoforge.jar` | client | Keeps server resource packs across rejoins. |
 | Create Better FPS | `createbetterfps-1.21.1-1.1.5.jar` | client | Create FPS with shader packs. Compatible with Colorwheel. |
 | Create: Threaded Trains | `createthreadedtrains-neoforge-1.21.1-1.0.0.jar` | both | Train network off the server thread. See [configs.md](configs.md). |
-| FTB Quests Optimizer | `FTBQuestsOptimizer-neoforge-3.2.0-1.21.1.jar` | both | Quest tick cost. Older than Quests 2101.1.36; see [configs.md](configs.md). |
+| FTB Quests Optimizer | `FTBQuestsOptimizer-neoforge-3.2.0-1.21.1.jar` | both | Quest tick cost (`consume.aggregate: false` in `ftbqopt.snbt`). |
 | Bye?Pregen! | `byepregen-1.21.1-1.1.2.5.jar` | both | Chunk-gen MSPT / placement. Replaces Noisium (incompatible). Not operator pregen; use `/neoforge generate` for that. |
 | Cerulean | — | — | **Removed 2026-10-25.** Advancement `InventoryChangeTrigger` optimisation, but its TxniLib dependency JarJar-bundles Forgified Fabric API, and the Fabric data-attachment handshake (`fabric:accepted_attachments_v1`) cannot be encoded on NeoForge — starting or creating a world killed the connection with `EncoderException: Failed to encode packet clientbound/minecraft:custom_payload`. Not worth a Fabric compatibility layer. |
 | TxniLib | — | — | **Removed 2026-10-25** with Cerulean. It was the pack's only source of Forgified Fabric API. |
@@ -65,11 +65,15 @@ Target is whatever Minecraft + NeoForge are in [`pack/pack.toml`](../../pack/pac
 | Fluidium | `fluidium-1.21.1-1.4.0.jar` | both | Distant fluid tick delay. Not a distant-entity freezer. Duplicationless required. |
 | Duplicationless | `duplicationless-1.21.1-1.2.1.jar` | both | Fluidium hard dep. Same author. Do not treat as DoesPotatoTick. |
 | MemGuard | — | — | **Removed 2026-11-14.** Single 50-line `ServerTickEvent` logger with zero memory fixes; superseded by AllTheLeaks's post-GC memory monitor. |
-| Invasive Optimizations | `invasiveopts-1.0.26.jar` | both | Verified 10 active mixins fixing hot-path bugs in AE2 (`AEItemKey` maxDamage cache), Botany Pots (hopper sleep/backoff), Create (`ClipboardBlockItem` fast-fail + fan recipe cache), Oritech (`PoweredFurnace` cache), and Placebo (zero-alloc `DynamicHolder`/`CachedObject`). |
+| Invasive Optimizations | `invasiveopts-1.0.27.jar` | both | Verified active mixins fixing hot-path bugs in AE2, Botany Pots, Create, Oritech, and Placebo. |
 | Leaky | `leaky-1.21-3.8.jar` | both | Item cluster alerts, `/leaky` OP diagnostics, and item-physics throttling; `pack/config/leaky.json` sets auto-delete thresholds to `1000000` so player/Create drops are never deleted. |
 | fix GPU memory leak | `gpumemleakfix-1.21-1.8.jar` | client | `RenderTargetMixin.finalize()` cleans up GC'd OpenGL FBOs/textures that skipped `destroyBuffers()`. |
 | C2ME | `c2me-neoforge-mc1.21.1-0.4.0-alpha.0.124.jar` | both | Threaded chunk gen/IO. Alpha. OpenCL module not shipped. |
-Optimizer configs are now committed under `pack/config/` and pinned to their own mod defaults so a mod update cannot silently change them: `modernfix-mixins.properties`, `fml.toml`, `alltheleaks.json`, `c2me.toml`, `chunksending.json`, `ferritecore-mixin.toml`. One real override: `mixin.perf.dynamic_resources=true`, unverified on a real client. Leaf overlap and Threaded Trains notes: [configs.md](configs.md).
+| Just Enough Threads | `justenoughthreads-0.14.10-1.21.1.jar` | client | Off-thread JEI startup & budgeted ingredient search (`justenoughthreads-client.toml`). |
+| Observable | `observable-5.4.4.jar` | both | In-game TPS/block-entity lag profiler. |
+| spark | `spark-1.10.124-neoforge.jar` | both | CPU, tick, and heap profiler for client and server. |
+| Client Tweaks | `clienttweaks-neoforge-1.21.1-21.1.16.jar` | client | Client-only GUI/input tweaks (`side = "client"` fixed from `"both"`). |
+Optimizer configs are committed under `pack/config/` and pinned to their own mod defaults so a mod update cannot silently change them: `modernfix-mixins.properties`, `fml.toml`, `alltheleaks.json`, `c2me.toml`, `chunksending.json`, `ferritecore-mixin.toml`. `mixin.perf.dynamic_resources=true` is verified active on the Prism client (`logs/debug.log`). Leaf overlap and Threaded Trains notes: [configs.md](configs.md).
 
 **Save path, measured.** `scripts/save_bench.py` times `save-all flush` and shutdown against one pre-generated world, 3 trials per configuration. On 1089 chunks at 8 GiB: no save mods 6609 ms flush / 296 ms P99; C2ME alone 3409 ms / 290 ms P99; Fast Async World Save alone 7646 ms / **90 ms** P99; Smooth Chunk Save alone 7339 ms / 292 ms P99. Every configuration wrote a byte-identical world with zero save errors, so reliability did not separate them. Consequences: **Smooth Chunk Save removed** (slower flush than nothing and no spike benefit). **Fast Async World Save kept** — the only save-path mod that cuts the worst tick spike, and it does so with C2ME off *and* on. **C2ME kept**, but note it is not a save-path mod: it is the whole chunk system (threaded chunkgen, async chunk IO, density-function compiler), and its flush win is a side effect of rewriting chunk IO. Do not re-add Smooth Chunk Save.
 

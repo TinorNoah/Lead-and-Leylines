@@ -33,5 +33,5 @@ if [[ ! -f "$unix_args" ]]; then
   unix_args="$(printf '%s\n' "${matches[@]}" | sort -t. -k1,1n -k2,2n -k3,3n | tail -1)"
 fi
 
-echo "heap ${heap}M (container ${memory}M, ZGC headroom reserved)"
+echo "heap ${heap}M (container ${memory}M, G1GC headroom reserved)"
 exec java -Xms128M -Xmx"${heap}M" @"$jvm_args" @"$unix_args" nogui

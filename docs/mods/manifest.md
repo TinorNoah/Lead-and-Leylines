@@ -2,7 +2,7 @@
 
 Generated from `pack/mods/*.pw.toml`, [`docs/installed/catalog.toml`](../installed/catalog.toml), and local jar metadata (`META-INF/neoforge.mods.toml`) for pack `v0.3.6` (Minecraft `1.21.1`, NeoForge `21.1.267`).
 
-- **Total mod jars in `pack/mods/`:** 644 (`both`: 553, `client`: 91, `server`: 0).
+- **Total mod jars in `pack/mods/`:** 644 (`both`: 552, `client`: 92, `server`: 0).
 - **Interactive browser & full asset catalog** (667 catalogued entries: 644 mods + 16 resource packs + 3 TaCZ packs + 4 Point Blank packs): [`docs/installed/README.md`](../installed/README.md).
 - **Version metadata anomalies flagged below:** 12 (TOML `unknown` or TOML-vs-filename disagreement).
 - **Verification:** run `python3 scripts/mod_inventory.py --check` (and `--write` to regenerate after mod changes).
@@ -159,7 +159,7 @@ Generated from `pack/mods/*.pw.toml`, [`docs/installed/catalog.toml`](../install
 | `chunk-sending-forge-fabric.pw.toml` | `chunksending` | chunksending mod | `4.1` | `chunksending-1.21-4.1.jar` | CurseForge 831663 / 9051336 | `both` | performance | Faster chunk packet delivery. |
 | `clean-swing-through-grass.pw.toml` | `cleanswing` | Clean Swing | `1.10` | `cleanswing-1.10-1.21.jar` | CurseForge 915308 / 8746293 | `both` | gameplay | Attacks pass through grass. |
 | `clickable-advancements.pw.toml` | `clickadv` | Clickable Advancements mod | `3.8` | `clickadv-1.21-3.8.jar` | CurseForge 511733 / 5551404 | `both` | info | Click advancements to focus them. |
-| `client-tweaks.pw.toml` | `clienttweaks` | Client Tweaks | `21.1.16` | `clienttweaks-neoforge-1.21.1-21.1.16.jar` | CurseForge 251407 / 10031337 | `both` | client | Small client annoyance toggles. |
+| `client-tweaks.pw.toml` | `clienttweaks` | Client Tweaks | `21.1.16` | `clienttweaks-neoforge-1.21.1-21.1.16.jar` | CurseForge 251407 / 10031337 | `client` | client | Small client annoyance toggles. |
 | `cloth-config.pw.toml` | `cloth_config` | Cloth Config v15 API | `15.0.140` | `cloth-config-15.0.140-neoforge.jar` | CurseForge 348521 / 5729127 | `both` | libraries | Config screens. |
 | `clumps.pw.toml` | `clumps` | Clumps | `19.0.0.1` | `Clumps-neoforge-1.21.1-19.0.0.1.jar` | CurseForge 256717 / 5623731 | `both` | performance | Merges XP orbs. |
 | `cobweb.pw.toml` | `cobweb` | Cobweb | `1.4.0` | `cobweb-neoforge-1.21-1.4.0.jar` | CurseForge 968456 / 7186943 | `both` | libraries | Crystal Nest API shared by Harvest with Ease, Soul Fire'd, and Prometheus. |

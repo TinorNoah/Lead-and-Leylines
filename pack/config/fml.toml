@@ -30,11 +30,9 @@ defaultConfigPath = "defaultconfigs"
 # editing configs in an instance by hand.
 disableConfigWatcher = false
 
-# NeoForge global version check. Left ON (the loader default). ATM-10 sets this
-# false; that is a UX choice about suppressing the "new NeoForge available"
-# prompt, not a performance setting, so it is not copied here. Flip to false only
-# if the prompt itself becomes a complaint.
-versionCheck = true
+# NeoForge global version check. Turned off to skip 100+ background HTTP
+# mod-update checks and update-nag log noise during launch.
+versionCheck = false
 
 # Startup GL version blacklist for buggy drivers. Empty = no skipping.
 earlyWindowSkipGLVersions = []

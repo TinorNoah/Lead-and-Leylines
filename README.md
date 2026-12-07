@@ -17,7 +17,7 @@ Copied from [`pack/pack.toml`](pack/pack.toml). Change that file when bumping; d
 | Mod loader | NeoForge 21.1.267 |
 | Java | 21 (`pack/user_jvm_args.txt`: `-XX:+UseG1GC`) |
 | Packwiz format | packwiz:1.1.0 |
-| Mods | 644 mods (`both`: 553, `client`: 91) + 16 resource packs, 3 shader packs, 3 TaCZ packs, 4 Point Blank packs across tech, magic, bosses, weapons, worldgen, and optimization (see [docs/mods/manifest.md](docs/mods/manifest.md) and [docs/installed/](docs/installed/README.md)) |
+| Mods | 644 mods (`both`: 552, `client`: 92) + 16 resource packs, 3 shader packs, 3 TaCZ packs, 4 Point Blank packs across tech, magic, bosses, weapons, worldgen, and optimization (see [docs/mods/manifest.md](docs/mods/manifest.md) and [docs/installed/](docs/installed/README.md)) |
 
 A git tag `vX.Y.Z` must match pack version `X.Y.Z`. Tags `v0.0.1`–`v0.0.9` already shipped as 1.20.1 Forge; do not reuse them. The first 1.21.1 NeoForge GitHub/store ship is `v0.1.0`.
 

@@ -20,6 +20,7 @@ Minecraft 1.20.1 Forge history lives on branch `forge-1.20.1` (tag `archive/forg
 
 ### Changed
 
+- Updated **Client Tweaks** packwiz side to `client` and disabled NeoForge startup `versionCheck` background update checks in `fml.toml`.
 - Updated the `16 GB` client memory allocation recommendation in [`README.md`](README.md) to `8 GB` (`8192 MB`).
 - Added `c:tiny_dusts/{material}` unification to **Almost Unified**, unifying `#c:tiny_dusts/steel`.
 

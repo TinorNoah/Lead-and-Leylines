@@ -74,7 +74,7 @@ hash = "241cebd35259b5321701adfaf6d09677d5d1c94587ddb8b5efa225aeef78550e"
 
 [[files]]
 file = "config/fml.toml"
-hash = "113cf4d277aae11c5f138fc4e30a6b6bb00f06b28c6687b4230af117179a6004"
+hash = "e69ad3df1db8556a29bc2deda0277984a4fa1613df527677e334dea65706b54d"
 
 [[files]]
 file = "config/ftbqopt.snbt"
@@ -5277,7 +5277,7 @@ metafile = true
 
 [[files]]
 file = "mods/client-tweaks.pw.toml"
-hash = "f4528b7efbcf73c3ec03732a9839e7d7f73fc43c6260c5bb9f9a747f0d2c6461"
+hash = "fddd5933fc40d25205c25cee8f0cb1553d4be8fe758270de4cc3528d13e790d9"
 metafile = true
 
 [[files]]
