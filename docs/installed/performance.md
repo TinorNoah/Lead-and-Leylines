@@ -27,5 +27,6 @@ Each mod is listed once. Decision notes stay in [`docs/mods/`](../mods/manifest.
 | Fluidium | `fluidium-1.21.1-1.4.0.jar` | both | `core`, `optimizer` | Delays fluid ticks far from players. Claimed chunks stay full speed. |
 | Duplicationless | `duplicationless-1.21.1-1.2.1.jar` | both | `library`, `optimizer` | Library Fluidium needs. Also blocks a few dupe paths. |
 | Observable | `observable-5.4.4.jar` | both | `core`, `optimizer` | In-game lag profiler. |
+| spark | `spark-1.10.124-neoforge.jar` | both | `core`, `optimizer` | CPU, tick, and heap profiler for client and server. |
 | quick pack | `quick-pack-neoforge-1.5.2-1.21.1.jar` | both | `core`, `optimizer` | Speeds up datapack and resourcepack zip loading. |
 | BadOptimizations | `BadOptimizations-3.0.1-1.20.6-1.21.8.jar` | client | `core`, `optimizer` | Client performance tweaks outside rendering (lightmap, sky, telemetry, HUD). |

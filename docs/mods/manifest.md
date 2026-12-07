@@ -2,8 +2,8 @@
 
 Generated from `pack/mods/*.pw.toml`, [`docs/installed/catalog.toml`](../installed/catalog.toml), and local jar metadata (`META-INF/neoforge.mods.toml`) for pack `v0.3.6` (Minecraft `1.21.1`, NeoForge `21.1.267`).
 
-- **Total mod jars in `pack/mods/`:** 643 (`both`: 552, `client`: 91, `server`: 0).
-- **Interactive browser & full asset catalog** (666 catalogued entries: 643 mods + 16 resource packs + 3 TaCZ packs + 4 Point Blank packs): [`docs/installed/README.md`](../installed/README.md).
+- **Total mod jars in `pack/mods/`:** 644 (`both`: 553, `client`: 91, `server`: 0).
+- **Interactive browser & full asset catalog** (667 catalogued entries: 644 mods + 16 resource packs + 3 TaCZ packs + 4 Point Blank packs): [`docs/installed/README.md`](../installed/README.md).
 - **Version metadata anomalies flagged below:** 12 (TOML `unknown` or TOML-vs-filename disagreement).
 - **Verification:** run `python3 scripts/mod_inventory.py --check` (and `--write` to regenerate after mod changes).
 - Decision logs: [rules.md](rules.md), [performance.md](performance.md), [utility.md](utility.md), [storage.md](storage.md), [nether.md](nether.md), [worldgen.md](worldgen.md), [content.md](content.md), [configs.md](configs.md).
@@ -575,6 +575,7 @@ Generated from `pack/mods/*.pw.toml`, [`docs/installed/catalog.toml`](../install
 | `soulplied-energistics.pw.toml` | `soulplied_energistics` | Soulplied Energistics | `1.0.3` | `soulplied_energistics-1.0.3.jar` | CurseForge 1143614 / 8333758 | `both` | applied-energistics | Moves Industrial Foregoing souls through an ME network. |
 | `sound-physics-remastered.pw.toml` | `sound_physics_remastered` | Sound Physics Remastered | `1.21.1-1.5.2` | `sound-physics-remastered-neoforge-1.21.1-1.5.2.jar` | CurseForge 535489 / 9279974 | `client` | client | Reverb and occlusion for sounds. |
 | `sound.pw.toml` | `sounds` | Sounds | `2.4.22+lts` | `sounds-2.4.22+lts+1.21.1-neoforge.jar` | CurseForge 925889 / 7325254 | `client` | client | Extra sound effects. |
+| `spark.pw.toml` | `spark` | spark | `1.10.124` | `spark-1.10.124-neoforge.jar` | CurseForge 361579 / 6225208 | `both` | performance | CPU, tick, and heap profiler for client and server. |
 | `spawn-mod.pw.toml` | `spawn` | Spawn | `4.0.8-1.21.1` | `spawn-4.0.8-1.21.1.jar` | CurseForge 935694 / 8881073 | `both` | mobs | Extra spawn structures and mobs, including the dodo island. |
 | `spectrum.pw.toml` | `spectrum` | Spectrum | `1.13.0-1.21.1-neo` | `spectrum-1.13.0-1.21.1-neo.jar` | CurseForge 556967 / 9914283 | `both` | magic | Progression magic with dimensions, ruins, and the Monstrosity boss. |
 | `spectrumjei.pw.toml` | `spectrumjei` | SpectrumJEI | `21.1.12.1+neoforge` | `SpectrumJEI-21.1.12.1-neoforge.jar` | CurseForge 1258607 / 10067779 | `client` | magic | Spectrum recipes in JEI. |

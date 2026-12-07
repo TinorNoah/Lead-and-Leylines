@@ -1232,6 +1232,7 @@ mods = [
   { file = "fluidium.pw.toml", blurb = "Delays fluid ticks far from players. Claimed chunks stay full speed.", tags = ["core", "optimizer"] },
   { file = "duplicationless.pw.toml", blurb = "Library Fluidium needs. Also blocks a few dupe paths.", tags = ["library", "optimizer"] },
   { file = "observable.pw.toml", blurb = "In-game lag profiler.", tags = ["core", "optimizer"] },
+  { file = "spark.pw.toml", blurb = "CPU, tick, and heap profiler for client and server.", tags = ["core", "optimizer"] },
   { file = "quick-pack.pw.toml", blurb = "Speeds up datapack and resourcepack zip loading.", tags = ["core", "optimizer"] },
   { file = "badoptimizations.pw.toml", blurb = "Client performance tweaks outside rendering (lightmap, sky, telemetry, HUD).", tags = ["core", "optimizer"] },
 ]
