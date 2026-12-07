@@ -13,6 +13,8 @@ Minecraft 1.20.1 Forge history lives on branch `forge-1.20.1` (tag `archive/forg
 
 ### Added
 
+- Added first-launch client rendering and culling defaults under `pack/config/defaultoptions/extra/config/` for **Sodium**, **EntityCulling**, and **MoreCulling** (existing player configs are preserved).
+
 ### Changed
 
 ### Fixed

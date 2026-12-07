@@ -37,6 +37,18 @@ file = "config/chunksending.json"
 hash = "bd6d15b8e778eb337e6dc5680b44c90a8ba473a26011eecf50a88b7b3c2bf9df"
 
 [[files]]
+file = "config/defaultoptions/extra/config/entityculling.json"
+hash = "29823e5ff89b9e2df48deff6bb30aff3f7a782338e382d30ddcfb56692b9e63c"
+
+[[files]]
+file = "config/defaultoptions/extra/config/moreculling.toml"
+hash = "db63bd41fae1b92828f13b34b93215549ca167ccf44a4c09d050fe559fa203a5"
+
+[[files]]
+file = "config/defaultoptions/extra/config/sodium-options.json"
+hash = "7bf4d7931ea1cabea5ed9025c6ec31d41f867c0bbe611aee62d3772dcfdd9194"
+
+[[files]]
 file = "config/defaultoptions/keybindings.txt"
 hash = "16bf36a88a70844baebe0d492fd93c009e0b762abbe1c2721e74585b6cc84827"
 
