@@ -13,6 +13,16 @@ Minecraft 1.20.1 Forge history lives on branch `forge-1.20.1` (tag `archive/forg
 
 ### Added
 
+### Changed
+
+### Fixed
+
+### Removed
+
+## [0.3.7] - 2026-12-08
+
+### Added
+
 - Added first-launch `pack/config/defaultoptions/options.txt` (`renderDistance: 12`, `simulationDistance: 8`, `mipmapLevels: 4`, `maxFps: 120`, VSync on).
 - Added **spark** (`1.10.124`, `both`) for CPU, tick, and heap profiling alongside **Observable**.
 - Added first-launch **JEI** client default (`tooltipSearchMode = REQUIRE_PREFIX`) under `pack/config/defaultoptions/extra/config/jei/client/default/jei-client.ini`.
@@ -23,8 +33,6 @@ Minecraft 1.20.1 Forge history lives on branch `forge-1.20.1` (tag `archive/forg
 - Updated **Client Tweaks** packwiz side to `client` and disabled NeoForge startup `versionCheck` background update checks in `fml.toml`.
 - Updated the `16 GB` client memory allocation recommendation in [`README.md`](README.md) to `8 GB` (`8192 MB`).
 - Added `c:tiny_dusts/{material}` unification to **Almost Unified**, unifying `#c:tiny_dusts/steel`.
-
-### Fixed
 
 ### Removed
 

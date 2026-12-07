@@ -1,6 +1,6 @@
 # Lead and Leylines — mod manifest
 
-Generated from `pack/mods/*.pw.toml`, [`docs/installed/catalog.toml`](../installed/catalog.toml), and local jar metadata (`META-INF/neoforge.mods.toml`) for pack `v0.3.6` (Minecraft `1.21.1`, NeoForge `21.1.267`).
+Generated from `pack/mods/*.pw.toml`, [`docs/installed/catalog.toml`](../installed/catalog.toml), and local jar metadata (`META-INF/neoforge.mods.toml`) for pack `v0.3.7` (Minecraft `1.21.1`, NeoForge `21.1.267`).
 
 - **Total mod jars in `pack/mods/`:** 644 (`both`: 552, `client`: 92, `server`: 0).
 - **Interactive browser & full asset catalog** (667 catalogued entries: 644 mods + 16 resource packs + 3 TaCZ packs + 4 Point Blank packs): [`docs/installed/README.md`](../installed/README.md).
