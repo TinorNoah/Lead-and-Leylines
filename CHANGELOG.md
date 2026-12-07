@@ -13,9 +13,12 @@ Minecraft 1.20.1 Forge history lives on branch `forge-1.20.1` (tag `archive/forg
 
 ### Added
 
+- Added first-launch **JEI** client default (`tooltipSearchMode = REQUIRE_PREFIX`) under `pack/config/defaultoptions/extra/config/jei/client/default/jei-client.ini`.
 - Added first-launch client rendering and culling defaults under `pack/config/defaultoptions/extra/config/` for **Sodium**, **EntityCulling**, and **MoreCulling** (existing player configs are preserved).
 
 ### Changed
+
+- Added `c:tiny_dusts/{material}` unification to **Almost Unified**, unifying `#c:tiny_dusts/steel`.
 
 ### Fixed
 

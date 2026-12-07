@@ -6,7 +6,7 @@ hash = "04c2e7e6e44bbc4494c442d333cbe37adc1bf77124272a0f8fb4536b7464ffd8"
 
 [[files]]
 file = "config/almostunified/unification/materials.json"
-hash = "945be6e044faeb623352b500b353561c3cbef9526e5e3da1df5d71d0cf36e633"
+hash = "fbcb2e831be7e15c4326dfc4a75a221c476a35f3be4f38c8244f54759d170ef8"
 
 [[files]]
 file = "config/apotheosis/apothic_enchanting.cfg"
@@ -39,6 +39,10 @@ hash = "bd6d15b8e778eb337e6dc5680b44c90a8ba473a26011eecf50a88b7b3c2bf9df"
 [[files]]
 file = "config/defaultoptions/extra/config/entityculling.json"
 hash = "29823e5ff89b9e2df48deff6bb30aff3f7a782338e382d30ddcfb56692b9e63c"
+
+[[files]]
+file = "config/defaultoptions/extra/config/jei/client/default/jei-client.ini"
+hash = "c4bb84d15229eb890819822fe5dfb80bc7e700e18672076b323417b3d98dc5ec"
 
 [[files]]
 file = "config/defaultoptions/extra/config/moreculling.toml"
