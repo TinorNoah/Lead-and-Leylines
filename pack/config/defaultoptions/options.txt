@@ -1,0 +1,7 @@
+renderDistance:12
+simulationDistance:8
+mipmapLevels:4
+maxFps:120
+enableVsync:true
+entityDistanceScaling:1.0
+darkMojangStudiosBackground:false

@@ -57,6 +57,10 @@ file = "config/defaultoptions/keybindings.txt"
 hash = "16bf36a88a70844baebe0d492fd93c009e0b762abbe1c2721e74585b6cc84827"
 
 [[files]]
+file = "config/defaultoptions/options.txt"
+hash = "81902c6a39f6c04d6417dbca50c4f936d95dde6f9e8465b0076bcc6afb20f77d"
+
+[[files]]
 file = "config/entity_model_features.json"
 hash = "e8a9765227148e6008255c5be7df4068dcd53f3c0aeeeaa49fcf381f2ef9e6df"
 
