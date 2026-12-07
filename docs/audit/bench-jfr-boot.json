@@ -1,0 +1,117 @@
+{
+  "timestamp_utc": "2026-12-07T19:01:19.196261+00:00",
+  "instance": "Lead and Leylines",
+  "java": {
+    "JavaPath": "/Users/ronitlohan/Library/Application Support/PrismLauncher/java/java-runtime-delta/bin/java",
+    "JavaRealArchitecture": "aarch64",
+    "JavaVendor": "Microsoft",
+    "JavaVersion": "21.0.7",
+    "MaxMemAlloc": "8192",
+    "MinMemAlloc": "4096",
+    "file": "/Users/ronitlohan/Library/Application Support/PrismLauncher/java/java-runtime-delta/bin/java: Mach-O 64-bit executable arm64"
+  },
+  "runs": [
+    {
+      "dynamic_resources": true,
+      "blocks_atlas": "16384x16384x4",
+      "modernfix_game_took_s": 349.029,
+      "modlauncher_to_modernfix_done_s": 347.71,
+      "modlauncher_to_title_s": 330.49,
+      "phases_s": {
+        "modlauncher_init": 13.6,
+        "modify_baking_result_total": 26.64,
+        "modify_baking_reinhardtshbm": 16.45,
+        "blocks_atlas_upload_at": 129.45,
+        "remaining_atlases_end_at": 162.36,
+        "shaders_end_at": 204.74,
+        "render_thread_model_stall": 107.58,
+        "post_model_to_title": 18.17
+      },
+      "blockstate_warning_lines": 2074,
+      "run": 1,
+      "label": "Cold (first session launch)",
+      "wall_launch_to_title_s": 357.13,
+      "memory": {
+        "before": {
+          "swap_used_mb": 2563.6,
+          "free_pct": 57,
+          "compressed_mb": 966.0,
+          "free_mb": 2719.9,
+          "pageouts": 3876276
+        },
+        "peak_during_boot": {
+          "min_free_pct": 5,
+          "max_swap_used_mb": 9398.2,
+          "max_compressed_mb": 6178.8,
+          "delta_pageouts": 5507,
+          "peak_minecraft_rss_mb": 3383.4
+        },
+        "after_exit": {
+          "swap_used_mb": 3263.6,
+          "free_pct": 56,
+          "compressed_mb": 1252.7,
+          "free_mb": 6067.0,
+          "pageouts": 3881880
+        },
+        "java_heap": {
+          "before_gc": {
+            "heap_committed_mb": 8192.0,
+            "heap_used_mb": 5843.1,
+            "metaspace_used_mb": 995.6,
+            "metaspace_committed_mb": 1013.3
+          },
+          "after_full_gc": {
+            "heap_committed_mb": 8192.0,
+            "heap_used_mb": 6206.8,
+            "metaspace_used_mb": 995.7,
+            "metaspace_committed_mb": 1013.3
+          },
+          "gc_run_exit": 0,
+          "rss_after_gc_mb": 1576.7
+        },
+        "rss_breakdown": {
+          "before": {
+            "minecraft_rss_mb": null,
+            "total_other_rss_mb": 6217.1,
+            "top_other_apps_mb": {
+              "equibop": 1202.0,
+              "Antigravity": 838.2,
+              "Zen": 592.6,
+              "Cloudflare WARP": 248.8,
+              "mdworker_shared": 190.4,
+              "opencode": 110.3,
+              "com.apple.geod": 64.4,
+              "WindowServer": 56.7,
+              "searchpartyuseragent": 53.7,
+              "secinitd": 49.4,
+              "Raycast Backend": 48.5,
+              "trustd": 47.2
+            }
+          },
+          "at_title": {
+            "minecraft_rss_mb": 1397.0,
+            "total_other_rss_mb": 2407.6,
+            "top_other_apps_mb": {
+              "equibop": 851.9,
+              "Antigravity": 280.9,
+              "Zen": 191.9,
+              "WindowServer": 40.9,
+              "AppleCentauriAlpha": 36.4,
+              "siriactionsd": 30.0,
+              "java": 29.9,
+              "Python": 27.0,
+              "knowledge-agent": 24.8,
+              "distnoted": 22.5,
+              "Cloudflare WARP": 22.1,
+              "mdworker_shared": 21.7
+            }
+          }
+        }
+      },
+      "jfr_dump": {
+        "exit_code": 0,
+        "output": "65879:\nDumped recording \"boot\", 62.9 MB written to:\n\n/Users/ronitlohan/.gemini/antigravity/brain/5df065c5-e331-44dd-ae2d-774103c869f7/scratch/leylines-boot.jfr"
+      }
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "timestamp_utc": "2026-12-07T17:30:43.368339+00:00",
+  "instance": "Lead and Leylines",
+  "java": {
+    "JavaPath": "/Users/ronitlohan/Library/Application Support/PrismLauncher/java/java-runtime-delta/bin/java",
+    "JavaRealArchitecture": "aarch64",
+    "JavaVendor": "Microsoft",
+    "JavaVersion": "21.0.7",
+    "file": "/Users/ronitlohan/Library/Application Support/PrismLauncher/java/java-runtime-delta/bin/java: Mach-O 64-bit executable arm64"
+  },
+  "runs": [
+    {
+      "dynamic_resources": true,
+      "blocks_atlas": "16384x16384x4",
+      "modernfix_game_took_s": 408.338,
+      "modlauncher_to_modernfix_done_s": 402.28,
+      "modlauncher_to_title_s": 393.38,
+      "phases_s": {
+        "modlauncher_init": 13.0,
+        "modify_baking_result_total": 33.16,
+        "modify_baking_reinhardtshbm": 20.93,
+        "blocks_atlas_upload_at": 160.75,
+        "remaining_atlases_end_at": 205.03,
+        "shaders_end_at": 227.65,
+        "render_thread_model_stall": 139.41,
+        "post_model_to_title": 26.32
+      },
+      "blockstate_warning_lines": 2074,
+      "run": 1,
+      "label": "Cold (first session launch)",
+      "wall_launch_to_title_s": 423.2,
+      "memory": {
+        "before": {
+          "swap_used_mb": 3001.8,
+          "free_pct": 58,
+          "compressed_mb": 1679.5,
+          "free_mb": 5270.8,
+          "pageouts": 3820258
+        },
+        "peak_during_boot": {
+          "min_free_pct": 6,
+          "max_swap_used_mb": 10312.8,
+          "max_compressed_mb": 6416.0,
+          "delta_pageouts": 5142
+        },
+        "after_exit": {
+          "swap_used_mb": 4315.1,
+          "free_pct": 56,
+          "compressed_mb": 1406.0,
+          "free_mb": 6082.9,
+          "pageouts": 3825401
+        }
+      }
+    }
+  ]
+}

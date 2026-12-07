@@ -4,14 +4,15 @@ The single list of open work. Details live in the linked docs — this file is t
 
 ## Needs your input (blocking)
 
-- [ ] **Balance-tuning values + placement** — 7 mods from the phase 3 follow-up (Oritech energy ~2–4×, MI FE:EU 10→16, RS energy 1000→50000, Create Enchantment Industry 30→50/60→100, Apotheosis `miners_fervor` 5→1, Just Dire Things time-wand 100→750 RF, Curios offset skipped). Oritech and MI interact through FE, so decide those two together. Placement is part of the same decision: server-balance items belong in `defaultconfigs/`, which does not exist yet.
+- [ ] **Balance-tuning values + placement** — 6 mods from the phase 3 follow-up (Oritech energy ~2–4×, MI FE:EU 10→16, Create Enchantment Industry 30→50/60→100, Apotheosis `miners_fervor` 5→1, Just Dire Things time-wand 100→750 RF, Curios offset skipped). Oritech and MI interact through FE, so decide those two together. Placement is part of the same decision: server-balance items belong in `defaultconfigs/`, which does not exist yet.
 - [ ] **R2: want server-operator policy in the pack at all?** (Ultimine permissions, spawn rules, machine tick speeds.) If no, document *why* there is no `defaultconfigs/` so the absence reads as a decision. Overlaps the placement question above — answer once.
 - [ ] **R1: permission for a scratch packwiz test** — does `side` work on non-mod index entries? Decides whether the 5 client-only configs in the server zip get a manifest fix or a `pack_artifacts.py` filter.
 
-## Audits remaining
+## Audits & Optimization Roadmap
 
-- [ ] **Phase 4** (startup, load time, memory)
-- [ ] **Phase 5** (maintenance)
+- [x] **Full `v0.3.6` pack audit, multi-pack research, and prioritized optimization plan** — see [`docs/audit/audit.md`](audit/audit.md), [`docs/audit/research.md`](audit/research.md), and [`docs/audit/plan.md`](audit/plan.md).
+- [ ] **Client baseline measurement (3 cold/warm runs + 12+ JEI-family mods + Spark heap)** — protocol and template in [`docs/audit/plan.md`](audit/plan.md).
+- [ ] **Approve & execute prioritized optimization batches** — waiting on user approval of [`docs/audit/plan.md`](audit/plan.md).
 
 ## Parked (deferred, not blocking any release)
 

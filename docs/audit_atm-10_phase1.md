@@ -1,3 +1,5 @@
+> **Historical snapshot (`v0.1.24`, superseded):** This audit predates `v0.3.6` and is preserved for historical context only. For the current ground-truth audit, multi-pack research, and optimization roadmap, see [`docs/audit/`](audit/audit.md).
+
 # Audit: Lead and Leylines vs ATM-10 — Phase 1 (performance and optimization)
 
 - **Reference:** `AllTheMods/ATM-10`, shallow clone at `../_reference_pack`
