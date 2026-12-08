@@ -1,0 +1,314 @@
+{
+  "timestamp_utc": "2026-12-08T01:22:49.708429+00:00",
+  "instance": "Lead and Leylines",
+  "java": {
+    "JavaPath": "/Users/ronitlohan/Library/Application Support/PrismLauncher/java/java-runtime-delta/bin/java",
+    "JavaRealArchitecture": "aarch64",
+    "JavaVendor": "Microsoft",
+    "JavaVersion": "21.0.7",
+    "MaxMemAlloc": "8192",
+    "MinMemAlloc": "4096",
+    "file": "/Users/ronitlohan/Library/Application Support/PrismLauncher/java/java-runtime-delta/bin/java: Mach-O 64-bit executable arm64"
+  },
+  "runs": [
+    {
+      "dynamic_resources": true,
+      "blocks_atlas": "16384x16384x4",
+      "modernfix_game_took_s": 250.905,
+      "modlauncher_to_modernfix_done_s": 249.71,
+      "modlauncher_to_title_s": 244.55,
+      "phases_s": {
+        "modlauncher_init": 11.22,
+        "modify_baking_result_total": 19.31,
+        "modify_baking_reinhardtshbm": 12.77,
+        "blocks_atlas_upload_at": 103.64,
+        "remaining_atlases_end_at": 127.3,
+        "shaders_end_at": 155.03,
+        "render_thread_model_stall": 77.83,
+        "post_model_to_title": 11.69
+      },
+      "blockstate_warning_lines": 2074,
+      "run": 1,
+      "label": "Cold (first session launch)",
+      "wall_launch_to_title_s": 260.52,
+      "memory": {
+        "before": {
+          "swap_used_mb": 1841.1,
+          "free_pct": 58,
+          "compressed_mb": 1282.0,
+          "free_mb": 947.5,
+          "pageouts": 3885034
+        },
+        "peak_during_boot": {
+          "min_free_pct": 6,
+          "max_swap_used_mb": 9214.8,
+          "max_compressed_mb": 6193.5,
+          "delta_pageouts": 2115,
+          "peak_minecraft_rss_mb": 4298.6
+        },
+        "after_exit": {
+          "swap_used_mb": 4329.3,
+          "free_pct": 58,
+          "compressed_mb": 766.7,
+          "free_mb": 6761.3,
+          "pageouts": 3887161
+        },
+        "java_heap": {
+          "before_gc": {
+            "heap_committed_mb": 8192.0,
+            "heap_used_mb": 7749.1,
+            "metaspace_used_mb": 995.3,
+            "metaspace_committed_mb": 1012.4
+          },
+          "after_full_gc": {
+            "heap_committed_mb": 8192.0,
+            "heap_used_mb": 6526.7,
+            "metaspace_used_mb": 995.6,
+            "metaspace_committed_mb": 1012.6
+          },
+          "gc_run_exit": 0,
+          "rss_after_gc_mb": 2219.3
+        },
+        "rss_breakdown": {
+          "before": {
+            "minecraft_rss_mb": null,
+            "total_other_rss_mb": 9582.1,
+            "top_other_apps_mb": {
+              "Brave Browser": 2867.1,
+              "Antigravity": 1040.9,
+              "opencode": 169.7,
+              "Cloudflare WARP": 152.0,
+              "nsattributedstringagent": 119.6,
+              "com.apple.WebKit.WebContent": 103.2,
+              "Software Update": 100.7,
+              "Dock": 95.2,
+              "Raycast Backend": 91.3,
+              "WindowServer": 79.9,
+              "cursor-agent": 73.4,
+              "mds_stores": 63.8
+            }
+          },
+          "at_title": {
+            "minecraft_rss_mb": 2595.5,
+            "total_other_rss_mb": 1469.6,
+            "top_other_apps_mb": {
+              "Brave Browser": 349.1,
+              "Antigravity": 157.1,
+              "Python": 39.5,
+              "WindowServer": 34.6,
+              "AppleCentauriAlpha": 34.5,
+              "Weather": 34.2,
+              "java": 30.2,
+              "Cloudflare WARP": 19.9,
+              "mdworker_shared": 19.5,
+              "opencode": 18.2,
+              "cursor-agent": 17.4,
+              "netbird": 15.9
+            }
+          }
+        },
+        "class_histogram": {
+          "exit_code": 0,
+          "path": "/Users/ronitlohan/.gemini/antigravity/brain/5df065c5-e331-44dd-ae2d-774103c869f7/scratch/class-histogram-with-mc.txt",
+          "lines": 188848
+        }
+      }
+    },
+    {
+      "dynamic_resources": true,
+      "blocks_atlas": "16384x16384x4",
+      "modernfix_game_took_s": 237.66,
+      "modlauncher_to_modernfix_done_s": 236.71,
+      "modlauncher_to_title_s": 232.54,
+      "phases_s": {
+        "modlauncher_init": 11.29,
+        "modify_baking_result_total": 19.24,
+        "modify_baking_reinhardtshbm": 12.64,
+        "blocks_atlas_upload_at": 95.76,
+        "remaining_atlases_end_at": 120.69,
+        "shaders_end_at": 132.18,
+        "render_thread_model_stall": 89.0,
+        "post_model_to_title": 11.36
+      },
+      "blockstate_warning_lines": 2074,
+      "run": 2,
+      "label": "Warm #1",
+      "wall_launch_to_title_s": 248.08,
+      "memory": {
+        "before": {
+          "swap_used_mb": 4169.3,
+          "free_pct": 61,
+          "compressed_mb": 686.1,
+          "free_mb": 6133.6,
+          "pageouts": 3887161
+        },
+        "peak_during_boot": {
+          "min_free_pct": 7,
+          "max_swap_used_mb": 8490.9,
+          "max_compressed_mb": 5571.1,
+          "delta_pageouts": 1347,
+          "peak_minecraft_rss_mb": 5085.9
+        },
+        "after_exit": {
+          "swap_used_mb": 3974.0,
+          "free_pct": 57,
+          "compressed_mb": 851.0,
+          "free_mb": 6716.6,
+          "pageouts": 3888572
+        },
+        "java_heap": {
+          "before_gc": {
+            "heap_committed_mb": 8192.0,
+            "heap_used_mb": 7250.8,
+            "metaspace_used_mb": 995.7,
+            "metaspace_committed_mb": 1012.8
+          },
+          "after_full_gc": {
+            "heap_committed_mb": 8192.0,
+            "heap_used_mb": 6534.0,
+            "metaspace_used_mb": 995.8,
+            "metaspace_committed_mb": 1012.9
+          },
+          "gc_run_exit": 0,
+          "rss_after_gc_mb": 2257.4
+        },
+        "rss_breakdown": {
+          "before": {
+            "minecraft_rss_mb": null,
+            "total_other_rss_mb": 3309.8,
+            "top_other_apps_mb": {
+              "Brave Browser": 604.1,
+              "Antigravity": 568.7,
+              "opencode": 82.0,
+              "Python": 61.5,
+              "WindowServer": 54.2,
+              "duetexpertd": 50.3,
+              "mdworker_shared": 44.7,
+              "Raycast": 44.0,
+              "com.apple.SafariPlatformSupport.Helper": 40.8,
+              "ControlCenter": 40.1,
+              "netbird": 39.5,
+              "cursor-agent": 37.6
+            }
+          },
+          "at_title": {
+            "minecraft_rss_mb": 1910.4,
+            "total_other_rss_mb": 1761.6,
+            "top_other_apps_mb": {
+              "Brave Browser": 340.8,
+              "Antigravity": 279.4,
+              "Python": 56.0,
+              "com.apple.geod": 43.2,
+              "WindowServer": 40.0,
+              "AppleCentauriAlpha": 36.8,
+              "opencode": 33.9,
+              "java": 31.8,
+              "Cloudflare WARP": 25.5,
+              "secinitd": 21.0,
+              "NotificationCenter": 21.0,
+              "Weather": 19.6
+            }
+          }
+        }
+      }
+    },
+    {
+      "dynamic_resources": true,
+      "blocks_atlas": "16384x16384x4",
+      "modernfix_game_took_s": 250.065,
+      "modlauncher_to_modernfix_done_s": 249.15,
+      "modlauncher_to_title_s": 244.16,
+      "phases_s": {
+        "modlauncher_init": 12.44,
+        "modify_baking_result_total": 20.56,
+        "modify_baking_reinhardtshbm": 13.02,
+        "blocks_atlas_upload_at": 103.49,
+        "remaining_atlases_end_at": 128.98,
+        "shaders_end_at": 148.9,
+        "render_thread_model_stall": 80.45,
+        "post_model_to_title": 14.81
+      },
+      "blockstate_warning_lines": 2074,
+      "run": 3,
+      "label": "Warm #2",
+      "wall_launch_to_title_s": 259.31,
+      "memory": {
+        "before": {
+          "swap_used_mb": 3918.0,
+          "free_pct": 60,
+          "compressed_mb": 662.2,
+          "free_mb": 6582.7,
+          "pageouts": 3888572
+        },
+        "peak_during_boot": {
+          "min_free_pct": 6,
+          "max_swap_used_mb": 8745.9,
+          "max_compressed_mb": 6017.0,
+          "delta_pageouts": 1938,
+          "peak_minecraft_rss_mb": 5063.9
+        },
+        "after_exit": {
+          "swap_used_mb": 3365.1,
+          "free_pct": 58,
+          "compressed_mb": 827.5,
+          "free_mb": 6869.9,
+          "pageouts": 3890517
+        },
+        "java_heap": {
+          "before_gc": {
+            "heap_committed_mb": 8192.0,
+            "heap_used_mb": 7214.1,
+            "metaspace_used_mb": 995.5,
+            "metaspace_committed_mb": 1012.6
+          },
+          "after_full_gc": {
+            "heap_committed_mb": 8192.0,
+            "heap_used_mb": 6558.8,
+            "metaspace_used_mb": 995.6,
+            "metaspace_committed_mb": 1012.6
+          },
+          "gc_run_exit": 0,
+          "rss_after_gc_mb": 1921.7
+        },
+        "rss_breakdown": {
+          "before": {
+            "minecraft_rss_mb": null,
+            "total_other_rss_mb": 3118.9,
+            "top_other_apps_mb": {
+              "Brave Browser": 556.2,
+              "Antigravity": 532.3,
+              "Cloudflare WARP": 249.1,
+              "opencode": 102.0,
+              "WindowServer": 51.5,
+              "mdworker_shared": 48.2,
+              "com.apple.SafariPlatformSupport.Helper": 47.3,
+              "Raycast": 43.0,
+              "com.apple.geod": 43.0,
+              "ControlCenter": 39.5,
+              "AppleCentauriAlpha": 38.4,
+              "cursor-agent": 37.6
+            }
+          },
+          "at_title": {
+            "minecraft_rss_mb": 1820.7,
+            "total_other_rss_mb": 2191.9,
+            "top_other_apps_mb": {
+              "Brave Browser": 343.4,
+              "Antigravity": 215.9,
+              "opencode": 78.5,
+              "Python": 55.8,
+              "com.apple.geod": 43.3,
+              "WindowServer": 40.0,
+              "CoreLocationAgent": 38.1,
+              "AppleCentauriAlpha": 35.5,
+              "siriactionsd": 32.3,
+              "java": 31.8,
+              "duetexpertd": 31.2,
+              "cursor-agent": 28.8
+            }
+          }
+        }
+      }
+    }
+  ]
+}

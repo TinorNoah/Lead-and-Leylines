@@ -416,6 +416,7 @@ def run_single_boot(
     java_path: Path | None = None,
     gc_log_path: Path | None = None,
     jfr_dump_path: Path | None = None,
+    class_histogram_path: Path | None = None,
 ) -> dict[str, Any]:
     log_path = instance_dir / ".minecraft" / "logs" / "latest.log"
     prev_mtime_ns = log_path.stat().st_mtime_ns if log_path.exists() else 0
@@ -430,6 +431,7 @@ def run_single_boot(
     java_heap_info: dict[str, Any] | None = None
     rss_at_title: dict[str, Any] | None = None
     jfr_dump_result: dict[str, Any] | None = None
+    class_histogram_result: dict[str, Any] | None = None
 
     label = "Cold (first session launch)" if run_idx == 1 else f"Warm #{run_idx - 1}"
     print(f"[Run {run_idx}] Launching {instance!r} ({label})...", flush=True)
@@ -505,6 +507,26 @@ def run_single_boot(
                         if sample_memory:
                             mc_pid = find_minecraft_pid(instance_dir)
                             java_heap_info = capture_jcmd_heap(java_path, mc_pid)
+                        if class_histogram_path and run_idx == 1:
+                            mc_pid = find_minecraft_pid(instance_dir)
+                            if java_path and mc_pid and (java_path.parent / "jcmd").is_file():
+                                r_hist = subprocess.run(
+                                    [str(java_path.parent / "jcmd"), str(mc_pid), "GC.class_histogram"],
+                                    capture_output=True,
+                                    text=True,
+                                    timeout=30,
+                                    check=False,
+                                )
+                                class_histogram_path.parent.mkdir(parents=True, exist_ok=True)
+                                if r_hist.returncode == 0:
+                                    class_histogram_path.write_text(r_hist.stdout, encoding="utf-8")
+                                class_histogram_result = {
+                                    "exit_code": r_hist.returncode,
+                                    "path": str(class_histogram_path),
+                                    "lines": len(r_hist.stdout.splitlines()),
+                                }
+                            else:
+                                class_histogram_result = {"exit_code": -1, "path": str(class_histogram_path), "lines": 0}
                         print(
                             f"[Run {run_idx}] Ready at title in {wall_s}s "
                             f"(ModernFix={parsed['modernfix_game_took_s']}s, "
@@ -565,7 +587,10 @@ def run_single_boot(
                 "before": rss_before,
                 "at_title": rss_at_title,
             },
+            **({"class_histogram": class_histogram_result} if class_histogram_result is not None else {}),
         }
+    elif class_histogram_result is not None:
+        parsed["class_histogram"] = class_histogram_result
     if gc_log_path:
         parsed["gc_summary"] = parse_gc_log(gc_log_path, parsed.get("modlauncher_to_title_s"))
     if jfr_dump_result is not None:
@@ -584,6 +609,7 @@ def main() -> None:
     parser.add_argument("--sample-memory", action="store_true", help="Sample macOS swap/memory_pressure/vm_stat/RSS/jcmd heap during each run")
     parser.add_argument("--gc-log", type=Path, default=None, help="Parse a G1GC -Xlog:gc* file written by this run")
     parser.add_argument("--jfr-dump", type=Path, default=None, help="Dump an active JFR recording named 'boot' via jcmd at title screen")
+    parser.add_argument("--class-histogram", type=Path, default=None, help="Capture jcmd GC.class_histogram on Run 1 after GC.run")
     parser.add_argument("--parse-log", type=Path, default=None, help="Parse an existing latest.log without launching")
     parser.add_argument("--run-index", type=int, default=0, help="Run slice index when using --parse-log")
     parser.add_argument("--out", type=Path, default=None)
@@ -631,6 +657,7 @@ def main() -> None:
                     java_path=java_path,
                     gc_log_path=args.gc_log,
                     jfr_dump_path=args.jfr_dump,
+                    class_histogram_path=args.class_histogram,
                 )
             )
             if i < args.runs:

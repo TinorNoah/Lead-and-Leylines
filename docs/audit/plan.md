@@ -186,13 +186,20 @@ Measured across all `643` jars (`assets/*/textures/{block,item}/*.png`, `mipmap=
 | **Option A2: Remove/replace `celestech` + downscale open `>=512px` → `256px`** | **`77.1M px`** | **`16384 × 8192`** | **`57.5%`** | **Yes (-50% max height / VRAM, safest headroom)** | Clean (open-licensed only; GPLv3/LGPL segregated) |
 | Downscale ALL `>=256px` → `128px` *(for reference)* | `54.5M px` | `16384 × 8192` | `40.6%` | Yes | **Blocked** (modifies ARR textures without permission) |
 
-#### 3.1b Apple Silicon Unified Memory Cost (`celestech` / `QW-1` Decision Aid)
+#### 3.1b Apple Silicon Unified Memory Cost & Iris PBR Verification (`celestech` / `QW-1` Decision Aid)
 On Apple Silicon, OpenGL/Metal texture allocations live in the same `16 GiB` unified physical memory pool as the OS, JVM heap, and Metaspace. With `RGBA8` (`4 Bpp`) and `mipmapLevels = 4` (5 mip levels: $1 + \frac{1}{4} + \frac{1}{16} + \frac{1}{64} + \frac{1}{256} = \frac{341}{256} \approx 1.3320\times$ base area):
 
-| Atlas Configuration | Level-0 Size | Full Mip Chain (`5` levels) | Upload Staging Peak (`~2×`) | With Iris PBR Shaders ON (`3` atlases: diffuse + `_n` + `_s`) |
+- **Iris PBR bytecode & archive check (`iris-neoforge-1.8.14-beta.1+mc1.21.1.jar`):**
+  - `net.irisshaders.iris.pbr.loader.AtlasPBRLoader.load(...)` keeps `normalAtlas` and `specularAtlas` as `null` and **skips `tryUpload()` completely** when zero sprites match (`_n.png` / `_s.png` matching a stitched base `.png`).
+  - Scanning all `644` mod jars, `resourcepacks/`, and `global_packs/required_resources/` found `_n`/`_s` files in `10` archives (`9` mod jars + `1` optional resource pack `Mob Grinding Utils Vanillafied.zip`):
+    - **`_n.png` (`NORMAL`) matched in `blocks.png-atlas`:** **`0`** (`tacz` 24 & `EliteX` 1 live under `custom/` gunpacks; `mob_grinding_utils`, `Vanillafied`, and `supplementaries` have no matching base `.png`) → **`normalAtlas` is skipped (`0 MiB`)!**
+    - **`_s.png` (`SPECULAR`) matched in `blocks.png-atlas`:** **`220` sprites across `4` mod jars** (`BetterEnd` `216`, `ars_elemental` `2`, `Voltex` `1`, `reinhardtshbm` `1`); **`0` from optional resource packs**.
+    - Therefore **Iris PBR shaders ON allocates `2` full-size atlases (diffuse + `_s`)**, and dropping optional resource packs saves **`0 MiB`**.
+
+| Atlas Configuration | Level-0 Size | Shaders OFF (`1` atlas w/ mips) | Upload Staging Peak (`~2×`) | Iris PBR Shaders ON (`2` atlases: diffuse + `_s`; `_n` skipped) |
 |---|---:|---:|---:|---|
-| **`16384 × 16384`** *(current `v0.3.6`)* | `1,024.0 MiB` (`1.00 GiB`) | **`1,364.0 MiB` (`1.33 GiB`)** | **`~2.66 GiB`** | **`4,092.0 MiB` (`4.00 GiB`)** continuous (`AtlasPBRLoader` + `PBRAtlasTexture.upload` allocates full-size `_n` & `_s` atlases; triggered by `28` `_n.png` + `263` `_s.png` sprites across `10` installed archives) |
-| **`16384 × 8192`** *(`QW-1` Option A1/A2)* | `512.0 MiB` (`0.50 GiB`) | **`682.0 MiB` (`0.67 GiB`)** | **`~1.33 GiB`** | **`2,046.0 MiB` (`2.00 GiB`)** continuous (**saves `2,046.0 MiB` / `2.00 GiB`**, or **`682.0 MiB`** with shaders OFF) |
+| **`16384 × 16384`** *(current)* | `1,024.0 MiB` (`1.00 GiB`) | **`1,364.0 MiB` (`1.33 GiB`)** | **`~2.66 GiB`** | **`2,728.0 MiB` (`2.66 GiB`)** continuous (`4.00 GiB` if any mod/pack ever adds a matched `_n.png`) |
+| **`16384 × 8192`** *(`QW-1` Option A1/A2)* | `512.0 MiB` (`0.50 GiB`) | **`682.0 MiB` (`0.67 GiB`)** | **`~1.33 GiB`** | **`1,364.0 MiB` (`1.33 GiB`)** continuous (**saves `0.67 GiB` OFF / `1.33 GiB` ON**) |
 
 ### 3.2 Medium Items
 
@@ -275,7 +282,44 @@ Testing `moreculling-neoforge-1.21.1-1.0.11.jar` temporarily moved out of Prism 
 | **`7168 MiB`** ([`bench-mem-7168.json`](bench-mem-7168.json)) | Pass (`315.16 s`, `ML→Title` `308.30 s`) | **`6,223.7 MiB`** (**`944 MiB` headroom**) | `993.6 MiB` | **`2`** (`6.94 s`, `5.33 s`) *(+1 `jcmd`)* | `36.94 s` (`11.98%`) | `3,969.7 MiB` | `8,299.0 MiB` (`7%`, `2,247`) | Unsafe headroom (`< 1,000 MiB` left before world join/JEI/meshing) |
 | **`6144 MiB`** (`gc-6144.log`) | **Timeout at `600 s`** | Thrashing around `5,739 MiB` old+humongous | `983.7 MiB` | **`89`** (`49.52 s` max pause) | **`385.64 s` (`64.27%`)** | `5,393.7 MiB` | `8,865.4 MiB` (`6%`) | Unbootable — live retained set exceeds usable `6 GiB` young+old heap |
 
-### 5.5 JFR Reload-Listener Profile Summary (`8192 MiB`)
-See [`docs/audit/jfr-reload-profile.md`](jfr-reload-profile.md) (`--stack-depth 64`, `5,716` `main`-thread samples across the `125.75 s` post-shader window):
-- **`moreculling:initShapeCache`** drives **`89.4%`** (`5,110` samples, `~112.4 s` swap-throttled) calling through `ModernFix` (`~47.7 s`), `Lithium` (`~22.9 s`), `FerriteCore` (`~16.9 s`), `Elysium API` (`~8.0 s`), `Athena` (`~4.0 s`), `Ponder` (`~2.1 s`), `Singulo` (`~2.1 s`), `Fusion` (`~1.6 s`), and `GrimStorage` (`~1.1 s`), followed by **`punchy`** (`4.2%`, `~5.3 s`), **`tacz`** (`1.3%`, `~1.6 s`), **`modernfix` standalone** (`1.0%`, `~1.3 s`), **`celestech`** (`0.8%`, `~1.0 s`), and **`resourcefullib`** (`0.8%`, `~1.0 s`).
-- Reconciles `MED-0`: the earlier `-6.43 s` post-shader A/B delta was confounded by `10.8–11.5 GiB` macOS swap after the `T+183 s` atlas upload cliff; re-test cleanly once desktop apps are closed.
+### 5.5 Clean `8192 MiB` 3-Run Baseline, Heap Histogram & Resolved `MoreCulling` JFR A/B (`v0.3.7`)
+- **Clean 3-Run `8192 MiB` Baseline ([`client-boot-baseline-clean.json`](client-boot-baseline-clean.json)):** `Zen` and `Equibop` closed (`Brave` `2.87 GiB` before Run 1 / `0.56–0.60 GiB` before Runs 2–3; `Antigravity` `0.53–1.04 GiB`):
+  - **Run 1:** `ModernFix` **`250.91 s`** (`ML→Title` `244.55 s`, wall `260.52 s`, post-shader `89.52 s`, live heap **`6,526.7 MiB`**, Metaspace `995.6 MiB`, max swap **`9,214.8 MiB`**, `min_free_pct` `6%`, peak MC RSS `4,298.6 MiB`).
+  - **Run 2:** `ModernFix` **`237.66 s`** (`ML→Title` `232.54 s`, wall `248.08 s`, post-shader `100.36 s`, live heap **`6,534.0 MiB`**, Metaspace `995.8 MiB`, max swap **`8,490.9 MiB`**, `min_free_pct` `7%`, peak MC RSS `5,085.9 MiB`).
+  - **Run 3:** `ModernFix` **`250.07 s`** (`ML→Title` `244.16 s`, wall `259.31 s`, post-shader `95.26 s`, live heap **`6,558.8 MiB`**, Metaspace `995.6 MiB`, max swap **`8,745.9 MiB`**, `min_free_pct` `6%`, peak MC RSS `5,063.9 MiB`).
+  - **Mean / Median:** **`246.21 s` / `250.07 s`** `ModernFix` (`240.42 s` / `244.16 s` `ML→Title`, **`95.05 s`** post-shader, **`6,539.8 MiB`** live heap after `GC.run`). *(Note: swap still hits `8.49–9.21 GiB` at `T+152 s` because `Brave` + `Antigravity` + JVM + atlas exceed `16 GiB` physical RAM.)*
+- **Title-Screen Live Heap Histogram ([`heap-histogram.md`](heap-histogram.md)):**
+  - `5,859.1 MiB` shallow objects (`6,526.7 MiB` live heap) driven by `byte[]` (`889.9 MiB`), `int[]` (`821.0 MiB` — mostly `BakedQuad` vertex data), `BakedQuad` (`7.30M` = `334.2 MiB`), `GeckoLib` (`267.4 MiB` + vectors/floats) + `AzureLib` (`257.6 MiB` + vectors/floats), `BlockState` (`1.23M` = `169.5 MiB`), `SubShape`/`SliceShape`/`VoxelShape[]`/`BlockStateBase$Cache` (`160.8 MiB`). Recipes = `0.28 MiB` at the title screen.
+- **Resolved `MoreCulling` Contradiction ([`jfr-reload-profile.md`](jfr-reload-profile.md), [`bench-jfr-no-moreculling.json`](bench-jfr-no-moreculling.json)):**
+  - Clean JFR boot **without** `MoreCulling`: `ModernFix` **`221.46 s`** (`-24.75 s`), `shaders_end → title` **`66.52 s`** (`-28.53 s`), live heap **`5,801.6 MiB`** (**`-738.2 MiB`** / `-2.47M` `BakedQuad`s / `-2.21M` `SubShape`+`SliceShape` / `-1.24M` `VoxelShape[]`s).
+  - The remaining `66.52 s` shifted into **`punchy`** (`28.6 s`), **`tacz`** (`8.8 s`), **`sophisticatedbackpacks`** (`4.3 s`), and **`jupiter`** (`3.6 s`) via **`elysium_api` `UnionFileSystem` / `ConditionalAssetsHelper`** (`20.9%` deepest) right inside the `T+152–183 s` `8.44 GiB` swap cliff. Therefore a `MoreCulling` lazy-init Mixin is primarily a **`-0.72 GiB` heap win + `~25–29 s` boot win**, not a `-90 s` silver bullet.
+
+---
+
+## 6. One-Page 16 GB Mac Memory Budget & Ranked Options (`v0.3.7`)
+
+### 6.1 Component Memory Budget on a `16.0 GiB` Apple Silicon Mac (`15.2–16.0 GiB` physical unified RAM)
+
+| Component | Shaders OFF (`8192 MiB` Heap) | Iris Shaders ON (`_s` PBR Active) | Notes & Source |
+|---|---:|---:|---|
+| **Java Heap (committed / live at title)** | `8.00 GiB` (`6.39 GiB` live + `1.61 GiB` headroom) | `8.00 GiB` | Title-screen `jcmd GC.run` (`6,539.8 MiB` mean); world join needs the `~1.6 GiB` headroom |
+| **JVM Metaspace (`644` mods, `188k` classes)** | `0.99 GiB` | `0.99 GiB` | Measured `995.6–1,012.9 MiB` committed |
+| **JVM Native / CodeCache / Direct / LWJGL** | `~0.60–0.90 GiB` | `~0.80–1.10 GiB` | Thread stacks, Zlib/Deflater, OpenAL, GLFW/Metal |
+| **`blocks.png-atlas` (`16384×16384`, 5 mips)** | **`1.33 GiB`** *(upload peak `~2.66 GiB`)* | **`2.66 GiB`** *(2 atlases: diffuse + `_s`)* | `AtlasPBRLoader` skips `normalAtlas` (`0` matched `_n`); `220` `_s` in 4 mod jars |
+| **16 remaining texture atlases (`particles`, `gui`, etc.)** | `~0.40 GiB` | `~0.40 GiB` | `particles 8192×4096`, `armor_trims 4096×4096`, `gui 4096×2048`, entities |
+| **macOS Kernel / `WindowServer` / Spotlight / OS** | `~2.20–2.80 GiB` | `~2.20–2.80 GiB` | Minimum non-compressible OS working set (`WindowServer`, daemons) |
+| **Subtotal (Game + OS alone, browsers closed)** | **`~13.5–14.4 GiB`** *(Fits, tight during `~2.66 GiB` upload peak)* | **`~15.1–15.9 GiB`** *(Spills at atlas peak & world join)* | Fits on `16 GiB` **only** with browsers/Discord closed (shaders OFF) |
+| **Open user apps (measured: `Brave` `2.86` + `Antigravity` `0.98`)** | `+3.84 GiB` → **`~17.4–18.3 GiB`** | **`~18.9–19.8 GiB`** | Guarantees `~8.5–9.2 GiB` macOS swap/compression spike at `T+152 s` |
+
+- **What fits on `16 GiB`:** Dedicated gameplay at `8192 MiB` heap with **shaders OFF** and browsers/Discord closed fits in physical unified RAM after boot (brief `~1–2 GiB` transient compression during `blocks.png-atlas` upload).
+- **What does NOT fit without swapping:** Running `Brave`/`Discord`/`Equibop` (`+3–4 GiB`) alongside the client, **or** enabling Iris PBR shaders with `16384×16384` `blocks.png-atlas` (`+1.33 GiB` extra continuous `_s` atlas + shader framebuffers) before shrinking the atlas or freeing title-screen heap.
+
+### 6.2 Ranked Next Options (GB & Seconds Saved)
+
+| Rank | Option | Est. Memory Saved | Est. Boot Time Saved | Trade-Off / Approval Status |
+|---:|---|---:|---:|---|
+| 1 | **Shrink `blocks.png-atlas` (`16384×16384` → `16384×8192`, `QW-1` Option A1/A2)** | **`0.67 GiB` OFF / `1.33 GiB` Iris ON** (`~1.33 GiB` upload peak) | **`~20–50 s` swap relief** on 16 GB Macs | Requires **`celestech`** removal/replacement + open-licensed `>=512px` downscale pack (**still deciding**) |
+| 2 | **Make `MoreCulling` shape cache lazy (`leylines_patches`) or evaluate removal** | **`0.72 GiB` (`738.2 MiB`) live heap** | **`~25–29 s`** (`246 s → 221 s`) | Drops title-screen `7,168 MB` pressure too; verify in-world FPS A/B first (**unapproved**) |
+| 3 | **Strip `_s.png` PBR from `BetterEnd` (`216`), `Ars Elemental` (`2`), `Voltex` (`1`), `Reinhardt's HBM` (`1`)** *(resourcepack / Mixin)* | **`1.33 GiB` (shaders ON)** (`0 GiB` OFF) | Slight GPU upload win (shaders ON) | Optional resource packs have **`0`** `_s` sprites, so only mod-jar `_s` overrides would reduce shaders-ON atlas count (**unapproved**) |
+| 4 | **Profile `punchy` (`ResourcePackGeoRegistry`) + `elysium_api` (`ConditionalAssetsHelper`)** | Minor | **Up to `~20–42 s`** post-shader reload | `Punchy` (`28.6 s`) + `Elysium API` (`13.9 s` deepest) dominate the `66.5 s` no-MC phase (**unapproved**) |
+| 5 | **Investigate `GeckoLib` (`267 MiB`) + `AzureLib` (`258 MiB`) + remaining `4.83M` `BakedQuad`s (`~926 MiB` w/ `int[]`)** | **`~150–400 MiB` live heap potential** | Small load win | Histogram shows `Keyframe`/`AzKeyframe`/`GeoVertex` + `4.83M` permanent quads drive `>1.4 GiB` of live title heap (**research**) |

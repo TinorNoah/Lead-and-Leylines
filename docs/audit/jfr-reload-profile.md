@@ -1,6 +1,6 @@
-# JFR Profile: Post-Shader Reload-Listener Phase (`v0.3.6`, `8192 MiB`)
+# JFR Profile: Post-Shader Reload-Listener Phase (`v0.3.7`, `8192 MiB`, With vs Without `MoreCulling`)
 
-Captured locally via `-XX:StartFlightRecording=name=boot,settings=profile,dumponexit=true` (local Prism `instance.cfg` only — never committed to `pack/`), dumped with `jcmd <pid> JFR.dump` at the title screen, and analyzed at `--stack-depth 64` across all `644` installed mod jars ([`docs/audit/bench-jfr-boot.json`](bench-jfr-boot.json)).
+Captured locally via `-XX:StartFlightRecording=name=boot,settings=profile,dumponexit=true` (local Prism `instance.cfg` only — never committed to `pack/`), dumped with `jcmd <pid> JFR.dump` at the title screen, and analyzed at `--stack-depth 64` across all `644` installed mod jars ([`bench-jfr-boot.json`](bench-jfr-boot.json) with MoreCulling; [`bench-jfr-no-moreculling.json`](bench-jfr-no-moreculling.json) without MoreCulling).
 
 ---
 
@@ -60,20 +60,46 @@ When `moreculling$initShapeCache` iterates `Block.BLOCK_STATE_REGISTRY` on `main
 
 ---
 
-## 4. Reconciling JFR (`89.4%` MoreCulling) vs Earlier `MED-0` A/B (`-6.43 s` Post-Shader)
+## 4. Resolving the `MoreCulling` Contradiction: Side-by-Side JFR Comparison (`With` vs `Without MoreCulling`)
 
-- **Why the earlier A/B only showed `-6.43 s`:** During the JFR boot (`bench-jfr-boot.json`), macOS swap jumped from `4.24 GiB` at `T+152 s` (`remaining_atlases_end_at`) to **`9.40 GiB` swap (`5%` free RAM)** at `T+183 s`, compressing `mc_rss` down from **`3,383.4 MiB` → `230.5 MiB`** immediately after the `16384×16384` blocks atlas + 16 remaining atlases uploaded to Apple Silicon unified GPU memory.
-- In the earlier `bench-no-moreculling.json` A/B runs, all 3 boots launched with **`6.04–6.57 GiB` already in swap** and hit **`9.30–11.50 GiB` peak swap (`5–7%` free)** during that same atlas-upload / reload cliff — masking the CPU difference under heavy page-fault stalling.
-- JFR proves unequivocally that on the CPU side, `moreculling$initShapeCache` accounts for **`89.4%`** (`~112.4 s` at swap-throttled clock rate) of the entire `125.75 s` post-shader reload-listener window.
+Running an identical `--stack-depth 64` JFR + `jcmd GC.run` capture on the clean machine (`Zen`/`Equibop` closed) **without** `moreculling-neoforge-1.21.1-1.0.11.jar` ([`bench-jfr-no-moreculling.json`](bench-jfr-no-moreculling.json)) resolves why removing `MoreCulling` did not eliminate the full `~95 s` post-shader window:
+
+| Metric | With `MoreCulling` (Clean 3-Run / JFR Run) | Without `MoreCulling` (Clean JFR Run) | Delta (`No MC - With MC`) |
+|---|---|---|---|
+| `ModernFix Game took` | `246.21 s` clean mean *(JFR run `349.03 s`)* | **`221.46 s`** *(even w/ JFR active)* | **`-24.75 s`** vs clean mean |
+| `ModLauncher → Title` | `240.42 s` clean mean *(JFR run `330.49 s`)* | **`213.05 s`** | **`-27.37 s`** vs clean mean |
+| `shaders_end_at → Title` | `95.05 s` clean mean *(JFR run `125.75 s`)* | **`66.52 s`** | **`-28.53 s`** (`~30%` shorter, **NOT `-90 s`**) |
+| Live heap after `GC.run` (Title) | `6,539.8 MiB` clean mean *(Run 1 `6,526.7 MiB`)* | **`5,801.6 MiB`** | **`-738.2 MiB`** (`-0.72 GiB`) |
+| `BlockStateModelLoader` warnings | `2,074` | **`0`** | `-2,074` warnings |
+| Peak macOS swap (`min free %`) | `8,490.9–9,214.8 MiB` (`6–7%`) | `8,442.9 MiB` (`7%`) | Similar `T+152 s` atlas cliff |
+
+### Side-by-Side JFR Listener Attribution (`main` Thread, `--stack-depth 64`)
+
+| Reload Listener (`mod:Class.method`) | With `MoreCulling` (`5,716` / `125.75 s`) | Without `MoreCulling` (`2,651` / `66.52 s`) | What Happened When `MoreCulling` Was Removed |
+|---|---:|---:|---|
+| **`moreculling:initShapeCache`** | **5,110 (`89.4%`, `~112.4 s`)** | **0 (`0.0%`, `0.0 s`)** | Eager shape-cache & `BlockStateModelLoader` scan vanished |
+| **`punchy:NeoForgeClientPlatform.onResourceManagerReload`** | 239 (`4.2%`, `~5.3 s`) | **1,138 (`42.9%`, `~28.6 s`)** | Took the brute force of cold `644`-mod `UnionFileSystem` + `Gson` parsing during the `T+152–183 s` swap cliff |
+| **`tacz:LazyJsonDataManager.apply`** *(+ `Display`/`Script`)* | 73 (`1.3%`, `~1.6 s`) | **352 (`13.3%`, `~8.8 s`)** | Same cold reload + swap slowdown (`mc_rss = 515.6 MiB`) |
+| **`sophisticatedbackpacks:ClientEventHandler` + `Loader`** | 8 (`0.1%`, `~0.2 s`) | **170 (`6.4%`, `~4.3 s`)** | Cold resource & dynamic model reload at `+5..+15 s` |
+| **`jupiter:ConfigManager.onResourceManagerReload`** | 3 (`0.1%`, `~0.1 s`) | **142 (`5.4%`, `~3.6 s`)** | Config reload at `+0..+5 s` right after `shaders_end_at` |
+| **`epicfight:AnimationManager` + `ItemSkinsReloadListener`** | 10 (`0.2%`, `~0.2 s`) | **115 (`4.3%`, `~2.9 s`)** | Animation & item-skin JSON loading at `+15..+25 s` |
+| **`celestech:CelesTechClient.onResourceManagerReload`** | 45 (`0.8%`, `~1.0 s`) | **68 (`2.6%`, `~1.7 s`)** | Custom mesh/asset reload (`+60..+65 s`) |
+| **`resourcefullib:HighlightHandler.apply`** | 44 (`0.8%`, `~1.0 s`) | **56 (`2.1%`, `~1.4 s`)** | `StateVariant` JSON parsing (`+45..+50 s`) |
+| **`mekanism:RenderFreeRunners` + `RenderJetpack`** | 0 | **45 (`1.7%`, `~1.1 s`)** | Ran at `+15..+20 s` |
+| **`mod_menu` / `fragmentum` / `xaero_lib` / `playeranimator`** | 2 (`0.0%`) | **131 (`4.9%`, `~3.3 s`)** | Distributed across `+5..+25 s` |
+| **Deepest hotspot: `elysium_api` (`ConditionalAssetsHelper`)** | 362 (`6.3%`, `~8.0 s`) | **555 (`20.9%`, `~13.9 s`)** | Intercepts `FallbackResourceManager` / `UnionFileSystem.getFileAttributes` & `newDirStream` on every asset lookup inside `Punchy`, `TaCZ`, etc. |
+
+### Verdict on the Contradiction
+1. **Why removing `MoreCulling` did NOT save `~90 s`:** In the `With MoreCulling` baseline, `MoreCulling` burned through the `T+152–210 s` atlas swap cliff and warmed `UnionFileSystem`/directory caches before `Punchy` (`SUB3`) ran at `T+230 s`, making `Punchy` + `TaCZ` + `Jupiter` appear as only `11.4–14.8 s`. Once `MoreCulling` was removed, `shaders_end_at` (`T+146.5 s`) handed straight into `Jupiter`, `SophisticatedBackpacks`, `Punchy`, and `TaCZ` **directly inside the `T+152–183 s` `8.44 GiB` swap cliff** (`mc_rss = 515.6 MiB`) with cold `644`-mod `UnionFileSystem` + `Elysium API` directory walks — taking **`66.52 s`**.
+2. **Real value of fixing/removing `MoreCulling`:** Saves **`~25–29 s`** of boot time (`246.21 s → 221.46 s`) **and frees `~738.2 MiB` (`0.72 GiB`) of live title-screen heap** (`2.47M` `BakedQuad`s, `1.10M` `SubShape`s, `1.10M` `SliceShape`s, `1.24M` `VoxelShape[]`s, `676k` `BlockStateBase$Cache`s) — **NOT** `70–110 s` of boot time.
 
 ---
 
-## 5. Ranked Candidate Fixes by Estimated Seconds Saved *(Research Only — No Pack Changes)*
+## 5. Ranked Candidate Fixes by Estimated Impact *(Research Only — No Pack Changes)*
 
-| Rank | Candidate Fix | Est. Seconds Saved | Mechanism & Trade-Offs |
+| Rank | Target | Est. Savings | Mechanism & Notes |
 |---:|---|---:|---|
-| 1 | **Lazy `moreculling$initShapeCache` via `leylines_patches` Mixin** *(replaces eager full-registry sweep)* | **Up to ~70–110 s** *(clean-memory ceiling; verify with no-swap 3-run A/B first)* | Avoids iterating `Block.BLOCK_STATE_REGISTRY` eagerly at reload; computes each `BlockState`'s `cullingShapesByFace` lazily on first culling query while eliminating all `2,074` `BlockStateModelLoader` startup warnings and keeping all MoreCulling features intact. |
-| 2 | **Shrink `blocks.png-atlas` from `16384×16384` → `16384×8192` (`QW-1` Option A1/A2)** | **~20–60 s wall time on 16 GB Macs** *(indirectly removes the `T+183 s` swap cliff)* | Frees **`682 MiB`** continuous unified RAM (shaders OFF), **`~1.33 GiB`** transient upload staging, and **`2,046 MiB`** with Iris PBR shaders ON — keeping Minecraft RSS out of the `9.4 GiB` macOS swap cliff at `T+183 s`. |
-| 3 | **Audit `elysium_api` `ConditionalAssetsHelper` (`FallbackResourceManager` mixin)** | **~2–8 s** *(when MoreCulling runs; smaller if #1 lands)* | `elysium_api` (`~8.0 s` inclusive + `~2.8 s` in `SUB3`) wraps every `FallbackResourceManager` asset check via `ConditionalAssetsHelper.isAssetHidden`. Check if upstream offers a faster cache or if conditional asset hiding is needed at reload time. |
-| 4 | **Optimize / defer `Punchy` (`ModelPartsSystem.onResourceReload`)** | **~3–5 s** | Runs synchronously on `Render thread` at `+105 s..+115 s` (`4.2%` of window). Could only change via upstream/mod decision (`Punchy`). |
-| 5 | **`TaCZ`, `CelesTech`, and `ResourcefulLib` reload listeners** | **~1–3.6 s combined** | `tacz:LazyJsonDataManager` (`~1.6 s`), `celestech:CelesTechClient` (`~1.0 s`), `resourcefullib:HighlightHandler` (`~1.0 s`) — minor relative to #1 and #2. |
+| 1 | **Shrink `blocks.png-atlas` (`16384×16384` → `16384×8192` via `celestech` decision)** | **`-0.67 GiB` (shaders OFF) / `-1.33 GiB` (Iris `_s` ON)**; **`~20–50 s`** swap relief on 16 GB Macs | Directly softens the `T+152 s` swap cliff (`8.4–9.2 GiB` swap) that stalls `Punchy`, `TaCZ`, and `MoreCulling`. |
+| 2 | **Make `moreculling$initShapeCache` lazy (`leylines_patches` Mixin) or evaluate removing `MoreCulling`** | **`-0.72 GiB` (`738.2 MiB`) live heap**; **`~25–29 s`** boot (`246 s → 221 s`) | Eliminates eager baking of `2.47M` extra `BakedQuad`s + `2.21M` `SubShape`/`SliceShape` objects at the title screen (not a `-90 s` silver bullet, primarily a **heap win**). |
+| 3 | **Profile / reduce `punchy` + `elysium_api` reload overhead** | Up to **`~20–42 s`** inside the `66.5 s` post-shader phase | `punchy` (`ResourcePackGeoRegistry.loadGeoModels` + `ModelPartsSystem`, `~28.6 s` without MC) + `elysium_api` (`ConditionalAssetsHelper` wrapping every `FallbackResourceManager` / `UnionFileSystem` lookup, `~13.9 s` deepest without MC). |
+| 4 | **`tacz` (`LazyJsonDataManager.apply`), `sophisticatedbackpacks`, `jupiter`** | **`~8.8 s` / `~4.3 s` / `~3.6 s`** | Remaining post-shader `Render thread` reload listeners visible once `MoreCulling` is out of the way. |
