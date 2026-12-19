@@ -26,4 +26,4 @@ Each mod is listed once. Decision notes stay in [`docs/mods/`](../mods/manifest.
 
 | Mod | File | Side | Tags | What it adds |
 |---|---|---|---|---|
-| Lead and Leylines Patches | `leylines-patches-0.2.7.jar` | both | `core`, `stability` | Pack-owned fixes for confirmed mod conflicts. |
+| Lead and Leylines Patches | `leylines-patches-0.2.8.jar` | both | `core`, `stability` | Pack-owned fixes for confirmed mod conflicts. |

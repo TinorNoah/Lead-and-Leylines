@@ -21,10 +21,10 @@
 
 During local smoke verification of [`scripts/ingame_bench.py`](../../scripts/ingame_bench.py) (`task-1247` and `task-1294`), live logs, `ModernFix IntegratedWatchdog` dumps, `javap -c`, and `vm_stat` exposed three concrete in-game bottlenecks without modifying `pack/`:
 
-1. **Confirmed `appliedsticks-1.21.1.jar` Synchronous `Server thread` Chunk-Gen Freeze (CRITICAL):**
-   - **Evidence (`javap -c` + 4 `IntegratedWatchdog` dumps):** `com.benbenlaw.appliedsticks.event.ServerEvents.updateStickJob` (`ServerEvents.java:39`, bytecode offsets `22..34`) calls `player.pick(player.blockInteractionRange(), 0.0F, false)` on **every `PlayerTick` on `Server thread` BEFORE checking `player.getMainHandItem().has(AEComponents.WIRELESS_LINK_TARGET)`**.
-   - **In-game impact:** Whenever a player flies fast (Creative/Elytra) or teleports near an ungenerated chunk boundary, `player.pick()` calls `ServerLevel.getChunk()` → `c2me_base$instrumentAwaitChunk` → `BlockableEventLoop.waitForTasks` and blocks the entire `Server thread` (`Can't keep up! ... Running 315571ms or 6311 ticks behind`).
-   - **Planned fix:** Add a ~5-line `leylines_patches` Mixin/early-return checking `WIRELESS_LINK_TARGET` and `constructionstick:construction_sticks` tag before `player.pick()`, or evaluate removing `appliedsticks`.
+1. **Confirmed `appliedsticks-1.21.1.jar` Synchronous `Server thread` Chunk-Gen Freeze (CRITICAL — Fixed in `leylines_patches` `0.2.8`):**
+   - **Evidence (`javap -c` + 4 `IntegratedWatchdog` dumps):** `com.benbenlaw.appliedsticks.event.ServerEvents.updateStickJob` (`ServerEvents.java:39`, bytecode offsets `22..34`) called `player.pick(player.blockInteractionRange(), 0.0F, false)` on **every `PlayerTick` on `Server thread` BEFORE checking `player.getMainHandItem().has(AEComponents.WIRELESS_LINK_TARGET)`**.
+   - **In-game impact:** Whenever a player flew fast (Creative/Elytra) or teleported near an ungenerated chunk boundary, `player.pick()` called `ServerLevel.getChunk()` → `c2me_base$instrumentAwaitChunk` → `BlockableEventLoop.waitForTasks` and blocked the entire `Server thread` (`Can't keep up! ... Running 315571ms or 6311 ticks behind`).
+   - **Status:** Fixed in `leylines_patches` `0.2.8` (`AppliedSticksPlayerPickMixin` `@WrapOperation` checks `constructionstick:construction_sticks` and `ae2:wireless_link_target` before `player.pick()`, returning `null` otherwise so `lastSentPositions.remove(player)` still runs). Bytecode verified via `-Dmixin.debug.export=true` + `javap -p -c`; manual client check of an AE2-linked Construction Stick preview remains open.
 
 2. **Post-Join JEI Indexing / Recipe Registration Stalls on Early Play:**
    - **Evidence (`latest.log`, `justenoughthreads-start`):** Even after world join completes, JEI continues heavy plugin work in the background for several minutes alongside chunk meshing:

@@ -34,6 +34,10 @@ Minecraft 1.20.1 Forge history lives on branch `forge-1.20.1` (tag `archive/forg
 - Updated the `16 GB` client memory allocation recommendation in [`README.md`](README.md) to `8 GB` (`8192 MB`).
 - Added `c:tiny_dusts/{material}` unification to **Almost Unified**, unifying `#c:tiny_dusts/steel`.
 
+### Fixed
+
+- Updated **Lead and Leylines Patches** to `0.2.8` to stop **Applied Construction Sticks** (`1.2.1`) from running a synchronous `player.pick()` raycast on every server tick before checking the held item, preventing chunk-boundary freezes during flight and exploration.
+
 ### Removed
 
 ## [0.3.6] - 2026-12-06
