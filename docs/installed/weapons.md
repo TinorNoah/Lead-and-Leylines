@@ -60,7 +60,7 @@ Each mod is listed once. Decision notes stay in [`docs/mods/`](../mods/manifest.
 | Point Blank Official \|\| Point Blank Extended Edition Pack | `pbext-ext 1.0.zip` | both | `content-pack`, `guns`, `point-blank` | Official extended gun pack. |
 | Point Blank Official \|\| Gun Gale Pack | `ggo-ext 1.0.zip` | both | `content-pack`, `guns`, `point-blank` | Official Gun Gale pack. |
 | Point Blank Official Extension \|\| Half Life Pack | `halflife-ext v0.8.zip` | both | `content-pack`, `guns`, `point-blank` | Official Half-Life pack. |
-| Cyberpunk 2077 Guns for Vic's Point Blank | `Cyberpunk_2077_Guns_Pack_1.20.2.zip` | both | `content-pack`, `guns`, `point-blank` | Cyberpunk 2077 gun pack. |
+| Cyberpunk 2077 Guns for Vic's Point Blank | `Cyberpunk_2077_Guns_Pack_1.20.5.zip` | both | `content-pack`, `guns`, `point-blank` | Cyberpunk 2077 gun pack. |
 
 ## Superb Warfare
 

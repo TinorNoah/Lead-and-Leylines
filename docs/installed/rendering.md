@@ -15,12 +15,12 @@ Each mod is listed once. Decision notes stay in [`docs/mods/`](../mods/manifest.
 | Colorwheel | `colorwheel-neoforge-1.3.3-mc1.21.1.jar` | client | `compat`, `rendering`, `optimizer`, `create` | Create rendering path for Iris. |
 | Colorwheel Patcher | `colorwheel_patcher-neoforge-1.0.5+mc1.21.1.jar` | client | `addon`, `rendering`, `optimizer` | Patcher Colorwheel needs. |
 | ImmediatelyFast | `ImmediatelyFast-NeoForge-1.6.15+1.21.1.jar` | client | `core`, `rendering`, `optimizer` | Faster immediate-mode rendering. |
-| Entity Culling Fabric/Forge | `entityculling-neoforge-1.11.3-mc1.21.1.jar` | client | `core`, `rendering`, `optimizer` | Skips entities you cannot see. |
+| Entity Culling Fabric/Forge | `entityculling-neoforge-1.12.3-mc1.21.1.jar` | client | `core`, `rendering`, `optimizer` | Skips entities you cannot see. |
 | MoreCulling | `moreculling-neoforge-1.21.1-1.0.11.jar` | client | `core`, `rendering`, `optimizer` | Extra block-face culling. |
 | Flerovium | `flerovium-neoforge-1.21.1-1.2.1-all.jar` | client | `core`, `rendering`, `optimizer` | Cheaper block-entity rendering. |
 | AsyncParticles | `AsyncParticles-21.1.5.1-alpha.2-1.21.1.jar` | client | `core`, `rendering`, `optimizer` | Particle rendering off the main thread. |
 | Particle Rain | `particlerain-4.0.5-1.21.1-neoforge.jar` | client | `core`, `rendering` | Weather drawn with particles. |
-| Subtle Effects | `SubtleEffects-neoforge-1.21.1-1.15.1.jar` | client | `core`, `rendering` | Extra ambient particles and sounds. |
+| Subtle Effects | `SubtleEffects-neoforge-1.21.1-1.15.3.jar` | client | `core`, `rendering` | Extra ambient particles and sounds. |
 | GeckolibBetterFPS | `gbf-1.21.1-1.1.0.jar` | client | `core`, `rendering`, `optimizer` | Cheaper GeckoLib animations. |
 | Iris & Oculus Search | `IrisSearch-1.9.0-neoforge.jar` | client | `addon`, `rendering` | Search bar for Iris shader settings. |
 | Better Fps - Render Distance | `betterfpsdist-1.21.1-6.1.jar` | client | `core`, `rendering`, `optimizer` | Cheaper far-chunk rendering. |

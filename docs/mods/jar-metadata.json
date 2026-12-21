@@ -2281,12 +2281,12 @@
   },
   "easy-npc-config-ui.pw.toml": {
     "display_name": "Easy NPC: Config UI",
-    "display_version": "7.21.0",
-    "download_hash": "d50114abe6f3522c98e4e5fa9af9263848577bd0",
-    "filename": "easy_npc_config_ui-neoforge-1.21.1-7.21.0.jar",
-    "fn_version": "7.21.0",
+    "display_version": "7.23.0",
+    "download_hash": "3ea0b57bab8afba41806147599cd4e570fd6dee0",
+    "filename": "easy_npc_config_ui-neoforge-1.21.1-7.23.0.jar",
+    "fn_version": "7.23.0",
     "mod_id": "easy_npc_config_ui",
-    "version": "7.21.0",
+    "version": "7.23.0",
     "version_issue": ""
   },
   "easy-npc-core.pw.toml": {
@@ -2301,12 +2301,12 @@
   },
   "easy-npc.pw.toml": {
     "display_name": "Easy NPC: Bundle",
-    "display_version": "7.21.0",
-    "download_hash": "7d7ee861c3ca987a23826bd06d16c799a1083757",
-    "filename": "easy_npc_bundle-neoforge-1.21.1-7.21.0.jar",
-    "fn_version": "7.21.0",
+    "display_version": "7.23.0",
+    "download_hash": "a3cba89576627bce7134baba5ef7b8b0e4045527",
+    "filename": "easy_npc_bundle-neoforge-1.21.1-7.23.0.jar",
+    "fn_version": "7.23.0",
     "mod_id": "easy_npc_bundle",
-    "version": "7.21.0",
+    "version": "7.23.0",
     "version_issue": ""
   },
   "ecliptic-seasons-bundles.pw.toml": {
@@ -2441,12 +2441,12 @@
   },
   "entityculling.pw.toml": {
     "display_name": "EntityCulling",
-    "display_version": "1.11.3",
-    "download_hash": "f122f84f329793675b2625d51b77f990d7de3579",
-    "filename": "entityculling-neoforge-1.11.3-mc1.21.1.jar",
-    "fn_version": "1.11.3",
+    "display_version": "1.12.3",
+    "download_hash": "70b0e98f8f44c7b2d00d9249a2c88b07ae2cf604",
+    "filename": "entityculling-neoforge-1.12.3-mc1.21.1.jar",
+    "fn_version": "1.12.3",
     "mod_id": "entityculling",
-    "version": "1.11.3",
+    "version": "1.12.3",
     "version_issue": ""
   },
   "epic-fight-bks-armaments.pw.toml": {
@@ -2521,12 +2521,12 @@
   },
   "epic-fight-twilight-forest-compat.pw.toml": {
     "display_name": "TwilightForestXEpicFight",
-    "display_version": "1.1.8-1.21.1-Neoforge",
-    "download_hash": "8cd156ab12474c67a0915ec10d8304aacb930aef",
-    "filename": "TwilightForestEFCompat-1.1.8-1.21.1-Neoforge.jar",
-    "fn_version": "1.1.8",
+    "display_version": "1.1.9.Fix.1.R.1-1.21.1-Neoforge",
+    "download_hash": "223d2593627bdb6527da6f29c5e8c1ec1ce4c261",
+    "filename": "TwilightForestEFCompat-1.1.9.Fix.1.R.1-1.21.1-Neoforge.jar",
+    "fn_version": "1.1.9.Fix.1.R.1",
     "mod_id": "twilightmortisbows",
-    "version": "1.1.8-1.21.1-Neoforge",
+    "version": "1.1.9.Fix.1.R.1-1.21.1-Neoforge",
     "version_issue": ""
   },
   "epic-fight-x-parcool.pw.toml": {
@@ -4711,12 +4711,12 @@
   },
   "not-enough-patterns.pw.toml": {
     "display_name": "Not Enough Patterns",
-    "display_version": "0.8.1",
-    "download_hash": "d2b7d5172646ae5ab9406a01b5bf5a8bdfbcc9b9",
-    "filename": "nep-1.21.1-0.8.1.jar",
-    "fn_version": "0.8.1",
+    "display_version": "0.9.0",
+    "download_hash": "468488a5cf69bea497ef56944ac5148222a627ee",
+    "filename": "nep-1.21.1-0.9.0.jar",
+    "fn_version": "0.9.0",
     "mod_id": "nep",
-    "version": "0.8.1",
+    "version": "0.9.0",
     "version_issue": ""
   },
   "notenoughrecipebook.pw.toml": {
@@ -4941,12 +4941,12 @@
   },
   "player-animation-library.pw.toml": {
     "display_name": "Player Animation Library",
-    "display_version": "1.1.6+mc.1.21.1",
-    "download_hash": "856b2e281b405dab7ca1584a7e9d053e76cc268b",
-    "filename": "PlayerAnimationLibNeoforge-1.1.6+mc.1.21.1.jar",
-    "fn_version": "1.1.6",
+    "display_version": "1.1.7+mc.1.21.1",
+    "download_hash": "1acc6b8ebba80d29bb6de864d8e3a9576251dc9d",
+    "filename": "PlayerAnimationLibNeoforge-1.1.7-mc.1.21.1.jar",
+    "fn_version": "1.1.7",
     "mod_id": "player_animation_library",
-    "version": "1.1.6+mc.1.21.1",
+    "version": "1.1.7+mc.1.21.1",
     "version_issue": ""
   },
   "playeranimator.pw.toml": {
@@ -5711,12 +5711,12 @@
   },
   "subtle-effects.pw.toml": {
     "display_name": "Subtle Effects",
-    "display_version": "1.15.1",
-    "download_hash": "e8ab4df7ac4bf3d88fa389a1cf97ad2449c3206d",
-    "filename": "SubtleEffects-neoforge-1.21.1-1.15.1.jar",
-    "fn_version": "1.15.1",
+    "display_version": "1.15.3",
+    "download_hash": "886b352836f2453ed73e6b7b3142fdf34a6cdd72",
+    "filename": "SubtleEffects-neoforge-1.21.1-1.15.3.jar",
+    "fn_version": "1.15.3",
     "mod_id": "subtle_effects",
-    "version": "1.15.1",
+    "version": "1.15.3",
     "version_issue": ""
   },
   "superb-warfare.pw.toml": {

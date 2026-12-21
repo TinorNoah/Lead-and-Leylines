@@ -1,8 +1,8 @@
 name = "Entity Culling Fabric/Forge"
-filename = "entityculling-neoforge-1.11.3-mc1.21.1.jar"
+filename = "entityculling-neoforge-1.12.3-mc1.21.1.jar"
 side = "client"
 
 [download]
-url = "https://mediafilez.forgecdn.net/files/9100/286/entityculling-neoforge-1.11.3-mc1.21.1.jar"
+url = "https://mediafilez.forgecdn.net/files/10144/400/entityculling-neoforge-1.12.3-mc1.21.1.jar"
 hash-format = "sha1"
-hash = "f122f84f329793675b2625d51b77f990d7de3579"
+hash = "70b0e98f8f44c7b2d00d9249a2c88b07ae2cf604"

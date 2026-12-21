@@ -1,8 +1,8 @@
 name = "Player Animation Library"
-filename = "PlayerAnimationLibNeoforge-1.1.6+mc.1.21.1.jar"
+filename = "PlayerAnimationLibNeoforge-1.1.7-mc.1.21.1.jar"
 side = "both"
 
 [download]
-url = "https://edge.forgecdn.net/files/8674/792/PlayerAnimationLibNeoforge-1.1.6+mc.1.21.1.jar"
+url = "https://edge.forgecdn.net/files/10493/512/PlayerAnimationLibNeoforge-1.1.7-mc.1.21.1.jar"
 hash-format = "sha1"
-hash = "856b2e281b405dab7ca1584a7e9d053e76cc268b"
+hash = "1acc6b8ebba80d29bb6de864d8e3a9576251dc9d"

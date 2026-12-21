@@ -16,5 +16,5 @@ Each mod is listed once. Decision notes stay in [`docs/mods/`](../mods/manifest.
 | Netherite Tweaks & Fixes | `netherite_tweaks_luna-1.2.3-neoforge-1.21.1.jar` | both | `core`, `resources`, `nether`, `worldgen` | Fixes Ancient Debris spawning in modded Nether biomes. |
 | Hephaestus Forge | `hephaestus-neoforge-1.21.1-1.1.0.jar` | both | `core`, `resources`, `world-data` | Melts down ores and gear into molten material. |
 | Hephaestus Tools | `hephaestus_tools-neoforge-1.21.1-1.1.0.jar` | both | `addon`, `resources`, `melee` | Modular tools cast in the Hephaestus Forge. |
-| Player Animation Library | `PlayerAnimationLibNeoforge-1.1.6+mc.1.21.1.jar` | both | `library`, `resources` | ZigyTheBird player animation API Hephaestus Tools needs. |
+| Player Animation Library | `PlayerAnimationLibNeoforge-1.1.7-mc.1.21.1.jar` | both | `library`, `resources` | ZigyTheBird player animation API Hephaestus Tools needs. |
 | Titam Library | `titamlib-neoforge-1.21.1-1.0.4.jar` | both | `library`, `resources` | Core library Hephaestus Forge and Hephaestus Tools need. |

@@ -21,7 +21,7 @@ Each mod is listed once. Decision notes stay in [`docs/mods/`](../mods/manifest.
 | AE Additions - ExtraCells2 Fork | `AEAdditions-1.21.1-6.0.2.jar` | both | `addon`, `tech`, `storage`, `ae2` | Extra cell types. |
 | AdvancedAE | `AdvancedAE-1.6.12-1.21.1.jar` | both | `addon`, `tech`, `storage`, `ae2` | Advanced AE machines. |
 | ExtendedAE | `ExtendedAE-1.21-2.2.44-neoforge.jar` | both | `addon`, `tech`, `storage`, `ae2` | Extended pattern providers. |
-| Not Enough Patterns | `nep-1.21.1-0.8.1.jar` | both | `addon`, `tech`, `storage`, `ae2` | More pattern slots. |
+| Not Enough Patterns | `nep-1.21.1-0.9.0.jar` | both | `addon`, `tech`, `storage`, `ae2` | More pattern slots. |
 | Better P2P | `betterp2p-1.6.0.jar` | both | `addon`, `tech`, `storage`, `ae2` | Easier P2P setup. |
 | AE2 Import Export Card | `ae2importexportcard-1.21.1-1.9.1.jar` | both | `addon`, `tech`, `storage`, `ae2` | Import and export cards. |
 | AE2 Utility | `ae2utility-1.8.1.jar` | both | `addon`, `tech`, `storage`, `ae2` | Extra AE utilities. |

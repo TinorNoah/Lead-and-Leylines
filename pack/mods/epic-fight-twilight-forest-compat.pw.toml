@@ -1,8 +1,8 @@
 name = "Epic Fight × Twilight Forest Compat"
-filename = "TwilightForestEFCompat-1.1.8-1.21.1-Neoforge.jar"
+filename = "TwilightForestEFCompat-1.1.9.Fix.1.R.1-1.21.1-Neoforge.jar"
 side = "both"
 
 [download]
-url = "https://mediafilez.forgecdn.net/files/9275/715/TwilightForestEFCompat-1.1.8-1.21.1-Neoforge.jar"
+url = "https://mediafilez.forgecdn.net/files/10398/606/TwilightForestEFCompat-1.1.9.Fix.1.R.1-1.21.1-Neoforge.jar"
 hash-format = "sha1"
-hash = "8cd156ab12474c67a0915ec10d8304aacb930aef"
+hash = "223d2593627bdb6527da6f29c5e8c1ec1ce4c261"
