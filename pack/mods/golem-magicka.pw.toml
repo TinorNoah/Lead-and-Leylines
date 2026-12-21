@@ -1,0 +1,13 @@
+name = "Golem Magicka"
+filename = "golemmagicka-1.1.2.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "df98ba2cf46bf93cae9c8082d30ead9fb369bbda"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 8444132
+project-id = 1501988

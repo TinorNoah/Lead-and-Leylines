@@ -1,0 +1,8 @@
+name = "Compat Ice and Fire/Community Edition + Epic Fight + Weapons of Miracles"
+filename = "IceAndFire_fight.zip"
+side = "both"
+
+[download]
+url = "https://mediafilez.forgecdn.net/files/8748/823/IceAndFire_fight.zip"
+hash-format = "sha1"
+hash = "08cb2c58a4ce68a90e2d64296fc34ab75bce431a"

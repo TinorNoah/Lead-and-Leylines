@@ -42,6 +42,7 @@ Each mod is listed once. Decision notes stay in [`docs/mods/`](../mods/manifest.
 | TrashSlot | `trashslot-neoforge-1.21.1-21.1.11.jar` | both | `core`, `storage` | Trash slot in the inventory. |
 | DimStorage | `DimStorage-1.21.1-9.1.1.jar` | both | `core`, `storage`, `world-data` | Dimensional chests and tanks. |
 | EdivadLib | `EdivadLib-1.21-3.0.0.jar` | both | `library`, `storage` | Library DimStorage needs. |
+| Chestwright | `chestwright-0.6.1-mc1.21.1-neoforge.jar` | both | `core`, `storage`, `world-data` | Unifies nearby chests behind one searchable menu via a Chestwright Core. |
 
 ## Replication
 

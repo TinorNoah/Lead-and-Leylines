@@ -1,0 +1,13 @@
+name = "Destiny X TaCZ"
+filename = "Destiny-X-TACZ-1.1.0-1.21.1-neoforge.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "4372f0dde94846d0aec222bd8e4043051e994aac"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9240603
+project-id = 1586382

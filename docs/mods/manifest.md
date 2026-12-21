@@ -2,8 +2,8 @@
 
 Generated from `pack/mods/*.pw.toml`, [`docs/installed/catalog.toml`](../installed/catalog.toml), and local jar metadata (`META-INF/neoforge.mods.toml`) for pack `v0.3.7` (Minecraft `1.21.1`, NeoForge `21.1.268`).
 
-- **Total mod jars in `pack/mods/`:** 645 (`both`: 553, `client`: 92, `server`: 0).
-- **Interactive browser & full asset catalog** (668 catalogued entries: 645 mods + 16 resource packs + 3 TaCZ packs + 4 Point Blank packs): [`docs/installed/README.md`](../installed/README.md).
+- **Total mod jars in `pack/mods/`:** 659 (`both`: 565, `client`: 94, `server`: 0).
+- **Interactive browser & full asset catalog** (686 catalogued entries: 659 mods + 17 resource packs + 6 TaCZ packs + 4 Point Blank packs): [`docs/installed/README.md`](../installed/README.md).
 - **Version metadata anomalies flagged below:** 12 (TOML `unknown` or TOML-vs-filename disagreement).
 - **Verification:** run `python3 scripts/mod_inventory.py --check` (and `--write` to regenerate after mod changes).
 - Decision logs: [rules.md](rules.md), [performance.md](performance.md), [utility.md](utility.md), [storage.md](storage.md), [nether.md](nether.md), [worldgen.md](worldgen.md), [content.md](content.md), [configs.md](configs.md).
@@ -34,6 +34,7 @@ Generated from `pack/mods/*.pw.toml`, [`docs/installed/catalog.toml`](../install
 | `akashic-tome.pw.toml` | `akashictome` | Akashic Tome | `1.8-30` | `AkashicTome-1.8-30.jar` | CurseForge 250577 / 7773841 | `both` | gameplay | One book that holds other books. |
 | `alchemistry.pw.toml` | `alchemistry` | Alchemistry | `2.4.5` | `alchemistry-1.21.1-2.4.5.jar` | CurseForge 293425 / 8234610 | `both` | resources | Chemical elements and compounds. |
 | `alchemylib.pw.toml` | `alchemylib` | AlchemyLib | `1.1.6` | `alchemylib-1.21.1-1.1.6.jar` | CurseForge 293426 / 8234606 | `both` | resources | Library Alchemistry needs. |
+| `all-of-v.pw.toml` | `allofv` | All of V | `1.0.0` | `allofv-1.0.0.jar` | CDN 10479665 | `both` | gameplay | Kitchen-sink mod adding a wide variety of content. |
 | `alltheleaks.pw.toml` | `alltheleaks` | All The Leaks | `1.1.16+1.21.1-neoforge` | `alltheleaks-1.1.16-1.21.1-neoforge.jar` | CurseForge 1091339 / 9498307 | `both` | stability | Patches known memory leaks. |
 | `almanac-lib.pw.toml` | `almanac` | Almanac | `1.26.11.1` | `almanac-neoforge-1.21.1-1.26.11.1.jar` | CurseForge 1115285 / 9415978 | `both` | performance | Library Let Me Despawn needs. |
 | `almostunified.pw.toml` | `almostunified` | AlmostUnified | `1.21.1-1.5.0` | `almostunified-neoforge-1.21.1-1.5.0.jar` | CurseForge 633823 / 10435418 | `both` | resources | Points duplicate ores and ingots at one recipe. |
@@ -155,6 +156,7 @@ Generated from `pack/mods/*.pw.toml`, [`docs/installed/catalog.toml`](../install
 | `charging-gadgets.pw.toml` | `charginggadgets` | Charging Gadgets | `1.14.1` | `charginggadgets-1.14.1.jar` | CurseForge 399757 / 5615790 | `both` | automation | Charges tools and gadgets. |
 | `check-engine.pw.toml` | `checkengine` | Check Engine | `0.31.0` | `checkengine-neoforge-1.21.1-0.31.0.jar` | CurseForge 1730396 / 10414004 | `both` | stability | Explains a crash, a missing mod, or a broken recipe before launch. |
 | `chemlib.pw.toml` | `chemlib` | ChemLib | `2.1.5` | `chemlib-1.21.1-2.1.5.jar` | CurseForge 340666 / 8234603 | `both` | resources | Chemistry items Alchemistry uses. |
+| `chestwright.pw.toml` | `chestwright` | Chestwright | `0.6.1` | `chestwright-0.6.1-mc1.21.1-neoforge.jar` | CurseForge 1846418 / 10487158 | `both` | storage | Unifies nearby chests behind one searchable menu via a Chestwright Core. |
 | `chipped.pw.toml` | `chipped` | Chipped | `4.0.2` | `chipped-neoforge-1.21.1-4.0.2.jar` | CurseForge 456956 / 5813117 | `both` | building | Block variants from a mason's table. |
 | `chunk-sending-forge-fabric.pw.toml` | `chunksending` | chunksending mod | `4.1` | `chunksending-1.21-4.1.jar` | CurseForge 831663 / 9051336 | `both` | performance | Faster chunk packet delivery. |
 | `clean-swing-through-grass.pw.toml` | `cleanswing` | Clean Swing | `1.10` | `cleanswing-1.10-1.21.jar` | CurseForge 915308 / 8746293 | `both` | gameplay | Attacks pass through grass. |
@@ -211,6 +213,7 @@ Generated from `pack/mods/*.pw.toml`, [`docs/installed/catalog.toml`](../install
 | `create-shimmer.pw.toml` | `create_shimmer` | Create: Shimmer | `1.3.1` | `create-shimmer-1.3.1.jar` | CurseForge 1289504 / 8640618 | `both` | create | Compatibility bridge between Create and The Twilight Forest. |
 | `create-sky-village.pw.toml` | `create_sky_village` | Create: Sky Village | `0.0.38` | `create_sky_village-0.0.38 NeoForge 1.21.1.jar` | CurseForge 1104939 / 8004708 | `both` | structures | Villages made of Create blocks. |
 | `create-spellworks-irons-spells-n-spellbooks.pw.toml` | `iss_create_additions` | ISS: Create Additions | `2.19.6 (⚠ filename: 1.4)` | `ISS-Create-Additions-1.4.jar` | CDN 904982 | `both` | magic | Create spell tools. |
+| `create-tfmg-x-sbw.pw.toml` | `tfmg_aircraft_fuel` | TFMG Aircraft Fuel | `1.0.0` | `tfmg_aircraft_fuel-1.0.0.jar` | CurseForge 1761733 / 9300384 | `both` | weapons | Lets TFMG Kerosene fuel Superb Warfare vehicles via a fuel dispenser. |
 | `create-threaded-trains.pw.toml` | `createthreadedtrains` | Create: Threaded Trains | `1.0.0` | `createthreadedtrains-neoforge-1.21.1-1.0.0.jar` | CurseForge 1381890 / 7208558 | `both` | create | Train scheduling off the main thread. |
 | `create-timeless-and-classics-zero-tacz-port.pw.toml` | `tacz_c` | Timeless and Classics Zero: Creatified | `1.0.2+neoforge.1.21.1` | `tacz_c-1.0.2+neoforge.1.21.1.jar` | CurseForge 1542760 / 8087867 | `both` | weapons | Create recipes for TaCZ. |
 | `create-ultimine.pw.toml` | `createultimine` | Create Ultimine | `1.4.0` | `createultimine-1.21.1-neoforge-1.4.0.jar` | CurseForge 1231381 / 9682486 | `both` | create | Vein mine with Create. |
@@ -233,6 +236,7 @@ Generated from `pack/mods/*.pw.toml`, [`docs/installed/catalog.toml`](../install
 | `default-options.pw.toml` | `defaultoptions` | Default Options | `21.1.8` | `defaultoptions-neoforge-1.21.1-21.1.8.jar` | CurseForge 232131 / 8498229 | `client` | client | Applies pack keybinds and options. |
 | `deimos-fabric-forge-neoforge.pw.toml` | `deimos` | Deimos | `2.9` | `deimos-1.21.1-neoforge-2.9.jar` | CurseForge 1158094 / 10042919 | `both` | building | Library Laser Bridges needs. |
 | `demagnetizer.pw.toml` | `demagnetizer` | Demagnetizer | `0.2.0-beta.1` | `demagnetizer-neoforge-0.2.0-beta.1.jar` | CurseForge 1698500 / 8948717 | `both` | storage | Blocks Sophisticated backpack magnet pickup in a configured area. |
+| `destiny-x-tacz.pw.toml` | `dap` | Destiny X TACZ NeoForged | `1.1.0-1.21.1-neoforge` | `Destiny-X-TACZ-1.1.0-1.21.1-neoforge.jar` | CurseForge 1586382 / 9240603 | `both` | weapons | Adds perk mechanics for the Destiny TaCZ gun pack. |
 | `dimstorage.pw.toml` | `dimstorage` | DimStorage | `9.1.1` | `DimStorage-1.21.1-9.1.1.jar` | CurseForge 353882 / 7333077 | `both` | storage | Dimensional chests and tanks. |
 | `dont-punch-my-tacz.pw.toml` | `dontpunchmytacz` | Don't Punch My TACZ | `0.5.2` | `dont-punch-my-tacz-v0.5.2-1.21.1-neo.jar` | CurseForge 1691793 / 8932034 | `client` | weapons | Hides Punchy fists while a gun is held. |
 | `dungeon-now-loading-1-21-1-port.pw.toml` | `dungeonnowloading` | Dungeon Now Loading | `2.11.6` | `dungeonnowloading-neoforge-1.21.1-2.11.6.jar` | CurseForge 1585912 / 9208365 | `both` | structures | Labyrinth and Temple of Duality dungeons with 3 bosses (Chaos Spawner, Fairkeeper Boros & Ouros). |
@@ -327,6 +331,7 @@ Generated from `pack/mods/*.pw.toml`, [`docs/installed/catalog.toml`](../install
 | `glassential-renewed.pw.toml` | `glassential` | Glassential-renewed | `3.4.8` | `Glassential-renewed-1.21.1-3.4.8.jar` | CurseForge 945149 / 9967397 | `both` | building | More glass types. |
 | `globalpacks.pw.toml` | `globalpacks` | Global Packs | `21.0.6` | `globalpacks-neoforge-1.21.1-21.0.6.jar` | CurseForge 317134 / 6634585 | `both` | gameplay | Loads the pack's required resource and data packs. |
 | `glodium.pw.toml` | `glodium` | Glodium | `1.21-2.2-neoforge` | `Glodium-1.21-2.2-neoforge.jar` | CurseForge 957920 / 5821676 | `both` | applied-energistics | Library Applied Flux and ExtendedAE need. |
+| `golem-magicka.pw.toml` | `golemmagicka` | Golem Magicka | `1.1.2` | `golemmagicka-1.1.2.jar` | CurseForge 1501988 / 8444132 | `both` | mobs | Lets Modular Golems cast Iron's Spells. |
 | `graveless.pw.toml` | `graveless` | Graveless | `1.4.0` | `graveless-neoforge-1.21.1-1.4.0.jar` | CurseForge 1646227 / 10253465 | `both` | gameplay | A ghost holds your items at the death site for a one-click restore. |
 | `gravitational-modulating-additional-unit.pw.toml` | `gmut` | Gravitational Modulating Additional Unit | `6.4` | `GravitationalModulatingAdditionalUnit-1.21.1-6.4.jar` | CurseForge 656136 / 6895172 | `both` | mekanism | Extra Gravitational Modulating Unit features. |
 | `grim-pipe-industries.pw.toml` | `grimpipes` | Grim Pipe Industries | `1.5.1` | `grimpipes-1.5.1.jar` | CurseForge 1733568 / 9300153 | `both` | transport | Item, fluid, energy, and chemical pipes. |
@@ -381,24 +386,28 @@ Generated from `pack/mods/*.pw.toml`, [`docs/installed/catalog.toml`](../install
 | `just-enough-threads.pw.toml` | `justenoughthreads` | Just Enough Threads | `0.15.0` | `justenoughthreads-0.15.0-1.21.1.jar` | CurseForge 1605658 / 10265129 | `client` | info | Builds the JEI search index off the main thread. |
 | `just-in-nether.pw.toml` | `just_in_nether` | Just-In Nether | `1.2.5` | `just_in_nether-1.2.5-neoforge-1.21.1.jar` | CurseForge 1074911 / 9731041 | `both` | nether | Small Nether additions. |
 | `kaelos-gems-apotheosis-addon.pw.toml` | `kaelos_gems` | Kaelo's Gems — Apotheosis Addon | `2.0.2` | `kaelos_gems-1.21.1-2.0.2.jar` | CurseForge 1681826 / 10184253 | `both` | magic | 48 socketable Apotheosis gems and runeword resonances. |
+| `key-atlas.pw.toml` | `keyatlas` | Key Atlas | `1.7.1` | `keyatlas-neoforge-1.7.1-mc1.21.1.jar` | CurseForge 1757759 / 10487480 | `client` | client | Visual keyboard and mouse keybind screen. Client only. |
 | `keybind-bundles.pw.toml` | `keybindbundles` | KeyBind Bundles | `1.5.0` | `keybindbundles-1.5.0.jar` | CurseForge 1172594 / 9425844 | `client` | client | Collapse several keybinds into one. |
 | `keybindspurger.pw.toml` | `keybindspurger` | KeybindsPurger | `1.4.0` | `KeybindsPurger-1.4.0-neoforge-1.21.1.jar` | CurseForge 1099143 / 7733186 | `client` | client | Clears conflicting keybinds. |
 | `knight-lib.pw.toml` | `knightlib` | Knight Lib | `2.1.1` | `knightlib-neoforge-1.21.1-2.1.1.jar` | CurseForge 1105855 / 10058217 | `both` | mobs | Library Companions and Olympus share. |
 | `kotlin-for-forge.pw.toml` | `kotlinforforge` | Kotlin for Forge | `5.13.0-all` | `kotlinforforge-5.13.0-all.jar` | CurseForge 351264 / 9641139 | `both` | libraries | Kotlin runtime. AE2 addons, Better P2P, Fzzy Config, Observable, and Tempad need it. |
 | `ksyxis.pw.toml` | `ksyxis` | Ksyxis | `1.4.6` | `Ksyxis-1.4.6.jar` | CurseForge 537533 / 9102078 | `both` | performance | Faster world join. |
 | `kubejs.pw.toml` | `kubejs` | KubeJS | `2101.7.2-build.381` | `kubejs-neoforge-2101.7.2-build.381.jar` | CurseForge 238086 / 9396059 | `both` | libraries | Script recipes, items, and events. |
+| `l2library.pw.toml` | `l2library` | L2Library | `3.0.11` | `l2library-3.0.11.jar` | CurseForge 620203 / 10053454 | `both` | mobs | Library Modular Golems and Golem Magicka need. |
 | `laser-bridges-doors.pw.toml` | `laserbridges` | Laser Bridges | `6.3` | `laserbridges-1.21.1-neoforge-6.3.jar` | CurseForge 776337 / 9384577 | `both` | building | Laser sources that form platforms and doors when powered. |
 | `ldlib.pw.toml` | `ldlib2` | LowDragLib2 | `2.2.52` | `ldlib2-neoforge-1.21.1-2.2.52-all.jar` | CurseForge 626676 / 10446607 | `both` | automation | Library the MI structure viewer needs. |
 | `leaky.pw.toml` | `leaky` | leaky mod | `3.8` | `leaky-1.21-3.8.jar` | CurseForge 856906 / 9408843 | `both` | performance | Cleans up item piles and broken farms. |
 | `lendercataclysm.pw.toml` | `cataclysm` | L_Ender's Cataclysm 1.21.1 | `3.33` | `L_Ender's Cataclysm 1.21.1-3.33.jar` | CurseForge 551586 / 8931182 | `both` | bosses | Massive boss dungeons, ancient bosses, and high-tier weapons. |
 | `let-me-despawn.pw.toml` | `letmedespawn` | LetMeDespawn | `1.26.11.1` | `letmedespawn-neoforge-1.21.1-1.26.11.1.jar` | CurseForge 663477 / 9415983 | `both` | performance | Lets persistent mobs despawn. |
-| `leylines-patches.pw.toml` | `leylines_patches` | Lead and Leylines Patches | `0.2.9` | `leylines-patches-0.2.9.jar` | Direct URL | `both` | stability | Pack-owned fixes for confirmed mod conflicts. |
+| `let-me-sleep.pw.toml` | `letmesleep` | Let Me Sleep | `21.1.0` | `LetMeSleep-v21.1.0-mc1.21.1-NeoForge.jar` | CurseForge 322764 / 8351869 | `both` | gameplay | Customizable sleeping, waking, and bed rules. |
+| `leylines-patches.pw.toml` | `leylines_patches` | Lead and Leylines Patches | `0.2.10` | `leylines-patches-0.2.10.jar` | Direct URL | `both` | stability | Pack-owned fixes for confirmed mod conflicts. |
 | `library-ferret.pw.toml` | `libraryferret` | Library ferret | `4.0.0` | `libraryferret-neoforge-1.21.1-4.0.0.jar` | Modrinth DOB2l4oJ / AKcIMUil | `both` | structures | Library Awesome Dungeon needs. |
 | `lionfish-api.pw.toml` | `lionfishapi` | lionfishapi | `3.1` | `lionfishapi-3.1.jar` | CurseForge 1001614 / 8345326 | `both` | bosses | Animation library L_Ender's Cataclysm needs. |
 | `lithium.pw.toml` | `lithium` | Lithium | `0.15.4+mc1.21.1` | `lithium-neoforge-0.15.4+mc1.21.1.jar` | CurseForge 360438 / 8330365 | `both` | performance | Gameplay and tick optimizer. |
 | `lithostitched.pw.toml` | `lithostitched` | Lithostitched | `1.8.1` | `lithostitched-1.8.1-neoforge-21.1.jar` | CurseForge 936015 / 9170709 | `both` | biomes | Worldgen library Terralith and Regions Unexplored use. |
 | `little-big-redstone.pw.toml` | `little_big_redstone` | Little Big Redstone | `1.9.15-1.21.1` | `little-big-redstone-1.9.15-1.21.1.jar` | CurseForge 1180560 / 9882878 | `both` | automation | Packs a redstone circuit into one block. |
 | `lmft.pw.toml` | `lmft` | Load My F***ing Tags | `1.1.1+1.21.9` | `lmft-1.1.1+1.21.9-neoforge.jar` | CurseForge 656346 / 7084444 | `both` | stability | A bad tag entry no longer wipes the whole tag. |
+| `locked-in-slots.pw.toml` | `lockedinslots` | Locked In Slots | `21.1.0` | `LockedInSlots-v21.1.0-1.21.1-NeoForge.jar` | CurseForge 1563534 / 8787845 | `client` | client | Locks inventory slots to prevent accidents. Client only. |
 | `lodestone.pw.toml` | `lodestone` | Lodestone | `1.8.2` | `lodestone-1.21.1-1.8.2.jar` | CurseForge 616457 / 7264731 | `both` | magic | Library Spectrum needs. |
 | `login-protection.pw.toml` | `logprot` | Logprot | `3.6` | `logprot-1.21.1-3.6.jar` | CurseForge 358304 / 8824987 | `both` | stability | Login flood protection. |
 | `logistics-network.pw.toml` | `logisticsnetworks` | LogisticsNetworks | `1.18.1` | `logisticsnetworks-1.21.1-1.18.1.jar` | CurseForge 1448257 / 9806879 | `both` | transport | Item, fluid, and energy logistics network. |
@@ -456,6 +465,7 @@ Generated from `pack/mods/*.pw.toml`, [`docs/installed/catalog.toml`](../install
 | `modernfix.pw.toml` | `modernfix` | ModernFix | `5.28.0+mc1.21.1` | `modernfix-neoforge-5.28.0-mc1.21.1.jar` | CurseForge 790626 / 9861439 | `both` | performance | Launch and mixin fixes. |
 | `modonomicon.pw.toml` | `modonomicon` | Modonomicon | `1.123.4` | `modonomicon-1.21.1-neoforge-1.123.4.jar` | CurseForge 538392 / 10412313 | `both` | magic | In-game book Spectrum uses. |
 | `modular-routers.pw.toml` | `modularrouters` | Modular Routers | `13.2.7` | `modular-routers-13.2.7+mc1.21.1.jar` | CurseForge 250294 / 9119568 | `both` | transport | Programmable item routers. |
+| `modulargolems.pw.toml` | `modulargolems` | Modular Golems | `3.2.3` | `modulargolems-3.2.3.jar` | CurseForge 690937 / 10496154 | `both` | mobs | Customizable crafted golems with modular parts and upgrades. |
 | `moogs-structure-lib.pw.toml` | `moogs_structures` | Moog's Structure Lib | `4.1.1` | `MoogsStructureLib-neoforge-1.21.1-4.1.1.jar` | CurseForge 1337167 / 10171678 | `both` | structures | Library Moog's structures need. |
 | `more-overlays-updated.pw.toml` | `moreoverlays` | More Overlays Updated | `1.24.2` | `moreoverlays-1.24.2-mc1.21.1-neoforge.jar` | Modrinth Thy5Pqut / Kq8xaqKi | `client` | info | Light level, chunk border, and JEI search overlays. |
 | `moreculling.pw.toml` | `moreculling` | More Culling | `1.0.11` | `moreculling-neoforge-1.21.1-1.0.11.jar` | CurseForge 630104 / 9398803 | `client` | rendering | Extra block-face culling. |
@@ -491,6 +501,7 @@ Generated from `pack/mods/*.pw.toml`, [`docs/installed/catalog.toml`](../install
 | `oh-the-trees-youll-grow.pw.toml` | `ohthetreesyoullgrow` | Oh The Trees You'll Grow | `5.3.6` | `Oh-The-Trees-Youll-Grow-neoforge-1.21.1-5.3.6.jar` | CurseForge 962544 / 9467823 | `both` | biomes | Sapling data Oh The Biomes We've Gone needs. |
 | `olympus-mythology.pw.toml` | `olympusmythology` | Olympus | `1.1.4` | `olympusmythology-neoforge-1.21.1-1.1.4.jar` | CurseForge 1667111 / 10277285 | `both` | mobs | Greek artifacts, mobs, and structures. |
 | `omnisequence-transfinite.pw.toml` | `molecularmanipulator` | OmniSequence: Transfinite | `21.3.1.3` | `omnisequence-transfinite-21.3.1.3.jar` | CurseForge 1624558 / 10437731 | `both` | applied-energistics | Endgame ExtendedAE addon with molecular rewriting, transfinite storage, and quantum multiblocks. |
+| `open-together.pw.toml` | `opentogether` | Open Together | `21.1.2` | `OpenTogether-v21.1.2-mc1.21.1-NeoForge.jar` | CurseForge 1572988 / 8852729 | `both` | gameplay | Opens matching double doors, trapdoors, and fence gates together. |
 | `openblocks-elevator.pw.toml` | `elevatorid` | ElevatorMod | `1.21.1-1.11.4` | `elevatorid-neoforge-1.21.1-1.11.4.jar` | CurseForge 250832 / 6199696 | `both` | transport | Elevator blocks. Jump or sneak to change floors. |
 | `oritech-things.pw.toml` | `oritechthings` | Oritech Things | `0.0.48` | `oritechthings-0.0.48.jar` | CurseForge 1166849 / 9254766 | `both` | automation | Tiered Speed, Processing, and Capacitor addons, plus accelerator controls. |
 | `oritech.pw.toml` | `oritech` | Oritech | `1.2.14` | `oritech-neoforge-1.21.1-1.2.14.jar` | CurseForge 1030830 / 9872030 | `both` | automation | Animated factory multiblocks, reactors, and a bedrock extractor. Runs on the pack's shared Forge Energy. |
@@ -536,6 +547,7 @@ Generated from `pack/mods/*.pw.toml`, [`docs/installed/catalog.toml`](../install
 | `ritchies-projectile-library.pw.toml` | `ritchiesprojectilelib` | Ritchie's Projectile Library | `2.1.2` | `ritchiesprojectilelib-2.1.2-mc.1.21.1-neoforge.jar` | CurseForge 1279407 / 7587771 | `both` | create | Library Create Big Cannons needs. |
 | `ryzer-gen.pw.toml` | `ryzergen` | Ryzer Gen | `0.2.3-alpha` | `ryzergen-0.2.3-alpha.jar` | CurseForge 1713781 / 9427425 | `both` | automation | A small fission reactor you design rod by rod. Alpha. |
 | `schematic-energistics.pw.toml` | `schematicenergistics` | Schematic Energistics | `1.5.6` | `schematicenergistics-1.21.1-1.5.6.jar` | CurseForge 1283481 / 9484209 | `both` | applied-energistics | Schematic cannon linked to the network. |
+| `sea-life.pw.toml` | `sealife` | Sea Life | `21.1.0` | `SeaLife-v21.1.0-mc1.21.1-NeoForge.jar` | CurseForge 1370259 / 8122228 | `both` | mobs | Ocean and river fish, items, and underwater machinery. |
 | `searchables.pw.toml` | `searchables` | Searchables | `1.0.2` | `Searchables-neoforge-1.21.1-1.0.2.jar` | CurseForge 858542 / 5831692 | `client` | client | Search and autocomplete library Controlling and other UI mods use. |
 | `seasonhud.pw.toml` | `seasonhud` | SeasonHud | `2.0.12` | `seasonhud-neoforge-1.21.1-2.0.12.jar` | CurseForge 690971 / 9594886 | `client` | seasons | Season clock on the HUD. |
 | `selene.pw.toml` | `moonlight` | Moonlight Lib | `1.21.1-3.9.6` | `moonlight-1.21.1-3.9.6-neoforge.jar` | CurseForge 499980 / 10270295 | `both` | libraries | Moonlight library Supplementaries, Amendments, and Target Dummy share. |
@@ -630,6 +642,7 @@ Generated from `pack/mods/*.pw.toml`, [`docs/installed/catalog.toml`](../install
 | `vanilla-loot-addon-for-loot-integrations.pw.toml` | `lootintegrations_vanilla` | lootintegrations_vanilla mod | `1` | `lootintegrations_vanilla-1.8.jar` | CurseForge 1128055 / 8913166 | `both` | structures | Modded loot in vanilla chests. |
 | `variants-and-ventures.pw.toml` | `variantsandventures` | Variants&Ventures | `1.0.31` | `variantsandventures-neoforge-1.0.31-mc1.21.1.jar` | CurseForge 981139 / 10323076 | `both` | mobs | Variants of vanilla mobs. |
 | `vics-point-blank.pw.toml` | `pointblank` | Point Blank | `2.2.0` | `pointblank-neoforge-1.21-2.2.0.jar` | CurseForge 961053 / 8855569 | `both` | weapons | Second gun system, beside TaCZ. |
+| `village-standing.pw.toml` | `village_standing` | Village Standing | `1.10.1` | `village_standing-neoforge-1.10.1-mc1.21.1.jar` | CurseForge 1696194 / 10487438 | `both` | gameplay | Village reputation affecting trade prices and iron golem behavior. |
 | `visual-workbench.pw.toml` | `visualworkbench` | Visual Workbench | `21.1.2` | `VisualWorkbench-v21.1.2-1.21.1-NeoForge.jar` | CurseForge 500273 / 8793655 | `both` | gameplay | Items stay on the crafting table. |
 | `voltex.pw.toml` | `industrial_core` | Voltex | `3.1.0` | `Voltex-3.1.0-neoforge-1.21.1.jar` | CurseForge 1579019 / 10205655 | `both` | automation | Industrial machines, heat, fluids, logistics, and nanites. |
 | `waystones.pw.toml` | `waystones` | Waystones | `21.1.48` | `waystones-neoforge-1.21.1-21.1.48.jar` | CurseForge 245755 / 10031522 | `both` | transport | Teleport stones. |
@@ -637,6 +650,7 @@ Generated from `pack/mods/*.pw.toml`, [`docs/installed/catalog.toml`](../install
 | `when-dungeons-arise-seven-seas.pw.toml` | `dungeons_arise_seven_seas` | When Dungeons Arise: Seven Seas | `1.0.4` | `DungeonsAriseSevenSeas-1.21.x-1.0.4-neoforge.jar` | CurseForge 953637 / 7142896 | `both` | structures | Ocean dungeons for When Dungeons Arise. |
 | `when-dungeons-arise.pw.toml` | `dungeons_arise` | When Dungeons Arise | `2.1.68` | `DungeonsArise-1.21.1-2.1.68-release.jar` | CurseForge 442508 / 7150870 | `both` | structures | Large overworld dungeons. |
 | `wits.pw.toml` | `wits` | Wits | `1.3.1` | `wits-neoforge-1.3.1.jar` | CurseForge 909375 / 8412915 | `both` | structures | Names the structure you are standing in. |
+| `worldledger.pw.toml` | `worldledger` | WorldLedger | `1.9.1` | `worldledger-neoforge-1.9.1-mc1.21.1.jar` | CurseForge 1696219 / 10487397 | `both` | info | Personal survival journal logging discoveries, chest contents, and deaths. |
 | `worldweaver-neoforge.pw.toml` | `wover` | WorldWeaver | `21.0.37` | `worldweaver-21.0.37.jar` | CurseForge 1422284 / 10288674 | `both` | libraries | Library BetterNether and BetterEnd worldgen use. |
 | `wunderlib-neoforge.pw.toml` | `wunderlib` | WunderLib | `21.0.12` | `wunderlib-21.0.12.jar` | CurseForge 1422273 / 10241551 | `both` | libraries | Library BetterNether and BetterEnd use. |
 | `xaeros-minimap.pw.toml` | `xaerominimap` | Xaero's Minimap | `26.6.0` | `xaerominimap-neoforge-1.21.1-26.6.0.jar` | CurseForge 263420 / 9067173 | `client` | exploration | Minimap. |

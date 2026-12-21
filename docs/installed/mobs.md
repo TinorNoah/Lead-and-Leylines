@@ -35,6 +35,15 @@ Each mod is listed once. Decision notes stay in [`docs/mods/`](../mods/manifest.
 | Spawn | `spawn-4.0.8-1.21.1.jar` | both | `core`, `mob` | Extra spawn structures and mobs, including the dodo island. |
 | Teal Lib | `teallib-1.3.teal.jar` | both | `library`, `mob` | Library Spawn needs. |
 | Variants&Ventures | `variantsandventures-neoforge-1.0.31-mc1.21.1.jar` | both | `core`, `mob` | Variants of vanilla mobs. |
+| Sea Life | `SeaLife-v21.1.0-mc1.21.1-NeoForge.jar` | both | `core`, `mob`, `world-data` | Ocean and river fish, items, and underwater machinery. |
+
+## Modular Golems
+
+| Mod | File | Side | Tags | What it adds |
+|---|---|---|---|---|
+| Modular Golems | `modulargolems-3.2.3.jar` | both | `core`, `mob`, `world-data` | Customizable crafted golems with modular parts and upgrades. |
+| Golem Magicka | `golemmagicka-1.1.2.jar` | both | `addon`, `magic`, `irons-spells` | Lets Modular Golems cast Iron's Spells. |
+| L2 Library | `l2library-3.0.11.jar` | both | `library`, `mob` | Library Modular Golems and Golem Magicka need. |
 
 ## Folklore
 

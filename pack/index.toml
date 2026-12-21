@@ -190,7 +190,7 @@ hash = "d49d1b6a168f76756b78eda51729dcc2bab77747f7b972afa68568ce0c84b194"
 
 [[files]]
 file = "config/global_packs.toml"
-hash = "58ef3f1f07bccf1bb005aef1701f42757f9a94d021a67082367dcc46c6142880"
+hash = "5adca6a68efe3f3d6627160b138689823be1acd5d7e5e1f6213667d5962ae8e0"
 
 [[files]]
 file = "config/grimsoul-common.toml"
@@ -279,6 +279,11 @@ hash = "0b04f683f10ef0077492a7cac08beac6b4eb01d2d1e5a34db9f9fd05827dae27"
 [[files]]
 file = "config/wover/client.json"
 hash = "a75e7abea77e50cf00112f5548d823e680033c1808db3e1b46117a925a18cc79"
+
+[[files]]
+file = "datapacks/compat-epic-fight-ice-and-fire.pw.toml"
+hash = "7718de3347248e8ece9e1214b780b8b2e602b90fdd283f721c92062c0619aba7"
+metafile = true
 
 [[files]]
 file = "global_packs/required_data/darkloot/README.md"
@@ -4651,6 +4656,11 @@ hash = "c9027529928d0c25dbec9b6029c59282260e5ef7eb89c903ff0c80d81be2c54f"
 metafile = true
 
 [[files]]
+file = "mods/all-of-v.pw.toml"
+hash = "b72120bc224d2120ab608e2fdd9ba2920695e58226c163d07b36a1cad5d025e0"
+metafile = true
+
+[[files]]
 file = "mods/alltheleaks.pw.toml"
 hash = "086cb09b402389a49e01f984e1898dd688b490fba4c42fef9ca274b5dc5f648a"
 metafile = true
@@ -5256,6 +5266,11 @@ hash = "51558d30edf03bd03a74e072f78327308c9dd6de670172b15e872e60d2942ac7"
 metafile = true
 
 [[files]]
+file = "mods/chestwright.pw.toml"
+hash = "81bca2ea5b54677feb23ea3a15a3e0d1da63c026ec0a4149db8df05191261d01"
+metafile = true
+
+[[files]]
 file = "mods/chipped.pw.toml"
 hash = "3024466ae43de66612dc5ec4cfe5b3a273f71cee29fc6940308798a817d561b6"
 metafile = true
@@ -5536,6 +5551,11 @@ hash = "148524955036b90e4544e8f053805154feb6e45d3b7e6f6cc70e7b1a71f9e70c"
 metafile = true
 
 [[files]]
+file = "mods/create-tfmg-x-sbw.pw.toml"
+hash = "9b2c79d4c65834d66668183e6b2e7d8a1310586bdfa099aad3e04110002f7757"
+metafile = true
+
+[[files]]
 file = "mods/create-threaded-trains.pw.toml"
 hash = "5b38747d6ac0f9b216885a6a1d45508354a0ab6077d72510c73b65e147210ca5"
 metafile = true
@@ -5643,6 +5663,11 @@ metafile = true
 [[files]]
 file = "mods/demagnetizer.pw.toml"
 hash = "3e4d1b10ebb9893a70020cb6579a7babc8257a75e56fab5b2983ed0c44d45a4c"
+metafile = true
+
+[[files]]
+file = "mods/destiny-x-tacz.pw.toml"
+hash = "fd3293c5aed9c1f6f1a0a6b8abe5f4fbe24de1d13c20affe7b0aa21f7fd0433e"
 metafile = true
 
 [[files]]
@@ -6116,6 +6141,11 @@ hash = "9aafdd83668c1b903caf0245b0bf2de3bb743befaa78d39e74a95c9933d624ac"
 metafile = true
 
 [[files]]
+file = "mods/golem-magicka.pw.toml"
+hash = "e630e64894a723a0c15b25d4cc56330212b55092b26b3561e3a908983880aa4b"
+metafile = true
+
+[[files]]
 file = "mods/graveless.pw.toml"
 hash = "60f1be8fd343b343a79695c298909cb125f0da4791aba13e153293b4478391e1"
 metafile = true
@@ -6386,6 +6416,11 @@ hash = "cc0c4ba21541c32ee8509ff152385f668d1bda796c18d0bd889b9b74842df533"
 metafile = true
 
 [[files]]
+file = "mods/key-atlas.pw.toml"
+hash = "7473ea542922b791553d9e9d7a17177e630b5fb812ac35dda31a940d13af06f5"
+metafile = true
+
+[[files]]
 file = "mods/keybind-bundles.pw.toml"
 hash = "eaeb7a2dd935df6966439540a9682c8db4eb9a310573a37e1ee44dd2a105865f"
 metafile = true
@@ -6416,6 +6451,11 @@ hash = "031e809b62d4d70a66be3e68ab7deeffba17027bb785c83b95c6dcfd4a4e6a8d"
 metafile = true
 
 [[files]]
+file = "mods/l2library.pw.toml"
+hash = "cd8ec38a8ef519beffbee8a2a0452a0940184f64c9d53d187d9a881da38395f2"
+metafile = true
+
+[[files]]
 file = "mods/laser-bridges-doors.pw.toml"
 hash = "71c3b936e855632bb0aa6561ed6a035c9863f1bbc0a8480c145eb3e16502d038"
 metafile = true
@@ -6441,8 +6481,13 @@ hash = "7da9f19f8e2d0a66dc618ff6ad7063b31218ff01cfbca0930b47d3de8d7af427"
 metafile = true
 
 [[files]]
+file = "mods/let-me-sleep.pw.toml"
+hash = "5fe6a063baafe63f55051b3c8a870b3468ac89fbdd029902f18aeb29db98fe21"
+metafile = true
+
+[[files]]
 file = "mods/leylines-patches.pw.toml"
-hash = "9dfc7c0d0eb2d8ff94258522e3084510a81fd832a88e5269a1bac791c4f0bb4c"
+hash = "da266ab596f8e49b86c7ac574407b9b1b5f5174d16daa23b68fa98d54c950799"
 metafile = true
 
 [[files]]
@@ -6473,6 +6518,11 @@ metafile = true
 [[files]]
 file = "mods/lmft.pw.toml"
 hash = "1b78273918bdbfe66d38f35b6ec2fbaa7e862fb9dca67cc99a725df768365e96"
+metafile = true
+
+[[files]]
+file = "mods/locked-in-slots.pw.toml"
+hash = "1cfe47700268492587d9d436c006970ca8d0ebfb08123f7373cf2a9ff17350e5"
 metafile = true
 
 [[files]]
@@ -6761,6 +6811,11 @@ hash = "ad352efffdd37b46fc9f0f696098c20bce9afb472eb698bb525e29e6fe2b085b"
 metafile = true
 
 [[files]]
+file = "mods/modulargolems.pw.toml"
+hash = "e91b35ae635030513c66375204c78c903b9cbbccf37e576d802a106e931d2e33"
+metafile = true
+
+[[files]]
 file = "mods/moogs-structure-lib.pw.toml"
 hash = "df15d5b82461bad0c7307407ca063cfb075dd21269dfeddcfffc4bac11fa11c8"
 metafile = true
@@ -6933,6 +6988,11 @@ metafile = true
 [[files]]
 file = "mods/omnisequence-transfinite.pw.toml"
 hash = "9a5c033e754eae9115daf8c0ce3d796fd067a2e2c18796b78ded5431d4c49dfe"
+metafile = true
+
+[[files]]
+file = "mods/open-together.pw.toml"
+hash = "92ad495ad184c7e931cbdad19fe438d37782f15ad0e7d005d703d9eaee919a76"
 metafile = true
 
 [[files]]
@@ -7158,6 +7218,11 @@ metafile = true
 [[files]]
 file = "mods/schematic-energistics.pw.toml"
 hash = "ce152ca03652d58dcc60e03e84f3febfd524f081cacdaf00187c740f4e6f76ef"
+metafile = true
+
+[[files]]
+file = "mods/sea-life.pw.toml"
+hash = "46e909a342d1b377db5990142991247748996539ed8f6a3df2a3499287064938"
 metafile = true
 
 [[files]]
@@ -7631,6 +7696,11 @@ hash = "a7541495700ef058dcd41c2a82d904afeb97678777e6bef6a08dc55851abd5da"
 metafile = true
 
 [[files]]
+file = "mods/village-standing.pw.toml"
+hash = "54727421a37a020fa725baf46e7ed93bc0b37b24632679aac92ec3ed35e44cb1"
+metafile = true
+
+[[files]]
 file = "mods/visual-workbench.pw.toml"
 hash = "204bfb2f2c871461138e2526e0ee521985ddfbb01eab388f998cc806a124559b"
 metafile = true
@@ -7663,6 +7733,11 @@ metafile = true
 [[files]]
 file = "mods/wits.pw.toml"
 hash = "47768fb5ae0d0df1dba7d0cce3dfe9b2143142b0e8eda2317ade440d3246944c"
+metafile = true
+
+[[files]]
+file = "mods/worldledger.pw.toml"
+hash = "7cf3d3d1bdd548d609bfcc7358208deaa3192d9b5ab713018a3b5cbc7291cb4e"
 metafile = true
 
 [[files]]
@@ -7861,6 +7936,11 @@ hash = "89c8595f39c210b3a05356c86f822f82512ee0d6ffb165950f0bc2657b7329a7"
 metafile = true
 
 [[files]]
+file = "resourcepacks/the-rcp.pw.toml"
+hash = "9efae3a5ee6e200a2b976b1e38ed42f1906d5e71f25fc4d6162b42c6a09549c2"
+metafile = true
+
+[[files]]
 file = "resourcepacks/true-dovah.pw.toml"
 hash = "1ad88431ea393367fa0a41ff42ac3cce09d804cdcc8dad1d94cf92521425e9e2"
 metafile = true
@@ -7886,13 +7966,28 @@ hash = "978d5eb82734382037f9a2ee7e7c8cfa02306377d2f5d1beaf8de2f0764cf17e"
 metafile = true
 
 [[files]]
+file = "tacz/tacz-classics-reborn.pw.toml"
+hash = "b487ac81837bad8306a942f8e5ba278be2bd624049e3e5d6b308d10b41f6465c"
+metafile = true
+
+[[files]]
 file = "tacz/tacz-cs.pw.toml"
 hash = "a3f65bd27b270f2683275c482b217b8349d008b761fea26fda044d68e3c261e6"
 metafile = true
 
 [[files]]
+file = "tacz/tacz-destiny-gun-pack.pw.toml"
+hash = "7302afe2e3aef90d189ca56171a632c609dc2d84299e91195ebd16e34e2a3a0b"
+metafile = true
+
+[[files]]
 file = "tacz/tacz-mcs2-gunpack.pw.toml"
 hash = "c0bdf4805d1ef510467b99249c13a18159c3cfb7efe33e3036e2377ec032417d"
+metafile = true
+
+[[files]]
+file = "tacz/tacz-weapons-and-tactics.pw.toml"
+hash = "731afc8c3a456f9f3d284259d316b604fb4afc8aa834e46e7a1af554319067f4"
 metafile = true
 
 [[files]]

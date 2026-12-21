@@ -1,0 +1,8 @@
+name = "The Rename Compat Project"
+filename = "The-RCP.zip"
+side = "client"
+
+[download]
+url = "https://mediafilez.forgecdn.net/files/8409/227/The-RCP.zip"
+hash-format = "sha1"
+hash = "e9f13f3406785e8bd5481c9f7b5b5469af378842"

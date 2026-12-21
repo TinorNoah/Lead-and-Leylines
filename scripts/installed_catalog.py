@@ -28,6 +28,7 @@ FOLDER_KIND = {
     "resourcepacks": "resourcepack",
     "tacz": "tacz-pack",
     "pointblank": "pointblank-pack",
+    "datapacks": "datapack",
 }
 
 

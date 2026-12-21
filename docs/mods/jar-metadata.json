@@ -219,6 +219,16 @@
     "version": "1.1.6",
     "version_issue": ""
   },
+  "all-of-v.pw.toml": {
+    "display_name": "All of V",
+    "display_version": "1.0.0",
+    "download_hash": "80dfe7a602916619f2a0fec45e2c9530145dadc5",
+    "filename": "allofv-1.0.0.jar",
+    "fn_version": "1.0.0",
+    "mod_id": "allofv",
+    "version": "1.0.0",
+    "version_issue": ""
+  },
   "alltheleaks.pw.toml": {
     "display_name": "All The Leaks",
     "display_version": "1.1.16+1.21.1-neoforge",
@@ -1429,6 +1439,16 @@
     "version": "2.1.5",
     "version_issue": ""
   },
+  "chestwright.pw.toml": {
+    "display_name": "Chestwright",
+    "display_version": "0.6.1",
+    "download_hash": "5a4e3c8dbcc8271c41e39f61d1778c3a2dfa3487",
+    "filename": "chestwright-0.6.1-mc1.21.1-neoforge.jar",
+    "fn_version": "0.6.1",
+    "mod_id": "chestwright",
+    "version": "0.6.1",
+    "version_issue": ""
+  },
   "chipped.pw.toml": {
     "display_name": "Chipped",
     "display_version": "4.0.2",
@@ -1989,6 +2009,16 @@
     "version": "2.19.6",
     "version_issue": "mismatch"
   },
+  "create-tfmg-x-sbw.pw.toml": {
+    "display_name": "TFMG Aircraft Fuel",
+    "display_version": "1.0.0",
+    "download_hash": "284efd0ffe9e0e32c4a06fc9d4824bb91718c4f4",
+    "filename": "tfmg_aircraft_fuel-1.0.0.jar",
+    "fn_version": "1.0.0",
+    "mod_id": "tfmg_aircraft_fuel",
+    "version": "1.0.0",
+    "version_issue": ""
+  },
   "create-threaded-trains.pw.toml": {
     "display_name": "Create: Threaded Trains",
     "display_version": "1.0.0",
@@ -2207,6 +2237,16 @@
     "fn_version": "0.2.0-beta.1",
     "mod_id": "demagnetizer",
     "version": "0.2.0-beta.1",
+    "version_issue": ""
+  },
+  "destiny-x-tacz.pw.toml": {
+    "display_name": "Destiny X TACZ NeoForged",
+    "display_version": "1.1.0-1.21.1-neoforge",
+    "download_hash": "4372f0dde94846d0aec222bd8e4043051e994aac",
+    "filename": "Destiny-X-TACZ-1.1.0-1.21.1-neoforge.jar",
+    "fn_version": "1.1.0",
+    "mod_id": "dap",
+    "version": "1.1.0-1.21.1-neoforge",
     "version_issue": ""
   },
   "dimstorage.pw.toml": {
@@ -3149,6 +3189,16 @@
     "version": "1.21-2.2-neoforge",
     "version_issue": ""
   },
+  "golem-magicka.pw.toml": {
+    "display_name": "Golem Magicka",
+    "display_version": "1.1.2",
+    "download_hash": "df98ba2cf46bf93cae9c8082d30ead9fb369bbda",
+    "filename": "golemmagicka-1.1.2.jar",
+    "fn_version": "1.1.2",
+    "mod_id": "golemmagicka",
+    "version": "1.1.2",
+    "version_issue": ""
+  },
   "graveless.pw.toml": {
     "display_name": "Graveless",
     "display_version": "1.4.0",
@@ -3689,6 +3739,16 @@
     "version": "2.0.2",
     "version_issue": ""
   },
+  "key-atlas.pw.toml": {
+    "display_name": "Key Atlas",
+    "display_version": "1.7.1",
+    "download_hash": "e295514d450d8a798afc0d4b84c4faa488d14b90",
+    "filename": "keyatlas-neoforge-1.7.1-mc1.21.1.jar",
+    "fn_version": "1.7.1",
+    "mod_id": "keyatlas",
+    "version": "1.7.1",
+    "version_issue": ""
+  },
   "keybind-bundles.pw.toml": {
     "display_name": "KeyBind Bundles",
     "display_version": "1.5.0",
@@ -3749,6 +3809,16 @@
     "version": "2101.7.2-build.381",
     "version_issue": ""
   },
+  "l2library.pw.toml": {
+    "display_name": "L2Library",
+    "display_version": "3.0.11",
+    "download_hash": "0b6e8f06dd3a48d80fa93f655b6450a2bb30b7b6",
+    "filename": "l2library-3.0.11.jar",
+    "fn_version": "3.0.11",
+    "mod_id": "l2library",
+    "version": "3.0.11",
+    "version_issue": ""
+  },
   "laser-bridges-doors.pw.toml": {
     "display_name": "Laser Bridges",
     "display_version": "6.3",
@@ -3799,14 +3869,24 @@
     "version": "1.26.11.1",
     "version_issue": ""
   },
+  "let-me-sleep.pw.toml": {
+    "display_name": "Let Me Sleep",
+    "display_version": "21.1.0",
+    "download_hash": "7992248cc56a5071e50c0dce4b28152d5a310d2e",
+    "filename": "LetMeSleep-v21.1.0-mc1.21.1-NeoForge.jar",
+    "fn_version": "21.1.0",
+    "mod_id": "letmesleep",
+    "version": "21.1.0",
+    "version_issue": ""
+  },
   "leylines-patches.pw.toml": {
     "display_name": "Lead and Leylines Patches",
-    "display_version": "0.2.9",
-    "download_hash": "96dab20e023f0eab00a984b6164b1a9d60d57f06219ac49c61593b3aee1485db",
-    "filename": "leylines-patches-0.2.9.jar",
-    "fn_version": "0.2.9",
+    "display_version": "0.2.10",
+    "download_hash": "ec3ba89bcf11a749c3494176087561aa8708ce61cacd1f940289df2f8ba24030",
+    "filename": "leylines-patches-0.2.10.jar",
+    "fn_version": "0.2.10",
     "mod_id": "leylines_patches",
-    "version": "0.2.9",
+    "version": "0.2.10",
     "version_issue": ""
   },
   "library-ferret.pw.toml": {
@@ -3867,6 +3947,16 @@
     "fn_version": "1.1.1+1.21.9",
     "mod_id": "lmft",
     "version": "1.1.1+1.21.9",
+    "version_issue": ""
+  },
+  "locked-in-slots.pw.toml": {
+    "display_name": "Locked In Slots",
+    "display_version": "21.1.0",
+    "download_hash": "9086d0acb6808551b784242489ca956e63f13eb5",
+    "filename": "LockedInSlots-v21.1.0-1.21.1-NeoForge.jar",
+    "fn_version": "21.1.0",
+    "mod_id": "lockedinslots",
+    "version": "21.1.0",
     "version_issue": ""
   },
   "lodestone.pw.toml": {
@@ -4439,6 +4529,16 @@
     "version": "13.2.7",
     "version_issue": ""
   },
+  "modulargolems.pw.toml": {
+    "display_name": "Modular Golems",
+    "display_version": "3.2.3",
+    "download_hash": "da44c106d6f891ab638c435abc1f0217f653a63f",
+    "filename": "modulargolems-3.2.3.jar",
+    "fn_version": "3.2.3",
+    "mod_id": "modulargolems",
+    "version": "3.2.3",
+    "version_issue": ""
+  },
   "moogs-structure-lib.pw.toml": {
     "display_name": "Moog's Structure Lib",
     "display_version": "4.1.1",
@@ -4787,6 +4887,16 @@
     "fn_version": "21.3.1.3",
     "mod_id": "molecularmanipulator",
     "version": "21.3.1.3",
+    "version_issue": ""
+  },
+  "open-together.pw.toml": {
+    "display_name": "Open Together",
+    "display_version": "21.1.2",
+    "download_hash": "f56ea5e1d51b203f42d9ed4b13190a58f308736d",
+    "filename": "OpenTogether-v21.1.2-mc1.21.1-NeoForge.jar",
+    "fn_version": "21.1.2",
+    "mod_id": "opentogether",
+    "version": "21.1.2",
     "version_issue": ""
   },
   "openblocks-elevator.pw.toml": {
@@ -5237,6 +5347,16 @@
     "fn_version": "1.5.6",
     "mod_id": "schematicenergistics",
     "version": "1.5.6",
+    "version_issue": ""
+  },
+  "sea-life.pw.toml": {
+    "display_name": "Sea Life",
+    "display_version": "21.1.0",
+    "download_hash": "5c3dda0e5706bf6720427697bd0e6f9169908682",
+    "filename": "SeaLife-v21.1.0-mc1.21.1-NeoForge.jar",
+    "fn_version": "21.1.0",
+    "mod_id": "sealife",
+    "version": "21.1.0",
     "version_issue": ""
   },
   "searchables.pw.toml": {
@@ -6179,6 +6299,16 @@
     "version": "2.2.0",
     "version_issue": ""
   },
+  "village-standing.pw.toml": {
+    "display_name": "Village Standing",
+    "display_version": "1.10.1",
+    "download_hash": "3bd805ddca7baab654bd0295624693399cfd8631",
+    "filename": "village_standing-neoforge-1.10.1-mc1.21.1.jar",
+    "fn_version": "1.10.1",
+    "mod_id": "village_standing",
+    "version": "1.10.1",
+    "version_issue": ""
+  },
   "visual-workbench.pw.toml": {
     "display_name": "Visual Workbench",
     "display_version": "21.1.2",
@@ -6247,6 +6377,16 @@
     "fn_version": "1.3.1",
     "mod_id": "wits",
     "version": "1.3.1",
+    "version_issue": ""
+  },
+  "worldledger.pw.toml": {
+    "display_name": "WorldLedger",
+    "display_version": "1.9.1",
+    "download_hash": "348f87f96ecc946ef01df96d3a643c3691a55b3e",
+    "filename": "worldledger-neoforge-1.9.1-mc1.21.1.jar",
+    "fn_version": "1.9.1",
+    "mod_id": "worldledger",
+    "version": "1.9.1",
     "version_issue": ""
   },
   "worldweaver-neoforge.pw.toml": {

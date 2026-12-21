@@ -38,3 +38,6 @@ Each mod is listed once. Decision notes stay in [`docs/mods/`](../mods/manifest.
 | NeoAuth | `NeoAuth-1.21.1-1.0.1.jar` | client | `core`, `client-qol` | Microsoft auth helper. |
 | Collective | `collective-1.21.1-9.5.jar` | client | `library`, `client-qol` | Serilum's shared config and utility library Simple Menu uses. |
 | Another Config Manager | `another_config_manager-1.1.0.0.0-neoforge-1.21.1.jar` | both | `core`, `client-qol` | In-game browser and editor for every mod config. Required on servers by Iskandert's Library. |
+| Key Atlas | `keyatlas-neoforge-1.7.1-mc1.21.1.jar` | client | `core`, `client-qol` | Visual keyboard and mouse keybind screen. Client only. |
+| Locked In Slots | `LockedInSlots-v21.1.0-1.21.1-NeoForge.jar` | client | `core`, `client-qol` | Locks inventory slots to prevent accidents. Client only. |
+| The Rename Compat Project | `The-RCP.zip` | client | `resource-pack`, `client-qol` | Resource pack. Consistent item and block naming across 33 installed mods. |

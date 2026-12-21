@@ -33,6 +33,7 @@ This file lists **only mods that are not in `pack/mods/`**.
 | Apothic Category Compat | Removed 2026-09-27. Its loot-category data map hard-referenced absent Alex's Caves / Cataclysm / Undergarden items (boot DataMapLoader ERROR). Pack datapack `lead-leylines-load-fixes` keeps the in-pack bow overrides (Alex's Mobs blasters, Born in Chaos pumpkin gun, Twilight Forest block-and-chain / cube). Affix-blacklist config from that jar is gone; use Apotheosis datapacks if needed. |
 | StructureOverlapless (`1451998`) | Held 2026-10-01 after research. Wraps `ChunkGenerator#tryGenerateStructure` with a MixinExtras `@WrapOperation`; Structurify 2.0.42 already wraps the same method with `@WrapMethod`, and both use `defaultRequire: 1`, so a lost injection point is a boot crash. Project is 0-star with no README, the 1.21.1 NeoForge file (`7722759`, not the Fabric `7722840`) had 0 downloads, and its in-memory structure index is cleared on every `LevelEvent.Save`, so on a live server the guarantee only holds within a session. Structurify spacing 2.0 already halves density. Revisit with a smoke test that boots the server with both mixins and a worldgen bench. |
 | Ice and Fire CE × Epic Fight Armor Compat (`1634414`) | Removed 2026-11-14. Only 1.21.1 NeoForge file is `1.0.0` (`8552314`), which requires `iceandfire` `[2.1-beta.1, 2.2)` while the pack is on CE **2.2**. Check CurseForge again around **2026-11-21** for a build that accepts `2.2`; do not re-add until then. |
+| Player System - Leveling, Skills, Gates & Tower (`1774060`) | Deferred 2026-12-21 for a future addition. Progression/leveling/gates/tower system; needs a balance and FTB Quests integration pass before adding. |
 
 ## Overlaps something already in the pack
 
@@ -49,6 +50,8 @@ This file lists **only mods that are not in `pack/mods/`**.
 | Performance Tweaks | Same project as Adaptive Performance Tweaks (listed twice in the original doc). |
 | Better Sparse Structures | Same structure-spacing job as Structurify. Do not stack. |
 | Structure Compass | Same structure-finding job as Explorer's Compass. Dropped 2026-09-24. Do not re-add. |
+| Enchanting Infuser (`551151`) | Skipped 2026-12-21. Overlaps Apothic Enchanting. |
+| Diagonal Fences (`458048`), Diagonal Windows (`891328`), Diagonal Walls (`969422`) | Skipped 2026-12-21. High blockstate/chunk-mesh overhead across 645+ mods. |
 
 ## Needs a parent mod we have not ported
 

@@ -50,6 +50,10 @@ Each mod is listed once. Decision notes stay in [`docs/mods/`](../mods/manifest.
 | [TaCZ] CS+ | `csplus-1.3.1-hotfix2.zip` | both | `content-pack`, `guns`, `tacz` | CS+ gun pack. |
 | [TaCZ]MCS2 gunpack | `MCS2_Gunpack_v1.0.4_AWP_tacz1.1.4_hotfix3.zip` | both | `content-pack`, `guns`, `tacz` | MCS2 gun pack. |
 | [TACZ Addons] Daffa's Arsenal | `daffas_arsenal-4.0.0_neoforge.jar` | both | `content-pack`, `guns`, `tacz` | Daffa's Arsenal gun pack. |
+| Destiny X TaCZ | `Destiny-X-TACZ-1.1.0-1.21.1-neoforge.jar` | both | `addon`, `guns`, `tacz` | Adds perk mechanics for the Destiny TaCZ gun pack. |
+| [TaCZ] Weapons and Tactics | `WaT-Fifth-Gate.zip` | both | `content-pack`, `guns`, `tacz` | Weapons and Tactics (WaT) gun pack. |
+| [TaCZ] Destiny Gun Pack for Minecraft | `Destiny_GunPack_v1.6.0.zip` | both | `content-pack`, `guns`, `tacz` | Destiny weapon pack for TaCZ. |
+| [TACZ] classics reborn | `1.21.1NeoForge-TACZ1.2.0-Arcana1.4.2-CCRP_1.1.7_hotfix4.zip` | both | `content-pack`, `guns`, `tacz` | Classics Reborn gun pack for TaCZ. |
 
 ## Vic's Point Blank
 
@@ -67,3 +71,4 @@ Each mod is listed once. Decision notes stay in [`docs/mods/`](../mods/manifest.
 | Mod | File | Side | Tags | What it adds |
 |---|---|---|---|---|
 | [SBW] Superb Warfare | `superbwarfare-0.8.9.2-hotfix-mc1.21.1-e0c2b27f.jar` | both | `core`, `guns`, `transport`, `world-data` | Guns, cannons, and ground vehicles. A third firearm system beside TaCZ and Point Blank. |
+| Create TFMG x SBW | `tfmg_aircraft_fuel-1.0.0.jar` | both | `compat`, `tech`, `create` | Lets TFMG Kerosene fuel Superb Warfare vehicles via a fuel dispenser. |

@@ -25,6 +25,7 @@ Each mod is listed once. Decision notes stay in [`docs/mods/`](../mods/manifest.
 | Epic Fight:BK's Armaments | `er_animations-6.1.1-neoforge.jar` | both | `addon`, `melee`, `epic-fight` | Extra Epic Fight weapons and movesets. |
 | Cataclysm epicfight stun compat | `cataclysm_epicfight_stun_compat-1.1.jar` | both | `compat`, `melee`, `boss`, `epic-fight` | Applies Epic Fight hit-stun to L_Ender's Cataclysm boss attacks. |
 | epicfight global stun | `epicfight_globalstun-neoforge-1.21.1-1.5.jar` | both | `library`, `melee`, `epic-fight` | Global Epic Fight stun library used by Cataclysm stun compat. |
+| Compat Ice and Fire/Community Edition + Epic Fight + Weapons of Miracles | `IceAndFire_fight.zip` | both | `compat`, `melee`, `epic-fight` | Datapack. Epic Fight and Weapons of Miracles movesets for Ice and Fire weapons. |
 
 ## Movement
 

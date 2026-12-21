@@ -106,6 +106,10 @@ mods = [
   { file = "tacz-cs.pw.toml", blurb = "CS+ gun pack.", tags = ["content-pack", "guns", "tacz"] },
   { file = "tacz-mcs2-gunpack.pw.toml", blurb = "MCS2 gun pack.", tags = ["content-pack", "guns", "tacz"] },
   { file = "tacz-addons-daffas-arsenal.pw.toml", blurb = "Daffa's Arsenal gun pack.", tags = ["content-pack", "guns", "tacz"] },
+  { file = "destiny-x-tacz.pw.toml", blurb = "Adds perk mechanics for the Destiny TaCZ gun pack.", tags = ["addon", "guns", "tacz"] },
+  { file = "tacz-weapons-and-tactics.pw.toml", blurb = "Weapons and Tactics (WaT) gun pack.", tags = ["content-pack", "guns", "tacz"] },
+  { file = "tacz-destiny-gun-pack.pw.toml", blurb = "Destiny weapon pack for TaCZ.", tags = ["content-pack", "guns", "tacz"] },
+  { file = "tacz-classics-reborn.pw.toml", blurb = "Classics Reborn gun pack for TaCZ.", tags = ["content-pack", "guns", "tacz"] },
 ]
 
 [[category.group]]
@@ -123,6 +127,7 @@ mods = [
 name = "Superb Warfare"
 mods = [
   { file = "superb-warfare.pw.toml", blurb = "Guns, cannons, and ground vehicles. A third firearm system beside TaCZ and Point Blank.", tags = ["core", "guns", "transport", "world-data"] },
+  { file = "create-tfmg-x-sbw.pw.toml", blurb = "Lets TFMG Kerosene fuel Superb Warfare vehicles via a fuel dispenser.", tags = ["compat", "tech", "create"] },
 ]
 
 [[category]]
@@ -150,6 +155,7 @@ mods = [
   { file = "epic-fight-bks-armaments.pw.toml", blurb = "Extra Epic Fight weapons and movesets.", tags = ["addon", "melee", "epic-fight"] },
   { file = "cataclysm-epicfight-stun-compat.pw.toml", blurb = "Applies Epic Fight hit-stun to L_Ender's Cataclysm boss attacks.", tags = ["compat", "melee", "boss", "epic-fight"] },
   { file = "epicfight-global-stun.pw.toml", blurb = "Global Epic Fight stun library used by Cataclysm stun compat.", tags = ["library", "melee", "epic-fight"] },
+  { file = "compat-epic-fight-ice-and-fire.pw.toml", blurb = "Datapack. Epic Fight and Weapons of Miracles movesets for Ice and Fire weapons.", tags = ["compat", "melee", "epic-fight"] },
 ]
 
 [[category.group]]
@@ -261,6 +267,15 @@ mods = [
   { file = "spawn-mod.pw.toml", blurb = "Extra spawn structures and mobs, including the dodo island.", tags = ["core", "mob"] },
   { file = "teallib.pw.toml", blurb = "Library Spawn needs.", tags = ["library", "mob"] },
   { file = "variants-and-ventures.pw.toml", blurb = "Variants of vanilla mobs.", tags = ["core", "mob"] },
+  { file = "sea-life.pw.toml", blurb = "Ocean and river fish, items, and underwater machinery.", tags = ["core", "mob", "world-data"] },
+]
+
+[[category.group]]
+name = "Modular Golems"
+mods = [
+  { file = "modulargolems.pw.toml", blurb = "Customizable crafted golems with modular parts and upgrades.", tags = ["core", "mob", "world-data"] },
+  { file = "golem-magicka.pw.toml", blurb = "Lets Modular Golems cast Iron's Spells.", tags = ["addon", "magic", "irons-spells"] },
+  { file = "l2library.pw.toml", blurb = "Library Modular Golems and Golem Magicka need.", tags = ["library", "mob"] },
 ]
 
 [[category.group]]
@@ -643,6 +658,7 @@ mods = [
   { file = "trashslot.pw.toml", blurb = "Trash slot in the inventory.", tags = ["core", "storage"] },
   { file = "dimstorage.pw.toml", blurb = "Dimensional chests and tanks.", tags = ["core", "storage", "world-data"] },
   { file = "edivadlib.pw.toml", blurb = "Library DimStorage needs.", tags = ["library", "storage"] },
+  { file = "chestwright.pw.toml", blurb = "Unifies nearby chests behind one searchable menu via a Chestwright Core.", tags = ["core", "storage", "world-data"] },
 ]
 
 [[category.group]]
@@ -1047,6 +1063,10 @@ mods = [
   { file = "heyberryshutup.pw.toml", blurb = "Villagers stop taking berry bush damage.", tags = ["core", "gameplay"] },
   { file = "tool-belt.pw.toml", blurb = "A second belt for tools and weapons.", tags = ["core", "gameplay"] },
   { file = "visual-workbench.pw.toml", blurb = "Items stay on the crafting table.", tags = ["core", "gameplay"] },
+  { file = "let-me-sleep.pw.toml", blurb = "Customizable sleeping, waking, and bed rules.", tags = ["core", "gameplay"] },
+  { file = "open-together.pw.toml", blurb = "Opens matching double doors, trapdoors, and fence gates together.", tags = ["core", "gameplay"] },
+  { file = "village-standing.pw.toml", blurb = "Village reputation affecting trade prices and iron golem behavior.", tags = ["core", "gameplay"] },
+  { file = "all-of-v.pw.toml", blurb = "Kitchen-sink mod adding a wide variety of content.", tags = ["core", "gameplay", "world-data"] },
 ]
 
 [[category.group]]
@@ -1095,6 +1115,7 @@ mods = [
 name = "Books"
 mods = [
   { file = "patchouli.pw.toml", blurb = "In-game guide books.", tags = ["core", "info"] },
+  { file = "worldledger.pw.toml", blurb = "Personal survival journal logging discoveries, chest contents, and deaths.", tags = ["core", "info"] },
 ]
 
 [[category.group]]
@@ -1204,6 +1225,9 @@ mods = [
   { file = "neoauth.pw.toml", blurb = "Microsoft auth helper.", tags = ["core", "client-qol"] },
   { file = "collective.pw.toml", blurb = "Serilum's shared config and utility library Simple Menu uses.", tags = ["library", "client-qol"] },
   { file = "another-config-manager.pw.toml", blurb = "In-game browser and editor for every mod config. Required on servers by Iskandert's Library.", tags = ["core", "client-qol"] },
+  { file = "key-atlas.pw.toml", blurb = "Visual keyboard and mouse keybind screen. Client only.", tags = ["core", "client-qol"] },
+  { file = "locked-in-slots.pw.toml", blurb = "Locks inventory slots to prevent accidents. Client only.", tags = ["core", "client-qol"] },
+  { file = "the-rcp.pw.toml", blurb = "Resource pack. Consistent item and block naming across 33 installed mods.", tags = ["resource-pack", "client-qol"] },
 ]
 
 [[category]]

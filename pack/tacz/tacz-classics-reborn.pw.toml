@@ -1,0 +1,8 @@
+name = "[TACZ] classics reborn"
+filename = "1.21.1NeoForge-TACZ1.2.0-Arcana1.4.2-CCRP_1.1.7_hotfix4.zip"
+side = "both"
+
+[download]
+url = "https://mediafilez.forgecdn.net/files/9629/304/1.21.1NeoForge-TACZ1.2.0-Arcana1.4.2-CCRP_1.1.7_hotfix4.zip"
+hash-format = "sha1"
+hash = "98a6a0b3bc57141b3a22c11426a82f9bc2a2d4b6"

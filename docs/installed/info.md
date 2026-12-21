@@ -32,6 +32,7 @@ Each mod is listed once. Decision notes stay in [`docs/mods/`](../mods/manifest.
 | Mod | File | Side | Tags | What it adds |
 |---|---|---|---|---|
 | Patchouli | `Patchouli-1.21.1-93-NEOFORGE.jar` | both | `core`, `info` | In-game guide books. |
+| WorldLedger | `worldledger-neoforge-1.9.1-mc1.21.1.jar` | both | `core`, `info` | Personal survival journal logging discoveries, chest contents, and deaths. |
 
 ## Tooltips and toasts
 
