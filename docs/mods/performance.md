@@ -69,7 +69,7 @@ Target is whatever Minecraft + NeoForge are in [`pack/pack.toml`](../../pack/pac
 | Leaky | `leaky-1.21-3.8.jar` | both | Item cluster alerts, `/leaky` OP diagnostics, and item-physics throttling; `pack/config/leaky.json` sets auto-delete thresholds to `1000000` so player/Create drops are never deleted. |
 | fix GPU memory leak | `gpumemleakfix-1.21-1.8.jar` | client | `RenderTargetMixin.finalize()` cleans up GC'd OpenGL FBOs/textures that skipped `destroyBuffers()`. |
 | C2ME | `c2me-neoforge-mc1.21.1-0.4.0-alpha.0.124.jar` | both | Threaded chunk gen/IO. Alpha. OpenCL module not shipped. |
-| Just Enough Threads | `justenoughthreads-0.14.10-1.21.1.jar` | client | Off-thread JEI startup & budgeted ingredient search (`justenoughthreads-client.toml`). |
+| Just Enough Threads | `justenoughthreads-0.15.0-1.21.1.jar` | client | Off-thread JEI startup & budgeted ingredient search (`justenoughthreads-client.toml`; `parallelVanillaRecipes = true`, 5 absent `mainThreadPlugins` trimmed). |
 | Observable | `observable-5.4.4.jar` | both | In-game TPS/block-entity lag profiler. |
 | spark | `spark-1.10.124-neoforge.jar` | both | CPU, tick, and heap profiler for client and server. |
 | Client Tweaks | `clienttweaks-neoforge-1.21.1-21.1.16.jar` | client | Client-only GUI/input tweaks (`side = "client"` fixed from `"both"`). |

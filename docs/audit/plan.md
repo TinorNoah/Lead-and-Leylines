@@ -340,3 +340,18 @@ Re-prioritized strictly by **in-game runtime impact** (FPS, 1% lows, frame-time 
 | **6** | **Shaders-ON PBR `_s.png` Stripping (`BetterEnd` 216, `Ars Elemental` 2, `Voltex` 1, `Reinhardt's HBM` 1)** | Verified in Iris bytecode (`AtlasPBRLoader`): any `_s.png` texture forces an entire `16384×16384` `specularAtlas` (`+1.33 GiB` VRAM/unified RAM) whenever Iris shaders are ON. | **`-1.33 GiB` GPU/unified RAM when Shaders are ON** (zero impact OFF). | Decide after measuring Scenario D (`ComplementaryReimagined_r5.10.1.zip`). |
 | **7** | **`EXP-1`: `ServerCore` (`1.5.19+1.21.1`, chunk options OFF, `lobotomize-villagers` + `dynamic` ON)** | Unproven alongside installed `C2ME` + `Lithium`; beneficial only if Combat/Base Spark `Server thread` profiles show entity/villager AI dominating MSPT. | Conditional TPS/MSPT improvement in dense entity/villager setups; high `ServerChunkCache` mixin conflict risk if chunk opts aren't off. | Gate strictly on standalone `suite_main` `C_combat` & `B_base` Spark `Server thread` MSPT data. |
 | **Parked** | **`MED-0` reload phase, `Punchy` (`ResourcePackGeoRegistry`), `Elysium API` (`ConditionalAssetsHelper`), `MED-3` (`Fast IP Ping`)** | Boot-only / title-screen reload or multiplayer-ping UI items (`~25–66 s` title boot). | **0** sustained in-game FPS/MSPT impact. | **Parked** per Dec 8 goal change (revisit only if boot time becomes a priority again). |
+
+---
+
+## 8. Executed `leylines_patches` `0.2.14` & Config Tuning (`673` mods, Dec 21, 2026)
+
+| Item | Change | Verified Result |
+|---|---|---|
+| **`MoreCulling` lazy shape cache** | `ClientMoreCullingLazyShapeCacheMixin` (`0.2.14`) | `BlockStateModelLoader` warnings **`2,131 → 0`**; title-screen boot **`230.391 s → 202.278 s`** (`-28.1 s`). |
+| **`Patako's Bosses` config rewrite loop** | `PatakosBossesConfigPathMixin` (`0.2.14`) | `patakos_bosses.toml is not correct` FileWatcher warnings **`87 → 0`** on client & dedicated server (`[botin]` → `fijo`). |
+| **`TaCZ Tactical Breaching` guards** | `ClientTacticalBreachingHeatGuardMixin` + `TacticalBreachingGunshotLogMixin` (`0.2.14`) | Guards unloaded `ENABLE_WEAPON_HEAT.get()` on tick and gates `handleGunEvent` `LOGGER.info` spam behind `debugEnabled()`. |
+| **`Iris` blocks specular PBR skip** | `ClientIrisSkipBlocksSpecularMixin` (`0.2.14`) | Skips `PBRType.SPECULAR` for `blocks.png-atlas` (`~682 MiB` VRAM savings with shaders ON; `-Dleylines.skipBlocksSpecularAtlas=false` restores). Shaders-ON visual check open. |
+| **`MED-5` Java 21 G1GC** | `pack/user_jvm_args.txt` | `MaxGCPauseMillis=50`, `G1HeapRegionSize=32M`, `G1NewSizePercent=20`, `G1ReservePercent=20`. Dedicated server `Done (13.096s)!`. |
+| **`MED-2` + `EXP-3` (`JET 0.15.0`)** | `pack/config/justenoughthreads-client.toml` | Trimmed 5 absent `mainThreadPlugins`; enabled `parallelVanillaRecipes = true`; synced JET `0.15.0` comments. `twilightforest:jei_plugin` `88.2 s → 37.34 s`; `farmersdelight:jei_plugin` `106.5 s → 14.22 s`. *(Note: unrelated `kryzenth:jei_plugin` NPE on `SpawnEggItem.getType(null)` observed.)* |
+| **`EXP-2` (`ModernFix 5.28.0`)** | `pack/config/modernfix-mixins.properties` | Enabled `mixin.perf.deduplicate_location=true` and `mixin.perf.dynamic_entity_renderers=true` (GA stability). Loaded cleanly in-world with 0 errors. |
+| **Client memory floor** | `README.md` | Singleplayer (`673` mods) measured at **`8,772 MB`** after world load (`~6.33 GiB` title live heap). Both `8M` and `32M` G1GC thrash Full GC at `8192 MiB` (`55–61` Full GCs); `10240 MiB` (`10 GB`) drops that to `4` Full GCs. |

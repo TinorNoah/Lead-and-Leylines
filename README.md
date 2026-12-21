@@ -17,7 +17,7 @@ Copied from [`pack/pack.toml`](pack/pack.toml). Change that file when bumping; d
 | Mod loader | NeoForge 21.1.268 |
 | Java | 21 (`pack/user_jvm_args.txt`: `-XX:+UseG1GC`) |
 | Packwiz format | packwiz:1.1.0 |
-| Mods | 644 mods (`both`: 552, `client`: 92) + 16 resource packs, 3 shader packs, 3 TaCZ packs, 4 Point Blank packs across tech, magic, bosses, weapons, worldgen, and optimization (see [docs/mods/manifest.md](docs/mods/manifest.md) and [docs/installed/](docs/installed/README.md)) |
+| Mods | 673 mods (`both`: 579, `client`: 94) + 17 resource packs, 3 shader packs, 6 TaCZ packs, 4 Point Blank packs, 1 datapack across tech, magic, bosses, weapons, worldgen, and optimization (see [docs/mods/manifest.md](docs/mods/manifest.md) and [docs/installed/](docs/installed/README.md)) |
 
 A git tag `vX.Y.Z` must match pack version `X.Y.Z`. Tags `v0.0.1`–`v0.0.9` already shipped as 1.20.1 Forge; do not reuse them. The first 1.21.1 NeoForge GitHub/store ship is `v0.1.0`.
 
@@ -33,9 +33,11 @@ Prism and other launchers must use the Minecraft version and NeoForge version in
 
 ### Memory
 
-Allocate **8 GB (`8192 MB`)** on **16 GB** machines, and **10–12 GB** on **24–32 GB+** machines or when running shaders / high render distance. Do not allocate your entire system RAM (and avoid `9–12 GB` on a `16 GB` machine, especially macOS unified memory): the JVM needs ~2 GB of native memory on top of the Java heap, plus GPU texture atlases and OS memory, and over-allocating triggers launcher low-memory stalls and heavy swap paging. The dedicated server reserves 2 GB below its container limit for this reason (see [`server/run.sh`](server/run.sh)).
+- **Singleplayer (recommended):** Allocate **10 GB (`10240 MB`)**. On the 673-mod pack, title-screen live heap after GC is **~6.33 GB**, and singleplayer with the integrated server + JEI reaches **~8.77 GB** (`Check Engine: using 8772 MB of 10240 MB after loading`). At `8192 MB`, singleplayer hits sustained Full GC thrashing (`55–61` Full GCs before world entry).
+- **Multiplayer only (minimum on 16 GB systems):** **8 GB (`8192 MB`)** works with browsers/Discord closed (`~6.33 GB` live heap at the title screen, zero `EnsureAvailableMemory` pre-launch pauses on 16 GB macOS unified memory).
+- **24–32 GB+ systems or shaders:** **10–12 GB** (`-XX:+UseG1GC` from [`pack/user_jvm_args.txt`](pack/user_jvm_args.txt), or optionally Java 21 Generational ZGC on `12 GB+`: `-XX:+UseZGC -XX:+ZGenerational -XX:+AlwaysPreTouch -Dfml.loginTimeout=150 -Dfml.readTimeout=150`).
 
-Where the numbers come from: both sides are measured. Across the runs in [`docs/smoke-runs/`](docs/smoke-runs/), the dedicated server's resident memory after worldgen peaks at about 7.4 GB inside an 8 GB container. On a 16 GB Apple Silicon Mac running Prism (`docs/audit/client-boot-baseline-8192.json` vs `docs/audit/client-boot-baseline.json`), **`8192 MB`** booted ~20.8 s faster on average (`286.41 s` vs `307.20 s` ModernFix mean) and eliminated Prism `EnsureAvailableMemory` pre-launch pauses that occurred at `9216 MB`, while steady-state client + integrated-server retained heap is **5.9–6.3 GB** (`AllTheLeaks` post-GC evaluations).
+Do not allocate your entire system RAM: the JVM needs ~2 GB of native memory on top of the Java heap, plus GPU texture atlases and OS memory. The dedicated server reserves 2 GB below its container limit for this reason (see [`server/run.sh`](server/run.sh)).
 
 To check what you actually have: F3 shows allocated memory in the top-left. If allocated and used are close together and the number is at your cap, you are out of RAM.
 
