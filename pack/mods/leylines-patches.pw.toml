@@ -1,8 +1,8 @@
 name = "Lead and Leylines Patches"
-filename = "leylines-patches-0.2.11.jar"
+filename = "leylines-patches-0.2.12.jar"
 side = "both"
 
 [download]
-url = "https://github.com/TinorNoah/Lead-and-Leylines-Patches/releases/download/patches-v0.2.11/leylines-patches-0.2.11.jar"
+url = "https://github.com/TinorNoah/Lead-and-Leylines-Patches/releases/download/patches-v0.2.12/leylines-patches-0.2.12.jar"
 hash-format = "sha256"
-hash = "db671921ab8c6a2afad29a2c36ef6faeee647a234ff5efa31787c286f2f592b3"
+hash = "c75bc161cf9e65e5c6f743ea6333cc15ceadbc31af4deac67e204e77506c8964"

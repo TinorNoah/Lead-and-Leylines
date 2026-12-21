@@ -3921,12 +3921,12 @@
   },
   "leylines-patches.pw.toml": {
     "display_name": "Lead and Leylines Patches",
-    "display_version": "0.2.11",
-    "download_hash": "db671921ab8c6a2afad29a2c36ef6faeee647a234ff5efa31787c286f2f592b3",
-    "filename": "leylines-patches-0.2.11.jar",
-    "fn_version": "0.2.11",
+    "display_version": "0.2.12",
+    "download_hash": "c75bc161cf9e65e5c6f743ea6333cc15ceadbc31af4deac67e204e77506c8964",
+    "filename": "leylines-patches-0.2.12.jar",
+    "fn_version": "0.2.12",
     "mod_id": "leylines_patches",
-    "version": "0.2.11",
+    "version": "0.2.12",
     "version_issue": ""
   },
   "library-ferret.pw.toml": {
