@@ -23,6 +23,7 @@ Minecraft 1.20.1 Forge history lives on branch `forge-1.20.1` (tag `archive/forg
 
 ### Added
 
+- Added **Titam Library** (`1.0.4`, `both`), required core library for **Hephaestus Forge** and **Hephaestus Tools** `1.1.0`.
 - Added first-launch `pack/config/defaultoptions/options.txt` (`renderDistance: 12`, `simulationDistance: 8`, `mipmapLevels: 4`, `maxFps: 120`, VSync on).
 - Added **spark** (`1.10.124`, `both`) for CPU, tick, and heap profiling alongside **Observable**.
 - Added first-launch **JEI** client default (`tooltipSearchMode = REQUIRE_PREFIX`) under `pack/config/defaultoptions/extra/config/jei/client/default/jei-client.ini`.
@@ -30,12 +31,16 @@ Minecraft 1.20.1 Forge history lives on branch `forge-1.20.1` (tag `archive/forg
 
 ### Changed
 
+- Bumped **NeoForge** from `21.1.267` to `21.1.268` (required by **Agritech: Evolved** `1.1.0.9`).
+- Unpinned and updated **Sodium** (`0.8.15`) and **Sodium Extra** (`0.9.7`) after **Iceberg** (`1.3.3`) and **TaCZ** (`1.2.0-hotfix2`, bundled `SimpleBedrockModel` `2.6.4`) resolved the `0.8.14-beta.3` incompatibility checks.
+- Updated 139 non-pinned mods, 2 resource packs (`FA-All_Extensions-v1.10.3.zip`, `AmbientSound6_R17.zip`, mirrored in `global_packs.toml`), and `[TACZ Addons] Daffa's Arsenal` (`4.0.0`), including **Just Enough Threads** (`0.15.0`), **GeckolibBetterFPS** (`1.1.0`), **Create Better FPS** (`1.1.6`), **AsyncParticles** (`21.1.5.1-alpha.2`), **Fast Async World Save** (`2.7`), **Reinhardt's HBM** (`R26122001`, adds `hasChunkAt` guard to `FluidTankClimbing`), **BK's Armaments** (`6.1.1`), **Singulo** (`0.30.0`) with **Applied Singulo** (`0.2.7`) and **Singulo Arsenal** (`0.4.2`), **Mekanism** (`10.7.20.86`), **Almost Unified** (`1.5.0`), and **Apotheosis** (`8.9.1`).
 - Updated **Client Tweaks** packwiz side to `client` and disabled NeoForge startup `versionCheck` background update checks in `fml.toml`.
 - Updated the `16 GB` client memory allocation recommendation in [`README.md`](README.md) to `8 GB` (`8192 MB`).
 - Added `c:tiny_dusts/{material}` unification to **Almost Unified**, unifying `#c:tiny_dusts/steel`.
 
 ### Fixed
 
+- Updated **Lead and Leylines Patches** to `0.2.9`: bumped the exact **BK's Armaments** pin to `6.1.1-neoforge` and retired the **CelesTech** Holotableta wiki null-result guard (`celestech 0.1.14-alpha` fixes it upstream) and **Point Blank × OmniSequence: Transfinite** hotbar `@Redirect` bridge (`omnisequence-transfinite 21.3.1.3` switched to `@WrapOperation`).
 - Updated **Lead and Leylines Patches** to `0.2.8` to stop **Applied Construction Sticks** (`1.2.1`) from running a synchronous `player.pick()` raycast on every server tick before checking the held item, preventing chunk-boundary freezes during flight and exploration.
 
 ### Removed

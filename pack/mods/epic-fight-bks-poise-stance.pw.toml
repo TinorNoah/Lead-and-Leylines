@@ -1,13 +1,13 @@
 name = "Epic Fight: BK's Poise & Stance"
-filename = "epicfight_poise-5.0.0-neoforge.jar"
+filename = "epicfight_poise-6.1.0-neoforge.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "02a75adf30a239d6a95642a723e04d41858d2f43"
+hash = "4b16ef5bd4d7539013e46b7ecf79f6b4c5f9a73c"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 9653649
+file-id = 10249097
 project-id = 1566891

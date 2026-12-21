@@ -20,14 +20,14 @@ Each mod is listed once. Decision notes stay in [`docs/mods/`](../mods/manifest.
 
 | Mod | File | Side | Tags | What it adds |
 |---|---|---|---|---|
-| [TaCZ] Timeless and Classics Zero Guns | `tacz-neoforge-1.21.1-1.2.0-hotfix.jar` | both | `core`, `guns`, `tacz`, `world-data` | Official 1.21.1 TaCZ firearms, attachments, and ammo. |
-| Gunsmith Lib | `gunsmithlib-neoforge-1.21.1-tacz1.2.0_hotfix-7.2.0.jar` | both | `library`, `guns`, `tacz` | Library Ragnarok and other TaCZ addons use. |
-| TaCZ addon | `taczaddon-1.2.0-hotfix-neoforge-1.21.1.jar` | both | `addon`, `guns`, `tacz` | Extra TaCZ parts and behavior. |
+| [TaCZ] Timeless and Classics Zero Guns | `tacz-neoforge-1.21.1-1.2.0-hotfix2.jar` | both | `core`, `guns`, `tacz`, `world-data` | Official 1.21.1 TaCZ firearms, attachments, and ammo. |
+| Gunsmith Lib | `gunsmithlib-neoforge-1.21.1-tacz1.2.0_hotfix-7.3.0.jar` | both | `library`, `guns`, `tacz` | Library Ragnarok and other TaCZ addons use. |
+| TaCZ addon | `taczaddon-1.2.0-hotfix2-neoforge-1.21.1.jar` | both | `addon`, `guns`, `tacz` | Extra TaCZ parts and behavior. |
 | [TaCZ] Runtime Compat | `taczruntimecompat-1.0.1.jar` | both | `compat`, `guns`, `tacz` | Keeps TaCZ loading beside the rest of the pack. |
 | TaCZ Pack Upgrader | `tacz-pack-upgrader-2.1.3.jar` | both | `addon`, `guns`, `tacz` | Updates older gun-pack data. |
-| [TaCZ] Refit \| Recipe and Stats Editor | `tacz_refit-1.21.1-v0.06.1-HOTFIX.jar` | both | `addon`, `guns`, `tacz` | Recipe and stat editor. |
-| [TaCZ]  Curios For Ammo Box | `curios_for_ammo_box-1.21.1-1.2.1.jar` | both | `addon`, `guns`, `tacz` | Ammo box on a Curios slot. |
-| [TaCZ] Applied Ammo Box | `applied_ammo_box-1.21.1-1.2.4.jar` | both | `compat`, `guns`, `ae2`, `tacz` | Applied Energistics ammo box. |
+| [TaCZ] Refit \| Recipe and Stats Editor | `tacz_refit-1.21.1-v0.06.2.jar` | both | `addon`, `guns`, `tacz` | Recipe and stat editor. |
+| [TaCZ]  Curios For Ammo Box | `curios_for_ammo_box-1.21.1-1.2.3.jar` | both | `addon`, `guns`, `tacz` | Ammo box on a Curios slot. |
+| [TaCZ] Applied Ammo Box | `applied_ammo_box-1.21.1-1.2.5.jar` | both | `compat`, `guns`, `ae2`, `tacz` | Applied Energistics ammo box. |
 | Applied TaCZ | `AppliedTaCZ-1.21.1-19.1.0.jar` | both | `compat`, `guns`, `ae2`, `tacz` | Crafts and stores TaCZ guns in Applied Energistics. |
 | Create: Timeless and Classics Zero [TaCZ] Unofficial Port | `tacz_c-1.0.2+neoforge.1.21.1.jar` | both | `compat`, `guns`, `create`, `tacz` | Create recipes for TaCZ. |
 | TACZ / Jade Compatibility \|Timeless and classics Zero addon | `tacz-jade-1.21.1-neoforge-1.0.0.jar` | client | `compat`, `guns`, `tacz`, `jade` | Jade labels for guns. |
@@ -38,18 +38,18 @@ Each mod is listed once. Decision notes stay in [`docs/mods/`](../mods/manifest.
 | Tijōn's Epic Arsenal [TACZ + EF] | `epicarsenal-1.0.5-mc1.21.1-neoforge.jar` | both | `compat`, `guns`, `epic-fight`, `tacz` | Epic Fight combat movesets, aiming, and animations for TaCZ firearms. |
 | ArcaneMag - TaCZ × Iron's Spells Addon | `arcane_mag-1.21.1-1.1.1.jar` | both | `compat`, `guns`, `magic`, `irons-spells`, `tacz` | Triggers Iron's Spells casts and mana magazines from TaCZ guns. |
 | TACZ Bullet Proof Enchant | `bulletarmorenchant-2.1-1.21.1.jar` | both | `addon`, `guns`, `tacz` | Bullet Proof armor enchantment that reduces TaCZ firearm damage. |
-| Apotheosis Modern Ragnarok: Zero | `apotheosis_modern_ragnarok-neoforge-1.21.1-tacz1.2.0-8.0.0.jar` | both | `compat`, `guns`, `apotheosis`, `tacz` | Apotheosis affixes on TaCZ guns. |
+| Apotheosis Modern Ragnarok: Zero | `apotheosis_modern_ragnarok-neoforge-1.21.1-tacz1.2.0-8.0.1.jar` | both | `compat`, `guns`, `apotheosis`, `tacz` | Apotheosis affixes on TaCZ guns. |
 | TACZ Armed Pillagers | `pillagerguns-neoforge-1.21.1-1.1.0.jar` | both | `addon`, `guns`, `mob`, `tacz` | Pillagers spawn with guns. |
 | TACZ Armed Piglins | `armedpiglins-neoforge-1.21.1-1.0.0.jar` | both | `addon`, `guns`, `mob`, `tacz` | Piglins spawn with guns. |
 | TACZ Armed Skeletons | `armedskeletons-neoforge-1.21.1-1.0.0.jar` | both | `addon`, `guns`, `mob`, `tacz` | Skeletons spawn with guns. |
 | TACZ Bandits | `tacz_bandits-1.3.jar` | both | `addon`, `guns`, `mob`, `tacz` | Gun-using bandits. |
-| TACZ Turrets | `tacz_turrets-neoforge-4.6.0-1.21.1.jar` | both | `addon`, `guns`, `tacz` | Placeable gun turrets. |
+| TACZ Turrets | `tacz_turrets-neoforge-4.7.0-1.21.1.jar` | both | `addon`, `guns`, `tacz` | Placeable gun turrets. |
 | [TaCZ] [SBW] Tactical Breaching | `tactical_breaching-tacz-sbw-neoforge-1.21.1-1.0.7.jar` | both | `addon`, `guns`, `tacz` | Door-breaching charges. |
 | Elite X Quality Guns (TACZ) | `Elite X Quality Guns NeoForge v6.1 - 1.21.1 Hotfix.jar` | both | `addon`, `guns`, `tacz` | Extra gun set. |
 | [UNOFFICIAL] LesRaisins Tactical Equipements | `LesRaisins-Tactical-Equipements-1.21.1-0.4.3.jar` | both | `addon`, `guns`, `tacz` | LesRaisins tactical gear. |
 | [TaCZ] CS+ | `csplus-1.3.1-hotfix2.zip` | both | `content-pack`, `guns`, `tacz` | CS+ gun pack. |
 | [TaCZ]MCS2 gunpack | `MCS2_Gunpack_v1.0.4_AWP_tacz1.1.4_hotfix3.zip` | both | `content-pack`, `guns`, `tacz` | MCS2 gun pack. |
-| [TACZ Addons] Daffa's Arsenal | `daffasarsenal-3.8.0.2_neoforge.jar` | both | `content-pack`, `guns`, `tacz` | Daffa's Arsenal gun pack. |
+| [TACZ Addons] Daffa's Arsenal | `daffas_arsenal-4.0.0_neoforge.jar` | both | `content-pack`, `guns`, `tacz` | Daffa's Arsenal gun pack. |
 
 ## Vic's Point Blank
 

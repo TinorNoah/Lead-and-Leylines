@@ -11,8 +11,8 @@ Each mod is listed once. Decision notes stay in [`docs/mods/`](../mods/manifest.
 | Ars Polymorphia | `ars_polymorphia-1.0.4.jar` | both | `compat`, `magic`, `ars-nouveau` | Polymorph support for Ars storage lecterns. |
 | Ars Unification | `ars_unification-1.2.23.jar` | both | `compat`, `magic`, `ars-nouveau` | Lets Ars Nouveau craft from other mods' recipes. |
 | Ars Nouveau | `ars_nouveau-1.21.1-5.14.0.jar` | both | `core`, `magic`, `boss`, `ars-nouveau` | Spellcrafting, familiars, glyphs, and the Wilden Chimera boss. |
-| Ars Additions | `ars_additions-1.21.1-21.3.0.jar` | both | `addon`, `magic`, `ars-nouveau` | Extra Ars blocks and items. |
-| Ars Elemental | `ars_elemental-1.21.1-0.7.12.1.jar` | both | `addon`, `magic`, `ars-nouveau` | Elemental spells. |
+| Ars Additions | `ars_additions-1.21.1-21.4.0.jar` | both | `addon`, `magic`, `ars-nouveau` | Extra Ars blocks and items. |
+| Ars Elemental | `ars_elemental-1.21.1-0.7.12.4.jar` | both | `addon`, `magic`, `ars-nouveau` | Elemental spells. |
 | Ars Elemancy | `ars_elemancy-1.21.1-1.18.3.jar` | both | `addon`, `magic`, `ars-nouveau` | Dual-element gear. |
 | Ars Controle | `ars_controle-1.21.1-1.6.16.jar` | both | `addon`, `magic`, `ars-nouveau` | Spell control and filters. |
 | Ars Creo | `ars_creo-1.21.1-5.4.0.jar` | both | `compat`, `magic`, `create`, `ars-nouveau` | Ars machines on Create. |
@@ -20,28 +20,28 @@ Each mod is listed once. Decision notes stay in [`docs/mods/`](../mods/manifest.
 | Ars Énergistique | `arseng-2.1.1-beta.jar` | both | `compat`, `magic`, `ae2`, `ars-nouveau` | Ars sources in Applied Energistics. |
 | Ars Nouveau Refresh | `Ars Nouveau Refresh 1.2.0.zip` | client | `resource-pack`, `magic`, `ars-nouveau` | Resource pack. Refreshed Ars item textures. |
 | Not Enough Glyphs | `not_enough_glyphs-1.21.1-4.6.4.jar` | both | `addon`, `magic`, `ars-nouveau`, `world-data` | More Ars glyphs. |
-| Ars Conflux | `ars-conflux-0.1.57-mc1.21.1-neoforge.jar` | both | `library`, `magic`, `ars-nouveau` | Library powering boss-ability Ars Nouveau glyph addons. |
-| BOMD & Nouveau | `bomd-nouveau-0.1.3-mc1.21.1-neoforge.jar` | both | `compat`, `magic`, `boss`, `ars-nouveau` | Bosses of Mass Destruction boss powers as Ars Nouveau glyphs. |
-| Aquamirae & Nouveau | `aquamirae-nouveau-0.1.3-mc1.21.1-neoforge.jar` | both | `compat`, `magic`, `boss`, `ars-nouveau` | Aquamirae deep-sea powers as Ars Nouveau glyphs. |
-| Mowzie & Nouveau | `mowzies-nouveau-0.1.4-mc1.21.1-neoforge.jar` | both | `compat`, `magic`, `boss`, `ars-nouveau` | Mowzie's Mobs abilities as Ars Nouveau glyphs. |
-| Cataclysm & Nouveau | `cataclysm-nouveau-0.1.7-mc1.21.1-neoforge.jar` | both | `compat`, `magic`, `boss`, `ars-nouveau` | L_Ender's Cataclysm boss attacks as Ars Nouveau glyphs. |
+| Ars Conflux | `ars-conflux-0.1.59-mc1.21.1-neoforge.jar` | both | `library`, `magic`, `ars-nouveau` | Library powering boss-ability Ars Nouveau glyph addons. |
+| BOMD & Nouveau | `bomd-nouveau-0.1.4-mc1.21.1-neoforge.jar` | both | `compat`, `magic`, `boss`, `ars-nouveau` | Bosses of Mass Destruction boss powers as Ars Nouveau glyphs. |
+| Aquamirae & Nouveau | `aquamirae-nouveau-0.1.4-mc1.21.1-neoforge.jar` | both | `compat`, `magic`, `boss`, `ars-nouveau` | Aquamirae deep-sea powers as Ars Nouveau glyphs. |
+| Mowzie & Nouveau | `mowzies-nouveau-0.1.5-mc1.21.1-neoforge.jar` | both | `compat`, `magic`, `boss`, `ars-nouveau` | Mowzie's Mobs abilities as Ars Nouveau glyphs. |
+| Cataclysm & Nouveau | `cataclysm-nouveau-0.1.8-mc1.21.1-neoforge.jar` | both | `compat`, `magic`, `boss`, `ars-nouveau` | L_Ender's Cataclysm boss attacks as Ars Nouveau glyphs. |
 
 ## Iron's Spells
 
 | Mod | File | Side | Tags | What it adds |
 |---|---|---|---|---|
-| Iron's Spells 'n Spellbooks | `irons_spellbooks-1.21.1-3.16.4.jar` | both | `core`, `magic`, `boss`, `irons-spells` | RPG spellcasting, spellbooks, wizard towers, catacombs, and bosses. |
-| Iron's Lib | `irons_lib-1.21.1-2.4.0.jar` | both | `library`, `magic`, `irons-spells` | Library Iron's Spells needs. |
+| Iron's Spells 'n Spellbooks | `irons_spellbooks-1.21.1-3.16.5.jar` | both | `core`, `magic`, `boss`, `irons-spells` | RPG spellcasting, spellbooks, wizard towers, catacombs, and bosses. |
+| Iron's Lib | `irons_lib-1.21.1-2.5.0.jar` | both | `library`, `magic`, `irons-spells` | Library Iron's Spells needs. |
 | Ace's Spell Utils | `aces_spell_utils-1.2.7.5-1.21.1.jar` | both | `library`, `magic`, `irons-spells`, `twilight-forest` | Library the Twilight spellbooks need. |
-| AzureLib | `azurelib-neo-1.21.1-3.2.10.jar` | both | `library`, `magic`, `irons-spells`, `twilight-forest` | Library the Twilight spellbooks load at runtime. |
+| AzureLib | `azurelib-neo-1.21.1-3.2.14.jar` | both | `library`, `magic`, `irons-spells`, `twilight-forest` | Library the Twilight spellbooks load at runtime. |
 | Spellbooks Of Twilight : Iron's Spells x The Twilight Forest Addon | `twilight_spellbooks-0.0.4.jar` | both | `addon`, `magic`, `irons-spells`, `twilight-forest` | Twilight Forest spells. |
 | Iron's Spells 'N Spellbooks: Create Additions | `ISS-Create-Additions-1.4.jar` | both | `compat`, `magic`, `create`, `irons-spells` | Create spell tools. |
 | Farmer's Spell 'n Spell Book | `farmers-spell-n-spellbook-1.0.7.1-1.21.1.jar` | both | `compat`, `magic`, `food`, `farmers-delight`, `irons-spells` | Farmer's Delight spells. |
-| Apotheosis x Iron's Spellbooks Compat | `irons_apothic-2.2.8.jar` | both | `compat`, `magic`, `apotheosis`, `irons-spells` | Apotheosis gear for these spells. |
+| Apotheosis x Iron's Spellbooks Compat | `irons_apothic-2.2.9.jar` | both | `compat`, `magic`, `apotheosis`, `irons-spells` | Apotheosis gear for these spells. |
 | FamiliarsLib | `familiarslib-1.21.1-2.1.jar` | both | `library`, `magic`, `irons-spells` | Library Alshanex's Familiars needs. |
 | Alshanex's Familiars | `alshanex_familiars-1.21.1_v5.1.jar` | both | `addon`, `magic`, `irons-spells`, `world-data` | Tameable familiars for Iron's Spells. |
 | HazentouveLib | `hazentouvelib-1.0.14.jar` | both | `library`, `magic`, `irons-spells` | Library Mana Sub Zero needs. |
-| Mana Sub Zero | `mana_sub_zero-1.0.0.jar` | both | `compat`, `magic`, `irons-spells`, `world-data` | Aquamirae spells for Iron's Spells. |
+| Mana Sub Zero | `mana_sub_zero-1.0.1.jar` | both | `compat`, `magic`, `irons-spells`, `world-data` | Aquamirae spells for Iron's Spells. |
 | Create: Wizardry | `create_wizardry-1.21.1-0.5.1-pre1.jar` | both | `compat`, `magic`, `create`, `irons-spells` | Create compatibility and automation for Iron's Spells 'n Spellbooks. |
 | Mana Unifier (Ars & Iron's Spells) | `ManaUnifier-2.0.5.jar` | both | `compat`, `magic`, `ars-nouveau`, `irons-spells` | Unifies Ars Nouveau and Iron's Spells mana pools and shared buffs. |
 | Hazen 'N Stuff | `hazennstuff-1.4.0.14.jar` | both | `addon`, `magic`, `irons-spells`, `world-data` | Iron's Spells armor sets, curios, and spellcasting equipment. |
@@ -52,7 +52,7 @@ Each mod is listed once. Decision notes stay in [`docs/mods/`](../mods/manifest.
 
 | Mod | File | Side | Tags | What it adds |
 |---|---|---|---|---|
-| Apotheosis | `Apotheosis-1.21.1-8.9.0.jar` | both | `core`, `magic`, `apotheosis` | Affixes and gems on gear. |
+| Apotheosis | `Apotheosis-1.21.1-8.9.1.jar` | both | `core`, `magic`, `apotheosis` | Affixes and gems on gear. |
 | Apothic Attributes | `ApothicAttributes-1.21.1-2.11.0.jar` | both | `library`, `magic`, `apotheosis` | Attribute library Apotheosis needs. |
 | Apothic Enchanting | `ApothicEnchanting-1.21.1-1.6.4.jar` | both | `core`, `magic`, `apotheosis` | Enchanting overhaul. |
 | Apothic Spawners | `ApothicSpawners-1.21.1-1.4.0.jar` | both | `core`, `magic`, `apotheosis` | Movable and editable spawners. |
@@ -64,7 +64,7 @@ Each mod is listed once. Decision notes stay in [`docs/mods/`](../mods/manifest.
 | Apotheosis Balance Configurator | `apotheosis_balance-1.21.1-2.1.0.jar` | both | `addon`, `magic`, `apotheosis` | Affix numbers in a config. |
 | Apothic Tooltip Cleanup | `apothic_tooltip_cleanup-1.3.0.jar` | client | `addon`, `magic`, `info`, `apotheosis` | Shorter affix lines. Client only. Tooltip Overhaul still draws the frame. |
 | Create: Apokinetics | `apokinetics-1.0.12.jar` | both | `compat`, `magic`, `create`, `apotheosis` | Apotheosis on Create machines. |
-| Kaelo's Gems — Apotheosis Addon | `kaelos_gems-1.21.1-2.0.0.jar` | both | `addon`, `magic`, `apotheosis`, `world-data` | 48 socketable Apotheosis gems and runeword resonances. |
+| Kaelo's Gems — Apotheosis Addon | `kaelos_gems-1.21.1-2.0.2.jar` | both | `addon`, `magic`, `apotheosis`, `world-data` | 48 socketable Apotheosis gems and runeword resonances. |
 | Apothic Category Compat | `apothic_category_compat-2.1.0.jar` | both | `compat`, `magic`, `apotheosis` | Apotheosis loot categories for Cataclysm, Twilight Forest, and Epic Fight. |
 
 ## Celestial
@@ -79,9 +79,9 @@ Each mod is listed once. Decision notes stay in [`docs/mods/`](../mods/manifest.
 
 | Mod | File | Side | Tags | What it adds |
 |---|---|---|---|---|
-| Spectrum | `spectrum-1.13.0-1.21.1-neo.jar` | both | `core`, `magic`, `boss`, `world-data` | Progression magic with dimensions, ruins, and the Monstrosity boss. |
+| Spectrum | `spectrum-1.13.1-1.21.1-neo.jar` | both | `core`, `magic`, `boss`, `world-data` | Progression magic with dimensions, ruins, and the Monstrosity boss. |
 | Revelationary | `revelationary-neoforge-1.5.2+1.21.1.jar` | both | `library`, `magic` | Library Spectrum needs. |
-| Modonomicon | `modonomicon-1.21.1-neoforge-1.123.2.jar` | both | `library`, `magic` | In-game book Spectrum uses. |
+| Modonomicon | `modonomicon-1.21.1-neoforge-1.123.4.jar` | both | `library`, `magic` | In-game book Spectrum uses. |
 | Lodestone | `lodestone-1.21.1-1.8.2.jar` | both | `library`, `magic` | Library Spectrum needs. |
 | SpectrumJEI | `SpectrumJEI-21.1.12.1-neoforge.jar` | client | `compat`, `magic`, `jei` | Spectrum recipes in JEI. |
 
@@ -96,7 +96,7 @@ Each mod is listed once. Decision notes stay in [`docs/mods/`](../mods/manifest.
 
 | Mod | File | Side | Tags | What it adds |
 |---|---|---|---|---|
-| Neo Vitae | `neovitae-1.21.1-1.1.55.jar` | both | `core`, `magic`, `boss`, `world-data` | Blood altars, sigils, sentient armor, Daemonium mobs, and a demon dungeon dimension. |
+| Neo Vitae | `neovitae-1.21.1-1.1.61.jar` | both | `core`, `magic`, `boss`, `world-data` | Blood altars, sigils, sentient armor, Daemonium mobs, and a demon dungeon dimension. |
 
 ## Jewelry
 

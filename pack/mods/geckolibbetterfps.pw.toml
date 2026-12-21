@@ -1,13 +1,13 @@
 name = "GeckolibBetterFPS"
-filename = "gbf-1.21.1-1.0.2.jar"
+filename = "gbf-1.21.1-1.1.0.jar"
 side = "client"
 
 [download]
 hash-format = "sha1"
-hash = "ba81bef24bce6b0c89e26a35cf62ef6d06aa51b2"
+hash = "8d56485a72cbf6a3a36c2a3609b5622a18f20098"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 8582640
+file-id = 10270403
 project-id = 1455983

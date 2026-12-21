@@ -1,13 +1,13 @@
 name = "[TaCZ] Refit | Recipe and Stats Editor"
-filename = "tacz_refit-1.21.1-v0.06.1-HOTFIX.jar"
+filename = "tacz_refit-1.21.1-v0.06.2.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/rtlk7K8U/versions/YaHhWic1/tacz_refit-1.21.1-v0.06.1-HOTFIX.jar"
+url = "https://cdn.modrinth.com/data/rtlk7K8U/versions/8K347unv/tacz_refit-1.21.1-v0.06.2.jar"
 hash-format = "sha512"
-hash = "141218a908e4268d2a9f442df0bb21043da7ce24f18b8542513e643fc998e1cf8a0aab4c7e31928cbfb82c3c09442def0d1a6b151938edb4ed755f0d498eef72"
+hash = "88fac7f2a05c1b8477defdd0729f0f47a7a8d62323a5d0e14092684176bb80a5ace723b45bb4349902842ad193b9b45608ad49af93d7184421588034ecde4faf"
 
 [update]
 [update.modrinth]
 mod-id = "rtlk7K8U"
-version = "YaHhWic1"
+version = "8K347unv"

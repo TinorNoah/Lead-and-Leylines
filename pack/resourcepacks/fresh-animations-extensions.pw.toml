@@ -1,13 +1,13 @@
 name = "Fresh Animations: Extensions"
-filename = "FA-All_Extensions-v1.10.2.zip"
+filename = "FA-All_Extensions-v1.10.3.zip"
 side = "client"
 
 [download]
-url = "https://edge.forgecdn.net/files/10050/975/FA-All_Extensions-v1.10.2.zip"
+url = "https://edge.forgecdn.net/files/10349/539/FA-All_Extensions-v1.10.3.zip"
 hash-format = "sha1"
-hash = "1783bd438cd4b4eb11ae450efb86f007303ece24"
+hash = "c6394c5dac5e2194a3ba3b069174c3e2a46e0e0b"
 
 [update]
 [update.curseforge]
-file-id = 10050975
+file-id = 10349539
 project-id = 813608

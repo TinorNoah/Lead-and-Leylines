@@ -1,13 +1,13 @@
 name = "Cataclysm epicfight stun compat"
-filename = "cataclysm_epicfight_stun_compat-neoforge-1.0.jar"
+filename = "cataclysm_epicfight_stun_compat-1.1.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "6e9dee962ebc5e32303613efec8ad744d67c8320"
+hash = "fa50ef01fe897e1471041d483102142e5b36e68a"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 8855757
+file-id = 10369783
 project-id = 1690660

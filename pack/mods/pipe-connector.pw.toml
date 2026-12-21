@@ -1,13 +1,13 @@
 name = "Pipe Connector"
-filename = "pipe_connector-neoforge-0.5.29.jar"
+filename = "pipe_connector-neoforge-0.5.30.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "578db6415a0893c6575ea58b32a35afd9a86ad14"
+hash = "af051a712b2e008770e886e2c9816b8c04681bdc"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 9731500
+file-id = 10474490
 project-id = 846168

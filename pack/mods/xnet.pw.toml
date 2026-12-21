@@ -1,13 +1,13 @@
 name = "XNet"
-filename = "xnet-1.21-7.0.9.jar"
+filename = "xnet-1.21-7.0.10.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "4be5a6c341429e512c7ee4ec5a6ebfa9b6c8ce7b"
+hash = "c488159145e37badda7f36d879ea0c0de76a7cda"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 9787533
+file-id = 10108460
 project-id = 260912

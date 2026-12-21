@@ -11,7 +11,7 @@ Hard rules for adding, removing, updating, or configuring mods. Read before any 
 | Connected textures | Fusion (+ Fusion packs) | Continuity (needs Sinytra / Forgified Fabric API) |
 | GUI restyle | Colourful Everywhere | OptiGUI, Colourful Containers |
 | Recipe viewer | JEI + MezzConfig | EMI, TMRV, JEI / REI / EMI WorldGen, extra JEI addons unless requested |
-| JEI startup | Just Enough Threads 0.14.9 (`client`) | JEIOptimizer, JEI++ |
+| JEI startup | Just Enough Threads 0.15.0 (`client`) | JEIOptimizer, JEI++ |
 | Loot in JEI | JEI Stuff (`both`) + Just Enough Resources | Advanced Loot Info |
 | Network fixes | Connectivity (+ Cupboard) | Packet Fixer, Disconnect Packet Fix |
 | Seasons | Ecliptic Seasons (+ Serene Seasons API stub) | Serene Seasons |
@@ -49,10 +49,9 @@ Hard rules for adding, removing, updating, or configuring mods. Read before any 
 
 - Berezka's library on the 1.2.9.5 fix, not the beta.
 - Apotheosis 8.9.0 travels with Apokinetics 1.0.12, Compats 0.2.6, irons_apothic 2.2.8.
-- Tesseract API 1.12.24 + MI 2.5.14 + EI 1.16.5 + BK's Armaments `5.0.0-neoforge`: exact-pinned by `leylines_patches` (`0.2.7`).
+- Tesseract API 1.12.24 + MI 2.5.14 + EI 1.16.5 + BK's Armaments `6.1.1-neoforge`: exact-pinned by `leylines_patches` (`0.2.9`).
 - Building Gadgets 21.1.1 with Logistics Networks 1.18.0.
 - Easy NPC triplet (`easy-npc`, `easy-npc-core`, `easy-npc-config-ui`) stays on `7.21.0` until CurseForge project `1308987` (Easy NPC: Core) publishes `7.22.2`.
-- Sodium stays on `0.8.14-beta.2` (+ Sodium Extra `0.9.6-beta.1`) while Iceberg is `1.3.2` and TaCZ bundles SimpleBedrockModel `2.6.3`: Sodium `0.8.14-beta.3` adds hard `neoforge.mods.toml` `incompatible` blocks for `iceberg (,1.3.3)` and `simplebedrockmodel (,2.6.4)`, which FML enforces before `leylines_patches` can load its `VertexBufferWriter` bridge. Keeps Flerovium `1.2.1` (`[0.8.14-beta.2,0.9)`).
 - Projects with `allowModDistribution = false` (Simply More, Overgeared: Universal Compatibility, Farmer's Spell 'n Spell Book, Fresh Animations Extensions, Create Style Sophisticated Backpacks, Easy NPC, Mekanism: Atomic Additions, TACZ Bullet Proof Enchant, Cataclysm of Chaos, Simply Swords: Cataclysm, Cataclysm: SpellBosses, Applied Singulo, Singulo Arsenal, Industrial Foregoing: Additional) use a direct CurseForge CDN `[download] url`, not `metadata:curseforge`, or `packwiz-installer` aborts.
 - Kept out: Infinity Cave (`minecraft = [1.21,1.21.1)` excludes 1.21.1 + overrides Overworld `dimension_type` / `noise_settings`), *Create Nuclear & Mekanism: Radiation* (`1.0` crashes `DEDICATED_SERVER` via `RuntimeDistCleaner` on `Screen` inside `CnmRadiationMod`; note `Create Nuclear` 2.0.2 `createnuclear` is a separate mod and **is** installed), Cataclysmic Arsenal (deferred — 82.6 MB + 5 SLM/shader libs).
 

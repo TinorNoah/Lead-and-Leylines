@@ -1,13 +1,13 @@
 name = "MMR - Moog's Mineshafts Reimagined"
-filename = "MoogsMineshaftsReimagined-universal-1.21-1.2.0.jar"
+filename = "MoogsMineshaftsReimagined-universal-1.21-1.2.1.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "51d21ab65d21e28b9e937a19033744ed76e8d9d8"
+hash = "4ffaea9b5c34e0dd8d5f19ec9c20c5ca695676c9"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 10063007
+file-id = 10171325
 project-id = 1570795

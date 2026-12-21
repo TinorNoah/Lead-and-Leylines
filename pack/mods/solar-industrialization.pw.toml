@@ -1,13 +1,13 @@
 name = "Solar Industrialization"
-filename = "solar_industrialization-1.0.8.jar"
+filename = "solar_industrialization-1.1.0.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "d8b2e3e3da9e0f866afc8d1d3b7b7911886f7b11"
+hash = "1fccb96d1953726bc7a616e298ff759155c5ca60"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 8851327
+file-id = 10171777
 project-id = 1543167

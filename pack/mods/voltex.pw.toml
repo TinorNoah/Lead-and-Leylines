@@ -1,13 +1,13 @@
 name = "Voltex"
-filename = "Voltex-3.0.8-neoforge-1.21.1.jar"
+filename = "Voltex-3.1.0-neoforge-1.21.1.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "27f528ca2d81b537a7877fa93f015d7c840e8ef8"
+hash = "3e42fca851193dc16fed4b320e7cadf244d59f1c"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 9979296
+file-id = 10205655
 project-id = 1579019

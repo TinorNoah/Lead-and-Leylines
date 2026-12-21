@@ -1,13 +1,13 @@
 name = "AmbientSound6 Sounds Pack"
-filename = "AmbientSound6_R16.zip"
+filename = "AmbientSound6_R17.zip"
 side = "client"
 
 [download]
 hash-format = "sha1"
-hash = "aa681c1f27aa20a12f3559452f9d73349c1122bd"
+hash = "157f7c35c8cb5f4c14c71d2eaa551bde7dd23d45"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 9927923
+file-id = 10352332
 project-id = 1153791

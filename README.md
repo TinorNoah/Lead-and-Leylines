@@ -14,7 +14,7 @@ Copied from [`pack/pack.toml`](pack/pack.toml). Change that file when bumping; d
 | Author | TinorNoah |
 | Pack version | 0.3.7 |
 | Minecraft | 1.21.1 |
-| Mod loader | NeoForge 21.1.267 |
+| Mod loader | NeoForge 21.1.268 |
 | Java | 21 (`pack/user_jvm_args.txt`: `-XX:+UseG1GC`) |
 | Packwiz format | packwiz:1.1.0 |
 | Mods | 644 mods (`both`: 552, `client`: 92) + 16 resource packs, 3 shader packs, 3 TaCZ packs, 4 Point Blank packs across tech, magic, bosses, weapons, worldgen, and optimization (see [docs/mods/manifest.md](docs/mods/manifest.md) and [docs/installed/](docs/installed/README.md)) |

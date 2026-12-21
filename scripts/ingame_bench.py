@@ -643,7 +643,7 @@ def _patch_kv_text(original: str, updates: dict[str, str], sep: str = ":") -> st
 
 
 def _patch_instance_cfg(
-    original: str, gc_log_path: Path, jvm_preset: str
+    original: str, gc_log_path: Path, jvm_preset: str, max_mem: int | None = None
 ) -> str:
     lines = original.splitlines()
     # Extract original JvmArgs unless overriding preset
@@ -677,6 +677,9 @@ def _patch_instance_cfg(
         "MinecraftWinHeight": "720",
         "ShowConsoleOnError": "false",
     }
+    if max_mem is not None:
+        updates["MaxMemAlloc"] = str(max_mem)
+        updates["OverrideMemory"] = "true"
     return _patch_kv_text(original, updates, sep="=")
 
 
@@ -901,7 +904,7 @@ def run_benchmark(args: argparse.Namespace) -> dict[str, Any]:
         kjs_cli.write_text(KUBEJS_CLIENT_SCRIPT, encoding="utf-8")
 
         instance_cfg_path.write_text(
-            _patch_instance_cfg(orig_cfg, gc_log_path, args.jvm_preset),
+            _patch_instance_cfg(orig_cfg, gc_log_path, args.jvm_preset, max_mem=args.max_mem),
             encoding="utf-8",
         )
         options_path.write_text(
@@ -1092,12 +1095,25 @@ def run_benchmark(args: argparse.Namespace) -> dict[str, Any]:
 
             if now_mono - last_heartbeat >= 30.0:
                 last_heartbeat = now_mono
+                full_gcs = 0
+                if gc_log_path.is_file():
+                    full_gcs = len(
+                        re.findall(
+                            r"Pause Full\b",
+                            gc_log_path.read_text(encoding="utf-8", errors="replace"),
+                        )
+                    )
                 jei_note = ", waiting_jei=True" if (waiting_jei_since is not None and not e0_captured) else ""
                 print(
                     f"[Wait] {int(now_mono - t_launch)}s elapsed "
-                    f"(mc_pid={mc_pid}, world_ready={world_ready_dt is not None}, jei_done={jei_done}, scenario={current_scen}{jei_note})",
+                    f"(mc_pid={mc_pid}, world_ready={world_ready_dt is not None}, jei_done={jei_done}, "
+                    f"scenario={current_scen}, full_gcs={full_gcs}{jei_note})",
                     flush=True,
                 )
+                if args.max_full_gcs > 0 and full_gcs >= args.max_full_gcs:
+                    raise RuntimeError(
+                        f"Aborted: Full GC thrashing ({full_gcs} >= {args.max_full_gcs})"
+                    )
 
             if all_done_dt:
                 # Wait up to 45s for clean Client.stop() exit so integrated server flushes region files
@@ -1269,6 +1285,8 @@ def main() -> int:
     ap.add_argument("--base-world", type=Path, default=DEFAULT_BASE_WORLD)
     ap.add_argument("--save-base-to", type=Path, default=None)
     ap.add_argument("--jvm-preset", choices=["current", "java21_g1gc"], default="current")
+    ap.add_argument("--max-mem", type=int, default=None, help="Temporarily override Prism MaxMemAlloc (MiB); restored on exit.")
+    ap.add_argument("--max-full-gcs", type=int, default=60, help="Abort on Full GC thrashing at >=N Pause Full events (0 disables).")
     ap.add_argument("--skip-moreculling", action="store_true", help="Temporarily move moreculling*.jar aside and restore on exit.")
     ap.add_argument("--smoke-seconds", type=int, default=12)
     ap.add_argument("--explore-seconds", type=int, default=120)

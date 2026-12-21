@@ -1,13 +1,13 @@
 name = "Variants&Ventures"
-filename = "variantsandventures-neoforge-1.0.30-mc1.21.1.jar"
+filename = "variantsandventures-neoforge-1.0.31-mc1.21.1.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "5cccc4eeee90a01ec090aec0c54c12b253b5a3cd"
+hash = "b89625d4dd3ece128431bb838588e204bc660a33"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 9647814
+file-id = 10323076
 project-id = 981139

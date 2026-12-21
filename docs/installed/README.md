@@ -28,7 +28,7 @@ The searchable browser UI lives in [`site/`](../../site/README.md) (Docker / Dok
 | [Create](create.md) | 30 | Contraptions and kinetics, including trains. |
 | [Automation](automation.md) | 30 | Extra machine mods beside Create and Mekanism. |
 | [Transport](transport.md) | 18 | Fast travel, item pipes, and routers. |
-| [Resources](resources.md) | 9 | Ores, unification, and chemistry. |
+| [Resources](resources.md) | 10 | Ores, unification, and chemistry. |
 | [Building](building.md) | 21 | Building tools and decoration. |
 | [Exploration](exploration.md) | 10 | Maps and dimensions. |
 | [FTB](ftb.md) | 11 | Claims, teams, quests, and the shared FTB library. |
@@ -40,4 +40,4 @@ The searchable browser UI lives in [`site/`](../../site/README.md) (Docker / Dok
 | [Stability](stability.md) | 14 | Crash isolation, leak patches, and network fixes. |
 | [Libraries](libraries.md) | 31 | Shared libraries used by more than one mod family. |
 
-667 entries, each listed once.
+668 entries, each listed once.

@@ -1,13 +1,13 @@
 name = "Excessive Utilities"
-filename = "excessive-utilities-1.21.1-1.12.0-build.77.jar"
+filename = "excessive-utilities-1.21.1-1.13.0-build.88.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "b9d26e6fbff1b2b26f7f0bce8de231cd3cb0f9cd"
+hash = "05f305f92c879f233575c1bc54706cfe6b5e70d0"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 9515038
+file-id = 10247502
 project-id = 1482270

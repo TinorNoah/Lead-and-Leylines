@@ -1,13 +1,13 @@
 name = "Hephaestus Forge"
-filename = "hephaestus-neoforge-1.21.1-1.0.21.jar"
+filename = "hephaestus-neoforge-1.21.1-1.1.0.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "8518f436d4ec0fe28f9bb21fdc711a5fd530619d"
+hash = "c8314c8fd000cc9fad55abd06bbfa4af2c86f835"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 9694134
+file-id = 10401389
 project-id = 1542467

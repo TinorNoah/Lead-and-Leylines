@@ -21,12 +21,12 @@
   },
   "accelerated-decay.pw.toml": {
     "display_name": "Accelerated Decay",
-    "display_version": "21.0.0",
-    "download_hash": "b023fe4daf1379f0f4233bea02ba112f3854db3e",
-    "filename": "accelerated-decay-neoforge-21.0.0.jar",
-    "fn_version": "21.0.0",
+    "display_version": "21.1.1",
+    "download_hash": "5562587dd0788ce24f29624afcd7181069c35571",
+    "filename": "accelerated-decay-neoforge-21.1.1.jar",
+    "fn_version": "21.1.1",
     "mod_id": "accelerateddecay",
-    "version": "21.0.0",
+    "version": "21.1.1",
     "version_issue": ""
   },
   "aces-spell-utils.pw.toml": {
@@ -181,12 +181,12 @@
   },
   "agritech-evolved.pw.toml": {
     "display_name": "Agritech: Evolved",
-    "display_version": "1.1.0.8+mc-1.21.1",
-    "download_hash": "c7cf7b8982187c4ca80e768040fe87b0eaa0a659",
-    "filename": "agritechevolved-1.1.0.8-mc-1.21.1.jar",
-    "fn_version": "1.1.0.8",
+    "display_version": "1.1.0.9+mc-1.21.1",
+    "download_hash": "11795953941ce5c41852ce5005ef2257089fb094",
+    "filename": "agritechevolved-1.1.0.9-mc-1.21.1.jar",
+    "fn_version": "1.1.0.9",
     "mod_id": "agritechevolved",
-    "version": "1.1.0.8+mc-1.21.1",
+    "version": "1.1.0.9+mc-1.21.1",
     "version_issue": ""
   },
   "akashic-tome.pw.toml": {
@@ -241,12 +241,12 @@
   },
   "almostunified.pw.toml": {
     "display_name": "AlmostUnified",
-    "display_version": "1.21.1-1.4.2",
-    "download_hash": "f9a58fa95780f4b045d30559c1fdaedaa7f0fba3",
-    "filename": "almostunified-neoforge-1.21.1-1.4.2.jar",
-    "fn_version": "1.4.2",
+    "display_version": "1.21.1-1.5.0",
+    "download_hash": "cf3afa169fca0be440c92ab6266179a01a2a6996",
+    "filename": "almostunified-neoforge-1.21.1-1.5.0.jar",
+    "fn_version": "1.5.0",
     "mod_id": "almostunified",
-    "version": "1.21.1-1.4.2",
+    "version": "1.21.1-1.5.0",
     "version_issue": ""
   },
   "alshanexs-familiars.pw.toml": {
@@ -261,22 +261,22 @@
   },
   "ambientsounds.pw.toml": {
     "display_name": "AmbientSounds",
-    "display_version": "6.3.11",
-    "download_hash": "9762244f9c116c85a6af3469da686650ed455bb1",
-    "filename": "AmbientSounds_NEOFORGE_v6.3.11_mc1.21.1.jar",
-    "fn_version": "6.3.11",
+    "display_version": "6.4.1",
+    "download_hash": "79d620effc6e99d9158cb9bd3cf6ae965716388a",
+    "filename": "AmbientSounds_NEOFORGE_v6.4.1_mc1.21.1.jar",
+    "fn_version": "6.4.1",
     "mod_id": "ambientsounds",
-    "version": "6.3.11",
+    "version": "6.4.1",
     "version_issue": ""
   },
   "amendments.pw.toml": {
     "display_name": "Amendments",
-    "display_version": "1.21-2.3.5",
-    "download_hash": "977395998184616a90789bbdf2e5b5ab8c2e0b51",
-    "filename": "amendments-1.21-2.3.5-neoforge.jar",
-    "fn_version": "2.3.5",
+    "display_version": "1.21-2.3.7",
+    "download_hash": "33e4f9052ea1110c628a6b16cea73c9934b6a43e",
+    "filename": "amendments-1.21-2.3.7-neoforge.jar",
+    "fn_version": "2.3.7",
     "mod_id": "amendments",
-    "version": "1.21-2.3.5",
+    "version": "1.21-2.3.7",
     "version_issue": ""
   },
   "ametrin.pw.toml": {
@@ -301,12 +301,12 @@
   },
   "animal-pens.pw.toml": {
     "display_name": "Animal Pen",
-    "display_version": "2.5.2",
-    "download_hash": "58facb9f45013b43d0b2f22cc5034afd0833879c",
-    "filename": "animal_pen-neoforge-1.21-2.5.2.jar",
-    "fn_version": "2.5.2",
+    "display_version": "2.6.0",
+    "download_hash": "68fea915a04fc0d3a09f7e8f2a77bedcd525f3bd",
+    "filename": "animal_pen-neoforge-1.21-2.6.0.jar",
+    "fn_version": "2.6.0",
     "mod_id": "animal_pen",
-    "version": "2.5.2",
+    "version": "2.6.0",
     "version_issue": ""
   },
   "another-config-manager.pw.toml": {
@@ -341,12 +341,12 @@
   },
   "apotheosis-modern-ragnarok.pw.toml": {
     "display_name": "Apotheosis Modern Ragnarok: Zero",
-    "display_version": "8.0.0",
-    "download_hash": "f1ac34a9c235c9dcaf87aaa448ac60623f01ff42",
-    "filename": "apotheosis_modern_ragnarok-neoforge-1.21.1-tacz1.2.0-8.0.0.jar",
-    "fn_version": "tacz1.2.0-8.0.0",
+    "display_version": "8.0.1",
+    "download_hash": "41a9ea753b11fd7a19aca1ab13ef2c258e05d2c4",
+    "filename": "apotheosis_modern_ragnarok-neoforge-1.21.1-tacz1.2.0-8.0.1.jar",
+    "fn_version": "tacz1.2.0-8.0.1",
     "mod_id": "apotheosis_modern_ragnarok",
-    "version": "8.0.0",
+    "version": "8.0.1",
     "version_issue": ""
   },
   "apotheosis-no-flight.pw.toml": {
@@ -361,12 +361,12 @@
   },
   "apotheosis-x-irons-spellbooks-compat.pw.toml": {
     "display_name": "Iron's Apothic",
-    "display_version": "2.2.8",
-    "download_hash": "93362596730b940911e2d69f9c4d31d0b9d2712e",
-    "filename": "irons_apothic-2.2.8.jar",
-    "fn_version": "2.2.8",
+    "display_version": "2.2.9",
+    "download_hash": "83e33ba5b4af5c475fde71d1a701c626f70e765b",
+    "filename": "irons_apothic-2.2.9.jar",
+    "fn_version": "2.2.9",
     "mod_id": "irons_apothic",
-    "version": "2.2.8",
+    "version": "2.2.9",
     "version_issue": ""
   },
   "apotheosis-x-point-blank-compat.pw.toml": {
@@ -381,12 +381,12 @@
   },
   "apotheosis.pw.toml": {
     "display_name": "Apotheosis",
-    "display_version": "8.9.0",
-    "download_hash": "2d8b59070a221bcc2e3ea08b3b48cbf034b77c71",
-    "filename": "Apotheosis-1.21.1-8.9.0.jar",
-    "fn_version": "8.9.0",
+    "display_version": "8.9.1",
+    "download_hash": "ae3e3506ab7a4de8e3e8a01c93f5a28f7aa71b88",
+    "filename": "Apotheosis-1.21.1-8.9.1.jar",
+    "fn_version": "8.9.1",
     "mod_id": "apotheosis",
-    "version": "8.9.0",
+    "version": "8.9.1",
     "version_issue": ""
   },
   "apothic-attributes.pw.toml": {
@@ -491,12 +491,12 @@
   },
   "applied-energistics-2-wireless-terminals.pw.toml": {
     "display_name": "AE2WTLib",
-    "display_version": "19.5.1",
-    "download_hash": "b1bee01393b15f1eb0f46d58862ef99234e1d337",
-    "filename": "ae2wtlib-19.5.1.jar",
-    "fn_version": "19.5.1",
+    "display_version": "19.6.1",
+    "download_hash": "2c6950e74b01478d5f208dc97ab851880cb26f52",
+    "filename": "ae2wtlib-19.6.1.jar",
+    "fn_version": "19.6.1",
     "mod_id": "ae2wtlib",
-    "version": "19.5.1",
+    "version": "19.6.1",
     "version_issue": ""
   },
   "applied-energistics-2.pw.toml": {
@@ -511,22 +511,22 @@
   },
   "applied-enhancements.pw.toml": {
     "display_name": "Applied Enhancements",
-    "display_version": "1.2.0",
-    "download_hash": "f419b9e000dbd68db7603ecee4504f720fd5a221",
-    "filename": "appliedenhancements-1.2.0.jar",
-    "fn_version": "1.2.0",
+    "display_version": "1.2.4",
+    "download_hash": "ad84f31f07860eb783df6db0ea202691fc30a44b",
+    "filename": "appliedenhancements-1.2.4.jar",
+    "fn_version": "1.2.4",
     "mod_id": "appliedenhancements",
-    "version": "1.2.0",
+    "version": "1.2.4",
     "version_issue": ""
   },
   "applied-flux.pw.toml": {
     "display_name": "AppliedFlux",
-    "display_version": "1.21-2.1.7-neoforge",
-    "download_hash": "46080cef7d9cbf6d2bf6356d97838df03ff1e40c",
-    "filename": "AppliedFlux-1.21-2.1.7-neoforge.jar",
-    "fn_version": "2.1.7",
+    "display_version": "1.21-2.2.1-neoforge",
+    "download_hash": "15c50ac89edb8ea1cea697ee48ea5f6ac618f138",
+    "filename": "AppliedFlux-1.21-2.2.1-neoforge.jar",
+    "fn_version": "2.2.1",
     "mod_id": "appflux",
-    "version": "1.21-2.1.7-neoforge",
+    "version": "1.21-2.2.1-neoforge",
     "version_issue": ""
   },
   "applied-industrialization.pw.toml": {
@@ -561,22 +561,22 @@
   },
   "applied-singulo.pw.toml": {
     "display_name": "Applied Singulo",
-    "display_version": "0.2.2",
-    "download_hash": "ac4ce0e27fc50616789196e423770ce2fce22e80",
-    "filename": "Applied-Singulo-0.2.2-1.21.1N.jar",
-    "fn_version": "0.2.2-1.21.1N",
+    "display_version": "0.2.7",
+    "download_hash": "44cc014cce85487a8e5432a2640f414846e2b55f",
+    "filename": "Applied-Singulo-0.2.7-1.21.1N.jar",
+    "fn_version": "0.2.7-1.21.1N",
     "mod_id": "applied_singulo",
-    "version": "0.2.2",
+    "version": "0.2.7",
     "version_issue": ""
   },
   "applied-soul.pw.toml": {
     "display_name": "AppliedSoul",
-    "display_version": "1.21.1-2.1.0-hotfix",
-    "download_hash": "85c112b0029384db308ff84a74900364c90199bc",
-    "filename": "appliedsoul-1.21.1-2.1.0-hotfix.jar",
-    "fn_version": "2.1.0-hotfix",
+    "display_version": "1.21.1-2.2.0",
+    "download_hash": "84f2a8ec98042a163cf05767498a0755af2e36fe",
+    "filename": "appliedsoul-1.21.1-2.2.0.jar",
+    "fn_version": "2.2.0",
     "mod_id": "appliedsoul",
-    "version": "1.21.1-2.1.0-hotfix",
+    "version": "1.21.1-2.2.0",
     "version_issue": ""
   },
   "applied-tacz.pw.toml": {
@@ -591,12 +591,12 @@
   },
   "aquamirae-nouveau.pw.toml": {
     "display_name": "Aquamirae & Nouveau",
-    "display_version": "0.1.3",
-    "download_hash": "932c37b798a04d13ca231d141d86590153e99fa3",
-    "filename": "aquamirae-nouveau-0.1.3-mc1.21.1-neoforge.jar",
-    "fn_version": "0.1.3",
+    "display_version": "0.1.4",
+    "download_hash": "46d17ebdcd9a28fb9da546422893ec65d90add29",
+    "filename": "aquamirae-nouveau-0.1.4-mc1.21.1-neoforge.jar",
+    "fn_version": "0.1.4",
     "mod_id": "aquamirae_nouveau",
-    "version": "0.1.3",
+    "version": "0.1.4",
     "version_issue": ""
   },
   "aquamirae.pw.toml": {
@@ -621,12 +621,12 @@
   },
   "archaion.pw.toml": {
     "display_name": "Archaion",
-    "display_version": "1.21.1-1.4.4",
-    "download_hash": "157513c36b59ebb275fc8176fc7ace4d118c5d75",
-    "filename": "archaion-1.21.1-1.4.4.jar",
-    "fn_version": "1.4.4",
+    "display_version": "1.21.1-1.4.5",
+    "download_hash": "ea6fbaec1d409c5854a1e5c205fac0ef06227a76",
+    "filename": "archaion-1.21.1-1.4.5.jar",
+    "fn_version": "1.4.5",
     "mod_id": "archaion",
-    "version": "1.21.1-1.4.4",
+    "version": "1.21.1-1.4.5",
     "version_issue": ""
   },
   "architectury-api.pw.toml": {
@@ -661,22 +661,22 @@
   },
   "ars-additions.pw.toml": {
     "display_name": "Ars Additions",
-    "display_version": "1.21.1-21.3.0",
-    "download_hash": "ce2440b606acb20b79a42bf7c6c24d163c93241f",
-    "filename": "ars_additions-1.21.1-21.3.0.jar",
-    "fn_version": "21.3.0",
+    "display_version": "1.21.1-21.4.0",
+    "download_hash": "91f3a22f31e3b2d7e2d01b469ccdee0301b59ea3",
+    "filename": "ars_additions-1.21.1-21.4.0.jar",
+    "fn_version": "21.4.0",
     "mod_id": "ars_additions",
-    "version": "1.21.1-21.3.0",
+    "version": "1.21.1-21.4.0",
     "version_issue": ""
   },
   "ars-conflux.pw.toml": {
     "display_name": "Ars Conflux",
-    "display_version": "0.1.57",
-    "download_hash": "021f3080033f4922ba17baff418b000b41360cd4",
-    "filename": "ars-conflux-0.1.57-mc1.21.1-neoforge.jar",
-    "fn_version": "0.1.57",
+    "display_version": "0.1.59",
+    "download_hash": "b8f70c2f02f7829ae1002b78de4dbaa3e179a831",
+    "filename": "ars-conflux-0.1.59-mc1.21.1-neoforge.jar",
+    "fn_version": "0.1.59",
     "mod_id": "ars_conflux",
-    "version": "0.1.57",
+    "version": "0.1.59",
     "version_issue": ""
   },
   "ars-controle.pw.toml": {
@@ -711,12 +711,12 @@
   },
   "ars-elemental.pw.toml": {
     "display_name": "Ars Elemental",
-    "display_version": "0.7.12.1",
-    "download_hash": "adfe386f02b4e09fa495e60f5f96374d9fdef2e0",
-    "filename": "ars_elemental-1.21.1-0.7.12.1.jar",
-    "fn_version": "0.7.12.1",
+    "display_version": "0.7.12.4",
+    "download_hash": "7197f332e76d325b825734f0598a5908a36eb32d",
+    "filename": "ars_elemental-1.21.1-0.7.12.4.jar",
+    "fn_version": "0.7.12.4",
     "mod_id": "ars_elemental",
-    "version": "0.7.12.1",
+    "version": "0.7.12.4",
     "version_issue": ""
   },
   "ars-energistique.pw.toml": {
@@ -741,12 +741,12 @@
   },
   "ars-nouveaus-flavors-delight.pw.toml": {
     "display_name": "Ars Nouveau's Flavors & Delight",
-    "display_version": "2.2.5",
-    "download_hash": "f4915ccd62442e308b2c0879c3c4ce35b9c59658",
-    "filename": "arsdelight-2.2.5.jar",
-    "fn_version": "2.2.5",
+    "display_version": "2.2.6",
+    "download_hash": "54b61d970b9c93ebce05feb464956b4d0532147d",
+    "filename": "arsdelight-2.2.6.jar",
+    "fn_version": "2.2.6",
     "mod_id": "arsdelight",
-    "version": "2.2.5",
+    "version": "2.2.6",
     "version_issue": ""
   },
   "ars-polymorphia.pw.toml": {
@@ -801,12 +801,12 @@
   },
   "asyncparticles.pw.toml": {
     "display_name": "AsyncParticles",
-    "display_version": "21.1.4.14",
-    "download_hash": "6000df535465f3fbf3242c84229ab16968164d03",
-    "filename": "AsyncParticles-21.1.4.14-1.21.1.jar",
-    "fn_version": "21.1.4.14",
+    "display_version": "21.1.5.1-alpha.2",
+    "download_hash": "6f210802264a6aae4590eca8f69269d435c6d26a",
+    "filename": "AsyncParticles-21.1.5.1-alpha.2-1.21.1.jar",
+    "fn_version": "21.1.5.1-alpha.2",
     "mod_id": "asyncparticles",
-    "version": "21.1.4.14",
+    "version": "21.1.5.1-alpha.2",
     "version_issue": ""
   },
   "athena.pw.toml": {
@@ -861,12 +861,12 @@
   },
   "autochefs-delight.pw.toml": {
     "display_name": "Autochef's Delight",
-    "display_version": "2.0.3+neoforge",
-    "download_hash": "99e343f95c8600216db00d66e31154ccafa2088e",
-    "filename": "AutochefsDelight-1.21.1-NeoForge-2.0.3.jar",
-    "fn_version": "2.0.3",
+    "display_version": "2.1.1+neoforge",
+    "download_hash": "458b1b460cfc17ffc829775ba26fd0c434163483",
+    "filename": "AutochefsDelight-1.21.1-NeoForge-2.1.1.jar",
+    "fn_version": "2.1.1",
     "mod_id": "autochefsdelight",
-    "version": "2.0.3+neoforge",
+    "version": "2.1.1+neoforge",
     "version_issue": ""
   },
   "awesome-dungeon-edition-ocean.pw.toml": {
@@ -901,12 +901,12 @@
   },
   "azurelib.pw.toml": {
     "display_name": "AzureLib",
-    "display_version": "3.2.10",
-    "download_hash": "c534a49c4f66f363157cbe1a26b343aea3106461",
-    "filename": "azurelib-neo-1.21.1-3.2.10.jar",
-    "fn_version": "3.2.10",
+    "display_version": "3.2.14",
+    "download_hash": "e94ba20574ef4db012afd84c2a67a6ca1c4a8116",
+    "filename": "azurelib-neo-1.21.1-3.2.14.jar",
+    "fn_version": "3.2.14",
     "mod_id": "azurelib",
-    "version": "3.2.10",
+    "version": "3.2.14",
     "version_issue": ""
   },
   "bad-wither-no-cookie-reloaded.pw.toml": {
@@ -951,12 +951,12 @@
   },
   "bclib-neoforge.pw.toml": {
     "display_name": "BCLib",
-    "display_version": "21.0.31",
-    "download_hash": "43ad37f773bb20f94a83bccbd7fd47935401ddc6",
-    "filename": "bclib-21.0.31.jar",
-    "fn_version": "21.0.31",
+    "display_version": "21.0.35",
+    "download_hash": "80c9cd2365d85b65dc32a751a17a8e15cfe12795",
+    "filename": "bclib-21.0.35.jar",
+    "fn_version": "21.0.35",
     "mod_id": "bclib",
-    "version": "21.0.31",
+    "version": "21.0.35",
     "version_issue": ""
   },
   "beautiful-enchanted-books.pw.toml": {
@@ -1041,12 +1041,12 @@
   },
   "betterend-neoforge.pw.toml": {
     "display_name": "Better End",
-    "display_version": "21.0.41",
-    "download_hash": "7dc08b1abc0bce8c1e203d7b56baa02cb50e1346",
-    "filename": "BetterEnd-21.0.41.jar",
-    "fn_version": "21.0.41",
+    "display_version": "21.0.44",
+    "download_hash": "a0a42e1e3b9b618e8b3088291f7bfe4b981dc0d6",
+    "filename": "BetterEnd-21.0.44.jar",
+    "fn_version": "21.0.44",
     "mod_id": "betterend",
-    "version": "21.0.41",
+    "version": "21.0.44",
     "version_issue": ""
   },
   "betterf3.pw.toml": {
@@ -1061,22 +1061,22 @@
   },
   "betternether-neoforge.pw.toml": {
     "display_name": "Better Nether",
-    "display_version": "21.0.32",
-    "download_hash": "2c702124a21c4a29e4d19bfd8dcbb0ea559cc8b6",
-    "filename": "BetterNether-21.0.32.jar",
-    "fn_version": "21.0.32",
+    "display_version": "21.0.35",
+    "download_hash": "438f848bd621527ca3a0130de251da1918d97a94",
+    "filename": "BetterNether-21.0.35.jar",
+    "fn_version": "21.0.35",
     "mod_id": "betternether",
-    "version": "21.0.32",
+    "version": "21.0.35",
     "version_issue": ""
   },
   "betterp2p.pw.toml": {
     "display_name": "Better P2P",
-    "display_version": "1.5.2",
-    "download_hash": "48223359b2d281aedbc0d1eb8f589ecf5fb1971d",
-    "filename": "betterp2p-1.5.2.jar",
-    "fn_version": "1.5.2",
+    "display_version": "1.6.0",
+    "download_hash": "3b2d166f96a11062a7da3523ee0315fe821e54e4",
+    "filename": "betterp2p-1.6.0.jar",
+    "fn_version": "1.6.0",
     "mod_id": "betterp2p",
-    "version": "1.5.2",
+    "version": "1.6.0",
     "version_issue": ""
   },
   "big-lost-city.pw.toml": {
@@ -1121,12 +1121,12 @@
   },
   "blueprint.pw.toml": {
     "display_name": "Blueprint",
-    "display_version": "8.2.1",
-    "download_hash": "ed8f5dfe26795e0f59f8c9156ca19feb9c7ef370",
-    "filename": "blueprint-1.21.1-8.2.1.jar",
-    "fn_version": "8.2.1",
+    "display_version": "8.2.5",
+    "download_hash": "9f001f624e0413f660ef9e1a2faa884c0e58f93d",
+    "filename": "blueprint-1.21.1-8.2.5.jar",
+    "fn_version": "8.2.5",
     "mod_id": "blueprint",
-    "version": "8.2.1",
+    "version": "8.2.5",
     "version_issue": ""
   },
   "bmaddon.pw.toml": {
@@ -1141,12 +1141,12 @@
   },
   "bomd-nouveau.pw.toml": {
     "display_name": "BOMD & Nouveau",
-    "display_version": "0.1.3",
-    "download_hash": "aff22176036d395d8107a151d3165b1560548189",
-    "filename": "bomd-nouveau-0.1.3-mc1.21.1-neoforge.jar",
-    "fn_version": "0.1.3",
+    "display_version": "0.1.4",
+    "download_hash": "ed966dd8474a8d4dc28b3ff36816e927e7cddfe8",
+    "filename": "bomd-nouveau-0.1.4-mc1.21.1-neoforge.jar",
+    "fn_version": "0.1.4",
     "mod_id": "bomd_nouveau",
-    "version": "0.1.3",
+    "version": "0.1.4",
     "version_issue": ""
   },
   "bookshelf.pw.toml": {
@@ -1301,22 +1301,22 @@
   },
   "cataclysm-epicfight-stun-compat.pw.toml": {
     "display_name": "cataclysm epicfight stun compat",
-    "display_version": "1.0",
-    "download_hash": "6e9dee962ebc5e32303613efec8ad744d67c8320",
-    "filename": "cataclysm_epicfight_stun_compat-neoforge-1.0.jar",
-    "fn_version": "1.0",
+    "display_version": "1.1",
+    "download_hash": "fa50ef01fe897e1471041d483102142e5b36e68a",
+    "filename": "cataclysm_epicfight_stun_compat-1.1.jar",
+    "fn_version": "1.1",
     "mod_id": "cataclysm_epicfight_stun_compat",
-    "version": "1.0",
+    "version": "1.1",
     "version_issue": ""
   },
   "cataclysm-nouveau.pw.toml": {
     "display_name": "Cataclysm & Nouveau",
-    "display_version": "0.1.7",
-    "download_hash": "8ee43e25487f4cffaa671a2ef4bc193ae760a257",
-    "filename": "cataclysm-nouveau-0.1.7-mc1.21.1-neoforge.jar",
-    "fn_version": "0.1.7",
+    "display_version": "0.1.8",
+    "download_hash": "8f12acec27499379619f93f15b4f64360be1c807",
+    "filename": "cataclysm-nouveau-0.1.8-mc1.21.1-neoforge.jar",
+    "fn_version": "0.1.8",
     "mod_id": "cataclysm_nouveau",
-    "version": "0.1.7",
+    "version": "0.1.8",
     "version_issue": ""
   },
   "cataclysm-of-chaos.pw.toml": {
@@ -1351,12 +1351,12 @@
   },
   "celestech.pw.toml": {
     "display_name": "CelesTech",
-    "display_version": "0.601.6 (\u26a0 filename: 0.1.13-alpha)",
-    "download_hash": "483a1da632a4b5c83ffa7111ddf3b97e2909e53a",
-    "filename": "celestech-0.1.13-alpha-1.21.1-neoforge.jar",
-    "fn_version": "0.1.13-alpha",
+    "display_version": "0.601.7 (\u26a0 filename: 0.1.14-alpha)",
+    "download_hash": "024a5f98afa569ad0561160106e0a7689042a5f5",
+    "filename": "celestech-0.1.14-alpha-1.21.1-neoforge.jar",
+    "fn_version": "0.1.14-alpha",
     "mod_id": "celestech",
-    "version": "0.601.6",
+    "version": "0.601.7",
     "version_issue": "mismatch"
   },
   "celestial-artifacts.pw.toml": {
@@ -1411,12 +1411,12 @@
   },
   "check-engine.pw.toml": {
     "display_name": "Check Engine",
-    "display_version": "0.26.0",
-    "download_hash": "5ba557ae8f69860862e8982020ed1d80d8c1a4c4",
-    "filename": "checkengine-neoforge-1.21.1-0.26.0.jar",
-    "fn_version": "0.26.0",
+    "display_version": "0.31.0",
+    "download_hash": "e39e6db2e3a33ce986501b67eb383c89ddc87c22",
+    "filename": "checkengine-neoforge-1.21.1-0.31.0.jar",
+    "fn_version": "0.31.0",
     "mod_id": "checkengine",
-    "version": "0.26.0",
+    "version": "0.31.0",
     "version_issue": ""
   },
   "chemlib.pw.toml": {
@@ -1481,12 +1481,12 @@
   },
   "cloth-config.pw.toml": {
     "display_name": "Cloth Config v15 API",
-    "display_version": "15.0.140",
-    "download_hash": "c3e5733ba4503b102589a026000fd5ce0212f6f2",
-    "filename": "cloth-config-15.0.140-neoforge.jar",
-    "fn_version": "15.0.140",
+    "display_version": "15.0.166",
+    "download_hash": "f884a24fd4ff2f6ad94bc6524e5a03611f4eeb28",
+    "filename": "cloth-config-15.0.166-neoforge.jar",
+    "fn_version": "15.0.166",
     "mod_id": "cloth_config",
-    "version": "15.0.140",
+    "version": "15.0.166",
     "version_issue": ""
   },
   "clumps.pw.toml": {
@@ -1511,12 +1511,12 @@
   },
   "collective.pw.toml": {
     "display_name": "Collective",
-    "display_version": "8.88",
-    "download_hash": "5cd4ac6351641a06f70190af91c3d55a0f946c2a",
-    "filename": "collective-1.21.1-8.88.jar",
-    "fn_version": "8.88",
+    "display_version": "9.5",
+    "download_hash": "186f7766e8fff22d244df471f46ec982c5a3e36e",
+    "filename": "collective-1.21.1-9.5.jar",
+    "fn_version": "9.5",
     "mod_id": "collective",
-    "version": "8.88",
+    "version": "9.5",
     "version_issue": ""
   },
   "colorful-hearts.pw.toml": {
@@ -1771,12 +1771,12 @@
   },
   "create-better-fps.pw.toml": {
     "display_name": "CreateBetterFps",
-    "display_version": "1.1.5",
-    "download_hash": "c06111569e30af58d1cec4b4ee4b545f0021172a",
-    "filename": "createbetterfps-1.21.1-1.1.5.jar",
-    "fn_version": "1.1.5",
+    "display_version": "1.1.6",
+    "download_hash": "7e3a3d09e96f79c010b4ab168b2f95c5739f4a68",
+    "filename": "createbetterfps-1.21.1-1.1.6.jar",
+    "fn_version": "1.1.6",
     "mod_id": "createbetterfps",
-    "version": "1.1.5",
+    "version": "1.1.6",
     "version_issue": ""
   },
   "create-big-cannons-advanced-technologies.pw.toml": {
@@ -1911,12 +1911,12 @@
   },
   "create-integrated-farming.pw.toml": {
     "display_name": "Create: Integrated Farming",
-    "display_version": "1.4.4",
-    "download_hash": "5d20fe07527602f1475a26e387d32c813cba71a7",
-    "filename": "create-integrated-farming-1.4.4.jar",
-    "fn_version": "1.4.4",
+    "display_version": "1.4.5",
+    "download_hash": "480e7b9c344b98c61052a7ffb005dd0a07dde15c",
+    "filename": "create-integrated-farming-1.4.5.jar",
+    "fn_version": "1.4.5",
     "mod_id": "create_integrated_farming",
-    "version": "1.4.4",
+    "version": "1.4.5",
     "version_issue": ""
   },
   "create-mek-heat.pw.toml": {
@@ -2071,12 +2071,12 @@
   },
   "creativecore.pw.toml": {
     "display_name": "CreativeCore",
-    "display_version": "2.13.57",
-    "download_hash": "52d236cd4c7756544578e1a1e439f088a0d3837c",
-    "filename": "CreativeCore_NEOFORGE_v2.13.57_mc1.21.1.jar",
-    "fn_version": "2.13.57",
+    "display_version": "2.13.59",
+    "download_hash": "55c1844b44b0e9aebffddee811429d1d06db2778",
+    "filename": "CreativeCore_NEOFORGE_v2.13.59_mc1.21.1.jar",
+    "fn_version": "2.13.59",
     "mod_id": "creativecore",
-    "version": "2.13.57",
+    "version": "2.13.59",
     "version_issue": ""
   },
   "creeper-overhaul.pw.toml": {
@@ -2111,12 +2111,12 @@
   },
   "critters-and-companions.pw.toml": {
     "display_name": "Critters and Companions",
-    "display_version": "2.7.0",
-    "download_hash": "957286bd79fd0b735c2e9619a249dde77292ca06",
-    "filename": "crittersandcompanions-neoforge-1.21.1-2.7.0.jar",
-    "fn_version": "2.7.0",
+    "display_version": "2.7.1",
+    "download_hash": "ee830e3e94e401d4d2e4ac8d9e65f2f838e7fbb9",
+    "filename": "crittersandcompanions-neoforge-1.21.1-2.7.1.jar",
+    "fn_version": "2.7.1",
     "mod_id": "crittersandcompanions",
-    "version": "2.7.0",
+    "version": "2.7.1",
     "version_issue": ""
   },
   "crystalix.pw.toml": {
@@ -2131,22 +2131,22 @@
   },
   "cupboard.pw.toml": {
     "display_name": "Cupboard mod",
-    "display_version": "4.2",
-    "download_hash": "6c2d786a161f49470dad92b2edaefdac38a1e79b",
-    "filename": "cupboard-1.21.1-4.2.jar",
-    "fn_version": "4.2",
+    "display_version": "4.4",
+    "download_hash": "2a2edafd91e922b76ef976a7edefa66f3aaa6f5f",
+    "filename": "cupboard-1.21.1-4.4.jar",
+    "fn_version": "4.4",
     "mod_id": "cupboard",
-    "version": "4.2",
+    "version": "4.4",
     "version_issue": ""
   },
   "curios-for-ammo-box.pw.toml": {
     "display_name": "Curios for Ammo Box",
-    "display_version": "1.2.1",
-    "download_hash": "d2b804df116418c55612ebc78d3f273b6cdeae9b",
-    "filename": "curios_for_ammo_box-1.21.1-1.2.1.jar",
-    "fn_version": "1.2.1",
+    "display_version": "1.2.3",
+    "download_hash": "91af8dd95b99315154ae7069bf8e1a7bc413c382",
+    "filename": "curios_for_ammo_box-1.21.1-1.2.3.jar",
+    "fn_version": "1.2.3",
     "mod_id": "curios_for_ammo_box",
-    "version": "1.2.1",
+    "version": "1.2.3",
     "version_issue": ""
   },
   "curios.pw.toml": {
@@ -2291,12 +2291,12 @@
   },
   "easy-npc-core.pw.toml": {
     "display_name": "Easy NPC",
-    "display_version": "7.21.0",
-    "download_hash": "b3ccc432df83fd2cf1798ae84a36b40b9a6616ae",
-    "filename": "easy_npc-neoforge-1.21.1-7.21.0.jar",
-    "fn_version": "7.21.0",
+    "display_version": "7.23.0",
+    "download_hash": "0dc43fcb8a3b7cd7085f53e3419258ac3f6563d2",
+    "filename": "easy_npc-neoforge-1.21.1-7.23.0.jar",
+    "fn_version": "7.23.0",
     "mod_id": "easy_npc",
-    "version": "7.21.0",
+    "version": "7.23.0",
     "version_issue": ""
   },
   "easy-npc.pw.toml": {
@@ -2321,22 +2321,22 @@
   },
   "ecliptic-seasons-multimod-patch.pw.toml": {
     "display_name": "Ecliptic Seasons: MultiMod Patch",
-    "display_version": "0.32.1",
-    "download_hash": "59b9e85815e53181577b7b0c7d4f72acca0f6263",
-    "filename": "Ecliptic-Seasons-MultiMod-Patch-1.21.1-neoforge-0.32.1.jar",
-    "fn_version": "0.32.1",
+    "display_version": "0.32.2",
+    "download_hash": "aa0c94d9f7c12fd20e07909e390dd2e21c0e5b83",
+    "filename": "Ecliptic-Seasons-MultiMod-Patch-1.21.1-neoforge-0.32.2.jar",
+    "fn_version": "0.32.2",
     "mod_id": "eclipticseasons_multimodpatch",
-    "version": "0.32.1",
+    "version": "0.32.2",
     "version_issue": ""
   },
   "ecliptic-seasons.pw.toml": {
     "display_name": "Ecliptic Seasons",
-    "display_version": "0.15.6.0.1",
-    "download_hash": "5ea57f9eb3827b91019368e54d256a6032828aa0",
-    "filename": "EclipticSeasons-1.21.1-neoforge-0.15.6.0.1.jar",
-    "fn_version": "0.15.6.0.1",
+    "display_version": "0.15.6.2",
+    "download_hash": "e079b762ec96a2e610962492990d0e81e6759ff4",
+    "filename": "EclipticSeasons-1.21.1-neoforge-0.15.6.2.jar",
+    "fn_version": "0.15.6.2",
     "mod_id": "eclipticseasons",
-    "version": "0.15.6.0.1",
+    "version": "0.15.6.2",
     "version_issue": ""
   },
   "edivadlib.pw.toml": {
@@ -2421,22 +2421,22 @@
   },
   "entity-model-features.pw.toml": {
     "display_name": "Entity Model Features",
-    "display_version": "3.3.15",
-    "download_hash": "dc47ec09964e971e1125a2d2d3d47df7d800cb8a",
-    "filename": "entity_model_features-3.3.15-1.21-neoforge.jar",
-    "fn_version": "3.3.15",
+    "display_version": "3.3.17",
+    "download_hash": "bbca9976182ba16331d49017c81d98465b229c41",
+    "filename": "entity_model_features-3.3.17-1.21-neoforge.jar",
+    "fn_version": "3.3.17",
     "mod_id": "entity_model_features",
-    "version": "3.3.15",
+    "version": "3.3.17",
     "version_issue": ""
   },
   "entity-texture-features-fabric.pw.toml": {
     "display_name": "Entity Texture Features",
-    "display_version": "7.2.8",
-    "download_hash": "f783bb7fee47232bf71c1e47537b3918cb8ee65d",
-    "filename": "entity_texture_features-7.2.8-1.21-neoforge.jar",
-    "fn_version": "7.2.8",
+    "display_version": "7.2.11",
+    "download_hash": "15d53d4f525d06661f62f1070c7b7d9d0b14b63c",
+    "filename": "entity_texture_features-7.2.11-1.21-neoforge.jar",
+    "fn_version": "7.2.11",
     "mod_id": "entity_texture_features",
-    "version": "7.2.8",
+    "version": "7.2.11",
     "version_issue": ""
   },
   "entityculling.pw.toml": {
@@ -2451,32 +2451,32 @@
   },
   "epic-fight-bks-armaments.pw.toml": {
     "display_name": "Epic Fight: BK's Armaments",
-    "display_version": "5.0.0-neoforge",
-    "download_hash": "500f66f7f69524450f7b709b02bb0676aa5aa82b",
-    "filename": "er_animations-5.0.0-neoforge.jar",
-    "fn_version": "5.0.0",
+    "display_version": "6.1.1-neoforge",
+    "download_hash": "4b5c835e988c44b5016b682c9a1c4f6e66a7642f",
+    "filename": "er_animations-6.1.1-neoforge.jar",
+    "fn_version": "6.1.1",
     "mod_id": "er_animations",
-    "version": "5.0.0-neoforge",
+    "version": "6.1.1-neoforge",
     "version_issue": ""
   },
   "epic-fight-bks-poise-stance.pw.toml": {
     "display_name": "Epic Fight: BK's Poise & Stance",
-    "display_version": "5.0.0-neoforge",
-    "download_hash": "02a75adf30a239d6a95642a723e04d41858d2f43",
-    "filename": "epicfight_poise-5.0.0-neoforge.jar",
-    "fn_version": "5.0.0",
+    "display_version": "6.1.0-neoforge",
+    "download_hash": "4b16ef5bd4d7539013e46b7ecf79f6b4c5f9a73c",
+    "filename": "epicfight_poise-6.1.0-neoforge.jar",
+    "fn_version": "6.1.0",
     "mod_id": "epicfight_poise",
-    "version": "5.0.0-neoforge",
+    "version": "6.1.0-neoforge",
     "version_issue": ""
   },
   "epic-fight-bks-weapon-skills.pw.toml": {
     "display_name": "Epic Fight: BK's Weapon Skills",
-    "display_version": "3.0.0-neoforge",
-    "download_hash": "07c0059abc8e77fa0f3b6d371157ca9492713fe6",
-    "filename": "bks_weapon_arts-3.0.0-neoforge.jar",
-    "fn_version": "3.0.0",
+    "display_version": "4.1.3-neoforge",
+    "download_hash": "241c94aa1498d289b1d488a8691313a9404b9c37",
+    "filename": "bks_weapon_arts-4.1.3-neoforge.jar",
+    "fn_version": "4.1.3",
     "mod_id": "bks_weapon_arts",
-    "version": "3.0.0-neoforge",
+    "version": "4.1.3-neoforge",
     "version_issue": ""
   },
   "epic-fight-client-tweaks.pw.toml": {
@@ -2551,12 +2551,12 @@
   },
   "epic-structures-dungeons.pw.toml": {
     "display_name": "Epic Structures: Dungeons",
-    "display_version": "1.2.8",
-    "download_hash": "a17d234381161a1450eb7b0437304fc0dfc52a15",
-    "filename": "epic-structures-dungeons-1.2.8.jar",
-    "fn_version": "1.2.8",
+    "display_version": "1.2.9",
+    "download_hash": "1b2d189e4f30c32a4feefc3841ed04c78550060f",
+    "filename": "epic-structures-dungeons-1.2.9-1.20-26.2.jar",
+    "fn_version": "26.2",
     "mod_id": "mr_epic_structuresdungeons",
-    "version": "1.2.8",
+    "version": "1.2.9",
     "version_issue": ""
   },
   "epic-structures-igloo.pw.toml": {
@@ -2601,12 +2601,12 @@
   },
   "epicfight-global-stun.pw.toml": {
     "display_name": "epicfight_globalstun",
-    "display_version": "1.1",
-    "download_hash": "9719d7c39f5fc052e9c815bb62c0321989ab368d",
-    "filename": "epicfight_globalstun-1.21.1-1.1.jar",
-    "fn_version": "1.1",
+    "display_version": "1.5",
+    "download_hash": "6a37f9c1486ced1503fde0495f44142b3c707603",
+    "filename": "epicfight_globalstun-neoforge-1.21.1-1.5.jar",
+    "fn_version": "1.5",
     "mod_id": "epicfight_globalstun",
-    "version": "1.1",
+    "version": "1.5",
     "version_issue": ""
   },
   "epicfightcurioscompat.pw.toml": {
@@ -2661,12 +2661,12 @@
   },
   "euphoria-patches.pw.toml": {
     "display_name": "Euphoria Patcher",
-    "display_version": "1.11.3-r5.10.1-neoforge",
-    "download_hash": "719959017b3a041a51f9506881d84f3e9a07c814",
-    "filename": "EuphoriaPatcher-1.11.3-r5.10.1-neoforge.jar",
-    "fn_version": "1.11.3-r5.10.1",
+    "display_version": "1.11.7-r5.10.1-neoforge",
+    "download_hash": "3fba01a41d084248dd77c7f38a01804000b389b1",
+    "filename": "EuphoriaPatcher-1.11.7-r5.10.1-neoforge.jar",
+    "fn_version": "1.11.7-r5.10.1",
     "mod_id": "euphoria_patcher",
-    "version": "1.11.3-r5.10.1-neoforge",
+    "version": "1.11.7-r5.10.1-neoforge",
     "version_issue": ""
   },
   "ex-pattern-provider.pw.toml": {
@@ -2681,12 +2681,12 @@
   },
   "excessive-utilities.pw.toml": {
     "display_name": "Excessive Utilities",
-    "display_version": "1.12.0",
-    "download_hash": "b9d26e6fbff1b2b26f7f0bce8de231cd3cb0f9cd",
-    "filename": "excessive-utilities-1.21.1-1.12.0-build.77.jar",
-    "fn_version": "1.12.0-build.77",
+    "display_version": "1.13.0",
+    "download_hash": "05f305f92c879f233575c1bc54706cfe6b5e70d0",
+    "filename": "excessive-utilities-1.21.1-1.13.0-build.88.jar",
+    "fn_version": "1.13.0-build.88",
     "mod_id": "excessive_utilities",
-    "version": "1.12.0",
+    "version": "1.13.0",
     "version_issue": ""
   },
   "explorers-compass.pw.toml": {
@@ -2711,12 +2711,12 @@
   },
   "extreme-sound-muffler.pw.toml": {
     "display_name": "Extreme Sound Muffler",
-    "display_version": "3.57",
-    "download_hash": "c9f51a7a057230ae06ca1e830cad2752dcbfd08b",
-    "filename": "ExtremeSoundMuffler-3.57_NeoForge-1.21.jar",
-    "fn_version": "3.57",
+    "display_version": "4.07",
+    "download_hash": "0d2e6049fd1e4c3ae298754cd9cd63a35682e9f2",
+    "filename": "ExtremeSoundMuffler-4.07_NeoForge-1.21.1.jar",
+    "fn_version": "4.07",
     "mod_id": "extremesoundmuffler",
-    "version": "3.57",
+    "version": "4.07",
     "version_issue": ""
   },
   "fallen-gems-affixes.pw.toml": {
@@ -2761,12 +2761,12 @@
   },
   "fast-async-world-save-forge-fabric.pw.toml": {
     "display_name": "fastasyncworldsave mod",
-    "display_version": "2.6",
-    "download_hash": "87e019715314631f2c8288cf7c73a52a61b2d61b",
-    "filename": "fastasyncworldsave-1.21-2.6.jar",
-    "fn_version": "2.6",
+    "display_version": "2.7",
+    "download_hash": "efa81a09577139e181ce5ae8f645edd9dfeddf15",
+    "filename": "fastasyncworldsave-1.21.1-2.7.jar",
+    "fn_version": "2.7",
     "mod_id": "fastasyncworldsave",
-    "version": "2.6",
+    "version": "2.7",
     "version_issue": ""
   },
   "fast-item-frames.pw.toml": {
@@ -2841,12 +2841,12 @@
   },
   "fighter-jets-overhaul.pw.toml": {
     "display_name": "Sky Aces",
-    "display_version": "1.47.0",
-    "download_hash": "8578160f74569de95646c60c15932a091502ce68",
-    "filename": "f22raptor-neoforge-1.21.1-1.47.0.jar",
-    "fn_version": "1.47.0",
+    "display_version": "1.68.0",
+    "download_hash": "63d33f55e3dc3baa157a2f7d3ccb79b9234e5eb0",
+    "filename": "f22raptor-neoforge-1.21.1-1.68.0.jar",
+    "fn_version": "1.68.0",
     "mod_id": "f22raptor",
-    "version": "1.47.0",
+    "version": "1.68.0",
     "version_issue": ""
   },
   "fix-gpu-memory-leak.pw.toml": {
@@ -2921,22 +2921,22 @@
   },
   "fragmentum-neoforge.pw.toml": {
     "display_name": "Fragmentum",
-    "display_version": "5.5.0",
-    "download_hash": "c3d3cca9723de591ddfba64a5b17f8ad960f86b5",
-    "filename": "fragmentum-5.5.0-1.21.1-neoforge.jar",
-    "fn_version": "5.5.0",
+    "display_version": "5.6.0",
+    "download_hash": "f45259ce47f103f353420f20d78b863e49cd0ffb",
+    "filename": "fragmentum-5.6.0-1.21.1-neoforge.jar",
+    "fn_version": "5.6.0",
     "mod_id": "fragmentum",
-    "version": "5.5.0",
+    "version": "5.6.0",
     "version_issue": ""
   },
   "ftb-chunks-forge.pw.toml": {
     "display_name": "FTB Chunks",
-    "display_version": "2101.1.24",
-    "download_hash": "f0d48143cc80918cf632a4c14c3ca3e974ed0457",
-    "filename": "ftb-chunks-neoforge-2101.1.24.jar",
-    "fn_version": "2101.1.24",
+    "display_version": "2101.1.25",
+    "download_hash": "41188aab15ee24572ed045e3af9ff49732fae227",
+    "filename": "ftb-chunks-neoforge-2101.1.25.jar",
+    "fn_version": "2101.1.25",
     "mod_id": "ftbchunks",
-    "version": "2101.1.24",
+    "version": "2101.1.25",
     "version_issue": ""
   },
   "ftb-essentials.pw.toml": {
@@ -2971,22 +2971,22 @@
   },
   "ftb-library-forge.pw.toml": {
     "display_name": "FTB Library",
-    "display_version": "2101.1.40",
-    "download_hash": "e5f24391a447754dbc6d37d866981f47d67bb664",
-    "filename": "ftb-library-neoforge-2101.1.40.jar",
-    "fn_version": "2101.1.40",
+    "display_version": "2101.1.41",
+    "download_hash": "74f01c5288fa370996e18260597b46ec58bc4c55",
+    "filename": "ftb-library-neoforge-2101.1.41.jar",
+    "fn_version": "2101.1.41",
     "mod_id": "ftblibrary",
-    "version": "2101.1.40",
+    "version": "2101.1.41",
     "version_issue": ""
   },
   "ftb-quests-forge.pw.toml": {
     "display_name": "FTB Quests",
-    "display_version": "2101.1.39",
-    "download_hash": "d5a0de6ad0517fd843ea830b49b06287c0686906",
-    "filename": "ftb-quests-neoforge-2101.1.39.jar",
-    "fn_version": "2101.1.39",
+    "display_version": "2101.1.42",
+    "download_hash": "d9572906eaf9d35737ccef7c9fcea5b1681b7950",
+    "filename": "ftb-quests-neoforge-2101.1.42.jar",
+    "fn_version": "2101.1.42",
     "mod_id": "ftbquests",
-    "version": "2101.1.39",
+    "version": "2101.1.42",
     "version_issue": ""
   },
   "ftb-quests-optimizer.pw.toml": {
@@ -3021,22 +3021,22 @@
   },
   "ftb-ultimine-forge.pw.toml": {
     "display_name": "FTB Ultimine",
-    "display_version": "2101.1.15",
-    "download_hash": "c96a7cc0b52bf919660ea61c1536cebd9d5773b3",
-    "filename": "ftb-ultimine-neoforge-2101.1.15.jar",
-    "fn_version": "2101.1.15",
+    "display_version": "2101.1.16",
+    "download_hash": "05f903f5e9950b415582d0b1fd540e1eca7bff9d",
+    "filename": "ftb-ultimine-neoforge-2101.1.16.jar",
+    "fn_version": "2101.1.16",
     "mod_id": "ftbultimine",
-    "version": "2101.1.15",
+    "version": "2101.1.16",
     "version_issue": ""
   },
   "ftb-xmod-compat.pw.toml": {
     "display_name": "FTB XMod Compat",
-    "display_version": "21.1.14",
-    "download_hash": "8dc3db7b8aa93eabac54237c5d53bfea15f92ba5",
-    "filename": "ftb-xmod-compat-neoforge-21.1.14.jar",
-    "fn_version": "21.1.14",
+    "display_version": "21.1.15",
+    "download_hash": "8c5fe7c6f070ef82603a9a95ee84bd6bfac4e38f",
+    "filename": "ftb-xmod-compat-neoforge-21.1.15.jar",
+    "fn_version": "21.1.15",
     "mod_id": "ftbxmodcompat",
-    "version": "21.1.14",
+    "version": "21.1.15",
     "version_issue": ""
   },
   "fuelgoeshere.pw.toml": {
@@ -3061,12 +3061,12 @@
   },
   "fusion-connected-textures.pw.toml": {
     "display_name": "Fusion",
-    "display_version": "1.3.17",
-    "download_hash": "bb9e84e5ba3effadc7f58ae7480ef1cf7f6d0ff8",
-    "filename": "fusion-1.3.17-neoforge-mc1.21.1.jar",
-    "fn_version": "1.3.17",
+    "display_version": "1.3.18",
+    "download_hash": "ffe20b476d65a70361e31f7a7972c395f9adfd3c",
+    "filename": "fusion-1.3.18-neoforge-mc1.21.1.jar",
+    "fn_version": "1.3.18",
     "mod_id": "fusion",
-    "version": "1.3.17",
+    "version": "1.3.18",
     "version_issue": ""
   },
   "fzzy-config.pw.toml": {
@@ -3101,12 +3101,12 @@
   },
   "geckolibbetterfps.pw.toml": {
     "display_name": "GeckoBetterFPS",
-    "display_version": "1.0.2",
-    "download_hash": "ba81bef24bce6b0c89e26a35cf62ef6d06aa51b2",
-    "filename": "gbf-1.21.1-1.0.2.jar",
-    "fn_version": "1.0.2",
+    "display_version": "1.1.0",
+    "download_hash": "8d56485a72cbf6a3a36c2a3609b5622a18f20098",
+    "filename": "gbf-1.21.1-1.1.0.jar",
+    "fn_version": "1.1.0",
     "mod_id": "gbf",
-    "version": "1.0.2",
+    "version": "1.1.0",
     "version_issue": ""
   },
   "get-it-together-drops.pw.toml": {
@@ -3151,12 +3151,12 @@
   },
   "graveless.pw.toml": {
     "display_name": "Graveless",
-    "display_version": "1.3.7",
-    "download_hash": "edbea0c9a27411e06025d87b89b882d280e98820",
-    "filename": "graveless-neoforge-1.21.1-1.3.7.jar",
-    "fn_version": "1.3.7",
+    "display_version": "1.4.0",
+    "download_hash": "00fe20bc98396c7a86862d491fa2f053d404854e",
+    "filename": "graveless-neoforge-1.21.1-1.4.0.jar",
+    "fn_version": "1.4.0",
     "mod_id": "graveless",
-    "version": "1.3.7",
+    "version": "1.4.0",
     "version_issue": ""
   },
   "gravitational-modulating-additional-unit.pw.toml": {
@@ -3191,12 +3191,12 @@
   },
   "grim-storage-industries.pw.toml": {
     "display_name": "Grim Storage Industries",
-    "display_version": "1.17.14",
-    "download_hash": "ae06a2be918fb450b71cbb03a2f5cbb90c9273fa",
-    "filename": "grimstorage-1.17.14.jar",
-    "fn_version": "1.17.14",
+    "display_version": "1.17.18",
+    "download_hash": "8623886dcd1c1d3a45e7ef55872ea057023bb39e",
+    "filename": "grimstorage-1.17.18.jar",
+    "fn_version": "1.17.18",
     "mod_id": "grimstorage",
-    "version": "1.17.14",
+    "version": "1.17.18",
     "version_issue": ""
   },
   "growth-accelerator-tiers.pw.toml": {
@@ -3221,12 +3221,12 @@
   },
   "gunsmith-lib.pw.toml": {
     "display_name": "GunsmithLib",
-    "display_version": "7.2.0",
-    "download_hash": "dc42dcf148b2bbced83256dce7cd52bb8b4cbe38",
-    "filename": "gunsmithlib-neoforge-1.21.1-tacz1.2.0_hotfix-7.2.0.jar",
-    "fn_version": "tacz1.2.0_hotfix-7.2.0",
+    "display_version": "7.3.0",
+    "download_hash": "0919880f38bd82c15954dbbb455fd7cdc453d961",
+    "filename": "gunsmithlib-neoforge-1.21.1-tacz1.2.0_hotfix-7.3.0.jar",
+    "fn_version": "tacz1.2.0_hotfix-7.3.0",
     "mod_id": "gunsmithlib",
-    "version": "7.2.0",
+    "version": "7.3.0",
     "version_issue": ""
   },
   "handcrafted.pw.toml": {
@@ -3271,22 +3271,22 @@
   },
   "hephaestus-forge.pw.toml": {
     "display_name": "Hephaestus Forge",
-    "display_version": "1.0.21",
-    "download_hash": "8518f436d4ec0fe28f9bb21fdc711a5fd530619d",
-    "filename": "hephaestus-neoforge-1.21.1-1.0.21.jar",
-    "fn_version": "1.0.21",
+    "display_version": "1.1.0",
+    "download_hash": "c8314c8fd000cc9fad55abd06bbfa4af2c86f835",
+    "filename": "hephaestus-neoforge-1.21.1-1.1.0.jar",
+    "fn_version": "1.1.0",
     "mod_id": "hephaestus",
-    "version": "1.0.21",
+    "version": "1.1.0",
     "version_issue": ""
   },
   "hephaestus-tools.pw.toml": {
     "display_name": "Hephaestus Tools",
-    "display_version": "1.0.14",
-    "download_hash": "2b48039f7c5e7d2ed27883b1f445e432a6864bef",
-    "filename": "hephaestus_tools-neoforge-1.21.1-1.0.14.jar",
-    "fn_version": "1.0.14",
+    "display_version": "1.1.0",
+    "download_hash": "7830e63e80e0e48f1cc6251b43ae396e2daef305",
+    "filename": "hephaestus_tools-neoforge-1.21.1-1.1.0.jar",
+    "fn_version": "1.1.0",
     "mod_id": "hephaestus_tools",
-    "version": "1.0.14",
+    "version": "1.1.0",
     "version_issue": ""
   },
   "heyberryshutup.pw.toml": {
@@ -3301,32 +3301,32 @@
   },
   "hyrule-terrors.pw.toml": {
     "display_name": "Hyrule Terrors",
-    "display_version": "2.7.0-1.21.1",
-    "download_hash": "fd4cc285dd4043470c1dc0d41ec54ab13bb008a6",
-    "filename": "Hyrule_Terrors-neoforge-2.7.0-1.21.1.jar",
-    "fn_version": "2.7.0",
+    "display_version": "3.1.2-1.21.1",
+    "download_hash": "6ed363700cf0d7ea134313817dc629e390af74b9",
+    "filename": "Hyrule_Terrors-neoforge-3.1.2-1.21.1.jar",
+    "fn_version": "3.1.2",
     "mod_id": "hyrule_terrors",
-    "version": "2.7.0-1.21.1",
+    "version": "3.1.2-1.21.1",
     "version_issue": ""
   },
   "iceandfire-ce.pw.toml": {
     "display_name": "Ice And Fire Community Edition",
-    "display_version": "2.2.2",
-    "download_hash": "4a880074fd19c3d506c122349b7138a239598317",
-    "filename": "IceAndFireCE-2.2.2-1.21.1-neoforge.jar",
-    "fn_version": "2.2.2",
+    "display_version": "2.2.3",
+    "download_hash": "1f534ee99ddbad4e82fa44dadac25e1e726e0cc3",
+    "filename": "IceAndFireCE-1.21.1-neoforge-2.2.3.jar",
+    "fn_version": "2.2.3",
     "mod_id": "iceandfire",
-    "version": "2.2.2",
+    "version": "2.2.3",
     "version_issue": ""
   },
   "iceberg.pw.toml": {
     "display_name": "Iceberg",
-    "display_version": "1.3.2",
-    "download_hash": "f6014d198be9503573cd9cb41cc789d282768ad8",
-    "filename": "Iceberg-1.21.1-neoforge-1.3.2.jar",
-    "fn_version": "1.3.2",
+    "display_version": "1.3.3",
+    "download_hash": "684ec83e3b13191d0b759d62135ade3e4deea99b",
+    "filename": "Iceberg-1.21.1-neoforge-1.3.3.jar",
+    "fn_version": "1.3.3",
     "mod_id": "iceberg",
-    "version": "1.3.2",
+    "version": "1.3.3",
     "version_issue": ""
   },
   "illager-arena.pw.toml": {
@@ -3361,12 +3361,12 @@
   },
   "in-control.pw.toml": {
     "display_name": "InControl",
-    "display_version": "1.21-10.3.1",
-    "download_hash": "38c9f98088c926fce07901251963a75c3b101491",
-    "filename": "incontrol-1.21-10.3.1.jar",
-    "fn_version": "10.3.1",
+    "display_version": "1.21-10.5.0",
+    "download_hash": "5cbc7d4652965384277e171e319b2f5756719f86",
+    "filename": "incontrol-1.21-10.5.0.jar",
+    "fn_version": "10.5.0",
     "mod_id": "incontrol",
-    "version": "1.21-10.3.1",
+    "version": "1.21-10.5.0",
     "version_issue": ""
   },
   "industrial-foregoing-additional.pw.toml": {
@@ -3381,12 +3381,12 @@
   },
   "industrial-foregoing-extra.pw.toml": {
     "display_name": "Industrial Foregoing Extra",
-    "display_version": "2101.1-build.4",
-    "download_hash": "3f1a800cbae07c41c63034f716bc193b39b04813",
-    "filename": "industrialforegoingextra-2101.1-build.4.jar",
-    "fn_version": "2101.1-build.4",
+    "display_version": "2101.1-build.5",
+    "download_hash": "8a365438aedf7895ac3775a00ec6441985e39a46",
+    "filename": "industrialforegoingextra-2101.1-build.5.jar",
+    "fn_version": "2101.1-build.5",
     "mod_id": "industrialforegoingextra",
-    "version": "2101.1-build.4",
+    "version": "2101.1-build.5",
     "version_issue": ""
   },
   "industrial-foregoing-souls.pw.toml": {
@@ -3461,12 +3461,12 @@
   },
   "iris-search.pw.toml": {
     "display_name": "IrisSearch",
-    "display_version": "1.8.4-neoforge",
-    "download_hash": "9db118b12f4bf1a20221d054b8ed57bd1603993b",
-    "filename": "IrisSearch-1.8.4-neoforge.jar",
-    "fn_version": "1.8.4",
+    "display_version": "1.9.0-neoforge",
+    "download_hash": "0528c6931d9c46ef1bc2f3c130f458e9f32b53f7",
+    "filename": "IrisSearch-1.9.0-neoforge.jar",
+    "fn_version": "1.9.0",
     "mod_id": "iris_search",
-    "version": "1.8.4-neoforge",
+    "version": "1.9.0-neoforge",
     "version_issue": ""
   },
   "irisshaders.pw.toml": {
@@ -3491,32 +3491,32 @@
   },
   "irons-lib.pw.toml": {
     "display_name": "Iron's Lib",
-    "display_version": "1.21.1-2.4.0",
-    "download_hash": "de1eda4fd210ac622ef8df8e3245366ca0da5491",
-    "filename": "irons_lib-1.21.1-2.4.0.jar",
-    "fn_version": "2.4.0",
+    "display_version": "1.21.1-2.5.0",
+    "download_hash": "bff0d76b0b48ad39f55ffadd560e49f59fef644d",
+    "filename": "irons_lib-1.21.1-2.5.0.jar",
+    "fn_version": "2.5.0",
     "mod_id": "irons_lib",
-    "version": "1.21.1-2.4.0",
+    "version": "1.21.1-2.5.0",
     "version_issue": ""
   },
   "irons-spells-n-spellbooks.pw.toml": {
     "display_name": "Iron's Spells 'n Spellbooks",
-    "display_version": "1.21.1-3.16.4",
-    "download_hash": "6a3758ab1861176cebe5fb0b3b536a0b3f678213",
-    "filename": "irons_spellbooks-1.21.1-3.16.4.jar",
-    "fn_version": "3.16.4",
+    "display_version": "1.21.1-3.16.5",
+    "download_hash": "c64909cff66a7ed2ea5e932ca5e65d6cdcf6ad6c",
+    "filename": "irons_spellbooks-1.21.1-3.16.5.jar",
+    "fn_version": "3.16.5",
     "mod_id": "irons_spellbooks",
-    "version": "1.21.1-3.16.4",
+    "version": "1.21.1-3.16.5",
     "version_issue": ""
   },
   "iskanderts-library.pw.toml": {
     "display_name": "Iskandert Library",
-    "display_version": "1.14.0.2.0",
-    "download_hash": "f4342fa351da41d7396d914bd79735807e628710",
-    "filename": "iska_lib-1.14.0.2.0-neoforge-1.21.1.jar",
-    "fn_version": "1.14.0.2.0",
+    "display_version": "1.15.0.0.0",
+    "download_hash": "6911fc3b98af015a7af85ebbdbc03b83f4dc87db",
+    "filename": "iska_lib-1.15.0.0.0-neoforge-1.21.1.jar",
+    "fn_version": "1.15.0.0.0",
     "mod_id": "iska_lib",
-    "version": "1.14.0.2.0",
+    "version": "1.15.0.0.0",
     "version_issue": ""
   },
   "item-borders.pw.toml": {
@@ -3541,12 +3541,12 @@
   },
   "jade.pw.toml": {
     "display_name": "Jade",
-    "display_version": "15.10.6+neoforge",
-    "download_hash": "88ee316e68900080b017f60c12162e2731924cf8",
-    "filename": "Jade-1.21.1-NeoForge-15.10.6.jar",
-    "fn_version": "15.10.6",
+    "display_version": "15.11.0+neoforge",
+    "download_hash": "10a85359f85e38b8e6fcbff4717c5c2a7c9494bf",
+    "filename": "Jade-1.21.1-NeoForge-15.11.0.jar",
+    "fn_version": "15.11.0",
     "mod_id": "jade",
-    "version": "15.10.6+neoforge",
+    "version": "15.11.0+neoforge",
     "version_issue": ""
   },
   "jadens-nether-expansion-delight.pw.toml": {
@@ -3661,12 +3661,12 @@
   },
   "just-enough-threads.pw.toml": {
     "display_name": "Just Enough Threads",
-    "display_version": "0.14.10",
-    "download_hash": "b4fed3bed4ccf4c06329ea044fef70a141fedf36",
-    "filename": "justenoughthreads-0.14.10-1.21.1.jar",
-    "fn_version": "0.14.10",
+    "display_version": "0.15.0",
+    "download_hash": "dbda669c7a9f0fdbc9eea7d0d226419a4418f925",
+    "filename": "justenoughthreads-0.15.0-1.21.1.jar",
+    "fn_version": "0.15.0",
     "mod_id": "justenoughthreads",
-    "version": "0.14.10",
+    "version": "0.15.0",
     "version_issue": ""
   },
   "just-in-nether.pw.toml": {
@@ -3681,12 +3681,12 @@
   },
   "kaelos-gems-apotheosis-addon.pw.toml": {
     "display_name": "Kaelo's Gems \u2014 Apotheosis Addon",
-    "display_version": "2.0.0",
-    "download_hash": "6f10ce12a49bcc169bebc46449fc6ba3d49d9b70",
-    "filename": "kaelos_gems-1.21.1-2.0.0.jar",
-    "fn_version": "2.0.0",
+    "display_version": "2.0.2",
+    "download_hash": "b05f98ebf8cfcc7102ba2a53fc6c9fd9c2d96b5a",
+    "filename": "kaelos_gems-1.21.1-2.0.2.jar",
+    "fn_version": "2.0.2",
     "mod_id": "kaelos_gems",
-    "version": "2.0.0",
+    "version": "2.0.2",
     "version_issue": ""
   },
   "keybind-bundles.pw.toml": {
@@ -3761,12 +3761,12 @@
   },
   "ldlib.pw.toml": {
     "display_name": "LowDragLib2",
-    "display_version": "2.2.49",
-    "download_hash": "2bdaef6b9bf3d48fa1af0b36c57ef18144611f3f",
-    "filename": "ldlib2-neoforge-1.21.1-2.2.49-all.jar",
-    "fn_version": "2.2.49",
+    "display_version": "2.2.52",
+    "download_hash": "3675deb9e890e025faa7d570828afb23067d619d",
+    "filename": "ldlib2-neoforge-1.21.1-2.2.52-all.jar",
+    "fn_version": "2.2.52",
     "mod_id": "ldlib2",
-    "version": "2.2.49",
+    "version": "2.2.52",
     "version_issue": ""
   },
   "leaky.pw.toml": {
@@ -3801,12 +3801,12 @@
   },
   "leylines-patches.pw.toml": {
     "display_name": "Lead and Leylines Patches",
-    "display_version": "0.2.8",
-    "download_hash": "3363d2058c6bfeeffe2edc716209dc7bfdcd14354e30bd8aaea11bc1f5ac54a7",
-    "filename": "leylines-patches-0.2.8.jar",
-    "fn_version": "0.2.8",
+    "display_version": "0.2.9",
+    "download_hash": "96dab20e023f0eab00a984b6164b1a9d60d57f06219ac49c61593b3aee1485db",
+    "filename": "leylines-patches-0.2.9.jar",
+    "fn_version": "0.2.9",
     "mod_id": "leylines_patches",
-    "version": "0.2.8",
+    "version": "0.2.9",
     "version_issue": ""
   },
   "library-ferret.pw.toml": {
@@ -3971,22 +3971,22 @@
   },
   "loot-journal-neoforge.pw.toml": {
     "display_name": "Loot Journal",
-    "display_version": "7.0.0",
-    "download_hash": "27896494f1dd805e35573992642b9ed1ce04d0f3",
-    "filename": "loot_journal-7.0.0-1.21.1-neoforge.jar",
-    "fn_version": "7.0.0",
+    "display_version": "7.1.0",
+    "download_hash": "9ee50167f4b99054a14f56ec15a44064e98ab2a2",
+    "filename": "loot_journal-7.1.0-1.21.1-neoforge.jar",
+    "fn_version": "7.1.0",
     "mod_id": "loot_journal",
-    "version": "7.0.0",
+    "version": "7.1.0",
     "version_issue": ""
   },
   "lootr.pw.toml": {
     "display_name": "Lootr",
-    "display_version": "1.21.1-1.11.38.127",
-    "download_hash": "7a305b581abd90e1a8b7c1bb5eb4511d2653aa58",
-    "filename": "lootr-neoforge-1.21.1-1.11.38.127.jar",
-    "fn_version": "1.11.38.127",
+    "display_version": "1.21.1-1.11.38.128",
+    "download_hash": "29c6b2b42aa3e6b6fd5df8a9277871185c859fd6",
+    "filename": "lootr-neoforge-1.21.1-1.11.38.128.jar",
+    "fn_version": "1.11.38.128",
     "mod_id": "lootr",
-    "version": "1.21.1-1.11.38.127",
+    "version": "1.21.1-1.11.38.128",
     "version_issue": ""
   },
   "lr-tactical-1-21-1.pw.toml": {
@@ -4031,12 +4031,12 @@
   },
   "mana-sub-zero.pw.toml": {
     "display_name": "Mana Sub-Zero",
-    "display_version": "1.0.0",
-    "download_hash": "eda3081afb66be0cc6e24dbc21daae7a5a5c3a6b",
-    "filename": "mana_sub_zero-1.0.0.jar",
-    "fn_version": "1.0.0",
+    "display_version": "1.0.1",
+    "download_hash": "61923fc571c3065d67b06ad5f7143c969c2ef975",
+    "filename": "mana_sub_zero-1.0.1.jar",
+    "fn_version": "1.0.1",
     "mod_id": "mana_sub_zero",
-    "version": "1.0.0",
+    "version": "1.0.1",
     "version_issue": ""
   },
   "mana-unifier-ars-irons-spells.pw.toml": {
@@ -4101,12 +4101,12 @@
   },
   "mek-energistics.pw.toml": {
     "display_name": "Mek Energistics",
-    "display_version": "3.1.0",
-    "download_hash": "7718ac133c8ea849dfd0fd39fdc3523b8d4744f8",
-    "filename": "mekenergistics-3.1.0.jar",
-    "fn_version": "3.1.0",
+    "display_version": "4.0.0-beta1",
+    "download_hash": "820964f1687d005067a1fbb76d450b35ee4d7d43",
+    "filename": "mekenergistics-4.0.0-beta1.jar",
+    "fn_version": "4.0.0-beta1",
     "mod_id": "mekenergistics",
-    "version": "3.1.0",
+    "version": "4.0.0-beta1",
     "version_issue": ""
   },
   "mekagenjei-mekanism-generator-addon.pw.toml": {
@@ -4131,12 +4131,12 @@
   },
   "mekanism-additions.pw.toml": {
     "display_name": "Mekanism: Additions",
-    "display_version": "10.7.19",
-    "download_hash": "0934a9f9961a9a1a47ff344762f8eeb0c149d80d",
-    "filename": "MekanismAdditions-1.21.1-10.7.19.85.jar",
-    "fn_version": "10.7.19.85",
+    "display_version": "10.7.20",
+    "download_hash": "6d4267f953f67c899c2f06e03eb17c65ae79d45e",
+    "filename": "MekanismAdditions-1.21.1-10.7.20.86.jar",
+    "fn_version": "10.7.20.86",
     "mod_id": "mekanismadditions",
-    "version": "10.7.19",
+    "version": "10.7.20",
     "version_issue": ""
   },
   "mekanism-addon-library.pw.toml": {
@@ -4171,12 +4171,12 @@
   },
   "mekanism-elements.pw.toml": {
     "display_name": "Mekanism: Elements",
-    "display_version": "3.0.19",
-    "download_hash": "c9647915b2d9157332d20332829bd817125bff5a",
-    "filename": "MekanismElements-1.21.1-3.0.19-NeoForge.jar",
-    "fn_version": "3.0.19",
+    "display_version": "3.0.30",
+    "download_hash": "6355b50fe7be8fd79e78d3f9dd6829152772fac9",
+    "filename": "MekanismElements-1.21.1-3.0.30-NeoForge.jar",
+    "fn_version": "3.0.30",
     "mod_id": "mekanismelements",
-    "version": "3.0.19",
+    "version": "3.0.30",
     "version_issue": ""
   },
   "mekanism-extras.pw.toml": {
@@ -4191,12 +4191,12 @@
   },
   "mekanism-generators.pw.toml": {
     "display_name": "Mekanism: Generators",
-    "display_version": "10.7.19",
-    "download_hash": "44c4d8006597580ff7e4101b5a22f7b426cdcaf6",
-    "filename": "MekanismGenerators-1.21.1-10.7.19.85.jar",
-    "fn_version": "10.7.19.85",
+    "display_version": "10.7.20",
+    "download_hash": "9ebbbbee7cba304cb50ab6f249ad173fc3ba8921",
+    "filename": "MekanismGenerators-1.21.1-10.7.20.86.jar",
+    "fn_version": "10.7.20.86",
     "mod_id": "mekanismgenerators",
-    "version": "10.7.19",
+    "version": "10.7.20",
     "version_issue": ""
   },
   "mekanism-more-machine.pw.toml": {
@@ -4251,12 +4251,12 @@
   },
   "mekanism-tools.pw.toml": {
     "display_name": "Mekanism: Tools",
-    "display_version": "10.7.19",
-    "download_hash": "4433b3eec0a5a0bf415d873e710a1cecea5850bc",
-    "filename": "MekanismTools-1.21.1-10.7.19.85.jar",
-    "fn_version": "10.7.19.85",
+    "display_version": "10.7.20",
+    "download_hash": "5e82df9f80d51e5513be5eb8738fbc58bf309e4b",
+    "filename": "MekanismTools-1.21.1-10.7.20.86.jar",
+    "fn_version": "10.7.20.86",
     "mod_id": "mekanismtools",
-    "version": "10.7.19",
+    "version": "10.7.20",
     "version_issue": ""
   },
   "mekanism-utilities.pw.toml": {
@@ -4271,12 +4271,12 @@
   },
   "mekanism.pw.toml": {
     "display_name": "Mekanism",
-    "display_version": "10.7.19",
-    "download_hash": "b78945c40cfe7640408f3fd1e44da385a8c8b805",
-    "filename": "Mekanism-1.21.1-10.7.19.85.jar",
-    "fn_version": "10.7.19.85",
+    "display_version": "10.7.20",
+    "download_hash": "31b576663b23fd42173eae2bb1a934d928d8adac",
+    "filename": "Mekanism-1.21.1-10.7.20.86.jar",
+    "fn_version": "10.7.20.86",
     "mod_id": "mekanism",
-    "version": "10.7.19",
+    "version": "10.7.20",
     "version_issue": ""
   },
   "mekanistic-routers.pw.toml": {
@@ -4301,12 +4301,12 @@
   },
   "mezzconfig.pw.toml": {
     "display_name": "MezzConfig",
-    "display_version": "0.7.1",
-    "download_hash": "2382e29c9a0f44d4f4b9baa4cb3f6a356e048e60",
-    "filename": "mezz_config-1.21.1-neoforge-0.7.1-standalone.jar",
-    "fn_version": "0.7.1",
+    "display_version": "0.7.6",
+    "download_hash": "1253984011719f6b2f34836b68c0fd0bfbba96dd",
+    "filename": "mezz_config-1.21.1-neoforge-0.7.6-standalone.jar",
+    "fn_version": "0.7.6",
     "mod_id": "mezzconfig",
-    "version": "0.7.1",
+    "version": "0.7.6",
     "version_issue": ""
   },
   "mining-gadgets.pw.toml": {
@@ -4331,12 +4331,12 @@
   },
   "mmr-moogs-mineshafts-reimagined.pw.toml": {
     "display_name": "MoogsMineshaftsReimagined",
-    "display_version": "1.2.0",
-    "download_hash": "51d21ab65d21e28b9e937a19033744ed76e8d9d8",
-    "filename": "MoogsMineshaftsReimagined-universal-1.21-1.2.0.jar",
-    "fn_version": "1.2.0",
+    "display_version": "1.2.1",
+    "download_hash": "4ffaea9b5c34e0dd8d5f19ec9c20c5ca695676c9",
+    "filename": "MoogsMineshaftsReimagined-universal-1.21-1.2.1.jar",
+    "fn_version": "1.2.1",
     "mod_id": "mmr",
-    "version": "1.2.0",
+    "version": "1.2.1",
     "version_issue": ""
   },
   "mob-grinding-utils.pw.toml": {
@@ -4421,12 +4421,12 @@
   },
   "modonomicon.pw.toml": {
     "display_name": "Modonomicon",
-    "display_version": "1.123.2",
-    "download_hash": "84d3fdb72ff4abfeb8e06102cc56e1e289f55d1b",
-    "filename": "modonomicon-1.21.1-neoforge-1.123.2.jar",
-    "fn_version": "1.123.2",
+    "display_version": "1.123.4",
+    "download_hash": "ec054e7d3db758b2e6e97d08a6e88868a39bf022",
+    "filename": "modonomicon-1.21.1-neoforge-1.123.4.jar",
+    "fn_version": "1.123.4",
     "mod_id": "modonomicon",
-    "version": "1.123.2",
+    "version": "1.123.4",
     "version_issue": ""
   },
   "modular-routers.pw.toml": {
@@ -4441,12 +4441,12 @@
   },
   "moogs-structure-lib.pw.toml": {
     "display_name": "Moog's Structure Lib",
-    "display_version": "4.1.0",
-    "download_hash": "ad8a4e94521899c1b03bb7bb04fd9a499e068094",
-    "filename": "MoogsStructureLib-neoforge-1.21.1-4.1.0.jar",
-    "fn_version": "4.1.0",
+    "display_version": "4.1.1",
+    "download_hash": "63647892db85887118392db5490d36d7e8c43f51",
+    "filename": "MoogsStructureLib-neoforge-1.21.1-4.1.1.jar",
+    "fn_version": "4.1.1",
     "mod_id": "moogs_structures",
-    "version": "4.1.0",
+    "version": "4.1.1",
     "version_issue": ""
   },
   "more-overlays-updated.pw.toml": {
@@ -4501,12 +4501,12 @@
   },
   "mowzie-nouveau.pw.toml": {
     "display_name": "Mowzie & Nouveau",
-    "display_version": "0.1.4",
-    "download_hash": "d9f8f59a7642d553076099c0f70c40728edced12",
-    "filename": "mowzies-nouveau-0.1.4-mc1.21.1-neoforge.jar",
-    "fn_version": "0.1.4",
+    "display_version": "0.1.5",
+    "download_hash": "62bf2ae19c145c030dc119615b4ede0b08868fb1",
+    "filename": "mowzies-nouveau-0.1.5-mc1.21.1-neoforge.jar",
+    "fn_version": "0.1.5",
     "mod_id": "mowzies_nouveau",
-    "version": "0.1.4",
+    "version": "0.1.5",
     "version_issue": ""
   },
   "mowzies-cataclysm.pw.toml": {
@@ -4541,12 +4541,12 @@
   },
   "multi-builder-tool.pw.toml": {
     "display_name": "Multibuilder Tool",
-    "display_version": "1.1.31",
-    "download_hash": "ebbabb4344be0fb8266d263216b6cf6231031362",
-    "filename": "MultiBuilderTool-1.21.1-1.1.31.jar",
-    "fn_version": "1.1.31",
+    "display_version": "1.1.33",
+    "download_hash": "c558cdb59c01c770d58c0d840ae4314f7e2dfcaa",
+    "filename": "MultiBuilderTool-1.21.1-1.1.33.jar",
+    "fn_version": "1.1.33",
     "mod_id": "mbtool",
-    "version": "1.1.31",
+    "version": "1.1.33",
     "version_issue": ""
   },
   "mutant-monsters.pw.toml": {
@@ -4641,12 +4641,12 @@
   },
   "neovitae.pw.toml": {
     "display_name": "Neo Vitae",
-    "display_version": "1.1.55",
-    "download_hash": "59660508e4328579f847aa848475ae9249d5464f",
-    "filename": "neovitae-1.21.1-1.1.55.jar",
-    "fn_version": "1.1.55",
+    "display_version": "1.1.61",
+    "download_hash": "2898ff50d21b57b894e5c7077c9b808895d1f5b0",
+    "filename": "neovitae-1.21.1-1.1.61.jar",
+    "fn_version": "1.1.61",
     "mod_id": "neovitae",
-    "version": "1.1.55",
+    "version": "1.1.61",
     "version_issue": ""
   },
   "neruina.pw.toml": {
@@ -4721,12 +4721,12 @@
   },
   "notenoughrecipebook.pw.toml": {
     "display_name": "Not Enough Recipe Book",
-    "display_version": "0.6.2+1.21.1",
-    "download_hash": "6996908a02219a3d189606eae369060f39d3deda",
-    "filename": "nerb-neoforge-0.6.2-1.21.1.jar",
-    "fn_version": "0.6.2",
+    "display_version": "0.6.2.1+1.21.1",
+    "download_hash": "4cbe7bc85a2dc12820c6e88355dd3eed7dfeaea8",
+    "filename": "nerb-neoforge-0.6.2.1-1.21.1.jar",
+    "fn_version": "0.6.2.1",
     "mod_id": "nerb",
-    "version": "0.6.2+1.21.1",
+    "version": "0.6.2.1+1.21.1",
     "version_issue": ""
   },
   "nullscape.pw.toml": {
@@ -4771,22 +4771,22 @@
   },
   "olympus-mythology.pw.toml": {
     "display_name": "Olympus",
-    "display_version": "1.1.3",
-    "download_hash": "f7cc0ebdd1f45c9f3d7b2b86becef671f8a51572",
-    "filename": "olympusmythology-neoforge-1.21.1-1.1.3.jar",
-    "fn_version": "1.1.3",
+    "display_version": "1.1.4",
+    "download_hash": "4d6191202f362fff35d4e56da1ee86a2d54e2b07",
+    "filename": "olympusmythology-neoforge-1.21.1-1.1.4.jar",
+    "fn_version": "1.1.4",
     "mod_id": "olympusmythology",
-    "version": "1.1.3",
+    "version": "1.1.4",
     "version_issue": ""
   },
   "omnisequence-transfinite.pw.toml": {
     "display_name": "OmniSequence: Transfinite",
-    "display_version": "21.3.0.8",
-    "download_hash": "7ec0ffce507dba65d481f7c314d10ae29e3fb6ec",
-    "filename": "omnisequence-transfinite-21.3.0.8.jar",
-    "fn_version": "21.3.0.8",
+    "display_version": "21.3.1.3",
+    "download_hash": "5a9dd839f2e21ca2fc8810a0350f978753a037bc",
+    "filename": "omnisequence-transfinite-21.3.1.3.jar",
+    "fn_version": "21.3.1.3",
     "mod_id": "molecularmanipulator",
-    "version": "21.3.0.8",
+    "version": "21.3.1.3",
     "version_issue": ""
   },
   "openblocks-elevator.pw.toml": {
@@ -4901,12 +4901,12 @@
   },
   "particle-rain.pw.toml": {
     "display_name": "Particle Rain",
-    "display_version": "4.0.4",
-    "download_hash": "0a8c52eea34e3bf9edcc7b2b03d1f8a100cb71be",
-    "filename": "particlerain-4.0.4-1.21.1-neoforge.jar",
-    "fn_version": "4.0.4",
+    "display_version": "4.0.5",
+    "download_hash": "4d2063c6128353f4b4d21cf6bfe2e46808a0f781",
+    "filename": "particlerain-4.0.5-1.21.1-neoforge.jar",
+    "fn_version": "4.0.5",
     "mod_id": "particlerain",
-    "version": "4.0.4",
+    "version": "4.0.5",
     "version_issue": ""
   },
   "patchouli.pw.toml": {
@@ -4921,12 +4921,12 @@
   },
   "pipe-connector.pw.toml": {
     "display_name": "Pipe Connector",
-    "display_version": "0.5.29",
-    "download_hash": "578db6415a0893c6575ea58b32a35afd9a86ad14",
-    "filename": "pipe_connector-neoforge-0.5.29.jar",
-    "fn_version": "0.5.29",
+    "display_version": "0.5.30",
+    "download_hash": "af051a712b2e008770e886e2c9816b8c04681bdc",
+    "filename": "pipe_connector-neoforge-0.5.30.jar",
+    "fn_version": "0.5.30",
     "mod_id": "pipe_connector",
-    "version": "0.5.29",
+    "version": "0.5.30",
     "version_issue": ""
   },
   "placebo.pw.toml": {
@@ -5011,12 +5011,12 @@
   },
   "punchy.pw.toml": {
     "display_name": "Punchy",
-    "display_version": "3.2b",
-    "download_hash": "a334fcb563a4a6a283305669ba5c9e8fbc7f6764",
-    "filename": "punchy-3.2b-neoforge-1.21.1.jar",
+    "display_version": "3.2c",
+    "download_hash": "531ec97da41bab8212ba3dbae4525bfea9e908be",
+    "filename": "punchy-3.2c-neoforge-1.21.1.jar",
     "fn_version": "",
     "mod_id": "punchy",
-    "version": "3.2b",
+    "version": "3.2c",
     "version_issue": ""
   },
   "puzzles-lib.pw.toml": {
@@ -5091,12 +5091,12 @@
   },
   "rechiseled.pw.toml": {
     "display_name": "Rechiseled",
-    "display_version": "1.2.6",
-    "download_hash": "a7ca83d2f99520233bfa9ce769a157fe05201639",
-    "filename": "rechiseled-1.2.6-neoforge-mc1.21.jar",
-    "fn_version": "1.2.6",
+    "display_version": "1.3.0",
+    "download_hash": "a8d379d12e783f87338a79e76223da48efcc34a3",
+    "filename": "rechiseled-1.3.0-neoforge-mc1.21.jar",
+    "fn_version": "1.3.0",
     "mod_id": "rechiseled",
-    "version": "1.2.6",
+    "version": "1.3.0",
     "version_issue": ""
   },
   "regions-unexplored.pw.toml": {
@@ -5111,12 +5111,12 @@
   },
   "reinhardts-hbm-neoforgeport.pw.toml": {
     "display_name": "Reinhardt's HBM NeoforgePort",
-    "display_version": "1.0.0-R26120201",
-    "download_hash": "8531ca15ffb76fe027a67d9f5c8716d1a51b0435",
-    "filename": "reinhardtshbm-R26120201.jar",
-    "fn_version": "R26120201",
+    "display_version": "1.0.0-R26122001",
+    "download_hash": "041e5b10c974e02ac6938efaeec0a7f16ec98914",
+    "filename": "reinhardtshbm-R26122001.jar",
+    "fn_version": "R26122001",
     "mod_id": "reinhardtshbm",
-    "version": "1.0.0-R26120201",
+    "version": "1.0.0-R26122001",
     "version_issue": ""
   },
   "replicatemekanism.pw.toml": {
@@ -5131,12 +5131,12 @@
   },
   "replication-ae2-bridge.pw.toml": {
     "display_name": "Replication AE2 Bridge",
-    "display_version": "3.2.0.4.0",
-    "download_hash": "b401c2f861e5f15b0c4547659e2106dc954d3139",
-    "filename": "rep_ae2_bridge-3.2.0.4.0-neoforge-1.21.1.jar",
-    "fn_version": "3.2.0.4.0",
+    "display_version": "3.2.0.4.1",
+    "download_hash": "cf42dad836a5973190d63422cce8c93e63c1539d",
+    "filename": "rep_ae2_bridge-3.2.0.4.1-neoforge-1.21.1.jar",
+    "fn_version": "3.2.0.4.1",
     "mod_id": "rep_ae2_bridge",
-    "version": "3.2.0.4.0",
+    "version": "3.2.0.4.1",
     "version_issue": ""
   },
   "replication.pw.toml": {
@@ -5191,12 +5191,12 @@
   },
   "rftools-base.pw.toml": {
     "display_name": "RFToolsBase",
-    "display_version": "1.21-6.0.13",
-    "download_hash": "220c27749dea01932948355c374adda2b5ede368",
-    "filename": "rftoolsbase-1.21-6.0.13.jar",
-    "fn_version": "6.0.13",
+    "display_version": "1.21-6.0.14",
+    "download_hash": "719bafe159f58a1236b9d13aef3352d874b0a914",
+    "filename": "rftoolsbase-1.21-6.0.14.jar",
+    "fn_version": "6.0.14",
     "mod_id": "rftoolsbase",
-    "version": "1.21-6.0.13",
+    "version": "1.21-6.0.14",
     "version_issue": ""
   },
   "rhino.pw.toml": {
@@ -5261,12 +5261,12 @@
   },
   "selene.pw.toml": {
     "display_name": "Moonlight Lib",
-    "display_version": "1.21.1-3.9.2",
-    "download_hash": "b5d9f7f7ec820ba7757ff4982222a5805b8ae8ef",
-    "filename": "moonlight-1.21.1-3.9.2-neoforge.jar",
-    "fn_version": "3.9.2",
+    "display_version": "1.21.1-3.9.6",
+    "download_hash": "4b60db30bca9e3d032146256ba7553834997ec32",
+    "filename": "moonlight-1.21.1-3.9.6-neoforge.jar",
+    "fn_version": "3.9.6",
     "mod_id": "moonlight",
-    "version": "1.21.1-3.9.2",
+    "version": "1.21.1-3.9.6",
     "version_issue": ""
   },
   "serene-seasons-api-stub-ecliptic-seasons-bridge.pw.toml": {
@@ -5301,12 +5301,12 @@
   },
   "simple-menu.pw.toml": {
     "display_name": "Simple Menu",
-    "display_version": "2.4",
-    "download_hash": "2a3b0bf33ae45dc5d032f698c8099a55a9630265",
-    "filename": "simplemenu-1.21.1-2.4.jar",
-    "fn_version": "2.4",
+    "display_version": "2.5",
+    "download_hash": "06fa6e3dfd7e401f654f014e00177572aa4694db",
+    "filename": "simplemenu-1.21.1-2.5.jar",
+    "fn_version": "2.5",
     "mod_id": "simplemenu",
-    "version": "2.4",
+    "version": "2.5",
     "version_issue": ""
   },
   "simple-updates-checker.pw.toml": {
@@ -5391,22 +5391,22 @@
   },
   "singulo-arsenal.pw.toml": {
     "display_name": "Singulo-Arsenal",
-    "display_version": "0.3.3",
-    "download_hash": "b0ce5ac32ea0cd9b9ff0b7a17ea7a2ab1432f2fc",
-    "filename": "Singulo-Arsenal-0.3.3-1.21.1N.jar",
-    "fn_version": "0.3.3-1.21.1N",
+    "display_version": "0.4.2",
+    "download_hash": "050d29fa5e45f7c6124c753442f9c87be73f0908",
+    "filename": "Singulo-Arsenal-0.4.2-1.21.1N.jar",
+    "fn_version": "0.4.2-1.21.1N",
     "mod_id": "singulo_arsenal",
-    "version": "0.3.3",
+    "version": "0.4.2",
     "version_issue": ""
   },
   "singulo.pw.toml": {
     "display_name": "Singulo",
-    "display_version": "0.23.2",
-    "download_hash": "0ad3c1dd430c47c86004e0383a15deb19124b8d0",
-    "filename": "Singulo-0.23.2-1.21.1N.jar",
-    "fn_version": "0.23.2-1.21.1N",
+    "display_version": "0.30.0",
+    "download_hash": "321adbb4fb5d6d1097bae732e077d25dfeda1c97",
+    "filename": "Singulo-0.30.0-1.21.1N.jar",
+    "fn_version": "0.30.0-1.21.1N",
     "mod_id": "singulo",
-    "version": "0.23.2",
+    "version": "0.30.0",
     "version_issue": ""
   },
   "smartstock.pw.toml": {
@@ -5431,30 +5431,30 @@
   },
   "sodium-extra.pw.toml": {
     "display_name": "Sodium Extra",
-    "display_version": "0.9.6-beta.1+mc1.21.1",
-    "download_hash": "d9897a4e2d387ebffd97c36c7ba9d10a5fd14b5c",
-    "filename": "sodium-extra-neoforge-0.9.6-beta.1-mc1.21.1.jar",
-    "fn_version": "0.9.6-beta.1",
+    "display_version": "0.9.7+mc1.21.1",
+    "download_hash": "0aec371cd06c476d8983ef9111ef0ae6a35a2c71",
+    "filename": "sodium-extra-neoforge-0.9.7-mc1.21.1.jar",
+    "fn_version": "0.9.7",
     "mod_id": "sodium_extra",
-    "version": "0.9.6-beta.1+mc1.21.1",
+    "version": "0.9.7+mc1.21.1",
     "version_issue": ""
   },
   "sodium.pw.toml": {
     "display_name": "Sodium",
-    "display_version": "0.8.14-beta.2+mc1.21.1",
-    "download_hash": "b2533787ed4f43d2dda616b3770c616690f6f626",
-    "filename": "sodium-neoforge-0.8.14-beta.2-mc1.21.1.jar",
-    "fn_version": "0.8.14-beta.2",
+    "display_version": "0.8.15+mc1.21.1",
+    "download_hash": "68c5a80d9b4d9a11ff585862cc2ad4b5d44f1d2e",
+    "filename": "sodium-neoforge-0.8.15-mc1.21.1.jar",
+    "fn_version": "0.8.15",
     "mod_id": "sodium",
-    "version": "0.8.14-beta.2+mc1.21.1",
+    "version": "0.8.15+mc1.21.1",
     "version_issue": ""
   },
   "solar-industrialization.pw.toml": {
     "display_name": "Solar Industrialization",
-    "display_version": "1.0.0 (\u26a0 filename: 1.0.8)",
-    "download_hash": "d8b2e3e3da9e0f866afc8d1d3b7b7911886f7b11",
-    "filename": "solar_industrialization-1.0.8.jar",
-    "fn_version": "1.0.8",
+    "display_version": "1.0.0 (\u26a0 filename: 1.1.0)",
+    "download_hash": "1fccb96d1953726bc7a616e298ff759155c5ca60",
+    "filename": "solar_industrialization-1.1.0.jar",
+    "fn_version": "1.1.0",
     "mod_id": "solar_industrialization",
     "version": "1.0.0",
     "version_issue": "mismatch"
@@ -5491,12 +5491,12 @@
   },
   "sophisticated-backpacks.pw.toml": {
     "display_name": "Sophisticated Backpacks",
-    "display_version": "3.26.23",
-    "download_hash": "f6ac97e9792aaa57c6988f12d45c8c06a44f7380",
-    "filename": "sophisticatedbackpacks-1.21.1-3.26.23.2263.jar",
-    "fn_version": "3.26.23.2263",
+    "display_version": "3.26.27",
+    "download_hash": "d56a2867d3b3ab3823c23b2cbd1e26d123fb0bff",
+    "filename": "sophisticatedbackpacks-1.21.1-3.26.27.2292.jar",
+    "fn_version": "3.26.27.2292",
     "mod_id": "sophisticatedbackpacks",
-    "version": "3.26.23",
+    "version": "3.26.27",
     "version_issue": ""
   },
   "sophisticated-chest-optimized.pw.toml": {
@@ -5511,22 +5511,22 @@
   },
   "sophisticated-core.pw.toml": {
     "display_name": "Sophisticated Core",
-    "display_version": "1.5.44",
-    "download_hash": "6dafe753af446add8477b294f6ae47cfbb9a70d0",
-    "filename": "sophisticatedcore-1.21.1-1.5.44.2506.jar",
-    "fn_version": "1.5.44.2506",
+    "display_version": "1.5.52",
+    "download_hash": "957a8f34d2c18b0ef74999a8c5f02ed54c081ff7",
+    "filename": "sophisticatedcore-1.21.1-1.5.52.2544.jar",
+    "fn_version": "1.5.52.2544",
     "mod_id": "sophisticatedcore",
-    "version": "1.5.44",
+    "version": "1.5.52",
     "version_issue": ""
   },
   "sophisticated-inventory-interactions.pw.toml": {
     "display_name": "Sophisticated Inventory Interactions",
-    "display_version": "0.1.16",
-    "download_hash": "f244c06d0d24d276f2b3b19fdd68bd8397baffd3",
-    "filename": "sophisticatedinventoryinteractions-1.21.1-0.1.16.239.jar",
-    "fn_version": "0.1.16.239",
+    "display_version": "0.1.17",
+    "download_hash": "d8362c1448f3b95c7046b4fdb95cba00082ab346",
+    "filename": "sophisticatedinventoryinteractions-1.21.1-0.1.17.241.jar",
+    "fn_version": "0.1.17.241",
     "mod_id": "sophisticatedinventoryinteractions",
-    "version": "0.1.16",
+    "version": "0.1.17",
     "version_issue": ""
   },
   "sophisticated-item-actions.pw.toml": {
@@ -5571,22 +5571,22 @@
   },
   "sophisticated-storage.pw.toml": {
     "display_name": "Sophisticated Storage",
-    "display_version": "1.6.24",
-    "download_hash": "67fe110596f258bfb7c54908e1c6b8e05f48f23f",
-    "filename": "sophisticatedstorage-1.21.1-1.6.24.2256.jar",
-    "fn_version": "1.6.24.2256",
+    "display_version": "1.6.31",
+    "download_hash": "41c74dadcb7a8d00e1f2540b225a1a36eca240b6",
+    "filename": "sophisticatedstorage-1.21.1-1.6.31.2284.jar",
+    "fn_version": "1.6.31.2284",
     "mod_id": "sophisticatedstorage",
-    "version": "1.6.24",
+    "version": "1.6.31",
     "version_issue": ""
   },
   "sophisticated-tactical-backpacks.pw.toml": {
     "display_name": "Sophisticated Tactical Backpack",
-    "display_version": "2.2.0",
-    "download_hash": "dafe1cad1b384377828c4c814b18634bd9936d97",
-    "filename": "militarybackpack-2.2.0.jar",
-    "fn_version": "2.2.0",
+    "display_version": "2.2.4",
+    "download_hash": "d5b7a80adcee9e261d01429e6fa4807ba4f57bbb",
+    "filename": "militarybackpack-2.2.4.jar",
+    "fn_version": "2.2.4",
     "mod_id": "militarybackpack",
-    "version": "2.2.0",
+    "version": "2.2.4",
     "version_issue": ""
   },
   "soul-fire-d.pw.toml": {
@@ -5611,12 +5611,12 @@
   },
   "sound-physics-remastered.pw.toml": {
     "display_name": "Sound Physics Remastered",
-    "display_version": "1.21.1-1.5.2",
-    "download_hash": "f1903e867a71cbdc3078caf957372b9959482cfb",
-    "filename": "sound-physics-remastered-neoforge-1.21.1-1.5.2.jar",
-    "fn_version": "1.5.2",
+    "display_version": "1.21.1-1.5.5",
+    "download_hash": "e6e44dad18ace04a0fe7579a54af65a983a9b7bb",
+    "filename": "sound-physics-remastered-neoforge-1.21.1-1.5.5.jar",
+    "fn_version": "1.5.5",
     "mod_id": "sound_physics_remastered",
-    "version": "1.21.1-1.5.2",
+    "version": "1.21.1-1.5.5",
     "version_issue": ""
   },
   "sound.pw.toml": {
@@ -5651,12 +5651,12 @@
   },
   "spectrum.pw.toml": {
     "display_name": "Spectrum",
-    "display_version": "1.13.0-1.21.1-neo",
-    "download_hash": "32f86c9e952b697fd8402fb0b9dd177d54ecd990",
-    "filename": "spectrum-1.13.0-1.21.1-neo.jar",
-    "fn_version": "1.13.0",
+    "display_version": "1.13.1-1.21.1-neo",
+    "download_hash": "789b868bb6fd3d8664abb25c44dd2466f2c4ee92",
+    "filename": "spectrum-1.13.1-1.21.1-neo.jar",
+    "fn_version": "1.13.1",
     "mod_id": "spectrum",
-    "version": "1.13.0-1.21.1-neo",
+    "version": "1.13.1-1.21.1-neo",
     "version_issue": ""
   },
   "spectrumjei.pw.toml": {
@@ -5691,12 +5691,12 @@
   },
   "structure-layout-optimizer.pw.toml": {
     "display_name": "Structure Layout Optimizer",
-    "display_version": "1.0.13",
-    "download_hash": "f6c9a3393e9b833ca4671c093c38fccabcdaea0d",
-    "filename": "structure_layout_optimizer-neoforge-1.0.13.jar",
-    "fn_version": "1.0.13",
+    "display_version": "1.0.14",
+    "download_hash": "b674b1e8828851e54a364eee542161448e4aa494",
+    "filename": "structure_layout_optimizer-neoforge-1.0.14.jar",
+    "fn_version": "1.0.14",
     "mod_id": "structure_layout_optimizer",
-    "version": "1.0.13",
+    "version": "1.0.14",
     "version_issue": ""
   },
   "structurify.pw.toml": {
@@ -5741,42 +5741,42 @@
   },
   "supermartijn642s-core-lib.pw.toml": {
     "display_name": "SuperMartijn642's Core Lib",
-    "display_version": "1.1.26+b",
-    "download_hash": "ae2644cd4836e17b5ce8270d111b69e3c30c6035",
-    "filename": "supermartijn642corelib-1.1.26b-neoforge-mc1.21.jar",
-    "fn_version": "1.1.26b",
+    "display_version": "1.1.29.1",
+    "download_hash": "9303fe24878856589660173e2696396494ec64a2",
+    "filename": "supermartijn642corelib-1.1.29.1-neoforge-mc1.21.jar",
+    "fn_version": "1.1.29.1",
     "mod_id": "supermartijn642corelib",
-    "version": "1.1.26+b",
+    "version": "1.1.29.1",
     "version_issue": ""
   },
   "supplementaries.pw.toml": {
     "display_name": "Supplementaries",
-    "display_version": "1.21.1-4.1.4",
-    "download_hash": "61932662ec2d95634a7685543a58b2cc99125e11",
-    "filename": "supplementaries-1.21.1-4.1.4-neoforge.jar",
-    "fn_version": "4.1.4",
+    "display_version": "1.21.1-4.1.8",
+    "download_hash": "3b52d6c563c7a46ba9abb047a12153cf809e848e",
+    "filename": "supplementaries-1.21.1-4.1.8-neoforge.jar",
+    "fn_version": "4.1.8",
     "mod_id": "supplementaries",
-    "version": "1.21.1-4.1.4",
+    "version": "1.21.1-4.1.8",
     "version_issue": ""
   },
   "tacz-addon.pw.toml": {
     "display_name": "TACZ-addon",
     "display_version": "1.2.0",
-    "download_hash": "0eef86a93b1dc9bd733bd57686c26dac630cfe62",
-    "filename": "taczaddon-1.2.0-hotfix-neoforge-1.21.1.jar",
-    "fn_version": "1.2.0-hotfix",
+    "download_hash": "9a9137ebed4549051a38644ab59d3bde392c4c89",
+    "filename": "taczaddon-1.2.0-hotfix2-neoforge-1.21.1.jar",
+    "fn_version": "1.2.0-hotfix2",
     "mod_id": "taczaddon",
     "version": "1.2.0",
     "version_issue": ""
   },
   "tacz-applied-ammo-box.pw.toml": {
     "display_name": "Applied Ammo Box",
-    "display_version": "1.21.1-1.2.4",
-    "download_hash": "78455703ccb8c751a9a5baab8098693543330a35",
-    "filename": "applied_ammo_box-1.21.1-1.2.4.jar",
-    "fn_version": "1.2.4",
+    "display_version": "1.21.1-1.2.5",
+    "download_hash": "62a8a3a1b19aeb20a9df6cfb9a46b94e311c2384",
+    "filename": "applied_ammo_box-1.21.1-1.2.5.jar",
+    "fn_version": "1.2.5",
     "mod_id": "applied_ammo_box",
-    "version": "1.21.1-1.2.4",
+    "version": "1.21.1-1.2.5",
     "version_issue": ""
   },
   "tacz-armed-piglins.pw.toml": {
@@ -5851,12 +5851,12 @@
   },
   "tacz-refit.pw.toml": {
     "display_name": "TACZ Refit",
-    "display_version": "0.06.1-HOTFIX",
-    "download_hash": "141218a908e4268d2a9f442df0bb21043da7ce24f18b8542513e643fc998e1cf8a0aab4c7e31928cbfb82c3c09442def0d1a6b151938edb4ed755f0d498eef72",
-    "filename": "tacz_refit-1.21.1-v0.06.1-HOTFIX.jar",
-    "fn_version": "v0.06.1-HOTFIX",
+    "display_version": "0.06.2",
+    "download_hash": "88fac7f2a05c1b8477defdd0729f0f47a7a8d62323a5d0e14092684176bb80a5ace723b45bb4349902842ad193b9b45608ad49af93d7184421588034ecde4faf",
+    "filename": "tacz_refit-1.21.1-v0.06.2.jar",
+    "fn_version": "v0.06.2",
     "mod_id": "tacz_refit",
-    "version": "0.06.1-HOTFIX",
+    "version": "0.06.2",
     "version_issue": ""
   },
   "tacz-runtime-compat.pw.toml": {
@@ -5881,12 +5881,12 @@
   },
   "tacz-turrets.pw.toml": {
     "display_name": "TACZ Turrets",
-    "display_version": "4.6.0",
-    "download_hash": "33c3e742b1a51a009340c6d9789620a0f5ab29ae",
-    "filename": "tacz_turrets-neoforge-4.6.0-1.21.1.jar",
-    "fn_version": "4.6.0",
+    "display_version": "4.7.0",
+    "download_hash": "4ef7ee6a13e8fa4367017353541c6d8c218818eb",
+    "filename": "tacz_turrets-neoforge-4.7.0-1.21.1.jar",
+    "fn_version": "4.7.0",
     "mod_id": "tacz_turrets",
-    "version": "4.6.0",
+    "version": "4.7.0",
     "version_issue": ""
   },
   "tagtooltips.pw.toml": {
@@ -5971,12 +5971,22 @@
   },
   "timeless-and-classics-zero.pw.toml": {
     "display_name": "Timeless & Classics Guns: Zero",
-    "display_version": "1.2.0-hotfix",
-    "download_hash": "760cfbbd52783213567d4d7b167caafd1654854b",
-    "filename": "tacz-neoforge-1.21.1-1.2.0-hotfix.jar",
-    "fn_version": "1.2.0-hotfix",
+    "display_version": "1.2.0-hotfix2",
+    "download_hash": "8237c346cb4c4f5ef34e489d11fca1c4deae0753",
+    "filename": "tacz-neoforge-1.21.1-1.2.0-hotfix2.jar",
+    "fn_version": "1.2.0-hotfix2",
     "mod_id": "tacz",
-    "version": "1.2.0-hotfix",
+    "version": "1.2.0-hotfix2",
+    "version_issue": ""
+  },
+  "titam-library.pw.toml": {
+    "display_name": "Titam Lib",
+    "display_version": "1.0.4",
+    "download_hash": "511f5561b9f6ab46ed835ebabfd29b8b45835f38",
+    "filename": "titamlib-neoforge-1.21.1-1.0.4.jar",
+    "fn_version": "1.0.4",
+    "mod_id": "titamlib",
+    "version": "1.0.4",
     "version_issue": ""
   },
   "titanium.pw.toml": {
@@ -6021,12 +6031,12 @@
   },
   "tooltip-overhaul.pw.toml": {
     "display_name": "Tooltip overhaul",
-    "display_version": "2.1.1",
-    "download_hash": "29b896a2f554a40fda758be0d660ab6d984df45d",
-    "filename": "tooltipoverhaul-neoforge-1.21.1-2.1.1.jar",
-    "fn_version": "2.1.1",
+    "display_version": "2.2.0",
+    "download_hash": "770f2919a3100ad0e749f8b051b5aacc665e2ed2",
+    "filename": "tooltipoverhaul-neoforge-1.21.1-2.2.0.jar",
+    "fn_version": "2.2.0",
     "mod_id": "tooltipoverhaul",
-    "version": "2.1.1",
+    "version": "2.2.0",
     "version_issue": ""
   },
   "towns-and-towers.pw.toml": {
@@ -6041,12 +6051,12 @@
   },
   "trash-cans.pw.toml": {
     "display_name": "Trash Cans",
-    "display_version": "1.1.2",
-    "download_hash": "f165900a2a9de539da47ea0609a5c303e4625679",
-    "filename": "trashcans-1.1.2-neoforge-mc1.21.jar",
-    "fn_version": "1.1.2",
+    "display_version": "1.1.3",
+    "download_hash": "a44b9b609bf99025d2cd0060aab072ace8ba90e9",
+    "filename": "trashcans-1.1.3-neoforge-mc1.21.jar",
+    "fn_version": "1.1.3",
     "mod_id": "trashcans",
-    "version": "1.1.2",
+    "version": "1.1.3",
     "version_issue": ""
   },
   "trashslot.pw.toml": {
@@ -6121,12 +6131,12 @@
   },
   "uranus.pw.toml": {
     "display_name": "Uranus",
-    "display_version": "3.0-beta.1",
-    "download_hash": "c87886ec34ba1282366801f84f6953dc42cb42b2",
-    "filename": "uranus-3.0-beta.1.jar",
-    "fn_version": "3.0-beta.1",
+    "display_version": "3.0",
+    "download_hash": "3c7a3d8c109d36864f7e57fe8f1d482ba53774e7",
+    "filename": "uranus-3.0-1.21.1-neoforge.jar",
+    "fn_version": "3.0",
     "mod_id": "uranus",
-    "version": "3.0-beta.1",
+    "version": "3.0",
     "version_issue": ""
   },
   "valhelsia-core.pw.toml": {
@@ -6151,12 +6161,12 @@
   },
   "variants-and-ventures.pw.toml": {
     "display_name": "Variants&Ventures",
-    "display_version": "1.0.30",
-    "download_hash": "5cccc4eeee90a01ec090aec0c54c12b253b5a3cd",
-    "filename": "variantsandventures-neoforge-1.0.30-mc1.21.1.jar",
-    "fn_version": "1.0.30",
+    "display_version": "1.0.31",
+    "download_hash": "b89625d4dd3ece128431bb838588e204bc660a33",
+    "filename": "variantsandventures-neoforge-1.0.31-mc1.21.1.jar",
+    "fn_version": "1.0.31",
     "mod_id": "variantsandventures",
-    "version": "1.0.30",
+    "version": "1.0.31",
     "version_issue": ""
   },
   "vics-point-blank.pw.toml": {
@@ -6181,12 +6191,12 @@
   },
   "voltex.pw.toml": {
     "display_name": "Voltex",
-    "display_version": "3.0.8",
-    "download_hash": "27f528ca2d81b537a7877fa93f015d7c840e8ef8",
-    "filename": "Voltex-3.0.8-neoforge-1.21.1.jar",
-    "fn_version": "3.0.8",
+    "display_version": "3.1.0",
+    "download_hash": "3e42fca851193dc16fed4b320e7cadf244d59f1c",
+    "filename": "Voltex-3.1.0-neoforge-1.21.1.jar",
+    "fn_version": "3.1.0",
     "mod_id": "industrial_core",
-    "version": "3.0.8",
+    "version": "3.1.0",
     "version_issue": ""
   },
   "waystones.pw.toml": {
@@ -6241,22 +6251,22 @@
   },
   "worldweaver-neoforge.pw.toml": {
     "display_name": "WorldWeaver",
-    "display_version": "21.0.34",
-    "download_hash": "ce8eb2cb5dc28fb2b875b30bb23e499a02761ab9",
-    "filename": "worldweaver-21.0.34.jar",
-    "fn_version": "21.0.34",
+    "display_version": "21.0.37",
+    "download_hash": "66d66327379a911099df1ba82ea00438cc221499",
+    "filename": "worldweaver-21.0.37.jar",
+    "fn_version": "21.0.37",
     "mod_id": "wover",
-    "version": "21.0.34",
+    "version": "21.0.37",
     "version_issue": ""
   },
   "wunderlib-neoforge.pw.toml": {
     "display_name": "WunderLib",
-    "display_version": "21.0.11",
-    "download_hash": "58a8354e9ecb70a04b51f080ce3c2864a1cf3700",
-    "filename": "wunderlib-21.0.11.jar",
-    "fn_version": "21.0.11",
+    "display_version": "21.0.12",
+    "download_hash": "ad7ce5c8c3c413617376cdbaad3e1dbbb6024fad",
+    "filename": "wunderlib-21.0.12.jar",
+    "fn_version": "21.0.12",
     "mod_id": "wunderlib",
-    "version": "21.0.11",
+    "version": "21.0.12",
     "version_issue": ""
   },
   "xaeros-minimap.pw.toml": {
@@ -6291,12 +6301,12 @@
   },
   "xnet.pw.toml": {
     "display_name": "XNet",
-    "display_version": "1.21-7.0.9",
-    "download_hash": "4be5a6c341429e512c7ee4ec5a6ebfa9b6c8ce7b",
-    "filename": "xnet-1.21-7.0.9.jar",
-    "fn_version": "7.0.9",
+    "display_version": "1.21-7.0.10",
+    "download_hash": "c488159145e37badda7f36d879ea0c0de76a7cda",
+    "filename": "xnet-1.21-7.0.10.jar",
+    "fn_version": "7.0.10",
     "mod_id": "xnet",
-    "version": "1.21-7.0.9",
+    "version": "1.21-7.0.10",
     "version_issue": ""
   },
   "yacl.pw.toml": {
@@ -6351,12 +6361,12 @@
   },
   "yungs-better-caves.pw.toml": {
     "display_name": "YUNG's Better Caves",
-    "display_version": "1.21.1-NeoForge-3.1.6",
-    "download_hash": "6420fdb345b5e33b3a51254799dc281c9c53d3c5",
-    "filename": "YungsBetterCaves-1.21.1-NeoForge-3.1.6.jar",
-    "fn_version": "3.1.6",
+    "display_version": "1.21.1-NeoForge-3.1.7",
+    "download_hash": "a552ee373d08181e8e96aa6f7120ffd2331a37a3",
+    "filename": "YUNGs-Better-Caves-NeoForge-1.21.1-3.1.7.jar",
+    "fn_version": "3.1.7",
     "mod_id": "bettercaves",
-    "version": "1.21.1-NeoForge-3.1.6",
+    "version": "1.21.1-NeoForge-3.1.7",
     "version_issue": ""
   },
   "yungs-better-desert-temples-neoforge.pw.toml": {

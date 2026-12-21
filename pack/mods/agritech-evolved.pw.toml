@@ -1,13 +1,13 @@
 name = "Agritech: Evolved (ATE)"
-filename = "agritechevolved-1.1.0.8-mc-1.21.1.jar"
+filename = "agritechevolved-1.1.0.9-mc-1.21.1.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "c7cf7b8982187c4ca80e768040fe87b0eaa0a659"
+hash = "11795953941ce5c41852ce5005ef2257089fb094"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 9783319
+file-id = 10132872
 project-id = 1287394
