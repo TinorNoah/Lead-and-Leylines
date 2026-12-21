@@ -1,0 +1,13 @@
+name = "Theoretical Sciences"
+filename = "theoreticalsciences-1.4.3.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "424d2c1867afbef354f193cefe72be93cedb1364"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 10496158
+project-id = 1774101

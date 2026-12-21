@@ -1,0 +1,13 @@
+name = "Kryzenth: Myths & Meteors"
+filename = "kryzenth-2.0.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "f6902d900b6dc5f2d66883ef0ae326bc24dec6ae"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 10316176
+project-id = 1753109

@@ -1859,6 +1859,16 @@
     "version": "2.6.2b",
     "version_issue": ""
   },
+  "create-cola-factory-flavor-workshop.pw.toml": {
+    "display_name": "Create: Cola Factory - Flavor Workshop",
+    "display_version": "1.3.1-flavors",
+    "download_hash": "8f33a56f33208873a49abd9c479e985f59727a77",
+    "filename": "create_cola_factory-1.3.1-neo-1.21.1.jar",
+    "fn_version": "1.3.1",
+    "mod_id": "create_cola_factory",
+    "version": "1.3.1-flavors",
+    "version_issue": ""
+  },
   "create-connected.pw.toml": {
     "display_name": "Create: Connected",
     "display_version": "1.3.4-mc1.21.1",
@@ -3829,6 +3839,16 @@
     "version": "5.13.0-all",
     "version_issue": ""
   },
+  "kryzenth.pw.toml": {
+    "display_name": "Kryzenth",
+    "display_version": "2.0.1",
+    "download_hash": "f6902d900b6dc5f2d66883ef0ae326bc24dec6ae",
+    "filename": "kryzenth-2.0.1.jar",
+    "fn_version": "2.0.1",
+    "mod_id": "kryzenth",
+    "version": "2.0.1",
+    "version_issue": ""
+  },
   "ksyxis.pw.toml": {
     "display_name": "Ksyxis",
     "display_version": "1.4.6",
@@ -3921,12 +3941,12 @@
   },
   "leylines-patches.pw.toml": {
     "display_name": "Lead and Leylines Patches",
-    "display_version": "0.2.12",
-    "download_hash": "c75bc161cf9e65e5c6f743ea6333cc15ceadbc31af4deac67e204e77506c8964",
-    "filename": "leylines-patches-0.2.12.jar",
-    "fn_version": "0.2.12",
+    "display_version": "0.2.13",
+    "download_hash": "a6ad5300064ac3c088c5808a70978fd95289c500601a7e64dfc24e7d74397a32",
+    "filename": "leylines-patches-0.2.13.jar",
+    "fn_version": "0.2.13",
     "mod_id": "leylines_patches",
-    "version": "0.2.12",
+    "version": "0.2.13",
     "version_issue": ""
   },
   "library-ferret.pw.toml": {
@@ -6187,6 +6207,16 @@
     "fn_version": "4.8.3345-universal",
     "mod_id": "twilightforest",
     "version": "4.8.3345",
+    "version_issue": ""
+  },
+  "theoretical-sciences.pw.toml": {
+    "display_name": "Theoretical Sciences",
+    "display_version": "1.4.3",
+    "download_hash": "424d2c1867afbef354f193cefe72be93cedb1364",
+    "filename": "theoreticalsciences-1.4.3.jar",
+    "fn_version": "1.4.3",
+    "mod_id": "theoreticalsciences",
+    "version": "1.4.3",
     "version_issue": ""
   },
   "tijons-epic-arsenal-tacz.pw.toml": {

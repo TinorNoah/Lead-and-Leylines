@@ -3622,6 +3622,26 @@ file = "global_packs/required_data/lead-leylines-load-fixes/data/jadensnetherexp
 hash = "57c6ce716a7f475eea3432b1cdfc03540a733b03f846d26baf4b6edc26622394"
 
 [[files]]
+file = "global_packs/required_data/lead-leylines-load-fixes/data/kryzenth/dimension_type/abyss.json"
+hash = "ff517e7c16ca24ec9b2f795b780db3845f04962b1e091da7708d307f2200ee33"
+
+[[files]]
+file = "global_packs/required_data/lead-leylines-load-fixes/data/kryzenth/worldgen/configured_feature/golden_maple.json"
+hash = "ae514d0d06f6cf8d8c0c997866929636234627a88317e075e0707395c4c0da40"
+
+[[files]]
+file = "global_packs/required_data/lead-leylines-load-fixes/data/kryzenth/worldgen/configured_feature/pale_tree_big.json"
+hash = "daa97992371099f91fef5e16c5e1b4f031ae582e8a686d179e8142b685236398"
+
+[[files]]
+file = "global_packs/required_data/lead-leylines-load-fixes/data/kryzenth/worldgen/configured_feature/pale_tree_thin.json"
+hash = "f490cb2d45ce6399aee39a47fe939dfd2204bfadb213f5dcf3a8b637aca2d278"
+
+[[files]]
+file = "global_packs/required_data/lead-leylines-load-fixes/data/kryzenth/worldgen/configured_feature/red_maple.json"
+hash = "525ecc7a76bf298d4b107eb62f2a31c05b5fa5846e4a42c243fa4bf11b382b68"
+
+[[files]]
 file = "global_packs/required_data/lead-leylines-load-fixes/data/lead_leylines/function/sleep_rules.mcfunction"
 hash = "b8844de5b34a861bf89901395606a82e3a57e2e1170e2b6e72af904209832c62"
 
@@ -5476,6 +5496,11 @@ hash = "3c416226b0040265cf8b2e633dd57784311797a2d7490d130f60d39a9b6bc3ae"
 metafile = true
 
 [[files]]
+file = "mods/create-cola-factory-flavor-workshop.pw.toml"
+hash = "910f18af5e9837474a708212ce4fa0d50d31fe56a73eb8e79edb1e2eb79dbadc"
+metafile = true
+
+[[files]]
 file = "mods/create-connected.pw.toml"
 hash = "2bea059b57066969f446e31815ba7f47af26aa167e043f0c6f0188b128a166f2"
 metafile = true
@@ -6461,6 +6486,11 @@ hash = "562bc572ab8ffd96ed9b7b354aed4284cd99f8e2ca96d4cf905e9d7349a0f72e"
 metafile = true
 
 [[files]]
+file = "mods/kryzenth.pw.toml"
+hash = "b8fcb03d9e7fe74bdc2f0df689e01909e4d1d4e266ec1504a580c2b05d73e7e7"
+metafile = true
+
+[[files]]
 file = "mods/ksyxis.pw.toml"
 hash = "a55a18b00d908551d3ee22988861b04ff49de270cf23262be7993df912c3652d"
 metafile = true
@@ -6507,7 +6537,7 @@ metafile = true
 
 [[files]]
 file = "mods/leylines-patches.pw.toml"
-hash = "7d97770236449866941cc84740d57e3f14d57d364b6942ab9590a56ec39d8aac"
+hash = "fc904248c9aa559da4f42077e07d33ec9b3cfa7bb9985ed465f973c756cf7ddc"
 metafile = true
 
 [[files]]
@@ -7638,6 +7668,11 @@ metafile = true
 [[files]]
 file = "mods/the-twilight-forest.pw.toml"
 hash = "9088f93a00bc3242f0239a7115bdcbc4480e19c6120f5396fb3af27d77abda3e"
+metafile = true
+
+[[files]]
+file = "mods/theoretical-sciences.pw.toml"
+hash = "1d552d392da33898a869f0ddc7837a8fdd59d76b95c8531784c5234b356417ce"
 metafile = true
 
 [[files]]

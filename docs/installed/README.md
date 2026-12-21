@@ -13,7 +13,7 @@ The searchable browser UI lives in [`site/`](../../site/README.md) (Docker / Dok
 | [Weapons](weapons.md) | 49 | Guns, gun packs, and the addons that change those guns. |
 | [Combat](combat.md) | 27 | How the player fights in melee and moves. |
 | [Bosses](bosses.md) | 22 | Boss mods and any structure addons that rebuild their arenas. |
-| [Mobs](mobs.md) | 32 | Creatures, wildlife, and the libraries those mods need. |
+| [Mobs](mobs.md) | 33 | Creatures, wildlife, and the libraries those mods need. |
 | [Structures](structures.md) | 45 | Dungeons, villages, and the tools that space or label them. |
 | [Biomes](biomes.md) | 18 | Overworld and cave biome sets. |
 | [The Nether](nether.md) | 10 | Nether biomes, structures, and mobs. |
@@ -25,8 +25,8 @@ The searchable browser UI lives in [`site/`](../../site/README.md) (Docker / Dok
 | [Storage](storage.md) | 30 | Backpacks, chests, and trash. |
 | [Applied Energistics](applied-energistics.md) | 40 | ME storage and autocrafting. |
 | [Mekanism](mekanism.md) | 21 | Machines, factories, gases, and tools. |
-| [Create](create.md) | 30 | Contraptions and kinetics, including trains. |
-| [Automation](automation.md) | 30 | Extra machine mods beside Create and Mekanism. |
+| [Create](create.md) | 31 | Contraptions and kinetics, including trains. |
+| [Automation](automation.md) | 31 | Extra machine mods beside Create and Mekanism. |
 | [Transport](transport.md) | 18 | Fast travel, item pipes, and routers. |
 | [Resources](resources.md) | 10 | Ores, unification, and chemistry. |
 | [Building](building.md) | 21 | Building tools and decoration. |
@@ -40,4 +40,4 @@ The searchable browser UI lives in [`site/`](../../site/README.md) (Docker / Dok
 | [Stability](stability.md) | 14 | Crash isolation, leak patches, and network fixes. |
 | [Libraries](libraries.md) | 31 | Shared libraries used by more than one mod family. |
 
-698 entries, each listed once.
+701 entries, each listed once.

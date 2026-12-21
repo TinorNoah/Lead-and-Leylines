@@ -61,6 +61,12 @@ Each mod is listed once. Decision notes stay in [`docs/mods/`](../mods/manifest.
 |---|---|---|---|---|
 | CelesTech | `celestech-0.1.14-alpha-1.21.1-neoforge.jar` | both | `core`, `tech`, `resources`, `world-data` | Star-powered tech: shoot down stars for energy, send mining rockets to asteroids, and fit implants. Alpha. |
 
+## Theoretical Sciences
+
+| Mod | File | Side | Tags | What it adds |
+|---|---|---|---|---|
+| Theoretical Sciences | `theoreticalsciences-1.4.3.jar` | both | `core`, `tech`, `world-data` | Endgame theoretical physics and biology tech mod with 191 machines. |
+
 ## Industrial Foregoing
 
 | Mod | File | Side | Tags | What it adds |

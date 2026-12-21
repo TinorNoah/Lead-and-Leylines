@@ -53,6 +53,7 @@ Each mod is listed once. Decision notes stay in [`docs/mods/`](../mods/manifest.
 | Olympus! | `olympusmythology-neoforge-1.21.1-1.1.4.jar` | both | `core`, `mob` | Greek artifacts, mobs, and structures. |
 | Archaion: Echoes of the Fallen | `archaion-1.21.1-1.4.5.jar` | both | `core`, `mob`, `boss`, `world-data` | Fallen-age deepslate mobs, Ancient Keep, Archaic Raid, and Last of Deepslate boss. |
 | Zelda: Hyrule Terrors | `Hyrule_Terrors-neoforge-3.1.2-1.21.1.jar` | both | `core`, `mob`, `boss`, `melee`, `world-data` | Zelda-inspired BOTW/TOTK mobs, bosses, armor, and iconic weapons. |
+| Kryzenth: Myths & Meteors | `kryzenth-2.0.1.jar` | both | `core`, `mob`, `boss`, `resources`, `world-data` | Falling mountain meteors, Kryzenth ore and royal gear, and mythical creatures and bosses. |
 
 ## Mob difficulty and farms
 

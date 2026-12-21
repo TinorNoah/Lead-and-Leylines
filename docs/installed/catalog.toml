@@ -298,6 +298,7 @@ mods = [
   { file = "olympus-mythology.pw.toml", blurb = "Greek artifacts, mobs, and structures.", tags = ["core", "mob"] },
   { file = "archaion.pw.toml", blurb = "Fallen-age deepslate mobs, Ancient Keep, Archaic Raid, and Last of Deepslate boss.", tags = ["core", "mob", "boss", "world-data"] },
   { file = "hyrule-terrors.pw.toml", blurb = "Zelda-inspired BOTW/TOTK mobs, bosses, armor, and iconic weapons.", tags = ["core", "mob", "boss", "melee", "world-data"] },
+  { file = "kryzenth.pw.toml", blurb = "Falling mountain meteors, Kryzenth ore and royal gear, and mythical creatures and bosses.", tags = ["core", "mob", "boss", "resources", "world-data"] },
 ]
 
 [[category.group]]
@@ -813,6 +814,7 @@ mods = [
   { file = "create-alloyed.pw.toml", blurb = "Steel and bronze for Create.", tags = ["addon", "tech", "create", "world-data"] },
   { file = "create-applied-kinetics.pw.toml", blurb = "Create kinetics for Applied Energistics.", tags = ["compat", "tech", "create", "ae2"] },
   { file = "createnuclear.pw.toml", blurb = "Create nuclear power.", tags = ["addon", "tech", "create", "world-data"] },
+  { file = "create-cola-factory-flavor-workshop.pw.toml", blurb = "Create cola brewing, bottling, and flavor workshop recipes.", tags = ["addon", "tech", "food", "create", "world-data"] },
   { file = "create-metalwork.pw.toml", blurb = "Extra Create metal blocks and parts.", tags = ["addon", "tech", "create"] },
   { file = "create-shimmer.pw.toml", blurb = "Compatibility bridge between Create and The Twilight Forest.", tags = ["compat", "tech", "create", "twilight-forest"] },
   { file = "create-fast-schematiccannon.pw.toml", blurb = "Faster Create schematic cannons.", tags = ["addon", "tech", "create"] },
@@ -880,6 +882,12 @@ mods = [
 name = "CelesTech"
 mods = [
   { file = "celestech.pw.toml", blurb = "Star-powered tech: shoot down stars for energy, send mining rockets to asteroids, and fit implants. Alpha.", tags = ["core", "tech", "resources", "world-data"] },
+]
+
+[[category.group]]
+name = "Theoretical Sciences"
+mods = [
+  { file = "theoretical-sciences.pw.toml", blurb = "Endgame theoretical physics and biology tech mod with 191 machines.", tags = ["core", "tech", "world-data"] },
 ]
 
 [[category.group]]

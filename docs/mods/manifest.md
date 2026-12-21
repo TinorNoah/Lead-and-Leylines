@@ -2,8 +2,8 @@
 
 Generated from `pack/mods/*.pw.toml`, [`docs/installed/catalog.toml`](../installed/catalog.toml), and local jar metadata (`META-INF/neoforge.mods.toml`) for pack `v0.3.7` (Minecraft `1.21.1`, NeoForge `21.1.268`).
 
-- **Total mod jars in `pack/mods/`:** 670 (`both`: 576, `client`: 94, `server`: 0).
-- **Interactive browser & full asset catalog** (697 catalogued entries: 670 mods + 17 resource packs + 6 TaCZ packs + 4 Point Blank packs): [`docs/installed/README.md`](../installed/README.md).
+- **Total mod jars in `pack/mods/`:** 673 (`both`: 579, `client`: 94, `server`: 0).
+- **Interactive browser & full asset catalog** (700 catalogued entries: 673 mods + 17 resource packs + 6 TaCZ packs + 4 Point Blank packs): [`docs/installed/README.md`](../installed/README.md).
 - **Version metadata anomalies flagged below:** 12 (TOML `unknown` or TOML-vs-filename disagreement).
 - **Verification:** run `python3 scripts/mod_inventory.py --check` (and `--write` to regenerate after mod changes).
 - Decision logs: [rules.md](rules.md), [performance.md](performance.md), [utility.md](utility.md), [storage.md](storage.md), [nether.md](nether.md), [worldgen.md](worldgen.md), [content.md](content.md), [configs.md](configs.md).
@@ -198,6 +198,7 @@ Generated from `pack/mods/*.pw.toml`, [`docs/installed/catalog.toml`](../install
 | `create-big-cannons.pw.toml` | `createbigcannons` | Create Big Cannons | `5.11.7` | `createbigcannons-5.11.7+mc.1.21.1.jar` | CurseForge 646668 / 8303106 | `both` | create | Create artillery. |
 | `create-blaze-burner-fuels.pw.toml` | `create_blaze_burner_fuels` | Create: Blaze Burner Fuels | `1.0.3` | `create_blaze_burner_fuels-1.0.3-neoforge-1.21.1.jar` | CurseForge 1320903 / 9886255 | `both` | create | More blaze burner fuels. |
 | `create-central-kitchen.pw.toml` | `create_central_kitchen` | Create: Central Kitchen | `2.6.2b` | `create-central-kitchen-2.6.2b.jar` | CurseForge 820977 / 9104646 | `both` | create | Create processing for Farmer's Delight foods. |
+| `create-cola-factory-flavor-workshop.pw.toml` | `create_cola_factory` | Create: Cola Factory - Flavor Workshop | `1.3.1-flavors` | `create_cola_factory-1.3.1-neo-1.21.1.jar` | CDN 10478766 | `both` | create | Create cola brewing, bottling, and flavor workshop recipes. |
 | `create-connected.pw.toml` | `create_connected` | Create: Connected | `1.3.4-mc1.21.1` | `create_connected-1.3.4-mc1.21.1.jar` | CurseForge 947914 / 9868814 | `both` | create | Extra Create kinetics and logistics. |
 | `create-deco.pw.toml` | `createdeco` | Create Deco | `2.1.3` | `createdeco-2.1.3.jar` | CurseForge 509285 / 7943181 | `both` | create | Decoration blocks. |
 | `create-diesel-generators.pw.toml` | `createdieselgenerators` | Create Diesel Generators | `1.21.1-1.3.16` | `createdieselgenerators-1.21.1-1.3.16.jar` | CurseForge 869316 / 9739370 | `both` | create | Diesel engines and fuels for Create. |
@@ -395,6 +396,7 @@ Generated from `pack/mods/*.pw.toml`, [`docs/installed/catalog.toml`](../install
 | `keybindspurger.pw.toml` | `keybindspurger` | KeybindsPurger | `1.4.0` | `KeybindsPurger-1.4.0-neoforge-1.21.1.jar` | CurseForge 1099143 / 7733186 | `client` | client | Clears conflicting keybinds. |
 | `knight-lib.pw.toml` | `knightlib` | Knight Lib | `2.1.1` | `knightlib-neoforge-1.21.1-2.1.1.jar` | CurseForge 1105855 / 10058217 | `both` | mobs | Library Companions and Olympus share. |
 | `kotlin-for-forge.pw.toml` | `kotlinforforge` | Kotlin for Forge | `5.13.0-all` | `kotlinforforge-5.13.0-all.jar` | CurseForge 351264 / 9641139 | `both` | libraries | Kotlin runtime. AE2 addons, Better P2P, Fzzy Config, Observable, and Tempad need it. |
+| `kryzenth.pw.toml` | `kryzenth` | Kryzenth | `2.0.1` | `kryzenth-2.0.1.jar` | CurseForge 1753109 / 10316176 | `both` | mobs | Falling mountain meteors, Kryzenth ore and royal gear, and mythical creatures and bosses. |
 | `ksyxis.pw.toml` | `ksyxis` | Ksyxis | `1.4.6` | `Ksyxis-1.4.6.jar` | CurseForge 537533 / 9102078 | `both` | performance | Faster world join. |
 | `kubejs.pw.toml` | `kubejs` | KubeJS | `2101.7.2-build.381` | `kubejs-neoforge-2101.7.2-build.381.jar` | CurseForge 238086 / 9396059 | `both` | libraries | Script recipes, items, and events. |
 | `l2library.pw.toml` | `l2library` | L2Library | `3.0.11` | `l2library-3.0.11.jar` | CurseForge 620203 / 10053454 | `both` | mobs | Library Modular Golems and Golem Magicka need. |
@@ -404,7 +406,7 @@ Generated from `pack/mods/*.pw.toml`, [`docs/installed/catalog.toml`](../install
 | `lendercataclysm.pw.toml` | `cataclysm` | L_Ender's Cataclysm 1.21.1 | `3.33` | `L_Ender's Cataclysm 1.21.1-3.33.jar` | CurseForge 551586 / 8931182 | `both` | bosses | Massive boss dungeons, ancient bosses, and high-tier weapons. |
 | `let-me-despawn.pw.toml` | `letmedespawn` | LetMeDespawn | `1.26.11.1` | `letmedespawn-neoforge-1.21.1-1.26.11.1.jar` | CurseForge 663477 / 9415983 | `both` | performance | Lets persistent mobs despawn. |
 | `let-me-sleep.pw.toml` | `letmesleep` | Let Me Sleep | `21.1.0` | `LetMeSleep-v21.1.0-mc1.21.1-NeoForge.jar` | CurseForge 322764 / 8351869 | `both` | gameplay | Customizable sleeping, waking, and bed rules. |
-| `leylines-patches.pw.toml` | `leylines_patches` | Lead and Leylines Patches | `0.2.12` | `leylines-patches-0.2.12.jar` | Direct URL | `both` | stability | Pack-owned fixes for confirmed mod conflicts. |
+| `leylines-patches.pw.toml` | `leylines_patches` | Lead and Leylines Patches | `0.2.13` | `leylines-patches-0.2.13.jar` | Direct URL | `both` | stability | Pack-owned fixes for confirmed mod conflicts. |
 | `library-ferret.pw.toml` | `libraryferret` | Library ferret | `4.0.0` | `libraryferret-neoforge-1.21.1-4.0.0.jar` | Modrinth DOB2l4oJ / AKcIMUil | `both` | structures | Library Awesome Dungeon needs. |
 | `lionfish-api.pw.toml` | `lionfishapi` | lionfishapi | `3.1` | `lionfishapi-3.1.jar` | CurseForge 1001614 / 8345326 | `both` | bosses | Animation library L_Ender's Cataclysm needs. |
 | `lithium.pw.toml` | `lithium` | Lithium | `0.15.4+mc1.21.1` | `lithium-neoforge-0.15.4+mc1.21.1.jar` | CurseForge 360438 / 8330365 | `both` | performance | Gameplay and tick optimizer. |
@@ -631,6 +633,7 @@ Generated from `pack/mods/*.pw.toml`, [`docs/installed/catalog.toml`](../install
 | `terralith.pw.toml` | `terralith` | Terralith | `2.6.2` | `Terralith_1.21.x_v2.6.2.jar` | CurseForge 513688 / 8222737 | `both` | biomes | Overworld biome pack. |
 | `tesseract-api-neoforge.pw.toml` | `tesseract_api` | Tesseract API | `1.12.24-1.21.1` | `tesseract-api-neoforge-1.12.24-1.21.1.jar` | CurseForge 1067672 / 10052771 | `both` | automation | Library Little Big Redstone uses. |
 | `the-twilight-forest.pw.toml` | `twilightforest` | The Twilight Forest | `4.8.3345` | `twilightforest-1.21.1-4.8.3345-universal.jar` | CurseForge 227639 / 7797302 | `both` | exploration | Twilight Forest dimension. |
+| `theoretical-sciences.pw.toml` | `theoreticalsciences` | Theoretical Sciences | `1.4.3` | `theoreticalsciences-1.4.3.jar` | CurseForge 1774101 / 10496158 | `both` | automation | Endgame theoretical physics and biology tech mod with 191 machines. |
 | `tijons-epic-arsenal-tacz.pw.toml` | `epicarsenal` | Tijon's Epic Arsenal | `1.0.5` | `epicarsenal-1.0.5-mc1.21.1-neoforge.jar` | CurseForge 1426104 / 9595737 | `both` | weapons | Epic Fight combat movesets, aiming, and animations for TaCZ firearms. |
 | `timeless-and-classics-zero.pw.toml` | `tacz` | Timeless & Classics Guns: Zero | `1.2.0-hotfix2` | `tacz-neoforge-1.21.1-1.2.0-hotfix2.jar` | CurseForge 1028108 / 10115790 | `both` | weapons | Official 1.21.1 TaCZ firearms, attachments, and ammo. |
 | `titam-library.pw.toml` | `titamlib` | Titam Lib | `1.0.4` | `titamlib-neoforge-1.21.1-1.0.4.jar` | CurseForge 1862541 / 10400882 | `both` | resources | Core library Hephaestus Forge and Hephaestus Tools need. |

@@ -34,6 +34,7 @@ Each mod is listed once. Decision notes stay in [`docs/mods/`](../mods/manifest.
 | Create: Alloyed | `alloyed-3.0.12+1.21.1-neoforge.jar` | both | `addon`, `tech`, `create`, `world-data` | Steel and bronze for Create. |
 | Create: Applied Kinetics | `createappliedkinetics-1.5.6-1.21.1.jar` | both | `compat`, `tech`, `create`, `ae2` | Create kinetics for Applied Energistics. |
 | Create Nuclear | `createnuclear-2.0.2-neoforge.jar` | both | `addon`, `tech`, `create`, `world-data` | Create nuclear power. |
+| Create: Cola Factory - Flavor Workshop | `create_cola_factory-1.3.1-neo-1.21.1.jar` | both | `addon`, `tech`, `food`, `create`, `world-data` | Create cola brewing, bottling, and flavor workshop recipes. |
 | Create: Metalwork | `createmetalwork-neoforge-1.21.1-3.2.0.jar` | both | `addon`, `tech`, `create` | Extra Create metal blocks and parts. |
 | Create: Shimmer | `create-shimmer-1.3.1.jar` | both | `compat`, `tech`, `create`, `twilight-forest` | Compatibility bridge between Create and The Twilight Forest. |
 | Create: Fast SchematicCannon | `CreateFastSchematicCannon-2.6.3-neoforge-1.21.1.jar` | both | `addon`, `tech`, `create` | Faster Create schematic cannons. |
