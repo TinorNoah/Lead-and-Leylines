@@ -1,0 +1,13 @@
+name = "Patako's Material"
+filename = "patakos_material-neoforge-1.21.1-1.0.8.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "d8070ac1939796515749c20833a040b7c4418f7d"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 10475012
+project-id = 1838181

@@ -2,8 +2,8 @@
 
 Generated from `pack/mods/*.pw.toml`, [`docs/installed/catalog.toml`](../installed/catalog.toml), and local jar metadata (`META-INF/neoforge.mods.toml`) for pack `v0.3.7` (Minecraft `1.21.1`, NeoForge `21.1.268`).
 
-- **Total mod jars in `pack/mods/`:** 659 (`both`: 565, `client`: 94, `server`: 0).
-- **Interactive browser & full asset catalog** (686 catalogued entries: 659 mods + 17 resource packs + 6 TaCZ packs + 4 Point Blank packs): [`docs/installed/README.md`](../installed/README.md).
+- **Total mod jars in `pack/mods/`:** 670 (`both`: 576, `client`: 94, `server`: 0).
+- **Interactive browser & full asset catalog** (697 catalogued entries: 670 mods + 17 resource packs + 6 TaCZ packs + 4 Point Blank packs): [`docs/installed/README.md`](../installed/README.md).
 - **Version metadata anomalies flagged below:** 12 (TOML `unknown` or TOML-vs-filename disagreement).
 - **Verification:** run `python3 scripts/mod_inventory.py --check` (and `--write` to regenerate after mod changes).
 - Decision logs: [rules.md](rules.md), [performance.md](performance.md), [utility.md](utility.md), [storage.md](storage.md), [nether.md](nether.md), [worldgen.md](worldgen.md), [content.md](content.md), [configs.md](configs.md).
@@ -45,6 +45,7 @@ Generated from `pack/mods/*.pw.toml`, [`docs/installed/catalog.toml`](../install
 | `amplified-nether.pw.toml` | `amplified_nether` | Amplified Nether | `1.2.16` | `Amplified_Nether_26.2_v1.2.16.jar` | CurseForge 552176 / 8425271 | `both` | nether | Taller Nether terrain. |
 | `animal-pens.pw.toml` | `animal_pen` | Animal Pen | `2.6.0` | `animal_pen-neoforge-1.21-2.6.0.jar` | CurseForge 1206722 / 10385268 | `both` | mobs | Stores farm animals in pens so they stop ticking. |
 | `another-config-manager.pw.toml` | `another_config_manager` | Another Config Manager | `1.1.0.0.0` | `another_config_manager-1.1.0.0.0-neoforge-1.21.1.jar` | CurseForge 1719301 / 9838143 | `both` | client | In-game browser and editor for every mod config. Required on servers by Iskandert's Library. |
+| `anthology.pw.toml` | `anthology` | Anthology | `1.2.1+1.21.1-neoforge` | `anthology-1.2.1-1.21.1-neoforge.jar` | CurseForge 1741821 / 10453751 | `both` | combat | Gravity, portal, and time-dilation API used by Integrated Superheroes. |
 | `apokinetics.pw.toml` | `apokinetics` | Apokinetics | `1.0.12` | `apokinetics-1.0.12.jar` | CurseForge 1606442 / 9391726 | `both` | magic | Apotheosis on Create machines. |
 | `apotheosis-balance-configurator.pw.toml` | `apotheosis_balance` | Apotheosis Balance Configurator | `2.1.0` | `apotheosis_balance-1.21.1-2.1.0.jar` | CurseForge 1379530 / 8210944 | `both` | magic | Affix numbers in a config. |
 | `apotheosis-modern-ragnarok.pw.toml` | `apotheosis_modern_ragnarok` | Apotheosis Modern Ragnarok: Zero | `8.0.1` | `apotheosis_modern_ragnarok-neoforge-1.21.1-tacz1.2.0-8.0.1.jar` | CurseForge 966582 / 10106435 | `both` | weapons | Apotheosis affixes on TaCZ guns. |
@@ -122,6 +123,7 @@ Generated from `pack/mods/*.pw.toml`, [`docs/installed/catalog.toml`](../install
 | `betternether-neoforge.pw.toml` | `betternether` | Better Nether | `21.0.35` | `BetterNether-21.0.35.jar` | CurseForge 1422293 / 10307274 | `both` | nether | Nether biomes and blocks. |
 | `betterp2p.pw.toml` | `betterp2p` | Better P2P | `1.6.0` | `betterp2p-1.6.0.jar` | CurseForge 538092 / 10210254 | `both` | applied-energistics | Easier P2P setup. |
 | `big-lost-city.pw.toml` | `big_lost_city` | big lost city | `1.0.1` | `big_lost_city-1.0.1-neoforge-1.21.1.jar` | CurseForge 1472594 / 8110093 | `both` | structures | 42 abandoned modern and apocalyptic city ruins (skyscrapers, houses, powerplant, warehouses, cars, and props). |
+| `biolith.pw.toml` | `biolith` | Biolith | `3.0.14` | `biolith-neoforge-3.0.14.jar` | CurseForge 852512 / 8435635 | `both` | biomes | Biome placement library Subterrous uses alongside TerraBlender. |
 | `biomespy.pw.toml` | `biomespy` | BiomeSpy | `1.4.0` | `biomespy-neoforge-1.21.1-1.4.0.jar` | CurseForge 1376024 / 9627742 | `both` | biomes | Faster /locate biome and structure search. |
 | `block-variants-bwg.pw.toml` | `block_variants_bwg` | Block Variants - Oh The Biomes We've Gone | `1.0.2` | `block_variants_bwg-1.21.1-1.0.2.jar` | CurseForge 1503165 / 9779250 | `both` | building | Block variants for Oh The Biomes We've Gone. |
 | `block-variants.pw.toml` | `block_variants` | Block Variants | `6.1.2` | `block_variants-1.21.1-6.1.2.jar` | CurseForge 481119 / 9779055 | `both` | building | Extra block variants used by biome mods. |
@@ -361,6 +363,8 @@ Generated from `pack/mods/*.pw.toml`, [`docs/installed/catalog.toml`](../install
 | `industrialization-overdrive.pw.toml` | `industrialization_overdrive` | Industrialization Overdrive | `1.15.3+1.21.1` | `industrialization_overdrive-1.15.3-1.21.1.jar` | CurseForge 1089065 / 10066388 | `both` | automation | Extra Modern Industrialization machines. |
 | `infernal-expansion-redux.pw.toml` | `infernalexp` | Infernal Expansion | `0.3.22` | `infernalexp-neoforge-1.21.1-0.3.22.jar` | CurseForge 1407992 / 9695579 | `both` | nether | Nether biomes and mobs. |
 | `infinity-drives.pw.toml` | `infinitystorage` | Infinity Storage | `1.0.1` | `infinitystorage-1.21.1-1.0.1.jar` | CurseForge 1386843 / 7238406 | `both` | applied-energistics | Infinite water, lava, and cobblestone drives. |
+| `infinity-gauntlet-core.pw.toml` | `infinity_gauntlet` | infinity gauntlet | `1.5.1.1` | `infinity_gauntlet-1.5.1.1-neoforge-1.21.1.jar` | CurseForge 783499 / 9070792 | `both` | combat | Infinity Gauntlets and Infinity Stones. |
+| `integrated-superheroes.pw.toml` | `integrated_superheroes` | Integrated Superheroes | `1.4.8+1.21.1` | `integrated_superheroes-neoforge-1.4.8-1.21.1.jar` | CurseForge 1740480 / 10487757 | `both` | combat | Expands Marvel Superheroes with extra suits, abilities, and crossovers. |
 | `invasive-optimizations.pw.toml` | `invasiveopts` | Invasive Optimizations | `1.0.27` | `invasiveopts-1.0.27.jar` | CurseForge 1528432 / 9661447 | `both` | performance | Deeper optimizations for other mods. |
 | `inventory-essentials.pw.toml` | `inventoryessentials` | Inventory Essentials | `21.1.20` | `inventoryessentials-neoforge-1.21.1-21.1.20.jar` | CurseForge 368825 / 9035078 | `client` | client | Hotbar tool and block auto-refill plus armor-set swap. |
 | `iris-search.pw.toml` | `iris_search` | IrisSearch | `1.9.0-neoforge` | `IrisSearch-1.9.0-neoforge.jar` | CurseForge 1583035 / 10161064 | `client` | rendering | Search bar for Iris shader settings. |
@@ -400,7 +404,7 @@ Generated from `pack/mods/*.pw.toml`, [`docs/installed/catalog.toml`](../install
 | `lendercataclysm.pw.toml` | `cataclysm` | L_Ender's Cataclysm 1.21.1 | `3.33` | `L_Ender's Cataclysm 1.21.1-3.33.jar` | CurseForge 551586 / 8931182 | `both` | bosses | Massive boss dungeons, ancient bosses, and high-tier weapons. |
 | `let-me-despawn.pw.toml` | `letmedespawn` | LetMeDespawn | `1.26.11.1` | `letmedespawn-neoforge-1.21.1-1.26.11.1.jar` | CurseForge 663477 / 9415983 | `both` | performance | Lets persistent mobs despawn. |
 | `let-me-sleep.pw.toml` | `letmesleep` | Let Me Sleep | `21.1.0` | `LetMeSleep-v21.1.0-mc1.21.1-NeoForge.jar` | CurseForge 322764 / 8351869 | `both` | gameplay | Customizable sleeping, waking, and bed rules. |
-| `leylines-patches.pw.toml` | `leylines_patches` | Lead and Leylines Patches | `0.2.10` | `leylines-patches-0.2.10.jar` | Direct URL | `both` | stability | Pack-owned fixes for confirmed mod conflicts. |
+| `leylines-patches.pw.toml` | `leylines_patches` | Lead and Leylines Patches | `0.2.11` | `leylines-patches-0.2.11.jar` | Direct URL | `both` | stability | Pack-owned fixes for confirmed mod conflicts. |
 | `library-ferret.pw.toml` | `libraryferret` | Library ferret | `4.0.0` | `libraryferret-neoforge-1.21.1-4.0.0.jar` | Modrinth DOB2l4oJ / AKcIMUil | `both` | structures | Library Awesome Dungeon needs. |
 | `lionfish-api.pw.toml` | `lionfishapi` | lionfishapi | `3.1` | `lionfishapi-3.1.jar` | CurseForge 1001614 / 8345326 | `both` | bosses | Animation library L_Ender's Cataclysm needs. |
 | `lithium.pw.toml` | `lithium` | Lithium | `0.15.4+mc1.21.1` | `lithium-neoforge-0.15.4+mc1.21.1.jar` | CurseForge 360438 / 8330365 | `both` | performance | Gameplay and tick optimizer. |
@@ -426,6 +430,7 @@ Generated from `pack/mods/*.pw.toml`, [`docs/installed/catalog.toml`](../install
 | `magnum-torch.pw.toml` | `magnumtorch` | Magnum Torch | `21.1.1` | `MagnumTorch-v21.1.1-1.21.1-NeoForge.jar` | CurseForge 593981 / 7359251 | `both` | mobs | Torch that blocks mob spawns over a large area. |
 | `mana-sub-zero.pw.toml` | `mana_sub_zero` | Mana Sub-Zero | `1.0.1` | `mana_sub_zero-1.0.1.jar` | CurseForge 1582698 / 10184937 | `both` | magic | Aquamirae spells for Iron's Spells. |
 | `mana-unifier-ars-irons-spells.pw.toml` | `manaunifier` | Mana Unifier | `2.0.5` | `ManaUnifier-2.0.5.jar` | CurseForge 1768147 / 9354737 | `both` | magic | Unifies Ars Nouveau and Iron's Spells mana pools and shared buffs. |
+| `marvel-legacy.pw.toml` | `marvellegacy` | Marvel Legacy | `1.1.1-alpha` | `marvellegacy-1.1.1-alpha.jar` | CDN 8779846 | `both` | combat | Extra Marvel Legacy suits, abilities, and animations. |
 | `marvel-superheroes.pw.toml` | `marvel` | Marvel Superheroes | `2.1.0-pre6` | `marvel-2.1.0-pre6-1.21.1-neoforge.jar` | CurseForge 475642 / 6739364 | `both` | combat | Craftable Marvel suits, Hydra bases, and villain bosses (Red Skull, Baron Zemo, Winter Soldier). |
 | `mcjtylib.pw.toml` | `mcjtylib` | McJtyLib | `1.21-9.0.23` | `mcjtylib-1.21-9.0.23.jar` | CurseForge 233105 / 9752889 | `both` | transport | Library XNet and RFTools Base need. |
 | `measurements.pw.toml` | `measurements` | Measurements | `3.0.3` | `Measurements-neoforge-1.21.1-3.0.3.jar` | CurseForge 478559 / 6956811 | `both` | building | Tape measure. |
@@ -491,6 +496,7 @@ Generated from `pack/mods/*.pw.toml`, [`docs/installed/catalog.toml`](../install
 | `nether-remastered.pw.toml` | `nether_remastered` | Nether Remastered | `2.6` | `nether_remastered-2.6-neoforge-1.21.1.jar` | CurseForge 872516 / 8145295 | `both` | nether | Gates Nether portal entry behind four collectible Seal of the Underworld pieces. |
 | `nether-villager-trader.pw.toml` | `nethervillagertrader` | NetherVillagerTrader | `2.0.0` | `nethervillagertrader-2.0.0-neoforge-1.21.1.jar` | CurseForge 989053 / 7154899 | `both` | nether | Nether trading. |
 | `netherite-tweaks.pw.toml` | `netherite_tweaks_luna` | Netherite Tweaks | `1.2.3` | `netherite_tweaks_luna-1.2.3-neoforge-1.21.1.jar` | CurseForge 1239001 / 9286842 | `both` | resources | Fixes Ancient Debris spawning in modded Nether biomes. |
+| `nexuslib.pw.toml` | `nexuslib` | NexusLib | `1.2.3` | `nexuslib-neoforge-1.21.1-1.2.3.jar` | CurseForge 1279113 / 10400058 | `both` | biomes | Library Subterrous needs for feature replacement and tool cladding. |
 | `no-chat-reports.pw.toml` | `nochatreports` | No Chat Reports | `1.21.1-v2.9.1` | `NoChatReports-NEOFORGE-1.21.1-v2.9.1.jar` | CurseForge 634062 / 5885735 | `both` | client | Chat cannot be reported to Mojang. |
 | `not-enough-glyphs.pw.toml` | `not_enough_glyphs` | Not Enough Glyphs | `4.6.4` | `not_enough_glyphs-1.21.1-4.6.4.jar` | CurseForge 1023517 / 9812830 | `both` | magic | More Ars glyphs. |
 | `not-enough-patterns.pw.toml` | `nep` | Not Enough Patterns | `0.9.0` | `nep-1.21.1-0.9.0.jar` | CDN 10043153 | `both` | applied-energistics | More pattern slots. |
@@ -514,6 +520,10 @@ Generated from `pack/mods/*.pw.toml`, [`docs/installed/catalog.toml`](../install
 | `parcool-compatibility-addon-neoforge-edition.pw.toml` | `parcool_compat_addon` | ParCool+ / Compatibility Addon | `1.2.1` | `ParCool-CompatibilityAddon-1.21.1-3.4.3.3-1.2.1.jar` | CurseForge 1501234 / 8824743 | `both` | combat | ParCool bridges to other mods. |
 | `parcool.pw.toml` | `parcool` | ParCool! | `4.0.2.0` | `ParCool-1.21.1-4.0.2.0.jar` | CurseForge 482378 / 9415760 | `both` | combat | Parkour: dodge, wall run, crawl. |
 | `particle-rain.pw.toml` | `particlerain` | Particle Rain | `4.0.5` | `particlerain-4.0.5-1.21.1-neoforge.jar` | CurseForge 421897 / 10314710 | `client` | rendering | Weather drawn with particles. |
+| `patakos-bosses.pw.toml` | `patakos_bosses` | Patako's Bosses | `1.3.24` | `patakos_bosses-neoforge-1.21.1-1.3.24.jar` | CurseForge 1840955 / 10479806 | `both` | bosses | Arena boss fights, statues, and loot drops. |
+| `patakos-enchantments.pw.toml` | `patakos_enchantments` | Patako's Enchantments | `1.3.4` | `patakos_enchantments-neoforge-1.21.1-1.3.4.jar` | CurseForge 1839671 / 10475824 | `both` | bosses | Custom enchantments paired with Patako's Bosses. |
+| `patakos-legendary.pw.toml` | `patakos_legendary` | Patako's Legendary | `1.0.4` | `patakos_legendary-neoforge-1.21.1-1.0.4.jar` | CurseForge 1839634 / 10476913 | `both` | bosses | Legendary gear paired with Patako's Bosses. |
+| `patakos-material.pw.toml` | `patakos_material` | Patako's Material | `1.0.8` | `patakos_material-neoforge-1.21.1-1.0.8.jar` | CurseForge 1838181 / 10475012 | `both` | bosses | Shared materials library for the Patako's suite. |
 | `patchouli.pw.toml` | `patchouli` | Patchouli | `1.21.1-93-NEOFORGE` | `Patchouli-1.21.1-93-NEOFORGE.jar` | CurseForge 306770 / 7730942 | `both` | info | In-game guide books. |
 | `pipe-connector.pw.toml` | `pipe_connector` | Pipe Connector | `0.5.30` | `pipe_connector-neoforge-0.5.30.jar` | CurseForge 846168 / 10474490 | `both` | transport | Lays pipe runs automatically along a selected route. |
 | `placebo.pw.toml` | `placebo` | Placebo | `9.9.4` | `Placebo-1.21.1-9.9.4.jar` | CurseForge 283644 / 9153039 | `both` | libraries | Library the Fast mods and Apotheosis use. |
@@ -595,6 +605,7 @@ Generated from `pack/mods/*.pw.toml`, [`docs/installed/catalog.toml`](../install
 | `spice-of-life-carrot-edition.pw.toml` | `solcarrot` | Spice of Life: Carrot Edition | `1.16.6` | `solcarrot-1.21.1-1.16.6.jar` | CurseForge 277616 / 7374098 | `both` | food | Food variety raises max health. |
 | `structure-layout-optimizer.pw.toml` | `structure_layout_optimizer` | Structure Layout Optimizer | `1.0.14` | `structure_layout_optimizer-neoforge-1.0.14.jar` | CurseForge 1087831 / 10437656 | `both` | structures | Faster structure placement. |
 | `structurify.pw.toml` | `structurify` | Structurify | `2.0.43` | `structurify-neoforge-2.0.43+mc1.21.1.jar` | CurseForge 1087551 / 9144485 | `both` | structures | Pushes normal-spaced structures farther apart. New chunks only. |
+| `subterrous.pw.toml` | `subterrous` | Subterrous | `1.0.2` | `subterrous-neoforge-1.21.1-1.0.2.jar` | CDN 10497408 | `both` | biomes | Underground and cave biome overhaul with new flora, mobs, and gear. |
 | `subtle-effects.pw.toml` | `subtle_effects` | Subtle Effects | `1.15.3` | `SubtleEffects-neoforge-1.21.1-1.15.3.jar` | CDN 9671909 | `client` | rendering | Extra ambient particles and sounds. |
 | `superb-warfare.pw.toml` | `superbwarfare` | Superb Warfare | `0.8.9.2` | `superbwarfare-0.8.9.2-hotfix-mc1.21.1-e0c2b27f.jar` | CurseForge 1218165 / 9470559 | `both` | weapons | Guns, cannons, and ground vehicles. A third firearm system beside TaCZ and Point Blank. |
 | `supermartijn642s-config-lib.pw.toml` | `supermartijn642configlib` | SuperMartijn642's Config Library | `1.1.8` | `supermartijn642configlib-1.1.8-neoforge-mc1.21.jar` | CurseForge 438332 / 5546996 | `both` | libraries | Config library Trash Cans, Rechiseled, and SuperMartijn642 mods use. |

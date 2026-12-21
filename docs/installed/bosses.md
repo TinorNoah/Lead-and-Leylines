@@ -44,6 +44,15 @@ Each mod is listed once. Decision notes stay in [`docs/mods/`](../mods/manifest.
 | Eternal Hunts [Cataclysm & Mowzie's Mobs & Born in Chaos] | `eternal_hunts-0.3.2.jar` | both | `compat`, `boss`, `mob`, `world-data` | Boss souls, summoners, and Curios accessories bridging Cataclysm, Mowzie's Mobs, and Born in Chaos. |
 | Cataclysm: SpellBosses | `Cataclysm-SpellBosses-NeoForge-1.21.1-1.20.jar` | both | `compat`, `boss`, `magic`, `irons-spells` | Iron's Spells summoning spells for Cataclysm bosses. |
 
+## Patako's
+
+| Mod | File | Side | Tags | What it adds |
+|---|---|---|---|---|
+| Patako's Bosses | `patakos_bosses-neoforge-1.21.1-1.3.24.jar` | both | `core`, `boss`, `world-data` | Arena boss fights, statues, and loot drops. |
+| Patako's Legendary | `patakos_legendary-neoforge-1.21.1-1.0.4.jar` | both | `addon`, `boss` | Legendary gear paired with Patako's Bosses. |
+| Patako's Enchantments | `patakos_enchantments-neoforge-1.21.1-1.3.4.jar` | both | `addon`, `magic` | Custom enchantments paired with Patako's Bosses. |
+| Patako's Material | `patakos_material-neoforge-1.21.1-1.0.8.jar` | both | `library`, `boss` | Shared materials library for the Patako's suite. |
+
 ## Other bosses
 
 | Mod | File | Side | Tags | What it adds |

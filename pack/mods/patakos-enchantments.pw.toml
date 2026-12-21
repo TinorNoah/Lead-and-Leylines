@@ -1,0 +1,13 @@
+name = "Patako's Enchantments"
+filename = "patakos_enchantments-neoforge-1.21.1-1.3.4.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "0a651cc969e4ef3b075395859cdaf882f11fd693"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 10475824
+project-id = 1839671

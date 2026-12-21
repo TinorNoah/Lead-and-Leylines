@@ -176,6 +176,10 @@ mods = [
 name = "Superpowers"
 mods = [
   { file = "marvel-superheroes.pw.toml", blurb = "Craftable Marvel suits, Hydra bases, and villain bosses (Red Skull, Baron Zemo, Winter Soldier).", tags = ["core", "melee", "boss", "world-data"] },
+  { file = "integrated-superheroes.pw.toml", blurb = "Expands Marvel Superheroes with extra suits, abilities, and crossovers.", tags = ["addon", "melee", "world-data"] },
+  { file = "marvel-legacy.pw.toml", blurb = "Extra Marvel Legacy suits, abilities, and animations.", tags = ["addon", "melee"] },
+  { file = "infinity-gauntlet-core.pw.toml", blurb = "Infinity Gauntlets and Infinity Stones.", tags = ["addon", "melee"] },
+  { file = "anthology.pw.toml", blurb = "Gravity, portal, and time-dilation API used by Integrated Superheroes.", tags = ["library", "melee"] },
 ]
 
 [[category]]
@@ -221,6 +225,15 @@ mods = [
   { file = "apothic-cataclysm.pw.toml", blurb = "Lets Apotheosis bosses wield Cataclysm weapons after boss kills.", tags = ["compat", "boss", "apotheosis"] },
   { file = "eternal-hunts-cataclysm-mowzies-mobs-born-in-chaos.pw.toml", blurb = "Boss souls, summoners, and Curios accessories bridging Cataclysm, Mowzie's Mobs, and Born in Chaos.", tags = ["compat", "boss", "mob", "world-data"] },
   { file = "cataclysm-spellbosses.pw.toml", blurb = "Iron's Spells summoning spells for Cataclysm bosses.", tags = ["compat", "boss", "magic", "irons-spells"] },
+]
+
+[[category.group]]
+name = "Patako's"
+mods = [
+  { file = "patakos-bosses.pw.toml", blurb = "Arena boss fights, statues, and loot drops.", tags = ["core", "boss", "world-data"] },
+  { file = "patakos-legendary.pw.toml", blurb = "Legendary gear paired with Patako's Bosses.", tags = ["addon", "boss"] },
+  { file = "patakos-enchantments.pw.toml", blurb = "Custom enchantments paired with Patako's Bosses.", tags = ["addon", "magic"] },
+  { file = "patakos-material.pw.toml", blurb = "Shared materials library for the Patako's suite.", tags = ["library", "boss"] },
 ]
 
 [[category.group]]
@@ -394,6 +407,9 @@ mods = [
   { file = "yungs-better-caves.pw.toml", blurb = "Overhauled cave generation and carvers from YUNG.", tags = ["core", "worldgen", "yungs", "world-data"] },
   { file = "yungs-cave-biomes.pw.toml", blurb = "Cave biome set from YUNG.", tags = ["core", "worldgen", "yungs", "world-data"] },
   { file = "mythic-upgrades.pw.toml", blurb = "Cave crystal biomes, mythic gems, Netherite upgrades, and potions.", tags = ["core", "worldgen", "resources", "world-data"] },
+  { file = "subterrous.pw.toml", blurb = "Underground and cave biome overhaul with new flora, mobs, and gear.", tags = ["core", "worldgen", "world-data"] },
+  { file = "nexuslib.pw.toml", blurb = "Library Subterrous needs for feature replacement and tool cladding.", tags = ["library", "worldgen"] },
+  { file = "biolith.pw.toml", blurb = "Biome placement library Subterrous uses alongside TerraBlender.", tags = ["library", "worldgen"] },
 ]
 
 [[category.group]]

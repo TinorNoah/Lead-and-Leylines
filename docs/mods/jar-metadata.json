@@ -329,6 +329,16 @@
     "version": "1.1.0.0.0",
     "version_issue": ""
   },
+  "anthology.pw.toml": {
+    "display_name": "Anthology",
+    "display_version": "1.2.1+1.21.1-neoforge",
+    "download_hash": "1f0ad0932c511b627dd4da8d0e86cd1dc7421dce",
+    "filename": "anthology-1.2.1-1.21.1-neoforge.jar",
+    "fn_version": "1.2.1",
+    "mod_id": "anthology",
+    "version": "1.2.1+1.21.1-neoforge",
+    "version_issue": ""
+  },
   "apokinetics.pw.toml": {
     "display_name": "Apokinetics",
     "display_version": "1.0.12",
@@ -1097,6 +1107,16 @@
     "fn_version": "1.0.1",
     "mod_id": "big_lost_city",
     "version": "1.0.1",
+    "version_issue": ""
+  },
+  "biolith.pw.toml": {
+    "display_name": "Biolith",
+    "display_version": "3.0.14",
+    "download_hash": "8b041bce1cd0c5f5223c285784a3e8498273d6ea",
+    "filename": "biolith-neoforge-3.0.14.jar",
+    "fn_version": "3.0.14",
+    "mod_id": "biolith",
+    "version": "3.0.14",
     "version_issue": ""
   },
   "biomespy.pw.toml": {
@@ -3489,6 +3509,26 @@
     "version": "1.0.1",
     "version_issue": ""
   },
+  "infinity-gauntlet-core.pw.toml": {
+    "display_name": "infinity gauntlet",
+    "display_version": "1.5.1.1",
+    "download_hash": "fac2672436fb3c44b25525edaafcbc285928ce01",
+    "filename": "infinity_gauntlet-1.5.1.1-neoforge-1.21.1.jar",
+    "fn_version": "1.5.1.1",
+    "mod_id": "infinity_gauntlet",
+    "version": "1.5.1.1",
+    "version_issue": ""
+  },
+  "integrated-superheroes.pw.toml": {
+    "display_name": "Integrated Superheroes",
+    "display_version": "1.4.8+1.21.1",
+    "download_hash": "c7ec24846dc114877afc7e3a5b881e007839f35c",
+    "filename": "integrated_superheroes-neoforge-1.4.8-1.21.1.jar",
+    "fn_version": "1.4.8",
+    "mod_id": "integrated_superheroes",
+    "version": "1.4.8+1.21.1",
+    "version_issue": ""
+  },
   "invasive-optimizations.pw.toml": {
     "display_name": "Invasive Optimizations",
     "display_version": "1.0.27",
@@ -3881,12 +3921,12 @@
   },
   "leylines-patches.pw.toml": {
     "display_name": "Lead and Leylines Patches",
-    "display_version": "0.2.10",
-    "download_hash": "ec3ba89bcf11a749c3494176087561aa8708ce61cacd1f940289df2f8ba24030",
-    "filename": "leylines-patches-0.2.10.jar",
-    "fn_version": "0.2.10",
+    "display_version": "0.2.11",
+    "download_hash": "db671921ab8c6a2afad29a2c36ef6faeee647a234ff5efa31787c286f2f592b3",
+    "filename": "leylines-patches-0.2.11.jar",
+    "fn_version": "0.2.11",
     "mod_id": "leylines_patches",
-    "version": "0.2.10",
+    "version": "0.2.11",
     "version_issue": ""
   },
   "library-ferret.pw.toml": {
@@ -4137,6 +4177,16 @@
     "fn_version": "2.0.5",
     "mod_id": "manaunifier",
     "version": "2.0.5",
+    "version_issue": ""
+  },
+  "marvel-legacy.pw.toml": {
+    "display_name": "Marvel Legacy",
+    "display_version": "1.1.1-alpha",
+    "download_hash": "2b176a99e5c8d94381edf3e748ea5e9f61cde3cd",
+    "filename": "marvellegacy-1.1.1-alpha.jar",
+    "fn_version": "1.1.1-alpha",
+    "mod_id": "marvellegacy",
+    "version": "1.1.1-alpha",
     "version_issue": ""
   },
   "marvel-superheroes.pw.toml": {
@@ -4789,6 +4839,16 @@
     "version": "1.2.3",
     "version_issue": ""
   },
+  "nexuslib.pw.toml": {
+    "display_name": "NexusLib",
+    "display_version": "1.2.3",
+    "download_hash": "fa6521f634b33cee86c3bf8ac47f8f81c5a42b5e",
+    "filename": "nexuslib-neoforge-1.21.1-1.2.3.jar",
+    "fn_version": "1.2.3",
+    "mod_id": "nexuslib",
+    "version": "1.2.3",
+    "version_issue": ""
+  },
   "no-chat-reports.pw.toml": {
     "display_name": "No Chat Reports",
     "display_version": "1.21.1-v2.9.1",
@@ -5017,6 +5077,46 @@
     "fn_version": "4.0.5",
     "mod_id": "particlerain",
     "version": "4.0.5",
+    "version_issue": ""
+  },
+  "patakos-bosses.pw.toml": {
+    "display_name": "Patako's Bosses",
+    "display_version": "1.3.24",
+    "download_hash": "b975a680dd762da6184d0c551c476b3f64b1aa30",
+    "filename": "patakos_bosses-neoforge-1.21.1-1.3.24.jar",
+    "fn_version": "1.3.24",
+    "mod_id": "patakos_bosses",
+    "version": "1.3.24",
+    "version_issue": ""
+  },
+  "patakos-enchantments.pw.toml": {
+    "display_name": "Patako's Enchantments",
+    "display_version": "1.3.4",
+    "download_hash": "0a651cc969e4ef3b075395859cdaf882f11fd693",
+    "filename": "patakos_enchantments-neoforge-1.21.1-1.3.4.jar",
+    "fn_version": "1.3.4",
+    "mod_id": "patakos_enchantments",
+    "version": "1.3.4",
+    "version_issue": ""
+  },
+  "patakos-legendary.pw.toml": {
+    "display_name": "Patako's Legendary",
+    "display_version": "1.0.4",
+    "download_hash": "c05e7c15103825bdb936f826f4b8cf28348b61f6",
+    "filename": "patakos_legendary-neoforge-1.21.1-1.0.4.jar",
+    "fn_version": "1.0.4",
+    "mod_id": "patakos_legendary",
+    "version": "1.0.4",
+    "version_issue": ""
+  },
+  "patakos-material.pw.toml": {
+    "display_name": "Patako's Material",
+    "display_version": "1.0.8",
+    "download_hash": "d8070ac1939796515749c20833a040b7c4418f7d",
+    "filename": "patakos_material-neoforge-1.21.1-1.0.8.jar",
+    "fn_version": "1.0.8",
+    "mod_id": "patakos_material",
+    "version": "1.0.8",
     "version_issue": ""
   },
   "patchouli.pw.toml": {
@@ -5827,6 +5927,16 @@
     "fn_version": "2.0.43",
     "mod_id": "structurify",
     "version": "2.0.43",
+    "version_issue": ""
+  },
+  "subterrous.pw.toml": {
+    "display_name": "Subterrous",
+    "display_version": "1.0.2",
+    "download_hash": "555d5954d5d166aca47920729ec27776b673eae1",
+    "filename": "subterrous-neoforge-1.21.1-1.0.2.jar",
+    "fn_version": "1.0.2",
+    "mod_id": "subterrous",
+    "version": "1.0.2",
     "version_issue": ""
   },
   "subtle-effects.pw.toml": {

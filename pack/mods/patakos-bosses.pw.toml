@@ -1,0 +1,13 @@
+name = "Patako's Bosses"
+filename = "patakos_bosses-neoforge-1.21.1-1.3.24.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "b975a680dd762da6184d0c551c476b3f64b1aa30"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 10479806
+project-id = 1840955

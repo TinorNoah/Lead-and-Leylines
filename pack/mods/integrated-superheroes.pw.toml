@@ -1,0 +1,13 @@
+name = "Integrated Superheroes"
+filename = "integrated_superheroes-neoforge-1.4.8-1.21.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "c7ec24846dc114877afc7e3a5b881e007839f35c"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 10487757
+project-id = 1740480

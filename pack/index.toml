@@ -4711,6 +4711,11 @@ hash = "99c58130f0f92ab1ed63f7bde861e12483b76661376d3af1aa1b1a9e656bcffb"
 metafile = true
 
 [[files]]
+file = "mods/anthology.pw.toml"
+hash = "0a0b2dcf9925d6dba84763060fc2b1b769e1e100c89ef77180263aec6d10bd65"
+metafile = true
+
+[[files]]
 file = "mods/apokinetics.pw.toml"
 hash = "29edb19ce603148d4d4693b5219cecfcc10be56e3e077292d2fbfb6ec6d7ae99"
 metafile = true
@@ -5093,6 +5098,11 @@ metafile = true
 [[files]]
 file = "mods/big-lost-city.pw.toml"
 hash = "a8752f2a8469cc0f529f35ffc6fa37c8ea76c9f37be8a33a3425e21728e7babe"
+metafile = true
+
+[[files]]
+file = "mods/biolith.pw.toml"
+hash = "f53d98dc09fb5abb52798e5dfd25297d85a290e1e4874d8208b981654799121e"
 metafile = true
 
 [[files]]
@@ -6291,6 +6301,16 @@ hash = "5fe79a05b01940206b971d2131fab84e19b13a5ac849c4b7995c4bb63669852c"
 metafile = true
 
 [[files]]
+file = "mods/infinity-gauntlet-core.pw.toml"
+hash = "eee6a593a0bf3b751347404f1cde78b2399bfe72069be9e170e90cbc1781a7fe"
+metafile = true
+
+[[files]]
+file = "mods/integrated-superheroes.pw.toml"
+hash = "3070969a7454f99af62f82f5afb96ca2343a67c6645c4b6c76cce0176103be05"
+metafile = true
+
+[[files]]
 file = "mods/invasive-optimizations.pw.toml"
 hash = "d850ddca8a0c06e56372f78a1b421feaea822401108e3ba916af8a6194a8daf3"
 metafile = true
@@ -6487,7 +6507,7 @@ metafile = true
 
 [[files]]
 file = "mods/leylines-patches.pw.toml"
-hash = "da266ab596f8e49b86c7ac574407b9b1b5f5174d16daa23b68fa98d54c950799"
+hash = "2c3534dc7265c248807122251683f18115c8d736561aa9f7af01e6e264ab63f7"
 metafile = true
 
 [[files]]
@@ -6613,6 +6633,11 @@ metafile = true
 [[files]]
 file = "mods/mana-unifier-ars-irons-spells.pw.toml"
 hash = "54e150f93e344d429e8f625653003135e5298c3e85a1e4025e2e4270464a9d4f"
+metafile = true
+
+[[files]]
+file = "mods/marvel-legacy.pw.toml"
+hash = "eb60efcc399ea7670992cdffbeb9b10025bbd4405ff4322767f5dcf59c5d5586"
 metafile = true
 
 [[files]]
@@ -6941,6 +6966,11 @@ hash = "6a466f6903e5c70fed26769998975dab1caef384a9b964efdde38079450582cc"
 metafile = true
 
 [[files]]
+file = "mods/nexuslib.pw.toml"
+hash = "4b3a6acf679368017e21b8d853bd0e7daf300db546a50c3ae00aa13a934404ad"
+metafile = true
+
+[[files]]
 file = "mods/no-chat-reports.pw.toml"
 hash = "26aca541ff9f149ef8bfdf69efb258d23339affd9fba4612bddd01e759fb0ffd"
 metafile = true
@@ -7053,6 +7083,26 @@ metafile = true
 [[files]]
 file = "mods/particle-rain.pw.toml"
 hash = "368a32439fea7a81c9da29f931d72b97addbd56d7e5a2e0c9056fc7fb5a207ff"
+metafile = true
+
+[[files]]
+file = "mods/patakos-bosses.pw.toml"
+hash = "79ac48ce418175b679f85377dec6bbcd8758c8a4d82a8ccd79368239d98b1295"
+metafile = true
+
+[[files]]
+file = "mods/patakos-enchantments.pw.toml"
+hash = "98fc9b97ca18a80ea449db156ac8fb49e85fd5e440ee5850caba9d74f0baf1eb"
+metafile = true
+
+[[files]]
+file = "mods/patakos-legendary.pw.toml"
+hash = "64c7136b54853a489a3142ace1916a501a2b4df2ae6443009921ed508347fa3c"
+metafile = true
+
+[[files]]
+file = "mods/patakos-material.pw.toml"
+hash = "cf72d5d7052134871d36e7b4211f009faae0cbf9c58a81b4cb554a929aee54d5"
 metafile = true
 
 [[files]]
@@ -7458,6 +7508,11 @@ metafile = true
 [[files]]
 file = "mods/structurify.pw.toml"
 hash = "f049cf0a452bb4bfd1294511bcf0c2b8a7136fd4c7e27f40a4681b42162547e6"
+metafile = true
+
+[[files]]
+file = "mods/subterrous.pw.toml"
+hash = "eb51d7873c731aab91c55c28398dc37c476fd47bc418d39d0ab8b994cf69022c"
 metafile = true
 
 [[files]]

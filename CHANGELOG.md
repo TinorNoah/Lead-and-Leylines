@@ -24,6 +24,7 @@ Minecraft 1.20.1 Forge history lives on branch `forge-1.20.1` (tag `archive/forg
 ### Added
 
 - Added **Titam Library** (`1.0.4`, `both`), required core library for **Hephaestus Forge** and **Hephaestus Tools** `1.1.0`.
+- Added **Subterrous** (`1.0.2`, with **NexusLib** `1.2.3` and **Biolith** `3.0.14`), **Integrated Superheroes** (`1.4.8`, with **Marvel Legacy** `1.1.1-alpha`, **Infinity Gauntlet Core** `1.5.1.1`, and **Anthology: Time & Space API** `1.2.1`), and **Patako's Bosses** (`1.3.24`), **Patako's Legendary** (`1.0.4`), and **Patako's Enchantments** (`1.3.4`, with **Patako's Material** `1.0.8`).
 - Added **Modular Golems** (`3.2.3`) with **Golem Magicka** (`1.1.2`) and **L2 Library** (`3.0.11`), **Create TFMG x SBW** (`1.0.0`), **Destiny X TaCZ** (`1.1.0`), **All of V** (`1.0.0`), **Chestwright** (`0.6.1`), **Village Standing** (`1.10.1`), **WorldLedger** (`1.9.1`), **Sea Life** (`21.1.0`), **Open Together** (`21.1.2`), **Let Me Sleep** (`21.1.0`), **Key Atlas** (`1.7.1`, `client`), and **Locked In Slots** (`21.1.0`, `client`).
 - Added TaCZ gun packs **[TaCZ] Weapons and Tactics** (`WaT-Fifth-Gate.zip`), **[TaCZ] Destiny Gun Pack for Minecraft** (`v1.6.0`), and **[TACZ] classics reborn** (`CCRP 1.1.7 hotfix4`).
 - Added resource pack **The Rename Compat Project** (`The-RCP.zip`, force-enabled in `global_packs.toml`) and datapack **Compat Ice and Fire/Community Edition + Epic Fight + Weapons of Miracles** (`IceAndFire_fight.zip`).
@@ -44,6 +45,7 @@ Minecraft 1.20.1 Forge history lives on branch `forge-1.20.1` (tag `archive/forg
 
 ### Fixed
 
+- Updated **Lead and Leylines Patches** to `0.2.11` to cap oversized client `blocks.png-atlas` sprite frames to `<= 256px` at load time (`-Dleylines.maxBlockAtlasSpriteSize` to override, `<= 0` to disable), cutting stitched block/item atlas memory roughly in half while keeping **CelesTech** and all other mods intact.
 - Updated **Lead and Leylines Patches** to `0.2.10` to merge legacy `recipes/` folders into existing native `1.21.1` `recipe/` folders in **TaCZ Pack Upgrader** (`2.1.3`), preventing a startup crash with dual-format gun packs such as **[TaCZ] Weapons and Tactics** (`WaT-Fifth-Gate.zip`).
 - Updated **Lead and Leylines Patches** to `0.2.9`: bumped the exact **BK's Armaments** pin to `6.1.1-neoforge` and retired the **CelesTech** Holotableta wiki null-result guard (`celestech 0.1.14-alpha` fixes it upstream) and **Point Blank × OmniSequence: Transfinite** hotbar `@Redirect` bridge (`omnisequence-transfinite 21.3.1.3` switched to `@WrapOperation`).
 - Updated **Lead and Leylines Patches** to `0.2.8` to stop **Applied Construction Sticks** (`1.2.1`) from running a synchronous `player.pick()` raycast on every server tick before checking the held item, preventing chunk-boundary freezes during flight and exploration.

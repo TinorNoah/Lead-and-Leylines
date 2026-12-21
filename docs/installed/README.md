@@ -11,11 +11,11 @@ The searchable browser UI lives in [`site/`](../../site/README.md) (Docker / Dok
 | Category | Mods | What you'll find |
 |---|---:|---|
 | [Weapons](weapons.md) | 49 | Guns, gun packs, and the addons that change those guns. |
-| [Combat](combat.md) | 23 | How the player fights in melee and moves. |
-| [Bosses](bosses.md) | 18 | Boss mods and any structure addons that rebuild their arenas. |
+| [Combat](combat.md) | 27 | How the player fights in melee and moves. |
+| [Bosses](bosses.md) | 22 | Boss mods and any structure addons that rebuild their arenas. |
 | [Mobs](mobs.md) | 32 | Creatures, wildlife, and the libraries those mods need. |
 | [Structures](structures.md) | 45 | Dungeons, villages, and the tools that space or label them. |
-| [Biomes](biomes.md) | 15 | Overworld and cave biome sets. |
+| [Biomes](biomes.md) | 18 | Overworld and cave biome sets. |
 | [The Nether](nether.md) | 10 | Nether biomes, structures, and mobs. |
 | [The End](end.md) | 5 | End biomes and the End expansion. |
 | [Magic](magic.md) | 61 | Spell mods and their addons. |
@@ -40,4 +40,4 @@ The searchable browser UI lives in [`site/`](../../site/README.md) (Docker / Dok
 | [Stability](stability.md) | 14 | Crash isolation, leak patches, and network fixes. |
 | [Libraries](libraries.md) | 31 | Shared libraries used by more than one mod family. |
 
-687 entries, each listed once.
+698 entries, each listed once.
