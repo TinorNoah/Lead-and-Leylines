@@ -10,7 +10,7 @@ The searchable browser UI lives in [`site/`](../../site/README.md) (Docker / Dok
 
 | Category | Mods | What you'll find |
 |---|---:|---|
-| [Weapons](weapons.md) | 49 | Guns, gun packs, and the addons that change those guns. |
+| [Weapons](weapons.md) | 48 | Guns, gun packs, and the addons that change those guns. |
 | [Combat](combat.md) | 27 | How the player fights in melee and moves. |
 | [Bosses](bosses.md) | 22 | Boss mods and any structure addons that rebuild their arenas. |
 | [Mobs](mobs.md) | 33 | Creatures, wildlife, and the libraries those mods need. |
@@ -23,7 +23,7 @@ The searchable browser UI lives in [`site/`](../../site/README.md) (Docker / Dok
 | [Farming](farming.md) | 4 | Pots and area harvest. |
 | [Seasons](seasons.md) | 5 | The season clock. |
 | [Storage](storage.md) | 30 | Backpacks, chests, and trash. |
-| [Applied Energistics](applied-energistics.md) | 40 | ME storage and autocrafting. |
+| [Applied Energistics](applied-energistics.md) | 39 | ME storage and autocrafting. |
 | [Mekanism](mekanism.md) | 21 | Machines, factories, gases, and tools. |
 | [Create](create.md) | 31 | Contraptions and kinetics, including trains. |
 | [Automation](automation.md) | 31 | Extra machine mods beside Create and Mekanism. |
@@ -36,8 +36,8 @@ The searchable browser UI lives in [`site/`](../../site/README.md) (Docker / Dok
 | [Recipes and overlays](info.md) | 32 | JEI, Jade, and tooltip frames. |
 | [Rendering](rendering.md) | 27 | Shaders, entity models, and client render optimizers. |
 | [Client](client.md) | 33 | Client-only comfort. |
-| [Performance](performance.md) | 22 | Tick, memory, and chunk-saving work that runs on the server and in singleplayer. |
+| [Performance](performance.md) | 20 | Tick, memory, and chunk-saving work that runs on the server and in singleplayer. |
 | [Stability](stability.md) | 14 | Crash isolation, leak patches, and network fixes. |
 | [Libraries](libraries.md) | 31 | Shared libraries used by more than one mod family. |
 
-701 entries, each listed once.
+697 entries, each listed once.
