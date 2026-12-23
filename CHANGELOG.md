@@ -15,20 +15,11 @@ Minecraft 1.20.1 Forge history lives on branch `forge-1.20.1` (tag `archive/forg
 
 ### Changed
 
-- Updated 26 mods, including **ModernFix** (`5.29.0`), **Singulo** (`0.30.1`) with **Applied Singulo** (`0.2.8`), **SKY ACES** (`1.69.0`), **FTB Ultimine** (`2101.1.17`), **Moonlight Lib** (`3.9.7`), **Collective** (`9.7`), **Easy NPC** Core and Config UI (`7.24.0`), **Create Deco** (`2.2.0`), **Create: Sky Village** (`0.0.41`), **Beautiful Enchanted Books** (`7.0.0`), **Chestwright** (`0.7.0`), and **Apotheosis Modern Ragnarok: Zero** (`8.1.1` hotfix).
-- Moved **Born in Chaos Jade compat** (`infected_ore_info`) to `client`-only so dedicated servers no longer load it.
-- Updated **Lead and Leylines Patches** to `0.2.16`, absorbing **Applied Construction Sticks** (AE2 wireless-linked construction sticks, now checking the held stick before raycasting, clearing stale highlight state on disconnect, and scoping Shift tooltips strictly to construction sticks) and **Fluidium** (distant fluid-tick throttling with FTB Chunks claim checks using event-based player tracking).
-
 ### Fixed
-
-- Guarded **Singulo Arsenal** `0.4.2`'s JEI plugin (`ArsenalJeiPlugin.makesRailgun`) in **Lead and Leylines Patches** `0.2.16` against null `Recipe.getResultItem(...)` returns, fixing a client tick crash after world join.
 
 ### Removed
 
-- Removed **[TaCZ] Runtime Compat** (`taczruntimecompat`) after confirming its TaCZ mixins were inactive on TaCZ `1.2.0` while its path sanitizer rewrote `#tag` lookups (`#c:...` → `_c:...`).
-- Removed standalone **Applied Construction Sticks** (`appliedsticks`), **Fluidium** (`fluidium`), and **Duplicationless** (`duplicationless`, Fluidium's sole-dependent library) after absorbing Applied Construction Sticks and Fluidium into **Lead and Leylines Patches** `0.2.15`.
-
-## [0.3.7] - 2026-12-08
+## [0.3.7] - 2026-12-23
 
 ### Added
 
@@ -45,6 +36,9 @@ Minecraft 1.20.1 Forge history lives on branch `forge-1.20.1` (tag `archive/forg
 
 ### Changed
 
+- Updated 26 mods, including **ModernFix** (`5.29.0`), **Singulo** (`0.30.1`) with **Applied Singulo** (`0.2.8`), **SKY ACES** (`1.69.0`), **FTB Ultimine** (`2101.1.17`), **Moonlight Lib** (`3.9.7`), **Collective** (`9.7`), **Easy NPC** Core and Config UI (`7.24.0`), **Create Deco** (`2.2.0`), **Create: Sky Village** (`0.0.41`), **Beautiful Enchanted Books** (`7.0.0`), **Chestwright** (`0.7.0`), and **Apotheosis Modern Ragnarok: Zero** (`8.1.1` hotfix).
+- Moved **Born in Chaos Jade compat** (`infected_ore_info`) to `client`-only so dedicated servers no longer load it.
+- Updated **Lead and Leylines Patches** to `0.2.16`, absorbing **Applied Construction Sticks** (AE2 wireless-linked construction sticks, now checking the held stick before raycasting, clearing stale highlight state on disconnect, and scoping Shift tooltips strictly to construction sticks) and **Fluidium** (distant fluid-tick throttling with FTB Chunks claim checks using event-based player tracking).
 - Bumped **NeoForge** from `21.1.267` to `21.1.268` (required by **Agritech: Evolved** `1.1.0.9`).
 - Unpinned and updated **Sodium** (`0.8.15`) and **Sodium Extra** (`0.9.7`) after **Iceberg** (`1.3.3`) and **TaCZ** (`1.2.0-hotfix2`, bundled `SimpleBedrockModel` `2.6.4`) resolved the `0.8.14-beta.3` incompatibility checks.
 - Updated 139 non-pinned mods, 2 resource packs (`FA-All_Extensions-v1.10.3.zip`, `AmbientSound6_R17.zip`, mirrored in `global_packs.toml`), and `[TACZ Addons] Daffa's Arsenal` (`4.0.0`), including **Just Enough Threads** (`0.15.0`), **GeckolibBetterFPS** (`1.1.0`), **Create Better FPS** (`1.1.6`), **AsyncParticles** (`21.1.5.1-alpha.2`), **Fast Async World Save** (`2.7`), **Reinhardt's HBM** (`R26122001`, adds `hasChunkAt` guard to `FluidTankClimbing`), **BK's Armaments** (`6.1.1`), **Singulo** (`0.30.0`) with **Applied Singulo** (`0.2.7`) and **Singulo Arsenal** (`0.4.2`), **Mekanism** (`10.7.20.86`), **Almost Unified** (`1.5.0`), and **Apotheosis** (`8.9.1`).
@@ -56,6 +50,7 @@ Minecraft 1.20.1 Forge history lives on branch `forge-1.20.1` (tag `archive/forg
 
 ### Fixed
 
+- Guarded **Singulo Arsenal** `0.4.2`'s JEI plugin (`ArsenalJeiPlugin.makesRailgun`) in **Lead and Leylines Patches** `0.2.16` against null `Recipe.getResultItem(...)` returns, fixing a client tick crash after world join.
 - Updated **Lead and Leylines Patches** to `0.2.14`: deferred **MoreCulling**'s eager reload-time blockstate shape cache init until first face-culling query (`BlockStateModelLoader` warnings `2,131 → 0`, title-screen boot `230.4 s → 202.3 s`), fixed **Patako's Bosses** `1.3.24` rewriting `patakos_bosses.toml` every ~2 s (`botin.fijo` → `[botin]` / `fijo`), guarded **TaCZ Tactical Breaching** `1.0.7`'s unloaded weapon-heat config tick and per-gunshot `LOGGER.info` spam, and skipped **Iris**'s `blocks.png-atlas` specular PBR atlas (`~682 MiB` VRAM savings with shaders on; override with `-Dleylines.skipBlocksSpecularAtlas=false`).
 - Updated **Lead and Leylines Patches** to `0.2.13`: lowered the default client `blocks.png-atlas` frame cap to `128px` with a narrow-strip guard (`min(w, h) <= 32px` preserved so fluid/blade strips stay sharp), keeping all `673` mods inside `16384×8192` (`2,006` sprites downscaled, `~280.7M` frame pixels saved), and fixed two **Kryzenth** `2.0.1` crashes (dedicated-server `LocalPlayer` ref in `RoyalArmorItem.appendHoverText` and client hardcoded `f_115291_` SRG field lookup in `BackArmorCapeLayer`).
 - Fixed five **Kryzenth** `2.0.1` dimension/worldgen JSON files (`abyss`, `golden_maple`, `pale_tree_big`, `pale_tree_thin`, `red_maple`) in `lead-leylines-load-fixes` to use valid `1.21.1` `minecraft:uniform` fields.
@@ -66,6 +61,8 @@ Minecraft 1.20.1 Forge history lives on branch `forge-1.20.1` (tag `archive/forg
 
 ### Removed
 
+- Removed **[TaCZ] Runtime Compat** (`taczruntimecompat`) after confirming its TaCZ mixins were inactive on TaCZ `1.2.0` while its path sanitizer rewrote `#tag` lookups (`#c:...` → `_c:...`).
+- Removed standalone **Applied Construction Sticks** (`appliedsticks`), **Fluidium** (`fluidium`), and **Duplicationless** (`duplicationless`, Fluidium's sole-dependent library) after absorbing Applied Construction Sticks and Fluidium into **Lead and Leylines Patches** `0.2.15`.
 ## [0.3.6] - 2026-12-06
 
 ### Fixed
