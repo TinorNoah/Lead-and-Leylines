@@ -728,6 +728,39 @@ def _demo_world_folders() -> None:
 _demo_world_folders()
 
 
+def neoforge_installed(wings: Any, version: str) -> bool:
+    """Same lookup as server/run.sh: root unix_args.txt or the loader's libraries copy.
+
+    A bare libraries/ folder is not enough; an interrupted install leaves one behind.
+    """
+    if wings.has("unix_args.txt"):
+        return True
+    try:
+        return wings.has("unix_args.txt", f"/libraries/net/neoforged/neoforge/{version}")
+    except SystemExit:  # Wings 404s on a missing directory
+        return False
+
+
+def _demo_neoforge_installed() -> None:
+    class Fake:
+        def __init__(self, tree: dict[str, set[str]]) -> None:
+            self.tree = tree
+
+        def has(self, name: str, directory: str = "/") -> bool:
+            if directory not in self.tree:
+                raise SystemExit("HTTP 404")
+            return name in self.tree[directory]
+
+    lib = "/libraries/net/neoforged/neoforge/21.1.268"
+    assert not neoforge_installed(Fake({"/": {"libraries"}}), "21.1.268")
+    assert neoforge_installed(Fake({"/": {"libraries"}, lib: {"unix_args.txt"}}), "21.1.268")
+    assert neoforge_installed(Fake({"/": {"unix_args.txt"}}), "21.1.268")
+    assert not neoforge_installed(Fake({"/": {"libraries"}, lib: {"unix_args.txt"}}), "21.1.300")
+
+
+_demo_neoforge_installed()
+
+
 def upload_server_mods(
     wings: Wings,
     *,
@@ -1002,7 +1035,7 @@ def deploy_from_local(
     if not server.get("uuid"):
         server = attrs(client.get(f"/api/application/servers/{server['id']}"))
     wings = connect_wings(client, node, server)
-    loader_files = wings.has("unix_args.txt") or wings.has("libraries")
+    loader_files = neoforge_installed(wings, loader_env["NEOFORGE_VERSION"])
     needs_reinstall = bool(
         args.reinstall
         or previous_egg != int(egg["id"])
@@ -1023,7 +1056,12 @@ def deploy_from_local(
                 raise
             print("  reinstall already in progress")
         server = wait_installed(client, int(server["id"]), wait_seconds or 600)
-        wings.wait_any({"unix_args.txt", "libraries"}, timeout=max(wait_seconds or 0, 300))
+        deadline = time.time() + max(wait_seconds or 0, 300)
+        while not neoforge_installed(wings, loader_env["NEOFORGE_VERSION"]):
+            if time.time() > deadline:
+                raise SystemExit("egg reports installed but unix_args.txt is missing; check the panel install log")
+            print("  waiting for unix_args.txt")
+            time.sleep(5)
     elif wait_seconds:
         server = wait_installed(client, int(server["id"]), wait_seconds)
 

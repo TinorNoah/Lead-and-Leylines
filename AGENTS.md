@@ -36,6 +36,7 @@ Never commit `.jar` files, launcher instances, `.env`, tokens, or panel hostname
 - Every Pelican deploy (`release.py` or `scripts/deploy_server.py`) deletes the world. Pass `--keep-world` only when the user explicitly says to keep it. Use `--skip-server` only when the user asks for a GitHub-only release. CurseForge only when asked (`--curseforge` via Actions, `--upload-stores` locally). Never upload the server zip to Pelican directly.
 - Never mention the test server, panel, or join address in GitHub-facing copy (Release notes, CHANGELOG, commits, PRs).
 - Secrets live in gitignored `.env` only: `GH_TOKEN` (without it there is no Release and the Pelican pull fails), panel URL, node FQDN, `papp_` key, optional `CURSEFORGE_*`. Site icons need `CURSEFORGE_API_KEY` in the site env.
+- To verify the server after a deploy (the Application API cannot read live logs), `ssh myubuntu` (an alias in the user's `~/.ssh/config`) and inspect the Pelican container there, e.g. `docker ps` and `docker logs <server-uuid>` for NeoForge `Done`. Read-only checks only; change the server through the deploy scripts.
 - Server details: `server/README.md`. Pin the egg's `NEOFORGE_VERSION` to the exact `pack.toml` loader version. Do not wipe the packwiz cache or `.cache/mod-files`.
 
 ## Skills
