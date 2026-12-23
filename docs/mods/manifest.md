@@ -403,7 +403,7 @@ Generated from `pack/mods/*.pw.toml`, [`docs/installed/catalog.toml`](../install
 | `lendercataclysm.pw.toml` | `cataclysm` | L_Ender's Cataclysm 1.21.1 | `3.33` | `L_Ender's Cataclysm 1.21.1-3.33.jar` | CurseForge 551586 / 8931182 | `both` | bosses | Massive boss dungeons, ancient bosses, and high-tier weapons. |
 | `let-me-despawn.pw.toml` | `letmedespawn` | LetMeDespawn | `1.26.11.1` | `letmedespawn-neoforge-1.21.1-1.26.11.1.jar` | CurseForge 663477 / 9415983 | `both` | performance | Lets persistent mobs despawn. |
 | `let-me-sleep.pw.toml` | `letmesleep` | Let Me Sleep | `21.1.0` | `LetMeSleep-v21.1.0-mc1.21.1-NeoForge.jar` | CurseForge 322764 / 8351869 | `both` | gameplay | Customizable sleeping, waking, and bed rules. |
-| `leylines-patches.pw.toml` | `leylines_patches` | Lead and Leylines Patches | `0.2.15` | `leylines-patches-0.2.15.jar` | Direct URL | `both` | stability | Pack-owned fixes for confirmed mod conflicts. |
+| `leylines-patches.pw.toml` | `leylines_patches` | Lead and Leylines Patches | `0.2.16` | `leylines-patches-0.2.16.jar` | Direct URL | `both` | stability | Pack-owned fixes for confirmed mod conflicts. |
 | `library-ferret.pw.toml` | `libraryferret` | Library ferret | `4.0.0` | `libraryferret-neoforge-1.21.1-4.0.0.jar` | Modrinth DOB2l4oJ / AKcIMUil | `both` | structures | Library Awesome Dungeon needs. |
 | `lionfish-api.pw.toml` | `lionfishapi` | lionfishapi | `3.1` | `lionfishapi-3.1.jar` | CurseForge 1001614 / 8345326 | `both` | bosses | Animation library L_Ender's Cataclysm needs. |
 | `lithium.pw.toml` | `lithium` | Lithium | `0.15.4+mc1.21.1` | `lithium-neoforge-0.15.4+mc1.21.1.jar` | CurseForge 360438 / 8330365 | `both` | performance | Gameplay and tick optimizer. |
