@@ -1,13 +1,13 @@
 name = "Chestwright"
-filename = "chestwright-0.6.1-mc1.21.1-neoforge.jar"
+filename = "chestwright-neoforge-0.7.0-mc1.21.1.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "5a4e3c8dbcc8271c41e39f61d1778c3a2dfa3487"
+hash = "a16bbf9962726e8318658c623a24617aaa5753eb"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 10487158
+file-id = 10523873
 project-id = 1846418

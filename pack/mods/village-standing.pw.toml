@@ -1,13 +1,13 @@
 name = "Village Standing"
-filename = "village_standing-neoforge-1.10.1-mc1.21.1.jar"
+filename = "village_standing-neoforge-1.11.1-mc1.21.1.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "3bd805ddca7baab654bd0295624693399cfd8631"
+hash = "45f3009d159fc0a36ade7a20d2ec03d77deb40aa"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 10487438
+file-id = 10527678
 project-id = 1696194

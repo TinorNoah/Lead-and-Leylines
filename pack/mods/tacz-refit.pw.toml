@@ -1,13 +1,13 @@
 name = "[TaCZ] Refit | Recipe and Stats Editor"
-filename = "tacz_refit-1.21.1-v0.06.2.jar"
+filename = "tacz_refit-1.21.1-v0.06.3.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/rtlk7K8U/versions/8K347unv/tacz_refit-1.21.1-v0.06.2.jar"
+url = "https://cdn.modrinth.com/data/rtlk7K8U/versions/AgBuRGOU/tacz_refit-1.21.1-v0.06.3.jar"
 hash-format = "sha512"
-hash = "88fac7f2a05c1b8477defdd0729f0f47a7a8d62323a5d0e14092684176bb80a5ace723b45bb4349902842ad193b9b45608ad49af93d7184421588034ecde4faf"
+hash = "4c76230f7463e5f001a6227e1443a0565601051fb330f230c31ded263ada930738ef301d96edd971106e8ccac0f0c349615f661f5dca05fdec079fe101eb953c"
 
 [update]
 [update.modrinth]
 mod-id = "rtlk7K8U"
-version = "8K347unv"
+version = "AgBuRGOU"

@@ -46,7 +46,7 @@ Each mod is listed once. Decision notes stay in [`docs/mods/`](../mods/manifest.
 | Mod | File | Side | Tags | What it adds |
 |---|---|---|---|---|
 | Marvel Superheroes | `marvel-2.1.0-pre6-1.21.1-neoforge.jar` | both | `core`, `melee`, `boss`, `world-data` | Craftable Marvel suits, Hydra bases, and villain bosses (Red Skull, Baron Zemo, Winter Soldier). |
-| Integrated Superheroes | `integrated_superheroes-neoforge-1.4.8-1.21.1.jar` | both | `addon`, `melee`, `world-data` | Expands Marvel Superheroes with extra suits, abilities, and crossovers. |
+| Integrated Superheroes | `integrated_superheroes-neoforge-1.4.9-1.21.1.jar` | both | `addon`, `melee`, `world-data` | Expands Marvel Superheroes with extra suits, abilities, and crossovers. |
 | Marvel Legacy | `marvellegacy-1.1.1-alpha.jar` | both | `addon`, `melee` | Extra Marvel Legacy suits, abilities, and animations. |
 | Infinity Gauntlet Core | `infinity_gauntlet-1.5.1.1-neoforge-1.21.1.jar` | both | `addon`, `melee` | Infinity Gauntlets and Infinity Stones. |
 | Anthology: Time & Space API | `anthology-1.2.1-1.21.1-neoforge.jar` | both | `library`, `melee` | Gravity, portal, and time-dilation API used by Integrated Superheroes. |

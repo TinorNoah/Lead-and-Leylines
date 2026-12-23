@@ -10,7 +10,7 @@ Each mod is listed once. Decision notes stay in [`docs/mods/`](../mods/manifest.
 |---|---|---|---|---|
 | Create | `create-1.21.1-6.0.10.jar` | both | `core`, `tech`, `create` | Contraptions, kinetics, and trains' base mod. |
 | Create Crafts & Additions | `createaddition-1.7.2.jar` | both | `addon`, `tech`, `create` | Electric motor, alternator, and power. |
-| Create Deco | `createdeco-2.1.3.jar` | both | `addon`, `tech`, `create` | Decoration blocks. |
+| Create Deco | `createdeco-2.2.0.jar` | both | `addon`, `tech`, `create` | Decoration blocks. |
 | Create Encased | `Create-Encased-1.21.1-1.10.1-fix1.jar` | both | `addon`, `tech`, `create` | Encased blocks. |
 | Create Ultimine | `createultimine-1.21.1-neoforge-1.4.0.jar` | both | `compat`, `tech`, `ftb`, `create` | Vein mine with Create. |
 | Create Better FPS | `createbetterfps-1.21.1-1.1.6.jar` | client | `addon`, `tech`, `optimizer`, `create` | Cheaper Create rendering. |

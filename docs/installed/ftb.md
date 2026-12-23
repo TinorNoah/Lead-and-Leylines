@@ -18,4 +18,4 @@ Each mod is listed once. Decision notes stay in [`docs/mods/`](../mods/manifest.
 | FTB Filter System | `ftb-filter-system-neoforge-21.1.5.jar` | both | `addon`, `ftb` | Shared item filters. |
 | FTB XMod Compat | `ftb-xmod-compat-neoforge-21.1.15.jar` | both | `compat`, `ftb` | FTB bridges to other mods. |
 | FTB JEI Extras | `ftb-jei-extras-21.1.7.jar` | client | `compat`, `ftb`, `jei` | Quest recipes in JEI. |
-| FTB Ultimine (NeoForge) | `ftb-ultimine-neoforge-2101.1.16.jar` | both | `addon`, `ftb` | Vein mine. |
+| FTB Ultimine (NeoForge) | `ftb-ultimine-neoforge-2101.1.17.jar` | both | `addon`, `ftb` | Vein mine. |

@@ -1,8 +1,8 @@
 name = "Applied Singulo"
-filename = "Applied-Singulo-0.2.7-1.21.1N.jar"
+filename = "Applied-Singulo-0.2.8-1.21.1N.jar"
 side = "both"
 
 [download]
-url = "https://edge.forgecdn.net/files/10412/740/Applied-Singulo-0.2.7-1.21.1N.jar"
+url = "https://edge.forgecdn.net/files/10497/585/Applied-Singulo-0.2.8-1.21.1N.jar"
 hash-format = "sha1"
-hash = "44cc014cce85487a8e5432a2640f414846e2b55f"
+hash = "7b97f9e734c517cc46683d6946965fa9a1124850"

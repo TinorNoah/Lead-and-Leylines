@@ -64,7 +64,7 @@ Each mod is listed once. Decision notes stay in [`docs/mods/`](../mods/manifest.
 | Apotheosis Balance Configurator | `apotheosis_balance-1.21.1-2.1.0.jar` | both | `addon`, `magic`, `apotheosis` | Affix numbers in a config. |
 | Apothic Tooltip Cleanup | `apothic_tooltip_cleanup-1.3.0.jar` | client | `addon`, `magic`, `info`, `apotheosis` | Shorter affix lines. Client only. Tooltip Overhaul still draws the frame. |
 | Create: Apokinetics | `apokinetics-1.0.12.jar` | both | `compat`, `magic`, `create`, `apotheosis` | Apotheosis on Create machines. |
-| Kaelo's Gems — Apotheosis Addon | `kaelos_gems-1.21.1-2.0.2.jar` | both | `addon`, `magic`, `apotheosis`, `world-data` | 48 socketable Apotheosis gems and runeword resonances. |
+| Kaelo's Gems — Apotheosis Addon | `kaelos_gems-1.21.1-2.0.3.jar` | both | `addon`, `magic`, `apotheosis`, `world-data` | 48 socketable Apotheosis gems and runeword resonances. |
 | Apothic Category Compat | `apothic_category_compat-2.1.0.jar` | both | `compat`, `magic`, `apotheosis` | Apotheosis loot categories for Cataclysm, Twilight Forest, and Epic Fight. |
 
 ## Celestial
@@ -81,7 +81,7 @@ Each mod is listed once. Decision notes stay in [`docs/mods/`](../mods/manifest.
 |---|---|---|---|---|
 | Spectrum | `spectrum-1.13.1-1.21.1-neo.jar` | both | `core`, `magic`, `boss`, `world-data` | Progression magic with dimensions, ruins, and the Monstrosity boss. |
 | Revelationary | `revelationary-neoforge-1.5.2+1.21.1.jar` | both | `library`, `magic` | Library Spectrum needs. |
-| Modonomicon | `modonomicon-1.21.1-neoforge-1.123.4.jar` | both | `library`, `magic` | In-game book Spectrum uses. |
+| Modonomicon | `modonomicon-1.21.1-neoforge-1.124.0.jar` | both | `library`, `magic` | In-game book Spectrum uses. |
 | Lodestone | `lodestone-1.21.1-1.8.2.jar` | both | `library`, `magic` | Library Spectrum needs. |
 | SpectrumJEI | `SpectrumJEI-21.1.12.1-neoforge.jar` | client | `compat`, `magic`, `jei` | Spectrum recipes in JEI. |
 
@@ -102,5 +102,5 @@ Each mod is listed once. Decision notes stay in [`docs/mods/`](../mods/manifest.
 
 | Mod | File | Side | Tags | What it adds |
 |---|---|---|---|---|
-| Iron's Gems 'n Jewelry | `irons_jewelry-1.21.1-2.0.2.jar` | both | `core`, `magic`, `irons-spells`, `world-data` | Gems and jewelry on Curios slots. |
+| Iron's Gems 'n Jewelry | `irons_jewelry-1.21.1-2.0.3.jar` | both | `core`, `magic`, `irons-spells`, `world-data` | Gems and jewelry on Curios slots. |
 | Atlas API | `atlas_api-1.21.1-1.2.0.jar` | both | `library`, `magic` | Library Iron's Jewelry uses. |
