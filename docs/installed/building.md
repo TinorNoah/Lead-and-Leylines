@@ -14,16 +14,16 @@ Each mod is listed once. Decision notes stay in [`docs/mods/`](../mods/manifest.
 | Chipped | `chipped-neoforge-1.21.1-4.0.2.jar` | both | `core`, `building` | Block variants from a mason's table. |
 | Handcrafted | `handcrafted-neoforge-1.21.1-4.0.3.jar` | both | `core`, `building` | Chairs, tables, and other furniture. |
 | Additional Lights | `additional_lights-neoforge-1.21-2.1.10.jar` | both | `core`, `building`, `world-data` | Lantern, torch, and lamp variants. |
-| Amendments | `amendments-1.21-2.3.5-neoforge.jar` | both | `core`, `building` | Lanterns, hanging signs, and small block tweaks. |
-| Supplementaries | `supplementaries-1.21.1-4.1.4-neoforge.jar` | both | `core`, `building` | Jars, ropes, signs, and furniture. |
+| Amendments | `amendments-1.21-2.3.7-neoforge.jar` | both | `core`, `building` | Lanterns, hanging signs, and small block tweaks. |
+| Supplementaries | `supplementaries-1.21.1-4.1.8-neoforge.jar` | both | `core`, `building` | Jars, ropes, signs, and furniture. |
 | Glassential Renewed | `Glassential-renewed-1.21.1-3.4.8.jar` | both | `core`, `building`, `world-data` | More glass types. |
 | Measurements | `Measurements-neoforge-1.21.1-3.0.3.jar` | both | `core`, `building` | Tape measure. |
 | Construction Sticks | `ConstructionSticks-1.21.1-1.5.1.jar` | both | `core`, `building`, `world-data` | Extend and fill blocks with sticks. |
-| Rechiseled | `rechiseled-1.2.6-neoforge-mc1.21.jar` | both | `core`, `building`, `world-data` | Chisel blocks with connected textures. |
+| Rechiseled | `rechiseled-1.3.0-neoforge-mc1.21.jar` | both | `core`, `building`, `world-data` | Chisel blocks with connected textures. |
 | Rechiseled: Chipped | `rechiseled_chipped-2.0-1.21.1.jar` | both | `compat`, `building` | Chisel Chipped variants in Rechiseled. |
 | Rechiseled: Create | `rechiseledcreate-1.1.1-neoforge-mc1.21.jar` | both | `compat`, `building`, `create` | Rechiseled variants for Create blocks. |
 | Rechiseled: Applied Energistics 2 | `rechiseledae-1.0.1-neoforge-mc1.21.1.jar` | both | `compat`, `building`, `ae2` | Autocraft Rechiseled blocks in Applied Energistics. |
-| Multi Builder Tool | `MultiBuilderTool-1.21.1-1.1.31.jar` | both | `core`, `building` | Places a multiblock in one click. |
+| Multi Builder Tool | `MultiBuilderTool-1.21.1-1.1.33.jar` | both | `core`, `building` | Places a multiblock in one click. |
 | Laser Bridges & Doors [Fabric/Forge/NeoForge] | `laserbridges-1.21.1-neoforge-6.3.jar` | both | `core`, `building`, `world-data` | Laser sources that form platforms and doors when powered. |
 | Deimos Lib | `deimos-1.21.1-neoforge-2.9.jar` | both | `library`, `building` | Library Laser Bridges needs. |
 | Block Variants | `block_variants-1.21.1-6.1.2.jar` | both | `core`, `building`, `world-data` | Extra block variants used by biome mods. |

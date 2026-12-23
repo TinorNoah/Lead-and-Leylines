@@ -1,0 +1,8 @@
+name = "Marvel Legacy"
+filename = "marvellegacy-1.1.1-alpha.jar"
+side = "both"
+
+[download]
+url = "https://mediafilez.forgecdn.net/files/8779/846/marvellegacy-1.1.1-alpha.jar"
+hash-format = "sha1"
+hash = "2b176a99e5c8d94381edf3e748ea5e9f61cde3cd"

@@ -1,13 +1,13 @@
 name = "Epic Structures: Dungeons"
-filename = "epic-structures-dungeons-1.2.8.jar"
+filename = "epic-structures-dungeons-1.2.9-1.20-26.2.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "a17d234381161a1450eb7b0437304fc0dfc52a15"
+hash = "1b2d189e4f30c32a4feefc3841ed04c78550060f"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 10067584
+file-id = 10147355
 project-id = 1501318

@@ -1,13 +1,13 @@
 name = "Graveless"
-filename = "graveless-neoforge-1.21.1-1.3.7.jar"
+filename = "graveless-neoforge-1.21.1-1.4.0.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "edbea0c9a27411e06025d87b89b882d280e98820"
+hash = "00fe20bc98396c7a86862d491fa2f053d404854e"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 9191668
+file-id = 10253465
 project-id = 1646227

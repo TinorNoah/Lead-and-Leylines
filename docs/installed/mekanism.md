@@ -9,12 +9,12 @@ Each mod is listed once. Decision notes stay in [`docs/mods/`](../mods/manifest.
 | Mod | File | Side | Tags | What it adds |
 |---|---|---|---|---|
 | Gravitational Modulating Additional Unit | `GravitationalModulatingAdditionalUnit-1.21.1-6.4.jar` | both | `addon`, `tech`, `mekanism` | Extra Gravitational Modulating Unit features. |
-| Mekanism | `Mekanism-1.21.1-10.7.19.85.jar` | both | `core`, `tech`, `mekanism` | Machines, ore processing, and gases. |
-| Mekanism Generators | `MekanismGenerators-1.21.1-10.7.19.85.jar` | both | `core`, `tech`, `mekanism` | Power generators. |
-| Mekanism Tools | `MekanismTools-1.21.1-10.7.19.85.jar` | both | `core`, `tech`, `mekanism` | Mekanism armor and tools. |
-| Mekanism Additions | `MekanismAdditions-1.21.1-10.7.19.85.jar` | both | `core`, `tech`, `mekanism`, `world-data` | Balloons, obsidian TNT, and armored mobs. |
+| Mekanism | `Mekanism-1.21.1-10.7.20.86.jar` | both | `core`, `tech`, `mekanism` | Machines, ore processing, and gases. |
+| Mekanism Generators | `MekanismGenerators-1.21.1-10.7.20.86.jar` | both | `core`, `tech`, `mekanism` | Power generators. |
+| Mekanism Tools | `MekanismTools-1.21.1-10.7.20.86.jar` | both | `core`, `tech`, `mekanism` | Mekanism armor and tools. |
+| Mekanism Additions | `MekanismAdditions-1.21.1-10.7.20.86.jar` | both | `core`, `tech`, `mekanism`, `world-data` | Balloons, obsidian TNT, and armored mobs. |
 | Mekanism Extras | `mekanism_extras-1.21.1-1.4.2.jar` | both | `addon`, `tech`, `mekanism` | Extra factories and machines. |
-| Mekanism Elements | `MekanismElements-1.21.1-3.0.19-NeoForge.jar` | both | `addon`, `tech`, `mekanism` | More materials. |
+| Mekanism Elements | `MekanismElements-1.21.1-3.0.30-NeoForge.jar` | both | `addon`, `tech`, `mekanism` | More materials. |
 | Mekanism:More Machine | `mekmm-1.21.1-1.4.2.jar` | both | `addon`, `tech`, `mekanism` | More machine tiers. |
 | Mekanism: Atomic Additions | `AtomicAdditions-1.21.1-1.1.1.jar` | both | `addon`, `tech`, `mekanism`, `world-data` | Up to 16x Mekanism ore multiplication. |
 | Mekanism Robit Workforce | `mekrobits-NEOFORGE-1.0.0-1.21.1.jar` | both | `addon`, `tech`, `mekanism` | Job cards so Mekanism Robits haul items and farm autonomously. |

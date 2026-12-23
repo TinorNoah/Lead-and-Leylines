@@ -1,13 +1,13 @@
 name = "Ecliptic Seasons: MultiMod Patch"
-filename = "Ecliptic-Seasons-MultiMod-Patch-1.21.1-neoforge-0.32.1.jar"
+filename = "Ecliptic-Seasons-MultiMod-Patch-1.21.1-neoforge-0.32.2.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "59b9e85815e53181577b7b0c7d4f72acca0f6263"
+hash = "aa0c94d9f7c12fd20e07909e390dd2e21c0e5b83"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 8813347
+file-id = 10399677
 project-id = 1316748

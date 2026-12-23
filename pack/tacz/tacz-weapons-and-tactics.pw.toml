@@ -1,0 +1,8 @@
+name = "[TaCZ] Weapons and Tactics"
+filename = "WaT-Fifth-Gate.zip"
+side = "both"
+
+[download]
+url = "https://mediafilez.forgecdn.net/files/10386/761/WaT-Fifth-Gate.zip"
+hash-format = "sha1"
+hash = "c3aa028b3b5b4d04e5deec22dd7e520e59af18df"

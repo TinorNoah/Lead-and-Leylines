@@ -1,13 +1,13 @@
 name = "Simple Menu"
-filename = "simplemenu-1.21.1-2.4.jar"
+filename = "simplemenu-1.21.1-2.5.jar"
 side = "client"
 
 [download]
 hash-format = "sha1"
-hash = "2a3b0bf33ae45dc5d032f698c8099a55a9630265"
+hash = "06fa6e3dfd7e401f654f014e00177572aa4694db"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 9223854
+file-id = 10436280
 project-id = 977300

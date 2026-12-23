@@ -1,8 +1,8 @@
 name = "Cyberpunk 2077 Guns for Vic's Point Blank"
-filename = "Cyberpunk_2077_Guns_Pack_1.20.2.zip"
+filename = "Cyberpunk_2077_Guns_Pack_1.20.5.zip"
 side = "both"
 
 [download]
-url = "https://mediafilez.forgecdn.net/files/9108/338/Cyberpunk_2077_Guns_Pack_1.20.2.zip"
+url = "https://mediafilez.forgecdn.net/files/9380/603/Cyberpunk_2077_Guns_Pack_1.20.5.zip"
 hash-format = "sha1"
-hash = "87e8ec07ee8750be3ef4106d1a88a072348922f4"
+hash = "326e0fa1cddc1d411f6c18da043aa7cdf2425605"

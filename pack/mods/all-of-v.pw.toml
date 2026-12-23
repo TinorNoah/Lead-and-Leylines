@@ -1,0 +1,8 @@
+name = "All of V"
+filename = "allofv-1.0.0.jar"
+side = "both"
+
+[download]
+url = "https://mediafilez.forgecdn.net/files/10479/665/allofv-1.0.0.jar"
+hash-format = "sha1"
+hash = "80dfe7a602916619f2a0fec45e2c9530145dadc5"

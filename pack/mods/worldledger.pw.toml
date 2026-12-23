@@ -1,0 +1,13 @@
+name = "WorldLedger"
+filename = "worldledger-neoforge-1.9.1-mc1.21.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "348f87f96ecc946ef01df96d3a643c3691a55b3e"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 10487397
+project-id = 1696219

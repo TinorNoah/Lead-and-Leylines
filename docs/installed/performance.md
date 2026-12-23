@@ -10,7 +10,7 @@ Each mod is listed once. Decision notes stay in [`docs/mods/`](../mods/manifest.
 |---|---|---|---|---|
 | Leaky - Item Lag Fix | `leaky-1.21-3.8.jar` | both | `core`, `optimizer` | Cleans up item piles and broken farms. |
 | Chunk Sending | `chunksending-1.21-4.1.jar` | both | `core`, `optimizer` | Faster chunk packet delivery. |
-| Fast Async World Save[Forge/Neo/Fabric] | `fastasyncworldsave-1.21-2.6.jar` | both | `core`, `optimizer` | Saves the world without tick spikes. |
+| Fast Async World Save[Forge/Neo/Fabric] | `fastasyncworldsave-1.21.1-2.7.jar` | both | `core`, `optimizer` | Saves the world without tick spikes. |
 | Invasive Optimizations | `invasiveopts-1.0.27.jar` | both | `core`, `optimizer` | Deeper optimizations for other mods. |
 | Lithium (Fabric/NeoForge) | `lithium-neoforge-0.15.4+mc1.21.1.jar` | both | `core`, `optimizer` | Gameplay and tick optimizer. |
 | FerriteCore ((Neo)Forge) | `ferritecore-7.0.3-neoforge.jar` | both | `core`, `optimizer` | Lower memory use. |
@@ -27,5 +27,6 @@ Each mod is listed once. Decision notes stay in [`docs/mods/`](../mods/manifest.
 | Fluidium | `fluidium-1.21.1-1.4.0.jar` | both | `core`, `optimizer` | Delays fluid ticks far from players. Claimed chunks stay full speed. |
 | Duplicationless | `duplicationless-1.21.1-1.2.1.jar` | both | `library`, `optimizer` | Library Fluidium needs. Also blocks a few dupe paths. |
 | Observable | `observable-5.4.4.jar` | both | `core`, `optimizer` | In-game lag profiler. |
+| spark | `spark-1.10.124-neoforge.jar` | both | `core`, `optimizer` | CPU, tick, and heap profiler for client and server. |
 | quick pack | `quick-pack-neoforge-1.5.2-1.21.1.jar` | both | `core`, `optimizer` | Speeds up datapack and resourcepack zip loading. |
 | BadOptimizations | `BadOptimizations-3.0.1-1.20.6-1.21.8.jar` | client | `core`, `optimizer` | Client performance tweaks outside rendering (lightmap, sky, telemetry, HUD). |

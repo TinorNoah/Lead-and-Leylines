@@ -1,0 +1,151 @@
+{
+  "instance": "Lead and Leylines",
+  "max_mem_alloc_mb": 8192,
+  "runs": [
+    {
+      "dynamic_resources": true,
+      "blocks_atlas": "16384x16384x4",
+      "modernfix_game_took_s": 264.684,
+      "modlauncher_to_modernfix_done_s": 258.15,
+      "modlauncher_to_title_s": 252.77,
+      "phases_s": {
+        "modlauncher_init": 11.55,
+        "modify_baking_result_total": 19.48,
+        "modify_baking_reinhardtshbm": 12.82,
+        "blocks_atlas_upload_at": 112.92,
+        "remaining_atlases_end_at": 137.05,
+        "shaders_end_at": 153.57,
+        "render_thread_model_stall": 84.27,
+        "post_model_to_title": 14.93
+      },
+      "blockstate_warning_lines": 2074,
+      "run": 1,
+      "label": "Cold (first 8192 launch)",
+      "wall_launch_to_title_s": 275.08,
+      "memory": {
+        "before": {
+          "swap_used_mb": 3439.6,
+          "free_pct": 66,
+          "compressed_mb": 960.4,
+          "free_mb": 208.1,
+          "pageouts": 3783724
+        },
+        "peak_during_boot": {
+          "min_free_pct": 11,
+          "max_swap_used_mb": 10161.3,
+          "max_compressed_mb": 6837.4,
+          "delta_pageouts": 2621
+        },
+        "after_exit": {
+          "swap_used_mb": 6927.4,
+          "free_pct": 25,
+          "compressed_mb": 5576.2,
+          "free_mb": 56.4,
+          "pageouts": 3786346
+        }
+      }
+    },
+    {
+      "dynamic_resources": true,
+      "blocks_atlas": "16384x16384x4",
+      "modernfix_game_took_s": 296.436,
+      "modlauncher_to_modernfix_done_s": 289.88,
+      "modlauncher_to_title_s": 282.7,
+      "phases_s": {
+        "modlauncher_init": 10.81,
+        "modify_baking_result_total": 22.89,
+        "modify_baking_reinhardtshbm": 15.5,
+        "blocks_atlas_upload_at": 128.32,
+        "remaining_atlases_end_at": 159.44,
+        "shaders_end_at": 177.89,
+        "render_thread_model_stall": 92.45,
+        "post_model_to_title": 12.36
+      },
+      "blockstate_warning_lines": 2074,
+      "run": 2,
+      "label": "Warm #1",
+      "wall_launch_to_title_s": 336.37,
+      "memory": {
+        "before": {
+          "swap_used_mb": 3387.3,
+          "free_pct": 63,
+          "compressed_mb": 1581.5,
+          "free_mb": 61.6,
+          "pageouts": 3789940
+        },
+        "peak_during_boot": {
+          "min_free_pct": 7,
+          "max_swap_used_mb": 11684.8,
+          "max_compressed_mb": 6797.4,
+          "delta_pageouts": 2458
+        },
+        "after_exit": {
+          "swap_used_mb": 6864.1,
+          "free_pct": 60,
+          "compressed_mb": 1665.0,
+          "free_mb": 6783.6,
+          "pageouts": 3792398
+        }
+      }
+    },
+    {
+      "dynamic_resources": true,
+      "blocks_atlas": "16384x16384x4",
+      "modernfix_game_took_s": 298.096,
+      "modlauncher_to_modernfix_done_s": 292.05,
+      "modlauncher_to_title_s": 286.32,
+      "phases_s": {
+        "modlauncher_init": 13.13,
+        "modify_baking_result_total": 25.06,
+        "modify_baking_reinhardtshbm": 16.15,
+        "blocks_atlas_upload_at": 120.94,
+        "remaining_atlases_end_at": 147.38,
+        "shaders_end_at": 167.66,
+        "render_thread_model_stall": 103.78,
+        "post_model_to_title": 14.88
+      },
+      "blockstate_warning_lines": 2074,
+      "run": 3,
+      "label": "Warm #2",
+      "wall_launch_to_title_s": 307.47,
+      "memory": {
+        "before": {
+          "swap_used_mb": 5135.3,
+          "free_pct": 58,
+          "compressed_mb": 1748.3,
+          "free_mb": 4835.9,
+          "pageouts": 3792398
+        },
+        "peak_during_boot": {
+          "min_free_pct": 9,
+          "max_swap_used_mb": 11295.0,
+          "max_compressed_mb": 6737.4,
+          "delta_pageouts": 2394
+        },
+        "after_exit": {
+          "swap_used_mb": 6848.3,
+          "free_pct": 59,
+          "compressed_mb": 1377.4,
+          "free_mb": 7059.1,
+          "pageouts": 3794792
+        }
+      }
+    }
+  ],
+  "summary": {
+    "modernfix_game_took_mean_s": 286.41,
+    "modernfix_game_took_median_s": 296.44,
+    "modlauncher_to_title_mean_s": 273.93,
+    "modlauncher_to_title_median_s": 282.7,
+    "render_thread_model_stall_mean_s": 93.5,
+    "render_thread_model_stall_median_s": 92.45,
+    "peak_swap_used_mb_range": [
+      10161.3,
+      11684.8
+    ],
+    "min_free_pct_range": [
+      7,
+      11
+    ]
+  }
+}

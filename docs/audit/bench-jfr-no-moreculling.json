@@ -1,0 +1,122 @@
+{
+  "timestamp_utc": "2026-12-08T01:27:21.906756+00:00",
+  "instance": "Lead and Leylines",
+  "java": {
+    "JavaPath": "/Users/ronitlohan/Library/Application Support/PrismLauncher/java/java-runtime-delta/bin/java",
+    "JavaRealArchitecture": "aarch64",
+    "JavaVendor": "Microsoft",
+    "JavaVersion": "21.0.7",
+    "MaxMemAlloc": "8192",
+    "MinMemAlloc": "4096",
+    "file": "/Users/ronitlohan/Library/Application Support/PrismLauncher/java/java-runtime-delta/bin/java: Mach-O 64-bit executable arm64"
+  },
+  "runs": [
+    {
+      "dynamic_resources": true,
+      "blocks_atlas": "16384x16384x4",
+      "modernfix_game_took_s": 221.46,
+      "modlauncher_to_modernfix_done_s": 220.39,
+      "modlauncher_to_title_s": 213.05,
+      "phases_s": {
+        "modlauncher_init": 12.7,
+        "modify_baking_result_total": 19.56,
+        "modify_baking_reinhardtshbm": 13.01,
+        "blocks_atlas_upload_at": 106.0,
+        "remaining_atlases_end_at": 130.91,
+        "shaders_end_at": 146.53,
+        "render_thread_model_stall": null,
+        "post_model_to_title": null
+      },
+      "blockstate_warning_lines": 0,
+      "run": 1,
+      "label": "Cold (first session launch)",
+      "wall_launch_to_title_s": 231.38,
+      "memory": {
+        "before": {
+          "swap_used_mb": 3006.7,
+          "free_pct": 59,
+          "compressed_mb": 730.5,
+          "free_mb": 4998.9,
+          "pageouts": 3890517
+        },
+        "peak_during_boot": {
+          "min_free_pct": 7,
+          "max_swap_used_mb": 8442.9,
+          "max_compressed_mb": 6128.0,
+          "delta_pageouts": 3344,
+          "peak_minecraft_rss_mb": 4478.0
+        },
+        "after_exit": {
+          "swap_used_mb": 3324.9,
+          "free_pct": 56,
+          "compressed_mb": 861.4,
+          "free_mb": 6284.3,
+          "pageouts": 3893982
+        },
+        "java_heap": {
+          "before_gc": {
+            "heap_committed_mb": 8192.0,
+            "heap_used_mb": 7114.2,
+            "metaspace_used_mb": 993.9,
+            "metaspace_committed_mb": 1010.9
+          },
+          "after_full_gc": {
+            "heap_committed_mb": 8192.0,
+            "heap_used_mb": 5801.6,
+            "metaspace_used_mb": 994.0,
+            "metaspace_committed_mb": 1011.1
+          },
+          "gc_run_exit": 0,
+          "rss_after_gc_mb": 1874.8
+        },
+        "rss_breakdown": {
+          "before": {
+            "minecraft_rss_mb": null,
+            "total_other_rss_mb": 4139.1,
+            "top_other_apps_mb": {
+              "Antigravity": 872.4,
+              "Brave Browser": 571.1,
+              "opencode": 102.8,
+              "com.apple.WebKit.WebContent": 86.3,
+              "Raycast Backend": 55.8,
+              "WindowServer": 51.0,
+              "Raycast": 48.2,
+              "mdworker_shared": 48.0,
+              "com.apple.SafariPlatformSupport.Helper": 44.3,
+              "com.apple.geod": 43.2,
+              "Python": 41.8,
+              "CoreLocationAgent": 41.4
+            }
+          },
+          "at_title": {
+            "minecraft_rss_mb": 2129.4,
+            "total_other_rss_mb": 1828.9,
+            "top_other_apps_mb": {
+              "Brave Browser": 348.2,
+              "Antigravity": 216.1,
+              "Python": 49.9,
+              "WindowServer": 44.6,
+              "com.apple.geod": 44.2,
+              "AppleCentauriAlpha": 36.7,
+              "java": 31.1,
+              "ControlCenter": 30.7,
+              "opencode": 26.3,
+              "Cloudflare WARP": 24.5,
+              "distnoted": 22.6,
+              "secinitd": 21.4
+            }
+          }
+        },
+        "class_histogram": {
+          "exit_code": 0,
+          "path": "/Users/ronitlohan/.gemini/antigravity/brain/5df065c5-e331-44dd-ae2d-774103c869f7/scratch/class-histogram-no-mc.txt",
+          "lines": 188634
+        }
+      },
+      "jfr_dump": {
+        "exit_code": 0,
+        "output": "73819:\nDumped recording \"boot\", 56.5 MB written to:\n\n/Users/ronitlohan/.gemini/antigravity/brain/5df065c5-e331-44dd-ae2d-774103c869f7/scratch/leylines-boot-no-mc.jfr"
+      }
+    }
+  ]
+}

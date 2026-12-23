@@ -22,9 +22,12 @@ Each mod is listed once. Decision notes stay in [`docs/mods/`](../mods/manifest.
 
 | Mod | File | Side | Tags | What it adds |
 |---|---|---|---|---|
-| YUNG's Better Caves (Forge/NeoForge) | `YungsBetterCaves-1.21.1-NeoForge-3.1.6.jar` | both | `core`, `worldgen`, `yungs`, `world-data` | Overhauled cave generation and carvers from YUNG. |
+| YUNG's Better Caves (Forge/NeoForge) | `YUNGs-Better-Caves-NeoForge-1.21.1-3.1.7.jar` | both | `core`, `worldgen`, `yungs`, `world-data` | Overhauled cave generation and carvers from YUNG. |
 | YUNG's Cave Biomes (Forge/NeoForge) | `YungsCaveBiomes-1.21.1-NeoForge-3.1.1.jar` | both | `core`, `worldgen`, `yungs`, `world-data` | Cave biome set from YUNG. |
 | Mythic Upgrades | `mythicupgrades-neoforge-1.21.1-5.1.1.jar` | both | `core`, `worldgen`, `resources`, `world-data` | Cave crystal biomes, mythic gems, Netherite upgrades, and potions. |
+| Subterrous | `subterrous-neoforge-1.21.1-1.0.2.jar` | both | `core`, `worldgen`, `world-data` | Underground and cave biome overhaul with new flora, mobs, and gear. |
+| NexusLib | `nexuslib-neoforge-1.21.1-1.2.3.jar` | both | `library`, `worldgen` | Library Subterrous needs for feature replacement and tool cladding. |
+| Biolith | `biolith-neoforge-3.0.14.jar` | both | `library`, `worldgen` | Biome placement library Subterrous uses alongside TerraBlender. |
 
 ## Finding biomes
 

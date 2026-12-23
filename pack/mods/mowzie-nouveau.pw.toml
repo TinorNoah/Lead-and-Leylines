@@ -1,13 +1,13 @@
 name = "Mowzie & Nouveau"
-filename = "mowzies-nouveau-0.1.4-mc1.21.1-neoforge.jar"
+filename = "mowzies-nouveau-0.1.5-mc1.21.1-neoforge.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "d9f8f59a7642d553076099c0f70c40728edced12"
+hash = "62bf2ae19c145c030dc119615b4ede0b08868fb1"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 9470032
+file-id = 10212472
 project-id = 1767659

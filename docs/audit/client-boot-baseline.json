@@ -1,0 +1,87 @@
+{
+  "timestamp_utc": "2026-12-07T15:10:00+00:00",
+  "instance": "Lead and Leylines",
+  "java": {
+    "JavaPath": "/Users/ronitlohan/Library/Application Support/PrismLauncher/java/java-runtime-delta/bin/java",
+    "JavaRealArchitecture": "aarch64",
+    "JavaVendor": "Microsoft",
+    "JavaVersion": "21.0.7",
+    "file": "/Users/ronitlohan/Library/Application Support/PrismLauncher/java/java-runtime-delta/bin/java: Mach-O 64-bit executable arm64"
+  },
+  "runs": [
+    {
+      "dynamic_resources": true,
+      "blocks_atlas": "16384x16384x4",
+      "modernfix_game_took_s": 317.965,
+      "modlauncher_to_modernfix_done_s": 316.47,
+      "modlauncher_to_title_s": 303.84,
+      "phases_s": {
+        "modlauncher_init": 12.96,
+        "modify_baking_result_total": 21.95,
+        "modify_baking_reinhardtshbm": 13.93,
+        "blocks_atlas_upload_at": 138.72,
+        "remaining_atlases_end_at": 172.67,
+        "shaders_end_at": 186.7,
+        "render_thread_model_stall": 94.37,
+        "post_model_to_title": 22.77
+      },
+      "blockstate_warning_lines": 2074,
+      "run": 1,
+      "label": "Cold (first session launch, 20:06)",
+      "wall_launch_to_title_s": 327.62
+    },
+    {
+      "dynamic_resources": true,
+      "blocks_atlas": "16384x16384x4",
+      "modernfix_game_took_s": 296.173,
+      "modlauncher_to_modernfix_done_s": 289.06,
+      "modlauncher_to_title_s": 283.39,
+      "phases_s": {
+        "modlauncher_init": 16.87,
+        "modify_baking_result_total": 20.83,
+        "modify_baking_reinhardtshbm": 13.44,
+        "blocks_atlas_upload_at": 120.89,
+        "remaining_atlases_end_at": 147.74,
+        "shaders_end_at": 165.83,
+        "render_thread_model_stall": 102.38,
+        "post_model_to_title": 15.18
+      },
+      "blockstate_warning_lines": 2074,
+      "run": 2,
+      "label": "Warm #1 (20:15)",
+      "wall_launch_to_title_s": 486.37,
+      "notes": "Includes ~180s Prism Launcher pre-launch wait (EnsureAvailableMemory on 16 GiB Mac) before ModLauncher started"
+    },
+    {
+      "dynamic_resources": true,
+      "blocks_atlas": "16384x16384x4",
+      "modernfix_game_took_s": 307.458,
+      "modlauncher_to_modernfix_done_s": 301.45,
+      "modlauncher_to_title_s": 294.15,
+      "phases_s": {
+        "modlauncher_init": 12.06,
+        "modify_baking_result_total": 20.35,
+        "modify_baking_reinhardtshbm": 11.91,
+        "blocks_atlas_upload_at": 107.31,
+        "remaining_atlases_end_at": 134.36,
+        "shaders_end_at": 146.46,
+        "render_thread_model_stall": 127.86,
+        "post_model_to_title": 19.83
+      },
+      "blockstate_warning_lines": 2074,
+      "run": 3,
+      "label": "Warm #2 (20:21)",
+      "wall_launch_to_title_s": 318.17
+    }
+  ],
+  "summary": {
+    "modernfix_game_took_mean_s": 307.2,
+    "modernfix_game_took_median_s": 307.46,
+    "modlauncher_to_title_mean_s": 293.79,
+    "modlauncher_to_title_median_s": 294.15,
+    "render_thread_model_stall_mean_s": 108.2,
+    "render_thread_model_stall_median_s": 102.38,
+    "modify_baking_result_mean_s": 21.04,
+    "modify_baking_reinhardtshbm_mean_s": 13.09
+  }
+}

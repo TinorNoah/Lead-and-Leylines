@@ -1,13 +1,13 @@
 name = "Iris & Oculus Search"
-filename = "IrisSearch-1.8.4-neoforge.jar"
+filename = "IrisSearch-1.9.0-neoforge.jar"
 side = "client"
 
 [download]
 hash-format = "sha1"
-hash = "9db118b12f4bf1a20221d054b8ed57bd1603993b"
+hash = "0528c6931d9c46ef1bc2f3c130f458e9f32b53f7"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 9390096
+file-id = 10161064
 project-id = 1583035

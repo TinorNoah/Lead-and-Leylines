@@ -1,0 +1,99 @@
+{
+  "timestamp_utc": "2026-12-07T16:45:44.030215+00:00",
+  "instance": "Lead and Leylines",
+  "java": {
+    "JavaPath": "/Users/ronitlohan/Library/Application Support/PrismLauncher/java/java-runtime-delta/bin/java",
+    "JavaRealArchitecture": "aarch64",
+    "JavaVendor": "Microsoft",
+    "JavaVersion": "21.0.7",
+    "file": "/Users/ronitlohan/Library/Application Support/PrismLauncher/java/java-runtime-delta/bin/java: Mach-O 64-bit executable arm64"
+  },
+  "runs": [
+    {
+      "dynamic_resources": true,
+      "blocks_atlas": "16384x16384x4",
+      "modernfix_game_took_s": 296.436,
+      "modlauncher_to_modernfix_done_s": 289.88,
+      "modlauncher_to_title_s": 282.7,
+      "phases_s": {
+        "modlauncher_init": 10.81,
+        "modify_baking_result_total": 22.89,
+        "modify_baking_reinhardtshbm": 15.5,
+        "blocks_atlas_upload_at": 128.32,
+        "remaining_atlases_end_at": 159.44,
+        "shaders_end_at": 177.89,
+        "render_thread_model_stall": 92.45,
+        "post_model_to_title": 12.36
+      },
+      "blockstate_warning_lines": 2074,
+      "run": 1,
+      "label": "Cold (first session launch)",
+      "wall_launch_to_title_s": 336.37,
+      "memory": {
+        "before": {
+          "swap_used_mb": 3387.3,
+          "free_pct": 63,
+          "compressed_mb": 1581.5,
+          "free_mb": 61.6,
+          "pageouts": 3789940
+        },
+        "peak_during_boot": {
+          "min_free_pct": 7,
+          "max_swap_used_mb": 11684.8,
+          "max_compressed_mb": 6797.4,
+          "delta_pageouts": 2458
+        },
+        "after_exit": {
+          "swap_used_mb": 6864.1,
+          "free_pct": 60,
+          "compressed_mb": 1665.0,
+          "free_mb": 6783.6,
+          "pageouts": 3792398
+        }
+      }
+    },
+    {
+      "dynamic_resources": true,
+      "blocks_atlas": "16384x16384x4",
+      "modernfix_game_took_s": 298.096,
+      "modlauncher_to_modernfix_done_s": 292.05,
+      "modlauncher_to_title_s": 286.32,
+      "phases_s": {
+        "modlauncher_init": 13.13,
+        "modify_baking_result_total": 25.06,
+        "modify_baking_reinhardtshbm": 16.15,
+        "blocks_atlas_upload_at": 120.94,
+        "remaining_atlases_end_at": 147.38,
+        "shaders_end_at": 167.66,
+        "render_thread_model_stall": 103.78,
+        "post_model_to_title": 14.88
+      },
+      "blockstate_warning_lines": 2074,
+      "run": 2,
+      "label": "Warm #1",
+      "wall_launch_to_title_s": 307.47,
+      "memory": {
+        "before": {
+          "swap_used_mb": 5135.3,
+          "free_pct": 58,
+          "compressed_mb": 1748.3,
+          "free_mb": 4835.9,
+          "pageouts": 3792398
+        },
+        "peak_during_boot": {
+          "min_free_pct": 9,
+          "max_swap_used_mb": 11295.0,
+          "max_compressed_mb": 6737.4,
+          "delta_pageouts": 2394
+        },
+        "after_exit": {
+          "swap_used_mb": 6848.3,
+          "free_pct": 59,
+          "compressed_mb": 1377.4,
+          "free_mb": 7059.1,
+          "pageouts": 3794792
+        }
+      }
+    }
+  ]
+}

@@ -1,13 +1,13 @@
 name = "Autochef's Delight"
-filename = "AutochefsDelight-1.21.1-NeoForge-2.0.3.jar"
+filename = "AutochefsDelight-1.21.1-NeoForge-2.1.1.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "99e343f95c8600216db00d66e31154ccafa2088e"
+hash = "458b1b460cfc17ffc829775ba26fd0c434163483"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 8013519
+file-id = 10119439
 project-id = 964282

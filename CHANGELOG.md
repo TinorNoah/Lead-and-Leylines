@@ -19,6 +19,44 @@ Minecraft 1.20.1 Forge history lives on branch `forge-1.20.1` (tag `archive/forg
 
 ### Removed
 
+## [0.3.7] - 2026-12-08
+
+### Added
+
+- Added **Titam Library** (`1.0.4`, `both`), required core library for **Hephaestus Forge** and **Hephaestus Tools** `1.1.0`.
+- Added **Subterrous** (`1.0.2`, with **NexusLib** `1.2.3` and **Biolith** `3.0.14`), **Integrated Superheroes** (`1.4.8`, with **Marvel Legacy** `1.1.1-alpha`, **Infinity Gauntlet Core** `1.5.1.1`, and **Anthology: Time & Space API** `1.2.1`), and **Patako's Bosses** (`1.3.24`), **Patako's Legendary** (`1.0.4`), and **Patako's Enchantments** (`1.3.4`, with **Patako's Material** `1.0.8`).
+- Added **Kryzenth: Myths & Meteors** (`2.0.1`), **Theoretical Sciences** (`1.4.3`), and **Create: Cola Factory - Flavor Workshop** (`1.3.1`).
+- Added **Modular Golems** (`3.2.3`) with **Golem Magicka** (`1.1.2`) and **L2 Library** (`3.0.11`), **Create TFMG x SBW** (`1.0.0`), **Destiny X TaCZ** (`1.1.0`), **All of V** (`1.0.0`), **Chestwright** (`0.6.1`), **Village Standing** (`1.10.1`), **WorldLedger** (`1.9.1`), **Sea Life** (`21.1.0`), **Open Together** (`21.1.2`), **Let Me Sleep** (`21.1.0`), **Key Atlas** (`1.7.1`, `client`), and **Locked In Slots** (`21.1.0`, `client`).
+- Added TaCZ gun packs **[TaCZ] Weapons and Tactics** (`WaT-Fifth-Gate.zip`), **[TaCZ] Destiny Gun Pack for Minecraft** (`v1.6.0`), and **[TACZ] classics reborn** (`CCRP 1.1.7 hotfix4`).
+- Added resource pack **The Rename Compat Project** (`The-RCP.zip`, force-enabled in `global_packs.toml`) and datapack **Compat Ice and Fire/Community Edition + Epic Fight + Weapons of Miracles** (`IceAndFire_fight.zip`).
+- Added first-launch `pack/config/defaultoptions/options.txt` (`renderDistance: 12`, `simulationDistance: 8`, `mipmapLevels: 4`, `maxFps: 120`, VSync on).
+- Added **spark** (`1.10.124`, `both`) for CPU, tick, and heap profiling alongside **Observable**.
+- Added first-launch **JEI** client default (`tooltipSearchMode = REQUIRE_PREFIX`) under `pack/config/defaultoptions/extra/config/jei/client/default/jei-client.ini`.
+- Added first-launch client rendering and culling defaults under `pack/config/defaultoptions/extra/config/` for **Sodium**, **EntityCulling**, and **MoreCulling** (existing player configs are preserved).
+
+### Changed
+
+- Bumped **NeoForge** from `21.1.267` to `21.1.268` (required by **Agritech: Evolved** `1.1.0.9`).
+- Unpinned and updated **Sodium** (`0.8.15`) and **Sodium Extra** (`0.9.7`) after **Iceberg** (`1.3.3`) and **TaCZ** (`1.2.0-hotfix2`, bundled `SimpleBedrockModel` `2.6.4`) resolved the `0.8.14-beta.3` incompatibility checks.
+- Updated 139 non-pinned mods, 2 resource packs (`FA-All_Extensions-v1.10.3.zip`, `AmbientSound6_R17.zip`, mirrored in `global_packs.toml`), and `[TACZ Addons] Daffa's Arsenal` (`4.0.0`), including **Just Enough Threads** (`0.15.0`), **GeckolibBetterFPS** (`1.1.0`), **Create Better FPS** (`1.1.6`), **AsyncParticles** (`21.1.5.1-alpha.2`), **Fast Async World Save** (`2.7`), **Reinhardt's HBM** (`R26122001`, adds `hasChunkAt` guard to `FluidTankClimbing`), **BK's Armaments** (`6.1.1`), **Singulo** (`0.30.0`) with **Applied Singulo** (`0.2.7`) and **Singulo Arsenal** (`0.4.2`), **Mekanism** (`10.7.20.86`), **Almost Unified** (`1.5.0`), and **Apotheosis** (`8.9.1`).
+- Updated direct-URL and unpinned **Easy NPC** triplet to `7.23.0`, **Entity Culling** (`1.12.3`), **Subtle Effects** (`1.15.3`), **Not Enough Patterns** (`0.9.0`), **Player Animation Library** (`1.1.7`), **Epic Fight × Twilight Forest Compat** (`1.1.9.Fix.1.R.1`), and **Cyberpunk 2077 Guns** (`1.20.5`).
+- Updated **Client Tweaks** packwiz side to `client` and disabled NeoForge startup `versionCheck` background update checks in `fml.toml`.
+- Updated `pack/user_jvm_args.txt` to Java 21 G1GC tuning (`MaxGCPauseMillis=50`, `G1HeapRegionSize=32M`, `G1NewSizePercent=20`, `G1ReservePercent=20`), trimmed 5 absent mod IDs from **Just Enough Threads** `mainThreadPlugins`, enabled `parallelVanillaRecipes = true`, and enabled **ModernFix** `mixin.perf.deduplicate_location=true` and `mixin.perf.dynamic_entity_renderers=true`.
+- Updated the client memory recommendation in [`README.md`](README.md) to `10 GB` (`10240 MB`) for singleplayer on 673 mods (`8 GB` / `8192 MB` minimum for multiplayer on `16 GB` systems).
+- Added `c:tiny_dusts/{material}` unification to **Almost Unified**, unifying `#c:tiny_dusts/steel`.
+
+### Fixed
+
+- Updated **Lead and Leylines Patches** to `0.2.14`: deferred **MoreCulling**'s eager reload-time blockstate shape cache init until first face-culling query (`BlockStateModelLoader` warnings `2,131 → 0`, title-screen boot `230.4 s → 202.3 s`), fixed **Patako's Bosses** `1.3.24` rewriting `patakos_bosses.toml` every ~2 s (`botin.fijo` → `[botin]` / `fijo`), guarded **TaCZ Tactical Breaching** `1.0.7`'s unloaded weapon-heat config tick and per-gunshot `LOGGER.info` spam, and skipped **Iris**'s `blocks.png-atlas` specular PBR atlas (`~682 MiB` VRAM savings with shaders on; override with `-Dleylines.skipBlocksSpecularAtlas=false`).
+- Updated **Lead and Leylines Patches** to `0.2.13`: lowered the default client `blocks.png-atlas` frame cap to `128px` with a narrow-strip guard (`min(w, h) <= 32px` preserved so fluid/blade strips stay sharp), keeping all `673` mods inside `16384×8192` (`2,006` sprites downscaled, `~280.7M` frame pixels saved), and fixed two **Kryzenth** `2.0.1` crashes (dedicated-server `LocalPlayer` ref in `RoyalArmorItem.appendHoverText` and client hardcoded `f_115291_` SRG field lookup in `BackArmorCapeLayer`).
+- Fixed five **Kryzenth** `2.0.1` dimension/worldgen JSON files (`abyss`, `golden_maple`, `pale_tree_big`, `pale_tree_thin`, `red_maple`) in `lead-leylines-load-fixes` to use valid `1.21.1` `minecraft:uniform` fields.
+- Updated **Lead and Leylines Patches** to `0.2.12` (fixing `0.2.11` being bypassed by **Replication AE2 Bridge**'s `loadAndStitch` override) to cap oversized client `blocks.png-atlas` sprite frames to `<= 256px` inside `SpriteLoader.stitch()` (`-Dleylines.maxBlockAtlasSpriteSize` to override, `<= 0` to disable), halving the stitched block/item atlas from `16384×16384` to `16384×8192` (`468` sprites downscaled, `~172.8M` frame pixels saved) while keeping **CelesTech** and all other mods intact.
+- Updated **Lead and Leylines Patches** to `0.2.10` to merge legacy `recipes/` folders into existing native `1.21.1` `recipe/` folders in **TaCZ Pack Upgrader** (`2.1.3`), preventing a startup crash with dual-format gun packs such as **[TaCZ] Weapons and Tactics** (`WaT-Fifth-Gate.zip`).
+- Updated **Lead and Leylines Patches** to `0.2.9`: bumped the exact **BK's Armaments** pin to `6.1.1-neoforge` and retired the **CelesTech** Holotableta wiki null-result guard (`celestech 0.1.14-alpha` fixes it upstream) and **Point Blank × OmniSequence: Transfinite** hotbar `@Redirect` bridge (`omnisequence-transfinite 21.3.1.3` switched to `@WrapOperation`).
+- Updated **Lead and Leylines Patches** to `0.2.8` to stop **Applied Construction Sticks** (`1.2.1`) from running a synchronous `player.pick()` raycast on every server tick before checking the held item, preventing chunk-boundary freezes during flight and exploration.
+
+### Removed
+
 ## [0.3.6] - 2026-12-06
 
 ### Fixed

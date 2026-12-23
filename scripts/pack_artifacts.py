@@ -26,8 +26,8 @@ CONFIG_DIR = PACK_DIR / "config"
 GLOBAL_PACKS_DIR = PACK_DIR / "global_packs"
 KUBEJS_DIR = PACK_DIR / "kubejs"
 # Instance folders that are not mods/: Point Blank zips, TaCZ gun-pack jars.
-SIDED_FOLDERS = ("pointblank", "tacz")
-MRPACK_EXTERNAL_FOLDERS = ("mods", "resourcepacks", "shaderpacks", "tacz", "pointblank")
+SIDED_FOLDERS = ("pointblank", "tacz", "datapacks")
+MRPACK_EXTERNAL_FOLDERS = ("mods", "resourcepacks", "shaderpacks", "tacz", "pointblank", "datapacks")
 MAX_GITHUB_SERVER_ZIP_BYTES = 1_800_000_000
 DIST_DIR = ROOT / "dist"
 LOCAL_MOD_CACHE = ROOT / ".cache" / "mod-files"

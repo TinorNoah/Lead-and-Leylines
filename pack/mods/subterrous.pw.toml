@@ -1,0 +1,8 @@
+name = "Subterrous"
+filename = "subterrous-neoforge-1.21.1-1.0.2.jar"
+side = "both"
+
+[download]
+url = "https://mediafilez.forgecdn.net/files/10497/408/subterrous-neoforge-1.21.1-1.0.2.jar"
+hash-format = "sha1"
+hash = "555d5954d5d166aca47920729ec27776b673eae1"

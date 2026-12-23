@@ -1,0 +1,13 @@
+name = "Sea Life"
+filename = "SeaLife-v21.1.0-mc1.21.1-NeoForge.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "5c3dda0e5706bf6720427697bd0e6f9169908682"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 8122228
+project-id = 1370259

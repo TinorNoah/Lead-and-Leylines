@@ -1,13 +1,13 @@
 name = "Apotheosis Modern Ragnarok: Zero"
-filename = "apotheosis_modern_ragnarok-neoforge-1.21.1-tacz1.2.0-8.0.0.jar"
+filename = "apotheosis_modern_ragnarok-neoforge-1.21.1-tacz1.2.0-8.0.1.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "f1ac34a9c235c9dcaf87aaa448ac60623f01ff42"
+hash = "41a9ea753b11fd7a19aca1ab13ef2c258e05d2c4"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 9493803
+file-id = 10106435
 project-id = 966582

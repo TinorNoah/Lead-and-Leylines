@@ -1,0 +1,8 @@
+name = "[TaCZ] Destiny Gun Pack for Minecraft"
+filename = "Destiny_GunPack_v1.6.0.zip"
+side = "both"
+
+[download]
+url = "https://mediafilez.forgecdn.net/files/9240/427/Destiny_GunPack_v1.6.0.zip"
+hash-format = "sha1"
+hash = "c4d685994f77251a75d053842a2de472ff81e706"

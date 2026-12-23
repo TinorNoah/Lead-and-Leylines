@@ -13,12 +13,12 @@ Each mod is listed once. Decision notes stay in [`docs/mods/`](../mods/manifest.
 | Create Deco | `createdeco-2.1.3.jar` | both | `addon`, `tech`, `create` | Decoration blocks. |
 | Create Encased | `Create-Encased-1.21.1-1.10.1-fix1.jar` | both | `addon`, `tech`, `create` | Encased blocks. |
 | Create Ultimine | `createultimine-1.21.1-neoforge-1.4.0.jar` | both | `compat`, `tech`, `ftb`, `create` | Vein mine with Create. |
-| Create Better FPS | `createbetterfps-1.21.1-1.1.5.jar` | client | `addon`, `tech`, `optimizer`, `create` | Cheaper Create rendering. |
+| Create Better FPS | `createbetterfps-1.21.1-1.1.6.jar` | client | `addon`, `tech`, `optimizer`, `create` | Cheaper Create rendering. |
 | Create JEI Compat | `createjeicompat-1.0.3.jar` | client | `compat`, `tech`, `create`, `jei` | Create recipes in JEI. |
 | Create: Dragons Plus | `CreateDragonsPlus-1.11.9.jar` | both | `library`, `tech`, `create` | Shared Create addon library several factory mods need. |
 | Create: Enchantment Industry | `create-enchantment-industry-2.5.4b.jar` | both | `addon`, `tech`, `magic`, `create`, `world-data` | Liquid experience and automated enchanting. |
 | Create: Central Kitchen | `create-central-kitchen-2.6.2b.jar` | both | `compat`, `tech`, `food`, `farmers-delight`, `create` | Create processing for Farmer's Delight foods. |
-| Create: Integrated Farming | `create-integrated-farming-1.4.4.jar` | both | `addon`, `tech`, `create`, `farming` | Create farming automation. |
+| Create: Integrated Farming | `create-integrated-farming-1.4.5.jar` | both | `addon`, `tech`, `create`, `farming` | Create farming automation. |
 | Create: New Age | `create-new-age-1.2.0+neoforge-mc1.21.1.jar` | both | `addon`, `tech`, `create`, `world-data` | Create electricity and magnets. |
 | Create: Bells & Whistles | `bellsandwhistles-0.4.7-1.21.1.jar` | both | `addon`, `tech`, `create` | Train bells, whistles, and decoration. |
 | Create: Threaded Trains | `createthreadedtrains-neoforge-1.21.1-1.0.0.jar` | both | `addon`, `tech`, `optimizer`, `create` | Train scheduling off the main thread. |
@@ -34,6 +34,7 @@ Each mod is listed once. Decision notes stay in [`docs/mods/`](../mods/manifest.
 | Create: Alloyed | `alloyed-3.0.12+1.21.1-neoforge.jar` | both | `addon`, `tech`, `create`, `world-data` | Steel and bronze for Create. |
 | Create: Applied Kinetics | `createappliedkinetics-1.5.6-1.21.1.jar` | both | `compat`, `tech`, `create`, `ae2` | Create kinetics for Applied Energistics. |
 | Create Nuclear | `createnuclear-2.0.2-neoforge.jar` | both | `addon`, `tech`, `create`, `world-data` | Create nuclear power. |
+| Create: Cola Factory - Flavor Workshop | `create_cola_factory-1.3.1-neo-1.21.1.jar` | both | `addon`, `tech`, `food`, `create`, `world-data` | Create cola brewing, bottling, and flavor workshop recipes. |
 | Create: Metalwork | `createmetalwork-neoforge-1.21.1-3.2.0.jar` | both | `addon`, `tech`, `create` | Extra Create metal blocks and parts. |
 | Create: Shimmer | `create-shimmer-1.3.1.jar` | both | `compat`, `tech`, `create`, `twilight-forest` | Compatibility bridge between Create and The Twilight Forest. |
 | Create: Fast SchematicCannon | `CreateFastSchematicCannon-2.6.3-neoforge-1.21.1.jar` | both | `addon`, `tech`, `create` | Faster Create schematic cannons. |

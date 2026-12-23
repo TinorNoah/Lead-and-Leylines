@@ -1,0 +1,13 @@
+name = "Key Atlas"
+filename = "keyatlas-neoforge-1.7.1-mc1.21.1.jar"
+side = "client"
+
+[download]
+hash-format = "sha1"
+hash = "e295514d450d8a798afc0d4b84c4faa488d14b90"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 10487480
+project-id = 1757759

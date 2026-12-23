@@ -1,13 +1,13 @@
 name = "Singulo"
-filename = "Singulo-0.23.2-1.21.1N.jar"
+filename = "Singulo-0.30.0-1.21.1N.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "0ad3c1dd430c47c86004e0383a15deb19124b8d0"
+hash = "321adbb4fb5d6d1097bae732e077d25dfeda1c97"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 9852933
+file-id = 10403820
 project-id = 1734662

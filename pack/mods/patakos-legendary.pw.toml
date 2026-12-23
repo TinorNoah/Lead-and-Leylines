@@ -1,0 +1,13 @@
+name = "Patako's Legendary"
+filename = "patakos_legendary-neoforge-1.21.1-1.0.4.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "c05e7c15103825bdb936f826f4b8cf28348b61f6"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 10476913
+project-id = 1839634

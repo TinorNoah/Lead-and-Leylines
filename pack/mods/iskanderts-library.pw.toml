@@ -1,13 +1,13 @@
 name = "Iskandert's Library"
-filename = "iska_lib-1.14.0.2.0-neoforge-1.21.1.jar"
+filename = "iska_lib-1.15.0.0.0-neoforge-1.21.1.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "f4342fa351da41d7396d914bd79735807e628710"
+hash = "6911fc3b98af015a7af85ebbdbc03b83f4dc87db"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 9693049
+file-id = 10425562
 project-id = 1516512

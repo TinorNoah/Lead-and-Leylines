@@ -1,0 +1,13 @@
+name = "Create TFMG x SBW"
+filename = "tfmg_aircraft_fuel-1.0.0.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "284efd0ffe9e0e32c4a06fc9d4824bb91718c4f4"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9300384
+project-id = 1761733

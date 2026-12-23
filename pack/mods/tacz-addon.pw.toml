@@ -1,13 +1,13 @@
 name = "TaCZ addon"
-filename = "taczaddon-1.2.0-hotfix-neoforge-1.21.1.jar"
+filename = "taczaddon-1.2.0-hotfix2-neoforge-1.21.1.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "0eef86a93b1dc9bd733bd57686c26dac630cfe62"
+hash = "9a9137ebed4549051a38644ab59d3bde392c4c89"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 9666731
+file-id = 10249301
 project-id = 1238419

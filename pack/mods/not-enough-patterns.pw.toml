@@ -1,8 +1,8 @@
 name = "Not Enough Patterns"
-filename = "nep-1.21.1-0.8.1.jar"
+filename = "nep-1.21.1-0.9.0.jar"
 side = "both"
 
 [download]
-url = "https://mediafilez.forgecdn.net/files/9256/724/nep-1.21.1-0.8.1.jar"
+url = "https://mediafilez.forgecdn.net/files/10043/153/nep-1.21.1-0.9.0.jar"
 hash-format = "sha1"
-hash = "d2b7d5172646ae5ab9406a01b5bf5a8bdfbcc9b9"
+hash = "468488a5cf69bea497ef56944ac5148222a627ee"

@@ -1,13 +1,13 @@
 name = "[TaCZ] Applied Ammo Box"
-filename = "applied_ammo_box-1.21.1-1.2.4.jar"
+filename = "applied_ammo_box-1.21.1-1.2.5.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "78455703ccb8c751a9a5baab8098693543330a35"
+hash = "62a8a3a1b19aeb20a9df6cfb9a46b94e311c2384"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 9492927
+file-id = 10347730
 project-id = 1338332

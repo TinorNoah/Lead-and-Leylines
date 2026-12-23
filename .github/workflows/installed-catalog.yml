@@ -5,14 +5,20 @@ on:
     paths:
       - "pack/**"
       - "docs/installed/**"
+      - "docs/mods/manifest.md"
+      - "docs/mods/jar-metadata.json"
       - "scripts/installed_catalog.py"
+      - "scripts/mod_inventory.py"
       - ".github/workflows/installed-catalog.yml"
   push:
     branches: [main]
     paths:
       - "pack/**"
       - "docs/installed/**"
+      - "docs/mods/manifest.md"
+      - "docs/mods/jar-metadata.json"
       - "scripts/installed_catalog.py"
+      - "scripts/mod_inventory.py"
       - ".github/workflows/installed-catalog.yml"
 
 jobs:
@@ -25,3 +31,5 @@ jobs:
           python-version: "3.12"
       - name: Validate installed catalog
         run: python3 scripts/installed_catalog.py --check
+      - name: Validate mod manifest
+        run: python3 scripts/mod_inventory.py --check

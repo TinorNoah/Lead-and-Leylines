@@ -35,6 +35,7 @@
     "c:rods/{material}",
     "c:storage_blocks/raw_{material}",
     "c:storage_blocks/{material}",
+    "c:tiny_dusts/{material}",
     "c:wires/{material}"
   ],
   "ignored_tags": [],

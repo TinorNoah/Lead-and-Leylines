@@ -1,13 +1,13 @@
 name = "Epic Fight:BK's Armaments"
-filename = "er_animations-5.0.0-neoforge.jar"
+filename = "er_animations-6.1.1-neoforge.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "500f66f7f69524450f7b709b02bb0676aa5aa82b"
+hash = "4b5c835e988c44b5016b682c9a1c4f6e66a7642f"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 9653752
+file-id = 10308891
 project-id = 1633792

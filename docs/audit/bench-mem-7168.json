@@ -1,0 +1,130 @@
+{
+  "timestamp_utc": "2026-12-07T18:44:17.554575+00:00",
+  "instance": "Lead and Leylines",
+  "java": {
+    "JavaPath": "/Users/ronitlohan/Library/Application Support/PrismLauncher/java/java-runtime-delta/bin/java",
+    "JavaRealArchitecture": "aarch64",
+    "JavaVendor": "Microsoft",
+    "JavaVersion": "21.0.7",
+    "MaxMemAlloc": "7168",
+    "MinMemAlloc": "4096",
+    "file": "/Users/ronitlohan/Library/Application Support/PrismLauncher/java/java-runtime-delta/bin/java: Mach-O 64-bit executable arm64"
+  },
+  "runs": [
+    {
+      "dynamic_resources": true,
+      "blocks_atlas": "16384x16384x4",
+      "modernfix_game_took_s": 315.161,
+      "modlauncher_to_modernfix_done_s": 314.2,
+      "modlauncher_to_title_s": 308.3,
+      "phases_s": {
+        "modlauncher_init": 12.08,
+        "modify_baking_result_total": 23.46,
+        "modify_baking_reinhardtshbm": 13.97,
+        "blocks_atlas_upload_at": 111.58,
+        "remaining_atlases_end_at": 142.23,
+        "shaders_end_at": 162.11,
+        "render_thread_model_stall": 123.65,
+        "post_model_to_title": 22.54
+      },
+      "blockstate_warning_lines": 2074,
+      "run": 1,
+      "label": "Cold (first session launch)",
+      "wall_launch_to_title_s": 323.91,
+      "memory": {
+        "before": {
+          "swap_used_mb": 3083.7,
+          "free_pct": 58,
+          "compressed_mb": 1077.4,
+          "free_mb": 5571.4,
+          "pageouts": 3871068
+        },
+        "peak_during_boot": {
+          "min_free_pct": 7,
+          "max_swap_used_mb": 8299.0,
+          "max_compressed_mb": 6346.5,
+          "delta_pageouts": 2247,
+          "peak_minecraft_rss_mb": 3969.7
+        },
+        "after_exit": {
+          "swap_used_mb": 4031.1,
+          "free_pct": 57,
+          "compressed_mb": 1174.3,
+          "free_mb": 6602.6,
+          "pageouts": 3873319
+        },
+        "java_heap": {
+          "before_gc": {
+            "heap_committed_mb": 7168.0,
+            "heap_used_mb": 6363.8,
+            "metaspace_used_mb": 993.6,
+            "metaspace_committed_mb": 1009.8
+          },
+          "after_full_gc": {
+            "heap_committed_mb": 7168.0,
+            "heap_used_mb": 6223.7,
+            "metaspace_used_mb": 993.6,
+            "metaspace_committed_mb": 1009.8
+          },
+          "gc_run_exit": 0,
+          "rss_after_gc_mb": 2626.6
+        },
+        "rss_breakdown": {
+          "before": {
+            "minecraft_rss_mb": null,
+            "total_other_rss_mb": 4203.5,
+            "top_other_apps_mb": {
+              "Zen": 853.1,
+              "equibop": 658.2,
+              "Antigravity": 566.3,
+              "opencode": 103.1,
+              "mdworker_shared": 71.6,
+              "WindowServer": 56.9,
+              "ControlCenter": 51.1,
+              "Raycast": 49.8,
+              "cursor-agent": 48.9,
+              "com.apple.SafariPlatformSupport.Helper": 47.5,
+              "Raycast Backend": 45.2,
+              "com.apple.WebKit.WebContent": 41.2
+            }
+          },
+          "at_title": {
+            "minecraft_rss_mb": 1955.1,
+            "total_other_rss_mb": 2014.7,
+            "top_other_apps_mb": {
+              "equibop": 567.2,
+              "Zen": 216.7,
+              "Antigravity": 186.8,
+              "mdworker_shared": 88.2,
+              "opencode": 71.9,
+              "Python": 49.6,
+              "WindowServer": 37.2,
+              "AppleCentauriAlpha": 36.4,
+              "java": 30.0,
+              "Raycast Backend": 23.2,
+              "Cloudflare WARP": 21.5,
+              "cursor-agent": 20.9
+            }
+          }
+        }
+      },
+      "gc_summary": {
+        "pause_count": 335,
+        "young_pauses": 248,
+        "mixed_pauses": 35,
+        "full_gc_count": 3,
+        "to_space_exhausted_count": 0,
+        "oom_count": 0,
+        "unmatched_pause_lines": 0,
+        "max_heap_before_mb": 7152,
+        "max_heap_after_mb": 7152,
+        "last_heap_after_mb": 5715,
+        "max_heap_committed_mb": 7168,
+        "max_pause_ms": 6943.799,
+        "total_pause_ms": 36942.87,
+        "total_pause_s": 36.94,
+        "gc_pct_of_boot": 11.98
+      }
+    }
+  ]
+}

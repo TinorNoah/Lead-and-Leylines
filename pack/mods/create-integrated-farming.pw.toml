@@ -1,13 +1,13 @@
 name = "Create: Integrated Farming"
-filename = "create-integrated-farming-1.4.4.jar"
+filename = "create-integrated-farming-1.4.5.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "5d20fe07527602f1475a26e387d32c813cba71a7"
+hash = "480e7b9c344b98c61052a7ffb005dd0a07dde15c"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 9676613
+file-id = 10494725
 project-id = 1249131
