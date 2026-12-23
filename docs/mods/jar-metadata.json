@@ -489,16 +489,6 @@
     "version": "3.0.9+mc1.21",
     "version_issue": ""
   },
-  "applied-construction-sticks.pw.toml": {
-    "display_name": "Applied Construction Sticks",
-    "display_version": "1.2.1",
-    "download_hash": "df1f9c1e00e2ee0b3faa6944e14989c2607ce727",
-    "filename": "appliedsticks-1.21.1-1.2.1.jar",
-    "fn_version": "1.2.1",
-    "mod_id": "appliedsticks",
-    "version": "1.2.1",
-    "version_issue": ""
-  },
   "applied-create.pw.toml": {
     "display_name": "Applied Create",
     "display_version": "1.1.8",
@@ -2309,16 +2299,6 @@
     "version": "2.11.6",
     "version_issue": ""
   },
-  "duplicationless.pw.toml": {
-    "display_name": "Duplicationless",
-    "display_version": "1.21.1-1.2.1",
-    "download_hash": "c3f8e32ee4239bb14c11940518085b66ca1cd5f5",
-    "filename": "duplicationless-1.21.1-1.2.1.jar",
-    "fn_version": "1.2.1",
-    "mod_id": "duplicationless",
-    "version": "1.21.1-1.2.1",
-    "version_issue": ""
-  },
   "durability-tooltip.pw.toml": {
     "display_name": "Durability Tooltip",
     "display_version": "1.2.0",
@@ -2947,16 +2927,6 @@
     "fn_version": "6.1.0",
     "mod_id": "flickerfix",
     "version": "6.1.0",
-    "version_issue": ""
-  },
-  "fluidium.pw.toml": {
-    "display_name": "Fluidium",
-    "display_version": "1.21.1-1.4.0",
-    "download_hash": "f056fb9c47f03be2d157957082a1d0745df39e7a",
-    "filename": "fluidium-1.21.1-1.4.0.jar",
-    "fn_version": "1.4.0",
-    "mod_id": "fluidium",
-    "version": "1.21.1-1.4.0",
     "version_issue": ""
   },
   "flux-networks.pw.toml": {
@@ -3941,12 +3911,12 @@
   },
   "leylines-patches.pw.toml": {
     "display_name": "Lead and Leylines Patches",
-    "display_version": "0.2.14",
-    "download_hash": "0ba4328056dd1c898dee47d2fc3f6ffbea196b265cef278b1b21371eaf8f8328",
-    "filename": "leylines-patches-0.2.14.jar",
-    "fn_version": "0.2.14",
+    "display_version": "0.2.16",
+    "download_hash": "2887921e4c7cd791b56661fab86583b258d6b931b67d67f940944dbb833a8052",
+    "filename": "leylines-patches-0.2.16.jar",
+    "fn_version": "0.2.16",
     "mod_id": "leylines_patches",
-    "version": "0.2.14",
+    "version": "0.2.16",
     "version_issue": ""
   },
   "library-ferret.pw.toml": {
@@ -6108,16 +6078,6 @@
     "mod_id": "tacz_refit",
     "version": "0.06.2",
     "version_issue": ""
-  },
-  "tacz-runtime-compat.pw.toml": {
-    "display_name": "TaCZ Runtime Compat",
-    "display_version": "1.0.0 (\u26a0 filename: 1.0.1)",
-    "download_hash": "a66eeba6fd2650a2c2189c7db21679a9c45bb3d6",
-    "filename": "taczruntimecompat-1.0.1.jar",
-    "fn_version": "1.0.1",
-    "mod_id": "taczruntimecompat",
-    "version": "1.0.0",
-    "version_issue": "mismatch"
   },
   "tacz-tactical-breaching.pw.toml": {
     "display_name": "TaCZ Tactical Breaching",
