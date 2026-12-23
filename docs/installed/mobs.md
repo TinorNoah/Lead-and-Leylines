@@ -41,7 +41,7 @@ Each mod is listed once. Decision notes stay in [`docs/mods/`](../mods/manifest.
 
 | Mod | File | Side | Tags | What it adds |
 |---|---|---|---|---|
-| Modular Golems | `modulargolems-3.2.3.jar` | both | `core`, `mob`, `world-data` | Customizable crafted golems with modular parts and upgrades. |
+| Modular Golems | `modulargolems-3.2.4.jar` | both | `core`, `mob`, `world-data` | Customizable crafted golems with modular parts and upgrades. |
 | Golem Magicka | `golemmagicka-1.1.2.jar` | both | `addon`, `magic`, `irons-spells` | Lets Modular Golems cast Iron's Spells. |
 | L2 Library | `l2library-3.0.11.jar` | both | `library`, `mob` | Library Modular Golems and Golem Magicka need. |
 

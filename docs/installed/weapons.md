@@ -24,7 +24,7 @@ Each mod is listed once. Decision notes stay in [`docs/mods/`](../mods/manifest.
 | Gunsmith Lib | `gunsmithlib-neoforge-1.21.1-tacz1.2.0_hotfix-7.3.0.jar` | both | `library`, `guns`, `tacz` | Library Ragnarok and other TaCZ addons use. |
 | TaCZ addon | `taczaddon-1.2.0-hotfix2-neoforge-1.21.1.jar` | both | `addon`, `guns`, `tacz` | Extra TaCZ parts and behavior. |
 | TaCZ Pack Upgrader | `tacz-pack-upgrader-2.1.3.jar` | both | `addon`, `guns`, `tacz` | Updates older gun-pack data. |
-| [TaCZ] Refit \| Recipe and Stats Editor | `tacz_refit-1.21.1-v0.06.2.jar` | both | `addon`, `guns`, `tacz` | Recipe and stat editor. |
+| [TaCZ] Refit \| Recipe and Stats Editor | `tacz_refit-1.21.1-v0.06.3.jar` | both | `addon`, `guns`, `tacz` | Recipe and stat editor. |
 | [TaCZ]  Curios For Ammo Box | `curios_for_ammo_box-1.21.1-1.2.3.jar` | both | `addon`, `guns`, `tacz` | Ammo box on a Curios slot. |
 | [TaCZ] Applied Ammo Box | `applied_ammo_box-1.21.1-1.2.5.jar` | both | `compat`, `guns`, `ae2`, `tacz` | Applied Energistics ammo box. |
 | Applied TaCZ | `AppliedTaCZ-1.21.1-19.1.0.jar` | both | `compat`, `guns`, `ae2`, `tacz` | Crafts and stores TaCZ guns in Applied Energistics. |
@@ -37,7 +37,7 @@ Each mod is listed once. Decision notes stay in [`docs/mods/`](../mods/manifest.
 | Tijōn's Epic Arsenal [TACZ + EF] | `epicarsenal-1.0.5-mc1.21.1-neoforge.jar` | both | `compat`, `guns`, `epic-fight`, `tacz` | Epic Fight combat movesets, aiming, and animations for TaCZ firearms. |
 | ArcaneMag - TaCZ × Iron's Spells Addon | `arcane_mag-1.21.1-1.1.1.jar` | both | `compat`, `guns`, `magic`, `irons-spells`, `tacz` | Triggers Iron's Spells casts and mana magazines from TaCZ guns. |
 | TACZ Bullet Proof Enchant | `bulletarmorenchant-2.1-1.21.1.jar` | both | `addon`, `guns`, `tacz` | Bullet Proof armor enchantment that reduces TaCZ firearm damage. |
-| Apotheosis Modern Ragnarok: Zero | `apotheosis_modern_ragnarok-neoforge-1.21.1-tacz1.2.0-8.0.1.jar` | both | `compat`, `guns`, `apotheosis`, `tacz` | Apotheosis affixes on TaCZ guns. |
+| Apotheosis Modern Ragnarok: Zero | `apotheosis_modern_ragnarok-neoforge-1.21.1-tacz1.2.0_hotfix-8.1.1.jar` | both | `compat`, `guns`, `apotheosis`, `tacz` | Apotheosis affixes on TaCZ guns. |
 | TACZ Armed Pillagers | `pillagerguns-neoforge-1.21.1-1.1.0.jar` | both | `addon`, `guns`, `mob`, `tacz` | Pillagers spawn with guns. |
 | TACZ Armed Piglins | `armedpiglins-neoforge-1.21.1-1.0.0.jar` | both | `addon`, `guns`, `mob`, `tacz` | Piglins spawn with guns. |
 | TACZ Armed Skeletons | `armedskeletons-neoforge-1.21.1-1.0.0.jar` | both | `addon`, `guns`, `mob`, `tacz` | Skeletons spawn with guns. |

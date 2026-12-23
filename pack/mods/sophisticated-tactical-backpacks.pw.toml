@@ -1,13 +1,13 @@
 name = "Sophisticated Tactical Backpacks (And Ammo Reload Upgrade)"
-filename = "militarybackpack-2.2.4.jar"
+filename = "militarybackpack-2.2.5.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "d5b7a80adcee9e261d01429e6fa4807ba4f57bbb"
+hash = "0e241f5d5ebe5b173b0c0ac1b74aeb0778c6c158"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 10340248
+file-id = 10521584
 project-id = 1665194

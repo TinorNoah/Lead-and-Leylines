@@ -10,7 +10,7 @@ Each mod is listed once. Decision notes stay in [`docs/mods/`](../mods/manifest.
 |---|---|---|---|---|
 | Sodium | `sodium-neoforge-0.8.15-mc1.21.1.jar` | client | `core`, `rendering`, `optimizer` | Renderer. |
 | Iris Shaders | `iris-neoforge-1.8.14-beta.1+mc1.21.1.jar` | client | `core`, `rendering`, `optimizer` | Shader loader for Sodium. |
-| Euphoria Patches | `EuphoriaPatcher-1.11.7-r5.10.1-neoforge.jar` | client | `core`, `rendering` | Shader patch set for Iris. |
+| Euphoria Patches | `EuphoriaPatcher-1.11.8-r5.10.1-neoforge.jar` | client | `core`, `rendering` | Shader patch set for Iris. |
 | Sodium Extra | `sodium-extra-neoforge-0.9.7-mc1.21.1.jar` | client | `core`, `rendering`, `optimizer` | Extra Sodium options. |
 | Colorwheel | `colorwheel-neoforge-1.3.3-mc1.21.1.jar` | client | `compat`, `rendering`, `optimizer`, `create` | Create rendering path for Iris. |
 | Colorwheel Patcher | `colorwheel_patcher-neoforge-1.0.5+mc1.21.1.jar` | client | `addon`, `rendering`, `optimizer` | Patcher Colorwheel needs. |

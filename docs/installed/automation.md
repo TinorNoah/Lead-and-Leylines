@@ -51,8 +51,8 @@ Each mod is listed once. Decision notes stay in [`docs/mods/`](../mods/manifest.
 
 | Mod | File | Side | Tags | What it adds |
 |---|---|---|---|---|
-| Singulo | `Singulo-0.30.0-1.21.1N.jar` | both | `core`, `tech`, `boss`, `world-data` | Thermocouples up to rotating black holes, androids, 7 ruin structures, and 6 ruin bosses. |
-| Applied Singulo | `Applied-Singulo-0.2.7-1.21.1N.jar` | both | `compat`, `tech`, `ae2` | Connects Singulo android automation to AE2 autocrafting. |
+| Singulo | `Singulo-0.30.1-1.21.1N.jar` | both | `core`, `tech`, `boss`, `world-data` | Thermocouples up to rotating black holes, androids, 7 ruin structures, and 6 ruin bosses. |
+| Applied Singulo | `Applied-Singulo-0.2.8-1.21.1N.jar` | both | `compat`, `tech`, `ae2` | Connects Singulo android automation to AE2 autocrafting. |
 | Singulo Arsenal | `Singulo-Arsenal-0.4.2-1.21.1N.jar` | both | `addon`, `tech`, `melee`, `world-data` | Superconductor and black-hole weapons, armor, and upgrades for Singulo. |
 
 ## CelesTech

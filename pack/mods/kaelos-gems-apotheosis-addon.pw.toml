@@ -1,13 +1,13 @@
 name = "Kaelo's Gems — Apotheosis Addon"
-filename = "kaelos_gems-1.21.1-2.0.2.jar"
+filename = "kaelos_gems-1.21.1-2.0.3.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "b05f98ebf8cfcc7102ba2a53fc6c9fd9c2d96b5a"
+hash = "3af2df82e3f1c9a3542727447f7bc63b25b4c7b3"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 10184253
+file-id = 10498099
 project-id = 1681826

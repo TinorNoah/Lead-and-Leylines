@@ -32,7 +32,7 @@ Each mod is listed once. Decision notes stay in [`docs/mods/`](../mods/manifest.
 | Mod | File | Side | Tags | What it adds |
 |---|---|---|---|---|
 | Patchouli | `Patchouli-1.21.1-93-NEOFORGE.jar` | both | `core`, `info` | In-game guide books. |
-| WorldLedger | `worldledger-neoforge-1.9.1-mc1.21.1.jar` | both | `core`, `info` | Personal survival journal logging discoveries, chest contents, and deaths. |
+| WorldLedger | `worldledger-neoforge-1.10.0-mc1.21.1.jar` | both | `core`, `info` | Personal survival journal logging discoveries, chest contents, and deaths. |
 
 ## Tooltips and toasts
 
@@ -42,9 +42,9 @@ Each mod is listed once. Decision notes stay in [`docs/mods/`](../mods/manifest.
 | Better Advanced Tooltips | `better-advanced-tooltips-2101.1.0-build.5.jar` | client | `core`, `info` | Advanced tooltip details. Required by current KubeJS. |
 | TagTooltips | `tagtooltips-neoforge-1.21.1-1.2.0.jar` | client | `core`, `info` | Hold a key to list item tags inside that frame. |
 | Item Borders [Neo/Forge] | `ItemBorders-1.21-neoforge-1.2.5.jar` | client | `core`, `info` | Rarity borders on item slots. |
-| Durability Tooltip | `durabilitytooltip-1.2.0-neoforge-mc1.21.jar` | client | `core`, `info` | Durability numbers. |
+| Durability Tooltip | `durabilitytooltip-1.3.0-neoforge-mc1.21.jar` | client | `core`, `info` | Durability numbers. |
 | Enchantment Descriptions | `enchdesc-neoforge-1.21.1-21.1.11.jar` | client | `core`, `info` | What each enchantment does, on the item tooltip. |
-| Beautiful Enchanted Books [MOD EDITION] \| 6.0 UPDATE! | `BEB-NeoForge-1.21-6.0.0.jar` | client | `core`, `info` | Enchanted books use theme textures. |
+| Beautiful Enchanted Books [MOD EDITION] \| 7.0 UPDATE! | `BEB-NeoForge-1.21-7.0.0.jar` | client | `core`, `info` | Enchanted books use theme textures. |
 | Enchant Icons | `enchant icons 1.21 v1.3.zip` | client | `resource-pack`, `info` | Resource pack. Icons next to enchantment names. |
 | Loot Journal: Pickup Notifier 🧩 NeoForge | `loot_journal-7.1.0-1.21.1-neoforge.jar` | both | `core`, `info` | Animated pickup notifier for looted items. |
 | Equipment Compare [Neo/Forge] | `EquipmentCompare-1.21.1-neoforge-1.3.13.jar` | client | `core`, `info` | Shift-compare armor and tools. |

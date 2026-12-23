@@ -26,7 +26,7 @@ Each mod is listed once. Decision notes stay in [`docs/mods/`](../mods/manifest.
 | Visual Workbench | `VisualWorkbench-v21.1.2-1.21.1-NeoForge.jar` | both | `core`, `gameplay` | Items stay on the crafting table. |
 | Let Me Sleep | `LetMeSleep-v21.1.0-mc1.21.1-NeoForge.jar` | both | `core`, `gameplay` | Customizable sleeping, waking, and bed rules. |
 | Open Together | `OpenTogether-v21.1.2-mc1.21.1-NeoForge.jar` | both | `core`, `gameplay` | Opens matching double doors, trapdoors, and fence gates together. |
-| Village Standing | `village_standing-neoforge-1.10.1-mc1.21.1.jar` | both | `core`, `gameplay` | Village reputation affecting trade prices and iron golem behavior. |
+| Village Standing | `village_standing-neoforge-1.11.1-mc1.21.1.jar` | both | `core`, `gameplay` | Village reputation affecting trade prices and iron golem behavior. |
 | All of V | `allofv-1.0.0.jar` | both | `core`, `gameplay`, `world-data` | Kitchen-sink mod adding a wide variety of content. |
 
 ## NPCs and hub
@@ -34,8 +34,8 @@ Each mod is listed once. Decision notes stay in [`docs/mods/`](../mods/manifest.
 | Mod | File | Side | Tags | What it adds |
 |---|---|---|---|---|
 | Easy NPC | `easy_npc_bundle-neoforge-1.21.1-7.23.0.jar` | both | `core`, `gameplay` | Custom interactive NPCs with dialogues, skins, and shops. |
-| Easy NPC: Core | `easy_npc-neoforge-1.21.1-7.23.0.jar` | both | `library`, `gameplay` | Core runtime library Easy NPC needs. |
-| Easy NPC: Config UI | `easy_npc_config_ui-neoforge-1.21.1-7.23.0.jar` | both | `addon`, `gameplay` | Configuration interface for Easy NPC. |
+| Easy NPC: Core | `easy_npc-neoforge-1.21.1-7.24.0.jar` | both | `library`, `gameplay` | Core runtime library Easy NPC needs. |
+| Easy NPC: Config UI | `easy_npc_config_ui-neoforge-1.21.1-7.24.0.jar` | both | `addon`, `gameplay` | Configuration interface for Easy NPC. |
 
 ## Pack utilities
 

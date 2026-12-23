@@ -15,6 +15,7 @@ Minecraft 1.20.1 Forge history lives on branch `forge-1.20.1` (tag `archive/forg
 
 ### Changed
 
+- Updated 26 mods, including **ModernFix** (`5.29.0`), **Singulo** (`0.30.1`) with **Applied Singulo** (`0.2.8`), **SKY ACES** (`1.69.0`), **FTB Ultimine** (`2101.1.17`), **Moonlight Lib** (`3.9.7`), **Collective** (`9.7`), **Easy NPC** Core and Config UI (`7.24.0`), **Create Deco** (`2.2.0`), **Create: Sky Village** (`0.0.41`), **Beautiful Enchanted Books** (`7.0.0`), **Chestwright** (`0.7.0`), and **Apotheosis Modern Ragnarok: Zero** (`8.1.1` hotfix).
 - Moved **Born in Chaos Jade compat** (`infected_ore_info`) to `client`-only so dedicated servers no longer load it.
 - Updated **Lead and Leylines Patches** to `0.2.16`, absorbing **Applied Construction Sticks** (AE2 wireless-linked construction sticks, now checking the held stick before raycasting, clearing stale highlight state on disconnect, and scoping Shift tooltips strictly to construction sticks) and **Fluidium** (distant fluid-tick throttling with FTB Chunks claim checks using event-based player tracking).
 

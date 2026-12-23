@@ -47,7 +47,7 @@ Each mod is listed once. Decision notes stay in [`docs/mods/`](../mods/manifest.
 | Epic Structures: Witch Huts | `Epic Witch Huts v1.3.1.jar` | both | `core`, `structure`, `worldgen`, `world-data` | Rebuilt witch huts. |
 | Epic Structures: Jungle Temples | `Epic Jungle Temples v1.0.2.jar` | both | `core`, `structure`, `worldgen`, `world-data` | Rebuilt jungle temples. |
 | Epic Structures: Igloo | `epic-structures-igloo-1.0.5 1.21+ 26+.jar` | both | `core`, `structure`, `worldgen`, `world-data` | Cozy igloos of varying sizes. |
-| Create: Sky Village | `create_sky_village-0.0.38 NeoForge 1.21.1.jar` | both | `addon`, `structure`, `worldgen`, `create`, `world-data` | Villages made of Create blocks. |
+| Create: Sky Village | `create_sky_village-0.0.41-neoforge-1.21.1.jar` | both | `addon`, `structure`, `worldgen`, `create`, `world-data` | Villages made of Create blocks. |
 | Create: Dynamic Village | `dynamicvillage-0.9-1.21.1.jar` | both | `addon`, `structure`, `worldgen`, `create`, `world-data` | Create-themed village buildings and villager professions. |
 | MMR - Moog's Mineshafts Reimagined | `MoogsMineshaftsReimagined-universal-1.21-1.2.1.jar` | both | `core`, `structure`, `worldgen`, `world-data` | Rebuilt mineshafts. |
 | Moog's Structure Lib (moogs_structures) | `MoogsStructureLib-neoforge-1.21.1-4.1.1.jar` | both | `library`, `structure`, `worldgen` | Library Moog's structures need. |

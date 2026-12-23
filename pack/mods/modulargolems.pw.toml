@@ -1,13 +1,13 @@
 name = "Modular Golems"
-filename = "modulargolems-3.2.3.jar"
+filename = "modulargolems-3.2.4.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "da44c106d6f891ab638c435abc1f0217f653a63f"
+hash = "dc04622aeca31a5d861be5a7709948a1f4a91506"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 10496154
+file-id = 10504487
 project-id = 690937

@@ -36,7 +36,7 @@ Each mod is listed once. Decision notes stay in [`docs/mods/`](../mods/manifest.
 | Fragmentum 🧩 NeoForge | `fragmentum-5.6.0-1.21.1-neoforge.jar` | both | `library` | Obscuria library Aquamirae and Loot Journal share. |
 | Cobweb | `cobweb-neoforge-1.21-1.4.0.jar` | both | `library` | Crystal Nest API shared by Harvest with Ease, Soul Fire'd, and Prometheus. |
 | Caelus API | `caelus-neoforge-7.0.1+1.21.1.jar` | both | `library` | Elytra flight API shared by Elytra Slot and Hazen 'N Stuff. |
-| Moonlight Lib | `moonlight-1.21.1-3.9.6-neoforge.jar` | both | `library` | Moonlight library Supplementaries, Amendments, and Target Dummy share. |
+| Moonlight Lib | `moonlight-1.21.1-3.9.7-neoforge.jar` | both | `library` | Moonlight library Supplementaries, Amendments, and Target Dummy share. |
 
 ## KubeJS
 

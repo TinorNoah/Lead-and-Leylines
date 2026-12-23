@@ -1,13 +1,13 @@
 name = "Easy NPC: Core"
-filename = "easy_npc-neoforge-1.21.1-7.23.0.jar"
+filename = "easy_npc-neoforge-1.21.1-7.24.0.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "0dc43fcb8a3b7cd7085f53e3419258ac3f6563d2"
+hash = "1b3b1f3eb034f4b909266b755c2f679ecd5bb375"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 10435608
+file-id = 10507408
 project-id = 1308987
