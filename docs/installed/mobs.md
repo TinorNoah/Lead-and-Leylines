@@ -20,7 +20,7 @@ Each mod is listed once. Decision notes stay in [`docs/mods/`](../mods/manifest.
 | Illager Invasion | `IllagerInvasion-v21.1.6-1.21.1-NeoForge.jar` | both | `core`, `mob`, `boss`, `world-data` | 12 illager types, the Invoker boss, and 5 illager structures. |
 | Born in Chaos | `born_in_chaos_[Neoforge]_1.21.1_1.7.6.jar` | both | `core`, `mob`, `boss`, `world-data` | 50+ chaos mobs, Lord Pumpkinhead boss, structures, and infected ore. |
 | Born In Configuration | `borninconfig-NEO.jar` | both | `addon`, `mob` | Config screen for Born in Chaos. |
-| Born in Chaos Jade compat | `infected_ore_info-1.1.0.jar` | both | `compat`, `mob`, `jade` | Jade shows infected diamond ore as diamond ore. |
+| Born in Chaos Jade compat | `infected_ore_info-1.1.0.jar` | client | `compat`, `mob`, `jade` | Jade shows infected diamond ore as diamond ore. |
 | Mutant Monsters | `MutantMonsters-v21.1.1-1.21.1-NeoForge.jar` | both | `core`, `mob` | Mutant versions of vanilla mobs, some boss-sized. |
 
 ## Companions and wildlife

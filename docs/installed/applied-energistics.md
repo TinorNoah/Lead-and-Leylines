@@ -35,7 +35,6 @@ Each mod is listed once. Decision notes stay in [`docs/mods/`](../mods/manifest.
 | ME Requester | `merequester-neoforge-1.21.1-1.5.1.jar` | both | `addon`, `tech`, `storage`, `ae2`, `world-data` | Keeps items and fluids stocked in the ME system. |
 | Soulplied Energistics | `soulplied_energistics-1.0.3.jar` | both | `compat`, `tech`, `storage`, `ae2` | Moves Industrial Foregoing souls through an ME network. |
 | Applied Soul | `appliedsoul-1.21.1-2.2.0.jar` | both | `compat`, `tech`, `storage`, `ae2` | ME disks for Industrial Foregoing souls. |
-| Applied Construction Sticks | `appliedsticks-1.21.1-1.2.1.jar` | both | `compat`, `building`, `ae2` | Construction sticks that pull items from Applied Energistics. |
 | Growth Accelerator Tiers | `growthacceleratortiers-2.0.1+1.21.1.jar` | both | `addon`, `tech`, `storage`, `ae2` | Extra AE2 growth accelerator tiers. |
 | BloodMagic AE2 Addition(and NeoVitae) | `bmaddon1.21.1-beta2.jar` | both | `compat`, `tech`, `magic`, `ae2` | Blood-powered Neo Vitae automation for ME networks. |
 | Applied Create | `appliedcreate-1.21.1-1.1.8.jar` | both | `compat`, `tech`, `create`, `ae2` | Stores Create rotational stress and automates Mechanical Crafters via AE2. |

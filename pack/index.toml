@@ -4811,11 +4811,6 @@ hash = "3f910a2722d6884203aba5eee8f5c129ea3c2e0b78bc683b2d7b5604fec755f5"
 metafile = true
 
 [[files]]
-file = "mods/applied-construction-sticks.pw.toml"
-hash = "4491f84408617cadf0e125b2d3caf805c81d07232922e8b14f59c44534259dcc"
-metafile = true
-
-[[files]]
 file = "mods/applied-create.pw.toml"
 hash = "7d52126e351195c5f6db9d913cca6597c703d478412cf6015f933926949bd68f"
 metafile = true
@@ -5167,7 +5162,7 @@ metafile = true
 
 [[files]]
 file = "mods/born-in-chaos-jade-compat.pw.toml"
-hash = "ec71e2be38836779c10f9516ac2e19c90d483eb59fe022678bdaa14445694521"
+hash = "da6d90e9cbcd1da97a0fcebce9772b6138497bd8050e4ee0e910c3bf5809215a"
 metafile = true
 
 [[files]]
@@ -5721,11 +5716,6 @@ hash = "26add9eceda3443f51fb36e6d9c0261d3b5a1bdc3b60854f8481be0e3819cdcf"
 metafile = true
 
 [[files]]
-file = "mods/duplicationless.pw.toml"
-hash = "981fb9251bce1e694272d49e0fc0f6b4632bd7ddc2f9f5396b61a365f2ab73bd"
-metafile = true
-
-[[files]]
 file = "mods/durability-tooltip.pw.toml"
 hash = "8159b8505b549dbdc764b86cfe1381e4777459b2469f57346165a7cad8cbcf05"
 metafile = true
@@ -6038,11 +6028,6 @@ metafile = true
 [[files]]
 file = "mods/flickerfix.pw.toml"
 hash = "53407b14cb4227c53f9b26e8ce6e164058e349a76f444fce20130fd0d7407f65"
-metafile = true
-
-[[files]]
-file = "mods/fluidium.pw.toml"
-hash = "31aca1d1f511bc95837e2bc6718cc3da836f43ce1487d0f4a8f66c2a39932d62"
 metafile = true
 
 [[files]]
@@ -6537,7 +6522,7 @@ metafile = true
 
 [[files]]
 file = "mods/leylines-patches.pw.toml"
-hash = "9b092fd401568b2052d6bda36b3dffbf8ba43a40447172422a1a98772046bcd2"
+hash = "6a13b4bd7d392498092b2779783e242bcd651b9c3332bf64e3f5b223a6595553"
 metafile = true
 
 [[files]]
@@ -7618,11 +7603,6 @@ metafile = true
 [[files]]
 file = "mods/tacz-refit.pw.toml"
 hash = "c67e315adaa1b9fb71ee661c9c683304da7a32b1a86304d9393a643559a05d36"
-metafile = true
-
-[[files]]
-file = "mods/tacz-runtime-compat.pw.toml"
-hash = "a3c842f4a57518a87628e3f41514a012867bbf2587685efc8938072107c23272"
 metafile = true
 
 [[files]]

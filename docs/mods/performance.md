@@ -62,8 +62,8 @@ Target is whatever Minecraft + NeoForge are in [`pack/pack.toml`](../../pack/pac
 | TxniLib | — | — | **Removed 2026-10-25** with Cerulean. It was the pack's only source of Forgified Fabric API. |
 | GeckolibBetterFPS | `gbf-1.21.1-1.0.2.jar` | client | Faster GeckoLib entity rendering. Alpha 1.0.2. Sodium and ImmediatelyFast already in. |
 | FastBoot | — | — | **Removed 2026-11-14.** `neoforge.mods.toml` used invalid `mixinConfigs = [...]` syntax so 0 mixins loaded, and all 3 mixins in the jar only called `LOGGER.info` (`NoOpDataFixer` was unreferenced dead code). ModernFix `DFUBlaster` already handles DFU. |
-| Fluidium | `fluidium-1.21.1-1.4.0.jar` | both | Distant fluid tick delay. Not a distant-entity freezer. Duplicationless required. |
-| Duplicationless | `duplicationless-1.21.1-1.2.1.jar` | both | Fluidium hard dep. Same author. Do not treat as DoesPotatoTick. |
+| Fluidium | — | — | **Absorbed into `leylines_patches` `0.2.15`+ (2026-12-22).** Distant fluid tick delay (`HORIZONTAL_CHUNK_RADIUS = 2`, `VERTICAL_BLOCK_RANGE = 16`, `DELAY_CHANCE = 0.50F`) with event-based player anchor tracking and FTB Chunks claim check. |
+| Duplicationless | — | — | **Removed 2026-12-22** with Fluidium absorption (sole dependent; eliminated 11 global mixins). |
 | MemGuard | — | — | **Removed 2026-11-14.** Single 50-line `ServerTickEvent` logger with zero memory fixes; superseded by AllTheLeaks's post-GC memory monitor. |
 | Invasive Optimizations | `invasiveopts-1.0.27.jar` | both | Verified active mixins fixing hot-path bugs in AE2, Botany Pots, Create, Oritech, and Placebo. |
 | Leaky | `leaky-1.21-3.8.jar` | both | Item cluster alerts, `/leaky` OP diagnostics, and item-physics throttling; `pack/config/leaky.json` sets auto-delete thresholds to `1000000` so player/Create drops are never deleted. |

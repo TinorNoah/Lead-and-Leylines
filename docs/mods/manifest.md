@@ -61,7 +61,6 @@ Generated from `pack/mods/*.pw.toml`, [`docs/installed/catalog.toml`](../install
 | `apothic-spawners.pw.toml` | `apothic_spawners` | Apothic Spawners | `1.4.0` | `ApothicSpawners-1.21.1-1.4.0.jar` | CurseForge 986583 / 8469405 | `both` | magic | Movable and editable spawners. |
 | `apothic-tooltip-cleanup.pw.toml` | `apothic_tooltip_cleanup` | Apothic Tooltip Cleanup | `1.3.0` | `apothic_tooltip_cleanup-1.3.0.jar` | CurseForge 1536956 / 8270836 | `client` | magic | Shorter affix lines. Client only. Tooltip Overhaul still draws the frame. |
 | `appleskin.pw.toml` | `appleskin` | AppleSkin | `3.0.9+mc1.21` | `appleskin-neoforge-mc1.21-3.0.9.jar` | CurseForge 248787 / 7854442 | `both` | food | Hunger and saturation on the food tooltip. |
-| `applied-construction-sticks.pw.toml` | `appliedsticks` | Applied Construction Sticks | `1.2.1` | `appliedsticks-1.21.1-1.2.1.jar` | CurseForge 1452253 / 8587998 | `both` | applied-energistics | Construction sticks that pull items from Applied Energistics. |
 | `applied-create.pw.toml` | `appliedcreate` | Applied Create | `1.1.8` | `appliedcreate-1.21.1-1.1.8.jar` | CurseForge 1474758 / 9306615 | `both` | applied-energistics | Stores Create rotational stress and automates Mechanical Crafters via AE2. |
 | `applied-energistics-2-wireless-terminals.pw.toml` | `ae2wtlib` | AE2WTLib | `19.6.1` | `ae2wtlib-19.6.1.jar` | CurseForge 459929 / 10264445 | `both` | applied-energistics | Wireless terminals. |
 | `applied-energistics-2.pw.toml` | `ae2` | Applied Energistics 2 | `19.2.20` | `appliedenergistics2-19.2.20.jar` | CurseForge 223794 / 9676922 | `both` | applied-energistics | ME networks and autocrafting. |
@@ -132,7 +131,7 @@ Generated from `pack/mods/*.pw.toml`, [`docs/installed/catalog.toml`](../install
 | `bomd-nouveau.pw.toml` | `bomd_nouveau` | BOMD & Nouveau | `0.1.4` | `bomd-nouveau-0.1.4-mc1.21.1-neoforge.jar` | CurseForge 1739402 / 10212461 | `both` | magic | Bosses of Mass Destruction boss powers as Ars Nouveau glyphs. |
 | `bookshelf.pw.toml` | `bookshelf` | Bookshelf | `21.1.81` | `bookshelf-neoforge-1.21.1-21.1.81.jar` | CurseForge 228525 / 7606240 | `both` | libraries | Library Botany Pots, Botany Trees, AttributeFix, and Enchantment Descriptions use. |
 | `borderless.pw.toml` | `borderlesswindow` | Borderless Window | `1.21.1-1.7.5_1` | `borderless-neoforge-1.21.1-1.7.5_1-all.jar` | CurseForge 378979 / 7604034 | `client` | client | Borderless fullscreen window. |
-| `born-in-chaos-jade-compat.pw.toml` | `infected_ore_info` | Infected Ore Info | `1.1.0` | `infected_ore_info-1.1.0.jar` | CurseForge 1510842 / 8700301 | `both` | mobs | Jade shows infected diamond ore as diamond ore. |
+| `born-in-chaos-jade-compat.pw.toml` | `infected_ore_info` | Infected Ore Info | `1.1.0` | `infected_ore_info-1.1.0.jar` | CurseForge 1510842 / 8700301 | `client` | mobs | Jade shows infected diamond ore as diamond ore. |
 | `born-in-chaos.pw.toml` | `born_in_chaos_v1` | Born in Chaos | `1.7.6` | `born_in_chaos_[Neoforge]_1.21.1_1.7.6.jar` | CurseForge 686437 / 8268280 | `both` | mobs | 50+ chaos mobs, Lord Pumpkinhead boss, structures, and infected ore. |
 | `born-in-configuration.pw.toml` | `borninconfiguration` | Born In Configuration | `4.0` | `borninconfig-NEO.jar` | CurseForge 1019091 / 9088938 | `both` | mobs | Config screen for Born in Chaos. |
 | `bosses-of-mass-destruction-forge.pw.toml` | `bosses_of_mass_destruction` | Bosses of Mass Destruction | `1.3.3` | `BOMD-NeoForge-1.21-1.3.3.jar` | CurseForge 941573 / 8448640 | `both` | bosses | Lich, obsidilith, and the other BOMD bosses. |
@@ -243,7 +242,6 @@ Generated from `pack/mods/*.pw.toml`, [`docs/installed/catalog.toml`](../install
 | `dimstorage.pw.toml` | `dimstorage` | DimStorage | `9.1.1` | `DimStorage-1.21.1-9.1.1.jar` | CurseForge 353882 / 7333077 | `both` | storage | Dimensional chests and tanks. |
 | `dont-punch-my-tacz.pw.toml` | `dontpunchmytacz` | Don't Punch My TACZ | `0.5.2` | `dont-punch-my-tacz-v0.5.2-1.21.1-neo.jar` | CurseForge 1691793 / 8932034 | `client` | weapons | Hides Punchy fists while a gun is held. |
 | `dungeon-now-loading-1-21-1-port.pw.toml` | `dungeonnowloading` | Dungeon Now Loading | `2.11.6` | `dungeonnowloading-neoforge-1.21.1-2.11.6.jar` | CurseForge 1585912 / 9208365 | `both` | structures | Labyrinth and Temple of Duality dungeons with 3 bosses (Chaos Spawner, Fairkeeper Boros & Ouros). |
-| `duplicationless.pw.toml` | `duplicationless` | Duplicationless | `1.21.1-1.2.1` | `duplicationless-1.21.1-1.2.1.jar` | CurseForge 1380105 / 8646414 | `both` | performance | Library Fluidium needs. Also blocks a few dupe paths. |
 | `durability-tooltip.pw.toml` | `durabilitytooltip` | Durability Tooltip | `1.2.0` | `durabilitytooltip-1.2.0-neoforge-mc1.21.jar` | CurseForge 511040 / 8830219 | `client` | info | Durability numbers. |
 | `dynamic-fps.pw.toml` | `dynamic_fps` | Dynamic FPS | `3.11.4` | `dynamic-fps-3.11.4+minecraft-1.21.0-neoforge.jar` | CurseForge 335493 / 7546938 | `client` | client | Lowers FPS when the window is unfocused. |
 | `dynamic-village.pw.toml` | `dynamicvillage` | Create: Dynamic Village | `0.9` | `dynamicvillage-0.9-1.21.1.jar` | CurseForge 919759 / 8749909 | `both` | structures | Create-themed village buildings and villager professions. |
@@ -307,7 +305,6 @@ Generated from `pack/mods/*.pw.toml`, [`docs/installed/catalog.toml`](../install
 | `fix-gpu-memory-leak.pw.toml` | `gpumemleakfix` | Gpu memory leak fix | `1.8` | `gpumemleakfix-1.21-1.8.jar` | CurseForge 882495 / 5513549 | `client` | stability | Fixes a client GPU memory leak. |
 | `flerovium.pw.toml` | `flerovium` | Flerovium | `1.2.1` | `flerovium-neoforge-1.21.1-1.2.1-all.jar` | CurseForge 1142875 / 9810057 | `client` | rendering | Cheaper block-entity rendering. |
 | `flickerfix.pw.toml` | `flickerfix` | FlickerFix | `6.1.0` | `flickerfix-1.21.1-6.1.0.jar` | CurseForge 431430 / 7413025 | `client` | client | Stops night vision flicker. |
-| `fluidium.pw.toml` | `fluidium` | Fluidium | `1.21.1-1.4.0` | `fluidium-1.21.1-1.4.0.jar` | CurseForge 1306029 / 7481400 | `both` | performance | Delays fluid ticks far from players. Claimed chunks stay full speed. |
 | `flux-networks.pw.toml` | `fluxnetworks` | Flux Networks | `8.0.0` | `FluxNetworks-1.21.1-8.0.0.jar` | CurseForge 248020 / 6089446 | `both` | automation | Wireless energy networks. |
 | `forbidden-arcanus.pw.toml` | `forbidden_arcanus` | Forbidden Arcanus | `2.6.2` | `forbidden_arcanus-1.21.1-2.6.2.jar` | CurseForge 309858 / 9308904 | `both` | magic | Magic blocks, tools, and mobs. |
 | `forever-production-monitor.pw.toml` | `forever_production_monitor` | Forever Production Monitor | `5.0.1` | `ForeverProductionMonitor-1.21.1-NeoForge-5.0.1.jar` | CurseForge 1712463 / 9117280 | `both` | applied-energistics | AE2 network diagnostics HUD, storage monitor, and 3D network map. |
@@ -406,7 +403,7 @@ Generated from `pack/mods/*.pw.toml`, [`docs/installed/catalog.toml`](../install
 | `lendercataclysm.pw.toml` | `cataclysm` | L_Ender's Cataclysm 1.21.1 | `3.33` | `L_Ender's Cataclysm 1.21.1-3.33.jar` | CurseForge 551586 / 8931182 | `both` | bosses | Massive boss dungeons, ancient bosses, and high-tier weapons. |
 | `let-me-despawn.pw.toml` | `letmedespawn` | LetMeDespawn | `1.26.11.1` | `letmedespawn-neoforge-1.21.1-1.26.11.1.jar` | CurseForge 663477 / 9415983 | `both` | performance | Lets persistent mobs despawn. |
 | `let-me-sleep.pw.toml` | `letmesleep` | Let Me Sleep | `21.1.0` | `LetMeSleep-v21.1.0-mc1.21.1-NeoForge.jar` | CurseForge 322764 / 8351869 | `both` | gameplay | Customizable sleeping, waking, and bed rules. |
-| `leylines-patches.pw.toml` | `leylines_patches` | Lead and Leylines Patches | `0.2.14` | `leylines-patches-0.2.14.jar` | Direct URL | `both` | stability | Pack-owned fixes for confirmed mod conflicts. |
+| `leylines-patches.pw.toml` | `leylines_patches` | Lead and Leylines Patches | `0.2.16` | `leylines-patches-0.2.16.jar` | Direct URL | `both` | stability | Pack-owned fixes for confirmed mod conflicts. |
 | `library-ferret.pw.toml` | `libraryferret` | Library ferret | `4.0.0` | `libraryferret-neoforge-1.21.1-4.0.0.jar` | Modrinth DOB2l4oJ / AKcIMUil | `both` | structures | Library Awesome Dungeon needs. |
 | `lionfish-api.pw.toml` | `lionfishapi` | lionfishapi | `3.1` | `lionfishapi-3.1.jar` | CurseForge 1001614 / 8345326 | `both` | bosses | Animation library L_Ender's Cataclysm needs. |
 | `lithium.pw.toml` | `lithium` | Lithium | `0.15.4+mc1.21.1` | `lithium-neoforge-0.15.4+mc1.21.1.jar` | CurseForge 360438 / 8330365 | `both` | performance | Gameplay and tick optimizer. |
@@ -623,7 +620,6 @@ Generated from `pack/mods/*.pw.toml`, [`docs/installed/catalog.toml`](../install
 | `tacz-jade-compatibility-timeless-and-classics-zero.pw.toml` | `tacz_jade` | TaCZ Jade | `unknown (⚠ filename: 1.0.0)` | `tacz-jade-1.21.1-neoforge-1.0.0.jar` | CurseForge 1662986 / 8703158 | `client` | weapons | Jade labels for guns. |
 | `tacz-pack-upgrader.pw.toml` | `taczpackupgrader` | TaCZ Pack Upgrader | `2.1.3` | `tacz-pack-upgrader-2.1.3.jar` | CurseForge 1353465 / 8387504 | `both` | weapons | Updates older gun-pack data. |
 | `tacz-refit.pw.toml` | `tacz_refit` | TACZ Refit | `0.06.2` | `tacz_refit-1.21.1-v0.06.2.jar` | Modrinth rtlk7K8U / 8K347unv | `both` | weapons | Recipe and stat editor. |
-| `tacz-runtime-compat.pw.toml` | `taczruntimecompat` | TaCZ Runtime Compat | `1.0.0 (⚠ filename: 1.0.1)` | `taczruntimecompat-1.0.1.jar` | CurseForge 1547520 / 8152341 | `both` | weapons | Keeps TaCZ loading beside the rest of the pack. |
 | `tacz-tactical-breaching.pw.toml` | `tacz_tactical_breaching` | TaCZ Tactical Breaching | `1.0.7` | `tactical_breaching-tacz-sbw-neoforge-1.21.1-1.0.7.jar` | CDN 9231797 | `both` | weapons | Door-breaching charges. |
 | `tacz-turrets.pw.toml` | `tacz_turrets` | TACZ Turrets | `4.7.0` | `tacz_turrets-neoforge-4.7.0-1.21.1.jar` | CurseForge 1376660 / 10348466 | `both` | weapons | Placeable gun turrets. |
 | `tagtooltips.pw.toml` | `tagtooltips` | Tag Tooltips | `1.2.0` | `tagtooltips-neoforge-1.21.1-1.2.0.jar` | CurseForge 899941 / 6418051 | `client` | info | Hold a key to list item tags inside that frame. |
@@ -703,4 +699,3 @@ Rows where the jar's `META-INF/neoforge.mods.toml` `version` is unresolved (`unk
 | `rechiseled-chipped.pw.toml` | `rechiseled_chipped` | `1.3` | `2.0` | mismatch | `rechiseled_chipped-2.0-1.21.1.jar` |
 | `solar-industrialization.pw.toml` | `solar_industrialization` | `1.0.0` | `1.1.0` | mismatch | `solar_industrialization-1.1.0.jar` |
 | `tacz-jade-compatibility-timeless-and-classics-zero.pw.toml` | `tacz_jade` | `unknown` | `1.0.0` | unknown | `tacz-jade-1.21.1-neoforge-1.0.0.jar` |
-| `tacz-runtime-compat.pw.toml` | `taczruntimecompat` | `1.0.0` | `1.0.1` | mismatch | `taczruntimecompat-1.0.1.jar` |

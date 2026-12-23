@@ -15,9 +15,17 @@ Minecraft 1.20.1 Forge history lives on branch `forge-1.20.1` (tag `archive/forg
 
 ### Changed
 
+- Moved **Born in Chaos Jade compat** (`infected_ore_info`) to `client`-only so dedicated servers no longer load it.
+- Updated **Lead and Leylines Patches** to `0.2.16`, absorbing **Applied Construction Sticks** (AE2 wireless-linked construction sticks, now checking the held stick before raycasting, clearing stale highlight state on disconnect, and scoping Shift tooltips strictly to construction sticks) and **Fluidium** (distant fluid-tick throttling with FTB Chunks claim checks using event-based player tracking).
+
 ### Fixed
 
+- Guarded **Singulo Arsenal** `0.4.2`'s JEI plugin (`ArsenalJeiPlugin.makesRailgun`) in **Lead and Leylines Patches** `0.2.16` against null `Recipe.getResultItem(...)` returns, fixing a client tick crash after world join.
+
 ### Removed
+
+- Removed **[TaCZ] Runtime Compat** (`taczruntimecompat`) after confirming its TaCZ mixins were inactive on TaCZ `1.2.0` while its path sanitizer rewrote `#tag` lookups (`#c:...` → `_c:...`).
+- Removed standalone **Applied Construction Sticks** (`appliedsticks`), **Fluidium** (`fluidium`), and **Duplicationless** (`duplicationless`, Fluidium's sole-dependent library) after absorbing Applied Construction Sticks and Fluidium into **Lead and Leylines Patches** `0.2.15`.
 
 ## [0.3.7] - 2026-12-08
 
