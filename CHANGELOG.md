@@ -24,6 +24,14 @@ Minecraft 1.20.1 Forge history lives on branch `forge-1.20.1` (tag `archive/forg
 
 ### Fixed
 
+- Fixed a server freeze that could happen when chunks holding AE2 or ExtendedAE machines unloaded.
+- Fixed a rare crash when an entity sat exactly on the centre of a moving Create contraption block.
+- **Just Dire Things**: machines with changed settings and Creature Catchers no longer duplicate items or mobs, sensors follow item filters, and Clickers can use sword sweeps.
+- Ars Nouveau machines can draw from and fill the **ME Source Jar**.
+- Machines can use tools locked behind Armageddon bosses. Players still have to beat the boss.
+- Fixed a crash when a machine hurt a villager or iron golem, and an occasional startup crash from Better End and Better Nether.
+- Kryzenth mob pages show up in JEI again.
+
 ### Removed
 
 - **ISS: Create Additions**. It cannot run beside Arcane Kinetics, which covers the same Create and Iron's Spells ground with more to build. Its blocks and spells are gone from existing worlds.
