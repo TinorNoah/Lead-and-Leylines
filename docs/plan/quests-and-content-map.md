@@ -1,6 +1,6 @@
 # FTB Quests Architecture & Cross-Mod Integration Map
 
-All quest files live under [`pack/config/ftbquests/quests/`](../../pack/config/ftbquests/quests) and preserve every pre-existing chapter (`Getting Started`, `Useful Mods`, `Steam Age`, `Electric Age`, `Oil Age`) intact alongside **15 new Fractured Realities chapters**.
+All quest files live under [`pack/config/ftbquests/quests/`](../../pack/config/ftbquests/quests) and preserve every pre-existing chapter (`Getting Started`, `Useful Mods`, `Steam Age`, `Electric Age`, `Oil Age`) intact alongside **16 new Fractured Realities chapters**.
 
 ---
 
@@ -20,11 +20,11 @@ All quest files live under [`pack/config/ftbquests/quests/`](../../pack/config/f
 | 8 | `2000000000000060` | **Fracture Powers** | Marvel suits + live Collision `#1`–`#3` power-wave hooks |
 | 9 | `2000000000000070` | **Lore Codex & Museum** | Datapads/Tablets #01–#08 & Keeper/Dragon relic museum |
 
-### All 20 Chapters
+### All 21 Chapters
 
 | File (`chapters/*.snbt`) | Chapter ID | Group ID | Hidden Until Deps | Est. Quests | Scope |
 |---|---|---|---|---|---|
-| `getting_started.snbt` | `1000000000000501` | `...0010` | No | ~4 | Existing onboarding |
+| `getting_started.snbt` | `1000000000000501` | `...0010` | No | 12 | First hour: backpack to Iron Remote, locks, keys, graves, repeatable tome replacement |
 | `useful_mods.snbt` | `1000000000000601` | `...0010` | No | ~197 | Existing categorized utility mod guide |
 | `act1_fallen_metropolis.snbt` | `2000000000001000` | `...0010` *(Act I)* | No | ~33 | Tiers 0–1: Bastion Zero, Iron Colossus, Goblin Lord, Lost Cities, TaCZ, Keystone I |
 | `act1_verdant_veil.snbt` | `2000000000001022` | `...0010` *(Act I)* | No | ~28 | Tier 2: Arion, Twilight Forest, Dragons, Aquamirae, Ars Nouveau, Keystone II |
@@ -38,7 +38,8 @@ All quest files live under [`pack/config/ftbquests/quests/`](../../pack/config/f
 | `steam_age.snbt` | `1000000000000012` | `...0011` *(Sci)* | No | ~81 | Existing MI Steam Age |
 | `oil_age.snbt` | `1000000000000401` | `...0011` *(Sci)* | No | ~40 | Existing MI Oil Age |
 | `electric_age.snbt` | `1000000000000201` | `...0011` *(Sci)* | No | ~46 | Existing MI Electric Age |
-| `tech_create_storage.snbt` | `200000000000110D` | `...0011` *(Sci)* | No | ~18 | Create + addons, AE2/RS/Applied Flux/QIO, XNet, Modular Routers, Flux Networks |
+| `tech_create_storage.snbt` | `200000000000110D` | `...0011` *(Sci)* | No | 24 | Create: kinetics, pre-Nether brass and quartz, precision, steam, packages, trains |
+| `tech_applied_energistics.snbt` | `2000000000002000` | `...0011` *(Sci)* | No | 23 | AE2: meteorite, processors, first network, autocrafting, Tier 4 controller, ExtendedAE / MEGA / AdvancedAE, Tempad |
 | `tech_nuclear_quantum.snbt` | `2000000000001120` | `...0011` *(Sci)* | No | ~20 | Mekanism, Oritech, Industrial Foregoing, Alchemistry, Voltex, Singulo, CelesTech, HBM, JDT |
 | `magic_arcane_schools.snbt` | `2000000000001135` | `...0040` *(Magic)* | No | ~29 | Ars Nouveau, Iron's Spells, Neo Vitae, Forbidden & Arcanus, Spectrum, Apotheosis Enchanting |
 | `combat_arsenal_bosses.snbt` | `2000000000001153` | `...0050` *(Combat)* | No | ~29 | TaCZ, Point Blank, Superb Warfare, SKY ACES, Epic Fight, Cataclysm, BOMD, Qliphoth, Twilight Endgame |
@@ -53,6 +54,8 @@ All quest files live under [`pack/config/ftbquests/quests/`](../../pack/config/f
 | `useful_utilities.snbt` | `10000000000006F0` | Pre-existing Utility | Useful Mods rewards |
 | `fracture_supply_bag.snbt` | `2000000000000900` | `2305843009213696256L` | Balanced early/mid expedition crates |
 | `fracture_mastery_cache.snbt` | `2000000000000950` | `2305843009213696336L` | Late-game Act II/III high-tier rewards |
+| `create_parts.snbt` | `2000000000002400` | `2305843009213703168L` | Create chapter rewards |
+| `ae2_parts.snbt` | `2000000000002440` | `2305843009213703232L` | Applied Energistics chapter rewards |
 
 ---
 
@@ -61,7 +64,10 @@ All quest files live under [`pack/config/ftbquests/quests/`](../../pack/config/f
 - **ID Space**:
   - `100000000000XXXX`: Legacy chapters (do not alter).
   - `2000000000000900`–`20000000000012FF`: Fractured Realities base campaign.
-  - **`2000000000002000+`**: Use this clean range for future power waves, Batch 2 addons, or new side quests.
+  - `2000000000002000`–`20000000000024FF`: Create and Applied Energistics chapters and their reward tables.
+  - **`2000000000002500+`**: Use this clean range for future power waves, Batch 2 addons, or new side quests.
+- **Unified metals**: Almost Unified rewrites recipe outputs to the first mod in `mod_priorities` (AllTheOres), so an exact `create:brass_ingot` or `modern_industrialization:bronze_ingot` task can never be crafted. Use an `ftbfiltersystem:smart_filter` with `item_tag(c:ingots/...)`.
+- **AE2 circuits**: Create Applied Kinetics (`overwrite_ae2_recipes`, default `true`) removes the `ae2:inscriber` recipe. Quests must teach the deployer and press route.
 - **Formatting Rule (`lang/en_us.snbt`)**: FTB Quests rejects unescaped `&` before whitespace! **Every literal `&` in `lang/en_us.snbt` (including `F\&A`, `Deeper \& Darker`, `Science \& Industry`) MUST be escaped as `\\&`.**
 
 ### Live Reality Collision Hook Quests (`powers_fracture_shards.snbt`)

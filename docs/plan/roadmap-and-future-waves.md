@@ -41,7 +41,7 @@ The user explicitly intends to add **Ben 10 / Omnitrix mods and popular anime po
 1. **Gear / Weapon Locks**: Map any new weapons/armor/morph-gear into `pack/kubejs/server_scripts/armageddon_gear_tags.js` (`forge:diamond_*` / `netherite_*` / `elvenite_*` / `voiderite_*`) so players cannot bypass Keepers.
 2. **Crafting / Acquisition Gate**: Remove trivial early recipes in `fractured_realities_recipes.js` and gate Omnitrix/power catalysts behind that Collision's tier (e.g., `obsidian_heart` + `digital_circuit` + `aeternium_ingot` for Collision #2; `eternal_starlight` / `cataclysm` / `polonium` for Collision #3). If the mod grants powers via structures/drops, consider `In Control!` spawn/zone restrictions or Keeper advancement checks.
 3. **Collision Alert Text**: Expand the `server.tell(...)` broadcast in `dimension_locks_and_collisions.js` and Dr. Aris Solis's dialogue in `docs/bastion-zero-hub.md` to name the newly arrived reality.
-4. **Quest Tree Branch (`2000000000002000+`)**: Add child quests in `powers_fracture_shards.snbt` depending on `117B`, `117E`, or `1181` with `hide_until_deps_complete: true` (and remember `\\&` escaping in `lang/en_us.snbt`).
+4. **Quest Tree Branch (`2000000000002500+`)**: Add child quests in `powers_fracture_shards.snbt` depending on `117B`, `117E`, or `1181` with `hide_until_deps_complete: true` (and remember `\\&` escaping in `lang/en_us.snbt`).
 5. **Endgame Tie-In (Optional)**: Optionally weave one signature catalyst from the new power mod into `kubejs:ark_apex_genome` or `kubejs:fracture_seal_oblivion` if players should master it before Act III Finale.
 6. **Verify**: Run `installed_catalog.py`, `installed_catalog.py --check`, `smoke_test.py`, and test the abilities in a real Prism client session.
 

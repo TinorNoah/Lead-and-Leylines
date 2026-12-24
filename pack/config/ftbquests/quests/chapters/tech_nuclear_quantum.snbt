@@ -6,7 +6,7 @@
 	icon: { count: 1, id: "mekanism:pellet_antimatter" }
 	id: "2000000000001120"
 	images: [ ]
-	order_index: 4
+	order_index: 5
 	quest_links: [ ]
 	quests: [
 		{

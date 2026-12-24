@@ -68,7 +68,8 @@ Hard rules for adding, removing, updating, or configuring mods. Read before any 
 - SKY ACES `generateAirbase = false` (first-join stall); `kubejs:deployable_airbase` deploys it on demand.
 - Inventory Essentials shift-drag, bulk transfer, and sort disabled (Mouse Tweaks family owns container clicks).
 - Structurify spacing 2.0. BetterX / WorldWeaver welcome skipped, BetterX world type not forced.
-- Content-mod first-join guidebooks off (Welcome's Akashic Tome stores guides); keep the FTB Quests book and the starting-kit backpack.
+- Content-mod first-join guidebooks off; the Welcome quest's Akashic Tome comes pre-filled with them. When a new mod hands out a guide on join, turn it off and add it to both tomes, Welcome and Lost Your Tome? (`pack/config/ftbquests/quests/chapters/getting_started.snbt`). Armageddon's and Alshanex's guides have no recipe, so the tome is their only source.
+- Before the Iron Colossus, iron tools and armor do not work but iron ore can be mined (Armageddon skips its iron block lock when Mekanism is loaded). `iceandfire:copper_pickaxe` is the untagged early tool that mines redstone and zinc: do not add it to `forge:iron_tools`.
 - `pack/config/defaultoptions/keybindings.txt` only applies to a fresh `options.txt`.
 - `config/justenoughthreads-client.toml` `enabled = false` is the JET escape hatch.
 
@@ -76,7 +77,7 @@ Hard rules for adding, removing, updating, or configuring mods. Read before any 
 
 Under `pack/global_packs/`. Edit these instead of adding a mod or a KubeJS script for the same job.
 
-- `lead-leylines-starting-kit`: the only first-join give (one iron backpack per world).
+- `lead-leylines-starting-kit`: the pack's only first-join give (one iron backpack per world), plus empty overrides for four mods' guide-grant loot tables.
 - `lead-leylines-load-fixes`: broken-data repairs (see `docs/mods/load-fixes-inventory.md`).
 - `lead-leylines-orphan-loot`, `-nether-fire-dragons`, `-nether-pixies`, `-no-vanilla-stone` (not ore dedup; Almost Unified does recipes/tags only), `-large-climate`, `-compat-recipes`, `-oritech-create-compat`, `-ru-in-structure`.
 - Resource packs `lead-leylines-armageddon-models` and `lead-leylines-item-atlas-fixes`.

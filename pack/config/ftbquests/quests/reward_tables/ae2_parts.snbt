@@ -1,0 +1,61 @@
+{
+	id: "2000000000002440"
+	loot_size: 1
+	order_index: 5
+	rewards: [
+		{
+			count: 8
+			id: "2000000000002441"
+			item: { count: 1, id: "ae2:certus_quartz_crystal" }
+		}
+		{
+			count: 4
+			id: "2000000000002442"
+			item: { count: 1, id: "ae2:charged_certus_quartz_crystal" }
+		}
+		{
+			count: 8
+			id: "2000000000002443"
+			item: { count: 1, id: "ae2:fluix_crystal" }
+		}
+		{
+			count: 8
+			id: "2000000000002444"
+			item: { count: 1, id: "ae2:silicon" }
+		}
+		{
+			count: 8
+			id: "2000000000002445"
+			item: { count: 1, id: "ae2:fluix_glass_cable" }
+		}
+		{
+			count: 8
+			id: "2000000000002446"
+			item: { count: 1, id: "ae2:quartz_glass" }
+		}
+		{
+			count: 16
+			id: "2000000000002447"
+			item: { count: 1, id: "ae2:sky_stone_block" }
+		}
+		{
+			count: 2
+			id: "2000000000002448"
+			item: { count: 1, id: "ae2:logic_processor" }
+			weight: 0.6f
+		}
+		{
+			count: 2
+			id: "2000000000002449"
+			item: { count: 1, id: "ae2:calculation_processor" }
+			weight: 0.6f
+		}
+		{
+			count: 1
+			id: "200000000000244A"
+			item: { count: 1, id: "ae2:engineering_processor" }
+			weight: 0.4f
+		}
+	]
+	use_title: true
+}

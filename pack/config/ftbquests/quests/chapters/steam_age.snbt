@@ -114,7 +114,13 @@
 				{
 					count: 16L
 					id: "1000000000000020"
-					item: { count: 1, id: "modern_industrialization:bronze_ingot" }
+					item: {
+						components: {
+							"ftbfiltersystem:filter": "ftbfiltersystem:item_tag(c:ingots/bronze)"
+						}
+						count: 1
+						id: "ftbfiltersystem:smart_filter"
+					}
 					type: "item"
 				}
 			]

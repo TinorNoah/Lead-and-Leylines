@@ -16,7 +16,87 @@
 					auto: "disabled"
 					count: 1
 					id: "1000000000000504"
-					item: { count: 1, id: "akashictome:tome" }
+					item: {
+						components: {
+							"akashictome:tool_content": [
+								{
+									components: {
+										"akashictome:defined_mod": "armageddon_mod"
+										"patchouli:book": "armageddon_mod:thearmageddonencyclopedia"
+									}
+									count: 1
+									id: "patchouli:guide_book"
+								}
+								{
+									components: {
+										"akashictome:defined_mod": "atomicadditions"
+										"patchouli:book": "atomicadditions:atomic_manual"
+									}
+									count: 1
+									id: "patchouli:guide_book"
+								}
+								{
+									components: {
+										"akashictome:defined_mod": "animal_pen"
+										"patchouli:book": "animal_pen:guide_book"
+									}
+									count: 1
+									id: "patchouli:guide_book"
+								}
+								{
+									components: {
+										"akashictome:defined_mod": "alshanex_familiars"
+									}
+									count: 1
+									id: "alshanex_familiars:familiar_guide"
+								}
+								{
+									components: {
+										"akashictome:defined_mod": "singulo"
+									}
+									count: 1
+									id: "singulo:handbook"
+								}
+								{
+									components: {
+										"akashictome:defined_mod": "industrial_core"
+									}
+									count: 1
+									id: "industrial_core:manual"
+								}
+								{
+									components: {
+										"akashictome:defined_mod": "celestech"
+									}
+									count: 1
+									id: "celestech:holotablet"
+								}
+								{
+									components: {
+										"akashictome:defined_mod": "parcool"
+									}
+									count: 1
+									id: "parcool:parcool_guide"
+								}
+								{
+									components: {
+										"akashictome:defined_mod": "worldledger"
+									}
+									count: 1
+									id: "worldledger:ledger_book"
+								}
+								{
+									components: {
+										"akashictome:defined_mod": "theoreticalsciences"
+									}
+									count: 1
+									id: "theoreticalsciences:quantum_codex"
+								}
+							]
+						}
+						count: 1
+						id: "akashictome:tome"
+					}
 					type: "item"
 				}
 				{
@@ -35,6 +115,439 @@
 			]
 			x: 0.0d
 			y: 0.0d
+		}
+		{
+			dependencies: ["1000000000000502"]
+			id: "1000000000000506"
+			rewards: [
+				{
+					auto: "disabled"
+					count: 16
+					id: "1000000000000510"
+					item: { count: 1, id: "minecraft:bread" }
+					type: "item"
+				}
+				{
+					auto: "disabled"
+					id: "1000000000000511"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					id: "1000000000000512"
+					item: { count: 1, id: "sophisticatedbackpacks:iron_backpack" }
+					type: "item"
+				}
+			]
+			x: 2.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["1000000000000506"]
+			id: "1000000000000507"
+			rewards: [
+				{
+					auto: "disabled"
+					count: 32
+					id: "1000000000000513"
+					item: { count: 1, id: "minecraft:torch" }
+					type: "item"
+				}
+				{
+					auto: "disabled"
+					id: "1000000000000514"
+					type: "xp"
+					xp: 100
+				}
+			]
+			tasks: [
+				{
+					id: "1000000000000515"
+					item: { count: 1, id: "iceandfire:copper_pickaxe" }
+					type: "item"
+				}
+			]
+			x: 4.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["1000000000000506"]
+			id: "1000000000000508"
+			rewards: [
+				{
+					auto: "disabled"
+					count: 16
+					id: "1000000000000516"
+					item: { count: 1, id: "minecraft:cooked_beef" }
+					type: "item"
+				}
+				{
+					auto: "disabled"
+					id: "1000000000000517"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					id: "1000000000000518"
+					item: {
+						components: {
+							"ftbfiltersystem:filter": "ftbfiltersystem:item_tag(minecraft:beds)"
+						}
+						count: 1
+						id: "ftbfiltersystem:smart_filter"
+					}
+					type: "item"
+				}
+			]
+			x: 4.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["1000000000000507"]
+			id: "1000000000000509"
+			rewards: [
+				{
+					auto: "disabled"
+					count: 32
+					id: "1000000000000519"
+					item: { count: 1, id: "minecraft:coal" }
+					type: "item"
+				}
+				{
+					auto: "disabled"
+					id: "100000000000051A"
+					type: "xp"
+					xp: 100
+				}
+			]
+			tasks: [
+				{
+					count: 16L
+					id: "100000000000051B"
+					item: {
+						components: {
+							"ftbfiltersystem:filter": "ftbfiltersystem:item_tag(c:ingots/iron)"
+						}
+						count: 1
+						id: "ftbfiltersystem:smart_filter"
+					}
+					type: "item"
+				}
+				{
+					count: 9L
+					id: "100000000000051C"
+					item: { count: 1, id: "minecraft:redstone" }
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "100000000000051D"
+					item: {
+						components: {
+							"ftbfiltersystem:filter": "ftbfiltersystem:item_tag(c:raw_materials/zinc)"
+						}
+						count: 1
+						id: "ftbfiltersystem:smart_filter"
+					}
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["1000000000000509"]
+			id: "100000000000050A"
+			rewards: [
+				{
+					auto: "disabled"
+					count: 8
+					id: "100000000000051E"
+					item: { count: 1, id: "create:andesite_alloy" }
+					type: "item"
+				}
+				{
+					auto: "disabled"
+					id: "100000000000051F"
+					type: "xp"
+					xp: 100
+				}
+			]
+			tasks: [
+				{
+					count: 5L
+					id: "1000000000000520"
+					item: { count: 1, id: "create:andesite_alloy" }
+					type: "item"
+				}
+				{
+					id: "1000000000000521"
+					item: {
+						components: {
+							"ftbfiltersystem:filter": "ftbfiltersystem:item_tag(c:ingots/brass)"
+						}
+						count: 1
+						id: "ftbfiltersystem:smart_filter"
+					}
+					type: "item"
+				}
+				{
+					id: "1000000000000522"
+					item: { count: 1, id: "minecraft:redstone_block" }
+					type: "item"
+				}
+			]
+			x: 8.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["100000000000050A"]
+			id: "100000000000050B"
+			rewards: [
+				{
+					auto: "disabled"
+					count: 2
+					id: "1000000000000523"
+					item: { count: 1, id: "minecraft:golden_apple" }
+					type: "item"
+				}
+				{
+					auto: "disabled"
+					id: "1000000000000524"
+					type: "xp"
+					xp: 200
+				}
+			]
+			shape: "gear"
+			tasks: [
+				{
+					id: "1000000000000525"
+					item: { count: 1, id: "armageddon_mod:iron_remote" }
+					type: "item"
+				}
+			]
+			x: 10.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["1000000000000502"]
+			icon: { count: 1, id: "minecraft:iron_bars" }
+			id: "100000000000050C"
+			optional: true
+			rewards: [
+				{
+					auto: "disabled"
+					id: "1000000000000526"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					id: "1000000000000527"
+					type: "checkmark"
+				}
+			]
+			x: 0.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["1000000000000502"]
+			icon: { count: 1, id: "minecraft:compass" }
+			id: "100000000000050D"
+			optional: true
+			rewards: [
+				{
+					auto: "disabled"
+					id: "1000000000000528"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					id: "1000000000000529"
+					type: "checkmark"
+				}
+			]
+			x: 2.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["1000000000000506"]
+			icon: { count: 1, id: "minecraft:golden_carrot" }
+			id: "100000000000050E"
+			optional: true
+			rewards: [
+				{
+					auto: "disabled"
+					count: 8
+					id: "100000000000052A"
+					item: { count: 1, id: "minecraft:baked_potato" }
+					type: "item"
+				}
+				{
+					auto: "disabled"
+					count: 8
+					id: "100000000000052B"
+					item: { count: 1, id: "minecraft:apple" }
+					type: "item"
+				}
+				{
+					auto: "disabled"
+					id: "100000000000052C"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					id: "100000000000052D"
+					type: "checkmark"
+				}
+			]
+			x: 2.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["100000000000050B"]
+			icon: { count: 1, id: "celestial_artifacts:heirloom_necklace" }
+			id: "100000000000050F"
+			optional: true
+			rewards: [
+				{
+					auto: "disabled"
+					count: 1
+					id: "100000000000052E"
+					item: { count: 1, id: "celestial_artifacts:heirloom_necklace" }
+					type: "item"
+				}
+				{
+					auto: "disabled"
+					count: 1
+					id: "100000000000052F"
+					item: { count: 1, id: "celestial_artifacts:catastrophe_scroll" }
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "1000000000000530"
+					type: "checkmark"
+				}
+			]
+			x: 12.0d
+			y: 0.0d
+		}
+		{
+			can_repeat: true
+			dependencies: ["1000000000000502"]
+			icon: { count: 1, id: "akashictome:tome" }
+			id: "1000000000000580"
+			optional: true
+			rewards: [
+				{
+					auto: "disabled"
+					count: 1
+					id: "1000000000000581"
+					item: {
+						components: {
+							"akashictome:tool_content": [
+								{
+									components: {
+										"akashictome:defined_mod": "armageddon_mod"
+										"patchouli:book": "armageddon_mod:thearmageddonencyclopedia"
+									}
+									count: 1
+									id: "patchouli:guide_book"
+								}
+								{
+									components: {
+										"akashictome:defined_mod": "atomicadditions"
+										"patchouli:book": "atomicadditions:atomic_manual"
+									}
+									count: 1
+									id: "patchouli:guide_book"
+								}
+								{
+									components: {
+										"akashictome:defined_mod": "animal_pen"
+										"patchouli:book": "animal_pen:guide_book"
+									}
+									count: 1
+									id: "patchouli:guide_book"
+								}
+								{
+									components: {
+										"akashictome:defined_mod": "alshanex_familiars"
+									}
+									count: 1
+									id: "alshanex_familiars:familiar_guide"
+								}
+								{
+									components: {
+										"akashictome:defined_mod": "singulo"
+									}
+									count: 1
+									id: "singulo:handbook"
+								}
+								{
+									components: {
+										"akashictome:defined_mod": "industrial_core"
+									}
+									count: 1
+									id: "industrial_core:manual"
+								}
+								{
+									components: {
+										"akashictome:defined_mod": "celestech"
+									}
+									count: 1
+									id: "celestech:holotablet"
+								}
+								{
+									components: {
+										"akashictome:defined_mod": "parcool"
+									}
+									count: 1
+									id: "parcool:parcool_guide"
+								}
+								{
+									components: {
+										"akashictome:defined_mod": "worldledger"
+									}
+									count: 1
+									id: "worldledger:ledger_book"
+								}
+								{
+									components: {
+										"akashictome:defined_mod": "theoreticalsciences"
+									}
+									count: 1
+									id: "theoreticalsciences:quantum_codex"
+								}
+							]
+						}
+						count: 1
+						id: "akashictome:tome"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "1000000000000582"
+					points: false
+					type: "xp"
+					value: 10L
+				}
+			]
+			x: 0.0d
+			y: -2.0d
 		}
 	]
 }

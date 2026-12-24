@@ -1,11 +1,85 @@
 {
 	chapter.1000000000000501.title: "Getting Started"
-	chapter.1000000000000501.chapter_subtitle: "Tips for the confluence"
+	chapter.1000000000000501.chapter_subtitle: "Your first hour, up to the first boss"
 	quest.1000000000000502.title: "Welcome"
+	quest.1000000000000502.quest_subtitle: "One tome, every guide"
 	quest.1000000000000502.quest_desc: [
-		"This world is a leyline confluence. Mods brought their own manuals, and they stack up fast."
-		"Claim the Akashic Tome. Right-click guidebooks onto it to keep every manual in one item. Shift-right-click to open the tome and pick a book."
-		"More tips will land in this chapter. Technology quests start in their own group when you are ready."
+		"Several realities crashed into one world here, and twelve Keepers hold it shut. Beat them in order to open better gear and new dimensions. Your first target is the Iron Colossus."
+		"Claim the Akashic Tome. It already holds the guides that mods would normally drop in your inventory. Right-click it to pick a book, and left-click the air to turn that book back into the tome."
+		"Found or crafted another guide? Put it next to the tome in a crafting grid to add it."
+	]
+	quest.1000000000000506.title: "Your Backpack"
+	quest.1000000000000506.quest_subtitle: "Already in your inventory"
+	quest.1000000000000506.quest_desc: [
+		"You start with an Iron Backpack. Press B to open it, or place it on the ground like a chest."
+		"Upgrades fit in the slots on its side. A pickup upgrade sends what you mine straight into it."
+	]
+	quest.1000000000000507.title: "Copper Pickaxe"
+	quest.1000000000000507.quest_subtitle: "The tool that skips the lock"
+	quest.1000000000000507.quest_desc: [
+		"Iron tools and iron armor do not work until the Iron Colossus falls. You can still mine iron ore with a stone pickaxe, but an iron pickaxe will not break a single block."
+		"Make this one from three copper ingots and two sticks. It mines redstone and zinc, which you need next. Copper swords and copper armor work too."
+	]
+	task.1000000000000518.title: "Any Bed"
+	quest.1000000000000508.title: "A Safe Place to Sleep"
+	quest.1000000000000508.quest_subtitle: "Set your spawn"
+	quest.1000000000000508.quest_desc: [
+		"Place a bed somewhere closed in and lit, then sleep in it. Type /sethome there, and /home brings you back."
+		"A sleeping bag from Comforts passes the night without moving your spawn point."
+	]
+	task.100000000000051B.title: "Any Iron Ingot"
+	task.100000000000051D.title: "Any Raw Zinc"
+	quest.1000000000000509.title: "Mine Iron, Redstone and Zinc"
+	quest.1000000000000509.quest_subtitle: "Hold Tab to take a whole vein"
+	quest.1000000000000509.quest_desc: [
+		"Iron ingots go into machines, so gather them now even though iron tools are locked. Zinc goes into brass."
+		"Hold Tab while you mine to break the whole vein at once. Press R over any item in JEI to see how it is made, and U to see what it is used for."
+	]
+	task.1000000000000521.title: "Any Brass Ingot"
+	quest.100000000000050A.title: "Parts for the Remote"
+	quest.100000000000050A.quest_subtitle: "Andesite alloy and one brass ingot"
+	quest.100000000000050A.quest_desc: [
+		"Make andesite alloy from andesite and iron nuggets in a crafting grid."
+		"The Nether is sealed, so make brass by hand. Craft an ore hammer and crush raw copper and raw zinc into dust. Blend three copper dust with one zinc dust, then smelt the result. The Create chapter covers this in more detail."
+	]
+	quest.100000000000050B.title: "The Iron Remote"
+	quest.100000000000050B.quest_subtitle: "Your first boss summon"
+	quest.100000000000050B.quest_desc: [
+		"Craft the Iron Remote from five andesite alloy, a brass ingot, two copper ingots, and a block of redstone."
+		"Do not use it yet. Eat well, wear copper armor, carry a shield and spare food, and pick open ground away from your base. Then use the remote to call the Iron Colossus."
+		"Beating it unlocks iron gear and firearms. The story continues in Act I, Chapter 1."
+	]
+	quest.100000000000050C.title: "What Is Locked"
+	quest.100000000000050C.quest_subtitle: "Check here before you waste materials"
+	quest.100000000000050C.quest_desc: [
+		"Each Keeper unlocks the next tier of tools, weapons, and armor. Gear above your tier will not mine, hit, or stay on."
+		"Enchanted tools and armor do not work until Eldorath, the Diamond Keeper, falls. Save your enchanting levels."
+		"Arion opens the Twilight Forest, Eldorath opens the Nether, and the Elvenite Paladin opens the End."
+	]
+	quest.100000000000050D.title: "Keys Worth Knowing"
+	quest.100000000000050D.quest_subtitle: "Defaults for a new install"
+	quest.100000000000050D.quest_desc: [
+		"M opens the world map. F8 opens the claim map, where you can protect your base."
+		"The key left of 1 switches between mining and battle mode. In battle mode, C dodges and T locks on to a target."
+		"G opens your trinket slots. You can change any key in Controls, which has a search box."
+	]
+	quest.100000000000050E.title: "Staying Alive"
+	quest.100000000000050E.quest_subtitle: "Food and graves"
+	quest.100000000000050E.quest_desc: [
+		"Every new food you try counts. Reach 5, 10, 15, 20, and 25 different foods for two extra hearts each time."
+		"If you die, a ghost keeps your items where you fell. Follow the Spirit Compass and right-click the ghost to get everything back."
+	]
+	quest.100000000000050F.title: "Two Old Heirlooms"
+	quest.100000000000050F.quest_subtitle: "One of them is a trap"
+	quest.100000000000050F.quest_desc: [
+		"The Heirloom Necklace is safe. It adds a little armor, speed, and experience."
+		"The Catastrophe Scroll is a curse. Once you equip it, you cannot take it off. It is meant for players who want a harder game, so leave it in a chest if you are unsure."
+	]
+	quest.1000000000000580.title: "Lost Your Tome?"
+	quest.1000000000000580.quest_subtitle: "A new one for 10 levels"
+	quest.1000000000000580.quest_desc: [
+		"Pay 10 experience levels for a new Akashic Tome with the same ten guides inside. Guides you added yourself do not come back."
+		"Have all 10 levels before you pay. If you have fewer, the quest takes what you have and waits for the rest. Claim the tome to reset the quest, and repeat it whenever you need to."
 	]
 	chapter.1000000000000012.title: "Steam Age"
 	chapter.1000000000000012.chapter_subtitle: "Bronze, coke, and steel"
@@ -23,6 +97,7 @@
 	quest.100000000000001B.quest_desc: [
 		"The iron hammer sits in the forge hammer's tool slot. It raises the yield and unlocks more shapes, and the hammer wears down."
 	]
+	task.1000000000000020.title: "Any Bronze Ingot"
 	quest.100000000000001F.title: "Bronze Ingots"
 	quest.100000000000001F.quest_desc: [
 		"Hammer copper and tin into dust. Three copper dust and one tin dust make four bronze dust. Smelt the dust into ingots."
@@ -482,18 +557,22 @@
 	chapter_group.2000000000000070.title: "Lore Codex \\& Museum"
 	reward_table.2000000000000900.title: "Fracture Supply Bag"
 	reward_table.2000000000000950.title: "Fracture Mastery Cache"
+	reward_table.2000000000002400.title: "Create Parts"
+	reward_table.2000000000002440.title: "AE2 Parts"
 	chapter.2000000000001000.title: "Ch 1: Fallen Metropolis"
 	chapter.2000000000001000.chapter_subtitle: "Tiers 0-1: Bastion Zero, Iron, Gold \\& Emerald"
 	quest.2000000000001001.title: "Arrival at Bastion Zero"
 	quest.2000000000001001.quest_subtitle: "The Ruined Crossroads"
 	quest.2000000000001001.quest_desc: [
-		"Seven realities slammed together here. Bastion Zero's 96-block safe-zone keeps hostiles out while you scavenge the surrounding ruins and medieval towns."
-		"Speak to Commander Vance, Archivist Lyra, Warden Kael, and Dr. Aris Solis. Six Reality Keystones are needed to repair the Shattered Rift Anchor."
+		"Seven realities slammed together here. You wake beside the ruins of an old city. Scavenge them, but expect company: nothing here keeps monsters out."
+		"Six Reality Keystones are needed to repair the Shattered Rift Anchor. Claim the datapad and use it to read Commander Vance's first log."
 	]
+	task.2000000000001007.title: "Any Brass Ingot"
 	quest.2000000000001005.title: "Brass \\& Kinetic Salvage"
 	quest.2000000000001005.quest_subtitle: "Create + Steam prep"
 	quest.2000000000001005.quest_desc: [
 		"Armageddon's Keepers pin denser metals into inert slag. Use Create's Andesite Alloy and Brass alongside Modern Industrialization's Steam Age to break the first seal."
+		"The Nether is still sealed, so make brass from dust: the Create chapter shows how."
 	]
 	quest.200000000000100A.title: "Forge the Iron Remote"
 	quest.200000000000100A.quest_subtitle: "Cross-mod summoner"
@@ -785,22 +864,287 @@
 	quest.2000000000001109.quest_desc: [
 		"Use your Omniversal Core (kept as catalyst!) to craft the Modern Industrialization Replicator, or duplicate Sovereign's Crowns for your whole team!"
 	]
-	chapter.200000000000110D.title: "Create, Storage \\& Travel"
-	chapter.200000000000110D.chapter_subtitle: "Kinetics, Digital Networks \\& Tempad"
-	quest.200000000000110E.title: "Create Precision \\& Heavy Industry"
-	quest.200000000000110E.quest_subtitle: "Create + TFMG + Alloyed"
-	quest.200000000000110E.quest_desc: [
-		"Build Create's Mechanical Crafters and Precision Mechanisms — used in early Iron Remotes, Builder Stones, and Keystone I."
+	chapter.200000000000110D.title: "Create"
+	chapter.200000000000110D.chapter_subtitle: "Rotation, brass, and package logistics"
+	quest.2000000000002001.title: "Andesite Alloy"
+	quest.2000000000002001.quest_subtitle: "The first Create material"
+	quest.2000000000002001.quest_desc: [
+		"Craft andesite with iron or zinc nuggets to make andesite alloy. Nearly every Create machine starts here."
+		"Create runs on rotation, not on stored energy. Every machine needs a shaft or cogwheel turning it. Hold W over a Create item to open its Ponder scene."
 	]
-	quest.2000000000001113.title: "Applied Energistics 2"
-	quest.2000000000001113.quest_subtitle: "Gated by MI Electronic Circuits \\& Elvenite"
+	quest.2000000000002002.title: "Andesite Casing"
+	quest.2000000000002002.quest_subtitle: "Use alloy on a stripped log"
+	quest.2000000000002002.quest_desc: [
+		"Strip a log with an axe, place it, then right-click it with andesite alloy. The log becomes a casing."
+		"The press, mixer, millstone, and fan are all built from this block."
+	]
+	quest.2000000000002003.title: "Water Wheel"
+	quest.2000000000002003.quest_subtitle: "Free rotation"
+	quest.2000000000002003.quest_desc: [
+		"Run water over the wheel and connect a shaft to it. Machines use stress units. If the network needs more stress than its sources supply, the whole network stops."
+		"Add more wheels to raise capacity. Use a large and small cogwheel to trade speed for stress."
+	]
+	quest.2000000000002004.title: "Mechanical Press"
+	quest.2000000000002004.quest_subtitle: "Ingots into sheets"
+	quest.2000000000002004.quest_desc: [
+		"The press squashes ingots into sheets on a depot or a belt. It also compacts items when it hangs over a basin."
+		"You need gold sheets for the wrench and the goggles, and iron sheets for the mixer's whisk."
+	]
+	quest.2000000000002005.title: "Goggles \\& Wrench"
+	quest.2000000000002005.quest_subtitle: "See stress and turn machines"
+	quest.2000000000002005.quest_desc: [
+		"Wear the goggles and look at a machine to read its speed and stress. Check here first when something stops."
+		"The wrench rotates blocks. Sneak and right-click with it to pick up a Create block instantly."
+	]
+	quest.2000000000002006.title: "Millstone"
+	quest.2000000000002006.quest_subtitle: "Grinding without a crusher"
+	quest.2000000000002006.quest_desc: [
+		"The millstone grinds items on its own, such as wheat into flour and flowers into dye. It is slower than crushing wheels but needs only one cogwheel to run."
+	]
+	quest.2000000000002007.title: "Mechanical Mixer"
+	quest.2000000000002007.quest_subtitle: "Combine items and fluids in a basin"
+	quest.2000000000002007.quest_desc: [
+		"Hang the mixer one block above a basin. It mixes andesite alloy from one andesite and one nugget, half the andesite that hand crafting costs."
+		"Some recipes need heat under the basin. That needs a blaze burner, and blazes live behind the Nether Seal."
+	]
+	quest.2000000000002008.title: "Encased Fan"
+	quest.2000000000002008.quest_subtitle: "Wash, smelt, and smoke in bulk"
+	quest.2000000000002008.quest_desc: [
+		"Blow the fan through a block to process every item in the stream. Water washes, lava smelts, and fire smokes."
+		"Drop the items on a belt or depot in front of the fan."
+	]
+	quest.2000000000002009.title: "Moving Contraptions"
+	quest.2000000000002009.quest_subtitle: "Drills that dig for you"
+	quest.2000000000002009.quest_desc: [
+		"Glue blocks together and attach them to a piston, bearing, or minecart, and the whole structure moves as one. Put drills on the front to dig tunnels."
+		"Drag Super Glue between two corners to glue everything inside the box."
+	]
+	task.2000000000002037.title: "Any Brass Ingot"
+	quest.200000000000200A.title: "Brass Before the Nether"
+	quest.200000000000200A.quest_subtitle: "Hammer, blend, and smelt"
+	quest.200000000000200A.quest_desc: [
+		"Create normally mixes brass over a blaze burner, but the Nether is sealed until Eldorath falls. AllTheOres gives you another way."
+		"Craft an ore hammer and use it on raw copper and raw zinc to get dust. Blend three copper dust with one zinc dust, then smelt the brass dust. Any brass ingot counts."
+	]
+	quest.200000000000200B.title: "Electron Tubes"
+	quest.200000000000200B.quest_subtitle: "Finding quartz early"
+	quest.200000000000200B.quest_desc: [
+		"An electron tube is an iron sheet and polished rose quartz. Craft quartz with eight redstone for rose quartz, then hold it with sandpaper in the other hand and right-click to polish it."
+		"Nether quartz is the hard part. Search dungeon chests, or buy quartz blocks from a master mason and craft each one back into four quartz. Crushing diorite takes over later."
+	]
+	quest.200000000000200C.title: "Deployer"
+	quest.200000000000200C.quest_subtitle: "A hand that never gets tired"
+	quest.200000000000200C.quest_desc: [
+		"The deployer right-clicks for you. It applies items on a belt, uses tools, and places blocks."
+		"Sequenced assembly needs it. Give it an item to hold, then pass the work underneath."
+	]
+	quest.200000000000110E.title: "Precision Mechanism"
+	quest.200000000000110E.quest_subtitle: "Your first assembly line"
+	quest.200000000000110E.quest_desc: [
+		"Pass a gold sheet under deployers that add a cogwheel, a large cogwheel, and an iron nugget. Repeat the loop five times. A failed attempt can return scrap instead."
+		"You need these for the Builder Stone and Keystone I. Mechanical crafters handle recipes larger than a crafting table, up to and past 5x5."
+	]
+	quest.200000000000200D.title: "Crushing Wheels"
+	quest.200000000000200D.quest_subtitle: "More from ore, and a quartz supply"
+	quest.200000000000200D.quest_desc: [
+		"Assemble the wheels in a 5x5 of mechanical crafters. Place two side by side, spin them toward each other, and drop items in from above."
+		"They get more metal out of ore blocks than a furnace does. Diorite has a one in four chance to give nether quartz, so this ends the quartz shortage."
+	]
+	quest.200000000000200E.title: "Mechanical Arm"
+	quest.200000000000200E.quest_subtitle: "Move items without belts"
+	quest.200000000000200E.quest_desc: [
+		"Click the arm on its pickup and drop-off points before you place it. It then moves items between them on its own."
+		"One arm can feed a whole ring of machines."
+	]
+	quest.200000000000200F.title: "Rotation Speed Controller"
+	quest.200000000000200F.quest_subtitle: "Set the exact speed"
+	quest.200000000000200F.quest_desc: [
+		"Put a large cogwheel on top of the controller and choose any speed up to 256 RPM. Faster machines work sooner but cost more stress."
+	]
+	quest.2000000000002010.title: "Blaze Burner"
+	quest.2000000000002010.quest_subtitle: "After the Nether opens"
+	quest.2000000000002010.quest_desc: [
+		"Defeat Eldorath, then use an empty blaze burner on a blaze to catch it. Feed it any furnace fuel to heat a basin or a boiler."
+		"Heated mixing makes two brass from one copper and one zinc, with no hammering. Blaze cakes superheat the burner for the hottest recipes."
+	]
+	quest.2000000000002011.title: "Steam Engine"
+	quest.2000000000002011.quest_subtitle: "Serious stress capacity"
+	quest.2000000000002011.quest_desc: [
+		"Stack fluid tanks into a boiler, heat it from below, and keep water pumped in. Attach steam engines to the sides."
+		"Boiler size, heat, and water supply each set a limit. Look at the tank through goggles to see which one is holding you back."
+	]
+	quest.2000000000002012.title: "Item Vault"
+	quest.2000000000002012.quest_subtitle: "Bulk storage for factories"
+	quest.2000000000002012.quest_desc: [
+		"Vaults join into one large inventory up to three blocks wide. You cannot open one by hand, so use funnels, chutes, or arms."
+		"They are the warehouse for Create's package network."
+	]
+	quest.2000000000002013.title: "Packages \\& Stock Links"
+	quest.2000000000002013.quest_subtitle: "Order items across the base"
+	quest.2000000000002013.quest_desc: [
+		"Put a packager on a vault and a stock link on the packager. A stock ticker tuned to that link then shows everything in the vault and lets you order it."
+		"Mix sugar cane, bamboo, or saplings with water for pulp, then press the pulp into cardboard for your packages."
+	]
+	quest.2000000000002014.title: "Frogports"
+	quest.2000000000002014.quest_subtitle: "Deliver by chain"
+	quest.2000000000002014.quest_desc: [
+		"Frogports pass packages along chain conveyors. Give each one an address and orders find their own way."
+		"This handles a whole factory well before the ME Controller is available."
+	]
+	quest.2000000000002015.title: "Trains"
+	quest.2000000000002015.quest_subtitle: "Long-distance freight"
+	quest.2000000000002015.quest_desc: [
+		"Press obsidian dust and lava into sturdy sheets for railway casings. Lay track, add a station, and glue a train together on it."
+		"Give the driver a schedule and the train runs by itself."
+	]
+	quest.2000000000002016.title: "Alternator"
+	quest.2000000000002016.quest_subtitle: "Rotation into electricity"
+	quest.2000000000002016.quest_desc: [
+		"The alternator from Create Crafts \\& Additions turns rotation into Forge Energy. The electric motor does the reverse."
+		"That energy can run an AE2 network through an energy acceptor, so your water wheels can power digital storage."
+	]
+	quest.2000000000002017.title: "Ore Excavation"
+	quest.2000000000002017.quest_subtitle: "Mine veins from a fixed spot"
+	quest.2000000000002017.quest_desc: [
+		"Create Ore Excavation hides large veins under the world. Use the vein finder to locate one, then set up a drilling machine in that chunk."
+		"The drill needs heavy stress, so bring steam power."
+	]
+	chapter.2000000000002000.title: "Applied Energistics"
+	chapter.2000000000002000.chapter_subtitle: "Digital storage, autocrafting \\& Tempad"
+	quest.2000000000002067.title: "Find a Meteorite"
+	quest.2000000000002067.quest_subtitle: "Charge a compass"
+	quest.2000000000002067.quest_desc: [
+		"AE2 starts at a meteorite, a buried ball of sky stone. Craft a charger, attach a wooden crank, and charge a plain compass."
+		"The meteorite compass points to the nearest one. Bring an iron pickaxe or better."
+	]
+	quest.2000000000002068.title: "Inscriber Presses"
+	quest.2000000000002068.quest_subtitle: "Break the mysterious cube"
+	quest.2000000000002068.quest_desc: [
+		"The mysterious cube at the meteorite's center drops the four presses. Every processor needs them."
+		"To copy one, have a deployer apply it to an iron sheet, then run the sheet under a mechanical press."
+	]
+	quest.2000000000002069.title: "Certus Quartz"
+	quest.2000000000002069.quest_subtitle: "Harvest the buds"
+	quest.2000000000002069.quest_desc: [
+		"Budding quartz inside the meteorite grows certus crystals. Leave the budding block in place and break only the full-grown clusters."
+		"Imperfect budding blocks wear out as they grow. Flawless ones last forever but cannot be moved, even with Silk Touch."
+	]
+	quest.200000000000206A.title: "Fluix Crystals"
+	quest.200000000000206A.quest_subtitle: "Drop three things in water"
+	quest.200000000000206A.quest_desc: [
+		"Charge a certus crystal, then throw it into water with redstone and nether quartz. You get two fluix crystals."
+		"If nether quartz is scarce, check the Electron Tubes quest in the Create chapter."
+	]
+	quest.200000000000206B.title: "Circuits Without an Inscriber"
+	quest.200000000000206B.quest_subtitle: "Create does this job here"
+	quest.200000000000206B.quest_desc: [
+		"This pack removes the Inscriber recipe. Create Applied Kinetics makes AE2 circuits with a deployer and a mechanical press instead."
+		"Grind certus quartz in a millstone and smelt the dust into silicon. Have a deployer hold the silicon press over it, then run it under a mechanical press. The deployer keeps the press."
+	]
+	quest.200000000000206C.title: "The Three Processors"
+	quest.200000000000206C.quest_subtitle: "Logic, calculation, engineering"
+	quest.200000000000206C.quest_desc: [
+		"Print gold sheets for logic, certus quartz for calculation, and diamonds for engineering, each with its own press."
+		"Then deploy the print and some redstone onto printed silicon, and press it once more. One belt with a few deployers can make all three."
+	]
+	quest.200000000000206D.title: "Energy Acceptor"
+	quest.200000000000206D.quest_subtitle: "Plug in the network"
+	quest.200000000000206D.quest_desc: [
+		"The energy acceptor turns Forge Energy into AE power. Feed it from a Create alternator or any generator you own."
+		"No generator yet? A vibration chamber burns coal and powers the network directly."
+	]
+	quest.200000000000206E.title: "ME Drive"
+	quest.200000000000206E.quest_subtitle: "Items become data"
+	quest.200000000000206E.quest_desc: [
+		"Put storage cells in the drive and connect it by cable. One cell holds up to 63 item types, so use many small cells for variety and big cells for bulk."
+	]
+	quest.200000000000206F.title: "Crafting Terminal"
+	quest.200000000000206F.quest_subtitle: "Your first network"
+	quest.200000000000206F.quest_desc: [
+		"Attach the terminal to a cable. You can now search, store, and craft from everything in the drive."
+		"You do not need a controller yet. A network without one runs up to 8 channels, and each drive, terminal, or bus uses one."
+	]
+	quest.2000000000002070.title: "Storage Bus \\& Interface"
+	quest.2000000000002070.quest_subtitle: "Connect the chests you have"
+	quest.2000000000002070.quest_desc: [
+		"A storage bus makes a chest, drawer, or Create vault part of the network without moving a single item."
+		"Set its priority above the drive and matching items go there first. An interface keeps chosen items stocked for other machines."
+	]
+	quest.2000000000002071.title: "Growth Accelerator"
+	quest.2000000000002071.quest_subtitle: "More certus, faster"
+	quest.2000000000002071.quest_desc: [
+		"Place powered accelerators against budding quartz to speed up its crystals. Several stack."
+		"Repair worn budding quartz by throwing it in water with a charged certus crystal. Repair stops at flawed quality."
+	]
+	quest.2000000000002072.title: "Bigger Cells"
+	quest.2000000000002072.quest_subtitle: "Upgrade storage components"
+	quest.2000000000002072.quest_desc: [
+		"Each tier combines three components of the tier below. Craft from 1k to 4k to 16k and upward."
+		"The 16k tier needs glowstone, which is easiest after the Nether opens."
+	]
+	quest.2000000000002073.title: "Autocrafting"
+	quest.2000000000002073.quest_subtitle: "Patterns, providers, assemblers"
+	quest.2000000000002073.quest_desc: [
+		"Encode a recipe in the pattern encoding terminal and put it in a pattern provider. Set a molecular assembler against the provider for crafting table recipes."
+		"For machines, put the provider against the machine and encode a processing pattern."
+	]
+	quest.2000000000002074.title: "Crafting CPU"
+	quest.2000000000002074.quest_subtitle: "Let the network plan the job"
+	quest.2000000000002074.quest_desc: [
+		"The network needs a CPU before it accepts crafting orders. A single crafting storage block is a complete CPU."
+		"Join more storage and co-processors into a solid box to run larger jobs faster. One CPU runs one job at a time."
+	]
+	quest.2000000000002075.title: "ME Requester"
+	quest.2000000000002075.quest_subtitle: "Keep items in stock"
+	quest.2000000000002075.quest_desc: [
+		"Tell the requester which items to keep and how many. It orders more whenever the network drops below that number."
+		"Use it for processors, cables, and anything else you keep running out of."
+	]
+	quest.2000000000002076.title: "Wireless Terminal"
+	quest.2000000000002076.quest_subtitle: "Your storage from anywhere nearby"
+	quest.2000000000002076.quest_desc: [
+		"Place a wireless access point, then link the terminal inside it. Add wireless boosters for more range."
+		"The pack also includes the universal terminal, which combines your wireless terminals into one item."
+	]
+	quest.2000000000001113.title: "ME Controller"
+	quest.2000000000001113.quest_subtitle: "Tier 4: break the 8-channel limit"
 	quest.2000000000001113.quest_desc: [
-		"Once you reach Tier 4 (Spectrum + Otherside + Elvenite), craft the ME Controller and scale into ExtendedAE / AdvancedAE / MEGA Cells."
+		"This pack changes the controller recipe. You need Elvenite, MI Electronic Circuits, a Reinforced Echo Shard, and smooth sky stone, so plan on Tier 4."
+		"Each controller face carries 32 channels. Adding a controller restarts the network, and a network can hold only one connected controller structure."
+	]
+	quest.2000000000002077.title: "Dense Cable"
+	quest.2000000000002077.quest_subtitle: "32 channels in one line"
+	quest.2000000000002077.quest_desc: [
+		"Glass and covered cables carry 8 channels. Dense cable carries 32, so run it from the controller and branch off with thinner cable."
+		"Smart cable shows how many channels are in use."
+	]
+	quest.2000000000002078.title: "ExtendedAE"
+	quest.2000000000002078.quest_subtitle: "Bigger providers and drives"
+	quest.2000000000002078.quest_desc: [
+		"The crystal assembler makes AE2 parts in batches and builds the extended blocks. An extended pattern provider holds far more patterns while still using one channel."
+		"Its circuit cutter prints circuits from whole blocks. MEGA Cells processors need it, because there is no inscriber."
+	]
+	quest.2000000000002079.title: "MEGA Cells"
+	quest.2000000000002079.quest_subtitle: "Storage beyond 256k"
+	quest.2000000000002079.quest_desc: [
+		"MEGA Cells continues the storage tiers from 1M upward. Throw charged certus, iron, and sky stone into lava to make sky steel for the cell housing."
+	]
+	quest.200000000000207A.title: "Singularity"
+	quest.200000000000207A.quest_subtitle: "Crush matter to nothing"
+	quest.200000000000207A.quest_desc: [
+		"Put a 64k storage component in a matter condenser, set it to singularities, and feed it junk. Each singularity costs 256,000 items, so give it a cobblestone generator."
+		"Tempad and AdvancedAE both need them."
+	]
+	quest.200000000000207B.title: "Quantum Computer"
+	quest.200000000000207B.quest_subtitle: "AdvancedAE endgame crafting"
+	quest.200000000000207B.quest_desc: [
+		"Build a reaction chamber and use it to make shattered singularities. Those lead to the quantum computer core, which can run many crafting jobs at once instead of one per CPU."
 	]
 	quest.200000000000111C.title: "Tempad Travel"
-	quest.200000000000111C.quest_subtitle: "Gated to Tier 5 — Respects Dimension Locks"
+	quest.200000000000111C.quest_subtitle: "Tier 5: respects dimension locks"
 	quest.200000000000111C.quest_desc: [
-		"Craft the Tempad using AE2 Singularities, Ars Warp Scrolls, and an Obsidian Heart. Remember: it cannot bypass sealed dimensions until their Keeper falls!"
+		"Craft the Tempad with AE2 Singularities, an Ars Nouveau Warp Scroll, a Chronon Cell, an MI Digital Circuit, Oritech Energite, and an Obsidian Heart."
+		"It cannot open a sealed dimension until that dimension's Keeper falls."
 	]
 	chapter.2000000000001120.title: "Nuclear, Singularity \\& Space"
 	chapter.2000000000001120.chapter_subtitle: "Mekanism, Oritech, Voltex, Ryzer, Alchemistry, HBM \\& Singulo"
