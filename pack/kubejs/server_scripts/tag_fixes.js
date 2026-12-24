@@ -11,3 +11,10 @@ ServerEvents.tags('block', event => {
 
   event.remove('smartstock:farmer_harvestable', '#c:crops')
 })
+
+// Arcane Kinetics turns Iron's Spells blood into Create Wizardry blood in every fluid stack, so
+// Mekanism lists two identical prefilled tanks and crashes the creative inventory. Mekanism skips
+// hidden fluids. Drop this if Arcane Kinetics or Create Wizardry leaves the pack.
+ServerEvents.tags('fluid', event => {
+  event.add('c:hidden_from_recipe_viewers', 'irons_spellbooks:blood')
+})

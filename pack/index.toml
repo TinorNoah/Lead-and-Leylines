@@ -4603,7 +4603,7 @@ hash = "c1f996ba45f26d4022f4afa99eb8604b46e0ba7c68fc4e6b2df21eabb228a802"
 
 [[files]]
 file = "kubejs/server_scripts/tag_fixes.js"
-hash = "a0308c828dedc8cb4c2a6d8ad55abc45c42361c4d0add1aefa5a27bea14b57ba"
+hash = "e5486bae2231a52a3e676720cd10bdd81ef8d15f8fb7ada9e3ca93c3161cbb61"
 
 [[files]]
 file = "kubejs/startup_scripts/deployable_airbase.js"
