@@ -33,11 +33,11 @@ The searchable browser UI lives in [`site/`](../../site/README.md) (Docker / Dok
 | [Exploration](exploration.md) | 10 | Maps and dimensions. |
 | [FTB](ftb.md) | 11 | Claims, teams, quests, and the shared FTB library. |
 | [Gameplay](gameplay.md) | 24 | Small world and inventory changes. |
-| [Recipes and overlays](info.md) | 36 | JEI, Jade, and tooltip frames. |
+| [Recipes and overlays](info.md) | 35 | JEI, Jade, and tooltip frames. |
 | [Rendering](rendering.md) | 27 | Shaders, entity models, and client render optimizers. |
 | [Client](client.md) | 33 | Client-only comfort. |
 | [Performance](performance.md) | 20 | Tick, memory, and chunk-saving work that runs on the server and in singleplayer. |
 | [Stability](stability.md) | 14 | Crash isolation, leak patches, and network fixes. |
 | [Libraries](libraries.md) | 31 | Shared libraries used by more than one mod family. |
 
-708 entries, each listed once.
+707 entries, each listed once.

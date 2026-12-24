@@ -10,7 +10,7 @@ Hard rules for adding, removing, updating, or configuring mods. Read before any 
 | Create + shaders | Colorwheel + Colorwheel Patcher | Iris Flywheel Compat |
 | Connected textures | Fusion (+ Fusion packs) | Continuity (needs Sinytra / Forgified Fabric API) |
 | GUI restyle | Colourful Everywhere | OptiGUI, Colourful Containers |
-| Recipe viewer | JEI + MezzConfig | EMI, TMRV, JEI / REI / EMI WorldGen, extra JEI addons unless requested (JEI++, JEI Structures, and JEI Gateways were requested 2026-12-24) |
+| Recipe viewer | JEI + MezzConfig | EMI, TMRV, JEI / REI / EMI WorldGen, extra JEI addons unless requested (JEI++ and JEI Structures were requested 2026-12-24) |
 | JEI startup | Just Enough Threads 0.15.0 (`client`) | JEIOptimizer, JEI Rewired (1.3.4 needs JEI 19.70, same job) |
 | Loot in JEI | JEI Stuff (`both`) + Just Enough Resources | Advanced Loot Info |
 | Network fixes | Connectivity (+ Cupboard) | Packet Fixer, Disconnect Packet Fix |
@@ -58,7 +58,7 @@ Hard rules for adding, removing, updating, or configuring mods. Read before any 
 ## Sides that matter
 
 - `both`: JEI, MezzConfig, JEI QuickCraft, JEI Stuff, Connectivity, `leylines_patches`, KubeJS, server-logic optimizers, Another Config Manager (required on servers by Iskandert's Library / Replication AE2 Bridge), Loot Journal (`7.0.0` registers non-optional Fragmentum play payloads).
-- `client`: JEI++, JEI Gateways, Epic Fight × Curios Compat (loads client classes on servers), Inventory Essentials, Just Enough Threads, AmbientSounds, CreativeCore.
+- `client`: JEI++, Epic Fight × Curios Compat (loads client classes on servers), Inventory Essentials, Just Enough Threads, AmbientSounds, CreativeCore.
 
 ## Configs to keep
 

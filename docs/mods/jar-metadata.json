@@ -3689,16 +3689,6 @@
     "version": "2.4.1",
     "version_issue": ""
   },
-  "jei-gateways.pw.toml": {
-    "display_name": "JEI Gateways",
-    "display_version": "1.3+mc1.21.1",
-    "download_hash": "5132cf5105ac14c45ff4273c8d184ff927dc8f05",
-    "filename": "jei_gateways-1.3-mc1.21.1.jar",
-    "fn_version": "1.3",
-    "mod_id": "jei_gateways",
-    "version": "1.3+mc1.21.1",
-    "version_issue": ""
-  },
   "jei-plus-plus.pw.toml": {
     "display_name": "JEI++",
     "display_version": "1.1.2-1.21.1",

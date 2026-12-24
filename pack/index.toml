@@ -6459,11 +6459,6 @@ hash = "767cac8c5fcf8b072571492c3f820e19cbd596e5706f1d28a189b9f494cac388"
 metafile = true
 
 [[files]]
-file = "mods/jei-gateways.pw.toml"
-hash = "727f5d099f16201f667fa09aa319cffbf44bea68ee48248e74c9204e8f3649cf"
-metafile = true
-
-[[files]]
 file = "mods/jei-plus-plus.pw.toml"
 hash = "fda470f64fca8a74ce2cbecf1ab706b6d5a4299a2d8de6cba14c263b679887ac"
 metafile = true

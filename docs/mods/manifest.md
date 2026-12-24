@@ -2,8 +2,8 @@
 
 Generated from `pack/mods/*.pw.toml`, [`docs/installed/catalog.toml`](../installed/catalog.toml), and local jar metadata (`META-INF/neoforge.mods.toml`) for pack `v0.3.8` (Minecraft `1.21.1`, NeoForge `21.1.268`).
 
-- **Total mod jars in `pack/mods/`:** 680 (`both`: 583, `client`: 97, `server`: 0).
-- **Interactive browser & full asset catalog** (707 catalogued entries: 680 mods + 17 resource packs + 6 TaCZ packs + 4 Point Blank packs): [`docs/installed/README.md`](../installed/README.md).
+- **Total mod jars in `pack/mods/`:** 679 (`both`: 583, `client`: 96, `server`: 0).
+- **Interactive browser & full asset catalog** (706 catalogued entries: 679 mods + 17 resource packs + 6 TaCZ packs + 4 Point Blank packs): [`docs/installed/README.md`](../installed/README.md).
 - **Version metadata anomalies flagged below:** 10 (TOML `unknown` or TOML-vs-filename disagreement).
 - **Verification:** run `python3 scripts/mod_inventory.py --check` (and `--write` to regenerate after mod changes).
 - Decision logs: [rules.md](rules.md), [performance.md](performance.md), [utility.md](utility.md), [storage.md](storage.md), [nether.md](nether.md), [worldgen.md](worldgen.md), [content.md](content.md), [configs.md](configs.md).
@@ -350,7 +350,7 @@ Generated from `pack/mods/*.pw.toml`, [`docs/installed/catalog.toml`](../install
 | `hephaestus-forge.pw.toml` | `hephaestus` | Hephaestus Forge | `1.1.0` | `hephaestus-neoforge-1.21.1-1.1.0.jar` | CurseForge 1542467 / 10401389 | `both` | resources | Melts down ores and gear into molten material. |
 | `hephaestus-tools.pw.toml` | `hephaestus_tools` | Hephaestus Tools | `1.1.0` | `hephaestus_tools-neoforge-1.21.1-1.1.0.jar` | CurseForge 1725286 / 10401373 | `both` | resources | Modular tools cast in the Hephaestus Forge. |
 | `heyberryshutup.pw.toml` | `heyberryshutup` | Hey Berry! SHUT UP | `1.21.0-2.0.4` | `heyberryshutup-1.21.0-2.0.4.jar` | CurseForge 634227 / 5517177 | `both` | gameplay | Villagers stop taking berry bush damage. |
-| `hpslib.pw.toml` | `hpslib` | HPSlib | `1.10.0` | `hpslib-1.21.1-neoforge-1.10.0.jar` | CurseForge 1852767 / 10574795 | `both` | info | Library JEI Structures and JEI Gateways need. |
+| `hpslib.pw.toml` | `hpslib` | HPSlib | `1.10.0` | `hpslib-1.21.1-neoforge-1.10.0.jar` | CurseForge 1852767 / 10574795 | `both` | info | Library JEI Structures needs. |
 | `hyrule-terrors.pw.toml` | `hyrule_terrors` | Hyrule Terrors | `3.1.2-1.21.1` | `Hyrule_Terrors-neoforge-3.1.2-1.21.1.jar` | CurseForge 1216095 / 10237465 | `both` | mobs | Zelda-inspired BOTW/TOTK mobs, bosses, armor, and iconic weapons. |
 | `iceandfire-ce.pw.toml` | `iceandfire` | Ice And Fire Community Edition | `2.2.3` | `IceAndFireCE-1.21.1-neoforge-2.2.3.jar` | CurseForge 1040076 / 10404828 | `both` | mobs | Dragons, mythical creatures, Dread Queen, and lairs. Community Edition. |
 | `iceberg.pw.toml` | `iceberg` | Iceberg | `1.3.3` | `Iceberg-1.21.1-neoforge-1.3.3.jar` | CurseForge 520110 / 10170717 | `both` | info | Library Equipment Compare and Item Borders use. |
@@ -381,7 +381,6 @@ Generated from `pack/mods/*.pw.toml`, [`docs/installed/catalog.toml`](../install
 | `jade.pw.toml` | `jade` | Jade | `15.11.0+neoforge` | `Jade-1.21.1-NeoForge-15.11.0.jar` | CurseForge 324717 / 10124526 | `both` | info | Block and entity overlay. |
 | `jadens-nether-expansion-delight.pw.toml` | `jadensnetherexpansiondelight` | Jaden's Nether Expansion Delight | `1.21.1-1.0.4a-neoforge` | `jadensnetherexpansiondelight-1.21.1-1.0.4a-neoforge.jar` | CurseForge 1190275 / 8232964 | `both` | food | Foods from Jaden's Nether Expansion. |
 | `jadens-nether-expansion.pw.toml` | `netherexp` | Jaden's Nether Expansion | `2.4.1` | `Jadens-Nether-Expansion-2.4.1.jar` | CurseForge 1111833 / 8707156 | `both` | nether | Nether biomes, mobs, and blocks. |
-| `jei-gateways.pw.toml` | `jei_gateways` | JEI Gateways | `1.3+mc1.21.1` | `jei_gateways-1.3-mc1.21.1.jar` | CurseForge 1556744 / 10053381 | `client` | info | Shows which gateway drops an item in JEI. |
 | `jei-plus-plus.pw.toml` | `jei_plus_plus` | JEI++ | `1.1.2-1.21.1` | `jei_plus_plus-1.1.2-1.21.1.jar` | CurseForge 1645653 / 10079658 | `client` | info | Recipe trees, collapsible item groups, and scroll paging in JEI. |
 | `jei-quickcraft.pw.toml` | `jeiquickcraft` | JEI QuickCraft | `2.1.0 (⚠ filename: 1.1)` | `jei-quickcraft-1.21.1-neoforge-1.1.jar` | CurseForge 1520978 / 9016974 | `both` | info | Craft from JEI with fewer clicks. |
 | `jei-structures.pw.toml` | `jei_structures` | JEI Structures | `4.6` | `jei_structures-1.21.1-4.6.jar` | CurseForge 1568462 / 10189033 | `both` | info | Structure biomes, mobs, and loot in JEI. |
