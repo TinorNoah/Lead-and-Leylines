@@ -10,8 +10,8 @@ Hard rules for adding, removing, updating, or configuring mods. Read before any 
 | Create + shaders | Colorwheel + Colorwheel Patcher | Iris Flywheel Compat |
 | Connected textures | Fusion (+ Fusion packs) | Continuity (needs Sinytra / Forgified Fabric API) |
 | GUI restyle | Colourful Everywhere | OptiGUI, Colourful Containers |
-| Recipe viewer | JEI + MezzConfig | EMI, TMRV, JEI / REI / EMI WorldGen, extra JEI addons unless requested |
-| JEI startup | Just Enough Threads 0.15.0 (`client`) | JEIOptimizer, JEI++ |
+| Recipe viewer | JEI + MezzConfig | EMI, TMRV, JEI / REI / EMI WorldGen, extra JEI addons unless requested (JEI++ and JEI Structures were requested 2026-12-24) |
+| JEI startup | Just Enough Threads 0.15.0 (`client`) | JEIOptimizer, JEI Rewired (1.3.4 needs JEI 19.70, same job) |
 | Loot in JEI | JEI Stuff (`both`) + Just Enough Resources | Advanced Loot Info |
 | Network fixes | Connectivity (+ Cupboard) | Packet Fixer, Disconnect Packet Fix |
 | Seasons | Ecliptic Seasons (+ Serene Seasons API stub) | Serene Seasons |
@@ -35,6 +35,7 @@ Hard rules for adding, removing, updating, or configuring mods. Read before any 
 ## Other mods kept out
 
 - Optimizer stacking: Recipe Essentials, FastBoot, MemGuard, AI Improvements, Structure Essentials, distant-entity freezers, Ixeris. C2ME OpenCL module (needs Java 25).
+- ISS: Create Additions (`iss_create_additions`) beside Arcane Kinetics: both `@Redirect` the same `AbstractMagicProjectile` impact call and the pack fails to boot. Arcane Kinetics is the one kept.
 - Mixin Helper (no fixes, wrong priority can corrupt worlds), Golden Tweaks (PolyForm-Noncommercial mixin pile).
 - Quark / Zeta, Integrated BOMD / Mowzie's / API / Patches, Gambling Craft.
 - Voxy and every Voxy port/compat (client jar is ARR).
@@ -49,15 +50,15 @@ Hard rules for adding, removing, updating, or configuring mods. Read before any 
 
 - Berezka's library on the 1.2.9.5 fix, not the beta.
 - Apotheosis 8.9.0 travels with Apokinetics 1.0.12, Compats 0.2.6, irons_apothic 2.2.8.
-- Tesseract API 1.12.24 + MI 2.5.14 + EI 1.16.5 + BK's Armaments `6.1.1-neoforge`: exact-pinned by `leylines_patches` (`0.2.13`).
+- Tesseract API 1.12.24 + MI 2.5.14 + EI 1.16.5 + BK's Armaments `6.1.1-neoforge`: exact-pinned by `leylines_patches` (`0.2.18`). It also exact-pins Create 6.0.10, Just Dire Things 1.5.7, Replication 1.2.8, Kryzenth 2.0.1, Singulo Arsenal 0.4.2, and TaCZ Pack Upgrader 2.1.3.
 - Building Gadgets 21.1.1 with Logistics Networks 1.18.0.
-- Projects with `allowModDistribution = false` (Simply More, Overgeared: Universal Compatibility, Farmer's Spell 'n Spell Book, Fresh Animations Extensions, Create Style Sophisticated Backpacks, Easy NPC, Mekanism: Atomic Additions, TACZ Bullet Proof Enchant, Cataclysm of Chaos, Simply Swords: Cataclysm, Cataclysm: SpellBosses, Applied Singulo, Singulo Arsenal, Industrial Foregoing: Additional, All of V, The Rename Compat Project, Compat Ice and Fire/CE + Epic Fight + WOM, Subterrous, Marvel Legacy, Create: Cola Factory - Flavor Workshop, Create: Sky Village from 0.0.41) use a direct CurseForge CDN `[download] url`, not `metadata:curseforge`, or `packwiz-installer` aborts.
+- Projects with `allowModDistribution = false` (Simply More, Overgeared: Universal Compatibility, Farmer's Spell 'n Spell Book, Fresh Animations Extensions, Create Style Sophisticated Backpacks, Easy NPC, Mekanism: Atomic Additions, TACZ Bullet Proof Enchant, Cataclysm of Chaos, Simply Swords: Cataclysm, Cataclysm: SpellBosses, Applied Singulo, Singulo Arsenal, Industrial Foregoing: Additional, The Rename Compat Project, Compat Ice and Fire/CE + Epic Fight + WOM, Subterrous, Marvel Legacy, Create: Cola Factory - Flavor Workshop, Create: Sky Village from 0.0.41, Eclipse Arcana, Resonant Arcana) use a direct CurseForge CDN `[download] url`, not `metadata:curseforge`, or `packwiz-installer` aborts.
 - Kept out: Infinity Cave (`minecraft = [1.21,1.21.1)` excludes 1.21.1 + overrides Overworld `dimension_type` / `noise_settings`), *Create Nuclear & Mekanism: Radiation* (`1.0` crashes `DEDICATED_SERVER` via `RuntimeDistCleaner` on `Screen` inside `CnmRadiationMod`; note `Create Nuclear` 2.0.2 `createnuclear` is a separate mod and **is** installed), Cataclysmic Arsenal (deferred — 82.6 MB + 5 SLM/shader libs).
 
 ## Sides that matter
 
 - `both`: JEI, MezzConfig, JEI QuickCraft, JEI Stuff, Connectivity, `leylines_patches`, KubeJS, server-logic optimizers, Another Config Manager (required on servers by Iskandert's Library / Replication AE2 Bridge), Loot Journal (`7.0.0` registers non-optional Fragmentum play payloads).
-- `client`: Epic Fight × Curios Compat (loads client classes on servers), Inventory Essentials, Just Enough Threads, AmbientSounds, CreativeCore.
+- `client`: JEI++, Epic Fight × Curios Compat (loads client classes on servers), Inventory Essentials, Just Enough Threads, AmbientSounds, CreativeCore.
 
 ## Configs to keep
 

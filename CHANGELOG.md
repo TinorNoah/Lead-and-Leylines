@@ -19,6 +19,36 @@ Minecraft 1.20.1 Forge history lives on branch `forge-1.20.1` (tag `archive/forg
 
 ### Removed
 
+## [0.3.9] - 2026-12-25
+
+### Added
+
+- **Bastion Zero**: new worlds now start in a hub built around the Shattered Rift Anchor, with an armory, an observatory, a containment lab, and a pedestal for each of the six Reality Keystones. Existing worlds are left alone.
+- Four people to talk to there: **Commander Vance**, **Archivist Lyra**, **Warden Kael**, and **Dr. Aris Solis**. What they tell you changes as you progress.
+- Every Keystone, Fracture Seal, Crown, Ark part, and lore item has its own artwork instead of a borrowed vanilla icon.
+- New magic for Iron's Spells: **Eclipse Arcana** (nine schools with bosses and structures), **Resonant Arcana** (over 170 spells), **Apex Arcana** (landscape-sized ultimates), and **Twilight Arcana** (spells dropped by Twilight Forest bosses).
+- **Arcane Kinetics**: mechanical spells, scroll automation, and a black-hole reactor for Create.
+- **Ars Arcane Matrix**: Source-powered machines, ore processing, storage, and logistics for Ars Nouveau.
+- **Immersive Gateways**: ancient gateways in the wild that link distant places.
+- **More Gateways**: 46 more craftable gateways for Gateways to Eternity.
+- JEI now shows structure loot and mobs (**JEI Structures**) and recipe trees with collapsible item groups (**JEI++**). The first start after updating takes about half a minute longer while structures are indexed.
+
+### Fixed
+
+- Fixed a server freeze that could happen when chunks holding AE2 or ExtendedAE machines unloaded.
+- Fixed a rare crash when an entity sat exactly on the centre of a moving Create contraption block.
+- **Just Dire Things**: machines with changed settings and Creature Catchers no longer duplicate items or mobs, sensors follow item filters, and Clickers can use sword sweeps.
+- Ars Nouveau machines can draw from and fill the **ME Source Jar**.
+- Machines can use tools locked behind Armageddon bosses. Players still have to beat the boss.
+- Fixed a crash when a machine hurt a villager or iron golem, and an occasional startup crash from Better End and Better Nether.
+- Kryzenth mob pages show up in JEI again.
+- TaCZ no longer warns about working gun packs every time you join a world.
+
+### Removed
+
+- **All of V**, so you no longer have to pick a race and class when you first join. Its Vesperia dimension, bosses, spells, and machines are gone too, including from existing worlds.
+- **ISS: Create Additions**. It cannot run beside Arcane Kinetics, which covers the same Create and Iron's Spells ground with more to build. Its blocks and spells are gone from existing worlds.
+
 ## [0.3.8] - 2026-12-24
 
 ### Added

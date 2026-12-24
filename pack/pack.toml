@@ -1,12 +1,12 @@
 name = "Lead and Leylines"
 author = "TinorNoah"
-version = "0.3.8"
+version = "0.3.9"
 pack-format = "packwiz:1.1.0"
 
 [index]
 file = "index.toml"
 hash-format = "sha256"
-hash = "febabd49d545d1f125aceeea499c79e2c998eedc75251c2573e7c6d770ab0ae9"
+hash = "c5289b80435d52c1849185705f04676f87ea73c1f68eb1a7bc7a953370b5b9a1"
 
 [versions]
 minecraft = "1.21.1"

@@ -64,10 +64,8 @@ Previously shortlisted during Phase 8 and explicitly deferred by the user (`"we 
 
 ## Phase D: Hub Construction, Assets & Balance Backlog
 
-1. **In-World Bastion Zero Build & Hub Template**:
-   - Build Bastion Zero's central Shattered Rift Anchor plaza + 4 NPC stations following [`docs/bastion-zero-hub.md`](../bastion-zero-hub.md), spawn the 4 invulnerable Easy NPC liaisons with Act I/II/III/Collision conditional dialogues, and export/bundle the hub build or Easy NPC `.npc.nbt` presets once verified in-game.
-2. **Custom Item Textures (Optional Visual Polish)**:
-   - The 29 `kubejs:*` items currently reuse clean vanilla parent models (`nether_star`, `golden_helmet`, `music_disc_5`, etc.). Replacing them with bespoke `16x16` / `32x32` assets under `pack/kubejs/assets/kubejs/` will immediately elevate Quest Book and JEI presentation (keep clear of blocks-atlas issues).
+1. **In-World Bastion Zero Build & Hub Template** — done: see [`docs/bastion-zero-hub.md`](../bastion-zero-hub.md).
+2. **Custom Item Textures** — done: all 37 `fractured_realities_items.js` items have their own `16x16` texture in `pack/kubejs/assets/kubejs/textures/item/`.
 3. **Hephaestus Forge Native Recipe Upgrade (Optional)**:
    - `kubejs:dormant_sovereigns_crown` currently binds 7 of the 12 Fracture Seals in a shapeless crafting ritual (with the other 5 Seals required inside Act III `ark_*` recipes). Once Forbidden & Arcanus's `forbidden_arcanus:hephaestus_forge` datapack schema is verified against the installed jar, upgrade `dormant_sovereigns_crown` to a true Hephaestus Forge ritual.
 4. **Playtest Balance & Existing `docs/TODO.md` Tuning**:

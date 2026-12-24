@@ -27,7 +27,6 @@ Each mod is listed once. Decision notes stay in [`docs/mods/`](../mods/manifest.
 | Let Me Sleep | `LetMeSleep-v21.1.0-mc1.21.1-NeoForge.jar` | both | `core`, `gameplay` | Customizable sleeping, waking, and bed rules. |
 | Open Together | `OpenTogether-v21.1.2-mc1.21.1-NeoForge.jar` | both | `core`, `gameplay` | Opens matching double doors, trapdoors, and fence gates together. |
 | Village Standing | `village_standing-neoforge-1.11.1-mc1.21.1.jar` | both | `core`, `gameplay` | Village reputation affecting trade prices and iron golem behavior. |
-| All of V | `allofv-1.0.0.jar` | both | `core`, `gameplay`, `world-data` | Kitchen-sink mod adding a wide variety of content. |
 
 ## NPCs and hub
 

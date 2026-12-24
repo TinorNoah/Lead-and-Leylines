@@ -1,0 +1,13 @@
+name = "Ars Arcane Matrix"
+filename = "ars_arcane_matrix-0.5.8.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "e08acd61aa09f8f85af3e95e8ea6f0147451a095"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9536832
+project-id = 1620690

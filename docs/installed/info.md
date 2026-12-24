@@ -14,6 +14,9 @@ Each mod is listed once. Decision notes stay in [`docs/mods/`](../mods/manifest.
 | JEI QuickCraft | `jei-quickcraft-1.21.1-neoforge-1.1.jar` | both | `addon`, `info`, `jei` | Craft from JEI with fewer clicks. |
 | JEI Stuff | `jeistuff-1.21.1-1.4.0.jar` | both | `addon`, `info`, `jei` | Extra JEI pages. |
 | Just Enough Resources (JER) | `JustEnoughResources-NeoForge-1.21.1-1.6.0.66.jar` | client | `addon`, `info`, `jei` | Mob drops and dungeon loot in JEI. |
+| JEI Structures(EMI/JEI) | `jei_structures-1.21.1-4.6.jar` | both | `addon`, `info`, `jei` | Structure biomes, mobs, and loot in JEI. |
+| HPSlib | `hpslib-1.21.1-neoforge-1.10.0.jar` | both | `library`, `info`, `jei` | Library JEI Structures needs. |
+| JEI++(JEI Plus) | `jei_plus_plus-1.1.2-1.21.1.jar` | client | `addon`, `info`, `jei` | Recipe trees, collapsible item groups, and scroll paging in JEI. |
 | Smithing Template Viewer for JEI/EMI | `smithingtemplateviewer-1.0.4.jar` | client | `addon`, `info`, `jei` | Smithing templates in JEI. |
 | Not Enough Recipe Book [NERB] | `nerb-neoforge-0.6.2.1-1.21.1.jar` | both | `core`, `info`, `optimizer`, `jei` | Removes the vanilla recipe book. |
 | Just Enough Threads [JEI Startup Optimize] | `justenoughthreads-0.15.0-1.21.1.jar` | client | `addon`, `info`, `jei`, `optimizer` | Builds the JEI search index off the main thread. |

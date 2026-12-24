@@ -1,0 +1,50 @@
+{
+  PresetMetadata:{
+    author:"Lead and Leylines",
+    category:"Bastion Zero",
+    created:1L,
+    modified:1L,
+    description:"",
+    entityTypeId:"easy_npc:humanoid",
+    name:"Warden Kael",
+    variantType:"KNIGHT_02",
+    version:"1.0.0"
+  },
+  data:{
+    id:"easy_npc:humanoid",
+    EasyNPCVersion:3,
+    CustomName:'{"text":"Warden Kael","color":"red"}',
+    CustomNameVisible:1b,
+    Invulnerable:1b,
+    PersistenceRequired:1b,
+    Rotation:[0.0f,0.0f],
+    VariantType:"KNIGHT_02",
+    SkinData:{Type:"DEFAULT"},
+    HandItems:[{id:"minecraft:iron_sword",count:1},{}],
+    HandDropChances:[0.0f,0.0f],
+    Attributes:[{Name:"minecraft:generic.knockback_resistance",Base:1.0d}],
+    ObjectiveData:{ObjectiveDataSet:[{Type:"LOOK_AT_PLAYER"},{Type:"LOOK_AT_RESET"}]},
+    ActionData:{ActionEventSet:{ON_INTERACTION:[{Type:"OPEN_DEFAULT_DIALOG"}]}},
+    DialogData:{
+      Type:"STANDARD",
+      DialogDataSet:[{
+        Label:"act1",
+        Name:"Warden Kael",
+        Priority:0,
+        Texts:[{Text:"Twelve Keepers bind the elements and lock the dimensional rifts. No Waystone, no Tempad, and no portal will let you skip them: Iron Colossus → Goblin Lord → Arion → Eldorath (Nether) → Zoranth → Elvenite Paladin (End) → Vaedric → Bringer of Doom."}]
+      },{
+        Label:"act2",
+        Name:"Warden Kael",
+        Priority:15,
+        Conditions:[{Type:"ADVANCEMENT",Name:"lead_leylines:act1_anchor_failed"}],
+        Texts:[{Text:"Hardmode is awake. The Calamities, Sanghor, Zoranth Zenith, and Nyxaris are on the hunt—and Qliphoth's anomalies just broke containment. Survive the Gauntlet of Rupture to claim Dominion."}]
+      },{
+        Label:"act3",
+        Name:"Warden Kael",
+        Priority:20,
+        Conditions:[{Type:"ADVANCEMENT",Name:"lead_leylines:act2_sovereigns_crown"}],
+        Texts:[{Text:"One final fight remains in the void: Zero-Point Purge. Rally your squad, craft the Reality Recompiler Core, and bring down the Ergosphere Leviathan and Nyxaris together."}]
+      }]
+    }
+  }
+}

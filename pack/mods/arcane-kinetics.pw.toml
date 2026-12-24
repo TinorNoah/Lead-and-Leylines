@@ -1,0 +1,13 @@
+name = "Arcane Kinetics"
+filename = "create-spellbook-1.21.1-neoforge-0.5.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "9bab21c1906a921a6a62d1a3862ac03420a65f63"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 10269010
+project-id = 1773802

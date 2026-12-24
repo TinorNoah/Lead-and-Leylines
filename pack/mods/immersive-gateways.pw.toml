@@ -1,0 +1,13 @@
+name = "Immersive Gateways"
+filename = "immersive_gateways-neoforge-0.0.8.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "dafc8704cf4a21dc3b470fb5685aaf9b33d3111e"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9877801
+project-id = 1307924

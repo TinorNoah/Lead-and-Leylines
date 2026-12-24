@@ -245,6 +245,10 @@ file = "config/iris.properties"
 hash = "17103cadee9de0513fa3fdb8b23569b80126f51160888c8f1945890072b53ba9"
 
 [[files]]
+file = "config/jei_structures-common.toml"
+hash = "64f5d03ff494c0ddc3ed2918f1cdd2653be0295ef92af2dbb0869658b725c797"
+
+[[files]]
 file = "config/justenoughthreads-client.toml"
 hash = "69b3badf2b126314c2f447568ba19c754a87e64af0b49838f32a1d70d52b59a1"
 
@@ -279,6 +283,10 @@ hash = "46e2a37a3e53f87267c6a5a61eff38334e65a38bd0b9a693fd18b078b4d93b2c"
 [[files]]
 file = "config/structurify.json"
 hash = "51b3106c735621eba9e4f819b8f53bc8858f2f6f6aec9f9292e75f315e6fac71"
+
+[[files]]
+file = "config/tacz-common.toml"
+hash = "8284f6a7319d7586378bf232fb59f5d8fac8679f994c65f21d5c8121be9aebfa"
 
 [[files]]
 file = "config/tacz_tactical_breaching-common.toml"
@@ -3386,6 +3394,22 @@ file = "global_packs/required_data/lead-leylines-fractured-realities/data/apothe
 hash = "5fd4b3e6f5c9c89d9e250b5cad0d30e71f66bed945221ea2934c65163c76e735"
 
 [[files]]
+file = "global_packs/required_data/lead-leylines-fractured-realities/data/easy_npc/preset/humanoid/commander_vance.npc.snbt"
+hash = "e3751fc3d0d26d226e7084c5da21e57c5e18db2266ce2e37014528e5de311fd4"
+
+[[files]]
+file = "global_packs/required_data/lead-leylines-fractured-realities/data/easy_npc/preset/humanoid/dr_aris_solis.npc.snbt"
+hash = "d641d46b6040da5d60e77e9871a6de750ecc32e50b85a8d88a6014bf273220e4"
+
+[[files]]
+file = "global_packs/required_data/lead-leylines-fractured-realities/data/easy_npc/preset/humanoid/warden_kael.npc.snbt"
+hash = "72a23e50289266a27f54f7bdda17e6c9ff8ce27d97525e9132515bbd144eb30e"
+
+[[files]]
+file = "global_packs/required_data/lead-leylines-fractured-realities/data/easy_npc/preset/humanoid_slim/archivist_lyra.npc.snbt"
+hash = "9f5c1cc1b2f8e685e7f4bcec398f1ff2df6885f3f71c26ce829a7eeaf2a75ba8"
+
+[[files]]
 file = "global_packs/required_data/lead-leylines-fractured-realities/data/lead_leylines/advancement/act1_anchor_failed.json"
 hash = "ce7f460680e1a929c9aeff7a00dc69e5052e0c2bf26e80913111486c9b436009"
 
@@ -3404,6 +3428,10 @@ hash = "ce7f460680e1a929c9aeff7a00dc69e5052e0c2bf26e80913111486c9b436009"
 [[files]]
 file = "global_packs/required_data/lead-leylines-fractured-realities/data/lead_leylines/advancement/collision_2_orbital.json"
 hash = "ce7f460680e1a929c9aeff7a00dc69e5052e0c2bf26e80913111486c9b436009"
+
+[[files]]
+file = "global_packs/required_data/lead-leylines-fractured-realities/data/lead_leylines/function/bastion_zero/build.mcfunction"
+hash = "39524d42bc3c2b58578c94b112826744133fea3d854ad5bb6a83af47141161ed"
 
 [[files]]
 file = "global_packs/required_data/lead-leylines-fractured-realities/data/lead_leylines/gateways/convergence_breach.json"
@@ -4578,12 +4606,164 @@ file = "icon.png"
 hash = "af694b4955ec87c469a0d858c797f0485f3dde4cf9a5508d1abff484a17dd054"
 
 [[files]]
+file = "kubejs/assets/kubejs/textures/entity/commander_vance.png"
+hash = "2a91cab0810b7958c7c6ec029ed7c1d800552978c2d5306882f8af43b1ea507a"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/item/ark_apex_genome.png"
+hash = "310f6dd33f2ad1443494b3048af17db6d821bc7f809cd1dc4b6a7a6b2975ec55"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/item/ark_biosphere_archive.png"
+hash = "9f4f196efa70e62080e0fa47d2563ecf801f073d0aea23def4f9f9b316ad22b5"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/item/ark_hull_grid.png"
+hash = "fafc4acba89fb2c14f3117d7440f3826eff49f3d78f00f2ba2f426d2323d2427"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/item/ark_singularity_engine.png"
+hash = "026f567c8de7b9e5cecdbe5e5c06554da01ede0903e43bacff70016e5f907403"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/item/dormant_sovereigns_crown.png"
+hash = "ce3d9ade003a65e3d565e7ae360aeac169f2016a62ab959ed051735f42203886"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/item/empowered_eye_of_fracture.png"
+hash = "e6198c4fe9a0765f1a8c79a456f3f964c5d2d39a61553d90e7bf7b703ba63afb"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/item/fracture_seal_blood.png"
+hash = "c7482e16ccee4960368ed3cc3440ce0c3fb5049d4d908c50fe34808ea710fe93"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/item/fracture_seal_calamity.png"
+hash = "ce3e4c278a2d5f059ff454d7c2169cc3c5abefa270b9fe5616bb00884a955440"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/item/fracture_seal_diamond.png"
+hash = "30d14f50b256396a9682c73016ba8d613cbc7fa4934e48ae23229bac2d3b7bfe"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/item/fracture_seal_doom.png"
+hash = "ff21872290e5a1d7653947bce15044ce63a83fdb17b7c40d1756c4a27efbe55f"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/item/fracture_seal_elvenite.png"
+hash = "7c8122cb011f84b87d468c0e08398ed13e53ff9fc1f343c98d9c09a8b3d1f41e"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/item/fracture_seal_emerald.png"
+hash = "09974b8c404e0e2d3ab407202b881123ab3c981be1dfa6f64fa647f97404825e"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/item/fracture_seal_gold.png"
+hash = "805e9cb503cd3b1db0da17b7a90a0a3a3335576a4976c1455c28e18fa1ff0d85"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/item/fracture_seal_iron.png"
+hash = "21a4cc2ee608159bb388537399817dea3eab7406836139b3856c112fe79d0d31"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/item/fracture_seal_netherite.png"
+hash = "3bdb4b40f0275ece593ee3bf33e9e522b693405d12b6a550de80fc7b7a24fc5d"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/item/fracture_seal_oblivion.png"
+hash = "663d14c867c5b987cedb3248edaa3414475566986e38826a0141af8e80d98490"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/item/fracture_seal_voiderite.png"
+hash = "099d06a8a0902afd29af5e9b673b9e9847c9f2ba65cae4d7207d168a81303086"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/item/fracture_seal_zenith.png"
+hash = "7ef82412acc6be90497a0e759d4c2dfca6aa8d7146a636d14accea29dccf709b"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/item/keystone_apex_catalyst.png"
+hash = "25f732d7dc10816c58f294024a3175aacaa915eaf211ccf169bed4997ed50596"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/item/keystone_bastion_core.png"
+hash = "76113b6f422e42fb3ede36746a7f8ffb5e78fca28c043b5d868caac3ecd14727"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/item/keystone_chromatic_prism.png"
+hash = "d2deb7bd0a525dfc331b806807d8a0c3b4ca5aa0ae928af3918cf23f355d3937"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/item/keystone_crucible_seal.png"
+hash = "f2b40dcfd0ff3667782ed711a8a45884b42955932f3441bc930964e0e26f2540"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/item/keystone_singularity_heart.png"
+hash = "2423df3b7c582f3116c6dfb436d1346884efd7a962006ad76a7399b77a527486"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/item/keystone_verdant_crown.png"
+hash = "9fe91828623732c260d9bd8a3f3ad58a5584e0791b66df2073188832c10cd755"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/item/leyline_anchor_core.png"
+hash = "9116aa1cf796feee2f20500ef30d33d3714a9df8751f12d09faf72b3a1be2794"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/item/lore_datapad_ark.png"
+hash = "b6bcdf20617d8f944317db9ef447500780ac32dbff180a97bb96ffc220956b19"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/item/lore_datapad_bastion.png"
+hash = "58c9646a57dd485ddcb28437e69efaf34a6d3506b8667c95b7139ada188ab784"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/item/lore_datapad_chromatic.png"
+hash = "70873a1598dce2c56a7a33bae684996229b67fe618f2081a297a9d125868c6fb"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/item/lore_datapad_failure.png"
+hash = "bc7704f45049d6ada7704c8424223f8bc97c9e6627ed16e847cf756094badfa8"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/item/lore_datapad_keepers.png"
+hash = "428d83cf6bfc7fd38968a9868f0dacdeeda743725c7afd2db2fcb9dc97b299f4"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/item/lore_tablet_crucible.png"
+hash = "4fc89720c152d621abf63dfb00e4c41493e1bd7b9e963a95c5ed34a2c8c783b5"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/item/lore_tablet_dominion.png"
+hash = "451a17ce917f2fff0b8898eed5078d288cba02e8dde9755074ffb0341505cc50"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/item/lore_tablet_verdant.png"
+hash = "598502c8d5528e9789b432ba61149825190fc50c31b656de172613662cc5bfc3"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/item/omniversal_core.png"
+hash = "efab06c7209a3ff6e7a3892f36c981642fb6bad4442b1c65ab79a689aa052e6e"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/item/reality_recompiler_core.png"
+hash = "f320f061326963f84099b8c27d557bdf5ed159646d1a70ea79440183ad83c774"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/item/shattered_anchor_fragment.png"
+hash = "65fbc655b59a04162ac7de83cf15bada50769233bd2dac67c09fa755508757ab"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/item/sovereigns_crown.png"
+hash = "cbbb93dffca7f4a42eed4e20f07dd4cc27879950a4cde8431bd2fa884b7a923a"
+
+[[files]]
 file = "kubejs/server_scripts/armageddon_gear_tags.js"
 hash = "372c3ff841f521ad094b4753724cba76e79a377c0f8823723ba719f1688f0299"
 
 [[files]]
 file = "kubejs/server_scripts/big_lost_city_spawn.js"
-hash = "c54c063ebceae149be26d6cc4c6c67784e283a35557b6239dc213bbee3f2b2d2"
+hash = "b4d8291b2bd4b6afd4a9b7530f7c55ae69c37336febdcdcfed834cf74e6be95a"
 
 [[files]]
 file = "kubejs/server_scripts/deployable_airbase.js"
@@ -4603,7 +4783,7 @@ hash = "c1f996ba45f26d4022f4afa99eb8604b46e0ba7c68fc4e6b2df21eabb228a802"
 
 [[files]]
 file = "kubejs/server_scripts/tag_fixes.js"
-hash = "a0308c828dedc8cb4c2a6d8ad55abc45c42361c4d0add1aefa5a27bea14b57ba"
+hash = "e5486bae2231a52a3e676720cd10bdd81ef8d15f8fb7ada9e3ca93c3161cbb61"
 
 [[files]]
 file = "kubejs/startup_scripts/deployable_airbase.js"
@@ -4611,7 +4791,7 @@ hash = "44c8c97377d8bd089bdeca4ecec529c2cc81d1dd8719a6e2702885f07dc2fc37"
 
 [[files]]
 file = "kubejs/startup_scripts/fractured_realities_items.js"
-hash = "00b2678e3e7d48c18afb73389d5cd5e297fa873c5abd4173ee60dafead7f26c5"
+hash = "1bc4c8cdfc47c684635327baa9c6d6c663b2a40ce8f4cca1439e2a21911c04c8"
 
 [[files]]
 file = "mods/aaa-particles.pw.toml"
@@ -4724,11 +4904,6 @@ hash = "c9027529928d0c25dbec9b6029c59282260e5ef7eb89c903ff0c80d81be2c54f"
 metafile = true
 
 [[files]]
-file = "mods/all-of-v.pw.toml"
-hash = "b72120bc224d2120ab608e2fdd9ba2920695e58226c163d07b36a1cad5d025e0"
-metafile = true
-
-[[files]]
 file = "mods/alltheleaks.pw.toml"
 hash = "086cb09b402389a49e01f984e1898dd688b490fba4c42fef9ca274b5dc5f648a"
 metafile = true
@@ -4781,6 +4956,11 @@ metafile = true
 [[files]]
 file = "mods/anthology.pw.toml"
 hash = "0a0b2dcf9925d6dba84763060fc2b1b769e1e100c89ef77180263aec6d10bd65"
+metafile = true
+
+[[files]]
+file = "mods/apex-arcana-irons-spells-n-spellbooks-addon.pw.toml"
+hash = "09ca8ce081539d48af5c0587b6dcf9fad375c139230af053cbc0ff26f6407c86"
 metafile = true
 
 [[files]]
@@ -4924,6 +5104,11 @@ hash = "40cc9a12132ee9064b35daa434c478c9fe70c55f80789bb7a02eccb9d7bd954e"
 metafile = true
 
 [[files]]
+file = "mods/arcane-kinetics.pw.toml"
+hash = "dfb7105aed3a9a0b5a44b05c847c8b48207570498a845e46cdd3c42bd7eca1fb"
+metafile = true
+
+[[files]]
 file = "mods/arcanemag.pw.toml"
 hash = "d85a9b1549f95eaf80a6cd06db71f39a3d1c8a3d034835d81623e0d733d1e234"
 metafile = true
@@ -4951,6 +5136,11 @@ metafile = true
 [[files]]
 file = "mods/ars-additions.pw.toml"
 hash = "f8a7231f4a7a3276e6f3437c513ca3dc1df1cc78c96b0c31d0baeb43e1ad9650"
+metafile = true
+
+[[files]]
+file = "mods/ars-arcane-matrix.pw.toml"
+hash = "b1f714b9d2a661e9b33f733d2ec98b1a4f5675104ab3a98d76ef279a03c956b3"
 metafile = true
 
 [[files]]
@@ -5624,11 +5814,6 @@ hash = "a39536792d03d3d68c0f03dc847d30196b0942c59573152fa305700c13d76fbc"
 metafile = true
 
 [[files]]
-file = "mods/create-spellworks-irons-spells-n-spellbooks.pw.toml"
-hash = "148524955036b90e4544e8f053805154feb6e45d3b7e6f6cc70e7b1a71f9e70c"
-metafile = true
-
-[[files]]
 file = "mods/create-tfmg-x-sbw.pw.toml"
 hash = "9b2c79d4c65834d66668183e6b2e7d8a1310586bdfa099aad3e04110002f7757"
 metafile = true
@@ -5791,6 +5976,11 @@ metafile = true
 [[files]]
 file = "mods/easy-npc.pw.toml"
 hash = "fa072d49fbe1912dfc781cfe927e2d38ea736a3d615369cf3bf3da1de8e61b37"
+metafile = true
+
+[[files]]
+file = "mods/eclipse-arcana-irons-spells-addon.pw.toml"
+hash = "58a51af546a20a80e2bbe44a21fc3684c1838e9301f8345e8c4fb7b40c504146"
 metafile = true
 
 [[files]]
@@ -6289,6 +6479,11 @@ hash = "bb45fd8d63908c2c96b96d6b863a748b0d673b37310af207bb352c007af05dd0"
 metafile = true
 
 [[files]]
+file = "mods/hpslib.pw.toml"
+hash = "c61976bb7ea553d4ca738d557ae277a89bbd95cc3b949937a7fa94ddea251214"
+metafile = true
+
+[[files]]
 file = "mods/hyrule-terrors.pw.toml"
 hash = "1baeea41643f1d6fa7e4488193738c1a36bc1193366fa615e029b481dac743f9"
 metafile = true
@@ -6316,6 +6511,11 @@ metafile = true
 [[files]]
 file = "mods/immediatelyfast.pw.toml"
 hash = "87d5822fd5757378e66eb480206d9a5b20d6b26be6700afa8c2b08c5898ab80b"
+metafile = true
+
+[[files]]
+file = "mods/immersive-gateways.pw.toml"
+hash = "9cf06a2c4438e8051ad86855cb04c4987da82693c7a76f8cb0444d016b66f473"
 metafile = true
 
 [[files]]
@@ -6434,8 +6634,18 @@ hash = "767cac8c5fcf8b072571492c3f820e19cbd596e5706f1d28a189b9f494cac388"
 metafile = true
 
 [[files]]
+file = "mods/jei-plus-plus.pw.toml"
+hash = "fda470f64fca8a74ce2cbecf1ab706b6d5a4299a2d8de6cba14c263b679887ac"
+metafile = true
+
+[[files]]
 file = "mods/jei-quickcraft.pw.toml"
 hash = "ed4c0ca5113f8c7f259ed496f7229918b083de5ec27f45e4301ce08fe0a6d23a"
+metafile = true
+
+[[files]]
+file = "mods/jei-structures.pw.toml"
+hash = "80930cd4aef46c141102a3a046acbbdb8fe4b73f42fff122b2492524bf0f301e"
 metafile = true
 
 [[files]]
@@ -6570,7 +6780,7 @@ metafile = true
 
 [[files]]
 file = "mods/leylines-patches.pw.toml"
-hash = "6a13b4bd7d392498092b2779783e242bcd651b9c3332bf64e3f5b223a6595553"
+hash = "9ef6947c723bfb6f45f893ed27e7253372c9d2b9f647fbf965fe16124eecd762"
 metafile = true
 
 [[files]]
@@ -6906,6 +7116,11 @@ metafile = true
 [[files]]
 file = "mods/moogs-structure-lib.pw.toml"
 hash = "df15d5b82461bad0c7307407ca063cfb075dd21269dfeddcfffc4bac11fa11c8"
+metafile = true
+
+[[files]]
+file = "mods/more-gateways.pw.toml"
+hash = "5542c695d2dc919db82a2829e8e786f7d96eecee680af935f947b06fbe425282"
 metafile = true
 
 [[files]]
@@ -7286,6 +7501,11 @@ metafile = true
 [[files]]
 file = "mods/replication.pw.toml"
 hash = "e0d3db92ec5e25b1dbfb8f62b3d5c21008b37e09b90516fc8b8249d52a508666"
+metafile = true
+
+[[files]]
+file = "mods/resonant-arcana.pw.toml"
+hash = "8fa3de537f6c6a51c41d6a98338a96634ed7ada53cdafcea2e0c450c81132e10"
 metafile = true
 
 [[files]]
@@ -7761,6 +7981,11 @@ metafile = true
 [[files]]
 file = "mods/tw-resurrection.pw.toml"
 hash = "ef9e0f93cd87d638dd7691cd7a6e360e5bff7c7a57e3494927cf7f12cc45537b"
+metafile = true
+
+[[files]]
+file = "mods/twilight-arcana.pw.toml"
+hash = "d29baca75d67e31ec33744d65ea576342f79399df3c92005aa8ef56a1251fd00"
 metafile = true
 
 [[files]]

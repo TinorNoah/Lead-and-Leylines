@@ -9,6 +9,7 @@ Each mod is listed once. Decision notes stay in [`docs/mods/`](../mods/manifest.
 | Mod | File | Side | Tags | What it adds |
 |---|---|---|---|---|
 | Waystones | `waystones-neoforge-1.21.1-21.1.48.jar` | both | `core`, `transport` | Teleport stones. |
+| Immersive Gateways | `immersive_gateways-neoforge-0.0.8.jar` | both | `core`, `transport`, `structure`, `world-data` | Ancient gateways in the wild that link distant places. |
 | Elytra Slot | `elytraslot-neoforge-9.0.2+1.21.1.jar` | both | `core`, `transport` | Elytra in a Curios slot. |
 | OpenBlocks Elevator | `elevatorid-neoforge-1.21.1-1.11.4.jar` | both | `core`, `transport`, `world-data` | Elevator blocks. Jump or sneak to change floors. |
 | Tempad | `tempad-1.21.1-3.0.4-all.jar` | both | `core`, `transport`, `world-data` | Pocket time-door travel. |

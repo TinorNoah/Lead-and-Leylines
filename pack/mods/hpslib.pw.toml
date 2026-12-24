@@ -1,0 +1,13 @@
+name = "HPSlib"
+filename = "hpslib-1.21.1-neoforge-1.10.0.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "ce410b59b63dff91de5ed0299bef2239e7aaf706"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 10574795
+project-id = 1852767

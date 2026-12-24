@@ -1,10 +1,10 @@
 # Lead and Leylines — mod manifest
 
-Generated from `pack/mods/*.pw.toml`, [`docs/installed/catalog.toml`](../installed/catalog.toml), and local jar metadata (`META-INF/neoforge.mods.toml`) for pack `v0.3.7` (Minecraft `1.21.1`, NeoForge `21.1.268`).
+Generated from `pack/mods/*.pw.toml`, [`docs/installed/catalog.toml`](../installed/catalog.toml), and local jar metadata (`META-INF/neoforge.mods.toml`) for pack `v0.3.8` (Minecraft `1.21.1`, NeoForge `21.1.268`).
 
-- **Total mod jars in `pack/mods/`:** 669 (`both`: 574, `client`: 95, `server`: 0).
-- **Interactive browser & full asset catalog** (696 catalogued entries: 669 mods + 17 resource packs + 6 TaCZ packs + 4 Point Blank packs): [`docs/installed/README.md`](../installed/README.md).
-- **Version metadata anomalies flagged below:** 11 (TOML `unknown` or TOML-vs-filename disagreement).
+- **Total mod jars in `pack/mods/`:** 678 (`both`: 582, `client`: 96, `server`: 0).
+- **Interactive browser & full asset catalog** (705 catalogued entries: 678 mods + 17 resource packs + 6 TaCZ packs + 4 Point Blank packs): [`docs/installed/README.md`](../installed/README.md).
+- **Version metadata anomalies flagged below:** 10 (TOML `unknown` or TOML-vs-filename disagreement).
 - **Verification:** run `python3 scripts/mod_inventory.py --check` (and `--write` to regenerate after mod changes).
 - Decision logs: [rules.md](rules.md), [performance.md](performance.md), [utility.md](utility.md), [storage.md](storage.md), [nether.md](nether.md), [worldgen.md](worldgen.md), [content.md](content.md), [configs.md](configs.md).
 
@@ -34,7 +34,6 @@ Generated from `pack/mods/*.pw.toml`, [`docs/installed/catalog.toml`](../install
 | `akashic-tome.pw.toml` | `akashictome` | Akashic Tome | `1.8-30` | `AkashicTome-1.8-30.jar` | CurseForge 250577 / 7773841 | `both` | gameplay | One book that holds other books. |
 | `alchemistry.pw.toml` | `alchemistry` | Alchemistry | `2.4.5` | `alchemistry-1.21.1-2.4.5.jar` | CurseForge 293425 / 8234610 | `both` | resources | Chemical elements and compounds. |
 | `alchemylib.pw.toml` | `alchemylib` | AlchemyLib | `1.1.6` | `alchemylib-1.21.1-1.1.6.jar` | CurseForge 293426 / 8234606 | `both` | resources | Library Alchemistry needs. |
-| `all-of-v.pw.toml` | `allofv` | All of V | `1.0.0` | `allofv-1.0.0.jar` | CDN 10479665 | `both` | gameplay | Kitchen-sink mod adding a wide variety of content. |
 | `alltheleaks.pw.toml` | `alltheleaks` | All The Leaks | `1.1.16+1.21.1-neoforge` | `alltheleaks-1.1.16-1.21.1-neoforge.jar` | CurseForge 1091339 / 9498307 | `both` | stability | Patches known memory leaks. |
 | `almanac-lib.pw.toml` | `almanac` | Almanac | `1.26.11.1` | `almanac-neoforge-1.21.1-1.26.11.1.jar` | CurseForge 1115285 / 9415978 | `both` | performance | Library Let Me Despawn needs. |
 | `almostunified.pw.toml` | `almostunified` | AlmostUnified | `1.21.1-1.5.0` | `almostunified-neoforge-1.21.1-1.5.0.jar` | CurseForge 633823 / 10435418 | `both` | resources | Points duplicate ores and ingots at one recipe. |
@@ -46,6 +45,7 @@ Generated from `pack/mods/*.pw.toml`, [`docs/installed/catalog.toml`](../install
 | `animal-pens.pw.toml` | `animal_pen` | Animal Pen | `2.6.0` | `animal_pen-neoforge-1.21-2.6.0.jar` | CurseForge 1206722 / 10385268 | `both` | mobs | Stores farm animals in pens so they stop ticking. |
 | `another-config-manager.pw.toml` | `another_config_manager` | Another Config Manager | `1.1.0.0.0` | `another_config_manager-1.1.0.0.0-neoforge-1.21.1.jar` | CurseForge 1719301 / 9838143 | `both` | client | In-game browser and editor for every mod config. Required on servers by Iskandert's Library. |
 | `anthology.pw.toml` | `anthology` | Anthology | `1.2.1+1.21.1-neoforge` | `anthology-1.2.1-1.21.1-neoforge.jar` | CurseForge 1741821 / 10453751 | `both` | combat | Gravity, portal, and time-dilation API used by Integrated Superheroes. |
+| `apex-arcana-irons-spells-n-spellbooks-addon.pw.toml` | `grandsigil` | Apex Arcana | `1.6.2` | `grandsigil-1.21.1-neoforge-1.6.2.jar` | CurseForge 1677981 / 9919575 | `both` | magic | Landscape-sized ultimate spells for every school. |
 | `apokinetics.pw.toml` | `apokinetics` | Apokinetics | `1.0.12` | `apokinetics-1.0.12.jar` | CurseForge 1606442 / 9391726 | `both` | magic | Apotheosis on Create machines. |
 | `apotheosis-balance-configurator.pw.toml` | `apotheosis_balance` | Apotheosis Balance Configurator | `2.1.0` | `apotheosis_balance-1.21.1-2.1.0.jar` | CurseForge 1379530 / 8210944 | `both` | magic | Affix numbers in a config. |
 | `apotheosis-modern-ragnarok.pw.toml` | `apotheosis_modern_ragnarok` | Apotheosis Modern Ragnarok: Zero | `8.1.1` | `apotheosis_modern_ragnarok-neoforge-1.21.1-tacz1.2.0_hotfix-8.1.1.jar` | CurseForge 966582 / 10544675 | `both` | weapons | Apotheosis affixes on TaCZ guns. |
@@ -74,12 +74,14 @@ Generated from `pack/mods/*.pw.toml`, [`docs/installed/catalog.toml`](../install
 | `applied-tacz.pw.toml` | `appliedtacz` | AppliedTaCZ | `19.1.0` | `AppliedTaCZ-1.21.1-19.1.0.jar` | CurseForge 1511859 / 9606124 | `both` | weapons | Crafts and stores TaCZ guns in Applied Energistics. |
 | `aquamirae-nouveau.pw.toml` | `aquamirae_nouveau` | Aquamirae & Nouveau | `0.1.4` | `aquamirae-nouveau-0.1.4-mc1.21.1-neoforge.jar` | CurseForge 1767657 / 10212459 | `both` | magic | Aquamirae deep-sea powers as Ars Nouveau glyphs. |
 | `aquamirae.pw.toml` | `aquamirae` | Aquamirae | `7.2.13` | `aquamirae-neoforge-1.21.1-7.2.13.jar` | CurseForge 536254 / 9228645 | `both` | bosses | Ocean bosses and the maze. |
+| `arcane-kinetics.pw.toml` | `create_spellbook` | Arcane Kinetics | `0.5.1` | `create-spellbook-1.21.1-neoforge-0.5.1.jar` | CurseForge 1773802 / 10269010 | `both` | magic | Mechanical spells, scroll automation, and black-hole reactors on Create. |
 | `arcanemag.pw.toml` | `arcane_mag` | ArcaneMag | `1.21.1-1.1.1` | `arcane_mag-1.21.1-1.1.1.jar` | CurseForge 1612220 / 8870209 | `both` | weapons | Triggers Iron's Spells casts and mana magazines from TaCZ guns. |
 | `archaion.pw.toml` | `archaion` | Archaion | `1.21.1-1.4.5` | `archaion-1.21.1-1.4.5.jar` | CurseForge 1620396 / 10196718 | `both` | mobs | Fallen-age deepslate mobs, Ancient Keep, Archaic Raid, and Last of Deepslate boss. |
 | `architectury-api.pw.toml` | `architectury` | Architectury | `13.0.12` | `architectury-13.0.12-neoforge.jar` | CurseForge 419699 / 9608861 | `both` | libraries | API the FTB mods and several others share. |
 | `armageddon-tooltips.pw.toml` | `armageddontooltips` | Armageddon Tooltips | `1.0.0` | `armageddontooltips-1.0.0.jar` | CurseForge 1627435 / 8519061 | `both` | bosses | Labels which Armageddon tier a tool or armor piece belongs to. |
 | `armageddon.pw.toml` | `armageddon_mod` | Armageddon | `3.3.0` | `Armageddon-for-NeoForge-1.21.1-v3.3.0d-Polished.jar` | CurseForge 1110642 / 9651621 | `both` | bosses | Progression-gating boss chain (12+ Keepers & Calamities) with tiered weapons and armor. |
 | `ars-additions.pw.toml` | `ars_additions` | Ars Additions | `1.21.1-21.4.0` | `ars_additions-1.21.1-21.4.0.jar` | CurseForge 974408 / 10258461 | `both` | magic | Extra Ars blocks and items. |
+| `ars-arcane-matrix.pw.toml` | `ars_arcane_matrix` | Ars Arcane Matrix | `0.5.8` | `ars_arcane_matrix-0.5.8.jar` | CurseForge 1620690 / 9536832 | `both` | magic | Source machines, ore processing, and Ars storage and logistics. |
 | `ars-conflux.pw.toml` | `ars_conflux` | Ars Conflux | `0.1.59` | `ars-conflux-0.1.59-mc1.21.1-neoforge.jar` | CurseForge 1737308 / 10212440 | `both` | magic | Library powering boss-ability Ars Nouveau glyph addons. |
 | `ars-controle.pw.toml` | `ars_controle` | Ars Controle | `1.21.1-1.6.16` | `ars_controle-1.21.1-1.6.16.jar` | CurseForge 1061812 / 8847869 | `both` | magic | Spell control and filters. |
 | `ars-creo.pw.toml` | `ars_creo` | Ars Creo | `5.4.0` | `ars_creo-1.21.1-5.4.0.jar` | CurseForge 575698 / 8139067 | `both` | magic | Ars machines on Create. |
@@ -214,7 +216,6 @@ Generated from `pack/mods/*.pw.toml`, [`docs/installed/catalog.toml`](../install
 | `create-ore-excavation.pw.toml` | `createoreexcavation` | Create Ore Excavation | `1.6.8` | `createoreexcavation-1.21-1.6.8.jar` | CurseForge 649832 / 7199305 | `both` | create | Drill veins of ore with Create. |
 | `create-shimmer.pw.toml` | `create_shimmer` | Create: Shimmer | `1.3.1` | `create-shimmer-1.3.1.jar` | CurseForge 1289504 / 8640618 | `both` | create | Compatibility bridge between Create and The Twilight Forest. |
 | `create-sky-village.pw.toml` | `create_sky_village` | Create: Sky Village | `0.0.41` | `create_sky_village-0.0.41-neoforge-1.21.1.jar` | CDN 10504897 | `both` | structures | Villages made of Create blocks. |
-| `create-spellworks-irons-spells-n-spellbooks.pw.toml` | `iss_create_additions` | ISS: Create Additions | `2.19.6 (⚠ filename: 1.4)` | `ISS-Create-Additions-1.4.jar` | CDN 904982 | `both` | magic | Create spell tools. |
 | `create-tfmg-x-sbw.pw.toml` | `tfmg_aircraft_fuel` | TFMG Aircraft Fuel | `1.0.0` | `tfmg_aircraft_fuel-1.0.0.jar` | CurseForge 1761733 / 9300384 | `both` | weapons | Lets TFMG Kerosene fuel Superb Warfare vehicles via a fuel dispenser. |
 | `create-threaded-trains.pw.toml` | `createthreadedtrains` | Create: Threaded Trains | `1.0.0` | `createthreadedtrains-neoforge-1.21.1-1.0.0.jar` | CurseForge 1381890 / 7208558 | `both` | create | Train scheduling off the main thread. |
 | `create-timeless-and-classics-zero-tacz-port.pw.toml` | `tacz_c` | Timeless and Classics Zero: Creatified | `1.0.2+neoforge.1.21.1` | `tacz_c-1.0.2+neoforge.1.21.1.jar` | CurseForge 1542760 / 8087867 | `both` | weapons | Create recipes for TaCZ. |
@@ -248,6 +249,7 @@ Generated from `pack/mods/*.pw.toml`, [`docs/installed/catalog.toml`](../install
 | `easy-npc-config-ui.pw.toml` | `easy_npc_config_ui` | Easy NPC: Config UI | `7.24.0` | `easy_npc_config_ui-neoforge-1.21.1-7.24.0.jar` | CurseForge 1214728 / 10507461 | `both` | gameplay | Configuration interface for Easy NPC. |
 | `easy-npc-core.pw.toml` | `easy_npc` | Easy NPC | `7.24.0` | `easy_npc-neoforge-1.21.1-7.24.0.jar` | CurseForge 1308987 / 10507408 | `both` | gameplay | Core runtime library Easy NPC needs. |
 | `easy-npc.pw.toml` | `easy_npc_bundle` | Easy NPC: Bundle | `7.23.0` | `easy_npc_bundle-neoforge-1.21.1-7.23.0.jar` | CDN 10435642 | `both` | gameplay | Custom interactive NPCs with dialogues, skins, and shops. |
+| `eclipse-arcana-irons-spells-addon.pw.toml` | `eclipse_arcana` | Eclipse Arcana | `1.8.0` | `eclipse_arcana-1.8.0.jar` | CDN 10366457 | `both` | magic | Nine new spell schools with their own bosses and structures. |
 | `ecliptic-seasons-bundles.pw.toml` | `eclipticseasons_bundles` | Ecliptic Seasons : Bundles | `0.18.1` | `EclipticSeasons-Bundles-0.18.1.jar` | CurseForge 1449802 / 8980702 | `both` | seasons | Season data bundles. |
 | `ecliptic-seasons-multimod-patch.pw.toml` | `eclipticseasons_multimodpatch` | Ecliptic Seasons: MultiMod Patch | `0.32.2` | `Ecliptic-Seasons-MultiMod-Patch-1.21.1-neoforge-0.32.2.jar` | CurseForge 1316748 / 10399677 | `both` | seasons | Season behavior with other mods. |
 | `ecliptic-seasons.pw.toml` | `eclipticseasons` | Ecliptic Seasons | `0.15.6.2` | `EclipticSeasons-1.21.1-neoforge-0.15.6.2.jar` | CurseForge 1118306 / 10399774 | `both` | seasons | 24 solar-term seasons, weather, and snow. |
@@ -347,12 +349,14 @@ Generated from `pack/mods/*.pw.toml`, [`docs/installed/catalog.toml`](../install
 | `hephaestus-forge.pw.toml` | `hephaestus` | Hephaestus Forge | `1.1.0` | `hephaestus-neoforge-1.21.1-1.1.0.jar` | CurseForge 1542467 / 10401389 | `both` | resources | Melts down ores and gear into molten material. |
 | `hephaestus-tools.pw.toml` | `hephaestus_tools` | Hephaestus Tools | `1.1.0` | `hephaestus_tools-neoforge-1.21.1-1.1.0.jar` | CurseForge 1725286 / 10401373 | `both` | resources | Modular tools cast in the Hephaestus Forge. |
 | `heyberryshutup.pw.toml` | `heyberryshutup` | Hey Berry! SHUT UP | `1.21.0-2.0.4` | `heyberryshutup-1.21.0-2.0.4.jar` | CurseForge 634227 / 5517177 | `both` | gameplay | Villagers stop taking berry bush damage. |
+| `hpslib.pw.toml` | `hpslib` | HPSlib | `1.10.0` | `hpslib-1.21.1-neoforge-1.10.0.jar` | CurseForge 1852767 / 10574795 | `both` | info | Library JEI Structures needs. |
 | `hyrule-terrors.pw.toml` | `hyrule_terrors` | Hyrule Terrors | `3.1.2-1.21.1` | `Hyrule_Terrors-neoforge-3.1.2-1.21.1.jar` | CurseForge 1216095 / 10237465 | `both` | mobs | Zelda-inspired BOTW/TOTK mobs, bosses, armor, and iconic weapons. |
 | `iceandfire-ce.pw.toml` | `iceandfire` | Ice And Fire Community Edition | `2.2.3` | `IceAndFireCE-1.21.1-neoforge-2.2.3.jar` | CurseForge 1040076 / 10404828 | `both` | mobs | Dragons, mythical creatures, Dread Queen, and lairs. Community Edition. |
 | `iceberg.pw.toml` | `iceberg` | Iceberg | `1.3.3` | `Iceberg-1.21.1-neoforge-1.3.3.jar` | CurseForge 520110 / 10170717 | `both` | info | Library Equipment Compare and Item Borders use. |
 | `illager-arena.pw.toml` | `illager_arena` | Illager Arena | `1.0.1` | `illager_arena-1.0.1-neoforge-1.21.1.jar` | CurseForge 1358983 / 7077445 | `both` | structures | Giant desert Illager arena filled with vanilla illagers and loot. |
 | `illager-invasion.pw.toml` | `illagerinvasion` | Illager Invasion | `21.1.6` | `IllagerInvasion-v21.1.6-1.21.1-NeoForge.jar` | CurseForge 891324 / 6492670 | `both` | mobs | 12 illager types, the Invoker boss, and 5 illager structures. |
 | `immediatelyfast.pw.toml` | `immediatelyfast` | ImmediatelyFast | `1.6.15+1.21.1` | `ImmediatelyFast-NeoForge-1.6.15+1.21.1.jar` | CurseForge 686911 / 9165518 | `client` | rendering | Faster immediate-mode rendering. |
+| `immersive-gateways.pw.toml` | `immersive_gateways` | Immersive Gateways | `0.0.8` | `immersive_gateways-neoforge-0.0.8.jar` | CurseForge 1307924 / 9877801 | `both` | transport | Ancient gateways in the wild that link distant places. |
 | `in-control.pw.toml` | `incontrol` | InControl | `1.21-10.5.0` | `incontrol-1.21-10.5.0.jar` | CurseForge 257356 / 10471864 | `both` | mobs | Configurable mob spawn rules by tier, biome, and distance. |
 | `industrial-foregoing-additional.pw.toml` | `industrialforegoingadditional` | Industrial Foregoing Additional | `1.2.2` | `industrialforegoingadditional-1.2.2.jar` | CDN 8624805 | `both` | automation | Additional machines and tiers for Industrial Foregoing. |
 | `industrial-foregoing-extra.pw.toml` | `industrialforegoingextra` | Industrial Foregoing Extra | `2101.1-build.5` | `industrialforegoingextra-2101.1-build.5.jar` | CurseForge 1702552 / 10465362 | `both` | automation | More Industrial Foregoing machines. |
@@ -376,7 +380,9 @@ Generated from `pack/mods/*.pw.toml`, [`docs/installed/catalog.toml`](../install
 | `jade.pw.toml` | `jade` | Jade | `15.11.0+neoforge` | `Jade-1.21.1-NeoForge-15.11.0.jar` | CurseForge 324717 / 10124526 | `both` | info | Block and entity overlay. |
 | `jadens-nether-expansion-delight.pw.toml` | `jadensnetherexpansiondelight` | Jaden's Nether Expansion Delight | `1.21.1-1.0.4a-neoforge` | `jadensnetherexpansiondelight-1.21.1-1.0.4a-neoforge.jar` | CurseForge 1190275 / 8232964 | `both` | food | Foods from Jaden's Nether Expansion. |
 | `jadens-nether-expansion.pw.toml` | `netherexp` | Jaden's Nether Expansion | `2.4.1` | `Jadens-Nether-Expansion-2.4.1.jar` | CurseForge 1111833 / 8707156 | `both` | nether | Nether biomes, mobs, and blocks. |
+| `jei-plus-plus.pw.toml` | `jei_plus_plus` | JEI++ | `1.1.2-1.21.1` | `jei_plus_plus-1.1.2-1.21.1.jar` | CurseForge 1645653 / 10079658 | `client` | info | Recipe trees, collapsible item groups, and scroll paging in JEI. |
 | `jei-quickcraft.pw.toml` | `jeiquickcraft` | JEI QuickCraft | `2.1.0 (⚠ filename: 1.1)` | `jei-quickcraft-1.21.1-neoforge-1.1.jar` | CurseForge 1520978 / 9016974 | `both` | info | Craft from JEI with fewer clicks. |
+| `jei-structures.pw.toml` | `jei_structures` | JEI Structures | `4.6` | `jei_structures-1.21.1-4.6.jar` | CurseForge 1568462 / 10189033 | `both` | info | Structure biomes, mobs, and loot in JEI. |
 | `jei-stuff.pw.toml` | `jeistuff` | Just Enough Stuff | `1.21.1-1.4.0` | `jeistuff-1.21.1-1.4.0.jar` | CurseForge 978621 / 9533556 | `both` | info | Extra JEI pages. |
 | `jei.pw.toml` | `jei` | Just Enough Items | `19.76.1.484` | `jei-1.21.1-neoforge-19.76.1.484.jar` | CurseForge 238222 / 9882346 | `both` | info | Recipe viewer. |
 | `jet-just-enough-tacz.pw.toml` | `just_enough_tacz` | Just Enough TaCZ | `1.2.0` | `just_enough_tacz-1.2.0.jar` | CurseForge 1536413 / 8180476 | `client` | weapons | Config to disable or hide specific TaCZ guns and addon packs without editing zips. |
@@ -403,7 +409,7 @@ Generated from `pack/mods/*.pw.toml`, [`docs/installed/catalog.toml`](../install
 | `lendercataclysm.pw.toml` | `cataclysm` | L_Ender's Cataclysm 1.21.1 | `3.33` | `L_Ender's Cataclysm 1.21.1-3.33.jar` | CurseForge 551586 / 8931182 | `both` | bosses | Massive boss dungeons, ancient bosses, and high-tier weapons. |
 | `let-me-despawn.pw.toml` | `letmedespawn` | LetMeDespawn | `1.26.11.1` | `letmedespawn-neoforge-1.21.1-1.26.11.1.jar` | CurseForge 663477 / 9415983 | `both` | performance | Lets persistent mobs despawn. |
 | `let-me-sleep.pw.toml` | `letmesleep` | Let Me Sleep | `21.1.0` | `LetMeSleep-v21.1.0-mc1.21.1-NeoForge.jar` | CurseForge 322764 / 8351869 | `both` | gameplay | Customizable sleeping, waking, and bed rules. |
-| `leylines-patches.pw.toml` | `leylines_patches` | Lead and Leylines Patches | `0.2.16` | `leylines-patches-0.2.16.jar` | Direct URL | `both` | stability | Pack-owned fixes for confirmed mod conflicts. |
+| `leylines-patches.pw.toml` | `leylines_patches` | Lead and Leylines Patches | `0.2.18` | `leylines-patches-0.2.18.jar` | Direct URL | `both` | stability | Pack-owned fixes for confirmed mod conflicts. |
 | `library-ferret.pw.toml` | `libraryferret` | Library ferret | `4.0.0` | `libraryferret-neoforge-1.21.1-4.0.0.jar` | Modrinth DOB2l4oJ / AKcIMUil | `both` | structures | Library Awesome Dungeon needs. |
 | `lionfish-api.pw.toml` | `lionfishapi` | lionfishapi | `3.1` | `lionfishapi-3.1.jar` | CurseForge 1001614 / 8345326 | `both` | bosses | Animation library L_Ender's Cataclysm needs. |
 | `lithium.pw.toml` | `lithium` | Lithium | `0.15.4+mc1.21.1` | `lithium-neoforge-0.15.4+mc1.21.1.jar` | CurseForge 360438 / 8330365 | `both` | performance | Gameplay and tick optimizer. |
@@ -471,6 +477,7 @@ Generated from `pack/mods/*.pw.toml`, [`docs/installed/catalog.toml`](../install
 | `modular-routers.pw.toml` | `modularrouters` | Modular Routers | `13.2.7` | `modular-routers-13.2.7+mc1.21.1.jar` | CurseForge 250294 / 9119568 | `both` | transport | Programmable item routers. |
 | `modulargolems.pw.toml` | `modulargolems` | Modular Golems | `3.2.4` | `modulargolems-3.2.4.jar` | CurseForge 690937 / 10504487 | `both` | mobs | Customizable crafted golems with modular parts and upgrades. |
 | `moogs-structure-lib.pw.toml` | `moogs_structures` | Moog's Structure Lib | `4.1.1` | `MoogsStructureLib-neoforge-1.21.1-4.1.1.jar` | CurseForge 1337167 / 10171678 | `both` | structures | Library Moog's structures need. |
+| `more-gateways.pw.toml` | `gatewaysgalore` | More Gateways | `1.0.2` | `more-gateways-1.0.2.jar` | CurseForge 1833808 / 9837247 | `both` | bosses | Dozens of extra craftable gateways, from single-mob waves to endless runs. |
 | `more-overlays-updated.pw.toml` | `moreoverlays` | More Overlays Updated | `1.24.2` | `moreoverlays-1.24.2-mc1.21.1-neoforge.jar` | Modrinth Thy5Pqut / Kq8xaqKi | `client` | info | Light level, chunk border, and JEI search overlays. |
 | `moreculling.pw.toml` | `moreculling` | More Culling | `1.0.11` | `moreculling-neoforge-1.21.1-1.0.11.jar` | CurseForge 630104 / 9398803 | `client` | rendering | Extra block-face culling. |
 | `moremousetweaks.pw.toml` | `moremousetweaks` | MoreMouseTweaks | `1.1.1+1.21.1` | `moremousetweaks-neoforge-1.1.1+1.21.1.jar` | CurseForge 1134081 / 6958493 | `client` | client | More mouse inventory moves beside Mouse Tweaks. |
@@ -547,6 +554,7 @@ Generated from `pack/mods/*.pw.toml`, [`docs/installed/catalog.toml`](../install
 | `replicatemekanism.pw.toml` | `replicatemekanism` | ReplicateMekanism | `1.5.6` | `replicatemekanism-neoforge-1.21.1-1.5.6.jar` | CurseForge 1562720 / 9625473 | `both` | mekanism | Replicate Mekanism resources and chemicals. |
 | `replication-ae2-bridge.pw.toml` | `rep_ae2_bridge` | Replication AE2 Bridge | `3.2.0.4.1` | `rep_ae2_bridge-3.2.0.4.1-neoforge-1.21.1.jar` | CurseForge 1264781 / 10361888 | `both` | storage | Connects Replication matter networks to Applied Energistics 2. |
 | `replication.pw.toml` | `replication` | Replication | `1.21.1-1.2.8` | `Replication-1.21.1-1.2.8.jar` | CurseForge 638351 / 9629335 | `both` | storage | Scans items and replicates them through a matter network. |
+| `resonant-arcana.pw.toml` | `resonant_arcana` | Resonant Arcana | `1.4.2` | `resonant-arcana-1.4.2-neoforge-1.21.1.jar` | CDN 10527382 | `both` | magic | Over 170 spells across nine schools, plus 3D grimoires. |
 | `resourceful-config.pw.toml` | `resourcefulconfig` | Resourcefulconfig | `3.0.11` | `resourcefulconfig-neoforge-1.21-3.0.11.jar` | CurseForge 714059 / 6467772 | `both` | libraries | Library Structure Layout Optimizer needs. |
 | `resourceful-lib.pw.toml` | `resourcefullib` | Resourceful Lib | `3.0.12` | `resourcefullib-neoforge-1.21-3.0.12.jar` | CurseForge 570073 / 5973188 | `both` | libraries | Library Variants & Ventures, Chipped, and Handcrafted use. |
 | `resourcepackcached.pw.toml` | `rpc` | ResourcePackCached | `1.3.0` | `rpc-1.3.0+1.21-1.21.11-neoforge.jar` | CurseForge 1125284 / 9332395 | `client` | client | Caches resource-pack loading. |
@@ -642,6 +650,7 @@ Generated from `pack/mods/*.pw.toml`, [`docs/installed/catalog.toml`](../install
 | `trash-cans.pw.toml` | `trashcans` | Trash Cans | `1.1.3` | `trashcans-1.1.3-neoforge-mc1.21.jar` | CurseForge 394535 / 10386988 | `both` | storage | Void trash cans. |
 | `trashslot.pw.toml` | `trashslot` | TrashSlot | `21.1.11` | `trashslot-neoforge-1.21.1-21.1.11.jar` | CurseForge 235577 / 8163135 | `both` | storage | Trash slot in the inventory. |
 | `tw-resurrection.pw.toml` | `tfbr` | Twilight Forest Bosses Resurrection | `4.2.2` | `tfbr-1.21.1-4.2.2.jar` | CurseForge 916943 / 7382236 | `both` | exploration | Respawn Twilight Forest bosses. |
+| `twilight-arcana.pw.toml` | `twilight_arcana` | Twilight Arcana | `0.0.1` | `twilight_arcana-0.0.1.jar` | CurseForge 1891365 / 10572691 | `both` | magic | Eight spells dropped by Twilight Forest bosses. |
 | `twilight-endgame.pw.toml` | `twilight_endgame` | Twilight Endgame | `1.0.0` | `TwilightEndgame-1.0.0-1.21.1.jar` | CurseForge 1761533 / 9374726 | `both` | exploration | Ruler of the Land boss at the Final Castle plateau. |
 | `twilight-forest-dungeons-villages.pw.toml` | `tf_dnv` | Twilight Forest - Dungeons & Villages | `2.0.3` | `tf_dnv-neoforge-2.0.3.jar` | CurseForge 1271268 / 9292509 | `both` | exploration | Twilight Forest villages and dungeons. |
 | `twilights-flavors-delight.pw.toml` | `twilightdelight` | Twilight Flavors & Delight | `3.2.10` | `twilightdelight-3.2.10.jar` | CurseForge 871735 / 9728535 | `both` | food | Twilight Forest foods. |
@@ -691,7 +700,6 @@ Rows where the jar's `META-INF/neoforge.mods.toml` `version` is unresolved (`unk
 | `ati-structures.pw.toml` | `mr_ati_structuresfabricforge` | `1.4.5` | `1.4.7` | mismatch | `ATi Structures V1.4.7.jar` |
 | `celestech.pw.toml` | `celestech` | `0.601.7` | `0.1.14-alpha` | mismatch | `celestech-0.1.14-alpha-1.21.1-neoforge.jar` |
 | `compatlink-epic-fight-weapons-compat.pw.toml` | `compatlink` | `1.2.0` | `1.3.0` | mismatch | `compatlink-neoforge-1.3.0.jar` |
-| `create-spellworks-irons-spells-n-spellbooks.pw.toml` | `iss_create_additions` | `2.19.6` | `1.4` | mismatch | `ISS-Create-Additions-1.4.jar` |
 | `epic-structures-jungle-temples.pw.toml` | `mr_epic_structuresjungletemples` | `1.0.1` | `1.0.2` | mismatch | `Epic Jungle Temples v1.0.2.jar` |
 | `epic-structures-witch-huts.pw.toml` | `mr_epic_structureswitchhuts` | `1.3.0` | `1.3.1` | mismatch | `Epic Witch Huts v1.3.1.jar` |
 | `jei-quickcraft.pw.toml` | `jeiquickcraft` | `2.1.0` | `1.1` | mismatch | `jei-quickcraft-1.21.1-neoforge-1.1.jar` |
