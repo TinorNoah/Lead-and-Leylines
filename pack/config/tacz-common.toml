@@ -1,0 +1,3 @@
+[other]
+	#Hide warnings about gun packs that may need conversion for this Minecraft version.
+	HideGunPackCompatibilityWarning = true

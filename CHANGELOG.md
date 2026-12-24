@@ -31,6 +31,7 @@ Minecraft 1.20.1 Forge history lives on branch `forge-1.20.1` (tag `archive/forg
 - Machines can use tools locked behind Armageddon bosses. Players still have to beat the boss.
 - Fixed a crash when a machine hurt a villager or iron golem, and an occasional startup crash from Better End and Better Nether.
 - Kryzenth mob pages show up in JEI again.
+- TaCZ no longer warns about working gun packs every time you join a world.
 
 ### Removed
 

@@ -245,6 +245,10 @@ file = "config/iris.properties"
 hash = "17103cadee9de0513fa3fdb8b23569b80126f51160888c8f1945890072b53ba9"
 
 [[files]]
+file = "config/jei_structures-common.toml"
+hash = "64f5d03ff494c0ddc3ed2918f1cdd2653be0295ef92af2dbb0869658b725c797"
+
+[[files]]
 file = "config/justenoughthreads-client.toml"
 hash = "69b3badf2b126314c2f447568ba19c754a87e64af0b49838f32a1d70d52b59a1"
 
@@ -279,6 +283,10 @@ hash = "46e2a37a3e53f87267c6a5a61eff38334e65a38bd0b9a693fd18b078b4d93b2c"
 [[files]]
 file = "config/structurify.json"
 hash = "51b3106c735621eba9e4f819b8f53bc8858f2f6f6aec9f9292e75f315e6fac71"
+
+[[files]]
+file = "config/tacz-common.toml"
+hash = "8284f6a7319d7586378bf232fb59f5d8fac8679f994c65f21d5c8121be9aebfa"
 
 [[files]]
 file = "config/tacz_tactical_breaching-common.toml"

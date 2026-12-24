@@ -1,0 +1,3 @@
+[debugCapture]
+	#Show a chat reminder to players when joining a world if structure data has not been captured yet.
+	hintUncapturedOnLogin = false
