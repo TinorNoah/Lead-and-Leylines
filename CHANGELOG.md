@@ -13,6 +13,16 @@ Minecraft 1.20.1 Forge history lives on branch `forge-1.20.1` (tag `archive/forg
 
 ### Added
 
+### Changed
+
+### Fixed
+
+### Removed
+
+## [0.3.8] - 2026-12-24
+
+### Added
+
 - Rebuilt **Getting Started** into a 12-quest chapter for the first hour: backpack, copper pickaxe, bed, first ores, and the Iron Remote for the first boss, plus side quests on what is locked, useful keys, and graves.
 - Added a full **Create** quest chapter (24 quests), from andesite alloy to steam power, package logistics, and trains, including how to make brass and find quartz before the Nether opens.
 - Added an **Applied Energistics** quest chapter (23 quests), from the first meteorite through Create-made circuits (this pack has no Inscriber recipe) to autocrafting, the Tier 4 ME Controller, and the quantum computer. Create and AE2 quests now roll parts from their own mod as rewards.
@@ -28,8 +38,6 @@ Minecraft 1.20.1 Forge history lives on branch `forge-1.20.1` (tag `archive/forg
 - The first Act I quest no longer sends players to a safe zone and characters that are not in the world yet.
 - Fixed the **Iron Remote**, **Emerald Totem**, **Marvel Suit Table**, **Superb Warfare Vehicle Assembling Table**, and the Iron and Gold **Fracture Seals** asking for one mod's brass or steel that could no longer be crafted. They accept any matching brass or steel, so the first boss can be summoned again.
 - Fixed two quests that could not be finished by crafting: **Brass & Kinetic Salvage** (Act I) and **Bronze Ingots** (Steam Age) asked for Create and Modern Industrialization ingots, but recipes now make the AllTheOres versions. Both accept any matching ingot.
-
-### Removed
 
 ## [0.3.7] - 2026-12-23
 
