@@ -13,6 +13,16 @@ Minecraft 1.20.1 Forge history lives on branch `forge-1.20.1` (tag `archive/forg
 
 ### Added
 
+### Changed
+
+### Fixed
+
+### Removed
+
+## [0.3.9] - 2026-12-25
+
+### Added
+
 - **Bastion Zero**: new worlds now start in a hub built around the Shattered Rift Anchor, with an armory, an observatory, a containment lab, and a pedestal for each of the six Reality Keystones. Existing worlds are left alone.
 - Four people to talk to there: **Commander Vance**, **Archivist Lyra**, **Warden Kael**, and **Dr. Aris Solis**. What they tell you changes as you progress.
 - Every Keystone, Fracture Seal, Crown, Ark part, and lore item has its own artwork instead of a borrowed vanilla icon.
@@ -22,8 +32,6 @@ Minecraft 1.20.1 Forge history lives on branch `forge-1.20.1` (tag `archive/forg
 - **Immersive Gateways**: ancient gateways in the wild that link distant places.
 - **More Gateways**: 46 more craftable gateways for Gateways to Eternity.
 - JEI now shows structure loot and mobs (**JEI Structures**) and recipe trees with collapsible item groups (**JEI++**). The first start after updating takes about half a minute longer while structures are indexed.
-
-### Changed
 
 ### Fixed
 
