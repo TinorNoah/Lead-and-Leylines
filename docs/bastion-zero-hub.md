@@ -5,13 +5,16 @@ Bastion Zero is the starting crossroads of **Lead and Leylines: Fractured Realit
 ## World & Spawn Integration (Already Configured)
 - **The Lost Cities (`pack/config/lostcities/common.toml`)**: Overworld uses the `rarecities` profile (scattered ruined skyscrapers and highways alongside medieval `Towns and Towers` and `Medieval Buildings`), while the locked `lostcities:lostcity` dimension (Tier 1) uses the full `default` metropolis profile.
 - **Hub Safe-Zone (`pack/config/incontrol/spawn.json`)**: Hostile natural spawns are denied within `96` blocks of Overworld world spawn, Ice/Lightning Dragons are buffered beyond `1,500` blocks, and early-zone (`<800` blocks) Armed Skeletons / Born in Chaos / TaCZ Bandits are halved (`50%`).
-- **Rift Anchor Centerpiece**: Place a central tower/plaza at spawn (recommended: 6 empty pedestals or Item Frames around a central beacon/chiseled blackstone spire) representing **The Shattered Rift Anchor**.
+- **The hub itself** is [`bastion_zero/build.mcfunction`](../pack/global_packs/required_data/lead-leylines-fractured-realities/data/lead_leylines/function/bastion_zero/build.mcfunction): an octagonal plaza around **The Shattered Rift Anchor**, six colour-coded leyline veins running to six Keystone pedestals with empty item frames, the Forward Operating Base (west), Cracked Observatory (east), and Containment Wing (north). Vanilla blocks only.
+- **Placement** is [`big_lost_city_spawn.js`](../pack/kubejs/server_scripts/big_lost_city_spawn.js): on a brand-new world it surveys all four sides of the nearest Big Lost City landmark, builds on the flattest, and sets world spawn on the plaza facing the Anchor (`spawnRadius 0`, so nobody spawns on a roof). It never runs on an existing save. There, an op can stand where the centre should go and run `/function lead_leylines:bastion_zero/build`; it replaces a 45×45 area.
 
 ---
 
-## Easy NPC Liaison Setup (Spawn with `/easy_npc` in Creative / OP)
+## Easy NPC Liaisons
 
-Use the Easy NPC Wand or `/easy_npc` UI to configure these 4 Liaison NPCs around Bastion Zero's central plaza. Enable **invulnerable** and **frozen/guard** posture on each.
+The build function spawns all four from presets in [`data/easy_npc/preset/`](../pack/global_packs/required_data/lead-leylines-fractured-realities/data/easy_npc/preset). They are invulnerable, stay put, and turn to face the player. Each dialog below is a `DialogDataSet` entry; Easy NPC opens the highest `Priority` whose advancement condition the player meets. Change the text here and in the preset together. The namespace must stay `easy_npc`, or the import command cannot see the files.
+
+Commander Vance uses the pack's own skin (`pack/kubejs/assets/kubejs/textures/entity/commander_vance.png`); the other three use Easy NPC's built-in mage, knight, and professor skins.
 
 ### 1. Commander Vance — Forward Operating Base (Military & Industry)
 - **Location**: Armory / Steel Bunker beside spawn plaza

@@ -28,7 +28,7 @@ All 12 entries are set to `side = "both"`, checked against the blocks-atlas `"so
 ## 2. Phase 9 File Ledger
 
 ### KubeJS (`pack/kubejs/`)
-- [`startup_scripts/fractured_realities_items.js`](../../pack/kubejs/startup_scripts/fractured_realities_items.js) — Registers **29 custom `kubejs:*` items** (`empowered_eye_of_fracture`, 6 `keystone_*`, `leyline_anchor_core`, `shattered_anchor_fragment`, 12 `fracture_seal_*`, `dormant_sovereigns_crown`, `sovereigns_crown`, 4 `ark_*`, `reality_recompiler_core`, `omniversal_core`, 8 `lore_*`) using guaranteed vanilla parent models.
+- [`startup_scripts/fractured_realities_items.js`](../../pack/kubejs/startup_scripts/fractured_realities_items.js) — Registers **37 custom `kubejs:*` items** (`empowered_eye_of_fracture`, 6 `keystone_*`, `leyline_anchor_core`, `shattered_anchor_fragment`, 12 `fracture_seal_*`, `dormant_sovereigns_crown`, `sovereigns_crown`, 4 `ark_*`, `reality_recompiler_core`, `omniversal_core`, 8 `lore_*`) each with its own `16x16` texture in `pack/kubejs/assets/kubejs/textures/item/<id>.png`.
 - [`server_scripts/armageddon_gear_tags.js`](../../pack/kubejs/server_scripts/armageddon_gear_tags.js) — Injects `+523` items across `forge:{iron,emerald,diamond,netherite,elvenite,voiderite}_{tools,armor}`.
 - [`server_scripts/fractured_realities_recipes.js`](../../pack/kubejs/server_scripts/fractured_realities_recipes.js) — `55` added recipes, `31` removed recipes: anti-bypass gates, 7 cross-mod Armageddon summoners, Tri-Act Endgame trees, co-op Crown cloning, Post-Game Creative recipes.
 - [`server_scripts/dimension_locks_and_collisions.js`](../../pack/kubejs/server_scripts/dimension_locks_and_collisions.js) — `EntityTravelToDimensionEvent` lock across 20 dimensions, `ll_unlocked_gates` co-op sync, Apotheosis `keeper_gate` award + `PlayerEvents.loggedIn` backfill, Live Reality Collision alerts, right-click Lore item reader.
@@ -48,7 +48,7 @@ All 12 entries are set to `side = "both"`, checked against the blocks-atlas `"so
 - `ftbquests/quests/` — `chapter_groups.snbt`, `data.snbt`, `lang/en_us.snbt`, 2 new `reward_tables/*.snbt`, 15 new `chapters/*.snbt`
 
 ### Docs
-- [`docs/bastion-zero-hub.md`](../bastion-zero-hub.md) — Hub build & Easy NPC 3-Act dialogue blueprint
+- [`docs/bastion-zero-hub.md`](../bastion-zero-hub.md) — Hub build, placement & Easy NPC 3-Act dialogue
 - [`docs/mods/manifest.md`](../mods/manifest.md), [`docs/mods/deferred.md`](../mods/deferred.md), [`docs/mods/rules.md`](../mods/rules.md), [`docs/installed/`](../installed/README.md), [`CHANGELOG.md`](../../CHANGELOG.md)
 
 ---

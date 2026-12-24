@@ -1,0 +1,56 @@
+{
+  PresetMetadata:{
+    author:"Lead and Leylines",
+    category:"Bastion Zero",
+    created:1L,
+    modified:1L,
+    description:"",
+    entityTypeId:"easy_npc:humanoid",
+    name:"Dr. Aris Solis",
+    variantType:"PROFESSOR_01",
+    version:"1.0.0"
+  },
+  data:{
+    id:"easy_npc:humanoid",
+    EasyNPCVersion:3,
+    CustomName:'{"text":"Dr. Aris Solis","color":"aqua"}',
+    CustomNameVisible:1b,
+    Invulnerable:1b,
+    PersistenceRequired:1b,
+    Rotation:[0.0f,0.0f],
+    VariantType:"PROFESSOR_01",
+    SkinData:{Type:"DEFAULT"},
+    HandItems:[{id:"minecraft:amethyst_shard",count:1},{}],
+    HandDropChances:[0.0f,0.0f],
+    Attributes:[{Name:"minecraft:generic.knockback_resistance",Base:1.0d}],
+    ObjectiveData:{ObjectiveDataSet:[{Type:"LOOK_AT_PLAYER"},{Type:"LOOK_AT_RESET"}]},
+    ActionData:{ActionEventSet:{ON_INTERACTION:[{Type:"OPEN_DEFAULT_DIALOG"}]}},
+    DialogData:{
+      Type:"STANDARD",
+      DialogDataSet:[{
+        Label:"act1",
+        Name:"Dr. Aris Solis",
+        Priority:0,
+        Texts:[{Text:"Fracture Shards from superhuman, alien, and arcane worlds are still colliding with us! Start with Marvel's Suit Table once iron unlocks—your suits automatically obey Armageddon's tier seals. Watch the skies as each Keeper falls; new worlds haven't finished crashing in yet."}]
+      },{
+        Label:"collision_1",
+        Name:"Dr. Aris Solis",
+        Priority:5,
+        Conditions:[{Type:"ADVANCEMENT",Name:"lead_leylines:collision_1_nether"}],
+        Texts:[{Text:"Reading massive arcane & cursed-energy spikes since Eldorath fell! Another reality just grazed Bastion Zero—check your Fracture Powers chapter."}]
+      },{
+        Label:"collision_2",
+        Name:"Dr. Aris Solis",
+        Priority:10,
+        Conditions:[{Type:"ADVANCEMENT",Name:"lead_leylines:collision_2_orbital"}],
+        Texts:[{Text:"An extraterrestrial signal just punched through the End! My scanners are prepping an orbital DNA containment slot."}]
+      },{
+        Label:"act3",
+        Name:"Dr. Aris Solis",
+        Priority:20,
+        Conditions:[{Type:"ADVANCEMENT",Name:"lead_leylines:act2_sovereigns_crown"}],
+        Texts:[{Text:"Every power you've gathered feeds the Ark Apex Genome. Combine Singulo's rotating black hole with Mekanism Antimatter and compile the New Confluence!"}]
+      }]
+    }
+  }
+}

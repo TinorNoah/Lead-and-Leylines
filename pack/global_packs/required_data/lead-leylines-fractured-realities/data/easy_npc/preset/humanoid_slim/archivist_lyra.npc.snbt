@@ -1,0 +1,50 @@
+{
+  PresetMetadata:{
+    author:"Lead and Leylines",
+    category:"Bastion Zero",
+    created:1L,
+    modified:1L,
+    description:"",
+    entityTypeId:"easy_npc:humanoid_slim",
+    name:"Archivist Lyra",
+    variantType:"MAGE_01",
+    version:"1.0.0"
+  },
+  data:{
+    id:"easy_npc:humanoid_slim",
+    EasyNPCVersion:3,
+    CustomName:'{"text":"Archivist Lyra","color":"light_purple"}',
+    CustomNameVisible:1b,
+    Invulnerable:1b,
+    PersistenceRequired:1b,
+    Rotation:[90.0f,0.0f],
+    VariantType:"MAGE_01",
+    SkinData:{Type:"DEFAULT"},
+    HandItems:[{id:"minecraft:book",count:1},{}],
+    HandDropChances:[0.0f,0.0f],
+    Attributes:[{Name:"minecraft:generic.knockback_resistance",Base:1.0d}],
+    ObjectiveData:{ObjectiveDataSet:[{Type:"LOOK_AT_PLAYER"},{Type:"LOOK_AT_RESET"}]},
+    ActionData:{ActionEventSet:{ON_INTERACTION:[{Type:"OPEN_DEFAULT_DIALOG"}]}},
+    DialogData:{
+      Type:"STANDARD",
+      DialogDataSet:[{
+        Label:"act1",
+        Name:"Archivist Lyra",
+        Priority:0,
+        Texts:[{Text:"Notice how medieval keeps and chromatic crystals sit a mile from ruined highways? Seven leylines collided here. Bring me any Lore Datapads or Leyline Tablets you recover—and once Arion falls, look to the Twilight Forest and the Scorched Crucible."}]
+      },{
+        Label:"act2",
+        Name:"Archivist Lyra",
+        Priority:15,
+        Conditions:[{Type:"ADVANCEMENT",Name:"lead_leylines:act1_anchor_failed"}],
+        Texts:[{Text:"We misread the Anchor's glyphs. Twelve Keepers aren't just seals—they are the world's only scaffolding. Take the Twelve Seals to Forbidden & Arcanus's Hephaestus Forge and claim the Sovereign's Crown."}]
+      },{
+        Label:"act3",
+        Name:"Archivist Lyra",
+        Priority:20,
+        Conditions:[{Type:"ADVANCEMENT",Name:"lead_leylines:act2_sovereigns_crown"}],
+        Texts:[{Text:"If this world cannot be saved, we preserve its soul. Compile Ars Nouveau, Iron's Spells, Spectrum, Eternal Starlight, and Twilight into the Leyline Biosphere Archive."}]
+      }]
+    }
+  }
+}

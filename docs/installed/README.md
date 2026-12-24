@@ -32,7 +32,7 @@ The searchable browser UI lives in [`site/`](../../site/README.md) (Docker / Dok
 | [Building](building.md) | 21 | Building tools and decoration. |
 | [Exploration](exploration.md) | 10 | Maps and dimensions. |
 | [FTB](ftb.md) | 11 | Claims, teams, quests, and the shared FTB library. |
-| [Gameplay](gameplay.md) | 24 | Small world and inventory changes. |
+| [Gameplay](gameplay.md) | 23 | Small world and inventory changes. |
 | [Recipes and overlays](info.md) | 35 | JEI, Jade, and tooltip frames. |
 | [Rendering](rendering.md) | 27 | Shaders, entity models, and client render optimizers. |
 | [Client](client.md) | 33 | Client-only comfort. |
@@ -40,4 +40,4 @@ The searchable browser UI lives in [`site/`](../../site/README.md) (Docker / Dok
 | [Stability](stability.md) | 14 | Crash isolation, leak patches, and network fixes. |
 | [Libraries](libraries.md) | 31 | Shared libraries used by more than one mod family. |
 
-707 entries, each listed once.
+706 entries, each listed once.

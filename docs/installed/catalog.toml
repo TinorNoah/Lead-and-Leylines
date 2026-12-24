@@ -1095,7 +1095,6 @@ mods = [
   { file = "let-me-sleep.pw.toml", blurb = "Customizable sleeping, waking, and bed rules.", tags = ["core", "gameplay"] },
   { file = "open-together.pw.toml", blurb = "Opens matching double doors, trapdoors, and fence gates together.", tags = ["core", "gameplay"] },
   { file = "village-standing.pw.toml", blurb = "Village reputation affecting trade prices and iron golem behavior.", tags = ["core", "gameplay"] },
-  { file = "all-of-v.pw.toml", blurb = "Kitchen-sink mod adding a wide variety of content.", tags = ["core", "gameplay", "world-data"] },
 ]
 
 [[category.group]]

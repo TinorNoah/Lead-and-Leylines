@@ -44,7 +44,7 @@ DEFAULT_BENCH_TIMEOUT_S = 900
 DEFAULT_MEMORY_MB = 8192
 DEFAULT_RADIUS = 8
 TICK_INTERVAL_S = 12
-STOP_WAIT_S = 60
+STOP_WAIT_S = 150  # a new world builds Bastion Zero after "Done", so stop is queued behind it
 MAVEN_INSTALLER = (
     "https://maven.neoforged.net/releases/net/neoforged/neoforge/"
     "{version}/neoforge-{version}-installer.jar"

@@ -2,8 +2,8 @@
 
 Generated from `pack/mods/*.pw.toml`, [`docs/installed/catalog.toml`](../installed/catalog.toml), and local jar metadata (`META-INF/neoforge.mods.toml`) for pack `v0.3.8` (Minecraft `1.21.1`, NeoForge `21.1.268`).
 
-- **Total mod jars in `pack/mods/`:** 679 (`both`: 583, `client`: 96, `server`: 0).
-- **Interactive browser & full asset catalog** (706 catalogued entries: 679 mods + 17 resource packs + 6 TaCZ packs + 4 Point Blank packs): [`docs/installed/README.md`](../installed/README.md).
+- **Total mod jars in `pack/mods/`:** 678 (`both`: 582, `client`: 96, `server`: 0).
+- **Interactive browser & full asset catalog** (705 catalogued entries: 678 mods + 17 resource packs + 6 TaCZ packs + 4 Point Blank packs): [`docs/installed/README.md`](../installed/README.md).
 - **Version metadata anomalies flagged below:** 10 (TOML `unknown` or TOML-vs-filename disagreement).
 - **Verification:** run `python3 scripts/mod_inventory.py --check` (and `--write` to regenerate after mod changes).
 - Decision logs: [rules.md](rules.md), [performance.md](performance.md), [utility.md](utility.md), [storage.md](storage.md), [nether.md](nether.md), [worldgen.md](worldgen.md), [content.md](content.md), [configs.md](configs.md).
@@ -34,7 +34,6 @@ Generated from `pack/mods/*.pw.toml`, [`docs/installed/catalog.toml`](../install
 | `akashic-tome.pw.toml` | `akashictome` | Akashic Tome | `1.8-30` | `AkashicTome-1.8-30.jar` | CurseForge 250577 / 7773841 | `both` | gameplay | One book that holds other books. |
 | `alchemistry.pw.toml` | `alchemistry` | Alchemistry | `2.4.5` | `alchemistry-1.21.1-2.4.5.jar` | CurseForge 293425 / 8234610 | `both` | resources | Chemical elements and compounds. |
 | `alchemylib.pw.toml` | `alchemylib` | AlchemyLib | `1.1.6` | `alchemylib-1.21.1-1.1.6.jar` | CurseForge 293426 / 8234606 | `both` | resources | Library Alchemistry needs. |
-| `all-of-v.pw.toml` | `allofv` | All of V | `1.0.0` | `allofv-1.0.0.jar` | CDN 10479665 | `both` | gameplay | Kitchen-sink mod adding a wide variety of content. |
 | `alltheleaks.pw.toml` | `alltheleaks` | All The Leaks | `1.1.16+1.21.1-neoforge` | `alltheleaks-1.1.16-1.21.1-neoforge.jar` | CurseForge 1091339 / 9498307 | `both` | stability | Patches known memory leaks. |
 | `almanac-lib.pw.toml` | `almanac` | Almanac | `1.26.11.1` | `almanac-neoforge-1.21.1-1.26.11.1.jar` | CurseForge 1115285 / 9415978 | `both` | performance | Library Let Me Despawn needs. |
 | `almostunified.pw.toml` | `almostunified` | AlmostUnified | `1.21.1-1.5.0` | `almostunified-neoforge-1.21.1-1.5.0.jar` | CurseForge 633823 / 10435418 | `both` | resources | Points duplicate ores and ingots at one recipe. |
