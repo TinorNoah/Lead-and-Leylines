@@ -1,0 +1,61 @@
+{
+	id: "2000000000002400"
+	loot_size: 1
+	order_index: 4
+	rewards: [
+		{
+			count: 16
+			id: "2000000000002401"
+			item: { count: 1, id: "create:andesite_alloy" }
+		}
+		{
+			count: 16
+			id: "2000000000002402"
+			item: { count: 1, id: "create:shaft" }
+		}
+		{
+			count: 8
+			id: "2000000000002403"
+			item: { count: 1, id: "create:cogwheel" }
+		}
+		{
+			count: 4
+			id: "2000000000002404"
+			item: { count: 1, id: "create:andesite_casing" }
+		}
+		{
+			count: 4
+			id: "2000000000002405"
+			item: { count: 1, id: "create:belt_connector" }
+		}
+		{
+			count: 8
+			id: "2000000000002406"
+			item: { count: 1, id: "create:fluid_pipe" }
+		}
+		{
+			count: 4
+			id: "2000000000002407"
+			item: { count: 1, id: "create:chute" }
+		}
+		{
+			count: 2
+			id: "2000000000002408"
+			item: { count: 1, id: "create:item_vault" }
+			weight: 0.8f
+		}
+		{
+			count: 2
+			id: "2000000000002409"
+			item: { count: 1, id: "create:brass_casing" }
+			weight: 0.6f
+		}
+		{
+			count: 2
+			id: "200000000000240A"
+			item: { count: 1, id: "create:electron_tube" }
+			weight: 0.6f
+		}
+	]
+	use_title: true
+}

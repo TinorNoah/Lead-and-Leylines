@@ -66,7 +66,7 @@ ServerEvents.recipes(event => {
     I: 'armageddon_mod:colossal_iron_ingot',
     G: 'ars_nouveau:source_gem',
     S: 'minecraft:smithing_table',
-    C: 'create:brass_ingot',
+    C: '#c:ingots/brass',
     M: 'modern_industrialization:steel_machine_casing',
   }).id('lead_leylines:gated_marvel_suit_table')
 
@@ -93,7 +93,7 @@ ServerEvents.recipes(event => {
   ], {
     A: 'oritech:adamant_ingot',
     D: 'modern_industrialization:digital_circuit',
-    S: 'superbwarfare:steel_ingot',
+    S: '#c:ingots/steel',
     M: 'mekanism:steel_casing',
     C: 'superbwarfare:cemented_carbide_ingot',
   }).id('lead_leylines:gated_sbw_vehicle_table')
@@ -247,7 +247,7 @@ ServerEvents.recipes(event => {
     'AAA',
   ], {
     A: 'create:andesite_alloy',
-    B: 'create:brass_ingot',
+    B: '#c:ingots/brass',
     C: 'minecraft:copper_ingot',
     R: 'minecraft:redstone_block',
   }).id('lead_leylines:cross_iron_remote')
@@ -259,7 +259,7 @@ ServerEvents.recipes(event => {
     'PRP',
     'STS',
   ], {
-    S: 'modern_industrialization:steel_plate',
+    S: '#c:plates/steel',
     G: 'ars_nouveau:source_gem',
     P: 'armageddon_mod:colossal_iron_ingot',
     R: 'armageddon_mod:iron_colossus_relic',
@@ -483,8 +483,8 @@ ServerEvents.recipes(event => {
     }).keepIngredient(relicId).id(`lead_leylines:${outId.replace('kubejs:', '')}`)
   }
 
-  makeSeal('kubejs:fracture_seal_iron', 'armageddon_mod:iron_colossus_relic', 'create:precision_mechanism', 'armageddon_mod:colossal_iron_ingot', 'modern_industrialization:steel_plate')
-  makeSeal('kubejs:fracture_seal_gold', 'armageddon_mod:goblin_lord_relic', 'mowziesmobs:wrought_axe', 'create:brass_ingot', 'tacz:gun_smith_table')
+  makeSeal('kubejs:fracture_seal_iron', 'armageddon_mod:iron_colossus_relic', 'create:precision_mechanism', 'armageddon_mod:colossal_iron_ingot', '#c:plates/steel')
+  makeSeal('kubejs:fracture_seal_gold', 'armageddon_mod:goblin_lord_relic', 'mowziesmobs:wrought_axe', '#c:ingots/brass', 'tacz:gun_smith_table')
   makeSeal('kubejs:fracture_seal_emerald', 'armageddon_mod:arion_relic', 'twilight_endgame:ruler_trophy', 'ars_nouveau:wilden_tribute', 'twilightforest:fiery_ingot')
   makeSeal('kubejs:fracture_seal_diamond', 'armageddon_mod:eldorath_relic', 'aquamirae:abyssal_amethyst', 'iceandfire:dragonsteel_ice_ingot', 'iceandfire:dragonsteel_lightning_ingot')
   makeSeal('kubejs:fracture_seal_netherite', 'armageddon_mod:zoranth_relic', 'iceandfire:dragonsteel_fire_ingot', 'neovitae:blood_orb_archmage', 'bosses_of_mass_destruction:blazing_eye')

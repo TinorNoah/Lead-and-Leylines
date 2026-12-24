@@ -9,6 +9,10 @@ file = "config/almostunified/unification/materials.json"
 hash = "fbcb2e831be7e15c4326dfc4a75a221c476a35f3be4f38c8244f54759d170ef8"
 
 [[files]]
+file = "config/alshanex_familiars-server.toml"
+hash = "1d76bfe06e3930376ee4354bfa10736e53c94c755dc50c93d652c4e6f01eb385"
+
+[[files]]
 file = "config/apotheosis/apothic_enchanting.cfg"
 hash = "5c5ecc830a1aa834fce992f5001c390afd194d65796b94789d48970542f77192"
 
@@ -31,6 +35,14 @@ hash = "4c8b6ef9fdb359ec5d4de1cea2b31860674155ebb7b93ed245f80a5c06ec7d1e"
 [[files]]
 file = "config/c2me.toml"
 hash = "82ec6474f1451b705f1aaf3094e41075ee5e045f1e5a89b13f433b14a27bee86"
+
+[[files]]
+file = "config/celestech-server.toml"
+hash = "9792dc2a1994486279246e6ebedd3c0f28351b7a81383b818c625b5e26e319d5"
+
+[[files]]
+file = "config/celestial_configs/celestial_artifacts-server.toml"
+hash = "14bb183056de549292d165e7f5a8d3bbcf7c28513389fb889e95ca5b68637c9e"
 
 [[files]]
 file = "config/chunksending.json"
@@ -94,7 +106,7 @@ hash = "9ae3da0f6bbe68bf7835e93dbc56053f0bbcacc91e254b224fc12bd802c20d22"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/act1_fallen_metropolis.snbt"
-hash = "a2595d743bc35694eeb24963f2e9fb0a3135751f4a76419cceffa28985469e42"
+hash = "290aeab5f87a1db0f922af0e94a00941fcc470fbaf46daa666f911986090e6b0"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/act1_scorched_crucible.snbt"
@@ -130,7 +142,7 @@ hash = "332886a4c6d05bbd58516745fc6e9b1bb91c3f127b7bdc383e4dbb69d9a1c4c7"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/getting_started.snbt"
-hash = "a84a480be35da3eb6dae09d8be20dda6464786cd6f677ae5de7592298f6af361"
+hash = "96abec37793dd3d7a94a6a665cc01239a645b083a7a3ddf472504e9e120b044b"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/lore_and_relics.snbt"
@@ -150,15 +162,19 @@ hash = "77ba70fefe119a9cd555212984f43bc5ff9c2a1e99e5899bd95f4341c0156124"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/steam_age.snbt"
-hash = "1cf0b55b372f5321ae8e6f740d12004377c095ac44ceae62690e2e75892e800c"
+hash = "26027a025eda23b86977ca7a6085d843cc33a085bf12d43bf043baad6f2f4cd0"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/tech_applied_energistics.snbt"
+hash = "154347cedad1abc61fd28d21c2b029f3b31bb003a7ca8f03fbfe4773c140f8bc"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/tech_create_storage.snbt"
-hash = "e6f1e5d40614e0451009eb7a95b6dcb541d42387b3ece814e4b9c8ede1ca7bf9"
+hash = "7ce796b325bb6fea6c87773479049f36a78aa8100b5fd3f5a14952f0a7f59029"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/tech_nuclear_quantum.snbt"
-hash = "cc5e6718422b33df438d90ddb7a50d475c5b4c1ba3b0ebd5cb2d40c7ea8361b9"
+hash = "6247803744884bcd1f079bc2d93f4b484050c03c859f842cba0c1b19925426bf"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/useful_mods.snbt"
@@ -170,7 +186,15 @@ hash = "106b78e48c07840b9d2c00d26115c4f0c5649135b97fac67a4a39b633dae0589"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
-hash = "a97462dfb7822a45cd904a8736ebb82ce05d1d4fb9c60a21ced4b712917f2615"
+hash = "29ccde3ccfb1a23463bc32bc167ae2f11a1859d1f2f4f07cf4bbbc2822322358"
+
+[[files]]
+file = "config/ftbquests/quests/reward_tables/ae2_parts.snbt"
+hash = "d810ab30c111ea020d181a9f0d62a21bbc87555fe69fab7752c60be368b0b96f"
+
+[[files]]
+file = "config/ftbquests/quests/reward_tables/create_parts.snbt"
+hash = "d9b5e97ae1cfcf63f86ebc29274bc52dc0aef59385a6db7c928d4379d0f08b02"
 
 [[files]]
 file = "config/ftbquests/quests/reward_tables/fracture_mastery_cache.snbt"
@@ -267,6 +291,10 @@ hash = "f1586faaf5fb90f1f1666e7032e68c1adff348de9aa8c9eda0c41b3b1449cd59"
 [[files]]
 file = "config/terralith.json"
 hash = "76695c5d1f91e4fcb91af7be698599cfae4cdcc821686e853b397ebc08d9e6ec"
+
+[[files]]
+file = "config/theoreticalsciences-common.toml"
+hash = "e9e9ec9d72ca66ea6257dffb7405bc3f3a95b13a923f2b7412016bf43439180c"
 
 [[files]]
 file = "config/tooltipoverhaul/custom_frames.json"
@@ -4446,16 +4474,32 @@ file = "global_packs/required_data/lead-leylines-ru-in-structure/pack.mcmeta"
 hash = "041668fea9137222873c93b6364baaa55948a5fbe75d231ebe69b678938bf119"
 
 [[files]]
+file = "global_packs/required_data/lead-leylines-starting-kit/data/animal_pen/loot_table/grant_book_on_first_join.json"
+hash = "460803ece9b381e7ea8e6fbb79163c91e87a9a1cd7e065bbaa55d2003623eb4f"
+
+[[files]]
+file = "global_packs/required_data/lead-leylines-starting-kit/data/armageddon_mod/loot_table/grant_book_on_first_join.json"
+hash = "460803ece9b381e7ea8e6fbb79163c91e87a9a1cd7e065bbaa55d2003623eb4f"
+
+[[files]]
+file = "global_packs/required_data/lead-leylines-starting-kit/data/atomicadditions/loot_table/manual.json"
+hash = "460803ece9b381e7ea8e6fbb79163c91e87a9a1cd7e065bbaa55d2003623eb4f"
+
+[[files]]
 file = "global_packs/required_data/lead-leylines-starting-kit/data/leadleylines/advancement/starting_kit.json"
 hash = "c75cec750db229bc72cf6864a66694d7204b8ece12f99323e545d9156cbe6de4"
 
 [[files]]
 file = "global_packs/required_data/lead-leylines-starting-kit/data/leadleylines/function/give_starting_kit.mcfunction"
-hash = "83d24752cf3c496b17a6f0d9c9e45ef5ac118f49c92d21e90b64bd6108b0bfa6"
+hash = "9228dabc6452baf881701243298c2412723654b61200f5631f532ec26e63b983"
+
+[[files]]
+file = "global_packs/required_data/lead-leylines-starting-kit/data/parcool/loot_table/grant_parcool_guide.json"
+hash = "460803ece9b381e7ea8e6fbb79163c91e87a9a1cd7e065bbaa55d2003623eb4f"
 
 [[files]]
 file = "global_packs/required_data/lead-leylines-starting-kit/pack.mcmeta"
-hash = "4cab7e865b545bdb0067d5d9e42a1c0bc82e1fd6f46603f18d8f9159fac7dee1"
+hash = "7e91b00603758c884e49a544b3d8a5be16d5d9d3dde7a2ea265de3cdd33699f9"
 
 [[files]]
 file = "global_packs/required_resources/lead-leylines-armageddon-models/assets/armageddon_mod/animations/arion__tyrant_of_the_emerald_wrath.animation.json"
@@ -4550,8 +4594,12 @@ file = "kubejs/server_scripts/dimension_locks_and_collisions.js"
 hash = "376b79782fe8b3eecf351e3901959786e2b3d99f8471fdcd21a0ec2af0cf7578"
 
 [[files]]
+file = "kubejs/server_scripts/first_join_guides.js"
+hash = "7848d15e52cf8021abb70faa14537c4e7621c2aec883a86a9fcf21f133bf7b75"
+
+[[files]]
 file = "kubejs/server_scripts/fractured_realities_recipes.js"
-hash = "dedb0fb736adcba6ec7791b989c8c5e6d90d233ae84aaf977f9d9e506ce18322"
+hash = "c1f996ba45f26d4022f4afa99eb8604b46e0ba7c68fc4e6b2df21eabb228a802"
 
 [[files]]
 file = "kubejs/server_scripts/tag_fixes.js"

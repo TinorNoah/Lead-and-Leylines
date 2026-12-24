@@ -29,6 +29,8 @@ Pack builds (the release export, the smoke-test server zip, and a deploy that ha
 
 Missing `GH_TOKEN` skips the GitHub Release. Pelican cannot update without that zip, so the server step fails until the token is set. Prism still runs only after a successful server step.
 
+> GitHub Actions workflows are disabled since 2026-12-24. `--curseforge` fails until `gh workflow enable publish-stores.yml` is run; use `--upload-stores` instead.
+
 GitHub Actions (`.github/workflows/publish-stores.yml`) runs only when `release.py` is given `--curseforge`, or from a manual `workflow_dispatch`. It does not run on tag push. It uploads the GitHub Release client zip as the CurseForge primary file and the server-mods zip as an additional file of that primary. Store tokens and project ids live as GitHub Actions secrets (`CURSEFORGE_TOKEN`, `CURSEFORGE_PROJECT_ID`). Do not hardcode those values.
 
 `--upload-stores` uploads from the operator machine when `.env` has those values (same client + server files, after Pelican). `--skip-curseforge` and `--skip-stores` still skip CurseForge even if a publish flag is set.

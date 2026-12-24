@@ -1,0 +1,778 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "circle"
+	filename: "tech_applied_energistics"
+	group: "1000000000000011"
+	icon: { count: 1, id: "ae2:controller" }
+	id: "2000000000002000"
+	images: [ ]
+	order_index: 4
+	quest_links: [ ]
+	quests: [
+		{
+			id: "2000000000002067"
+			rewards: [
+				{
+					auto: "disabled"
+					exclude_from_claim_all: true
+					id: "200000000000207F"
+					table_id: 2305843009213703232L
+					type: "random"
+				}
+				{
+					auto: "disabled"
+					id: "2000000000002080"
+					type: "xp"
+					xp: 100
+				}
+			]
+			tasks: [
+				{
+					id: "200000000000207C"
+					item: { count: 1, id: "ae2:charger" }
+					type: "item"
+				}
+				{
+					id: "200000000000207D"
+					item: { count: 1, id: "ae2:crank" }
+					type: "item"
+				}
+				{
+					id: "200000000000207E"
+					item: { count: 1, id: "ae2:meteorite_compass" }
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["2000000000002067"]
+			id: "2000000000002068"
+			rewards: [
+				{
+					auto: "disabled"
+					exclude_from_claim_all: true
+					id: "2000000000002085"
+					table_id: 2305843009213703232L
+					type: "random"
+				}
+				{
+					auto: "disabled"
+					id: "2000000000002086"
+					type: "xp"
+					xp: 200
+				}
+			]
+			tasks: [
+				{
+					id: "2000000000002081"
+					item: { count: 1, id: "ae2:logic_processor_press" }
+					type: "item"
+				}
+				{
+					id: "2000000000002082"
+					item: { count: 1, id: "ae2:calculation_processor_press" }
+					type: "item"
+				}
+				{
+					id: "2000000000002083"
+					item: { count: 1, id: "ae2:engineering_processor_press" }
+					type: "item"
+				}
+				{
+					id: "2000000000002084"
+					item: { count: 1, id: "ae2:silicon_press" }
+					type: "item"
+				}
+			]
+			x: 2.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["2000000000002067"]
+			id: "2000000000002069"
+			rewards: [
+				{
+					auto: "disabled"
+					exclude_from_claim_all: true
+					id: "2000000000002088"
+					table_id: 2305843009213703232L
+					type: "random"
+				}
+				{
+					auto: "disabled"
+					id: "2000000000002089"
+					type: "xp"
+					xp: 100
+				}
+			]
+			tasks: [
+				{
+					count: 16L
+					id: "2000000000002087"
+					item: { count: 1, id: "ae2:certus_quartz_crystal" }
+					type: "item"
+				}
+			]
+			x: 2.0d
+			y: 1.0d
+		}
+		{
+			dependencies: ["2000000000002069"]
+			id: "200000000000206A"
+			rewards: [
+				{
+					auto: "disabled"
+					exclude_from_claim_all: true
+					id: "200000000000208C"
+					table_id: 2305843009213703232L
+					type: "random"
+				}
+				{
+					auto: "disabled"
+					id: "200000000000208D"
+					type: "xp"
+					xp: 150
+				}
+			]
+			tasks: [
+				{
+					id: "200000000000208A"
+					item: { count: 1, id: "ae2:charged_certus_quartz_crystal" }
+					type: "item"
+				}
+				{
+					count: 8L
+					id: "200000000000208B"
+					item: { count: 1, id: "ae2:fluix_crystal" }
+					type: "item"
+				}
+			]
+			x: 4.0d
+			y: 1.0d
+		}
+		{
+			dependencies: [
+				"2000000000002068"
+				"2000000000002069"
+				"200000000000200C"
+			]
+			id: "200000000000206B"
+			rewards: [
+				{
+					auto: "disabled"
+					exclude_from_claim_all: true
+					id: "2000000000002090"
+					table_id: 2305843009213703232L
+					type: "random"
+				}
+				{
+					auto: "disabled"
+					id: "2000000000002091"
+					type: "xp"
+					xp: 150
+				}
+			]
+			tasks: [
+				{
+					count: 8L
+					id: "200000000000208E"
+					item: { count: 1, id: "ae2:silicon" }
+					type: "item"
+				}
+				{
+					count: 2L
+					id: "200000000000208F"
+					item: { count: 1, id: "ae2:printed_silicon" }
+					type: "item"
+				}
+			]
+			x: 4.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["200000000000206B"]
+			id: "200000000000206C"
+			rewards: [
+				{
+					auto: "disabled"
+					exclude_from_claim_all: true
+					id: "2000000000002095"
+					table_id: 2305843009213703232L
+					type: "random"
+				}
+				{
+					auto: "disabled"
+					id: "2000000000002096"
+					type: "xp"
+					xp: 200
+				}
+			]
+			tasks: [
+				{
+					count: 2L
+					id: "2000000000002092"
+					item: { count: 1, id: "ae2:logic_processor" }
+					type: "item"
+				}
+				{
+					count: 2L
+					id: "2000000000002093"
+					item: { count: 1, id: "ae2:calculation_processor" }
+					type: "item"
+				}
+				{
+					count: 2L
+					id: "2000000000002094"
+					item: { count: 1, id: "ae2:engineering_processor" }
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["200000000000206A"]
+			id: "200000000000206D"
+			rewards: [
+				{
+					auto: "disabled"
+					exclude_from_claim_all: true
+					id: "2000000000002099"
+					table_id: 2305843009213703232L
+					type: "random"
+				}
+				{
+					auto: "disabled"
+					id: "200000000000209A"
+					type: "xp"
+					xp: 150
+				}
+			]
+			tasks: [
+				{
+					id: "2000000000002097"
+					item: { count: 1, id: "ae2:energy_acceptor" }
+					type: "item"
+				}
+				{
+					count: 8L
+					id: "2000000000002098"
+					item: { count: 1, id: "ae2:fluix_glass_cable" }
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: 1.0d
+		}
+		{
+			dependencies: [
+				"200000000000206C"
+				"200000000000206D"
+			]
+			id: "200000000000206E"
+			rewards: [
+				{
+					auto: "disabled"
+					exclude_from_claim_all: true
+					id: "200000000000209D"
+					table_id: 2305843009213703232L
+					type: "random"
+				}
+				{
+					auto: "disabled"
+					id: "200000000000209E"
+					type: "xp"
+					xp: 200
+				}
+			]
+			tasks: [
+				{
+					id: "200000000000209B"
+					item: { count: 1, id: "ae2:drive" }
+					type: "item"
+				}
+				{
+					count: 2L
+					id: "200000000000209C"
+					item: { count: 1, id: "ae2:item_storage_cell_1k" }
+					type: "item"
+				}
+			]
+			x: 8.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["200000000000206E"]
+			id: "200000000000206F"
+			rewards: [
+				{
+					auto: "disabled"
+					exclude_from_claim_all: true
+					id: "20000000000020A0"
+					table_id: 2305843009213703232L
+					type: "random"
+				}
+				{
+					auto: "disabled"
+					id: "20000000000020A1"
+					type: "xp"
+					xp: 250
+				}
+			]
+			shape: "gear"
+			tasks: [
+				{
+					id: "200000000000209F"
+					item: { count: 1, id: "ae2:crafting_terminal" }
+					type: "item"
+				}
+			]
+			x: 10.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["200000000000206F"]
+			id: "2000000000002070"
+			rewards: [
+				{
+					auto: "disabled"
+					exclude_from_claim_all: true
+					id: "20000000000020A4"
+					table_id: 2305843009213703232L
+					type: "random"
+				}
+				{
+					auto: "disabled"
+					id: "20000000000020A5"
+					type: "xp"
+					xp: 200
+				}
+			]
+			tasks: [
+				{
+					id: "20000000000020A2"
+					item: { count: 1, id: "ae2:storage_bus" }
+					type: "item"
+				}
+				{
+					id: "20000000000020A3"
+					item: { count: 1, id: "ae2:interface" }
+					type: "item"
+				}
+			]
+			x: 12.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["200000000000206D"]
+			id: "2000000000002071"
+			optional: true
+			rewards: [
+				{
+					auto: "disabled"
+					exclude_from_claim_all: true
+					id: "20000000000020A7"
+					table_id: 2305843009213703232L
+					type: "random"
+				}
+				{
+					auto: "disabled"
+					id: "20000000000020A8"
+					type: "xp"
+					xp: 150
+				}
+			]
+			tasks: [
+				{
+					count: 2L
+					id: "20000000000020A6"
+					item: { count: 1, id: "ae2:growth_accelerator" }
+					type: "item"
+				}
+			]
+			x: 8.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["200000000000206F"]
+			id: "2000000000002072"
+			rewards: [
+				{
+					auto: "disabled"
+					exclude_from_claim_all: true
+					id: "20000000000020AA"
+					table_id: 2305843009213703232L
+					type: "random"
+				}
+				{
+					auto: "disabled"
+					id: "20000000000020AB"
+					type: "xp"
+					xp: 250
+				}
+			]
+			tasks: [
+				{
+					id: "20000000000020A9"
+					item: { count: 1, id: "ae2:item_storage_cell_16k" }
+					type: "item"
+				}
+			]
+			x: 12.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["200000000000206F"]
+			id: "2000000000002073"
+			rewards: [
+				{
+					auto: "disabled"
+					exclude_from_claim_all: true
+					id: "20000000000020AF"
+					table_id: 2305843009213703232L
+					type: "random"
+				}
+				{
+					auto: "disabled"
+					id: "20000000000020B0"
+					type: "xp"
+					xp: 300
+				}
+			]
+			tasks: [
+				{
+					id: "20000000000020AC"
+					item: { count: 1, id: "ae2:pattern_encoding_terminal" }
+					type: "item"
+				}
+				{
+					id: "20000000000020AD"
+					item: { count: 1, id: "ae2:pattern_provider" }
+					type: "item"
+				}
+				{
+					id: "20000000000020AE"
+					item: { count: 1, id: "ae2:molecular_assembler" }
+					type: "item"
+				}
+			]
+			x: 12.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["2000000000002073"]
+			id: "2000000000002074"
+			rewards: [
+				{
+					auto: "disabled"
+					exclude_from_claim_all: true
+					id: "20000000000020B2"
+					table_id: 2305843009213703232L
+					type: "random"
+				}
+				{
+					auto: "disabled"
+					id: "20000000000020B3"
+					type: "xp"
+					xp: 250
+				}
+			]
+			tasks: [
+				{
+					id: "20000000000020B1"
+					item: { count: 1, id: "ae2:1k_crafting_storage" }
+					type: "item"
+				}
+			]
+			x: 14.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["2000000000002074"]
+			id: "2000000000002075"
+			optional: true
+			rewards: [
+				{
+					auto: "disabled"
+					exclude_from_claim_all: true
+					id: "20000000000020B5"
+					table_id: 2305843009213703232L
+					type: "random"
+				}
+				{
+					auto: "disabled"
+					id: "20000000000020B6"
+					type: "xp"
+					xp: 250
+				}
+			]
+			tasks: [
+				{
+					id: "20000000000020B4"
+					item: { count: 1, id: "merequester:requester" }
+					type: "item"
+				}
+			]
+			x: 16.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["200000000000206F"]
+			id: "2000000000002076"
+			optional: true
+			rewards: [
+				{
+					auto: "disabled"
+					exclude_from_claim_all: true
+					id: "20000000000020B9"
+					table_id: 2305843009213703232L
+					type: "random"
+				}
+				{
+					auto: "disabled"
+					id: "20000000000020BA"
+					type: "xp"
+					xp: 250
+				}
+			]
+			tasks: [
+				{
+					id: "20000000000020B7"
+					item: { count: 1, id: "ae2:wireless_access_point" }
+					type: "item"
+				}
+				{
+					id: "20000000000020B8"
+					item: { count: 1, id: "ae2:wireless_crafting_terminal" }
+					type: "item"
+				}
+			]
+			x: 14.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["2000000000002074"]
+			id: "2000000000001113"
+			rewards: [
+				{
+					auto: "disabled"
+					exclude_from_claim_all: true
+					id: "2000000000001116"
+					table_id: 2305843009213703232L
+					type: "random"
+				}
+				{
+					auto: "disabled"
+					id: "2000000000001117"
+					type: "xp"
+					xp: 500
+				}
+			]
+			shape: "gear"
+			tasks: [
+				{
+					id: "2000000000001114"
+					item: { count: 1, id: "ae2:controller" }
+					type: "item"
+				}
+			]
+			x: 16.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["2000000000001113"]
+			id: "2000000000002077"
+			rewards: [
+				{
+					auto: "disabled"
+					exclude_from_claim_all: true
+					id: "20000000000020BC"
+					table_id: 2305843009213703232L
+					type: "random"
+				}
+				{
+					auto: "disabled"
+					id: "20000000000020BD"
+					type: "xp"
+					xp: 250
+				}
+			]
+			tasks: [
+				{
+					count: 4L
+					id: "20000000000020BB"
+					item: { count: 1, id: "ae2:fluix_smart_dense_cable" }
+					type: "item"
+				}
+			]
+			x: 18.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["2000000000001113"]
+			id: "2000000000002078"
+			rewards: [
+				{
+					auto: "disabled"
+					exclude_from_claim_all: true
+					id: "20000000000020C1"
+					table_id: 2305843009213703232L
+					type: "random"
+				}
+				{
+					auto: "disabled"
+					id: "20000000000020C2"
+					type: "xp"
+					xp: 400
+				}
+			]
+			tasks: [
+				{
+					id: "20000000000020BE"
+					item: { count: 1, id: "extendedae:crystal_assembler" }
+					type: "item"
+				}
+				{
+					id: "20000000000020BF"
+					item: { count: 1, id: "extendedae:circuit_cutter" }
+					type: "item"
+				}
+				{
+					id: "20000000000020C0"
+					item: { count: 1, id: "extendedae:ex_pattern_provider" }
+					type: "item"
+				}
+			]
+			x: 18.0d
+			y: -1.5d
+		}
+		{
+			dependencies: [
+				"2000000000002078"
+				"2000000000002072"
+			]
+			id: "2000000000002079"
+			rewards: [
+				{
+					auto: "disabled"
+					exclude_from_claim_all: true
+					id: "20000000000020C4"
+					table_id: 2305843009213703232L
+					type: "random"
+				}
+				{
+					auto: "disabled"
+					id: "20000000000020C5"
+					type: "xp"
+					xp: 500
+				}
+			]
+			tasks: [
+				{
+					id: "20000000000020C3"
+					item: { count: 1, id: "megacells:item_storage_cell_1m" }
+					type: "item"
+				}
+			]
+			x: 20.0d
+			y: -3.0d
+		}
+		{
+			dependencies: ["2000000000001113"]
+			id: "200000000000207A"
+			rewards: [
+				{
+					auto: "disabled"
+					exclude_from_claim_all: true
+					id: "20000000000020C8"
+					table_id: 2305843009213703232L
+					type: "random"
+				}
+				{
+					auto: "disabled"
+					id: "20000000000020C9"
+					type: "xp"
+					xp: 400
+				}
+			]
+			tasks: [
+				{
+					id: "20000000000020C6"
+					item: { count: 1, id: "ae2:condenser" }
+					type: "item"
+				}
+				{
+					id: "20000000000020C7"
+					item: { count: 1, id: "ae2:singularity" }
+					type: "item"
+				}
+			]
+			x: 18.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["200000000000207A"]
+			id: "200000000000207B"
+			rewards: [
+				{
+					auto: "disabled"
+					exclude_from_claim_all: true
+					id: "20000000000020CC"
+					table_id: 2305843009213703232L
+					type: "random"
+				}
+				{
+					auto: "disabled"
+					id: "20000000000020CD"
+					type: "xp"
+					xp: 600
+				}
+			]
+			tasks: [
+				{
+					id: "20000000000020CA"
+					item: { count: 1, id: "advanced_ae:reaction_chamber" }
+					type: "item"
+				}
+				{
+					id: "20000000000020CB"
+					item: { count: 1, id: "advanced_ae:quantum_core" }
+					type: "item"
+				}
+			]
+			x: 20.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["200000000000207A"]
+			id: "200000000000111C"
+			optional: true
+			rewards: [
+				{
+					auto: "disabled"
+					exclude_from_claim_all: true
+					id: "200000000000111E"
+					table_id: 2305843009213703232L
+					type: "random"
+				}
+				{
+					auto: "disabled"
+					id: "200000000000111F"
+					type: "xp"
+					xp: 500
+				}
+			]
+			tasks: [
+				{
+					id: "200000000000111D"
+					item: { count: 1, id: "tempad:tempad" }
+					type: "item"
+				}
+			]
+			x: 20.0d
+			y: 1.0d
+		}
+	]
+}
