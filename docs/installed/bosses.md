@@ -60,3 +60,4 @@ Each mod is listed once. Decision notes stay in [`docs/mods/`](../mods/manifest.
 | Aquamirae 🧩 (Neo)Forge | `aquamirae-neoforge-1.21.1-7.2.13.jar` | both | `core`, `boss` | Ocean bosses and the maze. |
 | Bosses'Rise - Epic Souls like boss fights | `block_factorys_bosses-2.1.2-neo-1.21.1.jar` | both | `core`, `boss`, `epic-fight` | Extra boss fights that use Epic Fight movesets. |
 | Gateways to Eternity | `GatewaysToEternity-1.21.1-5.1.0.jar` | both | `core`, `boss`, `world-data` | Summonable combat portals with waves of monsters, bosses, and loot rewards. |
+| More Gateways | `more-gateways-1.0.2.jar` | both | `addon`, `boss`, `world-data` | Dozens of extra craftable gateways, from single-mob waves to endless runs. |

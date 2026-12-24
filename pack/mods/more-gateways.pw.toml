@@ -1,0 +1,13 @@
+name = "More Gateways"
+filename = "more-gateways-1.0.2.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "d2d45bfb84568300f8165b92de80eb054ae320eb"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9837247
+project-id = 1833808

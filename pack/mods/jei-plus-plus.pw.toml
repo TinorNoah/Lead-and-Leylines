@@ -1,0 +1,13 @@
+name = "JEI++(JEI Plus)"
+filename = "jei_plus_plus-1.1.2-1.21.1.jar"
+side = "client"
+
+[download]
+hash-format = "sha1"
+hash = "d7a641472b4673c1ae03b81e667d53b32042ae80"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 10079658
+project-id = 1645653

@@ -241,6 +241,7 @@ mods = [
   { file = "aquamirae.pw.toml", blurb = "Ocean bosses and the maze.", tags = ["core", "boss"] },
   { file = "bossesrise.pw.toml", blurb = "Extra boss fights that use Epic Fight movesets.", tags = ["core", "boss", "epic-fight"] },
   { file = "gateways-to-eternity.pw.toml", blurb = "Summonable combat portals with waves of monsters, bosses, and loot rewards.", tags = ["core", "boss", "world-data"] },
+  { file = "more-gateways.pw.toml", blurb = "Dozens of extra craftable gateways, from single-mob waves to endless runs.", tags = ["addon", "boss", "world-data"] },
 ]
 
 [[category]]
@@ -467,6 +468,7 @@ mods = [
   { file = "ars-unification.pw.toml", blurb = "Lets Ars Nouveau craft from other mods' recipes.", tags = ["compat", "magic", "ars-nouveau"] },
   { file = "ars-nouveau.pw.toml", blurb = "Spellcrafting, familiars, glyphs, and the Wilden Chimera boss.", tags = ["core", "magic", "boss", "ars-nouveau"] },
   { file = "ars-additions.pw.toml", blurb = "Extra Ars blocks and items.", tags = ["addon", "magic", "ars-nouveau"] },
+  { file = "ars-arcane-matrix.pw.toml", blurb = "Source machines, ore processing, and Ars storage and logistics.", tags = ["addon", "magic", "ars-nouveau", "world-data"] },
   { file = "ars-elemental.pw.toml", blurb = "Elemental spells.", tags = ["addon", "magic", "ars-nouveau"] },
   { file = "ars-elemancy.pw.toml", blurb = "Dual-element gear.", tags = ["addon", "magic", "ars-nouveau"] },
   { file = "ars-controle.pw.toml", blurb = "Spell control and filters.", tags = ["addon", "magic", "ars-nouveau"] },
@@ -490,7 +492,11 @@ mods = [
   { file = "aces-spell-utils.pw.toml", blurb = "Library the Twilight spellbooks need.", tags = ["library", "magic", "irons-spells", "twilight-forest"] },
   { file = "azurelib.pw.toml", blurb = "Library the Twilight spellbooks load at runtime.", tags = ["library", "magic", "irons-spells", "twilight-forest"] },
   { file = "spellbooks-of-twilight-irons-spells-x-the-twilight.pw.toml", blurb = "Twilight Forest spells.", tags = ["addon", "magic", "irons-spells", "twilight-forest"] },
-  { file = "create-spellworks-irons-spells-n-spellbooks.pw.toml", blurb = "Create spell tools.", tags = ["compat", "magic", "create", "irons-spells"] },
+  { file = "twilight-arcana.pw.toml", blurb = "Eight spells dropped by Twilight Forest bosses.", tags = ["addon", "magic", "irons-spells", "twilight-forest"] },
+  { file = "eclipse-arcana-irons-spells-addon.pw.toml", blurb = "Nine new spell schools with their own bosses and structures.", tags = ["addon", "magic", "boss", "irons-spells", "world-data"] },
+  { file = "resonant-arcana.pw.toml", blurb = "Over 170 spells across nine schools, plus 3D grimoires.", tags = ["addon", "magic", "irons-spells", "world-data"] },
+  { file = "apex-arcana-irons-spells-n-spellbooks-addon.pw.toml", blurb = "Landscape-sized ultimate spells for every school.", tags = ["addon", "magic", "irons-spells"] },
+  { file = "arcane-kinetics.pw.toml", blurb = "Mechanical spells, scroll automation, and black-hole reactors on Create.", tags = ["addon", "magic", "create", "irons-spells", "world-data"] },
   { file = "farmers-spell.pw.toml", blurb = "Farmer's Delight spells.", tags = ["compat", "magic", "food", "farmers-delight", "irons-spells"] },
   { file = "apotheosis-x-irons-spellbooks-compat.pw.toml", blurb = "Apotheosis gear for these spells.", tags = ["compat", "magic", "apotheosis", "irons-spells"] },
   { file = "familiarslib.pw.toml", blurb = "Library Alshanex's Familiars needs.", tags = ["library", "magic", "irons-spells"] },
@@ -925,6 +931,7 @@ intro = """Fast travel, item pipes, and routers. Create trains are in [Create](c
 name = "Travel"
 mods = [
   { file = "waystones.pw.toml", blurb = "Teleport stones.", tags = ["core", "transport"] },
+  { file = "immersive-gateways.pw.toml", blurb = "Ancient gateways in the wild that link distant places.", tags = ["core", "transport", "structure", "world-data"] },
   { file = "elytra-slot.pw.toml", blurb = "Elytra in a Curios slot.", tags = ["core", "transport"] },
   { file = "openblocks-elevator.pw.toml", blurb = "Elevator blocks. Jump or sneak to change floors.", tags = ["core", "transport", "world-data"] },
   { file = "tempad.pw.toml", blurb = "Pocket time-door travel.", tags = ["core", "transport", "world-data"] },
@@ -1119,6 +1126,10 @@ mods = [
   { file = "jei-quickcraft.pw.toml", blurb = "Craft from JEI with fewer clicks.", tags = ["addon", "info", "jei"] },
   { file = "jei-stuff.pw.toml", blurb = "Extra JEI pages.", tags = ["addon", "info", "jei"] },
   { file = "just-enough-resources-jer.pw.toml", blurb = "Mob drops and dungeon loot in JEI.", tags = ["addon", "info", "jei"] },
+  { file = "jei-structures.pw.toml", blurb = "Structure biomes, mobs, and loot in JEI.", tags = ["addon", "info", "jei"] },
+  { file = "jei-gateways.pw.toml", blurb = "Shows which gateway drops an item in JEI.", tags = ["addon", "info", "jei"] },
+  { file = "hpslib.pw.toml", blurb = "Library JEI Structures and JEI Gateways need.", tags = ["library", "info", "jei"] },
+  { file = "jei-plus-plus.pw.toml", blurb = "Recipe trees, collapsible item groups, and scroll paging in JEI.", tags = ["addon", "info", "jei"] },
   { file = "smithing-template-viewer.pw.toml", blurb = "Smithing templates in JEI.", tags = ["addon", "info", "jei"] },
   { file = "notenoughrecipebook.pw.toml", blurb = "Removes the vanilla recipe book.", tags = ["core", "info", "optimizer", "jei"] },
   { file = "just-enough-threads.pw.toml", blurb = "Builds the JEI search index off the main thread.", tags = ["addon", "info", "jei", "optimizer"] },

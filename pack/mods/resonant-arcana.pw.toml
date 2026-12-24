@@ -1,0 +1,8 @@
+name = "Resonant Arcana - Iron's Spells & Spellbooks Addon"
+filename = "resonant-arcana-1.4.2-neoforge-1.21.1.jar"
+side = "both"
+
+[download]
+url = "https://edge.forgecdn.net/files/10527/382/resonant-arcana-1.4.2-neoforge-1.21.1.jar"
+hash-format = "sha1"
+hash = "3d8b809b5eaebd139f5c40b7c618960a3778a2f9"

@@ -4784,6 +4784,11 @@ hash = "0a0b2dcf9925d6dba84763060fc2b1b769e1e100c89ef77180263aec6d10bd65"
 metafile = true
 
 [[files]]
+file = "mods/apex-arcana-irons-spells-n-spellbooks-addon.pw.toml"
+hash = "09ca8ce081539d48af5c0587b6dcf9fad375c139230af053cbc0ff26f6407c86"
+metafile = true
+
+[[files]]
 file = "mods/apokinetics.pw.toml"
 hash = "29edb19ce603148d4d4693b5219cecfcc10be56e3e077292d2fbfb6ec6d7ae99"
 metafile = true
@@ -4924,6 +4929,11 @@ hash = "40cc9a12132ee9064b35daa434c478c9fe70c55f80789bb7a02eccb9d7bd954e"
 metafile = true
 
 [[files]]
+file = "mods/arcane-kinetics.pw.toml"
+hash = "dfb7105aed3a9a0b5a44b05c847c8b48207570498a845e46cdd3c42bd7eca1fb"
+metafile = true
+
+[[files]]
 file = "mods/arcanemag.pw.toml"
 hash = "d85a9b1549f95eaf80a6cd06db71f39a3d1c8a3d034835d81623e0d733d1e234"
 metafile = true
@@ -4951,6 +4961,11 @@ metafile = true
 [[files]]
 file = "mods/ars-additions.pw.toml"
 hash = "f8a7231f4a7a3276e6f3437c513ca3dc1df1cc78c96b0c31d0baeb43e1ad9650"
+metafile = true
+
+[[files]]
+file = "mods/ars-arcane-matrix.pw.toml"
+hash = "b1f714b9d2a661e9b33f733d2ec98b1a4f5675104ab3a98d76ef279a03c956b3"
 metafile = true
 
 [[files]]
@@ -5624,11 +5639,6 @@ hash = "a39536792d03d3d68c0f03dc847d30196b0942c59573152fa305700c13d76fbc"
 metafile = true
 
 [[files]]
-file = "mods/create-spellworks-irons-spells-n-spellbooks.pw.toml"
-hash = "148524955036b90e4544e8f053805154feb6e45d3b7e6f6cc70e7b1a71f9e70c"
-metafile = true
-
-[[files]]
 file = "mods/create-tfmg-x-sbw.pw.toml"
 hash = "9b2c79d4c65834d66668183e6b2e7d8a1310586bdfa099aad3e04110002f7757"
 metafile = true
@@ -5791,6 +5801,11 @@ metafile = true
 [[files]]
 file = "mods/easy-npc.pw.toml"
 hash = "fa072d49fbe1912dfc781cfe927e2d38ea736a3d615369cf3bf3da1de8e61b37"
+metafile = true
+
+[[files]]
+file = "mods/eclipse-arcana-irons-spells-addon.pw.toml"
+hash = "58a51af546a20a80e2bbe44a21fc3684c1838e9301f8345e8c4fb7b40c504146"
 metafile = true
 
 [[files]]
@@ -6289,6 +6304,11 @@ hash = "bb45fd8d63908c2c96b96d6b863a748b0d673b37310af207bb352c007af05dd0"
 metafile = true
 
 [[files]]
+file = "mods/hpslib.pw.toml"
+hash = "c61976bb7ea553d4ca738d557ae277a89bbd95cc3b949937a7fa94ddea251214"
+metafile = true
+
+[[files]]
 file = "mods/hyrule-terrors.pw.toml"
 hash = "1baeea41643f1d6fa7e4488193738c1a36bc1193366fa615e029b481dac743f9"
 metafile = true
@@ -6316,6 +6336,11 @@ metafile = true
 [[files]]
 file = "mods/immediatelyfast.pw.toml"
 hash = "87d5822fd5757378e66eb480206d9a5b20d6b26be6700afa8c2b08c5898ab80b"
+metafile = true
+
+[[files]]
+file = "mods/immersive-gateways.pw.toml"
+hash = "9cf06a2c4438e8051ad86855cb04c4987da82693c7a76f8cb0444d016b66f473"
 metafile = true
 
 [[files]]
@@ -6434,8 +6459,23 @@ hash = "767cac8c5fcf8b072571492c3f820e19cbd596e5706f1d28a189b9f494cac388"
 metafile = true
 
 [[files]]
+file = "mods/jei-gateways.pw.toml"
+hash = "727f5d099f16201f667fa09aa319cffbf44bea68ee48248e74c9204e8f3649cf"
+metafile = true
+
+[[files]]
+file = "mods/jei-plus-plus.pw.toml"
+hash = "fda470f64fca8a74ce2cbecf1ab706b6d5a4299a2d8de6cba14c263b679887ac"
+metafile = true
+
+[[files]]
 file = "mods/jei-quickcraft.pw.toml"
 hash = "ed4c0ca5113f8c7f259ed496f7229918b083de5ec27f45e4301ce08fe0a6d23a"
+metafile = true
+
+[[files]]
+file = "mods/jei-structures.pw.toml"
+hash = "80930cd4aef46c141102a3a046acbbdb8fe4b73f42fff122b2492524bf0f301e"
 metafile = true
 
 [[files]]
@@ -6909,6 +6949,11 @@ hash = "df15d5b82461bad0c7307407ca063cfb075dd21269dfeddcfffc4bac11fa11c8"
 metafile = true
 
 [[files]]
+file = "mods/more-gateways.pw.toml"
+hash = "5542c695d2dc919db82a2829e8e786f7d96eecee680af935f947b06fbe425282"
+metafile = true
+
+[[files]]
 file = "mods/more-overlays-updated.pw.toml"
 hash = "a9b5d9fb791c757bcc59b20d0cf3b1fc42f026feb7514c7ce59ee43726f3366d"
 metafile = true
@@ -7286,6 +7331,11 @@ metafile = true
 [[files]]
 file = "mods/replication.pw.toml"
 hash = "e0d3db92ec5e25b1dbfb8f62b3d5c21008b37e09b90516fc8b8249d52a508666"
+metafile = true
+
+[[files]]
+file = "mods/resonant-arcana.pw.toml"
+hash = "8fa3de537f6c6a51c41d6a98338a96634ed7ada53cdafcea2e0c450c81132e10"
 metafile = true
 
 [[files]]
@@ -7761,6 +7811,11 @@ metafile = true
 [[files]]
 file = "mods/tw-resurrection.pw.toml"
 hash = "ef9e0f93cd87d638dd7691cd7a6e360e5bff7c7a57e3494927cf7f12cc45537b"
+metafile = true
+
+[[files]]
+file = "mods/twilight-arcana.pw.toml"
+hash = "d29baca75d67e31ec33744d65ea576342f79399df3c92005aa8ef56a1251fd00"
 metafile = true
 
 [[files]]

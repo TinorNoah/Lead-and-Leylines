@@ -1,0 +1,13 @@
+name = "Twilight Arcana - Twilight Forest x Iron's Spells"
+filename = "twilight_arcana-0.0.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "3cd56d0b797f65ec927e930ff0e4fc8d2eea4135"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 10572691
+project-id = 1891365

@@ -1,0 +1,8 @@
+name = "Eclipse Arcana - Iron's Spells Addon"
+filename = "eclipse_arcana-1.8.0.jar"
+side = "both"
+
+[download]
+url = "https://edge.forgecdn.net/files/10366/457/eclipse_arcana-1.8.0.jar"
+hash-format = "sha1"
+hash = "6d86bcf999d96d2913d3f649ea583fe434df08e0"

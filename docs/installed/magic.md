@@ -12,6 +12,7 @@ Each mod is listed once. Decision notes stay in [`docs/mods/`](../mods/manifest.
 | Ars Unification | `ars_unification-1.2.23.jar` | both | `compat`, `magic`, `ars-nouveau` | Lets Ars Nouveau craft from other mods' recipes. |
 | Ars Nouveau | `ars_nouveau-1.21.1-5.14.0.jar` | both | `core`, `magic`, `boss`, `ars-nouveau` | Spellcrafting, familiars, glyphs, and the Wilden Chimera boss. |
 | Ars Additions | `ars_additions-1.21.1-21.4.0.jar` | both | `addon`, `magic`, `ars-nouveau` | Extra Ars blocks and items. |
+| Ars Arcane Matrix | `ars_arcane_matrix-0.5.8.jar` | both | `addon`, `magic`, `ars-nouveau`, `world-data` | Source machines, ore processing, and Ars storage and logistics. |
 | Ars Elemental | `ars_elemental-1.21.1-0.7.12.4.jar` | both | `addon`, `magic`, `ars-nouveau` | Elemental spells. |
 | Ars Elemancy | `ars_elemancy-1.21.1-1.18.3.jar` | both | `addon`, `magic`, `ars-nouveau` | Dual-element gear. |
 | Ars Controle | `ars_controle-1.21.1-1.6.16.jar` | both | `addon`, `magic`, `ars-nouveau` | Spell control and filters. |
@@ -35,7 +36,11 @@ Each mod is listed once. Decision notes stay in [`docs/mods/`](../mods/manifest.
 | Ace's Spell Utils | `aces_spell_utils-1.2.7.5-1.21.1.jar` | both | `library`, `magic`, `irons-spells`, `twilight-forest` | Library the Twilight spellbooks need. |
 | AzureLib | `azurelib-neo-1.21.1-3.2.14.jar` | both | `library`, `magic`, `irons-spells`, `twilight-forest` | Library the Twilight spellbooks load at runtime. |
 | Spellbooks Of Twilight : Iron's Spells x The Twilight Forest Addon | `twilight_spellbooks-0.0.4.jar` | both | `addon`, `magic`, `irons-spells`, `twilight-forest` | Twilight Forest spells. |
-| Iron's Spells 'N Spellbooks: Create Additions | `ISS-Create-Additions-1.4.jar` | both | `compat`, `magic`, `create`, `irons-spells` | Create spell tools. |
+| Twilight Arcana - Twilight Forest x Iron's Spells | `twilight_arcana-0.0.1.jar` | both | `addon`, `magic`, `irons-spells`, `twilight-forest` | Eight spells dropped by Twilight Forest bosses. |
+| Eclipse Arcana - Iron's Spells Addon | `eclipse_arcana-1.8.0.jar` | both | `addon`, `magic`, `boss`, `irons-spells`, `world-data` | Nine new spell schools with their own bosses and structures. |
+| Resonant Arcana - Iron's Spells & Spellbooks Addon | `resonant-arcana-1.4.2-neoforge-1.21.1.jar` | both | `addon`, `magic`, `irons-spells`, `world-data` | Over 170 spells across nine schools, plus 3D grimoires. |
+| Apex Arcana — Iron's Spells 'n Spellbooks Addon | `grandsigil-1.21.1-neoforge-1.6.2.jar` | both | `addon`, `magic`, `irons-spells` | Landscape-sized ultimate spells for every school. |
+| Arcane Kinetics | `create-spellbook-1.21.1-neoforge-0.5.1.jar` | both | `addon`, `magic`, `create`, `irons-spells`, `world-data` | Mechanical spells, scroll automation, and black-hole reactors on Create. |
 | Farmer's Spell 'n Spell Book | `farmers-spell-n-spellbook-1.0.7.1-1.21.1.jar` | both | `compat`, `magic`, `food`, `farmers-delight`, `irons-spells` | Farmer's Delight spells. |
 | Apotheosis x Iron's Spellbooks Compat | `irons_apothic-2.2.9.jar` | both | `compat`, `magic`, `apotheosis`, `irons-spells` | Apotheosis gear for these spells. |
 | FamiliarsLib | `familiarslib-1.21.1-2.1.jar` | both | `library`, `magic`, `irons-spells` | Library Alshanex's Familiars needs. |

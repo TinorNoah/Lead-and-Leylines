@@ -13,11 +13,20 @@ Minecraft 1.20.1 Forge history lives on branch `forge-1.20.1` (tag `archive/forg
 
 ### Added
 
+- New magic for Iron's Spells: **Eclipse Arcana** (nine schools with bosses and structures), **Resonant Arcana** (over 170 spells), **Apex Arcana** (landscape-sized ultimates), and **Twilight Arcana** (spells dropped by Twilight Forest bosses).
+- **Arcane Kinetics**: mechanical spells, scroll automation, and a black-hole reactor for Create.
+- **Ars Arcane Matrix**: Source-powered machines, ore processing, storage, and logistics for Ars Nouveau.
+- **Immersive Gateways**: ancient gateways in the wild that link distant places.
+- **More Gateways**: 46 more craftable gateways for Gateways to Eternity.
+- JEI now shows structure loot and mobs (**JEI Structures**), which gateway drops an item (**JEI Gateways**), and recipe trees with collapsible item groups (**JEI++**). The first start after updating takes about half a minute longer while structures are indexed.
+
 ### Changed
 
 ### Fixed
 
 ### Removed
+
+- **ISS: Create Additions**. It cannot run beside Arcane Kinetics, which covers the same Create and Iron's Spells ground with more to build. Its blocks and spells are gone from existing worlds.
 
 ## [0.3.8] - 2026-12-24
 

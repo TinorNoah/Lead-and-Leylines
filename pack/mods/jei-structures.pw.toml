@@ -1,0 +1,13 @@
+name = "JEI Structures(EMI/JEI)"
+filename = "jei_structures-1.21.1-4.6.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "66082f51d44f6813d2b52b91d90e148e28c3de8a"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 10189033
+project-id = 1568462

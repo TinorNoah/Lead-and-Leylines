@@ -339,6 +339,16 @@
     "version": "1.2.1+1.21.1-neoforge",
     "version_issue": ""
   },
+  "apex-arcana-irons-spells-n-spellbooks-addon.pw.toml": {
+    "display_name": "Apex Arcana",
+    "display_version": "1.6.2",
+    "download_hash": "aba5b46426f730402fdc8b5d7d613fe40df2f0ff",
+    "filename": "grandsigil-1.21.1-neoforge-1.6.2.jar",
+    "fn_version": "1.6.2",
+    "mod_id": "grandsigil",
+    "version": "1.6.2",
+    "version_issue": ""
+  },
   "apokinetics.pw.toml": {
     "display_name": "Apokinetics",
     "display_version": "1.0.12",
@@ -619,6 +629,16 @@
     "version": "7.2.13",
     "version_issue": ""
   },
+  "arcane-kinetics.pw.toml": {
+    "display_name": "Arcane Kinetics",
+    "display_version": "0.5.1",
+    "download_hash": "9bab21c1906a921a6a62d1a3862ac03420a65f63",
+    "filename": "create-spellbook-1.21.1-neoforge-0.5.1.jar",
+    "fn_version": "0.5.1",
+    "mod_id": "create_spellbook",
+    "version": "0.5.1",
+    "version_issue": ""
+  },
   "arcanemag.pw.toml": {
     "display_name": "ArcaneMag",
     "display_version": "1.21.1-1.1.1",
@@ -677,6 +697,16 @@
     "fn_version": "21.4.0",
     "mod_id": "ars_additions",
     "version": "1.21.1-21.4.0",
+    "version_issue": ""
+  },
+  "ars-arcane-matrix.pw.toml": {
+    "display_name": "Ars Arcane Matrix",
+    "display_version": "0.5.8",
+    "download_hash": "e08acd61aa09f8f85af3e95e8ea6f0147451a095",
+    "filename": "ars_arcane_matrix-0.5.8.jar",
+    "fn_version": "0.5.8",
+    "mod_id": "ars_arcane_matrix",
+    "version": "0.5.8",
     "version_issue": ""
   },
   "ars-conflux.pw.toml": {
@@ -2019,16 +2049,6 @@
     "version": "0.0.41",
     "version_issue": ""
   },
-  "create-spellworks-irons-spells-n-spellbooks.pw.toml": {
-    "display_name": "ISS: Create Additions",
-    "display_version": "2.19.6 (\u26a0 filename: 1.4)",
-    "download_hash": "0571a1f85b923868d29122d3661d6296a41f5891",
-    "filename": "ISS-Create-Additions-1.4.jar",
-    "fn_version": "1.4",
-    "mod_id": "iss_create_additions",
-    "version": "2.19.6",
-    "version_issue": "mismatch"
-  },
   "create-tfmg-x-sbw.pw.toml": {
     "display_name": "TFMG Aircraft Fuel",
     "display_version": "1.0.0",
@@ -2357,6 +2377,16 @@
     "fn_version": "7.23.0",
     "mod_id": "easy_npc_bundle",
     "version": "7.23.0",
+    "version_issue": ""
+  },
+  "eclipse-arcana-irons-spells-addon.pw.toml": {
+    "display_name": "Eclipse Arcana",
+    "display_version": "1.8.0",
+    "download_hash": "6d86bcf999d96d2913d3f649ea583fe434df08e0",
+    "filename": "eclipse_arcana-1.8.0.jar",
+    "fn_version": "1.8.0",
+    "mod_id": "eclipse_arcana",
+    "version": "1.8.0",
     "version_issue": ""
   },
   "ecliptic-seasons-bundles.pw.toml": {
@@ -3349,6 +3379,16 @@
     "version": "1.21.0-2.0.4",
     "version_issue": ""
   },
+  "hpslib.pw.toml": {
+    "display_name": "HPSlib",
+    "display_version": "1.10.0",
+    "download_hash": "ce410b59b63dff91de5ed0299bef2239e7aaf706",
+    "filename": "hpslib-1.21.1-neoforge-1.10.0.jar",
+    "fn_version": "1.10.0",
+    "mod_id": "hpslib",
+    "version": "1.10.0",
+    "version_issue": ""
+  },
   "hyrule-terrors.pw.toml": {
     "display_name": "Hyrule Terrors",
     "display_version": "3.1.2-1.21.1",
@@ -3407,6 +3447,16 @@
     "fn_version": "1.6.15",
     "mod_id": "immediatelyfast",
     "version": "1.6.15+1.21.1",
+    "version_issue": ""
+  },
+  "immersive-gateways.pw.toml": {
+    "display_name": "Immersive Gateways",
+    "display_version": "0.0.8",
+    "download_hash": "dafc8704cf4a21dc3b470fb5685aaf9b33d3111e",
+    "filename": "immersive_gateways-neoforge-0.0.8.jar",
+    "fn_version": "0.0.8",
+    "mod_id": "immersive_gateways",
+    "version": "0.0.8",
     "version_issue": ""
   },
   "in-control.pw.toml": {
@@ -3639,6 +3689,26 @@
     "version": "2.4.1",
     "version_issue": ""
   },
+  "jei-gateways.pw.toml": {
+    "display_name": "JEI Gateways",
+    "display_version": "1.3+mc1.21.1",
+    "download_hash": "5132cf5105ac14c45ff4273c8d184ff927dc8f05",
+    "filename": "jei_gateways-1.3-mc1.21.1.jar",
+    "fn_version": "1.3",
+    "mod_id": "jei_gateways",
+    "version": "1.3+mc1.21.1",
+    "version_issue": ""
+  },
+  "jei-plus-plus.pw.toml": {
+    "display_name": "JEI++",
+    "display_version": "1.1.2-1.21.1",
+    "download_hash": "d7a641472b4673c1ae03b81e667d53b32042ae80",
+    "filename": "jei_plus_plus-1.1.2-1.21.1.jar",
+    "fn_version": "1.1.2",
+    "mod_id": "jei_plus_plus",
+    "version": "1.1.2-1.21.1",
+    "version_issue": ""
+  },
   "jei-quickcraft.pw.toml": {
     "display_name": "JEI QuickCraft",
     "display_version": "2.1.0 (\u26a0 filename: 1.1)",
@@ -3648,6 +3718,16 @@
     "mod_id": "jeiquickcraft",
     "version": "2.1.0",
     "version_issue": "mismatch"
+  },
+  "jei-structures.pw.toml": {
+    "display_name": "JEI Structures",
+    "display_version": "4.6",
+    "download_hash": "66082f51d44f6813d2b52b91d90e148e28c3de8a",
+    "filename": "jei_structures-1.21.1-4.6.jar",
+    "fn_version": "4.6",
+    "mod_id": "jei_structures",
+    "version": "4.6",
+    "version_issue": ""
   },
   "jei-stuff.pw.toml": {
     "display_name": "Just Enough Stuff",
@@ -4589,6 +4669,16 @@
     "version": "4.1.1",
     "version_issue": ""
   },
+  "more-gateways.pw.toml": {
+    "display_name": "More Gateways",
+    "display_version": "1.0.2",
+    "download_hash": "d2d45bfb84568300f8165b92de80eb054ae320eb",
+    "filename": "more-gateways-1.0.2.jar",
+    "fn_version": "1.0.2",
+    "mod_id": "gatewaysgalore",
+    "version": "1.0.2",
+    "version_issue": ""
+  },
   "more-overlays-updated.pw.toml": {
     "display_name": "More Overlays Updated",
     "display_version": "1.24.2",
@@ -5347,6 +5437,16 @@
     "fn_version": "1.2.8",
     "mod_id": "replication",
     "version": "1.21.1-1.2.8",
+    "version_issue": ""
+  },
+  "resonant-arcana.pw.toml": {
+    "display_name": "Resonant Arcana",
+    "display_version": "1.4.2",
+    "download_hash": "3d8b809b5eaebd139f5c40b7c618960a3778a2f9",
+    "filename": "resonant-arcana-1.4.2-neoforge-1.21.1.jar",
+    "fn_version": "1.4.2",
+    "mod_id": "resonant_arcana",
+    "version": "1.4.2",
     "version_issue": ""
   },
   "resourceful-config.pw.toml": {
@@ -6297,6 +6397,16 @@
     "fn_version": "4.2.2",
     "mod_id": "tfbr",
     "version": "4.2.2",
+    "version_issue": ""
+  },
+  "twilight-arcana.pw.toml": {
+    "display_name": "Twilight Arcana",
+    "display_version": "0.0.1",
+    "download_hash": "3cd56d0b797f65ec927e930ff0e4fc8d2eea4135",
+    "filename": "twilight_arcana-0.0.1.jar",
+    "fn_version": "0.0.1",
+    "mod_id": "twilight_arcana",
+    "version": "0.0.1",
     "version_issue": ""
   },
   "twilight-endgame.pw.toml": {
