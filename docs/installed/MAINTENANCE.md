@@ -28,6 +28,8 @@ Nothing auto-writes `catalog.toml`. Packwiz, the browser site, and CI only consu
 
 Pre-commit **warns** (does not block) if packwiz TOML is staged without `catalog.toml`. CI (`.github/workflows/installed-catalog.yml`) **fails** the PR if `--check` fails. `--check` proves every packwiz entry is listed once with known tags; it does **not** judge whether the category or tags are the right fit — agents must follow the rules below.
 
+> That workflow is disabled since 2026-12-24, so nothing checks a PR automatically. Before pushing a mod change, run `python3 scripts/installed_catalog.py --check` and `python3 scripts/mod_inventory.py --check`. Turn CI back on with `gh workflow enable installed-catalog.yml`.
+
 ## Category and tag rules
 
 Agents must assign these deliberately. Copy the pattern of nearby rows in the same group when unsure.
