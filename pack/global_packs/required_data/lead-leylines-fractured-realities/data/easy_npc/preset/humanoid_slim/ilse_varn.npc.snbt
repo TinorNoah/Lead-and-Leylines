@@ -1,0 +1,162 @@
+{
+  PresetMetadata:{author:"Lead and Leylines",category:"Bastion Zero",created:1L,modified:1L,description:"",entityTypeId:"easy_npc:humanoid_slim",name:"Ilse Varn",variantType:"ALEX",version:"2.0.0"},
+  data:{
+    id:"easy_npc:humanoid_slim",
+    EasyNPCVersion:3,
+    CustomName:'{"text":"Ilse Varn","color":"red"}',
+    CustomNameVisible:1b,
+    Invulnerable:1b,
+    PersistenceRequired:1b,
+    Rotation:[0.0f,0.0f],
+    VariantType:"ALEX",
+    SkinData:{Type:"RESOURCE_LOCATION",Texture:"kubejs:textures/entity/ilse_varn.png"},
+    HandItems:[{id:"minecraft:map",count:1},{}],
+    HandDropChances:[0.0f,0.0f],
+    Attributes:[{Name:"minecraft:generic.knockback_resistance",Base:1.0d}],
+    ObjectiveData:{ObjectiveDataSet:[{Type:"LOOK_AT_PLAYER"},{Type:"LOOK_AT_RESET"}]},
+    ActionData:{ActionEventSet:{ON_INTERACTION:[{Type:"OPEN_DEFAULT_DIALOG"}]}},
+    DialogData:{Type:"STANDARD",DialogDataSet:[
+      {
+        Label:"start",
+        Name:"Ilse Varn",
+        Priority:0,
+        Texts:[{Text:"Don't put your hand through it, it sulks. That's us, in the middle, the part that isn't moving. Everything else on this table was accurate at breakfast."}],
+        Buttons:[
+          {Label:"b0",Name:"The land really moves?",Actions:[{Type:"OPEN_NAMED_DIALOG",Cmd:"moves"}]},
+          {Label:"b1",Name:"What are the seven pieces?",Actions:[{Type:"OPEN_NAMED_DIALOG",Cmd:"seven"}]},
+          {Label:"b2",Name:"Where should I go first?",Actions:[{Type:"OPEN_NAMED_DIALOG",Cmd:"first"}]}
+        ]
+      },
+      {
+        Label:"moves",
+        Name:"Ilse Varn",
+        Priority:-1,
+        Texts:[{Text:"Moves, or was never where I put it. I've mapped one valley four times and got four valleys. I flew airships for thirty years, and I have never been lost. I'm not lost now. The valley is."}],
+        Buttons:[
+          {Label:"b0",Name:"How do you map that?",Actions:[{Type:"OPEN_NAMED_DIALOG",Cmd:"how"}]},
+          {Label:"b1",Name:"Go back",Actions:[{Type:"OPEN_NAMED_DIALOG",Cmd:"start"}]}
+        ]
+      },
+      {
+        Label:"how",
+        Name:"Ilse Varn",
+        Priority:-1,
+        Texts:[{Text:"I stopped drawing places. I draw how long a thing has stayed put. It's a very honest map. It's nearly blank."}],
+        Buttons:[
+          {Label:"b0",Name:"Go back",Actions:[{Type:"OPEN_NAMED_DIALOG",Cmd:"start"}]}
+        ]
+      },
+      {
+        Label:"seven",
+        Name:"Ilse Varn",
+        Priority:-1,
+        Texts:[{Text:"Seven sorts of ground, seven sorts of sky. We think. They drift in towards one another, a little closer each week. And you see the gap here in the middle? They all bend around it. None of them has touched it yet."}],
+        Buttons:[
+          {Label:"b0",Name:"What's in the gap?",Actions:[{Type:"OPEN_NAMED_DIALOG",Cmd:"gap"}]},
+          {Label:"b1",Name:"Go back",Actions:[{Type:"OPEN_NAMED_DIALOG",Cmd:"start"}]}
+        ]
+      },
+      {
+        Label:"gap",
+        Name:"Ilse Varn",
+        Priority:-1,
+        Texts:[{Text:"We are, dear. That's where I'd put the tea things, if I were laying a table."}],
+        Buttons:[
+          {Label:"b0",Name:"What happens when they touch?",Actions:[{Type:"OPEN_NAMED_DIALOG",Cmd:"touch"}]},
+          {Label:"b1",Name:"Go back",Actions:[{Type:"OPEN_NAMED_DIALOG",Cmd:"seven"}]}
+        ]
+      },
+      {
+        Label:"touch",
+        Name:"Ilse Varn",
+        Priority:-1,
+        Texts:[{Text:"I've a pencil line for that. It has a date on it. Vance asked me not to say it out loud, and he asked so nicely that I've been worried ever since."}],
+        Buttons:[
+          {Label:"b0",Name:"Go back",Actions:[{Type:"OPEN_NAMED_DIALOG",Cmd:"start"}]}
+        ]
+      },
+      {
+        Label:"first",
+        Name:"Ilse Varn",
+        Priority:-1,
+        Texts:[{Text:"Out of the south gate, and not far. Get to know one hill properly. When you come back tell me if it was the same hill. You'd be doing me a real service, and you'd be surprised how few people bother to check."}],
+        Buttons:[
+          {Label:"b0",Name:"What about the ruined city?",Actions:[{Type:"OPEN_NAMED_DIALOG",Cmd:"city"}]},
+          {Label:"b1",Name:"Go back",Actions:[{Type:"OPEN_NAMED_DIALOG",Cmd:"start"}]},
+          {Label:"b2",Name:"Leave",Actions:[{Type:"CLOSE_DIALOG"}]}
+        ]
+      },
+      {
+        Label:"city",
+        Name:"Ilse Varn",
+        Priority:-1,
+        Texts:[{Text:"Vance's. Be gentle about it. Some of the lights still come on at dusk. There's no power, and I've looked. I think it's simply used to doing it."}],
+        Buttons:[
+          {Label:"b0",Name:"Go back",Actions:[{Type:"OPEN_NAMED_DIALOG",Cmd:"start"}]}
+        ]
+      },
+      {
+        Label:"c1",
+        Name:"Ilse Varn",
+        Priority:10,
+        Conditions:[{Type:"ADVANCEMENT",Name:"lead_leylines:collision_1_nether"}],
+        Texts:[{Text:"Look at the table. One of the seven has stopped drifting. It isn't lost. It isn't broken. It's stopped, like somebody who's heard their name."}],
+        Buttons:[
+          {Label:"b0",Name:"Which one?",Actions:[{Type:"OPEN_NAMED_DIALOG",Cmd:"c1b"}]},
+          {Label:"b1",Name:"Let's talk about something else.",Actions:[{Type:"OPEN_NAMED_DIALOG",Cmd:"start"}]}
+        ]
+      },
+      {
+        Label:"c1b",
+        Name:"Ilse Varn",
+        Priority:-1,
+        Texts:[{Text:"The hot one. And the other six have sped up. I've rubbed out the date and pencilled in another. Sooner. Don't tell him."}],
+        Buttons:[
+          {Label:"b0",Name:"Leave",Actions:[{Type:"CLOSE_DIALOG"}]}
+        ]
+      },
+      {
+        Label:"c2",
+        Name:"Ilse Varn",
+        Priority:20,
+        Conditions:[{Type:"ADVANCEMENT",Name:"lead_leylines:collision_2_orbital"}],
+        Texts:[{Text:"All my life I've drawn things from above. It never occurred to me to wonder who was looking at the back of the paper."}],
+        Buttons:[
+          {Label:"b0",Name:"Leave",Actions:[{Type:"CLOSE_DIALOG"}]},
+          {Label:"b1",Name:"Let's talk about something else.",Actions:[{Type:"OPEN_NAMED_DIALOG",Cmd:"start"}]}
+        ]
+      },
+      {
+        Label:"a1",
+        Name:"Ilse Varn",
+        Priority:30,
+        Conditions:[{Type:"ADVANCEMENT",Name:"lead_leylines:act1_anchor_failed"}],
+        Texts:[{Text:"The gap's gone. They've met. I had the date right, to the day. I've never been so sorry to be good at something."}],
+        Buttons:[
+          {Label:"b0",Name:"What does the map show now?",Actions:[{Type:"OPEN_NAMED_DIALOG",Cmd:"a1b"}]},
+          {Label:"b1",Name:"Let's talk about something else.",Actions:[{Type:"OPEN_NAMED_DIALOG",Cmd:"start"}]}
+        ]
+      },
+      {
+        Label:"a1b",
+        Name:"Ilse Varn",
+        Priority:-1,
+        Texts:[{Text:"One place. One very large, very badly folded place. Here's what I can't get past: with the creases out, the rivers join up. All of them. As if it had been one sheet to begin with."}],
+        Buttons:[
+          {Label:"b0",Name:"Leave",Actions:[{Type:"CLOSE_DIALOG"}]}
+        ]
+      },
+      {
+        Label:"a2",
+        Name:"Ilse Varn",
+        Priority:40,
+        Conditions:[{Type:"ADVANCEMENT",Name:"lead_leylines:act2_sovereigns_crown"}],
+        Texts:[{Text:"I went back to my valley. It was where I'd left it! I stood there and I laughed until I had to sit down. Then I drew it. In ink."}],
+        Buttons:[
+          {Label:"b0",Name:"Leave",Actions:[{Type:"CLOSE_DIALOG"}]},
+          {Label:"b1",Name:"Let's talk about something else.",Actions:[{Type:"OPEN_NAMED_DIALOG",Cmd:"start"}]}
+        ]
+      }
+    ]}
+  }
+}

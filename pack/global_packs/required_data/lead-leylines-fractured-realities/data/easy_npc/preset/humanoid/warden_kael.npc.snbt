@@ -1,50 +1,181 @@
 {
-  PresetMetadata:{
-    author:"Lead and Leylines",
-    category:"Bastion Zero",
-    created:1L,
-    modified:1L,
-    description:"",
-    entityTypeId:"easy_npc:humanoid",
-    name:"Warden Kael",
-    variantType:"KNIGHT_02",
-    version:"1.0.0"
-  },
+  PresetMetadata:{author:"Lead and Leylines",category:"Bastion Zero",created:1L,modified:1L,description:"",entityTypeId:"easy_npc:humanoid",name:"Warden Kael",variantType:"STEVE",version:"2.0.0"},
   data:{
     id:"easy_npc:humanoid",
     EasyNPCVersion:3,
-    CustomName:'{"text":"Warden Kael","color":"red"}',
+    CustomName:'{"text":"Warden Kael","color":"dark_green"}',
     CustomNameVisible:1b,
     Invulnerable:1b,
     PersistenceRequired:1b,
     Rotation:[0.0f,0.0f],
-    VariantType:"KNIGHT_02",
-    SkinData:{Type:"DEFAULT"},
-    HandItems:[{id:"minecraft:iron_sword",count:1},{}],
+    VariantType:"STEVE",
+    SkinData:{Type:"RESOURCE_LOCATION",Texture:"kubejs:textures/entity/warden_kael.png"},
+    HandItems:[{id:"minecraft:bow",count:1},{}],
     HandDropChances:[0.0f,0.0f],
     Attributes:[{Name:"minecraft:generic.knockback_resistance",Base:1.0d}],
     ObjectiveData:{ObjectiveDataSet:[{Type:"LOOK_AT_PLAYER"},{Type:"LOOK_AT_RESET"}]},
     ActionData:{ActionEventSet:{ON_INTERACTION:[{Type:"OPEN_DEFAULT_DIALOG"}]}},
-    DialogData:{
-      Type:"STANDARD",
-      DialogDataSet:[{
-        Label:"act1",
+    DialogData:{Type:"STANDARD",DialogDataSet:[
+      {
+        Label:"start",
         Name:"Warden Kael",
         Priority:0,
-        Texts:[{Text:"Twelve Keepers bind the elements and lock the dimensional rifts. No Waystone, no Tempad, and no portal will let you skip them: Iron Colossus → Goblin Lord → Arion → Eldorath (Nether) → Zoranth → Elvenite Paladin (End) → Vaedric → Bringer of Doom."}]
-      },{
-        Label:"act2",
+        Texts:[{Text:"You walk loud. That's fine. You'll learn, or you'll get faster."}],
+        Buttons:[
+          {Label:"b0",Name:"What's out there?",Actions:[{Type:"OPEN_NAMED_DIALOG",Cmd:"out"}]},
+          {Label:"b1",Name:"Why don't you sleep inside?",Actions:[{Type:"OPEN_NAMED_DIALOG",Cmd:"sleep"}]},
+          {Label:"b2",Name:"Any advice?",Actions:[{Type:"OPEN_NAMED_DIALOG",Cmd:"advice"}]}
+        ]
+      },
+      {
+        Label:"out",
         Name:"Warden Kael",
-        Priority:15,
-        Conditions:[{Type:"ADVANCEMENT",Name:"lead_leylines:act1_anchor_failed"}],
-        Texts:[{Text:"Hardmode is awake. The Calamities, Sanghor, Zoranth Zenith, and Nyxaris are on the hunt—and Qliphoth's anomalies just broke containment. Survive the Gauntlet of Rupture to claim Dominion."}]
-      },{
-        Label:"act3",
+        Priority:-1,
+        Texts:[{Text:"Weather. Ruins. Animals, mostly wrong ones. And now and then a stretch where there's nothing at all, no birds, and the back of your neck knows before you do. When that happens, go home. Don't be curious."}],
+        Buttons:[
+          {Label:"b0",Name:"What's in the quiet places?",Actions:[{Type:"OPEN_NAMED_DIALOG",Cmd:"quiet"}]},
+          {Label:"b1",Name:"Go back",Actions:[{Type:"OPEN_NAMED_DIALOG",Cmd:"start"}]}
+        ]
+      },
+      {
+        Label:"quiet",
+        Name:"Warden Kael",
+        Priority:-1,
+        Texts:[{Text:"Something big, sitting very still. I followed one for nine days. It never ate. It never slept. It walked up to a place and it stood there. A beast has a territory. This had a post."}],
+        Buttons:[
+          {Label:"b0",Name:"Like a guard?",Actions:[{Type:"OPEN_NAMED_DIALOG",Cmd:"guard"}]},
+          {Label:"b1",Name:"Go back",Actions:[{Type:"OPEN_NAMED_DIALOG",Cmd:"out"}]}
+        ]
+      },
+      {
+        Label:"guard",
+        Name:"Warden Kael",
+        Priority:-1,
+        Texts:[{Text:"I said what I saw. Lyra can have the rest."}],
+        Buttons:[
+          {Label:"b0",Name:"Go back",Actions:[{Type:"OPEN_NAMED_DIALOG",Cmd:"start"}]}
+        ]
+      },
+      {
+        Label:"sleep",
+        Name:"Warden Kael",
+        Priority:-1,
+        Texts:[{Text:"Walls hum. You'll have stopped hearing it by tomorrow. Everyone does. I'd rather not stop hearing it."}],
+        Buttons:[
+          {Label:"b0",Name:"What does it sound like?",Actions:[{Type:"OPEN_NAMED_DIALOG",Cmd:"hum"}]},
+          {Label:"b1",Name:"Go back",Actions:[{Type:"OPEN_NAMED_DIALOG",Cmd:"start"}]}
+        ]
+      },
+      {
+        Label:"hum",
+        Name:"Warden Kael",
+        Priority:-1,
+        Texts:[{Text:"My mother, in the next room, doing something with her hands. Ask somebody else and they'll tell you different. I've asked them all."}],
+        Buttons:[
+          {Label:"b0",Name:"Go back",Actions:[{Type:"OPEN_NAMED_DIALOG",Cmd:"start"}]}
+        ]
+      },
+      {
+        Label:"advice",
+        Name:"Warden Kael",
+        Priority:-1,
+        Texts:[{Text:"Carry food. Carry a light. Sleep before you need to. If something bigger than you hasn't noticed you, that's the best thing that'll happen all day, so leave it that way."}],
+        Buttons:[
+          {Label:"b0",Name:"And if it notices me?",Actions:[{Type:"OPEN_NAMED_DIALOG",Cmd:"noticed"}]},
+          {Label:"b1",Name:"Go back",Actions:[{Type:"OPEN_NAMED_DIALOG",Cmd:"start"}]},
+          {Label:"b2",Name:"Leave",Actions:[{Type:"CLOSE_DIALOG"}]}
+        ]
+      },
+      {
+        Label:"noticed",
+        Name:"Warden Kael",
+        Priority:-1,
+        Texts:[{Text:"Then have a good reason to be there. I mean it. I've seen them let a man walk by. I've never worked out what he did right."}],
+        Buttons:[
+          {Label:"b0",Name:"Go back",Actions:[{Type:"OPEN_NAMED_DIALOG",Cmd:"start"}]}
+        ]
+      },
+      {
+        Label:"c1",
+        Name:"Warden Kael",
+        Priority:10,
+        Conditions:[{Type:"ADVANCEMENT",Name:"lead_leylines:collision_1_nether"}],
+        Texts:[{Text:"You put one down. I heard it from here. Everything heard it. Did it look angry?"}],
+        Buttons:[
+          {Label:"b0",Name:"No.",Actions:[{Type:"OPEN_NAMED_DIALOG",Cmd:"c1b"}]},
+          {Label:"b1",Name:"Yes.",Actions:[{Type:"OPEN_NAMED_DIALOG",Cmd:"c1c"}]},
+          {Label:"b2",Name:"Let's talk about something else.",Actions:[{Type:"OPEN_NAMED_DIALOG",Cmd:"start"}]}
+        ]
+      },
+      {
+        Label:"c1b",
+        Name:"Warden Kael",
+        Priority:-1,
+        Texts:[{Text:"No. Mine didn't either. It looked relieved, and I've never told anyone that."}],
+        Buttons:[
+          {Label:"b0",Name:"Leave",Actions:[{Type:"CLOSE_DIALOG"}]}
+        ]
+      },
+      {
+        Label:"c1c",
+        Name:"Warden Kael",
+        Priority:-1,
+        Texts:[{Text:"Hm. Look again next time. Right at the end, when it thinks you've stopped watching."}],
+        Buttons:[
+          {Label:"b0",Name:"Leave",Actions:[{Type:"CLOSE_DIALOG"}]}
+        ]
+      },
+      {
+        Label:"c2",
         Name:"Warden Kael",
         Priority:20,
+        Conditions:[{Type:"ADVANCEMENT",Name:"lead_leylines:collision_2_orbital"}],
+        Texts:[{Text:"The birds have changed their route. They go round something now, straight up, where there's nothing to go round. I don't track things that aren't on the ground. I'm too old to start."}],
+        Buttons:[
+          {Label:"b0",Name:"Leave",Actions:[{Type:"CLOSE_DIALOG"}]},
+          {Label:"b1",Name:"Let's talk about something else.",Actions:[{Type:"OPEN_NAMED_DIALOG",Cmd:"start"}]}
+        ]
+      },
+      {
+        Label:"a1",
+        Name:"Warden Kael",
+        Priority:30,
+        Conditions:[{Type:"ADVANCEMENT",Name:"lead_leylines:act1_anchor_failed"}],
+        Texts:[{Text:"Those posts are empty now. All of them. I walked it last night. You know what a guard leaving his post means? It means he's dead, or he's been relieved."}],
+        Buttons:[
+          {Label:"b0",Name:"Which is it?",Actions:[{Type:"OPEN_NAMED_DIALOG",Cmd:"a1b"}]},
+          {Label:"b1",Name:"Let's talk about something else.",Actions:[{Type:"OPEN_NAMED_DIALOG",Cmd:"start"}]}
+        ]
+      },
+      {
+        Label:"a1b",
+        Name:"Warden Kael",
+        Priority:-1,
+        Texts:[{Text:"Walk it with me some time. You'll see where they were standing. You'll see which way they faced. It wasn't outward."}],
+        Buttons:[
+          {Label:"b0",Name:"Leave",Actions:[{Type:"CLOSE_DIALOG"}]}
+        ]
+      },
+      {
+        Label:"a2",
+        Name:"Warden Kael",
+        Priority:40,
         Conditions:[{Type:"ADVANCEMENT",Name:"lead_leylines:act2_sovereigns_crown"}],
-        Texts:[{Text:"One final fight remains in the void: Zero-Point Purge. Rally your squad, craft the Reality Recompiler Core, and bring down the Ergosphere Leviathan and Nyxaris together."}]
-      }]
-    }
+        Texts:[{Text:"They step aside for you. I watched it from the ridge. Something the size of a barn moved off the path so you could pass. You didn't even look up."}],
+        Buttons:[
+          {Label:"b0",Name:"I didn't notice.",Actions:[{Type:"OPEN_NAMED_DIALOG",Cmd:"a2b"}]},
+          {Label:"b1",Name:"Let's talk about something else.",Actions:[{Type:"OPEN_NAMED_DIALOG",Cmd:"start"}]}
+        ]
+      },
+      {
+        Label:"a2b",
+        Name:"Warden Kael",
+        Priority:-1,
+        Texts:[{Text:"No. You walk quiet these days."}],
+        Buttons:[
+          {Label:"b0",Name:"Leave",Actions:[{Type:"CLOSE_DIALOG"}]}
+        ]
+      }
+    ]}
   }
 }

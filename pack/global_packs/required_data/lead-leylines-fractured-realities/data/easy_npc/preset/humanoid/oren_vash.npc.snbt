@@ -1,0 +1,132 @@
+{
+  PresetMetadata:{author:"Lead and Leylines",category:"Bastion Zero",created:1L,modified:1L,description:"",entityTypeId:"easy_npc:humanoid",name:"Oren Vash",variantType:"STEVE",version:"2.0.0"},
+  data:{
+    id:"easy_npc:humanoid",
+    EasyNPCVersion:3,
+    CustomName:'{"text":"Oren Vash","color":"white"}',
+    CustomNameVisible:1b,
+    Invulnerable:1b,
+    PersistenceRequired:1b,
+    Rotation:[0.0f,0.0f],
+    VariantType:"STEVE",
+    SkinData:{Type:"RESOURCE_LOCATION",Texture:"kubejs:textures/entity/oren_vash.png"},
+    HandItems:[{id:"minecraft:paper",count:1},{}],
+    HandDropChances:[0.0f,0.0f],
+    Attributes:[{Name:"minecraft:generic.knockback_resistance",Base:1.0d}],
+    ObjectiveData:{ObjectiveDataSet:[{Type:"LOOK_AT_PLAYER"},{Type:"LOOK_AT_RESET"}]},
+    ActionData:{ActionEventSet:{ON_INTERACTION:[{Type:"OPEN_DEFAULT_DIALOG"}]}},
+    DialogData:{Type:"STANDARD",DialogDataSet:[
+      {
+        Label:"start",
+        Name:"Oren Vash",
+        Priority:0,
+        Texts:[{Text:"Look at me. Now at the lamp. Good. You're all here, which I don't say to everyone. If your hands shake tonight, that's normal. If your shadow does, come and find me."}],
+        Buttons:[
+          {Label:"b0",Name:"Does that happen?",Actions:[{Type:"OPEN_NAMED_DIALOG",Cmd:"shadow"}]},
+          {Label:"b1",Name:"Who are your patients?",Actions:[{Type:"OPEN_NAMED_DIALOG",Cmd:"patients"}]},
+          {Label:"b2",Name:"How do I stay alive?",Actions:[{Type:"OPEN_NAMED_DIALOG",Cmd:"alive"}]}
+        ]
+      },
+      {
+        Label:"shadow",
+        Name:"Oren Vash",
+        Priority:-1,
+        Texts:[{Text:"Twice. They both recovered. One of them says that it's the shadow who recovered, and that she's only being polite about it. She laughs when she says it. I wrote it down anyway."}],
+        Buttons:[
+          {Label:"b0",Name:"Go back",Actions:[{Type:"OPEN_NAMED_DIALOG",Cmd:"start"}]}
+        ]
+      },
+      {
+        Label:"patients",
+        Name:"Oren Vash",
+        Priority:-1,
+        Texts:[{Text:"People who came through badly. There's a pair of twins. They let go of each other for a moment, on the way. Only a moment. For one of them it was twenty-five years."}],
+        Buttons:[
+          {Label:"b0",Name:"Is she all right?",Actions:[{Type:"OPEN_NAMED_DIALOG",Cmd:"twin"}]},
+          {Label:"b1",Name:"Go back",Actions:[{Type:"OPEN_NAMED_DIALOG",Cmd:"start"}]}
+        ]
+      },
+      {
+        Label:"twin",
+        Name:"Oren Vash",
+        Priority:-1,
+        Texts:[{Text:"She remembers walking, and somebody walking beside her who never said a word. She isn't afraid of it. She'd like to know where they went."}],
+        Buttons:[
+          {Label:"b0",Name:"Who walked with her?",Actions:[{Type:"OPEN_NAMED_DIALOG",Cmd:"walked"}]},
+          {Label:"b1",Name:"Go back",Actions:[{Type:"OPEN_NAMED_DIALOG",Cmd:"patients"}]}
+        ]
+      },
+      {
+        Label:"walked",
+        Name:"Oren Vash",
+        Priority:-1,
+        Texts:[{Text:"I'm a doctor. I ask where it hurts. I've learned not to ask the next question unless I can sit with the answer."}],
+        Buttons:[
+          {Label:"b0",Name:"Go back",Actions:[{Type:"OPEN_NAMED_DIALOG",Cmd:"start"}]}
+        ]
+      },
+      {
+        Label:"alive",
+        Name:"Oren Vash",
+        Priority:-1,
+        Texts:[{Text:"Eat before you're hungry. Rest before you're tired. Bandage it even if it's small. Where I come from the desert kills proud people first, and I've no reason to think that this is different."}],
+        Buttons:[
+          {Label:"b0",Name:"What's your home like?",Actions:[{Type:"OPEN_NAMED_DIALOG",Cmd:"desert"}]},
+          {Label:"b1",Name:"Go back",Actions:[{Type:"OPEN_NAMED_DIALOG",Cmd:"start"}]},
+          {Label:"b2",Name:"Leave",Actions:[{Type:"CLOSE_DIALOG"}]}
+        ]
+      },
+      {
+        Label:"desert",
+        Name:"Oren Vash",
+        Priority:-1,
+        Texts:[{Text:"Quiet. Enormous. At night you can hear the sand settle, and it sounds as if somebody is about to speak. I used to think that was only a way of saying it."}],
+        Buttons:[
+          {Label:"b0",Name:"Go back",Actions:[{Type:"OPEN_NAMED_DIALOG",Cmd:"start"}]}
+        ]
+      },
+      {
+        Label:"c1",
+        Name:"Oren Vash",
+        Priority:10,
+        Conditions:[{Type:"ADVANCEMENT",Name:"lead_leylines:collision_1_nether"}],
+        Texts:[{Text:"Every patient I have woke in the same moment and asked for water. Then they went back to sleep. None of them remembers. It was the same moment you were out there. I'm not accusing you. I'm asking if you're thirsty."}],
+        Buttons:[
+          {Label:"b0",Name:"Leave",Actions:[{Type:"CLOSE_DIALOG"}]},
+          {Label:"b1",Name:"Let's talk about something else.",Actions:[{Type:"OPEN_NAMED_DIALOG",Cmd:"start"}]}
+        ]
+      },
+      {
+        Label:"a1",
+        Name:"Oren Vash",
+        Priority:30,
+        Conditions:[{Type:"ADVANCEMENT",Name:"lead_leylines:act1_anchor_failed"}],
+        Texts:[{Text:"Sit down. I'm not asking. You've been standing since it happened. Everyone will want to tell you it wasn't your fault, and you won't believe them, so I'll only tell you that you're bleeding."}],
+        Buttons:[
+          {Label:"b0",Name:"I hadn't noticed.",Actions:[{Type:"OPEN_NAMED_DIALOG",Cmd:"a1b"}]},
+          {Label:"b1",Name:"Let's talk about something else.",Actions:[{Type:"OPEN_NAMED_DIALOG",Cmd:"start"}]}
+        ]
+      },
+      {
+        Label:"a1b",
+        Name:"Oren Vash",
+        Priority:-1,
+        Texts:[{Text:"No. People don't. There. Now it's a small thing, and it's closed. Start there."}],
+        Buttons:[
+          {Label:"b0",Name:"Leave",Actions:[{Type:"CLOSE_DIALOG"}]}
+        ]
+      },
+      {
+        Label:"a2",
+        Name:"Oren Vash",
+        Priority:40,
+        Conditions:[{Type:"ADVANCEMENT",Name:"lead_leylines:act2_sovereigns_crown"}],
+        Texts:[{Text:"My beds are empty. All of them, and for the good reason. I've folded the sheets three times. I don't know what a doctor does next. Would you mind if I just sat outside with you?"}],
+        Buttons:[
+          {Label:"b0",Name:"Leave",Actions:[{Type:"CLOSE_DIALOG"}]},
+          {Label:"b1",Name:"Let's talk about something else.",Actions:[{Type:"OPEN_NAMED_DIALOG",Cmd:"start"}]}
+        ]
+      }
+    ]}
+  }
+}
