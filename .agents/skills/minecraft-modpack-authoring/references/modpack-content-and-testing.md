@@ -111,7 +111,7 @@ Rules:
 - Preserve IDs after release. Renames can break advancements, recipes, functions, quest references, and existing worlds.
 - Pack load order controls overriding. Tag files normally merge unless replacement semantics are requested.
 - `/reload` reloads many data-driven systems, but dynamic-registry/worldgen changes generally require a world/server restart and can change world compatibility.
-- Match `pack_format` to the exact Minecraft version. Pack format numbers change frequently.
+- On older targets match `pack_format` and any supported ranges to that version. For [1.21.9 metadata](https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-9) specify `min_format` and `max_format` for the pack and each overlay. If supporting data formats below 82 or resource formats below 65, keep `pack_format` and `supported_formats`; otherwise omit `supported_formats` and treat `pack_format` as optional. If any overlay covers a legacy format, retain `formats` on all overlays; otherwise remove it. Test each declared range boundary.
 - Treat malformed data as a release blocker; a single invalid file can make world loading fail or enter safe mode.
 - A loose datapack under one world's `datapacks/` is world state. Do not assume a loader automatically installs an arbitrary loose datapack into every new world; use a documented global-pack mechanism, KubeJS's built-in data layer, or a small content mod when the pack requires global application.
 
@@ -121,7 +121,7 @@ When KubeJS generates equivalent datapack content, decide one owner. Do not defi
 
 Use resource packs for pack-owned language, models, textures, sounds, fonts, splash/UI material, and other client resources. Keep them in a separate directory or external `.pw.toml` when that makes licensing and optionality clearer.
 
-- Match resource-pack format to the exact Minecraft version.
+- Apply the metadata and overlay rules above using resource-pack versions, not datapack numbers.
 - Keep namespaces and case exact; Linux dedicated/client environments expose case mistakes hidden on case-insensitive filesystems.
 - Verify missing textures/models and language keys in logs and in-game.
 - Optimize large textures/audio and confirm redistribution rights.
@@ -198,6 +198,106 @@ Capture:
 - test world provenance and backup location.
 
 Use explicit timeouts in CI. A server process that stays alive without reaching its ready marker is not a passed smoke test.
+
+### Stateful Gameplay Regression Protocol
+
+Use this pack-testing convention when changed gameplay moves items, equips
+upgrades, consumes resources, or stores state across restart. It is a test-design
+protocol, not a promise that a particular mod version passes.
+
+Keep three independently reported phases:
+
+| Phase | Setup allowed | Evidence required |
+|---|---|---|
+| Native action | Provision a clean disposable fixture once | Call the player-facing API/action; verify return value, resulting identity, counts and exposed behavior |
+| Same-version restart | Save and gracefully stop; reuse the same hosts and world | Observe existing state after restart without re-equipping, replacing hosts or rerunning provisioning |
+| Version migration | Create state with pinned old artifacts, save and stop; change only the planned release inputs | Observe the same hosts under new artifacts; retain old/new hashes and before/after state |
+
+1. **Prove a small witness before the full matrix.** Check one representative
+   host and a built-in control through all relevant phases. Allocate stable host
+   identities during initial provisioning, not by rewriting an already-active
+   object's identity. Do not assume a live object reloads edited serialized data.
+2. **Isolate shared state.** Use a dedicated disposable test player and inventory;
+   record the selected slot, item identity, count and relevant metadata. Keep
+   unrelated eligible items out of the native-action fixture. Serialize cases
+   that share an inventory, player or host so one case cannot consume another's
+   items. Never clear a real player's inventory or reset a live world for a test.
+3. **Exercise boundary cases separately.** Test one item and a stack greater than
+   one where the item supports stacking; also test a built-in equivalent when
+   available. Assert the returned/remaining counts and equipped item identity,
+   not just a truthy result or a nonempty peripheral list. A built-in control
+   narrows attribution; it does not prove a specific upstream source defect or
+   imply the same result on another loader or Minecraft line.
+4. **Separate setup from observation.** Before stopping, switch test startup
+   automation to an observation-only mode and verify that mode is saved. On
+   restart, do not let setup scripts silently recreate hosts or replay equip
+   operations. A newly provisioned object proves new-world behavior, not retained
+   state. Compare semantic persistent fields; session IDs and other expected
+   ephemeral fields need not remain byte-identical.
+5. **Wait for real lifecycle boundaries.** Observe native-action completion,
+   the applicable tick/save barrier and graceful shutdown before snapshotting or
+   swapping artifacts. Match barriers to the actual harness/mod release; a
+   fixed sleep or a tool wait timeout is not proof of completed persistence.
+6. **Preserve and classify failed trials.** Keep exploratory, dirty-inventory,
+   race-affected and final trials separately. If fixture state invalidates a
+   result, fix the fixture and rerun the focused witness before the expensive
+   matrix. Do not overwrite a failure with a clean run and call it a proven
+   product fix. Unexpected inventory/host changes invalidate the relevant
+   persistence claim even if startup and all fresh fixtures pass.
+
+For example, CC:Tweaked's documented
+[`pocket.equipBack`](https://tweaked.cc/module/pocket.html#v:equipBack) searches
+the player's inventory starting at the selected slot. Thus a test must control
+the inventory rather than assume the item just unequipped is selected again.
+Verify that contract against the tested release; this guidance does not assert
+that any specific release has or fixes a stack-count defect.
+
+Report server/client smoke, native action, same-version restart and migration
+verdicts separately, including expected/observed fixture counts and unrun cases.
+For a mutation-sensitive check, demonstrate that the assertion can detect a
+deliberately wrong result in an isolated fixture; never weaken the assertion to
+make the matrix green. Retain full logs outside the pack and emit bounded
+summaries that preserve the underlying command exit status.
+
+### Validate Fixture Construction Before Attributing A Product Failure
+
+Apply these checks to both the reusable fixture generator and one-off probes;
+validating one does not certify the other. Treat them as testing conventions,
+not universal serialization rules for a particular mod or Minecraft release.
+
+- **Start from a reachable item.** Obtain a specimen through the intended recipe,
+  creative entry or native equip path on the exact pinned runtime. Preserve its
+  required components, linking state and provenance. A creative-only display
+  specimen does not prove survival-gameplay reachability; test that path separately.
+- **Prove the serialized round trip.** Compare generated fixtures with that
+  specimen, serialize them, then feed the emitted form through the relevant
+  decoder. Check retained identity and required semantic state. An abbreviated
+  command form being accepted does not prove that its expanded stored or network
+  form is valid. Do not copy a shorthand or legacy component shape across releases
+  without checking the actual codec and constructor validation paths.
+- **Keep decoder boundaries explicit.** A direct server decode is a useful small
+  witness, not a substitute for actual entity reload, client synchronization or
+  a same-world restart. If restart is unavailable, label it unverified; neither
+  a fixed wait nor attempted chunk unload proves that objects were reconstructed.
+- **Check both sides and fixture survival.** Inspect server entity-load and item
+  validation errors as well as the client log, and reconcile expected fixture
+  identities/counts after each boundary. For an ordinary positive smoke test,
+  an unexpected missing fixture or decode error invalidates the pass even if
+  startup and client join succeed. Keep intentional malformed-input trials
+  separate with their own expected error assertions.
+- **Filter before allocating.** Compute eligible cases from measured runtime
+  properties first (for example, stackability), then reserve control cases,
+  assign slots and assert capacity on that same filtered sequence. Keep a
+  reasoned exclusion inventory; do not silently drop an intended case to fit.
+  Test mixed eligible/ineligible input, no eligible cases, exact capacity and
+  overflow. A capacity assertion in setup is a harness failure, not an observed
+  failure of the gameplay action that never ran.
+
+When a generated fixture fails but the canonical control survives the same
+boundary, preserve both observations and repair the fixture before repeating the
+focused gameplay witness. This narrows attribution; it does not certify all
+canonical paths, versions or migrations. Keep historical failed reports immutable
+and make the corrected trial a new, explicitly linked result.
 
 ## Git And Review
 
