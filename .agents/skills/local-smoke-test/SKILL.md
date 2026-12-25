@@ -1,22 +1,33 @@
 ---
 name: local-smoke-test
-description: Use when a mod, config, or pack change needs a local dedicated-server boot check, after add-mod or a config edit, and before using the remote test-server skill.
+description: Boot the pack on a local dedicated server to check a mod, config, datapack, or KubeJS change. Use after add-mod or any pack edit, and before test-server.
 ---
 
 # Local smoke test
 
-Run `python scripts/smoke_test.py` from the repo root after a mod or config change. The default 8 GiB allocation runs a full benchmark: boot, `/neoforge generate` with chunkRadius 8, `/tick query` samples, then a report under `docs/smoke-runs/` (see `index.md`). Timeout is 900 seconds. The server zip this script builds reuses cached jars (packwiz cache, then `.cache/mod-files`) and downloads only missing files. Do not clear those caches or download the jars by hand.
+From the repo root:
 
-`--skip-bench` is the original boot-only check (300s, no generate, no report). Use it for a quick "did world load break?" pass.
+| Need | Command |
+|---|---|
+| Does it still boot? | `python3 scripts/smoke_test.py --skip-bench` (300 s limit, no report) |
+| Normal check after a mod or config change | `python3 scripts/smoke_test.py --note "<what changed>"` (900 s limit) |
+| Keep the world and logs after a pass | add `--keep` |
+| Find the cause of a slowdown | add `--profile` (Spark, throwaway server only, never a pack mod) |
 
-`--radius` is an occasional heavier stress pass, not routine. `--profile` copies a gitignored Spark jar into the throwaway server only — use it after a report already looks worse than a recent `docs/smoke-runs/` baseline, not as a normal step. Spark is never a pack mod.
+Run it in the background; it can outlast a foreground command. Do not clear the packwiz cache or `.cache/mod-files`.
 
-This script never uses panel credentials. Non-zero exit means crash or timeout; a benchmark still writes a (possibly partial) report.
+## Read the result
 
-## Join-sync measurement (Mineflayer bot)
+1. **Exit code.** Non-zero is a crash, timeout, or failed stop. Logs stay in `dist/_smoke-test/` until the next run. Take the first `Caused by` to `minecraft-modding`.
+2. **Log.** Exit 0 only means it booted and stopped. With `--keep`, check `dist/_smoke-test/logs/latest.log` and `logs/kubejs/` for new errors from what you changed: recipe and loot parse errors, KubeJS errors, mixin warnings.
+3. **Numbers.** Compare the new report with recent rows in [docs/smoke-runs/index.md](../../../docs/smoke-runs/index.md). CPS and boot time vary a lot between identical runs, so rerun on an idle machine before calling a regression.
 
-`smoke_test.py` never logs a player in, so for join sync use `scripts/join-test/` (Node, `npm install` once; pack-external, never a pack mod). Start the server manually from `dist/_smoke-test` (`bash run.sh`, needs Java 21 on PATH), wait for `Done`, then `node scripts/join-test/join-test.mjs 127.0.0.1 <server-port>` — it prints one JSON line with `loginMs`/`spawnMs`, exit 0 on spawn, 1 with kick reason otherwise. HeadlessMc (real client under Xvfb) is the documented heavier alternative for client-side join costs; it needs Linux and is not set up here. 2026-10-10 spike: vanilla-protocol bots are rejected at NeoForge negotiation (`vanilla.client.not_supported`), so the bot is connection-check only — it cannot time joins.
+The benchmark adds a report and an index row under `docs/smoke-runs/`. Commit them with the change they measured, not for throwaway runs.
 
-## Presence/load spike (Stressmark, throwaway)
+## What it cannot show
 
-2026-10-10: Stressmark 1.1.0 (NeoForge, server-only) dropped directly into `dist/_smoke-test/mods/` — never via packwiz, removed afterwards — driven over RCON (`scripts/join-test/rcon.py`). Idle: 20 TPS / 0.4ms / Exceptional. 10 spectator bots flying chunk-load patterns (4410 tracked chunks): TPS 7.3, MSPT 136, grade Poor, capacity 1. Expected, not a defect — no 10 real players generate terrain in 10 directions at once. Method proven; repeat with Spark `--profile` for tick-level attribution. This measures presence/load, never login sync.
+- Client problems: rendering, screens, JEI, keybinds, client Mixins (including those in `leylines_patches`). Sync with `python3 scripts/update_prism.py` and boot the game. `scripts/client_boot_bench.py` times client startup.
+- Joining: no player ever logs in, and protocol bots are rejected ([join-test README](../../../scripts/join-test/README.md)). Only a real client can check first-join behavior and quests.
+- Existing worlds: every run starts a new world.
+
+Report which of these the change still needs.

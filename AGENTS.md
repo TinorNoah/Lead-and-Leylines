@@ -24,7 +24,7 @@ From `pack/`:
 
 From the repo root:
 
-- After every mod add or remove: hand-edit `docs/installed/catalog.toml` (see `docs/installed/MAINTENANCE.md`), then `python3 scripts/installed_catalog.py` and `--check`.
+- After every mod add or remove: hand-edit `docs/installed/catalog.toml` (see `docs/installed/MAINTENANCE.md`), then `python3 scripts/installed_catalog.py` and `--check`. `docs/mods/manifest.md` is generated: `python3 scripts/mod_inventory.py --write` and `--check`, never by hand.
 - After a mod or config change: `python scripts/smoke_test.py` (`--skip-bench` boot-only, `--keep` keeps logs) before `test-server`. After a big content add, also boot a client.
 - Local Prism sync: `python scripts/update_prism.py` (setup in CONTRIBUTING.md). Fully quit the game first after removing a `both` worldgen or fluid mod.
 
@@ -41,14 +41,14 @@ Never commit `.jar` files, launcher instances, `.env`, tokens, or panel hostname
 
 ## Skills
 
-Under `.agents/skills/` (not `.cursor/skills/`). Pack-authored skills stay short checklists that link to `docs/`. Third-party skills (installed with `npx skills add <repo> -s <skill> -a cursor --copy -y`, pinned in `skills-lock.json`) stay as upstream wrote them; this file and `docs/mods/rules.md` win on conflicts.
+Under `.agents/skills/` (not `.cursor/skills/`). Pack-authored skills stay short checklists that link to `docs/`. Third-party skills (installed with `npx skills add <repo> -s <skill> -a cursor --copy -y`, pinned in `skills-lock.json`) stay as upstream wrote them; this file and `docs/mods/rules.md` win on conflicts. Their examples cover other versions: match `pack/pack.toml` and the existing files in `pack/kubejs/` and `pack/global_packs/` (`c:` item tags, not `forge:`; data components, not NBT). Their validators see only the pack's files: before fixing a "missing" reference, check the jar of the mod being overridden.
 
 - `minecraft-modding` → `add-mod` — research and approval, then install
 - `update-changelog` — player-facing `[Unreleased]` bullet
 - `local-smoke-test` → `test-server` — local boot, then the dedicated server
 - `publish-release` — explicit `/publish-release` only
 - `modpack-audit`, `stitch-screen` — reference-pack audits; site screens
-- Third-party: `kubejs-modding`, `minecraft-datapack`, `minecraft-resource-pack`, `minecraft-modpack-authoring`
+- Third-party: `kubejs-modding`, `minecraft-datapack`, `minecraft-resource-pack`, `minecraft-world-generation`, `minecraft-modpack-authoring`
 
 ## Working preferences
 
