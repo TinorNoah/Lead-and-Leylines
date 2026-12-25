@@ -1,15 +1,5 @@
 {
-  PresetMetadata:{
-    author:"Lead and Leylines",
-    category:"Bastion Zero",
-    created:1L,
-    modified:1L,
-    description:"",
-    entityTypeId:"easy_npc:humanoid",
-    name:"Commander Vance",
-    variantType:"STEVE",
-    version:"1.0.0"
-  },
+  PresetMetadata:{author:"Lead and Leylines",category:"Bastion Zero",created:1L,modified:1L,description:"",entityTypeId:"easy_npc:humanoid",name:"Commander Vance",variantType:"STEVE",version:"2.0.0"},
   data:{
     id:"easy_npc:humanoid",
     EasyNPCVersion:3,
@@ -17,7 +7,7 @@
     CustomNameVisible:1b,
     Invulnerable:1b,
     PersistenceRequired:1b,
-    Rotation:[-90.0f,0.0f],
+    Rotation:[0.0f,0.0f],
     VariantType:"STEVE",
     SkinData:{Type:"RESOURCE_LOCATION",Texture:"kubejs:textures/entity/commander_vance.png"},
     HandItems:[{id:"minecraft:spyglass",count:1},{}],
@@ -25,26 +15,188 @@
     Attributes:[{Name:"minecraft:generic.knockback_resistance",Base:1.0d}],
     ObjectiveData:{ObjectiveDataSet:[{Type:"LOOK_AT_PLAYER"},{Type:"LOOK_AT_RESET"}]},
     ActionData:{ActionEventSet:{ON_INTERACTION:[{Type:"OPEN_DEFAULT_DIALOG"}]}},
-    DialogData:{
-      Type:"STANDARD",
-      DialogDataSet:[{
-        Label:"act1",
+    DialogData:{Type:"STANDARD",DialogDataSet:[
+      {
+        Label:"start",
         Name:"Commander Vance",
         Priority:0,
-        Texts:[{Text:"Stay sharp, survivor. Our city block tore out of Terra-Prime and slammed straight into this medieval wasteland. The TaCZ armory is locked down until you craft an Iron Remote and break The Iron Colossus. Once iron flows again, get Create and Modern Industrialization humming—we'll need Electronic Circuits and Point Blank hardware before we ever fix that Anchor."}]
-      },{
-        Label:"act2",
+        Texts:[{Text:"Easy. Sit down if you need to, most people do. Don't try to work out how you got here, it only gives you a headache. You're inside a wall, nobody's going to hurt you, and there's soup. That's the whole speech."}],
+        Buttons:[
+          {Label:"b0",Name:"Where am I?",Actions:[{Type:"OPEN_NAMED_DIALOG",Cmd:"where"}]},
+          {Label:"b1",Name:"What happened to the world?",Actions:[{Type:"OPEN_NAMED_DIALOG",Cmd:"what"}]},
+          {Label:"b2",Name:"What do you need from me?",Actions:[{Type:"OPEN_NAMED_DIALOG",Cmd:"job"}]}
+        ]
+      },
+      {
+        Label:"where",
         Name:"Commander Vance",
-        Priority:15,
-        Conditions:[{Type:"ADVANCEMENT",Name:"lead_leylines:act1_anchor_failed"}],
-        Texts:[{Text:"The Anchor didn't heal—it blew wide open. Hardmode breaches are hitting every perimeter. Forget patching this rock; build the Twelve Fracture Seals so we can hold the sky together long enough for an orbital launch."}]
-      },{
-        Label:"act3",
+        Priority:-1,
+        Texts:[{Text:"Bastion Zero. The walls were here before any of us and nobody will own up to building them. The rest we've bolted on since. We're from seven different places, last count. I don't mean countries."}],
+        Buttons:[
+          {Label:"b0",Name:"Seven different worlds?",Actions:[{Type:"OPEN_NAMED_DIALOG",Cmd:"worlds"}]},
+          {Label:"b1",Name:"What's that thing in the middle?",Actions:[{Type:"OPEN_NAMED_DIALOG",Cmd:"anchor"}]},
+          {Label:"b2",Name:"Go back",Actions:[{Type:"OPEN_NAMED_DIALOG",Cmd:"start"}]}
+        ]
+      },
+      {
+        Label:"worlds",
+        Name:"Commander Vance",
+        Priority:-1,
+        Texts:[{Text:"I was a policeman. Forty floors up, bad coffee, rain. I looked down to sign a form, and when I looked up there was a forest pressed against the glass. My building's about a mile off. Half of it. I don't go there."}],
+        Buttons:[
+          {Label:"b0",Name:"I'm sorry.",Actions:[{Type:"OPEN_NAMED_DIALOG",Cmd:"sorry"}]},
+          {Label:"b1",Name:"Go back",Actions:[{Type:"OPEN_NAMED_DIALOG",Cmd:"where"}]}
+        ]
+      },
+      {
+        Label:"sorry",
+        Name:"Commander Vance",
+        Priority:-1,
+        Texts:[{Text:"Everyone's sorry. It's the one thing we all brought with us. Go and see Maren about that soup."}],
+        Buttons:[
+          {Label:"b0",Name:"Go back",Actions:[{Type:"OPEN_NAMED_DIALOG",Cmd:"start"}]},
+          {Label:"b1",Name:"Leave",Actions:[{Type:"CLOSE_DIALOG"}]}
+        ]
+      },
+      {
+        Label:"anchor",
+        Name:"Commander Vance",
+        Priority:-1,
+        Texts:[{Text:"We call it the Anchor. Don't read into the name, somebody had to write something on the form. Things outside keep moving. Hills. Rivers. Near that thing, they don't. So we sleep near that thing."}],
+        Buttons:[
+          {Label:"b0",Name:"And nobody knows what it is?",Actions:[{Type:"OPEN_NAMED_DIALOG",Cmd:"nobody"}]},
+          {Label:"b1",Name:"Go back",Actions:[{Type:"OPEN_NAMED_DIALOG",Cmd:"where"}]}
+        ]
+      },
+      {
+        Label:"nobody",
+        Name:"Commander Vance",
+        Priority:-1,
+        Texts:[{Text:"Ask eight people and you'll get eight answers, and every one of them will stop talking halfway through. Watch for that. It's the only honest part."}],
+        Buttons:[
+          {Label:"b0",Name:"Go back",Actions:[{Type:"OPEN_NAMED_DIALOG",Cmd:"start"}]}
+        ]
+      },
+      {
+        Label:"what",
+        Name:"Commander Vance",
+        Priority:-1,
+        Texts:[{Text:"Worlds are running into each other. That's not a theory, you can go and stand on the seam. As for why, who, or whether it's finished: we don't know. That's what this place is for. We came here to find out."}],
+        Buttons:[
+          {Label:"b0",Name:"Who's in charge?",Actions:[{Type:"OPEN_NAMED_DIALOG",Cmd:"charge"}]},
+          {Label:"b1",Name:"Go back",Actions:[{Type:"OPEN_NAMED_DIALOG",Cmd:"start"}]}
+        ]
+      },
+      {
+        Label:"charge",
+        Name:"Commander Vance",
+        Priority:-1,
+        Texts:[{Text:"I hold the clipboard. Lyra reads, Solis measures, Ilse walks, and Kael makes sure Ilse walks back. If you've got a better system I'd genuinely like to hear it."}],
+        Buttons:[
+          {Label:"b0",Name:"Go back",Actions:[{Type:"OPEN_NAMED_DIALOG",Cmd:"start"}]}
+        ]
+      },
+      {
+        Label:"job",
+        Name:"Commander Vance",
+        Priority:-1,
+        Texts:[{Text:"Same as everyone. Get on your feet, make yourself useful, and tell us what you see. You came in with a journal, start there. We've all been staring at this for so long we've stopped noticing things. You haven't."}],
+        Buttons:[
+          {Label:"b0",Name:"Is it safe outside?",Actions:[{Type:"OPEN_NAMED_DIALOG",Cmd:"safe"}]},
+          {Label:"b1",Name:"I'll look around.",Actions:[{Type:"CLOSE_DIALOG"}]},
+          {Label:"b2",Name:"Go back",Actions:[{Type:"OPEN_NAMED_DIALOG",Cmd:"start"}]}
+        ]
+      },
+      {
+        Label:"safe",
+        Name:"Commander Vance",
+        Priority:-1,
+        Texts:[{Text:"No. Inside the wall, yes. Nothing with teeth has ever crossed it, and I'd love to take the credit. Build something with a door before dark, and don't stay out to be brave."}],
+        Buttons:[
+          {Label:"b0",Name:"Go back",Actions:[{Type:"OPEN_NAMED_DIALOG",Cmd:"job"}]},
+          {Label:"b1",Name:"Leave",Actions:[{Type:"CLOSE_DIALOG"}]}
+        ]
+      },
+      {
+        Label:"c1",
+        Name:"Commander Vance",
+        Priority:10,
+        Conditions:[{Type:"ADVANCEMENT",Name:"lead_leylines:collision_1_nether"}],
+        Texts:[{Text:"You felt that too, then. Every lamp on the wall dipped at once, like something breathing in. I had Pell check the wiring. The wiring is fine. What did you do out there?"}],
+        Buttons:[
+          {Label:"b0",Name:"I'm not sure.",Actions:[{Type:"OPEN_NAMED_DIALOG",Cmd:"c1b"}]},
+          {Label:"b1",Name:"Let's talk about something else.",Actions:[{Type:"OPEN_NAMED_DIALOG",Cmd:"start"}]}
+        ]
+      },
+      {
+        Label:"c1b",
+        Name:"Commander Vance",
+        Priority:-1,
+        Texts:[{Text:"Good. If you'd been sure, I'd have worried. Write it down while it's fresh, and write down what you were feeling as well. Lyra says that matters. I've stopped arguing with Lyra."}],
+        Buttons:[
+          {Label:"b0",Name:"Leave",Actions:[{Type:"CLOSE_DIALOG"}]}
+        ]
+      },
+      {
+        Label:"c2",
         Name:"Commander Vance",
         Priority:20,
+        Conditions:[{Type:"ADVANCEMENT",Name:"lead_leylines:collision_2_orbital"}],
+        Texts:[{Text:"There's a new light up there. It isn't a star. It keeps better time than my watch. I've told people it's nothing, so if anyone asks, it's nothing."}],
+        Buttons:[
+          {Label:"b0",Name:"What do you really think?",Actions:[{Type:"OPEN_NAMED_DIALOG",Cmd:"c2b"}]},
+          {Label:"b1",Name:"Let's talk about something else.",Actions:[{Type:"OPEN_NAMED_DIALOG",Cmd:"start"}]}
+        ]
+      },
+      {
+        Label:"c2b",
+        Name:"Commander Vance",
+        Priority:-1,
+        Texts:[{Text:"I think that for as long as I've been here, we've been asking what broke. Nobody asked who might come and look."}],
+        Buttons:[
+          {Label:"b0",Name:"Leave",Actions:[{Type:"CLOSE_DIALOG"}]}
+        ]
+      },
+      {
+        Label:"a1",
+        Name:"Commander Vance",
+        Priority:30,
+        Conditions:[{Type:"ADVANCEMENT",Name:"lead_leylines:act1_anchor_failed"}],
+        Texts:[{Text:"We did everything right. I keep going over it. Everyone did their part, and it was the right part, and it still... No. You don't get to carry this one. I signed it off."}],
+        Buttons:[
+          {Label:"b0",Name:"What now?",Actions:[{Type:"OPEN_NAMED_DIALOG",Cmd:"a1b"}]},
+          {Label:"b1",Name:"Let's talk about something else.",Actions:[{Type:"OPEN_NAMED_DIALOG",Cmd:"start"}]}
+        ]
+      },
+      {
+        Label:"a1b",
+        Name:"Commander Vance",
+        Priority:-1,
+        Texts:[{Text:"Now we count heads, twice. Then we stop trying to put things back how they were. I don't think that was ever on offer. I think we just wanted it very badly."}],
+        Buttons:[
+          {Label:"b0",Name:"Leave",Actions:[{Type:"CLOSE_DIALOG"}]}
+        ]
+      },
+      {
+        Label:"a2",
+        Name:"Commander Vance",
+        Priority:40,
         Conditions:[{Type:"ADVANCEMENT",Name:"lead_leylines:act2_sovereigns_crown"}],
-        Texts:[{Text:"That Crown is holding the upper atmosphere steady! Reinhardt's HBM Rocket Assembly is green-lit. Build the Ark Hull & Defense Grid and launch for Orbit!"}]
-      }]
-    }
+        Texts:[{Text:"Forty years I've been the one telling people to stay calm. You walk in, and the sky holds still. I don't know what to call you now. I'm going to keep using your name, if that's all right."}],
+        Buttons:[
+          {Label:"b0",Name:"It's all right.",Actions:[{Type:"OPEN_NAMED_DIALOG",Cmd:"a2b"}]},
+          {Label:"b1",Name:"Let's talk about something else.",Actions:[{Type:"OPEN_NAMED_DIALOG",Cmd:"start"}]}
+        ]
+      },
+      {
+        Label:"a2b",
+        Name:"Commander Vance",
+        Priority:-1,
+        Texts:[{Text:"Then get some sleep, @initiator. Somebody laid you a place. Somebody always has."}],
+        Buttons:[
+          {Label:"b0",Name:"Leave",Actions:[{Type:"CLOSE_DIALOG"}]}
+        ]
+      }
+    ]}
   }
 }

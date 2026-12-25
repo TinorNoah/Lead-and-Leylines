@@ -561,11 +561,11 @@
 	reward_table.2000000000002440.title: "AE2 Parts"
 	chapter.2000000000001000.title: "Ch 1: Fallen Metropolis"
 	chapter.2000000000001000.chapter_subtitle: "Tiers 0-1: Bastion Zero, Iron, Gold \\& Emerald"
-	quest.2000000000001001.title: "Arrival at Bastion Zero"
-	quest.2000000000001001.quest_subtitle: "The Ruined Crossroads"
+	quest.2000000000001001.title: "You Are Here"
+	quest.2000000000001001.quest_subtitle: "Wherever that is"
 	quest.2000000000001001.quest_desc: [
-		"Seven realities slammed together here. You wake beside the ruins of an old city. Scavenge them, but expect company: nothing here keeps monsters out."
-		"Six Reality Keystones are needed to repair the Shattered Rift Anchor. Claim the datapad and use it to read Commander Vance's first log."
+		"The last ordinary thing you remember is a doorway. Then this: a bright hall, a stranger with a clipboard, and through the window a hill that you would swear was further to the left a minute ago."
+		"Talk to the people here. They come from as many worlds as they have accents, and they are all trying to work out the same thing you are. Nothing hostile crosses the wall, so catch your breath. Then take the datapad and go and have a look outside."
 	]
 	task.2000000000001007.title: "Any Brass Ingot"
 	quest.2000000000001005.title: "Brass \\& Kinetic Salvage"
@@ -1245,62 +1245,62 @@
 	quest.2000000000001176.quest_desc: [
 		"Refine Vibranium and Adamantium to craft endgame Marvel suits — mandatory inputs for Keystone VI, Fracture Seal XII, and the Ark Apex Genome."
 	]
-	quest.200000000000117B.title: "[COLLISION #1] Foreign Arcane Resonance"
-	quest.200000000000117B.quest_subtitle: "Unlocked after Eldorath falls"
+	quest.200000000000117B.title: "Every Lamp at Once"
+	quest.200000000000117B.quest_subtitle: "Something noticed"
 	quest.200000000000117B.quest_desc: [
-		"Eldorath's collapse caused a fresh reality collision! Dr. Aris detected foreign Grimoire \\& Cursed Energy wavelengths bleeding into Bastion Zero (ready for future anime power modules)."
+		"Every instrument at Bastion Zero drew the same line at the same moment. One of them was not switched on. Go and see how everybody is."
 	]
-	quest.200000000000117E.title: "[COLLISION #2] Orbital Signal Detected"
-	quest.200000000000117E.quest_subtitle: "Unlocked after Ender Dragon falls"
+	quest.200000000000117E.title: "Not a Star"
+	quest.200000000000117E.quest_subtitle: "It keeps very good time"
 	quest.200000000000117E.quest_desc: [
-		"An extraterrestrial crash-pod signal just streaked across the Astral Shatter! Dr. Aris is calibrating a Bio-DNA Containment Slot (ready for future Omnitrix modules)."
+		"There is a new light overhead. It blinks, and waits, and blinks again. Solis has stopped sleeping. Pell says it sounds familiar."
 	]
-	quest.2000000000001181.title: "[COLLISION #3] Spiritual Surge"
-	quest.2000000000001181.quest_subtitle: "Unlocked after Anchor Collapse"
+	quest.2000000000001181.title: "The Ground Has Somewhere to Be"
+	quest.2000000000001181.quest_subtitle: "Afterwards"
 	quest.2000000000001181.quest_desc: [
-		"The Rift Anchor's failure tore open a high-magicule spirit realm alongside Eternal Starlight (ready for future Hardmode/Tensura power modules)."
+		"It is very quiet at Bastion Zero. Somebody should go round and see who needs sitting with."
 	]
 	chapter.2000000000001184.title: "Lore Codex \\& Relic Museum"
 	chapter.2000000000001184.chapter_subtitle: "Recovered Logs \\& All 12 Keeper Relics"
-	quest.2000000000001185.title: "Datapad #01: Bastion Zero"
-	quest.2000000000001185.quest_subtitle: "Right-click to read"
+	quest.2000000000001185.title: "Water-Stained Datapad"
+	quest.2000000000001185.quest_subtitle: "Fourteenth day"
 	quest.2000000000001185.quest_desc: [
-		"Commander Vance's arrival report from Bastion Zero."
+		"Somebody was trying to keep a diary."
 	]
-	quest.2000000000001188.title: "Datapad #02: The Twelve Seals"
-	quest.2000000000001188.quest_subtitle: "Right-click to read"
+	quest.2000000000001188.title: "Datapad in a Ration Tin"
+	quest.2000000000001188.quest_subtitle: "Twelve places"
 	quest.2000000000001188.quest_desc: [
-		"Warden Kael's briefing on Armageddon's Keepers."
+		"It was wedged under a rock, as if to be found later. Or not found."
 	]
-	quest.200000000000118B.title: "Tablet #03: The Verdant Veil"
-	quest.200000000000118B.quest_subtitle: "Right-click to read"
+	quest.200000000000118B.title: "Tablet with a Pressed Leaf"
+	quest.200000000000118B.quest_subtitle: "The last hour of evening"
 	quest.200000000000118B.quest_desc: [
-		"Archivist Lyra's Twilight Forest \\& Dragon notes."
+		"Whoever carved this was in no hurry at all."
 	]
-	quest.200000000000118E.title: "Tablet #04: Scorched Crucible"
-	quest.200000000000118E.quest_subtitle: "Right-click to read"
+	quest.200000000000118E.title: "Warm Tablet"
+	quest.200000000000118E.quest_subtitle: "He built the door"
 	quest.200000000000118E.quest_desc: [
-		"Ancient infernal forge inscription from the Nether."
+		"It was warm when you picked it up. It has not cooled down."
 	]
-	quest.2000000000001191.title: "Datapad #05: Chromatic Bleed"
-	quest.2000000000001191.quest_subtitle: "Right-click to read"
+	quest.2000000000001191.title: "Datapad with a Cracked Lens"
+	quest.2000000000001191.quest_subtitle: "Recording 5"
 	quest.2000000000001191.quest_desc: [
-		"Dr. Aris Solis's report on Spectrum and The Otherside."
+		"There is a long silence at the end of the recording. It is not an empty one."
 	]
-	quest.2000000000001194.title: "Emergency Log #06: Collapse"
-	quest.2000000000001194.quest_subtitle: "Act II Reveal"
+	quest.2000000000001194.title: "Datapad, Handled Too Often"
+	quest.2000000000001194.quest_subtitle: "Four seconds"
 	quest.2000000000001194.quest_desc: [
-		"Transcript of the Rift Anchor's catastrophic overload."
+		"More than one person has written here. None of them signed it."
 	]
-	quest.2000000000001197.title: "Tablet #07: Crown of Dominion"
-	quest.2000000000001197.quest_subtitle: "Twelve Fracture Seals"
+	quest.2000000000001197.title: "Thumb-Worn Tablet"
+	quest.2000000000001197.quest_subtitle: "Whoever came next"
 	quest.2000000000001197.quest_desc: [
-		"Forging instructions for The Sovereign's Crown."
+		"People have been holding on to this for a very long time."
 	]
-	quest.200000000000119A.title: "Project Chronos #08: The Ark"
-	quest.200000000000119A.quest_subtitle: "Act III Reveal"
+	quest.200000000000119A.title: "Bundle of Workshop Notes"
+	quest.200000000000119A.quest_subtitle: "Start with the doors"
 	quest.200000000000119A.quest_desc: [
-		"Orbital Ark schematics unlocked by The Sovereign's Crown."
+		"Held together with a bent spanner."
 	]
 	quest.200000000000119D.title: "Overworld Keeper Relics"
 	quest.200000000000119D.quest_subtitle: "Iron, Gold, Arion, Eldorath"

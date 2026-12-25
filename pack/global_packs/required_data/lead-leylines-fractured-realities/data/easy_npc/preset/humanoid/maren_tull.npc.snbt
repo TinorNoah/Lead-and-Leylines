@@ -1,0 +1,151 @@
+{
+  PresetMetadata:{author:"Lead and Leylines",category:"Bastion Zero",created:1L,modified:1L,description:"",entityTypeId:"easy_npc:humanoid",name:"Maren Tull",variantType:"STEVE",version:"2.0.0"},
+  data:{
+    id:"easy_npc:humanoid",
+    EasyNPCVersion:3,
+    CustomName:'{"text":"Maren Tull","color":"yellow"}',
+    CustomNameVisible:1b,
+    Invulnerable:1b,
+    PersistenceRequired:1b,
+    Rotation:[0.0f,0.0f],
+    VariantType:"STEVE",
+    SkinData:{Type:"RESOURCE_LOCATION",Texture:"kubejs:textures/entity/maren_tull.png"},
+    HandItems:[{id:"minecraft:wooden_shovel",count:1},{}],
+    HandDropChances:[0.0f,0.0f],
+    Attributes:[{Name:"minecraft:generic.knockback_resistance",Base:1.0d}],
+    ObjectiveData:{ObjectiveDataSet:[{Type:"LOOK_AT_PLAYER"},{Type:"LOOK_AT_RESET"}]},
+    ActionData:{ActionEventSet:{ON_INTERACTION:[{Type:"OPEN_DEFAULT_DIALOG"}]}},
+    DialogData:{Type:"STANDARD",DialogDataSet:[
+      {
+        Label:"start",
+        Name:"Maren Tull",
+        Priority:0,
+        Texts:[{Text:"There you are. Sit. No, not that one, that one's wobbly. When did you last eat? Never mind. Nobody ever knows. They always look so surprised by it."}],
+        Buttons:[
+          {Label:"b0",Name:"Thank you.",Actions:[{Type:"OPEN_NAMED_DIALOG",Cmd:"thanks"}]},
+          {Label:"b1",Name:"Who are all the places for?",Actions:[{Type:"OPEN_NAMED_DIALOG",Cmd:"places"}]},
+          {Label:"b2",Name:"How do you stay so calm?",Actions:[{Type:"OPEN_NAMED_DIALOG",Cmd:"calm"}]}
+        ]
+      },
+      {
+        Label:"thanks",
+        Name:"Maren Tull",
+        Priority:-1,
+        Texts:[{Text:"Don't thank me, chew. There's garden beds on the roof of the front hall and water in the barrel. If you find anything out there that looks like an onion, bring it here and I'll tell you if it's an onion."}],
+        Buttons:[
+          {Label:"b0",Name:"Go back",Actions:[{Type:"OPEN_NAMED_DIALOG",Cmd:"start"}]},
+          {Label:"b1",Name:"Leave",Actions:[{Type:"CLOSE_DIALOG"}]}
+        ]
+      },
+      {
+        Label:"places",
+        Name:"Maren Tull",
+        Priority:-1,
+        Texts:[{Text:"Whoever's next. I lay one extra. I did it by mistake once, and the door opened. So I've not dared stop. It isn't superstition, love. It's manners."}],
+        Buttons:[
+          {Label:"b0",Name:"Was today's place for me?",Actions:[{Type:"OPEN_NAMED_DIALOG",Cmd:"mine"}]},
+          {Label:"b1",Name:"Go back",Actions:[{Type:"OPEN_NAMED_DIALOG",Cmd:"start"}]}
+        ]
+      },
+      {
+        Label:"mine",
+        Name:"Maren Tull",
+        Priority:-1,
+        Texts:[{Text:"Well, you're sat in it."}],
+        Buttons:[
+          {Label:"b0",Name:"Go back",Actions:[{Type:"OPEN_NAMED_DIALOG",Cmd:"start"}]}
+        ]
+      },
+      {
+        Label:"calm",
+        Name:"Maren Tull",
+        Priority:-1,
+        Texts:[{Text:"I kept a kitchen on a harbour for thirty years. Boats went out, and some mornings you'd count them in and be one short. You learn to keep the pot warm and your face straight. This is only a bigger harbour."}],
+        Buttons:[
+          {Label:"b0",Name:"Did you lose someone?",Actions:[{Type:"OPEN_NAMED_DIALOG",Cmd:"lose"}]},
+          {Label:"b1",Name:"Go back",Actions:[{Type:"OPEN_NAMED_DIALOG",Cmd:"start"}]}
+        ]
+      },
+      {
+        Label:"lose",
+        Name:"Maren Tull",
+        Priority:-1,
+        Texts:[{Text:"My Tomas was at the far end of the kitchen, telling me a joke. I turned round to laugh. He's not dead. He's just in the other half of the room. I'd like to hear how it ends."}],
+        Buttons:[
+          {Label:"b0",Name:"I'll look for him.",Actions:[{Type:"OPEN_NAMED_DIALOG",Cmd:"look"}]},
+          {Label:"b1",Name:"Go back",Actions:[{Type:"OPEN_NAMED_DIALOG",Cmd:"start"}]}
+        ]
+      },
+      {
+        Label:"look",
+        Name:"Maren Tull",
+        Priority:-1,
+        Texts:[{Text:"They all say that, and every one of them means it. That's worth more than you'd think. He's tall, and he can't whistle, but he tries."}],
+        Buttons:[
+          {Label:"b0",Name:"Go back",Actions:[{Type:"OPEN_NAMED_DIALOG",Cmd:"start"}]},
+          {Label:"b1",Name:"Leave",Actions:[{Type:"CLOSE_DIALOG"}]}
+        ]
+      },
+      {
+        Label:"c1",
+        Name:"Maren Tull",
+        Priority:10,
+        Conditions:[{Type:"ADVANCEMENT",Name:"lead_leylines:collision_1_nether"}],
+        Texts:[{Text:"All my pans rang. Every one, on the hooks, one after another, like somebody running a finger along them. I said 'who's there' before I could stop myself. Daft."}],
+        Buttons:[
+          {Label:"b0",Name:"Did anyone answer?",Actions:[{Type:"OPEN_NAMED_DIALOG",Cmd:"c1b"}]},
+          {Label:"b1",Name:"Let's talk about something else.",Actions:[{Type:"OPEN_NAMED_DIALOG",Cmd:"start"}]}
+        ]
+      },
+      {
+        Label:"c1b",
+        Name:"Maren Tull",
+        Priority:-1,
+        Texts:[{Text:"The kettle came to the boil. It wasn't on the stove. Eat your bread."}],
+        Buttons:[
+          {Label:"b0",Name:"Leave",Actions:[{Type:"CLOSE_DIALOG"}]}
+        ]
+      },
+      {
+        Label:"a1",
+        Name:"Maren Tull",
+        Priority:30,
+        Conditions:[{Type:"ADVANCEMENT",Name:"lead_leylines:act1_anchor_failed"}],
+        Texts:[{Text:"Nobody's come in to eat. So I'm taking it out to them. That's all there is to it, you know, on the bad days. You take it out to them."}],
+        Buttons:[
+          {Label:"b0",Name:"Can I help?",Actions:[{Type:"OPEN_NAMED_DIALOG",Cmd:"a1b"}]},
+          {Label:"b1",Name:"Let's talk about something else.",Actions:[{Type:"OPEN_NAMED_DIALOG",Cmd:"start"}]}
+        ]
+      },
+      {
+        Label:"a1b",
+        Name:"Maren Tull",
+        Priority:-1,
+        Texts:[{Text:"You can carry the heavy one. And have some yourself first, or I'll know."}],
+        Buttons:[
+          {Label:"b0",Name:"Leave",Actions:[{Type:"CLOSE_DIALOG"}]}
+        ]
+      },
+      {
+        Label:"a2",
+        Name:"Maren Tull",
+        Priority:40,
+        Conditions:[{Type:"ADVANCEMENT",Name:"lead_leylines:act2_sovereigns_crown"}],
+        Texts:[{Text:"I heard whistling this morning. Out past the wall, early. Terrible, it was. Not a note in the right place."}],
+        Buttons:[
+          {Label:"b0",Name:"Tomas?",Actions:[{Type:"OPEN_NAMED_DIALOG",Cmd:"a2b"}]},
+          {Label:"b1",Name:"Let's talk about something else.",Actions:[{Type:"OPEN_NAMED_DIALOG",Cmd:"start"}]}
+        ]
+      },
+      {
+        Label:"a2b",
+        Name:"Maren Tull",
+        Priority:-1,
+        Texts:[{Text:"I've laid two extra."}],
+        Buttons:[
+          {Label:"b0",Name:"Leave",Actions:[{Type:"CLOSE_DIALOG"}]}
+        ]
+      }
+    ]}
+  }
+}

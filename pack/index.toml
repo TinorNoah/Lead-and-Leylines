@@ -186,7 +186,7 @@ hash = "106b78e48c07840b9d2c00d26115c4f0c5649135b97fac67a4a39b633dae0589"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
-hash = "29ccde3ccfb1a23463bc32bc167ae2f11a1859d1f2f4f07cf4bbbc2822322358"
+hash = "c77759b86003253a084871f4879ff9739fd7e76d66d932b89a9a4577d6222abf"
 
 [[files]]
 file = "config/ftbquests/quests/reward_tables/ae2_parts.snbt"
@@ -3395,19 +3395,35 @@ hash = "5fd4b3e6f5c9c89d9e250b5cad0d30e71f66bed945221ea2934c65163c76e735"
 
 [[files]]
 file = "global_packs/required_data/lead-leylines-fractured-realities/data/easy_npc/preset/humanoid/commander_vance.npc.snbt"
-hash = "e3751fc3d0d26d226e7084c5da21e57c5e18db2266ce2e37014528e5de311fd4"
+hash = "fff6fcc8fa1e9b86beb173b166e6bf02d99eef965f1c7dd7e876f26a1c426e37"
 
 [[files]]
 file = "global_packs/required_data/lead-leylines-fractured-realities/data/easy_npc/preset/humanoid/dr_aris_solis.npc.snbt"
-hash = "d641d46b6040da5d60e77e9871a6de750ecc32e50b85a8d88a6014bf273220e4"
+hash = "80211e58c971f3f9fdbae2e8832c7c25799ef9f6009b8542dab9783e2c16d10f"
+
+[[files]]
+file = "global_packs/required_data/lead-leylines-fractured-realities/data/easy_npc/preset/humanoid/maren_tull.npc.snbt"
+hash = "b9e1ca90ac06de61662c80180d15d7adc418c58bc1b9d8561f0f0efea64418dd"
+
+[[files]]
+file = "global_packs/required_data/lead-leylines-fractured-realities/data/easy_npc/preset/humanoid/oren_vash.npc.snbt"
+hash = "05c07eb90b9281fd8cc488794f62733ec77021848f1c68f1645d8aad4e6e9697"
 
 [[files]]
 file = "global_packs/required_data/lead-leylines-fractured-realities/data/easy_npc/preset/humanoid/warden_kael.npc.snbt"
-hash = "72a23e50289266a27f54f7bdda17e6c9ff8ce27d97525e9132515bbd144eb30e"
+hash = "e18b989b9022a1f8e0ddc021d04e6fa26d6b31affd6e41be12338c928aee1b73"
 
 [[files]]
 file = "global_packs/required_data/lead-leylines-fractured-realities/data/easy_npc/preset/humanoid_slim/archivist_lyra.npc.snbt"
-hash = "9f5c1cc1b2f8e685e7f4bcec398f1ff2df6885f3f71c26ce829a7eeaf2a75ba8"
+hash = "5e3d300811ae89f73d3045974d0d91dcb4e012293031d6bae945f286432af8c7"
+
+[[files]]
+file = "global_packs/required_data/lead-leylines-fractured-realities/data/easy_npc/preset/humanoid_slim/ilse_varn.npc.snbt"
+hash = "31a1ab7e2f3e57cc7cdddbf087102197e821584975f7411fc560da84a89e9233"
+
+[[files]]
+file = "global_packs/required_data/lead-leylines-fractured-realities/data/easy_npc/preset/humanoid_slim/pell.npc.snbt"
+hash = "be0d404a7bf017c625070dca92f1e5ce0c166ba83323e267df54f3567f15493c"
 
 [[files]]
 file = "global_packs/required_data/lead-leylines-fractured-realities/data/lead_leylines/advancement/act1_anchor_failed.json"
@@ -3430,8 +3446,8 @@ file = "global_packs/required_data/lead-leylines-fractured-realities/data/lead_l
 hash = "ce7f460680e1a929c9aeff7a00dc69e5052e0c2bf26e80913111486c9b436009"
 
 [[files]]
-file = "global_packs/required_data/lead-leylines-fractured-realities/data/lead_leylines/function/bastion_zero/build.mcfunction"
-hash = "39524d42bc3c2b58578c94b112826744133fea3d854ad5bb6a83af47141161ed"
+file = "global_packs/required_data/lead-leylines-fractured-realities/data/lead_leylines/function/bastion_zero/populate.mcfunction"
+hash = "4740a0e1503ee1feb149e3e66001fd1672b6ba5e0d81491e1e9d3f55bb9a87f7"
 
 [[files]]
 file = "global_packs/required_data/lead-leylines-fractured-realities/data/lead_leylines/gateways/convergence_breach.json"
@@ -3496,6 +3512,10 @@ hash = "aef0a68e9bffac5abe2f13b4af6004f94e11f24a6b658eabb8deae717ff8972b"
 [[files]]
 file = "global_packs/required_data/lead-leylines-fractured-realities/data/lead_leylines/recipe/zero_point_purge_pearl.json"
 hash = "ab9a1a3908613e8b2244569d3e931955d9d53575faf8cf6bd22664dac963b970"
+
+[[files]]
+file = "global_packs/required_data/lead-leylines-fractured-realities/data/lead_leylines/structure/bastion_zero.nbt"
+hash = "fac99ebc6c1da5409b9df9533c827b0831373674fdc980a58701ac83ab50cf8a"
 
 [[files]]
 file = "global_packs/required_data/lead-leylines-fractured-realities/data/neoforge/loot_modifiers/global_loot_modifiers.json"
@@ -4606,8 +4626,220 @@ file = "icon.png"
 hash = "af694b4955ec87c469a0d858c797f0485f3dde4cf9a5508d1abff484a17dd054"
 
 [[files]]
+file = "kubejs/assets/kubejs/textures/block/anchor_shard.png"
+hash = "f5e072939b60e0e7acf3919225a70142579809052e7c42bc3cb0feb98802d470"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/block/anchor_shard.png.mcmeta"
+hash = "49e2613233bfd6fd86b34f092a2ec5ec75728f7ba7aafd86f4d8d7061fff2ea7"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/block/anchor_shard_dim.png"
+hash = "52bef697fc5c15a97aee83bea69ce2e7a30511bb9d82af0893bb0385f3b58dea"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/block/bastion_brick.png"
+hash = "49a6e796860d81690502485d8e7dfb7d9ddccc27b1d8cef790b071ef352c94ea"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/block/bastion_brick_patched.png"
+hash = "61c78381885e74c5be905ff32fefa36aa1deb70e6d6444fac3b214981c4e50d6"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/block/bastion_concrete.png"
+hash = "faadc96dd7606d458b2d61db87ddbdb6665b667fa53b4157448f1485ce5acc06"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/block/bastion_concrete_cracked.png"
+hash = "3975d596f8f373174f1fb5c263e9db2440b5e5d7d9d2e0d2ee7709e7c6c8868f"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/block/bastion_conduit.png"
+hash = "0e74d43139b202fa536cac339f4389bf47cfa7de952ebd6ef162785e2410413c"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/block/bastion_conduit_top.png"
+hash = "d61b2fdfa6ae098ee6b8ffccb0b34bd717f8d90cbbd1bccb6344cc3998c979af"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/block/bastion_crate.png"
+hash = "2a05785e069057156c6a1ae231df3f63c311dea2e7685a5660afb98e2e1aaefb"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/block/bastion_crate_top.png"
+hash = "feca5e20f7b84a8ab2f812b154fc060b68c222003d164f3a1062549de8d11e23"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/block/bastion_girder.png"
+hash = "d24cb4f569a83c5881ad82f7be5c516df3c88e0caea177367389657ec5f59b19"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/block/bastion_girder_top.png"
+hash = "fbecf4d4069ce470777a46f212078ead8ce9bef5f9e5f6f876f212d41db56886"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/block/bastion_grate.png"
+hash = "64e645275b4c2e8ea53516919f92675b845b58eb3bcdf04369779a4f623b43bf"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/block/bastion_hazard.png"
+hash = "6084182e7329681499dc54c4d16647e191ba5d58eee8fbda59178c6025d0524d"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/block/bastion_light.png"
+hash = "bd2dc9c0e68bb51885c5f57e5bd506bfa7edb0d69c166e71d0024da82808bfd1"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/block/bastion_light_teal.png"
+hash = "1922456cb63ffdbf3b978be854108c91f16c8c5ac6ca9bc2b61072596cef09f6"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/block/bastion_panel.png"
+hash = "ac23292e0f87fdf42dd6fb532491da036ac3909072451080defa1344be7b12c2"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/block/bastion_panel_trim.png"
+hash = "2f3905754d927dad365f9218c50ec3a7f85bfb293911b0c19433efddf68b6e91"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/block/bastion_plating.png"
+hash = "8249d2667a7b7488267d67c9fd2de67e5b6735512686696ea146609fd69f957c"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/block/bastion_plating_riveted.png"
+hash = "9de175a9ebe7a1b9b8fa31f2c98a7852dab15e8ba8c628a4ac71ec4650f3f064"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/block/bastion_tile.png"
+hash = "2d5161a3280bfe4bb7dd07c0495419c93683c6ab89688c481729f9a9eda31dab"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/block/bastion_tile_worn.png"
+hash = "93731664f94443679837dacdf91f046759e92298db83c903de2ef749267dd071"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/block/bastion_vent.png"
+hash = "90d55db008a256dc737a55b4e1ce99374b1b805ff49c462a822378ff02c6fd83"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/block/chalkboard.png"
+hash = "895ede1755b78d7d279fb976b8dc77b07d9919f7168ff32eeff0caf3a49ed256"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/block/console_map.png"
+hash = "7a95b2a60291a1790079dc9cd624a85bda3cf268241116040ddaa119333f16b9"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/block/console_map.png.mcmeta"
+hash = "8e4d1f85aac95decf523a83dc97a0f654f14d336ec5e94eeaf64aa39dce28055"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/block/console_static.png"
+hash = "2636ba1dfc864e0251604708f71c2c00a3dc13eb8a575e277add92681dbec381"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/block/console_static.png.mcmeta"
+hash = "f40687b33732ca9dc467e6ed874f6d5945675c8fd645ab98efbb27b929b76577"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/block/console_wave.png"
+hash = "e1f46d7ecf5e747d363517491fd518847e356b587820eba6510d175d05689936"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/block/console_wave.png.mcmeta"
+hash = "f40687b33732ca9dc467e6ed874f6d5945675c8fd645ab98efbb27b929b76577"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/block/desk_papers.png"
+hash = "840124f9199bb75f4308a4a31d5adf5a753f829c3b3056367dcef9da6ace14f3"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/block/emblem_bl.png"
+hash = "3a92a555f1a3cfdee8652c84a26e7171ed5868370706cc80c5c15b8214e3b2c9"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/block/emblem_br.png"
+hash = "26e0e8f0a3e50120e30f0e8954b0c89ead80b25eb99ff757981e03312efbf550"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/block/emblem_tl.png"
+hash = "2bf06ee59583e13428a15aae089b00112e6185caf9b2be8db8588d8d7fb82425"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/block/emblem_tr.png"
+hash = "ba3be0bbb2e5c98b3b71e5ca8c30bf6acf832309aa45c09db1ba224348982990"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/block/holo_table.png"
+hash = "e6d12bca0801bbaa3f4113563708a780d36e7b878d86a2aeddfa8cf4dc20bd5c"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/block/holo_table.png.mcmeta"
+hash = "0a7d35605159254889c8cee17b71e0fd4bbe23f3388287e1a743f4bb4fbe1f23"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/block/notice_board.png"
+hash = "8c40ad9dc188f1deaf9980bbb13f04a9553f980740af1f5825c4d7b4c40facc7"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/block/rift_scar.png"
+hash = "905c2d79d7bd5c14584db87ea38f893acbc8213dfd62f06735c7a353568d4300"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/block/rift_scar.png.mcmeta"
+hash = "309704398cc881a7b617f85448de81cd27b53aea5c50900091c8162b96e83ff7"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/block/sample_drawers.png"
+hash = "4c806952d6b46c459f3604c6f2c6f2dd1657db4330b31a64aef9c253389923af"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/block/server_rack.png"
+hash = "97f1198f0ce1e84fb51bd4b4dfb2e603d56b247c99a6b0bb501fc50277ff0ebd"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/block/server_rack.png.mcmeta"
+hash = "9425cfce046db4d07e5fcc64f2086ffa6dd3673f611c40d5844deab92f8906f5"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/block/specimen_tank.png"
+hash = "696cbc65d3813ceb4fd86d524409626c5c1f5188e3c5643e93b4a3ae6cec2cf4"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/block/specimen_tank.png.mcmeta"
+hash = "0a7d35605159254889c8cee17b71e0fd4bbe23f3388287e1a743f4bb4fbe1f23"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/entity/archivist_lyra.png"
+hash = "bf12e29d163e94c59a58432f190d97b85a5ab23187e3312529239216ff7110f3"
+
+[[files]]
 file = "kubejs/assets/kubejs/textures/entity/commander_vance.png"
-hash = "2a91cab0810b7958c7c6ec029ed7c1d800552978c2d5306882f8af43b1ea507a"
+hash = "6b165b9bf5d79898703aee2e04475b06543b9d354b9c628d023f6f289d6309e6"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/entity/dr_aris_solis.png"
+hash = "a252d80bd17a5076142861d01ce2ccf23c29317cb7256101da8cb3354ce8af8d"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/entity/ilse_varn.png"
+hash = "8d0d78b6d8227404c48fd1c3a0797aa22efd20bf502df2f819975558b248cf4e"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/entity/maren_tull.png"
+hash = "d919109f039c338709748dd2b484377081783d925a4d4197b720c02bc3c973c6"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/entity/oren_vash.png"
+hash = "9f5fb6ecacf0fedcff707179be8ea894ae2e96d6726d9e658b3c5c11382c10da"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/entity/pell.png"
+hash = "baee80ca87156b61dba559298fce35666e5442eb1a5d56e9a9c28a6b12de085b"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/entity/warden_kael.png"
+hash = "0762736e8eeb2c7baeebfa48cf160449f9a6a7d10e7cb860ba4c9e11b3e1c887"
 
 [[files]]
 file = "kubejs/assets/kubejs/textures/item/ark_apex_genome.png"
@@ -4762,8 +4994,8 @@ file = "kubejs/server_scripts/armageddon_gear_tags.js"
 hash = "372c3ff841f521ad094b4753724cba76e79a377c0f8823723ba719f1688f0299"
 
 [[files]]
-file = "kubejs/server_scripts/big_lost_city_spawn.js"
-hash = "b4d8291b2bd4b6afd4a9b7530f7c55ae69c37336febdcdcfed834cf74e6be95a"
+file = "kubejs/server_scripts/bastion_zero.js"
+hash = "f3ed830c46b830e42e0473b406be411456d16591f98e5012ab2f3bde1ac378a2"
 
 [[files]]
 file = "kubejs/server_scripts/deployable_airbase.js"
@@ -4771,7 +5003,7 @@ hash = "21aff0db60d6a68f96b05d506ef4c39ddff2cd75372842fef2c6c8b22b21cdd4"
 
 [[files]]
 file = "kubejs/server_scripts/dimension_locks_and_collisions.js"
-hash = "376b79782fe8b3eecf351e3901959786e2b3d99f8471fdcd21a0ec2af0cf7578"
+hash = "6fb1e4fc9859474a2caf810600556498b8cd4f70fe72ce7093300801ad95952c"
 
 [[files]]
 file = "kubejs/server_scripts/first_join_guides.js"
@@ -4786,12 +5018,16 @@ file = "kubejs/server_scripts/tag_fixes.js"
 hash = "e5486bae2231a52a3e676720cd10bdd81ef8d15f8fb7ada9e3ca93c3161cbb61"
 
 [[files]]
+file = "kubejs/startup_scripts/bastion_zero_blocks.js"
+hash = "e52ec23f9f4559551e69e4288d15f05045d1cfd2033468cf35ff7acd1ba23d92"
+
+[[files]]
 file = "kubejs/startup_scripts/deployable_airbase.js"
 hash = "44c8c97377d8bd089bdeca4ecec529c2cc81d1dd8719a6e2702885f07dc2fc37"
 
 [[files]]
 file = "kubejs/startup_scripts/fractured_realities_items.js"
-hash = "1bc4c8cdfc47c684635327baa9c6d6c663b2a40ce8f4cca1439e2a21911c04c8"
+hash = "9d1e35de083a112f49ea058e6867e5979c4c87aa6391edb560bf50c6fc3dddde"
 
 [[files]]
 file = "mods/aaa-particles.pw.toml"

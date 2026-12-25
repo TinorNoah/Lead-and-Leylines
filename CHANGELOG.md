@@ -13,9 +13,18 @@ Minecraft 1.20.1 Forge history lives on branch `forge-1.20.1` (tag `archive/forg
 
 ### Added
 
+- Four more people live at Bastion Zero: **Maren Tull**, **Pell**, **Oren Vash**, and **Ilse Varn**. All eight have their own look and proper conversations, where you choose what to ask.
+- Over 40 new building blocks made for the base, such as animated consoles, specimen tanks, hull plating, and crates.
+
 ### Changed
 
+- **Bastion Zero** has been rebuilt from scratch as a full research base: an arrival hall, a four-storey archive, a map hall, a laboratory, a workshop, a kitchen and bunks, an infirmary, gardens, and something underneath. New worlds only.
+- The people there no longer explain the story to you. They are as lost as you are, and what they tell you changes as things happen.
+- Datapads, tablets, sealed portals, and world events now hint at the story instead of spelling it out.
+
 ### Fixed
+
+- Bastion Zero is now safe. Hostile mobs cannot spawn in or walk into the base, and wild ones no longer spawn close to it.
 
 ### Removed
 
