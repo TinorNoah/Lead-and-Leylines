@@ -15,6 +15,8 @@ Minecraft 1.20.1 Forge history lives on branch `forge-1.20.1` (tag `archive/forg
 
 ### Changed
 
+- New title and world-loading background: a gunslinger overlooking glowing leylines that converge on a ruined clockwork citadel. It replaces the old rifles-and-ruins painting.
+
 ### Fixed
 
 ### Removed
