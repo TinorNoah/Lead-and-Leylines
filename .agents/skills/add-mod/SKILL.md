@@ -1,30 +1,46 @@
 ---
 name: add-mod
-description: Use after minecraft-modding approval when installing a researched mod into Lead and Leylines with packwiz. Trigger when the user approved a specific file, or when running packwiz install/refresh for this pack. Do not use this skill to skip compatibility research.
+description: Install a mod file the user has approved with packwiz, then update the manifest, catalog, and changelog. Also use for the record-keeping after a mod is removed or updated. Not for research; minecraft-modding comes first.
 ---
 
-# Add a mod
+# Install a mod and update the records
 
-Do not run this until `minecraft-modding` Steps 1–4 are done and the user approved the specific file. This skill is Step 6 (install) only.
+Needs an approved file from `minecraft-modding`. No approval, no install.
 
-Do not hardcode Minecraft or loader versions. Read them from `pack/pack.toml` (`[versions]`).
+## Install (from `pack/`)
 
-## Steps
+1. Confirm the approved file still matches `[versions]` in `pack.toml`.
+2. Use the first source that applies ([distribution.md](../../../docs/mods/distribution.md) explains why):
 
-1. Re-verify the approved store file still lists this pack's Minecraft version and loader.
-2. **Try CurseForge first, always** — `packwiz curseforge install <slug-or-url>` (aliases: `packwiz cf install`). Only use `packwiz modrinth install` if the mod is confirmed **not** published on CurseForge at all. See `docs/mods/distribution.md`. Using Modrinth as a *mod source* for files that are not on CurseForge is unrelated to whether this pack is published *to* the Modrinth store.
-   - Only install **required** deps that also match this pack's MC version/loader.
-   - If a slug is ambiguous or not found, retry with explicit IDs: `packwiz cf install --addon-id <id> --file-id <id>`. Don't give up and fall back to Modrinth just because a plain slug search missed — confirm the mod truly isn't on CurseForge before switching platforms.
-   - Pin Modrinth (fallback case) with `packwiz modrinth install --project-id <id> --version-id <id> -y` (do not pass a slug together with `--version-id`).
-3. **Verify the metadata actually landed.** Open the new `pack/mods/<name>.pw.toml` and confirm it has an `[update.curseforge]` (or, for the fallback case, `[update.modrinth]`) block with real IDs — not just a bare `[download]` URL. A mod added successfully but missing this block will silently get embedded as a jar at export time instead of referenced. If it's missing and the mod is on CurseForge, redo the install with explicit `--addon-id`/`--file-id` rather than proceeding.
-4. Set packwiz `side` to `client`, `server`, or `both` as approved. Server-logic mods needed in singleplayer are `both`.
-5. `packwiz refresh`.
-6. Update `docs/mods/manifest.md` (and the relevant `docs/mods/` decision log). Confirm it matches `pack/mods/*.pw.toml`.
-7. Hand-edit `docs/installed/catalog.toml`: assign **category**, **group**, **blurb**, and **tags** using [docs/installed/MAINTENANCE.md](../../../docs/installed/MAINTENANCE.md) (Category and tag rules). Compat/addons go in the parent’s group. Packwiz does not update this file.
-8. Run `python3 scripts/installed_catalog.py`, then `python3 scripts/installed_catalog.py --check`. Stage the regenerated markdown and `catalog.json` with the TOML.
-9. Call `update-changelog` to log the mod addition/removal in `[Unreleased]`.
-10. Stage TOML and docs only. Never stage `.jar` files.
+   | Case | Command or file | Must end up with |
+   |---|---|---|
+   | On CurseForge | `packwiz curseforge install --addon-id <id> --file-id <id>` | `[update.curseforge]` |
+   | On CurseForge, `allowModDistribution = false` | Hand-written `.pw.toml` with the CurseForge CDN `[download] url` and hash. Copy the shape of `pack/mods/subterrous.pw.toml`. | No `[update]` block and no `metadata:curseforge`, or `packwiz-installer` aborts |
+   | Not on CurseForge | `packwiz modrinth install --project-id <id> --version-id <id> -y` (no slug) | `[update.modrinth]` |
 
-## Side
+   A slug search that finds nothing does not prove a mod is missing from CurseForge. Look up its ID.
+3. Install the approved required deps only. Check that packwiz did not add or change anything else: `git status pack/`.
+4. Set `side` in each new `.pw.toml`. Packwiz's guess is often wrong.
+5. Apply the approved config changes under `pack/config/`. Do not commit every generated default.
+6. `packwiz refresh`.
 
-Client-only mods must not be treated as server requirements. Dedicated-server-only `side = "server"` is rare; do not leave packwiz's default `server` on mods that should run in Prism singleplayer.
+## Records (from the repo root)
+
+1. Hand-edit `docs/installed/catalog.toml`: category, group, blurb, tags. Rules: [MAINTENANCE.md](../../../docs/installed/MAINTENANCE.md). Then `python3 scripts/installed_catalog.py`.
+2. `docs/mods/manifest.md` is generated, so never edit it by hand. Close the game, run `python3 scripts/update_prism.py` to fetch the new jars, then `python3 scripts/mod_inventory.py --write`. It reads the catalog, so do step 1 first.
+3. Add the reason to the matching decision log in `docs/mods/`. Add to `rules.md` only for a new ban, pin, side, or must-keep config.
+4. `update-changelog` if players will notice.
+
+## Check
+
+CI is disabled, so these are the only checks:
+
+```bash
+python3 scripts/installed_catalog.py --check
+python3 scripts/mod_inventory.py --check
+python3 scripts/mod_inventory.py --audit
+```
+
+In the audit, look for new side suspects, duplicate IDs, and atlas growth. Then run `local-smoke-test`. For anything client-side or a large content add, boot a client too.
+
+Commit TOML, configs, docs, and generated catalog files. Never `.jar` files.

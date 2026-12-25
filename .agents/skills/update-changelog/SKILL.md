@@ -1,15 +1,19 @@
 ---
 name: update-changelog
-description: Use when a player-noticeable pack change lands (mod add/remove/update, config, or bug fix) and CHANGELOG.md [Unreleased] needs a bullet. Not only at release time.
+description: Add a player-facing bullet to CHANGELOG.md [Unreleased]. Use whenever a pack change lands that players would notice (mod, config, quest, recipe, or bug fix), not only at release time.
 ---
 
 # Update the changelog
 
-Player-facing impact only. Policy: [docs/RELEASING.md](../../../docs/RELEASING.md). Do not mention the test server, panel, or join address.
+Policy: [docs/RELEASING.md](../../../docs/RELEASING.md).
 
-## Steps
+1. Run `python3 scripts/draft_changelog.py` for a list of changed mods (compares with `HEAD`; pass a ref such as `v0.3.9` for a wider range). It is raw input, not finished text.
+2. Under `## [Unreleased]`, write bullets in Added, Changed, Fixed, or Removed. One per thing a player would notice; group small mod updates into one.
+3. Read `[Unreleased]` once more. Remove a bullet for something added and then dropped before release.
 
-1. Open `CHANGELOG.md`.
-2. Under `## [Unreleased]`, add one player-phrased bullet in `### Added`, `### Changed`, `### Fixed`, or `### Removed`.
-3. If that subheader is missing, create it.
-4. If this is a mod add/remove/update, stay consistent with `docs/mods/manifest.md` without copying its full rationale.
+Write what changes in play, with the mod name in bold:
+
+- Yes: "Ars Nouveau machines can draw from and fill the **ME Source Jar**."
+- No: "Bump leylines_patches to 0.2.18 (SourceUtil WrapOperation)."
+
+For removals, say what disappears from existing worlds. Leave out refactors, docs, and tooling. Never mention the test server, panel, or join address.

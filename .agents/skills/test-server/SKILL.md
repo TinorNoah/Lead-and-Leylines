@@ -1,27 +1,38 @@
 ---
 name: test-server
-description: Restart the panel-hosted test server, wait for boot, pull recent console output, and flag crash or error patterns. Use when testing the pack on the dedicated server.
+description: Deploy the pack to the panel-hosted dedicated test server, or check that server's status and boot log. Use only when the user asks for the dedicated server; deploying deletes its world. Local checks use local-smoke-test.
 ---
 
-# Test dedicated server
+# Dedicated test server
 
-Until a CurseForge file exists, deploy with `python scripts/deploy_server.py --from-local`. If GitHub Release `v{pack.toml version}` already has the server-mods zip, Pelican pulls that asset and the script does not rebuild the pack. It builds and attaches a zip only when that asset is missing. That build uses cached jars and downloads only missing files. `GH_TOKEN` is required. Do not invent a GitHub raw pack.toml fallback or a direct zip upload. After CurseForge is public, `--curseforge --reinstall` tracks the last published store file. See `server/README.md`.
+Details: [server/README.md](../../../server/README.md). Secrets come from `.env`; never print or commit them.
 
-## Steps
+## Check only
 
-1. Confirm `.env` exists at the repo root (never commit it). Required: `PANEL_URL`, `PANEL_API_KEY`, `PANEL_NODE_FQDN`. For the CurseForge Generic egg also `CURSEFORGE_PROJECT_ID`. The CurseForge console `API_KEY` can be copied from another CurseForge Generic server on the panel.
-2. From the repo root, run `python scripts/deploy_server.py --status` to find the server.
-3. Deploy (default while CurseForge is unpublished). This pulls the server-mods zip already on the GitHub Release for the `pack.toml` version, and builds a pack only when that asset is missing. A build uses cached jars and downloads only missing files:
+- `python3 scripts/deploy_server.py --status`
+- Boot log: `ssh myubuntu`, then `docker ps` and `docker logs --tail 300 <server-uuid>`. Read-only: never change the server over SSH.
 
-   `python scripts/deploy_server.py --from-local`
+## Before deploying
 
-   That deletes the world. The next start creates a new one. Add `--keep-world` only when the user explicitly says to keep the existing world.
+- **It deletes the world.** Pass `--keep-world` only when the user explicitly says to keep it.
+- **It deploys the GitHub Release, not your working tree.** If Release `v<pack.toml version>` already has a server zip, that zip is deployed and local changes are ignored. If the Release exists without a zip, the script builds one from `pack/` and attaches it publicly. With no Release, it fails. To test unreleased changes, use `local-smoke-test` or cut a new version.
+- `python3 scripts/deploy_server.py --from-local --dry-run` shows which case applies.
 
-   Friends: `python scripts/deploy_server.py --share-only`, then send `dist/*.mrpack` (ATLauncher Instances → Import → Browse).
-4. Wait until the panel console shows a boot-complete pattern (NeoForge "Done" / "For help, type") or a crash. Application API keys cannot read live console output; use the panel console (or a `pacc_` client key later).
-5. Flag:
-   - `Exception`, `Error`, crash reports
-   - egg message that the file is not a server pack (CurseForge Generic only; expected until a distinct server pack exists; still report it)
-   - missing overlay after reinstall (`run.sh`, `user_jvm_args.txt`, `ops.json` not re-copied)
-   - NeoForge egg still on default `java … @unix_args.txt` startup (ZGC never loads; should be `bash run.sh`)
-   - HTTP 401 from the script: wrong `PANEL_URL` or key in `.env` (not the Dokploy host)
+## Deploy
+
+1. Pass `local-smoke-test` first.
+2. `python3 scripts/deploy_server.py --from-local`
+3. The script does not wait for boot. Follow the container log until NeoForge prints `Done (`, or it crashes. A new world builds Bastion Zero after `Done`, so expect lag at first.
+4. Report the deployed version, whether the world was reset, and any crash, `Exception`, or mod-load error.
+
+## Common failures
+
+| Symptom | Cause |
+|---|---|
+| HTTP 401 | Wrong `PANEL_URL` or `PANEL_API_KEY` |
+| `GH_TOKEN is required` | Missing from `.env`; Pelican can only pull from the Release |
+| `unix_args.txt is missing` | The NeoForge egg install failed; read the panel's install log |
+| Startup is `java … @unix_args.txt` | The egg's default startup is active, so the pack's JVM flags are ignored. It must be `bash run.sh` |
+| Exit 137 | Out of memory; compare the heap with the container limit in `server/run.sh` |
+
+For friends without a store listing: `python3 scripts/deploy_server.py --share-only` writes `dist/*.mrpack` for ATLauncher and does not touch the server.

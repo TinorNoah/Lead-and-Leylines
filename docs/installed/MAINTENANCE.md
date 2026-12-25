@@ -15,14 +15,14 @@ Nothing auto-writes `catalog.toml`. Packwiz, the browser site, and CI only consu
 ## Commit flow (mod add / remove)
 
 1. Install or remove with packwiz; `packwiz refresh`.
-2. Update `docs/mods/manifest.md` (and the relevant decision log).
+2. Update the relevant decision log in `docs/mods/`.
 3. Edit `docs/installed/catalog.toml` using the **Category and tag rules** below:
    - Pick the right `[[category]]` / `[[category.group]]`.
    - Add or remove `{ file = "<name>.pw.toml", blurb = "...", tags = [...] }`.
    - `file` must match the packwiz TOML basename exactly.
    - Every tag must exist under `[tags]` (add a new vocabulary entry first if needed).
 4. Run `python3 scripts/installed_catalog.py` (writes markdown + `catalog.json`).
-5. Run `python3 scripts/installed_catalog.py --check` (must exit 0).
+5. Run `python3 scripts/installed_catalog.py --check` (must exit 0), then regenerate `docs/mods/manifest.md` with `python3 scripts/mod_inventory.py --write` (needs the new jars in Prism: `python3 scripts/update_prism.py`).
 6. Update `CHANGELOG.md` `[Unreleased]` when players will notice.
 7. Stage TOML, docs, and generated catalog outputs. Never stage jars.
 

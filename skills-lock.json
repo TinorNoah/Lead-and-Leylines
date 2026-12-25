@@ -1,37 +1,45 @@
 {
-  "version": 2,
   "skills": {
     "kubejs-modding": {
-      "source": "SirEdvin/minecraft-modding-skills",
-      "commit": "9ac8a4f54815af44210b5ebc349afe97ed70527e",
-      "sourceType": "github",
+      "commit": "95a439645d941ad59d2f2a941616b92ab4dc7cfe",
+      "computedHash": "5c8eaf4bfd4377f568073214b5fdc7e20990b9d744f40319f75e402cf6cafc78",
+      "installMode": "copy",
       "skillPath": "skills/kubejs-modding/SKILL.md",
-      "computedHash": "3c9f0412c0314a50761782de6724c11b93f5b581232fbee3245304eb66ec2e5b",
-      "installMode": "copy"
+      "source": "SirEdvin/minecraft-modding-skills",
+      "sourceType": "github"
     },
     "minecraft-datapack": {
-      "source": "Jahrome907/minecraft-agent-skills",
-      "commit": "22d61ce6b7a0c5f215008824aa6b94ecc73f2a43",
-      "sourceType": "github",
+      "commit": "24db50c199f6fb88c538c5685c514d5925ab3d13",
+      "computedHash": "1a6d02d9050afa2d8ad9c9fa7f6f1f50caa9f2d6a35dca696e5620d57eaf1c3a",
+      "installMode": "copy",
       "skillPath": ".agents/skills/minecraft-datapack/SKILL.md",
-      "computedHash": "78ad3dcc8fc4770d260a23127054bc7f937061964fdb0ee6a32542979bc27ccb",
-      "installMode": "copy"
+      "source": "Jahrome907/minecraft-agent-skills",
+      "sourceType": "github"
     },
     "minecraft-modpack-authoring": {
-      "source": "SirEdvin/minecraft-modding-skills",
-      "commit": "9ac8a4f54815af44210b5ebc349afe97ed70527e",
-      "sourceType": "github",
+      "commit": "95a439645d941ad59d2f2a941616b92ab4dc7cfe",
+      "computedHash": "49ba0cb97b5963ba3a7265847f5771e5aaff684ebce05936201f8b6581151b99",
+      "installMode": "copy",
       "skillPath": "skills/minecraft-modpack-authoring/SKILL.md",
-      "computedHash": "d5cf0f359761f0d7c58c4f74f0f974ec17b7b388166d4aa0a136bdec213ec4be",
-      "installMode": "copy"
+      "source": "SirEdvin/minecraft-modding-skills",
+      "sourceType": "github"
     },
     "minecraft-resource-pack": {
-      "source": "Jahrome907/minecraft-agent-skills",
-      "commit": "22d61ce6b7a0c5f215008824aa6b94ecc73f2a43",
-      "sourceType": "github",
+      "commit": "24db50c199f6fb88c538c5685c514d5925ab3d13",
+      "computedHash": "9126476d16b51df402b054ee68d23eb7ece5cb7e95f118b2796bb7e6096dd013",
+      "installMode": "copy",
       "skillPath": ".agents/skills/minecraft-resource-pack/SKILL.md",
-      "computedHash": "cff6c02668b371d122e56f65fabd160d7f039a902334583751c060da6de82ab2",
-      "installMode": "copy"
+      "source": "Jahrome907/minecraft-agent-skills",
+      "sourceType": "github"
+    },
+    "minecraft-world-generation": {
+      "commit": "24db50c199f6fb88c538c5685c514d5925ab3d13",
+      "computedHash": "ceafa6be314e8c269c1f7db18ad2c97dd72e9274772b07ccf8214830e4d34289",
+      "installMode": "copy",
+      "skillPath": ".agents/skills/minecraft-world-generation/SKILL.md",
+      "source": "Jahrome907/minecraft-agent-skills",
+      "sourceType": "github"
     }
-  }
+  },
+  "version": 2
 }
