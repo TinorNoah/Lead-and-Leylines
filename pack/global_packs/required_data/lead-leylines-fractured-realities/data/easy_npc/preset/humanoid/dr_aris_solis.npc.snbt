@@ -1,15 +1,5 @@
 {
-  PresetMetadata:{
-    author:"Lead and Leylines",
-    category:"Bastion Zero",
-    created:1L,
-    modified:1L,
-    description:"",
-    entityTypeId:"easy_npc:humanoid",
-    name:"Dr. Aris Solis",
-    variantType:"PROFESSOR_01",
-    version:"1.0.0"
-  },
+  PresetMetadata:{author:"Lead and Leylines",category:"Bastion Zero",created:1L,modified:1L,description:"",entityTypeId:"easy_npc:humanoid",name:"Dr. Aris Solis",variantType:"STEVE",version:"2.0.0"},
   data:{
     id:"easy_npc:humanoid",
     EasyNPCVersion:3,
@@ -18,39 +8,173 @@
     Invulnerable:1b,
     PersistenceRequired:1b,
     Rotation:[0.0f,0.0f],
-    VariantType:"PROFESSOR_01",
-    SkinData:{Type:"DEFAULT"},
+    VariantType:"STEVE",
+    SkinData:{Type:"RESOURCE_LOCATION",Texture:"kubejs:textures/entity/dr_aris_solis.png"},
     HandItems:[{id:"minecraft:amethyst_shard",count:1},{}],
     HandDropChances:[0.0f,0.0f],
     Attributes:[{Name:"minecraft:generic.knockback_resistance",Base:1.0d}],
     ObjectiveData:{ObjectiveDataSet:[{Type:"LOOK_AT_PLAYER"},{Type:"LOOK_AT_RESET"}]},
     ActionData:{ActionEventSet:{ON_INTERACTION:[{Type:"OPEN_DEFAULT_DIALOG"}]}},
-    DialogData:{
-      Type:"STANDARD",
-      DialogDataSet:[{
-        Label:"act1",
+    DialogData:{Type:"STANDARD",DialogDataSet:[
+      {
+        Label:"start",
         Name:"Dr. Aris Solis",
         Priority:0,
-        Texts:[{Text:"Fracture Shards from superhuman, alien, and arcane worlds are still colliding with us! Start with Marvel's Suit Table once iron unlocks—your suits automatically obey Armageddon's tier seals. Watch the skies as each Keeper falls; new worlds haven't finished crashing in yet."}]
-      },{
-        Label:"collision_1",
+        Texts:[{Text:"Don't lean on that. Or that. Hello! Sorry. Quick question before you settle in: do you remember arriving? Actually remember it, or do you just know that it happened?"}],
+        Buttons:[
+          {Label:"b0",Name:"I just know it happened.",Actions:[{Type:"OPEN_NAMED_DIALOG",Cmd:"know"}]},
+          {Label:"b1",Name:"What are you studying?",Actions:[{Type:"OPEN_NAMED_DIALOG",Cmd:"study"}]},
+          {Label:"b2",Name:"What's in the locked room?",Actions:[{Type:"OPEN_NAMED_DIALOG",Cmd:"locked"}]}
+        ]
+      },
+      {
+        Label:"know",
         Name:"Dr. Aris Solis",
-        Priority:5,
-        Conditions:[{Type:"ADVANCEMENT",Name:"lead_leylines:collision_1_nether"}],
-        Texts:[{Text:"Reading massive arcane & cursed-energy spikes since Eldorath fell! Another reality just grazed Bastion Zero—check your Fracture Powers chapter."}]
-      },{
-        Label:"collision_2",
+        Priority:-1,
+        Texts:[{Text:"Everyone says that! Every single one. Seventy intakes and not one person can describe the middle bit. I can't either, and I was holding a stopwatch. It says eleven seconds. It has said eleven seconds ever since. It's still running."}],
+        Buttons:[
+          {Label:"b0",Name:"That's not possible.",Actions:[{Type:"OPEN_NAMED_DIALOG",Cmd:"possible"}]},
+          {Label:"b1",Name:"Go back",Actions:[{Type:"OPEN_NAMED_DIALOG",Cmd:"start"}]}
+        ]
+      },
+      {
+        Label:"possible",
+        Name:"Dr. Aris Solis",
+        Priority:-1,
+        Texts:[{Text:"No. I used to find that word much more comforting."}],
+        Buttons:[
+          {Label:"b0",Name:"Go back",Actions:[{Type:"OPEN_NAMED_DIALOG",Cmd:"start"}]}
+        ]
+      },
+      {
+        Label:"study",
+        Name:"Dr. Aris Solis",
+        Priority:-1,
+        Texts:[{Text:"Leftovers. Where two places overlap you get objects that haven't made up their mind. I had a cup that was full on Tuesdays. I'm not being poetic, I have a chart."}],
+        Buttons:[
+          {Label:"b0",Name:"What have you learned?",Actions:[{Type:"OPEN_NAMED_DIALOG",Cmd:"learned"}]},
+          {Label:"b1",Name:"Go back",Actions:[{Type:"OPEN_NAMED_DIALOG",Cmd:"start"}]}
+        ]
+      },
+      {
+        Label:"learned",
+        Name:"Dr. Aris Solis",
+        Priority:-1,
+        Texts:[{Text:"That the mess has edges. Real chaos doesn't. Somebody could have cut this out with scissors. I'm not saying that somebody did! I'm saying that if my students handed me this data, I'd ask who they copied it from."}],
+        Buttons:[
+          {Label:"b0",Name:"Who would do that?",Actions:[{Type:"OPEN_NAMED_DIALOG",Cmd:"who"}]},
+          {Label:"b1",Name:"Go back",Actions:[{Type:"OPEN_NAMED_DIALOG",Cmd:"study"}]}
+        ]
+      },
+      {
+        Label:"who",
+        Name:"Dr. Aris Solis",
+        Priority:-1,
+        Texts:[{Text:"You've just done what I do at three in the morning. You heard 'edges' and you went straight to 'who'. Careful with that. It's a very natural mistake. I hope it's a mistake."}],
+        Buttons:[
+          {Label:"b0",Name:"Go back",Actions:[{Type:"OPEN_NAMED_DIALOG",Cmd:"start"}]}
+        ]
+      },
+      {
+        Label:"locked",
+        Name:"Dr. Aris Solis",
+        Priority:-1,
+        Texts:[{Text:"Sample zero. It was here when we arrived, in the middle of the floor, on a folded cloth. It doesn't do anything. I moved it to the far side of the room, and by the morning all of my chairs were facing it."}],
+        Buttons:[
+          {Label:"b0",Name:"Who moved the chairs?",Actions:[{Type:"OPEN_NAMED_DIALOG",Cmd:"chairs"}]},
+          {Label:"b1",Name:"Go back",Actions:[{Type:"OPEN_NAMED_DIALOG",Cmd:"start"}]}
+        ]
+      },
+      {
+        Label:"chairs",
+        Name:"Dr. Aris Solis",
+        Priority:-1,
+        Texts:[{Text:"I sleep upstairs. Alone. I've started to leave one chair turned the other way, as a sort of control. So far it has been very polite about it."}],
+        Buttons:[
+          {Label:"b0",Name:"Go back",Actions:[{Type:"OPEN_NAMED_DIALOG",Cmd:"start"}]},
+          {Label:"b1",Name:"Leave",Actions:[{Type:"CLOSE_DIALOG"}]}
+        ]
+      },
+      {
+        Label:"c1",
         Name:"Dr. Aris Solis",
         Priority:10,
-        Conditions:[{Type:"ADVANCEMENT",Name:"lead_leylines:collision_2_orbital"}],
-        Texts:[{Text:"An extraterrestrial signal just punched through the End! My scanners are prepping an orbital DNA containment slot."}]
-      },{
-        Label:"act3",
+        Conditions:[{Type:"ADVANCEMENT",Name:"lead_leylines:collision_1_nether"}],
+        Texts:[{Text:"Look at this, look. Every instrument in the building peaked together, and then they all wrote the same curve. Different machines. Different worlds. One of them wasn't switched on."}],
+        Buttons:[
+          {Label:"b0",Name:"What does it mean?",Actions:[{Type:"OPEN_NAMED_DIALOG",Cmd:"c1b"}]},
+          {Label:"b1",Name:"Let's talk about something else.",Actions:[{Type:"OPEN_NAMED_DIALOG",Cmd:"start"}]}
+        ]
+      },
+      {
+        Label:"c1b",
+        Name:"Dr. Aris Solis",
+        Priority:-1,
+        Texts:[{Text:"It means that whatever you did out there, the whole system noticed. I've been calling it a disaster. Disasters don't notice."}],
+        Buttons:[
+          {Label:"b0",Name:"Leave",Actions:[{Type:"CLOSE_DIALOG"}]}
+        ]
+      },
+      {
+        Label:"c2",
         Name:"Dr. Aris Solis",
         Priority:20,
+        Conditions:[{Type:"ADVANCEMENT",Name:"lead_leylines:collision_2_orbital"}],
+        Texts:[{Text:"It's a signal. Repeating. I spent all night decoding it, and I'm fairly sure I've cracked it. It's my intake form. It's asking for my name, where I'm from, and the last ordinary thing I remember."}],
+        Buttons:[
+          {Label:"b0",Name:"Did you answer?",Actions:[{Type:"OPEN_NAMED_DIALOG",Cmd:"c2b"}]},
+          {Label:"b1",Name:"Let's talk about something else.",Actions:[{Type:"OPEN_NAMED_DIALOG",Cmd:"start"}]}
+        ]
+      },
+      {
+        Label:"c2b",
+        Name:"Dr. Aris Solis",
+        Priority:-1,
+        Texts:[{Text:"I filled it in. Of course I did. You would have as well."}],
+        Buttons:[
+          {Label:"b0",Name:"Leave",Actions:[{Type:"CLOSE_DIALOG"}]}
+        ]
+      },
+      {
+        Label:"a1",
+        Name:"Dr. Aris Solis",
+        Priority:30,
+        Conditions:[{Type:"ADVANCEMENT",Name:"lead_leylines:act1_anchor_failed"}],
+        Texts:[{Text:"The numbers were right. I want that written down somewhere. The numbers were right, and it broke, so the numbers were describing something else. Beautifully. I described the wrong thing beautifully for months."}],
+        Buttons:[
+          {Label:"b0",Name:"What was it really doing?",Actions:[{Type:"OPEN_NAMED_DIALOG",Cmd:"a1b"}]},
+          {Label:"b1",Name:"Let's talk about something else.",Actions:[{Type:"OPEN_NAMED_DIALOG",Cmd:"start"}]}
+        ]
+      },
+      {
+        Label:"a1b",
+        Name:"Dr. Aris Solis",
+        Priority:-1,
+        Texts:[{Text:"Straining. I assumed it was failing to pull everything back together. I never once checked the sign. It might have been holding everything apart."}],
+        Buttons:[
+          {Label:"b0",Name:"Leave",Actions:[{Type:"CLOSE_DIALOG"}]}
+        ]
+      },
+      {
+        Label:"a2",
+        Name:"Dr. Aris Solis",
+        Priority:40,
         Conditions:[{Type:"ADVANCEMENT",Name:"lead_leylines:act2_sovereigns_crown"}],
-        Texts:[{Text:"Every power you've gathered feeds the Ark Apex Genome. Combine Singulo's rotating black hole with Mekanism Antimatter and compile the New Confluence!"}]
-      }]
-    }
+        Texts:[{Text:"The stopwatch has stopped. Eleven seconds, and it stopped. I'm frightened to pick it up. I think it means we've finally arrived."}],
+        Buttons:[
+          {Label:"b0",Name:"Arrived where?",Actions:[{Type:"OPEN_NAMED_DIALOG",Cmd:"a2b"}]},
+          {Label:"b1",Name:"Let's talk about something else.",Actions:[{Type:"OPEN_NAMED_DIALOG",Cmd:"start"}]}
+        ]
+      },
+      {
+        Label:"a2b",
+        Name:"Dr. Aris Solis",
+        Priority:-1,
+        Texts:[{Text:"Oh, I haven't the faintest idea. Isn't it wonderful?"}],
+        Buttons:[
+          {Label:"b0",Name:"Leave",Actions:[{Type:"CLOSE_DIALOG"}]}
+        ]
+      }
+    ]}
   }
 }

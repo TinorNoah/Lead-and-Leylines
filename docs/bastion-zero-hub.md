@@ -1,55 +1,59 @@
-# Bastion Zero — Hub & Easy NPC Blueprint
+# Bastion Zero
 
-Bastion Zero is the starting crossroads of **Lead and Leylines: Fractured Realities**, built at world spawn where the seven collided realities intersect.
+The spawn hub of new worlds: a walled research base around **the Anchor**, a stone nobody understands, where people from several colliding worlds have gathered to find out why it is happening. The player arrives there the same way everyone else did.
 
-## World & Spawn Integration (Already Configured)
-- **The Lost Cities (`pack/config/lostcities/common.toml`)**: Overworld uses the `rarecities` profile (scattered ruined skyscrapers and highways alongside medieval `Towns and Towers` and `Medieval Buildings`), while the locked `lostcities:lostcity` dimension (Tier 1) uses the full `default` metropolis profile.
-- **Hub Safe-Zone (`pack/config/incontrol/spawn.json`)**: Hostile natural spawns are denied within `96` blocks of Overworld world spawn, Ice/Lightning Dragons are buffered beyond `1,500` blocks, and early-zone (`<800` blocks) Armed Skeletons / Born in Chaos / TaCZ Bandits are halved (`50%`).
-- **The hub itself** is [`bastion_zero/build.mcfunction`](../pack/global_packs/required_data/lead-leylines-fractured-realities/data/lead_leylines/function/bastion_zero/build.mcfunction): an octagonal plaza around **The Shattered Rift Anchor**, six colour-coded leyline veins running to six Keystone pedestals with empty item frames, the Forward Operating Base (west), Cracked Observatory (east), and Containment Wing (north). Vanilla blocks only.
-- **Placement** is [`big_lost_city_spawn.js`](../pack/kubejs/server_scripts/big_lost_city_spawn.js): on a brand-new world it surveys all four sides of the nearest Big Lost City landmark, builds on the flattest, and sets world spawn on the plaza facing the Anchor (`spawnRadius 0`, so nobody spawns on a roof). It never runs on an existing save. There, an op can stand where the centre should go and run `/function lead_leylines:bastion_zero/build`; it replaces a 45×45 area.
+## Writing rules
 
----
+The player knows nothing yet, and neither do the people they meet. Keep it that way.
 
-## Easy NPC Liaisons
+- What everybody knows: worlds are running into each other, people from them ended up here, and this place exists to find out why. **Nothing else is established fact.**
+- Never put a mod, item, boss, tier, or act name in anyone's mouth. The quest book handles instructions.
+- Characters report what they saw and stop short of explaining it. Theories contradict each other, and nobody confirms one.
+- Speak like a person with a life elsewhere: a job, a habit, somebody they miss. One odd, concrete detail beats a paragraph of lore.
+- Answers come later, and only partly. New lines are tied to the story advancements below.
 
-The build function spawns all four from presets in [`data/easy_npc/preset/`](../pack/global_packs/required_data/lead-leylines-fractured-realities/data/easy_npc/preset). They are invulnerable, stay put, and turn to face the player. Each dialog below is a `DialogDataSet` entry; Easy NPC opens the highest `Priority` whose advancement condition the player meets. Change the text here and in the preset together. The namespace must stay `easy_npc`, or the import command cannot see the files.
+## The base
 
-Commander Vance uses the pack's own skin (`pack/kubejs/assets/kubejs/textures/entity/commander_vance.png`); the other three use Easy NPC's built-in mage, knight, and professor skins.
+| Place | Where (from the Anchor) | Who | What it is for |
+|---|---|---|---|
+| Arrival hall | south | Commander Vance | Players spawn here, facing the Anchor |
+| Archive | north-west tower | Archivist Lyra | Four floors of books from seven worlds, under a torn dome |
+| Map hall | north | Ilse Varn | The live map table, with a gap in the middle |
+| Laboratory | north-east | Dr. Aris Solis | Leftovers from the seams, and a locked room |
+| Commons and bunks | south-west | Maren Tull | Food, beds, one extra place at the table |
+| Infirmary tent | south-west | Oren Vash | |
+| Workshop | south-east | Pell | Working benches, and Gerald |
+| Camp by the east wall | east | Warden Kael | Will not sleep indoors |
+| Listening gallery | under the Anchor | nobody | Stairs on the east and west sides |
 
-### 1. Commander Vance — Forward Operating Base (Military & Industry)
-- **Location**: Armory / Steel Bunker beside spawn plaza
-- **Default Dialog (Act I)**:
-  > *"Stay sharp, survivor. Our city block tore out of Terra-Prime and slammed straight into this medieval wasteland. The TaCZ armory is locked down until you craft an Iron Remote and break The Iron Colossus. Once iron flows again, get Create and Modern Industrialization humming—we'll need Electronic Circuits and Point Blank hardware before we ever fix that Anchor."*
-- **Act II Dialog** *(Condition: advancement `lead_leylines:act1_anchor_failed`)*:
-  > *"The Anchor didn't heal—it blew wide open. Hardmode breaches are hitting every perimeter. Forget patching this rock; build the Twelve Fracture Seals so we can hold the sky together long enough for an orbital launch."*
-- **Act III Dialog** *(Condition: advancement `lead_leylines:act2_sovereigns_crown`)*:
-  > *"That Crown is holding the upper atmosphere steady! Reinhardt's HBM Rocket Assembly is green-lit. Build the Ark Hull & Defense Grid and launch for Orbit!"*
+[`scripts/build_bastion_zero.py`](../scripts/build_bastion_zero.py) generates the structure file, 101×101 blocks with a 15-layer foundation. Edit the script and run it; never edit the `.nbt`. Lectern texts are in its `BOOKS`. The base uses the pack's own blocks ([`bastion_zero_blocks.js`](../pack/kubejs/startup_scripts/bastion_zero_blocks.js)) plus Create, Create Deco, Supplementaries, and Handcrafted. If one of those mods is removed, its blocks vanish from the base.
 
-### 2. Archivist Lyra — Cracked Observatory (Magic & Lore)
-- **Location**: Ruined library / Arcane tent
-- **Default Dialog (Act I)**:
-  > *"Notice how medieval keeps and chromatic crystals sit a mile from ruined highways? Seven leylines collided here. Bring me any Lore Datapads or Leyline Tablets you recover—and once Arion falls, look to the Twilight Forest and the Scorched Crucible."*
-- **Act II Dialog** *(Condition: advancement `lead_leylines:act1_anchor_failed`)*:
-  > *"We misread the Anchor's glyphs. Twelve Keepers aren't just seals—they are the world's only scaffolding. Take the Twelve Seals to Forbidden & Arcanus's Hephaestus Forge and claim the Sovereign's Crown."*
-- **Act III Dialog** *(Condition: advancement `lead_leylines:act2_sovereigns_crown`)*:
-  > *"If this world cannot be saved, we preserve its soul. Compile Ars Nouveau, Iron's Spells, Spectrum, Eternal Starlight, and Twilight into the Leyline Biosphere Archive."*
+People, door plates, and the floating map pieces come from [`populate.mcfunction`](../pack/global_packs/required_data/lead-leylines-fractured-realities/data/lead_leylines/function/bastion_zero/populate.mcfunction).
 
-### 3. Warden Kael — Hunter's Plaza (Bosses & Keepers)
-- **Location**: Central Rift Anchor steps
-- **Default Dialog (Act I)**:
-  > *"Twelve Keepers bind the elements and lock the dimensional rifts. No Waystone, no Tempad, and no portal will let you skip them: Iron Colossus → Goblin Lord → Arion → Eldorath (Nether) → Zoranth → Elvenite Paladin (End) → Vaedric → Bringer of Doom."*
-- **Act II Dialog** *(Condition: advancement `lead_leylines:act1_anchor_failed`)*:
-  > *"Hardmode is awake. The Calamities, Sanghor, Zoranth Zenith, and Nyxaris are on the hunt—and Qliphoth's anomalies just broke containment. Survive the Gauntlet of Rupture to claim Dominion."*
-- **Act III Dialog** *(Condition: advancement `lead_leylines:act2_sovereigns_crown`)*:
-  > *"One final fight remains in the void: Zero-Point Purge. Rally your squad, craft the Reality Recompiler Core, and bring down the Ergosphere Leviathan and Nyxaris together."*
+## Placement
 
-### 4. Dr. Aris Solis — Containment Wing (Powers & Anomalies)
-- **Location**: Lab / Containment pod
-- **Default Dialog (Act I)**:
-  > *"Fracture Shards from superhuman, alien, and arcane worlds are still colliding with us! Start with Marvel's Suit Table once iron unlocks—your suits automatically obey Armageddon's tier seals. Watch the skies as each Keeper falls; new worlds haven't finished crashing in yet."*
-- **Collision #1 Dialog** *(Condition: advancement `lead_leylines:collision_1_nether`)*:
-  > *"Reading massive arcane & cursed-energy spikes since Eldorath fell! Another reality just grazed Bastion Zero—check your Fracture Powers chapter."*
-- **Collision #2 Dialog** *(Condition: advancement `lead_leylines:collision_2_orbital`)*:
-  > *"An extraterrestrial signal just punched through the End! My scanners are prepping an orbital DNA containment slot."*
-- **Act III Dialog** *(Condition: advancement `lead_leylines:act2_sovereigns_crown`)*:
-  > *"Every power you've gathered feeds the Ark Apex Genome. Combine Singulo's rotating black hole with Mekanism Antimatter and compile the New Confluence!"*
+[`bastion_zero.js`](../pack/kubejs/server_scripts/bastion_zero.js) runs once, on the first start of a new world. It asks the terrain generator for heights around the nearest Big Lost City landmark, picks the most level dry site, places the base, carries the foundations down to solid ground, and builds steps from the south gate to the terrain. Then it sets world spawn inside the arrival hall with `spawnRadius 0`. Existing saves are never touched.
+
+## The ward
+
+The same script keeps players safe at spawn:
+
+- Within 56 blocks of the Anchor, no hostile mob can appear by any means, and any that walks in is removed within half a second. Neutral mobs stop attacking.
+- Within 128 blocks, wild hostile spawns are cancelled. Bosses a player summons out there still work.
+
+InControl (`pack/config/incontrol/spawn.json`) also blocks hostile spawns within 96 blocks, but only for mobs that use the normal spawn checks, so it is not enough alone.
+
+In the story this is an open question. Nothing that hunts will cross the wall, and nobody knows why.
+
+## The people
+
+Dialogue lives in the Easy NPC presets under [`data/easy_npc/preset/`](../pack/global_packs/required_data/lead-leylines-fractured-realities/data/easy_npc/preset), and only there. The namespace must stay `easy_npc`. Skins are in `pack/kubejs/assets/kubejs/textures/entity/`; Lyra, Pell, and Ilse use the slim model. All eight wear the same teal armband.
+
+Each conversation opens at `start` and branches through buttons (`OPEN_NAMED_DIALOG`). An entry with an `ADVANCEMENT` condition replaces the opening once the player has earned it; the highest `Priority` wins.
+
+| Advancement | Priority | Mood at the base |
+|---|---|---|
+| `lead_leylines:collision_1_nether` | 10 | Something noticed |
+| `lead_leylines:collision_2_orbital` | 20 | Something is looking back |
+| `lead_leylines:act1_anchor_failed` | 30 | Grief, and doubt about what they were trying to fix |
+| `lead_leylines:act2_sovereigns_crown` | 40 | Quiet, and careful hope |

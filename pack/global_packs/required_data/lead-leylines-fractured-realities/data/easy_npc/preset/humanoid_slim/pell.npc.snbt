@@ -1,0 +1,163 @@
+{
+  PresetMetadata:{author:"Lead and Leylines",category:"Bastion Zero",created:1L,modified:1L,description:"",entityTypeId:"easy_npc:humanoid_slim",name:"Pell",variantType:"ALEX",version:"2.0.0"},
+  data:{
+    id:"easy_npc:humanoid_slim",
+    EasyNPCVersion:3,
+    CustomName:'{"text":"Pell","color":"#e08a3c"}',
+    CustomNameVisible:1b,
+    Invulnerable:1b,
+    PersistenceRequired:1b,
+    Rotation:[0.0f,0.0f],
+    VariantType:"ALEX",
+    SkinData:{Type:"RESOURCE_LOCATION",Texture:"kubejs:textures/entity/pell.png"},
+    HandItems:[{id:"minecraft:iron_pickaxe",count:1},{}],
+    HandDropChances:[0.0f,0.0f],
+    Attributes:[{Name:"minecraft:generic.knockback_resistance",Base:1.0d}],
+    ObjectiveData:{ObjectiveDataSet:[{Type:"LOOK_AT_PLAYER"},{Type:"LOOK_AT_RESET"}]},
+    ActionData:{ActionEventSet:{ON_INTERACTION:[{Type:"OPEN_DEFAULT_DIALOG"}]}},
+    DialogData:{Type:"STANDARD",DialogDataSet:[
+      {
+        Label:"start",
+        Name:"Pell",
+        Priority:0,
+        Texts:[{Text:"Oh! Hi. Don't touch Gerald. Sorry, that's Gerald, on the chain. He's fine. He's just warm. He's been warm since we found him, and he's not plugged into anything, and I try not to think about it after about six o'clock."}],
+        Buttons:[
+          {Label:"b0",Name:"What is Gerald?",Actions:[{Type:"OPEN_NAMED_DIALOG",Cmd:"gerald"}]},
+          {Label:"b1",Name:"How did you get here?",Actions:[{Type:"OPEN_NAMED_DIALOG",Cmd:"here"}]},
+          {Label:"b2",Name:"Can you teach me to build?",Actions:[{Type:"OPEN_NAMED_DIALOG",Cmd:"build"}]}
+        ]
+      },
+      {
+        Label:"gerald",
+        Name:"Pell",
+        Priority:-1,
+        Texts:[{Text:"Half of him's a boiler from my street. I know it is, there's a dent I put there. The other half's from somewhere they don't use bolts. And there's no join! I've looked everywhere. It's like they were always one thing, and somebody only just remembered."}],
+        Buttons:[
+          {Label:"b0",Name:"Is he dangerous?",Actions:[{Type:"OPEN_NAMED_DIALOG",Cmd:"danger"}]},
+          {Label:"b1",Name:"Go back",Actions:[{Type:"OPEN_NAMED_DIALOG",Cmd:"start"}]}
+        ]
+      },
+      {
+        Label:"danger",
+        Name:"Pell",
+        Priority:-1,
+        Texts:[{Text:"He clicks sometimes. I clicked back once, with a spanner. He stopped for a whole day. I think I might have been rude."}],
+        Buttons:[
+          {Label:"b0",Name:"Go back",Actions:[{Type:"OPEN_NAMED_DIALOG",Cmd:"start"}]}
+        ]
+      },
+      {
+        Label:"here",
+        Name:"Pell",
+        Priority:-1,
+        Texts:[{Text:"I was under a boiler. There was this really loud quiet, and then I was under a different boiler. I finished the job before I came out. You're supposed to finish the job."}],
+        Buttons:[
+          {Label:"b0",Name:"Do you miss home?",Actions:[{Type:"OPEN_NAMED_DIALOG",Cmd:"home"}]},
+          {Label:"b1",Name:"Go back",Actions:[{Type:"OPEN_NAMED_DIALOG",Cmd:"start"}]}
+        ]
+      },
+      {
+        Label:"home",
+        Name:"Pell",
+        Priority:-1,
+        Texts:[{Text:"My street's out there. It's really there! You can walk down it. All the doors are the right colour and there's no one in. I go and wind the clocks. If they come back I don't want them to be late for things."}],
+        Buttons:[
+          {Label:"b0",Name:"That's kind of you.",Actions:[{Type:"OPEN_NAMED_DIALOG",Cmd:"kind"}]},
+          {Label:"b1",Name:"Go back",Actions:[{Type:"OPEN_NAMED_DIALOG",Cmd:"start"}]}
+        ]
+      },
+      {
+        Label:"kind",
+        Name:"Pell",
+        Priority:-1,
+        Texts:[{Text:"It's only nine clocks. Well, it was eight. I don't know whose the other one is, but it was stopped, so."}],
+        Buttons:[
+          {Label:"b0",Name:"Go back",Actions:[{Type:"OPEN_NAMED_DIALOG",Cmd:"start"}]},
+          {Label:"b1",Name:"Leave",Actions:[{Type:"CLOSE_DIALOG"}]}
+        ]
+      },
+      {
+        Label:"build",
+        Name:"Pell",
+        Priority:-1,
+        Texts:[{Text:"Start small. Make one dull thing that works. Then make it do the job while you're asleep. Then build something that looks after that. The first morning you wake up and it's all still running? It's the best feeling there is."}],
+        Buttons:[
+          {Label:"b0",Name:"Where do I start?",Actions:[{Type:"OPEN_NAMED_DIALOG",Cmd:"begin"}]},
+          {Label:"b1",Name:"Go back",Actions:[{Type:"OPEN_NAMED_DIALOG",Cmd:"start"}]}
+        ]
+      },
+      {
+        Label:"begin",
+        Name:"Pell",
+        Priority:-1,
+        Texts:[{Text:"Rocks, honestly! Hit rocks, heat rocks, get better rocks. Your journal's got the order. Use my benches if you like, just put the spanners back by size. By size. Vance puts them back by colour."}],
+        Buttons:[
+          {Label:"b0",Name:"Go back",Actions:[{Type:"OPEN_NAMED_DIALOG",Cmd:"start"}]},
+          {Label:"b1",Name:"Leave",Actions:[{Type:"CLOSE_DIALOG"}]}
+        ]
+      },
+      {
+        Label:"c1",
+        Name:"Pell",
+        Priority:10,
+        Conditions:[{Type:"ADVANCEMENT",Name:"lead_leylines:collision_1_nether"}],
+        Texts:[{Text:"Gerald turned round. He's on a chain! He's two tonnes! I came in and he was facing the other wall. I've measured it, and he's pointing exactly at where you were."}],
+        Buttons:[
+          {Label:"b0",Name:"Exactly?",Actions:[{Type:"OPEN_NAMED_DIALOG",Cmd:"c1b"}]},
+          {Label:"b1",Name:"Let's talk about something else.",Actions:[{Type:"OPEN_NAMED_DIALOG",Cmd:"start"}]}
+        ]
+      },
+      {
+        Label:"c1b",
+        Name:"Pell",
+        Priority:-1,
+        Texts:[{Text:"To the inch. I put a blanket on him. I don't know who that was for."}],
+        Buttons:[
+          {Label:"b0",Name:"Leave",Actions:[{Type:"CLOSE_DIALOG"}]}
+        ]
+      },
+      {
+        Label:"c2",
+        Name:"Pell",
+        Priority:20,
+        Conditions:[{Type:"ADVANCEMENT",Name:"lead_leylines:collision_2_orbital"}],
+        Texts:[{Text:"Can I tell you something, and you won't tell Vance? That light up there, it flashes. It's the same as the clicks. It's the same as Gerald. I think he's been trying to answer it this entire time."}],
+        Buttons:[
+          {Label:"b0",Name:"Leave",Actions:[{Type:"CLOSE_DIALOG"}]},
+          {Label:"b1",Name:"Let's talk about something else.",Actions:[{Type:"OPEN_NAMED_DIALOG",Cmd:"start"}]}
+        ]
+      },
+      {
+        Label:"a1",
+        Name:"Pell",
+        Priority:30,
+        Conditions:[{Type:"ADVANCEMENT",Name:"lead_leylines:act1_anchor_failed"}],
+        Texts:[{Text:"He's gone cold. Gerald. I know he's a boiler. I know that. I've been sat with him, and I'm not coming to dinner."}],
+        Buttons:[
+          {Label:"b0",Name:"I'll sit with you.",Actions:[{Type:"OPEN_NAMED_DIALOG",Cmd:"a1b"}]},
+          {Label:"b1",Name:"Let's talk about something else.",Actions:[{Type:"OPEN_NAMED_DIALOG",Cmd:"start"}]}
+        ]
+      },
+      {
+        Label:"a1b",
+        Name:"Pell",
+        Priority:-1,
+        Texts:[{Text:"...Thanks. You can hold the spanner. The big one. It's the one he liked."}],
+        Buttons:[
+          {Label:"b0",Name:"Leave",Actions:[{Type:"CLOSE_DIALOG"}]}
+        ]
+      },
+      {
+        Label:"a2",
+        Name:"Pell",
+        Priority:40,
+        Conditions:[{Type:"ADVANCEMENT",Name:"lead_leylines:act2_sovereigns_crown"}],
+        Texts:[{Text:"Put your hand there. No, there. Feel that? He's warm! And listen, he's not clicking any more. He's ticking. He's ticking like a clock that knows what time it is."}],
+        Buttons:[
+          {Label:"b0",Name:"Leave",Actions:[{Type:"CLOSE_DIALOG"}]},
+          {Label:"b1",Name:"Let's talk about something else.",Actions:[{Type:"OPEN_NAMED_DIALOG",Cmd:"start"}]}
+        ]
+      }
+    ]}
+  }
+}
