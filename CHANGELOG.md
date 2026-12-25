@@ -18,7 +18,7 @@ Minecraft 1.20.1 Forge history lives on branch `forge-1.20.1` (tag `archive/forg
 
 ### Changed
 
-- New title and world-loading background: a gunslinger overlooking glowing leylines that converge on a ruined clockwork citadel. It replaces the old rifles-and-ruins painting.
+- New pixel art background for the title and world-loading screens: the Iron Colossus and a dragon tower over the Anchor, among wrecked machines, ruins, and spellwork. It replaces the old rifles-and-ruins painting.
 - **Bastion Zero** has been rebuilt from scratch as a full research base: an arrival hall, a four-storey archive, a map hall, a laboratory, a workshop, a kitchen and bunks, an infirmary, gardens, and something underneath. New worlds only.
 - The people there no longer explain the story to you. They are as lost as you are, and what they tell you changes as things happen.
 - Datapads, tablets, sealed portals, and world events now hint at the story instead of spelling it out.
