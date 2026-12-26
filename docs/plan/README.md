@@ -1,10 +1,10 @@
 # Lead and Leylines: Fractured Realities — Master Design & Handoff Plan
 
-> **Purpose**: Complete multi-document design specification, implementation ledger, and future roadmap for **Lead and Leylines: Fractured Realities**. Written so any developer or coding agent can step into the repository with full architectural context without reading back through old chat logs.
+Start with [The Night Ferry](story-and-realities.md) for the current story and [Bastion Zero](../bastion-zero-hub.md) for the playable settlement. The [quest map](quests-and-content-map.md) covers 249 quests, including nine optional expeditions. See [progression and gates](progression-and-gates.md) for the Keeper route and the separate travel rules. The original phase reports below record earlier builds.
 
 ---
 
-## 1. High-Level Vision & Design Pillars
+## 1. Original design targets
 
 **Lead and Leylines: Fractured Realities** transforms the modpack into a **500–800+ hour challenging/expert campaign** built around an ongoing dimensional catastrophe:
 
@@ -27,7 +27,7 @@ If you are picking up work on this pack, read in this order:
 
 1. [`AGENTS.md`](../../AGENTS.md) and [`docs/mods/rules.md`](../mods/rules.md) — non-negotiable mod pins, bans, side rules, and repo workflow.
 2. This folder (`docs/plan/`):
-   - Start here ([`README.md`](README.md)) for architecture and current milestone state.
+   - Start here ([`README.md`](README.md)) for architecture and phase history.
    - Read [`implemented-inventory.md`](implemented-inventory.md) for every file created/modified and jar-verified technical quirks so you do not break existing mechanics.
    - Read [`roadmap-and-future-waves.md`](roadmap-and-future-waves.md) for immediate next actions and how to plug in future mod waves.
 3. [`docs/TODO.md`](../TODO.md) and [`docs/mods/deferred.md`](../mods/deferred.md) — open tuning items and held/deferred mods.
@@ -35,7 +35,7 @@ If you are picking up work on this pack, read in this order:
 
 ---
 
-## 3. Implementation Status Dashboard
+## 3. Phase 9 history
 
 | Workstream | Scope | Status | Source of Truth |
 |---|---|---|---|
@@ -53,11 +53,11 @@ If you are picking up work on this pack, read in this order:
 
 | Document | Covers |
 |---|---|
-| [`story-and-realities.md`](story-and-realities.md) | The Fracture lore, tone, all 7 Collided Realities + Fracture Shards, Bastion Zero hub rules, Live Reality Collision hooks, and all 8 collectible Lore items. |
+| [`story-and-realities.md`](story-and-realities.md) | The first watch, the eight residents’ clues, optional surveys and the three-act storyline. |
 | [`bosses-mobs-dungeons.md`](bosses-mobs-dungeons.md) | Complete jar-verified roster of all dimensions, bosses/minibosses, mobs, and 638 structures/dungeons across all installed mods. |
 | [`endgame-tri-act.md`](endgame-tri-act.md) | Full Tri-Act endgame architecture (Act I Repair → Failure Twist → Act II Dominion → Act III Chronos-Singularity Ark → Post-Game), custom items, recipes, Gateways, and flow diagram. |
-| [`progression-and-gates.md`](progression-and-gates.md) | Linear Tiers 0–9 breakdown, all 20 locked dimensions, Armageddon gear tag mappings, Apotheosis World Tier locks, anti-bypass recipe gates, Almost Unified, and `In Control!` rules. |
-| [`quests-and-content-map.md`](quests-and-content-map.md) | FTB Quests chapter groups, all 20 chapters, ID ranges, `&` escaping rule, hidden Collision quest IDs for future waves, and full cross-mod cluster integration map. |
+| [`progression-and-gates.md`](progression-and-gates.md) | Linear Tiers 0–9 breakdown, all 19 travel locks, Armageddon gear tag mappings, Apotheosis World Tier locks, anti-bypass recipe gates, Almost Unified, and `In Control!` rules. |
+| [`quests-and-content-map.md`](quests-and-content-map.md) | FTB Quests chapter groups, all 22 chapters, ID ranges, `&` escaping rule, hidden Collision quest IDs for future waves, and full cross-mod cluster integration map. |
 | [`implemented-inventory.md`](implemented-inventory.md) | Exact file-by-file inventory, Batch 1 mod table, verification results, and jar-verified technical quirks / gotchas for future agents. |
 | [`roadmap-and-future-waves.md`](roadmap-and-future-waves.md) | Actionable next steps: in-game QA checklist, PR/release steps, Ben 10 / anime Collision wave playbook, deferred Batch 2 addons, hub construction, and balance tuning backlog. |
 

@@ -326,8 +326,9 @@
 			tasks: [
 				{
 					id: "1000000000000525"
-					item: { count: 1, id: "armageddon_mod:iron_remote" }
-					type: "item"
+					advancement: "armageddon_mod:iron_remote_advancement"
+					criterion: ""
+					type: "advancement"
 				}
 			]
 			x: 10.0d

@@ -86,6 +86,27 @@
         ]
       },
       {
+        Label:"watch5",
+        Name:"Oren Vash",
+        Priority:5,
+        Conditions:[{Type:"ADVANCEMENT",Name:"armageddon_mod:the_iron_keeper"}],
+        Texts:[{Text:"A boy came in with a sliver of iron in his palm. It slipped out the instant the gate started squeaking. I’ve saved it in a jar."}],
+        Buttons:[
+          {Label:"b0",Name:"For Solis?",Actions:[{Type:"OPEN_NAMED_DIALOG",Cmd:"watch5_more"}]},
+          {Label:"b1",Name:"Something else.",Actions:[{Type:"OPEN_NAMED_DIALOG",Cmd:"start"}]}
+        ]
+      },
+      {
+        Label:"watch5_more",
+        Name:"Oren Vash",
+        Priority:-1,
+        Texts:[{Text:"For the boy. He asked if I could make him a fishhook."}],
+        Buttons:[
+          {Label:"b0",Name:"Go back",Actions:[{Type:"OPEN_NAMED_DIALOG",Cmd:"watch5"}]},
+          {Label:"b1",Name:"Leave",Actions:[{Type:"CLOSE_DIALOG"}]}
+        ]
+      },
+      {
         Label:"c1",
         Name:"Oren Vash",
         Priority:10,

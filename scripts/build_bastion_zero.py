@@ -5,7 +5,7 @@
     python3 scripts/build_bastion_zero.py out.nbt  # writes somewhere else
 
 x is east, z is south, y=0 is the court floor and the Anchor stands at 0,0. The arrival
-hall is south. pack/kubejs/server_scripts/big_lost_city_spawn.js places the result; people
+hall is south. pack/kubejs/server_scripts/bastion_zero.js places the result; people
 and displays come from data/lead_leylines/function/bastion_zero/populate.mcfunction.
 """
 
@@ -175,7 +175,7 @@ def ground():
     # plaza around the Anchor
     for x, z in disc(24):
         d = math.hypot(x, z)
-        ang = math.degrees(math.atan2(z, x)) % 60
+        ang = (math.degrees(math.atan2(z, x)) - 15) % 60
         block = pick(PATH)
         if 13.5 < d <= 14.6 or 21.4 < d <= 22.4:
             block = K + "brick"
@@ -346,7 +346,7 @@ def anchor():
 def emitters():
     """Six pylons leaning over the well. Whatever they do, they do it together."""
     for i in range(6):
-        a = math.radians(i * 60 + 30)
+        a = math.radians(i * 60 + 15)
         ux, uz = math.cos(a), math.sin(a)
         bx, bz = round(15.6 * ux), round(15.6 * uz)
         for dx in (-1, 0, 1):
@@ -568,6 +568,10 @@ def arrival_hall():
     for z in range(31, 41, 3):
         for x in range(-4, 5):
             b(x, 11, z, K + "girder", axis="x")
+    # Leave one skylight bay open. A glass roof makes Minecraft spawn players on top.
+    fill(-1, 11, 38, 1, 11, 39, AIR)
+    for x in (-2, 2):
+        fill(x, 11, 38, x, 11, 39, K + "girder", axis="z")
     # south gate, out into the world
     fill(-4, 0, 43, 4, 0, 48, K + "tile")
     fill(-5, 1, 42, 5, 9, 46, K + "plating")
@@ -1022,7 +1026,7 @@ def commons():
         for y in range(1, 5):
             b(x1, y, z, "stripped_spruce_log", axis="y")
     for z in range(23, 28):
-        b(x1 + 1, 4, z, "supplementaries:awning_cyan", facing="east", bottom=True, slanted=True, waterlogged=False)
+        stairs(x1 + 1, 4, z, "waxed_oxidized_cut_copper_stairs", "west")
     fill(x1 + 1, 0, 24, x1 + 5, 0, 26, PATH)
     # long table laid for more people than are here
     for i, x in enumerate(range(-31, -22)):
@@ -1195,12 +1199,12 @@ def gardens():
     tree(-34, -9, 6, "cherry_leaves", "cherry_log")
     tree(-31, 9, 6, "oak_leaves", "oak_log")
     tree(33, 10, 7, "dark_oak_leaves", "dark_oak_log")
-    tree(-13, 25, 6, "azalea_leaves", "oak_log", 2)
+    tree(-13, 29, 6, "azalea_leaves", "oak_log", 2)
     for y in range(1, 6):  # the one that did not
         b(-37, y, 8, "stripped_birch_log", axis="y")
     b(-38, 4, 8, "stripped_birch_log", axis="x"); b(-37, 6, 9, "stripped_birch_log", axis="z")
     # lamp posts and benches on the roads
-    for x, z in ((4, 24), (-4, 24), (4, -24), (-4, -24), (30, 4), (-30, 4), (30, -4), (-30, -4), (37, 4), (-37, -4), (14, 24), (-15, 21), (15, -23), (-17, -15), (18, 14), (-18, 14), (17, -14)):
+    for x, z in ((4, -24), (-4, -24), (30, 4), (-30, 4), (30, -4), (-30, -4), (37, 4), (-37, -4), (15, -23), (-17, -15), (18, 14), (-18, 14), (17, -14)):
         lamp_post(x, z)
     for x, z, f in ((25, 5, "north"), (-25, 5, "north"), (25, -5, "south"), (-25, -5, "south")):
         for i, sh in ((-1, "left" if f == "north" else "right"), (0, "middle"), (1, "right" if f == "north" else "left")):
@@ -1301,9 +1305,95 @@ def kael_camp():
     lectern(34, 1, 6, "south", BOOKS["patrol"])
 
 
+def ferry_landing():
+    """A strip of Maren's old waterfront, cut clean through the south court."""
+    # The painted line joins the three stations and clears the sightline to the Anchor.
+    for x in range(-18, 18):
+        for z in range(24, 27):
+            if at(x, 1, z) in ("minecraft:short_grass", "minecraft:fern", "minecraft:azure_bluet",
+                              "minecraft:cornflower", "minecraft:oxeye_daisy", "minecraft:allium"):
+                b(x, 1, z, AIR)
+            b(x, 0, z, "spruce_planks" if z != 25 else "yellow_terracotta")
+        if x % 4 == 0:
+            b(x, 0, 25, K + "light")
+    for z in range(26, 35):
+        b(0, 0, z, "yellow_terracotta" if z % 4 else K + "light")
+
+    # A tide pool with a submerged keel, broken moorings and the remains of a bow.
+    for x in range(-17, -6):
+        for z in range(17, 24):
+            if ((x + 12) / 5.3) ** 2 + ((z - 20) / 3.4) ** 2 > 1:
+                continue
+            b(x, -1, z, "prismarine" if (x + z) % 4 else "sea_lantern")
+            b(x, 0, z, "water", level=0)
+            b(x, 1, z, AIR)
+    for x in range(-16, -8):
+        b(x, 0, 20, "stripped_dark_oak_log", axis="x")
+        if x < -12:
+            continue
+        width = min(2, -9 - x)
+        fill(x, 1, 20 - width, x, 1, 20 + width, "spruce_planks")
+        for side in (-1, 1):
+            z = 20 + width * side
+            b(x, 2, z, "dark_oak_planks")
+            slab(x, 3, z, "spruce_slab")
+    b(-9, 3, 20, "stripped_dark_oak_log", axis="y")
+    b(-9, 4, 20, "lantern", hanging=False, waterlogged=False)
+    b(-12, 2, 20, "barrel", facing="up", open=False)
+    for x in (-17, -15, -10, -7):
+        fill(x, 0, 23, x, 1, 23, "stripped_spruce_log", axis="y")
+        if x in (-15, -7):
+            b(x, 2, 23, "lantern", hanging=False, waterlogged=False)
+    lectern(-14, 1, 23, "south", BOOKS["crossing"])
+
+    # High pennants hang clear of the main road. Each half of the pier has its own colour.
+    for side, cloth in ((-1, "cyan"), (1, "orange")):
+        for n in (5, 16):
+            fill(side * n, 1, 23, side * n, 6, 23, "stripped_spruce_log", axis="y")
+            b(side * n, 7, 23, "lantern", hanging=False, waterlogged=False)
+        for n in range(6, 16):
+            h = 6 if n in (6, 7, 14, 15) else 5
+            b(side * n, h, 23, "chain", axis="x", waterlogged=False)
+            if n in (6, 9, 12, 15):
+                b(side * n, h - 1, 23, cloth + "_wool")
+                b(side * n, h - 2, 23, "white_wool")
+            if n in (7, 14):
+                b(side * n, h - 1, 23, "lantern", hanging=True, waterlogged=False)
+
+    # Dry ticket booth in Intake. The first plaque faces the player as they arrive.
+    for x in (-6, -5, -4):
+        b(x, 1, 32, "dark_oak_planks")
+        slab(x, 4, 32, "waxed_weathered_cut_copper_slab")
+        stairs(x, 4, 33, "waxed_weathered_cut_copper_stairs", "north")
+    for x in (-6, -4):
+        fill(x, 2, 32, x, 3, 32, "stripped_spruce_log", axis="y")
+    b(-5, 3, 32, K + "light")
+    sign(-5, 3, 33, "south", "NIGHT FERRY", "03:15", "Ring for", "passage", wood="birch")
+    b(-5, 2, 32, "kubejs:watch_bell", facing="south")
+    sign(-4, 2, 33, "south", "Right-click", "the bell", "with an", "empty hand", wood="birch")
+    for x, glyph, facing in ((-16, "tide", "east"), (16, "spanner", "west")):
+        b(x, 1, 24, K + "plating_riveted")
+        b(x, 2, 24, "kubejs:watch_" + glyph, facing=facing)
+        slab(x, 3, 24, "waxed_exposed_cut_copper_slab")
+    # Directions hang from the door frame, visible as you step out.
+    for x, dest in ((-3, "Commons"), (3, "Workshop")):
+        sign(x, 3, 28, "south", "", "<  " + dest if x < 0 else dest + "  >", "Gold line", wood="birch")
+
+    assert at(-5, 2, 33) == AIR, "bell blocked"
+    for x in range(-15, 16):
+        assert at(x, 2, 24) == AIR, (x, "plaque blocked")
+        assert at(x, 1, 25) == at(x, 2, 25) == AIR, (x, "gold line blocked")
+    for z in range(12, 45):
+        assert at(0, 1, z) == at(0, 2, z) == AIR, (z, "blocked approach")
+
+
 # ---------------------------------------------------------------- words people left lying around
 
 BOOKS = {
+    "crossing": book("Night Ferry", "M. Tull",
+        "LOW WATER RUN\n\nOne bell. Someone waiting.\n\nTwo bells. Boat on its way.\n\nThree bells. Hold the boat. Someone is still coming.",
+        "The last boat went out at a quarter past three. Six on board, counting the baby. I sent down five bowls. Tomas came back for the sixth.",
+        "The kitchen split along the drain. I had the pot. He had the bowl.\n\nI heard three bells.\n\nI have kept the landing lit."),
     "intake": book("Intake Ledger", "The front desk",
         "INTAKE\n\nWrite your name.\nWrite where you are from.\nWrite the last ordinary thing you remember.\n\nDo not correct anyone else's entry. They are not wrong. They are just not from where you are from.",
         "Osk, glazier. A city with nine bridges. I was counting change.\n\nHaldis. The ice road. My dog had stopped to listen to something.\n\nJun Amari. Level 40, Block C. The lift doors opened.",
@@ -1328,7 +1418,7 @@ BOOKS = {
     "listening": book("Night Listening", "Several hands",
         "02:10 Nothing.\n02:40 Nothing.\n03:15 The hum drops a half tone, then comes back. Like someone shifting their weight.",
         "02:10 Nothing.\n03:15 Again. Same minute.\n\nMoved the clock to another room. It still happens at 03:15 by the clock.",
-        "03:14 Decided to hum the note back to it, as a joke.\n\n03:15 It waited for me to finish."),
+        "03:14 Decided to hum the note back to it, as a joke.\n\n03:15 It waited for me to finish. Then three taps against the pipe. Maren ran upstairs."),
     "commons": book("Kitchen Book", "Maren Tull",
         "FEEDING SEVENTY FROM SEVEN KITCHENS\n\nEverybody's gran made a flat bread. Everybody's gran made it properly and all the others make it wrong. Start there. Nobody has ever hit anyone over soup.",
         "Laid seventy-one places by accident Tuesday. Somebody came in out of the rain before I could clear it.\n\nI have laid one extra ever since.",
@@ -1339,7 +1429,8 @@ BOOKS = {
         "I treat what I can reach."),
     "workshop": book("Job Sheet", "Pell",
         "JOB 41: The thing on the chain.\n\nHalf of it's ours. I know that boiler plate, I've burned myself on it. The other half grew. No weld. No seam. The bolts carry on into it like roots.",
-        "It isn't plugged into anything.\n\nIt was warm when they brought it in and it's still warm.\n\nI've named it Gerald so I stop being scared of it."),
+        "It isn't plugged into anything.\n\nIt was warm when they brought it in and it's still warm.\n\nI've named it Gerald so I stop being scared of it.",
+        "JOB 42. Run a wire from the ferry bell to the boiler.\n\nIron contact seized. Brass will do for now.\n\nSomebody keeps writing HOLD in the margin. Maren, is that you?"),
     "patrol": book("Patrol Tally", "Kael",
         "Day. North ridge. Tracks, four toes.\nDay. North ridge. Same tracks, five toes.\n\nNight. Something large walked the whole way round the wall. It did not try the gate. It was pacing us out.",
         "They stop at the light. All of them. Hungry ones too.\n\nThe others are glad of it.\n\nI have hunted my whole life. An animal does not stop at a light. It stops at a bigger animal."),
@@ -1363,6 +1454,8 @@ def build():
     roofscape()
     furnish()
     gardens()
+    ferry_landing()
+    assert all(at(0, y, 38) == AIR for y in range(1, Y_MAX + 1)), "roof above world spawn"
 
 
 def tag(value):

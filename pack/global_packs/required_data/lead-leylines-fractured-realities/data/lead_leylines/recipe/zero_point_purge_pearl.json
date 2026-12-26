@@ -2,9 +2,9 @@
   "type": "gateways:gate_recipe",
   "group": "gateways",
   "pattern": [
-    "RSR",
-    "AKA",
-    "RSR"
+    " S ",
+    "ARK",
+    " S "
   ],
   "key": {
     "R": { "item": "kubejs:reality_recompiler_core" },

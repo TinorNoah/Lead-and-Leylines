@@ -28,7 +28,7 @@
   const FIELD = 128
   const WILD_SPAWNS = ['NATURAL', 'CHUNK_GENERATION', 'PATROL', 'REINFORCEMENT', 'EVENT', 'JOCKEY']
 
-  let ward = null
+  let ward // undefined until the first load or tick after a script reload
 
   // ---- site ----
 
@@ -202,24 +202,29 @@
     server.persistentData.put('ll_bastion_zero', saved)
     setWard(server.persistentData)
     level.setDefaultSpawnPos(new BlockPos(hub.x, hub.y + 1, hub.z + SPAWN_Z), 180.0)
-    // Radius 0 keeps first joins and respawns inside the hall instead of on a roof.
+    // The open skylight above this single column keeps arrivals off the roof.
     server.runCommandSilent('gamerule spawnRadius 0')
 
     let area = `${hub.x - HALF} ${hub.z - HALF} ${hub.x + HALF} ${hub.z + HALF + 48}`
     server.runCommandSilent(`execute in minecraft:overworld run forceload add ${area}`)
-    clearSite(level, hub)
-    server.runCommandSilent(`execute in minecraft:overworld run place template lead_leylines:bastion_zero ${hub.x - HALF} ${hub.y - DEPTH} ${hub.z - HALF}`)
-    joinTerrain(level, hub)
-    server.runCommandSilent(`execute in minecraft:overworld positioned ${hub.x}.0 ${hub.y} ${hub.z}.0 run function lead_leylines:bastion_zero/populate`)
-    server.runCommandSilent(`execute in minecraft:overworld run forceload remove ${area}`)
+    try {
+      clearSite(level, hub)
+      server.runCommandSilent(`execute in minecraft:overworld run place template lead_leylines:bastion_zero ${hub.x - HALF} ${hub.y - DEPTH} ${hub.z - HALF}`)
+      let bell = level.getBlockState(new BlockPos(hub.x - 5, hub.y + 2, hub.z + 32))
+      if (bell.getBlock() != Block.getBlock('kubejs:watch_bell')) throw 'the intake bell is missing'
+      if (groundY(level, hub.x, hub.z + SPAWN_Z) !== hub.y + 1) throw 'the intake skylight is obstructed'
+      joinTerrain(level, hub)
+      server.runCommandSilent(`execute in minecraft:overworld positioned ${hub.x}.0 ${hub.y} ${hub.z}.0 run function lead_leylines:bastion_zero/populate`)
+    } finally {
+      server.runCommandSilent(`execute in minecraft:overworld run forceload remove ${area}`)
+    }
 
     // Whatever still came loose at the edges.
     const sweep = `execute in minecraft:overworld positioned ${hub.x} ${hub.y} ${hub.z} run kill @e[type=item,distance=..90]`
     server.runCommandSilent(sweep)
     server.scheduleInTicks(100, () => server.runCommandSilent(sweep))
 
-    let placed = level.getBlockState(new BlockPos(hub.x, hub.y, hub.z + 35)).getBlock() != Block.getBlock('minecraft:air')
-    if (!placed) throw 'the structure was not placed'
+    server.persistentData.putBoolean('ll_first_watch', true)
     console.info(`[Lead & Leylines] Bastion Zero built at ${hub.x}, ${hub.y}, ${hub.z} (ground spread ${hub.spread})`)
   }
 
@@ -233,6 +238,31 @@
       data.putBoolean('ll_big_lost_city_spawn_set', true)
     } catch (err) {
       console.error('[Lead & Leylines] Bastion Zero setup failed: ' + err)
+    }
+  })
+
+  // New players face south by default even with the world spawn angle set.
+  function faceIntake(event) {
+    const p = event.player
+    if (!ward || !p.level.isOverworld() || !event.server.persistentData.getBoolean('ll_first_watch')) return
+    if (p.getX() === ward.x + 0.5 && p.getZ() === ward.z + SPAWN_Z + 0.5 && p.getY() === ward.y + 1) {
+      p.connection.teleport(p.getX(), p.getY(), p.getZ(), 180, 0)
+    }
+  }
+  PlayerEvents.loggedIn(faceIntake)
+  PlayerEvents.respawned(faceIntake)
+
+  // Don't spend a summon charge or a pearl on an encounter the ward would erase.
+  const summons = [
+    'armageddon_mod:iron_remote', 'armageddon_mod:strange_coin', 'armageddon_mod:emerald_totem',
+    'armageddon_mod:builder_stone', 'armageddon_mod:fiery_wither_skull', 'armageddon_mod:titan_insigna',
+    'armageddon_mod:wanderers_fallen_shard', 'armageddon_mod:the_key_of_doom', 'gateways:gate_pearl',
+  ]
+  BlockEvents.rightClicked(event => {
+    if (!ward || !event.level.isOverworld() || summons.indexOf(String(event.item.id)) < 0) return
+    if (wardDistance(event.block) <= FIELD) {
+      event.player.setStatusMessage(Text.gold('Beyond the ward first. Go 100 blocks past the south gate.'))
+      event.cancel()
     }
   })
 
@@ -266,6 +296,7 @@
 
   // Whatever walks in is turned to smoke; neutral animals just calm down.
   ServerEvents.tick(event => {
+    if (ward === undefined) setWard(event.server.persistentData)
     if (!ward || event.server.getTickCount() % 10 != 0) return
     let level = event.server.overworld()
     let inside = false

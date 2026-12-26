@@ -7,15 +7,16 @@ flowchart TD
     A["Act I: Build 6 Reality Keystones"] --> B["kubejs:leyline_anchor_core + armageddon_mod:the_key_of_doom"]
     B --> C["Gateway: lead_leylines:convergence_breach"]
     C --> D["TWIST: Anchor Shatters -> kubejs:shattered_anchor_fragment"]
-    D -->|"Reveals Act II + Pinnacle + Starlight"| E["Act II: Forge 12 Fracture Seals"]
-    E --> F["kubejs:dormant_sovereigns_crown"]
+    D -->|"Defeat the second form to open Act II"| E["Act II: Forge 12 Fracture Seals"]
+    E -->|Seven Seals| F["kubejs:dormant_sovereigns_crown"]
     F --> G["Gateway: lead_leylines:gauntlet_of_rupture"]
     G --> H["Awaken kubejs:sovereigns_crown"]
     H -->|"Reveals Act III + Unlocks HBM Space"| I["Act III: Build 4 Ark Subsystems"]
+    E -->|Five Seals| I
     I --> J["kubejs:reality_recompiler_core"]
     J --> K["Gateway: lead_leylines:zero_point_purge"]
     K --> L["Earn kubejs:omniversal_core"]
-    L --> M["Post-Game: MI Replicator + RS Creative Controller"]
+    L --> M["Post-Game: MI Replicator"]
 ```
 
 ---
@@ -35,14 +36,15 @@ flowchart TD
 
 ### Step 1B: `kubejs:leyline_anchor_core` → `lead_leylines:convergence_breach`
 
-- **Anchor Core (`lead_leylines:leyline_anchor_core`)**: Combines all 6 Keystones + `modern_industrialization:digital_circuit` + `betterend:aeternium_ingot`. Also acts as a reusable `.keepIngredient` inside `armageddon_mod:the_key_of_doom`.
-- **Gateway Pearl (`lead_leylines:convergence_breach_pearl`)**: Uses `gateways:gate_recipe` with `kubejs:leyline_anchor_core`, `armageddon_mod:the_key_of_doom`, `minecraft:nether_star`, and `minecraft:ender_pearl`.
+- **Anchor Core (`lead_leylines:leyline_anchor_core`)**: Combines all 6 Keystones + two `modern_industrialization:digital_circuit` + `betterend:aeternium_ingot`. Also acts as a reusable `.keepIngredient` inside `armageddon_mod:the_key_of_doom`.
+- **Gateway Pearl (`lead_leylines:convergence_breach_pearl`)**: Uses `gateways:gate_recipe` with `kubejs:leyline_anchor_core`, `armageddon_mod:the_key_of_doom`, two `minecraft:nether_star`, and `minecraft:ender_pearl`.
 - **Gateway Waves (`convergence_breach.json`, size `large`, color `#55FFFF`)**:
   1. Wave 1: `6x minecraft:pillager`, `4x minecraft:vindicator`
   2. Wave 2: `4x born_in_chaos_v1:bonescaller`, `3x born_in_chaos_v1:dark_vortex`
   3. Wave 3: `2x singulo:blade_android`, `2x singulo:gunner_android`
   4. Wave 4: `1x armageddon_mod:bringer_of_doom` (`+50% max_health`, `+25% attack_damage`)
-- **Act I Twist Rewards**: Drops `kubejs:shattered_anchor_fragment` and runs `advancement grant <summoner> only lead_leylines:act1_anchor_failed` (also synced via `PlayerEvents.inventoryChanged('kubejs:shattered_anchor_fragment')`), unlocking **Apotheosis Pinnacle**, revealing **Act II: Dominion**, and opening the **Starlight Frontier** upon slaying The Calamities.
+- The Gateway ends with the first form and awards the Shattered Anchor Fragment and `lead_leylines:act1_anchor_failed`. The latter supplies the Keeper condition for Pinnacle. Stay in the arena. The Bringer returns after about ten seconds.
+- Defeating `armageddon_mod:bringer_of_doom_p_2` starts world Hardmode. A direct Key summon can do that too. The Act I finale quest also requires the fragment, the collapse and the native second-form advancement `armageddon_mod:bringer_od_doom_advancement`. The Calamities still guard Starlight.
 
 ---
 
@@ -50,7 +52,7 @@ flowchart TD
 
 ### Step 2A: Twelve Fracture Seals (`kubejs:fracture_seal_*`)
 
-Each Seal preserves its Keeper relic via `.keepIngredient(relicId)` and binds mastery from its corresponding content mods:
+Each Seal uses one Keeper relic. It returns after crafting. In the last column, bring four of the first material and two of each of the others.
 
 | Seal (`kubejs:*`) | Keeper Relic | Cross-Mod Catalysts |
 |---|---|---|
@@ -70,7 +72,7 @@ Each Seal preserves its Keeper relic via `.keepIngredient(relicId)` and binds ma
 ### Step 2B: `kubejs:dormant_sovereigns_crown` → `lead_leylines:gauntlet_of_rupture`
 
 - **Dormant Crown (`lead_leylines:dormant_sovereigns_crown_ritual`)**: Shapeless binding of `fracture_seal_{iron,netherite,elvenite,calamity,blood,zenith,oblivion}` + `forbidden_arcanus:eternal_stella` + `armageddon_mod:seal_of_cataclysm`. *(Remaining Seals `gold`, `emerald`, `diamond`, `voiderite`, and `doom` are mandatory ingredients in Act III Ark Subsystems so every single Seal is used!)*
-- **Gateway Pearl (`lead_leylines:gauntlet_of_rupture_pearl`)**: Uses `kubejs:dormant_sovereigns_crown`, `armageddon_mod:the_corrupted_tear`, `forbidden_arcanus:eternal_stella`, and `minecraft:ender_pearl`.
+- **Gateway Pearl (`lead_leylines:gauntlet_of_rupture_pearl`)**: Uses `kubejs:dormant_sovereigns_crown`, two `armageddon_mod:the_corrupted_tear`, `forbidden_arcanus:eternal_stella`, and `minecraft:ender_pearl`.
 - **Gateway Waves (`gauntlet_of_rupture.json`, size `large`, color `#AA00FF`)**:
   1. Wave 1: `2x fdbosses:fire_malkuth_warrior`, `2x fdbosses:ice_malkuth_warrior`
   2. Wave 2: `armageddon_mod:the_famine`, `armageddon_mod:the_chaos`, `armageddon_mod:the_discord`
@@ -93,8 +95,8 @@ Each Seal preserves its Keeper relic via `.keepIngredient(relicId)` and binds ma
 
 ### Step 3B: `kubejs:reality_recompiler_core` → `lead_leylines:zero_point_purge`
 
-- **Reality Recompiler Core (`lead_leylines:reality_recompiler_core`)**: Combines all 4 Ark Subsystems + `singulo:artificial_star_core` + `mekanism:pellet_antimatter` + `modern_industrialization:quantum_circuit` + kept `kubejs:sovereigns_crown`.
-- **Gateway Pearl (`lead_leylines:zero_point_purge_pearl`)**: Uses `kubejs:reality_recompiler_core`, `singulo:artificial_star_core`, `mekanism:pellet_antimatter`, and `minecraft:ender_pearl`.
+- **Reality Recompiler Core (`lead_leylines:reality_recompiler_core`)**: Combines all 4 Ark Subsystems + `singulo:artificial_star_core` + two `mekanism:pellet_antimatter` + `modern_industrialization:quantum_circuit` + kept `kubejs:sovereigns_crown`.
+- **Gateway Pearl (`lead_leylines:zero_point_purge_pearl`)**: Uses `kubejs:reality_recompiler_core`, two `singulo:artificial_star_core`, `mekanism:pellet_antimatter`, and `minecraft:ender_pearl`.
 - **Gateway Waves (`zero_point_purge.json`, size `large`, color `#FFAA00`)**:
   1. Wave 1: `2x singulo:axe_android`, `2x singulo:bit_android`, `3x celestech:combat_drone`
   2. Wave 2: `1x armageddon_mod:zoranth_newborn_of_the_zenith`, `1x armageddon_mod:sanghor_lord_of_blood`
@@ -103,5 +105,4 @@ Each Seal preserves its Keeper relic via `.keepIngredient(relicId)` and binds ma
 
 ### Step 3C: Post-Game Mastery Unlocks
 
-- `modern_industrialization:replicator` (`lead_leylines:postgame_mi_replicator`): Requires kept `kubejs:omniversal_core` + `mekanism:pellet_antimatter` + `modern_industrialization:quantum_machine_hull` + `modern_industrialization:singularity` + `replication:replicator`.
-- `refinedstorage:creative_controller` (`lead_leylines:postgame_rs_creative_controller`): Requires kept `kubejs:omniversal_core` + `advanced_ae:quantum_core` + `modern_industrialization:quantum_circuit` + `refinedstorage:controller`.
+- `modern_industrialization:replicator` (`lead_leylines:postgame_mi_replicator`): Requires one reusable `kubejs:omniversal_core` + `mekanism:pellet_antimatter` + two `modern_industrialization:quantum_machine_hull` + `modern_industrialization:singularity` + `replication:replicator`.

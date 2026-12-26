@@ -191,7 +191,7 @@ export const ISLAND_REALMS: IslandRealm[] = [
     tier: "Tier 0",
     name: "Overworld",
     gate: "Open from day one",
-    text: "You start at Bastion Zero, a hub in a ruined city with an armory, an observatory and four people to talk to.",
+    text: "Eight survivors run a research station around a strange stone. At 03:15 a ferry bell rings under the floor. Ask Vance for the night watch.",
     cube: ["#97a04e", "#8a6442", "#6d4e33"],
   },
   {
@@ -208,7 +208,7 @@ export const ISLAND_REALMS: IslandRealm[] = [
     tier: "Tier 3",
     name: "The Nether",
     gate: "Beat Eldorath",
-    text: "BetterNether terrain, with brimstone, fire dragons and pockets of crude oil.",
+    text: "Hunt fire dragons among the brimstone. Watch for the Gate of Hades over the lava sea if you take Ilse’s Underworld survey.",
     keeper: "eldorath",
     cube: ["#ff8a2a", "#8a3831", "#5f2422"],
   },

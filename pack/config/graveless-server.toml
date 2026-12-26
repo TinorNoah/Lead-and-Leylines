@@ -1,0 +1,5 @@
+[protection]
+	protection_enabled = true
+	protection_range = 20
+	protection_duration = 10
+	protection_linger = 3

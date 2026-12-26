@@ -97,6 +97,69 @@
         ]
       },
       {
+        Label:"watch2",
+        Name:"Pell",
+        Priority:2,
+        Conditions:[{Type:"ADVANCEMENT",Name:"lead_leylines:watch_bell"}],
+        Texts:[{Text:"I followed that cable right under the floor. It ends in a fist. Here, look what it did to my pliers."}],
+        Buttons:[
+          {Label:"b0",Name:"Can we open it?",Actions:[{Type:"OPEN_NAMED_DIALOG",Cmd:"watch2_more"}]},
+          {Label:"b1",Name:"Something else.",Actions:[{Type:"OPEN_NAMED_DIALOG",Cmd:"start"}]}
+        ]
+      },
+      {
+        Label:"watch2_more",
+        Name:"Pell",
+        Priority:-1,
+        Texts:[{Text:"Copper still works. Brass too. If we send the call far enough outside the wall, whatever’s hanging on might come out to answer."}],
+        Buttons:[
+          {Label:"b0",Name:"Go back",Actions:[{Type:"OPEN_NAMED_DIALOG",Cmd:"watch2"}]},
+          {Label:"b1",Name:"Leave",Actions:[{Type:"CLOSE_DIALOG"}]}
+        ]
+      },
+      {
+        Label:"watch5",
+        Name:"Pell",
+        Priority:5,
+        Conditions:[{Type:"ADVANCEMENT",Name:"armageddon_mod:the_iron_keeper"}],
+        Texts:[{Text:"I put the wire back. Now I’ve got a woman selling tickets inside my boiler. Try the spanner plate by the orange flags. Go on, I want a second opinion."}],
+        Buttons:[
+          {Label:"b0",Name:"What did she say?",Actions:[{Type:"OPEN_NAMED_DIALOG",Cmd:"watch5_more"}]},
+          {Label:"b1",Name:"Something else.",Actions:[{Type:"OPEN_NAMED_DIALOG",Cmd:"start"}]}
+        ]
+      },
+      {
+        Label:"watch5_more",
+        Name:"Pell",
+        Priority:-1,
+        Texts:[{Text:"Six to cross. Five paid. One carried. It goes round and round. Only the price changes."}],
+        Buttons:[
+          {Label:"b0",Name:"Go back",Actions:[{Type:"OPEN_NAMED_DIALOG",Cmd:"watch5"}]},
+          {Label:"b1",Name:"Leave",Actions:[{Type:"CLOSE_DIALOG"}]}
+        ]
+      },
+      {
+        Label:"watch8",
+        Name:"Pell",
+        Priority:8,
+        Conditions:[{Type:"ADVANCEMENT",Name:"armageddon_mod:the_gold_keeper"}],
+        Texts:[{Text:"The wire’s gone quiet. Down at the landing the needle’s going back and forth, nice and slow. Like a boat tied up."}],
+        Buttons:[
+          {Label:"b0",Name:"Can you get it back?",Actions:[{Type:"OPEN_NAMED_DIALOG",Cmd:"watch8_more"}]},
+          {Label:"b1",Name:"Something else.",Actions:[{Type:"OPEN_NAMED_DIALOG",Cmd:"start"}]}
+        ]
+      },
+      {
+        Label:"watch8_more",
+        Name:"Pell",
+        Priority:-1,
+        Texts:[{Text:"I could pull. But I’d want to know what’s tied to the other end first."}],
+        Buttons:[
+          {Label:"b0",Name:"Go back",Actions:[{Type:"OPEN_NAMED_DIALOG",Cmd:"watch8"}]},
+          {Label:"b1",Name:"Leave",Actions:[{Type:"CLOSE_DIALOG"}]}
+        ]
+      },
+      {
         Label:"c1",
         Name:"Pell",
         Priority:10,

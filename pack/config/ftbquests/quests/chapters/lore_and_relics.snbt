@@ -114,7 +114,7 @@
 			y: 0.0d
 		}
 		{
-			dependencies: ["2000000000001191"]
+			dependencies: ["2000000000001191", "200000000000109C"]
 			hide_until_deps_complete: true
 			id: "2000000000001194"
 			rewards: [
@@ -158,7 +158,7 @@
 			y: 0.0d
 		}
 		{
-			dependencies: ["2000000000001197"]
+			dependencies: ["2000000000001197", "20000000000010DB"]
 			hide_until_deps_complete: true
 			id: "200000000000119A"
 			rewards: [
@@ -312,4 +312,4 @@
 			y: 2.5d
 		}
 	]
-}}
+}

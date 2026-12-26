@@ -1,0 +1,5 @@
+[BehaviorSettings]
+	canBreakGlass = false
+
+[LootSettings]
+	weaponDropChance = 0.0

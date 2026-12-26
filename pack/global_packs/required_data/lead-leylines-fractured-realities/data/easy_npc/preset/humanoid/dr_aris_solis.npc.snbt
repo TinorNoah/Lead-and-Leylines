@@ -96,6 +96,27 @@
         ]
       },
       {
+        Label:"watch8",
+        Name:"Dr. Aris Solis",
+        Priority:8,
+        Conditions:[{Type:"ADVANCEMENT",Name:"armageddon_mod:the_gold_keeper"}],
+        Texts:[{Text:"I filled a dish with water from the landing and left it on the sill. The tide went out at half past five. In the dish."}],
+        Buttons:[
+          {Label:"b0",Name:"Can you trace it?",Actions:[{Type:"OPEN_NAMED_DIALOG",Cmd:"watch8_more"}]},
+          {Label:"b1",Name:"Something else.",Actions:[{Type:"OPEN_NAMED_DIALOG",Cmd:"start"}]}
+        ]
+      },
+      {
+        Label:"watch8_more",
+        Name:"Dr. Aris Solis",
+        Priority:-1,
+        Texts:[{Text:"I could try. I’d like a sample from under the ice on another world. Ilse has the survey sheets. I’ll lend you my good bottles."}],
+        Buttons:[
+          {Label:"b0",Name:"Go back",Actions:[{Type:"OPEN_NAMED_DIALOG",Cmd:"watch8"}]},
+          {Label:"b1",Name:"Leave",Actions:[{Type:"CLOSE_DIALOG"}]}
+        ]
+      },
+      {
         Label:"c1",
         Name:"Dr. Aris Solis",
         Priority:10,

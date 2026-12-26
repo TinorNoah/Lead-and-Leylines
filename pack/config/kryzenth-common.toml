@@ -1,0 +1,8 @@
+[meteors]
+	craterRadius = 3
+	meteorsPerShowerNight = 2
+
+[meteor_shower_vanilla_ores]
+	weightDiamond = 0
+	weightEmerald = 0
+	netheriteChance = 0.0

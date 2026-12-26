@@ -20,7 +20,7 @@
         Label:"start",
         Name:"Commander Vance",
         Priority:0,
-        Texts:[{Text:"Easy. Sit down if you need to, most people do. Don't try to work out how you got here, it only gives you a headache. You're inside a wall, nobody's going to hurt you, and there's soup. That's the whole speech."}],
+        Texts:[{Text:"Sit a minute. Your hands will come right. We’re calling this place Bastion Zero. I’m Vance. If you can manage a pencil, I could use a second witness."}],
         Buttons:[
           {Label:"b0",Name:"Where am I?",Actions:[{Type:"OPEN_NAMED_DIALOG",Cmd:"where"}]},
           {Label:"b1",Name:"What happened to the world?",Actions:[{Type:"OPEN_NAMED_DIALOG",Cmd:"what"}]},
@@ -100,7 +100,7 @@
         Label:"job",
         Name:"Commander Vance",
         Priority:-1,
-        Texts:[{Text:"Same as everyone. Get on your feet, make yourself useful, and tell us what you see. You came in with a journal, start there. We've all been staring at this for so long we've stopped noticing things. You haven't."}],
+        Texts:[{Text:"Take the night watch. Try the bell on the booth over there, empty hand. Write down what you hear before you ask Maren. I need two accounts I can trust."}],
         Buttons:[
           {Label:"b0",Name:"Is it safe outside?",Actions:[{Type:"OPEN_NAMED_DIALOG",Cmd:"safe"}]},
           {Label:"b1",Name:"I'll look around.",Actions:[{Type:"CLOSE_DIALOG"}]},
@@ -114,6 +114,69 @@
         Texts:[{Text:"No. Inside the wall, yes. Nothing with teeth has ever crossed it, and I'd love to take the credit. Build something with a door before dark, and don't stay out to be brave."}],
         Buttons:[
           {Label:"b0",Name:"Go back",Actions:[{Type:"OPEN_NAMED_DIALOG",Cmd:"job"}]},
+          {Label:"b1",Name:"Leave",Actions:[{Type:"CLOSE_DIALOG"}]}
+        ]
+      },
+      {
+        Label:"watch2",
+        Name:"Commander Vance",
+        Priority:2,
+        Conditions:[{Type:"ADVANCEMENT",Name:"lead_leylines:watch_bell"}],
+        Texts:[{Text:"Three. Good. I was beginning to think I’d counted the echo. The woman who came running the first night is Maren. Gold line to your left as you leave this hall."}],
+        Buttons:[
+          {Label:"b0",Name:"How many nights?",Actions:[{Type:"OPEN_NAMED_DIALOG",Cmd:"watch2_more"}]},
+          {Label:"b1",Name:"Something else.",Actions:[{Type:"OPEN_NAMED_DIALOG",Cmd:"start"}]}
+        ]
+      },
+      {
+        Label:"watch2_more",
+        Name:"Commander Vance",
+        Priority:-1,
+        Texts:[{Text:"Nine. I took the clapper out on the third. I’ve got it here in my pocket."}],
+        Buttons:[
+          {Label:"b0",Name:"Go back",Actions:[{Type:"OPEN_NAMED_DIALOG",Cmd:"watch2"}]},
+          {Label:"b1",Name:"Leave",Actions:[{Type:"CLOSE_DIALOG"}]}
+        ]
+      },
+      {
+        Label:"watch5",
+        Name:"Commander Vance",
+        Priority:5,
+        Conditions:[{Type:"ADVANCEMENT",Name:"armageddon_mod:the_iron_keeper"}],
+        Texts:[{Text:"That squeak? It’s the hinge on the south gate. You’d think a man could get tired of a noise like that. I’ve been opening it all morning."}],
+        Buttons:[
+          {Label:"b0",Name:"Any more bells?",Actions:[{Type:"OPEN_NAMED_DIALOG",Cmd:"watch5_more"}]},
+          {Label:"b1",Name:"Something else.",Actions:[{Type:"OPEN_NAMED_DIALOG",Cmd:"start"}]}
+        ]
+      },
+      {
+        Label:"watch5_more",
+        Name:"Commander Vance",
+        Priority:-1,
+        Texts:[{Text:"No. Pell thinks she’s got speech coming down the wire. Tell her I’ll sign for whatever she needs."}],
+        Buttons:[
+          {Label:"b0",Name:"Go back",Actions:[{Type:"OPEN_NAMED_DIALOG",Cmd:"watch5"}]},
+          {Label:"b1",Name:"Leave",Actions:[{Type:"CLOSE_DIALOG"}]}
+        ]
+      },
+      {
+        Label:"watch8",
+        Name:"Commander Vance",
+        Priority:8,
+        Conditions:[{Type:"ADVANCEMENT",Name:"armageddon_mod:the_gold_keeper"}],
+        Texts:[{Text:"I went to put six more names in the book. I got as far as drawing the lines."}],
+        Buttons:[
+          {Label:"b0",Name:"Keep them blank.",Actions:[{Type:"OPEN_NAMED_DIALOG",Cmd:"watch8_more"}]},
+          {Label:"b1",Name:"Something else.",Actions:[{Type:"OPEN_NAMED_DIALOG",Cmd:"start"}]}
+        ]
+      },
+      {
+        Label:"watch8_more",
+        Name:"Commander Vance",
+        Priority:-1,
+        Texts:[{Text:"I will. And I’ll leave the lamp on. Ilse has a list of crossings for you, if you’re going out again."}],
+        Buttons:[
+          {Label:"b0",Name:"Go back",Actions:[{Type:"OPEN_NAMED_DIALOG",Cmd:"watch8"}]},
           {Label:"b1",Name:"Leave",Actions:[{Type:"CLOSE_DIALOG"}]}
         ]
       },

@@ -1,0 +1,250 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "circle"
+	filename: "field_surveys"
+	group: "2000000000000070"
+	icon: { count: 1, id: "minecraft:spyglass" }
+	id: "2600000000000000"
+	images: [ ]
+	order_index: 1
+	quest_links: [
+		{ id: "2600000000000001", linked_quest: "2000000000001016", x: 0.0d, y: -4.5d }
+		{ id: "2600000000000002", linked_quest: "2000000000001040", x: 0.0d, y: -1.5d }
+		{ id: "2600000000000003", linked_quest: "2000000000001050", x: 0.0d, y: 1.5d }
+		{ id: "2600000000000004", linked_quest: "200000000000107E", x: 0.0d, y: 4.5d }
+	]
+	quests: [
+		{
+			dependencies: ["2000000000001016"]
+			icon: { count: 1, id: "patakos_bosses:crystal_key" }
+			id: "2600000000000010"
+			optional: true
+			rewards: [
+				{
+					auto: "disabled"
+					count: 6
+					id: "2600000000000012"
+					item: { count: 1, id: "minecraft:golden_carrot" }
+					type: "item"
+				}
+				{ auto: "disabled", id: "2600000000000013", type: "xp", xp: 75 }
+			]
+			tasks: [
+				{
+					dimension: "patakos_bosses:colossus_lair"
+					id: "2600000000000011"
+					type: "dimension"
+				}
+			]
+			x: 2.5d
+			y: -5.5d
+		}
+		{
+			dependencies: ["2000000000001016"]
+			icon: { count: 1, id: "excessive_utilities:last_millennium_portal" }
+			id: "2600000000000020"
+			optional: true
+			rewards: [
+				{
+					auto: "disabled"
+					count: 24
+					id: "2600000000000022"
+					item: { count: 1, id: "minecraft:scaffolding" }
+					type: "item"
+				}
+				{ auto: "disabled", id: "2600000000000023", type: "xp", xp: 75 }
+			]
+			tasks: [
+				{
+					advancement: "excessive_utilities:guide/tlm"
+					criterion: ""
+					id: "2600000000000021"
+					type: "advancement"
+				}
+			]
+			x: 2.5d
+			y: -3.5d
+		}
+		{
+			dependencies: ["2000000000001040"]
+			icon: { count: 1, id: "kryzenth:cerberus_heart" }
+			id: "2600000000000030"
+			optional: true
+			rewards: [
+				{
+					auto: "disabled"
+					count: 2
+					id: "2600000000000032"
+					item: { count: 1, id: "minecraft:golden_apple" }
+					type: "item"
+				}
+				{ auto: "disabled", id: "2600000000000033", type: "xp", xp: 100 }
+			]
+			tasks: [
+				{
+					dimension: "kryzenth:underworld"
+					id: "2600000000000031"
+					type: "dimension"
+				}
+			]
+			x: 2.5d
+			y: -1.5d
+		}
+		{
+			dependencies: ["2600000000000030"]
+			icon: { count: 1, id: "kryzenth:heart_altar" }
+			id: "2600000000000040"
+			optional: true
+			rewards: [
+				{
+					auto: "disabled"
+					count: 6
+					id: "2600000000000042"
+					item: { count: 1, id: "minecraft:ender_pearl" }
+					type: "item"
+				}
+				{ auto: "disabled", id: "2600000000000043", type: "xp", xp: 150 }
+			]
+			tasks: [
+				{
+					advancement: "kryzenth:enter_abyss"
+					criterion: ""
+					id: "2600000000000041"
+					type: "advancement"
+				}
+			]
+			x: 5.0d
+			y: -1.5d
+		}
+		{
+			dependencies: ["2000000000001050"]
+			icon: { count: 1, id: "excessive_utilities:depths_portal" }
+			id: "2600000000000050"
+			optional: true
+			rewards: [
+				{
+					auto: "disabled"
+					count: 48
+					id: "2600000000000052"
+					item: { count: 1, id: "minecraft:torch" }
+					type: "item"
+				}
+				{ auto: "disabled", id: "2600000000000053", type: "xp", xp: 100 }
+			]
+			tasks: [
+				{
+					advancement: "excessive_utilities:guide/depths"
+					criterion: ""
+					id: "2600000000000051"
+					type: "advancement"
+				}
+			]
+			x: 2.5d
+			y: 0.5d
+		}
+		{
+			dependencies: ["2000000000001050"]
+			icon: { count: 1, id: "theoreticalsciences:cryogenic_lander" }
+			id: "2600000000000060"
+			optional: true
+			rewards: [
+				{
+					auto: "disabled"
+					count: 8
+					id: "2600000000000062"
+					item: { count: 1, id: "minecraft:glass_bottle" }
+					type: "item"
+				}
+				{ auto: "disabled", id: "2600000000000063", type: "xp", xp: 125 }
+			]
+			tasks: [
+				{
+					advancement: "theoreticalsciences:titan_arrival"
+					criterion: ""
+					id: "2600000000000061"
+					type: "advancement"
+				}
+			]
+			x: 2.5d
+			y: 2.5d
+		}
+		{
+			dependencies: ["2600000000000060"]
+			icon: { count: 1, id: "theoreticalsciences:cryobot" }
+			id: "2600000000000070"
+			optional: true
+			rewards: [
+				{
+					auto: "disabled"
+					count: 8
+					id: "2600000000000072"
+					item: { count: 1, id: "minecraft:prismarine_shard" }
+					type: "item"
+				}
+				{ auto: "disabled", id: "2600000000000073", type: "xp", xp: 150 }
+			]
+			tasks: [
+				{
+					advancement: "theoreticalsciences:ocean_arrival"
+					criterion: ""
+					id: "2600000000000071"
+					type: "advancement"
+				}
+			]
+			x: 5.0d
+			y: 2.5d
+		}
+		{
+			dependencies: ["2600000000000070"]
+			icon: { count: 1, id: "theoreticalsciences:bathyscaphe" }
+			id: "2600000000000080"
+			optional: true
+			rewards: [
+				{
+					auto: "disabled"
+					count: 8
+					id: "2600000000000082"
+					item: { count: 1, id: "minecraft:sea_lantern" }
+					type: "item"
+				}
+				{ auto: "disabled", id: "2600000000000083", type: "xp", xp: 175 }
+			]
+			tasks: [
+				{
+					advancement: "theoreticalsciences:hadal_arrival"
+					criterion: ""
+					id: "2600000000000081"
+					type: "advancement"
+				}
+			]
+			x: 7.5d
+			y: 2.5d
+		}
+		{
+			dependencies: ["200000000000107E"]
+			icon: { count: 1, id: "theoreticalsciences:fuelled_crew_capsule" }
+			id: "2600000000000090"
+			optional: true
+			rewards: [
+				{
+					auto: "disabled"
+					count: 12
+					id: "2600000000000092"
+					item: { count: 1, id: "minecraft:golden_carrot" }
+					type: "item"
+				}
+				{ auto: "disabled", id: "2600000000000093", type: "xp", xp: 150 }
+			]
+			tasks: [
+				{
+					advancement: "theoreticalsciences:orbit_arrival"
+					criterion: ""
+					id: "2600000000000091"
+					type: "advancement"
+				}
+			]
+			x: 2.5d
+			y: 4.5d
+		}
+	]
+}
