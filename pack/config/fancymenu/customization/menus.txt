@@ -1,0 +1,25 @@
+type = fancymenu_layout
+
+layout-meta {
+  identifier = %fancymenu:universal_layout%
+  is_enabled = true
+  render_custom_elements_behind_vanilla = true
+  widget_identifier_revision = 2
+  layout_index = 0
+  universal_layout_blacklist = title_screen;level_loading_screen;receiving_level_screen;progress_screen;generic_dirt_message_screen;
+  [loading_requirement_container_meta:ll-menus] = [groups:][instances:ll-no-world;]
+  [loading_requirement:fancymenu_loading_requirement_is_world_loaded][requirement_mode:if_not][req_id:ll-no-world] = 
+}
+
+customization {
+  action = backgroundoptions
+  keepaspectratio = true
+}
+
+menu_background {
+  background_type = image
+  instance_identifier = ll-menu-picture
+  show_background = true
+  image_path = [source:location]lead_leylines_menu:textures/title_dim.png
+  parallax = false
+}

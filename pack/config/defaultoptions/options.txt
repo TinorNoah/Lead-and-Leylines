@@ -4,4 +4,4 @@ mipmapLevels:4
 maxFps:120
 enableVsync:true
 entityDistanceScaling:1.0
-darkMojangStudiosBackground:false
+darkMojangStudiosBackground:true

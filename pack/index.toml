@@ -45,8 +45,20 @@ file = "config/celestial_configs/celestial_artifacts-server.toml"
 hash = "14bb183056de549292d165e7f5a8d3bbcf7c28513389fb889e95ca5b68637c9e"
 
 [[files]]
+file = "config/checkengine-pack.properties"
+hash = "9546eb44f19c45758cd2bcbb66eca5c1f75819d19506bbe599b9e54b41ac8f32"
+
+[[files]]
 file = "config/chunksending.json"
 hash = "bd6d15b8e778eb337e6dc5680b44c90a8ba473a26011eecf50a88b7b3c2bf9df"
+
+[[files]]
+file = "config/colourfuleverywhere-client.toml"
+hash = "87c57febe01b64e0e7a7a7e16073b397d7a12c41f61cae6639677ac39a97e0ac"
+
+[[files]]
+file = "config/create-client.toml"
+hash = "a3f01fb40180fbf1028f54a494b1166f2e3aff1b4eb5c2e936f97977b5f8b2be"
 
 [[files]]
 file = "config/defaultoptions/extra/config/entityculling.json"
@@ -70,7 +82,11 @@ hash = "16bf36a88a70844baebe0d492fd93c009e0b762abbe1c2721e74585b6cc84827"
 
 [[files]]
 file = "config/defaultoptions/options.txt"
-hash = "81902c6a39f6c04d6417dbca50c4f936d95dde6f9e8465b0076bcc6afb20f77d"
+hash = "9e2f38e4fcd52d15de7c588bf6217329812ad87d7841fd2f6c701a59ec3b75a8"
+
+[[files]]
+file = "config/dungeonconfig/dungeonconfig.json5"
+hash = "f178d47479da346d9e091a2678c54c3ab776f1bc1590f5631434ba4261fb3702"
 
 [[files]]
 file = "config/entity_model_features.json"
@@ -79,6 +95,62 @@ hash = "e8a9765227148e6008255c5be7df4068dcd53f3c0aeeeaa49fcf381f2ef9e6df"
 [[files]]
 file = "config/f22raptor-server.toml"
 hash = "387d1c05c8997c611909f2df67f3c52b977469892f7eecd1b175c42a291fa25e"
+
+[[files]]
+file = "config/fancymenu/assets/lead_leylines/fade.png"
+hash = "7870b74902487f7479aa82c09f0d63deeea0899a81c325a594984e424880a5a7"
+
+[[files]]
+file = "config/fancymenu/assets/lead_leylines/logo.png"
+hash = "a44c88eb77bffff0a82b8d4ee08e6ae3548ad3ef571f04c9613c588c19bc92e7"
+
+[[files]]
+file = "config/fancymenu/assets/lead_leylines/progress_fill.png"
+hash = "f87179d1b0a87b5a1d084953c868d2001898531b6f2cb4ff35fedc00b98037c5"
+
+[[files]]
+file = "config/fancymenu/assets/lead_leylines/progress_frame.png"
+hash = "c872b561418dbc8c02b5d83e8b6528b7b28d26503f09756158883ea199a99a33"
+
+[[files]]
+file = "config/fancymenu/assets/lead_leylines/start.png"
+hash = "cd14552ee52a69a7cd53bb5a8b4dee806d2702b98b2eee7b9899c1a57e46a482"
+
+[[files]]
+file = "config/fancymenu/customizablemenus.txt"
+hash = "605271045b94d459c5e6e52236b55156bc1ef84ec3bc4e30e10284ddce9e9fc8"
+
+[[files]]
+file = "config/fancymenu/customization/game_start.txt"
+hash = "8f24a850f27f1396e3d1912d708c4a76ae75acb7b6ded065a44c6f425c5a733c"
+
+[[files]]
+file = "config/fancymenu/customization/level_loading.txt"
+hash = "8f253178b61601be84326c9017ff00f8dc6ad2c9ee12f6de47e5c9ba9d1caf35"
+
+[[files]]
+file = "config/fancymenu/customization/menus.txt"
+hash = "8ef6c7e594d487d6db9004f2a8b604a5bb44881dc1fb790961bf3bbcdbe7c007"
+
+[[files]]
+file = "config/fancymenu/customization/message.txt"
+hash = "2bc25f6e425517d2c5aee48ffcadf530ea3c28658400d5397908a2631b877e6b"
+
+[[files]]
+file = "config/fancymenu/customization/progress.txt"
+hash = "5432bbda87f544d330f0360362a9bd0a50e35964ffac2c7f3c3decc59668fd47"
+
+[[files]]
+file = "config/fancymenu/customization/receiving_level.txt"
+hash = "441e6b21161a27d5a61d227596037ef9472de6c41ed54f31599aa6e519563701"
+
+[[files]]
+file = "config/fancymenu/customization/title_screen.txt"
+hash = "b39183f70b381044b1f739e8a398f7e01cd9bc00bd8abde363906e26d590a786"
+
+[[files]]
+file = "config/fancymenu/options.txt"
+hash = "facaaa7fd3c1ee901d2f821e9af4f640c75ebb7ad48d804dfda7b0ea64df6d5c"
 
 [[files]]
 file = "config/ferritecore-mixin.toml"
@@ -273,16 +345,12 @@ file = "config/ryzergen-common.toml"
 hash = "e366e8e5f76bf982d61bae8d284b1861a4ce01ffc2ba380b63982a0f2080364a"
 
 [[files]]
-file = "config/serilum/simplemenu.json"
-hash = "91f234b4308f6116016fc080c8cc775cefa270b00bd13ed966e8b252f38d83ea"
-
-[[files]]
-file = "config/serilum/simplemenu/background/background.png"
-hash = "46e2a37a3e53f87267c6a5a61eff38334e65a38bd0b9a693fd18b078b4d93b2c"
-
-[[files]]
 file = "config/structurify.json"
 hash = "51b3106c735621eba9e4f819b8f53bc8858f2f6f6aec9f9292e75f315e6fac71"
+
+[[files]]
+file = "config/supplementaries-client.toml"
+hash = "3bffafd2d94aea23ccc11e999d72463c281d7b576287158c2893ab1acf351a9f"
 
 [[files]]
 file = "config/tacz-common.toml"
@@ -4622,6 +4690,170 @@ file = "global_packs/required_resources/lead-leylines-item-atlas-fixes/pack.mcme
 hash = "a90c976828002a691d8e65db8aea58d3d15ee5c99d559ad1214629daae080092"
 
 [[files]]
+file = "global_packs/required_resources/lead-leylines-menu/assets/lead_leylines_menu/textures/fade.png"
+hash = "7870b74902487f7479aa82c09f0d63deeea0899a81c325a594984e424880a5a7"
+
+[[files]]
+file = "global_packs/required_resources/lead-leylines-menu/assets/lead_leylines_menu/textures/glow.png"
+hash = "034a5532f1d257b23b2d91afdbcaf266b8d83d399695c932d569fdc8af62fe68"
+
+[[files]]
+file = "global_packs/required_resources/lead-leylines-menu/assets/lead_leylines_menu/textures/glow.png.mcmeta"
+hash = "c01a8f77c3720cc5ff7b9bf9868b931beb03a0369f316e872610bfbf43ab05ef"
+
+[[files]]
+file = "global_packs/required_resources/lead-leylines-menu/assets/lead_leylines_menu/textures/logo.png"
+hash = "a44c88eb77bffff0a82b8d4ee08e6ae3548ad3ef571f04c9613c588c19bc92e7"
+
+[[files]]
+file = "global_packs/required_resources/lead-leylines-menu/assets/lead_leylines_menu/textures/progress_fill.png"
+hash = "f87179d1b0a87b5a1d084953c868d2001898531b6f2cb4ff35fedc00b98037c5"
+
+[[files]]
+file = "global_packs/required_resources/lead-leylines-menu/assets/lead_leylines_menu/textures/progress_frame.png"
+hash = "c872b561418dbc8c02b5d83e8b6528b7b28d26503f09756158883ea199a99a33"
+
+[[files]]
+file = "global_packs/required_resources/lead-leylines-menu/assets/lead_leylines_menu/textures/title.png"
+hash = "f83e581fc070d69b1dbee6b5996eb53b381f93b392686a87e5ddbe088eb041e1"
+
+[[files]]
+file = "global_packs/required_resources/lead-leylines-menu/assets/lead_leylines_menu/textures/title.png.mcmeta"
+hash = "c01a8f77c3720cc5ff7b9bf9868b931beb03a0369f316e872610bfbf43ab05ef"
+
+[[files]]
+file = "global_packs/required_resources/lead-leylines-menu/assets/lead_leylines_menu/textures/title_dim.png"
+hash = "638a500f7c60247a28a1a402f122c77be3a8f1456d3f6144a6a3ac6d1c0c7f58"
+
+[[files]]
+file = "global_packs/required_resources/lead-leylines-menu/assets/lead_leylines_menu/textures/title_dim.png.mcmeta"
+hash = "c01a8f77c3720cc5ff7b9bf9868b931beb03a0369f316e872610bfbf43ab05ef"
+
+[[files]]
+file = "global_packs/required_resources/lead-leylines-menu/assets/lead_leylines_menu/textures/world_loading.png"
+hash = "6822b486cc880aa88d86cd230a8a26b282c2656acede9b47b4fbd9d30eb83920"
+
+[[files]]
+file = "global_packs/required_resources/lead-leylines-menu/assets/lead_leylines_menu/textures/world_loading.png.mcmeta"
+hash = "c01a8f77c3720cc5ff7b9bf9868b931beb03a0369f316e872610bfbf43ab05ef"
+
+[[files]]
+file = "global_packs/required_resources/lead-leylines-menu/assets/minecraft/textures/gui/sprites/icon/accessibility.png"
+hash = "bda0ee8f119033916f555c94027a1f9ab787cc953043cec0a25fb508262302c6"
+
+[[files]]
+file = "global_packs/required_resources/lead-leylines-menu/assets/minecraft/textures/gui/sprites/icon/language.png"
+hash = "8f7176d4994f7b564dfe4f3c3685cb7f088f4cca039d3feb7ac150cf81ff0a0c"
+
+[[files]]
+file = "global_packs/required_resources/lead-leylines-menu/assets/minecraft/textures/gui/sprites/widget/button.png"
+hash = "ead680058c96b7b14af65b503af0b4d86e78ffd808c5802d9d0837374bec15c2"
+
+[[files]]
+file = "global_packs/required_resources/lead-leylines-menu/assets/minecraft/textures/gui/sprites/widget/button.png.mcmeta"
+hash = "4f379d4a045198d6b8d7939a04e0afdd782273b903e31e00c4dbb704115fefb0"
+
+[[files]]
+file = "global_packs/required_resources/lead-leylines-menu/assets/minecraft/textures/gui/sprites/widget/button_disabled.png"
+hash = "f8f970406beb3fd5e9d451e1150a0dd6c7025d1c8f4bdeeff70bee671b243798"
+
+[[files]]
+file = "global_packs/required_resources/lead-leylines-menu/assets/minecraft/textures/gui/sprites/widget/button_disabled.png.mcmeta"
+hash = "4f379d4a045198d6b8d7939a04e0afdd782273b903e31e00c4dbb704115fefb0"
+
+[[files]]
+file = "global_packs/required_resources/lead-leylines-menu/assets/minecraft/textures/gui/sprites/widget/button_highlighted.png"
+hash = "4017a710e92f109f28eaeddfe80f1daf90e57f6d107d18f0c5cf980d1758290a"
+
+[[files]]
+file = "global_packs/required_resources/lead-leylines-menu/assets/minecraft/textures/gui/sprites/widget/button_highlighted.png.mcmeta"
+hash = "4f379d4a045198d6b8d7939a04e0afdd782273b903e31e00c4dbb704115fefb0"
+
+[[files]]
+file = "global_packs/required_resources/lead-leylines-menu/assets/minecraft/textures/gui/sprites/widget/slider.png"
+hash = "cfdfec9025439eaa7ccf824824358dc2c981e6d244d28cce6056907003e04e47"
+
+[[files]]
+file = "global_packs/required_resources/lead-leylines-menu/assets/minecraft/textures/gui/sprites/widget/slider.png.mcmeta"
+hash = "ff8fdddbeb7561292bb305bd2d06cda8de3ec002d7e2e692ecd3ea9af12279fe"
+
+[[files]]
+file = "global_packs/required_resources/lead-leylines-menu/assets/minecraft/textures/gui/sprites/widget/slider_handle.png"
+hash = "d6eef351eed40fc475fa4d3b9426b3b34f4797734cbaabfa943656a705109161"
+
+[[files]]
+file = "global_packs/required_resources/lead-leylines-menu/assets/minecraft/textures/gui/sprites/widget/slider_handle.png.mcmeta"
+hash = "566331b617bd61f8b828a8b715d85c170c5f87b9a3ab30847f150e8802d63a53"
+
+[[files]]
+file = "global_packs/required_resources/lead-leylines-menu/assets/minecraft/textures/gui/sprites/widget/slider_handle_highlighted.png"
+hash = "c8417c4bee036634818fa5e955e18d1dfa43e61c9f9d38e77f9641436e07a26e"
+
+[[files]]
+file = "global_packs/required_resources/lead-leylines-menu/assets/minecraft/textures/gui/sprites/widget/slider_handle_highlighted.png.mcmeta"
+hash = "566331b617bd61f8b828a8b715d85c170c5f87b9a3ab30847f150e8802d63a53"
+
+[[files]]
+file = "global_packs/required_resources/lead-leylines-menu/assets/minecraft/textures/gui/sprites/widget/slider_highlighted.png"
+hash = "1fbe64d8ec0bc793be95bdaed87489838a06e68ddcbc9deea05374cd38fd9784"
+
+[[files]]
+file = "global_packs/required_resources/lead-leylines-menu/assets/minecraft/textures/gui/sprites/widget/slider_highlighted.png.mcmeta"
+hash = "ff8fdddbeb7561292bb305bd2d06cda8de3ec002d7e2e692ecd3ea9af12279fe"
+
+[[files]]
+file = "global_packs/required_resources/lead-leylines-menu/assets/minecraft/textures/gui/title/background/panorama_0.png"
+hash = "7ee951c09aef5f959a237ff52a71ce2057f31eb100ccb1dc1a204551fce3a9cf"
+
+[[files]]
+file = "global_packs/required_resources/lead-leylines-menu/assets/minecraft/textures/gui/title/background/panorama_0.png.mcmeta"
+hash = "c01a8f77c3720cc5ff7b9bf9868b931beb03a0369f316e872610bfbf43ab05ef"
+
+[[files]]
+file = "global_packs/required_resources/lead-leylines-menu/assets/minecraft/textures/gui/title/background/panorama_1.png"
+hash = "7ee951c09aef5f959a237ff52a71ce2057f31eb100ccb1dc1a204551fce3a9cf"
+
+[[files]]
+file = "global_packs/required_resources/lead-leylines-menu/assets/minecraft/textures/gui/title/background/panorama_1.png.mcmeta"
+hash = "c01a8f77c3720cc5ff7b9bf9868b931beb03a0369f316e872610bfbf43ab05ef"
+
+[[files]]
+file = "global_packs/required_resources/lead-leylines-menu/assets/minecraft/textures/gui/title/background/panorama_2.png"
+hash = "7ee951c09aef5f959a237ff52a71ce2057f31eb100ccb1dc1a204551fce3a9cf"
+
+[[files]]
+file = "global_packs/required_resources/lead-leylines-menu/assets/minecraft/textures/gui/title/background/panorama_2.png.mcmeta"
+hash = "c01a8f77c3720cc5ff7b9bf9868b931beb03a0369f316e872610bfbf43ab05ef"
+
+[[files]]
+file = "global_packs/required_resources/lead-leylines-menu/assets/minecraft/textures/gui/title/background/panorama_3.png"
+hash = "7ee951c09aef5f959a237ff52a71ce2057f31eb100ccb1dc1a204551fce3a9cf"
+
+[[files]]
+file = "global_packs/required_resources/lead-leylines-menu/assets/minecraft/textures/gui/title/background/panorama_3.png.mcmeta"
+hash = "c01a8f77c3720cc5ff7b9bf9868b931beb03a0369f316e872610bfbf43ab05ef"
+
+[[files]]
+file = "global_packs/required_resources/lead-leylines-menu/assets/minecraft/textures/gui/title/background/panorama_4.png"
+hash = "d0085d38dc162c5bd34c094ccd890ee956ecf0f79286d9ee694b125254d282de"
+
+[[files]]
+file = "global_packs/required_resources/lead-leylines-menu/assets/minecraft/textures/gui/title/background/panorama_4.png.mcmeta"
+hash = "c01a8f77c3720cc5ff7b9bf9868b931beb03a0369f316e872610bfbf43ab05ef"
+
+[[files]]
+file = "global_packs/required_resources/lead-leylines-menu/assets/minecraft/textures/gui/title/background/panorama_5.png"
+hash = "b2261b1df40d5eb0060ebd14b29a788de79b5dc6ca385f41a65b9d920725b0a9"
+
+[[files]]
+file = "global_packs/required_resources/lead-leylines-menu/assets/minecraft/textures/gui/title/background/panorama_5.png.mcmeta"
+hash = "c01a8f77c3720cc5ff7b9bf9868b931beb03a0369f316e872610bfbf43ab05ef"
+
+[[files]]
+file = "global_packs/required_resources/lead-leylines-menu/pack.mcmeta"
+hash = "cbe7e4cfb7030c15c8aea446b00107702d2abdb9cfdc79d4f71c2e0faf21904e"
+
+[[files]]
 file = "icon.png"
 hash = "af694b4955ec87c469a0d858c797f0485f3dde4cf9a5508d1abff484a17dd054"
 
@@ -5810,11 +6042,6 @@ hash = "40802547d9f1f916dfeefea8e0c52499edfc6940daca5b7f60e5c365a4ead296"
 metafile = true
 
 [[files]]
-file = "mods/collective.pw.toml"
-hash = "77ab2283b3046a301d5d59cf699733b89d1e9bb4ccbfe24102737acdcce67eef"
-metafile = true
-
-[[files]]
 file = "mods/colorful-hearts.pw.toml"
 hash = "acf12138141565b8340ff5f44307809459d57768e696068505360736563b2376"
 metafile = true
@@ -6180,6 +6407,11 @@ hash = "64e85ec258fa390e6c183233a8e497b271a355e0263409dd915ac6ce123b7d8a"
 metafile = true
 
 [[files]]
+file = "mods/drippy-loading-screen.pw.toml"
+hash = "d46e12e8a249698c08ff03a022cd94d58b4c530e70060fd77f12c89e725af243"
+metafile = true
+
+[[files]]
 file = "mods/dungeon-now-loading-1-21-1-port.pw.toml"
 hash = "26add9eceda3443f51fb36e6d9c0261d3b5a1bdc3b60854f8481be0e3819cdcf"
 metafile = true
@@ -6432,6 +6664,11 @@ metafile = true
 [[files]]
 file = "mods/familiarslib.pw.toml"
 hash = "46cfba02a045b047a8e30e80beefb2c590de25a6017a93c746cda72f04387fda"
+metafile = true
+
+[[files]]
+file = "mods/fancymenu.pw.toml"
+hash = "98575d06e87991173252112b9497a9fd02ac536d9f4c9c3fb02bb25d6bd87fca"
 metafile = true
 
 [[files]]
@@ -6960,6 +7197,11 @@ hash = "0828efd0d296fdca759d90e63d34982787fc0ed94f99f6473275b70c554b65bf"
 metafile = true
 
 [[files]]
+file = "mods/konkrete.pw.toml"
+hash = "05aa5d04a38f1c1829e39056462b003a8cd313e22c5cd9e015a8bb413a14fdc7"
+metafile = true
+
+[[files]]
 file = "mods/kotlin-for-forge.pw.toml"
 hash = "562bc572ab8ffd96ed9b7b354aed4284cd99f8e2ca96d4cf905e9d7349a0f72e"
 metafile = true
@@ -7267,6 +7509,11 @@ metafile = true
 [[files]]
 file = "mods/mekanistic-routers.pw.toml"
 hash = "e0d9755760c180395cbddb1cf18278e9d2b736b692390ab44dc05d56509a15ee"
+metafile = true
+
+[[files]]
+file = "mods/melody.pw.toml"
+hash = "331f9551b85f075a6398c8cf1d9ced0d2c0b643ab4db6ea1609666846c0208f1"
 metafile = true
 
 [[files]]
@@ -7822,11 +8069,6 @@ metafile = true
 [[files]]
 file = "mods/simple-conveyor-belts.pw.toml"
 hash = "04d95f2e9768804c02c7ada17c6f9ace14b0ee7d994e1d47e2ff21e67d04d59d"
-metafile = true
-
-[[files]]
-file = "mods/simple-menu.pw.toml"
-hash = "944252cb6c51f14d967fcb2ad1a943fe19a2d0b83e3d80a6000c16908b92cf19"
 metafile = true
 
 [[files]]

@@ -521,6 +521,10 @@
  "dimstorage.pw.toml": [
   "edivadlib.pw.toml"
  ],
+ "drippy-loading-screen.pw.toml": [
+  "fancymenu.pw.toml",
+  "konkrete.pw.toml"
+ ],
  "durability-tooltip.pw.toml": [
   "supermartijn642s-config-lib.pw.toml"
  ],
@@ -630,6 +634,10 @@
   "additional-attributes.pw.toml",
   "apotheosis.pw.toml",
   "patchouli.pw.toml"
+ ],
+ "fancymenu.pw.toml": [
+  "konkrete.pw.toml",
+  "melody.pw.toml"
  ],
  "farmers-spell.pw.toml": [
   "farmers-delight.pw.toml",
@@ -1206,9 +1214,6 @@
  ],
  "simple-conveyor-belts.pw.toml": [
   "architectury-api.pw.toml"
- ],
- "simple-menu.pw.toml": [
-  "collective.pw.toml"
  ],
  "simply-bows.pw.toml": [
   "architectury-api.pw.toml",

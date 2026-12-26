@@ -1,9 +1,9 @@
 # Lead and Leylines — mod manifest
 
-Generated from `pack/mods/*.pw.toml`, [`docs/installed/catalog.toml`](../installed/catalog.toml), and local jar metadata (`META-INF/neoforge.mods.toml`) for pack `v0.3.8` (Minecraft `1.21.1`, NeoForge `21.1.268`).
+Generated from `pack/mods/*.pw.toml`, [`docs/installed/catalog.toml`](../installed/catalog.toml), and local jar metadata (`META-INF/neoforge.mods.toml`) for pack `v0.3.9` (Minecraft `1.21.1`, NeoForge `21.1.268`).
 
-- **Total mod jars in `pack/mods/`:** 678 (`both`: 582, `client`: 96, `server`: 0).
-- **Interactive browser & full asset catalog** (705 catalogued entries: 678 mods + 17 resource packs + 6 TaCZ packs + 4 Point Blank packs): [`docs/installed/README.md`](../installed/README.md).
+- **Total mod jars in `pack/mods/`:** 680 (`both`: 582, `client`: 98, `server`: 0).
+- **Interactive browser & full asset catalog** (707 catalogued entries: 680 mods + 17 resource packs + 6 TaCZ packs + 4 Point Blank packs): [`docs/installed/README.md`](../installed/README.md).
 - **Version metadata anomalies flagged below:** 10 (TOML `unknown` or TOML-vs-filename disagreement).
 - **Verification:** run `python3 scripts/mod_inventory.py --check` (and `--write` to regenerate after mod changes).
 - Decision logs: [rules.md](rules.md), [performance.md](performance.md), [utility.md](utility.md), [storage.md](storage.md), [nether.md](nether.md), [worldgen.md](worldgen.md), [content.md](content.md), [configs.md](configs.md).
@@ -168,7 +168,6 @@ Generated from `pack/mods/*.pw.toml`, [`docs/installed/catalog.toml`](../install
 | `cloth-config.pw.toml` | `cloth_config` | Cloth Config v15 API | `15.0.166` | `cloth-config-15.0.166-neoforge.jar` | CurseForge 348521 / 10271212 | `both` | libraries | Config screens. |
 | `clumps.pw.toml` | `clumps` | Clumps | `19.0.0.1` | `Clumps-neoforge-1.21.1-19.0.0.1.jar` | CurseForge 256717 / 5623731 | `both` | performance | Merges XP orbs. |
 | `cobweb.pw.toml` | `cobweb` | Cobweb | `1.4.0` | `cobweb-neoforge-1.21-1.4.0.jar` | CurseForge 968456 / 7186943 | `both` | libraries | Crystal Nest API shared by Harvest with Ease, Soul Fire'd, and Prometheus. |
-| `collective.pw.toml` | `collective` | Collective | `9.7` | `collective-1.21.1-9.7.jar` | CurseForge 342584 / 10507204 | `client` | client | Serilum's shared config and utility library Simple Menu uses. |
 | `colorful-hearts.pw.toml` | `colorfulhearts` | Colorful Hearts | `10.5.9` | `colorfulhearts-neoforge-1.21.1-10.5.9.jar` | CurseForge 854213 / 6830399 | `client` | client | Heart colors. |
 | `colorwheel-patcher.pw.toml` | `colorwheel_patcher` | Colorwheel Patcher | `1.0.5+mc1.21.1` | `colorwheel_patcher-neoforge-1.0.5+mc1.21.1.jar` | CurseForge 1285475 / 7924942 | `client` | rendering | Patcher Colorwheel needs. |
 | `colorwheel.pw.toml` | `colorwheel` | Colorwheel | `1.3.3+mc1.21.1` | `colorwheel-neoforge-1.3.3-mc1.21.1.jar` | CurseForge 1254143 / 10058304 | `client` | rendering | Create rendering path for Iris. |
@@ -242,6 +241,7 @@ Generated from `pack/mods/*.pw.toml`, [`docs/installed/catalog.toml`](../install
 | `destiny-x-tacz.pw.toml` | `dap` | Destiny X TACZ NeoForged | `1.1.0-1.21.1-neoforge` | `Destiny-X-TACZ-1.1.0-1.21.1-neoforge.jar` | CurseForge 1586382 / 9240603 | `both` | weapons | Adds perk mechanics for the Destiny TaCZ gun pack. |
 | `dimstorage.pw.toml` | `dimstorage` | DimStorage | `9.1.1` | `DimStorage-1.21.1-9.1.1.jar` | CurseForge 353882 / 7333077 | `both` | storage | Dimensional chests and tanks. |
 | `dont-punch-my-tacz.pw.toml` | `dontpunchmytacz` | Don't Punch My TACZ | `0.5.2` | `dont-punch-my-tacz-v0.5.2-1.21.1-neo.jar` | CurseForge 1691793 / 8932034 | `client` | weapons | Hides Punchy fists while a gun is held. |
+| `drippy-loading-screen.pw.toml` | `drippyloadingscreen` | Drippy Loading Screen | `3.2.1` | `drippyloadingscreen_neoforge_3.2.1_MC_1.21.1.jar` | CurseForge 511770 / 10238421 | `client` | client | Pack art and a true progress bar while the game starts. FancyMenu add-on. |
 | `dungeon-now-loading-1-21-1-port.pw.toml` | `dungeonnowloading` | Dungeon Now Loading | `2.11.6` | `dungeonnowloading-neoforge-1.21.1-2.11.6.jar` | CurseForge 1585912 / 9208365 | `both` | structures | Labyrinth and Temple of Duality dungeons with 3 bosses (Chaos Spawner, Fairkeeper Boros & Ouros). |
 | `durability-tooltip.pw.toml` | `durabilitytooltip` | Durability Tooltip | `1.3.0` | `durabilitytooltip-1.3.0-neoforge-mc1.21.jar` | CurseForge 511040 / 10511156 | `client` | info | Durability numbers. |
 | `dynamic-fps.pw.toml` | `dynamic_fps` | Dynamic FPS | `3.11.4` | `dynamic-fps-3.11.4+minecraft-1.21.0-neoforge.jar` | CurseForge 335493 / 7546938 | `client` | client | Lowers FPS when the window is unfocused. |
@@ -293,6 +293,7 @@ Generated from `pack/mods/*.pw.toml`, [`docs/installed/catalog.toml`](../install
 | `extreme-sound-muffler.pw.toml` | `extremesoundmuffler` | Extreme Sound Muffler | `4.07` | `ExtremeSoundMuffler-4.07_NeoForge-1.21.1.jar` | CurseForge 363363 / 10188149 | `client` | client | Mutes sounds you pick. |
 | `fallen-gems-affixes.pw.toml` | `fallen_gems_affixes` | Fallen Gems Affixes | `1.0.0` | `fallen_gems_affixes-1.21.1-1.0.0.jar` | CurseForge 1286177 / 6927716 | `both` | magic | Extra gems and affixes. |
 | `familiarslib.pw.toml` | `familiarslib` | FamiliarsLib | `1.21.1-2.1` | `familiarslib-1.21.1-2.1.jar` | CurseForge 1316458 / 9681334 | `both` | magic | Library Alshanex's Familiars needs. |
+| `fancymenu.pw.toml` | `fancymenu` | FancyMenu | `3.11.2` | `fancymenu_neoforge_3.11.2_MC_1.21.1.jar` | CurseForge 367706 / 10203525 | `client` | client | Draws the pack's title screen, menus, and world-loading pictures. |
 | `farmers-delight.pw.toml` | `farmersdelight` | Farmer's Delight | `1.3.4` | `FarmersDelight-1.21.1-1.3.4.jar` | CurseForge 398521 / 8765184 | `both` | food | Cooking, crops, and meals. |
 | `farmers-spell.pw.toml` | `farmers_spell` | Farmer's Spell 'n Spellbooks | `1.0.7.1-1.21.1` | `farmers-spell-n-spellbook-1.0.7.1-1.21.1.jar` | CurseForge 1631240 / 9419045 | `both` | magic | Farmer's Delight spells. |
 | `fast-async-world-save-forge-fabric.pw.toml` | `fastasyncworldsave` | fastasyncworldsave mod | `2.7` | `fastasyncworldsave-1.21.1-2.7.jar` | CurseForge 951499 / 10220664 | `both` | performance | Saves the world without tick spikes. |
@@ -398,6 +399,7 @@ Generated from `pack/mods/*.pw.toml`, [`docs/installed/catalog.toml`](../install
 | `keybind-bundles.pw.toml` | `keybindbundles` | KeyBind Bundles | `1.5.0` | `keybindbundles-1.5.0.jar` | CurseForge 1172594 / 9425844 | `client` | client | Collapse several keybinds into one. |
 | `keybindspurger.pw.toml` | `keybindspurger` | KeybindsPurger | `1.4.0` | `KeybindsPurger-1.4.0-neoforge-1.21.1.jar` | CurseForge 1099143 / 7733186 | `client` | client | Clears conflicting keybinds. |
 | `knight-lib.pw.toml` | `knightlib` | Knight Lib | `2.1.1` | `knightlib-neoforge-1.21.1-2.1.1.jar` | CurseForge 1105855 / 10058217 | `both` | mobs | Library Companions and Olympus share. |
+| `konkrete.pw.toml` | `konkrete` | Konkrete | `1.9.9` | `konkrete_neoforge_1.9.9_MC_1.21.jar` | CurseForge 410295 / 5453385 | `client` | client | Library FancyMenu and Drippy Loading Screen use. |
 | `kotlin-for-forge.pw.toml` | `kotlinforforge` | Kotlin for Forge | `5.13.0-all` | `kotlinforforge-5.13.0-all.jar` | CurseForge 351264 / 9641139 | `both` | libraries | Kotlin runtime. AE2 addons, Better P2P, Fzzy Config, Observable, and Tempad need it. |
 | `kryzenth.pw.toml` | `kryzenth` | Kryzenth | `2.0.1` | `kryzenth-2.0.1.jar` | CurseForge 1753109 / 10316176 | `both` | mobs | Falling mountain meteors, Kryzenth ore and royal gear, and mythical creatures and bosses. |
 | `ksyxis.pw.toml` | `ksyxis` | Ksyxis | `1.4.6` | `Ksyxis-1.4.6.jar` | CurseForge 537533 / 9102078 | `both` | performance | Faster world join. |
@@ -460,6 +462,7 @@ Generated from `pack/mods/*.pw.toml`, [`docs/installed/catalog.toml`](../install
 | `mekanism-utilities.pw.toml` | `mekanism_utilities` | Mekanism: Utilities | `1.21.1-1.4.10` | `mekanism_utilities-1.21.1-1.4.10.jar` | CurseForge 1547038 / 8836880 | `both` | mekanism | Extra Mekanism utility items and modules. |
 | `mekanism.pw.toml` | `mekanism` | Mekanism | `10.7.20` | `Mekanism-1.21.1-10.7.20.86.jar` | CurseForge 268560 / 10477457 | `both` | mekanism | Machines, ore processing, and gases. |
 | `mekanistic-routers.pw.toml` | `mekanisticrouters` | Mekanistic Routers | `1.2.0` | `mekanisticrouters-1.2.0.jar` | CurseForge 1148201 / 7511369 | `both` | transport | Mekanism modules for Modular Routers. |
+| `melody.pw.toml` | `melody` | Melody | `1.0.10` | `melody_neoforge_1.0.10_MC_1.21.jar` | CurseForge 938643 / 5453382 | `client` | client | Audio library FancyMenu uses. |
 | `merequester.pw.toml` | `merequester` | ME Requester | `1.21.1-1.5.1` | `merequester-neoforge-1.21.1-1.5.1.jar` | CurseForge 688367 / 9714170 | `both` | applied-energistics | Keeps items and fluids stocked in the ME system. |
 | `mezzconfig.pw.toml` | `mezzconfig` | MezzConfig | `0.7.6` | `mezz_config-1.21.1-neoforge-0.7.6-standalone.jar` | CurseForge 1689768 / 10459378 | `both` | info | Config library JEI uses. |
 | `mining-gadgets.pw.toml` | `mininggadgets` | Mining Gadgets | `1.18.8` | `mininggadgets-1.18.8.jar` | CurseForge 351748 / 8860674 | `both` | automation | Upgradable Forge Energy laser mining tools. |
@@ -571,7 +574,6 @@ Generated from `pack/mods/*.pw.toml`, [`docs/installed/catalog.toml`](../install
 | `serene-seasons-api-stub-ecliptic-seasons-bridge.pw.toml` | `sereneseasons` | Serene Seasons API Stub (Ecliptic Seasons Bridge) | `10.1.0.3-patch11-1` | `ecliptic-seasons-serene-api-bridge-1.21.1-neoforge-10.1.0.3-patch11-1.jar` | CurseForge 1476693 / 8828410 | `both` | seasons | Answers Serene Seasons API calls with Ecliptic data. |
 | `shatterbyte-lib.pw.toml` | `octolib` | OctoLib | `0.6.3.3` | `OctoLib-NEOFORGE-0.6.3.3-1.21.jar` | CurseForge 916747 / 9809320 | `both` | info | Library Not Enough Recipe Book uses. |
 | `simple-conveyor-belts.pw.toml` | `belts` | Simple Belts | `0.2.2` | `belts-neoforge-0.2.2.jar` | CurseForge 1292980 / 7195755 | `both` | transport | Simple item conveyor belts. |
-| `simple-menu.pw.toml` | `simplemenu` | Simple Menu | `2.5` | `simplemenu-1.21.1-2.5.jar` | CurseForge 977300 / 10436280 | `client` | client | Draws the pack's title art behind the vanilla menu buttons. |
 | `simple-updates-checker.pw.toml` | `simple_updates_checker` | Simple Updates Checker | `1.0` | `SimpleUpdatesChecker-1.21.1-1.0.jar` | CurseForge 1742631 / 9235503 | `both` | applied-energistics | Library Crazy AE needs. |
 | `simply-bows.pw.toml` | `simplybows` | Simply Bows | `0.1.4` | `SimplyBows-neoforge-0.1.4.jar` | CurseForge 1475770 / 8715244 | `both` | weapons | Unique bows with special abilities from the Simply Swords family. |
 | `simply-entity-equipment.pw.toml` | `simplyentityequipment` | Simply Entity Equipment | `0.1.0-1.21.1` | `simplyentityequipment-neoforge-0.1.0-1.21.1.jar` | CurseForge 1643238 / 8715532 | `both` | weapons | Data-driven system letting mobs spawn with Simply Swords and Simply Bows equipment. |

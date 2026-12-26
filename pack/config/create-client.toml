@@ -1,0 +1,3 @@
+[client]
+	#Hide the Create config button on the title screen. Its settings stay reachable from the Mods list.
+	mainMenuConfigButtonRow = 0

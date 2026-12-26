@@ -1,0 +1,3 @@
+["Main Menu Button"]
+	#Hide the dark mode button on the title screen. The inventory button stays.
+	SHOW = false
