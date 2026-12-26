@@ -1,0 +1,231 @@
+/*
+ * The island world: homepage layout plus the header and buttons every page shares.
+ * On the homepage Lead is always daylight and Leylines always night, whatever the saved
+ * light/dark choice, so those two palettes are pinned here before scripts run.
+ */
+
+html:has(.isl)[data-mode="lead"] {
+  --font-mode-display: Jersey, var(--font-plex-sans), system-ui;
+  --bg: #efdfc3;
+  --surface: #f8eeda;
+  --surface-alt: #e2cfab;
+  --ink: #2c241d;
+  --ink-muted: #54473b;
+  --rule: #cdba96;
+  --rule-strong: #86745a;
+  --accent: #96371d;
+  --accent-text: #8a3018;
+  --accent-soft: rgba(150, 55, 29, 0.1);
+  --accent-border: rgba(150, 55, 29, 0.5);
+  --accent-contrast: #ffffff;
+  --isl-top: #79b1c8;
+  --isl-face: #e2a83f;
+  --isl-side: #92601c;
+  --isl-on: #2c1d0a;
+}
+html:has(.isl)[data-mode="leyline"] {
+  --font-mode-display: Jacquard, var(--font-plex-sans), system-ui;
+  --bg: #06222a;
+  --surface: #0b3038;
+  --surface-alt: #124750;
+  --ink: #e4f6ef;
+  --ink-muted: #b3d3cc;
+  --rule: #1f5159;
+  --rule-strong: #4c8d93;
+  --accent: #8ffbe5;
+  --accent-text: #8ffbe5;
+  --accent-soft: rgba(143, 251, 229, 0.12);
+  --accent-border: rgba(143, 251, 229, 0.45);
+  --accent-contrast: #04211f;
+  --isl-top: #04161c;
+  --isl-face: #a5f7e4;
+  --isl-side: #2f8f8a;
+  --isl-on: #04211f;
+  --isl-hs: 1.1;
+}
+
+/* Header: the top strip of the sky, the same on every page. */
+.site-header { position: sticky; top: 0; z-index: 30; background: var(--isl-top); }
+html:has(.isl) .site-header { position: fixed; inset: 0 0 auto; }
+/* Small header text needs the full ink colour on the sky. */
+.site-header { --ink-muted: var(--ink); }
+.site-nav-link { padding: 8px 0; font-size: 16px; font-weight: 500; border-bottom: 2px solid transparent; }
+.site-nav-link:is(:hover, [aria-current]) { border-color: currentColor; }
+.site-progress { position: absolute; inset: auto 0 0; height: 3px; background: var(--accent); transform: scaleX(0); transform-origin: 0 0; }
+@supports (animation-timeline: scroll()) {
+  .site-progress { animation: site-progress linear; animation-timeline: scroll(root); }
+}
+@keyframes site-progress { to { transform: scaleX(1); } }
+
+.isl {
+  --head: var(--font-mode-display);
+  --pad: clamp(20px, 4.6vw, 72px);
+  position: relative;
+  color: var(--ink);
+  font-size: 18px;
+  line-height: 1.55;
+}
+.isl :is(h1, h2, h3) {
+  font: 400 1em/0.9 var(--head);
+  text-wrap: balance;
+}
+.isl h1 { font-size: calc(clamp(68px, 8.6vw, 138px) * var(--isl-hs, 1)); line-height: 0.78; }
+.isl h1 span { display: block; }
+.isl h2 { font-size: calc(clamp(48px, 5vw, 80px) * var(--isl-hs, 1)); }
+.isl h3 { font-size: calc(clamp(38px, 3.6vw, 56px) * var(--isl-hs, 1)); }
+.isl :focus-visible { outline: 3px solid var(--accent); outline-offset: 4px; }
+
+/* Stage */
+.isl-stage { position: fixed; inset: 0; z-index: 0; background: var(--isl-sky, var(--bg)); }
+.isl-canvas, .isl-canvas canvas { display: block; width: 100%; height: 100%; }
+.isl-canvas canvas { cursor: grab; touch-action: pan-y; user-select: none; -webkit-user-select: none; outline-offset: -6px; }
+.isl-canvas canvas[data-held] { cursor: grabbing; }
+.isl[data-status="failed"] :is(.isl-canvas, .isl-motion) { display: none; }
+.isl-status, .isl-tray { position: absolute; left: 67%; translate: -50% 0; text-align: center; }
+.isl-status { top: 50%; color: var(--ink-muted); max-width: 20em; }
+.isl-tray { bottom: 26px; font-size: 16px; font-weight: 500; }
+.isl[data-at="ring"] .isl-tray { left: 31%; }
+.isl-hint { pointer-events: none; }
+.isl-hint .coarse { display: none; }
+@media (hover: none) { .isl-hint .fine { display: none; } .isl-hint .coarse { display: inline; } }
+.isl-find { display: inline-flex; align-items: center; gap: 10px; padding: 8px 14px 8px 8px; text-align: left; background: var(--surface); box-shadow: 0 3px 0 var(--rule-strong); }
+.isl-find:hover { background: var(--surface-alt); }
+.isl-find strong { font-weight: 600; }
+.isl-motion { position: absolute; right: 18px; bottom: 16px; min-height: 44px; padding: 0 12px; font-size: 15px; font-weight: 500; background: var(--bg); cursor: pointer; }
+.isl-motion:hover { text-decoration: underline; text-underline-offset: 0.2em; }
+
+.isl-pins { position: absolute; inset: 0; overflow: hidden; pointer-events: none; }
+.isl-pins a { position: absolute; left: 0; top: 0; padding: 9px 11px; font-size: 15px; font-weight: 600; line-height: 1; white-space: nowrap; background: var(--surface); box-shadow: 0 3px 0 var(--rule-strong); opacity: 0; visibility: hidden; transition: opacity 0.25s; }
+.isl-pins a::after { content: ""; position: absolute; left: 50%; top: 100%; width: 2px; height: 22px; margin-left: -1px; background: var(--surface); }
+.isl-pins a:hover { background: var(--isl-face); color: var(--isl-on); }
+html[data-mode="leyline"] .isl-pins a { box-shadow: none; outline: 1px solid #63f0d4; }
+html[data-mode="leyline"] .isl-pins a::after { background: #63f0d4; }
+.isl[data-at="map"][data-status="ready"] .isl-pins a { opacity: 1; visibility: visible; pointer-events: auto; }
+
+/* Copy beside the island. Empty space lets the pointer through to it. */
+.isl-page { position: relative; z-index: 1; pointer-events: none; }
+.isl-copy { width: min(34vw, 500px); min-width: 380px; pointer-events: auto; }
+.isl-hero, .isl-stop, .isl-realms, .isl-install, .isl-end { display: flex; align-items: center; min-height: 100svh; padding: 110px var(--pad) 70px; }
+.isl-lede { margin: 26px 0 30px; max-width: 24em; font-size: clamp(19px, 1.5vw, 23px); line-height: 1.42; text-wrap: pretty; }
+.isl-acts { display: flex; flex-wrap: wrap; gap: 16px 18px; }
+.isl-note { margin-top: 18px; max-width: 26em; font-size: 15px; color: var(--ink-muted); }
+.isl-link { padding: 4px 0; font-weight: 600; text-align: left; text-decoration: underline; text-underline-offset: 0.2em; color: var(--ink); cursor: pointer; }
+
+/* A button is a block: a brass slab by day, a cut crystal by night. */
+.isl-btn { display: inline-flex; align-items: center; min-height: 52px; padding: 0 26px; font-size: 18px; font-weight: 600; line-height: 1; color: var(--isl-on); background: var(--isl-face); cursor: pointer; box-shadow: 0 7px 0 var(--isl-side), inset 0 3px 0 #ffffff66, inset -3px 0 0 #0000001f; transition: translate 0.09s, box-shadow 0.09s; }
+.isl-btn.alt { --isl-face: #f9f3e6; --isl-side: #a59883; --isl-on: #2c241d; }
+.isl-btn:hover { translate: 0 2px; box-shadow: 0 5px 0 var(--isl-side), inset 0 3px 0 #ffffff66, inset -3px 0 0 #0000001f; }
+.isl-btn:active { translate: 0 7px; box-shadow: 0 0 0 var(--isl-side), inset 0 3px 0 #ffffff66, inset -3px 0 0 #0000001f; }
+html[data-mode="leyline"] .isl-btn { clip-path: polygon(14px 0, 100% 0, 100% calc(100% - 14px), calc(100% - 14px) 100%, 0 100%, 0 14px); box-shadow: none; background: linear-gradient(115deg, color-mix(in srgb, var(--isl-face), #fff 40%) 0 22%, var(--isl-face) 22.3% 61%, color-mix(in srgb, var(--isl-face), var(--isl-side) 32%) 61.3%) 30% 0 / 220% 100%; transition: background-position 0.5s, translate 0.15s; }
+html[data-mode="leyline"] .isl-btn.alt { --isl-face: #1d5259; --isl-side: #0b3038; --isl-on: #e4f6ef; }
+html[data-mode="leyline"][data-theme="light"]:not(:has(.isl)) .isl-btn.alt { --isl-face: #bcdad3; --isl-side: #7fb0a8; --isl-on: #0b2c33; }
+html[data-mode="leyline"] .isl-btn:hover { background-position: 95% 0; translate: 0 -2px; }
+html[data-mode="leyline"] .isl-btn:active { translate: 0 1px; }
+html[data-mode="leyline"] .isl-btn:focus-visible { outline: 0; box-shadow: inset 0 0 0 4px #04211f, inset 0 0 0 7px #fff; }
+
+/* Systems */
+.isl-stop p { margin-top: 20px; max-width: 29em; text-wrap: pretty; }
+.isl-places { margin-top: 28px; }
+.isl-places a { display: flex; align-items: center; gap: 14px; width: max-content; padding: 7px 0; font-size: 19px; font-weight: 600; }
+.isl-places i { width: 14px; height: 14px; background: var(--isl-face); box-shadow: 3px 3px 0 var(--isl-side); transition: translate 0.15s; }
+.isl-places a:hover i { translate: 6px 0; }
+html[data-mode="leyline"] .isl-places i { rotate: 45deg; box-shadow: none; }
+.isl-mods { margin-top: 22px; }
+.isl-mods a { display: inline-flex; align-items: center; gap: 12px; min-height: 46px; font-size: 17px; font-weight: 500; }
+.isl-mods a > :first-child, .isl-find > :first-child { flex: none; width: 32px; height: 32px; }
+.isl-mods a:hover, .isl-places a:hover { text-decoration: underline; text-underline-offset: 0.2em; }
+
+/* Realms */
+.isl-realms { justify-content: flex-end; }
+.isl-realms .isl-copy { width: min(38vw, 540px); }
+.isl-realms .isl-copy > p { margin-top: 18px; max-width: 28em; }
+.isl-realm { display: flex; justify-content: space-between; gap: 20px; min-height: 206px; margin-top: 30px; padding-top: 26px; border-top: 2px solid var(--rule-strong); }
+.isl-realm img { flex: none; width: 128px; height: 160px; image-rendering: pixelated; }
+.isl-realm p { margin-top: 8px; }
+.isl-realm .isl-gate { margin-top: 12px; font-weight: 600; }
+.isl-dial { display: flex; align-items: center; gap: 4px; margin: 10px 0 0 -8px; }
+.isl-cubes { display: flex; flex-wrap: wrap; }
+.isl-cubes button { width: 46px; height: 50px; cursor: pointer; transition: translate 0.2s cubic-bezier(0.3, 1.8, 0.5, 1); }
+.isl-cubes svg { width: 36px; height: 40px; margin: auto; }
+.isl-cubes button:hover { translate: 0 -4px; }
+.isl-cubes button[aria-pressed="true"] { translate: 0 -10px; }
+.isl-cubes button[aria-pressed="true"]::after { content: ""; display: block; width: 22px; height: 4px; margin: 6px auto -10px; background: var(--ink); }
+.isl-nudge { width: 44px; height: 48px; padding-bottom: 6px; font-size: 34px; line-height: 1; cursor: pointer; }
+.isl-late { margin-top: 14px; }
+
+/* Install */
+.isl-install .isl-copy { width: min(38vw, 530px); }
+.isl fieldset { margin-top: 26px; }
+.isl legend { margin-bottom: 10px; font-weight: 600; }
+.isl fieldset label { position: relative; display: inline-block; margin-right: 10px; cursor: pointer; }
+.isl fieldset input { position: absolute; inset: 0; opacity: 0; }
+.isl fieldset label span { display: flex; align-items: center; min-height: 46px; padding: 0 18px; font-weight: 600; border: 2px solid var(--ink); }
+.isl fieldset input:checked + span { background: var(--ink); color: var(--bg); }
+.isl fieldset input:focus-visible + span { outline: 3px solid var(--accent); outline-offset: 3px; }
+.isl output { display: block; margin-top: 14px; }
+.isl-steps { margin: 22px 0 26px; counter-reset: s; }
+.isl-steps li { position: relative; padding: 12px 0 12px 52px; counter-increment: s; }
+.isl-steps li::before { content: counter(s); position: absolute; left: 0; top: 7px; font: 400 calc(44px * var(--isl-hs, 1))/1 var(--head); color: var(--accent-text); }
+.isl-steps li + li { border-top: 1px solid var(--rule-strong); }
+.isl code { font: 600 0.93em/1 var(--font-plex-mono), monospace; }
+.isl details { margin-top: 22px; font-size: 16px; }
+.isl summary { padding: 6px 0; font-weight: 600; cursor: pointer; }
+.isl textarea { width: 100%; height: 150px; margin-top: 14px; padding: 10px; font: 14px/1.5 var(--font-plex-mono), monospace; background: var(--bg); border: 2px solid var(--ink); }
+.isl-end p { margin: 18px 0 28px; }
+
+/* Ordinary page below the island */
+.isl-after { position: relative; z-index: 6; background: var(--bg); color: var(--ink); }
+.isl-after section { scroll-margin-top: 80px; }
+
+@media (min-width: 821px) and (max-width: 1100px) {
+  .isl-copy { width: 37vw; min-width: 320px; }
+  .isl-realms .isl-copy { width: 40vw; }
+  .isl-realm img { width: 96px; height: 120px; }
+  .isl-install .isl-copy { width: 39vw; }
+  .isl-install { padding: 90px var(--pad) 30px; }
+  .isl-install h2 { font-size: calc(46px * var(--isl-hs, 1)); }
+  .isl fieldset { margin-top: 16px; }
+  .isl-steps { margin: 12px 0 18px; }
+  .isl-steps li { padding-block: 8px; font-size: 17px; line-height: 1.4; }
+  .isl-cubes button { width: 39px; }
+  .isl-cubes svg { width: 32px; }
+  .isl-btn { padding: 0 18px; font-size: 17px; }
+}
+
+/* Phones: the island stays pinned on top and the text scrolls beneath it. */
+@media (max-width: 820px) {
+  .isl { font-size: 17px; }
+  .isl-stage { inset: 0 0 auto; height: 46svh; z-index: 5; }
+  .isl-stage::after { content: ""; position: absolute; inset: auto 0 -22px; height: 22px; background: linear-gradient(var(--isl-sky, var(--bg)), transparent); pointer-events: none; }
+  .isl-status, .isl-tray, .isl[data-at="ring"] .isl-tray { left: 50%; }
+  .isl-tray { bottom: 4px; width: max-content; max-width: calc(100vw - 140px); font-size: 14px; line-height: 1.3; }
+  .isl-motion { right: 8px; bottom: auto; top: 60px; min-height: 36px; font-size: 14px; background: var(--isl-top); }
+  .isl-page { padding-top: 46svh; background: var(--isl-sky, var(--bg)); }
+  .isl-copy, .isl-realms .isl-copy, .isl-install .isl-copy { width: 100%; min-width: 0; max-width: 560px; }
+  .isl-hero, .isl-stop, .isl-realms, .isl-install, .isl-end { min-height: 54svh; padding: 26px 20px 34px; align-items: flex-start; }
+  .isl-stop { min-height: 62svh; }
+  .isl-realms { min-height: 80svh; }
+  .isl h1 { font-size: calc(74px * var(--isl-hs, 1)); }
+  .isl h2 { font-size: calc(46px * var(--isl-hs, 1)); }
+  .isl h3 { font-size: calc(38px * var(--isl-hs, 1)); }
+  .isl-lede { margin: 18px 0 20px; font-size: 18px; }
+  .isl section, .isl-stop { scroll-margin-top: 46svh; }
+  .isl-places { columns: 2; margin-top: 14px; }
+  .isl-places a { width: auto; min-height: 44px; font-size: 17px; }
+  .isl-pins a { width: 16px; height: 16px; padding: 0; }
+  .isl-pins a span { display: none; }
+  .isl-pins a::before { content: ""; position: absolute; inset: -14px; }
+  .isl-nudge { display: none; }
+  .isl-dial { margin-left: 0; }
+  .isl-cubes button { width: calc((100vw - 40px) / 8); height: 52px; }
+  .isl-realms .isl-copy { display: flex; flex-direction: column; }
+  .isl-realms .isl-dial { order: 1; margin-top: 20px; }
+  .isl-realm { order: 2; margin-top: 12px; padding-top: 8px; border-top: 0; min-height: 190px; }
+  .isl-realm img { width: 96px; height: 120px; }
+  .isl-late { order: 3; }
+  .isl-realms .isl-note { order: 4; }
+}
+@media (max-width: 820px) and (max-height: 700px) {
+  .isl h1 { font-size: calc(60px * var(--isl-hs, 1)); }
+  .isl-lede { margin: 12px 0 16px; }
+}

@@ -9,9 +9,9 @@ import { getReleaseSnapshot } from "@/lib/catalog";
 export const revalidate = 600;
 
 export const metadata: Metadata = {
-  title: "Mod Spec & Compendium",
+  title: "Mods",
   description:
-    "Search all 623 installed NeoForge 1.21.1 mods, filter by realm, tag, or loader side, and trace dependency schematics.",
+    "Search every mod in the Lead and Leylines modpack, browse them by category, and see what each one needs.",
 };
 
 type PageProps = {
@@ -36,6 +36,7 @@ export default async function ModsPage({ searchParams }: PageProps) {
     view: firstParam(resolvedParams.view),
     sort: firstParam(resolvedParams.sort),
     mod: firstParam(resolvedParams.mod),
+    from: firstParam(resolvedParams.from),
   };
 
   return (
@@ -47,8 +48,6 @@ export default async function ModsPage({ searchParams }: PageProps) {
         Skip to mod catalog
       </a>
       <SiteHeader
-        pack={snapshot.pack}
-        modCount={snapshot.mods.length}
         official={snapshot.channels.official}
         prerelease={snapshot.channels.prerelease}
       />
@@ -60,12 +59,7 @@ export default async function ModsPage({ searchParams }: PageProps) {
           initialQueryParams={initialQueryParams}
         />
       </main>
-      <SiteFooter
-        pack={snapshot.pack}
-        modCount={snapshot.mods.length}
-        releaseTag={snapshot.releaseTag}
-        source={snapshot.source}
-      />
+      <SiteFooter pack={snapshot.pack} />
     </div>
   );
 }

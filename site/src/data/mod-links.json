@@ -1,0 +1,1487 @@
+{
+ "aaron.pw.toml": [
+  "kotlin-for-forge.pw.toml"
+ ],
+ "advancedae.pw.toml": [
+  "applied-energistics-2.pw.toml",
+  "geckolib.pw.toml"
+ ],
+ "ae-additions-extra-cells-2-fork.pw.toml": [
+  "applied-energistics-2.pw.toml"
+ ],
+ "ae2-crafting-tree.pw.toml": [
+  "applied-energistics-2.pw.toml"
+ ],
+ "ae2-import-export-card.pw.toml": [
+  "applied-energistics-2.pw.toml"
+ ],
+ "ae2-jei-integration.pw.toml": [
+  "applied-energistics-2.pw.toml",
+  "jei.pw.toml"
+ ],
+ "ae2-mega-things.pw.toml": [
+  "ae2-things-forge.pw.toml",
+  "applied-energistics-2.pw.toml",
+  "kotlin-for-forge.pw.toml",
+  "mega-cells.pw.toml"
+ ],
+ "ae2-network-analyser.pw.toml": [
+  "applied-energistics-2.pw.toml",
+  "glodium.pw.toml"
+ ],
+ "ae2-things-forge.pw.toml": [
+  "applied-energistics-2.pw.toml"
+ ],
+ "ae2-utility.pw.toml": [
+  "applied-energistics-2.pw.toml",
+  "jei.pw.toml"
+ ],
+ "ae2addonlib.pw.toml": [
+  "applied-energistics-2.pw.toml"
+ ],
+ "aeinfinitybooster.pw.toml": [
+  "applied-energistics-2.pw.toml"
+ ],
+ "alchemistry.pw.toml": [
+  "alchemylib.pw.toml",
+  "chemlib.pw.toml"
+ ],
+ "alchemylib.pw.toml": [
+  "chemlib.pw.toml"
+ ],
+ "alshanexs-familiars.pw.toml": [
+  "familiarslib.pw.toml",
+  "irons-spells-n-spellbooks.pw.toml"
+ ],
+ "ambientsounds.pw.toml": [
+  "creativecore.pw.toml"
+ ],
+ "amendments.pw.toml": [
+  "selene.pw.toml"
+ ],
+ "animal-pens.pw.toml": [
+  "architectury-api.pw.toml"
+ ],
+ "apex-arcana-irons-spells-n-spellbooks-addon.pw.toml": [
+  "irons-spells-n-spellbooks.pw.toml"
+ ],
+ "apokinetics.pw.toml": [
+  "apotheosis.pw.toml",
+  "create.pw.toml"
+ ],
+ "apotheosis-balance-configurator.pw.toml": [
+  "apotheosis.pw.toml",
+  "apothic-attributes.pw.toml",
+  "placebo.pw.toml"
+ ],
+ "apotheosis-modern-ragnarok.pw.toml": [
+  "apotheosis.pw.toml",
+  "timeless-and-classics-zero.pw.toml"
+ ],
+ "apotheosis-no-flight.pw.toml": [
+  "apotheosis.pw.toml",
+  "apothic-attributes.pw.toml",
+  "placebo.pw.toml"
+ ],
+ "apotheosis-x-irons-spellbooks-compat.pw.toml": [
+  "apotheosis.pw.toml",
+  "irons-spells-n-spellbooks.pw.toml"
+ ],
+ "apotheosis-x-point-blank-compat.pw.toml": [
+  "apotheosis.pw.toml",
+  "apothic-attributes.pw.toml",
+  "apothic-enchanting.pw.toml",
+  "vics-point-blank.pw.toml"
+ ],
+ "apotheosis.pw.toml": [
+  "apothic-attributes.pw.toml",
+  "placebo.pw.toml"
+ ],
+ "apothic-attributes.pw.toml": [
+  "placebo.pw.toml"
+ ],
+ "apothic-cataclysm.pw.toml": [
+  "apotheosis.pw.toml",
+  "lendercataclysm.pw.toml"
+ ],
+ "apothic-category-compat.pw.toml": [
+  "apotheosis.pw.toml"
+ ],
+ "apothic-compats.pw.toml": [
+  "apotheosis.pw.toml",
+  "placebo.pw.toml"
+ ],
+ "apothic-enchanting.pw.toml": [
+  "apothic-attributes.pw.toml",
+  "placebo.pw.toml"
+ ],
+ "apothic-spawners.pw.toml": [
+  "placebo.pw.toml"
+ ],
+ "applied-create.pw.toml": [
+  "applied-energistics-2.pw.toml",
+  "create.pw.toml",
+  "kotlin-for-forge.pw.toml"
+ ],
+ "applied-energistics-2-wireless-terminals.pw.toml": [
+  "applied-energistics-2.pw.toml"
+ ],
+ "applied-energistics-2.pw.toml": [
+  "guideme.pw.toml"
+ ],
+ "applied-enhancements.pw.toml": [
+  "applied-energistics-2.pw.toml"
+ ],
+ "applied-flux.pw.toml": [
+  "applied-energistics-2.pw.toml",
+  "glodium.pw.toml",
+  "guideme.pw.toml"
+ ],
+ "applied-industrialization.pw.toml": [
+  "applied-energistics-2.pw.toml",
+  "modern-industrialization.pw.toml"
+ ],
+ "applied-mekanistics.pw.toml": [
+  "applied-energistics-2.pw.toml",
+  "mekanism.pw.toml"
+ ],
+ "applied-oritech.pw.toml": [
+  "applied-energistics-2.pw.toml",
+  "oritech.pw.toml"
+ ],
+ "applied-singulo.pw.toml": [
+  "applied-energistics-2.pw.toml",
+  "singulo.pw.toml"
+ ],
+ "applied-soul.pw.toml": [
+  "applied-energistics-2.pw.toml",
+  "industrial-foregoing-souls.pw.toml",
+  "soulplied-energistics.pw.toml"
+ ],
+ "applied-tacz.pw.toml": [
+  "applied-energistics-2.pw.toml",
+  "timeless-and-classics-zero.pw.toml"
+ ],
+ "aquamirae-nouveau.pw.toml": [
+  "aquamirae.pw.toml",
+  "ars-conflux.pw.toml",
+  "ars-nouveau.pw.toml"
+ ],
+ "aquamirae.pw.toml": [
+  "fragmentum-neoforge.pw.toml",
+  "geckolib.pw.toml"
+ ],
+ "arcane-kinetics.pw.toml": [
+  "create.pw.toml",
+  "curios.pw.toml",
+  "irons-spells-n-spellbooks.pw.toml"
+ ],
+ "arcanemag.pw.toml": [
+  "irons-lib.pw.toml",
+  "irons-spells-n-spellbooks.pw.toml",
+  "timeless-and-classics-zero.pw.toml"
+ ],
+ "archaion.pw.toml": [
+  "aaa-particles.pw.toml"
+ ],
+ "armageddon.pw.toml": [
+  "geckolib.pw.toml"
+ ],
+ "ars-additions.pw.toml": [
+  "ars-nouveau.pw.toml",
+  "curios.pw.toml"
+ ],
+ "ars-arcane-matrix.pw.toml": [
+  "ars-nouveau.pw.toml"
+ ],
+ "ars-conflux.pw.toml": [
+  "ars-nouveau.pw.toml"
+ ],
+ "ars-controle.pw.toml": [
+  "ars-nouveau.pw.toml",
+  "curios.pw.toml"
+ ],
+ "ars-creo.pw.toml": [
+  "ars-nouveau.pw.toml",
+  "create.pw.toml"
+ ],
+ "ars-elemancy.pw.toml": [
+  "ars-elemental.pw.toml",
+  "ars-nouveau.pw.toml"
+ ],
+ "ars-elemental.pw.toml": [
+  "ars-nouveau.pw.toml"
+ ],
+ "ars-energistique.pw.toml": [
+  "applied-energistics-2.pw.toml",
+  "ars-nouveau.pw.toml"
+ ],
+ "ars-nouveau.pw.toml": [
+  "curios.pw.toml",
+  "geckolib.pw.toml"
+ ],
+ "ars-nouveaus-flavors-delight.pw.toml": [
+  "ars-nouveau.pw.toml",
+  "farmers-delight.pw.toml"
+ ],
+ "ars-polymorphia.pw.toml": [
+  "ars-nouveau.pw.toml",
+  "polymorph.pw.toml"
+ ],
+ "ars-technica.pw.toml": [
+  "ars-nouveau.pw.toml",
+  "create.pw.toml"
+ ],
+ "ars-unification.pw.toml": [
+  "ars-nouveau.pw.toml"
+ ],
+ "attributefix.pw.toml": [
+  "bookshelf.pw.toml",
+  "prickle.pw.toml"
+ ],
+ "autochefs-delight.pw.toml": [
+  "farmers-delight.pw.toml"
+ ],
+ "awesome-dungeon-edition-ocean.pw.toml": [
+  "library-ferret.pw.toml"
+ ],
+ "awesome-dungeon-the-end-neoforge.pw.toml": [
+  "library-ferret.pw.toml"
+ ],
+ "awesome-dungeon.pw.toml": [
+  "library-ferret.pw.toml"
+ ],
+ "barbeques-delight.pw.toml": [
+  "farmers-delight.pw.toml"
+ ],
+ "bclib-neoforge.pw.toml": [
+  "worldweaver-neoforge.pw.toml",
+  "wunderlib-neoforge.pw.toml"
+ ],
+ "bellsandwhistles.pw.toml": [
+  "create.pw.toml"
+ ],
+ "better-fps-render-distance.pw.toml": [
+  "cupboard.pw.toml"
+ ],
+ "betterend-neoforge.pw.toml": [
+  "bclib-neoforge.pw.toml",
+  "worldweaver-neoforge.pw.toml",
+  "wunderlib-neoforge.pw.toml"
+ ],
+ "betterf3.pw.toml": [
+  "cloth-config.pw.toml"
+ ],
+ "betternether-neoforge.pw.toml": [
+  "bclib-neoforge.pw.toml",
+  "worldweaver-neoforge.pw.toml",
+  "wunderlib-neoforge.pw.toml"
+ ],
+ "betterp2p.pw.toml": [
+  "applied-energistics-2.pw.toml",
+  "kotlin-for-forge.pw.toml"
+ ],
+ "block-variants-bwg.pw.toml": [
+  "ametrin.pw.toml",
+  "block-variants.pw.toml",
+  "oh-the-biomes-weve-gone.pw.toml"
+ ],
+ "block-variants.pw.toml": [
+  "ametrin.pw.toml"
+ ],
+ "bmaddon.pw.toml": [
+  "applied-energistics-2.pw.toml",
+  "neovitae.pw.toml"
+ ],
+ "bomd-nouveau.pw.toml": [
+  "ars-conflux.pw.toml",
+  "ars-nouveau.pw.toml",
+  "bosses-of-mass-destruction-forge.pw.toml"
+ ],
+ "born-in-chaos-jade-compat.pw.toml": [
+  "born-in-chaos.pw.toml",
+  "jade.pw.toml"
+ ],
+ "born-in-configuration.pw.toml": [
+  "born-in-chaos.pw.toml"
+ ],
+ "bosses-of-mass-destruction-forge.pw.toml": [
+  "cerbons-api.pw.toml",
+  "cloth-config.pw.toml",
+  "geckolib.pw.toml"
+ ],
+ "bossesrise.pw.toml": [
+  "geckolib.pw.toml"
+ ],
+ "botany-pots.pw.toml": [
+  "bookshelf.pw.toml",
+  "prickle.pw.toml"
+ ],
+ "botany-trees.pw.toml": [
+  "bookshelf.pw.toml",
+  "botany-pots.pw.toml",
+  "prickle.pw.toml"
+ ],
+ "bridging-mod.pw.toml": [
+  "yacl.pw.toml"
+ ],
+ "cataclysm-nouveau.pw.toml": [
+  "ars-conflux.pw.toml",
+  "ars-nouveau.pw.toml",
+  "lendercataclysm.pw.toml"
+ ],
+ "cataclysm-of-chaos.pw.toml": [
+  "born-in-chaos.pw.toml",
+  "lendercataclysm.pw.toml"
+ ],
+ "cataclysm-spellbosses.pw.toml": [
+  "curios.pw.toml",
+  "irons-spells-n-spellbooks.pw.toml",
+  "lendercataclysm.pw.toml"
+ ],
+ "celestech.pw.toml": [
+  "geckolib.pw.toml"
+ ],
+ "celestial-artifacts.pw.toml": [
+  "celestial-core.pw.toml",
+  "curios.pw.toml"
+ ],
+ "chipped.pw.toml": [
+  "athena.pw.toml",
+  "resourceful-lib.pw.toml"
+ ],
+ "chunk-sending-forge-fabric.pw.toml": [
+  "cupboard.pw.toml"
+ ],
+ "clickable-advancements.pw.toml": [
+  "cupboard.pw.toml"
+ ],
+ "client-tweaks.pw.toml": [
+  "balm.pw.toml"
+ ],
+ "colorwheel.pw.toml": [
+  "irisshaders.pw.toml"
+ ],
+ "companions-mod.pw.toml": [
+  "knight-lib.pw.toml"
+ ],
+ "compat-structure.pw.toml": [
+  "compat-api.pw.toml"
+ ],
+ "connectivity.pw.toml": [
+  "cupboard.pw.toml"
+ ],
+ "controlling.pw.toml": [
+  "searchables.pw.toml"
+ ],
+ "corn-delight.pw.toml": [
+  "farmers-delight.pw.toml",
+  "mysterious-mountain-lib.pw.toml"
+ ],
+ "countereds-terrain-slabs.pw.toml": [
+  "architectury-api.pw.toml"
+ ],
+ "crafting-tweaks.pw.toml": [
+  "balm.pw.toml"
+ ],
+ "crazyae.pw.toml": [
+  "applied-energistics-2.pw.toml",
+  "simple-updates-checker.pw.toml"
+ ],
+ "create-applied-kinetics.pw.toml": [
+  "applied-energistics-2.pw.toml",
+  "create.pw.toml"
+ ],
+ "create-aquatic-ambitions.pw.toml": [
+  "create.pw.toml"
+ ],
+ "create-better-fps.pw.toml": [
+  "sodium.pw.toml"
+ ],
+ "create-big-cannons-advanced-technologies.pw.toml": [
+  "create-big-cannons.pw.toml",
+  "create.pw.toml"
+ ],
+ "create-big-cannons.pw.toml": [
+  "create.pw.toml",
+  "ritchies-projectile-library.pw.toml"
+ ],
+ "create-central-kitchen.pw.toml": [
+  "create-dragons-plus.pw.toml",
+  "create.pw.toml"
+ ],
+ "create-cola-factory-flavor-workshop.pw.toml": [
+  "create.pw.toml"
+ ],
+ "create-connected.pw.toml": [
+  "create.pw.toml"
+ ],
+ "create-deco.pw.toml": [
+  "create.pw.toml"
+ ],
+ "create-diesel-generators.pw.toml": [
+  "create.pw.toml"
+ ],
+ "create-dragons-plus.pw.toml": [
+  "create.pw.toml"
+ ],
+ "create-encased.pw.toml": [
+  "create.pw.toml"
+ ],
+ "create-enchantable-machinery.pw.toml": [
+  "create.pw.toml"
+ ],
+ "create-enchantment-industry.pw.toml": [
+  "create-dragons-plus.pw.toml",
+  "create.pw.toml"
+ ],
+ "create-fast-schematiccannon.pw.toml": [
+  "create.pw.toml"
+ ],
+ "create-industry.pw.toml": [
+  "create.pw.toml"
+ ],
+ "create-integrated-farming.pw.toml": [
+  "create-dragons-plus.pw.toml",
+  "create.pw.toml"
+ ],
+ "create-mek-heat.pw.toml": [
+  "create.pw.toml",
+  "mekanism.pw.toml"
+ ],
+ "create-new-age.pw.toml": [
+  "create.pw.toml"
+ ],
+ "create-ore-excavation.pw.toml": [
+  "create.pw.toml"
+ ],
+ "create-shimmer.pw.toml": [
+  "create-dragons-plus.pw.toml",
+  "create.pw.toml",
+  "the-twilight-forest.pw.toml"
+ ],
+ "create-tfmg-x-sbw.pw.toml": [
+  "create-industry.pw.toml",
+  "superb-warfare.pw.toml"
+ ],
+ "create-threaded-trains.pw.toml": [
+  "create.pw.toml"
+ ],
+ "create-timeless-and-classics-zero-tacz-port.pw.toml": [
+  "create.pw.toml",
+  "timeless-and-classics-zero.pw.toml"
+ ],
+ "create-ultimine.pw.toml": [
+  "create.pw.toml",
+  "ftb-ultimine-forge.pw.toml"
+ ],
+ "create-wizardry.pw.toml": [
+  "create.pw.toml",
+  "curios.pw.toml",
+  "geckolib.pw.toml",
+  "irons-lib.pw.toml",
+  "irons-spells-n-spellbooks.pw.toml",
+  "playeranimator.pw.toml"
+ ],
+ "createaddition.pw.toml": [
+  "create.pw.toml"
+ ],
+ "createjeicompat.pw.toml": [
+  "create.pw.toml",
+  "jei.pw.toml"
+ ],
+ "createnuclear.pw.toml": [
+  "create.pw.toml"
+ ],
+ "creeper-overhaul.pw.toml": [
+  "geckolib.pw.toml",
+  "resourceful-config.pw.toml"
+ ],
+ "creeperhost-presents-steves-carts.pw.toml": [
+  "polylib.pw.toml"
+ ],
+ "critters-and-companions.pw.toml": [
+  "architectury-api.pw.toml",
+  "geckolib.pw.toml",
+  "yacl.pw.toml"
+ ],
+ "curios-for-ammo-box.pw.toml": [
+  "timeless-and-classics-zero.pw.toml"
+ ],
+ "default-options.pw.toml": [
+  "balm.pw.toml"
+ ],
+ "demagnetizer.pw.toml": [
+  "sophisticated-core.pw.toml"
+ ],
+ "destiny-x-tacz.pw.toml": [
+  "gunsmith-lib.pw.toml",
+  "timeless-and-classics-zero.pw.toml"
+ ],
+ "dimstorage.pw.toml": [
+  "edivadlib.pw.toml"
+ ],
+ "drippy-loading-screen.pw.toml": [
+  "fancymenu.pw.toml",
+  "konkrete.pw.toml"
+ ],
+ "durability-tooltip.pw.toml": [
+  "supermartijn642s-config-lib.pw.toml"
+ ],
+ "dynamic-village.pw.toml": [
+  "create.pw.toml"
+ ],
+ "easy-npc-config-ui.pw.toml": [
+  "easy-npc-core.pw.toml"
+ ],
+ "easy-npc.pw.toml": [
+  "easy-npc-config-ui.pw.toml",
+  "easy-npc-core.pw.toml"
+ ],
+ "eclipse-arcana-irons-spells-addon.pw.toml": [
+  "irons-spells-n-spellbooks.pw.toml"
+ ],
+ "ecliptic-seasons-bundles.pw.toml": [
+  "ecliptic-seasons.pw.toml"
+ ],
+ "elite-x-quality-guns.pw.toml": [
+  "timeless-and-classics-zero.pw.toml"
+ ],
+ "elytra-slot.pw.toml": [
+  "caelus.pw.toml",
+  "curios.pw.toml"
+ ],
+ "emf-compat-core.pw.toml": [
+  "entity-model-features.pw.toml"
+ ],
+ "emf-compat-tacz.pw.toml": [
+  "emf-compat-core.pw.toml",
+  "entity-model-features.pw.toml",
+  "timeless-and-classics-zero.pw.toml"
+ ],
+ "enchantment-descriptions.pw.toml": [
+  "bookshelf.pw.toml",
+  "prickle.pw.toml"
+ ],
+ "enderman-overhaul.pw.toml": [
+  "geckolib.pw.toml",
+  "resourceful-config.pw.toml",
+  "resourceful-lib.pw.toml"
+ ],
+ "entity-model-features.pw.toml": [
+  "entity-texture-features-fabric.pw.toml"
+ ],
+ "epic-fight-bks-armaments.pw.toml": [
+  "epic-fight-bks-poise-stance.pw.toml",
+  "epic-fight-bks-weapon-skills.pw.toml",
+  "epic-fight-mod.pw.toml"
+ ],
+ "epic-fight-bks-poise-stance.pw.toml": [
+  "epic-fight-mod.pw.toml"
+ ],
+ "epic-fight-bks-weapon-skills.pw.toml": [
+  "epic-fight-mod.pw.toml"
+ ],
+ "epic-fight-client-tweaks.pw.toml": [
+  "epic-fight-mod.pw.toml"
+ ],
+ "epic-fight-fps-optimizer.pw.toml": [
+  "epic-fight-mod.pw.toml"
+ ],
+ "epic-fight-progressive-difficulty.pw.toml": [
+  "epic-fight-mod.pw.toml"
+ ],
+ "epic-fight-twilight-forest-compat.pw.toml": [
+  "epic-fight-mod.pw.toml",
+  "p1neros-epic-bow.pw.toml",
+  "weapons-of-miracles-epicfight.pw.toml"
+ ],
+ "epic-fight-x-parcool.pw.toml": [
+  "epic-fight-mod.pw.toml"
+ ],
+ "epicfightcurioscompat.pw.toml": [
+  "curios.pw.toml",
+  "epic-fight-mod.pw.toml"
+ ],
+ "equipment-compare.pw.toml": [
+  "iceberg.pw.toml"
+ ],
+ "eternal-hunts-cataclysm-mowzies-mobs-born-in-chaos.pw.toml": [
+  "born-in-chaos.pw.toml",
+  "curios.pw.toml",
+  "lendercataclysm.pw.toml",
+  "mowzies-mobs.pw.toml"
+ ],
+ "eternal-nether.pw.toml": [
+  "puzzles-lib.pw.toml"
+ ],
+ "ex-pattern-provider.pw.toml": [
+  "applied-energistics-2.pw.toml",
+  "glodium.pw.toml",
+  "guideme.pw.toml"
+ ],
+ "excessive-utilities.pw.toml": [
+  "aaron.pw.toml",
+  "curios.pw.toml",
+  "kotlin-for-forge.pw.toml"
+ ],
+ "extended-industrialization.pw.toml": [
+  "guideme.pw.toml",
+  "modern-industrialization.pw.toml",
+  "tesseract-api-neoforge.pw.toml"
+ ],
+ "fallen-gems-affixes.pw.toml": [
+  "additional-attributes.pw.toml",
+  "apotheosis.pw.toml",
+  "patchouli.pw.toml"
+ ],
+ "fancymenu.pw.toml": [
+  "konkrete.pw.toml",
+  "melody.pw.toml"
+ ],
+ "farmers-spell.pw.toml": [
+  "farmers-delight.pw.toml",
+  "geckolib.pw.toml",
+  "irons-spells-n-spellbooks.pw.toml"
+ ],
+ "fast-async-world-save-forge-fabric.pw.toml": [
+  "cupboard.pw.toml"
+ ],
+ "fast-item-frames.pw.toml": [
+  "puzzles-lib.pw.toml"
+ ],
+ "fastfurnace.pw.toml": [
+  "placebo.pw.toml"
+ ],
+ "fastsuite.pw.toml": [
+  "placebo.pw.toml"
+ ],
+ "fastworkbench.pw.toml": [
+  "placebo.pw.toml"
+ ],
+ "fix-gpu-memory-leak.pw.toml": [
+  "cupboard.pw.toml"
+ ],
+ "flerovium.pw.toml": [
+  "sodium.pw.toml"
+ ],
+ "forbidden-arcanus.pw.toml": [
+  "valhelsia-core.pw.toml"
+ ],
+ "forever-production-monitor.pw.toml": [
+  "applied-energistics-2.pw.toml",
+  "curios.pw.toml"
+ ],
+ "ftb-chunks-forge.pw.toml": [
+  "architectury-api.pw.toml",
+  "ftb-library-forge.pw.toml",
+  "ftb-teams-forge.pw.toml"
+ ],
+ "ftb-essentials.pw.toml": [
+  "ftb-library-forge.pw.toml"
+ ],
+ "ftb-filter-system.pw.toml": [
+  "architectury-api.pw.toml",
+  "ftb-library-forge.pw.toml"
+ ],
+ "ftb-library-forge.pw.toml": [
+  "architectury-api.pw.toml"
+ ],
+ "ftb-quests-forge.pw.toml": [
+  "architectury-api.pw.toml",
+  "ftb-library-forge.pw.toml",
+  "ftb-teams-forge.pw.toml"
+ ],
+ "ftb-quests-optimizer.pw.toml": [
+  "architectury-api.pw.toml",
+  "ftb-quests-forge.pw.toml"
+ ],
+ "ftb-ranks-forge.pw.toml": [
+  "architectury-api.pw.toml",
+  "ftb-library-forge.pw.toml"
+ ],
+ "ftb-teams-forge.pw.toml": [
+  "architectury-api.pw.toml",
+  "ftb-library-forge.pw.toml"
+ ],
+ "ftb-ultimine-forge.pw.toml": [
+  "architectury-api.pw.toml",
+  "ftb-library-forge.pw.toml"
+ ],
+ "ftb-xmod-compat.pw.toml": [
+  "architectury-api.pw.toml",
+  "ftb-library-forge.pw.toml"
+ ],
+ "functional-storage.pw.toml": [
+  "titanium.pw.toml"
+ ],
+ "fzzy-config.pw.toml": [
+  "kotlin-for-forge.pw.toml"
+ ],
+ "gateways-to-eternity.pw.toml": [
+  "apothic-attributes.pw.toml",
+  "placebo.pw.toml"
+ ],
+ "geckolibbetterfps.pw.toml": [
+  "geckolib.pw.toml",
+  "sodium.pw.toml"
+ ],
+ "glassential-renewed.pw.toml": [
+  "fusion-connected-textures.pw.toml"
+ ],
+ "golem-magicka.pw.toml": [
+  "irons-spells-n-spellbooks.pw.toml",
+  "l2library.pw.toml",
+  "modulargolems.pw.toml"
+ ],
+ "gravitational-modulating-additional-unit.pw.toml": [
+  "mekanism.pw.toml"
+ ],
+ "growth-accelerator-tiers.pw.toml": [
+  "applied-energistics-2.pw.toml"
+ ],
+ "gunsmith-lib.pw.toml": [
+  "timeless-and-classics-zero.pw.toml"
+ ],
+ "handcrafted.pw.toml": [
+  "resourceful-lib.pw.toml"
+ ],
+ "harvest-with-ease.pw.toml": [
+  "cobweb.pw.toml"
+ ],
+ "hazen-n-stuff.pw.toml": [
+  "hazentouvelib.pw.toml",
+  "irons-spells-n-spellbooks.pw.toml"
+ ],
+ "hazentouvelib.pw.toml": [
+  "caelus.pw.toml",
+  "irons-spells-n-spellbooks.pw.toml"
+ ],
+ "hephaestus-forge.pw.toml": [
+  "athena.pw.toml",
+  "titam-library.pw.toml"
+ ],
+ "hephaestus-tools.pw.toml": [
+  "player-animation-library.pw.toml",
+  "titam-library.pw.toml"
+ ],
+ "hyrule-terrors.pw.toml": [
+  "architectury-api.pw.toml",
+  "azurelib.pw.toml",
+  "cloth-config.pw.toml"
+ ],
+ "iceandfire-ce.pw.toml": [
+  "jupiter.pw.toml",
+  "uranus.pw.toml"
+ ],
+ "illager-invasion.pw.toml": [
+  "puzzles-lib.pw.toml"
+ ],
+ "industrial-foregoing-additional.pw.toml": [
+  "industrial-foregoing.pw.toml",
+  "titanium.pw.toml"
+ ],
+ "industrial-foregoing-souls.pw.toml": [
+  "industrial-foregoing.pw.toml",
+  "titanium.pw.toml"
+ ],
+ "industrial-foregoing.pw.toml": [
+  "titanium.pw.toml"
+ ],
+ "industrialization-overdrive.pw.toml": [
+  "modern-industrialization.pw.toml",
+  "tesseract-api-neoforge.pw.toml"
+ ],
+ "infernal-expansion-redux.pw.toml": [
+  "lithostitched.pw.toml"
+ ],
+ "integrated-superheroes.pw.toml": [
+  "anthology.pw.toml",
+  "geckolib.pw.toml",
+  "infinity-gauntlet-core.pw.toml",
+  "marvel-legacy.pw.toml",
+  "marvel-superheroes.pw.toml"
+ ],
+ "inventory-essentials.pw.toml": [
+  "balm.pw.toml"
+ ],
+ "iris-search.pw.toml": [
+  "irisshaders.pw.toml"
+ ],
+ "irons-jewelry.pw.toml": [
+  "atlas-api.pw.toml",
+  "curios.pw.toml",
+  "irons-lib.pw.toml"
+ ],
+ "irons-lib.pw.toml": [
+  "geckolib.pw.toml"
+ ],
+ "irons-spells-n-spellbooks.pw.toml": [
+  "curios.pw.toml",
+  "geckolib.pw.toml",
+  "irons-lib.pw.toml",
+  "playeranimator.pw.toml"
+ ],
+ "iskanderts-library.pw.toml": [
+  "another-config-manager.pw.toml"
+ ],
+ "item-borders.pw.toml": [
+  "iceberg.pw.toml",
+  "prism-lib.pw.toml"
+ ],
+ "jade-addons.pw.toml": [
+  "jade.pw.toml"
+ ],
+ "jadens-nether-expansion.pw.toml": [
+  "elysium-api.pw.toml",
+  "lodestone.pw.toml"
+ ],
+ "jei-structures.pw.toml": [
+  "hpslib.pw.toml",
+  "jei.pw.toml"
+ ],
+ "jei.pw.toml": [
+  "mezzconfig.pw.toml"
+ ],
+ "jet-just-enough-tacz.pw.toml": [
+  "berezka-library.pw.toml"
+ ],
+ "just-enough-mekanism-multiblocks.pw.toml": [
+  "jei.pw.toml",
+  "mekanism.pw.toml"
+ ],
+ "just-enough-professions-jep.pw.toml": [
+  "jei.pw.toml"
+ ],
+ "just-enough-resources-jer.pw.toml": [
+  "jei.pw.toml"
+ ],
+ "just-enough-threads.pw.toml": [
+  "jei.pw.toml"
+ ],
+ "kaelos-gems-apotheosis-addon.pw.toml": [
+  "apotheosis.pw.toml"
+ ],
+ "kryzenth.pw.toml": [
+  "geckolib.pw.toml"
+ ],
+ "kubejs.pw.toml": [
+  "rhino.pw.toml"
+ ],
+ "laser-bridges-doors.pw.toml": [
+  "deimos-fabric-forge-neoforge.pw.toml"
+ ],
+ "leaky.pw.toml": [
+  "cupboard.pw.toml"
+ ],
+ "lendercataclysm.pw.toml": [
+  "curios.pw.toml",
+  "lionfish-api.pw.toml"
+ ],
+ "let-me-despawn.pw.toml": [
+  "almanac-lib.pw.toml"
+ ],
+ "let-me-sleep.pw.toml": [
+  "puzzles-lib.pw.toml"
+ ],
+ "leylines-patches.pw.toml": [
+  "epic-fight-bks-armaments.pw.toml",
+  "extended-industrialization.pw.toml",
+  "modern-industrialization.pw.toml"
+ ],
+ "little-big-redstone.pw.toml": [
+  "guideme.pw.toml",
+  "tesseract-api-neoforge.pw.toml"
+ ],
+ "locked-in-slots.pw.toml": [
+  "puzzles-lib.pw.toml"
+ ],
+ "login-protection.pw.toml": [
+  "cupboard.pw.toml"
+ ],
+ "loot-integrations-ati-structures-epic-structures.pw.toml": [
+  "loot-integrations.pw.toml"
+ ],
+ "loot-integrations-awesome-dungeon.pw.toml": [
+  "loot-integrations.pw.toml"
+ ],
+ "loot-integrations-born-in-chaos.pw.toml": [
+  "loot-integrations.pw.toml"
+ ],
+ "loot-integrations-ice-and-fire.pw.toml": [
+  "loot-integrations.pw.toml"
+ ],
+ "loot-integrations-when-dungeons-arise.pw.toml": [
+  "loot-integrations.pw.toml"
+ ],
+ "loot-integrations-yggdrasils.pw.toml": [
+  "loot-integrations.pw.toml"
+ ],
+ "loot-integrations.pw.toml": [
+  "cupboard.pw.toml"
+ ],
+ "loot-journal-neoforge.pw.toml": [
+  "fragmentum-neoforge.pw.toml"
+ ],
+ "lr-tactical-1-21-1.pw.toml": [
+  "timeless-and-classics-zero.pw.toml"
+ ],
+ "magnum-torch.pw.toml": [
+  "puzzles-lib.pw.toml"
+ ],
+ "mana-unifier-ars-irons-spells.pw.toml": [
+  "ars-nouveau.pw.toml",
+  "irons-spells-n-spellbooks.pw.toml"
+ ],
+ "marvel-legacy.pw.toml": [
+  "curios.pw.toml",
+  "playeranimator.pw.toml"
+ ],
+ "marvel-superheroes.pw.toml": [
+  "curios.pw.toml"
+ ],
+ "mega-cells.pw.toml": [
+  "applied-energistics-2.pw.toml"
+ ],
+ "mek-energistics.pw.toml": [
+  "applied-energistics-2.pw.toml",
+  "applied-mekanistics.pw.toml",
+  "mekanism.pw.toml"
+ ],
+ "mekagenjei-mekanism-generator-addon.pw.toml": [
+  "jei.pw.toml",
+  "mekanism-generators.pw.toml",
+  "mekanism.pw.toml"
+ ],
+ "mekajade-upgrades-fixed.pw.toml": [
+  "jade.pw.toml",
+  "mekanism.pw.toml"
+ ],
+ "mekanism-additions.pw.toml": [
+  "mekanism.pw.toml"
+ ],
+ "mekanism-atomic-additions.pw.toml": [
+  "mekanism.pw.toml"
+ ],
+ "mekanism-curios.pw.toml": [
+  "curios.pw.toml",
+  "mekanism.pw.toml"
+ ],
+ "mekanism-elements.pw.toml": [
+  "mekanism-generators.pw.toml",
+  "mekanism.pw.toml",
+  "patchouli.pw.toml"
+ ],
+ "mekanism-extras.pw.toml": [
+  "mekanism.pw.toml"
+ ],
+ "mekanism-generators.pw.toml": [
+  "mekanism.pw.toml"
+ ],
+ "mekanism-more-machine.pw.toml": [
+  "mekanism.pw.toml"
+ ],
+ "mekanism-ponders.pw.toml": [
+  "mekanism.pw.toml"
+ ],
+ "mekanism-robit-workforce.pw.toml": [
+  "mekanism.pw.toml"
+ ],
+ "mekanism-sophisticated-backpacks-compat-chemical.pw.toml": [
+  "mekanism.pw.toml",
+  "sophisticated-backpacks.pw.toml",
+  "sophisticated-core.pw.toml"
+ ],
+ "mekanism-the-factory-must-grow-compatibility.pw.toml": [
+  "create-industry.pw.toml",
+  "mekanism.pw.toml"
+ ],
+ "mekanism-tools.pw.toml": [
+  "mekanism.pw.toml"
+ ],
+ "mekanism-utilities.pw.toml": [
+  "mekanism-additions.pw.toml",
+  "mekanism-addon-library.pw.toml",
+  "mekanism-generators.pw.toml",
+  "mekanism-tools.pw.toml",
+  "mekanism.pw.toml"
+ ],
+ "mekanistic-routers.pw.toml": [
+  "modular-routers.pw.toml"
+ ],
+ "merequester.pw.toml": [
+  "applied-energistics-2.pw.toml"
+ ],
+ "mmmmmmmmmmmm.pw.toml": [
+  "selene.pw.toml"
+ ],
+ "mmr-moogs-mineshafts-reimagined.pw.toml": [
+  "moogs-structure-lib.pw.toml"
+ ],
+ "modern-industrial-routers.pw.toml": [
+  "modular-routers.pw.toml"
+ ],
+ "modern-industrialization-ae2-pattern-provider.pw.toml": [
+  "applied-energistics-2.pw.toml",
+  "extended-industrialization.pw.toml"
+ ],
+ "modern-industrialization-extended-integrations.pw.toml": [
+  "modern-industrialization.pw.toml"
+ ],
+ "modern-industrialization-structure-viewer.pw.toml": [
+  "modern-industrialization.pw.toml"
+ ],
+ "modern-industrialization.pw.toml": [
+  "guideme.pw.toml"
+ ],
+ "modulargolems.pw.toml": [
+  "l2library.pw.toml"
+ ],
+ "more-gateways.pw.toml": [
+  "gateways-to-eternity.pw.toml"
+ ],
+ "moreculling.pw.toml": [
+  "cloth-config.pw.toml"
+ ],
+ "moremousetweaks.pw.toml": [
+  "mouse-tweaks.pw.toml"
+ ],
+ "morethermalevaporation.pw.toml": [
+  "mekanism.pw.toml"
+ ],
+ "mowzie-nouveau.pw.toml": [
+  "ars-conflux.pw.toml",
+  "ars-nouveau.pw.toml",
+  "mowzies-mobs.pw.toml"
+ ],
+ "mowzies-cataclysm.pw.toml": [
+  "lendercataclysm.pw.toml",
+  "mowzies-mobs.pw.toml"
+ ],
+ "mowzies-mobs.pw.toml": [
+  "geckolib.pw.toml"
+ ],
+ "mutant-monsters.pw.toml": [
+  "puzzles-lib.pw.toml"
+ ],
+ "my-nethers-delight.pw.toml": [
+  "farmers-delight.pw.toml"
+ ],
+ "mythic-upgrades.pw.toml": [
+  "cloth-config.pw.toml"
+ ],
+ "myths-n-legends.pw.toml": [
+  "curios.pw.toml",
+  "geckolib.pw.toml"
+ ],
+ "neapolitan.pw.toml": [
+  "blueprint.pw.toml"
+ ],
+ "neo-forge-epic-fight-x-irons-spells-enhanced.pw.toml": [
+  "epic-fight-mod.pw.toml",
+  "irons-spells-n-spellbooks.pw.toml"
+ ],
+ "neovitae.pw.toml": [
+  "geckolib.pw.toml",
+  "modonomicon.pw.toml"
+ ],
+ "neruina.pw.toml": [
+  "configurable.pw.toml"
+ ],
+ "not-enough-glyphs.pw.toml": [
+  "ars-nouveau.pw.toml"
+ ],
+ "not-enough-patterns.pw.toml": [
+  "applied-energistics-2.pw.toml"
+ ],
+ "notenoughrecipebook.pw.toml": [
+  "shatterbyte-lib.pw.toml"
+ ],
+ "observable.pw.toml": [
+  "architectury-api.pw.toml"
+ ],
+ "oh-the-biomes-weve-gone.pw.toml": [
+  "corgilib.pw.toml",
+  "geckolib.pw.toml",
+  "oh-the-trees-youll-grow.pw.toml",
+  "terrablender-neoforge.pw.toml"
+ ],
+ "olympus-mythology.pw.toml": [
+  "curios.pw.toml",
+  "knight-lib.pw.toml"
+ ],
+ "omnisequence-transfinite.pw.toml": [
+  "applied-energistics-2.pw.toml",
+  "applied-enhancements.pw.toml",
+  "ex-pattern-provider.pw.toml",
+  "ldlib.pw.toml"
+ ],
+ "open-together.pw.toml": [
+  "puzzles-lib.pw.toml"
+ ],
+ "oritech-things.pw.toml": [
+  "oritech.pw.toml"
+ ],
+ "oritech.pw.toml": [
+  "architectury-api.pw.toml",
+  "athena.pw.toml",
+  "geckolib.pw.toml"
+ ],
+ "p1neros-epic-bow.pw.toml": [
+  "epic-fight-mod.pw.toml"
+ ],
+ "parcool-compatibility-addon-neoforge-edition.pw.toml": [
+  "parcool.pw.toml"
+ ],
+ "patakos-bosses.pw.toml": [
+  "geckolib.pw.toml",
+  "patakos-enchantments.pw.toml",
+  "patakos-legendary.pw.toml",
+  "patakos-material.pw.toml"
+ ],
+ "patakos-enchantments.pw.toml": [
+  "patakos-material.pw.toml"
+ ],
+ "patakos-legendary.pw.toml": [
+  "patakos-material.pw.toml"
+ ],
+ "polylib.pw.toml": [
+  "architectury-api.pw.toml"
+ ],
+ "prometheus.pw.toml": [
+  "cobweb.pw.toml"
+ ],
+ "qliphoth-awakening.pw.toml": [
+  "fdlib.pw.toml"
+ ],
+ "raishxcore.pw.toml": [
+  "applied-energistics-2.pw.toml"
+ ],
+ "rechiseled-applied-energistics-2.pw.toml": [
+  "applied-energistics-2.pw.toml",
+  "rechiseled.pw.toml",
+  "supermartijn642s-core-lib.pw.toml"
+ ],
+ "rechiseled-chipped.pw.toml": [
+  "chipped.pw.toml",
+  "rechiseled.pw.toml"
+ ],
+ "rechiseled-create.pw.toml": [
+  "create.pw.toml",
+  "rechiseled.pw.toml",
+  "supermartijn642s-core-lib.pw.toml"
+ ],
+ "rechiseled.pw.toml": [
+  "fusion-connected-textures.pw.toml",
+  "supermartijn642s-config-lib.pw.toml",
+  "supermartijn642s-core-lib.pw.toml"
+ ],
+ "regions-unexplored.pw.toml": [
+  "lithostitched.pw.toml"
+ ],
+ "replicatemekanism.pw.toml": [
+  "mekanism.pw.toml",
+  "replication.pw.toml"
+ ],
+ "replication-ae2-bridge.pw.toml": [
+  "another-config-manager.pw.toml",
+  "applied-energistics-2.pw.toml",
+  "iskanderts-library.pw.toml",
+  "replication.pw.toml",
+  "titanium.pw.toml"
+ ],
+ "replication.pw.toml": [
+  "titanium.pw.toml"
+ ],
+ "resonant-arcana.pw.toml": [
+  "irons-spells-n-spellbooks.pw.toml"
+ ],
+ "rftools-base.pw.toml": [
+  "mcjtylib.pw.toml"
+ ],
+ "schematic-energistics.pw.toml": [
+  "applied-energistics-2.pw.toml",
+  "create.pw.toml"
+ ],
+ "sea-life.pw.toml": [
+  "puzzles-lib.pw.toml"
+ ],
+ "serene-seasons-api-stub-ecliptic-seasons-bridge.pw.toml": [
+  "ecliptic-seasons.pw.toml"
+ ],
+ "shatterbyte-lib.pw.toml": [
+  "architectury-api.pw.toml"
+ ],
+ "simple-conveyor-belts.pw.toml": [
+  "architectury-api.pw.toml"
+ ],
+ "simply-bows.pw.toml": [
+  "architectury-api.pw.toml",
+  "simply-tooltips.pw.toml"
+ ],
+ "simply-entity-equipment.pw.toml": [
+  "architectury-api.pw.toml"
+ ],
+ "simply-more.pw.toml": [
+  "architectury-api.pw.toml",
+  "fzzy-config.pw.toml",
+  "simply-swords.pw.toml",
+  "simply-tooltips.pw.toml"
+ ],
+ "simply-swords-cataclysm.pw.toml": [
+  "lendercataclysm.pw.toml",
+  "simply-swords.pw.toml"
+ ],
+ "simply-swords.pw.toml": [
+  "architectury-api.pw.toml",
+  "fzzy-config.pw.toml",
+  "simply-tooltips.pw.toml"
+ ],
+ "simply-tooltips.pw.toml": [
+  "architectury-api.pw.toml",
+  "fzzy-config.pw.toml"
+ ],
+ "simplyswords-create-lines.pw.toml": [
+  "create.pw.toml",
+  "simply-swords.pw.toml"
+ ],
+ "singulo-arsenal.pw.toml": [
+  "singulo.pw.toml"
+ ],
+ "sodium-extra.pw.toml": [
+  "sodium.pw.toml"
+ ],
+ "solar-industrialization.pw.toml": [
+  "guideme.pw.toml",
+  "modern-industrialization.pw.toml"
+ ],
+ "sophisticated-backpacks-ars-compat-sophisticated.pw.toml": [
+  "ars-nouveau.pw.toml",
+  "sophisticated-backpacks.pw.toml",
+  "sophisticated-core.pw.toml"
+ ],
+ "sophisticated-backpacks-create-integration.pw.toml": [
+  "create.pw.toml",
+  "sophisticated-backpacks.pw.toml"
+ ],
+ "sophisticated-backpacks-jade-compatibility.pw.toml": [
+  "jade.pw.toml",
+  "sophisticated-backpacks.pw.toml"
+ ],
+ "sophisticated-backpacks.pw.toml": [
+  "sophisticated-core.pw.toml"
+ ],
+ "sophisticated-chest-optimized.pw.toml": [
+  "sophisticated-core.pw.toml",
+  "sophisticated-storage.pw.toml"
+ ],
+ "sophisticated-inventory-interactions.pw.toml": [
+  "sophisticated-core.pw.toml"
+ ],
+ "sophisticated-item-actions.pw.toml": [
+  "sophisticated-core.pw.toml"
+ ],
+ "sophisticated-jei-index.pw.toml": [
+  "jei.pw.toml",
+  "sophisticated-backpacks.pw.toml",
+  "sophisticated-core.pw.toml"
+ ],
+ "sophisticated-storage-ars-compat-sophisticated.pw.toml": [
+  "ars-nouveau.pw.toml",
+  "sophisticated-core.pw.toml",
+  "sophisticated-storage.pw.toml"
+ ],
+ "sophisticated-storage-create-integration.pw.toml": [
+  "create.pw.toml",
+  "sophisticated-storage.pw.toml"
+ ],
+ "sophisticated-storage.pw.toml": [
+  "sophisticated-core.pw.toml"
+ ],
+ "sophisticated-tactical-backpacks.pw.toml": [
+  "farmers-delight.pw.toml"
+ ],
+ "soul-fire-d.pw.toml": [
+  "cobweb.pw.toml",
+  "prometheus.pw.toml"
+ ],
+ "soulplied-energistics.pw.toml": [
+  "applied-energistics-2.pw.toml",
+  "industrial-foregoing-souls.pw.toml"
+ ],
+ "sound.pw.toml": [
+  "mru.pw.toml",
+  "yacl.pw.toml"
+ ],
+ "spawn-mod.pw.toml": [
+  "teallib.pw.toml"
+ ],
+ "spectrum.pw.toml": [
+  "curios.pw.toml",
+  "modonomicon.pw.toml",
+  "revelationary.pw.toml"
+ ],
+ "spectrumjei.pw.toml": [
+  "jei.pw.toml",
+  "spectrum.pw.toml"
+ ],
+ "structure-layout-optimizer.pw.toml": [
+  "resourceful-config.pw.toml"
+ ],
+ "structurify.pw.toml": [
+  "yacl.pw.toml"
+ ],
+ "subterrous.pw.toml": [
+  "biolith.pw.toml",
+  "nexuslib.pw.toml"
+ ],
+ "subtle-effects.pw.toml": [
+  "fzzy-config.pw.toml"
+ ],
+ "supplementaries.pw.toml": [
+  "selene.pw.toml"
+ ],
+ "tacz-addon.pw.toml": [
+  "timeless-and-classics-zero.pw.toml"
+ ],
+ "tacz-applied-ammo-box.pw.toml": [
+  "applied-energistics-2.pw.toml",
+  "timeless-and-classics-zero.pw.toml"
+ ],
+ "tacz-armed-piglins.pw.toml": [
+  "timeless-and-classics-zero.pw.toml"
+ ],
+ "tacz-armed-pillagers.pw.toml": [
+  "timeless-and-classics-zero.pw.toml"
+ ],
+ "tacz-armed-skeletons.pw.toml": [
+  "timeless-and-classics-zero.pw.toml"
+ ],
+ "tacz-bandits.pw.toml": [
+  "timeless-and-classics-zero.pw.toml"
+ ],
+ "tacz-jade-compatibility-timeless-and-classics-zero.pw.toml": [
+  "jade.pw.toml",
+  "timeless-and-classics-zero.pw.toml"
+ ],
+ "tacz-refit.pw.toml": [
+  "timeless-and-classics-zero.pw.toml"
+ ],
+ "tacz-tactical-breaching.pw.toml": [
+  "timeless-and-classics-zero.pw.toml"
+ ],
+ "tacz-turrets.pw.toml": [
+  "geckolib.pw.toml",
+  "timeless-and-classics-zero.pw.toml"
+ ],
+ "tempad.pw.toml": [
+  "kotlin-for-forge.pw.toml",
+  "resourceful-config.pw.toml",
+  "resourceful-lib.pw.toml"
+ ],
+ "terralith.pw.toml": [
+  "lithostitched.pw.toml"
+ ],
+ "tijons-epic-arsenal-tacz.pw.toml": [
+  "epic-fight-mod.pw.toml",
+  "timeless-and-classics-zero.pw.toml"
+ ],
+ "toast-control.pw.toml": [
+  "placebo.pw.toml"
+ ],
+ "towns-and-towers.pw.toml": [
+  "cristel-lib.pw.toml"
+ ],
+ "trash-cans.pw.toml": [
+  "supermartijn642s-config-lib.pw.toml",
+  "supermartijn642s-core-lib.pw.toml"
+ ],
+ "trashslot.pw.toml": [
+  "balm.pw.toml"
+ ],
+ "tw-resurrection.pw.toml": [
+  "the-twilight-forest.pw.toml"
+ ],
+ "twilight-arcana.pw.toml": [
+  "curios.pw.toml",
+  "irons-spells-n-spellbooks.pw.toml",
+  "the-twilight-forest.pw.toml"
+ ],
+ "twilight-forest-dungeons-villages.pw.toml": [
+  "the-twilight-forest.pw.toml"
+ ],
+ "twilights-flavors-delight.pw.toml": [
+  "farmers-delight.pw.toml",
+  "the-twilight-forest.pw.toml"
+ ],
+ "ufo-future.pw.toml": [
+  "ae2addonlib.pw.toml",
+  "applied-energistics-2.pw.toml",
+  "raishxcore.pw.toml"
+ ],
+ "unusual-end.pw.toml": [
+  "blueprint.pw.toml"
+ ],
+ "vanilla-loot-addon-for-loot-integrations.pw.toml": [
+  "loot-integrations.pw.toml"
+ ],
+ "vics-point-blank.pw.toml": [
+  "geckolib.pw.toml"
+ ],
+ "visual-workbench.pw.toml": [
+  "puzzles-lib.pw.toml"
+ ],
+ "waystones.pw.toml": [
+  "balm.pw.toml"
+ ],
+ "weapons-of-miracles-epicfight.pw.toml": [
+  "epic-fight-mod.pw.toml"
+ ],
+ "worldweaver-neoforge.pw.toml": [
+  "wunderlib-neoforge.pw.toml"
+ ],
+ "xnet-gases.pw.toml": [
+  "mekanism.pw.toml",
+  "xnet.pw.toml"
+ ],
+ "xnet.pw.toml": [
+  "mcjtylib.pw.toml",
+  "rftools-base.pw.toml"
+ ],
+ "yukamis-sophisticated-backpack-tab.pw.toml": [
+  "sophisticated-backpacks.pw.toml",
+  "sophisticated-core.pw.toml"
+ ],
+ "yung-structures-addon-for-loot-integrations.pw.toml": [
+  "loot-integrations.pw.toml"
+ ],
+ "yungs-better-caves.pw.toml": [
+  "yungs-api-neoforge.pw.toml"
+ ],
+ "yungs-better-desert-temples-neoforge.pw.toml": [
+  "yungs-api-neoforge.pw.toml"
+ ],
+ "yungs-better-dungeons-neoforge.pw.toml": [
+  "yungs-api-neoforge.pw.toml"
+ ],
+ "yungs-better-end-island-neoforge.pw.toml": [
+  "yungs-api-neoforge.pw.toml"
+ ],
+ "yungs-better-nether-fortresses-neoforge.pw.toml": [
+  "yungs-api-neoforge.pw.toml"
+ ],
+ "yungs-better-ocean-monuments-neoforge.pw.toml": [
+  "yungs-api-neoforge.pw.toml"
+ ],
+ "yungs-better-strongholds-neoforge.pw.toml": [
+  "yungs-api-neoforge.pw.toml"
+ ],
+ "yungs-bridges-neoforge.pw.toml": [
+  "yungs-api-neoforge.pw.toml"
+ ],
+ "yungs-cave-biomes.pw.toml": [
+  "geckolib.pw.toml",
+  "terrablender-neoforge.pw.toml",
+  "yungs-api-neoforge.pw.toml"
+ ]
+}

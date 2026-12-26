@@ -3,24 +3,26 @@
 import * as Dialog from "@radix-ui/react-dialog";
 import { Command } from "cmdk";
 import {
-  Compass,
+  ArrowLeftRight,
+  Eraser,
   Hash,
   History,
   LayoutGrid,
   List,
   Moon,
-  RotateCcw,
+  Pause,
+  Pickaxe,
   Rows3,
   Search,
-  Sparkles,
+  Server,
+  Monitor,
   Sun,
-  Wrench,
-  Zap,
+  X,
 } from "lucide-react";
-import { useEffect, useMemo, useState } from "react";
+import { useEffect, useMemo, useRef, useState } from "react";
 
 import { ModIcon } from "@/components/ModIcon";
-import { Badge } from "@/components/ui/badge";
+import { Islet } from "@/components/mods/Islet";
 import { getModDescription } from "@/content/modDescriptions";
 import { displayName } from "@/lib/format";
 import { switchModeWithTransition } from "@/lib/modeTransition";
@@ -31,7 +33,6 @@ import {
 } from "@/lib/preferences";
 import { queryMods, type SearchIndex } from "@/lib/search";
 import type { CategorySummary, EnrichedMod } from "@/lib/types";
-import { cn } from "@/lib/utils";
 
 type ViewMode = "cards" | "list" | "grouped";
 
@@ -43,7 +44,7 @@ type Props = {
   categoryCounts: Map<string, number>;
   tagCounts: Array<[string, number]>;
   tagVocabulary: Record<string, string>;
-  onSelectMod: (mod: EnrichedMod) => void;
+  onSelectMod: (mod: EnrichedMod, opener: HTMLElement | null) => void;
   onSelectCategory: (slug: string) => void;
   onToggleTag: (tag: string) => void;
   onChangeView: (view: ViewMode) => void;
@@ -51,11 +52,6 @@ type Props = {
   onResetFilters: () => void;
   onOpenTimeline?: () => void;
   onTriggerEasterEgg?: (kind: "overclock" | "confluence") => void;
-};
-
-const EXCEPTION_BADGE: Record<string, { label: string; variant: "antwerp" | "ocher" }> = {
-  client: { label: "client-only", variant: "antwerp" },
-  server: { label: "server-only", variant: "ocher" },
 };
 
 export function CommandPalette({
@@ -76,9 +72,10 @@ export function CommandPalette({
   onTriggerEasterEgg,
 }: Props) {
   const [search, setSearch] = useState("");
+  const openerRef = useRef<HTMLElement | null>(null);
   const [theme, setTheme] = useThemePreference();
   const [mode, setMode] = useModePreference();
-  const [reducedPref, setReducedPref, effectiveReduced] = useReducedMotionPreference();
+  const [, setReducedPref, effectiveReduced] = useReducedMotionPreference();
 
   const trimmed = search.trim();
   const lower = trimmed.toLowerCase();
@@ -124,9 +121,9 @@ export function CommandPalette({
     const items = [
       {
         id: "action-mode",
-        label: mode === "lead" ? "Switch to Leyline mode (arcane)" : "Switch to Lead mode (brass)",
-        keywords: "mode theme lead leyline duality brass magic",
-        icon: mode === "lead" ? Sparkles : Wrench,
+        label: mode === "lead" ? "Switch to the Leylines side" : "Switch to the Lead side",
+        keywords: "mode lead leylines side switch magic guns",
+        icon: ArrowLeftRight,
         run: () =>
           switchModeWithTransition(
             mode === "lead" ? "leyline" : "lead",
@@ -137,98 +134,98 @@ export function CommandPalette({
       },
       {
         id: "action-theme",
-        label: theme === "dark" ? "Switch to Paper light theme" : "Switch to Slate dark theme",
-        keywords: "theme paper slate light dark",
+        label: theme === "dark" ? "Use light colours" : "Use dark colours",
+        keywords: "theme light dark colours colors",
         icon: theme === "dark" ? Sun : Moon,
         run: () => setTheme(theme === "dark" ? "light" : "dark"),
       },
       {
-        id: "action-reduced-motion",
-        label: effectiveReduced ? "Disable reduced-motion override" : "Enable reduced-motion mode",
-        keywords: "reduced motion accessibility animation",
-        icon: Zap,
-        run: () => setReducedPref(reducedPref === "on" ? "off" : "on"),
+        id: "action-side-client",
+        label: "Show only client mods",
+        keywords: "side client filter",
+        icon: Monitor,
+        run: () => onChangeSide("client"),
+      },
+      {
+        id: "action-side-server",
+        label: "Show only server mods",
+        keywords: "side server filter",
+        icon: Server,
+        run: () => onChangeSide("server"),
+      },
+      {
+        id: "action-reset",
+        label: "Clear every filter",
+        keywords: "clear reset filters all",
+        icon: Eraser,
+        run: () => onResetFilters(),
+      },
+      {
+        id: "action-side-both",
+        label: "Show only mods for client and server",
+        keywords: "side both filter",
+        icon: ArrowLeftRight,
+        run: () => onChangeSide("both"),
+      },
+      {
+        id: "action-side-all",
+        label: "Show client and server mods together",
+        keywords: "side all reset filter",
+        icon: Eraser,
+        run: () => onChangeSide(""),
       },
       {
         id: "action-view-cards",
-        label: "View: Inventory Cards",
+        label: "Show mods as cards",
         keywords: "view cards grid",
         icon: LayoutGrid,
         run: () => onChangeView("cards"),
       },
       {
         id: "action-view-list",
-        label: "View: Compact List",
-        keywords: "view list table",
+        label: "Show mods as a list",
+        keywords: "view list table rows",
         icon: List,
         run: () => onChangeView("list"),
       },
       {
         id: "action-view-grouped",
-        label: "View: Grouped by Category",
-        keywords: "view grouped categories",
+        label: "Show mods by category",
+        keywords: "view grouped categories shelves",
         icon: Rows3,
         run: () => onChangeView("grouped"),
       },
       {
-        id: "action-side-all",
-        label: "Filter side: All",
-        keywords: "side all reset",
-        icon: Compass,
-        run: () => onChangeSide(""),
-      },
-      {
-        id: "action-side-both",
-        label: "Filter side: Both (client + server)",
-        keywords: "side both",
-        icon: Compass,
-        run: () => onChangeSide("both"),
-      },
-      {
-        id: "action-side-client",
-        label: "Filter side: Client only",
-        keywords: "side client",
-        icon: Compass,
-        run: () => onChangeSide("client"),
-      },
-      {
-        id: "action-side-server",
-        label: "Filter side: Server only",
-        keywords: "side server",
-        icon: Compass,
-        run: () => onChangeSide("server"),
-      },
-      {
-        id: "action-reset",
-        label: "Clear all active filters",
-        keywords: "clear reset filters",
-        icon: RotateCcw,
-        run: () => onResetFilters(),
+        id: "action-reduced-motion",
+        label: effectiveReduced ? "Turn motion on" : "Turn motion off",
+        keywords: "reduced motion accessibility animation",
+        icon: Pause,
+        run: () => setReducedPref(effectiveReduced ? "off" : "on"),
       },
     ];
 
     if (onOpenTimeline) {
       items.unshift({
         id: "action-timeline",
-        label: "Open Release Timeline & Version Diff",
-        keywords: "release timeline changelog diff version added removed",
+        label: "Open the changelog",
+        keywords: "release timeline changelog version history added removed changes",
         icon: History,
         run: () => onOpenTimeline(),
       });
     }
 
     if (!lower) return items.slice(0, 6);
-    return items.filter(
-      (item) =>
-        item.label.toLowerCase().includes(lower) || item.keywords.includes(lower),
-    );
+    const words = lower.split(/\s+/);
+    return items.filter((item) => {
+      const text = `${item.label} ${item.keywords}`.toLowerCase();
+      return words.every((word) => text.includes(word));
+    });
   }, [
     mode,
     setMode,
     theme,
     setTheme,
     effectiveReduced,
-    reducedPref,
     setReducedPref,
     onChangeView,
     onChangeSide,
@@ -259,170 +256,121 @@ export function CommandPalette({
       }}
     >
       <Dialog.Portal>
-        <Dialog.Overlay className="fixed inset-0 z-50 bg-black/50 backdrop-blur-[2px]" />
-        <Dialog.Content className="fixed left-1/2 top-[12vh] z-50 w-[calc(100vw-24px)] max-w-2xl -translate-x-1/2 overflow-hidden rounded-sm border border-rule-strong bg-surface shadow-2xl outline-none">
-          <Dialog.Title className="sr-only">Command palette</Dialog.Title>
+        <Dialog.Overlay className="pane-shade" />
+        <Dialog.Content
+          className="pane cmd"
+          onOpenAutoFocus={() => {
+            openerRef.current = document.activeElement as HTMLElement | null;
+          }}
+          onCloseAutoFocus={(event) => {
+            event.preventDefault();
+            openerRef.current?.focus({ preventScroll: true });
+          }}
+        >
+          <Dialog.Title className="sr-only">Search and shortcuts</Dialog.Title>
           <Dialog.Description className="sr-only">
-            Search mods, categories, tags, and quick actions
+            Find mods, categories and tags, or change what the page shows.
           </Dialog.Description>
 
-          <Command shouldFilter={false} loop className="flex flex-col">
-            <div className="flex items-center gap-2.5 border-b border-rule bg-background px-3.5 py-2.5">
-              <Search className="h-4 w-4 shrink-0 text-accent-text" />
+          <Command shouldFilter={false} loop label="Search and shortcuts">
+            <div className="cmd-top">
+              <Search aria-hidden />
               <Command.Input
                 value={search}
                 onValueChange={setSearch}
-                placeholder="Jump to mod, category, #tag, or command…"
-                className="w-full bg-transparent text-sm text-foreground placeholder:text-muted outline-none"
-                autoFocus
+                placeholder="Search mods, tags or actions"
               />
-              <kbd className="shrink-0 rounded-sm border border-rule bg-surface px-1.5 py-0.5 font-mono text-xs text-muted">
-                ESC
-              </kbd>
+              <Dialog.Close aria-label="Close search" className="pane-close">
+                <X aria-hidden />
+              </Dialog.Close>
             </div>
 
-            <Command.List className="max-h-[min(60vh,460px)] overflow-y-auto p-2 [scrollbar-width:thin]">
-              <Command.Empty className="px-4 py-8 text-center text-sm text-muted">
-                No matching mods, categories, or commands for &ldquo;{trimmed}&rdquo;.
-              </Command.Empty>
+            <Command.List>
+              <Command.Empty>Nothing matches &ldquo;{trimmed}&rdquo;. Try a shorter word.</Command.Empty>
 
               {secretMatch && onTriggerEasterEgg ? (
-                <Command.Group
-                  heading="Arcane Resonance"
-                  className="mb-2 [&_[cmdk-group-heading]]:px-2 [&_[cmdk-group-heading]]:py-1 [&_[cmdk-group-heading]]:font-mono [&_[cmdk-group-heading]]:text-xs [&_[cmdk-group-heading]]:uppercase [&_[cmdk-group-heading]]:tracking-wider [&_[cmdk-group-heading]]:text-accent-text"
-                >
+                <Command.Group heading="You found something">
                   <Command.Item
                     value={`secret-${secretMatch}`}
                     onSelect={() => closeAndRun(() => onTriggerEasterEgg(secretMatch))}
-                    className="flex cursor-pointer items-center justify-between rounded-sm border border-accent-border bg-accent-soft px-2.5 py-2 text-sm text-foreground aria-selected:ring-1 aria-selected:ring-accent"
                   >
-                    <span className="flex items-center gap-2 font-medium">
-                      <Sparkles className="h-4 w-4 text-accent-text" />
-                      {secretMatch === "overclock"
-                        ? "Ignite Brass Overclock (Lead surge)"
-                        : "Invoke Leyline Confluence (Reality Collision)"}
-                    </span>
-                    <span className="font-mono text-xs text-accent-text">Trigger</span>
+                    <Pickaxe aria-hidden />
+                    <span>{secretMatch === "overclock" ? "Overclock the Lead side" : "Make the leylines meet"}</span>
                   </Command.Item>
                 </Command.Group>
               ) : null}
 
               {modResults.length > 0 ? (
-                <Command.Group
-                  heading={trimmed ? "Mods" : "Featured Mods"}
-                  className="mb-2 [&_[cmdk-group-heading]]:px-2 [&_[cmdk-group-heading]]:py-1 [&_[cmdk-group-heading]]:font-mono [&_[cmdk-group-heading]]:text-xs [&_[cmdk-group-heading]]:uppercase [&_[cmdk-group-heading]]:tracking-wider [&_[cmdk-group-heading]]:text-muted"
-                >
-                  {modResults.map((mod) => {
-                    const sideException = EXCEPTION_BADGE[mod.side];
-                    return (
-                      <Command.Item
-                        key={mod.file}
-                        value={`mod:${mod.file}`}
-                        onSelect={() => closeAndRun(() => onSelectMod(mod))}
-                        className="mode-control flex cursor-pointer items-center gap-3 px-2.5 py-2 text-left text-sm transition-colors aria-selected:bg-accent-soft aria-selected:text-foreground"
-                      >
-                        <span className="inv-slot-icon flex h-7 w-7 shrink-0 items-center justify-center overflow-hidden border border-rule bg-surface-alt">
-                          <ModIcon
-                            name={mod.name}
-                            iconUrl={mod.iconUrl}
-                            category={mod.category}
-                            size={28}
-                            decorative
-                            textClassName="text-xs"
-                          />
-                        </span>
-                        <div className="min-w-0 flex-1">
-                          <div className="flex items-center gap-2">
-                            <span className="truncate font-medium text-foreground">{displayName(mod.name)}</span>
-                            {sideException ? (
-                              <Badge variant={sideException.variant}>{sideException.label}</Badge>
-                            ) : null}
-                          </div>
-                          <p className="truncate text-xs text-muted">
-                            {mod.category_title} — {getModDescription(mod)}
-                          </p>
-                        </div>
-                      </Command.Item>
-                    );
-                  })}
+                <Command.Group heading={trimmed ? "Mods" : "Featured mods"}>
+                  {modResults.map((mod) => (
+                    <Command.Item
+                      key={mod.file}
+                      value={`mod:${mod.file}`}
+                      onSelect={() => closeAndRun(() => onSelectMod(mod, openerRef.current?.isConnected ? openerRef.current : null))}
+                    >
+                      <span className="slot">
+                        <ModIcon name={mod.name} iconUrl={mod.iconUrl} category={mod.category} size={40} decorative />
+                      </span>
+                      <span className="cmd-mod">
+                        <b>{displayName(mod.name)}</b>
+                        <small>{getModDescription(mod)}</small>
+                      </span>
+                      <small className="cmd-end">
+                        {mod.category_title}
+                        {mod.side === "both" || mod.side === mod.category ? "" : `, ${mod.side} only`}
+                      </small>
+                    </Command.Item>
+                  ))}
                 </Command.Group>
               ) : null}
 
               {categoryResults.length > 0 ? (
-                <Command.Group
-                  heading="Categories"
-                  className="mb-2 [&_[cmdk-group-heading]]:px-2 [&_[cmdk-group-heading]]:py-1 [&_[cmdk-group-heading]]:font-mono [&_[cmdk-group-heading]]:text-xs [&_[cmdk-group-heading]]:uppercase [&_[cmdk-group-heading]]:tracking-wider [&_[cmdk-group-heading]]:text-muted"
-                >
+                <Command.Group heading="Categories">
                   {categoryResults.map((cat) => (
                     <Command.Item
                       key={cat.slug}
                       value={`cat:${cat.slug}`}
                       onSelect={() => closeAndRun(() => onSelectCategory(cat.slug))}
-                      className="flex cursor-pointer items-center justify-between rounded-sm px-2.5 py-1.5 text-sm aria-selected:bg-accent-soft"
                     >
-                      <span className="font-medium text-foreground">{cat.title}</span>
-                      <span className="font-mono text-xs text-muted">
-                        {categoryCounts.get(cat.slug) ?? 0} mods
-                      </span>
+                      <Islet slug={cat.slug} />
+                      <span>{cat.title}</span>
+                      <small className="cmd-end">{categoryCounts.get(cat.slug) ?? 0} mods</small>
                     </Command.Item>
                   ))}
                 </Command.Group>
               ) : null}
 
               {tagResults.length > 0 ? (
-                <Command.Group
-                  heading="Tags"
-                  className="mb-2 [&_[cmdk-group-heading]]:px-2 [&_[cmdk-group-heading]]:py-1 [&_[cmdk-group-heading]]:font-mono [&_[cmdk-group-heading]]:text-xs [&_[cmdk-group-heading]]:uppercase [&_[cmdk-group-heading]]:tracking-wider [&_[cmdk-group-heading]]:text-muted"
-                >
+                <Command.Group heading="Tags">
                   {tagResults.map(([tag, count]) => (
                     <Command.Item
                       key={tag}
                       value={`tag:${tag}`}
                       onSelect={() => closeAndRun(() => onToggleTag(tag))}
-                      className="flex cursor-pointer items-center justify-between rounded-sm px-2.5 py-1.5 text-sm aria-selected:bg-accent-soft"
                     >
-                      <span className="flex items-center gap-2 font-mono text-xs text-foreground">
-                        <Hash className="h-3.5 w-3.5 text-muted" />
-                        <span>{tag}</span>
-                        {tagVocabulary[tag] ? (
-                          <span className="hidden font-sans text-muted sm:inline">
-                            · {tagVocabulary[tag]}
-                          </span>
-                        ) : null}
+                      <Hash aria-hidden />
+                      <span className="cmd-mod">
+                        <b>{tag}</b>
+                        {tagVocabulary[tag] ? <small>{tagVocabulary[tag]}</small> : null}
                       </span>
-                      <span className="font-mono text-xs text-muted">{count}</span>
+                      <small className="cmd-end">{count} mods</small>
                     </Command.Item>
                   ))}
                 </Command.Group>
               ) : null}
 
               {actions.length > 0 ? (
-                <Command.Group
-                  heading="Actions"
-                  className="[&_[cmdk-group-heading]]:px-2 [&_[cmdk-group-heading]]:py-1 [&_[cmdk-group-heading]]:font-mono [&_[cmdk-group-heading]]:text-xs [&_[cmdk-group-heading]]:uppercase [&_[cmdk-group-heading]]:tracking-wider [&_[cmdk-group-heading]]:text-muted"
-                >
-                  {actions.map((action) => {
-                    const Icon = action.icon;
-                    return (
-                      <Command.Item
-                        key={action.id}
-                        value={action.id}
-                        onSelect={() => closeAndRun(action.run)}
-                        className="flex cursor-pointer items-center gap-2.5 rounded-sm px-2.5 py-1.5 text-sm text-foreground aria-selected:bg-accent-soft"
-                      >
-                        <Icon
-                          className={cn(
-                            "h-3.5 w-3.5 shrink-0 text-muted",
-                            action.id === "action-mode" && "text-accent-text",
-                          )}
-                        />
-                        <span>{action.label}</span>
-                      </Command.Item>
-                    );
-                  })}
+                <Command.Group heading="Actions">
+                  {actions.map(({ id, label, icon: Icon, run }) => (
+                    <Command.Item key={id} value={id} onSelect={() => closeAndRun(run)}>
+                      <Icon aria-hidden />
+                      <span>{label}</span>
+                    </Command.Item>
+                  ))}
                 </Command.Group>
               ) : null}
             </Command.List>
+            <p className="cmd-keys">Up and down to move, Enter to choose, Escape to close</p>
           </Command>
         </Dialog.Content>
       </Dialog.Portal>

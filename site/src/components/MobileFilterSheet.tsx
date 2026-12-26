@@ -1,59 +1,45 @@
 "use client";
 
+import type { RefObject } from "react";
 import { Drawer } from "vaul";
 
-import { FilterSidebar } from "@/components/FilterSidebar";
-import { Button } from "@/components/ui/button";
+import { FilterSidebar, type FilterProps } from "@/components/FilterSidebar";
 
-type Props = {
+type Props = FilterProps & {
   open: boolean;
   onOpenChange: (open: boolean) => void;
   resultCount: number;
-  selectedSide: string;
-  sideCounts: Record<string, number>;
-  selectedTags: string[];
-  tagCounts: Array<[string, number]>;
-  tagVocabulary: Record<string, string>;
-  tagQuery: string;
-  onTagQueryChange: (value: string) => void;
-  onSide: (side: string) => void;
-  onToggleTag: (tag: string) => void;
-  onClearTags: () => void;
   onReset: () => void;
+  returnFocusRef: RefObject<HTMLElement | null>;
 };
 
-export function MobileFilterSheet(props: Props) {
-  const { open, onOpenChange, resultCount, onReset, ...filterProps } = props;
-
+export function MobileFilterSheet({ open, onOpenChange, resultCount, onReset, returnFocusRef, ...filterProps }: Props) {
   return (
-    <Drawer.Root open={open} onOpenChange={onOpenChange}>
+    // noBodyStyles: vaul would otherwise put iPhones back at the old scroll position on close.
+    <Drawer.Root open={open} onOpenChange={onOpenChange} autoFocus noBodyStyles>
       <Drawer.Portal>
-        <Drawer.Overlay className="fixed inset-0 z-50 bg-black/45" />
-        <Drawer.Content className="fixed inset-x-0 bottom-0 z-50 flex max-h-[88vh] flex-col rounded-t-lg border-t border-rule bg-surface outline-none">
-          <div className="mx-auto mt-3 h-1.5 w-12 rounded-full bg-rule-strong" />
-          <div className="flex items-center justify-between border-b border-rule px-4 pb-3 pt-2">
-            <Drawer.Title className="font-display text-xl font-medium text-foreground">
-              Filter mods
-            </Drawer.Title>
-            <button
-              type="button"
-              className="text-xs font-medium text-muted hover:text-foreground hover:underline"
-              onClick={onReset}
-            >
-              Reset all
+        <Drawer.Overlay className="fixed inset-0 z-50 bg-black/55" />
+        <Drawer.Content
+          aria-describedby={undefined}
+          onCloseAutoFocus={(event) => {
+            event.preventDefault();
+            returnFocusRef.current?.focus({ preventScroll: true });
+          }}
+          className="filter-sheet"
+        >
+          <div className="filter-sheet-top">
+            <Drawer.Title className="mode-display">Filter mods</Drawer.Title>
+            <button type="button" className="text-link" onClick={onReset}>
+              Clear all
             </button>
           </div>
-          <div className="overflow-y-auto px-4 py-4">
-            <FilterSidebar
-              {...filterProps}
-              showSideFilter
-              className="border-0 bg-transparent p-0"
-            />
+          <div className="filter-sheet-body">
+            <FilterSidebar {...filterProps} sheet />
           </div>
-          <div className="border-t border-rule p-4">
-            <Button className="w-full" onClick={() => onOpenChange(false)}>
-              Show {resultCount} matching mods
-            </Button>
+          <div className="filter-sheet-end">
+            <button type="button" className="isl-btn w-full justify-center" onClick={() => onOpenChange(false)}>
+              Show {resultCount} {resultCount === 1 ? "mod" : "mods"}
+            </button>
           </div>
         </Drawer.Content>
       </Drawer.Portal>

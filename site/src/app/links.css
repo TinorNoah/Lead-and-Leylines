@@ -1,0 +1,105 @@
+/*
+ * Which mods need which: a boiler house with machines on chains in Lead, a tree with lanterns in Leylines
+ * (LinkTree.tsx). The picture is a canvas (island/linkScene.js) that also moves the names and links below.
+ */
+.lt { position: relative; isolation: isolate; width: 100%; overflow: clip; user-select: none; }
+.lt canvas:not([data-ready]) ~ * { opacity: 0; }
+.lt canvas { position: absolute; left: 0; top: 0; pointer-events: none; }
+.lt-pod, .lt-foot { position: absolute; left: 0; top: 0; color: var(--ink); transform-origin: 0 0; user-select: none; -webkit-user-drag: none; }
+.lt-pod { width: 112px; opacity: 0; pointer-events: none; text-align: center; touch-action: pan-y; will-change: transform; }
+.lt-hit { display: block; }
+.lt { --tag: #fbf1da; --line: #a8732c; --tag-on: #ffd968; }
+html[data-mode="leyline"] .lt { --tag: #0b2f38; --line: #2f7a7c; --tag-on: #8ff5e4; }
+html[data-mode="leyline"][data-theme="light"] .lt { --tag: #eefaf5; }
+html[data-mode="lead"][data-theme="dark"] .lt { --tag: #33291f; }
+/* Names stay 14 pixels while the picture is scaled. */
+.lt-name { --k: calc(1px / var(--s)); position: relative; display: block; left: 50%; translate: -50% 0; width: max-content; padding: 4px 8px; font-size: calc(var(--k) * 14); line-height: calc(var(--k) * 17); font-weight: 600; white-space: pre; background: var(--tag); box-shadow: 0 0 0 2px var(--line), 0 4px 0 2px color-mix(in srgb, var(--line) 60%, #000); }
+.lt[data-quiet] .lt-name { --k: 1px; }
+.lt-name small { display: block; font-size: inherit; font-weight: 600; color: var(--accent-text); }
+.lt-pod > .lt-hit + .lt-name::before { content: ""; position: absolute; left: 50%; top: -8px; width: 4px; height: 7px; margin-left: -2px; background: var(--line); }
+.lt-pod:is(:hover, :focus-visible) .lt-name, .lt li[data-on] .lt-name { color: #1d1710; background: var(--tag-on); & small { color: #6b1f0e; } }
+html[data-mode="leyline"] .lt-pod:is(:hover, :focus-visible) .lt-name small, html[data-mode="leyline"] .lt li[data-on] .lt-name small { color: #04363a; }
+.lt[data-lit] .lt-pods:has([data-on]) li:not([data-on]) .lt-name { color: color-mix(in srgb, var(--ink) 72%, var(--tag)); }
+.lt li:is(:hover, [data-on], :focus-within) { position: relative; z-index: 1; }
+html[data-mode] .lt-pod:focus-visible { outline: none; & .lt-hit { outline: 3px solid var(--accent); outline-offset: 2px; } }
+.lt[data-small] .lt-name { display: none; }
+.lt[data-small] li:is([data-on], :hover) .lt-name { --k: calc(1px / var(--s)); display: block; }
+.lt-isle { width: 150px; & .lt-name { max-width: calc(var(--k) * 146); white-space: normal; text-wrap: balance; } & > small { display: block; width: max-content; margin: calc(6px + 2px) auto 0; padding: 0 6px; font-size: calc(14px / var(--s)); line-height: 1.3; background: color-mix(in srgb, var(--bg) 86%, transparent); } }
+.lt-isle > .lt-hit + .lt-name::before { display: none; }
+
+/* The foot: the mod everything here needs. Its logo is on the canvas, its name on the sign. */
+.lt-foot > * { position: absolute; }
+.lt-plate { display: grid; place-items: center; white-space: nowrap; line-height: 1; font-weight: 400; font-family: Jersey, var(--font-plex-sans); color: #2c241d; }
+html[data-mode="leyline"] .lt-plate { font-family: Jacquard, var(--font-plex-sans); color: #dffcf2; }
+html[data-mode] .lt-plate[data-plain] { font: 600 14px/1 var(--font-plex-sans); width: max-content !important; min-width: 0; padding: 0 8px; left: 2px !important; translate: -50% 0; color: var(--ink); background: var(--tag); }
+.lt-foot:hover .lt-plate { text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 4px; }
+html[data-mode] .lt-foot:focus-visible { outline: none; & .lt-icon { outline: 4px solid var(--accent); outline-offset: 4px; } }
+.lt-play { position: absolute; display: grid; justify-items: center; gap: 8px; width: max-content; translate: -50% 0; font-size: 15px; color: var(--ink-muted); & span { padding: 0 6px; background: color-mix(in srgb, var(--bg) 86%, transparent); } }
+@media (hover: none) { .lt-play span { display: none; } }
+
+/* One main mod's island, for lists. */
+.lt-mini { position: relative; display: block; flex: none; width: 104px; background: center / 100% 100% no-repeat; & > span { position: absolute; display: grid; } }
+.lt-tap { display: none; }
+@media (hover: none) { .lt-tap { display: revert; } }
+
+/* Homepage band. */
+.lb { scroll-margin-top: 64px; position: relative; overflow: clip; min-height: 830px; content-visibility: auto; contain-intrinsic-size: auto 830px; background: linear-gradient(color-mix(in srgb, #8dbccb 55%, var(--bg)), var(--bg) 62%); }
+html[data-mode="leyline"] .lb { background: linear-gradient(var(--bg), color-mix(in srgb, #0f4450 55%, var(--bg)) 70%, var(--bg)); }
+.lb-in { position: absolute; z-index: 2; left: max(32px, calc(50% - 678px)); top: 44px; width: 250px; }
+.lb-say h2 { font-size: 42px; line-height: 0.98; text-wrap: balance; } html[data-mode="leyline"] .lb-say h2 { font-size: 46px; line-height: 0.9; }
+.lb-say p { margin: 14px 0 18px; font-size: 17px; line-height: 1.45; }
+.lb-info { height: 196px; margin-top: 26px; padding-top: 12px; border-top: 3px solid var(--rule-strong); overflow: hidden; }
+.lb-info strong { display: block; font-size: 20px; line-height: 1.2; }
+.lb-info p { margin-top: 5px; font-size: 16px; line-height: 1.4; }
+.lb-info .lb-rel, .lb-info .lb-blurb { display: -webkit-box; -webkit-box-orient: vertical; overflow: hidden; }
+.lb-info .lb-rel { -webkit-line-clamp: 3; font-weight: 600; color: var(--accent-text); }
+.lb-info .lb-blurb { -webkit-line-clamp: 4; }
+.lb-sides { display: flex; justify-content: space-around; gap: 8px; padding: 8px 12px 0; & button { display: grid; justify-items: center; width: 48%; font-weight: 600; line-height: 1.25; cursor: pointer; } & small { font-size: 14px; font-weight: 400; color: var(--ink-muted); } & .lt-mini { width: 132px; } }
+.lb:not(:has(.lt)) .lb-stage { min-height: 830px; }
+.lb :focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; }
+
+/* The Links view on the mods page. */
+.lv { min-height: 760px; }
+.lv-pick label { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 14px; font-weight: 600; }
+.lv-pick label span { font: 400 26px/1 var(--font-mode-display); }
+html[data-mode="leyline"] .lv-pick label span { font: inherit; font-size: 18px; }
+.lv-pick .field { width: auto; max-width: min(100%, 340px); font-weight: 600; cursor: pointer; }
+.lv-pick ul { position: relative; display: flex; align-items: flex-end; gap: 4px; overflow-x: auto; padding: 14px 0 6px; scrollbar-width: thin; scrollbar-color: var(--rule-strong) transparent; }
+.lv-pick li button { display: grid; justify-items: center; align-content: end; width: 116px; padding: 4px 4px 8px; font-size: 14px; font-weight: 600; line-height: 1.15; text-align: center; cursor: pointer; }
+.lv-pick li button > span:nth-child(2) { display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 2; overflow: hidden; width: 100%; height: 33px; margin-top: 4px; overflow-wrap: break-word; }
+.lv-pick li small { font-size: 14px; font-weight: 400; color: var(--ink-muted); }
+.lv-pick .lt-mini { width: 88px; transition: translate 0.15s; } .lv-pick button:hover .lt-mini { translate: 0 -4px; }
+.lv-pick [aria-current] { box-shadow: inset 0 -5px 0 var(--accent); }
+.lv-pick :focus-visible { outline-offset: -3px; }
+.lv-head { display: flex; align-items: flex-start; justify-content: space-between; gap: 24px; margin-top: 18px; }
+.lv-head > div { flex: 1; min-width: 0; max-width: 760px; }
+.lv-head h2 { overflow: hidden; padding: 4px 0; font-size: 40px; line-height: 1; white-space: nowrap; text-overflow: ellipsis; } html[data-mode="leyline"] .lv-head h2 { font-size: 48px; }
+.lv-head p { display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 2; overflow: hidden; margin-top: 6px; height: 48px; line-height: 24px; }
+.lv-head .tool-btn { flex: none; display: inline-flex; align-items: center; }
+.lv-stage { margin-top: 8px; overflow-anchor: none; }
+/* In Lead the page is a wall, so the tree stands behind a window in it. */
+html[data-mode="lead"] .lv-stage { border: 8px solid #4c545c; box-shadow: 0 0 0 4px #2b2f35, inset 0 6px 0 rgb(0 0 0 / 0.2); background: linear-gradient(color-mix(in srgb, #8dbccb 70%, var(--bg)), var(--bg) 80%); }
+.lv-lone { margin: 26px 0 70px; text-align: center; color: var(--ink-muted); }
+.lv-none { display: grid; justify-items: start; gap: 18px; padding: 60px 0; font-size: 20px; }
+
+@media (max-width: 1023px) {
+  /* About as tall as a tree is, so that the way back to this page ends in the right place. */
+  .lb:not(:has(.lt)) { min-height: 1880px; }
+  .lb { padding: 48px 0 32px; }
+  .lb-in { display: contents; }
+  .lb-say { padding: 0 16px; }
+  .lb-info { position: sticky; z-index: 3; top: 64px; height: 132px; margin-top: 20px; padding: 10px 16px; background: var(--bg); }
+  .lb-info p { margin-top: 2px; font-size: 15px; } .lb-info .lb-blurb { -webkit-line-clamp: 1; } .lb-info .lb-rel { -webkit-line-clamp: 2; }
+}
+@media (max-width: 1023px) {
+  .lv-head { position: sticky; z-index: 3; top: 0; margin-top: 8px; padding: 8px 0; gap: 12px; background: var(--bg); }
+  html[data-mode="lead"] .lv-head { background: var(--bg) url(/props/wall.webp) 0 0 / 240px; }
+  html[data-mode="lead"][data-theme="dark"] .lv-head { background-color: #4d4238; background-blend-mode: multiply; }
+  .lv-head h2, html[data-mode="leyline"] .lv-head h2 { font-size: 30px; }
+  .lv-head p { font-size: 15px; line-height: 20px; height: 60px; -webkit-line-clamp: 3; }
+  .lv-head .tool-btn { display: none; }
+  .lv-pick li button { width: 100px; }
+}
+/* Here the site header stays on top of the page. */
+@media (min-width: 820px) and (max-width: 1023px) { .lv-head { top: 64px; } }
+@media (max-width: 819px) { .lv-stage { margin-inline: calc(50% - 50vw); border-inline-width: 0 !important; } }
