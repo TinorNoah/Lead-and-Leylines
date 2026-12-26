@@ -11,6 +11,7 @@ export default function nextConfig(phase: string): NextConfig {
   return {
     output: "standalone",
     poweredByHeader: false,
+    headers: async () => [{ source: "/icons/:file", headers: [{ key: "Cache-Control", value: "public, max-age=604800" }] }],
     images: {
       formats: ["image/avif", "image/webp"],
       remotePatterns: [

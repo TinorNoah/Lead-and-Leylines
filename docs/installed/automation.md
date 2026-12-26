@@ -1,6 +1,6 @@
 # Automation
 
-Extra machine mods beside Create and Mekanism. Pipes and routers are in [Transport](transport.md). Applied Energistics is in [Applied Energistics](applied-energistics.md).
+Extra machine mods beside Create and Mekanism. Pipes and routers are in [Transport](transport.md).
 
 Each mod is listed once. Decision notes stay in [`docs/mods/`](../mods/manifest.md).
 
