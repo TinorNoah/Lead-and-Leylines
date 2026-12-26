@@ -1,0 +1,150 @@
+/*
+ * The mods pages. Shared pieces first (item slots, fields), then the sky of category islands
+ * and the sheet for one mod. Search, filters and cards are in props.css.
+ */
+:root { --slot: color-mix(in srgb, var(--surface-alt) 82%, var(--ink)); }
+
+.islet { position: relative; display: block; aspect-ratio: 1; }
+.islet > img { width: 100%; height: 100%; object-fit: contain; }
+.islet-strip { position: absolute; inset: 0; overflow: hidden; visibility: hidden; }
+.islet-strip img { max-width: none; width: 1600%; height: 100%; animation: islet-turn 6.4s steps(16) infinite; }
+.islet[data-turning] > img { visibility: hidden; }
+.islet[data-turning] .islet-strip { visibility: visible; }
+@keyframes islet-turn { to { transform: translateX(-100%); } }
+
+.item-slot { flex: none; display: grid; place-items: center; width: 56px; height: 56px; padding: 4px; overflow: hidden; background: var(--slot); box-shadow: inset 3px 3px 0 rgb(0 0 0 / 0.22), inset -3px -3px 0 rgb(255 255 255 / 0.28); }
+html[data-mode="leyline"] .item-slot, html[data-theme="dark"] .item-slot { box-shadow: inset 3px 3px 0 rgb(0 0 0 / 0.38), inset -3px -3px 0 rgb(255 255 255 / 0.1); }
+.icon-block { display: grid; place-items: center; width: 100%; height: 100%; font: 400 28px/1 Jersey, var(--font-plex-sans); color: #fff; background: color-mix(in srgb, var(--block) 72%, #1a1410); box-shadow: inset 0 4px 0 rgb(255 255 255 / 0.3), inset -4px 0 0 rgb(0 0 0 / 0.2), inset 0 -4px 0 rgb(0 0 0 / 0.25); }
+
+.text-link { font-weight: 600; text-align: left; color: var(--accent-text); text-decoration: underline; text-underline-offset: 0.2em; cursor: pointer; }
+.text-link:hover { text-decoration-thickness: 2px; }
+.text-link:disabled { opacity: 0.5; cursor: default; }
+.filter-count { font-weight: 400; font-variant-numeric: tabular-nums; opacity: 0.78; }
+.field { width: 100%; min-height: 42px; padding: 0 12px; font-size: 15px; color: var(--ink); background: var(--surface); border: 2px solid var(--rule-strong); }
+.field::placeholder { color: var(--ink-muted); }
+/* Focus only lands here after picking an island, to carry on from the results. */
+.mods .mods-main:focus-visible { outline: none; }
+.mods :focus-visible, .sheet :focus-visible, .filters :focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; }
+
+/* Sky: the live islands are drawn exactly where these buttons stand. */
+.mods { font-size: 16px; }
+.sky { --sky-h: clamp(500px, 100svh - 158px, 820px); position: relative; isolation: isolate; height: var(--sky-h); overflow: clip; touch-action: pan-y; user-select: none; transition: height 0.5s cubic-bezier(0.4, 0, 0.2, 1); }
+.sky[data-landed] { height: 430px; }
+.sky[data-live] { cursor: grab; }
+.sky[data-held], .sky[data-held] * { cursor: grabbing !important; }
+.sky-air { position: absolute; z-index: 2; inset: 0 0 auto; height: var(--sky-h); pointer-events: none; }
+.sky-air[data-off] { display: none; }
+.sky-air canvas { display: block; width: 100%; height: 100%; }
+.sky-head { position: absolute; z-index: 4; top: 30px; left: max(32px, 50% - 688px); pointer-events: none; transition: opacity 0.25s; }
+.sky[data-landed] .sky-head { opacity: 0; }
+.sky h1 { font-size: calc(clamp(44px, 4.9vw, 72px) * var(--isl-hs, 1)); line-height: 0.85; }
+.sky-head p { margin-top: 12px; font-size: 18px; line-height: 1.5; }
+.sky-slide { display: none; }
+.sky-window { position: absolute; inset: 0 0 auto; height: var(--sky-h); display: grid; place-items: center; }
+.sky-field { position: relative; width: min(100% - 24px, (var(--sky-h) - 16px) * 2.25); aspect-ratio: 2.25; }
+.sky-field li { position: absolute; z-index: 4; left: calc(var(--x) * 1%); top: calc(var(--y) * 1%); width: calc(var(--s) * 1%); aspect-ratio: 1; translate: -50% -50%; }
+.sky-field button { position: relative; display: block; width: 100%; height: 100%; cursor: pointer; }
+.sky[data-live] .sky-field button { cursor: inherit; }
+.sky[data-live] .sky-field button:hover { cursor: pointer; }
+.sky-field .islet { width: 100%; }
+.sky-field [data-live] .islet, .sky[data-landed]:not([data-live]) .sky-field { visibility: hidden; }
+.sky-name { position: absolute; left: 50%; top: 92%; translate: -50% 0; padding: 1px 6px; font-size: 15px; line-height: 1.3; white-space: nowrap; font-variant-numeric: tabular-nums; transition: opacity 0.2s, background 0.15s; }
+.sky-name b { font-weight: 600; }
+.sky-field button:is(:hover, :focus-visible) .sky-name { background: var(--surface); }
+li[data-tie=""] .sky-name { background: var(--surface); }
+li[data-tie="none"] .sky-name { opacity: 0.4; }
+.sky[data-landed] .sky-field button:not(:hover, :focus-visible) .sky-name { opacity: 0; }
+.sky-field button[data-empty] .islet { filter: grayscale(0.8); opacity: 0.55; }
+.sky-field button[data-empty] .sky-name { opacity: 0.65; }
+
+/* Landed: the island on one side, what it is on the other, its main mods circling it. */
+.orbit { display: contents; }
+.land { pointer-events: none; }
+.orbit .item-slot { position: absolute; left: 0; top: 0; width: 48px; height: 48px; padding: 3px; pointer-events: auto; cursor: pointer; animation: fade-in 0.5s 0.7s backwards; }
+.orbit .item-slot:hover { outline: 3px solid var(--accent); }
+.land { position: absolute; z-index: 5; inset: 0 0 auto; height: 430px; display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); align-items: center; max-width: 1440px; margin: 0 auto; padding: 0 32px; }
+.land-text { pointer-events: auto; user-select: text; cursor: auto; animation: land-in 0.6s 0.25s cubic-bezier(0.2, 0.8, 0.2, 1) backwards; }
+@keyframes land-in { from { opacity: 0; translate: -30px 0; } }
+.land-spot { justify-self: center; width: 350px; aspect-ratio: 1; }
+.land h2, .mods-none h2 { font-size: calc(clamp(52px, 6.4vw, 96px) * var(--isl-hs, 1)); line-height: 0.86; }
+.land p { max-width: 33em; margin-top: 16px; font-size: 18px; line-height: 1.5; }
+.land-nav { display: flex; flex-wrap: wrap; gap: 14px; margin-top: 26px; }
+.land-nav .isl-btn { display: inline-flex; align-items: center; gap: 6px; }
+.land-nav svg { width: 20px; height: 20px; }
+
+.mods-none { display: flex; flex-wrap: wrap; align-items: center; gap: 20px 40px; padding: 30px 0; }
+.mods-none .islet { width: 240px; }
+.mods-none p { margin: 14px 0 26px; font-size: 18px; }
+
+/* One mod */
+@keyframes fade-in { from { opacity: 0; } }
+.sheet { position: fixed; inset: 0; z-index: 50; display: grid; grid-template-columns: minmax(0, 1fr) min(47vw, 660px); color: var(--ink); background: linear-gradient(var(--isl-top), var(--bg) 92%); outline: 0; animation: fade-in 0.25s; }
+.sheet-scroll { position: relative; overflow-y: auto; overscroll-behavior: contain; animation: sheet-in 0.42s cubic-bezier(0.2, 0.8, 0.2, 1); }
+@keyframes sheet-in { from { translate: 70px 0; opacity: 0; } }
+
+/* Where the open mod lives. Drag to turn it; the blocks around it are the mods it is tied to. */
+.scene { position: relative; isolation: isolate; overflow: clip; cursor: grab; touch-action: pan-y; user-select: none; }
+.scene[data-held], .scene[data-held] * { cursor: grabbing !important; }
+.scene-air { position: absolute; z-index: 2; inset: 0; pointer-events: none; }
+.scene-air canvas { display: block; width: 100%; height: 100%; }
+.scene-spot { position: absolute; left: 50%; top: 54%; width: min(68%, 58vh); aspect-ratio: 1; translate: -50% -50%; pointer-events: none; }
+.scene-hub { position: absolute; z-index: 5; left: 0; top: 0; width: 78px; height: 78px; pointer-events: none; outline: 4px solid var(--isl-face); }
+.scene-hub[hidden] { display: none; }
+.scene-hub .icon-block { font-size: 42px; }
+.scene-links { position: absolute; z-index: 4; inset: auto 0 0; pointer-events: none; }
+.scene-links a { pointer-events: auto; cursor: pointer; }
+/* A tree takes the middle, and its category's island floats beside it. What a mod without one needs hangs from the island. */
+.scene[data-shape="tree"] .scene-spot { left: 12%; top: 85%; width: 21%; }
+@media (max-width: 999px) {
+  .sheet { display: block; overflow-y: auto; overscroll-behavior: contain; }
+  .sheet-scroll { position: relative; overflow-y: auto; overscroll-behavior: contain; animation: sheet-in 0.42s cubic-bezier(0.2, 0.8, 0.2, 1); }
+  .scene { height: min(46svh, 420px); cursor: auto; }
+  .scene-spot { top: 60%; width: min(58%, 230px); }
+  .scene .scene-hub { width: 52px; height: 52px; }
+  .scene .scene-hub .icon-block { font-size: 30px; }
+  .scene[data-shape="tree"] :is(.scene-air, .scene-spot) { opacity: 0; }
+}
+
+.sheet-bar { position: absolute; z-index: 2; inset: 0 0 auto; display: flex; align-items: center; gap: 6px; padding: 14px 20px; pointer-events: none; }
+.sheet-bar > * { pointer-events: auto; }
+.sheet-bar button { display: grid; place-items: center; width: 50px; height: 50px; cursor: pointer; }
+.sheet-bar button:disabled { opacity: 0.45; cursor: default; }
+.sheet-bar span { padding: 0 10px; line-height: 38px; font-weight: 600; font-variant-numeric: tabular-nums; }
+.sheet-title { overflow-wrap: anywhere; }
+.sheet-summary { margin-top: 10px; line-height: 1.55; }
+.sheet-actions { display: flex; flex-wrap: wrap; }
+.sheet-file { grid-column: 1 / -1; }
+.sheet-facts dd { font-weight: 600; }
+.sheet-file dd { font: 500 15px/1.4 var(--font-plex-mono); overflow-wrap: anywhere; }
+.sheet-mods { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.sheet-mods button { display: flex; align-items: center; width: 100%; font-weight: 600; line-height: 1.2; text-align: left; overflow-wrap: anywhere; cursor: pointer; }
+.sheet .filter-tags { display: flex; flex-wrap: wrap; gap: 8px; }
+.sheet .tag { min-height: 42px; font-size: 15px; font-weight: 600; cursor: pointer; }
+
+/* Too narrow for all of them at once: the sky is wider than the screen and you slide it. */
+@media (max-width: 1099px) {
+  .sky { --sky-h: 610px; }
+  .sky-head { left: 32px; right: 20px; }
+  .sky-wide { display: none; }
+  .sky-slide { display: inline; }
+  .sky-window { place-items: end start; overflow-x: auto; overflow-y: hidden; scrollbar-width: none; }
+  .sky[data-live] .sky-window { overflow: visible; }
+  .sky-field { width: 1240px; aspect-ratio: auto; height: 430px; margin-bottom: 14px; }
+  .sky-field li { left: calc(var(--px) * 1%); top: calc(var(--py) * 1%); width: calc(var(--ps) * 1%); }
+  .land-spot { width: 300px; }
+}
+@media (pointer: coarse) {
+  :is(.mods-status, .filters, [role="dialog"]) .text-link { min-height: 40px; }
+}
+@media (max-width: 699px) {
+  .sky { --sky-h: 630px; }
+  .sky-head { top: 24px; left: 20px; }
+  .sky-head p { margin-top: 8px; font-size: 17px; }
+  .sky[data-landed] { height: auto; }
+  .land { position: relative; height: auto; display: flex; flex-direction: column-reverse; align-items: stretch; padding: 6px 20px 18px; }
+  .land-spot { align-self: center; width: 236px; }
+  .land-text { margin-top: 16px; animation-name: fade-in; }
+  .land-nav { gap: 12px 10px; margin-top: 18px; }
+  html:has(.mods) .site-header { position: relative; }
+  .land p, .mods-none p { font-size: 16px; }
+}

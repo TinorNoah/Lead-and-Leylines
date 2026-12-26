@@ -44,7 +44,10 @@ export function buildSearchIndex(
     const depCount = downstreamCounts?.get(mod.file) ?? 0;
     const isCore = mod.manual_tags.includes("core") || mod.tags.includes("core");
     const featuredScore =
-      depCount * 10 + (isCore ? 25 : 0) + (mod.iconUrl ? 2 : 0);
+      // Libraries are needed by many mods but nobody comes looking for them.
+      (mod.category === "libraries" || mod.manual_tags.includes("library") ? 0 : depCount * 10) +
+      (isCore ? 25 : 0) +
+      (mod.iconUrl ? 2 : 0);
 
     return {
       mod,

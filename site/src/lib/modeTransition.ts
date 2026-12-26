@@ -22,6 +22,8 @@ type ViewTransitionLike = {
 let activeTransitionId = 0;
 let activeViewTransition: ViewTransitionLike | null = null;
 let cleanupTimer: number | null = null;
+/** The side being switched to, until the page has it. */
+let pendingMode: DualityMode | null = null;
 
 function clearVtAttributes() {
   if (typeof document === "undefined") return;
@@ -66,6 +68,13 @@ function waitForCommit(): Promise<void> {
   });
 }
 
+let switchHandler: ((next: DualityMode) => void) | null = null;
+
+/** Lets a page play its own mode change (the homepage turns its island over). It must apply the mode itself. */
+export function setModeSwitchHandler(handler: ((next: DualityMode) => void) | null): void {
+  switchHandler = handler;
+}
+
 /**
  * Interruptible View-Transitions + Top-Layer overlay mode switch:
  * - Uses `document.startViewTransition` with clip-path anchored to the toggle button.
@@ -81,10 +90,14 @@ export function switchModeWithTransition(
   reducedMotion = false,
 ): void {
   const root = document.documentElement;
-  const current: DualityMode =
+  const shown: DualityMode =
     root.getAttribute("data-mode") === "leyline" ? "leyline" : "lead";
 
-  if (current === nextMode) {
+  if ((pendingMode ?? shown) === nextMode) {
+    return;
+  }
+  if (switchHandler) {
+    switchHandler(nextMode);
     return;
   }
 
@@ -106,6 +119,14 @@ export function switchModeWithTransition(
   }
   deactivateVtOverlays();
   clearVtAttributes();
+  // Pressed there and straight back: the page never left this side.
+  pendingMode = shown === nextMode ? null : nextMode;
+  if (!pendingMode) return;
+  const commit = () => {
+    if (id !== activeTransitionId) return;
+    pendingMode = null;
+    applyMode(nextMode);
+  };
 
   const vw = window.innerWidth || 1280;
   const vh = window.innerHeight || 720;
@@ -128,7 +149,7 @@ export function switchModeWithTransition(
   if (reducedMotion) {
     if (supportsVt) {
       root.setAttribute("data-vt-dir", "reduced");
-      const vt = doc.startViewTransition!(() => applyMode(nextMode));
+      const vt = doc.startViewTransition!(commit);
       activeViewTransition = vt;
       void vt.ready?.catch(() => {});
       void vt.updateCallbackDone?.catch(() => {});
@@ -141,7 +162,7 @@ export function switchModeWithTransition(
           }
         });
     } else {
-      applyMode(nextMode);
+      commit();
     }
     return;
   }
@@ -150,7 +171,7 @@ export function switchModeWithTransition(
     root.setAttribute("data-vt-dir", nextMode === "leyline" ? "to-leyline" : "to-lead");
     const vt = doc.startViewTransition!(async () => {
       if (id !== activeTransitionId) return;
-      applyMode(nextMode);
+      commit();
       activateVtOverlays(nextMode);
       await waitForCommit();
     });
@@ -187,7 +208,7 @@ export function switchModeWithTransition(
   const commitOnce = () => {
     if (committed || id !== activeTransitionId) return;
     committed = true;
-    applyMode(nextMode);
+    commit();
   };
 
   window.dispatchEvent(

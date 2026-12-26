@@ -124,6 +124,18 @@ One short sentence: what it adds for a player browsing the list. Mirror the tone
 
 Prefer an existing category. Only add a new `[[category]]` or `[tags]` entry when nothing fits; keep the slug kebab-case and update this table in the same change.
 
+### 7. Site links, logos and islands
+
+The site shows which mods need which. That comes from the jars, not from this catalog, so refresh it after mods change (it needs an instance with the current jars):
+
+```text
+python scripts/site_mod_links.py "<instance>/.minecraft/mods"
+```
+
+The site also keeps its own copy of every mod logo. After adding a mod, save the missing ones (`cd site`, then `bun run gen:icons`). Until then the site asks the store, or shows a letter.
+
+A new category also needs an island picture: add a model to `site/src/island/islets.js` and run `node site/scripts/render-islets.mjs`. Until then the site shows a stand-in.
+
 ## Publish / release flow
 
 Before `python scripts/release.py vX.Y.Z`:

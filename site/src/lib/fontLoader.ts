@@ -2,67 +2,11 @@
 
 import { useEffect } from "react";
 
+import { FACES } from "@/lib/fonts";
 import type { DualityMode } from "@/lib/preferences";
 
 const loadedModes = new Set<DualityMode>();
 let sgaLoaded = false;
-
-export const LEAD_FONT_CSS = `
-@font-face {
-  font-family: "Barlow Condensed Fallback";
-  src: local("Arial Narrow"), local("Arial");
-  size-adjust: 78%;
-  ascent-override: 100%;
-  descent-override: 22%;
-  line-gap-override: 0%;
-}
-@font-face {
-  font-family: "Barlow Condensed";
-  font-style: normal;
-  font-weight: 600;
-  font-display: swap;
-  src: url("/fonts/barlow-condensed-600-latin.woff2") format("woff2");
-}
-@font-face {
-  font-family: "Barlow Condensed";
-  font-style: normal;
-  font-weight: 700;
-  font-display: swap;
-  src: url("/fonts/barlow-condensed-700-latin.woff2") format("woff2");
-}
-`;
-
-export const LEYLINE_FONT_CSS = `
-@font-face {
-  font-family: "Cormorant Garamond Fallback";
-  src: local("Georgia"), local("Times New Roman");
-  size-adjust: 88%;
-  ascent-override: 94%;
-  descent-override: 24%;
-  line-gap-override: 0%;
-}
-@font-face {
-  font-family: "Cormorant Garamond";
-  font-style: normal;
-  font-weight: 500 600;
-  font-display: swap;
-  src: url("/fonts/cormorant-garamond-latin.woff2") format("woff2");
-}
-@font-face {
-  font-family: "Cormorant Garamond";
-  font-style: italic;
-  font-weight: 600;
-  font-display: swap;
-  src: url("/fonts/cormorant-garamond-600-italic-latin.woff2") format("woff2");
-}
-@font-face {
-  font-family: "SGA-Subset";
-  font-style: normal;
-  font-weight: 400;
-  font-display: swap;
-  src: url("/fonts/sga-subset.ttf") format("truetype");
-}
-`;
 
 function registerFontFace(
   family: string,
@@ -97,26 +41,9 @@ export function prefetchModeFonts(mode: DualityMode): void {
   if (typeof document === "undefined" || loadedModes.has(mode)) return;
   loadedModes.add(mode);
 
-  if (mode === "lead") {
-    registerFontFace("Barlow Condensed", "/fonts/barlow-condensed-600-latin.woff2", {
-      style: "normal",
-      weight: "600",
-    });
-    registerFontFace("Barlow Condensed", "/fonts/barlow-condensed-700-latin.woff2", {
-      style: "normal",
-      weight: "700",
-    });
-  } else {
-    registerFontFace("Cormorant Garamond", "/fonts/cormorant-garamond-latin.woff2", {
-      style: "normal",
-      weight: "500 600",
-    });
-    registerFontFace("Cormorant Garamond", "/fonts/cormorant-garamond-600-italic-latin.woff2", {
-      style: "italic",
-      weight: "600",
-    });
-    prefetchSgaFont();
-  }
+  const [family, url] = FACES[mode];
+  registerFontFace(family, url, {});
+  if (mode === "leyline") prefetchSgaFont();
 }
 
 export function ModeFontPrefetcher({ initialMode }: { initialMode: DualityMode }) {

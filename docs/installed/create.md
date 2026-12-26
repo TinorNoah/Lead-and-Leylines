@@ -1,6 +1,6 @@
 # Create
 
-Contraptions and kinetics, including trains. Fast travel, pipes, and routers are in [Transport](transport.md). Spell and storage bridges that extend another mod stay on that mod's page.
+Contraptions and kinetics, including trains. Fast travel, pipes, and routers are in [Transport](transport.md).
 
 Each mod is listed once. Decision notes stay in [`docs/mods/`](../mods/manifest.md).
 
