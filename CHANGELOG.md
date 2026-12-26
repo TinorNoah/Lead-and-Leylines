@@ -18,7 +18,8 @@ Minecraft 1.20.1 Forge history lives on branch `forge-1.20.1` (tag `archive/forg
 
 ### Changed
 
-- New pixel art background for the title and world-loading screens: the Iron Colossus and a dragon tower over the Anchor, among wrecked machines, ruins, and spellwork. It replaces the old rifles-and-ruins painting.
+- New title screen, set at Bastion Zero at dusk: something enormous has walked up to the wall and stopped. It has its own logo and steel buttons, and the start-up and world-loading screens match and show real progress. Buttons in every other menu now share the same look. On new installs, the first loading window is dark instead of bright red. **FancyMenu** and **Drippy Loading Screen** replace **Simple Menu**.
+- The small shortcut buttons that **Create**, **Supplementaries**, **Dungeon Config**, **Colourful Everywhere**, and **Check Engine** added to the title screen are gone. You can still open mod settings from the Mods button. If you had changed client settings for the first four, check them after updating, as they may go back to defaults.
 - **Bastion Zero** has been rebuilt from scratch as a full research base: an arrival hall, a four-storey archive, a map hall, a laboratory, a workshop, a kitchen and bunks, an infirmary, gardens, and something underneath. New worlds only.
 - The people there no longer explain the story to you. They are as lost as you are, and what they tell you changes as things happen.
 - Datapads, tablets, sealed portals, and world events now hint at the story instead of spelling it out.

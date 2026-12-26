@@ -1,0 +1,214 @@
+type = fancymenu_layout
+
+layout-meta {
+  identifier = title_screen
+  is_enabled = true
+  render_custom_elements_behind_vanilla = true
+  widget_identifier_revision = 2
+  layout_index = 0
+}
+
+customization {
+  action = backgroundoptions
+  keepaspectratio = true
+}
+
+menu_background {
+  background_type = image
+  instance_identifier = ll-title-picture
+  show_background = true
+  image_path = [source:location]lead_leylines_menu:textures/title.png
+  parallax = false
+}
+
+element {
+  element_type = image
+  instance_identifier = ll-anchor-glow
+  anchor_point = top-left
+  x = 0
+  y = 0
+  width = 427
+  height = 240
+  stay_on_screen = false
+  source = [source:location]lead_leylines_menu:textures/glow.png
+  advanced_width = {"placeholder":"calc","values":{"decimal":"false","expression":"({"placeholder":"guiwidth"}+floor({"placeholder":"guiheight"}*16/9)+abs({"placeholder":"guiwidth"}-floor({"placeholder":"guiheight"}*16/9)))/2"}}
+  advanced_height = {"placeholder":"calc","values":{"decimal":"false","expression":"({"placeholder":"guiheight"}+floor({"placeholder":"guiwidth"}*9/16)+abs({"placeholder":"guiheight"}-floor({"placeholder":"guiwidth"}*9/16)))/2"}}
+  advanced_posx = {"placeholder":"calc","values":{"decimal":"false","expression":"0-floor((({"placeholder":"guiwidth"}+floor({"placeholder":"guiheight"}*16/9)+abs({"placeholder":"guiwidth"}-floor({"placeholder":"guiheight"}*16/9)))/2-{"placeholder":"guiwidth"})/2)"}}
+  advanced_posy = {"placeholder":"calc","values":{"decimal":"false","expression":"0-floor((({"placeholder":"guiheight"}+floor({"placeholder":"guiwidth"}*9/16)+abs({"placeholder":"guiheight"}-floor({"placeholder":"guiwidth"}*9/16)))/2-{"placeholder":"guiheight"})/2)"}}
+  base_opacity = {"placeholder":"calc","values":{"decimal":"true","expression":"0.7+0.3*sin({"placeholder":"unix_time"}/955)"}}
+}
+
+element {
+  element_type = image
+  instance_identifier = ll-fade
+  anchor_point = top-left
+  x = 0
+  y = 0
+  width = 290
+  height = 240
+  stay_on_screen = false
+  source = [source:location]lead_leylines_menu:textures/fade.png
+  advanced_height = {"placeholder":"guiheight"}
+}
+
+element {
+  element_type = image
+  instance_identifier = ll-logo
+  anchor_point = top-left
+  x = 20
+  y = 21
+  width = 140
+  height = 76
+  stay_on_screen = false
+  source = [source:location]lead_leylines_menu:textures/logo.png
+}
+
+element {
+  element_type = text_v2
+  instance_identifier = ll-version
+  anchor_point = bottom-left
+  x = 23
+  y = -16
+  width = 110
+  height = 20
+  stay_on_screen = false
+  source_mode = direct
+  source = %#C8B99F%Minecraft {"placeholder":"mcversion"}%#%
+  interactable = false
+  background = false
+  auto_line_wrapping = false
+}
+
+vanilla_button {
+  element_type = vanilla_button
+  instance_identifier = mc_titlescreen_singleplayer_button
+  is_hidden = false
+  anchor_point = top-left
+  x = 24
+  y = 102
+  width = 132
+  height = 20
+  stay_on_screen = false
+  label = {"text":"  ","extra":[{"translate":"menu.singleplayer"}]}
+  label_alignment = left
+  label_base_color = #F5E9D3
+  label_hover_color = #FFFFFF
+}
+
+vanilla_button {
+  element_type = vanilla_button
+  instance_identifier = mc_titlescreen_multiplayer_button
+  is_hidden = false
+  anchor_point = top-left
+  x = 24
+  y = 126
+  width = 132
+  height = 20
+  stay_on_screen = false
+  label = {"text":"  ","extra":[{"translate":"menu.multiplayer"}]}
+  label_alignment = left
+  label_base_color = #F5E9D3
+  label_hover_color = #FFFFFF
+}
+
+vanilla_button {
+  element_type = vanilla_button
+  instance_identifier = titlescreen_mods_button
+  is_hidden = false
+  anchor_point = top-left
+  x = 24
+  y = 154
+  width = 132
+  height = 20
+  stay_on_screen = false
+  label = {"text":"  ","extra":[{"translate":"fml.menu.mods"}]}
+  label_alignment = left
+  label_base_color = #F5E9D3
+  label_hover_color = #FFFFFF
+}
+
+vanilla_button {
+  element_type = vanilla_button
+  instance_identifier = mc_titlescreen_options_button
+  is_hidden = false
+  anchor_point = top-left
+  x = 24
+  y = 178
+  width = 132
+  height = 20
+  stay_on_screen = false
+  label = {"text":"  ","extra":[{"translate":"menu.options"}]}
+  label_alignment = left
+  label_base_color = #F5E9D3
+  label_hover_color = #FFFFFF
+}
+
+vanilla_button {
+  element_type = vanilla_button
+  instance_identifier = mc_titlescreen_quit_button
+  is_hidden = false
+  anchor_point = top-left
+  x = 24
+  y = 202
+  width = 132
+  height = 20
+  stay_on_screen = false
+  label = {"text":"  ","extra":[{"translate":"menu.quit"}]}
+  label_alignment = left
+  label_base_color = #F5E9D3
+  label_hover_color = #FFFFFF
+}
+
+vanilla_button {
+  element_type = vanilla_button
+  instance_identifier = mc_titlescreen_language_button
+  is_hidden = false
+  anchor_point = bottom-right
+  x = -68
+  y = -38
+  width = 20
+  height = 20
+  stay_on_screen = false
+}
+
+vanilla_button {
+  element_type = vanilla_button
+  instance_identifier = mc_titlescreen_accessibility_button
+  is_hidden = false
+  anchor_point = bottom-right
+  x = -44
+  y = -38
+  width = 20
+  height = 20
+  stay_on_screen = false
+}
+
+vanilla_button {
+  element_type = vanilla_button
+  instance_identifier = minecraft_logo_widget
+  is_hidden = true
+}
+
+vanilla_button {
+  element_type = vanilla_button
+  instance_identifier = minecraft_splash_widget
+  is_hidden = true
+}
+
+vanilla_button {
+  element_type = vanilla_button
+  instance_identifier = minecraft_branding_widget
+  is_hidden = true
+}
+
+vanilla_button {
+  element_type = vanilla_button
+  instance_identifier = mc_titlescreen_realms_button
+  is_hidden = true
+}
+
+vanilla_button {
+  element_type = vanilla_button
+  instance_identifier = minecraft_realms_notification_icons_widget
+  is_hidden = true
+}

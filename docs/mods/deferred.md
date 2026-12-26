@@ -155,7 +155,7 @@ Inventory Tweaks ReFoxed; No trampling on farmland (no 1.21.1 NF); NetherPortalF
 
 ### UI / loading / shaders
 
-FancyMenu; Drippy Loading Screen; Konkrete; Melody.
+Drippy Early Loading Module: skipped, see Drippy Loading Screen in [utility.md](utility.md). FancyMenu, Drippy Loading Screen, Konkrete, and Melody are installed.
 
 ### Libraries (only with a consumer)
 

@@ -1,0 +1,4 @@
+{
+  // Hide the Dungeon Configs button on the title screen. Settings missing from this file keep their defaults.
+  "titleScreenButton": false
+}

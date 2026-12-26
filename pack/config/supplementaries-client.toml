@@ -1,0 +1,3 @@
+[general]
+	#Hide the Supplementaries config button on the main menu. Its settings stay reachable from the Mods list.
+	configs_button = false

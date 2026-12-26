@@ -1,0 +1,66 @@
+type = fancymenu_layout
+
+layout-meta {
+  identifier = level_loading_screen
+  is_enabled = true
+  render_custom_elements_behind_vanilla = true
+  widget_identifier_revision = 2
+  layout_index = 0
+}
+
+customization {
+  action = backgroundoptions
+  keepaspectratio = true
+}
+
+menu_background {
+  background_type = image
+  instance_identifier = ll-well-picture
+  show_background = true
+  image_path = [source:location]lead_leylines_menu:textures/world_loading.png
+  parallax = false
+}
+
+element {
+  element_type = text_v2
+  instance_identifier = ll-percent
+  anchor_point = bottom-left
+  x = 23
+  y = -43
+  width = 60
+  height = 20
+  stay_on_screen = false
+  source_mode = direct
+  source = {"placeholder":"world_load_progress"}%
+  interactable = false
+  background = false
+  auto_line_wrapping = false
+}
+
+element {
+  element_type = progress_bar
+  instance_identifier = ll-progress
+  anchor_point = bottom-left
+  x = 23
+  y = -20
+  width = 134
+  height = 4
+  stay_on_screen = false
+  progress_source = {"placeholder":"world_load_progress"}
+  direction = right
+  smooth_filling_animation = true
+  bar_texture = [source:location]lead_leylines_menu:textures/progress_fill.png
+  background_texture = [source:location]lead_leylines_menu:textures/progress_frame.png
+}
+
+vanilla_button {
+  element_type = vanilla_button
+  instance_identifier = chunks
+  is_hidden = true
+}
+
+vanilla_button {
+  element_type = vanilla_button
+  instance_identifier = percentage
+  is_hidden = true
+}
