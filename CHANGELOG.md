@@ -40,6 +40,8 @@ Minecraft 1.20.1 Forge history lives on branch `forge-1.20.1` (tag `archive/forg
 - Each finale pearl now takes one completed core or Crown. Reusable Keeper relics and the Omniversal Core only need one slot per recipe. The campaign waits for both Bringer phases, and the Nether and Elvenite milestones come before tasks that need their materials.
 - Slow joins get up to five minutes before the game gives up with "Timed Out". The old, shorter limit was still in effect despite earlier attempts to raise it.
 - Bastion Zero is now safe. Hostile mobs cannot spawn in or walk into the base, and wild ones no longer spawn close to it.
+- Fixed six **Reinhardt's HBM** loot chests, including the standard, reinforced and unbreakable vault safes, that were always empty.
+- The server list can now warn you when your pack version differs from the server's.
 
 ### Removed
 

@@ -94,6 +94,8 @@ Inventory sorting and the shader keys are unbound. The minimap sits in the top r
 
 **Connection**: login, disconnect, and read timeouts are 300 seconds (`connectivity.json`, and `-Dneoforge.readTimeout=300` in `user_jvm_args.txt`), because a first join to this pack is slow. Packet size limits are off.
 
+**Version check**: Better Compatibility Checker (`bcc-common.toml`) reports the pack name `"Lead and Leylines"` and version `"0.3.9"` to the multiplayer server list so mismatched pack versions warn players.
+
 **No effect on play**: `c2me.toml` (every key is "default"), `ferritecore-mixin.toml`, `badoptimizations.txt`, `modernfix-mixins.properties`, `alltheleaks.json`, `leaky.json`, `ftbqopt.snbt`, `justenoughthreads-client.toml`, `fml.toml`, `entity_model_features.json`, `wover/` and `bclib/` client files. They tune performance, memory reports, logging, and setup screens. `tooltipoverhaul/custom_frames.json` only draws item tooltip frames.
 
 `global_packs.toml` is explained on the [datapacks page](datapacks.md).
