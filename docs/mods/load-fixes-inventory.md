@@ -302,6 +302,18 @@ Fixing the three root item/block tags also clears the two cascades for free:
 `c:animal_foods` (references `#minecraft:rabbit_food`) and `create:brittle`
 (references `#farmersdelight:pies`) need no files of their own.
 
+### Reinhardt's HBM vault loot (2026-12-24)
+
+One unregistered item makes Minecraft drop the whole loot table, so these six chests were empty. The overrides under
+`lead-leylines-load-fixes/data/reinhardtshbm/loot_table/chests/` are the mod's own tables (GPL-3.0-or-later) without the bad entries.
+
+| Table | Dropped entry |
+| --- | --- |
+| `pool_ammo`, `pool_vault_lockers`, `safe/vault_standard`, `safe/vault_reinforced`, `safe/vault_unbreakable` | `reinhardtshbm:ammo_container` |
+| `pool_red_pedestal` | `reinhardtshbm:weapon_mod_special` (two), `reinhardtshbm:ballistic_gauntlet` |
+
+Re-check when the mod updates: our copies win over upstream changes to these tables.
+
 ### Missing-file stubs + broken advancement parents (2026-10-10 audit boot)
 
 Same boot surfaced three `MappedRegistry ... not present in data pack` WARNs and

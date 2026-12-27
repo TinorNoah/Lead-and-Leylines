@@ -27,7 +27,7 @@ The pack's own data and assets under `pack/global_packs/`. [Global Packs](../ent
 | `lead-leylines-compat-recipes` | 710 cutting, milling, and crushing recipes, plus the airbase recipe |
 | `lead-leylines-oritech-create-compat` | 18 Create and furnace recipes for Oritech metals and biomass |
 | `lead-leylines-starting-kit` | One iron backpack per player; four automatic guidebooks turned off |
-| `lead-leylines-load-fixes` | 89 small fixes for broken or duplicate mod data |
+| `lead-leylines-load-fixes` | 95 small fixes for broken or duplicate mod data |
 | `lead-leylines-orphan-loot` | 120 empty loot tables that silence errors for blocks that do not exist. No effect in play |
 
 | Folder in `required_resources/` | Effect |
@@ -133,7 +133,7 @@ The three watch advancements (`lead_leylines:watch_bell`, `lead_leylines:watch_s
 
 **Recipes switched off in load-fixes** are mostly duplicates or point at missing items: Unusual End food and chorus cutting, Twilight decorations, Spectrum drink fluids, cannon moulds, AE2 press circuits, and Create Shimmer doors. One is a real balance choice: `armageddon_mod:bsotlh_duplication_recipe`, which copied the legendary hero's sword.
 
-Other choices in load-fixes: half the online players sleeping skips the night, Tempads no longer appear in loot, and Spawn's clams do not generate.
+Other choices in load-fixes: half the online players sleeping skips the night, Tempads no longer appear in loot, Spawn's clams do not generate, and six Reinhardt's HBM vault/chest loot tables drop unregistered items so they are no longer empty.
 
 ## Lore and guidance
 

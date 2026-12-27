@@ -41,6 +41,7 @@ from read_pack_versions import ROOT, read_pack
 
 README = ROOT / "README.md"
 CHANGELOG_FILE = ROOT / "CHANGELOG.md"
+BCC_CONFIG = ROOT / "pack" / "config" / "bcc-common.toml"
 CHANNELS = ("alpha", "beta", "release")
 SECTION_HEADING = re.compile(r"^## \[")
 BULLET_LINE = re.compile(r"^[-*+]\s+\S")
@@ -193,6 +194,10 @@ def assert_ready(pack: dict[str, str], tag: str, version: str, *, dry_run: bool)
     if readme_version != version:
         raise SystemExit(
             f"README pack version {readme_version!r} does not match tag {tag}"
+        )
+    if f'modpackVersion = "{version}"' not in BCC_CONFIG.read_text(encoding="utf-8"):
+        raise SystemExit(
+            f"{BCC_CONFIG.relative_to(ROOT)} modpackVersion does not match tag {tag}"
         )
     branch = git_output(["rev-parse", "--abbrev-ref", "HEAD"])
     if branch != "main":

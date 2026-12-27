@@ -11,7 +11,7 @@ Policy: [docs/RELEASING.md](../../../docs/RELEASING.md). Defaults: a GitHub prer
 ## 1. Prepare the version (branch and PR)
 
 1. `CHANGELOG.md` `[Unreleased]` must have real bullets. If it has none, stop; do not invent any.
-2. Set `version = "X.Y.Z"` in `pack/pack.toml` and the same version in the README Pack details table. Never reuse a shipped version.
+2. Set `version = "X.Y.Z"` in `pack/pack.toml`, `modpackVersion = "X.Y.Z"` in `pack/config/bcc-common.toml`, and the same version in the README Pack details table. Never reuse a shipped version.
 3. Rename `[Unreleased]` to `## [X.Y.Z] - YYYY-MM-DD` and add a new empty `[Unreleased]` with Added, Changed, Fixed, and Removed.
 4. `packwiz refresh` from `pack/`.
 5. Run the checks; CI is disabled, so nothing else will:
