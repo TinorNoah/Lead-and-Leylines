@@ -1,0 +1,5 @@
+kind	id	name	stats	obtain	used_in
+block	irons_patreon_lib:player_statue	Patreon Statue	hardness 1.5
+block	irons_patreon_lib:transmog_table	Patreon Transmog Table	hardness 2.5
+item	irons_lib:player_statue	Patreon Statue		recipe stonecutting×1 [irons_lib:player_statue]; mined irons_lib:player_statue, irons_patreon_lib:player_statue
+item	irons_lib:transmog_table	Patreon Transmog Table		recipe crafting_shaped×1 [irons_lib:transmog_table]; mined irons_lib:transmog_table, irons_patreon_lib:transmog_table

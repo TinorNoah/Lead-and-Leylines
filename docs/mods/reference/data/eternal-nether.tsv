@@ -1,0 +1,49 @@
+kind	id	name	stats	obtain	used_in
+entity	eternalnether:corpor	Corpor	monster, health 60, damage 4		loot eternalnether:entities/corpor
+entity	eternalnether:piglin_hunter	Piglin Hunter	monster, health 50, damage 7	structure spawns eternalnether:piglin_manor	loot eternalnether:entities/piglin_hunter
+entity	eternalnether:piglin_prisoner	Piglin Prisoner	monster, health 24, damage 6		loot eternalnether:entities/piglin_prisoner
+entity	eternalnether:warped_enderman	Warped Enderman	monster, health 55, damage 8.5	structure spawns eternalnether:citadel	loot eternalnether:entities/warped_enderman
+entity	eternalnether:wex	Wex	monster, health 14, damage 4		loot eternalnether:entities/wex
+entity	eternalnether:wither_skeleton_horse	Withered Skeleton Horse	creature, health 35		loot eternalnether:entities/wither_skeleton_horse
+entity	eternalnether:wither_skeleton_knight	Wither Skeleton Knight	monster, health 60, damage 2, armor 2		loot eternalnether:entities/wither_skeleton_knight
+entity	eternalnether:wraither	Wraither	monster, health 24, damage 2		loot eternalnether:entities/wraither
+entity-other	eternalnether:warped_ender_pearl	Warped Ender Pearl	misc
+item	eternalnether:chiseled_warped_nether_bricks	Chiseled Warped Nether Brick		recipe crafting_shaped×1, stonecutting×1 [eternalnether:chiseled_warped_nether_bricks (+1)]; mined eternalnether:chiseled_warped_nether_bricks
+item	eternalnether:chiseled_withered_blackstone	Chiseled Withered Blackstone		recipe crafting_shaped×1, stonecutting×1 [eternalnether:chiseled_withered_blackstone (+1)]; mined eternalnether:chiseled_withered_blackstone
+item	eternalnether:cobbled_blackstone	Cobbled Blackstone		mined eternalnether:cobbled_blackstone, minecraft:blackstone	1: eternalnether:blackstone
+item	eternalnether:corpor_spawn_egg	Corpor Spawn Egg
+item	eternalnether:cracked_withered_blackstone	Cracked Withered Blackstone		recipe smelting×1 [eternalnether:cracked_withered_blackstone]; mined eternalnether:cracked_withered_blackstone	6: eternalnether:cracked_withered_blackstone_slab, eternalnether:cracked_withered_blackstone_slab_from_cracked_withered_blackstone_stonecutting (+4)
+item	eternalnether:cracked_withered_blackstone_slab	Cracked Withered Blackstone Slab		recipe crafting_shaped×1, stonecutting×1 [eternalnether:cracked_withered_blackstone_slab (+1)]; mined eternalnether:cracked_withered_blackstone_slab
+item	eternalnether:cracked_withered_blackstone_stairs	Cracked Withered Blackstone Stairs		recipe crafting_shaped×1, stonecutting×1 [eternalnether:cracked_withered_blackstone_stairs (+1)]; mined eternalnether:cracked_withered_blackstone_stairs
+item	eternalnether:cracked_withered_blackstone_wall	Cracked Withered Blackstone Wall		recipe crafting_shaped×1, stonecutting×1 [eternalnether:cracked_withered_blackstone_wall (+1)]; mined eternalnether:cracked_withered_blackstone_wall
+item	eternalnether:cutlass	Cutlass	durability 312, attack_damage +5 mainhand, attack_speed -1.6 mainhand, epicfight:stamina -4 mainhand, epicfight:stamina -4 offhand, epicfight_poise:poise +30 mainhand, epicfight_poise:poise +30 offhand, epicfight_poise:poise_damage +50 mainhand
+item	eternalnether:gilded_netherite_shield	Gilded Netherite Shield	durability 1512, epicfight:stamina -4 mainhand, epicfight:stamina -4 offhand, epicfight_poise:poise +30 mainhand, epicfight_poise:poise +30 offhand
+item	eternalnether:netherite_bell	Netherite Bell		mined eternalnether:netherite_bell
+item	eternalnether:piglin_hunter_spawn_egg	Piglin Hunter Spawn Egg
+item	eternalnether:piglin_prisoner_spawn_egg	Piglin Prisoner Spawn Egg
+item	eternalnether:soul_stone	Soul Stone		mined eternalnether:soul_stone; loot eternalnether:chests/catacomb/treasure_rib
+item	eternalnether:warped_ender_pearl	Warped Ender Pearl		loot eternalnether:chests/citadel, eternalnether:entities/warped_enderman
+item	eternalnether:warped_enderman_spawn_egg	Warped Enderman Spawn Egg
+item	eternalnether:warped_nether_brick_slab	Warped Nether Brick Slab		recipe crafting_shaped×1, stonecutting×1 [eternalnether:warped_nether_brick_slab (+1)]; mined eternalnether:warped_nether_brick_slab	2: eternalnether:chiseled_warped_nether_bricks, eternalnether:chiseled_warped_nether_bricks_from_warped_nether_brick_slab_stonecutting
+item	eternalnether:warped_nether_brick_stairs	Warped Nether Brick Stairs		recipe crafting_shaped×1, stonecutting×1 [eternalnether:warped_nether_brick_stairs (+1)]; mined eternalnether:warped_nether_brick_stairs
+item	eternalnether:warped_nether_brick_wall	Warped Nether Brick Wall		recipe crafting_shaped×1, stonecutting×1 [eternalnether:warped_nether_brick_wall (+1)]; mined eternalnether:warped_nether_brick_wall
+item	eternalnether:warped_nether_bricks	Warped Nether Bricks		recipe crafting_shaped×1 [eternalnether:warped_nether_bricks]; mined eternalnether:warped_nether_bricks	6: eternalnether:warped_nether_brick_slab, eternalnether:warped_nether_brick_slab_from_warped_nether_bricks_stonecutting (+4)
+item	eternalnether:wex_spawn_egg	Wex Spawn Egg
+item	eternalnether:wither_skeleton_horse_spawn_egg	Withered Skeleton Horse Spawn Egg
+item	eternalnether:wither_skeleton_knight_spawn_egg	Wither Skeleton Knight Spawn Egg
+item	eternalnether:wither_waltz_music_disc	Music Disc		loot dungeons_arise:chests/mines_treasure_small, dungeons_arise:chests/mining_system/mining_system_barrels, dungeons_arise:chests/mushroom_mines/mushroom_mines_ores (+4)	6: ars_technica:blank_disc, eternal_starlight:ether_conversion/music_disc (+4)
+item	eternalnether:withered_basalt	Withered Basalt		mined eternalnether:withered_basalt
+item	eternalnether:withered_blackstone	Withered Blackstone		mined eternalnether:withered_blackstone	7: eternalnether:cracked_withered_blackstone, eternalnether:withered_blackstone_slab (+5)
+item	eternalnether:withered_blackstone_slab	Withered Blackstone Slab		recipe crafting_shaped×1, stonecutting×1 [eternalnether:withered_blackstone_slab (+1)]; mined eternalnether:withered_blackstone_slab	2: eternalnether:chiseled_withered_blackstone, eternalnether:chiseled_withered_blackstone_from_withered_blackstone_slab_stonecutting
+item	eternalnether:withered_blackstone_stairs	Withered Blackstone Stairs		recipe crafting_shaped×1, stonecutting×1 [eternalnether:withered_blackstone_stairs (+1)]; mined eternalnether:withered_blackstone_stairs
+item	eternalnether:withered_blackstone_wall	Withered Blackstone Wall		recipe crafting_shaped×1, stonecutting×1 [eternalnether:withered_blackstone_wall (+1)]; mined eternalnether:withered_blackstone_wall
+item	eternalnether:withered_bone	Withered Bone		loot eternalnether:entities/corpor, eternalnether:entities/wither_skeleton_horse, eternalnether:entities/wither_skeleton_knight (+2)	19: apotheosis:gateways/tiered/frontier, destiny:gun/bad_juju (+17)
+item	eternalnether:withered_bone_block	Withered Bone Block		recipe crafting_shaped×1 [eternalnether:withered_bone_block]; mined eternalnether:withered_bone_block	1: eternalnether:withered_bone_meal_from_withered_bone_block
+item	eternalnether:withered_bone_meal	Withered Bone Meal		recipe crafting_shapeless×2 [eternalnether:withered_bone_meal (+1)]	1: eternalnether:withered_bone_block
+item	eternalnether:withered_coal_block	Withered Coal Block		mined eternalnether:withered_coal_block
+item	eternalnether:withered_debris	Withered Debris		mined eternalnether:withered_debris
+item	eternalnether:withered_quartz_block	Withered Quartz Block		mined eternalnether:withered_quartz_block
+item	eternalnether:wraither_spawn_egg	Wraither Spawn Egg
+structure	eternalnether:catacomb		eternalnether:catacomb, underground_decoration	eternalnether:catacomb spacing 24/8; 1 biomes: minecraft:soul_sand_valley
+structure	eternalnether:citadel		eternalnether:citadel, surface_structures	eternalnether:citadel spacing 24/8; 1 biomes: minecraft:warped_forest
+structure	eternalnether:piglin_manor		eternalnether:citadel, surface_structures	eternalnether:piglin_manor spacing 24/8; 1 biomes: minecraft:crimson_forest

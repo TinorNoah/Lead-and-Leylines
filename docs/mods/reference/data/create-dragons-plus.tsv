@@ -1,0 +1,40 @@
+kind	id	name	stats	obtain	used_in
+block	create_dragons_plus:black_dye	Black Dye	hardness 100	recipe create:mixing×1 [create_dragons_plus:mixing/black_dye_from_item]
+block	create_dragons_plus:blue_dye	Blue Dye	hardness 100	recipe create:mixing×1 [create_dragons_plus:mixing/blue_dye_from_item]
+block	create_dragons_plus:brown_dye	Brown Dye	hardness 100	recipe create:mixing×1 [create_dragons_plus:mixing/brown_dye_from_item]
+block	create_dragons_plus:cyan_dye	Cyan Dye	hardness 100	recipe create:mixing×1 [create_dragons_plus:mixing/cyan_dye_from_item]
+block	create_dragons_plus:dragon_breath	Dragon's Breath	hardness 100	recipe create:emptying×1 [create_dragons_plus:emptying/dragon_breath]
+block	create_dragons_plus:dragon_breath_cauldron	Dragon's Breath Cauldron	hardness 2
+block	create_dragons_plus:gray_dye	Gray Dye	hardness 100	recipe create:mixing×1 [create_dragons_plus:mixing/gray_dye_from_item]
+block	create_dragons_plus:green_dye	Green Dye	hardness 100	recipe create:mixing×1 [create_dragons_plus:mixing/green_dye_from_item]
+block	create_dragons_plus:light_blue_dye	Light Blue Dye	hardness 100	recipe create:mixing×1 [create_dragons_plus:mixing/light_blue_dye_from_item]
+block	create_dragons_plus:light_gray_dye	Light Gray Dye	hardness 100	recipe create:mixing×1 [create_dragons_plus:mixing/light_gray_dye_from_item]
+block	create_dragons_plus:lime_dye	Lime Dye	hardness 100	recipe create:mixing×1 [create_dragons_plus:mixing/lime_dye_from_item]
+block	create_dragons_plus:magenta_dye	Magenta Dye	hardness 100	recipe create:mixing×1 [create_dragons_plus:mixing/magenta_dye_from_item]
+block	create_dragons_plus:orange_dye	Orange Dye	hardness 100	recipe create:mixing×1 [create_dragons_plus:mixing/orange_dye_from_item]
+block	create_dragons_plus:pink_dye	Pink Dye	hardness 100	recipe create:mixing×1 [create_dragons_plus:mixing/pink_dye_from_item]
+block	create_dragons_plus:purple_dye	Purple Dye	hardness 100	recipe create:mixing×1 [create_dragons_plus:mixing/purple_dye_from_item]
+block	create_dragons_plus:red_dye	Red Dye	hardness 100	recipe create:mixing×1 [create_dragons_plus:mixing/red_dye_from_item]
+block	create_dragons_plus:white_dye	White Dye	hardness 100	recipe create:mixing×1 [create_dragons_plus:mixing/white_dye_from_item]
+block	create_dragons_plus:yellow_dye	Yellow Dye	hardness 100	recipe create:mixing×1 [create_dragons_plus:mixing/yellow_dye_from_item]
+item	create_dragons_plus:black_dye_bucket	Black Dye Bucket			2: create_connected:item_application/black_dyeing_catalyst_dragons_plus_from_empty, industrialforegoingextra:shaped/big_dissolution_chamber
+item	create_dragons_plus:blaze_upgrade_smithing_template	Smithing Template		recipe crafting_shaped×1 [create_dragons_plus:crafting/blaze_upgrade_smithing_template]; loot minecraft:chests/bastion_bridge, minecraft:chests/bastion_hoglin_stable, minecraft:chests/bastion_other (+2)	4: create_dragons_plus:crafting/blaze_upgrade_smithing_template, create_enchantment_industry:smithing/blaze_composer (+2)
+item	create_dragons_plus:blue_dye_bucket	Blue Dye Bucket			2: create_connected:item_application/blue_dyeing_catalyst_dragons_plus_from_empty, industrialforegoingextra:shaped/big_dissolution_chamber
+item	create_dragons_plus:brown_dye_bucket	Brown Dye Bucket			2: create_connected:item_application/brown_dyeing_catalyst_dragons_plus_from_empty, industrialforegoingextra:shaped/big_dissolution_chamber
+item	create_dragons_plus:cyan_dye_bucket	Cyan Dye Bucket			2: create_connected:item_application/cyan_dyeing_catalyst_dragons_plus_from_empty, industrialforegoingextra:shaped/big_dissolution_chamber
+item	create_dragons_plus:dragon_breath_bucket	Dragon's Breath Bucket			2: create_connected:item_application/ending_catalyst_dragons_breath_from_empty, industrialforegoingextra:shaped/big_dissolution_chamber
+item	create_dragons_plus:fluid_hatch	Fluid Hatch		recipe crafting_shapeless×1 [create_dragons_plus:crafting/fluid_hatch]; mined create_dragons_plus:fluid_hatch	1: create_enchantment_industry:item_application/experience_hatch
+item	create_dragons_plus:gray_dye_bucket	Gray Dye Bucket			2: create_connected:item_application/gray_dyeing_catalyst_dragons_plus_from_empty, industrialforegoingextra:shaped/big_dissolution_chamber
+item	create_dragons_plus:green_dye_bucket	Green Dye Bucket			2: create_connected:item_application/green_dyeing_catalyst_dragons_plus_from_empty, industrialforegoingextra:shaped/big_dissolution_chamber
+item	create_dragons_plus:light_blue_dye_bucket	Light Blue Dye Bucket			2: create_connected:item_application/light_blue_dyeing_catalyst_dragons_plus_from_empty, industrialforegoingextra:shaped/big_dissolution_chamber
+item	create_dragons_plus:light_gray_dye_bucket	Light Gray Dye Bucket			2: create_connected:item_application/light_gray_dyeing_catalyst_dragons_plus_from_empty, industrialforegoingextra:shaped/big_dissolution_chamber
+item	create_dragons_plus:lime_dye_bucket	Lime Dye Bucket			2: create_connected:item_application/lime_dyeing_catalyst_dragons_plus_from_empty, industrialforegoingextra:shaped/big_dissolution_chamber
+item	create_dragons_plus:magenta_dye_bucket	Magenta Dye Bucket			2: create_connected:item_application/magenta_dyeing_catalyst_dragons_plus_from_empty, industrialforegoingextra:shaped/big_dissolution_chamber
+item	create_dragons_plus:orange_dye_bucket	Orange Dye Bucket			2: create_connected:item_application/orange_dyeing_catalyst_dragons_plus_from_empty, industrialforegoingextra:shaped/big_dissolution_chamber
+item	create_dragons_plus:pink_dye_bucket	Pink Dye Bucket			2: create_connected:item_application/pink_dyeing_catalyst_dragons_plus_from_empty, industrialforegoingextra:shaped/big_dissolution_chamber
+item	create_dragons_plus:purple_dye_bucket	Purple Dye Bucket			2: create_connected:item_application/purple_dyeing_catalyst_dragons_plus_from_empty, industrialforegoingextra:shaped/big_dissolution_chamber
+item	create_dragons_plus:rare_blaze_package	Rare Package
+item	create_dragons_plus:rare_marble_gate_package	Rare Package
+item	create_dragons_plus:red_dye_bucket	Red Dye Bucket			2: create_connected:item_application/red_dyeing_catalyst_dragons_plus_from_empty, industrialforegoingextra:shaped/big_dissolution_chamber
+item	create_dragons_plus:white_dye_bucket	White Dye Bucket			2: create_connected:item_application/white_dyeing_catalyst_dragons_plus_from_empty, industrialforegoingextra:shaped/big_dissolution_chamber
+item	create_dragons_plus:yellow_dye_bucket	Yellow Dye Bucket			2: create_connected:item_application/yellow_dyeing_catalyst_dragons_plus_from_empty, industrialforegoingextra:shaped/big_dissolution_chamber

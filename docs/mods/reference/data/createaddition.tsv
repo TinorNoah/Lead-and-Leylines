@@ -1,0 +1,55 @@
+kind	id	name	stats	obtain	used_in
+block	createaddition:bioethanol	Bioethanol	hardness 100	recipe create:mixing×1 [createaddition:mixing/bioethanol]
+block	createaddition:liquid_blaze_burner	Blaze Burner with Straw	hardness 3
+block	createaddition:seed_oil	Seed Oil	hardness 100	recipe create:compacting×1 [createaddition:compacting/seed_oil]
+effect	createaddition:shocking	Shocked
+item	createaddition:alternator	Alternator		recipe create:mechanical_crafting×1 [createaddition:mechanical_crafting/alternator]; mined createaddition:alternator
+item	createaddition:barbed_wire	Barbed Wire		recipe crafting_shaped×1 [createaddition:crafting/barbed_wire]; mined createaddition:barbed_wire
+item	createaddition:bioethanol_bucket	Bucket of Biofuel			1: industrialforegoingextra:shaped/big_dissolution_chamber
+item	createaddition:biomass	Biomass		recipe create:mixing×8 [createaddition:mixing/biomass_from_crops (+7)]	15: createaddition:compacting/biomass_pellet, createaddition:crafting/festive_spool (+13)
+item	createaddition:biomass_pellet	Biomass Pellet		recipe crafting_shapeless×1, create:compacting×1 [createaddition:compacting/biomass_pellet (+1)]	1: createaddition:crafting/biomass_pallet_block
+item	createaddition:biomass_pellet_block	Biomass Pallet		recipe crafting_shaped×1 [createaddition:crafting/biomass_pallet_block]; mined createaddition:biomass_pellet_block	2: createaddition:crafting/biomass_pellet_from_biomass_pallet_block, oritech:biomass_blockblockinv
+item	createaddition:brass_rod	Brass Rod			1: hephaestus:smeltery/melting/alltheores_compat/metal/brass/rod
+item	createaddition:cake_base	Cake Base		recipe create:compacting×1 [createaddition:compacting/cake_base]	1: createaddition:smoking/cake_base_baked
+item	createaddition:cake_base_baked	Baked Cake Base		recipe smoking×1 [createaddition:smoking/cake_base_baked]	3: createaddition:filling/cake, createaddition:filling/chocolate_cake (+1)
+item	createaddition:capacitor	Capacitor		recipe crafting_shaped×2 [createaddition:crafting/capacitor_1 (+1)]	4: createaddition:crafting/modular_accumulator, createaddition:mechanical_crafting/electric_motor (+2)
+item	createaddition:chocolate_cake	Chocolate Cake		recipe create:filling×1 [createaddition:filling/chocolate_cake]	2: ars_unification:crush/oritech/pulverizer/biobasic, not_enough_glyphs:glyph_feed
+item	createaddition:connector	Small Connector		recipe crafting_shapeless×1 [createaddition:crafting/connector]; mined createaddition:connector	2: createaddition:crafting/redstone_relay, createaddition:crafting/small_light_connector
+item	createaddition:copper_rod	Copper Rod			19: ars_unification:crush/modern_industrialization/materials/copper/macerator/rod, ars_unification:press/modern_industrialization/materials/copper/compressor/ring (+17)
+item	createaddition:copper_spool	Copper Spool		recipe crafting_shaped×1 [createaddition:crafting/copper_spool]	6: createaddition:crafting/festive_spool, createaddition:crafting/portable_energy_interface (+4)
+item	createaddition:copper_wire	Copper Wire			47: createaddition:crafting/copper_spool, reinhardtshbm:arc_welder/wire_dense_copper (+45)
+item	createaddition:creative_energy	Creative Generator		mined createaddition:creative_energy
+item	createaddition:diamond_grit	Diamond Grit			35: alltheores:processing/diamond/from_dust, appflux:16m_core (+33)
+item	createaddition:diamond_grit_sandpaper	Diamond Grit Sand Paper	durability 1024	recipe crafting_shapeless×1 [createaddition:crafting/diamond_grit_sandpaper]
+item	createaddition:digital_adapter	Digital Adapter		mined createaddition:digital_adapter
+item	createaddition:electric_motor	Electric Motor		recipe create:mechanical_crafting×1, reinhardtshbm:assembly_machine×1 [createaddition:mechanical_crafting/electric_motor (+1)]; mined createaddition:electric_motor	1: createaddition:crafting/servo_motor
+item	createaddition:electric_pump	Electric Pump		recipe create:mechanical_crafting×1 [createaddition:mechanical_crafting/electric_pump]; mined createaddition:electric_pump
+item	createaddition:electrum_amulet	Pale Gold Amulet		recipe crafting_shaped×1 [createaddition:crafting/electrum_amulet]
+item	createaddition:electrum_block	Electrum Block			10: createaddition:crafting/electrum_ingot_from_electrum_block, createmetalwork:bigcannons/melting/electrum_block_from_alltheores (+8)
+item	createaddition:electrum_ingot	Electrum Ingot			79: advanced_ae:eaelargeappupgrade, advanced_ae:smallappupgrade (+77)
+item	createaddition:electrum_nugget	Electrum Nugget			10: ae2:matter_cannon/nuggets/electrum, ars_unification:crush/modern_industrialization/materials/electrum/macerator/nugget (+8)
+item	createaddition:electrum_rod	Electrum Rod			1: hephaestus:smeltery/melting/alltheores_compat/metal/electrum/rod
+item	createaddition:electrum_sheet	Electrum Sheet			24: ars_unification:crush/modern_industrialization/materials/electrum/macerator/plate, createaddition:rolling/electrum_plate (+22)
+item	createaddition:electrum_spool	Electrum Spool		recipe crafting_shaped×1 [createaddition:crafting/electrum_spool]
+item	createaddition:electrum_wire	Electrum Wire		recipe createaddition:charging×1, createaddition:rolling×1, createdieselgenerators:wire_cutting×1 [createaddition:charging/electrify_gold_wire (+2)]	3: createaddition:crafting/electrum_amulet, createaddition:crafting/electrum_spool (+1)
+item	createaddition:festive_spool	Copper Spool with Festive Lights		recipe crafting_shapeless×1 [createaddition:crafting/festive_spool]
+item	createaddition:gold_rod	Gold Rod			13: ars_unification:crush/modern_industrialization/materials/gold/macerator/rod, ars_unification:press/modern_industrialization/materials/gold/compressor/ring (+11)
+item	createaddition:gold_spool	Gold Spool		recipe crafting_shaped×1 [createaddition:crafting/gold_spool]
+item	createaddition:gold_wire	Gold Wire			33: createaddition:charging/electrify_gold_wire, createaddition:crafting/gold_spool (+31)
+item	createaddition:honey_cake	Honey Cake		recipe create:filling×1 [createaddition:filling/honey_cake]	2: ars_unification:crush/oritech/pulverizer/biobasic, not_enough_glyphs:glyph_feed
+item	createaddition:iron_rod	Iron Rod			12: ars_unification:crush/modern_industrialization/materials/iron/macerator/rod, ars_unification:press/modern_industrialization/materials/iron/compressor/ring (+10)
+item	createaddition:iron_wire	Iron Wire		recipe createaddition:rolling×1, createdieselgenerators:wire_cutting×1 [createaddition:rolling/iron_plate (+1)]	2: createaddition:crafting/barbed_wire, createaddition:crafting/small_light_connector
+item	createaddition:large_connector	Large Connector		recipe crafting_shapeless×1 [createaddition:crafting/large_connector]; mined createaddition:large_connector
+item	createaddition:modular_accumulator	Accumulator		recipe crafting_shaped×1 [createaddition:crafting/modular_accumulator]; mined createaddition:modular_accumulator
+item	createaddition:portable_energy_interface	Portable Energy Interface		recipe crafting_shapeless×1 [createaddition:crafting/portable_energy_interface]; mined createaddition:portable_energy_interface
+item	createaddition:redstone_relay	Redstone Relay		recipe crafting_shaped×1 [createaddition:crafting/redstone_relay]; mined createaddition:redstone_relay
+item	createaddition:rolling_mill	Rolling Mill		recipe crafting_shaped×1 [createaddition:crafting/rolling_mill]; mined createaddition:rolling_mill
+item	createaddition:seed_oil_bucket	Bucket of Seed Oil			1: industrialforegoingextra:shaped/big_dissolution_chamber
+item	createaddition:servo_motor	Servo Motor		recipe crafting_shapeless×1 [createaddition:crafting/servo_motor]; mined createaddition:servo_motor
+item	createaddition:small_light_connector	Small Connector With Light		recipe crafting_shapeless×1 [createaddition:crafting/small_light_connector]; mined createaddition:small_light_connector
+item	createaddition:spool	Empty Spool		recipe crafting_shaped×1 [createaddition:crafting/spool]	3: createaddition:crafting/copper_spool, createaddition:crafting/electrum_spool (+1)
+item	createaddition:straw	Straw		recipe createaddition:rolling×2 [create:rolling/bamboo (+1)]; mined createaddition:liquid_blaze_burner
+item	createaddition:tesla_coil	Tesla Coil		recipe create:mechanical_crafting×1 [createaddition:mechanical_crafting/tesla_coil]; mined createaddition:tesla_coil
+item	createaddition:zinc_sheet	Zinc Sheet			84: alchemistry:dissolver/plates/zinc, createaddition:crafting/capacitor_1 (+82)
+potato-projectile	createaddition:chocolate_cake			registry create:potato_projectile/type
+potato-projectile	createaddition:honey_cake			registry create:potato_projectile/type

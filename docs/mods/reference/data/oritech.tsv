@@ -1,0 +1,332 @@
+kind	id	name	stats	obtain	used_in
+block	oritech:addon_indicator_block	Addon Indicator	hardness 0.3
+block	oritech:black_hole_inner	block.oritech.black_hole_inner	hardness 5
+block	oritech:black_hole_middle	block.oritech.black_hole_middle	hardness 5
+block	oritech:black_hole_outer	block.oritech.black_hole_outer	hardness 5
+block	oritech:block_destroyer_head	Block Destroyer Head	hardness 5
+block	oritech:block_fertilizer_head	Block Fertilizer	hardness 5
+block	oritech:block_placer_head	Block Placer Head	hardness 5
+block	oritech:creative_tank_item_model	block.oritech.creative_tank_item_model	hardness 5
+block	oritech:energy_pipe_connection	Energy Pipe Connection	hardness 1
+block	oritech:fluid_pipe_connection	Fluid Pipe Connection	hardness 1
+block	oritech:frame_gantry_arm	Frame Gantry Arm	hardness 5
+block	oritech:framed_energy_pipe_connection	Framed Energy Pipe Connection	hardness 1
+block	oritech:framed_fluid_pipe_connection	Framed Fluid Pipe Connection	hardness 1
+block	oritech:framed_item_pipe_connection	Framed Item Pipe Connection	hardness 1
+block	oritech:framed_superconductor_connection	Framed Superconductor Connection	hardness 1
+block	oritech:hangar_door_helper	Industrial Hangar Door	hardness 8
+block	oritech:item_pipe_connection	Item Pipe Connection	hardness 1
+block	oritech:machine_core_hidden	Complex Plating	hardness 80
+block	oritech:pump_trunk_block	Pump Trunk	hardness 5
+block	oritech:quarry_beam_ring	block.oritech.quarry_beam_ring	hardness 5
+block	oritech:reactor_cold_indicator_block	block.oritech.reactor_cold_indicator_block	hardness 0.3
+block	oritech:reactor_explosion_large	block.oritech.reactor_explosion_large	hardness 5
+block	oritech:reactor_explosion_medium	block.oritech.reactor_explosion_medium	hardness 5
+block	oritech:reactor_explosion_small	block.oritech.reactor_explosion_small	hardness 5
+block	oritech:reactor_hot_indicator_block	block.oritech.reactor_hot_indicator_block	hardness 0.3
+block	oritech:reactor_medium_indicator_block	block.oritech.reactor_medium_indicator_block	hardness 0.3
+block	oritech:still_biofuel_block	Biofuel	hardness 100
+block	oritech:still_diesel_block	Diesel	hardness 100
+block	oritech:still_fuel_block	Turbofuel	hardness 100
+block	oritech:still_heavy_oil_block	Heavy Oil	hardness 100
+block	oritech:still_mineral_slurry_block	Mineral Slurry	hardness 100
+block	oritech:still_naphtha_block	Light Naphtha	hardness 100
+block	oritech:still_oil_block	Crude Oil	hardness 100
+block	oritech:still_sheol_fire_block	Sheol Fire	hardness 100
+block	oritech:still_silicon_wash_block	Silicon Wash	hardness 100
+block	oritech:still_steam_block	Steam	hardness 100
+block	oritech:still_strange_matter_block	Strange Matter	hardness 100
+block	oritech:still_sulfuric_acid_block	Sulfuric Acid	hardness 100
+block	oritech:superconductor_connection	block.oritech.superconductor_connection	hardness 1
+block	oritech:tank_item_model	block.oritech.tank_item_model	hardness 5
+block	oritech:tech_door_hinge	Industrial Door	hardness 8
+block	oritech:transparent_item_pipe_connection	block.oritech.transparent_item_pipe_connection	hardness 1
+entity-other	oritech:portal_entity	entity.oritech.portal_entity	misc
+item	oritech:accelerator_controller	Particle Accelerator		recipe crafting_shaped×1 [oritech:crafting/particlecontroller]; mined oritech:accelerator_controller	1: nep:particle_collision_controller
+item	oritech:accelerator_motor	Particle Accelerator Linear Motor		recipe crafting_shaped×1 [oritech:crafting/particlemotor]; mined oritech:accelerator_motor	2: oritech:crafting/particlecontroller, oritech:crafting/portablelaser
+item	oritech:accelerator_ring	Particle Accelerator Guide Ring		recipe crafting_shaped×1 [oritech:crafting/acceleratorring]; mined oritech:accelerator_ring	2: nep:particle_collision_controller, oritech:crafting/particlesensor
+item	oritech:accelerator_sensor	Particle Accelerator Sensor		recipe crafting_shaped×1 [oritech:crafting/particlesensor]; mined oritech:accelerator_sensor	2: nep:particle_collision_controller, oritechthings:atomicforge/particle_accelerator_speed_sensor
+item	oritech:adamant_block	Block of Adamant		recipe crafting_shaped×1 [oritech:adamant_blockblock]; mined oritech:adamant_block	2: hephaestus:smeltery/melting/oritech_compat/metal/adamant/block, oritech:adamant_blockblockinv
+item	oritech:adamant_dust	Adamant Dust		recipe ars_nouveau:crush×1, mekanism:metallurgic_infusing×1, oritech:grinder×1, oritech:pulverizer×1 [ars_unification:crush/oritech/pulverizer/adamant (+3)]	5: irons_spellbooks:filling/arcane_essence, oritech:adamant_ingot_from_blasting_adamant_dust (+3)
+item	oritech:adamant_ingot	Adamant Ingot		recipe blasting×1, crafting_shaped×1, crafting_shapeless×1, create:mixing×2 (+3) [hephaestus:smeltery/casting/table/oritech_compat/metal/adamant/ingot_cast (+7)]	53: advanced_ae:eaelargeappupgrade, advanced_ae:smallappupgrade (+51)
+item	oritech:advanced_augment_station	Quantum Research Station		recipe crafting_shaped×1 [oritech:crafting/augment/advanced]; mined oritech:advanced_augment_station	8: oritech:augment/farblockreach, oritech:augment/hpboostultimate (+6)
+item	oritech:advanced_battery	Advanced Battery		recipe crafting_shaped×1, oritech:centrifuge_fluid×1 [oritech:centrifuge/fluid/advbatteryacid (+1)]	8: oritech:assembler/ionthruster, oritech:crafting/_emace (+6)
+item	oritech:advanced_computing_engine	Advanced Computing Engine		recipe oritech:atomic_forge×1 [oritech:atomicforge/advcomputer]	11: oritech:atomicforge/aicomputer, oritech:crafting/core5 (+9)
+item	oritech:arcane_augment_station	Arcane Research Station		recipe crafting_shaped×1 [oritech:crafting/augment/arcane]; mined oritech:arcane_augment_station	7: oritech:augment/cloak, oritech:augment/flight (+5)
+item	oritech:assembler_block	Assembler		recipe crafting_shaped×2 [oritech:crafting/assembler (+1)]; mined oritech:assembler_block
+item	oritech:atomic_forge_block	Atomic Forge		recipe crafting_shaped×1 [oritech:crafting/atomicforge]; mined oritech:atomic_forge_block
+item	oritech:augment_application_block	Cybernetic Augmentation Center		recipe crafting_shaped×1 [oritech:crafting/augment/applicator]; mined oritech:augment_application_block
+item	oritech:banana	Banana	nutrition 4, saturation 2.4	mined minecraft:jungle_leaves	5: ars_unification:crush/oritech/pulverizer/biobasic, barbequesdelight:recipes/skewering/raw_vegetable_skewer (+3)
+item	oritech:basic_battery	Basic Battery		recipe crafting_shaped×1, oritech:assembler×2, oritech:centrifuge_fluid×1 [oritech:assembler/battery (+3)]	2: oritech:augment/miningspeed, oritech:crafting/smallstorage
+item	oritech:basic_generator_block	Basic Generator		recipe crafting_shaped×1 [oritech:crafting/basicgen]; mined oritech:basic_generator_block	5: oritech:crafting/biogen, oritech:crafting/fuelgen (+3)
+item	oritech:big_solar_panel_block	Big Solar Panel		recipe crafting_shaped×1 [oritech:crafting/solar]; mined oritech:big_solar_panel_block	1: oritech:crafting/particlecollector
+item	oritech:bio_generator_block	Bio Generator		recipe crafting_shaped×1 [oritech:crafting/biogen]; mined oritech:bio_generator_block
+item	oritech:biomass	Biomass	nutrition 2, saturation 1.2	recipe ars_nouveau:crush×4, crafting_shapeless×1, create:crushing×3, oritech:grinder×3 (+1) [ars_unification:crush/oritech/pulverizer/biobasic (+14)]	14: lead_leylines:oritech_create/mixing/dirt, mekanism:chemical_conversion/bio/from_bio_fuel (+12)
+item	oritech:biomass_block	Block of Biomass		recipe crafting_shaped×1 [oritech:biomass_blockblock]; mined oritech:biomass_block	6: mekanism:chemical_conversion/bio/from_bio_fuel_block, mekanism:oxidizing/bio/from_bio_fuel_block (+4)
+item	oritech:biosteel_block	Block of Biosteel		recipe crafting_shaped×1 [oritech:biosteel_blockblock]; mined oritech:biosteel_block	3: oritech:biosteel_blockblockinv, oritechthings:addon_block_speed_tier_2 (+1)
+item	oritech:biosteel_dust	Biosteel Dust		recipe ars_nouveau:crush×1, mekanism:metallurgic_infusing×1, oritech:grinder×1, oritech:pulverizer×1 [ars_unification:crush/oritech/pulverizer/biosteel (+3)]	3: irons_spellbooks:filling/arcane_essence, oritech:biosteel_ingot_from_blasting_biosteel_dust (+1)
+item	oritech:biosteel_ingot	Biosteel Ingot			547: advanced_ae:eaelargeappupgrade, advanced_ae:smallappupgrade (+545)
+item	oritech:black_hole_block	Black Hole			2: lead_leylines:ark_singularity_engine, lead_leylines:keystone_5_singularity
+item	oritech:camo_paint	Camo Machine Paint		recipe crafting_shaped×1 [oritech:crafting/_camopaint]
+item	oritech:capacitor_addon_extender	Power Bank Addon Extender		recipe crafting_shaped×1 [oritech:crafting/addon/capextender]; mined oritech:capacitor_addon_extender
+item	oritech:carbon_fibre_strands	Carbon Fibre Strands		recipe oritech:centrifuge×1 [oritech:centrifuge/carbon]	20: oritech:assembler/enderlens, oritech:assembler/processingunit (+18)
+item	oritech:carbon_plating_block	Carbon Plating Block		recipe crafting_shaped×1, oritech:assembler×1 [oritech:assembler/platingcarbon (+1)]; mined oritech:carbon_plating_block	3: oritech:crafting/pressureplate/carbon, oritech:crafting/slab/carbon (+1)
+item	oritech:carbon_plating_pressure_plate	Carbon Reinforced Plating Pressure Plate		recipe crafting_shaped×1 [oritech:crafting/pressureplate/carbon]; mined oritech:carbon_plating_pressure_plate
+item	oritech:carbon_plating_slab	Carbon Reinforced Plating Slab		recipe crafting_shaped×1 [oritech:crafting/slab/carbon]; mined oritech:carbon_plating_slab
+item	oritech:carbon_plating_stairs	Carbon Reinforced Plating Stairs		recipe crafting_shaped×1 [oritech:crafting/stairs/carbon]; mined oritech:carbon_plating_stairs
+item	oritech:ceiling_light	Industrial Light		recipe crafting_shaped×1 [oritech:crafting/ceilightlight]; mined oritech:ceiling_light	1: oritech:crafting/hanginglight
+item	oritech:ceiling_light_hanging	Hanging Light		recipe crafting_shaped×1 [oritech:crafting/hanginglight]; mined oritech:ceiling_light_hanging
+item	oritech:centrifuge_block	Centrifuge		recipe crafting_shaped×2 [oritech:crafting/centrifuge (+1)]; mined oritech:centrifuge_block	1: oritech:crafting/augment/advanced
+item	oritech:chainsaw	Chainsaw	durability 1000, attack_damage +8 mainhand, attack_speed -2.4 mainhand, epicfight_poise:poise_damage +110 mainhand, epicfight_poise:stance_damage +6 mainhand	recipe crafting_shaped×1 [oritech:crafting/chainsaw]
+item	oritech:charger_block	Equipment Charger		recipe crafting_shaped×2 [oritech:crafting/charger (+1)]; mined oritech:charger_block
+item	oritech:clay_catalyst_beads	Clay Catalyst Beads		recipe crafting_shaped×1, oritech:assembler×1 [oritech:assembler/claybeads (+1)]	3: oritech:refinery/biodiesel, oritech:refinery/oilalt (+1)
+item	oritech:coal_dust	Coal Dust		recipe ars_nouveau:crush×1, create:crushing×1, oritech:grinder×1, oritech:pulverizer×1 [ars_unification:crush/oritech/pulverizer/coal (+3)]	75: ars_unification:press/modern_industrialization/materials/coal/compressor/coal, celestech:polvos/coal_dust_blasting (+73)
+item	oritech:cooler_block	Industrial Chiller		recipe crafting_shaped×1 [oritech:crafting/cooler]; mined oritech:cooler_block
+item	oritech:copper_clump	Copper Clump		recipe crafting_shapeless×1, oritech:grinder×1, oritech:refinery×1 [oritech:copper_clump (+2)]	6: alltheores:processing/copper/dirty_dust/from_clump, ars_unification:crush/alltheores/processing/copper/dirty_dust/from_clump (+4)
+item	oritech:copper_dust	Copper Dust			44: alchemistry:dissolver/dusts/copper, alltheores:crafting/brass/alloy_blending_from_dust (+42)
+item	oritech:copper_gem	Copper Gem		recipe oritech:centrifuge_fluid×2, oritech:centrifuge×1 [oritech:centrifuge/clump/copper (+2)]	5: oritech:atomicforge/dust/copper, oritech:copper_ingot_from_blasting_copper_gem (+3)
+item	oritech:copper_nugget	Copper Nugget			42: ae2:matter_cannon/nuggets/copper, alchemistry:dissolver/nuggets/copper (+40)
+item	oritech:creative_storage_block	Creative Energy Storage		mined oritech:creative_storage_block
+item	oritech:creative_tank_block	Creative Tank		mined oritech:creative_tank_block
+item	oritech:crop_filter_addon	Crop Filter Addon		recipe crafting_shaped×1 [oritech:crafting/addon/cropfilter]; mined oritech:crop_filter_addon
+item	oritech:deep_drill_block	Bedrock Extractor		recipe crafting_shaped×1 [oritech:crafting/deepdrill]; mined oritech:deep_drill_block
+item	oritech:deepslate_nickel_ore	Deepslate Nickel Ore			20: alchemistry:dissolver/ores/nickel, alltheores:crafting/hammer/nickel/dust_from_ore (+18)
+item	oritech:deepslate_platinum_ore	Deepslate Platinum Ore			15: alchemistry:dissolver/ores/platinum, alltheores:crafting/hammer/platinum/dust_from_ore (+13)
+item	oritech:deepslate_uranium_ore	Deepslate Uranium Ore			30: alchemistry:dissolver/ores/uranium, alltheores:crafting/hammer/uranium/dust_from_ore (+28)
+item	oritech:destroyer_block	Destroyer Block		recipe crafting_shaped×1 [oritech:crafting/destroyer]; mined oritech:destroyer_block	2: oritech:crafting/promaxe, oritech:crafting/prompick
+item	oritech:diamond_paint	Adamant Machine Paint		recipe crafting_shaped×1 [oritech:crafting/_diamondpaint]
+item	oritech:drone_port_block	Drone Port		recipe crafting_shaped×2 [oritech:crafting/droneport (+1)]; mined oritech:drone_port_block
+item	oritech:dubios_container	Dubious Container		recipe crafting_shaped×1 [oritech:motor/dubios]	8: oritech:assembler/superconductor, oritech:centrifuge/fluid/advbatteryacid (+6)
+item	oritech:duratium_block	Block of Duratium		recipe crafting_shaped×1 [oritech:duratium_blockblock]; mined oritech:duratium_block	2: hephaestus:smeltery/melting/oritech_compat/metal/duratium/block, oritech:duratium_blockblockinv
+item	oritech:duratium_dust	Duratium Dust		recipe ars_nouveau:crush×1, oritech:grinder×1, oritech:pulverizer×1 [ars_unification:crush/oritech/pulverizer/duratium (+2)]	4: irons_spellbooks:filling/arcane_essence, oritech:duratium_ingot_from_blasting_duratium_dust (+2)
+item	oritech:duratium_ingot	Duratium Ingot		recipe blasting×1, crafting_shapeless×1, create:mixing×2, hephaestus:casting_table×1 (+3) [hephaestus:smeltery/casting/table/oritech_compat/metal/duratium/ingot_cast (+7)]	40: advanced_ae:eaelargeappupgrade, advanced_ae:smallappupgrade (+38)
+item	oritech:electric_mace	Electric Mace	attack_damage +8 mainhand, attack_speed -3.4 mainhand, safe_fall_distance +10 mainhand, entity_interaction_range +3 mainhand, epicfight:stamina -4.5 mainhand, epicfight_poise:poise_damage +300 mainhand, epicfight_poise:stance_damage +15 mainhand	recipe crafting_shaped×1 [oritech:crafting/_emace]
+item	oritech:electrum_block	Block of Electrum			10: createaddition:crafting/electrum_ingot_from_electrum_block, createmetalwork:bigcannons/melting/electrum_block_from_alltheores (+8)
+item	oritech:electrum_dust	Electrum Dust			13: createmetalwork:mixing/melting/molten_electrum_from_dust_from_alltheores, createmetalwork:tfmg/industrial_blasting/electrum_from_dust_from_alltheores (+11)
+item	oritech:electrum_ingot	Electrum Ingot			79: advanced_ae:eaelargeappupgrade, advanced_ae:smallappupgrade (+77)
+item	oritech:enchanter_block	Stabilized Enchanter		recipe crafting_shaped×1 [oritech:crafting/enchanter]; mined oritech:enchanter_block
+item	oritech:enchantment_catalyst_block	Arcane Catalyst		recipe crafting_shaped×2 [oritech:crafting/catalyst (+1)]; mined oritech:enchantment_catalyst_block	2: oritech:crafting/enchanter, oritech:crafting/spawner
+item	oritech:enderic_compound	Enderic Compound		recipe ars_nouveau:crush×1, oritech:centrifuge×2, oritech:grinder×2, oritech:particle_collision×1 (+1) [ars_unification:crush/oritech/pulverizer/pearl_enderic (+6)]	10: oritech:assembler/amethystbud, oritech:assembler/enderlens (+8)
+item	oritech:enderic_lens	Enderic Lens		recipe oritech:assembler×1 [oritech:assembler/enderlens]	9: oritech:augment/cloak, oritech:augment/farblockreach (+7)
+item	oritech:endstone_platinum_ore	Endstone Platinum Ore			15: alchemistry:dissolver/ores/platinum, alltheores:crafting/hammer/platinum/dust_from_ore (+13)
+item	oritech:energite_block	Block of Energite		recipe crafting_shaped×1 [oritech:energite_blockblock]; mined oritech:energite_block	5: oritech:energite_blockblockinv, oritechthings:addon_block_acceptor_tier_2 (+3)
+item	oritech:energite_dust	Energite Dust		recipe ars_nouveau:crush×1, oritech:grinder×1, oritech:pulverizer×1 [ars_unification:crush/oritech/pulverizer/energite (+2)]	4: irons_spellbooks:filling/arcane_essence, oritech:energite_ingot_from_blasting_energite_dust (+2)
+item	oritech:energite_ingot	Energite Ingot		recipe blasting×1, crafting_shapeless×1, create:mixing×2, oritech:foundry×1 (+1) [lead_leylines:oritech_create/mixing/energite_ingot (+5)]	40: advanced_ae:eaelargeappupgrade, advanced_ae:smallappupgrade (+38)
+item	oritech:energy_pipe	Energy Pipe		recipe crafting_shaped×1, crafting_shapeless×2 [oritech:crafting/energy (+2)]; mined oritech:energy_pipe, oritech:energy_pipe_connection	6: oritech:crafting/charger, oritech:crafting/chargeralt (+4)
+item	oritech:energy_pipe_duct_block	Energy Pipe Duct		recipe crafting_shaped×1 [oritech:crafting/duct_energy]; mined oritech:energy_pipe_duct_block	1: oritech:crafting/unduct_energy
+item	oritech:exo_boots	Exo Boots	armor +2 feet, armor_toughness +0 feet, epicfight_poise:poise +8 feet	recipe crafting_shaped×1 [oritech:crafting/exoboots]
+item	oritech:exo_chestplate	Exo Chestplate	armor +6 chest, armor_toughness +0 chest, epicfight:stamina -0.75 chest, epicfight_poise:poise +24 chest	recipe crafting_shaped×1 [oritech:crafting/exochest]	2: oritech:crafting/exoboostedelytraalt, oritech:crafting/exojetpack
+item	oritech:exo_helmet	Exo Helmet	armor +2 head, armor_toughness +0 head, epicfight_poise:poise +8 head	recipe crafting_shaped×1 [oritech:crafting/exohelm]
+item	oritech:exo_jetpack	Exo Jetpack	armor +6 chest, armor_toughness +0 chest, epicfight:stamina -0.75 chest, epicfight_poise:poise +24 chest	recipe crafting_shaped×1 [oritech:crafting/exojetpack]	1: oritech:crafting/exoboostedelytra
+item	oritech:exo_leggings	Exo Leggings	armor +5 legs, armor_toughness +0 legs, movement_speed +20% legs, flying_speed +20% legs, epicfight:stamina -1.5 legs, epicfight_poise:poise +20 legs	recipe crafting_shaped×1 [oritech:crafting/exolegs]
+item	oritech:fertilizer_block	Fertilizer Block		recipe crafting_shaped×1 [oritech:crafting/fertilizer]; mined oritech:fertilizer_block
+item	oritech:fluid_pipe	Fluid Pipe		recipe crafting_shaped×1, crafting_shapeless×2 [oritech:crafting/fluidpipe (+2)]; mined oritech:fluid_pipe, oritech:fluid_pipe_connection	7: oritech:crafting/addon/fluid, oritech:crafting/addon/steamboiler (+5)
+item	oritech:fluid_pipe_duct_block	Fluid Pipe Duct		recipe crafting_shaped×1 [oritech:crafting/duct_fluid]; mined oritech:fluid_pipe_duct_block	1: oritech:crafting/unduct_fluid
+item	oritech:flux_gate	Flux Gate		recipe oritech:assembler×1 [oritech:assembler/fluxgate]	19: oritech:assembler/ionthruster, oritech:assembler/superconductor (+17)
+item	oritech:fluxite	Fluxite		recipe ae2:charger×1, crafting_shapeless×1, create:splashing×2, hephaestus:casting_table×1 (+4) [hephaestus:smeltery/casting/table/oritech_compat/gem/fluxite/gem_cast (+9)]; loot oritechthings:entities/amethyst_fish	27: hephaestus:smeltery/casting/casts/gem_cast, hephaestus:smeltery/melting/oritech_compat/gem/fluxite/gem (+25)
+item	oritech:fluxite_block	Block of Fluxite		recipe crafting_shaped×1, hephaestus:casting_basin×1 [hephaestus:smeltery/casting/basin/oritech_compat/gem/fluxite/block_cast (+1)]; mined oritech:fluxite_block	3: hephaestus:smeltery/melting/oritech_compat/gem/fluxite/block, oritech:augment/hpboostultimate (+1)
+item	oritech:fluxite_paint	Fluxite Machine Paint		recipe crafting_shaped×1 [oritech:crafting/_fluxitepaint]
+item	oritech:foundry_block	Foundry		recipe crafting_shaped×1 [oritech:crafting/foundry]; mined oritech:foundry_block
+item	oritech:fragment_forge_block	Fragment Forge		recipe crafting_shaped×1 [oritech:crafting/crusher]; mined oritech:fragment_forge_block
+item	oritech:framed_energy_pipe	Framed Energy Pipe		recipe crafting_shaped×1 [oritech:crafting/frame_energy]; mined oritech:framed_energy_pipe, oritech:framed_energy_pipe_connection	1: oritech:crafting/unframe_energy
+item	oritech:framed_fluid_pipe	Framed Fluid Pipe		recipe crafting_shaped×1 [oritech:crafting/frame_fluid]; mined oritech:framed_fluid_pipe, oritech:framed_fluid_pipe_connection	1: oritech:crafting/unframe_fluid
+item	oritech:framed_item_pipe	Framed Item Pipe		recipe crafting_shaped×1 [oritech:crafting/frame_item]; mined oritech:framed_item_pipe, oritech:framed_item_pipe_connection	1: oritech:crafting/unframe_item
+item	oritech:framed_superconductor	Framed Superconductor		recipe crafting_shaped×1 [oritech:crafting/frame_superconductor]; mined oritech:framed_superconductor, oritech:framed_superconductor_connection	1: oritech:crafting/unframe_superconductor
+item	oritech:fuel_generator_block	Fuel Generator		recipe crafting_shaped×1 [oritech:crafting/fuelgen]; mined oritech:fuel_generator_block
+item	oritech:gold_clump	Gold Clump		recipe crafting_shapeless×1, oritech:grinder×1, oritech:refinery×1 [oritech:gold_clump (+2)]	6: alltheores:processing/gold/dirty_dust/from_clump, ars_unification:crush/alltheores/processing/gold/dirty_dust/from_clump (+4)
+item	oritech:gold_dust	Gold Dust			36: alchemistry:dissolver/dusts/gold, alltheores:crafting/electrum/alloy_blending_from_dust (+34)
+item	oritech:gold_gem	Gold Gem		recipe oritech:centrifuge_fluid×2, oritech:centrifuge×1 [oritech:centrifuge/clump/gold (+2)]	5: oritech:atomicforge/dust/gold, oritech:foundry/alloy/gem/gold (+3)
+item	oritech:hand_drill	Hand Drill	durability 1000, attack_damage +4 mainhand, attack_speed -2.4 mainhand, epicfight_poise:poise_damage +110 mainhand, epicfight_poise:stance_damage +6 mainhand	recipe crafting_shaped×1 [oritech:crafting/handdrill]
+item	oritech:hangar_door	Industrial Hangar Door		recipe crafting_shaped×1 [oritech:crafting/hangardoor]; mined oritech:hangar_door
+item	oritech:heisenberg_compensator	Heisenberg Compensator		recipe oritech:atomic_forge×2 [oritech:atomicforge/compensator (+1)]	13: oritech:atomicforge/prometheum, oritech:augment/ultimatearmor (+11)
+item	oritech:industrial_glass_block	Industrial Glass		recipe crafting_shaped×1 [oritech:crafting/industrialglass]; mined oritech:industrial_glass_block	2: oritech:crafting/_industrialpaint, oritech:crafting/acceleratorring
+item	oritech:industrial_paint	Industrial Machine Paint		recipe crafting_shaped×1 [oritech:crafting/_industrialpaint]
+item	oritech:ion_thruster	Ion Thruster		recipe oritech:assembler×1 [oritech:assembler/ionthruster]	5: oritech:augment/flight, oritech:augment/superspeedboost (+3)
+item	oritech:iron_clump	Iron Clump		recipe crafting_shapeless×1, oritech:grinder×1, oritech:refinery×1 [oritech:grinder/raw/iron (+2)]	6: alltheores:processing/iron/dirty_dust/from_clump, ars_unification:crush/alltheores/processing/iron/dirty_dust/from_clump (+4)
+item	oritech:iron_dust	Iron Dust			56: alchemistry:dissolver/dusts/iron, alltheores:crafting/invar/alloy_blending_from_dust (+54)
+item	oritech:iron_gem	Iron Gem		recipe oritech:centrifuge_fluid×2, oritech:centrifuge×1 [oritech:centrifuge/clump/iron (+2)]	5: oritech:atomicforge/dust/iron, oritech:foundry/alloy/gem/iron (+3)
+item	oritech:iron_plating_block	Iron Reinforced Plating		recipe crafting_shaped×1, oritech:assembler×1 [oritech:assembler/platingiron (+1)]; mined oritech:iron_plating_block	3: oritech:crafting/pressureplate/iron, oritech:crafting/slab/iron (+1)
+item	oritech:iron_plating_pressure_plate	Iron Reinforced Plating Pressure Plate		recipe crafting_shaped×1 [oritech:crafting/pressureplate/iron]; mined oritech:iron_plating_pressure_plate
+item	oritech:iron_plating_slab	Iron Reinforced Plating Slab		recipe crafting_shaped×1 [oritech:crafting/slab/iron]; mined oritech:iron_plating_slab
+item	oritech:iron_plating_stairs	Iron Reinforced Plating Stairs		recipe crafting_shaped×1 [oritech:crafting/stairs/iron]; mined oritech:iron_plating_stairs
+item	oritech:item_filter_block	Item Filter		recipe crafting_shaped×1 [oritech:crafting/itemfilter]; mined oritech:item_filter_block
+item	oritech:item_pipe	Opaque Item Pipe		recipe crafting_shaped×2, crafting_shapeless×2 [oritech:crafting/fromtransparent (+3)]; mined oritech:item_pipe, oritech:item_pipe_connection	6: oritech:crafting/absorberport, oritech:crafting/booster (+4)
+item	oritech:item_pipe_duct_block	Item Pipe Duct		recipe crafting_shaped×1 [oritech:crafting/duct_item]; mined oritech:item_pipe_duct_block	1: oritech:crafting/unduct_item
+item	oritech:jetpack	Jetpack	armor +3 chest, armor_toughness +0 chest, epicfight_poise:poise +12 chest	recipe crafting_shaped×2 [oritech:crafting/basicjetpack (+1)]	2: oritech:crafting/boostedelytra, oritech:crafting/exojetpack
+item	oritech:jetpack_elytra	Boosted Elytra	armor +3 chest, armor_toughness +0 chest, epicfight_poise:poise +12 chest	recipe crafting_shaped×1 [oritech:crafting/boostedelytra]	1: oritech:crafting/exoboostedelytraalt
+item	oritech:jetpack_exo_elytra	Boosted Exo Elytra	armor +6 chest, armor_toughness +0 chest, epicfight:stamina -0.75 chest, epicfight_poise:poise +24 chest	recipe crafting_shaped×2 [oritech:crafting/exoboostedelytra (+1)]
+item	oritech:large_storage_block	Large Energy Storage		recipe crafting_shaped×1 [oritech:crafting/bigstorage]; mined oritech:large_storage_block	1: oritech:crafting/unstablecontainer
+item	oritech:laser_arm_block	Enderic Laser		recipe crafting_shaped×1 [oritech:crafting/laserarm]; mined oritech:laser_arm_block	2: oritech:crafting/destroyer, oritech:crafting/portablelaser
+item	oritech:lava_generator_block	Lava Generator		recipe crafting_shaped×1 [oritech:crafting/lavagen]; mined oritech:lava_generator_block
+item	oritech:low_yield_nuke	Low-Yield Nuclear Explosion Device		recipe crafting_shaped×1 [oritech:crafting/nuke]; mined oritech:low_yield_nuke
+item	oritech:machine_acceptor_addon	Acceptor Addon		recipe crafting_shaped×1 [oritech:crafting/addon/acceptor]; mined oritech:machine_acceptor_addon	9: oritechthings:addon_block_acceptor_tier_2, oritechthings:assembler/addon_block_acceptor_tier_2 (+7)
+item	oritech:machine_burst_addon	Burst Addon		recipe crafting_shaped×1 [oritech:crafting/addon/burst]; mined oritech:machine_burst_addon
+item	oritech:machine_capacitor_addon	Capacitor Addon		recipe crafting_shaped×1 [oritech:crafting/addon/capacitor]; mined oritech:machine_capacitor_addon	10: oritech:crafting/addon/capextender, oritechthings:addon_block_capacitor_tier_2 (+8)
+item	oritech:machine_combi_addon	Heart of the Machine (Addon)		mined oritech:machine_combi_addon
+item	oritech:machine_core_1	Primitive Machine Core		recipe crafting_shaped×1 [oritech:crafting/core1]; mined oritech:machine_core_1
+item	oritech:machine_core_2	Basic Machine Core		recipe crafting_shaped×2 [oritech:crafting/core2 (+1)]; mined oritech:machine_core_2	1: oritech:crafting/extender
+item	oritech:machine_core_3	Improved Machine Core		recipe crafting_shaped×2 [oritech:crafting/core3 (+1)]; mined oritech:machine_core_3
+item	oritech:machine_core_4	Advanced Machine Core		recipe crafting_shaped×1 [oritech:crafting/core4]; mined oritech:machine_core_4
+item	oritech:machine_core_5	Elite Machine Core		recipe crafting_shaped×1 [oritech:crafting/core5]; mined oritech:machine_core_5	4: applied_oritech:me_extended_interface_core, applied_oritech:me_extended_pattern_core (+2)
+item	oritech:machine_core_6	Ultra Machine Core		recipe crafting_shaped×1 [oritech:crafting/core6]; mined oritech:machine_core_6
+item	oritech:machine_core_7	Ultimate Machine Core		recipe crafting_shaped×1 [oritech:crafting/core7]; mined oritech:machine_core_7	6: oritechthings:atomicforge/addon_block_acceptor_tier_9, oritechthings:atomicforge/addon_block_capacitor_tier_9 (+4)
+item	oritech:machine_efficiency_addon	Efficiency Addon		recipe crafting_shaped×1 [oritech:crafting/addon/eff]; mined oritech:machine_efficiency_addon	10: oritech:crafting/addon/ultimate, oritechthings:addon_block_efficiency_tier_2 (+8)
+item	oritech:machine_extender	Machine Addon Extender		recipe crafting_shaped×1 [oritech:crafting/extender]; mined oritech:machine_extender	12: applied_oritech:me_dock, oritech:crafting/addon/capextender (+10)
+item	oritech:machine_fluid_addon	Fluid Addon		recipe crafting_shaped×1 [oritech:crafting/addon/fluid]; mined oritech:machine_fluid_addon
+item	oritech:machine_frame_block	Machine Frame		recipe crafting_shaped×1 [oritech:crafting/frame]; mined oritech:machine_frame_block	2: oritech:crafting/placer, oritechthings:frame_placer
+item	oritech:machine_hunter_addon	Hunter Addon		recipe crafting_shaped×1 [oritech:crafting/_hunter]; mined oritech:machine_hunter_addon
+item	oritech:machine_inventory_proxy_addon	Inventory Proxy Addon		recipe crafting_shaped×1 [oritech:crafting/addon/invproxy]; mined oritech:machine_inventory_proxy_addon
+item	oritech:machine_plating_block	Copper Reinforced Plating		recipe crafting_shaped×1, oritech:assembler×1 [oritech:assembler/plating (+1)]; mined oritech:machine_plating_block	5: nep:particle_collision_controller, oritech:crafting/pressureplate/machine (+3)
+item	oritech:machine_plating_pressure_plate	Copper Reinforced Plating Pressure Plate		recipe crafting_shaped×1 [oritech:crafting/pressureplate/machine]; mined oritech:machine_plating_pressure_plate
+item	oritech:machine_plating_slab	Copper Reinforced Plating Slab		recipe crafting_shaped×1 [oritech:crafting/slab/machine]; mined oritech:machine_plating_slab
+item	oritech:machine_plating_stairs	Copper Reinforced Plating Stairs		recipe crafting_shaped×1 [oritech:crafting/stairs/machine]; mined oritech:machine_plating_stairs
+item	oritech:machine_processing_addon	Auxiliary Processing Chamber Addon		recipe crafting_shaped×2 [oritech:crafting/addon/processing (+1)]; mined oritech:machine_processing_addon	9: oritechthings:addon_block_processing_tier_2, oritechthings:assembler/addon_block_processing_tier_2 (+7)
+item	oritech:machine_redstone_addon	Control Unit Addon		recipe crafting_shaped×1 [oritech:crafting/addon/redstone]; mined oritech:machine_redstone_addon
+item	oritech:machine_silk_touch_addon	Silk Touch Addon		recipe crafting_shaped×1 [oritech:crafting/addon/silktouch]; mined oritech:machine_silk_touch_addon
+item	oritech:machine_speed_addon	Speed Addon		recipe crafting_shaped×1 [oritech:crafting/addon/speed]; mined oritech:machine_speed_addon	10: oritech:crafting/addon/ultimate, oritechthings:addon_block_speed_tier_2 (+8)
+item	oritech:machine_ultimate_addon	Synergy Matrix Addon		recipe crafting_shaped×1 [oritech:crafting/addon/ultimate]; mined oritech:machine_ultimate_addon
+item	oritech:machine_yield_addon	Yield Addon		recipe crafting_shaped×1 [oritech:crafting/addon/yield]; mined oritech:machine_yield_addon
+item	oritech:magnetic_coil	Magnetic Coil		recipe crafting_shaped×1, oritech:assembler×1 [oritech:assembler/magnet (+1)]	25: oritech:assembler/motor, oritech:augment/betterarmor (+23)
+item	oritech:metal_beam_block	Industrial Support Beam		recipe crafting_shaped×1 [oritech:crafting/metalbeams]; mined oritech:metal_beam_block	2: oritech:crafting/refinerymodule, oritech:crafting/refinerymodulealt
+item	oritech:metal_girder_block	Industrial Support Girder		recipe crafting_shaped×1 [oritech:crafting/metalgirder]; mined oritech:metal_girder_block	1: oritech:crafting/addon/burst
+item	oritech:motor	Motor		recipe crafting_shaped×1, oritech:assembler×1 [oritech:assembler/motor (+1)]	43: oritech:augment/blockreach, oritech:augment/speedboost (+41)
+item	oritech:netherite_paint	Netherite Machine Paint		recipe crafting_shaped×1 [oritech:crafting/_netheritepaint]
+item	oritech:nickel_block	Block of Nickel			8: alchemistry:dissolver/storage_blocks/nickel, createmetalwork:bigcannons/melting/nickel_block_from_alltheores (+6)
+item	oritech:nickel_clump	Nickel Clump		recipe crafting_shapeless×1, oritech:grinder×1, oritech:refinery×1 [oritech:grinder/raw/nickel (+2)]	6: alltheores:processing/nickel/dirty_dust/from_clump, ars_unification:crush/alltheores/processing/nickel/dirty_dust/from_clump (+4)
+item	oritech:nickel_dust	Nickel Dust			24: alchemistry:dissolver/dusts/nickel, alltheores:crafting/constantan/alloy_blending_from_dust (+22)
+item	oritech:nickel_gem	Nickel Gem		recipe oritech:centrifuge_fluid×2, oritech:centrifuge×1 [oritech:centrifuge/clump/nickel (+2)]	5: oritech:atomicforge/dust/nickel, oritech:foundry/alloy/gem/nickel (+3)
+item	oritech:nickel_ingot	Nickel Ingot			87: advanced_ae:eaelargeappupgrade, advanced_ae:smallappupgrade (+85)
+item	oritech:nickel_nugget	Nickel Nugget			19: ae2:matter_cannon/nuggets/nickel, alchemistry:dissolver/nuggets/nickel (+17)
+item	oritech:nickel_ore	Nickel Ore			20: alchemistry:dissolver/ores/nickel, alltheores:crafting/hammer/nickel/dust_from_ore (+18)
+item	oritech:nickel_plating_block	Nickel Reinforced Plating		recipe crafting_shaped×1, oritech:assembler×1 [oritech:assembler/platingnickel (+1)]; mined oritech:nickel_plating_block	3: oritech:crafting/pressureplate/nickel, oritech:crafting/slab/nickel (+1)
+item	oritech:nickel_plating_pressure_plate	Nickel Reinforced Plating Pressure Plate		recipe crafting_shaped×1 [oritech:crafting/pressureplate/nickel]; mined oritech:nickel_plating_pressure_plate
+item	oritech:nickel_plating_slab	Nickel Reinforced Plating Slab		recipe crafting_shaped×1 [oritech:crafting/slab/nickel]; mined oritech:nickel_plating_slab
+item	oritech:nickel_plating_stairs	Nickel Reinforced Plating Stairs		recipe crafting_shaped×1 [oritech:crafting/stairs/nickel]; mined oritech:nickel_plating_stairs
+item	oritech:nuke	Manhattan Module		recipe crafting_shaped×1 [oritech:crafting/nukebetter]; mined oritech:nuke
+item	oritech:orange_paint	Orange Machine Paint		recipe crafting_shaped×1 [oritech:crafting/_orangepaint]
+item	oritech:overcharged_crystal	Overcharged Crystal		recipe crafting_shaped×1, oritech:particle_collision×1 [oritech:motor/overchargedcrystal (+1)]	7: nep:particle_collision_core, oritech:assembler/amethystbud (+5)
+item	oritech:packed_wheat	Packed Wheat		recipe crafting_shaped×1 [oritech:packed_wheat]	6: ars_unification:crush/oritech/pulverizer/packagedwheatbio, lead_leylines:oritech_create/crushing/biomass_from_packed_wheat (+4)
+item	oritech:particle_collector_block	Tachyon Absorber		recipe crafting_shaped×1 [oritech:crafting/particlecollector]; mined oritech:particle_collector_block
+item	oritech:pipe_booster_block	Pipe Booster		recipe crafting_shaped×1 [oritech:crafting/booster]; mined oritech:pipe_booster_block
+item	oritech:placer_block	Placer Block		recipe crafting_shaped×1 [oritech:crafting/placer]; mined oritech:placer_block
+item	oritech:plastic_block	Block of Plastic		recipe crafting_shaped×1 [oritech:plastic_blockblock]; mined oritech:plastic_block	1: oritech:plastic_blockblockinv
+item	oritech:plastic_sheet	Plastic Sheet		recipe blasting×1, crafting_shapeless×1, oritech:centrifuge_fluid×4, smelting×1 [oritech:centrifuge/fluid/plasticbio (+6)]	130: applied_oritech:me_dock, applied_oritech:me_extended_interface_addon (+128)
+item	oritech:platinum_block	Block of Platinum			7: alchemistry:dissolver/storage_blocks/platinum, alltheores:platinum_ore_hammer (+5)
+item	oritech:platinum_clump	Platinum Clump		recipe crafting_shapeless×1, oritech:grinder×1, oritech:refinery×1 [oritech:grinder/raw/platinum (+2)]	6: alltheores:processing/platinum/dirty_dust/from_clump, ars_unification:crush/alltheores/processing/platinum/dirty_dust/from_clump (+4)
+item	oritech:platinum_dust	Platinum Dust			18: alchemistry:dissolver/dusts/platinum, alltheores:crafting/enderium/alloy_blending_from_dust (+16)
+item	oritech:platinum_gem	Platinum Gem		recipe oritech:centrifuge_fluid×2, oritech:centrifuge×1 [oritech:centrifuge/clump/platinum (+2)]	5: oritech:atomicforge/dust/platinum, oritech:foundry/alloy/gem/platinum (+3)
+item	oritech:platinum_ingot	Platinum Ingot			44: advanced_ae:eaelargeappupgrade, advanced_ae:smallappupgrade (+42)
+item	oritech:platinum_nugget	Platinum Nugget			14: ae2:matter_cannon/nuggets/platinum, alchemistry:dissolver/nuggets/platinum (+12)
+item	oritech:plutonium_dust	Plutonium Dust		recipe crafting_shaped×1, oritech:laser×1, oritech:particle_collision×1 [oritech:laser/plutoniumdust (+2)]	16: alchemistry:dissolver/dusts/plutonium, irons_spellbooks:filling/arcane_essence (+14)
+item	oritech:plutonium_pellet	Plutonium Pellet		recipe crafting_shaped×1, oritech:assembler×3 [oritech:assembler/plutoniumpelletbasic (+3)]	5: oritech:augment/flight, oritech:augment/ultimatearmor (+3)
+item	oritech:polymer_resin	Polymer Resin		recipe crafting_shaped×1, oritech:centrifuge_fluid×2 [oritech:centrifuge/fluid/naptharesin (+2)]	4: oritech:centrifuge/fluid/plasticbio, oritech:centrifuge/fluid/plasticbiobetter (+2)
+item	oritech:portable_laser	Enderic Railgun		recipe crafting_shaped×1 [oritech:crafting/portablelaser]
+item	oritech:power_pole_block	Energy Transmission Pole		recipe crafting_shaped×1 [oritech:crafting/_pole]; mined oritech:power_pole_block
+item	oritech:powered_furnace_block	Powered Furnace		recipe crafting_shaped×2 [oritech:crafting/electricfurnace (+1)]; mined oritech:powered_furnace_block
+item	oritech:processing_unit	Processing Unit		recipe oritech:assembler×1 [oritech:assembler/processingunit]	18: nep:oritech_encoding_module, oritech:assembler/fluxgate (+16)
+item	oritech:prometheum_ingot	Prometheum		recipe hephaestus:casting_table×1, oritech:atomic_forge×1 [hephaestus:smeltery/casting/table/oritech_compat/metal/prometheum/ingot_cast (+1)]	34: advanced_ae:eaelargeappupgrade, advanced_ae:smallappupgrade (+32)
+item	oritech:promethium_axe	Prometheum Battleaxe	durability 10000, attack_damage +17 mainhand, attack_speed -2.1 mainhand, block_interaction_range +2 mainhand, entity_interaction_range +2 mainhand, epicfight_poise:poise_damage +75 mainhand, epicfight_poise:stance_damage +6 mainhand, entity_interaction_range +0 mainhand	recipe crafting_shaped×1 [oritech:crafting/promaxe]
+item	oritech:promethium_pickaxe	Prometheum Pickaxe	durability 10000, attack_damage +8 mainhand, attack_speed -2.4 mainhand, block_interaction_range +2 mainhand, entity_interaction_range +2 mainhand, epicfight_poise:poise_damage +110 mainhand, epicfight_poise:stance_damage +6 mainhand, entity_interaction_range +0 mainhand	recipe crafting_shaped×1 [oritech:crafting/prompick]
+item	oritech:pulverizer_block	Pulverizer		recipe crafting_shaped×2 [oritech:crafting/pulverizer (+1)]; mined oritech:pulverizer_block	1: oritech:crafting/destroyer
+item	oritech:pump_block	Pump		recipe crafting_shaped×1 [oritech:crafting/pump]; mined oritech:pump_block
+item	oritech:quarry_addon	Quarry Addon		recipe crafting_shaped×1 [oritech:crafting/addon/quarry]; mined oritech:quarry_addon
+item	oritech:quartz_dust	Quartz Dust		recipe ars_nouveau:crush×3, create:crushing×1, oritech:grinder×1, oritech:pulverizer×3 [ars_unification:crush/oritech/pulverizer/quartz (+7)]	19: ars_unification:press/modern_industrialization/materials/quartz/compressor/quartz, celestech:polvos/quartz_dust_blasting (+17)
+item	oritech:raw_biopolymer	Raw Biopolymer		recipe oritech:centrifuge_fluid×3 [oritech:centrifuge/fluid/biopolymer (+2)]	8: lead_leylines:oritech_create/mixing/biosteel_ingot, oritech:augment/giant (+6)
+item	oritech:raw_nickel	Raw Nickel			26: alltheores:crafting/hammer/nickel/dust_from_raw, alltheores:processing/nickel/clump/from_raw (+24)
+item	oritech:raw_nickel_block	Block of Raw Nickel			10: alltheores:processing/nickel/clump/from_raw_block, alltheores:processing/nickel/dust/from_raw_block (+8)
+item	oritech:raw_platinum	Raw Platinum			21: alltheores:crafting/hammer/platinum/dust_from_raw, alltheores:processing/platinum/clump/from_raw (+19)
+item	oritech:raw_platinum_block	Block of Raw Platinum			10: alltheores:processing/platinum/clump/from_raw_block, alltheores:processing/platinum/dust/from_raw_block (+8)
+item	oritech:raw_silicon	Raw Silicon		recipe crafting_shaped×1 [oritech:crafting/alloy/rawsilicon]	1: oritech:silicon_from_smelting_raw_silicon
+item	oritech:raw_uranium	Raw Uranium			46: alltheores:crafting/hammer/uranium/dust_from_raw, alltheores:processing/uranium/clump/from_raw (+44)
+item	oritech:raw_uranium_block	Block of Raw Uranium			13: alltheores:processing/uranium/clump/from_raw_block, alltheores:processing/uranium/shard/from_raw_block (+11)
+item	oritech:reactor_absorber_port	Reactor Coolant Absorber Port		recipe crafting_shaped×1 [oritech:crafting/absorberport]; mined oritech:reactor_absorber_port
+item	oritech:reactor_condenser	Reactor Heat Absorber		recipe crafting_shaped×1 [oritech:crafting/condenser]; mined oritech:reactor_condenser
+item	oritech:reactor_controller	Nuclear Reactor Controller		recipe crafting_shaped×1 [oritech:crafting/controller]; mined oritech:reactor_controller
+item	oritech:reactor_double_rod	Reactor Double Rod		recipe crafting_shaped×1 [oritech:crafting/doublerod]; mined oritech:reactor_double_rod	1: oritech:crafting/quadrod
+item	oritech:reactor_energy_port	Reactor Energy Port		recipe crafting_shaped×1 [oritech:crafting/energyport]; mined oritech:reactor_energy_port
+item	oritech:reactor_fuel_port	Reactor Fuel Port		recipe crafting_shaped×1 [oritech:crafting/fuelport]; mined oritech:reactor_fuel_port
+item	oritech:reactor_heat_pipe	Reactor Heat Pipe		recipe crafting_shaped×1 [oritech:crafting/reactorheatpipe]; mined oritech:reactor_heat_pipe
+item	oritech:reactor_quad_rod	Reactor Quad Rod		recipe crafting_shaped×1 [oritech:crafting/quadrod]; mined oritech:reactor_quad_rod
+item	oritech:reactor_redstone_port	Reactor Redstone Port		recipe crafting_shaped×1 [oritech:crafting/redstoneport]; mined oritech:reactor_redstone_port
+item	oritech:reactor_reflector	Reactor Neutron Reflector		recipe crafting_shaped×1 [oritech:crafting/reflector]; mined oritech:reactor_reflector	2: oritech:crafting/doublerod, oritech:crafting/quadrod
+item	oritech:reactor_rod	Single Reactor Rod		recipe crafting_shaped×1 [oritech:crafting/singlerod]; mined oritech:reactor_rod	1: oritech:crafting/doublerod
+item	oritech:reactor_vent	Reactor Heat Vent		recipe crafting_shaped×1 [oritech:crafting/reactorvent]; mined oritech:reactor_vent
+item	oritech:reactor_wall	Reactor Wall		recipe crafting_shaped×1, oritech:assembler×1 [oritech:assembler/reactorplatingalt (+1)]; mined oritech:reactor_wall	6: oritech:crafting/absorberport, oritech:crafting/controller (+4)
+item	oritech:redstone_paint	Redstone Machine Paint		recipe crafting_shaped×1 [oritech:crafting/_redstonepaint]
+item	oritech:refinery_block	Refinery		recipe crafting_shaped×1 [oritech:crafting/refinery]; mined oritech:refinery_block, oritech:tainted_refinery_block
+item	oritech:refinery_module_block	Refinery Chamber Module		recipe crafting_shaped×2 [oritech:crafting/refinerymodule (+1)]; mined oritech:refinery_module_block	1: oritech:crafting/refinery
+item	oritech:reinforced_carbon_sheet	Reinforced Carbon Sheet		recipe oritech:refinery×1 [oritech:refinery/carbonsheet]	5: oritech:assembler/ionthruster, oritech:assembler/platingcarbon (+3)
+item	oritech:resource_node_coal	Coal Resource Node			1: oritech:deepdrill/coal
+item	oritech:resource_node_copper	Copper Resource Node			1: oritech:deepdrill/copper
+item	oritech:resource_node_diamond	Diamond Resource Node			1: oritech:deepdrill/diamond
+item	oritech:resource_node_emerald	Emerald Resource Node			1: oritech:deepdrill/emerald
+item	oritech:resource_node_gold	Gold Resource Node			1: oritech:deepdrill/gold
+item	oritech:resource_node_iron	Iron Resource Node			1: oritech:deepdrill/iron
+item	oritech:resource_node_lapis	Lapis Lazuli Resource Node			1: oritech:deepdrill/lapis
+item	oritech:resource_node_nickel	Nickel Resource Node			1: oritech:deepdrill/nickel
+item	oritech:resource_node_platinum	Platinum Resource Node			1: oritech:deepdrill/platinum
+item	oritech:resource_node_redstone	Redstone Resource Node			1: oritech:deepdrill/redstone
+item	oritech:resource_node_uranium	Uranium Resource Node			1: oritech:deepdrill/uranium
+item	oritech:sculk_paint	Sculk Machine Paint		recipe crafting_shaped×1 [oritech:crafting/_sculkpaint]
+item	oritech:shrinker_block	Addon Splicer		recipe crafting_shaped×1 [oritech:crafting/shrinker]; mined oritech:shrinker_block
+item	oritech:silicon	Silicon		recipe crafting_shapeless×1, oritech:refinery×1, smelting×1 [oritech:refinery/siliconwashing (+2)]	24: ae_universal_press:siliconprint, appflux:insulating_resin (+22)
+item	oritech:silicon_block	Block of Silicon		recipe crafting_shaped×1 [oritech:silicon_blockblock]; mined oritech:silicon_block	6: alchemistry:dissolver/storage_blocks/silicon, createmetalwork:bigcannons/melting/silicon_block_from_tfmg (+4)
+item	oritech:silicon_wafer	Silicon Wafer		recipe oritech:atomic_forge×1, oritech:centrifuge_fluid×1 [oritech:atomicforge/wafer (+1)]	1: oritech:atomicforge/advcomputer
+item	oritech:simple_augment_station	Cybernetic Research Station		recipe crafting_shaped×1 [oritech:crafting/augment/basic]; mined oritech:simple_augment_station	14: oritech:augment/armor, oritech:augment/attackdamage (+12)
+item	oritech:small_copper_clump	Small Copper Clump		recipe oritech:grinder×2 [oritech:grinder/raw/copper (+1)]	1: oritech:copper_clump
+item	oritech:small_copper_dust	Small Copper Dust		recipe ars_nouveau:crush×3, oritech:centrifuge×1, oritech:grinder×1, oritech:pulverizer×3 [ars_unification:crush/oritech/pulverizer/raw/copper (+7)]	3: oritech:copper_dust, oritech:copper_nugget_from_blasting_small_copper_dust (+1)
+item	oritech:small_gold_clump	Small Gold Clump		recipe oritech:grinder×2 [oritech:grinder/raw/copper (+1)]	1: oritech:gold_clump
+item	oritech:small_gold_dust	Small Gold Dust		recipe ars_nouveau:crush×3, oritech:centrifuge×1, oritech:grinder×1, oritech:pulverizer×3 [ars_unification:crush/oritech/pulverizer/raw/gold (+7)]	3: oritech:gold_dust, oritech:gold_nugget_from_blasting_small_gold_dust (+1)
+item	oritech:small_iron_clump	Small Iron Clump		recipe oritech:grinder×1 [oritech:grinder/raw/iron]	1: oritech:iron_clump
+item	oritech:small_iron_dust	Small Iron Dust		recipe ars_nouveau:crush×3, oritech:grinder×1, oritech:pulverizer×3 [ars_unification:crush/oritech/pulverizer/raw/iron (+6)]	3: oritech:iron_dust, oritech:iron_nugget_from_blasting_small_iron_dust (+1)
+item	oritech:small_nickel_clump	Small Nickel Clump		recipe oritech:grinder×2 [oritech:grinder/raw/iron (+1)]	1: oritech:nickel_clump
+item	oritech:small_nickel_dust	Small Nickel Dust		recipe ars_nouveau:crush×2, oritech:centrifuge×1, oritech:grinder×1, oritech:pulverizer×2 [ars_unification:crush/oritech/pulverizer/raw/nickel (+5)]	3: oritech:nickel_dust, oritech:nickel_nugget_from_blasting_small_nickel_dust (+1)
+item	oritech:small_platinum_clump	Small Platinum Clump		recipe oritech:grinder×3 [oritech:grinder/compat/mekanism/raw/osmium (+2)]	1: oritech:platinum_clump
+item	oritech:small_platinum_dust	Small Platinum Dust		recipe ars_nouveau:crush×2, create:splashing×2, oritech:centrifuge×2, oritech:grinder×1 (+1) [ars_unification:crush/oritech/pulverizer/raw/platinum (+8)]	3: oritech:platinum_dust, oritech:platinum_nugget_from_blasting_small_platinum_dust (+1)
+item	oritech:small_plutonium_dust	Small Plutonium Dust		recipe crafting_shapeless×1, create:crushing×1, create:splashing×2, oritech:centrifuge×1 (+1) [lead_leylines:oritech_create/crushing/uranium_crystal (+7)]	1: oritech:plutonium_dustblock
+item	oritech:small_plutonium_pellet	Small Plutonium Pellet		recipe crafting_shapeless×1 [oritech:plutonium_pelletblockinv]	2: oritech:plutonium_pelletblock, oritech:reactorgen/smallplutoniumpellet
+item	oritech:small_storage_block	Portable Energy Storage		recipe crafting_shaped×1 [oritech:crafting/smallstorage]; mined oritech:small_storage_block	1: oritech:crafting/_pole
+item	oritech:small_tank_block	Portable Tank		recipe crafting_shaped×1 [oritech:crafting/stank]; mined oritech:small_tank_block	4: oritech:crafting/exoboostedelytraalt, oritech:crafting/exojetpack (+2)
+item	oritech:small_uranium_dust	Small Uranium Dust		recipe crafting_shapeless×1, create:splashing×1, oritech:centrifuge×1 [oritech:centrifuge/redstoneuran (+2)]	1: oritech:uranium_dustblock
+item	oritech:small_uranium_pellet	Small Uranium Pellet		recipe crafting_shapeless×1 [oritech:uranium_pelletblockinv]	2: oritech:reactorgen/smallpellet, oritech:uranium_pelletblock
+item	oritech:solid_biofuel	Solid Biofuel		recipe oritech:assembler×1 [oritech:assembler/solidbiofuel]	2: oritech:biogen/solidbiomass, oritech:centrifuge/fluid/biopolymer_biomass
+item	oritech:spawner_cage_block	Spawner Cage		recipe crafting_shaped×1 [oritech:crafting/cage]; mined oritech:spawner_cage_block	1: oritech:crafting/spawner
+item	oritech:spawner_controller_block	Spawner Controller		recipe crafting_shaped×1 [oritech:crafting/spawner]; mined oritech:spawner_controller_block
+item	oritech:steam_boiler_addon	Steam Boiler Addon		recipe crafting_shaped×2 [oritech:crafting/addon/steamboiler (+1)]; mined oritech:steam_boiler_addon
+item	oritech:steam_engine_block	Steam Engine		recipe crafting_shaped×1 [oritech:crafting/steamgen]; mined oritech:steam_engine_block
+item	oritech:steel_block	Block of Steel			40: alloyed:stonecutting/steel_sheet_metal_from_steel_block, createbigcannons:melting/melt_steel_block (+38)
+item	oritech:steel_dust	Steel Dust			15: createmetalwork:mixing/melting/molten_steel_from_dust_from_alltheores, createmetalwork:tfmg/vat_smelting/cast_iron/steel_from_alltheores (+13)
+item	oritech:steel_ingot	Steel Ingot			543: advanced_ae:eaelargeappupgrade, advanced_ae:smallappupgrade (+541)
+item	oritech:still_biofuel_bucket	Biofuel Bucket
+item	oritech:still_diesel_bucket	Diesel Bucket
+item	oritech:still_fuel_bucket	Turbofuel Bucket
+item	oritech:still_heavy_oil_bucket	Heavy Oil Bucket
+item	oritech:still_mineral_slurry_bucket	Mineral Slurry Bucket
+item	oritech:still_naphtha_bucket	Light Naphtha Bucket			1: oritech:crafting/manualresin
+item	oritech:still_oil_bucket	Crude Oil Bucket
+item	oritech:still_sheol_fire_bucket	Sheol Fire Bucket
+item	oritech:still_silicon_wash_bucket	Silicon Wash Bucket
+item	oritech:still_steam_bucket	Steam Bucket
+item	oritech:still_strange_matter_bucket	Strange Matter Bucket			1: oritech:crafting/shrinker
+item	oritech:still_sulfuric_acid_bucket	Sulfuric Acid Bucket
+item	oritech:super_ai_chip	Super AI Chip		recipe oritech:atomic_forge×1 [oritech:atomicforge/aicomputer]	6: oritech:atomicforge/compensator, oritech:crafting/addon/processing (+4)
+item	oritech:superconductor	Superconductor		recipe crafting_shapeless×2, oritech:assembler×1 [oritech:assembler/superconductor (+2)]; mined oritech:superconductor, oritech:superconductor_connection	11: nep:particle_collision_core, oritech:crafting/acceleratorring (+9)
+item	oritech:superconductor_duct_block	Superconductor Duct		recipe crafting_shaped×1 [oritech:crafting/duct_superconductor]; mined oritech:superconductor_duct_block	1: oritech:crafting/unduct_superconductor
+item	oritech:tainted_refinery_block	Tainted Refinery
+item	oritech:target_designator	Target Designator		recipe crafting_shaped×1 [oritech:crafting/designator]	1: oritechthings:advanced_target_designator
+item	oritech:tech_button	Industrial Button		recipe crafting_shaped×1 [oritech:crafting/techbutton]; mined oritech:tech_button
+item	oritech:tech_door	Industrial Door		recipe crafting_shaped×1 [oritech:crafting/techdoor]; mined oritech:tech_door
+item	oritech:tech_lever	Industrial Lever		recipe crafting_shaped×1 [oritech:crafting/techlever]; mined oritech:tech_lever
+item	oritech:transparent_item_pipe	Transparent Item Pipe		recipe crafting_shaped×2 [oritech:crafting/totransparent (+1)]; mined oritech:transparent_item_pipe, oritech:transparent_item_pipe_connection	1: oritech:crafting/fromtransparent
+item	oritech:treefeller_block	Tree Cutter		recipe crafting_shaped×1 [oritech:crafting/treefeller]; mined oritech:treefeller_block
+item	oritech:unholy_intelligence	Unholy Intelligence		recipe oritech:centrifuge_fluid×1 [oritech:centrifuge/fluid/unholyai]	6: oritech:atomicforge/compensatoralt, oritech:augment/portal (+4)
+item	oritech:unstable_container	Schrödinger's Safe		recipe crafting_shaped×1 [oritech:crafting/unstablecontainer]
+item	oritech:uranium_crystal	Uranite Crystal		mined oritech:uranium_crystal	5: ars_unification:crush/oritech/pulverizer/uraniumcrystal, lead_leylines:oritech_create/crushing/uranium_crystal (+3)
+item	oritech:uranium_dust	Uranium Dust			27: alchemistry:dissolver/dusts/uranium, alltheores:smelting/uranium/dust_blasting (+25)
+item	oritech:uranium_dust_block	Block of Uranium		recipe crafting_shaped×1 [oritech:uranium_dust_blockblock]; mined oritech:uranium_dust_block	1: oritech:uranium_dust_blockblockinv
+item	oritech:uranium_gem	Uranium Gem		recipe oritech:atomic_forge×2 [oritech:atomicforge/urandust (+1)]	3: oritech:assembler/uranpelletbasic, oritech:assembler/uranpelletbetter (+1)
+item	oritech:uranium_pellet	Uranium Pellet		recipe crafting_shaped×1, oritech:assembler×3 [oritech:assembler/uranpelletbasic (+3)]	4: oritech:augment/hpboostultimate, oritech:crafting/nuke (+2)
+item	oritech:weed_killer	Weed Killer		recipe crafting_shaped×1 [oritech:crafting/weedex]
+item	oritech:white_paint	White Machine Paint		recipe crafting_shaped×1 [oritech:crafting/_whitepaint]
+item	oritech:wither_crop_block	Soul Flowers		recipe crafting_shaped×1 [oritech:crafting/witherrose]; mined oritech:wither_crop_block	7: ars_unification:crush/oritech/pulverizer/biobasic, createaddition:mixing/biomass_from_crops (+5)
+item	oritech:wrench	Pipe Wrench		recipe crafting_shaped×1 [oritech:crafting/wrench]

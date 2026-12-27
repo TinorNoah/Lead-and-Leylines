@@ -1,0 +1,803 @@
+kind	id	name	stats	obtain	used_in
+item	chemlib:acetic_acid	Acetic Acid		recipe alchemistry:atomizer×1, alchemistry:combiner×1 [alchemistry:atomizer/acetic_acid (+1)]	2: alchemistry:dissolver/acetic_acid, alchemistry:liquifier/acetic_acid
+item	chemlib:acetic_acid_bucket	Acetic Acid Bucket
+item	chemlib:acetylene	Acetylene		recipe alchemistry:atomizer×1, alchemistry:combiner×1 [alchemistry:atomizer/acetylene (+1)]	2: alchemistry:dissolver/acetylene, alchemistry:liquifier/acetylene
+item	chemlib:acetylene_bucket	Acetylene Gas Bucket
+item	chemlib:acetylsalicylic_acid	Acetylsalicylic Acid		recipe alchemistry:combiner×1, alchemistry:dissolver×1 [alchemistry:combiner/acetylsalicylic_acid (+1)]	3: alchemistry:combiner/acetylsalicylic_acid_dust, alchemistry:compactor/acetylsalicylic_acid_dust (+1)
+item	chemlib:acetylsalicylic_acid_dust	Acetylsalicylic Acid Dust		recipe alchemistry:combiner×1, alchemistry:compactor×1 [alchemistry:combiner/acetylsalicylic_acid_dust (+1)]	1: alchemistry:dissolver/acetylsalicylic_acid_dust
+item	chemlib:actinium	Actinium		recipe alchemistry:dissolver×5, alchemistry:fusion×44 [alchemistry:dissolver/dusts/actinium (+48)]	31: alchemistry:compactor/actinium_dust, alchemistry:fission/actinium (+29)
+item	chemlib:actinium_dust	Actinium Dust		recipe alchemistry:compactor×1 [alchemistry:compactor/actinium_dust]	7: alchemistry:dissolver/dusts/actinium, chemlib:actinium_ingot_from_blasting_actinium_dust (+5)
+item	chemlib:actinium_ingot	Actinium Ingot		recipe blasting×1, crafting_shaped×1, crafting_shapeless×1, smelting×1 [chemlib:actinium_block_to_ingot (+3)]	20: advanced_ae:eaelargeappupgrade, advanced_ae:smallappupgrade (+18)
+item	chemlib:actinium_metal_block	Actinium Block		recipe crafting_shaped×1 [chemlib:actinium_ingot_to_block]; mined chemlib:actinium_metal_block	4: alchemistry:dissolver/storage_blocks/actinium, chemlib:actinium_block_to_ingot (+2)
+item	chemlib:actinium_nugget	Actinium Nugget		recipe crafting_shapeless×1 [chemlib:actinium_ingot_to_nugget]	7: alchemistry:dissolver/nuggets/actinium, chemlib:actinium_nugget_to_ingot (+5)
+item	chemlib:actinium_plate	Actinium Plate			1: alchemistry:dissolver/plates/actinium
+item	chemlib:aluminum	Aluminum		recipe alchemistry:dissolver×35, alchemistry:fission×3, alchemistry:fusion×6 [alchemistry:dissolver/aluminum_hydroxide (+43)]	113: alchemistry:combiner/aluminum_hydroxide, alchemistry:combiner/aluminum_nitrate (+111)
+item	chemlib:aluminum_dust	Aluminum Dust			21: alchemistry:dissolver/dusts/aluminum, celestech:triturador/otros_mods/aluminum_ore (+19)
+item	chemlib:aluminum_hydroxide	Aluminum Hydroxide		recipe alchemistry:combiner×1, alchemistry:dissolver×1 [alchemistry:combiner/aluminum_hydroxide (+1)]	3: alchemistry:combiner/aluminum_hydroxide_dust, alchemistry:compactor/aluminum_hydroxide_dust (+1)
+item	chemlib:aluminum_hydroxide_dust	Aluminum Hydroxide Dust		recipe alchemistry:combiner×1, alchemistry:compactor×1 [alchemistry:combiner/aluminum_hydroxide_dust (+1)]	1: alchemistry:dissolver/aluminum_hydroxide_dust
+item	chemlib:aluminum_ingot	Aluminum Ingot			81: advanced_ae:eaelargeappupgrade, advanced_ae:smallappupgrade (+79)
+item	chemlib:aluminum_metal_block	Aluminum Block			6: alchemistry:dissolver/storage_blocks/aluminum, chemlib:aluminum_block_to_ingot (+4)
+item	chemlib:aluminum_nitrate	Aluminum Nitrate		recipe alchemistry:combiner×1, alchemistry:dissolver×1 [alchemistry:combiner/aluminum_nitrate (+1)]	3: alchemistry:combiner/aluminum_nitrate_dust, alchemistry:compactor/aluminum_nitrate_dust (+1)
+item	chemlib:aluminum_nitrate_dust	Aluminum Nitrate Dust		recipe alchemistry:combiner×1, alchemistry:compactor×1 [alchemistry:combiner/aluminum_nitrate_dust (+1)]	1: alchemistry:dissolver/aluminum_nitrate_dust
+item	chemlib:aluminum_nugget	Aluminum Nugget			13: ae2:matter_cannon/nuggets/aluminum, alchemistry:dissolver/nuggets/aluminum (+11)
+item	chemlib:aluminum_oxide	Aluminum Oxide		recipe alchemistry:combiner×1, alchemistry:dissolver×24 [alchemistry:combiner/aluminum_oxide (+24)]	7: alchemistry:combiner/aluminum_oxide_dust, alchemistry:combiner/basalt (+5)
+item	chemlib:aluminum_oxide_dust	Aluminum Oxide Dust		recipe alchemistry:combiner×1, alchemistry:compactor×1 [alchemistry:combiner/aluminum_oxide_dust (+1)]	1: alchemistry:dissolver/aluminum_oxide_dust
+item	chemlib:aluminum_plate	Aluminum Plate			64: alchemistry:dissolver/plates/aluminum, ars_unification:crush/modern_industrialization/materials/aluminum/macerator/plate (+62)
+item	chemlib:americium	Americium		recipe alchemistry:fusion×47, mekanism:crystallizing×1 [alchemistry:fusion/10neon_and_85astatine_to_95americium (+47)]	24: alchemistry:fission/americium, alchemistry:fusion/10neon_and_95americium_to_105dubnium (+22)
+item	chemlib:amide	Amide		recipe alchemistry:combiner×1, alchemistry:dissolver×2 [alchemistry:combiner/amide (+2)]	4: alchemistry:combiner/amide_dust, alchemistry:combiner/urea (+2)
+item	chemlib:amide_dust	Amide Dust		recipe alchemistry:combiner×1, alchemistry:compactor×1 [alchemistry:combiner/amide_dust (+1)]	1: alchemistry:dissolver/amide_dust
+item	chemlib:ammonia	Ammonia		recipe alchemistry:atomizer×1, alchemistry:combiner×1, alchemistry:dissolver×1, mekanism:crystallizing×1 [alchemistry:atomizer/ammonia (+3)]	3: alchemistry:combiner/protein, alchemistry:dissolver/ammonia (+1)
+item	chemlib:ammonia_bucket	Ammonia Gas Bucket
+item	chemlib:ammonium	Ammonium		recipe alchemistry:atomizer×1, alchemistry:combiner×1, alchemistry:dissolver×1 [alchemistry:atomizer/ammonium (+2)]	3: alchemistry:combiner/diammonium_phosphate, alchemistry:dissolver/ammonium (+1)
+item	chemlib:ammonium_bucket	Ammonium Gas Bucket
+item	chemlib:ammonium_chloride	Ammonium Chloride		recipe alchemistry:combiner×1, alchemistry:dissolver×1 [alchemistry:combiner/ammonium_chloride (+1)]	3: alchemistry:combiner/ammonium_chloride_dust, alchemistry:compactor/ammonium_chloride_dust (+1)
+item	chemlib:ammonium_chloride_dust	Ammonium Chloride Dust		recipe alchemistry:combiner×1, alchemistry:compactor×1 [alchemistry:combiner/ammonium_chloride_dust (+1)]	1: alchemistry:dissolver/ammonium_chloride_dust
+item	chemlib:antimony	Antimony		recipe alchemistry:dissolver×7, alchemistry:fission×3, alchemistry:fusion×25 [alchemistry:dissolver/antimony_trioxide (+34)]	70: alchemistry:combiner/antimony_trioxide, alchemistry:combiner/antimony_trisulfide (+68)
+item	chemlib:antimony_dust	Antimony Dust			6: alchemistry:dissolver/dusts/antimony, extended_industrialization:materials/battery_alloy/alloy_smelter/ingot (+4)
+item	chemlib:antimony_trioxide	Antimony Trioxide		recipe alchemistry:combiner×1, alchemistry:dissolver×2 [alchemistry:combiner/antimony_trioxide (+2)]	3: alchemistry:combiner/antimony_trioxide_dust, alchemistry:compactor/antimony_trioxide_dust (+1)
+item	chemlib:antimony_trioxide_dust	Antimony Trioxide Dust		recipe alchemistry:combiner×1, alchemistry:compactor×1 [alchemistry:combiner/antimony_trioxide_dust (+1)]	1: alchemistry:dissolver/antimony_trioxide_dust
+item	chemlib:antimony_trisulfide	Antimony Trisulfide		recipe alchemistry:combiner×1, alchemistry:dissolver×1 [alchemistry:combiner/antimony_trisulfide (+1)]	3: alchemistry:combiner/antimony_trisulfide_dust, alchemistry:compactor/antimony_trisulfide_dust (+1)
+item	chemlib:antimony_trisulfide_dust	Antimony Trisulfide Dust		recipe alchemistry:combiner×1, alchemistry:compactor×1 [alchemistry:combiner/antimony_trisulfide_dust (+1)]	1: alchemistry:dissolver/antimony_trisulfide_dust
+item	chemlib:argon	Argon		recipe alchemistry:atomizer×1, alchemistry:fission×3, alchemistry:fusion×9 [alchemistry:atomizer/argon (+12)]	103: alchemistry:fission/argon, alchemistry:fusion/10neon_and_18argon_to_28nickel (+101)
+item	chemlib:argon_bucket	Argon Gas Bucket
+item	chemlib:argon_lamp_block	Argon Lamp		recipe crafting_shaped×1 [chemlib:argon_lamp_block]; mined chemlib:argon_lamp_block
+item	chemlib:arsenic	Arsenic		recipe alchemistry:dissolver×4, alchemistry:fission×3, alchemistry:fusion×16 [alchemistry:dissolver/arsenic_sulfide (+22)]	87: alchemistry:combiner/arsenic_sulfide, alchemistry:fission/arsenic (+85)
+item	chemlib:arsenic_dust	Arsenic Dust			1: alchemistry:dissolver/dusts/arsenic
+item	chemlib:arsenic_sulfide	Arsenic Sulfide		recipe alchemistry:combiner×1, alchemistry:dissolver×4 [alchemistry:combiner/arsenic_sulfide (+4)]	2: alchemistry:compactor/pink_dye, alchemistry:dissolver/arsenic_sulfide
+item	chemlib:astatine	Astatine		recipe alchemistry:dissolver×1, alchemistry:fusion×42 [alchemistry:dissolver/dusts/astatine (+42)]	34: alchemistry:fission/astatine, alchemistry:fusion/10neon_and_85astatine_to_95americium (+32)
+item	chemlib:astatine_dust	Astatine Dust			5: alchemistry:dissolver/dusts/astatine, irons_spellbooks:filling/arcane_essence (+3)
+item	chemlib:barium	Barium		recipe alchemistry:dissolver×22, alchemistry:fission×3, alchemistry:fusion×28 [alchemistry:dissolver/barium_carbonate (+52)]	72: alchemistry:combiner/barium_carbonate, alchemistry:combiner/barium_chloride (+70)
+item	chemlib:barium_carbonate	Barium Carbonate		recipe alchemistry:combiner×1, alchemistry:dissolver×1 [alchemistry:combiner/barium_carbonate (+1)]	3: alchemistry:combiner/barium_carbonate_dust, alchemistry:compactor/barium_carbonate_dust (+1)
+item	chemlib:barium_carbonate_dust	Barium Carbonate Dust		recipe alchemistry:combiner×1, alchemistry:compactor×1 [alchemistry:combiner/barium_carbonate_dust (+1)]	1: alchemistry:dissolver/barium_carbonate_dust
+item	chemlib:barium_chloride	Barium Chloride		recipe alchemistry:combiner×1, alchemistry:dissolver×1 [alchemistry:combiner/barium_chloride (+1)]	3: alchemistry:combiner/barium_chloride_dust, alchemistry:compactor/barium_chloride_dust (+1)
+item	chemlib:barium_chloride_dust	Barium Chloride Dust		recipe alchemistry:combiner×1, alchemistry:compactor×1 [alchemistry:combiner/barium_chloride_dust (+1)]	1: alchemistry:dissolver/barium_chloride_dust
+item	chemlib:barium_dust	Barium Dust		recipe alchemistry:compactor×1 [alchemistry:compactor/barium_dust]	3: alchemistry:dissolver/dusts/barium, chemlib:barium_ingot_from_blasting_barium_dust (+1)
+item	chemlib:barium_hydroxide	Barium Hydroxide		recipe alchemistry:combiner×1, alchemistry:dissolver×1 [alchemistry:combiner/barium_hydroxide (+1)]	3: alchemistry:combiner/barium_hydroxide_dust, alchemistry:compactor/barium_hydroxide_dust (+1)
+item	chemlib:barium_hydroxide_dust	Barium Hydroxide Dust		recipe alchemistry:combiner×1, alchemistry:compactor×1 [alchemistry:combiner/barium_hydroxide_dust (+1)]	1: alchemistry:dissolver/barium_hydroxide_dust
+item	chemlib:barium_ingot	Barium Ingot		recipe blasting×1, crafting_shaped×1, crafting_shapeless×1, smelting×1 [chemlib:barium_block_to_ingot (+3)]	3: alchemistry:dissolver/ingots/barium, chemlib:barium_ingot_to_block (+1)
+item	chemlib:barium_metal_block	Barium Block		recipe crafting_shaped×1 [chemlib:barium_ingot_to_block]; mined chemlib:barium_metal_block	2: alchemistry:dissolver/storage_blocks/barium, chemlib:barium_block_to_ingot
+item	chemlib:barium_nitrate	Barium Nitrate		recipe alchemistry:combiner×1, alchemistry:dissolver×1 [alchemistry:combiner/barium_nitrate (+1)]	3: alchemistry:combiner/barium_nitrate_dust, alchemistry:compactor/barium_nitrate_dust (+1)
+item	chemlib:barium_nitrate_dust	Barium Nitrate Dust		recipe alchemistry:combiner×1, alchemistry:compactor×1 [alchemistry:combiner/barium_nitrate_dust (+1)]	1: alchemistry:dissolver/barium_nitrate_dust
+item	chemlib:barium_nugget	Barium Nugget		recipe crafting_shapeless×1 [chemlib:barium_ingot_to_nugget]	3: ae2:matter_cannon/nuggets/barium, alchemistry:dissolver/nuggets/barium (+1)
+item	chemlib:barium_oxide	Barium Oxide		recipe alchemistry:combiner×1, alchemistry:dissolver×1 [alchemistry:combiner/barium_oxide (+1)]	3: alchemistry:combiner/barium_oxide_dust, alchemistry:compactor/barium_oxide_dust (+1)
+item	chemlib:barium_oxide_dust	Barium Oxide Dust		recipe alchemistry:combiner×1, alchemistry:compactor×1 [alchemistry:combiner/barium_oxide_dust (+1)]	1: alchemistry:dissolver/barium_oxide_dust
+item	chemlib:barium_plate	Barium Plate			1: alchemistry:dissolver/plates/barium
+item	chemlib:barium_sulfate	Barium Sulfate		recipe alchemistry:combiner×1, alchemistry:dissolver×1 [alchemistry:combiner/barium_sulfate (+1)]	2: alchemistry:compactor/gray_dye, alchemistry:dissolver/barium_sulfate
+item	chemlib:barium_sulfide	Barium Sulfide		recipe alchemistry:combiner×1, alchemistry:dissolver×1 [alchemistry:combiner/barium_sulfide (+1)]	3: alchemistry:combiner/barium_sulfide_dust, alchemistry:compactor/barium_sulfide_dust (+1)
+item	chemlib:barium_sulfide_dust	Barium Sulfide Dust		recipe alchemistry:combiner×1, alchemistry:compactor×1 [alchemistry:combiner/barium_sulfide_dust (+1)]	1: alchemistry:dissolver/barium_sulfide_dust
+item	chemlib:berkelium	Berkelium		recipe alchemistry:fusion×48 [alchemistry:fusion/10neon_and_87francium_to_97berkelium (+47)]	22: alchemistry:fission/berkelium, alchemistry:fusion/10neon_and_97berkelium_to_107bohrium (+20)
+item	chemlib:beryl	Beryl		recipe alchemistry:combiner×1, alchemistry:dissolver×8 [alchemistry:combiner/beryl (+8)]	7: alchemistry:combiner/beryl_dust, alchemistry:combiner/dark_prismarine (+5)
+item	chemlib:beryl_dust	Beryl Dust		recipe alchemistry:combiner×1, alchemistry:compactor×1 [alchemistry:combiner/beryl_dust (+1)]	1: alchemistry:dissolver/beryl_dust
+item	chemlib:beryllium	Beryllium		recipe alchemistry:dissolver×13, alchemistry:fission×3, alchemistry:fusion×2 [alchemistry:dissolver/beryl (+17)]	123: alchemistry:combiner/beryl, alchemistry:combiner/beryllium_carbonate (+121)
+item	chemlib:beryllium_carbonate	Beryllium Carbonate		recipe alchemistry:combiner×1, alchemistry:dissolver×1 [alchemistry:combiner/beryllium_carbonate (+1)]	3: alchemistry:combiner/beryllium_carbonate_dust, alchemistry:compactor/beryllium_carbonate_dust (+1)
+item	chemlib:beryllium_carbonate_dust	Beryllium Carbonate Dust		recipe alchemistry:combiner×1, alchemistry:compactor×1 [alchemistry:combiner/beryllium_carbonate_dust (+1)]	1: alchemistry:dissolver/beryllium_carbonate_dust
+item	chemlib:beryllium_chloride	Beryllium Chloride		recipe alchemistry:combiner×1, alchemistry:dissolver×1 [alchemistry:combiner/beryllium_chloride (+1)]	3: alchemistry:combiner/beryllium_chloride_dust, alchemistry:compactor/beryllium_chloride_dust (+1)
+item	chemlib:beryllium_chloride_dust	Beryllium Chloride Dust		recipe alchemistry:combiner×1, alchemistry:compactor×1 [alchemistry:combiner/beryllium_chloride_dust (+1)]	1: alchemistry:dissolver/beryllium_chloride_dust
+item	chemlib:beryllium_dust	Beryllium Dust		recipe alchemistry:compactor×1 [alchemistry:compactor/beryllium_dust]	11: alchemistry:dissolver/dusts/beryllium, chemlib:beryllium_ingot_from_blasting_beryllium_dust (+9)
+item	chemlib:beryllium_hydroxide	Beryllium Hydroxide		recipe alchemistry:combiner×1, alchemistry:dissolver×1 [alchemistry:combiner/beryllium_hydroxide (+1)]	3: alchemistry:combiner/beryllium_hydroxide_dust, alchemistry:compactor/beryllium_hydroxide_dust (+1)
+item	chemlib:beryllium_hydroxide_dust	Beryllium Hydroxide Dust		recipe alchemistry:combiner×1, alchemistry:compactor×1 [alchemistry:combiner/beryllium_hydroxide_dust (+1)]	1: alchemistry:dissolver/beryllium_hydroxide_dust
+item	chemlib:beryllium_ingot	Beryllium Ingot		recipe blasting×1, crafting_shaped×1, crafting_shapeless×1, smelting×1 [chemlib:beryllium_block_to_ingot (+3)]	37: advanced_ae:eaelargeappupgrade, advanced_ae:smallappupgrade (+35)
+item	chemlib:beryllium_metal_block	Beryllium Block		recipe crafting_shaped×1 [chemlib:beryllium_ingot_to_block]; mined chemlib:beryllium_metal_block	6: alchemistry:dissolver/storage_blocks/beryllium, chemlib:beryllium_block_to_ingot (+4)
+item	chemlib:beryllium_nitrate	Beryllium Nitrate		recipe alchemistry:combiner×1, alchemistry:dissolver×1 [alchemistry:combiner/beryllium_nitrate (+1)]	3: alchemistry:combiner/beryllium_nitrate_dust, alchemistry:compactor/beryllium_nitrate_dust (+1)
+item	chemlib:beryllium_nitrate_dust	Beryllium Nitrate Dust		recipe alchemistry:combiner×1, alchemistry:compactor×1 [alchemistry:combiner/beryllium_nitrate_dust (+1)]	1: alchemistry:dissolver/beryllium_nitrate_dust
+item	chemlib:beryllium_nugget	Beryllium Nugget		recipe crafting_shapeless×1 [chemlib:beryllium_ingot_to_nugget]	17: ae2:matter_cannon/nuggets/beryllium, alchemistry:dissolver/nuggets/beryllium (+15)
+item	chemlib:beryllium_oxide	Beryllium Oxide		recipe alchemistry:combiner×1, alchemistry:dissolver×1 [alchemistry:combiner/beryllium_oxide (+1)]	3: alchemistry:combiner/beryllium_oxide_dust, alchemistry:compactor/beryllium_oxide_dust (+1)
+item	chemlib:beryllium_oxide_dust	Beryllium Oxide Dust		recipe alchemistry:combiner×1, alchemistry:compactor×1 [alchemistry:combiner/beryllium_oxide_dust (+1)]	1: alchemistry:dissolver/beryllium_oxide_dust
+item	chemlib:beryllium_plate	Beryllium Plate			6: alchemistry:dissolver/plates/beryllium, ars_unification:crush/modern_industrialization/materials/beryllium/macerator/plate (+4)
+item	chemlib:beryllium_sulfate	Beryllium Sulfate		recipe alchemistry:combiner×1, alchemistry:dissolver×1 [alchemistry:combiner/beryllium_sulfate (+1)]	3: alchemistry:combiner/beryllium_sulfate_dust, alchemistry:compactor/beryllium_sulfate_dust (+1)
+item	chemlib:beryllium_sulfate_dust	Beryllium Sulfate Dust		recipe alchemistry:combiner×1, alchemistry:compactor×1 [alchemistry:combiner/beryllium_sulfate_dust (+1)]	1: alchemistry:dissolver/beryllium_sulfate_dust
+item	chemlib:beta_carotene	Beta Carotene		recipe alchemistry:combiner×1, alchemistry:dissolver×4 [alchemistry:combiner/beta_carotene (+4)]	5: alchemistry:combiner/beta_carotene_dust, alchemistry:combiner/carrot (+3)
+item	chemlib:beta_carotene_dust	Beta Carotene Dust		recipe alchemistry:combiner×1, alchemistry:compactor×1 [alchemistry:combiner/beta_carotene_dust (+1)]	1: alchemistry:dissolver/beta_carotene_dust
+item	chemlib:bismuth	Bismuth		recipe alchemistry:dissolver×5, alchemistry:fusion×41 [alchemistry:dissolver/dusts/bismuth (+45)]	37: alchemistry:compactor/bismuth_dust, alchemistry:fission/bismuth (+35)
+item	chemlib:bismuth_dust	Bismuth Dust		recipe alchemistry:compactor×1 [alchemistry:compactor/bismuth_dust]	6: alchemistry:dissolver/dusts/bismuth, chemlib:bismuth_ingot_from_blasting_bismuth_dust (+4)
+item	chemlib:bismuth_ingot	Bismuth Ingot		recipe blasting×1, crafting_shaped×1, crafting_shapeless×1, smelting×1 [chemlib:bismuth_block_to_ingot (+3)]	28: advanced_ae:eaelargeappupgrade, advanced_ae:smallappupgrade (+26)
+item	chemlib:bismuth_metal_block	Bismuth Block		recipe crafting_shaped×1 [chemlib:bismuth_ingot_to_block]; mined chemlib:bismuth_metal_block	4: alchemistry:dissolver/storage_blocks/bismuth, chemlib:bismuth_block_to_ingot (+2)
+item	chemlib:bismuth_nugget	Bismuth Nugget		recipe crafting_shapeless×1 [chemlib:bismuth_ingot_to_nugget]	14: ae2:matter_cannon/nuggets/bismuth, alchemistry:dissolver/nuggets/bismuth (+12)
+item	chemlib:bismuth_plate	Bismuth Plate			6: alchemistry:dissolver/plates/bismuth, hephaestus:smeltery/casting/casts/plate_cast (+4)
+item	chemlib:bohrium	Bohrium		recipe alchemistry:fusion×53 [alchemistry:fusion/10neon_and_97berkelium_to_107bohrium (+52)]	12: alchemistry:fission/bohrium, alchemistry:fusion/10neon_and_107bohrium_to_117tennessine (+10)
+item	chemlib:boron	Boron		recipe alchemistry:dissolver×3, alchemistry:fission×3, alchemistry:fusion×2 [alchemistry:dissolver/dusts/boron (+7)]	114: alchemistry:fission/boron, alchemistry:fusion/1hydrogen_and_5boron_to_6carbon (+112)
+item	chemlib:boron_dust	Boron Dust			8: alchemistry:dissolver/dusts/boron, irons_spellbooks:filling/arcane_essence (+6)
+item	chemlib:bromine	Bromine		recipe alchemistry:atomizer×1, alchemistry:dissolver×1, alchemistry:fission×3, alchemistry:fusion×17 (+1) [alchemistry:atomizer/bromine (+22)]	85: alchemistry:fission/bromine, alchemistry:fusion/10neon_and_35bromine_to_45rhodium (+83)
+item	chemlib:bromine_bucket	Bromine Bucket
+item	chemlib:butane	Butane		recipe alchemistry:atomizer×1, alchemistry:combiner×1 [alchemistry:atomizer/butane (+1)]	2: alchemistry:dissolver/butane, alchemistry:liquifier/butane
+item	chemlib:butane_bucket	Butane Gas Bucket
+item	chemlib:cadmium	Cadmium		recipe alchemistry:dissolver×11, alchemistry:fission×3, alchemistry:fusion×24 [alchemistry:dissolver/cadmium_carbonate (+37)]	77: alchemistry:combiner/cadmium_carbonate, alchemistry:combiner/cadmium_hydroxide (+75)
+item	chemlib:cadmium_carbonate	Cadmium Carbonate		recipe alchemistry:combiner×1, alchemistry:dissolver×1 [alchemistry:combiner/cadmium_carbonate (+1)]	3: alchemistry:combiner/cadmium_carbonate_dust, alchemistry:compactor/cadmium_carbonate_dust (+1)
+item	chemlib:cadmium_carbonate_dust	Cadmium Carbonate Dust		recipe alchemistry:combiner×1, alchemistry:compactor×1 [alchemistry:combiner/cadmium_carbonate_dust (+1)]	1: alchemistry:dissolver/cadmium_carbonate_dust
+item	chemlib:cadmium_dust	Cadmium Dust		recipe alchemistry:compactor×1 [alchemistry:compactor/cadmium_dust]	10: alchemistry:dissolver/dusts/cadmium, chemlib:cadmium_ingot_from_blasting_cadmium_dust (+8)
+item	chemlib:cadmium_hydroxide	Cadmium Hydroxide		recipe alchemistry:combiner×1, alchemistry:dissolver×1 [alchemistry:combiner/cadmium_hydroxide (+1)]	3: alchemistry:combiner/cadmium_hydroxide_dust, alchemistry:compactor/cadmium_hydroxide_dust (+1)
+item	chemlib:cadmium_hydroxide_dust	Cadmium Hydroxide Dust		recipe alchemistry:combiner×1, alchemistry:compactor×1 [alchemistry:combiner/cadmium_hydroxide_dust (+1)]	1: alchemistry:dissolver/cadmium_hydroxide_dust
+item	chemlib:cadmium_ingot	Cadmium Ingot		recipe blasting×1, crafting_shaped×1, crafting_shapeless×1, smelting×1 [chemlib:cadmium_block_to_ingot (+3)]	24: advanced_ae:eaelargeappupgrade, advanced_ae:smallappupgrade (+22)
+item	chemlib:cadmium_metal_block	Cadmium Block		recipe crafting_shaped×1 [chemlib:cadmium_ingot_to_block]; mined chemlib:cadmium_metal_block	4: alchemistry:dissolver/storage_blocks/cadmium, chemlib:cadmium_block_to_ingot (+2)
+item	chemlib:cadmium_nitrate	Cadmium Nitrate		recipe alchemistry:combiner×1, alchemistry:dissolver×1 [alchemistry:combiner/cadmium_nitrate (+1)]	3: alchemistry:combiner/cadmium_nitrate_dust, alchemistry:compactor/cadmium_nitrate_dust (+1)
+item	chemlib:cadmium_nitrate_dust	Cadmium Nitrate Dust		recipe alchemistry:combiner×1, alchemistry:compactor×1 [alchemistry:combiner/cadmium_nitrate_dust (+1)]	1: alchemistry:dissolver/cadmium_nitrate_dust
+item	chemlib:cadmium_nugget	Cadmium Nugget		recipe crafting_shapeless×1 [chemlib:cadmium_ingot_to_nugget]	3: ae2:matter_cannon/nuggets/cadmium, alchemistry:dissolver/nuggets/cadmium (+1)
+item	chemlib:cadmium_plate	Cadmium Plate			6: alchemistry:dissolver/plates/cadmium, ars_unification:crush/modern_industrialization/materials/cadmium/macerator/plate (+4)
+item	chemlib:cadmium_sulfate	Cadmium Sulfate		recipe alchemistry:combiner×1, alchemistry:dissolver×1 [alchemistry:combiner/cadmium_sulfate (+1)]	3: alchemistry:combiner/cadmium_sulfate_dust, alchemistry:compactor/cadmium_sulfate_dust (+1)
+item	chemlib:cadmium_sulfate_dust	Cadmium Sulfate Dust		recipe alchemistry:combiner×1, alchemistry:compactor×1 [alchemistry:combiner/cadmium_sulfate_dust (+1)]	1: alchemistry:dissolver/cadmium_sulfate_dust
+item	chemlib:cadmium_sulfide	Cadmium Sulfide		recipe alchemistry:combiner×1, alchemistry:dissolver×3 [alchemistry:combiner/cadmium_sulfide (+3)]	3: alchemistry:combiner/cadmium_sulfide_dust, alchemistry:compactor/cadmium_sulfide_dust (+1)
+item	chemlib:cadmium_sulfide_dust	Cadmium Sulfide Dust		recipe alchemistry:combiner×1, alchemistry:compactor×1 [alchemistry:combiner/cadmium_sulfide_dust (+1)]	1: alchemistry:dissolver/cadmium_sulfide_dust
+item	chemlib:caffeine	Caffeine		recipe alchemistry:combiner×1, alchemistry:dissolver×2 [alchemistry:combiner/caffeine (+2)]	4: alchemistry:combiner/caffeine_dust, alchemistry:combiner/cocoa_beans (+2)
+item	chemlib:caffeine_dust	Caffeine Dust		recipe alchemistry:combiner×1, alchemistry:compactor×1 [alchemistry:combiner/caffeine_dust (+1)]	1: alchemistry:dissolver/caffeine_dust
+item	chemlib:calcium	Calcium		recipe alchemistry:dissolver×15, alchemistry:fission×3, alchemistry:fusion×10 [alchemistry:dissolver/andesite (+27)]	109: alchemistry:combiner/calcium_carbonate, alchemistry:combiner/calcium_chloride (+107)
+item	chemlib:calcium_carbonate	Calcium Carbonate		recipe alchemistry:combiner×1, alchemistry:dissolver×40 [alchemistry:combiner/calcium_carbonate (+40)]	9: alchemistry:combiner/calcium_carbonate_dust, alchemistry:combiner/egg (+7)
+item	chemlib:calcium_carbonate_dust	Calcium Carbonate Dust		recipe alchemistry:combiner×1, alchemistry:compactor×1 [alchemistry:combiner/calcium_carbonate_dust (+1)]	1: alchemistry:dissolver/calcium_carbonate_dust
+item	chemlib:calcium_chloride	Calcium Chloride		recipe alchemistry:combiner×1, alchemistry:dissolver×1 [alchemistry:combiner/calcium_chloride (+1)]	3: alchemistry:combiner/calcium_chloride_dust, alchemistry:compactor/calcium_chloride_dust (+1)
+item	chemlib:calcium_chloride_dust	Calcium Chloride Dust		recipe alchemistry:combiner×1, alchemistry:compactor×1 [alchemistry:combiner/calcium_chloride_dust (+1)]	1: alchemistry:dissolver/calcium_chloride_dust
+item	chemlib:calcium_dust	Calcium Dust		recipe alchemistry:compactor×1 [alchemistry:compactor/calcium_dust]	9: alchemistry:dissolver/dusts/calcium, chemlib:calcium_ingot_from_blasting_calcium_dust (+7)
+item	chemlib:calcium_hydroxide	Calcium Hydroxide		recipe alchemistry:combiner×1, alchemistry:dissolver×1 [alchemistry:combiner/calcium_hydroxide (+1)]	3: alchemistry:combiner/calcium_hydroxide_dust, alchemistry:compactor/calcium_hydroxide_dust (+1)
+item	chemlib:calcium_hydroxide_dust	Calcium Hydroxide Dust		recipe alchemistry:combiner×1, alchemistry:compactor×1 [alchemistry:combiner/calcium_hydroxide_dust (+1)]	1: alchemistry:dissolver/calcium_hydroxide_dust
+item	chemlib:calcium_ingot	Calcium Ingot		recipe blasting×1, crafting_shaped×1, crafting_shapeless×1, smelting×1 [chemlib:calcium_block_to_ingot (+3)]	17: advanced_ae:eaelargeappupgrade, advanced_ae:smallappupgrade (+15)
+item	chemlib:calcium_metal_block	Calcium Block		recipe crafting_shaped×1 [chemlib:calcium_ingot_to_block]; mined chemlib:calcium_metal_block	2: alchemistry:dissolver/storage_blocks/calcium, chemlib:calcium_block_to_ingot
+item	chemlib:calcium_nitrate	Calcium Nitrate		recipe alchemistry:combiner×1, alchemistry:dissolver×1 [alchemistry:combiner/calcium_nitrate (+1)]	3: alchemistry:combiner/calcium_nitrate_dust, alchemistry:compactor/calcium_nitrate_dust (+1)
+item	chemlib:calcium_nitrate_dust	Calcium Nitrate Dust		recipe alchemistry:combiner×1, alchemistry:compactor×1 [alchemistry:combiner/calcium_nitrate_dust (+1)]	1: alchemistry:dissolver/calcium_nitrate_dust
+item	chemlib:calcium_nugget	Calcium Nugget		recipe crafting_shapeless×1 [chemlib:calcium_ingot_to_nugget]	3: ae2:matter_cannon/nuggets/calcium, alchemistry:dissolver/nuggets/calcium (+1)
+item	chemlib:calcium_oxide	Calcium Oxide		recipe alchemistry:combiner×1, alchemistry:dissolver×12 [alchemistry:combiner/calcium_oxide (+12)]	3: alchemistry:combiner/calcium_oxide_dust, alchemistry:compactor/calcium_oxide_dust (+1)
+item	chemlib:calcium_oxide_dust	Calcium Oxide Dust		recipe alchemistry:combiner×1, alchemistry:compactor×1 [alchemistry:combiner/calcium_oxide_dust (+1)]	2: alchemistry:dissolver/calcium_oxide_dust, mekanismelements:powder_high_quality_concrete
+item	chemlib:calcium_plate	Calcium Plate			1: alchemistry:dissolver/plates/calcium
+item	chemlib:calcium_sulfate	Calcium Sulfate		recipe alchemistry:combiner×1, alchemistry:dissolver×1 [alchemistry:combiner/calcium_sulfate (+1)]	3: alchemistry:combiner/calcium_sulfate_dust, alchemistry:compactor/calcium_sulfate_dust (+1)
+item	chemlib:calcium_sulfate_dust	Calcium Sulfate Dust		recipe alchemistry:combiner×1, alchemistry:compactor×1 [alchemistry:combiner/calcium_sulfate_dust (+1)]	1: alchemistry:dissolver/calcium_sulfate_dust
+item	chemlib:calcium_sulfide	Calcium Sulfide		recipe alchemistry:combiner×1, alchemistry:dissolver×3 [alchemistry:combiner/calcium_sulfide (+3)]	2: alchemistry:combiner/lapis_lazuli, alchemistry:dissolver/calcium_sulfide
+item	chemlib:californium	Californium		recipe alchemistry:fusion×49 [alchemistry:fusion/10neon_and_88radium_to_98californium (+48)]	21: alchemistry:fission/californium, alchemistry:fusion/10neon_and_98californium_to_108hassium (+19)
+item	chemlib:carbon	Carbon		recipe alchemistry:dissolver×35, alchemistry:fission×3, alchemistry:fusion×3 [alchemistry:dissolver/acetic_acid (+40)]	142: alchemistry:combiner/acetic_acid, alchemistry:combiner/acetylene (+140)
+item	chemlib:carbon_dioxide	Carbon Dioxide		recipe alchemistry:atomizer×1, alchemistry:combiner×1, alchemistry:dissolver×1 [alchemistry:atomizer/carbon_dioxide (+2)]	3: alchemistry:combiner/protein, alchemistry:dissolver/carbon_dioxide (+1)
+item	chemlib:carbon_dioxide_bucket	Carbon Dioxide Gas Bucket
+item	chemlib:carbon_disulfide	Carbon Disulfide		recipe alchemistry:atomizer×1, alchemistry:combiner×1, alchemistry:dissolver×1 [alchemistry:atomizer/carbon_disulfide (+2)]	3: alchemistry:combiner/potassium_ethyl_xanthate, alchemistry:dissolver/carbon_disulfide (+1)
+item	chemlib:carbon_disulfide_bucket	Carbon Disulfide Bucket
+item	chemlib:carbon_dust	Carbon Dust			5: alchemistry:dissolver/dusts/carbon, ars_unification:press/modern_industrialization/materials/carbon/compressor/dust (+3)
+item	chemlib:carbon_monoxide	Carbon Monoxide		recipe alchemistry:atomizer×1, alchemistry:combiner×1 [alchemistry:atomizer/carbon_monoxide (+1)]	2: alchemistry:dissolver/carbon_monoxide, alchemistry:liquifier/carbon_monoxide
+item	chemlib:carbon_monoxide_bucket	Carbon Monoxide Gas Bucket
+item	chemlib:carbonate	Carbonate		recipe alchemistry:combiner×1, alchemistry:dissolver×19 [alchemistry:combiner/carbonate (+19)]	21: alchemistry:combiner/barium_carbonate, alchemistry:combiner/beryllium_carbonate (+19)
+item	chemlib:carbonate_dust	Carbonate Dust		recipe alchemistry:combiner×1, alchemistry:compactor×1 [alchemistry:combiner/carbonate_dust (+1)]	1: alchemistry:dissolver/carbonate_dust
+item	chemlib:cellulose	Cellulose		recipe alchemistry:combiner×1, alchemistry:dissolver×54 [alchemistry:combiner/cellulose (+54)]	36: alchemistry:combiner/acacia_sapling, alchemistry:combiner/apple (+34)
+item	chemlib:cellulose_dust	Cellulose Dust		recipe alchemistry:combiner×1, alchemistry:compactor×1 [alchemistry:combiner/cellulose_dust (+1)]	1: alchemistry:dissolver/cellulose_dust
+item	chemlib:cerium	Cerium		recipe alchemistry:dissolver×6, alchemistry:fission×3, alchemistry:fusion×29 [alchemistry:dissolver/dusts/cerium (+37)]	63: alchemistry:combiner/phantom_membrane, alchemistry:compactor/cerium_dust (+61)
+item	chemlib:cerium_dust	Cerium Dust		recipe alchemistry:compactor×1 [alchemistry:compactor/cerium_dust]	9: alchemistry:dissolver/dusts/cerium, chemlib:cerium_ingot_from_blasting_cerium_dust (+7)
+item	chemlib:cerium_ingot	Cerium Ingot		recipe blasting×1, crafting_shaped×1, crafting_shapeless×1, smelting×1 [chemlib:cerium_block_to_ingot (+3)]	3: alchemistry:dissolver/ingots/cerium, chemlib:cerium_ingot_to_block (+1)
+item	chemlib:cerium_metal_block	Cerium Block		recipe crafting_shaped×1 [chemlib:cerium_ingot_to_block]; mined chemlib:cerium_metal_block	2: alchemistry:dissolver/storage_blocks/cerium, chemlib:cerium_block_to_ingot
+item	chemlib:cerium_nugget	Cerium Nugget		recipe crafting_shapeless×1 [chemlib:cerium_ingot_to_nugget]	3: ae2:matter_cannon/nuggets/cerium, alchemistry:dissolver/nuggets/cerium (+1)
+item	chemlib:cerium_plate	Cerium Plate			1: alchemistry:dissolver/plates/cerium
+item	chemlib:cesium	Cesium		recipe alchemistry:dissolver×10, alchemistry:fission×3, alchemistry:fusion×27 [alchemistry:dissolver/cesium_carbonate (+39)]	70: alchemistry:combiner/cesium_carbonate, alchemistry:combiner/cesium_chloride (+68)
+item	chemlib:cesium_carbonate	Cesium Carbonate		recipe alchemistry:combiner×1, alchemistry:dissolver×1 [alchemistry:combiner/cesium_carbonate (+1)]	3: alchemistry:combiner/cesium_carbonate_dust, alchemistry:compactor/cesium_carbonate_dust (+1)
+item	chemlib:cesium_carbonate_dust	Cesium Carbonate Dust		recipe alchemistry:combiner×1, alchemistry:compactor×1 [alchemistry:combiner/cesium_carbonate_dust (+1)]	1: alchemistry:dissolver/cesium_carbonate_dust
+item	chemlib:cesium_chloride	Cesium Chloride		recipe alchemistry:combiner×1, alchemistry:dissolver×1 [alchemistry:combiner/cesium_chloride (+1)]	3: alchemistry:combiner/cesium_chloride_dust, alchemistry:compactor/cesium_chloride_dust (+1)
+item	chemlib:cesium_chloride_dust	Cesium Chloride Dust		recipe alchemistry:combiner×1, alchemistry:compactor×1 [alchemistry:combiner/cesium_chloride_dust (+1)]	1: alchemistry:dissolver/cesium_chloride_dust
+item	chemlib:cesium_dust	Cesium Dust		recipe alchemistry:compactor×1 [alchemistry:compactor/cesium_dust]	3: alchemistry:dissolver/dusts/cesium, chemlib:cesium_ingot_from_blasting_cesium_dust (+1)
+item	chemlib:cesium_hydroxide	Cesium Hydroxide		recipe alchemistry:combiner×1, alchemistry:dissolver×1 [alchemistry:combiner/cesium_hydroxide (+1)]	3: alchemistry:combiner/cesium_hydroxide_dust, alchemistry:compactor/cesium_hydroxide_dust (+1)
+item	chemlib:cesium_hydroxide_dust	Cesium Hydroxide Dust		recipe alchemistry:combiner×1, alchemistry:compactor×1 [alchemistry:combiner/cesium_hydroxide_dust (+1)]	1: alchemistry:dissolver/cesium_hydroxide_dust
+item	chemlib:cesium_ingot	Cesium Ingot		recipe blasting×1, crafting_shaped×1, crafting_shapeless×1, smelting×1 [chemlib:cesium_block_to_ingot (+3)]	3: alchemistry:dissolver/ingots/cesium, chemlib:cesium_ingot_to_block (+1)
+item	chemlib:cesium_metal_block	Cesium Block		recipe crafting_shaped×1 [chemlib:cesium_ingot_to_block]; mined chemlib:cesium_metal_block	2: alchemistry:dissolver/storage_blocks/cesium, chemlib:cesium_block_to_ingot
+item	chemlib:cesium_nitrate	Cesium Nitrate		recipe alchemistry:combiner×1, alchemistry:dissolver×1 [alchemistry:combiner/cesium_nitrate (+1)]	3: alchemistry:combiner/cesium_nitrate_dust, alchemistry:compactor/cesium_nitrate_dust (+1)
+item	chemlib:cesium_nitrate_dust	Cesium Nitrate Dust		recipe alchemistry:combiner×1, alchemistry:compactor×1 [alchemistry:combiner/cesium_nitrate_dust (+1)]	1: alchemistry:dissolver/cesium_nitrate_dust
+item	chemlib:cesium_nugget	Cesium Nugget		recipe crafting_shapeless×1 [chemlib:cesium_ingot_to_nugget]	3: ae2:matter_cannon/nuggets/cesium, alchemistry:dissolver/nuggets/cesium (+1)
+item	chemlib:cesium_plate	Cesium Plate			1: alchemistry:dissolver/plates/cesium
+item	chemlib:cesium_sulfate	Cesium Sulfate		recipe alchemistry:combiner×1, alchemistry:dissolver×1 [alchemistry:combiner/cesium_sulfate (+1)]	3: alchemistry:combiner/cesium_sulfate_dust, alchemistry:compactor/cesium_sulfate_dust (+1)
+item	chemlib:cesium_sulfate_dust	Cesium Sulfate Dust		recipe alchemistry:combiner×1, alchemistry:compactor×1 [alchemistry:combiner/cesium_sulfate_dust (+1)]	1: alchemistry:dissolver/cesium_sulfate_dust
+item	chemlib:chitin	Chitin		recipe alchemistry:combiner×1, alchemistry:dissolver×11 [alchemistry:combiner/chitin (+11)]	10: alchemistry:combiner/brown_mushroom, alchemistry:combiner/chitin_dust (+8)
+item	chemlib:chitin_dust	Chitin Dust		recipe alchemistry:combiner×1, alchemistry:compactor×1 [alchemistry:combiner/chitin_dust (+1)]	1: alchemistry:dissolver/chitin_dust
+item	chemlib:chlorine	Chlorine		recipe alchemistry:atomizer×1, alchemistry:dissolver×15, alchemistry:fission×3, alchemistry:fusion×8 [alchemistry:atomizer/chlorine (+26)]	118: alchemistry:combiner/ammonium_chloride, alchemistry:combiner/barium_chloride (+116)
+item	chemlib:chlorine_bucket	Chlorine Gas Bucket
+item	chemlib:chromium	Chromium		recipe alchemistry:dissolver×10, alchemistry:fission×3, alchemistry:fusion×12 [alchemistry:dissolver/chromium_oxide (+24)]	98: alchemistry:combiner/chromium_oxide, alchemistry:combiner/potassium_dichromate (+96)
+item	chemlib:chromium_dust	Chromium Dust		recipe alchemistry:compactor×1 [alchemistry:compactor/chromium_dust]	8: alchemistry:dissolver/dusts/chromium, chemlib:chromium_ingot_from_blasting_chromium_dust (+6)
+item	chemlib:chromium_ingot	Chromium Ingot		recipe blasting×1, crafting_shaped×1, crafting_shapeless×1, smelting×1 [chemlib:chromium_block_to_ingot (+3)]	24: advanced_ae:eaelargeappupgrade, advanced_ae:smallappupgrade (+22)
+item	chemlib:chromium_metal_block	Chromium Block		recipe crafting_shaped×1 [chemlib:chromium_ingot_to_block]; mined chemlib:chromium_metal_block	3: alchemistry:dissolver/storage_blocks/chromium, chemlib:chromium_block_to_ingot (+1)
+item	chemlib:chromium_nugget	Chromium Nugget		recipe crafting_shapeless×1 [chemlib:chromium_ingot_to_nugget]	8: alchemistry:dissolver/nuggets/chromium, ars_unification:crush/modern_industrialization/materials/chromium/macerator/nugget (+6)
+item	chemlib:chromium_oxide	Chromium Oxide		recipe alchemistry:combiner×1, alchemistry:dissolver×3 [alchemistry:combiner/chromium_oxide (+3)]	4: alchemistry:combiner/chromium_oxide_dust, alchemistry:compactor/chromium_oxide_dust (+2)
+item	chemlib:chromium_oxide_dust	Chromium Oxide Dust		recipe alchemistry:combiner×1, alchemistry:compactor×1 [alchemistry:combiner/chromium_oxide_dust (+1)]	1: alchemistry:dissolver/chromium_oxide_dust
+item	chemlib:chromium_plate	Chromium Plate			7: alchemistry:dissolver/plates/chromium, ars_unification:crush/modern_industrialization/materials/chromium/macerator/plate (+5)
+item	chemlib:cobalt	Cobalt		recipe alchemistry:dissolver×10, alchemistry:fission×3, alchemistry:fusion×13 [alchemistry:dissolver/cobalt_aluminate (+25)]	97: alchemistry:combiner/cobalt_aluminate, alchemistry:combiner/cobalt_carbonate (+95)
+item	chemlib:cobalt_aluminate	Cobalt Aluminate		recipe alchemistry:combiner×1, alchemistry:dissolver×6 [alchemistry:combiner/cobalt_aluminate (+6)]	4: alchemistry:combiner/cobalt_aluminate_dust, alchemistry:compactor/cobalt_aluminate_dust (+2)
+item	chemlib:cobalt_aluminate_dust	Cobalt Aluminate Dust		recipe alchemistry:combiner×1, alchemistry:compactor×1 [alchemistry:combiner/cobalt_aluminate_dust (+1)]	1: alchemistry:dissolver/cobalt_aluminate_dust
+item	chemlib:cobalt_carbonate	Cobalt Carbonate		recipe alchemistry:combiner×1, alchemistry:dissolver×1 [alchemistry:combiner/cobalt_carbonate (+1)]	3: alchemistry:combiner/cobalt_carbonate_dust, alchemistry:compactor/cobalt_carbonate_dust (+1)
+item	chemlib:cobalt_carbonate_dust	Cobalt Carbonate Dust		recipe alchemistry:combiner×1, alchemistry:compactor×1 [alchemistry:combiner/cobalt_carbonate_dust (+1)]	1: alchemistry:dissolver/cobalt_carbonate_dust
+item	chemlib:cobalt_dust	Cobalt Dust			21: alchemistry:dissolver/dusts/cobalt, celestech:triturador/otros_mods/cobalt_ore (+19)
+item	chemlib:cobalt_ingot	Cobalt Ingot			28: advanced_ae:eaelargeappupgrade, advanced_ae:smallappupgrade (+26)
+item	chemlib:cobalt_metal_block	Cobalt Block			4: alchemistry:dissolver/storage_blocks/cobalt, chemlib:cobalt_block_to_ingot (+2)
+item	chemlib:cobalt_nitrate	Cobalt Nitrate		recipe alchemistry:combiner×1, alchemistry:dissolver×4 [alchemistry:combiner/cobalt_nitrate (+4)]	3: alchemistry:combiner/cobalt_nitrate_dust, alchemistry:compactor/cobalt_nitrate_dust (+1)
+item	chemlib:cobalt_nitrate_dust	Cobalt Nitrate Dust		recipe alchemistry:combiner×1, alchemistry:compactor×1 [alchemistry:combiner/cobalt_nitrate_dust (+1)]	1: alchemistry:dissolver/cobalt_nitrate_dust
+item	chemlib:cobalt_nugget	Cobalt Nugget			8: ae2:matter_cannon/nuggets/cobalt, alchemistry:dissolver/nuggets/cobalt (+6)
+item	chemlib:cobalt_plate	Cobalt Plate			1: alchemistry:dissolver/plates/cobalt
+item	chemlib:cobalt_sulfate	Cobalt Sulfate		recipe alchemistry:combiner×1, alchemistry:dissolver×1 [alchemistry:combiner/cobalt_sulfate (+1)]	3: alchemistry:combiner/cobalt_sulfate_dust, alchemistry:compactor/cobalt_sulfate_dust (+1)
+item	chemlib:cobalt_sulfate_dust	Cobalt Sulfate Dust		recipe alchemistry:combiner×1, alchemistry:compactor×1 [alchemistry:combiner/cobalt_sulfate_dust (+1)]	1: alchemistry:dissolver/cobalt_sulfate_dust
+item	chemlib:copernicium	Copernicium		recipe alchemistry:fusion×56 [alchemistry:fusion/10neon_and_102nobelium_to_112copernicium (+55)]	7: alchemistry:fission/copernicium, alchemistry:fusion/1hydrogen_and_112copernicium_to_113nihonium (+5)
+item	chemlib:copper	Copper		recipe alchemistry:dissolver×26, alchemistry:fission×3, alchemistry:fusion×14 [alchemistry:dissolver/copper_block (+42)]	99: alchemistry:combiner/copper_carbonate, alchemistry:combiner/copper_chloride (+97)
+item	chemlib:copper_carbonate	Copper Carbonate		recipe alchemistry:combiner×1, alchemistry:dissolver×1 [alchemistry:combiner/copper_carbonate (+1)]	3: alchemistry:combiner/copper_carbonate_dust, alchemistry:compactor/copper_carbonate_dust (+1)
+item	chemlib:copper_carbonate_dust	Copper Carbonate Dust		recipe alchemistry:combiner×1, alchemistry:compactor×1 [alchemistry:combiner/copper_carbonate_dust (+1)]	1: alchemistry:dissolver/copper_carbonate_dust
+item	chemlib:copper_chloride	Copper Chloride		recipe alchemistry:combiner×1, alchemistry:dissolver×5 [alchemistry:combiner/copper_chloride (+5)]	6: alchemistry:combiner/glow_ink_sac, alchemistry:combiner/nether_sprouts (+4)
+item	chemlib:copper_dust	Copper Dust			44: alchemistry:dissolver/dusts/copper, alltheores:crafting/brass/alloy_blending_from_dust (+42)
+item	chemlib:copper_i_oxide	Copper I Oxide		recipe alchemistry:combiner×1, alchemistry:dissolver×10 [alchemistry:combiner/copper_i_oxide (+10)]	3: alchemistry:combiner/copper_i_oxide_dust, alchemistry:compactor/copper_i_oxide_dust (+1)
+item	chemlib:copper_i_oxide_dust	Copper I Oxide Dust		recipe alchemistry:combiner×1, alchemistry:compactor×1 [alchemistry:combiner/copper_i_oxide_dust (+1)]	1: alchemistry:dissolver/copper_i_oxide_dust
+item	chemlib:copper_i_sulfide	Copper I Sulfide		recipe alchemistry:combiner×1, alchemistry:dissolver×1 [alchemistry:combiner/copper_i_sulfide (+1)]	3: alchemistry:combiner/copper_i_sulfide_dust, alchemistry:compactor/copper_i_sulfide_dust (+1)
+item	chemlib:copper_i_sulfide_dust	Copper I Sulfide Dust		recipe alchemistry:combiner×1, alchemistry:compactor×1 [alchemistry:combiner/copper_i_sulfide_dust (+1)]	1: alchemistry:dissolver/copper_i_sulfide_dust
+item	chemlib:copper_ii_hydroxide	Copper Ii Hydroxide		recipe alchemistry:combiner×1, alchemistry:dissolver×1 [alchemistry:combiner/copper_ii_hydroxide (+1)]	3: alchemistry:combiner/copper_ii_hydroxide_dust, alchemistry:compactor/copper_ii_hydroxide_dust (+1)
+item	chemlib:copper_ii_hydroxide_dust	Copper Ii Hydroxide Dust		recipe alchemistry:combiner×1, alchemistry:compactor×1 [alchemistry:combiner/copper_ii_hydroxide_dust (+1)]	1: alchemistry:dissolver/copper_ii_hydroxide_dust
+item	chemlib:copper_ii_sulfate	Copper Ii Sulfate		recipe alchemistry:combiner×1, alchemistry:dissolver×1 [alchemistry:combiner/copper_ii_sulfate (+1)]	3: alchemistry:combiner/copper_ii_sulfate_dust, alchemistry:compactor/copper_ii_sulfate_dust (+1)
+item	chemlib:copper_ii_sulfate_dust	Copper Ii Sulfate Dust		recipe alchemistry:combiner×1, alchemistry:compactor×1 [alchemistry:combiner/copper_ii_sulfate_dust (+1)]	1: alchemistry:dissolver/copper_ii_sulfate_dust
+item	chemlib:copper_nitrate	Copper Nitrate		recipe alchemistry:combiner×1, alchemistry:dissolver×1 [alchemistry:combiner/copper_nitrate (+1)]	3: alchemistry:combiner/copper_nitrate_dust, alchemistry:compactor/copper_nitrate_dust (+1)
+item	chemlib:copper_nitrate_dust	Copper Nitrate Dust		recipe alchemistry:combiner×1, alchemistry:compactor×1 [alchemistry:combiner/copper_nitrate_dust (+1)]	1: alchemistry:dissolver/copper_nitrate_dust
+item	chemlib:copper_plate	Copper Plate			205: alchemistry:dissolver/plates/copper, ars_unification:crush/modern_industrialization/materials/copper/macerator/plate (+203)
+item	chemlib:cucurbitacin	Cucurbitacin		recipe alchemistry:combiner×1, alchemistry:dissolver×5 [alchemistry:combiner/cucurbitacin (+5)]	3: alchemistry:combiner/cucurbitacin_dust, alchemistry:compactor/cucurbitacin_dust (+1)
+item	chemlib:cucurbitacin_dust	Cucurbitacin Dust		recipe alchemistry:combiner×1, alchemistry:compactor×1 [alchemistry:combiner/cucurbitacin_dust (+1)]	1: alchemistry:dissolver/cucurbitacin_dust
+item	chemlib:curium	Curium		recipe alchemistry:fusion×48 [alchemistry:fusion/10neon_and_86radon_to_96curium (+47)]	23: alchemistry:fission/curium, alchemistry:fusion/10neon_and_96curium_to_106seaborgium (+21)
+item	chemlib:darmstadtium	Darmstadtium		recipe alchemistry:fusion×55 [alchemistry:fusion/10neon_and_100fermium_to_110darmstadtium (+54)]	9: alchemistry:fission/darmstadtium, alchemistry:fusion/1hydrogen_and_110darmstadtium_to_111roentgenium (+7)
+item	chemlib:diammonium_phosphate	Diammonium Phosphate		recipe alchemistry:combiner×1, alchemistry:dissolver×1 [alchemistry:combiner/diammonium_phosphate (+1)]	3: alchemistry:combiner/diammonium_phosphate_dust, alchemistry:compactor/diammonium_phosphate_dust (+1)
+item	chemlib:diammonium_phosphate_dust	Diammonium Phosphate Dust		recipe alchemistry:combiner×1, alchemistry:compactor×1 [alchemistry:combiner/diammonium_phosphate_dust (+1)]	1: alchemistry:dissolver/diammonium_phosphate_dust
+item	chemlib:dubnium	Dubnium		recipe alchemistry:fusion×52 [alchemistry:fusion/10neon_and_95americium_to_105dubnium (+51)]	14: alchemistry:fission/dubnium, alchemistry:fusion/10neon_and_105dubnium_to_115moscovium (+12)
+item	chemlib:dysprosium	Dysprosium		recipe alchemistry:dissolver×17, alchemistry:fusion×33 [alchemistry:dissolver/chiseled_stone_bricks (+49)]	55: alchemistry:combiner/nether_star, alchemistry:compactor/dysprosium_dust (+53)
+item	chemlib:dysprosium_dust	Dysprosium Dust		recipe alchemistry:compactor×1 [alchemistry:compactor/dysprosium_dust]	3: alchemistry:dissolver/dusts/dysprosium, chemlib:dysprosium_ingot_from_blasting_dysprosium_dust (+1)
+item	chemlib:dysprosium_ingot	Dysprosium Ingot		recipe blasting×1, crafting_shaped×1, crafting_shapeless×1, smelting×1 [chemlib:dysprosium_block_to_ingot (+3)]	3: alchemistry:dissolver/ingots/dysprosium, chemlib:dysprosium_ingot_to_block (+1)
+item	chemlib:dysprosium_metal_block	Dysprosium Block		recipe crafting_shaped×1 [chemlib:dysprosium_ingot_to_block]; mined chemlib:dysprosium_metal_block	2: alchemistry:dissolver/storage_blocks/dysprosium, chemlib:dysprosium_block_to_ingot
+item	chemlib:dysprosium_nugget	Dysprosium Nugget		recipe crafting_shapeless×1 [chemlib:dysprosium_ingot_to_nugget]	2: alchemistry:dissolver/nuggets/dysprosium, chemlib:dysprosium_nugget_to_ingot
+item	chemlib:dysprosium_plate	Dysprosium Plate			1: alchemistry:dissolver/plates/dysprosium
+item	chemlib:einsteinium	Einsteinium		recipe alchemistry:fusion×49 [alchemistry:fusion/10neon_and_89actinium_to_99einsteinium (+48)]	20: alchemistry:fission/einsteinium, alchemistry:fusion/10neon_and_99einsteinium_to_109meitnerium (+18)
+item	chemlib:epinephrine	Epinephrine		recipe alchemistry:atomizer×1, alchemistry:combiner×1 [alchemistry:atomizer/epinephrine (+1)]	2: alchemistry:dissolver/epinephrine, alchemistry:liquifier/epinephrine
+item	chemlib:epinephrine_bucket	Epinephrine Bucket
+item	chemlib:erbium	Erbium		recipe alchemistry:dissolver×5, alchemistry:fusion×34 [alchemistry:dissolver/dusts/erbium (+38)]	52: alchemistry:compactor/erbium_dust, alchemistry:fission/erbium (+50)
+item	chemlib:erbium_dust	Erbium Dust		recipe alchemistry:compactor×1 [alchemistry:compactor/erbium_dust]	3: alchemistry:dissolver/dusts/erbium, chemlib:erbium_ingot_from_blasting_erbium_dust (+1)
+item	chemlib:erbium_ingot	Erbium Ingot		recipe blasting×1, crafting_shaped×1, crafting_shapeless×1, smelting×1 [chemlib:erbium_block_to_ingot (+3)]	3: alchemistry:dissolver/ingots/erbium, chemlib:erbium_ingot_to_block (+1)
+item	chemlib:erbium_metal_block	Erbium Block		recipe crafting_shaped×1 [chemlib:erbium_ingot_to_block]; mined chemlib:erbium_metal_block	2: alchemistry:dissolver/storage_blocks/erbium, chemlib:erbium_block_to_ingot
+item	chemlib:erbium_nugget	Erbium Nugget		recipe crafting_shapeless×1 [chemlib:erbium_ingot_to_nugget]	2: alchemistry:dissolver/nuggets/erbium, chemlib:erbium_nugget_to_ingot
+item	chemlib:erbium_plate	Erbium Plate			1: alchemistry:dissolver/plates/erbium
+item	chemlib:ethane	Ethane		recipe alchemistry:atomizer×1, alchemistry:combiner×1 [alchemistry:atomizer/ethane (+1)]	2: alchemistry:dissolver/ethane, alchemistry:liquifier/ethane
+item	chemlib:ethane_bucket	Ethane Gas Bucket
+item	chemlib:ethanol	Ethanol		recipe alchemistry:atomizer×1, alchemistry:combiner×1 [alchemistry:atomizer/ethanol (+1)]	2: alchemistry:dissolver/ethanol, alchemistry:liquifier/ethanol
+item	chemlib:ethanol_bucket	Ethanol Bucket
+item	chemlib:ethylene	Ethylene		recipe alchemistry:atomizer×1, alchemistry:combiner×1, alchemistry:dissolver×1 [alchemistry:atomizer/ethylene (+2)]	3: alchemistry:combiner/protein, alchemistry:dissolver/ethylene (+1)
+item	chemlib:ethylene_bucket	Ethylene Gas Bucket
+item	chemlib:europium	Europium		recipe alchemistry:dissolver×17, alchemistry:fusion×31 [alchemistry:dissolver/chiseled_deepslate (+47)]	57: alchemistry:compactor/europium_dust, alchemistry:fission/europium (+55)
+item	chemlib:europium_dust	Europium Dust		recipe alchemistry:compactor×1 [alchemistry:compactor/europium_dust]	3: alchemistry:dissolver/dusts/europium, chemlib:europium_ingot_from_blasting_europium_dust (+1)
+item	chemlib:europium_ingot	Europium Ingot		recipe blasting×1, crafting_shaped×1, crafting_shapeless×1, smelting×1 [chemlib:europium_block_to_ingot (+3)]	3: alchemistry:dissolver/ingots/europium, chemlib:europium_ingot_to_block (+1)
+item	chemlib:europium_metal_block	Europium Block		recipe crafting_shaped×1 [chemlib:europium_ingot_to_block]; mined chemlib:europium_metal_block	2: alchemistry:dissolver/storage_blocks/europium, chemlib:europium_block_to_ingot
+item	chemlib:europium_nugget	Europium Nugget		recipe crafting_shapeless×1 [chemlib:europium_ingot_to_nugget]	2: alchemistry:dissolver/nuggets/europium, chemlib:europium_nugget_to_ingot
+item	chemlib:europium_plate	Europium Plate			1: alchemistry:dissolver/plates/europium
+item	chemlib:fermium	Fermium		recipe alchemistry:fusion×50 [alchemistry:fusion/10neon_and_90thorium_to_100fermium (+49)]	19: alchemistry:fission/fermium, alchemistry:fusion/10neon_and_100fermium_to_110darmstadtium (+17)
+item	chemlib:flerovium	Flerovium		recipe alchemistry:dissolver×1, alchemistry:fusion×57 [alchemistry:dissolver/storage_blocks/flerovium (+57)]	5: alchemistry:fission/flerovium, alchemistry:fusion/1hydrogen_and_114flerovium_to_115moscovium (+3)
+item	chemlib:fluorine	Fluorine		recipe alchemistry:atomizer×1, alchemistry:dissolver×1, alchemistry:fission×3, alchemistry:fusion×4 [alchemistry:atomizer/fluorine (+8)]	111: alchemistry:fission/fluorine, alchemistry:fusion/1hydrogen_and_9fluorine_to_10neon (+109)
+item	chemlib:fluorine_bucket	Fluorine Gas Bucket
+item	chemlib:francium	Francium		recipe alchemistry:dissolver×5, alchemistry:fusion×43 [alchemistry:dissolver/dusts/francium (+47)]	33: alchemistry:compactor/francium_dust, alchemistry:fission/francium (+31)
+item	chemlib:francium_dust	Francium Dust		recipe alchemistry:compactor×1 [alchemistry:compactor/francium_dust]	3: alchemistry:dissolver/dusts/francium, chemlib:francium_ingot_from_blasting_francium_dust (+1)
+item	chemlib:francium_ingot	Francium Ingot		recipe blasting×1, crafting_shaped×1, crafting_shapeless×1, smelting×1 [chemlib:francium_block_to_ingot (+3)]	3: alchemistry:dissolver/ingots/francium, chemlib:francium_ingot_to_block (+1)
+item	chemlib:francium_metal_block	Francium Block		recipe crafting_shaped×1 [chemlib:francium_ingot_to_block]; mined chemlib:francium_metal_block	2: alchemistry:dissolver/storage_blocks/francium, chemlib:francium_block_to_ingot
+item	chemlib:francium_nugget	Francium Nugget		recipe crafting_shapeless×1 [chemlib:francium_ingot_to_nugget]	2: alchemistry:dissolver/nuggets/francium, chemlib:francium_nugget_to_ingot
+item	chemlib:francium_plate	Francium Plate			1: alchemistry:dissolver/plates/francium
+item	chemlib:gadolinium	Gadolinium		recipe alchemistry:dissolver×5, alchemistry:fusion×32 [alchemistry:dissolver/dusts/gadolinium (+36)]	56: alchemistry:compactor/gadolinium_dust, alchemistry:fission/gadolinium (+54)
+item	chemlib:gadolinium_dust	Gadolinium Dust		recipe alchemistry:compactor×1 [alchemistry:compactor/gadolinium_dust]	3: alchemistry:dissolver/dusts/gadolinium, chemlib:gadolinium_ingot_from_blasting_gadolinium_dust (+1)
+item	chemlib:gadolinium_ingot	Gadolinium Ingot		recipe blasting×1, crafting_shaped×1, crafting_shapeless×1, smelting×1 [chemlib:gadolinium_block_to_ingot (+3)]	3: alchemistry:dissolver/ingots/gadolinium, chemlib:gadolinium_ingot_to_block (+1)
+item	chemlib:gadolinium_metal_block	Gadolinium Block		recipe crafting_shaped×1 [chemlib:gadolinium_ingot_to_block]; mined chemlib:gadolinium_metal_block	2: alchemistry:dissolver/storage_blocks/gadolinium, chemlib:gadolinium_block_to_ingot
+item	chemlib:gadolinium_nugget	Gadolinium Nugget		recipe crafting_shapeless×1 [chemlib:gadolinium_ingot_to_nugget]	2: alchemistry:dissolver/nuggets/gadolinium, chemlib:gadolinium_nugget_to_ingot
+item	chemlib:gadolinium_plate	Gadolinium Plate			1: alchemistry:dissolver/plates/gadolinium
+item	chemlib:gallium	Gallium		recipe alchemistry:dissolver×17, alchemistry:fission×3, alchemistry:fusion×15 [alchemistry:dissolver/chiseled_stone_bricks (+34)]	89: alchemistry:compactor/gallium_dust, alchemistry:fission/gallium (+87)
+item	chemlib:gallium_dust	Gallium Dust		recipe alchemistry:compactor×1 [alchemistry:compactor/gallium_dust]	3: alchemistry:dissolver/dusts/gallium, chemlib:gallium_ingot_from_blasting_gallium_dust (+1)
+item	chemlib:gallium_ingot	Gallium Ingot		recipe blasting×1, crafting_shaped×1, crafting_shapeless×1, smelting×1 [chemlib:gallium_block_to_ingot (+3)]	3: alchemistry:dissolver/ingots/gallium, chemlib:gallium_ingot_to_block (+1)
+item	chemlib:gallium_metal_block	Gallium Block		recipe crafting_shaped×1 [chemlib:gallium_ingot_to_block]; mined chemlib:gallium_metal_block	2: alchemistry:dissolver/storage_blocks/gallium, chemlib:gallium_block_to_ingot
+item	chemlib:gallium_nugget	Gallium Nugget		recipe crafting_shapeless×1 [chemlib:gallium_ingot_to_nugget]	3: ae2:matter_cannon/nuggets/gallium, alchemistry:dissolver/nuggets/gallium (+1)
+item	chemlib:gallium_plate	Gallium Plate			1: alchemistry:dissolver/plates/gallium
+item	chemlib:germanium	Germanium		recipe alchemistry:dissolver×13, alchemistry:fission×3, alchemistry:fusion×16 [alchemistry:dissolver/blaze_powder (+31)]	89: alchemistry:combiner/blaze_powder, alchemistry:combiner/nether_wart (+87)
+item	chemlib:germanium_dust	Germanium Dust			1: alchemistry:dissolver/dusts/germanium
+item	chemlib:gold	Gold		recipe alchemistry:dissolver×57, alchemistry:fusion×39 [alchemistry:dissolver/bell (+95)]	41: alchemistry:compactor/gold_dust, alchemistry:fission/gold (+39)
+item	chemlib:gold_dust	Gold Dust			36: alchemistry:dissolver/dusts/gold, alltheores:crafting/electrum/alloy_blending_from_dust (+34)
+item	chemlib:gold_plate	Gold Plate			63: alchemistry:dissolver/plates/gold, ars_technica:mark_of_technomancy (+61)
+item	chemlib:graphite	Graphite		recipe alchemistry:combiner×1, alchemistry:compactor×1, alchemistry:dissolver×13 [alchemistry:combiner/graphite (+14)]	7: alchemistry:combiner/blaze_powder, alchemistry:combiner/graphite_dust (+5)
+item	chemlib:graphite_dust	Graphite Dust		recipe alchemistry:combiner×1, alchemistry:compactor×1 [alchemistry:combiner/graphite_dust (+1)]	2: alchemistry:compactor/diamond, alchemistry:dissolver/graphite_dust
+item	chemlib:hafnium	Hafnium		recipe alchemistry:dissolver×5, alchemistry:fusion×36 [alchemistry:dissolver/dusts/hafnium (+40)]	48: alchemistry:compactor/hafnium_dust, alchemistry:fission/hafnium (+46)
+item	chemlib:hafnium_dust	Hafnium Dust		recipe alchemistry:compactor×1 [alchemistry:compactor/hafnium_dust]	3: alchemistry:dissolver/dusts/hafnium, chemlib:hafnium_ingot_from_blasting_hafnium_dust (+1)
+item	chemlib:hafnium_ingot	Hafnium Ingot		recipe blasting×1, crafting_shaped×1, crafting_shapeless×1, smelting×1 [chemlib:hafnium_block_to_ingot (+3)]	17: advanced_ae:eaelargeappupgrade, advanced_ae:smallappupgrade (+15)
+item	chemlib:hafnium_metal_block	Hafnium Block		recipe crafting_shaped×1 [chemlib:hafnium_ingot_to_block]; mined chemlib:hafnium_metal_block	2: alchemistry:dissolver/storage_blocks/hafnium, chemlib:hafnium_block_to_ingot
+item	chemlib:hafnium_nugget	Hafnium Nugget		recipe crafting_shapeless×1 [chemlib:hafnium_ingot_to_nugget]	5: alchemistry:dissolver/nuggets/hafnium, chemlib:hafnium_nugget_to_ingot (+3)
+item	chemlib:hafnium_plate	Hafnium Plate			1: alchemistry:dissolver/plates/hafnium
+item	chemlib:han_purple	Han Purple		recipe alchemistry:combiner×1, alchemistry:dissolver×4 [alchemistry:combiner/han_purple (+4)]	2: alchemistry:compactor/magenta_dye, alchemistry:dissolver/han_purple
+item	chemlib:hassium	Hassium		recipe alchemistry:fusion×54 [alchemistry:fusion/10neon_and_98californium_to_108hassium (+53)]	11: alchemistry:fission/hassium, alchemistry:fusion/10neon_and_108hassium_to_118oganesson (+9)
+item	chemlib:helium	Helium		recipe alchemistry:atomizer×1, alchemistry:fission×3, alchemistry:fusion×1, mekanism:crystallizing×1 [alchemistry:atomizer/helium (+5)]	119: alchemistry:fission/helium, alchemistry:fusion/1hydrogen_and_2helium_to_3lithium (+117)
+item	chemlib:helium_bucket	Helium Gas Bucket
+item	chemlib:helium_lamp_block	Helium Lamp		recipe crafting_shaped×1 [chemlib:helium_lamp_block]; mined chemlib:helium_lamp_block
+item	chemlib:hexane	Hexane		recipe alchemistry:atomizer×1, alchemistry:combiner×1 [alchemistry:atomizer/hexane (+1)]	2: alchemistry:dissolver/hexane, alchemistry:liquifier/hexane
+item	chemlib:hexane_bucket	Hexane Bucket
+item	chemlib:holmium	Holmium		recipe alchemistry:dissolver×5, alchemistry:fusion×33 [alchemistry:dissolver/dusts/holmium (+37)]	53: alchemistry:compactor/holmium_dust, alchemistry:fission/holmium (+51)
+item	chemlib:holmium_dust	Holmium Dust		recipe alchemistry:compactor×1 [alchemistry:compactor/holmium_dust]	3: alchemistry:dissolver/dusts/holmium, chemlib:holmium_ingot_from_blasting_holmium_dust (+1)
+item	chemlib:holmium_ingot	Holmium Ingot		recipe blasting×1, crafting_shaped×1, crafting_shapeless×1, smelting×1 [chemlib:holmium_block_to_ingot (+3)]	3: alchemistry:dissolver/ingots/holmium, chemlib:holmium_ingot_to_block (+1)
+item	chemlib:holmium_metal_block	Holmium Block		recipe crafting_shaped×1 [chemlib:holmium_ingot_to_block]; mined chemlib:holmium_metal_block	2: alchemistry:dissolver/storage_blocks/holmium, chemlib:holmium_block_to_ingot
+item	chemlib:holmium_nugget	Holmium Nugget		recipe crafting_shapeless×1 [chemlib:holmium_ingot_to_nugget]	2: alchemistry:dissolver/nuggets/holmium, chemlib:holmium_nugget_to_ingot
+item	chemlib:holmium_plate	Holmium Plate			1: alchemistry:dissolver/plates/holmium
+item	chemlib:hydrochloric_acid	Hydrochloric Acid		recipe alchemistry:atomizer×1, alchemistry:combiner×1 [alchemistry:atomizer/hydrochloric_acid (+1)]	2: alchemistry:dissolver/hydrochloric_acid, alchemistry:liquifier/hydrochloric_acid
+item	chemlib:hydrochloric_acid_bucket	Hydrochloric Acid Bucket
+item	chemlib:hydrogen	Hydrogen		recipe alchemistry:atomizer×1, alchemistry:dissolver×34, alchemistry:fission×2 [alchemistry:atomizer/hydrogen (+36)]	153: alchemistry:combiner/acetic_acid, alchemistry:combiner/acetylene (+151)
+item	chemlib:hydrogen_bucket	Hydrogen Gas Bucket
+item	chemlib:hydrogen_sulfide	Hydrogen Sulfide		recipe alchemistry:atomizer×1, alchemistry:combiner×1 [alchemistry:atomizer/hydrogen_sulfide (+1)]	2: alchemistry:dissolver/hydrogen_sulfide, alchemistry:liquifier/hydrogen_sulfide
+item	chemlib:hydrogen_sulfide_bucket	Hydrogen Sulfide Gas Bucket
+item	chemlib:hydroxide	Hydroxide		recipe alchemistry:combiner×1, alchemistry:dissolver×18 [alchemistry:combiner/hydroxide (+18)]	20: alchemistry:combiner/aluminum_hydroxide, alchemistry:combiner/barium_hydroxide (+18)
+item	chemlib:hydroxide_dust	Hydroxide Dust		recipe alchemistry:combiner×1, alchemistry:compactor×1 [alchemistry:combiner/hydroxide_dust (+1)]	1: alchemistry:dissolver/hydroxide_dust
+item	chemlib:hydroxylapatite	Hydroxylapatite		recipe alchemistry:combiner×1, alchemistry:dissolver×6 [alchemistry:combiner/hydroxylapatite (+6)]	6: alchemistry:combiner/bone, alchemistry:combiner/skeleton_skull (+4)
+item	chemlib:indium	Indium		recipe alchemistry:dissolver×7, alchemistry:fission×3, alchemistry:fusion×24 [alchemistry:dissolver/diorite (+33)]	71: alchemistry:compactor/indium_dust, alchemistry:fission/indium (+69)
+item	chemlib:indium_dust	Indium Dust		recipe alchemistry:compactor×1 [alchemistry:compactor/indium_dust]	3: alchemistry:dissolver/dusts/indium, chemlib:indium_ingot_from_blasting_indium_dust (+1)
+item	chemlib:indium_ingot	Indium Ingot		recipe blasting×1, crafting_shaped×1, crafting_shapeless×1, smelting×1 [chemlib:indium_block_to_ingot (+3)]	3: alchemistry:dissolver/ingots/indium, chemlib:indium_ingot_to_block (+1)
+item	chemlib:indium_metal_block	Indium Block		recipe crafting_shaped×1 [chemlib:indium_ingot_to_block]; mined chemlib:indium_metal_block	2: alchemistry:dissolver/storage_blocks/indium, chemlib:indium_block_to_ingot
+item	chemlib:indium_nugget	Indium Nugget		recipe crafting_shapeless×1 [chemlib:indium_ingot_to_nugget]	3: ae2:matter_cannon/nuggets/indium, alchemistry:dissolver/nuggets/indium (+1)
+item	chemlib:indium_plate	Indium Plate			1: alchemistry:dissolver/plates/indium
+item	chemlib:iodine	Iodine		recipe alchemistry:dissolver×3, alchemistry:fission×3, alchemistry:fusion×26, mekanism:crystallizing×1 [alchemistry:dissolver/dusts/iodine (+32)]	67: alchemistry:combiner/lead_iodide, alchemistry:fission/iodine (+65)
+item	chemlib:iodine_dust	Iodine Dust			6: alchemistry:dissolver/dusts/iodine, irons_spellbooks:filling/arcane_essence (+4)
+item	chemlib:iridium	Iridium		recipe alchemistry:dissolver×7, alchemistry:fusion×38 [alchemistry:dissolver/crying_obsidian (+44)]	43: alchemistry:compactor/iridium_dust, alchemistry:fission/iridium (+41)
+item	chemlib:iridium_dust	Iridium Dust			17: alchemistry:dissolver/dusts/iridium, celestech:triturador/otros_mods/iridium_ore (+15)
+item	chemlib:iridium_ingot	Iridium Ingot			30: advanced_ae:eaelargeappupgrade, advanced_ae:smallappupgrade (+28)
+item	chemlib:iridium_metal_block	Iridium Block			6: alchemistry:dissolver/storage_blocks/iridium, chemlib:iridium_block_to_ingot (+4)
+item	chemlib:iridium_nugget	Iridium Nugget			11: ae2:matter_cannon/nuggets/iridium, alchemistry:dissolver/nuggets/iridium (+9)
+item	chemlib:iridium_plate	Iridium Plate			21: alchemistry:dissolver/plates/iridium, ars_unification:crush/modern_industrialization/materials/iridium/macerator/plate (+19)
+item	chemlib:iron	Iron		recipe alchemistry:dissolver×54, alchemistry:fission×3, alchemistry:fusion×13 [alchemistry:dissolver/amethyst_block (+69)]	102: alchemistry:combiner/amethyst_shard, alchemistry:combiner/deepslate (+100)
+item	chemlib:iron_carbonate	Iron Carbonate		recipe alchemistry:combiner×1, alchemistry:dissolver×1 [alchemistry:combiner/iron_carbonate (+1)]	3: alchemistry:combiner/iron_carbonate_dust, alchemistry:compactor/iron_carbonate_dust (+1)
+item	chemlib:iron_carbonate_dust	Iron Carbonate Dust		recipe alchemistry:combiner×1, alchemistry:compactor×1 [alchemistry:combiner/iron_carbonate_dust (+1)]	1: alchemistry:dissolver/iron_carbonate_dust
+item	chemlib:iron_disulfide	Iron Disulfide		recipe alchemistry:combiner×1, alchemistry:dissolver×1 [alchemistry:combiner/iron_disulfide (+1)]	3: alchemistry:combiner/iron_disulfide_dust, alchemistry:compactor/iron_disulfide_dust (+1)
+item	chemlib:iron_disulfide_dust	Iron Disulfide Dust		recipe alchemistry:combiner×1, alchemistry:compactor×1 [alchemistry:combiner/iron_disulfide_dust (+1)]	1: alchemistry:dissolver/iron_disulfide_dust
+item	chemlib:iron_dust	Iron Dust			56: alchemistry:dissolver/dusts/iron, alltheores:crafting/invar/alloy_blending_from_dust (+54)
+item	chemlib:iron_ii_oxide	Iron Ii Oxide		recipe alchemistry:combiner×1, alchemistry:dissolver×12 [alchemistry:combiner/iron_ii_oxide (+12)]	3: alchemistry:combiner/iron_ii_oxide_dust, alchemistry:compactor/iron_ii_oxide_dust (+1)
+item	chemlib:iron_ii_oxide_dust	Iron Ii Oxide Dust		recipe alchemistry:combiner×1, alchemistry:compactor×1 [alchemistry:combiner/iron_ii_oxide_dust (+1)]	1: alchemistry:dissolver/iron_ii_oxide_dust
+item	chemlib:iron_ii_sulfate	Iron Ii Sulfate		recipe alchemistry:combiner×1, alchemistry:dissolver×1 [alchemistry:combiner/iron_ii_sulfate (+1)]	3: alchemistry:combiner/iron_ii_sulfate_dust, alchemistry:compactor/iron_ii_sulfate_dust (+1)
+item	chemlib:iron_ii_sulfate_dust	Iron Ii Sulfate Dust		recipe alchemistry:combiner×1, alchemistry:compactor×1 [alchemistry:combiner/iron_ii_sulfate_dust (+1)]	1: alchemistry:dissolver/iron_ii_sulfate_dust
+item	chemlib:iron_iii_nitrate	Iron Iii Nitrate		recipe alchemistry:combiner×1, alchemistry:dissolver×1 [alchemistry:combiner/iron_iii_nitrate (+1)]	3: alchemistry:combiner/iron_iii_nitrate_dust, alchemistry:compactor/iron_iii_nitrate_dust (+1)
+item	chemlib:iron_iii_nitrate_dust	Iron Iii Nitrate Dust		recipe alchemistry:combiner×1, alchemistry:compactor×1 [alchemistry:combiner/iron_iii_nitrate_dust (+1)]	1: alchemistry:dissolver/iron_iii_nitrate_dust
+item	chemlib:iron_oxide	Iron Oxide		recipe alchemistry:combiner×1, alchemistry:dissolver×15 [alchemistry:combiner/iron_oxide (+15)]	7: alchemistry:combiner/beetroot, alchemistry:combiner/beetroot_seeds (+5)
+item	chemlib:iron_oxide_dust	Iron Oxide Dust		recipe alchemistry:combiner×1, alchemistry:compactor×1 [alchemistry:combiner/iron_oxide_dust (+1)]	1: alchemistry:dissolver/iron_oxide_dust
+item	chemlib:iron_plate	Iron Plate			265: alchemistry:dissolver/plates/iron, ars_unification:crush/modern_industrialization/materials/iron/macerator/plate (+263)
+item	chemlib:kaolinite	Kaolinite		recipe alchemistry:combiner×1, alchemistry:dissolver×40 [alchemistry:combiner/kaolinite (+40)]	8: alchemistry:combiner/dirt, alchemistry:combiner/grass_block (+6)
+item	chemlib:keratin	Keratin		recipe alchemistry:combiner×1, alchemistry:dissolver×6 [alchemistry:combiner/keratin (+6)]	7: alchemistry:combiner/keratin_dust, alchemistry:combiner/rabbit_foot (+5)
+item	chemlib:keratin_dust	Keratin Dust		recipe alchemistry:combiner×1, alchemistry:compactor×1 [alchemistry:combiner/keratin_dust (+1)]	1: alchemistry:dissolver/keratin_dust
+item	chemlib:krypton	Krypton		recipe alchemistry:atomizer×1, alchemistry:fission×3, alchemistry:fusion×18 [alchemistry:atomizer/krypton (+21)]	85: alchemistry:fission/krypton, alchemistry:fusion/10neon_and_36krypton_to_46palladium (+83)
+item	chemlib:krypton_bucket	Krypton Gas Bucket
+item	chemlib:krypton_lamp_block	Krypton Lamp		recipe crafting_shaped×1 [chemlib:krypton_lamp_block]; mined chemlib:krypton_lamp_block
+item	chemlib:lanthanum	Lanthanum		recipe alchemistry:dissolver×5, alchemistry:fission×3, alchemistry:fusion×28 [alchemistry:dissolver/dusts/lanthanum (+35)]	63: alchemistry:compactor/lanthanum_dust, alchemistry:fission/lanthanum (+61)
+item	chemlib:lanthanum_dust	Lanthanum Dust		recipe alchemistry:compactor×1 [alchemistry:compactor/lanthanum_dust]	3: alchemistry:dissolver/dusts/lanthanum, chemlib:lanthanum_ingot_from_blasting_lanthanum_dust (+1)
+item	chemlib:lanthanum_ingot	Lanthanum Ingot		recipe blasting×1, crafting_shaped×1, crafting_shapeless×1, smelting×1 [chemlib:lanthanum_block_to_ingot (+3)]	3: alchemistry:dissolver/ingots/lanthanum, chemlib:lanthanum_ingot_to_block (+1)
+item	chemlib:lanthanum_metal_block	Lanthanum Block		recipe crafting_shaped×1 [chemlib:lanthanum_ingot_to_block]; mined chemlib:lanthanum_metal_block	2: alchemistry:dissolver/storage_blocks/lanthanum, chemlib:lanthanum_block_to_ingot
+item	chemlib:lanthanum_nugget	Lanthanum Nugget		recipe crafting_shapeless×1 [chemlib:lanthanum_ingot_to_nugget]	3: ae2:matter_cannon/nuggets/lanthanum, alchemistry:dissolver/nuggets/lanthanum (+1)
+item	chemlib:lanthanum_plate	Lanthanum Plate			1: alchemistry:dissolver/plates/lanthanum
+item	chemlib:lawrencium	Lawrencium		recipe alchemistry:fusion×51 [alchemistry:fusion/10neon_and_93neptunium_to_103lawrencium (+50)]	16: alchemistry:fission/lawrencium, alchemistry:fusion/10neon_and_103lawrencium_to_113nihonium (+14)
+item	chemlib:lead	Lead		recipe alchemistry:dissolver×14, alchemistry:fusion×41 [alchemistry:dissolver/dusts/lead (+54)]	44: alchemistry:combiner/lead_carbonate, alchemistry:combiner/lead_iodide (+42)
+item	chemlib:lead_carbonate	Lead Carbonate		recipe alchemistry:combiner×1, alchemistry:dissolver×1 [alchemistry:combiner/lead_carbonate (+1)]	3: alchemistry:combiner/lead_carbonate_dust, alchemistry:compactor/lead_carbonate_dust (+1)
+item	chemlib:lead_carbonate_dust	Lead Carbonate Dust		recipe alchemistry:combiner×1, alchemistry:compactor×1 [alchemistry:combiner/lead_carbonate_dust (+1)]	1: alchemistry:dissolver/lead_carbonate_dust
+item	chemlib:lead_dust	Lead Dust			35: alchemistry:dissolver/dusts/lead, alltheores:crafting/enderium/alloy_blending_from_dust (+33)
+item	chemlib:lead_ingot	Lead Ingot			114: advanced_ae:eaelargeappupgrade, advanced_ae:smallappupgrade (+112)
+item	chemlib:lead_iodide	Lead Iodide		recipe alchemistry:combiner×1, alchemistry:dissolver×4 [alchemistry:combiner/lead_iodide (+4)]	2: alchemistry:compactor/yellow_dye, alchemistry:dissolver/lead_iodide
+item	chemlib:lead_metal_block	Lead Block			26: alchemistry:dissolver/storage_blocks/lead, createmetalwork:bigcannons/melting/lead_block_from_alltheores (+24)
+item	chemlib:lead_nitrate	Lead Nitrate		recipe alchemistry:combiner×1, alchemistry:dissolver×1 [alchemistry:combiner/lead_nitrate (+1)]	3: alchemistry:combiner/lead_nitrate_dust, alchemistry:compactor/lead_nitrate_dust (+1)
+item	chemlib:lead_nitrate_dust	Lead Nitrate Dust		recipe alchemistry:combiner×1, alchemistry:compactor×1 [alchemistry:combiner/lead_nitrate_dust (+1)]	1: alchemistry:dissolver/lead_nitrate_dust
+item	chemlib:lead_nugget	Lead Nugget			21: ae2:matter_cannon/nuggets/lead, alchemistry:dissolver/nuggets/lead (+19)
+item	chemlib:lead_oxide	Lead Oxide		recipe alchemistry:combiner×1, alchemistry:dissolver×1 [alchemistry:combiner/lead_oxide (+1)]	4: alchemistry:combiner/lead_oxide_dust, alchemistry:combiner/reactor_glass (+2)
+item	chemlib:lead_oxide_dust	Lead Oxide Dust		recipe alchemistry:combiner×1, alchemistry:compactor×1 [alchemistry:combiner/lead_oxide_dust (+1)]	1: alchemistry:dissolver/lead_oxide_dust
+item	chemlib:lead_plate	Lead Plate			66: alchemistry:dissolver/plates/lead, ars_unification:crush/modern_industrialization/materials/lead/macerator/plate (+64)
+item	chemlib:lead_sulfate	Lead Sulfate		recipe alchemistry:combiner×1, alchemistry:dissolver×1 [alchemistry:combiner/lead_sulfate (+1)]	3: alchemistry:combiner/lead_sulfate_dust, alchemistry:compactor/lead_sulfate_dust (+1)
+item	chemlib:lead_sulfate_dust	Lead Sulfate Dust		recipe alchemistry:combiner×1, alchemistry:compactor×1 [alchemistry:combiner/lead_sulfate_dust (+1)]	1: alchemistry:dissolver/lead_sulfate_dust
+item	chemlib:lead_sulfide	Lead Sulfide		recipe alchemistry:combiner×1, alchemistry:dissolver×1 [alchemistry:combiner/lead_sulfide (+1)]	3: alchemistry:combiner/lead_sulfide_dust, alchemistry:compactor/lead_sulfide_dust (+1)
+item	chemlib:lead_sulfide_dust	Lead Sulfide Dust		recipe alchemistry:combiner×1, alchemistry:compactor×1 [alchemistry:combiner/lead_sulfide_dust (+1)]	1: alchemistry:dissolver/lead_sulfide_dust
+item	chemlib:lithium	Lithium		recipe alchemistry:dissolver×15, alchemistry:fission×3, alchemistry:fusion×1 [alchemistry:dissolver/dusts/lithium (+18)]	123: alchemistry:combiner/lithium_carbonate, alchemistry:combiner/lithium_chloride (+121)
+item	chemlib:lithium_carbonate	Lithium Carbonate		recipe alchemistry:combiner×1, alchemistry:dissolver×1 [alchemistry:combiner/lithium_carbonate (+1)]	3: alchemistry:combiner/lithium_carbonate_dust, alchemistry:compactor/lithium_carbonate_dust (+1)
+item	chemlib:lithium_carbonate_dust	Lithium Carbonate Dust		recipe alchemistry:combiner×1, alchemistry:compactor×1 [alchemistry:combiner/lithium_carbonate_dust (+1)]	1: alchemistry:dissolver/lithium_carbonate_dust
+item	chemlib:lithium_chloride	Lithium Chloride		recipe alchemistry:combiner×1, alchemistry:dissolver×1 [alchemistry:combiner/lithium_chloride (+1)]	3: alchemistry:combiner/lithium_chloride_dust, alchemistry:compactor/lithium_chloride_dust (+1)
+item	chemlib:lithium_chloride_dust	Lithium Chloride Dust		recipe alchemistry:combiner×1, alchemistry:compactor×1 [alchemistry:combiner/lithium_chloride_dust (+1)]	1: alchemistry:dissolver/lithium_chloride_dust
+item	chemlib:lithium_dust	Lithium Dust		recipe alchemistry:compactor×1 [alchemistry:compactor/lithium_dust]	30: alchemistry:dissolver/dusts/lithium, celestech:horno_arco/lingote_litio (+28)
+item	chemlib:lithium_hydroxide	Lithium Hydroxide		recipe alchemistry:combiner×1, alchemistry:dissolver×1 [alchemistry:combiner/lithium_hydroxide (+1)]	3: alchemistry:combiner/lithium_hydroxide_dust, alchemistry:compactor/lithium_hydroxide_dust (+1)
+item	chemlib:lithium_hydroxide_dust	Lithium Hydroxide Dust		recipe alchemistry:combiner×1, alchemistry:compactor×1 [alchemistry:combiner/lithium_hydroxide_dust (+1)]	1: alchemistry:dissolver/lithium_hydroxide_dust
+item	chemlib:lithium_ingot	Lithium Ingot		recipe blasting×1, crafting_shaped×1, crafting_shapeless×1, smelting×1 [chemlib:lithium_block_to_ingot (+3)]	55: advanced_ae:eaelargeappupgrade, advanced_ae:smallappupgrade (+53)
+item	chemlib:lithium_metal_block	Lithium Block		recipe crafting_shaped×1 [chemlib:lithium_ingot_to_block]; mined chemlib:lithium_metal_block	9: alchemistry:dissolver/storage_blocks/lithium, chemlib:lithium_block_to_ingot (+7)
+item	chemlib:lithium_nitrate	Lithium Nitrate		recipe alchemistry:combiner×1, alchemistry:dissolver×1 [alchemistry:combiner/lithium_nitrate (+1)]	3: alchemistry:combiner/lithium_nitrate_dust, alchemistry:compactor/lithium_nitrate_dust (+1)
+item	chemlib:lithium_nitrate_dust	Lithium Nitrate Dust		recipe alchemistry:combiner×1, alchemistry:compactor×1 [alchemistry:combiner/lithium_nitrate_dust (+1)]	1: alchemistry:dissolver/lithium_nitrate_dust
+item	chemlib:lithium_nugget	Lithium Nugget		recipe crafting_shapeless×1 [chemlib:lithium_ingot_to_nugget]	6: ae2:matter_cannon/nuggets/lithium, alchemistry:dissolver/nuggets/lithium (+4)
+item	chemlib:lithium_oxide	Lithium Oxide		recipe alchemistry:combiner×1, alchemistry:dissolver×1 [alchemistry:combiner/lithium_oxide (+1)]	3: alchemistry:combiner/lithium_oxide_dust, alchemistry:compactor/lithium_oxide_dust (+1)
+item	chemlib:lithium_oxide_dust	Lithium Oxide Dust		recipe alchemistry:combiner×1, alchemistry:compactor×1 [alchemistry:combiner/lithium_oxide_dust (+1)]	1: alchemistry:dissolver/lithium_oxide_dust
+item	chemlib:lithium_plate	Lithium Plate			1: alchemistry:dissolver/plates/lithium
+item	chemlib:lithium_sulfate	Lithium Sulfate		recipe alchemistry:combiner×1, alchemistry:dissolver×1 [alchemistry:combiner/lithium_sulfate (+1)]	3: alchemistry:combiner/lithium_sulfate_dust, alchemistry:compactor/lithium_sulfate_dust (+1)
+item	chemlib:lithium_sulfate_dust	Lithium Sulfate Dust		recipe alchemistry:combiner×1, alchemistry:compactor×1 [alchemistry:combiner/lithium_sulfate_dust (+1)]	1: alchemistry:dissolver/lithium_sulfate_dust
+item	chemlib:livermorium	Livermorium		recipe alchemistry:fusion×58 [alchemistry:fusion/10neon_and_106seaborgium_to_116livermorium (+57)]	3: alchemistry:fission/livermorium, alchemistry:fusion/1hydrogen_and_116livermorium_to_117tennessine (+1)
+item	chemlib:lutetium	Lutetium		recipe alchemistry:dissolver×13, alchemistry:fusion×35 [alchemistry:dissolver/chorus_flower (+47)]	51: alchemistry:combiner/nether_star, alchemistry:combiner/shulker_shell (+49)
+item	chemlib:lutetium_dust	Lutetium Dust		recipe alchemistry:compactor×1 [alchemistry:compactor/lutetium_dust]	3: alchemistry:dissolver/dusts/lutetium, chemlib:lutetium_ingot_from_blasting_lutetium_dust (+1)
+item	chemlib:lutetium_ingot	Lutetium Ingot		recipe blasting×1, crafting_shaped×1, crafting_shapeless×1, smelting×1 [chemlib:lutetium_block_to_ingot (+3)]	3: alchemistry:dissolver/ingots/lutetium, chemlib:lutetium_ingot_to_block (+1)
+item	chemlib:lutetium_metal_block	Lutetium Block		recipe crafting_shaped×1 [chemlib:lutetium_ingot_to_block]; mined chemlib:lutetium_metal_block	2: alchemistry:dissolver/storage_blocks/lutetium, chemlib:lutetium_block_to_ingot
+item	chemlib:lutetium_nugget	Lutetium Nugget		recipe crafting_shapeless×1 [chemlib:lutetium_ingot_to_nugget]	2: alchemistry:dissolver/nuggets/lutetium, chemlib:lutetium_nugget_to_ingot
+item	chemlib:lutetium_plate	Lutetium Plate			1: alchemistry:dissolver/plates/lutetium
+item	chemlib:magnesium	Magnesium		recipe alchemistry:dissolver×11, alchemistry:fission×3, alchemistry:fusion×6 [alchemistry:dissolver/dusts/magnesium (+19)]	114: alchemistry:combiner/magnesium_carbonate, alchemistry:combiner/magnesium_chloride (+112)
+item	chemlib:magnesium_carbonate	Magnesium Carbonate		recipe alchemistry:combiner×1, alchemistry:dissolver×1 [alchemistry:combiner/magnesium_carbonate (+1)]	3: alchemistry:combiner/magnesium_carbonate_dust, alchemistry:compactor/magnesium_carbonate_dust (+1)
+item	chemlib:magnesium_carbonate_dust	Magnesium Carbonate Dust		recipe alchemistry:combiner×1, alchemistry:compactor×1 [alchemistry:combiner/magnesium_carbonate_dust (+1)]	1: alchemistry:dissolver/magnesium_carbonate_dust
+item	chemlib:magnesium_chloride	Magnesium Chloride		recipe alchemistry:combiner×1, alchemistry:dissolver×1 [alchemistry:combiner/magnesium_chloride (+1)]	3: alchemistry:combiner/magnesium_chloride_dust, alchemistry:compactor/magnesium_chloride_dust (+1)
+item	chemlib:magnesium_chloride_dust	Magnesium Chloride Dust		recipe alchemistry:combiner×1, alchemistry:compactor×1 [alchemistry:combiner/magnesium_chloride_dust (+1)]	1: alchemistry:dissolver/magnesium_chloride_dust
+item	chemlib:magnesium_dust	Magnesium Dust		recipe alchemistry:compactor×1 [alchemistry:compactor/magnesium_dust]	3: alchemistry:dissolver/dusts/magnesium, chemlib:magnesium_ingot_from_blasting_magnesium_dust (+1)
+item	chemlib:magnesium_hydroxide	Magnesium Hydroxide		recipe alchemistry:combiner×1, alchemistry:dissolver×1 [alchemistry:combiner/magnesium_hydroxide (+1)]	3: alchemistry:combiner/magnesium_hydroxide_dust, alchemistry:compactor/magnesium_hydroxide_dust (+1)
+item	chemlib:magnesium_hydroxide_dust	Magnesium Hydroxide Dust		recipe alchemistry:combiner×1, alchemistry:compactor×1 [alchemistry:combiner/magnesium_hydroxide_dust (+1)]	1: alchemistry:dissolver/magnesium_hydroxide_dust
+item	chemlib:magnesium_ingot	Magnesium Ingot		recipe blasting×1, crafting_shaped×1, crafting_shapeless×1, smelting×1 [chemlib:magnesium_block_to_ingot (+3)]	3: alchemistry:dissolver/ingots/magnesium, chemlib:magnesium_ingot_to_block (+1)
+item	chemlib:magnesium_metal_block	Magnesium Block		recipe crafting_shaped×1 [chemlib:magnesium_ingot_to_block]; mined chemlib:magnesium_metal_block	2: alchemistry:dissolver/storage_blocks/magnesium, chemlib:magnesium_block_to_ingot
+item	chemlib:magnesium_nitrate	Magnesium Nitrate		recipe alchemistry:combiner×1, alchemistry:dissolver×1 [alchemistry:combiner/magnesium_nitrate (+1)]	3: alchemistry:combiner/magnesium_nitrate_dust, alchemistry:compactor/magnesium_nitrate_dust (+1)
+item	chemlib:magnesium_nitrate_dust	Magnesium Nitrate Dust		recipe alchemistry:combiner×1, alchemistry:compactor×1 [alchemistry:combiner/magnesium_nitrate_dust (+1)]	1: alchemistry:dissolver/magnesium_nitrate_dust
+item	chemlib:magnesium_nugget	Magnesium Nugget		recipe crafting_shapeless×1 [chemlib:magnesium_ingot_to_nugget]	3: ae2:matter_cannon/nuggets/magnesium, alchemistry:dissolver/nuggets/magnesium (+1)
+item	chemlib:magnesium_oxide	Magnesium Oxide		recipe alchemistry:combiner×1, alchemistry:dissolver×16 [alchemistry:combiner/magnesium_oxide (+16)]	4: alchemistry:combiner/magnesium_oxide_dust, alchemistry:combiner/obsidian (+2)
+item	chemlib:magnesium_oxide_dust	Magnesium Oxide Dust		recipe alchemistry:combiner×1, alchemistry:compactor×1 [alchemistry:combiner/magnesium_oxide_dust (+1)]	1: alchemistry:dissolver/magnesium_oxide_dust
+item	chemlib:magnesium_plate	Magnesium Plate			1: alchemistry:dissolver/plates/magnesium
+item	chemlib:magnesium_sulfate	Magnesium Sulfate		recipe alchemistry:combiner×1, alchemistry:dissolver×1 [alchemistry:combiner/magnesium_sulfate (+1)]	2: alchemistry:compactor/light_gray_dye, alchemistry:dissolver/magnesium_sulfate
+item	chemlib:manganese	Manganese		recipe alchemistry:dissolver×16, alchemistry:fission×3, alchemistry:fusion×12 [alchemistry:dissolver/diorite (+30)]	101: alchemistry:combiner/manganese_carbonate, alchemistry:combiner/manganese_hydroxide (+99)
+item	chemlib:manganese_carbonate	Manganese Carbonate		recipe alchemistry:combiner×1, alchemistry:dissolver×1 [alchemistry:combiner/manganese_carbonate (+1)]	3: alchemistry:combiner/manganese_carbonate_dust, alchemistry:compactor/manganese_carbonate_dust (+1)
+item	chemlib:manganese_carbonate_dust	Manganese Carbonate Dust		recipe alchemistry:combiner×1, alchemistry:compactor×1 [alchemistry:combiner/manganese_carbonate_dust (+1)]	1: alchemistry:dissolver/manganese_carbonate_dust
+item	chemlib:manganese_dust	Manganese Dust		recipe alchemistry:compactor×1 [alchemistry:compactor/manganese_dust]	6: alchemistry:dissolver/dusts/manganese, chemlib:manganese_ingot_from_blasting_manganese_dust (+4)
+item	chemlib:manganese_hydroxide	Manganese Hydroxide		recipe alchemistry:combiner×1, alchemistry:dissolver×1 [alchemistry:combiner/manganese_hydroxide (+1)]	3: alchemistry:combiner/manganese_hydroxide_dust, alchemistry:compactor/manganese_hydroxide_dust (+1)
+item	chemlib:manganese_hydroxide_dust	Manganese Hydroxide Dust		recipe alchemistry:combiner×1, alchemistry:compactor×1 [alchemistry:combiner/manganese_hydroxide_dust (+1)]	1: alchemistry:dissolver/manganese_hydroxide_dust
+item	chemlib:manganese_ingot	Manganese Ingot		recipe blasting×1, crafting_shaped×1, crafting_shapeless×1, smelting×1 [chemlib:manganese_block_to_ingot (+3)]	3: alchemistry:dissolver/ingots/manganese, chemlib:manganese_ingot_to_block (+1)
+item	chemlib:manganese_metal_block	Manganese Block		recipe crafting_shaped×1 [chemlib:manganese_ingot_to_block]; mined chemlib:manganese_metal_block	2: alchemistry:dissolver/storage_blocks/manganese, chemlib:manganese_block_to_ingot
+item	chemlib:manganese_nitrate	Manganese Nitrate		recipe alchemistry:combiner×1, alchemistry:dissolver×1 [alchemistry:combiner/manganese_nitrate (+1)]	3: alchemistry:combiner/manganese_nitrate_dust, alchemistry:compactor/manganese_nitrate_dust (+1)
+item	chemlib:manganese_nitrate_dust	Manganese Nitrate Dust		recipe alchemistry:combiner×1, alchemistry:compactor×1 [alchemistry:combiner/manganese_nitrate_dust (+1)]	1: alchemistry:dissolver/manganese_nitrate_dust
+item	chemlib:manganese_nugget	Manganese Nugget		recipe crafting_shapeless×1 [chemlib:manganese_ingot_to_nugget]	3: ae2:matter_cannon/nuggets/manganese, alchemistry:dissolver/nuggets/manganese (+1)
+item	chemlib:manganese_oxide	Manganese Oxide		recipe alchemistry:combiner×1, alchemistry:dissolver×1 [alchemistry:combiner/manganese_oxide (+1)]	3: alchemistry:combiner/manganese_oxide_dust, alchemistry:compactor/manganese_oxide_dust (+1)
+item	chemlib:manganese_oxide_dust	Manganese Oxide Dust		recipe alchemistry:combiner×1, alchemistry:compactor×1 [alchemistry:combiner/manganese_oxide_dust (+1)]	1: alchemistry:dissolver/manganese_oxide_dust
+item	chemlib:manganese_plate	Manganese Plate			1: alchemistry:dissolver/plates/manganese
+item	chemlib:manganese_sulfate	Manganese Sulfate		recipe alchemistry:combiner×1, alchemistry:dissolver×1 [alchemistry:combiner/manganese_sulfate (+1)]	3: alchemistry:combiner/manganese_sulfate_dust, alchemistry:compactor/manganese_sulfate_dust (+1)
+item	chemlib:manganese_sulfate_dust	Manganese Sulfate Dust		recipe alchemistry:combiner×1, alchemistry:compactor×1 [alchemistry:combiner/manganese_sulfate_dust (+1)]	1: alchemistry:dissolver/manganese_sulfate_dust
+item	chemlib:meitnerium	Meitnerium		recipe alchemistry:fusion×54 [alchemistry:fusion/10neon_and_99einsteinium_to_109meitnerium (+53)]	10: alchemistry:fission/meitnerium, alchemistry:fusion/1hydrogen_and_109meitnerium_to_110darmstadtium (+8)
+item	chemlib:mendelevium	Mendelevium		recipe alchemistry:dissolver×1, alchemistry:fusion×50 [alchemistry:dissolver/wither_skeleton_skull (+50)]	20: alchemistry:combiner/nether_star, alchemistry:combiner/wither_skeleton_skull (+18)
+item	chemlib:mercury	Mercury		recipe alchemistry:atomizer×1, alchemistry:dissolver×8, alchemistry:fusion×40 [alchemistry:atomizer/mercury (+48)]	43: alchemistry:combiner/ender_pearl, alchemistry:combiner/mercury_sulfide (+41)
+item	chemlib:mercury_bucket	Mercury Bucket
+item	chemlib:mercury_sulfide	Mercury Sulfide		recipe alchemistry:combiner×1, alchemistry:dissolver×4 [alchemistry:combiner/mercury_sulfide (+4)]	6: alchemistry:combiner/crimson_roots, alchemistry:combiner/mercury_sulfide_dust (+4)
+item	chemlib:mercury_sulfide_dust	Mercury Sulfide Dust			4: alchemistry:dissolver/mercury_sulfide_dust, alltheores:processing/cinnabar/from_dust (+2)
+item	chemlib:methane	Methane		recipe alchemistry:atomizer×1, alchemistry:combiner×1 [alchemistry:atomizer/methane (+1)]	2: alchemistry:dissolver/methane, alchemistry:liquifier/methane
+item	chemlib:methane_bucket	Methane Gas Bucket
+item	chemlib:molybdenum	Molybdenum		recipe alchemistry:dissolver×5, alchemistry:fission×3, alchemistry:fusion×21 [alchemistry:dissolver/dusts/molybdenum (+28)]	78: alchemistry:compactor/molybdenum_dust, alchemistry:fission/molybdenum (+76)
+item	chemlib:molybdenum_dust	Molybdenum Dust		recipe alchemistry:compactor×1 [alchemistry:compactor/molybdenum_dust]	3: alchemistry:dissolver/dusts/molybdenum, chemlib:molybdenum_ingot_from_blasting_molybdenum_dust (+1)
+item	chemlib:molybdenum_ingot	Molybdenum Ingot		recipe blasting×1, crafting_shaped×1, crafting_shapeless×1, smelting×1 [chemlib:molybdenum_block_to_ingot (+3)]	3: alchemistry:dissolver/ingots/molybdenum, chemlib:molybdenum_ingot_to_block (+1)
+item	chemlib:molybdenum_metal_block	Molybdenum Block		recipe crafting_shaped×1 [chemlib:molybdenum_ingot_to_block]; mined chemlib:molybdenum_metal_block	2: alchemistry:dissolver/storage_blocks/molybdenum, chemlib:molybdenum_block_to_ingot
+item	chemlib:molybdenum_nugget	Molybdenum Nugget		recipe crafting_shapeless×1 [chemlib:molybdenum_ingot_to_nugget]	2: alchemistry:dissolver/nuggets/molybdenum, chemlib:molybdenum_nugget_to_ingot
+item	chemlib:molybdenum_plate	Molybdenum Plate			1: alchemistry:dissolver/plates/molybdenum
+item	chemlib:moscovium	Moscovium		recipe alchemistry:fusion×57 [alchemistry:fusion/10neon_and_105dubnium_to_115moscovium (+56)]	4: alchemistry:fission/moscovium, alchemistry:fusion/1hydrogen_and_115moscovium_to_116livermorium (+2)
+item	chemlib:mullite	Mullite		recipe alchemistry:combiner×1, alchemistry:dissolver×4 [alchemistry:combiner/mullite (+4)]	4: alchemistry:combiner/lapis_lazuli, alchemistry:combiner/mullite_dust (+2)
+item	chemlib:mullite_dust	Mullite Dust		recipe alchemistry:combiner×1, alchemistry:compactor×1 [alchemistry:combiner/mullite_dust (+1)]	1: alchemistry:dissolver/mullite_dust
+item	chemlib:neodymium	Neodymium		recipe alchemistry:dissolver×12, alchemistry:fusion×30 [alchemistry:dissolver/dusts/neodymium (+41)]	61: alchemistry:combiner/ender_pearl, alchemistry:compactor/neodymium_dust (+59)
+item	chemlib:neodymium_dust	Neodymium Dust		recipe alchemistry:compactor×1 [alchemistry:compactor/neodymium_dust]	12: alchemistry:dissolver/dusts/neodymium, chemlib:neodymium_ingot_from_blasting_neodymium_dust (+10)
+item	chemlib:neodymium_ingot	Neodymium Ingot		recipe blasting×1, crafting_shaped×1, crafting_shapeless×1, smelting×1 [chemlib:neodymium_block_to_ingot (+3)]	3: alchemistry:dissolver/ingots/neodymium, chemlib:neodymium_ingot_to_block (+1)
+item	chemlib:neodymium_metal_block	Neodymium Block		recipe crafting_shaped×1 [chemlib:neodymium_ingot_to_block]; mined chemlib:neodymium_metal_block	3: alchemistry:dissolver/storage_blocks/neodymium, chemlib:neodymium_block_to_ingot (+1)
+item	chemlib:neodymium_nugget	Neodymium Nugget		recipe crafting_shapeless×1 [chemlib:neodymium_ingot_to_nugget]	2: alchemistry:dissolver/nuggets/neodymium, chemlib:neodymium_nugget_to_ingot
+item	chemlib:neodymium_plate	Neodymium Plate			1: alchemistry:dissolver/plates/neodymium
+item	chemlib:neon	Neon		recipe alchemistry:atomizer×1, alchemistry:fission×3, alchemistry:fusion×5 [alchemistry:atomizer/neon (+8)]	111: alchemistry:fission/neon, alchemistry:fusion/10neon_and_100fermium_to_110darmstadtium (+109)
+item	chemlib:neon_bucket	Neon Gas Bucket
+item	chemlib:neon_lamp_block	Neon Lamp		recipe crafting_shaped×1 [chemlib:neon_lamp_block]; mined chemlib:neon_lamp_block
+item	chemlib:neptunium	Neptunium		recipe alchemistry:dissolver×4, alchemistry:fusion×46 [alchemistry:dissolver/dusts/neptunium (+49)]	26: alchemistry:fission/neptunium, alchemistry:fusion/10neon_and_93neptunium_to_103lawrencium (+24)
+item	chemlib:nickel	Nickel		recipe alchemistry:dissolver×24, alchemistry:fission×3, alchemistry:fusion×14 [alchemistry:dissolver/chiseled_stone_bricks (+40)]	98: alchemistry:combiner/nickel_carbonate, alchemistry:combiner/nickel_chloride (+96)
+item	chemlib:nickel_carbonate	Nickel Carbonate		recipe alchemistry:combiner×1, alchemistry:dissolver×1 [alchemistry:combiner/nickel_carbonate (+1)]	3: alchemistry:combiner/nickel_carbonate_dust, alchemistry:compactor/nickel_carbonate_dust (+1)
+item	chemlib:nickel_carbonate_dust	Nickel Carbonate Dust		recipe alchemistry:combiner×1, alchemistry:compactor×1 [alchemistry:combiner/nickel_carbonate_dust (+1)]	1: alchemistry:dissolver/nickel_carbonate_dust
+item	chemlib:nickel_chloride	Nickel Chloride		recipe alchemistry:combiner×1, alchemistry:dissolver×2 [alchemistry:combiner/nickel_chloride (+2)]	4: alchemistry:combiner/nickel_chloride_dust, alchemistry:compactor/green_dye (+2)
+item	chemlib:nickel_chloride_dust	Nickel Chloride Dust		recipe alchemistry:combiner×1, alchemistry:compactor×1 [alchemistry:combiner/nickel_chloride_dust (+1)]	1: alchemistry:dissolver/nickel_chloride_dust
+item	chemlib:nickel_dust	Nickel Dust			24: alchemistry:dissolver/dusts/nickel, alltheores:crafting/constantan/alloy_blending_from_dust (+22)
+item	chemlib:nickel_ingot	Nickel Ingot			87: advanced_ae:eaelargeappupgrade, advanced_ae:smallappupgrade (+85)
+item	chemlib:nickel_metal_block	Nickel Block			8: alchemistry:dissolver/storage_blocks/nickel, createmetalwork:bigcannons/melting/nickel_block_from_alltheores (+6)
+item	chemlib:nickel_nitrate	Nickel Nitrate		recipe alchemistry:combiner×1, alchemistry:dissolver×1 [alchemistry:combiner/nickel_nitrate (+1)]	3: alchemistry:combiner/nickel_nitrate_dust, alchemistry:compactor/nickel_nitrate_dust (+1)
+item	chemlib:nickel_nitrate_dust	Nickel Nitrate Dust		recipe alchemistry:combiner×1, alchemistry:compactor×1 [alchemistry:combiner/nickel_nitrate_dust (+1)]	1: alchemistry:dissolver/nickel_nitrate_dust
+item	chemlib:nickel_nugget	Nickel Nugget			19: ae2:matter_cannon/nuggets/nickel, alchemistry:dissolver/nuggets/nickel (+17)
+item	chemlib:nickel_oxide	Nickel Oxide		recipe alchemistry:combiner×1, alchemistry:dissolver×1 [alchemistry:combiner/nickel_oxide (+1)]	3: alchemistry:combiner/nickel_oxide_dust, alchemistry:compactor/nickel_oxide_dust (+1)
+item	chemlib:nickel_oxide_dust	Nickel Oxide Dust		recipe alchemistry:combiner×1, alchemistry:compactor×1 [alchemistry:combiner/nickel_oxide_dust (+1)]	1: alchemistry:dissolver/nickel_oxide_dust
+item	chemlib:nickel_plate	Nickel Plate			44: alchemistry:dissolver/plates/nickel, ars_unification:crush/modern_industrialization/materials/nickel/macerator/plate (+42)
+item	chemlib:nickel_sulfate	Nickel Sulfate		recipe alchemistry:combiner×1, alchemistry:dissolver×1 [alchemistry:combiner/nickel_sulfate (+1)]	3: alchemistry:combiner/nickel_sulfate_dust, alchemistry:compactor/nickel_sulfate_dust (+1)
+item	chemlib:nickel_sulfate_dust	Nickel Sulfate Dust		recipe alchemistry:combiner×1, alchemistry:compactor×1 [alchemistry:combiner/nickel_sulfate_dust (+1)]	1: alchemistry:dissolver/nickel_sulfate_dust
+item	chemlib:nickel_sulfide	Nickel Sulfide		recipe alchemistry:combiner×1, alchemistry:dissolver×1 [alchemistry:combiner/nickel_sulfide (+1)]	3: alchemistry:combiner/nickel_sulfide_dust, alchemistry:compactor/nickel_sulfide_dust (+1)
+item	chemlib:nickel_sulfide_dust	Nickel Sulfide Dust		recipe alchemistry:combiner×1, alchemistry:compactor×1 [alchemistry:combiner/nickel_sulfide_dust (+1)]	1: alchemistry:dissolver/nickel_sulfide_dust
+item	chemlib:nihonium	Nihonium		recipe alchemistry:dissolver×1, alchemistry:fusion×56 [alchemistry:dissolver/ingots/nihonium (+56)]	6: alchemistry:fission/nihonium, alchemistry:fusion/1hydrogen_and_113nihonium_to_114flerovium (+4)
+item	chemlib:niobium	Niobium		recipe alchemistry:dissolver×10, alchemistry:fission×3, alchemistry:fusion×20 [alchemistry:dissolver/dark_prismarine (+32)]	83: alchemistry:combiner/dark_prismarine, alchemistry:combiner/prismarine (+81)
+item	chemlib:niobium_dust	Niobium Dust		recipe alchemistry:compactor×1 [alchemistry:compactor/niobium_dust]	12: alchemistry:dissolver/dusts/niobium, chemlib:niobium_ingot_from_blasting_niobium_dust (+10)
+item	chemlib:niobium_ingot	Niobium Ingot		recipe blasting×1, crafting_shaped×1, crafting_shapeless×1, smelting×1 [chemlib:niobium_block_to_ingot (+3)]	30: advanced_ae:eaelargeappupgrade, advanced_ae:smallappupgrade (+28)
+item	chemlib:niobium_metal_block	Niobium Block		recipe crafting_shaped×1 [chemlib:niobium_ingot_to_block]; mined chemlib:niobium_metal_block	4: alchemistry:dissolver/storage_blocks/niobium, chemlib:niobium_block_to_ingot (+2)
+item	chemlib:niobium_nugget	Niobium Nugget		recipe crafting_shapeless×1 [chemlib:niobium_ingot_to_nugget]	8: ae2:matter_cannon/nuggets/niobium, alchemistry:dissolver/nuggets/niobium (+6)
+item	chemlib:niobium_plate	Niobium Plate			1: alchemistry:dissolver/plates/niobium
+item	chemlib:nitrate	Nitrate		recipe alchemistry:combiner×1, alchemistry:dissolver×21 [alchemistry:combiner/nitrate (+21)]	23: alchemistry:combiner/aluminum_nitrate, alchemistry:combiner/barium_nitrate (+21)
+item	chemlib:nitrate_dust	Nitrate Dust		recipe alchemistry:combiner×1, alchemistry:compactor×1 [alchemistry:combiner/nitrate_dust (+1)]	1: alchemistry:dissolver/nitrate_dust
+item	chemlib:nitric_acid	Nitric Acid		recipe alchemistry:atomizer×1, alchemistry:combiner×1, mekanism:crystallizing×1 [alchemistry:atomizer/nitric_acid (+2)]	2: alchemistry:dissolver/nitric_acid, alchemistry:liquifier/nitric_acid
+item	chemlib:nitric_acid_bucket	Nitric Acid Bucket
+item	chemlib:nitric_oxide	Nitric Oxide		recipe alchemistry:atomizer×1, alchemistry:combiner×1, mekanism:crystallizing×1 [alchemistry:atomizer/nitric_oxide (+2)]	2: alchemistry:dissolver/nitric_oxide, alchemistry:liquifier/nitric_oxide
+item	chemlib:nitric_oxide_bucket	Nitric Oxide Gas Bucket
+item	chemlib:nitrogen	Nitrogen		recipe alchemistry:atomizer×1, alchemistry:dissolver×12, alchemistry:fission×3, alchemistry:fusion×3 (+1) [alchemistry:atomizer/nitrogen (+19)]	125: alchemistry:combiner/amide, alchemistry:combiner/ammonia (+123)
+item	chemlib:nitrogen_bucket	Nitrogen Gas Bucket
+item	chemlib:nitrogen_dioxide	Nitrogen Dioxide		recipe alchemistry:atomizer×1, alchemistry:combiner×1, mekanism:crystallizing×1 [alchemistry:atomizer/nitrogen_dioxide (+2)]	2: alchemistry:dissolver/nitrogen_dioxide, alchemistry:liquifier/nitrogen_dioxide
+item	chemlib:nitrogen_dioxide_bucket	Nitrogen Dioxide Gas Bucket
+item	chemlib:nobelium	Nobelium		recipe alchemistry:fusion×51 [alchemistry:fusion/10neon_and_92uranium_to_102nobelium (+50)]	17: alchemistry:fission/nobelium, alchemistry:fusion/10neon_and_102nobelium_to_112copernicium (+15)
+item	chemlib:oganesson	Oganesson		recipe alchemistry:dissolver×1, alchemistry:fusion×59 [alchemistry:dissolver/dragon_breath (+59)]	1: alchemistry:fission/oganesson
+item	chemlib:osmium	Osmium		recipe alchemistry:dissolver×20, alchemistry:fusion×38 [alchemistry:dissolver/chiseled_deepslate (+57)]	44: alchemistry:compactor/osmium_dust, alchemistry:fission/osmium (+42)
+item	chemlib:osmium_dust	Osmium Dust			40: ae2additions:cells/chemical/disk-housing, alchemistry:dissolver/dusts/osmium (+38)
+item	chemlib:osmium_ingot	Osmium Ingot			103: advanced_ae:eaelargeappupgrade, advanced_ae:skyosmium (+101)
+item	chemlib:osmium_metal_block	Osmium Block			8: alchemistry:dissolver/storage_blocks/osmium, chemlib:osmium_block_to_ingot (+6)
+item	chemlib:osmium_nugget	Osmium Nugget			8: ae2:matter_cannon/nuggets/osmium, alchemistry:dissolver/nuggets/osmium (+6)
+item	chemlib:osmium_plate	Osmium Plate			4: alchemistry:dissolver/plates/osmium, hephaestus:smeltery/casting/casts/plate_cast (+2)
+item	chemlib:oxygen	Oxygen		recipe alchemistry:atomizer×1, alchemistry:dissolver×72, alchemistry:fission×3, alchemistry:fusion×4 [alchemistry:atomizer/oxygen (+79)]	190: alchemistry:combiner/acacia_sapling, alchemistry:combiner/acetic_acid (+188)
+item	chemlib:oxygen_bucket	Oxygen Gas Bucket
+item	chemlib:palladium	Palladium		recipe alchemistry:dissolver×5, alchemistry:fission×3, alchemistry:fusion×23 [alchemistry:dissolver/dusts/palladium (+30)]	74: alchemistry:compactor/palladium_dust, alchemistry:fission/palladium (+72)
+item	chemlib:palladium_dust	Palladium Dust		recipe alchemistry:compactor×1 [alchemistry:compactor/palladium_dust]	3: alchemistry:dissolver/dusts/palladium, chemlib:palladium_ingot_from_blasting_palladium_dust (+1)
+item	chemlib:palladium_ingot	Palladium Ingot		recipe blasting×1, crafting_shaped×1, crafting_shapeless×1, smelting×1 [chemlib:palladium_block_to_ingot (+3)]	15: advanced_ae:eaelargeappupgrade, advanced_ae:smallappupgrade (+13)
+item	chemlib:palladium_metal_block	Palladium Block		recipe crafting_shaped×1 [chemlib:palladium_ingot_to_block]; mined chemlib:palladium_metal_block	1: chemlib:palladium_block_to_ingot
+item	chemlib:palladium_nugget	Palladium Nugget		recipe crafting_shapeless×1 [chemlib:palladium_ingot_to_nugget]	5: ae2:matter_cannon/nuggets/palladium, alchemistry:dissolver/nuggets/palladium (+3)
+item	chemlib:palladium_plate	Palladium Plate			1: alchemistry:dissolver/plates/palladium
+item	chemlib:pentane	Pentane		recipe alchemistry:atomizer×1, alchemistry:combiner×1 [alchemistry:atomizer/pentane (+1)]	2: alchemistry:dissolver/pentane, alchemistry:liquifier/pentane
+item	chemlib:pentane_bucket	Pentane Bucket
+item	chemlib:periodic_table	Periodic Table of the Elements		recipe crafting_shaped×1 [chemlib:periodic_table]
+item	chemlib:phosphate	Phosphate		recipe alchemistry:combiner×1, alchemistry:dissolver×3 [alchemistry:combiner/phosphate (+3)]	5: alchemistry:combiner/diammonium_phosphate, alchemistry:combiner/hydroxylapatite (+3)
+item	chemlib:phosphate_dust	Phosphate Dust		recipe alchemistry:combiner×1, alchemistry:compactor×1 [alchemistry:combiner/phosphate_dust (+1)]	1: alchemistry:dissolver/phosphate_dust
+item	chemlib:phosphoric_acid	Phosphoric Acid		recipe alchemistry:combiner×1, alchemistry:dissolver×6 [alchemistry:combiner/phosphoric_acid (+6)]	7: alchemistry:combiner/brown_mushroom, alchemistry:combiner/crimson_fungus (+5)
+item	chemlib:phosphoric_acid_dust	Phosphoric Acid Dust		recipe alchemistry:combiner×1, alchemistry:compactor×1 [alchemistry:combiner/phosphoric_acid_dust (+1)]	1: alchemistry:dissolver/phosphoric_acid_dust
+item	chemlib:phosphorus	Phosphorus		recipe alchemistry:dissolver×22, alchemistry:fission×3, alchemistry:fusion×7 [alchemistry:dissolver/chiseled_nether_bricks (+31)]	109: alchemistry:combiner/glow_berries, alchemistry:combiner/glow_ink_sac (+107)
+item	chemlib:phosphorus_dust	Phosphorus Dust			6: alchemistry:dissolver/dusts/phosphorus, reinhardtshbm:cyclotron/part_lithium_sulfur (+4)
+item	chemlib:platinum	Platinum		recipe alchemistry:dissolver×8, alchemistry:fusion×39 [alchemistry:dissolver/andesite (+46)]	42: alchemistry:compactor/platinum_dust, alchemistry:fission/platinum (+40)
+item	chemlib:platinum_dust	Platinum Dust			18: alchemistry:dissolver/dusts/platinum, alltheores:crafting/enderium/alloy_blending_from_dust (+16)
+item	chemlib:platinum_ingot	Platinum Ingot			44: advanced_ae:eaelargeappupgrade, advanced_ae:smallappupgrade (+42)
+item	chemlib:platinum_metal_block	Platinum Block			7: alchemistry:dissolver/storage_blocks/platinum, alltheores:platinum_ore_hammer (+5)
+item	chemlib:platinum_nugget	Platinum Nugget			14: ae2:matter_cannon/nuggets/platinum, alchemistry:dissolver/nuggets/platinum (+12)
+item	chemlib:platinum_plate	Platinum Plate			8: alchemistry:dissolver/plates/platinum, ars_unification:crush/modern_industrialization/materials/platinum/macerator/plate (+6)
+item	chemlib:plutonium	Plutonium		recipe alchemistry:dissolver×5, alchemistry:fusion×47 [alchemistry:dissolver/dusts/plutonium (+51)]	25: alchemistry:fission/plutonium, alchemistry:fusion/10neon_and_94plutonium_to_104rutherfordium (+23)
+item	chemlib:polonium	Polonium		recipe alchemistry:dissolver×7, alchemistry:fusion×42 [alchemistry:dissolver/amethyst_block (+48)]	37: alchemistry:combiner/ghast_tear, alchemistry:compactor/polonium_dust (+35)
+item	chemlib:polonium_dust	Polonium Dust		recipe alchemistry:compactor×1 [alchemistry:compactor/polonium_dust]	8: alchemistry:dissolver/dusts/polonium, chemlib:polonium_ingot_from_blasting_polonium_dust (+6)
+item	chemlib:polonium_ingot	Polonium Ingot		recipe blasting×1, crafting_shaped×1, crafting_shapeless×1, smelting×1 [chemlib:polonium_block_to_ingot (+3)]	20: advanced_ae:eaelargeappupgrade, advanced_ae:smallappupgrade (+18)
+item	chemlib:polonium_metal_block	Polonium Block		recipe crafting_shaped×1 [chemlib:polonium_ingot_to_block]; mined chemlib:polonium_metal_block	5: alchemistry:dissolver/storage_blocks/polonium, chemlib:polonium_block_to_ingot (+3)
+item	chemlib:polonium_nugget	Polonium Nugget		recipe crafting_shapeless×1 [chemlib:polonium_ingot_to_nugget]	8: alchemistry:dissolver/nuggets/polonium, chemlib:polonium_nugget_to_ingot (+6)
+item	chemlib:polonium_plate	Polonium Plate			1: alchemistry:dissolver/plates/polonium
+item	chemlib:polyvinyl_chloride	Polyvinyl Chloride		recipe alchemistry:combiner×1, alchemistry:dissolver×3 [alchemistry:combiner/polyvinyl_chloride (+3)]	5: alchemistry:combiner/polyvinyl_chloride_dust, alchemistry:combiner/potassium_ethyl_xanthate (+3)
+item	chemlib:polyvinyl_chloride_dust	Polyvinyl Chloride Dust		recipe alchemistry:combiner×1, alchemistry:compactor×1 [alchemistry:combiner/polyvinyl_chloride_dust (+1)]	1: alchemistry:dissolver/polyvinyl_chloride_dust
+item	chemlib:polyvinyl_chloride_plate	Polyvinyl Chloride Plate		recipe alchemistry:compactor×1 [alchemistry:compactor/polyvinyl_chloride_plate]
+item	chemlib:potassium	Potassium		recipe alchemistry:dissolver×18, alchemistry:fission×3, alchemistry:fusion×9 [alchemistry:dissolver/baked_potato (+29)]	112: alchemistry:combiner/potassium_carbonate, alchemistry:combiner/potassium_chloride (+110)
+item	chemlib:potassium_carbonate	Potassium Carbonate		recipe alchemistry:combiner×1, alchemistry:dissolver×1 [alchemistry:combiner/potassium_carbonate (+1)]	3: alchemistry:combiner/potassium_carbonate_dust, alchemistry:compactor/potassium_carbonate_dust (+1)
+item	chemlib:potassium_carbonate_dust	Potassium Carbonate Dust		recipe alchemistry:combiner×1, alchemistry:compactor×1 [alchemistry:combiner/potassium_carbonate_dust (+1)]	1: alchemistry:dissolver/potassium_carbonate_dust
+item	chemlib:potassium_chloride	Potassium Chloride		recipe alchemistry:combiner×1, alchemistry:dissolver×11 [alchemistry:combiner/potassium_chloride (+11)]	4: alchemistry:combiner/obsidian, alchemistry:combiner/potassium_chloride_dust (+2)
+item	chemlib:potassium_chloride_dust	Potassium Chloride Dust		recipe alchemistry:combiner×1, alchemistry:compactor×1, mekanism:crystallizing×1 [alchemistry:combiner/potassium_chloride_dust (+2)]	1: alchemistry:dissolver/potassium_chloride_dust
+item	chemlib:potassium_cyanide	Potassium Cyanide		recipe alchemistry:combiner×1, alchemistry:dissolver×2 [alchemistry:combiner/potassium_cyanide (+2)]	3: alchemistry:combiner/potassium_cyanide_dust, alchemistry:compactor/potassium_cyanide_dust (+1)
+item	chemlib:potassium_cyanide_dust	Potassium Cyanide Dust		recipe alchemistry:combiner×1, alchemistry:compactor×1 [alchemistry:combiner/potassium_cyanide_dust (+1)]	1: alchemistry:dissolver/potassium_cyanide_dust
+item	chemlib:potassium_dichromate	Potassium Dichromate		recipe alchemistry:combiner×1, alchemistry:dissolver×1 [alchemistry:combiner/potassium_dichromate (+1)]	2: alchemistry:compactor/orange_dye, alchemistry:dissolver/potassium_dichromate
+item	chemlib:potassium_dust	Potassium Dust		recipe alchemistry:compactor×1 [alchemistry:compactor/potassium_dust]	3: alchemistry:dissolver/dusts/potassium, chemlib:potassium_ingot_from_blasting_potassium_dust (+1)
+item	chemlib:potassium_ethyl_xanthate	Potassium Ethyl Xanthate		recipe alchemistry:combiner×1, alchemistry:dissolver×1 [alchemistry:combiner/potassium_ethyl_xanthate (+1)]	3: alchemistry:combiner/potassium_ethyl_xanthate_dust, alchemistry:compactor/potassium_ethyl_xanthate_dust (+1)
+item	chemlib:potassium_ethyl_xanthate_dust	Potassium Ethyl Xanthate Dust		recipe alchemistry:combiner×1, alchemistry:compactor×1 [alchemistry:combiner/potassium_ethyl_xanthate_dust (+1)]	1: alchemistry:dissolver/potassium_ethyl_xanthate_dust
+item	chemlib:potassium_hydroxide	Potassium Hydroxide		recipe alchemistry:combiner×1, alchemistry:dissolver×1 [alchemistry:combiner/potassium_hydroxide (+1)]	3: alchemistry:combiner/potassium_hydroxide_dust, alchemistry:compactor/potassium_hydroxide_dust (+1)
+item	chemlib:potassium_hydroxide_dust	Potassium Hydroxide Dust		recipe alchemistry:combiner×1, alchemistry:compactor×1, mekanism:crystallizing×1 [alchemistry:combiner/potassium_hydroxide_dust (+2)]	1: alchemistry:dissolver/potassium_hydroxide_dust
+item	chemlib:potassium_ingot	Potassium Ingot		recipe blasting×1, crafting_shaped×1, crafting_shapeless×1, smelting×1 [chemlib:potassium_block_to_ingot (+3)]	3: alchemistry:dissolver/ingots/potassium, chemlib:potassium_ingot_to_block (+1)
+item	chemlib:potassium_metal_block	Potassium Block		recipe crafting_shaped×1 [chemlib:potassium_ingot_to_block]; mined chemlib:potassium_metal_block	2: alchemistry:dissolver/storage_blocks/potassium, chemlib:potassium_block_to_ingot
+item	chemlib:potassium_nitrate	Potassium Nitrate		recipe alchemistry:combiner×1, alchemistry:dissolver×2 [alchemistry:combiner/potassium_nitrate (+2)]	4: alchemistry:combiner/gunpowder, alchemistry:combiner/potassium_nitrate_dust (+2)
+item	chemlib:potassium_nitrate_dust	Potassium Nitrate Dust			21: alchemistry:dissolver/potassium_nitrate_dust, reinhardtshbm:ball_dynamite (+19)
+item	chemlib:potassium_nugget	Potassium Nugget		recipe crafting_shapeless×1 [chemlib:potassium_ingot_to_nugget]	3: ae2:matter_cannon/nuggets/potassium, alchemistry:dissolver/nuggets/potassium (+1)
+item	chemlib:potassium_oxide	Potassium Oxide		recipe alchemistry:combiner×1, alchemistry:dissolver×12 [alchemistry:combiner/potassium_oxide (+12)]	3: alchemistry:combiner/potassium_oxide_dust, alchemistry:compactor/potassium_oxide_dust (+1)
+item	chemlib:potassium_oxide_dust	Potassium Oxide Dust		recipe alchemistry:combiner×1, alchemistry:compactor×1 [alchemistry:combiner/potassium_oxide_dust (+1)]	1: alchemistry:dissolver/potassium_oxide_dust
+item	chemlib:potassium_permanganate	Potassium Permanganate		recipe alchemistry:combiner×1, alchemistry:dissolver×1 [alchemistry:combiner/potassium_permanganate (+1)]	2: alchemistry:compactor/purple_dye, alchemistry:dissolver/potassium_permanganate
+item	chemlib:potassium_plate	Potassium Plate			1: alchemistry:dissolver/plates/potassium
+item	chemlib:potassium_sulfate	Potassium Sulfate		recipe alchemistry:combiner×1, alchemistry:dissolver×1 [alchemistry:combiner/potassium_sulfate (+1)]	3: alchemistry:combiner/potassium_sulfate_dust, alchemistry:compactor/potassium_sulfate_dust (+1)
+item	chemlib:potassium_sulfate_dust	Potassium Sulfate Dust		recipe alchemistry:combiner×1, alchemistry:compactor×1 [alchemistry:combiner/potassium_sulfate_dust (+1)]	1: alchemistry:dissolver/potassium_sulfate_dust
+item	chemlib:praseodymium	Praseodymium		recipe alchemistry:dissolver×5, alchemistry:fission×2, alchemistry:fusion×29 [alchemistry:dissolver/dusts/praseodymium (+35)]	61: alchemistry:compactor/praseodymium_dust, alchemistry:fission/praseodymium (+59)
+item	chemlib:praseodymium_dust	Praseodymium Dust		recipe alchemistry:compactor×1 [alchemistry:compactor/praseodymium_dust]	3: alchemistry:dissolver/dusts/praseodymium, chemlib:praseodymium_ingot_from_blasting_praseodymium_dust (+1)
+item	chemlib:praseodymium_ingot	Praseodymium Ingot		recipe blasting×1, crafting_shaped×1, crafting_shapeless×1, smelting×1 [chemlib:praseodymium_block_to_ingot (+3)]	3: alchemistry:dissolver/ingots/praseodymium, chemlib:praseodymium_ingot_to_block (+1)
+item	chemlib:praseodymium_metal_block	Praseodymium Block		recipe crafting_shaped×1 [chemlib:praseodymium_ingot_to_block]; mined chemlib:praseodymium_metal_block	2: alchemistry:dissolver/storage_blocks/praseodymium, chemlib:praseodymium_block_to_ingot
+item	chemlib:praseodymium_nugget	Praseodymium Nugget		recipe crafting_shapeless×1 [chemlib:praseodymium_ingot_to_nugget]	2: alchemistry:dissolver/nuggets/praseodymium, chemlib:praseodymium_nugget_to_ingot
+item	chemlib:praseodymium_plate	Praseodymium Plate			1: alchemistry:dissolver/plates/praseodymium
+item	chemlib:promethium	Promethium		recipe alchemistry:fusion×30 [alchemistry:fusion/10neon_and_51antimony_to_61promethium (+29)]	58: alchemistry:fission/promethium, alchemistry:fusion/10neon_and_61promethium_to_71lutetium (+56)
+item	chemlib:propane	Propane		recipe alchemistry:atomizer×1, alchemistry:combiner×1 [alchemistry:atomizer/propane (+1)]	2: alchemistry:dissolver/propane, alchemistry:liquifier/propane
+item	chemlib:propane_bucket	Propane Gas Bucket
+item	chemlib:protactinium	Protactinium		recipe alchemistry:dissolver×5, alchemistry:fusion×45 [alchemistry:dissolver/dusts/protactinium (+49)]	29: alchemistry:compactor/protactinium_dust, alchemistry:fission/protactinium (+27)
+item	chemlib:protactinium_dust	Protactinium Dust		recipe alchemistry:compactor×1 [alchemistry:compactor/protactinium_dust]	3: alchemistry:dissolver/dusts/protactinium, chemlib:protactinium_ingot_from_blasting_protactinium_dust (+1)
+item	chemlib:protactinium_ingot	Protactinium Ingot		recipe blasting×1, crafting_shaped×1, crafting_shapeless×1, smelting×1 [chemlib:protactinium_block_to_ingot (+3)]	3: alchemistry:dissolver/ingots/protactinium, chemlib:protactinium_ingot_to_block (+1)
+item	chemlib:protactinium_metal_block	Protactinium Block		recipe crafting_shaped×1 [chemlib:protactinium_ingot_to_block]; mined chemlib:protactinium_metal_block	2: alchemistry:dissolver/storage_blocks/protactinium, chemlib:protactinium_block_to_ingot
+item	chemlib:protactinium_nugget	Protactinium Nugget		recipe crafting_shapeless×1 [chemlib:protactinium_ingot_to_nugget]	2: alchemistry:dissolver/nuggets/protactinium, chemlib:protactinium_nugget_to_ingot
+item	chemlib:protactinium_plate	Protactinium Plate			1: alchemistry:dissolver/plates/protactinium
+item	chemlib:protein	Protein		recipe alchemistry:combiner×1, alchemistry:dissolver×27 [alchemistry:combiner/protein (+27)]	18: alchemistry:combiner/cobweb, alchemistry:combiner/cod (+16)
+item	chemlib:radium	Radium		recipe alchemistry:dissolver×7, alchemistry:fusion×44 [alchemistry:dissolver/dusts/radium (+50)]	32: alchemistry:compactor/radium_dust, alchemistry:fission/radium (+30)
+item	chemlib:radium_dust	Radium Dust		recipe alchemistry:compactor×1 [alchemistry:compactor/radium_dust]	3: alchemistry:dissolver/dusts/radium, chemlib:radium_ingot_from_blasting_radium_dust (+1)
+item	chemlib:radium_ingot	Radium Ingot		recipe blasting×1, crafting_shaped×1, crafting_shapeless×1, smelting×1 [chemlib:radium_block_to_ingot (+3)]	3: alchemistry:dissolver/ingots/radium, chemlib:radium_ingot_to_block (+1)
+item	chemlib:radium_metal_block	Radium Block		recipe crafting_shaped×1 [chemlib:radium_ingot_to_block]; mined chemlib:radium_metal_block	2: alchemistry:dissolver/storage_blocks/radium, chemlib:radium_block_to_ingot
+item	chemlib:radium_nugget	Radium Nugget		recipe crafting_shapeless×1 [chemlib:radium_ingot_to_nugget]	2: alchemistry:dissolver/nuggets/radium, chemlib:radium_nugget_to_ingot
+item	chemlib:radium_plate	Radium Plate			1: alchemistry:dissolver/plates/radium
+item	chemlib:radon	Radon		recipe alchemistry:atomizer×1, alchemistry:dissolver×1, alchemistry:fusion×43 [alchemistry:atomizer/radon (+44)]	35: alchemistry:fission/radon, alchemistry:fusion/10neon_and_86radon_to_96curium (+33)
+item	chemlib:radon_bucket	Radon Gas Bucket
+item	chemlib:radon_lamp_block	Radon Lamp		recipe crafting_shaped×1 [chemlib:radon_lamp_block]; mined chemlib:radon_lamp_block
+item	chemlib:rhenium	Rhenium		recipe alchemistry:dissolver×5, alchemistry:fusion×37 [alchemistry:dissolver/dusts/rhenium (+41)]	45: alchemistry:compactor/rhenium_dust, alchemistry:fission/rhenium (+43)
+item	chemlib:rhenium_dust	Rhenium Dust		recipe alchemistry:compactor×1 [alchemistry:compactor/rhenium_dust]	3: alchemistry:dissolver/dusts/rhenium, chemlib:rhenium_ingot_from_blasting_rhenium_dust (+1)
+item	chemlib:rhenium_ingot	Rhenium Ingot		recipe blasting×1, crafting_shaped×1, crafting_shapeless×1, smelting×1 [chemlib:rhenium_block_to_ingot (+3)]	3: alchemistry:dissolver/ingots/rhenium, chemlib:rhenium_ingot_to_block (+1)
+item	chemlib:rhenium_metal_block	Rhenium Block		recipe crafting_shaped×1 [chemlib:rhenium_ingot_to_block]; mined chemlib:rhenium_metal_block	2: alchemistry:dissolver/storage_blocks/rhenium, chemlib:rhenium_block_to_ingot
+item	chemlib:rhenium_nugget	Rhenium Nugget		recipe crafting_shapeless×1 [chemlib:rhenium_ingot_to_nugget]	2: alchemistry:dissolver/nuggets/rhenium, chemlib:rhenium_nugget_to_ingot
+item	chemlib:rhenium_plate	Rhenium Plate			1: alchemistry:dissolver/plates/rhenium
+item	chemlib:rhodium	Rhodium		recipe alchemistry:dissolver×5, alchemistry:fission×3, alchemistry:fusion×22 [alchemistry:dissolver/dusts/rhodium (+29)]	75: alchemistry:compactor/rhodium_dust, alchemistry:fission/rhodium (+73)
+item	chemlib:rhodium_dust	Rhodium Dust		recipe alchemistry:compactor×1 [alchemistry:compactor/rhodium_dust]	3: alchemistry:dissolver/dusts/rhodium, chemlib:rhodium_ingot_from_blasting_rhodium_dust (+1)
+item	chemlib:rhodium_ingot	Rhodium Ingot		recipe blasting×1, crafting_shaped×1, crafting_shapeless×1, smelting×1 [chemlib:rhodium_block_to_ingot (+3)]	3: alchemistry:dissolver/ingots/rhodium, chemlib:rhodium_ingot_to_block (+1)
+item	chemlib:rhodium_metal_block	Rhodium Block		recipe crafting_shaped×1 [chemlib:rhodium_ingot_to_block]; mined chemlib:rhodium_metal_block	2: alchemistry:dissolver/storage_blocks/rhodium, chemlib:rhodium_block_to_ingot
+item	chemlib:rhodium_nugget	Rhodium Nugget		recipe crafting_shapeless×1 [chemlib:rhodium_ingot_to_nugget]	4: ae2:matter_cannon/nuggets/rhodium, alchemistry:dissolver/nuggets/rhodium (+2)
+item	chemlib:rhodium_plate	Rhodium Plate			1: alchemistry:dissolver/plates/rhodium
+item	chemlib:roentgenium	Roentgenium		recipe alchemistry:fusion×55 [alchemistry:fusion/10neon_and_101mendelevium_to_111roentgenium (+54)]	8: alchemistry:fission/roentgenium, alchemistry:fusion/1hydrogen_and_111roentgenium_to_112copernicium (+6)
+item	chemlib:rubidium	Rubidium		recipe alchemistry:dissolver×11, alchemistry:fission×3, alchemistry:fusion×18 [alchemistry:dissolver/dusts/rubidium (+31)]	89: alchemistry:combiner/rubidium_carbonate, alchemistry:combiner/rubidium_chloride (+87)
+item	chemlib:rubidium_carbonate	Rubidium Carbonate		recipe alchemistry:combiner×1, alchemistry:dissolver×1 [alchemistry:combiner/rubidium_carbonate (+1)]	3: alchemistry:combiner/rubidium_carbonate_dust, alchemistry:compactor/rubidium_carbonate_dust (+1)
+item	chemlib:rubidium_carbonate_dust	Rubidium Carbonate Dust		recipe alchemistry:combiner×1, alchemistry:compactor×1 [alchemistry:combiner/rubidium_carbonate_dust (+1)]	1: alchemistry:dissolver/rubidium_carbonate_dust
+item	chemlib:rubidium_chloride	Rubidium Chloride		recipe alchemistry:combiner×1, alchemistry:dissolver×1 [alchemistry:combiner/rubidium_chloride (+1)]	3: alchemistry:combiner/rubidium_chloride_dust, alchemistry:compactor/rubidium_chloride_dust (+1)
+item	chemlib:rubidium_chloride_dust	Rubidium Chloride Dust		recipe alchemistry:combiner×1, alchemistry:compactor×1 [alchemistry:combiner/rubidium_chloride_dust (+1)]	1: alchemistry:dissolver/rubidium_chloride_dust
+item	chemlib:rubidium_dust	Rubidium Dust		recipe alchemistry:compactor×1 [alchemistry:compactor/rubidium_dust]	3: alchemistry:dissolver/dusts/rubidium, chemlib:rubidium_ingot_from_blasting_rubidium_dust (+1)
+item	chemlib:rubidium_hydroxide	Rubidium Hydroxide		recipe alchemistry:combiner×1, alchemistry:dissolver×1 [alchemistry:combiner/rubidium_hydroxide (+1)]	3: alchemistry:combiner/rubidium_hydroxide_dust, alchemistry:compactor/rubidium_hydroxide_dust (+1)
+item	chemlib:rubidium_hydroxide_dust	Rubidium Hydroxide Dust		recipe alchemistry:combiner×1, alchemistry:compactor×1 [alchemistry:combiner/rubidium_hydroxide_dust (+1)]	1: alchemistry:dissolver/rubidium_hydroxide_dust
+item	chemlib:rubidium_ingot	Rubidium Ingot		recipe blasting×1, crafting_shaped×1, crafting_shapeless×1, smelting×1 [chemlib:rubidium_block_to_ingot (+3)]	3: alchemistry:dissolver/ingots/rubidium, chemlib:rubidium_ingot_to_block (+1)
+item	chemlib:rubidium_metal_block	Rubidium Block		recipe crafting_shaped×1 [chemlib:rubidium_ingot_to_block]; mined chemlib:rubidium_metal_block	2: alchemistry:dissolver/storage_blocks/rubidium, chemlib:rubidium_block_to_ingot
+item	chemlib:rubidium_nitrate	Rubidium Nitrate		recipe alchemistry:combiner×1, alchemistry:dissolver×1 [alchemistry:combiner/rubidium_nitrate (+1)]	3: alchemistry:combiner/rubidium_nitrate_dust, alchemistry:compactor/rubidium_nitrate_dust (+1)
+item	chemlib:rubidium_nitrate_dust	Rubidium Nitrate Dust		recipe alchemistry:combiner×1, alchemistry:compactor×1 [alchemistry:combiner/rubidium_nitrate_dust (+1)]	1: alchemistry:dissolver/rubidium_nitrate_dust
+item	chemlib:rubidium_nugget	Rubidium Nugget		recipe crafting_shapeless×1 [chemlib:rubidium_ingot_to_nugget]	3: ae2:matter_cannon/nuggets/rubidium, alchemistry:dissolver/nuggets/rubidium (+1)
+item	chemlib:rubidium_oxide	Rubidium Oxide		recipe alchemistry:combiner×1, alchemistry:dissolver×1 [alchemistry:combiner/rubidium_oxide (+1)]	3: alchemistry:combiner/rubidium_oxide_dust, alchemistry:compactor/rubidium_oxide_dust (+1)
+item	chemlib:rubidium_oxide_dust	Rubidium Oxide Dust		recipe alchemistry:combiner×1, alchemistry:compactor×1 [alchemistry:combiner/rubidium_oxide_dust (+1)]	1: alchemistry:dissolver/rubidium_oxide_dust
+item	chemlib:rubidium_plate	Rubidium Plate			1: alchemistry:dissolver/plates/rubidium
+item	chemlib:rubidium_sulfate	Rubidium Sulfate		recipe alchemistry:combiner×1, alchemistry:dissolver×1 [alchemistry:combiner/rubidium_sulfate (+1)]	3: alchemistry:combiner/rubidium_sulfate_dust, alchemistry:compactor/rubidium_sulfate_dust (+1)
+item	chemlib:rubidium_sulfate_dust	Rubidium Sulfate Dust		recipe alchemistry:combiner×1, alchemistry:compactor×1 [alchemistry:combiner/rubidium_sulfate_dust (+1)]	1: alchemistry:dissolver/rubidium_sulfate_dust
+item	chemlib:ruthenium	Ruthenium		recipe alchemistry:dissolver×5, alchemistry:fission×3, alchemistry:fusion×22 [alchemistry:dissolver/dusts/ruthenium (+29)]	76: alchemistry:compactor/ruthenium_dust, alchemistry:fission/ruthenium (+74)
+item	chemlib:ruthenium_dust	Ruthenium Dust		recipe alchemistry:compactor×1 [alchemistry:compactor/ruthenium_dust]	3: alchemistry:dissolver/dusts/ruthenium, chemlib:ruthenium_ingot_from_blasting_ruthenium_dust (+1)
+item	chemlib:ruthenium_ingot	Ruthenium Ingot		recipe blasting×1, crafting_shaped×1, crafting_shapeless×1, smelting×1 [chemlib:ruthenium_block_to_ingot (+3)]	3: alchemistry:dissolver/ingots/ruthenium, chemlib:ruthenium_ingot_to_block (+1)
+item	chemlib:ruthenium_metal_block	Ruthenium Block		recipe crafting_shaped×1 [chemlib:ruthenium_ingot_to_block]; mined chemlib:ruthenium_metal_block	2: alchemistry:dissolver/storage_blocks/ruthenium, chemlib:ruthenium_block_to_ingot
+item	chemlib:ruthenium_nugget	Ruthenium Nugget		recipe crafting_shapeless×1 [chemlib:ruthenium_ingot_to_nugget]	3: ae2:matter_cannon/nuggets/ruthenium, alchemistry:dissolver/nuggets/ruthenium (+1)
+item	chemlib:ruthenium_plate	Ruthenium Plate			1: alchemistry:dissolver/plates/ruthenium
+item	chemlib:rutherfordium	Rutherfordium		recipe alchemistry:fusion×52 [alchemistry:fusion/10neon_and_94plutonium_to_104rutherfordium (+51)]	15: alchemistry:fission/rutherfordium, alchemistry:fusion/10neon_and_104rutherfordium_to_114flerovium (+13)
+item	chemlib:samarium	Samarium		recipe alchemistry:dissolver×5, alchemistry:fusion×31 [alchemistry:dissolver/dusts/samarium (+35)]	58: alchemistry:compactor/samarium_dust, alchemistry:fission/samarium (+56)
+item	chemlib:samarium_dust	Samarium Dust		recipe alchemistry:compactor×1 [alchemistry:compactor/samarium_dust]	3: alchemistry:dissolver/dusts/samarium, chemlib:samarium_ingot_from_blasting_samarium_dust (+1)
+item	chemlib:samarium_ingot	Samarium Ingot		recipe blasting×1, crafting_shaped×1, crafting_shapeless×1, smelting×1 [chemlib:samarium_block_to_ingot (+3)]	3: alchemistry:dissolver/ingots/samarium, chemlib:samarium_ingot_to_block (+1)
+item	chemlib:samarium_metal_block	Samarium Block		recipe crafting_shaped×1 [chemlib:samarium_ingot_to_block]; mined chemlib:samarium_metal_block	2: alchemistry:dissolver/storage_blocks/samarium, chemlib:samarium_block_to_ingot
+item	chemlib:samarium_nugget	Samarium Nugget		recipe crafting_shapeless×1 [chemlib:samarium_ingot_to_nugget]	2: alchemistry:dissolver/nuggets/samarium, chemlib:samarium_nugget_to_ingot
+item	chemlib:samarium_plate	Samarium Plate			1: alchemistry:dissolver/plates/samarium
+item	chemlib:scandium	Scandium		recipe alchemistry:dissolver×17, alchemistry:fission×3, alchemistry:fusion×10 [alchemistry:dissolver/chiseled_deepslate (+29)]	99: alchemistry:compactor/scandium_dust, alchemistry:fission/scandium (+97)
+item	chemlib:scandium_dust	Scandium Dust		recipe alchemistry:compactor×1 [alchemistry:compactor/scandium_dust]	3: alchemistry:dissolver/dusts/scandium, chemlib:scandium_ingot_from_blasting_scandium_dust (+1)
+item	chemlib:scandium_ingot	Scandium Ingot		recipe blasting×1, crafting_shaped×1, crafting_shapeless×1, smelting×1 [chemlib:scandium_block_to_ingot (+3)]	3: alchemistry:dissolver/ingots/scandium, chemlib:scandium_ingot_to_block (+1)
+item	chemlib:scandium_metal_block	Scandium Block		recipe crafting_shaped×1 [chemlib:scandium_ingot_to_block]; mined chemlib:scandium_metal_block	2: alchemistry:dissolver/storage_blocks/scandium, chemlib:scandium_block_to_ingot
+item	chemlib:scandium_nugget	Scandium Nugget		recipe crafting_shapeless×1 [chemlib:scandium_ingot_to_nugget]	3: ae2:matter_cannon/nuggets/scandium, alchemistry:dissolver/nuggets/scandium (+1)
+item	chemlib:scandium_plate	Scandium Plate			1: alchemistry:dissolver/plates/scandium
+item	chemlib:seaborgium	Seaborgium		recipe alchemistry:fusion×53 [alchemistry:fusion/10neon_and_96curium_to_106seaborgium (+52)]	13: alchemistry:fission/seaborgium, alchemistry:fusion/10neon_and_106seaborgium_to_116livermorium (+11)
+item	chemlib:selenium	Selenium		recipe alchemistry:dissolver×15, alchemistry:fission×3, alchemistry:fusion×17 [alchemistry:dissolver/cod (+34)]	95: alchemistry:combiner/cod, alchemistry:combiner/crimson_fungus (+93)
+item	chemlib:selenium_dust	Selenium Dust			1: alchemistry:dissolver/dusts/selenium
+item	chemlib:silicon	Silicon		recipe alchemistry:dissolver×22, alchemistry:fission×3, alchemistry:fusion×7 [alchemistry:dissolver/beryl (+31)]	110: alchemistry:combiner/beryl, alchemistry:combiner/ender_pearl (+108)
+item	chemlib:silicon_dioxide	Silicon Dioxide		recipe alchemistry:combiner×1, alchemistry:dissolver×121 [alchemistry:combiner/silicon_dioxide (+121)]	20: alchemistry:combiner/amethyst_shard, alchemistry:combiner/basalt (+18)
+item	chemlib:silicon_dust	Silicon Dust			16: alchemistry:dissolver/dusts/silicon, createmetalwork:mixing/melting/molten_silicon_from_dust_from_tfmg (+14)
+item	chemlib:silver	Silver		recipe alchemistry:dissolver×18, alchemistry:fission×3, alchemistry:fusion×23 [alchemistry:dissolver/chiseled_deepslate (+43)]	73: alchemistry:compactor/silver_dust, alchemistry:fission/silver (+71)
+item	chemlib:silver_dust	Silver Dust			23: alchemistry:dissolver/dusts/silver, alltheores:crafting/electrum/alloy_blending_from_dust (+21)
+item	chemlib:silver_ingot	Silver Ingot			57: advanced_ae:eaelargeappupgrade, advanced_ae:smallappupgrade (+55)
+item	chemlib:silver_metal_block	Silver Block			13: alchemistry:dissolver/storage_blocks/silver, createmetalwork:bigcannons/melting/silver_block_from_alltheores (+11)
+item	chemlib:silver_nugget	Silver Nugget			14: ae2:matter_cannon/nuggets/silver, alchemistry:dissolver/nuggets/silver (+12)
+item	chemlib:silver_plate	Silver Plate			24: alchemistry:dissolver/plates/silver, ars_unification:crush/modern_industrialization/materials/silver/macerator/plate (+22)
+item	chemlib:sodium	Sodium		recipe alchemistry:dissolver×15, alchemistry:fission×3, alchemistry:fusion×5 [alchemistry:dissolver/dusts/sodium (+22)]	117: alchemistry:combiner/lapis_lazuli, alchemistry:combiner/sodium_bisulfate (+115)
+item	chemlib:sodium_bisulfate	Sodium Bisulfate		recipe alchemistry:combiner×1, alchemistry:dissolver×1 [alchemistry:combiner/sodium_bisulfate (+1)]	3: alchemistry:combiner/sodium_bisulfate_dust, alchemistry:compactor/sodium_bisulfate_dust (+1)
+item	chemlib:sodium_bisulfate_dust	Sodium Bisulfate Dust		recipe alchemistry:combiner×1, alchemistry:compactor×1 [alchemistry:combiner/sodium_bisulfate_dust (+1)]	1: alchemistry:dissolver/sodium_bisulfate_dust
+item	chemlib:sodium_carbonate	Sodium Carbonate		recipe alchemistry:combiner×1, alchemistry:dissolver×4 [alchemistry:combiner/sodium_carbonate (+4)]	3: alchemistry:combiner/sodium_carbonate_dust, alchemistry:compactor/sodium_carbonate_dust (+1)
+item	chemlib:sodium_carbonate_dust	Sodium Carbonate Dust		recipe alchemistry:combiner×1, alchemistry:compactor×1 [alchemistry:combiner/sodium_carbonate_dust (+1)]	1: alchemistry:dissolver/sodium_carbonate_dust
+item	chemlib:sodium_chloride	Sodium Chloride		recipe alchemistry:combiner×1, alchemistry:dissolver×1 [alchemistry:combiner/sodium_chloride (+1)]	3: alchemistry:combiner/sodium_chloride_dust, alchemistry:compactor/sodium_chloride_dust (+1)
+item	chemlib:sodium_chloride_dust	Sodium Chloride Dust		recipe alchemistry:combiner×1, alchemistry:compactor×1 [alchemistry:combiner/sodium_chloride_dust (+1)]	1: alchemistry:dissolver/sodium_chloride_dust
+item	chemlib:sodium_dust	Sodium Dust		recipe alchemistry:compactor×1 [alchemistry:compactor/sodium_dust]	13: alchemistry:dissolver/dusts/sodium, chemlib:sodium_ingot_from_blasting_sodium_dust (+11)
+item	chemlib:sodium_hydroxide	Sodium Hydroxide		recipe alchemistry:combiner×1, alchemistry:dissolver×1 [alchemistry:combiner/sodium_hydroxide (+1)]	3: alchemistry:combiner/sodium_hydroxide_dust, alchemistry:compactor/sodium_hydroxide_dust (+1)
+item	chemlib:sodium_hydroxide_dust	Sodium Hydroxide Dust		recipe alchemistry:combiner×1, alchemistry:compactor×1 [alchemistry:combiner/sodium_hydroxide_dust (+1)]	1: alchemistry:dissolver/sodium_hydroxide_dust
+item	chemlib:sodium_ingot	Sodium Ingot		recipe blasting×1, crafting_shaped×1, crafting_shapeless×1, smelting×1 [chemlib:sodium_block_to_ingot (+3)]	17: advanced_ae:eaelargeappupgrade, advanced_ae:smallappupgrade (+15)
+item	chemlib:sodium_metal_block	Sodium Block		recipe crafting_shaped×1 [chemlib:sodium_ingot_to_block]; mined chemlib:sodium_metal_block	3: alchemistry:dissolver/storage_blocks/sodium, chemlib:sodium_block_to_ingot (+1)
+item	chemlib:sodium_nitrate	Sodium Nitrate		recipe alchemistry:combiner×1, alchemistry:dissolver×1 [alchemistry:combiner/sodium_nitrate (+1)]	3: alchemistry:combiner/sodium_nitrate_dust, alchemistry:compactor/sodium_nitrate_dust (+1)
+item	chemlib:sodium_nitrate_dust	Sodium Nitrate Dust		recipe alchemistry:combiner×1, alchemistry:compactor×1 [alchemistry:combiner/sodium_nitrate_dust (+1)]	1: alchemistry:dissolver/sodium_nitrate_dust
+item	chemlib:sodium_nugget	Sodium Nugget		recipe crafting_shapeless×1 [chemlib:sodium_ingot_to_nugget]	3: ae2:matter_cannon/nuggets/sodium, alchemistry:dissolver/nuggets/sodium (+1)
+item	chemlib:sodium_oxide	Sodium Oxide		recipe alchemistry:combiner×1, alchemistry:dissolver×12 [alchemistry:combiner/sodium_oxide (+12)]	3: alchemistry:combiner/sodium_oxide_dust, alchemistry:compactor/sodium_oxide_dust (+1)
+item	chemlib:sodium_oxide_dust	Sodium Oxide Dust		recipe alchemistry:combiner×1, alchemistry:compactor×1 [alchemistry:combiner/sodium_oxide_dust (+1)]	1: alchemistry:dissolver/sodium_oxide_dust
+item	chemlib:sodium_plate	Sodium Plate			1: alchemistry:dissolver/plates/sodium
+item	chemlib:sodium_sulfate	Sodium Sulfate		recipe alchemistry:combiner×1, alchemistry:dissolver×1 [alchemistry:combiner/sodium_sulfate (+1)]	3: alchemistry:combiner/sodium_sulfate_dust, alchemistry:compactor/sodium_sulfate_dust (+1)
+item	chemlib:sodium_sulfate_dust	Sodium Sulfate Dust		recipe alchemistry:combiner×1, alchemistry:compactor×1 [alchemistry:combiner/sodium_sulfate_dust (+1)]	1: alchemistry:dissolver/sodium_sulfate_dust
+item	chemlib:starch	Starch		recipe alchemistry:combiner×1, alchemistry:dissolver×7 [alchemistry:combiner/starch (+7)]	5: alchemistry:combiner/keratin, alchemistry:combiner/potato (+3)
+item	chemlib:starch_dust	Starch Dust		recipe alchemistry:combiner×1, alchemistry:compactor×1 [alchemistry:combiner/starch_dust (+1)]	1: alchemistry:dissolver/starch_dust
+item	chemlib:strontium	Strontium		recipe alchemistry:dissolver×11, alchemistry:fission×3, alchemistry:fusion×19 [alchemistry:dissolver/dusts/strontium (+32)]	88: alchemistry:combiner/strontium_carbonate, alchemistry:combiner/strontium_chloride (+86)
+item	chemlib:strontium_carbonate	Strontium Carbonate		recipe alchemistry:combiner×1, alchemistry:dissolver×4 [alchemistry:combiner/strontium_carbonate (+4)]	5: alchemistry:combiner/redstone, alchemistry:combiner/redstone_block (+3)
+item	chemlib:strontium_carbonate_dust	Strontium Carbonate Dust		recipe alchemistry:combiner×1, alchemistry:compactor×1 [alchemistry:combiner/strontium_carbonate_dust (+1)]	1: alchemistry:dissolver/strontium_carbonate_dust
+item	chemlib:strontium_chloride	Strontium Chloride		recipe alchemistry:combiner×1, alchemistry:dissolver×1 [alchemistry:combiner/strontium_chloride (+1)]	3: alchemistry:combiner/strontium_chloride_dust, alchemistry:compactor/strontium_chloride_dust (+1)
+item	chemlib:strontium_chloride_dust	Strontium Chloride Dust		recipe alchemistry:combiner×1, alchemistry:compactor×1 [alchemistry:combiner/strontium_chloride_dust (+1)]	1: alchemistry:dissolver/strontium_chloride_dust
+item	chemlib:strontium_dust	Strontium Dust		recipe alchemistry:compactor×1, mekanism:crystallizing×1 [alchemistry:compactor/strontium_dust (+1)]	12: alchemistry:dissolver/dusts/strontium, chemlib:strontium_ingot_from_blasting_strontium_dust (+10)
+item	chemlib:strontium_hydroxide	Strontium Hydroxide		recipe alchemistry:combiner×1, alchemistry:dissolver×1 [alchemistry:combiner/strontium_hydroxide (+1)]	3: alchemistry:combiner/strontium_hydroxide_dust, alchemistry:compactor/strontium_hydroxide_dust (+1)
+item	chemlib:strontium_hydroxide_dust	Strontium Hydroxide Dust		recipe alchemistry:combiner×1, alchemistry:compactor×1 [alchemistry:combiner/strontium_hydroxide_dust (+1)]	1: alchemistry:dissolver/strontium_hydroxide_dust
+item	chemlib:strontium_ingot	Strontium Ingot		recipe blasting×1, crafting_shaped×1, crafting_shapeless×1, smelting×1 [chemlib:strontium_block_to_ingot (+3)]	3: alchemistry:dissolver/ingots/strontium, chemlib:strontium_ingot_to_block (+1)
+item	chemlib:strontium_metal_block	Strontium Block		recipe crafting_shaped×1 [chemlib:strontium_ingot_to_block]; mined chemlib:strontium_metal_block	2: alchemistry:dissolver/storage_blocks/strontium, chemlib:strontium_block_to_ingot
+item	chemlib:strontium_nitrate	Strontium Nitrate		recipe alchemistry:combiner×1, alchemistry:dissolver×1 [alchemistry:combiner/strontium_nitrate (+1)]	3: alchemistry:combiner/strontium_nitrate_dust, alchemistry:compactor/strontium_nitrate_dust (+1)
+item	chemlib:strontium_nitrate_dust	Strontium Nitrate Dust		recipe alchemistry:combiner×1, alchemistry:compactor×1 [alchemistry:combiner/strontium_nitrate_dust (+1)]	1: alchemistry:dissolver/strontium_nitrate_dust
+item	chemlib:strontium_nugget	Strontium Nugget		recipe crafting_shapeless×1 [chemlib:strontium_ingot_to_nugget]	3: ae2:matter_cannon/nuggets/strontium, alchemistry:dissolver/nuggets/strontium (+1)
+item	chemlib:strontium_oxide	Strontium Oxide		recipe alchemistry:combiner×1, alchemistry:dissolver×1 [alchemistry:combiner/strontium_oxide (+1)]	3: alchemistry:combiner/strontium_oxide_dust, alchemistry:compactor/strontium_oxide_dust (+1)
+item	chemlib:strontium_oxide_dust	Strontium Oxide Dust		recipe alchemistry:combiner×1, alchemistry:compactor×1 [alchemistry:combiner/strontium_oxide_dust (+1)]	1: alchemistry:dissolver/strontium_oxide_dust
+item	chemlib:strontium_plate	Strontium Plate			1: alchemistry:dissolver/plates/strontium
+item	chemlib:strontium_sulfate	Strontium Sulfate		recipe alchemistry:combiner×1, alchemistry:dissolver×1 [alchemistry:combiner/strontium_sulfate (+1)]	3: alchemistry:combiner/strontium_sulfate_dust, alchemistry:compactor/strontium_sulfate_dust (+1)
+item	chemlib:strontium_sulfate_dust	Strontium Sulfate Dust		recipe alchemistry:combiner×1, alchemistry:compactor×1 [alchemistry:combiner/strontium_sulfate_dust (+1)]	1: alchemistry:dissolver/strontium_sulfate_dust
+item	chemlib:sucrose	Sucrose		recipe alchemistry:combiner×1, alchemistry:dissolver×18 [alchemistry:combiner/sucrose (+18)]	17: alchemistry:combiner/apple, alchemistry:combiner/beetroot (+15)
+item	chemlib:sucrose_dust	Sucrose Dust		recipe alchemistry:combiner×1, alchemistry:compactor×1 [alchemistry:combiner/sucrose_dust (+1)]	1: alchemistry:dissolver/sucrose_dust
+item	chemlib:sulfur	Sulfur		recipe alchemistry:dissolver×51, alchemistry:fission×3, alchemistry:fusion×8 [alchemistry:dissolver/antimony_trisulfide (+61)]	142: alchemistry:combiner/antimony_trisulfide, alchemistry:combiner/arsenic_sulfide (+140)
+item	chemlib:sulfur_dioxide	Sulfur Dioxide		recipe alchemistry:atomizer×1, alchemistry:combiner×1, alchemistry:dissolver×1 [alchemistry:atomizer/sulfur_dioxide (+2)]	3: alchemistry:combiner/keratin, alchemistry:dissolver/sulfur_dioxide (+1)
+item	chemlib:sulfur_dioxide_bucket	Sulfur Dioxide Gas Bucket
+item	chemlib:sulfur_dust	Sulfur Dust			59: atomicadditions:palladium, irons_spellbooks:filling/arcane_essence (+57)
+item	chemlib:sulfur_trioxide	Sulfur Trioxide		recipe alchemistry:atomizer×1, alchemistry:combiner×1 [alchemistry:atomizer/sulfur_trioxide (+1)]	2: alchemistry:dissolver/sulfur_trioxide, alchemistry:liquifier/sulfur_trioxide
+item	chemlib:sulfur_trioxide_bucket	Sulfur Trioxide Bucket
+item	chemlib:sulfuric_acid	Sulfuric Acid		recipe alchemistry:atomizer×1, alchemistry:combiner×1 [alchemistry:atomizer/sulfuric_acid (+1)]	2: alchemistry:dissolver/sulfuric_acid, alchemistry:liquifier/sulfuric_acid
+item	chemlib:sulfuric_acid_bucket	Sulfuric Acid Bucket
+item	chemlib:tantalum	Tantalum		recipe alchemistry:dissolver×5, alchemistry:fusion×36 [alchemistry:dissolver/dusts/tantalum (+40)]	47: alchemistry:compactor/tantalum_dust, alchemistry:fission/tantalum (+45)
+item	chemlib:tantalum_dust	Tantalum Dust		recipe alchemistry:compactor×1 [alchemistry:compactor/tantalum_dust]	3: alchemistry:dissolver/dusts/tantalum, chemlib:tantalum_ingot_from_blasting_tantalum_dust (+1)
+item	chemlib:tantalum_ingot	Tantalum Ingot		recipe blasting×1, crafting_shaped×1, crafting_shapeless×1, smelting×1 [chemlib:tantalum_block_to_ingot (+3)]	3: alchemistry:dissolver/ingots/tantalum, chemlib:tantalum_ingot_to_block (+1)
+item	chemlib:tantalum_metal_block	Tantalum Block		recipe crafting_shaped×1 [chemlib:tantalum_ingot_to_block]; mined chemlib:tantalum_metal_block	2: alchemistry:dissolver/storage_blocks/tantalum, chemlib:tantalum_block_to_ingot
+item	chemlib:tantalum_nugget	Tantalum Nugget		recipe crafting_shapeless×1 [chemlib:tantalum_ingot_to_nugget]	3: ae2:matter_cannon/nuggets/tantalum, alchemistry:dissolver/nuggets/tantalum (+1)
+item	chemlib:tantalum_plate	Tantalum Plate			1: alchemistry:dissolver/plates/tantalum
+item	chemlib:technetium	Technetium		recipe alchemistry:dissolver×4, alchemistry:fission×3, alchemistry:fusion×21 [alchemistry:dissolver/granite (+27)]	76: alchemistry:fission/technetium, alchemistry:fusion/10neon_and_43technetium_to_53iodine (+74)
+item	chemlib:tellurium	Tellurium		recipe alchemistry:dissolver×1, alchemistry:fission×3, alchemistry:fusion×26 [alchemistry:dissolver/dusts/tellurium (+29)]	67: alchemistry:fission/tellurium, alchemistry:fusion/10neon_and_52tellurium_to_62samarium (+65)
+item	chemlib:tellurium_dust	Tellurium Dust			1: alchemistry:dissolver/dusts/tellurium
+item	chemlib:tennessine	Tennessine		recipe alchemistry:dissolver×1, alchemistry:fusion×58 [alchemistry:dissolver/dusts/tennessine (+58)]	2: alchemistry:fission/tennessine, alchemistry:fusion/1hydrogen_and_117tennessine_to_118oganesson
+item	chemlib:terbium	Terbium		recipe alchemistry:dissolver×17, alchemistry:fusion×32 [alchemistry:dissolver/chiseled_deepslate (+48)]	55: alchemistry:compactor/terbium_dust, alchemistry:fission/terbium (+53)
+item	chemlib:terbium_dust	Terbium Dust		recipe alchemistry:compactor×1 [alchemistry:compactor/terbium_dust]	3: alchemistry:dissolver/dusts/terbium, chemlib:terbium_ingot_from_blasting_terbium_dust (+1)
+item	chemlib:terbium_ingot	Terbium Ingot		recipe blasting×1, crafting_shaped×1, crafting_shapeless×1, smelting×1 [chemlib:terbium_block_to_ingot (+3)]	3: alchemistry:dissolver/ingots/terbium, chemlib:terbium_ingot_to_block (+1)
+item	chemlib:terbium_metal_block	Terbium Block		recipe crafting_shaped×1 [chemlib:terbium_ingot_to_block]; mined chemlib:terbium_metal_block	2: alchemistry:dissolver/storage_blocks/terbium, chemlib:terbium_block_to_ingot
+item	chemlib:terbium_nugget	Terbium Nugget		recipe crafting_shapeless×1 [chemlib:terbium_ingot_to_nugget]	2: alchemistry:dissolver/nuggets/terbium, chemlib:terbium_nugget_to_ingot
+item	chemlib:terbium_plate	Terbium Plate			1: alchemistry:dissolver/plates/terbium
+item	chemlib:thallium	Thallium		recipe alchemistry:dissolver×5, alchemistry:fusion×40 [alchemistry:dissolver/dusts/thallium (+44)]	39: alchemistry:compactor/thallium_dust, alchemistry:fission/thallium (+37)
+item	chemlib:thallium_dust	Thallium Dust		recipe alchemistry:compactor×1 [alchemistry:compactor/thallium_dust]	3: alchemistry:dissolver/dusts/thallium, chemlib:thallium_ingot_from_blasting_thallium_dust (+1)
+item	chemlib:thallium_ingot	Thallium Ingot		recipe blasting×1, crafting_shaped×1, crafting_shapeless×1, smelting×1 [chemlib:thallium_block_to_ingot (+3)]	3: alchemistry:dissolver/ingots/thallium, chemlib:thallium_ingot_to_block (+1)
+item	chemlib:thallium_metal_block	Thallium Block		recipe crafting_shaped×1 [chemlib:thallium_ingot_to_block]; mined chemlib:thallium_metal_block	2: alchemistry:dissolver/storage_blocks/thallium, chemlib:thallium_block_to_ingot
+item	chemlib:thallium_nugget	Thallium Nugget		recipe crafting_shapeless×1 [chemlib:thallium_ingot_to_nugget]	2: alchemistry:dissolver/nuggets/thallium, chemlib:thallium_nugget_to_ingot
+item	chemlib:thallium_plate	Thallium Plate			1: alchemistry:dissolver/plates/thallium
+item	chemlib:thorium	Thorium		recipe alchemistry:dissolver×9, alchemistry:fusion×45 [alchemistry:dissolver/dusts/thorium (+53)]	30: alchemistry:compactor/thorium_dust, alchemistry:fission/thorium (+28)
+item	chemlib:thorium_dust	Thorium Dust		recipe alchemistry:compactor×1 [alchemistry:compactor/thorium_dust]	10: alchemistry:dissolver/dusts/thorium, chemlib:thorium_ingot_from_blasting_thorium_dust (+8)
+item	chemlib:thorium_ingot	Thorium Ingot		recipe blasting×1, crafting_shaped×1, crafting_shapeless×1, smelting×1 [chemlib:thorium_block_to_ingot (+3)]	22: advanced_ae:eaelargeappupgrade, advanced_ae:smallappupgrade (+20)
+item	chemlib:thorium_metal_block	Thorium Block		recipe crafting_shaped×1 [chemlib:thorium_ingot_to_block]; mined chemlib:thorium_metal_block	7: alchemistry:dissolver/storage_blocks/thorium, chemlib:thorium_block_to_ingot (+5)
+item	chemlib:thorium_nugget	Thorium Nugget		recipe crafting_shapeless×1 [chemlib:thorium_ingot_to_nugget]	6: alchemistry:dissolver/nuggets/thorium, chemlib:thorium_nugget_to_ingot (+4)
+item	chemlib:thorium_plate	Thorium Plate			1: alchemistry:dissolver/plates/thorium
+item	chemlib:thulium	Thulium		recipe alchemistry:dissolver×7, alchemistry:fusion×34 [alchemistry:dissolver/dusts/thulium (+40)]	53: alchemistry:combiner/soul_sand, alchemistry:combiner/soul_soil (+51)
+item	chemlib:thulium_dust	Thulium Dust		recipe alchemistry:compactor×1 [alchemistry:compactor/thulium_dust]	3: alchemistry:dissolver/dusts/thulium, chemlib:thulium_ingot_from_blasting_thulium_dust (+1)
+item	chemlib:thulium_ingot	Thulium Ingot		recipe blasting×1, crafting_shaped×1, crafting_shapeless×1, smelting×1 [chemlib:thulium_block_to_ingot (+3)]	3: alchemistry:dissolver/ingots/thulium, chemlib:thulium_ingot_to_block (+1)
+item	chemlib:thulium_metal_block	Thulium Block		recipe crafting_shaped×1 [chemlib:thulium_ingot_to_block]; mined chemlib:thulium_metal_block	2: alchemistry:dissolver/storage_blocks/thulium, chemlib:thulium_block_to_ingot
+item	chemlib:thulium_nugget	Thulium Nugget		recipe crafting_shapeless×1 [chemlib:thulium_ingot_to_nugget]	2: alchemistry:dissolver/nuggets/thulium, chemlib:thulium_nugget_to_ingot
+item	chemlib:thulium_plate	Thulium Plate			1: alchemistry:dissolver/plates/thulium
+item	chemlib:tin	Tin		recipe alchemistry:dissolver×10, alchemistry:fission×3, alchemistry:fusion×25 [alchemistry:dissolver/diorite (+37)]	72: alchemistry:combiner/tin_oxide, alchemistry:combiner/tin_sulfate (+70)
+item	chemlib:tin_dust	Tin Dust			27: alchemistry:dissolver/dusts/tin, alltheores:crafting/lumium/alloy_blending_from_dust (+25)
+item	chemlib:tin_ingot	Tin Ingot			70: advanced_ae:eaelargeappupgrade, advanced_ae:smallappupgrade (+68)
+item	chemlib:tin_metal_block	Tin Block			7: alchemistry:dissolver/storage_blocks/tin, createmetalwork:bigcannons/melting/tin_block_from_alltheores (+5)
+item	chemlib:tin_nugget	Tin Nugget			13: ae2:matter_cannon/nuggets/tin, alchemistry:dissolver/nuggets/tin (+11)
+item	chemlib:tin_oxide	Tin Oxide		recipe alchemistry:combiner×1, alchemistry:dissolver×1 [alchemistry:combiner/tin_oxide (+1)]	3: alchemistry:combiner/tin_oxide_dust, alchemistry:compactor/tin_oxide_dust (+1)
+item	chemlib:tin_oxide_dust	Tin Oxide Dust		recipe alchemistry:combiner×1, alchemistry:compactor×1 [alchemistry:combiner/tin_oxide_dust (+1)]	1: alchemistry:dissolver/tin_oxide_dust
+item	chemlib:tin_plate	Tin Plate			21: alchemistry:dissolver/plates/tin, ars_unification:crush/modern_industrialization/materials/tin/macerator/plate (+19)
+item	chemlib:tin_sulfate	Tin Sulfate		recipe alchemistry:combiner×1, alchemistry:dissolver×1 [alchemistry:combiner/tin_sulfate (+1)]	3: alchemistry:combiner/tin_sulfate_dust, alchemistry:compactor/tin_sulfate_dust (+1)
+item	chemlib:tin_sulfate_dust	Tin Sulfate Dust		recipe alchemistry:combiner×1, alchemistry:compactor×1 [alchemistry:combiner/tin_sulfate_dust (+1)]	1: alchemistry:dissolver/tin_sulfate_dust
+item	chemlib:titanium	Titanium		recipe alchemistry:dissolver×7, alchemistry:fission×3, alchemistry:fusion×11 [alchemistry:dissolver/dusts/titanium (+20)]	100: alchemistry:combiner/nether_star, alchemistry:combiner/titanium_oxide (+98)
+item	chemlib:titanium_dust	Titanium Dust		recipe alchemistry:compactor×1 [alchemistry:compactor/titanium_dust]	13: alchemistry:dissolver/dusts/titanium, chemlib:titanium_ingot_from_blasting_titanium_dust (+11)
+item	chemlib:titanium_ingot	Titanium Ingot		recipe blasting×1, crafting_shaped×1, crafting_shapeless×1, smelting×1 [chemlib:titanium_block_to_ingot (+3)]	208: advanced_ae:eaelargeappupgrade, advanced_ae:smallappupgrade (+206)
+item	chemlib:titanium_metal_block	Titanium Block		recipe crafting_shaped×1 [chemlib:titanium_ingot_to_block]; mined chemlib:titanium_metal_block	17: alchemistry:dissolver/storage_blocks/titanium, chemlib:titanium_block_to_ingot (+15)
+item	chemlib:titanium_nugget	Titanium Nugget		recipe crafting_shapeless×1 [chemlib:titanium_ingot_to_nugget]	9: ae2:matter_cannon/nuggets/titanium, alchemistry:dissolver/nuggets/titanium (+7)
+item	chemlib:titanium_oxide	Titanium Oxide		recipe alchemistry:combiner×1, alchemistry:dissolver×14 [alchemistry:combiner/titanium_oxide (+14)]	3: alchemistry:combiner/dark_prismarine, alchemistry:compactor/black_dye (+1)
+item	chemlib:titanium_plate	Titanium Plate			104: alchemistry:dissolver/plates/titanium, ars_unification:crush/modern_industrialization/materials/titanium/macerator/plate (+102)
+item	chemlib:triglyceride	Triglyceride		recipe alchemistry:combiner×1, alchemistry:dissolver×5 [alchemistry:combiner/triglyceride (+5)]	9: alchemistry:combiner/beetroot_seeds, alchemistry:combiner/honeycomb (+7)
+item	chemlib:triglyceride_dust	Triglyceride Dust		recipe alchemistry:combiner×1, alchemistry:compactor×1 [alchemistry:combiner/triglyceride_dust (+1)]	1: alchemistry:dissolver/triglyceride_dust
+item	chemlib:tungsten	Tungsten		recipe alchemistry:dissolver×22, alchemistry:fusion×37 [alchemistry:dissolver/ancient_debris (+58)]	46: alchemistry:compactor/tungsten_dust, alchemistry:fission/tungsten (+44)
+item	chemlib:tungsten_dust	Tungsten Dust			24: alchemistry:dissolver/dusts/tungsten, celestech:triturador/otros_mods/tungsten_ore (+22)
+item	chemlib:tungsten_ingot	Tungsten Ingot			89: advanced_ae:eaelargeappupgrade, advanced_ae:smallappupgrade (+87)
+item	chemlib:tungsten_metal_block	Tungsten Block			10: alchemistry:dissolver/storage_blocks/tungsten, createmetalwork:bigcannons/melting/tungsten_block (+8)
+item	chemlib:tungsten_nugget	Tungsten Nugget			28: ae2:matter_cannon/nuggets/tungsten, alchemistry:dissolver/nuggets/tungsten (+26)
+item	chemlib:tungsten_plate	Tungsten Plate			9: alchemistry:dissolver/plates/tungsten, ars_unification:crush/modern_industrialization/materials/tungsten/macerator/plate (+7)
+item	chemlib:uranium	Uranium		recipe alchemistry:dissolver×7, alchemistry:fusion×46 [alchemistry:dissolver/amethyst_block (+52)]	28: alchemistry:compactor/uranium_dust, alchemistry:fission/uranium (+26)
+item	chemlib:uranium_dust	Uranium Dust			27: alchemistry:dissolver/dusts/uranium, alltheores:smelting/uranium/dust_blasting (+25)
+item	chemlib:uranium_ingot	Uranium Ingot			44: advanced_ae:eaelargeappupgrade, advanced_ae:smallappupgrade (+42)
+item	chemlib:uranium_metal_block	Uranium Block			7: alchemistry:dissolver/storage_blocks/uranium, createmetalwork:bigcannons/melting/uranium_block_from_alltheores (+5)
+item	chemlib:uranium_nugget	Uranium Nugget			14: ae2:matter_cannon/nuggets/uranium, alchemistry:dissolver/nuggets/uranium (+12)
+item	chemlib:uranium_plate	Uranium Plate			4: alchemistry:dissolver/plates/uranium, hephaestus:smeltery/casting/casts/plate_cast (+2)
+item	chemlib:urea	Urea		recipe alchemistry:combiner×1, alchemistry:dissolver×1 [alchemistry:combiner/urea (+1)]	3: alchemistry:combiner/urea_dust, alchemistry:compactor/urea_dust (+1)
+item	chemlib:urea_dust	Urea Dust		recipe alchemistry:combiner×1, alchemistry:compactor×1 [alchemistry:combiner/urea_dust (+1)]	1: alchemistry:dissolver/urea_dust
+item	chemlib:vanadium	Vanadium		recipe alchemistry:dissolver×8, alchemistry:fission×3, alchemistry:fusion×11 [alchemistry:dissolver/dusts/vanadium (+21)]	97: alchemistry:compactor/vanadium_dust, alchemistry:fission/vanadium (+95)
+item	chemlib:vanadium_dust	Vanadium Dust		recipe alchemistry:compactor×1 [alchemistry:compactor/vanadium_dust]	4: alchemistry:dissolver/dusts/vanadium, chemlib:vanadium_ingot_from_blasting_vanadium_dust (+2)
+item	chemlib:vanadium_ingot	Vanadium Ingot		recipe blasting×1, crafting_shaped×1, crafting_shapeless×1, smelting×1 [chemlib:vanadium_block_to_ingot (+3)]	3: alchemistry:dissolver/ingots/vanadium, chemlib:vanadium_ingot_to_block (+1)
+item	chemlib:vanadium_metal_block	Vanadium Block		recipe crafting_shaped×1 [chemlib:vanadium_ingot_to_block]; mined chemlib:vanadium_metal_block	2: alchemistry:dissolver/storage_blocks/vanadium, chemlib:vanadium_block_to_ingot
+item	chemlib:vanadium_nugget	Vanadium Nugget		recipe crafting_shapeless×1 [chemlib:vanadium_ingot_to_nugget]	3: ae2:matter_cannon/nuggets/vanadium, alchemistry:dissolver/nuggets/vanadium (+1)
+item	chemlib:vanadium_plate	Vanadium Plate			1: alchemistry:dissolver/plates/vanadium
+item	chemlib:water	Water		recipe alchemistry:atomizer×1, alchemistry:combiner×1, alchemistry:dissolver×31 [alchemistry:atomizer/water (+32)]	14: alchemistry:combiner/dirt, alchemistry:combiner/grass_block (+12)
+item	chemlib:xenon	Xenon		recipe alchemistry:atomizer×1, alchemistry:dissolver×1, alchemistry:fission×3, alchemistry:fusion×27 (+1) [alchemistry:atomizer/xenon (+32)]	67: alchemistry:fission/xenon, alchemistry:fusion/10neon_and_54xenon_to_64gadolinium (+65)
+item	chemlib:xenon_bucket	Xenon Gas Bucket
+item	chemlib:xenon_lamp_block	Xenon Lamp		recipe crafting_shaped×1 [chemlib:xenon_lamp_block]; mined chemlib:xenon_lamp_block
+item	chemlib:ytterbium	Ytterbium		recipe alchemistry:dissolver×5, alchemistry:fusion×35 [alchemistry:dissolver/dusts/ytterbium (+39)]	50: alchemistry:compactor/ytterbium_dust, alchemistry:fission/ytterbium (+48)
+item	chemlib:ytterbium_dust	Ytterbium Dust		recipe alchemistry:compactor×1 [alchemistry:compactor/ytterbium_dust]	3: alchemistry:dissolver/dusts/ytterbium, chemlib:ytterbium_ingot_from_blasting_ytterbium_dust (+1)
+item	chemlib:ytterbium_ingot	Ytterbium Ingot		recipe blasting×1, crafting_shaped×1, crafting_shapeless×1, smelting×1 [chemlib:ytterbium_block_to_ingot (+3)]	3: alchemistry:dissolver/ingots/ytterbium, chemlib:ytterbium_ingot_to_block (+1)
+item	chemlib:ytterbium_metal_block	Ytterbium Block		recipe crafting_shaped×1 [chemlib:ytterbium_ingot_to_block]; mined chemlib:ytterbium_metal_block	2: alchemistry:dissolver/storage_blocks/ytterbium, chemlib:ytterbium_block_to_ingot
+item	chemlib:ytterbium_nugget	Ytterbium Nugget		recipe crafting_shapeless×1 [chemlib:ytterbium_ingot_to_nugget]	2: alchemistry:dissolver/nuggets/ytterbium, chemlib:ytterbium_nugget_to_ingot
+item	chemlib:ytterbium_plate	Ytterbium Plate			1: alchemistry:dissolver/plates/ytterbium
+item	chemlib:yttrium	Yttrium		recipe alchemistry:dissolver×17, alchemistry:fission×3, alchemistry:fusion×19 [alchemistry:dissolver/chiseled_deepslate (+38)]	81: alchemistry:compactor/yttrium_dust, alchemistry:fission/yttrium (+79)
+item	chemlib:yttrium_dust	Yttrium Dust		recipe alchemistry:compactor×1, mekanism:crystallizing×1 [alchemistry:compactor/yttrium_dust (+1)]	8: alchemistry:dissolver/dusts/yttrium, chemlib:yttrium_ingot_from_blasting_yttrium_dust (+6)
+item	chemlib:yttrium_ingot	Yttrium Ingot		recipe blasting×1, crafting_shaped×1, crafting_shapeless×1, smelting×1 [chemlib:yttrium_block_to_ingot (+3)]	18: advanced_ae:eaelargeappupgrade, advanced_ae:smallappupgrade (+16)
+item	chemlib:yttrium_metal_block	Yttrium Block		recipe crafting_shaped×1 [chemlib:yttrium_ingot_to_block]; mined chemlib:yttrium_metal_block	3: alchemistry:dissolver/storage_blocks/yttrium, chemlib:yttrium_block_to_ingot (+1)
+item	chemlib:yttrium_nugget	Yttrium Nugget		recipe crafting_shapeless×1 [chemlib:yttrium_ingot_to_nugget]	3: ae2:matter_cannon/nuggets/yttrium, alchemistry:dissolver/nuggets/yttrium (+1)
+item	chemlib:yttrium_plate	Yttrium Plate			1: alchemistry:dissolver/plates/yttrium
+item	chemlib:zinc	Zinc		recipe alchemistry:dissolver×12, alchemistry:fission×3, alchemistry:fusion×15 [alchemistry:dissolver/dusts/zinc (+29)]	96: alchemistry:combiner/zinc_carbonate, alchemistry:combiner/zinc_hydroxide (+94)
+item	chemlib:zinc_carbonate	Zinc Carbonate		recipe alchemistry:combiner×1, alchemistry:dissolver×1 [alchemistry:combiner/zinc_carbonate (+1)]	3: alchemistry:combiner/zinc_carbonate_dust, alchemistry:compactor/zinc_carbonate_dust (+1)
+item	chemlib:zinc_carbonate_dust	Zinc Carbonate Dust		recipe alchemistry:combiner×1, alchemistry:compactor×1 [alchemistry:combiner/zinc_carbonate_dust (+1)]	1: alchemistry:dissolver/zinc_carbonate_dust
+item	chemlib:zinc_dust	Zinc Dust			18: alchemistry:dissolver/dusts/zinc, alltheores:crafting/brass/alloy_blending_from_dust (+16)
+item	chemlib:zinc_hydroxide	Zinc Hydroxide		recipe alchemistry:combiner×1, alchemistry:dissolver×1 [alchemistry:combiner/zinc_hydroxide (+1)]	3: alchemistry:combiner/zinc_hydroxide_dust, alchemistry:compactor/zinc_hydroxide_dust (+1)
+item	chemlib:zinc_hydroxide_dust	Zinc Hydroxide Dust		recipe alchemistry:combiner×1, alchemistry:compactor×1 [alchemistry:combiner/zinc_hydroxide_dust (+1)]	1: alchemistry:dissolver/zinc_hydroxide_dust
+item	chemlib:zinc_ingot	Zinc Ingot			81: advanced_ae:eaelargeappupgrade, advanced_ae:smallappupgrade (+79)
+item	chemlib:zinc_metal_block	Zinc Block			10: alchemistry:dissolver/storage_blocks/zinc, create:crafting/materials/zinc_ingot_from_decompacting (+8)
+item	chemlib:zinc_nitrate	Zinc Nitrate		recipe alchemistry:combiner×1, alchemistry:dissolver×1 [alchemistry:combiner/zinc_nitrate (+1)]	3: alchemistry:combiner/zinc_nitrate_dust, alchemistry:compactor/zinc_nitrate_dust (+1)
+item	chemlib:zinc_nitrate_dust	Zinc Nitrate Dust		recipe alchemistry:combiner×1, alchemistry:compactor×1 [alchemistry:combiner/zinc_nitrate_dust (+1)]	1: alchemistry:dissolver/zinc_nitrate_dust
+item	chemlib:zinc_nugget	Zinc Nugget			30: ae2:matter_cannon/nuggets/zinc, alchemistry:dissolver/nuggets/zinc (+28)
+item	chemlib:zinc_oxide	Zinc Oxide		recipe alchemistry:combiner×1, alchemistry:dissolver×11 [alchemistry:combiner/zinc_oxide (+11)]	3: alchemistry:combiner/zinc_oxide_dust, alchemistry:compactor/zinc_oxide_dust (+1)
+item	chemlib:zinc_oxide_dust	Zinc Oxide Dust		recipe alchemistry:combiner×1, alchemistry:compactor×1 [alchemistry:combiner/zinc_oxide_dust (+1)]	1: alchemistry:dissolver/zinc_oxide_dust
+item	chemlib:zinc_plate	Zinc Plate			84: alchemistry:dissolver/plates/zinc, createaddition:crafting/capacitor_1 (+82)
+item	chemlib:zinc_sulfate	Zinc Sulfate		recipe alchemistry:combiner×1, alchemistry:dissolver×1 [alchemistry:combiner/zinc_sulfate (+1)]	3: alchemistry:combiner/zinc_sulfate_dust, alchemistry:compactor/zinc_sulfate_dust (+1)
+item	chemlib:zinc_sulfate_dust	Zinc Sulfate Dust		recipe alchemistry:combiner×1, alchemistry:compactor×1 [alchemistry:combiner/zinc_sulfate_dust (+1)]	1: alchemistry:dissolver/zinc_sulfate_dust
+item	chemlib:zinc_sulfide	Zinc Sulfide		recipe alchemistry:combiner×1, alchemistry:dissolver×1 [alchemistry:combiner/zinc_sulfide (+1)]	3: alchemistry:combiner/zinc_sulfide_dust, alchemistry:compactor/zinc_sulfide_dust (+1)
+item	chemlib:zinc_sulfide_dust	Zinc Sulfide Dust		recipe alchemistry:combiner×1, alchemistry:compactor×1 [alchemistry:combiner/zinc_sulfide_dust (+1)]	1: alchemistry:dissolver/zinc_sulfide_dust
+item	chemlib:zirconium	Zirconium		recipe alchemistry:dissolver×18, alchemistry:fission×3, alchemistry:fusion×20 [alchemistry:dissolver/chiseled_stone_bricks (+40)]	80: alchemistry:compactor/zirconium_dust, alchemistry:fission/zirconium (+78)
+item	chemlib:zirconium_dust	Zirconium Dust		recipe alchemistry:compactor×1 [alchemistry:compactor/zirconium_dust]	5: alchemistry:dissolver/dusts/zirconium, chemlib:zirconium_ingot_from_blasting_zirconium_dust (+3)
+item	chemlib:zirconium_ingot	Zirconium Ingot		recipe blasting×1, crafting_shaped×1, crafting_shapeless×1, smelting×1 [chemlib:zirconium_block_to_ingot (+3)]	27: advanced_ae:eaelargeappupgrade, advanced_ae:smallappupgrade (+25)
+item	chemlib:zirconium_metal_block	Zirconium Block		recipe crafting_shaped×1 [chemlib:zirconium_ingot_to_block]; mined chemlib:zirconium_metal_block	4: alchemistry:dissolver/storage_blocks/zirconium, chemlib:zirconium_block_to_ingot (+2)
+item	chemlib:zirconium_nugget	Zirconium Nugget		recipe crafting_shapeless×1 [chemlib:zirconium_ingot_to_nugget]	12: ae2:matter_cannon/nuggets/zirconium, alchemistry:dissolver/nuggets/zirconium (+10)
+item	chemlib:zirconium_plate	Zirconium Plate			1: alchemistry:dissolver/plates/zirconium

@@ -1,0 +1,9 @@
+kind	id	name	stats	obtain	used_in
+item	familiarslib:familiar_camera	Familiar Camera		recipe crafting_shaped×1 [familiarslib:familiar_camera]
+item	familiarslib:familiar_compendium	Familiar Compendium		recipe crafting_shapeless×1 [familiarslib:familiar_compendium]
+item	familiarslib:familiar_egg	Familiar Egg		recipe alshanex_familiars:ritual_recipe×10 [alshanex_familiars:ritual_recipes/archmage_shard (+9)]
+item	familiarslib:familiar_photo	Familiar Photo
+item	familiarslib:familiar_storage	Familiar House		recipe crafting_shaped×1 [familiarslib:familiar_storage]; mined familiarslib:familiar_storage
+item	familiarslib:identity_vessel	Identity Vessel		recipe alshanex_familiars:ritual_recipe×2 [alshanex_familiars:ritual_recipes/duplicate_identity_vessel (+1)]	1: alshanex_familiars:ritual_recipes/duplicate_identity_vessel
+item	familiarslib:pet_bed	Familiar Bed		recipe crafting_shaped×1 [familiarslib:familiar_bed]; mined familiarslib:pet_bed	1: familiarslib:familiar_storage
+item	familiarslib:shrinking_station	Shrinking Station		recipe crafting_shaped×1 [familiarslib:shrinking_station]; mined familiarslib:shrinking_station

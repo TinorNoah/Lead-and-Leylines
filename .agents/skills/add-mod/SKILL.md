@@ -29,7 +29,8 @@ Needs an approved file from `minecraft-modding`. No approval, no install.
 1. Hand-edit `docs/installed/catalog.toml`: category, group, blurb, tags. Rules: [MAINTENANCE.md](../../../docs/installed/MAINTENANCE.md). Then `python3 scripts/installed_catalog.py`.
 2. `docs/mods/manifest.md` is generated, so never edit it by hand. Close the game, run `python3 scripts/update_prism.py` to fetch the new jars, then `python3 scripts/mod_inventory.py --write`. It reads the catalog, so do step 1 first.
 3. Add the reason to the matching decision log in `docs/mods/`. Add to `rules.md` only for a new ban, pin, side, or must-keep config.
-4. `update-changelog` if players will notice.
+4. Mod reference, for an add, an update, or a removal, dependencies included. Follow [MAINTENANCE.md](../../../docs/installed/MAINTENANCE.md#mod-reference): `python3 scripts/mod_reference.py check` names the pages, you update them from the code, then `stamp` those paths and `index`.
+5. `update-changelog` if players will notice.
 
 ## Check
 
@@ -38,6 +39,7 @@ CI is disabled, so these are the only checks:
 ```bash
 python3 scripts/installed_catalog.py --check
 python3 scripts/mod_inventory.py --check
+python3 scripts/mod_reference.py check
 python3 scripts/mod_inventory.py --audit
 ```
 

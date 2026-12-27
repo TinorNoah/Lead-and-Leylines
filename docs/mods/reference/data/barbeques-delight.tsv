@@ -1,0 +1,34 @@
+kind	id	name	stats	obtain	used_in
+item	barbequesdelight:barbeque_sauce	Barbeque Sauce	durability 16
+item	barbequesdelight:basin	Ingredients Basin		recipe stonecutting×1 [barbequesdelight:basin_from_logs_stonecutting]; mined barbequesdelight:basin
+item	barbequesdelight:bibimbap	Bibimbap	nutrition 16, saturation 22.4	recipe barbequesdelight:combine×1 [barbequesdelight:bibimbap]
+item	barbequesdelight:buffalo_sauce	Buffalo Sauce	durability 16
+item	barbequesdelight:burnt_skewer	Burnt Skewer	nutrition 4, saturation 1.6
+item	barbequesdelight:chili_powder	Chili Powder	durability 64
+item	barbequesdelight:cumin_powder	Cumin Powder	durability 64
+item	barbequesdelight:grill	Grill		recipe crafting_shaped×1 [barbequesdelight:grill]; mined barbequesdelight:grill
+item	barbequesdelight:grilled_beef_skewer	Grilled Beef Skewer	nutrition 8, saturation 11.2	recipe barbequesdelight:grilling×1 [barbequesdelight:recipes/grilling/grilled_beef_skewer]
+item	barbequesdelight:grilled_chicken_skewer	Grilled Chicken Skewer	nutrition 7, saturation 9.8	recipe barbequesdelight:grilling×1 [barbequesdelight:recipes/grilling/grilled_chicken_skewer]
+item	barbequesdelight:grilled_cod_skewer	Grilled Cod Skewer	nutrition 7, saturation 14	recipe barbequesdelight:grilling×1 [barbequesdelight:recipes/grilling/grilled_cod_skewer]
+item	barbequesdelight:grilled_lamb_skewer	Grilled Lamb Skewer	nutrition 12, saturation 19.2	recipe barbequesdelight:grilling×1 [barbequesdelight:recipes/grilling/grilled_lamb_skewer]
+item	barbequesdelight:grilled_mushroom_skewer	Grilled Mushroom Skewer	nutrition 6, saturation 4.8	recipe barbequesdelight:grilling×1 [barbequesdelight:recipes/grilling/grilled_mushroom_skewer]
+item	barbequesdelight:grilled_pork_sausage_skewer	Grilled Pork Sausage Skewer	nutrition 8, saturation 11.2	recipe barbequesdelight:grilling×1 [barbequesdelight:recipes/grilling/grilled_pork_sausage_skewer]
+item	barbequesdelight:grilled_potato_skewer	Grilled Potato Skewer	nutrition 6, saturation 7.2	recipe barbequesdelight:grilling×1 [barbequesdelight:recipes/grilling/grilled_potato_skewer]
+item	barbequesdelight:grilled_rabbit_skewer	Grilled Rabbit Skewer	nutrition 10, saturation 16	recipe barbequesdelight:grilling×1 [barbequesdelight:recipes/grilling/grilled_rabbit_skewer]
+item	barbequesdelight:grilled_salmon_skewer	Grilled Salmon Skewer	nutrition 7, saturation 14	recipe barbequesdelight:grilling×1 [barbequesdelight:recipes/grilling/grilled_salmon_skewer]
+item	barbequesdelight:grilled_vegetable_skewer	Grilled Vegetable Skewer	nutrition 5, saturation 5	recipe barbequesdelight:grilling×1 [barbequesdelight:recipes/grilling/grilled_vegetable_skewer]
+item	barbequesdelight:honey_mustard_sauce	Honey Mustard Sauce	durability 16
+item	barbequesdelight:kebab_sandwich	Kebab Sandwich	nutrition 14, saturation 19.6	recipe barbequesdelight:combine×1 [barbequesdelight:kebab_sandwich]
+item	barbequesdelight:kebab_wrap	Kebab Wrap	nutrition 8, saturation 11.2	recipe barbequesdelight:combine×1 [barbequesdelight:kebab_wrap]
+item	barbequesdelight:pepper_powder	Pepper Powder	durability 64
+item	barbequesdelight:raw_beef_skewer	Raw Beef Skewer		recipe barbequesdelight:skewering×1 [barbequesdelight:recipes/skewering/raw_beef_skewer]	1: barbequesdelight:recipes/grilling/grilled_beef_skewer
+item	barbequesdelight:raw_chicken_skewer	Raw Chicken Skewer		recipe barbequesdelight:skewering×1 [barbequesdelight:recipes/skewering/raw_chicken_skewer]	1: barbequesdelight:recipes/grilling/grilled_chicken_skewer
+item	barbequesdelight:raw_cod_skewer	Raw Cod Skewer		recipe barbequesdelight:skewering×1 [barbequesdelight:recipes/skewering/raw_cod_skewer]	1: barbequesdelight:recipes/grilling/grilled_cod_skewer
+item	barbequesdelight:raw_lamb_skewer	Raw Lamb Skewer		recipe barbequesdelight:skewering×1 [barbequesdelight:recipes/skewering/raw_lamb_skewer]	1: barbequesdelight:recipes/grilling/grilled_lamb_skewer
+item	barbequesdelight:raw_mushroom_skewer	Raw Mushroom Skewer		recipe barbequesdelight:skewering×1 [barbequesdelight:recipes/skewering/raw_mushroom_skewer]	1: barbequesdelight:recipes/grilling/grilled_mushroom_skewer
+item	barbequesdelight:raw_pork_sausage_skewer	Raw Pork Sausage Skewer		recipe barbequesdelight:skewering×1 [barbequesdelight:recipes/skewering/raw_pork_sausage_skewer]	1: barbequesdelight:recipes/grilling/grilled_pork_sausage_skewer
+item	barbequesdelight:raw_potato_skewer	Raw Potato Skewer		recipe barbequesdelight:skewering×1 [barbequesdelight:recipes/skewering/raw_potato_skewer]	1: barbequesdelight:recipes/grilling/grilled_potato_skewer
+item	barbequesdelight:raw_rabbit_skewer	Raw Rabbit Skewer		recipe barbequesdelight:skewering×1 [barbequesdelight:recipes/skewering/raw_rabbit_skewer]	1: barbequesdelight:recipes/grilling/grilled_rabbit_skewer
+item	barbequesdelight:raw_salmon_skewer	Raw Salmon Skewer		recipe barbequesdelight:skewering×1 [barbequesdelight:recipes/skewering/raw_salmon_skewer]	1: barbequesdelight:recipes/grilling/grilled_salmon_skewer
+item	barbequesdelight:raw_vegetable_skewer	Raw Vegetable Skewer		recipe barbequesdelight:skewering×1 [barbequesdelight:recipes/skewering/raw_vegetable_skewer]	1: barbequesdelight:recipes/grilling/grilled_vegetable_skewer
+item	barbequesdelight:tray	Tray		recipe stonecutting×1 [barbequesdelight:tray_from_logs_stonecutting]; mined barbequesdelight:tray

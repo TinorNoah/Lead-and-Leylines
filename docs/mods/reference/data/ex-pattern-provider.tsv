@@ -1,0 +1,76 @@
+kind	id	name	stats	obtain	used_in
+item	extendedae:active_formation_plane	ME Active Formation Plane		recipe extendedae:crystal_assembler×1 [extendedae:assembler/active_formation_plane]
+item	extendedae:assembler_matrix_crafter	Assembler Matrix Craft Core		recipe extendedae:crystal_assembler×1, molecularmanipulator:matter_fabrication×1 [extendedae:assembler/assembler_matrix_crafter (+1)]; mined extendedae:assembler_matrix_crafter	4: molecularmanipulator:assembler_matrix_molecular_core, molecularmanipulator:molecular_center_controller (+2)
+item	extendedae:assembler_matrix_frame	Assembler Matrix Frame		recipe crafting_shaped×1, molecularmanipulator:matter_fabrication×1 [extendedae:assembler_matrix_frame (+1)]; mined extendedae:assembler_matrix_frame	2: molecularmanipulator:molecular_center_casing, molecularmanipulator:research/sequence_array
+item	extendedae:assembler_matrix_glass	Assembler Matrix Glass		recipe crafting_shaped×1 [extendedae:assembler_matrix_glass]; mined extendedae:assembler_matrix_glass	1: molecularmanipulator:molecular_center_glass
+item	extendedae:assembler_matrix_pattern	Assembler Matrix Pattern Core		recipe extendedae:crystal_assembler×1, molecularmanipulator:matter_fabrication×1 [extendedae:assembler/assembler_matrix_pattern (+1)]; mined extendedae:assembler_matrix_pattern	2: molecularmanipulator:molecular_center_controller, molecularmanipulator:research/sequence_array
+item	extendedae:assembler_matrix_speed	Assembler Matrix Speed Core		recipe extendedae:crystal_assembler×1, molecularmanipulator:matter_fabrication×1 [extendedae:assembler/assembler_matrix_speed (+1)]; mined extendedae:assembler_matrix_speed	5: molecularmanipulator:assembler_matrix_molecular_core, molecularmanipulator:molecular_center_coil (+3)
+item	extendedae:assembler_matrix_wall	Assembler Matrix Wall		recipe crafting_shaped×1, molecularmanipulator:matter_fabrication×1 [extendedae:assembler_matrix_wall (+1)]; mined extendedae:assembler_matrix_wall	7: extendedae:assembler/assembler_matrix_crafter, extendedae:assembler/assembler_matrix_pattern (+5)
+item	extendedae:caner	ME Canner		recipe extendedae:crystal_assembler×1 [extendedae:assembler/caner]; mined extendedae:caner
+item	extendedae:circuit_cutter	Circuit Slicer		recipe extendedae:crystal_assembler×2 [ae_universal_press:circuitcutter (+1)]; mined extendedae:circuit_cutter	2: mekanism_utilities:crafting/machine/chemical_cutter_eae, molecularmanipulator:research/eae_materials
+item	extendedae:concurrent_processor	Concurrent Processor		recipe ae2:inscriber×1, extendedae:crystal_assembler×1, mekanism_utilities:small_digital_assembler×1, mekmm:pressing×1 (+3) [extendedae:assembler/concurrent_processor (+7)]	30: advanced_ae:eaelargeappupgrade, advanced_ae:eaequantumaccel (+28)
+item	extendedae:concurrent_processor_press	Inscriber Concurrent Press		recipe extendedae:crystal_assembler×1 [extendedae:assembler/concurrent_press]	4: ae_universal_press:circuitcutter, extendedae:assembler/circuit_cutter (+2)
+item	extendedae:concurrent_processor_print	Printed Concurrent Circuit		recipe ae2:inscriber×2, ars_unification:press×1, extendedae:circuit_cutter×1, mekanism_utilities:chemical_cut×1 (+3) [ae_universal_press:concurrentprint (+8)]	5: extendedae:assembler/concurrent_processor, extendedae:inscriber/concurrent_process (+3)
+item	extendedae:config_modifier	Config Modifier		recipe crafting_shaped×1 [extendedae:config_modifier]
+item	extendedae:crystal_assembler	Crystal Assembler		recipe crafting_shaped×1 [extendedae:crystal_assembler]; mined extendedae:crystal_assembler	2: mekanism_utilities:crafting/machine/small_digital_assembler_eae, molecularmanipulator:research/eae_materials
+item	extendedae:crystal_fixer	Crystal Fixer		recipe extendedae:crystal_assembler×1 [extendedae:assembler/crystal_fixer]; mined extendedae:crystal_fixer
+item	extendedae:drive_upgrade	Drive Upgrade		recipe crafting_shapeless×1 [extendedae:ex_drive_upgrade]
+item	extendedae:entro_block	Entro Block		recipe crafting_shaped×1 [extendedae:entro_block]; mined extendedae:entro_block	5: extendedae:cutter/concurrent_processor, extendedae:entro_block_unpack (+3)
+item	extendedae:entro_budding_fully	Budding Fully Entroized Fluix		recipe extendedae:crystal_fixer×1 [extendedae:fixer/entro_mostly]
+item	extendedae:entro_budding_half	Budding Half Entroized Fluix		recipe extendedae:crystal_fixer×1 [extendedae:fixer/entro_hardly]	1: extendedae:fixer/entro_half
+item	extendedae:entro_budding_hardly	Budding Hardly Entroized Fluix			1: extendedae:fixer/entro_hardly
+item	extendedae:entro_budding_mostly	Budding Mostly Entroized Fluix		recipe extendedae:crystal_assembler×1, extendedae:crystal_fixer×1 [extendedae:assembler/budding (+1)]	1: extendedae:fixer/entro_mostly
+item	extendedae:entro_cluster	Entro Cluster		mined extendedae:entro_cluster
+item	extendedae:entro_cluster_large	Large Entro Bud		mined extendedae:entro_cluster_large
+item	extendedae:entro_cluster_medium	Medium Entro Bud		mined extendedae:entro_cluster_medium
+item	extendedae:entro_cluster_small	Small Entro Bud		mined extendedae:entro_cluster_small
+item	extendedae:entro_crystal	Entro Crystal		recipe advanced_ae:reaction×1, ae2:transform×1, crafting_shaped×1, crafting_shapeless×2 (+4) [advanced_ae:entrocrystal (+11)]; mined extendedae:entro_cluster	16: ae_universal_press:concurrentprint, ars_unification:crush/oritech/pulverizer/compat/extendedae/entrodust (+14)
+item	extendedae:entro_dust	Entro Dust		recipe ae2:inscriber×1, ars_nouveau:crush×2, mekanism:crushing×2, molecularmanipulator:matter_fabrication×1 (+2) [ars_unification:crush/mekanism_utilities/processing/entro/dust/from_clump (+7)]; mined extendedae:entro_budding_fully, extendedae:entro_budding_half (+2)	9: advanced_ae:entrocrystal, advanced_ae:entroingot (+7)
+item	extendedae:entro_ingot	Entro Infused Ingot		recipe advanced_ae:reaction×1, ae2:transform×1, extendedae:crystal_assembler×1, mekanism_utilities:small_digital_reaction_chamber×1 (+1) [advanced_ae:entroingot (+4)]	26: advanced_ae:eaelargeappupgrade, advanced_ae:smallappupgrade (+24)
+item	extendedae:entro_seed	Entro Seed		recipe crafting_shapeless×1 [extendedae:entro_seed]	1: extendedae:assembler/budding
+item	extendedae:entro_shard	Entro Shard		mined extendedae:entro_cluster_large, extendedae:entro_cluster_medium (+1)	1: extendedae:entro_recycle
+item	extendedae:ex_charger	Extended Charger		recipe extendedae:crystal_assembler×1 [extendedae:assembler/ex_charger]; mined extendedae:ex_charger
+item	extendedae:ex_drive	ME Extended Drive		recipe extendedae:crystal_assembler×1 [extendedae:assembler/ex_drive]; mined extendedae:ex_drive	1: extendedae:ex_drive_upgrade
+item	extendedae:ex_export_bus_part	ME Extended Export Bus		recipe extendedae:crystal_assembler×1 [extendedae:assembler/ex_export_bus]	3: extendedae:assembler/active_formation_plane, extendedae:ex_bus_upgrade_alt (+1)
+item	extendedae:ex_import_bus_part	ME Extended Import Bus		recipe extendedae:crystal_assembler×1 [extendedae:assembler/ex_import_bus]	2: extendedae:assembler/smart_annihilation_plane, extendedae:ex_bus_upgrade
+item	extendedae:ex_inscriber	Extended Inscriber		recipe extendedae:crystal_assembler×1 [extendedae:assembler/ex_inscriber]; mined extendedae:ex_inscriber
+item	extendedae:ex_interface	ME Extended Interface		recipe crafting_shapeless×1, extendedae:crystal_assembler×1 [extendedae:assembler/ex_interface (+1)]; mined extendedae:ex_interface	3: applied_oritech:me_extended_interface_addon, applied_oritech:me_extended_interface_core (+1)
+item	extendedae:ex_interface_part	ME Extended Interface		recipe crafting_shapeless×1 [extendedae:ex_interface_part]	1: extendedae:ex_interface_alt
+item	extendedae:ex_io_port	ME Extended IO Port		recipe extendedae:crystal_assembler×1 [extendedae:assembler/ex_io_port]; mined extendedae:ex_io_port
+item	extendedae:ex_molecular_assembler	Extended Molecular Assembler		recipe extendedae:crystal_assembler×1, molecularmanipulator:matter_fabrication×1 [extendedae:assembler/ex_molecular_assembler (+1)]; mined extendedae:ex_molecular_assembler	4: extendedae:assembler/assembler_matrix_crafter, molecularmanipulator:fabrication/research_materials/extendedae/assembler_matrix_crafter (+2)
+item	extendedae:ex_pattern_access_part	ME Extended Pattern Access Terminal		recipe extendedae:crystal_assembler×1 [extendedae:assembler/ex_pattern_access_terminal]	2: extendedae:ex_pattern_access_terminal_upgrade, extendedae:wireless_ex_pat
+item	extendedae:ex_pattern_provider	ME Extended Pattern Provider		recipe crafting_shapeless×1, extendedae:crystal_assembler×1, molecularmanipulator:matter_fabrication×1 [extendedae:assembler/ex_pattern_provider (+2)]; mined extendedae:ex_pattern_provider	6: advanced_ae:eaeadvpatpro, applied_oritech:me_extended_pattern_core (+4)
+item	extendedae:ex_pattern_provider_part	ME Extended Pattern Provider		recipe crafting_shapeless×1 [extendedae:ex_pattern_provider_part]	1: extendedae:ex_pattern_provider_alt
+item	extendedae:fishbig	Fishbig		recipe crafting_shaped×1 [extendedae:fishbig]; mined extendedae:fishbig	1: extendedae:cutter/fishbig_destroy
+item	extendedae:infinity_cobblestone_cell	ME Infinity Cobblestone Cell		recipe crafting_shaped×1 [extendedae:cobblestone_cell]
+item	extendedae:infinity_water_cell	ME Infinity Water Cell		recipe crafting_shaped×1 [extendedae:water_cell]
+item	extendedae:ingredient_buffer	ME Ingredient Buffer		recipe crafting_shaped×1 [extendedae:ingredient_buffer]; mined extendedae:ingredient_buffer	2: extendedae:assembler/caner, extendedae:assembler/oversize_interface
+item	extendedae:interface_upgrade	Interface Upgrade		recipe crafting_shapeless×1 [extendedae:ex_interface_upgrade]
+item	extendedae:io_bus_upgrade	Import/Export Bus Upgrade		recipe crafting_shapeless×2 [extendedae:ex_bus_upgrade (+1)]
+item	extendedae:machine_frame	Extended Machine Frame		recipe crafting_shaped×2, molecularmanipulator:matter_fabrication×1 [extendedae:machine_frame (+2)]; mined extendedae:machine_frame	9: ae_universal_press:circuitcutter, extendedae:assembler/caner (+7)
+item	extendedae:mddyue	MDDyue		recipe crafting_shaped×1 [extendedae:mddyue]; mined extendedae:mddyue	1: extendedae:cutter/mddyue_destroy
+item	extendedae:me_packing_tape	ME Packing Tape	durability 64	recipe crafting_shaped×1 [extendedae:tape]
+item	extendedae:mod_export_bus	ME Mod Export Bus		recipe crafting_shaped×1 [extendedae:mod_export_bus]
+item	extendedae:mod_storage_bus	ME Mod Storage Bus		recipe crafting_shaped×1 [extendedae:mod_storage_bus]
+item	extendedae:oversize_interface	ME Oversize Interface		recipe crafting_shapeless×1, extendedae:crystal_assembler×1 [extendedae:assembler/oversize_interface (+1)]; mined extendedae:oversize_interface	1: extendedae:oversize_interface_part
+item	extendedae:oversize_interface_part	ME Oversize Interface		recipe crafting_shapeless×1 [extendedae:oversize_interface_part]	1: extendedae:oversize_interface_alt
+item	extendedae:package	Packaged Device
+item	extendedae:pattern_modifier	Pattern Modifier		recipe crafting_shaped×1 [extendedae:pattern_modifier]
+item	extendedae:pattern_provider_upgrade	Pattern Provider Upgrade		recipe crafting_shapeless×1 [extendedae:ex_pattern_provider_upgrade]
+item	extendedae:pattern_terminal_upgrade	Pattern Access Terminal Upgrade		recipe crafting_shapeless×1 [extendedae:ex_pattern_access_terminal_upgrade]
+item	extendedae:precise_export_bus	ME Precise Export Bus		recipe crafting_shaped×1 [extendedae:precise_export_bus]
+item	extendedae:precise_storage_bus	ME Precise Storage Bus		recipe crafting_shaped×1 [extendedae:precise_storage_bus]
+item	extendedae:quartz_blend	Quartz Blend		recipe crafting_shapeless×2 [extendedae:quartz_blend (+1)]	4: extendedae:blasting/quartz_blend, extendedae:mek/quartz_blend (+2)
+item	extendedae:silicon_block	Block of Silicon		recipe crafting_shaped×1 [extendedae:silicon_block]; mined extendedae:silicon_block	8: alchemistry:dissolver/storage_blocks/silicon, createmetalwork:bigcannons/melting/silicon_block_from_tfmg (+6)
+item	extendedae:smart_annihilation_plane	ME Smart Annihilation Plane		recipe extendedae:crystal_assembler×1 [extendedae:assembler/smart_annihilation_plane]
+item	extendedae:tag_export_bus	ME Tag Export Bus		recipe crafting_shaped×1 [extendedae:tag_export_bus]
+item	extendedae:tag_storage_bus	ME Tag Storage Bus		recipe crafting_shaped×1 [extendedae:tag_storage_bus]
+item	extendedae:threshold_export_bus	ME Threshold Export Bus		recipe crafting_shaped×1 [extendedae:threshold_export_bus]
+item	extendedae:threshold_level_emitter	ME Threshold Level Emitter		recipe crafting_shaped×1 [extendedae:threshold_level_emitter]
+item	extendedae:vacuum_interface	ME Vacuum Interface		recipe extendedae:crystal_assembler×1 [extendedae:vacuum_interface]; mined extendedae:vacuum_interface
+item	extendedae:void_cell	ME Void Cell		recipe crafting_shaped×1 [extendedae:void_cell]
+item	extendedae:wireless_connect	ME Wireless Connector		recipe extendedae:crystal_assembler×1, molecularmanipulator:matter_fabrication×1 [extendedae:assembler/wireless_connector (+1)]; mined extendedae:wireless_connect	2: extendedae:assembler/wireless_hub, molecularmanipulator:fabrication/research_materials/extendedae/wireless_hub
+item	extendedae:wireless_connector_upgrade	Wireless Connector Upgrade		recipe crafting_shapeless×1 [extendedae:wireless_hub_upgrade]
+item	extendedae:wireless_ex_pat	Wireless Extended Pattern Access Terminal		recipe crafting_shaped×1 [extendedae:wireless_ex_pat]	4: extendedae:u_terminal/upgrade, extendedae:u_terminal/xa (+2)
+item	extendedae:wireless_hub	ME Wireless Hub		recipe extendedae:crystal_assembler×1, molecularmanipulator:matter_fabrication×1 [extendedae:assembler/wireless_hub (+1)]; mined extendedae:wireless_hub	3: extendedae:wireless_hub_upgrade, molecularmanipulator:molecular_center_controller (+1)
+item	extendedae:wireless_tool	ME Wireless Setup Kit		recipe extendedae:crystal_assembler×1 [extendedae:assembler/wireless_kit]

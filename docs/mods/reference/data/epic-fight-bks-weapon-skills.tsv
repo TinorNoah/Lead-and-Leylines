@@ -1,0 +1,287 @@
+kind	id	name	stats	obtain	used_in
+entity-other	bks_weapon_arts:beam	Beam	misc
+entity-other	bks_weapon_arts:spike	Stone Shard	misc
+entity-other	bks_weapon_arts:surge	Energy Surge	misc
+entity-other	bks_weapon_arts:vfx	Weapon Art Effect	misc
+item	bks_weapon_arts:art_scroll	Art Scroll		loot minecraft:chests/abandoned_mineshaft, minecraft:chests/ancient_city, minecraft:chests/bastion_treasure (+16)
+item	bks_weapon_arts:blood_essence	Blood Essence		loot minecraft:chests/woodland_mansion
+item	bks_weapon_arts:dark_essence	Dark Essence		loot minecraft:chests/ancient_city
+item	bks_weapon_arts:field_guide	Weapon Skills Field Guide		recipe crafting_shapeless×1 [bks_weapon_arts:field_guide]
+item	bks_weapon_arts:fire_essence	Fire Essence		loot minecraft:chests/nether_bridge
+item	bks_weapon_arts:frenzy_essence	Frenzy Essence
+item	bks_weapon_arts:frost_essence	Frost Essence		loot minecraft:chests/igloo_chest
+item	bks_weapon_arts:glintstone_essence	Glintstone Essence		loot minecraft:chests/abandoned_mineshaft
+item	bks_weapon_arts:holy_essence	Holy Essence		loot minecraft:chests/desert_pyramid
+item	bks_weapon_arts:material_essence	Material Essence		recipe crafting_shapeless×1 [bks_weapon_arts:essence/material_essence]
+item	bks_weapon_arts:meteoric_essence	Meteoric Essence		loot minecraft:chests/end_city_treasure
+item	bks_weapon_arts:occult_essence	Occult Essence		loot minecraft:chests/stronghold_library
+item	bks_weapon_arts:poison_essence	Poison Essence		loot minecraft:chests/jungle_temple
+item	bks_weapon_arts:spectral_greatsword	Spectral Greatsword
+item	bks_weapon_arts:storm_essence	Storm Essence		loot minecraft:chests/pillager_outpost
+item	bks_weapon_arts:velvet_essence	Velvet Essence
+skill	bks_weapon_arts:alabaster_lords_pull	Alabaster Lords Pull		registry epicfight:skill
+skill	bks_weapon_arts:ancient_lightning_spear	Ancient Lightning Spear		registry epicfight:skill
+skill	bks_weapon_arts:angels_wings	Angels Wings		registry epicfight:skill
+skill	bks_weapon_arts:black_flame_tornado	Black Flame Tornado		registry epicfight:skill
+skill	bks_weapon_arts:blade_of_death	Blade of Death		registry epicfight:skill
+skill	bks_weapon_arts:blinkbolt_long_hafted_axe	Blinkbolt: Long-hafted Axe		registry epicfight:skill
+skill	bks_weapon_arts:blinkbolt_twinaxe	Blinkbolt: Twinaxe		registry epicfight:skill
+skill	bks_weapon_arts:bloodblade_dance	Bloodblade Dance		registry epicfight:skill
+skill	bks_weapon_arts:bloodboon_ritual	Bloodboon Ritual		registry epicfight:skill
+skill	bks_weapon_arts:bloodhound_finesse	Bloodhound's Finesse		registry epicfight:skill
+skill	bks_weapon_arts:bloody_slash	Bloody Slash		registry epicfight:skill
+skill	bks_weapon_arts:carian_grandeur	Carian Grandeur		registry epicfight:skill
+skill	bks_weapon_arts:carian_piercer	Carian Piercer		registry epicfight:skill
+skill	bks_weapon_arts:carian_sovereignty	Carian Sovereignty		registry epicfight:skill
+skill	bks_weapon_arts:champions_charge	Champions Charge		registry epicfight:skill
+skill	bks_weapon_arts:charge_1	Charge Forth		registry epicfight:skill
+skill	bks_weapon_arts:corpse_piler	Corpse Piler		registry epicfight:skill
+skill	bks_weapon_arts:corpse_wax_cutter	Corpse Wax Cutter		registry epicfight:skill
+skill	bks_weapon_arts:crucible_wings	Crucible Wings		registry epicfight:skill
+skill	bks_weapon_arts:cursed_blood_slice	Cursed-Blood Slice		registry epicfight:skill
+skill	bks_weapon_arts:dancers_grace	Dancers Grace		registry epicfight:skill
+skill	bks_weapon_arts:darkness	Darkness		registry epicfight:skill
+skill	bks_weapon_arts:death_flare	Death Flare		registry epicfight:skill
+skill	bks_weapon_arts:demonic_flare	Demonic Flare		registry epicfight:skill
+skill	bks_weapon_arts:destined_death	Destined Death		registry epicfight:skill
+skill	bks_weapon_arts:devonias_vortex	Devonia’s Vortex		registry epicfight:skill
+skill	bks_weapon_arts:divine_beast_frost_stomp	Divine Beast Frost Stomp		registry epicfight:skill
+skill	bks_weapon_arts:divine_beast_frost_stomp_early_release	Divine Beast Frost Stomp (Early Release)		registry epicfight:skill
+skill	bks_weapon_arts:divine_beast_frost_stomp_variant2	Divine Beast Frost Stomp (Variant 2)		registry epicfight:skill
+skill	bks_weapon_arts:double_slash	Double Slash		registry epicfight:skill
+skill	bks_weapon_arts:dragonwound_slash	Dragonwound Slash		registry epicfight:skill
+skill	bks_weapon_arts:dynast_finesse	Dynast's Finesse		registry epicfight:skill
+skill	bks_weapon_arts:elemental_slash	Elemental Slash		registry epicfight:skill
+skill	bks_weapon_arts:elemental_strike	Elemental Strike		registry epicfight:skill
+skill	bks_weapon_arts:elfriedes_blackflame	Elfriede's Blackflame		registry epicfight:skill
+skill	bks_weapon_arts:ember_1	Ember — Straight Sword		registry epicfight:skill
+skill	bks_weapon_arts:ember_2	Ember — Greatsword		registry epicfight:skill
+skill	bks_weapon_arts:ember_3	Ember — Paired Greatswords		registry epicfight:skill
+skill	bks_weapon_arts:eochaids_dancing_blade	Eochaid’s Dancing Blade		registry epicfight:skill
+skill	bks_weapon_arts:eruption	Eruption		registry epicfight:skill
+skill	bks_weapon_arts:establish_order	Establish Order		registry epicfight:skill
+skill	bks_weapon_arts:falling_bolt_1	Falling Bolt 1		registry epicfight:skill
+skill	bks_weapon_arts:flame_of_the_redmanes	Flame Of The Redmanes		registry epicfight:skill
+skill	bks_weapon_arts:flame_spear	Flame Spear		registry epicfight:skill
+skill	bks_weapon_arts:flaming_strike	Flaming Strike		registry epicfight:skill
+skill	bks_weapon_arts:flower_dragonbolt	Flower Dragonbolt		registry epicfight:skill
+skill	bks_weapon_arts:frenzyflame_thrust	Frenzyflame Thrust		registry epicfight:skill
+skill	bks_weapon_arts:ghostflame_ignition	Ghostflame Ignition		registry epicfight:skill
+skill	bks_weapon_arts:giant_hunt	Giant Hunt		registry epicfight:skill
+skill	bks_weapon_arts:glintstone_pebble	Glintstone Pebble		registry epicfight:skill
+skill	bks_weapon_arts:gold_breaker	Gold Breaker		registry epicfight:skill
+skill	bks_weapon_arts:golden_land	Golden Land		registry epicfight:skill
+skill	bks_weapon_arts:gravitas	Gravitas		registry epicfight:skill
+skill	bks_weapon_arts:ground_slam	Ground Slam		registry epicfight:skill
+skill	bks_weapon_arts:hoarfrost_stomp	Hoarfrost Stomp		registry epicfight:skill
+skill	bks_weapon_arts:horn_calling_storm	Horn Calling Storm		registry epicfight:skill
+skill	bks_weapon_arts:i_command_thee_kneel	I Command Thee, Kneel!		registry epicfight:skill
+skill	bks_weapon_arts:impaling_thrust	Impaling Thrust		registry epicfight:skill
+skill	bks_weapon_arts:lightning_slash	Lightning Slash		registry epicfight:skill
+skill	bks_weapon_arts:lightspeed_slash	Lightspeed Slash		registry epicfight:skill
+skill	bks_weapon_arts:lightspeed_slash_early_release	Lightspeed Slash (Early Release)		registry epicfight:skill
+skill	bks_weapon_arts:lions_claw	Lion's Claw		registry epicfight:skill
+skill	bks_weapon_arts:loretta_slash	Loretta Slash		registry epicfight:skill
+skill	bks_weapon_arts:magma_guillotine	Magma Guillotine		registry epicfight:skill
+skill	bks_weapon_arts:magma_shower	Magma Shower		registry epicfight:skill
+skill	bks_weapon_arts:messmer_assault	Messmer's Assault		registry epicfight:skill
+skill	bks_weapon_arts:miquellas_ring_of_light	Miquellas Ring Of Light		registry epicfight:skill
+skill	bks_weapon_arts:mists_of_eternal_sleep	Mists Of Eternal Sleep		registry epicfight:skill
+skill	bks_weapon_arts:moon_and_fire_stance	Moon And Fire Stance		registry epicfight:skill
+skill	bks_weapon_arts:muleta	Muleta		registry epicfight:skill
+skill	bks_weapon_arts:nebula	Nebula		registry epicfight:skill
+skill	bks_weapon_arts:needle_piercer	Needle Piercer		registry epicfight:skill
+skill	bks_weapon_arts:night_and_flame_stance	Night And Flame Stance		registry epicfight:skill
+skill	bks_weapon_arts:oath_of_vengeance	Oath Of Vengeance		registry epicfight:skill
+skill	bks_weapon_arts:onzes_line_of_stars	Onze’s Line of Stars		registry epicfight:skill
+skill	bks_weapon_arts:ordoviss_vortex	Ordovis’s Vortex		registry epicfight:skill
+skill	bks_weapon_arts:overhead_stance	Overhead Stance		registry epicfight:skill
+skill	bks_weapon_arts:palm_blast	Palm Blast		registry epicfight:skill
+skill	bks_weapon_arts:perseverance_1	Perseverance 1		registry epicfight:skill
+skill	bks_weapon_arts:piercing_fang	Piercing Fang		registry epicfight:skill
+skill	bks_weapon_arts:poisonous_mist	Poisonous Mist		registry epicfight:skill
+skill	bks_weapon_arts:prayerful_strike	Prayerful Strike		registry epicfight:skill
+skill	bks_weapon_arts:prelates_charge	Prelates Charge		registry epicfight:skill
+skill	bks_weapon_arts:promised_consort	Promised Consort		registry epicfight:skill
+skill	bks_weapon_arts:queens_black_flame	The Queen’s Black Flame		registry epicfight:skill
+skill	bks_weapon_arts:reduvia_blood_blade	Reduvia Blood Blade		registry epicfight:skill
+skill	bks_weapon_arts:regal_beastclaw	Regal Beastclaw		registry epicfight:skill
+skill	bks_weapon_arts:repeating_thrust	Repeating Thrust		registry epicfight:skill
+skill	bks_weapon_arts:revengers_blade	Revengers Blade		registry epicfight:skill
+skill	bks_weapon_arts:rolling_sparks	Rolling Sparks		registry epicfight:skill
+skill	bks_weapon_arts:rominas_purification	Rominas Purification		registry epicfight:skill
+skill	bks_weapon_arts:sacred_blade	Sacred Blade		registry epicfight:skill
+skill	bks_weapon_arts:sacred_light_and_flame	Sacred Light And Flame		registry epicfight:skill
+skill	bks_weapon_arts:sacred_lothric_light	Sacred Lothric Light		registry epicfight:skill
+skill	bks_weapon_arts:savage_claws	Savage Claws		registry epicfight:skill
+skill	bks_weapon_arts:scattershot_throw	Scattershot Throw		registry epicfight:skill
+skill	bks_weapon_arts:solitary_moon_slash	Solitary Moon Slash		registry epicfight:skill
+skill	bks_weapon_arts:spinning_gravity_thrust	Spinning Gravity Thrust		registry epicfight:skill
+skill	bks_weapon_arts:spinning_slash	Spinning Slash		registry epicfight:skill
+skill	bks_weapon_arts:square_off	Square Off		registry epicfight:skill
+skill	bks_weapon_arts:starcaller_cry	Starcaller Cry		registry epicfight:skill
+skill	bks_weapon_arts:stomp_wave_of_cinders	Stomp — Wave of Cinders		registry epicfight:skill
+skill	bks_weapon_arts:storm_assault	Storm Assault		registry epicfight:skill
+skill	bks_weapon_arts:storm_blade	Storm Blade		registry epicfight:skill
+skill	bks_weapon_arts:storm_stomp	Storm Stomp		registry epicfight:skill
+skill	bks_weapon_arts:stormcaller	Stormcaller		registry epicfight:skill
+skill	bks_weapon_arts:sword_dance	Sword Dance		registry epicfight:skill
+skill	bks_weapon_arts:takers_flames	Takers Flames		registry epicfight:skill
+skill	bks_weapon_arts:the_poison_flower_blooms_twice	The Poison Flower Blooms Twice		registry epicfight:skill
+skill	bks_weapon_arts:thunderbolt	Thunderbolt		registry epicfight:skill
+skill	bks_weapon_arts:thundercloud_form	Thundercloud Form		registry epicfight:skill
+skill	bks_weapon_arts:thundercloud_form_early_release	Thundercloud Form (Early Release)		registry epicfight:skill
+skill	bks_weapon_arts:tremendous_phalanx	Tremendous Phalanx		registry epicfight:skill
+skill	bks_weapon_arts:vacuum_slash	Vacuum Slash		registry epicfight:skill
+skill	bks_weapon_arts:vortex	Vortex		registry epicfight:skill
+skill	bks_weapon_arts:wall_of_sparks	Wall Of Sparks		registry epicfight:skill
+skill	bks_weapon_arts:waterfowl_dance	Waterfowl Dance		registry epicfight:skill
+skill	bks_weapon_arts:wave_of_destruction	Wave Of Destruction		registry epicfight:skill
+skill	bks_weapon_arts:wave_of_gold	Wave of Gold		registry epicfight:skill
+skill	bks_weapon_arts:way_of_crucible	The Way of Crucible		registry epicfight:skill
+skill	bks_weapon_arts:weed_cutter	Weed Cutter		registry epicfight:skill
+skill	bks_weapon_arts:white_light_charge	White Light Charge		registry epicfight:skill
+skill	bks_weapon_arts:wild_strikes	Wild Strikes		registry epicfight:skill
+skill	bks_weapon_arts:wind_wheel	Wind Wheel		registry epicfight:skill
+skill	bks_weapon_arts:wing_stance	Wing Stance		registry epicfight:skill
+skill	bks_weapon_arts:witching_hour_slash	Witching Hour Slash		registry epicfight:skill
+skill	bks_weapon_arts:wolf_assault	Wolf Assault		registry epicfight:skill
+spell	bks_weapon_arts:alabaster_lords_pull	Alabaster Lords Pull		registry irons_spellbooks:spells
+spell	bks_weapon_arts:ancient_lightning_spear	Ancient Lightning Spear		registry irons_spellbooks:spells
+spell	bks_weapon_arts:angels_wings	Angels Wings		registry irons_spellbooks:spells
+spell	bks_weapon_arts:black_flame_tornado	Black Flame Tornado		registry irons_spellbooks:spells
+spell	bks_weapon_arts:blade_of_death	Blade of Death		registry irons_spellbooks:spells
+spell	bks_weapon_arts:blinkbolt_long_hafted_axe	Blinkbolt: Long-hafted Axe		registry irons_spellbooks:spells
+spell	bks_weapon_arts:blinkbolt_twinaxe	Blinkbolt: Twinaxe		registry irons_spellbooks:spells
+spell	bks_weapon_arts:bloodblade_dance	Bloodblade Dance		registry irons_spellbooks:spells
+spell	bks_weapon_arts:bloodboon_ritual	Bloodboon Ritual		registry irons_spellbooks:spells
+spell	bks_weapon_arts:bloodhound_finesse	Bloodhound's Finesse		registry irons_spellbooks:spells
+spell	bks_weapon_arts:bloody_slash	Bloody Slash		registry irons_spellbooks:spells
+spell	bks_weapon_arts:carian_grandeur	Carian Grandeur		registry irons_spellbooks:spells
+spell	bks_weapon_arts:carian_piercer	Carian Piercer		registry irons_spellbooks:spells
+spell	bks_weapon_arts:carian_sovereignty	Carian Sovereignty		registry irons_spellbooks:spells
+spell	bks_weapon_arts:champions_charge	Champions Charge		registry irons_spellbooks:spells
+spell	bks_weapon_arts:charge_1	Charge Forth		registry irons_spellbooks:spells
+spell	bks_weapon_arts:colossus_slayer			registry irons_spellbooks:spells
+spell	bks_weapon_arts:corpse_piler	Corpse Piler		registry irons_spellbooks:spells
+spell	bks_weapon_arts:corpse_wax_cutter	Corpse Wax Cutter		registry irons_spellbooks:spells
+spell	bks_weapon_arts:crucible_wings	Crucible Wings		registry irons_spellbooks:spells
+spell	bks_weapon_arts:cursed_blood_slice	Cursed-Blood Slice		registry irons_spellbooks:spells
+spell	bks_weapon_arts:dancers_grace	Dancers Grace		registry irons_spellbooks:spells
+spell	bks_weapon_arts:darkness	Darkness		registry irons_spellbooks:spells
+spell	bks_weapon_arts:death_flare	Death Flare		registry irons_spellbooks:spells
+spell	bks_weapon_arts:demonic_flare	Demonic Flare		registry irons_spellbooks:spells
+spell	bks_weapon_arts:destined_death	Destined Death		registry irons_spellbooks:spells
+spell	bks_weapon_arts:devonias_vortex	Devonia’s Vortex		registry irons_spellbooks:spells
+spell	bks_weapon_arts:divine_beast_frost_stomp	Divine Beast Frost Stomp		registry irons_spellbooks:spells
+spell	bks_weapon_arts:divine_beast_frost_stomp_early_release	Divine Beast Frost Stomp (Early Release)		registry irons_spellbooks:spells
+spell	bks_weapon_arts:divine_beast_frost_stomp_variant2	Divine Beast Frost Stomp (Variant 2)		registry irons_spellbooks:spells
+spell	bks_weapon_arts:double_slash	Double Slash		registry irons_spellbooks:spells
+spell	bks_weapon_arts:dragonwound_slash	Dragonwound Slash		registry irons_spellbooks:spells
+spell	bks_weapon_arts:dynast_finesse	Dynast's Finesse		registry irons_spellbooks:spells
+spell	bks_weapon_arts:elemental_slash	Elemental Slash		registry irons_spellbooks:spells
+spell	bks_weapon_arts:elemental_strike	Elemental Strike		registry irons_spellbooks:spells
+spell	bks_weapon_arts:elfriedes_blackflame	Elfriede's Blackflame		registry irons_spellbooks:spells
+spell	bks_weapon_arts:ember_1	Ember — Straight Sword		registry irons_spellbooks:spells
+spell	bks_weapon_arts:ember_2	Ember — Greatsword		registry irons_spellbooks:spells
+spell	bks_weapon_arts:ember_3	Ember — Paired Greatswords		registry irons_spellbooks:spells
+spell	bks_weapon_arts:eochaids_dancing_blade	Eochaid’s Dancing Blade		registry irons_spellbooks:spells
+spell	bks_weapon_arts:epicfight.dancing_edge	Dancing Edge		registry irons_spellbooks:spells
+spell	bks_weapon_arts:epicfight.grasping_spire	Grasping Spire		registry irons_spellbooks:spells
+spell	bks_weapon_arts:epicfight.heartpiercer	Heartpiercer		registry irons_spellbooks:spells
+spell	bks_weapon_arts:epicfight.sharp_stab	Sharp Stab		registry irons_spellbooks:spells
+spell	bks_weapon_arts:epicfight.sweeping_edge	Sweeping Edge		registry irons_spellbooks:spells
+spell	bks_weapon_arts:epicfight.the_guillotine	The Guillotine		registry irons_spellbooks:spells
+spell	bks_weapon_arts:epicfight.wrathful_lighting	Wrathful Lighting		registry irons_spellbooks:spells
+spell	bks_weapon_arts:eruption	Eruption		registry irons_spellbooks:spells
+spell	bks_weapon_arts:establish_order	Establish Order		registry irons_spellbooks:spells
+spell	bks_weapon_arts:falling_bolt_1	Falling Bolt 1		registry irons_spellbooks:spells
+spell	bks_weapon_arts:flame_of_the_redmanes	Flame Of The Redmanes		registry irons_spellbooks:spells
+spell	bks_weapon_arts:flame_spear	Flame Spear		registry irons_spellbooks:spells
+spell	bks_weapon_arts:flaming_strike	Flaming Strike		registry irons_spellbooks:spells
+spell	bks_weapon_arts:flower_dragonbolt	Flower Dragonbolt		registry irons_spellbooks:spells
+spell	bks_weapon_arts:frenzyflame_thrust	Frenzyflame Thrust		registry irons_spellbooks:spells
+spell	bks_weapon_arts:ghostflame_ignition	Ghostflame Ignition		registry irons_spellbooks:spells
+spell	bks_weapon_arts:giant_hunt	Giant Hunt		registry irons_spellbooks:spells
+spell	bks_weapon_arts:glintstone_pebble	Glintstone Pebble		registry irons_spellbooks:spells
+spell	bks_weapon_arts:gold_breaker	Gold Breaker		registry irons_spellbooks:spells
+spell	bks_weapon_arts:golden_land	Golden Land		registry irons_spellbooks:spells
+spell	bks_weapon_arts:gravitas	Gravitas		registry irons_spellbooks:spells
+spell	bks_weapon_arts:ground_slam	Ground Slam		registry irons_spellbooks:spells
+spell	bks_weapon_arts:hoarfrost_stomp	Hoarfrost Stomp		registry irons_spellbooks:spells
+spell	bks_weapon_arts:horn_calling_storm	Horn Calling Storm		registry irons_spellbooks:spells
+spell	bks_weapon_arts:i_command_thee_kneel	I Command Thee, Kneel!		registry irons_spellbooks:spells
+spell	bks_weapon_arts:impaling_thrust	Impaling Thrust		registry irons_spellbooks:spells
+spell	bks_weapon_arts:katana_stance	Katana Stance		registry irons_spellbooks:spells
+spell	bks_weapon_arts:lightning_slash	Lightning Slash		registry irons_spellbooks:spells
+spell	bks_weapon_arts:lightspeed_slash	Lightspeed Slash		registry irons_spellbooks:spells
+spell	bks_weapon_arts:lightspeed_slash_early_release	Lightspeed Slash (Early Release)		registry irons_spellbooks:spells
+spell	bks_weapon_arts:lions_claw	Lion's Claw		registry irons_spellbooks:spells
+spell	bks_weapon_arts:loretta_slash	Loretta Slash		registry irons_spellbooks:spells
+spell	bks_weapon_arts:magma_guillotine	Magma Guillotine		registry irons_spellbooks:spells
+spell	bks_weapon_arts:magma_shower	Magma Shower		registry irons_spellbooks:spells
+spell	bks_weapon_arts:messmer_assault	Messmer's Assault		registry irons_spellbooks:spells
+spell	bks_weapon_arts:miquellas_ring_of_light	Miquellas Ring Of Light		registry irons_spellbooks:spells
+spell	bks_weapon_arts:mists_of_eternal_sleep	Mists Of Eternal Sleep		registry irons_spellbooks:spells
+spell	bks_weapon_arts:moon_and_fire_stance	Moon And Fire Stance		registry irons_spellbooks:spells
+spell	bks_weapon_arts:moonknight_stance			registry irons_spellbooks:spells
+spell	bks_weapon_arts:muleta	Muleta		registry irons_spellbooks:spells
+spell	bks_weapon_arts:nebula	Nebula		registry irons_spellbooks:spells
+spell	bks_weapon_arts:needle_piercer	Needle Piercer		registry irons_spellbooks:spells
+spell	bks_weapon_arts:night_and_flame_stance	Night And Flame Stance		registry irons_spellbooks:spells
+spell	bks_weapon_arts:oath_of_vengeance	Oath Of Vengeance		registry irons_spellbooks:spells
+spell	bks_weapon_arts:onzes_line_of_stars	Onze’s Line of Stars		registry irons_spellbooks:spells
+spell	bks_weapon_arts:ordoviss_vortex	Ordovis’s Vortex		registry irons_spellbooks:spells
+spell	bks_weapon_arts:overhead_stance	Overhead Stance		registry irons_spellbooks:spells
+spell	bks_weapon_arts:palm_blast	Palm Blast		registry irons_spellbooks:spells
+spell	bks_weapon_arts:perseverance_1	Perseverance 1		registry irons_spellbooks:spells
+spell	bks_weapon_arts:piercing_fang	Piercing Fang		registry irons_spellbooks:spells
+spell	bks_weapon_arts:poisonous_mist	Poisonous Mist		registry irons_spellbooks:spells
+spell	bks_weapon_arts:prayerful_strike	Prayerful Strike		registry irons_spellbooks:spells
+spell	bks_weapon_arts:prelates_charge	Prelates Charge		registry irons_spellbooks:spells
+spell	bks_weapon_arts:promised_consort	Promised Consort		registry irons_spellbooks:spells
+spell	bks_weapon_arts:queens_black_flame	The Queen’s Black Flame		registry irons_spellbooks:spells
+spell	bks_weapon_arts:reduvia_blood_blade	Reduvia Blood Blade		registry irons_spellbooks:spells
+spell	bks_weapon_arts:regal_beastclaw	Regal Beastclaw		registry irons_spellbooks:spells
+spell	bks_weapon_arts:repeating_thrust	Repeating Thrust		registry irons_spellbooks:spells
+spell	bks_weapon_arts:revengers_blade	Revengers Blade		registry irons_spellbooks:spells
+spell	bks_weapon_arts:rolling_sparks	Rolling Sparks		registry irons_spellbooks:spells
+spell	bks_weapon_arts:rominas_purification	Rominas Purification		registry irons_spellbooks:spells
+spell	bks_weapon_arts:sacred_blade	Sacred Blade		registry irons_spellbooks:spells
+spell	bks_weapon_arts:sacred_light_and_flame	Sacred Light And Flame		registry irons_spellbooks:spells
+spell	bks_weapon_arts:sacred_lothric_light	Sacred Lothric Light		registry irons_spellbooks:spells
+spell	bks_weapon_arts:savage_claws	Savage Claws		registry irons_spellbooks:spells
+spell	bks_weapon_arts:scattershot_throw	Scattershot Throw		registry irons_spellbooks:spells
+spell	bks_weapon_arts:solitary_moon_slash	Solitary Moon Slash		registry irons_spellbooks:spells
+spell	bks_weapon_arts:spinning_gravity_thrust	Spinning Gravity Thrust		registry irons_spellbooks:spells
+spell	bks_weapon_arts:spinning_slash	Spinning Slash		registry irons_spellbooks:spells
+spell	bks_weapon_arts:square_off	Square Off		registry irons_spellbooks:spells
+spell	bks_weapon_arts:stance	Greatsword Stance		registry irons_spellbooks:spells
+spell	bks_weapon_arts:starcaller_cry	Starcaller Cry		registry irons_spellbooks:spells
+spell	bks_weapon_arts:stomp	Stomp		registry irons_spellbooks:spells
+spell	bks_weapon_arts:stomp_wave_of_cinders	Stomp: Fire Surge		registry irons_spellbooks:spells
+spell	bks_weapon_arts:storm_assault	Storm Assault		registry irons_spellbooks:spells
+spell	bks_weapon_arts:storm_blade	Storm Blade		registry irons_spellbooks:spells
+spell	bks_weapon_arts:storm_stomp	Storm Stomp		registry irons_spellbooks:spells
+spell	bks_weapon_arts:stormcaller	Stormcaller		registry irons_spellbooks:spells
+spell	bks_weapon_arts:sword_dance	Sword Dance		registry irons_spellbooks:spells
+spell	bks_weapon_arts:takers_flames	Takers Flames		registry irons_spellbooks:spells
+spell	bks_weapon_arts:the_poison_flower_blooms_twice	The Poison Flower Blooms Twice		registry irons_spellbooks:spells
+spell	bks_weapon_arts:thunderbolt	Thunderbolt		registry irons_spellbooks:spells
+spell	bks_weapon_arts:thundercloud_form	Thundercloud Form		registry irons_spellbooks:spells
+spell	bks_weapon_arts:thundercloud_form_early_release	Thundercloud Form (Early Release)		registry irons_spellbooks:spells
+spell	bks_weapon_arts:tremendous_phalanx	Tremendous Phalanx		registry irons_spellbooks:spells
+spell	bks_weapon_arts:vacuum_slash	Vacuum Slash		registry irons_spellbooks:spells
+spell	bks_weapon_arts:vortex	Vortex		registry irons_spellbooks:spells
+spell	bks_weapon_arts:wall_of_sparks	Wall Of Sparks		registry irons_spellbooks:spells
+spell	bks_weapon_arts:waterfowl_dance	Waterfowl Dance		registry irons_spellbooks:spells
+spell	bks_weapon_arts:wave_of_destruction	Wave Of Destruction		registry irons_spellbooks:spells
+spell	bks_weapon_arts:wave_of_gold	Wave of Gold		registry irons_spellbooks:spells
+spell	bks_weapon_arts:way_of_crucible	The Way of Crucible		registry irons_spellbooks:spells
+spell	bks_weapon_arts:weed_cutter	Weed Cutter		registry irons_spellbooks:spells
+spell	bks_weapon_arts:white_light_charge	White Light Charge		registry irons_spellbooks:spells
+spell	bks_weapon_arts:wild_strikes	Wild Strikes		registry irons_spellbooks:spells
+spell	bks_weapon_arts:wind_wheel	Wind Wheel		registry irons_spellbooks:spells
+spell	bks_weapon_arts:wing_stance	Wing Stance		registry irons_spellbooks:spells
+spell	bks_weapon_arts:witching_hour_slash	Witching Hour Slash		registry irons_spellbooks:spells
+spell	bks_weapon_arts:wolf_assault	Wolf Assault		registry irons_spellbooks:spells

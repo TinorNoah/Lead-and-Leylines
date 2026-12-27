@@ -1,0 +1,200 @@
+kind	id	name	stats	obtain	used_in
+entity-other	stevescarts:cake	entity.stevescarts.cake	misc
+entity-other	stevescarts:modular_cart	Modular Cart	misc
+item	stevescarts:blockactivator	Module Toggler		recipe crafting_shaped×1 [stevescarts:block/module_toggler]; mined stevescarts:blockactivator
+item	stevescarts:blockadvdetector	Advanced Detector Rail		recipe crafting_shaped×1 [stevescarts:blockadvdetector]; mined stevescarts:blockadvdetector
+item	stevescarts:blockcargomanager	Cargo Manager		recipe crafting_shaped×1 [stevescarts:block/cargo_manager]; mined stevescarts:blockcargomanager
+item	stevescarts:blockcartassembler	Cart Assembler		recipe crafting_shaped×1 [stevescarts:block/cart_assembler]; mined stevescarts:blockcartassembler
+item	stevescarts:blockdistributor	External Distributor		recipe crafting_shaped×1 [stevescarts:block/external_distributor]; mined stevescarts:blockdistributor	1: stevescarts:upgrade/manager_bridge
+item	stevescarts:blockjunction	Junction Rail		recipe crafting_shaped×1 [stevescarts:block/junction_rail]; mined stevescarts:blockjunction
+item	stevescarts:blockliquidmanager	Liquid Manager		recipe crafting_shaped×1 [stevescarts:block/liquid_manager]; mined stevescarts:blockliquidmanager
+item	stevescarts:component_advanced_pcb	Advanced PCB		recipe crafting_shaped×1 [stevescarts:component/component_advanced_pcb]	21: stevescarts:block/module_toggler, stevescarts:component/component_blank_upgrade (+19)
+item	stevescarts:component_advanced_solar_panel	Advanced Solar Panel		recipe crafting_shaped×2 [stevescarts:component/component_adv_solar_panel_1 (+1)]	1: stevescarts:module/compact_solar_engine
+item	stevescarts:component_basket	Basket		recipe crafting_shaped×1 [stevescarts:component/component_basket]
+item	stevescarts:component_birch_log	Birch Log			1: stevescarts:component/component_log_planks_birch
+item	stevescarts:component_birch_twig	Birch Twig			1: stevescarts:component/component_twig_sticks
+item	stevescarts:component_blade_arm	Blade Arm		recipe crafting_shaped×1 [stevescarts:component/component_blade_arm]	1: stevescarts:module/lawn_mower
+item	stevescarts:component_blank_upgrade	Blank Upgrade		recipe crafting_shaped×1 [stevescarts:component/component_blank_upgrade]	15: stevescarts:upgrade/batteries, stevescarts:upgrade/c02_friendly (+13)
+item	stevescarts:component_blue_pigment	Blue Pigment		recipe crafting_shaped×1 [stevescarts:component/component_blue_pigment]
+item	stevescarts:component_burning_easter_egg	Burning Easter Egg		recipe crafting_shaped×1 [stevescarts:component/component_burning_easter_egg]
+item	stevescarts:component_chest_lock	Chest Lock		recipe crafting_shaped×2 [stevescarts:component/component_chest_lock_1 (+1)]	5: stevescarts:module/extreme_melter, stevescarts:module/front_chests (+3)
+item	stevescarts:component_chest_pane	Chest Pane		recipe crafting_shaped×1 [stevescarts:component/component_chest_pane]	7: stevescarts:component/component_huge_chest_pane, stevescarts:component/component_iron_pane (+5)
+item	stevescarts:component_chocolate_easter_egg	Chocolate Easter Egg		recipe crafting_shaped×1 [stevescarts:component/component_chocolate_easter_egg]
+item	stevescarts:component_cleaning_core	Cleaning Core		recipe crafting_shaped×1 [stevescarts:component/component_cleaning_core]	1: stevescarts:module/cleaning_machine
+item	stevescarts:component_cleaning_fan	Cleaning Fan		recipe crafting_shaped×1 [stevescarts:component/component_cleaning_fan]	3: stevescarts:component/component_cleaning_core, stevescarts:component/component_liquid_cleaning_core (+1)
+item	stevescarts:component_cleaning_tube	Cleaning Tube		recipe crafting_shaped×1 [stevescarts:component/component_cleaning_tube]	2: stevescarts:component/component_cleaning_core, stevescarts:module/cleaning_machine
+item	stevescarts:component_dynamic_pane	Dynamic Pane		recipe crafting_shaped×2 [stevescarts:component/component_dynamic_pane_1 (+1)]	2: stevescarts:component/component_huge_dynamic_pane, stevescarts:component/component_large_dynamic_pane
+item	stevescarts:component_dynamite	Dynamite		recipe crafting_shaped×1 [stevescarts:component/component_dynamite]	1: stevescarts:module/dynamite_carrier
+item	stevescarts:component_empty_disk	Empty Disk		recipe crafting_shaped×1 [stevescarts:component/component_empty_disk]	6: stevescarts:module/crop_nether_wart, stevescarts:module/detector_animal (+4)
+item	stevescarts:component_enhanced_galgadorian_metal	Enhanced Galgadorian Metal		recipe crafting_shaped×1, smelting×1 [stevescarts:block/enhanced_galgadorian_ingot (+1)]	2: stevescarts:block/enhanced_galgadorian_block, stevescarts:module/galgadorian_drill
+item	stevescarts:component_entity_analyzer	Entity Analyzer		recipe crafting_shaped×1 [stevescarts:component/component_entity_analyzer]	1: stevescarts:module/adv_shooter
+item	stevescarts:component_entity_scanner	Entity Scanner		recipe crafting_shaped×1 [stevescarts:component/component_entity_scanner]	1: stevescarts:module/adv_shooter
+item	stevescarts:component_explosive_easter_egg	Explosive Easter Egg		recipe crafting_shaped×1 [stevescarts:component/component_explosive_easter_egg]
+item	stevescarts:component_eye_of_galgador	Eye of Galgador		recipe crafting_shaped×1 [stevescarts:component/component_eye_of_galgador]	4: stevescarts:component/component_lump_of_galgador, stevescarts:module/ore_extractor (+2)
+item	stevescarts:component_fuse	Fuse		recipe crafting_shaped×1 [stevescarts:component/component_fuse]	2: stevescarts:component/component_dynamite, stevescarts:module/firework_display
+item	stevescarts:component_galgadorian_metal	Galgadorian Metal		recipe crafting_shaped×1, smelting×1 [stevescarts:block/galgadorian_ingot (+1)]	11: stevescarts:component/component_galgadorian_saw_blade, stevescarts:component/component_galgadorian_wheels (+9)
+item	stevescarts:component_galgadorian_saw_blade	Galgadorian Saw Blade		recipe crafting_shaped×1 [stevescarts:component/component_galgadorian_saw_blade]	1: stevescarts:module/galgadorian_wood_cutter_1
+item	stevescarts:component_galgadorian_wheels	Galgadorian Wheels		recipe crafting_shaped×1 [stevescarts:component/component_galgadorian_wheels]	1: stevescarts:module/galgadorian_hull
+item	stevescarts:component_glass_o_magic	Glass o'Magic		recipe crafting_shaped×1 [stevescarts:component/component_glass_o_magic]	1: stevescarts:module/invisibility_core
+item	stevescarts:component_glistering_easter_egg	Glistering Easter Egg		recipe crafting_shaped×1 [stevescarts:component/component_glistering_easter_egg]
+item	stevescarts:component_graphical_interface	Graphical Interface		recipe crafting_shaped×1 [stevescarts:component/component_graphical_interface]	1: stevescarts:module/adv_control_system
+item	stevescarts:component_green_pigment	Green Pigment		recipe crafting_shaped×1 [stevescarts:component/component_green_pigment]
+item	stevescarts:component_green_wrapping_paper	Green Wrapping Paper
+item	stevescarts:component_hardened_mesh	Hardened Mesh		recipe crafting_shaped×1 [stevescarts:component/component_hardened_mesh]	2: stevescarts:component/component_stabilized_metal, stevescarts:module/hardened_drill
+item	stevescarts:component_hardened_saw_blade	Hardened Saw Blade		recipe crafting_shaped×1 [stevescarts:component/component_hardened_saw_blade]	1: stevescarts:module/hardened_wood_cutter_1
+item	stevescarts:component_huge_chest_pane	Huge Chest Pane		recipe crafting_shaped×1 [stevescarts:component/component_huge_chest_pane]	2: stevescarts:module/side_chests, stevescarts:module/top_chests
+item	stevescarts:component_huge_dynamic_pane	Huge Dynamic Pane		recipe crafting_shaped×1 [stevescarts:component/component_huge_dynamic_pane]
+item	stevescarts:component_huge_iron_pane	Huge Iron Pane		recipe crafting_shaped×1 [stevescarts:component/component_huge_iron_pane]	1: stevescarts:block/cargo_manager
+item	stevescarts:component_huge_sctank_pane	Huge Tank Pane		recipe crafting_shaped×1 [stevescarts:component/component_huge_tank_pane]	4: stevescarts:module/advanced_tank, stevescarts:module/open_tank (+2)
+item	stevescarts:component_iron_blade	Iron Blade		recipe crafting_shaped×1 [stevescarts:component/component_iron_blade]	1: stevescarts:component/component_blade_arm
+item	stevescarts:component_iron_pane	Iron Pane		recipe crafting_shaped×1 [stevescarts:component/component_iron_pane]	4: stevescarts:component/component_dynamic_pane_1, stevescarts:component/component_dynamic_pane_2 (+2)
+item	stevescarts:component_iron_wheels	Iron Wheels		recipe crafting_shaped×1 [stevescarts:component/component_iron_wheels]	3: stevescarts:module/mechanical_pig, stevescarts:module/standard_hull (+1)
+item	stevescarts:component_jungle_log	Jungle Log			1: stevescarts:component/component_log_planks_jungle
+item	stevescarts:component_jungle_twig	Jungle Twig			1: stevescarts:component/component_twig_sticks
+item	stevescarts:component_large_chest_pane	Large Chest Pane		recipe crafting_shaped×1 [stevescarts:component/component_large_chest_pane]	2: stevescarts:module/front_chests, stevescarts:module/side_chests
+item	stevescarts:component_large_dynamic_pane	Large Dynamic Pane		recipe crafting_shaped×1 [stevescarts:component/component_large_dynamic_pane]	1: stevescarts:block/cargo_manager
+item	stevescarts:component_large_iron_pane	Large Iron Pane		recipe crafting_shaped×1 [stevescarts:component/component_large_iron_pane]	1: stevescarts:block/cargo_manager
+item	stevescarts:component_large_lump_of_galgador	Large Lump of Galgador		recipe crafting_shaped×1 [stevescarts:component/component_large_lump_of_galgador]	1: stevescarts:component/component_enhanced_galgadorian_metal
+item	stevescarts:component_large_sctank_pane	Large Tank Pane		recipe crafting_shaped×1 [stevescarts:component/component_large_tank_pane]	2: stevescarts:module/front_tank, stevescarts:module/side_tank
+item	stevescarts:component_liquid_cleaning_core	Liquid Cleaning Core		recipe crafting_shaped×1 [stevescarts:component/component_liquid_cleaning_core]	1: stevescarts:module/liquid_cleaner
+item	stevescarts:component_liquid_cleaning_tube	Liquid Cleaning Tube		recipe crafting_shaped×1 [stevescarts:component/component_liquid_cleaning_tube]	2: stevescarts:component/component_liquid_cleaning_core, stevescarts:module/liquid_cleaner
+item	stevescarts:component_lump_of_galgador	Lump of Galgador		recipe crafting_shaped×1 [stevescarts:component/component_lump_of_galgador]	2: stevescarts:component/component_galgadorian_metal, stevescarts:component/component_large_lump_of_galgador
+item	stevescarts:component_oak_log	Oak Log			1: stevescarts:component/component_log_planks_oak
+item	stevescarts:component_oak_twig	Oak Twig			1: stevescarts:component/component_twig_sticks
+item	stevescarts:component_painted_easter_egg	Painted Easter Egg
+item	stevescarts:component_pipe	Pipe		recipe crafting_shaped×1 [stevescarts:component/component_pipe]	2: stevescarts:module/adv_shooter, stevescarts:module/shooter
+item	stevescarts:component_raw_handle	Raw Handle		recipe crafting_shaped×1 [stevescarts:component/component_raw_handle]	1: stevescarts:component/component_refined_handle
+item	stevescarts:component_raw_hardener	Raw Hardener		recipe crafting_shaped×1 [stevescarts:component/component_raw_hardener]	1: stevescarts:component/component_refind_hardener
+item	stevescarts:component_red_gift_ribbon	Red Gift Ribbon		recipe crafting_shaped×1 [stevescarts:component/component_red_gift_ribbon]
+item	stevescarts:component_red_pigment	Red Pigment		recipe crafting_shaped×1 [stevescarts:component/component_red_pigment]
+item	stevescarts:component_red_wrapping_paper	Red Wrapping Paper
+item	stevescarts:component_refined_handle	Refined Handle		recipe smelting×1 [stevescarts:component/component_refined_handle]	2: stevescarts:component/component_speed_handle, stevescarts:module/break_handle
+item	stevescarts:component_refined_hardener	Refined Hardener		recipe smelting×1 [stevescarts:component/component_refind_hardener]	3: stevescarts:component/component_hardened_mesh, stevescarts:component/component_stabilized_metal (+1)
+item	stevescarts:component_reinforced_metal	Reinforced Metal		recipe crafting_shaped×1, smelting×1 [stevescarts:block/reinforced_metal_ingot (+1)]	17: stevescarts:component/component_blank_upgrade, stevescarts:component/component_galgadorian_wheels (+15)
+item	stevescarts:component_reinforced_wheels	Reinforced Wheels		recipe crafting_shaped×1 [stevescarts:component/component_reinforced_wheels]	1: stevescarts:module/reinforced_hull
+item	stevescarts:component_saw_blade	Saw Blade		recipe crafting_shaped×1 [stevescarts:component/component_saw_blade]	1: stevescarts:module/basic_wood_cutter
+item	stevescarts:component_sctank_pane	Tank Pane		recipe crafting_shaped×1 [stevescarts:component/component_tank_pane]	7: stevescarts:component/component_huge_tank_pane, stevescarts:component/component_large_tank_pane (+5)
+item	stevescarts:component_sctank_valve	Tank Valve		recipe crafting_shaped×1 [stevescarts:component/component_tank_valve]	6: stevescarts:module/advanced_tank, stevescarts:module/front_tank (+4)
+item	stevescarts:component_shooting_station	Shooting Station		recipe crafting_shaped×1 [stevescarts:component/component_shooting_station]	2: stevescarts:module/adv_shooter, stevescarts:module/shooter
+item	stevescarts:component_simple_pcb	Simple PCB		recipe crafting_shaped×2 [stevescarts:component/component_simple_pcb_1 (+1)]	40: stevescarts:block/cart_assembler, stevescarts:block/external_distributor (+38)
+item	stevescarts:component_sock	Sock		recipe crafting_shaped×1 [stevescarts:component/component_sock]
+item	stevescarts:component_solar_panel_component	Solar Panel		recipe crafting_shaped×1 [stevescarts:component/component_solar_panel]	5: stevescarts:component/component_adv_solar_panel_1, stevescarts:component/component_adv_solar_panel_2 (+3)
+item	stevescarts:component_speed_handle	Speed Handle		recipe crafting_shaped×1 [stevescarts:component/component_speed_handle]	1: stevescarts:module/adv_control_system
+item	stevescarts:component_spruce_log	Spruce Log			1: stevescarts:component/component_log_planks_spruce
+item	stevescarts:component_spruce_twig	Spruce Twig			1: stevescarts:component/component_twig_sticks
+item	stevescarts:component_stabilized_metal	Stabilized Metal		recipe crafting_shaped×1 [stevescarts:component/component_stabilized_metal]	2: stevescarts:component/component_lump_of_galgador, stevescarts:component/component_reinforced_metal
+item	stevescarts:component_stolen_present	Stolen Present
+item	stevescarts:component_stuffed_sock	Stuffed Sock
+item	stevescarts:component_tri_torch	Tri-torch		recipe crafting_shaped×1 [stevescarts:component/component_tri_torch]	1: stevescarts:module/torch_placer
+item	stevescarts:component_warm_hat	Warm hat		recipe crafting_shaped×1 [stevescarts:component/component_warm_hat]
+item	stevescarts:component_wheel	Wheel		recipe crafting_shaped×1 [stevescarts:component/component_wheel]	1: stevescarts:module/adv_control_system
+item	stevescarts:component_wood_cutting_core	Wood Cutting Core		recipe crafting_shaped×1 [stevescarts:component/component_wood_cutting_core]	3: stevescarts:module/basic_wood_cutter, stevescarts:module/galgadorian_wood_cutter_1 (+1)
+item	stevescarts:component_wooden_wheels	Wooden Wheels		recipe crafting_shaped×1 [stevescarts:component/component_wooden_wheels]	2: stevescarts:module/pumpkin_chariot, stevescarts:module/wooden_hull
+item	stevescarts:component_yellow_gift_ribbon	Yellow Gift Ribbon		recipe crafting_shaped×1 [stevescarts:component/component_yellow_gift_ribbon]
+item	stevescarts:enhanced_galgadorian_metal	Enhanced Galgadorian Block		recipe crafting_shaped×1 [stevescarts:block/enhanced_galgadorian_block]; mined stevescarts:enhanced_galgadorian_metal	1: stevescarts:block/enhanced_galgadorian_ingot
+item	stevescarts:galgadorian_metal	Galgadorian Block		recipe crafting_shaped×1 [stevescarts:galgadorian_metal]; mined stevescarts:galgadorian_metal	1: stevescarts:block/galgadorian_ingot
+item	stevescarts:modularcart	Modular Cart
+item	stevescarts:module_advanced_control_system	Advanced Control System		recipe crafting_shaped×1 [stevescarts:module/adv_control_system]
+item	stevescarts:module_advanced_crafter	Advanced Crafter		recipe crafting_shaped×1 [stevescarts:module/adv_crafter]
+item	stevescarts:module_advanced_sctank	Advanced Tank		recipe crafting_shaped×1 [stevescarts:module/advanced_tank]	1: stevescarts:block/liquid_manager
+item	stevescarts:module_advanced_shooter	Advanced Shooter		recipe crafting_shaped×1 [stevescarts:module/adv_shooter]
+item	stevescarts:module_advanced_smelter	Advanced Smelter		recipe crafting_shaped×1 [stevescarts:module/adv_smelter]
+item	stevescarts:module_advanced_thermal_engine	Advanced Thermal Engine		recipe crafting_shaped×1 [stevescarts:module/adv_thermal_engine]
+item	stevescarts:module_basic_drill	Basic Drill		recipe crafting_shaped×1 [stevescarts:module/basic_drill]	1: stevescarts:module/hardened_drill
+item	stevescarts:module_basic_farmer	Basic Farmer		recipe crafting_shaped×1 [stevescarts:module/basic_farmer]	1: stevescarts:module/galgadorian_farmer_2
+item	stevescarts:module_basic_solar_engine	Basic Solar Engine		recipe crafting_shaped×1 [stevescarts:module/basic_solar_engine]
+item	stevescarts:module_basic_wood_cutter	Basic Wood Cutter		recipe crafting_shaped×1 [stevescarts:module/basic_wood_cutter]	2: minecraft:netherite_wood_cutter, stevescarts:module/hardened_wood_cutter_2
+item	stevescarts:module_brake_handle	Brake Handle		recipe crafting_shaped×1 [stevescarts:module/break_handle]
+item	stevescarts:module_bridge_builder	Bridge Builder		recipe crafting_shaped×1 [stevescarts:module/bridge_builder]
+item	stevescarts:module_cage	Cage		recipe crafting_shaped×1 [stevescarts:module/cage]
+item	stevescarts:module_cake_server	Cake Server		recipe crafting_shaped×1 [stevescarts:module/cake_server]
+item	stevescarts:module_chunk_loader	Chunk Loader		recipe crafting_shaped×1 [stevescarts:module_chunk_loader]
+item	stevescarts:module_cleaning_machine	Cleaning Machine		recipe crafting_shaped×1 [stevescarts:module/cleaning_machine]
+item	stevescarts:module_coal_engine	Coal Engine		recipe crafting_shaped×1 [stevescarts:module/coal_engine]
+item	stevescarts:module_compact_solar_engine	Compact Solar Engine		recipe crafting_shaped×1 [stevescarts:module/compact_solar_engine]
+item	stevescarts:module_crafter	Crafter		recipe crafting_shaped×1 [stevescarts:module/crafter]	1: stevescarts:module/adv_crafter
+item	stevescarts:module_creative_engine	Creative Engine
+item	stevescarts:module_creative_hull	Creative Hull
+item	stevescarts:module_crop_nether_wart	Crop: Nether Wart		recipe crafting_shaped×1 [stevescarts:module/crop_nether_wart]
+item	stevescarts:module_divine_shield	Divine Shield		recipe crafting_shaped×1 [stevescarts:module/divine_shield]
+item	stevescarts:module_drill_intelligence	Drill Intelligence		recipe crafting_shaped×1 [stevescarts:module/drill_intelligence]
+item	stevescarts:module_dynamite_carrier	Dynamite Carrier		recipe crafting_shaped×1 [stevescarts:module/dynamite_carrier]
+item	stevescarts:module_enchanter	Enchanter		recipe crafting_shaped×1 [stevescarts:module/enchanter]
+item	stevescarts:module_entity_detector_animal	Entity Detector: Animal		recipe crafting_shaped×1 [stevescarts:module/detector_animal]
+item	stevescarts:module_entity_detector_bat	Entity Detector: Bat		recipe crafting_shaped×1 [stevescarts:module/detector_bat]
+item	stevescarts:module_entity_detector_monster	Entity Detector: Monster		recipe crafting_shaped×1 [stevescarts:module/detector_monster]
+item	stevescarts:module_entity_detector_player	Entity Detector: Player		recipe crafting_shaped×1 [stevescarts:module/detector_player]
+item	stevescarts:module_entity_detector_villager	Entity Detector: Villager		recipe crafting_shaped×1 [stevescarts:module/detector_villager]
+item	stevescarts:module_experience_bank	Experience Bank		recipe crafting_shaped×1 [stevescarts:module/experience_bank]
+item	stevescarts:module_extreme_melter	Extreme Melter		recipe crafting_shaped×1 [stevescarts:module/extreme_melter]
+item	stevescarts:module_fertilizer	Fertilizer		recipe crafting_shaped×1 [stevescarts:module/fertilizer]
+item	stevescarts:module_firework_display	Firework display		recipe crafting_shaped×1 [stevescarts:module/firework_display]
+item	stevescarts:module_freezer	Freezer		recipe crafting_shaped×1 [stevescarts:module/freezer]
+item	stevescarts:module_front_chest	Front Chest		recipe crafting_shaped×1 [stevescarts:module/front_chests]
+item	stevescarts:module_front_sctank	Front Tank		recipe crafting_shaped×1 [stevescarts:module/front_tank]
+item	stevescarts:module_galgadorian_drill	Galgadorian Drill		recipe crafting_shaped×1 [stevescarts:module/galgadorian_drill]
+item	stevescarts:module_galgadorian_farmer	Galgadorian Farmer		recipe crafting_shaped×2 [stevescarts:module/galgadorian_farmer_1 (+1)]
+item	stevescarts:module_galgadorian_hull	Galgadorian Hull		recipe crafting_shaped×1 [stevescarts:module/galgadorian_hull]
+item	stevescarts:module_galgadorian_wood_cutter	Galgadorian Wood Cutter		recipe crafting_shaped×2 [stevescarts:module/galgadorian_wood_cutter_1 (+1)]
+item	stevescarts:module_hardened_drill	Hardened Drill		recipe crafting_shaped×1 [stevescarts:module/hardened_drill]	1: stevescarts:module/galgadorian_drill
+item	stevescarts:module_hardened_wood_cutter	Hardened Wood Cutter		recipe crafting_shaped×2 [stevescarts:module/hardened_wood_cutter_1 (+1)]	1: stevescarts:module/galgadorian_wood_cutter_2
+item	stevescarts:module_height_controller	Height Controller		recipe crafting_shaped×1 [stevescarts:module/hight_controller]
+item	stevescarts:module_hydrator	Hydrator		recipe crafting_shaped×1 [stevescarts:module/hydrator]
+item	stevescarts:module_incinerator	Incinerator		recipe crafting_shaped×1 [stevescarts:module/incinerator]
+item	stevescarts:module_information_provider	Information Provider		recipe crafting_shaped×1 [stevescarts:module/information_provider]
+item	stevescarts:module_internal_sctank	Internal Tank		recipe crafting_shaped×1 [stevescarts:module/internal_tank]
+item	stevescarts:module_internal_storage	Internal Storage		recipe crafting_shaped×1 [stevescarts:module/internal_chests]
+item	stevescarts:module_invisibility_core	Invisibility Core		recipe crafting_shaped×1 [stevescarts:module/invisibility_core]
+item	stevescarts:module_iron_drill	Iron Drill		recipe crafting_shaped×1 [stevescarts:module/iron_drill]
+item	stevescarts:module_large_railer	Large Railer		recipe crafting_shaped×1 [stevescarts:module/large_railer]
+item	stevescarts:module_lawn_mower	Lawn Mower		recipe crafting_shaped×1 [stevescarts:module/lawn_mower]
+item	stevescarts:module_liquid_cleaner	Liquid Cleaner		recipe crafting_shaped×1 [stevescarts:module/liquid_cleaner]
+item	stevescarts:module_liquid_sensors	Liquid Sensors		recipe crafting_shaped×1 [stevescarts:module/liquid_sensors]
+item	stevescarts:module_mechanical_pig	Mechanical Pig		recipe crafting_shaped×1 [stevescarts:module/mechanical_pig]
+item	stevescarts:module_melter	Melter		recipe crafting_shaped×1 [stevescarts:module/melter]
+item	stevescarts:module_milker	Milker		recipe crafting_shaped×1 [stevescarts:module/milker]
+item	stevescarts:module_netherite_wood_cutter	Netherite Wood Cutter		recipe smithing_transform×1 [minecraft:netherite_wood_cutter]
+item	stevescarts:module_note_sequencer	Note Sequencer		recipe crafting_shaped×1 [stevescarts:module/note_sequencer]
+item	stevescarts:module_open_sctank	Open Tank		recipe crafting_shaped×1 [stevescarts:module/open_tank]
+item	stevescarts:module_ore_extractor	Ore Extractor		recipe crafting_shaped×1 [stevescarts:module/ore_extractor]
+item	stevescarts:module_planter_range_extender	Planter Range Extender		recipe crafting_shaped×1 [stevescarts:module/planter_range_extender]
+item	stevescarts:module_power_observer	Power Observer		recipe crafting_shaped×1 [stevescarts:module/power_observer]
+item	stevescarts:module_pumpkin_chariot	Pumpkin chariot		recipe crafting_shaped×1 [stevescarts:module/pumpkin_chariot]
+item	stevescarts:module_railer	Railer		recipe crafting_shaped×1 [stevescarts:module/railer]	1: stevescarts:module/large_railer
+item	stevescarts:module_reinforced_hull	Reinforced Hull		recipe crafting_shaped×1 [stevescarts:module/reinforced_hull]
+item	stevescarts:module_seat	Seat		recipe crafting_shaped×1 [stevescarts:module/seat]
+item	stevescarts:module_shooter	Shooter		recipe crafting_shaped×1 [stevescarts:module/shooter]
+item	stevescarts:module_side_chests	Side Chests		recipe crafting_shaped×1 [stevescarts:module/side_chests]
+item	stevescarts:module_side_tanks	Side Tanks		recipe crafting_shaped×1 [stevescarts:module/side_tank]
+item	stevescarts:module_smelter	Smelter		recipe crafting_shaped×1 [stevescarts:module/smelter]	1: stevescarts:module/adv_smelter
+item	stevescarts:module_solar_engine	Solar Engine		recipe crafting_shaped×1 [stevescarts:module/solar_engine]
+item	stevescarts:module_standard_hull	Standard Hull		recipe crafting_shaped×2 [stevescarts:module/standard_hull (+1)]
+item	stevescarts:module_steves_arcade	Steve's Arcade		recipe crafting_shaped×1 [stevescarts:module/steves_arcade]
+item	stevescarts:module_thermal_engine	Thermal Engine		recipe crafting_shaped×1 [stevescarts:module/thermal_engine]	1: stevescarts:module/adv_thermal_engine
+item	stevescarts:module_tiny_coal_engine	Tiny Coal Engine		recipe crafting_shaped×1 [stevescarts:module/tiny_coal_engine]
+item	stevescarts:module_top_chest	Top Chest		recipe crafting_shaped×1 [stevescarts:module/top_chests]
+item	stevescarts:module_top_sctank	Top Tank		recipe crafting_shaped×1 [stevescarts:module/top_tank]
+item	stevescarts:module_torch_placer	Torch Placer		recipe crafting_shaped×1 [stevescarts:module/torch_placer]
+item	stevescarts:module_track_remover	Track Remover		recipe crafting_shaped×1 [stevescarts:module/track_remover]
+item	stevescarts:module_wooden_hull	Wooden Hull		recipe crafting_shaped×1 [stevescarts:module/wooden_hull]
+item	stevescarts:reinforced_metal	Reinforced Metal Block		recipe crafting_shaped×1 [stevescarts:reinforced_metal]; mined stevescarts:reinforced_metal	1: stevescarts:block/reinforced_metal_ingot
+item	stevescarts:upgrade_batteries	Upgrade: Batteries		recipe crafting_shaped×1 [stevescarts:upgrade/batteries]; mined stevescarts:upgrade_batteries	1: stevescarts:upgrade/power_crystal
+item	stevescarts:upgrade_cart_crane	Upgrade: Cart Crane		recipe crafting_shaped×1 [stevescarts:upgrade/cart_crane]; mined stevescarts:upgrade_cart_crane
+item	stevescarts:upgrade_cart_deployer	Upgrade: Cart Deployer		recipe crafting_shaped×1 [stevescarts:upgrade/cart_deployer]; mined stevescarts:upgrade_cart_deployer
+item	stevescarts:upgrade_cart_modifier	Upgrade: Cart Modifier		recipe crafting_shaped×1 [stevescarts:upgrade/cart_modifier]; mined stevescarts:upgrade_cart_modifier
+item	stevescarts:upgrade_cotwo_friendly	Upgrade: CO2 friendly		recipe crafting_shaped×1 [stevescarts:upgrade/c02_friendly]; mined stevescarts:upgrade_cotwo_friendly
+item	stevescarts:upgrade_creative_mode	Upgrade: Creative Mode		mined stevescarts:upgrade_creative_mode
+item	stevescarts:upgrade_entropy	Upgrade: Entropy		recipe crafting_shaped×1 [stevescarts:upgrade/entropy]; mined stevescarts:upgrade_entropy
+item	stevescarts:upgrade_experienced_assembler	Upgrade: Experienced assembler		recipe crafting_shaped×1 [stevescarts:upgrade/experienced_assembler_1]; mined stevescarts:upgrade_experienced_assembler	1: stevescarts:upgrade/new_era
+item	stevescarts:upgrade_generic_engine	Upgrade: Generic engine		recipe crafting_shaped×1 [stevescarts:upgrade/generic_engine]; mined stevescarts:upgrade_generic_engine
+item	stevescarts:upgrade_industrial_espionage	Upgrade: Industrial espionage		recipe crafting_shaped×1 [stevescarts:upgrade/industrial_espionage]; mined stevescarts:upgrade_industrial_espionage
+item	stevescarts:upgrade_manager_bridge	Upgrade: Manager Bridge		recipe crafting_shaped×1 [stevescarts:upgrade/manager_bridge]; mined stevescarts:upgrade_manager_bridge
+item	stevescarts:upgrade_module_input	Upgrade: Module input		recipe crafting_shaped×1 [stevescarts:upgrade/input]; mined stevescarts:upgrade_module_input
+item	stevescarts:upgrade_module_knowledge	Upgrade: Module knowledge		recipe crafting_shaped×1 [stevescarts:upgrade/knowledge]; mined stevescarts:upgrade_module_knowledge	1: stevescarts:upgrade/industrial_espionage
+item	stevescarts:upgrade_new_era	Upgrade: New Era		recipe crafting_shaped×1 [stevescarts:upgrade/new_era]; mined stevescarts:upgrade_new_era
+item	stevescarts:upgrade_power_crystal	Upgrade: Power Crystal		recipe crafting_shaped×1 [stevescarts:upgrade/power_crystal]; mined stevescarts:upgrade_power_crystal
+item	stevescarts:upgrade_production_line	Upgrade: Production line		recipe crafting_shaped×1 [stevescarts:upgrade/production_line]; mined stevescarts:upgrade_production_line
+item	stevescarts:upgrade_quick_demolisher	Upgrade: Quick Demolisher		recipe crafting_shaped×1 [stevescarts:upgrade/quick_demolisher]; mined stevescarts:upgrade_quick_demolisher	1: stevescarts:upgrade/entropy
+item	stevescarts:upgrade_redstone_control	Upgrade: Redstone Control		recipe crafting_shaped×1 [stevescarts:upgrade/redstone_control]; mined stevescarts:upgrade_redstone_control
+item	stevescarts:upgrade_solar_panel	Upgrade: Solar Panel		recipe crafting_shaped×1 [stevescarts:upgrade/solar_panel]; mined stevescarts:upgrade_solar_panel
+item	stevescarts:upgrade_thermal_engine	Upgrade: Thermal Engine		recipe crafting_shaped×1 [stevescarts:upgrade/thermal_engine]; mined stevescarts:upgrade_thermal_engine

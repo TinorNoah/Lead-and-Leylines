@@ -1,0 +1,3 @@
+kind	id	name	stats	obtain	used_in
+item	aeinfinitybooster:dimension_card	Dimension Card		recipe kubejs:shaped×1 [lead_leylines:gated_aeinfinity_dimension_card]
+item	aeinfinitybooster:infinity_card	Infinity Range Booster		recipe kubejs:shaped×1 [lead_leylines:gated_aeinfinity_card]	1: lead_leylines:gated_aeinfinity_dimension_card

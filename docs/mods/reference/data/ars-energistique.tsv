@@ -1,0 +1,17 @@
+kind	id	name	stats	obtain	used_in
+item	arseng:cable_source_acceptor	ME Source Converter		recipe crafting_shapeless×1 [arseng:cable_source_acceptor]	1: arseng:source_acceptor_from_part
+item	arseng:me_source_jar	ME Source Jar		recipe ars_nouveau:enchanting_apparatus×1 [arseng:me_source_jar]; mined arseng:me_source_jar
+item	arseng:portable_source_cell_16k	16k Portable Source Cell		recipe crafting_shapeless×1 [arseng:portable_source_cell_16k]	1: arseng:portable_source_cell_16k_disassembly
+item	arseng:portable_source_cell_1k	1k Portable Source Cell		recipe crafting_shapeless×1 [arseng:portable_source_cell_1k]	1: arseng:portable_source_cell_1k_disassembly
+item	arseng:portable_source_cell_256k	256k Portable Source Cell		recipe crafting_shapeless×1 [arseng:portable_source_cell_256k]	1: arseng:portable_source_cell_256k_disassembly
+item	arseng:portable_source_cell_4k	4k Portable Source Cell		recipe crafting_shapeless×1 [arseng:portable_source_cell_4k]	1: arseng:portable_source_cell_4k_disassembly
+item	arseng:portable_source_cell_64k	64k Portable Source Cell		recipe crafting_shapeless×1 [arseng:portable_source_cell_64k]	1: arseng:portable_source_cell_64k_disassembly
+item	arseng:source_acceptor	ME Source Converter		recipe ars_nouveau:enchanting_apparatus×1, crafting_shapeless×1 [arseng:source_acceptor (+1)]; mined arseng:source_acceptor	1: arseng:cable_source_acceptor
+item	arseng:source_cell_housing	ME Source Cell Housing		recipe ars_nouveau:enchanting_apparatus×1 [arseng:source_cell_housing]	21: arseng:portable_source_cell_16k, arseng:portable_source_cell_16k_disassembly (+19)
+item	arseng:source_p2p_tunnel	ME Source P2P Tunnel
+item	arseng:source_storage_cell_16k	16k ME Source Storage Cell		recipe crafting_shapeless×1 [arseng:source_storage_cell_16k]	1: arseng:source_storage_cell_16k_disassembly
+item	arseng:source_storage_cell_1k	1k ME Source Storage Cell		recipe crafting_shapeless×1 [arseng:source_storage_cell_1k]	1: arseng:source_storage_cell_1k_disassembly
+item	arseng:source_storage_cell_256k	256k ME Source Storage Cell		recipe crafting_shapeless×1 [arseng:source_storage_cell_256k]	1: arseng:source_storage_cell_256k_disassembly
+item	arseng:source_storage_cell_4k	4k ME Source Storage Cell		recipe crafting_shapeless×1 [arseng:source_storage_cell_4k]	1: arseng:source_storage_cell_4k_disassembly
+item	arseng:source_storage_cell_64k	64k ME Source Storage Cell		recipe crafting_shapeless×1 [arseng:source_storage_cell_64k]	1: arseng:source_storage_cell_64k_disassembly
+item	arseng:spell_p2p_tunnel	ME Spell P2P Tunnel

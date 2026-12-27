@@ -1,0 +1,6 @@
+kind	id	name	stats	obtain	used_in
+item	infinitystorage:empty_infinity_drive	Empty Infinity Drive		recipe kubejs:shaped×1 [lead_leylines:gated_empty_infinity_drive]	4: infinitystorage:cobblestone_infinity_drive, infinitystorage:lava_infinity_drive (+2)
+item	infinitystorage:infinity_cobblestone_drive	Infinity Cobblestone Drive		recipe crafting_shaped×1 [infinitystorage:cobblestone_infinity_drive]
+item	infinitystorage:infinity_lava_drive	Infinity Lava Drive		recipe crafting_shaped×1 [infinitystorage:lava_infinity_drive]
+item	infinitystorage:infinity_storage_drive	Infinity Storage Drive Block		recipe kubejs:shaped×1 [lead_leylines:gated_infinity_storage_drive]; mined infinitystorage:infinity_storage_drive
+item	infinitystorage:infinity_water_drive	Infinity Water Drive		recipe crafting_shaped×1 [infinitystorage:water_infinity_drive]

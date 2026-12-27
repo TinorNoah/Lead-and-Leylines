@@ -1,0 +1,170 @@
+kind	id	name	stats	obtain	used_in
+block	hyrule_terrors:bokoblin_wall_head	Bokoblin Head	hardness 1
+effect	hyrule_terrors:frost_resistance	Frost Resistance
+effect	hyrule_terrors:shock_resistance	Shock Resistance
+entity	hyrule_terrors:bokoblin	Bokoblin	monster, health 18, damage 3	spawns in 83 biomes: ars_elemental:blazing_forest, ars_elemental:cascading_forest, ars_elemental:flashing_forest (+80); structure spawns hyrule_terrors:bokoblin_fort, hyrule_terrors:bokoblin_fort_tree_1, hyrule_terrors:bokoblin_fort_tree_2; placed in hyrule_terrors:bokoblin_fort, hyrule_terrors:bokoblin_fort_tree_1, hyrule_terrors:bokoblin_fort_tree_2	loot hyrule_terrors:entities/bokoblin
+entity	hyrule_terrors:chuchu	Blue Chuchu	monster, health 10, damage 2	spawns in 70 biomes: ars_elemental:blazing_forest, ars_elemental:cascading_forest, ars_elemental:flashing_forest (+67)	loot hyrule_terrors:entities/chuchu
+entity	hyrule_terrors:chuchu_red	Red Chuchu	monster, health 10, damage 2	spawns in 40 biomes: biomeswevegone:araucaria_savanna, biomeswevegone:atacama_outback, biomeswevegone:baobab_savanna (+37)	loot hyrule_terrors:entities/chuchu_red
+entity	hyrule_terrors:chuchu_white	White Chuchu	monster, health 12, damage 2	spawns in 36 biomes: biomeswevegone:eroded_borealis, biomeswevegone:howling_peaks, biomeswevegone:shattered_glacier (+33)	loot hyrule_terrors:entities/chuchu_white
+entity	hyrule_terrors:chuchu_yellow	Yellow Chuchu	monster, health 10, damage 2	spawns in 84 biomes: ars_elemental:blazing_forest, ars_elemental:cascading_forest, ars_elemental:flashing_forest (+81)	loot hyrule_terrors:entities/chuchu_yellow
+entity	hyrule_terrors:electric_keese	Electric Keese	monster, health 14, damage 3	spawns in 28 biomes: biomeswevegone:araucaria_savanna, biomeswevegone:atacama_outback, biomeswevegone:baobab_savanna (+25)	loot hyrule_terrors:entities/electric_keese
+entity	hyrule_terrors:fairy	Fairy	ambient, health 6	spawns in 27 biomes: biomeswevegone:allium_shrubland, biomeswevegone:amaranth_grassland, biomeswevegone:coconino_meadow (+24)
+entity	hyrule_terrors:fire_keese	Fire Keese	monster, health 14, damage 3	spawns in 51 biomes: betternether:bone_reef, betternether:crimson_glowing_woods, betternether:crimson_pinewood (+48)	loot hyrule_terrors:entities/fire_keese
+entity	hyrule_terrors:guardian_stalker	Guardian Stalker	monster, health 360, damage 14, armor 14	placed in hyrule_terrors:guardian_ruins	loot hyrule_terrors:entities/guardian_stalker
+entity	hyrule_terrors:hestu	Hestu	creature, health 60	spawns in 112 biomes: ars_elemental:blazing_forest, ars_elemental:cascading_forest, ars_elemental:flashing_forest (+109)
+entity	hyrule_terrors:hinox	Hinox	monster, health 260, damage 14, armor 6	placed in hyrule_terrors:hinox_clearing	loot hyrule_terrors:entities/hinox
+entity	hyrule_terrors:ice_keese	Ice Keese	monster, health 14, damage 3	spawns in 36 biomes: biomeswevegone:eroded_borealis, biomeswevegone:howling_peaks, biomeswevegone:shattered_glacier (+33)	loot hyrule_terrors:entities/ice_keese
+entity	hyrule_terrors:keese	Keese	monster, health 10, damage 2	spawns in 296 biomes: ars_elemental:blazing_forest, ars_elemental:cascading_forest, ars_elemental:flashing_forest (+293)	loot hyrule_terrors:entities/keese
+entity	hyrule_terrors:korok_backpack	Backpack Korok	creature, health 20
+entity	hyrule_terrors:korok_heart	Heart Korok	creature, health 20
+entity	hyrule_terrors:korok_maple	Maple Korok	creature, health 20
+entity	hyrule_terrors:korok_tall	Tall Korok	creature, health 20
+entity	hyrule_terrors:lizalfos	Lizalfos	monster, health 20, damage 4	spawns in 86 biomes: ars_elemental:blazing_forest, ars_elemental:cascading_forest, ars_elemental:flashing_forest (+83)	loot hyrule_terrors:entities/lizalfos
+entity	hyrule_terrors:master_kohga	Master Kohga	monster, health 380, damage 12, armor 10	placed in hyrule_terrors:yiga_hideout_arena	loot hyrule_terrors:entities/master_kohga
+entity	hyrule_terrors:navi	Navi	ambient, health 20
+entity	hyrule_terrors:stalmoblin	Stalmoblin	monster, health 30, damage 6	spawns in 160 biomes: ars_elemental:blazing_forest, ars_elemental:cascading_forest, ars_elemental:flashing_forest (+157)	loot hyrule_terrors:entities/stalmoblin
+entity-other	hyrule_terrors:ancient_arrow	Ancient Arrow	misc
+entity-other	hyrule_terrors:earthwake_wave	Yiga Earthwake	misc
+entity-other	hyrule_terrors:guardian_laser	Guardian Laser	misc
+entity-other	hyrule_terrors:hinox_boulder	Thrown Boulder	misc
+entity-other	hyrule_terrors:kohga_iron_boulder	Giant Spiked Iron Ball	misc
+entity-other	hyrule_terrors:kohga_spiky_boulder	Yiga Iron Orb	misc
+entity-other	hyrule_terrors:sword_beam	Sword Beam	misc
+entity-other	hyrule_terrors:wind_slash	Crimson Wind Slash	misc
+item	hyrule_terrors:ancient_arrow	Ancient Arrow		recipe crafting_shaped×2 [hyrule_terrors:ancient_arrow (+1)]; loot dungeons_arise:chests/abandoned_temple/abandoned_temple_map, dungeons_arise:chests/abandoned_temple/abandoned_temple_top, dungeons_arise:chests/mushroom_house/mushroom_house_treasure (+4)
+item	hyrule_terrors:ancient_bow	Ancient Bow	durability 1200	recipe crafting_shaped×1 [hyrule_terrors:ancient_bow]
+item	hyrule_terrors:ancient_core	Ancient Core		loot hyrule_terrors:chests/guardian_ruins, hyrule_terrors:entities/guardian_stalker	4: hyrule_terrors:ancient_arrow_from_core, hyrule_terrors:ancient_bow (+2)
+item	hyrule_terrors:ancient_gear	Ancient Gear		loot hyrule_terrors:chests/guardian_ruins, hyrule_terrors:entities/guardian_stalker	4: hyrule_terrors:ancient_arrow, hyrule_terrors:ancient_bow (+2)
+item	hyrule_terrors:ancient_horse_armor	Ancient Horse Armor	armor +14 body, armor_toughness +3 body, knockback_resistance +0.3 body	recipe crafting_shaped×1 [hyrule_terrors:ancient_horse_armor]; loot hyrule_terrors:chests/guardian_ruins
+item	hyrule_terrors:ancient_screw	Ancient Screw		loot hyrule_terrors:chests/guardian_ruins, hyrule_terrors:entities/guardian_stalker	3: hyrule_terrors:ancient_arrow, hyrule_terrors:ancient_arrow_from_core (+1)
+item	hyrule_terrors:ancient_shield	Ancient Shield	durability 720, epicfight:stamina -4 mainhand, epicfight:stamina -4 offhand, epicfight_poise:poise +30 mainhand, epicfight_poise:poise +30 offhand	recipe crafting_shaped×1 [hyrule_terrors:ancient_shield]
+item	hyrule_terrors:ancient_spring	Ancient Spring		loot hyrule_terrors:chests/guardian_ruins, hyrule_terrors:entities/guardian_stalker	3: hyrule_terrors:ancient_bow, hyrule_terrors:ancient_horse_armor (+1)
+item	hyrule_terrors:barbarian_boots	Barbarian Boots	durability 429, armor +1 feet, armor_toughness +3.5 feet, knockback_resistance +0.6 feet, epicfight_poise:poise +4 feet	recipe crafting_shaped×1 [hyrule_terrors:barbarian_boots]
+item	hyrule_terrors:barbarian_chestplate	Barbarian Chestplate	durability 528, armor +6 chest, armor_toughness +3.5 chest, knockback_resistance +0.6 chest, epicfight:stamina -0.75 chest, epicfight_poise:poise +24 chest	recipe crafting_shaped×1 [hyrule_terrors:barbarian_chestplate]
+item	hyrule_terrors:barbarian_helmet	Barbarian Helm	durability 363, armor +4 head, armor_toughness +3.5 head, knockback_resistance +0.6 head, epicfight:stamina -1.5 head, epicfight_poise:poise +15 head, integrated_superheroes:ability_damage +8% head	recipe crafting_shaped×1 [hyrule_terrors:barbarian_helmet]
+item	hyrule_terrors:barbarian_leggings	Barbarian Greaves	durability 495, armor +4 legs, armor_toughness +3.5 legs, knockback_resistance +0.6 legs, epicfight:stamina -0.75 legs, epicfight_poise:poise +16 legs	recipe crafting_shaped×1 [hyrule_terrors:barbarian_leggings]
+item	hyrule_terrors:bokoblin_arm	Bokoblin Arm	durability 100, attack_damage +3 mainhand, attack_speed -1 mainhand, epicfight_poise:poise_damage +50 mainhand, epicfight_poise:stance_damage +4 mainhand	loot hyrule_terrors:entities/bokoblin
+item	hyrule_terrors:bokoblin_fang	Bokoblin Fang		loot hyrule_terrors:entities/bokoblin	3: hyrule_terrors:bokoblin_fang_to_dye, hyrule_terrors:chilly_elixir (+1)
+item	hyrule_terrors:bokoblin_head	Bokoblin Head			1: hyrule_terrors:barbarian_helmet
+item	hyrule_terrors:bokoblin_horn	Bokoblin Horn		loot hyrule_terrors:entities/bokoblin	7: hyrule_terrors:barbarian_boots, hyrule_terrors:barbarian_chestplate (+5)
+item	hyrule_terrors:bokoblin_spawn_egg	Bokoblin Spawn Egg
+item	hyrule_terrors:bottled_blue_fairy	Bottled Blue Fairy			1: hyrule_terrors:fairy_charm_from_fairy
+item	hyrule_terrors:bottled_fairy	Bottled Fairy
+item	hyrule_terrors:bottled_green_fairy	Bottled Green Fairy
+item	hyrule_terrors:bottled_purple_fairy	Bottled Purple Fairy
+item	hyrule_terrors:bottled_yellow_fairy	Bottled Yellow Fairy
+item	hyrule_terrors:boulder_breaker	Boulder Breaker	durability 2031, attack_damage +13 mainhand, attack_speed -3 mainhand, epicfight:stamina -3 mainhand, epicfight_poise:poise_damage +200 mainhand, epicfight_poise:stance_damage +10 mainhand	recipe crafting_shaped×1 [hyrule_terrors:boulder_breaker]
+item	hyrule_terrors:chilly_elixir	Chilly Elixir		recipe crafting_shapeless×1 [hyrule_terrors:chilly_elixir]
+item	hyrule_terrors:chuchu_jelly	Blue Chuchu Jelly	nutrition 1, saturation 0.4	recipe smelting×1 [hyrule_terrors:white_jelly_melt]; loot hyrule_terrors:entities/chuchu	55: ars_nouveau:feather_falling_1, ars_nouveau:feather_falling_2 (+53)
+item	hyrule_terrors:chuchu_jelly_red	Red Chuchu Jelly		recipe smelting×1 [hyrule_terrors:blue_to_red]; loot hyrule_terrors:entities/chuchu_red	5: hyrule_terrors:evil_spirit_boots, hyrule_terrors:evil_spirit_chestplate (+3)
+item	hyrule_terrors:chuchu_jelly_white	White Chuchu Jelly		loot hyrule_terrors:entities/chuchu_white	3: hyrule_terrors:chilly_elixir, hyrule_terrors:white_jelly_melt (+1)
+item	hyrule_terrors:chuchu_jelly_yellow	Yellow Chuchu Jelly		loot hyrule_terrors:entities/chuchu_yellow, hyrule_terrors:entities/electric_keese	1: hyrule_terrors:electro_elixir
+item	hyrule_terrors:chuchu_spawn_egg	Chuchu Spawn Egg
+item	hyrule_terrors:cooking_pot	Cooking Pot		recipe crafting_shaped×1 [hyrule_terrors:cooking_pot]; mined hyrule_terrors:cooking_pot
+item	hyrule_terrors:dubious_food	Dubious Food	nutrition 2, saturation 0.8
+item	hyrule_terrors:earthwake_scroll	Yiga Earthwake Scroll	durability 64	loot hyrule_terrors:entities/master_kohga
+item	hyrule_terrors:electric_keese_spawn_egg	Electric Keese Spawn Egg
+item	hyrule_terrors:electro_elixir	Electro Elixir		recipe crafting_shapeless×1 [hyrule_terrors:electro_elixir]
+item	hyrule_terrors:evil_spirit_boots	Evil Spirit Boots	durability 481, armor +4 feet, armor_toughness +2 feet, knockback_resistance +0.5 feet, epicfight:stamina -1.5 feet, epicfight_poise:poise +15 feet, integrated_superheroes:ability_damage +8% feet	recipe crafting_shaped×1 [hyrule_terrors:evil_spirit_boots]
+item	hyrule_terrors:evil_spirit_chestplate	Evil Spirit Chestplate	durability 592, armor +9 chest, armor_toughness +2 chest, knockback_resistance +0.5 chest, epicfight:stamina -3 chest, epicfight_poise:poise +36 chest, integrated_superheroes:ability_damage +7% chest	recipe crafting_shaped×1 [hyrule_terrors:evil_spirit_chestplate]
+item	hyrule_terrors:evil_spirit_helmet	Evil Spirit Helm	durability 407, armor +4 head, armor_toughness +2 head, knockback_resistance +0.5 head, epicfight:stamina -1.5 head, epicfight_poise:poise +15 head, integrated_superheroes:ability_damage +8% head	recipe crafting_shaped×1 [hyrule_terrors:evil_spirit_helmet]
+item	hyrule_terrors:evil_spirit_leggings	Evil Spirit Greaves	durability 555, armor +7 legs, armor_toughness +2 legs, knockback_resistance +0.5 legs, epicfight:stamina -3 legs, epicfight_poise:poise +28 legs, integrated_superheroes:ability_damage +8% legs	recipe crafting_shaped×1 [hyrule_terrors:evil_spirit_leggings]
+item	hyrule_terrors:fairy_charm	Fairy Charm		recipe crafting_shaped×1, crafting_shapeless×1 [hyrule_terrors:fairy_charm (+1)]
+item	hyrule_terrors:fairy_spawn_egg	Fairy Spawn Egg
+item	hyrule_terrors:fairy_tonic	Fairy Tonic	nutrition 4, saturation 4
+item	hyrule_terrors:fire_keese_spawn_egg	Fire Keese Spawn Egg
+item	hyrule_terrors:fireproof_elixir	Fireproof Elixir		recipe crafting_shapeless×1 [hyrule_terrors:fireproof_elixir]
+item	hyrule_terrors:forest_dwellers_bow	Forest Dweller's Bow	durability 640
+item	hyrule_terrors:forest_dwellers_sword	Forest Dweller's Sword	durability 1561, attack_damage +6 mainhand, attack_speed -2 mainhand, epicfight_poise:poise_damage +110 mainhand, epicfight_poise:stance_damage +6 mainhand
+item	hyrule_terrors:great_fairy_fountain	Great Fairy Fountain		mined hyrule_terrors:great_fairy_fountain
+item	hyrule_terrors:guardian_stalker_spawn_egg	Guardian Stalker Spawn Egg
+item	hyrule_terrors:hasty_elixir	Hasty Elixir		recipe crafting_shapeless×1 [hyrule_terrors:hasty_elixir]
+item	hyrule_terrors:hearty_elixir	Hearty Elixir		recipe crafting_shapeless×2 [hyrule_terrors:hearty_elixir (+1)]; loot minecraft:chests/abandoned_mineshaft, minecraft:chests/desert_pyramid, minecraft:chests/jungle_temple (+1)
+item	hyrule_terrors:hearty_simmered_fruit	Hearty Simmered Fruit	nutrition 10, saturation 22
+item	hyrule_terrors:hero_boots	Boots of the Hero	durability 429, armor +2 feet, armor_toughness +1 feet, knockback_resistance +0.2 feet, epicfight_poise:poise +8 feet	recipe crafting_shaped×1 [hyrule_terrors:hero_boots]
+item	hyrule_terrors:hero_chestplate	Tunic of the Hero	durability 528, armor +6 chest, armor_toughness +1 chest, knockback_resistance +0.2 chest, epicfight:stamina -0.75 chest, epicfight_poise:poise +24 chest	recipe crafting_shaped×1 [hyrule_terrors:hero_chestplate]
+item	hyrule_terrors:hero_helmet	Cap of the Hero	durability 363, armor +2 head, armor_toughness +1 head, knockback_resistance +0.2 head, epicfight_poise:poise +8 head	recipe crafting_shaped×1 [hyrule_terrors:hero_helmet]
+item	hyrule_terrors:hero_leggings	Trousers of the Hero	durability 495, armor +5 legs, armor_toughness +1 legs, knockback_resistance +0.2 legs, epicfight:stamina -1.5 legs, epicfight_poise:poise +20 legs	recipe crafting_shaped×1 [hyrule_terrors:hero_leggings]
+item	hyrule_terrors:hestu_spawn_egg	Hestu Spawn Egg
+item	hyrule_terrors:hestus_gift	Hestu's Gift		mined hyrule_terrors:hestus_gift
+item	hyrule_terrors:hinox_guts	Hinox Guts		loot hyrule_terrors:entities/hinox	1: hyrule_terrors:hearty_elixir_hinox
+item	hyrule_terrors:hinox_spawn_egg	Hinox Spawn Egg
+item	hyrule_terrors:hinox_toenail	Hinox Toenail		loot hyrule_terrors:entities/hinox	2: hyrule_terrors:hinox_toenail_to_bone_meal, hyrule_terrors:tough_elixir_hinox
+item	hyrule_terrors:hinox_tooth	Hinox Tooth		loot hyrule_terrors:entities/hinox	1: hyrule_terrors:mighty_elixir_hinox
+item	hyrule_terrors:hylian_shield	Hylian Shield	durability 1936, epicfight:stamina -4 mainhand, epicfight:stamina -4 offhand, epicfight_poise:poise +30 mainhand, epicfight_poise:poise +30 offhand	loot minecraft:chests/stronghold_corridor, minecraft:chests/stronghold_crossing
+item	hyrule_terrors:ice_keese_spawn_egg	Ice Keese Spawn Egg
+item	hyrule_terrors:keese_eyeball	Keese Eyeball		loot hyrule_terrors:entities/electric_keese, hyrule_terrors:entities/fire_keese, hyrule_terrors:entities/ice_keese (+1)	4: hyrule_terrors:eye_to_dye, hyrule_terrors:phantom_helmet (+2)
+item	hyrule_terrors:keese_spawn_egg	Keese Spawn Egg
+item	hyrule_terrors:knight_boots	Knight Boots	durability 429, armor +3 feet, armor_toughness +1.5 feet, knockback_resistance +0.4 feet, epicfight:stamina -0.75 feet, epicfight_poise:poise +12 feet	recipe crafting_shaped×1 [hyrule_terrors:knight_boots]
+item	hyrule_terrors:knight_chestplate	Knight Chestplate	durability 528, armor +8 chest, armor_toughness +1.5 chest, knockback_resistance +0.4 chest, epicfight:stamina -2.25 chest, epicfight_poise:poise +32 chest	recipe crafting_shaped×1 [hyrule_terrors:knight_chestplate]
+item	hyrule_terrors:knight_helmet	Knight Helm	durability 363, armor +3 head, armor_toughness +1.5 head, knockback_resistance +0.4 head, epicfight:stamina -0.75 head, epicfight_poise:poise +12 head	recipe crafting_shaped×1 [hyrule_terrors:knight_helmet]
+item	hyrule_terrors:knight_leggings	Knight Greaves	durability 495, armor +6 legs, armor_toughness +1.5 legs, knockback_resistance +0.4 legs, epicfight:stamina -2.25 legs, epicfight_poise:poise +24 legs	recipe crafting_shaped×1 [hyrule_terrors:knight_leggings]
+item	hyrule_terrors:knights_claymore	Knight's Claymore	durability 1561, attack_damage +12 mainhand, attack_speed -3 mainhand, epicfight:stamina -3 mainhand, epicfight_poise:poise_damage +200 mainhand, epicfight_poise:stance_damage +10 mainhand	recipe crafting_shaped×1 [hyrule_terrors:knights_claymore]
+item	hyrule_terrors:kohga_mask	Kohga's Mask	durability 407, armor +4 head, armor_toughness +2 head, knockback_resistance +0.15 head, epicfight:stamina -1.5 head, epicfight_poise:poise +15 head, integrated_superheroes:ability_damage +8% head	loot hyrule_terrors:entities/master_kohga
+item	hyrule_terrors:korok_backpack_spawn_egg	Backpack Korok Spawn Egg
+item	hyrule_terrors:korok_camp_marker	Carved Korok Stump
+item	hyrule_terrors:korok_flower_bud	Korok Flower Bud
+item	hyrule_terrors:korok_heart_spawn_egg	Heart Korok Spawn Egg
+item	hyrule_terrors:korok_leaf_pile	Suspicious Leaf Pile
+item	hyrule_terrors:korok_maple_spawn_egg	Maple Korok Spawn Egg
+item	hyrule_terrors:korok_pinwheel_stump	Korok Pinwheel Stump
+item	hyrule_terrors:korok_satchel	Korok Satchel
+item	hyrule_terrors:korok_seed	Korok Seed
+item	hyrule_terrors:korok_tall_spawn_egg	Tall Korok Spawn Egg
+item	hyrule_terrors:lizal_spear	Lizal Spear	durability 250, attack_damage +5 mainhand, attack_speed -2.5 mainhand, epicfight_poise:poise_damage +110 mainhand, epicfight_poise:stance_damage +6 mainhand
+item	hyrule_terrors:lizalfos_horn	Lizalfos Horn		loot hyrule_terrors:entities/lizalfos	5: hyrule_terrors:boulder_breaker, hyrule_terrors:knights_claymore (+3)
+item	hyrule_terrors:lizalfos_horn_dagger	Lizalfos Horn Dagger	durability 250, attack_damage +4 mainhand, attack_speed -1.5 mainhand, epicfight_poise:poise_damage +50 mainhand, epicfight_poise:stance_damage +4 mainhand	recipe crafting_shaped×1 [hyrule_terrors:lizalfos_horn_dagger]
+item	hyrule_terrors:lizalfos_spawn_egg	Lizalfos Spawn Egg
+item	hyrule_terrors:lizalfos_tail	Lizalfos Tail	nutrition 2, saturation 1.2	loot hyrule_terrors:entities/lizalfos	1: hyrule_terrors:fireproof_elixir
+item	hyrule_terrors:lizalfos_talon	Lizalfos Talon		loot hyrule_terrors:entities/lizalfos	4: hyrule_terrors:evil_spirit_chestplate, hyrule_terrors:evil_spirit_leggings (+2)
+item	hyrule_terrors:master_kohga_spawn_egg	Master Kohga Spawn Egg
+item	hyrule_terrors:mastersword	The Master Sword	durability 2031, attack_damage +13 mainhand, attack_speed -2 mainhand, epicfight_poise:poise_damage +75 mainhand, epicfight_poise:stance_damage +6 mainhand	loot minecraft:chests/ancient_city
+item	hyrule_terrors:meat_skewer	Meat Skewer	nutrition 10, saturation 20
+item	hyrule_terrors:mighty_bananas	Mighty Bananas	nutrition 4, saturation 4.8	mined minecraft:jungle_leaves; loot hyrule_terrors:chests/yiga_hideout, hyrule_terrors:entities/master_kohga, minecraft:chests/abandoned_mineshaft (+3)	1: hyrule_terrors:mighty_elixir_bananas
+item	hyrule_terrors:mighty_elixir	Mighty Elixir		recipe crafting_shapeless×3 [hyrule_terrors:mighty_elixir (+2)]; loot hyrule_terrors:chests/yiga_hideout, minecraft:chests/abandoned_mineshaft, minecraft:chests/desert_pyramid (+2)
+item	hyrule_terrors:mighty_meat_skewer	Mighty Meat Skewer	nutrition 10, saturation 20	loot hyrule_terrors:chests/yiga_hideout
+item	hyrule_terrors:mushroom_skewer	Mushroom Skewer	nutrition 7, saturation 11.2
+item	hyrule_terrors:music_disc_great_fairy_fountain	Music Disc		loot hyrule_terrors:entities/hinox, minecraft:chests/abandoned_mineshaft, minecraft:chests/desert_pyramid (+2)
+item	hyrule_terrors:music_disc_master_kohga	Music Disc		loot hyrule_terrors:entities/master_kohga
+item	hyrule_terrors:ocarina_of_time	Ocarina of Time		recipe crafting_shaped×1 [hyrule_terrors:ocarina_of_time]; loot minecraft:chests/abandoned_mineshaft, minecraft:chests/desert_pyramid, minecraft:chests/jungle_temple (+1)
+item	hyrule_terrors:phantom_boots	Phantom Boots	durability 429, armor +3 feet, armor_toughness +2 feet, knockback_resistance +0.4 feet, epicfight:stamina -0.75 feet, epicfight_poise:poise +12 feet	recipe crafting_shaped×1 [hyrule_terrors:phantom_boots]
+item	hyrule_terrors:phantom_chestplate	Phantom Armor	durability 528, armor +8 chest, armor_toughness +2 chest, knockback_resistance +0.4 chest, epicfight:stamina -2.25 chest, epicfight_poise:poise +32 chest	recipe crafting_shaped×1 [hyrule_terrors:phantom_chestplate]
+item	hyrule_terrors:phantom_helmet	Phantom Helm	durability 363, armor +3 head, armor_toughness +2 head, knockback_resistance +0.4 head, epicfight:stamina -0.75 head, epicfight_poise:poise +12 head	recipe crafting_shaped×1 [hyrule_terrors:phantom_helmet]
+item	hyrule_terrors:phantom_leggings	Phantom Greaves	durability 495, armor +7 legs, armor_toughness +2 legs, knockback_resistance +0.4 legs, epicfight:stamina -3 legs, epicfight_poise:poise +28 legs, integrated_superheroes:ability_damage +8% legs	recipe crafting_shaped×1 [hyrule_terrors:phantom_leggings]
+item	hyrule_terrors:red_chuchu_spawn_egg	Red Chuchu Spawn Egg
+item	hyrule_terrors:rupee	Green Rupee		recipe crafting_shapeless×1 [hyrule_terrors:rupee_green_from_blue]; loot hyrule_terrors:chests/yiga_hideout, hyrule_terrors:entities/bokoblin, hyrule_terrors:entities/chuchu (+13)	1: hyrule_terrors:rupee_blue_from_green
+item	hyrule_terrors:rupee_blue	Blue Rupee		recipe crafting_shapeless×2 [hyrule_terrors:rupee_blue_from_green (+1)]; loot hyrule_terrors:chests/guardian_ruins, hyrule_terrors:chests/yiga_hideout, hyrule_terrors:entities/bokoblin (+15)	2: hyrule_terrors:rupee_green_from_blue, hyrule_terrors:rupee_red_from_blue
+item	hyrule_terrors:rupee_red	Red Rupee		recipe crafting_shapeless×1 [hyrule_terrors:rupee_red_from_blue]; loot hyrule_terrors:chests/yiga_hideout, hyrule_terrors:entities/guardian_stalker, hyrule_terrors:entities/hinox (+5)	1: hyrule_terrors:rupee_blue_from_red
+item	hyrule_terrors:seafood_skewer	Seafood Skewer	nutrition 9, saturation 16.2
+item	hyrule_terrors:silver_longsword	Silver Longsword	durability 1561, attack_damage +7 mainhand, attack_speed -2.5 mainhand, epicfight_poise:poise_damage +110 mainhand, epicfight_poise:stance_damage +6 mainhand	recipe crafting_shaped×1 [hyrule_terrors:silver_longsword]
+item	hyrule_terrors:simmered_fruit	Simmered Fruit	nutrition 8, saturation 13.6
+item	hyrule_terrors:sneaky_elixir	Sneaky Elixir		recipe crafting_shapeless×1 [hyrule_terrors:sneaky_elixir]; loot hyrule_terrors:chests/yiga_hideout
+item	hyrule_terrors:spiked_moblin_club	Spiked Moblin Club	durability 450, attack_damage +8 mainhand, attack_speed -3.1 mainhand, epicfight:stamina -3 mainhand, epicfight_poise:poise_damage +200 mainhand, epicfight_poise:stance_damage +10 mainhand	loot hyrule_terrors:entities/stalmoblin
+item	hyrule_terrors:stalmoblin_spawn_egg	Stalmoblin Spawn Egg
+item	hyrule_terrors:stealth_boots	Stealth Boots	durability 338, armor +2 feet, armor_toughness +0.5 feet, epicfight_poise:poise +8 feet	recipe crafting_shaped×1 [hyrule_terrors:stealth_boots]
+item	hyrule_terrors:stealth_chestplate	Stealth Chest Guard	durability 416, armor +5 chest, armor_toughness +0.5 chest, epicfight_poise:poise +20 chest	recipe crafting_shaped×1 [hyrule_terrors:stealth_chestplate]
+item	hyrule_terrors:stealth_helmet	Stealth Mask	durability 286, armor +2 head, armor_toughness +0.5 head, epicfight_poise:poise +8 head	recipe crafting_shaped×1 [hyrule_terrors:stealth_helmet]
+item	hyrule_terrors:stealth_leggings	Stealth Tights	durability 390, armor +4 legs, armor_toughness +0.5 legs, epicfight:stamina -0.75 legs, epicfight_poise:poise +16 legs	recipe crafting_shaped×1 [hyrule_terrors:stealth_leggings]
+item	hyrule_terrors:steel	Steel Ingot			543: advanced_ae:eaelargeappupgrade, advanced_ae:smallappupgrade (+541)
+item	hyrule_terrors:sword_beam	Sword Beam
+item	hyrule_terrors:tough_elixir	Tough Elixir		recipe crafting_shapeless×2 [hyrule_terrors:tough_elixir (+1)]
+item	hyrule_terrors:tough_meat_skewer	Tough Meat & Mushroom Skewer	nutrition 10, saturation 20
+item	hyrule_terrors:white_chuchu_spawn_egg	White Chuchu Spawn Egg
+item	hyrule_terrors:windcleaver	Windcleaver	durability 2031, attack_damage +9 mainhand, attack_speed -2.1 mainhand, epicfight_poise:poise_damage +75 mainhand, epicfight_poise:stance_damage +6 mainhand	loot hyrule_terrors:entities/master_kohga
+item	hyrule_terrors:yellow_chuchu_spawn_egg	Yellow Chuchu Spawn Egg
+item	hyrule_terrors:zora_boots	Zora Boots	durability 429, armor +2 feet, armor_toughness +1 feet, knockback_resistance +0.2 feet, epicfight_poise:poise +8 feet	recipe crafting_shaped×1 [hyrule_terrors:zora_boots]
+item	hyrule_terrors:zora_chestplate	Zora Chestplate	durability 528, armor +6 chest, armor_toughness +1 chest, knockback_resistance +0.2 chest, epicfight:stamina -0.75 chest, epicfight_poise:poise +24 chest	recipe crafting_shaped×1 [hyrule_terrors:zora_chestplate]
+item	hyrule_terrors:zora_helmet	Zora Helm	durability 363, armor +2 head, armor_toughness +1 head, knockback_resistance +0.2 head, epicfight_poise:poise +8 head	recipe crafting_shaped×1 [hyrule_terrors:zora_helmet]
+item	hyrule_terrors:zora_leggings	Zora Greaves	durability 495, armor +5 legs, armor_toughness +1 legs, knockback_resistance +0.2 legs, epicfight:stamina -1.5 legs, epicfight_poise:poise +20 legs	recipe crafting_shaped×1 [hyrule_terrors:zora_leggings]
+structure	hyrule_terrors:bokoblin_fort		minecraft:jigsaw, top_layer_modification	hyrule_terrors:bokoblin_fort spacing 56/16; 83 biomes: ars_elemental:blazing_forest, ars_elemental:cascading_forest, ars_elemental:flashing_forest (+80)
+structure	hyrule_terrors:bokoblin_fort_tree_1		minecraft:jigsaw, top_layer_modification	hyrule_terrors:bokoblin_fort_tree_1 spacing 56/16; 57 biomes: ars_elemental:blazing_forest, ars_elemental:cascading_forest, ars_elemental:flashing_forest (+54)
+structure	hyrule_terrors:bokoblin_fort_tree_2		minecraft:jigsaw, top_layer_modification	hyrule_terrors:bokoblin_fort_tree_2 spacing 56/16; 57 biomes: ars_elemental:blazing_forest, ars_elemental:cascading_forest, ars_elemental:flashing_forest (+54)
+structure	hyrule_terrors:great_fairy_fountain		hyrule_terrors:dry_jigsaw, top_layer_modification	hyrule_terrors:great_fairy_fountain spacing 72/32; 118 biomes: ars_elemental:blazing_forest, ars_elemental:cascading_forest, ars_elemental:flashing_forest (+115)
+structure	hyrule_terrors:guardian_ruins		minecraft:jigsaw, top_layer_modification	hyrule_terrors:guardian_ruins spacing 68/28; 48 biomes: biomeswevegone:allium_shrubland, biomeswevegone:amaranth_grassland, biomeswevegone:araucaria_savanna (+45)
+structure	hyrule_terrors:hinox_clearing		minecraft:jigsaw, top_layer_modification	hyrule_terrors:hinox_clearing spacing 64/28; 110 biomes: ars_elemental:blazing_forest, ars_elemental:cascading_forest, ars_elemental:flashing_forest (+107)
+structure	hyrule_terrors:korok_backpack_camp		hyrule_terrors:dry_jigsaw, top_layer_modification	hyrule_terrors:korok_backpack_camp spacing 48/24; 112 biomes: ars_elemental:blazing_forest, ars_elemental:cascading_forest, ars_elemental:flashing_forest (+109)
+structure	hyrule_terrors:korok_flower_ring		hyrule_terrors:dry_jigsaw, top_layer_modification	hyrule_terrors:korok_puzzles spacing 28/14; 112 biomes: ars_elemental:blazing_forest, ars_elemental:cascading_forest, ars_elemental:flashing_forest (+109)
+structure	hyrule_terrors:korok_grove		hyrule_terrors:dry_jigsaw, top_layer_modification	hyrule_terrors:korok_grove spacing 64/32; 112 biomes: ars_elemental:blazing_forest, ars_elemental:cascading_forest, ars_elemental:flashing_forest (+109)
+structure	hyrule_terrors:korok_leaf_pile		hyrule_terrors:dry_jigsaw, top_layer_modification	hyrule_terrors:korok_puzzles spacing 28/14; 112 biomes: ars_elemental:blazing_forest, ars_elemental:cascading_forest, ars_elemental:flashing_forest (+109)
+structure	hyrule_terrors:korok_pinwheel_stump		hyrule_terrors:dry_jigsaw, top_layer_modification	hyrule_terrors:korok_puzzles spacing 28/14; 112 biomes: ars_elemental:blazing_forest, ars_elemental:cascading_forest, ars_elemental:flashing_forest (+109)
+structure	hyrule_terrors:yiga_hideout_arena		hyrule_terrors:dry_jigsaw, top_layer_modification	hyrule_terrors:yiga_hideout_arena spacing 56/24; 40 biomes: biomeswevegone:araucaria_savanna, biomeswevegone:atacama_outback, biomeswevegone:baobab_savanna (+37)

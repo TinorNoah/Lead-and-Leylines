@@ -1,0 +1,83 @@
+kind	id	name	stats	obtain	used_in
+biome	infinity_gauntlet:soul_biome	Soul Biome	temperature 0.8	in infinity_gauntlet:soul_world	45 spawn rows
+biome	infinity_gauntlet:vormir_biome	Soul Biome	temperature 0.8	in infinity_gauntlet:vormir_world	45 spawn rows
+block	infinity_gauntlet:mindblock	The Sceptre stand	hardness -1
+block	infinity_gauntlet:mindblockempty	The Sceptre stand	hardness -1
+block	infinity_gauntlet:neck_block	Eye of agamotto	hardness -1
+block	infinity_gauntlet:neckstand	Eye of agamotto	hardness -1
+dimension	infinity_gauntlet:soul_world		FlatLevelSource (47266465)     preset     = none     features   = infinity_gauntlet(3), netherite_tweaks_luna(6)	1 biomes
+dimension	infinity_gauntlet:vormir_world		FlatLevelSource (3e5f84d3)     preset     = none     features   = none	1 biomes
+effect	infinity_gauntlet:infinity_stone_decay	Infinity Stone Decay
+effect	infinity_gauntlet:mind_infection	Infinity Infection
+effect	infinity_gauntlet:power_coating	Power Punch
+effect	infinity_gauntlet:power_infection	Infinity Infection
+effect	infinity_gauntlet:reality_infection	Infinity Infection
+effect	infinity_gauntlet:soul_infection	Infinity Infection
+effect	infinity_gauntlet:space_infection	Infinity Infection
+effect	infinity_gauntlet:time_infection	Infinity Infection
+effect	infinity_gauntlet:time_stop	Time Stop
+entity	infinity_gauntlet:entitty_meditate	Z Entity meditate	monster, health 1000	placed in infinity_gauntlet:tree
+entity	infinity_gauntlet:moon_rock	Moon Rock	monster, health 1000, damage 1
+entity	infinity_gauntlet:soulspawner	Soulspawner	monster, health 10, damage 3	placed in infinity_gauntlet:soulspawner
+entity	infinity_gauntlet:test_entity_infinity_stone_mind	Z Entity Infinity Stone Test	monster, health 1000	placed in infinity_gauntlet:mind
+entity	infinity_gauntlet:test_entity_infinity_stone_power	Z Entity Infinity Stone Test	monster, health 1000	placed in infinity_gauntlet:power
+entity	infinity_gauntlet:test_entity_infinity_stone_reality	Z Entity Infinity Stone Test	monster, health 1000	placed in infinity_gauntlet:reality, infinity_gauntlet:vault
+entity	infinity_gauntlet:test_entity_infinity_stone_soul	Z Entity Infinity Stone Test	monster, health 1000	placed in infinity_gauntlet:soul
+entity	infinity_gauntlet:test_entity_infinity_stone_space	Z Entity Infinity Stone Test	monster, health 1000	placed in infinity_gauntlet:space
+entity	infinity_gauntlet:test_entity_infinity_stone_time	Z Entity Infinity Stone Test	monster, health 1000	placed in infinity_gauntlet:time, infinity_gauntlet:time_library
+entity	infinity_gauntlet:timestructure	Timestructure	monster, health 10, damage 3	placed in minecraft:ancient_city/city_center/city_center_3
+item	infinity_gauntlet:cosmi_rod	Cosmi Rod	attack_damage +4.5 mainhand, attack_speed -3.4 mainhand, epicfight:stamina -4.5 mainhand, epicfight_poise:poise_damage +300 mainhand, epicfight_poise:stance_damage +15 mainhand
+item	infinity_gauntlet:cosmi_rod_mind	Cosmi Rod	attack_damage +6.5 mainhand, attack_speed -3.4 mainhand, epicfight:stamina -4.5 mainhand, epicfight_poise:poise_damage +300 mainhand, epicfight_poise:stance_damage +15 mainhand
+item	infinity_gauntlet:cosmi_rod_power	Cosmi Rod	attack_damage +8.5 mainhand, attack_speed -3.4 mainhand, epicfight:stamina -4.5 mainhand, epicfight_poise:poise_damage +300 mainhand, epicfight_poise:stance_damage +15 mainhand
+item	infinity_gauntlet:cosmi_rod_reality	Cosmi Rod	attack_damage +6.5 mainhand, attack_speed -3.4 mainhand, epicfight:stamina -4.5 mainhand, epicfight_poise:poise_damage +300 mainhand, epicfight_poise:stance_damage +15 mainhand
+item	infinity_gauntlet:cosmi_rod_soul	Cosmi Rod	attack_damage +6.5 mainhand, attack_speed -3.4 mainhand, epicfight:stamina -4.5 mainhand, epicfight_poise:poise_damage +300 mainhand, epicfight_poise:stance_damage +15 mainhand
+item	infinity_gauntlet:cosmi_rod_space	Cosmi Rod	attack_damage +6.5 mainhand, attack_speed -3.4 mainhand, epicfight:stamina -4.5 mainhand, epicfight_poise:poise_damage +300 mainhand, epicfight_poise:stance_damage +15 mainhand
+item	infinity_gauntlet:cosmi_rod_time	Cosmi Rod	attack_damage +6.5 mainhand, attack_speed -3.4 mainhand, epicfight:stamina -4.5 mainhand, epicfight_poise:poise_damage +300 mainhand, epicfight_poise:stance_damage +15 mainhand
+item	infinity_gauntlet:cube_block	Tesseract		recipe smithing_transform×1 [infinity_gauntlet:sr]; mined infinity_gauntlet:cube_block	1: integrated_superheroes:infinity_stone/space_stone_from_cube_block
+item	infinity_gauntlet:dual_uru_sword	Dual Uru Sword	durability 12288, attack_damage +12.5 mainhand, attack_speed -3.3 mainhand, epicfight_poise:poise_damage +110 mainhand, epicfight_poise:stance_damage +6 mainhand	recipe crafting_shaped×1 [infinity_gauntlet:uru_d]
+item	infinity_gauntlet:eye_of_agamotto_chestplate	Eye Of Agamotto	durability 240, armor +2 chest, armor_toughness +0 chest, epicfight_poise:poise +8 chest	recipe smithing_transform×1 [infinity_gauntlet:tr]	1: integrated_superheroes:infinity_stone/time_stone_from_eye_of_agamotto_chestplate
+item	infinity_gauntlet:fg_6	Infinity Gauntlet		mined infinity_gauntlet:fg_6
+item	infinity_gauntlet:g_0	Infinity Gauntlet
+item	infinity_gauntlet:g_6	Infinity Gauntlet
+item	infinity_gauntlet:gb_0	Infinity Gauntlet
+item	infinity_gauntlet:gb_6	Infinity Gauntlet	durability 5
+item	infinity_gauntlet:infinity_gauntlet_item	Infinity Gauntlet	durability 5
+item	infinity_gauntlet:infinity_stone_case	Suit-Case
+item	infinity_gauntlet:infinity_stone_tracker	Infinity Stone Tracker
+item	infinity_gauntlet:milano_music	Awesome Mix Vol. 2		loot dungeons_arise:chests/mines_treasure_small, dungeons_arise:chests/mining_system/mining_system_barrels, dungeons_arise:chests/mushroom_mines/mushroom_mines_ores (+4)
+item	infinity_gauntlet:mind	Mind Stone
+item	infinity_gauntlet:mjolnir	Mjölnir
+item	infinity_gauntlet:mjolnir_hammer	Mjölnir	durability 762, attack_damage +10.5 mainhand, attack_speed -3.1 mainhand, epicfight:stamina -3 mainhand, epicfight_poise:poise_damage +200 mainhand, epicfight_poise:stance_damage +10 mainhand	mined infinity_gauntlet:mjolnir, infinity_gauntlet:mjolnir_strike
+item	infinity_gauntlet:mjolnir_strike	Mjölnir
+item	infinity_gauntlet:nano_gauntlet_item	Nano Gauntlet	durability 2
+item	infinity_gauntlet:netherite_stick	Netherite Stick
+item	infinity_gauntlet:ng_0	Nano Gauntlet
+item	infinity_gauntlet:ng_6	Nano Gauntlet
+item	infinity_gauntlet:ngb_0	Nano Gauntlet
+item	infinity_gauntlet:ngb_6	Nano Gauntlet	durability 2
+item	infinity_gauntlet:orb_block	The Orb		mined infinity_gauntlet:orb_block	1: integrated_superheroes:infinity_stone/power_stone_from_orb_block
+item	infinity_gauntlet:power	Power Stone
+item	infinity_gauntlet:raw_uru	Raw Uru		mined infinity_gauntlet:uru_ore
+item	infinity_gauntlet:reality	Reality Stone
+item	infinity_gauntlet:reality_block	Reality Aether		recipe smithing_transform×1 [infinity_gauntlet:rr]; mined infinity_gauntlet:reality_block	1: integrated_superheroes:infinity_stone/reality_stone_from_reality_block
+item	infinity_gauntlet:single_uru_sword	Single Uru Sword	durability 12288, attack_damage +10 mainhand, attack_speed -3.2 mainhand, epicfight_poise:poise_damage +110 mainhand, epicfight_poise:stance_damage +6 mainhand	recipe crafting_shaped×1 [infinity_gauntlet:uru_s]	1: infinity_gauntlet:uru_d
+item	infinity_gauntlet:smithinggauntlet	Smithing Template		loot minecraft:ancient_city
+item	infinity_gauntlet:soul	Soul Stone
+item	infinity_gauntlet:soul_block	Soul Hand		recipe smithing_transform×1 [infinity_gauntlet:sor]; mined infinity_gauntlet:soul_block
+item	infinity_gauntlet:space	Space Stone
+item	infinity_gauntlet:the_sceptre	The Sceptre	attack_damage +6 mainhand, attack_speed -3 mainhand, epicfight:stamina -3 mainhand, epicfight_poise:poise_damage +200 mainhand, epicfight_poise:stance_damage +10 mainhand	mined infinity_gauntlet:mindblock
+item	infinity_gauntlet:time	Time Stone
+item	infinity_gauntlet:uru_boots	Uru Boots	durability 962, armor +4 feet, armor_toughness +3.5 feet, knockback_resistance +0.2 feet, epicfight:stamina -1.5 feet, epicfight_poise:poise +15 feet, integrated_superheroes:ability_damage +8% feet	recipe crafting_shaped×1 [infinity_gauntlet:uru_boots]
+item	infinity_gauntlet:uru_chestplate	Uru Chestplate	durability 1184, armor +9 chest, armor_toughness +3.5 chest, knockback_resistance +0.2 chest, epicfight:stamina -3 chest, epicfight_poise:poise +36 chest, integrated_superheroes:ability_damage +7% chest	recipe crafting_shaped×1, smithing_transform×1 [infinity_gauntlet:uru_chestplate (+1)]	1: infinity_gauntlet:uru_r
+item	infinity_gauntlet:uru_helmet	Uru Helmet	durability 814, armor +4 head, armor_toughness +3.5 head, knockback_resistance +0.2 head, epicfight:stamina -1.5 head, epicfight_poise:poise +15 head, integrated_superheroes:ability_damage +8% head	recipe crafting_shaped×1 [infinity_gauntlet:uru_helmet]
+item	infinity_gauntlet:uru_ingot	Uru Ingot
+item	infinity_gauntlet:uru_leggings	Uru Leggings	durability 1110, armor +7 legs, armor_toughness +3.5 legs, knockback_resistance +0.2 legs, epicfight:stamina -3 legs, epicfight_poise:poise +28 legs, integrated_superheroes:ability_damage +8% legs	recipe crafting_shaped×1 [infinity_gauntlet:uru_leggings]
+item	infinity_gauntlet:uru_ore	Uru Ore		mined infinity_gauntlet:uru_ore
+item	infinity_gauntlet:uru_slim_chestplate	Uru Chestplate	durability 1184, armor +9 chest, armor_toughness +3.5 chest, knockback_resistance +0.2 chest, epicfight:stamina -3 chest, epicfight_poise:poise +36 chest, integrated_superheroes:ability_damage +7% chest	recipe smithing_transform×1 [infinity_gauntlet:uru_r]	1: infinity_gauntlet:uru_rr
+item	infinity_gauntlet:uru_star	Uru Star
+structure	infinity_gauntlet:collectors_vault		minecraft:jigsaw, strongholds	infinity_gauntlet:collectors_vault spacing 260/230; 7 biomes: minecraft:badlands, minecraft:desert, minecraft:eroded_badlands (+4)
+structure	infinity_gauntlet:hydra_bunker		minecraft:jigsaw, underground_structures	infinity_gauntlet:hydra_bunker spacing 180/130; 1 biomes: minecraft:lush_caves
+structure	infinity_gauntlet:milano		minecraft:jigsaw, raw_generation	infinity_gauntlet:milano spacing 540/390; 32 biomes: betterend:amber_land, betterend:blossoming_spires, betterend:chorus_forest (+29)
+structure	infinity_gauntlet:odins_vault		minecraft:jigsaw, underground_structures	infinity_gauntlet:odins_vault spacing 180/130; 2 biomes: minecraft:dripstone_caves, minecraft:lush_caves
+structure	infinity_gauntlet:power_temple		minecraft:jigsaw, raw_generation	infinity_gauntlet:power_temple spacing 180/130; 16 biomes: biomeswevegone:dead_sea, biomeswevegone:lush_stacks, minecraft:cold_ocean (+13)
+structure	infinity_gauntlet:soul_pit		minecraft:jigsaw, surface_structures	infinity_gauntlet:soul_pit spacing 540/390; 1 biomes: minecraft:snowy_plains

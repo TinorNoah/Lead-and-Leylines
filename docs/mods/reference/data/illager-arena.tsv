@@ -1,0 +1,2 @@
+kind	id	name	stats	obtain	used_in
+structure	illager_arena:illager_arena		minecraft:jigsaw, surface_structures	illager_arena:illager_arena spacing 110/90; 1 biomes: minecraft:desert

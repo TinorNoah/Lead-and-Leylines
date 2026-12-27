@@ -1,0 +1,52 @@
+kind	id	name	stats	obtain	used_in
+effect	artifacts:magnetism	Magnetism
+entity	artifacts:mimic	Mimic	misc, health 60, damage 5	placed in compatstructures/compats/artifacts:catacombs/bottom, compatstructures/compats/artifacts:crimson_campfire, compatstructures/compats/artifacts:good_house (+3)	loot artifacts:entities/mimic
+item	artifacts:anglers_hat	Angler's Hat		loot artifacts:items/anglers_hat
+item	artifacts:antidote_vessel	Antidote Vessel		loot artifacts:items/antidote_vessel
+item	artifacts:aqua_dashers	Aqua-Dashers		loot artifacts:items/aqua_dashers
+item	artifacts:bunny_hoppers	Bunny Hoppers		loot artifacts:items/bunny_hoppers
+item	artifacts:charm_of_shrinking	Charm of Shrinking		loot artifacts:items/charm_of_shrinking
+item	artifacts:charm_of_sinking	Charm of Sinking		loot artifacts:items/charm_of_sinking
+item	artifacts:chorus_totem	Chorus Totem		loot artifacts:items/chorus_totem
+item	artifacts:cloud_in_a_bottle	Cloud in a Bottle		loot artifacts:items/cloud_in_a_bottle
+item	artifacts:cowboy_hat	Cowboy Hat		loot artifacts:items/cowboy_hat
+item	artifacts:cross_necklace	Cross Necklace		loot artifacts:items/cross_necklace
+item	artifacts:crystal_heart	Crystal Heart		loot artifacts:items/crystal_heart
+item	artifacts:digging_claws	Digging Claws		loot artifacts:items/digging_claws
+item	artifacts:eternal_steak	Eternal Steak	nutrition 8, saturation 12.8	recipe campfire_cooking×1, smelting×1, smoking×1 [artifacts:eternal_steak_campfire (+2)]
+item	artifacts:everlasting_beef	Everlasting Beef	nutrition 3, saturation 1.8	loot artifacts:items/everlasting_beef	3: artifacts:eternal_steak_campfire, artifacts:eternal_steak_furnace (+1)
+item	artifacts:feral_claws	Feral Claws		loot artifacts:items/feral_claws
+item	artifacts:fire_gauntlet	Fire Gauntlet		loot artifacts:items/fire_gauntlet
+item	artifacts:flame_pendant	Flame Pendant		loot artifacts:items/flame_pendant
+item	artifacts:flippers	Flippers		loot artifacts:items/flippers
+item	artifacts:golden_hook	Golden Hook		loot artifacts:items/golden_hook
+item	artifacts:helium_flamingo	Helium Flamingo		loot artifacts:items/helium_flamingo
+item	artifacts:kitty_slippers	Kitty Slippers		loot artifacts:items/kitty_slippers
+item	artifacts:lucky_scarf	Lucky Scarf		loot artifacts:items/lucky_scarf
+item	artifacts:mimic_spawn_egg	Mimic Spawn Egg
+item	artifacts:night_vision_goggles	Night Vision Goggles		loot artifacts:items/night_vision_goggles
+item	artifacts:novelty_drinking_hat	Novelty Drinking Hat		loot artifacts:items/drinking_hat
+item	artifacts:obsidian_skull	Obsidian Skull		loot artifacts:items/obsidian_skull
+item	artifacts:onion_ring	Onion Ring	nutrition 2, saturation 0	loot artifacts:items/onion_ring
+item	artifacts:panic_necklace	Panic Necklace		loot artifacts:items/panic_necklace
+item	artifacts:pickaxe_heater	Pickaxe Heater		loot artifacts:items/pickaxe_heater
+item	artifacts:plastic_drinking_hat	Plastic Drinking Hat		loot artifacts:items/drinking_hat
+item	artifacts:pocket_piston	Pocket Piston		loot artifacts:items/pocket_piston
+item	artifacts:power_glove	Power Glove		loot artifacts:items/power_glove
+item	artifacts:rooted_boots	Rooted Boots		loot artifacts:items/rooted_boots
+item	artifacts:running_shoes	Running Shoes		loot artifacts:items/running_shoes
+item	artifacts:scarf_of_invisibility	Scarf of Invisibility		loot artifacts:items/scarf_of_invisibility
+item	artifacts:shock_pendant	Shock Pendant		loot artifacts:items/shock_pendant
+item	artifacts:snorkel	Snorkel		loot artifacts:items/snorkel
+item	artifacts:snowshoes	Snowshoes		loot artifacts:items/snowshoes
+item	artifacts:steadfast_spikes	Steadfast Spikes		loot artifacts:items/steadfast_spikes
+item	artifacts:strider_shoes	Strider Shoes		loot artifacts:items/strider_shoes
+item	artifacts:superstitious_hat	Superstitious Hat		loot artifacts:items/superstitious_hat
+item	artifacts:thorn_pendant	Thorn Pendant		loot artifacts:items/thorn_pendant
+item	artifacts:umbrella	Umbrella		loot artifacts:items/umbrella
+item	artifacts:universal_attractor	Universal Attractor		loot artifacts:items/universal_attractor
+item	artifacts:vampiric_glove	Vampiric Glove		loot artifacts:items/vampiric_glove
+item	artifacts:villager_hat	Villager Hat		loot artifacts:items/villager_hat
+item	artifacts:warp_drive	Warp Drive		loot artifacts:items/warp_drive
+item	artifacts:whoopee_cushion	Whoopee Cushion		loot artifacts:items/whoopee_cushion
+item	artifacts:withered_bracelet	Withered Bracelet		loot artifacts:items/withered_bracelet

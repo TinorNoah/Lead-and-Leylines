@@ -1,0 +1,418 @@
+kind	id	name	stats	obtain	used_in
+block	cataclysm:aptrgangr_wall_head	Aptrgangr Head	hardness 1
+block	cataclysm:draugr_wall_head	Draugr Head	hardness 1
+block	cataclysm:kobolediator_wall_skull	Kobolediator Skull	hardness 1
+effect	cataclysm:abyssal_burn	Abyssal Burn
+effect	cataclysm:abyssal_curse	Abyssal Curse
+effect	cataclysm:abyssal_fear	Abyssal Fear
+effect	cataclysm:blazing_brand	Blazing Brand
+effect	cataclysm:blessing_of_amethyst	Blessing of Amethyst
+effect	cataclysm:bone_fracture	Bone Fracture
+effect	cataclysm:curse_of_desert	Curse of Desert
+effect	cataclysm:ghost_form	Ghost Form
+effect	cataclysm:ghost_sickness	Ghost Sickness
+effect	cataclysm:monstrous	Monstrous
+effect	cataclysm:stun	Stun
+effect	cataclysm:wetness	Wetness
+entity	cataclysm:amethyst_crab	Amethyst Crab	monster, health 200, damage 13, armor 10	spawns in 1 biomes: minecraft:lush_caves; structure spawns cataclysm:amethyst_nest; placed in cataclysm:amethyst_crab	loot cataclysm:entities/amethyst_crab
+entity	cataclysm:ancient_remnant	Ancient Remnant	monster, health 450, damage 25, armor 12		loot cataclysm:entities/ancient_remnant
+entity	cataclysm:aptrgangr	Aptrgangr	monster, health 160, damage 18, armor 10	placed in cataclysm:aptrgangr	loot cataclysm:entities/aptrgangr
+entity	cataclysm:cindaria	Cindaria	monster, health 60, damage 7	placed in cataclysm:cindaria	loot cataclysm:entities/cindaria
+entity	cataclysm:clawdian	Clawdian	monster, health 225, damage 16, armor 12	placed in cataclysm:clawdian	loot cataclysm:entities/clawdian
+entity	cataclysm:coral_bardiche	Coral Bardiche	misc	placed in cataclysm:deepling_brute
+entity	cataclysm:coral_golem	Coral Golem	monster, health 110, damage 11, armor 5	spawns in 2 biomes: minecraft:deep_lukewarm_ocean, minecraft:deep_ocean	loot cataclysm:entities/coral_golem
+entity	cataclysm:coral_spear	Coral Spear	misc	placed in cataclysm:deepling
+entity	cataclysm:coralssus	Coralssus	monster, health 160, damage 10, armor 5	placed in cataclysm:coralssus_blue, cataclysm:coralssus_red, cataclysm:coralssus_yellow	loot cataclysm:entities/coralssus
+entity	cataclysm:deepling	Deepling	monster, health 26, damage 4	spawns in 2 biomes: minecraft:deep_lukewarm_ocean, minecraft:deep_ocean; placed in cataclysm:deepling	loot cataclysm:entities/deepling
+entity	cataclysm:deepling_angler	Deepling Angler	monster, health 30, damage 4	spawns in 2 biomes: minecraft:deep_lukewarm_ocean, minecraft:deep_ocean	loot cataclysm:entities/deepling_angler
+entity	cataclysm:deepling_brute	Deepling Brute	monster, health 60, damage 5, armor 8	spawns in 2 biomes: minecraft:deep_lukewarm_ocean, minecraft:deep_ocean; placed in cataclysm:deepling_brute	loot cataclysm:entities/deepling_brute
+entity	cataclysm:deepling_priest	Deepling Priest	monster, health 45, damage 4	spawns in 2 biomes: minecraft:deep_lukewarm_ocean, minecraft:deep_ocean; placed in cataclysm:deepling_priest	loot cataclysm:entities/deepling_priest
+entity	cataclysm:deepling_warlock	Deepling Warlock	monster, health 45, damage 4	spawns in 2 biomes: minecraft:deep_lukewarm_ocean, minecraft:deep_ocean	loot cataclysm:entities/deepling_warlock
+entity	cataclysm:draugr	Draugr	monster, health 28, damage 4, armor 3	placed in cataclysm:draugr_axe, cataclysm:draugr_sword	loot cataclysm:entities/draugr
+entity	cataclysm:drowned_host	Drowned Host	monster, health 20, damage 3, armor 2	placed in cataclysm:octohost_sword, cataclysm:octohost_trident	loot cataclysm:entities/drowned_host
+entity	cataclysm:elite_draugr	Elite Draugr	monster, health 32, damage 5, armor 3	placed in cataclysm:elite_draugr	loot cataclysm:entities/elite_draugr
+entity	cataclysm:ender_golem	Ender Golem	monster, health 150, damage 10, armor 12		loot cataclysm:entities/ender_golem
+entity	cataclysm:ender_guardian	Ender Guardian	monster, health 333, damage 16, armor 20		loot cataclysm:entities/ender_guardian
+entity	cataclysm:endermaptera	Endermaptera	monster, health 16, damage 4, armor 6	structure spawns cataclysm:ruined_citadel	loot cataclysm:entities/endermaptera
+entity	cataclysm:hippocamtus	Hippocamtus	monster, health 85, damage 10, armor 15	placed in cataclysm:hippocamtus	loot cataclysm:entities/hippocamtus
+entity	cataclysm:ignis	Ignis	monster, health 450, damage 14, armor 10		loot cataclysm:entities/ignis
+entity	cataclysm:ignited_berserker	Ignited Berserker	monster, health 65, damage 7.5, armor 8		loot cataclysm:entities/ignited_berserker
+entity	cataclysm:ignited_revenant	Ignited Revenant	monster, health 80, damage 6, armor 12		loot cataclysm:entities/ignited_revenant
+entity	cataclysm:kobolediator	Kobolediator	monster, health 180, damage 14, armor 10	placed in cataclysm:kobolediator	loot cataclysm:entities/kobolediator
+entity	cataclysm:koboleton	Koboleton	monster, health 25, damage 3	spawns in 28 biomes: biomeswevegone:araucaria_savanna, biomeswevegone:baobab_savanna, biomeswevegone:ironwood_gour (+25); structure spawns cataclysm:desert_occupied_village, cataclysm:desert_site, cataclysm:desert_temple; placed in cataclysm:koboleton	loot cataclysm:entities/koboleton
+entity	cataclysm:lionfish	Lionfish	monster, health 12, damage 2		loot cataclysm:entities/lionfish
+entity	cataclysm:maledictus	Maledictus	monster, health 420, damage 13, armor 10		loot cataclysm:entities/maledictus
+entity	cataclysm:modern_remnant	Modern Remnant	creature, health 150, damage 6, armor 5		loot cataclysm:entities/modern_remnant
+entity	cataclysm:netherite_ministrosity	Netherite Ministrosity	creature, health 120, armor 5	placed in cataclysm:ministrosity	loot cataclysm:entities/netherite_ministrosity
+entity	cataclysm:netherite_monstrosity	Netherite Monstrosity	monster, health 600, damage 25, armor 12	placed in cataclysm:monstrosity	loot cataclysm:entities/netherite_monstrosity
+entity	cataclysm:royal_draugr	Royal Draugr	monster, health 30, damage 5, armor 5	placed in cataclysm:royal_draugr_axe, cataclysm:royal_draugr_sword	loot cataclysm:entities/royal_draugr
+entity	cataclysm:scylla	Scylla	monster, health 390, damage 18, armor 12	placed in cataclysm:scylla	loot cataclysm:entities/scylla
+entity	cataclysm:symbiocto	Symbiocto	monster, health 16, damage 3	placed in cataclysm:octohost_sword, cataclysm:octohost_trident	loot cataclysm:entities/symbiocto
+entity	cataclysm:the_baby_leviathan	The Baby Leviathan	creature, health 120, damage 4, armor 5		loot cataclysm:entities/the_baby_leviathan
+entity	cataclysm:the_harbinger	The Harbinger	monster, health 390, damage 9, armor 12	placed in cataclysm:the_harbinger	loot cataclysm:entities/the_harbinger
+entity	cataclysm:the_leviathan	The Leviathan	monster, health 400, damage 15, armor 10		loot cataclysm:entities/the_leviathan
+entity	cataclysm:the_prowler	The Prowler	monster, health 160, damage 14, armor 10	placed in cataclysm:the_prowler	loot cataclysm:entities/the_prowler
+entity	cataclysm:the_watcher	The Watcher	monster, health 25, damage 5, armor 5	placed in cataclysm:the_watcher	loot cataclysm:entities/the_watcher
+entity	cataclysm:urchinkin	Urchinkin	monster, health 12, damage 3	placed in cataclysm:urchinkin	loot cataclysm:entities/urchinkin
+entity	cataclysm:wadjet	Wadjet	monster, health 150, damage 11, armor 5	placed in cataclysm:wadjet	loot cataclysm:entities/wadjet
+entity-other	cataclysm:abyss_blast	Abyss Blast	misc
+entity-other	cataclysm:abyss_blast_portal	Abyss Blast Portal	misc
+entity-other	cataclysm:abyss_mark	entity.cataclysm.abyss_mark	misc
+entity-other	cataclysm:abyss_mine	Abyss Mine	misc
+entity-other	cataclysm:abyss_orb	Abyss Orb	misc
+entity-other	cataclysm:abyss_portal	Abyss Portal	misc
+entity-other	cataclysm:accretion	entity.cataclysm.accretion	misc
+entity-other	cataclysm:amethyst_cluster_projectile	Amethyst Cluster	misc
+entity-other	cataclysm:ancient_desert_stele	Ancient Desert Stele	misc
+entity-other	cataclysm:ashen_breath	Ashen Breath	misc
+entity-other	cataclysm:axe_blade	Axe Blade	misc
+entity-other	cataclysm:blazing_bone	entity.cataclysm.blazing_bone	misc
+entity-other	cataclysm:bolt_strike	Bolt Strike	misc
+entity-other	cataclysm:brontes	entity.cataclysm.brontes	misc
+entity-other	cataclysm:cm_falling_block	Cataclysm Falling Block	misc
+entity-other	cataclysm:cursed_sandstorm	entity.cataclysm.cursed_sandstorm	misc
+entity-other	cataclysm:death_laser_beam	Death Laser Beam	misc
+entity-other	cataclysm:dimensional_rift	Dimensional Rift	misc
+entity-other	cataclysm:earthquake	Earthquake	misc
+entity-other	cataclysm:ender_guardian_bullet	Ender Guardian Bullet	misc
+entity-other	cataclysm:eye_of_dungeon	entity.cataclysm.eye_of_dungeon	misc
+entity-other	cataclysm:flame_jet	Flame Jet	misc
+entity-other	cataclysm:flame_strike	Flame Strike	misc
+entity-other	cataclysm:flare_bomb	Flare Bomb	misc
+entity-other	cataclysm:ignis_abyss_fireball	Ignis' Abyss Fireball	misc
+entity-other	cataclysm:ignis_fireball	Ignis' Fireball	misc
+entity-other	cataclysm:laser_beam	Laser Beam	misc
+entity-other	cataclysm:lava_bomb	Lava Bomb	misc
+entity-other	cataclysm:lightning_area_effect	Lightning Area Effect	misc
+entity-other	cataclysm:lightning_spear	Lightning Spear	misc
+entity-other	cataclysm:lightning_storm	Lightning Storm	misc
+entity-other	cataclysm:lionfish_spike	Lionfish's Spike	misc
+entity-other	cataclysm:mini_abyss_blast	Mini Abyss Blast	misc
+entity-other	cataclysm:octo_ink	Octo Ink	misc
+entity-other	cataclysm:phantom_arrow	Phantom Arrow	misc
+entity-other	cataclysm:phantom_halberd	Phantom Halberd	misc
+entity-other	cataclysm:player_ceraunus	entity.cataclysm.player_ceraunus	misc
+entity-other	cataclysm:poison_dart	entity.cataclysm.poison_dart	misc
+entity-other	cataclysm:portal_abyss_blast	Portal's Abyss Blast	misc
+entity-other	cataclysm:sandstorm	Sandstorm	misc
+entity-other	cataclysm:sandstorm_projectile	Sandstorm Projectile	misc
+entity-other	cataclysm:screen_shake	entity.cataclysm.screen_shake	misc
+entity-other	cataclysm:scylla_ceraunus	Ceraunus	misc
+entity-other	cataclysm:sky_color	entity.cataclysm.sky_color	misc
+entity-other	cataclysm:spark	entity.cataclysm.spark	misc
+entity-other	cataclysm:storm_serpent	Storm Serpent	misc
+entity-other	cataclysm:the_leviathan_tongue	entity.cataclysm.the_leviathan_tongue	misc
+entity-other	cataclysm:tidal_hook	Tidal Hook	misc
+entity-other	cataclysm:tidal_tentacle	Tidal Tentacle	misc
+entity-other	cataclysm:urchin_spike	entity.cataclysm.urchin_spike	misc
+entity-other	cataclysm:void_howitzer	Void Howitzer	misc
+entity-other	cataclysm:void_rune	Void Rune	misc
+entity-other	cataclysm:void_scatter_arrow	Void Scatter Arrow	misc
+entity-other	cataclysm:void_shard	Void Shard	misc
+entity-other	cataclysm:void_vortex	Void Vortex	misc
+entity-other	cataclysm:wall_watcher	entity.cataclysm.wall_watcher	misc
+entity-other	cataclysm:water_spear	Water Spear	misc
+entity-other	cataclysm:wave	Wave	misc
+entity-other	cataclysm:wither_homing_missile	Wither Homing Missile	misc
+entity-other	cataclysm:wither_howitzer	Wither Howitzer	misc
+entity-other	cataclysm:wither_missile	Wither Missile	misc
+entity-other	cataclysm:wither_smoke_effect	Wither Smoke	misc
+item	cataclysm:abyss_eye	Eye of Abyss		recipe crafting_shaped×1 [cataclysm:abyss_eye]	6: theoreticalsciences:concept_compression/dimensional_singularity, theoreticalsciences:concept_compression/omnium_ingot_transfinite (+4)
+item	cataclysm:abyssal_egg	Abyssal Egg		mined cataclysm:abyssal_egg; loot cataclysm:entities/the_baby_leviathan, cataclysm:entities/the_leviathan
+item	cataclysm:abyssal_sacrifice	Abyssal Sacrifice		recipe crafting_shapeless×2 [cataclysm:abyssal_sacrifice (+1)]
+item	cataclysm:altar_of_abyss	Altar of Abyss
+item	cataclysm:altar_of_amethyst	Altar of Amethyst
+item	cataclysm:altar_of_fire	Altar of Fire
+item	cataclysm:altar_of_void	Altar of Void
+item	cataclysm:amethyst_crab_meat	Amethyst Crab Meat	nutrition 6, saturation 14.4	loot cataclysm:chests/amethyst_nest_chest, cataclysm:entities/amethyst_crab, cataclysm_of_chaos:chests/cataclysm_cache_farm (+1)	1: cataclysm:amethyst_bless/blessed_amethyst_crab_meat
+item	cataclysm:amethyst_crab_shell	Amethyst Crab Shell		loot cataclysm:chests/amethyst_nest_chest, cataclysm:entities/amethyst_crab, cataclysm_of_chaos:chests/cataclysm_cache_upper	2: cataclysm:bloom_stone_pauldrons, cataclysm_nouveau:glyph_amethyst_cluster
+item	cataclysm:amethyst_crab_spawn_egg	Amethyst Crab Spawn Egg
+item	cataclysm:ancient_metal_block	Block of Ancient Metal		recipe crafting_shaped×1 [cataclysm:ancient_metal_block]; mined cataclysm:ancient_metal_block; loot cataclysm:entities/ancient_remnant	1: cataclysm:ancient_metal_ingot
+item	cataclysm:ancient_metal_ingot	Ancient Metal Ingot		recipe crafting_shaped×1, crafting_shapeless×1, modulargolems:golem_part_blasting×1, modulargolems:golem_part_smelting×1 [cataclysm:ancient_metal_ingot (+3)]; loot cataclysm:chests/desert_treasure, cataclysm:entities/kobolediator, cataclysm:entities/koboleton (+2)	49: advanced_ae:eaelargeappupgrade, advanced_ae:smallappupgrade (+47)
+item	cataclysm:ancient_metal_nugget	Ancient Metal Nugget		recipe blasting×2, crafting_shapeless×1, smelting×2 [cataclysm:ancient_metal_nugget (+4)]; loot cataclysm:entities/koboleton, cataclysm_of_chaos:chests/cataclysm_cache_firewell, cataclysm_of_chaos:chests/cataclysm_cache_lower	3: cataclysm:ancient_metal_ingot_from_nuggets, eternal_starlight:chain_of_souls (+1)
+item	cataclysm:ancient_remnant_spawn_egg	Ancient Remnant Spawn Egg
+item	cataclysm:ancient_spear	Ancient Spear	durability 1800, entity_interaction_range +2 mainhand, attack_damage +8.5 mainhand, attack_speed -2.6 mainhand, epicfight_poise:poise_damage +110 mainhand, epicfight_poise:stance_damage +6 mainhand, entity_interaction_range +0 mainhand	recipe crafting_shaped×1 [cataclysm:ancient_spear]	2: cataclysm:ancient_metal_nugget_from_smelting, cataclysm:blasting/ancient_metal_nugget_from_blasting
+item	cataclysm:aptrgangr_head	Aptrgangr Head		mined cataclysm:aptrgangr_head
+item	cataclysm:aptrgangr_spawn_egg	Aptrgangr Spawn Egg
+item	cataclysm:astrape	Astrape	entity_interaction_range +2 mainhand, attack_damage +9.5 mainhand, attack_speed -2.6 mainhand, epicfight_poise:poise_damage +110 mainhand, epicfight_poise:stance_damage +6 mainhand, entity_interaction_range +0 mainhand	recipe crafting_shaped×1 [cataclysm:astrape]	1: cataclysm:weapon_infusion/brontes
+item	cataclysm:athame	Athame	durability 131, attack_damage +4 mainhand, attack_speed -1.8 mainhand, entity_interaction_range -1 mainhand, epicfight_poise:poise_damage +50 mainhand, epicfight_poise:stance_damage +4 mainhand, entity_interaction_range +0 mainhand	loot cataclysm:entities/deepling_priest, cataclysm:entities/deepling_warlock	4: cataclysm:abyssal_sacrifice, cataclysm:abyssal_sacrifice2 (+2)
+item	cataclysm:azure_sea_shield	Azure Sea Shield	durability 514, epicfight:stamina -4 mainhand, epicfight:stamina -4 offhand, epicfight_poise:poise +30 mainhand, epicfight_poise:poise +30 offhand	recipe crafting_shaped×1 [cataclysm:azure_sea_shield]
+item	cataclysm:azure_seastone	Azure Seastone		recipe crafting_shaped×1 [cataclysm:azure_seastone]; mined cataclysm:azure_seastone	48: cataclysm:azure_seastone_mural_empty, cataclysm:azure_seastone_pillar (+46)
+item	cataclysm:azure_seastone_brick_slab	Azure Seastone Brick Slab		recipe crafting_shaped×1, stonecutting×1 [cataclysm:azure_seastone_brick_slab (+1)]; mined cataclysm:azure_seastone_brick_slab
+item	cataclysm:azure_seastone_brick_stairs	Azure Seastone Brick Stairs		recipe crafting_shaped×1, stonecutting×1 [cataclysm:azure_seastone_brick_stairs (+1)]; mined cataclysm:azure_seastone_brick_stairs
+item	cataclysm:azure_seastone_brick_wall	Azure Seastone Brick Wall		recipe crafting_shaped×1, stonecutting×1 [cataclysm:azure_seastone_brick_wall (+1)]; mined cataclysm:azure_seastone_brick_wall
+item	cataclysm:azure_seastone_bricks	Azure Seastone Bricks		recipe crafting_shaped×1, stonecutting×1 [cataclysm:azure_seastone_bricks (+1)]; mined cataclysm:azure_seastone_bricks	11: cataclysm:azure_seastone_brick_slab, cataclysm:azure_seastone_brick_stairs (+9)
+item	cataclysm:azure_seastone_fence	Azure Seastone Fence		recipe stonecutting×1 [cataclysm:stonecutting/azure_seastone_fence_from_stonecutting]; mined cataclysm:azure_seastone_fence
+item	cataclysm:azure_seastone_mural_cindaria	Azure Seastone Mural(Cindaria)		mined cataclysm:azure_seastone_mural_cindaria
+item	cataclysm:azure_seastone_mural_clawdian	Azure Seastone Mural(Clawdian)		mined cataclysm:azure_seastone_mural_clawdian
+item	cataclysm:azure_seastone_mural_empty	Azure Seastone Mural(Inhibited Natural Creativity)		recipe crafting_shaped×1 [cataclysm:azure_seastone_mural_empty]; mined cataclysm:azure_seastone_mural_empty
+item	cataclysm:azure_seastone_mural_harvest	Azure Seastone Mural(Harvest)		mined cataclysm:azure_seastone_mural_harvest
+item	cataclysm:azure_seastone_mural_hippocamtus	Azure Seastone Mural(Hippocamtus)		mined cataclysm:azure_seastone_mural_hippocamtus
+item	cataclysm:azure_seastone_mural_sea	Azure Seastone Mural(Sea)		mined cataclysm:azure_seastone_mural_sea
+item	cataclysm:azure_seastone_mural_smithing	Azure Seastone Mural(Smithing)		mined cataclysm:azure_seastone_mural_smithing
+item	cataclysm:azure_seastone_mural_thunder	Azure Seastone Mural(Thunder)		mined cataclysm:azure_seastone_mural_thunder
+item	cataclysm:azure_seastone_mural_underworld	Azure Seastone Mural(Underworld)		mined cataclysm:azure_seastone_mural_underworld
+item	cataclysm:azure_seastone_mural_urchinkin	Azure Seastone Mural(Urchinkin)		mined cataclysm:azure_seastone_mural_urchinkin
+item	cataclysm:azure_seastone_mural_wisdom	Azure Seastone Mural(Wisdom)		mined cataclysm:azure_seastone_mural_wisdom
+item	cataclysm:azure_seastone_pillar	Azure Seastone Pillar		recipe crafting_shaped×1, stonecutting×1 [cataclysm:azure_seastone_pillar (+1)]; mined cataclysm:azure_seastone_pillar	2: cataclysm:azure_seastone_pillar_wall, cataclysm:stonecutting/azure_seastone_pillar_wall_from_stonecutting
+item	cataclysm:azure_seastone_pillar_wall	Azure Seastone Pillar Wall		recipe crafting_shaped×1, stonecutting×1 [cataclysm:azure_seastone_pillar_wall (+1)]; mined cataclysm:azure_seastone_pillar_wall
+item	cataclysm:azure_seastone_slab	Azure Seastone Slab		recipe crafting_shaped×1, stonecutting×1 [cataclysm:azure_seastone_slab (+1)]; mined cataclysm:azure_seastone_slab	2: cataclysm:chiseled_seastone, create_dragons_plus:sandpaper_polishing/cataclysm/azure_seastone_slab
+item	cataclysm:azure_seastone_stairs	Azure Seastone Stairs		recipe crafting_shaped×1, stonecutting×2 [cataclysm:azure_seastone_stairs (+2)]; mined cataclysm:azure_seastone_stairs	1: create_dragons_plus:sandpaper_polishing/cataclysm/azure_seastone_stairs
+item	cataclysm:azure_seastone_tiles	Azure Seastone Tiles		recipe crafting_shaped×1, stonecutting×1 [cataclysm:azure_seastone_tiles (+1)]; mined cataclysm:azure_seastone_tiles
+item	cataclysm:azure_seastone_wall	Azure Seastone Wall		recipe crafting_shaped×1 [cataclysm:azure_seastone_wall]; mined cataclysm:azure_seastone_wall, cataclysm:polished_azure_seastone_wall	1: create_dragons_plus:sandpaper_polishing/cataclysm/azure_seastone_wall
+item	cataclysm:belt_of_beginner	Belt of Beginner		recipe crafting_shaped×1 [cataclysm:belt_of_beginner]
+item	cataclysm:belt_of_monstrosity	item.cataclysm.belt_of_monstrosity
+item	cataclysm:berserker_soul_amulet	Berserker Soul Amulet		loot cataclysm:chests/abandoned_treasure
+item	cataclysm:black_steel_axe	Black Steel Axe	durability 750, attack_damage +8 mainhand, attack_speed -3.1 mainhand, epicfight:stamina -3 mainhand, epicfight_poise:poise_damage +200 mainhand, epicfight_poise:stance_damage +10 mainhand	recipe crafting_shaped×1 [cataclysm:black_steel_axe]; loot cataclysm:chests/abandoned_treasure, cataclysm:chests/frosted_prison_treasure	3: apothic_compats:salvaging/cataclysm/black_steel_tools, cataclysm:black_steel_nugget_from_smelting (+1)
+item	cataclysm:black_steel_block	Black Steel Block		recipe crafting_shaped×1 [cataclysm:black_steel_block]; mined cataclysm:black_steel_block	3: cataclysm:black_steel_fence, cataclysm:black_steel_ingot_from_block (+1)
+item	cataclysm:black_steel_fence	Black Steel Fence		recipe crafting_shaped×1 [cataclysm:black_steel_fence]; mined cataclysm:black_steel_fence
+item	cataclysm:black_steel_hoe	Black Steel Hoe	durability 750, attack_damage +0 mainhand, attack_speed -1 mainhand, epicfight_poise:poise_damage +50 mainhand, epicfight_poise:stance_damage +4 mainhand	recipe crafting_shaped×1 [cataclysm:black_steel_hoe]	3: apothic_compats:salvaging/cataclysm/black_steel_tools, cataclysm:black_steel_nugget_from_smelting (+1)
+item	cataclysm:black_steel_ingot	Black Steel Ingot		recipe apotheosis:salvaging×1, crafting_shaped×1, crafting_shapeless×1 [apothic_compats:salvaging/cataclysm/black_steel_tools (+2)]; loot cataclysm:chests/abandoned, cataclysm:chests/abandoned_treasure, cataclysm:chests/frosted_prison_treasure (+6)	45: advanced_ae:eaelargeappupgrade, advanced_ae:smallappupgrade (+43)
+item	cataclysm:black_steel_nugget	Black Steel Nugget		recipe blasting×2, crafting_shapeless×1, smelting×2 [cataclysm:black_steel_nugget (+4)]; loot cataclysm:entities/aptrgangr, cataclysm:entities/draugr, cataclysm:entities/elite_draugr (+2)	4: cataclysm:black_steel_ingot_from_nuggets, cataclysm:black_steel_targe (+2)
+item	cataclysm:black_steel_pickaxe	Black Steel Pickaxe	durability 750, attack_damage +3 mainhand, attack_speed -2.8 mainhand, epicfight:stamina -1.5 mainhand, epicfight_poise:poise_damage +150 mainhand, epicfight_poise:stance_damage +8 mainhand	recipe crafting_shaped×1 [cataclysm:black_steel_pickaxe]	3: apothic_compats:salvaging/cataclysm/black_steel_tools, cataclysm:black_steel_nugget_from_smelting (+1)
+item	cataclysm:black_steel_shovel	Black Steel Shovel	durability 750, attack_damage +3.5 mainhand, attack_speed -3 mainhand, epicfight:stamina -3 mainhand, epicfight_poise:poise_damage +200 mainhand, epicfight_poise:stance_damage +10 mainhand	recipe crafting_shaped×1 [cataclysm:black_steel_shovel]; loot cataclysm:chests/abandoned_treasure	3: apothic_compats:salvaging/cataclysm/black_steel_tools, cataclysm:black_steel_nugget_from_smelting (+1)
+item	cataclysm:black_steel_sword	Black Steel Sword	durability 750, attack_damage +5 mainhand, attack_speed -2.4 mainhand, epicfight_poise:poise_damage +110 mainhand, epicfight_poise:stance_damage +6 mainhand	recipe crafting_shaped×1 [cataclysm:black_steel_sword]; loot cataclysm:chests/abandoned_treasure, cataclysm:chests/frosted_prison_treasure	3: apothic_compats:salvaging/cataclysm/black_steel_tools, cataclysm:black_steel_nugget_from_smelting (+1)
+item	cataclysm:black_steel_targe	Black Steel Targe	durability 840, epicfight:stamina -4 mainhand, epicfight:stamina -4 offhand, epicfight_poise:poise +30 mainhand, epicfight_poise:poise +30 offhand	recipe crafting_shaped×1 [cataclysm:black_steel_targe]
+item	cataclysm:black_steel_wall	Black Steel Wall		recipe crafting_shaped×1 [cataclysm:black_steel_wall]; mined cataclysm:black_steel_wall
+item	cataclysm:blackstone_pillar	Blackstone Pillar		recipe crafting_shaped×1, stonecutting×1 [cataclysm:blackstone_pillar (+1)]; mined cataclysm:blackstone_pillar
+item	cataclysm:blazing_bone	item.cataclysm.blazing_bone
+item	cataclysm:blazing_grips	Blazing Grips		recipe crafting_shaped×1 [cataclysm:blazing_grips]
+item	cataclysm:blessed_amethyst_crab_meat	Blessed Amethyst Crab Meat	nutrition 6, saturation 14.4	recipe cataclysm:amethyst_bless×1 [cataclysm:amethyst_bless/blessed_amethyst_crab_meat]
+item	cataclysm:blood_clot	item.cataclysm.blood_clot
+item	cataclysm:bloom_stone_pauldrons	Bloom Stone Pauldrons	durability 480, cataclysm:nature_heal +15 chest, armor +9 chest, armor_toughness +2 chest, knockback_resistance +0.1 chest, epicfight:stamina -3 chest, epicfight_poise:poise +36 chest, integrated_superheroes:ability_damage +7% chest	recipe crafting_shaped×1 [cataclysm:bloom_stone_pauldrons]
+item	cataclysm:bone_reptile_chestplate	Bone Reptile Chestplate	durability 560, armor +11 chest, armor_toughness +2.5 chest, knockback_resistance +0.15 chest, epicfight:stamina -3.75 chest, epicfight_poise:poise +40 chest, integrated_superheroes:ability_damage +25% chest	recipe crafting_shaped×1 [cataclysm:bone_reptile_chestplate]
+item	cataclysm:bone_reptile_helmet	Bone Reptile Helmet	durability 385, armor +6 head, armor_toughness +2.5 head, knockback_resistance +0.15 head, epicfight:stamina -2.25 head, epicfight_poise:poise +15 head, integrated_superheroes:ability_damage +45% head	recipe crafting_shaped×1 [cataclysm:bone_reptile_helmet]
+item	cataclysm:boss_respawner	Boss Respawner
+item	cataclysm:brontes	Brontes	durability 2800, attack_damage +13 mainhand, attack_speed -3 mainhand, epicfight:stamina -3 mainhand, epicfight_poise:poise_damage +200 mainhand, epicfight_poise:stance_damage +10 mainhand	recipe cataclysm:weapon_fusion×1 [cataclysm:weapon_infusion/brontes]
+item	cataclysm:bulwark_of_the_flame	Bulwark of the Flame		recipe crafting_shaped×1 [cataclysm:bulwark_of_the_flame]	1: cataclysm:weapon_infusion/gauntlet_of_bulwark
+item	cataclysm:burning_ashes	Burning Ashes		recipe crafting_shaped×1 [cataclysm:burning_ashes]; loot cataclysm:entities/ignited_revenant	4: cataclysm_nouveau:glyph_ashen_breath, cataclysm_nouveau:glyph_blazing_bone (+2)
+item	cataclysm:ceraunus	Ceraunus	entity_interaction_range +1 mainhand, attack_damage +15 mainhand, attack_speed -3.3 mainhand, epicfight:stamina -4.5 mainhand, epicfight_poise:poise_damage +300 mainhand, epicfight_poise:stance_damage +15 mainhand, entity_interaction_range +0 mainhand	recipe crafting_shaped×1 [cataclysm:ceraunus]	1: cataclysm_nouveau:glyph_ceraunus
+item	cataclysm:chain_of_soul_binding	Chain of Soul Binding
+item	cataclysm:chiseled_azure_seastone	Chiseled Azure Seastone		recipe crafting_shaped×1, stonecutting×1 [cataclysm:chiseled_seastone (+1)]; mined cataclysm:chiseled_azure_seastone
+item	cataclysm:chiseled_azure_seastone_pillar	Chiseled Azure Seastone Pillar		recipe crafting_shaped×1, stonecutting×1 [cataclysm:chiseled_azure_seastone_pillar (+1)]; mined cataclysm:chiseled_azure_seastone_pillar	2: cataclysm:chiseled_azure_seastone_pillar_wall, cataclysm:stonecutting/chiseled_azure_seastone_pillar_wall_from_stonecutting
+item	cataclysm:chiseled_azure_seastone_pillar_wall	Chiseled Azure Seastone Pillar Wall		recipe crafting_shaped×1, stonecutting×1 [cataclysm:chiseled_azure_seastone_pillar_wall (+1)]; mined cataclysm:chiseled_azure_seastone_pillar_wall
+item	cataclysm:chiseled_end_stone_bricks	Chiseled End Stone Bricks		recipe crafting_shaped×1, stonecutting×1 [cataclysm:chiseled_end_stone_bricks (+1)]; mined cataclysm:chiseled_end_stone_bricks
+item	cataclysm:chiseled_obsidian_bricks	Chiseled Obsidian Bricks		recipe crafting_shaped×1, stonecutting×1 [cataclysm:chiseled_obsidian_bricks (+1)]; mined cataclysm:chiseled_obsidian_bricks
+item	cataclysm:chiseled_purpur_block	Chiseled Purpur Block		recipe crafting_shaped×1, stonecutting×1 [cataclysm:chiseled_purpur_block (+1)]; mined cataclysm:chiseled_purpur_block
+item	cataclysm:chiseled_stone_brick_pillar	Chiseled Stone Brick Pillar		recipe crafting_shaped×1, stonecutting×1 [cataclysm:chiseled_stone_brick_pillar (+1)]; mined cataclysm:chiseled_stone_brick_pillar
+item	cataclysm:chitin_claw	Chitin Claw		loot cataclysm:entities/clawdian
+item	cataclysm:chorus_fence	Chorus Fence		recipe crafting_shaped×1, create:cutting×1 [cataclysm:chorus_fence (+1)]; mined cataclysm:chorus_fence	4: alchemistry:dissolver/fences/wooden, ars_unification:cut/mekanism/sawing/fences (+2)
+item	cataclysm:chorus_planks	Chorus Planks		recipe crafting_shapeless×1, create:cutting×1 [cataclysm:chorus_planks (+1)]; mined cataclysm:chorus_planks	8: cataclysm:chorus_fence, cataclysm:chorus_slab (+6)
+item	cataclysm:chorus_slab	Chorus Slab		recipe crafting_shaped×1, create:cutting×1 [cataclysm:chorus_slab (+1)]; mined cataclysm:chorus_slab
+item	cataclysm:chorus_stairs	Chorus Stairs		recipe crafting_shaped×1, create:cutting×1 [cataclysm:chorus_stairs (+1)]; mined cataclysm:chorus_stairs
+item	cataclysm:chorus_stem	Chorus Stem		recipe crafting_shaped×1 [cataclysm:chorus_stem]; mined cataclysm:chorus_stem	1: cataclysm:chorus_planks
+item	cataclysm:chorus_trapdoor	Chorus Trapdoor		recipe crafting_shaped×1, create:cutting×1 [cataclysm:chorus_trapdoor (+1)]; mined cataclysm:chorus_trapdoor
+item	cataclysm:cindaria_spawn_egg	Cindaria Spawn Egg
+item	cataclysm:clawdian_spawn_egg	Clawdian Spawn Egg
+item	cataclysm:coral_bardiche	Coral Bardiche	durability 160, attack_damage +9 mainhand, attack_speed -3.2 mainhand, entity_interaction_range +1.5 mainhand, epicfight:stamina -4.5 mainhand, epicfight_poise:poise_damage +300 mainhand, epicfight_poise:stance_damage +15 mainhand, entity_interaction_range +0 mainhand
+item	cataclysm:coral_chunk	Coral Chunk		loot cataclysm:entities/coralssus	1: cataclysm:abyssal_sacrifice2
+item	cataclysm:coral_golem_spawn_egg	Coral Golem Spawn Egg
+item	cataclysm:coral_spear	Coral Spear	durability 110, attack_damage +5.5 mainhand, attack_speed -2.9 mainhand, epicfight:stamina -3 mainhand, epicfight_poise:poise_damage +200 mainhand, epicfight_poise:stance_damage +10 mainhand
+item	cataclysm:coralssus_spawn_egg	Coralssus Spawn Egg
+item	cataclysm:crystallized_coral	Crystallized Coral		recipe crafting_shaped×1 [cataclysm:crystallized_coral]	1: cataclysm:abyssal_sacrifice
+item	cataclysm:crystallized_coral_fragments	Crystallized Coral Fragments		loot cataclysm:entities/coral_golem, cataclysm_of_chaos:chests/cataclysm_cache_upper	1: cataclysm:crystallized_coral
+item	cataclysm:cursed_bow	Cursed Bow		recipe crafting_shaped×1 [cataclysm:cursed_bow]	1: cataclysm:weapon_infusion/wrath_of_the_desert
+item	cataclysm:cursed_eye	Eye of Curse		recipe crafting_shaped×1 [cataclysm:cursed_eye]
+item	cataclysm:cursed_tombstone	Cursed Tombstone
+item	cataclysm:cursium_block	Block of Cursium		recipe crafting_shaped×1 [cataclysm:cursium_block]; mined cataclysm:cursium_block	4: cataclysm:cursium_ingot, modulargolems:maledictus_chestplate (+2)
+item	cataclysm:cursium_boots	Cursium Boots	durability 585, armor +5 feet, armor_toughness +4 feet, knockback_resistance +0.05 feet, epicfight:stamina -2.25 feet, epicfight_poise:poise +15 feet, integrated_superheroes:ability_damage +22% feet	recipe smithing_transform×1 [cataclysm:smithing/cursium_boots]	2: cataclysm:smithing/ignitium_boots, eternal_hunts:soul_boots
+item	cataclysm:cursium_chestplate	Cursium Chestplate	durability 720, armor +10 chest, armor_toughness +4 chest, knockback_resistance +0.05 chest, epicfight:stamina -3.75 chest, epicfight_poise:poise +40 chest, integrated_superheroes:ability_damage +20% chest	recipe smithing_transform×1 [cataclysm:smithing/cursium_chestplate]	3: cataclysm:smithing/ignitium_chestplate, eternal_hunts:soul_chestplate (+1)
+item	cataclysm:cursium_helmet	Cursium Helmet	durability 495, armor +5 head, armor_toughness +4 head, knockback_resistance +0.05 head, epicfight:stamina -2.25 head, epicfight_poise:poise +15 head, integrated_superheroes:ability_damage +22% head	recipe smithing_transform×1 [cataclysm:smithing/cursium_helmet]	2: cataclysm:smithing/ignitium_helmet, eternal_hunts:soul_helmet
+item	cataclysm:cursium_ingot	Cursium Ingot		recipe crafting_shaped×1, crafting_shapeless×1, modulargolems:golem_part_blasting×1, modulargolems:golem_part_smelting×1 [cataclysm:cursium_ingot (+3)]; loot cataclysm:entities/maledictus	65: advanced_ae:eaelargeappupgrade, advanced_ae:smallappupgrade (+63)
+item	cataclysm:cursium_leggings	Cursium Leggings	durability 675, armor +8 legs, armor_toughness +4 legs, knockback_resistance +0.05 legs, epicfight:stamina -3.75 legs, epicfight_poise:poise +30 legs, integrated_superheroes:ability_damage +20% legs	recipe smithing_transform×1 [cataclysm:smithing/cursium_leggings]	2: cataclysm:smithing/ignitium_leggings, eternal_hunts:soul_leggings
+item	cataclysm:cursium_upgrade_smithing_template	Smithing Template		recipe crafting_shaped×1 [cataclysm:cursium_upgrade_smithing_template]	22: cataclysm:smithing/cursium_boots, cataclysm:smithing/cursium_chestplate (+20)
+item	cataclysm:curved_azure_seastone_cindaria_1	Curved Azure Seastone(Cindaria 1)		recipe stonecutting×1 [cataclysm:stonecutting/curved_azure_seastone_cindaria_1]; mined cataclysm:curved_azure_seastone_cindaria_1
+item	cataclysm:curved_azure_seastone_cindaria_2	Curved Azure Seastone(Cindaria 2)		recipe stonecutting×1 [cataclysm:stonecutting/curved_azure_seastone_cindaria_2]; mined cataclysm:curved_azure_seastone_cindaria_2
+item	cataclysm:curved_azure_seastone_cindaria_3	Curved Azure Seastone(Cindaria 3)		recipe stonecutting×1 [cataclysm:stonecutting/curved_azure_seastone_cindaria_3]; mined cataclysm:curved_azure_seastone_cindaria_3
+item	cataclysm:curved_azure_seastone_cindaria_4	Curved Azure Seastone(Cindaria 4)		recipe stonecutting×1 [cataclysm:stonecutting/curved_azure_seastone_cindaria_4]; mined cataclysm:curved_azure_seastone_cindaria_4
+item	cataclysm:curved_azure_seastone_clawdian_1	Curved Azure Seastone(Clawdian 1)		recipe stonecutting×1 [cataclysm:stonecutting/curved_azure_seastone_clawdian_1]; mined cataclysm:curved_azure_seastone_clawdian_1
+item	cataclysm:curved_azure_seastone_clawdian_2	Curved Azure Seastone(Clawdian 2)		recipe stonecutting×1 [cataclysm:stonecutting/curved_azure_seastone_clawdian_2]; mined cataclysm:curved_azure_seastone_clawdian_2
+item	cataclysm:curved_azure_seastone_clawdian_3	Curved Azure Seastone(Clawdian 3)		recipe stonecutting×1 [cataclysm:stonecutting/curved_azure_seastone_clawdian_3]; mined cataclysm:curved_azure_seastone_clawdian_3
+item	cataclysm:curved_azure_seastone_clawdian_4	Curved Azure Seastone(Clawdian 4)		recipe stonecutting×1 [cataclysm:stonecutting/curved_azure_seastone_clawdian_4]; mined cataclysm:curved_azure_seastone_clawdian_4
+item	cataclysm:curved_azure_seastone_hippocamtus_1	Curved Azure Seastone(Hippocamtus 1)		recipe stonecutting×1 [cataclysm:stonecutting/curved_azure_seastone_hippocamtus_1]; mined cataclysm:curved_azure_seastone_hippocamtus_1
+item	cataclysm:curved_azure_seastone_hippocamtus_2	Curved Azure Seastone(Hippocamtus 2)		recipe stonecutting×1 [cataclysm:stonecutting/curved_azure_seastone_hippocamtus_2]; mined cataclysm:curved_azure_seastone_hippocamtus_2
+item	cataclysm:curved_azure_seastone_hippocamtus_3	Curved Azure Seastone(Hippocamtus 3)		recipe stonecutting×1 [cataclysm:stonecutting/curved_azure_seastone_hippocamtus_3]; mined cataclysm:curved_azure_seastone_hippocamtus_3
+item	cataclysm:curved_azure_seastone_hippocamtus_4	Curved Azure Seastone(Hippocamtus 4)		recipe stonecutting×1 [cataclysm:stonecutting/curved_azure_seastone_hippocamtus_4]; mined cataclysm:curved_azure_seastone_hippocamtus_4
+item	cataclysm:curved_azure_seastone_scylla_1	Curved Azure Seastone(Scylla 1)		recipe stonecutting×1 [cataclysm:stonecutting/curved_azure_seastone_scylla_1]; mined cataclysm:curved_azure_seastone_scylla_1
+item	cataclysm:curved_azure_seastone_scylla_2	Curved Azure Seastone(Scylla 2)		recipe stonecutting×1 [cataclysm:stonecutting/curved_azure_seastone_scylla_2]; mined cataclysm:curved_azure_seastone_scylla_2
+item	cataclysm:curved_azure_seastone_scylla_3	Curved Azure Seastone(Scylla 3)		recipe stonecutting×1 [cataclysm:stonecutting/curved_azure_seastone_scylla_3]; mined cataclysm:curved_azure_seastone_scylla_3
+item	cataclysm:curved_azure_seastone_scylla_4	Curved Azure Seastone(Scylla 4)		recipe stonecutting×1 [cataclysm:stonecutting/curved_azure_seastone_scylla_4]; mined cataclysm:curved_azure_seastone_scylla_4
+item	cataclysm:curved_azure_seastone_scylla_5	Curved Azure Seastone(Scylla 5)		recipe stonecutting×1 [cataclysm:stonecutting/curved_azure_seastone_scylla_5]; mined cataclysm:curved_azure_seastone_scylla_5
+item	cataclysm:curved_azure_seastone_scylla_6	Curved Azure Seastone(Scylla 6)		recipe stonecutting×1 [cataclysm:stonecutting/curved_azure_seastone_scylla_6]; mined cataclysm:curved_azure_seastone_scylla_6
+item	cataclysm:curved_azure_seastone_scylla_7	Curved Azure Seastone(Scylla 7)		recipe stonecutting×1 [cataclysm:stonecutting/curved_azure_seastone_scylla_7]; mined cataclysm:curved_azure_seastone_scylla_7
+item	cataclysm:curved_azure_seastone_scylla_8	Curved Azure Seastone(Scylla 8)		recipe stonecutting×1 [cataclysm:stonecutting/curved_azure_seastone_scylla_8]; mined cataclysm:curved_azure_seastone_scylla_8
+item	cataclysm:curved_azure_seastone_scylla_9	Curved Azure Seastone(Scylla 9)		recipe stonecutting×1 [cataclysm:stonecutting/curved_azure_seastone_scylla_9]; mined cataclysm:curved_azure_seastone_scylla_9
+item	cataclysm:curved_azure_seastone_urchinkin	Curved Azure Seastone(Urchinkin)		recipe stonecutting×1 [cataclysm:stonecutting/curved_azure_seastone_urchinkin]; mined cataclysm:curved_azure_seastone_urchinkin
+item	cataclysm:deepling_angler_spawn_egg	Deepling Angler Spawn Egg
+item	cataclysm:deepling_brute_spawn_egg	Deepling Brute Spawn Egg
+item	cataclysm:deepling_priest_spawn_egg	Deepling Priest Spawn Egg
+item	cataclysm:deepling_spawn_egg	Deepling Spawn Egg
+item	cataclysm:deepling_warlock_spawn_egg	Deepling Warlock Spawn Egg
+item	cataclysm:desert_eye	Eye of Desert		recipe crafting_shaped×1 [cataclysm:desert_eye]
+item	cataclysm:door_of_seal	Door of Seal
+item	cataclysm:draugr_head	Draugr Head		mined cataclysm:draugr_head
+item	cataclysm:draugr_spawn_egg	Draugr Spawn Egg
+item	cataclysm:dungeon_block	Dungeon Block
+item	cataclysm:dying_ember	Dying Ember		loot cataclysm:entities/ignited_berserker, cataclysm_of_chaos:chests/cataclysm_cache_firewell	4: cataclysm:burning_ashes, cataclysm_nouveau:glyph_berserker_cross_slash (+2)
+item	cataclysm:elite_draugr_spawn_egg	Elite Draugr Spawn Egg
+item	cataclysm:emp	EMP
+item	cataclysm:end_stone_pillar	End Stone Pillar		recipe crafting_shaped×1, stonecutting×1 [cataclysm:end_stone_pillar (+1)]; mined cataclysm:end_stone_pillar
+item	cataclysm:end_stone_teleport_trap_bricks	End Stone Trap Block		recipe crafting_shaped×1 [cataclysm:end_stone_teleport_trap_bricks]; mined cataclysm:end_stone_teleport_trap_bricks
+item	cataclysm:ender_golem_spawn_egg	Ender Golem Spawn Egg
+item	cataclysm:ender_guardian_spawn_egg	Ender Guardian Spawn Egg
+item	cataclysm:enderite_block	Block of Enderite		mined cataclysm:enderite_block
+item	cataclysm:enderite_ingot	Enderite Ingot			17: advanced_ae:eaelargeappupgrade, advanced_ae:smallappupgrade (+15)
+item	cataclysm:endermaptera_spawn_egg	Endermaptera Spawn Egg
+item	cataclysm:essence_of_the_storm	Essence of the Storm		loot cataclysm:entities/scylla	12: cataclysm:astrape, cataclysm:ceraunus (+10)
+item	cataclysm:flame_eye	Eye of Flame		recipe crafting_shaped×1 [cataclysm:flame_eye]
+item	cataclysm:frosted_stone_brick_slab	Frosted Stone Brick Slab		recipe crafting_shaped×1, stonecutting×1 [cataclysm:frosted_stone_brick_slab (+1)]; mined cataclysm:frosted_stone_brick_slab
+item	cataclysm:frosted_stone_brick_stairs	Frosted Stone Brick Stairs		recipe crafting_shaped×1, stonecutting×1 [cataclysm:frosted_stone_brick_stairs (+1)]; mined cataclysm:frosted_stone_brick_stairs
+item	cataclysm:frosted_stone_brick_wall	Frosted Stone Brick Wall		recipe crafting_shaped×1, stonecutting×1 [cataclysm:frosted_stone_brick_wall (+1)]; mined cataclysm:frosted_stone_brick_wall
+item	cataclysm:frosted_stone_bricks	Frosted Stone Bricks		recipe crafting_shaped×1 [cataclysm:frosted_stone_bricks]; mined cataclysm:frosted_stone_bricks	6: cataclysm:frosted_stone_brick_slab, cataclysm:frosted_stone_brick_stairs (+4)
+item	cataclysm:gauntlet_of_bulwark	Gauntlet of Bulwark	armor +3 mainhand, armor_toughness +3 mainhand, knockback_resistance +0.15 mainhand, attack_damage +10 mainhand, attack_speed -2.4 mainhand, epicfight_poise:poise_damage +110 mainhand, epicfight_poise:stance_damage +6 mainhand	recipe cataclysm:weapon_fusion×1 [cataclysm:weapon_infusion/gauntlet_of_bulwark]
+item	cataclysm:gauntlet_of_guard	Gauntlet of Guard	armor +3 mainhand, armor_toughness +3 mainhand, knockback_resistance +0.15 mainhand, attack_damage +10 mainhand, attack_speed -2.4 mainhand, epicfight_poise:poise_damage +110 mainhand, epicfight_poise:stance_damage +6 mainhand	loot cataclysm:entities/ender_guardian	7: cataclysm:weapon_infusion/gauntlet_of_bulwark, cataclysm:weapon_infusion/gauntlet_of_maelstrom (+5)
+item	cataclysm:gauntlet_of_maelstrom	Gauntlet of Maelstrom	armor +3 mainhand, armor_toughness +3 mainhand, knockback_resistance +0.15 mainhand, attack_damage +10 mainhand, attack_speed -2.4 mainhand, epicfight_poise:poise_damage +110 mainhand, epicfight_poise:stance_damage +6 mainhand	recipe cataclysm:weapon_fusion×1 [cataclysm:weapon_infusion/gauntlet_of_maelstrom]
+item	cataclysm:goddess_statue	Goddess Statue		mined cataclysm:goddess_statue
+item	cataclysm:hippocamtus_spawn_egg	Hippocamtus Spawn Egg
+item	cataclysm:ignis_spawn_egg	Ignis Spawn Egg
+item	cataclysm:ignited_berserker_spawn_egg	Ignited Berserker Spawn Egg
+item	cataclysm:ignited_revenant_spawn_egg	Ignited Revenant Spawn Egg
+item	cataclysm:ignitium_block	Block of Ignitium		recipe crafting_shaped×1 [cataclysm:ignitium_block]; mined cataclysm:ignitium_block	5: cataclysm:ignitium_ingot, lead_leylines:ark_apex_genome (+3)
+item	cataclysm:ignitium_boots	Ignitium Boots	durability 585, armor +6 feet, armor_toughness +4 feet, knockback_resistance +0.15 feet, epicfight:stamina -2.25 feet, epicfight_poise:poise +15 feet, integrated_superheroes:ability_damage +45% feet	recipe smithing_transform×1 [cataclysm:smithing/ignitium_boots]	1: eternal_hunts:soul_boots
+item	cataclysm:ignitium_chestplate	Ignitium Chestplate	durability 720, armor +11 chest, armor_toughness +4 chest, knockback_resistance +0.15 chest, epicfight:stamina -3.75 chest, epicfight_poise:poise +40 chest, integrated_superheroes:ability_damage +25% chest	recipe smithing_transform×1 [cataclysm:smithing/ignitium_chestplate]	2: cataclysm:weapon_infusion/ignitium_elytra_chestplate, eternal_hunts:soul_chestplate
+item	cataclysm:ignitium_elytra_chestplate	Ignitium Elytra Chestplate	durability 720, armor +11 chest, armor_toughness +4 chest, knockback_resistance +0.15 chest, epicfight:stamina -3.75 chest, epicfight_poise:poise +40 chest, integrated_superheroes:ability_damage +25% chest	recipe cataclysm:weapon_fusion×1 [cataclysm:weapon_infusion/ignitium_elytra_chestplate]	1: eternal_hunts:soul_elytra_chestplate
+item	cataclysm:ignitium_helmet	Ignitium Helmet	durability 495, armor +6 head, armor_toughness +4 head, knockback_resistance +0.15 head, epicfight:stamina -2.25 head, epicfight_poise:poise +15 head, integrated_superheroes:ability_damage +45% head	recipe smithing_transform×1 [cataclysm:smithing/ignitium_helmet]	1: eternal_hunts:soul_helmet
+item	cataclysm:ignitium_ingot	Ignitium Ingot		recipe crafting_shapeless×1, modulargolems:golem_part_blasting×1, modulargolems:golem_part_smelting×1 [cataclysm:ignitium_ingot (+2)]; loot cataclysm:entities/ignis	69: advanced_ae:eaelargeappupgrade, advanced_ae:smallappupgrade (+67)
+item	cataclysm:ignitium_leggings	Ignitium Leggings	durability 675, armor +9 legs, armor_toughness +4 legs, knockback_resistance +0.15 legs, epicfight:stamina -3.75 legs, epicfight_poise:poise +30 legs, integrated_superheroes:ability_damage +28% legs	recipe smithing_transform×1 [cataclysm:smithing/ignitium_leggings]	1: eternal_hunts:soul_leggings
+item	cataclysm:ignitium_upgrade_smithing_template	Smithing Template		recipe crafting_shaped×1 [cataclysm:ignitium_upgrade_smithing_template]	22: cataclysm:smithing/ignitium_boots, cataclysm:smithing/ignitium_chestplate (+20)
+item	cataclysm:infernal_forge	Infernal Forge	durability 2800, attack_damage +13 mainhand, attack_speed -3 mainhand, epicfight:stamina -3 mainhand, epicfight_poise:poise_damage +200 mainhand, epicfight_poise:stance_damage +10 mainhand	loot cataclysm:entities/netherite_monstrosity	4: cataclysm:weapon_infusion/brontes, cataclysm:weapon_infusion/void_forge (+2)
+item	cataclysm:khopesh	Khopesh	durability 750, attack_damage +5 mainhand, attack_speed -2.4 mainhand, epicfight_poise:poise_damage +110 mainhand, epicfight_poise:stance_damage +6 mainhand		2: cataclysm:ancient_metal_nugget_from_smelting, cataclysm:blasting/ancient_metal_nugget_from_blasting
+item	cataclysm:kobolediator_skull	Kobolediator Skull		mined cataclysm:kobolediator_skull; loot cataclysm:entities/kobolediator	1: cataclysm:bone_reptile_helmet
+item	cataclysm:kobolediator_spawn_egg	Kobolediator Spawn Egg
+item	cataclysm:koboleton_bone	Koboleton Bone		loot cataclysm:entities/kobolediator, cataclysm:entities/koboleton, cataclysm_of_chaos:chests/cataclysm_cache_lower (+1)	4: cataclysm:bone_meal, cataclysm:bone_reptile_chestplate (+2)
+item	cataclysm:koboleton_spawn_egg	Koboleton Spawn Egg
+item	cataclysm:lacrima	Lacrima		loot cataclysm:chests/acropolis_treasure, cataclysm:entities/cindaria, cataclysm:entities/clawdian (+6)	17: cataclysm:astrape, cataclysm:azure_sea_shield (+15)
+item	cataclysm:laser_gatling	Laser Gatling	durability 50	recipe crafting_shaped×1 [cataclysm:laser_gatling]
+item	cataclysm:lava_power_cell	Lava Power Cell		loot cataclysm:entities/netherite_monstrosity	8: cataclysm_nouveau:glyph_bone_fracture, cataclysm_nouveau:glyph_flare_bomb (+6)
+item	cataclysm:lionfish	Lionfish	nutrition 1, saturation 0.2	loot cataclysm:entities/lionfish, dungeons_arise:chests/illager_corsair/illager_corsair_supply, dungeons_arise:chests/illager_galley/illager_galley_supply (+6)
+item	cataclysm:lionfish_spawn_egg	Lionfish Spawn Egg
+item	cataclysm:lionfish_spike	Lionfish's Spike			1: cataclysm_nouveau:glyph_lionfish_spike
+item	cataclysm:maledictus_spawn_egg	Maledictus Spawn Egg
+item	cataclysm:meat_shredder	Meat Shredder	attack_damage +7.5 mainhand, attack_speed -2.6 mainhand, epicfight_poise:poise_damage +110 mainhand, epicfight_poise:stance_damage +6 mainhand	recipe crafting_shaped×1 [cataclysm:meat_shredder]
+item	cataclysm:mech_eye	Eye of Mech		recipe crafting_shaped×1 [cataclysm:mech_eye]
+item	cataclysm:mechanical_fusion_anvil	Mechanical Fusion Anvil		recipe crafting_shaped×1 [cataclysm:mechanical_fusion_anvil]; mined cataclysm:mechanical_fusion_anvil
+item	cataclysm:modern_remnant_bucket	Bucket of Modern Remnant
+item	cataclysm:modern_remnant_spawn_egg	Modern Remnant Spawn Egg
+item	cataclysm:monstrous_eye	Eye of Monstrous		recipe crafting_shaped×1 [cataclysm:monstrous_eye]	7: theoreticalsciences:concept_compression/exotic_matter_singularity, theoreticalsciences:concept_compression/theory_of_everything (+5)
+item	cataclysm:monstrous_helm	Monstrous Helm	durability 495, armor +3 head, armor_toughness +3 head, knockback_resistance +0.1 head, epicfight:stamina -0.75 head, epicfight_poise:poise +12 head	recipe smithing_transform×1 [cataclysm:smithing/monstrous_helm]	1: born_in_chaos_v1:armor_plate_from_dark_metal_k_2
+item	cataclysm:monstrous_horn	Monstrous Horn		loot cataclysm:entities/netherite_monstrosity	6: cataclysm:smithing/monstrous_helm, cataclysm_nouveau:glyph_fissure (+4)
+item	cataclysm:music_disc_ancient_remnant	Music Disc		loot cataclysm:entities/ancient_remnant, dungeons_arise:chests/mines_treasure_small, dungeons_arise:chests/mining_system/mining_system_barrels (+4)
+item	cataclysm:music_disc_ender_guardian	Music Disc		loot cataclysm:entities/ender_guardian, dungeons_arise:chests/mines_treasure_small, dungeons_arise:chests/mining_system/mining_system_barrels (+4)
+item	cataclysm:music_disc_ignis	Music Disc		loot cataclysm:entities/ignis, dungeons_arise:chests/mines_treasure_small, dungeons_arise:chests/mining_system/mining_system_barrels (+4)
+item	cataclysm:music_disc_maledictus	Music Disc		loot cataclysm:entities/maledictus
+item	cataclysm:music_disc_netherite_monstrosity	Music Disc		loot cataclysm:entities/netherite_monstrosity, dungeons_arise:chests/mines_treasure_small, dungeons_arise:chests/mining_system/mining_system_barrels (+4)
+item	cataclysm:music_disc_scylla	Music Disc		loot cataclysm:entities/scylla, dungeons_arise:chests/mines_treasure_small, dungeons_arise:chests/mining_system/mining_system_barrels (+4)
+item	cataclysm:music_disc_the_cataclysmfarer	Music Disc		loot dungeons_arise:chests/mines_treasure_small, dungeons_arise:chests/mining_system/mining_system_barrels, dungeons_arise:chests/mushroom_mines/mushroom_mines_ores (+3)
+item	cataclysm:music_disc_the_harbinger	Music Disc		loot cataclysm:entities/the_harbinger, dungeons_arise:chests/mines_treasure_small, dungeons_arise:chests/mining_system/mining_system_barrels (+4)
+item	cataclysm:music_disc_the_leviathan	Music Disc		loot cataclysm:entities/the_leviathan, dungeons_arise:chests/mines_treasure_small, dungeons_arise:chests/mining_system/mining_system_barrels (+4)
+item	cataclysm:necklace_of_the_desert	Necklace of the desert		loot cataclysm:archaeology/cursed_pyramid, cataclysm:archaeology/cursed_pyramid_necklace
+item	cataclysm:netherite_effigy	Netherite Effigy		recipe crafting_shaped×1 [cataclysm:netherite_effigy]; loot cataclysm:entities/netherite_ministrosity
+item	cataclysm:netherite_ministrosity_bucket	Bucket of Netherite Ministrosity
+item	cataclysm:netherite_ministrosity_spawn_egg	Netherite Ministrosity Spawn Egg
+item	cataclysm:netherite_monstrosity_spawn_egg	Netherite Monstrosity Spawn Egg
+item	cataclysm:obsidian_brick_slab	Obsidian Brick Slab		recipe crafting_shaped×1, stonecutting×1 [cataclysm:obsidian_brick_slab (+1)]; mined cataclysm:obsidian_brick_slab	1: cataclysm:chiseled_obsidian_bricks
+item	cataclysm:obsidian_brick_stairs	Obsidian Brick Stairs		recipe crafting_shaped×1, stonecutting×1 [cataclysm:obsidian_brick_stairs (+1)]; mined cataclysm:obsidian_brick_stairs
+item	cataclysm:obsidian_brick_wall	Obsidian Brick Wall		recipe crafting_shaped×1, stonecutting×1 [cataclysm:obsidian_brick_wall (+1)]; mined cataclysm:obsidian_brick_wall
+item	cataclysm:obsidian_bricks	Obsidian Bricks		recipe crafting_shaped×1, stonecutting×1 [cataclysm:obsidian_bricks (+1)]; mined cataclysm:obsidian_bricks	9: cataclysm:obsidian_brick_slab, cataclysm:obsidian_brick_stairs (+7)
+item	cataclysm:obsidian_explosion_trap_bricks	Obsidian Trap Block		recipe crafting_shaped×1 [cataclysm:obsidian_explosion_trap_bricks]; mined cataclysm:obsidian_explosion_trap_bricks
+item	cataclysm:obsidian_fence	Obsidian Fence
+item	cataclysm:obsidian_pillar	Obsidian Pillar		recipe crafting_shaped×1 [cataclysm:obsidian_pillar]; mined cataclysm:obsidian_pillar
+item	cataclysm:octohost_spawn_egg	Octohost Spawn Egg
+item	cataclysm:pointed_icicle	Pointed Icicle		mined cataclysm:pointed_icicle
+item	cataclysm:polished_azure_seastone	Polished Azure Seastone		recipe crafting_shaped×1, create:sandpaper_polishing×1, stonecutting×1 [cataclysm:polished_azure_seastone (+2)]; mined cataclysm:polished_azure_seastone	10: cataclysm:azure_seastone_bricks, cataclysm:polished_azure_seastone_slab (+8)
+item	cataclysm:polished_azure_seastone_slab	Polished Azure Seastone Slab		recipe crafting_shaped×1, create:sandpaper_polishing×1, stonecutting×1 [cataclysm:polished_azure_seastone_slab (+2)]; mined cataclysm:polished_azure_seastone_slab
+item	cataclysm:polished_azure_seastone_stairs	Polished Azure Seastone Stairs		recipe crafting_shaped×1, create:sandpaper_polishing×1, stonecutting×1 [cataclysm:polished_azure_seastone_stairs (+2)]; mined cataclysm:polished_azure_seastone_stairs
+item	cataclysm:polished_azure_seastone_wall	Polished Azure Seastone Wall		recipe crafting_shaped×1, create:sandpaper_polishing×1, stonecutting×1 [cataclysm:polished_azure_seastone_wall (+2)]
+item	cataclysm:polished_end_stone	Polished End Stone		recipe stonecutting×1 [cataclysm:stonecutting/polished_end_stone_from_stonecutting]; mined cataclysm:polished_end_stone	2: cataclysm:stonecutting/polished_end_stone_slab_from_stonecutting, cataclysm:stonecutting/polished_end_stone_stairs_from_stonecutting
+item	cataclysm:polished_end_stone_slab	Polished End Stone Slab		recipe stonecutting×1 [cataclysm:stonecutting/polished_end_stone_slab_from_stonecutting]; mined cataclysm:polished_end_stone_slab
+item	cataclysm:polished_end_stone_stairs	Polished End Stone Stairs		recipe stonecutting×1 [cataclysm:stonecutting/polished_end_stone_stairs_from_stonecutting]; mined cataclysm:polished_end_stone_stairs
+item	cataclysm:polished_obsidian	Polished Obsidian		recipe stonecutting×1 [cataclysm:stonecutting/polished_obsidian_from_stonecutting]; mined cataclysm:polished_obsidian	6: cataclysm:polished_obsidian_slab, cataclysm:polished_obsidian_stairs (+4)
+item	cataclysm:polished_obsidian_slab	Polished Obsidian Slab		recipe crafting_shaped×1, stonecutting×1 [cataclysm:polished_obsidian_slab (+1)]; mined cataclysm:polished_obsidian_slab
+item	cataclysm:polished_obsidian_stairs	Polished Obsidian Stairs		recipe crafting_shaped×1, stonecutting×1 [cataclysm:polished_obsidian_stairs (+1)]; mined cataclysm:polished_obsidian_stairs
+item	cataclysm:polished_obsidian_wall	Polished Obsidian Wall		recipe crafting_shaped×1, stonecutting×1 [cataclysm:polished_obsidian_wall (+1)]; mined cataclysm:polished_obsidian_wall
+item	cataclysm:polished_sandstone	Polished Sandstone
+item	cataclysm:prismarine_brick_fence	Prismarine Brick Fence		recipe crafting_shaped×1 [cataclysm:prismarine_brick_fence]; mined cataclysm:prismarine_brick_fence
+item	cataclysm:prismarine_brick_wall	Prismarine Brick Wall		recipe crafting_shaped×1 [cataclysm:prismarine_brick_wall]; mined cataclysm:prismarine_brick_wall
+item	cataclysm:purpur_tile_pillar	Purpur Tile Pillar		recipe crafting_shaped×1, stonecutting×1 [cataclysm:purpur_tile_pillar (+1)]; mined cataclysm:purpur_tile_pillar
+item	cataclysm:purpur_tile_slab	Purpur Tile Slab		recipe crafting_shaped×1, stonecutting×1 [cataclysm:purpur_tile_slab (+1)]; mined cataclysm:purpur_tile_slab	1: cataclysm:chiseled_purpur_block
+item	cataclysm:purpur_tile_stairs	Purpur Tile Stairs		recipe crafting_shaped×1, stonecutting×1 [cataclysm:purpur_tile_stairs (+1)]; mined cataclysm:purpur_tile_stairs
+item	cataclysm:purpur_tile_wall	Purpur Tile Wall		recipe crafting_shaped×1, stonecutting×1 [cataclysm:purpur_tile_wall (+1)]; mined cataclysm:purpur_tile_wall
+item	cataclysm:purpur_tiles	Purpur Tiles		recipe crafting_shaped×1, stonecutting×1 [cataclysm:purpur_bricks (+1)]; mined cataclysm:purpur_tiles	9: cataclysm:purpur_tile_pillar, cataclysm:purpur_tile_slab (+7)
+item	cataclysm:purpur_void_rune_trap_block	Purpur Trap Block		recipe crafting_shaped×1 [cataclysm:purpur_void_rune_trap_block]; mined cataclysm:purpur_void_rune_trap_block
+item	cataclysm:purpur_wall	Purpur Wall		recipe crafting_shaped×1, stonecutting×1 [cataclysm:purpur_wall (+1)]; mined cataclysm:purpur_wall
+item	cataclysm:quartz_brick_wall	Quartz Brick Wall		recipe crafting_shaped×1, stonecutting×1 [cataclysm:quartz_brick_wall (+1)]; mined cataclysm:quartz_brick_wall
+item	cataclysm:remnant_skull	Remnant's Skull		loot cataclysm:entities/ancient_remnant, cataclysm:entities/modern_remnant	6: cataclysm_nouveau:glyph_desert_stele_array, cataclysm_nouveau:glyph_remnant_stomp (+4)
+item	cataclysm:ring_of_grudged	Ring of Grudged		loot cataclysm:chests/abandoned_treasure
+item	cataclysm:royal_draugr_spawn_egg	Royal Draugr Spawn Egg
+item	cataclysm:sandstone_falling_trap	Sandstone falling Trap		mined cataclysm:sandstone_falling_trap
+item	cataclysm:sandstone_ignite_trap	Sandstone Ignite Trap		mined cataclysm:sandstone_ignite_trap
+item	cataclysm:sandstone_poison_dart_trap	Sandstone Poison Dart Trap		mined cataclysm:sandstone_poison_dart_trap
+item	cataclysm:sandstorm_in_a_bottle	Sandstorm in a Bottle		loot cataclysm:entities/ancient_remnant	8: cataclysm:weapon_infusion/gauntlet_of_maelstrom, cataclysm:weapon_infusion/wrath_of_the_desert (+6)
+item	cataclysm:scylla_spawn_egg	Scylla Spawn Egg
+item	cataclysm:soul_render	Soul Render	entity_interaction_range +2 mainhand, block_interaction_range +2 mainhand, attack_damage +14 mainhand, attack_speed -2.95 mainhand, epicfight:stamina -3 mainhand, epicfight_poise:poise_damage +200 mainhand, epicfight_poise:stance_damage +10 mainhand	recipe crafting_shaped×1 [cataclysm:soul_render]
+item	cataclysm:sticky_gloves	Sticky Gloves		recipe crafting_shapeless×1 [cataclysm:sticky_gloves]
+item	cataclysm:stone_pillar	Stone Pillar		recipe crafting_shaped×1, stonecutting×1 [cataclysm:stone_pillar (+1)]; mined cataclysm:stone_pillar
+item	cataclysm:stone_tile_slab	Stone Tile Slab		recipe stonecutting×1 [cataclysm:stonecutting/stone_tile_slab_from_stonecutting]; mined cataclysm:stone_tile_slab
+item	cataclysm:stone_tile_stairs	Stone Tile Stairs		recipe stonecutting×1 [cataclysm:stonecutting/stone_tile_stairs_from_stonecutting]; mined cataclysm:stone_tile_stairs
+item	cataclysm:stone_tile_wall	Stone Tile Wall		recipe stonecutting×1 [cataclysm:stonecutting/stone_tile_wall_from_stonecutting]; mined cataclysm:stone_tile_wall
+item	cataclysm:stone_tiles	Stone Tiles		recipe crafting_shaped×1, stonecutting×1 [cataclysm:stone_tiles (+1)]; mined cataclysm:stone_tiles	3: cataclysm:stonecutting/stone_tile_slab_from_stonecutting, cataclysm:stonecutting/stone_tile_stairs_from_stonecutting (+1)
+item	cataclysm:storm_eye	Eye of Storm		recipe crafting_shaped×1 [cataclysm:storm_eye]
+item	cataclysm:strange_key	Strange Key		loot cataclysm:entities/aptrgangr	2: cataclysm_nouveau:glyph_aptrgangr_smash, cataclysm_nouveau:glyph_axe_blade
+item	cataclysm:sturdy_boots	Sturdy Boots		loot cataclysm:chests/abandoned, cataclysm:chests/abandoned_treasure
+item	cataclysm:symbiocto_spawn_egg	Symbiocto Spawn Egg
+item	cataclysm:the_annihilator	The Annihilator	cataclysm:additional_critical_damage +75 mainhand, attack_damage +7.5 mainhand, attack_speed -2.4 mainhand, epicfight_poise:poise_damage +110 mainhand, epicfight_poise:stance_damage +6 mainhand	recipe crafting_shaped×1 [cataclysm:the_annihilator]	1: cataclysm:weapon_infusion/the_immolator
+item	cataclysm:the_baby_leviathan_bucket	Bucket of the Baby Leviathan			1: botanypots:cataclysm/soil/the_baby_leviathan_bucket
+item	cataclysm:the_baby_leviathan_spawn_egg	The Baby Leviathan Spawn Egg
+item	cataclysm:the_harbinger_spawn_egg	The Harbinger Spawn Egg
+item	cataclysm:the_immolator	The Immolator	cataclysm:additional_critical_damage +60 mainhand, attack_damage +7.5 mainhand, attack_speed -2.4 mainhand, epicfight_poise:poise_damage +110 mainhand, epicfight_poise:stance_damage +6 mainhand	recipe cataclysm:weapon_fusion×1 [cataclysm:weapon_infusion/the_immolator]
+item	cataclysm:the_incinerator	The Incinerator	entity_interaction_range +2 mainhand, attack_damage +13 mainhand, attack_speed -2.6 mainhand, epicfight_poise:poise_damage +110 mainhand, epicfight_poise:stance_damage +6 mainhand, entity_interaction_range +0 mainhand	recipe crafting_shaped×1 [cataclysm:the_incinerator]
+item	cataclysm:the_leviathan_spawn_egg	The Leviathan Spawn Egg
+item	cataclysm:the_prowler_spawn_egg	The Prowler Spawn Egg
+item	cataclysm:the_watcher_spawn_egg	The Watcher Spawn Egg
+item	cataclysm:tidal_claws	Tidal Claws	attack_damage +7 mainhand, attack_speed -2.4 mainhand, epicfight_poise:poise_damage +110 mainhand, epicfight_poise:stance_damage +6 mainhand	loot cataclysm:entities/the_leviathan	4: cataclysm_nouveau:glyph_abyss_blast, cataclysm_nouveau:glyph_dimensional_rift (+2)
+item	cataclysm:unbreakable_skull	Unbreakable Skull		loot cataclysm:chests/desert_treasure
+item	cataclysm:urchin_spike	item.cataclysm.urchin_spike
+item	cataclysm:urchinkin_spawn_egg	Urchinkin Spawn Egg
+item	cataclysm:vitality_ankh	Vitality Ankh		loot cataclysm:chests/desert_treasure
+item	cataclysm:void_assault_shoulder_weapon	Void Assault Shoulder Weapon		recipe cataclysm:weapon_fusion×1 [cataclysm:weapon_infusion/void_assault_shoulder_weapon]
+item	cataclysm:void_core	Void Core		loot cataclysm:entities/ender_golem	11: cataclysm:weapon_infusion/void_assault_shoulder_weapon, cataclysm:weapon_infusion/void_forge (+9)
+item	cataclysm:void_crystal	Void Crystal		mined cataclysm:void_crystal
+item	cataclysm:void_eye	Eye of Void		recipe crafting_shaped×1 [cataclysm:void_eye]	6: theoreticalsciences:causality_loop/closed_timelike_curve, theoreticalsciences:concept_compression/standard_model_singularity (+4)
+item	cataclysm:void_forge	Void Forge	durability 2800, attack_damage +13 mainhand, attack_speed -3 mainhand, epicfight:stamina -3 mainhand, epicfight_poise:poise_damage +200 mainhand, epicfight_poise:stance_damage +10 mainhand	recipe cataclysm:weapon_fusion×1 [cataclysm:weapon_infusion/void_forge]
+item	cataclysm:void_infused_end_stone_bricks	Void Infused End Stone Bricks		mined cataclysm:void_infused_end_stone_bricks
+item	cataclysm:void_jaw	Void Jaw		loot cataclysm:entities/endermaptera_has_jaws	3: cataclysm:void_scatter_arrow, modulargolems:void_construct (+1)
+item	cataclysm:void_lantern_block	Void Lantern Block		mined cataclysm:void_lantern_block
+item	cataclysm:void_purpur_tiles	Void Purpur Tiles		recipe crafting_shaped×1 [cataclysm:void_purpur_tiles]; mined cataclysm:void_purpur_tiles
+item	cataclysm:void_scatter_arrow	Void Scatter Arrow		recipe crafting_shaped×1 [cataclysm:void_scatter_arrow]; loot dungeons_arise:chests/abandoned_temple/abandoned_temple_map, dungeons_arise:chests/abandoned_temple/abandoned_temple_top, dungeons_arise:chests/mushroom_house/mushroom_house_treasure (+3)	1: cataclysm_nouveau:glyph_void_scatter_arrow
+item	cataclysm:void_shard	Void Shard
+item	cataclysm:void_stone	Void Stone		mined cataclysm:void_stone	4: cataclysm:end_stone_teleport_trap_bricks, cataclysm:obsidian_explosion_trap_bricks (+2)
+item	cataclysm:wadjet_spawn_egg	Wadjet Spawn Egg
+item	cataclysm:wither_assault_shoulder_weapon	Wither Assault Shoulder Weapon		recipe crafting_shaped×1 [cataclysm:wither_assault_shoulder_weapon]	1: cataclysm:weapon_infusion/void_assault_shoulder_weapon
+item	cataclysm:witherite_block	Block of Witherite		recipe crafting_shaped×1 [cataclysm:witherite_block]; mined cataclysm:witherite_block; loot cataclysm:entities/the_harbinger	5: cataclysm:witherite_ingot, cataclysm_spellbosses:health_ring (+3)
+item	cataclysm:witherite_ingot	Witherite Ingot		recipe blasting×1, crafting_shapeless×1, modulargolems:golem_part_blasting×1, modulargolems:golem_part_smelting×1 (+1) [cataclysm:witherite_ingot (+4)]	66: advanced_ae:eaelargeappupgrade, advanced_ae:smallappupgrade (+64)
+item	cataclysm:wrath_of_the_desert	Wrath of the Desert		recipe cataclysm:weapon_fusion×1 [cataclysm:weapon_infusion/wrath_of_the_desert]
+structure	cataclysm:abandoned_spire		minecraft:jigsaw, surface_structures	cataclysm:abandoned_structures spacing 60/40; 1 biomes: minecraft:snowy_plains
+structure	cataclysm:abandoned_temple		minecraft:jigsaw, surface_structures	cataclysm:abandoned_structures spacing 60/40; 1 biomes: minecraft:snowy_plains
+structure	cataclysm:abandoned_village		minecraft:jigsaw, surface_structures	cataclysm:abandoned_structures spacing 60/40; 1 biomes: minecraft:snowy_plains
+structure	cataclysm:acropolis		cataclysm:cataclysm_jigsaw, surface_structures	cataclysm:acropolis spacing 160/100; 1 biomes: minecraft:warm_ocean
+structure	cataclysm:amethyst_nest		minecraft:jigsaw, underground_decoration	cataclysm:amethyst_nest spacing 64/16; 1 biomes: minecraft:lush_caves
+structure	cataclysm:ancient_factory		cataclysm:cataclysm_jigsaw, underground_structures	cataclysm:ancient_factory spacing 224/140; 31 biomes: ars_elemental:vexing_caves, minecraft:deep_dark, minecraft:dripstone_caves (+28)
+structure	cataclysm:burning_arena		cataclysm:burning_arena, surface_structures	cataclysm:burning_arena spacing 160/100; 1 biomes: minecraft:nether_wastes
+structure	cataclysm:cursed_pyramid		cataclysm:cursed_pyramid, surface_structures	cataclysm:cursed_pyramid spacing 160/100; 1 biomes: minecraft:desert
+structure	cataclysm:desert_occupied_village		minecraft:jigsaw, surface_structures	cataclysm:desert_structures spacing 60/40; 1 biomes: minecraft:desert
+structure	cataclysm:desert_site		minecraft:jigsaw, surface_structures	cataclysm:desert_structures spacing 60/40; 1 biomes: minecraft:desert
+structure	cataclysm:desert_temple		minecraft:jigsaw, surface_structures	cataclysm:desert_structures spacing 60/40; 1 biomes: minecraft:desert
+structure	cataclysm:frosted_prison		cataclysm:cataclysm_jigsaw, surface_structures	cataclysm:frosted_prison spacing 160/100; 1 biomes: minecraft:snowy_plains
+structure	cataclysm:ruined_citadel		cataclysm:ruined_citadel, surface_structures	cataclysm:ruined_citadel spacing 100/50; 2 biomes: minecraft:end_highlands, minecraft:end_midlands
+structure	cataclysm:soul_black_smith		cataclysm:cataclysm_jigsaw, surface_structures	cataclysm:soul_black_smith spacing 120/100; 4 biomes: minecraft:crimson_forest, minecraft:nether_wastes, minecraft:soul_sand_valley (+1)
+structure	cataclysm:sunken_city		cataclysm:sunken_city, surface_structures	cataclysm:sunken_city spacing 200/140; 4 biomes: minecraft:deep_cold_ocean, minecraft:deep_frozen_ocean, minecraft:deep_lukewarm_ocean (+1)

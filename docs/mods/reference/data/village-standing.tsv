@@ -1,0 +1,4 @@
+kind	id	name	stats	obtain	used_in
+item	village_standing:bounty_board	Bounty Board		recipe crafting_shaped×1 [village_standing:bounty_board]; mined village_standing:bounty_board
+item	village_standing:favour_coupon	Favour Coupon		loot village_standing:gameplay/favour/any, village_standing:gameplay/favour/cartographer, village_standing:gameplay/favour/farmer
+item	village_standing:fruit_of_absolution	Fruit of Absolution	nutrition 4, saturation 2.4	recipe crafting_shaped×1 [village_standing:fruit_of_absolution]

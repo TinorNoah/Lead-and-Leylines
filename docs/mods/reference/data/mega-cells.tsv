@@ -1,0 +1,111 @@
+kind	id	name	stats	obtain	used_in
+item	megacells:16m_crafting_storage	16M MEGA Crafting Storage		recipe crafting_shapeless×1 [megacells:crafting/16m_crafting_storage]; mined megacells:16m_crafting_storage	1: megacells:crafting/16m_crafting_storage_disassembly
+item	megacells:1m_crafting_storage	1M MEGA Crafting Storage		recipe crafting_shapeless×1 [megacells:crafting/1m_crafting_storage]; mined megacells:1m_crafting_storage	1: megacells:crafting/1m_crafting_storage_disassembly
+item	megacells:256m_crafting_storage	256M MEGA Crafting Storage		recipe crafting_shapeless×1 [megacells:crafting/256m_crafting_storage]; mined megacells:256m_crafting_storage	1: megacells:crafting/256m_crafting_storage_disassembly
+item	megacells:4m_crafting_storage	4M MEGA Crafting Storage		recipe crafting_shapeless×1 [megacells:crafting/4m_crafting_storage]; mined megacells:4m_crafting_storage	1: megacells:crafting/4m_crafting_storage_disassembly
+item	megacells:64m_crafting_storage	64M MEGA Crafting Storage		recipe crafting_shapeless×1 [megacells:crafting/64m_crafting_storage]; mined megacells:64m_crafting_storage	1: megacells:crafting/64m_crafting_storage_disassembly
+item	megacells:accumulation_processor	Accumulation Processor		recipe ae2:inscriber×1, extendedae:crystal_assembler×1, mekanism_utilities:small_digital_assembler×1, mekmm:pressing×1 (+2) [extendedae:assembler/accumulation_processor (+6)]	12: megacells:cells/cell_component_16m, megacells:cells/cell_component_1m (+10)
+item	megacells:accumulation_processor_press	Inscriber Accumulation Press		recipe ae2:inscriber×2 [megacells:inscriber/accumulation_processor_press (+1)]	3: megacells:inscriber/accumulation_processor_press_extra, megacells:inscriber/accumulation_processor_print (+1)
+item	megacells:bulk_cell_component	MEGA Bulk Storage Component		recipe crafting_shaped×1 [megacells:crafting/bulk_cell_component]	1: megacells:cells/standard/bulk_item_cell
+item	megacells:bulk_item_cell	MEGA Bulk Item Storage Cell		recipe crafting_shaped×1 [megacells:cells/standard/bulk_item_cell]
+item	megacells:cable_mega_emc_interface	MEGA Transmutation Interface		recipe crafting_shapeless×1 [megacells:network/mega_emc_interface_part]	1: megacells:network/mega_emc_interface_block
+item	megacells:cable_mega_interface	MEGA Interface		recipe crafting_shapeless×1 [megacells:network/mega_interface_part]	1: megacells:network/mega_interface_block
+item	megacells:cable_mega_pattern_provider	MEGA Pattern Provider		recipe crafting_shapeless×1 [megacells:network/mega_pattern_provider_part]	1: megacells:network/mega_pattern_provider_block
+item	megacells:cell_component_16m	16M MEGA Storage Component		recipe crafting_shaped×1 [megacells:cells/cell_component_16m]	32: ae2_mega_things:chemical_disk_drive_16m, ae2_mega_things:chemical_disk_drive_16m_with_housing (+30)
+item	megacells:cell_component_1m	1M MEGA Storage Component		recipe crafting_shaped×1 [megacells:cells/cell_component_1m]	33: ae2_mega_things:chemical_disk_drive_1m, ae2_mega_things:chemical_disk_drive_1m_with_housing (+31)
+item	megacells:cell_component_256m	256M MEGA Storage Component		recipe crafting_shaped×1 [megacells:cells/cell_component_256m]	31: ae2_mega_things:chemical_disk_drive_256m, ae2_mega_things:chemical_disk_drive_256m_with_housing (+29)
+item	megacells:cell_component_4m	4M MEGA Storage Component		recipe crafting_shaped×1 [megacells:cells/cell_component_4m]	32: ae2_mega_things:chemical_disk_drive_4m, ae2_mega_things:chemical_disk_drive_4m_with_housing (+30)
+item	megacells:cell_component_64m	64M MEGA Storage Component		recipe crafting_shaped×1 [megacells:cells/cell_component_64m]	32: ae2_mega_things:chemical_disk_drive_64m, ae2_mega_things:chemical_disk_drive_64m_with_housing (+30)
+item	megacells:cell_dock	ME Cell Dock		recipe crafting_shaped×1 [megacells:network/cell_dock]
+item	megacells:chemical_storage_cell_16m	16M MEGA Chemical Storage Cell		recipe crafting_shaped×1, crafting_shapeless×1 [megacells:cells/standard/chemical_storage_cell_16m (+1)]	1: megacells:cells/standard/chemical_storage_cell_16m_disassembly
+item	megacells:chemical_storage_cell_1m	1M MEGA Chemical Storage Cell		recipe crafting_shaped×1, crafting_shapeless×1 [megacells:cells/standard/chemical_storage_cell_1m (+1)]	1: megacells:cells/standard/chemical_storage_cell_1m_disassembly
+item	megacells:chemical_storage_cell_256m	256M MEGA Chemical Storage Cell		recipe crafting_shaped×1, crafting_shapeless×1 [megacells:cells/standard/chemical_storage_cell_256m (+1)]	1: megacells:cells/standard/chemical_storage_cell_256m_disassembly
+item	megacells:chemical_storage_cell_4m	4M MEGA Chemical Storage Cell		recipe crafting_shaped×1, crafting_shapeless×1 [megacells:cells/standard/chemical_storage_cell_4m (+1)]	1: megacells:cells/standard/chemical_storage_cell_4m_disassembly
+item	megacells:chemical_storage_cell_64m	64M MEGA Chemical Storage Cell		recipe crafting_shaped×1, crafting_shapeless×1 [megacells:cells/standard/chemical_storage_cell_64m (+1)]	1: megacells:cells/standard/chemical_storage_cell_64m_disassembly
+item	megacells:compression_card	Compression Card		recipe crafting_shapeless×1 [megacells:crafting/compression_card]	1: megacells:crafting/decompression_module
+item	megacells:decompression_module	MEGA Decompression Module		recipe crafting_shaped×1 [megacells:crafting/decompression_module]
+item	megacells:experience_storage_cell_16m	16M MEGA Experience Storage Cell
+item	megacells:experience_storage_cell_1m	1M MEGA Experience Storage Cell
+item	megacells:experience_storage_cell_256m	256M MEGA Experience Storage Cell
+item	megacells:experience_storage_cell_4m	4M MEGA Experience Storage Cell
+item	megacells:experience_storage_cell_64m	64M MEGA Experience Storage Cell
+item	megacells:fluid_storage_cell_16m	16M MEGA Fluid Storage Cell		recipe crafting_shaped×1, crafting_shapeless×1 [megacells:cells/standard/fluid_storage_cell_16m (+1)]	1: megacells:cells/standard/fluid_storage_cell_16m_disassembly
+item	megacells:fluid_storage_cell_1m	1M MEGA Fluid Storage Cell		recipe crafting_shaped×1, crafting_shapeless×1 [megacells:cells/standard/fluid_storage_cell_1m (+1)]	1: megacells:cells/standard/fluid_storage_cell_1m_disassembly
+item	megacells:fluid_storage_cell_256m	256M MEGA Fluid Storage Cell		recipe crafting_shaped×1, crafting_shapeless×1 [megacells:cells/standard/fluid_storage_cell_256m (+1)]	1: megacells:cells/standard/fluid_storage_cell_256m_disassembly
+item	megacells:fluid_storage_cell_4m	4M MEGA Fluid Storage Cell		recipe crafting_shaped×1, crafting_shapeless×1 [megacells:cells/standard/fluid_storage_cell_4m (+1)]	1: megacells:cells/standard/fluid_storage_cell_4m_disassembly
+item	megacells:fluid_storage_cell_64m	64M MEGA Fluid Storage Cell		recipe crafting_shaped×1, crafting_shapeless×1 [megacells:cells/standard/fluid_storage_cell_64m (+1)]	1: megacells:cells/standard/fluid_storage_cell_64m_disassembly
+item	megacells:greater_energy_card	Greater Energy Card		recipe crafting_shapeless×2 [megacells:crafting/greater_energy_card (+1)]
+item	megacells:item_storage_cell_16m	16M MEGA Item Storage Cell		recipe crafting_shaped×1, crafting_shapeless×1 [megacells:cells/standard/item_storage_cell_16m (+1)]	1: megacells:cells/standard/item_storage_cell_16m_disassembly
+item	megacells:item_storage_cell_1m	1M MEGA Item Storage Cell		recipe crafting_shaped×1, crafting_shapeless×1 [megacells:cells/standard/item_storage_cell_1m (+1)]	1: megacells:cells/standard/item_storage_cell_1m_disassembly
+item	megacells:item_storage_cell_256m	256M MEGA Item Storage Cell		recipe crafting_shaped×1, crafting_shapeless×1 [megacells:cells/standard/item_storage_cell_256m (+1)]	1: megacells:cells/standard/item_storage_cell_256m_disassembly
+item	megacells:item_storage_cell_4m	4M MEGA Item Storage Cell		recipe crafting_shaped×1, crafting_shapeless×1 [megacells:cells/standard/item_storage_cell_4m (+1)]	1: megacells:cells/standard/item_storage_cell_4m_disassembly
+item	megacells:item_storage_cell_64m	64M MEGA Item Storage Cell		recipe crafting_shaped×1, crafting_shapeless×1 [megacells:cells/standard/item_storage_cell_64m (+1)]	1: megacells:cells/standard/item_storage_cell_64m_disassembly
+item	megacells:mana_storage_cell_16m	16M MEGA Mana Storage Cell
+item	megacells:mana_storage_cell_1m	1M MEGA Mana Storage Cell
+item	megacells:mana_storage_cell_256m	256M MEGA Mana Storage Cell
+item	megacells:mana_storage_cell_4m	4M MEGA Mana Storage Cell
+item	megacells:mana_storage_cell_64m	64M MEGA Mana Storage Cell
+item	megacells:mega_chemical_cell_housing	MEGA Chemical Cell Housing		recipe crafting_shaped×1 [megacells:cells/mega_chemical_cell_housing]	26: ae2_mega_things:chemical_disk_drive_16m, ae2_mega_things:chemical_disk_drive_1m (+24)
+item	megacells:mega_crafting_accelerator	MEGA Crafting Co-Processing Unit		recipe crafting_shapeless×1 [megacells:crafting/mega_crafting_accelerator]; mined megacells:mega_crafting_accelerator	1: megacells:crafting/mega_crafting_accelerator_disassembly
+item	megacells:mega_crafting_monitor	MEGA Crafting Monitor		recipe crafting_shapeless×1 [megacells:crafting/mega_crafting_monitor]; mined megacells:mega_crafting_monitor	1: megacells:crafting/mega_crafting_monitor_disassembly
+item	megacells:mega_crafting_unit	MEGA Crafting Unit		recipe crafting_shaped×1 [megacells:crafting/mega_crafting_unit]; mined megacells:mega_crafting_unit	7: megacells:crafting/16m_crafting_storage, megacells:crafting/1m_crafting_storage (+5)
+item	megacells:mega_emc_interface	MEGA Transmutation Interface		recipe crafting_shapeless×1 [megacells:network/mega_emc_interface_block]; mined megacells:mega_emc_interface	1: megacells:network/mega_emc_interface_part
+item	megacells:mega_energy_cell	Superdense Energy Cell		recipe crafting_shaped×1 [megacells:crafting/mega_energy_cell]; mined megacells:mega_energy_cell	2: megacells:crafting/greater_energy_card, megacells:crafting/greater_energy_card_upgraded
+item	megacells:mega_experience_cell_housing	MEGA Experience Cell Housing
+item	megacells:mega_fluid_cell_housing	MEGA Fluid Cell Housing		recipe crafting_shaped×1 [megacells:cells/mega_fluid_cell_housing]	26: ae2_mega_things:fluid_disk_drive_16m, ae2_mega_things:fluid_disk_drive_1m (+24)
+item	megacells:mega_interface	MEGA Interface		recipe crafting_shapeless×2 [megacells:network/mega_interface (+1)]; mined megacells:mega_interface	1: megacells:network/mega_interface_part
+item	megacells:mega_item_cell_housing	MEGA Item Cell Housing		recipe crafting_shaped×1 [megacells:cells/mega_item_cell_housing]	27: ae2_mega_things:item_disk_drive_16m, ae2_mega_things:item_disk_drive_1m (+25)
+item	megacells:mega_mana_cell_housing	MEGA Mana Cell Housing
+item	megacells:mega_pattern_provider	MEGA Pattern Provider		recipe crafting_shapeless×2 [megacells:network/mega_pattern_provider (+1)]; mined megacells:mega_pattern_provider	1: megacells:network/mega_pattern_provider_part
+item	megacells:mega_soul_cell_housing	MEGA Soul Cell Housing		recipe industrialforegoing:dissolution_chamber×1 [megacells:mega_soul_cell_housing]	10: megacells:cells/standard/soul_storage_cell_16m_disassembly, megacells:cells/standard/soul_storage_cell_16m_with_housing (+8)
+item	megacells:mega_source_cell_housing	MEGA Source Cell Housing		recipe ars_nouveau:enchanting_apparatus×1 [megacells:cells/mega_source_cell_housing]	20: megacells:cells/portable/portable_source_cell_16m, megacells:cells/portable/portable_source_cell_16m_disassembly (+18)
+item	megacells:portable_cell_workbench	Portable Cell Workbench		recipe crafting_shaped×1 [megacells:network/portable_cell_workbench]
+item	megacells:portable_chemical_cell_16m	16M Portable Chemical Cell		recipe crafting_shapeless×1 [megacells:cells/portable/portable_chemical_cell_16m]	1: megacells:cells/portable/portable_chemical_cell_16m_disassembly
+item	megacells:portable_chemical_cell_1m	1M Portable Chemical Cell		recipe crafting_shapeless×1 [megacells:cells/portable/portable_chemical_cell_1m]	1: megacells:cells/portable/portable_chemical_cell_1m_disassembly
+item	megacells:portable_chemical_cell_256m	256M Portable Chemical Cell		recipe crafting_shapeless×1 [megacells:cells/portable/portable_chemical_cell_256m]	1: megacells:cells/portable/portable_chemical_cell_256m_disassembly
+item	megacells:portable_chemical_cell_4m	4M Portable Chemical Cell		recipe crafting_shapeless×1 [megacells:cells/portable/portable_chemical_cell_4m]	1: megacells:cells/portable/portable_chemical_cell_4m_disassembly
+item	megacells:portable_chemical_cell_64m	64M Portable Chemical Cell		recipe crafting_shapeless×1 [megacells:cells/portable/portable_chemical_cell_64m]	1: megacells:cells/portable/portable_chemical_cell_64m_disassembly
+item	megacells:portable_experience_cell_16m	16M Portable Experience Cell
+item	megacells:portable_experience_cell_1m	1M Portable Experience Cell
+item	megacells:portable_experience_cell_256m	256M Portable Experience Cell
+item	megacells:portable_experience_cell_4m	4M Portable Experience Cell
+item	megacells:portable_experience_cell_64m	64M Portable Experience Cell
+item	megacells:portable_fluid_cell_16m	16M Portable Fluid Cell		recipe crafting_shapeless×1 [megacells:cells/portable/portable_fluid_cell_16m]	1: megacells:cells/portable/portable_fluid_cell_16m_disassembly
+item	megacells:portable_fluid_cell_1m	1M Portable Fluid Cell		recipe crafting_shapeless×1 [megacells:cells/portable/portable_fluid_cell_1m]	1: megacells:cells/portable/portable_fluid_cell_1m_disassembly
+item	megacells:portable_fluid_cell_256m	256M Portable Fluid Cell		recipe crafting_shapeless×1 [megacells:cells/portable/portable_fluid_cell_256m]	1: megacells:cells/portable/portable_fluid_cell_256m_disassembly
+item	megacells:portable_fluid_cell_4m	4M Portable Fluid Cell		recipe crafting_shapeless×1 [megacells:cells/portable/portable_fluid_cell_4m]	1: megacells:cells/portable/portable_fluid_cell_4m_disassembly
+item	megacells:portable_fluid_cell_64m	64M Portable Fluid Cell		recipe crafting_shapeless×1 [megacells:cells/portable/portable_fluid_cell_64m]	1: megacells:cells/portable/portable_fluid_cell_64m_disassembly
+item	megacells:portable_item_cell_16m	16M Portable Item Cell		recipe crafting_shapeless×1 [megacells:cells/portable/portable_item_cell_16m]	1: megacells:cells/portable/portable_item_cell_16m_disassembly
+item	megacells:portable_item_cell_1m	1M Portable Item Cell		recipe crafting_shapeless×1 [megacells:cells/portable/portable_item_cell_1m]	1: megacells:cells/portable/portable_item_cell_1m_disassembly
+item	megacells:portable_item_cell_256m	256M Portable Item Cell		recipe crafting_shapeless×1 [megacells:cells/portable/portable_item_cell_256m]	1: megacells:cells/portable/portable_item_cell_256m_disassembly
+item	megacells:portable_item_cell_4m	4M Portable Item Cell		recipe crafting_shapeless×1 [megacells:cells/portable/portable_item_cell_4m]	1: megacells:cells/portable/portable_item_cell_4m_disassembly
+item	megacells:portable_item_cell_64m	64M Portable Item Cell		recipe crafting_shapeless×1 [megacells:cells/portable/portable_item_cell_64m]	1: megacells:cells/portable/portable_item_cell_64m_disassembly
+item	megacells:portable_mana_cell_16m	16M Portable Mana Cell
+item	megacells:portable_mana_cell_1m	1M Portable Mana Cell
+item	megacells:portable_mana_cell_256m	256M Portable Mana Cell
+item	megacells:portable_mana_cell_4m	4M Portable Mana Cell
+item	megacells:portable_mana_cell_64m	64M Portable Mana Cell
+item	megacells:portable_source_cell_16m	16M Portable Source Cell		recipe crafting_shapeless×1 [megacells:cells/portable/portable_source_cell_16m]	1: megacells:cells/portable/portable_source_cell_16m_disassembly
+item	megacells:portable_source_cell_1m	1M Portable Source Cell		recipe crafting_shapeless×1 [megacells:cells/portable/portable_source_cell_1m]	1: megacells:cells/portable/portable_source_cell_1m_disassembly
+item	megacells:portable_source_cell_256m	256M Portable Source Cell		recipe crafting_shapeless×1 [megacells:cells/portable/portable_source_cell_256m]	1: megacells:cells/portable/portable_source_cell_256m_disassembly
+item	megacells:portable_source_cell_4m	4M Portable Source Cell		recipe crafting_shapeless×1 [megacells:cells/portable/portable_source_cell_4m]	1: megacells:cells/portable/portable_source_cell_4m_disassembly
+item	megacells:portable_source_cell_64m	64M Portable Source Cell		recipe crafting_shapeless×1 [megacells:cells/portable/portable_source_cell_64m]	1: megacells:cells/portable/portable_source_cell_64m_disassembly
+item	megacells:printed_accumulation_processor	Printed Accumulation Circuit		recipe ae2:inscriber×2, ars_unification:press×1, extendedae:circuit_cutter×1, mekanism_utilities:chemical_cut×1 (+3) [ae_universal_press:accumulationprocessorprint (+8)]	5: extendedae:assembler/accumulation_processor, megacells:inscriber/accumulation_processor (+3)
+item	megacells:radioactive_cell_component	MEGA Radioactive Storage Component		recipe crafting_shaped×1 [megacells:crafting/radioactive_cell_component]	1: megacells:cells/standard/radioactive_chemical_cell
+item	megacells:radioactive_chemical_cell	MEGA Radioactive Chemical Storage Cell		recipe crafting_shaped×1 [megacells:cells/standard/radioactive_chemical_cell]
+item	megacells:sky_bronze_block	Sky Bronze Block		recipe crafting_shaped×1 [megacells:crafting/sky_bronze_block]; mined megacells:sky_bronze_block	1: megacells:crafting/sky_bronze_ingot_from_sky_bronze_block
+item	megacells:sky_bronze_ingot	Sky Bronze Ingot		recipe advanced_ae:reaction×1, ae2:transform×1, crafting_shapeless×1, extendedae:crystal_assembler×1 (+1) [advanced_ae:skybronze (+4)]	20: advanced_ae:eaelargeappupgrade, advanced_ae:smallappupgrade (+18)
+item	megacells:sky_osmium_block	Sky Osmium Block		recipe crafting_shaped×1 [megacells:crafting/sky_osmium_block]; mined megacells:sky_osmium_block	1: megacells:crafting/sky_osmium_ingot_from_sky_osmium_block
+item	megacells:sky_osmium_ingot	Sky Osmium Ingot		recipe advanced_ae:reaction×1, ae2:transform×1, crafting_shapeless×1, extendedae:crystal_assembler×1 (+1) [advanced_ae:skyosmium (+4)]	20: advanced_ae:eaelargeappupgrade, advanced_ae:smallappupgrade (+18)
+item	megacells:sky_steel_block	Sky Steel Block		recipe crafting_shaped×1, ufo:stellar_simulation×2 [megacells:crafting/sky_steel_block (+2)]; mined megacells:sky_steel_block	3: extendedae:cutter/accumulation_processor, megacells:crafting/sky_steel_ingot_from_sky_steel_block (+1)
+item	megacells:sky_steel_ingot	Sky Steel Ingot		recipe advanced_ae:reaction×1, ae2:transform×1, crafting_shapeless×1, extendedae:crystal_assembler×1 (+1) [advanced_ae:skysteel (+4)]	27: advanced_ae:eaelargeappupgrade, advanced_ae:smallappupgrade (+25)
+item	megacells:soul_storage_cell_16m	16M MEGA Soul Storage Cell		recipe crafting_shapeless×1 [megacells:cells/standard/soul_storage_cell_16m_with_housing]	1: megacells:cells/standard/soul_storage_cell_16m_disassembly
+item	megacells:soul_storage_cell_1m	1M MEGA Soul Storage Cell		recipe crafting_shapeless×1 [megacells:cells/standard/soul_storage_cell_1m_with_housing]	1: megacells:cells/standard/soul_storage_cell_1m_disassembly
+item	megacells:soul_storage_cell_256m	256M MEGA Soul Storage Cell		recipe crafting_shapeless×1 [megacells:cells/standard/soul_storage_cell_256m_with_housing]	1: megacells:cells/standard/soul_storage_cell_256m_disassembly
+item	megacells:soul_storage_cell_4m	4M MEGA Soul Storage Cell		recipe crafting_shapeless×1 [megacells:cells/standard/soul_storage_cell_4m_with_housing]	1: megacells:cells/standard/soul_storage_cell_4m_disassembly
+item	megacells:soul_storage_cell_64m	64M MEGA Soul Storage Cell		recipe crafting_shapeless×1 [megacells:cells/standard/soul_storage_cell_64m_with_housing]	1: megacells:cells/standard/soul_storage_cell_64m_disassembly
+item	megacells:source_storage_cell_16m	16M MEGA Source Storage Cell		recipe crafting_shapeless×1 [megacells:cells/standard/source_storage_cell_16m_with_housing]	1: megacells:cells/standard/source_storage_cell_16m_disassembly
+item	megacells:source_storage_cell_1m	1M MEGA Source Storage Cell		recipe crafting_shapeless×1 [megacells:cells/standard/source_storage_cell_1m_with_housing]	1: megacells:cells/standard/source_storage_cell_1m_disassembly
+item	megacells:source_storage_cell_256m	256M MEGA Source Storage Cell		recipe crafting_shapeless×1 [megacells:cells/standard/source_storage_cell_256m_with_housing]	1: megacells:cells/standard/source_storage_cell_256m_disassembly
+item	megacells:source_storage_cell_4m	4M MEGA Source Storage Cell		recipe crafting_shapeless×1 [megacells:cells/standard/source_storage_cell_4m_with_housing]	1: megacells:cells/standard/source_storage_cell_4m_disassembly
+item	megacells:source_storage_cell_64m	64M MEGA Source Storage Cell		recipe crafting_shapeless×1 [megacells:cells/standard/source_storage_cell_64m_with_housing]	1: megacells:cells/standard/source_storage_cell_64m_disassembly

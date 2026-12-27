@@ -1,0 +1,79 @@
+kind	id	name	stats	obtain	used_in
+ammo	elitex:dmr_rifles_ammo	Marksman/DMRs Ammo		gunsmith table recipe
+ammo	elitex:five_seven_ammo	FS 5.7×28mm		gunsmith table recipe
+ammo	elitex:kar98k_ammo	Kar98k's Ammo		gunsmith table recipe
+ammo	elitex:origin_electric_staff_ammo	Electric Staff's Ammo		gunsmith table recipe
+ammo	elitex:origin_fire_staff_ammo	Fire Staff's Ammo		gunsmith table recipe
+ammo	elitex:origin_ice_staff_ammo	Ice Staff's Ammo		gunsmith table recipe
+ammo	elitex:origin_wind_staff_ammo	Wind Staff's Ammo		gunsmith table recipe
+ammo	elitex:ray_gun_mk2_ammo	Ray Gun mkII's Ammo		gunsmith table recipe
+ammo	elitex:raygun_ammo	Ray Gun's Ammo		gunsmith table recipe
+ammo	elitex:rifles_ammo	Rifles Ammo		gunsmith table recipe
+ammo	elitex:sig_fury_ammo	.227 Sig Fury		gunsmith table recipe
+ammo	elitex:sp_ammo	Springfield's Ammo		gunsmith table recipe
+ammo	elitex:trs_bull_ammo	Raging Bull's .454 Casull		gunsmith table recipe
+ammo	elitex:waffe_ammo	Wonder Waffe's Ammo		gunsmith table recipe
+attachment	elitex:2x_green_dot_sight	2x Green Dot Sight	scope	gunsmith table recipe
+attachment	elitex:angled_grip	Angled grip	grip	gunsmith table recipe
+attachment	elitex:compensator	Compensator	muzzle	gunsmith table recipe
+attachment	elitex:elite_reflex_sight	Elite Reflex Sight	scope	gunsmith table recipe
+attachment	elitex:elite_smg_suppressor	Elite Suppressor	muzzle	gunsmith table recipe
+attachment	elitex:g11_scope	elitex.attachment.g11_scope.name	scope
+attachment	elitex:hybrid_sight	Hybrid Sights	scope	gunsmith table recipe
+attachment	elitex:inter_m200_scope	elitex.attachment.inter_m200_scope.name	scope
+attachment	elitex:kobra_sight	Kobra Sight	scope	gunsmith table recipe
+attachment	elitex:pistol_suppressor	Pistol Suppressor	muzzle	gunsmith table recipe
+attachment	elitex:psg1_scope	elitex.attachment.psg1_scope.name	scope
+attachment	elitex:sassy_dmr_scope	elitex.attachment.sassy_dmr_scope.name	scope
+attachment	elitex:sassy_suppressor	M100 Sassy DMR's Suppressor	muzzle	gunsmith table recipe
+attachment	elitex:shotgun_suppressor	Shotgun Suppressor	muzzle	gunsmith table recipe
+attachment	elitex:skeleton_grip	Skeleton grip	grip	gunsmith table recipe
+block	elitex:elitebench	Elitebench
+gun	elitex:ak47	AK47	rifle	gunsmith table recipe
+gun	elitex:akx105	Akx105	rifle	gunsmith table recipe
+gun	elitex:an94	AN94	rifle	gunsmith table recipe
+gun	elitex:benelli_super	Benelli Super nova	shotgun	gunsmith table recipe
+gun	elitex:bo1_1911	Colt M1911A1 From Black ops 1	pistol	gunsmith table recipe
+gun	elitex:colt_m1911x1	Colt M1911A1	pistol	gunsmith table recipe
+gun	elitex:dual_hr	Dual Heavy Raging Bulls	pistol
+gun	elitex:eb800	Elite Berg 800 Shotgun	shotgun	gunsmith table recipe
+gun	elitex:famas_f1	French Famas F1	rifle	gunsmith table recipe
+gun	elitex:fh_scar18	FH Scar 18	rifle	gunsmith table recipe
+gun	elitex:five_seven	FS Five Seven	pistol	gunsmith table recipe
+gun	elitex:fs_scar19	FH Scar 19	rifle	gunsmith table recipe
+gun	elitex:g11	G67	rifle	gunsmith table recipe
+gun	elitex:glock40	Glock 40 Problem Solver	pistol	gunsmith table recipe
+gun	elitex:glock40_normal	Glock 40 Regular Problem Solver	pistol	gunsmith table recipe
+gun	elitex:golden_ak	Saddam Hussain's    Golden AK	rifle	gunsmith table recipe
+gun	elitex:inter_m200	Intervention Sniper M200	sniper	gunsmith table recipe
+gun	elitex:jrx	JRX Viper 2011	pistol	gunsmith table recipe
+gun	elitex:kar98k	Karabiner 98k	sniper	gunsmith table recipe
+gun	elitex:lee	Lee Enfield	sniper	gunsmith table recipe
+gun	elitex:m16	M16A4	rifle	gunsmith table recipe
+gun	elitex:m1_garand	M1 garand	sniper	gunsmith table recipe
+gun	elitex:m249x	M249 Saw	mg	gunsmith table recipe
+gun	elitex:m4_sopmod	M4 Sop Mod Block II	rifle	gunsmith table recipe
+gun	elitex:m4a1_classic	M4A1 Classic	rifle	gunsmith table recipe
+gun	elitex:mcs_spear	Sig MCX Spear	rifle	gunsmith table recipe
+gun	elitex:mgr338	Mgr338	mg	gunsmith table recipe
+gun	elitex:mp5_classic	Mp5 Classic	smg	gunsmith table recipe
+gun	elitex:mp7r	PXFR 40	smg	gunsmith table recipe
+gun	elitex:mustang_and_sally	Mustang and Sally	pistol	gunsmith table recipe
+gun	elitex:op1911	Sp Operator 1911 45acp	pistol	gunsmith table recipe
+gun	elitex:origin_electric_staff	Origins Electric Staff	rifle	gunsmith table recipe
+gun	elitex:origin_fire_staff	Origins Fire Staff	rifle	gunsmith table recipe
+gun	elitex:origin_ice_staff	Origins Ice Staff	rifle	gunsmith table recipe
+gun	elitex:origin_wind_staff	Origins Wind Staff	rifle	gunsmith table recipe
+gun	elitex:psg1	PSG-1 Semi Auto Sniper	sniper	gunsmith table recipe
+gun	elitex:ray_gun_mk2	Ray Gun Mark II	pistol	gunsmith table recipe
+gun	elitex:raygun_bo6	Ray Gun	pistol	gunsmith table recipe
+gun	elitex:ro635v3	Ro635 v3	smg	gunsmith table recipe
+gun	elitex:sassy_dmr	M100 Sassy DMR	rifle	gunsmith table recipe
+gun	elitex:sp_m1903	Springfield 1903 Bolt action	sniper	gunsmith table recipe
+gun	elitex:spaz12	Spas 12	shotgun	gunsmith table recipe
+gun	elitex:springfield_m1911	Sprinfeld M1911 9mm	pistol	gunsmith table recipe
+gun	elitex:srz_2011	SRZ Modernized 2011	pistol	gunsmith table recipe
+gun	elitex:trs_bull	Raging Bull	pistol	gunsmith table recipe
+gun	elitex:vector45acp	Kriss Vector	smg	gunsmith table recipe
+gun	elitex:wonder_waffle	Wonder Waffe	rifle	gunsmith table recipe
+item	elitex:creative_icon	Creative Icon

@@ -1,0 +1,571 @@
+{
+ "mods/accelerated-decay.pw.toml": {
+  "page": "entries/accelerated-decay.md",
+  "status": "verified",
+  "kind": "content",
+  "evidence": [
+   "code",
+   "runtime-data"
+  ],
+  "gaps": [],
+  "checked": "2026-12-26",
+  "name": "Accelerated Decay",
+  "build": "accelerated-decay-neoforge-21.1.1.jar",
+  "side": "both",
+  "hash": "sha1:5562587dd0788ce24f29624afcd7181069c35571",
+  "mod_ids": [
+   "accelerateddecay"
+  ],
+  "depends": [],
+  "bundled": [],
+  "overrides": {}
+ },
+ "mods/akashic-tome.pw.toml": {
+  "page": "entries/akashic-tome.md",
+  "status": "verified",
+  "kind": "content",
+  "evidence": [
+   "code",
+   "data",
+   "runtime-data",
+   "config"
+  ],
+  "gaps": [],
+  "checked": "2026-12-26",
+  "name": "Akashic Tome",
+  "build": "AkashicTome-1.8-30.jar",
+  "side": "both",
+  "hash": "sha1:6493e575f295e18fac1f7c5399c05c53caa1f7ce",
+  "mod_ids": [
+   "akashictome"
+  ],
+  "depends": [],
+  "bundled": [],
+  "overrides": {}
+ },
+ "mods/armageddon-tooltips.pw.toml": {
+  "page": "entries/armageddon-tooltips.md",
+  "status": "verified",
+  "kind": "addon",
+  "evidence": [
+   "code",
+   "data",
+   "runtime-data"
+  ],
+  "gaps": [],
+  "checked": "2026-12-27",
+  "name": "Armageddon Tooltips",
+  "build": "armageddontooltips-1.0.0.jar",
+  "side": "both",
+  "hash": "sha1:26db144c78525d6c441e02249920607ef0467380",
+  "mod_ids": [
+   "armageddontooltips"
+  ],
+  "depends": [],
+  "bundled": [],
+  "overrides": {}
+ },
+ "mods/armageddon.pw.toml": {
+  "page": "entries/armageddon.md",
+  "status": "verified",
+  "kind": "content",
+  "evidence": [
+   "code",
+   "data",
+   "runtime-data",
+   "config"
+  ],
+  "gaps": [],
+  "checked": "2026-12-27",
+  "name": "Armageddon",
+  "build": "Armageddon-for-NeoForge-1.21.1-v3.3.0d-Polished.jar",
+  "side": "both",
+  "hash": "sha1:344552490b034785eddddaf68b29354ed4d7fc02",
+  "mod_ids": [
+   "armageddon_mod"
+  ],
+  "depends": [
+   "geckolib"
+  ],
+  "bundled": [],
+  "overrides": {
+   "global_packs/required_data/lead-leylines-fractured-realities/": "8d1bdf86694bfa7c",
+   "global_packs/required_data/lead-leylines-load-fixes/": "cafa2115033f8397",
+   "global_packs/required_data/lead-leylines-starting-kit/": "8ae1187c042e4719",
+   "global_packs/required_resources/lead-leylines-armageddon-models/": "a950662854ad82bd",
+   "kubejs/server_scripts/dimension_locks_and_collisions.js": "808e00eaacbfec8b",
+   "kubejs/server_scripts/fractured_realities_recipes.js": "0f247434d17ee1aa"
+  }
+ },
+ "mods/artifacts.pw.toml": {
+  "page": "entries/artifacts.md",
+  "status": "verified",
+  "kind": "content",
+  "evidence": [
+   "code",
+   "data",
+   "runtime-data",
+   "config"
+  ],
+  "gaps": [],
+  "checked": "2026-12-26",
+  "name": "Artifacts",
+  "build": "artifacts-neoforge-13.2.5.jar",
+  "side": "both",
+  "hash": "sha1:fb6cd3be2d034dde369ffd7558c95c6daa44189e",
+  "mod_ids": [
+   "artifacts"
+  ],
+  "depends": [],
+  "bundled": [
+   "expandability"
+  ],
+  "overrides": {}
+ },
+ "mods/easy-npc-core.pw.toml": {
+  "page": "entries/easy-npc-core.md",
+  "status": "verified",
+  "kind": "content",
+  "evidence": [
+   "code",
+   "data",
+   "runtime-data",
+   "config"
+  ],
+  "gaps": [],
+  "checked": "2026-12-27",
+  "name": "Easy NPC: Core",
+  "build": "easy_npc-neoforge-1.21.1-7.24.0.jar",
+  "side": "both",
+  "hash": "sha1:1b3b1f3eb034f4b909266b755c2f679ecd5bb375",
+  "mod_ids": [
+   "easy_npc"
+  ],
+  "depends": [],
+  "bundled": [],
+  "overrides": {
+   "global_packs/required_data/lead-leylines-fractured-realities/": "dd6875d95330ad40"
+  }
+ },
+ "mods/hazentouvelib.pw.toml": {
+  "page": "entries/hazentouvelib.md",
+  "status": "verified",
+  "kind": "library",
+  "evidence": [
+   "code",
+   "data",
+   "runtime-data",
+   "config"
+  ],
+  "gaps": [],
+  "checked": "2026-12-27",
+  "name": "HazentouveLib",
+  "build": "hazentouvelib-1.0.14.jar",
+  "side": "both",
+  "hash": "sha1:ffa3dd3c59dfbcbce77779375a99522a5faac771",
+  "mod_ids": [
+   "hazentouvelib"
+  ],
+  "depends": [
+   "caelus",
+   "irons_spellbooks"
+  ],
+  "bundled": [],
+  "overrides": {}
+ },
+ "mods/irons-lib.pw.toml": {
+  "page": "entries/irons-lib.md",
+  "status": "verified",
+  "kind": "library",
+  "evidence": [
+   "code",
+   "data",
+   "runtime-data",
+   "config"
+  ],
+  "gaps": [],
+  "checked": "2026-12-27",
+  "name": "Iron's Lib",
+  "build": "irons_lib-1.21.1-2.5.0.jar",
+  "side": "both",
+  "hash": "sha1:bff0d76b0b48ad39f55ffadd560e49f59fef644d",
+  "mod_ids": [
+   "irons_lib"
+  ],
+  "depends": [
+   "geckolib"
+  ],
+  "bundled": [],
+  "overrides": {}
+ },
+ "mods/keybind-bundles.pw.toml": {
+  "page": "entries/keybind-bundles.md",
+  "status": "verified",
+  "kind": "client",
+  "evidence": [
+   "code",
+   "config"
+  ],
+  "gaps": [],
+  "checked": "2026-12-26",
+  "name": "KeyBind Bundles",
+  "build": "keybindbundles-1.5.0.jar",
+  "side": "client",
+  "hash": "sha1:afa2e96a75ade331588528ddf63983951f788e87",
+  "mod_ids": [
+   "keybindbundles"
+  ],
+  "depends": [],
+  "bundled": [],
+  "overrides": {}
+ },
+ "mods/keybindspurger.pw.toml": {
+  "page": "entries/keybindspurger.md",
+  "status": "verified",
+  "kind": "client",
+  "evidence": [
+   "code"
+  ],
+  "gaps": [],
+  "checked": "2026-12-26",
+  "name": "KeybindsPurger",
+  "build": "KeybindsPurger-1.4.0-neoforge-1.21.1.jar",
+  "side": "client",
+  "hash": "sha1:8e1baa9ab8aa4b2efaefd39df54b241bd64533df",
+  "mod_ids": [
+   "keybindspurger"
+  ],
+  "depends": [],
+  "bundled": [],
+  "overrides": {}
+ },
+ "mods/ldlib.pw.toml": {
+  "page": "entries/ldlib.md",
+  "status": "verified",
+  "kind": "library",
+  "evidence": [
+   "code",
+   "data",
+   "runtime-data",
+   "config"
+  ],
+  "gaps": [],
+  "checked": "2026-12-27",
+  "name": "LDLib",
+  "build": "ldlib2-neoforge-1.21.1-2.2.52-all.jar",
+  "side": "both",
+  "hash": "sha1:3675deb9e890e025faa7d570828afb23067d619d",
+  "mod_ids": [
+   "ldlib2"
+  ],
+  "depends": [],
+  "bundled": [],
+  "overrides": {}
+ },
+ "mods/lionfish-api.pw.toml": {
+  "page": "entries/lionfish-api.md",
+  "status": "verified",
+  "kind": "library",
+  "evidence": [
+   "code",
+   "runtime-data"
+  ],
+  "gaps": [],
+  "checked": "2026-12-26",
+  "name": "Lionfish API",
+  "build": "lionfishapi-3.1.jar",
+  "side": "both",
+  "hash": "sha1:353ca00ed118eb67cf11085abbbd699884722326",
+  "mod_ids": [
+   "lionfishapi"
+  ],
+  "depends": [],
+  "bundled": [],
+  "overrides": {}
+ },
+ "mods/locked-in-slots.pw.toml": {
+  "page": "entries/locked-in-slots.md",
+  "status": "verified",
+  "kind": "client",
+  "evidence": [
+   "code",
+   "config"
+  ],
+  "gaps": [],
+  "checked": "2026-12-26",
+  "name": "Locked In Slots",
+  "build": "LockedInSlots-v21.1.0-1.21.1-NeoForge.jar",
+  "side": "client",
+  "hash": "sha1:9086d0acb6808551b784242489ca956e63f13eb5",
+  "mod_ids": [
+   "lockedinslots"
+  ],
+  "depends": [
+   "puzzleslib"
+  ],
+  "bundled": [],
+  "overrides": {}
+ },
+ "mods/modern-industrialization.pw.toml": {
+  "page": "entries/modern-industrialization.md",
+  "status": "verified",
+  "kind": "content",
+  "evidence": [
+   "code",
+   "data",
+   "runtime-data",
+   "config"
+  ],
+  "gaps": [],
+  "checked": "2026-12-27",
+  "name": "Modern Industrialization",
+  "build": "Modern-Industrialization-2.5.14.jar",
+  "side": "both",
+  "hash": "sha1:8f122913d132df703a5b68c911f1c9fb41e8b3b1",
+  "mod_ids": [
+   "modern_industrialization"
+  ],
+  "depends": [
+   "grandpower",
+   "guideme"
+  ],
+  "bundled": [
+   "grandpower"
+  ],
+  "overrides": {
+   "config/modern_industrialization-server.toml": "142537096f9e1ca5",
+   "global_packs/required_data/lead-leylines-compat-recipes/": "e0bec55f4fd479ed",
+   "kubejs/server_scripts/armageddon_gear_tags.js": "3467de2bc3ea185e",
+   "kubejs/server_scripts/fractured_realities_recipes.js": "0f247434d17ee1aa"
+  }
+ },
+ "mods/mowzies-cataclysm.pw.toml": {
+  "page": "entries/mowzies-cataclysm.md",
+  "status": "verified",
+  "kind": "addon",
+  "evidence": [
+   "code",
+   "data",
+   "runtime-data",
+   "config"
+  ],
+  "gaps": [],
+  "checked": "2026-12-26",
+  "name": "Mowzie's Cataclysm",
+  "build": "mowzies_cataclysm-1.2.2.jar",
+  "side": "both",
+  "hash": "sha1:0dff3e849155ca343d1a500f5b9ca2b54ffa692d",
+  "mod_ids": [
+   "mowzies_cataclysm"
+  ],
+  "depends": [
+   "cataclysm",
+   "mowziesmobs"
+  ],
+  "bundled": [],
+  "overrides": {}
+ },
+ "pack/configs": {
+  "page": "pack/configs.md",
+  "status": "verified",
+  "kind": "pack",
+  "evidence": [
+   "code",
+   "config",
+   "data"
+  ],
+  "gaps": [],
+  "checked": "2026-12-27",
+  "overrides": {
+   "config/alltheleaks.json": "832e1d46a9b8c17d",
+   "config/almostunified/unification/materials.json": "877f3185d00a5722",
+   "config/alshanex_familiars-server.toml": "c0a1333f58d0846a",
+   "config/apotheosis/apothic_enchanting.cfg": "c8549f72b930257c",
+   "config/ars_nouveau-common.toml": "1947b466ebb84d38",
+   "config/badoptimizations.txt": "1b4dd6c474bd619a",
+   "config/bclib/client.json": "d568673cf3513ff6",
+   "config/betterend/generator.json": "9740277b49cbf263",
+   "config/c2me.toml": "259dfb80ace58066",
+   "config/celestech-server.toml": "872f225b52b5c0a3",
+   "config/celestial_configs/celestial_artifacts-server.toml": "f5a1a9d0d626b887",
+   "config/chunksending.json": "56eb463a96913ca2",
+   "config/connectivity.json": "77f9945c9d14211e",
+   "config/defaultoptions/extra/config/entityculling.json": "82e2f2acf932b735",
+   "config/defaultoptions/extra/config/jei/client/default/jei-client.ini": "66681b0a9c9f1f7c",
+   "config/defaultoptions/extra/config/moreculling.toml": "c8d9554f513b93b4",
+   "config/defaultoptions/extra/config/sodium-options.json": "ae09c9e31bc640b3",
+   "config/defaultoptions/extra/config/xaero/minimap/profiles/default.cfg": "e65f0eee072af45b",
+   "config/defaultoptions/extra/config/xaero/minimap/profiles/info_display_config/default.cfg.txt": "70ad492566703dbb",
+   "config/defaultoptions/extra/config/xaerohud.txt": "5c74cf60ef80f0b2",
+   "config/defaultoptions/keybindings.txt": "1e46038f8047fe73",
+   "config/defaultoptions/options.txt": "c552edf679c728ea",
+   "config/entity_model_features.json": "5cf371d84200ed1c",
+   "config/f22raptor-server.toml": "4b38377e7f9029c9",
+   "config/ferritecore-mixin.toml": "d4885c25a3ef7a2a",
+   "config/fml.toml": "9573425f5bfb535b",
+   "config/ftbqopt.snbt": "f1c334c36033f9ce",
+   "config/global_packs.toml": "731e95d8a6c82423",
+   "config/grimsoul-common.toml": "28731f79ae8611e8",
+   "config/grimstorage-common.toml": "c3235b9044bcddfb",
+   "config/iceandfire/iaf-client.json": "1159cc4074ed9790",
+   "config/iceandfire/iaf-common.json": "c25a36a135e5609c",
+   "config/incontrol/spawn.json": "79fd8dbe49f693b4",
+   "config/inventoryessentials-common.toml": "70fc4026ef7b4c42",
+   "config/iris.properties": "86cd130b8f0d0910",
+   "config/jei_structures-common.toml": "a2277c5ff21567a2",
+   "config/justenoughthreads-client.toml": "5b3f445870b96833",
+   "config/leaky.json": "3809a60a2ef0b31a",
+   "config/modern_industrialization-server.toml": "142537096f9e1ca5",
+   "config/modernfix-mixins.properties": "e4b9f2519a621d5a",
+   "config/obscuria/aquamirae-early.json": "b3fa5854c3fd86db",
+   "config/ryzergen-common.toml": "0da4921f5ba74980",
+   "config/serilum/simplemenu.json": "c3a5a2cc00885d5f",
+   "config/serilum/simplemenu/background/background.png": "52e3e47023d4e761",
+   "config/structurify.json": "9f3d14be131a37e7",
+   "config/tacz-common.toml": "e3ec8a7f73e2ef8e",
+   "config/tacz_tactical_breaching-common.toml": "5e35bc0647556a1b",
+   "config/terrablender.toml": "29a3b722d143a538",
+   "config/terralith.json": "a268895b690d689e",
+   "config/theoreticalsciences-common.toml": "8c7c1de90b0ddb47",
+   "config/tooltipoverhaul/custom_frames.json": "7eb7e9ed605eb3b2",
+   "config/tooltipoverhaul/tooltipoverhaul.toml": "a64eeec5ccb7d97a",
+   "config/wover/client.json": "58a11d0d026bc29b"
+  }
+ },
+ "pack/datapacks": {
+  "page": "pack/datapacks.md",
+  "status": "verified",
+  "kind": "pack",
+  "evidence": [
+   "code",
+   "data",
+   "runtime-data"
+  ],
+  "gaps": [],
+  "checked": "2026-12-27",
+  "overrides": {
+   "global_packs/required_data/darkloot/": "23a2572a010eafa8",
+   "global_packs/required_data/lead-leylines-big-lost-city/": "de6ec285aef50d35",
+   "global_packs/required_data/lead-leylines-compat-recipes/": "c4ab1651622af623",
+   "global_packs/required_data/lead-leylines-fractured-realities/": "35b45e81a31cefe8",
+   "global_packs/required_data/lead-leylines-large-climate/": "1881d180a40ac268",
+   "global_packs/required_data/lead-leylines-load-fixes/": "b07e5d5827476ef5",
+   "global_packs/required_data/lead-leylines-nether-fire-dragons/": "0c26525211693918",
+   "global_packs/required_data/lead-leylines-nether-pixies/": "5bfccf5de4ab1fb9",
+   "global_packs/required_data/lead-leylines-no-vanilla-stone/": "ebedbd10f87eb025",
+   "global_packs/required_data/lead-leylines-oritech-create-compat/": "6f87da2196c0e99d",
+   "global_packs/required_data/lead-leylines-orphan-loot/": "7efa9d9fbc5b4ca0",
+   "global_packs/required_data/lead-leylines-ru-in-structure/": "4903279fc2937bf5",
+   "global_packs/required_data/lead-leylines-starting-kit/": "05afdf59e8208288",
+   "global_packs/required_data/lead-leylines-theoretical-sciences/": "58ae3a90f2c9937c",
+   "global_packs/required_resources/lead-leylines-armageddon-models/": "d964fdbaff3739cd",
+   "global_packs/required_resources/lead-leylines-guidebook-fixes/": "b0d8057985146cdc",
+   "global_packs/required_resources/lead-leylines-item-atlas-fixes/": "4237ab9ec5e64694"
+  }
+ },
+ "pack/kubejs-scripts": {
+  "page": "pack/kubejs-scripts.md",
+  "status": "verified",
+  "kind": "pack",
+  "evidence": [
+   "code",
+   "data",
+   "runtime-data"
+  ],
+  "gaps": [],
+  "checked": "2026-12-27",
+  "overrides": {
+   "kubejs/assets/kubejs/textures/entity/commander_vance.png": "d6b40ba7e279ed5c",
+   "kubejs/assets/kubejs/textures/item/ark_apex_genome.png": "0993168c5b21f3b5",
+   "kubejs/assets/kubejs/textures/item/ark_biosphere_archive.png": "04bfd9106a32fb00",
+   "kubejs/assets/kubejs/textures/item/ark_hull_grid.png": "1066718ebc8f3bd6",
+   "kubejs/assets/kubejs/textures/item/ark_singularity_engine.png": "8e13ed5b6409e4f5",
+   "kubejs/assets/kubejs/textures/item/dormant_sovereigns_crown.png": "7d88b93dff968254",
+   "kubejs/assets/kubejs/textures/item/empowered_eye_of_fracture.png": "676d9df2339eaf39",
+   "kubejs/assets/kubejs/textures/item/fracture_seal_blood.png": "f8592d9ae2ac4dee",
+   "kubejs/assets/kubejs/textures/item/fracture_seal_calamity.png": "c83cb1b5282f7556",
+   "kubejs/assets/kubejs/textures/item/fracture_seal_diamond.png": "14be84e640c1b1e5",
+   "kubejs/assets/kubejs/textures/item/fracture_seal_doom.png": "b2f6508baa085848",
+   "kubejs/assets/kubejs/textures/item/fracture_seal_elvenite.png": "24dc63a3959e8c74",
+   "kubejs/assets/kubejs/textures/item/fracture_seal_emerald.png": "7c8d6913a22e98b3",
+   "kubejs/assets/kubejs/textures/item/fracture_seal_gold.png": "f4d5ed731952d036",
+   "kubejs/assets/kubejs/textures/item/fracture_seal_iron.png": "7517af9c48b9d03d",
+   "kubejs/assets/kubejs/textures/item/fracture_seal_netherite.png": "4657bebbfaacf7f8",
+   "kubejs/assets/kubejs/textures/item/fracture_seal_oblivion.png": "e9889e055c6a3aea",
+   "kubejs/assets/kubejs/textures/item/fracture_seal_voiderite.png": "96c350eff3e18136",
+   "kubejs/assets/kubejs/textures/item/fracture_seal_zenith.png": "b2de5bff7498cbea",
+   "kubejs/assets/kubejs/textures/item/keystone_apex_catalyst.png": "4fa9036c94700552",
+   "kubejs/assets/kubejs/textures/item/keystone_bastion_core.png": "c0414f4f7f4ce01e",
+   "kubejs/assets/kubejs/textures/item/keystone_chromatic_prism.png": "345d5d10e3060d9c",
+   "kubejs/assets/kubejs/textures/item/keystone_crucible_seal.png": "c26d21ea41392633",
+   "kubejs/assets/kubejs/textures/item/keystone_singularity_heart.png": "9d4a254595e01175",
+   "kubejs/assets/kubejs/textures/item/keystone_verdant_crown.png": "67fe223e3476102a",
+   "kubejs/assets/kubejs/textures/item/leyline_anchor_core.png": "86f9f1525211f475",
+   "kubejs/assets/kubejs/textures/item/lore_datapad_ark.png": "7cca5fba9114cd12",
+   "kubejs/assets/kubejs/textures/item/lore_datapad_bastion.png": "feb8f14e9154c034",
+   "kubejs/assets/kubejs/textures/item/lore_datapad_chromatic.png": "ea289342725d33a0",
+   "kubejs/assets/kubejs/textures/item/lore_datapad_failure.png": "916e35ba2baaf9e0",
+   "kubejs/assets/kubejs/textures/item/lore_datapad_keepers.png": "2ae4bc8109f3beb6",
+   "kubejs/assets/kubejs/textures/item/lore_tablet_crucible.png": "a412e39b71d7b47d",
+   "kubejs/assets/kubejs/textures/item/lore_tablet_dominion.png": "4ba32390b1c39cf7",
+   "kubejs/assets/kubejs/textures/item/lore_tablet_verdant.png": "75d57ef48fe910ba",
+   "kubejs/assets/kubejs/textures/item/omniversal_core.png": "5fe0572d60066935",
+   "kubejs/assets/kubejs/textures/item/reality_recompiler_core.png": "8076c5e551549a96",
+   "kubejs/assets/kubejs/textures/item/shattered_anchor_fragment.png": "739562f3a0eeee55",
+   "kubejs/assets/kubejs/textures/item/sovereigns_crown.png": "4c7173dcb9b501d3",
+   "kubejs/client_scripts/hide_apokinetics_prompt.js": "4d87b82bb7a02b67",
+   "kubejs/server_scripts/armageddon_gear_tags.js": "3467de2bc3ea185e",
+   "kubejs/server_scripts/big_lost_city_spawn.js": "3884e96104fec563",
+   "kubejs/server_scripts/deployable_airbase.js": "e7e94497a0f5056c",
+   "kubejs/server_scripts/dimension_locks_and_collisions.js": "808e00eaacbfec8b",
+   "kubejs/server_scripts/first_join_guides.js": "b4e04a77f79e1041",
+   "kubejs/server_scripts/fractured_realities_recipes.js": "0f247434d17ee1aa",
+   "kubejs/server_scripts/tag_fixes.js": "10626200e1e9245e",
+   "kubejs/startup_scripts/deployable_airbase.js": "ab95c7f84705e08f",
+   "kubejs/startup_scripts/fractured_realities_items.js": "8b2884d169bdd2b0"
+  }
+ },
+ "pack/quests": {
+  "page": "pack/quests.md",
+  "status": "verified",
+  "kind": "pack",
+  "evidence": [
+   "config",
+   "data"
+  ],
+  "gaps": [],
+  "checked": "2026-12-27",
+  "overrides": {
+   "config/ftbquests/quests/chapter_groups.snbt": "aed221fed30670d3",
+   "config/ftbquests/quests/chapters/act1_astral_shatter.snbt": "dc946a67e787397c",
+   "config/ftbquests/quests/chapters/act1_chromatic_abyss.snbt": "2394f54f99db8ddb",
+   "config/ftbquests/quests/chapters/act1_fallen_metropolis.snbt": "8df47eec55cab9d4",
+   "config/ftbquests/quests/chapters/act1_scorched_crucible.snbt": "11a111c294a26b36",
+   "config/ftbquests/quests/chapters/act1_verdant_veil.snbt": "5eb6b3844e07cf45",
+   "config/ftbquests/quests/chapters/act2_crown_of_dominion.snbt": "ec0c98889721d521",
+   "config/ftbquests/quests/chapters/act2_starlight_reckoning.snbt": "7eb87a555b10da9f",
+   "config/ftbquests/quests/chapters/act3_orbital_frontier.snbt": "43d45041892e7d2d",
+   "config/ftbquests/quests/chapters/act3_zero_point_purge.snbt": "bf998cbe8a1c83ab",
+   "config/ftbquests/quests/chapters/combat_arsenal_bosses.snbt": "de34f8e251231a67",
+   "config/ftbquests/quests/chapters/electric_age.snbt": "cd12ed825dbdcc6a",
+   "config/ftbquests/quests/chapters/getting_started.snbt": "f45f609b065479fd",
+   "config/ftbquests/quests/chapters/lore_and_relics.snbt": "bbae37cf478f47be",
+   "config/ftbquests/quests/chapters/magic_arcane_schools.snbt": "c1dbfc6c83aabc56",
+   "config/ftbquests/quests/chapters/oil_age.snbt": "5a98d41bd6e675da",
+   "config/ftbquests/quests/chapters/powers_fracture_shards.snbt": "e8f515783b8c91fe",
+   "config/ftbquests/quests/chapters/steam_age.snbt": "d2c4eb50df310dd9",
+   "config/ftbquests/quests/chapters/tech_applied_energistics.snbt": "23b4db79972b2f29",
+   "config/ftbquests/quests/chapters/tech_create_storage.snbt": "3ae5528a865b50d3",
+   "config/ftbquests/quests/chapters/tech_nuclear_quantum.snbt": "68600a73e7dc6b15",
+   "config/ftbquests/quests/chapters/useful_mods.snbt": "87baa482581cb85b",
+   "config/ftbquests/quests/data.snbt": "d677a952dc2dcbcf",
+   "config/ftbquests/quests/lang/en_us.snbt": "1d5a07b06e5175f8",
+   "config/ftbquests/quests/reward_tables/ae2_parts.snbt": "5aa3465054e6f4f5",
+   "config/ftbquests/quests/reward_tables/create_parts.snbt": "aab2e988cb1443d3",
+   "config/ftbquests/quests/reward_tables/fracture_mastery_cache.snbt": "f8fcc62dfe475826",
+   "config/ftbquests/quests/reward_tables/fracture_supply_bag.snbt": "33b72a791db4e0e6",
+   "config/ftbquests/quests/reward_tables/mi_materials.snbt": "c914c76e042252f0",
+   "config/ftbquests/quests/reward_tables/useful_utilities.snbt": "eafcc3a4890a4692"
+  }
+ }
+}

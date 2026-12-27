@@ -1,0 +1,3 @@
+kind	id	name	stats	obtain	used_in
+item	create_mek_heat:coolant_exchanger	Coolant Exchanger		recipe crafting_shaped×1 [create_mek_heat:coolant_exchanger]; mined create_mek_heat:coolant_exchanger	1: create_mek_heat:coolant_port
+item	create_mek_heat:coolant_port	Coolant Port		recipe crafting_shapeless×1 [create_mek_heat:coolant_port]; mined create_mek_heat:coolant_port

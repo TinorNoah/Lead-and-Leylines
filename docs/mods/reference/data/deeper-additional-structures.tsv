@@ -1,0 +1,5 @@
+kind	id	name	stats	obtain	used_in
+structure	das:deep_fortress		minecraft:jigsaw, surface_structures	das:deep_structures spacing 12/8; 2 biomes: deeperdarker:echoing_forest, deeperdarker:overcast_columns
+structure	das:deep_spawner_1		minecraft:jigsaw, surface_structures	das:deep_structures spacing 12/8; 2 biomes: deeperdarker:echoing_forest, deeperdarker:overcast_columns
+structure	das:deep_spawner_2		minecraft:jigsaw, surface_structures	das:deep_structures spacing 12/8; 2 biomes: deeperdarker:echoing_forest, deeperdarker:overcast_columns
+structure	das:deep_spawner_3		minecraft:jigsaw, surface_structures	das:deep_structures spacing 12/8; 2 biomes: deeperdarker:echoing_forest, deeperdarker:overcast_columns

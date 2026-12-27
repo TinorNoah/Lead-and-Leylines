@@ -1,0 +1,788 @@
+kind	id	name	stats	obtain	used_in
+biome	betternether:bone_reef	Bone Reef	temperature 2	in excessive_utilities:quantum_quarry_nether, minecraft:the_nether	57 spawn rows
+biome	betternether:crimson_glowing_woods	Crimson Glowing Woods	temperature 2	in excessive_utilities:quantum_quarry_nether, minecraft:the_nether	58 spawn rows
+biome	betternether:crimson_pinewood	Crimson Pinewood	temperature 2	in excessive_utilities:quantum_quarry_nether, minecraft:the_nether	58 spawn rows
+biome	betternether:flooded_deltas	Flooded Deltas	temperature 2	in excessive_utilities:quantum_quarry_nether, minecraft:the_nether	58 spawn rows
+biome	betternether:gloomwood	Gloomwood	temperature 2	in excessive_utilities:quantum_quarry_nether, minecraft:the_nether	58 spawn rows
+biome	betternether:gravel_desert	Gravel Desert	temperature 2	in excessive_utilities:quantum_quarry_nether, minecraft:the_nether	58 spawn rows
+biome	betternether:magma_land	Magma Land	temperature 2	in excessive_utilities:quantum_quarry_nether, minecraft:the_nether	58 spawn rows
+biome	betternether:nether_grasslands	Nether Grasslands	temperature 2	in excessive_utilities:quantum_quarry_nether, minecraft:the_nether	57 spawn rows
+biome	betternether:nether_jungle	Nether Jungle	temperature 2	in excessive_utilities:quantum_quarry_nether, minecraft:the_nether	52 spawn rows
+biome	betternether:nether_mushroom_forest	Nether Mushroom Forest	temperature 2	in excessive_utilities:quantum_quarry_nether, minecraft:the_nether	58 spawn rows
+biome	betternether:nether_mushroom_forest_edge	Nether Mushroom Forest Edge	temperature 2	in excessive_utilities:quantum_quarry_nether, minecraft:the_nether	58 spawn rows
+biome	betternether:nether_swampland	Nether Swampland	temperature 2	in excessive_utilities:quantum_quarry_nether, minecraft:the_nether	53 spawn rows
+biome	betternether:nether_swampland_terraces	Nether Swampland Terraces	temperature 2	in excessive_utilities:quantum_quarry_nether, minecraft:the_nether	52 spawn rows
+biome	betternether:old_fungiwoods	Old Fungiwoods	temperature 2	in excessive_utilities:quantum_quarry_nether, minecraft:the_nether	58 spawn rows
+biome	betternether:old_swampland	Old Swampland	temperature 2	in excessive_utilities:quantum_quarry_nether, minecraft:the_nether	53 spawn rows
+biome	betternether:old_warped_woods	Old Warped Woods	temperature 2	in excessive_utilities:quantum_quarry_nether, minecraft:the_nether	53 spawn rows
+biome	betternether:poor_nether_grasslands	Poor Nether Grasslands	temperature 2	in excessive_utilities:quantum_quarry_nether, minecraft:the_nether	57 spawn rows
+biome	betternether:soul_plain	Soul Plain	temperature 2	in excessive_utilities:quantum_quarry_nether, minecraft:the_nether	57 spawn rows
+biome	betternether:sulfuric_bone_reef	Sulfuric Bone Reef	temperature 2	in excessive_utilities:quantum_quarry_nether, minecraft:the_nether	58 spawn rows
+biome	betternether:upside_down_forest	Upside Down Forest	temperature 2	in excessive_utilities:quantum_quarry_nether, minecraft:the_nether	57 spawn rows
+biome	betternether:upside_down_forest_cleared	Dead Upside Down Forest	temperature 2	in excessive_utilities:quantum_quarry_nether, minecraft:the_nether	57 spawn rows
+biome	betternether:wart_forest	Wart Forest	temperature 2	in excessive_utilities:quantum_quarry_nether, minecraft:the_nether	57 spawn rows
+biome	betternether:wart_forest_edge	Wart Forest Edge	temperature 2	in excessive_utilities:quantum_quarry_nether, minecraft:the_nether	57 spawn rows
+block	betternether:anchor_tree_vine	Anchor Tree Vine	hardness 0.2
+block	betternether:anchor_tree_wall_hanging_sign	Anchor Tree Hanging Sign	hardness 1
+block	betternether:anchor_tree_wall_sign	Anchor Tree Sign	hardness 1
+block	betternether:brown_large_mushroom	Large Brown Mushroom	hardness 1
+block	betternether:eye_vine	Eye Vine	hardness 0.2
+block	betternether:eyeball	Eyeball Block	hardness 0.5
+block	betternether:eyeball_small	Small Eyeball Block	hardness 0.5
+block	betternether:giant_mold	Giant Mold	hardness 1
+block	betternether:gloomwood_dark_wall_hanging_sign	Dark Gloomwood Hanging Sign	hardness 1
+block	betternether:gloomwood_dark_wall_sign	Dark Gloomwood Sign	hardness 1
+block	betternether:gloomwood_wall_hanging_sign	Gloomwood Hanging Sign	hardness 1
+block	betternether:gloomwood_wall_sign	Gloomwood Sign	hardness 1
+block	betternether:golden_lumabus_vine	Golden Lumabus Vine	hardness 0.2
+block	betternether:ink_bush	Ink Bush	hardness 0
+block	betternether:jellyfish_mushroom	Jellyfish Mushroom	hardness 1
+block	betternether:lucis_mushroom	Lucis Mushroom	hardness 1
+block	betternether:lumabus_vine	Lumabus Vine	hardness 0.2
+block	betternether:mushroom_fir_trunk	Mushroom Fir Trunk	hardness 2
+block	betternether:mushroom_fir_wall_hanging_sign	Mushroom Fir Hanging Sign	hardness 1
+block	betternether:mushroom_fir_wall_sign	Mushroom Fir Sign	hardness 1
+block	betternether:nether_mushroom_wall_hanging_sign	Mushroom Hanging Sign	hardness 1
+block	betternether:nether_mushroom_wall_sign	Mushroom Sign	hardness 1
+block	betternether:nether_reed_wall_hanging_sign	Nether Reed Hanging Sign	hardness 1
+block	betternether:nether_reed_wall_sign	Reeds Sign	hardness 1
+block	betternether:nether_sakura_wall_hanging_sign	Nether Sakura Hanging Sign	hardness 1
+block	betternether:nether_sakura_wall_sign	Nether Sakura Sign	hardness 1
+block	betternether:potted_plant	Potted Plant	hardness 0.5
+block	betternether:red_large_mushroom	Large Red Mushroom	hardness 2
+block	betternether:rubeus_wall_hanging_sign	Rubeus Hanging Sign	hardness 1
+block	betternether:rubeus_wall_sign	Rubeus Sign	hardness 1
+block	betternether:soul_lily	Soul Lily	hardness 1
+block	betternether:stalagnate_trunk	block.betternether.stalagnate_trunk	hardness 2
+block	betternether:stalagnate_wall_hanging_sign	Stalagnate Hanging Sign	hardness 1
+block	betternether:stalagnate_wall_sign	Stalagnate Sign	hardness 1
+block	betternether:veined_sand	Veined Sand	hardness 0.5
+block	betternether:wart_roots	Wart Roots	hardness 1
+block	betternether:wart_wall_hanging_sign	Wart Hanging Sign	hardness 1
+block	betternether:wart_wall_sign	Wart Sign	hardness 1
+block	betternether:willow_branch	Nether Willow Branch	hardness 2
+block	betternether:willow_trunk	Nether Willow Trunk	hardness 2
+block	betternether:willow_wall_hanging_sign	Nether Willow Hanging Sign	hardness 1
+block	betternether:willow_wall_sign	Nether Willow Sign	hardness 1
+enchantment	betternether:obsidian_breaker	Obsidian Breaker	max level 5	on #minecraft:enchantable/mining
+enchantment	betternether:ruby_fire	Rubys' Fire	max level 1	on #betternether:flaming_ruby_enchantable
+entity	betternether:firefly	Firefly	ambient, health 1	spawns in 28 biomes: betternether:bone_reef, betternether:crimson_glowing_woods, betternether:crimson_pinewood (+25)	loot betternether:entities/firefly
+entity	betternether:flying_pig	Flying Pig	ambient, health 6, damage 3, armor 1	spawns in 4 biomes: betternether:crimson_glowing_woods, betternether:crimson_pinewood, betternether:wart_forest (+1)	loot betternether:entities/flying_pig
+entity	betternether:hydrogen_jellyfish	Hydrogen Jellyfish	ambient, health 0.5, damage 20	spawns in 28 biomes: betternether:bone_reef, betternether:crimson_glowing_woods, betternether:crimson_pinewood (+25)
+entity	betternether:jungle_skeleton	Jungle Skeleton	monster, health 20, damage 2	spawns in 1 biomes: betternether:nether_jungle	loot betternether:entities/jungle_skeleton
+entity	betternether:naga	Naga	monster, health 10, damage 3, armor 2	spawns in 23 biomes: betternether:bone_reef, betternether:flooded_deltas, betternether:gloomwood (+20); placed in betternether:lava/pyramid_4	loot betternether:entities/naga
+entity	betternether:naga_projectile	Naga Projectile	misc, health 20
+entity	betternether:skull	Skull	monster, health 4, damage 1	spawns in 23 biomes: betternether:bone_reef, betternether:crimson_glowing_woods, betternether:crimson_pinewood (+20)	loot betternether:entities/skull
+item	betternether:acacia_bar_stool	Acacia Bar Stool		recipe crafting_shaped×1 [betternether:acacia_bar_stool]; mined betternether:acacia_bar_stool
+item	betternether:acacia_chair	Acacia Chair		recipe crafting_shaped×1 [betternether:acacia_chair]; mined betternether:acacia_chair
+item	betternether:acacia_taburet	Acacia Stool		recipe crafting_shaped×1 [betternether:acacia_taburet]; mined betternether:acacia_taburet
+item	betternether:agave	Agave Seed
+item	betternether:agave_leaf	Agave Leaf			2: betternether:agave_medicine, betternether:herbal_medicine
+item	betternether:agave_medicine	Agave Medicine	nutrition 0, saturation 0	recipe crafting_shapeless×1 [betternether:agave_medicine]
+item	betternether:anchor_tree_bar_stool	Anchor Tree Bar Stool		recipe crafting_shaped×1 [betternether:anchor_tree_bar_stool]; mined betternether:anchor_tree_bar_stool
+item	betternether:anchor_tree_bark	Anchor Tree Bark		recipe crafting_shaped×1 [betternether:anchor_tree_bark]; mined betternether:anchor_tree_bark	4: ars_unification:cut/fcbn/anchor_tree_bark, betternether:anchor_tree_log (+2)
+item	betternether:anchor_tree_barrel	Anchor Tree Barrel		recipe crafting_shaped×1 [betternether:anchor_tree_barrel]; mined betternether:anchor_tree_barrel	21: create:crafting/kinetics/fluid_tank, create:crafting/kinetics/item_vault (+19)
+item	betternether:anchor_tree_boat	Anchor Tree Boat		recipe crafting_shaped×1 [betternether:anchor_tree_boat]	1: betternether:anchor_tree_chest_boat
+item	betternether:anchor_tree_bookshelf	Anchor Tree Bookshelf		recipe crafting_shaped×1 [betternether:anchor_tree_bookshelf]; mined betternether:anchor_tree_bookshelf	12: akashictome:tome, apothic_enchanting:beeshelf (+10)
+item	betternether:anchor_tree_button	Anchor Tree Button		recipe crafting_shapeless×1, create:cutting×1 [betternether:anchor_tree_button (+1)]; mined betternether:anchor_tree_button
+item	betternether:anchor_tree_cabinet	Anchor Tree Cabinet		recipe crafting_shaped×1 [betternether:compat/farmersdelight/anchor_tree_cabinet]; mined betternether:anchor_tree_cabinet
+item	betternether:anchor_tree_chair	Anchor Tree Chair		recipe crafting_shaped×1 [betternether:anchor_tree_chair]; mined betternether:anchor_tree_chair
+item	betternether:anchor_tree_chest	Anchor Tree Chest		recipe crafting_shaped×1 [betternether:anchor_tree_chest]; mined betternether:anchor_tree_chest	188: ae2:network/blocks/cell_workbench, ae2:tools/network_tool (+186)
+item	betternether:anchor_tree_chest_boat	Anchor Tree Boat with Chest		recipe crafting_shapeless×1 [betternether:anchor_tree_chest_boat]
+item	betternether:anchor_tree_chiseled_bookshelf	Anchor Tree Chiseled Bookshelf		recipe crafting_shaped×1 [betternether:anchor_tree_chiseled_bookshelf]; mined betternether:anchor_tree_chiseled_bookshelf
+item	betternether:anchor_tree_composter	Anchor Tree Composter		recipe crafting_shaped×1 [betternether:anchor_tree_composter]; mined betternether:anchor_tree_composter
+item	betternether:anchor_tree_crafting_table	Anchor Tree Crafting Table		recipe crafting_shaped×1 [betternether:anchor_tree_crafting_table]; mined betternether:anchor_tree_crafting_table
+item	betternether:anchor_tree_door	Anchor Tree Door		recipe crafting_shaped×1, create:cutting×1 [betternether:anchor_tree_door (+1)]	2: ars_unification:cut/fcbn/anchor_tree_door, fcbn:anchor_tree_door
+item	betternether:anchor_tree_fence	Anchor Tree Fence		recipe crafting_shaped×1, create:cutting×1 [betternether:anchor_tree_fence (+1)]; mined betternether:anchor_tree_fence	5: alchemistry:dissolver/fences/wooden, ars_unification:cut/mekanism/sawing/fences (+3)
+item	betternether:anchor_tree_gate	Anchor Tree Gate		recipe crafting_shaped×1 [betternether:anchor_tree_gate]; mined betternether:anchor_tree_gate
+item	betternether:anchor_tree_hanging_sign	Anchor Tree Hanging Sign		recipe crafting_shaped×1 [betternether:anchor_tree_hanging_sign]	2: ars_unification:cut/fcbn/anchor_tree_hanging_sign, fcbn:anchor_tree_hanging_sign
+item	betternether:anchor_tree_ladder	Anchor Tree Ladder		recipe crafting_shaped×1 [betternether:anchor_tree_ladder]; mined betternether:anchor_tree_ladder
+item	betternether:anchor_tree_leaves	Anchor Tree Leaves		mined betternether:anchor_tree_leaves	1: create_shimmer:mixing/shimmer_from_glowing_berries
+item	betternether:anchor_tree_log	Anchor Tree Log		recipe crafting_shaped×1 [betternether:anchor_tree_log]; mined betternether:anchor_tree_log	4: ars_unification:cut/fcbn/anchor_tree_log, betternether:anchor_tree_bark (+2)
+item	betternether:anchor_tree_planks	Anchor Tree Planks		recipe ars_unification:cut×4, crafting_shapeless×1, create:cutting×1, farmersdelight:cutting×4 [ars_unification:cut/fcbn/anchor_tree_door (+9)]; mined betternether:anchor_tree_planks	24: betternether:anchor_tree_barrel, betternether:anchor_tree_boat (+22)
+item	betternether:anchor_tree_plate	Anchor Tree Pressure Plate		recipe crafting_shaped×1 [betternether:anchor_tree_plate]; mined betternether:anchor_tree_plate
+item	betternether:anchor_tree_sapling	Anchor Tree Sapling		mined betternether:anchor_tree_leaves, betternether:anchor_tree_sapling	2: ars_unification:crush/oritech/pulverizer/biobasic, create_shimmer:mixing/shimmer_from_glowing_berries
+item	betternether:anchor_tree_sign	Anchor Tree Sign		recipe crafting_shaped×1, create:cutting×1 [betternether:anchor_tree_sign (+1)]; mined betternether:anchor_tree_sign	2: ars_unification:cut/fcbn/anchor_tree_sign, fcbn:anchor_tree_sign
+item	betternether:anchor_tree_slab	Anchor Tree Slab		recipe crafting_shaped×1, create:cutting×1 [betternether:anchor_tree_slab (+1)]; mined betternether:anchor_tree_slab	7: betternether:anchor_tree_bar_stool, betternether:anchor_tree_barrel (+5)
+item	betternether:anchor_tree_stairs	Anchor Tree Stairs		recipe crafting_shaped×1, create:cutting×1 [betternether:anchor_tree_stairs (+1)]; mined betternether:anchor_tree_stairs
+item	betternether:anchor_tree_stripped_bark	Stripped Anchor Tree Bark		recipe ars_unification:cut×1, crafting_shaped×1, farmersdelight:cutting×1 [ars_unification:cut/fcbn/anchor_tree_bark (+2)]; mined betternether:anchor_tree_stripped_bark	10: alloyed:item_application/bronze_casing_from_wood, alloyed:item_application/steel_casing_from_wood (+8)
+item	betternether:anchor_tree_stripped_log	Stripped Anchor Tree Log		recipe ars_unification:cut×1, crafting_shaped×1, farmersdelight:cutting×1 [ars_unification:cut/fcbn/anchor_tree_log (+2)]; mined betternether:anchor_tree_stripped_log	11: alloyed:item_application/bronze_casing_from_log, alloyed:item_application/steel_casing_from_log (+9)
+item	betternether:anchor_tree_taburet	Anchor Tree Stool		recipe crafting_shaped×1 [betternether:anchor_tree_taburet]; mined betternether:anchor_tree_taburet
+item	betternether:anchor_tree_trapdoor	Anchor Tree Trapdoor		recipe crafting_shaped×1, create:cutting×1 [betternether:anchor_tree_trapdoor (+1)]; mined betternether:anchor_tree_trapdoor	3: ars_unification:cut/fcbn/anchor_tree_trapdoor, betternether:compat/farmersdelight/anchor_tree_cabinet (+1)
+item	betternether:anchor_tree_wall	Anchor Tree Wall		recipe crafting_shaped×1 [betternether:anchor_tree_wall]; mined betternether:anchor_tree_wall
+item	betternether:bamboo_bar_stool	Bamboo Bar Stool		recipe crafting_shaped×1 [betternether:bamboo_bar_stool]; mined betternether:bamboo_bar_stool
+item	betternether:bamboo_chair	Bamboo Chair		recipe crafting_shaped×1 [betternether:bamboo_chair]; mined betternether:bamboo_chair
+item	betternether:bamboo_taburet	Bamboo Stool		recipe crafting_shaped×1 [betternether:bamboo_taburet]; mined betternether:bamboo_taburet
+item	betternether:bar_stool_cincinnasite	Cincinnasite Bar Stool		recipe crafting_shaped×1 [betternether:bar_stool_cincinnasite]; mined betternether:bar_stool_cincinnasite
+item	betternether:barrel_cactus	Barrel Cactus
+item	betternether:basalt_bricks	Basalt Bricks		recipe crafting_shaped×1, stonecutting×2 [betternether:basalt_brick_from_smooth_stonecutting (+2)]	6: betternether:basalt_bricks_basalt_bricks_slab, betternether:basalt_bricks_basalt_bricks_stairs (+4)
+item	betternether:basalt_bricks_slab	Basalt Brick Slab		recipe crafting_shaped×1, stonecutting×3 [betternether:basalt_brick_slabs_from_smooth_stonecutting (+3)]; mined betternether:basalt_bricks_slab
+item	betternether:basalt_bricks_stairs	Basalt Brick Stairs		recipe crafting_shaped×1, stonecutting×3 [betternether:basalt_brick_stairs_from_smooth_stonecutting (+3)]; mined betternether:basalt_bricks_stairs
+item	betternether:basalt_bricks_wall	Basalt Brick Wall		recipe crafting_shaped×1, stonecutting×3 [betternether:basalt_brick_wall_from_smooth_stonecutting (+3)]; mined betternether:basalt_bricks_wall
+item	betternether:basalt_furnace	Basalt Furnace		recipe crafting_shaped×1 [betternether:basalt_furnace]; mined betternether:basalt_furnace
+item	betternether:basalt_slab	Basalt Slab		recipe crafting_shaped×1, stonecutting×1 [betternether:basalt_basalt_slab (+1)]; mined betternether:basalt_slab
+item	betternether:basalt_stalactite	Basalt Stalactite			1: betternether:basalt_stalactite_basalt
+item	betternether:birch_bar_stool	Birch Bar Stool		recipe crafting_shaped×1 [betternether:birch_bar_stool]; mined betternether:birch_bar_stool
+item	betternether:birch_chair	Birch Chair		recipe crafting_shaped×1 [betternether:birch_chair]; mined betternether:birch_chair
+item	betternether:birch_taburet	Birch Stool		recipe crafting_shaped×1 [betternether:birch_taburet]; mined betternether:birch_taburet
+item	betternether:black_apple	Black Apple	nutrition 6, saturation 6	mined betternether:black_apple; loot betternether:chests/ghast_hive	3: betternether:black_apple_seed, betternether:herbal_medicine (+1)
+item	betternether:black_apple_seed	Black Apple Seed		recipe crafting_shapeless×1 [betternether:black_apple_seed]; mined betternether:black_apple
+item	betternether:black_bush	Black Bush
+item	betternether:black_vine	Black Vine		mined betternether:black_vine
+item	betternether:blackstone_furnace	Blackstone Furnace		recipe crafting_shaped×1 [betternether:blackstone_furnace]; mined betternether:blackstone_furnace
+item	betternether:blackstone_stalactite	Blackstone Stalactite			1: betternether:blackstone_stalactite_blackstone
+item	betternether:bleached_gloomsculk	Bleached Gloomsculk		mined betternether:bleached_gloomsculk
+item	betternether:blooming_vine	Blooming Vine		mined betternether:blooming_vine	1: betternether:bn_yellow_dye
+item	betternether:blue_crying_obsidian	Blue Crying Obsidian		mined betternether:blue_crying_obsidian; loot betternether:chests/city, betternether:chests/city_common, betternether:chests/city_surprise (+1)
+item	betternether:blue_obsidian	Blue Obsidian		mined betternether:blue_obsidian; loot betternether:chests/city, betternether:chests/city_common, betternether:chests/city_surprise (+1)	10: betternether:blue_obsidian_bricks_slab_stonecutter, betternether:blue_obsidian_bricks_stairs_stonecutter (+8)
+item	betternether:blue_obsidian_bricks	Blue Obsidian Bricks		recipe crafting_shaped×1, stonecutting×2 [betternether:blue_obsidian_bricks (+2)]; mined betternether:blue_obsidian_bricks	8: betternether:blue_obsidian_bricks_blue_obsidian_bricks_slab, betternether:blue_obsidian_bricks_blue_obsidian_bricks_stairs (+6)
+item	betternether:blue_obsidian_bricks_slab	Blue Obsidian Brick Slab		recipe crafting_shaped×1, stonecutting×3 [betternether:blue_obsidian_bricks_blue_obsidian_bricks_slab (+3)]; mined betternether:blue_obsidian_bricks_slab
+item	betternether:blue_obsidian_bricks_stairs	Blue Obsidian Brick Stairs		recipe crafting_shaped×1, stonecutting×3 [betternether:blue_obsidian_bricks_blue_obsidian_bricks_stairs (+3)]; mined betternether:blue_obsidian_bricks_stairs
+item	betternether:blue_obsidian_glass	Blue Obsidian Glass		recipe smelting×1 [betternether:blue_obsidian_glass_smelting]	1: betternether:blue_obsidian_glass_pane
+item	betternether:blue_obsidian_glass_pane	Blue Obsidian Glass Pane		recipe crafting_shaped×1 [betternether:blue_obsidian_glass_pane]
+item	betternether:blue_obsidian_rod_tiles	Thin Blue Obsidian Tile		recipe crafting_shaped×1, stonecutting×1 [betternether:blue_obsidian_rod_tiles (+1)]; mined betternether:blue_obsidian_rod_tiles
+item	betternether:blue_obsidian_tile	Blue Obsidian Tile		recipe crafting_shaped×1, stonecutting×1 [betternether:blue_obsidian_tile (+1)]; mined betternether:blue_obsidian_tile	5: betternether:blue_obsidian_bricks, betternether:blue_obsidian_bricks_from_tile_stonecutter (+3)
+item	betternether:blue_obsidian_tile_slab	Blue Obsidian Tile Slab		recipe crafting_shaped×1, stonecutting×3 [betternether:blue_obsidian_tile_slab_from_tile_stonecutter (+3)]; mined betternether:blue_obsidian_tile_slab
+item	betternether:blue_obsidian_tile_small	Small Blue Obsidian Tile		recipe crafting_shaped×1, stonecutting×2 [betternether:blue_obsidian_tile_small (+2)]; mined betternether:blue_obsidian_tile_small	4: betternether:blue_obsidian_tile_slab_stonecutting, betternether:blue_obsidian_tile_small_blue_obsidian_tile_slab (+2)
+item	betternether:blue_obsidian_tile_stairs	Blue Obsidian Tile Stairs		recipe crafting_shaped×1, stonecutting×3 [betternether:blue_obsidian_tile_small_blue_obsidian_tile_stairs (+3)]; mined betternether:blue_obsidian_tile_stairs
+item	betternether:blue_weeping_obsidian	Blue Weeping Obsidian		mined betternether:blue_weeping_obsidian; loot betternether:chests/city, betternether:chests/city_common, betternether:chests/city_surprise (+1)
+item	betternether:bone_block	Full Bone Block		recipe crafting_shaped×2 [betternether:bn_bone_block (+1)]	10: betternether:bone_block_bone_button, betternether:bone_block_bone_plate (+8)
+item	betternether:bone_button	Bone Button		recipe crafting_shaped×1 [betternether:bone_block_bone_button]; mined betternether:bone_button
+item	betternether:bone_cincinnasite_door	Bone-Cincinnasite Door		recipe crafting_shaped×1 [betternether:bone_cin_door]; mined betternether:bone_cincinnasite_door
+item	betternether:bone_grass	Bone Grass		mined betternether:bone_grass
+item	betternether:bone_mushroom	Bone Mushroom Spores		mined betternether:bone_mushroom
+item	betternether:bone_plate	Bone Pressure Plate		recipe crafting_shaped×1 [betternether:bone_block_bone_plate]; mined betternether:bone_plate
+item	betternether:bone_reed_door	Bone-Reed Door		recipe crafting_shaped×1 [betternether:bone_reed_door]; mined betternether:bone_reed_door
+item	betternether:bone_slab	Bone Slab		recipe crafting_shaped×1, stonecutting×1 [betternether:bone_block_bone_slab (+1)]; mined betternether:bone_slab	1: betternether:bone_tile
+item	betternether:bone_stairs	Bone Stairs		recipe crafting_shaped×1, stonecutting×1 [betternether:bone_block_bone_stairs (+1)]; mined betternether:bone_stairs
+item	betternether:bone_stalactite	Bone Stalactite			1: betternether:bone_stalactite_bone_block
+item	betternether:bone_tile	Bone Tile		recipe crafting_shaped×1 [betternether:bone_tile]
+item	betternether:bone_wall	Bone Wall		recipe crafting_shaped×1, stonecutting×1 [betternether:bone_wall (+1)]; mined betternether:bone_wall
+item	betternether:bowl_upgrade_smithing_template	Smithing Template		recipe crafting_shaped×1 [betternether:copy_bowl_upgrade]; loot betternether:chests/city, betternether:chests/city_common, betternether:chests/library (+1)	3: betternether:copy_bowl_upgrade, betternether:netherite_fire_bowl (+1)
+item	betternether:brick_pot	Nether Brick Pot		recipe crafting_shaped×1 [betternether:brick_pot]
+item	betternether:bricks_fire_bowl	Nether Brick Fire Bowl		recipe crafting_shaped×1 [betternether:bricks_fire_bowl]
+item	betternether:bricks_fire_bowl_soul	Nether Brick Soul Fire Bowl		recipe crafting_shaped×1 [betternether:bricks_fire_bowl_soul]
+item	betternether:ceiling_mushrooms	Ceiling Mushrooms		mined betternether:ceiling_mushrooms
+item	betternether:chair_cincinnasite	Cincinnasite Chair		recipe crafting_shaped×1 [betternether:chair_cincinnasite]; mined betternether:chair_cincinnasite
+item	betternether:cherry_bar_stool	Cherry Bar Stool		recipe crafting_shaped×1 [betternether:cherry_bar_stool]; mined betternether:cherry_bar_stool
+item	betternether:cherry_chair	Cherry Chair		recipe crafting_shaped×1 [betternether:cherry_chair]; mined betternether:cherry_chair
+item	betternether:cherry_taburet	Cherry Stool		recipe crafting_shaped×1 [betternether:cherry_taburet]; mined betternether:cherry_taburet
+item	betternether:chest_of_drawers	Chest of Drawers		recipe crafting_shaped×1 [betternether:chest_of_drawers]
+item	betternether:cincinnasite	Cincinnasite		mined betternether:cincinnasite_ore	8: betternether:cincinnasite_block, betternether:cincinnasite_ingot_from_shard_blasting (+6)
+item	betternether:cincinnasite_anvil	Cincinnasite Anvil		recipe crafting_shaped×1 [betternether:cincinnasite_anvil]
+item	betternether:cincinnasite_axe	Cincinnasite Axe	durability 512, attack_damage +8.5 mainhand, attack_speed -2.9 mainhand, epicfight:stamina -1.5 mainhand, epicfight_poise:poise_damage +150 mainhand, epicfight_poise:stance_damage +8 mainhand	recipe crafting_shaped×1 [betternether:cincinnasite_axe]	1: betternether:cincinnasite_axe_diamond
+item	betternether:cincinnasite_axe_diamond	Cincinnasite-Diamond Axe	durability 2061, attack_damage +8.7 mainhand, attack_speed -2.7 mainhand, epicfight:stamina -1.5 mainhand, epicfight_poise:poise_damage +150 mainhand, epicfight_poise:stance_damage +8 mainhand	recipe smithing_transform×1 [betternether:cincinnasite_axe_diamond]
+item	betternether:cincinnasite_bars	Cincinnasite Bars		recipe crafting_shaped×1 [betternether:cincinnasite_bars]
+item	betternether:cincinnasite_block	Cincinnasite Block		recipe crafting_shaped×1 [betternether:cincinnasite_block]	4: betternether:cincinnasite_forged_blasting_blasting, betternether:cincinnasite_forged_blasting_smelting (+2)
+item	betternether:cincinnasite_boots	Cincinnasite Boots	durability 208, armor +3 feet, armor_toughness +1 feet, knockback_resistance +0.05 feet, epicfight:stamina -0.75 feet, epicfight_poise:poise +12 feet	recipe crafting_shaped×1 [betternether:cincinnasite_boots]; loot betternether:chests/wither_tower
+item	betternether:cincinnasite_brick_plate	Cincinnasite Brick Plate		recipe crafting_shaped×1 [betternether:cincinnasite_brick_plate]
+item	betternether:cincinnasite_bricks	Cincinnasite Bricks		recipe crafting_shaped×1 [betternether:cincinnasite_bricks]	1: betternether:cincinnasite_bricks_pillar
+item	betternether:cincinnasite_bricks_pillar	Cincinnasite Brick Pillar		recipe crafting_shaped×1 [betternether:cincinnasite_bricks_pillar]; mined betternether:cincinnasite_bricks_pillar
+item	betternether:cincinnasite_button	Cincinnasite Button		recipe crafting_shapeless×1 [betternether:cincinnasite_button]; mined betternether:cincinnasite_button
+item	betternether:cincinnasite_carved	Carved Cincinnasite		recipe crafting_shaped×1, stonecutting×1 [betternether:cincinnasite_carved (+1)]
+item	betternether:cincinnasite_chain	Cincinnasite Chain		recipe crafting_shaped×1 [betternether:cincinnasite_chains]; mined betternether:cincinnasite_chain
+item	betternether:cincinnasite_chestplate	Cincinnasite Chestplate	durability 256, armor +6 chest, armor_toughness +1 chest, knockback_resistance +0.05 chest, epicfight:stamina -0.75 chest, epicfight_poise:poise +24 chest	recipe crafting_shaped×1 [betternether:cincinnasite_chestplate]; loot betternether:chests/wither_tower
+item	betternether:cincinnasite_diamond_upgrade_smithing_template	Smithing Template		recipe crafting_shaped×1 [betternether:copy_cincinnasite_diamond_upgrade]; loot betternether:chests/city, betternether:chests/city_common, betternether:chests/library (+1)	6: betternether:cincinnasite_axe_diamond, betternether:cincinnasite_hoe_diamond (+4)
+item	betternether:cincinnasite_fire_bowl	Cincinnasite Fire Bowl		recipe crafting_shaped×1 [betternether:cincinnasite_fire_bowl]	1: betternether:netherite_fire_bowl
+item	betternether:cincinnasite_fire_bowl_soul	Cincinnasite Soul Fire Bowl		recipe crafting_shaped×1 [betternether:cincinnasite_fire_bowl_soul]	1: betternether:netherite_fire_bowl_soul
+item	betternether:cincinnasite_forge	Cincinnasite Forge		recipe crafting_shaped×1 [betternether:cincinnasite_forge]; mined betternether:cincinnasite_forge
+item	betternether:cincinnasite_forged	Forged Cincinnasite Block		recipe blasting×1, crafting_shaped×1, smelting×2 [betternether:cincinnasite_forged_blasting_blasting (+3)]	25: betternether:bone_cin_door, betternether:chest_of_drawers (+23)
+item	betternether:cincinnasite_frame	Cincinnasite Frame		recipe crafting_shaped×1 [betternether:cincinnasite_frame]
+item	betternether:cincinnasite_helmet	Cincinnasite Helmet	durability 176, armor +3 head, armor_toughness +1 head, knockback_resistance +0.05 head, epicfight:stamina -0.75 head, epicfight_poise:poise +12 head	recipe crafting_shaped×1 [betternether:cincinnasite_helmet]; loot betternether:chests/wither_tower
+item	betternether:cincinnasite_hoe	Cincinnasite Hoe	durability 512, attack_damage +0.5 mainhand, attack_speed -0.8 mainhand, epicfight_poise:poise_damage +50 mainhand, epicfight_poise:stance_damage +4 mainhand	recipe crafting_shaped×1 [betternether:cincinnasite_hoe]; loot betternether:chests/wither_tower	1: betternether:cincinnasite_hoe_diamond
+item	betternether:cincinnasite_hoe_diamond	Cincinnasite-Diamond Hoe	durability 2061, attack_damage +0.7 mainhand, attack_speed +0.3 mainhand, epicfight_poise:poise_damage +50 mainhand, epicfight_poise:stance_damage +4 mainhand	recipe smithing_transform×1 [betternether:cincinnasite_hoe_diamond]
+item	betternether:cincinnasite_ingot	Cincinnasite Ingot		recipe blasting×2, crafting_shapeless×1, create:compacting×1, eternal_starlight:alloy×2 (+1) [betternether:cincinnasite_ingot (+7)]; loot betternether:chests/city, betternether:chests/city_common, betternether:chests/city_surprise	34: ars_unification:crush/createmetalwork/mekanism/crushing/cincinnasite_dust_from_ingot, betternether:activator_rail (+32)
+item	betternether:cincinnasite_knife	Cincinnasite Knife	durability 512, attack_damage +3 mainhand, attack_speed -2 mainhand, epicfight_poise:poise_damage +75 mainhand, epicfight_poise:stance_damage +6 mainhand	recipe crafting_shaped×1 [betternether:compat/farmersdelight/cincinnasite_knife]
+item	betternether:cincinnasite_lantern	Cincinnasite Lantern		recipe crafting_shaped×1 [betternether:cincinnasite_lantern]	1: betternether:cincinnasite_lantern_small
+item	betternether:cincinnasite_lantern_small	Small Cincinnasite Lantern		recipe crafting_shaped×1 [betternether:cincinnasite_lantern_small]
+item	betternether:cincinnasite_leggings	Cincinnasite Leggings	durability 240, armor +5 legs, armor_toughness +1 legs, knockback_resistance +0.05 legs, epicfight:stamina -1.5 legs, epicfight_poise:poise +20 legs	recipe crafting_shaped×1 [betternether:cincinnasite_leggings]; loot betternether:chests/wither_tower
+item	betternether:cincinnasite_ore	Cincinnasite Ore		mined betternether:cincinnasite_ore	3: betternether:cincinnasite_ingot_from_ore_blasting, betternether:cincinnasite_ingot_from_ore_smelting (+1)
+item	betternether:cincinnasite_pedestal	Cincinnasite Pedestal		recipe crafting_shaped×1 [betternether:cincinnasite_pedestal]
+item	betternether:cincinnasite_pickaxe	Cincinnasite Pickaxe	durability 512, attack_damage +3.5 mainhand, attack_speed -2.6 mainhand, epicfight_poise:poise_damage +110 mainhand, epicfight_poise:stance_damage +6 mainhand	recipe crafting_shaped×1 [betternether:cincinnasite_pickaxe]	1: betternether:cincinnasite_pickaxe_diamond
+item	betternether:cincinnasite_pickaxe_diamond	Cincinnasite-Diamond Pickaxe	durability 2061, attack_damage +4.7 mainhand, attack_speed -2.5 mainhand, epicfight_poise:poise_damage +110 mainhand, epicfight_poise:stance_damage +6 mainhand	recipe smithing_transform×1 [betternether:cincinnasite_pickaxe_diamond]
+item	betternether:cincinnasite_pillar	Cincinnasite Pillar		recipe crafting_shaped×1, stonecutting×1 [betternether:cincinnasite_pillar (+1)]
+item	betternether:cincinnasite_plate	Cincinnasite Plate		recipe crafting_shaped×1 [betternether:cincinnasite_forged_cincinnasite_plate]; mined betternether:cincinnasite_plate
+item	betternether:cincinnasite_pot	Cincinnasite Pot		recipe crafting_shaped×1 [betternether:cincinnasite_pot]
+item	betternether:cincinnasite_shears	Cincinnasite Shears	durability 384, attack_damage +0.5 mainhand, attack_speed -3.8 mainhand, epicfight:stamina -4.5 mainhand, epicfight_poise:poise_damage +300 mainhand, epicfight_poise:stance_damage +15 mainhand	recipe crafting_shaped×1 [betternether:cincinnasite_shears]
+item	betternether:cincinnasite_shovel	Cincinnasite Shovel	durability 512, attack_damage +4 mainhand, attack_speed -2.8 mainhand, epicfight:stamina -1.5 mainhand, epicfight_poise:poise_damage +150 mainhand, epicfight_poise:stance_damage +8 mainhand	recipe crafting_shaped×1 [betternether:cincinnasite_shovel]	1: betternether:cincinnasite_shovel_diamond
+item	betternether:cincinnasite_shovel_diamond	Cincinnasite-Diamond Shovel	durability 2061, attack_damage +5.2 mainhand, attack_speed -2.7 mainhand, epicfight:stamina -1.5 mainhand, epicfight_poise:poise_damage +150 mainhand, epicfight_poise:stance_damage +8 mainhand	recipe smithing_transform×1 [betternether:cincinnasite_shovel_diamond]
+item	betternether:cincinnasite_slab	Cincinnasite Slab		recipe crafting_shaped×1, stonecutting×1 [betternether:cincinnasite_forged_cincinnasite_slab (+1)]; mined betternether:cincinnasite_slab	4: betternether:bar_stool_cincinnasite, betternether:chair_cincinnasite (+2)
+item	betternether:cincinnasite_stairs	Cincinnasite Stairs		recipe crafting_shaped×1, stonecutting×1 [betternether:cincinnasite_forged_cincinnasite_stairs (+1)]; mined betternether:cincinnasite_stairs
+item	betternether:cincinnasite_sword	Cincinnasite Sword	durability 512, attack_damage +5.5 mainhand, attack_speed -2.2 mainhand, epicfight_poise:poise_damage +110 mainhand, epicfight_poise:stance_damage +6 mainhand	recipe crafting_shaped×1 [betternether:cincinnasite_sword]; loot betternether:chests/wither_tower	1: betternether:cincinnasite_sword_diamond
+item	betternether:cincinnasite_sword_diamond	Cincinnasite-Diamond Sword	durability 2061, attack_damage +6.7 mainhand, attack_speed -2.1 mainhand, epicfight_poise:poise_damage +75 mainhand, epicfight_poise:stance_damage +6 mainhand	recipe smithing_transform×1 [betternether:cincinnasite_sword_diamond]
+item	betternether:cincinnasite_tile_large	Large Cincinnasite Tile		recipe crafting_shaped×1, stonecutting×1 [betternether:cincinnasite_tile_large (+1)]	2: betternether:cincinnasite_tile_small, betternether:cincinnasite_tile_small_from_large_stonecutting
+item	betternether:cincinnasite_tile_small	Small Cincinnasite Tile		recipe crafting_shaped×1, stonecutting×2 [betternether:cincinnasite_tile_small (+2)]
+item	betternether:cincinnasite_wall	Cincinnasite Wall		recipe crafting_shaped×1, stonecutting×1 [betternether:cincinnasite_wall (+1)]; mined betternether:cincinnasite_wall
+item	betternether:crimson_bar_stool	Crimson Bar Stool		recipe crafting_shaped×1 [betternether:crimson_bar_stool]; mined betternether:crimson_bar_stool
+item	betternether:crimson_barrel	Crimson Barrel		recipe crafting_shaped×1 [betternether:crimson_barrel]; mined betternether:crimson_barrel	21: create:crafting/kinetics/fluid_tank, create:crafting/kinetics/item_vault (+19)
+item	betternether:crimson_boat	Crimson Boat		recipe crafting_shaped×1 [betternether:crimson_boat]	1: betternether:crimson_chest_boat
+item	betternether:crimson_bookshelf	Crimson Bookshelf		recipe crafting_shaped×1 [betternether:crimson_bookshelf]; mined betternether:crimson_bookshelf	12: akashictome:tome, apothic_enchanting:beeshelf (+10)
+item	betternether:crimson_chair	Crimson Chair		recipe crafting_shaped×1 [betternether:crimson_chair]; mined betternether:crimson_chair
+item	betternether:crimson_chest	Crimson Chest		recipe crafting_shaped×1 [betternether:crimson_chest]; mined betternether:crimson_chest	188: ae2:network/blocks/cell_workbench, ae2:tools/network_tool (+186)
+item	betternether:crimson_chest_boat	Crimson Boat with Chest		recipe crafting_shapeless×1 [betternether:crimson_chest_boat]
+item	betternether:crimson_composter	Crimson Composter		recipe crafting_shaped×1 [betternether:crimson_composter]; mined betternether:crimson_composter
+item	betternether:crimson_crafting_table	Crimson Crafting Table		recipe crafting_shaped×1 [betternether:crimson_crafting_table]; mined betternether:crimson_crafting_table
+item	betternether:crimson_ladder	Crimson Ladder		recipe crafting_shaped×1 [betternether:crimson_ladder]; mined betternether:crimson_ladder
+item	betternether:crimson_taburet	Crimson Stool		recipe crafting_shaped×1 [betternether:crimson_taburet]; mined betternether:crimson_taburet
+item	betternether:dark_oak_bar_stool	Dark Oak Bar Stool		recipe crafting_shaped×1 [betternether:dark_oak_bar_stool]; mined betternether:dark_oak_bar_stool
+item	betternether:dark_oak_chair	Dark Oak Chair		recipe crafting_shaped×1 [betternether:dark_oak_chair]; mined betternether:dark_oak_chair
+item	betternether:dark_oak_taburet	Dark Oak Stool		recipe crafting_shaped×1 [betternether:dark_oak_taburet]; mined betternether:dark_oak_taburet
+item	betternether:egg_plant	Egg Plant
+item	betternether:eye_seed	Eye Seed		mined betternether:eye_vine, betternether:eyeball (+1)
+item	betternether:farmland	Farmland		recipe crafting_shaped×1 [betternether:farmland]
+item	betternether:feather_fern	Feather Fern		mined betternether:feather_fern
+item	betternether:flaming_ruby_axe	Fireruby Axe	durability 2861, attack_damage +11 mainhand, attack_speed -2.6 mainhand, epicfight_poise:poise_damage +110 mainhand, epicfight_poise:stance_damage +6 mainhand	recipe smithing_transform×1 [betternether:flaming_ruby_axe]
+item	betternether:flaming_ruby_boots	Fireruby Boots	durability 546, armor +3 feet, armor_toughness +2.6 feet, knockback_resistance +0.3 feet, epicfight:stamina -0.75 feet, epicfight_poise:poise +12 feet	recipe smithing_transform×1 [betternether:flaming_ruby_boots]; loot betternether:chests/wither_tower_bonus
+item	betternether:flaming_ruby_chestplate	Fireruby Chestplate	durability 672, armor +8 chest, armor_toughness +2.6 chest, knockback_resistance +0.3 chest, epicfight:stamina -2.25 chest, epicfight_poise:poise +32 chest	recipe smithing_transform×1 [betternether:flaming_ruby_chestplate]; loot betternether:chests/city_surprise, betternether:chests/wither_tower_bonus
+item	betternether:flaming_ruby_helmet	Fireruby Helmet	durability 462, armor +3 head, armor_toughness +2.6 head, knockback_resistance +0.3 head, epicfight:stamina -0.75 head, epicfight_poise:poise +12 head	recipe smithing_transform×1 [betternether:flaming_ruby_helmet]; loot betternether:chests/wither_tower_bonus
+item	betternether:flaming_ruby_hoe	Fireruby Hoe	durability 2861, attack_damage +2 mainhand, attack_speed -0.1 mainhand, epicfight_poise:poise_damage +50 mainhand, epicfight_poise:stance_damage +4 mainhand	recipe smithing_transform×1 [betternether:flaming_ruby_hoe]
+item	betternether:flaming_ruby_knife	Flaming Ruby Knife	durability 2861, attack_damage +6.5 mainhand, attack_speed -2 mainhand, epicfight_poise:poise_damage +75 mainhand, epicfight_poise:stance_damage +6 mainhand	recipe smithing_transform×1 [betternether:compat/farmersdelight/flaming_ruby_knife]
+item	betternether:flaming_ruby_leggings	Fireruby Leggings	durability 630, armor +6 legs, armor_toughness +2.6 legs, knockback_resistance +0.3 legs, epicfight:stamina -2.25 legs, epicfight_poise:poise +24 legs	recipe smithing_transform×1 [betternether:flaming_ruby_leggings]; loot betternether:chests/wither_tower_bonus
+item	betternether:flaming_ruby_pickaxe	Fireruby Pickaxe	durability 2861, attack_damage +7 mainhand, attack_speed -2.4 mainhand, epicfight_poise:poise_damage +75 mainhand, epicfight_poise:stance_damage +6 mainhand	recipe smithing_transform×1 [betternether:flaming_ruby_pickaxe]; loot betternether:chests/library
+item	betternether:flaming_ruby_shovel	Fireruby Shovel	durability 2861, attack_damage +7.5 mainhand, attack_speed -2.6 mainhand, epicfight_poise:poise_damage +110 mainhand, epicfight_poise:stance_damage +6 mainhand	recipe smithing_transform×1 [betternether:flaming_ruby_shovel]
+item	betternether:flaming_ruby_sword	Fireruby Sword	durability 2861, attack_damage +9 mainhand, attack_speed -2 mainhand, epicfight_poise:poise_damage +110 mainhand, epicfight_poise:stance_damage +6 mainhand	recipe smithing_transform×1 [betternether:flaming_ruby_sword]; loot betternether:chests/wither_tower_bonus
+item	betternether:flaming_ruby_upgrade_smithing_template	Smithing Template		recipe crafting_shaped×1 [betternether:copy_flaming_ruby_upgrade]; loot betternether:chests/library, betternether:chests/wither_tower, betternether:chests/wither_tower_bonus	11: betternether:compat/farmersdelight/flaming_ruby_knife, betternether:copy_flaming_ruby_upgrade (+9)
+item	betternether:geyser	Geyser
+item	betternether:giant_lucis	Giant Lucis		mined betternether:giant_lucis
+item	betternether:giant_mold_sapling	Giant Mold Sapling		mined betternether:giant_mold	2: ars_unification:crush/oritech/pulverizer/biobasic, create_shimmer:mixing/shimmer_from_glowing_berries
+item	betternether:gloomgrass	Gloomgrass		mined betternether:gloomgrass
+item	betternether:gloomsculk_crystal	Gloomsculk Crystal		mined betternether:gloomsculk_crystal
+item	betternether:gloomsculk_geode	Gloomsculk Geode		mined betternether:gloomsculk_geode	1: betternether:gloomsculk_lamp
+item	betternether:gloomsculk_geode_crystal	Gloomsculk Geode Crystal		mined betternether:gloomsculk_geode_crystal	1: betternether:gloomsculk_lamp
+item	betternether:gloomsculk_lamp	Gloomsculk Lamp		recipe crafting_shapeless×1 [betternether:gloomsculk_lamp]; mined betternether:gloomsculk_lamp
+item	betternether:gloomsculk_vine	Gloomsculk Vine		mined betternether:gloomsculk_vine
+item	betternether:gloomwisp_vine	Gloomwisp		mined betternether:gloomwisp_vine
+item	betternether:gloomwood_bar_stool	Gloomwood Bar Stool		recipe crafting_shaped×1 [betternether:gloomwood_bar_stool]; mined betternether:gloomwood_bar_stool
+item	betternether:gloomwood_bark	Gloomwood Wood		recipe crafting_shaped×1 [betternether:gloomwood_bark]; mined betternether:gloomwood_bark	2: betternether:gloomwood_log, create:cutting/runtime_generated/compat/betternether/gloomwood_bark_to_gloomwood_stripped_bark
+item	betternether:gloomwood_barrel	Gloomwood Barrel		recipe crafting_shaped×1 [betternether:gloomwood_barrel]; mined betternether:gloomwood_barrel	21: create:crafting/kinetics/fluid_tank, create:crafting/kinetics/item_vault (+19)
+item	betternether:gloomwood_bleached_leaves	Bleached Gloomwood Leaves		mined betternether:gloomwood_bleached_leaves	1: create_shimmer:mixing/shimmer_from_glowing_berries
+item	betternether:gloomwood_boat	Gloomwood Boat		recipe crafting_shaped×1 [betternether:gloomwood_boat]	1: betternether:gloomwood_chest_boat
+item	betternether:gloomwood_bookshelf	Gloomwood Bookshelf		recipe crafting_shaped×1 [betternether:gloomwood_bookshelf]; mined betternether:gloomwood_bookshelf	12: akashictome:tome, apothic_enchanting:beeshelf (+10)
+item	betternether:gloomwood_button	Gloomwood Button		recipe crafting_shapeless×1, create:cutting×1 [betternether:gloomwood_button (+1)]; mined betternether:gloomwood_button
+item	betternether:gloomwood_cabinet	Gloomwood Cabinet		recipe crafting_shaped×1 [betternether:compat/farmersdelight/gloomwood_cabinet]; mined betternether:gloomwood_cabinet
+item	betternether:gloomwood_chair	Gloomwood Chair		recipe crafting_shaped×1 [betternether:gloomwood_chair]; mined betternether:gloomwood_chair
+item	betternether:gloomwood_chest	Gloomwood Chest		recipe crafting_shaped×1 [betternether:gloomwood_chest]; mined betternether:gloomwood_chest	188: ae2:network/blocks/cell_workbench, ae2:tools/network_tool (+186)
+item	betternether:gloomwood_chest_boat	Gloomwood Boat with Chest		recipe crafting_shapeless×1 [betternether:gloomwood_chest_boat]
+item	betternether:gloomwood_chiseled_bookshelf	Gloomwood Chiseled Bookshelf		recipe crafting_shaped×1 [betternether:gloomwood_chiseled_bookshelf]; mined betternether:gloomwood_chiseled_bookshelf
+item	betternether:gloomwood_composter	Gloomwood Composter		recipe crafting_shaped×1 [betternether:gloomwood_composter]; mined betternether:gloomwood_composter
+item	betternether:gloomwood_crafting_table	Gloomwood Crafting Table		recipe crafting_shaped×1 [betternether:gloomwood_crafting_table]; mined betternether:gloomwood_crafting_table
+item	betternether:gloomwood_dark_bar_stool	Dark Gloomwood Bar Stool		recipe crafting_shaped×1 [betternether:gloomwood_dark_bar_stool]; mined betternether:gloomwood_dark_bar_stool
+item	betternether:gloomwood_dark_bark	Dark Gloomwood Wood		recipe crafting_shaped×1 [betternether:gloomwood_dark_bark]; mined betternether:gloomwood_dark_bark	2: betternether:gloomwood_dark_log, create:cutting/runtime_generated/compat/betternether/gloomwood_dark_bark_to_gloomwood_dark_stripped_bark
+item	betternether:gloomwood_dark_barrel	Dark Gloomwood Barrel		recipe crafting_shaped×1 [betternether:gloomwood_dark_barrel]; mined betternether:gloomwood_dark_barrel	21: create:crafting/kinetics/fluid_tank, create:crafting/kinetics/item_vault (+19)
+item	betternether:gloomwood_dark_bookshelf	Dark Gloomwood Bookshelf		recipe crafting_shaped×1 [betternether:gloomwood_dark_bookshelf]; mined betternether:gloomwood_dark_bookshelf	12: akashictome:tome, apothic_enchanting:beeshelf (+10)
+item	betternether:gloomwood_dark_button	Dark Gloomwood Button		recipe crafting_shapeless×1, create:cutting×1 [betternether:gloomwood_dark_button (+1)]; mined betternether:gloomwood_dark_button
+item	betternether:gloomwood_dark_cabinet	Gloomwood Dark Cabinet		recipe crafting_shaped×1 [betternether:compat/farmersdelight/gloomwood_dark_cabinet]; mined betternether:gloomwood_dark_cabinet
+item	betternether:gloomwood_dark_chair	Dark Gloomwood Chair		recipe crafting_shaped×1 [betternether:gloomwood_dark_chair]; mined betternether:gloomwood_dark_chair
+item	betternether:gloomwood_dark_chest	Dark Gloomwood Chest		recipe crafting_shaped×1 [betternether:gloomwood_dark_chest]; mined betternether:gloomwood_dark_chest	188: ae2:network/blocks/cell_workbench, ae2:tools/network_tool (+186)
+item	betternether:gloomwood_dark_chiseled_bookshelf	Dark Gloomwood Chiseled Bookshelf		recipe crafting_shaped×1 [betternether:gloomwood_dark_chiseled_bookshelf]; mined betternether:gloomwood_dark_chiseled_bookshelf
+item	betternether:gloomwood_dark_composter	Dark Gloomwood Composter		recipe crafting_shaped×1 [betternether:gloomwood_dark_composter]; mined betternether:gloomwood_dark_composter
+item	betternether:gloomwood_dark_crafting_table	Dark Gloomwood Crafting Table		recipe crafting_shaped×1 [betternether:gloomwood_dark_crafting_table]; mined betternether:gloomwood_dark_crafting_table
+item	betternether:gloomwood_dark_door	Dark Gloomwood Door		recipe crafting_shaped×1, create:cutting×1 [betternether:gloomwood_dark_door (+1)]; mined betternether:gloomwood_dark_door
+item	betternether:gloomwood_dark_fence	Dark Gloomwood Fence		recipe crafting_shaped×1, create:cutting×1 [betternether:gloomwood_dark_fence (+1)]; mined betternether:gloomwood_dark_fence	5: alchemistry:dissolver/fences/wooden, ars_unification:cut/mekanism/sawing/fences (+3)
+item	betternether:gloomwood_dark_gate	Dark Gloomwood Gate		recipe crafting_shaped×1 [betternether:gloomwood_dark_gate]; mined betternether:gloomwood_dark_gate
+item	betternether:gloomwood_dark_hanging_sign	Dark Gloomwood Hanging Sign		recipe crafting_shaped×1 [betternether:gloomwood_dark_hanging_sign]; mined betternether:gloomwood_dark_hanging_sign
+item	betternether:gloomwood_dark_ladder	Dark Gloomwood Ladder		recipe crafting_shaped×1 [betternether:gloomwood_dark_ladder]; mined betternether:gloomwood_dark_ladder
+item	betternether:gloomwood_dark_log	Dark Gloomwood Log		recipe crafting_shaped×1, crafting_shapeless×1 [betternether:gloomwood_dark_log (+1)]; mined betternether:gloomwood_dark_log	4: betternether:gloomwood_dark_bark, betternether:gloomwood_dark_molten_log (+2)
+item	betternether:gloomwood_dark_molten_log	Molten Dark Gloomwood Log		recipe crafting_shapeless×1 [betternether:gloomwood_dark_molten_log]; mined betternether:gloomwood_dark_molten_log	1: betternether:gloomwood_dark_molten_log_to_planks
+item	betternether:gloomwood_dark_planks	Dark Gloomwood Planks		recipe crafting_shapeless×3, create:cutting×1 [betternether:gloomwood_dark_molten_log_to_planks (+3)]; mined betternether:gloomwood_dark_planks	25: betternether:gloomwood_dark_barrel, betternether:gloomwood_dark_bookshelf (+23)
+item	betternether:gloomwood_dark_plate	Dark Gloomwood Pressure Plate		recipe crafting_shaped×1 [betternether:gloomwood_dark_plate]; mined betternether:gloomwood_dark_plate
+item	betternether:gloomwood_dark_sign	Dark Gloomwood Sign		recipe crafting_shaped×1, create:cutting×1 [betternether:gloomwood_dark_sign (+1)]; mined betternether:gloomwood_dark_sign
+item	betternether:gloomwood_dark_slab	Dark Gloomwood Slab		recipe crafting_shaped×1, create:cutting×1 [betternether:gloomwood_dark_slab (+1)]; mined betternether:gloomwood_dark_slab	7: betternether:compat/farmersdelight/gloomwood_dark_cabinet, betternether:gloomwood_dark_bar_stool (+5)
+item	betternether:gloomwood_dark_stairs	Dark Gloomwood Stairs		recipe crafting_shaped×1, create:cutting×1 [betternether:gloomwood_dark_stairs (+1)]; mined betternether:gloomwood_dark_stairs
+item	betternether:gloomwood_dark_stripped_bark	Stripped Dark Gloomwood Wood		recipe crafting_shaped×1, create:cutting×1 [betternether:gloomwood_dark_stripped_bark (+1)]; mined betternether:gloomwood_dark_stripped_bark	2: betternether:gloomwood_dark_stripped_log, create:cutting/runtime_generated/compat/betternether/gloomwood_dark_stripped_bark_to_gloomwood_planks
+item	betternether:gloomwood_dark_stripped_log	Stripped Dark Gloomwood Log		recipe crafting_shaped×1, crafting_shapeless×1, create:cutting×1 [betternether:gloomwood_dark_stripped_log (+2)]; mined betternether:gloomwood_dark_stripped_log	4: betternether:gloomwood_dark_hanging_sign, betternether:gloomwood_dark_stripped_bark (+2)
+item	betternether:gloomwood_dark_taburet	Dark Gloomwood Stool		recipe crafting_shaped×1 [betternether:gloomwood_dark_taburet]; mined betternether:gloomwood_dark_taburet
+item	betternether:gloomwood_dark_trapdoor	Dark Gloomwood Trapdoor		recipe crafting_shaped×1, create:cutting×1 [betternether:gloomwood_dark_trapdoor (+1)]; mined betternether:gloomwood_dark_trapdoor	1: betternether:compat/farmersdelight/gloomwood_dark_cabinet
+item	betternether:gloomwood_dark_wall	Dark Gloomwood Wall		recipe crafting_shaped×1 [betternether:gloomwood_dark_wall]; mined betternether:gloomwood_dark_wall
+item	betternether:gloomwood_door	Gloomwood Door		recipe crafting_shaped×1, create:cutting×1 [betternether:gloomwood_door (+1)]; mined betternether:gloomwood_door
+item	betternether:gloomwood_fence	Gloomwood Fence		recipe crafting_shaped×1, create:cutting×1 [betternether:gloomwood_fence (+1)]; mined betternether:gloomwood_fence	5: alchemistry:dissolver/fences/wooden, ars_unification:cut/mekanism/sawing/fences (+3)
+item	betternether:gloomwood_gate	Gloomwood Gate		recipe crafting_shaped×1 [betternether:gloomwood_gate]; mined betternether:gloomwood_gate
+item	betternether:gloomwood_hanging_sign	Gloomwood Hanging Sign		recipe crafting_shaped×1 [betternether:gloomwood_hanging_sign]; mined betternether:gloomwood_hanging_sign
+item	betternether:gloomwood_ladder	Gloomwood Ladder		recipe crafting_shaped×1 [betternether:gloomwood_ladder]; mined betternether:gloomwood_ladder
+item	betternether:gloomwood_leaves	Gloomwood Leaves		mined betternether:gloomwood_leaves	1: create_shimmer:mixing/shimmer_from_glowing_berries
+item	betternether:gloomwood_log	Gloomwood Log		recipe crafting_shaped×1, crafting_shapeless×1 [betternether:gloomwood_log (+1)]; mined betternether:gloomwood_log	3: betternether:gloomwood_bark, betternether:gloomwood_transition_log_to_light (+1)
+item	betternether:gloomwood_planks	Gloomwood Planks		recipe crafting_shapeless×2, create:cutting×6 [betternether:gloomwood_planks (+7)]; mined betternether:gloomwood_planks	26: betternether:gloomwood_barrel, betternether:gloomwood_boat (+24)
+item	betternether:gloomwood_plate	Gloomwood Pressure Plate		recipe crafting_shaped×1 [betternether:gloomwood_plate]; mined betternether:gloomwood_plate
+item	betternether:gloomwood_sapling	Gloomwood Sapling		mined betternether:gloomwood_bleached_leaves, betternether:gloomwood_leaves (+1)	2: ars_unification:crush/oritech/pulverizer/biobasic, create_shimmer:mixing/shimmer_from_glowing_berries
+item	betternether:gloomwood_sign	Gloomwood Sign		recipe crafting_shaped×1, create:cutting×1 [betternether:gloomwood_sign (+1)]; mined betternether:gloomwood_sign
+item	betternether:gloomwood_slab	Gloomwood Slab		recipe crafting_shaped×1, create:cutting×1 [betternether:gloomwood_slab (+1)]; mined betternether:gloomwood_slab	7: betternether:compat/farmersdelight/gloomwood_cabinet, betternether:gloomwood_bar_stool (+5)
+item	betternether:gloomwood_stairs	Gloomwood Stairs		recipe crafting_shaped×1, create:cutting×1 [betternether:gloomwood_stairs (+1)]; mined betternether:gloomwood_stairs
+item	betternether:gloomwood_stripped_bark	Stripped Gloomwood Wood		recipe crafting_shaped×1, create:cutting×1 [betternether:gloomwood_stripped_bark (+1)]; mined betternether:gloomwood_stripped_bark	2: betternether:gloomwood_stripped_log, create:cutting/runtime_generated/compat/betternether/gloomwood_stripped_bark_to_gloomwood_planks
+item	betternether:gloomwood_stripped_log	Stripped Gloomwood Log		recipe crafting_shaped×1, crafting_shapeless×1, create:cutting×1 [betternether:gloomwood_stripped_log (+2)]; mined betternether:gloomwood_stripped_log	4: betternether:gloomwood_hanging_sign, betternether:gloomwood_stripped_bark (+2)
+item	betternether:gloomwood_taburet	Gloomwood Stool		recipe crafting_shaped×1 [betternether:gloomwood_taburet]; mined betternether:gloomwood_taburet
+item	betternether:gloomwood_transition_cabinet	Gloomwood Transition Cabinet		recipe crafting_shaped×1 [betternether:compat/farmersdelight/gloomwood_transition_cabinet]; mined betternether:gloomwood_transition_cabinet
+item	betternether:gloomwood_transition_log	Gloomwood Transition Log		mined betternether:gloomwood_transition_log	3: betternether:gloomwood_transition_log_to_dark, betternether:gloomwood_transition_log_to_light (+1)
+item	betternether:gloomwood_transition_planks	Gloomwood Transition Planks		recipe crafting_shapeless×1, create:cutting×1 [betternether:gloomwood_transition_planks (+1)]; mined betternether:gloomwood_transition_planks	3: betternether:compat/farmersdelight/gloomwood_transition_cabinet, betternether:gloomwood_transition_planks_to_dark (+1)
+item	betternether:gloomwood_transition_stripped_log	Stripped Gloomwood Transition Log		recipe create:cutting×1 [create:cutting/runtime_generated/compat/betternether/gloomwood_transition_log_to_gloomwood_transition_stripped_log]; mined betternether:gloomwood_transition_stripped_log	3: betternether:gloomwood_transition_stripped_log_to_dark, betternether:gloomwood_transition_stripped_log_to_light (+1)
+item	betternether:gloomwood_trapdoor	Gloomwood Trapdoor		recipe crafting_shaped×1, create:cutting×1 [betternether:gloomwood_trapdoor (+1)]; mined betternether:gloomwood_trapdoor	1: betternether:compat/farmersdelight/gloomwood_cabinet
+item	betternether:gloomwood_wall	Gloomwood Wall		recipe crafting_shaped×1 [betternether:gloomwood_wall]; mined betternether:gloomwood_wall
+item	betternether:glowstone_pile	Glowstone Pile		recipe crafting_shapeless×1 [betternether:bn_glowstone_pile]; mined betternether:giant_lucis, betternether:golden_lumabus_vine (+3)	1: betternether:bn_glowstone_dust
+item	betternether:glowstone_stalactite	Glowstone Stalactite			1: betternether:glowstone_stalactite_glowstone
+item	betternether:golden_lumabus_seed	Golden Lumabus Seed		mined betternether:golden_lumabus_vine
+item	betternether:golden_vine	Golden Vine		mined betternether:golden_vine	1: betternether:bn_glowstone_pile
+item	betternether:gray_mold	Gray Mold			3: ars_unification:cut/fcbn/gray_mold, betternether:gray_dye (+1)
+item	betternether:herbal_medicine	Herbal Medicine	nutrition 0, saturation 0	recipe crafting_shapeless×1 [betternether:herbal_medicine]
+item	betternether:hook_mushroom	Hook Mushroom		mined betternether:hook_mushroom	1: betternether:hook_mushroom_cooked_smelting
+item	betternether:hook_mushroom_cooked	Cooked Hook Mushroom	nutrition 4, saturation 3.2	recipe smelting×1 [betternether:hook_mushroom_cooked_smelting]	1: betternether:herbal_medicine
+item	betternether:ink_bush_seed	Ink Bush Seed		mined betternether:ink_bush	1: betternether:black_dye_smelting
+item	betternether:jellyfish_mushroom_sapling	Jellyfish Mushroom Sapling		mined betternether:jellyfish_mushroom	2: ars_unification:crush/oritech/pulverizer/biobasic, create_shimmer:mixing/shimmer_from_glowing_berries
+item	betternether:jungle_bar_stool	Jungle Bar Stool		recipe crafting_shaped×1 [betternether:jungle_bar_stool]; mined betternether:jungle_bar_stool
+item	betternether:jungle_chair	Jungle Chair		recipe crafting_shaped×1 [betternether:jungle_chair]; mined betternether:jungle_chair
+item	betternether:jungle_grass	Jungle Grass		mined betternether:jungle_grass
+item	betternether:jungle_moss	Jungle Moss
+item	betternether:jungle_plant	Jungle Plant		mined betternether:jungle_plant
+item	betternether:jungle_taburet	Jungle Stool		recipe crafting_shaped×1 [betternether:jungle_taburet]; mined betternether:jungle_taburet
+item	betternether:lapis_pile	Lapis Pile		mined betternether:nether_lapis_ore	1: betternether:lapis_pile_to_lapis
+item	betternether:lucis_spore	Lucis Spore		mined betternether:giant_lucis, betternether:lucis_mushroom
+item	betternether:lumabus_seed	Lumabus Seed		mined betternether:lumabus_vine
+item	betternether:magma_flower	Magma Flower Seed		mined betternether:magma_flower
+item	betternether:mangrove_bar_stool	Mangrove Bar Stool		recipe crafting_shaped×1 [betternether:mangrove_bar_stool]; mined betternether:mangrove_bar_stool
+item	betternether:mangrove_chair	Mangrove Chair		recipe crafting_shaped×1 [betternether:mangrove_chair]; mined betternether:mangrove_chair
+item	betternether:mangrove_taburet	Mangrove Stool		recipe crafting_shaped×1 [betternether:mangrove_taburet]; mined betternether:mangrove_taburet
+item	betternether:molten_gloomsculk	Molten Gloomsculk		recipe crafting_shapeless×1 [betternether:molten_gloomsculk]; mined betternether:molten_gloomsculk
+item	betternether:moss_cover	Moss Cover		mined betternether:moss_cover
+item	betternether:mushroom_fir_bar_stool	Mushroom Fir Bar Stool		recipe crafting_shaped×1 [betternether:mushroom_fir_bar_stool]; mined betternether:mushroom_fir_bar_stool
+item	betternether:mushroom_fir_bark	Mushroom Fir Wood		recipe crafting_shaped×1 [betternether:mushroom_fir_bark]; mined betternether:mushroom_fir_bark	4: ars_unification:cut/fcbn/mushroom_fir_bark, betternether:mushroom_fir_log (+2)
+item	betternether:mushroom_fir_barrel	Mushroom Fir Barrel		recipe crafting_shaped×1 [betternether:mushroom_fir_barrel]; mined betternether:mushroom_fir_barrel	21: create:crafting/kinetics/fluid_tank, create:crafting/kinetics/item_vault (+19)
+item	betternether:mushroom_fir_boat	Mushroom Fir Boat		recipe crafting_shaped×1 [betternether:mushroom_fir_boat]	1: betternether:mushroom_fir_chest_boat
+item	betternether:mushroom_fir_bookshelf	Mushroom Fir Bookshelf		recipe crafting_shaped×1 [betternether:mushroom_fir_bookshelf]; mined betternether:mushroom_fir_bookshelf	12: akashictome:tome, apothic_enchanting:beeshelf (+10)
+item	betternether:mushroom_fir_button	Mushroom Fir Button		recipe crafting_shapeless×1, create:cutting×1 [betternether:mushroom_fir_button (+1)]; mined betternether:mushroom_fir_button
+item	betternether:mushroom_fir_cabinet	Mushroom Fir Cabinet		recipe crafting_shaped×1 [betternether:compat/farmersdelight/mushroom_fir_cabinet]; mined betternether:mushroom_fir_cabinet
+item	betternether:mushroom_fir_chair	Mushroom Fir Chair		recipe crafting_shaped×1 [betternether:mushroom_fir_chair]; mined betternether:mushroom_fir_chair
+item	betternether:mushroom_fir_chest	Mushroom Fir Chest		recipe crafting_shaped×1 [betternether:mushroom_fir_chest]; mined betternether:mushroom_fir_chest	189: ae2:network/blocks/cell_workbench, ae2:tools/network_tool (+187)
+item	betternether:mushroom_fir_chest_boat	Mushroom Fir Boat with Chest		recipe crafting_shapeless×1 [betternether:mushroom_fir_chest_boat]
+item	betternether:mushroom_fir_chiseled_bookshelf	Mushroom Fir Chiseled Bookshelf		recipe crafting_shaped×1 [betternether:mushroom_fir_chiseled_bookshelf]; mined betternether:mushroom_fir_chiseled_bookshelf
+item	betternether:mushroom_fir_composter	Mushroom Fir Composter		recipe crafting_shaped×1 [betternether:mushroom_fir_composter]; mined betternether:mushroom_fir_composter
+item	betternether:mushroom_fir_crafting_table	Mushroom Fir Crafting Table		recipe crafting_shaped×1 [betternether:mushroom_fir_crafting_table]; mined betternether:mushroom_fir_crafting_table
+item	betternether:mushroom_fir_door	Mushroom Fir Door		recipe crafting_shaped×1, create:cutting×1 [betternether:mushroom_fir_door (+1)]	2: ars_unification:cut/fcbn/mushroom_fir_door, fcbn:mushroom_fir_door
+item	betternether:mushroom_fir_fence	Mushroom Fir Fence		recipe crafting_shaped×1, create:cutting×1 [betternether:mushroom_fir_fence (+1)]; mined betternether:mushroom_fir_fence	5: alchemistry:dissolver/fences/wooden, ars_unification:cut/mekanism/sawing/fences (+3)
+item	betternether:mushroom_fir_gate	Mushroom Fir Gate		recipe crafting_shaped×1 [betternether:mushroom_fir_gate]; mined betternether:mushroom_fir_gate
+item	betternether:mushroom_fir_hanging_sign	Mushroom Fir Hanging Sign		recipe crafting_shaped×1 [betternether:mushroom_fir_hanging_sign]	2: ars_unification:cut/fcbn/mushroom_fir_hanging_sign, fcbn:mushroom_fir_hanging_sign
+item	betternether:mushroom_fir_ladder	Mushroom Fir Ladder		recipe crafting_shaped×1 [betternether:mushroom_fir_ladder]; mined betternether:mushroom_fir_ladder
+item	betternether:mushroom_fir_log	Mushroom Fir Log		recipe crafting_shaped×2 [betternether:mushroom_fir_log (+1)]; mined betternether:mushroom_fir_log	4: ars_unification:cut/fcbn/mushroom_fir_log, betternether:mushroom_fir_bark (+2)
+item	betternether:mushroom_fir_planks	Mushroom Fir Planks		recipe ars_unification:cut×4, crafting_shapeless×1, create:cutting×1, farmersdelight:cutting×4 [ars_unification:cut/fcbn/mushroom_fir_door (+9)]; mined betternether:mushroom_fir_planks	24: betternether:mushroom_fir_barrel, betternether:mushroom_fir_boat (+22)
+item	betternether:mushroom_fir_plate	Mushroom Fir Plate		recipe crafting_shaped×1 [betternether:mushroom_fir_plate]; mined betternether:mushroom_fir_plate
+item	betternether:mushroom_fir_sapling	Mushroom Fir Sapling		mined betternether:mushroom_fir_sapling, betternether:mushroom_fir_trunk	2: ars_unification:crush/oritech/pulverizer/biobasic, create_shimmer:mixing/shimmer_from_glowing_berries
+item	betternether:mushroom_fir_sign	Mushroom Fir Sign		recipe crafting_shaped×1, create:cutting×1 [betternether:mushroom_fir_sign (+1)]; mined betternether:mushroom_fir_sign	2: ars_unification:cut/fcbn/mushroom_fir_sign, fcbn:mushroom_fir_sign
+item	betternether:mushroom_fir_slab	Mushroom Fir Slab		recipe crafting_shaped×1, create:cutting×1 [betternether:mushroom_fir_slab (+1)]; mined betternether:mushroom_fir_slab	7: betternether:compat/farmersdelight/mushroom_fir_cabinet, betternether:mushroom_fir_bar_stool (+5)
+item	betternether:mushroom_fir_stairs	Mushroom Fir Stairs		recipe crafting_shaped×1, create:cutting×1 [betternether:mushroom_fir_stairs (+1)]; mined betternether:mushroom_fir_stairs
+item	betternether:mushroom_fir_stem	Mushroom Fir Stem		mined betternether:mushroom_fir_trunk	1: betternether:mushroom_fir_log_stem
+item	betternether:mushroom_fir_stripped_bark	Stripped Mushroom Fir Wood		recipe ars_unification:cut×1, crafting_shaped×1, farmersdelight:cutting×1 [ars_unification:cut/fcbn/mushroom_fir_bark (+2)]; mined betternether:mushroom_fir_stripped_bark	10: alloyed:item_application/bronze_casing_from_wood, alloyed:item_application/steel_casing_from_wood (+8)
+item	betternether:mushroom_fir_stripped_log	Stripped Mushroom Fir Log		recipe ars_unification:cut×1, crafting_shaped×1, farmersdelight:cutting×1 [ars_unification:cut/fcbn/mushroom_fir_log (+2)]; mined betternether:mushroom_fir_stripped_log	12: alloyed:item_application/bronze_casing_from_log, alloyed:item_application/steel_casing_from_log (+10)
+item	betternether:mushroom_fir_taburet	Mushroom Fir Stool		recipe crafting_shaped×1 [betternether:mushroom_fir_taburet]; mined betternether:mushroom_fir_taburet
+item	betternether:mushroom_fir_trapdoor	Mushroom Fir Trapdoor		recipe crafting_shaped×1, create:cutting×1 [betternether:mushroom_fir_trapdoor (+1)]; mined betternether:mushroom_fir_trapdoor	3: ars_unification:cut/fcbn/mushroom_fir_trapdoor, betternether:compat/farmersdelight/mushroom_fir_cabinet (+1)
+item	betternether:mushroom_fir_trimmed_chest	Trimmed Mushroom Fir Chest		recipe crafting_shapeless×1 [betternether:mushroom_fir_trimmed_chest]; mined betternether:mushroom_fir_trimmed_chest	188: ae2:network/blocks/cell_workbench, ae2:tools/network_tool (+186)
+item	betternether:mushroom_fir_wall	Mushroom Fir Wall		recipe crafting_shaped×1 [betternether:mushroom_fir_wall]; mined betternether:mushroom_fir_wall
+item	betternether:mushroom_grass	Mushroom Grass		mined betternether:mushroom_grass
+item	betternether:music_disc_gloom_wisps	Music Disc		loot betternether:chests/city, betternether:chests/city_common
+item	betternether:music_disc_gloom_woods	Music Disc		loot betternether:chests/city, betternether:chests/city_common
+item	betternether:music_disc_gloomsculk	Music Disc		loot betternether:chests/city, betternether:chests/city_common
+item	betternether:neon_equisetum	Neon Equisetum		mined betternether:neon_equisetum
+item	betternether:nether_brewing_stand	Nether Brewing Stand		recipe crafting_shaped×1 [betternether:nether_brewing_stand]; mined betternether:nether_brewing_stand; loot betternether:chests/library
+item	betternether:nether_brick_tile_large	Large Nether Brick Tile		recipe crafting_shaped×1, stonecutting×1 [betternether:nether_brick_tile_large_stonecutting (+1)]	9: betternether:bricks_fire_bowl, betternether:bricks_fire_bowl_soul (+7)
+item	betternether:nether_brick_tile_slab	Small Nether Brick Tile Slab		recipe crafting_shaped×1, stonecutting×3 [betternether:nether_brick_tile_slab_from_brick_stonecutting (+3)]; mined betternether:nether_brick_tile_slab
+item	betternether:nether_brick_tile_small	Small Nether Brick Tile		recipe crafting_shaped×1, stonecutting×2 [betternether:nether_brick_tile_small_from_large_stonecutting (+2)]	4: betternether:nether_brick_tile_slab_stonecutting, betternether:nether_brick_tile_small_nether_brick_tile_slab (+2)
+item	betternether:nether_brick_tile_stairs	Small Nether Brick Tile Stairs		recipe crafting_shaped×1, stonecutting×3 [betternether:nether_brick_tile_small_nether_brick_tile_stairs (+3)]; mined betternether:nether_brick_tile_stairs
+item	betternether:nether_brick_wall	Nether Brick Wall		recipe crafting_shaped×1, stonecutting×3 [betternether:nether_brick_wall (+3)]; mined betternether:nether_brick_wall
+item	betternether:nether_cactus	Nether Cactus
+item	betternether:nether_grass	Nether Grass		mined betternether:nether_grass	1: betternether:wall_moss
+item	betternether:nether_lapis_ore	Nether Lapis Ore		mined betternether:nether_lapis_ore
+item	betternether:nether_mushroom_bar_stool	Mushroom Bar Stool		recipe crafting_shaped×1 [betternether:nether_mushroom_bar_stool]; mined betternether:nether_mushroom_bar_stool
+item	betternether:nether_mushroom_barrel	Mushroom Barrel		recipe crafting_shaped×1 [betternether:nether_mushroom_barrel]; mined betternether:nether_mushroom_barrel	21: create:crafting/kinetics/fluid_tank, create:crafting/kinetics/item_vault (+19)
+item	betternether:nether_mushroom_boat	Mushroom Boat		recipe crafting_shaped×1 [betternether:nether_mushroom_boat]	1: betternether:nether_mushroom_chest_boat
+item	betternether:nether_mushroom_bookshelf	Mushroom Bookshelf		recipe crafting_shaped×1 [betternether:nether_mushroom_bookshelf]; mined betternether:nether_mushroom_bookshelf	12: akashictome:tome, apothic_enchanting:beeshelf (+10)
+item	betternether:nether_mushroom_button	Mushroom Button		recipe crafting_shapeless×1, create:cutting×1 [betternether:nether_mushroom_button (+1)]; mined betternether:nether_mushroom_button
+item	betternether:nether_mushroom_cabinet	Nether Mushroom Cabinet		recipe crafting_shaped×1 [betternether:compat/farmersdelight/nether_mushroom_cabinet]; mined betternether:nether_mushroom_cabinet
+item	betternether:nether_mushroom_chair	Mushroom Chair		recipe crafting_shaped×1 [betternether:nether_mushroom_chair]; mined betternether:nether_mushroom_chair
+item	betternether:nether_mushroom_chest	Mushroom Chest		recipe crafting_shaped×1 [betternether:nether_mushroom_chest]; mined betternether:nether_mushroom_chest	188: ae2:network/blocks/cell_workbench, ae2:tools/network_tool (+186)
+item	betternether:nether_mushroom_chest_boat	Mushroom Boat with Chest		recipe crafting_shapeless×1 [betternether:nether_mushroom_chest_boat]
+item	betternether:nether_mushroom_chiseled_bookshelf	Nether Mushroom Chiseled Bookshelf		recipe crafting_shaped×1 [betternether:nether_mushroom_chiseled_bookshelf]; mined betternether:nether_mushroom_chiseled_bookshelf
+item	betternether:nether_mushroom_composter	Mushroom Composter		recipe crafting_shaped×1 [betternether:nether_mushroom_composter]; mined betternether:nether_mushroom_composter
+item	betternether:nether_mushroom_crafting_table	Mushroom Crafting Table		recipe crafting_shaped×1 [betternether:nether_mushroom_crafting_table]; mined betternether:nether_mushroom_crafting_table
+item	betternether:nether_mushroom_door	Mushroom Door		recipe crafting_shaped×1, create:cutting×1 [betternether:nether_mushroom_door (+1)]	2: ars_unification:cut/fcbn/nether_mushroom_door, fcbn:nether_mushroom_door
+item	betternether:nether_mushroom_fence	Mushroom Fence		recipe crafting_shaped×1, create:cutting×1 [betternether:nether_mushroom_fence (+1)]; mined betternether:nether_mushroom_fence	5: alchemistry:dissolver/fences/wooden, ars_unification:cut/mekanism/sawing/fences (+3)
+item	betternether:nether_mushroom_gate	Mushroom Gate		recipe crafting_shaped×1 [betternether:nether_mushroom_gate]; mined betternether:nether_mushroom_gate
+item	betternether:nether_mushroom_hanging_sign	Mushroom Hanging Sign		recipe crafting_shaped×1 [betternether:nether_mushroom_hanging_sign]	2: ars_unification:cut/fcbn/nether_mushroom_hanging_sign, fcbn:nether_mushroom_hanging_sign
+item	betternether:nether_mushroom_ladder	Mushroom Ladder		recipe crafting_shaped×1 [betternether:nether_mushroom_ladder]; mined betternether:nether_mushroom_ladder
+item	betternether:nether_mushroom_planks	Mushroom Planks		recipe ars_unification:cut×4, crafting_shapeless×1, create:cutting×1, farmersdelight:cutting×4 [ars_unification:cut/fcbn/nether_mushroom_door (+9)]; mined betternether:nether_mushroom_planks	24: betternether:nether_mushroom_barrel, betternether:nether_mushroom_boat (+22)
+item	betternether:nether_mushroom_plate	Mushroom Plate		recipe crafting_shaped×1 [betternether:nether_mushroom_plate]; mined betternether:nether_mushroom_plate
+item	betternether:nether_mushroom_sign	Mushroom Sign		recipe crafting_shaped×1, create:cutting×1 [betternether:nether_mushroom_sign (+1)]; mined betternether:nether_mushroom_sign	2: ars_unification:cut/fcbn/nether_mushroom_sign, fcbn:nether_mushroom_sign
+item	betternether:nether_mushroom_slab	Mushroom Slab		recipe crafting_shaped×1, create:cutting×1 [betternether:nether_mushroom_slab (+1)]; mined betternether:nether_mushroom_slab	7: betternether:compat/farmersdelight/nether_mushroom_cabinet, betternether:nether_mushroom_bar_stool (+5)
+item	betternether:nether_mushroom_stairs	Mushroom Stairs		recipe crafting_shaped×1, create:cutting×1 [betternether:nether_mushroom_stairs (+1)]; mined betternether:nether_mushroom_stairs
+item	betternether:nether_mushroom_stem	Mushroom Stem		mined betternether:brown_large_mushroom, betternether:giant_mold (+2)	2: betternether:nether_mushroom_hanging_sign, betternether:nether_mushroom_planks
+item	betternether:nether_mushroom_taburet	Mushroom Stool		recipe crafting_shaped×1 [betternether:nether_mushroom_taburet]; mined betternether:nether_mushroom_taburet
+item	betternether:nether_mushroom_trapdoor	Mushroom Trapdoor		recipe crafting_shaped×1, create:cutting×1 [betternether:nether_mushroom_trapdoor (+1)]; mined betternether:nether_mushroom_trapdoor	3: ars_unification:cut/fcbn/nether_mushroom_trapdoor, betternether:compat/farmersdelight/nether_mushroom_cabinet (+1)
+item	betternether:nether_mushroom_wall	Mushroom Wall		recipe crafting_shaped×1 [betternether:nether_mushroom_wall]; mined betternether:nether_mushroom_wall
+item	betternether:nether_mycelium	Nether Mycelium		mined betternether:nether_mycelium
+item	betternether:nether_redstone_ore	Nether Redstone Ore		mined betternether:nether_redstone_ore
+item	betternether:nether_reed_bar_stool	Reed Bar Stool		recipe crafting_shaped×1 [betternether:nether_reed_bar_stool]; mined betternether:nether_reed_bar_stool
+item	betternether:nether_reed_barrel	Reeds Barrel		recipe crafting_shaped×1 [betternether:nether_reed_barrel]; mined betternether:nether_reed_barrel	21: create:crafting/kinetics/fluid_tank, create:crafting/kinetics/item_vault (+19)
+item	betternether:nether_reed_bookshelf	Nether Reed Bookshelf		recipe crafting_shaped×1 [betternether:nether_reed_bookshelf]; mined betternether:nether_reed_bookshelf	12: akashictome:tome, apothic_enchanting:beeshelf (+10)
+item	betternether:nether_reed_button	Reeds Button		recipe crafting_shapeless×1, create:cutting×1 [betternether:nether_reed_button (+1)]; mined betternether:nether_reed_button
+item	betternether:nether_reed_cabinet	Nether Reed Cabinet		recipe crafting_shaped×1 [betternether:compat/farmersdelight/nether_reed_cabinet]; mined betternether:nether_reed_cabinet
+item	betternether:nether_reed_chair	Reeds Chair		recipe crafting_shaped×1 [betternether:nether_reed_chair]; mined betternether:nether_reed_chair
+item	betternether:nether_reed_chest	Reeds Chest		recipe crafting_shaped×1 [betternether:nether_reed_chest]; mined betternether:nether_reed_chest	188: ae2:network/blocks/cell_workbench, ae2:tools/network_tool (+186)
+item	betternether:nether_reed_chest_raft	Nether Reed Raft with Chest		recipe crafting_shapeless×1 [betternether:nether_reed_chest_raft]
+item	betternether:nether_reed_chiseled_bookshelf	Nether Reed Chiseled Bookshelf		recipe crafting_shaped×1 [betternether:nether_reed_chiseled_bookshelf]; mined betternether:nether_reed_chiseled_bookshelf
+item	betternether:nether_reed_composter	Nether Reed Composter		recipe crafting_shaped×1 [betternether:nether_reed_composter]; mined betternether:nether_reed_composter
+item	betternether:nether_reed_crafting_table	Reeds Crafting Table		recipe crafting_shaped×1 [betternether:nether_reed_crafting_table]; mined betternether:nether_reed_crafting_table
+item	betternether:nether_reed_door	Reeds Door		recipe crafting_shaped×1, create:cutting×1 [betternether:nether_reed_door (+1)]	2: ars_unification:cut/fcbn/nether_reed_door, fcbn:nether_reed_door
+item	betternether:nether_reed_fence	Reeds Fence		recipe crafting_shaped×1, create:cutting×1 [betternether:nether_reed_fence (+1)]; mined betternether:nether_reed_fence	5: alchemistry:dissolver/fences/wooden, ars_unification:cut/mekanism/sawing/fences (+3)
+item	betternether:nether_reed_gate	Reeds Gate		recipe crafting_shaped×1 [betternether:nether_reed_gate]; mined betternether:nether_reed_gate
+item	betternether:nether_reed_hanging_sign	Nether Reed Hanging Sign		recipe crafting_shaped×1 [betternether:nether_reed_hanging_sign]	2: ars_unification:cut/fcbn/nether_reed_hanging_sign, fcbn:nether_reed_hanging_sign
+item	betternether:nether_reed_ladder	Reeds Ladder		recipe crafting_shaped×1 [betternether:nether_reed_ladder]; mined betternether:nether_reed_ladder
+item	betternether:nether_reed_planks	Reeds Block		recipe ars_unification:cut×4, crafting_shaped×1, create:cutting×1, farmersdelight:cutting×4 [ars_unification:cut/fcbn/nether_reed_door (+9)]; mined betternether:nether_reed_planks	27: betternether:bone_reed_door, betternether:chest_of_drawers (+25)
+item	betternether:nether_reed_plate	Reeds Pressure Plate		recipe crafting_shaped×1 [betternether:nether_reed_plate]; mined betternether:nether_reed_plate
+item	betternether:nether_reed_raft	Nether Reed Raft		recipe crafting_shaped×1 [betternether:nether_reed_raft]	1: betternether:nether_reed_chest_raft
+item	betternether:nether_reed_roof	Reeds Roof Tile		recipe crafting_shaped×1 [betternether:nether_reed_roof]; mined betternether:nether_reed_roof	2: betternether:nether_reed_roof_slab, betternether:nether_reed_roof_stairs
+item	betternether:nether_reed_roof_slab	Reeds Roof Tile Slab		recipe crafting_shaped×1 [betternether:nether_reed_roof_slab]; mined betternether:nether_reed_roof_slab
+item	betternether:nether_reed_roof_stairs	Reeds Roof Tile Stairs		recipe crafting_shaped×1 [betternether:nether_reed_roof_stairs]; mined betternether:nether_reed_roof_stairs
+item	betternether:nether_reed_sign	Reeds Sign		recipe crafting_shaped×1, create:cutting×1 [betternether:nether_reed_sign (+1)]; mined betternether:nether_reed_sign	2: ars_unification:cut/fcbn/nether_reed_sign, fcbn:nether_reed_sign
+item	betternether:nether_reed_slab	Reeds Slab		recipe crafting_shaped×1, create:cutting×1 [betternether:nether_reed_slab (+1)]; mined betternether:nether_reed_slab	7: betternether:compat/farmersdelight/nether_reed_cabinet, betternether:nether_reed_bar_stool (+5)
+item	betternether:nether_reed_stairs	Reeds Stairs		recipe crafting_shaped×1, create:cutting×1 [betternether:nether_reed_stairs (+1)]; mined betternether:nether_reed_stairs
+item	betternether:nether_reed_stem	Nether Reed			15: betternether:cincinnasite_axe, betternether:cincinnasite_hoe (+13)
+item	betternether:nether_reed_taburet	Reeds Stool		recipe crafting_shaped×1 [betternether:nether_reed_taburet]; mined betternether:nether_reed_taburet
+item	betternether:nether_reed_trapdoor	Reeds Trapdoor		recipe crafting_shaped×1, create:cutting×1 [betternether:nether_reed_trapdoor (+1)]; mined betternether:nether_reed_trapdoor	3: ars_unification:cut/fcbn/nether_reed_trapdoor, betternether:compat/farmersdelight/nether_reed_cabinet (+1)
+item	betternether:nether_reed_wall	Reeds Wall		recipe crafting_shaped×1 [betternether:nether_reed_wall]; mined betternether:nether_reed_wall
+item	betternether:nether_ruby	Nether Ruby		loot irons_jewelry:chests/village/village_jeweler, irons_jewelry:modifiers/generic_gem_loot, irons_jewelry:modifiers/wealthy_gem_loot	16: alltheores:crafting/hammer/ruby/dust_from_gem, alltheores:processing/ruby/dust/from_gem (+14)
+item	betternether:nether_ruby_axe	Nether Ruby Axe	durability 2561, attack_damage +8.1 mainhand, attack_speed -2.8 mainhand, epicfight:stamina -1.5 mainhand, epicfight_poise:poise_damage +150 mainhand, epicfight_poise:stance_damage +8 mainhand	recipe crafting_shaped×1 [betternether:nether_ruby_axe]	1: betternether:flaming_ruby_axe
+item	betternether:nether_ruby_block	Nether Ruby Block			5: betternether:nether_ruby_block_nether_ruby_slab, betternether:nether_ruby_block_nether_ruby_stairs (+3)
+item	betternether:nether_ruby_boots	Nether Ruby Boots	durability 468, armor +3 feet, armor_toughness +1.4 feet, knockback_resistance +0.2 feet, epicfight:stamina -0.75 feet, epicfight_poise:poise +12 feet	recipe crafting_shaped×1 [betternether:nether_ruby_boots]; loot betternether:chests/wither_tower, betternether:chests/wither_tower_bonus	1: betternether:flaming_ruby_boots
+item	betternether:nether_ruby_chestplate	Nether Ruby Chestplate	durability 576, armor +7 chest, armor_toughness +1.4 chest, knockback_resistance +0.2 chest, epicfight:stamina -1.5 chest, epicfight_poise:poise +28 chest	recipe crafting_shaped×1 [betternether:nether_ruby_chestplate]; loot betternether:chests/wither_tower, betternether:chests/wither_tower_bonus	1: betternether:flaming_ruby_chestplate
+item	betternether:nether_ruby_helmet	Nether Ruby Helmet	durability 396, armor +3 head, armor_toughness +1.4 head, knockback_resistance +0.2 head, epicfight:stamina -0.75 head, epicfight_poise:poise +12 head	recipe crafting_shaped×1 [betternether:nether_ruby_helmet]; loot betternether:chests/wither_tower, betternether:chests/wither_tower_bonus	1: betternether:flaming_ruby_helmet
+item	betternether:nether_ruby_hoe	Nether Ruby Hoe	durability 2561, attack_damage +0.1 mainhand, attack_speed +0.2 mainhand, epicfight_poise:poise_damage +50 mainhand, epicfight_poise:stance_damage +4 mainhand	recipe crafting_shaped×1 [betternether:nether_ruby_hoe]; loot betternether:chests/wither_tower	1: betternether:flaming_ruby_hoe
+item	betternether:nether_ruby_knife	Nether Ruby Knife	durability 2561, attack_damage +3.6 mainhand, attack_speed -2 mainhand, epicfight_poise:poise_damage +75 mainhand, epicfight_poise:stance_damage +6 mainhand	recipe crafting_shaped×1 [betternether:compat/farmersdelight/nether_ruby_knife]	1: betternether:compat/farmersdelight/flaming_ruby_knife
+item	betternether:nether_ruby_leggings	Nether Ruby Leggings	durability 540, armor +5 legs, armor_toughness +1.4 legs, knockback_resistance +0.2 legs, epicfight:stamina -1.5 legs, epicfight_poise:poise +20 legs	recipe crafting_shaped×1 [betternether:nether_ruby_leggings]; loot betternether:chests/wither_tower, betternether:chests/wither_tower_bonus	1: betternether:flaming_ruby_leggings
+item	betternether:nether_ruby_ore	Nether Ruby Ore			2: alltheores:crafting/hammer/ruby/gem_from_ore, alltheores:processing/ruby/dust/from_ore
+item	betternether:nether_ruby_pickaxe	Nether Ruby Pickaxe	durability 2561, attack_damage +4.1 mainhand, attack_speed -2.6 mainhand, epicfight_poise:poise_damage +110 mainhand, epicfight_poise:stance_damage +6 mainhand	recipe crafting_shaped×1 [betternether:nether_ruby_pickaxe]; loot betternether:chests/library	1: betternether:flaming_ruby_pickaxe
+item	betternether:nether_ruby_shovel	Nether Ruby Shovel	durability 2561, attack_damage +4.6 mainhand, attack_speed -2.8 mainhand, epicfight:stamina -1.5 mainhand, epicfight_poise:poise_damage +150 mainhand, epicfight_poise:stance_damage +8 mainhand	recipe crafting_shaped×1 [betternether:nether_ruby_shovel]	1: betternether:flaming_ruby_shovel
+item	betternether:nether_ruby_slab	Nether Ruby Slab		recipe crafting_shaped×1, stonecutting×1 [betternether:nether_ruby_block_nether_ruby_slab (+1)]; mined betternether:nether_ruby_slab
+item	betternether:nether_ruby_stairs	Nether Ruby Stairs		recipe crafting_shaped×1, stonecutting×1 [betternether:nether_ruby_block_nether_ruby_stairs (+1)]; mined betternether:nether_ruby_stairs
+item	betternether:nether_ruby_sword	Nether Ruby Sword	durability 2561, attack_damage +6.1 mainhand, attack_speed -2.2 mainhand, epicfight_poise:poise_damage +110 mainhand, epicfight_poise:stance_damage +6 mainhand	recipe crafting_shaped×1 [betternether:nether_ruby_sword]; loot betternether:chests/wither_tower	1: betternether:flaming_ruby_sword
+item	betternether:nether_sakura_bar_stool	Nether Sakura Bar Stool		recipe crafting_shaped×1 [betternether:nether_sakura_bar_stool]; mined betternether:nether_sakura_bar_stool
+item	betternether:nether_sakura_bark	Nether Sakura Bark		recipe crafting_shaped×1 [betternether:nether_sakura_bark]; mined betternether:nether_sakura_bark	4: ars_unification:cut/fcbn/nether_sakura_bark, betternether:nether_sakura_log (+2)
+item	betternether:nether_sakura_barrel	Nether Sakura Barrel		recipe crafting_shaped×1 [betternether:nether_sakura_barrel]; mined betternether:nether_sakura_barrel	21: create:crafting/kinetics/fluid_tank, create:crafting/kinetics/item_vault (+19)
+item	betternether:nether_sakura_boat	Nether Sakura Boat		recipe crafting_shaped×1 [betternether:nether_sakura_boat]	1: betternether:nether_sakura_chest_boat
+item	betternether:nether_sakura_bookshelf	Nether Sakura Bookshelf		recipe crafting_shaped×1 [betternether:nether_sakura_bookshelf]; mined betternether:nether_sakura_bookshelf	12: akashictome:tome, apothic_enchanting:beeshelf (+10)
+item	betternether:nether_sakura_button	Nether Sakura Button		recipe crafting_shapeless×1, create:cutting×1 [betternether:nether_sakura_button (+1)]; mined betternether:nether_sakura_button
+item	betternether:nether_sakura_cabinet	Nether Sakura Cabinet		recipe crafting_shaped×1 [betternether:compat/farmersdelight/nether_sakura_cabinet]; mined betternether:nether_sakura_cabinet
+item	betternether:nether_sakura_chair	Nether Sakura Chair		recipe crafting_shaped×1 [betternether:nether_sakura_chair]; mined betternether:nether_sakura_chair
+item	betternether:nether_sakura_chest	Nether Sakura Chest		recipe crafting_shaped×1 [betternether:nether_sakura_chest]; mined betternether:nether_sakura_chest	188: ae2:network/blocks/cell_workbench, ae2:tools/network_tool (+186)
+item	betternether:nether_sakura_chest_boat	Nether Sakura Boat with Chest		recipe crafting_shapeless×1 [betternether:nether_sakura_chest_boat]
+item	betternether:nether_sakura_chiseled_bookshelf	Nether Sakura Chiseled Bookshelf		recipe crafting_shaped×1 [betternether:nether_sakura_chiseled_bookshelf]; mined betternether:nether_sakura_chiseled_bookshelf
+item	betternether:nether_sakura_composter	Nether Sakura Composter		recipe crafting_shaped×1 [betternether:nether_sakura_composter]; mined betternether:nether_sakura_composter
+item	betternether:nether_sakura_crafting_table	Nether Sakura Crafting Table		recipe crafting_shaped×1 [betternether:nether_sakura_crafting_table]; mined betternether:nether_sakura_crafting_table
+item	betternether:nether_sakura_door	Nether Sakura Door		recipe crafting_shaped×1, create:cutting×1 [betternether:nether_sakura_door (+1)]	2: ars_unification:cut/fcbn/nether_sakura_door, fcbn:nether_sakura_door
+item	betternether:nether_sakura_fence	Nether Sakura Fence		recipe crafting_shaped×1, create:cutting×1 [betternether:nether_sakura_fence (+1)]; mined betternether:nether_sakura_fence	5: alchemistry:dissolver/fences/wooden, ars_unification:cut/mekanism/sawing/fences (+3)
+item	betternether:nether_sakura_gate	Nether Sakura Gate		recipe crafting_shaped×1 [betternether:nether_sakura_gate]; mined betternether:nether_sakura_gate
+item	betternether:nether_sakura_hanging_sign	Nether Sakura Hanging Sign		recipe crafting_shaped×1 [betternether:nether_sakura_hanging_sign]	2: ars_unification:cut/fcbn/nether_sakura_hanging_sign, fcbn:nether_sakura_hanging_sign
+item	betternether:nether_sakura_ladder	Nether Sakura Ladder		recipe crafting_shaped×1 [betternether:nether_sakura_ladder]; mined betternether:nether_sakura_ladder
+item	betternether:nether_sakura_leaves	Nether Sakura Leaves		mined betternether:nether_sakura_leaves	1: create_shimmer:mixing/shimmer_from_glowing_berries
+item	betternether:nether_sakura_log	Nether Sakura Log		recipe crafting_shaped×1 [betternether:nether_sakura_log]; mined betternether:nether_sakura_log	4: ars_unification:cut/fcbn/nether_sakura_log, betternether:nether_sakura_bark (+2)
+item	betternether:nether_sakura_planks	Nether Sakura Planks		recipe ars_unification:cut×4, crafting_shapeless×1, create:cutting×1, farmersdelight:cutting×4 [ars_unification:cut/fcbn/nether_sakura_door (+9)]; mined betternether:nether_sakura_planks	24: betternether:nether_sakura_barrel, betternether:nether_sakura_boat (+22)
+item	betternether:nether_sakura_plate	Nether Sakura Plate		recipe crafting_shaped×1 [betternether:nether_sakura_plate]; mined betternether:nether_sakura_plate
+item	betternether:nether_sakura_sapling	Nether Sakura Sapling		mined betternether:nether_sakura_leaves, betternether:nether_sakura_sapling	2: ars_unification:crush/oritech/pulverizer/biobasic, create_shimmer:mixing/shimmer_from_glowing_berries
+item	betternether:nether_sakura_sign	Nether Sakura Sign		recipe crafting_shaped×1, create:cutting×1 [betternether:nether_sakura_sign (+1)]; mined betternether:nether_sakura_sign	2: ars_unification:cut/fcbn/nether_sakura_sign, fcbn:nether_sakura_sign
+item	betternether:nether_sakura_slab	Nether Sakura Slab		recipe crafting_shaped×1, create:cutting×1 [betternether:nether_sakura_slab (+1)]; mined betternether:nether_sakura_slab	7: betternether:compat/farmersdelight/nether_sakura_cabinet, betternether:nether_sakura_bar_stool (+5)
+item	betternether:nether_sakura_stairs	Nether Sakura Stairs		recipe crafting_shaped×1, create:cutting×1 [betternether:nether_sakura_stairs (+1)]; mined betternether:nether_sakura_stairs
+item	betternether:nether_sakura_stripped_bark	Stripped Nether Sakura Bark		recipe ars_unification:cut×1, crafting_shaped×1, farmersdelight:cutting×1 [ars_unification:cut/fcbn/nether_sakura_bark (+2)]; mined betternether:nether_sakura_stripped_bark	10: alloyed:item_application/bronze_casing_from_wood, alloyed:item_application/steel_casing_from_wood (+8)
+item	betternether:nether_sakura_stripped_log	Stripped Nether Sakura Log		recipe ars_unification:cut×1, crafting_shaped×1, farmersdelight:cutting×1 [ars_unification:cut/fcbn/nether_sakura_log (+2)]; mined betternether:nether_sakura_stripped_log	11: alloyed:item_application/bronze_casing_from_log, alloyed:item_application/steel_casing_from_log (+9)
+item	betternether:nether_sakura_taburet	Nether Sakura Stool		recipe crafting_shaped×1 [betternether:nether_sakura_taburet]; mined betternether:nether_sakura_taburet
+item	betternether:nether_sakura_trapdoor	Nether Sakura Trapdoor		recipe crafting_shaped×1, create:cutting×1 [betternether:nether_sakura_trapdoor (+1)]; mined betternether:nether_sakura_trapdoor	3: ars_unification:cut/fcbn/nether_sakura_trapdoor, betternether:compat/farmersdelight/nether_sakura_cabinet (+1)
+item	betternether:nether_sakura_wall	Nether Sakura Wall		recipe crafting_shaped×1 [betternether:nether_sakura_wall]; mined betternether:nether_sakura_wall
+item	betternether:netherite_fire_bowl	Netherite Fire Bowl		recipe smithing_transform×1 [betternether:netherite_fire_bowl]
+item	betternether:netherite_fire_bowl_soul	Netherite Soul Fire Bowl		recipe smithing_transform×1 [betternether:netherite_fire_bowl_soul]
+item	betternether:netherrack_furnace	Netherrack Furnace		recipe crafting_shaped×1 [betternether:netherrack_furnace]; mined betternether:netherrack_furnace
+item	betternether:netherrack_moss	Nether Moss		mined betternether:netherrack_moss
+item	betternether:netherrack_slab	Netherrack Slab		recipe crafting_shaped×1, stonecutting×1 [betternether:netherrack_netherrack_slab (+1)]; mined betternether:netherrack_slab
+item	betternether:netherrack_stairs	Netherrack Stairs		recipe crafting_shaped×1, stonecutting×1 [betternether:netherrack_netherrack_stairs (+1)]; mined betternether:netherrack_stairs
+item	betternether:netherrack_stalactite	Netherrack Stalactite			1: betternether:netherrack_stalactite_netherrack
+item	betternether:netherrack_wall	Netherrack Wall		recipe crafting_shaped×1, stonecutting×1 [betternether:netherrack_wall (+1)]; mined betternether:netherrack_wall
+item	betternether:oak_bar_stool	Oak Bar Stool		recipe crafting_shaped×1 [betternether:oak_bar_stool]; mined betternether:oak_bar_stool
+item	betternether:oak_chair	Oak Chair		recipe crafting_shaped×1 [betternether:oak_chair]; mined betternether:oak_chair
+item	betternether:oak_taburet	Oak Stool		recipe crafting_shaped×1 [betternether:oak_taburet]; mined betternether:oak_taburet
+item	betternether:obsidian_bricks	Obsidian Bricks		recipe crafting_shaped×1, stonecutting×2 [betternether:obsidian_bricks (+2)]; mined betternether:obsidian_bricks	8: betternether:obsidian_bricks_obsidian_bricks_slab, betternether:obsidian_bricks_obsidian_bricks_stairs (+6)
+item	betternether:obsidian_bricks_slab	Obsidian Brick Slab		recipe crafting_shaped×1, stonecutting×3 [betternether:obsidian_bricks_obsidian_bricks_slab (+3)]; mined betternether:obsidian_bricks_slab
+item	betternether:obsidian_bricks_stairs	Obsidian Brick Stairs		recipe crafting_shaped×1, stonecutting×3 [betternether:obsidian_bricks_obsidian_bricks_stairs (+3)]; mined betternether:obsidian_bricks_stairs
+item	betternether:obsidian_glass	Obsidian Glass		recipe smelting×1 [betternether:obsidian_glass_smelting]	1: betternether:obsidian_glass_pane
+item	betternether:obsidian_glass_pane	Obsidian Glass Pane		recipe crafting_shaped×1 [betternether:obsidian_glass_pane]
+item	betternether:obsidian_rod_tiles	Thin Obsidian Tile		recipe crafting_shaped×1, stonecutting×1 [betternether:obsidian_rod_tiles (+1)]; mined betternether:obsidian_rod_tiles
+item	betternether:obsidian_tile	Obsidian Tile		recipe crafting_shaped×1, stonecutting×1 [betternether:obsidian_tile (+1)]; mined betternether:obsidian_tile	5: betternether:obsidian_bricks, betternether:obsidian_bricks_from_tile_stonecutter (+3)
+item	betternether:obsidian_tile_slab	Obsidian Tile Slab		recipe crafting_shaped×1, stonecutting×3 [betternether:obsidian_tile_slab_from_tile_stonecutter (+3)]; mined betternether:obsidian_tile_slab
+item	betternether:obsidian_tile_small	Small Obsidian Tile		recipe crafting_shaped×1, stonecutting×2 [betternether:obsidian_tile_small (+2)]; mined betternether:obsidian_tile_small	4: betternether:obsidian_tile_slab_stonecutting, betternether:obsidian_tile_small_obsidian_tile_slab (+2)
+item	betternether:obsidian_tile_stairs	Obsidian Tile Stairs		recipe crafting_shaped×1, stonecutting×3 [betternether:obsidian_tile_small_obsidian_tile_stairs (+3)]; mined betternether:obsidian_tile_stairs
+item	betternether:orange_mushroom	Orange Mushroom		mined betternether:orange_mushroom
+item	betternether:pale_gloomgrass	Pale Gloomgrass		mined betternether:pale_gloomgrass
+item	betternether:pig_statue_respawner	Respawner Statue		mined betternether:pig_statue_respawner
+item	betternether:quartz_glass	Quartz Glass		recipe smelting×1 [betternether:quartz_glass_smelting]; mined betternether:quartz_glass	19: betternether:glass_bottle, betternether:quartz_glass_black (+17)
+item	betternether:quartz_glass_black	Black Quartz Glass		recipe crafting_shaped×1 [betternether:quartz_glass_black]; mined betternether:quartz_glass_black
+item	betternether:quartz_glass_blue	Blue Quartz Glass		recipe crafting_shaped×1 [betternether:quartz_glass_blue]; mined betternether:quartz_glass_blue
+item	betternether:quartz_glass_brown	Brown Quartz Glass		recipe crafting_shaped×1 [betternether:quartz_glass_brown]; mined betternether:quartz_glass_brown
+item	betternether:quartz_glass_cyan	Cyan Quartz Glass		recipe crafting_shaped×1 [betternether:quartz_glass_cyan]; mined betternether:quartz_glass_cyan
+item	betternether:quartz_glass_framed	Framed Quartz Glass		recipe crafting_shaped×1 [betternether:quartz_glass_framed]; mined betternether:quartz_glass_framed	17: betternether:quartz_glass_framed_black, betternether:quartz_glass_framed_blue (+15)
+item	betternether:quartz_glass_framed_black	Black Framed Quartz Glass		recipe crafting_shaped×1 [betternether:quartz_glass_framed_black]; mined betternether:quartz_glass_framed_black
+item	betternether:quartz_glass_framed_blue	Blue Framed Quartz Glass		recipe crafting_shaped×1 [betternether:quartz_glass_framed_blue]; mined betternether:quartz_glass_framed_blue
+item	betternether:quartz_glass_framed_brown	Brown Framed Quartz Glass		recipe crafting_shaped×1 [betternether:quartz_glass_framed_brown]; mined betternether:quartz_glass_framed_brown
+item	betternether:quartz_glass_framed_cyan	Cyan Framed Quartz Glass		recipe crafting_shaped×1 [betternether:quartz_glass_framed_cyan]; mined betternether:quartz_glass_framed_cyan
+item	betternether:quartz_glass_framed_gray	Gray Framed Quartz Glass		recipe crafting_shaped×1 [betternether:quartz_glass_framed_gray]; mined betternether:quartz_glass_framed_gray
+item	betternether:quartz_glass_framed_green	Green Framed Quartz Glass		recipe crafting_shaped×1 [betternether:quartz_glass_framed_green]; mined betternether:quartz_glass_framed_green
+item	betternether:quartz_glass_framed_light_blue	Light Blue Framed Quartz Glass		recipe crafting_shaped×1 [betternether:quartz_glass_framed_light_blue]; mined betternether:quartz_glass_framed_light_blue
+item	betternether:quartz_glass_framed_light_gray	Light Gray Framed Quartz Glass		recipe crafting_shaped×1 [betternether:quartz_glass_framed_light_gray]; mined betternether:quartz_glass_framed_light_gray
+item	betternether:quartz_glass_framed_lime	Lime Framed Quartz Glass		recipe crafting_shaped×1 [betternether:quartz_glass_framed_lime]; mined betternether:quartz_glass_framed_lime
+item	betternether:quartz_glass_framed_magenta	Magenta Framed Quartz Glass		recipe crafting_shaped×1 [betternether:quartz_glass_framed_magenta]; mined betternether:quartz_glass_framed_magenta
+item	betternether:quartz_glass_framed_orange	Orange Framed Quartz Glass		recipe crafting_shaped×1 [betternether:quartz_glass_framed_orange]; mined betternether:quartz_glass_framed_orange
+item	betternether:quartz_glass_framed_pane	Framed Quartz Glass Pane		recipe crafting_shaped×1 [betternether:quartz_glass_framed_pane]	16: betternether:quartz_glass_framed_pane_black, betternether:quartz_glass_framed_pane_blue (+14)
+item	betternether:quartz_glass_framed_pane_black	Black Framed Quartz Glass Pane		recipe crafting_shaped×1 [betternether:quartz_glass_framed_pane_black]
+item	betternether:quartz_glass_framed_pane_blue	Blue Framed Quartz Glass Pane		recipe crafting_shaped×1 [betternether:quartz_glass_framed_pane_blue]
+item	betternether:quartz_glass_framed_pane_brown	Brown Framed Quartz Glass Pane		recipe crafting_shaped×1 [betternether:quartz_glass_framed_pane_brown]
+item	betternether:quartz_glass_framed_pane_cyan	Cyan Framed Quartz Glass Pane		recipe crafting_shaped×1 [betternether:quartz_glass_framed_pane_cyan]
+item	betternether:quartz_glass_framed_pane_gray	Gray Framed Quartz Glass Pane		recipe crafting_shaped×1 [betternether:quartz_glass_framed_pane_gray]
+item	betternether:quartz_glass_framed_pane_green	Green Framed Quartz Glass Pane		recipe crafting_shaped×1 [betternether:quartz_glass_framed_pane_green]
+item	betternether:quartz_glass_framed_pane_light_blue	Light Blue Framed Quartz Glass Pane		recipe crafting_shaped×1 [betternether:quartz_glass_framed_pane_light_blue]
+item	betternether:quartz_glass_framed_pane_light_gray	Light Gray Framed Quartz Glass Pane		recipe crafting_shaped×1 [betternether:quartz_glass_framed_pane_light_gray]
+item	betternether:quartz_glass_framed_pane_lime	Lime Framed Quartz Glass Pane		recipe crafting_shaped×1 [betternether:quartz_glass_framed_pane_lime]
+item	betternether:quartz_glass_framed_pane_magenta	Magenta Framed Quartz Glass Pane		recipe crafting_shaped×1 [betternether:quartz_glass_framed_pane_magenta]
+item	betternether:quartz_glass_framed_pane_orange	Orange Framed Quartz Glass Pane		recipe crafting_shaped×1 [betternether:quartz_glass_framed_pane_orange]
+item	betternether:quartz_glass_framed_pane_pink	Pink Framed Quartz Glass Pane		recipe crafting_shaped×1 [betternether:quartz_glass_framed_pane_pink]
+item	betternether:quartz_glass_framed_pane_purple	Purple Framed Quartz Glass Pane		recipe crafting_shaped×1 [betternether:quartz_glass_framed_pane_purple]
+item	betternether:quartz_glass_framed_pane_red	Red Framed Quartz Glass Pane		recipe crafting_shaped×1 [betternether:quartz_glass_framed_pane_red]
+item	betternether:quartz_glass_framed_pane_white	White Framed Quartz Glass Pane		recipe crafting_shaped×1 [betternether:quartz_glass_framed_pane_white]
+item	betternether:quartz_glass_framed_pane_yellow	Yellow Framed Quartz Glass Pane		recipe crafting_shaped×1 [betternether:quartz_glass_framed_pane_yellow]
+item	betternether:quartz_glass_framed_pink	Pink Framed Quartz Glass		recipe crafting_shaped×1 [betternether:quartz_glass_framed_pink]; mined betternether:quartz_glass_framed_pink
+item	betternether:quartz_glass_framed_purple	Purple Framed Quartz Glass		recipe crafting_shaped×1 [betternether:quartz_glass_framed_purple]; mined betternether:quartz_glass_framed_purple
+item	betternether:quartz_glass_framed_red	Red Framed Quartz Glass		recipe crafting_shaped×1 [betternether:quartz_glass_framed_red]; mined betternether:quartz_glass_framed_red
+item	betternether:quartz_glass_framed_white	White Framed Quartz Glass		recipe crafting_shaped×1 [betternether:quartz_glass_framed_white]; mined betternether:quartz_glass_framed_white
+item	betternether:quartz_glass_framed_yellow	Yellow Framed Quartz Glass		recipe crafting_shaped×1 [betternether:quartz_glass_framed_yellow]; mined betternether:quartz_glass_framed_yellow
+item	betternether:quartz_glass_gray	Gray Quartz Glass		recipe crafting_shaped×1 [betternether:quartz_glass_gray]; mined betternether:quartz_glass_gray
+item	betternether:quartz_glass_green	Green Quartz Glass		recipe crafting_shaped×1 [betternether:quartz_glass_green]; mined betternether:quartz_glass_green
+item	betternether:quartz_glass_light_blue	Light Blue Quartz Glass		recipe crafting_shaped×1 [betternether:quartz_glass_light_blue]; mined betternether:quartz_glass_light_blue
+item	betternether:quartz_glass_light_gray	Light Gray Quartz Glass		recipe crafting_shaped×1 [betternether:quartz_glass_light_gray]; mined betternether:quartz_glass_light_gray
+item	betternether:quartz_glass_lime	Lime Quartz Glass		recipe crafting_shaped×1 [betternether:quartz_glass_lime]; mined betternether:quartz_glass_lime
+item	betternether:quartz_glass_magenta	Magenta Quartz Glass		recipe crafting_shaped×1 [betternether:quartz_glass_magenta]; mined betternether:quartz_glass_magenta
+item	betternether:quartz_glass_orange	Orange Quartz Glass		recipe crafting_shaped×1 [betternether:quartz_glass_orange]; mined betternether:quartz_glass_orange
+item	betternether:quartz_glass_pane	Quartz Glass Pane		recipe crafting_shaped×1 [betternether:quartz_glass_pane]	16: betternether:quartz_glass_pane_black, betternether:quartz_glass_pane_blue (+14)
+item	betternether:quartz_glass_pane_black	Black Quartz Glass Pane		recipe crafting_shaped×1 [betternether:quartz_glass_pane_black]; mined betternether:quartz_glass_pane_black
+item	betternether:quartz_glass_pane_blue	Blue Quartz Glass Pane		recipe crafting_shaped×1 [betternether:quartz_glass_pane_blue]; mined betternether:quartz_glass_pane_blue
+item	betternether:quartz_glass_pane_brown	Brown Quartz Glass Pane		recipe crafting_shaped×1 [betternether:quartz_glass_pane_brown]; mined betternether:quartz_glass_pane_brown
+item	betternether:quartz_glass_pane_cyan	Cyan Quartz Glass Pane		recipe crafting_shaped×1 [betternether:quartz_glass_pane_cyan]; mined betternether:quartz_glass_pane_cyan
+item	betternether:quartz_glass_pane_gray	Gray Quartz Glass Pane		recipe crafting_shaped×1 [betternether:quartz_glass_pane_gray]; mined betternether:quartz_glass_pane_gray
+item	betternether:quartz_glass_pane_green	Green Quartz Glass Pane		recipe crafting_shaped×1 [betternether:quartz_glass_pane_green]; mined betternether:quartz_glass_pane_green
+item	betternether:quartz_glass_pane_light_blue	Light Blue Quartz Glass Pane		recipe crafting_shaped×1 [betternether:quartz_glass_pane_light_blue]; mined betternether:quartz_glass_pane_light_blue
+item	betternether:quartz_glass_pane_light_gray	Light Gray Quartz Glass Pane		recipe crafting_shaped×1 [betternether:quartz_glass_pane_light_gray]; mined betternether:quartz_glass_pane_light_gray
+item	betternether:quartz_glass_pane_lime	Lime Quartz Glass Pane		recipe crafting_shaped×1 [betternether:quartz_glass_pane_lime]; mined betternether:quartz_glass_pane_lime
+item	betternether:quartz_glass_pane_magenta	Magenta Quartz Glass Pane		recipe crafting_shaped×1 [betternether:quartz_glass_pane_magenta]; mined betternether:quartz_glass_pane_magenta
+item	betternether:quartz_glass_pane_orange	Orange Quartz Glass Pane		recipe crafting_shaped×1 [betternether:quartz_glass_pane_orange]; mined betternether:quartz_glass_pane_orange
+item	betternether:quartz_glass_pane_pink	Pink Quartz Glass Pane		recipe crafting_shaped×1 [betternether:quartz_glass_pane_pink]; mined betternether:quartz_glass_pane_pink
+item	betternether:quartz_glass_pane_purple	Purple Quartz Glass Pane		recipe crafting_shaped×1 [betternether:quartz_glass_pane_purple]; mined betternether:quartz_glass_pane_purple
+item	betternether:quartz_glass_pane_red	Red Quartz Glass Pane		recipe crafting_shaped×1 [betternether:quartz_glass_pane_red]; mined betternether:quartz_glass_pane_red
+item	betternether:quartz_glass_pane_white	White Quartz Glass Pane		recipe crafting_shaped×1 [betternether:quartz_glass_pane_white]; mined betternether:quartz_glass_pane_white
+item	betternether:quartz_glass_pane_yellow	Yellow Quartz Glass Pane		recipe crafting_shaped×1 [betternether:quartz_glass_pane_yellow]; mined betternether:quartz_glass_pane_yellow
+item	betternether:quartz_glass_pink	Pink Quartz Glass		recipe crafting_shaped×1 [betternether:quartz_glass_pink]; mined betternether:quartz_glass_pink
+item	betternether:quartz_glass_purple	Purple Quartz Glass		recipe crafting_shaped×1 [betternether:quartz_glass_purple]; mined betternether:quartz_glass_purple
+item	betternether:quartz_glass_red	Red Quartz Glass		recipe crafting_shaped×1 [betternether:quartz_glass_red]; mined betternether:quartz_glass_red
+item	betternether:quartz_glass_white	White Quartz Glass		recipe crafting_shaped×1 [betternether:quartz_glass_white]; mined betternether:quartz_glass_white
+item	betternether:quartz_glass_yellow	Yellow Quartz Glass		recipe crafting_shaped×1 [betternether:quartz_glass_yellow]; mined betternether:quartz_glass_yellow
+item	betternether:red_mold	Red Mold			1: betternether:red_dye
+item	betternether:roof_tile_cincinnasite	Cincinnasite Roof Tile		recipe crafting_shaped×1, stonecutting×1 [betternether:cincinnasite_forged_roof_tile_cincinnasite (+1)]	4: betternether:roof_tile_cincinnasite_roof_tile_cincinnasite_slab, betternether:roof_tile_cincinnasite_roof_tile_cincinnasite_stairs (+2)
+item	betternether:roof_tile_cincinnasite_slab	Cincinnasite Roof Tile Slab		recipe crafting_shaped×1, stonecutting×1 [betternether:roof_tile_cincinnasite_roof_tile_cincinnasite_slab (+1)]; mined betternether:roof_tile_cincinnasite_slab
+item	betternether:roof_tile_cincinnasite_stairs	Cincinnasite Roof Tile Stairs		recipe crafting_shaped×1, stonecutting×1 [betternether:roof_tile_cincinnasite_roof_tile_cincinnasite_stairs (+1)]; mined betternether:roof_tile_cincinnasite_stairs
+item	betternether:roof_tile_nether_bricks	Nether Bricks Roof Tile		recipe crafting_shaped×1, stonecutting×1 [betternether:nether_bricks_roof_tile_nether_bricks (+1)]	4: betternether:roof_tile_nether_bricks_roof_tile_nether_bricks_slab, betternether:roof_tile_nether_bricks_roof_tile_nether_bricks_stairs (+2)
+item	betternether:roof_tile_nether_bricks_slab	Nether Bricks Roof Tile Slab		recipe crafting_shaped×1, stonecutting×1 [betternether:roof_tile_nether_bricks_roof_tile_nether_bricks_slab (+1)]; mined betternether:roof_tile_nether_bricks_slab
+item	betternether:roof_tile_nether_bricks_stairs	Nether Bricks Roof Tile Stairs		recipe crafting_shaped×1, stonecutting×1 [betternether:roof_tile_nether_bricks_roof_tile_nether_bricks_stairs (+1)]; mined betternether:roof_tile_nether_bricks_stairs
+item	betternether:rubeus_bar_stool	Rubeus Bar Stool		recipe crafting_shaped×1 [betternether:rubeus_bar_stool]; mined betternether:rubeus_bar_stool
+item	betternether:rubeus_bark	Rubeus Bark		recipe crafting_shaped×1 [betternether:rubeus_bark]; mined betternether:rubeus_bark	4: ars_unification:cut/fcbn/rubeus_bark, betternether:rubeus_log (+2)
+item	betternether:rubeus_barrel	Rubeus Barrel		recipe crafting_shaped×1 [betternether:rubeus_barrel]; mined betternether:rubeus_barrel	21: create:crafting/kinetics/fluid_tank, create:crafting/kinetics/item_vault (+19)
+item	betternether:rubeus_boat	Rubeus Boat		recipe crafting_shaped×1 [betternether:rubeus_boat]	1: betternether:rubeus_chest_boat
+item	betternether:rubeus_bookshelf	Rubeus Bookshelf		recipe crafting_shaped×1 [betternether:rubeus_bookshelf]; mined betternether:rubeus_bookshelf	12: akashictome:tome, apothic_enchanting:beeshelf (+10)
+item	betternether:rubeus_button	Rubeus Button		recipe crafting_shapeless×1, create:cutting×1 [betternether:rubeus_button (+1)]; mined betternether:rubeus_button
+item	betternether:rubeus_cabinet	Rubeus Cabinet		recipe crafting_shaped×1 [betternether:compat/farmersdelight/rubeus_cabinet]; mined betternether:rubeus_cabinet
+item	betternether:rubeus_chair	Rubeus Chair		recipe crafting_shaped×1 [betternether:rubeus_chair]; mined betternether:rubeus_chair
+item	betternether:rubeus_chest	Rubeus Chest		recipe crafting_shaped×1 [betternether:rubeus_chest]; mined betternether:rubeus_chest	188: ae2:network/blocks/cell_workbench, ae2:tools/network_tool (+186)
+item	betternether:rubeus_chest_boat	Rubeus Boat with Chest		recipe crafting_shapeless×1 [betternether:rubeus_chest_boat]
+item	betternether:rubeus_chiseled_bookshelf	Rubeus Chiseled Bookshelf		recipe crafting_shaped×1 [betternether:rubeus_chiseled_bookshelf]; mined betternether:rubeus_chiseled_bookshelf
+item	betternether:rubeus_composter	Rubeus Composter		recipe crafting_shaped×1 [betternether:rubeus_composter]; mined betternether:rubeus_composter
+item	betternether:rubeus_cone	Rubeus Cone
+item	betternether:rubeus_crafting_table	Rubeus Crafting Table		recipe crafting_shaped×1 [betternether:rubeus_crafting_table]; mined betternether:rubeus_crafting_table
+item	betternether:rubeus_door	Rubeus Door		recipe crafting_shaped×1, create:cutting×1 [betternether:rubeus_door (+1)]	2: ars_unification:cut/fcbn/rubeus_door, fcbn:rubeus_door
+item	betternether:rubeus_fence	Rubeus Fence		recipe crafting_shaped×1, create:cutting×1 [betternether:rubeus_fence (+1)]; mined betternether:rubeus_fence	5: alchemistry:dissolver/fences/wooden, ars_unification:cut/mekanism/sawing/fences (+3)
+item	betternether:rubeus_gate	Rubeus Gate		recipe crafting_shaped×1 [betternether:rubeus_gate]; mined betternether:rubeus_gate
+item	betternether:rubeus_hanging_sign	Rubeus Hanging Sign		recipe crafting_shaped×1 [betternether:rubeus_hanging_sign]	2: ars_unification:cut/fcbn/rubeus_hanging_sign, fcbn:rubeus_hanging_sign
+item	betternether:rubeus_ladder	Rubeus Ladder		recipe crafting_shaped×1 [betternether:rubeus_ladder]; mined betternether:rubeus_ladder
+item	betternether:rubeus_leaves	Rubeus Leaves		mined betternether:rubeus_leaves	1: create_shimmer:mixing/shimmer_from_glowing_berries
+item	betternether:rubeus_log	Rubeus Log		recipe crafting_shaped×1 [betternether:rubeus_log]; mined betternether:rubeus_log	4: ars_unification:cut/fcbn/rubeus_log, betternether:rubeus_bark (+2)
+item	betternether:rubeus_planks	Rubeus Planks		recipe ars_unification:cut×4, crafting_shapeless×1, create:cutting×1, farmersdelight:cutting×4 [ars_unification:cut/fcbn/rubeus_door (+9)]; mined betternether:rubeus_planks	24: betternether:rubeus_barrel, betternether:rubeus_boat (+22)
+item	betternether:rubeus_plate	Rubeus Pressure Plate		recipe crafting_shaped×1 [betternether:rubeus_plate]; mined betternether:rubeus_plate
+item	betternether:rubeus_sapling	Rubeus Sapling		mined betternether:rubeus_leaves, betternether:rubeus_sapling	2: ars_unification:crush/oritech/pulverizer/biobasic, create_shimmer:mixing/shimmer_from_glowing_berries
+item	betternether:rubeus_sign	Rubeus Sign		recipe crafting_shaped×1, create:cutting×1 [betternether:rubeus_sign (+1)]; mined betternether:rubeus_sign	2: ars_unification:cut/fcbn/rubeus_sign, fcbn:rubeus_sign
+item	betternether:rubeus_slab	Rubeus Slab		recipe crafting_shaped×1, create:cutting×1 [betternether:rubeus_slab (+1)]; mined betternether:rubeus_slab	7: betternether:compat/farmersdelight/rubeus_cabinet, betternether:rubeus_bar_stool (+5)
+item	betternether:rubeus_stairs	Rubeus Stairs		recipe crafting_shaped×1, create:cutting×1 [betternether:rubeus_stairs (+1)]; mined betternether:rubeus_stairs
+item	betternether:rubeus_stripped_bark	Stripped Rubeus Bark		recipe ars_unification:cut×1, crafting_shaped×1, farmersdelight:cutting×1 [ars_unification:cut/fcbn/rubeus_bark (+2)]; mined betternether:rubeus_stripped_bark	10: alloyed:item_application/bronze_casing_from_wood, alloyed:item_application/steel_casing_from_wood (+8)
+item	betternether:rubeus_stripped_log	Stripped Rubeus Log		recipe ars_unification:cut×1, crafting_shaped×1, farmersdelight:cutting×1 [ars_unification:cut/fcbn/rubeus_log (+2)]; mined betternether:rubeus_stripped_log	11: alloyed:item_application/bronze_casing_from_log, alloyed:item_application/steel_casing_from_log (+9)
+item	betternether:rubeus_taburet	Rubeus Stool		recipe crafting_shaped×1 [betternether:rubeus_taburet]; mined betternether:rubeus_taburet
+item	betternether:rubeus_trapdoor	Rubeus Trapdoor		recipe crafting_shaped×1, create:cutting×1 [betternether:rubeus_trapdoor (+1)]; mined betternether:rubeus_trapdoor	3: ars_unification:cut/fcbn/rubeus_trapdoor, betternether:compat/farmersdelight/rubeus_cabinet (+1)
+item	betternether:rubeus_wall	Rubeus Wall		recipe crafting_shaped×1 [betternether:rubeus_wall]; mined betternether:rubeus_wall
+item	betternether:sepia_bone_grass	Sepian Bone Grass		mined betternether:sepia_bone_grass
+item	betternether:sepia_mushroom_grass	Sepian Mushroom Grass		mined betternether:sepia_mushroom_grass
+item	betternether:smoker	Smoker
+item	betternether:soul_grass	Soul Grass		mined betternether:soul_grass
+item	betternether:soul_lily_sapling	Soul Lily Sapling		mined betternether:soul_lily_sapling	2: ars_unification:crush/oritech/pulverizer/biobasic, create_shimmer:mixing/shimmer_from_glowing_berries
+item	betternether:soul_sandstone	Soul Sandstone		recipe crafting_shaped×1 [betternether:soul_sand_soul_sandstone]	7: betternether:soul_sandstone_cut_stonecutting, betternether:soul_sandstone_slab_stonecutting (+5)
+item	betternether:soul_sandstone_chiseled	Chiseled Soul Sandstone		recipe crafting_shaped×1, stonecutting×1 [betternether:soul_sandstone_chiseled_stonecutting (+1)]
+item	betternether:soul_sandstone_cut	Cut Soul Sandstone		recipe crafting_shaped×1, stonecutting×1 [betternether:soul_sandstone_cut_stonecutting (+1)]	6: betternether:soul_sandstone_cut_slab_stonecutting, betternether:soul_sandstone_cut_soul_sandstone_cut_slab (+4)
+item	betternether:soul_sandstone_cut_slab	Cut Soul Sandstone Slab		recipe crafting_shaped×1, stonecutting×1 [betternether:soul_sandstone_cut_slab_stonecutting (+1)]; mined betternether:soul_sandstone_cut_slab
+item	betternether:soul_sandstone_cut_stairs	Cut Soul Sandstone Stairs		recipe crafting_shaped×1, stonecutting×1 [betternether:soul_sandstone_cut_soul_sandstone_cut_stairs (+1)]; mined betternether:soul_sandstone_cut_stairs
+item	betternether:soul_sandstone_slab	Soul Sandstone Slab		recipe crafting_shaped×1, stonecutting×1 [betternether:soul_sandstone_slab_stonecutting (+1)]; mined betternether:soul_sandstone_slab
+item	betternether:soul_sandstone_smooth	Smooth Soul Sandstone		recipe smelting×1 [betternether:soul_sandstone_smelting]	6: betternether:soul_sandstone_chiseled_stonecutting, betternether:soul_sandstone_smooth_slab_stonecutting (+4)
+item	betternether:soul_sandstone_smooth_slab	Smooth Soul Sandstone Slab		recipe crafting_shaped×1, stonecutting×1 [betternether:soul_sandstone_smooth_slab_stonecutting (+1)]; mined betternether:soul_sandstone_smooth_slab
+item	betternether:soul_sandstone_smooth_stairs	Smooth Soul Sandstone Stairs		recipe crafting_shaped×1, stonecutting×1 [betternether:soul_sandstone_smooth_soul_sandstone_smooth_stairs (+1)]; mined betternether:soul_sandstone_smooth_stairs
+item	betternether:soul_sandstone_stairs	Soul Sandstone Stairs		recipe crafting_shaped×1, stonecutting×1 [betternether:soul_sandstone_soul_sandstone_stairs (+1)]; mined betternether:soul_sandstone_stairs
+item	betternether:soul_sandstone_wall	Soul Sandstone Wall		recipe crafting_shaped×1, stonecutting×1 [betternether:soul_sandstone_wall (+1)]; mined betternether:soul_sandstone_wall
+item	betternether:soul_vein	Soul Vein		mined betternether:soul_vein
+item	betternether:spawn_egg_firefly	Firefly Spawn Egg
+item	betternether:spawn_egg_flying_pig	Flying Pig Spawn Egg
+item	betternether:spawn_egg_hydrogen_jellyfish	Hydrogen Jellyfish Spawn Egg
+item	betternether:spawn_egg_jungle_skeleton	Jungle Skeleton Spawn Egg
+item	betternether:spawn_egg_naga	Naga Spawn Egg
+item	betternether:spawn_egg_skull	Skull Spawn Egg
+item	betternether:spruce_bar_stool	Spruce Bar Stool		recipe crafting_shaped×1 [betternether:spruce_bar_stool]; mined betternether:spruce_bar_stool
+item	betternether:spruce_chair	Spruce Chair		recipe crafting_shaped×1 [betternether:spruce_chair]; mined betternether:spruce_chair
+item	betternether:spruce_taburet	Spruce Stool		recipe crafting_shaped×1 [betternether:spruce_taburet]; mined betternether:spruce_taburet
+item	betternether:stalagnate_bar_stool	Stalagnate Bar Stool		recipe crafting_shaped×1 [betternether:stalagnate_bar_stool]; mined betternether:stalagnate_bar_stool
+item	betternether:stalagnate_bark	Stalagnate Wood		recipe crafting_shaped×1 [betternether:stalagnate_bark]; mined betternether:stalagnate_bark	3: ars_unification:cut/fcbn/stalagnate_bark, betternether:stalagnate_planks (+1)
+item	betternether:stalagnate_barrel	Stalagnate Barrel		recipe crafting_shaped×1 [betternether:stalagnate_barrel]; mined betternether:stalagnate_barrel	21: create:crafting/kinetics/fluid_tank, create:crafting/kinetics/item_vault (+19)
+item	betternether:stalagnate_boat	Stalagnate Boat		recipe crafting_shaped×1 [betternether:stalagnate_boat]	1: betternether:stalagnate_chest_boat
+item	betternether:stalagnate_bookshelf	Stalagnate Bookshelf		recipe crafting_shaped×1 [betternether:stalagnate_bookshelf]; mined betternether:stalagnate_bookshelf	12: akashictome:tome, apothic_enchanting:beeshelf (+10)
+item	betternether:stalagnate_bowl	Stalagnate Bowl		recipe crafting_shaped×1 [betternether:stalagnate_bowl]	5: betternether:agave_medicine, betternether:herbal_medicine (+3)
+item	betternether:stalagnate_bowl_apple	Bowl with Black Apple	nutrition 4, saturation 2.4	recipe crafting_shaped×1 [betternether:stalagnate_bowl_apple]
+item	betternether:stalagnate_bowl_mushroom	Mushroom Stew	nutrition 6, saturation 7.2	recipe crafting_shapeless×1 [betternether:stalagnate_bowl_mushroom]
+item	betternether:stalagnate_bowl_wart	Wart Soup	nutrition 6, saturation 7.2	recipe crafting_shapeless×1 [betternether:stalagnate_bowl_wart]
+item	betternether:stalagnate_button	Stalagnate Button		recipe crafting_shapeless×1, create:cutting×1 [betternether:stalagnate_button (+1)]; mined betternether:stalagnate_button
+item	betternether:stalagnate_cabinet	Stalagnate Cabinet		recipe crafting_shaped×1 [betternether:compat/farmersdelight/stalagnate_cabinet]; mined betternether:stalagnate_cabinet
+item	betternether:stalagnate_chair	Stalagnate Chair		recipe crafting_shaped×1 [betternether:stalagnate_chair]; mined betternether:stalagnate_chair
+item	betternether:stalagnate_chest	Stalagnate Chest		recipe crafting_shaped×1 [betternether:stalagnate_chest]; mined betternether:stalagnate_chest	188: ae2:network/blocks/cell_workbench, ae2:tools/network_tool (+186)
+item	betternether:stalagnate_chest_boat	Stalagnate Boat with Chest		recipe crafting_shapeless×1 [betternether:stalagnate_chest_boat]
+item	betternether:stalagnate_chiseled_bookshelf	Stalagnate Chiseled Bookshelf		recipe crafting_shaped×1 [betternether:stalagnate_chiseled_bookshelf]; mined betternether:stalagnate_chiseled_bookshelf
+item	betternether:stalagnate_composter	Stalagnate Composter		recipe crafting_shaped×1 [betternether:stalagnate_composter]; mined betternether:stalagnate_composter
+item	betternether:stalagnate_crafting_table	Stalagnate Crafting Table		recipe crafting_shaped×1 [betternether:stalagnate_crafting_table]; mined betternether:stalagnate_crafting_table
+item	betternether:stalagnate_door	Stalagnate Door		recipe crafting_shaped×1, create:cutting×1 [betternether:stalagnate_door (+1)]	2: ars_unification:cut/fcbn/stalagnate_door, fcbn:stalagnate_door
+item	betternether:stalagnate_fence	Stalagnate Fence		recipe crafting_shaped×1, create:cutting×1 [betternether:stalagnate_fence (+1)]; mined betternether:stalagnate_fence	5: alchemistry:dissolver/fences/wooden, ars_unification:cut/mekanism/sawing/fences (+3)
+item	betternether:stalagnate_gate	Stalagnate Gate		recipe crafting_shaped×1 [betternether:stalagnate_gate]; mined betternether:stalagnate_gate
+item	betternether:stalagnate_hanging_sign	Stalagnate Hanging Sign		recipe crafting_shaped×1 [betternether:stalagnate_hanging_sign]	2: ars_unification:cut/fcbn/stalagnate_hanging_sign, fcbn:stalagnate_hanging_sign
+item	betternether:stalagnate_ladder	Stalagnate Ladder		recipe crafting_shaped×1 [betternether:stalagnate_ladder]; mined betternether:stalagnate_ladder
+item	betternether:stalagnate_log	Stalagnate Log		recipe crafting_shaped×2 [betternether:stalagnate_log (+1)]; mined betternether:stalagnate_log	4: ars_unification:cut/fcbn/stalagnate_log, betternether:stalagnate_bark (+2)
+item	betternether:stalagnate_planks	Stalagnate Planks		recipe ars_unification:cut×4, crafting_shapeless×1, create:cutting×1, farmersdelight:cutting×4 [ars_unification:cut/fcbn/stalagnate_door (+9)]; mined betternether:stalagnate_planks	26: betternether:farmland, betternether:stalagnate_barrel (+24)
+item	betternether:stalagnate_plate	Stalagnate Pressure Plate		recipe crafting_shaped×1 [betternether:stalagnate_plate]; mined betternether:stalagnate_plate
+item	betternether:stalagnate_roof	Stalagnate Roof Tile		recipe crafting_shaped×1 [betternether:stalagnate_roof]; mined betternether:stalagnate_roof	2: betternether:stalagnate_roof_slab, betternether:stalagnate_roof_stairs
+item	betternether:stalagnate_roof_slab	Stalagnate Roof Tile Slab		recipe crafting_shaped×1 [betternether:stalagnate_roof_slab]; mined betternether:stalagnate_roof_slab
+item	betternether:stalagnate_roof_stairs	Stalagnate Roof Tile Stairs		recipe crafting_shaped×1 [betternether:stalagnate_roof_stairs]; mined betternether:stalagnate_roof_stairs
+item	betternether:stalagnate_seed	Stalagnate Seed		mined betternether:stalagnate_seed, betternether:stalagnate_trunk	2: ars_unification:crush/oritech/pulverizer/biobasic, create_shimmer:mixing/shimmer_from_glowing_berries
+item	betternether:stalagnate_sign	Stalagnate Sign		recipe crafting_shaped×1, create:cutting×1 [betternether:stalagnate_sign (+1)]; mined betternether:stalagnate_sign	2: ars_unification:cut/fcbn/stalagnate_sign, fcbn:stalagnate_sign
+item	betternether:stalagnate_slab	Stalagnate Slab		recipe crafting_shaped×1, create:cutting×1 [betternether:stalagnate_slab (+1)]; mined betternether:stalagnate_slab	8: betternether:compat/farmersdelight/stalagnate_cabinet, betternether:farmland (+6)
+item	betternether:stalagnate_stairs	Stalagnate Stairs		recipe crafting_shaped×1, create:cutting×1 [betternether:stalagnate_stairs (+1)]; mined betternether:stalagnate_stairs
+item	betternether:stalagnate_stem	Stalagnate Stem		mined betternether:stalagnate_trunk	3: betternether:stalagnate_bowl, betternether:stalagnate_log (+1)
+item	betternether:stalagnate_stripped_bark	Stripped Stalagnate Wood		recipe ars_unification:cut×1, crafting_shaped×1, farmersdelight:cutting×1 [ars_unification:cut/fcbn/stalagnate_bark (+2)]; mined betternether:stalagnate_stripped_bark	10: alloyed:item_application/bronze_casing_from_wood, alloyed:item_application/steel_casing_from_wood (+8)
+item	betternether:stalagnate_stripped_log	Stripped Stalagnate Log		recipe ars_unification:cut×1, crafting_shaped×1, farmersdelight:cutting×1 [ars_unification:cut/fcbn/stalagnate_log (+2)]; mined betternether:stalagnate_stripped_log	11: alloyed:item_application/bronze_casing_from_log, alloyed:item_application/steel_casing_from_log (+9)
+item	betternether:stalagnate_taburet	Stalagnate Stool		recipe crafting_shaped×1 [betternether:stalagnate_taburet]; mined betternether:stalagnate_taburet
+item	betternether:stalagnate_trapdoor	Stalagnate Trapdoor		recipe crafting_shaped×1, create:cutting×1 [betternether:stalagnate_trapdoor (+1)]; mined betternether:stalagnate_trapdoor	3: ars_unification:cut/fcbn/stalagnate_trapdoor, betternether:compat/farmersdelight/stalagnate_cabinet (+1)
+item	betternether:stalagnate_wall	Stalagnate Wall		recipe crafting_shaped×1 [betternether:stalagnate_wall]; mined betternether:stalagnate_wall
+item	betternether:swamp_grass	Swamp Grass		mined betternether:swamp_grass
+item	betternether:swampland_grass	Swampland Grass		mined betternether:swampland_grass
+item	betternether:taburet_cincinnasite	Cincinnasite Stool		recipe crafting_shaped×1 [betternether:taburet_cincinnasite]; mined betternether:taburet_cincinnasite
+item	betternether:veined_gloomsculk	Veined Gloomsculk		mined betternether:veined_gloomsculk
+item	betternether:wall_moss	Wall Moss		recipe crafting_shapeless×1 [betternether:wall_moss]
+item	betternether:wall_mushroom_brown	Wall Brown Mushroom		recipe crafting_shapeless×1 [betternether:wall_mushroom_brown]	1: betternether:bn_brown_mushroom
+item	betternether:wall_mushroom_red	Wall Red Mushroom		recipe crafting_shapeless×1 [betternether:wall_red_brown]	1: betternether:bn_red_mushroom
+item	betternether:warped_bar_stool	Warped Bar Stool		recipe crafting_shaped×1 [betternether:warped_bar_stool]; mined betternether:warped_bar_stool
+item	betternether:warped_barrel	Warped Barrel		recipe crafting_shaped×1 [betternether:warped_barrel]; mined betternether:warped_barrel	21: create:crafting/kinetics/fluid_tank, create:crafting/kinetics/item_vault (+19)
+item	betternether:warped_boat	Warped Boat		recipe crafting_shaped×1 [betternether:warped_boat]	1: betternether:warped_chest_boat
+item	betternether:warped_bookshelf	Warped Bookshelf		recipe crafting_shaped×1 [betternether:warped_bookshelf]; mined betternether:warped_bookshelf	12: akashictome:tome, apothic_enchanting:beeshelf (+10)
+item	betternether:warped_chair	Warped Chair		recipe crafting_shaped×1 [betternether:warped_chair]; mined betternether:warped_chair
+item	betternether:warped_chest	Warped Chest		recipe crafting_shaped×1 [betternether:warped_chest]; mined betternether:warped_chest	188: ae2:network/blocks/cell_workbench, ae2:tools/network_tool (+186)
+item	betternether:warped_chest_boat	Warped Boat with Chest		recipe crafting_shapeless×1 [betternether:warped_chest_boat]
+item	betternether:warped_composter	Warped Composter		recipe crafting_shaped×1 [betternether:warped_composter]; mined betternether:warped_composter
+item	betternether:warped_crafting_table	Warped Crafting Table		recipe crafting_shaped×1 [betternether:warped_crafting_table]; mined betternether:warped_crafting_table
+item	betternether:warped_ladder	Warped Ladder		recipe crafting_shaped×1 [betternether:warped_ladder]; mined betternether:warped_ladder
+item	betternether:warped_taburet	Warped Stool		recipe crafting_shaped×1 [betternether:warped_taburet]; mined betternether:warped_taburet
+item	betternether:wart_bar_stool	Wart Bar Stool		recipe crafting_shaped×1 [betternether:wart_bar_stool]; mined betternether:wart_bar_stool
+item	betternether:wart_bark	Wart Wood		recipe crafting_shaped×1 [betternether:wart_bark]; mined betternether:wart_bark	4: ars_unification:cut/fcbn/wart_bark, betternether:wart_log (+2)
+item	betternether:wart_barrel	Wart Barrel		recipe crafting_shaped×1 [betternether:wart_barrel]; mined betternether:wart_barrel	21: create:crafting/kinetics/fluid_tank, create:crafting/kinetics/item_vault (+19)
+item	betternether:wart_boat	Wart Boat		recipe crafting_shaped×1 [betternether:wart_boat]	1: betternether:wart_chest_boat
+item	betternether:wart_bookshelf	Wart Bookshelf		recipe crafting_shaped×1 [betternether:wart_bookshelf]; mined betternether:wart_bookshelf	12: akashictome:tome, apothic_enchanting:beeshelf (+10)
+item	betternether:wart_button	Wart Button		recipe crafting_shapeless×1, create:cutting×1 [betternether:wart_button (+1)]; mined betternether:wart_button
+item	betternether:wart_cabinet	Wart Cabinet		recipe crafting_shaped×1 [betternether:compat/farmersdelight/wart_cabinet]; mined betternether:wart_cabinet
+item	betternether:wart_chair	Wart Chair		recipe crafting_shaped×1 [betternether:wart_chair]; mined betternether:wart_chair
+item	betternether:wart_chest	Wart Chest		recipe crafting_shaped×1 [betternether:wart_chest]; mined betternether:wart_chest	188: ae2:network/blocks/cell_workbench, ae2:tools/network_tool (+186)
+item	betternether:wart_chest_boat	Wart Boat with Chest		recipe crafting_shapeless×1 [betternether:wart_chest_boat]
+item	betternether:wart_chiseled_bookshelf	Wart Chiseled Bookshelf		recipe crafting_shaped×1 [betternether:wart_chiseled_bookshelf]; mined betternether:wart_chiseled_bookshelf
+item	betternether:wart_composter	Wart Composter		recipe crafting_shaped×1 [betternether:wart_composter]; mined betternether:wart_composter
+item	betternether:wart_crafting_table	Wart Crafting Table		recipe crafting_shaped×1 [betternether:wart_crafting_table]; mined betternether:wart_crafting_table
+item	betternether:wart_door	Wart Door		recipe crafting_shaped×1, create:cutting×1 [betternether:wart_door (+1)]	2: ars_unification:cut/fcbn/wart_door, fcbn:wart_door
+item	betternether:wart_fence	Wart Fence		recipe crafting_shaped×1, create:cutting×1 [betternether:wart_fence (+1)]; mined betternether:wart_fence	5: alchemistry:dissolver/fences/wooden, ars_unification:cut/mekanism/sawing/fences (+3)
+item	betternether:wart_gate	Wart Gate		recipe crafting_shaped×1 [betternether:wart_gate]; mined betternether:wart_gate
+item	betternether:wart_hanging_sign	Wart Hanging Sign		recipe crafting_shaped×1 [betternether:wart_hanging_sign]	2: ars_unification:cut/fcbn/wart_hanging_sign, fcbn:wart_hanging_sign
+item	betternether:wart_ladder	Wart Ladder		recipe crafting_shaped×1 [betternether:wart_ladder]; mined betternether:wart_ladder
+item	betternether:wart_log	Wart Log		recipe crafting_shaped×1 [betternether:wart_log]; mined betternether:wart_log, betternether:wart_roots	4: ars_unification:cut/fcbn/wart_log, betternether:wart_bark (+2)
+item	betternether:wart_planks	Wart Planks		recipe ars_unification:cut×4, crafting_shapeless×1, create:cutting×1, farmersdelight:cutting×4 [ars_unification:cut/fcbn/wart_door (+9)]; mined betternether:wart_planks	25: betternether:wart_barrel, betternether:wart_boat (+23)
+item	betternether:wart_plate	Wart Pressure Plate		recipe crafting_shaped×1 [betternether:wart_plate]; mined betternether:wart_plate
+item	betternether:wart_roof	Wart Roof Tile		recipe crafting_shaped×1 [betternether:wart_roof]; mined betternether:wart_roof	2: betternether:wart_roof_slab, betternether:wart_roof_stairs
+item	betternether:wart_roof_slab	Wart Roof Tile Slab		recipe crafting_shaped×1 [betternether:wart_roof_slab]; mined betternether:wart_roof_slab
+item	betternether:wart_roof_stairs	Wart Roof Tile Stairs		recipe crafting_shaped×1 [betternether:wart_roof_stairs]; mined betternether:wart_roof_stairs
+item	betternether:wart_seed	Wart Seed			2: ars_unification:crush/oritech/pulverizer/biobasic, create_shimmer:mixing/shimmer_from_glowing_berries
+item	betternether:wart_sign	Wart Sign		recipe crafting_shaped×1, create:cutting×1 [betternether:wart_sign (+1)]; mined betternether:wart_sign	2: ars_unification:cut/fcbn/wart_sign, fcbn:wart_sign
+item	betternether:wart_slab	Wart Slab		recipe crafting_shaped×1, create:cutting×1 [betternether:wart_slab (+1)]; mined betternether:wart_slab	7: betternether:compat/farmersdelight/wart_cabinet, betternether:wart_bar_stool (+5)
+item	betternether:wart_stairs	Wart Stairs		recipe crafting_shaped×1, create:cutting×1 [betternether:wart_stairs (+1)]; mined betternether:wart_stairs
+item	betternether:wart_stripped_bark	Stripped Wart Wood		recipe ars_unification:cut×1, crafting_shaped×1, farmersdelight:cutting×1 [ars_unification:cut/fcbn/wart_bark (+2)]; mined betternether:wart_stripped_bark	10: alloyed:item_application/bronze_casing_from_wood, alloyed:item_application/steel_casing_from_wood (+8)
+item	betternether:wart_stripped_log	Stripped Wart Log		recipe ars_unification:cut×1, crafting_shaped×1, farmersdelight:cutting×1 [ars_unification:cut/fcbn/wart_log (+2)]; mined betternether:wart_stripped_log	11: alloyed:item_application/bronze_casing_from_log, alloyed:item_application/steel_casing_from_log (+9)
+item	betternether:wart_taburet	Wart Stool		recipe crafting_shaped×1 [betternether:wart_taburet]; mined betternether:wart_taburet
+item	betternether:wart_trapdoor	Wart Trapdoor		recipe crafting_shaped×1, create:cutting×1 [betternether:wart_trapdoor (+1)]; mined betternether:wart_trapdoor	3: ars_unification:cut/fcbn/wart_trapdoor, betternether:compat/farmersdelight/wart_cabinet (+1)
+item	betternether:wart_wall	Wart Wall		recipe crafting_shaped×1 [betternether:wart_wall]; mined betternether:wart_wall
+item	betternether:weeping_obsidian	Weeping Obsidian		mined betternether:weeping_obsidian; loot betternether:chests/city, betternether:chests/city_common, betternether:chests/city_surprise (+1)
+item	betternether:whispering_gourd	Whispering Gourd		mined betternether:whispering_gourd_vine	2: betternether:whispering_gourd_lantern, betternether:whispering_gourd_seeds
+item	betternether:whispering_gourd_lantern	Whispering Gourd Lantern		recipe crafting_shaped×1 [betternether:whispering_gourd_lantern]; mined betternether:whispering_gourd_lantern
+item	betternether:whispering_gourd_vine	Whispering Gourd Seeds		recipe crafting_shaped×1 [betternether:whispering_gourd_seeds]; mined betternether:whispering_gourd_vine
+item	betternether:willow_bar_stool	Nether Willow Bar Stool		recipe crafting_shaped×1 [betternether:willow_bar_stool]; mined betternether:willow_bar_stool
+item	betternether:willow_bark	Nether Willow Wood		recipe crafting_shaped×1 [betternether:willow_bark]; mined betternether:willow_bark	4: ars_unification:cut/fcbn/willow_bark, betternether:willow_log (+2)
+item	betternether:willow_barrel	Nether Willow Barrel		recipe crafting_shaped×1 [betternether:willow_barrel]; mined betternether:willow_barrel	21: create:crafting/kinetics/fluid_tank, create:crafting/kinetics/item_vault (+19)
+item	betternether:willow_boat	Nether Willow Boat		recipe crafting_shaped×1 [betternether:willow_boat]	1: betternether:willow_chest_boat
+item	betternether:willow_bookshelf	Nether Willow Bookshelf		recipe crafting_shaped×1 [betternether:willow_bookshelf]; mined betternether:willow_bookshelf	12: akashictome:tome, apothic_enchanting:beeshelf (+10)
+item	betternether:willow_button	Nether Willow Button		recipe crafting_shapeless×1, create:cutting×1 [betternether:willow_button (+1)]; mined betternether:willow_button
+item	betternether:willow_cabinet	Willow Cabinet		recipe crafting_shaped×1 [betternether:compat/farmersdelight/willow_cabinet]; mined betternether:willow_cabinet
+item	betternether:willow_chair	Nether Willow Chair		recipe crafting_shaped×1 [betternether:willow_chair]; mined betternether:willow_chair
+item	betternether:willow_chest	Nether Willow Chest		recipe crafting_shaped×1 [betternether:willow_chest]; mined betternether:willow_chest	188: ae2:network/blocks/cell_workbench, ae2:tools/network_tool (+186)
+item	betternether:willow_chest_boat	Nether Willow Boat with Chest		recipe crafting_shapeless×1 [betternether:willow_chest_boat]
+item	betternether:willow_chiseled_bookshelf	Willow Chiseled Bookshelf		recipe crafting_shaped×1 [betternether:willow_chiseled_bookshelf]; mined betternether:willow_chiseled_bookshelf
+item	betternether:willow_composter	Nether Willow Composter		recipe crafting_shaped×1 [betternether:willow_composter]; mined betternether:willow_composter
+item	betternether:willow_crafting_table	Nether Willow Crafting Table		recipe crafting_shaped×1 [betternether:willow_crafting_table]; mined betternether:willow_crafting_table
+item	betternether:willow_door	Nether Willow Door		recipe crafting_shaped×1, create:cutting×1 [betternether:willow_door (+1)]	2: ars_unification:cut/fcbn/willow_door, fcbn:willow_door
+item	betternether:willow_fence	Nether Willow Fence		recipe crafting_shaped×1, create:cutting×1 [betternether:willow_fence (+1)]; mined betternether:willow_fence	5: alchemistry:dissolver/fences/wooden, ars_unification:cut/mekanism/sawing/fences (+3)
+item	betternether:willow_gate	Nether Willow Gate		recipe crafting_shaped×1 [betternether:willow_gate]; mined betternether:willow_gate
+item	betternether:willow_hanging_sign	Nether Willow Hanging Sign		recipe crafting_shaped×1 [betternether:willow_hanging_sign]	2: ars_unification:cut/fcbn/willow_hanging_sign, fcbn:willow_hanging_sign
+item	betternether:willow_ladder	Nether Willow Ladder		recipe crafting_shaped×1 [betternether:willow_ladder]; mined betternether:willow_ladder
+item	betternether:willow_leaves	Nether Willow Leaves		mined betternether:willow_leaves	1: create_shimmer:mixing/shimmer_from_glowing_berries
+item	betternether:willow_log	Nether Willow Log		recipe crafting_shaped×1 [betternether:willow_log]; mined betternether:willow_log, betternether:willow_trunk	4: ars_unification:cut/fcbn/willow_log, betternether:willow_bark (+2)
+item	betternether:willow_planks	Nether Willow Planks		recipe ars_unification:cut×4, crafting_shapeless×1, create:cutting×1, farmersdelight:cutting×4 [ars_unification:cut/fcbn/willow_door (+9)]; mined betternether:willow_planks	25: betternether:willow_barrel, betternether:willow_boat (+23)
+item	betternether:willow_plate	Nether Willow Pressure Plate		recipe crafting_shaped×1 [betternether:willow_plate]; mined betternether:willow_plate
+item	betternether:willow_roof	Nether Willow Roof Tile		recipe crafting_shaped×1 [betternether:willow_roof]; mined betternether:willow_roof	2: betternether:willow_roof_slab, betternether:willow_roof_stairs
+item	betternether:willow_roof_slab	Nether Willow Roof Tile Slab		recipe crafting_shaped×1 [betternether:willow_roof_slab]; mined betternether:willow_roof_slab
+item	betternether:willow_roof_stairs	Nether Willow Roof Tile Stairs		recipe crafting_shaped×1 [betternether:willow_roof_stairs]; mined betternether:willow_roof_stairs
+item	betternether:willow_sapling	Nether Willow Sapling		mined betternether:willow_leaves, betternether:willow_sapling	2: ars_unification:crush/oritech/pulverizer/biobasic, create_shimmer:mixing/shimmer_from_glowing_berries
+item	betternether:willow_sign	Nether Willow Sign		recipe crafting_shaped×1, create:cutting×1 [betternether:willow_sign (+1)]; mined betternether:willow_sign	2: ars_unification:cut/fcbn/willow_sign, fcbn:willow_sign
+item	betternether:willow_slab	Nether Willow Slab		recipe crafting_shaped×1, create:cutting×1 [betternether:willow_slab (+1)]; mined betternether:willow_slab	7: betternether:compat/farmersdelight/willow_cabinet, betternether:willow_bar_stool (+5)
+item	betternether:willow_stairs	Nether Willow Stairs		recipe crafting_shaped×1, create:cutting×1 [betternether:willow_stairs (+1)]; mined betternether:willow_stairs
+item	betternether:willow_stripped_bark	Stripped Nether Willow Wood		recipe ars_unification:cut×1, crafting_shaped×1, farmersdelight:cutting×1 [ars_unification:cut/fcbn/willow_bark (+2)]; mined betternether:willow_stripped_bark	10: alloyed:item_application/bronze_casing_from_wood, alloyed:item_application/steel_casing_from_wood (+8)
+item	betternether:willow_stripped_log	Stripped Nether Willow Log		recipe ars_unification:cut×1, crafting_shaped×1, farmersdelight:cutting×1 [ars_unification:cut/fcbn/willow_log (+2)]; mined betternether:willow_stripped_log	11: alloyed:item_application/bronze_casing_from_log, alloyed:item_application/steel_casing_from_log (+9)
+item	betternether:willow_taburet	Nether Willow Stool		recipe crafting_shaped×1 [betternether:willow_taburet]; mined betternether:willow_taburet
+item	betternether:willow_torch	Nether Willow Torch		mined betternether:willow_branch
+item	betternether:willow_trapdoor	Nether Willow Trapdoor		recipe crafting_shaped×1, create:cutting×1 [betternether:willow_trapdoor (+1)]; mined betternether:willow_trapdoor	3: ars_unification:cut/fcbn/willow_trapdoor, betternether:compat/farmersdelight/willow_cabinet (+1)
+item	betternether:willow_wall	Nether Willow Wall		recipe crafting_shaped×1 [betternether:willow_wall]; mined betternether:willow_wall
+structure	betternether:altars		betternether:altars, surface_structures	betternether:altars spacing 80/32; 20 biomes: betternether:bone_reef, betternether:crimson_glowing_woods, betternether:crimson_pinewood (+17)
+structure	betternether:gardens		betternether:gardens, surface_structures	betternether:gardens spacing 100/32; 20 biomes: betternether:bone_reef, betternether:crimson_glowing_woods, betternether:crimson_pinewood (+17)
+structure	betternether:ghast_hive		betternether:ghast_hive, surface_structures	betternether:ghast_hive spacing 160/64; 20 biomes: betternether:bone_reef, betternether:crimson_glowing_woods, betternether:crimson_pinewood (+17)
+structure	betternether:jungle_temples		betternether:jungle_temples, surface_structures	betternether:pyramid spacing 64/16; 1 biomes: betternether:nether_jungle
+structure	betternether:mega_lava_lake		betternether:mega_lava_lake, surface_structures	betternether:mega_lava_lake spacing 48/16; 1 biomes: betternether:gloomwood
+structure	betternether:nether_city		betternether:nether_city, surface_structures	betternether:nether_city spacing 128/64; 21 biomes: betternether:bone_reef, betternether:crimson_glowing_woods, betternether:crimson_pinewood (+18)
+structure	betternether:pillars		betternether:pillars, surface_structures	betternether:pillars spacing 40/16; 20 biomes: betternether:bone_reef, betternether:crimson_glowing_woods, betternether:crimson_pinewood (+17)
+structure	betternether:portals		betternether:portals, surface_structures	betternether:portals spacing 80/30; 20 biomes: betternether:bone_reef, betternether:crimson_glowing_woods, betternether:crimson_pinewood (+17)
+structure	betternether:pyramid		betternether:pyramid, surface_structures	betternether:pyramid spacing 64/16; 20 biomes: betternether:bone_reef, betternether:crimson_glowing_woods, betternether:crimson_pinewood (+17)
+structure	betternether:respawn_points		betternether:respawn_points, surface_structures	betternether:respawn_points spacing 64/48; 20 biomes: betternether:bone_reef, betternether:crimson_glowing_woods, betternether:crimson_pinewood (+17)
+structure	betternether:spawn_altar_ladder		betternether:spawn_altar_ladder, surface_structures	betternether:spawn_altar_ladder spacing 80/40; 20 biomes: betternether:bone_reef, betternether:crimson_glowing_woods, betternether:crimson_pinewood (+17)

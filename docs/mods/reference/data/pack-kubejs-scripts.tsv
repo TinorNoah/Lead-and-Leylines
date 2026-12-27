@@ -1,0 +1,39 @@
+kind	id	name	stats	obtain	used_in
+item	kubejs:ark_apex_genome	item.kubejs.ark_apex_genome		recipe kubejs:shaped×1 [lead_leylines:ark_apex_genome]	1: lead_leylines:reality_recompiler_core
+item	kubejs:ark_biosphere_archive	item.kubejs.ark_biosphere_archive		recipe kubejs:shaped×1 [lead_leylines:ark_biosphere_archive]	1: lead_leylines:reality_recompiler_core
+item	kubejs:ark_hull_grid	item.kubejs.ark_hull_grid		recipe kubejs:shaped×1 [lead_leylines:ark_hull_grid]	1: lead_leylines:reality_recompiler_core
+item	kubejs:ark_singularity_engine	item.kubejs.ark_singularity_engine		recipe kubejs:shaped×1 [lead_leylines:ark_singularity_engine]	1: lead_leylines:reality_recompiler_core
+item	kubejs:deployable_airbase	item.kubejs.deployable_airbase		recipe f22raptor:workbench×1 [f22raptor:deployable_airbase]
+item	kubejs:dormant_sovereigns_crown	item.kubejs.dormant_sovereigns_crown		recipe kubejs:shaped×1, kubejs:shapeless×1 [lead_leylines:dormant_crown_stage_1_temp (+1)]	1: lead_leylines:gauntlet_of_rupture_pearl
+item	kubejs:empowered_eye_of_fracture	item.kubejs.empowered_eye_of_fracture		recipe kubejs:shaped×1 [lead_leylines:empowered_eye_of_fracture]
+item	kubejs:fracture_seal_blood	item.kubejs.fracture_seal_blood		recipe kubejs:shaped×1 [lead_leylines:fracture_seal_blood]	1: lead_leylines:dormant_sovereigns_crown_ritual
+item	kubejs:fracture_seal_calamity	item.kubejs.fracture_seal_calamity		recipe kubejs:shaped×1 [lead_leylines:fracture_seal_calamity]	2: lead_leylines:dormant_crown_stage_1_temp, lead_leylines:dormant_sovereigns_crown_ritual
+item	kubejs:fracture_seal_diamond	item.kubejs.fracture_seal_diamond		recipe kubejs:shaped×1 [lead_leylines:fracture_seal_diamond]	2: lead_leylines:ark_biosphere_archive, lead_leylines:dormant_crown_stage_1_temp
+item	kubejs:fracture_seal_doom	item.kubejs.fracture_seal_doom		recipe kubejs:shaped×1 [lead_leylines:fracture_seal_doom]	2: lead_leylines:ark_singularity_engine, lead_leylines:dormant_crown_stage_1_temp
+item	kubejs:fracture_seal_elvenite	item.kubejs.fracture_seal_elvenite		recipe kubejs:shaped×1 [lead_leylines:fracture_seal_elvenite]	2: lead_leylines:dormant_crown_stage_1_temp, lead_leylines:dormant_sovereigns_crown_ritual
+item	kubejs:fracture_seal_emerald	item.kubejs.fracture_seal_emerald		recipe kubejs:shaped×1 [lead_leylines:fracture_seal_emerald]	2: lead_leylines:ark_biosphere_archive, lead_leylines:dormant_crown_stage_1_temp
+item	kubejs:fracture_seal_gold	item.kubejs.fracture_seal_gold		recipe kubejs:shaped×1 [lead_leylines:fracture_seal_gold]	2: lead_leylines:ark_hull_grid, lead_leylines:dormant_crown_stage_1_temp
+item	kubejs:fracture_seal_iron	item.kubejs.fracture_seal_iron		recipe kubejs:shaped×1 [lead_leylines:fracture_seal_iron]	2: lead_leylines:dormant_crown_stage_1_temp, lead_leylines:dormant_sovereigns_crown_ritual
+item	kubejs:fracture_seal_netherite	item.kubejs.fracture_seal_netherite		recipe kubejs:shaped×1 [lead_leylines:fracture_seal_netherite]	2: lead_leylines:dormant_crown_stage_1_temp, lead_leylines:dormant_sovereigns_crown_ritual
+item	kubejs:fracture_seal_oblivion	item.kubejs.fracture_seal_oblivion		recipe kubejs:shaped×1 [lead_leylines:fracture_seal_oblivion]	1: lead_leylines:dormant_sovereigns_crown_ritual
+item	kubejs:fracture_seal_voiderite	item.kubejs.fracture_seal_voiderite		recipe kubejs:shaped×1 [lead_leylines:fracture_seal_voiderite]	2: lead_leylines:ark_biosphere_archive, lead_leylines:dormant_crown_stage_1_temp
+item	kubejs:fracture_seal_zenith	item.kubejs.fracture_seal_zenith		recipe kubejs:shaped×1 [lead_leylines:fracture_seal_zenith]	1: lead_leylines:dormant_sovereigns_crown_ritual
+item	kubejs:keystone_apex_catalyst	item.kubejs.keystone_apex_catalyst		recipe kubejs:shaped×1 [lead_leylines:keystone_6_apex]	1: lead_leylines:leyline_anchor_core
+item	kubejs:keystone_bastion_core	item.kubejs.keystone_bastion_core		recipe kubejs:shaped×1 [lead_leylines:keystone_1_bastion]	2: lead_leylines:ark_hull_grid, lead_leylines:leyline_anchor_core
+item	kubejs:keystone_chromatic_prism	item.kubejs.keystone_chromatic_prism		recipe kubejs:shaped×1 [lead_leylines:keystone_4_chromatic]	1: lead_leylines:leyline_anchor_core
+item	kubejs:keystone_crucible_seal	item.kubejs.keystone_crucible_seal		recipe kubejs:shaped×1 [lead_leylines:keystone_3_crucible]	1: lead_leylines:leyline_anchor_core
+item	kubejs:keystone_singularity_heart	item.kubejs.keystone_singularity_heart		recipe kubejs:shaped×1 [lead_leylines:keystone_5_singularity]	1: lead_leylines:leyline_anchor_core
+item	kubejs:keystone_verdant_crown	item.kubejs.keystone_verdant_crown		recipe kubejs:shaped×1 [lead_leylines:keystone_2_verdant]	1: lead_leylines:leyline_anchor_core
+item	kubejs:leyline_anchor_core	item.kubejs.leyline_anchor_core		recipe kubejs:shaped×1 [lead_leylines:leyline_anchor_core]	2: lead_leylines:convergence_breach_pearl, lead_leylines:cross_key_of_doom
+item	kubejs:lore_datapad_ark	item.kubejs.lore_datapad_ark		loot lead_leylines:chests/end_lore
+item	kubejs:lore_datapad_bastion	item.kubejs.lore_datapad_bastion		loot lead_leylines:chests/overworld_lore
+item	kubejs:lore_datapad_chromatic	item.kubejs.lore_datapad_chromatic		loot lead_leylines:chests/chromatic_lore
+item	kubejs:lore_datapad_failure	item.kubejs.lore_datapad_failure		loot lead_leylines:chests/chromatic_lore, lead_leylines:chests/crucible_lore
+item	kubejs:lore_datapad_keepers	item.kubejs.lore_datapad_keepers		loot lead_leylines:chests/overworld_lore, lead_leylines:chests/verdant_lore
+item	kubejs:lore_tablet_crucible	item.kubejs.lore_tablet_crucible		loot lead_leylines:chests/crucible_lore
+item	kubejs:lore_tablet_dominion	item.kubejs.lore_tablet_dominion		loot lead_leylines:chests/end_lore
+item	kubejs:lore_tablet_verdant	item.kubejs.lore_tablet_verdant		loot lead_leylines:chests/verdant_lore
+item	kubejs:omniversal_core	item.kubejs.omniversal_core			1: lead_leylines:postgame_mi_replicator
+item	kubejs:reality_recompiler_core	item.kubejs.reality_recompiler_core		recipe kubejs:shaped×1 [lead_leylines:reality_recompiler_core]	1: lead_leylines:zero_point_purge_pearl
+item	kubejs:shattered_anchor_fragment	item.kubejs.shattered_anchor_fragment
+item	kubejs:sovereigns_crown	item.kubejs.sovereigns_crown		recipe kubejs:shaped×1 [lead_leylines:clone_sovereigns_crown]	7: lead_leylines:ark_apex_genome, lead_leylines:clone_sovereigns_crown (+5)

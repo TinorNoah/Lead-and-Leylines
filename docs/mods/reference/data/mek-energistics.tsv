@@ -1,0 +1,4 @@
+kind	id	name	stats	obtain	used_in
+item	mekenergistics:upgrade_me_output_interface	ME Supply Interface Upgrade		recipe crafting_shaped×1 [mekenergistics:upgrade_me_output_interface]
+item	mekenergistics:upgrade_me_passive_crafting	ME Passive Crafting Upgrade		recipe crafting_shaped×1 [mekenergistics:upgrade_me_passive_crafting]
+item	mekenergistics:upgrade_me_pattern_provider	ME Pattern Provider Upgrade		recipe crafting_shaped×1 [mekenergistics:upgrade_me_pattern_provider]

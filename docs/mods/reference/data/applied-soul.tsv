@@ -1,0 +1,12 @@
+kind	id	name	stats	obtain	used_in
+item	appliedsoul:broadcast_connect_tool	Broadcast Connect Tool		recipe crafting_shaped×1 [appliedsoul:broadcast_connect_tool]
+item	appliedsoul:ender_star	Ender Star		recipe ae2:inscriber×1 [appliedsoul:ender_star]	3: appliedsoul:broadcast_connect_tool, appliedsoul:soul_broadcast (+1)
+item	appliedsoul:range_card	Range Card		recipe crafting_shapeless×1 [appliedsoul:range_card]
+item	appliedsoul:soul_broadcast	Soul Broadcast		recipe crafting_shaped×1 [appliedsoul:soul_broadcast]; mined appliedsoul:soul_broadcast
+item	appliedsoul:soul_cell_housing	ME Soul Cell Housing		recipe crafting_shaped×1 [appliedsoul:soul_cell_housing]	11: appliedsoul:soul_storage_cell_16k_disassembly, appliedsoul:soul_storage_cell_16k_storage (+9)
+item	appliedsoul:soul_collector	Soul Collector		recipe crafting_shaped×1 [appliedsoul:soul_collector]; mined appliedsoul:soul_collector
+item	appliedsoul:soul_storage_cell_16k	16k ME Soul Storage Cell		recipe crafting_shaped×1, crafting_shapeless×1 [appliedsoul:soul_storage_cell_16k (+1)]	1: appliedsoul:soul_storage_cell_16k_disassembly
+item	appliedsoul:soul_storage_cell_1k	1k ME Soul Storage Cell		recipe crafting_shaped×1, crafting_shapeless×1 [appliedsoul:soul_storage_cell_1k (+1)]	1: appliedsoul:soul_storage_cell_1k_disassembly
+item	appliedsoul:soul_storage_cell_256k	256k ME Soul Storage Cell		recipe crafting_shaped×1, crafting_shapeless×1 [appliedsoul:soul_storage_cell_256k (+1)]	1: appliedsoul:soul_storage_cell_256k_disassembly
+item	appliedsoul:soul_storage_cell_4k	4k ME Soul Storage Cell		recipe crafting_shaped×1, crafting_shapeless×1 [appliedsoul:soul_storage_cell_4k (+1)]	1: appliedsoul:soul_storage_cell_4k_disassembly
+item	appliedsoul:soul_storage_cell_64k	64k ME Soul Storage Cell		recipe crafting_shaped×1, crafting_shapeless×1 [appliedsoul:soul_storage_cell_64k (+1)]	1: appliedsoul:soul_storage_cell_64k_disassembly

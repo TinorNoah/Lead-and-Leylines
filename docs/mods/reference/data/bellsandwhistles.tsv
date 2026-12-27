@@ -1,0 +1,37 @@
+kind	id	name	stats	obtain	used_in
+item	bellsandwhistles:andesite_bogie_steps	Andesite Steps		recipe crafting_shaped×1, stonecutting×1 [bellsandwhistles:bogie_steps/andesite_bogie_steps (+1)]; mined bellsandwhistles:andesite_bogie_steps
+item	bellsandwhistles:andesite_door_step	Andesite Door Step		recipe crafting_shaped×1, stonecutting×1 [bellsandwhistles:door_steps/andesite_grab_rails (+1)]; mined bellsandwhistles:andesite_door_step
+item	bellsandwhistles:andesite_grab_rails	Andesite Grab Bars		recipe crafting_shaped×1, stonecutting×1 [bellsandwhistles:grab_rails/andesite_grab_rails (+1)]; mined bellsandwhistles:andesite_grab_rails
+item	bellsandwhistles:andesite_pilot	Andesite Pilot		recipe crafting_shaped×1 [bellsandwhistles:pilots/andesite_pilot]; mined bellsandwhistles:andesite_pilot	1: create_dragons_plus:sandpaper_polishing/bellsandwhistles/andesite_pilot
+item	bellsandwhistles:brass_bogie_steps	Brass Steps		recipe crafting_shaped×1, stonecutting×1 [bellsandwhistles:bogie_steps/brass_bogie_steps (+1)]; mined bellsandwhistles:brass_bogie_steps
+item	bellsandwhistles:brass_door_step	Brass Door Step		recipe crafting_shaped×1, stonecutting×1 [bellsandwhistles:door_steps/brass_grab_rails (+1)]; mined bellsandwhistles:brass_door_step
+item	bellsandwhistles:brass_grab_rails	Brass Grab Bars		recipe crafting_shaped×1, stonecutting×1 [bellsandwhistles:grab_rails/brass_grab_rails (+1)]; mined bellsandwhistles:brass_grab_rails
+item	bellsandwhistles:brass_pilot	Brass Pilot		recipe crafting_shaped×1 [bellsandwhistles:pilots/brass_pilot]; mined bellsandwhistles:brass_pilot
+item	bellsandwhistles:copper_bogie_steps	Copper Steps		recipe crafting_shaped×1, stonecutting×1 [bellsandwhistles:bogie_steps/copper_bogie_steps (+1)]; mined bellsandwhistles:copper_bogie_steps
+item	bellsandwhistles:copper_door_step	Copper Door Step		recipe crafting_shaped×1, stonecutting×1 [bellsandwhistles:door_steps/copper_grab_rails (+1)]; mined bellsandwhistles:copper_door_step
+item	bellsandwhistles:copper_grab_rails	Copper Grab Bars		recipe crafting_shaped×1, stonecutting×1 [bellsandwhistles:grab_rails/copper_grab_rails (+1)]; mined bellsandwhistles:copper_grab_rails
+item	bellsandwhistles:copper_pilot	Copper Pilot		recipe crafting_shaped×1 [bellsandwhistles:pilots/copper_pilot]; mined bellsandwhistles:copper_pilot
+item	bellsandwhistles:corrugated_metro_casing	Corrugated Metro Casing		recipe crafting_shapeless×1 [bellsandwhistles:metro/corrugated_metro_sheet]; mined bellsandwhistles:corrugated_metro_casing	1: bellsandwhistles:metro/corrugated_metro_panel
+item	bellsandwhistles:corrugated_metro_panel	Corrugated Metro Panel		recipe crafting_shaped×1, crafting_shapeless×1 [bellsandwhistles:metro/corrugated_metro_panel (+1)]; mined bellsandwhistles:corrugated_metro_panel	1: bellsandwhistles:metro/metro_panel_from_corrugated
+item	bellsandwhistles:headlight	Headlight		recipe crafting_shaped×2 [bellsandwhistles:headlight (+1)]; mined bellsandwhistles:headlight
+item	bellsandwhistles:metal_pilot	Metal Pilot		recipe crafting_shaped×1 [bellsandwhistles:pilots/metal_pilot]; mined bellsandwhistles:metal_pilot
+item	bellsandwhistles:metro_casing	Metro Casing		recipe crafting_shapeless×1 [bellsandwhistles:metro/metro_sheet]; mined bellsandwhistles:metro_casing	4: bellsandwhistles:metro/corrugated_metro_sheet, bellsandwhistles:metro/metro_panel (+2)
+item	bellsandwhistles:metro_panel	Metro Panel		recipe crafting_shaped×1, crafting_shapeless×1 [bellsandwhistles:metro/metro_panel (+1)]; mined bellsandwhistles:metro_panel	1: bellsandwhistles:metro/corrugated_metro_panel_from_panel
+item	bellsandwhistles:metro_trapdoor	Metro Trapdoor		recipe crafting_shaped×1 [bellsandwhistles:metro/metro_trapdoor]; mined bellsandwhistles:metro_trapdoor
+item	bellsandwhistles:metro_window	Metro Window		recipe crafting_shapeless×1 [bellsandwhistles:metro/metro_window]; mined bellsandwhistles:metro_window
+item	bellsandwhistles:ornate_iron_trapdoor	Ornate Iron Trapdoor		recipe crafting_shapeless×1 [bellsandwhistles:ornate_iron_window]; mined bellsandwhistles:ornate_iron_trapdoor
+item	bellsandwhistles:polished_andesite_pilot	Polished Andesite Pilot		recipe crafting_shaped×2, create:sandpaper_polishing×1 [bellsandwhistles:pilots/polished_andesite_pilot (+2)]; mined bellsandwhistles:polished_andesite_pilot
+item	bellsandwhistles:polished_asurine_pilot	Polished Asurine Pilot		recipe crafting_shaped×1 [bellsandwhistles:pilots/polished_asurine_pilot]; mined bellsandwhistles:polished_asurine_pilot
+item	bellsandwhistles:polished_calcite_pilot	Polished Calcite Pilot		recipe crafting_shaped×1 [bellsandwhistles:pilots/polished_calcite_pilot]; mined bellsandwhistles:polished_calcite_pilot
+item	bellsandwhistles:polished_crimsite_pilot	Polished Crimsite Pilot		recipe crafting_shaped×1 [bellsandwhistles:pilots/polished_crimsite_pilot.json]; mined bellsandwhistles:polished_crimsite_pilot
+item	bellsandwhistles:polished_deepslate_pilot	Polished Deepslate Pilot		recipe crafting_shaped×2 [bellsandwhistles:pilots/polished_deepslate_pilot (+1)]; mined bellsandwhistles:polished_deepslate_pilot
+item	bellsandwhistles:polished_diorite_pilot	Polished Diorite Pilot		recipe crafting_shaped×2 [bellsandwhistles:pilots/polished_diorite_pilot (+1)]; mined bellsandwhistles:polished_diorite_pilot
+item	bellsandwhistles:polished_dripstone_pilot	Polished Dripstone Pilot		recipe crafting_shaped×1 [bellsandwhistles:pilots/polished_dripstone_pilot]; mined bellsandwhistles:polished_dripstone_pilot
+item	bellsandwhistles:polished_granite_pilot	Polished Granite Pilot		recipe crafting_shaped×2 [bellsandwhistles:pilots/polished_granite_pilot (+1)]; mined bellsandwhistles:polished_granite_pilot
+item	bellsandwhistles:polished_limestone_pilot	Polished Limestone Pilot		recipe crafting_shaped×1 [bellsandwhistles:pilots/polished_limestone_pilot]; mined bellsandwhistles:polished_limestone_pilot
+item	bellsandwhistles:polished_ochrum_pilot	Polished Ochrum Pilot		recipe crafting_shaped×1 [bellsandwhistles:pilots/polished_ochrum_pilot]; mined bellsandwhistles:polished_ochrum_pilot
+item	bellsandwhistles:polished_scorchia_pilot	Polished Scorchia Pilot		recipe crafting_shaped×1 [bellsandwhistles:pilots/polished_scorchia_pilot]; mined bellsandwhistles:polished_scorchia_pilot
+item	bellsandwhistles:polished_scoria_pilot	Polished Scoria Pilot		recipe crafting_shaped×1 [bellsandwhistles:pilots/polished_scoria_pilot]; mined bellsandwhistles:polished_scoria_pilot
+item	bellsandwhistles:polished_tuff_pilot	Polished Tuff Pilot		recipe crafting_shaped×1 [bellsandwhistles:pilots/polished_tuff_pilot]; mined bellsandwhistles:polished_tuff_pilot
+item	bellsandwhistles:polished_veridium_pilot	Polished Veridium Pilot		recipe crafting_shaped×1 [bellsandwhistles:pilots/polished_veridium_pilot]; mined bellsandwhistles:polished_veridium_pilot
+item	bellsandwhistles:station_platform	Station Platform		recipe crafting_shapeless×1, stonecutting×1 [bellsandwhistles:station_platform (+1)]; mined bellsandwhistles:station_platform

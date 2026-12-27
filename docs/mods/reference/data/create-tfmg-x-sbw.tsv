@@ -1,0 +1,2 @@
+kind	id	name	stats	obtain	used_in
+item	tfmg_aircraft_fuel:fuel_dispenser	Fuel Dispenser		recipe crafting_shaped×1 [tfmg_aircraft_fuel:fuel_dispenser]; mined tfmg_aircraft_fuel:fuel_dispenser

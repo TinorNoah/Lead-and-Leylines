@@ -1,0 +1,5 @@
+kind	id	name	stats	obtain	used_in
+item	trashcans:energy_trash_can	Energy Trash Can		recipe crafting_shaped×1 [trashcans:energy_trash_can]; mined trashcans:energy_trash_can	1: trashcans:ultimate_trash_can
+item	trashcans:item_trash_can	Item Trash Can		recipe crafting_shaped×1 [trashcans:item_trash_can]; mined trashcans:item_trash_can	1: trashcans:ultimate_trash_can
+item	trashcans:liquid_trash_can	Fluid Trash Can		recipe crafting_shaped×1 [trashcans:liquid_trash_can]; mined trashcans:liquid_trash_can	1: trashcans:ultimate_trash_can
+item	trashcans:ultimate_trash_can	Ultimate Trash Can		recipe crafting_shapeless×1 [trashcans:ultimate_trash_can]; mined trashcans:ultimate_trash_can

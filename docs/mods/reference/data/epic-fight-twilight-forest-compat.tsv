@@ -1,0 +1,55 @@
+kind	id	name	stats	obtain	used_in
+effect	twilightmortisbows:bleed	Bleed
+effect	twilightmortisbows:daggered	Daggered
+effect	twilightmortisbows:focus_up	Focus Up
+effect	twilightmortisbows:full_armor_set_bonus	Full Armor Set Bonus
+effect	twilightmortisbows:iron_cyclone_slow	Cyclone Slow
+effect	twilightmortisbows:off_balance	Off Balance
+effect	twilightmortisbows:shocked	Shocked
+effect	twilightmortisbows:tides_blessing	Tide's Blessing
+effect	twilightmortisbows:tridents_curse	Trident's Curse
+enchantment	twilightmortisbows:arcane_efficiency	Arcane Efficiency	max level 3	on #twilightmortisbows:enchantable/scepter
+enchantment	twilightmortisbows:arcane_quiver	Arcane Quiver	max level 3	on #twilightmortisbows:enchantable/ranged
+enchantment	twilightmortisbows:deadeye	Deadeye	max level 3	on #twilightmortisbows:enchantable/bow
+enchantment	twilightmortisbows:guard_recovery	Guard Recovery	max level 3	on #twilightmortisbows:enchantable/shield
+enchantment	twilightmortisbows:heavy_bolts	Heavy Bolts	max level 3	on #twilightmortisbows:enchantable/crossbow
+enchantment	twilightmortisbows:mana_bloom	Mana Bloom	max level 2	on #twilightmortisbows:enchantable/scepter
+enchantment	twilightmortisbows:phantom_chamber	Phantom Chamber	max level 1	on #twilightmortisbows:enchantable/crossbow
+enchantment	twilightmortisbows:piercing_force	Piercing Force	max level 5	on #twilightmortisbows:enchantable/crossbow
+enchantment	twilightmortisbows:plaguebound	Plaguebound	max level 3	on #twilightmortisbows:enchantable/zombie_scepter
+enchantment	twilightmortisbows:quickdraw	Quickdraw	max level 3	on #twilightmortisbows:enchantable/bow
+enchantment	twilightmortisbows:reinforced_guard	Reinforced Guard	max level 3	on #twilightmortisbows:enchantable/shield
+enchantment	twilightmortisbows:soul_reservoir	Soul Reservoir	max level 3	on #twilightmortisbows:enchantable/scepter
+enchantment	twilightmortisbows:spell_echo	Spell Echo	max level 1	on #twilightmortisbows:enchantable/scepter
+enchantment	twilightmortisbows:vital_siphon	Vital Siphon	max level 3	on #twilightmortisbows:enchantable/lifedrain_scepter
+enchantment	twilightmortisbows:void_lash	Void Lash	max level 2	on #twilightmortisbows:enchantable/twilight_scepter
+enchantment	twilightmortisbows:ward_pulse	Ward Pulse	max level 2	on #twilightmortisbows:enchantable/fortification_scepter
+item	twilightmortisbows:blink_strike_dagger	item.twilightmortisbows.blink_strike_dagger
+item	twilightmortisbows:copper_spear	Copper Spear	durability 750, epicfight:stamina -1.5 mainhand, epicfight_poise:poise_damage +150 mainhand, epicfight_poise:stance_damage +8 mainhand, attack_speed -2.7 mainhand, attack_damage +4.5 mainhand	recipe crafting_shaped×1 [twilightmortisbows:copper_spear]
+item	twilightmortisbows:diamond_bokken	Diamond Bokken	durability 178, attack_speed -2.4 mainhand, epicfight_poise:poise_damage +110 mainhand, epicfight_poise:stance_damage +6 mainhand, attack_damage +5 mainhand	recipe crafting_shaped×1 [twilightmortisbows:diamond_bokken]
+skill	twilightmortisbows:axe_barrage	Axe Barrage		registry epicfight:skill
+skill	twilightmortisbows:bastions_wrath	Bastion's Wrath		registry epicfight:skill
+skill	twilightmortisbows:blinding_flash	Mortis Sarabande		registry epicfight:skill
+skill	twilightmortisbows:blink_strike	Blink Strike		registry epicfight:skill
+skill	twilightmortisbows:burning_pillars	Burning Pillars		registry epicfight:skill
+skill	twilightmortisbows:devouring_ray	Devouring Ray		registry epicfight:skill
+skill	twilightmortisbows:dimensional_slash	Dimensional Slash		registry epicfight:skill
+skill	twilightmortisbows:dual_wielding	Dual Wielding		registry epicfight:skill
+skill	twilightmortisbows:feast_of_the_dead	Feast of the Dead		registry epicfight:skill
+skill	twilightmortisbows:focus_up	Focus Up		registry epicfight:skill
+skill	twilightmortisbows:iron_cyclone	Iron Cyclone		registry epicfight:skill
+skill	twilightmortisbows:ironwood_regierung	Ironwood Ordinance		registry epicfight:skill
+skill	twilightmortisbows:knightmetal_berserker_call	Infernal Call		registry epicfight:skill
+skill	twilightmortisbows:lifedrain_burst	Lifedrain Strike		registry epicfight:skill
+skill	twilightmortisbows:longsword_defense	Liechtenauer		registry epicfight:skill
+skill	twilightmortisbows:mortis_echo	Mortis Echo		registry epicfight:skill
+skill	twilightmortisbows:mushin	Mushin		registry epicfight:skill
+skill	twilightmortisbows:orbit_charge_beam	Orbital Beam		registry epicfight:skill
+skill	twilightmortisbows:peacock_tempest	Tornado Tempest		registry epicfight:skill
+skill	twilightmortisbows:pickaxe_ruin_slam	Ruin Slam		registry epicfight:skill
+skill	twilightmortisbows:rapid_fire	Rapid Fire		registry epicfight:skill
+skill	twilightmortisbows:relentless_combo	Relentless Combo		registry epicfight:skill
+skill	twilightmortisbows:skewer_reversal	Skewer Reversal		registry epicfight:skill
+skill	twilightmortisbows:tri_bow_arrow_rain	Arrow Rain		registry epicfight:skill
+skill	twilightmortisbows:twilight_beam	Twilight Beam		registry epicfight:skill
+skill	twilightmortisbows:twilight_bolt	Twilight Bolt		registry epicfight:skill

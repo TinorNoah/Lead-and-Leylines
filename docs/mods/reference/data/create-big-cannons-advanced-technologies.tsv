@@ -1,0 +1,246 @@
+kind	id	name	stats	obtain	used_in
+entity-other	cbc_at:ap_rocket	entity.cbc_at.ap_rocket	misc
+entity-other	cbc_at:apds_projectile	entity.cbc_at.apds_projectile	misc
+entity-other	cbc_at:apdsfs_projectile	entity.cbc_at.apdsfs_projectile	misc
+entity-other	cbc_at:cluster_projectile	entity.cbc_at.cluster_projectile	misc
+entity-other	cbc_at:flak_rocket	entity.cbc_at.flak_rocket	misc
+entity-other	cbc_at:ha_ap_projectile	entity.cbc_at.ha_ap_projectile	misc
+entity-other	cbc_at:ha_apds_projectile	entity.cbc_at.ha_apds_projectile	misc
+entity-other	cbc_at:ha_apdsfs_projectile	entity.cbc_at.ha_apdsfs_projectile	misc
+entity-other	cbc_at:ha_he_projectile	entity.cbc_at.ha_he_projectile	misc
+entity-other	cbc_at:ha_heat_copper_ray	entity.cbc_at.ha_heat_copper_ray	misc
+entity-other	cbc_at:ha_heat_projectile	entity.cbc_at.ha_heat_projectile	misc
+entity-other	cbc_at:ha_hef_projectile	entity.cbc_at.ha_hef_projectile	misc
+entity-other	cbc_at:ha_smoke_projectile	entity.cbc_at.ha_smoke_projectile	misc
+entity-other	cbc_at:he_projectile	entity.cbc_at.he_projectile	misc
+entity-other	cbc_at:he_rocket	entity.cbc_at.he_rocket	misc
+entity-other	cbc_at:hei_projectile	entity.cbc_at.hei_projectile	misc
+entity-other	cbc_at:hei_rocket	entity.cbc_at.hei_rocket	misc
+entity-other	cbc_at:medium_ap_rocket	entity.cbc_at.medium_ap_rocket	misc
+entity-other	cbc_at:medium_he_rocket	entity.cbc_at.medium_he_rocket	misc
+entity-other	cbc_at:medium_heat_rocket	entity.cbc_at.medium_heat_rocket	misc
+entity-other	cbc_at:medium_hef_rocket	entity.cbc_at.medium_hef_rocket	misc
+item	cbc_at:ap_rocket_item	AP Rocket
+item	cbc_at:apds_item	Armor Piercing Discarding Sabot (APDS) Autocannon Round		recipe crafting_shaped×1 [cbc_at:munition/autocannon/apds_item]
+item	cbc_at:apdsfs_item	Armor Piercing Discarding Sabot Fin Stabilised (APDSFS) Autocannon Round		recipe crafting_shaped×1 [cbc_at:munition/autocannon/apdsfs_item]
+item	cbc_at:armor_piercing_cartridge	Charged AP Shot
+item	cbc_at:armor_piercing_caseless	Caseless AP Shot
+item	cbc_at:armor_piercing_shell_cartridge	Charged AP Shell
+item	cbc_at:armor_piercing_shell_caseless	Caseless AP Shell
+item	cbc_at:autocannon_muzzle_brake_mould	Autocannon Muzzle Brake Cast Mould		recipe create:cutting×1 [cbc_at:cutting/autocannon_muzzle_brake_cast_mould]
+item	cbc_at:autocannon_silencer_mould	Autocannon Suppressor Cast Mould		recipe create:cutting×1 [cbc_at:cutting/autocannon_silencer_cast_mould]
+item	cbc_at:bronze_autocannon_muzzle_brake	Bronze Autocannon Muzzle Brake
+item	cbc_at:bronze_autocannon_silencer	Bronze Autocannon Suppressor
+item	cbc_at:bronze_fume_extractor	Bronze Fume Extractor
+item	cbc_at:bronze_heavy_autocannon_barrel	Bronze Heavy Autocannon Barrel
+item	cbc_at:bronze_heavy_autocannon_breech	Bronze Heavy Autocannon Breech
+item	cbc_at:bronze_heavy_autocannon_muzzle_brake	Bronze Heavy Autocannon Muzzle Brake
+item	cbc_at:bronze_heavy_autocannon_qfbreech	Bronze Heavy Autocannon Manual Breech
+item	cbc_at:bronze_heavy_autocannon_recoil_spring	Bronze Heavy Autocannon Recoil Spring
+item	cbc_at:bronze_heavy_autocannon_silencer	Bronze Heavy Autocannon Suppressor
+item	cbc_at:bronze_muzzle_brake	Bronze Muzzle Brake
+item	cbc_at:bronze_rifled_barrel	Bronze Rifled Barrel
+item	cbc_at:bronze_rocket_pod_breech	Bronze Rocket Pod Breech
+item	cbc_at:bronze_rocket_pod_rail	Bronze Rocket Pod
+item	cbc_at:bronze_silencer	Bronze Suppressor
+item	cbc_at:bronze_twin_autocannon_barrel	Bronze Twin Autocannon Barrel
+item	cbc_at:bronze_twin_autocannon_breech	Bronze Twin Autocannon Breech
+item	cbc_at:bronze_twin_autocannon_muzzle_brake	Bronze Twin Autocannon Muzzle Brake
+item	cbc_at:bronze_twin_autocannon_recoil_spring	Bronze Twin Autocannon Recoil Spring
+item	cbc_at:bronze_twin_autocannon_silencer	Bronze Twin Autocannon Suppressor
+item	cbc_at:bronze_vert_twin_autocannon_barrel	Bronze Vertical Twin Autocannon Barrel
+item	cbc_at:bronze_vert_twin_autocannon_breech	Bronze Vertical Twin Autocannon Breech
+item	cbc_at:bronze_vert_twin_autocannon_muzzle_brake	Bronze Vertical Twin Autocannon Muzzle Brake
+item	cbc_at:bronze_vert_twin_autocannon_recoil_spring	Bronze Vertical Twin Autocannon Recoil Spring
+item	cbc_at:bronze_vert_twin_autocannon_silencer	Bronze Vertical Twin Autocannon Suppressor
+item	cbc_at:built_up_nethersteel_rifled_barrel	Built Up Nethersteel Rifled Barrel
+item	cbc_at:built_up_nethersteel_silencer	Built Up Nethersteel Suppressor
+item	cbc_at:built_up_steel_rifled_barrel	Built Up Steel Rifled Barrel
+item	cbc_at:built_up_steel_silencer	Built Up Steel Suppressor
+item	cbc_at:cast_iron_autocannon_muzzle_brake	Cast Iron Autocannon Muzzle Brake
+item	cbc_at:cast_iron_autocannon_silencer	Cast Iron Autocannon Suppressor
+item	cbc_at:cast_iron_fume_extractor	Cast Iron Fume Extractor
+item	cbc_at:cast_iron_heavy_autocannon_barrel	Cast Iron Heavy Autocannon Barrel
+item	cbc_at:cast_iron_heavy_autocannon_breech	Cast Iron Heavy Autocannon Breech
+item	cbc_at:cast_iron_heavy_autocannon_muzzle_brake	Cast Iron Heavy Autocannon Muzzle Brake
+item	cbc_at:cast_iron_heavy_autocannon_qfbreech	Cast Iron Heavy Autocannon Manual Breech
+item	cbc_at:cast_iron_heavy_autocannon_recoil_spring	Cast Iron Heavy Autocannon Recoil Spring
+item	cbc_at:cast_iron_heavy_autocannon_silencer	Cast Iron Heavy Autocannon Suppressor
+item	cbc_at:cast_iron_muzzle_brake	Cast Iron Muzzle Brake
+item	cbc_at:cast_iron_rifled_barrel	Cast Iron Rifled Barrel
+item	cbc_at:cast_iron_rocket_pod_breech	Cast Iron Rocket Pod Breech
+item	cbc_at:cast_iron_rocket_pod_rail	Cast Iron Rocket Pod
+item	cbc_at:cast_iron_silencer	Cast Iron Suppressor
+item	cbc_at:cast_iron_twin_autocannon_barrel	Cast Iron Twin Autocannon Barrel
+item	cbc_at:cast_iron_twin_autocannon_breech	Cast Iron Twin Autocannon Breech
+item	cbc_at:cast_iron_twin_autocannon_muzzle_brake	Cast Iron Twin Autocannon Muzzle Brake
+item	cbc_at:cast_iron_twin_autocannon_recoil_spring	Cast Iron Twin Autocannon Recoil Spring
+item	cbc_at:cast_iron_twin_autocannon_silencer	Cast Iron Twin Autocannon Suppressor
+item	cbc_at:cast_iron_vert_twin_autocannon_barrel	Cast Iron Vertical Twin Autocannon Barrel
+item	cbc_at:cast_iron_vert_twin_autocannon_breech	Cast Iron Vertical Twin Autocannon Breech
+item	cbc_at:cast_iron_vert_twin_autocannon_muzzle_brake	Cast Iron Vertical Twin Autocannon Muzzle Brake
+item	cbc_at:cast_iron_vert_twin_autocannon_recoil_spring	Cast Iron Vertical Twin Autocannon Recoil Spring
+item	cbc_at:cast_iron_vert_twin_autocannon_silencer	Cast Iron Vertical Twin Autocannon Suppressor
+item	cbc_at:cluster	Cluster Munition
+item	cbc_at:cluster_cartridge	Charged Cluster Munition
+item	cbc_at:cluster_caseless	Caseless Cluster Munition
+item	cbc_at:creative_heavy_autocannon_ammo_box	Creative Heavy Autocannon Ammo Container
+item	cbc_at:flak_rocket_item	Flak Rocket
+item	cbc_at:fluid_shell_cartridge	Charged Fluid Shell
+item	cbc_at:fluid_shell_caseless	Caseless Fluid Shell
+item	cbc_at:fume_extractor_cast_mould	Fume Extractor Cast Mould		recipe create:cutting×1 [cbc_at:cutting/fume_extractor_cast_mould]
+item	cbc_at:grapeshot_cartridge	Charged Grapeshot		recipe crafting_shapeless×1 [cbc_at:munition/grapeshot_cartridge]
+item	cbc_at:grapeshot_caseless	Caseless Grapeshot		recipe crafting_shapeless×1 [cbc_at:munition/grapeshot_caseless]
+item	cbc_at:ha_ap_item	Armor Piercing (AP) Heavy Autocannon Round		recipe crafting_shaped×1 [cbc_at:munition/heavy_autocannon_munition/ha_ap_item]
+item	cbc_at:ha_apds_item	Armor Piercing Discarding Sabot (APDS) Heavy Autocannon Round		recipe crafting_shaped×1 [cbc_at:munition/heavy_autocannon_munition/ha_apds_item]
+item	cbc_at:ha_apdsfs_item	Armor Piercing Discarding Sabot Fin Stabilized (APDSFS) Heavy Autocannon Round		recipe crafting_shaped×1 [cbc_at:munition/heavy_autocannon_munition/ha_apdsfs_item]
+item	cbc_at:ha_he_item	High Explosive (HE) Heavy Autocannon Round		recipe crafting_shaped×1 [cbc_at:munition/heavy_autocannon_munition/ha_he_item]
+item	cbc_at:ha_heat_item	High Explosive Anti Tank (HEAT) Heavy Autocannon Round		recipe crafting_shaped×1 [cbc_at:munition/heavy_autocannon_munition/ha_heat_item]
+item	cbc_at:ha_hef_item	High Explosive Fragmentation (HE-F) Heavy Autocannon Round		recipe crafting_shaped×1 [cbc_at:munition/heavy_autocannon_munition/ha_hef_item]
+item	cbc_at:ha_smoke_item	Smoke Heavy Autocannon Round		recipe crafting_shaped×1 [cbc_at:munition/heavy_autocannon_munition/ha_smoke_item]
+item	cbc_at:he_item	High Explosive (HE) Autocannon Round		recipe crafting_shaped×1 [cbc_at:munition/autocannon/he_item]
+item	cbc_at:he_rocket_item	HE Rocket
+item	cbc_at:heavy_autocannon_ammo_box	Heavy Autocannon Ammo Container		recipe crafting_shaped×1 [cbc_at:munition/heavy_autocannon_munition/heavy_autocannon_ammo_box]
+item	cbc_at:heavy_autocannon_barrel_mould	Heavy Autocannon Barrel Cast Mould		recipe create:cutting×1 [cbc_at:cutting/heavy_autocannon_barrel_cast_mould]
+item	cbc_at:heavy_autocannon_breech_mould	Heavy Autocannon Breech Cast Mould		recipe create:cutting×1 [cbc_at:cutting/heavy_autocannon_breech_cast_mould]
+item	cbc_at:heavy_autocannon_cartridge	Heavy Autocannon Cartridge
+item	cbc_at:heavy_autocannon_empty_cartridge	Empty Heavy Autocannon Cartridge		recipe crafting_shaped×1 [cbc_at:munition/heavy_autocannon_munition/heavy_autocannon_empty_cartridge]
+item	cbc_at:heavy_autocannon_muzzle_brake_mould	Heavy Autocannon Muzzle Brake Cast Mould		recipe create:cutting×1 [cbc_at:cutting/heavy_autocannon_muzzle_brake_cast_mould]
+item	cbc_at:heavy_autocannon_qfbreech_mould	Heavy Autocannon Manual Breech Cast Mould		recipe create:cutting×1 [cbc_at:cutting/heavy_autocannon_qfbreech_cast_mould]
+item	cbc_at:heavy_autocannon_recoil_spring_mould	Heavy Autocannon Recoil Spring Cast Mould		recipe create:cutting×1 [cbc_at:cutting/heavy_autocannon_recoil_spring_cast_mould]
+item	cbc_at:heavy_autocannon_silencer_mould	Heavy Autocannon Suppressor Cast Mould		recipe create:cutting×1 [cbc_at:cutting/heavy_autocannon_silencer_cast_mould]
+item	cbc_at:hei_item	High Explosive Incendiary (HE-I) Autocannon Round		recipe crafting_shaped×1 [cbc_at:munition/autocannon/hei_item]
+item	cbc_at:hei_rocket_item	HEI Rocket
+item	cbc_at:high_explosive_cartridge	Charged HE Shell
+item	cbc_at:high_explosive_caseless	Caseless HE Shell
+item	cbc_at:medium_ap_rocket_item	Medium AP Rocket
+item	cbc_at:medium_he_rocket_item	Medium HE Rocket
+item	cbc_at:medium_heat_rocket_item	Medium HEAT Rocket
+item	cbc_at:medium_hef_rocket_item	Medium HEF Rocket
+item	cbc_at:muzzle_brake_cast_mould	Muzzle Brake Cast Mould		recipe create:cutting×1 [cbc_at:cutting/muzzle_brake_cast_mould]
+item	cbc_at:nethersteel_fume_extractor	Nethersteel Fume Extractor
+item	cbc_at:nethersteel_muzzle_brake	Nethersteel Muzzle Brake
+item	cbc_at:nethersteel_rifled_barrel	Nethersteel Rifled Barrel
+item	cbc_at:nethersteel_silencer	Nethersteel Suppressor
+item	cbc_at:rifled_barrel_cast_mould	Rifled Barrel Cast Mould		recipe create:cutting×1 [cbc_at:cutting/rifled_barrel_cast_mould]
+item	cbc_at:rocket_pod_breech_mould	Rocket Pod Breech Cast Mould
+item	cbc_at:rocket_pod_rail_mould	Rocket Pod Cast Mould
+item	cbc_at:shrapnel_cartridge	Charged Shrapnel Shell
+item	cbc_at:shrapnel_caseless	Caselesss Shrapnel Shell
+item	cbc_at:silencer_cast_mould	Suppressor Cast Mould		recipe create:cutting×1 [cbc_at:cutting/silencer_cast_mould]
+item	cbc_at:smoke_cartridge	Charged Smoke Shell
+item	cbc_at:smoke_caseless	Caseless Smoke Shell
+item	cbc_at:solid_cartridge	Charged Solid Shot
+item	cbc_at:solid_caseless	Caseless Solid Shot
+item	cbc_at:steel_autocannon_muzzle_brake	Steel Autocannon Muzzle Brake
+item	cbc_at:steel_autocannon_silencer	Steel Autocannon Suppressor
+item	cbc_at:steel_fume_extractor	Steel Fume Extractor
+item	cbc_at:steel_heavy_autocannon_barrel	Steel Heavy Autocannon Barrel
+item	cbc_at:steel_heavy_autocannon_breech	Steel Heavy Autocannon Breech
+item	cbc_at:steel_heavy_autocannon_muzzle_brake	Steel Heavy Autocannon Muzzle Brake
+item	cbc_at:steel_heavy_autocannon_qfbreech	Steel Heavy Autocannon Manual Breech
+item	cbc_at:steel_heavy_autocannon_recoil_spring	Steel Heavy Autocannon Recoil Spring
+item	cbc_at:steel_heavy_autocannon_silencer	Steel Heavy Autocannon Suppressor
+item	cbc_at:steel_muzzle_brake	Steel Muzzle Brake
+item	cbc_at:steel_rifled_barrel	Steel Rifled Barrel
+item	cbc_at:steel_rocket_pod_breech	Steel Rocket Pod Breech
+item	cbc_at:steel_rocket_pod_rail	Steel Rocket Pod
+item	cbc_at:steel_silencer	Steel Suppressor
+item	cbc_at:steel_twin_autocannon_barrel	Steel Twin Autocannon Barrel
+item	cbc_at:steel_twin_autocannon_breech	Steel Twin Autocannon Breech
+item	cbc_at:steel_twin_autocannon_muzzle_brake	Steel Twin Autocannon Muzzle Brake
+item	cbc_at:steel_twin_autocannon_recoil_spring	Steel Twin Autocannon Recoil Spring
+item	cbc_at:steel_twin_autocannon_silencer	Steel Twin Autocannon Suppressor
+item	cbc_at:steel_vert_twin_autocannon_barrel	Steel Vertical Twin Autocannon Barrel
+item	cbc_at:steel_vert_twin_autocannon_breech	Steel Vertical Twin Autocannon Breech
+item	cbc_at:steel_vert_twin_autocannon_muzzle_brake	Steel Vertical Twin Autocannon Muzzle Brake
+item	cbc_at:steel_vert_twin_autocannon_recoil_spring	Steel Vertical Twin Autocannon Recoil Spring
+item	cbc_at:steel_vert_twin_autocannon_silencer	Steel Vertical Twin Autocannon Suppressor
+item	cbc_at:twin_autocannon_barrel_mould	Twin Autocannon Barrel Cast Mould
+item	cbc_at:twin_autocannon_breech_mould	Twin Autocannon Breech Cast Mould		recipe create:cutting×1 [cbc_at:cutting/twin_autocannon_breech_cast_mould]
+item	cbc_at:twin_autocannon_muzzle_brake_mould	Twin Autocannon Muzzle Brake Cast Mould		recipe create:cutting×1 [cbc_at:cutting/twin_autocannon_muzzle_brake_cast_mould]
+item	cbc_at:twin_autocannon_recoil_spring_mould	Twin Autocannon Recoil Spring Cast Mould		recipe create:cutting×1 [cbc_at:cutting/twin_autocannon_recoil_spring_cast_mould]
+item	cbc_at:twin_autocannon_silencer_mould	Twin Autocannon Suppressor Cast Mould		recipe create:cutting×1 [cbc_at:cutting/twin_autocannon_silencer_cast_mould]
+item	cbc_at:unbored_bronze_autocannon_muzzle_brake	Unbored Bronze Autocannon Muzzle Brake
+item	cbc_at:unbored_bronze_autocannon_silencer	Unbored Bronze Autocannon Suppressor
+item	cbc_at:unbored_bronze_fume_extractor	Unbored Bronze Fume Extractor
+item	cbc_at:unbored_bronze_heavy_autocannon_barrel	Unbored Bronze Heavy Autocannon Barrel
+item	cbc_at:unbored_bronze_heavy_autocannon_breech	Unbored Bronze Heavy Autocannon Breech
+item	cbc_at:unbored_bronze_heavy_autocannon_muzzle_brake	Unbored Bronze Heavy Autocannon Muzzle Brake
+item	cbc_at:unbored_bronze_heavy_autocannon_qfbreech	Unbored Bronze Heavy Autocannon Manual Breech
+item	cbc_at:unbored_bronze_heavy_autocannon_recoil_spring	Unbored Bronze Heavy Autocannon Recoil Spring
+item	cbc_at:unbored_bronze_heavy_autocannon_silencer	Unbored Bronze Heavy Autocannon Suppressor
+item	cbc_at:unbored_bronze_muzzle_brake	Unbored Bronze Muzzle Brake
+item	cbc_at:unbored_bronze_rifled_barrel	Unbored Bronze Rifled Barrel
+item	cbc_at:unbored_bronze_rocket_pod_breech	Unbored Bronze Rocket Pod Breech
+item	cbc_at:unbored_bronze_rocket_pod_rail	Unbored Bronze Rocket Pod
+item	cbc_at:unbored_bronze_silencer	Unbored Bronze Suppressor
+item	cbc_at:unbored_bronze_twin_autocannon_barrel	Unbored Bronze Twin Autocannon Barrel
+item	cbc_at:unbored_bronze_twin_autocannon_breech	Unbored Bronze Twin Autocannon Breech
+item	cbc_at:unbored_bronze_twin_autocannon_muzzle_brake	Unbored Bronze Twin Autocannon Muzzle Brake
+item	cbc_at:unbored_bronze_twin_autocannon_recoil_spring	Unbored Bronze Twin Autocannon Recoil Spring
+item	cbc_at:unbored_bronze_twin_autocannon_silencer	Unbored Bronze Twin Autocannon Suppressor
+item	cbc_at:unbored_bronze_vert_twin_autocannon_barrel	Unbored Bronze Vertical Twin Autocannon Barrel
+item	cbc_at:unbored_bronze_vert_twin_autocannon_breech	Unbored Bronze Vertical Twin Autocannon Breech
+item	cbc_at:unbored_bronze_vert_twin_autocannon_muzzle_brake	Unbored Bronze Vertical Twin Autocannon Muzzle Brake
+item	cbc_at:unbored_bronze_vert_twin_autocannon_recoil_spring	Unbored Bronze Vertical Twin Autocannon Recoil Spring
+item	cbc_at:unbored_bronze_vert_twin_autocannon_silencer	Unbored Bronze Vertical Twin Autocannon Suppressor
+item	cbc_at:unbored_cast_iron_autocannon_muzzle_brake	Unbored Cast Iron Autocannon Muzzle Brake
+item	cbc_at:unbored_cast_iron_autocannon_silencer	Unbored Cast Iron Autocannon Suppressor
+item	cbc_at:unbored_cast_iron_fume_extractor	Unbored Cast Iron Fume Extractor
+item	cbc_at:unbored_cast_iron_heavy_autocannon_barrel	Unbored Cast Iron Heavy Autocannon Barrel
+item	cbc_at:unbored_cast_iron_heavy_autocannon_breech	Unbored Cast Iron Heavy Autocannon Breech
+item	cbc_at:unbored_cast_iron_heavy_autocannon_muzzle_brake	Unbored Cast Iron Heavy Autocannon Muzzle Brake
+item	cbc_at:unbored_cast_iron_heavy_autocannon_qfbreech	Unbored Cast Iron Heavy Autocannon Manual Breech
+item	cbc_at:unbored_cast_iron_heavy_autocannon_recoil_spring	Unbored Cast Iron Heavy Autocannon Recoil Spring
+item	cbc_at:unbored_cast_iron_heavy_autocannon_silencer	Unbored Cast Iron Heavy Autocannon Suppressor
+item	cbc_at:unbored_cast_iron_muzzle_brake	Unbored Cast Iron Muzzle Brake
+item	cbc_at:unbored_cast_iron_rifled_barrel	Unbored Cast Iron Rifled Barrel
+item	cbc_at:unbored_cast_iron_rocket_pod_breech	Unbored Cast Iron Rocket Pod Breech
+item	cbc_at:unbored_cast_iron_rocket_pod_rail	Unbored Cast Iron Rocket Pod
+item	cbc_at:unbored_cast_iron_silencer	Unbored Cast Iron Suppressor
+item	cbc_at:unbored_cast_iron_twin_autocannon_barrel	Unbored Cast Iron Twin Autocannon Barrel
+item	cbc_at:unbored_cast_iron_twin_autocannon_breech	Unbored Cast Iron Twin Autocannon Breech
+item	cbc_at:unbored_cast_iron_twin_autocannon_muzzle_brake	Unbored Cast Iron Twin Autocannon Muzzle Brake
+item	cbc_at:unbored_cast_iron_twin_autocannon_recoil_spring	Unbored Cast Iron Twin Autocannon Recoil Spring
+item	cbc_at:unbored_cast_iron_twin_autocannon_silencer	Unbored Cast Iron Twin Autocannon Suppressor
+item	cbc_at:unbored_cast_iron_vert_twin_autocannon_barrel	Unbored Cast Iron Vertical Twin Autocannon Barrel
+item	cbc_at:unbored_cast_iron_vert_twin_autocannon_breech	Unbored Cast Iron Vertical Twin Autocannon Breech
+item	cbc_at:unbored_cast_iron_vert_twin_autocannon_muzzle_brake	Unbored Cast Iron Vertical Twin Autocannon Muzzle Brake
+item	cbc_at:unbored_cast_iron_vert_twin_autocannon_recoil_spring	Unbored Cast Iron Vertical Twin Autocannon Recoil Spring
+item	cbc_at:unbored_cast_iron_vert_twin_autocannon_silencer	Unbored Cast Iron Vertical Twin Autocannon Suppressor
+item	cbc_at:unbored_nethersteel_fume_extractor	Unbored Nethersteel Fume Extractor
+item	cbc_at:unbored_nethersteel_muzzle_brake	Unbored Nethersteel Muzzle Brake
+item	cbc_at:unbored_nethersteel_rifled_barrel	Unbored Nethersteel Rifled Barrel
+item	cbc_at:unbored_nethersteel_silencer	Unbored Nethersteel Suppressor
+item	cbc_at:unbored_steel_autocannon_muzzle_brake	Unbored Steel Autocannon Muzzle Brake
+item	cbc_at:unbored_steel_autocannon_silencer	Unbored Steel Autocannon Suppressor
+item	cbc_at:unbored_steel_fume_extractor	Unbored Steel Fume Extractor
+item	cbc_at:unbored_steel_heavy_autocannon_barrel	Unbored Steel Heavy Autocannon Barrel
+item	cbc_at:unbored_steel_heavy_autocannon_breech	Unbored Steel Heavy Autocannon Breech
+item	cbc_at:unbored_steel_heavy_autocannon_muzzle_brake	Unbored Steel Heavy Autocannon Muzzle Brake
+item	cbc_at:unbored_steel_heavy_autocannon_qfbreech	Unbored Steel Heavy Autocannon Manual Breech
+item	cbc_at:unbored_steel_heavy_autocannon_recoil_spring	Unbored Steel Heavy Autocannon Recoil Spring
+item	cbc_at:unbored_steel_heavy_autocannon_silencer	Unbored Steel Heavy Autocannon Suppressor
+item	cbc_at:unbored_steel_muzzle_brake	Unbored Steel Muzzle Brake
+item	cbc_at:unbored_steel_rifled_barrel	Unbored Steel Rifled Barrel
+item	cbc_at:unbored_steel_rocket_pod_breech	Unbored Steel Rocket Pod Breech
+item	cbc_at:unbored_steel_rocket_pod_rail	Unbored Steel Rocket Pod
+item	cbc_at:unbored_steel_silencer	Unbored Steel Suppressor
+item	cbc_at:unbored_steel_twin_autocannon_barrel	Unbored Steel Twin Autocannon Barrel
+item	cbc_at:unbored_steel_twin_autocannon_breech	Unbored Steel Twin Autocannon Breech
+item	cbc_at:unbored_steel_twin_autocannon_muzzle_brake	Unbored Steel Twin Autocannon Muzzle Brake
+item	cbc_at:unbored_steel_twin_autocannon_recoil_spring	Unbored Steel Twin Autocannon Recoil Spring
+item	cbc_at:unbored_steel_twin_autocannon_silencer	Unbored Steel Twin Autocannon Suppressor
+item	cbc_at:unbored_steel_vert_twin_autocannon_barrel	Unbored Steel Vertical Twin Autocannon Barrel
+item	cbc_at:unbored_steel_vert_twin_autocannon_breech	Unbored Steel Vertical Twin Autocannon Breech
+item	cbc_at:unbored_steel_vert_twin_autocannon_muzzle_brake	Unbored Steel Vertical Twin Autocannon Muzzle Brake
+item	cbc_at:unbored_steel_vert_twin_autocannon_recoil_spring	Unbored Steel Vertical Twin Autocannon Recoil Spring
+item	cbc_at:unbored_steel_vert_twin_autocannon_silencer	Unbored Steel Vertical Twin Autocannon Suppressor
+item	cbc_at:vert_twin_autocannon_barrel_mould	Vertical Twin Autocannon Barrel Cast Mould		recipe create:cutting×1 [cbc_at:cutting/vert_twin_autocannon_barrel_cast_mould]
+item	cbc_at:vert_twin_autocannon_breech_mould	Vertical Twin Autocannon Breech Cast Mould		recipe create:cutting×1 [cbc_at:cutting/vert_twin_autocannon_breech_cast_mould]
+item	cbc_at:vert_twin_autocannon_muzzle_brake_mould	Vertical Twin Autocannon Muzzle Brake Cast Mould		recipe create:cutting×1 [cbc_at:cutting/vert_twin_autocannon_muzzle_brake_cast_mould]
+item	cbc_at:vert_twin_autocannon_recoil_spring_mould	Vertical Twin Autocannon Recoil Spring Cast Mould		recipe create:cutting×1 [cbc_at:cutting/vert_twin_autocannon_recoil_spring_cast_mould]
+item	cbc_at:vert_twin_autocannon_silencer_mould	Vertical Twin Autocannon Suppressor Cast Mould		recipe create:cutting×1 [cbc_at:cutting/vert_twin_autocannon_silencer_cast_mould]
+item	cbc_at:wrought_iron_medium_rocket_rail	Wrought Iron Rocket Rail		recipe crafting_shaped×1 [cbc_at:medium_rocket_rail]
+item	cbc_at:wrought_iron_medium_rocket_rail_breech	Wrought Iron Rocket Rail End		recipe crafting_shaped×1 [cbc_at:medium_rocket_rail_breech]

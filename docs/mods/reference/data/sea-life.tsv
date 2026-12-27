@@ -1,0 +1,139 @@
+kind	id	name	stats	obtain	used_in
+entity	sealife:anchovy	Anchovy	water_ambient, health 3	spawns in 4 biomes: minecraft:cold_ocean, minecraft:deep_ocean, minecraft:frozen_ocean (+1)	loot sealife:entities/anchovy
+entity	sealife:angelfish	Angelfish	water_ambient, health 3	spawns in 31 biomes: ars_elemental:cascading_forest, ars_elemental:flourishing_forest, biomeswevegone:bayou (+28)	loot sealife:entities/angelfish
+entity	sealife:anglerfish	Anglerfish	water_ambient, health 4	spawns in 1 biomes: minecraft:deep_ocean	loot sealife:entities/anglerfish
+entity	sealife:bass	Bass	water_ambient, health 2	spawns in 99 biomes: ars_elemental:blazing_forest, ars_elemental:cascading_forest, ars_elemental:flashing_forest (+96)	loot sealife:entities/bass
+entity	sealife:blue_tang	Blue Tang	water_ambient, health 3	spawns in 3 biomes: minecraft:deep_lukewarm_ocean, minecraft:lukewarm_ocean, minecraft:warm_ocean	loot sealife:entities/blue_tang
+entity	sealife:bowfin	Bowfin	water_ambient, health 4	spawns in 16 biomes: ars_elemental:cascading_forest, biomeswevegone:bayou, biomeswevegone:cypress_swamplands (+13)	loot sealife:entities/bowfin
+entity	sealife:butterflyfish	Butterflyfish	water_ambient, health 3	spawns in 3 biomes: minecraft:deep_lukewarm_ocean, minecraft:lukewarm_ocean, minecraft:warm_ocean	loot sealife:entities/butterflyfish
+entity	sealife:carp	Carp	water_ambient, health 2	spawns in 98 biomes: ars_elemental:blazing_forest, ars_elemental:cascading_forest, ars_elemental:flashing_forest (+95)	loot sealife:entities/carp
+entity	sealife:catfish	Catfish	water_ambient, health 4	spawns in 16 biomes: ars_elemental:cascading_forest, biomeswevegone:bayou, biomeswevegone:cypress_swamplands (+13)	loot sealife:entities/catfish
+entity	sealife:chub	Chub	water_ambient, health 3	spawns in 59 biomes: ars_elemental:blazing_forest, ars_elemental:cascading_forest, ars_elemental:flashing_forest (+56)	loot sealife:entities/chub
+entity	sealife:damselfish	Damselfish	water_ambient, health 3	spawns in 3 biomes: minecraft:deep_lukewarm_ocean, minecraft:lukewarm_ocean, minecraft:warm_ocean	loot sealife:entities/damselfish
+entity	sealife:electric_ray	Electric Ray	water_ambient, health 6	spawns in 5 biomes: minecraft:deep_lukewarm_ocean, minecraft:deep_ocean, minecraft:lukewarm_ocean (+2)	loot sealife:entities/electric_ray
+entity	sealife:goldfish	Goldfish	water_ambient, health 3	spawns in 85 biomes: ars_elemental:blazing_forest, ars_elemental:cascading_forest, ars_elemental:flashing_forest (+82)	loot sealife:entities/goldfish
+entity	sealife:koi	Koi	water_ambient, health 2	spawns in 86 biomes: ars_elemental:blazing_forest, ars_elemental:cascading_forest, ars_elemental:flashing_forest (+83)	loot sealife:entities/koi
+entity	sealife:lamprey	Lamprey	water_ambient, health 3	spawns in 4 biomes: minecraft:cold_ocean, minecraft:deep_ocean, minecraft:ocean (+1)	loot sealife:entities/lamprey
+entity	sealife:lungfish	Lungfish	water_ambient, health 4	spawns in 31 biomes: ars_elemental:cascading_forest, ars_elemental:flourishing_forest, biomeswevegone:bayou (+28)	loot sealife:entities/lungfish
+entity	sealife:manta_ray	Manta Ray	water_creature, health 8	spawns in 5 biomes: minecraft:deep_lukewarm_ocean, minecraft:deep_ocean, minecraft:lukewarm_ocean (+2)	loot sealife:entities/manta_ray
+entity	sealife:minnow	Minnow	water_ambient, health 3	spawns in 85 biomes: ars_elemental:blazing_forest, ars_elemental:cascading_forest, ars_elemental:flashing_forest (+82)	loot sealife:entities/minnow
+entity	sealife:neon_tetra	Neon Tetra	water_ambient, health 3	spawns in 31 biomes: ars_elemental:cascading_forest, ars_elemental:flourishing_forest, biomeswevegone:bayou (+28)	loot sealife:entities/neon_tetra
+entity	sealife:northern_pike	Northern Pike	water_ambient, health 3	spawns in 28 biomes: biomeswevegone:frosted_taiga, biomeswevegone:maple_taiga, minecraft:frozen_river (+25)	loot sealife:entities/northern_pike
+entity	sealife:perch	Perch	water_ambient, health 2	spawns in 85 biomes: ars_elemental:blazing_forest, ars_elemental:cascading_forest, ars_elemental:flashing_forest (+82)	loot sealife:entities/perch
+entity	sealife:pickerel	Pickerel	water_ambient, health 3	spawns in 73 biomes: ars_elemental:blazing_forest, ars_elemental:cascading_forest, ars_elemental:flashing_forest (+70)	loot sealife:entities/pickerel
+entity	sealife:piranha	Piranha	monster, health 6, damage 4	spawns in 31 biomes: ars_elemental:cascading_forest, ars_elemental:flourishing_forest, biomeswevegone:bayou (+28)	loot sealife:entities/piranha
+entity	sealife:pupfish	Pupfish	water_ambient, health 3	spawns in 4 biomes: minecraft:desert, minecraft:river, minecraft:savanna (+1)	loot sealife:entities/pupfish
+entity	sealife:sardine	Sardine	water_ambient, health 3	spawns in 3 biomes: minecraft:cold_ocean, minecraft:deep_ocean, minecraft:ocean	loot sealife:entities/sardine
+entity	sealife:siamese_fighting_fish	Siamese Fighting Fish	water_ambient, health 3	spawns in 31 biomes: ars_elemental:cascading_forest, ars_elemental:flourishing_forest, biomeswevegone:bayou (+28)	loot sealife:entities/siamese_fighting_fish
+entity	sealife:silver_stripe_blaasop	Silver-Stripe Blaasop	water_ambient, health 3	spawns in 2 biomes: minecraft:cold_ocean, minecraft:frozen_ocean	loot sealife:entities/silver_stripe_blaasop
+entity	sealife:stingray	Stingray	water_ambient, health 6	spawns in 5 biomes: minecraft:deep_lukewarm_ocean, minecraft:deep_ocean, minecraft:lukewarm_ocean (+2)	loot sealife:entities/stingray
+entity	sealife:trout	Trout	water_ambient, health 3	spawns in 31 biomes: biomeswevegone:frosted_taiga, biomeswevegone:maple_taiga, minecraft:frozen_river (+28)	loot sealife:entities/trout
+entity	sealife:tuna	Tuna	water_ambient, health 4	spawns in 5 biomes: minecraft:deep_lukewarm_ocean, minecraft:deep_ocean, minecraft:lukewarm_ocean (+2)	loot sealife:entities/tuna
+entity	sealife:walleye	Walleye	water_ambient, health 3	spawns in 26 biomes: biomeswevegone:frosted_taiga, biomeswevegone:maple_taiga, minecraft:meadow (+23)	loot sealife:entities/walleye
+entity	sealife:whitemargin_stargazer	Whitemargin Stargazer	water_ambient, health 2	spawns in 3 biomes: minecraft:deep_lukewarm_ocean, minecraft:lukewarm_ocean, minecraft:warm_ocean	loot sealife:entities/whitemargin_stargazer
+item	sealife:anchovy	Anchovy	nutrition 1, saturation 0.2	loot dungeons_arise:chests/illager_corsair/illager_corsair_supply, dungeons_arise:chests/illager_galley/illager_galley_supply, dungeons_arise:chests/monastery/monastery_barrels (+7)	11: ars_unification:crush/oritech/pulverizer/biobasic, farmers_spell:alchemist_cooking/glutton_hotchpotch (+9)
+item	sealife:anchovy_bucket	Bucket of Anchovy
+item	sealife:anchovy_spawn_egg	Anchovy Spawn Egg
+item	sealife:angelfish	Angelfish	nutrition 2, saturation 0.4	loot dungeons_arise:chests/illager_corsair/illager_corsair_supply, dungeons_arise:chests/illager_galley/illager_galley_supply, dungeons_arise:chests/monastery/monastery_barrels (+7)	11: ars_unification:crush/oritech/pulverizer/biobasic, farmers_spell:alchemist_cooking/glutton_hotchpotch (+9)
+item	sealife:angelfish_bucket	Bucket of Angelfish
+item	sealife:angelfish_spawn_egg	Angelfish Spawn Egg
+item	sealife:anglerfish	Anglerfish	nutrition 2, saturation 0.4	loot dungeons_arise:chests/illager_corsair/illager_corsair_supply, dungeons_arise:chests/illager_galley/illager_galley_supply, dungeons_arise:chests/monastery/monastery_barrels (+7)	11: ars_unification:crush/oritech/pulverizer/biobasic, farmers_spell:alchemist_cooking/glutton_hotchpotch (+9)
+item	sealife:anglerfish_bucket	Bucket of Anglerfish
+item	sealife:anglerfish_spawn_egg	Anglerfish Spawn Egg
+item	sealife:bass	Bass	nutrition 3, saturation 0.6	loot dungeons_arise:chests/illager_corsair/illager_corsair_supply, dungeons_arise:chests/illager_galley/illager_galley_supply, dungeons_arise:chests/monastery/monastery_barrels (+7)	11: ars_unification:crush/oritech/pulverizer/biobasic, farmers_spell:alchemist_cooking/glutton_hotchpotch (+9)
+item	sealife:bass_bucket	Bucket of Bass
+item	sealife:bass_spawn_egg	Bass Spawn Egg
+item	sealife:blue_tang	Blue Tang	nutrition 2, saturation 0.4	loot dungeons_arise:chests/illager_corsair/illager_corsair_supply, dungeons_arise:chests/illager_galley/illager_galley_supply, dungeons_arise:chests/monastery/monastery_barrels (+7)	11: ars_unification:crush/oritech/pulverizer/biobasic, farmers_spell:alchemist_cooking/glutton_hotchpotch (+9)
+item	sealife:blue_tang_bucket	Bucket of Blue Tang
+item	sealife:blue_tang_spawn_egg	Blue Tang Spawn Egg
+item	sealife:bowfin	Bowfin	nutrition 3, saturation 0.6	loot dungeons_arise:chests/illager_corsair/illager_corsair_supply, dungeons_arise:chests/illager_galley/illager_galley_supply, dungeons_arise:chests/monastery/monastery_barrels (+7)	11: ars_unification:crush/oritech/pulverizer/biobasic, farmers_spell:alchemist_cooking/glutton_hotchpotch (+9)
+item	sealife:bowfin_bucket	Bucket of Bowfin
+item	sealife:bowfin_spawn_egg	Bowfin Spawn Egg
+item	sealife:butterflyfish	Butterflyfish	nutrition 2, saturation 0.4	loot dungeons_arise:chests/illager_corsair/illager_corsair_supply, dungeons_arise:chests/illager_galley/illager_galley_supply, dungeons_arise:chests/monastery/monastery_barrels (+7)	11: ars_unification:crush/oritech/pulverizer/biobasic, farmers_spell:alchemist_cooking/glutton_hotchpotch (+9)
+item	sealife:butterflyfish_bucket	Bucket of Butterflyfish
+item	sealife:butterflyfish_spawn_egg	Butterflyfish Spawn Egg
+item	sealife:carp	Carp	nutrition 3, saturation 0.6	loot dungeons_arise:chests/illager_corsair/illager_corsair_supply, dungeons_arise:chests/illager_galley/illager_galley_supply, dungeons_arise:chests/monastery/monastery_barrels (+7)	11: ars_unification:crush/oritech/pulverizer/biobasic, farmers_spell:alchemist_cooking/glutton_hotchpotch (+9)
+item	sealife:carp_bucket	Bucket of Carp
+item	sealife:carp_spawn_egg	Carp Spawn Egg
+item	sealife:catfish	Catfish	nutrition 3, saturation 0.6	loot dungeons_arise:chests/illager_corsair/illager_corsair_supply, dungeons_arise:chests/illager_galley/illager_galley_supply, dungeons_arise:chests/monastery/monastery_barrels (+7)	11: ars_unification:crush/oritech/pulverizer/biobasic, farmers_spell:alchemist_cooking/glutton_hotchpotch (+9)
+item	sealife:catfish_bucket	Bucket of Catfish
+item	sealife:catfish_spawn_egg	Catfish Spawn Egg
+item	sealife:chub	Chub	nutrition 3, saturation 0.6	loot dungeons_arise:chests/illager_corsair/illager_corsair_supply, dungeons_arise:chests/illager_galley/illager_galley_supply, dungeons_arise:chests/monastery/monastery_barrels (+7)	11: ars_unification:crush/oritech/pulverizer/biobasic, farmers_spell:alchemist_cooking/glutton_hotchpotch (+9)
+item	sealife:chub_bucket	Bucket of Chub
+item	sealife:chub_spawn_egg	Chub Spawn Egg
+item	sealife:damselfish	Damselfish	nutrition 1, saturation 0.2	loot dungeons_arise:chests/illager_corsair/illager_corsair_supply, dungeons_arise:chests/illager_galley/illager_galley_supply, dungeons_arise:chests/monastery/monastery_barrels (+7)	11: ars_unification:crush/oritech/pulverizer/biobasic, farmers_spell:alchemist_cooking/glutton_hotchpotch (+9)
+item	sealife:damselfish_bucket	Bucket of Damselfish
+item	sealife:damselfish_spawn_egg	Damselfish Spawn Egg
+item	sealife:electric_ray	Electric Ray	nutrition 2, saturation 0.4	loot dungeons_arise:chests/illager_corsair/illager_corsair_supply, dungeons_arise:chests/illager_galley/illager_galley_supply, dungeons_arise:chests/monastery/monastery_barrels (+7)	11: ars_unification:crush/oritech/pulverizer/biobasic, farmers_spell:alchemist_cooking/glutton_hotchpotch (+9)
+item	sealife:electric_ray_bucket	Bucket of Electric Ray
+item	sealife:electric_ray_spawn_egg	Electric Ray Spawn Egg
+item	sealife:empty_can	Empty Can		loot minecraft:gameplay/fishing/junk	1: sealife:iron_nugget
+item	sealife:fish_bones	Fish Bones		loot minecraft:gameplay/fishing/junk	1: sealife:bone_meal
+item	sealife:fish_fingers	Fish Fingers	nutrition 11, saturation 22	recipe crafting_shapeless×1 [sealife:fish_fingers]	2: ars_unification:crush/oritech/pulverizer/biobasic, not_enough_glyphs:glyph_feed
+item	sealife:fish_fossil	Fish Fossil		loot minecraft:gameplay/fishing/treasure	1: sealife:coal
+item	sealife:fish_stew	Fish Stew	nutrition 7, saturation 8.4	recipe crafting_shapeless×1 [sealife:fish_stew]	2: ars_unification:crush/oritech/pulverizer/biobasic, not_enough_glyphs:glyph_feed
+item	sealife:fish_trap	Fish Trap		recipe crafting_shaped×1 [sealife:fish_trap]; mined sealife:fish_trap
+item	sealife:goldfish	Goldfish	nutrition 1, saturation 0.2	loot dungeons_arise:chests/illager_corsair/illager_corsair_supply, dungeons_arise:chests/illager_galley/illager_galley_supply, dungeons_arise:chests/monastery/monastery_barrels (+7)	11: ars_unification:crush/oritech/pulverizer/biobasic, farmers_spell:alchemist_cooking/glutton_hotchpotch (+9)
+item	sealife:goldfish_bucket	Bucket of Goldfish
+item	sealife:goldfish_spawn_egg	Goldfish Spawn Egg
+item	sealife:hatchery	Hatchery		recipe crafting_shaped×1 [sealife:hatchery]; mined sealife:hatchery
+item	sealife:koi	Koi	nutrition 2, saturation 0.4	loot dungeons_arise:chests/illager_corsair/illager_corsair_supply, dungeons_arise:chests/illager_galley/illager_galley_supply, dungeons_arise:chests/monastery/monastery_barrels (+7)	11: ars_unification:crush/oritech/pulverizer/biobasic, farmers_spell:alchemist_cooking/glutton_hotchpotch (+9)
+item	sealife:koi_bucket	Bucket of Koi
+item	sealife:koi_spawn_egg	Koi Spawn Egg
+item	sealife:lamprey	Lamprey	nutrition 3, saturation 0.6	loot dungeons_arise:chests/illager_corsair/illager_corsair_supply, dungeons_arise:chests/illager_galley/illager_galley_supply, dungeons_arise:chests/monastery/monastery_barrels (+7)	11: ars_unification:crush/oritech/pulverizer/biobasic, farmers_spell:alchemist_cooking/glutton_hotchpotch (+9)
+item	sealife:lamprey_bucket	Bucket of Lamprey
+item	sealife:lamprey_spawn_egg	Lamprey Spawn Egg
+item	sealife:lungfish	Lungfish	nutrition 2, saturation 0.4	loot dungeons_arise:chests/illager_corsair/illager_corsair_supply, dungeons_arise:chests/illager_galley/illager_galley_supply, dungeons_arise:chests/monastery/monastery_barrels (+7)	11: ars_unification:crush/oritech/pulverizer/biobasic, farmers_spell:alchemist_cooking/glutton_hotchpotch (+9)
+item	sealife:lungfish_bucket	Bucket of Lungfish
+item	sealife:lungfish_spawn_egg	Lungfish Spawn Egg
+item	sealife:manta_ray	Manta Ray	nutrition 3, saturation 0.6	loot dungeons_arise:chests/illager_corsair/illager_corsair_supply, dungeons_arise:chests/illager_galley/illager_galley_supply, dungeons_arise:chests/monastery/monastery_barrels (+7)	11: ars_unification:crush/oritech/pulverizer/biobasic, farmers_spell:alchemist_cooking/glutton_hotchpotch (+9)
+item	sealife:manta_ray_bucket	Bucket of Manta Ray
+item	sealife:manta_ray_spawn_egg	Manta Ray Spawn Egg
+item	sealife:minnow	Minnow	nutrition 1, saturation 0.2	loot dungeons_arise:chests/illager_corsair/illager_corsair_supply, dungeons_arise:chests/illager_galley/illager_galley_supply, dungeons_arise:chests/monastery/monastery_barrels (+7)	11: ars_unification:crush/oritech/pulverizer/biobasic, farmers_spell:alchemist_cooking/glutton_hotchpotch (+9)
+item	sealife:minnow_bucket	Bucket of Minnow
+item	sealife:minnow_spawn_egg	Minnow Spawn Egg
+item	sealife:neon_tetra	Neon Tetra	nutrition 1, saturation 0.2	loot dungeons_arise:chests/illager_corsair/illager_corsair_supply, dungeons_arise:chests/illager_galley/illager_galley_supply, dungeons_arise:chests/monastery/monastery_barrels (+7)	11: ars_unification:crush/oritech/pulverizer/biobasic, farmers_spell:alchemist_cooking/glutton_hotchpotch (+9)
+item	sealife:neon_tetra_bucket	Bucket of Neon Tetra
+item	sealife:neon_tetra_spawn_egg	Neon Tetra Spawn Egg
+item	sealife:northern_pike	Northern Pike	nutrition 3, saturation 0.6	loot dungeons_arise:chests/illager_corsair/illager_corsair_supply, dungeons_arise:chests/illager_galley/illager_galley_supply, dungeons_arise:chests/monastery/monastery_barrels (+7)	11: ars_unification:crush/oritech/pulverizer/biobasic, farmers_spell:alchemist_cooking/glutton_hotchpotch (+9)
+item	sealife:northern_pike_bucket	Bucket of Northern Pike
+item	sealife:northern_pike_spawn_egg	Northern Pike Spawn Egg
+item	sealife:old_boot	Old Boot		loot minecraft:gameplay/fishing/junk	1: sealife:leather
+item	sealife:perch	Perch	nutrition 3, saturation 0.6	loot dungeons_arise:chests/illager_corsair/illager_corsair_supply, dungeons_arise:chests/illager_galley/illager_galley_supply, dungeons_arise:chests/monastery/monastery_barrels (+7)	11: ars_unification:crush/oritech/pulverizer/biobasic, farmers_spell:alchemist_cooking/glutton_hotchpotch (+9)
+item	sealife:perch_bucket	Bucket of Perch
+item	sealife:perch_spawn_egg	Perch Spawn Egg
+item	sealife:pickerel	Pickerel	nutrition 3, saturation 0.6	loot dungeons_arise:chests/illager_corsair/illager_corsair_supply, dungeons_arise:chests/illager_galley/illager_galley_supply, dungeons_arise:chests/monastery/monastery_barrels (+7)	11: ars_unification:crush/oritech/pulverizer/biobasic, farmers_spell:alchemist_cooking/glutton_hotchpotch (+9)
+item	sealife:pickerel_bucket	Bucket of Pickerel
+item	sealife:pickerel_spawn_egg	Pickerel Spawn Egg
+item	sealife:piranha	Piranha	nutrition 2, saturation 0.4	loot dungeons_arise:chests/illager_corsair/illager_corsair_supply, dungeons_arise:chests/illager_galley/illager_galley_supply, dungeons_arise:chests/monastery/monastery_barrels (+7)	11: ars_unification:crush/oritech/pulverizer/biobasic, farmers_spell:alchemist_cooking/glutton_hotchpotch (+9)
+item	sealife:piranha_bucket	Bucket of Piranha
+item	sealife:piranha_spawn_egg	Piranha Spawn Egg
+item	sealife:pirate_treasure	Pirate Treasure		loot minecraft:gameplay/fishing/treasure
+item	sealife:pupfish	Pupfish	nutrition 1, saturation 0.2	loot dungeons_arise:chests/illager_corsair/illager_corsair_supply, dungeons_arise:chests/illager_galley/illager_galley_supply, dungeons_arise:chests/monastery/monastery_barrels (+7)	11: ars_unification:crush/oritech/pulverizer/biobasic, farmers_spell:alchemist_cooking/glutton_hotchpotch (+9)
+item	sealife:pupfish_bucket	Bucket of Pupfish
+item	sealife:pupfish_spawn_egg	Pupfish Spawn Egg
+item	sealife:sardine	Sardine	nutrition 1, saturation 0.2	loot dungeons_arise:chests/illager_corsair/illager_corsair_supply, dungeons_arise:chests/illager_galley/illager_galley_supply, dungeons_arise:chests/monastery/monastery_barrels (+7)	11: ars_unification:crush/oritech/pulverizer/biobasic, farmers_spell:alchemist_cooking/glutton_hotchpotch (+9)
+item	sealife:sardine_bucket	Bucket of Sardine
+item	sealife:sardine_spawn_egg	Sardine Spawn Egg
+item	sealife:sashimi	Sashimi	nutrition 5, saturation 5	recipe crafting_shapeless×1 [sealife:sashimi]	2: ars_unification:crush/oritech/pulverizer/biobasic, not_enough_glyphs:glyph_feed
+item	sealife:siamese_fighting_fish	Siamese Fighting Fish	nutrition 1, saturation 0.2	loot dungeons_arise:chests/illager_corsair/illager_corsair_supply, dungeons_arise:chests/illager_galley/illager_galley_supply, dungeons_arise:chests/monastery/monastery_barrels (+7)	11: ars_unification:crush/oritech/pulverizer/biobasic, farmers_spell:alchemist_cooking/glutton_hotchpotch (+9)
+item	sealife:siamese_fighting_fish_bucket	Bucket of Siamese Fighting Fish
+item	sealife:siamese_fighting_fish_spawn_egg	Siamese Fighting Fish Spawn Egg
+item	sealife:silver_stripe_blaasop	Silver-Stripe Blaasop	nutrition 3, saturation 0.6	loot dungeons_arise:chests/illager_corsair/illager_corsair_supply, dungeons_arise:chests/illager_galley/illager_galley_supply, dungeons_arise:chests/monastery/monastery_barrels (+7)	11: ars_unification:crush/oritech/pulverizer/biobasic, farmers_spell:alchemist_cooking/glutton_hotchpotch (+9)
+item	sealife:silver_stripe_blaasop_bucket	Bucket of Silver-Stripe Blaasop
+item	sealife:silver_stripe_blaasop_spawn_egg	Silver-Stripe Blaasop Spawn Egg
+item	sealife:stingray	Stingray	nutrition 3, saturation 0.6	loot dungeons_arise:chests/illager_corsair/illager_corsair_supply, dungeons_arise:chests/illager_galley/illager_galley_supply, dungeons_arise:chests/monastery/monastery_barrels (+7)	11: ars_unification:crush/oritech/pulverizer/biobasic, farmers_spell:alchemist_cooking/glutton_hotchpotch (+9)
+item	sealife:stingray_bucket	Bucket of Stingray
+item	sealife:stingray_spawn_egg	Stingray Spawn Egg
+item	sealife:trout	Trout	nutrition 2, saturation 0.4	loot dungeons_arise:chests/illager_corsair/illager_corsair_supply, dungeons_arise:chests/illager_galley/illager_galley_supply, dungeons_arise:chests/monastery/monastery_barrels (+7)	11: ars_unification:crush/oritech/pulverizer/biobasic, farmers_spell:alchemist_cooking/glutton_hotchpotch (+9)
+item	sealife:trout_bucket	Bucket of Trout
+item	sealife:trout_spawn_egg	Trout Spawn Egg
+item	sealife:tuna	Tuna	nutrition 3, saturation 0.6	loot dungeons_arise:chests/illager_corsair/illager_corsair_supply, dungeons_arise:chests/illager_galley/illager_galley_supply, dungeons_arise:chests/monastery/monastery_barrels (+7)	11: ars_unification:crush/oritech/pulverizer/biobasic, farmers_spell:alchemist_cooking/glutton_hotchpotch (+9)
+item	sealife:tuna_bucket	Bucket of Tuna
+item	sealife:tuna_spawn_egg	Tuna Spawn Egg
+item	sealife:walleye	Walleye	nutrition 3, saturation 0.6	loot dungeons_arise:chests/illager_corsair/illager_corsair_supply, dungeons_arise:chests/illager_galley/illager_galley_supply, dungeons_arise:chests/monastery/monastery_barrels (+7)	11: ars_unification:crush/oritech/pulverizer/biobasic, farmers_spell:alchemist_cooking/glutton_hotchpotch (+9)
+item	sealife:walleye_bucket	Bucket of Walleye
+item	sealife:walleye_spawn_egg	Walleye Spawn Egg
+item	sealife:whitemargin_stargazer	Whitemargin Stargazer	nutrition 3, saturation 0.6	loot dungeons_arise:chests/illager_corsair/illager_corsair_supply, dungeons_arise:chests/illager_galley/illager_galley_supply, dungeons_arise:chests/monastery/monastery_barrels (+7)	11: ars_unification:crush/oritech/pulverizer/biobasic, farmers_spell:alchemist_cooking/glutton_hotchpotch (+9)
+item	sealife:whitemargin_stargazer_bucket	Bucket of Whitemargin Stargazer
+item	sealife:whitemargin_stargazer_spawn_egg	Whitemargin Stargazer Spawn Egg

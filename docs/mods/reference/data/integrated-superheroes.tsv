@@ -1,0 +1,56 @@
+kind	id	name	stats	obtain	used_in
+biome	integrated_superheroes:the_void	The Void	temperature 0.8	in integrated_superheroes:the_void	46 spawn rows
+dimension	integrated_superheroes:the_void		NoiseBasedChunkGenerator (3aaa3afb)     preset     = none     noise      = integrated_superheroes:the_void     features   = apotheosis(6), netherite_tweaks_luna(8), integrated_superheroes(4)	1 biomes
+effect	integrated_superheroes:jammed	Jammed
+effect	integrated_superheroes:soul_severed	Soul Severed
+entity	integrated_superheroes:swarm_squirrel	Swarm Squirrel	misc, health 30, damage 1
+entity	integrated_superheroes:variant	entity.integrated_superheroes.variant	monster, health 60, damage 6, armor 4
+entity	integrated_superheroes:witherstorm	Witherstorm	monster, health 12000, damage 20, armor 20
+entity-other	integrated_superheroes:fantastic_seat	entity.integrated_superheroes.fantastic_seat	misc
+entity-other	integrated_superheroes:kinetic_charge	Kinetic Charge	misc
+entity-other	integrated_superheroes:marvel_portal	entity.integrated_superheroes.marvel_portal	misc
+entity-other	integrated_superheroes:pruned_chunk	Pruned Reality	misc
+entity-other	integrated_superheroes:suit_missile	Suit Missile	misc
+item	integrated_superheroes:alien_blood	Alien Blood
+item	integrated_superheroes:black_adam_scarab	Scarab of Black Adam
+item	integrated_superheroes:bleeding_kyber_crystal	Bleeding Kyber Crystal
+item	integrated_superheroes:doombot_circuitry	Doombot Circuitry
+item	integrated_superheroes:imperial_durasteel	Imperial Durasteel
+item	integrated_superheroes:infinity_gauntlet	Infinity Gauntlet		recipe smithing_transform×1 [integrated_superheroes:infinity_gauntlet]
+item	integrated_superheroes:kryptonian_blood	Kryptonian Blood
+item	integrated_superheroes:latverian_sigil	Latverian Sigil
+item	integrated_superheroes:martian_blood	Martian Blood
+item	integrated_superheroes:mind_stone	Mind Stone
+item	integrated_superheroes:nano_gauntlet	Nano Gauntlet		recipe crafting_shaped×1 [integrated_superheroes:nano_gauntlet]	1: integrated_superheroes:infinity_gauntlet
+item	integrated_superheroes:power_stone	Power Stone		recipe stonecutting×1 [integrated_superheroes:infinity_stone/power_stone_from_orb_block]
+item	integrated_superheroes:reality_stone	Reality Stone		recipe stonecutting×1 [integrated_superheroes:infinity_stone/reality_stone_from_reality_block]	1: infinity_gauntlet:rr
+item	integrated_superheroes:soul_stone	Soul Stone			1: infinity_gauntlet:sor
+item	integrated_superheroes:space_stone	Space Stone		recipe crafting_shapeless×1, stonecutting×1 [integrated_superheroes:infinity_stone/space_stone_from_cube_block (+1)]	2: infinity_gauntlet:sr, marvel:tesseract
+item	integrated_superheroes:storm_command_block	Storm Command Block
+item	integrated_superheroes:syringe_absorption_anna_marie	Rogue Serum		recipe crafting_shapeless×1 [integrated_superheroes:syringe_absorption_anna_marie]
+item	integrated_superheroes:syringe_binary_carol_danvers	Captain Marvel Serum		recipe crafting_shapeless×1 [integrated_superheroes:syringe_binary_carol_danvers]
+item	integrated_superheroes:syringe_chaos_magic_wanda_maximoff	Scarlet Witch Serum		recipe crafting_shapeless×1 [integrated_superheroes:syringe_chaos_magic_wanda_maximoff]
+item	integrated_superheroes:syringe_cryokinesis_bobby_drake	Iceman Serum		recipe crafting_shapeless×1 [integrated_superheroes:syringe_cryokinesis_bobby_drake]
+item	integrated_superheroes:syringe_elasticity_reed_richards	Mr. Fantastic Serum		recipe crafting_shapeless×1 [integrated_superheroes:syringe_elasticity_reed_richards]
+item	integrated_superheroes:syringe_flame_on_johnny_storm	Human Torch Serum		recipe crafting_shapeless×1 [integrated_superheroes:syringe_flame_on_johnny_storm]
+item	integrated_superheroes:syringe_gamma_mutation_bruce_banner	Hulk Serum		recipe crafting_shapeless×1 [integrated_superheroes:syringe_gamma_mutation_bruce_banner_without_antarchy]
+item	integrated_superheroes:syringe_heart_shaped_herb_tchalla	Black Panther Serum		recipe crafting_shapeless×1 [integrated_superheroes:syringe_heart_shaped_herb_tchalla]
+item	integrated_superheroes:syringe_invisibility_sue_storm	Invisible Woman Serum		recipe crafting_shapeless×1 [integrated_superheroes:syringe_invisibility_sue_storm]
+item	integrated_superheroes:syringe_kinetic_charge_remy_lebeau	Gambit Serum		recipe crafting_shapeless×1 [integrated_superheroes:syringe_kinetic_charge_remy_lebeau]
+item	integrated_superheroes:syringe_optic_blasts_scott_summers	Cyclops Serum		recipe crafting_shapeless×1 [integrated_superheroes:syringe_optic_blasts_scott_summers]
+item	integrated_superheroes:syringe_organic_steel_piotr_rasputin	Colossus Serum		recipe crafting_shapeless×1 [integrated_superheroes:syringe_organic_steel_piotr_rasputin]
+item	integrated_superheroes:syringe_phasing_kitty_pryde	Kitty Pryde Serum		recipe crafting_shapeless×1 [integrated_superheroes:syringe_phasing_kitty_pryde]
+item	integrated_superheroes:syringe_pyrotechnics_jubilation_lee	Jubilee Serum		recipe crafting_shapeless×1 [integrated_superheroes:syringe_pyrotechnics_jubilation_lee]
+item	integrated_superheroes:syringe_radar_sense_matt_murdock	Daredevil Serum		recipe crafting_shapeless×1 [integrated_superheroes:syringe_radar_sense_matt_murdock_without_thematic]
+item	integrated_superheroes:syringe_rock_hide_ben_grimm	The Thing Serum		recipe crafting_shapeless×1 [integrated_superheroes:syringe_rock_hide_ben_grimm]
+item	integrated_superheroes:syringe_squirrel_powers_doreen_green	Squirrel Girl Serum		recipe crafting_shapeless×1 [integrated_superheroes:syringe_squirrel_powers_doreen_green_without_antarchy]
+item	integrated_superheroes:syringe_super_soldier_steve_rogers	Captain America Serum		recipe crafting_shapeless×1 [integrated_superheroes:syringe_super_soldier_steve_rogers]
+item	integrated_superheroes:syringe_super_speed_pietro_maximoff	Quicksilver Serum		recipe crafting_shapeless×1 [integrated_superheroes:syringe_super_speed_pietro_maximoff]
+item	integrated_superheroes:syringe_telekinesis_jean_grey	Jean Grey Serum		recipe crafting_shapeless×1 [integrated_superheroes:syringe_telekinesis_jean_grey]
+item	integrated_superheroes:syringe_telepathy_charles_xavier	Professor X Serum		recipe crafting_shapeless×1 [integrated_superheroes:syringe_telepathy_charles_xavier]
+item	integrated_superheroes:syringe_teleportation_kurt_wagner	Nightcrawler Serum		recipe crafting_shapeless×1 [integrated_superheroes:syringe_teleportation_kurt_wagner]
+item	integrated_superheroes:syringe_weapon_x_wade_wilson	Deadpool Serum		recipe crafting_shapeless×1 [integrated_superheroes:syringe_weapon_x_wade_wilson]
+item	integrated_superheroes:syringe_weather_manipulation_ororo_munroe	Storm Serum		recipe crafting_shapeless×1 [integrated_superheroes:syringe_weather_manipulation_ororo_munroe]
+item	integrated_superheroes:time_stone	Time Stone		recipe stonecutting×1 [integrated_superheroes:infinity_stone/time_stone_from_eye_of_agamotto_chestplate]	1: infinity_gauntlet:tr
+item	integrated_superheroes:variant_spawn_egg	Variant Spawn Egg
+item	integrated_superheroes:witherstorm_spawn_egg	Witherstorm Spawn Egg

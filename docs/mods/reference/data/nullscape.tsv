@@ -1,0 +1,6 @@
+kind	id	name	stats	obtain	used_in
+biome	nullscape:crystal_peaks		temperature 0.5	in excessive_utilities:quantum_quarry_end, minecraft:the_end	55 spawn rows
+biome	nullscape:shadowlands		temperature 2	in excessive_utilities:quantum_quarry_end, minecraft:the_end	56 spawn rows
+biome	nullscape:void_barrens		temperature 0.5	in excessive_utilities:quantum_quarry_end, minecraft:the_end	55 spawn rows
+structure	nullscape:dragon_skeleton		minecraft:jigsaw, surface_structures	nullscape:dragon_skeleton spacing 44/24; 1 biomes: nullscape:shadowlands
+structure	nullscape:rift		minecraft:jigsaw, surface_structures	nullscape:rift spacing 40/24; 1 biomes: nullscape:shadowlands

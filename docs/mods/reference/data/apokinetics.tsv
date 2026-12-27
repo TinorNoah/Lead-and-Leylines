@@ -1,0 +1,19 @@
+kind	id	name	stats	obtain	used_in
+gem	apokinetics:conveyance			data file
+gem	apokinetics:equilibrium			data file
+gem	apokinetics:extension			data file
+gem	apokinetics:flowing			data file
+gem	apokinetics:frostwork			data file
+gem	apokinetics:ignition			data file
+gem	apokinetics:impact			data file
+gem	apokinetics:momentum			data file
+gem	apokinetics:precision			data file
+gem	apokinetics:rupture			data file
+gem	apokinetics:velocity			data file
+gem	apokinetics:yielding			data file
+item	apokinetics:apokinetic_shard	Apokinetic Shard		recipe apokinetics:momentum×1, crafting_shaped×1 [apokinetics:apokinetic_shard (+1)]	17: apokinetics:apokinetic_table, apokinetics:apokinetic_wrench (+15)
+item	apokinetics:apokinetic_table	Apokinetic Table		recipe crafting_shaped×1 [apokinetics:apokinetic_table]; mined apokinetics:apokinetic_table
+item	apokinetics:apokinetic_wrench	Apokinetic Wrench		recipe crafting_shaped×1 [apokinetics:apokinetic_wrench]
+item	apokinetics:factory_locator	Factory Locator		recipe crafting_shaped×1 [apokinetics:factory_locator]	1: apokinetics:factory_scanner
+item	apokinetics:factory_scanner	Factory Scanner		recipe crafting_shaped×1 [apokinetics:factory_scanner]
+item	apokinetics:kinetic_pylon	Kinetic Pylon		recipe crafting_shaped×1 [apokinetics:kinetic_pylon]; mined apokinetics:kinetic_pylon

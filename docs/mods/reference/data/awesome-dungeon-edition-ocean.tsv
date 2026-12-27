@@ -1,0 +1,11 @@
+kind	id	name	stats	obtain	used_in
+structure	awesomedungeonocean:brigantine		awesomedungeonocean:awesome_ocean_brigantine, surface_structures	awesomedungeonocean:brigantine spacing 25/10; 1 biomes: minecraft:cold_ocean
+structure	awesomedungeonocean:frigate_large		awesomedungeonocean:awesome_ocean_frigate_l, surface_structures	awesomedungeonocean:frigate_large spacing 25/10; 1 biomes: minecraft:warm_ocean
+structure	awesomedungeonocean:frigate_medium		awesomedungeonocean:awesome_ocean_frigate_m, surface_structures	awesomedungeonocean:frigate_medium spacing 25/10; 1 biomes: minecraft:ocean
+structure	awesomedungeonocean:ocean_cage		awesomedungeonocean:awesome_structure, surface_structures	awesomedungeonocean:ocean_cage spacing 25/10; 1 biomes: minecraft:cold_ocean
+structure	awesomedungeonocean:ocean_quad		awesomedungeonocean:awesome_structure, surface_structures	awesomedungeonocean:ocean_quad spacing 25/10; 16 biomes: biomeswevegone:dead_sea, biomeswevegone:lush_stacks, minecraft:cold_ocean (+13)
+structure	awesomedungeonocean:ocean_ruin_pillager		awesomedungeonocean:awesome_structure, surface_structures	awesomedungeonocean:ocean_ruin_pillager spacing 25/10; 16 biomes: biomeswevegone:dead_sea, biomeswevegone:lush_stacks, minecraft:cold_ocean (+13)
+structure	awesomedungeonocean:ocean_ruin_vanilla_temple		awesomedungeonocean:awesome_structure, surface_structures	awesomedungeonocean:ocean_ruin_vanilla_temple spacing 25/10; 1 biomes: minecraft:lukewarm_ocean
+structure	awesomedungeonocean:ocean_temple_quad		awesomedungeonocean:awesome_structure, surface_structures	awesomedungeonocean:ocean_temple_quad spacing 25/10; 7 biomes: minecraft:deep_cold_ocean, minecraft:deep_frozen_ocean, minecraft:deep_lukewarm_ocean (+4)
+structure	awesomedungeonocean:ocean_the_column_temple		awesomedungeonocean:awesome_structure, surface_structures	awesomedungeonocean:ocean_the_column_temple spacing 25/10; 7 biomes: minecraft:deep_cold_ocean, minecraft:deep_frozen_ocean, minecraft:deep_lukewarm_ocean (+4)
+structure	awesomedungeonocean:ocean_warn_temple		awesomedungeonocean:awesome_structure, surface_structures	awesomedungeonocean:ocean_warn_temple spacing 25/10; 1 biomes: minecraft:warm_ocean

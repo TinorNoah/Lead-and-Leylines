@@ -1,0 +1,40 @@
+kind	id	name	stats	obtain	used_in
+biome	yungscavebiomes:frosted_caves	Frosted Caves	temperature 0	in excessive_utilities:quantum_quarry, minecraft:overworld	85 spawn rows
+biome	yungscavebiomes:lost_caves	Lost Caves	temperature 2	in excessive_utilities:quantum_quarry, minecraft:overworld	76 spawn rows
+block	yungscavebiomes:potted_prickly_peach_cactus	block.yungscavebiomes.potted_prickly_peach_cactus	hardness 0
+block	yungscavebiomes:prickly_vines_plant	block.yungscavebiomes.prickly_vines_plant	hardness 0
+effect	yungscavebiomes:buffeted	Buffeted
+effect	yungscavebiomes:frost	Frost
+entity	yungscavebiomes:ice_cube	Ice Cube	monster, health 32, damage 3, armor 2	spawns in 1 biomes: yungscavebiomes:frosted_caves
+entity	yungscavebiomes:sand_snapper	Sand Snapper	monster, health 20, damage 3, armor 2	spawns in 1 biomes: yungscavebiomes:lost_caves
+entity-other	yungscavebiomes:icicle	Icicle	misc
+item	yungscavebiomes:ancient_armor_trim_smithing_template	Smithing Template		recipe crafting_shaped×1 [yungscavebiomes:ancient_armor_trim_smithing_template]; loot yungscavebiomes:archaeology/sand_snapper_loot	2: yungscavebiomes:ancient_armor_trim_smithing_template, yungscavebiomes:ancient_armor_trim_smithing_template_smithing_trim
+item	yungscavebiomes:ancient_sand	Ancient Sand		mined yungscavebiomes:ancient_sand	4: yungscavebiomes:ancient_sandstone, yungscavebiomes:brittle_ancient_sandstone (+2)
+item	yungscavebiomes:ancient_sandstone	Ancient Sandstone		recipe crafting_shaped×1 [yungscavebiomes:ancient_sandstone]; mined yungscavebiomes:ancient_sandstone	21: armageddon_mod:staff_of_the_abyss_recipe, ars_unification:crush/oritech/pulverizer/sand_from_sandstone (+19)
+item	yungscavebiomes:ancient_sandstone_slab	Ancient Sandstone Slab		recipe crafting_shaped×1, stonecutting×1 [yungscavebiomes:ancient_sandstone_slab (+1)]; mined yungscavebiomes:ancient_sandstone_slab	1: yungscavebiomes:chiseled_ancient_sandstone
+item	yungscavebiomes:ancient_sandstone_stairs	Ancient Sandstone Stairs		recipe crafting_shaped×1, stonecutting×1 [yungscavebiomes:ancient_sandstone_stairs (+1)]; mined yungscavebiomes:ancient_sandstone_stairs
+item	yungscavebiomes:ancient_sandstone_wall	Ancient Sandstone Wall		recipe crafting_shaped×1, stonecutting×1 [yungscavebiomes:ancient_sandstone_wall (+1)]; mined yungscavebiomes:ancient_sandstone_wall
+item	yungscavebiomes:brittle_ancient_sandstone	Brittle Ancient Sandstone		recipe crafting_shaped×1 [yungscavebiomes:brittle_ancient_sandstone]; mined yungscavebiomes:brittle_ancient_sandstone	6: armageddon_mod:staff_of_the_abyss_recipe, ars_unification:crush/oritech/pulverizer/sand_from_sandstone (+4)
+item	yungscavebiomes:brittle_red_sandstone	Brittle Red Sandstone		recipe crafting_shaped×1 [yungscavebiomes:brittle_red_sandstone]; mined yungscavebiomes:brittle_red_sandstone	9: armageddon_mod:staff_of_the_abyss_recipe, ars_unification:crush/oritech/pulverizer/red_sand (+7)
+item	yungscavebiomes:brittle_sandstone	Brittle Sandstone		recipe crafting_shaped×1 [yungscavebiomes:brittle_sandstone]; mined yungscavebiomes:brittle_sandstone	7: armageddon_mod:staff_of_the_abyss_recipe, ars_unification:crush/oritech/pulverizer/sand_from_sandstone (+5)
+item	yungscavebiomes:chiseled_ancient_sandstone	Chiseled Ancient Sandstone		recipe crafting_shaped×1, stonecutting×1 [yungscavebiomes:chiseled_ancient_sandstone (+1)]; mined yungscavebiomes:chiseled_ancient_sandstone	8: armageddon_mod:staff_of_the_abyss_recipe, ars_unification:crush/oritech/pulverizer/sand_from_sandstone (+6)
+item	yungscavebiomes:clock_pottery_sherd	Clock Pottery Sherd		loot alshanex_familiars:chests/origin_island/sub_tables/brush, yungscavebiomes:archaeology/sand_snapper_loot
+item	yungscavebiomes:cut_ancient_sandstone	Cut Ancient Sandstone		recipe crafting_shaped×1, stonecutting×1 [yungscavebiomes:cut_ancient_sandstone (+1)]; mined yungscavebiomes:cut_ancient_sandstone	9: armageddon_mod:staff_of_the_abyss_recipe, ars_unification:crush/oritech/pulverizer/sand_from_sandstone (+7)
+item	yungscavebiomes:cut_ancient_sandstone_slab	Cut Ancient Sandstone Slab		recipe crafting_shaped×1, stonecutting×2 [yungscavebiomes:cut_ancient_sandstone_slab (+2)]; mined yungscavebiomes:cut_ancient_sandstone_slab
+item	yungscavebiomes:frost_lily	Frost Lily		mined yungscavebiomes:frost_lily
+item	yungscavebiomes:hourglass_pottery_sherd	Hourglass Pottery Sherd		loot alshanex_familiars:chests/origin_island/sub_tables/brush, yungscavebiomes:archaeology/sand_snapper_loot
+item	yungscavebiomes:ice_cube_spawn_egg	Ice Cube Spawn Egg
+item	yungscavebiomes:ice_sheet	Creeping Ice
+item	yungscavebiomes:icicle	Icicle		mined yungscavebiomes:icicle
+item	yungscavebiomes:layered_ancient_sandstone	Layered Ancient Sandstone		recipe crafting_shaped×1, stonecutting×1 [yungscavebiomes:layered_ancient_sandstone (+1)]; mined yungscavebiomes:layered_ancient_sandstone	6: armageddon_mod:staff_of_the_abyss_recipe, ars_unification:crush/oritech/pulverizer/sand_from_sandstone (+4)
+item	yungscavebiomes:layered_red_sandstone	Layered Red Sandstone		recipe crafting_shaped×1, stonecutting×1 [yungscavebiomes:layered_red_sandstone (+1)]; mined yungscavebiomes:layered_red_sandstone	9: armageddon_mod:staff_of_the_abyss_recipe, ars_unification:crush/oritech/pulverizer/red_sand (+7)
+item	yungscavebiomes:layered_sandstone	Layered Sandstone		recipe crafting_shaped×1, stonecutting×1 [yungscavebiomes:layered_sandstone (+1)]; mined yungscavebiomes:layered_sandstone	7: armageddon_mod:staff_of_the_abyss_recipe, ars_unification:crush/oritech/pulverizer/sand_from_sandstone (+5)
+item	yungscavebiomes:prickly_peach	Prickly Peach	nutrition 4, saturation 2.4
+item	yungscavebiomes:prickly_peach_cactus	Prickly Peach Cactus		mined yungscavebiomes:potted_prickly_peach_cactus, yungscavebiomes:prickly_peach_cactus
+item	yungscavebiomes:prickly_vines	Prickly Vines		mined yungscavebiomes:prickly_vines, yungscavebiomes:prickly_vines_plant
+item	yungscavebiomes:rare_ice	Enchanted Ice		mined yungscavebiomes:rare_ice
+item	yungscavebiomes:sand_snapper_spawn_egg	Sand Snapper Spawn Egg
+item	yungscavebiomes:smooth_ancient_sandstone	Smooth Ancient Sandstone		recipe smelting×1 [yungscavebiomes:smooth_ancient_sandstone]; mined yungscavebiomes:smooth_ancient_sandstone	10: armageddon_mod:staff_of_the_abyss_recipe, ars_unification:crush/oritech/pulverizer/sand_from_sandstone (+8)
+item	yungscavebiomes:smooth_ancient_sandstone_slab	Smooth Ancient Sandstone Slab		recipe crafting_shaped×1, stonecutting×1 [yungscavebiomes:smooth_ancient_sandstone_slab (+1)]; mined yungscavebiomes:smooth_ancient_sandstone_slab
+item	yungscavebiomes:smooth_ancient_sandstone_stairs	Smooth Ancient Sandstone Stairs		recipe crafting_shaped×1, stonecutting×1 [yungscavebiomes:smooth_ancient_sandstone_stairs (+1)]; mined yungscavebiomes:smooth_ancient_sandstone_stairs
+item	yungscavebiomes:suspicious_ancient_sand	Suspicious Ancient Sand

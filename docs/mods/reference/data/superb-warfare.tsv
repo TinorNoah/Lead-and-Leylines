@@ -1,0 +1,510 @@
+kind	id	name	stats	obtain	used_in
+effect	superbwarfare:burn	Burn
+effect	superbwarfare:phosphorus_fire	Phosphorus Fire
+effect	superbwarfare:shock	Shock
+effect	superbwarfare:strike_protection	Strike Protection
+effect	superbwarfare:trauma	Trauma
+entity	superbwarfare:dps_generator	DPS Generator	creature, health 40		loot superbwarfare:entities/dps_generator
+entity	superbwarfare:senpai	Beast Senpai	monster, health 24, damage 5	spawns in 296 biomes: ars_elemental:blazing_forest, ars_elemental:cascading_forest, ars_elemental:flashing_forest (+293)	loot superbwarfare:entities/senpai
+entity	superbwarfare:steel_coil	Steel Coil	monster, health 200, damage 5, armor 30	spawns in 296 biomes: ars_elemental:blazing_forest, ars_elemental:cascading_forest, ars_elemental:flashing_forest (+293)	loot superbwarfare:entities/steel_coil
+entity	superbwarfare:target	Target	creature, health 40		loot superbwarfare:entities/target
+entity-other	superbwarfare:a_10a	A-10 Thunderbolt II	misc
+entity-other	superbwarfare:ac_130h	AC-130H	misc
+entity-other	superbwarfare:agm_65	AGM-65 Maverick	misc
+entity-other	superbwarfare:ah_6	AH-6 Little Bird	misc
+entity-other	superbwarfare:air_sheep	Air Sheep	misc
+entity-other	superbwarfare:annihilator	Annihilator Energy Cannon	misc
+entity-other	superbwarfare:bl_132	130mm/58 BL-132	misc
+entity-other	superbwarfare:blu_43	BLU-43B DragonTooth	misc
+entity-other	superbwarfare:bmp_2	BMP-2	misc
+entity-other	superbwarfare:bor_57	BOR-57 Grom Aerial Bomb	misc
+entity-other	superbwarfare:bradley	M2 Bradley	misc
+entity-other	superbwarfare:c4	C4	misc
+entity-other	superbwarfare:cannon_shell	Cannon Shell	misc
+entity-other	superbwarfare:catapult_shuttle	Catapult Shuttle	misc
+entity-other	superbwarfare:claymore	Claymore	misc
+entity-other	superbwarfare:drone	Drone	misc
+entity-other	superbwarfare:edd	Entry Denial Device	misc
+entity-other	superbwarfare:fh_77bw	FH-77BW Archer Self-Propelled Artillery	misc
+entity-other	superbwarfare:fim_92_missile	FIM-92 AA Missile	misc
+entity-other	superbwarfare:flare_decoy	Flare Decoy	misc
+entity-other	superbwarfare:grapeshot	Grapeshot	misc
+entity-other	superbwarfare:gun_grenade	Gun Grenade	misc
+entity-other	superbwarfare:hand_grenade	Exploding M67 Grenade	misc
+entity-other	superbwarfare:happiest_ghast	Happiest Ghast	misc
+entity-other	superbwarfare:hpj_11	H/PJ-11 CIWS	misc
+entity-other	superbwarfare:igla_9k38_missile	IGLA-9K38 SAM	misc
+entity-other	superbwarfare:j_16	entity.superbwarfare.j_16	misc
+entity-other	superbwarfare:javelin_missile	Javelin Missile	misc
+entity-other	superbwarfare:ju_87	Ju-87 Stuka Bomber	misc
+entity-other	superbwarfare:kh_39	KH-39 Izdeliye305	misc
+entity-other	superbwarfare:kirov	Kirov Airship	misc
+entity-other	superbwarfare:kv_16	KV-16 Ghost Fighter	misc
+entity-other	superbwarfare:laser_tower	Laser Defense Tower	misc
+entity-other	superbwarfare:lav_150	LAV-150 Commando	misc
+entity-other	superbwarfare:lav_25	LAV-25	misc
+entity-other	superbwarfare:lav_ad	LAV-AD AAV	misc
+entity-other	superbwarfare:m18_smoke_grenade	M-18 Smoke Grenade	misc
+entity-other	superbwarfare:m_1a_2	M1A2 MBT	misc
+entity-other	superbwarfare:medical_kit	Medical Kit	misc
+entity-other	superbwarfare:medium_rocket	Medium Caliber Rocket	misc
+entity-other	superbwarfare:melon_bomb	Melon Bomb	misc
+entity-other	superbwarfare:mi_28	Mi-28 Attack helicopter	misc
+entity-other	superbwarfare:mk_42	5''/54 Mk42	misc
+entity-other	superbwarfare:mk_82	MK-82 Aerial Bomb	misc
+entity-other	superbwarfare:mk_84	MK-84 Aerial Bomb	misc
+entity-other	superbwarfare:mle_1934	138.6mm50 Mle1934 R1938	misc
+entity-other	superbwarfare:mortar	Mortar	misc
+entity-other	superbwarfare:mortar_shell	Mortar Shell	misc
+entity-other	superbwarfare:plz_05	PLZ-05 Self-Propelled Artillery	misc
+entity-other	superbwarfare:prism_tank	Prism Tank	misc
+entity-other	superbwarfare:prismatic_bolt	Prismatic Bolt	misc
+entity-other	superbwarfare:projectile	Bullet	misc
+entity-other	superbwarfare:ptkm_1r	PTKM-1R Anti-tank Mine	misc
+entity-other	superbwarfare:ptkm_projectile	PTKM-1R Anti-tank Mine	misc
+entity-other	superbwarfare:rgo_grenade	Exploding RGO Grenade	misc
+entity-other	superbwarfare:rpg_rocket_standard	RPG Rocket Standard	misc
+entity-other	superbwarfare:rpg_rocket_tbg	RPG Rocket TBG	misc
+entity-other	superbwarfare:ru_3m14_missile	3M-14 Kalibr Cruise Missile	misc
+entity-other	superbwarfare:ru_9m100_missile	9M100 AA Missile	misc
+entity-other	superbwarfare:ru_9m336_missile	9M336 AA Missile	misc
+entity-other	superbwarfare:sc_250	SC-250 GP Aerial Bomb	misc
+entity-other	superbwarfare:sc_50	SC-50 GP Aerial Bomb	misc
+entity-other	superbwarfare:small_cannon_shell	Small Cannon Shell	misc
+entity-other	superbwarfare:small_rocket	Small Caliber Rocket	misc
+entity-other	superbwarfare:smoke_decoy	Smoke	misc
+entity-other	superbwarfare:sodayo_pick_up	Sodayo TenEven9 Pickup	misc
+entity-other	superbwarfare:sodayo_pick_up_hmg	Sodayo TenEven9 Pickup(HMG)	misc
+entity-other	superbwarfare:sodayo_pick_up_rocket	Sodayo TenEven9 Pickup(Rocket)	misc
+entity-other	superbwarfare:sodayo_pick_up_tow	Sodayo TenEven9 Pickup(Tow)	misc
+entity-other	superbwarfare:speedboat	Speedboat	misc
+entity-other	superbwarfare:super_star_projectile	Super Star	misc
+entity-other	superbwarfare:swarm_drone	Swarm Drone	misc
+entity-other	superbwarfare:t_90a	T-90A MBT	misc
+entity-other	superbwarfare:taser_bullet	Taser Electrode	misc
+entity-other	superbwarfare:tiny_speedboat	Tiny Speedboat	misc
+entity-other	superbwarfare:tm_62	TM-62 Anti-tank Mine	misc
+entity-other	superbwarfare:tom_6	Tom F6F	misc
+entity-other	superbwarfare:tow	TOW Anti-tank Missile Launcher	misc
+entity-other	superbwarfare:truck	Truck	misc
+entity-other	superbwarfare:turret_wreck	Turret Wreck	misc
+entity-other	superbwarfare:type_63	Type-63 107mm MLRS	misc
+entity-other	superbwarfare:vehicle_assembling_table	Vehicle Assembling Table	misc
+entity-other	superbwarfare:waveforce_tower	Wave-Force Tower	misc
+entity-other	superbwarfare:wheel_chair	WheelChair	misc
+entity-other	superbwarfare:white_phosphorus_projectile	entity.superbwarfare.white_phosphorus_projectile	misc
+entity-other	superbwarfare:wire_guide_missile	Wire Guide Missile	misc
+entity-other	superbwarfare:yx_100	YX-100 MBT	misc
+entity-other	superbwarfare:ztz_99a	ZTZ-99A MBT	misc
+item	superbwarfare:aa_12	AA-12	movement_speed -4% mainhand	recipe smithing_transform×1 [superbwarfare:aa_12_smithing]
+item	superbwarfare:aa_12_blueprint	AA-12 Blueprint		recipe crafting_shaped×1, superbwarfare:researching×1 [superbwarfare:aa_12_blueprint_copy (+1)]; loot superbwarfare:chests/blue_print_epic, superbwarfare:chests/blue_print_rare, superbwarfare:containers/blueprints (+1)	3: superbwarfare:aa_12_blueprint_copy, superbwarfare:aa_12_blueprint_copy_researching (+1)
+item	superbwarfare:aircraft_catapult	Aircraft Catapult		recipe crafting_shaped×1 [superbwarfare:aircraft_catapult]; mined superbwarfare:aircraft_catapult
+item	superbwarfare:ak_12	AK-12	movement_speed -3% mainhand	recipe smithing_transform×1 [superbwarfare:ak_12_smithing]
+item	superbwarfare:ak_12_blueprint	AK-12 Blueprint		recipe crafting_shaped×1, superbwarfare:researching×1 [superbwarfare:ak_12_blueprint_copy (+1)]; loot superbwarfare:chests/blue_print_common, superbwarfare:chests/blue_print_rare, superbwarfare:containers/blueprints	3: superbwarfare:ak_12_blueprint_copy, superbwarfare:ak_12_blueprint_copy_researching (+1)
+item	superbwarfare:ak_47	AK-47	movement_speed -3% mainhand	recipe smithing_transform×1 [superbwarfare:ak_47_smithing]
+item	superbwarfare:ak_47_blueprint	AK-47 Blueprint		recipe crafting_shaped×1, superbwarfare:researching×1 [superbwarfare:ak_47_blueprint_copy (+1)]; loot superbwarfare:chests/blue_print_common, superbwarfare:chests/blue_print_rare, superbwarfare:containers/blueprints (+1)	3: superbwarfare:ak_47_blueprint_copy, superbwarfare:ak_47_blueprint_copy_researching (+1)
+item	superbwarfare:ammo_box	Ammo Box		recipe crafting_shaped×1 [superbwarfare:ammo_box]
+item	superbwarfare:ammo_perk_data_chip	Ammo Perk Data Chip		recipe crafting_shaped×1, superbwarfare:researching×2 [superbwarfare:ammo_perk_data_chip (+2)]	4: superbwarfare:ammo_perk_data_chip_researching, superbwarfare:ammo_perk_data_chip_researching_boost (+2)
+item	superbwarfare:ancient_cpu	Ancient CPU		recipe crafting_shaped×1 [superbwarfare:ancient_cpu]; loot superbwarfare:chests/ancient_cpu	6: superbwarfare:directional_research_module, superbwarfare:enlargement_research_module (+4)
+item	superbwarfare:annihilator_blueprint	Annihilator Energy Cannon Blueprint		recipe crafting_shaped×1, superbwarfare:researching×1 [superbwarfare:annihilator_blueprint_copy (+1)]; loot superbwarfare:chests/blue_print_epic, superbwarfare:chests/blue_print_rare	3: superbwarfare:annihilator, superbwarfare:annihilator_blueprint_copy (+1)
+item	superbwarfare:ap_bullet	AP Bullet		recipe crafting_shaped×1 [superbwarfare:perk/ap_bullet]
+item	superbwarfare:ap_head	Armor Piercing Warhead		recipe crafting_shaped×1 [superbwarfare:ap_head]	5: superbwarfare:compat/create/item_application/large_shell_ap, superbwarfare:javelin_missile (+3)
+item	superbwarfare:aqua_bullet	Aqua Bullet		recipe crafting_shaped×1 [superbwarfare:perk/aqua_bullet]
+item	superbwarfare:armor_plate	Armor Plate		recipe crafting_shaped×1 [superbwarfare:armor_plate]
+item	superbwarfare:artillery_indicator	Artillery Indicator		recipe crafting_shaped×1, crafting_shapeless×1 [superbwarfare:artillery_indicator (+1)]	3: superbwarfare:artillery_indicator_clear, superbwarfare:sodayo_pick_up_tow (+1)
+item	superbwarfare:awm	AWM	movement_speed -4% mainhand	recipe smithing_transform×1 [superbwarfare:awm_smithing]
+item	superbwarfare:awm_blueprint	AWM Blueprint		recipe crafting_shaped×1, superbwarfare:researching×1 [superbwarfare:awm_blueprint_copy (+1)]; loot superbwarfare:chests/blue_print_common, superbwarfare:chests/blue_print_epic, superbwarfare:chests/blue_print_rare (+2)	3: superbwarfare:awm_blueprint_copy, superbwarfare:awm_blueprint_copy_researching (+1)
+item	superbwarfare:backpack_linked_magazine	Backpack Linked Magazine		recipe crafting_shaped×1 [superbwarfare:perk/backpack_linked_magazine]
+item	superbwarfare:barbed_wire	Barbed Wire		recipe crafting_shaped×1 [superbwarfare:barbed_wire]; mined superbwarfare:barbed_wire	1: superbwarfare:perk/blade_bullet
+item	superbwarfare:battery	Battery		recipe crafting_shaped×2 [superbwarfare:battery (+1)]	7: superbwarfare:blueprint_research_table, superbwarfare:electric_baton (+5)
+item	superbwarfare:battle_of_wits	Battle of Wits
+item	superbwarfare:beast	BEAST
+item	superbwarfare:beast_bullet	BEAST Bullet
+item	superbwarfare:biogas_generator	Biogas Generator		recipe crafting_shaped×1 [superbwarfare:biogas_generator]; mined superbwarfare:biogas_generator
+item	superbwarfare:bl_132_blueprint	130mm/58 BL-132 Blueprint		recipe crafting_shaped×1, superbwarfare:researching×1 [superbwarfare:bl_132_blueprint_copy (+1)]; loot superbwarfare:chests/blue_print_epic, superbwarfare:chests/blue_print_rare	3: superbwarfare:bl_132, superbwarfare:bl_132_blueprint_copy (+1)
+item	superbwarfare:blade_bullet	Blade Bullet		recipe crafting_shaped×1 [superbwarfare:perk/blade_bullet]
+item	superbwarfare:blu_43_mine	BLU-43B Dragontooth		recipe crafting_shaped×1 [superbwarfare:blu_43_mine]
+item	superbwarfare:blueprint_research_table	Blueprint Research Table		recipe crafting_shaped×1 [superbwarfare:blueprint_research_table]; mined superbwarfare:blueprint_research_table
+item	superbwarfare:bocek	Bocek	movement_speed -2% mainhand	recipe smithing_transform×1 [superbwarfare:bocek_smithing]
+item	superbwarfare:bocek_blueprint	BOCEK Blueprint		recipe crafting_shaped×1, superbwarfare:researching×1 [superbwarfare:bocek_blueprint_copy (+1)]; loot superbwarfare:chests/blue_print_common, superbwarfare:chests/blue_print_epic, superbwarfare:chests/blue_print_rare (+2)	3: superbwarfare:bocek_blueprint_copy, superbwarfare:bocek_blueprint_copy_researching (+1)
+item	superbwarfare:boost_research_module	Boost Research Module		recipe crafting_shaped×1 [superbwarfare:boost_research_module]	18: superbwarfare:ammo_perk_data_chip_from_blueprint_boost, superbwarfare:ammo_perk_data_chip_researching_boost (+16)
+item	superbwarfare:brain_storm	Brain Storm
+item	superbwarfare:c4_bomb	C4		recipe crafting_shaped×2 [superbwarfare:c4_bomb (+1)]; loot superbwarfare:chests/blue_print_common, superbwarfare:chests/blue_print_epic, superbwarfare:chests/blue_print_rare
+item	superbwarfare:cannon_core	Cannon Core		recipe crafting_shaped×1 [superbwarfare:cannon_core]	5: superbwarfare:fh_77bw, superbwarfare:heavy_armament_module (+3)
+item	superbwarfare:cast_no_shadows	Cast No Shadows
+item	superbwarfare:catapult_controller	Catapult Controller		recipe crafting_shaped×1 [superbwarfare:catapult_controller]; mined superbwarfare:catapult_controller
+item	superbwarfare:catapult_shuttle	Catapult Shuttle		recipe crafting_shaped×1 [superbwarfare:catapult_shuttle]
+item	superbwarfare:cell	Cell		recipe crafting_shaped×1 [superbwarfare:cell]	11: superbwarfare:battery_from_cell, superbwarfare:biogas_generator (+9)
+item	superbwarfare:cemented_carbide_action	Cemented Carbide Action		recipe crafting_shaped×1 [superbwarfare:cemented_carbide_action]	4: superbwarfare:cannon_core, superbwarfare:crystal_action (+2)
+item	superbwarfare:cemented_carbide_axe	Cemented Carbide Axe	durability 2000, attack_damage +8 mainhand, attack_speed -3 mainhand, epicfight:stamina -3 mainhand, epicfight_poise:poise_damage +200 mainhand, epicfight_poise:stance_damage +10 mainhand	recipe crafting_shaped×1 [superbwarfare:cemented_carbide_axe]
+item	superbwarfare:cemented_carbide_barrel	Cemented Carbide Barrel		recipe crafting_shaped×1 [superbwarfare:cemented_carbide_barrel]	4: superbwarfare:crystal_barrel, superbwarfare:epic_material_pack (+2)
+item	superbwarfare:cemented_carbide_block	Cemented Carbide Block		recipe crafting_shaped×1 [superbwarfare:cemented_carbide_block]; mined superbwarfare:cemented_carbide_block; loot superbwarfare:containers/common	1: superbwarfare:cemented_carbide_ingot_from_block
+item	superbwarfare:cemented_carbide_hammer	Cemented Carbide Hammer	durability 2000, attack_damage +16 mainhand, attack_speed -3.2 mainhand, epicfight:stamina -4.5 mainhand, epicfight_poise:poise_damage +300 mainhand, epicfight_poise:stance_damage +15 mainhand	recipe crafting_shaped×1 [superbwarfare:cemented_carbide_hammer]	1: superbwarfare:netherite_hammer
+item	superbwarfare:cemented_carbide_hoe	Cemented Carbide Hoe	durability 2000, attack_damage +0 mainhand, attack_speed +0 mainhand, epicfight_poise:poise_damage +50 mainhand, epicfight_poise:stance_damage +4 mainhand	recipe crafting_shaped×1 [superbwarfare:cemented_carbide_hoe]
+item	superbwarfare:cemented_carbide_ingot	Cemented Carbide Ingot		recipe blasting×1, crafting_shapeless×1 [superbwarfare:cemented_carbide_ingot_blasting (+1)]	7: lead_leylines:fracture_seal_doom, lead_leylines:gated_sbw_vehicle_table (+5)
+item	superbwarfare:cemented_carbide_pickaxe	Cemented Carbide Pickaxe	durability 2000, attack_damage +4 mainhand, attack_speed -2.8 mainhand, epicfight:stamina -1.5 mainhand, epicfight_poise:poise_damage +150 mainhand, epicfight_poise:stance_damage +8 mainhand	recipe crafting_shaped×1 [superbwarfare:cemented_carbide_pickaxe]
+item	superbwarfare:cemented_carbide_shovel	Cemented Carbide Shovel	durability 2000, attack_damage +4.5 mainhand, attack_speed -3 mainhand, epicfight:stamina -3 mainhand, epicfight_poise:poise_damage +200 mainhand, epicfight_poise:stance_damage +10 mainhand	recipe crafting_shaped×1 [superbwarfare:cemented_carbide_shovel]
+item	superbwarfare:cemented_carbide_spring	Cemented Carbide Spring		recipe crafting_shaped×1 [superbwarfare:cemented_carbide_spring]	3: superbwarfare:crystal_spring, superbwarfare:epic_material_pack (+1)
+item	superbwarfare:cemented_carbide_sword	Cemented Carbide Sword	durability 2000, attack_damage +6 mainhand, attack_speed -2.4 mainhand, epicfight_poise:poise_damage +110 mainhand, epicfight_poise:stance_damage +6 mainhand	recipe crafting_shaped×1 [superbwarfare:cemented_carbide_sword]
+item	superbwarfare:cemented_carbide_trigger	Cemented Carbide Trigger		recipe crafting_shaped×1 [superbwarfare:cemented_carbide_trigger]	3: superbwarfare:crystal_trigger, superbwarfare:epic_material_pack (+1)
+item	superbwarfare:charging_station	Charging Station		recipe crafting_shaped×1 [superbwarfare:charging_station]; mined superbwarfare:charging_station	1: superbwarfare:dps_generator_deployer
+item	superbwarfare:claymore_mine	Claymore		recipe crafting_shaped×1 [superbwarfare:claymore_mine]; loot superbwarfare:chests/blue_print_common, superbwarfare:chests/blue_print_epic, superbwarfare:chests/blue_print_rare	1: superbwarfare:perk/blade_bullet
+item	superbwarfare:cm_head	Cluster Munitions Warhead		recipe crafting_shaped×1 [superbwarfare:cm_head]	3: superbwarfare:compat/create/item_application/large_shell_cm, superbwarfare:large_shell_cm (+1)
+item	superbwarfare:coal_iron_powder	Coal-Iron Powder		recipe crafting_shapeless×1 [superbwarfare:coal_iron_powder]	1: superbwarfare:steel_ingot_blasting
+item	superbwarfare:coal_powder	Coal Powder		recipe crafting_shapeless×1 [superbwarfare:coal_powder]	77: ars_unification:press/modern_industrialization/materials/coal/compressor/coal, celestech:polvos/coal_dust_blasting (+75)
+item	superbwarfare:common_blueprint_data_chip	Common Blueprint Data Chip		recipe crafting_shaped×1, superbwarfare:researching×2 [superbwarfare:common_blueprint_data_chip (+2)]	5: superbwarfare:common_blueprint_data_chip_researching, superbwarfare:common_blueprint_data_chip_researching_boost (+3)
+item	superbwarfare:common_material_pack	Common Material Pack		recipe crafting_shapeless×1 [superbwarfare:common_material_pack]; loot superbwarfare:containers/common	6: superbwarfare:glock_17_smithing, superbwarfare:m_1911_smithing (+4)
+item	superbwarfare:container	Container [Empty]		mined superbwarfare:container
+item	superbwarfare:copper_plate	Copper Plate			205: alchemistry:dissolver/plates/copper, ars_unification:crush/modern_industrialization/materials/copper/macerator/plate (+203)
+item	superbwarfare:creative_ammo_box	Creative Ammo Box
+item	superbwarfare:creative_charging_station	Creative Charging Station		mined superbwarfare:creative_charging_station
+item	superbwarfare:creative_superb_item_interface	Superb Item Interface		mined superbwarfare:creative_superb_item_interface
+item	superbwarfare:creative_vehicle_key	Creative Vehicle Key
+item	superbwarfare:crowbar	Crowbar	durability 400, attack_damage +5.5 mainhand, attack_speed -2 mainhand, block_interaction_range +3 mainhand, epicfight_poise:poise_damage +75 mainhand, epicfight_poise:stance_damage +6 mainhand	recipe crafting_shaped×1 [superbwarfare:crowbar]
+item	superbwarfare:crust	Crust	nutrition 10, saturation 10
+item	superbwarfare:crystal_action	Crystal Action		recipe crafting_shaped×1 [superbwarfare:crystal_action]	1: superbwarfare:virtual_material_pack
+item	superbwarfare:crystal_barrel	Crystal Barrel		recipe crafting_shaped×1 [superbwarfare:crystal_barrel]	1: superbwarfare:virtual_material_pack
+item	superbwarfare:crystal_spring	Crystal Spring		recipe crafting_shaped×1 [superbwarfare:crystal_spring]	1: superbwarfare:virtual_material_pack
+item	superbwarfare:crystal_trigger	Crystal Trigger		recipe crafting_shaped×1 [superbwarfare:crystal_trigger]	1: superbwarfare:virtual_material_pack
+item	superbwarfare:cupid_arrow	Cupid's Arrow		recipe crafting_shaped×1 [superbwarfare:perk/cupid_arrow]
+item	superbwarfare:damage_perk_data_chip	Damage Perk Data Chip		recipe crafting_shaped×1, superbwarfare:researching×2 [superbwarfare:damage_perk_data_chip (+2)]	4: superbwarfare:damage_perk_data_chip_researching, superbwarfare:damage_perk_data_chip_researching_boost (+2)
+item	superbwarfare:data_chip_substrate	Data Chip Substrate		recipe crafting_shaped×1 [superbwarfare:data_chip_substrate]	28: superbwarfare:ammo_perk_data_chip, superbwarfare:ammo_perk_data_chip_from_blueprint (+26)
+item	superbwarfare:deepslate_galena_ore	Deepslate Galena Ore			33: alchemistry:dissolver/ores/lead, alltheores:crafting/hammer/lead/dust_from_ore (+31)
+item	superbwarfare:deepslate_scheelite_ore	Deepslate Scheelite Ore			14: alchemistry:dissolver/ores/tungsten, ars_unification:crush/modern_industrialization/materials/tungsten/macerator/ore_to_raw (+12)
+item	superbwarfare:deepslate_silver_ore	Deepslate Silver Ore			18: alchemistry:dissolver/ores/silver, alltheores:crafting/hammer/silver/dust_from_ore (+16)
+item	superbwarfare:defuser	Defuser	durability 8	recipe crafting_shaped×1 [superbwarfare:defuser]
+item	superbwarfare:desperado	Desperado
+item	superbwarfare:detonator	Detonator		recipe crafting_shaped×1 [superbwarfare:detonator]
+item	superbwarfare:devotion	Devotion	movement_speed -4% mainhand	recipe smithing_transform×1 [superbwarfare:devotion_smithing]
+item	superbwarfare:devotion_blueprint	DEVOTION Blueprint		recipe crafting_shaped×1, superbwarfare:researching×1 [superbwarfare:devotion_blueprint_copy (+1)]; loot superbwarfare:chests/blue_print_common, superbwarfare:chests/blue_print_epic, superbwarfare:chests/blue_print_rare (+2)	3: superbwarfare:devotion_blueprint_copy, superbwarfare:devotion_blueprint_copy_researching (+1)
+item	superbwarfare:diamond_hammer	Diamond Hammer	durability 1561, attack_damage +15 mainhand, attack_speed -3.2 mainhand, epicfight:stamina -4.5 mainhand, epicfight_poise:poise_damage +300 mainhand, epicfight_poise:stance_damage +15 mainhand	recipe crafting_shaped×1 [superbwarfare:diamond_hammer]
+item	superbwarfare:directional_research_module	Directional Research Module		recipe crafting_shaped×1 [superbwarfare:directional_research_module]	9: superbwarfare:ammo_perk_data_chip_researching_directional, superbwarfare:common_blueprint_data_chip_researching_directional (+7)
+item	superbwarfare:dog_tag	Dog Tag		recipe crafting_shaped×1 [superbwarfare:dog_tag]
+item	superbwarfare:dps_generator_deployer	DPS Generator		recipe crafting_shaped×1 [superbwarfare:dps_generator_deployer]
+item	superbwarfare:dragon_teeth	Dragon Teeth		recipe crafting_shaped×1 [superbwarfare:dragon_teeth]; mined superbwarfare:dragon_teeth
+item	superbwarfare:drone	Drone		recipe crafting_shaped×1 [superbwarfare:drone]
+item	superbwarfare:eager_edge	Eager Edge
+item	superbwarfare:edd	Entry Denial Device		recipe crafting_shaped×1 [superbwarfare:edd]
+item	superbwarfare:effective_research_module	Effective Research Module		recipe crafting_shaped×1 [superbwarfare:effective_research_module]	9: superbwarfare:ammo_perk_data_chip_researching_effective, superbwarfare:common_blueprint_data_chip_researching_effective (+7)
+item	superbwarfare:electric_baton	Electric Baton	durability 1114, attack_damage +7 mainhand, attack_speed -2.5 mainhand, epicfight_poise:poise_damage +110 mainhand, epicfight_poise:stance_damage +6 mainhand	recipe crafting_shaped×1 [superbwarfare:electric_baton]
+item	superbwarfare:empty_gun	Empty Gun	movement_speed -1% mainhand
+item	superbwarfare:empty_perk	Empty Perk		recipe crafting_shaped×1 [superbwarfare:empty_perk]	34: superbwarfare:ammo_perk_data_chip_researching, superbwarfare:ammo_perk_data_chip_researching_boost (+32)
+item	superbwarfare:engineering_plastic	Engineering Plastic		recipe smelting×1 [superbwarfare:engineering_plastic]	58: applied_oritech:me_dock, applied_oritech:me_extended_interface_addon (+56)
+item	superbwarfare:enlargement_research_module	Enlargement Research Module		recipe crafting_shaped×1 [superbwarfare:enlargement_research_module]	4: superbwarfare:common_blueprint_data_chip_researching_enlargement, superbwarfare:epic_blueprint_data_chip_researching_enlargement (+2)
+item	superbwarfare:epic_blueprint_data_chip	Epic Blueprint Data Chip		recipe crafting_shaped×1, superbwarfare:researching×2 [superbwarfare:epic_blueprint_data_chip (+2)]	5: superbwarfare:epic_blueprint_data_chip_researching, superbwarfare:epic_blueprint_data_chip_researching_boost (+3)
+item	superbwarfare:epic_material_pack	Epic Material Pack		recipe crafting_shapeless×1 [superbwarfare:epic_material_pack]; loot superbwarfare:containers/common	16: superbwarfare:awm_smithing, superbwarfare:bocek_smithing (+14)
+item	superbwarfare:extra_large_anti_ground_missile	Extra Large Anti Ground Missile		recipe crafting_shapeless×1 [superbwarfare:extra_large_anti_ground_missile]	1: superbwarfare:large_anti_ground_missile_from_extra_large_anti_ground_missile
+item	superbwarfare:fair_means	Fair Means
+item	superbwarfare:field_doctor	Field Doctor
+item	superbwarfare:firefly	Firefly		recipe crafting_shaped×1 [superbwarfare:perk/firefly]
+item	superbwarfare:firing_parameters	Firing Parameters		recipe crafting_shaped×1 [superbwarfare:firing_parameters]	1: superbwarfare:artillery_indicator
+item	superbwarfare:flying_flare_ammo	Aircraft Flare Ammo		recipe crafting_shapeless×1 [superbwarfare:flying_flare_ammo]
+item	superbwarfare:fourth_times_charm	Fourth Time's The Charm
+item	superbwarfare:fumo_25	FuMO25 Fire Control Radar		recipe crafting_shaped×1 [superbwarfare:fumo_25]; mined superbwarfare:fumo_25
+item	superbwarfare:functional_perk_data_chip	Functional Perk Data Chip		recipe crafting_shaped×1, superbwarfare:researching×2 [superbwarfare:functional_perk_data_chip (+2)]	4: superbwarfare:functional_perk_data_chip_researching, superbwarfare:functional_perk_data_chip_researching_boost (+2)
+item	superbwarfare:fusee	Fuse		recipe crafting_shaped×1 [superbwarfare:fusee]	11: superbwarfare:ap_head, superbwarfare:grenade_40mm (+9)
+item	superbwarfare:galena	Raw Galena			35: alltheores:crafting/hammer/lead/dust_from_raw, alltheores:processing/lead/clump/from_raw (+33)
+item	superbwarfare:galena_ore	Galena Ore			33: alchemistry:dissolver/ores/lead, alltheores:crafting/hammer/lead/dust_from_ore (+31)
+item	superbwarfare:ge_helmet_m_35	German M35 Helmet	durability 385, armor +2 head, armor_toughness +1 head, superbwarfare:bullet_resistance +0.1 head, epicfight_poise:poise +8 head	recipe crafting_shaped×1 [superbwarfare:ge_helmet_m_35]
+item	superbwarfare:glock_17	GLOCK-17	movement_speed -1% mainhand	recipe smithing_transform×1 [superbwarfare:glock_17_smithing]
+item	superbwarfare:glock_17_blueprint	GLOCK-17 Blueprint		recipe crafting_shaped×1, superbwarfare:researching×1 [superbwarfare:glock_17_blueprint_copy (+1)]; loot superbwarfare:chests/blue_print_common, superbwarfare:chests/blue_print_rare, superbwarfare:containers/blueprints (+1)	3: superbwarfare:glock_17_blueprint_copy, superbwarfare:glock_17_blueprint_copy_researching (+1)
+item	superbwarfare:glock_18	GLOCK-18	movement_speed -1% mainhand	recipe smithing_transform×1 [superbwarfare:glock_18_smithing]
+item	superbwarfare:glock_18_blueprint	GLOCK-18 Blueprint		recipe crafting_shaped×1, superbwarfare:researching×1 [superbwarfare:glock_18_blueprint_copy (+1)]; loot superbwarfare:chests/blue_print_common, superbwarfare:chests/blue_print_rare, superbwarfare:containers/blueprints (+1)	3: superbwarfare:glock_18_blueprint_copy, superbwarfare:glock_18_blueprint_copy_researching (+1)
+item	superbwarfare:golden_hammer	Golden Hammer	durability 32, attack_damage +11 mainhand, attack_speed -3.2 mainhand, epicfight:stamina -4.5 mainhand, epicfight_poise:poise_damage +300 mainhand, epicfight_poise:stance_damage +15 mainhand	recipe crafting_shaped×1 [superbwarfare:golden_hammer]
+item	superbwarfare:grain	Grain		recipe crafting_shaped×1 [superbwarfare:grain]	18: superbwarfare:compat/create/item_application/large_shell_ap, superbwarfare:compat/create/item_application/large_shell_cm (+16)
+item	superbwarfare:grenade_40mm	40mm Grenade		recipe crafting_shaped×1 [superbwarfare:grenade_40mm]; loot superbwarfare:chests/blue_print_common, superbwarfare:chests/blue_print_epic, superbwarfare:chests/blue_print_rare	1: superbwarfare:cm_head
+item	superbwarfare:gs_head	Grapeshot Warhead		recipe crafting_shaped×1 [superbwarfare:gs_head]	2: superbwarfare:compat/create/item_application/large_shell_gs, superbwarfare:large_shell_gs
+item	superbwarfare:gutshot_straight	Gutshot Straight
+item	superbwarfare:hammer	Hammer	durability 250, attack_damage +13 mainhand, attack_speed -3.2 mainhand, epicfight:stamina -4.5 mainhand, epicfight_poise:poise_damage +300 mainhand, epicfight_poise:stance_damage +15 mainhand	recipe crafting_shaped×1 [superbwarfare:hammer]	5: superbwarfare:coal_powder, superbwarfare:copper_plate (+3)
+item	superbwarfare:hand_grenade	Hand Grenade		recipe crafting_shaped×1 [superbwarfare:hand_grenade]
+item	superbwarfare:handgun_ammo	Handgun Ammo		recipe crafting_shaped×1 [superbwarfare:handgun_ammo]; loot superbwarfare:containers/common
+item	superbwarfare:handgun_ammo_box	Handgun Ammo Box		loot superbwarfare:chests/blue_print_common, superbwarfare:chests/blue_print_epic, superbwarfare:chests/blue_print_rare
+item	superbwarfare:handsome_goggles	Superb Handsome Goggles	armor +2 head, armor_toughness +1 head, epicfight_poise:poise +8 head	recipe superbwarfare:vehicle_assembling×1 [superbwarfare:handsome_goggles_assembling]
+item	superbwarfare:he_bullet	Explosive Bullet		recipe crafting_shaped×1 [superbwarfare:perk/he_bullet]
+item	superbwarfare:he_head	High Explosive Warhead		recipe crafting_shaped×1 [superbwarfare:he_head]	3: superbwarfare:compat/create/item_application/large_shell_he, superbwarfare:large_shell_he (+1)
+item	superbwarfare:head_seeker	Head Seeker
+item	superbwarfare:heal_clip	Heal Clip
+item	superbwarfare:heavy_ammo	Heavy Ammo		recipe crafting_shaped×1 [superbwarfare:heavy_ammo]; loot superbwarfare:chests/blue_print_epic, superbwarfare:containers/common
+item	superbwarfare:heavy_armament_module	Heavy Armament Module		recipe crafting_shaped×1 [superbwarfare:heavy_armament_module]	10: superbwarfare:a_10a, superbwarfare:ac_130h (+8)
+item	superbwarfare:high_energy_explosives	High Energy Explosives		recipe crafting_shaped×1, create:mixing×1 [superbwarfare:compat/create/mixing/high_energy_explosives (+1)]	22: superbwarfare:blu_43_mine, superbwarfare:c4_bomb (+20)
+item	superbwarfare:high_impact_reserves	High Impact Reserves
+item	superbwarfare:hk_416	HK-416	movement_speed -3% mainhand	recipe smithing_transform×1 [superbwarfare:hk_416_smithing]
+item	superbwarfare:hk_416_blueprint	HK-416 Blueprint		recipe crafting_shaped×1, superbwarfare:researching×1 [superbwarfare:hk_416_blueprint_copy (+1)]; loot superbwarfare:chests/blue_print_common, superbwarfare:chests/blue_print_rare, superbwarfare:containers/blueprints	3: superbwarfare:hk_416_blueprint_copy, superbwarfare:hk_416_blueprint_copy_researching (+1)
+item	superbwarfare:homemade_shotgun	Homemade Shotgun	durability 24, movement_speed -1% mainhand	recipe crafting_shaped×1 [superbwarfare:homemade_shotgun]
+item	superbwarfare:hpj_11_blueprint	H/PJ-11 CIWS Blueprint		recipe crafting_shaped×1, superbwarfare:researching×1 [superbwarfare:hpj_11_blueprint_copy (+1)]; loot superbwarfare:chests/blue_print_epic, superbwarfare:chests/blue_print_rare	3: superbwarfare:hpj_11, superbwarfare:hpj_11_blueprint_copy (+1)
+item	superbwarfare:hunting_rifle	Hunting Rifle	movement_speed -3% mainhand	recipe smithing_transform×1 [superbwarfare:hunting_rifle_smithing]
+item	superbwarfare:hunting_rifle_blueprint	Hunting Rifle Blueprint		recipe crafting_shaped×1, superbwarfare:researching×1 [superbwarfare:hunting_rifle_blueprint_copy (+1)]; loot superbwarfare:chests/blue_print_common, superbwarfare:chests/blue_print_rare, superbwarfare:containers/blueprints	3: superbwarfare:hunting_rifle_blueprint_copy, superbwarfare:hunting_rifle_blueprint_copy_researching (+1)
+item	superbwarfare:iff	IFF		recipe crafting_shaped×1 [superbwarfare:iff]
+item	superbwarfare:igla_9k38	IGLA-9K38 MANPADS	movement_speed -5% mainhand	recipe smithing_transform×1 [superbwarfare:igla_9k38_smithing]
+item	superbwarfare:igla_9k38_blueprint	IGLA-9K38 MANPADS Blueprint		recipe crafting_shaped×1, superbwarfare:researching×1 [superbwarfare:igla_9k38_blueprint_copy (+1)]; loot superbwarfare:chests/blue_print_common, superbwarfare:chests/blue_print_epic, superbwarfare:chests/blue_print_rare (+1)	3: superbwarfare:igla_9k38_blueprint_copy, superbwarfare:igla_9k38_blueprint_copy_researching (+1)
+item	superbwarfare:incendiary_bullet	Incendiary Bullet		recipe crafting_shaped×1 [superbwarfare:perk/incendiary_bullet]
+item	superbwarfare:insidious	Insidious	movement_speed -4% mainhand	recipe smithing_transform×1 [superbwarfare:insidious_smithing]
+item	superbwarfare:insidious_blueprint	Insidious Blueprint		recipe crafting_shaped×1, superbwarfare:researching×1 [superbwarfare:insidious_blueprint_copy (+1)]; loot superbwarfare:chests/blue_print_common, superbwarfare:chests/blue_print_epic, superbwarfare:chests/blue_print_rare (+1)	3: superbwarfare:insidious_blueprint_copy, superbwarfare:insidious_blueprint_copy_researching (+1)
+item	superbwarfare:intelligent_chip	Intelligent Chip		recipe crafting_shaped×1 [superbwarfare:perk/intelligent_chip]
+item	superbwarfare:iron_action	Iron Action		recipe crafting_shaped×1 [superbwarfare:iron_action]	1: superbwarfare:common_material_pack
+item	superbwarfare:iron_barrel	Iron Barrel		recipe crafting_shaped×1 [superbwarfare:iron_barrel]	2: superbwarfare:common_material_pack, superbwarfare:homemade_shotgun
+item	superbwarfare:iron_powder	Iron Powder			56: alchemistry:dissolver/dusts/iron, alltheores:crafting/invar/alloy_blending_from_dust (+54)
+item	superbwarfare:iron_spring	Iron Spring		recipe crafting_shaped×1 [superbwarfare:iron_spring]	1: superbwarfare:common_material_pack
+item	superbwarfare:iron_trigger	Iron Trigger		recipe crafting_shaped×1 [superbwarfare:iron_trigger]	1: superbwarfare:common_material_pack
+item	superbwarfare:javelin	FGM-148 Javelin	movement_speed -6% mainhand	recipe smithing_transform×1 [superbwarfare:javelin_smithing]
+item	superbwarfare:javelin_blueprint	Javelin Blueprint		recipe crafting_shaped×1, superbwarfare:researching×1 [superbwarfare:javelin_blueprint_copy (+1)]; loot superbwarfare:chests/blue_print_epic, superbwarfare:chests/blue_print_rare, superbwarfare:containers/blueprints (+1)	3: superbwarfare:javelin_blueprint_copy, superbwarfare:javelin_blueprint_copy_researching (+1)
+item	superbwarfare:javelin_missile	Javelin Missile		recipe crafting_shaped×1, crafting_shapeless×1 [superbwarfare:javelin_missile (+1)]; loot superbwarfare:chests/blue_print_epic	1: superbwarfare:medium_anti_ground_missile
+item	superbwarfare:jhp_bullet	JHP Bullet		recipe crafting_shaped×1 [superbwarfare:perk/jhp_bullet]
+item	superbwarfare:jump_pad	Jump Pad		recipe crafting_shaped×1 [superbwarfare:jump_pad]; mined superbwarfare:jump_pad
+item	superbwarfare:k_98	KAR-98K	movement_speed -3% mainhand	recipe smithing_transform×1 [superbwarfare:k_98_smithing]
+item	superbwarfare:k_98_blueprint	KAR-98K Blueprint		recipe crafting_shaped×1, superbwarfare:researching×1 [superbwarfare:k_98_blueprint_copy (+1)]; loot superbwarfare:chests/blue_print_common, superbwarfare:chests/blue_print_rare, superbwarfare:containers/blueprints	3: superbwarfare:k_98_blueprint_copy, superbwarfare:k_98_blueprint_copy_researching (+1)
+item	superbwarfare:kill_clip	Kill Clip
+item	superbwarfare:killing_tally	Killing Tally
+item	superbwarfare:knife	Knife	durability 1600, attack_damage +9 mainhand, attack_speed -1.8 mainhand, epicfight_poise:poise_damage +110 mainhand, epicfight_poise:stance_damage +6 mainhand	recipe crafting_shaped×1 [superbwarfare:knife]	2: superbwarfare:perk/blade_bullet, superbwarfare:secondary_cataclysm_smithing
+item	superbwarfare:large_aerial_bomb	Large Aerial Bomb		recipe crafting_shapeless×1 [superbwarfare:large_aerial_bomb]	1: superbwarfare:medium_aerial_bomb_from_large_aerial_bomb
+item	superbwarfare:large_anti_air_missile	Large Anti Air Missile		recipe crafting_shapeless×1 [superbwarfare:large_anti_air_missile]	1: superbwarfare:medium_anti_air_missile_from_large_anti_air_missile
+item	superbwarfare:large_anti_ground_missile	Large Anti Ground Missile		recipe crafting_shaped×1, crafting_shapeless×1 [superbwarfare:large_anti_ground_missile (+1)]	1: superbwarfare:extra_large_anti_ground_missile
+item	superbwarfare:large_battery_pack	Large Battery Pack		recipe crafting_shaped×1, superbwarfare:vehicle_assembling×1 [superbwarfare:large_battery_pack (+1)]	4: superbwarfare:a_10a, superbwarfare:annihilator (+2)
+item	superbwarfare:large_motor	Large Motor		recipe crafting_shaped×1 [superbwarfare:large_motor]	25: superbwarfare:ah_6, superbwarfare:bmp_2 (+23)
+item	superbwarfare:large_propeller	Large Propeller		recipe crafting_shaped×1 [superbwarfare:large_propeller]	4: superbwarfare:ah_6, superbwarfare:ju_87 (+2)
+item	superbwarfare:large_shell_ap	Large Caliber Armor Piercing Shell		recipe crafting_shaped×2, create:item_application×1 [superbwarfare:compat/create/item_application/large_shell_ap (+2)]	1: superbwarfare:ptkm_1r
+item	superbwarfare:large_shell_cm	Large Caliber Cluster Munitions Shell		recipe crafting_shaped×1, create:item_application×1 [superbwarfare:compat/create/item_application/large_shell_cm (+1)]
+item	superbwarfare:large_shell_gs	Large Caliber Grapeshot Shell		recipe crafting_shaped×1, create:item_application×1 [superbwarfare:compat/create/item_application/large_shell_gs (+1)]
+item	superbwarfare:large_shell_he	Large Caliber High Explosive Shell		recipe crafting_shaped×2, create:item_application×1 [superbwarfare:compat/create/item_application/large_shell_he (+2)]
+item	superbwarfare:large_shell_wp	Large Caliber White Phosphorus Shell		recipe crafting_shaped×1, create:item_application×1 [superbwarfare:compat/create/item_application/large_shell_wp (+1)]
+item	superbwarfare:laser_unit	Laser Unit		recipe crafting_shaped×1 [superbwarfare:laser_unit]	2: superbwarfare:edd, superbwarfare:laser_tower
+item	superbwarfare:lead_block	Lead Block			26: alchemistry:dissolver/storage_blocks/lead, createmetalwork:bigcannons/melting/lead_block_from_alltheores (+24)
+item	superbwarfare:lead_ingot	Lead Ingot			114: advanced_ae:eaelargeappupgrade, advanced_ae:smallappupgrade (+112)
+item	superbwarfare:legendary_blueprint_data_chip	Legendary Blueprint Data Chip		recipe crafting_shaped×1, superbwarfare:researching×2 [superbwarfare:legendary_blueprint_data_chip (+2)]	5: superbwarfare:legendary_blueprint_data_chip_researching, superbwarfare:legendary_blueprint_data_chip_researching_boost (+3)
+item	superbwarfare:legendary_material_pack	Legendary Material Pack		recipe crafting_shapeless×1 [superbwarfare:legendary_material_pack]	6: superbwarfare:aa_12_smithing, superbwarfare:heavy_armament_module (+4)
+item	superbwarfare:light_armament_module	Light Armament Module		recipe crafting_shaped×1 [superbwarfare:light_armament_module]	7: superbwarfare:ac_130h, superbwarfare:ah_6 (+5)
+item	superbwarfare:longer_wire	Longer Wire		recipe crafting_shaped×1 [superbwarfare:perk/longer_wire]
+item	superbwarfare:lucky_container	Lucky Container		mined superbwarfare:lucky_container
+item	superbwarfare:lunge_mine	Lunge Mine	entity_interaction_range +1.5 mainhand	recipe crafting_shaped×1 [superbwarfare:lunge_mine]
+item	superbwarfare:m18_smoke_grenade	M18 Smoke Grenade		recipe crafting_shaped×1, crafting_shapeless×1 [superbwarfare:m18_smoke_grenade (+1)]	1: superbwarfare:vehicle_smoke_ammo_from_m18_smoke_grenade
+item	superbwarfare:m_1911	M1911A1	movement_speed -2% mainhand	recipe smithing_transform×1 [superbwarfare:m_1911_smithing]
+item	superbwarfare:m_1911_blueprint	M1911 Blueprint		recipe crafting_shaped×1, superbwarfare:researching×1 [superbwarfare:m_1911_blueprint_copy (+1)]; loot superbwarfare:chests/blue_print_common, superbwarfare:chests/blue_print_rare, superbwarfare:containers/blueprints (+1)	3: superbwarfare:m_1911_blueprint_copy, superbwarfare:m_1911_blueprint_copy_researching (+1)
+item	superbwarfare:m_2_hb	M2HB	movement_speed -9% mainhand	recipe smithing_transform×1 [superbwarfare:m_2_hb_smithing]
+item	superbwarfare:m_2_hb_blueprint	M2HB Blueprint		recipe crafting_shaped×1, superbwarfare:researching×1 [superbwarfare:m_2_hb_blueprint_copy (+1)]; loot superbwarfare:chests/blue_print_common, superbwarfare:chests/blue_print_rare, superbwarfare:containers/blueprints	3: superbwarfare:m_2_hb_blueprint_copy, superbwarfare:m_2_hb_blueprint_copy_researching (+1)
+item	superbwarfare:m_4	M4A1	movement_speed -3% mainhand	recipe smithing_transform×1 [superbwarfare:m_4_smithing]
+item	superbwarfare:m_4_blueprint	M4A1 Blueprint		recipe crafting_shaped×1, superbwarfare:researching×1 [superbwarfare:m_4_blueprint_copy (+1)]; loot superbwarfare:chests/blue_print_common, superbwarfare:chests/blue_print_rare, superbwarfare:containers/blueprints	3: superbwarfare:m_4_blueprint_copy, superbwarfare:m_4_blueprint_copy_researching (+1)
+item	superbwarfare:m_60	M60	movement_speed -5% mainhand	recipe smithing_transform×1 [superbwarfare:m_60_smithing]
+item	superbwarfare:m_60_blueprint	M60 Blueprint		recipe crafting_shaped×1, superbwarfare:researching×1 [superbwarfare:m_60_blueprint_copy (+1)]; loot superbwarfare:chests/blue_print_common, superbwarfare:chests/blue_print_epic, superbwarfare:chests/blue_print_rare (+1)	3: superbwarfare:m_60_blueprint_copy, superbwarfare:m_60_blueprint_copy_researching (+1)
+item	superbwarfare:m_79	M79 Launcher	movement_speed -3% mainhand	recipe smithing_transform×1 [superbwarfare:m_79_smithing]
+item	superbwarfare:m_79_blueprint	M79 Blueprint		recipe crafting_shaped×1, superbwarfare:researching×1 [superbwarfare:m_79_blueprint_copy (+1)]; loot superbwarfare:chests/blue_print_common, superbwarfare:chests/blue_print_rare, superbwarfare:containers/blueprints (+1)	3: superbwarfare:m_79_blueprint_copy, superbwarfare:m_79_blueprint_copy_researching (+1)
+item	superbwarfare:m_870	M870 MCS	movement_speed -3% mainhand, attack_damage +15 mainhand	recipe smithing_transform×1 [superbwarfare:m_870_smithing]
+item	superbwarfare:m_870_blueprint	M870 Blueprint		recipe crafting_shaped×1, superbwarfare:researching×1 [superbwarfare:m_870_blueprint_copy (+1)]; loot superbwarfare:chests/blue_print_common, superbwarfare:chests/blue_print_rare, superbwarfare:containers/blueprints (+1)	3: superbwarfare:m_870_blueprint_copy, superbwarfare:m_870_blueprint_copy_researching (+1)
+item	superbwarfare:m_98b	M98B	movement_speed -4% mainhand	recipe smithing_transform×1 [superbwarfare:m_98b_smithing]
+item	superbwarfare:m_98b_blueprint	M98B Blueprint		recipe crafting_shaped×1, superbwarfare:researching×1 [superbwarfare:m_98b_blueprint_copy (+1)]; loot superbwarfare:chests/blue_print_common, superbwarfare:chests/blue_print_epic, superbwarfare:chests/blue_print_rare (+2)	3: superbwarfare:m_98b_blueprint_copy, superbwarfare:m_98b_blueprint_copy_researching (+1)
+item	superbwarfare:magnificent_howl	Magnificent Howl
+item	superbwarfare:marlin	Marlin-1894	movement_speed -2% mainhand	recipe smithing_transform×1 [superbwarfare:marlin_smithing]
+item	superbwarfare:marlin_blueprint	Marlin-1894 Blueprint		recipe crafting_shaped×1, superbwarfare:researching×1 [superbwarfare:marlin_blueprint_copy (+1)]; loot superbwarfare:chests/blue_print_common, superbwarfare:chests/blue_print_rare, superbwarfare:containers/blueprints (+1)	3: superbwarfare:marlin_blueprint_copy, superbwarfare:marlin_blueprint_copy_researching (+1)
+item	superbwarfare:medical_kit	Medical Kit		recipe crafting_shaped×1 [superbwarfare:medical_kit]
+item	superbwarfare:medium_aerial_bomb	Medium Aerial Bomb		recipe crafting_shaped×2, crafting_shapeless×1 [superbwarfare:medium_aerial_bomb (+2)]	2: superbwarfare:large_aerial_bomb, superbwarfare:small_aerial_bomb_from_medium_aerial_bomb
+item	superbwarfare:medium_anti_air_missile	Medium Anti Air Missile		recipe crafting_shaped×1, crafting_shapeless×1 [superbwarfare:medium_anti_air_missile (+1)]	1: superbwarfare:large_anti_air_missile
+item	superbwarfare:medium_anti_ground_missile	Medium Anti Ground Missile		recipe crafting_shapeless×1 [superbwarfare:medium_anti_ground_missile]	1: superbwarfare:javelin_missile_convert
+item	superbwarfare:medium_armament_module	Medium Armament Module		recipe crafting_shaped×1 [superbwarfare:medium_armament_module]	9: superbwarfare:ac_130h, superbwarfare:bmp_2 (+7)
+item	superbwarfare:medium_battery_pack	Medium Battery Pack		recipe crafting_shaped×1, superbwarfare:vehicle_assembling×1 [superbwarfare:medium_battery_pack (+1)]	17: superbwarfare:ah_6, superbwarfare:bmp_2 (+15)
+item	superbwarfare:medium_rocket_ap	Medium Caliber Armor Piercing Rocket		recipe crafting_shaped×1 [superbwarfare:medium_rocket_ap]
+item	superbwarfare:medium_rocket_cm	Medium Caliber Cluster Munitions Rocket		recipe crafting_shaped×1 [superbwarfare:medium_rocket_cm]
+item	superbwarfare:medium_rocket_he	Medium Caliber High Explosive Rocket		recipe crafting_shaped×1 [superbwarfare:medium_rocket_he]
+item	superbwarfare:medium_shell_aa	Medium Caliber Anti Air Shells		recipe crafting_shaped×1 [superbwarfare:medium_shell_aa]
+item	superbwarfare:medium_shell_ap	Medium Caliber Armor Piercing Shells		recipe crafting_shaped×1 [superbwarfare:medium_shell_ap]
+item	superbwarfare:medium_shell_gs	Medium Caliber Grapeshot Shells		recipe crafting_shaped×1 [superbwarfare:medium_shell_gs]
+item	superbwarfare:medium_shell_he	Medium Caliber High Explosive Shells		recipe crafting_shaped×1 [superbwarfare:medium_shell_he]
+item	superbwarfare:micro_missile	Micro Missile		recipe crafting_shaped×1 [superbwarfare:perk/micro_missile]
+item	superbwarfare:military_shovel	Military Shovel	durability 810, attack_damage +10 mainhand, attack_speed -2.6 mainhand, epicfight_poise:poise_damage +110 mainhand, epicfight_poise:stance_damage +6 mainhand	recipe crafting_shaped×1 [superbwarfare:military_shovel]
+item	superbwarfare:minigun	M134 Minigun	movement_speed -6% mainhand	recipe smithing_transform×1 [superbwarfare:minigun_smithing]
+item	superbwarfare:minigun_blueprint	M134 Blueprint		recipe crafting_shaped×1, superbwarfare:researching×1 [superbwarfare:minigun_blueprint_copy (+1)]; loot superbwarfare:chests/blue_print_epic, superbwarfare:chests/blue_print_rare, superbwarfare:containers/blueprints (+1)	3: superbwarfare:minigun_blueprint_copy, superbwarfare:minigun_blueprint_copy_researching (+1)
+item	superbwarfare:missile_engine	Missile Engine		recipe crafting_shaped×1 [superbwarfare:missile_engine]	3: superbwarfare:javelin_missile, superbwarfare:large_anti_ground_missile (+1)
+item	superbwarfare:mk_14	MK-14EBR	movement_speed -3% mainhand	recipe smithing_transform×1 [superbwarfare:mk_14_smithing]
+item	superbwarfare:mk_14_blueprint	MK-14EBR Blueprint		recipe crafting_shaped×1, superbwarfare:researching×1 [superbwarfare:mk_14_blueprint_copy (+1)]; loot superbwarfare:chests/blue_print_common, superbwarfare:chests/blue_print_epic, superbwarfare:chests/blue_print_rare (+1)	3: superbwarfare:mk_14_blueprint_copy, superbwarfare:mk_14_blueprint_copy_researching (+1)
+item	superbwarfare:mk_42_blueprint	5''/54 Mk42 Blueprint		recipe crafting_shaped×1, superbwarfare:researching×1 [superbwarfare:mk_42_blueprint_copy (+1)]; loot superbwarfare:chests/blue_print_epic, superbwarfare:chests/blue_print_rare, superbwarfare:special/common/blueprints	3: superbwarfare:mk_42, superbwarfare:mk_42_blueprint_copy (+1)
+item	superbwarfare:mle_1934_blueprint	138.6mm50 Mle1934 R1938 Blueprint		recipe crafting_shaped×1, superbwarfare:researching×1 [superbwarfare:mle_1934_blueprint_copy (+1)]; loot superbwarfare:chests/blue_print_epic, superbwarfare:chests/blue_print_rare, superbwarfare:special/common/blueprints	3: superbwarfare:mle_1934, superbwarfare:mle_1934_blueprint_copy (+1)
+item	superbwarfare:monitor	Monitor	attack_damage +2 mainhand, attack_speed -2.4 mainhand, epicfight_poise:poise_damage +110 mainhand, epicfight_poise:stance_damage +6 mainhand	recipe crafting_shaped×1, crafting_shapeless×1 [superbwarfare:monitor (+1)]	2: superbwarfare:artillery_indicator, superbwarfare:monitor_clear
+item	superbwarfare:monster_hunter	Monster Hunter
+item	superbwarfare:mortar_barrel	Mortar Barrel		recipe crafting_shaped×1 [superbwarfare:mortar_barrel]	3: superbwarfare:mortar_deployer, superbwarfare:sodayo_pick_up_tow (+1)
+item	superbwarfare:mortar_base_plate	Mortar Base Plate		recipe crafting_shaped×1 [superbwarfare:mortar_base_plate]	1: superbwarfare:mortar_deployer
+item	superbwarfare:mortar_bipod	Mortar Bipod		recipe crafting_shaped×1 [superbwarfare:mortar_bipod]	3: superbwarfare:mortar_deployer, superbwarfare:sodayo_pick_up_tow (+1)
+item	superbwarfare:mortar_deployer	Mortar		recipe crafting_shaped×1 [superbwarfare:mortar_deployer]
+item	superbwarfare:mortar_shell	Mortar Shell		recipe crafting_shaped×1 [superbwarfare:mortar_shell]; loot superbwarfare:chests/blue_print_common, superbwarfare:chests/blue_print_epic, superbwarfare:chests/blue_print_rare
+item	superbwarfare:mortar_shell_smoke	Mortar Smoke Shell		recipe crafting_shaped×1 [superbwarfare:mortar_shell_smoke]
+item	superbwarfare:mortar_shell_wp	Mortar White Phosphorus Shell		recipe crafting_shaped×1 [superbwarfare:mortar_shell_wp]
+item	superbwarfare:mosin_nagant	Mosin Nagant	movement_speed -3% mainhand	recipe smithing_transform×1 [superbwarfare:mosin_nagant_smithing]
+item	superbwarfare:mosin_nagant_blueprint	Mosin Nagant Blueprint		recipe crafting_shaped×1, superbwarfare:researching×1 [superbwarfare:mosin_nagant_blueprint_copy (+1)]; loot superbwarfare:chests/blue_print_common, superbwarfare:chests/blue_print_rare, superbwarfare:containers/blueprints (+1)	3: superbwarfare:mosin_nagant_blueprint_copy, superbwarfare:mosin_nagant_blueprint_copy_researching (+1)
+item	superbwarfare:motor	Motor		recipe crafting_shaped×1 [superbwarfare:motor]	8: superbwarfare:drone, superbwarfare:fumo_25 (+6)
+item	superbwarfare:mp_443	MP-443	movement_speed -1% mainhand	recipe smithing_transform×1 [superbwarfare:mp_443_smithing]
+item	superbwarfare:mp_443_blueprint	MP-443 Blueprint		recipe crafting_shaped×1, superbwarfare:researching×1 [superbwarfare:mp_443_blueprint_copy (+1)]; loot superbwarfare:chests/blue_print_common, superbwarfare:chests/blue_print_rare, superbwarfare:containers/blueprints (+1)	3: superbwarfare:mp_443_blueprint_copy, superbwarfare:mp_443_blueprint_copy_researching (+1)
+item	superbwarfare:mp_5	MP5	movement_speed -3% mainhand	recipe smithing_transform×1 [superbwarfare:mp_5_smithing]
+item	superbwarfare:mp_5_blueprint	MP5 Blueprint		recipe crafting_shaped×1, superbwarfare:researching×1 [superbwarfare:mp_5_blueprint_copy (+1)]; loot superbwarfare:chests/blue_print_common	3: superbwarfare:mp_5_blueprint_copy, superbwarfare:mp_5_blueprint_copy_researching (+1)
+item	superbwarfare:netherite_action	Netherite Action		recipe smithing_transform×1 [superbwarfare:netherite_action]	1: superbwarfare:legendary_material_pack
+item	superbwarfare:netherite_barrel	Netherite Barrel		recipe smithing_transform×1 [superbwarfare:netherite_barrel]	1: superbwarfare:legendary_material_pack
+item	superbwarfare:netherite_hammer	Netherite Hammer	durability 2031, attack_damage +79 mainhand, attack_speed -3.5 mainhand, epicfight:stamina -4.5 mainhand, epicfight_poise:poise_damage +300 mainhand, epicfight_poise:stance_damage +15 mainhand	recipe smithing_transform×1 [superbwarfare:netherite_hammer]
+item	superbwarfare:netherite_spring	Netherite Spring		recipe smithing_transform×1 [superbwarfare:netherite_spring]	1: superbwarfare:legendary_material_pack
+item	superbwarfare:netherite_trigger	Netherite Trigger		recipe smithing_transform×1 [superbwarfare:netherite_trigger]	1: superbwarfare:legendary_material_pack
+item	superbwarfare:ntw_20	NTW-20	movement_speed -7% mainhand	recipe smithing_transform×1 [superbwarfare:ntw_20_smithing]
+item	superbwarfare:ntw_20_blueprint	NTW-20 Blueprint		recipe crafting_shaped×1, superbwarfare:researching×1 [superbwarfare:ntw_20_blueprint_copy (+1)]; loot superbwarfare:chests/blue_print_epic, superbwarfare:chests/blue_print_rare, superbwarfare:containers/blueprints (+1)	3: superbwarfare:ntw_20_blueprint_copy, superbwarfare:ntw_20_blueprint_copy_researching (+1)
+item	superbwarfare:one_two_punch	One-Two Punch
+item	superbwarfare:parachute	Parachute	durability 600	recipe crafting_shaped×1 [superbwarfare:parachute]
+item	superbwarfare:phase_penetrating_bullet	Phase Penetrating Bullet		recipe crafting_shaped×1 [superbwarfare:perk/phase_penetrating_bullet]
+item	superbwarfare:phosphorus_flame_bullet	Phosphorus Flame Bullet
+item	superbwarfare:poisonous_bullet	Poisonous Bullet		recipe crafting_shaped×1 [superbwarfare:perk/poisonous_bullet]
+item	superbwarfare:potion_mortar_shell	Potion Mortar Shell
+item	superbwarfare:powerful_attraction	Powerful Attraction		recipe crafting_shaped×1 [superbwarfare:perk/powerful_attraction]
+item	superbwarfare:powerful_cooler	Powerful Cooler		recipe crafting_shaped×1 [superbwarfare:perk/powerful_cooler]
+item	superbwarfare:primer	Primer		recipe crafting_shaped×1, create:item_application×1 [superbwarfare:compat/create/item_application/primer (+1)]	15: superbwarfare:grain, superbwarfare:grenade_40mm (+13)
+item	superbwarfare:propeller	Propeller		recipe crafting_shaped×1 [superbwarfare:propeller]	6: superbwarfare:ah_6, superbwarfare:drone (+4)
+item	superbwarfare:ptkm_1r	PTKM-1R Anti-tank Mine		recipe crafting_shaped×1 [superbwarfare:ptkm_1r]
+item	superbwarfare:qbz_191	QBZ-191	movement_speed -3% mainhand	recipe smithing_transform×1 [superbwarfare:qbz_191_smithing]
+item	superbwarfare:qbz_191_blueprint	QBZ-191 Blueprint		recipe crafting_shaped×1, superbwarfare:researching×1 [superbwarfare:qbz_191_blueprint_copy (+1)]; loot superbwarfare:chests/blue_print_common, superbwarfare:chests/blue_print_epic, superbwarfare:chests/blue_print_rare (+1)	3: superbwarfare:qbz_191_blueprint_copy, superbwarfare:qbz_191_blueprint_copy_researching (+1)
+item	superbwarfare:qbz_95	QBZ-95-1	movement_speed -3% mainhand	recipe smithing_transform×1 [superbwarfare:qbz_95_smithing]
+item	superbwarfare:qbz_95_blueprint	QBZ-95-1 Blueprint		recipe crafting_shaped×1, superbwarfare:researching×1 [superbwarfare:qbz_95_blueprint_copy (+1)]; loot superbwarfare:chests/blue_print_common, superbwarfare:chests/blue_print_rare, superbwarfare:containers/blueprints (+1)	3: superbwarfare:qbz_95_blueprint_copy, superbwarfare:qbz_95_blueprint_copy_researching (+1)
+item	superbwarfare:ql_1031	QL-1031 "Qinglan"	movement_speed -3% mainhand	recipe smithing_transform×1 [superbwarfare:ql_1031_smithing]
+item	superbwarfare:ql_1031_blueprint	QL-1031 "Qinglan" Blueprint		recipe crafting_shaped×1, superbwarfare:researching×1 [superbwarfare:ql_1031_blueprint_copy (+1)]; loot superbwarfare:chests/blue_print_epic, superbwarfare:chests/blue_print_rare, superbwarfare:containers/blueprints	3: superbwarfare:ql_1031_blueprint_copy, superbwarfare:ql_1031_blueprint_copy_researching (+1)
+item	superbwarfare:rare_blueprint_data_chip	Rare Blueprint Data Chip		recipe crafting_shaped×1, superbwarfare:researching×2 [superbwarfare:rare_blueprint_data_chip (+2)]	5: superbwarfare:rare_blueprint_data_chip_researching, superbwarfare:rare_blueprint_data_chip_researching_boost (+3)
+item	superbwarfare:rare_material_pack	Rare Material Pack		recipe crafting_shapeless×1 [superbwarfare:rare_material_pack]; loot superbwarfare:containers/common	17: superbwarfare:ak_12_smithing, superbwarfare:ak_47_smithing (+15)
+item	superbwarfare:raw_cemented_carbide_powder	Raw Cemented Carbide Powder		recipe crafting_shapeless×1 [superbwarfare:raw_cemented_carbide_powder]	1: superbwarfare:cemented_carbide_ingot_blasting
+item	superbwarfare:raw_galena_block	Raw Galena Block			14: alltheores:processing/lead/clump/from_raw_block, alltheores:processing/lead/shard/from_raw_block (+12)
+item	superbwarfare:raw_scheelite_block	Raw Scheelite Block			2: modern_industrialization:materials/tungsten/craft/raw_metal_from_raw_metal_block, modern_industrialization:materials/tungsten/unpacker/raw_metal
+item	superbwarfare:raw_silver	Raw Silver			26: alltheores:crafting/hammer/silver/dust_from_raw, alltheores:processing/silver/clump/from_raw (+24)
+item	superbwarfare:raw_silver_block	Raw Silver Block			13: alltheores:processing/silver/clump/from_raw_block, alltheores:processing/silver/shard/from_raw_block (+11)
+item	superbwarfare:reforging_table	Gun Reforge Table		recipe crafting_shaped×1 [superbwarfare:reforging_table]; mined superbwarfare:reforging_table
+item	superbwarfare:regeneration	Regeneration		recipe crafting_shaped×1 [superbwarfare:perk/regeneration]
+item	superbwarfare:repair_tool	Repair Tool	movement_speed -2% mainhand	recipe crafting_shaped×1 [superbwarfare:repair_tool]
+item	superbwarfare:rgo_grenade	RGO Grenade		recipe crafting_shaped×1 [superbwarfare:rgo_grenade]
+item	superbwarfare:rifle_ammo	Rifle Ammo		recipe crafting_shaped×1 [superbwarfare:rifle_ammo]; loot superbwarfare:containers/common
+item	superbwarfare:rifle_ammo_box	Rifle Ammo Box		loot superbwarfare:chests/blue_print_common, superbwarfare:chests/blue_print_epic, superbwarfare:chests/blue_print_rare
+item	superbwarfare:riot_bullet	Riot Bullet		recipe crafting_shaped×1 [superbwarfare:perk/riot_bullet]
+item	superbwarfare:rpg	RPG-7	movement_speed -4% mainhand	recipe smithing_transform×1 [superbwarfare:rpg_smithing]
+item	superbwarfare:rpg_blueprint	RPG-7 Blueprint		recipe crafting_shaped×1, superbwarfare:researching×1 [superbwarfare:rpg_blueprint_copy (+1)]; loot superbwarfare:chests/blue_print_common, superbwarfare:chests/blue_print_rare, superbwarfare:containers/blueprints	3: superbwarfare:rpg_blueprint_copy, superbwarfare:rpg_blueprint_copy_researching (+1)
+item	superbwarfare:rpg_rocket_standard	RPG Rocket PG-7VM	attack_damage +5 mainhand, attack_speed -2.4 mainhand, epicfight_poise:poise_damage +110 mainhand, epicfight_poise:stance_damage +6 mainhand	recipe crafting_shaped×1 [superbwarfare:rpg_rocket_standard]; loot superbwarfare:chests/blue_print_common, superbwarfare:chests/blue_print_epic, superbwarfare:chests/blue_print_rare
+item	superbwarfare:rpg_rocket_tbg	RPG Rocket Yasin 105 TBG	attack_damage +6 mainhand, attack_speed -2.4 mainhand, epicfight_poise:poise_damage +110 mainhand, epicfight_poise:stance_damage +6 mainhand	recipe crafting_shaped×1 [superbwarfare:rpg_rocket_tbg]; loot superbwarfare:chests/blue_print_common, superbwarfare:chests/blue_print_epic, superbwarfare:chests/blue_print_rare
+item	superbwarfare:rpk	RPK	movement_speed -4% mainhand	recipe smithing_transform×1 [superbwarfare:rpk_smithing]
+item	superbwarfare:rpk_blueprint	RPK Blueprint		recipe crafting_shaped×1, superbwarfare:researching×1 [superbwarfare:rpk_blueprint_copy (+1)]; loot superbwarfare:chests/blue_print_common, superbwarfare:chests/blue_print_epic, superbwarfare:chests/blue_print_rare (+1)	3: superbwarfare:rpk_blueprint_copy, superbwarfare:rpk_blueprint_copy_researching (+1)
+item	superbwarfare:ru_chest_6b43	Russian 6b43 Chest	durability 800, armor +8 chest, armor_toughness +4 chest, knockback_resistance +0.05 chest, superbwarfare:bullet_resistance +0.5 chest, epicfight:stamina -2.25 chest, epicfight_poise:poise +32 chest	recipe crafting_shaped×1 [superbwarfare:ru_chest_6b43]
+item	superbwarfare:ru_helmet_6b47	Russian 6b47 Helmet	durability 550, armor +3 head, armor_toughness +4 head, knockback_resistance +0.05 head, superbwarfare:bullet_resistance +0.2 head, epicfight:stamina -0.75 head, epicfight_poise:poise +12 head	recipe crafting_shaped×1 [superbwarfare:ru_helmet_6b47]
+item	superbwarfare:sandbag	Sandbag		recipe crafting_shaped×1 [superbwarfare:sandbag]; mined superbwarfare:sandbag
+item	superbwarfare:scheelite	Raw Scheelite			17: ars_unification:crush/modern_industrialization/materials/tungsten/macerator/raw_metal, celestech:triturador/otros_mods/tungsten_raw (+15)
+item	superbwarfare:scheelite_ore	Scheelite Ore			14: alchemistry:dissolver/ores/tungsten, ars_unification:crush/modern_industrialization/materials/tungsten/macerator/ore_to_raw (+12)
+item	superbwarfare:secondary_cataclysm	Secondary Cataclysm	movement_speed -5% mainhand, attack_damage +19 mainhand	recipe smithing_transform×1 [superbwarfare:secondary_cataclysm_smithing]
+item	superbwarfare:secondary_cataclysm_blueprint	Secondary Cataclysm Blueprint		recipe crafting_shaped×1, superbwarfare:researching×1 [superbwarfare:secondary_cataclysm_blueprint_copy (+1)]; loot superbwarfare:chests/blue_print_epic, superbwarfare:chests/blue_print_rare, superbwarfare:containers/blueprints	3: superbwarfare:secondary_cataclysm_blueprint_copy, superbwarfare:secondary_cataclysm_blueprint_copy_researching (+1)
+item	superbwarfare:seeker	Seeker		recipe crafting_shaped×1 [superbwarfare:seeker]	4: superbwarfare:javelin_missile, superbwarfare:large_anti_ground_missile (+2)
+item	superbwarfare:senpai_spawn_egg	Senpai Spawn Egg
+item	superbwarfare:sentinel	Sentinel	movement_speed -4% mainhand	recipe smithing_transform×1 [superbwarfare:sentinel_smithing]
+item	superbwarfare:sentinel_blueprint	SENTINEL Blueprint		recipe crafting_shaped×1, superbwarfare:researching×1 [superbwarfare:sentinel_blueprint_copy (+1)]; loot superbwarfare:chests/blue_print_common, superbwarfare:chests/blue_print_epic, superbwarfare:chests/blue_print_rare (+1)	3: superbwarfare:sentinel_blueprint_copy, superbwarfare:sentinel_blueprint_copy_researching (+1)
+item	superbwarfare:shortcut_pack	Shortcut Pack		recipe crafting_shapeless×1 [superbwarfare:shortcut_pack]
+item	superbwarfare:shotgun_ammo	Shotgun Ammo		recipe crafting_shaped×1 [superbwarfare:shotgun_ammo]; loot superbwarfare:containers/common
+item	superbwarfare:shotgun_ammo_box	Shotgun Ammo Box		loot superbwarfare:chests/blue_print_common, superbwarfare:chests/blue_print_epic, superbwarfare:chests/blue_print_rare
+item	superbwarfare:silver_block	Silver Block			13: alchemistry:dissolver/storage_blocks/silver, createmetalwork:bigcannons/melting/silver_block_from_alltheores (+11)
+item	superbwarfare:silver_bullet	Silver Bullet		recipe crafting_shaped×1 [superbwarfare:perk/silver_bullet]
+item	superbwarfare:silver_ingot	Silver Ingot			57: advanced_ae:eaelargeappupgrade, advanced_ae:smallappupgrade (+55)
+item	superbwarfare:silver_ore	Silver Ore			18: alchemistry:dissolver/ores/silver, alltheores:crafting/hammer/silver/dust_from_ore (+16)
+item	superbwarfare:skin_spray	Skin Spray		recipe crafting_shaped×1 [superbwarfare:skin_spray]
+item	superbwarfare:sks	SKS	movement_speed -3% mainhand	recipe smithing_transform×1 [superbwarfare:sks_smithing]
+item	superbwarfare:sks_blueprint	SKS Blueprint		recipe crafting_shaped×1, superbwarfare:researching×1 [superbwarfare:sks_blueprint_copy (+1)]; loot superbwarfare:chests/blue_print_common, superbwarfare:chests/blue_print_rare, superbwarfare:containers/blueprints (+1)	3: superbwarfare:sks_blueprint_copy, superbwarfare:sks_blueprint_copy_researching (+1)
+item	superbwarfare:slime_covered_leather	Slime Covered Leather		recipe crafting_shapeless×1 [superbwarfare:slime_covered_leather]	1: superbwarfare:engineering_plastic
+item	superbwarfare:small_aerial_bomb	Small Aerial Bomb		recipe crafting_shapeless×1 [superbwarfare:small_aerial_bomb_from_medium_aerial_bomb]	1: superbwarfare:medium_aerial_bomb_from_small_aerial_bomb
+item	superbwarfare:small_battery_pack	Small Battery Pack		recipe crafting_shaped×1, superbwarfare:vehicle_assembling×1 [superbwarfare:small_battery_pack_assembling (+1)]	4: superbwarfare:kv_16, superbwarfare:laser_tower (+2)
+item	superbwarfare:small_container	Small Container		mined superbwarfare:small_container
+item	superbwarfare:small_rocket	Small Caliber Rocket		recipe crafting_shaped×1 [superbwarfare:small_rocket]	3: superbwarfare:medium_rocket_ap, superbwarfare:medium_rocket_cm (+1)
+item	superbwarfare:small_shell_aa	Small Caliber Anti Air Shells		recipe crafting_shaped×1 [superbwarfare:small_shell_aa]
+item	superbwarfare:small_shell_ap	Small Caliber Armor Piercing Shells		recipe crafting_shaped×1, crafting_shapeless×1 [superbwarfare:compat/createbigcannons/small_shell_ap_crafting (+1)]
+item	superbwarfare:small_shell_gs	Small Caliber Grapeshot Shells		recipe crafting_shaped×1 [superbwarfare:small_shell_gs]
+item	superbwarfare:small_shell_he	Small Caliber High Explosive Shells		recipe crafting_shaped×1 [superbwarfare:small_shell_he]
+item	superbwarfare:sniper_ammo	Sniper Ammo		recipe crafting_shaped×1 [superbwarfare:sniper_ammo]; loot superbwarfare:containers/common
+item	superbwarfare:sniper_ammo_box	Sniper Ammo Box		loot superbwarfare:chests/blue_print_common, superbwarfare:chests/blue_print_epic, superbwarfare:chests/blue_print_rare
+item	superbwarfare:steel_action	Steel Action		recipe crafting_shaped×1 [superbwarfare:steel_action]	1: superbwarfare:rare_material_pack
+item	superbwarfare:steel_barrel	Steel Barrel		recipe crafting_shaped×1 [superbwarfare:steel_barrel]	4: superbwarfare:light_armament_module, superbwarfare:rare_material_pack (+2)
+item	superbwarfare:steel_block	Steel Block			40: alloyed:stonecutting/steel_sheet_metal_from_steel_block, createbigcannons:melting/melt_steel_block (+38)
+item	superbwarfare:steel_coil_spawn_egg	Steel Coil Spawn Egg
+item	superbwarfare:steel_hammer	Steel Hammer	durability 400, attack_damage +14 mainhand, attack_speed -3.2 mainhand, epicfight:stamina -4.5 mainhand, epicfight_poise:poise_damage +300 mainhand, epicfight_poise:stance_damage +15 mainhand	recipe crafting_shaped×1 [superbwarfare:steel_hammer]
+item	superbwarfare:steel_ingot	Steel Ingot			543: advanced_ae:eaelargeappupgrade, advanced_ae:smallappupgrade (+541)
+item	superbwarfare:steel_pipe	Steel Pipe	durability 810, attack_damage +9 mainhand, attack_speed -3 mainhand, epicfight:stamina -3 mainhand, epicfight_poise:poise_damage +200 mainhand, epicfight_poise:stance_damage +10 mainhand	recipe crafting_shaped×1 [superbwarfare:steel_pipe]
+item	superbwarfare:steel_plate	Steel Plate			499: alloyed:crafting/steel_catwalk, alloyed:crafting/steel_mesh_fence (+497)
+item	superbwarfare:steel_spring	Steel Spring		recipe crafting_shaped×1 [superbwarfare:steel_spring]	1: superbwarfare:rare_material_pack
+item	superbwarfare:steel_trigger	Steel Trigger		recipe crafting_shaped×1 [superbwarfare:steel_trigger]	2: superbwarfare:rare_material_pack, superbwarfare:repair_tool
+item	superbwarfare:subsistence	Subsistence			1: superbwarfare:perk/backpack_linked_magazine
+item	superbwarfare:super_star_shooter	Super Star Shooter	movement_speed -11% mainhand	recipe smithing_transform×1 [superbwarfare:super_star_shooter_smithing]
+item	superbwarfare:super_star_shooter_blueprint	Superb Star Shooter Blueprint		recipe crafting_shaped×1, superbwarfare:researching×1 [superbwarfare:super_star_shooter_blueprint_copy (+1)]	3: superbwarfare:super_star_shooter_blueprint_copy, superbwarfare:super_star_shooter_blueprint_copy_researching (+1)
+item	superbwarfare:superb_blueprint_data_chip	Superb Blueprint Data Chip		recipe superbwarfare:researching×2 [superbwarfare:superb_blueprint_data_chip_from_blueprint (+1)]	4: superbwarfare:superb_blueprint_data_chip_researching, superbwarfare:superb_blueprint_data_chip_researching_boost (+2)
+item	superbwarfare:superb_item_interface	Superb Item Interface		recipe crafting_shaped×1 [superbwarfare:superb_item_interface]; mined superbwarfare:superb_item_interface
+item	superbwarfare:superb_material_pack	Superb Material Pack		recipe crafting_shaped×1 [superbwarfare:superb_material_pack]	1: superbwarfare:super_star_shooter_smithing
+item	superbwarfare:svd	SVD	movement_speed -3% mainhand	recipe smithing_transform×1 [superbwarfare:svd_smithing]
+item	superbwarfare:svd_blueprint	SVD Blueprint		recipe crafting_shaped×1, superbwarfare:researching×1 [superbwarfare:svd_blueprint_copy (+1)]; loot superbwarfare:chests/blue_print_common, superbwarfare:chests/blue_print_epic, superbwarfare:chests/blue_print_rare (+1)	3: superbwarfare:svd_blueprint_copy, superbwarfare:svd_blueprint_copy_researching (+1)
+item	superbwarfare:swarm_drone	Swarm Drone		recipe crafting_shaped×1 [superbwarfare:swarm_drone]
+item	superbwarfare:t_baton	T-Baton	durability 1115, attack_damage +8 mainhand, attack_speed -2 mainhand, epicfight_poise:poise_damage +75 mainhand, epicfight_poise:stance_damage +6 mainhand	recipe crafting_shaped×1 [superbwarfare:t_baton]
+item	superbwarfare:tactical_terminal	Personal Tactical Terminal
+item	superbwarfare:target_deployer	Target		recipe crafting_shaped×1 [superbwarfare:target_deployer]	1: superbwarfare:dps_generator_deployer
+item	superbwarfare:target_lock	Target Lock
+item	superbwarfare:taser	Taser	movement_speed -1% mainhand	recipe smithing_transform×1 [superbwarfare:taser_smithing]
+item	superbwarfare:taser_blueprint	TASER Blueprint		recipe crafting_shaped×1, superbwarfare:researching×1 [superbwarfare:taser_blueprint_copy (+1)]; loot superbwarfare:chests/blue_print_common, superbwarfare:chests/blue_print_rare, superbwarfare:containers/blueprints (+1)	3: superbwarfare:taser_blueprint_copy, superbwarfare:taser_blueprint_copy_researching (+1)
+item	superbwarfare:taser_electrode	Taser Electrode		recipe crafting_shaped×1 [superbwarfare:taser_electrode]
+item	superbwarfare:thermal_imaging_goggles	Thermal Imaging Goggles		recipe crafting_shaped×1 [superbwarfare:thermal_imaging_goggles]
+item	superbwarfare:tm_62	TM-62 Anti-tank Mine		recipe crafting_shaped×1 [superbwarfare:tm_62]
+item	superbwarfare:tow_bar	Tow Bar		recipe crafting_shaped×1 [superbwarfare:tow_bar]
+item	superbwarfare:towline	Towline		recipe crafting_shaped×1 [superbwarfare:towline]
+item	superbwarfare:trachelium	"Trachelium-Caeruleum"	movement_speed -2% mainhand	recipe smithing_transform×1 [superbwarfare:trachelium_smithing]
+item	superbwarfare:trachelium_blueprint	TRACHELIUM Blueprint		recipe crafting_shaped×1, superbwarfare:researching×1 [superbwarfare:trachelium_blueprint_copy (+1)]; loot superbwarfare:chests/blue_print_epic, superbwarfare:chests/blue_print_rare, superbwarfare:containers/blueprints (+1)	3: superbwarfare:trachelium_blueprint_copy, superbwarfare:trachelium_blueprint_copy_researching (+1)
+item	superbwarfare:track	Track		recipe crafting_shaped×1 [superbwarfare:track]
+item	superbwarfare:transcript	Transcript		recipe crafting_shaped×1 [superbwarfare:transcript]
+item	superbwarfare:tungsten_block	Tungsten Block			10: alchemistry:dissolver/storage_blocks/tungsten, createmetalwork:bigcannons/melting/tungsten_block (+8)
+item	superbwarfare:tungsten_ingot	Tungsten Ingot			89: advanced_ae:eaelargeappupgrade, advanced_ae:smallappupgrade (+87)
+item	superbwarfare:tungsten_powder	Tungsten Powder			24: alchemistry:dissolver/dusts/tungsten, celestech:triturador/otros_mods/tungsten_ore (+22)
+item	superbwarfare:tungsten_rod	Tungsten Rod		recipe crafting_shaped×1 [superbwarfare:tungsten_rod]	3: superbwarfare:ap_head, superbwarfare:medium_shell_ap (+1)
+item	superbwarfare:turbo_charger	Turbocharger		recipe crafting_shaped×1 [superbwarfare:perk/turbo_charger]
+item	superbwarfare:us_chest_iotv	US IOTV Chest	durability 800, armor +8 chest, armor_toughness +4 chest, knockback_resistance +0.05 chest, superbwarfare:bullet_resistance +0.5 chest, epicfight:stamina -2.25 chest, epicfight_poise:poise +32 chest	recipe crafting_shaped×1 [superbwarfare:us_chest_iotv]
+item	superbwarfare:us_helmet_pasgt	US PASGT Helmet	durability 550, armor +3 head, armor_toughness +4 head, knockback_resistance +0.05 head, superbwarfare:bullet_resistance +0.2 head, epicfight:stamina -0.75 head, epicfight_poise:poise +12 head	recipe crafting_shaped×1 [superbwarfare:us_helmet_pasgt]
+item	superbwarfare:vector	Vector	movement_speed -2% mainhand	recipe smithing_transform×1 [superbwarfare:vector_smithing]
+item	superbwarfare:vector_blueprint	Vector Blueprint		recipe crafting_shaped×1, superbwarfare:researching×1 [superbwarfare:vector_blueprint_copy (+1)]; loot superbwarfare:chests/blue_print_common, superbwarfare:chests/blue_print_epic, superbwarfare:chests/blue_print_rare (+2)	3: superbwarfare:vector_blueprint_copy, superbwarfare:vector_blueprint_copy_researching (+1)
+item	superbwarfare:vehicle_assembling_table	Vehicle Assembling Table		recipe kubejs:shaped×1 [lead_leylines:gated_sbw_vehicle_table]; mined superbwarfare:vehicle_assembling_table	1: lead_leylines:ark_hull_grid
+item	superbwarfare:vehicle_damage_analyzer	Vehicle Damage Analyzer		recipe crafting_shaped×1 [superbwarfare:vehicle_damage_analyzer]
+item	superbwarfare:vehicle_deployer	Vehicle Deployer		mined superbwarfare:vehicle_deployer
+item	superbwarfare:vehicle_gun	Vehicle Gun	movement_speed -1% mainhand
+item	superbwarfare:vehicle_key	Vehicle Key		recipe crafting_shapeless×1, superbwarfare:vehicle_assembling×1 [superbwarfare:vehicle_key_assembling (+1)]	1: superbwarfare:vehicle_key_reset
+item	superbwarfare:vehicle_reset_kit	Vehicle Reset Kit		recipe superbwarfare:vehicle_assembling×1 [superbwarfare:vehicle_reset_kit_assembling]
+item	superbwarfare:vehicle_smoke_ammo	Vehicle Smoke Ammo		recipe crafting_shapeless×1 [superbwarfare:vehicle_smoke_ammo_from_m18_smoke_grenade]	1: superbwarfare:m18_smoke_grenade_from_vehicle_smoke_ammo
+item	superbwarfare:virtual_blueprint_data_chip	Virtual Blueprint Data Chip		recipe crafting_shaped×1, superbwarfare:researching×2 [superbwarfare:virtual_blueprint_data_chip (+2)]	4: superbwarfare:virtual_blueprint_data_chip_researching, superbwarfare:virtual_blueprint_data_chip_researching_boost (+2)
+item	superbwarfare:virtual_material_pack	Virtual Material Pack		recipe crafting_shapeless×1 [superbwarfare:virtual_material_pack]	3: superbwarfare:ql_1031_smithing, superbwarfare:secondary_cataclysm_smithing (+1)
+item	superbwarfare:volt_overload	Volt Overload		recipe crafting_shaped×1 [superbwarfare:perk/volt_overload]
+item	superbwarfare:vorpal_weapon	Vorpal Weapon
+item	superbwarfare:wheel	Wheel		recipe crafting_shaped×1 [superbwarfare:wheel]	1: superbwarfare:track
+item	superbwarfare:wp_head	White Phosphorus Warhead		recipe crafting_shaped×1 [superbwarfare:wp_head]	2: superbwarfare:compat/create/item_application/large_shell_wp, superbwarfare:large_shell_wp
+perk	superbwarfare:ap_bullet			registry superbwarfare:perk
+perk	superbwarfare:aqua_bullet			registry superbwarfare:perk
+perk	superbwarfare:backpack_linked_magazine			registry superbwarfare:perk
+perk	superbwarfare:battle_of_wits			registry superbwarfare:perk
+perk	superbwarfare:beast_bullet			registry superbwarfare:perk
+perk	superbwarfare:blade_bullet			registry superbwarfare:perk
+perk	superbwarfare:brain_storm			registry superbwarfare:perk
+perk	superbwarfare:cast_no_shadows			registry superbwarfare:perk
+perk	superbwarfare:cupid_arrow			registry superbwarfare:perk
+perk	superbwarfare:desperado			registry superbwarfare:perk
+perk	superbwarfare:eager_edge			registry superbwarfare:perk
+perk	superbwarfare:fair_means			registry superbwarfare:perk
+perk	superbwarfare:field_doctor			registry superbwarfare:perk
+perk	superbwarfare:firefly			registry superbwarfare:perk
+perk	superbwarfare:fourth_times_charm			registry superbwarfare:perk
+perk	superbwarfare:gutshot_straight			registry superbwarfare:perk
+perk	superbwarfare:he_bullet			registry superbwarfare:perk
+perk	superbwarfare:head_seeker			registry superbwarfare:perk
+perk	superbwarfare:heal_clip			registry superbwarfare:perk
+perk	superbwarfare:high_impact_reserves			registry superbwarfare:perk
+perk	superbwarfare:incendiary_bullet			registry superbwarfare:perk
+perk	superbwarfare:intelligent_chip			registry superbwarfare:perk
+perk	superbwarfare:jhp_bullet			registry superbwarfare:perk
+perk	superbwarfare:kill_clip			registry superbwarfare:perk
+perk	superbwarfare:killing_tally			registry superbwarfare:perk
+perk	superbwarfare:longer_wire			registry superbwarfare:perk
+perk	superbwarfare:magnificent_howl			registry superbwarfare:perk
+perk	superbwarfare:micro_missile			registry superbwarfare:perk
+perk	superbwarfare:monster_hunter			registry superbwarfare:perk
+perk	superbwarfare:one_two_punch			registry superbwarfare:perk
+perk	superbwarfare:phase_penetrating_bullet			registry superbwarfare:perk
+perk	superbwarfare:phosphorus_flame_bullet			registry superbwarfare:perk
+perk	superbwarfare:poisonous_bullet			registry superbwarfare:perk
+perk	superbwarfare:powerful_attraction			registry superbwarfare:perk
+perk	superbwarfare:powerful_cooler			registry superbwarfare:perk
+perk	superbwarfare:regeneration			registry superbwarfare:perk
+perk	superbwarfare:riot_bullet			registry superbwarfare:perk
+perk	superbwarfare:silver_bullet			registry superbwarfare:perk
+perk	superbwarfare:subsistence			registry superbwarfare:perk
+perk	superbwarfare:target_lock			registry superbwarfare:perk
+perk	superbwarfare:turbo_charger			registry superbwarfare:perk
+perk	superbwarfare:volt_overload			registry superbwarfare:perk
+perk	superbwarfare:vorpal_weapon			registry superbwarfare:perk
+profession	superbwarfare:armory			registry minecraft:villager_profession

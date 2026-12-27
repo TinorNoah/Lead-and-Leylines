@@ -1,0 +1,53 @@
+kind	id	name	stats	obtain	used_in
+item	agritechevolved:advanced_planter	Advanced Planter		recipe crafting_shaped×1 [agritechevolved:advanced_planter]; mined agritechevolved:advanced_planter
+item	agritechevolved:basic_acacia_planter	Acacia Planter		recipe crafting_shaped×1 [agritechevolved:basic_acacia_planter]; mined agritechevolved:basic_acacia_planter
+item	agritechevolved:basic_bamboo_planter	Bamboo Planter		recipe crafting_shaped×1 [agritechevolved:basic_bamboo_planter]; mined agritechevolved:basic_bamboo_planter
+item	agritechevolved:basic_birch_planter	Birch Planter		recipe crafting_shaped×1 [agritechevolved:basic_birch_planter]; mined agritechevolved:basic_birch_planter
+item	agritechevolved:basic_cherry_planter	Cherry Planter		recipe crafting_shaped×1 [agritechevolved:basic_cherry_planter]; mined agritechevolved:basic_cherry_planter
+item	agritechevolved:basic_crimson_planter	Crimson Planter		recipe crafting_shaped×1 [agritechevolved:basic_crimson_planter]; mined agritechevolved:basic_crimson_planter
+item	agritechevolved:basic_dark_oak_planter	Dark Oak Planter		recipe crafting_shaped×1 [agritechevolved:basic_dark_oak_planter]; mined agritechevolved:basic_dark_oak_planter
+item	agritechevolved:basic_jungle_planter	Jungle Planter		recipe crafting_shaped×1 [agritechevolved:basic_jungle_planter]; mined agritechevolved:basic_jungle_planter
+item	agritechevolved:basic_mangrove_planter	Mangrove Planter		recipe crafting_shaped×1 [agritechevolved:basic_mangrove_planter]; mined agritechevolved:basic_mangrove_planter
+item	agritechevolved:basic_planter	Oak Planter		recipe crafting_shaped×1 [agritechevolved:basic_planter]; mined agritechevolved:basic_planter
+item	agritechevolved:basic_spruce_planter	Spruce Planter		recipe crafting_shaped×1 [agritechevolved:basic_spruce_planter]; mined agritechevolved:basic_spruce_planter
+item	agritechevolved:basic_warped_planter	Warped Planter		recipe crafting_shaped×1 [agritechevolved:basic_warped_planter]; mined agritechevolved:basic_warped_planter
+item	agritechevolved:biomass	Biomass		recipe crafting_shapeless×1 [minecraft:biomass_from_compacted]	1: agritechevolved:compacted_biomass
+item	agritechevolved:biomass_burner	Biomass Burner		recipe crafting_shaped×1 [agritechevolved:biomass_burner]; mined agritechevolved:biomass_burner
+item	agritechevolved:black_terracotta_planter	Black Terracotta Planter		recipe crafting_shaped×1, crafting_shapeless×1 [agritechevolved:black_terracotta_planter (+1)]; mined agritechevolved:black_terracotta_planter
+item	agritechevolved:blue_terracotta_planter	Blue Terracotta Planter		recipe crafting_shaped×1, crafting_shapeless×1 [agritechevolved:blue_terracotta_planter (+1)]; mined agritechevolved:blue_terracotta_planter
+item	agritechevolved:brown_terracotta_planter	Brown Terracotta Planter		recipe crafting_shaped×1, crafting_shapeless×1 [agritechevolved:brown_terracotta_planter (+1)]; mined agritechevolved:brown_terracotta_planter
+item	agritechevolved:capacitor_tier1	Capacitor Tier 1		recipe crafting_shaped×1 [agritechevolved:capacitor_tier1]; mined agritechevolved:capacitor_tier1	1: agritechevolved:capacitor_tier2
+item	agritechevolved:capacitor_tier2	Capacitor Tier 2		recipe crafting_shaped×1 [agritechevolved:capacitor_tier2]; mined agritechevolved:capacitor_tier2	1: agritechevolved:capacitor_tier3
+item	agritechevolved:capacitor_tier3	Capacitor Tier 3		recipe crafting_shaped×1 [agritechevolved:capacitor_tier3]; mined agritechevolved:capacitor_tier3
+item	agritechevolved:cloche_dome	Cloche Dome		recipe crafting_shaped×1 [agritechevolved:cloche_dome]
+item	agritechevolved:compacted_biomass	Compacted Biomass		recipe crafting_shaped×1, crafting_shapeless×1 [agritechevolved:compacted_biomass (+1)]	3: agritechevolved:compacted_biomass_block, agritechevolved:mulch (+1)
+item	agritechevolved:compacted_biomass_block	Compacted Biomass Block		recipe crafting_shaped×1 [agritechevolved:compacted_biomass_block]; mined agritechevolved:compacted_biomass_block	1: minecraft:compacted_biomass_from_block
+item	agritechevolved:composter	Composter		recipe crafting_shaped×1 [agritechevolved:composter]; mined agritechevolved:composter
+item	agritechevolved:crude_biomass	Crude Biomass		recipe crafting_shaped×1 [agritechevolved:crude_biomass]
+item	agritechevolved:cyan_terracotta_planter	Cyan Terracotta Planter		recipe crafting_shaped×1, crafting_shapeless×1 [agritechevolved:cyan_terracotta_planter (+1)]; mined agritechevolved:cyan_terracotta_planter
+item	agritechevolved:fertilizer_spreader	Fertilizer Spreader		recipe crafting_shaped×1 [agritechevolved:fertilizer_spreader]; mined agritechevolved:fertilizer_spreader
+item	agritechevolved:gray_terracotta_planter	Gray Terracotta Planter		recipe crafting_shaped×1, crafting_shapeless×1 [agritechevolved:gray_terracotta_planter (+1)]; mined agritechevolved:gray_terracotta_planter
+item	agritechevolved:green_terracotta_planter	Green Terracotta Planter		recipe crafting_shaped×1, crafting_shapeless×1 [agritechevolved:green_terracotta_planter (+1)]; mined agritechevolved:green_terracotta_planter
+item	agritechevolved:infused_farmland	Infused Farmland		recipe agritechevolved:durability_shapeless×1 [agritechevolved:infused_farmland_from_mulch]; mined agritechevolved:infused_farmland
+item	agritechevolved:light_blue_terracotta_planter	Light Blue Terracotta Planter		recipe crafting_shaped×1, crafting_shapeless×1 [agritechevolved:light_blue_terracotta_planter (+1)]; mined agritechevolved:light_blue_terracotta_planter
+item	agritechevolved:light_gray_terracotta_planter	Light Gray Terracotta Planter		recipe crafting_shaped×1, crafting_shapeless×1 [agritechevolved:light_gray_terracotta_planter (+1)]; mined agritechevolved:light_gray_terracotta_planter
+item	agritechevolved:lime_terracotta_planter	Lime Terracotta Planter		recipe crafting_shaped×1, crafting_shapeless×1 [agritechevolved:lime_terracotta_planter (+1)]; mined agritechevolved:lime_terracotta_planter
+item	agritechevolved:magenta_terracotta_planter	Magenta Terracotta Planter		recipe crafting_shaped×1, crafting_shapeless×1 [agritechevolved:magenta_terracotta_planter (+1)]; mined agritechevolved:magenta_terracotta_planter
+item	agritechevolved:mulch	Mulch		recipe crafting_shaped×1 [agritechevolved:mulch]; mined agritechevolved:infused_farmland, agritechevolved:mulch	1: agritechevolved:infused_farmland_from_mulch
+item	agritechevolved:orange_terracotta_planter	Orange Terracotta Planter		recipe crafting_shaped×1, crafting_shapeless×1 [agritechevolved:orange_terracotta_planter (+1)]; mined agritechevolved:orange_terracotta_planter
+item	agritechevolved:pink_terracotta_planter	Pink Terracotta Planter		recipe crafting_shaped×1, crafting_shapeless×1 [agritechevolved:pink_terracotta_planter (+1)]; mined agritechevolved:pink_terracotta_planter
+item	agritechevolved:purple_terracotta_planter	Purple Terracotta Planter		recipe crafting_shaped×1, crafting_shapeless×1 [agritechevolved:purple_terracotta_planter (+1)]; mined agritechevolved:purple_terracotta_planter
+item	agritechevolved:red_terracotta_planter	Red Terracotta Planter		recipe crafting_shaped×1, crafting_shapeless×1 [agritechevolved:red_terracotta_planter (+1)]; mined agritechevolved:red_terracotta_planter
+item	agritechevolved:rm_mk1	Range Upgrade MK1		recipe crafting_shaped×1 [agritechevolved:rm_mk1]	1: agritechevolved:rm_mk2
+item	agritechevolved:rm_mk2	Range Upgrade MK2		recipe crafting_shaped×1 [agritechevolved:rm_mk2]	1: agritechevolved:rm_mk3
+item	agritechevolved:rm_mk3	Range Upgrade MK3		recipe crafting_shaped×1 [agritechevolved:rm_mk3]
+item	agritechevolved:silo	Silo		recipe crafting_shaped×1 [agritechevolved:silo]; mined agritechevolved:silo
+item	agritechevolved:sm_mk1	Speed Upgrade MK1		recipe crafting_shaped×1 [agritechevolved:sm_mk1]	1: agritechevolved:sm_mk2
+item	agritechevolved:sm_mk2	Speed Upgrade MK2		recipe crafting_shaped×1 [agritechevolved:sm_mk2]	1: agritechevolved:sm_mk3
+item	agritechevolved:sm_mk3	Speed Upgrade MK3		recipe crafting_shaped×1 [agritechevolved:sm_mk3]
+item	agritechevolved:terracotta_planter	Terracotta Planter		recipe crafting_shaped×1 [agritechevolved:terracotta_planter]; mined agritechevolved:terracotta_planter	16: agritechevolved:black_terracotta_planter_from_dye, agritechevolved:blue_terracotta_planter_from_dye (+14)
+item	agritechevolved:white_terracotta_planter	White Terracotta Planter		recipe crafting_shaped×1, crafting_shapeless×1 [agritechevolved:white_terracotta_planter (+1)]; mined agritechevolved:white_terracotta_planter
+item	agritechevolved:yellow_terracotta_planter	Yellow Terracotta Planter		recipe crafting_shaped×1, crafting_shapeless×1 [agritechevolved:yellow_terracotta_planter (+1)]; mined agritechevolved:yellow_terracotta_planter
+item	agritechevolved:ym_mk1	Yield Upgrade MK1		recipe crafting_shaped×1 [agritechevolved:ym_mk1]	1: agritechevolved:ym_mk2
+item	agritechevolved:ym_mk2	Yield Upgrade MK2		recipe crafting_shaped×1 [agritechevolved:ym_mk2]	1: agritechevolved:ym_mk3
+item	agritechevolved:ym_mk3	Yield Upgrade MK3		recipe crafting_shaped×1 [agritechevolved:ym_mk3]

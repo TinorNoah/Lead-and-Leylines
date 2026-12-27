@@ -1,0 +1,363 @@
+kind	id	name	stats	obtain	used_in
+block	industrial_core:cryo_frame	Cryo Casing	hardness 2
+block	industrial_core:electromagnet_frame	Structural Block	hardness 2
+block	industrial_core:industrial_miner_shell	Industrial Miner Frame	hardness 2
+block	industrial_core:miner_frame	Miner Casing	hardness 2
+block	industrial_core:multiblock_blast_furnace_frame	Advanced Multiblock Casing	hardness 2
+block	industrial_core:multiblock_compressor_frame	Multiblock Casing	hardness 2
+block	industrial_core:multiblock_crafter_frame	Multiblock Casing	hardness 2
+block	industrial_core:multiblock_fluid_enricher_frame	Multiblock Casing	hardness 2
+block	industrial_core:multiblock_furnace_frame	Multiblock Casing	hardness 2
+block	industrial_core:multiblock_liquefier_frame	Advanced Multiblock Casing	hardness 2
+block	industrial_core:multiblock_macerator_frame	Multiblock Casing	hardness 2
+block	industrial_core:multiblock_magnet_frame	Advanced Multiblock Casing	hardness 2
+block	industrial_core:multiblock_rolling_mill_frame	Multiblock Casing	hardness 2
+block	industrial_core:multiblock_washer_frame	Multiblock Casing	hardness 2
+entity-other	industrial_core:plasma_wave	entity.industrial_core.plasma_wave	misc
+item	industrial_core:accelerator	Accelerator		recipe crafting_shaped×1 [industrial_core:accelerator]	3: industrial_core:accelerator_mk1, industrial_core:modules/armor_module_flight_speed (+1)
+item	industrial_core:accelerator_mk1	Accelerator Mk1		recipe crafting_shaped×1 [industrial_core:accelerator_mk1]	3: industrial_core:accelerator_mk2, industrial_core:modules/drill_module_efficiency_5 (+1)
+item	industrial_core:accelerator_mk2	Accelerator Mk2		recipe crafting_shaped×1 [industrial_core:accelerator_mk2]	4: industrial_core:assembling/mechanism_speed_1, industrial_core:assembling/mechanism_speed_2 (+2)
+item	industrial_core:activated_catalyst	Activated Catalyst		recipe crafting_shaped×1 [industrial_core:activated_catalyst]	3: industrial_core:resonant_catalyst, industrial_core:restructor/diamond_to_emerald_block (+1)
+item	industrial_core:advanced_heat_exchanger	Advanced Heat Exchanger		recipe crafting_shaped×1 [industrial_core:advanced_heat_exchanger]	3: industrial_core:antigrav_column, industrial_core:assembling/multiblock_furnace (+1)
+item	industrial_core:advanced_heat_vent	Advanced Heat Vent		recipe crafting_shaped×1 [industrial_core:advanced_heat_vent]	8: industrial_core:antigrav_column, industrial_core:assembling/mechanism_speed_1 (+6)
+item	industrial_core:advanced_parallel_module	Advanced Parallel Processing Module		recipe crafting_shaped×1 [industrial_core:advanced_parallel_module]	3: industrial_core:assembling/mechanism_parallel_2, industrial_core:quantum_parallel_module (+1)
+item	industrial_core:aluminum_dust	Aluminum Dust			21: alchemistry:dissolver/dusts/aluminum, celestech:triturador/otros_mods/aluminum_ore (+19)
+item	industrial_core:aluminum_ingot	Aluminum Ingot			81: advanced_ae:eaelargeappupgrade, advanced_ae:smallappupgrade (+79)
+item	industrial_core:aluminum_plate	Aluminum Plate			64: alchemistry:dissolver/plates/aluminum, ars_unification:crush/modern_industrialization/materials/aluminum/macerator/plate (+62)
+item	industrial_core:amethyst_crystal	Amethyst Crystal		recipe industrial_core:machine_recipe×1 [industrial_core:compress/amethyst_crystal]	9: industrial_core:accelerate/piezo_element, industrial_core:assembling/resonance_matrix (+7)
+item	industrial_core:amethyst_dust	Amethyst Dust		recipe industrial_core:machine_recipe×1 [industrial_core:crush/amethyst_shard]	2: industrial_core:liquefy/amethyst_dust, irons_spellbooks:filling/arcane_essence
+item	industrial_core:antigrav_column	Antigrav Column		recipe crafting_shaped×1 [industrial_core:antigrav_column]; mined industrial_core:antigrav_column	1: industrial_core:assembling/multiblock_magnet
+item	industrial_core:armor_module_air_mining	Mining in Flight Module		recipe crafting_shaped×1 [industrial_core:modules/armor_module_air_mining]
+item	industrial_core:armor_module_battery	Extra Battery Module		recipe crafting_shaped×1 [industrial_core:modules/armor_module_battery]
+item	industrial_core:armor_module_feeding	Feeding Module		recipe crafting_shaped×1 [industrial_core:modules/armor_module_feeding]
+item	industrial_core:armor_module_flight_speed	Flight Speed Module		recipe crafting_shaped×1 [industrial_core:modules/armor_module_flight_speed]
+item	industrial_core:armor_module_jetpack	Jetpack Module		recipe crafting_shaped×1 [industrial_core:modules/armor_module_jetpack]
+item	industrial_core:armor_module_jump	Jump Module		recipe crafting_shaped×1 [industrial_core:modules/armor_module_jump]
+item	industrial_core:armor_module_night_vision	Night Vision Module		recipe crafting_shaped×1 [industrial_core:modules/armor_module_night_vision]
+item	industrial_core:armor_module_run_speed	Run Speed Module		recipe crafting_shaped×1 [industrial_core:modules/armor_module_run_speed]
+item	industrial_core:armor_module_vertical_flight	Ascent and Descent Module		recipe crafting_shaped×1 [industrial_core:modules/armor_module_vertical_flight]
+item	industrial_core:armor_sheet	Armor Sheet		recipe industrial_core:machine_recipe×1 [industrial_core:roll/armor_sheet]	18: industrial_core:assembling/me_input_port, industrial_core:assembling/me_output_port (+16)
+item	industrial_core:assembly_table	Assembly Table		recipe crafting_shaped×1 [industrial_core:modules/assembly_table]; mined industrial_core:assembly_table
+item	industrial_core:bare_copper_wire	Bare Copper Wire		recipe crafting_shapeless×1, industrial_core:machine_recipe×1 [industrial_core:cut/bare_copper_wire (+1)]	5: industrial_core:condensator, industrial_core:copper_cable (+3)
+item	industrial_core:bare_crystalline_wire	Bare Crystalline Wire		recipe crafting_shapeless×1, industrial_core:machine_recipe×1 [industrial_core:cut/bare_crystalline_wire (+1)]	2: industrial_core:cryo/superconducting_wire, industrial_core:crystalline_channel
+item	industrial_core:bare_emerald_wire	Bare Emerald Wire		recipe crafting_shapeless×1, industrial_core:machine_recipe×1 [industrial_core:cut/bare_emerald_wire (+1)]	1: industrial_core:emerald_flux_cable
+item	industrial_core:bare_ferro_wire	Bare Ferro Wire		recipe crafting_shapeless×1, industrial_core:machine_recipe×1 [industrial_core:cut/bare_ferro_wire (+1)]	1: industrial_core:ferro_cable
+item	industrial_core:bare_gold_wire	Bare Gold Wire		recipe crafting_shapeless×1, industrial_core:machine_recipe×1 [industrial_core:cut/bare_gold_wire (+1)]	16: industrial_core:gold_conductor, industrial_core:modules/armor_module_air_mining (+14)
+item	industrial_core:bare_heavy_wire	Bare Heavy Wire		recipe crafting_shapeless×1 [industrial_core:cut/bare_heavy_wire]	1: industrial_core:heavy_magistral
+item	industrial_core:bare_netherite_wire	Bare Netherite Wire		recipe crafting_shapeless×1, industrial_core:machine_recipe×1 [industrial_core:cut/bare_netherite_wire (+1)]	1: industrial_core:netherite_fiber_cable
+item	industrial_core:barrel_t1	Fluid Barrel		recipe crafting_shaped×1 [industrial_core:barrel_t1]; mined industrial_core:barrel_t1	1: industrial_core:barrel_t2
+item	industrial_core:barrel_t2	Reinforced Barrel		recipe crafting_shaped×1 [industrial_core:barrel_t2]; mined industrial_core:barrel_t2	1: industrial_core:barrel_t3
+item	industrial_core:barrel_t3	Industrial Barrel		recipe crafting_shaped×1 [industrial_core:barrel_t3]; mined industrial_core:barrel_t3	4: industrial_core:assembling/multiblock_fluid_enricher, industrial_core:assembling/multiblock_liquefier (+2)
+item	industrial_core:basic_catalyst	Basic Catalyst		recipe crafting_shaped×1 [industrial_core:basic_catalyst]	7: industrial_core:activated_catalyst, industrial_core:modules/drill_module_fortune_2 (+5)
+item	industrial_core:battery	Battery		recipe crafting_shaped×1 [industrial_core:battery]	6: industrial_core:battery_charger, industrial_core:electric_wrench (+4)
+item	industrial_core:battery_charger	Battery Charger		recipe crafting_shaped×1 [industrial_core:battery_charger]; mined industrial_core:battery_charger	1: industrial_core:charging_plate
+item	industrial_core:bauxite_ore	Bauxite Ore			14: alchemistry:dissolver/ores/aluminum, alltheores:crafting/hammer/aluminum/dust_from_ore (+12)
+item	industrial_core:biomass	Biomass		recipe industrial_core:machine_recipe×5 [industrial_core:compress/biomass_kelp (+4)]	9: industrial_core:bioreactor/blaze_rod, industrial_core:bioreactor/bone (+7)
+item	industrial_core:bioreactor	Bioreactor		recipe crafting_shaped×1 [industrial_core:bioreactor]; mined industrial_core:bioreactor
+item	industrial_core:blast_furnace	Small Blast Furnace		recipe crafting_shaped×1 [industrial_core:blast_furnace]; mined industrial_core:blast_furnace	1: industrial_core:assembling/multiblock_blast_furnace
+item	industrial_core:blast_upgrade_forced_air	Forced Air Blast		recipe crafting_shaped×1 [industrial_core:blast_upgrade_forced_air]	1: industrial_core:blast_upgrade_oxygen_boost
+item	industrial_core:blast_upgrade_oxygen_boost	Oxygen Boost		recipe crafting_shaped×1 [industrial_core:blast_upgrade_oxygen_boost]	1: industrial_core:assembling/multiblock_blast_furnace
+item	industrial_core:bronze_dust	Bronze Dust			12: createmetalwork:mixing/melting/molten_bronze_from_dust_from_alltheores, createmetalwork:tfmg/industrial_blasting/bronze_from_dust_from_alltheores (+10)
+item	industrial_core:bronze_ingot	Bronze Ingot			90: advanced_ae:eaelargeappupgrade, advanced_ae:smallappupgrade (+88)
+item	industrial_core:bronze_plate	Bronze Plate			34: alloyed:crafting/bronze_bell, ars_unification:crush/modern_industrialization/materials/bronze/macerator/plate (+32)
+item	industrial_core:capsule	Universal Capsule		recipe crafting_shaped×1 [industrial_core:capsule]	20: industrial_core:accelerate/exotic_bulk, industrial_core:accelerate/exotic_matter (+18)
+item	industrial_core:capsule_filler	Capsule Filler		recipe crafting_shaped×1 [industrial_core:capsule_filler]; mined industrial_core:capsule_filler	1: industrial_core:assembling/multiblock_fluid_enricher
+item	industrial_core:carbon_composite_ingot	Carbon Composite Ingot		recipe crafting_shaped×1 [industrial_core:carbon_composite_ingot]	6: industrial_core:assembling/multiblock_compressor, industrial_core:energy_backpack_t3 (+4)
+item	industrial_core:carbon_fiber	Carbon Fiber		recipe crafting_shaped×1 [industrial_core:carbon_fiber]	1: industrial_core:carbon_mesh
+item	industrial_core:carbon_mesh	Carbon Mesh		recipe crafting_shapeless×1 [industrial_core:carbon_mesh]	1: industrial_core:compress/carbon_plate
+item	industrial_core:carbon_plate	Carbon Plate		recipe industrial_core:machine_recipe×1 [industrial_core:compress/carbon_plate]	18: industrial_core:carbon_composite_ingot, industrial_core:energy_backpack_t1 (+16)
+item	industrial_core:charging_plate	Charging Plate		recipe crafting_shaped×1 [industrial_core:charging_plate]; mined industrial_core:charging_plate
+item	industrial_core:chemical_input_port	Chemical Input Port		recipe crafting_shaped×1 [industrial_core:chemical_input_port]; mined industrial_core:chemical_input_port
+item	industrial_core:chemical_output_port	Chemical Output Port		recipe crafting_shaped×1 [industrial_core:chemical_output_port]; mined industrial_core:chemical_output_port
+item	industrial_core:coal_dust	Coal Dust		recipe industrial_core:machine_recipe×2 [industrial_core:crush/charcoal (+1)]	75: ars_unification:press/modern_industrialization/materials/coal/compressor/coal, celestech:polvos/coal_dust_blasting (+73)
+item	industrial_core:coal_generator	Coal Generator		recipe crafting_shaped×1 [industrial_core:coal_generator]; mined industrial_core:coal_generator
+item	industrial_core:coil_holder	Coil Holder		recipe crafting_shaped×1 [industrial_core:coil_holder]; mined industrial_core:coil_holder, industrial_core:electromagnet_frame	1: industrial_core:assembling/multiblock_magnet
+item	industrial_core:coil_winding	Coil Winding		recipe crafting_shaped×1 [industrial_core:coil_winding]	4: industrial_core:coil_holder, industrial_core:electric_motor_extended (+2)
+item	industrial_core:component_heat_vent	Component Heat Vent		recipe crafting_shaped×1 [industrial_core:component_heat_vent]	1: industrial_core:advanced_heat_vent
+item	industrial_core:composite	Composite		recipe industrial_core:machine_recipe×1 [industrial_core:composite_compressing]	7: industrial_core:assembling/multiblock_casing, industrial_core:carbon_composite_ingot (+5)
+item	industrial_core:composite_ingot	Composite Ingot		recipe crafting_shaped×1 [industrial_core:composite_ingot]	1: industrial_core:composite_compressing
+item	industrial_core:compressor	Compressor		recipe crafting_shaped×1 [industrial_core:compressor]; mined industrial_core:compressor	1: industrial_core:assembling/multiblock_compressor
+item	industrial_core:condensate_ampoule	Condensate Ampoule		recipe industrial_core:accelerating×1 [industrial_core:accelerate/condensate_ampoule]	2: industrial_core:accelerate/exotic_mega, industrial_core:liquefy/condensate_ampoule
+item	industrial_core:condensator	Condensator		recipe crafting_shaped×1 [industrial_core:condensator]	8: industrial_core:activated_catalyst, industrial_core:antigrav_column (+6)
+item	industrial_core:control_unit	Control Unit		recipe crafting_shaped×1 [industrial_core:control_unit]	23: industrial_core:accelerate/multiblock_crafter, industrial_core:assembling/energy_bank_t3 (+21)
+item	industrial_core:copper_cable	Copper Cable		recipe crafting_shaped×1 [industrial_core:copper_cable]; mined industrial_core:copper_cable	15: industrial_core:battery, industrial_core:battery_charger (+13)
+item	industrial_core:copper_dust	Copper Dust			44: alchemistry:dissolver/dusts/copper, alltheores:crafting/brass/alloy_blending_from_dust (+42)
+item	industrial_core:copper_plate	Copper Plate			205: alchemistry:dissolver/plates/copper, ars_unification:crush/modern_industrialization/materials/copper/macerator/plate (+203)
+item	industrial_core:copper_solenoid	Copper Solenoid		recipe crafting_shaped×1 [industrial_core:copper_solenoid]	8: industrial_core:charging_plate, industrial_core:coal_generator (+6)
+item	industrial_core:crate_t1	Crate		recipe crafting_shaped×1 [industrial_core:crate_t1]; mined industrial_core:crate_t1	1: industrial_core:crate_t2
+item	industrial_core:crate_t2	Reinforced Crate		recipe crafting_shaped×1 [industrial_core:crate_t2]; mined industrial_core:crate_t2	1: industrial_core:crate_t3
+item	industrial_core:crate_t3	Industrial Crate		recipe crafting_shaped×1 [industrial_core:crate_t3]; mined industrial_core:crate_t3	1: industrial_core:port_upgrade_basic
+item	industrial_core:creative_barrel	Creative Barrel		mined industrial_core:creative_barrel
+item	industrial_core:crusher	Crusher		recipe crafting_shaped×1 [industrial_core:crusher]; mined industrial_core:crusher	1: industrial_core:assembling/multiblock_macerator
+item	industrial_core:cryo_casing	Cryo Casing		recipe crafting_shaped×1 [industrial_core:cryo_casing]; mined industrial_core:cryo_casing, industrial_core:cryo_frame
+item	industrial_core:cryo_core	Cryo Chamber Core		recipe crafting_shaped×1 [industrial_core:cryo_core]; mined industrial_core:cryo_core
+item	industrial_core:cryo_crystal	Cryo Crystal		recipe industrial_core:cryo_recipe×1 [industrial_core:cryo/cryo_crystal]	10: industrial_core:accelerate/condensate_ampoule, industrial_core:cryo/superfluid_condensate (+8)
+item	industrial_core:cryo_glass	Cryo Glass Panel		recipe crafting_shaped×1 [industrial_core:cryo_glass]; mined industrial_core:cryo_glass
+item	industrial_core:cryo_rod	Cryo Rod	durability 1024	recipe industrial_core:rod_fabrication_recipe×1 [industrial_core:rod/cryo_rod]	1: industrial_core:rod/cryo_rod_t2
+item	industrial_core:cryo_rod_t2	Cryo Rod T2	durability 2048	recipe industrial_core:rod_fabrication_recipe×1 [industrial_core:rod/cryo_rod_t2]	1: industrial_core:rod/cryo_rod_t3
+item	industrial_core:cryo_rod_t3	Cryo Rod T3	durability 4096	recipe industrial_core:rod_fabrication_recipe×1 [industrial_core:rod/cryo_rod_t3]	1: industrial_core:singularity_core
+item	industrial_core:cryogenic_heat_exchanger	Cryogenic Heat Exchanger		recipe crafting_shaped×1 [industrial_core:cryogenic_heat_exchanger]	3: industrial_core:assembling/mechanism_speed_1, industrial_core:assembling/multiblock_casing_advanced (+1)
+item	industrial_core:cryolite	Cryolite		recipe industrial_core:crystallizer_recipe×1 [industrial_core:crystallize/cryolite]	10: industrial_core:cryo/cryo_crystal, industrial_core:cryo_casing (+8)
+item	industrial_core:crystal_cluster	Crystal Cluster		recipe industrial_core:machine_recipe×1 [industrial_core:compress/crystal_cluster]	1: industrial_core:assembling/resonance_matrix
+item	industrial_core:crystal_fiber	Crystal Fiber		recipe industrial_core:machine_recipe×1 [industrial_core:extrude/crystal_fiber]	9: industrial_core:assembling/mechanism_parallel_1, industrial_core:compress/crystal_plate (+7)
+item	industrial_core:crystal_ingot	Crystal Ingot		recipe industrial_core:crystallizer_recipe×1, industrial_core:machine_recipe×1 [industrial_core:crystallize/crystal_ingot (+1)]	4: industrial_core:compress/amethyst_crystal, industrial_core:compress/crystal_cluster (+2)
+item	industrial_core:crystal_plate	Crystal Plate		recipe industrial_core:machine_recipe×1 [industrial_core:compress/crystal_plate]	21: industrial_core:accelerate/piezo_element, industrial_core:accelerator_mk1 (+19)
+item	industrial_core:crystalline_channel	Crystalline Energy Channel		recipe crafting_shaped×1 [industrial_core:crystalline_channel]; mined industrial_core:crystalline_channel	1: industrial_core:coil_winding
+item	industrial_core:crystallizer	Crystallizer		recipe crafting_shaped×1 [industrial_core:crystallizer]; mined industrial_core:crystallizer
+item	industrial_core:cultivator	Cultivator		recipe crafting_shaped×1 [industrial_core:cultivator]; mined industrial_core:cultivator	1: industrial_core:cultivator_t2
+item	industrial_core:cultivator_biostimulator	Biostimulator		recipe crafting_shaped×1 [industrial_core:cultivator_biostimulator]
+item	industrial_core:cultivator_resonator	Crystalline Resonator		recipe crafting_shaped×1 [industrial_core:cultivator_resonator]
+item	industrial_core:cultivator_t2	Cultivator T2		recipe crafting_shaped×1 [industrial_core:cultivator_t2]; mined industrial_core:cultivator_t2
+item	industrial_core:cutters	Wire Cutters	durability 128	recipe crafting_shaped×1 [industrial_core:cutters]	8: industrial_core:cut/bare_copper_wire, industrial_core:cut/bare_crystalline_wire (+6)
+item	industrial_core:data_card_blank	Blank Data Card		recipe crafting_shaped×1 [industrial_core:data_card_blank]
+item	industrial_core:data_card_cryophysics	Data Card: Cryophysics			3: industrial_core:accelerate/heart_of_voltex, industrial_core:modules/drill_module_energy_saving_3 (+1)
+item	industrial_core:data_card_crystallography	Data Card: Crystallography			5: industrial_core:accelerate/heart_of_voltex, industrial_core:assembling/resonance_matrix (+3)
+item	industrial_core:data_card_matter	Data Card: Matter			3: industrial_core:accelerate/heart_of_voltex, industrial_core:electric_motor_extended (+1)
+item	industrial_core:data_card_stellar	Data Card: Stellar Physics			1: industrial_core:accelerate/heart_of_voltex
+item	industrial_core:data_transfer_matrix	Data Transfer Matrix		recipe crafting_shaped×1 [industrial_core:data_transfer_matrix]	19: industrial_core:accelerator_mk1, industrial_core:advanced_parallel_module (+17)
+item	industrial_core:deepslate_bauxite_ore	Deepslate Bauxite Ore			14: alchemistry:dissolver/ores/aluminum, alltheores:crafting/hammer/aluminum/dust_from_ore (+12)
+item	industrial_core:deepslate_lead_ore	Deepslate Lead Ore			33: alchemistry:dissolver/ores/lead, alltheores:crafting/hammer/lead/dust_from_ore (+31)
+item	industrial_core:deepslate_tin_ore	Deepslate Tin Ore			28: alchemistry:dissolver/ores/tin, alltheores:crafting/hammer/tin/dust_from_ore (+26)
+item	industrial_core:depth_module_2	Depth Module II		recipe crafting_shaped×1 [industrial_core:depth_module_2]	1: industrial_core:depth_module_3
+item	industrial_core:depth_module_3	Depth Module III		recipe crafting_shaped×1 [industrial_core:depth_module_3]
+item	industrial_core:diamond_dust	Diamond Dust			35: alltheores:processing/diamond/from_dust, appflux:16m_core (+33)
+item	industrial_core:diamond_plate	Diamond Plate			16: ars_unification:crush/modern_industrialization/materials/diamond/macerator/plate, hephaestus:smeltery/casting/casts/plate_cast (+14)
+item	industrial_core:drill_beacon	Drill Beacon		recipe crafting_shaped×1 [industrial_core:drill_beacon]; mined industrial_core:drill_beacon
+item	industrial_core:drill_module_efficiency_1	Efficiency Module I		recipe crafting_shaped×1 [industrial_core:modules/drill_module_efficiency_1]	1: industrial_core:modules/drill_module_efficiency_2
+item	industrial_core:drill_module_efficiency_2	Efficiency Module II		recipe crafting_shaped×1 [industrial_core:modules/drill_module_efficiency_2]	1: industrial_core:modules/drill_module_efficiency_3
+item	industrial_core:drill_module_efficiency_3	Efficiency Module III		recipe crafting_shaped×1 [industrial_core:modules/drill_module_efficiency_3]	1: industrial_core:modules/drill_module_efficiency_4
+item	industrial_core:drill_module_efficiency_4	Efficiency Module IV		recipe crafting_shaped×1 [industrial_core:modules/drill_module_efficiency_4]	1: industrial_core:modules/drill_module_efficiency_5
+item	industrial_core:drill_module_efficiency_5	Efficiency Module V		recipe crafting_shaped×1 [industrial_core:modules/drill_module_efficiency_5]
+item	industrial_core:drill_module_energy_saving_1	Energy Saving Module I		recipe crafting_shaped×1 [industrial_core:modules/drill_module_energy_saving_1]	1: industrial_core:modules/drill_module_energy_saving_2
+item	industrial_core:drill_module_energy_saving_2	Energy Saving Module II		recipe crafting_shaped×1 [industrial_core:modules/drill_module_energy_saving_2]	1: industrial_core:modules/drill_module_energy_saving_3
+item	industrial_core:drill_module_energy_saving_3	Energy Saving Module III		recipe crafting_shaped×1 [industrial_core:modules/drill_module_energy_saving_3]
+item	industrial_core:drill_module_filter	Filter Module		recipe crafting_shaped×1 [industrial_core:modules/drill_module_filter]
+item	industrial_core:drill_module_fortune_1	Fortune Module I		recipe crafting_shaped×1 [industrial_core:modules/drill_module_fortune_1]	1: industrial_core:modules/drill_module_fortune_2
+item	industrial_core:drill_module_fortune_2	Fortune Module II		recipe crafting_shaped×1 [industrial_core:modules/drill_module_fortune_2]	1: industrial_core:modules/drill_module_fortune_3
+item	industrial_core:drill_module_fortune_3	Fortune Module III		recipe crafting_shaped×1 [industrial_core:modules/drill_module_fortune_3]
+item	industrial_core:drill_module_silk_touch	Silk Touch Module		recipe crafting_shaped×1 [industrial_core:modules/drill_module_silk_touch]
+item	industrial_core:electric_drill	Electric Drill	durability 1561, attack_damage +4 mainhand, attack_speed -2.8 mainhand, epicfight:stamina -1.5 mainhand, epicfight_poise:poise_damage +150 mainhand, epicfight_poise:stance_damage +8 mainhand	recipe crafting_shaped×1 [industrial_core:electric_drill]
+item	industrial_core:electric_furnace	Electric Furnace		recipe crafting_shaped×1 [industrial_core:electric_furnace]; mined industrial_core:electric_furnace	2: industrial_core:assembling/multiblock_furnace, industrial_core:blast_furnace
+item	industrial_core:electric_motor	Electric Motor		recipe crafting_shaped×1 [industrial_core:electric_motor]	26: industrial_core:accelerate/heart_of_voltex, industrial_core:accelerator (+24)
+item	industrial_core:electric_motor_advanced	Advanced Electric Motor		recipe crafting_shaped×1 [industrial_core:electric_motor_advanced]	12: industrial_core:accelerate/heart_of_voltex, industrial_core:assembling/mechanism_speed_1 (+10)
+item	industrial_core:electric_motor_extended	Extended Electric Motor		recipe crafting_shaped×1 [industrial_core:electric_motor_extended]	4: industrial_core:accelerate/heart_of_voltex, industrial_core:accelerate/multiblock_crafter (+2)
+item	industrial_core:electric_wrench	Electric Wrench		recipe crafting_shaped×1 [industrial_core:electric_wrench]
+item	industrial_core:electromagnet_core	Electromagnet Core		recipe crafting_shaped×1 [industrial_core:electromagnet_core]; mined industrial_core:electromagnet_core	1: industrial_core:assembling/multiblock_magnet
+item	industrial_core:electrum_block	Block of Electrum			10: createaddition:crafting/electrum_ingot_from_electrum_block, createmetalwork:bigcannons/melting/electrum_block_from_alltheores (+8)
+item	industrial_core:electrum_ingot	Electrum Ingot			79: advanced_ae:eaelargeappupgrade, advanced_ae:smallappupgrade (+77)
+item	industrial_core:electrum_plate	Electrum Plate			24: ars_unification:crush/modern_industrialization/materials/electrum/macerator/plate, createaddition:rolling/electrum_plate (+22)
+item	industrial_core:emerald_cluster	Emerald Cluster		recipe industrial_core:machine_recipe×1 [industrial_core:compress/emerald_cluster]	1: industrial_core:assembling/resonance_matrix
+item	industrial_core:emerald_dust	Emerald Dust			14: appflux:256m_core, appflux:64m_core (+12)
+item	industrial_core:emerald_flux_cable	Emerald Flux Cable		recipe crafting_shaped×1 [industrial_core:emerald_flux_cable]; mined industrial_core:emerald_flux_cable	9: industrial_core:assembling/me_input_port, industrial_core:assembling/me_output_port (+7)
+item	industrial_core:emerald_plate	Emerald Plate			12: ars_unification:crush/modern_industrialization/materials/emerald/macerator/plate, extended_industrialization:machines/electric_beacon/assembler (+10)
+item	industrial_core:empty_fuel_rod	Empty Rod		recipe crafting_shaped×1 [industrial_core:empty_fuel_rod]	1: industrial_core:rod/cryo_rod
+item	industrial_core:energy_backpack_t1	Charging Amulet		recipe crafting_shaped×1 [industrial_core:energy_backpack_t1]	1: industrial_core:energy_backpack_t2
+item	industrial_core:energy_backpack_t2	Charging Pack T2		recipe crafting_shaped×1 [industrial_core:energy_backpack_t2]	1: industrial_core:energy_backpack_t3
+item	industrial_core:energy_backpack_t3	Charging Pack T3		recipe crafting_shaped×1 [industrial_core:energy_backpack_t3]
+item	industrial_core:energy_bank	Energy Bank		recipe crafting_shaped×1 [industrial_core:energy_bank]; mined industrial_core:energy_bank	1: industrial_core:energy_bank_t2
+item	industrial_core:energy_bank_t2	Energy Bank T2		recipe industrial_core:energy_bank_upgrade×1 [industrial_core:energy_bank_t2]; mined industrial_core:energy_bank_t2	1: industrial_core:assembling/energy_bank_t3
+item	industrial_core:energy_bank_t3	Energy Bank T3		recipe industrial_core:assembling×1 [industrial_core:assembling/energy_bank_t3]; mined industrial_core:energy_bank_t3
+item	industrial_core:energy_blade	Energy Blade	attack_damage +2 mainhand, attack_speed -2.4 mainhand, epicfight_poise:poise_damage +110 mainhand, epicfight_poise:stance_damage +6 mainhand	recipe crafting_shaped×1 [industrial_core:energy_blade]
+item	industrial_core:evolution_chamber	Evolution Chamber		recipe crafting_shaped×1 [industrial_core:evolution_chamber]; mined industrial_core:evolution_chamber
+item	industrial_core:exotic_matter	Exotic Matter		recipe industrial_core:accelerating×3 [industrial_core:accelerate/exotic_bulk (+2)]	19: industrial_core:accelerate/heart_of_voltex, industrial_core:accelerate/material_container (+17)
+item	industrial_core:extractor	Extractor		recipe crafting_shaped×1 [industrial_core:extractor]; mined industrial_core:extractor
+item	industrial_core:ferro_cable	Reinforced Ferro Cable		recipe crafting_shaped×1 [industrial_core:ferro_cable]; mined industrial_core:ferro_cable
+item	industrial_core:fluid_enricher	Fluid Enricher		recipe crafting_shaped×1 [industrial_core:fluid_enricher]; mined industrial_core:fluid_enricher	1: industrial_core:assembling/multiblock_fluid_enricher
+item	industrial_core:fluid_hub	Fluid Hub		recipe crafting_shaped×1 [industrial_core:fluid_hub]; mined industrial_core:fluid_hub
+item	industrial_core:fluid_puller	Fluid Puller		recipe crafting_shaped×1 [industrial_core:fluid_puller]
+item	industrial_core:fluid_pusher	Fluid Pusher		recipe crafting_shaped×1 [industrial_core:fluid_pusher]
+item	industrial_core:fluid_valve	Fluid Valve		recipe crafting_shaped×1 [industrial_core:fluid_valve]	15: industrial_core:assembling/multiblock_fluid_enricher, industrial_core:assembling/multiblock_liquefier (+13)
+item	industrial_core:flux_core	Flux Core		recipe crafting_shaped×1 [industrial_core:flux_core]	8: industrial_core:energy_backpack_t1, industrial_core:energy_blade (+6)
+item	industrial_core:gauss_rifle	Gauss Rifle		recipe crafting_shaped×1 [industrial_core:gauss_rifle]
+item	industrial_core:glass_fiber	Glass Fiber		recipe industrial_core:machine_recipe×1 [industrial_core:extrude/glass_fiber]	7: industrial_core:assembling/multiblock_washer, industrial_core:charging_plate (+5)
+item	industrial_core:gold_conductor	High-Precision Gold Conductor		recipe crafting_shaped×1 [industrial_core:gold_conductor]; mined industrial_core:gold_conductor	13: industrial_core:coil_winding, industrial_core:control_unit (+11)
+item	industrial_core:gold_dust	Gold Dust			36: alchemistry:dissolver/dusts/gold, alltheores:crafting/electrum/alloy_blending_from_dust (+34)
+item	industrial_core:gold_plate	Gold Plate			63: alchemistry:dissolver/plates/gold, ars_technica:mark_of_technomancy (+61)
+item	industrial_core:graphite_rod	Graphite Rod		recipe crafting_shaped×1 [industrial_core:graphite_rod]	1: industrial_core:accelerator_mk1
+item	industrial_core:hammer	Hammer	durability 128	recipe crafting_shaped×1 [industrial_core:hammer]	4: industrial_core:hammer/copper_plate, industrial_core:hammer/iron_plate (+2)
+item	industrial_core:hardened_steel_ingot	Hardened Steel Ingot		recipe industrial_core:blast_furnace_recipe×2 [industrial_core:blast/hardened_steel (+1)]	17: industrial_core:assembling/mechanism_block, industrial_core:assembling/multiblock_blast_furnace (+15)
+item	industrial_core:hardened_steel_rod	Hardened Steel Rod		recipe industrial_core:machine_recipe×1 [industrial_core:extrude/hardened_steel_rod]	11: industrial_core:assembling/mechanism_block, industrial_core:assembling/multiblock_macerator (+9)
+item	industrial_core:heart_of_voltex	Heart of Voltex		recipe industrial_core:accelerating×1 [industrial_core:accelerate/heart_of_voltex]
+item	industrial_core:heat_conductor	Heat Conductor		recipe crafting_shaped×1 [industrial_core:heat_conductor]	10: industrial_core:assembling/multiblock_furnace, industrial_core:blast_furnace (+8)
+item	industrial_core:heat_exchanger	Heat Exchanger		recipe crafting_shaped×1 [industrial_core:heat_exchanger]	8: industrial_core:advanced_heat_exchanger, industrial_core:bioreactor (+6)
+item	industrial_core:heat_pipe	Heat Pipe		recipe crafting_shaped×1 [industrial_core:heat_pipe]; mined industrial_core:heat_pipe	2: industrial_core:heat_pipe_t2, industrial_core:multiblock_heat_port
+item	industrial_core:heat_pipe_t2	Insulated Heat Pipe		recipe crafting_shaped×1 [industrial_core:heat_pipe_t2]; mined industrial_core:heat_pipe_t2	2: industrial_core:assembling/mechanism_speed_1, industrial_core:assembling/multiblock_liquefier
+item	industrial_core:heat_probe	Heat Probe		recipe crafting_shaped×1 [industrial_core:heat_probe]
+item	industrial_core:heat_resistant_plating	Heat-Resistant Plating		recipe crafting_shaped×1 [industrial_core:heat_resistant_plating]	11: industrial_core:assembling/multiblock_blast_furnace, industrial_core:assembling/multiblock_casing_advanced (+9)
+item	industrial_core:heat_vent	Heat Vent		recipe crafting_shaped×1 [industrial_core:heat_vent]	4: industrial_core:blast_upgrade_forced_air, industrial_core:integral_heat_vent (+2)
+item	industrial_core:heavy_magistral	Heavy Energy Magistral		recipe crafting_shaped×1 [industrial_core:heavy_magistral]; mined industrial_core:heavy_magistral
+item	industrial_core:hub_upgrade_t1	Hub Upgrade T1		recipe crafting_shaped×1 [industrial_core:hub_upgrade_t1]	1: industrial_core:hub_upgrade_t2
+item	industrial_core:hub_upgrade_t2	Hub Upgrade T2		recipe crafting_shaped×1 [industrial_core:hub_upgrade_t2]	1: industrial_core:hub_upgrade_t3
+item	industrial_core:hub_upgrade_t3	Hub Upgrade T3		recipe crafting_shaped×1 [industrial_core:hub_upgrade_t3]
+item	industrial_core:industrial_drill	Industrial Drill	durability 2031, attack_damage +5 mainhand, attack_speed -2.8 mainhand, epicfight:stamina -1.5 mainhand, epicfight_poise:poise_damage +150 mainhand, epicfight_poise:stance_damage +8 mainhand	recipe crafting_shaped×1 [industrial_core:industrial_drill]	1: industrial_core:assembling/multiblock_macerator
+item	industrial_core:industrial_miner_core	Industrial Miner		recipe crafting_shaped×1 [industrial_core:industrial_miner_core]; mined industrial_core:industrial_miner_core
+item	industrial_core:industrial_miner_frame	Industrial Miner Frame		recipe crafting_shaped×1 [industrial_core:industrial_miner_frame]; mined industrial_core:industrial_miner_frame, industrial_core:industrial_miner_shell
+item	industrial_core:integral_heat_vent	Integral Heat Vent		recipe crafting_shaped×1 [industrial_core:integral_heat_vent]	1: industrial_core:component_heat_vent
+item	industrial_core:invar_block	Block of Invar			6: alltheores:invar_ore_hammer, createmetalwork:bigcannons/melting/invar_block_from_alltheores (+4)
+item	industrial_core:invar_ingot	Invar Ingot			45: advanced_ae:eaelargeappupgrade, advanced_ae:smallappupgrade (+43)
+item	industrial_core:invar_plate	Invar Plate			29: ars_unification:crush/modern_industrialization/materials/invar/macerator/plate, extended_industrialization:machines/alloy_smelter/assembler/steel (+27)
+item	industrial_core:iron_cluster	Iron Cluster		recipe industrial_core:machine_recipe×1 [industrial_core:compress/iron_cluster]	1: industrial_core:blast/voltex_ingot
+item	industrial_core:iron_drill_tip	Iron Drill Tip		recipe crafting_shaped×1 [industrial_core:iron_drill_tip]	4: industrial_core:assembling/multiblock_macerator, industrial_core:electric_drill (+2)
+item	industrial_core:iron_dust	Iron Dust		recipe industrial_core:ore_washing_recipe×1, industrial_core:phase_splitter_recipe×1 [industrial_core:phase_split/mineral_dust (+1)]	56: alchemistry:dissolver/dusts/iron, alltheores:crafting/invar/alloy_blending_from_dust (+54)
+item	industrial_core:iron_plate	Iron Plate			265: alchemistry:dissolver/plates/iron, ars_unification:crush/modern_industrialization/materials/iron/macerator/plate (+263)
+item	industrial_core:item_hub	Item Hub		recipe crafting_shaped×1 [industrial_core:item_hub]; mined industrial_core:item_hub
+item	industrial_core:item_puller	Item Puller		recipe crafting_shaped×1 [industrial_core:item_puller]
+item	industrial_core:item_pusher	Item Pusher		recipe crafting_shaped×1 [industrial_core:item_pusher]
+item	industrial_core:kronit	Kronit		recipe industrial_core:cryo_recipe×1 [industrial_core:cryo/kronit]	26: industrial_core:assembling/multiblock_casing, industrial_core:assembling/multiblock_compressor (+24)
+item	industrial_core:kronium_alloy	Kronium Alloy		recipe crafting_shaped×1 [industrial_core:kronium_alloy]	26: industrial_core:accelerate/exotic_matter, industrial_core:accelerate/exotic_mega (+24)
+item	industrial_core:lapis_dust	Lapis Dust			30: ars_unification:crush/modern_industrialization/vanilla_recipes/macerator/blue_dye1, ars_unification:press/modern_industrialization/materials/lapis/compressor/lapis (+28)
+item	industrial_core:lapis_plate	Lapis Plate		recipe industrial_core:machine_recipe×1 [industrial_core:roll/lapis_plate]	6: hephaestus:smeltery/casting/casts/plate_cast, industrial_core:assembling/multiblock_washer (+4)
+item	industrial_core:lava_generator	Lava Generator		recipe crafting_shaped×1 [industrial_core:lava_generator]; mined industrial_core:lava_generator
+item	industrial_core:lead_dust	Lead Dust		recipe industrial_core:ore_washing_recipe×1 [industrial_core:wash/late_tin]	35: alchemistry:dissolver/dusts/lead, alltheores:crafting/enderium/alloy_blending_from_dust (+33)
+item	industrial_core:lead_ingot	Lead Ingot			114: advanced_ae:eaelargeappupgrade, advanced_ae:smallappupgrade (+112)
+item	industrial_core:lead_ore	Lead Ore			33: alchemistry:dissolver/ores/lead, alltheores:crafting/hammer/lead/dust_from_ore (+31)
+item	industrial_core:lead_plate	Lead Plate			66: alchemistry:dissolver/plates/lead, ars_unification:crush/modern_industrialization/materials/lead/macerator/plate (+64)
+item	industrial_core:liquefier	Liquefier		recipe crafting_shaped×1 [industrial_core:liquefier]; mined industrial_core:liquefier	2: industrial_core:assembling/multiblock_fluid_enricher, industrial_core:assembling/multiblock_liquefier
+item	industrial_core:lithium	Lithium		recipe smelting×1 [industrial_core:smelt/lithium]	3: industrial_core:crush/ingot_lithium, industrial_core:lithium_battery (+1)
+item	industrial_core:lithium_battery	Lithium Battery		recipe crafting_shaped×1 [industrial_core:lithium_battery]	5: industrial_core:energy_bank, industrial_core:flux_core (+3)
+item	industrial_core:lithium_dust	Lithium Dust		recipe industrial_core:machine_recipe×1, industrial_core:ore_washing_recipe×3 [industrial_core:crush/ingot_lithium (+3)]	28: alchemistry:dissolver/dusts/lithium, celestech:horno_arco/lingote_litio (+26)
+item	industrial_core:logic_board	Logic Board		recipe crafting_shaped×1 [industrial_core:logic_board]	18: industrial_core:accelerate/heart_of_voltex, industrial_core:advanced_heat_vent (+16)
+item	industrial_core:logistics_linker	Linker		recipe crafting_shaped×1 [industrial_core:logistics_linker]
+item	industrial_core:logistics_node	Logistics Node		recipe crafting_shaped×1 [industrial_core:logistics_node]; mined industrial_core:logistics_node
+item	industrial_core:machine_casing	Machine Casing		recipe crafting_shaped×1 [industrial_core:machine_casing]; mined industrial_core:machine_casing	41: industrial_core:assembling/mechanism_block, industrial_core:battery_charger (+39)
+item	industrial_core:magnet_copper_coil	Copper Magnet Coil		recipe crafting_shaped×1 [industrial_core:magnet_copper_coil]	2: industrial_core:assembling/multiblock_magnet, industrial_core:magnet_superconductor_coil
+item	industrial_core:magnet_graviton_coil	Graviton Magnet Coil		recipe crafting_shaped×1 [industrial_core:magnet_graviton_coil]	1: industrial_core:solar_panel_t10
+item	industrial_core:magnet_superconductor_coil	Superconductor Magnet Coil		recipe crafting_shaped×1 [industrial_core:magnet_superconductor_coil]	2: industrial_core:assembling/multiblock_magnet, industrial_core:magnet_graviton_coil
+item	industrial_core:manipulator	Manipulator		recipe crafting_shaped×1 [industrial_core:manipulator]	7: industrial_core:assembling/mechanism_block, industrial_core:matter_fabricator (+5)
+item	industrial_core:manual	Information Panel		recipe crafting_shaped×1 [industrial_core:manual]
+item	industrial_core:material_container	Material Container		recipe industrial_core:accelerating×1 [industrial_core:accelerate/material_container]	1: industrial_core:solar_panel_t10
+item	industrial_core:matter_fabricator	Matter Fabricator		recipe industrial_core:accelerating×1 [industrial_core:matter_fabricator]; mined industrial_core:matter_fabricator
+item	industrial_core:me_input_port	ME Input Port		recipe industrial_core:assembling×1 [industrial_core:assembling/me_input_port]; mined industrial_core:me_input_port
+item	industrial_core:me_output_port	ME Output Port		recipe industrial_core:assembling×1 [industrial_core:assembling/me_output_port]; mined industrial_core:me_output_port
+item	industrial_core:me_pattern_port	ME Pattern Port		recipe industrial_core:assembling×1 [industrial_core:assembling/me_pattern_port]; mined industrial_core:me_pattern_port
+item	industrial_core:mechanism_block	Mechanism Block		recipe crafting_shaped×1, industrial_core:assembling×1 [industrial_core:assembling/mechanism_block (+1)]; mined industrial_core:mechanism_block	15: industrial_core:accelerate/multiblock_crafter, industrial_core:assembling/mechanism_no_pause (+13)
+item	industrial_core:mechanism_no_pause	No Pause Block		recipe industrial_core:assembling×1 [industrial_core:assembling/mechanism_no_pause]; mined industrial_core:mechanism_no_pause
+item	industrial_core:mechanism_parallel_1	Parallel Block I		recipe industrial_core:assembling×1 [industrial_core:assembling/mechanism_parallel_1]; mined industrial_core:mechanism_parallel_1
+item	industrial_core:mechanism_parallel_2	Parallel Block II		recipe industrial_core:assembling×1 [industrial_core:assembling/mechanism_parallel_2]; mined industrial_core:mechanism_parallel_2
+item	industrial_core:mechanism_parallel_3	Parallel Block III		recipe industrial_core:assembling×1 [industrial_core:assembling/mechanism_parallel_3]; mined industrial_core:mechanism_parallel_3
+item	industrial_core:mechanism_speed_1	Speed Block I		recipe industrial_core:assembling×1 [industrial_core:assembling/mechanism_speed_1]; mined industrial_core:mechanism_speed_1	1: industrial_core:assembling/mechanism_speed_2
+item	industrial_core:mechanism_speed_2	Speed Block II		recipe industrial_core:assembling×1 [industrial_core:assembling/mechanism_speed_2]; mined industrial_core:mechanism_speed_2	1: industrial_core:assembling/mechanism_speed_3
+item	industrial_core:mechanism_speed_3	Speed Block III		recipe industrial_core:assembling×1 [industrial_core:assembling/mechanism_speed_3]; mined industrial_core:mechanism_speed_3
+item	industrial_core:metal_former	Metal Former		recipe crafting_shaped×1 [industrial_core:metal_former]; mined industrial_core:metal_former	1: industrial_core:assembling/multiblock_rolling_mill
+item	industrial_core:microcontroller	Microcontroller		recipe crafting_shaped×1 [industrial_core:microcontroller]	13: industrial_core:accelerate/heart_of_voltex, industrial_core:blast_upgrade_oxygen_boost (+11)
+item	industrial_core:miner_casing	Miner Casing		recipe crafting_shaped×1 [industrial_core:miner_casing]; mined industrial_core:miner_casing, industrial_core:miner_frame	1: industrial_core:industrial_miner_frame
+item	industrial_core:miner_core	Miner Core		recipe crafting_shaped×1 [industrial_core:miner_core]; mined industrial_core:miner_core	1: industrial_core:industrial_miner_core
+item	industrial_core:miner_lens_1	Lens: Overworld		recipe crafting_shaped×1 [industrial_core:miner_lens_1]	1: industrial_core:miner_lens_4
+item	industrial_core:miner_lens_2	Lens: Nether		recipe crafting_shaped×1 [industrial_core:miner_lens_2]	1: industrial_core:miner_lens_4
+item	industrial_core:miner_lens_3	Lens: The End		recipe crafting_shaped×1 [industrial_core:miner_lens_3]	1: industrial_core:miner_lens_4
+item	industrial_core:miner_lens_4	Universal Lens		recipe crafting_shapeless×1 [industrial_core:miner_lens_4]
+item	industrial_core:mineral_dust	Mineral Dust		recipe industrial_core:ore_washing_recipe×1 [industrial_core:wash/sand]	4: industrial_core:bioreactor/bone, industrial_core:enrich/drill_fluid (+2)
+item	industrial_core:multiblock_blast_furnace	Industrial Blast Furnace		recipe industrial_core:assembling×1 [industrial_core:assembling/multiblock_blast_furnace]; mined industrial_core:multiblock_blast_furnace
+item	industrial_core:multiblock_casing	Multiblock Casing		recipe crafting_shaped×1, industrial_core:assembling×1 [industrial_core:assembling/multiblock_casing (+1)]; mined industrial_core:multiblock_casing, industrial_core:multiblock_compressor_frame (+6)	1: industrial_core:assembling/multiblock_casing_advanced
+item	industrial_core:multiblock_casing_advanced	Advanced Multiblock Casing		recipe industrial_core:assembling×1 [industrial_core:assembling/multiblock_casing_advanced]; mined industrial_core:multiblock_blast_furnace_frame, industrial_core:multiblock_casing_advanced (+2)
+item	industrial_core:multiblock_compressor	Industrial Compressor		recipe industrial_core:assembling×1 [industrial_core:assembling/multiblock_compressor]; mined industrial_core:multiblock_compressor
+item	industrial_core:multiblock_crafter	Industrial Assembler		recipe industrial_core:accelerating×1 [industrial_core:accelerate/multiblock_crafter]; mined industrial_core:multiblock_crafter
+item	industrial_core:multiblock_energy_port	Energy Connector		recipe crafting_shaped×1 [industrial_core:multiblock_energy_port]; mined industrial_core:multiblock_energy_port
+item	industrial_core:multiblock_fluid_enricher	Industrial Fluid Enricher		recipe industrial_core:assembling×1 [industrial_core:assembling/multiblock_fluid_enricher]; mined industrial_core:multiblock_fluid_enricher
+item	industrial_core:multiblock_furnace	Industrial Furnace		recipe industrial_core:assembling×1 [industrial_core:assembling/multiblock_furnace]; mined industrial_core:multiblock_furnace
+item	industrial_core:multiblock_heat_port	Heat Port		recipe crafting_shaped×1 [industrial_core:multiblock_heat_port]; mined industrial_core:multiblock_heat_port
+item	industrial_core:multiblock_input_port	Input Port		recipe crafting_shaped×1 [industrial_core:multiblock_input_port]; mined industrial_core:multiblock_input_port	2: industrial_core:assembling/me_input_port, industrial_core:assembling/me_pattern_port
+item	industrial_core:multiblock_liquefier	Industrial Liquefier		recipe industrial_core:assembling×1 [industrial_core:assembling/multiblock_liquefier]; mined industrial_core:multiblock_liquefier
+item	industrial_core:multiblock_macerator	Industrial Crusher		recipe industrial_core:assembling×1 [industrial_core:assembling/multiblock_macerator]; mined industrial_core:multiblock_macerator
+item	industrial_core:multiblock_magnet	Industrial Electromagnet		recipe industrial_core:assembling×1 [industrial_core:assembling/multiblock_magnet]; mined industrial_core:multiblock_magnet
+item	industrial_core:multiblock_output_port	Output Port		recipe crafting_shaped×1 [industrial_core:multiblock_output_port]; mined industrial_core:multiblock_output_port	1: industrial_core:assembling/me_output_port
+item	industrial_core:multiblock_rolling_mill	Industrial Rolling Mill		recipe industrial_core:assembling×1 [industrial_core:assembling/multiblock_rolling_mill]; mined industrial_core:multiblock_rolling_mill
+item	industrial_core:multiblock_washer	Industrial Ore Washer		recipe industrial_core:assembling×1 [industrial_core:assembling/multiblock_washer]; mined industrial_core:multiblock_washer
+item	industrial_core:nanite_lab	Nanite Lab		recipe crafting_shaped×1 [industrial_core:nanite_lab]; mined industrial_core:nanite_lab
+item	industrial_core:nanite_strain	Nanite Strain		recipe crafting_shaped×1 [industrial_core:nanite_strain]	1: industrial_core:assembling/multiblock_washer
+item	industrial_core:netherite_drill_tip	Netherite Drill Tip		recipe crafting_shaped×1 [industrial_core:netherite_drill_tip]	2: industrial_core:assembling/multiblock_macerator, industrial_core:industrial_drill
+item	industrial_core:netherite_dust	Netherite Dust			15: createmetalwork:mixing/melting/molten_netherite_from_dust_from_alltheores, createmetalwork:tfmg/industrial_blasting/netherite_from_dust_from_alltheores (+13)
+item	industrial_core:netherite_fiber_cable	Netherite Fiber Cable		recipe crafting_shaped×1 [industrial_core:netherite_fiber_cable]; mined industrial_core:netherite_fiber_cable	9: industrial_core:accelerate/material_container, industrial_core:assembling/mechanism_parallel_3 (+7)
+item	industrial_core:netherite_plate	Netherite Plate			5: hephaestus:smeltery/casting/casts/plate_cast, industrial_core:cut/bare_netherite_wire (+3)
+item	industrial_core:nexite_boots	Nexite Boots	durability 780, armor +4 feet, armor_toughness +4 feet, knockback_resistance +0.3 feet, epicfight:stamina -1.5 feet, epicfight_poise:poise +15 feet, integrated_superheroes:ability_damage +8% feet	recipe crafting_shaped×1 [industrial_core:nexite_boots]	1: industrial_core:plasma_boots
+item	industrial_core:nexite_chestplate	Nexite Chestplate	durability 960, armor +10 chest, armor_toughness +4 chest, knockback_resistance +0.3 chest, epicfight:stamina -3.75 chest, epicfight_poise:poise +40 chest, integrated_superheroes:ability_damage +20% chest	recipe crafting_shaped×1 [industrial_core:nexite_chestplate]	1: industrial_core:plasma_chestplate
+item	industrial_core:nexite_helmet	Nexite Helmet	durability 660, armor +4 head, armor_toughness +4 head, knockback_resistance +0.3 head, epicfight:stamina -1.5 head, epicfight_poise:poise +15 head, integrated_superheroes:ability_damage +8% head	recipe crafting_shaped×1 [industrial_core:nexite_helmet]	1: industrial_core:plasma_helmet
+item	industrial_core:nexite_leggings	Nexite Leggings	durability 900, armor +8 legs, armor_toughness +4 legs, knockback_resistance +0.3 legs, epicfight:stamina -3.75 legs, epicfight_poise:poise +30 legs, integrated_superheroes:ability_damage +20% legs	recipe crafting_shaped×1 [industrial_core:nexite_leggings]	1: industrial_core:plasma_leggings
+item	industrial_core:nickel_block	Block of Nickel			8: alchemistry:dissolver/storage_blocks/nickel, createmetalwork:bigcannons/melting/nickel_block_from_alltheores (+6)
+item	industrial_core:nickel_dust	Nickel Dust		recipe industrial_core:ore_washing_recipe×3, industrial_core:phase_splitter_recipe×1 [industrial_core:phase_split/invar (+3)]	24: alchemistry:dissolver/dusts/nickel, alltheores:crafting/constantan/alloy_blending_from_dust (+22)
+item	industrial_core:nickel_ingot	Nickel Ingot			87: advanced_ae:eaelargeappupgrade, advanced_ae:smallappupgrade (+85)
+item	industrial_core:ore_washer	Ore Washer		recipe crafting_shaped×1 [industrial_core:ore_washer]; mined industrial_core:ore_washer	1: industrial_core:assembling/multiblock_washer
+item	industrial_core:panel_combiner	Panel Combiner		recipe crafting_shaped×1 [industrial_core:panel_combiner]; mined industrial_core:panel_combiner
+item	industrial_core:parallel_module	Parallel Processing Module		recipe crafting_shaped×1 [industrial_core:parallel_module]	2: industrial_core:advanced_parallel_module, industrial_core:assembling/mechanism_parallel_1
+item	industrial_core:phase_lock_upgrade	Phase-Lock		recipe crafting_shaped×1 [industrial_core:phase_lock_upgrade]
+item	industrial_core:phase_splitter	Phase Splitter		recipe crafting_shaped×1 [industrial_core:phase_splitter]; mined industrial_core:phase_splitter
+item	industrial_core:photonic_lens	Photonic Lens		recipe crafting_shaped×1 [industrial_core:photonic_lens]	17: industrial_core:accelerate/multiblock_crafter, industrial_core:assembling/resonance_matrix (+15)
+item	industrial_core:piezo_element	Piezoelectric Element		recipe industrial_core:accelerating×1 [industrial_core:accelerate/piezo_element]	1: industrial_core:solar_panel_t10
+item	industrial_core:plasma_boots	Plasma Boots	durability 1040, armor +4 feet, armor_toughness +5 feet, knockback_resistance +0.4 feet, epicfight:stamina -1.5 feet, epicfight_poise:poise +15 feet, integrated_superheroes:ability_damage +8% feet	recipe crafting_shaped×1 [industrial_core:plasma_boots]
+item	industrial_core:plasma_chestplate	Plasma Chestplate	durability 1280, armor +11 chest, armor_toughness +5 chest, knockback_resistance +0.4 chest, epicfight:stamina -3.75 chest, epicfight_poise:poise +40 chest, integrated_superheroes:ability_damage +25% chest	recipe crafting_shaped×1 [industrial_core:plasma_chestplate]
+item	industrial_core:plasma_core	Plasma Core		recipe crafting_shaped×1 [industrial_core:plasma_core]	10: industrial_core:accelerator_mk2, industrial_core:energy_backpack_t2 (+8)
+item	industrial_core:plasma_helmet	Plasma Helmet	durability 880, armor +4 head, armor_toughness +5 head, knockback_resistance +0.4 head, epicfight:stamina -1.5 head, epicfight_poise:poise +15 head, integrated_superheroes:ability_damage +8% head	recipe crafting_shaped×1 [industrial_core:plasma_helmet]
+item	industrial_core:plasma_leggings	Plasma Leggings	durability 1200, armor +9 legs, armor_toughness +5 legs, knockback_resistance +0.4 legs, epicfight:stamina -3.75 legs, epicfight_poise:poise +30 legs, integrated_superheroes:ability_damage +28% legs	recipe crafting_shaped×1 [industrial_core:plasma_leggings]
+item	industrial_core:port_frame	Port Frame		recipe crafting_shaped×1 [industrial_core:port_frame]	6: industrial_core:chemical_input_port, industrial_core:chemical_output_port (+4)
+item	industrial_core:port_upgrade_advanced	Advanced Port Upgrade		recipe industrial_core:assembling×1 [industrial_core:assembling/port_upgrade_advanced]
+item	industrial_core:port_upgrade_basic	Port Upgrade		recipe crafting_shaped×1 [industrial_core:port_upgrade_basic]	1: industrial_core:assembling/port_upgrade_advanced
+item	industrial_core:quantum_capacitor	Quantum Capacitor		recipe crafting_shaped×1 [industrial_core:quantum_capacitor]	29: industrial_core:accelerate/heart_of_voltex, industrial_core:accelerate/multiblock_crafter (+27)
+item	industrial_core:quantum_parallel_module	Quantum Parallel Processing Module		recipe crafting_shaped×1 [industrial_core:quantum_parallel_module]	2: industrial_core:assembling/mechanism_parallel_3, industrial_core:solar_panel_t10
+item	industrial_core:raw_aluminum	Raw Aluminum			17: alltheores:crafting/hammer/aluminum/dust_from_raw, alltheores:processing/aluminum/clump/from_raw (+15)
+item	industrial_core:raw_aluminum_block	Raw Aluminum Block			9: alltheores:processing/aluminum/clump/from_raw_block, alltheores:processing/aluminum/dust/from_raw_block (+7)
+item	industrial_core:raw_lead	Raw Lead			35: alltheores:crafting/hammer/lead/dust_from_raw, alltheores:processing/lead/clump/from_raw (+33)
+item	industrial_core:raw_lead_block	Raw Lead Block			14: alltheores:processing/lead/clump/from_raw_block, alltheores:processing/lead/shard/from_raw_block (+12)
+item	industrial_core:raw_tin	Raw Tin			30: alltheores:crafting/hammer/tin/dust_from_raw, alltheores:processing/tin/clump/from_raw (+28)
+item	industrial_core:raw_tin_block	Raw Tin Block			13: alltheores:processing/tin/clump/from_raw_block, alltheores:processing/tin/shard/from_raw_block (+11)
+item	industrial_core:recipe_exporter	Recipe Exporter		mined industrial_core:recipe_exporter
+item	industrial_core:refrigeration_chamber	Refrigeration Chamber		recipe crafting_shaped×1 [industrial_core:refrigeration_chamber]; mined industrial_core:cryo_frame, industrial_core:refrigeration_chamber
+item	industrial_core:resin_collector	Resin Collector		recipe crafting_shaped×1 [industrial_core:resin_collector]; mined industrial_core:resin_collector
+item	industrial_core:resin_leaves	Resin Leaves		mined industrial_core:resin_leaves	1: industrial_core:extract/tree_resin
+item	industrial_core:resin_log	Resin Log		mined industrial_core:resin_log	1: industrial_core:smelt/rubber_from_log
+item	industrial_core:resin_sapling	Resin Sapling		mined industrial_core:resin_leaves, industrial_core:resin_sapling	1: industrial_core:grow/tree_resin
+item	industrial_core:resonance_matrix	Resonance Matrix		recipe industrial_core:assembling×1 [industrial_core:assembling/resonance_matrix]	2: industrial_core:accelerate/heart_of_voltex, industrial_core:assembling/energy_bank_t3
+item	industrial_core:resonant_catalyst	Resonant Catalyst		recipe crafting_shaped×1 [industrial_core:resonant_catalyst]	4: industrial_core:modules/drill_module_fortune_3, industrial_core:restructor/copper_to_nickel_block (+2)
+item	industrial_core:restructor	Restructor		recipe crafting_shaped×1 [industrial_core:restructor]; mined industrial_core:restructor	1: industrial_core:restructor_t2
+item	industrial_core:restructor_t2	Restructor T2		recipe crafting_shaped×1 [industrial_core:restructor_t2]; mined industrial_core:restructor_t2
+item	industrial_core:rod_fabricator	Rod Fabricator		recipe crafting_shaped×1 [industrial_core:rod_fabricator]; mined industrial_core:rod_fabricator
+item	industrial_core:rubber	Rubber		recipe industrial_core:machine_recipe×1, smelting×2 [industrial_core:extract/rubber (+2)]	27: industrial_core:assembling/multiblock_washer, industrial_core:barrel_t1 (+25)
+item	industrial_core:servo_drive	Servo Drive		recipe crafting_shaped×1 [industrial_core:servo_drive]	14: industrial_core:accelerate/multiblock_crafter, industrial_core:assembling/mechanism_block (+12)
+item	industrial_core:signal_receiver	Signal Receiver		recipe crafting_shaped×1 [industrial_core:signal_receiver]	1: industrial_core:phase_lock_upgrade
+item	industrial_core:silicon	Silicon		recipe industrial_core:machine_recipe×1, smelting×1 [industrial_core:restructor/quartz_to_silicon (+1)]	7: industrial_core:crystallize/crystal_ingot, industrial_core:data_card_blank (+5)
+item	industrial_core:silicon_dust	Silicon Dust		recipe industrial_core:machine_recipe×1, industrial_core:ore_washing_recipe×2, industrial_core:phase_splitter_recipe×1 [industrial_core:crush/quartz_silicon (+3)]	16: alchemistry:dissolver/dusts/silicon, createmetalwork:mixing/melting/molten_silicon_from_dust_from_tfmg (+14)
+item	industrial_core:silver_block	Block of Silver			13: alchemistry:dissolver/storage_blocks/silver, createmetalwork:bigcannons/melting/silver_block_from_alltheores (+11)
+item	industrial_core:silver_dust	Silver Dust		recipe industrial_core:ore_washing_recipe×6, industrial_core:phase_splitter_recipe×1 [industrial_core:phase_split/electrum (+6)]	23: alchemistry:dissolver/dusts/silver, alltheores:crafting/electrum/alloy_blending_from_dust (+21)
+item	industrial_core:silver_ingot	Silver Ingot			57: advanced_ae:eaelargeappupgrade, advanced_ae:smallappupgrade (+55)
+item	industrial_core:singularity_core	Singularity Core		recipe industrial_core:accelerating×1 [industrial_core:singularity_core]	11: industrial_core:accelerate/heart_of_voltex, industrial_core:accelerate/multiblock_crafter (+9)
+item	industrial_core:solar_panel_t1	Silicon Solar Panel		recipe crafting_shaped×1 [industrial_core:solar_panel_t1]; mined industrial_core:solar_panel_t1	1: industrial_core:solar_panel_t2
+item	industrial_core:solar_panel_t10	Dyson Solar Panel		recipe industrial_core:accelerating×1 [industrial_core:solar_panel_t10]; mined industrial_core:solar_panel_t10	1: industrial_core:accelerate/heart_of_voltex
+item	industrial_core:solar_panel_t2	Carbon Solar Panel		recipe crafting_shaped×1 [industrial_core:solar_panel_t2]; mined industrial_core:solar_panel_t2	1: industrial_core:solar_panel_t3
+item	industrial_core:solar_panel_t3	Composite Solar Panel		recipe crafting_shaped×1 [industrial_core:solar_panel_t3]; mined industrial_core:solar_panel_t3	2: industrial_core:panel_combiner, industrial_core:solar_panel_t4
+item	industrial_core:solar_panel_t4	Kronit Solar Panel		recipe crafting_shaped×1 [industrial_core:solar_panel_t4]; mined industrial_core:solar_panel_t4	1: industrial_core:solar_panel_t5
+item	industrial_core:solar_panel_t5	Nanocrystalline Solar Panel		recipe crafting_shaped×1 [industrial_core:solar_panel_t5]; mined industrial_core:solar_panel_t5	1: industrial_core:solar_panel_t6
+item	industrial_core:solar_panel_t6	Quantum Solar Panel		recipe crafting_shaped×1 [industrial_core:solar_panel_t6]; mined industrial_core:solar_panel_t6	1: industrial_core:solar_panel_t7
+item	industrial_core:solar_panel_t7	Singularity Solar Panel		recipe crafting_shaped×1 [industrial_core:solar_panel_t7]; mined industrial_core:solar_panel_t7	1: industrial_core:solar_panel_t8
+item	industrial_core:solar_panel_t8	Antimatter Solar Panel		recipe crafting_shaped×1 [industrial_core:solar_panel_t8]; mined industrial_core:solar_panel_t8	1: industrial_core:solar_panel_t9
+item	industrial_core:solar_panel_t9	Stellar Solar Panel		recipe crafting_shaped×1 [industrial_core:solar_panel_t9]; mined industrial_core:solar_panel_t9	1: industrial_core:solar_panel_t10
+item	industrial_core:solder	Solder		recipe crafting_shapeless×1, industrial_core:crystallizer_recipe×1 [industrial_core:crystallize/solder (+1)]	3: industrial_core:electric_motor, industrial_core:logic_board (+1)
+item	industrial_core:star_shard	Star Shard		recipe industrial_core:accelerating×1 [industrial_core:accelerate/star_shard]	11: industrial_core:accelerate/heart_of_voltex, industrial_core:assembling/mechanism_no_pause (+9)
+item	industrial_core:stellar_matrix	Stellar Matrix		recipe industrial_core:accelerating×1 [industrial_core:stellar_matrix]	1: industrial_core:solar_panel_t10
+item	industrial_core:stone_generator	Stone Generator		recipe crafting_shaped×1 [industrial_core:stone_generator]; mined industrial_core:stone_generator
+item	industrial_core:structural_block	Structural Block		recipe crafting_shaped×1 [industrial_core:structural_block]; mined industrial_core:electromagnet_frame, industrial_core:structural_block	6: industrial_core:antigrav_column, industrial_core:assembling/multiblock_casing (+4)
+item	industrial_core:structure_wand	Structure Wand		recipe crafting_shaped×1 [industrial_core:structure_wand]
+item	industrial_core:superconducting_strand	Superconducting Strand		recipe industrial_core:rod_fabrication_recipe×1 [industrial_core:rod/superconducting_strand]	3: industrial_core:depth_module_3, industrial_core:modules/drill_module_energy_saving_3 (+1)
+item	industrial_core:superconducting_winding	Superconducting Solenoid		recipe crafting_shaped×1 [industrial_core:superconducting_winding]	7: industrial_core:assembling/mechanism_parallel_2, industrial_core:assembling/mechanism_speed_2 (+5)
+item	industrial_core:superconducting_wire	Superconducting Wire		recipe industrial_core:cryo_recipe×1 [industrial_core:cryo/superconducting_wire]	18: industrial_core:assembling/me_input_port, industrial_core:assembling/me_output_port (+16)
+item	industrial_core:superconductor_coil	Superconductor Coil		recipe crafting_shaped×1 [industrial_core:superconductor_coil]	14: industrial_core:accelerate/heart_of_voltex, industrial_core:advanced_parallel_module (+12)
+item	industrial_core:textolite_board	Textolite Board		recipe crafting_shaped×1 [industrial_core:textolite_board]	14: industrial_core:barrel_t3, industrial_core:component_heat_vent (+12)
+item	industrial_core:thermal_insulation	Thermal Insulation		recipe crafting_shaped×1 [industrial_core:thermal_insulation]	8: industrial_core:assembling/multiblock_casing_advanced, industrial_core:assembling/multiblock_furnace (+6)
+item	industrial_core:thermogenerator	Thermogenerator		recipe crafting_shaped×1 [industrial_core:thermogenerator]; mined industrial_core:thermogenerator	2: industrial_core:assembling/multiblock_furnace, industrial_core:thermostation_core
+item	industrial_core:thermostation_core	Thermal Station		recipe crafting_shaped×1 [industrial_core:thermostation_core]; mined industrial_core:thermostation_core
+item	industrial_core:thermostation_expander	Thermal Station Expander		recipe crafting_shaped×1 [industrial_core:thermostation_expander]; mined industrial_core:thermostation_expander
+item	industrial_core:thermostation_radiator	Thermal Station Radiator		recipe crafting_shaped×1 [industrial_core:thermostation_radiator]; mined industrial_core:thermostation_radiator
+item	industrial_core:tin_dust	Tin Dust			27: alchemistry:dissolver/dusts/tin, alltheores:crafting/lumium/alloy_blending_from_dust (+25)
+item	industrial_core:tin_ingot	Tin Ingot			70: advanced_ae:eaelargeappupgrade, advanced_ae:smallappupgrade (+68)
+item	industrial_core:tin_ore	Tin Ore			28: alchemistry:dissolver/ores/tin, alltheores:crafting/hammer/tin/dust_from_ore (+26)
+item	industrial_core:tin_plate	Tin Plate			21: alchemistry:dissolver/plates/tin, ars_unification:crush/modern_industrialization/materials/tin/macerator/plate (+19)
+item	industrial_core:tool_base	Tool Base		recipe crafting_shaped×1 [industrial_core:tool_base]	2: industrial_core:electric_drill, industrial_core:industrial_drill
+item	industrial_core:transistor	Transistor		recipe crafting_shaped×1 [industrial_core:transistor]	5: industrial_core:hub_upgrade_t2, industrial_core:logic_board (+3)
+item	industrial_core:tree_resin	Tree Resin		recipe industrial_core:growing_recipe×1, industrial_core:machine_recipe×1 [industrial_core:extract/tree_resin (+1)]	44: ars_nouveau:feather_falling_1, ars_nouveau:feather_falling_2 (+42)
+item	industrial_core:universal_catalyst	Universal Catalyst		recipe crafting_shaped×1 [industrial_core:universal_catalyst]	3: industrial_core:restructor/gold_to_electrum_block, industrial_core:restructor/iron_to_invar_block (+1)
+item	industrial_core:voltex_ingot	Voltex Ingot		recipe industrial_core:blast_furnace_recipe×1 [industrial_core:blast/voltex_ingot]	1: industrial_core:roll/voltex_plate
+item	industrial_core:voltex_plate	Voltex Plate		recipe industrial_core:machine_recipe×1 [industrial_core:roll/voltex_plate]	3: industrial_core:accelerate/heart_of_voltex, industrial_core:assembling/energy_bank_t3 (+1)
+item	industrial_core:water_generator	Water Generator		recipe crafting_shaped×1 [industrial_core:water_generator]; mined industrial_core:water_generator	1: industrial_core:assembling/multiblock_washer
+item	industrial_core:wind_turbine_base	Wind Turbine Base		recipe crafting_shaped×1 [industrial_core:wind_turbine_base]; mined industrial_core:wind_turbine_base
+item	industrial_core:wind_turbine_blade	Wind Turbine Blade		recipe crafting_shaped×1 [industrial_core:wind_turbine_blade]	1: industrial_core:wind_turbine_rotor
+item	industrial_core:wind_turbine_mast	Wind Turbine Mast Section		recipe crafting_shaped×1 [industrial_core:wind_turbine_mast]; mined industrial_core:wind_turbine_mast
+item	industrial_core:wind_turbine_nacelle	Wind Turbine Nacelle		recipe crafting_shaped×1 [industrial_core:wind_turbine_nacelle]; mined industrial_core:wind_turbine_nacelle
+item	industrial_core:wind_turbine_rotor	Wind Turbine Rotor		recipe crafting_shaped×1 [industrial_core:wind_turbine_rotor]

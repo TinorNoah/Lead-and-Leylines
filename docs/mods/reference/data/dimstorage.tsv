@@ -1,0 +1,7 @@
+kind	id	name	stats	obtain	used_in
+item	dimstorage:dim_core	Dimensional Core		recipe crafting_shaped×1 [dimstorage:dim_core]	1: dimstorage:solid_dim_core
+item	dimstorage:dim_wall	Dimensional Wall		recipe crafting_shaped×1 [dimstorage:dim_wall]	2: dimstorage:dimensional_chest, dimstorage:dimensional_tank
+item	dimstorage:dimensional_chest	Dimensional Chest		recipe crafting_shaped×1 [dimstorage:dimensional_chest]; mined dimstorage:dimensional_chest
+item	dimstorage:dimensional_tablet	Dimensional Tablet		recipe crafting_shaped×1 [dimstorage:dimensional_tablet]
+item	dimstorage:dimensional_tank	Dimensional Tank		recipe crafting_shaped×1 [dimstorage:dimensional_tank]; mined dimstorage:dimensional_tank
+item	dimstorage:solid_dim_core	Solid Dimensional Core		recipe crafting_shaped×1 [dimstorage:solid_dim_core]	3: dimstorage:dimensional_chest, dimstorage:dimensional_tablet (+1)

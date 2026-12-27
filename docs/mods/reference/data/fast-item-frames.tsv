@@ -1,0 +1,3 @@
+kind	id	name	stats	obtain	used_in
+block	fastitemframes:glow_item_frame	Glow Item Frame	hardness 0
+block	fastitemframes:item_frame	Item Frame	hardness 0

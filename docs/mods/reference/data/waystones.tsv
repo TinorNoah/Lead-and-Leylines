@@ -1,0 +1,58 @@
+kind	id	name	stats	obtain	used_in
+block	waystones:fleeting_memorial	Fleeting Memorial	hardness 2
+block	waystones:warp_portal	Warp Portal	hardness -1
+item	waystones:attuned_shard	Attuned Shard
+item	waystones:black_portstone	Black Portstone		recipe crafting_shaped×1 [waystones:black_portstone]; mined waystones:black_portstone
+item	waystones:black_sharestone	Black Sharestone		recipe crafting_shaped×1, spectrum:pedestal×1 [spectrum:mod_integration/waystones/pedestal/alt_sharestone_black (+1)]; mined waystones:black_sharestone
+item	waystones:blackstone_waystone	Black Waystone		recipe crafting_shaped×1 [waystones:blackstone_waystone]; mined waystones:blackstone_waystone
+item	waystones:blank_scroll	Blank Scroll		recipe crafting_shaped×1 [waystones:blank_scroll]
+item	waystones:blue_portstone	Blue Portstone		recipe crafting_shaped×1 [waystones:blue_portstone]; mined waystones:blue_portstone
+item	waystones:blue_sharestone	Blue Sharestone		recipe crafting_shaped×1, spectrum:pedestal×1 [spectrum:mod_integration/waystones/pedestal/alt_sharestone_blue (+1)]; mined waystones:blue_sharestone
+item	waystones:bound_scroll	Bound Scroll
+item	waystones:brown_portstone	Brown Portstone		recipe crafting_shaped×1 [waystones:brown_portstone]; mined waystones:brown_portstone
+item	waystones:brown_sharestone	Brown Sharestone		recipe crafting_shaped×1, spectrum:pedestal×1 [spectrum:mod_integration/waystones/pedestal/alt_sharestone_brown (+1)]; mined waystones:brown_sharestone
+item	waystones:crumbling_attuned_shard	Crumbling Attuned Shard
+item	waystones:cyan_portstone	Cyan Portstone		recipe crafting_shaped×1 [waystones:cyan_portstone]; mined waystones:cyan_portstone
+item	waystones:cyan_sharestone	Cyan Sharestone		recipe crafting_shaped×1, spectrum:pedestal×1 [spectrum:mod_integration/waystones/pedestal/alt_sharestone_cyan (+1)]; mined waystones:cyan_sharestone
+item	waystones:deepslate_shard	Deepslate Shard
+item	waystones:deepslate_waystone	Deepslate Waystone		recipe crafting_shaped×1 [waystones:deepslate_waystone]; mined waystones:deepslate_waystone
+item	waystones:dormant_shard	Dormant Shard		recipe crafting_shapeless×1 [waystones:dormant_shard]	1: waystones:warp_plate
+item	waystones:end_stone_waystone	Ender Waystone		recipe crafting_shaped×1 [waystones:end_stone_waystone]; mined waystones:end_stone_waystone
+item	waystones:epitaph	Epitaph		recipe crafting_shaped×1 [waystones:epitaph]
+item	waystones:gray_portstone	Gray Portstone		recipe crafting_shaped×1 [waystones:gray_portstone]; mined waystones:gray_portstone
+item	waystones:gray_sharestone	Gray Sharestone		recipe crafting_shaped×1, spectrum:pedestal×1 [spectrum:mod_integration/waystones/pedestal/alt_sharestone_gray (+1)]; mined waystones:gray_sharestone
+item	waystones:green_portstone	Green Portstone		recipe crafting_shaped×1 [waystones:green_portstone]; mined waystones:green_portstone
+item	waystones:green_sharestone	Green Sharestone		recipe crafting_shaped×1, spectrum:pedestal×1 [spectrum:mod_integration/waystones/pedestal/alt_sharestone_green (+1)]; mined waystones:green_sharestone
+item	waystones:light_blue_portstone	Light Blue Portstone		recipe crafting_shaped×1 [waystones:light_blue_portstone]; mined waystones:light_blue_portstone
+item	waystones:light_blue_sharestone	Light Blue Sharestone		recipe crafting_shaped×1, spectrum:pedestal×1 [spectrum:mod_integration/waystones/pedestal/alt_sharestone_light_blue (+1)]; mined waystones:light_blue_sharestone
+item	waystones:light_gray_portstone	Light Gray Portstone		recipe crafting_shaped×1 [waystones:light_gray_portstone]; mined waystones:light_gray_portstone
+item	waystones:light_gray_sharestone	Light Gray Sharestone		recipe crafting_shaped×1, spectrum:pedestal×1 [spectrum:mod_integration/waystones/pedestal/alt_sharestone_light_gray (+1)]; mined waystones:light_gray_sharestone
+item	waystones:lime_portstone	Lime Portstone		recipe crafting_shaped×1 [waystones:lime_portstone]; mined waystones:lime_portstone
+item	waystones:lime_sharestone	Lime Sharestone		recipe crafting_shaped×1, spectrum:pedestal×1 [spectrum:mod_integration/waystones/pedestal/alt_sharestone_lime (+1)]; mined waystones:lime_sharestone
+item	waystones:magenta_portstone	Magenta Portstone		recipe crafting_shaped×1 [waystones:magenta_portstone]; mined waystones:magenta_portstone
+item	waystones:magenta_sharestone	Magenta Sharestone		recipe crafting_shaped×1, spectrum:pedestal×1 [spectrum:mod_integration/waystones/pedestal/alt_sharestone_magenta (+1)]; mined waystones:magenta_sharestone
+item	waystones:mossy_waystone	Mossy Waystone		recipe crafting_shaped×1, crafting_shapeless×2 [waystones:mossy_waystone (+2)]; mined waystones:mossy_waystone
+item	waystones:mud_bricks_waystone	Muddy Waystone		recipe crafting_shaped×1 [waystones:mud_bricks_waystone]; mined waystones:mud_bricks_waystone
+item	waystones:orange_portstone	Orange Portstone		recipe crafting_shaped×1 [waystones:orange_portstone]; mined waystones:orange_portstone
+item	waystones:orange_sharestone	Orange Sharestone		recipe crafting_shaped×1, spectrum:pedestal×1 [spectrum:mod_integration/waystones/pedestal/alt_sharestone_orange (+1)]; mined waystones:orange_sharestone
+item	waystones:pink_portstone	Pink Portstone		recipe crafting_shaped×1 [waystones:pink_portstone]; mined waystones:pink_portstone
+item	waystones:pink_sharestone	Pink Sharestone		recipe crafting_shaped×1, spectrum:pedestal×1 [spectrum:mod_integration/waystones/pedestal/alt_sharestone_pink (+1)]; mined waystones:pink_sharestone
+item	waystones:portal_scroll	Portal Scroll		recipe crafting_shaped×1 [waystones:portal_scroll]
+item	waystones:prismarine_waystone	Prismarine Waystone		recipe crafting_shaped×1 [waystones:prismarine_waystone]; mined waystones:prismarine_waystone
+item	waystones:purple_portstone	Purple Portstone		recipe crafting_shaped×1 [waystones:purple_portstone]; mined waystones:purple_portstone
+item	waystones:purple_sharestone	Purple Sharestone		recipe crafting_shaped×1, spectrum:pedestal×1 [spectrum:mod_integration/waystones/pedestal/alt_sharestone_purple (+1)]; mined waystones:purple_sharestone
+item	waystones:purpur_waystone	Purpur Waystone		recipe crafting_shaped×1 [waystones:purpur_waystone]; mined waystones:purpur_waystone
+item	waystones:red_nether_bricks_waystone	Nether Waystone		recipe crafting_shaped×1 [waystones:red_nether_bricks_waystone]; mined waystones:red_nether_bricks_waystone
+item	waystones:red_portstone	Red Portstone		recipe crafting_shaped×1 [waystones:red_portstone]; mined waystones:red_portstone
+item	waystones:red_sharestone	Red Sharestone		recipe crafting_shaped×1, spectrum:pedestal×1 [spectrum:mod_integration/waystones/pedestal/alt_sharestone_red (+1)]; mined waystones:red_sharestone
+item	waystones:return_scroll	Return Scroll		recipe crafting_shaped×1 [waystones:return_scroll]
+item	waystones:sandy_waystone	Sandy Waystone		recipe crafting_shaped×1 [waystones:sandy_waystone]; mined waystones:sandy_waystone
+item	waystones:twinbound_feather	Twinbound Feather		recipe crafting_shapeless×1 [waystones:twinbound_feather]
+item	waystones:warp_dust	Warp Dust		recipe crafting_shapeless×1 [waystones:warp_dust]	2: waystones:dormant_shard, waystones:warp_plate
+item	waystones:warp_plate	Warp Plate		recipe crafting_shaped×1 [waystones:warp_plate]; mined waystones:warp_plate
+item	waystones:warp_scroll	Warp Scroll		recipe crafting_shaped×1 [waystones:warp_scroll]
+item	waystones:warp_stone	Warp Stone	durability 128	recipe crafting_shaped×1 [waystones:warp_stone]	41: waystones:black_portstone, waystones:black_sharestone (+39)
+item	waystones:waystone	Waystone		recipe crafting_shaped×1 [waystones:waystone]; mined waystones:waystone	2: waystones:mossy_waystone_from_moss_blocks, waystones:mossy_waystone_from_vines
+item	waystones:white_portstone	Portstone		recipe crafting_shaped×1 [waystones:white_portstone]; mined waystones:white_portstone
+item	waystones:yellow_portstone	Yellow Portstone		recipe crafting_shaped×1 [waystones:yellow_portstone]; mined waystones:yellow_portstone
+item	waystones:yellow_sharestone	Yellow Sharestone		recipe crafting_shaped×1, spectrum:pedestal×1 [spectrum:mod_integration/waystones/pedestal/alt_sharestone_yellow (+1)]; mined waystones:yellow_sharestone

@@ -1,0 +1,6 @@
+kind	id	name	stats	obtain	used_in
+block	appliedenhancements:giant_tnt_part	Giant TNT	hardness 0
+item	appliedenhancements:enhanced_export_bus	Enhanced ME Export Bus		recipe crafting_shaped×1 [appliedenhancements:enhanced_export_bus]
+item	appliedenhancements:enhanced_import_bus	Enhanced ME Import Bus		recipe crafting_shaped×1 [appliedenhancements:enhanced_import_bus]
+item	appliedenhancements:enhanced_interface	Enhanced ME Interface		recipe crafting_shaped×1 [appliedenhancements:enhanced_interface]; mined appliedenhancements:enhanced_interface
+item	appliedenhancements:giant_tnt	Giant TNT		recipe crafting_shaped×1 [appliedenhancements:giant_tnt]; mined appliedenhancements:giant_tnt

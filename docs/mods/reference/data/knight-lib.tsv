@@ -1,0 +1,8 @@
+kind	id	name	stats	obtain	used_in
+entity-other	knightlib:great_chalice_starset_ring	entity.knightlib.great_chalice_starset_ring	misc
+item	knightlib:empty_grail	Empty Grail		recipe crafting_shaped×1 [knightlib:empty_grail]
+item	knightlib:filled_grail	Filled Grail			9: companions:croissant_dragon_chocolate_armor, companions:croissant_dragon_stawberry_armor (+7)
+item	knightlib:great_chalice	Great Chalice		recipe crafting_shaped×1 [knightlib:great_chalice]; mined knightlib:great_chalice
+item	knightlib:great_essence	Great Essence		recipe crafting_shaped×1, crafting_shapeless×3 [knightlib:heart_of_the_sea_to_great_essence (+3)]	1: knightlib:great_essence_to_small_essence
+item	knightlib:homunculus	Homunculus		recipe crafting_shapeless×1 [knightlib:homunculus]	2: companions:big_bread, companions:empty_puppet
+item	knightlib:small_essence	Small Essence		recipe crafting_shapeless×1 [knightlib:great_essence_to_small_essence]	1: knightlib:small_essence_to_great_essence

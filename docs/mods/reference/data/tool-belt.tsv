@@ -1,0 +1,3 @@
+kind	id	name	stats	obtain	used_in
+item	toolbelt:belt	Tool Belt		recipe crafting_shaped×1 [toolbelt:belt]
+item	toolbelt:pouch	Belt Pouch		recipe crafting_shaped×1 [toolbelt:pouch]

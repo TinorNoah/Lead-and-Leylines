@@ -523,7 +523,8 @@ def render_manifest(records: list[dict[str, Any]], pack_meta: dict[str, str]) ->
     rp_n = len(list((PACK / "resourcepacks").glob("*.pw.toml")))
     tacz_n = len(list((PACK / "tacz").glob("*.pw.toml")))
     pb_n = len(list((PACK / "pointblank").glob("*.pw.toml")))
-    catalog_total = len(records) + rp_n + tacz_n + pb_n
+    dp_n = len(list((PACK / "datapacks").glob("*.pw.toml")))
+    catalog_total = len(records) + rp_n + tacz_n + pb_n + dp_n
     flagged = [r for r in records if r["version_issue"]]
 
     lines = [
@@ -532,7 +533,7 @@ def render_manifest(records: list[dict[str, Any]], pack_meta: dict[str, str]) ->
         f"Generated from `pack/mods/*.pw.toml`, [`docs/installed/catalog.toml`](../installed/catalog.toml), and local jar metadata (`META-INF/neoforge.mods.toml`) for pack `v{pack_meta['pack_version']}` (Minecraft `{pack_meta['minecraft']}`, NeoForge `{pack_meta['neoforge']}`).",
         "",
         f"- **Total mod jars in `pack/mods/`:** {len(records)} (`both`: {both_n}, `client`: {client_n}, `server`: {server_n}).",
-        f"- **Interactive browser & full asset catalog** ({catalog_total} catalogued entries: {len(records)} mods + {rp_n} resource packs + {tacz_n} TaCZ packs + {pb_n} Point Blank packs): [`docs/installed/README.md`](../installed/README.md).",
+        f"- **Interactive browser & full asset catalog** ({catalog_total} catalogued entries: {len(records)} mods + {rp_n} resource packs + {tacz_n} TaCZ packs + {pb_n} Point Blank packs + {dp_n} datapack): [`docs/installed/README.md`](../installed/README.md).",
         f"- **Version metadata anomalies flagged below:** {len(flagged)} (TOML `unknown` or TOML-vs-filename disagreement).",
         "- **Verification:** run `python3 scripts/mod_inventory.py --check` (and `--write` to regenerate after mod changes).",
         "- Decision logs: [rules.md](rules.md), [performance.md](performance.md), [utility.md](utility.md), [storage.md](storage.md), [nether.md](nether.md), [worldgen.md](worldgen.md), [content.md](content.md), [configs.md](configs.md).",

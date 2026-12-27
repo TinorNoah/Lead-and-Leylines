@@ -1,0 +1,137 @@
+kind	id	name	stats	obtain	used_in
+ammo	destiny:ammo_heavy	destiny.ammo.ammo_heavy.name		gunsmith table recipe
+ammo	destiny:ammo_primary	destiny.ammo.ammo_primary.name		gunsmith table recipe
+ammo	destiny:ammo_special	destiny.ammo.ammo_special.name		gunsmith table recipe
+ammo	destiny:exotic_engram	destiny.ammo.exotic_engram.name		gunsmith table recipe
+ammo	destiny:legendary_engram	destiny.ammo.legendary_engram.name		gunsmith table recipe
+attachment	destiny:450_rpm	destiny.attachment.450_rpm.name	extended_mag	gunsmith table recipe
+attachment	destiny:900_rpm	destiny.attachment.900_rpm.name	extended_mag
+attachment	destiny:bad_juju_perk	destiny.attachment.bad_juju_perk.name	laser
+attachment	destiny:be_the_danger	destiny.attachment.be_the_danger.name	grip
+attachment	destiny:black_hole	destiny.attachment.black_hole.name	laser
+attachment	destiny:broadside	destiny.attachment.broadside.name	grip
+attachment	destiny:cloudstrike_perk	destiny.attachment.cloudstrike_perk.name	laser
+attachment	destiny:corruption	destiny.attachment.corruption.name	laser
+attachment	destiny:crowd_control	destiny.attachment.crowd_control.name	grip
+attachment	destiny:cursebringer	destiny.attachment.cursebringer.name	laser
+attachment	destiny:dead_man_perk	destiny.attachment.dead_man_perk.name	laser
+attachment	destiny:desperado	destiny.attachment.desperado.name	grip
+attachment	destiny:devourer	destiny.attachment.devourer.name	laser
+attachment	destiny:dornroschen	destiny.attachment.dornroschen.name	laser
+attachment	destiny:dual_speed	destiny.attachment.dual_speed.name	grip	gunsmith table recipe
+attachment	destiny:dynamite	destiny.attachment.dynamite.name	laser
+attachment	destiny:explosive_payload	destiny.attachment.explosive_payload.name	laser	gunsmith table recipe
+attachment	destiny:fabian_strategy_perk	destiny.attachment.fabian_strategy_perk.name	laser
+attachment	destiny:fan_fire	destiny.attachment.fan_fire.name	laser
+attachment	destiny:feeding_frenzy	destiny.attachment.feeding_frenzy.name	grip	gunsmith table recipe
+attachment	destiny:firefly	destiny.attachment.firefly.name	grip	gunsmith table recipe
+attachment	destiny:first_curse_perk	destiny.attachment.first_curse_perk.name	laser
+attachment	destiny:hard_light_perk	destiny.attachment.hard_light_perk.name	laser
+attachment	destiny:hawkmoon_lucky_perk	destiny.attachment.hawkmoon_lucky_perk.name	extended_mag	gunsmith table recipe
+attachment	destiny:hawkmoon_para_perk	destiny.attachment.hawkmoon_para_perk.name	extended_mag
+attachment	destiny:invective_perk	destiny.attachment.invective_perk.name	laser
+attachment	destiny:inverse_relationship	destiny.attachment.inverse_relationship.name	grip
+attachment	destiny:jade_rabbit_perk	destiny.attachment.jade_rabbit_perk.name	laser
+attachment	destiny:legend_acrius_perk	destiny.attachment.legend_acrius_perk.name	laser
+attachment	destiny:life_support	destiny.attachment.life_support.name	muzzle
+attachment	destiny:lord_wolves_perk	destiny.attachment.lord_wolves_perk.name	laser
+attachment	destiny:malice_perk	destiny.attachment.malice_perk.name	laser
+attachment	destiny:markov_chain	destiny.attachment.markov_chain.name	grip
+attachment	destiny:master	destiny.attachment.master.name	laser
+attachment	destiny:master_of_arms	destiny.attachment.master_of_arms.name	laser
+attachment	destiny:memento_mori	destiny.attachment.memento_mori.name	laser
+attachment	destiny:micro_missile	destiny.attachment.micro_missile.name	laser
+attachment	destiny:mida_perk	destiny.attachment.mida_perk.name	laser
+attachment	destiny:montecarlo_method	destiny.attachment.montecarlo_method.name	muzzle
+attachment	destiny:mulligan	destiny.attachment.mulligan.name	grip
+attachment	destiny:no_backpack	destiny.attachment.no_backpack.name	laser
+attachment	destiny:outlaw	destiny.attachment.outlaw.name	grip	gunsmith table recipe
+attachment	destiny:precision_slug	destiny.attachment.precision_slug.name	laser
+attachment	destiny:rampage	destiny.attachment.rampage.name	laser	gunsmith table recipe
+attachment	destiny:red_death_bayonet	destiny.attachment.red_death_bayonet.name	muzzle
+attachment	destiny:red_death_perk	destiny.attachment.red_death_perk.name	laser
+attachment	destiny:remote_perk	destiny.attachment.remote_perk.name	laser
+attachment	destiny:right_choice	destiny.attachment.right_choice.name	laser
+attachment	destiny:scope_bxr_battler	destiny.attachment.scope_bxr_battler.name	scope
+attachment	destiny:scope_chaperone	destiny.attachment.scope_chaperone.name	scope
+attachment	destiny:scope_cloudstrike	destiny.attachment.scope_cloudstrike.name	scope
+attachment	destiny:scope_gjallarhorn	destiny.attachment.scope_gjallarhorn.name	scope
+attachment	destiny:scope_ice_breaker	destiny.attachment.scope_ice_breaker.name	scope
+attachment	destiny:scope_khvostov	destiny.attachment.scope_khvostov.name	scope
+attachment	destiny:scope_mida_multi	destiny.attachment.scope_mida_multi.name	scope
+attachment	destiny:scope_remote	destiny.attachment.scope_remote.name	scope
+attachment	destiny:scope_truth	destiny.attachment.scope_truth.name	scope
+attachment	destiny:scope_vex_mytho	destiny.attachment.scope_vex_mytho.name	scope
+attachment	destiny:scope_whisper	destiny.attachment.scope_whisper.name	scope
+attachment	destiny:scope_zen_meteor	destiny.attachment.scope_zen_meteor.name	scope
+attachment	destiny:spinning_up	destiny.attachment.spinning_up.name	grip
+attachment	destiny:suros_legacy	destiny.attachment.suros_legacy.name	laser
+attachment	destiny:thunderer	destiny.attachment.thunderer.name	laser
+attachment	destiny:thunderlord_perk	destiny.attachment.thunderlord_perk.name	laser
+attachment	destiny:tlaloc_perk	destiny.attachment.tlaloc_perk.name	laser
+attachment	destiny:tommy_perk	destiny.attachment.tommy_perk.name	laser
+attachment	destiny:triple_tap	destiny.attachment.triple_tap.name	grip
+attachment	destiny:truth_perk	destiny.attachment.truth_perk.name	laser
+attachment	destiny:unrepentant	destiny.attachment.unrepentant.name	laser
+attachment	destiny:vex_perk	destiny.attachment.vex_perk.name	laser
+attachment	destiny:vex_perk_2	destiny.attachment.vex_perk_2.name	grip
+attachment	destiny:white_nail	destiny.attachment.white_nail.name	laser
+attachment	destiny:witherhoard_perk	destiny.attachment.witherhoard_perk.name	laser
+attachment	destiny:wolfpack_rounds	destiny.attachment.wolfpack_rounds.name	laser
+attachment	destiny:zhalo_perk	destiny.attachment.zhalo_perk.name	laser
+block	destiny:destiny_workbench	destiny.block.destiny_workbench.name
+gun	destiny:4th_horseman	destiny.gun.4th_horseman.name	shotgun	gunsmith table recipe
+gun	destiny:ace_of_spades	destiny.gun.ace_of_spades.name	pistol	gunsmith table recipe
+gun	destiny:arc_logic	destiny.gun.arc_logic.name	rifle	gunsmith table recipe
+gun	destiny:bad_juju	destiny.gun.bad_juju.name	rifle	gunsmith table recipe
+gun	destiny:bxr_battler	destiny.gun.bxr_battler.name	rifle	gunsmith table recipe
+gun	destiny:chaperone	destiny.gun.chaperone.name	shotgun	gunsmith table recipe
+gun	destiny:cloudstrike	destiny.gun.cloudstrike.name	sniper	gunsmith table recipe
+gun	destiny:dead_man	destiny.gun.dead_man.name	rifle	gunsmith table recipe
+gun	destiny:eyasluna	destiny.gun.eyasluna.name	pistol	gunsmith table recipe
+gun	destiny:fabian_strategy	destiny.gun.fabian_strategy.name	rifle	gunsmith table recipe
+gun	destiny:fatebringer	destiny.gun.fatebringer.name	pistol	gunsmith table recipe
+gun	destiny:first_curse	destiny.gun.first_curse.name	pistol	gunsmith table recipe
+gun	destiny:gjallarhorn	destiny.gun.gjallarhorn.name	rpg	gunsmith table recipe
+gun	destiny:graviton_lance	destiny.gun.graviton_lance.name	rifle	gunsmith table recipe
+gun	destiny:hammerhead	destiny.gun.hammerhead.name	mg	gunsmith table recipe
+gun	destiny:hard_light	destiny.gun.hard_light.name	rifle	gunsmith table recipe
+gun	destiny:hawkmoon	destiny.gun.hawkmoon.name	pistol	gunsmith table recipe
+gun	destiny:ice_breaker	destiny.gun.ice_breaker.name	sniper	gunsmith table recipe
+gun	destiny:invective	destiny.gun.invective.name	shotgun
+gun	destiny:jade_rabbit	destiny.gun.jade_rabbit.name	rifle	gunsmith table recipe
+gun	destiny:khvostov	destiny.gun.khvostov.name	rifle	gunsmith table recipe
+gun	destiny:last_word	destiny.gun.last_word.name	pistol	gunsmith table recipe
+gun	destiny:legend_of_acrius	destiny.gun.legend_of_acrius.name	shotgun	gunsmith table recipe
+gun	destiny:lord_of_wolves	destiny.gun.lord_of_wolves.name	shotgun	gunsmith table recipe
+gun	destiny:mida_multi	destiny.gun.mida_multi.name	rifle	gunsmith table recipe
+gun	destiny:midnight_coup	destiny.gun.midnight_coup.name	pistol	gunsmith table recipe
+gun	destiny:montecarlo	destiny.gun.montecarlo.name	rifle	gunsmith table recipe
+gun	destiny:montecarlo_gold	destiny.gun.montecarlo_gold.name	rifle	gunsmith table recipe
+gun	destiny:mountain_top	destiny.gun.mountain_top.name	rpg	gunsmith table recipe
+gun	destiny:necrochasm	destiny.gun.necrochasm.name	rifle	gunsmith table recipe
+gun	destiny:no_land_beyond	destiny.gun.no_land_beyond.name	sniper	gunsmith table recipe
+gun	destiny:origin_story	destiny.gun.origin_story.name	rifle	gunsmith table recipe
+gun	destiny:outbreak_prime	destiny.gun.outbreak_prime.name	rifle	gunsmith table recipe
+gun	destiny:recluse	destiny.gun.recluse.name	smg	gunsmith table recipe
+gun	destiny:red_death	destiny.gun.red_death.name	rifle	gunsmith table recipe
+gun	destiny:remote	destiny.gun.remote.name	shotgun	gunsmith table recipe
+gun	destiny:sleeper_simulant	destiny.gun.sleeper_simulant.name	sniper	gunsmith table recipe
+gun	destiny:stolen_will	destiny.gun.stolen_will.name	shotgun	gunsmith table recipe
+gun	destiny:suros_regime	destiny.gun.suros_regime.name	rifle	gunsmith table recipe
+gun	destiny:sword/boltcaster	destiny.gun.boltcaster.name	rpg	gunsmith table recipe
+gun	destiny:sword/darkdrinker	destiny.gun.darkdrinker.name	rpg	gunsmith table recipe
+gun	destiny:sword/dreadfang	destiny.gun.dreadfang.name	rpg	gunsmith table recipe
+gun	destiny:sword/razelighter	destiny.gun.razelighter.name	rpg	gunsmith table recipe
+gun	destiny:thorn	destiny.gun.thorn.name	pistol	gunsmith table recipe
+gun	destiny:thunderlord	destiny.gun.thunderlord.name	mg	gunsmith table recipe
+gun	destiny:tlaloc	destiny.gun.tlaloc.name	rifle	gunsmith table recipe
+gun	destiny:tommy_matchbook	destiny.gun.tommy_matchbook.name	rifle	gunsmith table recipe
+gun	destiny:touch_of_malice	destiny.gun.touch_of_malice.name	rifle	gunsmith table recipe
+gun	destiny:trespasser	destiny.gun.trespasser.name	pistol	gunsmith table recipe
+gun	destiny:truth	destiny.gun.truth.name	rpg	gunsmith table recipe
+gun	destiny:vex_mytho	destiny.gun.vex_mytho.name	sniper	gunsmith table recipe
+gun	destiny:whisper	destiny.gun.whisper.name	sniper	gunsmith table recipe
+gun	destiny:witherhoard	destiny.gun.witherhoard.name	rpg	gunsmith table recipe
+gun	destiny:zen_meteor	destiny.gun.zen_meteor.name	sniper	gunsmith table recipe
+gun	destiny:zhalo	destiny.gun.zhalo.name	rifle	gunsmith table recipe

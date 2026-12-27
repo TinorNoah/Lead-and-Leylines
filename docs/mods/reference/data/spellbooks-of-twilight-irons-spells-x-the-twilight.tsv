@@ -1,0 +1,106 @@
+kind	id	name	stats	obtain	used_in
+effect	twilight_spellbooks:hydra_fire	Hydra Fire
+effect	twilight_spellbooks:hydra_revenge	Hydra Revenge
+effect	twilight_spellbooks:ominous_burn	Exanimating Burn
+entity	twilight_spellbooks:advanced_druid	Advanced Druid	monster, health 25, damage 3
+entity	twilight_spellbooks:advanced_loyal_zombie	Advanced Loyal Zombie	monster, health 40, damage 3, armor 3
+entity	twilight_spellbooks:mosquito_swarm	Mosquito Swarm	misc, health 20, damage 3
+entity	twilight_spellbooks:ominous_lich	Exanimated Twilight Lich	monster, health 600, damage 10, armor 20		loot twilight_spellbooks:entities/ominous_lich
+entity	twilight_spellbooks:summoned_carminite_golem	Summoned Carminite Golem	monster, health 40, damage 9, armor 2
+entity	twilight_spellbooks:summoned_death_tome	entity.twilight_spellbooks.summoned_death_tome	monster, health 20, damage 4
+entity	twilight_spellbooks:summoned_minotaur	entity.twilight_spellbooks.summoned_minotaur	monster, health 30, damage 2
+entity	twilight_spellbooks:summoned_winter_wolf	Summoned Winter Wolf	monster, health 30, damage 6
+entity-other	twilight_spellbooks:aurora_missile	entity.twilight_spellbooks.aurora_missile	misc
+entity-other	twilight_spellbooks:carminite_pull	entity.twilight_spellbooks.carminite_pull	misc
+entity-other	twilight_spellbooks:exanimated_fireball	entity.twilight_spellbooks.exanimated_fireball	misc
+entity-other	twilight_spellbooks:exanimated_ray	entity.twilight_spellbooks.exanimated_ray	misc
+entity-other	twilight_spellbooks:exanimated_trident	entity.twilight_spellbooks.exanimated_trident	misc
+entity-other	twilight_spellbooks:extended_ice_bomb	entity.twilight_spellbooks.extended_ice_bomb	misc
+entity-other	twilight_spellbooks:extended_nature_bolt	entity.twilight_spellbooks.extended_nature_bolt	misc
+entity-other	twilight_spellbooks:hydra_fire_field	entity.twilight_spellbooks.hydra_fire_field	misc
+entity-other	twilight_spellbooks:hydra_fireball	entity.twilight_spellbooks.hydra_fireball	misc
+entity-other	twilight_spellbooks:hydra_soul	Hydra Soul	misc
+entity-other	twilight_spellbooks:ice_arrow	entity.twilight_spellbooks.ice_arrow	misc
+entity-other	twilight_spellbooks:ice_chunk	entity.twilight_spellbooks.ice_chunk	misc
+entity-other	twilight_spellbooks:jet_eruption	entity.twilight_spellbooks.jet_eruption	misc
+entity-other	twilight_spellbooks:lich_soul	Twilight Lich Soul	misc
+entity-other	twilight_spellbooks:snow_queen_soul	Snow Queen Soul	misc
+entity-other	twilight_spellbooks:twilight_bolt	entity.twilight_spellbooks.twilight_bolt	misc
+entity-other	twilight_spellbooks:urghast_soul	Ur-Ghast Soul	misc
+item	twilight_spellbooks:aurora_phylactery	Aurora Phylactery		recipe crafting_shaped×1 [twilight_spellbooks:aurora_phylactery]
+item	twilight_spellbooks:aurora_shard	Aurora Shard		loot twilight_spellbooks:entities/additional_snow_queen_loot	3: twilight_spellbooks:boreal_bow, twilight_spellbooks:smithing/boreal_staff_smithing (+1)
+item	twilight_spellbooks:boreal_bow	Boreal Bow	durability 451, irons_spellbooks:ice_spell_power +10% mainhand, aces_spell_utils:magic_projectile_damage +50% mainhand, apothic_attributes:arrow_damage +0.1 mainhand	recipe crafting_shaped×1 [twilight_spellbooks:boreal_bow]
+item	twilight_spellbooks:boreal_staff	Boreal Staff	attack_damage +6 mainhand, attack_speed -2.5 mainhand, irons_spellbooks:ice_spell_power +10% mainhand, irons_spellbooks:holy_spell_power +10% mainhand, irons_spellbooks:mana_regen +25% mainhand, irons_spellbooks:spell_power +5% mainhand, epicfight_poise:poise_damage +110 mainhand	recipe smithing_transform×1 [twilight_spellbooks:smithing/boreal_staff_smithing]
+item	twilight_spellbooks:carminite_heart	Carminite Heart		recipe crafting_shaped×1 [twilight_spellbooks:carminite_heart]
+item	twilight_spellbooks:carminite_mantle	Vanishing Cloak		recipe crafting_shaped×1 [twilight_spellbooks:carminite_mantle]
+item	twilight_spellbooks:carminite_spell_book	Carminite Golem Blueprint		loot twilight_spellbooks:entities/additional_carminite_golem_loot.json
+item	twilight_spellbooks:deaths_essence	Deaths Essence		loot twilight_spellbooks:entities/ominous_lich_bag	6: twilight_spellbooks:ominous_blazer, twilight_spellbooks:smithing/exanimated_lich_boots_smithing (+4)
+item	twilight_spellbooks:exanimated_lich_boots	Exanimated Lich Shoes	durability 624, armor +3 feet, armor_toughness +3 feet, irons_spellbooks:max_mana +125 feet, irons_spellbooks:blood_spell_power +10% feet, irons_spellbooks:ender_spell_power +10% feet, irons_spellbooks:fire_spell_power +10% feet, epicfight:stamina -0.75 feet	recipe smithing_transform×1 [twilight_spellbooks:smithing/exanimated_lich_boots_smithing]
+item	twilight_spellbooks:exanimated_lich_chestplate	Exanimated Lich Robe	durability 768, armor +8 chest, armor_toughness +3 chest, irons_spellbooks:max_mana +125 chest, irons_spellbooks:blood_spell_power +10% chest, irons_spellbooks:ender_spell_power +10% chest, irons_spellbooks:fire_spell_power +10% chest, epicfight:stamina -2.25 chest	recipe smithing_transform×1 [twilight_spellbooks:smithing/exanimated_lich_chestplate_smithing]
+item	twilight_spellbooks:exanimated_lich_helmet	Exanimated Lich Crown	durability 528, armor +3 head, armor_toughness +3 head, irons_spellbooks:max_mana +125 head, irons_spellbooks:blood_spell_power +10% head, irons_spellbooks:ender_spell_power +10% head, irons_spellbooks:fire_spell_power +10% head, epicfight:stamina -0.75 head	recipe smithing_transform×1 [twilight_spellbooks:smithing/exanimated_lich_helmet_smithing]
+item	twilight_spellbooks:exanimated_lich_leggings	Exanimated Lich Pants	durability 720, armor +6 legs, armor_toughness +3 legs, irons_spellbooks:max_mana +125 legs, irons_spellbooks:blood_spell_power +10% legs, irons_spellbooks:ender_spell_power +10% legs, irons_spellbooks:fire_spell_power +10% legs, epicfight:stamina -2.25 legs	recipe smithing_transform×1 [twilight_spellbooks:smithing/exanimated_lich_leggings_smithing]
+item	twilight_spellbooks:exanimated_lich_loot_bag	Exanimated Lich Loot Bag		loot twilight_spellbooks:entities/ominous_lich
+item	twilight_spellbooks:exanimated_spell_book	Exanimated Grimoire		loot twilight_spellbooks:entities/ominous_lich_bag
+item	twilight_spellbooks:fiery_mage_boots	Fiery Warmage Boots	durability 624, armor +3 feet, armor_toughness +3 feet, irons_spellbooks:max_mana +125 feet, irons_spellbooks:fire_spell_power +0.15 feet, irons_spellbooks:spell_power +5% feet, epicfight:stamina -0.75 feet, epicfight_poise:poise +12 feet	recipe smithing_transform×1 [twilight_spellbooks:smithing/fiery_mage_boots_smithing]
+item	twilight_spellbooks:fiery_mage_chestplate	Fiery Warmage Chestplate	durability 768, armor +8 chest, armor_toughness +3 chest, irons_spellbooks:max_mana +125 chest, irons_spellbooks:fire_spell_power +0.15 chest, irons_spellbooks:spell_power +5% chest, epicfight:stamina -2.25 chest, epicfight_poise:poise +32 chest	recipe smithing_transform×1 [twilight_spellbooks:smithing/fiery_mage_chestplate_smithing]
+item	twilight_spellbooks:fiery_mage_helmet	Fiery Warmage Mask	durability 528, armor +3 head, armor_toughness +3 head, irons_spellbooks:max_mana +125 head, irons_spellbooks:fire_spell_power +0.15 head, irons_spellbooks:spell_power +5% head, epicfight:stamina -0.75 head, epicfight_poise:poise +12 head	recipe smithing_transform×1 [twilight_spellbooks:smithing/fiery_mage_helmet_smithing]
+item	twilight_spellbooks:fiery_mage_leggings	Fiery Warmage Leggings	durability 720, armor +6 legs, armor_toughness +3 legs, irons_spellbooks:max_mana +125 legs, irons_spellbooks:fire_spell_power +0.15 legs, irons_spellbooks:spell_power +5% legs, epicfight:stamina -2.25 legs, epicfight_poise:poise +24 legs	recipe smithing_transform×1 [twilight_spellbooks:smithing/fiery_mage_leggings_leggings_smithing]
+item	twilight_spellbooks:fiery_ring	Fiery Ring		recipe crafting_shaped×1 [twilight_spellbooks:fiery_ring]
+item	twilight_spellbooks:fiery_spell_book	Fiery Chronicles		recipe crafting_shaped×1, crafting_shapeless×1 [twilight_spellbooks:fiery_iron_spell_book (+1)]
+item	twilight_spellbooks:frost_essence	Frost Essence		loot twilight_spellbooks:entities/additional_ice_mob_loot	3: twilight_spellbooks:aurora_phylactery, twilight_spellbooks:frostward_ring_alt (+1)
+item	twilight_spellbooks:ironwood_helve	Ironwood Helve		recipe crafting_shaped×1 [twilight_spellbooks:ironwood_helve]	1: twilight_spellbooks:steeleaf_staff
+item	twilight_spellbooks:ironwood_ring	Ironwood Ring		recipe crafting_shaped×1 [twilight_spellbooks:ironwood_ring]
+item	twilight_spellbooks:ironwood_spellbook	Ironwood Rooted Spell Book		recipe crafting_shaped×1 [twilight_spellbooks:ironwood_spellbook]
+item	twilight_spellbooks:knightmetal_brace	Knightmetal Brace		recipe crafting_shaped×1 [twilight_spellbooks:knightmetal_brace]
+item	twilight_spellbooks:knightmetal_mage_boots	Knightmetal Warmage Boots	durability 624, armor +3 feet, armor_toughness +3 feet, irons_spellbooks:max_mana +125 feet, aces_spell_utils:spell_res_penetration +0.05 feet, irons_spellbooks:spell_power +5% feet, epicfight:stamina -0.75 feet, epicfight_poise:poise +12 feet	recipe smithing_transform×1 [twilight_spellbooks:smithing/knightmetal_mage_boots_smithing]
+item	twilight_spellbooks:knightmetal_mage_chestplate	Knightmetal Warmage Chestplate	durability 768, armor +8 chest, armor_toughness +3 chest, irons_spellbooks:max_mana +125 chest, aces_spell_utils:spell_res_penetration +0.05 chest, irons_spellbooks:spell_power +5% chest, epicfight:stamina -2.25 chest, epicfight_poise:poise +32 chest	recipe smithing_transform×1 [twilight_spellbooks:smithing/knightmetal_mage_chestplate_smithing]
+item	twilight_spellbooks:knightmetal_mage_helmet	Knightmetal Warmage Mask	durability 528, armor +3 head, armor_toughness +3 head, irons_spellbooks:max_mana +125 head, aces_spell_utils:spell_res_penetration +0.05 head, irons_spellbooks:spell_power +5% head, epicfight:stamina -0.75 head, epicfight_poise:poise +12 head	recipe smithing_transform×1 [twilight_spellbooks:smithing/knightmetal_mage_helmet_smithing]
+item	twilight_spellbooks:knightmetal_mage_leggings	Knightmetal Warmage Leggings	durability 720, armor +6 legs, armor_toughness +3 legs, irons_spellbooks:max_mana +125 legs, aces_spell_utils:spell_res_penetration +0.05 legs, irons_spellbooks:spell_power +5% legs, epicfight:stamina -2.25 legs, epicfight_poise:poise +24 legs	recipe smithing_transform×1 [twilight_spellbooks:smithing/knightmetal_mage_leggings_smithing]
+item	twilight_spellbooks:knightmetal_ring	item.twilight_spellbooks.knightmetal_ring
+item	twilight_spellbooks:knightmetal_spellbook	Knight's Honor Codex		recipe crafting_shaped×1 [twilight_spellbooks:knightmetal_spellbook]
+item	twilight_spellbooks:knightmetal_staff	Knightmetal Staff	attack_damage +9 mainhand, attack_speed -3 mainhand, irons_spellbooks:spell_power +10% mainhand, apothic_attributes:armor_pierce +2 mainhand, epicfight:stamina -3 mainhand, epicfight_poise:poise_damage +200 mainhand, epicfight_poise:stance_damage +10 mainhand	recipe crafting_shaped×1 [twilight_spellbooks:knightmetal_staff]
+item	twilight_spellbooks:lich_greatsword	Lich Greatsword	durability 2031, attack_damage +13 mainhand, attack_speed -2.6 mainhand, irons_spellbooks:blood_spell_power +5% mainhand, irons_spellbooks:ender_spell_power +5% mainhand, irons_spellbooks:fire_spell_power +5% mainhand, epicfight:stamina -3 mainhand, epicfight_poise:poise_damage +200 mainhand	loot twilight_spellbooks:entities/ominous_lich_bag
+item	twilight_spellbooks:lich_phylactery	Twilight Lich Phylactery		recipe crafting_shaped×1 [twilight_spellbooks:lich_phylactery]
+item	twilight_spellbooks:maze_butcher	Maze Butcher	durability 2031, attack_damage +11 mainhand, attack_speed -3.2 mainhand, movement_speed +15% mainhand, epicfight:stamina -4.5 mainhand, epicfight_poise:poise_damage +300 mainhand, epicfight_poise:stance_damage +15 mainhand	recipe crafting_shaped×1 [twilight_spellbooks:maze_butcher]
+item	twilight_spellbooks:naga_mantle	Naga Scale Mantle		recipe crafting_shaped×1 [twilight_spellbooks:naga_mantle]
+item	twilight_spellbooks:ominous_blazer	Exanimated Brazier		recipe crafting_shaped×1 [twilight_spellbooks:ominous_blazer]
+item	twilight_spellbooks:regenerating_chop	Regenerating Chop		recipe crafting_shaped×1 [twilight_spellbooks:regenerating_chop]
+item	twilight_spellbooks:snow_queen_spell_book	Snow Queen Diary		recipe smithing_transform×1 [twilight_spellbooks:smithing/snow_queen_spell_book_smithing]
+item	twilight_spellbooks:snow_silver_ingot	Snow Silver Ingot		loot twilight_spellbooks:chests/additional_aurora_palace_loot	15: advanced_ae:eaelargeappupgrade, advanced_ae:smallappupgrade (+13)
+item	twilight_spellbooks:steeleaf_sheath	Steeleaf Sheath		recipe crafting_shaped×1 [twilight_spellbooks:steeleaf_sheath]
+item	twilight_spellbooks:steeleaf_staff	Razor Leaf	attack_damage +6 mainhand, attack_speed -2.5 mainhand, irons_spellbooks:nature_spell_power +15% mainhand, aces_spell_utils:magic_damage_crit_damage +0.25 mainhand, irons_spellbooks:spell_power +5% mainhand, epicfight_poise:poise_damage +110 mainhand, epicfight_poise:stance_damage +6 mainhand	recipe crafting_shaped×1 [twilight_spellbooks:steeleaf_staff]
+item	twilight_spellbooks:tarnished_lich_crown	Tarnished Mystical Crown	durability 528, armor +0 head, armor_toughness +0 head, irons_spellbooks:max_mana +250 head, irons_spellbooks:mana_regen +30% head, irons_spellbooks:eldritch_spell_power +5% head, irons_spellbooks:fire_spell_power +5% head, irons_spellbooks:spell_power +5% head	recipe smithing_transform×1 [twilight_spellbooks:smithing/tarnished_lich_crown_smithing]
+item	twilight_spellbooks:tarnished_queen_crown	Tarnished Aurora Crown	durability 528, armor +0 head, armor_toughness +0 head, irons_spellbooks:max_mana +250 head, irons_spellbooks:mana_regen +30% head, irons_spellbooks:eldritch_spell_power +5% head, irons_spellbooks:ice_spell_power +5% head, irons_spellbooks:spell_power +5% head	recipe smithing_transform×1 [twilight_spellbooks:smithing/tarnished_queen_crown_smithing]
+item	twilight_spellbooks:thorn_rose_ring	Thorn Rose Ring		recipe crafting_shaped×1 [twilight_spellbooks:thorn_rose_ring]
+item	twilight_spellbooks:ultimate_scepter	Ultimate Scepter	durability 1680, attack_damage +6 mainhand, attack_speed -2.5 mainhand, irons_spellbooks:blood_spell_power +10% mainhand, irons_spellbooks:ender_spell_power +5% mainhand, irons_spellbooks:holy_spell_power +5% mainhand, aces_spell_utils:mana_steal +0.25 mainhand, irons_spellbooks:spell_power +5% mainhand	recipe crafting_shaped×1 [twilight_spellbooks:ultimate_scepter]
+item	twilight_spellbooks:yeti_brace	Yeti Wristband		recipe crafting_shaped×1 [twilight_spellbooks:yeti_brace]
+jewelry-material	twilight_spellbooks:carminite	Carminite		registry irons_jewelry:material
+jewelry-material	twilight_spellbooks:fiery	Fiery		registry irons_jewelry:material
+jewelry-material	twilight_spellbooks:ironwood	Ironwood		registry irons_jewelry:material
+jewelry-material	twilight_spellbooks:knightmetal	Knightmetal		registry irons_jewelry:material
+jewelry-material	twilight_spellbooks:naga_scale	Naga Scale		registry irons_jewelry:material
+jewelry-material	twilight_spellbooks:snow_silver	Snow Silver		registry irons_jewelry:material
+jewelry-material	twilight_spellbooks:steeleaf	Steeleaf		registry irons_jewelry:material
+spell	twilight_spellbooks:aurora_missile	Aurora Missile		registry irons_spellbooks:spells
+spell	twilight_spellbooks:avalanche	Avalanche		registry irons_spellbooks:spells
+spell	twilight_spellbooks:carminite_pull	Carminite Pull		registry irons_spellbooks:spells
+spell	twilight_spellbooks:druid_bolt	Druid Bolt		registry irons_spellbooks:spells
+spell	twilight_spellbooks:exanimated_fireball	Exanimated Fireball		registry irons_spellbooks:spells
+spell	twilight_spellbooks:exanimated_ray	Exanimated Ray		registry irons_spellbooks:spells
+spell	twilight_spellbooks:exanimated_step	Exanimated Step		registry irons_spellbooks:spells
+spell	twilight_spellbooks:exanimated_trident	Exanimated Trident		registry irons_spellbooks:spells
+spell	twilight_spellbooks:fire_bettle_spit	Fire Bette Spit		registry irons_spellbooks:spells
+spell	twilight_spellbooks:fortifying_shields	Fortifying Shields		registry irons_spellbooks:spells
+spell	twilight_spellbooks:hydra_mortar	Hydra Mortar Shot		registry irons_spellbooks:spells
+spell	twilight_spellbooks:ice_bomb	Ice Bomb		registry irons_spellbooks:spells
+spell	twilight_spellbooks:jet_eruption	Jet Eruption		registry irons_spellbooks:spells
+spell	twilight_spellbooks:life_sacrifice	Life Sacrifice		registry irons_spellbooks:spells
+spell	twilight_spellbooks:minotaur_lunge	Minotaur Lunge		registry irons_spellbooks:spells
+spell	twilight_spellbooks:mosquito_swarm	Mosquito Swarm		registry irons_spellbooks:spells
+spell	twilight_spellbooks:summon_carminite_golem	Summon Carminite Golem		registry irons_spellbooks:spells
+spell	twilight_spellbooks:summon_death_library	Summon Death Library		registry irons_spellbooks:spells
+spell	twilight_spellbooks:summon_loyal_zombie	Summon Loyal Zombie		registry irons_spellbooks:spells
+spell	twilight_spellbooks:summon_minotaurs	Summon Minotaur Herd		registry irons_spellbooks:spells
+spell	twilight_spellbooks:summon_winter_wolves	Summon Winter Wolves		registry irons_spellbooks:spells
+spell	twilight_spellbooks:twilight_bolt	Twilight Bolt		registry irons_spellbooks:spells
+spell-school	twilight_spellbooks:exanimated	Exanimated Flame		registry irons_spellbooks:schools

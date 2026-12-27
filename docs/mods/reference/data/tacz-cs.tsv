@@ -1,0 +1,12 @@
+kind	id	name	stats	obtain	used_in
+attachment	csplus:awp_scope	csplus.attachment.awp_scope	scope
+attachment	csplus:usp_silencer	USP-S Silencer	muzzle
+gun	csplus:ak47	AK-47	rifle
+gun	csplus:ak47_csgo	AK-47 (CS:GO)	rifle
+gun	csplus:awp	AWP	sniper
+gun	csplus:glock18	Glock-18	pistol
+gun	csplus:mac10	MAC-10	smg
+gun	csplus:mp9	MP9	smg
+gun	csplus:p250	P250	pistol
+gun	csplus:tec9	TEC-9	pistol
+gun	csplus:usp	USP-S	pistol

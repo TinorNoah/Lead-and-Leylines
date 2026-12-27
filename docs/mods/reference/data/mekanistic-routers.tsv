@@ -1,0 +1,5 @@
+kind	id	name	stats	obtain	used_in
+item	mekanisticrouters:chemical_module_mk1	Chemical Module Mk1		recipe crafting_shaped×1 [mekanisticrouters:chemical_module_mk1]	2: mekanisticrouters:chemical_module_mk2, mekanisticrouters:chemical_module_mk2_x4
+item	mekanisticrouters:chemical_module_mk2	Chemical Module Mk2		recipe crafting_shapeless×2 [mekanisticrouters:chemical_module_mk2 (+1)]	1: mekanisticrouters:chemical_refill_module
+item	mekanisticrouters:chemical_refill_module	Chemical Refill Module		recipe crafting_shaped×1 [mekanisticrouters:chemical_refill_module]
+item	mekanisticrouters:chemical_upgrade	Chemical Transfer Upgrade		recipe crafting_shaped×1 [mekanisticrouters:chemical_upgrade]

@@ -1,0 +1,27 @@
+kind	id	name	stats	obtain	used_in
+item	immersive_gateways:gateway	Gateway
+structure	immersive_gateways:badlands/0		minecraft:jigsaw, surface_structures	immersive_gateways:portals spacing 64/16; 14 biomes: biomeswevegone:red_rock_peaks, biomeswevegone:red_rock_valley, biomeswevegone:rugged_badlands (+11)
+structure	immersive_gateways:badlands/1		minecraft:jigsaw, surface_structures	immersive_gateways:portals spacing 64/16; 14 biomes: biomeswevegone:red_rock_peaks, biomeswevegone:red_rock_valley, biomeswevegone:rugged_badlands (+11)
+structure	immersive_gateways:badlands/2		minecraft:jigsaw, surface_structures	immersive_gateways:portals spacing 64/16; 14 biomes: biomeswevegone:red_rock_peaks, biomeswevegone:red_rock_valley, biomeswevegone:rugged_badlands (+11)
+structure	immersive_gateways:cherry_grove/0		minecraft:jigsaw, surface_structures	immersive_gateways:portals spacing 64/16; 1 biomes: minecraft:cherry_grove
+structure	immersive_gateways:cherry_grove/1		minecraft:jigsaw, surface_structures	immersive_gateways:portals spacing 64/16; 1 biomes: minecraft:cherry_grove
+structure	immersive_gateways:cherry_grove/2		minecraft:jigsaw, surface_structures	immersive_gateways:portals spacing 64/16; 1 biomes: minecraft:cherry_grove
+structure	immersive_gateways:desert/0		minecraft:jigsaw, surface_structures	immersive_gateways:portals spacing 64/16; 11 biomes: ars_elemental:cascading_forest, biomeswevegone:basalt_barrera, biomeswevegone:dacite_shore (+8)
+structure	immersive_gateways:desert/1		minecraft:jigsaw, surface_structures	immersive_gateways:portals spacing 64/16; 11 biomes: ars_elemental:cascading_forest, biomeswevegone:basalt_barrera, biomeswevegone:dacite_shore (+8)
+structure	immersive_gateways:ice/0		minecraft:jigsaw, surface_structures	immersive_gateways:portals spacing 64/16; 5 biomes: minecraft:ice_spikes, minecraft:snowy_beach, minecraft:snowy_plains (+2)
+structure	immersive_gateways:ice/1		minecraft:jigsaw, surface_structures	immersive_gateways:portals spacing 64/16; 5 biomes: minecraft:ice_spikes, minecraft:snowy_beach, minecraft:snowy_plains (+2)
+structure	immersive_gateways:jungle/0		minecraft:jigsaw, surface_structures	immersive_gateways:portals spacing 64/16; 16 biomes: ars_elemental:flourishing_forest, biomeswevegone:crag_gardens, biomeswevegone:fragment_jungle (+13)
+structure	immersive_gateways:jungle/1		minecraft:jigsaw, surface_structures	immersive_gateways:portals spacing 64/16; 16 biomes: ars_elemental:flourishing_forest, biomeswevegone:crag_gardens, biomeswevegone:fragment_jungle (+13)
+structure	immersive_gateways:jungle/2		minecraft:jigsaw, surface_structures	immersive_gateways:portals spacing 64/16; 16 biomes: ars_elemental:flourishing_forest, biomeswevegone:crag_gardens, biomeswevegone:fragment_jungle (+13)
+structure	immersive_gateways:mangrove_swamp/0		minecraft:jigsaw, surface_structures	immersive_gateways:portals spacing 64/16; 2 biomes: minecraft:mangrove_swamp, minecraft:swamp
+structure	immersive_gateways:mangrove_swamp/1		minecraft:jigsaw, surface_structures	immersive_gateways:portals spacing 64/16; 2 biomes: minecraft:mangrove_swamp, minecraft:swamp
+structure	immersive_gateways:mangrove_swamp/2		minecraft:jigsaw, surface_structures	immersive_gateways:portals spacing 64/16; 2 biomes: minecraft:mangrove_swamp, minecraft:swamp
+structure	immersive_gateways:mountain/0		minecraft:jigsaw, surface_structures	immersive_gateways:portals spacing 64/16; 57 biomes: ars_elemental:flashing_forest, biomeswevegone:crag_gardens, biomeswevegone:frosted_taiga (+54)
+structure	immersive_gateways:mountain/1		minecraft:jigsaw, surface_structures	immersive_gateways:portals spacing 64/16; 57 biomes: ars_elemental:flashing_forest, biomeswevegone:crag_gardens, biomeswevegone:frosted_taiga (+54)
+structure	immersive_gateways:mushroom/0		minecraft:jigsaw, surface_structures	immersive_gateways:portals spacing 64/16; 1 biomes: minecraft:mushroom_fields
+structure	immersive_gateways:mushroom/1		minecraft:jigsaw, surface_structures	immersive_gateways:portals spacing 64/16; 1 biomes: minecraft:mushroom_fields
+structure	immersive_gateways:mushroom/2		minecraft:jigsaw, surface_structures	immersive_gateways:portals spacing 64/16; 1 biomes: minecraft:mushroom_fields
+structure	immersive_gateways:plains/0		minecraft:jigsaw, surface_structures	immersive_gateways:portals spacing 64/16; 67 biomes: ars_elemental:blazing_forest, ars_elemental:cascading_forest, ars_elemental:flashing_forest (+64)
+structure	immersive_gateways:plains/1		minecraft:jigsaw, surface_structures	immersive_gateways:portals spacing 64/16; 67 biomes: ars_elemental:blazing_forest, ars_elemental:cascading_forest, ars_elemental:flashing_forest (+64)
+structure	immersive_gateways:plains/2		minecraft:jigsaw, surface_structures	immersive_gateways:portals spacing 64/16; 67 biomes: ars_elemental:blazing_forest, ars_elemental:cascading_forest, ars_elemental:flashing_forest (+64)
+structure	immersive_gateways:swamp/0		minecraft:jigsaw, surface_structures	immersive_gateways:portals spacing 64/16; 1 biomes: minecraft:swamp

@@ -1,0 +1,50 @@
+kind	id	name	stats	obtain	used_in
+ammo	mcs2:melee_weapon	Melee Weapon
+attachment	mcs2:awp_scope	AWP 4x Zoomer	scope	gunsmith table recipe
+attachment	mcs2:awp_scope_black	AWP 4x Zoomer	scope	gunsmith table recipe
+attachment	mcs2:awp_scope_dragon_lore	AWP 4x Zoomer	scope	gunsmith table recipe
+attachment	mcs2:m4a1s_silencer	M4A1-S silencer	muzzle	gunsmith table recipe
+attachment	mcs2:m4a1s_silencer_atomic_alloy	M4A1-S silencer	muzzle	gunsmith table recipe
+attachment	mcs2:m4a1s_silencer_blue_phosphor	M4A1-S silencer	muzzle	gunsmith table recipe
+attachment	mcs2:m4a1s_silencer_chantico_fire	M4A1-S silencer	muzzle	gunsmith table recipe
+attachment	mcs2:m4a1s_silencer_emphorosaur_s	M4A1-S silencer	muzzle	gunsmith table recipe
+attachment	mcs2:m4a1s_silencer_hot_rod	M4A1-S silencer	muzzle	gunsmith table recipe
+attachment	mcs2:m4a1s_silencer_printstream	M4A1-S silencer	muzzle	gunsmith table recipe
+attachment	mcs2:usp_silencer	USP-S Silencer	muzzle	gunsmith table recipe
+attachment	mcs2:usp_silencer_printstream	USP-S Silencer	muzzle	gunsmith table recipe
+attachment	mcs2:usp_silencer_royal_blue	USP-S Silencer	muzzle	gunsmith table recipe
+attachment	mcs2:usp_silencer_stainless	USP-S Silencer	muzzle	gunsmith table recipe
+attachment	mcs2:usp_silencer_whiteout	USP-S Silencer	muzzle	gunsmith table recipe
+gun	mcs2:cs_ak	AK-47	rifle	gunsmith table recipe
+gun	mcs2:cs_ak_abyssal_apparition	AK47 | Abyssal Apparition	rifle	gunsmith table recipe
+gun	mcs2:cs_ak_asiimov	AK47 | Asiimov	rifle	gunsmith table recipe
+gun	mcs2:cs_ak_elite_build	AK47 | Elite Build	rifle	gunsmith table recipe
+gun	mcs2:cs_ak_fire_serpent	AK-47 | Fire Serpent	rifle	gunsmith table recipe
+gun	mcs2:cs_ak_green_laminate	AK47 | Green Laminate	rifle	gunsmith table recipe
+gun	mcs2:cs_ak_vulcan	AK47 | Vulcan	rifle	gunsmith table recipe
+gun	mcs2:cs_awp	AWP	sniper	gunsmith table recipe
+gun	mcs2:cs_awp_dragon_lore	AWP | Dragon Lore	sniper	gunsmith table recipe
+gun	mcs2:cs_awp_fade	AWP | Fade	sniper	gunsmith table recipe
+gun	mcs2:cs_glock	Glock-18	pistol	gunsmith table recipe
+gun	mcs2:cs_glock_bunsen_burner	Glock-18 | Bunsen Burner	pistol	gunsmith table recipe
+gun	mcs2:cs_glock_candy_apple	Glock-18 | Candy Apple	pistol	gunsmith table recipe
+gun	mcs2:cs_glock_dragon_tattoo	Glock-18 | Dragon Tattoo	pistol	gunsmith table recipe
+gun	mcs2:cs_glock_high_beam	Glock-18 | High Beam	pistol	gunsmith table recipe
+gun	mcs2:cs_glock_moonrise	Glock-18 | Moonrise	pistol	gunsmith table recipe
+gun	mcs2:cs_glock_reactor	Glock-18 | Reactor	pistol	gunsmith table recipe
+gun	mcs2:cs_m4a1s	M4A1-S	rifle	gunsmith table recipe
+gun	mcs2:cs_m4a1s_atomic_alloy	M4A1-S | Atomic Alloy	rifle	gunsmith table recipe
+gun	mcs2:cs_m4a1s_blue_phosphor	M4A1-S | Blue Phosphor	rifle	gunsmith table recipe
+gun	mcs2:cs_m4a1s_chantico_fire	M4A1-S | Chantico's Fire	rifle	gunsmith table recipe
+gun	mcs2:cs_m4a1s_emphorosaur_s	M4A1-S | Emphorosaur-S	rifle	gunsmith table recipe
+gun	mcs2:cs_m4a1s_hot_rod	M4A1-S | Hot Rod	rifle	gunsmith table recipe
+gun	mcs2:cs_m4a1s_knight	M4A1-S | Knight	rifle	gunsmith table recipe
+gun	mcs2:cs_m4a1s_nitro	M4A1-S | Nitro	rifle	gunsmith table recipe
+gun	mcs2:cs_m4a1s_printstream	M4A1-S | Printstream	rifle	gunsmith table recipe
+gun	mcs2:cs_usp	USP-S	pistol	gunsmith table recipe
+gun	mcs2:cs_usp_printstream	USP-S | Printstream	pistol	gunsmith table recipe
+gun	mcs2:cs_usp_royal_blue	USP-S | Royal Blue	pistol	gunsmith table recipe
+gun	mcs2:cs_usp_stainless	USP-S | Stainless	pistol	gunsmith table recipe
+gun	mcs2:cs_usp_whiteout	USP-S | Whiteout	pistol	gunsmith table recipe
+gun	mcs2:ct_knife	Knife	rpg
+gun	mcs2:t_knife	Knife	rpg

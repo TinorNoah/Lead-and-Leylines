@@ -1,0 +1,7 @@
+kind	id	name	stats	obtain	used_in
+item	ae2things:disk_drive_16k	16k ME DISK Drive		recipe crafting_shaped×1, crafting_shapeless×1 [ae2things:disk_drive_16k (+1)]
+item	ae2things:disk_drive_1k	1k ME DISK Drive		recipe crafting_shaped×1, crafting_shapeless×1 [ae2things:disk_drive_1k (+1)]
+item	ae2things:disk_drive_256k	256k ME DISK Drive		recipe crafting_shaped×1, crafting_shapeless×1 [ae2things:disk_drive_256k (+1)]
+item	ae2things:disk_drive_4k	4k ME DISK Drive		recipe crafting_shaped×1, crafting_shapeless×1 [ae2things:disk_drive_4k (+1)]
+item	ae2things:disk_drive_64k	64k ME DISK Drive		recipe crafting_shaped×1, crafting_shapeless×1 [ae2things:disk_drive_64k (+1)]
+item	ae2things:disk_housing	ME DISK Housing		recipe crafting_shaped×1 [ae2things:disk_housing]	9: ae2additions:cells/item/disk-1024-casing, ae2additions:cells/item/disk-16384-casing (+7)

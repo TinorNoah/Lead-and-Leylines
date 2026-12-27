@@ -1,0 +1,54 @@
+kind	id	name	stats	obtain	used_in
+block	modularrouters:template_frame	Template Frame	hardness 0
+item	modularrouters:activator_module	Activator Module		recipe crafting_shaped×1 [modularrouters:activator_module]
+item	modularrouters:augment_core	Augment Core		recipe crafting_shapeless×1 [modularrouters:augment_core]	11: modularrouters:fast_pickup_augment, modularrouters:filter_round_robin_augment (+9)
+item	modularrouters:blank_module	Blank Module		recipe crafting_shaped×1 [modularrouters:blank_module]	17: mekanisticrouters:chemical_module_mk1, modularrouters:activator_module (+15)
+item	modularrouters:blank_upgrade	Blank Upgrade		recipe crafting_shaped×1 [modularrouters:blank_upgrade]	11: mekanisticrouters:chemical_upgrade, modularrouters:augment_core (+9)
+item	modularrouters:blast_upgrade	Blast Upgrade		recipe crafting_shaped×1 [modularrouters:blast_upgrade]
+item	modularrouters:breaker_module	Breaker Module
+item	modularrouters:bulk_item_filter	Bulk Item Filter		recipe crafting_shaped×1 [modularrouters:bulk_item_filter]	4: modularrouters:inspection_filter, modularrouters:mod_filter (+2)
+item	modularrouters:camouflage_upgrade	Camouflage Upgrade		recipe crafting_shapeless×1 [modularrouters:camouflage_upgrade]
+item	modularrouters:creative_module	Creative Module
+item	modularrouters:detector_module	Detector Module		recipe crafting_shapeless×1 [modularrouters:detector_module]
+item	modularrouters:distributor_module	Distributor Module		recipe crafting_shaped×1 [modularrouters:distributor_module]	1: modularrouters:energy_distributor_module
+item	modularrouters:dropper_module	Dropper Module		recipe crafting_shapeless×1 [modularrouters:dropper_module]	1: modularrouters:flinger_module
+item	modularrouters:energy_distributor_module	Energy Distributor Module		recipe crafting_shapeless×1 [modularrouters:energy_distributor_module]
+item	modularrouters:energy_output_module	Energy Output Module		recipe crafting_shaped×1 [modularrouters:energy_output_module]	1: modularrouters:energy_distributor_module
+item	modularrouters:energy_upgrade	Energy Upgrade		recipe crafting_shaped×1 [modularrouters:energy_upgrade]	5: modernindustrialrouters:ev_upgrade, modernindustrialrouters:hv_upgrade (+3)
+item	modularrouters:extruder_module_1	Extruder Module Mk1
+item	modularrouters:extruder_module_2	Extruder Module Mk2		recipe crafting_shapeless×1 [modularrouters:extruder_module_2]
+item	modularrouters:fast_pickup_augment	Fast Pickup Augment		recipe crafting_shapeless×1 [modularrouters:fast_pickup_augment]
+item	modularrouters:filter_round_robin_augment	Filter Round Robin Augment		recipe crafting_shapeless×1 [modularrouters:filter_round_robin_augment]
+item	modularrouters:flinger_module	Flinger Module		recipe crafting_shapeless×1 [modularrouters:flinger_module]
+item	modularrouters:fluid_module	Fluid Module Mk1		recipe crafting_shaped×1 [modularrouters:fluid_module]	2: modularrouters:fluid_module_2, modularrouters:fluid_module_2_x4
+item	modularrouters:fluid_module_2	Fluid Module Mk2		recipe crafting_shapeless×2 [modularrouters:fluid_module_2 (+1)]
+item	modularrouters:fluid_upgrade	Fluid Transfer Upgrade		recipe crafting_shaped×1 [modularrouters:fluid_upgrade]
+item	modularrouters:inspection_filter	Inspection Filter		recipe crafting_shaped×1 [modularrouters:inspection_filter]
+item	modularrouters:mimic_augment	Mimic Augment		recipe crafting_shapeless×1 [modularrouters:mimic_augment]
+item	modularrouters:mod_filter	Mod Filter		recipe crafting_shapeless×1 [modularrouters:mod_filter]
+item	modularrouters:modular_router	Modular Router		recipe crafting_shaped×1 [modularrouters:modular_router]; mined modularrouters:modular_router
+item	modularrouters:muffler_upgrade	Muffler Upgrade		recipe crafting_shaped×1 [modularrouters:muffler_upgrade]
+item	modularrouters:override_card	Security Override Card
+item	modularrouters:pickup_delay_augment	Pickup Delay Augment		recipe crafting_shapeless×1 [modularrouters:pickup_delay_augment]
+item	modularrouters:placer_module	Placer Module		recipe crafting_shapeless×1 [modularrouters:placer_module]
+item	modularrouters:player_module	Player Module		recipe crafting_shaped×1 [modularrouters:player_module]
+item	modularrouters:puller_module_1	Puller Module Mk1		recipe crafting_shapeless×1 [modularrouters:puller_module_1]	2: modularrouters:puller_module_2, modularrouters:puller_module_2_x4
+item	modularrouters:puller_module_2	Puller Module Mk2		recipe crafting_shapeless×2 [modularrouters:puller_module_2 (+1)]	1: modularrouters:player_module
+item	modularrouters:pushing_augment	Pushing Augment		recipe crafting_shaped×1 [modularrouters:pushing_augment]
+item	modularrouters:range_down_augment	Range Down Augment		recipe crafting_shaped×1, crafting_shapeless×1 [modularrouters:range_down_augment (+1)]	1: modularrouters:range_up_from_down
+item	modularrouters:range_up_augment	Range Up Augment		recipe crafting_shaped×1, crafting_shapeless×1 [modularrouters:range_up_augment (+1)]	1: modularrouters:range_down_from_up
+item	modularrouters:redstone_augment	Redstone Augment		recipe crafting_shaped×1 [modularrouters:redstone_augment]
+item	modularrouters:regex_filter	Regex Filter		recipe crafting_shapeless×1 [modularrouters:regex_filter]
+item	modularrouters:regulator_augment	Regulator Augment		recipe crafting_shaped×1 [modularrouters:regulator_augment]
+item	modularrouters:security_upgrade	Security Upgrade		recipe crafting_shaped×1 [modularrouters:security_upgrade]
+item	modularrouters:sender_module_1	Sender Module Mk1		recipe crafting_shapeless×2 [modularrouters:sender_module_1 (+1)]	2: modularrouters:sender_module_2, modularrouters:sender_module_2_x4
+item	modularrouters:sender_module_2	Sender Module Mk2		recipe crafting_shapeless×2 [modularrouters:sender_module_2 (+1)]	2: modularrouters:distributor_module, modularrouters:sender_module_3
+item	modularrouters:sender_module_3	Sender Module Mk3		recipe crafting_shapeless×1 [modularrouters:sender_module_3]	1: modularrouters:player_module
+item	modularrouters:speed_upgrade	Speed Upgrade		recipe crafting_shaped×1 [modularrouters:speed_upgrade]
+item	modularrouters:stack_augment	Stack Augment		recipe crafting_shapeless×1 [modularrouters:stack_augment]
+item	modularrouters:stack_upgrade	Stack Upgrade		recipe crafting_shapeless×1 [modularrouters:stack_upgrade]	1: modularrouters:stack_augment
+item	modularrouters:sync_upgrade	Sync Upgrade		recipe crafting_shaped×1 [modularrouters:sync_upgrade]
+item	modularrouters:tag_filter	Tag Filter		recipe crafting_shapeless×1 [modularrouters:tag_filter]
+item	modularrouters:vacuum_module	Vacuum Module		recipe crafting_shapeless×1 [modularrouters:vacuum_module]
+item	modularrouters:void_module	Void Module		recipe crafting_shapeless×1 [modularrouters:void_module]
+item	modularrouters:xp_vacuum_augment	XP Vacuum Augment		recipe crafting_shapeless×1 [modularrouters:xp_vacuum_augment]

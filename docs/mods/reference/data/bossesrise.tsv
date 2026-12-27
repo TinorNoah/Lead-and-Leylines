@@ -1,0 +1,141 @@
+kind	id	name	stats	obtain	used_in
+entity	block_factorys_bosses:anchor	Anchor	misc	placed in block_factorys_bosses:kraken_ship_back
+entity	block_factorys_bosses:big_cage_skelly	Big Cage With Skelly	misc	placed in block_factorys_bosses:dragon_tower1, block_factorys_bosses:dragon_tower2, block_factorys_bosses:underworld_arena_1
+entity	block_factorys_bosses:cage	Cage	misc	placed in block_factorys_bosses:dragon_tower1, block_factorys_bosses:dragon_tower2, block_factorys_bosses:underworld_arena_1
+entity	block_factorys_bosses:cage_skelly	Cage With Skelly	misc	placed in block_factorys_bosses:dragon_tower1
+entity	block_factorys_bosses:cannonball	Cannonball	misc	placed in block_factorys_bosses:kraken_ship_back, block_factorys_bosses:kraken_ship_destroyed_back, block_factorys_bosses:kraken_ship_destroyed_front (+1)
+entity	block_factorys_bosses:cinematic_kraken	entity.block_factorys_bosses.cinematic_kraken	monster, health 20, damage 2
+entity	block_factorys_bosses:crate_pile	Crate Pile	misc	placed in block_factorys_bosses:kraken_ship_back, block_factorys_bosses:kraken_ship_front
+entity	block_factorys_bosses:crossbow_pirate	Crossbow Pirate	monster, health 15, damage 9, armor 2		loot block_factorys_bosses:entities/crossbow_pirate
+entity	block_factorys_bosses:dragon_guard_sword	Ashlord Guard	monster, health 20, damage 7, armor 8		loot block_factorys_bosses:entities/dragon_guard_sword
+entity	block_factorys_bosses:flaming_skeleton_guard_fireball	Flaming Ashlord Shooter	monster, health 20, damage 4		loot block_factorys_bosses:entities/flaming_skeleton_guard_fireball
+entity	block_factorys_bosses:flaming_skeleton_guard_sword	Flaming Ashlord Guard	monster, health 30, damage 9, armor 4		loot block_factorys_bosses:entities/flaming_skeleton_guard_sword
+entity	block_factorys_bosses:frozen_skeleton	Frozen Skeleton	misc	placed in block_factorys_bosses:yeti_arena
+entity	block_factorys_bosses:ghost_tentacle	Ghost Tentacle	monster, health 20, damage 5, armor 6
+entity	block_factorys_bosses:infernal_dragon	Ashlord, The Infernal Dragon	monster, health 250, damage 14, armor 15		loot block_factorys_bosses:entities/infernal_dragon
+entity	block_factorys_bosses:kraken	Nerakyss, The Kraken	monster, health 500, damage 10, armor 20		loot block_factorys_bosses:entities/kraken
+entity	block_factorys_bosses:kraken_cannon	Kraken Cannon	misc	placed in block_factorys_bosses:kraken_ship_back, block_factorys_bosses:kraken_ship_front
+entity	block_factorys_bosses:kraken_tentacle	Kraken Tentacle	monster, health 50, damage 10, armor 20
+entity	block_factorys_bosses:pile_of_bones	Pile Of Bones	monster, health 10, damage 3	placed in block_factorys_bosses:dragon_tower1, block_factorys_bosses:underworld_arena_1
+entity	block_factorys_bosses:pirate_captain	Pirate Captain	monster, health 40, damage 10, armor 6		loot block_factorys_bosses:entities/pirate_captain
+entity	block_factorys_bosses:pirate_rook	Pirate Rook	monster, health 20, damage 5, armor 6		loot block_factorys_bosses:entities/pirate_rook
+entity	block_factorys_bosses:sandworm	Sirok, The Sandworm	monster, health 150, damage 10, armor 20	placed in block_factorys_bosses:sandworm_nest	loot block_factorys_bosses:entities/sandworm
+entity	block_factorys_bosses:soul_knight_wither_skeleton	Wither Knight	monster, health 30, damage 8, armor 6	structure spawns block_factorys_bosses:underworld_arena; placed in block_factorys_bosses:underworld_arena_tower, block_factorys_bosses:underworld_arena_wither_knight_spawner, block_factorys_bosses:underworld_arena_wither_knight_trial_spawner	loot block_factorys_bosses:entities/soul_knight_wither_skeleton
+entity	block_factorys_bosses:soul_skeleton	Soul Skeleton	monster, health 20, damage 6, armor 4	structure spawns block_factorys_bosses:underworld_arena; placed in block_factorys_bosses:underworld_arena_soul_skeleton_spawner, block_factorys_bosses:underworld_arena_soul_skeleton_trial_spawner, block_factorys_bosses:underworld_arena_tower	loot block_factorys_bosses:entities/soul_skeleton
+entity	block_factorys_bosses:underworld_knight	Helvar, the Underworld Knight	monster, health 250, damage 15	placed in block_factorys_bosses:underworld_arena_1	loot block_factorys_bosses:entities/underworld_knight
+entity	block_factorys_bosses:yeti	Skor, The Yeti	monster, health 250, damage 18, armor 2	placed in block_factorys_bosses:yeti_arena	loot block_factorys_bosses:entities/yeti
+entity-other	block_factorys_bosses:big_cage	Big Cage	misc
+entity-other	block_factorys_bosses:big_rift_projectile	Helvar Rift Projectile Deluxe	misc
+entity-other	block_factorys_bosses:blazing_fire_ball	Blazing Fireball	misc
+entity-other	block_factorys_bosses:fire_area	Fire Arena	misc
+entity-other	block_factorys_bosses:glacial_shove	Ice Cube	misc
+entity-other	block_factorys_bosses:ice_spike	Ice Spike	misc
+entity-other	block_factorys_bosses:ice_spike_cluster	Ice Spike Cluster	misc
+entity-other	block_factorys_bosses:ice_spike_pr	Ice Spike Projectile	misc
+entity-other	block_factorys_bosses:knight_mark	Helvar's Weakness	misc
+entity-other	block_factorys_bosses:kraken_trident	entity.block_factorys_bosses.kraken_trident	misc
+entity-other	block_factorys_bosses:poison_area	Poison Area	misc
+entity-other	block_factorys_bosses:poison_spit_pr	Poison Spit	misc
+entity-other	block_factorys_bosses:rift	Helvar Rift	misc
+entity-other	block_factorys_bosses:rift_projectile	Helvar Rift Projectile	misc
+entity-other	block_factorys_bosses:sand_column	Sand Column	misc
+entity-other	block_factorys_bosses:soul_shockwave	Soul Shockwave	misc
+entity-other	block_factorys_bosses:sword_wave	Sword Wave	misc
+entity-other	block_factorys_bosses:thrown_crate	Crate	misc
+item	block_factorys_bosses:achievement_icons	item.block_factorys_bosses.achievement_icons
+item	block_factorys_bosses:anchor	Anchor
+item	block_factorys_bosses:ancient_trial_key	Ancient Trial Key		loot block_factorys_bosses:entities/dragon_guard_sword, block_factorys_bosses:entities/flaming_skeleton_guard_fireball, block_factorys_bosses:entities/flaming_skeleton_guard_sword (+3)
+item	block_factorys_bosses:big_cage_item	Big Cage
+item	block_factorys_bosses:big_cage_skelly_item	Big Cage With Skelly
+item	block_factorys_bosses:big_chain	Big Chain		recipe crafting_shaped×1 [block_factorys_bosses:big_chain]; mined block_factorys_bosses:big_chain
+item	block_factorys_bosses:big_oak_planks	Big Oak Planks		recipe crafting_shaped×1 [block_factorys_bosses:plank/plank_block]; mined block_factorys_bosses:big_oak_planks	5: block_factorys_bosses:plank/sawmill/oak_planks_broken, block_factorys_bosses:plank/sawmill/oak_planks_cracked (+3)
+item	block_factorys_bosses:big_oak_planks_broken	Broken Big Oak Planks		recipe stonecutting×1 [block_factorys_bosses:plank/sawmill/oak_planks_broken]; mined block_factorys_bosses:big_oak_planks_broken	1: block_factorys_bosses:plank/wet_plank_block_broken
+item	block_factorys_bosses:big_oak_planks_cracked	Cracked Big Oak Planks		recipe stonecutting×1 [block_factorys_bosses:plank/sawmill/oak_planks_cracked]; mined block_factorys_bosses:big_oak_planks_cracked	1: block_factorys_bosses:plank/wet_plank_block_cracked
+item	block_factorys_bosses:big_oak_planks_straight	Big Oak Planks (straight)		recipe stonecutting×1 [block_factorys_bosses:plank/sawmill/oak_planks_straight]; mined block_factorys_bosses:big_oak_planks_straight	1: block_factorys_bosses:plank/wet_plank_block_straight
+item	block_factorys_bosses:big_oak_planks_variation	Big Oak Planks (variant)		recipe stonecutting×1 [block_factorys_bosses:plank/sawmill/oak_planks_variation]; mined block_factorys_bosses:big_oak_planks_variation	1: block_factorys_bosses:plank/wet_plank_block_variation
+item	block_factorys_bosses:big_oak_planks_wet	Big Wet Oak Planks		recipe crafting_shaped×1 [block_factorys_bosses:plank/wet_plank_block]; mined block_factorys_bosses:big_oak_planks_wet	4: block_factorys_bosses:plank/sawmill/wet_oak_planks_broken, block_factorys_bosses:plank/sawmill/wet_oak_planks_cracked (+2)
+item	block_factorys_bosses:big_oak_planks_wet_broken	Broken Big Wet Oak Planks		recipe crafting_shaped×1, stonecutting×1 [block_factorys_bosses:plank/sawmill/wet_oak_planks_broken (+1)]; mined block_factorys_bosses:big_oak_planks_wet_broken
+item	block_factorys_bosses:big_oak_planks_wet_cracked	Cracked Big Wet Oak Planks		recipe crafting_shaped×1, stonecutting×1 [block_factorys_bosses:plank/sawmill/wet_oak_planks_cracked (+1)]; mined block_factorys_bosses:big_oak_planks_wet_cracked
+item	block_factorys_bosses:big_oak_planks_wet_straight	Big Wet Oak Planks (straight)		recipe crafting_shaped×1, stonecutting×1 [block_factorys_bosses:plank/sawmill/wet_oak_planks_straight (+1)]; mined block_factorys_bosses:big_oak_planks_wet_straight
+item	block_factorys_bosses:big_oak_planks_wet_variation	Big Wet Oak Planks (variant)		recipe crafting_shaped×1, stonecutting×1 [block_factorys_bosses:plank/sawmill/wet_oak_planks_variation (+1)]; mined block_factorys_bosses:big_oak_planks_wet_variation
+item	block_factorys_bosses:bone_remains	Bone Remains		mined block_factorys_bosses:bone_remains	6: block_factorys_bosses:remains_to_bones, resonant_arcana:scrolls/helvar_final_edict (+4)
+item	block_factorys_bosses:bone_remains_legs	Bone Remains		mined block_factorys_bosses:bone_remains_legs
+item	block_factorys_bosses:bone_remains_rib_cage	Bone Remains		mined block_factorys_bosses:bone_remains_rib_cage
+item	block_factorys_bosses:boss_spawner	Boss Spawner
+item	block_factorys_bosses:cage_item	Cage
+item	block_factorys_bosses:cage_skelly_item	Cage With Skelly
+item	block_factorys_bosses:candles	Small Candelabra		recipe crafting_shaped×1 [block_factorys_bosses:lighting/small_candles]; mined block_factorys_bosses:candles; loot block_factorys_bosses:chests/dragon_tower
+item	block_factorys_bosses:cannonball	Cannonball		recipe crafting_shaped×1 [block_factorys_bosses:cannonball]; mined block_factorys_bosses:cannonball
+item	block_factorys_bosses:coin_pile	Coin Pile		recipe crafting_shapeless×1 [block_factorys_bosses:coin_pile]; mined block_factorys_bosses:coin_pile
+item	block_factorys_bosses:corpse	Corpse		mined block_factorys_bosses:corpse	1: block_factorys_bosses:corpse_to_bones
+item	block_factorys_bosses:crate	Crate
+item	block_factorys_bosses:crossbow_pirate_spawn_egg	Crossbow Pirate Spawn Egg
+item	block_factorys_bosses:dagger	Dagger	durability 200, entity_interaction_range -0.5 mainhand, attack_damage +4 mainhand, attack_speed -1.9 mainhand, epicfight_poise:poise_damage +50 mainhand, epicfight_poise:stance_damage +4 mainhand, entity_interaction_range +0 mainhand	loot block_factorys_bosses:chests/dragon_tower, block_factorys_bosses:chests/underworld_arena_rare, block_factorys_bosses:chests/underworld_arena_vault
+item	block_factorys_bosses:dragon_banner	Dragon Banner		mined block_factorys_bosses:dragon_banner; loot block_factorys_bosses:chests/dragon_tower
+item	block_factorys_bosses:dragon_bone	Dragon Bone		loot block_factorys_bosses:entities/infernal_dragon	24: apotheosis:gateways/tiered/frontier, block_factorys_bosses:dragon_bones_boots (+22)
+item	block_factorys_bosses:dragon_bones_boots	Dragon Bones Boots	durability 455, burning_time -2 feet, block_factorys_bosses:roll_count +1 feet, armor +3 feet, armor_toughness +2 feet, epicfight:stamina -0.75 feet, epicfight_poise:poise +12 feet	recipe crafting_shaped×1 [block_factorys_bosses:dragon_bones_boots]
+item	block_factorys_bosses:dragon_bones_chestplate	Dragon Bones Chestplate	durability 560, burning_time -2 chest, block_factorys_bosses:roll_count +1 chest, armor +8 chest, armor_toughness +2 chest, epicfight:stamina -2.25 chest, epicfight_poise:poise +32 chest	recipe crafting_shaped×1 [block_factorys_bosses:dragon_bones_chestplate]
+item	block_factorys_bosses:dragon_bones_leggings	Dragon Bones Leggings	durability 525, burning_time -2 legs, block_factorys_bosses:roll_count +1 legs, armor +6 legs, armor_toughness +2 legs, epicfight:stamina -2.25 legs, epicfight_poise:poise +24 legs	recipe crafting_shaped×1 [block_factorys_bosses:dragon_bones_leggings]
+item	block_factorys_bosses:dragon_guard_shield	Dragon Guard Shield	durability 750, movement_speed -0.01 offhand, armor_toughness +2 offhand, armor +1 offhand, epicfight:stamina -4 mainhand, epicfight:stamina -4 offhand, epicfight_poise:poise +30 mainhand, epicfight_poise:poise +30 offhand	loot block_factorys_bosses:chests/dragon_tower
+item	block_factorys_bosses:dragon_guard_sword_spawn_egg	Ashlord Guard Spawn Egg
+item	block_factorys_bosses:dragon_shank	Dragon Shank	nutrition 20, saturation 60
+item	block_factorys_bosses:dragon_skull	Ashlord Skull	burning_time -2 head, armor +3 head, armor_toughness +2 head, block_factorys_bosses:roll_count +1 head	mined block_factorys_bosses:dragon_skull; loot block_factorys_bosses:entities/infernal_dragon
+item	block_factorys_bosses:enhanced_shield	Enhanced Shield	durability 450, epicfight:stamina -4 mainhand, epicfight:stamina -4 offhand, epicfight_poise:poise +30 mainhand, epicfight_poise:poise +30 offhand	loot block_factorys_bosses:chests/dragon_tower, block_factorys_bosses:chests/underworld_arena_vault
+item	block_factorys_bosses:flaming_skeleton_guard_fireball_spawn_egg	Flaming Ashlord Shooter Spawn Egg
+item	block_factorys_bosses:flaming_skeleton_guard_sword_spawn_egg	Flaming Ashlord Guard Spawn Egg
+item	block_factorys_bosses:guardrail	Guardrail		recipe crafting_shaped×1 [block_factorys_bosses:ship_rail]; mined block_factorys_bosses:guardrail
+item	block_factorys_bosses:guardrail_diagonal	Diagonal Guardrail		mined block_factorys_bosses:guardrail_diagonal
+item	block_factorys_bosses:ice_block_particules	Ice Block Particles		mined block_factorys_bosses:ice_block_particules
+item	block_factorys_bosses:ice_gauntlet	Skor Gauntlet	durability 1200, attack_knockback +2.5 mainhand, attack_damage +4 mainhand, attack_speed -3 mainhand, epicfight:stamina -4 mainhand, epicfight:stamina -4 offhand, epicfight_poise:poise +30 mainhand, epicfight_poise:poise +30 offhand	loot block_factorys_bosses:entities/yeti	4: resonant_arcana:scrolls/ice_spike_eruption, resonant_arcana:scrolls/whiteout_hunt (+2)
+item	block_factorys_bosses:infernal_dragon_spawn_egg	Ashlord, The Infernal Dragon Spawn Egg
+item	block_factorys_bosses:knight_boots	Knight Boots	durability 390, block_factorys_bosses:roll_count +1 feet, armor +2 feet, armor_toughness +0.5 feet, epicfight_poise:poise +8 feet	loot block_factorys_bosses:chests/dragon_tower, block_factorys_bosses:chests/underworld_arena_rare
+item	block_factorys_bosses:knight_chestplate	Knight Chestplate	durability 480, block_factorys_bosses:roll_count +1 chest, armor +6 chest, armor_toughness +0.5 chest, epicfight:stamina -0.75 chest, epicfight_poise:poise +24 chest	loot block_factorys_bosses:chests/dragon_tower, block_factorys_bosses:chests/underworld_arena_rare
+item	block_factorys_bosses:knight_helmet	Knight Helmet	durability 330, block_factorys_bosses:roll_count +1 head, armor +2 head, armor_toughness +0.5 head, epicfight_poise:poise +8 head	loot block_factorys_bosses:chests/dragon_tower, block_factorys_bosses:chests/underworld_arena_rare
+item	block_factorys_bosses:knight_leggings	Knight Leggings	durability 450, block_factorys_bosses:roll_count +1 legs, armor +5 legs, armor_toughness +0.5 legs, epicfight:stamina -1.5 legs, epicfight_poise:poise +20 legs	loot block_factorys_bosses:chests/dragon_tower, block_factorys_bosses:chests/underworld_arena_rare
+item	block_factorys_bosses:knight_sword	Helvar's Sword	durability 1480, entity_interaction_range +0.5 mainhand, attack_damage +13 mainhand, attack_speed -3.1 mainhand, epicfight_poise:poise_damage +110 mainhand, epicfight_poise:stance_damage +6 mainhand, entity_interaction_range +0 mainhand	loot block_factorys_bosses:entities/underworld_knight
+item	block_factorys_bosses:kraken_cannon_item	Kraken Cannon
+item	block_factorys_bosses:kraken_spawn_egg	Nerakyss, The Kraken Spawn Egg
+item	block_factorys_bosses:kraken_spawner	Kraken Spawner
+item	block_factorys_bosses:kraken_tooth	Kraken Tooth		loot block_factorys_bosses:entities/kraken	6: block_factorys_bosses:kraken_trident, block_factorys_bosses:undying_tentacle (+4)
+item	block_factorys_bosses:kraken_trident	Kraken Trident	durability 2500, attack_damage +9 mainhand, attack_speed -2.9 mainhand, epicfight:stamina -3 mainhand, epicfight_poise:poise_damage +200 mainhand, epicfight_poise:stance_damage +10 mainhand	recipe crafting_shaped×1 [block_factorys_bosses:kraken_trident]
+item	block_factorys_bosses:large_sword	Large Sword	durability 400, entity_interaction_range +1.5 mainhand, attack_damage +11 mainhand, attack_speed -3.3 mainhand, epicfight_poise:poise_damage +110 mainhand, epicfight_poise:stance_damage +6 mainhand, entity_interaction_range +0 mainhand	loot block_factorys_bosses:chests/dragon_tower, block_factorys_bosses:chests/underworld_arena_rare, block_factorys_bosses:chests/underworld_arena_vault
+item	block_factorys_bosses:loot_table_stick	item.block_factorys_bosses.loot_table_stick
+item	block_factorys_bosses:loot_table_stick_dragon	item.block_factorys_bosses.loot_table_stick_dragon
+item	block_factorys_bosses:loot_table_stick_rare	item.block_factorys_bosses.loot_table_stick_rare
+item	block_factorys_bosses:net	Net		recipe crafting_shaped×1 [block_factorys_bosses:net]; mined block_factorys_bosses:net
+item	block_factorys_bosses:pile_of_bones_spawn_egg	Pile Of Bones Spawn Egg
+item	block_factorys_bosses:pirate_captain_spawn_egg	Pirate Captain Spawn Egg
+item	block_factorys_bosses:pirate_rook_spawn_egg	Pirate Rook Spawn Egg
+item	block_factorys_bosses:pirate_saber	Pirate Saber	durability 250, attack_damage +11 mainhand, attack_speed -2.4 mainhand, epicfight_poise:poise_damage +110 mainhand, epicfight_poise:stance_damage +6 mainhand	loot block_factorys_bosses:entities/pirate_captain, block_factorys_bosses:entities/pirate_rook
+item	block_factorys_bosses:placeholder	item.block_factorys_bosses.placeholder
+item	block_factorys_bosses:plank	Pile of Planks		recipe crafting_shaped×1 [block_factorys_bosses:plank/plank]; mined block_factorys_bosses:plank	1: block_factorys_bosses:plank/plank_block
+item	block_factorys_bosses:prison_door	Prison Door		recipe crafting_shaped×1 [block_factorys_bosses:prison_door]; mined block_factorys_bosses:prison_door
+item	block_factorys_bosses:rope_roll	Rope Roll		recipe crafting_shaped×1 [block_factorys_bosses:rope_roll]; mined block_factorys_bosses:rope_roll
+item	block_factorys_bosses:rusty_prison_door	Rusty Prison Door		recipe crafting_shaped×1 [block_factorys_bosses:rusty_prison_door]; mined block_factorys_bosses:rusty_prison_door
+item	block_factorys_bosses:sandworm_gauntlet	Sirok Gauntlet	durability 1000	loot block_factorys_bosses:entities/sandworm	3: resonant_arcana:scrolls/sandworm_world_devourer, resonant_arcana:scrolls/sandworms_eruption (+1)
+item	block_factorys_bosses:sandworm_spawn_egg	Sirok, The Sandworm Spawn Egg
+item	block_factorys_bosses:ship_lantern	Ship Lantern		recipe crafting_shaped×1 [block_factorys_bosses:lighting/ship_lantern]; mined block_factorys_bosses:ship_lantern
+item	block_factorys_bosses:ship_steering_wheel	Ship Steering Wheel		mined block_factorys_bosses:ship_steering_wheel
+item	block_factorys_bosses:soul_knight_wither_skeleton_spawn_egg	Wither Knight Spawn Egg
+item	block_factorys_bosses:soul_skeleton_spawn_egg	Soul Skeleton Spawn Egg
+item	block_factorys_bosses:tall_candles	Tall Candelabra		recipe crafting_shapeless×1 [block_factorys_bosses:tall_candles]; mined block_factorys_bosses:tall_candles
+item	block_factorys_bosses:tall_candles_cross	Tall Cross Candelabra		recipe crafting_shaped×1 [block_factorys_bosses:lighting/candles_extra]; mined block_factorys_bosses:tall_candles_cross	1: block_factorys_bosses:tall_candles
+item	block_factorys_bosses:tall_vase	Tall Vase		mined block_factorys_bosses:tall_vase
+item	block_factorys_bosses:tp_stick	item.block_factorys_bosses.tp_stick
+item	block_factorys_bosses:under_world_tall_candle_cross	Tall Cross Soul Candelabra		recipe crafting_shaped×1 [block_factorys_bosses:lighting/underworld_candles_extra]; mined block_factorys_bosses:under_world_tall_candle_cross; loot block_factorys_bosses:chests/underworld_arena_common	1: block_factorys_bosses:underworld_tall_candles
+item	block_factorys_bosses:underwold_candles	Small Soul Candelabra		recipe crafting_shaped×1 [block_factorys_bosses:lighting/underworld_small_candles]; mined block_factorys_bosses:underwold_candles; loot block_factorys_bosses:chests/underworld_arena_common
+item	block_factorys_bosses:underwold_wall_torch	Soul Wall Torch		recipe crafting_shaped×1 [block_factorys_bosses:lighting/underworld_wall_torch]; mined block_factorys_bosses:underwold_wall_torch; loot block_factorys_bosses:chests/underworld_arena_common
+item	block_factorys_bosses:underworld_arena_door	Underworld Arena Door		mined block_factorys_bosses:underworld_arena_door
+item	block_factorys_bosses:underworld_arena_key	Underworld Arena Key		loot block_factorys_bosses:chests/underworld_arena_rare, block_factorys_bosses:chests/underworld_arena_vault, block_factorys_bosses:entities/soul_knight_wither_skeleton (+2)
+item	block_factorys_bosses:underworld_knight_spawn_egg	Helvar, the Underworld Knight Spawn Egg
+item	block_factorys_bosses:underworld_tall_candles	Tall Soul Candelabra		recipe crafting_shapeless×1 [block_factorys_bosses:underworld_tall_candles]; mined block_factorys_bosses:underworld_tall_candles; loot block_factorys_bosses:chests/underworld_arena_common
+item	block_factorys_bosses:undying_tentacle	Undying Tentacle	durability 1000, attack_damage +2 mainhand, attack_speed -3 mainhand, entity_interaction_range +1 mainhand, block_interaction_range +1 mainhand, epicfight:stamina -3 mainhand, epicfight_poise:poise_damage +200 mainhand, epicfight_poise:stance_damage +10 mainhand	recipe crafting_shaped×1 [block_factorys_bosses:undying_tentacle]
+item	block_factorys_bosses:vase	Vase		mined block_factorys_bosses:vase
+item	block_factorys_bosses:wall_torch	Wall Torch		recipe crafting_shaped×1 [block_factorys_bosses:lighting/wall_torch]; mined block_factorys_bosses:wall_torch
+item	block_factorys_bosses:warrior_sword	Warrior Sword	durability 300, attack_damage +6 mainhand, attack_speed -2.3 mainhand, epicfight_poise:poise_damage +110 mainhand, epicfight_poise:stance_damage +6 mainhand	loot block_factorys_bosses:chests/dragon_tower, block_factorys_bosses:chests/underworld_arena_rare, block_factorys_bosses:chests/underworld_arena_vault
+item	block_factorys_bosses:yeti_spawn_egg	Skor, The Yeti Spawn Egg
+structure	block_factorys_bosses:dragon_tower		block_factorys_bosses:dragon_tower, surface_structures	block_factorys_bosses:dragon_tower spacing 192/48; 10 biomes: minecraft:bamboo_jungle, minecraft:jungle, minecraft:mangrove_swamp (+7)
+structure	block_factorys_bosses:kraken_ship		block_factorys_bosses:kraken_ship, surface_structures	block_factorys_bosses:kraken_ship spacing 104/48; 3 biomes: minecraft:deep_cold_ocean, minecraft:deep_lukewarm_ocean, minecraft:deep_ocean
+structure	block_factorys_bosses:sandworm_nest		minecraft:jigsaw, surface_structures	block_factorys_bosses:sandworm_nest spacing 90/60; 1 biomes: minecraft:desert
+structure	block_factorys_bosses:underworld_arena		minecraft:jigsaw, underground_decoration	block_factorys_bosses:underworld_arena spacing 96/80; 2 biomes: minecraft:nether_wastes, minecraft:soul_sand_valley
+structure	block_factorys_bosses:yeti_hideout		minecraft:jigsaw, surface_structures	block_factorys_bosses:yeti_hideout spacing 60/50; 1 biomes: minecraft:snowy_plains

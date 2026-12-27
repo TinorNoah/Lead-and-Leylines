@@ -1,0 +1,7 @@
+kind	id	name	stats	obtain	used_in
+item	mekrobits:battery_module	Battery Module		recipe crafting_shaped×1 [mekrobits:battery_module]
+item	mekrobits:courier_card	Courier Card		recipe crafting_shaped×1 [mekrobits:courier_card]
+item	mekrobits:farmer_card	Farmer Card		recipe crafting_shaped×1 [mekrobits:farmer_card]
+item	mekrobits:magnet_module	Magnet Module		recipe crafting_shaped×1 [mekrobits:magnet_module]
+item	mekrobits:range_module	Range Module		recipe crafting_shaped×1 [mekrobits:range_module]
+item	mekrobits:servo_module	Servo Module		recipe crafting_shaped×1 [mekrobits:servo_module]

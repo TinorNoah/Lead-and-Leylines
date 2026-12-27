@@ -1,0 +1,11 @@
+kind	id	name	stats	obtain	used_in
+entity-other	gateways:endless_gateway	entity.gateways.endless_gateway	misc
+entity-other	gateways:normal_gateway	entity.gateways.normal_gateway	misc
+gateway	gateways:basic/blaze			data file
+gateway	gateways:basic/enderman			data file
+gateway	gateways:basic/slime			data file
+gateway	gateways:emerald_grove			data file
+gateway	gateways:endless/blaze			data file
+gateway	gateways:hellish_fortress			data file
+gateway	gateways:overworldian_nights			data file
+item	gateways:gate_pearl	Gate Pearl		recipe crafting_shaped×60 [apotheosis:gateways/tiered/ascent (+59)]	27: gateways:endless/blaze, gatewaysgalore:creeper_carnival (+25)

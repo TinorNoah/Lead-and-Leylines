@@ -1,0 +1,515 @@
+kind	id	name	stats	obtain	used_in
+block	irons_spellbooks:blood_cauldron	block.irons_spellbooks.blood_cauldron	hardness 2
+block	irons_spellbooks:grimy_tiles	block.irons_spellbooks.grimy_tiles	hardness 3
+block	irons_spellbooks:pocket_dimension_portal_frame	Pocket Dimension Portal Frame	hardness -1
+block	irons_spellbooks:voidstone	Voidstone	hardness -1
+block	irons_spellbooks:wisewood_planks	block.irons_spellbooks.wisewood_planks	hardness 2
+dimension	irons_spellbooks:pocket_dimension		FlatLevelSource (7352559d)     preset     = none     features   = none	1 biomes
+effect	irons_spellbooks:abyssal_shroud	Abyssal Shroud
+effect	irons_spellbooks:airborne	Airborne
+effect	irons_spellbooks:angel_wings	Angel Wings
+effect	irons_spellbooks:antigravity	Anti-Gravity
+effect	irons_spellbooks:ascension	Ascension
+effect	irons_spellbooks:blight	Blighted
+effect	irons_spellbooks:burning_dash	Burning Dash
+effect	irons_spellbooks:charged	Charged
+effect	irons_spellbooks:chilled	Chilled
+effect	irons_spellbooks:echoing_strikes	Echoing Strikes
+effect	irons_spellbooks:evasion	Evasion
+effect	irons_spellbooks:fall_damage_immunity	Fall Damage Immunity
+effect	irons_spellbooks:fortify	Fortified
+effect	irons_spellbooks:frostbite	Frostbite
+effect	irons_spellbooks:gluttony	Gluttony
+effect	irons_spellbooks:guided	Guided
+effect	irons_spellbooks:hastened	Hastened
+effect	irons_spellbooks:heartstop	Heartstop
+effect	irons_spellbooks:immolate	Immolation
+effect	irons_spellbooks:instant_mana	Instant Mana
+effect	irons_spellbooks:oakskin	Oakskin
+effect	irons_spellbooks:planar_sight	Planar Sight
+effect	irons_spellbooks:polar_bear_timer	effect.irons_spellbooks.polar_bear_timer
+effect	irons_spellbooks:raise_dead_timer	effect.irons_spellbooks.raise_dead_timer
+effect	irons_spellbooks:rend	Rend
+effect	irons_spellbooks:sacrificial_mark	Sacrificial Mark
+effect	irons_spellbooks:slowed	Slowed
+effect	irons_spellbooks:soul_burn	Soul Burn
+effect	irons_spellbooks:spider_aspect	Aspect of the Spider
+effect	irons_spellbooks:summon_horse_timer	effect.irons_spellbooks.summon_horse_timer
+effect	irons_spellbooks:summon_swords_timer	effect.irons_spellbooks.summon_swords_timer
+effect	irons_spellbooks:thunderstorm	Thunderstorm
+effect	irons_spellbooks:true_invisibility	True Invisibility
+effect	irons_spellbooks:vex_timer	effect.irons_spellbooks.vex_timer
+effect	irons_spellbooks:vigor	Vigor
+effect	irons_spellbooks:volt_strike	effect.irons_spellbooks.volt_strike
+entity	irons_spellbooks:apothecarist	Apothecarist	monster, health 60, damage 3	placed in irons_spellbooks:mangrove_hut	loot irons_spellbooks:entities/apothecarist
+entity	irons_spellbooks:archevoker	Archevoker	monster, health 60, damage 3	placed in irons_spellbooks:evoker_fort/tower	loot irons_spellbooks:entities/archevoker
+entity	irons_spellbooks:catacombs_zombie	Catacombs Zombie	monster, health 20, damage 3, armor 2	structure spawns irons_spellbooks:catacombs; placed in irons_spellbooks:catacombs/hallway/hallway_straight_2, irons_spellbooks:catacombs/hallway/hallway_tee_1, irons_spellbooks:catacombs/hallway/hallway_turn_1 (+11)
+entity	irons_spellbooks:citadel_keeper	Ancient Knight	monster, health 60, damage 10	placed in irons_spellbooks:battleground/origin, irons_spellbooks:citadel/citadel, irons_spellbooks:citadel/rampart/decoration/rampart/spawner (+1)	loot irons_spellbooks:entities/citadel_keeper
+entity	irons_spellbooks:cryomancer	Cryomancer	monster, health 60, damage 3	placed in irons_spellbooks:mountain_tower	loot irons_spellbooks:entities/cryomancer
+entity	irons_spellbooks:cultist	Cultist	monster, health 60, damage 3		loot irons_spellbooks:entities/cultist
+entity	irons_spellbooks:cursed_armor_stand	Cursed Armor Stand	monster, health 60, damage 3	placed in irons_spellbooks:catacombs/throne_room/throne_armor_stand, irons_spellbooks:citadel/armor_stands/default/flamberge, irons_spellbooks:citadel/armor_stands/default/heavy (+10)
+entity	irons_spellbooks:dead_king	The Dead King	monster, health 500, damage 10, armor 15		loot irons_spellbooks:entities/dead_king
+entity	irons_spellbooks:dead_king_corpse	Skeleton	misc, health 500, damage 10, armor 15	placed in irons_spellbooks:catacombs/catacombs_origin
+entity	irons_spellbooks:debug_wizard	Debug Wizard	monster, health 30, damage 3
+entity	irons_spellbooks:fire_boss	Echo of Tyros, First Flamebearer	monster, health 1000, damage 10, armor 15		loot irons_spellbooks:entities/fire_boss
+entity	irons_spellbooks:firefly_swarm	Firefly Swarm	misc, health 20, damage 3
+entity	irons_spellbooks:frozen_humanoid	Frozen	misc, health 1	placed in irons_spellbooks:ice_spider_den/cavern/cavern_extension/frozen_pig
+entity	irons_spellbooks:ice_spider	Ice Spider	monster, health 50, damage 8, armor 20		loot irons_spellbooks:entities/ice_spider
+entity	irons_spellbooks:magehunter_vindicator	Magehunter Vindicator	monster, health 24, damage 5	placed in irons_spellbooks:evoker_fort/tower
+entity	irons_spellbooks:necromancer	Necromancer	monster, health 25, damage 3	spawns in 295 biomes: ars_elemental:blazing_forest, ars_elemental:cascading_forest, ars_elemental:flashing_forest (+292); structure spawns irons_spellbooks:catacombs; placed in irons_spellbooks:catacombs/room/balcony	loot irons_spellbooks:entities/necromancer
+entity	irons_spellbooks:priest	Priest	creature, health 60, damage 3	placed in compatstructures/compats/irons_spellbooks:bamboo_holy, compatstructures/compats/irons_spellbooks:magic_swamp_village/swamp_village_house_cartograophy, compatstructures/compats/irons_spellbooks:magic_swamp_village/swamp_village_house_cook (+18)	loot irons_spellbooks:entities/priest
+entity	irons_spellbooks:pyromancer	Pyromancer	monster, health 60, damage 3	placed in compatstructures/compats/irons_spellbooks:fire_mud, irons_spellbooks:pyromancer_tower/basement	loot irons_spellbooks:entities/pyromancer
+entity	irons_spellbooks:root	Root	misc, health 20
+entity	irons_spellbooks:scapegoat	entity.irons_spellbooks.scapegoat	misc, health 1
+entity	irons_spellbooks:sculk_tentacle	Sculk Tentacle	misc, health 20
+entity	irons_spellbooks:spectral_hammer	Spectral Hammer	misc, health 20	placed in irons_spellbooks:catacombs/throne_room/vault_block
+entity	irons_spellbooks:spectral_steed	Spectral Steed	creature, health 15
+entity	irons_spellbooks:summoned_claymore	Summoned Claymore	misc, health 40, damage 8
+entity	irons_spellbooks:summoned_polar_bear	Summoned Polar Bear	creature, health 30, damage 6
+entity	irons_spellbooks:summoned_rapier	Summoned Rapier	misc, health 15, damage 3
+entity	irons_spellbooks:summoned_skeleton	Summoned Skeleton	misc, health 20, damage 2
+entity	irons_spellbooks:summoned_sword	Summoned Sword	misc, health 25, damage 5
+entity	irons_spellbooks:summoned_vex	Summoned Vex	creature, health 14, damage 4
+entity	irons_spellbooks:summoned_zombie	Summoned Zombie	misc, health 20, damage 3, armor 2
+entity	irons_spellbooks:wisp	Wisp	misc, health 20, damage 3
+entity-other	irons_spellbooks:acid_orb	Acid Orb	misc
+entity-other	irons_spellbooks:arcane_shackle	Arcane Shackle	misc
+entity-other	irons_spellbooks:arrow_volley	Arrow Volley	misc
+entity-other	irons_spellbooks:ball_lightning	Ball Lightning	misc
+entity-other	irons_spellbooks:black_hole	Black Hole	misc
+entity-other	irons_spellbooks:blizzard_aoe	Blizzard	misc
+entity-other	irons_spellbooks:blood_needle	Blood Needle	misc
+entity-other	irons_spellbooks:blood_slash	Blood Slash	misc
+entity-other	irons_spellbooks:chain_lightning	Chain Lightning	misc
+entity-other	irons_spellbooks:comet	Comet	misc
+entity-other	irons_spellbooks:cone_of_cold	Cone of Cold	misc
+entity-other	irons_spellbooks:creeper_head	Creeper Head	misc
+entity-other	irons_spellbooks:dead_king_soul	Dead King Soul	misc
+entity-other	irons_spellbooks:devour_jaw	Devour Jaw	misc
+entity-other	irons_spellbooks:dragon_breath	Dragon Breath	misc
+entity-other	irons_spellbooks:dragon_breath_pool	Dragon Breath	misc
+entity-other	irons_spellbooks:earthquake_aoe	Earthquake	misc
+entity-other	irons_spellbooks:echoing_arrow	Echoing Arrow	misc
+entity-other	irons_spellbooks:echoing_strike	Echoing Strike	misc
+entity-other	irons_spellbooks:echoing_sword	Echoing Strike	misc
+entity-other	irons_spellbooks:eldritch_blast	Eldritch Blast	misc
+entity-other	irons_spellbooks:electrocute	Electrocute	misc
+entity-other	irons_spellbooks:ender_chain	Ender Chain	misc
+entity-other	irons_spellbooks:fang_swirl	Fang Swirl	misc
+entity-other	irons_spellbooks:fiery_dagger	Fiery Dagger	misc
+entity-other	irons_spellbooks:fire_arrow	Fire Arrow	misc
+entity-other	irons_spellbooks:fire_breath	Fire Breath	misc
+entity-other	irons_spellbooks:fire_eruption	Fire Eruption	misc
+entity-other	irons_spellbooks:fire_field	Fiery Field	misc
+entity-other	irons_spellbooks:fireball	Large Fireball	misc
+entity-other	irons_spellbooks:firebolt	Firebolt	misc
+entity-other	irons_spellbooks:frost_field	Frost Field	misc
+entity-other	irons_spellbooks:guiding_bolt	Guiding Bolt	misc
+entity-other	irons_spellbooks:gust	Gust	misc
+entity-other	irons_spellbooks:healing_aoe	Healing Aoe	misc
+entity-other	irons_spellbooks:ice_block_projectile	Iceologer Block	misc
+entity-other	irons_spellbooks:ice_spike	Ice Spike	misc
+entity-other	irons_spellbooks:ice_tomb	Ice Tomb	misc
+entity-other	irons_spellbooks:icicle	Icicle	misc
+entity-other	irons_spellbooks:lightning_lance	Lightning Lance	misc
+entity-other	irons_spellbooks:lightning_strike	Lightning Strike	misc
+entity-other	irons_spellbooks:magic_arrow	Magic Arrow	misc
+entity-other	irons_spellbooks:magic_missile	Magic Missile	misc
+entity-other	irons_spellbooks:magma_ball	Magma Bomb	misc
+entity-other	irons_spellbooks:ominous_fire_orb	Ominous Fire Orb	misc
+entity-other	irons_spellbooks:poison_arrow	Poison Arrow	misc
+entity-other	irons_spellbooks:poison_breath	Poison Breath	misc
+entity-other	irons_spellbooks:poison_cloud	Poison Cloud	misc
+entity-other	irons_spellbooks:poison_splash	Poison Splash	misc
+entity-other	irons_spellbooks:portal	Portal	misc
+entity-other	irons_spellbooks:ray_of_frost	Ray of Frost	misc
+entity-other	irons_spellbooks:shield	Shield	misc
+entity-other	irons_spellbooks:small_fireball	Small Fireball	misc
+entity-other	irons_spellbooks:small_magic_arrow	Magic Arrow	misc
+entity-other	irons_spellbooks:snowball	Snowball	misc
+entity-other	irons_spellbooks:spear	Spear	misc
+entity-other	irons_spellbooks:stomp_aoe	Stomp	misc
+entity-other	irons_spellbooks:sunbeam	Sunbeam	misc
+entity-other	irons_spellbooks:target_area	Target Area	misc
+entity-other	irons_spellbooks:thrown_item	Thrown Item	misc
+entity-other	irons_spellbooks:thunderstep_orb	Thunderstep	misc
+entity-other	irons_spellbooks:undead_rift	Undead Rift	misc
+entity-other	irons_spellbooks:visual_falling_block	Falling Block	misc
+entity-other	irons_spellbooks:wall_of_fire	Wall of Fire	misc
+entity-other	irons_spellbooks:wither_skull	Wither Skull	misc
+item	irons_spellbooks:affinity_ring	Ring of No Affinity		recipe crafting_shaped×1, create:sequenced_assembly×1 [irons_spellbooks:affinity_ring (+1)]; loot irons_spellbooks:chests/mountain_tower/ice_barrel, irons_spellbooks:chests/pyromancer_tower/burnt_chest, irons_spellbooks:magic_items/basic_curios (+2)
+item	irons_spellbooks:alchemist_cauldron	Alchemist Cauldron		recipe crafting_shaped×1, create:sequenced_assembly×1 [irons_spellbooks:alchemist_cauldron (+1)]; mined irons_spellbooks:alchemist_cauldron
+item	irons_spellbooks:amethyst_rapier	Amethyst Rapier	durability 2031, attack_damage +7 mainhand, attack_speed -1.7 mainhand, epicfight_poise:poise_damage +50 mainhand, epicfight_poise:stance_damage +4 mainhand	recipe crafting_shaped×1, create:sequenced_assembly×1 [irons_spellbooks:amethyst_rapier (+1)]
+item	irons_spellbooks:amethyst_resonance_charm	Amethyst Resonance Charm		recipe crafting_shaped×1, create:sequenced_assembly×1 [irons_spellbooks:amethyst_resonance_charm (+1)]
+item	irons_spellbooks:ancient_knowledge_fragment	Ancient Knowledge Fragment		recipe create:crushing×1, create:sequenced_assembly×1 [irons_spellbooks:crushing/ancient_knowledge_fragment (+1)]; loot alshanex_familiars:chests/origin_island/research, hazennstuff:loot_bags/tyros_loot_bag, irons_spellbooks:chests/additional_ancient_city_loot (+8)	4: irons_spellbooks:citadel_map, irons_spellbooks:eldritch_manuscript (+2)
+item	irons_spellbooks:apothecarist_spawn_egg	Apothecarist Spawn Egg
+item	irons_spellbooks:arcane_anvil	Arcane Anvil		recipe crafting_shaped×1, create:sequenced_assembly×1 [irons_spellbooks:arcane_anvil (+1)]; mined irons_spellbooks:arcane_anvil
+item	irons_spellbooks:arcane_essence	Arcane Essence		recipe ars_unification:cut×1, create:compacting×1, create:filling×4, create:mixing×1 (+3) [ars_unification:cut/farmers_spell/cutting/wheat_book (+9)]; loot alshanex_familiars:archaeology/origin_island, alshanex_familiars:chests/hunter_campsite/generic, alshanex_familiars:chests/origin_island/research (+83)	173: alshanex_familiars:familiar_boots, alshanex_familiars:familiar_chestplate (+171)
+item	irons_spellbooks:arcane_ingot	Arcane Ingot		recipe crafting_shaped×1, crafting_shapeless×2, create:filling×1, create:sequenced_assembly×7 [create_wizardry:arcane_ingot_from_arcane_block (+10)]; loot alshanex_familiars:chests/origin_island/workshop/rings, eclipse_arcana:chests/structures/containment_site_secret, eclipse_arcana:chests/structures/containment_site_vault (+17)	58: advanced_ae:eaelargeappupgrade, advanced_ae:smallappupgrade (+56)
+item	irons_spellbooks:arcane_rune	Arcane Rune		recipe crafting_shaped×1, create:filling×1 [irons_spellbooks:arcane_rune (+1)]	37: alshanex_familiars:ritual_automator, alshanex_familiars:ritual_recipes/archmage_shard (+35)
+item	irons_spellbooks:archevoker_boots	Archevoker Boots	durability 481, armor +3 feet, armor_toughness +0 feet, irons_spellbooks:max_mana +125 feet, irons_spellbooks:evocation_spell_power +10% feet, irons_spellbooks:spell_power +5% feet, epicfight:stamina -0.75 feet, epicfight_poise:poise +12 feet	recipe crafting_shapeless×1, create:deploying×1, create:sequenced_assembly×1, smithing_transform×2 [hazennstuff:smithing/school_conversion/evocation/archevoker_boots (+4)]	4: hazennstuff:crafting/armor/alchemist_supreme/alchemist_supreme_boots, hazennstuff:smithing/spectral_spelunker_armor/spectral_spelunker_boots (+2)
+item	irons_spellbooks:archevoker_chestplate	Archevoker Coat	durability 592, armor +8 chest, armor_toughness +0 chest, irons_spellbooks:max_mana +125 chest, irons_spellbooks:evocation_spell_power +10% chest, irons_spellbooks:spell_power +5% chest, epicfight:stamina -2.25 chest, epicfight_poise:poise +32 chest	recipe crafting_shapeless×1, create:deploying×1, smithing_transform×2 [hazennstuff:smithing/school_conversion/evocation/archevoker_chestplate (+3)]	2: hazennstuff:crafting/armor/alchemist_supreme/alchemist_supreme_chestplate, hazennstuff:smithing/spectral_spelunker_armor/spectral_spelunker_chestplate
+item	irons_spellbooks:archevoker_helmet	Archevoker Hat	durability 407, armor +3 head, armor_toughness +0 head, irons_spellbooks:max_mana +125 head, irons_spellbooks:evocation_spell_power +10% head, irons_spellbooks:spell_power +5% head, epicfight:stamina -0.75 head, epicfight_poise:poise +12 head	recipe crafting_shapeless×1, create:deploying×1, smithing_transform×2 [hazennstuff:smithing/school_conversion/evocation/archevoker_helmet (+3)]	2: hazennstuff:crafting/armor/alchemist_supreme/alchemist_supreme_helmet, hazennstuff:smithing/spectral_spelunker_armor/spectral_spelunker_helmet
+item	irons_spellbooks:archevoker_leggings	Archevoker Leggings	durability 555, armor +6 legs, armor_toughness +0 legs, irons_spellbooks:max_mana +125 legs, irons_spellbooks:evocation_spell_power +10% legs, irons_spellbooks:spell_power +5% legs, epicfight:stamina -2.25 legs, epicfight_poise:poise +24 legs	recipe crafting_shapeless×1, create:deploying×1, smithing_transform×2 [hazennstuff:smithing/school_conversion/evocation/archevoker_leggings (+3)]	2: hazennstuff:crafting/armor/alchemist_supreme/alchemist_supreme_leggings, hazennstuff:smithing/spectral_spelunker_armor/spectral_spelunker_leggings
+item	irons_spellbooks:archevoker_logbook_translated	Archevoker's Logbook
+item	irons_spellbooks:archevoker_logbook_untranslated	Archevoker's Logbook
+item	irons_spellbooks:archevoker_spawn_egg	Archevoker Spawn Egg
+item	irons_spellbooks:armor_pile	Armor Pile		recipe create:sequenced_assembly×1 [irons_spellbooks:sequenced_assembly/armor_pile]
+item	irons_spellbooks:artificer_cane	Artificer's Cane	attack_damage +3 mainhand, attack_speed -3 mainhand, irons_spellbooks:spell_power +10% mainhand, irons_spellbooks:cast_time_reduction +10% mainhand, irons_spellbooks:cooldown_reduction +10% mainhand, epicfight:stamina -3 mainhand, epicfight_poise:poise_damage +200 mainhand	recipe crafting_shaped×1, create:sequenced_assembly×1 [irons_spellbooks:artificer_cane (+1)]; loot alshanex_familiars:chests/origin_island/workshop/stone	8: create_spellbook:devices/arcane_casting_arm, hazennstuff:crafting/staves/ceaseless_void (+6)
+item	irons_spellbooks:autoloader_crossbow	Autoloader Crossbow	durability 465	recipe create:mechanical_crafting×1 [irons_spellbooks:autoloader_crossbow]; loot irons_spellbooks:chests/trial_chambers/additional_ominous_vault_loot
+item	irons_spellbooks:betrayer_signet	Signet of the Betrayer		recipe create:sequenced_assembly×1 [irons_spellbooks:sequenced_assembly/betrayer_signet]; loot irons_spellbooks:entities/fire_boss
+item	irons_spellbooks:blank_rune	Blank Runestone		recipe crafting_shaped×2, crafting_shapeless×1, create:sequenced_assembly×2 [cataclysm_spellbosses:blank_rune (+4)]; loot alshanex_familiars:chests/origin_island/workshop/stone, eclipse_arcana:chests/structures/containment_site_vault, eclipse_arcana:chests/structures/event_horizon_vault (+31)	53: cataclysm_spellbosses:defense_rune, create_spellbook:sequenced_assembly/arcane_mechanism (+51)
+item	irons_spellbooks:blaze_spell_book	Blaze Instruction Manual		recipe create:sequenced_assembly×1 [irons_spellbooks:sequenced_assembly/blaze_spell_book]; loot irons_spellbooks:entities/additional_blaze_loot
+item	irons_spellbooks:blood_rune	Blood Rune		recipe crafting_shaped×1, create:filling×1 [irons_spellbooks:blood_rune (+1)]	24: alshanex_familiars:ritual_recipes/necromancer_shard, hazennstuff:crafting/armor/flesh_mass/flesh_mass_boots (+22)
+item	irons_spellbooks:blood_staff	The Blood Staff	attack_damage +7 mainhand, attack_speed -3 mainhand, irons_spellbooks:blood_spell_power +15% mainhand, irons_spellbooks:summon_damage +10% mainhand, irons_spellbooks:spell_power +5% mainhand, epicfight:stamina -3 mainhand, epicfight_poise:poise_damage +200 mainhand	loot irons_spellbooks:entities/dead_king
+item	irons_spellbooks:blood_upgrade_orb	Blood Upgrade Orb		recipe crafting_shaped×1, create:mixing×1 [irons_spellbooks:blood_upgrade_orb (+1)]
+item	irons_spellbooks:blood_vial	Blood Vial		recipe create:filling×2, irons_spellbooks:alchemist_cauldron_empty×1 [irons_spellbooks:alchemist_cauldron/empty_blood_vial (+2)]; loot irons_spellbooks:chests/catacombs/dead_king_vault, irons_spellbooks:magic_items/all_focuses, twilight_spellbooks:entities/additional_lich_loot	7: alshanex_familiars:ritual_recipes/necromancer_shard, farmers_spell:alchemist_cooking/blood_tofu (+5)
+item	irons_spellbooks:bloody_vellum	Bloody Vellum		recipe create:filling×1, irons_spellbooks:alchemist_cauldron_brew×1 [irons_spellbooks:alchemist_cauldron/soak_bloody_vellum (+1)]	8: hazennstuff:smithing/armor/the_wither/the_wither_boots, hazennstuff:smithing/armor/the_wither/the_wither_chestplate (+6)
+item	irons_spellbooks:bone_key	Bone Key		loot irons_spellbooks:entities/dead_king_per_player
+item	irons_spellbooks:bone_vault	Bone Vault
+item	irons_spellbooks:book_stack	Book Stack		recipe crafting_shaped×1, create:deploying×1 [irons_spellbooks:book_stack (+1)]; mined irons_spellbooks:book_stack
+item	irons_spellbooks:boreal_blade	Boreal Blade	durability 2031, attack_damage +15 mainhand, attack_speed -3.1 mainhand, epicfight:stamina -3 mainhand, epicfight_poise:poise_damage +200 mainhand, epicfight_poise:stance_damage +10 mainhand	recipe crafting_shaped×1, create:sequenced_assembly×1 [irons_spellbooks:boreal_blade (+1)]
+item	irons_spellbooks:brazier	Brazier		recipe crafting_shaped×1, create:deploying×1 [irons_spellbooks:brazier (+1)]; mined irons_spellbooks:brazier
+item	irons_spellbooks:brazier_soul	Soul Brazier		recipe crafting_shaped×1, create:deploying×1 [irons_spellbooks:brazier_soul (+1)]; mined irons_spellbooks:brazier_soul
+item	irons_spellbooks:cast_time_ring	Ring of Expediency		recipe crafting_shaped×1, create:sequenced_assembly×1 [irons_spellbooks:cast_time_ring (+1)]; loot irons_spellbooks:magic_items/basic_curios	1: hazennstuff:smithing/weapons/ring_of_efficiency
+item	irons_spellbooks:chained_book	Chained Book		loot irons_spellbooks:chests/citadel/citadel_bookshelf	1: hazennstuff:crafting/curios/golden_shower
+item	irons_spellbooks:chronicle	The Chronicle		recipe crafting_shapeless×1 [irons_spellbooks:chronicle]
+item	irons_spellbooks:cinder_essence	Cinder Essence		recipe create:mixing×2, create:sequenced_assembly×1 [create_spellbook:sequenced_assembly/cinder_essence (+2)]; loot alshanex_familiars:chests/graveyard/treasure, irons_spellbooks:chests/battleground/burial_loot, irons_spellbooks:chests/citadel/spawner_reward (+3)	24: alshanex_familiars:ritual_recipes/magic_power_tier_2, alshanex_familiars:ritual_recipes/magic_resist_tier_2 (+22)
+item	irons_spellbooks:cinderous_soul_rune	Cinderous Soul Rune		recipe create:mechanical_crafting×1 [irons_spellbooks:cinderous_soul_rune]
+item	irons_spellbooks:cinderous_soulcaller	Cinderous Soulcaller		recipe crafting_shaped×1, create:sequenced_assembly×1, create_spellbook:arcane_processing×1 [create_spellbook:arcane_processing/cinderous_soulcaller (+2)]	1: hazennstuff:crafting/staves/soulcalling_scepter
+item	irons_spellbooks:cinderous_vault	Cinderous Vault
+item	irons_spellbooks:claymore	Claymore	durability 1000, attack_damage +9 mainhand, attack_speed -2.7 mainhand, epicfight:stamina -1.5 mainhand, epicfight_poise:poise_damage +150 mainhand, epicfight_poise:stance_damage +8 mainhand
+item	irons_spellbooks:common_ink	Common Ink		recipe create:emptying×2, create:filling×2, create:mixing×2, createdieselgenerators:distillation×2 (+1) [create_spellbook:distillation/refined_arcane_fuel (+8)]; loot eclipse_arcana:chests/structures/containment_site_storage, eclipse_arcana:chests/structures/containment_site_vault, eclipse_arcana:chests/structures/event_horizon_storage (+18)	13: create_spellbook:bulk_fermenting/uncommon_ink, irons_spellbooks:alchemist_cauldron/brew_uncommon_ink (+11)
+item	irons_spellbooks:concentration_amulet	Amulet of Concentration		recipe crafting_shaped×1, create:sequenced_assembly×1 [irons_spellbooks:concentration_amulet (+1)]; loot irons_spellbooks:magic_items/basic_curios
+item	irons_spellbooks:conjurers_talisman	Conjurer's Talisman		recipe crafting_shaped×1, create:sequenced_assembly×2 [irons_spellbooks:conjurers_talisman (+2)]; loot irons_spellbooks:magic_items/basic_curios	3: irons_spellbooks:greater_conjurers_talisman, irons_spellbooks:sequenced_assembly/greater_conjurers_talisman (+1)
+item	irons_spellbooks:cooked_ice_spider_egg	Cooked Ice Spider Egg		recipe campfire_cooking×1, smelting×1, smoking×1 [irons_spellbooks:cooked_ice_spider_egg_from_campfire_cooking (+2)]
+item	irons_spellbooks:cooldown_ring	Ring of Recovery		recipe crafting_shaped×1, create:sequenced_assembly×1 [irons_spellbooks:cooldown_ring (+1)]; loot irons_spellbooks:magic_items/basic_curios	1: hazennstuff:smithing/weapons/ring_of_efficiency
+item	irons_spellbooks:cooldown_rune	Recovery Rune		recipe crafting_shaped×1, create:mixing×1 [irons_spellbooks:cooldown_rune (+1)]	3: alshanex_familiars:ritual_automator, irons_spellbooks:cooldown_upgrade_orb (+1)
+item	irons_spellbooks:cooldown_upgrade_orb	Cooldown Upgrade Orb		recipe crafting_shaped×1, create:mixing×1 [irons_spellbooks:cooldown_upgrade_orb (+1)]; loot eclipse_arcana:chests/structures/containment_site_secret, eclipse_arcana:chests/structures/event_horizon_secret, eclipse_arcana:chests/structures/gilded_ace_secret (+6)
+item	irons_spellbooks:copper_spell_book	Flimsy Journal		recipe crafting_shaped×1, create:sequenced_assembly×1 [irons_spellbooks:copper_spell_book (+1)]
+item	irons_spellbooks:cryomancer_boots	Cryomancer Boots	durability 481, armor +3 feet, armor_toughness +0 feet, irons_spellbooks:max_mana +125 feet, irons_spellbooks:ice_spell_power +10% feet, irons_spellbooks:spell_power +5% feet, epicfight:stamina -0.75 feet, epicfight_poise:poise +12 feet	recipe crafting_shapeless×1, create:deploying×1, smithing_transform×2 [hazennstuff:smithing/school_conversion/ice/cryomancer_boots (+3)]	2: hazennstuff:crafting/armor/cryogenic_ruler/cryogenic_ruler_boots, hazennstuff:smithing/armor/herta_puppet/herta_puppet_boots
+item	irons_spellbooks:cryomancer_chestplate	Cryomancer Coat	durability 592, armor +8 chest, armor_toughness +0 chest, irons_spellbooks:max_mana +125 chest, irons_spellbooks:ice_spell_power +10% chest, irons_spellbooks:spell_power +5% chest, epicfight:stamina -2.25 chest, epicfight_poise:poise +32 chest	recipe crafting_shapeless×1, create:deploying×1, smithing_transform×2 [hazennstuff:smithing/school_conversion/ice/cryomancer_chestplate (+3)]	2: hazennstuff:crafting/armor/cryogenic_ruler/cryogenic_ruler_chestplate, hazennstuff:smithing/armor/herta_puppet/herta_puppet_chestplate
+item	irons_spellbooks:cryomancer_helmet	Cryomancer Hood	durability 407, armor +3 head, armor_toughness +0 head, irons_spellbooks:max_mana +125 head, irons_spellbooks:ice_spell_power +10% head, irons_spellbooks:spell_power +5% head, epicfight:stamina -0.75 head, epicfight_poise:poise +12 head	recipe crafting_shapeless×1, create:deploying×1, smithing_transform×2 [hazennstuff:smithing/school_conversion/ice/cryomancer_helmet (+3)]	2: hazennstuff:crafting/armor/cryogenic_ruler/cryogenic_ruler_helmet, hazennstuff:smithing/armor/herta_puppet/herta_puppet_helmet
+item	irons_spellbooks:cryomancer_leggings	Cryomancer Leggings	durability 555, armor +6 legs, armor_toughness +0 legs, irons_spellbooks:max_mana +125 legs, irons_spellbooks:ice_spell_power +10% legs, irons_spellbooks:spell_power +5% legs, epicfight:stamina -2.25 legs, epicfight_poise:poise +24 legs	recipe crafting_shapeless×1, create:deploying×1, smithing_transform×2 [hazennstuff:smithing/school_conversion/ice/cryomancer_leggings (+3)]	2: hazennstuff:crafting/armor/cryogenic_ruler/cryogenic_ruler_leggings, hazennstuff:smithing/armor/herta_puppet/herta_puppet_leggings
+item	irons_spellbooks:cryomancer_spawn_egg	Cryomancer Spawn Egg
+item	irons_spellbooks:cultist_boots	Cultist Boots	durability 481, armor +3 feet, armor_toughness +0 feet, irons_spellbooks:max_mana +125 feet, irons_spellbooks:blood_spell_power +10% feet, irons_spellbooks:spell_power +5% feet, epicfight:stamina -0.75 feet, epicfight_poise:poise +12 feet	recipe crafting_shapeless×1, create:deploying×1, smithing_transform×2 [hazennstuff:smithing/school_conversion/blood/cultist_boots (+3)]	1: hazennstuff:crafting/armor/flesh_mass/flesh_mass_boots
+item	irons_spellbooks:cultist_chestplate	Cultist Armor	durability 592, armor +8 chest, armor_toughness +0 chest, irons_spellbooks:max_mana +125 chest, irons_spellbooks:blood_spell_power +10% chest, irons_spellbooks:spell_power +5% chest, epicfight:stamina -2.25 chest, epicfight_poise:poise +32 chest	recipe crafting_shapeless×1, create:deploying×1, smithing_transform×2 [hazennstuff:smithing/school_conversion/blood/cultist_chestplate (+3)]	1: hazennstuff:crafting/armor/flesh_mass/flesh_mass_chestplate
+item	irons_spellbooks:cultist_helmet	Cultist Hood	durability 407, armor +3 head, armor_toughness +0 head, irons_spellbooks:max_mana +125 head, irons_spellbooks:blood_spell_power +10% head, irons_spellbooks:spell_power +5% head, epicfight:stamina -0.75 head, epicfight_poise:poise +12 head	recipe crafting_shapeless×1, create:deploying×1, smithing_transform×2 [hazennstuff:smithing/school_conversion/blood/cultist_helmet (+3)]	1: hazennstuff:crafting/armor/flesh_mass/flesh_mass_helmet
+item	irons_spellbooks:cultist_leggings	Cultist Leggings	durability 555, armor +6 legs, armor_toughness +0 legs, irons_spellbooks:max_mana +125 legs, irons_spellbooks:blood_spell_power +10% legs, irons_spellbooks:spell_power +5% legs, epicfight:stamina -2.25 legs, epicfight_poise:poise +24 legs	recipe crafting_shapeless×1, create:deploying×1, smithing_transform×2 [hazennstuff:smithing/school_conversion/blood/cultist_leggings (+3)]	1: hazennstuff:crafting/armor/flesh_mass/flesh_mass_leggings
+item	irons_spellbooks:cursed_doll_spell_book	Vampiric Spell Book		recipe crafting_shaped×1, create:sequenced_assembly×1 [irons_spellbooks:cursed_doll_spell_book (+1)]
+item	irons_spellbooks:dead_king_corpse_spawn_egg	Dead King Corpse Spawn Egg
+item	irons_spellbooks:dead_king_phylactery	Dead King Phylactery		recipe crafting_shaped×1 [irons_spellbooks:dead_king_phylactery]
+item	irons_spellbooks:dead_king_phylactery_shard	Dead King Phylactery Shard		loot irons_spellbooks:chests/catacombs/dead_king_vault, irons_spellbooks:spawners/catacombs/ominous_zombie_spawner, irons_spellbooks:spawners/catacombs/regular_zombie_spawner	1: irons_spellbooks:dead_king_phylactery
+item	irons_spellbooks:decrepit_key	Decrepit Key		loot irons_spellbooks:entities/fire_boss_per_player	1: hazennstuff:crafting/loot_bags/tyros_loot_bag
+item	irons_spellbooks:decrepit_scythe	Decrepit Scythe	durability 1000, attack_damage +10 mainhand, attack_speed -2.6 mainhand, epicfight_poise:poise_damage +110 mainhand, epicfight_poise:stance_damage +6 mainhand	recipe create:sequenced_assembly×1 [irons_spellbooks:sequenced_assembly/hellrazor]; loot irons_spellbooks:entities/fire_boss	2: irons_spellbooks:decrepit_scythe_repair, irons_spellbooks:sequenced_assembly/hellrazor
+item	irons_spellbooks:deepslate_mithril_ore	Deepslate Mithril Ore		mined irons_spellbooks:deepslate_mithril_ore	7: ars_unification:crush/oritech/pulverizer/compat/ironsspellbooks/rawmithril, irons_spellbooks:crushing/deepslate_mithril_ore (+5)
+item	irons_spellbooks:diamond_spell_book	Enchanted Spell Book		recipe crafting_shaped×1, create:sequenced_assembly×1 [irons_spellbooks:diamond_spell_book (+1)]	11: alshanex_familiars:familiar_spellbook, eclipse_arcana:atomic_spell_book (+9)
+item	irons_spellbooks:disc_fragment_flame_still_burns	Disc Fragment		loot hazennstuff:loot_bags/tyros_loot_bag, irons_spellbooks:chests/citadel/citadel_bookshelf, irons_spellbooks:chests/citadel/citadel_vault	1: irons_spellbooks:music_disc_flame_still_burns
+item	irons_spellbooks:divine_pearl	Divine Pearl		recipe crafting_shapeless×1 [irons_spellbooks:divine_pearl]; loot irons_spellbooks:chests/priest_house, irons_spellbooks:magic_items/all_focuses	15: alshanex_familiars:ritual_recipes/truth_mirror, farmers_spell:gospel (+13)
+item	irons_spellbooks:divine_soulshard	Divine Soulshard		loot irons_spellbooks:entities/fire_boss	16: alshanex_familiars:ritual_recipes/magic_power_tier_3, alshanex_familiars:ritual_recipes/magic_resist_tier_3 (+14)
+item	irons_spellbooks:dragonskin	Dragonskin		recipe create:sequenced_assembly×1 [irons_spellbooks:sequenced_assembly/dragonskin]; loot irons_spellbooks:entities/additional_dragon_loot	10: alshanex_familiars:health_tier_3, alshanex_familiars:ritual_recipes/dragon_warrior_shard (+8)
+item	irons_spellbooks:dragonskin_spell_book	Dragonskin Spell Book		recipe crafting_shaped×1, create:sequenced_assembly×1 [irons_spellbooks:dragonskin_spell_book (+1)]
+item	irons_spellbooks:druidic_spell_book	Druidic Tome		recipe crafting_shaped×1, create:sequenced_assembly×1 [irons_spellbooks:druidic_spell_book (+1)]	1: alshanex_familiars:ritual_recipes/sculpture_workstation
+item	irons_spellbooks:eldritch_manuscript	Eldritch Manuscript		recipe crafting_shaped×1, create:sequenced_assembly×1 [irons_spellbooks:eldritch_manuscript (+1)]	5: alshanex_familiars:ritual_recipes/scroll_reroll_station, alshanex_familiars:ritual_recipes/summoner_shard (+3)
+item	irons_spellbooks:electromancer_boots	Electromancer Boots	durability 481, armor +3 feet, armor_toughness +0 feet, irons_spellbooks:max_mana +125 feet, irons_spellbooks:lightning_spell_power +10% feet, irons_spellbooks:spell_power +5% feet, epicfight:stamina -0.75 feet, epicfight_poise:poise +12 feet	recipe crafting_shapeless×1, create:deploying×1, smithing_transform×2 [hazennstuff:smithing/school_conversion/lightning/electromancer_boots (+3)]	1: hazennstuff:crafting/armor/thunder_prowler/thunder_prowler_boots
+item	irons_spellbooks:electromancer_chestplate	Electromancer Robe	durability 592, armor +8 chest, armor_toughness +0 chest, irons_spellbooks:max_mana +125 chest, irons_spellbooks:lightning_spell_power +10% chest, irons_spellbooks:spell_power +5% chest, epicfight:stamina -2.25 chest, epicfight_poise:poise +32 chest	recipe crafting_shapeless×1, create:deploying×1, smithing_transform×2 [hazennstuff:smithing/school_conversion/lightning/electromancer_chestplate (+3)]	1: hazennstuff:crafting/armor/thunder_prowler/thunder_prowler_chestplate
+item	irons_spellbooks:electromancer_helmet	Electromancer Hat	durability 407, armor +3 head, armor_toughness +0 head, irons_spellbooks:max_mana +125 head, irons_spellbooks:lightning_spell_power +10% head, irons_spellbooks:spell_power +5% head, epicfight:stamina -0.75 head, epicfight_poise:poise +12 head	recipe crafting_shapeless×1, create:deploying×1, smithing_transform×2 [hazennstuff:smithing/school_conversion/lightning/electromancer_helmet (+3)]	1: hazennstuff:crafting/armor/thunder_prowler/thunder_prowler_helmet
+item	irons_spellbooks:electromancer_leggings	Electromancer Leggings	durability 555, armor +6 legs, armor_toughness +0 legs, irons_spellbooks:max_mana +125 legs, irons_spellbooks:lightning_spell_power +10% legs, irons_spellbooks:spell_power +5% legs, epicfight:stamina -2.25 legs, epicfight_poise:poise +24 legs	recipe crafting_shapeless×1, create:deploying×1, smithing_transform×2 [hazennstuff:smithing/school_conversion/lightning/electromancer_leggings (+3)]	1: hazennstuff:crafting/armor/thunder_prowler/thunder_prowler_leggings
+item	irons_spellbooks:emerald_stoneplate_ring	Emerald Stoneplate Ring		recipe crafting_shaped×1, create:sequenced_assembly×1 [irons_spellbooks:emerald_stoneplate_ring (+1)]; loot irons_spellbooks:magic_items/basic_curios
+item	irons_spellbooks:ender_rune	Ender Rune		recipe crafting_shaped×1, create:mixing×1 [irons_spellbooks:ender_rune (+1)]	25: alshanex_familiars:ritual_automator, alshanex_familiars:ritual_recipes/dragon_warrior_shard (+23)
+item	irons_spellbooks:ender_upgrade_orb	Ender Upgrade Orb		recipe crafting_shaped×1, create:mixing×1 [irons_spellbooks:ender_upgrade_orb (+1)]
+item	irons_spellbooks:energized_core	Energized Core		recipe crafting_shaped×1, create:filling×1 [irons_spellbooks:energized_core (+1)]	6: create_wizardry:channeler, hazennstuff:crafting/curios/energized_core (+4)
+item	irons_spellbooks:epic_ink	Epic Ink		recipe create:emptying×2, create:filling×2, create:mixing×3, createdieselgenerators:bulk_fermenting×1 (+2) [create_spellbook:bulk_fermenting/epic_ink (+9)]; loot eclipse_arcana:chests/structures/containment_site_secret, eclipse_arcana:chests/structures/containment_site_vault, eclipse_arcana:chests/structures/event_horizon_secret (+20)	24: create_spellbook:bulk_fermenting/legendary_ink, irons_spellbooks:alchemist_cauldron/brew_legendary_ink (+22)
+item	irons_spellbooks:evasion_elixir	Evasion Elixir		recipe create:emptying×2, create:filling×2, create:mixing×1, irons_spellbooks:alchemist_cauldron_brew×1 (+1) [irons_spellbooks:alchemist_cauldron/brew_evasion_elixir (+6)]; loot irons_spellbooks:magic_items/random_elixir	11: farmers_spell:alchemist_cooking/evasion_milk, irons_spellbooks:alchemist_cauldron/brew_greater_evasion_elixir (+9)
+item	irons_spellbooks:evocation_rune	Evocation Rune		recipe crafting_shaped×1, create:mixing×1 [irons_spellbooks:evocation_rune (+1)]; loot irons_spellbooks:entities/archevoker	27: alshanex_familiars:ritual_automator, alshanex_familiars:ritual_recipes/scroll_reroll_station (+25)
+item	irons_spellbooks:evocation_upgrade_orb	Evocation Upgrade Orb		recipe crafting_shaped×1, create:mixing×1 [irons_spellbooks:evocation_upgrade_orb (+1)]
+item	irons_spellbooks:evoker_spell_book	Grimoire of Evokation		loot irons_spellbooks:entities/additional_evoker_loot
+item	irons_spellbooks:expulsion_ring	Ring of Expulsion		recipe crafting_shaped×1, create:sequenced_assembly×1 [irons_spellbooks:expulsion_ring (+1)]; loot irons_spellbooks:chests/trial_chambers/additional_ominous_vault_loot
+item	irons_spellbooks:fire_ale	Fire Ale		recipe create:filling×1 [irons_spellbooks:filling/fire_ale]; loot alshanex_familiars:chests/origin_island/workshop/potions, irons_spellbooks:chests/pyromancer_tower/fire_ale_cask, irons_spellbooks:chests/pyromancer_tower/fire_ale_trove (+1)	1: irons_spellbooks:emptying/fire_ale
+item	irons_spellbooks:fire_rune	Fire Rune		recipe crafting_shaped×1, create:mixing×1 [irons_spellbooks:fire_rune (+1)]	33: alshanex_familiars:ritual_recipes/scorcher_shard, hazennstuff:crafting/armor/blazeborne/blazeborne_boots (+31)
+item	irons_spellbooks:fire_upgrade_orb	Fire Upgrade Orb		recipe crafting_shaped×1, create:mixing×1 [irons_spellbooks:fire_upgrade_orb (+1)]
+item	irons_spellbooks:firefly_jar	Firefly Jar		recipe crafting_shaped×1, create:deploying×1 [irons_spellbooks:deploying/firefly_jar (+1)]; mined irons_spellbooks:firefly_jar
+item	irons_spellbooks:fireward_ring	Fireward Ring		recipe crafting_shaped×1, create:sequenced_assembly×1 [irons_spellbooks:fireward_ring (+1)]; loot irons_spellbooks:magic_items/basic_curios
+item	irons_spellbooks:frosted_helve	Frosted Helve		recipe crafting_shaped×1, create:sequenced_assembly×1 [irons_spellbooks:frosted_helve (+1)]	5: hazennstuff:crafting/weapons/frostburn_dagger, hazennstuff:crafting/weapons/ice_pike (+3)
+item	irons_spellbooks:frostward_ring	Frostward Ring		recipe crafting_shaped×2, create:sequenced_assembly×1 [irons_spellbooks:frostward_ring (+2)]; loot irons_spellbooks:chests/mountain_tower/ice_barrel, irons_spellbooks:magic_items/basic_curios
+item	irons_spellbooks:frozen_bone	Frozen Bone		recipe create:filling×1, create:sequenced_assembly×1, create_spellbook:arcane_processing×1 [create_spellbook:arcane_processing/frozen_bone (+2)]; loot irons_spellbooks:chests/ice_spider_den/basement, irons_spellbooks:chests/ice_spider_den/dungeon, irons_spellbooks:chests/ice_spider_den/pot (+4)	8: alshanex_familiars:ritual_recipes/frostling_shard, farmers_spell:permafrost_popsicle (+6)
+item	irons_spellbooks:furled_map	Furled Map		loot alshanex_familiars:chests/origin_island/cartography, irons_spellbooks:chests/citadel/citadel_bookshelf, irons_spellbooks:chests/mountain_tower/mountain_tower
+item	irons_spellbooks:furled_map_ancient	Ancient Furled Map		recipe create:sequenced_assembly×1 [irons_spellbooks:sequenced_assembly/furled_map_ancient]
+item	irons_spellbooks:furled_map_citadel	Ancient Furled Map		recipe crafting_shaped×1 [irons_spellbooks:citadel_map]
+item	irons_spellbooks:furled_map_ice_spider_den	Furled Map		recipe crafting_shaped×1 [irons_spellbooks:spider_den_map]
+item	irons_spellbooks:gold_crown	Iron's Crown	armor +20 head, armor_toughness +20 head, knockback_resistance +20 head, irons_spellbooks:max_mana +9.9e+03 head, irons_spellbooks:cooldown_reduction +90% head, epicfight:stamina -2.25 head, epicfight_poise:poise +15 head
+item	irons_spellbooks:gold_spell_book	Apprentice's Spell Book		recipe crafting_shaped×1, create:sequenced_assembly×1 [irons_spellbooks:gold_spell_book (+1)]
+item	irons_spellbooks:graybeard_staff	Graybeard Staff	attack_damage +2 mainhand, attack_speed -3 mainhand, irons_spellbooks:spell_power +10% mainhand, irons_spellbooks:mana_regen +25% mainhand, epicfight:stamina -3 mainhand, epicfight_poise:poise_damage +200 mainhand, epicfight_poise:stance_damage +10 mainhand	recipe crafting_shaped×1, create:sequenced_assembly×1 [irons_spellbooks:graybeard_staff (+1)]; loot alshanex_familiars:chests/origin_island/workshop/wood	5: hazennstuff:crafting/staves/blossom_of_the_enchantress, hazennstuff:crafting/staves/grimoire_staff (+3)
+item	irons_spellbooks:greater_conjurers_talisman	Greater Conjurer's Talisman		recipe crafting_shaped×1, create:sequenced_assembly×1 [irons_spellbooks:greater_conjurers_talisman (+1)]
+item	irons_spellbooks:greater_evasion_elixir	Greater Evasion Elixir		recipe create:emptying×2, create:filling×2, create:mixing×1, irons_spellbooks:alchemist_cauldron_brew×1 (+1) [irons_spellbooks:alchemist_cauldron/brew_greater_evasion_elixir (+6)]; loot irons_spellbooks:magic_items/random_elixir	6: irons_spellbooks:alchemist_cauldron/empty_greater_evasion_elixir, irons_spellbooks:alchemist_cauldron/fill_greater_evasion_elixir (+4)
+item	irons_spellbooks:greater_healing_potion	Greater Potion of Healing		recipe create:filling×2, irons_spellbooks:alchemist_cauldron_empty×1 [irons_spellbooks:alchemist_cauldron/empty_greater_healing_potion (+2)]; loot alshanex_familiars:chests/origin_island/workshop/potions, irons_spellbooks:magic_items/random_elixir	4: farmers_spell:alchemist_cooking/cleric_heart, irons_spellbooks:alchemist_cauldron/fill_greater_healing_potion (+2)
+item	irons_spellbooks:greater_invisibility_elixir	Greater Invisibility Elixir		recipe create:emptying×2, create:filling×2, create:mixing×1, irons_spellbooks:alchemist_cauldron_brew×1 (+1) [irons_spellbooks:alchemist_cauldron/brew_greater_invisibility_elixir (+6)]; loot irons_spellbooks:magic_items/random_elixir	7: alshanex_familiars:invisibility_curio, irons_spellbooks:alchemist_cauldron/empty_greater_invisibility_elixir (+5)
+item	irons_spellbooks:greater_oakskin_elixir	Greater Oakskin Elixir		recipe create:emptying×2, create:filling×2, create:mixing×1, irons_spellbooks:alchemist_cauldron_brew×1 (+1) [irons_spellbooks:alchemist_cauldron/brew_greater_oakskin_elixir (+6)]; loot irons_spellbooks:magic_items/random_elixir	8: alshanex_familiars:ritual_recipes/druid_shard, alshanex_familiars:statue_curio (+6)
+item	irons_spellbooks:heavy_chain_necklace	Heavy Chain		recipe crafting_shaped×1, create:sequenced_assembly×1 [irons_spellbooks:heavy_chain_necklace (+1)]; loot irons_spellbooks:magic_items/basic_curios
+item	irons_spellbooks:hellrazor	Hellrazor	durability 2031, attack_damage +12 mainhand, attack_speed -2.6 mainhand, epicfight_poise:poise_damage +110 mainhand, epicfight_poise:stance_damage +6 mainhand	recipe create:sequenced_assembly×1, smithing_transform×1 [irons_spellbooks:decrepit_scythe_repair (+1)]	1: hazennstuff:crafting/weapons/ravens_bane
+item	irons_spellbooks:hither_thither_wand	Hither-Thither Wand		recipe create:sequenced_assembly×1 [irons_spellbooks:sequenced_assembly/hither_thither_wand]; loot alshanex_familiars:chests/end_laboratory/treasure
+item	irons_spellbooks:hogskin	Hogskin		recipe create:haunting×1 [irons_spellbooks:haunting/hogskin]; loot irons_spellbooks:entities/additional_hoglin_loot	13: alshanex_familiars:ritual_recipes/hunter_shard, alshanex_familiars:ritual_recipes/magic_power_tier_2 (+11)
+item	irons_spellbooks:holy_rune	Holy Rune		recipe crafting_shaped×1, create:mixing×1 [irons_spellbooks:holy_rune (+1)]	46: hazennstuff:crafting/armor/gabriel_ultrakill/gabriel_ultrakill_boots, hazennstuff:crafting/armor/gabriel_ultrakill/gabriel_ultrakill_chestplate (+44)
+item	irons_spellbooks:holy_upgrade_orb	Holy Upgrade Orb		recipe crafting_shaped×1, create:mixing×1 [irons_spellbooks:holy_upgrade_orb (+1)]
+item	irons_spellbooks:ice_rune	Ice Rune		recipe crafting_shaped×1, create:filling×1, create:mixing×1 [irons_spellbooks:filling/ice_rune (+2)]	32: alshanex_familiars:ritual_recipes/frostling_shard, hazennstuff:crafting/armor/cryogenic_ruler/cryogenic_ruler_boots (+30)
+item	irons_spellbooks:ice_spell_book	Frostbranded Book		recipe crafting_shaped×1, create:sequenced_assembly×1 [irons_spellbooks:ice_spell_book (+1)]	1: twilight_spellbooks:smithing/snow_queen_spell_book_smithing
+item	irons_spellbooks:ice_spider_egg	Ice Spider Egg		recipe create:sequenced_assembly×1 [irons_spellbooks:sequenced_assembly/ice_spider_egg]; mined irons_spellbooks:ice_spider_egg	3: hazennstuff:smelting/cooked_ice_spider_egg, hazennstuff:smoker/cooked_ice_spider_egg_smoker (+1)
+item	irons_spellbooks:ice_spider_spawn_egg	Ice Spider Spawn Egg
+item	irons_spellbooks:ice_staff	Ice Staff	attack_damage +4 mainhand, attack_speed -3 mainhand, irons_spellbooks:ice_spell_power +15% mainhand, irons_spellbooks:mana_regen +25% mainhand, irons_spellbooks:spell_power +5% mainhand, epicfight:stamina -3 mainhand, epicfight_poise:poise_damage +200 mainhand	recipe crafting_shapeless×1, create:deploying×1 [irons_spellbooks:deploying/ice_staff (+1)]	1: twilight_spellbooks:smithing/boreal_staff_smithing
+item	irons_spellbooks:ice_upgrade_orb	Ice Upgrade Orb		recipe crafting_shaped×1, create:mixing×1 [irons_spellbooks:ice_upgrade_orb (+1)]
+item	irons_spellbooks:ice_venom_vial	Ice Venom Vial		recipe create:filling×2, irons_spellbooks:alchemist_cauldron_empty×1 [irons_spellbooks:alchemist_cauldron/empty_ice_venom_vial (+2)]; loot irons_spellbooks:chests/ice_spider_den/basement	9: hazennstuff:smithing/armor/ice_spider/crystal_arachnic_boots, hazennstuff:smithing/armor/ice_spider/crystal_arachnic_chestplate (+7)
+item	irons_spellbooks:icy_fang	Icy Fang		recipe create:filling×1 [irons_spellbooks:filling/icy_fang]; loot irons_spellbooks:entities/ice_spider	6: hazennstuff:smithing/armor/ice_spider/crystal_arachnic_boots, hazennstuff:smithing/armor/ice_spider/crystal_arachnic_chestplate (+4)
+item	irons_spellbooks:infernal_sorcerer_chestplate	Infernal Sorcerer Chestplate	durability 592, armor +8 chest, armor_toughness +0 chest, irons_spellbooks:max_mana +150 chest, irons_spellbooks:spell_power +10% chest, epicfight:stamina -2.25 chest, epicfight_poise:poise +32 chest	recipe crafting_shaped×1, create:sequenced_assembly×1 [irons_spellbooks:infernal_sorcerer_chestplate (+1)]
+item	irons_spellbooks:inscription_table	Inscription Table		recipe crafting_shaped×1, create:sequenced_assembly×1 [irons_spellbooks:inscription_table (+1)]; mined irons_spellbooks:inscription_table
+item	irons_spellbooks:invisibility_elixir	Invisibility Elixir		recipe create:emptying×2, create:filling×2, create:mixing×1, irons_spellbooks:alchemist_cauldron_brew×1 (+1) [irons_spellbooks:alchemist_cauldron/brew_invisibility_elixir (+6)]; loot irons_spellbooks:chests/ice_spider_den/dungeon, irons_spellbooks:magic_items/random_elixir	8: irons_spellbooks:alchemist_cauldron/brew_greater_invisibility_elixir, irons_spellbooks:alchemist_cauldron/empty_invisibility_elixir (+6)
+item	irons_spellbooks:invisibility_ring	Ring of Invisibility		recipe create:sequenced_assembly×1 [irons_spellbooks:sequenced_assembly/invisibility_ring]; loot irons_spellbooks:magic_items/basic_curios	1: alshanex_familiars:invisibility_curio
+item	irons_spellbooks:iron_spell_book	Ironbound Tome		recipe crafting_shaped×1, create:sequenced_assembly×1 [irons_spellbooks:iron_spell_book (+1)]	2: hazennstuff:crafting/curios/energized_core, twilight_spellbooks:fiery_iron_spell_book
+item	irons_spellbooks:keeper_flamberge	Decrepit Flamberge	durability 1000, attack_damage +10 mainhand, attack_speed -2.7 mainhand, armor +4 mainhand, epicfight:stamina -1.5 mainhand, epicfight_poise:poise_damage +150 mainhand, epicfight_poise:stance_damage +8 mainhand	recipe create:sequenced_assembly×2 [irons_spellbooks:sequenced_assembly/keeper_flamberge (+1)]; loot alshanex_familiars:chests/graveyard/treasure, irons_spellbooks:chests/citadel/rampart_chest	2: irons_spellbooks:legionnaire_flamberge_repair, irons_spellbooks:sequenced_assembly/legionnaire_flamberge
+item	irons_spellbooks:keeper_spawn_egg	Ancient Knight Spawn Egg
+item	irons_spellbooks:legendary_ink	Legendary Ink		recipe create:emptying×2, create:filling×2, create:mixing×3, createdieselgenerators:bulk_fermenting×1 (+2) [create_spellbook:bulk_fermenting/legendary_ink (+9)]; loot eclipse_arcana:chests/structures/containment_site_secret, eclipse_arcana:chests/structures/event_horizon_secret, eclipse_arcana:chests/structures/gilded_ace_secret (+9)	36: alshanex_familiars:ritual_recipes/archmage_shard, irons_spellbooks:alchemist_cauldron/empty_legendary_ink (+34)
+item	irons_spellbooks:legendary_spell_book	item.irons_spellbooks.legendary_spell_book
+item	irons_spellbooks:legionnaire_flamberge	Legionnaire Flamberge	durability 2031, attack_damage +10 mainhand, attack_speed -2.5 mainhand, armor +4 mainhand, epicfight_poise:poise_damage +110 mainhand, epicfight_poise:stance_damage +6 mainhand	recipe create:sequenced_assembly×1, smithing_transform×1 [irons_spellbooks:legionnaire_flamberge_repair (+1)]	2: hazennstuff:crafting/weapons/draconic_splitter, hazennstuff:crafting/weapons/warflaming_lance
+item	irons_spellbooks:lesser_spell_slot_upgrade	Lesser Spell Slot Improvement		recipe crafting_shaped×1 [irons_spellbooks:lesser_spell_slot_upgrade]
+item	irons_spellbooks:lightning_bottle	Bottle o' Lightning		recipe create:filling×1, create_spellbook:arcane_processing×1 [create_spellbook:arcane_processing/lightning_bottle (+1)]; loot irons_spellbooks:magic_items/all_focuses, twilight_spellbooks:entities/additional_ur_ghast_loot	10: alshanex_familiars:ritual_recipes/lightning_mage_shard, create_wizardry:channeler (+8)
+item	irons_spellbooks:lightning_rod	Rod o' Lightning	attack_damage +4 mainhand, attack_speed -3 mainhand, irons_spellbooks:lightning_spell_power +15% mainhand, irons_spellbooks:cooldown_reduction +10% mainhand, irons_spellbooks:spell_power +5% mainhand, epicfight:stamina -3 mainhand, epicfight_poise:poise_damage +200 mainhand	recipe create:deploying×1, create:item_application×1 [irons_spellbooks:deploying/lightning_rod (+1)]
+item	irons_spellbooks:lightning_rune	Lightning Rune		recipe crafting_shaped×1, create:filling×1 [irons_spellbooks:filling/lightning_rune (+1)]	25: alshanex_familiars:ritual_recipes/lightning_mage_shard, hazennstuff:crafting/armor/thunder_prowler/thunder_prowler_boots (+23)
+item	irons_spellbooks:lightning_upgrade_orb	Lightning Upgrade Orb		recipe crafting_shaped×1, create:mixing×1 [irons_spellbooks:lightning_upgrade_orb (+1)]
+item	irons_spellbooks:lurker_ring	Ring of the Lurker
+item	irons_spellbooks:magehunter	Magehunter	durability 1561, attack_damage +6 mainhand, attack_speed -2.4 mainhand, irons_spellbooks:spell_resist +15% mainhand, epicfight_poise:poise_damage +110 mainhand, epicfight_poise:stance_damage +6 mainhand	recipe create:sequenced_assembly×1 [irons_spellbooks:sequenced_assembly/magehunter]	1: hazennstuff:crafting/weapons/mage_bane
+item	irons_spellbooks:magic_cloth	Arcane Cloth		recipe crafting_shaped×1, create:filling×1 [irons_spellbooks:filling/magic_cloth (+1)]; loot eclipse_arcana:chests/structures/containment_site_vault, eclipse_arcana:chests/structures/event_horizon_vault, eclipse_arcana:chests/structures/gilded_ace_vault (+9)	112: alshanex_familiars:familiar_spellbook, alshanex_familiars:invisibility_curio (+110)
+item	irons_spellbooks:mana_ring	Ring of Mana		recipe crafting_shaped×1, create:sequenced_assembly×1 [irons_spellbooks:mana_ring (+1)]
+item	irons_spellbooks:mana_upgrade_orb	Mana Upgrade Orb		recipe crafting_shaped×1, create:mixing×1 [irons_spellbooks:mana_upgrade_orb (+1)]; loot eclipse_arcana:chests/structures/containment_site_secret, eclipse_arcana:chests/structures/event_horizon_secret, eclipse_arcana:chests/structures/gilded_ace_secret (+6)	2: hazennstuff:crafting/curios/mana_crystal_refined, hazennstuff:crafting/curios/mana_crystal_reinforced
+item	irons_spellbooks:misery	Misery	durability 1061, attack_damage +7 mainhand, attack_speed -2.1 mainhand, epicfight_poise:poise_damage +75 mainhand, epicfight_poise:stance_damage +6 mainhand
+item	irons_spellbooks:mithril_ingot	Mithril Ingot		recipe crafting_shaped×1, crafting_shapeless×1, create:sequenced_assembly×2, modulargolems:golem_part_blasting×1 (+1) [hazennstuff:crafting/materials/mithril_ingot_from_mithril_block (+5)]	55: advanced_ae:eaelargeappupgrade, advanced_ae:smallappupgrade (+53)
+item	irons_spellbooks:mithril_ore	Mithril Ore		mined irons_spellbooks:mithril_ore	7: ars_unification:crush/oritech/pulverizer/compat/ironsspellbooks/rawmithril, irons_spellbooks:crushing/deepslate_mithril_ore (+5)
+item	irons_spellbooks:mithril_scrap	Mithril Scrap		recipe ars_unification:cut×1, blasting×4, crafting_shaped×1, farmersdelight:cutting×1 (+2) [ars_unification:cut/farmers_spell/cutting/mithril_scrap (+9)]; loot alshanex_familiars:chests/origin_island/workshop/rings, hazennstuff:loot_bags/tyros_loot_bag, irons_spellbooks:chests/citadel/citadel_vault	34: farmers_spell:foodgeist_ring, farmers_spell:mithril_cheese (+32)
+item	irons_spellbooks:mithril_weave	Mithril Weave		recipe crafting_shaped×1, create:sequenced_assembly×1 [irons_spellbooks:mithril_weave (+1)]	21: hazennstuff:crafting/curios/golden_shower, hazennstuff:crafting/curios/scroll_sheath (+19)
+item	irons_spellbooks:music_disc_dead_king_lullaby	Music Disc		loot irons_spellbooks:chests/catacombs/pot
+item	irons_spellbooks:music_disc_flame_still_burns	Music Disc		recipe crafting_shaped×1 [irons_spellbooks:music_disc_flame_still_burns]
+item	irons_spellbooks:music_disc_whispers_of_ice	Music Disc
+item	irons_spellbooks:nature_rune	Nature Rune		recipe crafting_shaped×1, create:mixing×1 [irons_spellbooks:mixing/nature_rune (+1)]	30: alshanex_familiars:ritual_recipes/druid_shard, alshanex_familiars:ritual_recipes/sculpture_workstation (+28)
+item	irons_spellbooks:nature_upgrade_orb	Nature Upgrade Orb		recipe crafting_shaped×1, create:mixing×1 [irons_spellbooks:mixing/nature_upgrade_orb (+1)]
+item	irons_spellbooks:necromancer_spawn_egg	Necromancer Spawn Egg
+item	irons_spellbooks:necronomicon_spell_book	Necronomicon		loot irons_spellbooks:entities/dead_king
+item	irons_spellbooks:nether_brick_pillar	Nether Brick Pillar		recipe stonecutting×1 [irons_spellbooks:nether_brick_pillar]; mined irons_spellbooks:nether_brick_pillar	1: farmers_spell:cinderous_stove
+item	irons_spellbooks:netherite_mage_boots	Netherite Battlemage Boots	durability 481, armor +3 feet, armor_toughness +3 feet, irons_spellbooks:max_mana +125 feet, irons_spellbooks:spell_power +5% feet, epicfight:stamina -0.75 feet, epicfight_poise:poise +12 feet	recipe create:deploying×1, smithing_transform×2 [hazennstuff:smithing/cosmetic/armor/netherite_battlemage/netherite_battlemage/netherite_battlemage_boots (+2)]	7: hazennstuff:crafting/armor/infestation/infestation_boots, hazennstuff:smithing/armor/mithril_battlemage/mithril_battlemage_boots (+5)
+item	irons_spellbooks:netherite_mage_chestplate	Netherite Battlemage Robes	durability 592, armor +8 chest, armor_toughness +3 chest, irons_spellbooks:max_mana +125 chest, irons_spellbooks:spell_power +5% chest, epicfight:stamina -2.25 chest, epicfight_poise:poise +32 chest	recipe create:deploying×1, smithing_transform×2 [hazennstuff:smithing/cosmetic/armor/netherite_battlemage/netherite_battlemage/netherite_battlemage_chestplate (+2)]	7: hazennstuff:crafting/armor/infestation/infestation_chestplate, hazennstuff:smithing/armor/mithril_battlemage/mithril_battlemage_chestplate (+5)
+item	irons_spellbooks:netherite_mage_helmet	Netherite Battlemage Hat	durability 407, armor +3 head, armor_toughness +3 head, irons_spellbooks:max_mana +125 head, irons_spellbooks:spell_power +5% head, epicfight:stamina -0.75 head, epicfight_poise:poise +12 head	recipe create:deploying×1, smithing_transform×2 [hazennstuff:smithing/cosmetic/armor/netherite_battlemage/netherite_battlemage/netherite_battlemage_helmet (+2)]	7: hazennstuff:crafting/armor/infestation/infestation_helmet, hazennstuff:smithing/armor/mithril_battlemage/mithril_battlemage_helmet (+5)
+item	irons_spellbooks:netherite_mage_leggings	Netherite Battlemage Leggings	durability 555, armor +6 legs, armor_toughness +3 legs, irons_spellbooks:max_mana +125 legs, irons_spellbooks:spell_power +5% legs, epicfight:stamina -2.25 legs, epicfight_poise:poise +24 legs	recipe create:deploying×1, smithing_transform×2 [hazennstuff:smithing/cosmetic/armor/netherite_battlemage/netherite_battlemage/netherite_battlemage_leggings (+2)]	7: hazennstuff:crafting/armor/infestation/infestation_leggings, hazennstuff:smithing/armor/mithril_battlemage/mithril_battlemage_leggings (+5)
+item	irons_spellbooks:netherite_spell_book	Ancient Codex		recipe crafting_shaped×1, create:sequenced_assembly×1 [irons_spellbooks:netherite_spell_book (+1)]	10: alshanex_familiars:ritual_recipes/scroll_reroll_station, resonant_arcana:book_of_blood (+8)
+item	irons_spellbooks:netherward_tincture	Netherward Tincture		recipe create:filling×1 [irons_spellbooks:filling/netherward_tincture]; loot alshanex_familiars:chests/origin_island/workshop/potions, irons_spellbooks:chests/mangrove_hut/hidden_potion_storage	1: irons_spellbooks:emptying/netherward_tincture
+item	irons_spellbooks:oakskin_elixir	Oakskin Elixir		recipe create:emptying×2, create:filling×2, create:mixing×1, farmers_spell:alchemist_cooking×1 (+2) [farmers_spell:alchemist_cooking/oakskin_elixir (+7)]; loot alshanex_familiars:chests/origin_island/workshop/potions, irons_spellbooks:magic_items/random_elixir	10: farmers_spell:alchemist_cooking/pumpkin_juice, farmers_spell:alchemist_cooking/pumpkin_soup (+8)
+item	irons_spellbooks:paladin_chestplate	Lightbringer Chestplate	durability 592, armor +8 chest, armor_toughness +4 chest, knockback_resistance +0.4 chest, irons_spellbooks:max_mana +150 chest, irons_spellbooks:spell_power +10% chest, epicfight:stamina -2.25 chest, epicfight_poise:poise +32 chest	recipe crafting_shaped×1, create:sequenced_assembly×1 [irons_spellbooks:paladin_chestplate (+1)]
+item	irons_spellbooks:pedestal	Pedestal		recipe stonecutting×1 [irons_spellbooks:pedestal]; mined irons_spellbooks:pedestal	1: alshanex_familiars:ritual_recipes/scroll_reroll_station
+item	irons_spellbooks:permafrost_shard	Permafrost Shard		recipe crafting_shaped×1, create:sequenced_assembly×1 [hazennstuff:crafting/materials/permafrost_shard_from_permafrost_fragment (+1)]; loot irons_spellbooks:chests/impaled_icebreaker/captain_quarters	15: farmers_spell:permafrost_popsicle, hazennstuff:crafting/armor/frostbite_knight/frostbite_knight_boots (+13)
+item	irons_spellbooks:plagued_boots	Plagued Boots	durability 481, armor +3 feet, armor_toughness +0 feet, irons_spellbooks:max_mana +125 feet, irons_spellbooks:nature_spell_power +10% feet, irons_spellbooks:spell_power +5% feet, epicfight:stamina -0.75 feet, epicfight_poise:poise +12 feet	recipe crafting_shapeless×1, create:deploying×1, smithing_transform×2 [hazennstuff:smithing/school_conversion/nature/plagued_boots (+3)]	1: hazennstuff:crafting/armor/creaking_sorcerer/creaking_sorcerer_boots
+item	irons_spellbooks:plagued_chestplate	Plagued Coat	durability 592, armor +8 chest, armor_toughness +0 chest, irons_spellbooks:max_mana +125 chest, irons_spellbooks:nature_spell_power +10% chest, irons_spellbooks:spell_power +5% chest, epicfight:stamina -2.25 chest, epicfight_poise:poise +32 chest	recipe crafting_shapeless×1, create:deploying×1, smithing_transform×2 [hazennstuff:smithing/school_conversion/nature/plagued_chestplate (+3)]	1: hazennstuff:crafting/armor/creaking_sorcerer/creaking_sorcerer_chestplate
+item	irons_spellbooks:plagued_helmet	Plagued Mask	durability 407, armor +3 head, armor_toughness +0 head, irons_spellbooks:max_mana +125 head, irons_spellbooks:nature_spell_power +10% head, irons_spellbooks:spell_power +5% head, epicfight:stamina -0.75 head, epicfight_poise:poise +12 head	recipe crafting_shapeless×1, create:deploying×1, smithing_transform×2 [hazennstuff:smithing/school_conversion/nature/plagued_helmet (+3)]	1: hazennstuff:crafting/armor/creaking_sorcerer/creaking_sorcerer_helmet
+item	irons_spellbooks:plagued_leggings	Plagued Leggings	durability 555, armor +6 legs, armor_toughness +0 legs, irons_spellbooks:max_mana +125 legs, irons_spellbooks:nature_spell_power +10% legs, irons_spellbooks:spell_power +5% legs, epicfight:stamina -2.25 legs, epicfight_poise:poise +24 legs	recipe crafting_shapeless×1, create:deploying×1, smithing_transform×2 [hazennstuff:smithing/school_conversion/nature/plagued_leggings (+3)]	1: hazennstuff:crafting/armor/creaking_sorcerer/creaking_sorcerer_leggings
+item	irons_spellbooks:poisonward_ring	Poisonward Ring		recipe crafting_shaped×1, create:sequenced_assembly×1 [irons_spellbooks:poisonward_ring (+1)]; loot irons_spellbooks:magic_items/basic_curios
+item	irons_spellbooks:portal_frame	Portal Frame		recipe crafting_shaped×1, create:sequenced_assembly×1 [irons_spellbooks:portal_frame (+1)]; mined irons_spellbooks:portal_frame
+item	irons_spellbooks:prepared_ice_spider_egg	Prepared Ice Spider Egg		recipe crafting_shaped×1 [irons_spellbooks:prepared_ice_spider_egg]	3: irons_spellbooks:cooked_ice_spider_egg_from_campfire_cooking, irons_spellbooks:cooked_ice_spider_egg_from_smelting (+1)
+item	irons_spellbooks:priest_boots	Priest Boots	durability 481, armor +3 feet, armor_toughness +0 feet, irons_spellbooks:max_mana +125 feet, irons_spellbooks:holy_spell_power +10% feet, irons_spellbooks:spell_power +5% feet, epicfight:stamina -0.75 feet, epicfight_poise:poise +12 feet	recipe crafting_shapeless×1, create:deploying×1, smithing_transform×2 [hazennstuff:smithing/school_conversion/holy/priest_boots (+3)]	1: hazennstuff:crafting/armor/seraph/seraph_boots
+item	irons_spellbooks:priest_chestplate	Priest Robes	durability 592, armor +8 chest, armor_toughness +0 chest, irons_spellbooks:max_mana +125 chest, irons_spellbooks:holy_spell_power +10% chest, irons_spellbooks:spell_power +5% chest, epicfight:stamina -2.25 chest, epicfight_poise:poise +32 chest	recipe crafting_shapeless×1, create:deploying×1, create:sequenced_assembly×1, smithing_transform×2 [hazennstuff:smithing/school_conversion/holy/priest_chestplate (+4)]	3: hazennstuff:crafting/armor/seraph/seraph_chestplate, irons_spellbooks:paladin_chestplate (+1)
+item	irons_spellbooks:priest_helmet	Priest Mask	durability 407, armor +3 head, armor_toughness +0 head, irons_spellbooks:max_mana +125 head, irons_spellbooks:holy_spell_power +10% head, irons_spellbooks:spell_power +5% head, epicfight:stamina -0.75 head, epicfight_poise:poise +12 head	recipe crafting_shapeless×1, create:deploying×1, smithing_transform×2 [hazennstuff:smithing/school_conversion/holy/priest_helmet (+3)]	1: hazennstuff:crafting/armor/seraph/seraph_helmet
+item	irons_spellbooks:priest_leggings	Priest Leggings	durability 555, armor +6 legs, armor_toughness +0 legs, irons_spellbooks:max_mana +125 legs, irons_spellbooks:holy_spell_power +10% legs, irons_spellbooks:spell_power +5% legs, epicfight:stamina -2.25 legs, epicfight_poise:poise +24 legs	recipe crafting_shapeless×1, create:deploying×1, smithing_transform×2 [hazennstuff:smithing/school_conversion/holy/priest_leggings (+3)]	1: hazennstuff:crafting/armor/seraph/seraph_leggings
+item	irons_spellbooks:priest_spawn_egg	Priest Spawn Egg
+item	irons_spellbooks:protection_rune	Protective Rune		recipe crafting_shaped×1, create:mixing×1 [irons_spellbooks:mixing/protection_rune (+1)]	6: irons_spellbooks:mixing/protection_upgrade_orb, irons_spellbooks:protection_upgrade_orb (+4)
+item	irons_spellbooks:protection_upgrade_orb	Protection Upgrade Orb		recipe crafting_shaped×1, create:mixing×1 [irons_spellbooks:mixing/protection_upgrade_orb (+1)]
+item	irons_spellbooks:pumpkin_boots	Scarecrow Boots	durability 338, armor +3 feet, armor_toughness +0 feet, irons_spellbooks:max_mana +75 feet, epicfight:stamina -0.75 feet, epicfight_poise:poise +12 feet	recipe crafting_shaped×1, create:filling×1 [irons_spellbooks:filling/pumpkin_boots (+1)]
+item	irons_spellbooks:pumpkin_chestplate	Scarecrow Coat	durability 416, armor +8 chest, armor_toughness +0 chest, irons_spellbooks:max_mana +75 chest, epicfight:stamina -2.25 chest, epicfight_poise:poise +32 chest	recipe crafting_shaped×1, create:filling×1 [irons_spellbooks:filling/pumpkin_chestplate (+1)]
+item	irons_spellbooks:pumpkin_helmet	Scarecrow Hat	durability 286, armor +3 head, armor_toughness +0 head, irons_spellbooks:max_mana +75 head, epicfight:stamina -0.75 head, epicfight_poise:poise +12 head	recipe crafting_shaped×1, create:filling×1 [irons_spellbooks:filling/pumpkin_helmet (+1)]
+item	irons_spellbooks:pumpkin_leggings	Scarecrow Leggings	durability 390, armor +6 legs, armor_toughness +0 legs, irons_spellbooks:max_mana +75 legs, epicfight:stamina -2.25 legs, epicfight_poise:poise +24 legs	recipe crafting_shaped×1, create:filling×1 [irons_spellbooks:filling/pumpkin_leggings (+1)]
+item	irons_spellbooks:pyrium_ingot	Pyrium Ingot		recipe crafting_shaped×1, crafting_shapeless×1, create:filling×1, modulargolems:golem_part_blasting×1 (+1) [create_spellbook:filling/pyrium_ingot (+4)]; loot hazennstuff:entities/aegis, hazennstuff:entities/aptos, hazennstuff:entities/pyromus (+2)	46: advanced_ae:eaelargeappupgrade, advanced_ae:smallappupgrade (+44)
+item	irons_spellbooks:pyrium_staff	Pyrium Staff	attack_damage +8 mainhand, attack_speed -2.5 mainhand, irons_spellbooks:fire_spell_power +15% mainhand, irons_spellbooks:cast_time_reduction +10% mainhand, irons_spellbooks:spell_power +5% mainhand, epicfight_poise:poise_damage +110 mainhand, epicfight_poise:stance_damage +6 mainhand	recipe crafting_shaped×1, create:sequenced_assembly×1 [irons_spellbooks:pyrium_staff (+1)]	1: hazennstuff:crafting/staves/soulcalling_scepter
+item	irons_spellbooks:pyromancer_boots	Pyromancer Boots	durability 481, armor +3 feet, armor_toughness +0 feet, irons_spellbooks:max_mana +125 feet, irons_spellbooks:fire_spell_power +10% feet, irons_spellbooks:spell_power +5% feet, epicfight:stamina -0.75 feet, epicfight_poise:poise +12 feet	recipe crafting_shapeless×1, create:deploying×1, smithing_transform×2 [hazennstuff:smithing/school_conversion/fire/pyromancer_boots (+3)]	1: hazennstuff:crafting/armor/blazeborne/blazeborne_boots
+item	irons_spellbooks:pyromancer_chestplate	Pyromancer Robe	durability 592, armor +8 chest, armor_toughness +0 chest, irons_spellbooks:max_mana +125 chest, irons_spellbooks:fire_spell_power +10% chest, irons_spellbooks:spell_power +5% chest, epicfight:stamina -2.25 chest, epicfight_poise:poise +32 chest	recipe crafting_shapeless×1, create:deploying×1, create:sequenced_assembly×1, smithing_transform×2 [hazennstuff:smithing/school_conversion/fire/pyromancer_chestplate (+4)]	3: hazennstuff:crafting/armor/blazeborne/blazeborne_chestplate, irons_spellbooks:infernal_sorcerer_chestplate (+1)
+item	irons_spellbooks:pyromancer_helmet	Pyromancer Hat	durability 407, armor +3 head, armor_toughness +0 head, irons_spellbooks:max_mana +125 head, irons_spellbooks:fire_spell_power +10% head, irons_spellbooks:spell_power +5% head, epicfight:stamina -0.75 head, epicfight_poise:poise +12 head	recipe crafting_shapeless×1, create:deploying×1, smithing_transform×2 [hazennstuff:smithing/school_conversion/fire/pyromancer_helmet (+3)]	1: hazennstuff:crafting/armor/blazeborne/blazeborne_helmet
+item	irons_spellbooks:pyromancer_leggings	Pyromancer Leggings	durability 555, armor +6 legs, armor_toughness +0 legs, irons_spellbooks:max_mana +125 legs, irons_spellbooks:fire_spell_power +10% legs, irons_spellbooks:spell_power +5% legs, epicfight:stamina -2.25 legs, epicfight_poise:poise +24 legs	recipe crafting_shapeless×1, create:deploying×1, smithing_transform×2 [hazennstuff:smithing/school_conversion/fire/pyromancer_leggings (+3)]	1: hazennstuff:crafting/armor/blazeborne/blazeborne_leggings
+item	irons_spellbooks:pyromancer_spawn_egg	Pyromancer Spawn Egg
+item	irons_spellbooks:rare_ink	Rare Ink		recipe create:emptying×2, create:filling×2, create:mixing×3, createdieselgenerators:bulk_fermenting×1 (+2) [create_spellbook:bulk_fermenting/rare_ink (+9)]; loot eclipse_arcana:chests/structures/containment_site_secret, eclipse_arcana:chests/structures/containment_site_vault, eclipse_arcana:chests/structures/event_horizon_secret (+21)	42: create_spellbook:bulk_fermenting/epic_ink, irons_spellbooks:alchemist_cauldron/brew_epic_ink (+40)
+item	irons_spellbooks:raw_mithril	Raw Mithril		recipe ars_nouveau:crush×1, oritech:grinder×1, oritech:pulverizer×1 [ars_unification:crush/oritech/pulverizer/compat/ironsspellbooks/rawmithril (+2)]; mined irons_spellbooks:deepslate_mithril_ore, irons_spellbooks:mithril_ore	3: irons_spellbooks:crushing/raw_mithril, irons_spellbooks:mithril_scrap_from_ore (+1)
+item	irons_spellbooks:rotten_spell_book	Rotten Spell Book		recipe create:sequenced_assembly×2 [irons_spellbooks:sequenced_assembly/druidic_spell_book (+1)]; loot alshanex_familiars:archaeology/origin_island, irons_spellbooks:chests/additional_generic_loot, irons_spellbooks:chests/additional_good_loot (+3)	2: irons_spellbooks:druidic_spell_book, irons_spellbooks:sequenced_assembly/druidic_spell_book
+item	irons_spellbooks:ruined_book	Ruined Book		recipe create:sequenced_assembly×5 [irons_spellbooks:sequenced_assembly/cursed_doll_spell_book (+4)]; loot irons_spellbooks:chests/additional_ancient_city_loot, irons_spellbooks:chests/citadel/citadel_bookshelf	10: alshanex_familiars:ritual_recipes/summoner_shard, irons_spellbooks:cursed_doll_spell_book (+8)
+item	irons_spellbooks:scroll	None Scroll		recipe crafting_shaped×4, crafting_shapeless×80 [resonant_arcana:scrolls/absolute_glaciation (+83)]; loot alshanex_familiars:chests/origin_island/workshop/scrolls, alshanex_familiars:chests/summoner_lab/treasure, eclipse_arcana:chests/atomic_loot (+110)
+item	irons_spellbooks:scroll_forge	Scroll Forge		recipe crafting_shaped×1, create:sequenced_assembly×1 [irons_spellbooks:scroll_forge (+1)]; mined irons_spellbooks:scroll_forge	1: create_spellbook:devices/scroll_printer
+item	irons_spellbooks:shadowwalker_boots	Shadow-Walker Boots	durability 481, armor +3 feet, armor_toughness +0 feet, irons_spellbooks:max_mana +125 feet, irons_spellbooks:ender_spell_power +10% feet, irons_spellbooks:spell_power +5% feet, epicfight:stamina -0.75 feet, epicfight_poise:poise +12 feet	recipe crafting_shapeless×1, create:deploying×1, smithing_transform×2 [hazennstuff:smithing/school_conversion/ender/shadowwalker_boots (+3)]	1: hazennstuff:crafting/armor/ender_dragon/ender_dragon_boots
+item	irons_spellbooks:shadowwalker_chestplate	Shadow-Walker Armor	durability 592, armor +8 chest, armor_toughness +0 chest, irons_spellbooks:max_mana +125 chest, irons_spellbooks:ender_spell_power +10% chest, irons_spellbooks:spell_power +5% chest, epicfight:stamina -2.25 chest, epicfight_poise:poise +32 chest	recipe crafting_shapeless×1, create:deploying×1, smithing_transform×2 [hazennstuff:smithing/school_conversion/ender/shadowwalker_chestplate (+3)]	1: hazennstuff:crafting/armor/ender_dragon/ender_dragon_chestplate
+item	irons_spellbooks:shadowwalker_helmet	Shadow-Walker Mask	durability 407, armor +3 head, armor_toughness +0 head, irons_spellbooks:max_mana +125 head, irons_spellbooks:ender_spell_power +10% head, irons_spellbooks:spell_power +5% head, epicfight:stamina -0.75 head, epicfight_poise:poise +12 head	recipe crafting_shapeless×1, create:deploying×1, smithing_transform×2 [hazennstuff:smithing/school_conversion/ender/shadowwalker_helmet (+3)]	1: hazennstuff:crafting/armor/ender_dragon/ender_dragon_helmet
+item	irons_spellbooks:shadowwalker_leggings	Shadow-Walker Leggings	durability 555, armor +6 legs, armor_toughness +0 legs, irons_spellbooks:max_mana +125 legs, irons_spellbooks:ender_spell_power +10% legs, irons_spellbooks:spell_power +5% legs, epicfight:stamina -2.25 legs, epicfight_poise:poise +24 legs	recipe crafting_shapeless×1, create:deploying×1, smithing_transform×2 [hazennstuff:smithing/school_conversion/ender/shadowwalker_leggings (+3)]	1: hazennstuff:crafting/armor/ender_dragon/ender_dragon_leggings
+item	irons_spellbooks:shriving_stone	Shriving Stone		recipe crafting_shapeless×1 [irons_spellbooks:shriving_stone]; loot alshanex_familiars:archaeology/origin_island, irons_spellbooks:chests/component_storage	7: alshanex_familiars:ritual_recipes/identity_vessel, alshanex_familiars:ritual_recipes/truth_mirror (+5)
+item	irons_spellbooks:silver_ring	Silver Ring		recipe create:sequenced_assembly×1 [irons_spellbooks:sequenced_assembly/silver_ring]; loot irons_spellbooks:magic_items/basic_curios
+item	irons_spellbooks:speed_boots	Boots of Speed	durability 481, armor +3 feet, armor_toughness +0 feet, irons_spellbooks:max_mana +150 feet, irons_spellbooks:casting_movespeed +60% feet, irons_spellbooks:spell_power +10% feet, movement_speed +25% feet, epicfight:stamina -0.75 feet	recipe crafting_shaped×1, create:sequenced_assembly×1 [irons_spellbooks:sequenced_assembly/speed_boots (+1)]
+item	irons_spellbooks:spellbreaker	Spellbreaker	durability 2031, attack_damage +9 mainhand, attack_speed -2.2 mainhand, irons_spellbooks:cooldown_reduction +15% mainhand, epicfight_poise:poise_damage +75 mainhand, epicfight_poise:stance_damage +6 mainhand	recipe crafting_shaped×1, create:sequenced_assembly×1 [irons_spellbooks:sequenced_assembly/spellbreaker (+1)]
+item	irons_spellbooks:staff_of_the_nines	Staff of the Nines
+item	irons_spellbooks:tarnished_helmet	Tarnished Crown	durability 286, armor +0 head, armor_toughness +0 head, irons_spellbooks:max_mana +150 head, irons_spellbooks:mana_regen +25% head, attack_damage -15% head	recipe create:sequenced_assembly×1 [irons_spellbooks:sequenced_assembly/tarnished_helmet]	3: farmers_spell:red_velvet_cake, twilight_spellbooks:smithing/tarnished_lich_crown_smithing (+1)
+item	irons_spellbooks:teleportation_amulet	Amulet of Teleportation		recipe create:sequenced_assembly×1 [irons_spellbooks:sequenced_assembly/teleportation_amulet]; loot irons_spellbooks:magic_items/basic_curios
+item	irons_spellbooks:timeless_slurry	Timeless Slurry		recipe create:emptying×2, create:filling×2, create:mixing×1, irons_spellbooks:alchemist_cauldron_brew×1 (+1) [irons_spellbooks:alchemist_cauldron/brew_timeless_slurry (+6)]	33: alshanex_familiars:alchemist_cauldron/cracked_hourglass, alshanex_familiars:ritual_recipes/duplicate_identity_vessel (+31)
+item	irons_spellbooks:tincture_of_forgetfulness	Tincture of Forgetfulness		loot irons_spellbooks:magic_items/tincture_of_forgetfulness_reward
+item	irons_spellbooks:twilight_gale	Twilight Gale	durability 2031, attack_damage +12 mainhand, attack_speed -2.6 mainhand, epicfight_poise:poise_damage +110 mainhand, epicfight_poise:stance_damage +6 mainhand	recipe crafting_shaped×1, create:sequenced_assembly×1 [irons_spellbooks:sequenced_assembly/twilight_gale (+1)]
+item	irons_spellbooks:tyros_statue	Tyros Statue		recipe crafting_shaped×1 [irons_spellbooks:tyros_statue]; mined irons_spellbooks:tyros_statue
+item	irons_spellbooks:unchained_book	Unchained Book
+item	irons_spellbooks:uncommon_ink	Uncommon Ink		recipe create:emptying×2, create:filling×2, create:mixing×2, createdieselgenerators:bulk_fermenting×1 (+2) [create_spellbook:bulk_fermenting/uncommon_ink (+8)]; loot eclipse_arcana:chests/structures/containment_site_vault, eclipse_arcana:chests/structures/event_horizon_vault, eclipse_arcana:chests/structures/gilded_ace_vault (+10)	16: create_spellbook:bulk_fermenting/rare_ink, irons_spellbooks:alchemist_cauldron/brew_rare_ink (+14)
+item	irons_spellbooks:upgrade_orb	Empty Upgrade Orb		recipe crafting_shaped×1, create:sequenced_assembly×1 [irons_spellbooks:sequenced_assembly/upgrade_orb (+1)]; loot eclipse_arcana:chests/structures/containment_site_secret, eclipse_arcana:chests/structures/containment_site_vault, eclipse_arcana:chests/structures/event_horizon_secret (+16)	52: cataclysm_spellbosses:defense_upgrade_orb, eclipse_arcana:atomic_upgrade_orb (+50)
+item	irons_spellbooks:villager_spell_book	Villager Bible		recipe create:sequenced_assembly×1 [irons_spellbooks:sequenced_assembly/villager_spell_book]
+item	irons_spellbooks:visibility_ring	Ring of Visibility		recipe crafting_shaped×1, create:sequenced_assembly×2 [irons_spellbooks:sequenced_assembly/invisibility_ring (+2)]; loot irons_spellbooks:chests/trial_chambers/additional_ominous_vault_loot	2: alshanex_familiars:ritual_recipes/truth_mirror, irons_spellbooks:sequenced_assembly/invisibility_ring
+item	irons_spellbooks:wandering_magician_boots	Wandering Magician Shoes	durability 286, armor +2 feet, armor_toughness +0 feet, irons_spellbooks:max_mana +25 feet, epicfight_poise:poise +8 feet	recipe crafting_shapeless×1, create:filling×1 [irons_spellbooks:filling/wandering_magician_boots (+1)]
+item	irons_spellbooks:wandering_magician_chestplate	Wandering Magician Robe	durability 352, armor +6 chest, armor_toughness +0 chest, irons_spellbooks:max_mana +25 chest, epicfight:stamina -0.75 chest, epicfight_poise:poise +24 chest	recipe crafting_shapeless×1, create:filling×1 [irons_spellbooks:filling/wandering_magician_chestplate (+1)]
+item	irons_spellbooks:wandering_magician_helmet	Wandering Magician Hood	durability 242, armor +2 head, armor_toughness +0 head, irons_spellbooks:max_mana +25 head, epicfight_poise:poise +8 head	recipe crafting_shapeless×1, create:filling×1 [irons_spellbooks:filling/wandering_magician_helmet (+1)]
+item	irons_spellbooks:wandering_magician_leggings	Wandering Magician Pants	durability 330, armor +5 legs, armor_toughness +0 legs, irons_spellbooks:max_mana +25 legs, epicfight:stamina -1.5 legs, epicfight_poise:poise +20 legs	recipe crafting_shapeless×1, create:filling×1 [irons_spellbooks:filling/wandering_magician_leggings (+1)]
+item	irons_spellbooks:wayward_compass	Wayward Compass		recipe crafting_shaped×1, create:sequenced_assembly×1 [irons_spellbooks:sequenced_assembly/wayward_compass (+1)]
+item	irons_spellbooks:weapon_parts	Weapon Parts		recipe crafting_shaped×1, create:sequenced_assembly×5 [irons_spellbooks:sequenced_assembly/amethyst_rapier (+5)]; loot irons_spellbooks:chests/trial_chambers/additional_ominous_vault_loot	29: hazennstuff:crafting/weapons/astralite_cleaver, hazennstuff:crafting/weapons/blade_of_grass (+27)
+item	irons_spellbooks:wicked_bone_ring	Wicked Bone Ring		loot irons_spellbooks:entities/dead_king_ominous
+item	irons_spellbooks:wimpy_spell_book	Wimpy Spell Book
+item	irons_spellbooks:wisewood_bookshelf	Wisewood Bookshelf		recipe crafting_shaped×1, create:filling×1 [irons_spellbooks:filling/wisewood_bookshelf (+1)]; mined irons_spellbooks:wisewood_bookshelf	12: akashictome:tome, apothic_enchanting:beeshelf (+10)
+item	irons_spellbooks:wisewood_chiseled_bookshelf	Wisewood Chiseled Bookshelf		recipe crafting_shaped×1, create:filling×1 [irons_spellbooks:chiseled_wisewood_bookshelf (+1)]; mined irons_spellbooks:wisewood_chiseled_bookshelf
+item	irons_spellbooks:wizard_boots	Wizard Boots	durability 481, armor +3 feet, armor_toughness +0 feet, irons_spellbooks:max_mana +125 feet, irons_spellbooks:spell_power +5% feet, epicfight:stamina -0.75 feet, epicfight_poise:poise +12 feet	recipe crafting_shaped×1 [irons_spellbooks:wizard_boots]	17: alshanex_familiars:familiar_boots, farmers_spell:gluttony_chef_boots (+15)
+item	irons_spellbooks:wizard_chestplate	Wizard Robes	durability 592, armor +8 chest, armor_toughness +0 chest, irons_spellbooks:max_mana +125 chest, irons_spellbooks:spell_power +5% chest, epicfight:stamina -2.25 chest, epicfight_poise:poise +32 chest	recipe crafting_shaped×1 [irons_spellbooks:wizard_chestplate]	17: alshanex_familiars:familiar_chestplate, farmers_spell:gluttony_chef_apron (+15)
+item	irons_spellbooks:wizard_hat	Wizard Hat	durability 407, armor +3 head, armor_toughness +0 head, irons_spellbooks:max_mana +125 head, irons_spellbooks:spell_power +5% head, epicfight:stamina -0.75 head, epicfight_poise:poise +12 head	recipe crafting_shaped×1 [irons_spellbooks:wizard_helmet_hat]
+item	irons_spellbooks:wizard_helmet	Wizard Hood	durability 407, armor +3 head, armor_toughness +0 head, irons_spellbooks:max_mana +125 head, irons_spellbooks:spell_power +5% head, epicfight:stamina -0.75 head, epicfight_poise:poise +12 head	recipe crafting_shaped×1 [irons_spellbooks:wizard_helmet_hood]	16: alshanex_familiars:familiar_helmet, hazennstuff:smithing/armor/bounty_hunter/bounty_hunter_helmet (+14)
+item	irons_spellbooks:wizard_leggings	Wizard Leggings	durability 555, armor +6 legs, armor_toughness +0 legs, irons_spellbooks:max_mana +125 legs, irons_spellbooks:spell_power +5% legs, epicfight:stamina -2.25 legs, epicfight_poise:poise +24 legs	recipe crafting_shaped×1 [irons_spellbooks:wizard_leggings]	17: alshanex_familiars:familiar_leggings, farmers_spell:gluttony_chef_leggings (+15)
+jewelry-material	irons_spellbooks:arcane	Arcane		registry irons_jewelry:material
+jewelry-material	irons_spellbooks:divine_pearl	Divine Pearl		registry irons_jewelry:material
+jewelry-material	irons_spellbooks:mithril	Mithril		registry irons_jewelry:material
+jewelry-material	irons_spellbooks:pyrium	Pyrium		registry irons_jewelry:material
+jewelry-material	irons_spellbooks:rune_arcane	Arcane Rune		registry irons_jewelry:material
+jewelry-material	irons_spellbooks:rune_blood	Blood Rune		registry irons_jewelry:material
+jewelry-material	irons_spellbooks:rune_cooldown	Recovery Rune		registry irons_jewelry:material
+jewelry-material	irons_spellbooks:rune_ender	Ender Rune		registry irons_jewelry:material
+jewelry-material	irons_spellbooks:rune_evocation	Evocation Rune		registry irons_jewelry:material
+jewelry-material	irons_spellbooks:rune_fire	Fire Rune		registry irons_jewelry:material
+jewelry-material	irons_spellbooks:rune_holy	Holy Rune		registry irons_jewelry:material
+jewelry-material	irons_spellbooks:rune_ice	Ice Rune		registry irons_jewelry:material
+jewelry-material	irons_spellbooks:rune_lightning	Lightning Rune		registry irons_jewelry:material
+jewelry-material	irons_spellbooks:rune_nature	Nature Rune		registry irons_jewelry:material
+jewelry-material	irons_spellbooks:rune_protection	Protection Rune		registry irons_jewelry:material
+jewelry-pattern	irons_spellbooks:rune_inscribed_ring	Rune Inscribed Ring		registry irons_jewelry:pattern
+spell	irons_spellbooks:abyssal_shroud	Abyssal Shroud		registry irons_spellbooks:spells
+spell	irons_spellbooks:acid_orb	Acid Spit		registry irons_spellbooks:spells
+spell	irons_spellbooks:acupuncture	Acupuncture		registry irons_spellbooks:spells
+spell	irons_spellbooks:angel_wing	Angel Wings		registry irons_spellbooks:spells
+spell	irons_spellbooks:arcane_shackle	Arcane Shackle		registry irons_spellbooks:spells
+spell	irons_spellbooks:arrow_volley	Arrow Volley		registry irons_spellbooks:spells
+spell	irons_spellbooks:ascension	Ascension		registry irons_spellbooks:spells
+spell	irons_spellbooks:ball_lightning	Ball Lightning		registry irons_spellbooks:spells
+spell	irons_spellbooks:black_hole	Black Hole		registry irons_spellbooks:spells
+spell	irons_spellbooks:blaze_storm	Blaze Storm		registry irons_spellbooks:spells
+spell	irons_spellbooks:blessing_of_life	Blessing of Life		registry irons_spellbooks:spells
+spell	irons_spellbooks:blight	Blight		registry irons_spellbooks:spells
+spell	irons_spellbooks:blizzard	Blizzard		registry irons_spellbooks:spells
+spell	irons_spellbooks:blood_needles	Blood Needles		registry irons_spellbooks:spells
+spell	irons_spellbooks:blood_slash	Blood Slash		registry irons_spellbooks:spells
+spell	irons_spellbooks:blood_step	Blood Step		registry irons_spellbooks:spells
+spell	irons_spellbooks:burning_dash	Burning Dash		registry irons_spellbooks:spells
+spell	irons_spellbooks:chain_creeper	Chain Creeper		registry irons_spellbooks:spells
+spell	irons_spellbooks:chain_lightning	Chain Lightning		registry irons_spellbooks:spells
+spell	irons_spellbooks:charge	Charge		registry irons_spellbooks:spells
+spell	irons_spellbooks:cleanse	Cleanse		registry irons_spellbooks:spells
+spell	irons_spellbooks:cloud_of_regeneration	Cloud of Regeneration		registry irons_spellbooks:spells
+spell	irons_spellbooks:cone_of_cold	Cone of Cold		registry irons_spellbooks:spells
+spell	irons_spellbooks:counterspell	Counterspell		registry irons_spellbooks:spells
+spell	irons_spellbooks:devour	Devour		registry irons_spellbooks:spells
+spell	irons_spellbooks:divine_smite	Divine Smite		registry irons_spellbooks:spells
+spell	irons_spellbooks:dragon_breath	Dragon's Breath		registry irons_spellbooks:spells
+spell	irons_spellbooks:earthquake	Earthquake		registry irons_spellbooks:spells
+spell	irons_spellbooks:echoing_strikes	Echoing Strikes		registry irons_spellbooks:spells
+spell	irons_spellbooks:eldritch_blast	Eldritch Blast		registry irons_spellbooks:spells
+spell	irons_spellbooks:electrocute	Electrocute		registry irons_spellbooks:spells
+spell	irons_spellbooks:evasion	Evasion		registry irons_spellbooks:spells
+spell	irons_spellbooks:fang_strike	Fang Strike		registry irons_spellbooks:spells
+spell	irons_spellbooks:fang_swirl	Fang Swirl		registry irons_spellbooks:spells
+spell	irons_spellbooks:fang_ward	Fang Ward		registry irons_spellbooks:spells
+spell	irons_spellbooks:fire_arrow	Fire Arrow		registry irons_spellbooks:spells
+spell	irons_spellbooks:fire_breath	Fire Breath		registry irons_spellbooks:spells
+spell	irons_spellbooks:fireball	Fireball		registry irons_spellbooks:spells
+spell	irons_spellbooks:firebolt	Firebolt		registry irons_spellbooks:spells
+spell	irons_spellbooks:firecracker	Firecracker		registry irons_spellbooks:spells
+spell	irons_spellbooks:firefly_swarm	Firefly Swarm		registry irons_spellbooks:spells
+spell	irons_spellbooks:flaming_barrage	Flaming Barrage		registry irons_spellbooks:spells
+spell	irons_spellbooks:flaming_strike	Flaming Strike		registry irons_spellbooks:spells
+spell	irons_spellbooks:fortify	Fortify		registry irons_spellbooks:spells
+spell	irons_spellbooks:frost_step	Frost Step		registry irons_spellbooks:spells
+spell	irons_spellbooks:frostbite	Frostbite		registry irons_spellbooks:spells
+spell	irons_spellbooks:frostwave	Frostwave		registry irons_spellbooks:spells
+spell	irons_spellbooks:gluttony	Gluttony		registry irons_spellbooks:spells
+spell	irons_spellbooks:gravity_fissure	Gravity Fissure		registry irons_spellbooks:spells
+spell	irons_spellbooks:greater_heal	Greater Heal		registry irons_spellbooks:spells
+spell	irons_spellbooks:guiding_bolt	Guiding Bolt		registry irons_spellbooks:spells
+spell	irons_spellbooks:gust	Gust		registry irons_spellbooks:spells
+spell	irons_spellbooks:haste	Haste		registry irons_spellbooks:spells
+spell	irons_spellbooks:heal	Heal		registry irons_spellbooks:spells
+spell	irons_spellbooks:healing_circle	Healing Circle		registry irons_spellbooks:spells
+spell	irons_spellbooks:heartstop	Heartstop		registry irons_spellbooks:spells
+spell	irons_spellbooks:heat_surge	Heat Surge		registry irons_spellbooks:spells
+spell	irons_spellbooks:ice_block	Ice Block		registry irons_spellbooks:spells
+spell	irons_spellbooks:ice_spikes	Ice Spikes		registry irons_spellbooks:spells
+spell	irons_spellbooks:ice_tomb	Ice Tomb		registry irons_spellbooks:spells
+spell	irons_spellbooks:icicle	Icicle		registry irons_spellbooks:spells
+spell	irons_spellbooks:invisibility	Invisibility		registry irons_spellbooks:spells
+spell	irons_spellbooks:lightning_bolt	Lightning Bolt		registry irons_spellbooks:spells
+spell	irons_spellbooks:lightning_lance	Lightning Lance		registry irons_spellbooks:spells
+spell	irons_spellbooks:lob_creeper	Lob Creeper		registry irons_spellbooks:spells
+spell	irons_spellbooks:magic_arrow	Magic Arrow		registry irons_spellbooks:spells
+spell	irons_spellbooks:magic_missile	Magic Missile		registry irons_spellbooks:spells
+spell	irons_spellbooks:magma_bomb	Magma Bomb		registry irons_spellbooks:spells
+spell	irons_spellbooks:oakskin	Oakskin		registry irons_spellbooks:spells
+spell	irons_spellbooks:planar_sight	Planar Sight		registry irons_spellbooks:spells
+spell	irons_spellbooks:pocket_dimension	Pocket Dimension		registry irons_spellbooks:spells
+spell	irons_spellbooks:poison_arrow	Poison Arrow		registry irons_spellbooks:spells
+spell	irons_spellbooks:poison_breath	Poison Spray		registry irons_spellbooks:spells
+spell	irons_spellbooks:poison_splash	Poison Splash		registry irons_spellbooks:spells
+spell	irons_spellbooks:portal	Portal		registry irons_spellbooks:spells
+spell	irons_spellbooks:raise_dead	Raise Dead		registry irons_spellbooks:spells
+spell	irons_spellbooks:raise_hell	Raise Hell		registry irons_spellbooks:spells
+spell	irons_spellbooks:ray_of_frost	Ray of Frost		registry irons_spellbooks:spells
+spell	irons_spellbooks:ray_of_siphoning	Ray of Siphoning		registry irons_spellbooks:spells
+spell	irons_spellbooks:recall	Recall		registry irons_spellbooks:spells
+spell	irons_spellbooks:root	Root		registry irons_spellbooks:spells
+spell	irons_spellbooks:sacrifice	Sacrifice		registry irons_spellbooks:spells
+spell	irons_spellbooks:scapegoat	Scapegoat		registry irons_spellbooks:spells
+spell	irons_spellbooks:scorch	Scorch		registry irons_spellbooks:spells
+spell	irons_spellbooks:sculk_tentacles	Sculk Tentacles		registry irons_spellbooks:spells
+spell	irons_spellbooks:shadow_slash	Shadow Slash		registry irons_spellbooks:spells
+spell	irons_spellbooks:shield	Shield		registry irons_spellbooks:spells
+spell	irons_spellbooks:shockwave	Shockwave		registry irons_spellbooks:spells
+spell	irons_spellbooks:slow	Slow		registry irons_spellbooks:spells
+spell	irons_spellbooks:snowball	Snowball		registry irons_spellbooks:spells
+spell	irons_spellbooks:sonic_boom	Sonic Boom		registry irons_spellbooks:spells
+spell	irons_spellbooks:spectral_hammer	Spectral Hammer		registry irons_spellbooks:spells
+spell	irons_spellbooks:spider_aspect	Aspect of the Spider		registry irons_spellbooks:spells
+spell	irons_spellbooks:starfall	Starfall		registry irons_spellbooks:spells
+spell	irons_spellbooks:stomp	Stomp		registry irons_spellbooks:spells
+spell	irons_spellbooks:summon_ender_chest	Summon Ender Chest		registry irons_spellbooks:spells
+spell	irons_spellbooks:summon_horse	Summon Horse		registry irons_spellbooks:spells
+spell	irons_spellbooks:summon_polar_bear	Summon Polar Bear		registry irons_spellbooks:spells
+spell	irons_spellbooks:summon_swords	Summon Swords		registry irons_spellbooks:spells
+spell	irons_spellbooks:summon_vex	Summon Vex		registry irons_spellbooks:spells
+spell	irons_spellbooks:sunbeam	Sunbeam		registry irons_spellbooks:spells
+spell	irons_spellbooks:telekinesis	Telekinesis		registry irons_spellbooks:spells
+spell	irons_spellbooks:teleport	Teleport		registry irons_spellbooks:spells
+spell	irons_spellbooks:throw	Throw		registry irons_spellbooks:spells
+spell	irons_spellbooks:thunderstorm	Thunderstorm		registry irons_spellbooks:spells
+spell	irons_spellbooks:touch_dig	Touch Dig		registry irons_spellbooks:spells
+spell	irons_spellbooks:volt_strike	Volt Strike		registry irons_spellbooks:spells
+spell	irons_spellbooks:wall_of_fire	Wall of Fire		registry irons_spellbooks:spells
+spell	irons_spellbooks:wisp	Wisp		registry irons_spellbooks:spells
+spell	irons_spellbooks:wither_skull	Wither Skull		registry irons_spellbooks:spells
+spell	irons_spellbooks:wololo	Wololo		registry irons_spellbooks:spells
+spell-school	irons_spellbooks:blood	Blood		registry irons_spellbooks:schools
+spell-school	irons_spellbooks:eldritch	Eldritch		registry irons_spellbooks:schools
+spell-school	irons_spellbooks:ender	Ender		registry irons_spellbooks:schools
+spell-school	irons_spellbooks:evocation	Evocation		registry irons_spellbooks:schools
+spell-school	irons_spellbooks:fire	Fire		registry irons_spellbooks:schools
+spell-school	irons_spellbooks:holy	Holy		registry irons_spellbooks:schools
+spell-school	irons_spellbooks:ice	Ice		registry irons_spellbooks:schools
+spell-school	irons_spellbooks:lightning	Lightning		registry irons_spellbooks:schools
+spell-school	irons_spellbooks:nature	Nature		registry irons_spellbooks:schools
+structure	irons_spellbooks:ancient_battleground		minecraft:jigsaw, underground_decoration	irons_spellbooks:ancient_battleground spacing 70/24; 19 biomes: betternether:gravel_desert, betternether:nether_grasslands, betternether:nether_jungle (+16)
+structure	irons_spellbooks:catacombs		minecraft:jigsaw, underground_decoration	irons_spellbooks:catacombs spacing 144/96; 115 biomes: ars_elemental:blazing_forest, ars_elemental:cascading_forest, ars_elemental:flashing_forest (+112)
+structure	irons_spellbooks:citadel		minecraft:jigsaw, fluid_springs	irons_spellbooks:citadel spacing 200/160; 19 biomes: betternether:gravel_desert, betternether:nether_grasslands, betternether:nether_jungle (+16)
+structure	irons_spellbooks:evoker_fort		minecraft:jigsaw, surface_structures	irons_spellbooks:evoker_fort spacing 170/100; 107 biomes: ars_elemental:blazing_forest, ars_elemental:cascading_forest, ars_elemental:flashing_forest (+104)
+structure	irons_spellbooks:ice_spider_den		minecraft:jigsaw, underground_decoration	irons_spellbooks:ice_spider_den spacing 170/100; 23 biomes: biomeswevegone:eroded_borealis, minecraft:ice_spikes, minecraft:snowy_beach (+20)
+structure	irons_spellbooks:impaled_icebreaker		minecraft:jigsaw, underground_decoration	irons_spellbooks:impaled_icebreaker spacing 150/100; 6 biomes: minecraft:deep_frozen_ocean, minecraft:frozen_ocean, minecraft:frozen_peaks (+3)
+structure	irons_spellbooks:mangrove_hut		minecraft:jigsaw, surface_structures	irons_spellbooks:mangrove_hut spacing 50/36; 15 biomes: ars_elemental:cascading_forest, biomeswevegone:bayou, biomeswevegone:cypress_swamplands (+12)
+structure	irons_spellbooks:mountain_tower		minecraft:jigsaw, surface_structures	irons_spellbooks:mountain_tower spacing 90/66; 33 biomes: ars_elemental:flashing_forest, biomeswevegone:crag_gardens, biomeswevegone:howling_peaks (+30)
+structure	irons_spellbooks:pyromancer_tower		minecraft:jigsaw, underground_decoration	irons_spellbooks:pyromancer_tower spacing 170/100; 104 biomes: ars_elemental:blazing_forest, ars_elemental:cascading_forest, ars_elemental:flashing_forest (+101)

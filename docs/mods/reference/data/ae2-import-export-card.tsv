@@ -1,0 +1,4 @@
+kind	id	name	stats	obtain	used_in
+item	ae2importexportcard:block_picker_card	Block Picker Card		recipe crafting_shaped×1 [ae2importexportcard:block_picker_card]
+item	ae2importexportcard:export_card	Export Card		recipe crafting_shaped×1 [ae2importexportcard:export_card]
+item	ae2importexportcard:import_card	Import Card		recipe crafting_shaped×1 [ae2importexportcard:import_card]

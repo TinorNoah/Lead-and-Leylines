@@ -1,0 +1,9 @@
+kind	id	name	stats	obtain	used_in
+block	create_aquatic_ambitions:fake_active_conduit	block.create_aquatic_ambitions.fake_active_conduit	hardness 0
+item	create_aquatic_ambitions:calcium_rich_powder	Calcium Rich Powder		recipe create:milling×1 [create:milling/limestone]	1: create_aquatic_ambitions:compacting/calcite
+item	create_aquatic_ambitions:mechanical_conduit	Conduit Cage		recipe crafting_shaped×1 [create_aquatic_ambitions:crafting/materials/mechanical_conduit]; mined create_aquatic_ambitions:mechanical_conduit
+item	create_aquatic_ambitions:prismarine_alloy	Prismarine Alloy		recipe crafting_shaped×1, crafting_shapeless×1, create:mixing×1 [create_aquatic_ambitions:crafting/materials/prismarine_alloy (+2)]	16: advanced_ae:eaelargeappupgrade, advanced_ae:smallappupgrade (+14)
+item	create_aquatic_ambitions:prismarine_alloy_block	Prismarine Alloy Block		recipe crafting_shaped×1 [create_aquatic_ambitions:crafting/materials/prismarine_alloy_block]; mined create_aquatic_ambitions:prismarine_alloy_block	1: create_aquatic_ambitions:crafting/materials/prismarine_alloy_from_block
+item	create_aquatic_ambitions:prismarine_alloy_rod	Prismarine Alloy Rod		recipe crafting_shaped×1 [create_aquatic_ambitions:crafting/materials/prismarine_alloy_rod]	2: create_aquatic_ambitions:crafting/materials/mechanical_conduit, create_aquatic_ambitions:crafting/materials/trident
+item	create_aquatic_ambitions:spiky_shell	Spiky Shell		recipe create:crushing×1, create_aquatic_ambitions:channeling×1 [create_aquatic_ambitions:channeling/suspicious_rock (+1)]	1: create_aquatic_ambitions:crafting/materials/trident
+item	create_aquatic_ambitions:suspicious_rock	Suspicious Rock		recipe create:milling×1 [create:milling/limestone]	2: create_aquatic_ambitions:channeling/suspicious_rock, create_aquatic_ambitions:splashing/suspicious_rock

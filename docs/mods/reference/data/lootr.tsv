@@ -1,0 +1,12 @@
+kind	id	name	stats	obtain	used_in
+entity-other	lootr:item_frame	Item Frame with Loot	misc
+entity-other	lootr:lootr_minecart	Minecart with Loot Chest	misc
+item	lootr:decorated_pot	Decorated Loot Pot
+item	lootr:lootr_barrel	Loot Barrel
+item	lootr:lootr_chest	Loot Chest
+item	lootr:lootr_inventory	Loot Chest
+item	lootr:lootr_shulker	Loot Shulker
+item	lootr:lootr_trapped_chest	Loot Chest
+item	lootr:suspicious_gravel	Gravel
+item	lootr:suspicious_sand	Sand
+item	lootr:trophy	Centennial Trophy		mined lootr:trophy; loot lootr:reward/trophy

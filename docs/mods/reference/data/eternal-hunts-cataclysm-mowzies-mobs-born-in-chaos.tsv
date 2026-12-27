@@ -1,0 +1,80 @@
+kind	id	name	stats	obtain	used_in
+entity-other	eternal_hunts:dungeon_eye	entity.eternal_hunts.dungeon_eye	misc
+item	eternal_hunts:amethyst_crab_summon	Amethyst Crab Summoning Effigy		recipe crafting_shaped×1 [eternal_hunts:amethyst_crab_summon]
+item	eternal_hunts:ancient_remnant_summon	Ancient Remnant Summoning Effigy		recipe crafting_shaped×1 [eternal_hunts:ancient_remnant_summon]
+item	eternal_hunts:cataclysm_core	Cataclysm Core		recipe crafting_shaped×1 [eternal_hunts:cataclysm_core]	1: eternal_hunts:soul_necklace
+item	eternal_hunts:chesed_summon	Chesed Summoning Effigy		recipe crafting_shaped×1 [eternal_hunts:chesed_summon]
+item	eternal_hunts:dark_depths_core	Dark Depths Core
+item	eternal_hunts:ender_guardian_summon	Ender Guardian Summoning Effigy		recipe crafting_shaped×1 [eternal_hunts:ender_guardian_summon]
+item	eternal_hunts:exquisite_core	Exquisite Core
+item	eternal_hunts:forest_lords_core	Forest Lords Core
+item	eternal_hunts:frostmaw_summon	Frostmaw Summoning Effigy		recipe crafting_shaped×1 [eternal_hunts:frostmaw_summon]
+item	eternal_hunts:geburah_summon	Geburah Summoning Effigy		recipe crafting_shaped×1 [eternal_hunts:geburah_summon]
+item	eternal_hunts:gluttony_core	Gluttony Core
+item	eternal_hunts:harbinger_summon	Harbinger Summoning Effigy		recipe crafting_shaped×1 [eternal_hunts:harbinger_summon]
+item	eternal_hunts:heavy_ingot	Heavy Ingot		recipe blasting×2, smelting×2 [eternal_hunts:heavy_ingot_from_wrought_axe (+3)]	3: eternal_hunts:soul_alloy, eternal_hunts:wrought_axe_from_heavy_ingot (+1)
+item	eternal_hunts:hell_core	Hell Core
+item	eternal_hunts:ignis_summon	Ignis Summoning Effigy		recipe crafting_shaped×1 [eternal_hunts:ignis_summon]
+item	eternal_hunts:industrial_core	Industrial Core
+item	eternal_hunts:leviathan_summon	Leviathan Summoning Effigy		recipe crafting_shaped×1 [eternal_hunts:leviathan_summon]
+item	eternal_hunts:maledictus_summon	Maledictus Summoning Effigy		recipe crafting_shaped×1 [eternal_hunts:maledictus_summon]
+item	eternal_hunts:malkuth_summon	Malkuth Summoning Effigy		recipe crafting_shaped×1 [eternal_hunts:malkuth_summon]
+item	eternal_hunts:neptunium_core	Neptunium Core
+item	eternal_hunts:netherite_monstrosity_summon	Monstrosity Summoning Effigy		recipe crafting_shaped×1 [eternal_hunts:netherite_monstrosity_summon]
+item	eternal_hunts:nidhogg_core	Nidhogg Core
+item	eternal_hunts:nightmare_core	Nightmare Core		recipe crafting_shaped×1 [eternal_hunts:nightmare_core]	1: eternal_hunts:soul_bracelet
+item	eternal_hunts:primordial_idols_core	Primordial Idols Core
+item	eternal_hunts:runic_core	Runic Core
+item	eternal_hunts:sculptor_summon	Sculptor Summoning Effigy		recipe crafting_shaped×1 [eternal_hunts:sculptor_summon]
+item	eternal_hunts:scylla_summon	Scylla Summoning Effigy		recipe crafting_shaped×1 [eternal_hunts:scylla_summon]
+item	eternal_hunts:soul_alloy	Soul Alloy		recipe crafting_shapeless×1 [eternal_hunts:soul_alloy]	22: eternal_hunts:ancient_remnant_summon, eternal_hunts:chesed_summon (+20)
+item	eternal_hunts:soul_amethyst_crab	Soul Crystal of Amethyst Crab			1: eternal_hunts:cataclysm_core
+item	eternal_hunts:soul_ancient_remnant	Soul Crystal of Ancient Remnant			2: eternal_hunts:ancient_remnant_summon, eternal_hunts:cataclysm_core
+item	eternal_hunts:soul_aptrgangr	Soul Crystal of Aptrgangr
+item	eternal_hunts:soul_bonescaller	Soul Crystal of Bonescaller			1: eternal_hunts:nightmare_core
+item	eternal_hunts:soul_boots	Soul Boots	armor +8 feet, armor_toughness +6 feet, knockback_resistance +0.25 feet, luck +1 feet, epicfight:stamina -2.25 feet, epicfight_poise:poise +15 feet, integrated_superheroes:ability_damage +50% feet	recipe crafting_shaped×1 [eternal_hunts:soul_boots]
+item	eternal_hunts:soul_bracelet	Soul Bracelet		recipe crafting_shaped×1 [eternal_hunts:soul_bracelet]
+item	eternal_hunts:soul_chesed	Soul Crystal of Chesed			1: eternal_hunts:chesed_summon
+item	eternal_hunts:soul_chestplate	Soul Chestplate	armor +13 chest, armor_toughness +6 chest, knockback_resistance +0.25 chest, luck +1 chest, epicfight:stamina -3.75 chest, epicfight_poise:poise +40 chest, integrated_superheroes:ability_damage +40% chest	recipe crafting_shaped×1 [eternal_hunts:soul_chestplate]	1: eternal_hunts:weapon_infusion/soul_elytra_chestplate
+item	eternal_hunts:soul_clawdian	Soul Crystal of Clawdian
+item	eternal_hunts:soul_coral_golem	Soul Crystal of Coral Golem
+item	eternal_hunts:soul_coralssus	Soul Crystal of Coralssus
+item	eternal_hunts:soul_elixir	Soul Elixir			21: eternal_hunts:amethyst_crab_summon, eternal_hunts:ancient_remnant_summon (+19)
+item	eternal_hunts:soul_elytra_chestplate	Soul Elytra Chestplate	armor +13 chest, armor_toughness +6 chest, knockback_resistance +0.25 chest, luck +1 chest, epicfight:stamina -3.75 chest, epicfight_poise:poise +40 chest, integrated_superheroes:ability_damage +40% chest	recipe cataclysm:weapon_fusion×1, crafting_shaped×1 [eternal_hunts:soul_elytra_chestplate (+1)]
+item	eternal_hunts:soul_ender_golem	Soul Crystal of Ender Golem
+item	eternal_hunts:soul_ender_guardian	Soul Crystal of Ender Guardian			1: eternal_hunts:ender_guardian_summon
+item	eternal_hunts:soul_fallen_chaos_knight	Soul Crystal of Fallen Chaos Knight
+item	eternal_hunts:soul_ferrous_wroughtnaut	Soul Crystal of Ferrous Wroughtnaut			1: eternal_hunts:wroughtnaut_summon
+item	eternal_hunts:soul_frostmaw	Soul Crystal of Frostmaw			1: eternal_hunts:frostmaw_summon
+item	eternal_hunts:soul_geburah	Soul Crystal of Geburah			1: eternal_hunts:geburah_summon
+item	eternal_hunts:soul_glutton_fish	Soul Crystal of Glutton Fish			1: eternal_hunts:nightmare_core
+item	eternal_hunts:soul_harbinger	Soul Crystal of the Harbinger			2: eternal_hunts:cataclysm_core, eternal_hunts:harbinger_summon
+item	eternal_hunts:soul_helmet	Soul Helmet	armor +8 head, armor_toughness +6 head, knockback_resistance +0.25 head, block_interaction_range +2 head, luck +1 head, epicfight:stamina -2.25 head, epicfight_poise:poise +15 head	recipe crafting_shaped×1 [eternal_hunts:soul_helmet]
+item	eternal_hunts:soul_hound_leader	Soul Crystal of Hound Leader			1: eternal_hunts:nightmare_core
+item	eternal_hunts:soul_ignis	Soul Crystal of Ignis			2: eternal_hunts:cataclysm_core, eternal_hunts:ignis_summon
+item	eternal_hunts:soul_infernal_spirit	Soul Crystal of Infernal Spirit
+item	eternal_hunts:soul_kobolediator	Soul Crystal of Kobolediator
+item	eternal_hunts:soul_krampus	Soul Crystal of Krampus
+item	eternal_hunts:soul_leggings	Soul Leggings	armor +11 legs, armor_toughness +6 legs, knockback_resistance +0.25 legs, movement_speed +0.05 legs, luck +1 legs, epicfight:stamina -3.75 legs, epicfight_poise:poise +30 legs	recipe crafting_shaped×1 [eternal_hunts:soul_leggings]
+item	eternal_hunts:soul_leviathan	Soul Crystal of the Leviathan			2: eternal_hunts:cataclysm_core, eternal_hunts:leviathan_summon
+item	eternal_hunts:soul_life_stealer	Soul Crystal of Life Stealer			1: eternal_hunts:nightmare_core
+item	eternal_hunts:soul_lord_pumpkinhead	Soul Crystal of Lord Pumpkinhead
+item	eternal_hunts:soul_maledictus	Soul Crystal of Maledictus			2: eternal_hunts:cataclysm_core, eternal_hunts:maledictus_summon
+item	eternal_hunts:soul_malkuth	Soul Crystal of Malkuth			1: eternal_hunts:malkuth_summon
+item	eternal_hunts:soul_missionary	Soul Crystal of Missionary			1: eternal_hunts:nightmare_core
+item	eternal_hunts:soul_necklace	Soul Necklace		recipe crafting_shaped×1 [eternal_hunts:soul_necklace]
+item	eternal_hunts:soul_netherite_monstrosity	Soul Crystal of Netherite Monstrosity			2: eternal_hunts:cataclysm_core, eternal_hunts:netherite_monstrosity_summon
+item	eternal_hunts:soul_nightmare_stalker	Soul Crystal of Nightmare Stalker			1: eternal_hunts:nightmare_core
+item	eternal_hunts:soul_pumpkin_bruiser	Soul Crystal of Pumpkin Bruiser
+item	eternal_hunts:soul_sculptor	Soul Crystal of Sculptor			1: eternal_hunts:sculptor_summon
+item	eternal_hunts:soul_scylla	Soul Crystal of Scylla			2: eternal_hunts:cataclysm_core, eternal_hunts:scylla_summon
+item	eternal_hunts:soul_seared_spirit	Soul Crystal of Seared Spirit
+item	eternal_hunts:soul_sir_pumpkinhead	Soul Crystal of Sir Pumpkinhead			1: eternal_hunts:nightmare_core
+item	eternal_hunts:soul_skeleton_thrasher	Soul Crystal of Skeleton Thrasher
+item	eternal_hunts:soul_spider_mom	Soul Crystal of Spider Mom			1: eternal_hunts:nightmare_core
+item	eternal_hunts:soul_the_prowler	Soul Crystal of the Prowler
+item	eternal_hunts:soul_umvuthi	Soul Crystal of Umvuthi			1: eternal_hunts:umvuthi_summon
+item	eternal_hunts:soul_wadjet	Soul Crystal of Wadjet
+item	eternal_hunts:soul_zombie_bruiser	Soul Crystal of Zombie Bruiser
+item	eternal_hunts:umvuthi_summon	Umvuthi Summoning Effigy		recipe crafting_shaped×1 [eternal_hunts:umvuthi_summon]
+item	eternal_hunts:wroughtnaut_summon	Wroughtnaut Summoning Effigy		recipe crafting_shaped×1 [eternal_hunts:wroughtnaut_summon]
