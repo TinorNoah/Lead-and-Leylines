@@ -15,9 +15,16 @@ Minecraft 1.20.1 Forge history lives on branch `forge-1.20.1` (tag `archive/forg
 
 ### Changed
 
+- The minimap is now round, sits in the top right corner, and shows the current biome's name underneath. This applies to new installs; existing ones keep their own minimap settings.
+- **Theoretical Sciences** labs, wrecks, and ruins generate half as often in newly explored chunks.
+
 ### Fixed
 
+- Slow joins get up to five minutes before the game gives up with "Timed Out". The old, shorter limit was still in effect despite earlier attempts to raise it.
+
 ### Removed
+
+- The Apokinetics donation message no longer appears in chat every time you join a world.
 
 ## [0.3.9] - 2026-12-25
 

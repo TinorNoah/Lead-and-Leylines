@@ -25,7 +25,7 @@ A git tag `vX.Y.Z` must match pack version `X.Y.Z`. Tags `v0.0.1`–`v0.0.9` alr
 
 The pack is in early development on Minecraft 1.21.1 NeoForge. This cut has the performance stack plus Create, Mekanism and Modern Industrialization, FTB Quests, logistics, storage, JEI, biomes, Jade, and the ported worldgen set. New world required. The CurseForge listing is not public yet.
 
-**Testers (ATLauncher):** download the `.mrpack` (or `.zip`) from the [GitHub Release](https://github.com/TinorNoah/Lead-and-Leylines/releases). Instances → **Import** → **Browse** → that file → **Install**. Then copy the Java arguments from [`pack/user_jvm_args.txt`](pack/user_jvm_args.txt) (`-XX:+UseG1GC ... -Dfml.loginTimeout=150 -Dfml.readTimeout=150`) into that instance's Java arguments and use **Java 21**. After the store listing exists, install from CurseForge instead.
+**Testers (ATLauncher):** download the `.mrpack` (or `.zip`) from the [GitHub Release](https://github.com/TinorNoah/Lead-and-Leylines/releases). Instances → **Import** → **Browse** → that file → **Install**. Then copy the Java arguments from [`pack/user_jvm_args.txt`](pack/user_jvm_args.txt) (`-XX:+UseG1GC ... -Dneoforge.readTimeout=300`) into that instance's Java arguments and use **Java 21**. After the store listing exists, install from CurseForge instead.
 
 Prism developers: [CONTRIBUTING.md](CONTRIBUTING.md).
 
@@ -35,7 +35,7 @@ Prism and other launchers must use the Minecraft version and NeoForge version in
 
 - **Singleplayer (recommended):** Allocate **10 GB (`10240 MB`)**. On the 673-mod pack, title-screen live heap after GC is **~6.33 GB**, and singleplayer with the integrated server + JEI reaches **~8.77 GB** (`Check Engine: using 8772 MB of 10240 MB after loading`). At `8192 MB`, singleplayer hits sustained Full GC thrashing (`55–61` Full GCs before world entry).
 - **Multiplayer only (minimum on 16 GB systems):** **8 GB (`8192 MB`)** works with browsers/Discord closed (`~6.33 GB` live heap at the title screen, zero `EnsureAvailableMemory` pre-launch pauses on 16 GB macOS unified memory).
-- **24–32 GB+ systems or shaders:** **10–12 GB** (`-XX:+UseG1GC` from [`pack/user_jvm_args.txt`](pack/user_jvm_args.txt), or optionally Java 21 Generational ZGC on `12 GB+`: `-XX:+UseZGC -XX:+ZGenerational -XX:+AlwaysPreTouch -Dfml.loginTimeout=150 -Dfml.readTimeout=150`).
+- **24–32 GB+ systems or shaders:** **10–12 GB** (`-XX:+UseG1GC` from [`pack/user_jvm_args.txt`](pack/user_jvm_args.txt), or optionally Java 21 Generational ZGC on `12 GB+`: `-XX:+UseZGC -XX:+ZGenerational -XX:+AlwaysPreTouch -Dneoforge.readTimeout=300`).
 
 Do not allocate your entire system RAM: the JVM needs ~2 GB of native memory on top of the Java heap, plus GPU texture atlases and OS memory. The dedicated server reserves 2 GB below its container limit for this reason (see [`server/run.sh`](server/run.sh)).
 
