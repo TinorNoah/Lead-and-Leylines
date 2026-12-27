@@ -1,0 +1,10 @@
+##[customization]
+
+B:show_customization_overlay = 'false';
+B:modpack_mode = 'true';
+B:advanced_customization_mode = 'false';
+
+
+##[tutorial]
+
+B:show_welcome_screen = 'false';

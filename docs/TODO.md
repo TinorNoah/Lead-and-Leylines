@@ -16,6 +16,7 @@ The single list of open work. Details live in the linked docs — this file is t
 
 ## Parked (deferred, not blocking any release)
 
+- [ ] **Verify the FancyMenu menus in the full pack** — checked 2026-12-26 in a real client with 24 mods (window shapes, GUI scales 2 to 4, Mods button, world loading, pause menu). Still to check: a client boot with every mod, hover and disabled buttons in other mods' screens, the start-up picture on a first launch, and blank textures (FancyMenu #1938) on a second machine.
 - [ ] **Play [The Night Ferry](bastion-zero-hub.md) in co-op** — Recheck cold first login with JEI after a minute-long pause in local testing. Fight both Keepers in survival, compare party credit and NPC conversations, try each survey entrance and finish both phases of the Breach.
 - [ ] **Check GunsmithLib upgrade reports** — The local boot logged repeated upgrade failures for Arcana CCRP, Destiny and WaT Fifth Gate. Check their workbench recipes in game before changing the bundled packs.
 - [ ] **Verify the 2026-10-25 mod wave in game** — Animal Pens accepting entities it should not (Ice and Fire dragons, bosses) and Tool Belt's belt bar beside Curios both need a real client session; a dedicated boot cannot show either. Also confirm the starting-kit iron backpack arrives on a fresh join.

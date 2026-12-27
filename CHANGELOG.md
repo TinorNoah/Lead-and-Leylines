@@ -20,6 +20,8 @@ Minecraft 1.20.1 Forge history lives on branch `forge-1.20.1` (tag `archive/forg
 
 ### Changed
 
+- New title screen, set at Bastion Zero at dusk: something enormous has walked up to the wall and stopped. It has its own logo and steel buttons, and the start-up and world-loading screens match and show real progress. Buttons in every other menu now share the same look. On new installs, the first loading window is dark instead of bright red. **FancyMenu** and **Drippy Loading Screen** replace **Simple Menu**.
+- The small shortcut buttons that **Create**, **Supplementaries**, **Dungeon Config**, **Colourful Everywhere**, and **Check Engine** added to the title screen are gone. You can still open mod settings from the Mods button. If you had changed client settings for the first four, check them after updating, as they may go back to defaults.
 - The first watch now teaches the Forge Hammer between the two Keepers. Spare brass is optional. Later chapters explain the six Keystones and how to divide twelve Seals between the Crown and Ark.
 - Defeating the Bringer of Doom’s second form now starts Hardmode. The Ender Dragon leaves time for the rest of the repair.
 - Fewer early enemies carry guns. Ordinary gun drops are off and the first two Keepers can no longer drink Combat Draft. Difficulty grows more slowly and pauses while you are away.

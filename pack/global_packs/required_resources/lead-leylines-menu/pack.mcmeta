@@ -1,0 +1,6 @@
+{
+  "pack": {
+    "pack_format": 34,
+    "description": "Lead and Leylines: menu art, steel buttons, and loading pictures. Rebuild with scripts/menu_ui/build.py."
+  }
+}

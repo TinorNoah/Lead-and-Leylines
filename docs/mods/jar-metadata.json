@@ -1559,16 +1559,6 @@
     "version": "1.4.0",
     "version_issue": ""
   },
-  "collective.pw.toml": {
-    "display_name": "Collective",
-    "display_version": "9.7",
-    "download_hash": "ccf9e3ee999610e4aa74e633791215a366e5345b",
-    "filename": "collective-1.21.1-9.7.jar",
-    "fn_version": "9.7",
-    "mod_id": "collective",
-    "version": "9.7",
-    "version_issue": ""
-  },
   "colorful-hearts.pw.toml": {
     "display_name": "Colorful Hearts",
     "display_version": "10.5.9",
@@ -2299,6 +2289,16 @@
     "version": "0.5.2",
     "version_issue": ""
   },
+  "drippy-loading-screen.pw.toml": {
+    "display_name": "Drippy Loading Screen",
+    "display_version": "3.2.1",
+    "download_hash": "4f1c245300e6c267fc0f6876d6a7c523fbece091",
+    "filename": "drippyloadingscreen_neoforge_3.2.1_MC_1.21.1.jar",
+    "fn_version": "3.2.1",
+    "mod_id": "drippyloadingscreen",
+    "version": "3.2.1",
+    "version_issue": ""
+  },
   "dungeon-now-loading-1-21-1-port.pw.toml": {
     "display_name": "Dungeon Now Loading",
     "display_version": "2.11.6",
@@ -2807,6 +2807,16 @@
     "fn_version": "2.1",
     "mod_id": "familiarslib",
     "version": "1.21.1-2.1",
+    "version_issue": ""
+  },
+  "fancymenu.pw.toml": {
+    "display_name": "FancyMenu",
+    "display_version": "3.11.2",
+    "download_hash": "9433f75ff1e4f78d92167c449e814a3435aa11eb",
+    "filename": "fancymenu_neoforge_3.11.2_MC_1.21.1.jar",
+    "fn_version": "3.11.2",
+    "mod_id": "fancymenu",
+    "version": "3.11.2",
     "version_issue": ""
   },
   "farmers-delight.pw.toml": {
@@ -3859,6 +3869,16 @@
     "version": "2.1.1",
     "version_issue": ""
   },
+  "konkrete.pw.toml": {
+    "display_name": "Konkrete",
+    "display_version": "1.9.9",
+    "download_hash": "97771eb287d5ac7fe667d1df9493d5e54c8ca1fa",
+    "filename": "konkrete_neoforge_1.9.9_MC_1.21.jar",
+    "fn_version": "1.9.9",
+    "mod_id": "konkrete",
+    "version": "1.9.9",
+    "version_issue": ""
+  },
   "kotlin-for-forge.pw.toml": {
     "display_name": "Kotlin for Forge",
     "display_version": "5.13.0-all",
@@ -4477,6 +4497,16 @@
     "fn_version": "1.2.0",
     "mod_id": "mekanisticrouters",
     "version": "1.2.0",
+    "version_issue": ""
+  },
+  "melody.pw.toml": {
+    "display_name": "Melody",
+    "display_version": "1.0.10",
+    "download_hash": "e83052a92c4ca0016bcfe7f0207273983dc84698",
+    "filename": "melody_neoforge_1.0.10_MC_1.21.jar",
+    "fn_version": "1.0.10",
+    "mod_id": "melody",
+    "version": "1.0.10",
     "version_issue": ""
   },
   "merequester.pw.toml": {
@@ -5587,16 +5617,6 @@
     "fn_version": "0.2.2",
     "mod_id": "belts",
     "version": "0.2.2",
-    "version_issue": ""
-  },
-  "simple-menu.pw.toml": {
-    "display_name": "Simple Menu",
-    "display_version": "2.5",
-    "download_hash": "06fa6e3dfd7e401f654f014e00177572aa4694db",
-    "filename": "simplemenu-1.21.1-2.5.jar",
-    "fn_version": "2.5",
-    "mod_id": "simplemenu",
-    "version": "2.5",
     "version_issue": ""
   },
   "simple-updates-checker.pw.toml": {

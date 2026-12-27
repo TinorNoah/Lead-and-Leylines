@@ -1,0 +1,22 @@
+type = fancymenu_layout
+
+layout-meta {
+  identifier = generic_dirt_message_screen
+  is_enabled = true
+  render_custom_elements_behind_vanilla = true
+  widget_identifier_revision = 2
+  layout_index = 0
+}
+
+customization {
+  action = backgroundoptions
+  keepaspectratio = true
+}
+
+menu_background {
+  background_type = image
+  instance_identifier = ll-well-picture
+  show_background = true
+  image_path = [source:location]lead_leylines_menu:textures/world_loading.png
+  parallax = false
+}
