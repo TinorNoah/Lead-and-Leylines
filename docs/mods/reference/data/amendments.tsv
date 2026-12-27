@@ -1,0 +1,96 @@
+kind	id	name	stats	obtain	used_in
+block	amendments:ars_additions/wall_archwood_lantern	block.amendments.ars_additions.wall_archwood_lantern	hardness 3.5
+block	amendments:ars_additions/wall_golden_lantern	block.amendments.ars_additions.wall_golden_lantern	hardness 3.5
+block	amendments:ars_additions/wall_polished_sourcestone_lantern	block.amendments.ars_additions.wall_polished_sourcestone_lantern	hardness 3.5
+block	amendments:ars_additions/wall_sourcestone_lantern	block.amendments.ars_additions.wall_sourcestone_lantern	hardness 3.5
+block	amendments:biomeswevegone/wall_blue_glow_bottle	block.amendments.biomeswevegone.wall_blue_glow_bottle	hardness 3.5
+block	amendments:biomeswevegone/wall_green_glow_bottle	block.amendments.biomeswevegone.wall_green_glow_bottle	hardness 3.5
+block	amendments:biomeswevegone/wall_red_glow_bottle	block.amendments.biomeswevegone.wall_red_glow_bottle	hardness 3.5
+block	amendments:biomeswevegone/wall_yellow_glow_bottle	block.amendments.biomeswevegone.wall_yellow_glow_bottle	hardness 3.5
+block	amendments:carpet_slab	Carpet Slab	hardness 2
+block	amendments:carpet_stairs	Carpet Stairs	hardness 2
+block	amendments:cauldron_hack	block.amendments.cauldron_hack	hardness 0
+block	amendments:ceiling_banner_black	Black Banner	hardness 1
+block	amendments:ceiling_banner_blue	Blue Banner	hardness 1
+block	amendments:ceiling_banner_brown	Brown Banner	hardness 1
+block	amendments:ceiling_banner_cyan	Cyan Banner	hardness 1
+block	amendments:ceiling_banner_gray	Gray Banner	hardness 1
+block	amendments:ceiling_banner_green	Green Banner	hardness 1
+block	amendments:ceiling_banner_light_blue	Light Blue Banner	hardness 1
+block	amendments:ceiling_banner_light_gray	Light Gray Banner	hardness 1
+block	amendments:ceiling_banner_lime	Lime Banner	hardness 1
+block	amendments:ceiling_banner_magenta	Magenta Banner	hardness 1
+block	amendments:ceiling_banner_orange	Orange Banner	hardness 1
+block	amendments:ceiling_banner_pink	Pink Banner	hardness 1
+block	amendments:ceiling_banner_purple	Purple Banner	hardness 1
+block	amendments:ceiling_banner_red	Red Banner	hardness 1
+block	amendments:ceiling_banner_white	White Banner	hardness 1
+block	amendments:ceiling_banner_yellow	Yellow Banner	hardness 1
+block	amendments:chipped/wall_blue_paper_lantern	block.amendments.chipped.wall_blue_paper_lantern	hardness 3.5
+block	amendments:chipped/wall_blue_paper_soul_lantern	block.amendments.chipped.wall_blue_paper_soul_lantern	hardness 3.5
+block	amendments:chipped/wall_blue_tube_soul_lantern	block.amendments.chipped.wall_blue_tube_soul_lantern	hardness 3.5
+block	amendments:chipped/wall_burning_coal_lantern	block.amendments.chipped.wall_burning_coal_lantern	hardness 3.5
+block	amendments:chipped/wall_checkered_iron_lantern	block.amendments.chipped.wall_checkered_iron_lantern	hardness 3.5
+block	amendments:chipped/wall_checkered_iron_soul_lantern	block.amendments.chipped.wall_checkered_iron_soul_lantern	hardness 3.5
+block	amendments:chipped/wall_dark_blue_paper_lantern	block.amendments.chipped.wall_dark_blue_paper_lantern	hardness 3.5
+block	amendments:chipped/wall_ender_lantern	block.amendments.chipped.wall_ender_lantern	hardness 3.5
+block	amendments:chipped/wall_golden_paper_soul_lantern	block.amendments.chipped.wall_golden_paper_soul_lantern	hardness 3.5
+block	amendments:chipped/wall_gray_paper_soul_lantern	block.amendments.chipped.wall_gray_paper_soul_lantern	hardness 3.5
+block	amendments:chipped/wall_green_paper_lantern	block.amendments.chipped.wall_green_paper_lantern	hardness 3.5
+block	amendments:chipped/wall_iron_bowl_lantern	block.amendments.chipped.wall_iron_bowl_lantern	hardness 3.5
+block	amendments:chipped/wall_iron_bowl_soul_lantern	block.amendments.chipped.wall_iron_bowl_soul_lantern	hardness 3.5
+block	amendments:chipped/wall_lime_paper_soul_lantern	block.amendments.chipped.wall_lime_paper_soul_lantern	hardness 3.5
+block	amendments:chipped/wall_orange_paper_soul_lantern	block.amendments.chipped.wall_orange_paper_soul_lantern	hardness 3.5
+block	amendments:chipped/wall_purple_paper_lantern	block.amendments.chipped.wall_purple_paper_lantern	hardness 3.5
+block	amendments:chipped/wall_red_paper_lantern	block.amendments.chipped.wall_red_paper_lantern	hardness 3.5
+block	amendments:chipped/wall_small_green_lantern	block.amendments.chipped.wall_small_green_lantern	hardness 3.5
+block	amendments:chipped/wall_small_red_soul_lantern	block.amendments.chipped.wall_small_red_soul_lantern	hardness 3.5
+block	amendments:chipped/wall_white_paper_lantern	block.amendments.chipped.wall_white_paper_lantern	hardness 3.5
+block	amendments:chipped/wall_wooden_cage_lantern	block.amendments.chipped.wall_wooden_cage_lantern	hardness 3.5
+block	amendments:chipped/wall_wooden_cage_soul_lantern	block.amendments.chipped.wall_wooden_cage_soul_lantern	hardness 3.5
+block	amendments:chipped/wall_wrought_iron_lantern	block.amendments.chipped.wall_wrought_iron_lantern	hardness 3.5
+block	amendments:chipped/wall_yellow_paper_soul_lantern	block.amendments.chipped.wall_yellow_paper_soul_lantern	hardness 3.5
+block	amendments:chipped/wall_yellow_tube_lantern	block.amendments.chipped.wall_yellow_tube_lantern	hardness 3.5
+block	amendments:createaddition/double_chocolate_cake	Cake	hardness 0.5
+block	amendments:createaddition/double_honey_cake	Cake	hardness 0.5
+block	amendments:directional_cake	Cake	hardness 0.5
+block	amendments:double_cake	Cake	hardness 0.5
+block	amendments:dye_cauldron	Dye Cauldron	hardness 2
+block	amendments:eternal_starlight/wall_amaramber_lantern	block.amendments.eternal_starlight.wall_amaramber_lantern	hardness 3.5
+block	amendments:eternal_starlight/wall_eternal_ice_lantern	block.amendments.eternal_starlight.wall_eternal_ice_lantern	hardness 3.5
+block	amendments:eternal_starlight/wall_haze_ice_lantern	block.amendments.eternal_starlight.wall_haze_ice_lantern	hardness 3.5
+block	amendments:forbidden_arcanus/wall_deorum_lantern	block.amendments.forbidden_arcanus.wall_deorum_lantern	hardness 3.5
+block	amendments:forbidden_arcanus/wall_deorum_soul_lantern	block.amendments.forbidden_arcanus.wall_deorum_soul_lantern	hardness 3.5
+block	amendments:hanging_flower_pot	Flower Pot	hardness 0
+block	amendments:infernalexp/wall_glowlight_lantern	block.amendments.infernalexp.wall_glowlight_lantern	hardness 3.5
+block	amendments:liquid_cauldron	Liquid Cauldron	hardness 2
+block	amendments:neapolitan/double_adzuki_cake	Cake	hardness 0.5
+block	amendments:neapolitan/double_banana_cake	Cake	hardness 0.5
+block	amendments:neapolitan/double_chocolate_cake	Cake	hardness 0.5
+block	amendments:neapolitan/double_mint_cake	Cake	hardness 0.5
+block	amendments:neapolitan/double_strawberry_cake	Cake	hardness 0.5
+block	amendments:neapolitan/double_vanilla_cake	Cake	hardness 0.5
+block	amendments:neovitae/wall_blood_lantern	block.amendments.neovitae.wall_blood_lantern	hardness 3.5
+block	amendments:netherexp/wall_treacherous_lantern	block.amendments.netherexp.wall_treacherous_lantern	hardness 3.5
+block	amendments:skull_candle	block.amendments.skull_candle	hardness 1
+block	amendments:skull_candle_soul	block.amendments.skull_candle_soul	hardness 1
+block	amendments:skull_candle_soul_wall	block.amendments.skull_candle_soul_wall	hardness 1
+block	amendments:skull_candle_wall	block.amendments.skull_candle_wall	hardness 1
+block	amendments:skull_pile	Skull Pile	hardness 1
+block	amendments:subterrous/wall_redstone_lantern	block.amendments.subterrous.wall_redstone_lantern	hardness 3.5
+block	amendments:supplementaries/wall_redstone_lantern	block.amendments.supplementaries.wall_redstone_lantern	hardness 3.5
+block	amendments:tf_dnv/wall_shroom_lantern	block.amendments.tf_dnv.wall_shroom_lantern	hardness 3.5
+block	amendments:tf_dnv/wall_steeleaf_lantern	block.amendments.tf_dnv.wall_steeleaf_lantern	hardness 3.5
+block	amendments:tool_hook	Tool Hook	hardness 0
+block	amendments:twilightdelight/double_aurora_cake	Cake	hardness 0.5
+block	amendments:twilightdelight/double_glacier_cake	Cake	hardness 0.5
+block	amendments:twilightdelight/double_phytochemical_cake	Cake	hardness 0.5
+block	amendments:twilightdelight/double_torchberry_cake	Cake	hardness 0.5
+block	amendments:wall_lantern	Wall Lantern	hardness 3.5
+block	amendments:wall_soul_lantern	block.amendments.wall_soul_lantern	hardness 3.5
+block	amendments:water_lily_pad	Lily Pad	hardness 0
+entity-other	amendments:falling_lantern	entity.amendments.falling_lantern	misc
+entity-other	amendments:medium_dragon_fireball	entity.amendments.medium_dragon_fireball	misc
+entity-other	amendments:medium_fireball	entity.amendments.medium_fireball	misc
+item	amendments:dragon_charge	Dragon Charge		recipe crafting_shapeless×1 [amendments:dragon_charge]
+item	amendments:dye_bottle	Dye Bottle

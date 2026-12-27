@@ -1,0 +1,16 @@
+kind	id	name	stats	obtain	used_in
+block	grimpipes:reaper_pipe	Reaper Pipe	hardness 0.6
+item	grimpipes:chemical_pipe	Reaper Chemical Pipe		recipe crafting_shaped×1 [grimpipes:chemical_pipe]
+item	grimpipes:energy_pipe	Reaper Energy Pipe		recipe crafting_shaped×1 [grimpipes:energy_pipe]	1: grimpipes:omni_pipe
+item	grimpipes:field_guide	Reaper Field Guide		recipe crafting_shapeless×1 [grimpipes:field_guide]
+item	grimpipes:fluid_pipe	Reaper Fluid Pipe		recipe crafting_shaped×1 [grimpipes:fluid_pipe]	1: grimpipes:omni_pipe
+item	grimpipes:item_pipe	Reaper Item Pipe		recipe crafting_shaped×1 [grimpipes:item_pipe]	2: grimpipes:field_guide, grimpipes:omni_pipe
+item	grimpipes:omni_pipe	Reaper Omni Pipe		recipe crafting_shaped×1 [grimpipes:omni_pipe]
+item	grimpipes:reaper_imprint	Reaper Imprint		recipe crafting_shapeless×1 [grimpipes:reaper_imprint]
+item	grimpipes:reaper_wrench	Reaper Wrench		recipe crafting_shaped×1 [grimpipes:reaper_wrench]
+item	grimpipes:restless_upgrade	Restless Pipe Upgrade		recipe crafting_shaped×1 [grimpipes:restless_upgrade]	1: grimpipes:wraithbound_upgrade
+item	grimpipes:soul_link	Soul Link		recipe crafting_shaped×2 [grimpipes:soul_link (+1)]
+item	grimpipes:soulforged_upgrade	Soulforged Pipe Upgrade		recipe crafting_shaped×2 [grimpipes:soulforged_upgrade (+1)]
+item	grimpipes:tag_filter	Reaper Tag Filter		recipe crafting_shapeless×1 [grimpipes:tag_filter]
+item	grimpipes:whispering_upgrade	Whispering Pipe Upgrade		recipe crafting_shaped×1 [grimpipes:whispering_upgrade]	1: grimpipes:restless_upgrade
+item	grimpipes:wraithbound_upgrade	Wraithbound Pipe Upgrade		recipe crafting_shaped×1 [grimpipes:wraithbound_upgrade]	2: grimpipes:soulforged_upgrade, grimpipes:soulforged_upgrade_from_grim_soul

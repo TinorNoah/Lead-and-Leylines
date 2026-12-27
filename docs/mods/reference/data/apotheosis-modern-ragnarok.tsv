@@ -1,0 +1,44 @@
+kind	id	name	stats	obtain	used_in
+affix	apotheosis_modern_ragnarok:all_gun/attribute/adrenalinic			data file
+affix	apotheosis_modern_ragnarok:all_gun/attribute/large_capacity			data file
+affix	apotheosis_modern_ragnarok:all_gun/attribute/lightweight			data file
+affix	apotheosis_modern_ragnarok:all_gun/attribute/mundane			data file
+affix	apotheosis_modern_ragnarok:all_gun/attribute/tungstenic			data file
+affix	apotheosis_modern_ragnarok:all_gun/mob_effect/eldritch			data file
+affix	apotheosis_modern_ragnarok:all_gun/mob_effect/studious			data file
+affix	apotheosis_modern_ragnarok:all_gun/special/armor_squash			data file
+affix	apotheosis_modern_ragnarok:all_gun/special/background_reload			data file
+affix	apotheosis_modern_ragnarok:all_gun/special/frugality			data file
+affix	apotheosis_modern_ragnarok:all_gun/special/head_explode			data file
+affix	apotheosis_modern_ragnarok:all_gun/special/magical_shot			data file
+affix	apotheosis_modern_ragnarok:bolt_action/attribute/cold_damage			data file
+affix	apotheosis_modern_ragnarok:bolt_action/attribute/crit_chance			data file
+affix	apotheosis_modern_ragnarok:bolt_action/attribute/crit_damage			data file
+affix	apotheosis_modern_ragnarok:bolt_action/attribute/fire_damage			data file
+affix	apotheosis_modern_ragnarok:bolt_action/attribute/life_steal_x			data file
+affix	apotheosis_modern_ragnarok:bolt_action/mob_effect/bleeding			data file
+affix	apotheosis_modern_ragnarok:bolt_action/mob_effect/grievous			data file
+affix	apotheosis_modern_ragnarok:bolt_action/mob_effect/sundering			data file
+affix	apotheosis_modern_ragnarok:non_bolt_action/attribute/crit_chance			data file
+affix	apotheosis_modern_ragnarok:non_bolt_action/attribute/crit_damage			data file
+affix	apotheosis_modern_ragnarok:non_bolt_action/attribute/life_steal			data file
+affix	apotheosis_modern_ragnarok:non_bolt_action/mob_effect/bleeding			data file
+affix	apotheosis_modern_ragnarok:non_bolt_action/mob_effect/grievous			data file
+affix	apotheosis_modern_ragnarok:non_bolt_action/mob_effect/sundering			data file
+affix	apotheosis_modern_ragnarok:rapid_fire/attribute/cold_damage			data file
+affix	apotheosis_modern_ragnarok:rapid_fire/attribute/fire_damage			data file
+affix	apotheosis_modern_ragnarok:shotgun/attribute/cold_damage			data file
+affix	apotheosis_modern_ragnarok:shotgun/attribute/fire_damage			data file
+effect	apotheosis_modern_ragnarok:fire_dot	Scorching
+effect	apotheosis_modern_ragnarok:freeze	Freezing
+effect	apotheosis_modern_ragnarok:tyranny	Tyrant Form
+effect	apotheosis_modern_ragnarok:verdant_ruin	Verdant Form
+enchantment	apotheosis_modern_ragnarok:emergency_protector	Emergency Protector	max level 6	on tacz:modern_kinetic_gun
+enchantment	apotheosis_modern_ragnarok:last_stand	Last Stand	max level 2	on tacz:modern_kinetic_gun
+enchantment	apotheosis_modern_ragnarok:perfect_block	Perfect Blocking	max level 3	on []
+enchantment	apotheosis_modern_ragnarok:projection_magic	Projection Magic	max level 6	on []
+enchantment	apotheosis_modern_ragnarok:riptide_warhead	Riptide Warhead	max level 4	on tacz:modern_kinetic_gun
+enchantment	apotheosis_modern_ragnarok:stability	Stability	max level 6	on tacz:modern_kinetic_gun
+enchantment	apotheosis_modern_ragnarok:survival_instinct	Survival Instinct	max level 3	on tacz:modern_kinetic_gun
+gem	apotheosis_modern_ragnarok:core/amr/magnum			data file
+item	apotheosis_modern_ragnarok:izanagi_object	Izanagi Object

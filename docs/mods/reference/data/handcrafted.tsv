@@ -1,0 +1,288 @@
+kind	id	name	stats	obtain	used_in
+entity-other	handcrafted:fancy_painting	Fancy Painting	misc
+entity-other	handcrafted:seat	Seat	misc
+item	handcrafted:acacia_bench	Acacia Bench		recipe crafting_shaped×1 [handcrafted:acacia_bench]; mined handcrafted:acacia_bench
+item	handcrafted:acacia_chair	Acacia Chair		recipe crafting_shaped×1 [handcrafted:acacia_chair]; mined handcrafted:acacia_chair
+item	handcrafted:acacia_corner_trim	Acacia Corner Trim		recipe crafting_shaped×1 [handcrafted:acacia_corner_trim]; mined handcrafted:acacia_corner_trim
+item	handcrafted:acacia_couch	Acacia Couch		recipe crafting_shaped×1 [handcrafted:acacia_couch]; mined handcrafted:acacia_couch
+item	handcrafted:acacia_counter	Acacia Counter		recipe crafting_shaped×1 [handcrafted:acacia_counter]; mined handcrafted:acacia_counter
+item	handcrafted:acacia_cupboard	Acacia Cupboard		recipe crafting_shaped×1 [handcrafted:acacia_cupboard]; mined handcrafted:acacia_cupboard
+item	handcrafted:acacia_desk	Acacia Desk		recipe crafting_shaped×1 [handcrafted:acacia_desk]; mined handcrafted:acacia_desk
+item	handcrafted:acacia_dining_bench	Acacia Dining Bench		recipe crafting_shaped×1 [handcrafted:acacia_dining_bench]; mined handcrafted:acacia_dining_bench
+item	handcrafted:acacia_drawer	Acacia Drawer		recipe crafting_shaped×1 [handcrafted:acacia_drawer]; mined handcrafted:acacia_drawer
+item	handcrafted:acacia_fancy_bed	Acacia Fancy Bed		recipe crafting_shaped×1 [handcrafted:acacia_fancy_bed]; mined handcrafted:acacia_fancy_bed
+item	handcrafted:acacia_nightstand	Acacia Nightstand		recipe crafting_shaped×1 [handcrafted:acacia_nightstand]; mined handcrafted:acacia_nightstand
+item	handcrafted:acacia_pillar_trim	Acacia Pillar Trim		recipe crafting_shaped×1 [handcrafted:acacia_pillar_trim]; mined handcrafted:acacia_pillar_trim
+item	handcrafted:acacia_shelf	Acacia Shelf		recipe crafting_shaped×1 [handcrafted:acacia_shelf]; mined handcrafted:acacia_shelf
+item	handcrafted:acacia_side_table	Acacia Side Table		recipe crafting_shaped×1 [handcrafted:acacia_side_table]; mined handcrafted:acacia_side_table
+item	handcrafted:acacia_table	Acacia Table		recipe crafting_shaped×1 [handcrafted:acacia_table]; mined handcrafted:acacia_table
+item	handcrafted:andesite_corner_trim	Andesite Corner Trim		recipe crafting_shaped×1 [handcrafted:andesite_corner_trim]; mined handcrafted:andesite_corner_trim
+item	handcrafted:andesite_pillar_trim	Andesite Pillar Trim		recipe crafting_shaped×1 [handcrafted:andesite_pillar_trim]; mined handcrafted:andesite_pillar_trim
+item	handcrafted:bamboo_bench	Bamboo Bench		recipe crafting_shaped×1 [handcrafted:bamboo_bench]; mined handcrafted:bamboo_bench
+item	handcrafted:bamboo_chair	Bamboo Chair		recipe crafting_shaped×1 [handcrafted:bamboo_chair]; mined handcrafted:bamboo_chair
+item	handcrafted:bamboo_corner_trim	Bamboo Corner Trim		recipe crafting_shaped×1 [handcrafted:bamboo_corner_trim]; mined handcrafted:bamboo_corner_trim
+item	handcrafted:bamboo_couch	Bamboo Couch		recipe crafting_shaped×1 [handcrafted:bamboo_couch]; mined handcrafted:bamboo_couch
+item	handcrafted:bamboo_counter	Bamboo Counter		recipe crafting_shaped×1 [handcrafted:bamboo_counter]; mined handcrafted:bamboo_counter
+item	handcrafted:bamboo_cupboard	Bamboo Cupboard		recipe crafting_shaped×1 [handcrafted:bamboo_cupboard]; mined handcrafted:bamboo_cupboard
+item	handcrafted:bamboo_desk	Bamboo Desk		recipe crafting_shaped×1 [handcrafted:bamboo_desk]; mined handcrafted:bamboo_desk
+item	handcrafted:bamboo_dining_bench	Bamboo Dining Bench		recipe crafting_shaped×1 [handcrafted:bamboo_dining_bench]; mined handcrafted:bamboo_dining_bench
+item	handcrafted:bamboo_drawer	Bamboo Drawer		recipe crafting_shaped×1 [handcrafted:bamboo_drawer]; mined handcrafted:bamboo_drawer
+item	handcrafted:bamboo_fancy_bed	Bamboo Fancy Bed		recipe crafting_shaped×1 [handcrafted:bamboo_fancy_bed]; mined handcrafted:bamboo_fancy_bed
+item	handcrafted:bamboo_nightstand	Bamboo Nightstand		recipe crafting_shaped×1 [handcrafted:bamboo_nightstand]; mined handcrafted:bamboo_nightstand
+item	handcrafted:bamboo_pillar_trim	Bamboo Pillar Trim		recipe crafting_shaped×1 [handcrafted:bamboo_pillar_trim]; mined handcrafted:bamboo_pillar_trim
+item	handcrafted:bamboo_shelf	Bamboo Shelf		recipe crafting_shaped×1 [handcrafted:bamboo_shelf]; mined handcrafted:bamboo_shelf
+item	handcrafted:bamboo_side_table	Bamboo Side Table		recipe crafting_shaped×1 [handcrafted:bamboo_side_table]; mined handcrafted:bamboo_side_table
+item	handcrafted:bamboo_table	Bamboo Table		recipe crafting_shaped×1 [handcrafted:bamboo_table]; mined handcrafted:bamboo_table
+item	handcrafted:bear_trophy	Bear Trophy		recipe crafting_shaped×1 [handcrafted:bear_trophy]; mined handcrafted:bear_trophy
+item	handcrafted:bench	Bench		recipe crafting_shaped×1 [handcrafted:bench]; mined handcrafted:bench	1: handcrafted:frozen_bench
+item	handcrafted:berry_jam_jar	Berry Jam Jar		recipe crafting_shapeless×1 [handcrafted:berry_jam_jar]; mined handcrafted:berry_jam_jar
+item	handcrafted:birch_bench	Birch Bench		recipe crafting_shaped×1 [handcrafted:birch_bench]; mined handcrafted:birch_bench
+item	handcrafted:birch_chair	Birch Chair		recipe crafting_shaped×1 [handcrafted:birch_chair]; mined handcrafted:birch_chair
+item	handcrafted:birch_corner_trim	Birch Corner Trim		recipe crafting_shaped×1 [handcrafted:birch_corner_trim]; mined handcrafted:birch_corner_trim
+item	handcrafted:birch_couch	Birch Couch		recipe crafting_shaped×1 [handcrafted:birch_couch]; mined handcrafted:birch_couch
+item	handcrafted:birch_counter	Birch Counter		recipe crafting_shaped×1 [handcrafted:birch_counter]; mined handcrafted:birch_counter
+item	handcrafted:birch_cupboard	Birch Cupboard		recipe crafting_shaped×1 [handcrafted:birch_cupboard]; mined handcrafted:birch_cupboard
+item	handcrafted:birch_desk	Birch Desk		recipe crafting_shaped×1 [handcrafted:birch_desk]; mined handcrafted:birch_desk
+item	handcrafted:birch_dining_bench	Birch Dining Bench		recipe crafting_shaped×1 [handcrafted:birch_dining_bench]; mined handcrafted:birch_dining_bench
+item	handcrafted:birch_drawer	Birch Drawer		recipe crafting_shaped×1 [handcrafted:birch_drawer]; mined handcrafted:birch_drawer
+item	handcrafted:birch_fancy_bed	Birch Fancy Bed		recipe crafting_shaped×1 [handcrafted:birch_fancy_bed]; mined handcrafted:birch_fancy_bed
+item	handcrafted:birch_nightstand	Birch Nightstand		recipe crafting_shaped×1 [handcrafted:birch_nightstand]; mined handcrafted:birch_nightstand
+item	handcrafted:birch_pillar_trim	Birch Pillar Trim		recipe crafting_shaped×1 [handcrafted:birch_pillar_trim]; mined handcrafted:birch_pillar_trim
+item	handcrafted:birch_shelf	Birch Shelf		recipe crafting_shaped×1 [handcrafted:birch_shelf]; mined handcrafted:birch_shelf
+item	handcrafted:birch_side_table	Birch Side Table		recipe crafting_shaped×1 [handcrafted:birch_side_table]; mined handcrafted:birch_side_table
+item	handcrafted:birch_table	Birch Table		recipe crafting_shaped×1 [handcrafted:birch_table]; mined handcrafted:birch_table
+item	handcrafted:black_cushion	Black Cushion		recipe crafting_shaped×1, crafting_shapeless×1 [handcrafted:black_cushion (+1)]; mined handcrafted:black_cushion	8: mekanism:pigment_extracting/candle/black, mekanism:pigment_extracting/carpet/black (+6)
+item	handcrafted:black_sheet	Black Sheet		recipe crafting_shapeless×2 [handcrafted:black_sheet (+1)]	8: mekanism:pigment_extracting/candle/black, mekanism:pigment_extracting/carpet/black (+6)
+item	handcrafted:blackstone_corner_trim	Blackstone Corner Trim		recipe crafting_shaped×1 [handcrafted:blackstone_corner_trim]; mined handcrafted:blackstone_corner_trim
+item	handcrafted:blackstone_pillar_trim	Blackstone Pillar Trim		recipe crafting_shaped×1 [handcrafted:blackstone_pillar_trim]; mined handcrafted:blackstone_pillar_trim
+item	handcrafted:blaze_trophy	Blaze Trophy		recipe crafting_shaped×1 [handcrafted:blaze_trophy]; mined handcrafted:blaze_trophy
+item	handcrafted:blue_bowl	Blue Bowl		recipe crafting_shapeless×1 [handcrafted:blue_bowl]; mined handcrafted:blue_bowl
+item	handcrafted:blue_crockery_combo	Blue Crockery Combo		recipe crafting_shapeless×1 [handcrafted:blue_crockery_combo]; mined handcrafted:blue_crockery_combo
+item	handcrafted:blue_cup	Blue Cup		recipe crafting_shapeless×1 [handcrafted:blue_cup]; mined handcrafted:blue_cup
+item	handcrafted:blue_cushion	Blue Cushion		recipe crafting_shaped×1, crafting_shapeless×1 [handcrafted:blue_cushion (+1)]; mined handcrafted:blue_cushion	8: mekanism:pigment_extracting/candle/blue, mekanism:pigment_extracting/carpet/blue (+6)
+item	handcrafted:blue_glazed_medium_pot	Blue Glazed Medium Pot		recipe crafting_shapeless×1 [handcrafted:blue_glazed_medium_pot]; mined handcrafted:blue_glazed_medium_pot
+item	handcrafted:blue_glazed_thick_pot	Blue Glazed Thick Pot		recipe crafting_shapeless×1 [handcrafted:blue_glazed_thick_pot]; mined handcrafted:blue_glazed_thick_pot
+item	handcrafted:blue_glazed_thin_pot	Blue Glazed Thin Pot		recipe crafting_shapeless×1 [handcrafted:blue_glazed_thin_pot]; mined handcrafted:blue_glazed_thin_pot
+item	handcrafted:blue_glazed_wide_pot	Blue Glazed Wide Pot		recipe crafting_shapeless×1 [handcrafted:blue_glazed_wide_pot]; mined handcrafted:blue_glazed_wide_pot
+item	handcrafted:blue_plate	Blue Plate		recipe crafting_shapeless×1 [handcrafted:blue_plate]; mined handcrafted:blue_plate
+item	handcrafted:blue_sheet	Blue Sheet		recipe crafting_shapeless×2 [handcrafted:blue_sheet (+1)]	8: mekanism:pigment_extracting/candle/blue, mekanism:pigment_extracting/carpet/blue (+6)
+item	handcrafted:bricks_corner_trim	Bricks Corner Trim		recipe crafting_shaped×1 [handcrafted:bricks_corner_trim]; mined handcrafted:bricks_corner_trim
+item	handcrafted:bricks_pillar_trim	Bricks Pillar Trim		recipe crafting_shaped×1 [handcrafted:bricks_pillar_trim]; mined handcrafted:bricks_pillar_trim
+item	handcrafted:brown_cushion	Brown Cushion		recipe crafting_shaped×1, crafting_shapeless×1 [handcrafted:brown_cushion (+1)]; mined handcrafted:brown_cushion	8: mekanism:pigment_extracting/candle/brown, mekanism:pigment_extracting/carpet/brown (+6)
+item	handcrafted:brown_sheet	Brown Sheet		recipe crafting_shapeless×2 [handcrafted:brown_sheet (+1)]	8: mekanism:pigment_extracting/candle/brown, mekanism:pigment_extracting/carpet/brown (+6)
+item	handcrafted:calcite_corner_trim	Calcite Corner Trim		recipe crafting_shaped×1 [handcrafted:calcite_corner_trim]; mined handcrafted:calcite_corner_trim
+item	handcrafted:calcite_pillar_trim	Calcite Pillar Trim		recipe crafting_shaped×1 [handcrafted:calcite_pillar_trim]; mined handcrafted:calcite_pillar_trim
+item	handcrafted:cherry_bench	Cherry Bench		recipe crafting_shaped×1 [handcrafted:cherry_bench]; mined handcrafted:cherry_bench
+item	handcrafted:cherry_chair	Cherry Chair		recipe crafting_shaped×1 [handcrafted:cherry_chair]; mined handcrafted:cherry_chair
+item	handcrafted:cherry_corner_trim	Cherry Corner Trim		recipe crafting_shaped×1 [handcrafted:cherry_corner_trim]; mined handcrafted:cherry_corner_trim
+item	handcrafted:cherry_couch	Cherry Couch		recipe crafting_shaped×1 [handcrafted:cherry_couch]; mined handcrafted:cherry_couch
+item	handcrafted:cherry_counter	Cherry Counter		recipe crafting_shaped×1 [handcrafted:cherry_counter]; mined handcrafted:cherry_counter
+item	handcrafted:cherry_cupboard	Cherry Cupboard		recipe crafting_shaped×1 [handcrafted:cherry_cupboard]; mined handcrafted:cherry_cupboard
+item	handcrafted:cherry_desk	Cherry Desk		recipe crafting_shaped×1 [handcrafted:cherry_desk]; mined handcrafted:cherry_desk
+item	handcrafted:cherry_dining_bench	Cherry Dining Bench		recipe crafting_shaped×1 [handcrafted:cherry_dining_bench]; mined handcrafted:cherry_dining_bench
+item	handcrafted:cherry_drawer	Cherry Drawer		recipe crafting_shaped×1 [handcrafted:cherry_drawer]; mined handcrafted:cherry_drawer
+item	handcrafted:cherry_fancy_bed	Cherry Fancy Bed		recipe crafting_shaped×1 [handcrafted:cherry_fancy_bed]; mined handcrafted:cherry_fancy_bed
+item	handcrafted:cherry_nightstand	Cherry Nightstand		recipe crafting_shaped×1 [handcrafted:cherry_nightstand]; mined handcrafted:cherry_nightstand
+item	handcrafted:cherry_pillar_trim	Cherry Pillar Trim		recipe crafting_shaped×1 [handcrafted:cherry_pillar_trim]; mined handcrafted:cherry_pillar_trim
+item	handcrafted:cherry_shelf	Cherry Shelf		recipe crafting_shaped×1 [handcrafted:cherry_shelf]; mined handcrafted:cherry_shelf
+item	handcrafted:cherry_side_table	Cherry Side Table		recipe crafting_shaped×1 [handcrafted:cherry_side_table]; mined handcrafted:cherry_side_table
+item	handcrafted:cherry_table	Cherry Table		recipe crafting_shaped×1 [handcrafted:cherry_table]; mined handcrafted:cherry_table
+item	handcrafted:creeper_trophy	Creeper Trophy		recipe crafting_shaped×1 [handcrafted:creeper_trophy]; mined handcrafted:creeper_trophy
+item	handcrafted:crimson_bench	Crimson Bench		recipe crafting_shaped×1 [handcrafted:crimson_bench]; mined handcrafted:crimson_bench
+item	handcrafted:crimson_chair	Crimson Chair		recipe crafting_shaped×1 [handcrafted:crimson_chair]; mined handcrafted:crimson_chair
+item	handcrafted:crimson_corner_trim	Crimson Corner Trim		recipe crafting_shaped×1 [handcrafted:crimson_corner_trim]; mined handcrafted:crimson_corner_trim
+item	handcrafted:crimson_couch	Crimson Couch		recipe crafting_shaped×1 [handcrafted:crimson_couch]; mined handcrafted:crimson_couch
+item	handcrafted:crimson_counter	Crimson Counter		recipe crafting_shaped×1 [handcrafted:crimson_counter]; mined handcrafted:crimson_counter
+item	handcrafted:crimson_cupboard	Crimson Cupboard		recipe crafting_shaped×1 [handcrafted:crimson_cupboard]; mined handcrafted:crimson_cupboard
+item	handcrafted:crimson_desk	Crimson Desk		recipe crafting_shaped×1 [handcrafted:crimson_desk]; mined handcrafted:crimson_desk
+item	handcrafted:crimson_dining_bench	Crimson Dining Bench		recipe crafting_shaped×1 [handcrafted:crimson_dining_bench]; mined handcrafted:crimson_dining_bench
+item	handcrafted:crimson_drawer	Crimson Drawer		recipe crafting_shaped×1 [handcrafted:crimson_drawer]; mined handcrafted:crimson_drawer
+item	handcrafted:crimson_fancy_bed	Crimson Fancy Bed		recipe crafting_shaped×1 [handcrafted:crimson_fancy_bed]; mined handcrafted:crimson_fancy_bed
+item	handcrafted:crimson_nightstand	Crimson Nightstand		recipe crafting_shaped×1 [handcrafted:crimson_nightstand]; mined handcrafted:crimson_nightstand
+item	handcrafted:crimson_pillar_trim	Crimson Pillar Trim		recipe crafting_shaped×1 [handcrafted:crimson_pillar_trim]; mined handcrafted:crimson_pillar_trim
+item	handcrafted:crimson_shelf	Crimson Shelf		recipe crafting_shaped×1 [handcrafted:crimson_shelf]; mined handcrafted:crimson_shelf
+item	handcrafted:crimson_side_table	Crimson Side Table		recipe crafting_shaped×1 [handcrafted:crimson_side_table]; mined handcrafted:crimson_side_table
+item	handcrafted:crimson_table	Crimson Table		recipe crafting_shaped×1 [handcrafted:crimson_table]; mined handcrafted:crimson_table
+item	handcrafted:cyan_cushion	Cyan Cushion		recipe crafting_shaped×1, crafting_shapeless×1 [handcrafted:cyan_cushion (+1)]; mined handcrafted:cyan_cushion	8: mekanism:pigment_extracting/candle/cyan, mekanism:pigment_extracting/carpet/cyan (+6)
+item	handcrafted:cyan_sheet	Cyan Sheet		recipe crafting_shapeless×2 [handcrafted:cyan_sheet (+1)]	8: mekanism:pigment_extracting/candle/cyan, mekanism:pigment_extracting/carpet/cyan (+6)
+item	handcrafted:dark_oak_bench	Dark Oak Bench		recipe crafting_shaped×1 [handcrafted:dark_oak_bench]; mined handcrafted:dark_oak_bench
+item	handcrafted:dark_oak_chair	Dark Oak Chair		recipe crafting_shaped×1 [handcrafted:dark_oak_chair]; mined handcrafted:dark_oak_chair
+item	handcrafted:dark_oak_corner_trim	Dark Oak Corner Trim		recipe crafting_shaped×1 [handcrafted:dark_oak_corner_trim]; mined handcrafted:dark_oak_corner_trim
+item	handcrafted:dark_oak_couch	Dark Oak Couch		recipe crafting_shaped×1 [handcrafted:dark_oak_couch]; mined handcrafted:dark_oak_couch
+item	handcrafted:dark_oak_counter	Dark Oak Counter		recipe crafting_shaped×1 [handcrafted:dark_oak_counter]; mined handcrafted:dark_oak_counter
+item	handcrafted:dark_oak_cupboard	Dark Oak Cupboard		recipe crafting_shaped×1 [handcrafted:dark_oak_cupboard]; mined handcrafted:dark_oak_cupboard
+item	handcrafted:dark_oak_desk	Dark Oak Desk		recipe crafting_shaped×1 [handcrafted:dark_oak_desk]; mined handcrafted:dark_oak_desk
+item	handcrafted:dark_oak_dining_bench	Dark Oak Dining Bench		recipe crafting_shaped×1 [handcrafted:dark_oak_dining_bench]; mined handcrafted:dark_oak_dining_bench
+item	handcrafted:dark_oak_drawer	Dark Oak Drawer		recipe crafting_shaped×1 [handcrafted:dark_oak_drawer]; mined handcrafted:dark_oak_drawer
+item	handcrafted:dark_oak_fancy_bed	Dark Oak Fancy Bed		recipe crafting_shaped×1 [handcrafted:dark_oak_fancy_bed]; mined handcrafted:dark_oak_fancy_bed
+item	handcrafted:dark_oak_nightstand	Dark Oak Nightstand		recipe crafting_shaped×1 [handcrafted:dark_oak_nightstand]; mined handcrafted:dark_oak_nightstand
+item	handcrafted:dark_oak_pillar_trim	Dark Oak Pillar Trim		recipe crafting_shaped×1 [handcrafted:dark_oak_pillar_trim]; mined handcrafted:dark_oak_pillar_trim
+item	handcrafted:dark_oak_shelf	Dark Oak Shelf		recipe crafting_shaped×1 [handcrafted:dark_oak_shelf]; mined handcrafted:dark_oak_shelf
+item	handcrafted:dark_oak_side_table	Dark Oak Side Table		recipe crafting_shaped×1 [handcrafted:dark_oak_side_table]; mined handcrafted:dark_oak_side_table
+item	handcrafted:dark_oak_table	Dark Oak Table		recipe crafting_shaped×1 [handcrafted:dark_oak_table]; mined handcrafted:dark_oak_table
+item	handcrafted:deepslate_corner_trim	Deepslate Corner Trim		recipe crafting_shaped×1 [handcrafted:deepslate_corner_trim]; mined handcrafted:deepslate_corner_trim
+item	handcrafted:deepslate_pillar_trim	Deepslate Pillar Trim		recipe crafting_shaped×1 [handcrafted:deepslate_pillar_trim]; mined handcrafted:deepslate_pillar_trim
+item	handcrafted:diorite_corner_trim	Diorite Corner Trim		recipe crafting_shaped×1 [handcrafted:diorite_corner_trim]; mined handcrafted:diorite_corner_trim
+item	handcrafted:diorite_pillar_trim	Diorite Pillar Trim		recipe crafting_shaped×1 [handcrafted:diorite_pillar_trim]; mined handcrafted:diorite_pillar_trim
+item	handcrafted:dripstone_corner_trim	Dripstone Corner Trim		recipe crafting_shaped×1 [handcrafted:dripstone_corner_trim]; mined handcrafted:dripstone_corner_trim
+item	handcrafted:dripstone_pillar_trim	Dripstone Pillar Trim		recipe crafting_shaped×1 [handcrafted:dripstone_pillar_trim]; mined handcrafted:dripstone_pillar_trim
+item	handcrafted:evoker_trophy	Evoker Trophy		recipe crafting_shaped×1 [handcrafted:evoker_trophy]; mined handcrafted:evoker_trophy
+item	handcrafted:fancy_painting	Fancy Painting		recipe crafting_shapeless×1 [handcrafted:fancy_painting]
+item	handcrafted:fox_trophy	Fox Trophy		recipe crafting_shaped×1 [handcrafted:fox_trophy]; mined handcrafted:fox_trophy
+item	handcrafted:frozen_bench	Frozen Bench		recipe crafting_shapeless×1 [handcrafted:frozen_bench]; mined handcrafted:frozen_bench
+item	handcrafted:goat_trophy	Goat Trophy		recipe crafting_shaped×1 [handcrafted:goat_trophy]; mined handcrafted:goat_trophy
+item	handcrafted:golden_medium_pot	Golden Medium Pot		recipe crafting_shapeless×1 [handcrafted:golden_medium_pot]; mined handcrafted:golden_medium_pot
+item	handcrafted:golden_thick_pot	Golden Thick Pot		recipe crafting_shapeless×1 [handcrafted:golden_thick_pot]; mined handcrafted:golden_thick_pot
+item	handcrafted:golden_thin_pot	Golden Thin Pot		recipe crafting_shapeless×1 [handcrafted:golden_thin_pot]; mined handcrafted:golden_thin_pot
+item	handcrafted:golden_wide_pot	Golden Wide Pot		recipe crafting_shapeless×1 [handcrafted:golden_wide_pot]; mined handcrafted:golden_wide_pot
+item	handcrafted:granite_corner_trim	Granite Corner Trim		recipe crafting_shaped×1 [handcrafted:granite_corner_trim]; mined handcrafted:granite_corner_trim
+item	handcrafted:granite_pillar_trim	Granite Pillar Trim		recipe crafting_shaped×1 [handcrafted:granite_pillar_trim]; mined handcrafted:granite_pillar_trim
+item	handcrafted:gray_cushion	Gray Cushion		recipe crafting_shaped×1, crafting_shapeless×1 [handcrafted:gray_cushion (+1)]; mined handcrafted:gray_cushion	8: mekanism:pigment_extracting/candle/gray, mekanism:pigment_extracting/carpet/gray (+6)
+item	handcrafted:gray_sheet	Gray Sheet		recipe crafting_shapeless×2 [handcrafted:gray_sheet (+1)]	8: mekanism:pigment_extracting/candle/gray, mekanism:pigment_extracting/carpet/gray (+6)
+item	handcrafted:green_cushion	Green Cushion		recipe crafting_shaped×1, crafting_shapeless×1 [handcrafted:green_cushion (+1)]; mined handcrafted:green_cushion	8: mekanism:pigment_extracting/candle/green, mekanism:pigment_extracting/carpet/green (+6)
+item	handcrafted:green_sheet	Green Sheet		recipe crafting_shapeless×2 [handcrafted:green_sheet (+1)]	8: mekanism:pigment_extracting/candle/green, mekanism:pigment_extracting/carpet/green (+6)
+item	handcrafted:hammer	Hammer		recipe crafting_shaped×1 [handcrafted:hammer]
+item	handcrafted:jungle_bench	Jungle Bench		recipe crafting_shaped×1 [handcrafted:jungle_bench]; mined handcrafted:jungle_bench
+item	handcrafted:jungle_chair	Jungle Chair		recipe crafting_shaped×1 [handcrafted:jungle_chair]; mined handcrafted:jungle_chair
+item	handcrafted:jungle_corner_trim	Jungle Corner Trim		recipe crafting_shaped×1 [handcrafted:jungle_corner_trim]; mined handcrafted:jungle_corner_trim
+item	handcrafted:jungle_couch	Jungle Couch		recipe crafting_shaped×1 [handcrafted:jungle_couch]; mined handcrafted:jungle_couch
+item	handcrafted:jungle_counter	Jungle Counter		recipe crafting_shaped×1 [handcrafted:jungle_counter]; mined handcrafted:jungle_counter
+item	handcrafted:jungle_cupboard	Jungle Cupboard		recipe crafting_shaped×1 [handcrafted:jungle_cupboard]; mined handcrafted:jungle_cupboard
+item	handcrafted:jungle_desk	Jungle Desk		recipe crafting_shaped×1 [handcrafted:jungle_desk]; mined handcrafted:jungle_desk
+item	handcrafted:jungle_dining_bench	Jungle Dining Bench		recipe crafting_shaped×1 [handcrafted:jungle_dining_bench]; mined handcrafted:jungle_dining_bench
+item	handcrafted:jungle_drawer	Jungle Drawer		recipe crafting_shaped×1 [handcrafted:jungle_drawer]; mined handcrafted:jungle_drawer
+item	handcrafted:jungle_fancy_bed	Jungle Fancy Bed		recipe crafting_shaped×1 [handcrafted:jungle_fancy_bed]; mined handcrafted:jungle_fancy_bed
+item	handcrafted:jungle_nightstand	Jungle Nightstand		recipe crafting_shaped×1 [handcrafted:jungle_nightstand]; mined handcrafted:jungle_nightstand
+item	handcrafted:jungle_pillar_trim	Jungle Pillar Trim		recipe crafting_shaped×1 [handcrafted:jungle_pillar_trim]; mined handcrafted:jungle_pillar_trim
+item	handcrafted:jungle_shelf	Jungle Shelf		recipe crafting_shaped×1 [handcrafted:jungle_shelf]; mined handcrafted:jungle_shelf
+item	handcrafted:jungle_side_table	Jungle Side Table		recipe crafting_shaped×1 [handcrafted:jungle_side_table]; mined handcrafted:jungle_side_table
+item	handcrafted:jungle_table	Jungle Table		recipe crafting_shaped×1 [handcrafted:jungle_table]; mined handcrafted:jungle_table
+item	handcrafted:kitchen_hood	Kitchen Hood		recipe crafting_shaped×1 [handcrafted:kitchen_hood]; mined handcrafted:kitchen_hood
+item	handcrafted:kitchen_hood_pipe	Kitchen Hood Pipe		recipe crafting_shaped×1 [handcrafted:kitchen_hood_pipe]; mined handcrafted:kitchen_hood_pipe	1: handcrafted:kitchen_hood
+item	handcrafted:light_blue_cushion	Light Blue Cushion		recipe crafting_shaped×1, crafting_shapeless×1 [handcrafted:light_blue_cushion (+1)]; mined handcrafted:light_blue_cushion	8: mekanism:pigment_extracting/candle/light_blue, mekanism:pigment_extracting/carpet/light_blue (+6)
+item	handcrafted:light_blue_sheet	Light Blue Sheet		recipe crafting_shapeless×2 [handcrafted:light_blue_sheet (+1)]	8: mekanism:pigment_extracting/candle/light_blue, mekanism:pigment_extracting/carpet/light_blue (+6)
+item	handcrafted:light_gray_cushion	Light Gray Cushion		recipe crafting_shaped×1, crafting_shapeless×1 [handcrafted:light_gray_cushion (+1)]; mined handcrafted:light_gray_cushion	8: mekanism:pigment_extracting/candle/light_gray, mekanism:pigment_extracting/carpet/light_gray (+6)
+item	handcrafted:light_gray_sheet	Light Gray Sheet		recipe crafting_shapeless×2 [handcrafted:light_gray_sheet (+1)]	8: mekanism:pigment_extracting/candle/light_gray, mekanism:pigment_extracting/carpet/light_gray (+6)
+item	handcrafted:lime_cushion	Lime Cushion		recipe crafting_shaped×1, crafting_shapeless×1 [handcrafted:lime_cushion (+1)]; mined handcrafted:lime_cushion	8: mekanism:pigment_extracting/candle/lime, mekanism:pigment_extracting/carpet/lime (+6)
+item	handcrafted:lime_sheet	Lime Sheet		recipe crafting_shapeless×2 [handcrafted:lime_sheet (+1)]	8: mekanism:pigment_extracting/candle/lime, mekanism:pigment_extracting/carpet/lime (+6)
+item	handcrafted:magenta_cushion	Magenta Cushion		recipe crafting_shaped×1, crafting_shapeless×1 [handcrafted:magenta_cushion (+1)]; mined handcrafted:magenta_cushion	8: mekanism:pigment_extracting/candle/magenta, mekanism:pigment_extracting/carpet/magenta (+6)
+item	handcrafted:magenta_sheet	Magenta Sheet		recipe crafting_shapeless×2 [handcrafted:magenta_sheet (+1)]	8: mekanism:pigment_extracting/candle/magenta, mekanism:pigment_extracting/carpet/magenta (+6)
+item	handcrafted:mangrove_bench	Mangrove Bench		recipe crafting_shaped×1 [handcrafted:mangrove_bench]; mined handcrafted:mangrove_bench
+item	handcrafted:mangrove_chair	Mangrove Chair		recipe crafting_shaped×1 [handcrafted:mangrove_chair]; mined handcrafted:mangrove_chair
+item	handcrafted:mangrove_corner_trim	Mangrove Corner Trim		recipe crafting_shaped×1 [handcrafted:mangrove_corner_trim]; mined handcrafted:mangrove_corner_trim
+item	handcrafted:mangrove_couch	Mangrove Couch		recipe crafting_shaped×1 [handcrafted:mangrove_couch]; mined handcrafted:mangrove_couch
+item	handcrafted:mangrove_counter	Mangrove Counter		recipe crafting_shaped×1 [handcrafted:mangrove_counter]; mined handcrafted:mangrove_counter
+item	handcrafted:mangrove_cupboard	Mangrove Cupboard		recipe crafting_shaped×1 [handcrafted:mangrove_cupboard]; mined handcrafted:mangrove_cupboard
+item	handcrafted:mangrove_desk	Mangrove Desk		recipe crafting_shaped×1 [handcrafted:mangrove_desk]; mined handcrafted:mangrove_desk
+item	handcrafted:mangrove_dining_bench	Mangrove Dining Bench		recipe crafting_shaped×1 [handcrafted:mangrove_dining_bench]; mined handcrafted:mangrove_dining_bench
+item	handcrafted:mangrove_drawer	Mangrove Drawer		recipe crafting_shaped×1 [handcrafted:mangrove_drawer]; mined handcrafted:mangrove_drawer
+item	handcrafted:mangrove_fancy_bed	Mangrove Fancy Bed		recipe crafting_shaped×1 [handcrafted:mangrove_fancy_bed]; mined handcrafted:mangrove_fancy_bed
+item	handcrafted:mangrove_nightstand	Mangrove Nightstand		recipe crafting_shaped×1 [handcrafted:mangrove_nightstand]; mined handcrafted:mangrove_nightstand
+item	handcrafted:mangrove_pillar_trim	Mangrove Pillar Trim		recipe crafting_shaped×1 [handcrafted:mangrove_pillar_trim]; mined handcrafted:mangrove_pillar_trim
+item	handcrafted:mangrove_shelf	Mangrove Shelf		recipe crafting_shaped×1 [handcrafted:mangrove_shelf]; mined handcrafted:mangrove_shelf
+item	handcrafted:mangrove_side_table	Mangrove Side Table		recipe crafting_shaped×1 [handcrafted:mangrove_side_table]; mined handcrafted:mangrove_side_table
+item	handcrafted:mangrove_table	Mangrove Table		recipe crafting_shaped×1 [handcrafted:mangrove_table]; mined handcrafted:mangrove_table
+item	handcrafted:oak_bench	Oak Bench		recipe crafting_shaped×1 [handcrafted:oak_bench]; mined handcrafted:oak_bench
+item	handcrafted:oak_chair	Oak Chair		recipe crafting_shaped×1 [handcrafted:oak_chair]; mined handcrafted:oak_chair
+item	handcrafted:oak_corner_trim	Oak Corner Trim		recipe crafting_shaped×1 [handcrafted:oak_corner_trim]; mined handcrafted:oak_corner_trim
+item	handcrafted:oak_couch	Oak Couch		recipe crafting_shaped×1 [handcrafted:oak_couch]; mined handcrafted:oak_couch
+item	handcrafted:oak_counter	Oak Counter		recipe crafting_shaped×1 [handcrafted:oak_counter]; mined handcrafted:oak_counter
+item	handcrafted:oak_cupboard	Oak Cupboard		recipe crafting_shaped×1 [handcrafted:oak_cupboard]; mined handcrafted:oak_cupboard
+item	handcrafted:oak_desk	Oak Desk		recipe crafting_shaped×1 [handcrafted:oak_desk]; mined handcrafted:oak_desk
+item	handcrafted:oak_dining_bench	Oak Dining Bench		recipe crafting_shaped×1 [handcrafted:oak_dining_bench]; mined handcrafted:oak_dining_bench
+item	handcrafted:oak_drawer	Oak Drawer		recipe crafting_shaped×1 [handcrafted:oak_drawer]; mined handcrafted:oak_drawer
+item	handcrafted:oak_fancy_bed	Oak Fancy Bed		recipe crafting_shaped×1 [handcrafted:oak_fancy_bed]; mined handcrafted:oak_fancy_bed
+item	handcrafted:oak_nightstand	Oak Nightstand		recipe crafting_shaped×1 [handcrafted:oak_nightstand]; mined handcrafted:oak_nightstand
+item	handcrafted:oak_pillar_trim	Oak Pillar Trim		recipe crafting_shaped×1 [handcrafted:oak_pillar_trim]; mined handcrafted:oak_pillar_trim
+item	handcrafted:oak_shelf	Oak Shelf		recipe crafting_shaped×1 [handcrafted:oak_shelf]; mined handcrafted:oak_shelf
+item	handcrafted:oak_side_table	Oak Side Table		recipe crafting_shaped×1 [handcrafted:oak_side_table]; mined handcrafted:oak_side_table
+item	handcrafted:oak_table	Oak Table		recipe crafting_shaped×1 [handcrafted:oak_table]; mined handcrafted:oak_table
+item	handcrafted:orange_cushion	Orange Cushion		recipe crafting_shaped×1, crafting_shapeless×1 [handcrafted:orange_cushion (+1)]; mined handcrafted:orange_cushion	8: mekanism:pigment_extracting/candle/orange, mekanism:pigment_extracting/carpet/orange (+6)
+item	handcrafted:orange_sheet	Orange Sheet		recipe crafting_shapeless×2 [handcrafted:orange_sheet (+1)]	8: mekanism:pigment_extracting/candle/orange, mekanism:pigment_extracting/carpet/orange (+6)
+item	handcrafted:oven	Oven		recipe crafting_shaped×1 [handcrafted:oven]; mined handcrafted:oven
+item	handcrafted:phantom_trophy	Phantom Trophy		recipe crafting_shaped×1 [handcrafted:phantom_trophy]; mined handcrafted:phantom_trophy
+item	handcrafted:pillager_trophy	Pillager Trophy		recipe crafting_shaped×1 [handcrafted:pillager_trophy]; mined handcrafted:pillager_trophy
+item	handcrafted:pink_cushion	Pink Cushion		recipe crafting_shaped×1, crafting_shapeless×1 [handcrafted:pink_cushion (+1)]; mined handcrafted:pink_cushion	9: excessive_utilities:generator_fuel/pink/dyed_pink, mekanism:pigment_extracting/candle/pink (+7)
+item	handcrafted:pink_sheet	Pink Sheet		recipe crafting_shapeless×2 [handcrafted:pink_sheet (+1)]	9: excessive_utilities:generator_fuel/pink/dyed_pink, mekanism:pigment_extracting/candle/pink (+7)
+item	handcrafted:pufferfish_trophy	Pufferfish Trophy		recipe crafting_shaped×1 [handcrafted:pufferfish_trophy]; mined handcrafted:pufferfish_trophy
+item	handcrafted:purple_cushion	Purple Cushion		recipe crafting_shaped×1, crafting_shapeless×1 [handcrafted:purple_cushion (+1)]; mined handcrafted:purple_cushion	8: mekanism:pigment_extracting/candle/purple, mekanism:pigment_extracting/carpet/purple (+6)
+item	handcrafted:purple_sheet	Purple Sheet		recipe crafting_shapeless×2 [handcrafted:purple_sheet (+1)]	8: mekanism:pigment_extracting/candle/purple, mekanism:pigment_extracting/carpet/purple (+6)
+item	handcrafted:quartz_corner_trim	Quartz Corner Trim		recipe crafting_shaped×1 [handcrafted:quartz_corner_trim]; mined handcrafted:quartz_corner_trim
+item	handcrafted:quartz_pillar_trim	Quartz Pillar Trim		recipe crafting_shaped×1 [handcrafted:quartz_pillar_trim]; mined handcrafted:quartz_pillar_trim
+item	handcrafted:red_cushion	Red Cushion		recipe crafting_shaped×1, crafting_shapeless×1 [handcrafted:red_cushion (+1)]; mined handcrafted:red_cushion	8: mekanism:pigment_extracting/candle/red, mekanism:pigment_extracting/carpet/red (+6)
+item	handcrafted:red_sandstone_corner_trim	Red Sandstone Corner Trim		recipe crafting_shaped×1 [handcrafted:red_sandstone_corner_trim]; mined handcrafted:red_sandstone_corner_trim
+item	handcrafted:red_sandstone_pillar_trim	Red Sandstone Pillar Trim		recipe crafting_shaped×1 [handcrafted:red_sandstone_pillar_trim]; mined handcrafted:red_sandstone_pillar_trim
+item	handcrafted:red_sheet	Red Sheet		recipe crafting_shapeless×2 [handcrafted:red_sheet (+1)]	8: mekanism:pigment_extracting/candle/red, mekanism:pigment_extracting/carpet/red (+6)
+item	handcrafted:salmon_trophy	Salmon Trophy		recipe crafting_shaped×1 [handcrafted:salmon_trophy]; mined handcrafted:salmon_trophy
+item	handcrafted:sandstone_corner_trim	Sandstone Corner Trim		recipe crafting_shaped×1 [handcrafted:sandstone_corner_trim]; mined handcrafted:sandstone_corner_trim
+item	handcrafted:sandstone_pillar_trim	Sandstone Pillar Trim		recipe crafting_shaped×1 [handcrafted:sandstone_pillar_trim]; mined handcrafted:sandstone_pillar_trim
+item	handcrafted:silverfish_trophy	Silverfish Trophy		recipe crafting_shaped×1 [handcrafted:silverfish_trophy]; mined handcrafted:silverfish_trophy
+item	handcrafted:skeleton_horse_trophy	Skeleton Horse Trophy		recipe crafting_shaped×1 [handcrafted:skeleton_horse_trophy]; mined handcrafted:skeleton_horse_trophy
+item	handcrafted:skeleton_trophy	Skeleton Trophy		recipe crafting_shaped×1 [handcrafted:skeleton_trophy]; mined handcrafted:skeleton_trophy
+item	handcrafted:spider_trophy	Spider Trophy		recipe crafting_shaped×1 [handcrafted:spider_trophy]; mined handcrafted:spider_trophy
+item	handcrafted:spruce_bench	Spruce Bench		recipe crafting_shaped×1 [handcrafted:spruce_bench]; mined handcrafted:spruce_bench
+item	handcrafted:spruce_chair	Spruce Chair		recipe crafting_shaped×1 [handcrafted:spruce_chair]; mined handcrafted:spruce_chair
+item	handcrafted:spruce_corner_trim	Spruce Corner Trim		recipe crafting_shaped×1 [handcrafted:spruce_corner_trim]; mined handcrafted:spruce_corner_trim
+item	handcrafted:spruce_couch	Spruce Couch		recipe crafting_shaped×1 [handcrafted:spruce_couch]; mined handcrafted:spruce_couch
+item	handcrafted:spruce_counter	Spruce Counter		recipe crafting_shaped×1 [handcrafted:spruce_counter]; mined handcrafted:spruce_counter
+item	handcrafted:spruce_cupboard	Spruce Cupboard		recipe crafting_shaped×1 [handcrafted:spruce_cupboard]; mined handcrafted:spruce_cupboard
+item	handcrafted:spruce_desk	Spruce Desk		recipe crafting_shaped×1 [handcrafted:spruce_desk]; mined handcrafted:spruce_desk
+item	handcrafted:spruce_dining_bench	Spruce Dining Bench		recipe crafting_shaped×1 [handcrafted:spruce_dining_bench]; mined handcrafted:spruce_dining_bench
+item	handcrafted:spruce_drawer	Spruce Drawer		recipe crafting_shaped×1 [handcrafted:spruce_drawer]; mined handcrafted:spruce_drawer
+item	handcrafted:spruce_fancy_bed	Spruce Fancy Bed		recipe crafting_shaped×1 [handcrafted:spruce_fancy_bed]; mined handcrafted:spruce_fancy_bed
+item	handcrafted:spruce_nightstand	Spruce Nightstand		recipe crafting_shaped×1 [handcrafted:spruce_nightstand]; mined handcrafted:spruce_nightstand
+item	handcrafted:spruce_pillar_trim	Spruce Pillar Trim		recipe crafting_shaped×1 [handcrafted:spruce_pillar_trim]; mined handcrafted:spruce_pillar_trim
+item	handcrafted:spruce_shelf	Spruce Shelf		recipe crafting_shaped×1 [handcrafted:spruce_shelf]; mined handcrafted:spruce_shelf
+item	handcrafted:spruce_side_table	Spruce Side Table		recipe crafting_shaped×1 [handcrafted:spruce_side_table]; mined handcrafted:spruce_side_table
+item	handcrafted:spruce_table	Spruce Table		recipe crafting_shaped×1 [handcrafted:spruce_table]; mined handcrafted:spruce_table
+item	handcrafted:stackable_book	Stackable Book		recipe crafting_shapeless×1 [handcrafted:stackable_book]; mined handcrafted:stackable_book
+item	handcrafted:stone_corner_trim	Stone Corner Trim		recipe crafting_shaped×1 [handcrafted:stone_corner_trim]; mined handcrafted:stone_corner_trim
+item	handcrafted:stone_pillar_trim	Stone Pillar Trim		recipe crafting_shaped×1 [handcrafted:stone_pillar_trim]; mined handcrafted:stone_pillar_trim
+item	handcrafted:terracotta_bowl	Terracotta Bowl		recipe crafting_shaped×1 [handcrafted:terracotta_bowl]; mined handcrafted:terracotta_bowl	3: handcrafted:blue_bowl, handcrafted:white_bowl (+1)
+item	handcrafted:terracotta_crockery_combo	Terracotta Crockery Combo		recipe crafting_shapeless×1 [handcrafted:terracotta_crockery_combo]; mined handcrafted:terracotta_crockery_combo	3: handcrafted:blue_crockery_combo, handcrafted:white_crockery_combo (+1)
+item	handcrafted:terracotta_cup	Terracotta Cup		recipe crafting_shaped×1 [handcrafted:terracotta_cup]; mined handcrafted:terracotta_cup	4: handcrafted:blue_cup, handcrafted:terracotta_crockery_combo (+2)
+item	handcrafted:terracotta_medium_pot	Terracotta Medium Pot		recipe crafting_shaped×1 [handcrafted:terracotta_medium_pot]; mined handcrafted:terracotta_medium_pot	3: handcrafted:blue_glazed_medium_pot, handcrafted:golden_medium_pot (+1)
+item	handcrafted:terracotta_plate	Terracotta Plate		recipe crafting_shaped×1 [handcrafted:terracotta_plate]; mined handcrafted:terracotta_plate	4: handcrafted:blue_plate, handcrafted:terracotta_crockery_combo (+2)
+item	handcrafted:terracotta_thick_pot	Terracotta Thick Pot		recipe crafting_shaped×1 [handcrafted:terracotta_thick_pot]; mined handcrafted:terracotta_thick_pot	3: handcrafted:blue_glazed_thick_pot, handcrafted:golden_thick_pot (+1)
+item	handcrafted:terracotta_thin_pot	Terracotta Thin Pot		recipe crafting_shaped×1 [handcrafted:terracotta_thin_pot]; mined handcrafted:terracotta_thin_pot	3: handcrafted:blue_glazed_thin_pot, handcrafted:golden_thin_pot (+1)
+item	handcrafted:terracotta_wide_pot	Terracotta Wide Pot		recipe crafting_shaped×1 [handcrafted:terracotta_wide_pot]; mined handcrafted:terracotta_wide_pot	3: handcrafted:blue_glazed_wide_pot, handcrafted:golden_wide_pot (+1)
+item	handcrafted:tropical_fish_trophy	Tropical Fish Trophy		recipe crafting_shaped×1 [handcrafted:tropical_fish_trophy]; mined handcrafted:tropical_fish_trophy
+item	handcrafted:vindicator_trophy	Vindicator Trophy		recipe crafting_shaped×1 [handcrafted:vindicator_trophy]; mined handcrafted:vindicator_trophy
+item	handcrafted:warped_bench	Warped Bench		recipe crafting_shaped×1 [handcrafted:warped_bench]; mined handcrafted:warped_bench
+item	handcrafted:warped_chair	Warped Chair		recipe crafting_shaped×1 [handcrafted:warped_chair]; mined handcrafted:warped_chair
+item	handcrafted:warped_corner_trim	Warped Corner Trim		recipe crafting_shaped×1 [handcrafted:warped_corner_trim]; mined handcrafted:warped_corner_trim
+item	handcrafted:warped_couch	Warped Couch		recipe crafting_shaped×1 [handcrafted:warped_couch]; mined handcrafted:warped_couch
+item	handcrafted:warped_counter	Warped Counter		recipe crafting_shaped×1 [handcrafted:warped_counter]; mined handcrafted:warped_counter
+item	handcrafted:warped_cupboard	Warped Cupboard		recipe crafting_shaped×1 [handcrafted:warped_cupboard]; mined handcrafted:warped_cupboard
+item	handcrafted:warped_desk	Warped Desk		recipe crafting_shaped×1 [handcrafted:warped_desk]; mined handcrafted:warped_desk
+item	handcrafted:warped_dining_bench	Warped Dining Bench		recipe crafting_shaped×1 [handcrafted:warped_dining_bench]; mined handcrafted:warped_dining_bench
+item	handcrafted:warped_drawer	Warped Drawer		recipe crafting_shaped×1 [handcrafted:warped_drawer]; mined handcrafted:warped_drawer
+item	handcrafted:warped_fancy_bed	Warped Fancy Bed		recipe crafting_shaped×1 [handcrafted:warped_fancy_bed]; mined handcrafted:warped_fancy_bed
+item	handcrafted:warped_nightstand	Warped Nightstand		recipe crafting_shaped×1 [handcrafted:warped_nightstand]; mined handcrafted:warped_nightstand
+item	handcrafted:warped_pillar_trim	Warped Pillar Trim		recipe crafting_shaped×1 [handcrafted:warped_pillar_trim]; mined handcrafted:warped_pillar_trim
+item	handcrafted:warped_shelf	Warped Shelf		recipe crafting_shaped×1 [handcrafted:warped_shelf]; mined handcrafted:warped_shelf
+item	handcrafted:warped_side_table	Warped Side Table		recipe crafting_shaped×1 [handcrafted:warped_side_table]; mined handcrafted:warped_side_table
+item	handcrafted:warped_table	Warped Table		recipe crafting_shaped×1 [handcrafted:warped_table]; mined handcrafted:warped_table
+item	handcrafted:white_bowl	White Bowl		recipe crafting_shapeless×1 [handcrafted:white_bowl]; mined handcrafted:white_bowl
+item	handcrafted:white_crockery_combo	White Crockery Combo		recipe crafting_shapeless×1 [handcrafted:white_crockery_combo]; mined handcrafted:white_crockery_combo
+item	handcrafted:white_cup	White Cup		recipe crafting_shapeless×1 [handcrafted:white_cup]; mined handcrafted:white_cup
+item	handcrafted:white_cushion	White Cushion		recipe crafting_shaped×1, crafting_shapeless×1 [handcrafted:white_cushion (+1)]; mined handcrafted:white_cushion	8: mekanism:pigment_extracting/candle/white, mekanism:pigment_extracting/carpet/white (+6)
+item	handcrafted:white_glazed_medium_pot	White Glazed Medium Pot		recipe crafting_shapeless×1 [handcrafted:white_glazed_medium_pot]; mined handcrafted:white_glazed_medium_pot
+item	handcrafted:white_glazed_thick_pot	White Glazed Thick Pot		recipe crafting_shapeless×1 [handcrafted:white_glazed_thick_pot]; mined handcrafted:white_glazed_thick_pot
+item	handcrafted:white_glazed_thin_pot	White Glazed Thin Pot		recipe crafting_shapeless×1 [handcrafted:white_glazed_thin_pot]; mined handcrafted:white_glazed_thin_pot
+item	handcrafted:white_glazed_wide_pot	White Glazed Wide Pot		recipe crafting_shapeless×1 [handcrafted:white_glazed_wide_pot]; mined handcrafted:white_glazed_wide_pot
+item	handcrafted:white_plate	White Plate		recipe crafting_shapeless×1 [handcrafted:white_plate]; mined handcrafted:white_plate
+item	handcrafted:white_sheet	White Sheet		recipe crafting_shapeless×2 [handcrafted:white_sheet (+1)]	8: mekanism:pigment_extracting/candle/white, mekanism:pigment_extracting/carpet/white (+6)
+item	handcrafted:witch_trophy	Witch Trophy		recipe crafting_shaped×1 [handcrafted:witch_trophy]; mined handcrafted:witch_trophy
+item	handcrafted:wither_skeleton_trophy	Wither Skeleton Trophy		recipe crafting_shaped×1 [handcrafted:wither_skeleton_trophy]; mined handcrafted:wither_skeleton_trophy
+item	handcrafted:wolf_trophy	Wolf Trophy		recipe crafting_shaped×1 [handcrafted:wolf_trophy]; mined handcrafted:wolf_trophy
+item	handcrafted:wood_bowl	Wood Bowl		recipe crafting_shaped×1 [handcrafted:wood_bowl]; mined handcrafted:wood_bowl
+item	handcrafted:wood_crockery_combo	Wood Crockery Combo		recipe crafting_shapeless×1 [handcrafted:wood_crockery_combo]; mined handcrafted:wood_crockery_combo
+item	handcrafted:wood_cup	Wood Cup		recipe crafting_shaped×1 [handcrafted:wood_cup]; mined handcrafted:wood_cup	1: handcrafted:wood_crockery_combo
+item	handcrafted:wood_plate	Wood Plate		recipe crafting_shaped×1 [handcrafted:wood_plate]; mined handcrafted:wood_plate	1: handcrafted:wood_crockery_combo
+item	handcrafted:yellow_bowl	Yellow Bowl		recipe crafting_shapeless×1 [handcrafted:yellow_bowl]; mined handcrafted:yellow_bowl
+item	handcrafted:yellow_crockery_combo	Yellow Crockery Combo		recipe crafting_shapeless×1 [handcrafted:yellow_crockery_combo]; mined handcrafted:yellow_crockery_combo
+item	handcrafted:yellow_cup	Yellow Cup		recipe crafting_shapeless×1 [handcrafted:yellow_cup]; mined handcrafted:yellow_cup
+item	handcrafted:yellow_cushion	Yellow Cushion		recipe crafting_shaped×1, crafting_shapeless×1 [handcrafted:yellow_cushion (+1)]; mined handcrafted:yellow_cushion	8: mekanism:pigment_extracting/candle/yellow, mekanism:pigment_extracting/carpet/yellow (+6)
+item	handcrafted:yellow_plate	Yellow Plate		recipe crafting_shapeless×1 [handcrafted:yellow_plate]; mined handcrafted:yellow_plate
+item	handcrafted:yellow_sheet	Yellow Sheet		recipe crafting_shapeless×2 [handcrafted:yellow_sheet (+1)]	8: mekanism:pigment_extracting/candle/yellow, mekanism:pigment_extracting/carpet/yellow (+6)

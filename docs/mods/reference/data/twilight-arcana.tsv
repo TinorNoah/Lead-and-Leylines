@@ -1,0 +1,18 @@
+kind	id	name	stats	obtain	used_in
+effect	twilight_arcana:phantom_shields	Phantom Shields
+entity-other	twilight_arcana:frost_patch	Frost Patch	misc
+entity-other	twilight_arcana:ice_bomb	Ice Bomb	misc
+entity-other	twilight_arcana:phantom_blade	Phantom Blade	misc
+entity-other	twilight_arcana:tear_rain	Tear Rain	misc
+item	twilight_arcana:ice_bomb	Ice Bomb
+item	twilight_arcana:nagascale_staff	Nagascale Staff	attack_damage +2 mainhand, attack_speed -3 mainhand, twilight_arcana:twilight_spell_power +10% mainhand, irons_spellbooks:max_mana +50 mainhand, epicfight:stamina -3 mainhand, epicfight_poise:poise_damage +200 mainhand, epicfight_poise:stance_damage +10 mainhand	recipe crafting_shaped×1 [twilight_arcana:nagascale_staff]
+item	twilight_arcana:phantom_blade	Phantom Blade
+spell	twilight_arcana:frost_beam	Frost Beam		registry irons_spellbooks:spells
+spell	twilight_arcana:ground_slam	Ground Slam		registry irons_spellbooks:spells
+spell	twilight_arcana:hydra_breath	Hydra Breath		registry irons_spellbooks:spells
+spell	twilight_arcana:ice_bomb	Ice Bomb		registry irons_spellbooks:spells
+spell	twilight_arcana:phantom_blades	Phantom Blades		registry irons_spellbooks:spells
+spell	twilight_arcana:phantom_shields	Phantom Shields		registry irons_spellbooks:spells
+spell	twilight_arcana:serpent_charge	Serpent Charge		registry irons_spellbooks:spells
+spell	twilight_arcana:ur_ghast_tears	Ur-Ghast Tears		registry irons_spellbooks:spells
+spell-school	twilight_arcana:twilight	Twilight		registry irons_spellbooks:schools

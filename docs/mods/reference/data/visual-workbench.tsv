@@ -1,0 +1,52 @@
+kind	id	name	stats	obtain	used_in
+block	visualworkbench:betterend/dragon_tree_crafting_table	Dragon Tree Crafting Table	hardness 2
+block	visualworkbench:betterend/end_lotus_crafting_table	Endlotus Crafting Table	hardness 2
+block	visualworkbench:betterend/helix_tree_crafting_table	Helix Tree Crafting Table	hardness 2
+block	visualworkbench:betterend/jellyshroom_crafting_table	Jellyshroom Crafting Table	hardness 2
+block	visualworkbench:betterend/lacugrove_crafting_table	Lacugrove Crafting Table	hardness 2
+block	visualworkbench:betterend/lucernia_crafting_table	Lucernia Crafting Table	hardness 2
+block	visualworkbench:betterend/mossy_glowshroom_crafting_table	Mossy Glowshroom Crafting Table	hardness 2
+block	visualworkbench:betterend/pythadendron_crafting_table	Pythadendron Crafting Table	hardness 2
+block	visualworkbench:betterend/tenanea_crafting_table	Tenanea Crafting Table	hardness 2
+block	visualworkbench:betterend/umbrella_tree_crafting_table	Umbrella Tree Crafting Table	hardness 2
+block	visualworkbench:betternether/anchor_tree_crafting_table	Anchor Tree Crafting Table	hardness 2
+block	visualworkbench:betternether/crimson_crafting_table	Crimson Crafting Table	hardness 2
+block	visualworkbench:betternether/gloomwood_crafting_table	Gloomwood Crafting Table	hardness 2
+block	visualworkbench:betternether/gloomwood_dark_crafting_table	Dark Gloomwood Crafting Table	hardness 2
+block	visualworkbench:betternether/mushroom_fir_crafting_table	Mushroom Fir Crafting Table	hardness 2
+block	visualworkbench:betternether/nether_mushroom_crafting_table	Mushroom Crafting Table	hardness 2
+block	visualworkbench:betternether/nether_reed_crafting_table	Reeds Crafting Table	hardness 1
+block	visualworkbench:betternether/nether_sakura_crafting_table	Nether Sakura Crafting Table	hardness 2
+block	visualworkbench:betternether/rubeus_crafting_table	Rubeus Crafting Table	hardness 2
+block	visualworkbench:betternether/stalagnate_crafting_table	Stalagnate Crafting Table	hardness 2
+block	visualworkbench:betternether/warped_crafting_table	Warped Crafting Table	hardness 2
+block	visualworkbench:betternether/wart_crafting_table	Wart Crafting Table	hardness 2
+block	visualworkbench:betternether/willow_crafting_table	Nether Willow Crafting Table	hardness 2
+block	visualworkbench:biomeswevegone/aspen_crafting_table	Aspen Crafting Table	hardness 2.5
+block	visualworkbench:biomeswevegone/baobab_crafting_table	Baobab Crafting Table	hardness 2.5
+block	visualworkbench:biomeswevegone/blue_enchanted_crafting_table	Blue Enchanted Crafting Table	hardness 2.5
+block	visualworkbench:biomeswevegone/cika_crafting_table	Cika Crafting Table	hardness 2.5
+block	visualworkbench:biomeswevegone/cypress_crafting_table	Cypress Crafting Table	hardness 2.5
+block	visualworkbench:biomeswevegone/ebony_crafting_table	Ebony Crafting Table	hardness 2.5
+block	visualworkbench:biomeswevegone/fir_crafting_table	Fir Crafting Table	hardness 2.5
+block	visualworkbench:biomeswevegone/florus_crafting_table	Florus Crafting Table	hardness 2.5
+block	visualworkbench:biomeswevegone/green_enchanted_crafting_table	Green Enchanted Crafting Table	hardness 2.5
+block	visualworkbench:biomeswevegone/holly_crafting_table	Holly Crafting Table	hardness 2.5
+block	visualworkbench:biomeswevegone/ironwood_crafting_table	Ironwood Crafting Table	hardness 2.5
+block	visualworkbench:biomeswevegone/jacaranda_crafting_table	Jacaranda Crafting Table	hardness 2.5
+block	visualworkbench:biomeswevegone/mahogany_crafting_table	Mahogany Crafting Table	hardness 2.5
+block	visualworkbench:biomeswevegone/maple_crafting_table	Maple Crafting Table	hardness 2.5
+block	visualworkbench:biomeswevegone/palm_crafting_table	Palm Crafting Table	hardness 2.5
+block	visualworkbench:biomeswevegone/pine_crafting_table	Pine Crafting Table	hardness 2.5
+block	visualworkbench:biomeswevegone/rainbow_eucalyptus_crafting_table	Rainbow Eucalyptus Crafting Table	hardness 2.5
+block	visualworkbench:biomeswevegone/redwood_crafting_table	Redwood Crafting Table	hardness 2.5
+block	visualworkbench:biomeswevegone/sakura_crafting_table	Sakura Crafting Table	hardness 2.5
+block	visualworkbench:biomeswevegone/skyris_crafting_table	Skyris Crafting Table	hardness 2.5
+block	visualworkbench:biomeswevegone/spirit_crafting_table	Spirit Crafting Table	hardness 2.5
+block	visualworkbench:biomeswevegone/white_mangrove_crafting_table	White Mangrove Crafting Table	hardness 2.5
+block	visualworkbench:biomeswevegone/willow_crafting_table	Willow Crafting Table	hardness 2.5
+block	visualworkbench:biomeswevegone/witch_hazel_crafting_table	Witch Hazel Crafting Table	hardness 2.5
+block	visualworkbench:biomeswevegone/zelkova_crafting_table	Zelkova Crafting Table	hardness 2.5
+block	visualworkbench:minecraft/crafting_table	Crafting Table	hardness 2.5
+block	visualworkbench:minecraft/fletching_table	Fletching Table	hardness 2.5
+block	visualworkbench:minecraft/smithing_table	Smithing Table	hardness 2.5

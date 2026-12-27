@@ -1,0 +1,6 @@
+kind	id	name	stats	obtain	used_in
+item	applied_singulo:android_me_interface	Android ME Interface		recipe crafting_shaped×1, crafting_shapeless×1 [applied_singulo:android_me_interface (+1)]; mined applied_singulo:android_me_interface	1: applied_singulo:android_me_interface_panel
+item	applied_singulo:android_me_interface_panel	Android ME Interface Panel		recipe crafting_shapeless×1 [applied_singulo:android_me_interface_panel]	1: applied_singulo:android_me_interface_from_panel
+item	applied_singulo:android_order_monitor	Android Order Monitor		recipe crafting_shapeless×1 [applied_singulo:android_order_monitor]
+item	applied_singulo:android_recipe_pattern	Android Recipe Pattern
+item	applied_singulo:android_status_emitter	Android Status Emitter		recipe crafting_shapeless×1 [applied_singulo:android_status_emitter]

@@ -1,0 +1,16 @@
+kind	id	name	stats	obtain	used_in
+item	ars_controle:glyph_filter_above	Glyph of Filter: Above		recipe ars_nouveau:glyph×1 [ars_controle:glyph_filter_above]
+item	ars_controle:glyph_filter_below	Glyph of Filter: Below		recipe ars_nouveau:glyph×1 [ars_controle:glyph_filter_below]
+item	ars_controle:glyph_filter_level	Glyph of Filter: Level		recipe ars_nouveau:glyph×1 [ars_controle:glyph_filter_level]
+item	ars_controle:glyph_filter_not	Glyph of Filter: NOT		recipe ars_nouveau:glyph×1 [ars_controle:glyph_filter_not]
+item	ars_controle:glyph_filter_or	Glyph of Filter: OR		recipe ars_nouveau:glyph×1 [ars_controle:glyph_filter_or]
+item	ars_controle:glyph_filter_random	Glyph of Filter: Random		recipe ars_nouveau:glyph×1 [ars_controle:glyph_filter_random]
+item	ars_controle:glyph_filter_xnor	Glyph of Filter: XNOR		recipe ars_nouveau:glyph×1 [ars_controle:glyph_filter_xnor]
+item	ars_controle:glyph_filter_xor	Glyph of Filter: XOR		recipe ars_nouveau:glyph×1 [ars_controle:glyph_filter_xor]
+item	ars_controle:glyph_precise_delay	Glyph of Precise Delay		recipe ars_nouveau:glyph×1 [ars_controle:glyph_precise_delay]
+item	ars_controle:portable_brazier_relay	Portable Brazier Relay		recipe ars_nouveau:enchanting_apparatus×1 [ars_controle:portable_brazier_relay]
+item	ars_controle:remote	Remote		recipe ars_nouveau:enchanting_apparatus×1 [ars_controle:remote]
+item	ars_controle:scroll_holder	Warp Scroll Holder		recipe crafting_shaped×1 [ars_controle:scroll_holder]; mined ars_controle:scroll_holder
+item	ars_controle:scryers_linkage	Scryer's Linkage		recipe ars_nouveau:enchanting_apparatus×1 [ars_controle:scryers_linkage]; mined ars_controle:scryers_linkage
+item	ars_controle:temporal_stability_sensor	Temporal Stability Sensor		recipe ars_nouveau:enchanting_apparatus×1 [ars_controle:temporal_stability_sensor]; mined ars_controle:temporal_stability_sensor
+item	ars_controle:warping_spell_prism	Warping Spell Prism		recipe ars_nouveau:enchanting_apparatus×1 [ars_controle:warping_spell_prism]; mined ars_controle:warping_spell_prism

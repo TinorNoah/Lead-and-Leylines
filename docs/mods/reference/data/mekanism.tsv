@@ -1,0 +1,500 @@
+kind	id	name	stats	obtain	used_in
+block	mekanism:brine	Brine	hardness 100	recipe advanced_ae:reaction×1, mekanism:evaporating×1, mekanism:oxidizing×1, mekanism:rotary×1 [mekanism:evaporating/brine (+3)]
+block	mekanism:chlorine	Liquid Chlorine	hardness 100	recipe mekanism:rotary×1, mekanism:separating×2 [mekanism:rotary/chlorine (+2)]
+block	mekanism:ethene	Liquid Ethene	hardness 100	recipe create:mixing×1, mekanism:reaction×1, mekanism:rotary×1 [mekanism:reaction/substrate/water_hydrogen (+2)]
+block	mekanism:heavy_water	Heavy Water	hardness 100
+block	mekanism:hydrofluoric_acid	Liquid Hydrofluoric Acid	hardness 100	recipe mekanism:dissolution×2, mekanism:rotary×1 [mekanism:processing/uranium/hydrofluoric_acid (+2)]
+block	mekanism:hydrogen	Liquid Hydrogen	hardness 100	recipe create:mixing×1, mekanism:reaction×9, mekanism:rotary×1, mekanism:separating×1 [mekanism:reaction/coal_gasification/blocks_coals (+11)]
+block	mekanism:hydrogen_chloride	Liquid Hydrogen Chloride	hardness 100	recipe mekanism:chemical_conversion×1, mekanism:chemical_infusing×1, mekanism:rotary×1, mekanism_utilities:pyrolysis×1 [mekanism:chemical_conversion/salt_to_hydrogen_chloride (+3)]
+block	mekanism:lithium	Liquid Lithium	hardness 100	recipe mekanism:evaporating×1, mekanism:oxidizing×1, mekanism:rotary×1 [mekanism:evaporating/lithium (+2)]
+block	mekanism:nutritional_paste	Nutritional Paste	hardness 100	recipe mekanism:rotary×1 [mekmm:rotary/nutritional_paste]
+block	mekanism:oxygen	Liquid Oxygen	hardness 100	recipe mekanism:chemical_conversion×1, mekanism:reaction×1, mekanism:rotary×1, mekanism:separating×2 [mekanism:chemical_conversion/flint_to_oxygen (+4)]
+block	mekanism:sodium	Liquid Sodium	hardness 100	recipe mekanism:rotary×1, mekanism:separating×1 [mekanism:rotary/sodium (+1)]
+block	mekanism:steam	Liquid Steam	hardness 100	recipe mekanism:rotary×1 [mekanism:rotary/steam]
+block	mekanism:sulfur_dioxide	Liquid Sulfur Dioxide	hardness 100	recipe mekanism:oxidizing×1, mekanism:rotary×1 [mekanism:oxidizing/sulfur_dioxide (+1)]
+block	mekanism:sulfur_trioxide	Liquid Sulfur Trioxide	hardness 100	recipe mekanism:chemical_infusing×1, mekanism:rotary×1 [mekanism:chemical_infusing/sulfur_trioxide (+1)]
+block	mekanism:sulfuric_acid	Liquid Sulfuric Acid	hardness 100	recipe create:mixing×1, mekanism:chemical_conversion×2, mekanism:chemical_infusing×1, mekanism:rotary×1 [alltheores:chemical_conversion/sulfur_block_to_sulfuric_acid (+4)]
+block	mekanism:superheated_sodium	Liquid Superheated Sodium	hardness 100	recipe mekanism:rotary×1 [mekanism:rotary/superheated_sodium]
+block	mekanism:uranium_hexafluoride	Liquid Uranium Hexafluoride	hardness 100	recipe mekanism:chemical_infusing×1, mekanism:rotary×1 [mekanism:processing/uranium/sulfuric_acid (+1)]
+block	mekanism:uranium_oxide	Liquid Uranium Oxide	hardness 100	recipe mekanism:oxidizing×1, mekanism:rotary×1 [mekanism:processing/uranium/uranium_oxide (+1)]
+chemical	mekanism:antimatter	Antimatter		registry mekanism:chemical
+chemical	mekanism:aqua	Aqua Pigment		registry mekanism:chemical
+chemical	mekanism:bio	Biomass		registry mekanism:chemical
+chemical	mekanism:black	Black Pigment		registry mekanism:chemical
+chemical	mekanism:blue	Blue Pigment		registry mekanism:chemical
+chemical	mekanism:brine	Gaseous Brine		registry mekanism:chemical
+chemical	mekanism:brown	Brown Pigment		registry mekanism:chemical
+chemical	mekanism:carbon	Carbon		registry mekanism:chemical
+chemical	mekanism:chlorine	Chlorine		registry mekanism:chemical
+chemical	mekanism:clean_copper	Clean Copper Slurry		registry mekanism:chemical
+chemical	mekanism:clean_gold	Clean Gold Slurry		registry mekanism:chemical
+chemical	mekanism:clean_iron	Clean Iron Slurry		registry mekanism:chemical
+chemical	mekanism:clean_lead	Clean Lead Slurry		registry mekanism:chemical
+chemical	mekanism:clean_osmium	Clean Osmium Slurry		registry mekanism:chemical
+chemical	mekanism:clean_tin	Clean Tin Slurry		registry mekanism:chemical
+chemical	mekanism:clean_uranium	Clean Uranium Slurry		registry mekanism:chemical
+chemical	mekanism:cyan	Cyan Pigment		registry mekanism:chemical
+chemical	mekanism:dark_red	Dark Red Pigment		registry mekanism:chemical
+chemical	mekanism:diamond	Diamond		registry mekanism:chemical
+chemical	mekanism:dirty_copper	Dirty Copper Slurry		registry mekanism:chemical
+chemical	mekanism:dirty_gold	Dirty Gold Slurry		registry mekanism:chemical
+chemical	mekanism:dirty_iron	Dirty Iron Slurry		registry mekanism:chemical
+chemical	mekanism:dirty_lead	Dirty Lead Slurry		registry mekanism:chemical
+chemical	mekanism:dirty_osmium	Dirty Osmium Slurry		registry mekanism:chemical
+chemical	mekanism:dirty_tin	Dirty Tin Slurry		registry mekanism:chemical
+chemical	mekanism:dirty_uranium	Dirty Uranium Slurry		registry mekanism:chemical
+chemical	mekanism:empty	Empty		registry mekanism:chemical
+chemical	mekanism:ethene	Ethene		registry mekanism:chemical
+chemical	mekanism:fissile_fuel	Fissile Fuel		registry mekanism:chemical
+chemical	mekanism:fungi	Fungi		registry mekanism:chemical
+chemical	mekanism:gold	Gold		registry mekanism:chemical
+chemical	mekanism:gray	Gray Pigment		registry mekanism:chemical
+chemical	mekanism:green	Green Pigment		registry mekanism:chemical
+chemical	mekanism:hydrofluoric_acid	Hydrofluoric Acid		registry mekanism:chemical
+chemical	mekanism:hydrogen	Hydrogen		registry mekanism:chemical
+chemical	mekanism:hydrogen_chloride	Hydrogen Chloride		registry mekanism:chemical
+chemical	mekanism:light_blue	Light Blue Pigment		registry mekanism:chemical
+chemical	mekanism:light_gray	Light Gray Pigment		registry mekanism:chemical
+chemical	mekanism:lime	Lime Pigment		registry mekanism:chemical
+chemical	mekanism:lithium	Lithium		registry mekanism:chemical
+chemical	mekanism:magenta	Magenta Pigment		registry mekanism:chemical
+chemical	mekanism:nuclear_waste	Nuclear Waste		registry mekanism:chemical
+chemical	mekanism:orange	Orange Pigment		registry mekanism:chemical
+chemical	mekanism:osmium	Osmium		registry mekanism:chemical
+chemical	mekanism:oxygen	Oxygen		registry mekanism:chemical
+chemical	mekanism:pink	Pink Pigment		registry mekanism:chemical
+chemical	mekanism:plutonium	Plutonium		registry mekanism:chemical
+chemical	mekanism:polonium	Polonium		registry mekanism:chemical
+chemical	mekanism:purple	Purple Pigment		registry mekanism:chemical
+chemical	mekanism:red	Red Pigment		registry mekanism:chemical
+chemical	mekanism:redstone	Redstone		registry mekanism:chemical
+chemical	mekanism:refined_obsidian	Refined Obsidian		registry mekanism:chemical
+chemical	mekanism:sodium	Sodium		registry mekanism:chemical
+chemical	mekanism:spent_nuclear_waste	Spent Nuclear Waste		registry mekanism:chemical
+chemical	mekanism:steam	Steam		registry mekanism:chemical
+chemical	mekanism:sulfur_dioxide	Sulfur Dioxide		registry mekanism:chemical
+chemical	mekanism:sulfur_trioxide	Sulfur Trioxide		registry mekanism:chemical
+chemical	mekanism:sulfuric_acid	Sulfuric Acid		registry mekanism:chemical
+chemical	mekanism:superheated_sodium	Superheated Sodium		registry mekanism:chemical
+chemical	mekanism:tin	Tin		registry mekanism:chemical
+chemical	mekanism:uranium_hexafluoride	Uranium Hexafluoride		registry mekanism:chemical
+chemical	mekanism:uranium_oxide	Uranium Oxide		registry mekanism:chemical
+chemical	mekanism:water_vapor	Water Vapor		registry mekanism:chemical
+chemical	mekanism:white	White Pigment		registry mekanism:chemical
+chemical	mekanism:yellow	Yellow Pigment		registry mekanism:chemical
+entity	mekanism:robit	Robit	misc, health 1
+entity-other	mekanism:flame	Flamethrower Flame	misc
+item	mekanism:advanced_bin	Advanced Bin		recipe mekanism:mek_data×1 [mekanism:bin/advanced]; mined mekanism:advanced_bin	1: mekanism:bin/elite
+item	mekanism:advanced_chemical_tank	Advanced Chemical Tank		recipe mekanism:mek_data×1 [mekanism:chemical_tank/advanced]; mined mekanism:advanced_chemical_tank	2: mekanism:chemical_tank/elite, mekmm:mid_chemical_tank/use_tank/advanced
+item	mekanism:advanced_combining_factory	Advanced Combining Factory		recipe mekanism:mek_data×1 [mekanism:factory/advanced/combining]; mined mekanism:advanced_combining_factory	1: mekanism:factory/elite/combining
+item	mekanism:advanced_compressing_factory	Advanced Compressing Factory		recipe mekanism:mek_data×1 [mekanism:factory/advanced/compressing]; mined mekanism:advanced_compressing_factory	1: mekanism:factory/elite/compressing
+item	mekanism:advanced_control_circuit	Advanced Control Circuit		recipe crafting_shaped×1, oritech:atomic_forge×1 [mekanism:control_circuit/advanced (+1)]	55: mekanism:bin/advanced, mekanism:boiler_valve (+53)
+item	mekanism:advanced_crushing_factory	Advanced Crushing Factory		recipe mekanism:mek_data×1 [mekanism:factory/advanced/crushing]; mined mekanism:advanced_crushing_factory	1: mekanism:factory/elite/crushing
+item	mekanism:advanced_energy_cube	Advanced Energy Cube		recipe mekanism:mek_data×1 [mekanism:energy_cube/advanced]; mined mekanism:advanced_energy_cube	3: mekanism:energy_cube/elite, mekanism:induction/cell/advanced (+1)
+item	mekanism:advanced_enriching_factory	Advanced Enriching Factory		recipe mekanism:mek_data×1 [mekanism:factory/advanced/enriching]; mined mekanism:advanced_enriching_factory	1: mekanism:factory/elite/enriching
+item	mekanism:advanced_fluid_tank	Advanced Fluid Tank		recipe mekanism:mek_data×1 [mekanism:fluid_tank/advanced]; mined mekanism:advanced_fluid_tank	1: mekanism:fluid_tank/elite
+item	mekanism:advanced_induction_cell	Advanced Induction Cell		recipe mekanism:mek_data×1 [mekanism:induction/cell/advanced]; mined mekanism:advanced_induction_cell	2: mekanism:induction/cell/elite, mekanismgenerators:generator/gas_burning
+item	mekanism:advanced_induction_provider	Advanced Induction Provider		recipe crafting_shaped×1 [mekanism:induction/provider/advanced]; mined mekanism:advanced_induction_provider	1: mekanism:induction/provider/elite
+item	mekanism:advanced_infusing_factory	Advanced Infusing Factory		recipe mekanism:mek_data×1 [mekanism:factory/advanced/infusing]; mined mekanism:advanced_infusing_factory	1: mekanism:factory/elite/infusing
+item	mekanism:advanced_injecting_factory	Advanced Injecting Factory		recipe mekanism:mek_data×1 [mekanism:factory/advanced/injecting]; mined mekanism:advanced_injecting_factory	1: mekanism:factory/elite/injecting
+item	mekanism:advanced_logistical_transporter	Advanced Logistical Transporter		recipe crafting_shaped×1 [mekanism:transmitter/logistical_transporter/advanced]; mined mekanism:advanced_logistical_transporter	1: mekanism:transmitter/logistical_transporter/elite
+item	mekanism:advanced_mechanical_pipe	Advanced Mechanical Pipe		recipe crafting_shaped×1 [mekanism:transmitter/mechanical_pipe/advanced]; mined mekanism:advanced_mechanical_pipe	1: mekanism:transmitter/mechanical_pipe/elite
+item	mekanism:advanced_pressurized_tube	Advanced Pressurized Tube		recipe crafting_shaped×1 [mekanism:transmitter/pressurized_tube/advanced]; mined mekanism:advanced_pressurized_tube	1: mekanism:transmitter/pressurized_tube/elite
+item	mekanism:advanced_purifying_factory	Advanced Purifying Factory		recipe mekanism:mek_data×1 [mekanism:factory/advanced/purifying]; mined mekanism:advanced_purifying_factory	1: mekanism:factory/elite/purifying
+item	mekanism:advanced_sawing_factory	Advanced Sawing Factory		recipe mekanism:mek_data×1 [mekanism:factory/advanced/sawing]; mined mekanism:advanced_sawing_factory	1: mekanism:factory/elite/sawing
+item	mekanism:advanced_smelting_factory	Advanced Smelting Factory		recipe mekanism:mek_data×1 [mekanism:factory/advanced/smelting]; mined mekanism:advanced_smelting_factory	1: mekanism:factory/elite/smelting
+item	mekanism:advanced_thermodynamic_conductor	Advanced Thermodynamic Conductor		recipe crafting_shaped×1 [mekanism:transmitter/thermodynamic_conductor/advanced]; mined mekanism:advanced_thermodynamic_conductor	1: mekanism:transmitter/thermodynamic_conductor/elite
+item	mekanism:advanced_tier_installer	Advanced Tier Installer		recipe crafting_shaped×1 [mekanism:tier_installer/advanced]	10: mekanism:factory/advanced/combining, mekanism:factory/advanced/compressing (+8)
+item	mekanism:advanced_universal_cable	Advanced Universal Cable		recipe crafting_shaped×1 [mekanism:transmitter/universal_cable/advanced]; mined mekanism:advanced_universal_cable	1: mekanism:transmitter/universal_cable/elite
+item	mekanism:alloy_atomic	Atomic Alloy		recipe mekanism:metallurgic_infusing×1, oritech:foundry×1 [mekanism:metallurgic_infusing/alloy/atomic (+1)]	22: mekanism:antiprotonic_nucleosynthesizer, mekanism:module_blasting_unit (+20)
+item	mekanism:alloy_infused	Infused Alloy		recipe mekanism:metallurgic_infusing×1, oritech:foundry×1 [mekanism:metallurgic_infusing/alloy/infused (+1)]	23: create_mek_heat:coolant_exchanger, logisticsnetworks:mekanism_chemical_upgrade (+21)
+item	mekanism:alloy_reinforced	Reinforced Alloy		recipe mekanism:metallurgic_infusing×1, oritech:foundry×1 [mekanism:metallurgic_infusing/alloy/reinforced (+1)]	38: mekanism:module_charge_distribution_unit, mekanism:module_elytra_unit (+36)
+item	mekanism:antiprotonic_nucleosynthesizer	Antiprotonic Nucleosynthesizer		recipe create:mechanical_crafting×1 [mekanism:antiprotonic_nucleosynthesizer]; mined mekanism:antiprotonic_nucleosynthesizer
+item	mekanism:atomic_disassembler	Atomic Disassembler	attack_damage +4 mainhand, attack_speed -2.4 mainhand	recipe mekanism:mek_data×1 [mekanism:atomic_disassembler]	1: mekanism:meka_tool
+item	mekanism:basic_bin	Basic Bin		recipe crafting_shaped×1 [mekanism:bin/basic]; mined mekanism:basic_bin	1: mekanism:bin/advanced
+item	mekanism:basic_chemical_tank	Basic Chemical Tank		recipe crafting_shaped×1 [mekanism:chemical_tank/basic]; mined mekanism:basic_chemical_tank	24: grimstorage:chemical_cell_copper, grimstorage:chemical_cell_diamond (+22)
+item	mekanism:basic_combining_factory	Basic Combining Factory		recipe mekanism:mek_data×1 [mekanism:factory/basic/combining]; mined mekanism:basic_combining_factory	1: mekanism:factory/advanced/combining
+item	mekanism:basic_compressing_factory	Basic Compressing Factory		recipe mekanism:mek_data×1 [mekanism:factory/basic/compressing]; mined mekanism:basic_compressing_factory	1: mekanism:factory/advanced/compressing
+item	mekanism:basic_control_circuit	Basic Control Circuit		recipe mekanism:metallurgic_infusing×1, oritech:atomic_forge×1 [mekanism:control_circuit/basic (+1)]	80: mekanism:bin/basic, mekanism:chemical_infuser (+78)
+item	mekanism:basic_crushing_factory	Basic Crushing Factory		recipe mekanism:mek_data×1 [mekanism:factory/basic/crushing]; mined mekanism:basic_crushing_factory	1: mekanism:factory/advanced/crushing
+item	mekanism:basic_energy_cube	Basic Energy Cube		recipe mekanism:mek_data×1 [mekanism:energy_cube/basic]; mined mekanism:basic_energy_cube	5: mekanism:energy_cube/advanced, mekanism:induction/cell/basic (+3)
+item	mekanism:basic_enriching_factory	Basic Enriching Factory		recipe mekanism:mek_data×1 [mekanism:factory/basic/enriching]; mined mekanism:basic_enriching_factory	1: mekanism:factory/advanced/enriching
+item	mekanism:basic_fluid_tank	Basic Fluid Tank		recipe crafting_shaped×1 [mekanism:fluid_tank/basic]; mined mekanism:basic_fluid_tank	4: mekanism:chemical_washer, mekanism:fluid_tank/advanced (+2)
+item	mekanism:basic_induction_cell	Basic Induction Cell		recipe mekanism:mek_data×1 [mekanism:induction/cell/basic]; mined mekanism:basic_induction_cell	7: mekanism:induction/cell/advanced, mekanism:meka_tool (+5)
+item	mekanism:basic_induction_provider	Basic Induction Provider		recipe crafting_shaped×1 [mekanism:induction/provider/basic]; mined mekanism:basic_induction_provider	2: mekanism:induction/provider/advanced, mekanism:module_charge_distribution_unit
+item	mekanism:basic_infusing_factory	Basic Infusing Factory		recipe mekanism:mek_data×1 [mekanism:factory/basic/infusing]; mined mekanism:basic_infusing_factory	1: mekanism:factory/advanced/infusing
+item	mekanism:basic_injecting_factory	Basic Injecting Factory		recipe mekanism:mek_data×1 [mekanism:factory/basic/injecting]; mined mekanism:basic_injecting_factory	1: mekanism:factory/advanced/injecting
+item	mekanism:basic_logistical_transporter	Basic Logistical Transporter		recipe crafting_shaped×1 [mekanism:transmitter/logistical_transporter/basic]; mined mekanism:basic_logistical_transporter	1: mekanism:transmitter/logistical_transporter/advanced
+item	mekanism:basic_mechanical_pipe	Basic Mechanical Pipe		recipe crafting_shaped×1 [mekanism:transmitter/mechanical_pipe/basic]; mined mekanism:basic_mechanical_pipe	1: mekanism:transmitter/mechanical_pipe/advanced
+item	mekanism:basic_pressurized_tube	Basic Pressurized Tube		recipe crafting_shaped×1 [mekanism:transmitter/pressurized_tube/basic]; mined mekanism:basic_pressurized_tube	5: create_mek_heat:coolant_exchanger, create_mek_heat:coolant_port (+3)
+item	mekanism:basic_purifying_factory	Basic Purifying Factory		recipe mekanism:mek_data×1 [mekanism:factory/basic/purifying]; mined mekanism:basic_purifying_factory	1: mekanism:factory/advanced/purifying
+item	mekanism:basic_sawing_factory	Basic Sawing Factory		recipe mekanism:mek_data×1 [mekanism:factory/basic/sawing]; mined mekanism:basic_sawing_factory	1: mekanism:factory/advanced/sawing
+item	mekanism:basic_smelting_factory	Basic Smelting Factory		recipe mekanism:mek_data×1 [mekanism:factory/basic/smelting]; mined mekanism:basic_smelting_factory	1: mekanism:factory/advanced/smelting
+item	mekanism:basic_thermodynamic_conductor	Basic Thermodynamic Conductor		recipe crafting_shaped×1 [mekanism:transmitter/thermodynamic_conductor/basic]; mined mekanism:basic_thermodynamic_conductor	1: mekanism:transmitter/thermodynamic_conductor/advanced
+item	mekanism:basic_tier_installer	Basic Tier Installer		recipe crafting_shaped×1 [mekanism:tier_installer/basic]	10: mekanism:factory/basic/combining, mekanism:factory/basic/compressing (+8)
+item	mekanism:basic_universal_cable	Basic Universal Cable		recipe crafting_shaped×1 [mekanism:transmitter/universal_cable/basic]; mined mekanism:basic_universal_cable	1: mekanism:transmitter/universal_cable/advanced
+item	mekanism:bio_fuel	Bio Fuel		recipe ars_nouveau:crush×6, crafting_shapeless×1, mekanism:crushing×49 [ars_unification:crush/mekanism/crushing/biofuel/bamboo (+55)]	13: mekanism:chemical_conversion/bio/from_bio_fuel, mekanism:oxidizing/bio/from_bio_fuel (+11)
+item	mekanism:block_bio_fuel	Block of Bio Fuel		recipe ars_nouveau:crush×1, crafting_shaped×1, mekanism:crushing×3 [ars_unification:crush/mekanism/crushing/biofuel/dried_kelp_block (+4)]; mined mekanism:block_bio_fuel	6: mekanism:bio_fuel, mekanism:chemical_conversion/bio/from_bio_fuel_block (+4)
+item	mekanism:block_bronze	Block of Bronze			15: alloyed:crafting/bronze/cut_bronze, alloyed:crafting/bronze/waxed_bronze_block_from_honeycomb (+13)
+item	mekanism:block_charcoal	Block of Charcoal		recipe crafting_shaped×1 [mekanism:storage_blocks/charcoal]; mined mekanism:block_charcoal	8: alchemistry:dissolver/storage_blocks/charcoal, justdirethings:raw_coal_t1_ore-goospread_tag (+6)
+item	mekanism:block_fluorite	Block of Fluorite			3: mekanism:processing/fluorite/from_block, mekanism:processing/uranium/hydrofluoric_acid_from_block (+1)
+item	mekanism:block_lead	Block of Lead			26: alchemistry:dissolver/storage_blocks/lead, createmetalwork:bigcannons/melting/lead_block_from_alltheores (+24)
+item	mekanism:block_osmium	Block of Osmium			8: alchemistry:dissolver/storage_blocks/osmium, chemlib:osmium_block_to_ingot (+6)
+item	mekanism:block_raw_lead	Block of Raw Lead			14: alltheores:processing/lead/clump/from_raw_block, alltheores:processing/lead/shard/from_raw_block (+12)
+item	mekanism:block_raw_osmium	Block of Raw Osmium			12: alltheores:processing/osmium/clump/from_raw_block, alltheores:processing/osmium/shard/from_raw_block (+10)
+item	mekanism:block_raw_tin	Block of Raw Tin			13: alltheores:processing/tin/clump/from_raw_block, alltheores:processing/tin/shard/from_raw_block (+11)
+item	mekanism:block_raw_uranium	Block of Raw Uranium			13: alltheores:processing/uranium/clump/from_raw_block, alltheores:processing/uranium/shard/from_raw_block (+11)
+item	mekanism:block_refined_glowstone	Refined Glowstone		recipe crafting_shaped×1, hephaestus:casting_basin×1 [hephaestus:smeltery/casting/basin/misc/refined_glowstone/block_cast (+1)]; mined mekanism:block_refined_glowstone	4: hephaestus:smeltery/melting/misc/refined_glowstone/block, mekanism:module_fortune_unit (+2)
+item	mekanism:block_refined_obsidian	Refined Obsidian		recipe crafting_shaped×1, hephaestus:casting_basin×1 [hephaestus:smeltery/casting/basin/misc/refined_obsidian/block_cast (+1)]; mined mekanism:block_refined_obsidian	2: hephaestus:smeltery/melting/misc/refined_obsidian/block, mekanism:processing/refined_obsidian/ingot/from_block
+item	mekanism:block_salt	Salt Block		recipe crafting_shaped×1 [mekanism:storage_blocks/salt]; mined mekanism:block_salt	1: mekanism:enriching/salt
+item	mekanism:block_steel	Block of Steel			40: alloyed:stonecutting/steel_sheet_metal_from_steel_block, createbigcannons:melting/melt_steel_block (+38)
+item	mekanism:block_tin	Block of Tin			7: alchemistry:dissolver/storage_blocks/tin, createmetalwork:bigcannons/melting/tin_block_from_alltheores (+5)
+item	mekanism:block_uranium	Block of Uranium			7: alchemistry:dissolver/storage_blocks/uranium, createmetalwork:bigcannons/melting/uranium_block_from_alltheores (+5)
+item	mekanism:boiler_casing	Boiler Casing		recipe crafting_shaped×1 [mekanism:boiler_casing]; mined mekanism:boiler_casing	2: mekanism:boiler_valve, mekanism_utilities:small_digital_assembler/compact_boiler
+item	mekanism:boiler_valve	Boiler Valve		recipe crafting_shaped×1 [mekanism:boiler_valve]; mined mekanism:boiler_valve	1: mekanism_utilities:small_digital_assembler/compact_boiler
+item	mekanism:bounding_block	Bounding Block
+item	mekanism:brine_bucket	Brine Bucket
+item	mekanism:canteen	Canteen		recipe crafting_shaped×1 [mekanism:canteen]	1: mekanism:module_nutritional_injection_unit
+item	mekanism:cardboard_box	Cardboard Box		recipe crafting_shaped×1 [mekanism:cardboard_box]; mined mekanism:cardboard_box
+item	mekanism:chargepad	Chargepad		recipe mekanism:mek_data×1 [mekanism:chargepad]; mined mekanism:chargepad
+item	mekanism:chemical_crystallizer	Chemical Crystallizer		recipe crafting_shaped×1 [mekanism:chemical_crystallizer]; mined mekanism:chemical_crystallizer	1: mekmm:factory/basic/crystallizing
+item	mekanism:chemical_dissolution_chamber	Chemical Dissolution Chamber		recipe mekanism:mek_data×1 [mekanism:chemical_dissolution_chamber]; mined mekanism:chemical_dissolution_chamber	1: mekmm:factory/basic/dissolving
+item	mekanism:chemical_infuser	Chemical Infuser		recipe mekanism:mek_data×1 [mekanism:chemical_infuser]; mined mekanism:chemical_infuser
+item	mekanism:chemical_injection_chamber	Chemical Injection Chamber		recipe mekanism:mek_data×1 [mekanism:chemical_injection_chamber]; mined mekanism:chemical_injection_chamber	1: mekanism:factory/basic/injecting
+item	mekanism:chemical_oxidizer	Chemical Oxidizer		recipe mekanism:mek_data×1 [mekanism:chemical_oxidizer]; mined mekanism:chemical_oxidizer	1: mekmm:factory/basic/oxidizing
+item	mekanism:chemical_washer	Chemical Washer		recipe mekanism:mek_data×1 [mekanism:chemical_washer]; mined mekanism:chemical_washer	1: mekmm:factory/basic/washing
+item	mekanism:chlorine_bucket	Liquid Chlorine Bucket
+item	mekanism:clump_copper	Copper Clump		recipe mekanism:purifying×4 [mekanism:processing/copper/clump/from_ore (+3)]	6: alltheores:processing/copper/dirty_dust/from_clump, ars_unification:crush/alltheores/processing/copper/dirty_dust/from_clump (+4)
+item	mekanism:clump_gold	Gold Clump		recipe mekanism:purifying×4 [mekanism:processing/gold/clump/from_ore (+3)]	6: alltheores:processing/gold/dirty_dust/from_clump, ars_unification:crush/alltheores/processing/gold/dirty_dust/from_clump (+4)
+item	mekanism:clump_iron	Iron Clump		recipe mekanism:purifying×4 [mekanism:processing/iron/clump/from_ore (+3)]	6: alltheores:processing/iron/dirty_dust/from_clump, ars_unification:crush/alltheores/processing/iron/dirty_dust/from_clump (+4)
+item	mekanism:clump_lead	Lead Clump		recipe mekanism:purifying×4, oritech:grinder×1, oritech:refinery×1 [mekanism:processing/lead/clump/from_ore (+5)]	6: alltheores:processing/lead/dirty_dust/from_clump, ars_unification:crush/alltheores/processing/lead/dirty_dust/from_clump (+4)
+item	mekanism:clump_osmium	Osmium Clump		recipe mekanism:purifying×4, oritech:grinder×1, oritech:refinery×1 [mekanism:processing/osmium/clump/from_ore (+5)]	6: alltheores:processing/osmium/dirty_dust/from_clump, ars_unification:crush/alltheores/processing/osmium/dirty_dust/from_clump (+4)
+item	mekanism:clump_tin	Tin Clump		recipe mekanism:purifying×4, oritech:grinder×1, oritech:refinery×1 [mekanism:processing/tin/clump/from_ore (+5)]	6: alltheores:processing/tin/dirty_dust/from_clump, ars_unification:crush/alltheores/processing/tin/dirty_dust/from_clump (+4)
+item	mekanism:clump_uranium	Uranium Clump		recipe mekanism:purifying×4 [mekanism:processing/uranium/clump/from_ore (+3)]	6: alltheores:processing/uranium/dirty_dust/from_clump, ars_unification:crush/alltheores/processing/uranium/dirty_dust/from_clump (+4)
+item	mekanism:combiner	Combiner		recipe crafting_shaped×1 [mekanism:combiner]; mined mekanism:combiner	1: mekanism:factory/basic/combining
+item	mekanism:configuration_card	Configuration Card		recipe crafting_shaped×1 [mekanism:configuration_card]
+item	mekanism:configurator	Configurator		recipe crafting_shaped×1 [mekanism:configurator]	1: mekanism:meka_tool
+item	mekanism:crafting_formula	Crafting Formula		recipe crafting_shapeless×1 [mekanism:crafting_formula]
+item	mekanism:creative_bin	Creative Bin		mined mekanism:creative_bin
+item	mekanism:creative_chemical_tank	Creative Chemical Tank		mined mekanism:creative_chemical_tank
+item	mekanism:creative_energy_cube	Creative Energy Cube		mined mekanism:creative_energy_cube
+item	mekanism:creative_fluid_tank	Creative Fluid Tank		mined mekanism:creative_fluid_tank
+item	mekanism:crusher	Crusher		recipe crafting_shaped×1 [mekanism:crusher]; mined mekanism:crusher	2: mekanism:factory/basic/crushing, mekmm:recycler
+item	mekanism:crystal_copper	Copper Crystal		recipe atomicadditions:activated_crystal×1, mekanism:crystallizing×1 [atomicadditions:generated/activated_crystal/mekanism/crystal_copper/activate (+1)]	8: alltheores:processing/copper/shard/from_crystal, atomicadditions:activated_crystal_rhenium (+6)
+item	mekanism:crystal_gold	Gold Crystal		recipe atomicadditions:activated_crystal×1, mekanism:crystallizing×1 [atomicadditions:generated/activated_crystal/mekanism/crystal_gold/activate (+1)]	8: alltheores:processing/gold/shard/from_crystal, atomicadditions:activated_crystal_rhenium (+6)
+item	mekanism:crystal_iron	Iron Crystal		recipe atomicadditions:activated_crystal×1, mekanism:crystallizing×1 [atomicadditions:generated/activated_crystal/mekanism/crystal_iron/activate (+1)]	10: alltheores:processing/iron/shard/from_crystal, atomicadditions:activated_crystal_rhenium (+8)
+item	mekanism:crystal_lead	Lead Crystal		recipe atomicadditions:activated_crystal×1, mekanism:crystallizing×1 [atomicadditions:generated/activated_crystal/mekanism/crystal_lead/activate (+1)]	6: alltheores:processing/lead/shard/from_crystal, atomicadditions:activated_crystal_rhenium (+4)
+item	mekanism:crystal_osmium	Osmium Crystal		recipe atomicadditions:activated_crystal×1, mekanism:crystallizing×1 [atomicadditions:generated/activated_crystal/mekanism/crystal_osmium/activate (+1)]	7: alltheores:processing/osmium/shard/from_crystal, atomicadditions:activated_crystal_rhenium (+5)
+item	mekanism:crystal_tin	Tin Crystal		recipe atomicadditions:activated_crystal×1, mekanism:crystallizing×1 [atomicadditions:generated/activated_crystal/mekanism/crystal_tin/activate (+1)]	6: alltheores:processing/tin/shard/from_crystal, atomicadditions:activated_crystal_rhenium (+4)
+item	mekanism:crystal_uranium	Uranium Crystal		recipe atomicadditions:activated_crystal×1, mekanism:crystallizing×1 [atomicadditions:generated/activated_crystal/mekanism/crystal_uranium/activate (+1)]	6: alltheores:processing/uranium/shard/from_crystal, atomicadditions:activated_crystal_rhenium (+4)
+item	mekanism:deepslate_fluorite_ore	Deepslate Fluorite Ore		recipe mekanism_utilities:meteor_collector×1 [mekanism_utilities:meteor_collector/gems]	9: alltheores:crafting/hammer/fluorite/gem_from_ore, alltheores:processing/fluorite/dust/from_ore (+7)
+item	mekanism:deepslate_lead_ore	Deepslate Lead Ore		recipe mekanism_utilities:meteor_collector×1 [mekanism_utilities:meteor_collector/mekanism_metal]	33: alchemistry:dissolver/ores/lead, alltheores:crafting/hammer/lead/dust_from_ore (+31)
+item	mekanism:deepslate_osmium_ore	Deepslate Osmium Ore		recipe mekanism_utilities:meteor_collector×1 [mekanism_utilities:meteor_collector/mekanism_metal]	21: alchemistry:dissolver/ores/osmium, alltheores:crafting/hammer/osmium/dust_from_ore (+19)
+item	mekanism:deepslate_silver_ore	Deepslate Silver Ore
+item	mekanism:deepslate_tin_ore	Deepslate Tin Ore		recipe mekanism_utilities:meteor_collector×1 [mekanism_utilities:meteor_collector/mekanism_metal]	28: alchemistry:dissolver/ores/tin, alltheores:crafting/hammer/tin/dust_from_ore (+26)
+item	mekanism:deepslate_uranium_ore	Deepslate Uranium Ore		recipe mekanism_utilities:meteor_collector×2 [mekanism_utilities:meteor_collector/mekanism_metal (+1)]	30: alchemistry:dissolver/ores/uranium, alltheores:crafting/hammer/uranium/dust_from_ore (+28)
+item	mekanism:dictionary	Dictionary		recipe crafting_shaped×1 [mekanism:dictionary]	1: mekanism:oredictionificator
+item	mekanism:digital_miner	Digital Miner		recipe mekanism:mek_data×1 [mekanism:digital_miner]; mined mekanism:digital_miner	1: modern_industrialization:compat/mekanism/quarry/digital_miner
+item	mekanism:dimensional_stabilizer	Dimensional Stabilizer		recipe crafting_shaped×1 [mekanism:dimensional_stabilizer]; mined mekanism:dimensional_stabilizer
+item	mekanism:dirty_dust_copper	Dirty Copper Dust		recipe mekanism:crushing×1, mekanism:reaction×1 [atomicadditions:copper_gas (+1)]	8: createmetalwork:splashing/copper_dust_from_dirty_from_alltheores, createmetalwork:tfmg/arc_furnace/copper_from_alltheores (+6)
+item	mekanism:dirty_dust_gold	Dirty Gold Dust		recipe mekanism:crushing×1 [mekanism:processing/gold/dirty_dust/from_clump]	8: createmetalwork:splashing/gold_dust_from_dirty_from_alltheores, createmetalwork:tfmg/arc_furnace/gold_from_alltheores (+6)
+item	mekanism:dirty_dust_iron	Dirty Iron Dust		recipe mekanism:crushing×1, mekanism:reaction×2 [atomicadditions:germanium (+2)]	8: createmetalwork:splashing/iron_dust_from_dirty_from_alltheores, createmetalwork:tfmg/arc_furnace/iron_from_alltheores (+6)
+item	mekanism:dirty_dust_lead	Dirty Lead Dust		recipe mekanism:crushing×1 [mekanism:processing/lead/dirty_dust/from_clump]	8: createmetalwork:splashing/lead_dust_from_dirty_from_alltheores, createmetalwork:tfmg/arc_furnace/lead_from_alltheores (+6)
+item	mekanism:dirty_dust_osmium	Dirty Osmium Dust		recipe mekanism:crushing×1 [mekanism:processing/osmium/dirty_dust/from_clump]	8: createmetalwork:splashing/osmium_dust_from_dirty_from_alltheores, createmetalwork:tfmg/arc_furnace/osmium_from_alltheores (+6)
+item	mekanism:dirty_dust_tin	Dirty Tin Dust		recipe mekanism:crushing×1 [mekanism:processing/tin/dirty_dust/from_clump]	8: createmetalwork:splashing/tin_dust_from_dirty_from_alltheores, createmetalwork:tfmg/arc_furnace/tin_from_alltheores (+6)
+item	mekanism:dirty_dust_uranium	Dirty Uranium Dust		recipe mekanism:crushing×1 [mekanism:processing/uranium/dirty_dust/from_clump]	8: createmetalwork:splashing/uranium_dust_from_dirty_from_alltheores, createmetalwork:tfmg/arc_furnace/uranium_from_alltheores (+6)
+item	mekanism:dirty_netherite_scrap	Dirty Netherite Scrap		recipe ars_nouveau:crush×1, mekanism:crushing×1 [ars_unification:crush/mekanism/processing/netherite/ancient_debris_to_dirty_scrap (+1)]	1: mekanism:processing/netherite/dirty_scrap_to_scrap
+item	mekanism:diversion_transporter	Diversion Transporter		recipe crafting_shaped×1 [mekanism:transmitter/diversion_transporter]; mined mekanism:diversion_transporter
+item	mekanism:dosimeter	Dosimeter		recipe crafting_shaped×1 [mekanism:dosimeter]	1: mekanism:module_dosimeter_unit
+item	mekanism:dust_bronze	Bronze Dust			12: createmetalwork:mixing/melting/molten_bronze_from_dust_from_alltheores, createmetalwork:tfmg/industrial_blasting/bronze_from_dust_from_alltheores (+10)
+item	mekanism:dust_charcoal	Charcoal Dust		recipe mekanism:crushing×1, mekanism:enriching×1, mekanism:reaction×2, oritech:grinder×1 (+1) [mekanism:crushing/charcoal_dust (+5)]	6: irons_spellbooks:filling/arcane_essence, mekanism:chemical_conversion/carbon/from_charcoal (+4)
+item	mekanism:dust_coal	Coal Dust		recipe ars_nouveau:crush×1, mekanism:crushing×2 [ars_unification:crush/mekanism_utilities/processing/coal/dust/from_clump (+2)]	75: ars_unification:press/modern_industrialization/materials/coal/compressor/coal, celestech:polvos/coal_dust_blasting (+73)
+item	mekanism:dust_copper	Copper Dust			44: alchemistry:dissolver/dusts/copper, alltheores:crafting/brass/alloy_blending_from_dust (+42)
+item	mekanism:dust_diamond	Diamond Dust			35: alltheores:processing/diamond/from_dust, appflux:16m_core (+33)
+item	mekanism:dust_emerald	Emerald Dust			14: appflux:256m_core, appflux:64m_core (+12)
+item	mekanism:dust_fluorite	Fluorite Dust			24: irons_spellbooks:filling/arcane_essence, mekanism:processing/fluorite/from_dust (+22)
+item	mekanism:dust_gold	Gold Dust			36: alchemistry:dissolver/dusts/gold, alltheores:crafting/electrum/alloy_blending_from_dust (+34)
+item	mekanism:dust_iron	Iron Dust			56: alchemistry:dissolver/dusts/iron, alltheores:crafting/invar/alloy_blending_from_dust (+54)
+item	mekanism:dust_lapis_lazuli	Lapis Lazuli Dust			30: ars_unification:crush/modern_industrialization/vanilla_recipes/macerator/blue_dye1, ars_unification:press/modern_industrialization/materials/lapis/compressor/lapis (+28)
+item	mekanism:dust_lead	Lead Dust			35: alchemistry:dissolver/dusts/lead, alltheores:crafting/enderium/alloy_blending_from_dust (+33)
+item	mekanism:dust_lithium	Lithium Dust		recipe ars_nouveau:crush×1, create:crushing×1, create:splashing×1, mekanism:crushing×1 (+2) [ars_unification:crush/mekanism_tfmg_compat/lithium/lithium_ingot_crushing (+7)]	30: alchemistry:dissolver/dusts/lithium, celestech:horno_arco/lingote_litio (+28)
+item	mekanism:dust_netherite	Netherite Dust			15: createmetalwork:mixing/melting/molten_netherite_from_dust_from_alltheores, createmetalwork:tfmg/industrial_blasting/netherite_from_dust_from_alltheores (+13)
+item	mekanism:dust_obsidian	Obsidian Dust		recipe ars_nouveau:crush×1, create:crushing×1, mekanism:crushing×1, modern_industrialization:macerator×1 (+3) [ars_unification:crush/oritech/pulverizer/compat/mekanism/dust/obsidian (+6)]	9: apokinetics:apokinetic_shard, apokinetics:apokinetic_shard_crafting (+7)
+item	mekanism:dust_osmium	Osmium Dust			40: ae2additions:cells/chemical/disk-housing, alchemistry:dissolver/dusts/osmium (+38)
+item	mekanism:dust_quartz	Quartz Dust		recipe ars_nouveau:crush×1, mekanism:crushing×2 [ars_unification:crush/mekanism_utilities/processing/quartz/dust/from_clump (+2)]	19: ars_unification:press/modern_industrialization/materials/quartz/compressor/quartz, celestech:polvos/quartz_dust_blasting (+17)
+item	mekanism:dust_refined_obsidian	Refined Obsidian Dust		recipe ars_nouveau:crush×1, mekanism:crushing×1, mekanism:metallurgic_infusing×1, oritech:foundry×1 (+2) [ars_unification:crush/oritech/pulverizer/compat/mekanism/dust/refined_obsidian (+5)]	7: irons_spellbooks:filling/arcane_essence, mekanism:chemical_conversion/refined_obsidian/from_dust (+5)
+item	mekanism:dust_steel	Steel Dust			15: createmetalwork:mixing/melting/molten_steel_from_dust_from_alltheores, createmetalwork:tfmg/vat_smelting/cast_iron/steel_from_alltheores (+13)
+item	mekanism:dust_sulfur	Sulfur Dust			59: atomicadditions:palladium, irons_spellbooks:filling/arcane_essence (+57)
+item	mekanism:dust_tin	Tin Dust			27: alchemistry:dissolver/dusts/tin, alltheores:crafting/lumium/alloy_blending_from_dust (+25)
+item	mekanism:dust_uranium	Uranium Dust			27: alchemistry:dissolver/dusts/uranium, alltheores:smelting/uranium/dust_blasting (+25)
+item	mekanism:dye_base	Dye Base		recipe crafting_shapeless×1 [mekanism:dye_base]	20: mekanism:painting/dye/black, mekanism:painting/dye/blue (+18)
+item	mekanism:dynamic_tank	Dynamic Tank		recipe crafting_shaped×1 [mekanism:dynamic_tank]; mined mekanism:dynamic_tank	19: mekanism:chemical_oxidizer, mekanism:dynamic_valve (+17)
+item	mekanism:dynamic_valve	Dynamic Valve		recipe crafting_shaped×1 [mekanism:dynamic_valve]; mined mekanism:dynamic_valve
+item	mekanism:electric_bow	Electric Bow		recipe mekanism:mek_data×1 [mekanism:electric_bow]
+item	mekanism:electric_pump	Electric Pump		recipe crafting_shaped×1 [mekanism:electric_pump]; mined mekanism:electric_pump, mekanism_extras:electric_pump	3: mekanism:fluidic_plenisher, mekanism_extras:advanced_electric_pump (+1)
+item	mekanism:electrolytic_core	Electrolytic Core		recipe crafting_shaped×1 [mekanism:electrolytic_core]	4: mekanism:electrolytic_separator, mekanism:module_electrolytic_breathing_unit (+2)
+item	mekanism:electrolytic_separator	Electrolytic Separator		recipe crafting_shaped×1 [mekanism:electrolytic_separator]; mined mekanism:electrolytic_separator
+item	mekanism:elite_bin	Elite Bin		recipe mekanism:mek_data×1 [mekanism:bin/elite]; mined mekanism:elite_bin	1: mekanism:bin/ultimate
+item	mekanism:elite_chemical_tank	Elite Chemical Tank		recipe mekanism:mek_data×1 [mekanism:chemical_tank/elite]; mined mekanism:elite_chemical_tank	3: mekanism:chemical_tank/ultimate, mekanismgenerators:fission_reactor/fuel_assembly (+1)
+item	mekanism:elite_combining_factory	Elite Combining Factory		recipe mekanism:mek_data×1 [mekanism:factory/elite/combining]; mined mekanism:elite_combining_factory	1: mekanism:factory/ultimate/combining
+item	mekanism:elite_compressing_factory	Elite Compressing Factory		recipe mekanism:mek_data×1 [mekanism:factory/elite/compressing]; mined mekanism:elite_compressing_factory	1: mekanism:factory/ultimate/compressing
+item	mekanism:elite_control_circuit	Elite Control Circuit		recipe crafting_shaped×1, oritech:atomic_forge×1 [mekanism:control_circuit/elite (+1)]	47: mekanism:bin/elite, mekanism:chemical_injection_chamber (+45)
+item	mekanism:elite_crushing_factory	Elite Crushing Factory		recipe mekanism:mek_data×1 [mekanism:factory/elite/crushing]; mined mekanism:elite_crushing_factory	1: mekanism:factory/ultimate/crushing
+item	mekanism:elite_energy_cube	Elite Energy Cube		recipe mekanism:mek_data×1 [mekanism:energy_cube/elite]; mined mekanism:elite_energy_cube	3: mekanism:energy_cube/ultimate, mekanism:induction/cell/elite (+1)
+item	mekanism:elite_enriching_factory	Elite Enriching Factory		recipe mekanism:mek_data×1 [mekanism:factory/elite/enriching]; mined mekanism:elite_enriching_factory	1: mekanism:factory/ultimate/enriching
+item	mekanism:elite_fluid_tank	Elite Fluid Tank		recipe mekanism:mek_data×1 [mekanism:fluid_tank/elite]; mined mekanism:elite_fluid_tank	1: mekanism:fluid_tank/ultimate
+item	mekanism:elite_induction_cell	Elite Induction Cell		recipe mekanism:mek_data×1 [mekanism:induction/cell/elite]; mined mekanism:elite_induction_cell	1: mekanism:induction/cell/ultimate
+item	mekanism:elite_induction_provider	Elite Induction Provider		recipe crafting_shaped×1 [mekanism:induction/provider/elite]; mined mekanism:elite_induction_provider	1: mekanism:induction/provider/ultimate
+item	mekanism:elite_infusing_factory	Elite Infusing Factory		recipe mekanism:mek_data×1 [mekanism:factory/elite/infusing]; mined mekanism:elite_infusing_factory	1: mekanism:factory/ultimate/infusing
+item	mekanism:elite_injecting_factory	Elite Injecting Factory		recipe mekanism:mek_data×1 [mekanism:factory/elite/injecting]; mined mekanism:elite_injecting_factory	1: mekanism:factory/ultimate/injecting
+item	mekanism:elite_logistical_transporter	Elite Logistical Transporter		recipe crafting_shaped×1 [mekanism:transmitter/logistical_transporter/elite]; mined mekanism:elite_logistical_transporter	1: mekanism:transmitter/logistical_transporter/ultimate
+item	mekanism:elite_mechanical_pipe	Elite Mechanical Pipe		recipe crafting_shaped×1 [mekanism:transmitter/mechanical_pipe/elite]; mined mekanism:elite_mechanical_pipe	1: mekanism:transmitter/mechanical_pipe/ultimate
+item	mekanism:elite_pressurized_tube	Elite Pressurized Tube		recipe crafting_shaped×1 [mekanism:transmitter/pressurized_tube/elite]; mined mekanism:elite_pressurized_tube	1: mekanism:transmitter/pressurized_tube/ultimate
+item	mekanism:elite_purifying_factory	Elite Purifying Factory		recipe mekanism:mek_data×1 [mekanism:factory/elite/purifying]; mined mekanism:elite_purifying_factory	1: mekanism:factory/ultimate/purifying
+item	mekanism:elite_sawing_factory	Elite Sawing Factory		recipe mekanism:mek_data×1 [mekanism:factory/elite/sawing]; mined mekanism:elite_sawing_factory	1: mekanism:factory/ultimate/sawing
+item	mekanism:elite_smelting_factory	Elite Smelting Factory		recipe mekanism:mek_data×1 [mekanism:factory/elite/smelting]; mined mekanism:elite_smelting_factory	1: mekanism:factory/ultimate/smelting
+item	mekanism:elite_thermodynamic_conductor	Elite Thermodynamic Conductor		recipe crafting_shaped×1 [mekanism:transmitter/thermodynamic_conductor/elite]; mined mekanism:elite_thermodynamic_conductor	1: mekanism:transmitter/thermodynamic_conductor/ultimate
+item	mekanism:elite_tier_installer	Elite Tier Installer		recipe crafting_shaped×1 [mekanism:tier_installer/elite]	10: mekanism:factory/elite/combining, mekanism:factory/elite/compressing (+8)
+item	mekanism:elite_universal_cable	Elite Universal Cable		recipe crafting_shaped×1 [mekanism:transmitter/universal_cable/elite]; mined mekanism:elite_universal_cable	1: mekanism:transmitter/universal_cable/ultimate
+item	mekanism:energized_smelter	Energized Smelter		recipe crafting_shaped×1 [mekanism:energized_smelter]; mined mekanism:energized_smelter	2: mekanism:factory/basic/smelting, mekanism_utilities:crafting/machine/tweaked_energized_smelter
+item	mekanism:energy_tablet	Energy Tablet		recipe crafting_shaped×1 [mekanism:energy_tablet]	33: mekanism:atomic_disassembler, mekanism:chargepad (+31)
+item	mekanism:enriched_carbon	Enriched Carbon		recipe mekanism:enriching×1 [mekanism:enriching/enriched/carbon]
+item	mekanism:enriched_diamond	Enriched Diamond		recipe mekanism:enriching×1 [mekanism:enriching/enriched/diamond]
+item	mekanism:enriched_gold	Enriched Gold		recipe mekanism:enriching×1 [mekanism:enriching/enriched/gold]	1: mekanism_utilities:crafting/machine/submaterial_converter
+item	mekanism:enriched_iron	Enriched Iron		recipe mekanism:metallurgic_infusing×2 [mekanism:processing/iron/enriched (+1)]	3: mekanism:processing/steel/enriched_iron_to_dust, mekanism_utilities:small_digital_assembler/supplier_base (+1)
+item	mekanism:enriched_redstone	Enriched Redstone		recipe mekanism:enriching×1 [mekanism:enriching/enriched/redstone]
+item	mekanism:enriched_refined_obsidian	Enriched Obsidian		recipe mekanism:enriching×1 [mekanism:enriching/enriched/refined_obsidian]
+item	mekanism:enriched_tin	Enriched Tin		recipe mekanism:enriching×1 [mekanism:enriching/enriched/tin]
+item	mekanism:enrichment_chamber	Enrichment Chamber		recipe crafting_shaped×1 [mekanism:enrichment_chamber]; mined mekanism:enrichment_chamber	3: mekanism:factory/basic/enriching, mekanism:pressurized_reaction_chamber (+1)
+item	mekanism:ethene_bucket	Liquid Ethene Bucket
+item	mekanism:flamethrower	Flamethrower		recipe mekanism:mek_data×1 [mekanism:flamethrower]
+item	mekanism:fluidic_plenisher	Fluidic Plenisher		recipe mekanism:mek_data×1 [mekanism:fluidic_plenisher]; mined mekanism:fluidic_plenisher
+item	mekanism:fluorite_gem	Fluorite			20: alltheores:crafting/hammer/fluorite/dust_from_gem, ars_unification:crush/oritech/pulverizer/compat/mekanism/dust/fluorite (+18)
+item	mekanism:fluorite_ore	Fluorite Ore		recipe mekanism_utilities:meteor_collector×1 [mekanism_utilities:meteor_collector/gems]	9: alltheores:crafting/hammer/fluorite/gem_from_ore, alltheores:processing/fluorite/dust/from_ore (+7)
+item	mekanism:formulaic_assemblicator	Formulaic Assemblicator		recipe crafting_shaped×1 [mekanism:formulaic_assemblicator]; mined mekanism:formulaic_assemblicator
+item	mekanism:free_runners	Free Runners	armor +0 feet, armor_toughness +0 feet, movement_efficiency +1 feet	recipe mekanism:mek_data×1 [mekanism:free_runners]	3: mekanism:free_runners_armored, mekanism:module_hydraulic_propulsion_unit (+1)
+item	mekanism:free_runners_armored	Armored Free Runners	armor +3 feet, armor_toughness +2 feet, movement_efficiency +1 feet, epicfight:stamina -0.75 feet, epicfight_poise:poise +12 feet	recipe mekanism:mek_data×1 [mekanism:free_runners_armored]	2: mekanism:module_hydraulic_propulsion_unit, mekanism:module_soul_surfer_unit
+item	mekanism:fuelwood_heater	Fuelwood Heater		recipe crafting_shaped×1 [mekanism:fuelwood_heater]; mined mekanism:fuelwood_heater
+item	mekanism:gauge_dropper	Gauge Dropper		recipe crafting_shaped×1 [mekanism:gauge_dropper]	1: mekanismelements:guide_book
+item	mekanism:geiger_counter	Geiger Counter		recipe crafting_shaped×1 [mekanism:geiger_counter]	1: mekanism:module_geiger_unit
+item	mekanism:hazmat_boots	Hazmat Boots	armor +0 feet, armor_toughness +0 feet	recipe crafting_shaped×1 [mekanism:hazmat_boots]
+item	mekanism:hazmat_gown	Hazmat Gown	armor +0 chest, armor_toughness +0 chest	recipe crafting_shaped×1 [mekanism:hazmat_gown]
+item	mekanism:hazmat_mask	Hazmat Mask	armor +0 head, armor_toughness +0 head	recipe crafting_shaped×1 [mekanism:hazmat_mask]	1: mekanism:module_inhalation_purification_unit
+item	mekanism:hazmat_pants	Hazmat Pants	armor +0 legs, armor_toughness +0 legs	recipe crafting_shaped×1 [mekanism:hazmat_pants]
+item	mekanism:hdpe_elytra	HDPE Reinforced Elytra	durability 648, apothic_attributes:elytra_flight +1 chest	recipe crafting_shaped×1 [mekanism:hdpe_elytra]	1: mekanism:module_elytra_unit
+item	mekanism:hdpe_pellet	HDPE Pellet		recipe mekanism:reaction×1, ufo:stellar_simulation×2 [mekanism:reaction/substrate/ethene_oxygen (+2)]	3: mekanism:enriching/hdpe_sheet, mekanism:hdpe_rod (+1)
+item	mekanism:hdpe_rod	HDPE Rod		recipe crafting_shaped×1 [mekanism:hdpe_rod]	4: mekanism:hdpe_stick, mekanism:pigment_mixer (+2)
+item	mekanism:hdpe_sheet	HDPE Sheet		recipe mekanism:enriching×1, ufo:stellar_simulation×3 [mekanism:enriching/hdpe_sheet (+3)]	78: megacells:cells/standard/radioactive_chemical_cell, mekanism:control_circuit/ultimate (+76)
+item	mekanism:hdpe_stick	PlaStick		recipe crafting_shaped×1 [mekanism:hdpe_stick]	36: mekanismadditions:plastic/fence/aqua, mekanismadditions:plastic/fence/black (+34)
+item	mekanism:heavy_water_bucket	Heavy Water Bucket
+item	mekanism:hydrofluoric_acid_bucket	Liquid Hydrofluoric Acid Bucket
+item	mekanism:hydrogen_bucket	Liquid Hydrogen Bucket			1: mekanism:module_frost_walker_unit
+item	mekanism:hydrogen_chloride_bucket	Liquid Hydrogen Chloride Bucket
+item	mekanism:induction_casing	Induction Casing		recipe crafting_shaped×1 [mekanism:induction/casing]; mined mekanism:induction_casing	2: mekanism:induction/port, mekanism_extras:induction/casing
+item	mekanism:induction_port	Induction Port		recipe crafting_shaped×1 [mekanism:induction/port]; mined mekanism:induction_port
+item	mekanism:industrial_alarm	Industrial Alarm		recipe crafting_shaped×1 [mekanism:industrial_alarm]; mined mekanism:industrial_alarm
+item	mekanism:ingot_bronze	Bronze Ingot		recipe apotheosis:salvaging×2, ufo:stellar_simulation×2 [apothic_compats:salvaging/mekanismtools/bronze_armor (+3)]	90: advanced_ae:eaelargeappupgrade, advanced_ae:smallappupgrade (+88)
+item	mekanism:ingot_lead	Lead Ingot		recipe ufo:stellar_simulation×2 [ufo:stellar_simulation/mekanism_metallurgic_surge (+1)]	114: advanced_ae:eaelargeappupgrade, advanced_ae:smallappupgrade (+112)
+item	mekanism:ingot_osmium	Osmium Ingot		recipe apotheosis:salvaging×2, ufo:stellar_simulation×2 [apothic_compats:salvaging/mekanismtools/osmium_armor (+3)]	103: advanced_ae:eaelargeappupgrade, advanced_ae:skyosmium (+101)
+item	mekanism:ingot_refined_glowstone	Refined Glowstone Ingot		recipe apotheosis:salvaging×2, crafting_shaped×1, crafting_shapeless×1, hephaestus:casting_table×1 (+2) [apothic_compats:salvaging/mekanismtools/refined_glowstone_armor (+7)]	33: advanced_ae:eaelargeappupgrade, advanced_ae:smallappupgrade (+31)
+item	mekanism:ingot_refined_obsidian	Refined Obsidian Ingot		recipe apotheosis:salvaging×2, crafting_shaped×1, crafting_shapeless×1, hephaestus:casting_table×1 (+2) [apothic_compats:salvaging/mekanismtools/refined_obsidian_armor (+7)]	66: advanced_ae:eaelargeappupgrade, advanced_ae:smallappupgrade (+64)
+item	mekanism:ingot_steel	Steel Ingot		recipe apotheosis:salvaging×2, ufo:stellar_simulation×2 [apothic_compats:salvaging/mekanismtools/steel_armor (+3)]	543: advanced_ae:eaelargeappupgrade, advanced_ae:smallappupgrade (+541)
+item	mekanism:ingot_tin	Tin Ingot		recipe ufo:stellar_simulation×2 [ufo:stellar_simulation/mekanism_metallurgic_surge (+1)]	70: advanced_ae:eaelargeappupgrade, advanced_ae:smallappupgrade (+68)
+item	mekanism:ingot_uranium	Uranium Ingot		recipe ufo:stellar_simulation×2 [ufo:stellar_simulation/mekanism_metallurgic_surge (+1)]	44: advanced_ae:eaelargeappupgrade, advanced_ae:smallappupgrade (+42)
+item	mekanism:isotopic_centrifuge	Isotopic Centrifuge		recipe mekanism:mek_data×1 [mekanism:isotopic_centrifuge]; mined mekanism:isotopic_centrifuge	1: mekmm:factory/basic/centrifuging
+item	mekanism:jetpack	Jetpack	armor +0 chest, armor_toughness +0 chest	recipe mekanism:mek_data×1 [mekanism:jetpack]	2: mekanism:jetpack_armored, mekanism:module_jetpack_unit
+item	mekanism:jetpack_armored	Armored Jetpack	armor +8 chest, armor_toughness +2 chest, epicfight:stamina -2.25 chest, epicfight_poise:poise +32 chest	recipe mekanism:mek_data×1 [mekanism:jetpack_armored]	1: mekanism:module_jetpack_unit
+item	mekanism:laser	Laser		recipe mekanism:mek_data×1 [mekanism:laser]; mined mekanism:laser	5: mekanism:module_color_modulation_unit, mekanism:supercharged_coil (+3)
+item	mekanism:laser_amplifier	Laser Amplifier		recipe mekanism:mek_data×1 [mekanism:laser_amplifier]; mined mekanism:laser_amplifier	2: mekanism:laser_tractor_beam, mekanism:module_laser_dissipation_unit
+item	mekanism:laser_tractor_beam	Laser Tractor Beam		recipe mekanism:mek_data×1 [mekanism:laser_tractor_beam]; mined mekanism:laser_tractor_beam
+item	mekanism:lead_ore	Lead Ore		recipe mekanism_utilities:meteor_collector×1 [mekanism_utilities:meteor_collector/mekanism_metal]	33: alchemistry:dissolver/ores/lead, alltheores:crafting/hammer/lead/dust_from_ore (+31)
+item	mekanism:lithium_bucket	Liquid Lithium Bucket
+item	mekanism:logistical_sorter	Logistical Sorter		recipe crafting_shaped×1 [mekanism:logistical_sorter]; mined mekanism:logistical_sorter	1: mekanism:digital_miner
+item	mekanism:meka_tool	Meka-Tool	attack_damage +4 mainhand, attack_speed -2.4 mainhand	recipe crafting_shaped×1 [mekanism:meka_tool]
+item	mekanism:mekasuit_bodyarmor	MekaSuit Bodyarmor	armor +8 chest, armor_toughness +3 chest, knockback_resistance +0.1 chest, epicfight:stamina -2.25 chest, epicfight_poise:poise +32 chest	recipe crafting_shaped×1 [mekanism:mekasuit_bodyarmor]
+item	mekanism:mekasuit_boots	MekaSuit Boots	armor +3 feet, armor_toughness +3 feet, knockback_resistance +0.1 feet, epicfight:stamina -0.75 feet, epicfight_poise:poise +12 feet	recipe crafting_shaped×1 [mekanism:mekasuit_boots]
+item	mekanism:mekasuit_helmet	MekaSuit Helmet	armor +3 head, armor_toughness +3 head, knockback_resistance +0.1 head, epicfight:stamina -0.75 head, epicfight_poise:poise +12 head	recipe crafting_shaped×1 [mekanism:mekasuit_helmet]
+item	mekanism:mekasuit_pants	MekaSuit Pants	armor +6 legs, armor_toughness +3 legs, knockback_resistance +0.1 legs, epicfight:stamina -2.25 legs, epicfight_poise:poise +24 legs	recipe crafting_shaped×1 [mekanism:mekasuit_pants]
+item	mekanism:metallurgic_infuser	Metallurgic Infuser		recipe crafting_shaped×1 [mekanism:metallurgic_infuser]; mined mekanism:metallurgic_infuser	1: mekanism:factory/basic/infusing
+item	mekanism:modification_station	Modification Station		recipe crafting_shaped×1 [mekanism:modification_station]; mined mekanism:modification_station
+item	mekanism:module_attack_amplification_unit	Attack Amplification Unit		recipe crafting_shaped×1 [mekanism:module_attack_amplification_unit]
+item	mekanism:module_base	Module Base		recipe crafting_shaped×1 [mekanism:module_base]	35: gmut:module_gravitational_modulating_additional_unit, mekanism:module_attack_amplification_unit (+33)
+item	mekanism:module_blasting_unit	Blasting Unit		recipe crafting_shaped×1 [mekanism:module_blasting_unit]
+item	mekanism:module_charge_distribution_unit	Charge Distribution Unit		recipe crafting_shaped×1 [mekanism:module_charge_distribution_unit]
+item	mekanism:module_color_modulation_unit	Color Modulation Unit		recipe crafting_shaped×1 [mekanism:module_color_modulation_unit]
+item	mekanism:module_dosimeter_unit	Dosimeter Unit		recipe crafting_shaped×1 [mekanism:module_dosimeter_unit]
+item	mekanism:module_electrolytic_breathing_unit	Electrolytic Breathing Unit		recipe crafting_shaped×1 [mekanism:module_electrolytic_breathing_unit]
+item	mekanism:module_elytra_unit	Elytra Unit		recipe crafting_shaped×1 [mekanism:module_elytra_unit]
+item	mekanism:module_energy_unit	Energy Unit		recipe crafting_shaped×1 [mekanism:module_energy_unit]
+item	mekanism:module_excavation_escalation_unit	Excavation Escalation Unit		recipe crafting_shaped×1 [mekanism:module_excavation_escalation_unit]
+item	mekanism:module_farming_unit	Farming Unit		recipe crafting_shaped×1 [mekanism:module_farming_unit]
+item	mekanism:module_fortune_unit	Ore Refinement Unit		recipe crafting_shaped×1 [mekanism:module_fortune_unit]
+item	mekanism:module_frost_walker_unit	Frost Walker Unit		recipe crafting_shaped×1 [mekanism:module_frost_walker_unit]
+item	mekanism:module_geiger_unit	Geiger Unit		recipe crafting_shaped×1 [mekanism:module_geiger_unit]
+item	mekanism:module_gravitational_modulating_unit	Gravitational Modulating Unit		recipe crafting_shaped×2 [mekanism:module_gravitational_modulating_unit (+1)]
+item	mekanism:module_gyroscopic_stabilization_unit	Gyroscopic Stabilization Unit		recipe crafting_shaped×1 [mekanism:module_gyroscopic_stabilization_unit]
+item	mekanism:module_hydraulic_propulsion_unit	Hydraulic Propulsion Unit		recipe crafting_shaped×1 [mekanism:module_hydraulic_propulsion_unit]
+item	mekanism:module_hydrostatic_repulsor_unit	Hydrostatic Repulsor Unit		recipe crafting_shaped×1 [mekanism:module_hydrostatic_repulsor_unit]
+item	mekanism:module_inhalation_purification_unit	Inhalation Purification Unit		recipe crafting_shaped×1 [mekanism:module_inhalation_purification_unit]
+item	mekanism:module_jetpack_unit	Jetpack Unit		recipe crafting_shaped×1 [mekanism:module_jetpack_unit]
+item	mekanism:module_laser_dissipation_unit	Laser Dissipation Unit		recipe crafting_shaped×1 [mekanism:module_laser_dissipation_unit]
+item	mekanism:module_locomotive_boosting_unit	Locomotive Boosting Unit		recipe crafting_shaped×1 [mekanism:module_locomotive_boosting_unit]
+item	mekanism:module_magnetic_attraction_unit	Magnetic Attraction Unit		recipe crafting_shaped×1 [mekanism:module_magnetic_attraction_unit]
+item	mekanism:module_motorized_servo_unit	Motorized Servo Unit		recipe crafting_shaped×1 [mekanism:module_motorized_servo_unit]
+item	mekanism:module_nutritional_injection_unit	Nutritional Injection Unit		recipe crafting_shaped×1 [mekanism:module_nutritional_injection_unit]
+item	mekanism:module_radiation_shielding_unit	Radiation Shielding Unit		recipe crafting_shaped×1 [mekanism:module_radiation_shielding_unit]
+item	mekanism:module_shearing_unit	Shearing Unit		recipe crafting_shaped×1 [mekanism:module_shearing_unit]
+item	mekanism:module_silk_touch_unit	Silk Touch Unit		recipe crafting_shaped×1 [mekanism:module_silk_touch_unit]
+item	mekanism:module_soul_surfer_unit	Soul Surfer Unit		recipe crafting_shaped×1 [mekanism:module_soul_surfer_unit]
+item	mekanism:module_teleportation_unit	Teleportation Unit		recipe crafting_shaped×1 [mekanism:module_teleportation_unit]
+item	mekanism:module_vein_mining_unit	Vein Mining Unit		recipe crafting_shaped×1 [mekanism:module_vein_mining_unit]
+item	mekanism:module_vision_enhancement_unit	Vision Enhancement Unit		recipe crafting_shaped×1 [mekanism:module_vision_enhancement_unit]
+item	mekanism:network_reader	Network Reader		recipe mekanism:mek_data×1 [mekanism:network_reader]	1: mekanism:security_desk
+item	mekanism:nugget_bronze	Bronze Nugget			12: alloyed:crafting/bronze_ingot_from_compacting, ars_unification:crush/modern_industrialization/materials/bronze/macerator/nugget (+10)
+item	mekanism:nugget_lead	Lead Nugget			21: ae2:matter_cannon/nuggets/lead, alchemistry:dissolver/nuggets/lead (+19)
+item	mekanism:nugget_osmium	Osmium Nugget			8: ae2:matter_cannon/nuggets/osmium, alchemistry:dissolver/nuggets/osmium (+6)
+item	mekanism:nugget_refined_glowstone	Refined Glowstone Nugget		recipe blasting×1, crafting_shapeless×1, smelting×1 [mekanism:nuggets/refined_glowstone (+2)]	3: eternal_starlight:chain_of_souls, hephaestus:smeltery/casting/casts/nugget_cast (+1)
+item	mekanism:nugget_refined_obsidian	Refined Obsidian Nugget		recipe blasting×1, crafting_shapeless×1, smelting×1 [mekanism:nuggets/refined_obsidian (+2)]	3: eternal_starlight:chain_of_souls, hephaestus:smeltery/casting/casts/nugget_cast (+1)
+item	mekanism:nugget_steel	Steel Nugget			30: alloyed:crafting/steel_ingot_from_compacting, ars_unification:crush/modern_industrialization/materials/steel/macerator/nugget (+28)
+item	mekanism:nugget_tin	Tin Nugget			13: ae2:matter_cannon/nuggets/tin, alchemistry:dissolver/nuggets/tin (+11)
+item	mekanism:nugget_uranium	Uranium Nugget			14: ae2:matter_cannon/nuggets/uranium, alchemistry:dissolver/nuggets/uranium (+12)
+item	mekanism:nutritional_liquifier	Nutritional Liquifier		recipe crafting_shaped×1 [mekanism:nutritional_liquifier]; mined mekanism:nutritional_liquifier	1: mekmm:factory/basic/liquifying
+item	mekanism:nutritional_paste_bucket	Nutritional Paste Bucket
+item	mekanism:oredictionificator	Oredictionificator		recipe crafting_shaped×1 [mekanism:oredictionificator]; mined mekanism:oredictionificator
+item	mekanism:osmium_compressor	Osmium Compressor		recipe crafting_shaped×1 [mekanism:osmium_compressor]; mined mekanism:osmium_compressor	1: mekanism:factory/basic/compressing
+item	mekanism:osmium_ore	Osmium Ore		recipe mekanism_utilities:meteor_collector×1 [mekanism_utilities:meteor_collector/mekanism_metal]	21: alchemistry:dissolver/ores/osmium, alltheores:crafting/hammer/osmium/dust_from_ore (+19)
+item	mekanism:oxygen_bucket	Liquid Oxygen Bucket
+item	mekanism:painting_machine	Painting Machine		recipe crafting_shaped×1 [mekanism:painting_machine]; mined mekanism:painting_machine	2: mekanism:module_color_modulation_unit, mekmm:factory/basic/painting
+item	mekanism:pellet_antimatter	Antimatter Pellet		recipe mekanism:crystallizing×1, ufo:stellar_simulation×2 [mekanism:processing/lategame/antimatter_pellet/from_gas (+2)]	34: lead_leylines:ark_singularity_engine, lead_leylines:fracture_seal_oblivion (+32)
+item	mekanism:pellet_plutonium	Plutonium Pellet		recipe mekanism:reaction×1, ufo:stellar_simulation×2 [mekanism:processing/lategame/plutonium_pellet/from_reaction (+2)]	36: mekanism:processing/uranium/reprocessing/from_plutonium, mekanism:qio_drive_hyper_dense (+34)
+item	mekanism:pellet_polonium	Polonium Pellet		recipe mekanism:reaction×1, ufo:stellar_simulation×2 [mekanism:processing/lategame/polonium_pellet/from_reaction (+2)]	87: gmut:module_gravitational_modulating_additional_unit, lead_leylines:cross_key_of_doom (+85)
+item	mekanism:personal_barrel	Personal Barrel		recipe crafting_shaped×1 [mekanism:personal_barrel]; mined mekanism:personal_barrel
+item	mekanism:personal_chest	Personal Chest		recipe crafting_shaped×1 [mekanism:personal_chest]; mined mekanism:personal_chest	1: mekanism_utilities:crafting/machine/universal_storage
+item	mekanism:pigment_extractor	Pigment Extractor		recipe crafting_shaped×1 [mekanism:pigment_extractor]; mined mekanism:pigment_extractor	2: mekanism_utilities:small_digital_assembler/me_infinity_rainbow_cell, mekmm:factory/basic/pigment_extracting
+item	mekanism:pigment_mixer	Pigment Mixer		recipe crafting_shaped×1 [mekanism:pigment_mixer]; mined mekanism:pigment_mixer	1: mekanism:module_color_modulation_unit
+item	mekanism:portable_qio_dashboard	Portable QIO Dashboard		recipe crafting_shaped×1 [mekanism:portable_qio_dashboard]
+item	mekanism:portable_teleporter	Portable Teleporter		recipe mekanism:mek_data×1 [mekanism:portable_teleporter]
+item	mekanism:precision_sawmill	Precision Sawmill		recipe crafting_shaped×1 [mekanism:precision_sawmill]; mined mekanism:precision_sawmill	1: mekanism:factory/basic/sawing
+item	mekanism:pressure_disperser	Pressure Disperser		recipe crafting_shaped×1 [mekanism:pressure_disperser]; mined mekanism:pressure_disperser	1: mekanism_utilities:small_digital_assembler/compact_boiler
+item	mekanism:pressurized_reaction_chamber	Pressurized Reaction Chamber		recipe mekanism:mek_data×1 [mekanism:pressurized_reaction_chamber]; mined mekanism:pressurized_reaction_chamber	2: mekanism_utilities:crafting/machine/small_digital_reaction_chamber_aae, mekmm:factory/basic/pressurised_reacting
+item	mekanism:purification_chamber	Purification Chamber		recipe mekanism:mek_data×1 [mekanism:purification_chamber]; mined mekanism:purification_chamber	2: mekanism:chemical_injection_chamber, mekanism:factory/basic/purifying
+item	mekanism:qio_dashboard	QIO Dashboard		recipe crafting_shaped×1 [mekanism:qio_dashboard]; mined mekanism:qio_dashboard	1: mekanism:portable_qio_dashboard
+item	mekanism:qio_drive_array	QIO Drive Array		recipe mekanism:mek_data×1 [mekanism:qio_drive_array]; mined mekanism:qio_drive_array
+item	mekanism:qio_drive_base	QIO Drive		recipe crafting_shaped×1 [mekanism:qio_drive_base]	1: mekanism:qio_drive_hyper_dense
+item	mekanism:qio_drive_hyper_dense	Hyper-Dense QIO Drive		recipe mekanism:mek_data×1 [mekanism:qio_drive_hyper_dense]	1: mekanism:qio_drive_time_dilating
+item	mekanism:qio_drive_supermassive	Supermassive QIO Drive		recipe mekanism:mek_data×1 [mekanism:qio_drive_supermassive]	1: mekanism_extras:qio_drive_collapse
+item	mekanism:qio_drive_time_dilating	Time-Dilating QIO Drive		recipe mekanism:mek_data×1 [mekanism:qio_drive_time_dilating]	1: mekanism:qio_drive_supermassive
+item	mekanism:qio_exporter	QIO Exporter		recipe crafting_shaped×1 [mekanism:qio_exporter]; mined mekanism:qio_exporter
+item	mekanism:qio_importer	QIO Importer		recipe crafting_shaped×1 [mekanism:qio_importer]; mined mekanism:qio_importer
+item	mekanism:qio_redstone_adapter	QIO Redstone Adapter		recipe crafting_shaped×1 [mekanism:qio_redstone_adapter]; mined mekanism:qio_redstone_adapter
+item	mekanism:quantum_entangloporter	Quantum Entangloporter		recipe crafting_shaped×1 [mekanism:quantum_entangloporter]; mined mekanism:quantum_entangloporter	1: mekmm:wireless_transmission_station
+item	mekanism:radioactive_waste_barrel	Radioactive Waste Barrel		recipe crafting_shaped×1 [mekanism:radioactive_waste_barrel]; mined mekanism:radioactive_waste_barrel	2: megacells:crafting/radioactive_cell_component, mekanism_extras:radioactive_waste_barrel/absolute
+item	mekanism:raw_lead	Raw Lead			35: alltheores:crafting/hammer/lead/dust_from_raw, alltheores:processing/lead/clump/from_raw (+33)
+item	mekanism:raw_osmium	Raw Osmium			25: alltheores:crafting/hammer/osmium/dust_from_raw, alltheores:processing/osmium/clump/from_raw (+23)
+item	mekanism:raw_tin	Raw Tin			30: alltheores:crafting/hammer/tin/dust_from_raw, alltheores:processing/tin/clump/from_raw (+28)
+item	mekanism:raw_uranium	Raw Uranium			46: alltheores:crafting/hammer/uranium/dust_from_raw, alltheores:processing/uranium/clump/from_raw (+44)
+item	mekanism:reprocessed_fissile_fragment	Reprocessed Fissile Fragment		recipe mekanism:injecting×1 [mekanism:processing/uranium/reprocessing/from_plutonium]	1: mekanism:processing/uranium/reprocessing/to_fuel
+item	mekanism:resistive_heater	Resistive Heater		recipe mekanism:mek_data×1 [mekanism:resistive_heater]; mined mekanism:resistive_heater	1: mekanism_utilities:crafting/machine/pyrolysis_machine
+item	mekanism:restrictive_transporter	Restrictive Transporter		recipe crafting_shaped×1 [mekanism:transmitter/restrictive_transporter]; mined mekanism:restrictive_transporter
+item	mekanism:robit	Robit		recipe mekanism:mek_data×1 [mekanism:robit]	13: mekanism:digital_miner, mekmm:cnc_lathe (+11)
+item	mekanism:rotary_condensentrator	Rotary Condensentrator		recipe mekanism:mek_data×1 [mekanism:rotary_condensentrator]; mined mekanism:rotary_condensentrator
+item	mekanism:salt	Salt		recipe mekanism:crystallizing×1, mekanism:enriching×1 [mekanism:crystallizing/salt (+1)]; mined mekanism:block_salt	21: alltheores:crafting/salt/block_from_dust, irons_spellbooks:filling/arcane_essence (+19)
+item	mekanism:sawdust	Sawdust		recipe ars_unification:cut×116, create:crushing×3, mekanism:sawing×116 [ars_unification:cut/deeperdarker/compatibility/mekanism/sawing/hanging_sign/echo (+234)]	6: irons_spellbooks:filling/arcane_essence, mekanism:cardboard_box (+4)
+item	mekanism:scuba_mask	Scuba Mask	armor +0 head, armor_toughness +0 head	recipe crafting_shaped×1 [mekanism:scuba_mask]	1: mekanism:module_inhalation_purification_unit
+item	mekanism:scuba_tank	Scuba Tank	armor +0 chest, armor_toughness +0 chest	recipe mekanism:mek_data×1 [mekanism:scuba_tank]
+item	mekanism:security_desk	Security Desk		recipe crafting_shaped×1 [mekanism:security_desk]; mined mekanism:security_desk
+item	mekanism:seismic_reader	Seismic Reader		recipe mekanism:mek_data×1 [mekanism:seismic_reader]
+item	mekanism:seismic_vibrator	Seismic Vibrator		recipe crafting_shaped×1 [mekanism:seismic_vibrator]; mined mekanism:seismic_vibrator
+item	mekanism:shard_copper	Copper Shard		recipe mekanism:injecting×4 [mekanism:processing/copper/shard/from_crystal (+3)]	2: alltheores:processing/copper/clump/from_shard, mekanism:processing/copper/clump/from_shard
+item	mekanism:shard_gold	Gold Shard		recipe mekanism:injecting×4 [mekanism:processing/gold/shard/from_crystal (+3)]	2: alltheores:processing/gold/clump/from_shard, mekanism:processing/gold/clump/from_shard
+item	mekanism:shard_iron	Iron Shard		recipe atomicadditions:activated_crystal_hydrogen_chloride×1, mekanism:injecting×4 [atomicadditions:activated_crystal_hcl (+4)]	2: alltheores:processing/iron/clump/from_shard, mekanism:processing/iron/clump/from_shard
+item	mekanism:shard_lead	Lead Shard		recipe mekanism:injecting×4 [mekanism:processing/lead/shard/from_crystal (+3)]	2: alltheores:processing/lead/clump/from_shard, mekanism:processing/lead/clump/from_shard
+item	mekanism:shard_osmium	Osmium Shard		recipe atomicadditions:activated_crystal_hydrogen_chloride×2, atomicadditions:activated_crystal_rhenium×2, mekanism:injecting×4, mekanism:reaction×1 [atomicadditions:generated/activated_crystal/alltheores/osmium_crystal/hydrogen_chloride (+8)]	2: alltheores:processing/osmium/clump/from_shard, mekanism:processing/osmium/clump/from_shard
+item	mekanism:shard_tin	Tin Shard		recipe atomicadditions:activated_crystal_hydrogen_chloride×2, atomicadditions:activated_crystal_rhenium×2, mekanism:injecting×4 [atomicadditions:generated/activated_crystal/alltheores/tin_crystal/hydrogen_chloride (+7)]	2: alltheores:processing/tin/clump/from_shard, mekanism:processing/tin/clump/from_shard
+item	mekanism:shard_uranium	Uranium Shard		recipe mekanism:injecting×4 [mekanism:processing/uranium/shard/from_crystal (+3)]	2: alltheores:processing/uranium/clump/from_shard, mekanism:processing/uranium/clump/from_shard
+item	mekanism:silver_ore	Silver Ore
+item	mekanism:sodium_bucket	Liquid Sodium Bucket
+item	mekanism:solar_neutron_activator	Solar Neutron Activator		recipe crafting_shaped×1 [mekanism:solar_neutron_activator]; mined mekanism:solar_neutron_activator
+item	mekanism:sps_casing	SPS Casing		recipe crafting_shaped×1 [mekanism:sps_casing]; mined mekanism:sps_casing	2: mekanism:sps_port, mekanism_utilities:small_digital_assembler/compact_sps
+item	mekanism:sps_port	SPS Port		recipe crafting_shaped×1 [mekanism:sps_port]; mined mekanism:sps_port	2: mekanism:antiprotonic_nucleosynthesizer, mekanism_utilities:small_digital_assembler/compact_sps
+item	mekanism:steam_bucket	Liquid Steam Bucket
+item	mekanism:steel_casing	Steel Casing		recipe crafting_shaped×1 [mekanism:steel_casing]; mined mekanism:steel_casing	59: lead_leylines:gated_alchemistry_combiner, lead_leylines:gated_alchemistry_dissolver (+57)
+item	mekanism:structural_glass	Structural Glass		recipe crafting_shaped×1 [mekanism:structural_glass]; mined mekanism:structural_glass	5: mekanism_utilities:small_digital_assembler/compact_boiler, mekanism_utilities:small_digital_assembler/compact_industrial_turbine (+3)
+item	mekanism:substrate	Substrate		recipe mekanism:reaction×2, ufo:stellar_simulation×3 [mekanism:reaction/substrate/water_ethene (+4)]	7: mekanism:reaction/substrate/ethene_oxygen, mekanism:reaction/substrate/water_ethene (+5)
+item	mekanism:sulfur_dioxide_bucket	Liquid Sulfur Dioxide Bucket
+item	mekanism:sulfur_trioxide_bucket	Liquid Sulfur Trioxide Bucket
+item	mekanism:sulfuric_acid_bucket	Liquid Sulfuric Acid Bucket
+item	mekanism:supercharged_coil	Supercharged Coil		recipe crafting_shaped×1 [mekanism:supercharged_coil]; mined mekanism:supercharged_coil	2: mekanism_utilities:small_digital_assembler/compact_sps, mekmm:wireless_transmission_station
+item	mekanism:superheated_sodium_bucket	Liquid Superheated Sodium Bucket
+item	mekanism:superheating_element	Superheating Element		recipe crafting_shaped×1 [mekanism:superheating_element]; mined mekanism:superheating_element	2: mekanism_utilities:small_digital_assembler/compact_boiler, mekmm:large_heat_generator
+item	mekanism:teleportation_core	Teleportation Core		recipe create:sequenced_assembly×1 [mekanism:teleportation_core]	17: mekanism:digital_miner, mekanism:module_teleportation_unit (+15)
+item	mekanism:teleporter	Teleporter		recipe crafting_shaped×1 [mekanism:teleporter]; mined mekanism:teleporter
+item	mekanism:teleporter_frame	Teleporter Frame		recipe crafting_shaped×1 [mekanism:teleporter_frame]; mined mekanism:teleporter_frame
+item	mekanism:thermal_evaporation_block	Thermal Evaporation Block		recipe crafting_shaped×1 [mekanism:thermal_evaporation/block]; mined mekanism:thermal_evaporation_block	4: mekanism:thermal_evaporation/controller, mekanism:thermal_evaporation/valve (+2)
+item	mekanism:thermal_evaporation_controller	Thermal Evaporation Controller		recipe crafting_shaped×1 [mekanism:thermal_evaporation/controller]; mined mekanism:thermal_evaporation_controller	2: mekanism_utilities:small_digital_assembler/compact_tep, morethermalevaporation:basic_thermal_evaporation_controller
+item	mekanism:thermal_evaporation_valve	Thermal Evaporation Valve		recipe crafting_shaped×1 [mekanism:thermal_evaporation/valve]; mined mekanism:thermal_evaporation_valve	2: mekanism_utilities:small_digital_assembler/compact_tep, morethermalevaporation:basic_thermal_evaporation_valve
+item	mekanism:tin_ore	Tin Ore		recipe mekanism_utilities:meteor_collector×1 [mekanism_utilities:meteor_collector/mekanism_metal]	28: alchemistry:dissolver/ores/tin, alltheores:crafting/hammer/tin/dust_from_ore (+26)
+item	mekanism:ultimate_bin	Ultimate Bin		recipe mekanism:mek_data×1 [mekanism:bin/ultimate]; mined mekanism:ultimate_bin	2: mekanism_extras:bin/absolute, mekanism_utilities:small_digital_assembler/cobblestone_supplier
+item	mekanism:ultimate_chemical_tank	Ultimate Chemical Tank		recipe mekanism:mek_data×1 [mekanism:chemical_tank/ultimate]; mined mekanism:ultimate_chemical_tank	5: mekanism_extras:chemical_tank/absolute, mekanismelements:chemical_demolition_machine (+3)
+item	mekanism:ultimate_combining_factory	Ultimate Combining Factory		recipe mekanism:mek_data×1 [mekanism:factory/ultimate/combining]; mined mekanism:ultimate_combining_factory	2: mekanism:antiprotonic_nucleosynthesizer, mekanism_extras:factory/absolute/combining
+item	mekanism:ultimate_compressing_factory	Ultimate Compressing Factory		recipe mekanism:mek_data×1 [mekanism:factory/ultimate/compressing]; mined mekanism:ultimate_compressing_factory	1: mekanism_extras:factory/absolute/compressing
+item	mekanism:ultimate_control_circuit	Ultimate Control Circuit		recipe crafting_shaped×1, oritech:atomic_forge×1 [mekanism:control_circuit/ultimate (+1)]	77: atomicadditions:casing_port, gmut:module_gravitational_modulating_additional_unit (+75)
+item	mekanism:ultimate_crushing_factory	Ultimate Crushing Factory		recipe mekanism:mek_data×1 [mekanism:factory/ultimate/crushing]; mined mekanism:ultimate_crushing_factory	1: mekanism_extras:factory/absolute/crushing
+item	mekanism:ultimate_energy_cube	Ultimate Energy Cube		recipe mekanism:mek_data×1 [mekanism:energy_cube/ultimate]; mined mekanism:ultimate_energy_cube	4: mekanism:induction/cell/ultimate, mekanism:induction/provider/ultimate (+2)
+item	mekanism:ultimate_enriching_factory	Ultimate Enriching Factory		recipe mekanism:mek_data×1 [mekanism:factory/ultimate/enriching]; mined mekanism:ultimate_enriching_factory	1: mekanism_extras:factory/absolute/enriching
+item	mekanism:ultimate_fluid_tank	Ultimate Fluid Tank		recipe mekanism:mek_data×1 [mekanism:fluid_tank/ultimate]; mined mekanism:ultimate_fluid_tank	4: mekanism_extras:fluid_tank/absolute, mekmm:large_electrolytic_separator (+2)
+item	mekanism:ultimate_induction_cell	Ultimate Induction Cell		recipe mekanism:mek_data×1 [mekanism:induction/cell/ultimate]; mined mekanism:ultimate_induction_cell	2: mekanism_extras:induction/cell/absolute, mekmm:large_wind_generator
+item	mekanism:ultimate_induction_provider	Ultimate Induction Provider		recipe crafting_shaped×1 [mekanism:induction/provider/ultimate]; mined mekanism:ultimate_induction_provider	3: mekanism:module_gravitational_modulating_unit, mekanism_extras:induction/provider/absolute (+1)
+item	mekanism:ultimate_infusing_factory	Ultimate Infusing Factory		recipe mekanism:mek_data×1 [mekanism:factory/ultimate/infusing]; mined mekanism:ultimate_infusing_factory	2: mekanism:antiprotonic_nucleosynthesizer, mekanism_extras:factory/absolute/infusing
+item	mekanism:ultimate_injecting_factory	Ultimate Injecting Factory		recipe mekanism:mek_data×1 [mekanism:factory/ultimate/injecting]; mined mekanism:ultimate_injecting_factory	2: mekanism:antiprotonic_nucleosynthesizer, mekanism_extras:factory/absolute/injecting
+item	mekanism:ultimate_logistical_transporter	Ultimate Logistical Transporter		recipe crafting_shaped×1 [mekanism:transmitter/logistical_transporter/ultimate]; mined mekanism:ultimate_logistical_transporter	1: mekanism_extras:transmitter/logistical_transporter/absolute
+item	mekanism:ultimate_mechanical_pipe	Ultimate Mechanical Pipe		recipe crafting_shaped×1 [mekanism:transmitter/mechanical_pipe/ultimate]; mined mekanism:ultimate_mechanical_pipe	1: mekanism_extras:transmitter/mechanical_pipe/absolute
+item	mekanism:ultimate_pressurized_tube	Ultimate Pressurized Tube		recipe crafting_shaped×1 [mekanism:transmitter/pressurized_tube/ultimate]; mined mekanism:ultimate_pressurized_tube	3: atomicadditions:casing_port, mekanism_extras:transmitter/pressurized_tube/absolute (+1)
+item	mekanism:ultimate_purifying_factory	Ultimate Purifying Factory		recipe mekanism:mek_data×1 [mekanism:factory/ultimate/purifying]; mined mekanism:ultimate_purifying_factory	1: mekanism_extras:factory/absolute/purifying
+item	mekanism:ultimate_sawing_factory	Ultimate Sawing Factory		recipe mekanism:mek_data×1 [mekanism:factory/ultimate/sawing]; mined mekanism:ultimate_sawing_factory	1: mekanism_extras:factory/absolute/sawing
+item	mekanism:ultimate_smelting_factory	Ultimate Smelting Factory		recipe mekanism:mek_data×1 [mekanism:factory/ultimate/smelting]; mined mekanism:ultimate_smelting_factory	1: mekanism_extras:factory/absolute/smelting
+item	mekanism:ultimate_thermodynamic_conductor	Ultimate Thermodynamic Conductor		recipe crafting_shaped×1 [mekanism:transmitter/thermodynamic_conductor/ultimate]; mined mekanism:ultimate_thermodynamic_conductor	1: mekanism_extras:transmitter/thermodynamic_conductor/absolute
+item	mekanism:ultimate_tier_installer	Ultimate Tier Installer		recipe crafting_shaped×1 [mekanism:tier_installer/ultimate]	10: mekanism:factory/ultimate/combining, mekanism:factory/ultimate/compressing (+8)
+item	mekanism:ultimate_universal_cable	Ultimate Universal Cable		recipe crafting_shaped×1 [mekanism:transmitter/universal_cable/ultimate]; mined mekanism:ultimate_universal_cable	1: mekanism_extras:transmitter/universal_cable/absolute
+item	mekanism:upgrade_anchor	Anchor Upgrade		recipe create:sequenced_assembly×1 [mekanism:upgrade/anchor]	1: mekanism:upgrade/anchor
+item	mekanism:upgrade_chemical	Chemical Upgrade		recipe create:sequenced_assembly×1 [mekanism:upgrade/chemical]	1: mekanism:upgrade/chemical
+item	mekanism:upgrade_energy	Energy Upgrade		recipe create:sequenced_assembly×1 [mekanism:upgrade/energy]	1: mekanism:upgrade/energy
+item	mekanism:upgrade_filter	Filter Upgrade		recipe create:sequenced_assembly×1 [mekanism:upgrade/filter]	1: mekanism:upgrade/filter
+item	mekanism:upgrade_muffling	Muffling Upgrade		recipe create:sequenced_assembly×1 [mekanism:upgrade/muffling]	1: mekanism:upgrade/muffling
+item	mekanism:upgrade_speed	Speed Upgrade		recipe create:sequenced_assembly×1 [mekanism:upgrade/speed]	1: mekanism:upgrade/speed
+item	mekanism:upgrade_stone_generator	Stone Generator Upgrade		recipe create:sequenced_assembly×1 [mekanism:upgrade/stone_generator]	1: mekanism:upgrade/stone_generator
+item	mekanism:uranium_hexafluoride_bucket	Liquid Uranium Hexafluoride Bucket
+item	mekanism:uranium_ore	Uranium Ore		recipe mekanism_utilities:meteor_collector×1 [mekanism_utilities:meteor_collector/mekanism_metal]	30: alchemistry:dissolver/ores/uranium, alltheores:crafting/hammer/uranium/dust_from_ore (+28)
+item	mekanism:uranium_oxide_bucket	Liquid Uranium Oxide Bucket
+item	mekanism:yellow_cake_uranium	Yellow Cake Uranium		recipe mekanism:enriching×1 [mekanism:processing/uranium/yellow_cake_uranium]	1: mekanism:processing/uranium/uranium_oxide
+module	mekanism:attack_amplification_unit	Attack Amplification Unit		registry mekanism:module
+module	mekanism:blasting_unit	Blasting Unit		registry mekanism:module
+module	mekanism:charge_distribution_unit	Charge Distribution Unit		registry mekanism:module
+module	mekanism:color_modulation_unit	Color Modulation Unit		registry mekanism:module
+module	mekanism:dosimeter_unit	Dosimeter Unit		registry mekanism:module
+module	mekanism:electrolytic_breathing_unit	Electrolytic Breathing Unit		registry mekanism:module
+module	mekanism:elytra_unit	Elytra Unit		registry mekanism:module
+module	mekanism:energy_unit	Energy Unit		registry mekanism:module
+module	mekanism:excavation_escalation_unit	Excavation Escalation Unit		registry mekanism:module
+module	mekanism:farming_unit	Farming Unit		registry mekanism:module
+module	mekanism:fortune_unit	Ore Refinement Unit		registry mekanism:module
+module	mekanism:frost_walker_unit	Frost Walker Unit		registry mekanism:module
+module	mekanism:geiger_unit	Geiger Unit		registry mekanism:module
+module	mekanism:gravitational_modulating_unit	Gravitational Modulating Unit		registry mekanism:module
+module	mekanism:gyroscopic_stabilization_unit	Gyroscopic Stabilization Unit		registry mekanism:module
+module	mekanism:hydraulic_propulsion_unit	Hydraulic Propulsion Unit		registry mekanism:module
+module	mekanism:hydrostatic_repulsor_unit	Hydrostatic Repulsor Unit		registry mekanism:module
+module	mekanism:inhalation_purification_unit	Inhalation Purification Unit		registry mekanism:module
+module	mekanism:jetpack_unit	Jetpack Unit		registry mekanism:module
+module	mekanism:laser_dissipation_unit	Laser Dissipation Unit		registry mekanism:module
+module	mekanism:locomotive_boosting_unit	Locomotive Boosting Unit		registry mekanism:module
+module	mekanism:magnetic_attraction_unit	Magnetic Attraction Unit		registry mekanism:module
+module	mekanism:motorized_servo_unit	Motorized Servo Unit		registry mekanism:module
+module	mekanism:nutritional_injection_unit	Nutritional Injection Unit		registry mekanism:module
+module	mekanism:radiation_shielding_unit	Radiation Shielding Unit		registry mekanism:module
+module	mekanism:shearing_unit	Shearing Unit		registry mekanism:module
+module	mekanism:silk_touch_unit	Silk Touch Unit		registry mekanism:module
+module	mekanism:soul_surfer_unit	Soul Surfer Unit		registry mekanism:module
+module	mekanism:teleportation_unit	Teleportation Unit		registry mekanism:module
+module	mekanism:vein_mining_unit	Vein Mining Unit		registry mekanism:module
+module	mekanism:vision_enhancement_unit	Vision Enhancement Unit		registry mekanism:module

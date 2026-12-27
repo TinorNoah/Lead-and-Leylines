@@ -1,0 +1,29 @@
+kind	id	name	stats	obtain	used_in
+item	solar_industrialization:advanced_energy_upgrade	Advanced Energy Upgrade		recipe modern_industrialization:assembler×1 [solar_industrialization:advanced_energy_upgrade]	1: solar_industrialization:turbo_energy_upgrade
+item	solar_industrialization:advanced_solar_filter	Advanced Solar Filter		recipe modern_industrialization:assembler×1 [solar_industrialization:advanced_solar_filter]	1: solar_industrialization:turbo_solar_filter
+item	solar_industrialization:basic_energy_upgrade	Basic Energy Upgrade		recipe modern_industrialization:assembler×1 [solar_industrialization:basic_energy_upgrade]	1: solar_industrialization:advanced_energy_upgrade
+item	solar_industrialization:basic_solar_filter	Basic Solar Filter		recipe modern_industrialization:assembler×1 [solar_industrialization:basic_solar_filter]	1: solar_industrialization:advanced_solar_filter
+item	solar_industrialization:bronze_soft_brush	Bronze Soft Brush	durability 256	recipe modern_industrialization:assembler×1 [solar_industrialization:bronze_soft_brush]
+item	solar_industrialization:electric_soft_brush	Electric Soft Brush		recipe modern_industrialization:assembler×1 [solar_industrialization:electric_soft_brush]
+item	solar_industrialization:ev_solar_component	EV Solar Component		recipe modern_industrialization:assembler×1 [solar_industrialization:ev_solar_component]	1: solar_industrialization:ev_solar_panel
+item	solar_industrialization:ev_solar_panel	EV Solar Panel		recipe modern_industrialization:assembler×1 [solar_industrialization:ev_solar_panel]; mined solar_industrialization:ev_solar_panel
+item	solar_industrialization:hot_tempered_glass	Hot Tempered Glass		recipe modern_industrialization:blast_furnace×1 [solar_industrialization:hot_tempered_glass]	1: solar_industrialization:tempered_glass
+item	solar_industrialization:hv_solar_component	HV Solar Component		recipe modern_industrialization:assembler×1 [solar_industrialization:hv_solar_component]	1: solar_industrialization:hv_solar_panel
+item	solar_industrialization:hv_solar_panel	HV Solar Panel		recipe modern_industrialization:assembler×1 [solar_industrialization:hv_solar_panel]; mined solar_industrialization:hv_solar_panel
+item	solar_industrialization:lv_solar_component	LV Solar Component		recipe modern_industrialization:assembler×1 [solar_industrialization:lv_solar_component]	1: solar_industrialization:lv_solar_panel
+item	solar_industrialization:lv_solar_panel	LV Solar Panel		recipe modern_industrialization:assembler×1 [solar_industrialization:lv_solar_panel]; mined solar_industrialization:lv_solar_panel
+item	solar_industrialization:mv_solar_component	MV Solar Component		recipe modern_industrialization:assembler×1 [solar_industrialization:mv_solar_component]	1: solar_industrialization:mv_solar_panel
+item	solar_industrialization:mv_solar_panel	MV Solar Panel		recipe modern_industrialization:assembler×1 [solar_industrialization:mv_solar_panel]; mined solar_industrialization:mv_solar_panel
+item	solar_industrialization:panel_cleaner	Panel Cleaner	durability 1024	recipe modern_industrialization:assembler×1 [solar_industrialization:panel_cleaner]
+item	solar_industrialization:polyethylene_sheet	Polyethylene Sheet		recipe modern_industrialization:centrifuge×1 [solar_industrialization:polyethylene_sheet]	6: solar_industrialization:ev_solar_panel, solar_industrialization:hv_solar_panel (+4)
+item	solar_industrialization:process_water_bucket	Process Water Bucket			1: industrialforegoingextra:shaped/big_dissolution_chamber
+item	solar_industrialization:soft_brush	Soft Brush	durability 64	recipe modern_industrialization:assembler×1 [solar_industrialization:soft_brush]
+item	solar_industrialization:solar_concentrator	Solar Concentrator		recipe crafting_shaped×1 [solar_industrialization:solar_concentrator]; mined solar_industrialization:solar_concentrator
+item	solar_industrialization:solar_farm_controller	Solar Farm Controller		recipe modern_industrialization:assembler×1 [solar_industrialization:solar_farm_controller]; mined solar_industrialization:solar_farm_controller
+item	solar_industrialization:solar_mirror	Solar Mirror		recipe crafting_shaped×1 [solar_industrialization:solar_mirror]; mined solar_industrialization:solar_mirror
+item	solar_industrialization:solar_tracker	Solar Tracker		recipe modern_industrialization:assembler×1 [solar_industrialization:solar_tracker]
+item	solar_industrialization:sv_solar_component	SV Solar Component		recipe modern_industrialization:assembler×1 [solar_industrialization:sv_solar_component]	1: solar_industrialization:sv_solar_panel
+item	solar_industrialization:sv_solar_panel	SV Solar Panel		recipe modern_industrialization:assembler×1 [solar_industrialization:sv_solar_panel]; mined solar_industrialization:sv_solar_panel
+item	solar_industrialization:tempered_glass	Tempered Glass		recipe modern_industrialization:vacuum_freezer×1 [solar_industrialization:tempered_glass]	5: solar_industrialization:ev_solar_component, solar_industrialization:hv_solar_component (+3)
+item	solar_industrialization:turbo_energy_upgrade	Turbo Energy Upgrade		recipe modern_industrialization:assembler×1 [solar_industrialization:turbo_energy_upgrade]
+item	solar_industrialization:turbo_solar_filter	Turbo Solar Filter		recipe modern_industrialization:assembler×1 [solar_industrialization:turbo_solar_filter]

@@ -1,0 +1,4 @@
+kind	id	name	stats	obtain	used_in
+item	industrialforegoingsouls:soul_laser_base	Soul Laser Base		recipe crafting_shaped×1 [industrialforegoingsouls:soul_laser_base]; mined industrialforegoingsouls:soul_laser_base
+item	industrialforegoingsouls:soul_network_pipe	Soul Pipe		recipe crafting_shaped×1 [industrialforegoingsouls:soul_network_pipe]; mined industrialforegoingsouls:soul_network_pipe
+item	industrialforegoingsouls:soul_surge	Soul Surge		recipe crafting_shaped×1 [industrialforegoingsouls:soul_surge]; mined industrialforegoingsouls:soul_surge	1: lead_leylines:fracture_seal_calamity

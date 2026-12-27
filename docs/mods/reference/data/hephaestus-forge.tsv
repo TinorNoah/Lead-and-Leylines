@@ -1,0 +1,235 @@
+kind	id	name	stats	obtain	used_in
+block	hephaestus:molten_adamant_block	Molten Adamant	hardness 100
+block	hephaestus:molten_aluminum_block	Molten Aluminum	hardness 100
+block	hephaestus:molten_amethyst_block	Molten Amethyst	hardness 100
+block	hephaestus:molten_ancient_debris_block	Molten Ancient Debris	hardness 100
+block	hephaestus:molten_blaze_block	Molten Blaze	hardness 100
+block	hephaestus:molten_blazegold_block	Molten Blazegold	hardness 100
+block	hephaestus:molten_brass_block	Molten Brass	hardness 100
+block	hephaestus:molten_bronze_block	Molten Bronze	hardness 100
+block	hephaestus:molten_carbon_block	Molten Carbon	hardness 100
+block	hephaestus:molten_certus_quartz_block	Molten Certus Quartz	hardness 100
+block	hephaestus:molten_chromium_block	Molten Chromium	hardness 100
+block	hephaestus:molten_cobalt_block	Molten Cobalt	hardness 100
+block	hephaestus:molten_constantan_block	Molten Constantan	hardness 100
+block	hephaestus:molten_copper_block	Molten Copper	hardness 100
+block	hephaestus:molten_diamond_block	Molten Diamond	hardness 100
+block	hephaestus:molten_dimensional_shard_block	Molten Dimensional Shard	hardness 100
+block	hephaestus:molten_dragonsteel_fire_block	Molten Fire Dragonsteel	hardness 100
+block	hephaestus:molten_dragonsteel_ice_block	Molten Ice Dragonsteel	hardness 100
+block	hephaestus:molten_dragonsteel_lightning_block	Molten Lightning Dragonsteel	hardness 100
+block	hephaestus:molten_duratium_block	Molten Duratium	hardness 100
+block	hephaestus:molten_eclipse_alloy_block	Molten Eclipse Alloy	hardness 100
+block	hephaestus:molten_electrum_block	Molten Electrum	hardness 100
+block	hephaestus:molten_emerald_block	Molten Emerald	hardness 100
+block	hephaestus:molten_ender_block	Molten Ender	hardness 100
+block	hephaestus:molten_enderium_block	Molten Enderium	hardness 100
+block	hephaestus:molten_entro_block	Molten Entro	hardness 100
+block	hephaestus:molten_ferricore_block	Molten Ferricore	hardness 100
+block	hephaestus:molten_fluix_block	Molten Fluix	hardness 100
+block	hephaestus:molten_fluxite_block	Molten Fluxite	hardness 100
+block	hephaestus:molten_garnet_block	Molten Garnet	hardness 100
+block	hephaestus:molten_glass_block	Molten Glass	hardness 100
+block	hephaestus:molten_glowstone_block	Molten Glowstone	hardness 100
+block	hephaestus:molten_gold_block	Molten Gold	hardness 100
+block	hephaestus:molten_heavy_core_block	Molten Heavy Core	hardness 100
+block	hephaestus:molten_hellforged_block	Molten Hellforged	hardness 100
+block	hephaestus:molten_invar_block	Molten Invar	hardness 100
+block	hephaestus:molten_iridium_block	Molten Iridium	hardness 100
+block	hephaestus:molten_iron_block	Molten Iron	hardness 100
+block	hephaestus:molten_lapis_block	Molten Lapis	hardness 100
+block	hephaestus:molten_lead_block	Molten Lead	hardness 100
+block	hephaestus:molten_lumium_block	Molten Lumium	hardness 100
+block	hephaestus:molten_magma_cream_block	Molten Magma Cream	hardness 100
+block	hephaestus:molten_meat_block	Liquid Meat	hardness 100
+block	hephaestus:molten_moonstone_block	Molten Moonstone	hardness 100
+block	hephaestus:molten_netherite_block	Molten Netherite	hardness 100
+block	hephaestus:molten_nickel_block	Molten Nickel	hardness 100
+block	hephaestus:molten_obsidian_block	Molten Obsidian	hardness 100
+block	hephaestus:molten_olivine_block	Molten Olivine	hardness 100
+block	hephaestus:molten_onyx_block	Molten Onyx	hardness 100
+block	hephaestus:molten_osmium_block	Molten Osmium	hardness 100
+block	hephaestus:molten_peridot_block	Molten Peridot	hardness 100
+block	hephaestus:molten_platinum_block	Molten Platinum	hardness 100
+block	hephaestus:molten_prismarine_block	Molten Prismarine	hardness 100
+block	hephaestus:molten_prometheum_block	Molten Prometheum	hardness 100
+block	hephaestus:molten_quartz_block	Molten Quartz	hardness 100
+block	hephaestus:molten_redstone_block	Molten Redstone	hardness 100
+block	hephaestus:molten_refined_glowstone_block	Molten Refined Glowstone	hardness 100
+block	hephaestus:molten_refined_obsidian_block	Molten Refined Obsidian	hardness 100
+block	hephaestus:molten_replica_block	Molten Replica	hardness 100
+block	hephaestus:molten_ruby_block	Molten Ruby	hardness 100
+block	hephaestus:molten_sapphire_block	Molten Sapphire	hardness 100
+block	hephaestus:molten_scorched_stone_block	Molten Scorched Stone	hardness 100
+block	hephaestus:molten_seared_stone_block	Molten Seared Stone	hardness 100
+block	hephaestus:molten_shulker_shell_block	Molten Shulker Shell	hardness 100
+block	hephaestus:molten_signalum_block	Molten Signalum	hardness 100
+block	hephaestus:molten_silver_block	Molten Silver	hardness 100
+block	hephaestus:molten_slime_block	Molten Slime	hardness 100
+block	hephaestus:molten_steel_block	Molten Steel	hardness 100
+block	hephaestus:molten_tin_block	Molten Tin	hardness 100
+block	hephaestus:molten_titanium_block	Molten Titanium	hardness 100
+block	hephaestus:molten_topaz_block	Molten Topaz	hardness 100
+block	hephaestus:molten_uranium_block	Molten Uranium	hardness 100
+block	hephaestus:molten_wax_block	Molten Wax	hardness 100
+block	hephaestus:molten_wrought_iron_block	Molten Wrought Iron	hardness 100
+block	hephaestus:molten_zinc_block	Molten Zinc	hardness 100
+item	hephaestus:blank_cast	Blank Cast
+item	hephaestus:clear_glass	Clear Glass		recipe hephaestus:casting_basin×1 [hephaestus:smeltery/casting/basin/misc/glass]; mined hephaestus:clear_glass	3: hephaestus:clear_stained_glass, hephaestus:clear_tinted_glass (+1)
+item	hephaestus:clear_stained_glass	Clear Stained Glass		recipe crafting_shaped×1 [hephaestus:clear_stained_glass]; mined hephaestus:clear_stained_glass
+item	hephaestus:clear_tinted_glass	Tinted Clear Glass		recipe crafting_shaped×1 [hephaestus:clear_tinted_glass]; mined hephaestus:clear_tinted_glass
+item	hephaestus:cobalt_block	Block of Cobalt			4: alchemistry:dissolver/storage_blocks/cobalt, chemlib:cobalt_block_to_ingot (+2)
+item	hephaestus:cobalt_ingot	Cobalt Ingot			28: advanced_ae:eaelargeappupgrade, advanced_ae:smallappupgrade (+26)
+item	hephaestus:cobalt_nugget	Cobalt Nugget			8: ae2:matter_cannon/nuggets/cobalt, alchemistry:dissolver/nuggets/cobalt (+6)
+item	hephaestus:cobalt_powder	Cobalt Powder			21: alchemistry:dissolver/dusts/cobalt, celestech:triturador/otros_mods/cobalt_ore (+19)
+item	hephaestus:coin_cast	Coin Cast
+item	hephaestus:forge_brick	Forge Brick		recipe crafting_shaped×1 [hephaestus:forge_brick]	11: hephaestus:seared_basin, hephaestus:seared_bricks (+9)
+item	hephaestus:gear_cast	Gear Cast		recipe hephaestus:casting_table×1 [hephaestus:smeltery/casting/casts/gear_cast]	18: hephaestus:smeltery/casting/table/alltheores_compat/metal/aluminum/gear_cast, hephaestus:smeltery/casting/table/alltheores_compat/metal/brass/gear_cast (+16)
+item	hephaestus:gem_cast	Gem Cast		recipe hephaestus:casting_table×1 [hephaestus:smeltery/casting/casts/gem_cast]	13: hephaestus:smeltery/casting/table/ae2_compat/gem/certus_quartz/gem_cast, hephaestus:smeltery/casting/table/ae2_compat/gem/fluix/gem_cast (+11)
+item	hephaestus:ingot_cast	Ingot Cast		recipe hephaestus:casting_table×1 [hephaestus:smeltery/casting/casts/ingot_cast]	34: hephaestus:smeltery/casting/table/alltheores_compat/metal/aluminum/ingot_cast, hephaestus:smeltery/casting/table/alltheores_compat/metal/brass/ingot_cast (+32)
+item	hephaestus:molten_adamant_bucket	Molten Adamant Bucket
+item	hephaestus:molten_aluminum_bucket	Molten Aluminum Bucket
+item	hephaestus:molten_amethyst_bucket	Molten Amethyst Bucket
+item	hephaestus:molten_ancient_debris_bucket	Molten Ancient Debris Bucket
+item	hephaestus:molten_blaze_bucket	Molten Blaze Bucket
+item	hephaestus:molten_blazegold_bucket	Molten Blazegold Bucket
+item	hephaestus:molten_brass_bucket	Molten Brass Bucket
+item	hephaestus:molten_bronze_bucket	Molten Bronze Bucket
+item	hephaestus:molten_carbon_bucket	Molten Carbon Bucket
+item	hephaestus:molten_certus_quartz_bucket	Molten Certus Quartz Bucket
+item	hephaestus:molten_chromium_bucket	Molten Chromium Bucket
+item	hephaestus:molten_cobalt_bucket	Molten Cobalt Bucket
+item	hephaestus:molten_constantan_bucket	Molten Constantan Bucket
+item	hephaestus:molten_copper_bucket	Molten Copper Bucket
+item	hephaestus:molten_diamond_bucket	Molten Diamond Bucket
+item	hephaestus:molten_dimensional_shard_bucket	Molten Dimensional Shard Bucket
+item	hephaestus:molten_dragonsteel_fire_bucket	Molten Fire Dragonsteel Bucket
+item	hephaestus:molten_dragonsteel_ice_bucket	Molten Ice Dragonsteel Bucket
+item	hephaestus:molten_dragonsteel_lightning_bucket	Molten Lightning Dragonsteel Bucket
+item	hephaestus:molten_duratium_bucket	Molten Duratium Bucket
+item	hephaestus:molten_eclipse_alloy_bucket	Molten Eclipse Alloy Bucket
+item	hephaestus:molten_electrum_bucket	Molten Electrum Bucket
+item	hephaestus:molten_emerald_bucket	Molten Emerald Bucket
+item	hephaestus:molten_ender_bucket	Molten Ender Bucket
+item	hephaestus:molten_enderium_bucket	Molten Enderium Bucket
+item	hephaestus:molten_entro_bucket	Molten Entro Bucket
+item	hephaestus:molten_ferricore_bucket	Molten Ferricore Bucket
+item	hephaestus:molten_fluix_bucket	Molten Fluix Bucket
+item	hephaestus:molten_fluxite_bucket	Molten Fluxite Bucket
+item	hephaestus:molten_garnet_bucket	Molten Garnet Bucket
+item	hephaestus:molten_glass_bucket	Molten Glass Bucket
+item	hephaestus:molten_glowstone_bucket	Molten Glowstone Bucket
+item	hephaestus:molten_gold_bucket	Molten Gold Bucket
+item	hephaestus:molten_heavy_core_bucket	Molten Heavy Core Bucket
+item	hephaestus:molten_hellforged_bucket	Molten Hellforged Bucket
+item	hephaestus:molten_invar_bucket	Molten Invar Bucket
+item	hephaestus:molten_iridium_bucket	Molten Iridium Bucket
+item	hephaestus:molten_iron_bucket	Molten Iron Bucket
+item	hephaestus:molten_lapis_bucket	Molten Lapis Bucket
+item	hephaestus:molten_lead_bucket	Molten Lead Bucket
+item	hephaestus:molten_lumium_bucket	Molten Lumium Bucket
+item	hephaestus:molten_magma_cream_bucket	Molten Magma Cream Bucket
+item	hephaestus:molten_meat_bucket	Liquid Meat Bucket
+item	hephaestus:molten_moonstone_bucket	Molten Moonstone Bucket
+item	hephaestus:molten_netherite_bucket	Molten Netherite Bucket
+item	hephaestus:molten_nickel_bucket	Molten Nickel Bucket
+item	hephaestus:molten_obsidian_bucket	Molten Obsidian Bucket
+item	hephaestus:molten_olivine_bucket	Molten Olivine Bucket
+item	hephaestus:molten_onyx_bucket	Molten Onyx Bucket
+item	hephaestus:molten_osmium_bucket	Molten Osmium Bucket
+item	hephaestus:molten_peridot_bucket	Molten Peridot Bucket
+item	hephaestus:molten_platinum_bucket	Molten Platinum Bucket
+item	hephaestus:molten_prismarine_bucket	Molten Prismarine Bucket
+item	hephaestus:molten_prometheum_bucket	Molten Prometheum Bucket
+item	hephaestus:molten_quartz_bucket	Molten Quartz Bucket
+item	hephaestus:molten_redstone_bucket	Molten Redstone Bucket
+item	hephaestus:molten_refined_glowstone_bucket	Molten Refined Glowstone Bucket
+item	hephaestus:molten_refined_obsidian_bucket	Molten Refined Obsidian Bucket
+item	hephaestus:molten_replica_bucket	Molten Replica Bucket
+item	hephaestus:molten_ruby_bucket	Molten Ruby Bucket
+item	hephaestus:molten_sapphire_bucket	Molten Sapphire Bucket
+item	hephaestus:molten_scorched_stone_bucket	Molten Scorched Stone Bucket
+item	hephaestus:molten_seared_stone_bucket	Molten Seared Stone Bucket
+item	hephaestus:molten_shulker_shell_bucket	Molten Shulker Shell Bucket
+item	hephaestus:molten_signalum_bucket	Molten Signalum Bucket
+item	hephaestus:molten_silver_bucket	Molten Silver Bucket
+item	hephaestus:molten_slime_bucket	Molten Slime Bucket
+item	hephaestus:molten_steel_bucket	Molten Steel Bucket
+item	hephaestus:molten_tin_bucket	Molten Tin Bucket
+item	hephaestus:molten_titanium_bucket	Molten Titanium Bucket
+item	hephaestus:molten_topaz_bucket	Molten Topaz Bucket
+item	hephaestus:molten_uranium_bucket	Molten Uranium Bucket
+item	hephaestus:molten_wax_bucket	Molten Wax Bucket
+item	hephaestus:molten_wrought_iron_bucket	Molten Wrought Iron Bucket
+item	hephaestus:molten_zinc_bucket	Molten Zinc Bucket
+item	hephaestus:nugget_cast	Nugget Cast		recipe hephaestus:casting_table×1 [hephaestus:smeltery/casting/casts/nugget_cast]	22: hephaestus:smeltery/casting/table/alltheores_compat/metal/aluminum/nugget_cast, hephaestus:smeltery/casting/table/alltheores_compat/metal/brass/nugget_cast (+20)
+item	hephaestus:plate_cast	Plate Cast		recipe hephaestus:casting_table×1 [hephaestus:smeltery/casting/casts/plate_cast]	18: hephaestus:smeltery/casting/table/alltheores_compat/metal/aluminum/plate_cast, hephaestus:smeltery/casting/table/alltheores_compat/metal/brass/plate_cast (+16)
+item	hephaestus:raw_cobalt	Raw Cobalt			8: celestech:triturador/otros_mods/cobalt_raw, create:crushing/hbm_raw_cobalt (+6)
+item	hephaestus:raw_cobalt_block	Block of Raw Cobalt		mined hephaestus:raw_cobalt_block	1: hephaestus:smeltery/melting/metal/cobalt/raw_block
+item	hephaestus:raw_steel	Raw Steel			2: createmetalwork:mixing/melting/molten_steel_from_raw_from_alltheores, hephaestus:smeltery/melting/metal/steel/raw
+item	hephaestus:rod_cast	Rod Cast		recipe hephaestus:casting_table×1 [hephaestus:smeltery/casting/casts/rod_cast]	18: hephaestus:smeltery/casting/table/alltheores_compat/metal/aluminum/rod_cast, hephaestus:smeltery/casting/table/alltheores_compat/metal/brass/rod_cast (+16)
+item	hephaestus:seared_basin	Seared Casting Basin		recipe crafting_shaped×1 [hephaestus:seared_basin]; mined hephaestus:seared_basin
+item	hephaestus:seared_bricks	Seared Bricks		recipe crafting_shaped×1 [hephaestus:seared_bricks]; mined hephaestus:seared_bricks	9: hephaestus:decoration/seared_bricks_slab, hephaestus:decoration/seared_bricks_stairs (+7)
+item	hephaestus:seared_bricks_slab	Seared Brick Slab		recipe crafting_shaped×1 [hephaestus:decoration/seared_bricks_slab]; mined hephaestus:seared_bricks_slab	1: hephaestus:seared_road
+item	hephaestus:seared_bricks_stairs	Seared Brick Stairs		recipe crafting_shaped×1 [hephaestus:decoration/seared_bricks_stairs]; mined hephaestus:seared_bricks_stairs
+item	hephaestus:seared_bricks_wall	Seared Brick Wall		recipe crafting_shaped×1 [hephaestus:decoration/seared_bricks_wall]; mined hephaestus:seared_bricks_wall
+item	hephaestus:seared_chute	Seared Chute		recipe crafting_shaped×1 [hephaestus:seared_chute]; mined hephaestus:seared_chute
+item	hephaestus:seared_cobble	Seared Cobblestone		recipe crafting_shaped×1 [hephaestus:seared_cobblestone]; mined hephaestus:seared_cobble	4: hephaestus:decoration/seared_cobble_slab, hephaestus:decoration/seared_cobble_stairs (+2)
+item	hephaestus:seared_cobble_slab	Seared Cobblestone Slab		recipe crafting_shaped×1 [hephaestus:decoration/seared_cobble_slab]; mined hephaestus:seared_cobble_slab
+item	hephaestus:seared_cobble_stairs	Seared Cobblestone Stairs		recipe crafting_shaped×1 [hephaestus:decoration/seared_cobble_stairs]; mined hephaestus:seared_cobble_stairs
+item	hephaestus:seared_cobble_wall	Seared Cobblestone Wall		recipe crafting_shaped×1 [hephaestus:decoration/seared_cobble_wall]; mined hephaestus:seared_cobble_wall
+item	hephaestus:seared_cracked_bricks	Cracked Seared Bricks		recipe smelting×1 [hephaestus:seared_cracked_bricks_from_smelting]; mined hephaestus:seared_cracked_bricks	3: hephaestus:decoration/seared_cracked_bricks_slab, hephaestus:decoration/seared_cracked_bricks_stairs (+1)
+item	hephaestus:seared_cracked_bricks_slab	Cracked Seared Brick Slab		recipe crafting_shaped×1 [hephaestus:decoration/seared_cracked_bricks_slab]; mined hephaestus:seared_cracked_bricks_slab
+item	hephaestus:seared_cracked_bricks_stairs	Cracked Seared Brick Stairs		recipe crafting_shaped×1 [hephaestus:decoration/seared_cracked_bricks_stairs]; mined hephaestus:seared_cracked_bricks_stairs
+item	hephaestus:seared_cracked_bricks_wall	Cracked Seared Brick Wall		recipe crafting_shaped×1 [hephaestus:decoration/seared_cracked_bricks_wall]; mined hephaestus:seared_cracked_bricks_wall
+item	hephaestus:seared_creeper	Seared Creeper		recipe smelting×1 [hephaestus:seared_creeper_from_smelting]; mined hephaestus:seared_creeper	3: hephaestus:decoration/seared_creeper_slab, hephaestus:decoration/seared_creeper_stairs (+1)
+item	hephaestus:seared_creeper_slab	Seared Creeper Slab		recipe crafting_shaped×1 [hephaestus:decoration/seared_creeper_slab]; mined hephaestus:seared_creeper_slab
+item	hephaestus:seared_creeper_stairs	Seared Creeper Stairs		recipe crafting_shaped×1 [hephaestus:decoration/seared_creeper_stairs]; mined hephaestus:seared_creeper_stairs
+item	hephaestus:seared_creeper_wall	Seared Creeper Wall		recipe crafting_shaped×1 [hephaestus:decoration/seared_creeper_wall]; mined hephaestus:seared_creeper_wall
+item	hephaestus:seared_drain	Seared Drain		recipe crafting_shaped×1 [hephaestus:seared_drain]; mined hephaestus:seared_drain
+item	hephaestus:seared_fancy_bricks	Fancy Seared Bricks		recipe crafting_shaped×1 [hephaestus:seared_fancy_bricks]; mined hephaestus:seared_fancy_bricks	4: hephaestus:decoration/seared_fancy_bricks_slab, hephaestus:decoration/seared_fancy_bricks_stairs (+2)
+item	hephaestus:seared_fancy_bricks_slab	Fancy Seared Brick Slab		recipe crafting_shaped×1 [hephaestus:decoration/seared_fancy_bricks_slab]; mined hephaestus:seared_fancy_bricks_slab
+item	hephaestus:seared_fancy_bricks_stairs	Fancy Seared Brick Stairs		recipe crafting_shaped×1 [hephaestus:decoration/seared_fancy_bricks_stairs]; mined hephaestus:seared_fancy_bricks_stairs
+item	hephaestus:seared_fancy_bricks_wall	Fancy Seared Brick Wall		recipe crafting_shaped×1 [hephaestus:decoration/seared_fancy_bricks_wall]; mined hephaestus:seared_fancy_bricks_wall
+item	hephaestus:seared_faucet	Seared Faucet		recipe crafting_shaped×1 [hephaestus:seared_faucet]; mined hephaestus:seared_faucet
+item	hephaestus:seared_fuel_tank	Seared Fuel Tank		recipe crafting_shaped×1 [hephaestus:seared_fuel_tank]
+item	hephaestus:seared_glass	Seared Glass		recipe crafting_shaped×1 [hephaestus:seared_glass]; mined hephaestus:seared_glass	1: hephaestus:seared_tinted_glass
+item	hephaestus:seared_ingot_tank	Seared Ingot Tank		recipe crafting_shaped×1 [hephaestus:seared_ingot_tank]	1: hephaestus:seared_melter
+item	hephaestus:seared_ladder	Seared Ladder		recipe crafting_shaped×1 [hephaestus:seared_ladder]; mined hephaestus:seared_ladder
+item	hephaestus:seared_lamp	Seared Lamp		recipe crafting_shaped×1 [hephaestus:seared_lamp]; mined hephaestus:seared_lamp
+item	hephaestus:seared_melter	Seared Melter		recipe crafting_shaped×1 [hephaestus:seared_melter]; mined hephaestus:seared_melter
+item	hephaestus:seared_paver	Seared Paver		recipe smelting×1 [hephaestus:seared_paver_from_smelting]; mined hephaestus:seared_paver	4: hephaestus:decoration/seared_paver_slab, hephaestus:decoration/seared_paver_stairs (+2)
+item	hephaestus:seared_paver_slab	Seared Paver Slab		recipe crafting_shaped×1 [hephaestus:decoration/seared_paver_slab]; mined hephaestus:seared_paver_slab
+item	hephaestus:seared_paver_stairs	Seared Paver Stairs		recipe crafting_shaped×1 [hephaestus:decoration/seared_paver_stairs]; mined hephaestus:seared_paver_stairs
+item	hephaestus:seared_paver_wall	Seared Paver Wall		recipe crafting_shaped×1 [hephaestus:decoration/seared_paver_wall]; mined hephaestus:seared_paver_wall
+item	hephaestus:seared_road	Seared Road		recipe crafting_shaped×1 [hephaestus:seared_road]; mined hephaestus:seared_road	5: hephaestus:decoration/seared_road_slab, hephaestus:decoration/seared_road_stairs (+3)
+item	hephaestus:seared_road_slab	Seared Road Slab		recipe crafting_shaped×1 [hephaestus:decoration/seared_road_slab]; mined hephaestus:seared_road_slab
+item	hephaestus:seared_road_stairs	Seared Road Stairs		recipe crafting_shaped×1 [hephaestus:decoration/seared_road_stairs]; mined hephaestus:seared_road_stairs
+item	hephaestus:seared_road_wall	Seared Road Wall		recipe crafting_shaped×1 [hephaestus:decoration/seared_road_wall]; mined hephaestus:seared_road_wall
+item	hephaestus:seared_small_bricks	Small Seared Bricks		recipe crafting_shaped×1 [hephaestus:seared_small_bricks]; mined hephaestus:seared_small_bricks	3: hephaestus:decoration/seared_small_bricks_slab, hephaestus:decoration/seared_small_bricks_stairs (+1)
+item	hephaestus:seared_small_bricks_slab	Small Seared Brick Slab		recipe crafting_shaped×1 [hephaestus:decoration/seared_small_bricks_slab]; mined hephaestus:seared_small_bricks_slab
+item	hephaestus:seared_small_bricks_stairs	Small Seared Brick Stairs		recipe crafting_shaped×1 [hephaestus:decoration/seared_small_bricks_stairs]; mined hephaestus:seared_small_bricks_stairs
+item	hephaestus:seared_small_bricks_wall	Small Seared Brick Wall		recipe crafting_shaped×1 [hephaestus:decoration/seared_small_bricks_wall]; mined hephaestus:seared_small_bricks_wall
+item	hephaestus:seared_square_bricks	Square Seared Bricks		recipe crafting_shaped×1 [hephaestus:seared_square_bricks]; mined hephaestus:seared_square_bricks	3: hephaestus:decoration/seared_square_bricks_slab, hephaestus:decoration/seared_square_bricks_stairs (+1)
+item	hephaestus:seared_square_bricks_slab	Square Seared Brick Slab		recipe crafting_shaped×1 [hephaestus:decoration/seared_square_bricks_slab]; mined hephaestus:seared_square_bricks_slab
+item	hephaestus:seared_square_bricks_stairs	Square Seared Brick Stairs		recipe crafting_shaped×1 [hephaestus:decoration/seared_square_bricks_stairs]; mined hephaestus:seared_square_bricks_stairs
+item	hephaestus:seared_square_bricks_wall	Square Seared Brick Wall		recipe crafting_shaped×1 [hephaestus:decoration/seared_square_bricks_wall]; mined hephaestus:seared_square_bricks_wall
+item	hephaestus:seared_stone	Seared Stone		recipe smelting×1 [hephaestus:seared_stone_from_smelting]; mined hephaestus:seared_stone	5: hephaestus:decoration/seared_stone_slab, hephaestus:decoration/seared_stone_stairs (+3)
+item	hephaestus:seared_stone_slab	Seared Stone Slab		recipe crafting_shaped×1 [hephaestus:decoration/seared_stone_slab]; mined hephaestus:seared_stone_slab
+item	hephaestus:seared_stone_stairs	Seared Stone Stairs		recipe crafting_shaped×1 [hephaestus:decoration/seared_stone_stairs]; mined hephaestus:seared_stone_stairs
+item	hephaestus:seared_stone_wall	Seared Stone Wall		recipe crafting_shaped×1 [hephaestus:decoration/seared_stone_wall]; mined hephaestus:seared_stone_wall
+item	hephaestus:seared_table	Seared Casting Table		recipe crafting_shaped×1 [hephaestus:seared_table]; mined hephaestus:seared_table
+item	hephaestus:seared_tile	Seared Tiles		recipe crafting_shaped×1 [hephaestus:seared_tile]; mined hephaestus:seared_tile	5: hephaestus:decoration/seared_tile_slab, hephaestus:decoration/seared_tile_stairs (+3)
+item	hephaestus:seared_tile_slab	Seared Tile Slab		recipe crafting_shaped×1 [hephaestus:decoration/seared_tile_slab]; mined hephaestus:seared_tile_slab
+item	hephaestus:seared_tile_stairs	Seared Tile Stairs		recipe crafting_shaped×1 [hephaestus:decoration/seared_tile_stairs]; mined hephaestus:seared_tile_stairs
+item	hephaestus:seared_tile_wall	Seared Tile Wall		recipe crafting_shaped×1 [hephaestus:decoration/seared_tile_wall]; mined hephaestus:seared_tile_wall
+item	hephaestus:seared_tinted_glass	Tinted Seared Glass		recipe crafting_shaped×1 [hephaestus:seared_tinted_glass]; mined hephaestus:seared_tinted_glass
+item	hephaestus:seared_triangle_bricks	Triangle Seared Bricks		recipe crafting_shaped×1 [hephaestus:seared_triangle_bricks]; mined hephaestus:seared_triangle_bricks	3: hephaestus:decoration/seared_triangle_bricks_slab, hephaestus:decoration/seared_triangle_bricks_stairs (+1)
+item	hephaestus:seared_triangle_bricks_slab	Triangle Seared Brick Slab		recipe crafting_shaped×1 [hephaestus:decoration/seared_triangle_bricks_slab]; mined hephaestus:seared_triangle_bricks_slab
+item	hephaestus:seared_triangle_bricks_stairs	Triangle Seared Brick Stairs		recipe crafting_shaped×1 [hephaestus:decoration/seared_triangle_bricks_stairs]; mined hephaestus:seared_triangle_bricks_stairs
+item	hephaestus:seared_triangle_bricks_wall	Triangle Seared Brick Wall		recipe crafting_shaped×1 [hephaestus:decoration/seared_triangle_bricks_wall]; mined hephaestus:seared_triangle_bricks_wall
+item	hephaestus:smeltery_controller	Smeltery Controller		recipe hephaestus:casting_basin×1 [hephaestus:smeltery/casting/basin/smeltery_controller]; mined hephaestus:smeltery_controller
+item	hephaestus:steel_block	Block of Steel			40: alloyed:stonecutting/steel_sheet_metal_from_steel_block, createbigcannons:melting/melt_steel_block (+38)
+item	hephaestus:steel_ingot	Steel Ingot			543: advanced_ae:eaelargeappupgrade, advanced_ae:smallappupgrade (+541)
+item	hephaestus:steel_nugget	Steel Nugget			30: alloyed:crafting/steel_ingot_from_compacting, ars_unification:crush/modern_industrialization/materials/steel/macerator/nugget (+28)
+item	hephaestus:steel_powder	Steel Powder			15: createmetalwork:mixing/melting/molten_steel_from_dust_from_alltheores, createmetalwork:tfmg/vat_smelting/cast_iron/steel_from_alltheores (+13)

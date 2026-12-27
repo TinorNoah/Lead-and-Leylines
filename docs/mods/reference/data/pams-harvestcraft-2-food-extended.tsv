@@ -1,0 +1,872 @@
+kind	id	name	stats	obtain	used_in
+item	pamhc2foodextended:aebleskiversitem	Aebleskivers	nutrition 10, saturation 24	recipe crafting_shapeless×1 [pamhc2foodextended:aebleskiversitem]
+item	pamhc2foodextended:almondbutteritem	Almond Butter	nutrition 2, saturation 4.8	recipe crafting_shapeless×1 [pamhc2foodextended:almondbutteritem]	54: pamhc2foodextended:applejellysandwichitem, pamhc2foodextended:apricotjellysandwichitem (+52)
+item	pamhc2foodextended:anchovypepperonipizzaitem	Anchovy Pepperoni Pizza	nutrition 17, saturation 40.8	recipe crafting_shapeless×1 [pamhc2foodextended:anchovypepperonipizzaitem]	1: pamhc2foodextended:pizzasliceitem_anchovypepperonipizzaitem
+item	pamhc2foodextended:applecideritem	Apple Cider	nutrition 6, saturation 14.4	recipe crafting_shapeless×1 [pamhc2foodextended:applecideritem]
+item	pamhc2foodextended:applefritteritem	Apple Fritter	nutrition 11, saturation 26.4	recipe crafting_shapeless×1 [pamhc2foodextended:applefritteritem]
+item	pamhc2foodextended:applejellysandwichitem	Apple Jelly Sandwich	nutrition 14, saturation 33.6	recipe crafting_shapeless×1 [pamhc2foodextended:applejellysandwichitem]
+item	pamhc2foodextended:applesnowitem	Apple Snow	nutrition 15, saturation 36	recipe crafting_shapeless×1 [pamhc2foodextended:applesnowitem]
+item	pamhc2foodextended:apricotglazedporkitem	Apricot Glazed Pork	nutrition 10, saturation 24	recipe crafting_shapeless×1 [pamhc2foodextended:apricotglazedporkitem]
+item	pamhc2foodextended:apricotjellyitem	Apricot Jelly	nutrition 6, saturation 14.4	recipe crafting_shapeless×1 [pamhc2foodextended:apricotjellyitem]	5: pamhc2foodextended:apricotglazedporkitem, pamhc2foodextended:apricotjellysandwichitem (+3)
+item	pamhc2foodextended:apricotjellysandwichitem	Apricot Jelly Sandwich	nutrition 14, saturation 33.6	recipe crafting_shapeless×1 [pamhc2foodextended:apricotjellysandwichitem]
+item	pamhc2foodextended:apricotjellytoastitem	Apricot Jelly Toast	nutrition 12, saturation 28.8	recipe crafting_shapeless×1 [pamhc2foodextended:apricotjellytoastitem]
+item	pamhc2foodextended:apricotjuiceitem	Apricot Juice	nutrition 9, saturation 21.6	recipe crafting_shapeless×1 [pamhc2foodextended:apricotjuiceitem]	2: pamhc2foodextended:berryvinaigrettesaladitem, pamhc2foodextended:fruitcakeitem
+item	pamhc2foodextended:apricotpieitem	Apricot Pie	nutrition 9, saturation 21.6	recipe crafting_shapeless×1 [pamhc2foodextended:apricotpieitem]
+item	pamhc2foodextended:apricotsmoothieitem	Apricot Smoothie	nutrition 11, saturation 26.4	recipe crafting_shapeless×1 [pamhc2foodextended:apricotsmoothieitem]
+item	pamhc2foodextended:apricotyogurtitem	Apricot Yogurt	nutrition 7, saturation 16.8	recipe crafting_shapeless×1 [pamhc2foodextended:apricotyogurtitem]
+item	pamhc2foodextended:asparagusquicheitem	Asparagus Quiche	nutrition 11, saturation 26.4	recipe crafting_shapeless×1 [pamhc2foodextended:asparagusquicheitem]
+item	pamhc2foodextended:avocadoburritoitem	Avocado Burrito	nutrition 15, saturation 36	recipe crafting_shapeless×1 [pamhc2foodextended:avocadoburritoitem]
+item	pamhc2foodextended:avocadotoastitem	Avocado Toast	nutrition 14, saturation 33.6	recipe crafting_shapeless×1 [pamhc2foodextended:avocadotoastitem]
+item	pamhc2foodextended:babaganoushitem	Babaganoush	nutrition 9, saturation 21.6	recipe crafting_shapeless×1 [pamhc2foodextended:babaganoushitem]
+item	pamhc2foodextended:baconmushroomburgeritem	Bacon Mushroom Burger	nutrition 17, saturation 40.8	recipe crafting_shapeless×1 [pamhc2foodextended:baconmushroomburgeritem]
+item	pamhc2foodextended:baconpancakesitem	Bacon Pancakes	nutrition 15, saturation 36	recipe crafting_shapeless×1 [pamhc2foodextended:baconpancakesitem]
+item	pamhc2foodextended:baconwrappedchiliitem	Bacon Wrapped Chili	nutrition 7, saturation 16.8	recipe crafting_shapeless×1 [pamhc2foodextended:baconwrappedchiliitem]
+item	pamhc2foodextended:baconwrappeddatesitem	Bacon Wrapped Dates	nutrition 8, saturation 19.2	recipe crafting_shapeless×1 [pamhc2foodextended:baconwrappeddatesitem]
+item	pamhc2foodextended:bakedalaskaitem	Baked Alaska	nutrition 15, saturation 36	recipe crafting_shapeless×1 [pamhc2foodextended:bakedalaskaitem]
+item	pamhc2foodextended:bakedbeansitem	Baked Beans	nutrition 10, saturation 24	recipe crafting_shapeless×1 [pamhc2foodextended:bakedbeansitem]	1: pamhc2foodextended:beansontoastitem
+item	pamhc2foodextended:bakedcactusitem	Baked Cactus	nutrition 2, saturation 4.8	recipe crafting_shapeless×1 [pamhc2foodextended:bakedcactusitem]
+item	pamhc2foodextended:bakedhamitem	Baked Ham	nutrition 9, saturation 21.6	recipe crafting_shapeless×1 [pamhc2foodextended:bakedhamitem]
+item	pamhc2foodextended:baklavaitem	Baklava	nutrition 11, saturation 26.4	recipe crafting_shapeless×1 [pamhc2foodextended:baklavaitem]
+item	pamhc2foodextended:bamboosteamedriceitem	Bamboo Steamed Rice	nutrition 3, saturation 7.2	recipe crafting_shapeless×1 [pamhc2foodextended:bamboosteamedriceitem]	1: pamhc2foodextended:bentoboxitem
+item	pamhc2foodextended:bananajellyitem	Banana Jelly	nutrition 6, saturation 14.4	recipe crafting_shapeless×1 [pamhc2foodextended:bananajellyitem]	3: pamhc2foodextended:bananajellysandwichitem, pamhc2foodextended:bananajellytoastitem (+1)
+item	pamhc2foodextended:bananajellysandwichitem	Banana Jelly Sandwich	nutrition 14, saturation 33.6	recipe crafting_shapeless×1 [pamhc2foodextended:bananajellysandwichitem]
+item	pamhc2foodextended:bananajellytoastitem	Banana Jelly Toast	nutrition 12, saturation 28.8	recipe crafting_shapeless×1 [pamhc2foodextended:bananajellytoastitem]
+item	pamhc2foodextended:bananajuiceitem	Banana Juice	nutrition 9, saturation 21.6	recipe crafting_shapeless×1 [pamhc2foodextended:bananajuiceitem]	2: pamhc2foodextended:berryvinaigrettesaladitem, pamhc2foodextended:fruitcakeitem
+item	pamhc2foodextended:banananutbreaditem	Banana Nut Bread	nutrition 12, saturation 28.8	recipe crafting_shapeless×1 [pamhc2foodextended:banananutbreaditem]
+item	pamhc2foodextended:bananapieitem	Banana Pie	nutrition 9, saturation 21.6	recipe crafting_shapeless×1 [pamhc2foodextended:bananapieitem]
+item	pamhc2foodextended:bananasmoothieitem	Banana Smoothie	nutrition 11, saturation 26.4	recipe crafting_shapeless×1 [pamhc2foodextended:bananasmoothieitem]
+item	pamhc2foodextended:bananasplititem	Banana Split	nutrition 15, saturation 36	recipe crafting_shapeless×1 [pamhc2foodextended:bananasplititem]
+item	pamhc2foodextended:bananayogurtitem	Banana Yogurt	nutrition 7, saturation 16.8	recipe crafting_shapeless×1 [pamhc2foodextended:bananayogurtitem]
+item	pamhc2foodextended:bangersandmashitem	Bangers and Mash	nutrition 18, saturation 43.2	recipe crafting_shapeless×1 [pamhc2foodextended:bangersandmashitem]
+item	pamhc2foodextended:battenbergitem	Battenberg	nutrition 21, saturation 50.4	recipe crafting_shapeless×1 [pamhc2foodextended:battenbergitem]
+item	pamhc2foodextended:batteredsausageitem	Battered Sausage	nutrition 11, saturation 26.4	recipe crafting_shapeless×1 [pamhc2foodextended:batteredsausageitem]
+item	pamhc2foodextended:bbqchickenbiscuititem	BBQ Chicken Biscuit	nutrition 20, saturation 48	recipe crafting_shapeless×1 [pamhc2foodextended:bbqchickenbiscuititem]
+item	pamhc2foodextended:bbqchickenpizzaitem	BBQ Chicken Pizza	nutrition 11, saturation 26.4	recipe crafting_shapeless×1 [pamhc2foodextended:bbqchickenpizzaitem]	1: pamhc2foodextended:pizzasliceitem_bbqchickenpizzaitem
+item	pamhc2foodextended:bbqjackfruititem	BBQ Jackfruit	nutrition 10, saturation 24	recipe crafting_shapeless×1 [pamhc2foodextended:bbqjackfruititem]
+item	pamhc2foodextended:bbqpotatochipsitem	BBQ Potato Chips	nutrition 9, saturation 21.6	recipe crafting_shapeless×1 [pamhc2foodextended:bbqpotatochipsitem]
+item	pamhc2foodextended:bbqsauceitem	BBQ Sauce	nutrition 5, saturation 12	recipe crafting_shapeless×1 [pamhc2foodextended:bbqsauceitem]	19: pamhc2foodcore:baconcheeseburgeritem, pamhc2foodcore:basiccheeseburgeritem (+17)
+item	pamhc2foodextended:beanburritoitem	Bean Burrito	nutrition 11, saturation 26.4	recipe crafting_shapeless×1 [pamhc2foodextended:beanburritoitem]
+item	pamhc2foodextended:beancornmealitem	Bean Corn Meal	nutrition 10, saturation 24	recipe crafting_shapeless×1 [pamhc2foodextended:beancornmealitem]
+item	pamhc2foodextended:beansandriceitem	Beans and Rice	nutrition 9, saturation 21.6	recipe crafting_shapeless×1 [pamhc2foodextended:beansandriceitem]
+item	pamhc2foodextended:beansontoastitem	Beans on Toast	nutrition 19, saturation 45.6	recipe crafting_shapeless×1 [pamhc2foodextended:beansontoastitem]
+item	pamhc2foodextended:beefwellingtonitem	Beef Wellington	nutrition 11, saturation 26.4	recipe crafting_shapeless×1 [pamhc2foodextended:beefwellingtonitem]
+item	pamhc2foodextended:beetburgeritem	Beet Burger	nutrition 19, saturation 45.6	recipe crafting_shapeless×1 [pamhc2foodextended:beetburgeritem]
+item	pamhc2foodextended:bentoboxitem	Bento Box	nutrition 31, saturation 74.4	recipe crafting_shapeless×1 [pamhc2foodextended:bentoboxitem]
+item	pamhc2foodextended:berrymeringuenestitem	Berry Meringue Nest	nutrition 17, saturation 40.8	recipe crafting_shapeless×1 [pamhc2foodextended:berrymeringuenestitem]
+item	pamhc2foodextended:berryvinaigrettesaladitem	Berry Vinaigrette Salad	nutrition 21, saturation 50.4	recipe crafting_shapeless×1 [pamhc2foodextended:berryvinaigrettesaladitem]
+item	pamhc2foodextended:bibimbapitem	Bibimpbap	nutrition 16, saturation 38.4	recipe crafting_shapeless×1 [pamhc2foodextended:bibimbapitem]
+item	pamhc2foodextended:biscuititem	Biscuit	nutrition 7, saturation 16.8	recipe crafting_shapeless×1 [pamhc2foodextended:biscuititem]	6: pamhc2foodextended:bbqchickenbiscuititem, pamhc2foodextended:biscuitsandgravyitem (+4)
+item	pamhc2foodextended:biscuitsandgravyitem	Biscuits and Gravy	nutrition 16, saturation 38.4	recipe crafting_shapeless×1 [pamhc2foodextended:biscuitsandgravyitem]
+item	pamhc2foodextended:blackberrycobbleritem	Blackberry Cobbler	nutrition 7, saturation 16.8	recipe crafting_shapeless×1 [pamhc2foodextended:blackberrycobbleritem]
+item	pamhc2foodextended:blackberryjellyitem	Blackberry Jelly	nutrition 4, saturation 9.6	recipe crafting_shapeless×1 [pamhc2foodextended:blackberryjellyitem]	3: pamhc2foodextended:blackberryjellysandwichitem, pamhc2foodextended:blackberryjellytoastitem (+1)
+item	pamhc2foodextended:blackberryjellysandwichitem	Blackberry Jelly Sandwich	nutrition 12, saturation 28.8	recipe crafting_shapeless×1 [pamhc2foodextended:blackberryjellysandwichitem]
+item	pamhc2foodextended:blackberryjellytoastitem	Blackberry Jelly Toast	nutrition 10, saturation 24	recipe crafting_shapeless×1 [pamhc2foodextended:blackberryjellytoastitem]
+item	pamhc2foodextended:blackberryjuiceitem	Blackberry Juice	nutrition 5, saturation 12	recipe crafting_shapeless×1 [pamhc2foodextended:blackberryjuiceitem]	2: pamhc2foodextended:berryvinaigrettesaladitem, pamhc2foodextended:fruitcakeitem
+item	pamhc2foodextended:blackberrypieitem	Blackberry Pie	nutrition 7, saturation 16.8	recipe crafting_shapeless×1 [pamhc2foodextended:blackberrypieitem]
+item	pamhc2foodextended:blackberrysmoothieitem	Blackberry Smoothie	nutrition 7, saturation 16.8	recipe crafting_shapeless×1 [pamhc2foodextended:blackberrysmoothieitem]
+item	pamhc2foodextended:blackberryyogurtitem	Blackberry Yogurt	nutrition 5, saturation 12	recipe crafting_shapeless×1 [pamhc2foodextended:blackberryyogurtitem]
+item	pamhc2foodextended:blackpepperitem	Black Pepper	nutrition 3, saturation 7.2	recipe crafting_shapeless×1 [pamhc2foodextended:blackpepperitem]	30: pamhc2foodextended:bulgogiitem, pamhc2foodextended:ceasarsaladitem (+28)
+item	pamhc2foodextended:bltitem	BLT	nutrition 15, saturation 36	recipe crafting_shapeless×1 [pamhc2foodextended:bltitem]
+item	pamhc2foodextended:blueberryjellyitem	Blueberry Jelly	nutrition 4, saturation 9.6	recipe crafting_shapeless×1 [pamhc2foodextended:blueberryjellyitem]	3: pamhc2foodextended:blueberryjellysandwichitem, pamhc2foodextended:blueberryjellytoastitem (+1)
+item	pamhc2foodextended:blueberryjellysandwichitem	Blueberry Jelly Sandwich	nutrition 12, saturation 28.8	recipe crafting_shapeless×1 [pamhc2foodextended:blueberryjellysandwichitem]
+item	pamhc2foodextended:blueberryjellytoastitem	Blueberry Jelly Toast	nutrition 10, saturation 24	recipe crafting_shapeless×1 [pamhc2foodextended:blueberryjellytoastitem]
+item	pamhc2foodextended:blueberryjuiceitem	Blueberry Juice	nutrition 5, saturation 12	recipe crafting_shapeless×1 [pamhc2foodextended:blueberryjuiceitem]	2: pamhc2foodextended:berryvinaigrettesaladitem, pamhc2foodextended:fruitcakeitem
+item	pamhc2foodextended:blueberrypieitem	Blueberry Pie	nutrition 7, saturation 16.8	recipe crafting_shapeless×1 [pamhc2foodextended:blueberrypieitem]
+item	pamhc2foodextended:blueberrysmoothieitem	Blueberry Smoothie	nutrition 7, saturation 16.8	recipe crafting_shapeless×1 [pamhc2foodextended:blueberrysmoothieitem]
+item	pamhc2foodextended:blueberryyogurtitem	Blueberry Yogurt	nutrition 5, saturation 12	recipe crafting_shapeless×1 [pamhc2foodextended:blueberryyogurtitem]
+item	pamhc2foodextended:bolognaitem	Bologna	nutrition 13, saturation 31.2	recipe crafting_shapeless×1 [pamhc2foodextended:bolognaitem]	2: pamhc2foodextended:bolognasandwichitem, pamhc2foodextended:friedbolognasandwichitem
+item	pamhc2foodextended:bolognasandwichitem	Bologna Sandwich	nutrition 28, saturation 67.2	recipe crafting_shapeless×1 [pamhc2foodextended:bolognasandwichitem]
+item	pamhc2foodextended:braisedonionsitem	Braised Onions	nutrition 10, saturation 24	recipe crafting_shapeless×1 [pamhc2foodextended:braisedonionsitem]
+item	pamhc2foodextended:bratwurstitem	Bratwurst	nutrition 17, saturation 40.8	recipe crafting_shapeless×1 [pamhc2foodextended:bratwurstitem]
+item	pamhc2foodextended:breadedporkchopitem	Breaded Pork Chop	nutrition 11, saturation 26.4	recipe crafting_shapeless×1 [pamhc2foodextended:breadedporkchopitem]
+item	pamhc2foodextended:breadfruitjellyitem	Breadfruit Jelly	nutrition 6, saturation 14.4	recipe crafting_shapeless×1 [pamhc2foodextended:breadfruitjellyitem]	3: pamhc2foodextended:breadfruitjellysandwichitem, pamhc2foodextended:breadfruitjellytoastitem (+1)
+item	pamhc2foodextended:breadfruitjellysandwichitem	Breadfruit Jelly Sandwich	nutrition 14, saturation 33.6	recipe crafting_shapeless×1 [pamhc2foodextended:breadfruitjellysandwichitem]
+item	pamhc2foodextended:breadfruitjellytoastitem	Breadfruit Jelly Toast	nutrition 12, saturation 28.8	recipe crafting_shapeless×1 [pamhc2foodextended:breadfruitjellytoastitem]
+item	pamhc2foodextended:breadfruitjuiceitem	Breadfruit Juice	nutrition 9, saturation 21.6	recipe crafting_shapeless×1 [pamhc2foodextended:breadfruitjuiceitem]	2: pamhc2foodextended:berryvinaigrettesaladitem, pamhc2foodextended:fruitcakeitem
+item	pamhc2foodextended:breadfruitpieitem	Breadfruit Pie	nutrition 9, saturation 21.6	recipe crafting_shapeless×1 [pamhc2foodextended:breadfruitpieitem]
+item	pamhc2foodextended:breadfruitsmoothieitem	Breadfruit Smoothie	nutrition 11, saturation 26.4	recipe crafting_shapeless×1 [pamhc2foodextended:breadfruitsmoothieitem]
+item	pamhc2foodextended:breadfruityogurtitem	Breadfruit Yogurt	nutrition 7, saturation 16.8	recipe crafting_shapeless×1 [pamhc2foodextended:breadfruityogurtitem]
+item	pamhc2foodextended:breakfastburritoitem	Breakfast Burrito	nutrition 20, saturation 48	recipe crafting_shapeless×1 [pamhc2foodextended:breakfastburritoitem]
+item	pamhc2foodextended:briochebunitem	Brioche Bun	nutrition 14, saturation 33.6	recipe crafting_shapeless×1 [pamhc2foodextended:briochebunitem]	3: pamhc2foodextended:gourmetbeefburgeritem, pamhc2foodextended:gourmetmuttonburgeritem (+1)
+item	pamhc2foodextended:broccolimacitem	Broccoli Mac	nutrition 12, saturation 28.8	recipe crafting_shapeless×1 [pamhc2foodextended:broccolimacitem]
+item	pamhc2foodextended:broccolindipitem	Broccoli and Dip	nutrition 8, saturation 19.2	recipe crafting_shapeless×1 [pamhc2foodextended:broccolindipitem]
+item	pamhc2foodextended:brownieitem	Brownie	nutrition 8, saturation 19.2	recipe crafting_shapeless×1 [pamhc2foodextended:brownieitem]
+item	pamhc2foodextended:bulgogiitem	Bulgogi	nutrition 12, saturation 28.8	recipe crafting_shapeless×1 [pamhc2foodextended:bulgogiitem]	1: pamhc2foodextended:koreandinneritem
+item	pamhc2foodextended:buttertartitem	Butter Tart	nutrition 16, saturation 38.4	recipe crafting_shapeless×1 [pamhc2foodextended:buttertartitem]
+item	pamhc2foodextended:cactusfruitjellyitem	Cactus Fruit Jelly	nutrition 4, saturation 9.6	recipe crafting_shapeless×1 [pamhc2foodextended:cactusfruitjellyitem]	3: pamhc2foodextended:cactusfruitjellysandwichitem, pamhc2foodextended:cactusfruitjellytoastitem (+1)
+item	pamhc2foodextended:cactusfruitjellysandwichitem	Cactus Fruit Jelly Sandwich	nutrition 12, saturation 28.8	recipe crafting_shapeless×1 [pamhc2foodextended:cactusfruitjellysandwichitem]
+item	pamhc2foodextended:cactusfruitjellytoastitem	Cactus Fruit Jelly Toast	nutrition 10, saturation 24	recipe crafting_shapeless×1 [pamhc2foodextended:cactusfruitjellytoastitem]
+item	pamhc2foodextended:cactusfruitjuiceitem	Cactus Fruit Juice	nutrition 5, saturation 12	recipe crafting_shapeless×1 [pamhc2foodextended:cactusfruitjuiceitem]	2: pamhc2foodextended:berryvinaigrettesaladitem, pamhc2foodextended:fruitcakeitem
+item	pamhc2foodextended:cactusfruitpieitem	Cactus Fruit Pie	nutrition 7, saturation 16.8	recipe crafting_shapeless×1 [pamhc2foodextended:cactusfruitpieitem]
+item	pamhc2foodextended:cactusfruitsmoothieitem	Cactus Fruit Smoothie	nutrition 7, saturation 16.8	recipe crafting_shapeless×1 [pamhc2foodextended:cactusfruitsmoothieitem]
+item	pamhc2foodextended:cactusfruityogurtitem	Cactus Fruit Yogurt	nutrition 5, saturation 12	recipe crafting_shapeless×1 [pamhc2foodextended:cactusfruityogurtitem]
+item	pamhc2foodextended:cactussoupitem	Cactus Soup	nutrition 7, saturation 16.8	recipe crafting_shapeless×1 [pamhc2foodextended:cactussoupitem]
+item	pamhc2foodextended:californiarollitem	California Roll	nutrition 12, saturation 28.8	recipe crafting_shapeless×1 [pamhc2foodextended:californiarollitem]
+item	pamhc2foodextended:candiedgingeritem	Candied Ginger	nutrition 3, saturation 7.2	recipe crafting_shapeless×1 [pamhc2foodextended:candiedgingeritem]
+item	pamhc2foodextended:candiedlemonitem	Candied Lemon	nutrition 3, saturation 7.2	recipe crafting_shapeless×1 [pamhc2foodextended:candiedlemonitem]
+item	pamhc2foodextended:candiedpecansitem	Candied Pecans	nutrition 3, saturation 7.2	recipe crafting_shapeless×1 [pamhc2foodextended:candiedpecansitem]
+item	pamhc2foodextended:candiedsweetpotatoesitem	Candied Sweet Potatoes	nutrition 3, saturation 7.2	recipe crafting_shapeless×1 [pamhc2foodextended:candiedsweetpotatoesitem]
+item	pamhc2foodextended:candiedwalnutsitem	Candied Walnuts	nutrition 3, saturation 7.2	recipe crafting_shapeless×1 [pamhc2foodextended:candiedwalnutsitem]
+item	pamhc2foodextended:candleberryjellyitem	Candleberry Jelly	nutrition 4, saturation 9.6	recipe crafting_shapeless×1 [pamhc2foodextended:candleberryjellyitem]	3: pamhc2foodextended:candleberryjellysandwichitem, pamhc2foodextended:candleberryjellytoastitem (+1)
+item	pamhc2foodextended:candleberryjellysandwichitem	Candleberry Jelly Sandwich	nutrition 12, saturation 28.8	recipe crafting_shapeless×1 [pamhc2foodextended:candleberryjellysandwichitem]
+item	pamhc2foodextended:candleberryjellytoastitem	Candleberry Jelly Toast	nutrition 10, saturation 24	recipe crafting_shapeless×1 [pamhc2foodextended:candleberryjellytoastitem]
+item	pamhc2foodextended:candleberryjuiceitem	Candleberry Juice	nutrition 5, saturation 12	recipe crafting_shapeless×1 [pamhc2foodextended:candleberryjuiceitem]	2: pamhc2foodextended:berryvinaigrettesaladitem, pamhc2foodextended:fruitcakeitem
+item	pamhc2foodextended:candleberrypieitem	Candleberry Pie	nutrition 7, saturation 16.8	recipe crafting_shapeless×1 [pamhc2foodextended:candleberrypieitem]
+item	pamhc2foodextended:candleberrysmoothieitem	Candleberry Smoothie	nutrition 7, saturation 16.8	recipe crafting_shapeless×1 [pamhc2foodextended:candleberrysmoothieitem]
+item	pamhc2foodextended:candleberryyogurtitem	Candleberry Yogurt	nutrition 5, saturation 12	recipe crafting_shapeless×1 [pamhc2foodextended:candleberryyogurtitem]
+item	pamhc2foodextended:candycornitem	Candy Corn	nutrition 9, saturation 21.6	recipe crafting_shapeless×1 [pamhc2foodextended:candycornitem]
+item	pamhc2foodextended:cantaloupejellyitem	Cantaloupe Jelly	nutrition 4, saturation 9.6	recipe crafting_shapeless×1 [pamhc2foodextended:cantaloupejellyitem]	3: pamhc2foodextended:cantaloupejellysandwichitem, pamhc2foodextended:cantaloupejellytoastitem (+1)
+item	pamhc2foodextended:cantaloupejellysandwichitem	Cantaloupe Jelly Sandwich	nutrition 12, saturation 28.8	recipe crafting_shapeless×1 [pamhc2foodextended:cantaloupejellysandwichitem]
+item	pamhc2foodextended:cantaloupejellytoastitem	Cantaloupe Jelly Toast	nutrition 10, saturation 24	recipe crafting_shapeless×1 [pamhc2foodextended:cantaloupejellytoastitem]
+item	pamhc2foodextended:cantaloupejuiceitem	Cantaloupe Juice	nutrition 5, saturation 12	recipe crafting_shapeless×1 [pamhc2foodextended:cantaloupejuiceitem]	2: pamhc2foodextended:berryvinaigrettesaladitem, pamhc2foodextended:fruitcakeitem
+item	pamhc2foodextended:cantaloupepieitem	Cantaloupe Pie	nutrition 7, saturation 16.8	recipe crafting_shapeless×1 [pamhc2foodextended:cantaloupepieitem]
+item	pamhc2foodextended:cantaloupesmoothieitem	Cantaloupe Smoothie	nutrition 7, saturation 16.8	recipe crafting_shapeless×1 [pamhc2foodextended:cantaloupesmoothieitem]
+item	pamhc2foodextended:cantaloupeyogurtitem	Cantaloupe Yogurt	nutrition 5, saturation 12	recipe crafting_shapeless×1 [pamhc2foodextended:cantaloupeyogurtitem]
+item	pamhc2foodextended:cantonesegreensitem	Cantonese Greens	nutrition 10, saturation 24	recipe crafting_shapeless×1 [pamhc2foodextended:cantonesegreensitem]
+item	pamhc2foodextended:cantonesenoodlesitem	Cantonese Noodles	nutrition 25, saturation 60	recipe crafting_shapeless×1 [pamhc2foodextended:cantonesenoodlesitem]
+item	pamhc2foodextended:capresesaladitem	Caprese Salad	nutrition 9, saturation 21.6	recipe crafting_shapeless×1 [pamhc2foodextended:capresesaladitem]
+item	pamhc2foodextended:carrotjuiceitem	Carrot Juice	nutrition 7, saturation 16.8	recipe crafting_shapeless×1 [pamhc2foodextended:carrotjuiceitem]
+item	pamhc2foodextended:cashewbutteritem	Cashew Butter	nutrition 2, saturation 4.8	recipe crafting_shapeless×1 [pamhc2foodextended:cashewbutteritem]	54: pamhc2foodextended:applejellysandwichitem, pamhc2foodextended:apricotjellysandwichitem (+52)
+item	pamhc2foodextended:cashewchickenitem	Cashew Chicken	nutrition 8, saturation 19.2	recipe crafting_shapeless×1 [pamhc2foodextended:cashewchickenitem]
+item	pamhc2foodextended:ceasarsaladitem	Ceasar Salad	nutrition 22, saturation 52.8	recipe crafting_shapeless×1 [pamhc2foodextended:ceasarsaladitem]
+item	pamhc2foodextended:celeryandpeanutbutteritem	Celery and Peanut Butter	nutrition 6, saturation 14.4	recipe crafting_shapeless×1 [pamhc2foodextended:celeryandpeanutbutteritem]
+item	pamhc2foodextended:cevicheitem	Ceviche	nutrition 9, saturation 21.6	recipe crafting_shapeless×1 [pamhc2foodextended:cevicheitem]
+item	pamhc2foodextended:chaiteaitem	Chai Tea	nutrition 6, saturation 14.4	recipe crafting_shapeless×1 [pamhc2foodextended:chaiteaitem]
+item	pamhc2foodextended:charsiuitem	Charsiu	nutrition 30, saturation 72	recipe crafting_shapeless×1 [pamhc2foodextended:charsiuitem]
+item	pamhc2foodextended:cheddarandsourcreampotatochipsitem	Cheddar and Sour Cream Potato Chips	nutrition 11, saturation 26.4	recipe crafting_shapeless×1 [pamhc2foodextended:cheddarandsourcreampotatochipsitem]
+item	pamhc2foodextended:cheesedanishitem	Cheese Danish	nutrition 11, saturation 26.4	recipe crafting_shapeless×1 [pamhc2foodextended:cheesedanishitem]
+item	pamhc2foodextended:cheeseontoastitem	Cheese on Toast	nutrition 10, saturation 24	recipe crafting_shapeless×1 [pamhc2foodextended:cheeseontoastitem]
+item	pamhc2foodextended:cheesesteakitem	Cheese Steak	nutrition 17, saturation 40.8	recipe crafting_shapeless×1 [pamhc2foodextended:cheesesteakitem]
+item	pamhc2foodextended:cheesytacotortillachipsitem	Cheesy Taco Tortilla Chips	nutrition 10, saturation 24	recipe crafting_shapeless×1 [pamhc2foodextended:cheesytacotortillachipsitem]
+item	pamhc2foodextended:cheezepuffsitem	Cheeze Puffs	nutrition 7, saturation 16.8	recipe crafting_shapeless×1 [pamhc2foodextended:cheezepuffsitem]
+item	pamhc2foodextended:cherrycoconutchocolatebaritem	Cherry Coconut Chocolate Bar	nutrition 11, saturation 26.4	recipe crafting_shapeless×1 [pamhc2foodextended:cherrycoconutchocolatebaritem]
+item	pamhc2foodextended:cherryicecreamitem	Cherry Ice Cream	nutrition 8, saturation 19.2	recipe crafting_shapeless×1 [pamhc2foodextended:cherryicecreamitem]
+item	pamhc2foodextended:cherryjellyitem	Cherry Jelly	nutrition 6, saturation 14.4	recipe crafting_shapeless×1 [pamhc2foodextended:cherryjellyitem]	3: pamhc2foodextended:cherryjellysandwichitem, pamhc2foodextended:cherryjellytoastitem (+1)
+item	pamhc2foodextended:cherryjellysandwichitem	Cherry Jelly Sandwich	nutrition 14, saturation 33.6	recipe crafting_shapeless×1 [pamhc2foodextended:cherryjellysandwichitem]
+item	pamhc2foodextended:cherryjellytoastitem	Cherry Jelly Toast	nutrition 12, saturation 28.8	recipe crafting_shapeless×1 [pamhc2foodextended:cherryjellytoastitem]
+item	pamhc2foodextended:cherryjuiceitem	Cherry Juice	nutrition 9, saturation 21.6	recipe crafting_shapeless×1 [pamhc2foodextended:cherryjuiceitem]	2: pamhc2foodextended:berryvinaigrettesaladitem, pamhc2foodextended:fruitcakeitem
+item	pamhc2foodextended:cherrypieitem	Cherry Pie	nutrition 9, saturation 21.6	recipe crafting_shapeless×1 [pamhc2foodextended:cherrypieitem]
+item	pamhc2foodextended:cherrysmoothieitem	Cherry Smoothie	nutrition 11, saturation 26.4	recipe crafting_shapeless×1 [pamhc2foodextended:cherrysmoothieitem]
+item	pamhc2foodextended:cherrysodaitem	Cherry Soda	nutrition 8, saturation 19.2	recipe crafting_shapeless×1 [pamhc2foodextended:cherrysodaitem]	6: pamhc2foodextended:chickentendersmealitem, pamhc2foodextended:cookoutmealitem (+4)
+item	pamhc2foodextended:cherryyogurtitem	Cherry Yogurt	nutrition 7, saturation 16.8	recipe crafting_shapeless×1 [pamhc2foodextended:cherryyogurtitem]
+item	pamhc2foodextended:chestnutbutteritem	Chesnut Butter	nutrition 2, saturation 4.8	recipe crafting_shapeless×1 [pamhc2foodextended:chestnutbutteritem]	54: pamhc2foodextended:applejellysandwichitem, pamhc2foodextended:apricotjellysandwichitem (+52)
+item	pamhc2foodextended:chickenalfredoitem	Chicken Alfredo	nutrition 11, saturation 26.4	recipe crafting_shapeless×1 [pamhc2foodextended:chickenalfredoitem]
+item	pamhc2foodextended:chickenandwafflesitem	Chicken and Waffles	nutrition 20, saturation 48	recipe crafting_shapeless×1 [pamhc2foodextended:chickenandwafflesitem]
+item	pamhc2foodextended:chickenbiscuititem	Chicken Biscuit	nutrition 15, saturation 36	recipe crafting_shapeless×1 [pamhc2foodextended:chickenbiscuititem]
+item	pamhc2foodextended:chickencelerycasseroleitem	Chicken Celery Casserole	nutrition 11, saturation 26.4	recipe crafting_shapeless×1 [pamhc2foodextended:chickencelerycasseroleitem]
+item	pamhc2foodextended:chickenchowmeinitem	Chicken Chowmein	nutrition 19, saturation 45.6	recipe crafting_shapeless×1 [pamhc2foodextended:chickenchowmeinitem]
+item	pamhc2foodextended:chickencordonbleuitem	Chicken Cordonbleu	nutrition 12, saturation 28.8	recipe crafting_shapeless×1 [pamhc2foodextended:chickencordonbleuitem]
+item	pamhc2foodextended:chickencurryitem	Chicken Curry	nutrition 19, saturation 45.6	recipe crafting_shapeless×1 [pamhc2foodextended:chickencurryitem]	1: pamhc2foodextended:deluxechickencurryitem
+item	pamhc2foodextended:chickengumboitem	Chicken Gumbo	nutrition 19, saturation 45.6	recipe crafting_shapeless×1 [pamhc2foodextended:chickengumboitem]
+item	pamhc2foodextended:chickenkatsuitem	Chicken Katsu	nutrition 8, saturation 19.2	recipe crafting_shapeless×1 [pamhc2foodextended:chickenkatsuitem]
+item	pamhc2foodextended:chickennoodlesoupitem	Chicken Noodle Soup	nutrition 15, saturation 36	recipe crafting_shapeless×1 [pamhc2foodextended:chickennoodlesoupitem]
+item	pamhc2foodextended:chickenparmasanitem	Chicken Paramsan	nutrition 10, saturation 24	recipe crafting_shapeless×1 [pamhc2foodextended:chickenparmasanitem]
+item	pamhc2foodextended:chickentendersitem	Chicken Tenders	nutrition 7, saturation 16.8	recipe crafting_shapeless×1 [pamhc2foodextended:chickentendersitem]	1: pamhc2foodextended:chickentendersmealitem
+item	pamhc2foodextended:chickentendersmealitem	Chicken Tenders Meal	nutrition 19, saturation 45.6	recipe crafting_shapeless×1 [pamhc2foodextended:chickentendersmealitem]
+item	pamhc2foodextended:chikorollitem	Chikoroll	nutrition 16, saturation 38.4	recipe crafting_shapeless×1 [pamhc2foodextended:chikorollitem]
+item	pamhc2foodextended:chilichocolateitem	Chili Chocolate	nutrition 6, saturation 14.4	recipe crafting_shapeless×1 [pamhc2foodextended:chilichocolateitem]
+item	pamhc2foodextended:chilidogitem	Chili Dog	nutrition 27, saturation 64.8	recipe crafting_shapeless×1 [pamhc2foodextended:chilidogitem]
+item	pamhc2foodextended:chiliitem	Chili	nutrition 13, saturation 31.2	recipe crafting_shapeless×1 [pamhc2foodextended:chiliitem]	1: pamhc2foodextended:chilidogitem
+item	pamhc2foodextended:chilipoppersitem	Chili Poppers	nutrition 12, saturation 28.8	recipe crafting_shapeless×1 [pamhc2foodextended:chilipoppersitem]
+item	pamhc2foodextended:chimichangaitem	Chimichanga	nutrition 29, saturation 69.6	recipe crafting_shapeless×1 [pamhc2foodextended:chimichangaitem]
+item	pamhc2foodextended:chipsanddipitem	Chips and Dip	nutrition 10, saturation 24	recipe crafting_shapeless×1 [pamhc2foodextended:chipsanddipitem]
+item	pamhc2foodextended:chipsandsalsaitem	Chips and Salsa	nutrition 17, saturation 40.8	recipe crafting_shapeless×1 [pamhc2foodextended:chipsandsalsaitem]
+item	pamhc2foodextended:chocolatecherryitem	Chocolate Cherry	nutrition 7, saturation 16.8	recipe crafting_shapeless×1 [pamhc2foodextended:chocolatecherryitem]
+item	pamhc2foodextended:chocolatechippancakesitem	Chocolate Chip Pancakes	nutrition 12, saturation 28.8	recipe crafting_shapeless×1 [pamhc2foodextended:chocolatechippancakesitem]
+item	pamhc2foodextended:chocolatecoconutbaritem	Chocolate Coconut Bar	nutrition 7, saturation 16.8	recipe crafting_shapeless×1 [pamhc2foodextended:chocolatecoconutbaritem]
+item	pamhc2foodextended:chocolatemilkitem	Chocolate Milk	nutrition 5, saturation 12	recipe crafting_shapeless×1 [pamhc2foodextended:chocolatemilkitem]	1: pamhc2foodextended:heartybreakfastitem
+item	pamhc2foodextended:chocolatemilkshakeitem	Chocolate Milk	nutrition 6, saturation 14.4	recipe crafting_shapeless×1 [pamhc2foodextended:chocolatemilkshakeitem]
+item	pamhc2foodextended:chocolateorangebiscuititem	Chocolate Orange Biscuit	nutrition 12, saturation 28.8	recipe crafting_shapeless×1 [pamhc2foodextended:chocolateorangebiscuititem]
+item	pamhc2foodextended:chocolateorangeitem	Chocolate Orange	nutrition 7, saturation 16.8	recipe crafting_shapeless×1 [pamhc2foodextended:chocolateorangeitem]
+item	pamhc2foodextended:chocolatepeanutbaritem	Chocolate Peanut Bar	nutrition 4, saturation 9.6	recipe crafting_shapeless×1 [pamhc2foodextended:chocolatepeanutbaritem]
+item	pamhc2foodextended:chocolatesprinklecakeitem	Chocolate Sprinkles Cake	nutrition 10, saturation 24	recipe crafting_shapeless×1 [pamhc2foodextended:chocolatesprinklecakeitem]
+item	pamhc2foodextended:chocolatestrawberryitem	Chocolate Strawberry	nutrition 5, saturation 12	recipe crafting_shapeless×1 [pamhc2foodextended:chocolatestrawberryitem]
+item	pamhc2foodextended:chocovoxelsitem	Choco Voxels	nutrition 5, saturation 12	recipe crafting_shapeless×1 [pamhc2foodextended:chocovoxelsitem]
+item	pamhc2foodextended:chorizoitem	Chorizo	nutrition 8, saturation 19.2	recipe crafting_shapeless×1 [pamhc2foodextended:chorizoitem]
+item	pamhc2foodextended:cinnamonappleoatmealitem	Cinnamon Apple Oatmeal	nutrition 9, saturation 21.6	recipe crafting_shapeless×1 [pamhc2foodextended:cinnamonappleoatmealitem]
+item	pamhc2foodextended:cinnamonbreaditem	Cinnamon Bread	nutrition 9, saturation 21.6	recipe crafting_shapeless×1 [pamhc2foodextended:cinnamonbreaditem]
+item	pamhc2foodextended:cinnamonrollitem	Cinnamon Roll	nutrition 7, saturation 16.8	recipe crafting_shapeless×1 [pamhc2foodextended:cinnamonrollitem]
+item	pamhc2foodextended:cinnamonsugardonutitem	Cinnamon Sugar Donut	nutrition 10, saturation 24	recipe crafting_shapeless×1 [pamhc2foodextended:cinnamonsugardonutitem]
+item	pamhc2foodextended:cinnamontoastitem	Cinnamon Toast	nutrition 12, saturation 28.8	recipe crafting_shapeless×1 [pamhc2foodextended:cinnamontoastitem]
+item	pamhc2foodextended:citrussaladitem	Citrus Salad	nutrition 12, saturation 28.8	recipe crafting_shapeless×1 [pamhc2foodextended:citrussaladitem]
+item	pamhc2foodextended:coffeeconlecheitem	Coffee con Leche	nutrition 16, saturation 38.4	recipe crafting_shapeless×1 [pamhc2foodextended:coffeeconlecheitem]
+item	pamhc2foodextended:colasodaitem	Cola Soda	nutrition 5, saturation 12	recipe crafting_shapeless×1 [pamhc2foodextended:colasodaitem]	6: pamhc2foodextended:chickentendersmealitem, pamhc2foodextended:cookoutmealitem (+4)
+item	pamhc2foodextended:coleslawburgeritem	Coleslaw Burger	nutrition 29, saturation 69.6	recipe crafting_shapeless×1 [pamhc2foodextended:coleslawburgeritem]
+item	pamhc2foodextended:coleslawitem	Coleslaw	nutrition 15, saturation 36	recipe crafting_shapeless×1 [pamhc2foodextended:coleslawitem]	2: pamhc2foodextended:coleslawburgeritem, pamhc2foodextended:friedfeastitem
+item	pamhc2foodextended:cookedtofabbititem	Cooked Tofabbit	nutrition 6, saturation 14.4	recipe campfire_cooking×2, smelting×1, smoking×1 [pamhc2foodextended:cookedtofabbititem_campfire (+3)]
+item	pamhc2foodextended:cookedtofaconitem	Cooked Tofacon	nutrition 6, saturation 14.4	recipe smelting×1, smoking×1 [pamhc2foodextended:cookedtofaconitem_forge (+1)]
+item	pamhc2foodextended:cookedtofeakitem	Cooked Tofeak	nutrition 6, saturation 14.4	recipe campfire_cooking×1, smelting×1, smoking×1 [pamhc2foodextended:cookedtofeakitem_campfire (+2)]
+item	pamhc2foodextended:cookedtofickenitem	Cooked Toficken	nutrition 6, saturation 14.4	recipe campfire_cooking×1, smelting×1, smoking×1 [pamhc2foodextended:cookedtofickenitem_campfire (+2)]
+item	pamhc2foodextended:cookedtofishitem	Cooked Tofish	nutrition 6, saturation 14.4	recipe campfire_cooking×1, smelting×1, smoking×1 [pamhc2foodextended:cookedtofishitem_campfire (+2)]
+item	pamhc2foodextended:cookedtofuttonitem	Cooked Tofutton	nutrition 6, saturation 14.4	recipe campfire_cooking×1, smelting×1, smoking×1 [pamhc2foodextended:cookedtofuttonitem_campfire (+2)]
+item	pamhc2foodextended:cookoutmealitem	Cookout Meal	nutrition 32, saturation 76.8	recipe crafting_shapeless×1 [pamhc2foodextended:cookoutmealitem]
+item	pamhc2foodextended:cornbreaditem	Cornbread	nutrition 3, saturation 7.2	recipe crafting_shapeless×1 [pamhc2foodextended:cornbreaditem]
+item	pamhc2foodextended:cornchipsitem	Corn Chips	nutrition 6, saturation 14.4	recipe crafting_shapeless×1 [pamhc2foodextended:cornchipsitem]
+item	pamhc2foodextended:corndogitem	Corn Dog	nutrition 11, saturation 26.4	recipe crafting_shapeless×1 [pamhc2foodextended:corndogitem]
+item	pamhc2foodextended:cornedbeefandcabbageitem	Corned Beef and Cabbage	nutrition 18, saturation 43.2	recipe crafting_shapeless×1 [pamhc2foodextended:cornedbeefandcabbageitem]
+item	pamhc2foodextended:cornedbeefbreakfastitem	Corned Beef Breakfast	nutrition 44, saturation 106	recipe crafting_shapeless×1 [pamhc2foodextended:cornedbeefbreakfastitem]
+item	pamhc2foodextended:cornedbeefhashitem	Corned Beef Hash	nutrition 29, saturation 69.6	recipe crafting_shapeless×1 [pamhc2foodextended:cornedbeefhashitem]	1: pamhc2foodextended:cornedbeefbreakfastitem
+item	pamhc2foodextended:cornedbeefitem	Corned Beef	nutrition 29, saturation 69.6	recipe crafting_shapeless×1 [pamhc2foodextended:cornedbeefitem]	2: pamhc2foodextended:cornedbeefandcabbageitem, pamhc2foodextended:cornedbeefhashitem
+item	pamhc2foodextended:cornflakesitem	Cornflakes	nutrition 4, saturation 9.6	recipe crafting_shapeless×1 [pamhc2foodextended:cornflakesitem]
+item	pamhc2foodextended:cornishpastyitem	Cornish Pastry	nutrition 11, saturation 26.4	recipe crafting_shapeless×1 [pamhc2foodextended:cornishpastyitem]
+item	pamhc2foodextended:cornmealitem	Cornmeal	nutrition 2, saturation 4.8	recipe crafting_shapeless×1 [pamhc2foodextended:cornmealitem]	7: pamhc2foodextended:cheesytacotortillachipsitem, pamhc2foodextended:cheezepuffsitem (+5)
+item	pamhc2foodextended:cornonthecobitem	Corn on the Cob	nutrition 6, saturation 14.4	recipe crafting_shapeless×1 [pamhc2foodextended:cornonthecobitem]
+item	pamhc2foodextended:cottagepieitem	Cottage Pie	nutrition 15, saturation 36	recipe crafting_shapeless×1 [pamhc2foodextended:cottagepieitem]
+item	pamhc2foodextended:couscousitem	Couscous	nutrition 5, saturation 12	recipe crafting_shapeless×1 [pamhc2foodextended:couscousitem]
+item	pamhc2foodextended:crackersandcheeseitem	Crackers and Cheese	nutrition 10, saturation 24	recipe crafting_shapeless×1 [pamhc2foodextended:crackersandcheeseitem]
+item	pamhc2foodextended:cracklinsitem	Cracklins	nutrition 7, saturation 16.8	recipe crafting_shapeless×1 [pamhc2foodextended:cracklinsitem]
+item	pamhc2foodextended:cranberryjellyitem	Cranberry Jelly	nutrition 4, saturation 9.6	recipe crafting_shapeless×1 [pamhc2foodextended:cranberryjellyitem]	3: pamhc2foodextended:cranberryjellysandwichitem, pamhc2foodextended:cranberryjellytoastitem (+1)
+item	pamhc2foodextended:cranberryjellysandwichitem	Cranberry Jelly Sandwich	nutrition 12, saturation 28.8	recipe crafting_shapeless×1 [pamhc2foodextended:cranberryjellysandwichitem]
+item	pamhc2foodextended:cranberryjellytoastitem	Cranberry Jelly Toast	nutrition 10, saturation 24	recipe crafting_shapeless×1 [pamhc2foodextended:cranberryjellytoastitem]
+item	pamhc2foodextended:cranberryjuiceitem	Cranberry Juice	nutrition 5, saturation 12	recipe crafting_shapeless×1 [pamhc2foodextended:cranberryjuiceitem]	2: pamhc2foodextended:berryvinaigrettesaladitem, pamhc2foodextended:fruitcakeitem
+item	pamhc2foodextended:cranberrypieitem	Cranberry Pie	nutrition 7, saturation 16.8	recipe crafting_shapeless×1 [pamhc2foodextended:cranberrypieitem]
+item	pamhc2foodextended:cranberrysauceitem	Cranberry Sauce	nutrition 6, saturation 14.4	recipe crafting_shapeless×1 [pamhc2foodextended:cranberrysauceitem]
+item	pamhc2foodextended:cranberrysmoothieitem	Cranberry Smoothie	nutrition 7, saturation 16.8	recipe crafting_shapeless×1 [pamhc2foodextended:cranberrysmoothieitem]
+item	pamhc2foodextended:cranberryyogurtitem	Cranberry Yogurt	nutrition 5, saturation 12	recipe crafting_shapeless×1 [pamhc2foodextended:cranberryyogurtitem]
+item	pamhc2foodextended:creamedbroccolisoupitem	Creamed Broccoli Soup	nutrition 16, saturation 38.4	recipe crafting_shapeless×1 [pamhc2foodextended:creamedbroccolisoupitem]
+item	pamhc2foodextended:creamedcornitem	Creamed Corn	nutrition 6, saturation 14.4	recipe crafting_shapeless×1 [pamhc2foodextended:creamedcornitem]
+item	pamhc2foodextended:creamofavocadosoupitem	Cream of Avocado Soup	nutrition 15, saturation 36	recipe crafting_shapeless×1 [pamhc2foodextended:creamofavocadosoupitem]
+item	pamhc2foodextended:creamofchickenitem	Cream of Chicken	nutrition 6, saturation 14.4	recipe crafting_shapeless×1 [pamhc2foodextended:creamofchickenitem]
+item	pamhc2foodextended:creamofmushroomitem	Cream of Mushroom	nutrition 5, saturation 12	recipe crafting_shapeless×1 [pamhc2foodextended:creamofmushroomitem]
+item	pamhc2foodextended:crispyricepuffbarsitem	Crisp Rice Puff Bars	nutrition 4, saturation 9.6	recipe crafting_shapeless×1 [pamhc2foodextended:crispyricepuffbarsitem]
+item	pamhc2foodextended:crispyricepuffcerealitem	Crispy Rice Puff Cereal	nutrition 4, saturation 9.6	recipe crafting_shapeless×1 [pamhc2foodextended:crispyricepuffcerealitem]
+item	pamhc2foodextended:croissantitem	Croissant	nutrition 9, saturation 21.6	recipe crafting_shapeless×1 [pamhc2foodextended:croissantitem]
+item	pamhc2foodextended:cucumbersandwichitem	Cucumber Sandwich	nutrition 12, saturation 28.8	recipe crafting_shapeless×1 [pamhc2foodextended:cucumbersandwichitem]	1: pamhc2foodextended:sundayhighteaitem
+item	pamhc2foodextended:curryitem	Curry	nutrition 16, saturation 38.4	recipe crafting_shapeless×1 [pamhc2foodextended:curryitem]
+item	pamhc2foodextended:currypowderitem	Curry Powder	nutrition 16, saturation 38.4	recipe crafting_shapeless×1 [pamhc2foodextended:currypowderitem]	4: pamhc2foodextended:chickencurryitem, pamhc2foodextended:curryitem (+2)
+item	pamhc2foodextended:custarditem	Custard	nutrition 10, saturation 24	recipe crafting_shapeless×1 [pamhc2foodextended:custarditem]
+item	pamhc2foodextended:damperitem	Damper	nutrition 10, saturation 24	recipe crafting_shapeless×1 [pamhc2foodextended:damperitem]
+item	pamhc2foodextended:dandelionteaitem	Dandelion Tea	nutrition 5, saturation 12	recipe crafting_shapeless×1 [pamhc2foodextended:dandelionteaitem]
+item	pamhc2foodextended:dangoitem	Dango	nutrition 17, saturation 40.8	recipe crafting_shapeless×1 [pamhc2foodextended:dangoitem]
+item	pamhc2foodextended:datejellyitem	Date Jelly	nutrition 6, saturation 14.4	recipe crafting_shapeless×1 [pamhc2foodextended:datejellyitem]	3: pamhc2foodextended:datejellysandwichitem, pamhc2foodextended:datejellytoastitem (+1)
+item	pamhc2foodextended:datejellysandwichitem	Date Jelly Sandwich	nutrition 14, saturation 33.6	recipe crafting_shapeless×1 [pamhc2foodextended:datejellysandwichitem]
+item	pamhc2foodextended:datejellytoastitem	Date Jelly Toast	nutrition 12, saturation 28.8	recipe crafting_shapeless×1 [pamhc2foodextended:datejellytoastitem]
+item	pamhc2foodextended:datejuiceitem	Date Juice	nutrition 9, saturation 21.6	recipe crafting_shapeless×1 [pamhc2foodextended:datejuiceitem]	2: pamhc2foodextended:berryvinaigrettesaladitem, pamhc2foodextended:fruitcakeitem
+item	pamhc2foodextended:datepieitem	Date Pie	nutrition 9, saturation 21.6	recipe crafting_shapeless×1 [pamhc2foodextended:datepieitem]
+item	pamhc2foodextended:datesmoothieitem	Date Smoothie	nutrition 11, saturation 26.4	recipe crafting_shapeless×1 [pamhc2foodextended:datesmoothieitem]
+item	pamhc2foodextended:dateyogurtitem	Date Yogurt	nutrition 7, saturation 16.8	recipe crafting_shapeless×1 [pamhc2foodextended:dateyogurtitem]
+item	pamhc2foodextended:delightedmealitem	Delighted Meal	nutrition 32, saturation 76.8	recipe crafting_shapeless×1 [pamhc2foodextended:delightedmealitem]
+item	pamhc2foodextended:deluxecheeseburgeritem	Deluxe Cheeseburger	nutrition 24, saturation 57.6	recipe crafting_shapeless×1 [pamhc2foodextended:deluxecheeseburgeritem]
+item	pamhc2foodextended:deluxechickencurryitem	Deluxe Chicken Curry	nutrition 39, saturation 93.6	recipe crafting_shapeless×1 [pamhc2foodextended:deluxechickencurryitem]
+item	pamhc2foodextended:deluxenachoesitem	Deluxe Nachoes	nutrition 30, saturation 72	recipe crafting_shapeless×1 [pamhc2foodextended:deluxenachoesitem]
+item	pamhc2foodextended:deviledeggitem	Deviled Egg	nutrition 15, saturation 36	recipe crafting_shapeless×1 [pamhc2foodextended:deviledeggitem]	1: pamhc2foodextended:timpanoitem
+item	pamhc2foodextended:dhalitem	Dhal	nutrition 18, saturation 43.2	recipe crafting_shapeless×1 [pamhc2foodextended:dhalitem]
+item	pamhc2foodextended:dimsumitem	Dimsum	nutrition 10, saturation 24	recipe crafting_shapeless×1 [pamhc2foodextended:dimsumitem]
+item	pamhc2foodextended:dragonfruitjellyitem	Dragonfruit Jelly	nutrition 6, saturation 14.4	recipe crafting_shapeless×1 [pamhc2foodextended:dragonfruitjellyitem]	3: pamhc2foodextended:dragonfruitjellysandwichitem, pamhc2foodextended:dragonfruitjellytoastitem (+1)
+item	pamhc2foodextended:dragonfruitjellysandwichitem	Dragonfruit Jelly Sandwich	nutrition 14, saturation 33.6	recipe crafting_shapeless×1 [pamhc2foodextended:dragonfruitjellysandwichitem]
+item	pamhc2foodextended:dragonfruitjellytoastitem	Dragonfruit Jelly Toast	nutrition 12, saturation 28.8	recipe crafting_shapeless×1 [pamhc2foodextended:dragonfruitjellytoastitem]
+item	pamhc2foodextended:dragonfruitjuiceitem	Dragonfruit Juice	nutrition 9, saturation 21.6	recipe crafting_shapeless×1 [pamhc2foodextended:dragonfruitjuiceitem]	2: pamhc2foodextended:berryvinaigrettesaladitem, pamhc2foodextended:fruitcakeitem
+item	pamhc2foodextended:dragonfruitpieitem	Dragonfruit Pie	nutrition 9, saturation 21.6	recipe crafting_shapeless×1 [pamhc2foodextended:dragonfruitpieitem]
+item	pamhc2foodextended:dragonfruitsmoothieitem	Dragonfruit Smoothie	nutrition 11, saturation 26.4	recipe crafting_shapeless×1 [pamhc2foodextended:dragonfruitsmoothieitem]
+item	pamhc2foodextended:dragonfruityogurtitem	Dragonfruit Yogurt	nutrition 7, saturation 16.8	recipe crafting_shapeless×1 [pamhc2foodextended:dragonfruityogurtitem]
+item	pamhc2foodextended:driedsoupitem	Dried Soup	nutrition 6, saturation 14.4	recipe crafting_shapeless×1 [pamhc2foodextended:driedsoupitem]
+item	pamhc2foodextended:durianjellyitem	Durian Jelly	nutrition 3, saturation 7.2	recipe crafting_shapeless×1 [pamhc2foodextended:durianjellyitem]	3: pamhc2foodextended:durianjellysandwichitem, pamhc2foodextended:durianjellytoastitem (+1)
+item	pamhc2foodextended:durianjellysandwichitem	Durian Jelly Sandwich	nutrition 11, saturation 26.4	recipe crafting_shapeless×1 [pamhc2foodextended:durianjellysandwichitem]
+item	pamhc2foodextended:durianjellytoastitem	Durian Jelly Toast	nutrition 9, saturation 21.6	recipe crafting_shapeless×1 [pamhc2foodextended:durianjellytoastitem]
+item	pamhc2foodextended:durianjuiceitem	Durian Juice	nutrition 3, saturation 7.2	recipe crafting_shapeless×1 [pamhc2foodextended:durianjuiceitem]	2: pamhc2foodextended:berryvinaigrettesaladitem, pamhc2foodextended:fruitcakeitem
+item	pamhc2foodextended:durianpieitem	Durian Pie	nutrition 6, saturation 14.4	recipe crafting_shapeless×1 [pamhc2foodextended:durianpieitem]
+item	pamhc2foodextended:duriansmoothieitem	Durian Smoothie	nutrition 5, saturation 12	recipe crafting_shapeless×1 [pamhc2foodextended:duriansmoothieitem]
+item	pamhc2foodextended:durianyogurtitem	Durian Yogurt	nutrition 4, saturation 9.6	recipe crafting_shapeless×1 [pamhc2foodextended:durianyogurtitem]
+item	pamhc2foodextended:earlgreyteaitem	Earl Grey Tea	nutrition 6, saturation 14.4	recipe crafting_shapeless×1 [pamhc2foodextended:earlgreyteaitem]	1: pamhc2foodextended:sundayhighteaitem
+item	pamhc2foodextended:ediblerootitem	Edible Root	nutrition 2, saturation 4.8	recipe crafting_shapeless×1 [pamhc2foodextended:ediblerootitem]	1: pamhc2foodextended:rootbeersodaitem
+item	pamhc2foodextended:eggnogitem	Eggnog	nutrition 10, saturation 24	recipe crafting_shapeless×1 [pamhc2foodextended:eggnogitem]
+item	pamhc2foodextended:eggplantparmitem	Eggplant Parm	nutrition 15, saturation 36	recipe crafting_shapeless×1 [pamhc2foodextended:eggplantparmitem]
+item	pamhc2foodextended:eggrollitem	Eggroll	nutrition 10, saturation 24	recipe crafting_shapeless×1 [pamhc2foodextended:eggrollitem]
+item	pamhc2foodextended:eggsaladitem	Egg Salad	nutrition 9, saturation 21.6	recipe crafting_shapeless×1 [pamhc2foodextended:eggsaladitem]
+item	pamhc2foodextended:eggsbenedictitem	Eggs Benedict	nutrition 17, saturation 40.8	recipe crafting_shapeless×1 [pamhc2foodextended:eggsbenedictitem]
+item	pamhc2foodextended:eggtartitem	Egg Tart	nutrition 11, saturation 26.4	recipe crafting_shapeless×1 [pamhc2foodextended:eggtartitem]
+item	pamhc2foodextended:elderberryjellyitem	Elderberry Jelly	nutrition 4, saturation 9.6	recipe crafting_shapeless×1 [pamhc2foodextended:elderberryjellyitem]	3: pamhc2foodextended:elderberryjellysandwichitem, pamhc2foodextended:elderberryjellytoastitem (+1)
+item	pamhc2foodextended:elderberryjellysandwichitem	Elderberry Jelly Sandwich	nutrition 12, saturation 28.8	recipe crafting_shapeless×1 [pamhc2foodextended:elderberryjellysandwichitem]
+item	pamhc2foodextended:elderberryjellytoastitem	Elderberry Jelly Toast	nutrition 10, saturation 24	recipe crafting_shapeless×1 [pamhc2foodextended:elderberryjellytoastitem]
+item	pamhc2foodextended:elderberryjuiceitem	Elderberry Juice	nutrition 5, saturation 12	recipe crafting_shapeless×1 [pamhc2foodextended:elderberryjuiceitem]	2: pamhc2foodextended:berryvinaigrettesaladitem, pamhc2foodextended:fruitcakeitem
+item	pamhc2foodextended:elderberrypieitem	Elderberry Pie	nutrition 7, saturation 16.8	recipe crafting_shapeless×1 [pamhc2foodextended:elderberrypieitem]
+item	pamhc2foodextended:elderberrysmoothieitem	Elderberry Smoothie	nutrition 7, saturation 16.8	recipe crafting_shapeless×1 [pamhc2foodextended:elderberrysmoothieitem]
+item	pamhc2foodextended:elderberryyogurtitem	Elderberry Yogurt	nutrition 5, saturation 12	recipe crafting_shapeless×1 [pamhc2foodextended:elderberryyogurtitem]
+item	pamhc2foodextended:enchiladaitem	Enchilada	nutrition 20, saturation 48	recipe crafting_shapeless×1 [pamhc2foodextended:enchiladaitem]
+item	pamhc2foodextended:energydrinkitem	Energy Drink	nutrition 6, saturation 14.4	recipe crafting_shapeless×1 [pamhc2foodextended:energydrinkitem]
+item	pamhc2foodextended:epicbltitem	Epic BLT	nutrition 23, saturation 55.2	recipe crafting_shapeless×1 [pamhc2foodextended:epicbltitem]
+item	pamhc2foodextended:espressoitem	Expresso	nutrition 11, saturation 26.4	recipe crafting_shapeless×1 [pamhc2foodextended:espressoitem]	2: pamhc2foodextended:coffeeconlecheitem, pamhc2foodextended:pumpkinspicelatteitem
+item	pamhc2foodextended:etonmessitem	Etonmess	nutrition 15, saturation 36	recipe crafting_shapeless×1 [pamhc2foodextended:etonmessitem]
+item	pamhc2foodextended:fairybreaditem	Fairy Bread	nutrition 12, saturation 28.8	recipe crafting_shapeless×1 [pamhc2foodextended:fairybreaditem]
+item	pamhc2foodextended:fajitaburritoitem	Fajita Burrito	nutrition 16, saturation 38.4	recipe crafting_shapeless×1 [pamhc2foodextended:fajitaburritoitem]
+item	pamhc2foodextended:festivalbreaditem	Festival Bread	nutrition 7, saturation 16.8	recipe crafting_shapeless×1 [pamhc2foodextended:festivalbreaditem]	1: pamhc2foodextended:fruitcreamfestivalbreaditem
+item	pamhc2foodextended:fiestacornsaladitem	Fiesta Corn Salad	nutrition 12, saturation 28.8	recipe crafting_shapeless×1 [pamhc2foodextended:fiestacornsaladitem]
+item	pamhc2foodextended:figbaritem	Fig Bar	nutrition 9, saturation 21.6	recipe crafting_shapeless×1 [pamhc2foodextended:figbaritem]
+item	pamhc2foodextended:figjellyitem	Fig Jelly	nutrition 6, saturation 14.4	recipe crafting_shapeless×1 [pamhc2foodextended:figjellyitem]	3: pamhc2foodextended:figjellysandwichitem, pamhc2foodextended:figjellytoastitem (+1)
+item	pamhc2foodextended:figjellysandwichitem	Fig Jelly Sandwich	nutrition 14, saturation 33.6	recipe crafting_shapeless×1 [pamhc2foodextended:figjellysandwichitem]
+item	pamhc2foodextended:figjellytoastitem	Fig Jelly Toast	nutrition 12, saturation 28.8	recipe crafting_shapeless×1 [pamhc2foodextended:figjellytoastitem]
+item	pamhc2foodextended:figjuiceitem	Fig Juice	nutrition 9, saturation 21.6	recipe crafting_shapeless×1 [pamhc2foodextended:figjuiceitem]	2: pamhc2foodextended:berryvinaigrettesaladitem, pamhc2foodextended:fruitcakeitem
+item	pamhc2foodextended:figpieitem	Fig Pie	nutrition 9, saturation 21.6	recipe crafting_shapeless×1 [pamhc2foodextended:figpieitem]
+item	pamhc2foodextended:figsmoothieitem	Fig Smoothie	nutrition 11, saturation 26.4	recipe crafting_shapeless×1 [pamhc2foodextended:figsmoothieitem]
+item	pamhc2foodextended:figyogurtitem	Fig Yogurt	nutrition 7, saturation 16.8	recipe crafting_shapeless×1 [pamhc2foodextended:figyogurtitem]
+item	pamhc2foodextended:firmtofuitem	Firm Tofu	nutrition 3, saturation 7.2	recipe crafting_shapeless×1 [pamhc2foodextended:firmtofuitem]	10: pamhc2foodcore:meatloafitem, pamhc2foodextended:misosoupitem (+8)
+item	pamhc2foodextended:fishcakesitem	Fish Cakes	nutrition 12, saturation 28.8	recipe crafting_shapeless×1 [pamhc2foodextended:fishcakesitem]
+item	pamhc2foodextended:fishdinneritem	Fish Dinner	nutrition 11, saturation 26.4	recipe crafting_shapeless×1 [pamhc2foodextended:fishdinneritem]
+item	pamhc2foodextended:fishfingersandcustarditem	Fish Fingers and Custard	nutrition 15, saturation 36	recipe crafting_shapeless×1 [pamhc2foodextended:fishfingersandcustarditem]
+item	pamhc2foodextended:fishlettucewrapitem	Fish Lettuce Wrap	nutrition 6, saturation 14.4	recipe crafting_shapeless×1 [pamhc2foodextended:fishlettucewrapitem]
+item	pamhc2foodextended:fishtacoitem	Fish Taco	nutrition 14, saturation 33.6	recipe crafting_shapeless×1 [pamhc2foodextended:fishtacoitem]
+item	pamhc2foodextended:fivespiceitem	Five Spice	nutrition 6, saturation 14.4	recipe crafting_shapeless×1 [pamhc2foodextended:fivespiceitem]	1: pamhc2foodextended:charsiuitem
+item	pamhc2foodextended:footlongitem	Footlong	nutrition 18, saturation 43.2	recipe crafting_shapeless×1 [pamhc2foodextended:footlongitem]
+item	pamhc2foodextended:fortunecookieitem	Fortune Cookie	nutrition 6, saturation 14.4	recipe crafting_shapeless×1 [pamhc2foodextended:fortunecookieitem]
+item	pamhc2foodextended:frenchtoastitem	French Toast	nutrition 12, saturation 28.8	recipe crafting_shapeless×1 [pamhc2foodextended:frenchtoastitem]
+item	pamhc2foodextended:friedbolognasandwichitem	Fried Bologna Sandwich	nutrition 23, saturation 55.2	recipe crafting_shapeless×1 [pamhc2foodextended:friedbolognasandwichitem]
+item	pamhc2foodextended:friedfeastitem	Fried Feast	nutrition 39, saturation 93.6	recipe crafting_shapeless×1 [pamhc2foodextended:friedfeastitem]
+item	pamhc2foodextended:friedgreentomatoesitem	Fried Green Tomatoes	nutrition 10, saturation 24	recipe crafting_shapeless×1 [pamhc2foodextended:friedgreentomatoesitem]
+item	pamhc2foodextended:friedonionsitem	Fried Onions	nutrition 5, saturation 12	recipe crafting_shapeless×1 [pamhc2foodextended:friedonionsitem]	2: pamhc2foodextended:gourmetporkburgeritem, pamhc2foodextended:onionhamburgeritem
+item	pamhc2foodextended:friedpecanokraitem	Fried Pecan Okra	nutrition 9, saturation 21.6	recipe crafting_shapeless×1 [pamhc2foodextended:friedpecanokraitem]
+item	pamhc2foodextended:friedriceitem	Fried Rice	nutrition 11, saturation 26.4	recipe crafting_shapeless×1 [pamhc2foodextended:friedriceitem]
+item	pamhc2foodextended:frosteddonutitem	Frosted Donut	nutrition 13, saturation 31.2	recipe crafting_shapeless×1 [pamhc2foodextended:frosteddonutitem]
+item	pamhc2foodextended:fruitcakeitem	Fruitcake	nutrition 28, saturation 67.2	recipe crafting_shapeless×1 [pamhc2foodextended:fruitcakeitem]
+item	pamhc2foodextended:fruitcreamfestivalbreaditem	Fruit Cream Festival Bread	nutrition 15, saturation 36	recipe crafting_shapeless×1 [pamhc2foodextended:fruitcreamfestivalbreaditem]
+item	pamhc2foodextended:futomakiitem	Futomaki	nutrition 14, saturation 33.6	recipe crafting_shapeless×1 [pamhc2foodextended:futomakiitem]
+item	pamhc2foodextended:garammasalaitem	Garamasala	nutrition 14, saturation 33.6	recipe crafting_shapeless×1 [pamhc2foodextended:garammasalaitem]	2: pamhc2foodextended:dhalitem, pamhc2foodextended:paneertikkamasalaitem
+item	pamhc2foodextended:gardensoupitem	Garden Soup	nutrition 12, saturation 28.8	recipe crafting_shapeless×1 [pamhc2foodextended:gardensoupitem]
+item	pamhc2foodextended:garlicbreaditem	Garlic Bread	nutrition 10, saturation 24	recipe crafting_shapeless×1 [pamhc2foodextended:garlicbreaditem]	1: pamhc2foodextended:spaghettidinneritem
+item	pamhc2foodextended:garlicchickenitem	Garlic Chicken	nutrition 8, saturation 19.2	recipe crafting_shapeless×1 [pamhc2foodextended:garlicchickenitem]
+item	pamhc2foodextended:garlicmashedpotatoesitem	Garlic Mashed Potatoes	nutrition 12, saturation 28.8	recipe crafting_shapeless×1 [pamhc2foodextended:garlicmashedpotatoesitem]
+item	pamhc2foodextended:garlicsteakitem	Garlic Steak	nutrition 9, saturation 21.6	recipe crafting_shapeless×1 [pamhc2foodextended:garlicsteakitem]
+item	pamhc2foodextended:generaltsochickenitem	General Tso's Chicken	nutrition 13, saturation 31.2	recipe crafting_shapeless×1 [pamhc2foodextended:generaltsochickenitem]
+item	pamhc2foodextended:gherkinitem	Gherkin	nutrition 12, saturation 28.8	recipe crafting_shapeless×1 [pamhc2foodextended:gherkinitem]
+item	pamhc2foodextended:gingerchickenitem	Ginger Chicken	nutrition 11, saturation 26.4	recipe crafting_shapeless×1 [pamhc2foodextended:gingerchickenitem]
+item	pamhc2foodextended:gingeredrhubarbtartitem	Ginger Rhubarb	nutrition 9, saturation 21.6	recipe crafting_shapeless×1 [pamhc2foodextended:gingeredrhubarbtartitem]
+item	pamhc2foodextended:gingersnapsitem	Ginger Snaps	nutrition 5, saturation 12	recipe crafting_shapeless×1 [pamhc2foodextended:gingersnapsitem]
+item	pamhc2foodextended:gingersodaitem	Ginger Soda	nutrition 5, saturation 12	recipe crafting_shapeless×1 [pamhc2foodextended:gingersodaitem]	6: pamhc2foodextended:chickentendersmealitem, pamhc2foodextended:cookoutmealitem (+4)
+item	pamhc2foodextended:gooseberryjellyitem	Gooseberry Jelly	nutrition 4, saturation 9.6	recipe crafting_shapeless×1 [pamhc2foodextended:gooseberryjellyitem]	3: pamhc2foodextended:gooseberryjellysandwichitem, pamhc2foodextended:gooseberryjellytoastitem (+1)
+item	pamhc2foodextended:gooseberryjellysandwichitem	Gooseberry Jelly Sandwich	nutrition 12, saturation 28.8	recipe crafting_shapeless×1 [pamhc2foodextended:gooseberryjellysandwichitem]
+item	pamhc2foodextended:gooseberryjellytoastitem	Gooseberry Jelly Toast	nutrition 10, saturation 24	recipe crafting_shapeless×1 [pamhc2foodextended:gooseberryjellytoastitem]
+item	pamhc2foodextended:gooseberryjuiceitem	Gooseberry Juice	nutrition 5, saturation 12	recipe crafting_shapeless×1 [pamhc2foodextended:gooseberryjuiceitem]	2: pamhc2foodextended:berryvinaigrettesaladitem, pamhc2foodextended:fruitcakeitem
+item	pamhc2foodextended:gooseberrypieitem	Gooseberry Pie	nutrition 7, saturation 16.8	recipe crafting_shapeless×1 [pamhc2foodextended:gooseberrypieitem]
+item	pamhc2foodextended:gooseberrysmoothieitem	Gooseberry Smoothie	nutrition 7, saturation 16.8	recipe crafting_shapeless×1 [pamhc2foodextended:gooseberrysmoothieitem]
+item	pamhc2foodextended:gooseberryyogurtitem	Gooseberry Yogurt	nutrition 5, saturation 12	recipe crafting_shapeless×1 [pamhc2foodextended:gooseberryyogurtitem]
+item	pamhc2foodextended:gourmetbeefburgeritem	Gourmet Beef Burger	nutrition 44, saturation 106	recipe crafting_shapeless×1 [pamhc2foodextended:gourmetbeefburgeritem]
+item	pamhc2foodextended:gourmetbeefpattyitem	Gourmet Beef Patty	nutrition 12, saturation 28.8	recipe crafting_shapeless×1 [pamhc2foodextended:gourmetbeefpattyitem]	1: pamhc2foodextended:gourmetbeefburgeritem
+item	pamhc2foodextended:gourmetmuttonburgeritem	Gourmet Mutton Burger	nutrition 40, saturation 96	recipe crafting_shapeless×1 [pamhc2foodextended:gourmetmuttonburgeritem]
+item	pamhc2foodextended:gourmetmuttonpattyitem	Gourmet Mutton Patty	nutrition 11, saturation 26.4	recipe crafting_shapeless×1 [pamhc2foodextended:gourmetmuttonpattyitem]	1: pamhc2foodextended:gourmetmuttonburgeritem
+item	pamhc2foodextended:gourmetporkburgeritem	Gourmet Pork Burger	nutrition 42, saturation 101	recipe crafting_shapeless×1 [pamhc2foodextended:gourmetporkburgeritem]
+item	pamhc2foodextended:gourmetporkpattyitem	Gourmet Pork Patty	nutrition 12, saturation 28.8	recipe crafting_shapeless×1 [pamhc2foodextended:gourmetporkpattyitem]	1: pamhc2foodextended:gourmetporkburgeritem
+item	pamhc2foodextended:grandmasmacaronicasseroleitem	Grandma's Macaroni Casserole	nutrition 19, saturation 45.6	recipe crafting_shapeless×1 [pamhc2foodextended:grandmasmacaronicasseroleitem]
+item	pamhc2foodextended:grapefruitjellyitem	Grapefruit Jelly	nutrition 6, saturation 14.4	recipe crafting_shapeless×1 [pamhc2foodextended:grapefruitjellyitem]	3: pamhc2foodextended:grapefruitjellysandwichitem, pamhc2foodextended:grapefruitjellytoastitem (+1)
+item	pamhc2foodextended:grapefruitjellysandwichitem	Grapefruit Jelly Sandwich	nutrition 14, saturation 33.6	recipe crafting_shapeless×1 [pamhc2foodextended:grapefruitjellysandwichitem]
+item	pamhc2foodextended:grapefruitjellytoastitem	Grapefruit Jelly Toast	nutrition 12, saturation 28.8	recipe crafting_shapeless×1 [pamhc2foodextended:grapefruitjellytoastitem]
+item	pamhc2foodextended:grapefruitjuiceitem	Grapefruit Juice	nutrition 9, saturation 21.6	recipe crafting_shapeless×1 [pamhc2foodextended:grapefruitjuiceitem]	2: pamhc2foodextended:berryvinaigrettesaladitem, pamhc2foodextended:fruitcakeitem
+item	pamhc2foodextended:grapefruitpieitem	Grapefruit Pie	nutrition 9, saturation 21.6	recipe crafting_shapeless×1 [pamhc2foodextended:grapefruitpieitem]
+item	pamhc2foodextended:grapefruitsmoothieitem	Grapefruit Smoothie	nutrition 11, saturation 26.4	recipe crafting_shapeless×1 [pamhc2foodextended:grapefruitsmoothieitem]
+item	pamhc2foodextended:grapefruitsodaitem	Grapefruit Soda	nutrition 8, saturation 19.2	recipe crafting_shapeless×1 [pamhc2foodextended:grapefruitsodaitem]	6: pamhc2foodextended:chickentendersmealitem, pamhc2foodextended:cookoutmealitem (+4)
+item	pamhc2foodextended:grapefruityogurtitem	Grapefruit Yogurt	nutrition 7, saturation 16.8	recipe crafting_shapeless×1 [pamhc2foodextended:grapefruityogurtitem]
+item	pamhc2foodextended:grapejellyitem	Grape Jelly	nutrition 4, saturation 9.6	recipe crafting_shapeless×1 [pamhc2foodextended:grapejellyitem]	3: pamhc2foodextended:grapejellysandwichitem, pamhc2foodextended:grapejellytoastitem (+1)
+item	pamhc2foodextended:grapejellysandwichitem	Grape Jelly Sandwich	nutrition 12, saturation 28.8	recipe crafting_shapeless×1 [pamhc2foodextended:grapejellysandwichitem]
+item	pamhc2foodextended:grapejellytoastitem	Grape Jelly Toast	nutrition 10, saturation 24	recipe crafting_shapeless×1 [pamhc2foodextended:grapejellytoastitem]
+item	pamhc2foodextended:grapejuiceitem	Grape Juice	nutrition 5, saturation 12	recipe crafting_shapeless×1 [pamhc2foodextended:grapejuiceitem]	2: pamhc2foodextended:berryvinaigrettesaladitem, pamhc2foodextended:fruitcakeitem
+item	pamhc2foodextended:grapepieitem	Grape Pie	nutrition 7, saturation 16.8	recipe crafting_shapeless×1 [pamhc2foodextended:grapepieitem]
+item	pamhc2foodextended:grapesmoothieitem	Grape Smoothie	nutrition 7, saturation 16.8	recipe crafting_shapeless×1 [pamhc2foodextended:grapesmoothieitem]
+item	pamhc2foodextended:grapesodaitem	Grape Soda	nutrition 6, saturation 14.4	recipe crafting_shapeless×1 [pamhc2foodextended:grapesodaitem]	6: pamhc2foodextended:chickentendersmealitem, pamhc2foodextended:cookoutmealitem (+4)
+item	pamhc2foodextended:grapeyogurtitem	Grape Yogurt	nutrition 5, saturation 12	recipe crafting_shapeless×1 [pamhc2foodextended:grapeyogurtitem]
+item	pamhc2foodextended:gravyitem	Gravy	nutrition 8, saturation 19.2	recipe crafting_shapeless×1 [pamhc2foodextended:gravyitem]	2: pamhc2foodextended:biscuitsandgravyitem, pamhc2foodextended:poutineitem
+item	pamhc2foodextended:greenbeancasseroleitem	Green Bean Casserole	nutrition 6, saturation 14.4	recipe crafting_shapeless×1 [pamhc2foodextended:greenbeancasseroleitem]
+item	pamhc2foodextended:greeneggsandhamitem	Green Eggs and Ham	nutrition 7, saturation 16.8	recipe crafting_shapeless×1 [pamhc2foodextended:greeneggsandhamitem]
+item	pamhc2foodextended:greengrapejellyitem	Green Grape Jelly	nutrition 4, saturation 9.6	recipe crafting_shapeless×1 [pamhc2foodextended:greengrapejellyitem]	3: pamhc2foodextended:greengrapejellysandwichitem, pamhc2foodextended:greengrapejellytoastitem (+1)
+item	pamhc2foodextended:greengrapejellysandwichitem	Green Grape Jelly Sandwich	nutrition 12, saturation 28.8	recipe crafting_shapeless×1 [pamhc2foodextended:greengrapejellysandwichitem]
+item	pamhc2foodextended:greengrapejellytoastitem	Green Grape Jelly Toast	nutrition 10, saturation 24	recipe crafting_shapeless×1 [pamhc2foodextended:greengrapejellytoastitem]
+item	pamhc2foodextended:greengrapejuiceitem	Green Grape Juice	nutrition 5, saturation 12	recipe crafting_shapeless×1 [pamhc2foodextended:greengrapejuiceitem]	2: pamhc2foodextended:berryvinaigrettesaladitem, pamhc2foodextended:fruitcakeitem
+item	pamhc2foodextended:greengrapepieitem	Green Grape Pie	nutrition 7, saturation 16.8	recipe crafting_shapeless×1 [pamhc2foodextended:greengrapepieitem]
+item	pamhc2foodextended:greengrapesmoothieitem	Green Grape Smoothie	nutrition 7, saturation 16.8	recipe crafting_shapeless×1 [pamhc2foodextended:greengrapesmoothieitem]
+item	pamhc2foodextended:greengrapeyogurtitem	Green Grape Yogurt	nutrition 5, saturation 12	recipe crafting_shapeless×1 [pamhc2foodextended:greengrapeyogurtitem]
+item	pamhc2foodextended:greenteaitem	Green Tea	nutrition 3, saturation 7.2	recipe crafting_shapeless×1 [pamhc2foodextended:greenteaitem]
+item	pamhc2foodextended:grilledcheesevegemitetoastitem	Grilled Cheese Vegemite Toast	nutrition 20, saturation 48	recipe crafting_shapeless×1 [pamhc2foodextended:grilledcheesevegemitetoastitem]
+item	pamhc2foodextended:grilledskewersitem	Grilled Skewers	nutrition 9, saturation 21.6	recipe crafting_shapeless×1 [pamhc2foodextended:grilledskewersitem]
+item	pamhc2foodextended:gritsitem	Grits	nutrition 9, saturation 21.6	recipe crafting_shapeless×1 [pamhc2foodextended:gritsitem]	1: pamhc2foodextended:southernstylebreakfastitem
+item	pamhc2foodextended:groiledcheesesandwichitem	Groiled Cheese Sandwich	nutrition 18, saturation 43.2	recipe crafting_shapeless×1 [pamhc2foodextended:groiledcheesesandwichitem]
+item	pamhc2foodextended:groundcinnamonitem	Ground Cinnamon	nutrition 2, saturation 4.8	recipe crafting_shapeless×1 [pamhc2foodextended:groundcinnamonitem]	23: pamhc2foodextended:baklavaitem, pamhc2foodextended:chaiteaitem (+21)
+item	pamhc2foodextended:groundnutmegitem	Ground Nutmeg	nutrition 18, saturation 43.2	recipe crafting_shapeless×1 [pamhc2foodextended:groundnutmegitem]	7: pamhc2foodextended:custarditem, pamhc2foodextended:eggnogitem (+5)
+item	pamhc2foodextended:guacamoleitem	Guacamole	nutrition 13, saturation 31.2	recipe crafting_shapeless×1 [pamhc2foodextended:guacamoleitem]
+item	pamhc2foodextended:guavajellyitem	Guava Jelly	nutrition 6, saturation 14.4	recipe crafting_shapeless×1 [pamhc2foodextended:guavajellyitem]	3: pamhc2foodextended:guavajellysandwichitem, pamhc2foodextended:guavajellytoastitem (+1)
+item	pamhc2foodextended:guavajellysandwichitem	Guava Jelly Sandwich	nutrition 14, saturation 33.6	recipe crafting_shapeless×1 [pamhc2foodextended:guavajellysandwichitem]
+item	pamhc2foodextended:guavajellytoastitem	Guava Jelly Toast	nutrition 12, saturation 28.8	recipe crafting_shapeless×1 [pamhc2foodextended:guavajellytoastitem]
+item	pamhc2foodextended:guavajuiceitem	Guava Juice	nutrition 9, saturation 21.6	recipe crafting_shapeless×1 [pamhc2foodextended:guavajuiceitem]	2: pamhc2foodextended:berryvinaigrettesaladitem, pamhc2foodextended:fruitcakeitem
+item	pamhc2foodextended:guavapieitem	Guava Pie	nutrition 9, saturation 21.6	recipe crafting_shapeless×1 [pamhc2foodextended:guavapieitem]
+item	pamhc2foodextended:guavasmoothieitem	Guava Smoothie	nutrition 11, saturation 26.4	recipe crafting_shapeless×1 [pamhc2foodextended:guavasmoothieitem]
+item	pamhc2foodextended:guavayogurtitem	Guava Yogurt	nutrition 7, saturation 16.8	recipe crafting_shapeless×1 [pamhc2foodextended:guavayogurtitem]
+item	pamhc2foodextended:guisoitem	Guiso	nutrition 17, saturation 40.8	recipe crafting_shapeless×1 [pamhc2foodextended:guisoitem]
+item	pamhc2foodextended:gyudonitem	Gyudon	nutrition 8, saturation 19.2	recipe crafting_shapeless×1 [pamhc2foodextended:gyudonitem]
+item	pamhc2foodextended:haggisitem	Haggis	nutrition 15, saturation 36	recipe crafting_shapeless×1 [pamhc2foodextended:haggisitem]
+item	pamhc2foodextended:hamandcheesesandwichitem	Ham and Cheese Sandwich	nutrition 13, saturation 31.2	recipe crafting_shapeless×1 [pamhc2foodextended:hamandcheesesandwichitem]
+item	pamhc2foodextended:hamandpineapplepizzaitem	Ham and Pinapple Pizza	nutrition 17, saturation 40.8	recipe crafting_shapeless×1 [pamhc2foodextended:hamandpineapplepizzaitem]	1: pamhc2foodextended:pizzasliceitem_hamandpineapplepizzaitem
+item	pamhc2foodextended:hamsweetpicklesandwichitem	Ham Sweet Pickle Sandwich	nutrition 22, saturation 52.8	recipe crafting_shapeless×1 [pamhc2foodextended:hamsweetpicklesandwichitem]
+item	pamhc2foodextended:hashitem	Hash	nutrition 11, saturation 26.4	recipe crafting_shapeless×1 [pamhc2foodextended:hashitem]
+item	pamhc2foodextended:hazelnutbutteritem	Hazelnut Butter	nutrition 2, saturation 4.8	recipe crafting_shapeless×1 [pamhc2foodextended:hazelnutbutteritem]	54: pamhc2foodextended:applejellysandwichitem, pamhc2foodextended:apricotjellysandwichitem (+52)
+item	pamhc2foodextended:hazelnutchocolateitem	Hazelnut Chocolate	nutrition 4, saturation 9.6	recipe crafting_shapeless×1 [pamhc2foodextended:hazelnutchocolateitem]
+item	pamhc2foodextended:hazelnutcoffeeitem	Hazenut Coffee	nutrition 3, saturation 7.2	recipe crafting_shapeless×1 [pamhc2foodextended:hazelnutcoffeeitem]
+item	pamhc2foodextended:heartybreakfastitem	Hearty Breakfast	nutrition 24, saturation 57.6	recipe crafting_shapeless×1 [pamhc2foodextended:heartybreakfastitem]
+item	pamhc2foodextended:herbbutterparsnipsitem	Herb Butter Parsnips	nutrition 6, saturation 14.4	recipe crafting_shapeless×1 [pamhc2foodextended:herbbutterparsnipsitem]
+item	pamhc2foodextended:herbcheeseballitem	Herb Cheese Ball	nutrition 6, saturation 14.4	recipe crafting_shapeless×1 [pamhc2foodextended:herbcheeseballitem]
+item	pamhc2foodextended:hoisinsauceitem	Hoisin Sauce	nutrition 6, saturation 14.4	recipe crafting_shapeless×1 [pamhc2foodextended:hoisinsauceitem]	16: pamhc2foodcore:baconcheeseburgeritem, pamhc2foodcore:basiccheeseburgeritem (+14)
+item	pamhc2foodextended:holidaycakeitem	Holiday Cake	nutrition 12, saturation 28.8	recipe crafting_shapeless×1 [pamhc2foodextended:holidaycakeitem]
+item	pamhc2foodextended:homestylelunchitem	Homestyle Lunch	nutrition 23, saturation 55.2	recipe crafting_shapeless×1 [pamhc2foodextended:homestylelunchitem]
+item	pamhc2foodextended:honeybunitem	Honey Bun	nutrition 15, saturation 36	recipe crafting_shapeless×1 [pamhc2foodextended:honeybunitem]
+item	pamhc2foodextended:honeycombchocolatebaritem	Honeycomb Chocolate Bar	nutrition 9, saturation 21.6	recipe crafting_shapeless×1 [pamhc2foodextended:honeycombchocolatebaritem]
+item	pamhc2foodextended:honeyglazedcarrotsitem	Honey Glazed Carrots	nutrition 14, saturation 33.6	recipe crafting_shapeless×1 [pamhc2foodextended:honeyglazedcarrotsitem]
+item	pamhc2foodextended:honeyglazedhamitem	Honey Glazed Ham	nutrition 12, saturation 28.8
+item	pamhc2foodextended:honeylemonlambitem	Honey Lemon Lamb	nutrition 12, saturation 28.8	recipe crafting_shapeless×1 [pamhc2foodextended:honeylemonlambitem]
+item	pamhc2foodextended:honeysandwichitem	Honey Sanwhich	nutrition 14, saturation 33.6	recipe crafting_shapeless×1 [pamhc2foodextended:honeysandwichitem]
+item	pamhc2foodextended:honeysoyribsitem	Honey Soy Ribs	nutrition 17, saturation 40.8	recipe crafting_shapeless×1 [pamhc2foodextended:honeysoyribsitem]
+item	pamhc2foodextended:hotandsoursoupitem	Hot and Sour Soup	nutrition 17, saturation 40.8	recipe crafting_shapeless×1 [pamhc2foodextended:hotandsoursoupitem]
+item	pamhc2foodextended:hotdishcasseroleitem	Hotdish Casserole	nutrition 20, saturation 48	recipe crafting_shapeless×1 [pamhc2foodextended:hotdishcasseroleitem]
+item	pamhc2foodextended:hotsauceitem	Hot Sauce		recipe crafting_shapeless×1 [pamhc2foodextended:hotsauceitem]	15: pamhc2foodcore:baconcheeseburgeritem, pamhc2foodcore:basiccheeseburgeritem (+13)
+item	pamhc2foodextended:hotwingsitem	Hot Wings	nutrition 7, saturation 16.8	recipe crafting_shapeless×1 [pamhc2foodextended:hotwingsitem]
+item	pamhc2foodextended:huckleberryjellyitem	Huckleberry Jelly	nutrition 4, saturation 9.6	recipe crafting_shapeless×1 [pamhc2foodextended:huckleberryjellyitem]	3: pamhc2foodextended:huckleberryjellysandwichitem, pamhc2foodextended:huckleberryjellytoastitem (+1)
+item	pamhc2foodextended:huckleberryjellysandwichitem	Huckleberry Jelly Sandwich	nutrition 12, saturation 28.8	recipe crafting_shapeless×1 [pamhc2foodextended:huckleberryjellysandwichitem]
+item	pamhc2foodextended:huckleberryjellytoastitem	Huckleberry Jelly Toast	nutrition 10, saturation 24	recipe crafting_shapeless×1 [pamhc2foodextended:huckleberryjellytoastitem]
+item	pamhc2foodextended:huckleberryjuiceitem	Huckleberry Juice	nutrition 5, saturation 12	recipe crafting_shapeless×1 [pamhc2foodextended:huckleberryjuiceitem]	2: pamhc2foodextended:berryvinaigrettesaladitem, pamhc2foodextended:fruitcakeitem
+item	pamhc2foodextended:huckleberrypieitem	Huckleberry Pie	nutrition 7, saturation 16.8	recipe crafting_shapeless×1 [pamhc2foodextended:huckleberrypieitem]
+item	pamhc2foodextended:huckleberrysmoothieitem	Huckleberry Smoothie	nutrition 7, saturation 16.8	recipe crafting_shapeless×1 [pamhc2foodextended:huckleberrysmoothieitem]
+item	pamhc2foodextended:huckleberryyogurtitem	Huckleberry Yogurt	nutrition 5, saturation 12	recipe crafting_shapeless×1 [pamhc2foodextended:huckleberryyogurtitem]
+item	pamhc2foodextended:hummusitem	Hummus	nutrition 8, saturation 19.2	recipe crafting_shapeless×1 [pamhc2foodextended:hummusitem]
+item	pamhc2foodextended:hushpuppiesitem	Hush Puppies	nutrition 8, saturation 19.2	recipe crafting_shapeless×1 [pamhc2foodextended:hushpuppiesitem]
+item	pamhc2foodextended:imagawayakiitem	Imagawayaki	nutrition 9, saturation 21.6	recipe crafting_shapeless×1 [pamhc2foodextended:imagawayakiitem]
+item	pamhc2foodextended:imitationcrabsticksitem	Imitation Crab Sticks	nutrition 7, saturation 16.8	recipe crafting_shapeless×1 [pamhc2foodextended:imitationcrabsticksitem]
+item	pamhc2foodextended:jackfruitjellyitem	Jackfruit Jelly	nutrition 6, saturation 14.4	recipe crafting_shapeless×1 [pamhc2foodextended:jackfruitjellyitem]	3: pamhc2foodextended:jackfruitjellysandwichitem, pamhc2foodextended:jackfruitjellytoastitem (+1)
+item	pamhc2foodextended:jackfruitjellysandwichitem	Jackfruit Jelly Sandwich	nutrition 14, saturation 33.6	recipe crafting_shapeless×1 [pamhc2foodextended:jackfruitjellysandwichitem]
+item	pamhc2foodextended:jackfruitjellytoastitem	Jackfruit Jelly Toast	nutrition 12, saturation 28.8	recipe crafting_shapeless×1 [pamhc2foodextended:jackfruitjellytoastitem]
+item	pamhc2foodextended:jackfruitjuiceitem	Jackfruit Juice	nutrition 9, saturation 21.6	recipe crafting_shapeless×1 [pamhc2foodextended:jackfruitjuiceitem]	2: pamhc2foodextended:berryvinaigrettesaladitem, pamhc2foodextended:fruitcakeitem
+item	pamhc2foodextended:jackfruitpieitem	Jackfruit Pie	nutrition 9, saturation 21.6	recipe crafting_shapeless×1 [pamhc2foodextended:jackfruitpieitem]
+item	pamhc2foodextended:jackfruitsmoothieitem	Jackfruit Smoothie	nutrition 11, saturation 26.4	recipe crafting_shapeless×1 [pamhc2foodextended:jackfruitsmoothieitem]
+item	pamhc2foodextended:jackfruityogurtitem	Jackfruit Yogurt	nutrition 7, saturation 16.8	recipe crafting_shapeless×1 [pamhc2foodextended:jackfruityogurtitem]
+item	pamhc2foodextended:jalapenoburgeritem	Jalapeno Burger	nutrition 17, saturation 40.8	recipe crafting_shapeless×1 [pamhc2foodextended:jalapenoburgeritem]
+item	pamhc2foodextended:jambalayaitem	Jambalaya	nutrition 24, saturation 57.6	recipe crafting_shapeless×1 [pamhc2foodextended:jambalayaitem]
+item	pamhc2foodextended:jellyrollitem	Jelly Roll	nutrition 11, saturation 26.4	recipe crafting_shapeless×1 [pamhc2foodextended:jellyrollitem]
+item	pamhc2foodextended:juniperberryjellyitem	Juniperberry Jelly	nutrition 4, saturation 9.6	recipe crafting_shapeless×1 [pamhc2foodextended:juniperberryjellyitem]	3: pamhc2foodextended:jellyrollitem, pamhc2foodextended:juniperberryjellysandwichitem (+1)
+item	pamhc2foodextended:juniperberryjellysandwichitem	Juniperberry Jelly Sandwich	nutrition 12, saturation 28.8	recipe crafting_shapeless×1 [pamhc2foodextended:juniperberryjellysandwichitem]
+item	pamhc2foodextended:juniperberryjellytoastitem	Juniperberry Jelly Toast	nutrition 10, saturation 24	recipe crafting_shapeless×1 [pamhc2foodextended:juniperberryjellytoastitem]
+item	pamhc2foodextended:juniperberryjuiceitem	Juniperberry Juice	nutrition 5, saturation 12	recipe crafting_shapeless×1 [pamhc2foodextended:juniperberryjuiceitem]	2: pamhc2foodextended:berryvinaigrettesaladitem, pamhc2foodextended:fruitcakeitem
+item	pamhc2foodextended:juniperberrypieitem	Juniperberry Pie	nutrition 7, saturation 16.8	recipe crafting_shapeless×1 [pamhc2foodextended:juniperberrypieitem]
+item	pamhc2foodextended:juniperberrysmoothieitem	Juniperberry Smoothie	nutrition 7, saturation 16.8	recipe crafting_shapeless×1 [pamhc2foodextended:juniperberrysmoothieitem]
+item	pamhc2foodextended:juniperberryyogurtitem	Juniperberry Yogurt	nutrition 5, saturation 12	recipe crafting_shapeless×1 [pamhc2foodextended:juniperberryyogurtitem]
+item	pamhc2foodextended:kalechipsitem	Kale Chips	nutrition 4, saturation 9.6	recipe crafting_shapeless×1 [pamhc2foodextended:kalechipsitem]
+item	pamhc2foodextended:ketchupitem	Ketchup		recipe crafting_shapeless×1 [pamhc2foodextended:ketchupitem]	20: pamhc2foodcore:baconcheeseburgeritem, pamhc2foodcore:basiccheeseburgeritem (+18)
+item	pamhc2foodextended:keylimepieitem	Key Lime Pie	nutrition 13, saturation 31.2	recipe crafting_shapeless×1 [pamhc2foodextended:keylimepieitem]
+item	pamhc2foodextended:kimchiitem	Kimchi	nutrition 12, saturation 28.8	recipe crafting_shapeless×1 [pamhc2foodextended:kimchiitem]	1: pamhc2foodextended:koreandinneritem
+item	pamhc2foodextended:kiwijellyitem	Kiwi Jelly	nutrition 4, saturation 9.6	recipe crafting_shapeless×1 [pamhc2foodextended:kiwijellyitem]	3: pamhc2foodextended:jellyrollitem, pamhc2foodextended:kiwijellysandwichitem (+1)
+item	pamhc2foodextended:kiwijellysandwichitem	Kiwi Jelly Sandwich	nutrition 12, saturation 28.8	recipe crafting_shapeless×1 [pamhc2foodextended:kiwijellysandwichitem]
+item	pamhc2foodextended:kiwijellytoastitem	Kiwi Jelly Toast	nutrition 10, saturation 24	recipe crafting_shapeless×1 [pamhc2foodextended:kiwijellytoastitem]
+item	pamhc2foodextended:kiwijuiceitem	Kiwi Juice	nutrition 5, saturation 12	recipe crafting_shapeless×1 [pamhc2foodextended:kiwijuiceitem]	2: pamhc2foodextended:berryvinaigrettesaladitem, pamhc2foodextended:fruitcakeitem
+item	pamhc2foodextended:kiwipieitem	Kiwi Pie	nutrition 7, saturation 16.8	recipe crafting_shapeless×1 [pamhc2foodextended:kiwipieitem]
+item	pamhc2foodextended:kiwismoothieitem	Kiwi Smoothie	nutrition 7, saturation 16.8	recipe crafting_shapeless×1 [pamhc2foodextended:kiwismoothieitem]
+item	pamhc2foodextended:kiwiyogurtitem	Kiwi Yogurt	nutrition 5, saturation 12	recipe crafting_shapeless×1 [pamhc2foodextended:kiwiyogurtitem]
+item	pamhc2foodextended:kohlundpinkelitem	Kohl und Pinkel	nutrition 23, saturation 55.2	recipe crafting_shapeless×1 [pamhc2foodextended:kohlundpinkelitem]
+item	pamhc2foodextended:koreandinneritem	Korean Dinner	nutrition 40, saturation 96	recipe crafting_shapeless×1 [pamhc2foodextended:koreandinneritem]
+item	pamhc2foodextended:kungpaochickenitem	Kungpao Chicken	nutrition 15, saturation 36	recipe crafting_shapeless×1 [pamhc2foodextended:kungpaochickenitem]
+item	pamhc2foodextended:lambbarleysoupitem	Lamb Barley Soup	nutrition 13, saturation 31.2	recipe crafting_shapeless×1 [pamhc2foodextended:lambbarleysoupitem]
+item	pamhc2foodextended:lambkebabitem	Lamb Kebab	nutrition 8, saturation 19.2	recipe crafting_shapeless×1 [pamhc2foodextended:lambkebabitem]	1: pamhc2foodextended:saucedlambkebabitem
+item	pamhc2foodextended:lambwithmintsauceitem	Lamb with Mint Sauce	nutrition 10, saturation 24	recipe crafting_shapeless×1 [pamhc2foodextended:lambwithmintsauceitem]
+item	pamhc2foodextended:lamingtonitem	Lamington	nutrition 10, saturation 24	recipe crafting_shapeless×1 [pamhc2foodextended:lamingtonitem]
+item	pamhc2foodextended:lasagnaitem	Lasagna	nutrition 14, saturation 33.6	recipe crafting_shapeless×1 [pamhc2foodextended:lasagnaitem]
+item	pamhc2foodextended:lavendershortbreaditem	Lavender Shortbread	nutrition 5, saturation 12	recipe crafting_shapeless×1 [pamhc2foodextended:lavendershortbreaditem]
+item	pamhc2foodextended:leafychickensandwichitem	Leafy Chicken Sandwich	nutrition 16, saturation 38.4	recipe crafting_shapeless×1 [pamhc2foodextended:leafychickensandwichitem]
+item	pamhc2foodextended:leafyfishsandwichitem	Leafy Fish Sandwich	nutrition 16, saturation 38.4	recipe crafting_shapeless×1 [pamhc2foodextended:leafyfishsandwichitem]
+item	pamhc2foodextended:leekbaconsoupitem	Leek Bacon Soup	nutrition 9, saturation 21.6	recipe crafting_shapeless×1 [pamhc2foodextended:leekbaconsoupitem]
+item	pamhc2foodextended:lemonaideitem	Lemonaide	nutrition 4, saturation 9.6	recipe crafting_shapeless×1 [pamhc2foodextended:lemonaideitem]
+item	pamhc2foodextended:lemonchickenitem	Lemon Chicken	nutrition 7, saturation 16.8	recipe crafting_shapeless×1 [pamhc2foodextended:lemonchickenitem]
+item	pamhc2foodextended:lemondrizzlecakeitem	Lemon Drizzle Cake	nutrition 10, saturation 24	recipe crafting_shapeless×1 [pamhc2foodextended:lemondrizzlecakeitem]
+item	pamhc2foodextended:lemonjellyitem	Lemon Jelly	nutrition 3, saturation 7.2	recipe crafting_shapeless×1 [pamhc2foodextended:lemonjellyitem]	3: pamhc2foodextended:jellyrollitem, pamhc2foodextended:lemonjellysandwichitem (+1)
+item	pamhc2foodextended:lemonjellysandwichitem	Lemon Jelly Sandwich	nutrition 11, saturation 26.4	recipe crafting_shapeless×1 [pamhc2foodextended:lemonjellysandwichitem]
+item	pamhc2foodextended:lemonjellytoastitem	Lemon Jelly Toast	nutrition 9, saturation 21.6	recipe crafting_shapeless×1 [pamhc2foodextended:lemonjellytoastitem]
+item	pamhc2foodextended:lemonjuiceitem	Lemon Juice	nutrition 3, saturation 7.2	recipe crafting_shapeless×1 [pamhc2foodextended:lemonjuiceitem]	2: pamhc2foodextended:berryvinaigrettesaladitem, pamhc2foodextended:fruitcakeitem
+item	pamhc2foodextended:lemonlimesodaitem	Lemon Lime Soda	nutrition 6, saturation 14.4	recipe crafting_shapeless×1 [pamhc2foodextended:lemonlimesodaitem]	6: pamhc2foodextended:chickentendersmealitem, pamhc2foodextended:cookoutmealitem (+4)
+item	pamhc2foodextended:lemonmeringueitem	Lemon Meringue	nutrition 13, saturation 31.2	recipe crafting_shapeless×1 [pamhc2foodextended:lemonmeringueitem]
+item	pamhc2foodextended:lemonpieitem	Lemon Pie	nutrition 6, saturation 14.4	recipe crafting_shapeless×1 [pamhc2foodextended:lemonpieitem]
+item	pamhc2foodextended:lemonsmoothieitem	Lemon Smoothie	nutrition 5, saturation 12	recipe crafting_shapeless×1 [pamhc2foodextended:lemonsmoothieitem]
+item	pamhc2foodextended:lemonyogurtitem	Lemon Yogurt	nutrition 4, saturation 9.6	recipe crafting_shapeless×1 [pamhc2foodextended:lemonyogurtitem]
+item	pamhc2foodextended:limejellyitem	Lime Jelly	nutrition 3, saturation 7.2	recipe crafting_shapeless×1 [pamhc2foodextended:limejellyitem]	3: pamhc2foodextended:jellyrollitem, pamhc2foodextended:limejellysandwichitem (+1)
+item	pamhc2foodextended:limejellysandwichitem	Lime Jelly Sandwich	nutrition 11, saturation 26.4	recipe crafting_shapeless×1 [pamhc2foodextended:limejellysandwichitem]
+item	pamhc2foodextended:limejellytoastitem	Lime Jelly Toast	nutrition 9, saturation 21.6	recipe crafting_shapeless×1 [pamhc2foodextended:limejellytoastitem]
+item	pamhc2foodextended:limejuiceitem	Lime Juice	nutrition 3, saturation 7.2	recipe crafting_shapeless×1 [pamhc2foodextended:limejuiceitem]	2: pamhc2foodextended:berryvinaigrettesaladitem, pamhc2foodextended:fruitcakeitem
+item	pamhc2foodextended:limepieitem	Lime Pie	nutrition 6, saturation 14.4	recipe crafting_shapeless×1 [pamhc2foodextended:limepieitem]
+item	pamhc2foodextended:limesmoothieitem	Lime Smoothie	nutrition 5, saturation 12	recipe crafting_shapeless×1 [pamhc2foodextended:limesmoothieitem]
+item	pamhc2foodextended:limeyogurtitem	Lime Yogurt	nutrition 4, saturation 9.6	recipe crafting_shapeless×1 [pamhc2foodextended:limeyogurtitem]
+item	pamhc2foodextended:liverandonionsitem	Liver and Onions	nutrition 9, saturation 21.6	recipe crafting_shapeless×1 [pamhc2foodextended:liverandonionsitem]
+item	pamhc2foodextended:loadedbakedpotatoitem	Loaded Baked Potato	nutrition 22, saturation 52.8	recipe crafting_shapeless×1 [pamhc2foodextended:loadedbakedpotatoitem]
+item	pamhc2foodextended:loxbagelsandwichitem	Lox Bagel Sandwich	nutrition 12, saturation 28.8	recipe crafting_shapeless×1 [pamhc2foodextended:loxbagelsandwichitem]
+item	pamhc2foodextended:lycheejellyitem	Lychee Jelly	nutrition 6, saturation 14.4	recipe crafting_shapeless×1 [pamhc2foodextended:lycheejellyitem]	3: pamhc2foodextended:jellyrollitem, pamhc2foodextended:lycheejellysandwichitem (+1)
+item	pamhc2foodextended:lycheejellysandwichitem	Lychee Jelly Sandwich	nutrition 14, saturation 33.6	recipe crafting_shapeless×1 [pamhc2foodextended:lycheejellysandwichitem]
+item	pamhc2foodextended:lycheejellytoastitem	Lychee Jelly Toast	nutrition 12, saturation 28.8	recipe crafting_shapeless×1 [pamhc2foodextended:lycheejellytoastitem]
+item	pamhc2foodextended:lycheejuiceitem	Lychee Juice	nutrition 9, saturation 21.6	recipe crafting_shapeless×1 [pamhc2foodextended:lycheejuiceitem]	2: pamhc2foodextended:berryvinaigrettesaladitem, pamhc2foodextended:fruitcakeitem
+item	pamhc2foodextended:lycheepieitem	Lychee Pie	nutrition 9, saturation 21.6	recipe crafting_shapeless×1 [pamhc2foodextended:lycheepieitem]
+item	pamhc2foodextended:lycheesmoothieitem	Lychee Smoothie	nutrition 11, saturation 26.4	recipe crafting_shapeless×1 [pamhc2foodextended:lycheesmoothieitem]
+item	pamhc2foodextended:lycheeyogurtitem	Lychee Yogurt	nutrition 7, saturation 16.8	recipe crafting_shapeless×1 [pamhc2foodextended:lycheeyogurtitem]
+item	pamhc2foodextended:mangochutneyitem	Mango Chutney	nutrition 9, saturation 21.6	recipe crafting_shapeless×1 [pamhc2foodextended:mangochutneyitem]	1: pamhc2foodextended:deluxechickencurryitem
+item	pamhc2foodextended:mangojellyitem	Mango Jelly	nutrition 6, saturation 14.4	recipe crafting_shapeless×1 [pamhc2foodextended:mangojellyitem]	3: pamhc2foodextended:jellyrollitem, pamhc2foodextended:mangojellysandwichitem (+1)
+item	pamhc2foodextended:mangojellysandwichitem	Mango Jelly Sandwich	nutrition 14, saturation 33.6	recipe crafting_shapeless×1 [pamhc2foodextended:mangojellysandwichitem]
+item	pamhc2foodextended:mangojellytoastitem	Mango Jelly Toast	nutrition 12, saturation 28.8	recipe crafting_shapeless×1 [pamhc2foodextended:mangojellytoastitem]
+item	pamhc2foodextended:mangojuiceitem	Mango Juice	nutrition 9, saturation 21.6	recipe crafting_shapeless×1 [pamhc2foodextended:mangojuiceitem]	2: pamhc2foodextended:berryvinaigrettesaladitem, pamhc2foodextended:fruitcakeitem
+item	pamhc2foodextended:mangopieitem	Mango Pie	nutrition 9, saturation 21.6	recipe crafting_shapeless×1 [pamhc2foodextended:mangopieitem]
+item	pamhc2foodextended:mangosmoothieitem	Mango Smoothie	nutrition 11, saturation 26.4	recipe crafting_shapeless×1 [pamhc2foodextended:mangosmoothieitem]
+item	pamhc2foodextended:mangoyogurtitem	Mango Yogurt	nutrition 7, saturation 16.8	recipe crafting_shapeless×1 [pamhc2foodextended:mangoyogurtitem]
+item	pamhc2foodextended:manjuuitem	Manjuu	nutrition 4, saturation 9.6	recipe crafting_shapeless×1 [pamhc2foodextended:manjuuitem]
+item	pamhc2foodextended:maplecandiedbaconitem	Maple Candied Bacon	nutrition 5, saturation 12	recipe crafting_shapeless×1 [pamhc2foodextended:maplecandiedbaconitem]
+item	pamhc2foodextended:mapleoatmealitem	Maple Oatmeal	nutrition 4, saturation 9.6	recipe crafting_shapeless×1 [pamhc2foodextended:mapleoatmealitem]
+item	pamhc2foodextended:maplesausageitem	Maple Sausage	nutrition 6, saturation 14.4	recipe crafting_shapeless×1 [pamhc2foodextended:maplesausageitem]	1: pamhc2foodextended:sausageinbreaditem
+item	pamhc2foodextended:maplesyruppancakesitem	Maple Syrup Pancakes	nutrition 11, saturation 26.4	recipe crafting_shapeless×1 [pamhc2foodextended:maplesyruppancakesitem]
+item	pamhc2foodextended:maplesyrupwafflesitem	Maple Syrup Waffles	nutrition 13, saturation 31.2	recipe crafting_shapeless×1 [pamhc2foodextended:maplesyrupwafflesitem]
+item	pamhc2foodextended:marzipanitem	Marzipan	nutrition 8, saturation 19.2	recipe crafting_shapeless×1 [pamhc2foodextended:marzipanitem]	1: pamhc2foodextended:battenbergitem
+item	pamhc2foodextended:mashedpotatoeschickenbiscuititem	Mashed Potatoes Chicken Biscuit	nutrition 21, saturation 50.4	recipe crafting_shapeless×1 [pamhc2foodextended:mashedpotatoeschickenbiscuititem]
+item	pamhc2foodextended:mashedsweetpotatoesitem	Mashed Sweet Potatoes	nutrition 5, saturation 12	recipe crafting_shapeless×1 [pamhc2foodextended:mashedsweetpotatoesitem]
+item	pamhc2foodextended:mcpamitem	McPam	nutrition 21, saturation 50.4	recipe crafting_shapeless×1 [pamhc2foodextended:mcpamitem]	1: pamhc2foodextended:delightedmealitem
+item	pamhc2foodextended:meatfeastpizzaitem	Meat Feast Pizza	nutrition 27, saturation 64.8	recipe crafting_shapeless×1 [pamhc2foodextended:meatfeastpizzaitem]	1: pamhc2foodextended:pizzasliceitem_meatfeastpizzaitem
+item	pamhc2foodextended:meatloafsandwichitem	Meatloaf Sandwich	nutrition 22, saturation 52.8	recipe crafting_shapeless×1 [pamhc2foodextended:meatloafsandwichitem]
+item	pamhc2foodextended:meatpieitem	Meat Pie	nutrition 16, saturation 38.4	recipe crafting_shapeless×1 [pamhc2foodextended:meatpieitem]
+item	pamhc2foodextended:meatystirfryitem	Meaty Stirfry	nutrition 12, saturation 28.8	recipe crafting_shapeless×1 [pamhc2foodextended:meatystirfryitem]
+item	pamhc2foodextended:meesuaitem	Meesua	nutrition 23, saturation 55.2	recipe crafting_shapeless×1 [pamhc2foodextended:meesuaitem]
+item	pamhc2foodextended:melonjellysandwichitem	Melon Jelly Sandwich	nutrition 12, saturation 28.8	recipe crafting_shapeless×1 [pamhc2foodextended:melonjellysandwichitem]
+item	pamhc2foodextended:meringuebombeitem	Meringue Bombe	nutrition 20, saturation 48	recipe crafting_shapeless×1 [pamhc2foodextended:meringuebombeitem]
+item	pamhc2foodextended:meringuebrownieitem	Meringue Brownie	nutrition 15, saturation 36
+item	pamhc2foodextended:meringuecookieitem	Meringue Cookie	nutrition 14, saturation 33.6	recipe crafting_shapeless×1 [pamhc2foodextended:meringuecookieitem]
+item	pamhc2foodextended:meringueitem	Meringue	nutrition 7, saturation 16.8	recipe crafting_shapeless×1 [pamhc2foodextended:meringueitem]	11: pamhc2foodextended:applesnowitem, pamhc2foodextended:bakedalaskaitem (+9)
+item	pamhc2foodextended:meringuerouladeitem	Meringue Roulade	nutrition 18, saturation 43.2	recipe crafting_shapeless×1 [pamhc2foodextended:meringuerouladeitem]
+item	pamhc2foodextended:merveilleuxitem	Merveilleux	nutrition 13, saturation 31.2	recipe crafting_shapeless×1 [pamhc2foodextended:merveilleuxitem]
+item	pamhc2foodextended:mettbrotchenitem	Mettbrotchen	nutrition 15, saturation 36	recipe crafting_shapeless×1 [pamhc2foodextended:mettbrotchenitem]
+item	pamhc2foodextended:mincepieitem	Mince Pie	nutrition 15, saturation 36	recipe crafting_shapeless×1 [pamhc2foodextended:mincepieitem]
+item	pamhc2foodextended:mintchocolatechipicecreamitem	Mint Chocolate Chip Ice Cream	nutrition 7, saturation 16.8	recipe crafting_shapeless×1 [pamhc2foodextended:mintchocolatechipicecreamitem]	5: pamhc2foodextended:bakedalaskaitem, pamhc2foodextended:bananasplititem (+3)
+item	pamhc2foodextended:misopasteitem	Miso Paste	nutrition 6, saturation 14.4	recipe crafting_shapeless×1 [pamhc2foodextended:misopasteitem]	1: pamhc2foodextended:taiyakiitem
+item	pamhc2foodextended:misosoupitem	Miso	nutrition 12, saturation 28.8	recipe crafting_shapeless×1 [pamhc2foodextended:misosoupitem]
+item	pamhc2foodextended:mixedflowerssaladitem	Mixed Flower Salad	nutrition 12, saturation 28.8	recipe crafting_shapeless×1 [pamhc2foodextended:mixedflowerssaladitem]
+item	pamhc2foodextended:mixedsaladitem	Mixed Salad	nutrition 13, saturation 31.2	recipe crafting_shapeless×1 [pamhc2foodextended:mixedsaladitem]
+item	pamhc2foodextended:mochaicecreamitem	Mocha Ice Cream	nutrition 7, saturation 16.8	recipe crafting_shapeless×1 [pamhc2foodextended:mochaicecreamitem]	5: pamhc2foodextended:bakedalaskaitem, pamhc2foodextended:bananasplititem (+3)
+item	pamhc2foodextended:mochicakeitem	Mochi Cake	nutrition 17, saturation 40.8	recipe crafting_shapeless×1 [pamhc2foodextended:mochicakeitem]
+item	pamhc2foodextended:mochidessertitem	Mochi	nutrition 9, saturation 21.6	recipe crafting_shapeless×1 [pamhc2foodextended:mochidessertitem]
+item	pamhc2foodextended:mochiitem	Mochi	nutrition 5, saturation 12	recipe crafting_shapeless×1 [pamhc2foodextended:mochiitem]	3: pamhc2foodextended:dangoitem, pamhc2foodextended:mochicakeitem (+1)
+item	pamhc2foodextended:molasseschickenitem	Molasses Chicken	nutrition 8, saturation 19.2	recipe crafting_shapeless×1 [pamhc2foodextended:molasseschickenitem]
+item	pamhc2foodextended:mozzerellasticksitem	Mozzerella Sticks	nutrition 11, saturation 26.4	recipe crafting_shapeless×1 [pamhc2foodextended:mozzerellasticksitem]
+item	pamhc2foodextended:mulberryjellyitem	Mulberry Jelly	nutrition 4, saturation 9.6	recipe crafting_shapeless×1 [pamhc2foodextended:mulberryjellyitem]	3: pamhc2foodextended:jellyrollitem, pamhc2foodextended:mulberryjellysandwichitem (+1)
+item	pamhc2foodextended:mulberryjellysandwichitem	Mulberry Jelly Sandwich	nutrition 12, saturation 28.8	recipe crafting_shapeless×1 [pamhc2foodextended:mulberryjellysandwichitem]
+item	pamhc2foodextended:mulberryjellytoastitem	Mulberry Jelly Toast	nutrition 10, saturation 24	recipe crafting_shapeless×1 [pamhc2foodextended:mulberryjellytoastitem]
+item	pamhc2foodextended:mulberryjuiceitem	Mulberry Juice	nutrition 5, saturation 12	recipe crafting_shapeless×1 [pamhc2foodextended:mulberryjuiceitem]	2: pamhc2foodextended:berryvinaigrettesaladitem, pamhc2foodextended:fruitcakeitem
+item	pamhc2foodextended:mulberrypieitem	Mulberry Pie	nutrition 7, saturation 16.8	recipe crafting_shapeless×1 [pamhc2foodextended:mulberrypieitem]
+item	pamhc2foodextended:mulberrysmoothieitem	Mulberry Smoothie	nutrition 7, saturation 16.8	recipe crafting_shapeless×1 [pamhc2foodextended:mulberrysmoothieitem]
+item	pamhc2foodextended:mulberryyogurtitem	Mulberry Yogurt	nutrition 5, saturation 12	recipe crafting_shapeless×1 [pamhc2foodextended:mulberryyogurtitem]
+item	pamhc2foodextended:museliitem	Museli	nutrition 9, saturation 21.6	recipe crafting_shapeless×1 [pamhc2foodextended:museliitem]
+item	pamhc2foodextended:mushroomketchupitem	Mushroom Ketchup	nutrition 10, saturation 24	recipe crafting_shapeless×1 [pamhc2foodextended:mushroomketchupitem]	1: pamhc2foodextended:mushroomketchupomeletitem
+item	pamhc2foodextended:mushroomketchupomeletitem	Mushroom Ketchup Omelet	nutrition 13, saturation 31.2	recipe crafting_shapeless×1 [pamhc2foodextended:mushroomketchupomeletitem]
+item	pamhc2foodextended:mushroomlasagnaitem	Mushroom Lasagna	nutrition 15, saturation 36	recipe crafting_shapeless×1 [pamhc2foodextended:mushroomlasagnaitem]
+item	pamhc2foodextended:mushroomoilitem	Mushroom Oil	nutrition 3, saturation 7.2	recipe crafting_shapeless×1 [pamhc2foodextended:mushroomoilitem]	81: pamhc2foodcore:appledonutitem, pamhc2foodcore:baconcheeseburgeritem (+79)
+item	pamhc2foodextended:mushroomrisottoitem	Mushroom Risotto	nutrition 8, saturation 19.2	recipe crafting_shapeless×1 [pamhc2foodextended:mushroomrisottoitem]
+item	pamhc2foodextended:mushroomsteakitem	Mushroom Steak	nutrition 10, saturation 24	recipe crafting_shapeless×1 [pamhc2foodextended:mushroomsteakitem]
+item	pamhc2foodextended:mustarditem	Mustard		recipe crafting_shapeless×1 [pamhc2foodextended:mustarditem]	22: pamhc2foodcore:baconcheeseburgeritem, pamhc2foodcore:basiccheeseburgeritem (+20)
+item	pamhc2foodextended:musubiitem	Musubi	nutrition 6, saturation 14.4	recipe crafting_shapeless×1 [pamhc2foodextended:musubiitem]
+item	pamhc2foodextended:naanitem	Naan	nutrition 9, saturation 21.6	recipe crafting_shapeless×1 [pamhc2foodextended:naanitem]	1: pamhc2foodextended:deluxechickencurryitem
+item	pamhc2foodextended:nachoesitem	Nachoes	nutrition 13, saturation 31.2	recipe crafting_shapeless×1 [pamhc2foodextended:nachoesitem]
+item	pamhc2foodextended:neapolitanicecreamitem	Neopolitan Ice Cream	nutrition 11, saturation 26.4	recipe crafting_shapeless×1 [pamhc2foodextended:neapolitanicecreamitem]	5: pamhc2foodextended:bakedalaskaitem, pamhc2foodextended:bananasplititem (+3)
+item	pamhc2foodextended:nopalessaladitem	Nopales Salad	nutrition 14, saturation 33.6	recipe crafting_shapeless×1 [pamhc2foodextended:nopalessaladitem]
+item	pamhc2foodextended:nuttoppedicecreamitem	Nut Topped Ice Cream	nutrition 5, saturation 12	recipe crafting_shapeless×1 [pamhc2foodextended:nuttoppedicecreamitem]	5: pamhc2foodextended:bakedalaskaitem, pamhc2foodextended:bananasplititem (+3)
+item	pamhc2foodextended:oatmealraisincookiesitem	Oatmeal Raison Cookies	nutrition 9, saturation 21.6	recipe crafting_shapeless×1 [pamhc2foodextended:oatmealraisincookiesitem]
+item	pamhc2foodextended:okrachipsitem	Okra Chips	nutrition 7, saturation 16.8	recipe crafting_shapeless×1 [pamhc2foodextended:okrachipsitem]
+item	pamhc2foodextended:okracreoleitem	Okra Creole	nutrition 13, saturation 31.2	recipe crafting_shapeless×1 [pamhc2foodextended:okracreoleitem]
+item	pamhc2foodextended:oldworldveggiesoupitem	Old World Veggie Soup	nutrition 11, saturation 26.4	recipe crafting_shapeless×1 [pamhc2foodextended:oldworldveggiesoupitem]
+item	pamhc2foodextended:omeletitem	Omelet	nutrition 7, saturation 16.8	recipe crafting_shapeless×1 [pamhc2foodextended:omeletitem]
+item	pamhc2foodextended:omuriceitem	Omurice	nutrition 12, saturation 28.8	recipe crafting_shapeless×1 [pamhc2foodextended:omuriceitem]	1: pamhc2foodextended:koreandinneritem
+item	pamhc2foodextended:onigiriitem	Onigiri	nutrition 4, saturation 9.6	recipe crafting_shapeless×1 [pamhc2foodextended:onigiriitem]
+item	pamhc2foodextended:onionhamburgeritem	Onion Hamburger	nutrition 19, saturation 45.6	recipe crafting_shapeless×1 [pamhc2foodextended:onionhamburgeritem]
+item	pamhc2foodextended:onionringsitem	Onion Rings	nutrition 8, saturation 19.2	recipe crafting_shapeless×1 [pamhc2foodextended:onionringsitem]
+item	pamhc2foodextended:orangechickenitem	Orange Chicken	nutrition 12, saturation 28.8	recipe crafting_shapeless×1 [pamhc2foodextended:orangechickenitem]
+item	pamhc2foodextended:orangegingerbeefitem	Orange Ginger Beef	nutrition 12, saturation 28.8	recipe crafting_shapeless×1 [pamhc2foodextended:orangegingerbeefitem]
+item	pamhc2foodextended:orangejellyitem	Orange Jelly	nutrition 6, saturation 14.4	recipe crafting_shapeless×1 [pamhc2foodextended:orangejellyitem]	3: pamhc2foodextended:jellyrollitem, pamhc2foodextended:orangejellysandwichitem (+1)
+item	pamhc2foodextended:orangejellysandwichitem	Orange Jelly Sandwich	nutrition 14, saturation 33.6	recipe crafting_shapeless×1 [pamhc2foodextended:orangejellysandwichitem]
+item	pamhc2foodextended:orangejellytoastitem	Orange Jelly Toast	nutrition 12, saturation 28.8	recipe crafting_shapeless×1 [pamhc2foodextended:orangejellytoastitem]
+item	pamhc2foodextended:orangejuiceitem	Orange Juice	nutrition 9, saturation 21.6	recipe crafting_shapeless×1 [pamhc2foodextended:orangejuiceitem]	2: pamhc2foodextended:berryvinaigrettesaladitem, pamhc2foodextended:fruitcakeitem
+item	pamhc2foodextended:orangepieitem	Orange Pie	nutrition 9, saturation 21.6	recipe crafting_shapeless×1 [pamhc2foodextended:orangepieitem]
+item	pamhc2foodextended:orangesmoothieitem	Orange Smoothie	nutrition 11, saturation 26.4	recipe crafting_shapeless×1 [pamhc2foodextended:orangesmoothieitem]
+item	pamhc2foodextended:orangesodaitem	Orange Soda	nutrition 8, saturation 19.2	recipe crafting_shapeless×1 [pamhc2foodextended:orangesodaitem]	6: pamhc2foodextended:chickentendersmealitem, pamhc2foodextended:cookoutmealitem (+4)
+item	pamhc2foodextended:orangeyogurtitem	Orange Yogurt	nutrition 7, saturation 16.8	recipe crafting_shapeless×1 [pamhc2foodextended:orangeyogurtitem]
+item	pamhc2foodextended:ovenroastedcaulifloweritem	Oven Roasted Cauliflower	nutrition 8, saturation 19.2	recipe crafting_shapeless×1 [pamhc2foodextended:ovenroastedcaulifloweritem]
+item	pamhc2foodextended:oystersauceitem	Oyster Sauce	nutrition 8, saturation 19.2	recipe crafting_shapeless×1 [pamhc2foodextended:oystersauceitem]	19: pamhc2foodcore:baconcheeseburgeritem, pamhc2foodcore:basiccheeseburgeritem (+17)
+item	pamhc2foodextended:padthaiitem	Pad Thai	nutrition 16, saturation 38.4	recipe crafting_shapeless×1 [pamhc2foodextended:padthaiitem]
+item	pamhc2foodextended:pambitsboxitem	Pam Bits Box	nutrition 12, saturation 28.8	recipe crafting_shapeless×1 [pamhc2foodextended:pambitsboxitem]
+item	pamhc2foodextended:pancakesitem	Pancakes	nutrition 10, saturation 24	recipe crafting_shapeless×1 [pamhc2foodextended:pancakesitem]
+item	pamhc2foodextended:paneeritem	Paneer	nutrition 9, saturation 21.6	recipe crafting_shapeless×1 [pamhc2foodextended:paneeritem]	1: pamhc2foodextended:paneertikkamasalaitem
+item	pamhc2foodextended:paneertikkamasalaitem	Paneer Tikka Masala	nutrition 35, saturation 84	recipe crafting_shapeless×1 [pamhc2foodextended:paneertikkamasalaitem]
+item	pamhc2foodextended:papayajellyitem	Papaya Jelly	nutrition 6, saturation 14.4	recipe crafting_shapeless×1 [pamhc2foodextended:papayajellyitem]	3: pamhc2foodextended:jellyrollitem, pamhc2foodextended:papayajellysandwichitem (+1)
+item	pamhc2foodextended:papayajellysandwichitem	Papaya Jelly Sandwich	nutrition 14, saturation 33.6	recipe crafting_shapeless×1 [pamhc2foodextended:papayajellysandwichitem]
+item	pamhc2foodextended:papayajellytoastitem	Papaya Jelly Toast	nutrition 12, saturation 28.8	recipe crafting_shapeless×1 [pamhc2foodextended:papayajellytoastitem]
+item	pamhc2foodextended:papayajuiceitem	Papaya Juice	nutrition 9, saturation 21.6	recipe crafting_shapeless×1 [pamhc2foodextended:papayajuiceitem]	2: pamhc2foodextended:berryvinaigrettesaladitem, pamhc2foodextended:fruitcakeitem
+item	pamhc2foodextended:papayapieitem	Papaya Pie	nutrition 9, saturation 21.6	recipe crafting_shapeless×1 [pamhc2foodextended:papayapieitem]
+item	pamhc2foodextended:papayasmoothieitem	Papaya Smoothie	nutrition 11, saturation 26.4	recipe crafting_shapeless×1 [pamhc2foodextended:papayasmoothieitem]
+item	pamhc2foodextended:papayayogurtitem	Papaya Yogurt	nutrition 7, saturation 16.8	recipe crafting_shapeless×1 [pamhc2foodextended:papayayogurtitem]
+item	pamhc2foodextended:paradiseburgeritem	Paradise Burger	nutrition 26, saturation 62.4	recipe crafting_shapeless×1 [pamhc2foodextended:paradiseburgeritem]
+item	pamhc2foodextended:passionfruitjellyitem	Passonfruit Jelly	nutrition 6, saturation 14.4	recipe crafting_shapeless×1 [pamhc2foodextended:passionfruitjellyitem]	3: pamhc2foodextended:jellyrollitem, pamhc2foodextended:passionfruitjellysandwichitem (+1)
+item	pamhc2foodextended:passionfruitjellysandwichitem	Passonfruit Jelly Sandwich	nutrition 14, saturation 33.6	recipe crafting_shapeless×1 [pamhc2foodextended:passionfruitjellysandwichitem]
+item	pamhc2foodextended:passionfruitjellytoastitem	Passonfruit Jelly Toast	nutrition 12, saturation 28.8	recipe crafting_shapeless×1 [pamhc2foodextended:passionfruitjellytoastitem]
+item	pamhc2foodextended:passionfruitjuiceitem	Passonfruit Juice	nutrition 9, saturation 21.6	recipe crafting_shapeless×1 [pamhc2foodextended:passionfruitjuiceitem]	2: pamhc2foodextended:berryvinaigrettesaladitem, pamhc2foodextended:fruitcakeitem
+item	pamhc2foodextended:passionfruitpieitem	Passonfruit Pie	nutrition 9, saturation 21.6	recipe crafting_shapeless×1 [pamhc2foodextended:passionfruitpieitem]
+item	pamhc2foodextended:passionfruitsmoothieitem	Passonfruit Smoothie	nutrition 11, saturation 26.4	recipe crafting_shapeless×1 [pamhc2foodextended:passionfruitsmoothieitem]
+item	pamhc2foodextended:passionfruityogurtitem	Passonfruit Yogurt	nutrition 7, saturation 16.8	recipe crafting_shapeless×1 [pamhc2foodextended:passionfruityogurtitem]
+item	pamhc2foodextended:pastagardeniaitem	Pasta Gardenia	nutrition 15, saturation 36	recipe crafting_shapeless×1 [pamhc2foodextended:pastagardeniaitem]
+item	pamhc2foodextended:pavlovaitem	Pavlova	nutrition 14, saturation 33.6	recipe crafting_shapeless×1 [pamhc2foodextended:pavlovaitem]
+item	pamhc2foodextended:pawpawjellyitem	Pawpaw Jelly	nutrition 6, saturation 14.4	recipe crafting_shapeless×1 [pamhc2foodextended:pawpawjellyitem]	3: pamhc2foodextended:jellyrollitem, pamhc2foodextended:pawpawjellysandwichitem (+1)
+item	pamhc2foodextended:pawpawjellysandwichitem	Pawpaw Jelly Sandwich	nutrition 14, saturation 33.6	recipe crafting_shapeless×1 [pamhc2foodextended:pawpawjellysandwichitem]
+item	pamhc2foodextended:pawpawjellytoastitem	Pawpaw Jelly Toast	nutrition 12, saturation 28.8	recipe crafting_shapeless×1 [pamhc2foodextended:pawpawjellytoastitem]
+item	pamhc2foodextended:pawpawjuiceitem	Pawpaw Juice	nutrition 9, saturation 21.6	recipe crafting_shapeless×1 [pamhc2foodextended:pawpawjuiceitem]	2: pamhc2foodextended:berryvinaigrettesaladitem, pamhc2foodextended:fruitcakeitem
+item	pamhc2foodextended:pawpawpieitem	Pawpaw Pie	nutrition 9, saturation 21.6	recipe crafting_shapeless×1 [pamhc2foodextended:pawpawpieitem]
+item	pamhc2foodextended:pawpawsmoothieitem	Pawpaw Smoothie	nutrition 11, saturation 26.4	recipe crafting_shapeless×1 [pamhc2foodextended:pawpawsmoothieitem]
+item	pamhc2foodextended:pawpawyogurtitem	Pawpaw Yogurt	nutrition 7, saturation 16.8	recipe crafting_shapeless×1 [pamhc2foodextended:pawpawyogurtitem]
+item	pamhc2foodextended:peaandhamsoupitem	Peas and Ham Soup	nutrition 16, saturation 38.4	recipe crafting_shapeless×1 [pamhc2foodextended:peaandhamsoupitem]
+item	pamhc2foodextended:peachcobbleritem	Peach Cobbler	nutrition 9, saturation 21.6	recipe crafting_shapeless×1 [pamhc2foodextended:peachcobbleritem]
+item	pamhc2foodextended:peachesandcreamoatmealitem	Peaches and Cream Oatmeal	nutrition 10, saturation 24	recipe crafting_shapeless×1 [pamhc2foodextended:peachesandcreamoatmealitem]
+item	pamhc2foodextended:peachjellyitem	Peach Jelly	nutrition 6, saturation 14.4	recipe crafting_shapeless×1 [pamhc2foodextended:peachjellyitem]	3: pamhc2foodextended:jellyrollitem, pamhc2foodextended:peachjellysandwichitem (+1)
+item	pamhc2foodextended:peachjellysandwichitem	Peach Jelly Sandwich	nutrition 14, saturation 33.6	recipe crafting_shapeless×1 [pamhc2foodextended:peachjellysandwichitem]
+item	pamhc2foodextended:peachjellytoastitem	Peach Jelly Toast	nutrition 12, saturation 28.8	recipe crafting_shapeless×1 [pamhc2foodextended:peachjellytoastitem]
+item	pamhc2foodextended:peachjuiceitem	Peach Juice	nutrition 9, saturation 21.6	recipe crafting_shapeless×1 [pamhc2foodextended:peachjuiceitem]	2: pamhc2foodextended:berryvinaigrettesaladitem, pamhc2foodextended:fruitcakeitem
+item	pamhc2foodextended:peachpieitem	Peach Pie	nutrition 9, saturation 21.6	recipe crafting_shapeless×1 [pamhc2foodextended:peachpieitem]
+item	pamhc2foodextended:peachsmoothieitem	Peach Smoothie	nutrition 11, saturation 26.4	recipe crafting_shapeless×1 [pamhc2foodextended:peachsmoothieitem]
+item	pamhc2foodextended:peachyogurtitem	Peach Yogurt	nutrition 7, saturation 16.8	recipe crafting_shapeless×1 [pamhc2foodextended:peachyogurtitem]
+item	pamhc2foodextended:peanutbutterbananapancakesitem	Peanut Butter and Pancakes	nutrition 16, saturation 38.4	recipe crafting_shapeless×1 [pamhc2foodextended:peanutbutterbananapancakesitem]
+item	pamhc2foodextended:peanutbutterbananasandwichitem	Peanut Butter and Banana Sandwich	nutrition 12, saturation 28.8	recipe crafting_shapeless×1 [pamhc2foodextended:peanutbutterbananasandwichitem]
+item	pamhc2foodextended:peanutbuttercookiesitem	Peanut Butter Cookies	nutrition 8, saturation 19.2	recipe crafting_shapeless×1 [pamhc2foodextended:peanutbuttercookiesitem]
+item	pamhc2foodextended:peanutbuttercupitem	Peanut Butter Cup	nutrition 5, saturation 12	recipe crafting_shapeless×1 [pamhc2foodextended:peanutbuttercupitem]
+item	pamhc2foodextended:peanutbutteritem	Peanut Butter	nutrition 2, saturation 4.8	recipe crafting_shapeless×1 [pamhc2foodextended:peanutbutteritem]	54: pamhc2foodextended:applejellysandwichitem, pamhc2foodextended:apricotjellysandwichitem (+52)
+item	pamhc2foodextended:peanutchocolatebaritem	Peanut Butter Chocolate Bar	nutrition 6, saturation 14.4	recipe crafting_shapeless×1 [pamhc2foodextended:peanutchocolatebaritem]
+item	pamhc2foodextended:pearjellyitem	Pear Jelly	nutrition 6, saturation 14.4	recipe crafting_shapeless×1 [pamhc2foodextended:pearjellyitem]	3: pamhc2foodextended:jellyrollitem, pamhc2foodextended:pearjellysandwichitem (+1)
+item	pamhc2foodextended:pearjellysandwichitem	Pear Jelly Sandwich	nutrition 14, saturation 33.6	recipe crafting_shapeless×1 [pamhc2foodextended:pearjellysandwichitem]
+item	pamhc2foodextended:pearjellytoastitem	Pear Jelly Toast	nutrition 12, saturation 28.8	recipe crafting_shapeless×1 [pamhc2foodextended:pearjellytoastitem]
+item	pamhc2foodextended:pearjuiceitem	Pear Juice	nutrition 9, saturation 21.6	recipe crafting_shapeless×1 [pamhc2foodextended:pearjuiceitem]	2: pamhc2foodextended:berryvinaigrettesaladitem, pamhc2foodextended:fruitcakeitem
+item	pamhc2foodextended:pearpieitem	Pear Pie	nutrition 9, saturation 21.6	recipe crafting_shapeless×1 [pamhc2foodextended:pearpieitem]
+item	pamhc2foodextended:pearsmoothieitem	Pear Smoothie	nutrition 11, saturation 26.4	recipe crafting_shapeless×1 [pamhc2foodextended:pearsmoothieitem]
+item	pamhc2foodextended:pearyogurtitem	Pear Yogurt	nutrition 7, saturation 16.8	recipe crafting_shapeless×1 [pamhc2foodextended:pearyogurtitem]
+item	pamhc2foodextended:peasandceleryitem	Peas and Celery	nutrition 10, saturation 24	recipe crafting_shapeless×1 [pamhc2foodextended:peasandceleryitem]
+item	pamhc2foodextended:pecanbutteritem	Pecan Butter	nutrition 2, saturation 4.8	recipe crafting_shapeless×1 [pamhc2foodextended:pecanbutteritem]	54: pamhc2foodextended:applejellysandwichitem, pamhc2foodextended:apricotjellysandwichitem (+52)
+item	pamhc2foodextended:pecanpieitem	Pecan Pie	nutrition 10, saturation 24	recipe crafting_shapeless×1 [pamhc2foodextended:pecanpieitem]
+item	pamhc2foodextended:pemmicanitem	Pemmican	nutrition 15, saturation 36	recipe crafting_shapeless×1 [pamhc2foodextended:pemmicanitem]
+item	pamhc2foodextended:peppermintitem	Peppermint	nutrition 3, saturation 7.2	recipe crafting_shapeless×1 [pamhc2foodextended:peppermintitem]
+item	pamhc2foodextended:pepperoniitem	Pepperoni	nutrition 5, saturation 12	recipe crafting_shapeless×1 [pamhc2foodextended:pepperoniitem]	4: pamhc2foodextended:anchovypepperonipizzaitem, pamhc2foodextended:meatfeastpizzaitem (+2)
+item	pamhc2foodextended:pepperonipizzaitem	Pepperoni Pizza	nutrition 16, saturation 38.4	recipe crafting_shapeless×1 [pamhc2foodextended:pepperonipizzaitem]	1: pamhc2foodextended:pizzasliceitem_pepperonipizzaitem
+item	pamhc2foodextended:pepperstirfryitem	Pepper Stir Fry	nutrition 10, saturation 24	recipe crafting_shapeless×1 [pamhc2foodextended:pepperstirfryitem]
+item	pamhc2foodextended:persimmonjellyitem	Persimmon Jelly	nutrition 6, saturation 14.4	recipe crafting_shapeless×1 [pamhc2foodextended:persimmonjellyitem]	3: pamhc2foodextended:jellyrollitem, pamhc2foodextended:persimmonjellysandwichitem (+1)
+item	pamhc2foodextended:persimmonjellysandwichitem	Persimmon Jelly Sandwich	nutrition 14, saturation 33.6	recipe crafting_shapeless×1 [pamhc2foodextended:persimmonjellysandwichitem]
+item	pamhc2foodextended:persimmonjellytoastitem	Persimmon Jelly Toast	nutrition 12, saturation 28.8	recipe crafting_shapeless×1 [pamhc2foodextended:persimmonjellytoastitem]
+item	pamhc2foodextended:persimmonjuiceitem	Persimmon Juice	nutrition 9, saturation 21.6	recipe crafting_shapeless×1 [pamhc2foodextended:persimmonjuiceitem]	2: pamhc2foodextended:berryvinaigrettesaladitem, pamhc2foodextended:fruitcakeitem
+item	pamhc2foodextended:persimmonpieitem	Persimmon Pie	nutrition 9, saturation 21.6	recipe crafting_shapeless×1 [pamhc2foodextended:persimmonpieitem]
+item	pamhc2foodextended:persimmonsmoothieitem	Persimmon Smoothie	nutrition 11, saturation 26.4	recipe crafting_shapeless×1 [pamhc2foodextended:persimmonsmoothieitem]
+item	pamhc2foodextended:persimmonyogurtitem	Persimmon Yogurt	nutrition 7, saturation 16.8	recipe crafting_shapeless×1 [pamhc2foodextended:persimmonyogurtitem]
+item	pamhc2foodextended:phoitem	Pho	nutrition 14, saturation 33.6	recipe crafting_shapeless×1 [pamhc2foodextended:phoitem]
+item	pamhc2foodextended:pickledonionsitem	Pickled Onions	nutrition 9, saturation 21.6	recipe crafting_shapeless×1 [pamhc2foodextended:pickledonionsitem]
+item	pamhc2foodextended:picklesitem	Pickles	nutrition 11, saturation 26.4	recipe crafting_shapeless×1 [pamhc2foodextended:picklesitem]
+item	pamhc2foodextended:pinacoladaitem	Pina Colada	nutrition 8, saturation 19.2	recipe crafting_shapeless×1 [pamhc2foodextended:pinacoladaitem]
+item	pamhc2foodextended:pineapplehamitem	Pineapple Ham	nutrition 12, saturation 28.8	recipe crafting_shapeless×1 [pamhc2foodextended:pineapplehamitem]
+item	pamhc2foodextended:pineapplejellyitem	Pineapple Jelly	nutrition 4, saturation 9.6	recipe crafting_shapeless×1 [pamhc2foodextended:pineapplejellyitem]	3: pamhc2foodextended:jellyrollitem, pamhc2foodextended:pineapplejellysandwichitem (+1)
+item	pamhc2foodextended:pineapplejellysandwichitem	Pineapple Jelly Sandwich	nutrition 12, saturation 28.8	recipe crafting_shapeless×1 [pamhc2foodextended:pineapplejellysandwichitem]
+item	pamhc2foodextended:pineapplejellytoastitem	Pineapple Jelly Toast	nutrition 10, saturation 24	recipe crafting_shapeless×1 [pamhc2foodextended:pineapplejellytoastitem]
+item	pamhc2foodextended:pineapplejuiceitem	Pineapple Juice	nutrition 5, saturation 12	recipe crafting_shapeless×1 [pamhc2foodextended:pineapplejuiceitem]	2: pamhc2foodextended:berryvinaigrettesaladitem, pamhc2foodextended:fruitcakeitem
+item	pamhc2foodextended:pineapplepieitem	Pineapple Pie	nutrition 7, saturation 16.8	recipe crafting_shapeless×1 [pamhc2foodextended:pineapplepieitem]
+item	pamhc2foodextended:pineapplesmoothieitem	Pineapple Smoothie	nutrition 7, saturation 16.8	recipe crafting_shapeless×1 [pamhc2foodextended:pineapplesmoothieitem]
+item	pamhc2foodextended:pineappleupsidedowncakeitem	Pineapple Upside-down Cake	nutrition 12, saturation 28.8	recipe crafting_shapeless×1 [pamhc2foodextended:pineappleupsidedowncakeitem]
+item	pamhc2foodextended:pineappleyogurtitem	Pineapple Yogurt	nutrition 5, saturation 12	recipe crafting_shapeless×1 [pamhc2foodextended:pineappleyogurtitem]
+item	pamhc2foodextended:pinkelitem	Pinkel	nutrition 6, saturation 14.4	recipe crafting_shapeless×1 [pamhc2foodextended:pinkelitem]	1: pamhc2foodextended:kohlundpinkelitem
+item	pamhc2foodextended:pistachiobutteritem	Pistachio Butter	nutrition 2, saturation 4.8	recipe crafting_shapeless×1 [pamhc2foodextended:pistachiobutteritem]	54: pamhc2foodextended:applejellysandwichitem, pamhc2foodextended:apricotjellysandwichitem (+52)
+item	pamhc2foodextended:pitepaltitem	Pitepalt	nutrition 9, saturation 21.6	recipe crafting_shapeless×1 [pamhc2foodextended:pitepaltitem]
+item	pamhc2foodextended:pizzasliceitem	Pizza Slice	nutrition 2, saturation 4.8	recipe crafting_shapeless×6 [pamhc2foodextended:pizzasliceitem_anchovypepperonipizzaitem (+5)]
+item	pamhc2foodextended:pizzasoupitem	Pizza Soup	nutrition 20, saturation 48	recipe crafting_shapeless×1 [pamhc2foodextended:pizzasoupitem]
+item	pamhc2foodextended:ploughmanslunchitem	Ploughman's Lunch	nutrition 31, saturation 74.4	recipe crafting_shapeless×1 [pamhc2foodextended:ploughmanslunchitem]
+item	pamhc2foodextended:plumjellyitem	Plum Jelly	nutrition 6, saturation 14.4	recipe crafting_shapeless×1 [pamhc2foodextended:plumjellyitem]	3: pamhc2foodextended:jellyrollitem, pamhc2foodextended:plumjellysandwichitem (+1)
+item	pamhc2foodextended:plumjellysandwichitem	Plum Jelly Sandwich	nutrition 14, saturation 33.6	recipe crafting_shapeless×1 [pamhc2foodextended:plumjellysandwichitem]
+item	pamhc2foodextended:plumjellytoastitem	Plum Jelly Toast	nutrition 12, saturation 28.8	recipe crafting_shapeless×1 [pamhc2foodextended:plumjellytoastitem]
+item	pamhc2foodextended:plumjuiceitem	Plum Juice	nutrition 9, saturation 21.6	recipe crafting_shapeless×1 [pamhc2foodextended:plumjuiceitem]	2: pamhc2foodextended:berryvinaigrettesaladitem, pamhc2foodextended:fruitcakeitem
+item	pamhc2foodextended:plumpieitem	Plum Pie	nutrition 9, saturation 21.6	recipe crafting_shapeless×1 [pamhc2foodextended:plumpieitem]
+item	pamhc2foodextended:plumsmoothieitem	Plum Smoothie	nutrition 11, saturation 26.4	recipe crafting_shapeless×1 [pamhc2foodextended:plumsmoothieitem]
+item	pamhc2foodextended:plumyogurtitem	Plum Yogurt	nutrition 7, saturation 16.8	recipe crafting_shapeless×1 [pamhc2foodextended:plumyogurtitem]
+item	pamhc2foodextended:poachedpearitem	Poached Pear	nutrition 8, saturation 19.2	recipe crafting_shapeless×1 [pamhc2foodextended:poachedpearitem]
+item	pamhc2foodextended:pokebowlitem	Poke Bowl	nutrition 9, saturation 21.6	recipe crafting_shapeless×1 [pamhc2foodextended:pokebowlitem]
+item	pamhc2foodextended:pomegranatejellyitem	Pomegranate Jelly	nutrition 6, saturation 14.4	recipe crafting_shapeless×1 [pamhc2foodextended:pomegranatejellyitem]	3: pamhc2foodextended:jellyrollitem, pamhc2foodextended:pomegranatejellysandwichitem (+1)
+item	pamhc2foodextended:pomegranatejellysandwichitem	Pomegranate Jelly Sandwich	nutrition 14, saturation 33.6	recipe crafting_shapeless×1 [pamhc2foodextended:pomegranatejellysandwichitem]
+item	pamhc2foodextended:pomegranatejellytoastitem	Pomegranate Jelly Toast	nutrition 12, saturation 28.8	recipe crafting_shapeless×1 [pamhc2foodextended:pomegranatejellytoastitem]
+item	pamhc2foodextended:pomegranatejuiceitem	Pomegranate Juice	nutrition 9, saturation 21.6	recipe crafting_shapeless×1 [pamhc2foodextended:pomegranatejuiceitem]	2: pamhc2foodextended:berryvinaigrettesaladitem, pamhc2foodextended:fruitcakeitem
+item	pamhc2foodextended:pomegranatepieitem	Pomegranate Pie	nutrition 9, saturation 21.6	recipe crafting_shapeless×1 [pamhc2foodextended:pomegranatepieitem]
+item	pamhc2foodextended:pomegranatesmoothieitem	Pomegranate Smoothie	nutrition 11, saturation 26.4	recipe crafting_shapeless×1 [pamhc2foodextended:pomegranatesmoothieitem]
+item	pamhc2foodextended:pomegranateyogurtitem	Pomegranate Yogurt	nutrition 7, saturation 16.8	recipe crafting_shapeless×1 [pamhc2foodextended:pomegranateyogurtitem]
+item	pamhc2foodextended:popcornitem	Popcorn	nutrition 7, saturation 16.8	recipe crafting_shapeless×1 [pamhc2foodextended:popcornitem]	1: pamhc2foodextended:theatreboxitem
+item	pamhc2foodextended:porklettucewrapitem	Pork Lettuce Wrap	nutrition 7, saturation 16.8	recipe crafting_shapeless×1 [pamhc2foodextended:porklettucewrapitem]
+item	pamhc2foodextended:porklomeinitem	Pork Lo Mein	nutrition 18, saturation 43.2	recipe crafting_shapeless×1 [pamhc2foodextended:porklomeinitem]
+item	pamhc2foodextended:porkrindsitem	Porkrinds	nutrition 11, saturation 26.4	recipe crafting_shapeless×1 [pamhc2foodextended:porkrindsitem]
+item	pamhc2foodextended:potatoandcheesepirogiitem	Potato and Cheese Pirogi	nutrition 9, saturation 21.6	recipe crafting_shapeless×1 [pamhc2foodextended:potatoandcheesepirogiitem]
+item	pamhc2foodextended:potatoandleeksoupitem	Potato and Leek Soup	nutrition 14, saturation 33.6	recipe crafting_shapeless×1 [pamhc2foodextended:potatoandleeksoupitem]
+item	pamhc2foodextended:potatocakesitem	Potato Cakes	nutrition 7, saturation 16.8	recipe crafting_shapeless×1 [pamhc2foodextended:potatocakesitem]	1: pamhc2foodextended:heartybreakfastitem
+item	pamhc2foodextended:potatoesobrienitem	Potatoes O'Brien	nutrition 8, saturation 19.2	recipe crafting_shapeless×1 [pamhc2foodextended:potatoesobrienitem]
+item	pamhc2foodextended:potatosaladitem	Potato Salad	nutrition 11, saturation 26.4	recipe crafting_shapeless×1 [pamhc2foodextended:potatosaladitem]	1: pamhc2foodextended:weekendpicnicitem
+item	pamhc2foodextended:potatoskinsitem	Potato Skins	nutrition 14, saturation 33.6	recipe crafting_shapeless×1 [pamhc2foodextended:potatoskinsitem]
+item	pamhc2foodextended:potstickersitem	Pot Stickers	nutrition 13, saturation 31.2	recipe crafting_shapeless×1 [pamhc2foodextended:potstickersitem]
+item	pamhc2foodextended:poutineitem	Poutine	nutrition 19, saturation 45.6	recipe crafting_shapeless×1 [pamhc2foodextended:poutineitem]
+item	pamhc2foodextended:powdereddonutitem	Powdered Donut	nutrition 8, saturation 19.2	recipe crafting_shapeless×1 [pamhc2foodextended:powdereddonutitem]
+item	pamhc2foodextended:pralinesitem	Pralines	nutrition 3, saturation 7.2	recipe crafting_shapeless×1 [pamhc2foodextended:pralinesitem]
+item	pamhc2foodextended:pumpkinoatsconesitem	Pumpkin Oat Scones	nutrition 10, saturation 24	recipe crafting_shapeless×1 [pamhc2foodextended:pumpkinoatsconesitem]
+item	pamhc2foodextended:pumpkinspicelatteitem	Pumpkin Spice Latte	nutrition 21, saturation 50.4	recipe crafting_shapeless×1 [pamhc2foodextended:pumpkinspicelatteitem]
+item	pamhc2foodextended:quesadillaitem	Quesadilla	nutrition 9, saturation 21.6	recipe crafting_shapeless×1 [pamhc2foodextended:quesadillaitem]
+item	pamhc2foodextended:rainbowcurryitem	Rainbow Curry	nutrition 8, saturation 19.2	recipe crafting_shapeless×1 [pamhc2foodextended:rainbowcurryitem]
+item	pamhc2foodextended:raisinsitem	Raisins	nutrition 3, saturation 7.2	recipe crafting_shapeless×1 [pamhc2foodextended:raisinsitem]	6: pamhc2foodextended:buttertartitem, pamhc2foodextended:fruitcakeitem (+4)
+item	pamhc2foodextended:rambutanjellyitem	Rambutan Jelly	nutrition 6, saturation 14.4	recipe crafting_shapeless×1 [pamhc2foodextended:rambutanjellyitem]	3: pamhc2foodextended:jellyrollitem, pamhc2foodextended:rambutanjellysandwichitem (+1)
+item	pamhc2foodextended:rambutanjellysandwichitem	Rambutan Jelly Sandwich	nutrition 14, saturation 33.6	recipe crafting_shapeless×1 [pamhc2foodextended:rambutanjellysandwichitem]
+item	pamhc2foodextended:rambutanjellytoastitem	Rambutan Jelly Toast	nutrition 12, saturation 28.8	recipe crafting_shapeless×1 [pamhc2foodextended:rambutanjellytoastitem]
+item	pamhc2foodextended:rambutanjuiceitem	Rambutan Juice	nutrition 9, saturation 21.6	recipe crafting_shapeless×1 [pamhc2foodextended:rambutanjuiceitem]	2: pamhc2foodextended:berryvinaigrettesaladitem, pamhc2foodextended:fruitcakeitem
+item	pamhc2foodextended:rambutanpieitem	Rambutan Pie	nutrition 9, saturation 21.6	recipe crafting_shapeless×1 [pamhc2foodextended:rambutanpieitem]
+item	pamhc2foodextended:rambutansmoothieitem	Rambutan Smoothie	nutrition 11, saturation 26.4	recipe crafting_shapeless×1 [pamhc2foodextended:rambutansmoothieitem]
+item	pamhc2foodextended:rambutanyogurtitem	Rambutan Yogurt	nutrition 7, saturation 16.8	recipe crafting_shapeless×1 [pamhc2foodextended:rambutanyogurtitem]
+item	pamhc2foodextended:ramenitem	Ramen	nutrition 12, saturation 28.8	recipe crafting_shapeless×1 [pamhc2foodextended:ramenitem]
+item	pamhc2foodextended:ranchfriedchickenitem	Ranch Fried Chicken	nutrition 13, saturation 31.2	recipe crafting_shapeless×1 [pamhc2foodextended:ranchfriedchickenitem]
+item	pamhc2foodextended:raspberryjellyitem	Raspberry Jelly	nutrition 4, saturation 9.6	recipe crafting_shapeless×1 [pamhc2foodextended:raspberryjellyitem]	3: pamhc2foodextended:jellyrollitem, pamhc2foodextended:raspberryjellysandwichitem (+1)
+item	pamhc2foodextended:raspberryjellysandwichitem	Raspberry Jelly Sandwich	nutrition 12, saturation 28.8	recipe crafting_shapeless×1 [pamhc2foodextended:raspberryjellysandwichitem]
+item	pamhc2foodextended:raspberryjellytoastitem	Raspberry Jelly Toast	nutrition 10, saturation 24	recipe crafting_shapeless×1 [pamhc2foodextended:raspberryjellytoastitem]
+item	pamhc2foodextended:raspberryjuiceitem	Raspberry Juice	nutrition 5, saturation 12	recipe crafting_shapeless×1 [pamhc2foodextended:raspberryjuiceitem]	2: pamhc2foodextended:berryvinaigrettesaladitem, pamhc2foodextended:fruitcakeitem
+item	pamhc2foodextended:raspberrypieitem	Raspberry Pie	nutrition 7, saturation 16.8	recipe crafting_shapeless×1 [pamhc2foodextended:raspberrypieitem]
+item	pamhc2foodextended:raspberrysmoothieitem	Raspberry Smoothie	nutrition 7, saturation 16.8	recipe crafting_shapeless×1 [pamhc2foodextended:raspberrysmoothieitem]
+item	pamhc2foodextended:raspberrytrifleitem	Raspberry Trifle	nutrition 11, saturation 26.4	recipe crafting_shapeless×1 [pamhc2foodextended:raspberrytrifleitem]
+item	pamhc2foodextended:raspberryyogurtitem	Raspberry Yogurt	nutrition 5, saturation 12	recipe crafting_shapeless×1 [pamhc2foodextended:raspberryyogurtitem]
+item	pamhc2foodextended:rawtofabbititem	Raw Tofabbit	nutrition 3, saturation 7.2	recipe crafting_shapeless×1 [pamhc2foodextended:rawtofabbititem]	27: pamhc2foodcore:grilledrabbitskeweritem, pamhc2foodcore:groundrabbititem (+25)
+item	pamhc2foodextended:rawtofaconitem	Raw Tofacon	nutrition 3, saturation 7.2	recipe crafting_shapeless×1 [pamhc2foodextended:rawtofaconitem]	75: pamhc2foodcore:baconandeggsitem, pamhc2foodcore:baconcheeseburgeritem (+73)
+item	pamhc2foodextended:rawtofeakitem	Raw Tofeak	nutrition 3, saturation 7.2	recipe crafting_shapeless×1 [pamhc2foodextended:rawtofeakitem]	51: pamhc2foodcore:beefjerkyitem, pamhc2foodcore:beefnoodlesoupitem (+49)
+item	pamhc2foodextended:rawtofickenitem	Raw Toficken	nutrition 3, saturation 7.2	recipe crafting_shapeless×1 [pamhc2foodextended:rawtofickenitem]	58: pamhc2foodcore:chickenjerkyitem, pamhc2foodcore:chickennoodlesoupitem (+56)
+item	pamhc2foodextended:rawtofishitem	Raw Tofish	nutrition 3, saturation 7.2	recipe crafting_shapeless×1 [pamhc2foodextended:rawtofishitem]	36: pamhc2foodcore:fishandchipsitem, pamhc2foodcore:fishnoodlesoupitem (+34)
+item	pamhc2foodextended:rawtofuttonitem	Raw Tofutton	nutrition 3, saturation 7.2	recipe crafting_shapeless×1 [pamhc2foodextended:rawtofuttonitem]	31: pamhc2foodcore:grilledmuttonskeweritem, pamhc2foodcore:groundmuttonitem (+29)
+item	pamhc2foodextended:redvelvetcupcakeitem	Red Velvet Cupcake	nutrition 13, saturation 31.2	recipe crafting_shapeless×1 [pamhc2foodextended:redvelvetcupcakeitem]
+item	pamhc2foodextended:refriedbeansitem	Refried Beans	nutrition 6, saturation 14.4	recipe crafting_shapeless×1 [pamhc2foodextended:refriedbeansitem]
+item	pamhc2foodextended:relishitem	Relish		recipe crafting_shapeless×1 [pamhc2foodextended:relishitem]	17: pamhc2foodcore:baconcheeseburgeritem, pamhc2foodcore:basiccheeseburgeritem (+15)
+item	pamhc2foodextended:ricecakeitem	Rice Cake	nutrition 2, saturation 4.8	recipe crafting_shapeless×1 [pamhc2foodextended:ricecakeitem]
+item	pamhc2foodextended:ricepuddingitem	Rice Pudding	nutrition 9, saturation 21.6	recipe crafting_shapeless×1 [pamhc2foodextended:ricepuddingitem]
+item	pamhc2foodextended:rivermudcakeitem	Rive Mud Cake	nutrition 16, saturation 38.4	recipe crafting_shapeless×1 [pamhc2foodextended:rivermudcakeitem]
+item	pamhc2foodextended:roastchickenitem	Roast Chicken	nutrition 8, saturation 19.2	recipe crafting_shapeless×1 [pamhc2foodextended:roastchickenitem]	1: pamhc2foodextended:sundayroastitem
+item	pamhc2foodextended:roastedrootveggiemedleyitem	Roasted Root Veggie Medley	nutrition 7, saturation 16.8	recipe crafting_shapeless×1 [pamhc2foodextended:roastedrootveggiemedleyitem]
+item	pamhc2foodextended:roastpotatoesitem	Roast Potatoes	nutrition 7, saturation 16.8	recipe crafting_shapeless×1 [pamhc2foodextended:roastpotatoesitem]	1: pamhc2foodextended:sundayroastitem
+item	pamhc2foodextended:rootbeerfloatitem	Rootbeer Float	nutrition 10, saturation 24	recipe crafting_shapeless×1 [pamhc2foodextended:rootbeerfloatitem]
+item	pamhc2foodextended:rootbeersodaitem	Rootbeer Soda	nutrition 6, saturation 14.4	recipe crafting_shapeless×1 [pamhc2foodextended:rootbeersodaitem]	7: pamhc2foodextended:chickentendersmealitem, pamhc2foodextended:cookoutmealitem (+5)
+item	pamhc2foodextended:rosepetalteaitem	Rose Petal Tea	nutrition 4, saturation 9.6	recipe crafting_shapeless×1 [pamhc2foodextended:rosepetalteaitem]
+item	pamhc2foodextended:rouxitem	Roux	nutrition 6, saturation 14.4	recipe crafting_shapeless×1 [pamhc2foodextended:rouxitem]
+item	pamhc2foodextended:saladdressingitem	Salad Dressing	nutrition 6, saturation 14.4	recipe crafting_shapeless×1 [pamhc2foodextended:saladdressingitem]	18: pamhc2foodcore:baconcheeseburgeritem, pamhc2foodcore:basiccheeseburgeritem (+16)
+item	pamhc2foodextended:salisburysteakitem	Salisbury Steak	nutrition 10, saturation 24	recipe crafting_shapeless×1 [pamhc2foodextended:salisburysteakitem]
+item	pamhc2foodextended:salsaitem	Salsa	nutrition 8, saturation 19.2	recipe crafting_shapeless×1 [pamhc2foodextended:salsaitem]	3: pamhc2foodextended:chimichangaitem, pamhc2foodextended:chipsandsalsaitem (+1)
+item	pamhc2foodextended:saltandpepperitem	Salt and Pepper	nutrition 3, saturation 7.2	recipe crafting_shapeless×1 [pamhc2foodextended:saltandpepperitem]	23: pamhc2foodcore:baconcheeseburgeritem, pamhc2foodcore:basiccheeseburgeritem (+21)
+item	pamhc2foodextended:saltedcaramelitem	Salted Caramel	nutrition 7, saturation 16.8	recipe crafting_shapeless×1 [pamhc2foodextended:saltedcaramelitem]
+item	pamhc2foodextended:saucedlambkebabitem	Sauced Lamb Kebabs	nutrition 17, saturation 40.8	recipe crafting_shapeless×1 [pamhc2foodextended:saucedlambkebabitem]
+item	pamhc2foodextended:sauerbratenitem	Sauerbraten	nutrition 13, saturation 31.2	recipe crafting_shapeless×1 [pamhc2foodextended:sauerbratenitem]
+item	pamhc2foodextended:sausagebeanmeltitem	Sausage Bean Melt	nutrition 15, saturation 36	recipe crafting_shapeless×1 [pamhc2foodextended:sausagebeanmeltitem]
+item	pamhc2foodextended:sausageinbreaditem	Sausage in Bread	nutrition 17, saturation 40.8	recipe crafting_shapeless×1 [pamhc2foodextended:sausageinbreaditem]
+item	pamhc2foodextended:sausageitem	Sausage	nutrition 6, saturation 14.4	recipe crafting_shapeless×1 [pamhc2foodextended:sausageitem]	10: pamhc2foodextended:bangersandmashitem, pamhc2foodextended:batteredsausageitem (+8)
+item	pamhc2foodextended:sausagerollitem	Sausage Roll	nutrition 12, saturation 28.8	recipe crafting_shapeless×1 [pamhc2foodextended:sausagerollitem]
+item	pamhc2foodextended:scallionbakedpotatoitem	Scallion Baked Potato	nutrition 10, saturation 24	recipe crafting_shapeless×1 [pamhc2foodextended:scallionbakedpotatoitem]
+item	pamhc2foodextended:schnitzelitem	Schnitzel	nutrition 11, saturation 26.4	recipe crafting_shapeless×1 [pamhc2foodextended:schnitzelitem]
+item	pamhc2foodextended:seedsoupitem	Seed Soup	nutrition 9, saturation 21.6	recipe crafting_shapeless×1 [pamhc2foodextended:seedsoupitem]
+item	pamhc2foodextended:sesameballitem	Sesame Ball	nutrition 8, saturation 19.2	recipe crafting_shapeless×1 [pamhc2foodextended:sesameballitem]
+item	pamhc2foodextended:sesameoilitem	Sesame Oil		recipe crafting_shapeless×1 [pamhc2foodextended:sesameoilitem]	82: pamhc2foodcore:appledonutitem, pamhc2foodcore:baconcheeseburgeritem (+80)
+item	pamhc2foodextended:sesamesnapsitem	Sesame Snaps	nutrition 3, saturation 7.2	recipe crafting_shapeless×1 [pamhc2foodextended:sesamesnapsitem]
+item	pamhc2foodextended:shepardspieitem	Shepard's Pie	nutrition 13, saturation 31.2	recipe crafting_shapeless×1 [pamhc2foodextended:shepardspieitem]
+item	pamhc2foodextended:silkentofuitem	Silken Tofu	nutrition 2, saturation 4.8	recipe crafting_shapeless×1 [pamhc2foodextended:silkentofuitem]	149: pamhc2foodcore:baconcheeseburgeritem, pamhc2foodcore:basiccheeseburgeritem (+147)
+item	pamhc2foodextended:slawdogitem	Slawdog	nutrition 24, saturation 57.6	recipe crafting_shapeless×1 [pamhc2foodextended:slawdogitem]
+item	pamhc2foodextended:sorbetitem	Sorbet	nutrition 7, saturation 16.8	recipe crafting_shapeless×1 [pamhc2foodextended:sorbetitem]
+item	pamhc2foodextended:sourcreamandonionpotatochipsitem	Sour Cream and Onion Potato Chips	nutrition 8, saturation 19.2	recipe crafting_shapeless×1 [pamhc2foodextended:sourcreamandonionpotatochipsitem]
+item	pamhc2foodextended:soursopjellyitem	Soursop Jelly	nutrition 6, saturation 14.4	recipe crafting_shapeless×1 [pamhc2foodextended:soursopjellyitem]	3: pamhc2foodextended:jellyrollitem, pamhc2foodextended:soursopjellysandwichitem (+1)
+item	pamhc2foodextended:soursopjellysandwichitem	Soursop Jelly Sandwich	nutrition 14, saturation 33.6	recipe crafting_shapeless×1 [pamhc2foodextended:soursopjellysandwichitem]
+item	pamhc2foodextended:soursopjellytoastitem	Soursop Jelly Toast	nutrition 12, saturation 28.8	recipe crafting_shapeless×1 [pamhc2foodextended:soursopjellytoastitem]
+item	pamhc2foodextended:soursopjuiceitem	Soursop Juice	nutrition 9, saturation 21.6	recipe crafting_shapeless×1 [pamhc2foodextended:soursopjuiceitem]	2: pamhc2foodextended:berryvinaigrettesaladitem, pamhc2foodextended:fruitcakeitem
+item	pamhc2foodextended:soursoppieitem	Soursop Pie	nutrition 9, saturation 21.6	recipe crafting_shapeless×1 [pamhc2foodextended:soursoppieitem]
+item	pamhc2foodextended:soursopsmoothieitem	Soursop Smoothie	nutrition 11, saturation 26.4	recipe crafting_shapeless×1 [pamhc2foodextended:soursopsmoothieitem]
+item	pamhc2foodextended:soursopyogurtitem	Soursop Yogurt	nutrition 7, saturation 16.8	recipe crafting_shapeless×1 [pamhc2foodextended:soursopyogurtitem]
+item	pamhc2foodextended:southernstylebreakfastitem	Southern Style Breakfast	nutrition 22, saturation 52.8	recipe crafting_shapeless×1 [pamhc2foodextended:southernstylebreakfastitem]
+item	pamhc2foodextended:soymilkitem	Soy Milk	nutrition 2, saturation 4.8	recipe crafting_shapeless×1 [pamhc2foodextended:soymilkitem]	69: create:filling/compat/farmersdelight/milk_bottle, create:filling/compat/neapolitan/milk_bottle (+67)
+item	pamhc2foodextended:soysauceitem	Soy Sauce		recipe crafting_shapeless×1 [pamhc2foodextended:soysauceitem]	32: pamhc2foodcore:baconcheeseburgeritem, pamhc2foodcore:basiccheeseburgeritem (+30)
+item	pamhc2foodextended:spagettiandmeatballsitem	Spagetti and Meatballs	nutrition 12, saturation 28.8	recipe crafting_shapeless×1 [pamhc2foodextended:spagettiandmeatballsitem]	2: pamhc2foodextended:spaghettidinneritem, pamhc2foodextended:timpanoitem
+item	pamhc2foodextended:spagettiitem	Spagetti	nutrition 9, saturation 21.6	recipe crafting_shapeless×1 [pamhc2foodextended:spagettiitem]
+item	pamhc2foodextended:spaghettidinneritem	Spagetti Dinner	nutrition 25, saturation 60	recipe crafting_shapeless×1 [pamhc2foodextended:spaghettidinneritem]
+item	pamhc2foodextended:spicebunitem	Spicebun	nutrition 13, saturation 31.2	recipe crafting_shapeless×1 [pamhc2foodextended:spicebunitem]
+item	pamhc2foodextended:spicygreensitem	Spicy Greens	nutrition 13, saturation 31.2	recipe crafting_shapeless×1 [pamhc2foodextended:spicygreensitem]
+item	pamhc2foodextended:spicymustardporkitem	Spicy Mustard Pork	nutrition 7, saturation 16.8	recipe crafting_shapeless×1 [pamhc2foodextended:spicymustardporkitem]
+item	pamhc2foodextended:spinachpieitem	Spinach Pie	nutrition 11, saturation 26.4	recipe crafting_shapeless×1 [pamhc2foodextended:spinachpieitem]
+item	pamhc2foodextended:splitpeasoupitem	Split Pea Soup	nutrition 14, saturation 33.6	recipe crafting_shapeless×1 [pamhc2foodextended:splitpeasoupitem]
+item	pamhc2foodextended:springfieldcashewchickenitem	Springfield Cashew Chicken	nutrition 16, saturation 38.4	recipe crafting_shapeless×1 [pamhc2foodextended:springfieldcashewchickenitem]
+item	pamhc2foodextended:springrollitem	Spring Roll	nutrition 18, saturation 43.2	recipe crafting_shapeless×1 [pamhc2foodextended:springrollitem]
+item	pamhc2foodextended:springsaladitem	Spring Salad	nutrition 13, saturation 31.2	recipe crafting_shapeless×1 [pamhc2foodextended:springsaladitem]	1: pamhc2foodextended:weekendpicnicitem
+item	pamhc2foodextended:sprinklescupcakeitem	Sprinkles Cupcake	nutrition 13, saturation 31.2	recipe crafting_shapeless×1 [pamhc2foodextended:sprinklescupcakeitem]
+item	pamhc2foodextended:starfruitjellyitem	Starfruit Jelly	nutrition 6, saturation 14.4	recipe crafting_shapeless×1 [pamhc2foodextended:starfruitjellyitem]	3: pamhc2foodextended:jellyrollitem, pamhc2foodextended:starfruitjellysandwichitem (+1)
+item	pamhc2foodextended:starfruitjellysandwichitem	Starfruit Jelly Sandwich	nutrition 14, saturation 33.6	recipe crafting_shapeless×1 [pamhc2foodextended:starfruitjellysandwichitem]
+item	pamhc2foodextended:starfruitjellytoastitem	Starfruit Jelly Toast	nutrition 12, saturation 28.8	recipe crafting_shapeless×1 [pamhc2foodextended:starfruitjellytoastitem]
+item	pamhc2foodextended:starfruitjuiceitem	Starfruit Juice	nutrition 9, saturation 21.6	recipe crafting_shapeless×1 [pamhc2foodextended:starfruitjuiceitem]	2: pamhc2foodextended:berryvinaigrettesaladitem, pamhc2foodextended:fruitcakeitem
+item	pamhc2foodextended:starfruitpieitem	Starfruit Pie	nutrition 9, saturation 21.6	recipe crafting_shapeless×1 [pamhc2foodextended:starfruitpieitem]
+item	pamhc2foodextended:starfruitsmoothieitem	Starfruit Smoothie	nutrition 11, saturation 26.4	recipe crafting_shapeless×1 [pamhc2foodextended:starfruitsmoothieitem]
+item	pamhc2foodextended:starfruityogurtitem	Starfruit Yogurt	nutrition 7, saturation 16.8	recipe crafting_shapeless×1 [pamhc2foodextended:starfruityogurtitem]
+item	pamhc2foodextended:steakandchipsitem	Steak and Chips	nutrition 10, saturation 24	recipe crafting_shapeless×1 [pamhc2foodextended:steakandchipsitem]
+item	pamhc2foodextended:steakfajitaitem	Steak Fajita	nutrition 16, saturation 38.4	recipe crafting_shapeless×1 [pamhc2foodextended:steakfajitaitem]
+item	pamhc2foodextended:steaktartareitem	Steak Tartare	nutrition 9, saturation 21.6	recipe crafting_shapeless×1 [pamhc2foodextended:steaktartareitem]
+item	pamhc2foodextended:strawberryjellyitem	Strawberry Jelly	nutrition 4, saturation 9.6	recipe crafting_shapeless×1 [pamhc2foodextended:strawberryjellyitem]	5: pamhc2foodextended:etonmessitem, pamhc2foodextended:jellyrollitem (+3)
+item	pamhc2foodextended:strawberryjellysandwichitem	Strawberry Jelly Sandwich	nutrition 12, saturation 28.8	recipe crafting_shapeless×1 [pamhc2foodextended:strawberryjellysandwichitem]
+item	pamhc2foodextended:strawberryjellytoastitem	Strawberry Jelly Toast	nutrition 10, saturation 24	recipe crafting_shapeless×1 [pamhc2foodextended:strawberryjellytoastitem]
+item	pamhc2foodextended:strawberryjuiceitem	Strawberry Juice	nutrition 5, saturation 12	recipe crafting_shapeless×1 [pamhc2foodextended:strawberryjuiceitem]	2: pamhc2foodextended:berryvinaigrettesaladitem, pamhc2foodextended:fruitcakeitem
+item	pamhc2foodextended:strawberrypieitem	Strawberry Pie	nutrition 7, saturation 16.8	recipe crafting_shapeless×1 [pamhc2foodextended:strawberrypieitem]
+item	pamhc2foodextended:strawberryrhubarbpieitem	Strawberry Rhubarb	nutrition 8, saturation 19.2	recipe crafting_shapeless×1 [pamhc2foodextended:strawberryrhubarbpieitem]
+item	pamhc2foodextended:strawberrysmoothieitem	Strawberry Smoothie	nutrition 7, saturation 16.8	recipe crafting_shapeless×1 [pamhc2foodextended:strawberrysmoothieitem]
+item	pamhc2foodextended:strawberrysodaitem	Strawberry Soda	nutrition 4, saturation 9.6	recipe crafting_shapeless×1 [pamhc2foodextended:strawberrysodaitem]	6: pamhc2foodextended:chickentendersmealitem, pamhc2foodextended:cookoutmealitem (+4)
+item	pamhc2foodextended:strawberrysouffleitem	Strawberry Souffle	nutrition 13, saturation 31.2	recipe crafting_shapeless×1 [pamhc2foodextended:strawberrysouffleitem]
+item	pamhc2foodextended:strawberryyogurtitem	Strawberry Yogurt	nutrition 5, saturation 12	recipe crafting_shapeless×1 [pamhc2foodextended:strawberryyogurtitem]
+item	pamhc2foodextended:stuffedchilipeppersitem	Stuffed Chili Peppers	nutrition 13, saturation 31.2	recipe crafting_shapeless×1 [pamhc2foodextended:stuffedchilipeppersitem]
+item	pamhc2foodextended:stuffedeggplantitem	Stuffed Eggplant	nutrition 13, saturation 31.2	recipe crafting_shapeless×1 [pamhc2foodextended:stuffedeggplantitem]
+item	pamhc2foodextended:stuffedmushroomitem	Stuffed Mushroom	nutrition 11, saturation 26.4	recipe crafting_shapeless×1 [pamhc2foodextended:stuffedmushroomitem]
+item	pamhc2foodextended:stuffedpepperitem	Stuffed Pepper	nutrition 8, saturation 19.2	recipe crafting_shapeless×1 [pamhc2foodextended:stuffedpepperitem]
+item	pamhc2foodextended:stuffingitem	Stuffing	nutrition 15, saturation 36	recipe crafting_shapeless×1 [pamhc2foodextended:stuffingitem]
+item	pamhc2foodextended:suaderoitem	Suadero	nutrition 6, saturation 14.4	recipe crafting_shapeless×1 [pamhc2foodextended:suaderoitem]
+item	pamhc2foodextended:succotashitem	Succotash	nutrition 11, saturation 26.4	recipe crafting_shapeless×1 [pamhc2foodextended:succotashitem]
+item	pamhc2foodextended:sugarcookieitem	Sugar Cookie	nutrition 10, saturation 24	recipe crafting_shapeless×1 [pamhc2foodextended:sugarcookieitem]
+item	pamhc2foodextended:summersquashwithradishitem	Summer Squash with Radish	nutrition 11, saturation 26.4	recipe crafting_shapeless×1 [pamhc2foodextended:summersquashwithradishitem]
+item	pamhc2foodextended:sundayhighteaitem	Sunday High Tea	nutrition 19, saturation 45.6	recipe crafting_shapeless×1 [pamhc2foodextended:sundayhighteaitem]
+item	pamhc2foodextended:sundayroastitem	Sunday Roast	nutrition 19, saturation 45.6	recipe crafting_shapeless×1 [pamhc2foodextended:sundayroastitem]
+item	pamhc2foodextended:sunflowerbroccolisaladitem	Sunflower Broccoli Salad	nutrition 12, saturation 28.8	recipe crafting_shapeless×1 [pamhc2foodextended:sunflowerbroccolisaladitem]
+item	pamhc2foodextended:sunflowerseedsbutteritem	Sunflower Seeds Butter	nutrition 2, saturation 4.8	recipe crafting_shapeless×1 [pamhc2foodextended:sunflowerseedsbutteritem]
+item	pamhc2foodextended:sunflowerwheatrollsitem	Sunflower Wheat Rolls	nutrition 10, saturation 24	recipe crafting_shapeless×1 [pamhc2foodextended:sunflowerwheatrollsitem]
+item	pamhc2foodextended:supremepizzaitem	Supreme Pizza	nutrition 21, saturation 50.4	recipe crafting_shapeless×1 [pamhc2foodextended:supremepizzaitem]	1: pamhc2foodextended:pizzasliceitem_supremepizzaitem
+item	pamhc2foodextended:surfandturfitem	Surf and Turf	nutrition 9, saturation 21.6	recipe crafting_shapeless×1 [pamhc2foodextended:surfandturfitem]
+item	pamhc2foodextended:sushiitem	Sushi	nutrition 5, saturation 12	recipe crafting_shapeless×1 [pamhc2foodextended:sushiitem]	1: pamhc2foodextended:bentoboxitem
+item	pamhc2foodextended:swedishmeatballsitem	Swedish Meatballs	nutrition 18, saturation 43.2	recipe crafting_shapeless×1 [pamhc2foodextended:swedishmeatballsitem]
+item	pamhc2foodextended:sweetandsourchickenitem	Sweet and Sour Chicken	nutrition 26, saturation 62.4	recipe crafting_shapeless×1 [pamhc2foodextended:sweetandsourchickenitem]
+item	pamhc2foodextended:sweetandsourmeatballsitem	Sweet and Sour Meatballs	nutrition 19, saturation 45.6	recipe crafting_shapeless×1 [pamhc2foodextended:sweetandsourmeatballsitem]
+item	pamhc2foodextended:sweetandsoursauceitem	Sweet and Sour Sauce	nutrition 19, saturation 45.6	recipe crafting_shapeless×1 [pamhc2foodextended:sweetandsoursauceitem]	2: pamhc2foodextended:sweetandsourchickenitem, pamhc2foodextended:sweetandsourmeatballsitem
+item	pamhc2foodextended:sweetberryjellysandwichitem	Sweet Berry Jelly Sandwich	nutrition 11, saturation 26.4	recipe crafting_shapeless×1 [pamhc2foodextended:sweetberryjellysandwichitem]
+item	pamhc2foodextended:sweetpickleitem	Sweet Pickle	nutrition 10, saturation 24	recipe crafting_shapeless×1 [pamhc2foodextended:sweetpickleitem]	2: pamhc2foodextended:hamsweetpicklesandwichitem, pamhc2foodextended:ploughmanslunchitem
+item	pamhc2foodextended:sweetpotatopieitem	Sweet Potato Pie	nutrition 9, saturation 21.6	recipe crafting_shapeless×1 [pamhc2foodextended:sweetpotatopieitem]
+item	pamhc2foodextended:sweetpotatosouffleitem	Sweet Potato Souffle	nutrition 9, saturation 21.6	recipe crafting_shapeless×1 [pamhc2foodextended:sweetpotatosouffleitem]
+item	pamhc2foodextended:sweetteaitem	Sweet Tea	nutrition 7, saturation 16.8	recipe crafting_shapeless×1 [pamhc2foodextended:sweetteaitem]
+item	pamhc2foodextended:szechuaneggplantitem	Szechuan Eggplant	nutrition 20, saturation 48	recipe crafting_shapeless×1 [pamhc2foodextended:szechuaneggplantitem]
+item	pamhc2foodextended:tacoitem	Taco	nutrition 15, saturation 36	recipe crafting_shapeless×1 [pamhc2foodextended:tacoitem]
+item	pamhc2foodextended:taiyakiitem	Taiyaki	nutrition 11, saturation 26.4	recipe crafting_shapeless×1 [pamhc2foodextended:taiyakiitem]	1: pamhc2foodextended:misosoupitem
+item	pamhc2foodextended:tamarindjellyitem	Tamarind Jelly	nutrition 6, saturation 14.4	recipe crafting_shapeless×1 [pamhc2foodextended:tamarindjellyitem]	3: pamhc2foodextended:jellyrollitem, pamhc2foodextended:tamarindjellysandwichitem (+1)
+item	pamhc2foodextended:tamarindjellysandwichitem	Tamarind Jelly Sandwich	nutrition 14, saturation 33.6	recipe crafting_shapeless×1 [pamhc2foodextended:tamarindjellysandwichitem]
+item	pamhc2foodextended:tamarindjellytoastitem	Tamarind Jelly Toast	nutrition 12, saturation 28.8	recipe crafting_shapeless×1 [pamhc2foodextended:tamarindjellytoastitem]
+item	pamhc2foodextended:tamarindjuiceitem	Tamarind Juice	nutrition 9, saturation 21.6	recipe crafting_shapeless×1 [pamhc2foodextended:tamarindjuiceitem]	2: pamhc2foodextended:berryvinaigrettesaladitem, pamhc2foodextended:fruitcakeitem
+item	pamhc2foodextended:tamarindpieitem	Tamarind Pie	nutrition 9, saturation 21.6	recipe crafting_shapeless×1 [pamhc2foodextended:tamarindpieitem]
+item	pamhc2foodextended:tamarindsmoothieitem	Tamarind Smoothie	nutrition 11, saturation 26.4	recipe crafting_shapeless×1 [pamhc2foodextended:tamarindsmoothieitem]
+item	pamhc2foodextended:tamarindyogurtitem	Tamarind Yogurt	nutrition 7, saturation 16.8	recipe crafting_shapeless×1 [pamhc2foodextended:tamarindyogurtitem]
+item	pamhc2foodextended:tatertotsitem	Tatertots	nutrition 6, saturation 14.4	recipe crafting_shapeless×1 [pamhc2foodextended:tatertotsitem]	1: pamhc2foodextended:hotdishcasseroleitem
+item	pamhc2foodextended:teriyakichickenitem	Teriyaki Chicken	nutrition 15, saturation 36	recipe crafting_shapeless×1 [pamhc2foodextended:teriyakichickenitem]	1: pamhc2foodextended:bentoboxitem
+item	pamhc2foodextended:theatreboxitem	Theatre Box	nutrition 15, saturation 36	recipe crafting_shapeless×1 [pamhc2foodextended:theatreboxitem]
+item	pamhc2foodextended:threebeansaladitem	Three Bean Salad	nutrition 15, saturation 36	recipe crafting_shapeless×1 [pamhc2foodextended:threebeansaladitem]
+item	pamhc2foodextended:timpanoitem	Timpano	nutrition 37, saturation 88.8	recipe crafting_shapeless×1 [pamhc2foodextended:timpanoitem]
+item	pamhc2foodextended:timtamitem	Timtam	nutrition 8, saturation 19.2	recipe crafting_shapeless×1 [pamhc2foodextended:timtamitem]
+item	pamhc2foodextended:tiropitaitem	Tiropita	nutrition 12, saturation 28.8	recipe crafting_shapeless×1 [pamhc2foodextended:tiropitaitem]
+item	pamhc2foodextended:toadintheholeitem	Toad in the Hole	nutrition 21, saturation 50.4	recipe crafting_shapeless×1 [pamhc2foodextended:toadintheholeitem]
+item	pamhc2foodextended:toastedwesternitem	Toasted Western	nutrition 18, saturation 43.2	recipe crafting_shapeless×1 [pamhc2foodextended:toastedwesternitem]
+item	pamhc2foodextended:toastsandwichitem	Toast Sandwich	nutrition 13, saturation 31.2	recipe crafting_shapeless×1 [pamhc2foodextended:toastsandwichitem]
+item	pamhc2foodextended:tomatoherbchickenitem	Tomato Herb Chicken	nutrition 7, saturation 16.8	recipe crafting_shapeless×1 [pamhc2foodextended:tomatoherbchickenitem]
+item	pamhc2foodextended:tomatosoupitem	Tomato Soup	nutrition 9, saturation 21.6	recipe crafting_shapeless×1 [pamhc2foodextended:tomatosoupitem]	2: pamhc2foodextended:homestylelunchitem, pamhc2foodextended:pizzasoupitem
+item	pamhc2foodextended:tortillachipsitem	Torilla Chips	nutrition 8, saturation 19.2	recipe crafting_shapeless×1 [pamhc2foodextended:tortillachipsitem]	3: pamhc2foodextended:chipsandsalsaitem, pamhc2foodextended:deluxenachoesitem (+1)
+item	pamhc2foodextended:tortillaitem	Tortilla	nutrition 4, saturation 9.6	recipe crafting_shapeless×1 [pamhc2foodextended:tortillaitem]	11: pamhc2foodextended:avocadoburritoitem, pamhc2foodextended:beanburritoitem (+9)
+item	pamhc2foodextended:turkishdelightitem	Turkish Delight	nutrition 8, saturation 19.2	recipe crafting_shapeless×1 [pamhc2foodextended:turkishdelightitem]
+item	pamhc2foodextended:vanillaconchasbreaditem	Vanilla Conchas Bread	nutrition 9, saturation 21.6	recipe crafting_shapeless×1 [pamhc2foodextended:vanillaconchasbreaditem]
+item	pamhc2foodextended:vanillaicecreamitem	Vanilla Ice Cream	nutrition 6, saturation 14.4	recipe crafting_shapeless×1 [pamhc2foodextended:vanillaicecreamitem]	6: pamhc2foodextended:bakedalaskaitem, pamhc2foodextended:bananasplititem (+4)
+item	pamhc2foodextended:vanillaitem	Vanilla	nutrition 6, saturation 14.4	recipe crafting_shapeless×1 [pamhc2foodextended:vanillaitem]	8: pamhc2foodextended:imagawayakiitem, pamhc2foodextended:mochicakeitem (+6)
+item	pamhc2foodextended:vegemiteitem	Vegemite	nutrition 6, saturation 14.4	recipe crafting_shapeless×1 [pamhc2foodextended:vegemiteitem]	3: pamhc2foodextended:grilledcheesevegemitetoastitem, pamhc2foodextended:groiledcheesesandwichitem (+1)
+item	pamhc2foodextended:vegemiteontoastitem	Vegemite on Toast	nutrition 12, saturation 28.8	recipe crafting_shapeless×1 [pamhc2foodextended:vegemiteontoastitem]
+item	pamhc2foodextended:vegetablesoupitem	Vegetable Soup	nutrition 11, saturation 26.4	recipe crafting_shapeless×1 [pamhc2foodextended:vegetablesoupitem]
+item	pamhc2foodextended:vegetarianlettucewrapitem	Vegetarian Lettuce Wrap	nutrition 10, saturation 24	recipe crafting_shapeless×1 [pamhc2foodextended:vegetarianlettucewrapitem]
+item	pamhc2foodextended:veggiestirfryitem	Veggie Stirfry	nutrition 12, saturation 28.8	recipe crafting_shapeless×1 [pamhc2foodextended:veggiestirfryitem]
+item	pamhc2foodextended:veggiestripsitem	Veggie Strips	nutrition 13, saturation 31.2	recipe crafting_shapeless×1 [pamhc2foodextended:veggiestripsitem]
+item	pamhc2foodextended:vindalooitem	Vindaloo	nutrition 15, saturation 36	recipe crafting_shapeless×1 [pamhc2foodextended:vindalooitem]
+item	pamhc2foodextended:wafflesitem	Waffles	nutrition 12, saturation 28.8	recipe crafting_shapeless×1 [pamhc2foodextended:wafflesitem]	1: pamhc2foodextended:chickenandwafflesitem
+item	pamhc2foodextended:walnutbutteritem	Walnut Butter	nutrition 2, saturation 4.8	recipe crafting_shapeless×1 [pamhc2foodextended:walnutbutteritem]	54: pamhc2foodextended:applejellysandwichitem, pamhc2foodextended:apricotjellysandwichitem (+52)
+item	pamhc2foodextended:walnutraisinbreaditem	Walnut Raisin Bread	nutrition 10, saturation 24	recipe crafting_shapeless×1 [pamhc2foodextended:walnutraisinbreaditem]
+item	pamhc2foodextended:weekendpicnicitem	Weekend Picnic	nutrition 43, saturation 103	recipe crafting_shapeless×1 [pamhc2foodextended:weekendpicnicitem]
+item	pamhc2foodextended:wontonsoupitem	Wonton Soup	nutrition 13, saturation 31.2	recipe crafting_shapeless×1 [pamhc2foodextended:wontonsoupitem]
+item	pamhc2foodextended:yorkshirepuddingitem	Yorkshire Pudding	nutrition 14, saturation 33.6	recipe crafting_shapeless×1 [pamhc2foodextended:yorkshirepuddingitem]	1: pamhc2foodextended:toadintheholeitem
+item	pamhc2foodextended:zeppoleitem	Zeppole	nutrition 8, saturation 19.2	recipe crafting_shapeless×1 [pamhc2foodextended:zeppoleitem]
+item	pamhc2foodextended:zestyzucchiniitem	Zesty Zucchini	nutrition 13, saturation 31.2	recipe crafting_shapeless×1 [pamhc2foodextended:zestyzucchiniitem]
+item	pamhc2foodextended:zucchinibakeitem	Zucchini Bake	nutrition 17, saturation 40.8	recipe crafting_shapeless×1 [pamhc2foodextended:zucchinibakeitem]
+item	pamhc2foodextended:zucchinifriesitem	Zucchini Fries	nutrition 15, saturation 36	recipe crafting_shapeless×1 [pamhc2foodextended:zucchinifriesitem]

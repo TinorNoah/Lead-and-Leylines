@@ -1,0 +1,3 @@
+kind	id	name	stats	obtain	used_in
+item	forever_production_monitor:production_monitor	ME Production Monitor		recipe crafting_shaped×1 [forever_production_monitor:production_monitor]; mined forever_production_monitor:production_monitor	1: forever_production_monitor:production_tablet
+item	forever_production_monitor:production_tablet	Production Tablet		recipe crafting_shaped×1 [forever_production_monitor:production_tablet]

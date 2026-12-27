@@ -1,0 +1,30 @@
+kind	id	name	stats	obtain	used_in
+block	tf_dnv:wall_mushgloom_torch	Mushgloom Torch	hardness 0
+entity	tf_dnv:twilight_trader	Twilight Trader	misc, health 10, damage 6
+entity-other	tf_dnv:seat	Seat	misc
+item	tf_dnv:alchemy_table	Alchemy Table		mined tf_dnv:alchemy_table
+item	tf_dnv:bonsai	Bonsai		mined tf_dnv:bonsai
+item	tf_dnv:butcher_table	Butcher Table		mined tf_dnv:butcher_table
+item	tf_dnv:composter	Twilight Composter		mined tf_dnv:composter
+item	tf_dnv:flower	Flower		mined tf_dnv:flower
+item	tf_dnv:leather_couch	Leather Couch		mined tf_dnv:leather_couch
+item	tf_dnv:lumber_table	Lumber Table		mined tf_dnv:lumber_table
+item	tf_dnv:miner_helmet	Miner's Helmet	durability 200, armor +2 head, armor_toughness +2 head, knockback_resistance +0.1 head, epicfight_poise:poise +8 head
+item	tf_dnv:moss_pickaxe	Moss Pickaxe	durability 1, attack_damage +1 mainhand, attack_speed -2.8 mainhand, epicfight:stamina -1.5 mainhand, epicfight_poise:poise_damage +150 mainhand, epicfight_poise:stance_damage +8 mainhand
+item	tf_dnv:mushgloom_torch	Mushgloom Torch		mined tf_dnv:mushgloom_torch, tf_dnv:wall_mushgloom_torch; loot tf_dnv:chests/dungeon_shroom
+item	tf_dnv:mushroom_bed	Mushroom Bed		mined tf_dnv:mushroom_bed
+item	tf_dnv:mycologist_table	Mycologist Table		mined tf_dnv:mycologist_table
+item	tf_dnv:shroom_lantern	Shroom Lantern		mined tf_dnv:shroom_lantern
+item	tf_dnv:shroombrella	Shroombrella
+item	tf_dnv:steeleaf_lantern	Steeleaf Lantern		mined tf_dnv:steeleaf_lantern
+item	tf_dnv:trader_token	Trader Token		loot tf_dnv:chests/alchemy, tf_dnv:chests/dungeon, tf_dnv:chests/dungeon_barrel (+55)
+item	tf_dnv:twilight_trader_spawn_egg	Twilight Trader Spawn Egg
+item	tf_dnv:wood_chair	Wood Chair		mined tf_dnv:wood_chair
+item	tf_dnv:wood_table	Wood Table		mined tf_dnv:wood_table
+profession	tf_dnv:alchemy_trader			registry minecraft:villager_profession
+profession	tf_dnv:butcher_trader			registry minecraft:villager_profession
+profession	tf_dnv:farmer_trader			registry minecraft:villager_profession
+profession	tf_dnv:lumber_trader			registry minecraft:villager_profession
+profession	tf_dnv:mycologist_trader			registry minecraft:villager_profession
+structure	tf_dnv:dungeon_hedge		minecraft:jigsaw, surface_structures	tf_dnv:dungeon_hedge spacing 68/16; 8 biomes: twilightforest:clearing, twilightforest:dense_forest, twilightforest:dense_mushroom_forest (+5)
+structure	tf_dnv:twilight_village		minecraft:jigsaw, surface_structures	tf_dnv:twilight_village spacing 68/16; 8 biomes: twilightforest:clearing, twilightforest:dense_forest, twilightforest:dense_mushroom_forest (+5)

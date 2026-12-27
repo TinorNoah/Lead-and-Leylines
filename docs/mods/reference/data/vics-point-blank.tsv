@@ -1,0 +1,333 @@
+kind	id	name	stats	obtain	used_in
+entity-other	pointblank:at4_rocket	entity.pointblank.at4_rocket	misc
+entity-other	pointblank:grenade	entity.pointblank.grenade	misc
+entity-other	pointblank:grenade20mm	entity.pointblank.grenade20mm	misc
+entity-other	pointblank:grenade40mm	entity.pointblank.grenade40mm	misc
+entity-other	pointblank:hl_rebar	entity.pointblank.hl_rebar	misc
+entity-other	pointblank:javelin_rocket	entity.pointblank.javelin_rocket	misc
+entity-other	pointblank:smaw_rocket	entity.pointblank.smaw_rocket	misc
+item	pointblank:aa12	AA12		recipe pointblank:default×1 [pointblank:aa12]
+item	pointblank:acog	ACOG Scope		recipe pointblank:default×1 [pointblank:acog]
+item	pointblank:aimpoint	Aimpoint Sight		recipe pointblank:default×1 [pointblank:aimpoint]
+item	pointblank:aimpoint_t2	Aimpoint Sight (T2)		recipe pointblank:default×1 [pointblank:aimpoint_t2]
+item	pointblank:ak12	AK-12		recipe pointblank:default×1 [pointblank:ak12]
+item	pointblank:ak47	AK-47		recipe pointblank:default×1 [pointblank:ak47]
+item	pointblank:ak74	AK-74		recipe pointblank:default×1 [pointblank:ak74]
+item	pointblank:ak_romgrip	AK-47 Romanian Grip		recipe pointblank:default×1 [pointblank:ak_romgrip]
+item	pointblank:ak_suppressor	AK-47 Suppressor		recipe pointblank:default×1 [pointblank:ak_suppressor]
+item	pointblank:ammo12gauge	12 Gauge		recipe pointblank:default×1 [pointblank:ammo12gauge]
+item	pointblank:ammo338lapua	.338 Lapua		recipe pointblank:default×1 [pointblank:ammo338lapua]
+item	pointblank:ammo357	.357		recipe pointblank:default×1 [pointblank:ammo357]
+item	pointblank:ammo45acp	.45 ACP		recipe pointblank:default×1 [pointblank:ammo45acp]
+item	pointblank:ammo46	4.6mm		recipe pointblank:default×1 [pointblank:ammo46]
+item	pointblank:ammo50ae	.50 AE		recipe pointblank:default×1 [pointblank:ammo50ae]
+item	pointblank:ammo50bmg	.50 BMG		recipe pointblank:default×1 [pointblank:ammo50bmg]
+item	pointblank:ammo545	5.45mm		recipe pointblank:default×1 [pointblank:ammo545]
+item	pointblank:ammo556	5.56mm		recipe pointblank:default×1 [pointblank:ammo556]
+item	pointblank:ammo57	5.7mm		recipe pointblank:default×1 [pointblank:ammo57]
+item	pointblank:ammo68	6.8mm		recipe pointblank:default×1 [pointblank:ammo68]
+item	pointblank:ammo762	7.62mm		recipe pointblank:default×1 [pointblank:ammo762]
+item	pointblank:ammo762x51	7.62x51mm		recipe pointblank:default×1 [pointblank:ammo762x51]
+item	pointblank:ammo9mm	9mm		recipe pointblank:default×1 [pointblank:ammo9mm]
+item	pointblank:ammocreative	Creative Ammo
+item	pointblank:ammodefault	item.pointblank.ammodefault
+item	pointblank:ammolasercharge	Laser Charge		recipe pointblank:default×1 [pointblank:ammolasercharge]
+item	pointblank:an94	AN-94		recipe pointblank:default×1 [pointblank:an94]
+item	pointblank:ar57	AR-57		recipe pointblank:default×1 [pointblank:ar57]
+item	pointblank:ar_muzzlebrake	AR/LMG Muzzle Brake		recipe pointblank:default×1 [pointblank:ar_muzzlebrake]
+item	pointblank:ar_suppressor	AR/LMG Suppressor		recipe pointblank:default×1 [pointblank:ar_suppressor]
+item	pointblank:ar_suppressor_tan	AR/LMG Suppressor (Tan)		recipe pointblank:default×1 [pointblank:ar_suppressor_tan]
+item	pointblank:at4	AT4		recipe pointblank:default×1 [pointblank:at4]
+item	pointblank:at4_rocket	AT4 Rocket		recipe pointblank:default×1 [pointblank:at4_rocket]
+item	pointblank:aug	AUG		recipe pointblank:default×1 [pointblank:aug]
+item	pointblank:aughbar	AUG HBAR		recipe pointblank:default×1 [pointblank:aughbar]
+item	pointblank:ballista	Ballista		recipe pointblank:default×1 [pointblank:ballista]
+item	pointblank:c14	C14		recipe pointblank:default×1 [pointblank:c14]
+item	pointblank:cantedrail	Canted Rail		recipe pointblank:default×1 [pointblank:cantedrail]
+item	pointblank:citoricxs	Citori CXS		recipe pointblank:default×1 [pointblank:citoricxs]
+item	pointblank:cp2077_addvantage	Add-Vantage
+item	pointblank:cp2077_addvantage_black	Add-Vantage (Black)
+item	pointblank:cp2077_arasaka_hjke11_yukimura	HJKE-11 Yukimura
+item	pointblank:cp2077_arasaka_hjke11_yukimura_genjiroh	Genjiroh
+item	pointblank:cp2077_arasaka_hjke11_yukimura_skippy	Skippy
+item	pointblank:cp2077_arasaka_hjsh18_masamune	HJSH-18 Masamune
+item	pointblank:cp2077_arasaka_hjsh18_masamune_rogue	Prejudice
+item	pointblank:cp2077_arasaka_jkex2_kenshin	JKE-X2 Kenshin
+item	pointblank:cp2077_arasaka_jkex2_kenshin_frank	Apparition
+item	pointblank:cp2077_arasaka_jkex2_kenshin_royce	Chaos
+item	pointblank:cp2077_arasaka_jkex2_kenshin_spy	Ambition
+item	pointblank:cp2077_arasaka_nowaki	Nowaki
+item	pointblank:cp2077_arasaka_senkoh_lx	Senkoh LX
+item	pointblank:cp2077_arasaka_senkoh_lx_proto	Raiju
+item	pointblank:cp2077_arasaka_tamayura	Tamayura
+item	pointblank:cp2077_budget_arms_carnage	Carnage
+item	pointblank:cp2077_budget_arms_carnage_guts	Guts
+item	pointblank:cp2077_budget_arms_carnage_judy	Mox
+item	pointblank:cp2077_budget_arms_slaughtomatic	Slaught-O-Matic		recipe crafting_shaped×1 [pointblank:/budget_arms_slaughtomatic_table]
+item	pointblank:cp2077_ca_liberty	Liberty
+item	pointblank:cp2077_ca_liberty_dex	Plan B
+item	pointblank:cp2077_ca_liberty_padre	Seraph
+item	pointblank:cp2077_ca_liberty_rogue	Pride
+item	pointblank:cp2077_ca_liberty_yori	Kongou
+item	pointblank:cp2077_ca_m2067_defender	M2067 Defender
+item	pointblank:cp2077_ca_m2067_defender_kurt	Wild Dog
+item	pointblank:cp2077_ca_unity	Unity
+item	pointblank:cp2077_ca_unity_angelica	Cheetah
+item	pointblank:cp2077_ca_unity_iconic	Her Majesty
+item	pointblank:cp2077_cerberus_behavioral_system	Cerberus Behavioral Component		recipe crafting_shaped×1 [pointblank:/cerberus_behavioral_system]	1: pointblank:/cerberus_behavioral_system_decoded
+item	pointblank:cp2077_cerberus_behavioral_system_decoded	Decoded Cerberus Behavioral Component		recipe crafting_shaped×1 [pointblank:/cerberus_behavioral_system_decoded]
+item	pointblank:cp2077_chimera_core	Chimera Core		recipe crafting_shaped×1, crafting_shapeless×4 [pointblank:/chimera_core (+4)]	5: pointblank:/chimera_core_disassemble, pointblank:/chimera_firecracker (+3)
+item	pointblank:cp2077_chimera_firecracker	Firecracker		recipe crafting_shapeless×1 [pointblank:/chimera_firecracker]	1: pointblank:/chimera_firecracker_disassemble
+item	pointblank:cp2077_chimera_focus	Focus		recipe crafting_shapeless×1 [pointblank:/chimera_focus]	1: pointblank:/chimera_focus_disassemble
+item	pointblank:cp2077_chimera_overclocker	Overclocker		recipe crafting_shapeless×1 [pointblank:/chimera_overclocker]	1: pointblank:/chimera_overclocker_disassemble
+item	pointblank:cp2077_chimera_sharpshooter	Sharpshooter		recipe crafting_shapeless×1 [pointblank:/chimera_sharpshooter]	1: pointblank:/chimera_sharpshooter_disassemble
+item	pointblank:cp2077_clearvue_mk8	ClearVue Mk.8
+item	pointblank:cp2077_cqo_kanone_mini_mk72	CQO Kanone MINI Mk.72
+item	pointblank:cp2077_darra_da8_umbra	DA8 Umbra
+item	pointblank:cp2077_darra_da8_umbra_paco	Carmen
+item	pointblank:cp2077_darra_da8_umbra_xmod2	DA8 Umbra x-MOD2
+item	pointblank:cp2077_darra_dr12_quasar	DR-12 Quasar
+item	pointblank:cp2077_darra_dr12_quasar_baron	Gris-Gris
+item	pointblank:cp2077_darra_dr5_nova	DR-5 Nova
+item	pointblank:cp2077_darra_dr5_nova_doomdoom	Doom Doom
+item	pointblank:cp2077_darra_dr5_nova_hitman	Mancinella
+item	pointblank:cp2077_e255_percipient	E255 Percipient
+item	pointblank:cp2077_e255_percipient_blue	E255 Percipient (Neon Blue)
+item	pointblank:cp2077_e305_prospecta	E305 Prospecta
+item	pointblank:cp2077_fang	Fang
+item	pointblank:cp2077_gaki	Gaki
+item	pointblank:cp2077_gaki_red	Gaki (Red)
+item	pointblank:cp2077_ha_4grit	HA-4 Grit
+item	pointblank:cp2077_ha_4grit_catahoula	Catahoula
+item	pointblank:cp2077_hpo_kanone_max_mk77	HPO Kanone MAX Mk.77
+item	pointblank:cp2077_hpo_kanone_max_mk77_tan	HPO Kanone MAX Mk.77 (Tan)
+item	pointblank:cp2077_hypercritical_red_skin	(Skin) Hypercritical Red
+item	pointblank:cp2077_kanetsugu	Kanetsugu
+item	pointblank:cp2077_kang_tao_a22b_chao	A-22B Chao
+item	pointblank:cp2077_kang_tao_a22b_chao_ogou	Ogou
+item	pointblank:cp2077_kang_tao_g58_dian	G-58 Dian
+item	pointblank:cp2077_kang_tao_g58_dian_yinglong	Yinglong
+item	pointblank:cp2077_katana	Katana
+item	pointblank:cp2077_katana_e3	Errata
+item	pointblank:cp2077_katana_saburo	Satori
+item	pointblank:cp2077_katana_wakako	Byakko
+item	pointblank:cp2077_ma_ma70_hb	MA70 HB
+item	pointblank:cp2077_ma_ma70_hb_xmod2	MA70 HB x-MOD2
+item	pointblank:cp2077_malorian_arms_3516	Malorian Arms 3516
+item	pointblank:cp2077_malorian_arms_overture	Overture
+item	pointblank:cp2077_malorian_arms_overture_cassidy	Amnesty
+item	pointblank:cp2077_malorian_arms_overture_dante	Ol' Reliable
+item	pointblank:cp2077_malorian_arms_overture_dodger	Rosco
+item	pointblank:cp2077_malorian_arms_overture_kerry	Archangel
+item	pointblank:cp2077_malorian_arms_overture_river	Crash
+item	pointblank:cp2077_militech_ar_lexington	AR Raygun Supreme 9000
+item	pointblank:cp2077_militech_hercules_3ax	Hercules 3AX
+item	pointblank:cp2077_militech_m10af_lexington	M-10AF Lexington
+item	pointblank:cp2077_militech_m10af_lexington_rook	Rook
+item	pointblank:cp2077_militech_m10af_lexington_wilson	Dying Night
+item	pointblank:cp2077_militech_m10af_lexington_xmod2	M-10AF Lexington x-MOD2
+item	pointblank:cp2077_militech_m179_achilles	M-179e Achilles
+item	pointblank:cp2077_militech_m179_achilles_nash	Widow Maker
+item	pointblank:cp2077_militech_m179_achilles_xmod2	M-179e Achilles x-MOD2
+item	pointblank:cp2077_militech_m251s_ajax	M251s Ajax
+item	pointblank:cp2077_militech_m251s_ajax_barghest	Pit Bull
+item	pointblank:cp2077_militech_m251s_ajax_moron	Moron Labe
+item	pointblank:cp2077_militech_m76e_omaha	M-76e Omaha
+item	pointblank:cp2077_militech_m76e_omaha_suzie	Lizzie
+item	pointblank:cp2077_militech_mk31_hmg	Mk.31 HMG
+item	pointblank:cp2077_militech_ticon	Ticon
+item	pointblank:cp2077_militech_ticon_gwent	Scorch
+item	pointblank:cp2077_militech_ticon_reed	Pariah
+item	pointblank:cp2077_mk2x_grandstand	Mk.2x Grandstand
+item	pointblank:cp2077_nokota_d5_copperhead	D5 Copperhead
+item	pointblank:cp2077_nokota_d5_copperhead_psalm	Psalm 11:6
+item	pointblank:cp2077_nokota_d5_sidewinder	D5 Sidewinder
+item	pointblank:cp2077_nokota_d5_sidewinder_dws	Divided We Stand
+item	pointblank:cp2077_nokota_ndi_osprey	NDI Osprey
+item	pointblank:cp2077_nue_compensator	Nue Compensator
+item	pointblank:cp2077_os1_gimleteye	OS-1 GimletEye
+item	pointblank:cp2077_project_cynosure_erebus	Project   Erebus    Cynosure
+item	pointblank:cp2077_rostovic_db2_satara	DB-2 Satara
+item	pointblank:cp2077_rostovic_db2_satara_brick	Order
+item	pointblank:cp2077_rostovic_db2_testera	DB-2 Testera
+item	pointblank:cp2077_rostovic_db2_testera_leon	Dezerter
+item	pointblank:cp2077_rostovic_db4_igla	DB-4 Igla
+item	pointblank:cp2077_rostovic_db4_igla_sovereign	Sovereign
+item	pointblank:cp2077_rostovic_db4_palica	DB-4 Palica
+item	pointblank:cp2077_rostovic_kolac	Kolac
+item	pointblank:cp2077_rostovic_kolac_mike	Hypercritical
+item	pointblank:cp2077_so21_saika	SO-21 Saika
+item	pointblank:cp2077_techtronika_metel	Metel
+item	pointblank:cp2077_techtronika_metel_kurt	Bald Eagle
+item	pointblank:cp2077_techtronika_metel_taigan	Taigan
+item	pointblank:cp2077_techtronika_rt46_burya	RT-46 Burya
+item	pointblank:cp2077_techtronika_rt46_burya_comrade	Comrade's Hammer
+item	pointblank:cp2077_techtronika_rt46_burya_king	Coronation
+item	pointblank:cp2077_techtronika_rt46_burya_laika	Laika
+item	pointblank:cp2077_techtronika_spt32_grad	SPT32 Grad
+item	pointblank:cp2077_techtronika_spt32_grad_borzaya	Borzaya
+item	pointblank:cp2077_techtronika_spt32_grad_buck	O'Five
+item	pointblank:cp2077_techtronika_spt32_grad_panam	Overwatch
+item	pointblank:cp2077_techtronika_spt32_grad_sparky	Sparky
+item	pointblank:cp2077_tomahawk	Tomahawk
+item	pointblank:cp2077_tomahawk_agaou	Agaou
+item	pointblank:cp2077_tsunami_kappa	Kappa
+item	pointblank:cp2077_tsunami_kappa_george	Crimestopper
+item	pointblank:cp2077_tsunami_kappa_xmod2	Kappa x-MOD2
+item	pointblank:cp2077_tsunami_kyubi	Kyubi
+item	pointblank:cp2077_tsunami_kyubi_chinook	Chinook
+item	pointblank:cp2077_tsunami_kyubi_myers	Hawk
+item	pointblank:cp2077_tsunami_kyubi_xmod2	Kyubi x-MOD2
+item	pointblank:cp2077_tsunami_nekomata	Nekomata
+item	pointblank:cp2077_tsunami_nekomata_breakthrough	Breakthrough
+item	pointblank:cp2077_tsunami_nekomata_foxhound	Foxhound
+item	pointblank:cp2077_tsunami_nue	Nue
+item	pointblank:cp2077_tsunami_nue_bree	Riskit
+item	pointblank:cp2077_tsunami_nue_jackie	La Chingona Dorada
+item	pointblank:cp2077_tsunami_nue_maiko	Death and Taxes
+item	pointblank:cp2077_tsunami_rasetsu	Rasetsu
+item	pointblank:cp2077_tsunami_rasetsu_suppressor	Rasetsu Integrated Suppressor System
+item	pointblank:cp2077_type_2067	Type 2067
+item	pointblank:cp2077_xc_10_cetus	XC-10 Cetus
+item	pointblank:cp2077_xc_10_strix	XC-10 Strix
+item	pointblank:delta	Delta Sight		recipe pointblank:default×1 [pointblank:delta]
+item	pointblank:deserteagle	Desert Eagle		recipe pointblank:default×1 [pointblank:deserteagle]
+item	pointblank:drake_scope	Drake Scope		recipe pointblank:default×1 [pointblank:drake_scope]
+item	pointblank:eaglescope	Eagle Scope		recipe pointblank:default×1 [pointblank:eaglescope]
+item	pointblank:fn40	FN-40 Underbarrel Grenade Launcher
+item	pointblank:foregrip	Foregrip		recipe pointblank:default×1 [pointblank:foregrip]
+item	pointblank:foregrip_tan	Foregrip (Tan)		recipe pointblank:default×1 [pointblank:foregrip_tan]
+item	pointblank:g3	G3		recipe pointblank:default×1 [pointblank:g3]
+item	pointblank:g36c	G36C		recipe pointblank:default×1 [pointblank:g36c]
+item	pointblank:g36k	G36K		recipe pointblank:default×1 [pointblank:g36k]
+item	pointblank:g41	G41		recipe pointblank:default×1 [pointblank:g41]
+item	pointblank:ggo_fiveseven	Five-SeveN
+item	pointblank:ggo_hecate	PGM Ultima Ratio Hecate II
+item	pointblank:ggo_kagemitsu	Kagemitsu G4
+item	pointblank:ggo_migita	Migita
+item	pointblank:ggo_pchan	P-Chan
+item	pointblank:ggo_pistolrail	HG Rail
+item	pointblank:ggo_sirius2	Sirius-2
+item	pointblank:ggo_sirius2silencer	Sirius-2 Suppressor
+item	pointblank:glock17	Glock-17		recipe pointblank:default×1 [pointblank:glock17]
+item	pointblank:glock18	Glock-18		recipe pointblank:default×1 [pointblank:glock18]
+item	pointblank:glockstock	Glock Stock		recipe pointblank:default×1 [pointblank:glockstock]
+item	pointblank:gm6lynx	GM6 Lynx		recipe pointblank:default×1 [pointblank:gm6lynx]
+item	pointblank:gp25	GP-25 Underbarrel Grenade Launcher		recipe pointblank:default×1 [pointblank:gp25]
+item	pointblank:grenade	Frag Grenade
+item	pointblank:grenade20mm	Grenade 20mm		recipe pointblank:default×1 [pointblank:grenade20mm]
+item	pointblank:grenade40mm	Grenade 40mm		recipe pointblank:default×1 [pointblank:grenade40mm]
+item	pointblank:guninternals	Gun Internals		recipe crafting_shaped×1 [pointblank:guninternals]	68: pointblank:/budget_arms_slaughtomatic_table, pointblank:aa12 (+66)
+item	pointblank:gunmetal_ingot	Gunmetal Ingot		recipe blasting×1, crafting_shaped×1, smelting×1 [pointblank:gunmetal_ingot_from_blasting_gunmetal_mesh (+2)]	117: lead_leylines:gated_pointblank_printer, pointblank:/chimera_core (+115)
+item	pointblank:gunmetal_mesh	Gunmetal Mesh		recipe crafting_shaped×1 [pointblank:gunmetal_mesh]	2: pointblank:gunmetal_ingot_from_blasting_gunmetal_mesh, pointblank:gunmetal_ingot_from_smelting_gunmetal_mesh
+item	pointblank:gunmetal_nugget	Gunmetal Nugget		recipe crafting_shapeless×1 [pointblank:gunmetal_nugget]	1: pointblank:gunmetal_ingot_from_nuggets
+item	pointblank:hamr	HAMR Scope		recipe pointblank:default×1 [pointblank:hamr]
+item	pointblank:hawk_scope	Hawk Scope		recipe pointblank:default×1 [pointblank:hawk_scope]
+item	pointblank:heragrip	Hera Grip		recipe pointblank:default×1 [pointblank:heragrip]
+item	pointblank:hi_red	HI-RED Scope		recipe pointblank:default×1 [pointblank:hi_red]
+item	pointblank:hi_red_zoom	HI-RED Zoom Module		recipe pointblank:default×1 [pointblank:hi_red_zoom]
+item	pointblank:hk416	HK416		recipe pointblank:default×1 [pointblank:hk416]
+item	pointblank:hl_coltpython	Colt Python
+item	pointblank:hl_crowbar	Crowbar		recipe pointblank:default×1 [pointblank:/hl_crowbar]
+item	pointblank:hl_mp5	MP5
+item	pointblank:hl_mp7	MP7
+item	pointblank:hl_omegasight	Omega Sight
+item	pointblank:hl_pulserifle	Overwatch Pulse Rifle
+item	pointblank:hl_pythonlaser	Colt Python Laser Sight
+item	pointblank:hl_rebar	Rebar		recipe pointblank:default×1 [pointblank:/hl_rebar]
+item	pointblank:hl_resistancecrossbow	Resistance Crossbow
+item	pointblank:hl_resistancescope	Resistance Scope
+item	pointblank:hl_spas12	SPAS-12
+item	pointblank:hl_taucannon	Tau Cannon
+item	pointblank:hl_uspmatch	USP Match
+item	pointblank:holographic	Holographic Sight		recipe pointblank:default×1 [pointblank:holographic]
+item	pointblank:holographic558	Holographic Sight (558)		recipe pointblank:default×1 [pointblank:holographic558]
+item	pointblank:holographic_em	Holographic Sight (EM)		recipe pointblank:default×1 [pointblank:holographic_em]
+item	pointblank:hp_suppressor	HP Suppressor		recipe pointblank:default×1 [pointblank:hp_suppressor]
+item	pointblank:hs12	HS-12		recipe pointblank:default×1 [pointblank:hs12]
+item	pointblank:javelin	FGM-148 Javelin		recipe pointblank:default×1 [pointblank:javelin]
+item	pointblank:javelin_rocket	FGM-148 Javelin Missile		recipe pointblank:default×1 [pointblank:javelin_rocket]
+item	pointblank:l96a1	L96A1		recipe pointblank:default×1 [pointblank:l96a1]
+item	pointblank:l96a1_hyperbeast	(Skin) L96A1_HYPERBEAST
+item	pointblank:lamg	LAMG		recipe pointblank:default×1 [pointblank:lamg]
+item	pointblank:m1014	M1014		recipe pointblank:default×1 [pointblank:m1014]
+item	pointblank:m134minigun	M134 Minigun		recipe pointblank:default×1 [pointblank:m134minigun]
+item	pointblank:m16a1	M16A1		recipe pointblank:default×1 [pointblank:m16a1]
+item	pointblank:m16a3kit	M16A3 Kit		recipe pointblank:default×1 [pointblank:m16a3kit]
+item	pointblank:m1911a1	M1911A1		recipe pointblank:default×1 [pointblank:m1911a1]
+item	pointblank:m203launcher	M203 Underbarrel Grenade Launcher		recipe pointblank:default×1 [pointblank:m203launcher]
+item	pointblank:m249	M249		recipe pointblank:default×1 [pointblank:m249]
+item	pointblank:m32mgl	Milkor MGL		recipe pointblank:default×1 [pointblank:m32mgl]
+item	pointblank:m4a1	M4A1		recipe pointblank:default×1 [pointblank:m4a1]
+item	pointblank:m4a1_asiimov	(Skin) M4A1 ASIIMOV
+item	pointblank:m4a1mod1	M4A1 MOD I		recipe pointblank:default×1 [pointblank:m4a1mod1]
+item	pointblank:m4sopmodii	M4 SOPMOD II		recipe pointblank:default×1 [pointblank:m4sopmodii]
+item	pointblank:m4sopmodii_bartender	(Skin) M4 SOPMOD II Bartender
+item	pointblank:m590	M590		recipe pointblank:default×1 [pointblank:m590]
+item	pointblank:m870	M870		recipe pointblank:default×1 [pointblank:m870]
+item	pointblank:m870modshotgun	M870 MOD Underbarrel Shotgun		recipe pointblank:default×1 [pointblank:m870modshotgun]
+item	pointblank:m9	M9		recipe pointblank:default×1 [pointblank:m9]
+item	pointblank:m950	M950		recipe pointblank:default×1 [pointblank:m950]
+item	pointblank:m9_stock	M9 Stock		recipe pointblank:default×1 [pointblank:m9_stock]
+item	pointblank:mk14ebr	Mk14 EBR		recipe pointblank:default×1 [pointblank:mk14ebr]
+item	pointblank:mk48	Mk48		recipe pointblank:default×1 [pointblank:mk48]
+item	pointblank:moa	MOA Sight		recipe pointblank:default×1 [pointblank:moa]
+item	pointblank:moa_hg	HG MOA Sight		recipe pointblank:default×1 [pointblank:moa_hg]
+item	pointblank:motor	Minigun Motor			1: pointblank:m134minigun
+item	pointblank:mp5	MP5		recipe pointblank:default×1 [pointblank:mp5]
+item	pointblank:mp7	MP7		recipe pointblank:default×1 [pointblank:mp7]
+item	pointblank:operatorreflex	Operator Reflex Sight		recipe pointblank:default×1 [pointblank:operatorreflex]
+item	pointblank:p30l	P30L		recipe pointblank:default×1 [pointblank:p30l]
+item	pointblank:p30l_compensator	P30L Compensator
+item	pointblank:p90	P90		recipe pointblank:default×1 [pointblank:p90]
+item	pointblank:pbext_4570govt	.45-70 Gov't		recipe pointblank:default×1 [pointblank:/pbext_4570govt]
+item	pointblank:pbext_9x39mm	9x39mm		recipe pointblank:default×1 [pointblank:/pbext_9x39mm]
+item	pointblank:pbext_akm	AKM
+item	pointblank:pbext_akm74s	AKM-74S
+item	pointblank:pbext_aks74u	AKS-74U
+item	pointblank:pbext_asval	AS Val
+item	pointblank:pbext_malyuk	Malyuk
+item	pointblank:pbext_mk2	Mk2 Carbine
+item	pointblank:pbext_pkm	PKM
+item	pointblank:pbext_pkp	PKP
+item	pointblank:pbext_vintorezkit	VSS Vintorez Kit
+item	pointblank:precision_scope	Precision Scope		recipe pointblank:default×1 [pointblank:precision_scope]
+item	pointblank:printer	Weapon Printer		recipe kubejs:shaped×1 [lead_leylines:gated_pointblank_printer]; mined pointblank:printer	1: lead_leylines:keystone_1_bastion
+item	pointblank:processor	KamiCat Processor		recipe crafting_shaped×1 [pointblank:processor]	3: pointblank:/cerberus_behavioral_system_decoded, pointblank:javelin (+1)
+item	pointblank:rf_suppressor	RF Suppressor		recipe pointblank:default×1 [pointblank:rf_suppressor]
+item	pointblank:rhino	Rhino		recipe pointblank:default×1 [pointblank:rhino]
+item	pointblank:ro635	RO635		recipe pointblank:default×1 [pointblank:ro635]
+item	pointblank:rspec	R-Spec Sight		recipe pointblank:default×1 [pointblank:rspec]
+item	pointblank:scarl	Scar-L Tactical		recipe pointblank:default×1 [pointblank:scarl]
+item	pointblank:scarl_iss	Scar-L Integral Suppressor System		recipe pointblank:default×1 [pointblank:scarl_iss]
+item	pointblank:sg_suppressor	SG Suppressor		recipe pointblank:default×1 [pointblank:sg_suppressor]
+item	pointblank:shortgrip	Shortgrip		recipe pointblank:default×1 [pointblank:shortgrip]
+item	pointblank:sl8	SL8		recipe pointblank:default×1 [pointblank:sl8]
+item	pointblank:smaw	Mk-153 SMAW		recipe pointblank:default×1 [pointblank:smaw]
+item	pointblank:smaw_rocket	Mk-153 SMAW HE Rocket		recipe pointblank:default×1 [pointblank:smaw_rocket]
+item	pointblank:smg_muzzlebrake	SMG/HG Muzzle Brake		recipe pointblank:default×1 [pointblank:smg_muzzlebrake]
+item	pointblank:smg_suppressor	SMG/HG Suppressor		recipe pointblank:default×1 [pointblank:smg_suppressor]
+item	pointblank:spas12	SPAS-12		recipe pointblank:default×1 [pointblank:spas12]
+item	pointblank:spear	Spear Scope		recipe pointblank:default×1 [pointblank:spear]
+item	pointblank:spearblack	Spear Scope (Black)		recipe pointblank:default×1 [pointblank:spearblack]
+item	pointblank:specter	Specter Scope		recipe pointblank:default×1 [pointblank:specter]
+item	pointblank:srs	SRS Sight		recipe pointblank:default×1 [pointblank:srs]
+item	pointblank:star15	ST AR-15		recipe pointblank:default×1 [pointblank:star15]
+item	pointblank:star15mod3receiver	ST AR-15 MOD 3 Receiver		recipe pointblank:default×1 [pointblank:star15mod3receiver]
+item	pointblank:stubbygrip	Stubby Grip
+item	pointblank:stubbygriptan	Stubby Grip (Tan)		recipe pointblank:default×1 [pointblank:stubbygriptan]
+item	pointblank:tmp	TMP		recipe pointblank:default×1 [pointblank:tmp]
+item	pointblank:tti_viper	TTI Viper		recipe pointblank:default×1 [pointblank:tti_viper]
+item	pointblank:uar10	UAR-10		recipe pointblank:default×1 [pointblank:uar10]
+item	pointblank:ulg99cannon	ULG-99 Underbarrel Laser Rifle		recipe pointblank:default×1 [pointblank:ulg99cannon]
+item	pointblank:ump45	UMP-45 Tactical		recipe pointblank:default×1 [pointblank:ump45]
+item	pointblank:usp45	USP .45		recipe pointblank:default×1 [pointblank:usp45]
+item	pointblank:vector	Vector		recipe pointblank:default×1 [pointblank:vector]
+item	pointblank:wa2000	WA2000		recipe pointblank:default×1 [pointblank:wa2000]
+item	pointblank:wolf_scope	Wolf Scope		recipe pointblank:default×1 [pointblank:wolf_scope]
+item	pointblank:workstation	Arms Dealer Workstation		mined pointblank:workstation
+item	pointblank:xm29	XM29		recipe pointblank:default×1 [pointblank:xm29]
+item	pointblank:xm3	XM3		recipe pointblank:default×1 [pointblank:xm3]
+item	pointblank:xm7	XM7		recipe pointblank:default×1 [pointblank:xm7]
+item	pointblank:xm7_suppressor	XM7 Suppressor		recipe pointblank:default×1 [pointblank:xm7_suppressor]
+profession	pointblank:arms_dealer			registry minecraft:villager_profession

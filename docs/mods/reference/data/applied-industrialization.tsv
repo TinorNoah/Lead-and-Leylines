@@ -1,0 +1,6 @@
+kind	id	name	stats	obtain	used_in
+item	aeind:advanced_extended_pattern_input_hatch	Advanced Extended Pattern Input Hatch		recipe extendedae:crystal_assembler×1 [aeind:advanced_extended_pattern_input_hatch]; mined aeind:advanced_extended_pattern_input_hatch
+item	aeind:advanced_pattern_input_hatch	Advanced Pattern Input Hatch		recipe crafting_shapeless×2 [aeind:advanced_pattern_input_hatch (+1)]; mined aeind:advanced_pattern_input_hatch	2: aeind:advanced_extended_pattern_input_hatch, aeind:me_output_hatch_from_advanced_pattern_input_hatch
+item	aeind:cross_thread_parallel_warehouse	Cross-Thread Parallel Warehouse		recipe modern_industrialization:assembler×1 [aeind:cross_thread_parallel_warehouse]; mined aeind:cross_thread_parallel_warehouse
+item	aeind:me_output_hatch	Pattern Output Hatch		recipe crafting_shapeless×2 [aeind:me_output_hatch (+1)]; mined aeind:me_output_hatch	1: aeind:advanced_pattern_input_hatch_from_me_output_hatch
+item	aeind:thread_warehouse	Thread Warehouse		mined aeind:thread_warehouse

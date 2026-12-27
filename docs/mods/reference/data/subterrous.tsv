@@ -1,0 +1,561 @@
+kind	id	name	stats	obtain	used_in
+biome	subterrous:redstone_caves	Redstone Caves	temperature 0.7	in excessive_utilities:quantum_quarry, minecraft:overworld	76 spawn rows
+biome	subterrous:rootwood_thicket	Rootwood Thicket	temperature 0.6	in excessive_utilities:quantum_quarry, minecraft:overworld	78 spawn rows
+block	subterrous:amethyst_wall_torch	Amethyst Torch	hardness 0
+block	subterrous:citrine_wall_torch	Citrine Torch	hardness 0
+block	subterrous:diamond_wall_torch	Diamond Torch	hardness 0
+block	subterrous:emerald_wall_torch	Emerald Torch	hardness 0
+block	subterrous:lapis_wall_torch	Lapis Torch	hardness 0
+block	subterrous:ledger_lectern	Ledger Lectern	hardness 2.5
+block	subterrous:note_channel_base	Note Channel	hardness 0.8
+block	subterrous:potted_citrine_rose	Citrine Rose	hardness 0
+block	subterrous:potted_glimmering_rosebud	Glimmering Rosebud	hardness 0
+block	subterrous:potted_rootwood_rootlet	Rootwood Rootlet	hardness 0
+block	subterrous:potted_white_azalea	White Azalea	hardness 0
+block	subterrous:potted_yellow_azalea	Yellow Azalea	hardness 0
+block	subterrous:quartz_wall_torch	Quartz Torch	hardness 0
+block	subterrous:rootwood_rootlet	Root Fruit	hardness 0
+block	subterrous:rootwood_wall_hanging_sign	Rootwood Hanging Sign	hardness 1
+block	subterrous:rootwood_wall_sign	Rootwood Sign	hardness 1
+block	subterrous:virid_wall_hanging_sign	Virid Hanging Sign	hardness 1
+block	subterrous:virid_wall_sign	Virid Sign	hardness 1
+effect	subterrous:red_fever	Red Fever
+enchantment	subterrous:battering	Battering	max level 3	on #subterrous:enchantable/heavy_shield
+enchantment	subterrous:concussive	Concussive	max level 1	on #subterrous:enchantable/heavy_shield
+entity	subterrous:erythmite	Erythmite	erythmite_st, health 10	spawns in 1 biomes: subterrous:redstone_caves	loot subterrous:entities/erythmite
+entity	subterrous:miasmer	Miasmer	monster, health 40	spawns in 1 biomes: subterrous:redstone_caves	loot subterrous:entities/miasmer
+entity	subterrous:sparkslime	Sparkslime	monster, health 20, damage 2	spawns in 1 biomes: subterrous:redstone_caves	loot subterrous:entities/sparkslime
+entity-other	subterrous:bulwark	Bulwark	misc
+entity-other	subterrous:dnt	Primed DNT	misc
+entity-other	subterrous:dnt_minecart	Minecart with DNT	misc
+entity-other	subterrous:large_effect_cloud	Large Effect Cloud	misc
+entity-other	subterrous:redrift_cloud	Redrift Cloud	misc
+entity-other	subterrous:sparkgel_arrow	Sparkgel Arrow	misc
+entity-other	subterrous:throwing_pick	Throwing Pick	misc
+item	delicate_dyes:blurple_glass_bulb	Blurple Glass Bulb		mined delicate_dyes:blurple_glass_bulb
+item	delicate_dyes:blurple_inventory_node	Blurple Inventory Node		mined delicate_dyes:blurple_inventory_node
+item	delicate_dyes:blurple_ledger	Blurple Ledger
+item	delicate_dyes:blurple_marlstone	Blurple Marlstone		mined delicate_dyes:blurple_marlstone	74: ars_nouveau:conjuration_essence_to_end_stone, ars_nouveau:fire_essence_to_magma_block (+72)
+item	delicate_dyes:blurple_marlstone_brick_slab	Blurple Marlstone Brick Slab		mined delicate_dyes:blurple_marlstone_brick_slab
+item	delicate_dyes:blurple_marlstone_brick_stairs	Blurple Marlstone Brick Stairs		mined delicate_dyes:blurple_marlstone_brick_stairs
+item	delicate_dyes:blurple_marlstone_brick_wall	Blurple Marlstone Brick Wall		mined delicate_dyes:blurple_marlstone_brick_wall
+item	delicate_dyes:blurple_marlstone_bricks	Blurple Marlstone Bricks		mined delicate_dyes:blurple_marlstone_bricks
+item	delicate_dyes:blurple_marlstone_slab	Blurple Marlstone Slab		mined delicate_dyes:blurple_marlstone_slab
+item	delicate_dyes:blurple_marlstone_stairs	Blurple Marlstone Stairs		mined delicate_dyes:blurple_marlstone_stairs
+item	delicate_dyes:blurple_marlstone_wall	Blurple Marlstone Wall		mined delicate_dyes:blurple_marlstone_wall
+item	delicate_dyes:canary_glass_bulb	Canary Glass Bulb		mined delicate_dyes:canary_glass_bulb
+item	delicate_dyes:canary_inventory_node	Canary Inventory Node		mined delicate_dyes:canary_inventory_node
+item	delicate_dyes:canary_ledger	Canary Ledger
+item	delicate_dyes:canary_marlstone	Canary Marlstone		mined delicate_dyes:canary_marlstone	74: ars_nouveau:conjuration_essence_to_end_stone, ars_nouveau:fire_essence_to_magma_block (+72)
+item	delicate_dyes:canary_marlstone_brick_slab	Canary Marlstone Brick Slab		mined delicate_dyes:canary_marlstone_brick_slab
+item	delicate_dyes:canary_marlstone_brick_stairs	Canary Marlstone Brick Stairs		mined delicate_dyes:canary_marlstone_brick_stairs
+item	delicate_dyes:canary_marlstone_brick_wall	Canary Marlstone Brick Wall		mined delicate_dyes:canary_marlstone_brick_wall
+item	delicate_dyes:canary_marlstone_bricks	Canary Marlstone Bricks		mined delicate_dyes:canary_marlstone_bricks
+item	delicate_dyes:canary_marlstone_slab	Canary Marlstone Slab		mined delicate_dyes:canary_marlstone_slab
+item	delicate_dyes:canary_marlstone_stairs	Canary Marlstone Stairs		mined delicate_dyes:canary_marlstone_stairs
+item	delicate_dyes:canary_marlstone_wall	Canary Marlstone Wall		mined delicate_dyes:canary_marlstone_wall
+item	delicate_dyes:coral_glass_bulb	Coral Glass Bulb		mined delicate_dyes:coral_glass_bulb
+item	delicate_dyes:coral_inventory_node	Coral Inventory Node		mined delicate_dyes:coral_inventory_node
+item	delicate_dyes:coral_ledger	Coral Ledger
+item	delicate_dyes:coral_marlstone	Coral Marlstone		mined delicate_dyes:coral_marlstone	74: ars_nouveau:conjuration_essence_to_end_stone, ars_nouveau:fire_essence_to_magma_block (+72)
+item	delicate_dyes:coral_marlstone_brick_slab	Coral Marlstone Brick Slab		mined delicate_dyes:coral_marlstone_brick_slab
+item	delicate_dyes:coral_marlstone_brick_stairs	Coral Marlstone Brick Stairs		mined delicate_dyes:coral_marlstone_brick_stairs
+item	delicate_dyes:coral_marlstone_brick_wall	Coral Marlstone Brick Wall		mined delicate_dyes:coral_marlstone_brick_wall
+item	delicate_dyes:coral_marlstone_bricks	Coral Marlstone Bricks		mined delicate_dyes:coral_marlstone_bricks
+item	delicate_dyes:coral_marlstone_slab	Coral Marlstone Slab		mined delicate_dyes:coral_marlstone_slab
+item	delicate_dyes:coral_marlstone_stairs	Coral Marlstone Stairs		mined delicate_dyes:coral_marlstone_stairs
+item	delicate_dyes:coral_marlstone_wall	Coral Marlstone Wall		mined delicate_dyes:coral_marlstone_wall
+item	delicate_dyes:lavender_glass_bulb	Lavender Glass Bulb		mined delicate_dyes:lavender_glass_bulb
+item	delicate_dyes:lavender_inventory_node	Lavender Inventory Node		mined delicate_dyes:lavender_inventory_node
+item	delicate_dyes:lavender_ledger	Lavender Ledger
+item	delicate_dyes:lavender_marlstone	Lavender Marlstone		mined delicate_dyes:lavender_marlstone	74: ars_nouveau:conjuration_essence_to_end_stone, ars_nouveau:fire_essence_to_magma_block (+72)
+item	delicate_dyes:lavender_marlstone_brick_slab	Lavender Marlstone Brick Slab		mined delicate_dyes:lavender_marlstone_brick_slab
+item	delicate_dyes:lavender_marlstone_brick_stairs	Lavender Marlstone Brick Stairs		mined delicate_dyes:lavender_marlstone_brick_stairs
+item	delicate_dyes:lavender_marlstone_brick_wall	Lavender Marlstone Brick Wall		mined delicate_dyes:lavender_marlstone_brick_wall
+item	delicate_dyes:lavender_marlstone_bricks	Lavender Marlstone Bricks		mined delicate_dyes:lavender_marlstone_bricks
+item	delicate_dyes:lavender_marlstone_slab	Lavender Marlstone Slab		mined delicate_dyes:lavender_marlstone_slab
+item	delicate_dyes:lavender_marlstone_stairs	Lavender Marlstone Stairs		mined delicate_dyes:lavender_marlstone_stairs
+item	delicate_dyes:lavender_marlstone_wall	Lavender Marlstone Wall		mined delicate_dyes:lavender_marlstone_wall
+item	delicate_dyes:rose_glass_bulb	Rose Glass Bulb		mined delicate_dyes:rose_glass_bulb
+item	delicate_dyes:rose_inventory_node	Rose Inventory Node		mined delicate_dyes:rose_inventory_node
+item	delicate_dyes:rose_ledger	Rose Ledger
+item	delicate_dyes:rose_marlstone	Rose Marlstone		mined delicate_dyes:rose_marlstone	74: ars_nouveau:conjuration_essence_to_end_stone, ars_nouveau:fire_essence_to_magma_block (+72)
+item	delicate_dyes:rose_marlstone_brick_slab	Rose Marlstone Brick Slab		mined delicate_dyes:rose_marlstone_brick_slab
+item	delicate_dyes:rose_marlstone_brick_stairs	Rose Marlstone Brick Stairs		mined delicate_dyes:rose_marlstone_brick_stairs
+item	delicate_dyes:rose_marlstone_brick_wall	Rose Marlstone Brick Wall		mined delicate_dyes:rose_marlstone_brick_wall
+item	delicate_dyes:rose_marlstone_bricks	Rose Marlstone Bricks		mined delicate_dyes:rose_marlstone_bricks
+item	delicate_dyes:rose_marlstone_slab	Rose Marlstone Slab		mined delicate_dyes:rose_marlstone_slab
+item	delicate_dyes:rose_marlstone_stairs	Rose Marlstone Stairs		mined delicate_dyes:rose_marlstone_stairs
+item	delicate_dyes:rose_marlstone_wall	Rose Marlstone Wall		mined delicate_dyes:rose_marlstone_wall
+item	delicate_dyes:sacramento_glass_bulb	Sacramento Glass Bulb		mined delicate_dyes:sacramento_glass_bulb
+item	delicate_dyes:sacramento_inventory_node	Sacramento Inventory Node		mined delicate_dyes:sacramento_inventory_node
+item	delicate_dyes:sacramento_ledger	Sacramento Ledger
+item	delicate_dyes:sacramento_marlstone	Sacramento Marlstone		mined delicate_dyes:sacramento_marlstone	74: ars_nouveau:conjuration_essence_to_end_stone, ars_nouveau:fire_essence_to_magma_block (+72)
+item	delicate_dyes:sacramento_marlstone_brick_slab	Sacramento Marlstone Brick Slab		mined delicate_dyes:sacramento_marlstone_brick_slab
+item	delicate_dyes:sacramento_marlstone_brick_stairs	Sacramento Marlstone Brick Stairs		mined delicate_dyes:sacramento_marlstone_brick_stairs
+item	delicate_dyes:sacramento_marlstone_brick_wall	Sacramento Marlstone Brick Wall		mined delicate_dyes:sacramento_marlstone_brick_wall
+item	delicate_dyes:sacramento_marlstone_bricks	Sacramento Marlstone Bricks		mined delicate_dyes:sacramento_marlstone_bricks
+item	delicate_dyes:sacramento_marlstone_slab	Sacramento Marlstone Slab		mined delicate_dyes:sacramento_marlstone_slab
+item	delicate_dyes:sacramento_marlstone_stairs	Sacramento Marlstone Stairs		mined delicate_dyes:sacramento_marlstone_stairs
+item	delicate_dyes:sacramento_marlstone_wall	Sacramento Marlstone Wall		mined delicate_dyes:sacramento_marlstone_wall
+item	delicate_dyes:sangria_glass_bulb	Sangria Glass Bulb		mined delicate_dyes:sangria_glass_bulb
+item	delicate_dyes:sangria_inventory_node	Sangria Inventory Node		mined delicate_dyes:sangria_inventory_node
+item	delicate_dyes:sangria_ledger	Sangria Ledger
+item	delicate_dyes:sangria_marlstone	Sangria Marlstone		mined delicate_dyes:sangria_marlstone	74: ars_nouveau:conjuration_essence_to_end_stone, ars_nouveau:fire_essence_to_magma_block (+72)
+item	delicate_dyes:sangria_marlstone_brick_slab	Sangria Marlstone Brick Slab		mined delicate_dyes:sangria_marlstone_brick_slab
+item	delicate_dyes:sangria_marlstone_brick_stairs	Sangria Marlstone Brick Stairs		mined delicate_dyes:sangria_marlstone_brick_stairs
+item	delicate_dyes:sangria_marlstone_brick_wall	Sangria Marlstone Brick Wall		mined delicate_dyes:sangria_marlstone_brick_wall
+item	delicate_dyes:sangria_marlstone_bricks	Sangria Marlstone Bricks		mined delicate_dyes:sangria_marlstone_bricks
+item	delicate_dyes:sangria_marlstone_slab	Sangria Marlstone Slab		mined delicate_dyes:sangria_marlstone_slab
+item	delicate_dyes:sangria_marlstone_stairs	Sangria Marlstone Stairs		mined delicate_dyes:sangria_marlstone_stairs
+item	delicate_dyes:sangria_marlstone_wall	Sangria Marlstone Wall		mined delicate_dyes:sangria_marlstone_wall
+item	delicate_dyes:sky_glass_bulb	Sky Glass Bulb		mined delicate_dyes:sky_glass_bulb
+item	delicate_dyes:sky_inventory_node	Sky Inventory Node		mined delicate_dyes:sky_inventory_node
+item	delicate_dyes:sky_ledger	Sky Ledger
+item	delicate_dyes:sky_marlstone	Sky Marlstone		mined delicate_dyes:sky_marlstone	74: ars_nouveau:conjuration_essence_to_end_stone, ars_nouveau:fire_essence_to_magma_block (+72)
+item	delicate_dyes:sky_marlstone_brick_slab	Sky Marlstone Brick Slab		mined delicate_dyes:sky_marlstone_brick_slab
+item	delicate_dyes:sky_marlstone_brick_stairs	Sky Marlstone Brick Stairs		mined delicate_dyes:sky_marlstone_brick_stairs
+item	delicate_dyes:sky_marlstone_brick_wall	Sky Marlstone Brick Wall		mined delicate_dyes:sky_marlstone_brick_wall
+item	delicate_dyes:sky_marlstone_bricks	Sky Marlstone Bricks		mined delicate_dyes:sky_marlstone_bricks
+item	delicate_dyes:sky_marlstone_slab	Sky Marlstone Slab		mined delicate_dyes:sky_marlstone_slab
+item	delicate_dyes:sky_marlstone_stairs	Sky Marlstone Stairs		mined delicate_dyes:sky_marlstone_stairs
+item	delicate_dyes:sky_marlstone_wall	Sky Marlstone Wall		mined delicate_dyes:sky_marlstone_wall
+item	delicate_dyes:umber_glass_bulb	Umber Glass Bulb		mined delicate_dyes:umber_glass_bulb
+item	delicate_dyes:umber_inventory_node	Umber Inventory Node		mined delicate_dyes:umber_inventory_node
+item	delicate_dyes:umber_ledger	Umber Ledger
+item	delicate_dyes:umber_marlstone	Umber Marlstone		mined delicate_dyes:umber_marlstone	74: ars_nouveau:conjuration_essence_to_end_stone, ars_nouveau:fire_essence_to_magma_block (+72)
+item	delicate_dyes:umber_marlstone_brick_slab	Umber Marlstone Brick Slab		mined delicate_dyes:umber_marlstone_brick_slab
+item	delicate_dyes:umber_marlstone_brick_stairs	Umber Marlstone Brick Stairs		mined delicate_dyes:umber_marlstone_brick_stairs
+item	delicate_dyes:umber_marlstone_brick_wall	Umber Marlstone Brick Wall		mined delicate_dyes:umber_marlstone_brick_wall
+item	delicate_dyes:umber_marlstone_bricks	Umber Marlstone Bricks		mined delicate_dyes:umber_marlstone_bricks
+item	delicate_dyes:umber_marlstone_slab	Umber Marlstone Slab		mined delicate_dyes:umber_marlstone_slab
+item	delicate_dyes:umber_marlstone_stairs	Umber Marlstone Stairs		mined delicate_dyes:umber_marlstone_stairs
+item	delicate_dyes:umber_marlstone_wall	Umber Marlstone Wall		mined delicate_dyes:umber_marlstone_wall
+item	delicate_dyes:wasabi_glass_bulb	Wasabi Glass Bulb		mined delicate_dyes:wasabi_glass_bulb
+item	delicate_dyes:wasabi_inventory_node	Wasabi Inventory Node		mined delicate_dyes:wasabi_inventory_node
+item	delicate_dyes:wasabi_ledger	Wasabi Ledger
+item	delicate_dyes:wasabi_marlstone	Wasabi Marlstone		mined delicate_dyes:wasabi_marlstone	74: ars_nouveau:conjuration_essence_to_end_stone, ars_nouveau:fire_essence_to_magma_block (+72)
+item	delicate_dyes:wasabi_marlstone_brick_slab	Wasabi Marlstone Brick Slab		mined delicate_dyes:wasabi_marlstone_brick_slab
+item	delicate_dyes:wasabi_marlstone_brick_stairs	Wasabi Marlstone Brick Stairs		mined delicate_dyes:wasabi_marlstone_brick_stairs
+item	delicate_dyes:wasabi_marlstone_brick_wall	Wasabi Marlstone Brick Wall		mined delicate_dyes:wasabi_marlstone_brick_wall
+item	delicate_dyes:wasabi_marlstone_bricks	Wasabi Marlstone Bricks		mined delicate_dyes:wasabi_marlstone_bricks
+item	delicate_dyes:wasabi_marlstone_slab	Wasabi Marlstone Slab		mined delicate_dyes:wasabi_marlstone_slab
+item	delicate_dyes:wasabi_marlstone_stairs	Wasabi Marlstone Stairs		mined delicate_dyes:wasabi_marlstone_stairs
+item	delicate_dyes:wasabi_marlstone_wall	Wasabi Marlstone Wall		mined delicate_dyes:wasabi_marlstone_wall
+item	subterrous:ambience_disc_endless_citrine	Ambience Disc		loot dungeons_arise:chests/mines_treasure_small, dungeons_arise:chests/mining_system/mining_system_barrels, dungeons_arise:chests/mushroom_mines/mushroom_mines_ores (+3)	6: ars_technica:blank_disc, eternal_starlight:ether_conversion/music_disc (+4)
+item	subterrous:ambience_disc_redsun	Ambience Disc		loot dungeons_arise:chests/mines_treasure_small, dungeons_arise:chests/mining_system/mining_system_barrels, dungeons_arise:chests/mushroom_mines/mushroom_mines_ores (+3)	6: ars_technica:blank_disc, eternal_starlight:ether_conversion/music_disc (+4)
+item	subterrous:ambience_disc_scarlet_asphyxiation	Ambience Disc		loot dungeons_arise:chests/mines_treasure_small, dungeons_arise:chests/mining_system/mining_system_barrels, dungeons_arise:chests/mushroom_mines/mushroom_mines_ores (+3)	6: ars_technica:blank_disc, eternal_starlight:ether_conversion/music_disc (+4)
+item	subterrous:amethyst_torch	Amethyst Torch		recipe crafting_shaped×1 [subterrous:amethyst_torch]; mined subterrous:amethyst_torch
+item	subterrous:ametrine_block	Block of Ametrine		mined subterrous:ametrine_block	5: subterrous:chiseled_ametrine_from_ametrine_block_stonecutting, subterrous:cut_ametrine (+3)
+item	subterrous:andesite_pillar	Andesite Pillar		recipe crafting_shaped×1, stonecutting×2 [subterrous:andesite_pillar (+2)]; mined subterrous:andesite_pillar
+item	subterrous:antenna	Antenna		loot subterrous:entities/erythmite, subterrous:gameplay/erythmite_shearing	50: subterrous:black_inventory_node, subterrous:black_ledger (+48)
+item	subterrous:arkose	Arkose		recipe crafting_shaped×1 [subterrous:arkose]; mined subterrous:arkose	10: subterrous:arkose_slab, subterrous:arkose_slab_from_arkose_stonecutting (+8)
+item	subterrous:arkose_slab	Arkose Slab		recipe crafting_shaped×1, stonecutting×1 [subterrous:arkose_slab (+1)]; mined subterrous:arkose_slab
+item	subterrous:arkose_stairs	Arkose Stairs		recipe crafting_shaped×1, stonecutting×1 [subterrous:arkose_stairs (+1)]; mined subterrous:arkose_stairs
+item	subterrous:arkose_wall	Arkose Wall		recipe crafting_shaped×1, stonecutting×1 [subterrous:arkose_wall (+1)]; mined subterrous:arkose_wall
+item	subterrous:bice_isidia	Bice Isidia		mined subterrous:bice_isidia
+item	subterrous:bice_lichen	Bice Lichen		mined subterrous:bice_lichen
+item	subterrous:billowing_potion	Billowing Mixed Potion
+item	subterrous:black_glass_bulb	Black Glass Bulb		recipe crafting_shaped×1 [subterrous:black_glass_bulb]; mined subterrous:black_glass_bulb
+item	subterrous:black_glazed_marlstone	Black Glazed Marlstone		recipe smelting×1 [subterrous:black_glazed_marlstone]; mined subterrous:black_glazed_marlstone
+item	subterrous:black_inventory_node	Black Inventory Node		recipe crafting_shaped×1 [subterrous:black_inventory_node]; mined subterrous:black_inventory_node
+item	subterrous:black_ledger	Black Ledger		recipe crafting_shapeless×2 [subterrous:black_ledger (+1)]
+item	subterrous:black_marlstone	Black Marlstone		recipe crafting_shaped×1 [subterrous:black_marlstone]; mined subterrous:black_marlstone	86: ars_nouveau:conjuration_essence_to_end_stone, ars_nouveau:fire_essence_to_magma_block (+84)
+item	subterrous:black_marlstone_brick_slab	Black Marlstone Brick Slab		recipe crafting_shaped×1, stonecutting×2 [subterrous:black_marlstone_brick_slab (+2)]; mined subterrous:black_marlstone_brick_slab
+item	subterrous:black_marlstone_brick_stairs	Black Marlstone Brick Stairs		recipe crafting_shaped×1, stonecutting×2 [subterrous:black_marlstone_brick_stairs (+2)]; mined subterrous:black_marlstone_brick_stairs
+item	subterrous:black_marlstone_brick_wall	Black Marlstone Brick Wall		recipe crafting_shaped×1, stonecutting×2 [subterrous:black_marlstone_brick_wall (+2)]; mined subterrous:black_marlstone_brick_wall
+item	subterrous:black_marlstone_bricks	Black Marlstone Bricks		recipe crafting_shaped×1, stonecutting×1 [subterrous:black_marlstone_bricks (+1)]; mined subterrous:black_marlstone_bricks	6: subterrous:black_marlstone_brick_slab, subterrous:black_marlstone_brick_slab_from_black_marlstone_bricks_stonecutting (+4)
+item	subterrous:black_marlstone_slab	Black Marlstone Slab		recipe crafting_shaped×1, stonecutting×1 [subterrous:black_marlstone_slab (+1)]; mined subterrous:black_marlstone_slab
+item	subterrous:black_marlstone_stairs	Black Marlstone Stairs		recipe crafting_shaped×1, stonecutting×1 [subterrous:black_marlstone_stairs (+1)]; mined subterrous:black_marlstone_stairs
+item	subterrous:black_marlstone_wall	Black Marlstone Wall		recipe crafting_shaped×1, stonecutting×1 [subterrous:black_marlstone_wall (+1)]; mined subterrous:black_marlstone_wall
+item	subterrous:blue_glass_bulb	Blue Glass Bulb		recipe crafting_shaped×1 [subterrous:blue_glass_bulb]; mined subterrous:blue_glass_bulb
+item	subterrous:blue_glazed_marlstone	Blue Glazed Marlstone		recipe smelting×1 [subterrous:blue_glazed_marlstone]; mined subterrous:blue_glazed_marlstone
+item	subterrous:blue_inventory_node	Blue Inventory Node		recipe crafting_shaped×1 [subterrous:blue_inventory_node]; mined subterrous:blue_inventory_node
+item	subterrous:blue_ledger	Blue Ledger		recipe crafting_shapeless×2 [subterrous:blue_ledger (+1)]
+item	subterrous:blue_marlstone	Blue Marlstone		recipe crafting_shaped×1 [subterrous:blue_marlstone]; mined subterrous:blue_marlstone	86: ars_nouveau:conjuration_essence_to_end_stone, ars_nouveau:fire_essence_to_magma_block (+84)
+item	subterrous:blue_marlstone_brick_slab	Blue Marlstone Brick Slab		recipe crafting_shaped×1, stonecutting×2 [subterrous:blue_marlstone_brick_slab (+2)]; mined subterrous:blue_marlstone_brick_slab
+item	subterrous:blue_marlstone_brick_stairs	Blue Marlstone Brick Stairs		recipe crafting_shaped×1, stonecutting×2 [subterrous:blue_marlstone_brick_stairs (+2)]; mined subterrous:blue_marlstone_brick_stairs
+item	subterrous:blue_marlstone_brick_wall	Blue Marlstone Brick Wall		recipe crafting_shaped×1, stonecutting×2 [subterrous:blue_marlstone_brick_wall (+2)]; mined subterrous:blue_marlstone_brick_wall
+item	subterrous:blue_marlstone_bricks	Blue Marlstone Bricks		recipe crafting_shaped×1, stonecutting×1 [subterrous:blue_marlstone_bricks (+1)]; mined subterrous:blue_marlstone_bricks	6: subterrous:blue_marlstone_brick_slab, subterrous:blue_marlstone_brick_slab_from_blue_marlstone_bricks_stonecutting (+4)
+item	subterrous:blue_marlstone_slab	Blue Marlstone Slab		recipe crafting_shaped×1, stonecutting×1 [subterrous:blue_marlstone_slab (+1)]; mined subterrous:blue_marlstone_slab
+item	subterrous:blue_marlstone_stairs	Blue Marlstone Stairs		recipe crafting_shaped×1, stonecutting×1 [subterrous:blue_marlstone_stairs (+1)]; mined subterrous:blue_marlstone_stairs
+item	subterrous:blue_marlstone_wall	Blue Marlstone Wall		recipe crafting_shaped×1, stonecutting×1 [subterrous:blue_marlstone_wall (+1)]; mined subterrous:blue_marlstone_wall
+item	subterrous:brown_glass_bulb	Brown Glass Bulb		recipe crafting_shaped×1 [subterrous:brown_glass_bulb]; mined subterrous:brown_glass_bulb
+item	subterrous:brown_glazed_marlstone	Brown Glazed Marlstone		recipe smelting×1 [subterrous:brown_glazed_marlstone]; mined subterrous:brown_glazed_marlstone
+item	subterrous:brown_inventory_node	Brown Inventory Node		recipe crafting_shaped×1 [subterrous:brown_inventory_node]; mined subterrous:brown_inventory_node
+item	subterrous:brown_ledger	Brown Ledger		recipe crafting_shapeless×2 [subterrous:brown_ledger (+1)]
+item	subterrous:brown_marlstone	Brown Marlstone		recipe crafting_shaped×1 [subterrous:brown_marlstone]; mined subterrous:brown_marlstone	86: ars_nouveau:conjuration_essence_to_end_stone, ars_nouveau:fire_essence_to_magma_block (+84)
+item	subterrous:brown_marlstone_brick_slab	Brown Marlstone Brick Slab		recipe crafting_shaped×1, stonecutting×2 [subterrous:brown_marlstone_brick_slab (+2)]; mined subterrous:brown_marlstone_brick_slab
+item	subterrous:brown_marlstone_brick_stairs	Brown Marlstone Brick Stairs		recipe crafting_shaped×1, stonecutting×2 [subterrous:brown_marlstone_brick_stairs (+2)]; mined subterrous:brown_marlstone_brick_stairs
+item	subterrous:brown_marlstone_brick_wall	Brown Marlstone Brick Wall		recipe crafting_shaped×1, stonecutting×2 [subterrous:brown_marlstone_brick_wall (+2)]; mined subterrous:brown_marlstone_brick_wall
+item	subterrous:brown_marlstone_bricks	Brown Marlstone Bricks		recipe crafting_shaped×1, stonecutting×1 [subterrous:brown_marlstone_bricks (+1)]; mined subterrous:brown_marlstone_bricks	6: subterrous:brown_marlstone_brick_slab, subterrous:brown_marlstone_brick_slab_from_brown_marlstone_bricks_stonecutting (+4)
+item	subterrous:brown_marlstone_slab	Brown Marlstone Slab		recipe crafting_shaped×1, stonecutting×1 [subterrous:brown_marlstone_slab (+1)]; mined subterrous:brown_marlstone_slab
+item	subterrous:brown_marlstone_stairs	Brown Marlstone Stairs		recipe crafting_shaped×1, stonecutting×1 [subterrous:brown_marlstone_stairs (+1)]; mined subterrous:brown_marlstone_stairs
+item	subterrous:brown_marlstone_wall	Brown Marlstone Wall		recipe crafting_shaped×1, stonecutting×1 [subterrous:brown_marlstone_wall (+1)]; mined subterrous:brown_marlstone_wall
+item	subterrous:budding_ametrine	Budding Ametrine
+item	subterrous:budding_citrine	Budding Citrine
+item	subterrous:bulwark	Bulwark	durability 1600	recipe crafting_shaped×1 [subterrous:bulwark]
+item	subterrous:calibrated_daylight_detector	Calibrated Daylight Detector		recipe crafting_shaped×1 [subterrous:calibrated_daylight_detector]; mined subterrous:calibrated_daylight_detector
+item	subterrous:calibrated_redstone_heart	Calibrated Redstone Heart		recipe crafting_shaped×1 [subterrous:calibrated_redstone_heart]; mined subterrous:calibrated_redstone_heart
+item	subterrous:chiseled_amethyst	Chiseled Amethyst		recipe crafting_shaped×1, stonecutting×2 [subterrous:chiseled_amethyst (+2)]; mined subterrous:chiseled_amethyst
+item	subterrous:chiseled_ametrine	Chiseled Ametrine		recipe crafting_shaped×1, stonecutting×2 [subterrous:chiseled_ametrine (+2)]; mined subterrous:chiseled_ametrine
+item	subterrous:chiseled_citrine	Chiseled Citrine		recipe crafting_shaped×1, stonecutting×2 [subterrous:chiseled_citrine (+2)]; mined subterrous:chiseled_citrine
+item	subterrous:chiseled_gabbro_bricks	Chiseled Gabbro Bricks		recipe crafting_shaped×1, stonecutting×3 [subterrous:chiseled_gabbro_bricks (+3)]; mined subterrous:chiseled_gabbro_bricks
+item	subterrous:citrine_block	Block of Citrine		recipe crafting_shaped×1 [subterrous:citrine_block]; mined subterrous:citrine_block	6: subterrous:chiseled_citrine_from_citrine_block_stonecutting, subterrous:cut_ametrine_checker (+4)
+item	subterrous:citrine_cluster	Citrine Cluster		mined subterrous:citrine_cluster
+item	subterrous:citrine_rose	Citrine Rose		mined subterrous:citrine_rose, subterrous:potted_citrine_rose
+item	subterrous:citrine_shard	Citrine Shard		mined subterrous:citrine_cluster	7: hephaestus:smeltery/casting/casts/gem_cast, subterrous:calibrated_daylight_detector (+5)
+item	subterrous:citrine_spectacles	Citrine Spectacles		recipe crafting_shaped×1 [subterrous:citrine_spectacles]
+item	subterrous:citrine_torch	Citrine Torch		recipe crafting_shaped×1 [subterrous:citrine_torch]; mined subterrous:citrine_torch
+item	subterrous:conferva	Conferva		mined subterrous:conferva	1: subterrous:green_dye
+item	subterrous:cut_amethyst	Cut Amethyst		recipe crafting_shaped×1, stonecutting×1 [subterrous:cut_amethyst (+1)]; mined subterrous:cut_amethyst	6: subterrous:chiseled_amethyst_from_cut_amethyst_stonecutting, subterrous:cut_amethyst_slab (+4)
+item	subterrous:cut_amethyst_slab	Cut Amethyst Slab		recipe crafting_shaped×1, stonecutting×2 [subterrous:cut_amethyst_slab (+2)]; mined subterrous:cut_amethyst_slab	1: subterrous:chiseled_amethyst
+item	subterrous:cut_amethyst_stairs	Cut Amethyst Stairs		recipe crafting_shaped×1, stonecutting×2 [subterrous:cut_amethyst_stairs (+2)]; mined subterrous:cut_amethyst_stairs
+item	subterrous:cut_ametrine	Cut Ametrine		recipe crafting_shaped×3, stonecutting×1 [subterrous:cut_ametrine (+3)]; mined subterrous:cut_ametrine	5: subterrous:chiseled_ametrine_from_cut_ametrine_stonecutting, subterrous:cut_ametrine_slab (+3)
+item	subterrous:cut_ametrine_slab	Cut Ametrine Slab		recipe crafting_shaped×1, stonecutting×2 [subterrous:cut_ametrine_slab (+2)]; mined subterrous:cut_ametrine_slab	1: subterrous:chiseled_ametrine
+item	subterrous:cut_ametrine_stairs	Cut Ametrine Stairs		recipe crafting_shaped×1, stonecutting×2 [subterrous:cut_ametrine_stairs (+2)]; mined subterrous:cut_ametrine_stairs
+item	subterrous:cut_arkose	Cut Arkose		recipe crafting_shaped×1, stonecutting×1 [subterrous:cut_arkose (+1)]; mined subterrous:cut_arkose	2: subterrous:cut_arkose_slab, subterrous:cut_arkose_slab_from_cut_arkose_stonecutting
+item	subterrous:cut_arkose_slab	Cut Arkose Slab		recipe crafting_shaped×1, stonecutting×2 [subterrous:cut_arkose_slab (+2)]; mined subterrous:cut_arkose_slab
+item	subterrous:cut_citrine	Cut Citrine		recipe crafting_shaped×1, stonecutting×1 [subterrous:cut_citrine (+1)]; mined subterrous:cut_citrine	6: subterrous:chiseled_citrine_from_cut_citrine_stonecutting, subterrous:cut_ametrine_checker_cut (+4)
+item	subterrous:cut_citrine_slab	Cut Citrine Slab		recipe crafting_shaped×1, stonecutting×2 [subterrous:cut_citrine_slab (+2)]; mined subterrous:cut_citrine_slab	1: subterrous:chiseled_citrine
+item	subterrous:cut_citrine_stairs	Cut Citrine Stairs		recipe crafting_shaped×1, stonecutting×2 [subterrous:cut_citrine_stairs (+2)]; mined subterrous:cut_citrine_stairs
+item	subterrous:cyan_glass_bulb	Cyan Glass Bulb		recipe crafting_shaped×1 [subterrous:cyan_glass_bulb]; mined subterrous:cyan_glass_bulb
+item	subterrous:cyan_glazed_marlstone	Cyan Glazed Marlstone		recipe smelting×1 [subterrous:cyan_glazed_marlstone]; mined subterrous:cyan_glazed_marlstone
+item	subterrous:cyan_inventory_node	Cyan Inventory Node		recipe crafting_shaped×1 [subterrous:cyan_inventory_node]; mined subterrous:cyan_inventory_node
+item	subterrous:cyan_ledger	Cyan Ledger		recipe crafting_shapeless×2 [subterrous:cyan_ledger (+1)]
+item	subterrous:cyan_marlstone	Cyan Marlstone		recipe crafting_shaped×1 [subterrous:cyan_marlstone]; mined subterrous:cyan_marlstone	86: ars_nouveau:conjuration_essence_to_end_stone, ars_nouveau:fire_essence_to_magma_block (+84)
+item	subterrous:cyan_marlstone_brick_slab	Cyan Marlstone Brick Slab		recipe crafting_shaped×1, stonecutting×2 [subterrous:cyan_marlstone_brick_slab (+2)]; mined subterrous:cyan_marlstone_brick_slab
+item	subterrous:cyan_marlstone_brick_stairs	Cyan Marlstone Brick Stairs		recipe crafting_shaped×1, stonecutting×2 [subterrous:cyan_marlstone_brick_stairs (+2)]; mined subterrous:cyan_marlstone_brick_stairs
+item	subterrous:cyan_marlstone_brick_wall	Cyan Marlstone Brick Wall		recipe crafting_shaped×1, stonecutting×2 [subterrous:cyan_marlstone_brick_wall (+2)]; mined subterrous:cyan_marlstone_brick_wall
+item	subterrous:cyan_marlstone_bricks	Cyan Marlstone Bricks		recipe crafting_shaped×1, stonecutting×1 [subterrous:cyan_marlstone_bricks (+1)]; mined subterrous:cyan_marlstone_bricks	6: subterrous:cyan_marlstone_brick_slab, subterrous:cyan_marlstone_brick_slab_from_cyan_marlstone_bricks_stonecutting (+4)
+item	subterrous:cyan_marlstone_slab	Cyan Marlstone Slab		recipe crafting_shaped×1, stonecutting×1 [subterrous:cyan_marlstone_slab (+1)]; mined subterrous:cyan_marlstone_slab
+item	subterrous:cyan_marlstone_stairs	Cyan Marlstone Stairs		recipe crafting_shaped×1, stonecutting×1 [subterrous:cyan_marlstone_stairs (+1)]; mined subterrous:cyan_marlstone_stairs
+item	subterrous:cyan_marlstone_wall	Cyan Marlstone Wall		recipe crafting_shaped×1, stonecutting×1 [subterrous:cyan_marlstone_wall (+1)]; mined subterrous:cyan_marlstone_wall
+item	subterrous:dacite	Dacite		recipe crafting_shapeless×1 [subterrous:dacite]; mined subterrous:dacite	90: ars_nouveau:conjuration_essence_to_end_stone, ars_nouveau:fire_essence_to_magma_block (+88)
+item	subterrous:dacite_pillar	Dacite Pillar		recipe crafting_shaped×1, stonecutting×2 [subterrous:dacite_pillar (+2)]; mined subterrous:dacite_pillar
+item	subterrous:dacite_slab	Dacite Slab		recipe crafting_shaped×1, stonecutting×1 [subterrous:dacite_slab (+1)]; mined subterrous:dacite_slab	1: create_dragons_plus:sandpaper_polishing/subterrous/dacite_slab
+item	subterrous:dacite_stairs	Dacite Stairs		recipe crafting_shaped×1, stonecutting×1 [subterrous:dacite_stairs (+1)]; mined subterrous:dacite_stairs	1: create_dragons_plus:sandpaper_polishing/subterrous/dacite_stairs
+item	subterrous:dacite_wall	Dacite Wall		recipe crafting_shaped×1, stonecutting×1 [subterrous:dacite_wall (+1)]; mined subterrous:dacite_wall
+item	subterrous:deepslate_redstone_crust	Deepslate Redstone Crust		recipe crafting_shaped×1 [subterrous:deepslate_redstone_crust]; mined subterrous:deepslate_redstone_crust
+item	subterrous:deepslate_wolfram_ore	Deepslate Wolfram Ore			14: alchemistry:dissolver/ores/tungsten, ars_unification:crush/modern_industrialization/materials/tungsten/macerator/ore_to_raw (+12)
+item	subterrous:diamond_torch	Diamond Torch		recipe crafting_shaped×1 [subterrous:diamond_torch]; mined subterrous:diamond_torch
+item	subterrous:diorite_pillar	Diorite Pillar		recipe crafting_shaped×1, stonecutting×2 [subterrous:diorite_pillar (+2)]; mined subterrous:diorite_pillar
+item	subterrous:dnt	DNT		recipe crafting_shaped×1 [subterrous:dnt]; mined subterrous:dnt	1: subterrous:dnt_minecart
+item	subterrous:dnt_minecart	Minecart with DNT		recipe crafting_shapeless×1 [subterrous:dnt_minecart]
+item	subterrous:emerald_torch	Emerald Torch		recipe crafting_shaped×1 [subterrous:emerald_torch]; mined subterrous:emerald_torch
+item	subterrous:erythmite_eggs	Erythmite Eggs		mined subterrous:erythmite_eggs
+item	subterrous:erythmite_spawn_egg	Erythmite Spawn Egg
+item	subterrous:gabbro	Gabbro		recipe crafting_shaped×1 [subterrous:gabbro]; mined subterrous:gabbro	95: ars_nouveau:conjuration_essence_to_end_stone, ars_nouveau:fire_essence_to_magma_block (+93)
+item	subterrous:gabbro_brick_slab	Gabbro Brick Slab		recipe crafting_shaped×1, stonecutting×3 [subterrous:gabbro_brick_slab (+3)]; mined subterrous:gabbro_brick_slab	1: subterrous:chiseled_gabbro_bricks
+item	subterrous:gabbro_brick_stairs	Gabbro Brick Stairs		recipe crafting_shaped×1, stonecutting×3 [subterrous:gabbro_brick_stairs (+3)]; mined subterrous:gabbro_brick_stairs
+item	subterrous:gabbro_brick_wall	Gabbro Brick Wall		recipe crafting_shaped×1, stonecutting×3 [subterrous:gabbro_brick_wall (+3)]; mined subterrous:gabbro_brick_wall
+item	subterrous:gabbro_bricks	Gabbro Bricks		recipe crafting_shaped×1, stonecutting×2 [subterrous:gabbro_bricks (+2)]; mined subterrous:gabbro_bricks	12: subterrous:chiseled_gabbro_bricks_from_gabbro_bricks_stonecutting, subterrous:gabbro_brick_slab (+10)
+item	subterrous:gabbro_slab	Gabbro Slab		recipe crafting_shaped×1, stonecutting×1 [subterrous:gabbro_slab (+1)]; mined subterrous:gabbro_slab	1: create_dragons_plus:sandpaper_polishing/subterrous/gabbro_slab
+item	subterrous:gabbro_stairs	Gabbro Stairs		recipe crafting_shaped×1, stonecutting×1 [subterrous:gabbro_stairs (+1)]; mined subterrous:gabbro_stairs	1: create_dragons_plus:sandpaper_polishing/subterrous/gabbro_stairs
+item	subterrous:gabbro_tile_slab	Gabbro Tile Slab		recipe crafting_shaped×1, stonecutting×4 [subterrous:gabbro_tile_slab (+4)]; mined subterrous:gabbro_tile_slab
+item	subterrous:gabbro_tile_stairs	Gabbro Tile Stairs		recipe crafting_shaped×1, stonecutting×4 [subterrous:gabbro_tile_stairs (+4)]; mined subterrous:gabbro_tile_stairs
+item	subterrous:gabbro_tile_wall	Gabbro Tile Wall		recipe crafting_shaped×1, stonecutting×4 [subterrous:gabbro_tile_wall (+4)]; mined subterrous:gabbro_tile_wall
+item	subterrous:gabbro_tiles	Gabbro Tiles		recipe crafting_shaped×1, stonecutting×3 [subterrous:gabbro_tiles (+3)]; mined subterrous:gabbro_tiles	6: subterrous:gabbro_tile_slab, subterrous:gabbro_tile_slab_from_gabbro_tiles_stonecutting (+4)
+item	subterrous:gabbro_wall	Gabbro Wall		recipe crafting_shaped×1, stonecutting×1 [subterrous:gabbro_wall (+1)]; mined subterrous:gabbro_wall	1: create_dragons_plus:sandpaper_polishing/subterrous/gabbro_wall
+item	subterrous:glass_bulb	Glass Bulb		recipe crafting_shaped×1 [subterrous:glass_bulb]; mined subterrous:glass_bulb
+item	subterrous:glimmering_rosebud	Glimmering Rosebud		mined subterrous:glimmering_rosebud, subterrous:potted_glimmering_rosebud
+item	subterrous:glow_isidia	Glow Isidia		mined subterrous:glow_isidia
+item	subterrous:golden_root_fruit	Golden Root Fruit	nutrition 4, saturation 9.6	recipe crafting_shaped×1 [subterrous:golden_root_fruit]; loot subterrous:chests/abandonded_rootwood_mineshaft	2: ars_unification:crush/oritech/pulverizer/biobasic, not_enough_glyphs:glyph_feed
+item	subterrous:granite_pillar	Granite Pillar		recipe crafting_shaped×1, stonecutting×2 [subterrous:granite_pillar (+2)]; mined subterrous:granite_pillar
+item	subterrous:gray_brick	Gray Brick		recipe smelting×1 [subterrous:gray_brick]	3: excessive_utilities:furnace, modularrouters:stack_upgrade (+1)
+item	subterrous:gray_brick_slab	Gray Brick Slab		recipe crafting_shaped×1, stonecutting×1 [subterrous:gray_brick_slab (+1)]; mined subterrous:gray_brick_slab
+item	subterrous:gray_brick_stairs	Gray Brick Stairs		recipe crafting_shaped×1, stonecutting×1 [subterrous:gray_brick_stairs (+1)]; mined subterrous:gray_brick_stairs
+item	subterrous:gray_brick_wall	Gray Brick Wall		recipe crafting_shaped×1, stonecutting×1 [subterrous:gray_brick_wall (+1)]; mined subterrous:gray_brick_wall
+item	subterrous:gray_bricks	Gray Bricks		recipe crafting_shaped×1 [subterrous:gray_bricks]; mined subterrous:gray_bricks	6: subterrous:gray_brick_slab, subterrous:gray_brick_slab_from_gray_bricks_stonecutting (+4)
+item	subterrous:gray_glass_bulb	Gray Glass Bulb		recipe crafting_shaped×1 [subterrous:gray_glass_bulb]; mined subterrous:gray_glass_bulb
+item	subterrous:gray_glazed_marlstone	Gray Glazed Marlstone		recipe smelting×1 [subterrous:gray_glazed_marlstone]; mined subterrous:gray_glazed_marlstone
+item	subterrous:gray_inventory_node	Gray Inventory Node		recipe crafting_shaped×1 [subterrous:gray_inventory_node]; mined subterrous:gray_inventory_node
+item	subterrous:gray_ledger	Gray Ledger		recipe crafting_shapeless×2 [subterrous:gray_ledger (+1)]
+item	subterrous:gray_marlstone	Gray Marlstone		recipe crafting_shaped×1 [subterrous:gray_marlstone]; mined subterrous:gray_marlstone	86: ars_nouveau:conjuration_essence_to_end_stone, ars_nouveau:fire_essence_to_magma_block (+84)
+item	subterrous:gray_marlstone_brick_slab	Gray Marlstone Brick Slab		recipe crafting_shaped×1, stonecutting×2 [subterrous:gray_marlstone_brick_slab (+2)]; mined subterrous:gray_marlstone_brick_slab
+item	subterrous:gray_marlstone_brick_stairs	Gray Marlstone Brick Stairs		recipe crafting_shaped×1, stonecutting×2 [subterrous:gray_marlstone_brick_stairs (+2)]; mined subterrous:gray_marlstone_brick_stairs
+item	subterrous:gray_marlstone_brick_wall	Gray Marlstone Brick Wall		recipe crafting_shaped×1, stonecutting×2 [subterrous:gray_marlstone_brick_wall (+2)]; mined subterrous:gray_marlstone_brick_wall
+item	subterrous:gray_marlstone_bricks	Gray Marlstone Bricks		recipe crafting_shaped×1, stonecutting×1 [subterrous:gray_marlstone_bricks (+1)]; mined subterrous:gray_marlstone_bricks	6: subterrous:gray_marlstone_brick_slab, subterrous:gray_marlstone_brick_slab_from_gray_marlstone_bricks_stonecutting (+4)
+item	subterrous:gray_marlstone_slab	Gray Marlstone Slab		recipe crafting_shaped×1, stonecutting×1 [subterrous:gray_marlstone_slab (+1)]; mined subterrous:gray_marlstone_slab
+item	subterrous:gray_marlstone_stairs	Gray Marlstone Stairs		recipe crafting_shaped×1, stonecutting×1 [subterrous:gray_marlstone_stairs (+1)]; mined subterrous:gray_marlstone_stairs
+item	subterrous:gray_marlstone_wall	Gray Marlstone Wall		recipe crafting_shaped×1, stonecutting×1 [subterrous:gray_marlstone_wall (+1)]; mined subterrous:gray_marlstone_wall
+item	subterrous:green_glass_bulb	Green Glass Bulb		recipe crafting_shaped×1 [subterrous:green_glass_bulb]; mined subterrous:green_glass_bulb
+item	subterrous:green_glazed_marlstone	Green Glazed Marlstone		recipe smelting×1 [subterrous:green_glazed_marlstone]; mined subterrous:green_glazed_marlstone
+item	subterrous:green_inventory_node	Green Inventory Node		recipe crafting_shaped×1 [subterrous:green_inventory_node]; mined subterrous:green_inventory_node
+item	subterrous:green_ledger	Green Ledger		recipe crafting_shapeless×2 [subterrous:green_ledger (+1)]
+item	subterrous:green_marlstone	Green Marlstone		recipe crafting_shaped×1 [subterrous:green_marlstone]; mined subterrous:green_marlstone	86: ars_nouveau:conjuration_essence_to_end_stone, ars_nouveau:fire_essence_to_magma_block (+84)
+item	subterrous:green_marlstone_brick_slab	Green Marlstone Brick Slab		recipe crafting_shaped×1, stonecutting×2 [subterrous:green_marlstone_brick_slab (+2)]; mined subterrous:green_marlstone_brick_slab
+item	subterrous:green_marlstone_brick_stairs	Green Marlstone Brick Stairs		recipe crafting_shaped×1, stonecutting×2 [subterrous:green_marlstone_brick_stairs (+2)]; mined subterrous:green_marlstone_brick_stairs
+item	subterrous:green_marlstone_brick_wall	Green Marlstone Brick Wall		recipe crafting_shaped×1, stonecutting×2 [subterrous:green_marlstone_brick_wall (+2)]; mined subterrous:green_marlstone_brick_wall
+item	subterrous:green_marlstone_bricks	Green Marlstone Bricks		recipe crafting_shaped×1, stonecutting×1 [subterrous:green_marlstone_bricks (+1)]; mined subterrous:green_marlstone_bricks	6: subterrous:green_marlstone_brick_slab, subterrous:green_marlstone_brick_slab_from_green_marlstone_bricks_stonecutting (+4)
+item	subterrous:green_marlstone_slab	Green Marlstone Slab		recipe crafting_shaped×1, stonecutting×1 [subterrous:green_marlstone_slab (+1)]; mined subterrous:green_marlstone_slab
+item	subterrous:green_marlstone_stairs	Green Marlstone Stairs		recipe crafting_shaped×1, stonecutting×1 [subterrous:green_marlstone_stairs (+1)]; mined subterrous:green_marlstone_stairs
+item	subterrous:green_marlstone_wall	Green Marlstone Wall		recipe crafting_shaped×1, stonecutting×1 [subterrous:green_marlstone_wall (+1)]; mined subterrous:green_marlstone_wall
+item	subterrous:grus	Grus		mined subterrous:grus	11: ars_nouveau:gravel, eternal_starlight:shapeless/cinder_brick (+9)
+item	subterrous:lapis_torch	Lapis Torch		recipe crafting_shaped×1 [subterrous:lapis_torch]; mined subterrous:lapis_torch
+item	subterrous:large_citrine_bud	Large Citrine Bud		mined subterrous:large_citrine_bud
+item	subterrous:light_blue_glass_bulb	Light Blue Glass Bulb		recipe crafting_shaped×1 [subterrous:light_blue_glass_bulb]; mined subterrous:light_blue_glass_bulb
+item	subterrous:light_blue_glazed_marlstone	Light Blue Glazed Marlstone		recipe smelting×1 [subterrous:light_blue_glazed_marlstone]; mined subterrous:light_blue_glazed_marlstone
+item	subterrous:light_blue_inventory_node	Light Blue Inventory Node		recipe crafting_shaped×1 [subterrous:light_blue_inventory_node]; mined subterrous:light_blue_inventory_node
+item	subterrous:light_blue_ledger	Light Blue Ledger		recipe crafting_shapeless×2 [subterrous:light_blue_ledger (+1)]
+item	subterrous:light_blue_marlstone	Light Blue Marlstone		recipe crafting_shaped×1 [subterrous:light_blue_marlstone]; mined subterrous:light_blue_marlstone	86: ars_nouveau:conjuration_essence_to_end_stone, ars_nouveau:fire_essence_to_magma_block (+84)
+item	subterrous:light_blue_marlstone_brick_slab	Light Blue Marlstone Brick Slab		recipe crafting_shaped×1, stonecutting×2 [subterrous:light_blue_marlstone_brick_slab (+2)]; mined subterrous:light_blue_marlstone_brick_slab
+item	subterrous:light_blue_marlstone_brick_stairs	Light Blue Marlstone Brick Stairs		recipe crafting_shaped×1, stonecutting×2 [subterrous:light_blue_marlstone_brick_stairs (+2)]; mined subterrous:light_blue_marlstone_brick_stairs
+item	subterrous:light_blue_marlstone_brick_wall	Light Blue Marlstone Brick Wall		recipe crafting_shaped×1, stonecutting×2 [subterrous:light_blue_marlstone_brick_wall (+2)]; mined subterrous:light_blue_marlstone_brick_wall
+item	subterrous:light_blue_marlstone_bricks	Light Blue Marlstone Bricks		recipe crafting_shaped×1, stonecutting×1 [subterrous:light_blue_marlstone_bricks (+1)]; mined subterrous:light_blue_marlstone_bricks	6: subterrous:light_blue_marlstone_brick_slab, subterrous:light_blue_marlstone_brick_slab_from_light_blue_marlstone_bricks_stonecutting (+4)
+item	subterrous:light_blue_marlstone_slab	Light Blue Marlstone Slab		recipe crafting_shaped×1, stonecutting×1 [subterrous:light_blue_marlstone_slab (+1)]; mined subterrous:light_blue_marlstone_slab
+item	subterrous:light_blue_marlstone_stairs	Light Blue Marlstone Stairs		recipe crafting_shaped×1, stonecutting×1 [subterrous:light_blue_marlstone_stairs (+1)]; mined subterrous:light_blue_marlstone_stairs
+item	subterrous:light_blue_marlstone_wall	Light Blue Marlstone Wall		recipe crafting_shaped×1, stonecutting×1 [subterrous:light_blue_marlstone_wall (+1)]; mined subterrous:light_blue_marlstone_wall
+item	subterrous:light_gray_glass_bulb	Light Gray Glass Bulb		recipe crafting_shaped×1 [subterrous:light_gray_glass_bulb]; mined subterrous:light_gray_glass_bulb
+item	subterrous:light_gray_glazed_marlstone	Light Gray Glazed Marlstone		recipe smelting×1 [subterrous:light_gray_glazed_marlstone]; mined subterrous:light_gray_glazed_marlstone
+item	subterrous:light_gray_inventory_node	Light Gray Inventory Node		recipe crafting_shaped×1 [subterrous:light_gray_inventory_node]; mined subterrous:light_gray_inventory_node
+item	subterrous:light_gray_ledger	Light Gray Ledger		recipe crafting_shapeless×2 [subterrous:light_gray_ledger (+1)]
+item	subterrous:light_gray_marlstone	Light Gray Marlstone		recipe crafting_shaped×1 [subterrous:light_gray_marlstone]; mined subterrous:light_gray_marlstone	86: ars_nouveau:conjuration_essence_to_end_stone, ars_nouveau:fire_essence_to_magma_block (+84)
+item	subterrous:light_gray_marlstone_brick_slab	Light Gray Marlstone Brick Slab		recipe crafting_shaped×1, stonecutting×2 [subterrous:light_gray_marlstone_brick_slab (+2)]; mined subterrous:light_gray_marlstone_brick_slab
+item	subterrous:light_gray_marlstone_brick_stairs	Light Gray Marlstone Brick Stairs		recipe crafting_shaped×1, stonecutting×2 [subterrous:light_gray_marlstone_brick_stairs (+2)]; mined subterrous:light_gray_marlstone_brick_stairs
+item	subterrous:light_gray_marlstone_brick_wall	Light Gray Marlstone Brick Wall		recipe crafting_shaped×1, stonecutting×2 [subterrous:light_gray_marlstone_brick_wall (+2)]; mined subterrous:light_gray_marlstone_brick_wall
+item	subterrous:light_gray_marlstone_bricks	Light Gray Marlstone Bricks		recipe crafting_shaped×1, stonecutting×1 [subterrous:light_gray_marlstone_bricks (+1)]; mined subterrous:light_gray_marlstone_bricks	6: subterrous:light_gray_marlstone_brick_slab, subterrous:light_gray_marlstone_brick_slab_from_light_gray_marlstone_bricks_stonecutting (+4)
+item	subterrous:light_gray_marlstone_slab	Light Gray Marlstone Slab		recipe crafting_shaped×1, stonecutting×1 [subterrous:light_gray_marlstone_slab (+1)]; mined subterrous:light_gray_marlstone_slab
+item	subterrous:light_gray_marlstone_stairs	Light Gray Marlstone Stairs		recipe crafting_shaped×1, stonecutting×1 [subterrous:light_gray_marlstone_stairs (+1)]; mined subterrous:light_gray_marlstone_stairs
+item	subterrous:light_gray_marlstone_wall	Light Gray Marlstone Wall		recipe crafting_shaped×1, stonecutting×1 [subterrous:light_gray_marlstone_wall (+1)]; mined subterrous:light_gray_marlstone_wall
+item	subterrous:lime_glass_bulb	Lime Glass Bulb		recipe crafting_shaped×1 [subterrous:lime_glass_bulb]; mined subterrous:lime_glass_bulb
+item	subterrous:lime_glazed_marlstone	Lime Glazed Marlstone		recipe smelting×1 [subterrous:lime_glazed_marlstone]; mined subterrous:lime_glazed_marlstone
+item	subterrous:lime_inventory_node	Lime Inventory Node		recipe crafting_shaped×1 [subterrous:lime_inventory_node]; mined subterrous:lime_inventory_node
+item	subterrous:lime_ledger	Lime Ledger		recipe crafting_shapeless×2 [subterrous:lime_ledger (+1)]
+item	subterrous:lime_marlstone	Lime Marlstone		recipe crafting_shaped×1 [subterrous:lime_marlstone]; mined subterrous:lime_marlstone	86: ars_nouveau:conjuration_essence_to_end_stone, ars_nouveau:fire_essence_to_magma_block (+84)
+item	subterrous:lime_marlstone_brick_slab	Lime Marlstone Brick Slab		recipe crafting_shaped×1, stonecutting×2 [subterrous:lime_marlstone_brick_slab (+2)]; mined subterrous:lime_marlstone_brick_slab
+item	subterrous:lime_marlstone_brick_stairs	Lime Marlstone Brick Stairs		recipe crafting_shaped×1, stonecutting×2 [subterrous:lime_marlstone_brick_stairs (+2)]; mined subterrous:lime_marlstone_brick_stairs
+item	subterrous:lime_marlstone_brick_wall	Lime Marlstone Brick Wall		recipe crafting_shaped×1, stonecutting×2 [subterrous:lime_marlstone_brick_wall (+2)]; mined subterrous:lime_marlstone_brick_wall
+item	subterrous:lime_marlstone_bricks	Lime Marlstone Bricks		recipe crafting_shaped×1, stonecutting×1 [subterrous:lime_marlstone_bricks (+1)]; mined subterrous:lime_marlstone_bricks	6: subterrous:lime_marlstone_brick_slab, subterrous:lime_marlstone_brick_slab_from_lime_marlstone_bricks_stonecutting (+4)
+item	subterrous:lime_marlstone_slab	Lime Marlstone Slab		recipe crafting_shaped×1, stonecutting×1 [subterrous:lime_marlstone_slab (+1)]; mined subterrous:lime_marlstone_slab
+item	subterrous:lime_marlstone_stairs	Lime Marlstone Stairs		recipe crafting_shaped×1, stonecutting×1 [subterrous:lime_marlstone_stairs (+1)]; mined subterrous:lime_marlstone_stairs
+item	subterrous:lime_marlstone_wall	Lime Marlstone Wall		recipe crafting_shaped×1, stonecutting×1 [subterrous:lime_marlstone_wall (+1)]; mined subterrous:lime_marlstone_wall
+item	subterrous:lucent_glass	Lucent Glass		recipe crafting_shaped×1 [subterrous:lucent_glass]; mined subterrous:lucent_glass	228: ae2:decorative/quartz_glass, ae2:network/blocks/interfaces_interface (+226)
+item	subterrous:lucent_glass_pane	Lucent Glass Pane		recipe crafting_shaped×1 [subterrous:lucent_glass_pane]; mined subterrous:lucent_glass_pane	131: create:splashing/stained_glass_pane, dimstorage:dimensional_tablet (+129)
+item	subterrous:magenta_glass_bulb	Magenta Glass Bulb		recipe crafting_shaped×1 [subterrous:magenta_glass_bulb]; mined subterrous:magenta_glass_bulb
+item	subterrous:magenta_glazed_marlstone	Magenta Glazed Marlstone		recipe smelting×1 [subterrous:magenta_glazed_marlstone]; mined subterrous:magenta_glazed_marlstone
+item	subterrous:magenta_inventory_node	Magenta Inventory Node		recipe crafting_shaped×1 [subterrous:magenta_inventory_node]; mined subterrous:magenta_inventory_node
+item	subterrous:magenta_ledger	Magenta Ledger		recipe crafting_shapeless×2 [subterrous:magenta_ledger (+1)]
+item	subterrous:magenta_marlstone	Magenta Marlstone		recipe crafting_shaped×1 [subterrous:magenta_marlstone]; mined subterrous:magenta_marlstone	86: ars_nouveau:conjuration_essence_to_end_stone, ars_nouveau:fire_essence_to_magma_block (+84)
+item	subterrous:magenta_marlstone_brick_slab	Magenta Marlstone Brick Slab		recipe crafting_shaped×1, stonecutting×2 [subterrous:magenta_marlstone_brick_slab (+2)]; mined subterrous:magenta_marlstone_brick_slab
+item	subterrous:magenta_marlstone_brick_stairs	Magenta Marlstone Brick Stairs		recipe crafting_shaped×1, stonecutting×2 [subterrous:magenta_marlstone_brick_stairs (+2)]; mined subterrous:magenta_marlstone_brick_stairs
+item	subterrous:magenta_marlstone_brick_wall	Magenta Marlstone Brick Wall		recipe crafting_shaped×1, stonecutting×2 [subterrous:magenta_marlstone_brick_wall (+2)]; mined subterrous:magenta_marlstone_brick_wall
+item	subterrous:magenta_marlstone_bricks	Magenta Marlstone Bricks		recipe crafting_shaped×1, stonecutting×1 [subterrous:magenta_marlstone_bricks (+1)]; mined subterrous:magenta_marlstone_bricks	6: subterrous:magenta_marlstone_brick_slab, subterrous:magenta_marlstone_brick_slab_from_magenta_marlstone_bricks_stonecutting (+4)
+item	subterrous:magenta_marlstone_slab	Magenta Marlstone Slab		recipe crafting_shaped×1, stonecutting×1 [subterrous:magenta_marlstone_slab (+1)]; mined subterrous:magenta_marlstone_slab
+item	subterrous:magenta_marlstone_stairs	Magenta Marlstone Stairs		recipe crafting_shaped×1, stonecutting×1 [subterrous:magenta_marlstone_stairs (+1)]; mined subterrous:magenta_marlstone_stairs
+item	subterrous:magenta_marlstone_wall	Magenta Marlstone Wall		recipe crafting_shaped×1, stonecutting×1 [subterrous:magenta_marlstone_wall (+1)]; mined subterrous:magenta_marlstone_wall
+item	subterrous:marl	Marl		recipe crafting_shaped×1 [subterrous:marl]; mined subterrous:marl	1: subterrous:marlstone
+item	subterrous:marl_ball	Marl Ball		recipe crafting_shapeless×1 [subterrous:marl_from_calcite]; mined subterrous:marl; loot subterrous:chests/rootwood_dwelling_chest	2: subterrous:gray_brick, subterrous:marl
+item	subterrous:marlstone	Marlstone		recipe smelting×1 [subterrous:marlstone]; mined subterrous:marlstone	101: ars_nouveau:conjuration_essence_to_end_stone, ars_nouveau:fire_essence_to_magma_block (+99)
+item	subterrous:marlstone_brick_slab	Marlstone Brick Slab		recipe crafting_shaped×1, stonecutting×2 [subterrous:marlstone_brick_slab (+2)]; mined subterrous:marlstone_brick_slab
+item	subterrous:marlstone_brick_stairs	Marlstone Brick Stairs		recipe crafting_shaped×1, stonecutting×2 [subterrous:marlstone_brick_stairs (+2)]; mined subterrous:marlstone_brick_stairs
+item	subterrous:marlstone_brick_wall	Marlstone Brick Wall		recipe crafting_shaped×1, stonecutting×2 [subterrous:marlstone_brick_wall (+2)]; mined subterrous:marlstone_brick_wall
+item	subterrous:marlstone_bricks	Marlstone Bricks		recipe crafting_shaped×1, stonecutting×1 [subterrous:marlstone_bricks (+1)]; mined subterrous:marlstone_bricks	6: subterrous:marlstone_brick_slab, subterrous:marlstone_brick_slab_from_marlstone_bricks_stonecutting (+4)
+item	subterrous:marlstone_slab	Marlstone Slab		recipe crafting_shaped×1, stonecutting×1 [subterrous:marlstone_slab (+1)]; mined subterrous:marlstone_slab
+item	subterrous:marlstone_stairs	Marlstone Stairs		recipe crafting_shaped×1, stonecutting×1 [subterrous:marlstone_stairs (+1)]; mined subterrous:marlstone_stairs
+item	subterrous:marlstone_wall	Marlstone Wall		recipe crafting_shaped×1, stonecutting×1 [subterrous:marlstone_wall (+1)]; mined subterrous:marlstone_wall
+item	subterrous:medium_citrine_bud	Medium Citrine Bud		mined subterrous:medium_citrine_bud
+item	subterrous:miasmer_head	Miasmer Head		mined subterrous:miasmer_head
+item	subterrous:miasmer_spawn_egg	Miasmer Spawn Egg
+item	subterrous:moss_setae	Moss Setae		mined subterrous:moss_setae, subterrous:tall_moss_setae
+item	subterrous:music_disc_chalcogen	Music Disc		loot dungeons_arise:chests/mines_treasure_small, dungeons_arise:chests/mining_system/mining_system_barrels, dungeons_arise:chests/mushroom_mines/mushroom_mines_ores (+4)	6: ars_technica:blank_disc, eternal_starlight:ether_conversion/music_disc (+4)
+item	subterrous:music_disc_jeljamstra	Music Disc		loot dungeons_arise:chests/mines_treasure_small, dungeons_arise:chests/mining_system/mining_system_barrels, dungeons_arise:chests/mushroom_mines/mushroom_mines_ores (+4)	6: ars_technica:blank_disc, eternal_starlight:ether_conversion/music_disc (+4)
+item	subterrous:music_disc_krystelle	Music Disc		loot dungeons_arise:chests/mines_treasure_small, dungeons_arise:chests/mining_system/mining_system_barrels, dungeons_arise:chests/mushroom_mines/mushroom_mines_ores (+4)	6: ars_technica:blank_disc, eternal_starlight:ether_conversion/music_disc (+4)
+item	subterrous:note_channel	Note Channel		recipe crafting_shaped×1 [subterrous:note_channel]; mined subterrous:note_channel, subterrous:note_channel_base
+item	subterrous:ochre_isidia	Ochre Isidia		mined subterrous:ochre_isidia
+item	subterrous:ochre_lichen	Ochre Lichen		mined subterrous:ochre_lichen
+item	subterrous:orange_glass_bulb	Orange Glass Bulb		recipe crafting_shaped×1 [subterrous:orange_glass_bulb]; mined subterrous:orange_glass_bulb
+item	subterrous:orange_glazed_marlstone	Orange Glazed Marlstone		recipe smelting×1 [subterrous:orange_glazed_marlstone]; mined subterrous:orange_glazed_marlstone
+item	subterrous:orange_inventory_node	Orange Inventory Node		recipe crafting_shaped×1 [subterrous:orange_inventory_node]; mined subterrous:orange_inventory_node
+item	subterrous:orange_ledger	Orange Ledger		recipe crafting_shapeless×2 [subterrous:orange_ledger (+1)]
+item	subterrous:orange_marlstone	Orange Marlstone		recipe crafting_shaped×1 [subterrous:orange_marlstone]; mined subterrous:orange_marlstone	86: ars_nouveau:conjuration_essence_to_end_stone, ars_nouveau:fire_essence_to_magma_block (+84)
+item	subterrous:orange_marlstone_brick_slab	Orange Marlstone Brick Slab		recipe crafting_shaped×1, stonecutting×2 [subterrous:orange_marlstone_brick_slab (+2)]; mined subterrous:orange_marlstone_brick_slab
+item	subterrous:orange_marlstone_brick_stairs	Orange Marlstone Brick Stairs		recipe crafting_shaped×1, stonecutting×2 [subterrous:orange_marlstone_brick_stairs (+2)]; mined subterrous:orange_marlstone_brick_stairs
+item	subterrous:orange_marlstone_brick_wall	Orange Marlstone Brick Wall		recipe crafting_shaped×1, stonecutting×2 [subterrous:orange_marlstone_brick_wall (+2)]; mined subterrous:orange_marlstone_brick_wall
+item	subterrous:orange_marlstone_bricks	Orange Marlstone Bricks		recipe crafting_shaped×1, stonecutting×1 [subterrous:orange_marlstone_bricks (+1)]; mined subterrous:orange_marlstone_bricks	6: subterrous:orange_marlstone_brick_slab, subterrous:orange_marlstone_brick_slab_from_orange_marlstone_bricks_stonecutting (+4)
+item	subterrous:orange_marlstone_slab	Orange Marlstone Slab		recipe crafting_shaped×1, stonecutting×1 [subterrous:orange_marlstone_slab (+1)]; mined subterrous:orange_marlstone_slab
+item	subterrous:orange_marlstone_stairs	Orange Marlstone Stairs		recipe crafting_shaped×1, stonecutting×1 [subterrous:orange_marlstone_stairs (+1)]; mined subterrous:orange_marlstone_stairs
+item	subterrous:orange_marlstone_wall	Orange Marlstone Wall		recipe crafting_shaped×1, stonecutting×1 [subterrous:orange_marlstone_wall (+1)]; mined subterrous:orange_marlstone_wall
+item	subterrous:pink_azalea_crown	Pink Azalea Crown		recipe crafting_shaped×1 [subterrous:pink_azalea_crown]
+item	subterrous:pink_azalea_lilies	Pink Azalea Lilies		mined subterrous:pink_azalea_lilies	3: create_shimmer:mixing/shimmer_from_glowing_berries, subterrous:pink_azalea_crown (+1)
+item	subterrous:pink_glass_bulb	Pink Glass Bulb		recipe crafting_shaped×1 [subterrous:pink_glass_bulb]; mined subterrous:pink_glass_bulb
+item	subterrous:pink_glazed_marlstone	Pink Glazed Marlstone		recipe smelting×1 [subterrous:pink_glazed_marlstone]; mined subterrous:pink_glazed_marlstone
+item	subterrous:pink_inventory_node	Pink Inventory Node		recipe crafting_shaped×1 [subterrous:pink_inventory_node]; mined subterrous:pink_inventory_node
+item	subterrous:pink_ledger	Pink Ledger		recipe crafting_shapeless×2 [subterrous:pink_ledger (+1)]
+item	subterrous:pink_marlstone	Pink Marlstone		recipe crafting_shaped×1 [subterrous:pink_marlstone]; mined subterrous:pink_marlstone	86: ars_nouveau:conjuration_essence_to_end_stone, ars_nouveau:fire_essence_to_magma_block (+84)
+item	subterrous:pink_marlstone_brick_slab	Pink Marlstone Brick Slab		recipe crafting_shaped×1, stonecutting×2 [subterrous:pink_marlstone_brick_slab (+2)]; mined subterrous:pink_marlstone_brick_slab
+item	subterrous:pink_marlstone_brick_stairs	Pink Marlstone Brick Stairs		recipe crafting_shaped×1, stonecutting×2 [subterrous:pink_marlstone_brick_stairs (+2)]; mined subterrous:pink_marlstone_brick_stairs
+item	subterrous:pink_marlstone_brick_wall	Pink Marlstone Brick Wall		recipe crafting_shaped×1, stonecutting×2 [subterrous:pink_marlstone_brick_wall (+2)]; mined subterrous:pink_marlstone_brick_wall
+item	subterrous:pink_marlstone_bricks	Pink Marlstone Bricks		recipe crafting_shaped×1, stonecutting×1 [subterrous:pink_marlstone_bricks (+1)]; mined subterrous:pink_marlstone_bricks	6: subterrous:pink_marlstone_brick_slab, subterrous:pink_marlstone_brick_slab_from_pink_marlstone_bricks_stonecutting (+4)
+item	subterrous:pink_marlstone_slab	Pink Marlstone Slab		recipe crafting_shaped×1, stonecutting×1 [subterrous:pink_marlstone_slab (+1)]; mined subterrous:pink_marlstone_slab
+item	subterrous:pink_marlstone_stairs	Pink Marlstone Stairs		recipe crafting_shaped×1, stonecutting×1 [subterrous:pink_marlstone_stairs (+1)]; mined subterrous:pink_marlstone_stairs
+item	subterrous:pink_marlstone_wall	Pink Marlstone Wall		recipe crafting_shaped×1, stonecutting×1 [subterrous:pink_marlstone_wall (+1)]; mined subterrous:pink_marlstone_wall
+item	subterrous:polished_andesite_brick_slab	Polished Andesite Brick Slab		recipe crafting_shaped×1, stonecutting×3 [subterrous:polished_andesite_brick_slab (+3)]; mined subterrous:polished_andesite_brick_slab
+item	subterrous:polished_andesite_brick_stairs	Polished Andesite Brick Stairs		recipe crafting_shaped×1, stonecutting×3 [subterrous:polished_andesite_brick_stairs (+3)]; mined subterrous:polished_andesite_brick_stairs
+item	subterrous:polished_andesite_brick_wall	Polished Andesite Brick Wall		recipe crafting_shaped×1, stonecutting×3 [subterrous:polished_andesite_brick_wall (+3)]; mined subterrous:polished_andesite_brick_wall
+item	subterrous:polished_andesite_bricks	Polished Andesite Bricks		recipe crafting_shaped×1, stonecutting×2 [subterrous:polished_andesite_bricks (+2)]; mined subterrous:polished_andesite_bricks	6: subterrous:polished_andesite_brick_slab, subterrous:polished_andesite_brick_slab_from_polished_andesite_bricks_stonecutting (+4)
+item	subterrous:polished_dacite	Polished Dacite		recipe crafting_shaped×1, create:sandpaper_polishing×1, stonecutting×1 [create_dragons_plus:sandpaper_polishing/subterrous/dacite (+2)]; mined subterrous:polished_dacite	11: subterrous:dacite_pillar, subterrous:dacite_pillar_from_polished_dacite_stonecutting (+9)
+item	subterrous:polished_dacite_brick_slab	Polished Dacite Brick Slab		recipe crafting_shaped×1, stonecutting×3 [subterrous:polished_dacite_brick_slab (+3)]; mined subterrous:polished_dacite_brick_slab
+item	subterrous:polished_dacite_brick_stairs	Polished Dacite Brick Stairs		recipe crafting_shaped×1, stonecutting×3 [subterrous:polished_dacite_brick_stairs (+3)]; mined subterrous:polished_dacite_brick_stairs
+item	subterrous:polished_dacite_brick_wall	Polished Dacite Brick Wall		recipe crafting_shaped×1, stonecutting×3 [subterrous:polished_dacite_brick_wall (+3)]; mined subterrous:polished_dacite_brick_wall
+item	subterrous:polished_dacite_bricks	Polished Dacite Bricks		recipe crafting_shaped×1, stonecutting×2 [subterrous:polished_dacite_bricks (+2)]; mined subterrous:polished_dacite_bricks	6: subterrous:polished_dacite_brick_slab, subterrous:polished_dacite_brick_slab_from_polished_dacite_bricks_stonecutting (+4)
+item	subterrous:polished_dacite_slab	Polished Dacite Slab		recipe crafting_shaped×1, create:sandpaper_polishing×1, stonecutting×2 [create_dragons_plus:sandpaper_polishing/subterrous/dacite_slab (+3)]; mined subterrous:polished_dacite_slab
+item	subterrous:polished_dacite_stairs	Polished Dacite Stairs		recipe crafting_shaped×1, create:sandpaper_polishing×1, stonecutting×2 [create_dragons_plus:sandpaper_polishing/subterrous/dacite_stairs (+3)]; mined subterrous:polished_dacite_stairs
+item	subterrous:polished_diorite_brick_slab	Polished Diorite Brick Slab		recipe crafting_shaped×1, stonecutting×3 [subterrous:polished_diorite_brick_slab (+3)]; mined subterrous:polished_diorite_brick_slab
+item	subterrous:polished_diorite_brick_stairs	Polished Diorite Brick Stairs		recipe crafting_shaped×1, stonecutting×3 [subterrous:polished_diorite_brick_stairs (+3)]; mined subterrous:polished_diorite_brick_stairs
+item	subterrous:polished_diorite_brick_wall	Polished Diorite Brick Wall		recipe crafting_shaped×1, stonecutting×3 [subterrous:polished_diorite_brick_wall (+3)]; mined subterrous:polished_diorite_brick_wall
+item	subterrous:polished_diorite_bricks	Polished Diorite Bricks		recipe crafting_shaped×1, stonecutting×2 [subterrous:polished_diorite_bricks (+2)]; mined subterrous:polished_diorite_bricks	6: subterrous:polished_diorite_brick_slab, subterrous:polished_diorite_brick_slab_from_polished_diorite_bricks_stonecutting (+4)
+item	subterrous:polished_gabbro	Polished Gabbro		recipe crafting_shaped×1, create:sandpaper_polishing×1, stonecutting×1 [create_dragons_plus:sandpaper_polishing/subterrous/gabbro (+2)]; mined subterrous:polished_gabbro	16: subterrous:chiseled_gabbro_bricks_from_polished_gabbro_stonecutting, subterrous:gabbro_brick_slab_from_polished_gabbro_stonecutting (+14)
+item	subterrous:polished_gabbro_slab	Polished Gabbro Slab		recipe crafting_shaped×1, create:sandpaper_polishing×1, stonecutting×2 [create_dragons_plus:sandpaper_polishing/subterrous/gabbro_slab (+3)]; mined subterrous:polished_gabbro_slab
+item	subterrous:polished_gabbro_stairs	Polished Gabbro Stairs		recipe crafting_shaped×1, create:sandpaper_polishing×1, stonecutting×2 [create_dragons_plus:sandpaper_polishing/subterrous/gabbro_stairs (+3)]; mined subterrous:polished_gabbro_stairs
+item	subterrous:polished_gabbro_wall	Polished Gabbro Wall		recipe crafting_shaped×1, create:sandpaper_polishing×1, stonecutting×2 [create_dragons_plus:sandpaper_polishing/subterrous/gabbro_wall (+3)]; mined subterrous:polished_gabbro_wall
+item	subterrous:polished_granite_brick_slab	Polished Granite Brick Slab		recipe crafting_shaped×1, stonecutting×3 [subterrous:polished_granite_brick_slab (+3)]; mined subterrous:polished_granite_brick_slab
+item	subterrous:polished_granite_brick_stairs	Polished Granite Brick Stairs		recipe crafting_shaped×1, stonecutting×3 [subterrous:polished_granite_brick_stairs (+3)]; mined subterrous:polished_granite_brick_stairs
+item	subterrous:polished_granite_brick_wall	Polished Granite Brick Wall		recipe crafting_shaped×1, stonecutting×3 [subterrous:polished_granite_brick_wall (+3)]; mined subterrous:polished_granite_brick_wall
+item	subterrous:polished_granite_bricks	Polished Granite Bricks		recipe crafting_shaped×1, stonecutting×2 [subterrous:polished_granite_bricks (+2)]; mined subterrous:polished_granite_bricks	6: subterrous:polished_granite_brick_slab, subterrous:polished_granite_brick_slab_from_polished_granite_bricks_stonecutting (+4)
+item	subterrous:purple_glass_bulb	Purple Glass Bulb		recipe crafting_shaped×1 [subterrous:purple_glass_bulb]; mined subterrous:purple_glass_bulb
+item	subterrous:purple_glazed_marlstone	Purple Glazed Marlstone		recipe smelting×1 [subterrous:purple_glazed_marlstone]; mined subterrous:purple_glazed_marlstone
+item	subterrous:purple_inventory_node	Purple Inventory Node		recipe crafting_shaped×1 [subterrous:purple_inventory_node]; mined subterrous:purple_inventory_node
+item	subterrous:purple_ledger	Purple Ledger		recipe crafting_shapeless×2 [subterrous:purple_ledger (+1)]
+item	subterrous:purple_marlstone	Purple Marlstone		recipe crafting_shaped×1 [subterrous:purple_marlstone]; mined subterrous:purple_marlstone	86: ars_nouveau:conjuration_essence_to_end_stone, ars_nouveau:fire_essence_to_magma_block (+84)
+item	subterrous:purple_marlstone_brick_slab	Purple Marlstone Brick Slab		recipe crafting_shaped×1, stonecutting×2 [subterrous:purple_marlstone_brick_slab (+2)]; mined subterrous:purple_marlstone_brick_slab
+item	subterrous:purple_marlstone_brick_stairs	Purple Marlstone Brick Stairs		recipe crafting_shaped×1, stonecutting×2 [subterrous:purple_marlstone_brick_stairs (+2)]; mined subterrous:purple_marlstone_brick_stairs
+item	subterrous:purple_marlstone_brick_wall	Purple Marlstone Brick Wall		recipe crafting_shaped×1, stonecutting×2 [subterrous:purple_marlstone_brick_wall (+2)]; mined subterrous:purple_marlstone_brick_wall
+item	subterrous:purple_marlstone_bricks	Purple Marlstone Bricks		recipe crafting_shaped×1, stonecutting×1 [subterrous:purple_marlstone_bricks (+1)]; mined subterrous:purple_marlstone_bricks	6: subterrous:purple_marlstone_brick_slab, subterrous:purple_marlstone_brick_slab_from_purple_marlstone_bricks_stonecutting (+4)
+item	subterrous:purple_marlstone_slab	Purple Marlstone Slab		recipe crafting_shaped×1, stonecutting×1 [subterrous:purple_marlstone_slab (+1)]; mined subterrous:purple_marlstone_slab
+item	subterrous:purple_marlstone_stairs	Purple Marlstone Stairs		recipe crafting_shaped×1, stonecutting×1 [subterrous:purple_marlstone_stairs (+1)]; mined subterrous:purple_marlstone_stairs
+item	subterrous:purple_marlstone_wall	Purple Marlstone Wall		recipe crafting_shaped×1, stonecutting×1 [subterrous:purple_marlstone_wall (+1)]; mined subterrous:purple_marlstone_wall
+item	subterrous:quartz_torch	Quartz Torch		recipe crafting_shaped×1 [subterrous:quartz_torch]; mined subterrous:quartz_torch
+item	subterrous:raw_wolfram	Raw Wolfram			17: ars_unification:crush/modern_industrialization/materials/tungsten/macerator/raw_metal, celestech:triturador/otros_mods/tungsten_raw (+15)
+item	subterrous:raw_wolfram_block	Block of Raw Wolfram		recipe crafting_shaped×1 [subterrous:raw_wolfram_block]; mined subterrous:raw_wolfram_block	1: subterrous:raw_wolfram_from_raw_wolfram_block
+item	subterrous:red_glass_bulb	Red Glass Bulb		recipe crafting_shaped×1 [subterrous:red_glass_bulb]; mined subterrous:red_glass_bulb
+item	subterrous:red_glazed_marlstone	Red Glazed Marlstone		recipe smelting×1 [subterrous:red_glazed_marlstone]; mined subterrous:red_glazed_marlstone
+item	subterrous:red_inventory_node	Red Inventory Node		recipe crafting_shaped×1 [subterrous:red_inventory_node]; mined subterrous:red_inventory_node
+item	subterrous:red_ledger	Red Ledger		recipe crafting_shapeless×2 [subterrous:red_ledger (+1)]
+item	subterrous:red_marlstone	Red Marlstone		recipe crafting_shaped×1 [subterrous:red_marlstone]; mined subterrous:red_marlstone	86: ars_nouveau:conjuration_essence_to_end_stone, ars_nouveau:fire_essence_to_magma_block (+84)
+item	subterrous:red_marlstone_brick_slab	Red Marlstone Brick Slab		recipe crafting_shaped×1, stonecutting×2 [subterrous:red_marlstone_brick_slab (+2)]; mined subterrous:red_marlstone_brick_slab
+item	subterrous:red_marlstone_brick_stairs	Red Marlstone Brick Stairs		recipe crafting_shaped×1, stonecutting×2 [subterrous:red_marlstone_brick_stairs (+2)]; mined subterrous:red_marlstone_brick_stairs
+item	subterrous:red_marlstone_brick_wall	Red Marlstone Brick Wall		recipe crafting_shaped×1, stonecutting×2 [subterrous:red_marlstone_brick_wall (+2)]; mined subterrous:red_marlstone_brick_wall
+item	subterrous:red_marlstone_bricks	Red Marlstone Bricks		recipe crafting_shaped×1, stonecutting×1 [subterrous:red_marlstone_bricks (+1)]; mined subterrous:red_marlstone_bricks	6: subterrous:red_marlstone_brick_slab, subterrous:red_marlstone_brick_slab_from_red_marlstone_bricks_stonecutting (+4)
+item	subterrous:red_marlstone_slab	Red Marlstone Slab		recipe crafting_shaped×1, stonecutting×1 [subterrous:red_marlstone_slab (+1)]; mined subterrous:red_marlstone_slab
+item	subterrous:red_marlstone_stairs	Red Marlstone Stairs		recipe crafting_shaped×1, stonecutting×1 [subterrous:red_marlstone_stairs (+1)]; mined subterrous:red_marlstone_stairs
+item	subterrous:red_marlstone_wall	Red Marlstone Wall		recipe crafting_shaped×1, stonecutting×1 [subterrous:red_marlstone_wall (+1)]; mined subterrous:red_marlstone_wall
+item	subterrous:redrift_bottle	Redrift Bottle			2: subterrous:dnt, subterrous:stochastor
+item	subterrous:redstone_bore	Redstone Bore		recipe crafting_shaped×1 [subterrous:redstone_bore]; mined subterrous:redstone_bore
+item	subterrous:redstone_buds	Redstone Buds		mined subterrous:redstone_buds	2: subterrous:deepslate_redstone_crust, subterrous:redstone_crust
+item	subterrous:redstone_cluster	Redstone Cluster		mined subterrous:redstone_cluster	1: subterrous:redstone_crystal_block
+item	subterrous:redstone_crust	Redstone Crust		recipe crafting_shaped×1 [subterrous:redstone_crust]; mined subterrous:redstone_crust
+item	subterrous:redstone_crystal_block	Redstone Crystal Block		recipe crafting_shaped×1 [subterrous:redstone_crystal_block]; mined subterrous:redstone_crystal_block; loot subterrous:entities/miasmer
+item	subterrous:redstone_heart	Redstone Heart		mined subterrous:redstone_heart	1: subterrous:calibrated_redstone_heart
+item	subterrous:redstone_lantern	Redstone Lantern		recipe crafting_shaped×1 [subterrous:redstone_lantern]; mined subterrous:redstone_lantern
+item	subterrous:redstone_node	Redstone Node		recipe crafting_shaped×1 [subterrous:redstone_node]; mined subterrous:redstone_node
+item	subterrous:root_fruit	Root Fruit	nutrition 4, saturation 1.6	mined subterrous:potted_rootwood_rootlet, subterrous:root_fruit (+1); loot subterrous:chests/abandonded_rootwood_mineshaft, subterrous:chests/rootwood_dwelling_chest, subterrous:chests/rootwood_dwelling_decorated_pot	14: ars_unification:crush/oritech/pulverizer/biobasic, barbequesdelight:recipes/skewering/raw_vegetable_skewer (+12)
+item	subterrous:rootwood	Rootwood		recipe crafting_shaped×1 [subterrous:rootwood]; mined subterrous:rootwood	3: create:cutting/runtime_generated/compat/subterrous/rootwood_to_stripped_rootwood, supplementaries:cannon_boat_rootwood (+1)
+item	subterrous:rootwood_boat	Rootwood Boat		recipe crafting_shaped×1 [subterrous:rootwood_boat]	1: subterrous:rootwood_chest_boat
+item	subterrous:rootwood_button	Rootwood Button		recipe crafting_shapeless×1, create:cutting×1 [create:cutting/runtime_generated/compat/subterrous/rootwood_planks_to_rootwood_button (+1)]; mined subterrous:rootwood_button
+item	subterrous:rootwood_chest_boat	Rootwood Chest Boat		recipe crafting_shapeless×1 [subterrous:rootwood_chest_boat]
+item	subterrous:rootwood_door	Rootwood Door		recipe crafting_shaped×1, create:cutting×1 [create:cutting/runtime_generated/compat/subterrous/rootwood_planks_to_rootwood_door (+1)]; mined subterrous:rootwood_door
+item	subterrous:rootwood_fence	Rootwood Fence		recipe crafting_shaped×1, create:cutting×1 [create:cutting/runtime_generated/compat/subterrous/rootwood_planks_to_rootwood_fence (+1)]; mined subterrous:rootwood_fence	4: alchemistry:dissolver/fences/wooden, ars_unification:cut/mekanism/sawing/fences (+2)
+item	subterrous:rootwood_fence_gate	Rootwood Fence Gate		recipe crafting_shaped×1, create:cutting×1 [create:cutting/runtime_generated/compat/subterrous/rootwood_planks_to_rootwood_fence_gate (+1)]; mined subterrous:rootwood_fence_gate
+item	subterrous:rootwood_hanging_sign	Rootwood Hanging Sign		recipe crafting_shaped×1 [subterrous:rootwood_hanging_sign]; mined subterrous:rootwood_hanging_sign
+item	subterrous:rootwood_log	Rootwood Log		mined subterrous:rootwood_log	2: create:cutting/runtime_generated/compat/subterrous/rootwood_log_to_stripped_rootwood_log, subterrous:rootwood
+item	subterrous:rootwood_planks	Rootwood Planks		recipe crafting_shapeless×1, create:cutting×2 [create:cutting/runtime_generated/compat/subterrous/stripped_rootwood_log_to_rootwood_planks (+2)]; mined subterrous:rootwood_planks	19: create:cutting/runtime_generated/compat/subterrous/rootwood_planks_to_rootwood_button, create:cutting/runtime_generated/compat/subterrous/rootwood_planks_to_rootwood_door (+17)
+item	subterrous:rootwood_pressure_plate	Rootwood Pressure Plate		recipe crafting_shaped×1, create:cutting×1 [create:cutting/runtime_generated/compat/subterrous/rootwood_planks_to_rootwood_pressure_plate (+1)]; mined subterrous:rootwood_pressure_plate
+item	subterrous:rootwood_sign	Rootwood Sign		recipe crafting_shaped×1, create:cutting×1 [create:cutting/runtime_generated/compat/subterrous/rootwood_planks_to_rootwood_sign (+1)]; mined subterrous:rootwood_sign
+item	subterrous:rootwood_slab	Rootwood Slab		recipe crafting_shaped×1, create:cutting×1 [create:cutting/runtime_generated/compat/subterrous/rootwood_planks_to_rootwood_slab (+1)]; mined subterrous:rootwood_slab	1: subterrous:rootwood_cabinet
+item	subterrous:rootwood_stairs	Rootwood Stairs		recipe crafting_shaped×1, create:cutting×1 [create:cutting/runtime_generated/compat/subterrous/rootwood_planks_to_rootwood_stairs (+1)]; mined subterrous:rootwood_stairs
+item	subterrous:rootwood_trapdoor	Rootwood Trapdoor		recipe crafting_shaped×1, create:cutting×1 [create:cutting/runtime_generated/compat/subterrous/rootwood_planks_to_rootwood_trapdoor (+1)]; mined subterrous:rootwood_trapdoor	1: subterrous:rootwood_cabinet
+item	subterrous:rufous_isidia	Rufous Isidia		mined subterrous:rufous_isidia
+item	subterrous:rufous_lichen	Rufous Lichen		mined subterrous:rufous_lichen
+item	subterrous:shale	Shale		mined subterrous:shale	85: ars_nouveau:conjuration_essence_to_end_stone, ars_nouveau:fire_essence_to_magma_block (+83)
+item	subterrous:shale_brick_slab	Shale Brick Slab		recipe crafting_shaped×1, stonecutting×2 [subterrous:shale_brick_slab (+2)]; mined subterrous:shale_brick_slab
+item	subterrous:shale_brick_stairs	Shale Brick Stairs		recipe crafting_shaped×1, stonecutting×2 [subterrous:shale_brick_stairs (+2)]; mined subterrous:shale_brick_stairs
+item	subterrous:shale_brick_wall	Shale Brick Wall		recipe crafting_shaped×1, stonecutting×2 [subterrous:shale_brick_wall (+2)]; mined subterrous:shale_brick_wall
+item	subterrous:shale_bricks	Shale Bricks		recipe crafting_shaped×1, stonecutting×1 [subterrous:shale_bricks (+1)]; mined subterrous:shale_bricks	6: subterrous:shale_brick_slab, subterrous:shale_brick_slab_from_shale_bricks_stonecutting (+4)
+item	subterrous:shale_slab	Shale Slab		recipe crafting_shaped×1, stonecutting×1 [subterrous:shale_slab (+1)]; mined subterrous:shale_slab
+item	subterrous:shale_stairs	Shale Stairs		recipe crafting_shaped×1, stonecutting×1 [subterrous:shale_stairs (+1)]; mined subterrous:shale_stairs
+item	subterrous:shale_wall	Shale Wall		recipe crafting_shaped×1, stonecutting×1 [subterrous:shale_wall (+1)]; mined subterrous:shale_wall
+item	subterrous:small_citrine_bud	Small Citrine Bud		mined subterrous:small_citrine_bud
+item	subterrous:smooth_arkose	Smooth Arkose		recipe smelting×1 [subterrous:smooth_arkose]; mined subterrous:smooth_arkose	6: subterrous:smooth_arkose_slab, subterrous:smooth_arkose_slab_from_smooth_arkose_stonecutting (+4)
+item	subterrous:smooth_arkose_slab	Smooth Arkose Slab		recipe crafting_shaped×1, stonecutting×1 [subterrous:smooth_arkose_slab (+1)]; mined subterrous:smooth_arkose_slab
+item	subterrous:smooth_arkose_stairs	Smooth Arkose Stairs		recipe crafting_shaped×1, stonecutting×1 [subterrous:smooth_arkose_stairs (+1)]; mined subterrous:smooth_arkose_stairs
+item	subterrous:smooth_arkose_wall	Smooth Arkose Wall		recipe crafting_shaped×1, stonecutting×1 [subterrous:smooth_arkose_wall (+1)]; mined subterrous:smooth_arkose_wall
+item	subterrous:sparkgel	Sparkgel		recipe crafting_shapeless×1 [subterrous:sparkgel_from_sparkgel_block]; loot subterrous:entities/sparkslime	3: subterrous:redstone_bore, subterrous:sparkgel_arrow (+1)
+item	subterrous:sparkgel_arrow	Sparkgel Arrow		recipe crafting_shaped×1 [subterrous:sparkgel_arrow]; loot dungeons_arise:chests/abandoned_temple/abandoned_temple_map, dungeons_arise:chests/abandoned_temple/abandoned_temple_top, dungeons_arise:chests/mushroom_house/mushroom_house_treasure (+3)
+item	subterrous:sparkgel_block	Sparkgel Block		recipe crafting_shaped×1 [subterrous:sparkgel_block]; mined subterrous:sparkgel_block	1: subterrous:sparkgel_from_sparkgel_block
+item	subterrous:sparkslime_spawn_egg	Sparkslime Spawn Egg
+item	subterrous:stochastor	Redstone Stochastor		recipe crafting_shaped×1 [subterrous:stochastor]; mined subterrous:stochastor
+item	subterrous:stopwatch	Stopwatch		recipe crafting_shaped×1 [subterrous:stopwatch]
+item	subterrous:stripped_rootwood	Stripped Rootwood		recipe crafting_shaped×1, create:cutting×1 [create:cutting/runtime_generated/compat/subterrous/rootwood_to_stripped_rootwood (+1)]; mined subterrous:stripped_rootwood	9: alloyed:item_application/bronze_casing_from_wood, alloyed:item_application/steel_casing_from_wood (+7)
+item	subterrous:stripped_rootwood_log	Stripped Rootwood Log		recipe create:cutting×1 [create:cutting/runtime_generated/compat/subterrous/rootwood_log_to_stripped_rootwood_log]; mined subterrous:stripped_rootwood_log	11: alloyed:item_application/bronze_casing_from_log, alloyed:item_application/steel_casing_from_log (+9)
+item	subterrous:stripped_virid_log	Stripped Virid Log		recipe create:cutting×1 [create:cutting/runtime_generated/compat/subterrous/virid_log_to_stripped_virid_log]; mined subterrous:stripped_virid_log	11: alloyed:item_application/bronze_casing_from_log, alloyed:item_application/steel_casing_from_log (+9)
+item	subterrous:stripped_virid_wood	Stripped Virid Wood		recipe crafting_shaped×1, create:cutting×1 [create:cutting/runtime_generated/compat/subterrous/virid_wood_to_stripped_virid_wood (+1)]; mined subterrous:stripped_virid_wood	9: alloyed:item_application/bronze_casing_from_wood, alloyed:item_application/steel_casing_from_wood (+7)
+item	subterrous:tall_moss_setae	Tall Moss Setae
+item	subterrous:throwing_pick	Throwing Pick		recipe crafting_shaped×1 [subterrous:throwing_pick]; loot subterrous:chests/rootwood_dwelling_chest
+item	subterrous:tool_cladding_smithing_template	Smithing Template		recipe crafting_shaped×1 [subterrous:tool_cladding_smithing_template]; loot minecraft:chests/abandoned_mineshaft, minecraft:chests/simple_dungeon, subterrous:chests/rootwood_dwelling_chest (+1)	8: subterrous:amethyst_tool_cladding_smithing, subterrous:citrine_tool_cladding_smithing (+6)
+item	subterrous:transponder_compass	Transponder Compass		recipe crafting_shaped×1 [subterrous:transponder_compass]
+item	subterrous:verdant_isidia	Verdant Isidia		mined subterrous:verdant_isidia
+item	subterrous:verdant_lichen	Verdant Lichen		mined subterrous:verdant_lichen
+item	subterrous:virid_boat	Virid Boat		recipe crafting_shaped×1 [subterrous:virid_boat]	1: subterrous:virid_chest_boat
+item	subterrous:virid_button	Virid Button		recipe crafting_shapeless×1, create:cutting×1 [create:cutting/runtime_generated/compat/subterrous/virid_planks_to_virid_button (+1)]; mined subterrous:virid_button
+item	subterrous:virid_chest_boat	Virid Boat with Chest		recipe crafting_shapeless×1 [subterrous:virid_chest_boat]
+item	subterrous:virid_door	Virid Door		recipe crafting_shaped×1, create:cutting×1 [create:cutting/runtime_generated/compat/subterrous/virid_planks_to_virid_door (+1)]; mined subterrous:virid_door
+item	subterrous:virid_fence	Virid Fence		recipe crafting_shaped×1, create:cutting×1 [create:cutting/runtime_generated/compat/subterrous/virid_planks_to_virid_fence (+1)]; mined subterrous:virid_fence	4: alchemistry:dissolver/fences/wooden, ars_unification:cut/mekanism/sawing/fences (+2)
+item	subterrous:virid_fence_gate	Virid Fence Gate		recipe crafting_shaped×1, create:cutting×1 [create:cutting/runtime_generated/compat/subterrous/virid_planks_to_virid_fence_gate (+1)]; mined subterrous:virid_fence_gate
+item	subterrous:virid_hanging_sign	Virid Hanging Sign		recipe crafting_shaped×1 [subterrous:virid_hanging_sign]; mined subterrous:virid_hanging_sign
+item	subterrous:virid_log	Virid Log		mined subterrous:virid_log	2: create:cutting/runtime_generated/compat/subterrous/virid_log_to_stripped_virid_log, subterrous:virid_wood
+item	subterrous:virid_planks	Virid Planks		recipe crafting_shapeless×1, create:cutting×2 [create:cutting/runtime_generated/compat/subterrous/stripped_virid_log_to_virid_planks (+2)]; mined subterrous:virid_planks	19: create:cutting/runtime_generated/compat/subterrous/virid_planks_to_virid_button, create:cutting/runtime_generated/compat/subterrous/virid_planks_to_virid_door (+17)
+item	subterrous:virid_pressure_plate	Virid Pressure Plate		recipe crafting_shaped×1, create:cutting×1 [create:cutting/runtime_generated/compat/subterrous/virid_planks_to_virid_pressure_plate (+1)]; mined subterrous:virid_pressure_plate
+item	subterrous:virid_sign	Virid Sign		recipe crafting_shaped×1, create:cutting×1 [create:cutting/runtime_generated/compat/subterrous/virid_planks_to_virid_sign (+1)]; mined subterrous:virid_sign
+item	subterrous:virid_slab	Virid Slab		recipe crafting_shaped×1, create:cutting×1 [create:cutting/runtime_generated/compat/subterrous/virid_planks_to_virid_slab (+1)]; mined subterrous:virid_slab	1: subterrous:virid_cabinet
+item	subterrous:virid_stairs	Virid Stairs		recipe crafting_shaped×1, create:cutting×1 [create:cutting/runtime_generated/compat/subterrous/virid_planks_to_virid_stairs (+1)]; mined subterrous:virid_stairs
+item	subterrous:virid_trapdoor	Virid Trapdoor		recipe crafting_shaped×1, create:cutting×1 [create:cutting/runtime_generated/compat/subterrous/virid_planks_to_virid_trapdoor (+1)]; mined subterrous:virid_trapdoor	1: subterrous:virid_cabinet
+item	subterrous:virid_wood	Virid Wood		recipe crafting_shaped×1 [subterrous:virid_wood]; mined subterrous:virid_wood	1: create:cutting/runtime_generated/compat/subterrous/virid_wood_to_stripped_virid_wood
+item	subterrous:white_azalea	White Azalea		mined subterrous:potted_white_azalea, subterrous:white_azalea	1: create_shimmer:mixing/shimmer_from_glowing_berries
+item	subterrous:white_azalea_crown	White Azalea Crown		recipe crafting_shaped×1 [subterrous:white_azalea_crown]
+item	subterrous:white_azalea_leaves	White Azalea Leaves		mined subterrous:white_azalea_leaves	1: create_shimmer:mixing/shimmer_from_glowing_berries
+item	subterrous:white_azalea_lilies	White Azalea Lilies		mined subterrous:white_azalea_lilies	3: create_shimmer:mixing/shimmer_from_glowing_berries, subterrous:white_azalea_crown (+1)
+item	subterrous:white_glass_bulb	White Glass Bulb		recipe crafting_shaped×1 [subterrous:white_glass_bulb]; mined subterrous:white_glass_bulb
+item	subterrous:white_glazed_marlstone	White Glazed Marlstone		recipe smelting×1 [subterrous:white_glazed_marlstone]; mined subterrous:white_glazed_marlstone
+item	subterrous:white_inventory_node	White Inventory Node		recipe crafting_shaped×1 [subterrous:white_inventory_node]; mined subterrous:white_inventory_node
+item	subterrous:white_ledger	White Ledger		recipe crafting_shapeless×2 [subterrous:white_ledger (+1)]
+item	subterrous:white_marlstone	White Marlstone		recipe crafting_shaped×1 [subterrous:white_marlstone]; mined subterrous:white_marlstone	86: ars_nouveau:conjuration_essence_to_end_stone, ars_nouveau:fire_essence_to_magma_block (+84)
+item	subterrous:white_marlstone_brick_slab	White Marlstone Brick Slab		recipe crafting_shaped×1, stonecutting×2 [subterrous:white_marlstone_brick_slab (+2)]; mined subterrous:white_marlstone_brick_slab
+item	subterrous:white_marlstone_brick_stairs	White Marlstone Brick Stairs		recipe crafting_shaped×1, stonecutting×2 [subterrous:white_marlstone_brick_stairs (+2)]; mined subterrous:white_marlstone_brick_stairs
+item	subterrous:white_marlstone_brick_wall	White Marlstone Brick Wall		recipe crafting_shaped×1, stonecutting×2 [subterrous:white_marlstone_brick_wall (+2)]; mined subterrous:white_marlstone_brick_wall
+item	subterrous:white_marlstone_bricks	White Marlstone Bricks		recipe crafting_shaped×1, stonecutting×1 [subterrous:white_marlstone_bricks (+1)]; mined subterrous:white_marlstone_bricks	6: subterrous:white_marlstone_brick_slab, subterrous:white_marlstone_brick_slab_from_white_marlstone_bricks_stonecutting (+4)
+item	subterrous:white_marlstone_slab	White Marlstone Slab		recipe crafting_shaped×1, stonecutting×1 [subterrous:white_marlstone_slab (+1)]; mined subterrous:white_marlstone_slab
+item	subterrous:white_marlstone_stairs	White Marlstone Stairs		recipe crafting_shaped×1, stonecutting×1 [subterrous:white_marlstone_stairs (+1)]; mined subterrous:white_marlstone_stairs
+item	subterrous:white_marlstone_wall	White Marlstone Wall		recipe crafting_shaped×1, stonecutting×1 [subterrous:white_marlstone_wall (+1)]; mined subterrous:white_marlstone_wall
+item	subterrous:wolfram_axe	Wolfram Axe	durability 2031, subterrous:generic.health_negation +0.05 mainhand, subterrous:generic.hardness_negation +0.2 mainhand, attack_damage +9 mainhand, attack_speed -3.2 mainhand, attack_knockback +1 mainhand, epicfight:stamina -4.5 mainhand, epicfight_poise:poise_damage +300 mainhand	recipe crafting_shaped×1 [subterrous:wolfram_axe]	2: subterrous:netherite_axe_smithing, subterrous:wolfram_nugget_from_smelting
+item	subterrous:wolfram_block	Block of Wolfram			10: alchemistry:dissolver/storage_blocks/tungsten, createmetalwork:bigcannons/melting/tungsten_block (+8)
+item	subterrous:wolfram_boots	Wolfram Boots	durability 481, armor +3 feet, armor_toughness +3 feet, knockback_resistance +0.25 feet, subterrous:generic.buoyancy_modifier -1.4 feet, subterrous:generic.sprint_speed -0.08 feet, epicfight:stamina -0.75 feet, epicfight_poise:poise +12 feet	recipe crafting_shaped×1 [subterrous:wolfram_boots]	2: subterrous:netherite_boots_smithing, subterrous:wolfram_nugget_from_smelting
+item	subterrous:wolfram_chestplate	Wolfram Chestplate	durability 592, armor +8 chest, armor_toughness +3 chest, knockback_resistance +0.25 chest, subterrous:generic.buoyancy_modifier -1.8 chest, subterrous:generic.sprint_speed -0.08 chest, epicfight:stamina -2.25 chest, epicfight_poise:poise +32 chest	recipe crafting_shaped×1 [subterrous:wolfram_chestplate]	2: subterrous:netherite_chestplate_smithing, subterrous:wolfram_nugget_from_smelting
+item	subterrous:wolfram_helmet	Wolfram Helmet	durability 407, armor +3 head, armor_toughness +3 head, knockback_resistance +0.25 head, subterrous:generic.buoyancy_modifier -1.4 head, subterrous:generic.sprint_speed -0.08 head, epicfight:stamina -0.75 head, epicfight_poise:poise +12 head	recipe crafting_shaped×1 [subterrous:wolfram_helmet]	2: subterrous:netherite_helmet_smithing, subterrous:wolfram_nugget_from_smelting
+item	subterrous:wolfram_hoe	Wolfram Hoe	durability 2031, subterrous:generic.hardness_negation +0.5 mainhand, attack_damage +0 mainhand, attack_speed -3 mainhand, attack_knockback +1 mainhand, epicfight:stamina -3 mainhand, epicfight_poise:poise_damage +200 mainhand, epicfight_poise:stance_damage +10 mainhand	recipe crafting_shaped×1 [subterrous:wolfram_hoe]	2: subterrous:netherite_hoe_smithing, subterrous:wolfram_nugget_from_smelting
+item	subterrous:wolfram_ingot	Wolfram Ingot			89: advanced_ae:eaelargeappupgrade, advanced_ae:smallappupgrade (+87)
+item	subterrous:wolfram_leggings	Wolfram Leggings	durability 555, armor +6 legs, armor_toughness +3 legs, knockback_resistance +0.25 legs, subterrous:generic.buoyancy_modifier -1.6 legs, subterrous:generic.sprint_speed -0.08 legs, epicfight:stamina -2.25 legs, epicfight_poise:poise +24 legs	recipe crafting_shaped×1 [subterrous:wolfram_leggings]	2: subterrous:netherite_leggings_smithing, subterrous:wolfram_nugget_from_smelting
+item	subterrous:wolfram_nugget	Wolfram Nugget			28: ae2:matter_cannon/nuggets/tungsten, alchemistry:dissolver/nuggets/tungsten (+26)
+item	subterrous:wolfram_ore	Wolfram Ore			14: alchemistry:dissolver/ores/tungsten, ars_unification:crush/modern_industrialization/materials/tungsten/macerator/ore_to_raw (+12)
+item	subterrous:wolfram_pickaxe	Wolfram Pickaxe	durability 2031, subterrous:generic.hardness_negation +0.5 mainhand, attack_damage +5 mainhand, attack_speed -3.2 mainhand, attack_knockback +1 mainhand, epicfight:stamina -4.5 mainhand, epicfight_poise:poise_damage +300 mainhand, epicfight_poise:stance_damage +15 mainhand	recipe crafting_shaped×1 [subterrous:wolfram_pickaxe]	2: subterrous:netherite_pickaxe_smithing, subterrous:wolfram_nugget_from_smelting
+item	subterrous:wolfram_rod	Wolfram Rod	attack_knockback +2.5 mainhand	recipe crafting_shaped×1 [subterrous:wolfram_rod]; mined subterrous:wolfram_rod
+item	subterrous:wolfram_shovel	Wolfram Shovel	durability 2031, subterrous:generic.hardness_negation +0.5 mainhand, attack_damage +5.5 mainhand, attack_speed -3 mainhand, attack_knockback +1 mainhand, epicfight:stamina -3 mainhand, epicfight_poise:poise_damage +200 mainhand, epicfight_poise:stance_damage +10 mainhand	recipe crafting_shaped×1 [subterrous:wolfram_shovel]	2: subterrous:netherite_shovel_smithing, subterrous:wolfram_nugget_from_smelting
+item	subterrous:wolfram_sword	Wolfram Sword	durability 2031, subterrous:generic.health_negation +0.04 mainhand, attack_damage +7 mainhand, attack_speed -2.8 mainhand, attack_knockback +0.5 mainhand, epicfight_poise:poise_damage +110 mainhand, epicfight_poise:stance_damage +6 mainhand	recipe crafting_shaped×1 [subterrous:wolfram_sword]	2: subterrous:netherite_sword_smithing, subterrous:wolfram_nugget_from_smelting
+item	subterrous:yellow_azalea	Yellow Azalea		mined subterrous:potted_yellow_azalea, subterrous:yellow_azalea	1: create_shimmer:mixing/shimmer_from_glowing_berries
+item	subterrous:yellow_azalea_crown	Yellow Azalea Crown		recipe crafting_shaped×1 [subterrous:yellow_azalea_crown]
+item	subterrous:yellow_azalea_leaves	Yellow Azalea Leaves		mined subterrous:white_azalea_leaves, subterrous:yellow_azalea_leaves	1: create_shimmer:mixing/shimmer_from_glowing_berries
+item	subterrous:yellow_azalea_lilies	Yellow Azalea Lilies		mined subterrous:yellow_azalea_lilies	3: create_shimmer:mixing/shimmer_from_glowing_berries, subterrous:yellow_azalea_crown (+1)
+item	subterrous:yellow_glass_bulb	Yellow Glass Bulb		recipe crafting_shaped×1 [subterrous:yellow_glass_bulb]; mined subterrous:yellow_glass_bulb
+item	subterrous:yellow_glazed_marlstone	Yellow Glazed Marlstone		recipe smelting×1 [subterrous:yellow_glazed_marlstone]; mined subterrous:yellow_glazed_marlstone
+item	subterrous:yellow_inventory_node	Yellow Inventory Node		recipe crafting_shaped×1 [subterrous:yellow_inventory_node]; mined subterrous:yellow_inventory_node
+item	subterrous:yellow_ledger	Yellow Ledger		recipe crafting_shapeless×2 [subterrous:yellow_ledger (+1)]
+item	subterrous:yellow_marlstone	Yellow Marlstone		recipe crafting_shaped×1 [subterrous:yellow_marlstone]; mined subterrous:yellow_marlstone	86: ars_nouveau:conjuration_essence_to_end_stone, ars_nouveau:fire_essence_to_magma_block (+84)
+item	subterrous:yellow_marlstone_brick_slab	Yellow Marlstone Brick Slab		recipe crafting_shaped×1, stonecutting×2 [subterrous:yellow_marlstone_brick_slab (+2)]; mined subterrous:yellow_marlstone_brick_slab
+item	subterrous:yellow_marlstone_brick_stairs	Yellow Marlstone Brick Stairs		recipe crafting_shaped×1, stonecutting×2 [subterrous:yellow_marlstone_brick_stairs (+2)]; mined subterrous:yellow_marlstone_brick_stairs
+item	subterrous:yellow_marlstone_brick_wall	Yellow Marlstone Brick Wall		recipe crafting_shaped×1, stonecutting×2 [subterrous:yellow_marlstone_brick_wall (+2)]; mined subterrous:yellow_marlstone_brick_wall
+item	subterrous:yellow_marlstone_bricks	Yellow Marlstone Bricks		recipe crafting_shaped×1, stonecutting×1 [subterrous:yellow_marlstone_bricks (+1)]; mined subterrous:yellow_marlstone_bricks	6: subterrous:yellow_marlstone_brick_slab, subterrous:yellow_marlstone_brick_slab_from_yellow_marlstone_bricks_stonecutting (+4)
+item	subterrous:yellow_marlstone_slab	Yellow Marlstone Slab		recipe crafting_shaped×1, stonecutting×1 [subterrous:yellow_marlstone_slab (+1)]; mined subterrous:yellow_marlstone_slab
+item	subterrous:yellow_marlstone_stairs	Yellow Marlstone Stairs		recipe crafting_shaped×1, stonecutting×1 [subterrous:yellow_marlstone_stairs (+1)]; mined subterrous:yellow_marlstone_stairs
+item	subterrous:yellow_marlstone_wall	Yellow Marlstone Wall		recipe crafting_shaped×1, stonecutting×1 [subterrous:yellow_marlstone_wall (+1)]; mined subterrous:yellow_marlstone_wall
+structure	subterrous:cave_dwelling_rootwood		subterrous:cave_dwelling, underground_structures	subterrous:cave_dwellings spacing 8/6; 297 biomes: ars_elemental:blazing_forest, ars_elemental:cascading_forest, ars_elemental:flashing_forest (+294)
+structure	subterrous:rootwood_mineshaft		subterrous:st_mineshaft, underground_structures	subterrous:st_mineshafts spacing 2/0; 1 biomes: subterrous:rootwood_thicket

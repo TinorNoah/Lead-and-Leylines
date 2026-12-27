@@ -1,0 +1,343 @@
+kind	id	name	stats	obtain	used_in
+antidote	netherexp:absorption			registry netherexp:antidote
+antidote	netherexp:awkward			registry netherexp:antidote
+antidote	netherexp:darkness			registry netherexp:antidote
+antidote	netherexp:decay			registry netherexp:antidote
+antidote	netherexp:fire_resistance			registry netherexp:antidote
+antidote	netherexp:haste			registry netherexp:antidote
+antidote	netherexp:hunger			registry netherexp:antidote
+antidote	netherexp:invisibility			registry netherexp:antidote
+antidote	netherexp:leaping			registry netherexp:antidote
+antidote	netherexp:levitation			registry netherexp:antidote
+antidote	netherexp:mining_fatigue			registry netherexp:antidote
+antidote	netherexp:poison			registry netherexp:antidote
+antidote	netherexp:regeneration			registry netherexp:antidote
+antidote	netherexp:resistance			registry netherexp:antidote
+antidote	netherexp:slow_falling			registry netherexp:antidote
+antidote	netherexp:slowness			registry netherexp:antidote
+antidote	netherexp:strength			registry netherexp:antidote
+antidote	netherexp:swiftness			registry netherexp:antidote
+antidote	netherexp:trial_traps			registry netherexp:antidote
+antidote	netherexp:water_breathing			registry netherexp:antidote
+antidote	netherexp:weakness			registry netherexp:antidote
+biome	netherexp:black_ice_glaciers	Black Ice Glaciers	temperature 2	in excessive_utilities:quantum_quarry_nether, minecraft:the_nether	57 spawn rows
+block	netherexp:cerebrage_skull	Cerebrage Skull	hardness 1
+block	netherexp:claret_wall_hanging_sign	Claret Hanging Sign	hardness 1
+block	netherexp:claret_wall_sign	Claret Sign	hardness 1
+block	netherexp:ectoplasm	Ectoplasm	hardness 100
+block	netherexp:ectoplasm_cauldron	block.netherexp.ectoplasm_cauldron	hardness 2
+block	netherexp:haze_block	Haze Block	hardness 0
+block	netherexp:potted_crimson_sporeshroom	Potted Crimson Sporeshroom	hardness 0
+block	netherexp:potted_soul_swirls	Potted Soul Swirls	hardness 0
+block	netherexp:potted_soul_torchflower	Potted Soul Torchflower	hardness 0
+block	netherexp:potted_warped_sporeshroom	Potted Warped Sporeshroom	hardness 0
+block	netherexp:sorrowsquash_stem	Sorrowsquash Stem	hardness 0
+block	netherexp:sorrowsquash_stem_plant	Sorrowsquash Stem Plant	hardness 0
+block	netherexp:soul_torchflower_crop	Soul Torchflower Crop	hardness 0
+block	netherexp:tethered_bone_block	Tethered Bone Block	hardness 2
+block	netherexp:treacherous_fire	Treacherous Fire	hardness 0
+block	netherexp:treacherous_wall_torch	Treacherous Torch	hardness 0
+effect	netherexp:absorption_immunity	Absorption Immunity
+effect	netherexp:betrayed	Betrayed
+effect	netherexp:darkness_immunity	Darkness Immunity
+effect	netherexp:fire_resistance_immunity	Fire Resistance Immunity
+effect	netherexp:haste_immunity	Haste Immunity
+effect	netherexp:hunger_immunity	Hunger Immunity
+effect	netherexp:infested_immunity	Infested Immunity
+effect	netherexp:invisibility_immunity	Invisibility Immunity
+effect	netherexp:jump_boost_immunity	Jump Boost Immunity
+effect	netherexp:levitation_immunity	Levitation Immunity
+effect	netherexp:luck_immunity	Luck Immunity
+effect	netherexp:mining_fatigue_immunity	Mining Fatigue Immunity
+effect	netherexp:oozing_deterrent	Oozing Deterrent
+effect	netherexp:poison_immunity	Poison Immunity
+effect	netherexp:regeneration_immunity	Regeneration Immunity
+effect	netherexp:resistance_immunity	Resistance Immunity
+effect	netherexp:slow_falling_immunity	Slow Falling Immunity
+effect	netherexp:slowness_immunity	Slowness Immunity
+effect	netherexp:soul_speed	Soul Speed
+effect	netherexp:speed_immunity	Speed Immunity
+effect	netherexp:strength_immunity	Strength Immunity
+effect	netherexp:unluck_immunity	Unluck Immunity
+effect	netherexp:water_breathing_immunity	Water Breathing Immunity
+effect	netherexp:weakness_immunity	Weakness Immunity
+effect	netherexp:weaving_deterrent	Weaving Deterrent
+effect	netherexp:wind_charged_deterrent	Wind Charged Deterrent
+effect	netherexp:wither_immunity	Wither Immunity
+enchantment	netherexp:counterforce	Counterforce	max level 1	on #netherexp:enchantable/shotgun
+enchantment	netherexp:longshot	Longshot	max level 2	on #netherexp:enchantable/shotgun
+enchantment	netherexp:recoil	Recoil	max level 3	on #netherexp:enchantable/shotgun
+enchantment	netherexp:volley	Volley	max level 4	on #netherexp:enchantable/shotgun
+entity	netherexp:antidote	Antidote	misc	placed in netherexp:sanctum/church_center
+entity	netherexp:apparition	Apparition	monster, health 24, damage 4	spawns in 2 biomes: minecraft:soul_sand_valley, netherexp:black_ice_glaciers; placed in netherexp:sanctum/arena/bland_adventure, netherexp:sanctum/arena/bland_apocalypse, netherexp:sanctum/arena/bland_normal (+8)	loot netherexp:entities/apparition
+entity	netherexp:banshee	Banshee	monster, health 20, damage 6	placed in netherexp:sanctum/arena/bland_adventure, netherexp:sanctum/arena/bland_apocalypse, netherexp:sanctum/arena/bland_normal (+8)	loot netherexp:entities/banshee
+entity	netherexp:carcass	Carcass	misc, health 30, damage 5	placed in netherexp:sanctum/arena/bland_adventure, netherexp:sanctum/arena/bland_apocalypse, netherexp:sanctum/arena/bland_normal (+15)
+entity	netherexp:ecto_slab	Ecto Slab	monster, health 15, damage 4	spawns in 2 biomes: minecraft:soul_sand_valley, netherexp:black_ice_glaciers; placed in netherexp:sanctum/arena/bland_adventure, netherexp:sanctum/arena/bland_apocalypse, netherexp:sanctum/arena/bland_normal (+8)	loot netherexp:entities/ecto_slab
+entity	netherexp:stampede	Stampede	monster, health 80, damage 8	spawns in 2 biomes: minecraft:soul_sand_valley, netherexp:black_ice_glaciers
+entity	netherexp:vessel	Vessel	monster, health 24, damage 2	spawns in 2 biomes: minecraft:soul_sand_valley, netherexp:black_ice_glaciers; structure spawns netherexp:mega_fossil_campsite; placed in netherexp:chapel/root, netherexp:mega_fossil/camp_1, netherexp:mega_fossil/camp_2 (+12)	loot netherexp:entities/vessel
+entity	netherexp:wisp	Wisp	ambient, health 2, damage 2
+entity-other	netherexp:antidote_effect_cloud	entity.netherexp.antidote_effect_cloud	misc
+entity-other	netherexp:black_icicle	entity.netherexp.black_icicle	misc
+entity-other	netherexp:phasmo_arrow	Phasmo Arrow	misc
+entity-other	netherexp:phasmo_pellet	Phasmo Pellet	misc
+entity-other	netherexp:portal_glow	entity.netherexp.portal_glow	misc
+entity-other	netherexp:shotgun_pellet	Shotgun Pellet	misc
+entity-other	netherexp:slug_pellet	Slug Pellet	misc
+entity-other	netherexp:will_o_wisp	Will O' Wisp	misc
+item	netherexp:antidote	Uncraftable Antidote
+item	netherexp:apparition_spawn_egg	Apparition Spawn Egg
+item	netherexp:banshee_powder	Banshee Powder		recipe crafting_shapeless×1 [netherexp:banshee_powder]	5: jadensnetherexpansiondelight:banshee_cookie, jadensnetherexpansiondelight:banshee_powder_ice_cream (+3)
+item	netherexp:banshee_rod	Banshee Rod		loot netherexp:entities/banshee	2: jadensnetherexpansiondelight:nether_dog_food, netherexp:banshee_powder
+item	netherexp:banshee_spawn_egg	Banshee Spawn Egg
+item	netherexp:basalt_slab	Basalt Slab		recipe crafting_shaped×1, stonecutting×1 [netherexp:basalt_slab (+1)]; mined netherexp:basalt_slab	1: create_dragons_plus:sandpaper_polishing/netherexp/basalt_slab
+item	netherexp:basalt_stairs	Basalt Stairs		recipe crafting_shaped×1, stonecutting×1 [netherexp:basalt_stairs (+1)]; mined netherexp:basalt_stairs	1: create_dragons_plus:sandpaper_polishing/netherexp/basalt_stairs
+item	netherexp:basalt_wall	Basalt Wall		recipe crafting_shaped×1, stonecutting×1 [netherexp:basalt_wall (+1)]; mined netherexp:basalt_wall	1: create_dragons_plus:sandpaper_polishing/netherexp/basalt_wall
+item	netherexp:basaltic_geyser	Basaltic Geyser		recipe crafting_shaped×1 [netherexp:basaltic_geyser]; mined netherexp:basaltic_geyser	1: netherexp:basaltic_geyser
+item	netherexp:black_ice	Black Ice		recipe crafting_shaped×1 [netherexp:black_ice]; mined netherexp:black_ice; loot netherexp:chests/sanctum_food	1: netherexp:soul_permafrost
+item	netherexp:black_icicle	Black Icicle		mined netherexp:black_icicle, netherexp:soul_permafrost; loot netherexp:archaeology/black_ice_glaciers	1: netherexp:black_ice
+item	netherexp:black_stained_redstone_lamp	Black Stained Redstone Lamp		recipe crafting_shaped×1 [netherexp:black_stained_redstone_lamp]; mined netherexp:black_stained_redstone_lamp
+item	netherexp:blank_shotgun_shell	Blank Shotgun Shell		recipe crafting_shaped×1 [netherexp:blank_shotgun_shell]
+item	netherexp:blotted_netherrack	Blotted Netherrack		recipe crafting_shaped×1 [netherexp:blotted_netherrack]; mined netherexp:blotted_netherrack
+item	netherexp:blue_mixed_nether_bricks	Blue Mixed Nether Bricks		recipe crafting_shaped×1 [netherexp:blue_mixed_nether_bricks]; mined netherexp:blue_mixed_nether_bricks
+item	netherexp:blue_nether_brick_slab	Blue Nether Brick Slab		recipe crafting_shaped×1, stonecutting×1 [netherexp:blue_nether_brick_slab (+1)]; mined netherexp:blue_nether_brick_slab
+item	netherexp:blue_nether_brick_stairs	Blue Nether Brick Stairs		recipe crafting_shaped×1, stonecutting×1 [netherexp:blue_nether_brick_stairs (+1)]; mined netherexp:blue_nether_brick_stairs
+item	netherexp:blue_nether_brick_wall	Blue Nether Brick Wall		recipe crafting_shaped×1, stonecutting×1 [netherexp:blue_nether_brick_wall (+1)]; mined netherexp:blue_nether_brick_wall
+item	netherexp:blue_nether_bricks	Blue Nether Bricks		recipe crafting_shaped×1 [netherexp:blue_nether_bricks]; mined netherexp:blue_nether_bricks	8: netherexp:blue_mixed_nether_bricks, netherexp:blue_nether_brick_slab (+6)
+item	netherexp:blue_stained_redstone_lamp	Blue Stained Redstone Lamp		recipe crafting_shaped×1 [netherexp:blue_stained_redstone_lamp]; mined netherexp:blue_stained_redstone_lamp
+item	netherexp:bone_fence	Bone Fence		recipe crafting_shaped×1, stonecutting×2 [netherexp:bone_fence (+2)]; mined netherexp:bone_fence
+item	netherexp:bone_pike	Bone Pike		recipe crafting_shaped×1 [netherexp:bone_pike]; mined netherexp:bone_pike
+item	netherexp:botanical_pottery_sherd	Botanical Pottery Sherd		loot alshanex_familiars:chests/origin_island/sub_tables/brush, netherexp:brazier_chest/exposed, netherexp:brazier_chest/hidden
+item	netherexp:brazier_chest	Brazier Chest
+item	netherexp:brown_stained_redstone_lamp	Brown Stained Redstone Lamp		recipe crafting_shaped×1 [netherexp:brown_stained_redstone_lamp]; mined netherexp:brown_stained_redstone_lamp
+item	netherexp:burning_skull_block	Burning Skull Block		recipe crafting_shaped×1 [netherexp:burning_skull_block]; mined netherexp:burning_skull_block
+item	netherexp:burning_wither_skull_block	Burning Wither Skull Block		recipe crafting_shaped×1 [netherexp:burning_wither_skull_block]; mined netherexp:burning_wither_skull_block
+item	netherexp:carcass_spawn_egg	Carcass Spawn Egg
+item	netherexp:carved_sorrowsquash	Carved Sorrowsquash		mined netherexp:carved_sorrowsquash	1: netherexp:ghoul_o_lantern
+item	netherexp:cerebrage	Cerebrage	nutrition 5, saturation 6	mined netherexp:cerebrage_kale, netherexp:cerebrage_skull	36: ars_unification:crush/oritech/pulverizer/biobasic, arsdelight:chimera_skewer (+34)
+item	netherexp:cerebrage_claret_hyphae	Cerebrage Claret Hyphae		recipe crafting_shaped×1 [netherexp:cerebrage_claret_hyphae]; mined netherexp:cerebrage_claret_hyphae	1: create:cutting/compat/netherexp/cerebrage_claret_hyphae
+item	netherexp:cerebrage_claret_stem	Cerebrage Claret Stem		mined netherexp:cerebrage_claret_stem	2: create:cutting/compat/netherexp/cerebrage_claret_stem, netherexp:cerebrage_claret_hyphae
+item	netherexp:cerebrage_kale	Cerebrage Kale		mined netherexp:cerebrage_kale
+item	netherexp:cerebrage_seeds	Cerebrage Seeds		mined netherexp:cerebrage_skull; loot netherexp:archaeology/devils_bluff	18: alchemistry:dissolver/seeds, ars_nouveau:drygmy_charm (+16)
+item	netherexp:chiseled_quartz_pillar	Chiseled Quartz Pillar		recipe crafting_shaped×1 [netherexp:chiseled_quartz_pillar]; mined netherexp:chiseled_quartz_pillar
+item	netherexp:chiseled_soul_slate_bricks	Chiseled Soul Slate Bricks		recipe crafting_shaped×1, stonecutting×2 [netherexp:chiseled_soul_slate_bricks (+2)]; mined netherexp:chiseled_soul_slate_bricks
+item	netherexp:chiseled_soul_slate_tiles	Chiseled Soul Slate Tiles		recipe crafting_shaped×1, stonecutting×2 [netherexp:chiseled_soul_slate_tiles (+2)]; mined netherexp:chiseled_soul_slate_tiles
+item	netherexp:cierge_of_treachery	Cierge of Treachery
+item	netherexp:cirripedia_gargoyle_statue	Gargoyle Statue		recipe crafting_shaped×1 [netherexp:gargoyle_statues/cirripedia]; mined netherexp:cirripedia_gargoyle_statue	1: netherexp:gargoyle_statues/cirripedia
+item	netherexp:claret_button	Claret Button		recipe crafting_shapeless×1, create:cutting×1 [create:cutting/runtime_generated/compat/netherexp/claret_planks_to_claret_button (+1)]; mined netherexp:claret_button
+item	netherexp:claret_door	Claret Door		recipe crafting_shaped×1, create:cutting×1 [create:cutting/runtime_generated/compat/netherexp/claret_planks_to_claret_door (+1)]; mined netherexp:claret_door
+item	netherexp:claret_fence	Claret Fence		recipe crafting_shaped×1, create:cutting×1 [create:cutting/runtime_generated/compat/netherexp/claret_planks_to_claret_fence (+1)]; mined netherexp:claret_fence
+item	netherexp:claret_fence_gate	Claret Fence Gate		recipe crafting_shaped×1, create:cutting×1 [create:cutting/runtime_generated/compat/netherexp/claret_planks_to_claret_fence_gate (+1)]; mined netherexp:claret_fence_gate
+item	netherexp:claret_hanging_sign	Claret Hanging Sign		recipe crafting_shaped×1 [netherexp:claret_hanging_sign]; mined netherexp:claret_hanging_sign
+item	netherexp:claret_planks	Claret Planks		recipe crafting_shapeless×1, create:cutting×2 [create:cutting/runtime_generated/compat/netherexp/stripped_claret_hyphae_to_claret_planks (+2)]; mined netherexp:claret_planks	18: create:cutting/runtime_generated/compat/netherexp/claret_planks_to_claret_button, create:cutting/runtime_generated/compat/netherexp/claret_planks_to_claret_door (+16)
+item	netherexp:claret_pressure_plate	Claret Pressure Plate		recipe crafting_shaped×1, create:cutting×1 [create:cutting/runtime_generated/compat/netherexp/claret_planks_to_claret_pressure_plate (+1)]; mined netherexp:claret_pressure_plate
+item	netherexp:claret_sign	Claret Sign		recipe crafting_shaped×1, create:cutting×1 [create:cutting/runtime_generated/compat/netherexp/claret_planks_to_claret_sign (+1)]; mined netherexp:claret_sign
+item	netherexp:claret_slab	Claret Slab		recipe crafting_shaped×1, create:cutting×1 [create:cutting/runtime_generated/compat/netherexp/claret_planks_to_claret_slab (+1)]; mined netherexp:claret_slab
+item	netherexp:claret_stairs	Claret Stairs		recipe crafting_shaped×1, create:cutting×1 [create:cutting/runtime_generated/compat/netherexp/claret_planks_to_claret_stairs (+1)]; mined netherexp:claret_stairs
+item	netherexp:claret_trapdoor	Claret Trapdoor		recipe crafting_shaped×1, create:cutting×1 [create:cutting/runtime_generated/compat/netherexp/claret_planks_to_claret_trapdoor (+1)]; mined netherexp:claret_trapdoor
+item	netherexp:cooked_hogham	Cooked Hogham	nutrition 8, saturation 12.8	recipe campfire_cooking×1, smelting×1, smoking×1 [netherexp:cooking/cooked_hogham (+2)]	5: ars_unification:cut/jadensnetherexpansiondelight/slice/cooked_hogham_slice, jadensnetherexpansiondelight:honey_glazed_hogham_block (+3)
+item	netherexp:cracked_quartz_bricks	Cracked Quartz Bricks		recipe smelting×1 [netherexp:cooking/cracked_quartz_bricks]; mined netherexp:cracked_quartz_bricks
+item	netherexp:cracked_soul_slate_bricks	Cracked Soul Slate Bricks		recipe smelting×1 [netherexp:cooking/cracked_soul_slate_bricks]; mined netherexp:cracked_soul_slate_bricks
+item	netherexp:crimson_nylium_path	Crimson Nylium Path
+item	netherexp:crimson_sporeshroom	Crimson Sporeshroom		mined netherexp:crimson_sporeshroom, netherexp:potted_crimson_sporeshroom
+item	netherexp:crimson_sprouts	Crimson Sprouts		mined netherexp:crimson_sprouts
+item	netherexp:cut_netherite_block	Cut Netherite Block		recipe crafting_shaped×1, smelting×1 [netherexp:cooking/cut_netherite_block (+1)]; mined netherexp:cut_netherite_block	3: netherexp:cut_netherite_pillar, netherexp:cut_netherite_slab (+1)
+item	netherexp:cut_netherite_pillar	Cut Netherite Pillar		recipe crafting_shaped×1, smelting×1 [netherexp:cooking/cut_netherite_pillar (+1)]; mined netherexp:cut_netherite_pillar
+item	netherexp:cut_netherite_slab	Cut Netherite Slab		recipe crafting_shaped×1, smelting×1 [netherexp:cooking/cut_netherite_slab (+1)]; mined netherexp:cut_netherite_slab
+item	netherexp:cut_netherite_stairs	Cut Netherite Stairs		recipe crafting_shaped×1, smelting×1 [netherexp:cooking/cut_netherite_stairs (+1)]; mined netherexp:cut_netherite_stairs
+item	netherexp:cyan_stained_redstone_lamp	Cyan Stained Redstone Lamp		recipe crafting_shaped×1 [netherexp:cyan_stained_redstone_lamp]; mined netherexp:cyan_stained_redstone_lamp
+item	netherexp:damp_siltmarram	Damp Siltmarram		mined netherexp:damp_siltmarram
+item	netherexp:deception_pottery_sherd	Deception Pottery Sherd		loot alshanex_familiars:chests/origin_island/sub_tables/brush, netherexp:brazier_chest/exposed, netherexp:brazier_chest/hidden
+item	netherexp:discernment_glass	Discernment Glass		recipe crafting_shaped×1 [netherexp:discernment_glass]; mined netherexp:discernment_glass
+item	netherexp:drifting_souls	Drifting Souls		mined netherexp:drifting_souls
+item	netherexp:dry_siltmarram	Dry Siltmarram		mined netherexp:dry_siltmarram
+item	netherexp:ecto_slab_spawn_egg	Ecto Slab Spawn Egg
+item	netherexp:ecto_soul_sand	Ecto Soul Sand		recipe crafting_shaped×1 [netherexp:ecto_soul_sand]; mined netherexp:ecto_soul_sand
+item	netherexp:ectoplasm_bucket	Ectoplasm Bucket			1: jadensnetherexpansiondelight:ecto_ingot
+item	netherexp:eldritch_pottery_sherd	Eldritch Pottery Sherd		loot alshanex_familiars:chests/origin_island/sub_tables/brush, netherexp:brazier_chest/exposed, netherexp:brazier_chest/hidden
+item	netherexp:etched_soul_slate_bricks	Etched Soul Slate Bricks		recipe crafting_shaped×1, stonecutting×2 [netherexp:etched_soul_slate_bricks (+2)]; mined netherexp:etched_soul_slate_bricks	2: netherexp:soul_slate_bricks_from_etched, netherexp:stonecutting/soul_slate_bricks_from_etched_soul_slate_bricks
+item	netherexp:etched_soul_slate_tiles	Etched Soul Slate Tiles		recipe crafting_shaped×1, stonecutting×1 [netherexp:etched_soul_slate_tiles (+1)]; mined netherexp:etched_soul_slate_tiles	2: netherexp:soul_slate_tiles_from_etched, netherexp:stonecutting/soul_slate_tiles_from_etched_soul_slate_tiles
+item	netherexp:firearm_pottery_sherd	Firearm Pottery Sherd		loot alshanex_familiars:chests/origin_island/sub_tables/brush, netherexp:brazier_chest/exposed, netherexp:brazier_chest/hidden
+item	netherexp:fossil_fuel	Fossil Fuel		mined netherexp:fossil_fuel_ore; loot netherexp:archaeology/black_ice_glaciers, netherexp:archaeology/soul_sand_valley	4: netherexp:brown_dye_from_fossil_fuel, netherexp:soul_torch_from_fossil_fuel (+2)
+item	netherexp:fossil_fuel_ore	Fossil Fuel Ore		mined netherexp:fossil_fuel_ore
+item	netherexp:fossil_ore	Fossil Ore		mined netherexp:fossil_ore
+item	netherexp:ghoul_gargoyle_statue	Gargoyle Statue		recipe crafting_shaped×1 [netherexp:gargoyle_statues/ghoul]; mined netherexp:ghoul_gargoyle_statue	1: netherexp:gargoyle_statues/ghoul
+item	netherexp:ghoul_o_lantern	Ghoul o'Lantern		recipe crafting_shaped×1 [netherexp:ghoul_o_lantern]; mined netherexp:ghoul_o_lantern
+item	netherexp:glowcheese	Glowcheese	nutrition 1, saturation 0.2	recipe crafting_shapeless×1 [netherexp:glowcheese]	6: ars_unification:cut/jadensnetherexpansiondelight/slice/glowcheese_slice, jadensnetherexpansiondelight:glowcheese_roll (+4)
+item	netherexp:gray_stained_redstone_lamp	Gray Stained Redstone Lamp		recipe crafting_shaped×1 [netherexp:gray_stained_redstone_lamp]; mined netherexp:gray_stained_redstone_lamp
+item	netherexp:green_stained_redstone_lamp	Green Stained Redstone Lamp		recipe crafting_shaped×1 [netherexp:green_stained_redstone_lamp]; mined netherexp:green_stained_redstone_lamp
+item	netherexp:grenade_antidote	item.netherexp.grenade_antidote.effect.empty
+item	netherexp:hogham	Raw Hogham	nutrition 6, saturation 7.2	loot netherexp:archaeology/bastion_remnant, netherexp:archaeology/crimson_forest, netherexp:chests/sanctum_food	5: ars_unification:cut/jadensnetherexpansiondelight/slice/hogham_slice, jadensnetherexpansiondelight:slice/hogham_slice (+3)
+item	netherexp:inscribed_panel	Inscribed Panel		recipe crafting_shaped×1 [netherexp:inscribed_panel]; mined netherexp:inscribed_panel
+item	netherexp:light_blue_stained_redstone_lamp	Light Blue Stained Redstone Lamp		recipe crafting_shaped×1 [netherexp:light_blue_stained_redstone_lamp]; mined netherexp:light_blue_stained_redstone_lamp
+item	netherexp:light_gray_stained_redstone_lamp	Light Gray Stained Redstone Lamp		recipe crafting_shaped×1 [netherexp:light_gray_stained_redstone_lamp]; mined netherexp:light_gray_stained_redstone_lamp
+item	netherexp:lightspores	Lightspores		recipe crafting_shapeless×1 [netherexp:lightspores]; mined infernalexp:shroomlight_tear	6: jadensnetherexpansiondelight:lightspores_cheesecake, jadensnetherexpansiondelight:lightspores_juice (+4)
+item	netherexp:lime_stained_redstone_lamp	Lime Stained Redstone Lamp		recipe crafting_shaped×1 [netherexp:lime_stained_redstone_lamp]; mined netherexp:lime_stained_redstone_lamp
+item	netherexp:magenta_stained_redstone_lamp	Magenta Stained Redstone Lamp		recipe crafting_shaped×1 [netherexp:magenta_stained_redstone_lamp]; mined netherexp:magenta_stained_redstone_lamp
+item	netherexp:magma_cream_block	Magma Cream Block		recipe crafting_shaped×1 [netherexp:magma_cream_block]; mined netherexp:magma_cream_block
+item	netherexp:marionette_pottery_sherd	Marionette Pottery Sherd		loot alshanex_familiars:chests/origin_island/sub_tables/brush, netherexp:archaeology/mega_fossil_common
+item	netherexp:moist_siltmarram	Moist Siltmarram		mined netherexp:moist_siltmarram
+item	netherexp:music_disc_buckshot_wonderland	Cracked Music Disc		loot dungeons_arise:chests/mines_treasure_small, dungeons_arise:chests/mining_system/mining_system_barrels, dungeons_arise:chests/mushroom_mines/mushroom_mines_ores (+5)
+item	netherexp:music_disc_cricket	Music Disc		loot dungeons_arise:chests/mines_treasure_small, dungeons_arise:chests/mining_system/mining_system_barrels, dungeons_arise:chests/mushroom_mines/mushroom_mines_ores (+3)
+item	netherexp:nether_brick_pillar	Nether Brick Pillar		recipe crafting_shaped×1, stonecutting×1 [netherexp:nether_brick_pillar (+1)]; mined netherexp:nether_brick_pillar
+item	netherexp:nether_pizza	Nether Pizza		recipe crafting_shaped×1 [netherexp:nether_pizza]
+item	netherexp:nether_pizza_slice	Nether Pizza Slice	nutrition 6, saturation 12
+item	netherexp:nether_wart_beard	Nether Wart Beard		mined netherexp:nether_wart_beard
+item	netherexp:netherite_grate	Netherite Grate		recipe crafting_shaped×1, smelting×1 [netherexp:cooking/netherite_grate (+1)]; mined netherexp:netherite_grate
+item	netherexp:netherite_plated_block	Netherite Plated Block		recipe crafting_shaped×1, smelting×1 [netherexp:cooking/netherite_plated_block (+1)]; mined netherexp:netherite_plated_block	2: netherexp:cut_netherite_block, netherexp:netherite_grate
+item	netherexp:netherite_plating	Netherite Plating		recipe crafting_shaped×1 [netherexp:netherite_plating]	2: jadensnetherexpansiondelight:ecto_ingot, netherexp:netherite_plated_block
+item	netherexp:netherrack_brick_slab	Netherrack Brick Slab		recipe crafting_shaped×1, stonecutting×2 [netherexp:netherrack_brick_slab (+2)]; mined netherexp:netherrack_brick_slab
+item	netherexp:netherrack_brick_stairs	Netherrack Brick Stairs		recipe crafting_shaped×1, stonecutting×2 [netherexp:netherrack_brick_stairs (+2)]; mined netherexp:netherrack_brick_stairs
+item	netherexp:netherrack_brick_wall	Netherrack Brick Wall		recipe crafting_shaped×1, stonecutting×2 [netherexp:netherrack_brick_wall (+2)]; mined netherexp:netherrack_brick_wall
+item	netherexp:netherrack_bricks	Netherrack Bricks		recipe crafting_shaped×1, stonecutting×1 [netherexp:netherrack_bricks (+1)]; mined netherexp:netherrack_bricks	10: netherexp:netherrack_brick_slab, netherexp:netherrack_brick_stairs (+8)
+item	netherexp:netherrack_pillar	Netherrack Pillar		recipe crafting_shaped×1, stonecutting×2 [netherexp:netherrack_pillar (+2)]; mined netherexp:netherrack_pillar
+item	netherexp:netherrack_tiles	Netherrack Tiles		recipe crafting_shaped×1, stonecutting×2 [netherexp:netherrack_tiles (+2)]; mined netherexp:netherrack_tiles
+item	netherexp:nightspores	Nightspores		recipe crafting_shapeless×1 [netherexp:nightspores]; mined infernalexp:shroomnight_tear	7: jadensnetherexpansiondelight:honey_glazed_hogham_block, jadensnetherexpansiondelight:nightspores_cheesecake (+5)
+item	netherexp:obfuscated_gargoyle_statue	Gargoyle Statue		recipe crafting_shaped×1 [netherexp:gargoyle_statues/obfuscated]; mined netherexp:obfuscated_gargoyle_statue	1: netherexp:gargoyle_statues/obfuscated
+item	netherexp:occult_gargoyle_statue	Gargoyle Statue		recipe crafting_shaped×1 [netherexp:gargoyle_statues/occult]; mined netherexp:occult_gargoyle_statue	1: netherexp:gargoyle_statues/occult
+item	netherexp:ochre_frogmist	Ochre Frogmist		mined netherexp:ochre_frogmist; loot netherexp:entities/ecto_slab	2: jadensnetherexpansiondelight:ochre_cookie, jadensnetherexpansiondelight:ochre_sauce
+item	netherexp:orange_stained_redstone_lamp	Orange Stained Redstone Lamp		recipe crafting_shaped×1 [netherexp:orange_stained_redstone_lamp]; mined netherexp:orange_stained_redstone_lamp
+item	netherexp:ossified_gargoyle_statue	Gargoyle Statue		recipe crafting_shaped×1 [netherexp:gargoyle_statues/ossified]; mined netherexp:ossified_gargoyle_statue	1: netherexp:gargoyle_statues/ossified
+item	netherexp:pale_soul_slate	Pale Soul Slate		recipe crafting_shaped×1 [netherexp:pale_soul_slate]; mined netherexp:pale_soul_slate	7: netherexp:soul_slate_tiles, netherexp:stonecutting/from_pale_soul_slate/chiseled (+5)
+item	netherexp:pearlescent_frogmist	Pearlescent Frogmist		mined netherexp:pearlescent_frogmist; loot netherexp:entities/ecto_slab	2: jadensnetherexpansiondelight:pearlescent_cookie, jadensnetherexpansiondelight:pearlescent_sauce
+item	netherexp:petrified_swirls	Petrified Swirls		recipe crafting_shaped×1 [netherexp:petrified_swirls]; mined netherexp:petrified_swirls
+item	netherexp:phase_gargoyle_statue	Gargoyle Statue		recipe crafting_shaped×1 [netherexp:gargoyle_statues/phase]; mined netherexp:phase_gargoyle_statue	1: netherexp:gargoyle_statues/phase
+item	netherexp:phasmo_arrow	Phasmo Arrow		recipe crafting_shaped×1 [netherexp:phasmo_arrow]; loot dungeons_arise:chests/abandoned_temple/abandoned_temple_map, dungeons_arise:chests/abandoned_temple/abandoned_temple_top, dungeons_arise:chests/mushroom_house/mushroom_house_treasure (+5)
+item	netherexp:phasmo_shard	Phasmo Shard		recipe crafting_shapeless×2 [netherexp:phasmo_shard (+1)]; loot netherexp:entities/ecto_slab	5: netherexp:petrified_swirls, netherexp:phasmo_arrow (+3)
+item	netherexp:phasmo_shotgun_shell	Phasmo Shotgun Shell		recipe crafting_shaped×1 [netherexp:phasmo_shotgun_shell]
+item	netherexp:phasmo_slab	Phasmo Slab		recipe crafting_shaped×1 [netherexp:phasmo_slab]; mined netherexp:phasmo_slab	1: netherexp:phasmo_shard_from_phasmo_slab
+item	netherexp:pink_stained_redstone_lamp	Pink Stained Redstone Lamp		recipe crafting_shaped×1 [netherexp:pink_stained_redstone_lamp]; mined netherexp:pink_stained_redstone_lamp
+item	netherexp:polished_basalt_brick_slab	Polished Basalt Brick Slab		recipe crafting_shaped×1, stonecutting×3 [netherexp:polished_basalt_brick_slab (+3)]; mined netherexp:polished_basalt_brick_slab
+item	netherexp:polished_basalt_brick_stairs	Polished Basalt Brick Stairs		recipe crafting_shaped×1, stonecutting×3 [netherexp:polished_basalt_brick_stairs (+3)]; mined netherexp:polished_basalt_brick_stairs
+item	netherexp:polished_basalt_brick_wall	Polished Basalt Brick Wall		recipe crafting_shaped×1, stonecutting×3 [netherexp:polished_basalt_brick_wall (+3)]; mined netherexp:polished_basalt_brick_wall
+item	netherexp:polished_basalt_bricks	Polished Basalt Bricks		recipe crafting_shaped×1, stonecutting×2 [netherexp:polished_basalt_bricks (+2)]; mined netherexp:polished_basalt_bricks	6: netherexp:polished_basalt_brick_slab, netherexp:polished_basalt_brick_stairs (+4)
+item	netherexp:polished_basalt_slab	Polished Basalt Slab		recipe crafting_shaped×1, create:sandpaper_polishing×1, stonecutting×2 [create_dragons_plus:sandpaper_polishing/netherexp/basalt_slab (+3)]; mined netherexp:polished_basalt_slab
+item	netherexp:polished_basalt_stairs	Polished Basalt Stairs		recipe crafting_shaped×1, create:sandpaper_polishing×1, stonecutting×2 [create_dragons_plus:sandpaper_polishing/netherexp/basalt_stairs (+3)]; mined netherexp:polished_basalt_stairs
+item	netherexp:polished_basalt_wall	Polished Basalt Wall		recipe crafting_shaped×1, create:sandpaper_polishing×1, stonecutting×2 [create_dragons_plus:sandpaper_polishing/netherexp/basalt_wall (+3)]; mined netherexp:polished_basalt_wall
+item	netherexp:polished_blackstone_fence	Polished Blackstone Fence		recipe crafting_shaped×1 [netherexp:polished_blackstone_fence]; mined netherexp:polished_blackstone_fence
+item	netherexp:polished_blackstone_pillar	Polished Blackstone Pillar		recipe crafting_shaped×1, stonecutting×2 [netherexp:polished_blackstone_pillar (+2)]; mined netherexp:polished_blackstone_pillar
+item	netherexp:pump_charge_shotgun	Pump-Charge Shotgun	durability 640	recipe smithing_transform×1 [netherexp:smithing/pump_charge_shotgun]
+item	netherexp:pump_charge_upgrade_smithing_template	Smithing Template		recipe crafting_shaped×1 [netherexp:pump_charge_upgrade_smithing_template]; loot netherexp:brazier_chest/exposed, netherexp:brazier_chest/hidden	2: netherexp:pump_charge_upgrade_smithing_template, netherexp:smithing/pump_charge_shotgun
+item	netherexp:purple_stained_redstone_lamp	Purple Stained Redstone Lamp		recipe crafting_shaped×1 [netherexp:purple_stained_redstone_lamp]; mined netherexp:purple_stained_redstone_lamp
+item	netherexp:pyroclast	Pyroclast		recipe crafting_shaped×1 [netherexp:pyroclast_tiles]; mined netherexp:pyroclast	6: netherexp:pyroclast_slab, netherexp:pyroclast_stairs (+4)
+item	netherexp:pyroclast_crusts	Pyroclast Crusts			1: netherexp:pyroclast_tiles
+item	netherexp:pyroclast_slab	Pyroclast Slab		recipe crafting_shaped×1, stonecutting×1 [netherexp:pyroclast_slab (+1)]; mined netherexp:pyroclast_slab
+item	netherexp:pyroclast_stairs	Pyroclast Stairs		recipe crafting_shaped×1, stonecutting×1 [netherexp:pyroclast_stairs (+1)]; mined netherexp:pyroclast_stairs
+item	netherexp:pyroclast_wall	Pyroclast Wall		recipe crafting_shaped×1, stonecutting×1 [netherexp:pyroclast_wall (+1)]; mined netherexp:pyroclast_wall
+item	netherexp:quartz_crystal	Quartz Crystal		mined netherexp:quartz_crystal	1: netherexp:quartz_crystal_block
+item	netherexp:quartz_crystal_block	Quartz Crystal Block		recipe crafting_shaped×1 [netherexp:quartz_crystal_block]; mined netherexp:quartz_crystal_block
+item	netherexp:red_mixed_nether_bricks	Red Mixed Nether Bricks		recipe crafting_shaped×1 [netherexp:red_mixed_nether_bricks]; mined netherexp:red_mixed_nether_bricks
+item	netherexp:red_stained_redstone_lamp	Red Stained Redstone Lamp		recipe crafting_shaped×1 [netherexp:red_stained_redstone_lamp]; mined netherexp:red_stained_redstone_lamp
+item	netherexp:rift_armor_trim_smithing_template	Smithing Template		recipe crafting_shaped×1 [netherexp:rift_armor_trim_smithing_template]; loot netherexp:additions/rift_armor_trim_smithing_template	2: netherexp:rift_armor_trim_smithing_template, netherexp:smithing/rift_armor_trim
+item	netherexp:roasted_bone	Roasted Bone	nutrition 9, saturation 14.4	recipe crafting_shaped×1 [netherexp:roasted_bone]
+item	netherexp:rusty_cut_netherite_block	Rusty Cut Netherite Block		recipe crafting_shaped×1 [netherexp:rusty_cut_netherite_block]; mined netherexp:rusty_cut_netherite_block	4: netherexp:cooking/cut_netherite_block, netherexp:rusty_cut_netherite_pillar (+2)
+item	netherexp:rusty_cut_netherite_pillar	Rusty Cut Netherite Pillar		recipe crafting_shaped×1 [netherexp:rusty_cut_netherite_pillar]; mined netherexp:rusty_cut_netherite_pillar	1: netherexp:cooking/cut_netherite_pillar
+item	netherexp:rusty_cut_netherite_slab	Rusty Cut Netherite Slab		recipe crafting_shaped×1 [netherexp:rusty_cut_netherite_slab]; mined netherexp:rusty_cut_netherite_slab	1: netherexp:cooking/cut_netherite_slab
+item	netherexp:rusty_cut_netherite_stairs	Rusty Cut Netherite Stairs		recipe crafting_shaped×1 [netherexp:rusty_cut_netherite_stairs]; mined netherexp:rusty_cut_netherite_stairs	1: netherexp:cooking/cut_netherite_stairs
+item	netherexp:rusty_netherite_grate	Rusty Netherite Grate		recipe crafting_shaped×1 [netherexp:rusty_netherite_grate]; mined netherexp:rusty_netherite_grate	1: netherexp:cooking/netherite_grate
+item	netherexp:rusty_netherite_plated_block	Rusty Netherite Plated Block		mined netherexp:rusty_netherite_plated_block	3: netherexp:cooking/netherite_plated_block, netherexp:rusty_cut_netherite_block (+1)
+item	netherexp:sanctum_compass	Sanctum Locator Compass		loot netherexp:chests/chapel
+item	netherexp:sculk_grinder	Sculk Grinder		mined netherexp:sculk_grinder
+item	netherexp:sealed_gargoyle_statue	Gargoyle Statue		recipe crafting_shaped×1 [netherexp:gargoyle_statues/sealed]; mined netherexp:sealed_gargoyle_statue	1: netherexp:gargoyle_statues/sealed
+item	netherexp:sealed_pottery_sherd	Sealed Pottery Sherd		loot alshanex_familiars:chests/origin_island/sub_tables/brush, netherexp:brazier_chest/exposed, netherexp:brazier_chest/hidden
+item	netherexp:shotgun_barrel	Shotgun Barrel		recipe crafting_shaped×1 [netherexp:shotgun_barrel]; mined netherexp:shotgun_barrel
+item	netherexp:shotgun_core	Shotgun Core		loot netherexp:brazier_chest/exposed, netherexp:brazier_chest/hidden	2: netherexp:shotgun_barrel, netherexp:shotgun_fist
+item	netherexp:shotgun_fist	Shotgun-Fist	durability 512	recipe crafting_shaped×1 [netherexp:shotgun_fist]	1: netherexp:smithing/pump_charge_shotgun
+item	netherexp:shotgun_shell	Shotgun Shell		recipe crafting_shaped×1 [netherexp:shotgun_shell]	2: netherexp:phasmo_shotgun_shell, netherexp:slug_shotgun_shell
+item	netherexp:shroomnight	Shroomnight		recipe crafting_shaped×2 [infernalexp:shroomnight_from_tears (+1)]; mined netherexp:shroomnight	1: netherexp:nightspores
+item	netherexp:silt	Silt		mined netherexp:silt
+item	netherexp:silt_flint_ore	Silt Flint Ore		mined netherexp:silt_flint_ore
+item	netherexp:skeleton_skull_candle	Skeleton Skull Candle		recipe crafting_shapeless×1 [netherexp:skeleton_skull_candle]; mined netherexp:skeleton_skull_candle
+item	netherexp:skull_block	Skull Block		recipe crafting_shaped×1, stonecutting×2 [netherexp:skull_block (+2)]; mined netherexp:skull_block	3: netherexp:burning_skull_block, netherexp:soul_burning_skull_block (+1)
+item	netherexp:skull_on_a_stick	Skull on a Stick	durability 100	recipe crafting_shaped×1 [netherexp:skull_on_a_stick]
+item	netherexp:slug_shotgun_shell	Slug Shotgun Shell		recipe crafting_shaped×1 [netherexp:slug_shotgun_shell]
+item	netherexp:smooth_netherrack	Smooth Netherrack		recipe crafting_shaped×1 [netherexp:smooth_netherrack]; mined netherexp:smooth_netherrack	15: netherexp:cooking/netherrack, netherexp:netherrack_bricks (+13)
+item	netherexp:smooth_netherrack_slab	Smooth Netherrack Slab		recipe crafting_shaped×1, stonecutting×1 [netherexp:smooth_netherrack_slab (+1)]; mined netherexp:smooth_netherrack_slab
+item	netherexp:smooth_netherrack_stairs	Smooth Netherrack Stairs		recipe crafting_shaped×1, stonecutting×1 [netherexp:smooth_netherrack_stairs (+1)]; mined netherexp:smooth_netherrack_stairs
+item	netherexp:smooth_netherrack_wall	Smooth Netherrack Wall		recipe crafting_shaped×1, stonecutting×1 [netherexp:smooth_netherrack_wall (+1)]; mined netherexp:smooth_netherrack_wall
+item	netherexp:sorroweed	Sorroweed		mined netherexp:sorroweed
+item	netherexp:sorrowsquash	Sorrowsquash		mined netherexp:sorrowsquash	1: netherexp:pumpkin_seeds_from_sorrowsquash
+item	netherexp:soul_burning_skull_block	Soul Burning Skull Block		recipe crafting_shaped×1 [netherexp:soul_burning_skull_block]; mined netherexp:soul_burning_skull_block
+item	netherexp:soul_burning_wither_skull_block	Soul Burning Wither Skull Block		recipe crafting_shaped×1 [netherexp:soul_burning_wither_skull_block]; mined netherexp:soul_burning_wither_skull_block
+item	netherexp:soul_candle	Soul Candle		recipe crafting_shaped×1 [netherexp:soul_candle]; mined netherexp:soul_candle	1: netherexp:soul_skeleton_skull_candle
+item	netherexp:soul_glass	Soul Glass		recipe crafting_shaped×1 [netherexp:soul_glass]; mined netherexp:soul_glass	2: netherexp:discernment_glass, netherexp:waxen_soul_glass
+item	netherexp:soul_magma_block	Soul Magma Block		recipe crafting_shaped×1 [netherexp:soul_magma_block]; mined netherexp:soul_magma_block
+item	netherexp:soul_path	Soul Path
+item	netherexp:soul_permafrost	Soul Permafrost		recipe crafting_shaped×1 [netherexp:soul_permafrost]; mined netherexp:soul_permafrost
+item	netherexp:soul_skeleton_skull_candle	Soul Skeleton Skull Candle		recipe crafting_shapeless×1 [netherexp:soul_skeleton_skull_candle]; mined netherexp:soul_skeleton_skull_candle
+item	netherexp:soul_slate	Soul Slate		mined netherexp:pale_soul_slate, netherexp:soul_slate; loot netherexp:chests/sanctum_supply	17: netherexp:pale_soul_slate, netherexp:soul_slate_bricks (+15)
+item	netherexp:soul_slate_brick_pillar	Soul Slate Brick Pillar		recipe crafting_shaped×1, stonecutting×2 [netherexp:soul_slate_brick_pillar (+2)]; mined netherexp:soul_slate_brick_pillar
+item	netherexp:soul_slate_brick_slab	Soul Slate Brick Slab		recipe crafting_shaped×1, stonecutting×2 [netherexp:soul_slate_brick_slab (+2)]; mined netherexp:soul_slate_brick_slab	1: netherexp:chiseled_soul_slate_bricks
+item	netherexp:soul_slate_brick_stairs	Soul Slate Brick Stairs		recipe crafting_shaped×1, stonecutting×2 [netherexp:soul_slate_brick_stairs (+2)]; mined netherexp:soul_slate_brick_stairs
+item	netherexp:soul_slate_brick_wall	Soul Slate Brick Wall		recipe crafting_shaped×1, stonecutting×2 [netherexp:soul_slate_brick_wall (+2)]; mined netherexp:soul_slate_brick_wall
+item	netherexp:soul_slate_bricks	Soul Slate Bricks		recipe crafting_shaped×2, stonecutting×2 [netherexp:soul_slate_bricks (+3)]; mined netherexp:soul_slate_bricks	13: netherexp:cooking/cracked_soul_slate_bricks, netherexp:etched_soul_slate_bricks (+11)
+item	netherexp:soul_slate_slab	Soul Slate Slab		recipe crafting_shaped×1, stonecutting×1 [netherexp:soul_slate_slab (+1)]; mined netherexp:soul_slate_slab
+item	netherexp:soul_slate_stairs	Soul Slate Stairs		recipe crafting_shaped×1, stonecutting×1 [netherexp:soul_slate_stairs (+1)]; mined netherexp:soul_slate_stairs
+item	netherexp:soul_slate_tile_slab	Soul Slate Tile Slab		recipe crafting_shaped×1, stonecutting×2 [netherexp:soul_slate_tile_slab (+2)]; mined netherexp:soul_slate_tile_slab	1: netherexp:chiseled_soul_slate_tiles
+item	netherexp:soul_slate_tile_stairs	Soul Slate Tile Stairs		recipe crafting_shaped×1, stonecutting×2 [netherexp:soul_slate_tile_stairs (+2)]; mined netherexp:soul_slate_tile_stairs
+item	netherexp:soul_slate_tile_wall	Soul Slate Tile Wall		recipe crafting_shaped×1, stonecutting×2 [netherexp:soul_slate_tile_wall (+2)]; mined netherexp:soul_slate_tile_wall
+item	netherexp:soul_slate_tiles	Soul Slate Tiles		recipe crafting_shaped×2, stonecutting×2 [netherexp:soul_slate_tiles (+3)]; mined netherexp:soul_slate_tiles	9: netherexp:etched_soul_slate_tiles, netherexp:soul_slate_tile_slab (+7)
+item	netherexp:soul_slate_wall	Soul Slate Wall		recipe crafting_shaped×1, stonecutting×1 [netherexp:soul_slate_wall (+1)]; mined netherexp:soul_slate_wall
+item	netherexp:soul_soil_layer	Soul Soil Layer		recipe crafting_shaped×1 [netherexp:soul_soil_layer]; mined netherexp:soul_soil_layer	1: netherexp:soul_soil_from_soul_soil_layer
+item	netherexp:soul_swirls	Soul Swirls		mined netherexp:potted_soul_swirls, netherexp:soul_swirls	1: netherexp:petrified_swirls
+item	netherexp:soul_torchflower	Soul Torchflower		mined netherexp:potted_soul_torchflower, netherexp:soul_torchflower	1: netherexp:light_blue_dye_from_soul_torchflower
+item	netherexp:souled_geyser	Souled Geyser		recipe crafting_shaped×1 [netherexp:souled_geyser]; mined netherexp:souled_geyser	1: netherexp:souled_geyser
+item	netherexp:spark_of_treachery	Spark of Treachery			2: netherexp:pump_charge_upgrade_smithing_template, netherexp:smithing/pump_charge_shotgun
+item	netherexp:spectre_pottery_sherd	Spectre Pottery Sherd		loot alshanex_familiars:chests/origin_island/sub_tables/brush, netherexp:archaeology/mega_fossil_common
+item	netherexp:spirit_armor_trim_smithing_template	Smithing Template		recipe crafting_shaped×1 [netherexp:spirit_armor_trim_smithing_template]; loot netherexp:archaeology/basalt_deltas, netherexp:archaeology/black_ice_glaciers, netherexp:archaeology/crimson_forest (+6)	2: netherexp:smithing/spirit_armor_trim, netherexp:spirit_armor_trim_smithing_template
+item	netherexp:stacked_bone_slab	Stacked Bone Slab		recipe crafting_shaped×1, stonecutting×2 [netherexp:stacked_bone_slab (+2)]; mined netherexp:stacked_bone_slab	1: netherexp:skull_block
+item	netherexp:stacked_bone_stairs	Stacked Bone Stairs		recipe crafting_shaped×1, stonecutting×2 [netherexp:stacked_bone_stairs (+2)]; mined netherexp:stacked_bone_stairs
+item	netherexp:stacked_bones	Stacked Bones		recipe crafting_shaped×1, stonecutting×1 [netherexp:stacked_bones (+1)]; mined netherexp:stacked_bones	6: netherexp:stacked_bone_slab, netherexp:stacked_bone_stairs (+4)
+item	netherexp:stacked_wither_bone_slab	Stacked Wither Bone Slab		recipe crafting_shaped×1, stonecutting×2 [netherexp:stacked_wither_bone_slab (+2)]; mined netherexp:stacked_wither_bone_slab	1: netherexp:wither_skull_block
+item	netherexp:stacked_wither_bone_stairs	Stacked Wither Bone Stairs		recipe crafting_shaped×1, stonecutting×2 [netherexp:stacked_wither_bone_stairs (+2)]; mined netherexp:stacked_wither_bone_stairs
+item	netherexp:stacked_wither_bones	Stacked Wither Bones		recipe crafting_shaped×1, stonecutting×1 [netherexp:stacked_wither_bones (+1)]; mined netherexp:stacked_wither_bones	5: netherexp:stacked_wither_bone_slab, netherexp:stacked_wither_bone_stairs (+3)
+item	netherexp:stampede_spawn_egg	Stampede Spawn Egg
+item	netherexp:stridite	Stridite		loot netherexp:archaeology/black_ice_glaciers, netherexp:archaeology/mega_fossil_common, netherexp:archaeology/soul_sand_valley (+2)	2: netherexp:netherite_plating, netherexp:shotgun_barrel
+item	netherexp:stripped_claret_hyphae	Stripped Claret Hyphae		recipe crafting_shaped×1, create:cutting×1 [create:cutting/compat/netherexp/cerebrage_claret_hyphae (+1)]; mined netherexp:stripped_claret_hyphae	1: create:cutting/runtime_generated/compat/netherexp/stripped_claret_hyphae_to_claret_planks
+item	netherexp:stripped_claret_stem	Stripped Claret Stem		recipe create:cutting×1 [create:cutting/compat/netherexp/cerebrage_claret_stem]; mined netherexp:stripped_claret_stem	3: create:cutting/runtime_generated/compat/netherexp/stripped_claret_stem_to_claret_planks, netherexp:claret_hanging_sign (+1)
+item	netherexp:suspicious_soul_sand	Suspicious Soul Sand
+item	netherexp:thin_black_ice	Thin Black Ice		mined netherexp:thin_black_ice
+item	netherexp:trample_gargoyle_statue	Gargoyle Statue		recipe crafting_shaped×1 [netherexp:gargoyle_statues/trample]; mined netherexp:trample_gargoyle_statue	1: netherexp:gargoyle_statues/trample
+item	netherexp:treacherous_burning_skull_block	Treacherous Burning Skull Block		recipe crafting_shaped×1 [netherexp:treacherous_burning_skull_block]; mined netherexp:treacherous_burning_skull_block
+item	netherexp:treacherous_burning_wither_skull_block	Treacherous Burning Wither Skull Block		recipe crafting_shaped×1 [netherexp:treacherous_burning_wither_skull_block]; mined netherexp:treacherous_burning_wither_skull_block
+item	netherexp:treacherous_campfire	Treacherous Campfire		recipe crafting_shaped×1 [netherexp:treacherous_campfire]; mined netherexp:treacherous_campfire
+item	netherexp:treacherous_candle	Treacherous Candle		recipe crafting_shaped×1 [netherexp:treacherous_candle]; mined netherexp:treacherous_candle	1: netherexp:treacherous_skeleton_skull_candle
+item	netherexp:treacherous_gargoyle_statue	Gargoyle Statue		recipe crafting_shaped×1 [netherexp:gargoyle_statues/treacherous]; mined netherexp:treacherous_gargoyle_statue	1: netherexp:gargoyle_statues/treacherous
+item	netherexp:treacherous_lantern	Treacherous Lantern		recipe crafting_shaped×1 [netherexp:treacherous_lantern]; mined netherexp:treacherous_lantern
+item	netherexp:treacherous_skeleton_skull_candle	Treacherous Skeleton Skull Candle		recipe crafting_shapeless×1 [netherexp:treacherous_skeleton_skull_candle]; mined netherexp:treacherous_skeleton_skull_candle
+item	netherexp:treacherous_torch	Treacherous Torch		recipe crafting_shaped×2 [netherexp:treacherous_torch (+1)]; mined netherexp:treacherous_torch	3: netherexp:treacherous_burning_skull_block, netherexp:treacherous_burning_wither_skull_block (+1)
+item	netherexp:treacherous_wax	Treacherous Wax		mined netherexp:treacherous_campfire; loot netherexp:brazier_chest/exposed, netherexp:brazier_chest/hidden	6: netherexp:treacherous_campfire, netherexp:treacherous_candle (+4)
+item	netherexp:treacherous_wax_block	Treacherous Wax Block		recipe crafting_shaped×1 [netherexp:treacherous_wax_block]; mined netherexp:treacherous_wax_block
+item	netherexp:twisting_helix	Twisting Helix		mined netherexp:twisting_ivy	1: netherexp:cyan_dye_from_twisting_helix
+item	netherexp:twisting_ivy	Twisting Ivy		recipe crafting_shapeless×1 [netherexp:twisting_ivy]; mined netherexp:twisting_ivy
+item	netherexp:twisting_polished_blackstone_brick_slab	Twisting Polished Blackstone Brick Slab		recipe crafting_shaped×1 [netherexp:twisting_polished_blackstone_brick_slab]; mined netherexp:twisting_polished_blackstone_brick_slab
+item	netherexp:twisting_polished_blackstone_brick_stairs	Twisting Polished Blackstone Brick Stairs		recipe crafting_shaped×1 [netherexp:twisting_polished_blackstone_brick_stairs]; mined netherexp:twisting_polished_blackstone_brick_stairs
+item	netherexp:twisting_polished_blackstone_brick_wall	Twisting Polished Blackstone Brick Wall		recipe crafting_shaped×1 [netherexp:twisting_polished_blackstone_brick_wall]; mined netherexp:twisting_polished_blackstone_brick_wall
+item	netherexp:twisting_polished_blackstone_bricks	Twisting Polished Blackstone Bricks		recipe crafting_shaped×1 [netherexp:twisting_polished_blackstone_bricks]; mined netherexp:twisting_polished_blackstone_bricks	3: netherexp:twisting_polished_blackstone_brick_slab, netherexp:twisting_polished_blackstone_brick_stairs (+1)
+item	netherexp:valor_armor_trim_smithing_template	Smithing Template		recipe crafting_shaped×1 [netherexp:valor_armor_trim_smithing_template]; loot netherexp:brazier_chest/exposed, netherexp:brazier_chest/hidden	2: netherexp:smithing/valor_armor_trim, netherexp:valor_armor_trim_smithing_template
+item	netherexp:verdant_frogmist	Verdant Frogmist		mined netherexp:verdant_frogmist; loot netherexp:entities/ecto_slab	2: jadensnetherexpansiondelight:verdant_cookie, jadensnetherexpansiondelight:verdant_sauce
+item	netherexp:vessel_spawn_egg	Vessel Spawn Egg
+item	netherexp:warped_nylium_path	Warped Nylium Path
+item	netherexp:warped_sporeshroom	Warped Sporeshroom		mined netherexp:potted_warped_sporeshroom, netherexp:warped_sporeshroom
+item	netherexp:warped_wart	Warped Wart		mined netherexp:warped_wart	2: netherexp:nether_pizza, netherexp:warped_wart_block
+item	netherexp:warped_wart_beard	Warped Wart Beard		mined netherexp:warped_wart_beard
+item	netherexp:waxen_soul_glass	Waxen Soul Glass		recipe crafting_shaped×1 [netherexp:waxen_soul_glass]; mined netherexp:waxen_soul_glass
+item	netherexp:weeping_helix	Weeping Helix		mined netherexp:weeping_ivy	1: netherexp:red_dye_from_weeping_helix
+item	netherexp:weeping_ivy	Weeping Ivy		recipe crafting_shapeless×1 [netherexp:weeping_ivy]; mined netherexp:weeping_ivy
+item	netherexp:weeping_polished_blackstone_brick_slab	Weeping Polished Blackstone Brick Slab		recipe crafting_shaped×1 [netherexp:weeping_polished_blackstone_brick_slab]; mined netherexp:weeping_polished_blackstone_brick_slab
+item	netherexp:weeping_polished_blackstone_brick_stairs	Weeping Polished Blackstone Brick Stairs		recipe crafting_shaped×1 [netherexp:weeping_polished_blackstone_brick_stairs]; mined netherexp:weeping_polished_blackstone_brick_stairs
+item	netherexp:weeping_polished_blackstone_brick_wall	Weeping Polished Blackstone Brick Wall		recipe crafting_shaped×1 [netherexp:weeping_polished_blackstone_brick_wall]; mined netherexp:weeping_polished_blackstone_brick_wall
+item	netherexp:weeping_polished_blackstone_bricks	Weeping Polished Blackstone Bricks		recipe crafting_shaped×1 [netherexp:weeping_polished_blackstone_bricks]; mined netherexp:weeping_polished_blackstone_bricks	3: netherexp:weeping_polished_blackstone_brick_slab, netherexp:weeping_polished_blackstone_brick_stairs (+1)
+item	netherexp:white_stained_redstone_lamp	White Stained Redstone Lamp		recipe crafting_shaped×1 [netherexp:white_stained_redstone_lamp]; mined netherexp:white_stained_redstone_lamp
+item	netherexp:will_o_wisp	Will O' Wisp		recipe crafting_shaped×1 [netherexp:will_o_wisp]; loot netherexp:brazier_chest/exposed, netherexp:brazier_chest/hidden
+item	netherexp:wisp_bottle	Bottle of Wisp			6: jadensnetherexpansiondelight:ecto_ingot, jadensnetherexpansiondelight:wisp_custard (+4)
+item	netherexp:wisp_spawn_egg	Wisp Spawn Egg
+item	netherexp:wither_bone_block	Wither Bone Block		recipe crafting_shaped×1 [netherexp:wither_bone_block]; mined netherexp:wither_bone_block	5: netherexp:stacked_wither_bones, netherexp:stonecutting/from_wither_bone_block/skull_block (+3)
+item	netherexp:wither_skull_block	Wither Skull Block		recipe crafting_shaped×1, stonecutting×2 [netherexp:stonecutting/from_wither_bone_block/skull_block (+2)]; mined netherexp:wither_skull_block	3: netherexp:burning_wither_skull_block, netherexp:soul_burning_wither_skull_block (+1)
+item	netherexp:wraithing_flesh	Wraithing Flesh	nutrition 3, saturation 0.6	recipe crafting_shapeless×1 [netherexp:wraithing_flesh]; loot netherexp:archaeology/black_ice_glaciers, netherexp:archaeology/mega_fossil_common, netherexp:archaeology/mega_fossil_rare (+5)	20: ars_unification:cut/jadensnetherexpansiondelight/slice/wraithing_flesh_slice, jadensnetherexpansiondelight:cook/cooked_wraithing_flesh (+18)
+item	netherexp:wraithing_lesion	Wraithing Lesion		recipe crafting_shapeless×1 [netherexp:wraithing_lesion]
+item	netherexp:wretched_gargoyle_statue	Gargoyle Statue		recipe crafting_shaped×1 [netherexp:gargoyle_statues/wretched]; mined netherexp:wretched_gargoyle_statue	1: netherexp:gargoyle_statues/wretched
+item	netherexp:yellow_stained_redstone_lamp	Yellow Stained Redstone Lamp		recipe crafting_shaped×1 [netherexp:yellow_stained_redstone_lamp]; mined netherexp:yellow_stained_redstone_lamp
+structure	netherexp:chapel		elysium_api:multilayered_jigsaw, underground_structures	netherexp:chapel spacing 60/20; 8 biomes: minecraft:crimson_forest, minecraft:nether_wastes, minecraft:soul_sand_valley (+5)
+structure	netherexp:devils_misfortune		elysium_api:multilayered_jigsaw, underground_structures	netherexp:devils_ruins spacing 60/16; 1 biomes: minecraft:nether_wastes
+structure	netherexp:mega_fossil		elysium_api:multilayered_jigsaw, underground_structures	netherexp:mega_fossils spacing 6/2; 2 biomes: minecraft:soul_sand_valley, netherexp:black_ice_glaciers
+structure	netherexp:mega_fossil_campsite		elysium_api:multilayered_jigsaw, underground_structures	netherexp:mega_fossils spacing 6/2; 2 biomes: minecraft:soul_sand_valley, netherexp:black_ice_glaciers

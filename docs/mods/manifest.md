@@ -1,9 +1,9 @@
 # Lead and Leylines — mod manifest
 
-Generated from `pack/mods/*.pw.toml`, [`docs/installed/catalog.toml`](../installed/catalog.toml), and local jar metadata (`META-INF/neoforge.mods.toml`) for pack `v0.3.8` (Minecraft `1.21.1`, NeoForge `21.1.268`).
+Generated from `pack/mods/*.pw.toml`, [`docs/installed/catalog.toml`](../installed/catalog.toml), and local jar metadata (`META-INF/neoforge.mods.toml`) for pack `v0.3.9` (Minecraft `1.21.1`, NeoForge `21.1.268`).
 
 - **Total mod jars in `pack/mods/`:** 678 (`both`: 582, `client`: 96, `server`: 0).
-- **Interactive browser & full asset catalog** (705 catalogued entries: 678 mods + 17 resource packs + 6 TaCZ packs + 4 Point Blank packs): [`docs/installed/README.md`](../installed/README.md).
+- **Interactive browser & full asset catalog** (706 catalogued entries: 678 mods + 17 resource packs + 6 TaCZ packs + 4 Point Blank packs + 1 datapack): [`docs/installed/README.md`](../installed/README.md).
 - **Version metadata anomalies flagged below:** 10 (TOML `unknown` or TOML-vs-filename disagreement).
 - **Verification:** run `python3 scripts/mod_inventory.py --check` (and `--write` to regenerate after mod changes).
 - Decision logs: [rules.md](rules.md), [performance.md](performance.md), [utility.md](utility.md), [storage.md](storage.md), [nether.md](nether.md), [worldgen.md](worldgen.md), [content.md](content.md), [configs.md](configs.md).

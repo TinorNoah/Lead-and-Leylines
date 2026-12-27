@@ -1,0 +1,241 @@
+kind	id	name	stats	obtain	used_in
+ammo	ccrp:127x55	12.7x55mm Subsonic		gunsmith table recipe
+ammo	ccrp:127x55_entity_eraser	12.7x55mm  [Entity Eraser bullet]
+ammo	ccrp:195x55	19.5x55mm HE Rocket		gunsmith table recipe
+ammo	ccrp:300wm	.300 Winchester Magnum		gunsmith table recipe
+ammo	ccrp:40sw	.40S&W		gunsmith table recipe
+ammo	ccrp:44mag	.44 Magnum		gunsmith table recipe
+ammo	ccrp:47x43caseless	4.7x43mm Caseless		gunsmith table recipe
+ammo	ccrp:545x39_7n39	5.45x39mm 7N39		gunsmith table recipe
+ammo	ccrp:545x39_7n40	5.45x39mm 7N40		gunsmith table recipe
+ammo	ccrp:545x39_beans	5.45x39mm multi-warhead cartridge		gunsmith table recipe
+ammo	ccrp:545x39_bp	5.45x39mm BP		gunsmith table recipe
+ammo	ccrp:545x39_ps	5.45x39mm PS		gunsmith table recipe
+ammo	ccrp:556x45_m855	5.56x45mm M855 FMJ		gunsmith table recipe
+ammo	ccrp:556x45_m855a1	5.56x45mm M855A1 EPR		gunsmith table recipe
+ammo	ccrp:556x45_m855a2_f	5.56x45mm M855A2-F IA		gunsmith table recipe
+ammo	ccrp:556x45_m995	5.56x45mm M995 AP		gunsmith table recipe
+ammo	ccrp:556x45_sost	5.56x45mm SOST		gunsmith table recipe
+ammo	ccrp:58x42_dbx95	5.8x42mm DBX95		gunsmith table recipe
+ammo	ccrp:58x42_dpb191	5.8x42mm DPB191		gunsmith table recipe
+ammo	ccrp:58x42_dvc12	5.8x42mm DVC12		gunsmith table recipe
+ammo	ccrp:58x42_dvx12	5.8x42mm DVX12		gunsmith table recipe
+ammo	ccrp:65cm	6.5x48mm Creedmoor		gunsmith table recipe
+ammo	ccrp:68x51tvcm	6.8x51mm TVCM		gunsmith table recipe
+ammo	ccrp:762x51_m61	7.62x51mm M61		gunsmith table recipe
+ammo	ccrp:762x51_m80	7.62x51mm M80		gunsmith table recipe
+ammo	ccrp:762x51_m948_slap	7.62x51mm M948 SLAP		gunsmith table recipe
+ammo	ccrp:762x51_m993	7.62x51mm M993		gunsmith table recipe
+ammo	ccrp:thunder_cell	Thunder Cell		gunsmith table recipe
+ammo	tacz:10mm	10mmAUTO		gunsmith table recipe
+ammo	tacz:763mauser	7.63x25mm Mauser		gunsmith table recipe
+ammo	tacz:9x39	9x39mm Subsonic rifle ammunition		gunsmith table recipe
+attachment	ccrp:ak_dust_cover	AKMN Dust Cover	module	gunsmith table recipe
+attachment	ccrp:ammo_mod_hap	Hyper Armor-Piercing Ammo	extended_mag
+attachment	ccrp:flash	Tactical Strobe Flashlight [Shield]	stock	gunsmith table recipe
+attachment	ccrp:grip_192	Norinco | Type 19 Vertical Grip	grip	gunsmith table recipe
+attachment	ccrp:grip_cqr	Hera Arms | CQR Grip Gen1	grip	gunsmith table recipe
+attachment	ccrp:grip_se5_black	Stark | SE-5 Express Foregrip	grip	gunsmith table recipe
+attachment	ccrp:grip_se5_fde	Stark | SE-5 Express Foregrip TAN	grip	gunsmith table recipe
+attachment	ccrp:laser_eotech_ogl	EOTech | OGL Laser	laser	gunsmith table recipe
+attachment	ccrp:laser_peq15	L3 AN/PEQ-15 Laser	laser	gunsmith table recipe
+attachment	ccrp:laser_samurai_edge	Samurai's Edge Laser	laser
+attachment	ccrp:m14_bipod	M14A1 bipod	module	gunsmith table recipe
+attachment	ccrp:m14_cheek_support	M14 Cheek Support	stock	gunsmith table recipe
+attachment	ccrp:muzzle_apc_9k_silencer	APC 9K Integrated silencer	muzzle	gunsmith table recipe
+attachment	ccrp:muzzle_deagle_long_barrel	Deagle Silencer	muzzle	gunsmith table recipe
+attachment	ccrp:muzzle_dtk_1	Zenit | DTK-1	muzzle	gunsmith table recipe
+attachment	ccrp:muzzle_elysium_silencer	CAMG | "Rhadamanthys"gas pressure regulator	muzzle	gunsmith table recipe
+attachment	ccrp:muzzle_jail_break	SAI | "Jail Break" Muzzle kit	muzzle	gunsmith table recipe
+attachment	ccrp:muzzle_kac_qdc	KAC |QDC Suppressor	muzzle	gunsmith table recipe
+attachment	ccrp:muzzle_kac_qdc_nake	KAC |QDC Suppressor (Without Heat Shield)	muzzle	gunsmith table recipe
+attachment	ccrp:muzzle_m110_silencer	KAC | M110 OEM Suppressor	muzzle	gunsmith table recipe
+attachment	ccrp:muzzle_rotex5c	B&T | Rotex-V Combat Silencer	muzzle	gunsmith table recipe
+attachment	ccrp:muzzle_silencer_192	Norinco | Type 19 Suppressor	muzzle	gunsmith table recipe
+attachment	ccrp:muzzle_silencer_hel_e4a	HEL | E4A Silencer	muzzle	gunsmith table recipe
+attachment	ccrp:muzzle_silencer_mod4	AS VAL MOD.4 Suppressor Cap	muzzle	gunsmith table recipe
+attachment	ccrp:muzzle_silencer_samurai_edge	Samurai's Edge Silencer	muzzle
+attachment	ccrp:muzzle_sr25_silencer	KAC | SR25 OEM Suppressor	muzzle	gunsmith table recipe
+attachment	ccrp:muzzle_sr_3m_silencer	SR-3M 9x39 Silencer	muzzle	gunsmith table recipe
+attachment	ccrp:muzzle_tacfire_mz1202	TacFire | MZ1202 Compensator	muzzle	gunsmith table recipe
+attachment	ccrp:oem_silencer	ccrp.attachment.oem_silencer.name	muzzle
+attachment	ccrp:scope_g28	Schmidt & Bender | 3-20x50 PM II Scope	scope	gunsmith table recipe
+attachment	ccrp:scope_pso_1	BelOMO | PSO-1 4x24 scope	scope	gunsmith table recipe
+attachment	ccrp:scope_xm157	Vortex | XM-157 scope	scope	gunsmith table recipe
+attachment	ccrp:scope_xm157_black	Vortex | XM-157 scope	scope	gunsmith table recipe
+attachment	ccrp:sight_camg_frameless	CAMG | Hollow Red Dot	scope	gunsmith table recipe
+attachment	ccrp:sight_gbrs_ogl_viper	GBRS | Hydra Laser Sight Kit	scope	gunsmith table recipe
+attachment	ccrp:sight_mgl_scope	MGL Sight	scope
+attachment	ccrp:sight_romeo_8t	SIG Sauer | Romeo 8T	scope	gunsmith table recipe
+attachment	ccrp:stock_191_default	ccrp.attachment.stock_191_default.name	grip
+attachment	ccrp:stock_192_gasknob	Type 19 High-Speed Gas Adjustment	stock	gunsmith table recipe
+attachment	ccrp:stock_b5_precision_stock	B5 Systems | Precision Stock	stock	gunsmith table recipe
+attachment	ccrp:stock_b5_precision_stock_sand	B5 Systems | Precision Stock-Sand	stock	gunsmith table recipe
+attachment	ccrp:stock_cqr_gen1	Hera Arms | CQR Buttstock Gen1	stock	gunsmith table recipe
+attachment	ccrp:stock_dd_stock	Daniel Defense | DD Stock	stock	gunsmith table recipe
+attachment	ccrp:stock_fab_gl_core	FAB Defense | GL Core Buttstock	stock	gunsmith table recipe
+attachment	ccrp:stock_fab_gl_core_fde	FAB Defense | GL Core Buttstock TAN	stock	gunsmith table recipe
+attachment	ccrp:stock_haenel	HAENEL Stock	stock	gunsmith table recipe
+attachment	ccrp:stock_haenel_sand	HAENEL Stock TAN	stock	gunsmith table recipe
+attachment	ccrp:stock_hera_cqr_gen2	Hera Arms | CQR Buttstock Gen2	stock	gunsmith table recipe
+attachment	ccrp:stock_hk_e1	HK | E1 Heavy Buttstock	stock	gunsmith table recipe
+attachment	ccrp:stock_sa58_heavy	DSA | B.R.S Heavy Stock	stock	gunsmith table recipe
+attachment	ccrp:stock_scar_sc	FN | SCAR SC Stock (Fold)	stock	gunsmith table recipe
+attachment	ccrp:stock_scar_sc_extend	FN | SCAR SC Stock (Extend)	stock	gunsmith table recipe
+attachment	ccrp:weapon_m203	M203 Underbarrel Grenade Launcher	grip	gunsmith table recipe
+block	ccrp:cdrsimon_sculpture	Sculpture of CdrSimon
+block	ccrp:sculpture	ARIP | Sculpture of AstralLin
+block	ccrp:workbench	Cima-Arms Modification Work Bench
+gun	ccrp:a545	Dеgtyaryovа | A-545	rifle	gunsmith table recipe
+gun	ccrp:aac_honeybadger	AAC | Honey Badger	rifle	gunsmith table recipe
+gun	ccrp:af2011	Arsenal | AF2011	pistol	gunsmith table recipe
+gun	ccrp:ai_awm_elysium	AI&CAMG | AWM  ["Elysium"Permanent magnet acceleration kit]	sniper	gunsmith table recipe
+gun	ccrp:aics_m700	AI&Remington | AICS R700	sniper	gunsmith table recipe
+gun	ccrp:ak103	Izhmash | AK103	rifle	gunsmith table recipe
+gun	ccrp:ak12_2012	Izhmash | AK12 [2012 Early Experimental Model]	rifle	gunsmith table recipe
+gun	ccrp:ak12_2014	Izhmash | AK12 [2014 Model]	rifle	gunsmith table recipe
+gun	ccrp:ak12m	Kalashnikov | AK12M	rifle	gunsmith table recipe
+gun	ccrp:ak15m	Kalashnikov | AK15M	rifle	gunsmith table recipe
+gun	ccrp:ak47_spent_bullet	AK47-Hero's Miracle	rifle	gunsmith table recipe
+gun	ccrp:ak74	Izhmash | AK74	rifle	gunsmith table recipe
+gun	ccrp:ak74m	Izhmash | AK74M	rifle	gunsmith table recipe
+gun	ccrp:akmn	Kalashnikov | AKMN	rifle	gunsmith table recipe
+gun	ccrp:aks74u	Kalashnikov | AKS-74U	smg	gunsmith table recipe
+gun	ccrp:am17	AM-17 SBR	rifle	gunsmith table recipe
+gun	ccrp:apc_9k_pro_g	APC9K Pro G	smg	gunsmith table recipe
+gun	ccrp:ar57	57Center | AR57	smg	gunsmith table recipe
+gun	ccrp:as_val	TsNIITochMash | AS VAL	rifle	gunsmith table recipe
+gun	ccrp:as_val_mod4	TsNIITochMash&CAMG | AS VAL MOD.4	rifle	gunsmith table recipe
+gun	ccrp:aug_a3	Steyr | AUG A3	rifle	gunsmith table recipe
+gun	ccrp:aug_a3_dmr	Steyr | AUGA3 DMR	dmr	gunsmith table recipe
+gun	ccrp:aug_a3_m1_vltor	Steyr | AUG A3 M1 | Vltor Kit	rifle	gunsmith table recipe
+gun	ccrp:aug_a3_m2kit	Steyr | AUGA3 M2	rifle	gunsmith table recipe
+gun	ccrp:aug_a3s	CAMG&Steyr | AUGA3-S	rifle	gunsmith table recipe
+gun	ccrp:aug_camg_kit	CAMG | AUGA3 Wild Hunt Kit	rifle	gunsmith table recipe
+gun	ccrp:aug_hbar	Steyr | AUG HBAR	mg	gunsmith table recipe
+gun	ccrp:aug_para	Steyr | AUG Para	smg	gunsmith table recipe
+gun	ccrp:block_17	Glock17 | BLOCK	pistol	gunsmith table recipe
+gun	ccrp:brn_180_bullpup	Brownells&SRU | BRN-180[SARB-15 Bullpup Chassis]	rifle	gunsmith table recipe
+gun	ccrp:camg_cheetah40	CAMG | Cheetah40	smg	gunsmith table recipe
+gun	ccrp:camg_dexterous	CAMG&ARIP | Dexterous	rifle	gunsmith table recipe
+gun	ccrp:camg_krait	CAMG | Krait Battle Rifle	rifle	gunsmith table recipe
+gun	ccrp:camg_m1014	Benelli | M4 Super90 & CAMG "Megalodon" Kit	shotgun	gunsmith table recipe
+gun	ccrp:camg_m4_sopmod2	CAMG | M4 SOPMOD II	rifle	gunsmith table recipe
+gun	ccrp:camg_mk18	CAMG | MK18	rifle	gunsmith table recipe
+gun	ccrp:car_15	Colt | CAR-15	rifle	gunsmith table recipe
+gun	ccrp:chisato_m1911	Detonics | Combat Master 1911	pistol	gunsmith table recipe
+gun	ccrp:cr300	HAENEL | CR300	rifle	gunsmith table recipe
+gun	ccrp:crow_and_egret	CAMG | Crow and Egret	pistol	gunsmith table recipe
+gun	ccrp:cs_lr_42	CS/LR 42 SBR	rifle	gunsmith table recipe
+gun	ccrp:cs_lr_43	CS/LR 43 SBR	rifle	gunsmith table recipe
+gun	ccrp:cs_lr_44	CS/LR 44 DMR	dmr	gunsmith table recipe
+gun	ccrp:ddm4	Daniel Defense | DDM4 V7	rifle	gunsmith table recipe
+gun	ccrp:ddm4_pdw	Daniel Defense | DDM4 PDW	rifle	gunsmith table recipe
+gun	ccrp:ddm4_v7_pro	Daniel Defense | DDM4 V7 Pro	rifle	gunsmith table recipe
+gun	ccrp:ddm4a1	Daniel Defense | DD M4A1	rifle	gunsmith table recipe
+gun	ccrp:deagle_nightingale	IMI&CAMG | Desert Eagle Nightingale	pistol	gunsmith table recipe
+gun	ccrp:deagle_xix	IMI | Desert Eagle XIX	pistol	gunsmith table recipe
+gun	ccrp:dsa_sa58	DSA | SA58	rifle	gunsmith table recipe
+gun	ccrp:f90	Lithgow Arms | F90 Carbine	rifle	gunsmith table recipe
+gun	ccrp:f90_mbr	Lithgow Arms | F90 MBR	rifle	gunsmith table recipe
+gun	ccrp:fightlite_scr_hg	Fightlite | SCR Raider	pistol	gunsmith table recipe
+gun	ccrp:g95a1	HK | G95A1	rifle	gunsmith table recipe
+gun	ccrp:geissele_hk416a5_smr_fde	Geissele&HK | HK416A5 SMR FDE	rifle	gunsmith table recipe
+gun	ccrp:geissele_superduty	Geissele | Super Duty	rifle	gunsmith table recipe
+gun	ccrp:glock20gen5mos	Glock | G20 gen5 mos	pistol	gunsmith table recipe
+gun	ccrp:glock40gen5mos	Glock | G40 gen5 mos	pistol	gunsmith table recipe
+gun	ccrp:hk21	HK | HK21	mg	gunsmith table recipe
+gun	ccrp:hk416	HK | HK416	rifle	gunsmith table recipe
+gun	ccrp:hk416_sopmod	SOCOM&HK | HK416 CQB SOPMOD	rifle	gunsmith table recipe
+gun	ccrp:hk416a8	HK | HK416A8	rifle	gunsmith table recipe
+gun	ccrp:hk416c	HK416C	rifle	gunsmith table recipe
+gun	ccrp:hk417	HK | HK417	rifle	gunsmith table recipe
+gun	ccrp:hk433	HK | HK433	rifle	gunsmith table recipe
+gun	ccrp:hk_g28	HK | G28 Marksman Rifle	dmr	gunsmith table recipe
+gun	ccrp:hk_g28_patrol	HK | G28 Patrol Marksman Rifle	dmr	gunsmith table recipe
+gun	ccrp:honeybadger	Q LLC | Honey Badger	rifle	gunsmith table recipe
+gun	ccrp:kac_ks_1	KAC | KS-1	rifle	gunsmith table recipe
+gun	ccrp:keltec_p50	KelTec | P50	pistol	gunsmith table recipe
+gun	ccrp:km_ak74m	Izhmash | KM-AK74M	rifle	gunsmith table recipe
+gun	ccrp:lastwar	[LAST WAR]	shotgun	gunsmith table recipe
+gun	ccrp:lmt_m203	LMT | M203 Grenade Launcher	rpg	gunsmith table recipe
+gun	ccrp:m110	KAC | M110 SASS	dmr	gunsmith table recipe
+gun	ccrp:m110a3	KAC | M110A3	dmr	gunsmith table recipe
+gun	ccrp:m14_hbar	Springfield | M14A1	dmr	gunsmith table recipe
+gun	ccrp:m16a3	Norinco | M16A3	rifle	gunsmith table recipe
+gun	ccrp:m1887_long	Winchester | M1887	shotgun	gunsmith table recipe
+gun	ccrp:m231	Colt | M231 FPW	smg	gunsmith table recipe
+gun	ccrp:m249_saw	M249 | STANAG Feed	mg	gunsmith table recipe
+gun	ccrp:m27_iar	M27 IAR	mg	gunsmith table recipe
+gun	ccrp:m305a	Norinco | M305A	rifle	gunsmith table recipe
+gun	ccrp:m38_spr	M38 SPR	dmr	gunsmith table recipe
+gun	ccrp:m39_emr	M39 EMR	dmr	gunsmith table recipe
+gun	ccrp:m4_bolter	Warhammer Technology | M4 BOLTER	rpg	gunsmith table recipe
+gun	ccrp:m4_cqbr	NSWC | Mk.18 Mod 0 CQBR	rifle	gunsmith table recipe
+gun	ccrp:m4_sopmod2_fsp	Colt | M4A1 Block2 FSP	rifle	gunsmith table recipe
+gun	ccrp:m4_ss	A.R.M.S&CAMG | M4 SIR Systems	rifle	gunsmith table recipe
+gun	ccrp:m4_urgi	Geissele&Colt | M4 URG-I	rifle	gunsmith table recipe
+gun	ccrp:m4_urgi_10	Geissele&Colt | M4 URG-I [10.5-inch configuration]	rifle	gunsmith table recipe
+gun	ccrp:marlin_1895	Marlin | Model 1895	rifle	gunsmith table recipe
+gun	ccrp:mcx_spear_tombstone	SIG Spear | "TombStone" Lever Action Kit	rifle	gunsmith table recipe
+gun	ccrp:mcx_virtus_patrol	SIG Sauer | MCX Virtus [Patrol]	rifle	gunsmith table recipe
+gun	ccrp:mg36	HK | MG36	mg	gunsmith table recipe
+gun	ccrp:mk13_mod5	NSWC-CRANE | MK13 Mod5	sniper	gunsmith table recipe
+gun	ccrp:mk17	FN | MK17 Mod0 Battle Rifle	rifle	gunsmith table recipe
+gun	ccrp:mk18_mjolnir	SDI |  "Mjölnir" MK18 SA-ASR	sniper	gunsmith table recipe
+gun	ccrp:mk47_dissent	CMMG | MK47 DISSENT	rifle	gunsmith table recipe
+gun	ccrp:mk556	HAENEL | MK556	rifle	gunsmith table recipe
+gun	ccrp:mp5_sd	MP5SD Silenced SMG	smg	gunsmith table recipe
+gun	ccrp:mp5k	HK | MP5K	smg	gunsmith table recipe
+gun	ccrp:mp5k_pdw	HK | MP5K PDW	smg	gunsmith table recipe
+gun	ccrp:mp7a3	HK&CAM Group | MP7A3 Stinger Kit	smg	gunsmith table recipe
+gun	ccrp:mp9_thunder	MP9 | Thunder	smg	gunsmith table recipe
+gun	ccrp:mpx	SIG | MPX	smg	gunsmith table recipe
+gun	ccrp:msh41	MSH-41	smg	gunsmith table recipe
+gun	ccrp:nl545	CGNL | NL545 GP	rifle	gunsmith table recipe
+gun	ccrp:ots_14_2a	TOZ | OTs-14 2A	rifle	gunsmith table recipe
+gun	ccrp:p90_effen_90	FN P90 | EFFEN90 Rail Kit	smg	gunsmith table recipe
+gun	ccrp:p90_paw	FN P90 | PAW Extension Kit	smg	gunsmith table recipe
+gun	ccrp:p90_shround_s	FN P90 | Shroud Reaper System	smg	gunsmith table recipe
+gun	ccrp:psa_ak556	PSA | AK556	rifle	gunsmith table recipe
+gun	ccrp:qbu_191	QBU-191 DMR	dmr	gunsmith table recipe
+gun	ccrp:rd704	Rifle Dynamics | RD704	rifle	gunsmith table recipe
+gun	ccrp:requiem	CAMG | Requiem	pistol
+gun	ccrp:ro635	Colt | RO635 SMG	smg	gunsmith table recipe
+gun	ccrp:rpk16	Kalashnikov | RPK16 LMG	mg	gunsmith table recipe
+gun	ccrp:rpk74m	Izhmash | RPK74M	mg	gunsmith table recipe
+gun	ccrp:rpk_203	Izhmash | RPK203	mg	gunsmith table recipe
+gun	ccrp:sai_gry	SAI | GRY [16-inch configuration]	rifle	gunsmith table recipe
+gun	ccrp:sai_gry_lite_black	SAI | GRY LITE Black	rifle	gunsmith table recipe
+gun	ccrp:samurai_edge	CAMG | Samurai's Edge	pistol	gunsmith table recipe
+gun	ccrp:scar16_ariana	FN | SCAR-16 Ariana	rifle	gunsmith table recipe
+gun	ccrp:scar17_armarise	FN | SCAR-17 Armarise	rifle	gunsmith table recipe
+gun	ccrp:scar_16s	FN Herstal&Tangodown | SCAR-16S	rifle	gunsmith table recipe
+gun	ccrp:scar_17s	FN & X-Product | SCAR X-17S DMR	dmr	gunsmith table recipe
+gun	ccrp:scar_47	Handl Defense | SCAR47	rifle	gunsmith table recipe
+gun	ccrp:scar_sc	FN | SCAR SC	rifle	gunsmith table recipe
+gun	ccrp:shield_ots33	FORT | VantVM with OTS-33 pistol	pistol	gunsmith table recipe
+gun	ccrp:sig277	M7A1	rifle	gunsmith table recipe
+gun	ccrp:silence_meteor	CAMG | [Silence Meteor]	rifle	gunsmith table recipe
+gun	ccrp:solgw_mk1	SOLGW | MK1	rifle	gunsmith table recipe
+gun	ccrp:springfield1873_tube_mag	SpringField | Model 1873 Tube-Mag (Experimental)	sniper	gunsmith table recipe
+gun	ccrp:springfield_hellion	SpringField | Hellion	rifle	gunsmith table recipe
+gun	ccrp:sr25	KAC | SR25 SR	dmr	gunsmith table recipe
+gun	ccrp:sr_3m	SR-3M	smg	gunsmith table recipe
+gun	ccrp:timeless_50	TAC | Timeless 50L	pistol	gunsmith table recipe
+gun	ccrp:troy_m14_sass	Troy | M14 MCS Chasis	dmr	gunsmith table recipe
+gun	ccrp:tti_mpx	Taran Tactical | MPX	smg	gunsmith table recipe
+gun	ccrp:tti_tr1	Taran Tactical | TR1	rifle	gunsmith table recipe
+gun	ccrp:type56b_akmsu	Norinco | Type56-B [AKMSU Clone]	rifle	gunsmith table recipe
+gun	ccrp:type_192	Armor Tactical |  QBZ-191  XuanYuan Kit	rifle	gunsmith table recipe
+gun	ccrp:type_95_longbow	QJB95-1 LMG | Longbow Kit	mg	gunsmith table recipe
+gun	ccrp:type_97_gen2	Norinco | Type97 Gen2	rifle	gunsmith table recipe
+gun	ccrp:uzi45	UZI | .45	smg	gunsmith table recipe
+gun	ccrp:v308	CAM Group | Rättvisa V308	rifle	gunsmith table recipe
+gun	ccrp:vector10	KRISS | Vector 10mm	smg	gunsmith table recipe
+gun	ccrp:vss	TsNIITochMash | VSS Vintorez	sniper	gunsmith table recipe
+gun	ccrp:x95_smg	IMI | X95 SMG	smg	gunsmith table recipe
+gun	ccrp:x95r	IMI | X95	rifle	gunsmith table recipe
+gun	ccrp:zenit_ak104	Zenit | AK104	rifle	gunsmith table recipe
+gun	ccrp:zenit_ak105	Zenit | AK105	rifle	gunsmith table recipe
+gun	ccrp:zenit_nomad_ak103	Zenit | AK103 ["Kochevnik" Bullpup Kit]	rifle	gunsmith table recipe

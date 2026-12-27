@@ -25,6 +25,8 @@ Minecraft 1.20.1 Forge history lives on branch `forge-1.20.1` (tag `archive/forg
 - Fewer early enemies carry guns. Ordinary gun drops are off and the first two Keepers can no longer drink Combat Draft. Difficulty grows more slowly and pauses while you are away.
 - Spirit Ward starts within 20 blocks of your ghost and lasts up to ten seconds.
 - Meteor showers are smaller and no longer supply diamonds, emeralds or netherite. Failed containment still threatens the crew but leaves the building standing.
+- The minimap is now round, sits in the top right corner, and shows the current biome's name underneath. This applies to new installs; existing ones keep their own minimap settings.
+- **Theoretical Sciences** labs, wrecks, and ruins generate half as often in newly explored chunks.
 - **Bastion Zero** has been rebuilt from scratch as a full research base: an arrival hall, a four-storey archive, a map hall, a laboratory, a workshop, a kitchen and bunks, an infirmary, gardens, and something underneath. New worlds only.
 - The people there no longer explain the story to you. They are as lost as you are, and what they tell you changes as things happen.
 - Datapads, tablets, sealed portals, and world events now hint at the story instead of spelling it out.
@@ -34,9 +36,12 @@ Minecraft 1.20.1 Forge history lives on branch `forge-1.20.1` (tag `archive/forg
 - New arrivals land on the Intake floor. Keeper messages, lore recordings and finale drops now trigger the correct part of the story.
 - The ward warns you before a Keeper summon or Gate Pearl can be wasted near the Anchor. Head at least 100 blocks past the south gate.
 - Each finale pearl now takes one completed core or Crown. Reusable Keeper relics and the Omniversal Core only need one slot per recipe. The campaign waits for both Bringer phases, and the Nether and Elvenite milestones come before tasks that need their materials.
+- Slow joins get up to five minutes before the game gives up with "Timed Out". The old, shorter limit was still in effect despite earlier attempts to raise it.
 - Bastion Zero is now safe. Hostile mobs cannot spawn in or walk into the base, and wild ones no longer spawn close to it.
 
 ### Removed
+
+- The Apokinetics donation message no longer appears in chat every time you join a world.
 
 ## [0.3.9] - 2026-12-25
 

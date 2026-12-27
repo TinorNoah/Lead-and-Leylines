@@ -1,0 +1,236 @@
+kind	id	name	stats	obtain	used_in
+block	ufo:bose_einstein_condensate_block	Bose-Einstein Condensate	hardness 100
+block	ufo:gelid_cryotheum_block	block.ufo.gelid_cryotheum_block	hardness 100
+block	ufo:liquid_starlight_fluid_block	block.ufo.liquid_starlight_fluid_block	hardness 100
+block	ufo:neutron_star_fragment_fluid_block	block.ufo.neutron_star_fragment_fluid_block	hardness 100
+block	ufo:primordial_matter_fluid_block	block.ufo.primordial_matter_fluid_block	hardness 100
+block	ufo:pulsar_fragment_fluid_block	block.ufo.pulsar_fragment_fluid_block	hardness 100
+block	ufo:raw_star_matter_plasma_fluid_block	block.ufo.raw_star_matter_plasma_fluid_block	hardness 100
+block	ufo:spatial_fluid_block	block.ufo.spatial_fluid_block	hardness 100
+block	ufo:stable_coolant_block	block.ufo.stable_coolant_block	hardness 100
+block	ufo:temporal_fluid_block	block.ufo.temporal_fluid_block	hardness 100
+block	ufo:transcending_matter_fluid_block	block.ufo.transcending_matter_fluid_block	hardness 100
+block	ufo:uu_amplifier_fluid_block	block.ufo.uu_amplifier_fluid_block	hardness 100
+block	ufo:uu_matter_fluid_block	block.ufo.uu_matter_fluid_block	hardness 100
+block	ufo:white_dwarf_fragment_fluid_block	block.ufo.white_dwarf_fragment_fluid_block	hardness 100
+item	ufo:150m_mega_co_processor	Hyper-Dense Co-Processor		recipe crafting_shaped×1 [ufo:coprocessor_150m]; mined ufo:150m_mega_co_processor	4: ufo:coprocessor_300m, ufo:quantum_cryoforge_controller (+2)
+item	ufo:1b_mega_crafting_storage	Phase-Shift Crafting Storage		recipe crafting_shaped×1 [ufo:storage_1b]; mined ufo:1b_mega_crafting_storage	4: ufo:quantum_cryoforge_controller, ufo:quantum_matter_fabricator_controller (+2)
+item	ufo:1qd_mega_crafting_storage	Cosmic String Crafting Storage		recipe crafting_shaped×1 [ufo:storage_1qd]; mined ufo:1qd_mega_crafting_storage
+item	ufo:1t_mega_crafting_storage	Tesseract Crafting Storage		recipe crafting_shaped×1 [ufo:storage_1t]; mined ufo:1t_mega_crafting_storage	2: ufo:quantum_computation_nexus_controller, ufo:storage_250t
+item	ufo:250t_mega_crafting_storage	Event Horizon Crafting Storage		recipe crafting_shaped×1 [ufo:storage_250t]; mined ufo:250t_mega_crafting_storage	1: ufo:storage_1qd
+item	ufo:2b_mega_co_processor	Cosmic String Co-Processor		recipe crafting_shaped×1 [ufo:coprocessor_2b]; mined ufo:2b_mega_co_processor
+item	ufo:300m_mega_co_processor	Tesseract Co-Processor		recipe crafting_shaped×1 [ufo:coprocessor_300m]; mined ufo:300m_mega_co_processor	2: ufo:coprocessor_750m, ufo:quantum_computation_nexus_controller
+item	ufo:50b_mega_crafting_storage	Hyper-Dense Crafting Storage		recipe crafting_shaped×1 [ufo:storage_50b]; mined ufo:50b_mega_crafting_storage	1: ufo:storage_1t
+item	ufo:50m_mega_co_processor	Phase-Shift Co-Processor		recipe crafting_shaped×1 [ufo:coprocessor_50m]; mined ufo:50m_mega_co_processor	2: ufo:coprocessor_150m, ufo:quantum_slicer_controller
+item	ufo:750m_mega_co_processor	Event Horizon Co-Processor		recipe crafting_shaped×1 [ufo:coprocessor_750m]; mined ufo:750m_mega_co_processor	1: ufo:coprocessor_2b
+item	ufo:ae_energy_input_hatch	FE Energy Input Hatch		recipe crafting_shaped×1 [ufo:ae_energy_input_hatch]; mined ufo:ae_energy_input_hatch	1: ufo:stellar_nexus_controller
+item	ufo:aether_containment_capsule	Aether Containment Capsule (ACC)		recipe ufo:dimensional_assembly×1, ufo:universal_multiblock×1 [ufo:dma/aether_containment_capsule (+1)]	1: ufo:stellar_simulation/stellar_synthesis
+item	ufo:bose_einstein_condensate_bucket	Bose-Einstein Condensate Bucket
+item	ufo:charged_enriched_neutronium_sphere	Charged Enriched Neutronium Sphere		recipe ufo:dimensional_assembly×1, ufo:stellar_simulation×1, ufo:universal_multiblock×1 [ufo:dma/charged_enriched_neutronium_sphere (+2)]	12: theoreticalsciences:horizon_simulation/simulate_stellar_lifecycle, ufo:dma/dark_matter (+10)
+item	ufo:chrono_catalyst_t1	Chrono Catalyst (T1)		recipe ufo:dimensional_assembly×1, ufo:universal_multiblock×1 [ufo:dma/chrono_catalyst_t1 (+1)]	2: ufo:dma/chrono_catalyst_t2, ufo:universal/qmf/bulk/chrono_catalyst_t2
+item	ufo:chrono_catalyst_t2	Chrono Catalyst (T2)		recipe ufo:dimensional_assembly×1, ufo:universal_multiblock×1 [ufo:dma/chrono_catalyst_t2 (+1)]	2: ufo:ufo_chrono_regenerator_card, ufo:universal/qmf/chrono_catalyst_t3_batch
+item	ufo:chrono_catalyst_t3	Chrono Catalyst (T3)		recipe ufo:universal_multiblock×1 [ufo:universal/qmf/chrono_catalyst_t3_batch]	1: ufo:universal/qmf/dimensional_catalyst
+item	ufo:corporeal_matter	Corporeal Matter		recipe ufo:dimensional_assembly×1, ufo:universal_multiblock×1 [ufo:dma/corporeal_matter (+1)]	17: ufo:dma/chrono_catalyst_t2, ufo:dma/matterflow_catalyst_t2 (+15)
+item	ufo:cosmic_string_component_matrix	Cosmic String Component Matrix		recipe ufo:universal_multiblock×2 [ufo:universal/qmf/bulk/cosmic_string_component_matrix (+1)]	44: theoreticalsciences:horizon_simulation/simulate_stellar_lifecycle, theoreticalsciences:omnilex_simulation/ocean_simulacrum (+42)
+item	ufo:dark_matter	Dark Matter		recipe ufo:dimensional_assembly×1, ufo:universal_multiblock×1 [ufo:dma/dark_matter (+1)]	16: ufo:coprocessor_2b, ufo:infinity_fabrication_singularity_controller (+14)
+item	ufo:dimensional_catalyst	Dimensional Catalyst (Creative)		recipe ufo:universal_multiblock×1 [ufo:universal/qmf/dimensional_catalyst]
+item	ufo:dimensional_matter_assembler	Dimensional Matter Assembler		recipe crafting_shaped×1 [ufo:dimensional_matter_assembler]; mined ufo:dimensional_matter_assembler	1: ufo:quantum_slicer_controller
+item	ufo:dimensional_processor	Dimensional Processor		recipe ufo:dimensional_assembly×1, ufo:stellar_simulation×2, ufo:universal_multiblock×2 [ufo:dma/dimensional_processor (+4)]	138: ufo:ae_energy_input_hatch, ufo:coprocessor_150m (+136)
+item	ufo:dimensional_processor_press	Dimensional Processor Press		recipe ufo:dimensional_assembly×1, ufo:universal_multiblock×1 [ufo:dma/dimensional_processor_press (+1)]	2: ufo:dma/printed_dimensional_processor, ufo:universal/qmf/bulk/printed_dimensional_processor
+item	ufo:dust_blizz	Dust Blizz		recipe ufo:dimensional_assembly×2, ufo:stellar_simulation×2, ufo:universal_multiblock×2 [ufo:dma/dust_blizz (+5)]	6: ufo:dma/cryotheum_dust_bootstrap, ufo:dma/dust_cryotheum (+4)
+item	ufo:dust_cryotheum	Cryotheum Dust		recipe ufo:dimensional_assembly×2, ufo:stellar_simulation×2, ufo:universal_multiblock×2 [ufo:dma/cryotheum_dust_bootstrap (+5)]	4: ufo:dma/gelid_cryotheum, ufo:universal/qmf/bulk/gelid_cryotheum (+2)
+item	ufo:enriched_neutronium_sphere	Enriched Neutronium Sphere		recipe ufo:dimensional_assembly×1, ufo:universal_multiblock×1 [ufo:dma/enriched_neutronium_sphere (+1)]	23: theoreticalsciences:causality_loop/chronal_accelerator, theoreticalsciences:concept_compression/stellar_singularity (+21)
+item	ufo:entropy_assembler_core_casing	Entropy Assembler Core Casing		recipe crafting_shaped×1 [ufo:entropy_assembler_core_casing]; mined ufo:entropy_assembler_core_casing	1: ufo:entropy_computer_condensation_matrix
+item	ufo:entropy_computer_condensation_matrix	Entropy Computer Condensation Matrix		recipe crafting_shaped×1 [ufo:entropy_computer_condensation_matrix]; mined ufo:entropy_computer_condensation_matrix	1: ufo:stellar_nexus_controller
+item	ufo:entropy_singularity_casing	Entropy Singularity Casing		recipe crafting_shaped×1 [ufo:entropy_singularity_casing]; mined ufo:entropy_singularity_casing	5: ufo:ae_energy_input_hatch, ufo:entropy_assembler_core_casing (+3)
+item	ufo:event_horizon_component_matrix	Event Horizon Component Matrix		recipe ufo:universal_multiblock×2 [ufo:universal/qmf/bulk/event_horizon_component_matrix (+1)]	19: theoreticalsciences:omnilex_simulation/tree_simulacrum, ufo:coprocessor_750m (+17)
+item	ufo:gelid_cryotheum_bucket	Gelid Cryotheum Bucket
+item	ufo:graviton_plated_casing	Graviton-Plated Casing		recipe crafting_shaped×1 [ufo:graviton_plated_casing]; mined ufo:graviton_plated_casing	9: ufo:dimensional_matter_assembler, ufo:entropy_singularity_casing (+7)
+item	ufo:hyper_dense_component_matrix	Hyper-Dense Component Matrix		recipe ufo:dimensional_assembly×1, ufo:universal_multiblock×1 [ufo:dma/component/hyper_dense_component_matrix (+1)]	23: ufo:ae_energy_input_hatch, ufo:coprocessor_150m (+21)
+item	ufo:infinity_amethyst_shard_cell	Infinity Amethyst Shard Cell		recipe ufo:universal_multiblock×1 [ufo:universal/qmf/infinity_cell/infinity_amethyst_shard_cell]
+item	ufo:infinity_antimatter_pellet_cell	Infinity Antimatter Pellet Cell		recipe ufo:universal_multiblock×1 [ufo:universal/qmf/infinity_cell/infinity_antimatter_pellet_cell]
+item	ufo:infinity_black_dye_cell	Infinity Black Dye Cell		recipe ufo:universal_multiblock×1 [ufo:universal/qmf/infinity_cell/infinity_black_dye_cell]
+item	ufo:infinity_blue_dye_cell	Infinity Blue Dye Cell		recipe ufo:universal_multiblock×1 [ufo:universal/qmf/infinity_cell/infinity_blue_dye_cell]
+item	ufo:infinity_brown_dye_cell	Infinity Brown Dye Cell		recipe ufo:universal_multiblock×1 [ufo:universal/qmf/infinity_cell/infinity_brown_dye_cell]
+item	ufo:infinity_cobbled_deepslate_cell	Infinity Cobbled Deepslate Cell		recipe ufo:universal_multiblock×1 [ufo:universal/qmf/infinity_cell/infinity_cobbled_deepslate_cell]
+item	ufo:infinity_cobblestone_cell	Infinity Cobblestone Cell		recipe ufo:universal_multiblock×1 [ufo:universal/qmf/infinity_cell/infinity_cobblestone_cell]
+item	ufo:infinity_cyan_dye_cell	Infinity Cyan Dye Cell		recipe ufo:universal_multiblock×1 [ufo:universal/qmf/infinity_cell/infinity_cyan_dye_cell]
+item	ufo:infinity_end_stone_cell	Infinity End Stone Cell		recipe ufo:universal_multiblock×1 [ufo:universal/qmf/infinity_cell/infinity_end_stone_cell]
+item	ufo:infinity_fabrication_singularity_controller	Infinity Fabrication Singularity Controller		recipe crafting_shaped×1 [ufo:infinity_fabrication_singularity_controller]; mined ufo:infinity_fabrication_singularity_controller
+item	ufo:infinity_genesis_cell	Infinity Genesis Cell
+item	ufo:infinity_glass_cell	Infinity Glass Cell		recipe ufo:universal_multiblock×1 [ufo:universal/qmf/infinity_cell/infinity_glass_cell]
+item	ufo:infinity_gravel_cell	Infinity Gravel Cell		recipe ufo:universal_multiblock×1 [ufo:universal/qmf/infinity_cell/infinity_gravel_cell]
+item	ufo:infinity_gray_dye_cell	Infinity Gray Dye Cell		recipe ufo:universal_multiblock×1 [ufo:universal/qmf/infinity_cell/infinity_gray_dye_cell]
+item	ufo:infinity_green_dye_cell	Infinity Green Dye Cell		recipe ufo:universal_multiblock×1 [ufo:universal/qmf/infinity_cell/infinity_green_dye_cell]
+item	ufo:infinity_hdpe_pellet_cell	Infinity HDPE Pellet Cell		recipe ufo:universal_multiblock×1 [ufo:universal/qmf/infinity_cell/infinity_hdpe_pellet_cell]
+item	ufo:infinity_lava_cell	Infinity Lava Cell		recipe ufo:universal_multiblock×1 [ufo:universal/qmf/infinity_cell/infinity_lava_cell]
+item	ufo:infinity_light_blue_dye_cell	Infinity Light Blue Dye Cell		recipe ufo:universal_multiblock×1 [ufo:universal/qmf/infinity_cell/infinity_light_blue_dye_cell]
+item	ufo:infinity_light_gray_dye_cell	Infinity Light Gray Dye Cell		recipe ufo:universal_multiblock×1 [ufo:universal/qmf/infinity_cell/infinity_light_gray_dye_cell]
+item	ufo:infinity_lime_dye_cell	Infinity Lime Dye Cell		recipe ufo:universal_multiblock×1 [ufo:universal/qmf/infinity_cell/infinity_lime_dye_cell]
+item	ufo:infinity_magenta_dye_cell	Infinity Magenta Dye Cell		recipe ufo:universal_multiblock×1 [ufo:universal/qmf/infinity_cell/infinity_magenta_dye_cell]
+item	ufo:infinity_netherrack_cell	Infinity Netherrack Cell		recipe ufo:universal_multiblock×1 [ufo:universal/qmf/infinity_cell/infinity_netherrack_cell]
+item	ufo:infinity_oak_log_cell	Infinity Oak Log Cell		recipe ufo:universal_multiblock×1 [ufo:universal/qmf/infinity_cell/infinity_oak_log_cell]
+item	ufo:infinity_obsidian_cell	Infinity Obsidian Cell		recipe ufo:universal_multiblock×1 [ufo:universal/qmf/infinity_cell/infinity_obsidian_cell]
+item	ufo:infinity_orange_dye_cell	Infinity Orange Dye Cell		recipe ufo:universal_multiblock×1 [ufo:universal/qmf/infinity_cell/infinity_orange_dye_cell]
+item	ufo:infinity_pink_dye_cell	Infinity Pink Dye Cell		recipe ufo:universal_multiblock×1 [ufo:universal/qmf/infinity_cell/infinity_pink_dye_cell]
+item	ufo:infinity_plutonium_pellet_cell	Infinity Plutonium Pellet Cell		recipe ufo:universal_multiblock×1 [ufo:universal/qmf/infinity_cell/infinity_plutonium_pellet_cell]
+item	ufo:infinity_polonium_pellet_cell	Infinity Polonium Pellet Cell		recipe ufo:universal_multiblock×1 [ufo:universal/qmf/infinity_cell/infinity_polonium_pellet_cell]
+item	ufo:infinity_purple_dye_cell	Infinity Purple Dye Cell		recipe ufo:universal_multiblock×1 [ufo:universal/qmf/infinity_cell/infinity_purple_dye_cell]
+item	ufo:infinity_red_dye_cell	Infinity Red Dye Cell		recipe ufo:universal_multiblock×1 [ufo:universal/qmf/infinity_cell/infinity_red_dye_cell]
+item	ufo:infinity_sand_cell	Infinity Sand Cell		recipe ufo:universal_multiblock×1 [ufo:universal/qmf/infinity_cell/infinity_sand_cell]
+item	ufo:infinity_sky_stone_cell	Infinity Sky Stone Cell		recipe ufo:universal_multiblock×1 [ufo:universal/qmf/infinity_cell/infinity_sky_stone_cell]
+item	ufo:infinity_water_cell	Infinity Water Cell		recipe ufo:universal_multiblock×1 [ufo:universal/qmf/infinity_cell/infinity_water_cell]
+item	ufo:infinity_white_dye_cell	Infinity White Dye Cell		recipe ufo:universal_multiblock×1 [ufo:universal/qmf/infinity_cell/infinity_white_dye_cell]
+item	ufo:infinity_yellow_dye_cell	Infinity Yellow Dye Cell		recipe ufo:universal_multiblock×1 [ufo:universal/qmf/infinity_cell/infinity_yellow_dye_cell]
+item	ufo:liquid_starlight_bucket	Liquid Starlight Bucket
+item	ufo:matterflow_catalyst_t1	Matterflow Catalyst (T1)		recipe ufo:dimensional_assembly×1, ufo:universal_multiblock×1 [ufo:dma/matterflow_catalyst_t1 (+1)]	2: ufo:dma/matterflow_catalyst_t2, ufo:universal/qmf/bulk/matterflow_catalyst_t2
+item	ufo:matterflow_catalyst_t2	Matterflow Catalyst (T2)		recipe ufo:dimensional_assembly×1, ufo:universal_multiblock×1 [ufo:dma/matterflow_catalyst_t2 (+1)]	1: ufo:universal/qmf/matterflow_catalyst_t3_batch
+item	ufo:matterflow_catalyst_t3	Matterflow Catalyst (T3)		recipe ufo:universal_multiblock×1 [ufo:universal/qmf/matterflow_catalyst_t3_batch]	1: ufo:universal/qmf/dimensional_catalyst
+item	ufo:me_massive_fluid_hatch	ME Massive Fluid Hatch		recipe crafting_shaped×1 [ufo:me_massive_fluid_hatch]; mined ufo:me_massive_fluid_hatch
+item	ufo:me_massive_input_hatch	ME Massive Input Hatch		recipe crafting_shaped×1 [ufo:me_massive_input_hatch]; mined ufo:me_massive_input_hatch
+item	ufo:me_massive_output_hatch	ME Massive Output Hatch		recipe crafting_shaped×1 [ufo:me_massive_output_hatch]; mined ufo:me_massive_output_hatch	1: ufo:stellar_nexus_controller
+item	ufo:neutron_fluid_cell_housing	Neutron Star Reservoir Housing		recipe crafting_shaped×1 [ufo:neutron_fluid_cell_housing]	11: ufo:disassembly/neutron_star_reservoir_beaco, ufo:disassembly/neutron_star_reservoir_core (+9)
+item	ufo:neutron_star_fragment_block	Neutron Star Fragment Block		recipe crafting_shaped×1 [ufo:neutron_star_fragment_block]; mined ufo:neutron_star_fragment_block	9: ufo:dma/neutron_star_matter, ufo:dma/nuclear_star (+7)
+item	ufo:neutron_star_fragment_bucket	Neutron Star Fragment Bucket
+item	ufo:neutron_star_fragment_dust	Neutron Star Fragment Dust		recipe ufo:dimensional_assembly×1, ufo:universal_multiblock×1 [ufo:dma/neutron_star_dust (+1)]	2: ufo:dma/chrono_catalyst_t1, ufo:universal/qmf/bulk/chrono_catalyst_t1
+item	ufo:neutron_star_fragment_ingot	Neutron Star Fragment Ingot		recipe crafting_shaped×1, crafting_shapeless×1, ufo:dimensional_assembly×1, ufo:stellar_simulation×1 (+1) [ufo:dma/ingot/neutron_star_fragment (+4)]	22: ufo:dma/ingot/pulsar_fragment, ufo:dma/neutron_star_dust (+20)
+item	ufo:neutron_star_fragment_nugget	Neutron Star Fragment Nugget		recipe crafting_shapeless×1 [ufo:neutron_star_fragment_nugget]	1: ufo:neutron_star_fragment_ingot_from_nugget
+item	ufo:neutron_star_fragment_rod	Neutron Star Fragment Rod		recipe ufo:dimensional_assembly×1, ufo:universal_multiblock×1 [ufo:dma/neutron_star_fragment_rod (+1)]	1: ufo:neutron_fluid_cell_housing
+item	ufo:neutron_star_matter	Neutron Star Matter		recipe ufo:dimensional_assembly×1, ufo:stellar_simulation×2, ufo:universal_multiblock×1 [ufo:dma/neutron_star_matter (+3)]	9: ufo:coprocessor_300m, ufo:dma/dark_matter (+7)
+item	ufo:neutron_star_reservoir_beaco	Neutron Star Reservoir - Beacon		recipe crafting_shapeless×1 [ufo:neutron_star_reservoir_beaco]	1: ufo:disassembly/neutron_star_reservoir_beaco
+item	ufo:neutron_star_reservoir_core	Neutron Star Reservoir - Core		recipe crafting_shapeless×1 [ufo:neutron_star_reservoir_core]	1: ufo:disassembly/neutron_star_reservoir_core
+item	ufo:neutron_star_reservoir_echo	Neutron Star Reservoir - Echo		recipe crafting_shapeless×1 [ufo:neutron_star_reservoir_echo]	1: ufo:disassembly/neutron_star_reservoir_echo
+item	ufo:neutron_star_reservoir_nexus	Neutron Star Reservoir - Nexus		recipe crafting_shapeless×1 [ufo:neutron_star_reservoir_nexus]	1: ufo:disassembly/neutron_star_reservoir_nexus
+item	ufo:neutron_star_reservoir_singularity	Neutron Star Reservoir - Singularity		recipe crafting_shapeless×1 [ufo:neutron_star_reservoir_singularity]	1: ufo:disassembly/neutron_star_reservoir_singularity
+item	ufo:neutron_star_storage_component_100m	Neutron Star 100M Storage Component		recipe crafting_shapeless×1 [ufo:neutron_star_storage_component_100m]	3: ufo:disassembly/neutron_star_reservoir_beaco, ufo:neutron_star_reservoir_beaco (+1)
+item	ufo:neutron_star_storage_component_250m	Neutron Star 250M Storage Component		recipe crafting_shapeless×1 [ufo:neutron_star_storage_component_250m]	3: ufo:disassembly/neutron_star_reservoir_nexus, ufo:neutron_star_reservoir_nexus (+1)
+item	ufo:neutron_star_storage_component_40m	Neutron Star 40M Storage Component		recipe crafting_shapeless×1 [ufo:neutron_star_storage_component_40m]	3: ufo:disassembly/neutron_star_reservoir_echo, ufo:neutron_star_reservoir_echo (+1)
+item	ufo:neutron_star_storage_component_750m	Neutron Star 750M Storage Component		recipe crafting_shapeless×1 [ufo:neutron_star_storage_component_750m]	3: ufo:disassembly/neutron_star_reservoir_core, ufo:neutron_star_reservoir_core (+1)
+item	ufo:neutron_star_storage_component_infinity	Neutron Star Infinity Storage Component		recipe crafting_shapeless×1 [ufo:neutron_star_storage_component_infinity]	2: ufo:disassembly/neutron_star_reservoir_singularity, ufo:neutron_star_reservoir_singularity
+item	ufo:neutronium_sphere	Neutronium Sphere		recipe ufo:dimensional_assembly×1, ufo:universal_multiblock×1 [ufo:dma/neutronium_sphere (+1)]	2: ufo:dma/enriched_neutronium_sphere, ufo:universal/qmf/bulk/enriched_neutronium_sphere
+item	ufo:nuclear_star	Nuclear Star		recipe ufo:dimensional_assembly×1, ufo:universal_multiblock×1 [ufo:dma/nuclear_star (+1)]	6: ufo:dma/charged_enriched_neutronium_sphere, ufo:dma/quantum_catalyst_t1 (+4)
+item	ufo:obsidian_matrix	Obsidian Matrix		recipe crafting_shaped×1, ufo:stellar_simulation×1 [ufo:obsidian_matrix_vanilla (+1)]	35: ufo:dimensional_matter_assembler, ufo:dma/chrono_catalyst_t1 (+33)
+item	ufo:overflux_catalyst_t1	Overflux Catalyst (T1)		recipe ufo:dimensional_assembly×1, ufo:universal_multiblock×1 [ufo:dma/overflux_catalyst_t1 (+1)]	2: ufo:dma/overflux_catalyst_t2, ufo:universal/qmf/bulk/overflux_catalyst_t2
+item	ufo:overflux_catalyst_t2	Overflux Catalyst (T2)		recipe ufo:dimensional_assembly×1, ufo:universal_multiblock×1 [ufo:dma/overflux_catalyst_t2 (+1)]	1: ufo:universal/qmf/overflux_catalyst_t3_batch
+item	ufo:overflux_catalyst_t3	Overflux Catalyst (T3)		recipe ufo:universal_multiblock×1 [ufo:universal/qmf/overflux_catalyst_t3_batch]	1: ufo:universal/qmf/dimensional_catalyst
+item	ufo:phase_shift_component_matrix	Phase-Shift Component Matrix		recipe ufo:dimensional_assembly×1, ufo:universal_multiblock×1 [ufo:dma/component/phase_shift (+1)]	21: ufo:coprocessor_50m, ufo:dma/aether_containment_capsule (+19)
+item	ufo:primordial_matter_bucket	Primordial Matter Bucket
+item	ufo:printed_dimensional_processor	Printed Dimensional Processor		recipe ufo:dimensional_assembly×1, ufo:universal_multiblock×2 [ufo:dma/printed_dimensional_processor (+2)]	3: ufo:dma/dimensional_processor, ufo:universal/qmf/bulk/dimensional_processor (+1)
+item	ufo:proto_matter	Proto Matter		recipe ufo:dimensional_assembly×2, ufo:universal_multiblock×2 [ufo:dma/proto_matter (+3)]	11: ufo:dma/chrono_catalyst_t1, ufo:dma/corporeal_matter (+9)
+item	ufo:pulsar_cell_housing	Pulsar Chamber Housing		recipe crafting_shaped×1 [ufo:pulsar_cell_housing]	10: ufo:disassembly/pulsar_chamber_beaco, ufo:disassembly/pulsar_chamber_core (+8)
+item	ufo:pulsar_chamber_beaco	Pulsar Chemical Chamber - Beacon		recipe crafting_shapeless×1 [ufo:pulsar_chamber_beaco]	1: ufo:disassembly/pulsar_chamber_beaco
+item	ufo:pulsar_chamber_core	Pulsar Chemical Chamber - Core		recipe crafting_shapeless×1 [ufo:pulsar_chamber_core]	1: ufo:disassembly/pulsar_chamber_core
+item	ufo:pulsar_chamber_echo	Pulsar Chemical Chamber - Echo		recipe crafting_shapeless×1 [ufo:pulsar_chamber_echo]	1: ufo:disassembly/pulsar_chamber_echo
+item	ufo:pulsar_chamber_nexus	Pulsar Chemical Chamber - Nexus		recipe crafting_shapeless×1 [ufo:pulsar_chamber_nexus]	1: ufo:disassembly/pulsar_chamber_nexus
+item	ufo:pulsar_chamber_singularity	Pulsar Chemical Chamber - Singularity		recipe crafting_shapeless×1 [ufo:pulsar_chamber_singularity]	1: ufo:disassembly/pulsar_chamber_singularity
+item	ufo:pulsar_fragment_block	Pulsar Fragment Block		recipe crafting_shaped×1 [ufo:pulsar_fragment_block]; mined ufo:pulsar_fragment_block	9: ufo:dma/nuclear_star, ufo:dma/pulsar_matter (+7)
+item	ufo:pulsar_fragment_bucket	Pulsar Fragment Bucket
+item	ufo:pulsar_fragment_dust	Pulsar Fragment Dust		recipe ufo:dimensional_assembly×1, ufo:stellar_simulation×2, ufo:universal_multiblock×1 [ufo:dma/pulsar_dust (+3)]	7: ufo:dma/overflux_catalyst_t1, ufo:dma/quantum_anomaly (+5)
+item	ufo:pulsar_fragment_ingot	Pulsar Fragment Ingot		recipe crafting_shaped×1, crafting_shapeless×1, ufo:dimensional_assembly×1, ufo:stellar_simulation×1 (+1) [ufo:dma/ingot/pulsar_fragment (+4)]	10: ufo:dma/pulsar_dust, ufo:dma/pulsar_fluid (+8)
+item	ufo:pulsar_fragment_nugget	Pulsar Fragment Nugget		recipe crafting_shapeless×1 [ufo:pulsar_fragment_nugget]	1: ufo:pulsar_fragment_ingot_from_nugget
+item	ufo:pulsar_matter	Pulsar Matter		recipe ufo:dimensional_assembly×1, ufo:stellar_simulation×2, ufo:universal_multiblock×1 [ufo:dma/pulsar_matter (+3)]	10: ufo:coprocessor_750m, ufo:dma/charged_enriched_neutronium_sphere (+8)
+item	ufo:pulsar_storage_component_100m	Pulsar 100M Storage Component		recipe crafting_shapeless×1 [ufo:pulsar_storage_component_100m]	3: ufo:disassembly/pulsar_chamber_beaco, ufo:pulsar_chamber_beaco (+1)
+item	ufo:pulsar_storage_component_250m	Pulsar 250M Storage Component		recipe crafting_shapeless×1 [ufo:pulsar_storage_component_250m]	3: ufo:disassembly/pulsar_chamber_nexus, ufo:pulsar_chamber_nexus (+1)
+item	ufo:pulsar_storage_component_40m	Pulsar 40M Storage Component		recipe crafting_shapeless×1 [ufo:pulsar_storage_component_40m]	3: ufo:disassembly/pulsar_chamber_echo, ufo:pulsar_chamber_echo (+1)
+item	ufo:pulsar_storage_component_750m	Pulsar 750M Storage Component		recipe crafting_shapeless×1 [ufo:pulsar_storage_component_750m]	3: ufo:disassembly/pulsar_chamber_core, ufo:pulsar_chamber_core (+1)
+item	ufo:pulsar_storage_component_infinity	Pulsar Infinity Storage Component		recipe crafting_shapeless×1 [ufo:pulsar_storage_component_infinity]	2: ufo:disassembly/pulsar_chamber_singularity, ufo:pulsar_chamber_singularity
+item	ufo:quantum_anomaly	Quantum Anomaly		recipe ufo:dimensional_assembly×1, ufo:stellar_simulation×3, ufo:universal_multiblock×1 [ufo:dma/quantum_anomaly (+4)]	68: ufo:dma/enriched_neutronium_sphere, ufo:dma/primordial_matter_liquid (+66)
+item	ufo:quantum_catalyst_t1	Quantum Catalyst (T1)		recipe ufo:dimensional_assembly×1, ufo:universal_multiblock×1 [ufo:dma/quantum_catalyst_t1 (+1)]	2: ufo:dma/quantum_catalyst_t2, ufo:universal/qmf/bulk/quantum_catalyst_t2
+item	ufo:quantum_catalyst_t2	Quantum Catalyst (T2)		recipe ufo:dimensional_assembly×1, ufo:universal_multiblock×1 [ufo:dma/quantum_catalyst_t2 (+1)]	1: ufo:universal/qmf/quantum_catalyst_t3_batch
+item	ufo:quantum_catalyst_t3	Quantum Catalyst (T3)		recipe ufo:universal_multiblock×1 [ufo:universal/qmf/quantum_catalyst_t3_batch]	1: ufo:universal/qmf/dimensional_catalyst
+item	ufo:quantum_computation_nexus_controller	Quantum Computation Nexus Controller		recipe crafting_shaped×1 [ufo:quantum_computation_nexus_controller]; mined ufo:quantum_computation_nexus_controller	1: ufo:infinity_fabrication_singularity_controller
+item	ufo:quantum_cryoforge_controller	Quantum Cryoforge Controller		recipe crafting_shaped×1 [ufo:quantum_cryoforge_controller]; mined ufo:quantum_cryoforge_controller
+item	ufo:quantum_energy_cell	Quantum Energy Cell		recipe crafting_shaped×1 [ufo:quantum_energy_cell]; mined ufo:quantum_energy_cell
+item	ufo:quantum_grid_link	Quantum Grid Link		recipe crafting_shaped×1 [ufo:quantum_grid_link]; mined ufo:quantum_grid_link
+item	ufo:quantum_hyper_mechanical_casing	Quantum Hyper Mechanical Casing		recipe crafting_shaped×1 [ufo:quantum_hyper_mechanical_casing]; mined ufo:quantum_hyper_mechanical_casing	9: ufo:quantum_cryoforge_controller, ufo:quantum_grid_link (+7)
+item	ufo:quantum_interface	Quantum Interface		recipe crafting_shaped×1 [ufo:quantum_interface]; mined ufo:quantum_interface
+item	ufo:quantum_lattice_frame	Quantum-Lattice Frame		recipe crafting_shaped×1 [ufo:quantum_lattice_frame]; mined ufo:quantum_lattice_frame	6: ufo:coprocessor_50m, ufo:entropy_assembler_core_casing (+4)
+item	ufo:quantum_matter_fabricator_controller	Quantum Matter Fabricator Controller		recipe crafting_shaped×1 [ufo:quantum_matter_fabricator_controller]; mined ufo:quantum_matter_fabricator_controller
+item	ufo:quantum_pattern_buffer	Quantum Pattern Buffer		recipe crafting_shapeless×1 [ufo:quantum_pattern_buffer]; mined ufo:quantum_pattern_buffer
+item	ufo:quantum_pattern_fabrication_matrix_controller	Quantum Pattern Fabrication Matrix Controller		recipe crafting_shaped×1 [ufo:quantum_pattern_fabrication_matrix_controller]; mined ufo:quantum_pattern_fabrication_matrix_controller	1: ufo:infinity_fabrication_singularity_controller
+item	ufo:quantum_pattern_hatch	Quantum Pattern Hatch		recipe crafting_shaped×1, crafting_shapeless×1 [ufo:quantum_pattern_hatch (+1)]; mined ufo:quantum_pattern_hatch	2: ufo:quantum_pattern_buffer, ufo:quantum_pattern_provider_part
+item	ufo:quantum_pattern_provider_part	Quantum Pattern Provider		recipe crafting_shapeless×1 [ufo:quantum_pattern_provider_part]	1: ufo:quantum_pattern_hatch_from_provider_part
+item	ufo:quantum_pattern_proxy	Quantum Pattern Proxy		recipe crafting_shaped×1 [ufo:quantum_pattern_proxy]; mined ufo:quantum_pattern_proxy
+item	ufo:quantum_processor_assembler_controller	Quantum Processor Assembler Controller		recipe crafting_shaped×1 [ufo:quantum_processor_assembler_controller]; mined ufo:quantum_processor_assembler_controller
+item	ufo:quantum_slicer_controller	Quantum Slicer Controller		recipe crafting_shaped×1 [ufo:quantum_slicer_controller]; mined ufo:quantum_slicer_controller
+item	ufo:quantum_wireless_tool	Quantum Wireless Tool		recipe crafting_shaped×1 [ufo:quantum_wireless_tool]
+item	ufo:raw_star_matter_plasma_bucket	Raw Star Matter Plasma Bucket
+item	ufo:reality_ripper	Reality Ripper	durability 10000, attack_damage +30 mainhand, attack_speed -2.4 mainhand, epicfight_poise:poise_damage +110 mainhand, epicfight_poise:stance_damage +6 mainhand
+item	ufo:safe_containment_matter	Safe Containment Matter (SCM)		recipe ufo:dimensional_assembly×1, ufo:universal_multiblock×1 [ufo:dma/safe_containment_matter (+1)]	2: ufo:dma/aether_containment_capsule, ufo:universal/qmf/bulk/aether_containment_capsule
+item	ufo:scar	Scar
+item	ufo:scrap	Scrap		recipe ufo:dimensional_assembly×1, ufo:universal_multiblock×1 [ufo:dma/scrap_from_matrix (+1)]	2: ufo:dma/scrap_box, ufo:universal/qmf/scrap_box_massive
+item	ufo:scrap_box	Scrap Box		recipe ufo:dimensional_assembly×1, ufo:universal_multiblock×1 [ufo:dma/scrap_box (+1)]	2: ufo:dma/uu_amplifier, ufo:universal/qmf/bulk/uu_amplifier
+item	ufo:spatial_fluid_bucket	Spatial Fluid Bucket
+item	ufo:stable_coolant_bucket	Stable Coolant Bucket
+item	ufo:stellar_field_generator_t1	Stellar Field Generator Mk.I		recipe crafting_shaped×1 [ufo:stellar_field_generator_t1]; mined ufo:stellar_field_generator_t1	1: ufo:stellar_field_generator_t2
+item	ufo:stellar_field_generator_t2	Stellar Field Generator Mk.II		recipe crafting_shaped×1 [ufo:stellar_field_generator_t2]; mined ufo:stellar_field_generator_t2	1: ufo:stellar_field_generator_t3
+item	ufo:stellar_field_generator_t3	Stellar Field Generator Mk.III		recipe crafting_shaped×1 [ufo:stellar_field_generator_t3]; mined ufo:stellar_field_generator_t3	1: ufo:stellar_nexus_controller
+item	ufo:stellar_nexus_controller	Stellar Nexus Controller		recipe crafting_shaped×1 [ufo:stellar_nexus_controller]; mined ufo:stellar_nexus_controller
+item	ufo:storage_cell_side_100m	100M Storage Component
+item	ufo:storage_cell_side_250m	250M Storage Component
+item	ufo:storage_cell_side_40m	40M Storage Component
+item	ufo:storage_cell_side_750m	750M Storage Component
+item	ufo:storage_cell_side_infinity	Infinity Storage Component
+item	ufo:structure_scanner	Structure Scanner		recipe crafting_shaped×1 [ufo:structure_scanner]
+item	ufo:temporal_fluid_bucket	Temporal Fluid Bucket
+item	ufo:tesseract_component_matrix	Tesseract Component Matrix		recipe ufo:universal_multiblock×2 [ufo:universal/qmf/bulk/tesseract_component_matrix (+1)]	19: ufo:coprocessor_300m, ufo:entropy_computer_condensation_matrix (+17)
+item	ufo:thermal_resistor_boots	Thermal Resistor Boots	armor +4 feet, armor_toughness +0.15 feet, knockback_resistance +3.2 feet, mining_efficiency +15% feet, epicfight:stamina -1.5 feet, epicfight_poise:poise +15 feet, integrated_superheroes:ability_damage +8% feet	recipe ufo:dimensional_assembly×1 [ufo:dma/thermal_resistor_boots]	1: ufo:universal/qmf/ufo_boots
+item	ufo:thermal_resistor_chest	Thermal Resistor Chest	armor +9 chest, armor_toughness +0.15 chest, knockback_resistance +3.2 chest, mining_efficiency +15% chest, epicfight:stamina -3 chest, epicfight_poise:poise +36 chest, integrated_superheroes:ability_damage +7% chest	recipe ufo:dimensional_assembly×1 [ufo:dma/thermal_resistor_chest]	1: ufo:universal/qmf/ufo_chestplate
+item	ufo:thermal_resistor_mask	Thermal Resistor Mask	armor +4 head, armor_toughness +0.15 head, knockback_resistance +3.2 head, mining_efficiency +15% head, epicfight:stamina -1.5 head, epicfight_poise:poise +15 head, integrated_superheroes:ability_damage +8% head	recipe ufo:dimensional_assembly×1 [ufo:dma/thermal_resistor_mask]	1: ufo:universal/qmf/ufo_helmet
+item	ufo:thermal_resistor_pants	Thermal Resistor Pants	armor +7 legs, armor_toughness +0.15 legs, knockback_resistance +3.2 legs, mining_efficiency +15% legs, epicfight:stamina -3 legs, epicfight_poise:poise +28 legs, integrated_superheroes:ability_damage +8% legs	recipe ufo:dimensional_assembly×1 [ufo:dma/thermal_resistor_pants]	1: ufo:universal/qmf/ufo_leggings
+item	ufo:thermal_resistor_plating	Thermal Resistor Plating		recipe ufo:dimensional_assembly×1, ufo:universal_multiblock×1 [ufo:dma/thermal_resistor_plating (+1)]	5: ufo:dma/thermal_resistor_boots, ufo:dma/thermal_resistor_chest (+3)
+item	ufo:transcending_matter_bucket	Transcending Matter Bucket
+item	ufo:ufo_abyssal_sight_card	Abyssal Sight Module		recipe crafting_shaped×1 [ufo:ufo_abyssal_sight_card]
+item	ufo:ufo_adaptive_biosphere_card	Adaptive Biosphere Module		recipe crafting_shaped×1 [ufo:ufo_adaptive_biosphere_card]
+item	ufo:ufo_aegis_singularity_card	Aegis Singularity Module		recipe crafting_shaped×1 [ufo:ufo_aegis_singularity_card]
+item	ufo:ufo_astral_wings_card	Warp Thrusters Module		recipe crafting_shaped×1 [ufo:ufo_astral_wings_card]
+item	ufo:ufo_axe	[AXE]	durability 10000, attack_damage +16 mainhand, attack_speed -3.2 mainhand, epicfight:stamina -4.5 mainhand, epicfight_poise:poise_damage +300 mainhand, epicfight_poise:stance_damage +15 mainhand	recipe crafting_shaped×1 [ufo:ufo_axe]
+item	ufo:ufo_boots	[UFO BOOTS]	armor +4 feet, armor_toughness +2 feet, knockback_resistance +3 feet, epicfight:stamina -1.5 feet, epicfight_poise:poise +15 feet, integrated_superheroes:ability_damage +8% feet	recipe ufo:universal_multiblock×1 [ufo:universal/qmf/ufo_boots]
+item	ufo:ufo_bow	[BOW]	durability 5000	recipe crafting_shaped×1 [ufo:ufo_bow]
+item	ufo:ufo_chestplate	[UFO CHESTPLATE]	armor +9 chest, armor_toughness +2 chest, knockback_resistance +3 chest, epicfight:stamina -3 chest, epicfight_poise:poise +36 chest, integrated_superheroes:ability_damage +7% chest	recipe ufo:universal_multiblock×1 [ufo:universal/qmf/ufo_chestplate]
+item	ufo:ufo_chrono_regenerator_card	Chrono Regenerator Module		recipe crafting_shaped×1 [ufo:ufo_chrono_regenerator_card]
+item	ufo:ufo_cloaking_field_card	Cloaking Field Module		recipe crafting_shaped×1 [ufo:ufo_cloaking_field_card]
+item	ufo:ufo_energy_cell	Event Horizon Energy Cell		recipe ufo:dimensional_assembly×1, ufo:universal_multiblock×1 [ufo:dma/ufo_energy_cell (+1)]; mined ufo:ufo_energy_cell	1: ufo:quantum_energy_cell
+item	ufo:ufo_entropy_magnet_card	Entropy Magnet Module		recipe crafting_shaped×1 [ufo:ufo_entropy_magnet_card]
+item	ufo:ufo_fishing_rod	[FISHING ROD]	durability 500	recipe crafting_shaped×1 [ufo:ufo_fishing_rod]
+item	ufo:ufo_greatsword	[GREATSWORD]	durability 10000, attack_damage +20 mainhand, attack_speed -3.5 mainhand, epicfight:stamina -3 mainhand, epicfight_poise:poise_damage +200 mainhand, epicfight_poise:stance_damage +10 mainhand	recipe crafting_shaped×1 [ufo:ufo_greatsword]
+item	ufo:ufo_hammer	[HAMMER]	durability 10000, attack_damage +17 mainhand, attack_speed -3.4 mainhand, epicfight:stamina -4.5 mainhand, epicfight_poise:poise_damage +300 mainhand, epicfight_poise:stance_damage +15 mainhand	recipe crafting_shaped×1 [ufo:ufo_hammer]
+item	ufo:ufo_helmet	[UFO HELMET]	armor +4 head, armor_toughness +2 head, knockback_resistance +3 head, epicfight:stamina -1.5 head, epicfight_poise:poise +15 head, integrated_superheroes:ability_damage +8% head	recipe ufo:universal_multiblock×1 [ufo:universal/qmf/ufo_helmet]
+item	ufo:ufo_hoe	[HOE]	durability 10000, attack_damage +10 mainhand, attack_speed -3 mainhand, epicfight:stamina -3 mainhand, epicfight_poise:poise_damage +200 mainhand, epicfight_poise:stance_damage +10 mainhand	recipe crafting_shaped×1 [ufo:ufo_hoe]
+item	ufo:ufo_kinetic_overdrive_card	Kinetic Overdrive Module		recipe crafting_shaped×1 [ufo:ufo_kinetic_overdrive_card]
+item	ufo:ufo_leggings	[UFO LEGGINGS]	armor +7 legs, armor_toughness +2 legs, knockback_resistance +3 legs, epicfight:stamina -3 legs, epicfight_poise:poise +28 legs, integrated_superheroes:ability_damage +8% legs	recipe ufo:universal_multiblock×1 [ufo:universal/qmf/ufo_leggings]
+item	ufo:ufo_loot_singularity_card	Loot Singularity Module		recipe crafting_shaped×1 [ufo:ufo_loot_singularity_card]
+item	ufo:ufo_matter_translocator_card	Matter Translocator Module		recipe crafting_shaped×1 [ufo:ufo_matter_translocator_card]
+item	ufo:ufo_phase_step_card	Phase Step — Step/Reach Module		recipe crafting_shaped×1 [ufo:ufo_phase_step_card]
+item	ufo:ufo_pickaxe	[PICKAXE]	durability 10000, attack_damage +11 mainhand, attack_speed -2.8 mainhand, epicfight:stamina -1.5 mainhand, epicfight_poise:poise_damage +150 mainhand, epicfight_poise:stance_damage +8 mainhand	recipe crafting_shaped×1 [ufo:ufo_pickaxe]
+item	ufo:ufo_quantum_relay_card	Quantum Relay Module		recipe crafting_shaped×1 [ufo:ufo_quantum_relay_card]
+item	ufo:ufo_reality_anchor_card	Reality Anchor Module		recipe crafting_shaped×1 [ufo:ufo_reality_anchor_card]
+item	ufo:ufo_reprisal_matrix_card	Reprisal Matrix Module		recipe crafting_shaped×1 [ufo:ufo_reprisal_matrix_card]
+item	ufo:ufo_shovel	[SHOVEL]	durability 10000, attack_damage +11.5 mainhand, attack_speed -3 mainhand, epicfight:stamina -3 mainhand, epicfight_poise:poise_damage +200 mainhand, epicfight_poise:stance_damage +10 mainhand	recipe crafting_shaped×1 [ufo:ufo_shovel]
+item	ufo:ufo_singularity_strike_card	Singularity Strike Module		recipe crafting_shaped×1 [ufo:ufo_singularity_strike_card]
+item	ufo:ufo_staff	[STAFF]		recipe ufo:universal_multiblock×1 [ufo:universal/qmf/ufo_staff]	9: ufo:ufo_axe, ufo:ufo_bow (+7)
+item	ufo:ufo_sword	[SWORD]	durability 10000, attack_damage +13 mainhand, attack_speed -2 mainhand, epicfight_poise:poise_damage +110 mainhand, epicfight_poise:stance_damage +6 mainhand	recipe crafting_shaped×1 [ufo:ufo_sword]
+item	ufo:ufo_upgrade_card	Blank UFO Upgrade Card		recipe crafting_shaped×1 [ufo:ufo_upgrade_card]	16: ufo:ufo_abyssal_sight_card, ufo:ufo_adaptive_biosphere_card (+14)
+item	ufo:ufo_void_flight_card	Void Flight Module		recipe crafting_shaped×1 [ufo:ufo_void_flight_card]
+item	ufo:unstable_white_hole_matter	Unstable White Hole Matter		recipe ufo:dimensional_assembly×1, ufo:universal_multiblock×1 [ufo:dma/unstable_white_hole_matter (+1)]	2: ufo:dma/transcending_matter_fluid, ufo:universal/qmf/bulk/transcending_matter_fluid
+item	ufo:uu_amplifier_bucket	UU Amplifier Bucket
+item	ufo:uu_matter_bucket	UU Matter Bucket
+item	ufo:uu_matter_crystal	UU Matter Crystal		recipe ufo:dimensional_assembly×1, ufo:stellar_simulation×1, ufo:universal_multiblock×1 [ufo:dma/uu_matter_crystal (+2)]	7: ufo:ae_energy_input_hatch, ufo:dma/neutron_star_matter (+5)
+item	ufo:white_dwarf_cell_beaco	White Dwarf Cell - Beacon		recipe crafting_shapeless×1 [ufo:white_dwarf_cell_beaco]	1: ufo:disassembly/white_dwarf_cell_beaco
+item	ufo:white_dwarf_cell_core	White Dwarf Cell - Core		recipe crafting_shapeless×1 [ufo:white_dwarf_cell_core]	1: ufo:disassembly/white_dwarf_cell_core
+item	ufo:white_dwarf_cell_echo	White Dwarf Cell - Echo		recipe crafting_shapeless×1 [ufo:white_dwarf_cell_echo]	1: ufo:disassembly/white_dwarf_cell_echo
+item	ufo:white_dwarf_cell_nexus	White Dwarf Cell - Nexus		recipe crafting_shapeless×1 [ufo:white_dwarf_cell_nexus]	1: ufo:disassembly/white_dwarf_cell_nexus
+item	ufo:white_dwarf_cell_singularity	White Dwarf Cell - Singularity		recipe crafting_shapeless×1 [ufo:white_dwarf_cell_singularity]	1: ufo:disassembly/white_dwarf_cell_singularity
+item	ufo:white_dwarf_fragment_block	White Dwarf Fragment Block		recipe crafting_shaped×1 [ufo:white_dwarf_fragment_block]; mined ufo:white_dwarf_fragment_block	10: ufo:dma/nuclear_star, ufo:dma/white_dwarf_matter (+8)
+item	ufo:white_dwarf_fragment_bucket	White Dwarf Fragment Bucket
+item	ufo:white_dwarf_fragment_dust	White Dwarf Fragment Dust		recipe ufo:dimensional_assembly×1, ufo:universal_multiblock×1 [ufo:dma/white_dwarf_dust (+1)]	2: ufo:dma/matterflow_catalyst_t1, ufo:universal/qmf/bulk/matterflow_catalyst_t1
+item	ufo:white_dwarf_fragment_ingot	White Dwarf Fragment Ingot		recipe crafting_shaped×1, crafting_shapeless×1, ufo:dimensional_assembly×1, ufo:stellar_simulation×1 (+1) [ufo:dma/ingot/white_dwarf_fragment (+4)]	22: ufo:dma/ingot/neutron_star_fragment, ufo:dma/printed_dimensional_processor (+20)
+item	ufo:white_dwarf_fragment_nugget	White Dwarf Fragment Nugget		recipe crafting_shapeless×1 [ufo:white_dwarf_fragment_nugget]	1: ufo:white_dwarf_fragment_ingot_from_nugget
+item	ufo:white_dwarf_fragment_rod	White Dwarf Fragment Rod		recipe ufo:dimensional_assembly×1, ufo:universal_multiblock×1 [ufo:dma/white_dwarf_fragment_rod (+1)]	1: ufo:white_dwarf_item_cell_housing
+item	ufo:white_dwarf_item_cell_housing	White Dwarf Item Cell Housing		recipe crafting_shaped×1 [ufo:white_dwarf_item_cell_housing]	11: ufo:disassembly/white_dwarf_cell_beaco, ufo:disassembly/white_dwarf_cell_core (+9)
+item	ufo:white_dwarf_matter	White Dwarf Matter		recipe ufo:dimensional_assembly×1, ufo:stellar_simulation×2, ufo:universal_multiblock×1 [ufo:dma/white_dwarf_matter (+3)]	11: ufo:coprocessor_150m, ufo:dma/component/hyper_dense_component_matrix (+9)
+item	ufo:white_dwarf_storage_component_100m	White Dwarf 100M Storage Component		recipe crafting_shapeless×1 [ufo:white_dwarf_storage_component_100m]	3: ufo:disassembly/white_dwarf_cell_beaco, ufo:white_dwarf_cell_beaco (+1)
+item	ufo:white_dwarf_storage_component_250m	White Dwarf 250M Storage Component		recipe crafting_shapeless×1 [ufo:white_dwarf_storage_component_250m]	3: ufo:disassembly/white_dwarf_cell_nexus, ufo:white_dwarf_cell_nexus (+1)
+item	ufo:white_dwarf_storage_component_40m	White Dwarf 40M Storage Component		recipe crafting_shapeless×1 [ufo:white_dwarf_storage_component_40m]	3: ufo:disassembly/white_dwarf_cell_echo, ufo:white_dwarf_cell_echo (+1)
+item	ufo:white_dwarf_storage_component_750m	White Dwarf 750M Storage Component		recipe crafting_shapeless×1 [ufo:white_dwarf_storage_component_750m]	3: ufo:disassembly/white_dwarf_cell_core, ufo:white_dwarf_cell_core (+1)
+item	ufo:white_dwarf_storage_component_infinity	White Dwarf Infinity Storage Component		recipe crafting_shapeless×1 [ufo:white_dwarf_storage_component_infinity]	2: ufo:disassembly/white_dwarf_cell_singularity, ufo:white_dwarf_cell_singularity

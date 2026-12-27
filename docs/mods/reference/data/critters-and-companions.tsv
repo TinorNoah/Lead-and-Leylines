@@ -1,0 +1,58 @@
+kind	id	name	stats	obtain	used_in
+entity	crittersandcompanions:dragonfly	Dragonfly	ambient, health 4, damage 2	spawns in 21 biomes: ars_elemental:cascading_forest, biomeswevegone:bayou, biomeswevegone:cypress_swamplands (+18)	loot crittersandcompanions:entities/dragonfly
+entity	crittersandcompanions:dumbo_octopus	Dumbo Octopus	water_ambient, health 14	spawns in 5 biomes: minecraft:deep_lukewarm_ocean, minecraft:deep_ocean, minecraft:lukewarm_ocean (+2)
+entity	crittersandcompanions:ferret	Ferret	creature, health 16, damage 3	spawns in 83 biomes: ars_elemental:blazing_forest, ars_elemental:cascading_forest, ars_elemental:flashing_forest (+80)
+entity	crittersandcompanions:jumping_spider	Jumping Spider	ambient, health 14, damage 8	spawns in 72 biomes: ars_elemental:blazing_forest, ars_elemental:cascading_forest, ars_elemental:flashing_forest (+69)	loot crittersandcompanions:entities/jumping_spider
+entity	crittersandcompanions:koi_fish	Koi Fish	water_ambient, health 8	spawns in 6 biomes: minecraft:frozen_river, minecraft:river, regions_unexplored:cold_river (+3)	loot crittersandcompanions:entities/koi_fish
+entity	crittersandcompanions:ladybug	Ladybug	ambient, health 8	spawns in 70 biomes: ars_elemental:blazing_forest, ars_elemental:cascading_forest, ars_elemental:flashing_forest (+67)
+entity	crittersandcompanions:leaf_insect	Leaf Insect	ambient, health 6	spawns in 72 biomes: ars_elemental:blazing_forest, ars_elemental:cascading_forest, ars_elemental:flashing_forest (+69)
+entity	crittersandcompanions:otter	Otter	water_creature, health 16, damage 3	spawns in 6 biomes: minecraft:frozen_river, minecraft:river, regions_unexplored:cold_river (+3)
+entity	crittersandcompanions:red_panda	Red Panda	creature, health 18	spawns in 16 biomes: ars_elemental:flourishing_forest, biomeswevegone:crag_gardens, biomeswevegone:fragment_jungle (+13)
+entity	crittersandcompanions:roly_poly	Roly-Poly	ambient, health 16	spawns in 71 biomes: ars_elemental:blazing_forest, ars_elemental:cascading_forest, ars_elemental:flashing_forest (+68)
+entity	crittersandcompanions:sea_bunny	Sea Bunny	water_ambient, health 8	spawns in 5 biomes: minecraft:deep_lukewarm_ocean, minecraft:deep_ocean, minecraft:lukewarm_ocean (+2)
+entity	crittersandcompanions:shima_enaga	Shima Enaga	creature, health 10	spawns in 34 biomes: biomeswevegone:eroded_borealis, biomeswevegone:howling_peaks, minecraft:frozen_peaks (+31)	loot crittersandcompanions:entities/shima_enaga
+entity	crittersandcompanions:snail	Snail	ambient, health 16	spawns in 71 biomes: ars_elemental:blazing_forest, ars_elemental:cascading_forest, ars_elemental:flashing_forest (+68)
+entity	crittersandcompanions:stag_beetle	Stag Beetle	ambient, health 10, damage 4	spawns in 57 biomes: ars_elemental:blazing_forest, ars_elemental:cascading_forest, ars_elemental:flashing_forest (+54)
+entity	crittersandcompanions:stick_bug	Stick Bug	ambient, health 6	spawns in 57 biomes: ars_elemental:blazing_forest, ars_elemental:cascading_forest, ars_elemental:flashing_forest (+54)
+entity	crittersandcompanions:weevil	Acorn Weevil	ambient, health 8	spawns in 57 biomes: ars_elemental:blazing_forest, ars_elemental:cascading_forest, ars_elemental:flashing_forest (+54)
+entity-other	crittersandcompanions:grappling_hook	Grappling Hook	misc
+entity-other	crittersandcompanions:mud_ball	entity.crittersandcompanions.mud_ball	misc
+item	crittersandcompanions:acorn	Acorn	nutrition 1, saturation 0.2		1: crittersandcompanions:acorn_hat
+item	crittersandcompanions:acorn_hat	Acorn Hat	durability 55, armor +1 head, armor_toughness +0 head, max_health +4 head, epicfight_poise:poise +4 head	recipe crafting_shaped×1 [crittersandcompanions:acorn_hat]
+item	crittersandcompanions:clam	Clam			1: crittersandcompanions:bone_meal_from_clam
+item	crittersandcompanions:diamond_dragonfly_armor	Diamond Dragonfly Armor	armor +8 body, armor_toughness +2 body	recipe crafting_shaped×1 [crittersandcompanions:diamond_dragonfly_armor]	1: crittersandcompanions:netherite_dragonfly_armor_smithing
+item	crittersandcompanions:dragonfly_spawn_egg	Dragonfly Spawn Egg
+item	crittersandcompanions:dragonfly_wing	Dragonfly Wing		mined crittersandcompanions:silk_cocoon; loot crittersandcompanions:entities/dragonfly
+item	crittersandcompanions:dumbo_octopus_bucket	Bucket of Dumbo Octopus
+item	crittersandcompanions:dumbo_octopus_spawn_egg	Dumbo Octopus Spawn Egg
+item	crittersandcompanions:ferret_spawn_egg	Ferret Spawn Egg
+item	crittersandcompanions:gold_dragonfly_armor	Gold Dragonfly Armor	armor +5 body, armor_toughness +0 body	recipe crafting_shaped×1 [crittersandcompanions:gold_dragonfly_armor]
+item	crittersandcompanions:grappling_hook	Grappling Hook	durability 256	recipe crafting_shaped×1 [crittersandcompanions:grappling_hook]
+item	crittersandcompanions:iron_dragonfly_armor	Iron Dragonfly Armor	armor +6 body, armor_toughness +0 body	recipe crafting_shaped×1 [crittersandcompanions:iron_dragonfly_armor]
+item	crittersandcompanions:jumping_spider_spawn_egg	Jumping Spider Spawn Egg
+item	crittersandcompanions:koi_fish	Koi Fish	nutrition 1, saturation 0.2	loot crittersandcompanions:entities/koi_fish, dungeons_arise:chests/illager_corsair/illager_corsair_supply, dungeons_arise:chests/illager_galley/illager_galley_supply (+6)
+item	crittersandcompanions:koi_fish_bucket	Bucket of Koi Fish
+item	crittersandcompanions:koi_fish_spawn_egg	Koi Fish Spawn Egg
+item	crittersandcompanions:ladybug_spawn_egg	Ladybug Spawn Egg
+item	crittersandcompanions:leaf_insect_spawn_egg	Leaf Insect Spawn Egg
+item	crittersandcompanions:netherite_dragonfly_armor	Netherite Dragonfly Armor	armor +16 body, armor_toughness +3 body	recipe smithing_transform×1 [crittersandcompanions:netherite_dragonfly_armor_smithing]
+item	crittersandcompanions:otter_spawn_egg	Otter Spawn Egg
+item	crittersandcompanions:pearl	Pearl			4: crittersandcompanions:ender_pearl_from_pearl, crittersandcompanions:pearl_necklace_1 (+2)
+item	crittersandcompanions:pearl_necklace_1	Pearl Necklace 1		recipe crafting_shaped×1 [crittersandcompanions:pearl_necklace_1]	1: crittersandcompanions:pearl_necklace_2
+item	crittersandcompanions:pearl_necklace_2	Pearl Necklace 2		recipe crafting_shapeless×1 [crittersandcompanions:pearl_necklace_2]	1: crittersandcompanions:pearl_necklace_3
+item	crittersandcompanions:pearl_necklace_3	Pearl Necklace 3		recipe crafting_shapeless×1 [crittersandcompanions:pearl_necklace_3]
+item	crittersandcompanions:red_panda_spawn_egg	Red Panda Spawn Egg
+item	crittersandcompanions:roly_poly_spawn_egg	Roly-Poly Spawn Egg
+item	crittersandcompanions:sea_bunny_bucket	Bucket of Sea Bunny
+item	crittersandcompanions:sea_bunny_slime_block	Sea Bunny Slime Block		recipe crafting_shaped×1 [crittersandcompanions:sea_bunny_slime_block]; mined crittersandcompanions:sea_bunny_slime_block
+item	crittersandcompanions:sea_bunny_slime_bottle	Sea Bunny Slime Bottle			2: crittersandcompanions:sea_bunny_slime_block, crittersandcompanions:slime_ball_from_sea_bunny_slime_bottle
+item	crittersandcompanions:sea_bunny_spawn_egg	Sea Bunny Spawn Egg
+item	crittersandcompanions:shima_enaga_spawn_egg	Shima Enaga Spawn Egg
+item	crittersandcompanions:silk	Silk		mined crittersandcompanions:silk_cocoon; loot crittersandcompanions:entities/jumping_spider	3: crittersandcompanions:grappling_hook, crittersandcompanions:silk_lead (+1)
+item	crittersandcompanions:silk_cocoon	Silk Cocoon		mined crittersandcompanions:silk_cocoon
+item	crittersandcompanions:silk_lead	Silk Lead		recipe crafting_shaped×1 [crittersandcompanions:silk_lead]
+item	crittersandcompanions:snail_slime_bottle	Snail Slime Bottle			1: crittersandcompanions:slime_ball_from_snail_slime_bottle
+item	crittersandcompanions:snail_spawn_egg	Snail Spawn Egg
+item	crittersandcompanions:stag_beetle_spawn_egg	Stag Beetle Spawn Egg
+item	crittersandcompanions:stick_bug_spawn_egg	Stick Bug Spawn Egg
+item	crittersandcompanions:weevil_spawn_egg	Acorn Weevil Spawn Egg

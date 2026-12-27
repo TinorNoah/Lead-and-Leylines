@@ -1,0 +1,4 @@
+kind	id	name	stats	obtain	used_in
+item	schematicenergistics:cannon_interface	Cannon Interface		recipe crafting_shaped×1, crafting_shapeless×1 [schematicenergistics:cannon_interface (+1)]; mined schematicenergistics:cannon_interface	2: schematicenergistics:cannon_interface_terminal, schematicenergistics:cannon_interface_to_part
+item	schematicenergistics:cannon_interface_part	Cannon Interface Panel		recipe crafting_shapeless×1 [schematicenergistics:cannon_interface_to_part]	1: schematicenergistics:part_to_cannon_interface
+item	schematicenergistics:cannon_interface_terminal	Cannon Interface Terminal		recipe crafting_shapeless×1 [schematicenergistics:cannon_interface_terminal]

@@ -1,0 +1,5 @@
+kind	id	name	stats	obtain	used_in
+entity	twilight_endgame:ruler_of_the_land	Ruler Of The Land	monster, health 500, armor 2
+item	twilight_endgame:ruler_of_the_land_spawn_egg	Ruler Of The Land Spawn Egg
+item	twilight_endgame:ruler_of_the_land_sword	Ruler Of The Land	attack_damage +11 mainhand, attack_speed -2.4 mainhand, epicfight_poise:poise_damage +110 mainhand, epicfight_poise:stance_damage +6 mainhand
+item	twilight_endgame:ruler_trophy	Ruler Trophy			2: lead_leylines:fracture_seal_emerald, lead_leylines:keystone_2_verdant

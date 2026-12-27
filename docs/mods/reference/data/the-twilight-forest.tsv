@@ -1,0 +1,942 @@
+kind	id	name	stats	obtain	used_in
+biome	twilightforest:clearing	Twilight Clearing	temperature 0.8	in twilightforest:twilight_forest	54 spawn rows
+biome	twilightforest:dark_forest	Dark Forest	temperature 0.7	in twilightforest:twilight_forest	58 spawn rows
+biome	twilightforest:dark_forest_center	Dark Forest Center	temperature 0.5	in twilightforest:twilight_forest	45 spawn rows
+biome	twilightforest:dense_forest	Dense Forest	temperature 0.7	in twilightforest:twilight_forest	54 spawn rows
+biome	twilightforest:dense_mushroom_forest	Dense Mushroom Forest	temperature 0.8	in twilightforest:twilight_forest	54 spawn rows
+biome	twilightforest:enchanted_forest	Enchanted Forest	temperature 0.5	in twilightforest:twilight_forest	54 spawn rows
+biome	twilightforest:final_plateau	Final Plateau	temperature 1	in twilightforest:twilight_forest	46 spawn rows
+biome	twilightforest:fire_swamp	Fire Swamp	temperature 1	in twilightforest:twilight_forest	45 spawn rows
+biome	twilightforest:firefly_forest	Firefly Forest	temperature 0.5	in twilightforest:twilight_forest	54 spawn rows
+biome	twilightforest:forest	Twilight Forest	temperature 0.5	in twilightforest:twilight_forest	54 spawn rows
+biome	twilightforest:glacier	Twilight Glacier	temperature 0.08	in twilightforest:twilight_forest	46 spawn rows
+biome	twilightforest:highlands	Twilight Highlands	temperature 0.4	in twilightforest:twilight_forest	54 spawn rows
+biome	twilightforest:highlands_underground	Troll Caves	temperature 0.35	in twilightforest:twilight_forest	60 spawn rows
+biome	twilightforest:lake	Twilight Lake	temperature 0.66	in twilightforest:twilight_forest	54 spawn rows
+biome	twilightforest:mushroom_forest	Mushroom Forest	temperature 0.8	in twilightforest:twilight_forest	54 spawn rows
+biome	twilightforest:oak_savannah	Oak Savanna	temperature 0.9	in twilightforest:twilight_forest	54 spawn rows
+biome	twilightforest:snowy_forest	Snowy Forest	temperature 0.09	in twilightforest:twilight_forest	47 spawn rows
+biome	twilightforest:spooky_forest	Spooky Forest	temperature 0.5	in twilightforest:twilight_forest	51 spawn rows
+biome	twilightforest:stream	Twilight Stream	temperature 0.5	in twilightforest:twilight_forest	54 spawn rows
+biome	twilightforest:swamp	Twilight Swamp	temperature 0.8	in twilightforest:twilight_forest	48 spawn rows
+biome	twilightforest:thornlands	Thornlands	temperature 0.3	in twilightforest:twilight_forest	45 spawn rows
+biome	twilightforest:underground	Underground	temperature 0.7	in twilightforest:twilight_forest	60 spawn rows
+block	twilightforest:alpha_yeti_wall_trophy	Alpha Yeti Trophy	hardness 0
+block	twilightforest:antibuilt_block	Antibuilt Block	hardness 0.3
+block	twilightforest:beanstalk_grower	block.twilightforest.beanstalk_grower	hardness -1
+block	twilightforest:built_block	Built Block	hardness 50
+block	twilightforest:canopy_wall_hanging_sign	Canopy Hanging Sign	hardness 1
+block	twilightforest:canopy_wall_sign	Canopy Sign	hardness 1
+block	twilightforest:creeper_wall_skull_candle	Creeper Wall Skull Candle	hardness 1
+block	twilightforest:dark_wall_hanging_sign	Darkwood Hanging Sign	hardness 1
+block	twilightforest:dark_wall_sign	Darkwood Sign	hardness 1
+block	twilightforest:fake_diamond	Diamond Block	hardness 50
+block	twilightforest:fake_gold	Gold Block	hardness 50
+block	twilightforest:hardened_dark_leaves	Thick Darkwood Leaves	hardness 2
+block	twilightforest:hollow_acacia_log_climbable	Hollow Acacia Log	hardness 2
+block	twilightforest:hollow_acacia_log_horizontal	Hollow Acacia Log	hardness 2
+block	twilightforest:hollow_acacia_log_vertical	Hollow Acacia Log	hardness 2
+block	twilightforest:hollow_birch_log_climbable	Hollow Birch Log	hardness 2
+block	twilightforest:hollow_birch_log_horizontal	Hollow Birch Log	hardness 2
+block	twilightforest:hollow_birch_log_vertical	Hollow Birch Log	hardness 2
+block	twilightforest:hollow_canopy_log_climbable	Hollow Canopy Tree Log	hardness 2
+block	twilightforest:hollow_canopy_log_horizontal	Hollow Canopy Tree Log	hardness 2
+block	twilightforest:hollow_canopy_log_vertical	Hollow Canopy Tree Log	hardness 2
+block	twilightforest:hollow_cherry_log_climbable	Hollow Cherry Log	hardness 2
+block	twilightforest:hollow_cherry_log_horizontal	Hollow Cherry Log	hardness 2
+block	twilightforest:hollow_cherry_log_vertical	Hollow Cherry Log	hardness 2
+block	twilightforest:hollow_crimson_stem_climbable	Hollow Crimson Stem	hardness 2
+block	twilightforest:hollow_crimson_stem_horizontal	Hollow Crimson Stem	hardness 2
+block	twilightforest:hollow_crimson_stem_vertical	Hollow Crimson Stem	hardness 2
+block	twilightforest:hollow_dark_log_climbable	Hollow Darkwood Log	hardness 2
+block	twilightforest:hollow_dark_log_horizontal	Hollow Darkwood Log	hardness 2
+block	twilightforest:hollow_dark_log_vertical	Hollow Darkwood Log	hardness 2
+block	twilightforest:hollow_dark_oak_log_climbable	Hollow Dark Oak Log	hardness 2
+block	twilightforest:hollow_dark_oak_log_horizontal	Hollow Dark Oak Log	hardness 2
+block	twilightforest:hollow_dark_oak_log_vertical	Hollow Dark Oak Log	hardness 2
+block	twilightforest:hollow_jungle_log_climbable	Hollow Jungle Log	hardness 2
+block	twilightforest:hollow_jungle_log_horizontal	Hollow Jungle Log	hardness 2
+block	twilightforest:hollow_jungle_log_vertical	Hollow Jungle Log	hardness 2
+block	twilightforest:hollow_mangrove_log_climbable	Hollow Mangrove Log	hardness 2
+block	twilightforest:hollow_mangrove_log_horizontal	Hollow Mangrove Log	hardness 2
+block	twilightforest:hollow_mangrove_log_vertical	Hollow Mangrove Log	hardness 2
+block	twilightforest:hollow_mining_log_climbable	Hollow Minewood Log	hardness 2
+block	twilightforest:hollow_mining_log_horizontal	Hollow Minewood Log	hardness 2
+block	twilightforest:hollow_mining_log_vertical	Hollow Minewood Log	hardness 2
+block	twilightforest:hollow_oak_log_climbable	Hollow Oak Log	hardness 2
+block	twilightforest:hollow_oak_log_horizontal	Hollow Oak Log	hardness 2
+block	twilightforest:hollow_oak_log_vertical	Hollow Oak Log	hardness 2
+block	twilightforest:hollow_sorting_log_climbable	Hollow Sortingwood Log	hardness 2
+block	twilightforest:hollow_sorting_log_horizontal	Hollow Sortingwood Log	hardness 2
+block	twilightforest:hollow_sorting_log_vertical	Hollow Sortingwood Log	hardness 2
+block	twilightforest:hollow_spruce_log_climbable	Hollow Spruce Log	hardness 2
+block	twilightforest:hollow_spruce_log_horizontal	Hollow Spruce Log	hardness 2
+block	twilightforest:hollow_spruce_log_vertical	Hollow Spruce Log	hardness 2
+block	twilightforest:hollow_time_log_climbable	Hollow Timewood Log	hardness 2
+block	twilightforest:hollow_time_log_horizontal	Hollow Timewood Log	hardness 2
+block	twilightforest:hollow_time_log_vertical	Hollow Timewood Log	hardness 2
+block	twilightforest:hollow_transformation_log_climbable	Hollow Transwood Log	hardness 2
+block	twilightforest:hollow_transformation_log_horizontal	Hollow Transwood Log	hardness 2
+block	twilightforest:hollow_transformation_log_vertical	Hollow Transwood Log	hardness 2
+block	twilightforest:hollow_twilight_oak_log_climbable	Hollow Twilight Oak Log	hardness 2
+block	twilightforest:hollow_twilight_oak_log_horizontal	Hollow Twilight Oak Log	hardness 2
+block	twilightforest:hollow_twilight_oak_log_vertical	Hollow Twilight Oak Log	hardness 2
+block	twilightforest:hollow_vangrove_log_climbable	Hollow Mangrove Log	hardness 2
+block	twilightforest:hollow_vangrove_log_horizontal	Hollow Mangrove Log	hardness 2
+block	twilightforest:hollow_vangrove_log_vertical	Hollow Mangrove Log	hardness 2
+block	twilightforest:hollow_warped_stem_climbable	Hollow Warped Stem	hardness 2
+block	twilightforest:hollow_warped_stem_horizontal	Hollow Warped Stem	hardness 2
+block	twilightforest:hollow_warped_stem_vertical	Hollow Warped Stem	hardness 2
+block	twilightforest:hydra_wall_trophy	Hydra Trophy	hardness 0
+block	twilightforest:knight_phantom_wall_trophy	Knight Phantom Trophy	hardness 0
+block	twilightforest:lich_wall_trophy	Twilight Lich Trophy	hardness 0
+block	twilightforest:mangrove_wall_hanging_sign	Mangrove Hanging Sign	hardness 1
+block	twilightforest:mangrove_wall_sign	Mangrove Sign	hardness 1
+block	twilightforest:mining_wall_hanging_sign	Minewood Hanging Sign	hardness 1
+block	twilightforest:mining_wall_sign	Minewood Sign	hardness 1
+block	twilightforest:minoshroom_wall_trophy	Minoshroom Trophy	hardness 0
+block	twilightforest:naga_wall_trophy	Naga Trophy	hardness 0
+block	twilightforest:ominous_black_candle	Ominous Black Candle	hardness 0.1
+block	twilightforest:ominous_blue_candle	Ominous Blue Candle	hardness 0.1
+block	twilightforest:ominous_brown_candle	Ominous Brown Candle	hardness 0.1
+block	twilightforest:ominous_candle	Ominous Candle	hardness 0.1
+block	twilightforest:ominous_cyan_candle	Ominous Cyan Candle	hardness 0.1
+block	twilightforest:ominous_fire	Ominous Fire	hardness 0
+block	twilightforest:ominous_gray_candle	Ominous Gray Candle	hardness 0.1
+block	twilightforest:ominous_green_candle	Ominous Green Candle	hardness 0.1
+block	twilightforest:ominous_light_blue_candle	Ominous Light Blue Candle	hardness 0.1
+block	twilightforest:ominous_light_gray_candle	Ominous Light Gray Candle	hardness 0.1
+block	twilightforest:ominous_lime_candle	Ominous Lime Candle	hardness 0.1
+block	twilightforest:ominous_magenta_candle	Ominous Magenta Candle	hardness 0.1
+block	twilightforest:ominous_orange_candle	Ominous Orange Candle	hardness 0.1
+block	twilightforest:ominous_pink_candle	Ominous Pink Candle	hardness 0.1
+block	twilightforest:ominous_purple_candle	Ominous Purple Candle	hardness 0.1
+block	twilightforest:ominous_red_candle	Ominous Red Candle	hardness 0.1
+block	twilightforest:ominous_white_candle	Ominous White Candle	hardness 0.1
+block	twilightforest:ominous_yellow_candle	Ominous Yellow Candle	hardness 0.1
+block	twilightforest:piglin_wall_skull_candle	Piglin Wall Skull Candle	hardness 1
+block	twilightforest:player_wall_skull_candle	Player Wall Skull Candle	hardness 1
+block	twilightforest:potted_canopy_sapling	Potted Canopy Tree Sapling	hardness 0
+block	twilightforest:potted_darkwood_sapling	Potted Darkwood Sapling	hardness 0
+block	twilightforest:potted_dead_thorn	Potted Burnt Thorn	hardness 0
+block	twilightforest:potted_fiddlehead	Potted Fiddlehead	hardness 0
+block	twilightforest:potted_green_thorn	Potted Green Thorn	hardness 0
+block	twilightforest:potted_hollow_oak_sapling	Potted Robust Twilight Oak Sapling	hardness 0
+block	twilightforest:potted_mangrove_sapling	Potted Mangrove Sapling	hardness 0
+block	twilightforest:potted_mayapple	Potted Mayapple	hardness 0
+block	twilightforest:potted_mining_sapling	Potted Miner's Tree Sapling	hardness 0
+block	twilightforest:potted_mushgloom	Potted Mushgloom	hardness 0
+block	twilightforest:potted_rainbow_oak_sapling	Potted Rainbow Oak Sapling	hardness 0
+block	twilightforest:potted_sorting_sapling	Potted Sorting Tree Sapling	hardness 0
+block	twilightforest:potted_thorn	Potted Thorn	hardness 0
+block	twilightforest:potted_time_sapling	Potted Tree of Time Sapling	hardness 0
+block	twilightforest:potted_transformation_sapling	Potted Tree of Transformation Sapling	hardness 0
+block	twilightforest:potted_twilight_oak_sapling	Potted Sickly Twilight Oak Sapling	hardness 0
+block	twilightforest:quest_ram_wall_trophy	Questing Ram Trophy	hardness 0
+block	twilightforest:reactor_debris	Reactor Debris	hardness 0.3
+block	twilightforest:skeleton_wall_skull_candle	Skeleton Wall Skull Candle	hardness 1
+block	twilightforest:snow_queen_wall_trophy	Snow Queen Trophy	hardness 0
+block	twilightforest:sorting_wall_hanging_sign	Sortingwood Hanging Sign	hardness 1
+block	twilightforest:sorting_wall_sign	Sortingwood Sign	hardness 1
+block	twilightforest:time_wall_hanging_sign	Timewood Hanging Sign	hardness 1
+block	twilightforest:time_wall_sign	Timewood Sign	hardness 1
+block	twilightforest:transformation_wall_hanging_sign	Transwood Hanging Sign	hardness 1
+block	twilightforest:transformation_wall_sign	Transwood Sign	hardness 1
+block	twilightforest:twilight_oak_wall_hanging_sign	Twilight Oak Hanging Sign	hardness 1
+block	twilightforest:twilight_portal	Twilight Forest Portal	hardness -1
+block	twilightforest:twilight_wall_sign	Twilight Oak Sign	hardness 3
+block	twilightforest:unbreakable_vanishing_block	Vanishing Block	hardness -1
+block	twilightforest:ur_ghast_wall_trophy	Ur-Ghast Trophy	hardness 0
+block	twilightforest:wither_skeleton_wall_skull_candle	Wither Skeleton Wall Skull Candle	hardness 1
+block	twilightforest:zombie_wall_skull_candle	Zombie Wall Skull Candle	hardness 1
+dimension	twilightforest:twilight_forest	Twilight Forest	NoiseBasedChunkGenerator (dd3b9e3)     preset     = none     noise      = twilightforest:twilight_noise_gen     features   = minecraft(107), twilightforest(531), apotheosis(132), netherite_tweaks_luna(176)	22 biomes
+effect	twilightforest:frosted	Frosted
+enchantment	twilightforest:chill_aura	Chill Aura	max level 3	on #minecraft:enchantable/armor
+enchantment	twilightforest:destruction	Destruction	max level 3	on #twilightforest:enchantable/block_and_chain
+enchantment	twilightforest:fire_react	Fire React	max level 3	on #minecraft:enchantable/armor
+enchantment	twilightforest:renewal	Renewal	max level 1	on #twilightforest:scepters
+entity	twilightforest:adherent	Adherent	monster, health 20, damage 2		loot twilightforest:entities/adherent
+entity	twilightforest:alpha_yeti	Alpha Yeti	monster, health 200, damage 1		loot twilightforest:entities/alpha_yeti
+entity	twilightforest:armored_giant	Armored Giant	monster, health 80, damage 2		loot twilightforest:entities/armored_giant
+entity	twilightforest:bighorn_sheep	Bighorn Sheep	creature, health 8	spawns in 11 biomes: twilightforest:clearing, twilightforest:dense_forest, twilightforest:dense_mushroom_forest (+8); placed in tf_dnv:twilight_village/road_2	loot twilightforest:entities/bighorn_sheep
+entity	twilightforest:blockchain_goblin	Block and Chain Goblin	monster, health 20, damage 8, armor 11		loot twilightforest:entities/blockchain_goblin
+entity	twilightforest:boar	Boar	creature, health 10	spawns in 11 biomes: twilightforest:clearing, twilightforest:dense_forest, twilightforest:dense_mushroom_forest (+8); placed in tf_dnv:twilight_village/road_2	loot twilightforest:entities/boar
+entity	twilightforest:carminite_broodling	Carminite Broodling	monster, health 7, damage 4		loot twilightforest:entities/carminite_broodling
+entity	twilightforest:carminite_ghastguard	Carminite Ghastguard	monster, health 30		loot twilightforest:entities/carminite_ghastguard
+entity	twilightforest:carminite_ghastling	Carminite Ghastling	monster, health 10		loot twilightforest:entities/carminite_ghastling
+entity	twilightforest:carminite_golem	Carminite Golem	monster, health 40, damage 9, armor 2		loot twilightforest:entities/carminite_golem
+entity	twilightforest:death_tome	Death Tome	monster, health 20, damage 4	placed in compatstructures/compats/twilightforest:enchant_forest, compatstructures/compats/twilightforest:tree_tw	loot twilightforest:entities/death_tome
+entity	twilightforest:deer	Deer	creature, health 10	spawns in 11 biomes: twilightforest:clearing, twilightforest:dense_forest, twilightforest:dense_mushroom_forest (+8)	loot twilightforest:entities/deer
+entity	twilightforest:dwarf_rabbit	Dwarf Rabbit	creature, health 3	spawns in 11 biomes: twilightforest:clearing, twilightforest:dense_forest, twilightforest:dense_mushroom_forest (+8)	loot twilightforest:entities/dwarf_rabbit
+entity	twilightforest:fire_beetle	Fire Beetle	monster, health 25, damage 4		loot twilightforest:entities/fire_beetle
+entity	twilightforest:giant_miner	Giant Miner	monster, health 80, damage 2		loot twilightforest:entities/giant_miner
+entity	twilightforest:harbinger_cube	Harbinger Cube	monster, health 40, damage 2		loot twilightforest:entities/harbinger_cube
+entity	twilightforest:hedge_spider	Hedge Spider	monster, health 16, damage 2	placed in tf_dnv:dungeon_hedge/hall_3	loot twilightforest:entities/hedge_spider
+entity	twilightforest:helmet_crab	Helmet Crab	monster, health 13, damage 3, armor 6		loot twilightforest:entities/helmet_crab
+entity	twilightforest:hostile_wolf	Hostile Wolf	monster, health 20, damage 2		loot twilightforest:entities/hostile_wolf
+entity	twilightforest:hydra	Hydra	monster, health 360		loot twilightforest:entities/hydra
+entity	twilightforest:ice_crystal	Ice Crystal	monster, health 10, damage 5		loot twilightforest:entities/ice_crystal
+entity	twilightforest:king_spider	King Spider	monster, health 30, damage 6	spawns in 1 biomes: twilightforest:dark_forest	loot twilightforest:entities/king_spider
+entity	twilightforest:knight_phantom	Knight Phantom	monster, health 35, damage 1		loot twilightforest:entities/knight_phantom
+entity	twilightforest:kobold	Kobold	monster, health 13, damage 4	spawns in 3 biomes: twilightforest:dark_forest, twilightforest:highlands_underground, twilightforest:underground	loot twilightforest:entities/kobold
+entity	twilightforest:lich	Twilight Lich	monster, health 100, damage 3		loot twilightforest:entities/lich
+entity	twilightforest:lich_minion	Lich Minion	monster, health 20, damage 3, armor 2		loot twilightforest:entities/lich_minion
+entity	twilightforest:lower_goblin_knight	Lower Goblin Knight	monster, health 20, damage 4		loot twilightforest:entities/lower_goblin_knight
+entity	twilightforest:loyal_zombie	Loyal Zombie	monster, health 40, armor 3		loot twilightforest:entities/loyal_zombie
+entity	twilightforest:maze_slime	Maze Slime	monster, health 20, damage 2		loot twilightforest:entities/maze_slime
+entity	twilightforest:minoshroom	Minoshroom	monster, health 120, damage 2		loot twilightforest:entities/minoshroom
+entity	twilightforest:minotaur	Minotaur	monster, health 30, damage 2	placed in tf_dnv:dungeon_hedge/room_1	loot twilightforest:entities/minotaur
+entity	twilightforest:mist_wolf	Mist Wolf	monster, health 30, damage 6	spawns in 1 biomes: twilightforest:dark_forest	loot twilightforest:entities/mist_wolf
+entity	twilightforest:mosquito_swarm	Mosquito Swarm	monster, health 12, damage 3	spawns in 1 biomes: twilightforest:swamp	loot twilightforest:entities/mosquito_swarm
+entity	twilightforest:naga	Naga	monster, health 120, damage 5		loot twilightforest:entities/naga
+entity	twilightforest:penguin	Penguin	creature, health 10	spawns in 1 biomes: twilightforest:glacier	loot twilightforest:entities/penguin
+entity	twilightforest:pinch_beetle	Pinch Beetle	monster, health 40, damage 4, armor 2		loot twilightforest:entities/pinch_beetle
+entity	twilightforest:plateau_boss	entity.twilightforest.plateau_boss	monster, health 20, damage 2		loot twilightforest:entities/plateau_boss
+entity	twilightforest:quest_ram	Questing Ram	creature, health 70		loot twilightforest:entities/quest_ram
+entity	twilightforest:raven	Raven	creature, health 10	spawns in 12 biomes: twilightforest:clearing, twilightforest:dense_forest, twilightforest:dense_mushroom_forest (+9)	loot twilightforest:entities/raven
+entity	twilightforest:redcap	Redcap	monster, health 20, damage 2		loot twilightforest:entities/redcap
+entity	twilightforest:redcap_sapper	Redcap Sapper	monster, health 30, damage 2, armor 2		loot twilightforest:entities/redcap_sapper
+entity	twilightforest:rising_zombie	Zombie	monster, health 20, damage 3, armor 2		loot twilightforest:entities/rising_zombie
+entity	twilightforest:roving_cube	Roving Cube	monster, health 10, damage 5		loot twilightforest:entities/roving_cube
+entity	twilightforest:skeleton_druid	Skeleton Druid	monster, health 20, damage 2	spawns in 2 biomes: twilightforest:dark_forest, twilightforest:spooky_forest; placed in compatstructures/compats/twilightforest:on_trees	loot twilightforest:entities/skeleton_druid
+entity	twilightforest:slime_beetle	Slime Beetle	monster, health 25, damage 4		loot twilightforest:entities/slime_beetle
+entity	twilightforest:snow_guardian	Snow Guardian	monster, health 10, damage 3		loot twilightforest:entities/snow_guardian
+entity	twilightforest:snow_queen	Snow Queen	monster, health 200, damage 7		loot twilightforest:entities/snow_queen
+entity	twilightforest:squirrel	Squirrel	creature, health 6	spawns in 11 biomes: twilightforest:clearing, twilightforest:dense_forest, twilightforest:dense_mushroom_forest (+8)	loot twilightforest:entities/squirrel
+entity	twilightforest:stable_ice_core	Stable Ice Core	monster, health 20, damage 3		loot twilightforest:entities/stable_ice_core
+entity	twilightforest:swarm_spider	Swarm Spider	monster, health 3, damage 1		loot twilightforest:entities/swarm_spider
+entity	twilightforest:tiny_bird	Tiny Bird	creature, health 4	spawns in 11 biomes: twilightforest:clearing, twilightforest:dense_forest, twilightforest:dense_mushroom_forest (+8)	loot twilightforest:entities/tiny_bird
+entity	twilightforest:towerwood_borer	Towerwood Borer	monster, health 15, damage 5		loot twilightforest:entities/towerwood_borer
+entity	twilightforest:troll	Troll	monster, health 30, damage 7		loot twilightforest:entities/troll
+entity	twilightforest:unstable_ice_core	Unstable Ice Core	monster, health 20, damage 3		loot twilightforest:entities/unstable_ice_core
+entity	twilightforest:upper_goblin_knight	Upper Goblin Knight	monster, health 30, damage 8		loot twilightforest:entities/upper_goblin_knight
+entity	twilightforest:ur_ghast	Ur-Ghast	monster, health 250		loot twilightforest:entities/ur_ghast
+entity	twilightforest:winter_wolf	Winter Wolf	monster, health 30, damage 6	spawns in 1 biomes: twilightforest:snowy_forest	loot twilightforest:entities/winter_wolf
+entity	twilightforest:wraith	Wraith	monster, health 20, damage 5		loot twilightforest:entities/wraith
+entity	twilightforest:yeti	Yeti	monster, health 20	spawns in 1 biomes: twilightforest:snowy_forest	loot twilightforest:entities/yeti
+entity-other	twilightforest:chain_block	Block and Chain	misc
+entity-other	twilightforest:charm_effect	Charm Effect	misc
+entity-other	twilightforest:cube_of_annihilation	Cube of Annihilation	misc
+entity-other	twilightforest:falling_ice	Falling Ice	misc
+entity-other	twilightforest:hydra_mortar	Hydra Mortar	misc
+entity-other	twilightforest:ice_arrow	Ice Arrow	misc
+entity-other	twilightforest:ice_snowball	Ice Snowball	misc
+entity-other	twilightforest:lich_bolt	Lich Bolt	misc
+entity-other	twilightforest:lich_bomb	Explosive Lich Bolt	misc
+entity-other	twilightforest:magic_painting	Magic Painting	misc
+entity-other	twilightforest:moonworm_shot	Moonworm	misc
+entity-other	twilightforest:nature_bolt	Nature Bolt	misc
+entity-other	twilightforest:protection_box	Progression Protection Box	misc
+entity-other	twilightforest:seeker_arrow	Seeker Arrow	misc
+entity-other	twilightforest:slider	Moving Slide Trap	misc
+entity-other	twilightforest:slime_blob	Slime Blob	misc
+entity-other	twilightforest:thrown_block	Thrown Block	misc
+entity-other	twilightforest:thrown_ice	Ice Bomb	misc
+entity-other	twilightforest:thrown_wep	Thrown Weapon	misc
+entity-other	twilightforest:tome_bolt	Death Tome Bolt	misc
+entity-other	twilightforest:wand_bolt	Twilight Scepter Bolt	misc
+item	twilightforest:acacia_banister	Acacia Banister		recipe crafting_shaped×1 [twilightforest:wood/acacia_banister]; mined twilightforest:acacia_banister
+item	twilightforest:acacia_drying_rack	Acacia Drying Rack		recipe crafting_shaped×1 [twilightforest:wood/acacia_drying_rack]; mined twilightforest:acacia_drying_rack
+item	twilightforest:alpha_yeti_banner_pattern	Banner Pattern		recipe crafting_shapeless×1 [twilightforest:alpha_yeti_banner_pattern]
+item	twilightforest:alpha_yeti_boss_spawner	Alpha Yeti Boss Spawner
+item	twilightforest:alpha_yeti_fur	Alpha Yeti Fur		recipe apotheosis:salvaging×1, ars_unification:cut×1, farmersdelight:cutting×1 [apothic_compats:salvaging/twilightforest/alpha_yeti_armor (+2)]; loot twilightforest:entities/alpha_yeti	5: twilight_spellbooks:yeti_brace, twilightforest:equipment/yeti_boots (+3)
+item	twilightforest:alpha_yeti_spawn_egg	Alpha Yeti Spawn Egg
+item	twilightforest:alpha_yeti_trophy	Alpha Yeti Trophy		mined twilightforest:alpha_yeti_trophy, twilightforest:alpha_yeti_wall_trophy; loot twilightforest:entities/alpha_yeti	3: ars_unification:cut/twilightdelight/cutting/alpha_yeti_trophy, twilightdelight:cutting/alpha_yeti_trophy (+1)
+item	twilightforest:antibuilder	Antibuilder
+item	twilightforest:arctic_boots	Arctic Boots	durability 130, armor +2 feet, armor_toughness +2 feet, epicfight_poise:poise +8 feet	recipe crafting_shaped×1 [twilightforest:equipment/arctic_boots]; loot twilightforest:aurora_room	1: apothic_compats:salvaging/twilightforest/arctic_fur_armor
+item	twilightforest:arctic_chestplate	Arctic Jacket	durability 160, armor +7 chest, armor_toughness +2 chest, epicfight:stamina -1.5 chest, epicfight_poise:poise +28 chest	recipe crafting_shaped×1 [twilightforest:equipment/arctic_chestplate]; loot twilightforest:aurora_room	1: apothic_compats:salvaging/twilightforest/arctic_fur_armor
+item	twilightforest:arctic_fur	Arctic Fur		recipe apotheosis:salvaging×1, crafting_shapeless×1 [apothic_compats:salvaging/twilightforest/arctic_fur_armor (+1)]; loot twilightforest:aurora_cache, twilightforest:aurora_room, twilightforest:entities/winter_wolf (+1)	6: twilightdelight:glacier_ice_tea, twilightforest:compressed_blocks/arctic_fur_block (+4)
+item	twilightforest:arctic_fur_block	Block of Arctic Fur		recipe crafting_shaped×1 [twilightforest:compressed_blocks/arctic_fur_block]; mined twilightforest:arctic_fur_block	1: twilightforest:compressed_blocks/reversed/arctic_fur_block
+item	twilightforest:arctic_helmet	Arctic Hood	durability 110, armor +2 head, armor_toughness +2 head, epicfight_poise:poise +8 head	recipe crafting_shaped×1 [twilightforest:equipment/arctic_helmet]; loot twilightforest:aurora_room	1: apothic_compats:salvaging/twilightforest/arctic_fur_armor
+item	twilightforest:arctic_leggings	Arctic Leggings	durability 150, armor +5 legs, armor_toughness +2 legs, epicfight:stamina -1.5 legs, epicfight_poise:poise +20 legs	recipe crafting_shaped×1 [twilightforest:equipment/arctic_leggings]; loot twilightforest:aurora_room	1: apothic_compats:salvaging/twilightforest/arctic_fur_armor
+item	twilightforest:armor_shard	Armor Shard		loot twilightforest:entities/blockchain_goblin, twilightforest:entities/helmet_crab, twilightforest:entities/lower_goblin_knight (+2)	1: twilightforest:material/armor_shard_cluster
+item	twilightforest:armor_shard_cluster	Armor Shard Cluster		recipe ars_unification:cut×2, crafting_shapeless×1, farmersdelight:cutting×2 [ars_unification:cut/twilightdelight/cutting/phantom_chestplate (+4)]	6: modulargolems:knightmetal_boots, modulargolems:knightmetal_chestplate (+4)
+item	twilightforest:armored_giant_spawn_egg	Armored Giant Spawn Egg
+item	twilightforest:aurora_block	Aurora Block		mined twilightforest:aurora_block; loot twilightforest:aurora_cache	6: twilightdelight:aurora_pie, twilightdelight:neapolitan/aurora_cake (+4)
+item	twilightforest:aurora_pillar	Aurora Pillar		recipe crafting_shaped×1 [twilightforest:aurora_pillar]; mined twilightforest:aurora_pillar
+item	twilightforest:aurora_slab	Aurora Slab		recipe crafting_shaped×1 [twilightforest:wood/aurora_slab_slab]; mined twilightforest:aurora_slab
+item	twilightforest:auroralized_glass	Auroralized Glass		mined twilightforest:auroralized_glass
+item	twilightforest:bamboo_banister	Bamboo Banister		recipe crafting_shaped×1 [twilightforest:wood/bamboo_banister]; mined twilightforest:bamboo_banister
+item	twilightforest:bamboo_drying_rack	Bamboo Drying Rack		recipe crafting_shaped×1 [twilightforest:wood/bamboo_drying_rack]; mined twilightforest:bamboo_drying_rack
+item	twilightforest:beanstalk_leaves	Beanstalk Leaves		mined twilightforest:beanstalk_leaves	1: create_shimmer:mixing/shimmer_from_glowing_berries
+item	twilightforest:beef_jerky	Beef Jerky	nutrition 6, saturation 14.2	recipe twilightforest:drying×1 [twilightforest:beef_jerky]; loot twilightforest:camp_drying_rack, twilightforest:camp_pot	2: ars_unification:crush/oritech/pulverizer/biobasic, not_enough_glyphs:glyph_feed
+item	twilightforest:berry_medley	Berry Medley	nutrition 5, saturation 6	recipe crafting_shapeless×1 [twilightforest:berry_medley]	2: ars_unification:crush/oritech/pulverizer/biobasic, not_enough_glyphs:glyph_feed
+item	twilightforest:bighorn_sheep_spawn_egg	Bighorn Sheep Spawn Egg
+item	twilightforest:birch_banister	Birch Banister		recipe crafting_shaped×1 [twilightforest:wood/birch_banister]; mined twilightforest:birch_banister
+item	twilightforest:birch_drying_rack	Birch Drying Rack		recipe crafting_shaped×1 [twilightforest:wood/birch_drying_rack]; mined twilightforest:birch_drying_rack; loot twilightforest:camp_tent
+item	twilightforest:blackberry	Blackberry	nutrition 1, saturation 0.8	mined twilightforest:blackberry_bush_berries	10: ars_unification:crush/oritech/pulverizer/biobasic, farmers_spell:alchemist_cooking/icebergcream (+8)
+item	twilightforest:blackberry_bush	Blackberry Bush		mined twilightforest:blackberry_bush
+item	twilightforest:blightberry	Blightberry	nutrition 1, saturation 0.8	mined twilightforest:blightberry_bush_berries	9: ars_unification:crush/oritech/pulverizer/biobasic, farmers_spell:alchemist_cooking/icebergcream (+7)
+item	twilightforest:blightberry_bush	Blightberry Bush		mined twilightforest:blightberry_bush
+item	twilightforest:block_and_chain	Block and Chain	durability 99, attack_damage +6 mainhand, attack_speed -3 mainhand	recipe crafting_shapeless×1 [twilightforest:equipment/block_and_chain]
+item	twilightforest:blockchain_goblin_spawn_egg	Block and Chain Goblin Spawn Egg
+item	twilightforest:blue_castle_door	Blue Castle Door		recipe crafting_shapeless×1 [create_shimmer:crafting/blue_castle_door]; mined twilightforest:blue_castle_door
+item	twilightforest:blue_castle_rune_brick	Blue Castle Rune Brick		mined twilightforest:blue_castle_rune_brick
+item	twilightforest:blue_force_field	Blue Force Field
+item	twilightforest:blueberry	Blueberry	nutrition 1, saturation 0.8	mined twilightforest:blueberry_bush_berries	10: ars_unification:crush/oritech/pulverizer/biobasic, farmers_spell:alchemist_cooking/icebergcream (+8)
+item	twilightforest:blueberry_bush	Blueberry Bush		mined twilightforest:blueberry_bush
+item	twilightforest:boar_spawn_egg	Boar Spawn Egg
+item	twilightforest:bold_castle_brick_pillar	Bold Castle Brick Pillar		recipe crafting_shaped×2, stonecutting×6 [twilightforest:castleblock/bold_castle_brick_pillar (+7)]; mined twilightforest:bold_castle_brick_pillar	5: twilightforest:castleblock/bold_castle_brick_stairs, twilightforest:castleblock/bold_castle_brick_tile (+3)
+item	twilightforest:bold_castle_brick_stairs	Bold Castle Brick Stairs		recipe crafting_shaped×1, stonecutting×7 [twilightforest:castleblock/bold_castle_brick_stairs (+7)]; mined twilightforest:bold_castle_brick_stairs
+item	twilightforest:bold_castle_brick_tile	Bold Castle Brick Tile		recipe crafting_shaped×1, stonecutting×6 [twilightforest:castleblock/bold_castle_brick_tile (+6)]; mined twilightforest:bold_castle_brick_tile	5: twilightforest:castleblock/bold_castle_brick_stairs, twilightforest:castleblock/bold_castle_pillar_from_tile (+3)
+item	twilightforest:bold_stone_pillar	Bold Stone Pillar		recipe stonecutting×1 [twilightforest:stonecutting/stone/bold_stone_pillar]; mined twilightforest:bold_stone_pillar
+item	twilightforest:borer_essence	Borer Essence		loot twilightforest:entities/towerwood_borer	5: twilightdelight:borer_tear_soup, twilightdelight:cooking/transformation_powder (+3)
+item	twilightforest:brazier	Brazier		mined twilightforest:brazier
+item	twilightforest:brittle_potion_flask	Brittle Potion Flask		loot twilightforest:chests/tower_library, twilightforest:chests/tower_potion, twilightforest:chests/tower_room
+item	twilightforest:brown_thorns	Thorns
+item	twilightforest:burnt_thorns	Burnt Thorns
+item	twilightforest:candelabra	Candelabra		recipe crafting_shaped×1 [twilightforest:candelabra]; mined twilightforest:candelabra
+item	twilightforest:canopy_banister	Canopy Banister		recipe crafting_shaped×1 [twilightforest:wood/canopy_banister]; mined twilightforest:canopy_banister
+item	twilightforest:canopy_boat	Canopy Boat		recipe crafting_shaped×1 [twilightforest:canopy_boat]	1: twilightforest:canopy_chest_boat
+item	twilightforest:canopy_bookshelf	Canopy Bookshelf		recipe crafting_shaped×1 [twilightforest:canopy_bookshelf]; mined twilightforest:canopy_bookshelf; loot twilightforest:chests/tower_library
+item	twilightforest:canopy_button	Canopy Button		recipe crafting_shapeless×1, create:cutting×1 [create:cutting/runtime_generated/compat/twilightforest/canopy_planks_to_canopy_button (+1)]; mined twilightforest:canopy_button
+item	twilightforest:canopy_chest	Canopy Chest		recipe crafting_shaped×1 [twilightforest:wood/canopy_chest]; mined twilightforest:canopy_chest	188: ae2:network/blocks/cell_workbench, ae2:tools/network_tool (+186)
+item	twilightforest:canopy_chest_boat	Canopy Boat with Chest		recipe crafting_shapeless×1 [twilightforest:canopy_chest_boat]
+item	twilightforest:canopy_door	Canopy Door		recipe crafting_shaped×1, create:cutting×1 [create:cutting/runtime_generated/compat/twilightforest/canopy_planks_to_canopy_door (+1)]; mined twilightforest:canopy_door	2: ars_unification:cut/fctf/canopy_door, fctf:canopy_door
+item	twilightforest:canopy_drying_rack	Canopy Drying Rack		recipe crafting_shaped×1 [twilightforest:wood/canopy_drying_rack]; mined twilightforest:canopy_drying_rack
+item	twilightforest:canopy_fence	Canopy Fence		recipe crafting_shaped×1, create:cutting×1 [create:cutting/runtime_generated/compat/twilightforest/canopy_planks_to_canopy_fence (+1)]; mined twilightforest:canopy_fence	4: alchemistry:dissolver/fences/wooden, ars_unification:cut/mekanism/sawing/fences (+2)
+item	twilightforest:canopy_fence_gate	Canopy Fence Gate		recipe crafting_shaped×1, create:cutting×1 [create:cutting/runtime_generated/compat/twilightforest/canopy_planks_to_canopy_fence_gate (+1)]; mined twilightforest:canopy_fence_gate	2: alchemistry:dissolver/fence_gates/wooden, createdieselgenerators:crushing/wood_chip_fence_gates
+item	twilightforest:canopy_hanging_sign	Canopy Hanging Sign		recipe crafting_shaped×1 [twilightforest:wood/canopy_hanging_sign]; mined twilightforest:canopy_hanging_sign, twilightforest:canopy_wall_hanging_sign	2: ars_unification:cut/fctf/canopy_hanging_sign, fctf:canopy_hanging_sign
+item	twilightforest:canopy_leaves	Canopy Tree Leaves		mined twilightforest:canopy_leaves; loot botanytrees:tree_drops/twilightforest/canopy	1: create_shimmer:mixing/shimmer_from_glowing_berries
+item	twilightforest:canopy_log	Canopy Tree Log		mined twilightforest:canopy_log; loot botanytrees:tree_drops/twilightforest/canopy	6: ars_unification:cut/fctf/canopy_log, create:cutting/runtime_generated/compat/twilightforest/canopy_log_to_stripped_canopy_log (+4)
+item	twilightforest:canopy_planks	Canopy Planks		recipe ars_unification:cut×3, crafting_shapeless×1, create:cutting×2, farmersdelight:cutting×4 [ars_unification:cut/fctf/canopy_door (+9)]; mined twilightforest:canopy_planks	23: create:cutting/runtime_generated/compat/twilightforest/canopy_planks_to_canopy_button, create:cutting/runtime_generated/compat/twilightforest/canopy_planks_to_canopy_door (+21)
+item	twilightforest:canopy_pressure_plate	Canopy Pressure Plate		recipe crafting_shaped×1, create:cutting×1 [create:cutting/runtime_generated/compat/twilightforest/canopy_planks_to_canopy_pressure_plate (+1)]; mined twilightforest:canopy_pressure_plate
+item	twilightforest:canopy_sapling	Canopy Tree Sapling		mined twilightforest:canopy_leaves, twilightforest:canopy_sapling (+1); loot botanytrees:tree_drops/twilightforest/canopy, twilightforest:fallen_trunk_loot, twilightforest:tree_cache	3: ars_unification:crush/oritech/pulverizer/biobasic, botanytrees:twilightforest/canopy (+1)
+item	twilightforest:canopy_sign	Canopy Sign		recipe crafting_shaped×1, create:cutting×1 [create:cutting/runtime_generated/compat/twilightforest/canopy_planks_to_canopy_sign (+1)]; mined twilightforest:canopy_sign, twilightforest:canopy_wall_sign	1: fctf:canopy_sign
+item	twilightforest:canopy_slab	Canopy Slab		recipe crafting_shaped×1, create:cutting×1 [create:cutting/runtime_generated/compat/twilightforest/canopy_planks_to_canopy_slab (+1)]; mined twilightforest:canopy_slab	3: twilightdelight:canopy_cabinet, twilightforest:wood/canopy_banister (+1)
+item	twilightforest:canopy_stairs	Canopy Stairs		recipe crafting_shaped×1, create:cutting×1 [create:cutting/runtime_generated/compat/twilightforest/canopy_planks_to_canopy_stairs (+1)]; mined twilightforest:canopy_stairs
+item	twilightforest:canopy_trapdoor	Canopy Trapdoor		recipe crafting_shaped×1, create:cutting×1 [create:cutting/runtime_generated/compat/twilightforest/canopy_planks_to_canopy_trapdoor (+1)]; mined twilightforest:canopy_trapdoor	3: ars_unification:cut/fctf/canopy_trapdoor, fctf:canopy_trapdoor (+1)
+item	twilightforest:canopy_trapped_chest	Trapped Canopy Chest		recipe crafting_shaped×1 [twilightforest:wood/canopy_trapped_chest]; mined twilightforest:canopy_trapped_chest	178: ae2:network/blocks/cell_workbench, ae2:tools/network_tool (+176)
+item	twilightforest:canopy_window	Canopy Window		recipe crafting_shaped×1 [twilightforest:canopy_window]; mined twilightforest:canopy_window	1: twilightforest:canopy_window_pane
+item	twilightforest:canopy_window_pane	Canopy Window Pane		recipe crafting_shaped×1 [twilightforest:canopy_window_pane]; mined twilightforest:canopy_window_pane
+item	twilightforest:canopy_wood	Canopy Tree Wood		recipe crafting_shaped×1 [twilightforest:wood/canopy_wood]; mined twilightforest:canopy_wood	4: ars_unification:cut/fctf/canopy_wood, create:cutting/runtime_generated/compat/twilightforest/canopy_wood_to_stripped_canopy_wood (+2)
+item	twilightforest:carminite	Carminite		recipe crafting_shapeless×2 [twilightforest:compressed_blocks/reversed/carminite_block (+1)]; loot twilightforest:darktower_boss, twilightforest:entities/ur_ghast	11: create_shimmer:mixing/carminite_solution_from_ore, create_shimmer:mixing/fiery_tear_from_ore_bulk (+9)
+item	twilightforest:carminite_block	Block of Carminite		recipe crafting_shaped×1 [twilightforest:compressed_blocks/carminite_block]; mined twilightforest:carminite_block	1: twilightforest:compressed_blocks/reversed/carminite_block
+item	twilightforest:carminite_broodling_spawn_egg	Carminite Broodling Spawn Egg
+item	twilightforest:carminite_builder	Carminite Builder		recipe crafting_shaped×1 [twilightforest:carminite_builder]; mined twilightforest:carminite_builder
+item	twilightforest:carminite_ghastguard_spawn_egg	Carminite Ghastguard Spawn Egg
+item	twilightforest:carminite_ghastling_spawn_egg	Carminite Ghastling Spawn Egg
+item	twilightforest:carminite_golem_spawn_egg	Carminite Golem Spawn Egg
+item	twilightforest:carminite_reactor	Carminite Reactor		recipe crafting_shaped×1 [twilightforest:carminite_reactor]; mined twilightforest:carminite_reactor
+item	twilightforest:castle_brick	Castle Brick		recipe create:compacting×1 [create_shimmer:compacting/castle_brick]; mined twilightforest:castle_brick	16: twilightforest:castleblock/castle_brick_stairs, twilightforest:castleblock/encased_castle_pillar (+14)
+item	twilightforest:castle_brick_stairs	Castle Brick Stairs		recipe crafting_shaped×1, stonecutting×1 [twilightforest:castleblock/castle_brick_stairs (+1)]; mined twilightforest:castle_brick_stairs
+item	twilightforest:castle_roof_tile	Castle Roof Tile		recipe stonecutting×3 [twilightforest:stonecutting/castle_brick/castle_roof_tile (+2)]; mined twilightforest:castle_roof_tile
+item	twilightforest:charm_of_keeping_1	Charm of Keeping I		loot twilightforest:aurora_cache, twilightforest:chests/basement, twilightforest:chests/tower_foyer (+11)	1: twilightforest:charm_of_keeping_2
+item	twilightforest:charm_of_keeping_2	Charm of Keeping II		recipe crafting_shapeless×1 [twilightforest:charm_of_keeping_2]; loot twilightforest:fancy_well	2: modulargolems:recycle_upgrade_from_lock_charm_2, twilightforest:charm_of_keeping_3
+item	twilightforest:charm_of_keeping_3	Charm of Keeping III		recipe crafting_shapeless×1 [twilightforest:charm_of_keeping_3]	1: modulargolems:recycle_upgrade_from_lock_charm_3
+item	twilightforest:charm_of_life_1	Charm of Life I		loot twilightforest:aurora_room, twilightforest:chests/tower_room, twilightforest:darktower_key (+6)	2: modulargolems:recycle_upgrade_from_life_charm, twilightforest:charm_of_life_2
+item	twilightforest:charm_of_life_2	Charm of Life II		recipe crafting_shapeless×1 [twilightforest:charm_of_life_2]	1: modulargolems:recycle_upgrade_from_life_charm
+item	twilightforest:cherry_banister	Cherry Banister		recipe crafting_shaped×1 [twilightforest:wood/cherry_banister]; mined twilightforest:cherry_banister
+item	twilightforest:cherry_drying_rack	Cherry Drying Rack		recipe crafting_shaped×1 [twilightforest:wood/cherry_drying_rack]; mined twilightforest:cherry_drying_rack
+item	twilightforest:chicken_jerky	Chicken Jerky	nutrition 4, saturation 8.6	recipe twilightforest:drying×1 [twilightforest:chicken_jerky]; loot twilightforest:camp_drying_rack, twilightforest:camp_pot	2: ars_unification:crush/oritech/pulverizer/biobasic, not_enough_glyphs:glyph_feed
+item	twilightforest:chiseled_canopy_bookshelf	Chiseled Canopy Bookshelf		mined twilightforest:chiseled_canopy_bookshelf
+item	twilightforest:cicada	Cicada		mined twilightforest:cicada	6: ars_unification:crush/oritech/pulverizer/biobasic, ars_unification:cut/twilightdelight/cutting/raw_insect (+4)
+item	twilightforest:cicada_jar	Cicada Jar		recipe crafting_shapeless×1 [twilightforest:cicada_jar]; mined twilightforest:cicada_jar
+item	twilightforest:cinder_furnace	Cinder Furnace		mined twilightforest:cinder_furnace
+item	twilightforest:cinder_log	Cinder Log		mined twilightforest:cinder_log
+item	twilightforest:cinder_wood	Cinder Wood		mined twilightforest:cinder_wood
+item	twilightforest:clover_patch	Clover Patch		recipe botanypots:crop×1 [botanypots:twilightforest/crop/clover_patch]; mined twilightforest:clover_patch	2: botanypots:twilightforest/crop/clover_patch, create_shimmer:mixing/shimmer_from_glowing_berries
+item	twilightforest:cod_jerky	Cod Jerky	nutrition 4, saturation 7	recipe twilightforest:drying×1 [twilightforest:cod_jerky]	2: ars_unification:crush/oritech/pulverizer/biobasic, not_enough_glyphs:glyph_feed
+item	twilightforest:cooked_meef	Meef Steak	nutrition 7, saturation 8.4	recipe campfire_cooking×1, smelting×1, smoking×1 [twilightforest:food/campfired_meef (+2)]	6: ars_unification:crush/oritech/pulverizer/biobasic, ars_unification:cut/twilightdelight/cutting/cooked_meef_slice (+4)
+item	twilightforest:cooked_venison	Venison Steak	nutrition 6, saturation 7.2	recipe campfire_cooking×1, smelting×1, smoking×1 [twilightforest:food/campfired_venison (+2)]	6: ars_unification:crush/oritech/pulverizer/biobasic, ars_unification:cut/twilightdelight/cutting/cooked_venison_rib (+4)
+item	twilightforest:copper_berry	Copper Oreberry		mined twilightforest:copper_oreberry_bush_berries	4: twilightdelight:cooking/copper_berry_jelly, twilightdelight:neapolitan/raw_metal_ice_cream (+2)
+item	twilightforest:copper_nugget	Copper Nugget			42: ae2:matter_cannon/nuggets/copper, alchemistry:dissolver/nuggets/copper (+40)
+item	twilightforest:copper_oreberry	Copper Oreberry Bush		mined twilightforest:copper_oreberry
+item	twilightforest:coronation_carpet	Coronation Carpet		mined twilightforest:coronation_carpet
+item	twilightforest:cracked_castle_brick	Cracked Castle Brick		recipe smelting×1 [twilightforest:castleblock/smelted_cracked_castle_brick]; mined twilightforest:cracked_castle_brick	8: twilightforest:castleblock/cracked_castle_brick_stairs, twilightforest:castleblock/encased_castle_pillar (+6)
+item	twilightforest:cracked_castle_brick_stairs	Cracked Castle Brick Stairs		recipe crafting_shaped×1, stonecutting×1 [twilightforest:castleblock/cracked_castle_brick_stairs (+1)]; mined twilightforest:cracked_castle_brick_stairs
+item	twilightforest:cracked_deadrock	Cracked Deadrock		recipe create:crushing×1 [create_shimmer:crushing/deadrock_powder_from_deadrock]; mined twilightforest:cracked_deadrock	1: create_shimmer:crushing/deadrock_powder_from_cracked
+item	twilightforest:cracked_etched_nagastone	Cracked Etched Nagastone		recipe smelting×1 [twilightforest:nagastone/smelted_cracked_etched_nagastone]; mined twilightforest:cracked_etched_nagastone	4: twilightforest:nagastone/cracked_nagastone_stairs_left, twilightforest:nagastone/cracked_nagastone_stairs_right (+2)
+item	twilightforest:cracked_mazestone	Cracked Mazestone Brick		recipe smelting×1 [twilightforest:maze_stone/smelted_maze_stone_cracked]; mined twilightforest:cracked_mazestone
+item	twilightforest:cracked_nagastone_pillar	Cracked Nagastone Pillar		recipe smelting×1 [twilightforest:nagastone/smelted_cracked_nagastone_pillar]; mined twilightforest:cracked_nagastone_pillar
+item	twilightforest:cracked_nagastone_stairs_left	Cracked Nagastone Stairs (Left)		recipe crafting_shaped×1, stonecutting×2 [twilightforest:nagastone/cracked_nagastone_stairs_left (+2)]; mined twilightforest:cracked_nagastone_stairs_left	1: twilightforest:stonecutting/cracked_nagastone_stairs_left/cracked_nagastone_stairs_right
+item	twilightforest:cracked_nagastone_stairs_right	Cracked Nagastone Stairs (Right)		recipe crafting_shaped×1, stonecutting×2 [twilightforest:nagastone/cracked_nagastone_stairs_right (+2)]; mined twilightforest:cracked_nagastone_stairs_right	1: twilightforest:stonecutting/cracked_nagastone_stairs_right/cracked_nagastone_stairs_left
+item	twilightforest:cracked_towerwood	Cracked Towerwood Planks		recipe smoking×1 [twilightforest:wood/smoked_cracked_towerwood]; mined twilightforest:cracked_towerwood
+item	twilightforest:cracked_underbrick	Cracked Underbrick		recipe smelting×1 [twilightforest:smelted_cracked_underbrick]; mined twilightforest:cracked_underbrick
+item	twilightforest:creeper_skull_candle	Creeper Skull Candle
+item	twilightforest:crimson_banister	Crimson Banister		recipe crafting_shaped×1 [twilightforest:wood/crimson_banister]; mined twilightforest:crimson_banister
+item	twilightforest:crimson_drying_rack	Crimson Drying Rack		recipe crafting_shaped×1 [twilightforest:wood/crimson_drying_rack]; mined twilightforest:crimson_drying_rack
+item	twilightforest:crown_splinter	Crown Splinter		loot twilightforest:chests/tower_library, twilightforest:chests/tower_potion, twilightforest:chests/tower_room	1: twilightforest:mystic_crown
+item	twilightforest:crumble_horn	Crumble Horn	durability 1024	loot twilightforest:entities/questing_ram_rewards
+item	twilightforest:cube_of_annihilation	Cube of Annihilation
+item	twilightforest:cube_talisman	Talisman of the Cube
+item	twilightforest:cut_mazestone	Cut Mazestone		recipe stonecutting×5 [twilightforest:stonecutting/decorative_mazestone/cut_mazestone (+4)]; mined twilightforest:cut_mazestone	4: twilightforest:stonecutting/cut_mazestone/decorative_mazestone, twilightforest:stonecutting/cut_mazestone/mazestone_border (+2)
+item	twilightforest:dark_banister	Darkwood Banister		recipe crafting_shaped×1 [twilightforest:wood/dark_banister]; mined twilightforest:dark_banister
+item	twilightforest:dark_boat	Darkwood Boat		recipe crafting_shaped×1 [twilightforest:dark_boat]	1: twilightforest:dark_chest_boat
+item	twilightforest:dark_button	Darkwood Button		recipe crafting_shapeless×1, create:cutting×1 [create:cutting/runtime_generated/compat/twilightforest/dark_planks_to_dark_button (+1)]; mined twilightforest:dark_button
+item	twilightforest:dark_chest	Darkwood Chest		recipe crafting_shaped×1 [twilightforest:wood/dark_chest]; mined twilightforest:dark_chest	188: ae2:network/blocks/cell_workbench, ae2:tools/network_tool (+186)
+item	twilightforest:dark_chest_boat	Darkwood Boat with Chest		recipe crafting_shapeless×1 [twilightforest:dark_chest_boat]
+item	twilightforest:dark_door	Darkwood Door		recipe crafting_shaped×1, create:cutting×1 [create:cutting/runtime_generated/compat/twilightforest/dark_planks_to_dark_door (+1)]; mined twilightforest:dark_door	2: ars_unification:cut/fctf/dark_door, fctf:dark_door
+item	twilightforest:dark_drying_rack	Darkwood Drying Rack		recipe crafting_shaped×1 [twilightforest:wood/dark_drying_rack]; mined twilightforest:dark_drying_rack
+item	twilightforest:dark_fence	Darkwood Fence		recipe crafting_shaped×1, create:cutting×1 [create:cutting/runtime_generated/compat/twilightforest/dark_planks_to_dark_fence (+1)]; mined twilightforest:dark_fence	4: alchemistry:dissolver/fences/wooden, ars_unification:cut/mekanism/sawing/fences (+2)
+item	twilightforest:dark_fence_gate	Darkwood Fence Gate		recipe crafting_shaped×1, create:cutting×1 [create:cutting/runtime_generated/compat/twilightforest/dark_planks_to_dark_fence_gate (+1)]; mined twilightforest:dark_fence_gate	2: alchemistry:dissolver/fence_gates/wooden, createdieselgenerators:crushing/wood_chip_fence_gates
+item	twilightforest:dark_hanging_sign	Darkwood Hanging Sign		recipe crafting_shaped×1 [twilightforest:wood/dark_hanging_sign]; mined twilightforest:dark_hanging_sign, twilightforest:dark_wall_hanging_sign	2: ars_unification:cut/fctf/dark_hanging_sign, fctf:dark_hanging_sign
+item	twilightforest:dark_leaves	Darkwood Leaves		mined twilightforest:dark_leaves, twilightforest:hardened_dark_leaves; loot botanytrees:tree_drops/twilightforest/darkwood	1: create_shimmer:mixing/shimmer_from_glowing_berries
+item	twilightforest:dark_log	Darkwood Log		mined twilightforest:dark_log; loot botanytrees:tree_drops/twilightforest/darkwood	9: ars_unification:cut/fctf/dark_log, create:cutting/runtime_generated/compat/twilightforest/dark_log_to_stripped_dark_log (+7)
+item	twilightforest:dark_oak_banister	Dark Oak Banister		recipe crafting_shaped×1 [twilightforest:wood/dark_oak_banister]; mined twilightforest:dark_oak_banister
+item	twilightforest:dark_oak_drying_rack	Dark Oak Drying Rack		recipe crafting_shaped×1 [twilightforest:wood/dark_oak_drying_rack]; mined twilightforest:dark_oak_drying_rack
+item	twilightforest:dark_planks	Darkwood Planks		recipe ars_unification:cut×3, crafting_shapeless×1, create:cutting×2, farmersdelight:cutting×4 [ars_unification:cut/fctf/dark_door (+9)]; mined twilightforest:dark_planks	21: create:cutting/runtime_generated/compat/twilightforest/dark_planks_to_dark_button, create:cutting/runtime_generated/compat/twilightforest/dark_planks_to_dark_door (+19)
+item	twilightforest:dark_pressure_plate	Darkwood Pressure Plate		recipe crafting_shaped×1, create:cutting×1 [create:cutting/runtime_generated/compat/twilightforest/dark_planks_to_dark_pressure_plate (+1)]; mined twilightforest:dark_pressure_plate
+item	twilightforest:dark_sign	Darkwood Sign		recipe crafting_shaped×1, create:cutting×1 [create:cutting/runtime_generated/compat/twilightforest/dark_planks_to_dark_sign (+1)]; mined twilightforest:dark_sign, twilightforest:dark_wall_sign	1: fctf:dark_sign
+item	twilightforest:dark_slab	Darkwood Slab		recipe crafting_shaped×1, create:cutting×1 [create:cutting/runtime_generated/compat/twilightforest/dark_planks_to_dark_slab (+1)]; mined twilightforest:dark_slab	3: twilightdelight:dark_cabinet, twilightforest:wood/dark_banister (+1)
+item	twilightforest:dark_stairs	Darkwood Stairs		recipe crafting_shaped×1, create:cutting×1 [create:cutting/runtime_generated/compat/twilightforest/dark_planks_to_dark_stairs (+1)]; mined twilightforest:dark_stairs
+item	twilightforest:dark_tower_miniature_structure	Miniature Dark Tower		mined twilightforest:dark_tower_miniature_structure
+item	twilightforest:dark_trapdoor	Darkwood Trapdoor		recipe crafting_shaped×1, create:cutting×1 [create:cutting/runtime_generated/compat/twilightforest/dark_planks_to_dark_trapdoor (+1)]; mined twilightforest:dark_trapdoor	3: ars_unification:cut/fctf/dark_trapdoor, fctf:dark_trapdoor (+1)
+item	twilightforest:dark_trapped_chest	Trapped Darkwood Chest		recipe crafting_shaped×1 [twilightforest:wood/dark_trapped_chest]; mined twilightforest:dark_trapped_chest	178: ae2:network/blocks/cell_workbench, ae2:tools/network_tool (+176)
+item	twilightforest:dark_wood	Darkwood Wood		recipe crafting_shaped×1 [twilightforest:wood/dark_wood]; mined twilightforest:dark_wood	6: ars_unification:cut/fctf/dark_wood, create:cutting/runtime_generated/compat/twilightforest/dark_wood_to_stripped_dark_wood (+4)
+item	twilightforest:darkwood_sapling	Darkwood Sapling		mined twilightforest:dark_leaves, twilightforest:darkwood_sapling (+2); loot botanytrees:tree_drops/twilightforest/darkwood, twilightforest:fallen_trunk_loot, twilightforest:tree_cache	3: ars_unification:crush/oritech/pulverizer/biobasic, botanytrees:twilightforest/darkwood (+1)
+item	twilightforest:deadrock	Deadrock		recipe create_shimmer:glooming×1 [create_shimmer:glooming/deadrock]; mined twilightforest:deadrock	1: create_shimmer:crushing/deadrock_powder_from_deadrock
+item	twilightforest:death_tome_spawn_egg	Death Tome Spawn Egg
+item	twilightforest:decorative_mazestone	Decorative Mazestone Brick		recipe stonecutting×5 [twilightforest:stonecutting/cut_mazestone/decorative_mazestone (+4)]; mined twilightforest:decorative_mazestone	4: twilightforest:stonecutting/decorative_mazestone/cut_mazestone, twilightforest:stonecutting/decorative_mazestone/mazestone_border (+2)
+item	twilightforest:deer_spawn_egg	Deer Spawn Egg
+item	twilightforest:diamond_minotaur_axe	Diamond Minotaur Axe	durability 1561, epicfight:stamina -1.5 mainhand, epicfight_poise:poise_damage +150 mainhand, epicfight_poise:stance_damage +8 mainhand, attack_damage +5 mainhand, attack_speed -2.7 mainhand	loot twilightforest:entities/minoshroom	2: twilight_spellbooks:maze_butcher, twilightdelight:cutting/naga_scale
+item	twilightforest:duskberry	Duskberry	nutrition 1, saturation 0.8	mined twilightforest:duskberry_bush_berries	9: ars_unification:crush/oritech/pulverizer/biobasic, farmers_spell:alchemist_cooking/icebergcream (+7)
+item	twilightforest:duskberry_bush	Duskberry Bush		mined twilightforest:duskberry_bush
+item	twilightforest:dwarf_rabbit_spawn_egg	Dwarf Rabbit Spawn Egg
+item	twilightforest:emperors_cloth	Emperor's Cloth		loot twilightforest:hedge_cloth	1: twilightforest:emperors_cloth_smithing
+item	twilightforest:encased_castle_brick_pillar	Encased Castle Brick Pillar		recipe crafting_shaped×1, stonecutting×2 [twilightforest:castleblock/encased_castle_pillar (+2)]; mined twilightforest:encased_castle_brick_pillar	5: twilightforest:castleblock/encased_castle_brick_stairs, twilightforest:castleblock/encased_castle_pillar (+3)
+item	twilightforest:encased_castle_brick_stairs	Encased Castle Brick Stairs		recipe crafting_shaped×1, stonecutting×3 [twilightforest:castleblock/encased_castle_brick_stairs (+3)]; mined twilightforest:encased_castle_brick_stairs
+item	twilightforest:encased_castle_brick_tile	Encased Castle Brick Tile		recipe stonecutting×2 [twilightforest:stonecutting/castle_brick/encased_castle_brick_tile (+1)]; mined twilightforest:encased_castle_brick_tile	5: twilightforest:castleblock/encased_castle_brick_stairs, twilightforest:castleblock/encased_castle_pillar (+3)
+item	twilightforest:encased_fire_jet	Encased Fire Jet		recipe crafting_shaped×1 [twilightforest:encased_fire_jet]; mined twilightforest:encased_fire_jet
+item	twilightforest:encased_smoker	Encased Smoker		recipe crafting_shaped×1 [twilightforest:encased_smoker]; mined twilightforest:encased_smoker
+item	twilightforest:encased_towerwood	Encased Towerwood Planks		recipe stonecutting×2 [twilightforest:stonecutting/dark_log/encased_towerwood (+1)]; mined twilightforest:encased_towerwood	7: modulargolems:carminite, twilightforest:carminite_builder (+5)
+item	twilightforest:ender_bow	Ender Bow	durability 384	loot twilightforest:aurora_cache, twilightforest:aurora_room
+item	twilightforest:essence_berry	Concentrated Essence Berry		mined twilightforest:essence_berry_bush_berries	1: twilightdelight:cooking/essence_berry_jelly
+item	twilightforest:essence_oreberry	Essence Berry Bush		mined twilightforest:essence_oreberry
+item	twilightforest:etched_nagastone	Etched Nagastone		mined twilightforest:etched_nagastone	6: twilightforest:nagastone/mossy_etched_nagastone, twilightforest:nagastone/nagastone_stairs_left (+4)
+item	twilightforest:exanimate_essence	Exanimate Essence		recipe ars_unification:cut×1, crafting_shapeless×1, create_shimmer:glooming×1, farmersdelight:cutting×1 [ars_unification:cut/twilightdelight/cutting/lich_trophy (+3)]; mined twilightforest:ominous_spawner_drops; loot irons_spellbooks:magic_items/all_focuses, twilightforest:chests/tower_room, twilightforest:entities/lich	8: create_connected:item_application/glooming_catalyst_from_empty, create_shimmer:crafting/ominous_campfire (+6)
+item	twilightforest:experiment_115	Experiment 115	nutrition 4, saturation 2.4	recipe ars_unification:cut×1, farmersdelight:cutting×1 [ars_unification:cut/twilightdelight/cutting/ur_ghast_trophy (+1)]; loot twilightdelight:scrap_115, twilightforest:darktower_cache, twilightforest:darktower_key	5: ars_unification:crush/oritech/pulverizer/biobasic, not_enough_glyphs:glyph_feed (+3)
+item	twilightforest:fallen_leaves	Fallen Leaves		mined twilightforest:fallen_leaves	2: create_shimmer:mixing/shimmer_from_glowing_berries, twilightdelight:cooking/thousand_plant_stew
+item	twilightforest:fiddlehead	Fiddlehead Fern		recipe ars_unification:cut×1, botanypots:crop×1, farmersdelight:cutting×1 [ars_unification:cut/twilightdelight/cutting/fiddlehead_clump (+2)]; mined twilightdelight:fiddlehead_clump, twilightforest:fiddlehead (+1)	3: botanypots:twilightforest/crop/fiddlehead, create_shimmer:mixing/shimmer_from_glowing_berries (+1)
+item	twilightforest:fiery_block	Block of Fiery Metal		recipe crafting_shaped×1 [twilightforest:compressed_blocks/fiery_block]; mined twilightforest:fiery_block	1: twilightforest:compressed_blocks/reversed/fiery_block
+item	twilightforest:fiery_blood	Fiery Blood		loot twilightforest:entities/hydra	1: twilightdelight:cooking/fiery_blood_curd
+item	twilightforest:fiery_boots	Fiery Boots	durability 325, armor +4 feet, armor_toughness +1.5 feet, epicfight:stamina -1.5 feet, epicfight_poise:poise +15 feet, integrated_superheroes:ability_damage +8% feet	recipe crafting_shaped×1, crafting_shapeless×1 [twilightforest:equipment/fiery_boots (+1)]	2: apothic_compats:salvaging/twilightforest/fiery_armor, modulargolems:fiery_boots
+item	twilightforest:fiery_chestplate	Fiery Chestplate	durability 400, armor +9 chest, armor_toughness +1.5 chest, epicfight:stamina -3 chest, epicfight_poise:poise +36 chest, integrated_superheroes:ability_damage +7% chest	recipe crafting_shaped×1, crafting_shapeless×1 [twilightforest:equipment/fiery_chestplate (+1)]	2: apothic_compats:salvaging/twilightforest/fiery_armor, modulargolems:fiery_chestplate
+item	twilightforest:fiery_helmet	Fiery Helmet	durability 275, armor +4 head, armor_toughness +1.5 head, epicfight:stamina -1.5 head, epicfight_poise:poise +15 head, integrated_superheroes:ability_damage +8% head	recipe crafting_shaped×1, crafting_shapeless×1 [twilightforest:equipment/fiery_helmet (+1)]	2: apothic_compats:salvaging/twilightforest/fiery_armor, modulargolems:fiery_helmet
+item	twilightforest:fiery_ingot	Fiery Ingot		recipe apotheosis:salvaging×2, crafting_shapeless×2, create:crushing×7, create:filling×1 (+2) [apothic_compats:salvaging/twilightforest/fiery_armor (+13)]	42: advanced_ae:eaelargeappupgrade, advanced_ae:smallappupgrade (+40)
+item	twilightforest:fiery_leggings	Fiery Leggings	durability 375, armor +7 legs, armor_toughness +1.5 legs, epicfight:stamina -3 legs, epicfight_poise:poise +28 legs, integrated_superheroes:ability_damage +8% legs	recipe crafting_shaped×1, crafting_shapeless×1 [twilightforest:equipment/fiery_iron_leggings (+1)]	2: apothic_compats:salvaging/twilightforest/fiery_armor, modulargolems:fiery_shinguard
+item	twilightforest:fiery_pickaxe	Fiery Pickaxe	durability 1024, attack_damage +5 mainhand, attack_speed -2.8 mainhand, epicfight:stamina -1.5 mainhand, epicfight_poise:poise_damage +150 mainhand, epicfight_poise:stance_damage +8 mainhand	recipe crafting_shaped×1, crafting_shapeless×1 [twilightforest:equipment/fiery_iron_pickaxe (+1)]	1: apothic_compats:salvaging/twilightforest/fiery_tools
+item	twilightforest:fiery_sword	Fiery Sword	durability 1024, attack_damage +7 mainhand, epicfight_poise:poise_damage +110 mainhand, epicfight_poise:stance_damage +6 mainhand, attack_speed -2.4 mainhand	recipe crafting_shaped×1, crafting_shapeless×1 [twilightforest:equipment/fiery_iron_sword (+1)]	2: apothic_compats:salvaging/twilightforest/fiery_tools, twilightdelight:teardrop_sword
+item	twilightforest:fiery_tears	Fiery Tears		recipe create:filling×1 [create_shimmer:filling/fiery_tears_item]; loot twilightforest:darktower_boss, twilightforest:entities/ur_ghast	2: create_shimmer:emptying/fiery_tear, twilightdelight:cooking/tear_drink
+item	twilightforest:filled_magic_map	Magic Map
+item	twilightforest:filled_maze_map	Maze Map
+item	twilightforest:filled_ore_map	Maze/Ore Map
+item	twilightforest:final_boss_boss_spawner	Final Boss Boss Spawner
+item	twilightforest:fire_beetle_spawn_egg	Fire Beetle Spawn Egg
+item	twilightforest:fire_jet	Fire Jet		mined twilightforest:fire_jet	1: twilightforest:encased_fire_jet
+item	twilightforest:firefly	Firefly		mined twilightforest:firefly, twilightforest:firefly_particle_spawner; loot twilightforest:aurora_cache, twilightforest:aurora_room, twilightforest:chests/tower_room (+9)	8: ars_unification:crush/oritech/pulverizer/biobasic, ars_unification:cut/twilightdelight/cutting/raw_insect (+6)
+item	twilightforest:firefly_jar	Firefly Jar		recipe crafting_shapeless×1 [twilightforest:firefly_jar]; mined twilightforest:firefly_jar	1: twilightforest:firefly_particle_spawner
+item	twilightforest:firefly_particle_spawner	Firefly Particle Spawner		recipe crafting_shapeless×1 [twilightforest:firefly_particle_spawner]; mined twilightforest:firefly_particle_spawner
+item	twilightforest:fluffy_cloud	Fluffy Cloud		mined twilightforest:fluffy_cloud	2: twilightforest:rainy_cloud, twilightforest:snowy_cloud
+item	twilightforest:fortification_scepter	Battlescepter of Fortification	durability 9, attack_damage +0 mainhand	recipe create:filling×1, twilightdelight:scepter_duplicate×1 [create_shimmer:filling/fortification_scepter_repair (+1)]; loot twilightforest:entities/lich	6: create_shimmer:filling/fortification_scepter_repair, create_shimmer:scepter/fortification_scepter (+4)
+item	twilightforest:four_leaf_clover	Four-Leaf Clover
+item	twilightforest:fugu_jerky	Fugu Jerky	nutrition 2, saturation 2.4	recipe twilightforest:drying×1 [twilightforest:fugu_jerky]	2: ars_unification:crush/oritech/pulverizer/biobasic, not_enough_glyphs:glyph_feed
+item	twilightforest:gelatinous_maze_slime_drop	Gelatinous Maze Slime Drop	nutrition 2, saturation 1.2	recipe twilightforest:drying×1 [twilightforest:gelatinous_maze_slime_drop]	2: ars_unification:crush/oritech/pulverizer/biobasic, not_enough_glyphs:glyph_feed
+item	twilightforest:gelatinous_slime_drop	Gelatinous Slime Drop	nutrition 1, saturation 0.4	recipe twilightforest:drying×1 [twilightforest:gelatinous_slime_drop]; loot twilightforest:camp_drying_rack, twilightforest:camp_pot	2: ars_unification:crush/oritech/pulverizer/biobasic, not_enough_glyphs:glyph_feed
+item	twilightforest:ghast_trap	Ghast Trap		mined twilightforest:ghast_trap
+item	twilightforest:giant_cobblestone	Giant Cobblestone		mined twilightforest:giant_cobblestone	3: twilightforest:equipment/giant_pickaxe, twilightforest:equipment/giant_sword (+1)
+item	twilightforest:giant_leaves	Giant Leaves		mined twilightforest:giant_leaves	2: create_shimmer:mixing/shimmer_from_glowing_berries, twilightforest:giant_leaves_to_oak_leaves
+item	twilightforest:giant_log	Giant Log		mined twilightforest:giant_log	3: twilightforest:equipment/giant_pickaxe, twilightforest:equipment/giant_sword (+1)
+item	twilightforest:giant_miner_spawn_egg	Giant Miner Spawn Egg
+item	twilightforest:giant_obsidian	Giant Obsidian		mined twilightforest:giant_obsidian	1: twilightforest:giant_obsidian_to_obsidian
+item	twilightforest:giant_pickaxe	Giant's Pickaxe	durability 1024, attack_damage +9 mainhand, block_interaction_range +2.5 hand, entity_interaction_range +2.5 hand, epicfight:stamina -4.5 mainhand, epicfight_poise:poise_damage +300 mainhand, epicfight_poise:stance_damage +15 mainhand, attack_speed -3.2 mainhand	recipe crafting_shaped×1 [twilightforest:equipment/giant_pickaxe]; loot twilightforest:entities/giant_miner
+item	twilightforest:giant_sword	Giant's Sword	durability 1024, block_interaction_range +2.5 hand, entity_interaction_range +2.5 hand, epicfight:stamina -3 mainhand, epicfight_poise:poise_damage +200 mainhand, epicfight_poise:stance_damage +10 mainhand, attack_damage +18 mainhand, attack_speed -3.2 mainhand	recipe crafting_shaped×1 [twilightforest:equipment/giant_sword]; loot twilightforest:entities/armored_giant
+item	twilightforest:glass_sword	Glass Sword	durability 1, attack_damage +39 mainhand, attack_speed -2.4 mainhand, epicfight_poise:poise_damage +110 mainhand, epicfight_poise:stance_damage +6 mainhand	recipe ars_unification:cut×1, farmersdelight:cutting×1 [ars_unification:cut/twilightdelight/cutting/snow_queen_trophy (+1)]; loot twilightforest:aurora_room
+item	twilightforest:gold_berry	Gold Oreberry		mined twilightforest:gold_oreberry_bush_berries	4: twilightdelight:cooking/gold_berry_jelly, twilightdelight:neapolitan/raw_metal_ice_cream (+2)
+item	twilightforest:gold_minotaur_axe	Golden Minotaur Axe	durability 32, epicfight:stamina -1.5 mainhand, epicfight_poise:poise_damage +150 mainhand, epicfight_poise:stance_damage +8 mainhand, attack_damage +4 mainhand, attack_speed -2.7 mainhand
+item	twilightforest:gold_oreberry	Gold Oreberry Bush		mined twilightforest:gold_oreberry
+item	twilightforest:greater_potion_flask	Greater Potion Flask		loot twilightforest:chests/tower_potion	1: twilightdelight:cooking/chaos_ink_drink
+item	twilightforest:green_force_field	Green Force Field
+item	twilightforest:green_thorns	Green Thorns
+item	twilightforest:hedge	Hedge		mined twilightforest:hedge	1: modulargolems:knightmetal
+item	twilightforest:hedge_spider_spawn_egg	Hedge Spider Spawn Egg
+item	twilightforest:helmet_crab_spawn_egg	Helmet Crab Spawn Egg
+item	twilightforest:hollow_acacia_log	Hollow Acacia Log		recipe stonecutting×1 [twilightforest:stonecutting/acacia_log/hollow_acacia_log]; mined twilightforest:hollow_acacia_log_climbable, twilightforest:hollow_acacia_log_horizontal (+1)
+item	twilightforest:hollow_birch_log	Hollow Birch Log		recipe stonecutting×1 [twilightforest:stonecutting/birch_log/hollow_birch_log]; mined twilightforest:hollow_birch_log_climbable, twilightforest:hollow_birch_log_horizontal (+1)
+item	twilightforest:hollow_canopy_log	Hollow Canopy Tree Log		recipe stonecutting×1 [twilightforest:stonecutting/canopy_log/hollow_canopy_log]; mined twilightforest:hollow_canopy_log_climbable, twilightforest:hollow_canopy_log_horizontal (+1)
+item	twilightforest:hollow_cherry_log	Hollow Cherry Log		recipe stonecutting×1 [twilightforest:stonecutting/cherry_log/hollow_cherry_log]; mined twilightforest:hollow_cherry_log_climbable, twilightforest:hollow_cherry_log_horizontal (+1)
+item	twilightforest:hollow_crimson_stem	Hollow Crimson Stem		recipe stonecutting×1 [twilightforest:stonecutting/crimson_stem/hollow_crimson_stem]; mined twilightforest:hollow_crimson_stem_climbable, twilightforest:hollow_crimson_stem_horizontal (+1)
+item	twilightforest:hollow_dark_log	Hollow Darkwood Log		recipe stonecutting×1 [twilightforest:stonecutting/dark_log/hollow_dark_log]; mined twilightforest:hollow_dark_log_climbable, twilightforest:hollow_dark_log_horizontal (+1)
+item	twilightforest:hollow_dark_oak_log	Hollow Dark Oak Log		recipe stonecutting×1 [twilightforest:stonecutting/dark_oak_log/hollow_dark_oak_log]; mined twilightforest:hollow_dark_oak_log_climbable, twilightforest:hollow_dark_oak_log_horizontal (+1)
+item	twilightforest:hollow_jungle_log	Hollow Jungle Log		recipe stonecutting×1 [twilightforest:stonecutting/jungle_log/hollow_jungle_log]; mined twilightforest:hollow_jungle_log_climbable, twilightforest:hollow_jungle_log_horizontal (+1)
+item	twilightforest:hollow_mangrove_log	Hollow Mangrove Log		recipe stonecutting×1 [twilightforest:stonecutting/mangrove_log/hollow_mangrove_log]; mined twilightforest:hollow_mangrove_log_climbable, twilightforest:hollow_mangrove_log_horizontal (+1)
+item	twilightforest:hollow_mining_log	Hollow Minewood Log		recipe stonecutting×1 [twilightforest:stonecutting/mining_log/hollow_mining_log]; mined twilightforest:hollow_mining_log_climbable, twilightforest:hollow_mining_log_horizontal (+1)
+item	twilightforest:hollow_oak_log	Hollow Oak Log		recipe stonecutting×1 [twilightforest:stonecutting/oak_log/hollow_oak_log]; mined twilightforest:hollow_oak_log_climbable, twilightforest:hollow_oak_log_horizontal (+1)
+item	twilightforest:hollow_oak_sapling	Robust Twilight Oak Sapling		recipe create:filling×1 [create_shimmer:filling/tall_twilight_oak_sapling]; mined twilightforest:hollow_oak_sapling, twilightforest:potted_hollow_oak_sapling; loot botanytrees:tree_drops/twilightforest/hollow_oak, twilightforest:chests/basement, twilightforest:fallen_trunk_loot (+2)	3: ars_unification:crush/oritech/pulverizer/biobasic, botanytrees:twilightforest/hollow_oak (+1)
+item	twilightforest:hollow_sorting_log	Hollow Sortingwood Log		recipe stonecutting×1 [twilightforest:stonecutting/sorting_log/hollow_sorting_log]; mined twilightforest:hollow_sorting_log_climbable, twilightforest:hollow_sorting_log_horizontal (+1)
+item	twilightforest:hollow_spruce_log	Hollow Spruce Log		recipe stonecutting×1 [twilightforest:stonecutting/spruce_log/hollow_spruce_log]; mined twilightforest:hollow_spruce_log_climbable, twilightforest:hollow_spruce_log_horizontal (+1)
+item	twilightforest:hollow_time_log	Hollow Timewood Log		recipe stonecutting×1 [twilightforest:stonecutting/time_log/hollow_time_log]; mined twilightforest:hollow_time_log_climbable, twilightforest:hollow_time_log_horizontal (+1)
+item	twilightforest:hollow_transformation_log	Hollow Transwood Log		recipe stonecutting×1 [twilightforest:stonecutting/transformation_log/hollow_transformation_log]; mined twilightforest:hollow_transformation_log_climbable, twilightforest:hollow_transformation_log_horizontal (+1)
+item	twilightforest:hollow_twilight_oak_log	Hollow Twilight Oak Log		recipe stonecutting×1 [twilightforest:stonecutting/twilight_oak_log/hollow_twilight_oak_log]; mined twilightforest:hollow_twilight_oak_log_climbable, twilightforest:hollow_twilight_oak_log_horizontal (+1)
+item	twilightforest:hollow_vangrove_log	Hollow Mangrove Log		recipe stonecutting×1 [twilightforest:stonecutting/mangrove_log/hollow_vangrove_log]; mined twilightforest:hollow_vangrove_log_climbable, twilightforest:hollow_vangrove_log_horizontal (+1)
+item	twilightforest:hollow_warped_stem	Hollow Warped Stem		recipe stonecutting×1 [twilightforest:stonecutting/warped_stem/hollow_warped_stem]; mined twilightforest:hollow_warped_stem_climbable, twilightforest:hollow_warped_stem_horizontal (+1)
+item	twilightforest:hostile_wolf_spawn_egg	Hostile Wolf Spawn Egg
+item	twilightforest:huge_lily_pad	Huge Lily Pad		recipe botanypots:crop×1 [botanypots:twilightforest/crop/huge_lily_pad]; mined twilightforest:huge_lily_pad	2: botanypots:twilightforest/crop/huge_lily_pad, twilightdelight:cooking/lily_chicken_block
+item	twilightforest:huge_mushgloom	Huge Mushgloom Block		mined twilightforest:huge_mushgloom; loot tf_dnv:chests/dungeon_shroom_barrel
+item	twilightforest:huge_mushgloom_stem	Huge Mushgloom Stem		mined twilightforest:huge_mushgloom_stem; loot tf_dnv:chests/dungeon_shroom_barrel
+item	twilightforest:huge_stalk	Huge Stalk		mined twilightforest:huge_stalk
+item	twilightforest:huge_water_lily	Huge Water Lily		recipe botanypots:crop×1 [botanypots:twilightforest/crop/huge_water_lily]; mined twilightforest:huge_water_lily	5: ars_unification:cut/fctf/huge_water_lily, botanypots:twilightforest/crop/huge_water_lily (+3)
+item	twilightforest:hydra_banner_pattern	Banner Pattern		recipe crafting_shapeless×1 [twilightforest:hydra_banner_pattern]
+item	twilightforest:hydra_boss_spawner	Hydra Boss Spawner
+item	twilightforest:hydra_chop	Hydra Chop	nutrition 18, saturation 72	recipe ars_unification:cut×1, farmersdelight:cutting×1 [ars_unification:cut/twilightdelight/cutting/hydra_trophy (+1)]; loot twilightforest:entities/hydra	8: ars_unification:crush/oritech/pulverizer/biobasic, ars_unification:cut/twilightdelight/cutting/hydra_piece (+6)
+item	twilightforest:hydra_spawn_egg	Hydra Spawn Egg
+item	twilightforest:hydra_trophy	Hydra Trophy		mined twilightforest:hydra_trophy, twilightforest:hydra_wall_trophy; loot twilightforest:entities/hydra	3: ars_unification:cut/twilightdelight/cutting/hydra_trophy, twilightdelight:cutting/hydra_trophy (+1)
+item	twilightforest:ice_bomb	Ice Bomb		recipe ars_unification:cut×2, farmersdelight:cutting×2, twilightdelight:frozen×1 [ars_unification:cut/twilightdelight/cutting/alpha_yeti_trophy (+4)]; loot twilightforest:aurora_room, twilightforest:entities/alpha_yeti	6: twilightdelight:glacier_apple, twilightdelight:glacier_ice_tea (+4)
+item	twilightforest:ice_bow	Ice Bow	durability 384	recipe twilightdelight:frozen×1 [twilightdelight:frozen/cutting/ice_bow]; loot twilightforest:aurora_cache, twilightforest:aurora_room	1: twilight_spellbooks:boreal_bow
+item	twilightforest:ice_crystal_spawn_egg	Ice Crystal Spawn Egg
+item	twilightforest:ice_sword	Ice blade	durability 100, epicfight_poise:poise_damage +110 mainhand, epicfight_poise:stance_damage +6 mainhand, attack_damage +5 mainhand, attack_speed -2.24 mainhand	recipe twilightdelight:frozen×1 [twilightdelight:frozen/cutting/ice_sword]; loot twilightforest:aurora_cache, twilightforest:aurora_room
+item	twilightforest:infested_towerwood	Infested Towerwood Planks		recipe create_shimmer:transmutation×1 [create_shimmer:transmutation/towerwood_to_infested_towerwood]
+item	twilightforest:iron_berry	Iron Oreberry		mined twilightforest:iron_oreberry_bush_berries	4: twilightdelight:cooking/iron_berry_jelly, twilightdelight:neapolitan/raw_metal_ice_cream (+2)
+item	twilightforest:iron_ladder	Iron Ladder		recipe crafting_shaped×1 [twilightforest:iron_ladder]; mined twilightforest:iron_ladder
+item	twilightforest:iron_oreberry	Iron Oreberry Bush		mined twilightforest:iron_oreberry
+item	twilightforest:ironwood_axe	Ironwood Axe	durability 512, epicfight:stamina -1.5 mainhand, epicfight_poise:poise_damage +150 mainhand, epicfight_poise:stance_damage +8 mainhand, attack_damage +4 mainhand, attack_speed -2.7 mainhand	recipe crafting_shaped×1 [twilightforest:equipment/ironwood_axe]	1: apothic_compats:salvaging/twilightforest/ironwood_tools
+item	twilightforest:ironwood_block	Block of Ironwood		recipe crafting_shaped×1 [twilightforest:compressed_blocks/ironwood_block]; mined twilightforest:ironwood_block; loot twilightforest:hill_3	1: twilightforest:compressed_blocks/reversed/ironwood_block
+item	twilightforest:ironwood_boots	Ironwood Boots	durability 260, armor +2 feet, armor_toughness +0 feet, epicfight_poise:poise +8 feet	recipe crafting_shaped×1 [twilightforest:equipment/ironwood_boots]	2: apothic_compats:salvaging/twilightforest/ironwood_armor, modulargolems:ironwood_boots
+item	twilightforest:ironwood_chestplate	Ironwood Chestplate	durability 320, armor +7 chest, armor_toughness +0 chest, epicfight:stamina -1.5 chest, epicfight_poise:poise +28 chest	recipe crafting_shaped×1 [twilightforest:equipment/ironwood_chestplate]; loot twilightforest:darktower_key, twilightforest:labyrinth_room, twilightforest:stronghold_room	2: apothic_compats:salvaging/twilightforest/ironwood_armor, modulargolems:ironwood_chestplate
+item	twilightforest:ironwood_helmet	Ironwood Helmet	durability 220, armor +2 head, armor_toughness +0 head, epicfight_poise:poise +8 head	recipe crafting_shaped×1 [twilightforest:equipment/ironwood_helmet]	2: apothic_compats:salvaging/twilightforest/ironwood_armor, modulargolems:ironwood_helmet
+item	twilightforest:ironwood_hoe	Ironwood Hoe	durability 512, attack_damage +0 mainhand, attack_speed -1 mainhand, epicfight_poise:poise_damage +50 mainhand, epicfight_poise:stance_damage +4 mainhand	recipe crafting_shaped×1 [twilightforest:equipment/ironwood_hoe]	1: apothic_compats:salvaging/twilightforest/ironwood_tools
+item	twilightforest:ironwood_ingot	Ironwood Ingot		recipe apotheosis:salvaging×2, blasting×1, crafting_shapeless×1, create:crushing×11 (+3) [apothic_compats:salvaging/twilightforest/ironwood_armor (+17)]; mined twilightdelight:ironwood_log; loot twilightforest:aurora_cache, twilightforest:darktower_cache, twilightforest:darktower_key (+6)	44: advanced_ae:eaelargeappupgrade, advanced_ae:smallappupgrade (+42)
+item	twilightforest:ironwood_leggings	Ironwood Leggings	durability 300, armor +5 legs, armor_toughness +0 legs, epicfight:stamina -1.5 legs, epicfight_poise:poise +20 legs	recipe crafting_shaped×1 [twilightforest:equipment/ironwood_leggings]	2: apothic_compats:salvaging/twilightforest/ironwood_armor, modulargolems:ironwood_shinguard
+item	twilightforest:ironwood_pickaxe	Ironwood Pickaxe	durability 512, attack_damage +3 mainhand, attack_speed -2.8 mainhand, epicfight:stamina -1.5 mainhand, epicfight_poise:poise_damage +150 mainhand, epicfight_poise:stance_damage +8 mainhand	recipe crafting_shaped×1 [twilightforest:equipment/ironwood_pickaxe]; loot twilightforest:hill_3	1: apothic_compats:salvaging/twilightforest/ironwood_tools
+item	twilightforest:ironwood_shovel	Ironwood Shovel	durability 512, attack_damage +3.5 mainhand, attack_speed -3 mainhand, epicfight:stamina -3 mainhand, epicfight_poise:poise_damage +200 mainhand, epicfight_poise:stance_damage +10 mainhand	recipe crafting_shaped×1 [twilightforest:equipment/ironwood_shovel]	2: apothic_compats:salvaging/twilightforest/ironwood_tools, twilightdelight:fiery_cooking_pot
+item	twilightforest:ironwood_sword	Ironwood Sword	durability 512, epicfight_poise:poise_damage +110 mainhand, epicfight_poise:stance_damage +6 mainhand, attack_damage +4 mainhand, attack_speed -2.53 mainhand, movement_speed +0% mainhand	recipe crafting_shaped×1 [twilightforest:equipment/ironwood_sword]; loot twilightforest:darktower_key, twilightforest:labyrinth_room, twilightforest:stronghold_cache (+1)	1: apothic_compats:salvaging/twilightforest/ironwood_tools
+item	twilightforest:jungle_banister	Jungle Banister		recipe crafting_shaped×1 [twilightforest:wood/jungle_banister]; mined twilightforest:jungle_banister
+item	twilightforest:jungle_drying_rack	Jungle Drying Rack		recipe crafting_shaped×1 [twilightforest:wood/jungle_drying_rack]; mined twilightforest:jungle_drying_rack
+item	twilightforest:keepsake_casket	Keepsake Casket			1: twilightforest:relinquish_keepsakes
+item	twilightforest:king_spider_spawn_egg	King Spider Spawn Egg
+item	twilightforest:knight_phantom_banner_pattern	Banner Pattern		recipe crafting_shapeless×1 [twilightforest:knight_phantom_banner_pattern]
+item	twilightforest:knight_phantom_boss_spawner	Knight Phantoms Boss Spawner
+item	twilightforest:knight_phantom_spawn_egg	Knight Phantom Spawn Egg
+item	twilightforest:knight_phantom_trophy	Knight Phantom Trophy		mined twilightforest:knight_phantom_trophy, twilightforest:knight_phantom_wall_trophy; loot twilightforest:entities/knight_phantom_defeated	3: ars_unification:cut/twilightdelight/cutting/knight_phantom_trophy, twilightdelight:cutting/knight_phantom_trophy (+1)
+item	twilightforest:knightmetal_axe	Knightmetal Axe	durability 512, epicfight:stamina -1.5 mainhand, epicfight_poise:poise_damage +150 mainhand, epicfight_poise:stance_damage +8 mainhand, attack_damage +5 mainhand, attack_speed -2.7 mainhand	recipe crafting_shaped×1 [twilightforest:equipment/knightmetal_axe]; loot twilightforest:entities/knight_phantom	1: apothic_compats:salvaging/twilightforest/knightmetal_tools
+item	twilightforest:knightmetal_block	Block of Knightmetal		recipe crafting_shaped×1 [twilightforest:compressed_blocks/knightmetal_block]; mined twilightforest:knightmetal_block	2: twilightforest:compressed_blocks/reversed/knightmetal_block, twilightforest:equipment/block_and_chain
+item	twilightforest:knightmetal_boots	Knightmetal Boots	durability 260, armor +3 feet, armor_toughness +1 feet, epicfight:stamina -0.75 feet, epicfight_poise:poise +12 feet	recipe crafting_shaped×1 [twilightforest:equipment/knightmetal_boots]	2: apothic_compats:salvaging/twilightforest/knightmetal_armor, modulargolems:knightmetal_boots
+item	twilightforest:knightmetal_chestplate	Knightmetal Chestplate	durability 320, armor +8 chest, armor_toughness +1 chest, epicfight:stamina -2.25 chest, epicfight_poise:poise +32 chest	recipe crafting_shaped×1 [twilightforest:equipment/knightmetal_chestplate]; loot twilightforest:aurora_room	2: apothic_compats:salvaging/twilightforest/knightmetal_armor, modulargolems:knightmetal_chestplate
+item	twilightforest:knightmetal_helmet	Knightmetal Helmet	durability 220, armor +3 head, armor_toughness +1 head, epicfight:stamina -0.75 head, epicfight_poise:poise +12 head	recipe crafting_shaped×1 [twilightforest:equipment/knightmetal_helmet]	2: apothic_compats:salvaging/twilightforest/knightmetal_armor, modulargolems:knightmetal_helmet
+item	twilightforest:knightmetal_ingot	Knightmetal Ingot		recipe apotheosis:salvaging×2, blasting×2, crafting_shapeless×1, create:crushing×7 (+3) [apothic_compats:salvaging/twilightforest/knightmetal_armor (+15)]; loot twilightforest:stronghold_cache	49: advanced_ae:eaelargeappupgrade, advanced_ae:smallappupgrade (+47)
+item	twilightforest:knightmetal_leggings	Knightmetal Greaves	durability 300, armor +6 legs, armor_toughness +1 legs, epicfight:stamina -2.25 legs, epicfight_poise:poise +24 legs	recipe crafting_shaped×1 [twilightforest:equipment/knightmetal_leggings]	2: apothic_compats:salvaging/twilightforest/knightmetal_armor, modulargolems:knightmetal_shinguard
+item	twilightforest:knightmetal_pickaxe	Knightmetal Pickaxe	durability 512, attack_damage +4 mainhand, attack_speed -2.8 mainhand, epicfight:stamina -1.5 mainhand, epicfight_poise:poise_damage +150 mainhand, epicfight_poise:stance_damage +8 mainhand	recipe crafting_shaped×1 [twilightforest:equipment/knightmetal_pickaxe]; loot twilightforest:entities/knight_phantom	1: apothic_compats:salvaging/twilightforest/knightmetal_tools
+item	twilightforest:knightmetal_ring	Knightmetal Loop		recipe crafting_shaped×1 [twilightforest:equipment/knightmetal_ring]	2: twilightforest:equipment/block_and_chain, twilightforest:equipment/knightmetal_shield
+item	twilightforest:knightmetal_shield	Knightmetal Shield	durability 1024, epicfight:stamina -4 mainhand, epicfight:stamina -4 offhand, epicfight_poise:poise +30 mainhand, epicfight_poise:poise +30 offhand	recipe crafting_shaped×1 [twilightforest:equipment/knightmetal_shield]
+item	twilightforest:knightmetal_sword	Knightmetal Greatsword	durability 512, epicfight:stamina -3 mainhand, epicfight_poise:poise_damage +200 mainhand, epicfight_poise:stance_damage +10 mainhand, attack_damage +14 mainhand, attack_speed -3 mainhand, movement_speed -15% mainhand	recipe crafting_shaped×1 [twilightforest:equipment/knightmetal_sword]; loot twilightforest:aurora_room, twilightforest:entities/knight_phantom	1: apothic_compats:salvaging/twilightforest/knightmetal_tools
+item	twilightforest:kobold_spawn_egg	Kobold Spawn Egg
+item	twilightforest:lamp_of_cinders	Lamp of Cinders	durability 1024	loot twilightforest:troll_vault_with_lamp
+item	twilightforest:lich_banner_pattern	Banner Pattern		recipe crafting_shapeless×1 [twilightforest:lich_banner_pattern]
+item	twilightforest:lich_boss_spawner	Lich Boss Spawner
+item	twilightforest:lich_spawn_egg	Twilight Lich Spawn Egg
+item	twilightforest:lich_tower_miniature_structure	Miniature Lich Tower		mined twilightforest:lich_tower_miniature_structure
+item	twilightforest:lich_trophy	Twilight Lich Trophy		mined twilightdelight:chaos_stew_block, twilightforest:lich_trophy (+1); loot twilightforest:entities/lich	5: ars_unification:cut/twilightdelight/cutting/lich_trophy, lead_leylines:cross_builder_stone (+3)
+item	twilightforest:lifedrain_scepter	Battlescepter of Life Draining	durability 99, attack_damage +1 mainhand	recipe create:filling×1, twilightdelight:scepter_duplicate×1 [create_shimmer:filling/lifedrain_scepter_repair (+1)]; loot twilightforest:entities/lich	7: create_shimmer:filling/lifedrain_scepter_repair, create_shimmer:scepter/lifedrain_scepter (+5)
+item	twilightforest:liveroot	Liveroot		recipe create:crushing×1, create:milling×1 [create_shimmer:crushing/liveroot_from_block (+1)]; mined twilightforest:liveroot_block; loot twilightforest:chests/tower_jars, twilightforest:chests/tower_room, twilightforest:hill_1	27: create_shimmer:compacting/charm_of_shimmer_base, create_shimmer:mixing/raw_knightmetal (+25)
+item	twilightforest:liveroot_block	Liveroots		recipe create_shimmer:transmutation×2 [create_shimmer:transmutation/mangrove_roots_to_liveroot (+1)]; mined twilightforest:liveroot_block	2: create_shimmer:crushing/liveroot_from_block, create_shimmer:milling/liveroot_milling
+item	twilightforest:locked_vanishing_block	Locked Vanishing Block		mined twilightforest:locked_vanishing_block
+item	twilightforest:lower_goblin_knight_spawn_egg	Goblin Knight Spawn Egg
+item	twilightforest:magic_beans	Magic Beans		mined twilightforest:beanstalk_leaves; loot twilightforest:entities/troll, twilightforest:troll_garden
+item	twilightforest:magic_map	Blank Magic Map		recipe crafting_shaped×1 [twilightforest:magic_map]; loot twilightforest:chests/tower_room, twilightforest:hill_2, twilightforest:hill_3
+item	twilightforest:magic_map_focus	Magic Map Focus		recipe crafting_shapeless×1, create:filling×1 [create_shimmer:filling/magic_map_focus (+1)]; loot twilightforest:entities/death_tome	1: twilightforest:magic_map
+item	twilightforest:magic_painting	Magic Painting
+item	twilightforest:maloberry	Maloberry	nutrition 1, saturation 0.8	mined twilightforest:maloberry_bush_berries	10: ars_unification:crush/oritech/pulverizer/biobasic, farmers_spell:alchemist_cooking/icebergcream (+8)
+item	twilightforest:maloberry_bush	Maloberry Bush		mined twilightforest:maloberry_bush
+item	twilightforest:mangrove_banister	Mangrove Banister		recipe crafting_shaped×1 [twilightforest:wood/mangrove_banister]; mined twilightforest:mangrove_banister
+item	twilightforest:mangrove_boat	Mangrove Boat		recipe crafting_shaped×1 [twilightforest:mangrove_boat]	1: twilightforest:mangrove_chest_boat
+item	twilightforest:mangrove_button	Mangrove Button		recipe crafting_shapeless×1, create:cutting×1 [create:cutting/runtime_generated/compat/twilightforest/mangrove_planks_to_mangrove_button (+1)]; mined twilightforest:mangrove_button
+item	twilightforest:mangrove_chest	Mangrove Chest		recipe crafting_shaped×1 [twilightforest:wood/mangrove_chest]; mined twilightforest:mangrove_chest	188: ae2:network/blocks/cell_workbench, ae2:tools/network_tool (+186)
+item	twilightforest:mangrove_chest_boat	Mangrove Boat with Chest		recipe crafting_shapeless×1 [twilightforest:mangrove_chest_boat]
+item	twilightforest:mangrove_door	Mangrove Door		recipe crafting_shaped×1, create:cutting×1 [create:cutting/runtime_generated/compat/twilightforest/mangrove_planks_to_mangrove_door (+1)]; mined twilightforest:mangrove_door	2: ars_unification:cut/fctf/mangrove_door, fctf:mangrove_door
+item	twilightforest:mangrove_drying_rack	Mangrove Drying Rack		recipe crafting_shaped×1 [twilightforest:wood/mangrove_drying_rack]; mined twilightforest:mangrove_drying_rack
+item	twilightforest:mangrove_fence	Mangrove Fence		recipe crafting_shaped×1, create:cutting×1 [create:cutting/runtime_generated/compat/twilightforest/mangrove_planks_to_mangrove_fence (+1)]; mined twilightforest:mangrove_fence	4: alchemistry:dissolver/fences/wooden, ars_unification:cut/mekanism/sawing/fences (+2)
+item	twilightforest:mangrove_fence_gate	Mangrove Fence Gate		recipe crafting_shaped×1, create:cutting×1 [create:cutting/runtime_generated/compat/twilightforest/mangrove_planks_to_mangrove_fence_gate (+1)]; mined twilightforest:mangrove_fence_gate	2: alchemistry:dissolver/fence_gates/wooden, createdieselgenerators:crushing/wood_chip_fence_gates
+item	twilightforest:mangrove_hanging_sign	Mangrove Hanging Sign		recipe crafting_shaped×1 [twilightforest:wood/mangrove_hanging_sign]; mined twilightforest:mangrove_hanging_sign, twilightforest:mangrove_wall_hanging_sign	2: ars_unification:cut/fctf/mangrove_hanging_sign, fctf:mangrove_hanging_sign
+item	twilightforest:mangrove_leaves	Mangrove Leaves		mined twilightforest:mangrove_leaves; loot botanytrees:tree_drops/twilightforest/mangrove	1: create_shimmer:mixing/shimmer_from_glowing_berries
+item	twilightforest:mangrove_log	Mangrove Log		mined twilightforest:mangrove_log; loot botanytrees:tree_drops/twilightforest/mangrove	6: ars_unification:cut/fctf/mangrove_log, create:cutting/runtime_generated/compat/twilightforest/mangrove_log_to_stripped_mangrove_log (+4)
+item	twilightforest:mangrove_planks	Mangrove Planks		recipe ars_unification:cut×3, crafting_shapeless×1, create:cutting×2, farmersdelight:cutting×4 [ars_unification:cut/fctf/mangrove_door (+9)]; mined twilightforest:mangrove_planks	21: create:cutting/runtime_generated/compat/twilightforest/mangrove_planks_to_mangrove_button, create:cutting/runtime_generated/compat/twilightforest/mangrove_planks_to_mangrove_door (+19)
+item	twilightforest:mangrove_pressure_plate	Mangrove Pressure Plate		recipe crafting_shaped×1, create:cutting×1 [create:cutting/runtime_generated/compat/twilightforest/mangrove_planks_to_mangrove_pressure_plate (+1)]; mined twilightforest:mangrove_pressure_plate
+item	twilightforest:mangrove_root	Mangrove Roots		mined twilightforest:mangrove_root
+item	twilightforest:mangrove_sapling	Mangrove Sapling		mined twilightforest:mangrove_leaves, twilightforest:mangrove_sapling (+1); loot botanytrees:tree_drops/twilightforest/mangrove, twilightforest:fallen_trunk_loot, twilightforest:tree_cache	3: ars_unification:crush/oritech/pulverizer/biobasic, botanytrees:twilightforest/mangrove (+1)
+item	twilightforest:mangrove_sign	Mangrove Sign		recipe crafting_shaped×1, create:cutting×1 [create:cutting/runtime_generated/compat/twilightforest/mangrove_planks_to_mangrove_sign (+1)]; mined twilightforest:mangrove_sign, twilightforest:mangrove_wall_sign	1: fctf:mangrove_sign
+item	twilightforest:mangrove_slab	Mangrove Slab		recipe crafting_shaped×1, create:cutting×1 [create:cutting/runtime_generated/compat/twilightforest/mangrove_planks_to_mangrove_slab (+1)]; mined twilightforest:mangrove_slab	3: twilightdelight:mangrove_cabinet, twilightforest:wood/mangrove_banister (+1)
+item	twilightforest:mangrove_stairs	Mangrove Stairs		recipe crafting_shaped×1, create:cutting×1 [create:cutting/runtime_generated/compat/twilightforest/mangrove_planks_to_mangrove_stairs (+1)]; mined twilightforest:mangrove_stairs
+item	twilightforest:mangrove_trapdoor	Mangrove Trapdoor		recipe crafting_shaped×1, create:cutting×1 [create:cutting/runtime_generated/compat/twilightforest/mangrove_planks_to_mangrove_trapdoor (+1)]; mined twilightforest:mangrove_trapdoor	3: ars_unification:cut/fctf/mangrove_trapdoor, fctf:mangrove_trapdoor (+1)
+item	twilightforest:mangrove_trapped_chest	Trapped Mangrove Chest		recipe crafting_shaped×1 [twilightforest:wood/mangrove_trapped_chest]; mined twilightforest:mangrove_trapped_chest	178: ae2:network/blocks/cell_workbench, ae2:tools/network_tool (+176)
+item	twilightforest:mangrove_wood	Mangrove Wood		recipe crafting_shaped×1 [twilightforest:wood/mangrove_wood]; mined twilightforest:mangrove_wood	4: ars_unification:cut/fctf/mangrove_wood, create:cutting/runtime_generated/compat/twilightforest/mangrove_wood_to_stripped_mangrove_wood (+2)
+item	twilightforest:mason_jar	Mason Jar		recipe crafting_shaped×1 [twilightforest:mason_jar]; mined twilightforest:mason_jar	2: twilightforest:cicada_jar, twilightforest:firefly_jar
+item	twilightforest:mayapple	Mayapple		recipe botanypots:crop×1 [botanypots:twilightforest/crop/mayapple]; mined twilightforest:mayapple, twilightforest:potted_mayapple	7: botanypots:twilightforest/crop/mayapple, create_shimmer:mixing/shimmer_from_glowing_berries (+5)
+item	twilightforest:maze_map	Blank Maze Map		recipe crafting_shaped×1 [twilightforest:maze_map]; loot twilightforest:labyrinth_room	1: twilightforest:ore_map
+item	twilightforest:maze_map_focus	Maze Map Focus		loot twilightforest:entities/minotaur, twilightforest:labyrinth_room, twilightforest:stronghold_room	2: twilightforest:maze_map, twilightforest:uncrafting_table
+item	twilightforest:maze_slime_ball	Maze Slimeball		recipe crafting_shapeless×1 [twilightforest:compressed_blocks/reversed/maze_slime_block]; loot twilightforest:entities/maze_slime	45: ars_nouveau:feather_falling_1, ars_nouveau:feather_falling_2 (+43)
+item	twilightforest:maze_slime_block	Maze Slime Block		recipe crafting_shaped×1 [twilightforest:compressed_blocks/maze_slime]; mined twilightforest:maze_slime_block	1: twilightforest:compressed_blocks/reversed/maze_slime_block
+item	twilightforest:maze_slime_spawn_egg	Maze Slime Spawn Egg
+item	twilightforest:maze_wafer	Maze Wafer	nutrition 4, saturation 4.8	recipe crafting_shaped×1 [twilightdelight:maze_wafer]; loot twilightforest:aurora_cache, twilightforest:aurora_room, twilightforest:labyrinth_dead_end (+4)	5: ars_unification:crush/oritech/pulverizer/biobasic, not_enough_glyphs:glyph_feed (+3)
+item	twilightforest:mazebreaker_pickaxe	Mazebreaker	durability 1561, attack_damage +4 mainhand, attack_speed -2.8 mainhand, epicfight:stamina -1.5 mainhand, epicfight_poise:poise_damage +150 mainhand, epicfight_poise:stance_damage +8 mainhand	loot twilightforest:labyrinth_vault_jackpot
+item	twilightforest:mazestone	Mazestone		mined twilightforest:mazestone	5: twilightforest:stonecutting/mazestone/cut_mazestone, twilightforest:stonecutting/mazestone/decorative_mazestone (+3)
+item	twilightforest:mazestone_border	Mazestone Border		recipe stonecutting×5 [twilightforest:stonecutting/cut_mazestone/mazestone_border (+4)]; mined twilightforest:mazestone_border	4: twilightforest:stonecutting/mazestone_border/cut_mazestone, twilightforest:stonecutting/mazestone_border/decorative_mazestone (+2)
+item	twilightforest:mazestone_brick	Mazestone Brick		recipe stonecutting×5 [twilightforest:stonecutting/cut_mazestone/mazestone_brick (+4)]; mined twilightforest:mazestone_brick	8: twilightdelight:fiery_cooking_pot, twilightdelight:maze_stove (+6)
+item	twilightforest:mazestone_mosaic	Mazestone Mosaic		recipe stonecutting×5 [twilightforest:stonecutting/cut_mazestone/mazestone_mosaic (+4)]; mined twilightforest:mazestone_mosaic	4: twilightforest:stonecutting/mazestone_mosaic/cut_mazestone, twilightforest:stonecutting/mazestone_mosaic/decorative_mazestone (+2)
+item	twilightforest:meef_jerky	Meef Jerky	nutrition 6, saturation 14.2	recipe twilightforest:drying×1 [twilightforest:meef_jerky]	2: ars_unification:crush/oritech/pulverizer/biobasic, not_enough_glyphs:glyph_feed
+item	twilightforest:meef_stroganoff	Meef Stroganoff	nutrition 8, saturation 9.6	recipe farmersdelight:cooking×1 [twilightdelight:cooking/meef_stroganoff]; loot twilightforest:entities/minoshroom	2: ars_unification:crush/oritech/pulverizer/biobasic, not_enough_glyphs:glyph_feed
+item	twilightforest:mining_banister	Minewood Banister		recipe crafting_shaped×1 [twilightforest:wood/mining_banister]; mined twilightforest:mining_banister
+item	twilightforest:mining_boat	Minewood Boat		recipe crafting_shaped×1 [twilightforest:mining_boat]	1: twilightforest:mining_chest_boat
+item	twilightforest:mining_button	Minewood Button		recipe crafting_shapeless×1, create:cutting×1 [create:cutting/runtime_generated/compat/twilightforest/mining_planks_to_mining_button (+1)]; mined twilightforest:mining_button
+item	twilightforest:mining_chest	Minewood Chest		recipe crafting_shaped×1 [twilightforest:wood/mining_chest]; mined twilightforest:mining_chest	188: ae2:network/blocks/cell_workbench, ae2:tools/network_tool (+186)
+item	twilightforest:mining_chest_boat	Minewood Boat with Chest		recipe crafting_shapeless×1 [twilightforest:mining_chest_boat]
+item	twilightforest:mining_door	Minewood Door		recipe crafting_shaped×1, create:cutting×1 [create:cutting/runtime_generated/compat/twilightforest/mining_planks_to_mining_door (+1)]; mined twilightforest:mining_door	2: ars_unification:cut/fctf/mining_door, fctf:mining_door
+item	twilightforest:mining_drying_rack	Minewood Drying Rack		recipe crafting_shaped×1 [twilightforest:wood/mining_drying_rack]; mined twilightforest:mining_drying_rack
+item	twilightforest:mining_fence	Minewood Fence		recipe crafting_shaped×1, create:cutting×1 [create:cutting/runtime_generated/compat/twilightforest/mining_planks_to_mining_fence (+1)]; mined twilightforest:mining_fence	4: alchemistry:dissolver/fences/wooden, ars_unification:cut/mekanism/sawing/fences (+2)
+item	twilightforest:mining_fence_gate	Minewood Fence Gate		recipe crafting_shaped×1, create:cutting×1 [create:cutting/runtime_generated/compat/twilightforest/mining_planks_to_mining_fence_gate (+1)]; mined twilightforest:mining_fence_gate	2: alchemistry:dissolver/fence_gates/wooden, createdieselgenerators:crushing/wood_chip_fence_gates
+item	twilightforest:mining_hanging_sign	Minewood Hanging Sign		recipe crafting_shaped×1 [twilightforest:wood/mining_hanging_sign]; mined twilightforest:mining_hanging_sign, twilightforest:mining_wall_hanging_sign	2: ars_unification:cut/fctf/mining_hanging_sign, fctf:mining_hanging_sign
+item	twilightforest:mining_leaves	Miner's Leaves		mined twilightforest:mining_leaves; loot botanytrees:tree_drops/twilightforest/mining	1: create_shimmer:mixing/shimmer_from_glowing_berries
+item	twilightforest:mining_log	Minewood Log		mined twilightforest:mining_log, twilightforest:mining_log_core; loot botanytrees:tree_drops/twilightforest/mining	6: ars_unification:cut/fctf/mining_log, create:cutting/runtime_generated/compat/twilightforest/mining_log_to_stripped_mining_log (+4)
+item	twilightforest:mining_log_core	Minewood Core
+item	twilightforest:mining_planks	Minewood Planks		recipe ars_unification:cut×3, crafting_shapeless×1, create:cutting×3, farmersdelight:cutting×4 [ars_unification:cut/fctf/mining_door (+10)]; mined twilightforest:mining_planks	21: create:cutting/runtime_generated/compat/twilightforest/mining_planks_to_mining_button, create:cutting/runtime_generated/compat/twilightforest/mining_planks_to_mining_door (+19)
+item	twilightforest:mining_pressure_plate	Minewood Pressure Plate		recipe crafting_shaped×1, create:cutting×1 [create:cutting/runtime_generated/compat/twilightforest/mining_planks_to_mining_pressure_plate (+1)]; mined twilightforest:mining_pressure_plate
+item	twilightforest:mining_sapling	Miner's Tree Sapling		mined twilightforest:mining_sapling, twilightforest:potted_mining_sapling; loot twilightforest:tree_cache	3: ars_unification:crush/oritech/pulverizer/biobasic, botanytrees:twilightforest/mining (+1)
+item	twilightforest:mining_sign	Minewood Sign		recipe crafting_shaped×1, create:cutting×1 [create:cutting/runtime_generated/compat/twilightforest/mining_planks_to_mining_sign (+1)]; mined twilightforest:mining_sign, twilightforest:mining_wall_sign	1: fctf:mining_sign
+item	twilightforest:mining_slab	Minewood Slab		recipe crafting_shaped×1, create:cutting×1 [create:cutting/runtime_generated/compat/twilightforest/mining_planks_to_mining_slab (+1)]; mined twilightforest:mining_slab	3: twilightdelight:mining_cabinet, twilightforest:wood/mining_banister (+1)
+item	twilightforest:mining_stairs	Minewood Stairs		recipe crafting_shaped×1, create:cutting×1 [create:cutting/runtime_generated/compat/twilightforest/mining_planks_to_mining_stairs (+1)]; mined twilightforest:mining_stairs
+item	twilightforest:mining_trapdoor	Minewood Trapdoor		recipe crafting_shaped×1, create:cutting×1 [create:cutting/runtime_generated/compat/twilightforest/mining_planks_to_mining_trapdoor (+1)]; mined twilightforest:mining_trapdoor	3: ars_unification:cut/fctf/mining_trapdoor, fctf:mining_trapdoor (+1)
+item	twilightforest:mining_trapped_chest	Trapped Minewood Chest		recipe crafting_shaped×1 [twilightforest:wood/mining_trapped_chest]; mined twilightforest:mining_trapped_chest	178: ae2:network/blocks/cell_workbench, ae2:tools/network_tool (+176)
+item	twilightforest:mining_wood	Minewood Wood		recipe crafting_shaped×1 [twilightforest:wood/mining_wood]; mined twilightforest:mining_wood	4: ars_unification:cut/fctf/mining_wood, create:cutting/runtime_generated/compat/twilightforest/mining_wood_to_stripped_mining_wood (+2)
+item	twilightforest:minoshroom_banner_pattern	Banner Pattern		recipe crafting_shapeless×1 [twilightforest:minoshroom_banner_pattern]
+item	twilightforest:minoshroom_boss_spawner	Minoshroom Boss Spawner
+item	twilightforest:minoshroom_spawn_egg	Minoshroom Spawn Egg
+item	twilightforest:minoshroom_trophy	Minoshroom Trophy		mined twilightforest:minoshroom_trophy, twilightforest:minoshroom_wall_trophy; loot twilightforest:entities/minoshroom	3: ars_unification:cut/twilightdelight/cutting/minoshroom_trophy, twilightdelight:cutting/minoshroom_trophy (+1)
+item	twilightforest:minotaur_labyrinth_miniature_structure	Miniature Minotaur Labyrinth		mined twilightforest:minotaur_labyrinth_miniature_structure
+item	twilightforest:minotaur_spawn_egg	Minotaur Spawn Egg
+item	twilightforest:mist_wolf_spawn_egg	Mist Wolf Spawn Egg
+item	twilightforest:monster_jerky	Monster Jerky	nutrition 4, saturation 2.2	recipe twilightforest:drying×1 [twilightforest:monster_jerky]	2: ars_unification:crush/oritech/pulverizer/biobasic, not_enough_glyphs:glyph_feed
+item	twilightforest:moon_dial	Moon Dial		loot twilightforest:graveyard
+item	twilightforest:moonworm	Moonworm		mined twilightforest:moonworm, twilightforest:moonworm_failed_to_place	5: ars_unification:crush/oritech/pulverizer/biobasic, ars_unification:cut/twilightdelight/cutting/raw_insect (+3)
+item	twilightforest:moonworm_queen	Moonworm Queen	durability 256	loot twilightforest:chests/tower_room, twilightforest:hill_3
+item	twilightforest:mosquito_swarm_spawn_egg	Mosquito Swarm Spawn Egg
+item	twilightforest:moss_patch	Moss Patch		recipe botanypots:crop×1 [botanypots:twilightforest/crop/moss_patch]; mined twilightforest:hollow_acacia_log_climbable, twilightforest:hollow_acacia_log_horizontal (+35)	16: botanypots:twilightforest/crop/moss_patch, create_shimmer:mixing/shimmer_from_glowing_berries (+14)
+item	twilightforest:moss_soup	Moss Soup	nutrition 5, saturation 6	recipe crafting_shapeless×1, farmersdelight:cooking×1 [twilightdelight:cooking/moss_soup (+1)]	2: ars_unification:crush/oritech/pulverizer/biobasic, not_enough_glyphs:glyph_feed
+item	twilightforest:mossy_castle_brick	Mossy Castle Brick		recipe crafting_shapeless×1 [twilightforest:castleblock/mossy_castle_brick]; mined twilightforest:mossy_castle_brick	8: twilightforest:castleblock/encased_castle_pillar, twilightforest:castleblock/mossy_castle_brick_stairs (+6)
+item	twilightforest:mossy_castle_brick_stairs	Mossy Castle Brick Stairs		recipe crafting_shaped×1, stonecutting×1 [twilightforest:castleblock/mossy_castle_brick_stairs (+1)]; mined twilightforest:mossy_castle_brick_stairs
+item	twilightforest:mossy_etched_nagastone	Mossy Etched Nagastone		recipe crafting_shapeless×1 [twilightforest:nagastone/mossy_etched_nagastone]; mined twilightforest:mossy_etched_nagastone	4: twilightforest:nagastone/mossy_nagastone_stairs_left, twilightforest:nagastone/mossy_nagastone_stairs_right (+2)
+item	twilightforest:mossy_mazestone	Mossy Mazestone Brick		recipe crafting_shapeless×1 [twilightforest:maze_stone/mossy_mazestone]; mined twilightforest:mossy_mazestone
+item	twilightforest:mossy_nagastone_pillar	Mossy Nagastone Pillar		recipe crafting_shapeless×1 [twilightforest:nagastone/mossy_nagastone_pillar]; mined twilightforest:mossy_nagastone_pillar
+item	twilightforest:mossy_nagastone_stairs_left	Mossy Nagastone Stairs (Left)		recipe crafting_shaped×1, stonecutting×2 [twilightforest:nagastone/mossy_nagastone_stairs_left (+2)]; mined twilightforest:mossy_nagastone_stairs_left	1: twilightforest:stonecutting/mossy_nagastone_stairs_left/mossy_nagastone_stairs_right
+item	twilightforest:mossy_nagastone_stairs_right	Mossy Nagastone Stairs (Right)		recipe crafting_shaped×1, stonecutting×2 [twilightforest:nagastone/mossy_nagastone_stairs_right (+2)]; mined twilightforest:mossy_nagastone_stairs_right	1: twilightforest:stonecutting/mossy_nagastone_stairs_right/mossy_nagastone_stairs_left
+item	twilightforest:mossy_towerwood	Mossy Towerwood Planks		recipe crafting_shapeless×1 [twilightforest:wood/mossy_towerwood]; mined twilightforest:mossy_towerwood
+item	twilightforest:mossy_underbrick	Mossy Underbrick		recipe crafting_shapeless×1 [twilightforest:mossy_underbrick]; mined twilightforest:mossy_underbrick
+item	twilightforest:mushgloom	Mushgloom		recipe ars_unification:cut×1, botanypots:crop×1, farmersdelight:cutting×1 [ars_unification:cut/twilightdelight/cutting/mushgloom_colony (+2)]; mined twilightdelight:mushgloom_colony, twilightforest:huge_mushgloom (+3); loot spectrum:chests/city_below/seed_vault_treasure	52: ars_unification:crush/mekanism/crushing/biofuel/mushrooms, biomeswevegone:foragers_table (+50)
+item	twilightforest:music_disc_findings	Music Disc		loot dungeons_arise:chests/mines_treasure_small, dungeons_arise:chests/mining_system/mining_system_barrels, dungeons_arise:chests/mushroom_mines/mushroom_mines_ores (+4)	6: ars_technica:blank_disc, eternal_starlight:ether_conversion/music_disc (+4)
+item	twilightforest:music_disc_home	Music Disc		loot dungeons_arise:chests/mines_treasure_small, dungeons_arise:chests/mining_system/mining_system_barrels, dungeons_arise:chests/mushroom_mines/mushroom_mines_ores (+4)	6: ars_technica:blank_disc, eternal_starlight:ether_conversion/music_disc (+4)
+item	twilightforest:music_disc_maker	Music Disc		loot dungeons_arise:chests/mines_treasure_small, dungeons_arise:chests/mining_system/mining_system_barrels, dungeons_arise:chests/mushroom_mines/mushroom_mines_ores (+4)	6: ars_technica:blank_disc, eternal_starlight:ether_conversion/music_disc (+4)
+item	twilightforest:music_disc_motion	Music Disc		loot dungeons_arise:chests/mines_treasure_small, dungeons_arise:chests/mining_system/mining_system_barrels, dungeons_arise:chests/mushroom_mines/mushroom_mines_ores (+4)	6: ars_technica:blank_disc, eternal_starlight:ether_conversion/music_disc (+4)
+item	twilightforest:music_disc_radiance	Music Disc		loot dungeons_arise:chests/mines_treasure_small, dungeons_arise:chests/mining_system/mining_system_barrels, dungeons_arise:chests/mushroom_mines/mushroom_mines_ores (+4)	6: ars_technica:blank_disc, eternal_starlight:ether_conversion/music_disc (+4)
+item	twilightforest:music_disc_steps	Music Disc		loot dungeons_arise:chests/mines_treasure_small, dungeons_arise:chests/mining_system/mining_system_barrels, dungeons_arise:chests/mushroom_mines/mushroom_mines_ores (+4)	6: ars_technica:blank_disc, eternal_starlight:ether_conversion/music_disc (+4)
+item	twilightforest:music_disc_superstitious	Music Disc		loot dungeons_arise:chests/mines_treasure_small, dungeons_arise:chests/mining_system/mining_system_barrels, dungeons_arise:chests/mushroom_mines/mushroom_mines_ores (+4)	6: ars_technica:blank_disc, eternal_starlight:ether_conversion/music_disc (+4)
+item	twilightforest:music_disc_thread	Music Disc		loot dungeons_arise:chests/mines_treasure_small, dungeons_arise:chests/mining_system/mining_system_barrels, dungeons_arise:chests/mushroom_mines/mushroom_mines_ores (+4)	6: ars_technica:blank_disc, eternal_starlight:ether_conversion/music_disc (+4)
+item	twilightforest:music_disc_wayfarer	Music Disc		loot dungeons_arise:chests/mines_treasure_small, dungeons_arise:chests/mining_system/mining_system_barrels, dungeons_arise:chests/mushroom_mines/mushroom_mines_ores (+4)	6: ars_technica:blank_disc, eternal_starlight:ether_conversion/music_disc (+4)
+item	twilightforest:mutton_jerky	Mutton Jerky	nutrition 4, saturation 10.8	recipe twilightforest:drying×1 [twilightforest:mutton_jerky]; loot twilightforest:camp_drying_rack, twilightforest:camp_pot, twilightforest:camp_tent	2: ars_unification:crush/oritech/pulverizer/biobasic, not_enough_glyphs:glyph_feed
+item	twilightforest:mystic_crown	Mystic Crown	armor +2 head, epicfight_poise:poise +8 head	recipe crafting_shaped×1 [twilightforest:mystic_crown]	1: twilight_spellbooks:smithing/tarnished_lich_crown_smithing
+item	twilightforest:naga_banner_pattern	Banner Pattern		recipe crafting_shapeless×1 [twilightforest:naga_banner_pattern]
+item	twilightforest:naga_boss_spawner	Naga Boss Spawner
+item	twilightforest:naga_chestplate	Naga Scale Tunic	durability 336, armor +7 chest, armor_toughness +0.5 chest, epicfight:stamina -1.5 chest, epicfight_poise:poise +28 chest	recipe crafting_shaped×1 [twilightforest:equipment/naga_chestplate]	1: modulargolems:naga_chestplate
+item	twilightforest:naga_courtyard_miniature_structure	Miniature Naga Courtyard		mined twilightforest:naga_courtyard_miniature_structure
+item	twilightforest:naga_leggings	Naga Scale Leggings	durability 315, armor +6 legs, armor_toughness +0.5 legs, epicfight:stamina -2.25 legs, epicfight_poise:poise +24 legs	recipe crafting_shaped×1 [twilightforest:equipment/naga_leggings]	1: modulargolems:naga_shinguard
+item	twilightforest:naga_scale	Naga Scale		recipe ars_unification:cut×2, create:crushing×4, farmersdelight:cutting×2 [ars_unification:cut/twilightdelight/cutting/naga_trophy (+7)]; loot twilightforest:entities/naga	12: ars_unification:cut/twilightdelight/cutting/naga_scale, modulargolems:naga (+10)
+item	twilightforest:naga_spawn_egg	Naga Spawn Egg
+item	twilightforest:naga_trophy	Naga Trophy		recipe create:crushing×1 [modulargolems:crushing/naga_helmet]; mined twilightforest:naga_trophy, twilightforest:naga_wall_trophy; loot twilightforest:entities/naga	4: ars_unification:cut/twilightdelight/cutting/naga_trophy, modulargolems:naga_helmet (+2)
+item	twilightforest:nagastone	Nagastone		mined twilightforest:nagastone
+item	twilightforest:nagastone_head	Nagastone Head		mined twilightforest:nagastone_head
+item	twilightforest:nagastone_pillar	Nagastone Pillar		mined twilightforest:nagastone_pillar	2: twilightforest:nagastone/mossy_nagastone_pillar, twilightforest:nagastone/smelted_cracked_nagastone_pillar
+item	twilightforest:nagastone_stairs_left	Nagastone Stairs (Left)		recipe crafting_shaped×1, stonecutting×2 [twilightforest:nagastone/nagastone_stairs_left (+2)]; mined twilightforest:nagastone_stairs_left	1: twilightforest:stonecutting/nagastone_stairs_left/nagastone_stairs_right
+item	twilightforest:nagastone_stairs_right	Nagastone Stairs (Right)		recipe crafting_shaped×1, stonecutting×2 [twilightforest:nagastone/nagastone_stairs_right (+2)]; mined twilightforest:nagastone_stairs_right	1: twilightforest:stonecutting/nagastone_stairs_right/nagastone_stairs_left
+item	twilightforest:oak_banister	Oak Banister		recipe crafting_shaped×1 [twilightforest:wood/oak_banister]; mined twilightforest:oak_banister
+item	twilightforest:oak_drying_rack	Oak Drying Rack		recipe crafting_shaped×1 [twilightforest:wood/oak_drying_rack]; mined twilightforest:oak_drying_rack
+item	twilightforest:orange_force_field	Orange Force Field
+item	twilightforest:ore_magnet	Ore Magnet	durability 64	loot twilightforest:hill_1, twilightforest:hill_2, twilightforest:hill_3	1: twilightforest:add_modifier_to_travellers_gear/travellers_vest/arrow_magnetism_modifier
+item	twilightforest:ore_map	Blank Maze/Ore Map		recipe crafting_shapeless×1 [twilightforest:ore_map]
+item	twilightforest:ore_meter	Ore Meter		loot twilightforest:hill_1
+item	twilightforest:peacock_feather_fan	Peacock Feather Fan	durability 1024, attack_damage +3 mainhand, attack_speed -2.5 mainhand	recipe crafting_shaped×1 [twilightmortisbows:peacock_feather_fan]; loot twilightforest:chests/tower_room, twilightforest:hill_2
+item	twilightforest:penguin_spawn_egg	Penguin Spawn Egg
+item	twilightforest:phantom_chestplate	Phantom Chestplate	durability 480, armor +8 chest, armor_toughness +2.5 chest, epicfight:stamina -2.25 chest, epicfight_poise:poise +32 chest	loot twilightforest:entities/knight_phantom	2: ars_unification:cut/twilightdelight/cutting/phantom_chestplate, twilightdelight:cutting/phantom_chestplate
+item	twilightforest:phantom_helmet	Phantom Helmet	durability 330, armor +3 head, armor_toughness +2.5 head, epicfight:stamina -0.75 head, epicfight_poise:poise +12 head	recipe ars_unification:cut×1, farmersdelight:cutting×1 [ars_unification:cut/twilightdelight/cutting/knight_phantom_trophy (+1)]; mined twilightdelight:delicious_in_maze; loot twilightforest:entities/knight_phantom	3: ars_unification:cut/twilightdelight/cutting/phantom_helmet, twilightdelight:cooking/delicious_in_maze (+1)
+item	twilightforest:piglin_skull_candle	Piglin Skull Candle
+item	twilightforest:pinch_beetle_spawn_egg	Pinch Beetle Spawn Egg
+item	twilightforest:pink_castle_door	Magenta Castle Door		recipe crafting_shapeless×1 [create_shimmer:crafting/pink_castle_door]; mined twilightforest:pink_castle_door
+item	twilightforest:pink_castle_rune_brick	Magenta Castle Rune Brick		mined twilightforest:pink_castle_rune_brick
+item	twilightforest:pink_force_field	Magenta Force Field
+item	twilightforest:player_skull_candle	Player Skull Candle
+item	twilightforest:pocket_watch	Rabbit's Pocket Watch		loot twilightforest:hill_2
+item	twilightforest:pork_jerky	Pork Jerky	nutrition 6, saturation 14.2	recipe twilightforest:drying×1 [twilightforest:pork_jerky]; loot twilightforest:camp_drying_rack, twilightforest:camp_pot, twilightforest:camp_tent	2: ars_unification:crush/oritech/pulverizer/biobasic, not_enough_glyphs:glyph_feed
+item	twilightforest:quest_ram_banner_pattern	Banner Pattern
+item	twilightforest:quest_ram_spawn_egg	Questing Ram Spawn Egg
+item	twilightforest:quest_ram_trophy	Questing Ram Trophy		mined twilightforest:quest_ram_trophy, twilightforest:quest_ram_wall_trophy; loot twilightforest:entities/questing_ram_rewards	2: ars_unification:cut/twilightdelight/cutting/quest_ram_trophy, twilightdelight:cutting/quest_ram_trophy
+item	twilightforest:rabbit_jerky	Rabbit Jerky	nutrition 4, saturation 7.4	recipe twilightforest:drying×1 [twilightforest:rabbit_jerky]; loot twilightforest:camp_drying_rack, twilightforest:camp_pot	2: ars_unification:crush/oritech/pulverizer/biobasic, not_enough_glyphs:glyph_feed
+item	twilightforest:rainbow_oak_leaves	Rainbow Oak Leaves		mined twilightforest:rainbow_oak_leaves; loot botanytrees:tree_drops/twilightforest/rainbow_oak	1: create_shimmer:mixing/shimmer_from_glowing_berries
+item	twilightforest:rainbow_oak_sapling	Rainbow Oak Sapling		mined twilightforest:potted_rainbow_oak_sapling, twilightforest:rainbow_oak_leaves (+1); loot botanytrees:tree_drops/twilightforest/rainbow_oak	3: ars_unification:crush/oritech/pulverizer/biobasic, botanytrees:twilightforest/rainbow_oak (+1)
+item	twilightforest:rainy_cloud	Rainy Cloud		recipe crafting_shaped×1 [twilightforest:rainy_cloud]; mined twilightforest:rainy_cloud
+item	twilightforest:raspberry	Raspberry	nutrition 1, saturation 0.8	mined twilightforest:raspberry_bush_berries	10: ars_unification:crush/oritech/pulverizer/biobasic, farmers_spell:alchemist_cooking/icebergcream (+8)
+item	twilightforest:raspberry_bush	Raspberry Bush		mined twilightforest:raspberry_bush
+item	twilightforest:raven_feather	Raven Feather		loot twilightforest:chests/tower_foyer, twilightforest:chests/tower_jars, twilightforest:entities/raven	30: ars_nouveau:belt_of_unstable_gifts, ars_nouveau:glyph_bubble (+28)
+item	twilightforest:raven_spawn_egg	Raven Spawn Egg
+item	twilightforest:raw_ironwood	Raw Ironwood		recipe crafting_shapeless×2 [twilightdelight:raw_ironwood (+1)]; loot twilightforest:fancy_well, twilightforest:well	3: twilightdelight:twilight_spring, twilightforest:material/blasted_ironwood_ingot (+1)
+item	twilightforest:raw_meef	Raw Meef	nutrition 2, saturation 0.8	recipe ars_unification:cut×1, farmersdelight:cutting×1 [ars_unification:cut/twilightdelight/cutting/minoshroom_trophy (+1)]; loot twilightforest:entities/minotaur	31: ars_unification:crush/oritech/pulverizer/biobasic, ars_unification:cut/twilightdelight/cutting/raw_meef_slice (+29)
+item	twilightforest:raw_venison	Raw Venison	nutrition 2, saturation 1.2	loot twilightforest:entities/deer	30: ars_unification:crush/oritech/pulverizer/biobasic, ars_unification:cut/twilightdelight/cutting/raw_venison_rib (+28)
+item	twilightforest:reappearing_block	Reappearing Block		recipe crafting_shaped×1 [twilightforest:reappearing_block]; mined twilightforest:reappearing_block	1: create_shimmer:crafting/castle_door
+item	twilightforest:red_thread	Red Thread		mined twilightforest:red_thread; loot twilightforest:labyrinth_dead_end, twilightforest:labyrinth_room	2: twilightdelight:cooking/red_thread_pasta, twilightforest:add_modifier_to_travellers_gear/travellers_goggles/red_thread_vision_modifier
+item	twilightforest:redcap_sapper_spawn_egg	Redcap Sapper Spawn Egg
+item	twilightforest:redcap_spawn_egg	Redcap Spawn Egg
+item	twilightforest:root	Roots		mined twilightforest:root	1: create_shimmer:transmutation/root_to_liveroot
+item	twilightforest:root_strand	Root Strands		recipe botanypots:crop×1 [botanypots:twilightforest/crop/root_strand]; mined twilightforest:root_strand	5: botanypots:twilightforest/crop/root_strand, twilightdelight:cooking/thousand_plant_stew (+3)
+item	twilightforest:rope	Rope		recipe crafting_shaped×1 [twilightforest:rope]; mined twilightforest:rope	1: comforts:shapeless_rope_and_nail
+item	twilightforest:salmon_jerky	Salmon Jerky	nutrition 4, saturation 10.8	recipe twilightforest:drying×1 [twilightforest:salmon_jerky]	2: ars_unification:crush/oritech/pulverizer/biobasic, not_enough_glyphs:glyph_feed
+item	twilightforest:seeker_bow	Seeker Bow	durability 384	loot twilightforest:entities/snow_queen
+item	twilightforest:shika_senbei	Shika Senbei	nutrition 4, saturation 8	recipe crafting_shapeless×1 [twilightdelight:shika_senbei]; loot twilightforest:chests/basement, twilightforest:fallen_trunk_loot
+item	twilightforest:sinister_spawner	Sinister Spawner
+item	twilightforest:skeleton_druid_spawn_egg	Skeleton Druid Spawn Egg
+item	twilightforest:skeleton_skull_candle	Skeleton Skull Candle
+item	twilightforest:skull_chest	Skull Chest			1: twilightforest:relinquish_keepsakes
+item	twilightforest:skyberry	Skyberry	nutrition 1, saturation 0.8	mined twilightforest:skyberry_bush_berries	9: ars_unification:crush/oritech/pulverizer/biobasic, farmers_spell:alchemist_cooking/icebergcream (+7)
+item	twilightforest:skyberry_bush	Skyberry Bush		mined twilightforest:skyberry_bush
+item	twilightforest:slider	Slide Trap
+item	twilightforest:slime_beetle_spawn_egg	Slime Beetle Spawn Egg
+item	twilightforest:smoker	Smoker		mined twilightforest:smoker	1: twilightforest:encased_smoker
+item	twilightforest:snow_guardian_spawn_egg	Snow Guardian Spawn Egg
+item	twilightforest:snow_queen_banner_pattern	Banner Pattern		recipe crafting_shapeless×1 [twilightforest:snow_queen_banner_pattern]
+item	twilightforest:snow_queen_boss_spawner	Snow Queen Boss Spawner
+item	twilightforest:snow_queen_spawn_egg	Snow Queen Spawn Egg
+item	twilightforest:snow_queen_trophy	Snow Queen Trophy		mined twilightforest:snow_queen_trophy, twilightforest:snow_queen_wall_trophy; loot twilightforest:entities/snow_queen	3: ars_unification:cut/twilightdelight/cutting/snow_queen_trophy, twilightdelight:cutting/snow_queen_trophy (+1)
+item	twilightforest:snowy_cloud	Snowy Cloud		recipe crafting_shaped×1 [twilightforest:snowy_cloud]; mined twilightforest:snowy_cloud
+item	twilightforest:sorting_banister	Sortingwood Banister		recipe crafting_shaped×1 [twilightforest:wood/sorting_banister]; mined twilightforest:sorting_banister
+item	twilightforest:sorting_boat	Sortingwood Boat		recipe crafting_shaped×1 [twilightforest:sorting_boat]	1: twilightforest:sorting_chest_boat
+item	twilightforest:sorting_button	Sortingwood Button		recipe crafting_shapeless×1, create:cutting×1 [create:cutting/runtime_generated/compat/twilightforest/sorting_planks_to_sorting_button (+1)]; mined twilightforest:sorting_button
+item	twilightforest:sorting_chest	Sortingwood Chest		recipe crafting_shaped×1 [twilightforest:wood/sorting_chest]; mined twilightforest:sorting_chest	188: ae2:network/blocks/cell_workbench, ae2:tools/network_tool (+186)
+item	twilightforest:sorting_chest_boat	Sortingwood Boat with Chest		recipe crafting_shapeless×1 [twilightforest:sorting_chest_boat]
+item	twilightforest:sorting_door	Sortingwood Door		recipe crafting_shaped×1, create:cutting×1 [create:cutting/runtime_generated/compat/twilightforest/sorting_planks_to_sorting_door (+1)]; mined twilightforest:sorting_door	2: ars_unification:cut/fctf/sorting_door, fctf:sorting_door
+item	twilightforest:sorting_drying_rack	Sortingwood Drying Rack		recipe crafting_shaped×1 [twilightforest:wood/sorting_drying_rack]; mined twilightforest:sorting_drying_rack
+item	twilightforest:sorting_fence	Sortingwood Fence		recipe crafting_shaped×1, create:cutting×1 [create:cutting/runtime_generated/compat/twilightforest/sorting_planks_to_sorting_fence (+1)]; mined twilightforest:sorting_fence	4: alchemistry:dissolver/fences/wooden, ars_unification:cut/mekanism/sawing/fences (+2)
+item	twilightforest:sorting_fence_gate	Sortingwood Fence Gate		recipe crafting_shaped×1, create:cutting×1 [create:cutting/runtime_generated/compat/twilightforest/sorting_planks_to_sorting_fence_gate (+1)]; mined twilightforest:sorting_fence_gate	2: alchemistry:dissolver/fence_gates/wooden, createdieselgenerators:crushing/wood_chip_fence_gates
+item	twilightforest:sorting_hanging_sign	Sortingwood Hanging Sign		recipe crafting_shaped×1 [twilightforest:wood/sorting_hanging_sign]; mined twilightforest:sorting_hanging_sign, twilightforest:sorting_wall_hanging_sign	2: ars_unification:cut/fctf/sorting_hanging_sign, fctf:sorting_hanging_sign
+item	twilightforest:sorting_leaves	Sorting Leaves		mined twilightforest:sorting_leaves; loot botanytrees:tree_drops/twilightforest/sorting	1: create_shimmer:mixing/shimmer_from_glowing_berries
+item	twilightforest:sorting_log	Sortingwood Log		mined twilightforest:sorting_log, twilightforest:sorting_log_core; loot botanytrees:tree_drops/twilightforest/sorting	6: ars_unification:cut/fctf/sorting_log, create:cutting/runtime_generated/compat/twilightforest/sorting_log_to_stripped_sorting_log (+4)
+item	twilightforest:sorting_log_core	Sortingwood Engine
+item	twilightforest:sorting_planks	Sortingwood Planks		recipe ars_unification:cut×3, crafting_shapeless×1, create:cutting×3, farmersdelight:cutting×4 [ars_unification:cut/fctf/sorting_door (+10)]; mined twilightforest:sorting_planks	21: create:cutting/runtime_generated/compat/twilightforest/sorting_planks_to_sorting_button, create:cutting/runtime_generated/compat/twilightforest/sorting_planks_to_sorting_door (+19)
+item	twilightforest:sorting_pressure_plate	Sortingwood Pressure Plate		recipe crafting_shaped×1, create:cutting×1 [create:cutting/runtime_generated/compat/twilightforest/sorting_planks_to_sorting_pressure_plate (+1)]; mined twilightforest:sorting_pressure_plate
+item	twilightforest:sorting_sapling	Sorting Tree Sapling		mined twilightforest:potted_sorting_sapling, twilightforest:sorting_sapling; loot twilightforest:tree_cache	3: ars_unification:crush/oritech/pulverizer/biobasic, botanytrees:twilightforest/sorting (+1)
+item	twilightforest:sorting_sign	Sortingwood Sign		recipe crafting_shaped×1, create:cutting×1 [create:cutting/runtime_generated/compat/twilightforest/sorting_planks_to_sorting_sign (+1)]; mined twilightforest:sorting_sign, twilightforest:sorting_wall_sign	1: fctf:sorting_sign
+item	twilightforest:sorting_slab	Sortingwood Slab		recipe crafting_shaped×1, create:cutting×1 [create:cutting/runtime_generated/compat/twilightforest/sorting_planks_to_sorting_slab (+1)]; mined twilightforest:sorting_slab	3: twilightdelight:sorting_cabinet, twilightforest:wood/sorting_banister (+1)
+item	twilightforest:sorting_stairs	Sortingwood Stairs		recipe crafting_shaped×1, create:cutting×1 [create:cutting/runtime_generated/compat/twilightforest/sorting_planks_to_sorting_stairs (+1)]; mined twilightforest:sorting_stairs
+item	twilightforest:sorting_trapdoor	Sortingwood Trapdoor		recipe crafting_shaped×1, create:cutting×1 [create:cutting/runtime_generated/compat/twilightforest/sorting_planks_to_sorting_trapdoor (+1)]; mined twilightforest:sorting_trapdoor	3: ars_unification:cut/fctf/sorting_trapdoor, fctf:sorting_trapdoor (+1)
+item	twilightforest:sorting_trapped_chest	Trapped Sortingwood Chest		recipe crafting_shaped×1 [twilightforest:wood/sorting_trapped_chest]; mined twilightforest:sorting_trapped_chest	178: ae2:network/blocks/cell_workbench, ae2:tools/network_tool (+176)
+item	twilightforest:sorting_wood	Sortingwood Wood		recipe crafting_shaped×1 [twilightforest:wood/sorting_wood]; mined twilightforest:sorting_wood	4: ars_unification:cut/fctf/sorting_wood, create:cutting/runtime_generated/compat/twilightforest/sorting_wood_to_stripped_sorting_wood (+2)
+item	twilightforest:spiral_bricks	Spiral Bricks		recipe crafting_shaped×1, stonecutting×1 [twilightforest:nagastone/nagastone_spiral (+1)]; mined twilightforest:spiral_bricks
+item	twilightforest:spruce_banister	Spruce Banister		recipe crafting_shaped×1 [twilightforest:wood/spruce_banister]; mined twilightforest:spruce_banister
+item	twilightforest:spruce_drying_rack	Spruce Drying Rack		recipe crafting_shaped×1 [twilightforest:wood/spruce_drying_rack]; mined twilightforest:spruce_drying_rack
+item	twilightforest:squirrel_spawn_egg	Squirrel Spawn Egg
+item	twilightforest:stable_ice_core_spawn_egg	Stable Ice Core Spawn Egg
+item	twilightforest:stale_bread	Stale Bread	durability 59, attack_damage +3 mainhand, attack_speed -2.4 mainhand, epicfight_poise:poise_damage +110 mainhand, epicfight_poise:stance_damage +6 mainhand	recipe twilightforest:drying×1 [twilightforest:stale_bread]
+item	twilightforest:steeleaf_axe	Steeleaf Axe	durability 131, epicfight:stamina -1.5 mainhand, epicfight_poise:poise_damage +150 mainhand, epicfight_poise:stance_damage +8 mainhand, attack_damage +4.5 mainhand, attack_speed -2.7 mainhand	recipe crafting_shaped×1 [twilightforest:equipment/steeleaf_axe]; loot twilightforest:labyrinth_vault	1: apothic_compats:salvaging/twilightforest/steeleaf_tools
+item	twilightforest:steeleaf_block	Block of Steeleaf		recipe crafting_shaped×1 [twilightforest:compressed_blocks/steeleaf_block]; mined twilightforest:steeleaf_block	2: create_shimmer:mixing/shimmer_from_glowing_berries, twilightforest:compressed_blocks/reversed/steeleaf_block
+item	twilightforest:steeleaf_boots	Steeleaf Boots	durability 130, armor +3 feet, armor_toughness +0 feet, epicfight:stamina -0.75 feet, epicfight_poise:poise +12 feet	recipe crafting_shaped×1 [twilightforest:equipment/steeleaf_boots]; loot twilightforest:darktower_key, twilightforest:labyrinth_room, twilightforest:labyrinth_vault (+1)	1: apothic_compats:salvaging/twilightforest/steeleaf_armor
+item	twilightforest:steeleaf_chestplate	Steeleaf Chestplate	durability 160, armor +8 chest, armor_toughness +0 chest, epicfight:stamina -2.25 chest, epicfight_poise:poise +32 chest	recipe crafting_shaped×1 [twilightforest:equipment/steeleaf_chestplate]; loot twilightforest:darktower_key, twilightforest:labyrinth_room, twilightforest:labyrinth_vault (+1)	1: apothic_compats:salvaging/twilightforest/steeleaf_armor
+item	twilightforest:steeleaf_helmet	Steeleaf Helmet	durability 110, armor +3 head, armor_toughness +0 head, epicfight:stamina -0.75 head, epicfight_poise:poise +12 head	recipe crafting_shaped×1 [twilightforest:equipment/steeleaf_helmet]; loot twilightforest:darktower_key, twilightforest:labyrinth_room, twilightforest:labyrinth_vault (+1)	1: apothic_compats:salvaging/twilightforest/steeleaf_armor
+item	twilightforest:steeleaf_hoe	Steeleaf Hoe	durability 131, attack_damage +0 mainhand, attack_speed -0.5 mainhand, epicfight_poise:poise_damage +50 mainhand, epicfight_poise:stance_damage +4 mainhand	recipe crafting_shaped×1 [twilightforest:equipment/steeleaf_hoe]	1: apothic_compats:salvaging/twilightforest/steeleaf_tools
+item	twilightforest:steeleaf_ingot	Steeleaf		recipe apotheosis:salvaging×2, crafting_shapeless×1, create:crushing×3, modulargolems:golem_part_blasting×1 (+1) [apothic_compats:salvaging/twilightforest/steeleaf_armor (+7)]; mined twilightdelight:ironwood_leaves; loot twilightforest:darktower_cache, twilightforest:darktower_key, twilightforest:hill_1 (+5)	44: advanced_ae:eaelargeappupgrade, advanced_ae:smallappupgrade (+42)
+item	twilightforest:steeleaf_leggings	Steeleaf Leggings	durability 150, armor +6 legs, armor_toughness +0 legs, epicfight:stamina -2.25 legs, epicfight_poise:poise +24 legs	recipe crafting_shaped×1 [twilightforest:equipment/steeleaf_leggings]; loot twilightforest:darktower_key, twilightforest:labyrinth_room, twilightforest:labyrinth_vault (+1)	1: apothic_compats:salvaging/twilightforest/steeleaf_armor
+item	twilightforest:steeleaf_pickaxe	Steeleaf Pickaxe	durability 131, attack_damage +4 mainhand, attack_speed -2.8 mainhand, epicfight:stamina -1.5 mainhand, epicfight_poise:poise_damage +150 mainhand, epicfight_poise:stance_damage +8 mainhand	recipe crafting_shaped×1 [twilightforest:equipment/steeleaf_pickaxe]; loot twilightforest:darktower_key, twilightforest:labyrinth_room, twilightforest:labyrinth_vault (+1)	1: apothic_compats:salvaging/twilightforest/steeleaf_tools
+item	twilightforest:steeleaf_shovel	Steeleaf Shovel	durability 131, attack_damage +4.5 mainhand, attack_speed -3 mainhand, epicfight:stamina -3 mainhand, epicfight_poise:poise_damage +200 mainhand, epicfight_poise:stance_damage +10 mainhand	recipe crafting_shaped×1 [twilightforest:equipment/steeleaf_shovel]; loot twilightforest:labyrinth_vault	1: apothic_compats:salvaging/twilightforest/steeleaf_tools
+item	twilightforest:steeleaf_sword	Steeleaf Sword	durability 131, attack_damage +6 mainhand, attack_speed -2.4 mainhand, epicfight_poise:poise_damage +110 mainhand, epicfight_poise:stance_damage +6 mainhand	recipe crafting_shaped×1 [twilightforest:equipment/steeleaf_sword]; loot twilightforest:labyrinth_vault, twilightforest:stronghold_cache, twilightforest:stronghold_room	1: apothic_compats:salvaging/twilightforest/steeleaf_tools
+item	twilightforest:stingberry	Stingberry	nutrition 1, saturation 0.8	mined twilightforest:stingberry_bush_berries	9: ars_unification:crush/oritech/pulverizer/biobasic, farmers_spell:alchemist_cooking/icebergcream (+7)
+item	twilightforest:stingberry_bush	Stingberry Bush		mined twilightforest:stingberry_bush
+item	twilightforest:stripped_canopy_log	Stripped Canopy Tree Log		recipe ars_unification:cut×1, create:cutting×1, farmersdelight:cutting×2 [ars_unification:cut/fctf/canopy_log (+3)]; mined twilightforest:stripped_canopy_log	11: alloyed:item_application/bronze_casing_from_log, alloyed:item_application/steel_casing_from_log (+9)
+item	twilightforest:stripped_canopy_wood	Stripped Canopy Tree Wood		recipe ars_unification:cut×1, crafting_shaped×1, create:cutting×1, farmersdelight:cutting×2 [ars_unification:cut/fctf/canopy_wood (+4)]; mined twilightforest:stripped_canopy_wood	9: alloyed:item_application/bronze_casing_from_wood, alloyed:item_application/steel_casing_from_wood (+7)
+item	twilightforest:stripped_dark_log	Stripped Darkwood Log		recipe ars_unification:cut×1, create:cutting×1, farmersdelight:cutting×2 [ars_unification:cut/fctf/dark_log (+3)]; mined twilightforest:stripped_dark_log	11: alloyed:item_application/bronze_casing_from_log, alloyed:item_application/steel_casing_from_log (+9)
+item	twilightforest:stripped_dark_wood	Stripped Darkwood Wood		recipe ars_unification:cut×1, crafting_shaped×1, create:cutting×1, farmersdelight:cutting×2 [ars_unification:cut/fctf/dark_wood (+4)]; mined twilightforest:stripped_dark_wood	9: alloyed:item_application/bronze_casing_from_wood, alloyed:item_application/steel_casing_from_wood (+7)
+item	twilightforest:stripped_mangrove_log	Stripped Mangrove Log		recipe ars_unification:cut×1, create:cutting×1, farmersdelight:cutting×2 [ars_unification:cut/fctf/mangrove_log (+3)]; mined twilightforest:stripped_mangrove_log	11: alloyed:item_application/bronze_casing_from_log, alloyed:item_application/steel_casing_from_log (+9)
+item	twilightforest:stripped_mangrove_wood	Stripped Mangrove Wood		recipe ars_unification:cut×1, crafting_shaped×1, create:cutting×1, farmersdelight:cutting×2 [ars_unification:cut/fctf/mangrove_wood (+4)]; mined twilightforest:stripped_mangrove_wood	9: alloyed:item_application/bronze_casing_from_wood, alloyed:item_application/steel_casing_from_wood (+7)
+item	twilightforest:stripped_mining_log	Stripped Minewood Log		recipe ars_unification:cut×1, create:cutting×1, farmersdelight:cutting×2 [ars_unification:cut/fctf/mining_log (+3)]; mined twilightforest:stripped_mining_log	11: alloyed:item_application/bronze_casing_from_log, alloyed:item_application/steel_casing_from_log (+9)
+item	twilightforest:stripped_mining_wood	Stripped Minewood Wood		recipe ars_unification:cut×1, crafting_shaped×1, create:cutting×1, farmersdelight:cutting×2 [ars_unification:cut/fctf/mining_wood (+4)]; mined twilightforest:stripped_mining_wood	9: alloyed:item_application/bronze_casing_from_wood, alloyed:item_application/steel_casing_from_wood (+7)
+item	twilightforest:stripped_sorting_log	Stripped Sortingwood Log		recipe ars_unification:cut×1, create:cutting×1, farmersdelight:cutting×2 [ars_unification:cut/fctf/sorting_log (+3)]; mined twilightforest:stripped_sorting_log	11: alloyed:item_application/bronze_casing_from_log, alloyed:item_application/steel_casing_from_log (+9)
+item	twilightforest:stripped_sorting_wood	Stripped Sortingwood Wood		recipe ars_unification:cut×1, crafting_shaped×1, create:cutting×1, farmersdelight:cutting×2 [ars_unification:cut/fctf/sorting_wood (+4)]; mined twilightforest:stripped_sorting_wood	9: alloyed:item_application/bronze_casing_from_wood, alloyed:item_application/steel_casing_from_wood (+7)
+item	twilightforest:stripped_time_log	Stripped Timewood Log		recipe ars_unification:cut×1, create:cutting×1, farmersdelight:cutting×2 [ars_unification:cut/fctf/time_log (+3)]; mined twilightforest:stripped_time_log	11: alloyed:item_application/bronze_casing_from_log, alloyed:item_application/steel_casing_from_log (+9)
+item	twilightforest:stripped_time_wood	Stripped Timewood Wood		recipe ars_unification:cut×1, crafting_shaped×1, create:cutting×1, farmersdelight:cutting×2 [ars_unification:cut/fctf/time_wood (+4)]; mined twilightforest:stripped_time_wood	9: alloyed:item_application/bronze_casing_from_wood, alloyed:item_application/steel_casing_from_wood (+7)
+item	twilightforest:stripped_transformation_log	Stripped Transwood Log		recipe ars_unification:cut×1, create:cutting×1, farmersdelight:cutting×2 [ars_unification:cut/fctf/transformation_log (+3)]; mined twilightforest:stripped_transformation_log	11: alloyed:item_application/bronze_casing_from_log, alloyed:item_application/steel_casing_from_log (+9)
+item	twilightforest:stripped_transformation_wood	Stripped Transwood Wood		recipe ars_unification:cut×1, crafting_shaped×1, create:cutting×1, farmersdelight:cutting×2 [ars_unification:cut/fctf/transformation_wood (+4)]; mined twilightforest:stripped_transformation_wood	9: alloyed:item_application/bronze_casing_from_wood, alloyed:item_application/steel_casing_from_wood (+7)
+item	twilightforest:stripped_twilight_oak_log	Stripped Twilight Oak Log		recipe ars_unification:cut×1, create:cutting×1, farmersdelight:cutting×2 [ars_unification:cut/fctf/twilight_oak_log (+3)]; mined twilightforest:stripped_twilight_oak_log	11: alloyed:item_application/bronze_casing_from_log, alloyed:item_application/steel_casing_from_log (+9)
+item	twilightforest:stripped_twilight_oak_wood	Stripped Twilight Oak Wood		recipe ars_unification:cut×1, crafting_shaped×1, create:cutting×1, farmersdelight:cutting×2 [ars_unification:cut/fctf/twilight_oak_wood (+4)]; mined twilightforest:stripped_twilight_oak_wood	9: alloyed:item_application/bronze_casing_from_wood, alloyed:item_application/steel_casing_from_wood (+7)
+item	twilightforest:stronghold_shield	Stronghold Shield
+item	twilightforest:swarm_spider_spawn_egg	Swarm Spider Spawn Egg
+item	twilightforest:tanned_leather	Tanned Leather		recipe twilightforest:drying×1 [twilightforest:tanned_leather]; loot twilightforest:camp_drying_rack, twilightforest:camp_pot	7: twilight_spellbooks:ironwood_spellbook, twilightforest:equipment/travellers_belt (+5)
+item	twilightforest:tannin	Tannin		recipe crafting_shapeless×1 [twilightforest:tannin]; loot twilightforest:camp_tent	1: twilightforest:treated_leather
+item	twilightforest:terrorcotta_arcs	Terrorcotta Arcs		recipe stonecutting×3 [twilightforest:stonecutting/stone/terrorcotta_arcs (+2)]; mined twilightforest:terrorcotta_arcs	2: twilightforest:stonecutting/terrorcotta_arcs/terrorcotta_curves, twilightforest:stonecutting/terrorcotta_arcs/terrorcotta_lines
+item	twilightforest:terrorcotta_curves	Terrorcotta Curves		recipe stonecutting×3 [twilightforest:stonecutting/stone/terrorcotta_curves (+2)]; mined twilightforest:terrorcotta_curves	2: twilightforest:stonecutting/terrorcotta_curves/terrorcotta_arcs, twilightforest:stonecutting/terrorcotta_curves/terrorcotta_lines
+item	twilightforest:terrorcotta_lines	Terrorcotta Lines		recipe stonecutting×3 [twilightforest:stonecutting/stone/terrorcotta_lines (+2)]; mined twilightforest:terrorcotta_lines	2: twilightforest:stonecutting/terrorcotta_lines/terrorcotta_arcs, twilightforest:stonecutting/terrorcotta_lines/terrorcotta_curves
+item	twilightforest:thick_castle_brick	Thick Castle Brick		recipe crafting_shaped×1, stonecutting×4 [twilightforest:castleblock/thick_castle_brick (+4)]; mined twilightforest:thick_castle_brick	5: twilightforest:castleblock/bold_castle_brick_pillar, twilightforest:castleblock/encased_castle_pillar (+3)
+item	twilightforest:thorn_leaves	Thorn Leaves		mined twilightforest:thorn_leaves	1: create_shimmer:mixing/shimmer_from_glowing_berries
+item	twilightforest:thorn_rose	Thorn Rose		recipe botanypots:crop×1 [botanypots:twilightforest/crop/thorn_rose]; mined twilightforest:thorn_rose	8: ars_unification:crush/mekanism/crushing/biofuel/small_flowers, ars_unification:cut/fctf/thorn_rose (+6)
+item	twilightforest:time_banister	Timewood Banister		recipe crafting_shaped×1 [twilightforest:wood/time_banister]; mined twilightforest:time_banister
+item	twilightforest:time_boat	Timewood Boat		recipe crafting_shaped×1 [twilightforest:time_boat]	1: twilightforest:time_chest_boat
+item	twilightforest:time_button	Timewood Button		recipe crafting_shapeless×1, create:cutting×1 [create:cutting/runtime_generated/compat/twilightforest/time_planks_to_time_button (+1)]; mined twilightforest:time_button
+item	twilightforest:time_chest	Timewood Chest		recipe crafting_shaped×1 [twilightforest:wood/time_chest]; mined twilightforest:time_chest	188: ae2:network/blocks/cell_workbench, ae2:tools/network_tool (+186)
+item	twilightforest:time_chest_boat	Timewood Boat with Chest		recipe crafting_shapeless×1 [twilightforest:time_chest_boat]
+item	twilightforest:time_door	Timewood Door		recipe crafting_shaped×1, create:cutting×1 [create:cutting/runtime_generated/compat/twilightforest/time_planks_to_time_door (+1)]; mined twilightforest:time_door	2: ars_unification:cut/fctf/time_door, fctf:time_door
+item	twilightforest:time_drying_rack	Timewood Drying Rack		recipe crafting_shaped×1 [twilightforest:wood/time_drying_rack]; mined twilightforest:time_drying_rack
+item	twilightforest:time_fence	Timewood Fence		recipe crafting_shaped×1, create:cutting×1 [create:cutting/runtime_generated/compat/twilightforest/time_planks_to_time_fence (+1)]; mined twilightforest:time_fence	4: alchemistry:dissolver/fences/wooden, ars_unification:cut/mekanism/sawing/fences (+2)
+item	twilightforest:time_fence_gate	Timewood Fence Gate		recipe crafting_shaped×1, create:cutting×1 [create:cutting/runtime_generated/compat/twilightforest/time_planks_to_time_fence_gate (+1)]; mined twilightforest:time_fence_gate	2: alchemistry:dissolver/fence_gates/wooden, createdieselgenerators:crushing/wood_chip_fence_gates
+item	twilightforest:time_hanging_sign	Timewood Hanging Sign		recipe crafting_shaped×1 [twilightforest:wood/time_hanging_sign]; mined twilightforest:time_hanging_sign, twilightforest:time_wall_hanging_sign	2: ars_unification:cut/fctf/time_hanging_sign, fctf:time_hanging_sign
+item	twilightforest:time_leaves	Timewood Leaves		mined twilightforest:time_leaves; loot botanytrees:tree_drops/twilightforest/time	1: create_shimmer:mixing/shimmer_from_glowing_berries
+item	twilightforest:time_log	Timewood Log		mined twilightforest:time_log, twilightforest:time_log_core; loot botanytrees:tree_drops/twilightforest/time	6: ars_unification:cut/fctf/time_log, create:cutting/runtime_generated/compat/twilightforest/time_log_to_stripped_time_log (+4)
+item	twilightforest:time_log_core	Timewood Clock
+item	twilightforest:time_planks	Timewood Planks		recipe ars_unification:cut×3, crafting_shapeless×1, create:cutting×3, farmersdelight:cutting×4 [ars_unification:cut/fctf/time_door (+10)]; mined twilightforest:time_planks	21: create:cutting/runtime_generated/compat/twilightforest/time_planks_to_time_button, create:cutting/runtime_generated/compat/twilightforest/time_planks_to_time_door (+19)
+item	twilightforest:time_pressure_plate	Timewood Pressure Plate		recipe crafting_shaped×1, create:cutting×1 [create:cutting/runtime_generated/compat/twilightforest/time_planks_to_time_pressure_plate (+1)]; mined twilightforest:time_pressure_plate
+item	twilightforest:time_sapling	Tree of Time Sapling		mined twilightforest:potted_time_sapling, twilightforest:time_sapling; loot twilightforest:tree_cache	3: ars_unification:crush/oritech/pulverizer/biobasic, botanytrees:twilightforest/time (+1)
+item	twilightforest:time_sign	Timewood Sign		recipe crafting_shaped×1, create:cutting×1 [create:cutting/runtime_generated/compat/twilightforest/time_planks_to_time_sign (+1)]; mined twilightforest:time_sign, twilightforest:time_wall_sign	1: fctf:time_sign
+item	twilightforest:time_slab	Timewood Slab		recipe crafting_shaped×1, create:cutting×1 [create:cutting/runtime_generated/compat/twilightforest/time_planks_to_time_slab (+1)]; mined twilightforest:time_slab	3: twilightdelight:time_cabinet, twilightforest:wood/time_banister (+1)
+item	twilightforest:time_stairs	Timewood Stairs		recipe crafting_shaped×1, create:cutting×1 [create:cutting/runtime_generated/compat/twilightforest/time_planks_to_time_stairs (+1)]; mined twilightforest:time_stairs
+item	twilightforest:time_trapdoor	Timewood Trapdoor		recipe crafting_shaped×1, create:cutting×1 [create:cutting/runtime_generated/compat/twilightforest/time_planks_to_time_trapdoor (+1)]; mined twilightforest:time_trapdoor	3: ars_unification:cut/fctf/time_trapdoor, fctf:time_trapdoor (+1)
+item	twilightforest:time_trapped_chest	Trapped Timewood Chest		recipe crafting_shaped×1 [twilightforest:wood/time_trapped_chest]; mined twilightforest:time_trapped_chest	178: ae2:network/blocks/cell_workbench, ae2:tools/network_tool (+176)
+item	twilightforest:time_wood	Timewood Wood		recipe crafting_shaped×1 [twilightforest:wood/time_wood]; mined twilightforest:time_wood	4: ars_unification:cut/fctf/time_wood, create:cutting/runtime_generated/compat/twilightforest/time_wood_to_stripped_time_wood (+2)
+item	twilightforest:tiny_bird_spawn_egg	Tiny Bird Spawn Egg
+item	twilightforest:torchberries	Torchberries	nutrition 0, saturation 0	recipe crafting_shapeless×1 [twilightdelight:torchberries_from_torchberries_crate]; mined twilightforest:torchberry_plant, twilightforest:trollber; loot twilightforest:chests/tower_foyer, twilightforest:entities/skeleton_druid, twilightforest:graveyard (+2)	29: ars_unification:crush/oritech/pulverizer/biobasic, create_shimmer:mixing/shimmer_from_glowing_berries (+27)
+item	twilightforest:torchberry_plant	Torchberry Plant		recipe botanypots:crop×1 [botanypots:twilightforest/crop/torchberry_plant]; mined twilightforest:torchberry_plant	2: botanypots:twilightforest/crop/torchberry_plant, twilightdelight:cooking/thousand_plant_stew
+item	twilightforest:tower_key	Tower Key		loot twilightforest:darktower_key
+item	twilightforest:towerwood	Towerwood Planks		recipe stonecutting×2 [twilightforest:stonecutting/dark_log/towerwood (+1)]; mined twilightforest:towerwood; loot twilightforest:entities/carminite_golem	5: create_shimmer:transmutation/towerwood_to_infested_towerwood, twilightforest:equipment/knightmetal_shield (+3)
+item	twilightforest:towerwood_borer_spawn_egg	Towerwood Borer Spawn Egg
+item	twilightforest:transformation_banister	Transwood Banister		recipe crafting_shaped×1 [twilightforest:wood/transformation_banister]; mined twilightforest:transformation_banister
+item	twilightforest:transformation_boat	Transwood Boat		recipe crafting_shaped×1 [twilightforest:transformation_boat]	1: twilightforest:transformation_chest_boat
+item	twilightforest:transformation_button	Transwood Button		recipe crafting_shapeless×1, create:cutting×1 [create:cutting/runtime_generated/compat/twilightforest/transformation_planks_to_transformation_button (+1)]; mined twilightforest:transformation_button
+item	twilightforest:transformation_chest	Transwood Chest		recipe crafting_shaped×1 [twilightforest:wood/transformation_chest]; mined twilightforest:transformation_chest	188: ae2:network/blocks/cell_workbench, ae2:tools/network_tool (+186)
+item	twilightforest:transformation_chest_boat	Transwood Boat with Chest		recipe crafting_shapeless×1 [twilightforest:transformation_chest_boat]
+item	twilightforest:transformation_door	Transwood Door		recipe crafting_shaped×1, create:cutting×1 [create:cutting/runtime_generated/compat/twilightforest/transformation_planks_to_transformation_door (+1)]; mined twilightforest:transformation_door	2: ars_unification:cut/fctf/transformation_door, fctf:transformation_door
+item	twilightforest:transformation_drying_rack	Transwood Drying Rack		recipe crafting_shaped×1 [twilightforest:wood/transformation_drying_rack]; mined twilightforest:transformation_drying_rack
+item	twilightforest:transformation_fence	Transwood Fence		recipe crafting_shaped×1, create:cutting×1 [create:cutting/runtime_generated/compat/twilightforest/transformation_planks_to_transformation_fence (+1)]; mined twilightforest:transformation_fence	4: alchemistry:dissolver/fences/wooden, ars_unification:cut/mekanism/sawing/fences (+2)
+item	twilightforest:transformation_fence_gate	Transwood Fence Gate		recipe crafting_shaped×1, create:cutting×1 [create:cutting/runtime_generated/compat/twilightforest/transformation_planks_to_transformation_fence_gate (+1)]; mined twilightforest:transformation_fence_gate	2: alchemistry:dissolver/fence_gates/wooden, createdieselgenerators:crushing/wood_chip_fence_gates
+item	twilightforest:transformation_hanging_sign	Transwood Hanging Sign		recipe crafting_shaped×1 [twilightforest:wood/transformation_hanging_sign]; mined twilightforest:transformation_hanging_sign, twilightforest:transformation_wall_hanging_sign	2: ars_unification:cut/fctf/transformation_hanging_sign, fctf:transformation_hanging_sign
+item	twilightforest:transformation_leaves	Leaves of Transformation		mined twilightforest:transformation_leaves; loot botanytrees:tree_drops/twilightforest/transformation	2: create_shimmer:crushing/transformation_powder, create_shimmer:mixing/shimmer_from_glowing_berries
+item	twilightforest:transformation_log	Transwood Log		mined twilightforest:transformation_log, twilightforest:transformation_log_core; loot botanytrees:tree_drops/twilightforest/transformation	6: ars_unification:cut/fctf/transformation_log, create:cutting/runtime_generated/compat/twilightforest/transformation_log_to_stripped_transformation_log (+4)
+item	twilightforest:transformation_log_core	Heart of Transformation
+item	twilightforest:transformation_planks	Transwood Planks		recipe ars_unification:cut×3, crafting_shapeless×1, create:cutting×3, farmersdelight:cutting×4 [ars_unification:cut/fctf/transformation_door (+10)]; mined twilightforest:transformation_planks	21: create:cutting/runtime_generated/compat/twilightforest/transformation_planks_to_transformation_button, create:cutting/runtime_generated/compat/twilightforest/transformation_planks_to_transformation_door (+19)
+item	twilightforest:transformation_powder	Transformation Powder		recipe create:crushing×1, farmersdelight:cooking×1 [create_shimmer:crushing/transformation_powder (+1)]; loot twilightforest:chests/tower_room, twilightforest:fancy_well, twilightforest:graveyard (+3)	1: twilightdelight:ghast_brain_salad
+item	twilightforest:transformation_pressure_plate	Transwood Pressure Plate		recipe crafting_shaped×1, create:cutting×1 [create:cutting/runtime_generated/compat/twilightforest/transformation_planks_to_transformation_pressure_plate (+1)]; mined twilightforest:transformation_pressure_plate
+item	twilightforest:transformation_sapling	Tree of Transformation Sapling		mined twilightforest:potted_transformation_sapling, twilightforest:transformation_sapling; loot twilightforest:tree_cache	3: ars_unification:crush/oritech/pulverizer/biobasic, botanytrees:twilightforest/transformation (+1)
+item	twilightforest:transformation_sign	Transwood Sign		recipe crafting_shaped×1, create:cutting×1 [create:cutting/runtime_generated/compat/twilightforest/transformation_planks_to_transformation_sign (+1)]; mined twilightforest:transformation_sign, twilightforest:transformation_wall_sign	1: fctf:transformation_sign
+item	twilightforest:transformation_slab	Transwood Slab		recipe crafting_shaped×1, create:cutting×1 [create:cutting/runtime_generated/compat/twilightforest/transformation_planks_to_transformation_slab (+1)]; mined twilightforest:transformation_slab	3: twilightdelight:transformation_cabinet, twilightforest:wood/transformation_banister (+1)
+item	twilightforest:transformation_stairs	Transwood Stairs		recipe crafting_shaped×1, create:cutting×1 [create:cutting/runtime_generated/compat/twilightforest/transformation_planks_to_transformation_stairs (+1)]; mined twilightforest:transformation_stairs
+item	twilightforest:transformation_trapdoor	Transwood Trapdoor		recipe crafting_shaped×1, create:cutting×1 [create:cutting/runtime_generated/compat/twilightforest/transformation_planks_to_transformation_trapdoor (+1)]; mined twilightforest:transformation_trapdoor	3: ars_unification:cut/fctf/transformation_trapdoor, fctf:transformation_trapdoor (+1)
+item	twilightforest:transformation_trapped_chest	Trapped Transwood Chest		recipe crafting_shaped×1 [twilightforest:wood/transformation_trapped_chest]; mined twilightforest:transformation_trapped_chest	178: ae2:network/blocks/cell_workbench, ae2:tools/network_tool (+176)
+item	twilightforest:transformation_wood	Transwood Wood		recipe crafting_shaped×1 [twilightforest:wood/transformation_wood]; mined twilightforest:transformation_wood	4: ars_unification:cut/fctf/transformation_wood, create:cutting/runtime_generated/compat/twilightforest/transformation_wood_to_stripped_transformation_wood (+2)
+item	twilightforest:travellers_belt	Traveller's Belt		recipe crafting_shaped×1 [twilightforest:equipment/travellers_belt]	1: twilightforest:add_modifier_to_travellers_gear/travellers_wings/swap_hotbar_modifier
+item	twilightforest:travellers_boots	Traveller's Boots	durability 156, armor +2 feet, armor_toughness +0 feet, step_height +0.5 feet, epicfight_poise:poise +8 feet	recipe crafting_shaped×1 [twilightforest:equipment/travellers_boots]	6: twilightforest:add_modifier_to_travellers_gear/travellers_boots/auto_repair_modifier, twilightforest:add_modifier_to_travellers_gear/travellers_boots/auto_repair_modifier_rotated (+4)
+item	twilightforest:travellers_gloves	Traveller's Gloves		recipe crafting_shaped×1 [twilightforest:equipment/travellers_gloves]
+item	twilightforest:travellers_goggles	Traveller's Goggles	durability 132, armor +2 head, armor_toughness +0 head, epicfight_poise:poise +8 head	recipe crafting_shaped×1 [twilightforest:equipment/travellers_goggles]	6: twilightforest:add_modifier_to_travellers_gear/travellers_goggles/all_night_goggles_modifier, twilightforest:add_modifier_to_travellers_gear/travellers_goggles/aquatic_agility_modifier (+4)
+item	twilightforest:travellers_vest	Traveller's Vest	durability 192, armor +4 chest, armor_toughness +0 chest, water_movement_efficiency +1 chest, epicfight_poise:poise +16 chest	recipe crafting_shaped×1 [twilightforest:equipment/travellers_vest]	7: twilightforest:add_modifier_to_travellers_gear/travellers_vest/arrow_magnetism_modifier, twilightforest:add_modifier_to_travellers_gear/travellers_vest/auto_repair_modifier (+5)
+item	twilightforest:travellers_wings	Traveller's Wings	durability 180, armor +3 legs, armor_toughness +0 legs, epicfight_poise:poise +12 legs	recipe crafting_shaped×1 [twilightforest:equipment/travellers_wings]	7: twilightforest:add_modifier_to_travellers_gear/travellers_wings/agile_ranger_modifier, twilightforest:add_modifier_to_travellers_gear/travellers_wings/auto_repair_modifier (+5)
+item	twilightforest:treated_leather	Treated Leather		recipe crafting_shapeless×1 [twilightforest:treated_leather]	1: twilightforest:tanned_leather
+item	twilightforest:triple_bow	Tri-Bow	durability 384	loot twilightforest:entities/snow_queen
+item	twilightforest:troll_spawn_egg	Troll Spawn Egg
+item	twilightforest:trollber	Trollber		mined twilightforest:trollber
+item	twilightforest:trollsteinn	Trollsteinn		mined twilightforest:trollsteinn; loot twilightforest:troll_vault
+item	twilightforest:trollvidr	Trollvidr		mined twilightforest:trollvidr
+item	twilightforest:trophy_pedestal	Trophy Pedestal		mined twilightforest:trophy_pedestal
+item	twilightforest:tropical_fish_jerky	Tropical Fish Jerky	nutrition 2, saturation 2.4	recipe twilightforest:drying×1 [twilightforest:tropical_fish_jerky]	2: ars_unification:crush/oritech/pulverizer/biobasic, not_enough_glyphs:glyph_feed
+item	twilightforest:twilight_oak_banister	Twilight Oak Banister		recipe crafting_shaped×1 [twilightforest:wood/twilight_oak_banister]; mined twilightforest:twilight_oak_banister
+item	twilightforest:twilight_oak_boat	Twilight Oak Boat		recipe crafting_shaped×1 [twilightforest:twilight_oak_boat]	1: twilightforest:twilight_oak_chest_boat
+item	twilightforest:twilight_oak_button	Twilight Oak Button		recipe crafting_shapeless×1, create:cutting×1 [create:cutting/runtime_generated/compat/twilightforest/twilight_oak_planks_to_twilight_oak_button (+1)]; mined twilightforest:twilight_oak_button
+item	twilightforest:twilight_oak_chest	Twilight Oak Chest		recipe crafting_shaped×1 [twilightforest:wood/twilight_oak_chest]; mined twilightforest:twilight_oak_chest	188: ae2:network/blocks/cell_workbench, ae2:tools/network_tool (+186)
+item	twilightforest:twilight_oak_chest_boat	Twilight Oak Boat with Chest		recipe crafting_shapeless×1 [twilightforest:twilight_oak_chest_boat]
+item	twilightforest:twilight_oak_door	Twilight Oak Door		recipe crafting_shaped×1, create:cutting×1 [create:cutting/runtime_generated/compat/twilightforest/twilight_oak_planks_to_twilight_oak_door (+1)]; mined twilightforest:twilight_oak_door	2: ars_unification:cut/fctf/twilight_oak_door, fctf:twilight_oak_door
+item	twilightforest:twilight_oak_drying_rack	Twilight Oak Drying Rack		recipe crafting_shaped×1 [twilightforest:wood/twilight_oak_drying_rack]; mined twilightforest:twilight_oak_drying_rack
+item	twilightforest:twilight_oak_fence	Twilight Oak Fence		recipe crafting_shaped×1, create:cutting×1 [create:cutting/runtime_generated/compat/twilightforest/twilight_oak_planks_to_twilight_oak_fence (+1)]; mined twilightforest:twilight_oak_fence	4: alchemistry:dissolver/fences/wooden, ars_unification:cut/mekanism/sawing/fences (+2)
+item	twilightforest:twilight_oak_fence_gate	Twilight Oak Fence Gate		recipe crafting_shaped×1, create:cutting×1 [create:cutting/runtime_generated/compat/twilightforest/twilight_oak_planks_to_twilight_oak_fence_gate (+1)]; mined twilightforest:twilight_oak_fence_gate	2: alchemistry:dissolver/fence_gates/wooden, createdieselgenerators:crushing/wood_chip_fence_gates
+item	twilightforest:twilight_oak_hanging_sign	Twilight Oak Hanging Sign		recipe crafting_shaped×1 [twilightforest:wood/twilight_oak_hanging_sign]; mined twilightforest:twilight_oak_hanging_sign, twilightforest:twilight_oak_wall_hanging_sign	2: ars_unification:cut/fctf/twilight_oak_hanging_sign, fctf:twilight_oak_hanging_sign
+item	twilightforest:twilight_oak_leaves	Twilight Oak Leaves		mined twilightforest:twilight_oak_leaves; loot botanytrees:tree_drops/twilightforest/hollow_oak, botanytrees:tree_drops/twilightforest/twilight_oak	2: create_shimmer:mixing/shimmer_from_glowing_berries, twilightforest:tannin
+item	twilightforest:twilight_oak_log	Twilight Oak Log		mined twilightforest:twilight_oak_log; loot botanytrees:tree_drops/twilightforest/hollow_oak, botanytrees:tree_drops/twilightforest/rainbow_oak, botanytrees:tree_drops/twilightforest/twilight_oak (+3)	7: ars_unification:cut/fctf/twilight_oak_log, create:cutting/runtime_generated/compat/twilightforest/twilight_oak_log_to_stripped_twilight_oak_log (+5)
+item	twilightforest:twilight_oak_planks	Twilight Oak Planks		recipe ars_unification:cut×3, crafting_shapeless×1, create:cutting×2, farmersdelight:cutting×4 [ars_unification:cut/fctf/twilight_oak_door (+9)]; mined twilightforest:twilight_oak_planks; loot tf_dnv:chests/wood	21: create:cutting/runtime_generated/compat/twilightforest/twilight_oak_planks_to_twilight_oak_button, create:cutting/runtime_generated/compat/twilightforest/twilight_oak_planks_to_twilight_oak_door (+19)
+item	twilightforest:twilight_oak_pressure_plate	Twilight Oak Pressure Plate		recipe crafting_shaped×1, create:cutting×1 [create:cutting/runtime_generated/compat/twilightforest/twilight_oak_planks_to_twilight_oak_pressure_plate (+1)]; mined twilightforest:twilight_oak_pressure_plate
+item	twilightforest:twilight_oak_sapling	Sickly Twilight Oak Sapling		mined twilightforest:potted_twilight_oak_sapling, twilightforest:twilight_oak_leaves (+1); loot botanytrees:tree_drops/twilightforest/twilight_oak, twilightforest:fallen_trunk_loot, twilightforest:tree_cache	5: ars_unification:crush/oritech/pulverizer/biobasic, botanytrees:twilightforest/twilight_oak (+3)
+item	twilightforest:twilight_oak_sign	Twilight Oak Sign		recipe crafting_shaped×1, create:cutting×1 [create:cutting/runtime_generated/compat/twilightforest/twilight_oak_planks_to_twilight_oak_sign (+1)]; mined twilightforest:twilight_oak_sign, twilightforest:twilight_wall_sign	1: fctf:twilight_oak_sign
+item	twilightforest:twilight_oak_slab	Twilight Oak Slab		recipe crafting_shaped×1, create:cutting×1 [create:cutting/runtime_generated/compat/twilightforest/twilight_oak_planks_to_twilight_oak_slab (+1)]; mined twilightforest:twilight_oak_slab; loot tf_dnv:chests/village_lumber_outside	3: twilightdelight:twilight_oak_cabinet, twilightforest:wood/twilight_oak_banister (+1)
+item	twilightforest:twilight_oak_stairs	Twilight Oak Stairs		recipe crafting_shaped×1, create:cutting×1 [create:cutting/runtime_generated/compat/twilightforest/twilight_oak_planks_to_twilight_oak_stairs (+1)]; mined twilightforest:twilight_oak_stairs
+item	twilightforest:twilight_oak_trapdoor	Twilight Oak Trapdoor		recipe crafting_shaped×1, create:cutting×1 [create:cutting/runtime_generated/compat/twilightforest/twilight_oak_planks_to_twilight_oak_trapdoor (+1)]; mined twilightforest:twilight_oak_trapdoor	3: ars_unification:cut/fctf/twilight_oak_trapdoor, fctf:twilight_oak_trapdoor (+1)
+item	twilightforest:twilight_oak_trapped_chest	Trapped Twilight Oak Chest		recipe crafting_shaped×1 [twilightforest:wood/twilight_oak_trapped_chest]; mined twilightforest:twilight_oak_trapped_chest	178: ae2:network/blocks/cell_workbench, ae2:tools/network_tool (+176)
+item	twilightforest:twilight_oak_wood	Twilight Oak Wood		recipe crafting_shaped×1 [twilightforest:wood/twilight_oak_wood]; mined twilightforest:twilight_oak_wood	4: ars_unification:cut/fctf/twilight_oak_wood, create:cutting/runtime_generated/compat/twilightforest/twilight_oak_wood_to_stripped_twilight_oak_wood (+2)
+item	twilightforest:twilight_portal_miniature_structure	Miniature Twilight Forest Portal		mined twilightforest:twilight_portal_miniature_structure
+item	twilightforest:twilight_scepter	Battlescepter of Twilight	durability 99, attack_damage +2 mainhand	recipe create:filling×1, twilightdelight:scepter_duplicate×1 [create_shimmer:filling/twilight_scepter_repair (+1)]; loot twilightforest:entities/lich	7: create_shimmer:filling/twilight_scepter_repair, create_shimmer:scepter/twilight_scepter (+5)
+item	twilightforest:twisted_stone	Twisted Stone		recipe stonecutting×1 [twilightforest:stonecutting/stone/twisted_stone]; mined twilightforest:twisted_stone	1: twilightforest:stonecutting/twisted_stone/twisted_stone_pillar
+item	twilightforest:twisted_stone_pillar	Twisted Stone Pillar		recipe stonecutting×2 [twilightforest:stonecutting/stone/twisted_stone_pillar (+1)]; mined twilightforest:twisted_stone_pillar
+item	twilightforest:uberous_soil	Uberous Soil		loot twilightforest:troll_garden	1: botanypots:twilightforest/soil/uberous_soil
+item	twilightforest:uncrafting_table	Uncrafting Table		recipe crafting_shaped×1 [twilightforest:uncrafting_table]; mined twilightforest:uncrafting_table; loot twilightforest:graveyard, twilightforest:hill_2	1: create_shimmer:blaze_uncrafter
+item	twilightforest:underbrick	Underbrick		mined twilightforest:underbrick	3: twilightforest:mossy_underbrick, twilightforest:smelted_cracked_underbrick (+1)
+item	twilightforest:underbrick_floor	Underbrick Floor		recipe stonecutting×1 [twilightforest:stonecutting/underbrick/underbrick_floor]; mined twilightforest:underbrick_floor
+item	twilightforest:unripe_trollber	Unripe Trollber		mined twilightforest:unripe_trollber
+item	twilightforest:unstable_ice_core_spawn_egg	Unstable Ice Core Spawn Egg
+item	twilightforest:ur_ghast_banner_pattern	Banner Pattern		recipe crafting_shapeless×1 [twilightforest:ur_ghast_banner_pattern]
+item	twilightforest:ur_ghast_boss_spawner	Ur-Ghast Boss Spawner
+item	twilightforest:ur_ghast_spawn_egg	Ur-Ghast Spawn Egg
+item	twilightforest:ur_ghast_trophy	Ur-Ghast Trophy		mined twilightforest:ur_ghast_trophy, twilightforest:ur_ghast_wall_trophy; loot twilightforest:darktower_boss, twilightforest:entities/ur_ghast	3: ars_unification:cut/twilightdelight/cutting/ur_ghast_trophy, twilightdelight:cutting/ur_ghast_trophy (+1)
+item	twilightforest:vangrove_banister	Mangrove Banister		recipe crafting_shaped×1 [twilightforest:wood/vangrove_banister]; mined twilightforest:vangrove_banister
+item	twilightforest:vangrove_drying_rack	Mangrove Drying Rack		recipe crafting_shaped×1 [twilightforest:wood/vangrove_drying_rack]; mined twilightforest:vangrove_drying_rack
+item	twilightforest:vanishing_block	Vanishing Block		recipe crafting_shaped×1 [twilightforest:vanishing_block]; mined twilightforest:vanishing_block	1: twilight_spellbooks:carminite_mantle
+item	twilightforest:venison_jerky	Venison Jerky	nutrition 6, saturation 14.2	recipe twilightforest:drying×1 [twilightforest:venison_jerky]; loot twilightforest:camp_drying_rack, twilightforest:camp_pot, twilightforest:camp_tent	2: ars_unification:crush/oritech/pulverizer/biobasic, not_enough_glyphs:glyph_feed
+item	twilightforest:violet_castle_door	Violet Castle Door		recipe crafting_shapeless×1 [create_shimmer:crafting/violet_castle_door]; mined twilightforest:violet_castle_door
+item	twilightforest:violet_castle_rune_brick	Violet Castle Rune Brick		mined twilightforest:violet_castle_rune_brick
+item	twilightforest:violet_force_field	Violet Force Field
+item	twilightforest:warped_banister	Warped Banister		recipe crafting_shaped×1 [twilightforest:wood/warped_banister]; mined twilightforest:warped_banister
+item	twilightforest:warped_drying_rack	Warped Drying Rack		recipe crafting_shaped×1 [twilightforest:wood/warped_drying_rack]; mined twilightforest:warped_drying_rack
+item	twilightforest:weathered_deadrock	Weathered Deadrock		recipe create:crushing×1 [create_shimmer:crushing/deadrock_powder_from_cracked]; mined twilightforest:weathered_deadrock	1: create_shimmer:crushing/deadrock_powder_from_weathered
+item	twilightforest:winter_wolf_spawn_egg	Winter Wolf Spawn Egg
+item	twilightforest:wispy_cloud	Wispy Cloud		mined twilightforest:wispy_cloud
+item	twilightforest:wither_skeleton_skull_candle	Wither Skeleton Skull Candle
+item	twilightforest:worn_castle_brick	Worn Castle Brick		recipe stonecutting×1 [twilightforest:stonecutting/castle_brick/worn_castle_brick]; mined twilightforest:worn_castle_brick	8: twilightforest:castleblock/encased_castle_pillar, twilightforest:castleblock/thick_castle_brick (+6)
+item	twilightforest:worn_castle_brick_stairs	Worn Castle Brick Stairs		recipe crafting_shaped×1, stonecutting×2 [twilightforest:castleblock/worn_castle_brick_stairs (+2)]; mined twilightforest:worn_castle_brick_stairs
+item	twilightforest:wraith_spawn_egg	Wraith Spawn Egg
+item	twilightforest:wrought_iron_bar	Wrought Iron Bar		recipe create_shimmer:glooming×1 [create_shimmer:glooming/wrought_iron]	5: twilight_spellbooks:lich_phylactery, twilight_spellbooks:ominous_blazer (+3)
+item	twilightforest:wrought_iron_fence	Wrought Iron Fence		recipe crafting_shaped×1 [twilightforest:wrought_iron_fence]; mined twilightforest:wrought_iron_fence	1: twilightdelight:wrought_iron_sword
+item	twilightforest:yellow_castle_door	Yellow Castle Door		recipe crafting_shapeless×1 [create_shimmer:crafting/yellow_castle_door]; mined twilightforest:yellow_castle_door
+item	twilightforest:yellow_castle_rune_brick	Yellow Castle Rune Brick		mined twilightforest:yellow_castle_rune_brick
+item	twilightforest:yeti_boots	Yeti Boots	durability 260, armor +3 feet, armor_toughness +3 feet, epicfight:stamina -0.75 feet, epicfight_poise:poise +12 feet	recipe crafting_shaped×1 [twilightforest:equipment/yeti_boots]	1: apothic_compats:salvaging/twilightforest/alpha_yeti_armor
+item	twilightforest:yeti_chestplate	Yeti Jacket	durability 320, armor +7 chest, armor_toughness +3 chest, epicfight:stamina -1.5 chest, epicfight_poise:poise +28 chest	recipe crafting_shaped×1 [twilightforest:equipment/yeti_chestplate]	1: apothic_compats:salvaging/twilightforest/alpha_yeti_armor
+item	twilightforest:yeti_helmet	Yeti Horned Helm	durability 220, armor +4 head, armor_toughness +3 head, epicfight:stamina -1.5 head, epicfight_poise:poise +15 head, integrated_superheroes:ability_damage +8% head	recipe crafting_shaped×1 [twilightforest:equipment/yeti_helmet]	1: apothic_compats:salvaging/twilightforest/alpha_yeti_armor
+item	twilightforest:yeti_leggings	Yeti Leggings	durability 300, armor +6 legs, armor_toughness +3 legs, epicfight:stamina -2.25 legs, epicfight_poise:poise +24 legs	recipe crafting_shaped×1 [twilightforest:equipment/yeti_leggings]	1: apothic_compats:salvaging/twilightforest/alpha_yeti_armor
+item	twilightforest:yeti_spawn_egg	Yeti Spawn Egg
+item	twilightforest:zombie_scepter	Zombie Battlescepter	durability 9, attack_damage +1 mainhand	recipe create:filling×1, twilightdelight:scepter_duplicate×1 [create_shimmer:filling/zombie_scepter_repair (+1)]; loot twilightforest:entities/lich	7: create_shimmer:filling/zombie_scepter_repair, create_shimmer:scepter/zombie_scepter (+5)
+item	twilightforest:zombie_skull_candle	Zombie Skull Candle
+structure	twilightforest:aurora_palace	Aurora Palace	twilightforest:aurora_palace, surface_structures	twilightforest:aurora_palace spacing ?/?; 1 biomes: twilightforest:glacier
+structure	twilightforest:camp		twilightforest:camp, surface_structures	twilightforest:camp spacing 36/28; 5 biomes: twilightforest:clearing, twilightforest:firefly_forest, twilightforest:forest (+2)
+structure	twilightforest:dark_tower	Dark Tower	twilightforest:dark_tower, surface_structures	twilightforest:dark_tower spacing ?/?; 1 biomes: twilightforest:dark_forest_center
+structure	twilightforest:fallen_trunk		twilightforest:fallen_trunk, surface_structures	twilightforest:fallen_trunk spacing 14/10; 8 biomes: twilightforest:dense_forest, twilightforest:dense_mushroom_forest, twilightforest:enchanted_forest (+5)
+structure	twilightforest:final_castle	Final Plateau Castle	twilightforest:final_castle, surface_structures	twilightforest:final_castle spacing ?/?; 1 biomes: twilightforest:final_plateau
+structure	twilightforest:giant_house		twilightforest:giant_house, top_layer_modification	twilightforest:giant_house spacing ?/?; 1 biomes: twilightforest:highlands
+structure	twilightforest:hedge_maze	Hedge Maze	twilightforest:hedge_maze, surface_structures	twilightforest:hedge_maze spacing ?/?; 8 biomes: twilightforest:clearing, twilightforest:dense_forest, twilightforest:dense_mushroom_forest (+5)
+structure	twilightforest:hollow_tree		twilightforest:hollow_tree, surface_structures	twilightforest:hollow_tree spacing 14/10; 8 biomes: twilightforest:dense_forest, twilightforest:dense_mushroom_forest, twilightforest:enchanted_forest (+5)
+structure	twilightforest:hydra_lair	Hydra's Lair	twilightforest:hydra_lair, surface_structures	twilightforest:hydra_lair spacing ?/?; 1 biomes: twilightforest:fire_swamp
+structure	twilightforest:knight_stronghold	Knight Stronghold	twilightforest:knight_stronghold, underground_structures	twilightforest:knight_stronghold spacing ?/?; 1 biomes: twilightforest:dark_forest
+structure	twilightforest:labyrinth	Minotaur Labyrinth	twilightforest:labyrinth, underground_structures	twilightforest:labyrinth spacing ?/?; 1 biomes: twilightforest:swamp
+structure	twilightforest:large_hollow_hill	Large Hollow Hill	twilightforest:hollow_hill, surface_structures	twilightforest:large_hollow_hill spacing ?/?; 8 biomes: twilightforest:clearing, twilightforest:dense_forest, twilightforest:dense_mushroom_forest (+5)
+structure	twilightforest:lich_tower	Lich Tower	twilightforest:lich_tower, surface_structures	twilightforest:lich_tower spacing ?/?; 8 biomes: twilightforest:clearing, twilightforest:dense_forest, twilightforest:dense_mushroom_forest (+5)
+structure	twilightforest:medium_hollow_hill	Medium Hollow Hill	twilightforest:hollow_hill, surface_structures	twilightforest:medium_hollow_hill spacing ?/?; 8 biomes: twilightforest:clearing, twilightforest:dense_forest, twilightforest:dense_mushroom_forest (+5)
+structure	twilightforest:mushroom_tower	Mushroom Castle	twilightforest:mushroom_tower, surface_structures	in no structure set; 1 biomes: twilightforest:dense_mushroom_forest
+structure	twilightforest:naga_courtyard	Naga Courtyard	twilightforest:naga_courtyard, surface_structures	twilightforest:naga_courtyard spacing ?/?; 8 biomes: twilightforest:clearing, twilightforest:dense_forest, twilightforest:dense_mushroom_forest (+5)
+structure	twilightforest:quest_grove	Quest Grove	twilightforest:quest_grove, surface_structures	twilightforest:quest_grove spacing ?/?; 1 biomes: twilightforest:enchanted_forest
+structure	twilightforest:small_hollow_hill	Small Hollow Hill	twilightforest:hollow_hill, surface_structures	twilightforest:small_hollow_hill spacing ?/?; 8 biomes: twilightforest:clearing, twilightforest:dense_forest, twilightforest:dense_mushroom_forest (+5)
+structure	twilightforest:swamp_hollow_tree		twilightforest:hollow_tree, surface_structures	twilightforest:hollow_tree spacing 14/10; 1 biomes: twilightforest:swamp
+structure	twilightforest:troll_cave	Troll Cave	twilightforest:troll_cave, underground_structures	twilightforest:troll_cave spacing ?/?; 1 biomes: twilightforest:highlands
+structure	twilightforest:yeti_cave	Yeti Cave	twilightforest:yeti_cave, surface_structures	twilightforest:yeti_cave spacing ?/?; 1 biomes: twilightforest:snowy_forest
+travellers-modifier	twilightforest:agile_ranger			registry twilight:travellers_modifiers
+travellers-modifier	twilightforest:all_night_goggles			registry twilight:travellers_modifiers
+travellers-modifier	twilightforest:aquatic_agility			registry twilight:travellers_modifiers
+travellers-modifier	twilightforest:arrow_magnetism			registry twilight:travellers_modifiers
+travellers-modifier	twilightforest:auto_repair			registry twilight:travellers_modifiers
+travellers-modifier	twilightforest:double_jump			registry twilight:travellers_modifiers
+travellers-modifier	twilightforest:efficient_eater			registry twilight:travellers_modifiers
+travellers-modifier	twilightforest:gradual_glide			registry twilight:travellers_modifiers
+travellers-modifier	twilightforest:haste			registry twilight:travellers_modifiers
+travellers-modifier	twilightforest:high_jump			registry twilight:travellers_modifiers
+travellers-modifier	twilightforest:item_display			registry twilight:travellers_modifiers
+travellers-modifier	twilightforest:perfect_dodge			registry twilight:travellers_modifiers
+travellers-modifier	twilightforest:red_thread_vision			registry twilight:travellers_modifiers
+travellers-modifier	twilightforest:side_step			registry twilight:travellers_modifiers
+travellers-modifier	twilightforest:slimy_soles			registry twilight:travellers_modifiers
+travellers-modifier	twilightforest:stealth			registry twilight:travellers_modifiers
+travellers-modifier	twilightforest:step_up			registry twilight:travellers_modifiers
+travellers-modifier	twilightforest:straight_ahead			registry twilight:travellers_modifiers
+travellers-modifier	twilightforest:swap_hotbar			registry twilight:travellers_modifiers
+travellers-modifier	twilightforest:swap_hotbar_ability			registry twilight:travellers_modifiers
+travellers-modifier	twilightforest:swift_swim			registry twilight:travellers_modifiers
+travellers-modifier	twilightforest:unrestrained			registry twilight:travellers_modifiers
+travellers-modifier	twilightforest:water_walk			registry twilight:travellers_modifiers
+travellers-modifier	twilightforest:zoom			registry twilight:travellers_modifiers

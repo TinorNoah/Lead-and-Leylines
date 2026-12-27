@@ -1,0 +1,33 @@
+kind	id	name	stats	obtain	used_in
+entity-other	mowzies_nouveau:acid_ball	entity.mowzies_nouveau.acid_ball	misc
+entity-other	mowzies_nouveau:acid_splash	entity.mowzies_nouveau.acid_splash	misc
+entity-other	mowzies_nouveau:boulder	entity.mowzies_nouveau.boulder	misc
+entity-other	mowzies_nouveau:ice_ball	entity.mowzies_nouveau.ice_ball	misc
+entity-other	mowzies_nouveau:ice_breath	entity.mowzies_nouveau.ice_breath	misc
+entity-other	mowzies_nouveau:paw_burst	entity.mowzies_nouveau.paw_burst	misc
+entity-other	mowzies_nouveau:pillar	entity.mowzies_nouveau.pillar	misc
+entity-other	mowzies_nouveau:rock_sling	entity.mowzies_nouveau.rock_sling	misc
+entity-other	mowzies_nouveau:solar_beam	entity.mowzies_nouveau.solar_beam	misc
+entity-other	mowzies_nouveau:solar_flare	entity.mowzies_nouveau.solar_flare	misc
+entity-other	mowzies_nouveau:sunstrike	entity.mowzies_nouveau.sunstrike	misc
+entity-other	mowzies_nouveau:supernova	entity.mowzies_nouveau.supernova	misc
+entity-other	mowzies_nouveau:supernova_charge	entity.mowzies_nouveau.supernova_charge	misc
+entity-other	mowzies_nouveau:tunnel	entity.mowzies_nouveau.tunnel	misc
+item	mowzies_nouveau:glyph_acid_ball	Glyph of Acid Ball		recipe ars_nouveau:glyph×1 [mowzies_nouveau:glyph_acid_ball]
+item	mowzies_nouveau:glyph_acid_splash	Glyph of Acid Splash		recipe ars_nouveau:glyph×1 [mowzies_nouveau:glyph_acid_splash]
+item	mowzies_nouveau:glyph_boulder_lift	Glyph of Boulder Lift		recipe ars_nouveau:glyph×1 [mowzies_nouveau:glyph_boulder_lift]
+item	mowzies_nouveau:glyph_geomantic_mass	Glyph of Geomantic Mass		recipe ars_nouveau:glyph×1 [mowzies_nouveau:glyph_geomantic_mass]
+item	mowzies_nouveau:glyph_ice_ball	Glyph of Ice Ball		recipe ars_nouveau:glyph×1 [mowzies_nouveau:glyph_ice_ball]
+item	mowzies_nouveau:glyph_ice_breath	Glyph of Ice Breath		recipe ars_nouveau:glyph×1 [mowzies_nouveau:glyph_ice_breath]
+item	mowzies_nouveau:glyph_paw_crescent	Glyph of Crescent Moon Curse		recipe ars_nouveau:glyph×1 [mowzies_nouveau:glyph_paw_crescent]
+item	mowzies_nouveau:glyph_paw_full	Glyph of Full Moon Curse		recipe ars_nouveau:glyph×1 [mowzies_nouveau:glyph_paw_full]
+item	mowzies_nouveau:glyph_paw_gibbous	Glyph of Gibbous Moon Curse		recipe ars_nouveau:glyph×1 [mowzies_nouveau:glyph_paw_gibbous]
+item	mowzies_nouveau:glyph_paw_half	Glyph of Half Moon Curse		recipe ars_nouveau:glyph×1 [mowzies_nouveau:glyph_paw_half]
+item	mowzies_nouveau:glyph_paw_new	Glyph of New Moon Curse		recipe ars_nouveau:glyph×1 [mowzies_nouveau:glyph_paw_new]
+item	mowzies_nouveau:glyph_pillar_rise	Glyph of Pillar Rise		recipe ars_nouveau:glyph×1 [mowzies_nouveau:glyph_pillar_rise]
+item	mowzies_nouveau:glyph_rock_sling	Glyph of Rock Sling		recipe ars_nouveau:glyph×1 [mowzies_nouveau:glyph_rock_sling]
+item	mowzies_nouveau:glyph_solar_beam	Glyph of Solar Beam		recipe ars_nouveau:glyph×1 [mowzies_nouveau:glyph_solar_beam]
+item	mowzies_nouveau:glyph_solar_flare	Glyph of Solar Flare		recipe ars_nouveau:glyph×1 [mowzies_nouveau:glyph_solar_flare]
+item	mowzies_nouveau:glyph_sunstrike	Glyph of Sunstrike		recipe ars_nouveau:glyph×1 [mowzies_nouveau:glyph_sunstrike]
+item	mowzies_nouveau:glyph_supernova	Glyph of Supernova		recipe ars_nouveau:glyph×1 [mowzies_nouveau:glyph_supernova]
+item	mowzies_nouveau:glyph_tunnel	Glyph of Tunnel		recipe ars_nouveau:glyph×1 [mowzies_nouveau:glyph_tunnel]

@@ -1,0 +1,10 @@
+kind	id	name	stats	obtain	used_in
+effect	parcool:inexhaustible	Inexhaustible
+item	parcool:grappling_hook	Grappling Hook		recipe crafting_shaped×1 [parcool:grappling_hook]
+item	parcool:hook	Hook		recipe crafting_shaped×1 [parcool:hook]	1: parcool:grappling_hook
+item	parcool:iron_zipline_hook	Iron Zipline Hook		recipe crafting_shaped×1 [parcool:iron_zipline_hook]; mined parcool:iron_zipline_hook
+item	parcool:parcool_guide	ParCool Guide		recipe crafting_shapeless×1 [parcool:parcool_guide]
+item	parcool:traceur_boots	Traceur's Boots	movement_speed +5% feet, parcool:parcool.max_stamina +20% feet, parcool:parcool.breakfall.damage_reduction +0.15 feet, parcool:parcool.fast_run.speed +15% feet, parcool:parcool.fast_swim.speed +15% feet	recipe crafting_shaped×1 [parcool:traceur_boots]
+item	parcool:traceur_gloves	Traceur's Gloves	parcool:parcool.slide_down.deceleration +0.1 hand, parcool:parcool.slide_down.deceleration +0.1 chest, parcool:parcool.max_stamina +20% chest, attack_speed +10% chest	recipe crafting_shaped×1 [parcool:traceur_gloves]
+item	parcool:wooden_zipline_hook	Wooden Zipline Hook		recipe crafting_shaped×1 [parcool:wooden_zipline_hook]; mined parcool:wooden_zipline_hook
+item	parcool:zipline_rope	Zipline Rope		recipe crafting_shaped×1, crafting_shapeless×1 [parcool:reset_zipline_rope (+1)]	1: parcool:reset_zipline_rope

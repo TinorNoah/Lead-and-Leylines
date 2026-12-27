@@ -1,0 +1,6 @@
+kind	id	name	stats	obtain	used_in
+item	cataclysm_rise:dragon_eye	Eye of Dragon		recipe crafting_shaped×1 [cataclysm_rise:dragon_eye]
+item	cataclysm_rise:knight_eye	Eye of Underworld		recipe crafting_shaped×1 [cataclysm_rise:knight_eye]
+item	cataclysm_rise:kraken_eye	Eye of Kraken		recipe crafting_shaped×1 [cataclysm_rise:kraken_eye]
+item	cataclysm_rise:sandworm_eye	Eye of Sandworm		recipe crafting_shaped×1 [cataclysm_rise:sandworm_eye]
+item	cataclysm_rise:yeti_eye	Eye of Yeti		recipe crafting_shaped×1 [cataclysm_rise:yeti_eye]

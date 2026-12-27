@@ -1,0 +1,5 @@
+kind	id	name	stats	obtain	used_in
+item	growthacceleratortiers:boosted_growth_accelerator	Boosted Growth Accelerator		recipe crafting_shaped×1 [growthacceleratortiers:boosted_growth_accelerator]; mined growthacceleratortiers:boosted_growth_accelerator
+item	growthacceleratortiers:cranked_growth_accelerator	Cranked Growth Accelerator		recipe crafting_shaped×1 [growthacceleratortiers:cranked_growth_accelerator]; mined growthacceleratortiers:cranked_growth_accelerator
+item	growthacceleratortiers:directional_growth_accelerator	Directional Growth Accelerator		recipe crafting_shaped×1 [growthacceleratortiers:directional_growth_accelerator]; mined growthacceleratortiers:directional_growth_accelerator
+item	growthacceleratortiers:directional_modifier	Directional Modifier		recipe crafting_shaped×1 [growthacceleratortiers:directional_modifier]

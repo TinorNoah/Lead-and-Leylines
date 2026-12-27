@@ -1,0 +1,25 @@
+kind	id	name	stats	obtain	used_in
+entity-other	create_blaze_burner_fuels:dung_brick_projectile	entity.create_blaze_burner_fuels.dung_brick_projectile	misc
+item	create_blaze_burner_fuels:blaze_core	Blaze Core		recipe create:deploying×1 [create_blaze_burner_fuels:blaze_core_deploying]	1: create_blaze_burner_fuels:superheated_blaze_core_filling
+item	create_blaze_burner_fuels:blazing_rocks	Blazing Rocks		recipe create:crushing×1 [create_blaze_burner_fuels:blazing_rocks_crushing]
+item	create_blaze_burner_fuels:charcoal_briquettes	Charcoal Briquettes		recipe create:compacting×1 [create_blaze_burner_fuels:charcoal_briquette_compacting]
+item	create_blaze_burner_fuels:coal_briquettes	Coal Briquettes		recipe create:compacting×1 [create_blaze_burner_fuels:coal_briquette_compacting]
+item	create_blaze_burner_fuels:coal_coke	Coal Coke		recipe blasting×1 [create_blaze_burner_fuels:coal_coke_blasting]	1: create_blaze_burner_fuels:refined_coal_coke_blasting
+item	create_blaze_burner_fuels:compost	Compost		recipe crafting_shaped×3 [create_blaze_burner_fuels:compost_crafting (+2)]	5: create_blaze_burner_fuels:compost_duplicating_1, create_blaze_burner_fuels:compost_duplicating_2 (+3)
+item	create_blaze_burner_fuels:dung_brick	Dung Brick		recipe crafting_shaped×1, create:compacting×1 [create_blaze_burner_fuels:dung_brick_compacting (+1)]
+item	create_blaze_burner_fuels:fiery_charcoal	Fiery Charcoal		recipe create:filling×1 [create_blaze_burner_fuels:fiery_charcoal_recipe]
+item	create_blaze_burner_fuels:fiery_coal	Fiery Coal		recipe create:filling×1 [create_blaze_burner_fuels:fiery_coal_recipe]
+item	create_blaze_burner_fuels:inactive_blaze_core	Inactive Blaze Core		recipe create:mechanical_crafting×1 [create_blaze_burner_fuels:inactive_blaze_core_crafting]	1: create_blaze_burner_fuels:blaze_core_deploying
+item	create_blaze_burner_fuels:kindling_sticks	Kindling Sticks		recipe crafting_shaped×1, crafting_shapeless×1 [create_blaze_burner_fuels:kindling_bundle_uncrafting (+1)]	3: create_blaze_burner_fuels:kindling_bundle_crafting, create_blaze_burner_fuels:kindling_sticks_uncrafting (+1)
+item	create_blaze_burner_fuels:peat	Peat		recipe crafting_shaped×1, create:compacting×1 [create_blaze_burner_fuels:peat_compacting (+1)]	2: create_blaze_burner_fuels:peat_bricks_crafting, create_blaze_burner_fuels:peat_briquettes_smoking
+item	create_blaze_burner_fuels:peat_brick_slab	Peat Brick Slab		recipe crafting_shaped×1, stonecutting×1 [create_blaze_burner_fuels:peat_brick_slab_crafting (+1)]; mined create_blaze_burner_fuels:peat_brick_slab
+item	create_blaze_burner_fuels:peat_brick_stairs	Peat Brick Stairs		recipe crafting_shaped×1, stonecutting×1 [create_blaze_burner_fuels:peat_brick_stairs_crafting (+1)]; mined create_blaze_burner_fuels:peat_brick_stairs
+item	create_blaze_burner_fuels:peat_brick_wall	Peat Brick Wall		recipe crafting_shaped×1, stonecutting×1 [create_blaze_burner_fuels:peat_brick_wall_crafting (+1)]; mined create_blaze_burner_fuels:peat_brick_wall
+item	create_blaze_burner_fuels:peat_bricks	Peat Bricks		recipe crafting_shaped×1 [create_blaze_burner_fuels:peat_bricks_crafting]; mined create_blaze_burner_fuels:peat_bricks	6: create_blaze_burner_fuels:peat_brick_slab_crafting, create_blaze_burner_fuels:peat_brick_slab_stonecutting (+4)
+item	create_blaze_burner_fuels:peat_briquettes	Peat Briquettes		recipe smoking×1 [create_blaze_burner_fuels:peat_briquettes_smoking]
+item	create_blaze_burner_fuels:refined_coal_coke	Refined Coal Coke		recipe blasting×1 [create_blaze_burner_fuels:refined_coal_coke_blasting]
+item	create_blaze_burner_fuels:stick_bundle	Stick Bundle		recipe crafting_shaped×1 [create_blaze_burner_fuels:kindling_bundle_crafting]; mined create_blaze_burner_fuels:stick_bundle	1: create_blaze_burner_fuels:kindling_bundle_uncrafting
+item	create_blaze_burner_fuels:stick_trapdoor	Makeshift Trapdoor		recipe crafting_shaped×1 [create_blaze_burner_fuels:stick_trapdoor_crafting]; mined create_blaze_burner_fuels:stick_trapdoor
+item	create_blaze_burner_fuels:superheated_blaze_core	Superheated Blaze Core		recipe create:filling×1 [create_blaze_burner_fuels:superheated_blaze_core_filling]
+item	create_blaze_burner_fuels:wood_dust	Wood Dust		recipe stonecutting×12 [create_blaze_burner_fuels:bamboo_recycling (+11)]	3: create_blaze_burner_fuels:compost_crafting, create_blaze_burner_fuels:compost_duplicating_2 (+1)
+item	create_blaze_burner_fuels:wood_pellets	Wood Pellets		recipe create:compacting×1 [create_blaze_burner_fuels:wood_pellets_compacting]

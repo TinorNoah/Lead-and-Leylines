@@ -1,0 +1,9 @@
+kind	id	name	stats	obtain	used_in
+entity	variantsandventures:gelid	Gelid	monster, health 20, damage 4, armor 2	placed in variantsandventures:trial_chambers/spawner/melee/gelid	loot variantsandventures:entities/gelid
+entity	variantsandventures:murk	Murk	monster, health 16, damage 2	spawns in 3 biomes: minecraft:deep_lukewarm_ocean, minecraft:lukewarm_ocean, minecraft:warm_ocean; placed in variantsandventures:trial_chambers/spawner/ranged/murk	loot variantsandventures:entities/murk
+entity	variantsandventures:thicket	Thicket	monster, health 20, damage 3, armor 2	placed in variantsandventures:trial_chambers/spawner/melee/thicket	loot variantsandventures:entities/thicket
+entity	variantsandventures:verdant	Verdant	monster, health 20, damage 2	placed in variantsandventures:trial_chambers/spawner/ranged/verdant	loot variantsandventures:entities/verdant
+item	variantsandventures:gelid_spawn_egg	Gelid Spawn Egg
+item	variantsandventures:murk_spawn_egg	Murk Spawn Egg
+item	variantsandventures:thicket_spawn_egg	Thicket Spawn Egg
+item	variantsandventures:verdant_spawn_egg	Verdant Spawn Egg

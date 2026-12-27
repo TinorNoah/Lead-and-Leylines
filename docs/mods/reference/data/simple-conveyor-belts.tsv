@@ -1,0 +1,5 @@
+kind	id	name	stats	obtain	used_in
+block	belts:conveyor_model	block.belts.conveyor_model	hardness 0.3
+item	belts:belt	Conveyor Belt		recipe crafting_shaped×2 [belts:belt_item (+1)]
+item	belts:chute	Conveyor Item Chute		recipe crafting_shaped×1 [belts:chute_item]; mined belts:chute
+item	belts:conveyor_support	Conveyor Support		recipe crafting_shaped×1 [belts:support_item]; mined belts:conveyor_support

@@ -1,0 +1,63 @@
+kind	id	name	stats	obtain	used_in
+item	ae2additions:1024k_crafting_storage	1024k Crafting Storage		recipe crafting_shapeless×1 [ae2additions:crafting/1024k_storage]
+item	ae2additions:16384k_crafting_storage	16384k Crafting Storage		recipe crafting_shapeless×1 [ae2additions:crafting/16384k_storage]
+item	ae2additions:4096k_crafting_storage	4096k Crafting Storage		recipe crafting_shapeless×1 [ae2additions:crafting/4096k_storage]
+item	ae2additions:65536k_crafting_storage	65536k Crafting Storage		recipe crafting_shapeless×1 [ae2additions:crafting/65536k_storage]
+item	ae2additions:cell_component_1024	1024k ME Storage Component		recipe crafting_shaped×1 [ae2additions:components/1024k]	15: ae2additions:cells/chemical/1024k, ae2additions:cells/chemical/casing-1024k (+13)
+item	ae2additions:cell_component_16384	16384k ME Storage Component		recipe crafting_shaped×1 [ae2additions:components/16384k]	15: ae2additions:cells/chemical/16384k, ae2additions:cells/chemical/casing-16384k (+13)
+item	ae2additions:cell_component_4096	4096k ME Storage Component		recipe crafting_shaped×1 [ae2additions:components/4096k]	15: ae2additions:cells/chemical/4096k, ae2additions:cells/chemical/casing-4096k (+13)
+item	ae2additions:cell_component_65536	65536k ME Storage Component		recipe crafting_shaped×1 [ae2additions:components/65536k]	10: ae2additions:cells/chemical/disk-65536, ae2additions:cells/chemical/disk-65536-casing (+8)
+item	ae2additions:chemical_storage_cell_1024	ME 1024k Chemical Storage Cell		recipe crafting_shaped×1, crafting_shapeless×1 [ae2additions:cells/chemical/1024k (+1)]
+item	ae2additions:chemical_storage_cell_16384	ME 16384k Chemical Storage Cell		recipe crafting_shaped×1, crafting_shapeless×1 [ae2additions:cells/chemical/16384k (+1)]
+item	ae2additions:chemical_storage_cell_4096	ME 4096k Chemical Storage Cell		recipe crafting_shaped×1, crafting_shapeless×1 [ae2additions:cells/chemical/4096k (+1)]
+item	ae2additions:disk_chemical_1024k	1024k ME Chemical DISK Drive		recipe crafting_shaped×1, crafting_shapeless×1 [ae2additions:cells/chemical/disk-1024 (+1)]
+item	ae2additions:disk_chemical_16384k	16384k ME Chemical DISK Drive		recipe crafting_shaped×1, crafting_shapeless×1 [ae2additions:cells/chemical/disk-16384 (+1)]
+item	ae2additions:disk_chemical_16k	16k ME Chemical DISK Drive		recipe crafting_shaped×1, crafting_shapeless×1 [ae2additions:cells/chemical/disk-16 (+1)]
+item	ae2additions:disk_chemical_1k	1k ME Chemical DISK Drive		recipe crafting_shaped×1, crafting_shapeless×1 [ae2additions:cells/chemical/disk-1 (+1)]
+item	ae2additions:disk_chemical_256k	256k ME Chemical DISK Drive		recipe crafting_shaped×1, crafting_shapeless×1 [ae2additions:cells/chemical/disk-256 (+1)]
+item	ae2additions:disk_chemical_4096k	4096k ME Chemical DISK Drive		recipe crafting_shaped×1, crafting_shapeless×1 [ae2additions:cells/chemical/disk-4096 (+1)]
+item	ae2additions:disk_chemical_4k	4k ME Chemical DISK Drive		recipe crafting_shaped×1, crafting_shapeless×1 [ae2additions:cells/chemical/disk-4 (+1)]
+item	ae2additions:disk_chemical_64k	64k ME Chemical DISK Drive		recipe crafting_shaped×1, crafting_shapeless×1 [ae2additions:cells/chemical/disk-64 (+1)]
+item	ae2additions:disk_chemical_65536k	65536k ME Chemical DISK Drive		recipe crafting_shaped×1, crafting_shapeless×1 [ae2additions:cells/chemical/disk-65536 (+1)]
+item	ae2additions:disk_chemical_housing	ME Chemical DISK Housing		recipe crafting_shaped×1 [ae2additions:cells/chemical/disk-housing]	9: ae2additions:cells/chemical/disk-1-casing, ae2additions:cells/chemical/disk-1024-casing (+7)
+item	ae2additions:disk_fluid_1024k	1024k ME Fluid DISK Drive		recipe crafting_shaped×1, crafting_shapeless×1 [ae2additions:cells/fluid/disk-1024 (+1)]
+item	ae2additions:disk_fluid_16384k	16384k ME Fluid DISK Drive		recipe crafting_shaped×1, crafting_shapeless×1 [ae2additions:cells/fluid/disk-16384 (+1)]
+item	ae2additions:disk_fluid_16k	16k ME Fluid DISK Drive		recipe crafting_shaped×1, crafting_shapeless×1 [ae2additions:cells/fluid/disk-16 (+1)]
+item	ae2additions:disk_fluid_1k	1k ME Fluid DISK Drive		recipe crafting_shaped×1, crafting_shapeless×1 [ae2additions:cells/fluid/disk-1 (+1)]
+item	ae2additions:disk_fluid_256k	256k ME Fluid DISK Drive		recipe crafting_shaped×1, crafting_shapeless×1 [ae2additions:cells/fluid/disk-256 (+1)]
+item	ae2additions:disk_fluid_4096k	4096k ME Fluid DISK Drive		recipe crafting_shaped×1, crafting_shapeless×1 [ae2additions:cells/fluid/disk-4096 (+1)]
+item	ae2additions:disk_fluid_4k	4k ME Fluid DISK Drive		recipe crafting_shaped×1, crafting_shapeless×1 [ae2additions:cells/fluid/disk-4 (+1)]
+item	ae2additions:disk_fluid_64k	64k ME Fluid DISK Drive		recipe crafting_shaped×1, crafting_shapeless×1 [ae2additions:cells/fluid/disk-64 (+1)]
+item	ae2additions:disk_fluid_65536k	65536k ME Fluid DISK Drive		recipe crafting_shaped×1, crafting_shapeless×1 [ae2additions:cells/fluid/disk-65536 (+1)]
+item	ae2additions:disk_fluid_housing	ME Fluid DISK Housing		recipe crafting_shaped×1 [ae2additions:cells/fluid/disk-housing]	9: ae2additions:cells/fluid/disk-1-casing, ae2additions:cells/fluid/disk-1024-casing (+7)
+item	ae2additions:disk_item_1024k	1024K ME DISK Drive		recipe crafting_shaped×1, crafting_shapeless×1 [ae2additions:cells/item/disk-1024 (+1)]
+item	ae2additions:disk_item_16384k	16384K ME DISK Drive		recipe crafting_shaped×1, crafting_shapeless×1 [ae2additions:cells/item/disk-16384 (+1)]
+item	ae2additions:disk_item_4096k	4096K ME DISK Drive		recipe crafting_shaped×1, crafting_shapeless×1 [ae2additions:cells/item/disk-4096 (+1)]
+item	ae2additions:disk_item_65536k	65536K ME DISK Drive		recipe crafting_shaped×1, crafting_shapeless×1 [ae2additions:cells/item/disk-65536 (+1)]
+item	ae2additions:fluid_storage_cell_1024	ME 1024k Fluid Storage Cell		recipe crafting_shaped×1, crafting_shapeless×1 [ae2additions:cells/fluid/1024k (+1)]
+item	ae2additions:fluid_storage_cell_16384	ME 16384k Fluid Storage Cell		recipe crafting_shaped×1, crafting_shapeless×1 [ae2additions:cells/fluid/16384k (+1)]
+item	ae2additions:fluid_storage_cell_4096	ME 4096k Fluid Storage Cell		recipe crafting_shaped×1, crafting_shapeless×1 [ae2additions:cells/fluid/4096k (+1)]
+item	ae2additions:item_storage_cell_1024	ME 1024k Storage Cell		recipe crafting_shaped×1, crafting_shapeless×1 [ae2additions:cells/item/1024k (+1)]
+item	ae2additions:item_storage_cell_16384	ME 16384k Storage Cell		recipe crafting_shaped×1, crafting_shapeless×1 [ae2additions:cells/item/16384k (+1)]
+item	ae2additions:item_storage_cell_4096	ME 4096k Storage Cell		recipe crafting_shaped×1, crafting_shapeless×1 [ae2additions:cells/item/4096k (+1)]
+item	ae2additions:item_storage_cell_65536	ME 65536k Storage Cell		recipe crafting_shaped×1, crafting_shapeless×1 [ae2additions:cells/item/65536k (+1)]
+item	ae2additions:me_wireless_transceiver	ME Wireless Transceiver		recipe crafting_shaped×1 [ae2additions:blocks/wireless_transceiver]
+item	ae2additions:super_cell_1024k	1024k ME Super Storage Cell		recipe crafting_shaped×1, crafting_shapeless×1 [ae2additions:cells/super/1024k (+1)]
+item	ae2additions:super_cell_16k	16k ME Super Storage Cell		recipe crafting_shaped×1, crafting_shapeless×1 [ae2additions:cells/super/16k (+1)]
+item	ae2additions:super_cell_16m	16M ME Super Storage Cell		recipe crafting_shaped×1, crafting_shapeless×1 [ae2additions:cells/super/16m (+1)]
+item	ae2additions:super_cell_1k	1k ME Super Storage Cell		recipe crafting_shaped×1, crafting_shapeless×1 [ae2additions:cells/super/1k (+1)]
+item	ae2additions:super_cell_256k	256k ME Super Storage Cell		recipe crafting_shaped×1, crafting_shapeless×1 [ae2additions:cells/super/256k (+1)]
+item	ae2additions:super_cell_4096k	4096k ME Super Storage Cell		recipe crafting_shaped×1, crafting_shapeless×1 [ae2additions:cells/super/4096k (+1)]
+item	ae2additions:super_cell_4k	4k ME Super Storage Cell		recipe crafting_shaped×1, crafting_shapeless×1 [ae2additions:cells/super/4k (+1)]
+item	ae2additions:super_cell_64k	64k ME Super Storage Cell		recipe crafting_shaped×1, crafting_shapeless×1 [ae2additions:cells/super/64k (+1)]
+item	ae2additions:super_cell_65m	65M ME Super Storage Cell		recipe crafting_shaped×1, crafting_shapeless×1 [ae2additions:cells/super/65m (+1)]
+item	ae2additions:super_cell_component_1024k	1024k ME Super Storage Component		recipe crafting_shaped×2 [ae2additions:components/super/1024k (+1)]	3: ae2additions:cells/super/1024k, ae2additions:cells/super/1024k-housing (+1)
+item	ae2additions:super_cell_component_16k	16k ME Super Storage Component		recipe crafting_shaped×2 [ae2additions:components/super/16k (+1)]	3: ae2additions:cells/super/16k, ae2additions:cells/super/16k-housing (+1)
+item	ae2additions:super_cell_component_16m	16M ME Super Storage Component		recipe crafting_shaped×2 [ae2additions:components/super/16m (+1)]	3: ae2additions:cells/super/16m, ae2additions:cells/super/16m-housing (+1)
+item	ae2additions:super_cell_component_1k	1k ME Super Storage Component		recipe crafting_shaped×1 [ae2additions:components/super/1k]	3: ae2additions:cells/super/1k, ae2additions:cells/super/1k-housing (+1)
+item	ae2additions:super_cell_component_256k	256k ME Super Storage Component		recipe crafting_shaped×2 [ae2additions:components/super/256k (+1)]	3: ae2additions:cells/super/256k, ae2additions:cells/super/256k-housing (+1)
+item	ae2additions:super_cell_component_4096k	4096k ME Super Storage Component		recipe crafting_shaped×2 [ae2additions:components/super/4096k (+1)]	3: ae2additions:cells/super/4096k, ae2additions:cells/super/4096k-housing (+1)
+item	ae2additions:super_cell_component_4k	4k ME Super Storage Component		recipe crafting_shaped×2 [ae2additions:components/super/4k (+1)]	3: ae2additions:cells/super/4k, ae2additions:cells/super/4k-housing (+1)
+item	ae2additions:super_cell_component_64k	64k ME Super Storage Component		recipe crafting_shaped×2 [ae2additions:components/super/64k (+1)]	3: ae2additions:cells/super/64k, ae2additions:cells/super/64k-housing (+1)
+item	ae2additions:super_cell_component_65m	65M ME Super Storage Component		recipe crafting_shaped×2 [ae2additions:components/super/65m (+1)]	2: ae2additions:cells/super/65m, ae2additions:cells/super/65m-housing
+item	ae2additions:super_cell_housing	ME Super Cell Housing		recipe crafting_shaped×1 [ae2additions:super_cell_housing]	9: ae2additions:cells/super/1024k-housing, ae2additions:cells/super/16k-housing (+7)

@@ -1,0 +1,92 @@
+kind	id	name	stats	obtain	used_in
+ammo	ronmc:10mm	10mm Bullet		gunsmith table recipe
+ammo	ronmc:65x48	6.5 Creedmoor		gunsmith table recipe
+ammo	ronmc:68pepperball	.68 Pepperball		gunsmith table recipe
+ammo	ronmc:762x51	7.62x51 Bullet		gunsmith table recipe
+ammo	ronmc:bean_bag	Bean Bag		gunsmith table recipe
+ammo	ronmc:slug	Frangible Slug		gunsmith table recipe
+ammo	ronmc:train_556x45	5.56x45mm Training Bullet		gunsmith table recipe
+ammo	ronmc:train_9mm	9mm Training Bullet		gunsmith table recipe
+attachment	ronmc:12ga_brake	12GA Brake	muzzle	gunsmith table recipe
+attachment	ronmc:357_snub	.357 Snubnose	muzzle
+attachment	ronmc:angled_grip	Angled Grip	grip	gunsmith table recipe
+attachment	ronmc:canted	Canted offset sights	scope	gunsmith table recipe
+attachment	ronmc:combat_grip	Combat Grip	grip	gunsmith table recipe
+attachment	ronmc:custom_laser	Custom Laser	laser	gunsmith table recipe
+attachment	ronmc:flashlight_1	RoN Test Flashlight 1	laser
+attachment	ronmc:flashlight_2	RoN Test Flashlight 2	laser
+attachment	ronmc:fp9c_g19	ronmc.attachment.fp9c_g19.name	muzzle	gunsmith table recipe
+attachment	ronmc:g36_carry	HS510C / Carryhandle	scope	gunsmith table recipe
+attachment	ronmc:laser_peq15	PEQ15 Laser	laser	gunsmith table recipe
+attachment	ronmc:laser_pointer	Laser Pointer	laser	gunsmith table recipe
+attachment	ronmc:m32a1_he	M32A1 HE (High Explosive)	extended_mag	gunsmith table recipe
+attachment	ronmc:m4_carry	Carry Handle	scope	gunsmith table recipe
+attachment	ronmc:mp5a2_grip	Integrated Flashlight	grip	gunsmith table recipe
+attachment	ronmc:rmr_dot	RMR DOT	scope	gunsmith table recipe
+attachment	ronmc:side_angle_grip	Side Angle Grip	grip	gunsmith table recipe
+attachment	ronmc:spread_choke	Spread Choke	muzzle	gunsmith table recipe
+attachment	ronmc:sro_dot	SRO DOT	scope	gunsmith table recipe
+attachment	ronmc:stock_tactical_tan	Magpul CTR stock Tan	stock	gunsmith table recipe
+attachment	ronmc:tac_laser	RoN Test Laser	grip
+attachment	ronmc:train_g19	ronmc.attachment.train_g19.name	muzzle	gunsmith table recipe
+attachment	ronmc:train_mk18	ronmc.attachment.train_mk18.name	muzzle	gunsmith table recipe
+block	ronmc:gun_locker	Gun Locker
+gun	ronmc:357_magnum	357 Magnum	pistol	gunsmith table recipe
+gun	ronmc:509	509	pistol	gunsmith table recipe
+gun	ronmc:57usg	57 USG	pistol	gunsmith table recipe
+gun	ronmc:590m	590M Shotgun	shotgun	gunsmith table recipe
+gun	ronmc:870cqb	870 CQB	shotgun	gunsmith table recipe
+gun	ronmc:arn	ARN-180	rifle	gunsmith table recipe
+gun	ronmc:arwc	ARWC	rifle	gunsmith table recipe
+gun	ronmc:b1301	B1301	shotgun	gunsmith table recipe
+gun	ronmc:b92x	B92X	pistol	gunsmith table recipe
+gun	ronmc:beanbag_shot	Beanbag Shotgun	shotgun	gunsmith table recipe
+gun	ronmc:dm4	DM4PDW	rifle	gunsmith table recipe
+gun	ronmc:entryman	B1301 "Entryman"	shotgun	gunsmith table recipe
+gun	ronmc:f90	F90	rifle	gunsmith table recipe
+gun	ronmc:fp9c_g19	FP9C G19	pistol	gunsmith table recipe
+gun	ronmc:g36c	G36C	rifle	gunsmith table recipe
+gun	ronmc:g3a3	G3A3	dmr	gunsmith table recipe
+gun	ronmc:ga416	GA416	rifle	gunsmith table recipe
+gun	ronmc:ga51	GA51	dmr	gunsmith table recipe
+gun	ronmc:gen12	GEN-12 SBS	shotgun	gunsmith table recipe
+gun	ronmc:glock_18c	G18-C	pistol	gunsmith table recipe
+gun	ronmc:glock_19	G19	pistol	gunsmith table recipe
+gun	ronmc:lvar	LVAR	rifle	gunsmith table recipe
+gun	ronmc:m1014	M1014	shotgun	gunsmith table recipe
+gun	ronmc:m11	M11 Compact	pistol	gunsmith table recipe
+gun	ronmc:m14	M14S-16	dmr	gunsmith table recipe
+gun	ronmc:m1911	TLE 1911	pistol	gunsmith table recipe
+gun	ronmc:m32a1	M32A1 Grenade Launcher	rpg	gunsmith table recipe
+gun	ronmc:m45a1	M45A1	pistol	gunsmith table recipe
+gun	ronmc:mcx	MCX	rifle	gunsmith table recipe
+gun	ronmc:mk16	MK16	rifle	gunsmith table recipe
+gun	ronmc:mk17	MK17	dmr	gunsmith table recipe
+gun	ronmc:mk18	MK18	rifle	gunsmith table recipe
+gun	ronmc:mkv	MK-V	pistol	gunsmith table recipe
+gun	ronmc:mp5_10mm	MP5/10mm	smg	gunsmith table recipe
+gun	ronmc:mp5a2	MP5A2	smg	gunsmith table recipe
+gun	ronmc:mp5a3	MP5A3	smg	gunsmith table recipe
+gun	ronmc:mp5sd6	MP5SD6	smg	gunsmith table recipe
+gun	ronmc:mp7	MP7	smg	gunsmith table recipe
+gun	ronmc:mp9	MP9	smg	gunsmith table recipe
+gun	ronmc:mpx	MPX	smg	gunsmith table recipe
+gun	ronmc:p90	P90	smg	gunsmith table recipe
+gun	ronmc:p99	Walther P99	pistol	gunsmith table recipe
+gun	ronmc:raider	Raider x P320	smg	gunsmith table recipe
+gun	ronmc:rtwc	RTWC-6.5	dmr	gunsmith table recipe
+gun	ronmc:sa58	SA-58 OSW	dmr	gunsmith table recipe
+gun	ronmc:shorty	Breach Shotgun	shotgun	gunsmith table recipe
+gun	ronmc:slr	SLR47	rifle	gunsmith table recipe
+gun	ronmc:spc	SPC9	smg	gunsmith table recipe
+gun	ronmc:sr16	SR-16	rifle	gunsmith table recipe
+gun	ronmc:sti_2011	S2011-P	pistol	gunsmith table recipe
+gun	ronmc:supernova	Supernova	shotgun	gunsmith table recipe
+gun	ronmc:train_g19	Training G19	pistol	gunsmith table recipe
+gun	ronmc:train_mk18	Training MK18	rifle	gunsmith table recipe
+gun	ronmc:trpl	TRPL	pistol	gunsmith table recipe
+gun	ronmc:ump45	UMP45	smg	gunsmith table recipe
+gun	ronmc:ump9	UMP9	smg	gunsmith table recipe
+gun	ronmc:usp45	USP45	pistol	gunsmith table recipe
+gun	ronmc:vector	VECTOR-45	smg	gunsmith table recipe
+gun	ronmc:vpl	VPL-25	rifle	gunsmith table recipe

@@ -1,0 +1,3 @@
+kind	id	name	stats	obtain	used_in
+entity	dummmmmmy:target_dummy	Target Dummy	misc, health 200
+item	dummmmmmy:target_dummy	Target Dummy		recipe crafting_shaped×1 [dummmmmmy:dummy_crafting]

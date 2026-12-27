@@ -7,11 +7,12 @@ description: Use before adding, removing, updating, recommending, or troubleshoo
 
 One NeoForge pack managed with packwiz. Versions: `pack/pack.toml` `[versions]`. Read [docs/mods/rules.md](../../../docs/mods/rules.md) first: it lists the chosen mod per role, bans, pins, sides, and configs to keep.
 
-Three rules:
+Four rules:
 
 - Nothing is installed without research and the user's approval of the specific file. Asking for a mod by name is not that approval.
 - Never bump Minecraft, NeoForge, or a shared library to make one mod fit. Propose that separately.
-- Docs go stale. Confirm claims in the jar (`javap`, `neoforge.mods.toml`, `*.mixins.json`), the logs, or the store page.
+- Start from the saved research: the mod's page in [docs/mods/reference/](../../../docs/mods/reference/README.md), or `python3 scripts/mod_reference.py show <id>`. `check` says whether that page still matches the installed build and overrides.
+- For new or changed behavior, confirm claims in the code of the exact build: `javap` or a decompiler, `neoforge.mods.toml`, `*.mixins.json`, data files, then this pack's configs, KubeJS, datapacks, and patches. Wikis and changelogs are leads. A registered ID or lang key is not proof.
 
 ## Add: research
 
@@ -39,12 +40,13 @@ Recommend one file: what it adds and why this one, exact version and source, sid
 2. Check each candidate against "Pins and holds" in rules.md. `leylines_patches` exact-pins several mods; read the [patch README](https://github.com/TinorNoah/Lead-and-Leylines-Patches) before moving one.
 3. If an update breaks something, do not silently hold or revert it. Ask: write a `leylines_patches` fix (preferred), pin, or update anyway.
 4. A resource pack's exact filename is also listed in `pack/config/global_packs.toml`. Change both together, or the client can crash.
-5. Finish with the records and checks in `add-mod`.
+5. Compare the old and new jars, code and data. Release notes leave things out.
+6. Finish with the records and checks in `add-mod`.
 
 ## Remove
 
 1. State what players lose, including blocks and items in existing worlds, and get approval.
-2. Search for its mod ID in `pack/config/` (quests included), `pack/kubejs/`, and `pack/global_packs/`. Clean up what refers to it.
+2. Read its reference page and the pages that link to it, then search for its mod ID in `pack/config/` (quests included), `pack/kubejs/`, and `pack/global_packs/`. Clean up what refers to it.
 3. Drop a dependency only when no other mod needs it (`python3 scripts/mod_inventory.py --audit` lists libraries nothing depends on).
 4. `packwiz remove <name>` from `pack/`. Record the reason in `docs/mods/deferred.md` or `rules.md`, then do the records and checks in `add-mod`.
 

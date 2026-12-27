@@ -1,0 +1,4 @@
+kind	id	name	stats	obtain	used_in
+item	merequester:requester	ME Requester		recipe crafting_shaped×1 [merequester:requester]; mined merequester:requester	1: merequester:requester_terminal
+item	merequester:requester_terminal	ME Requester Terminal		recipe crafting_shapeless×1 [merequester:requester_terminal]	1: merequester:wireless/wireless_requester_terminal
+item	merequester:wireless_requester_terminal	Wireless Requester Terminal		recipe crafting_shaped×1 [merequester:wireless/wireless_requester_terminal]	4: merequester:wireless/combine_access, merequester:wireless/combine_crafting (+2)

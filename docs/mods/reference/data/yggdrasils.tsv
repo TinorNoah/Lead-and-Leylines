@@ -1,0 +1,19 @@
+kind	id	name	stats	obtain	used_in
+structure	yggdrasil:alfheim_tree		minecraft:jigsaw, surface_structures	yggdrasil:kingdom spacing 90/70; 57 biomes: ars_elemental:blazing_forest, ars_elemental:cascading_forest, ars_elemental:flashing_forest (+54)
+structure	yggdrasil:asflors		minecraft:jigsaw, surface_structures	yggdrasil:asflors spacing 100/70; 3 biomes: minecraft:meadow, minecraft:plains, minecraft:stony_shore
+structure	yggdrasil:asgard		minecraft:jigsaw, surface_structures	yggdrasil:kingdom spacing 90/70; 3 biomes: minecraft:desert, minecraft:meadow, minecraft:plains
+structure	yggdrasil:cubeoid		minecraft:jigsaw, surface_structures	yggdrasil:nether_labyrinth spacing 60/50; 5 biomes: minecraft:basalt_deltas, minecraft:crimson_forest, minecraft:nether_wastes (+2)
+structure	yggdrasil:dokkalfar_ruins		minecraft:jigsaw, surface_structures	yggdrasil:nether_labyrinth spacing 60/50; 5 biomes: minecraft:basalt_deltas, minecraft:crimson_forest, minecraft:nether_wastes (+2)
+structure	yggdrasil:folkvangr		minecraft:jigsaw, surface_structures	yggdrasil:stele spacing 60/40; 57 biomes: ars_elemental:blazing_forest, ars_elemental:cascading_forest, ars_elemental:flashing_forest (+54)
+structure	yggdrasil:glaosheimr		minecraft:jigsaw, surface_structures	yggdrasil:glaosheimr spacing 60/40; 1 biomes: minecraft:cherry_grove
+structure	yggdrasil:helblom		minecraft:jigsaw, surface_structures	yggdrasil:stele spacing 60/40; 62 biomes: ars_elemental:flashing_forest, biomeswevegone:araucaria_savanna, biomeswevegone:baobab_savanna (+59)
+structure	yggdrasil:helheim		minecraft:jigsaw, underground_structures	yggdrasil:kingdom spacing 90/70; 268 biomes: biomeswevegone:allium_shrubland, biomeswevegone:amaranth_grassland, biomeswevegone:araucaria_savanna (+265)
+structure	yggdrasil:lifblom		minecraft:jigsaw, surface_structures	yggdrasil:stele spacing 60/40; 62 biomes: ars_elemental:flashing_forest, biomeswevegone:araucaria_savanna, biomeswevegone:baobab_savanna (+59)
+structure	yggdrasil:neogard		minecraft:jigsaw, surface_structures	yggdrasil:stele spacing 60/40; 62 biomes: ars_elemental:flashing_forest, biomeswevegone:araucaria_savanna, biomeswevegone:baobab_savanna (+59)
+structure	yggdrasil:nether_alfheim_tree		minecraft:jigsaw, surface_structures	yggdrasil:nether_labyrinth spacing 60/50; 4 biomes: minecraft:crimson_forest, minecraft:nether_wastes, minecraft:soul_sand_valley (+1)
+structure	yggdrasil:proto_fracture		minecraft:jigsaw, surface_structures	yggdrasil:stele spacing 60/40; 62 biomes: ars_elemental:flashing_forest, biomeswevegone:araucaria_savanna, biomeswevegone:baobab_savanna (+59)
+structure	yggdrasil:runic_fracture		minecraft:jigsaw, surface_structures	yggdrasil:kingdom spacing 90/70; 9 biomes: minecraft:basalt_deltas, minecraft:crimson_forest, minecraft:desert (+6)
+structure	yggdrasil:runic_labyrinth		minecraft:jigsaw, surface_structures	yggdrasil:nether_labyrinth spacing 60/50; 4 biomes: minecraft:crimson_forest, minecraft:nether_wastes, minecraft:soul_sand_valley (+1)
+structure	yggdrasil:vanaheim		minecraft:jigsaw, surface_structures	yggdrasil:kingdom spacing 90/70; 1 biomes: minecraft:dark_forest
+structure	yggdrasil:voroblom		minecraft:jigsaw, surface_structures	yggdrasil:stele spacing 60/40; 62 biomes: ars_elemental:flashing_forest, biomeswevegone:araucaria_savanna, biomeswevegone:baobab_savanna (+59)
+structure	yggdrasil:zenflors		minecraft:jigsaw, surface_structures	yggdrasil:stele spacing 60/40; 62 biomes: ars_elemental:flashing_forest, biomeswevegone:araucaria_savanna, biomeswevegone:baobab_savanna (+59)

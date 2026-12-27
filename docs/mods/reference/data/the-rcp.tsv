@@ -1,0 +1,22 @@
+kind	id	name	stats	obtain	used_in
+block	caverns_and_chasms:gray_brick	Gray Brick	hardness 2
+block	caverns_and_chasms:spinel_wall_torch	Spinel Torch	hardness 0
+block	caverns_and_chasms:turquoise_wall_torch	Turquoise Torch	hardness 0
+block	caverns_and_chasms:wolfram_ingot	Wolfram Ingot	hardness 3
+block	caverns_and_chasms:zirconia_wall_torch	Zirconia Torch	hardness 0
+item	bountifulfares:rootwood_pickets	Rootwood Pickets		mined bountifulfares:rootwood_pickets
+item	bountifulfares:rootwood_trellis	Rootwood Trellis		mined bountifulfares:rootwood_trellis
+item	bountifulfares:virid_pickets	Virid Pickets		mined bountifulfares:virid_pickets
+item	bountifulfares:virid_trellis	Virid Trellis		mined bountifulfares:virid_trellis
+item	caverns_and_chasms:chiseled_wolfram_bricks	Chiseled Wolfram Plated Bricks		mined caverns_and_chasms:chiseled_wolfram_bricks
+item	caverns_and_chasms:spinel_torch	Spinel Torch		mined caverns_and_chasms:spinel_torch
+item	caverns_and_chasms:turquoise_torch	Turquoise Torch		mined caverns_and_chasms:turquoise_torch
+item	caverns_and_chasms:wolfram_brick_slab	Wolfram Plated Brick Slab		mined caverns_and_chasms:wolfram_brick_slab
+item	caverns_and_chasms:wolfram_brick_stairs	Wolfram Plated Brick Stairs		mined caverns_and_chasms:wolfram_brick_stairs
+item	caverns_and_chasms:wolfram_brick_wall	Wolfram Plated Brick Wall		mined caverns_and_chasms:wolfram_brick_wall
+item	caverns_and_chasms:wolfram_bricks	Wolfram Plated Bricks		mined caverns_and_chasms:wolfram_bricks
+item	caverns_and_chasms:zirconia_torch	Zirconia Torch		mined caverns_and_chasms:zirconia_torch
+item	nomansland:rootwood_bookshelf	Rootwood Bookshelf		mined nomansland:rootwood_bookshelf
+item	nomansland:trimmed_rootwood_planks	Trimmed Rootwood Planks		mined nomansland:trimmed_rootwood_planks
+item	nomansland:trimmed_virid_planks	Trimmed Virid Planks		mined nomansland:trimmed_virid_planks
+item	nomansland:virid_bookshelf	Virid Bookshelf		mined nomansland:virid_bookshelf

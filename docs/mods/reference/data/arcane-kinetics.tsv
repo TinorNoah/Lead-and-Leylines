@@ -1,0 +1,64 @@
+kind	id	name	stats	obtain	used_in
+block	create_spellbook:arcane_fuel	Arcane Fuel	hardness 100	recipe create:mixing×1 [create_spellbook:mixing/arcane_fuel]
+block	create_spellbook:liquid_divine_soul	Liquid Divine Soul	hardness 100	recipe create:mixing×1 [create_spellbook:mixing/liquid_divine_soul]
+block	create_spellbook:portal_belt_funnel	Portal Funnel	hardness 3
+block	create_spellbook:refined_arcane_fuel	Refined Arcane Fuel	hardness 100	recipe createdieselgenerators:distillation×2 [create_spellbook:distillation/refined_arcane_fuel (+1)]
+effect	create_spellbook:brass_exoskeleton	Brass Exoskeleton
+effect	create_spellbook:ejection_overload	Ejection Overload
+effect	create_spellbook:mechanic	Mechanic
+effect	create_spellbook:mechanical_master	Mechanical Master
+entity	create_spellbook:arm_caster	Casting Construct Projection	misc, health 20
+entity	create_spellbook:spell_device_probe	Arcane Projection	misc, health 20
+entity-other	create_spellbook:arcane_reactor	Legacy Reactor Migration	misc
+entity-other	create_spellbook:collapsed_matter_item	Collapsed Matter	misc
+entity-other	create_spellbook:mechanical_construct	Arcane Mechanical Construct	misc
+item	create_spellbook:arcane_casing	Arcane Casing		recipe create:item_application×1 [create_spellbook:reactor/arcane_casing]; mined create_spellbook:arcane_casing	7: create_spellbook:reactor/black_hole_energy_core, create_spellbook:reactor/black_hole_reaction_core (+5)
+item	create_spellbook:arcane_casting_arm	Arcane Spell Emitter		recipe crafting_shaped×1 [create_spellbook:devices/arcane_casting_arm]; mined create_spellbook:arcane_casting_arm
+item	create_spellbook:arcane_crank	Arcane Crank		recipe crafting_shapeless×1 [create_spellbook:arcane_crank]; mined create_spellbook:arcane_crank	1: create_spellbook:reactor/black_hole_energy_core
+item	create_spellbook:arcane_depot	Enchanted Depot		recipe crafting_shapeless×1 [create_spellbook:devices/arcane_depot]; mined create_spellbook:arcane_depot
+item	create_spellbook:arcane_fuel_bucket	Arcane Fuel Bucket
+item	create_spellbook:arcane_mechanism	Arcane Mechanism		recipe create:sequenced_assembly×1 [create_spellbook:sequenced_assembly/arcane_mechanism]	5: create_spellbook:devices/arcane_casting_arm, create_spellbook:devices/arcane_reactor (+3)
+item	create_spellbook:arcane_plate	Arcane Plate		recipe create:filling×1, create:pressing×1 [create_wizardry:filling/arcane_sheet (+1)]	17: create_spellbook:deploying/black_hole_stabilizer, create_spellbook:devices/scroll_printer (+15)
+item	create_spellbook:arcane_reactor	Arcane Auto Caster		recipe crafting_shaped×1 [create_spellbook:devices/arcane_reactor]; mined create_spellbook:arcane_reactor	2: create_spellbook:reactor/black_hole_reaction_core, create_spellbook:utility/firework_reactor
+item	create_spellbook:arcane_reinforced_glass	Arcane Reinforced Glass		recipe crafting_shaped×1 [create_spellbook:reactor/arcane_reinforced_glass]; mined create_spellbook:arcane_reinforced_glass
+item	create_spellbook:black_hole_energy_core	Black Hole Energy Core		recipe create:mechanical_crafting×1 [create_spellbook:reactor/black_hole_energy_core]; mined create_spellbook:black_hole_energy_core
+item	create_spellbook:black_hole_reaction_core	Black Hole Reaction Core		recipe create:mechanical_crafting×1 [create_spellbook:reactor/black_hole_reaction_core]; mined create_spellbook:black_hole_reaction_core
+item	create_spellbook:black_hole_reaction_shaft	Black Hole Reaction Shaft		recipe crafting_shapeless×1 [create_spellbook:reactor/black_hole_reaction_shaft]; mined create_spellbook:black_hole_reaction_shaft
+item	create_spellbook:black_hole_stabilizer	Black Hole Stabilizer	durability 1800	recipe create:deploying×1 [create_spellbook:deploying/black_hole_stabilizer]	1: create_spellbook:reactor/black_hole_reaction_core
+item	create_spellbook:blood_bucket	Blood Bucket		recipe irons_spellbooks:alchemist_cauldron_empty×1 [create_spellbook:alchemist_cauldron/fill_blood_bucket]	2: create_spellbook:alchemist_cauldron/empty_blood_bucket, create_spellbook:emptying/blood_bucket
+item	create_spellbook:collapsed_matter	Collapsed Matter			1: create_spellbook:compacting/singularity_ingot
+item	create_spellbook:enchanted_wrench	Enchanted Wrench	create_spellbook:mechanical_spell_power +0.15 mainhand, attack_damage +5 mainhand, attack_speed -2.4 mainhand	recipe create:filling×1 [create_spellbook:enchanted_wrench]
+item	create_spellbook:engineers_handbook	Engineer's Handbook		recipe crafting_shaped×1 [create_spellbook:engineers_handbook]
+item	create_spellbook:firework_reactor	Firework Reactor		recipe crafting_shaped×1 [create_spellbook:utility/firework_reactor]; mined create_spellbook:firework_reactor
+item	create_spellbook:focusing_basin	Focusing Basin		recipe crafting_shaped×1 [create_spellbook:devices/focusing_basin]; mined create_spellbook:focusing_basin
+item	create_spellbook:incomplete_arcane_mechanism	Incomplete Arcane Mechanism		recipe create:sequenced_assembly×1 [create_spellbook:sequenced_assembly/arcane_mechanism]	1: create_spellbook:sequenced_assembly/arcane_mechanism
+item	create_spellbook:incomplete_blank_rune	Incomplete Blank Rune		recipe create:sequenced_assembly×1 [create_spellbook:sequenced_assembly/blank_rune]	1: create_spellbook:sequenced_assembly/blank_rune
+item	create_spellbook:incomplete_cinder_essence	Incomplete Cinder Essence		recipe create:sequenced_assembly×1 [create_spellbook:sequenced_assembly/cinder_essence]	1: create_spellbook:sequenced_assembly/cinder_essence
+item	create_spellbook:liquid_divine_soul_bucket	Liquid Divine Soul Bucket
+item	create_spellbook:mana_bottle	Bottled Mana		recipe create:filling×1 [create_spellbook:filling/mana_bottle]	1: create_spellbook:emptying/mana_bottle
+item	create_spellbook:mana_bucket	Mana Bucket
+item	create_spellbook:portal_funnel	Portal Funnel		recipe crafting_shaped×1 [create_spellbook:utility/portal_funnel]; mined create_spellbook:portal_belt_funnel, create_spellbook:portal_funnel
+item	create_spellbook:reactor_controller	Reactor Controller		recipe crafting_shapeless×1 [create_spellbook:reactor/reactor_controller]; mined create_spellbook:reactor_controller
+item	create_spellbook:reactor_mana_interface	Reactor Mana Interface		recipe crafting_shapeless×1 [create_spellbook:reactor/reactor_mana_interface]; mined create_spellbook:reactor_mana_interface
+item	create_spellbook:reactor_output	Reactor Output		recipe crafting_shapeless×1 [create_spellbook:reactor/reactor_output]; mined create_spellbook:reactor_output
+item	create_spellbook:reactor_port	Reactor Port		recipe crafting_shapeless×1 [create_spellbook:reactor/reactor_port]; mined create_spellbook:reactor_port
+item	create_spellbook:refined_arcane_fuel_bucket	Refined Arcane Fuel Bucket
+item	create_spellbook:scroll_printer	Scroll Printer		recipe crafting_shaped×1 [create_spellbook:devices/scroll_printer]; mined create_spellbook:scroll_printer
+item	create_spellbook:singularity_block	Singularity Block		recipe crafting_shaped×1 [create_spellbook:reactor/singularity_block]; mined create_spellbook:singularity_block	1: create_spellbook:reactor/singularity_ingots_from_block
+item	create_spellbook:singularity_ingot	Singularity Ingot		recipe crafting_shapeless×1, create:compacting×1 [create_spellbook:compacting/singularity_ingot (+1)]	1: create_spellbook:reactor/singularity_block
+item	create_spellbook:spell_sensor	Spell Sensor		recipe crafting_shapeless×1 [create_spellbook:devices/spell_sensor]; mined create_spellbook:spell_sensor
+spell	create_spellbook:arcane_drill	Arcane Drill		registry irons_spellbooks:spells
+spell	create_spellbook:arcane_press	Arcane Press		registry irons_spellbooks:spells
+spell	create_spellbook:blaze_infusion	Blaze Infusion		registry irons_spellbooks:spells
+spell	create_spellbook:brass_exoskeleton	Brass Exoskeleton		registry irons_spellbooks:spells
+spell	create_spellbook:crushing_wheel	Crushing Wheel		registry irons_spellbooks:spells
+spell	create_spellbook:ejection_overload	Ejection Overload		registry irons_spellbooks:spells
+spell	create_spellbook:fan_smelting	Fan Smelting		registry irons_spellbooks:spells
+spell	create_spellbook:gear_missile	Gear Missile		registry irons_spellbooks:spells
+spell	create_spellbook:mechanic	Mechanic		registry irons_spellbooks:spells
+spell	create_spellbook:mechanical_master	Mechanical Master		registry irons_spellbooks:spells
+spell	create_spellbook:piston_launch	Piston Launch		registry irons_spellbooks:spells
+spell	create_spellbook:power_saw	Power Saw		registry irons_spellbooks:spells
+spell	create_spellbook:press_barrage	Press Barrage		registry irons_spellbooks:spells
+spell	create_spellbook:stress_drive	Stress Drive		registry irons_spellbooks:spells
+spell-school	create_spellbook:mechanical	Mechanical		registry irons_spellbooks:schools

@@ -1,0 +1,6 @@
+kind	id	name	stats	obtain	used_in
+structure	awesomedungeonend:end_castle_evoker		awesomedungeonend:awesome_end_structure, surface_structures	awesomedungeonend:aws_end_structure spacing 20/15; 2 biomes: minecraft:end_highlands, minecraft:end_midlands
+structure	awesomedungeonend:end_hardcastle		awesomedungeonend:awesome_end_structure, surface_structures	awesomedungeonend:aws_end_structure spacing 20/15; 2 biomes: minecraft:end_highlands, minecraft:end_midlands
+structure	awesomedungeonend:end_palace		awesomedungeonend:awesome_end_structure, surface_structures	awesomedungeonend:aws_end_structure spacing 20/15; 2 biomes: minecraft:end_highlands, minecraft:end_midlands
+structure	awesomedungeonend:end_pill		awesomedungeonend:awesome_end_structure, surface_structures	awesomedungeonend:aws_end_structure spacing 20/15; 2 biomes: minecraft:end_highlands, minecraft:end_midlands
+structure	awesomedungeonend:end_pyramid		awesomedungeonend:awesome_end_structure, surface_structures	awesomedungeonend:aws_end_structure spacing 20/15; 2 biomes: minecraft:end_highlands, minecraft:end_midlands

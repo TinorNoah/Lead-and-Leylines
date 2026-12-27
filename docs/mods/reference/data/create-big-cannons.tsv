@@ -1,0 +1,227 @@
+kind	id	name	stats	obtain	used_in
+block	createbigcannons:built_up_cannon	Built Up Cannon	hardness 50
+block	createbigcannons:cannon_builder_head	Cannon Builder Head	hardness 1.5
+block	createbigcannons:cannon_cast	Cannon Cast	hardness 0.5
+block	createbigcannons:cannon_drill_bit	Cannon Drill Bit	hardness 1.5
+block	createbigcannons:finished_cannon_cast	Finished Cannon Cast	hardness 0.5
+block	createbigcannons:molten_bronze	Molten Bronze	hardness 100	recipe createbigcannons:melting×3 [createbigcannons:melting/melt_bronze_block (+2)]
+block	createbigcannons:molten_cast_iron	Molten Cast Iron	hardness 100	recipe create:compacting×1, create:mixing×3, createbigcannons:melting×3 [createbigcannons:melting/melt_cast_iron_block (+6)]
+block	createbigcannons:molten_nethersteel	Molten Nethersteel	hardness 100	recipe create:mixing×7, createbigcannons:melting×3, tfmg:vat_machine_recipe×12 [createbigcannons:melting/melt_nethersteel_block (+21)]
+block	createbigcannons:molten_steel	Molten Steel	hardness 100	recipe createbigcannons:melting×3 [createbigcannons:melting/melt_steel_block (+2)]
+entity-other	createbigcannons:ap_autocannon	Armor Piercing (AP) Autocannon Round	misc
+entity-other	createbigcannons:ap_shell	Armor Piercing (AP) Shell	misc
+entity-other	createbigcannons:ap_shot	Armor Piercing (AP) Shot	misc
+entity-other	createbigcannons:bag_of_grapeshot	Bag Of Grapeshot	misc
+entity-other	createbigcannons:cannon_carriage	Cannon Carriage	misc
+entity-other	createbigcannons:drop_mortar_shell	Drop Mortar Shell	misc
+entity-other	createbigcannons:flak_autocannon	Flak Autocannon Round	misc
+entity-other	createbigcannons:flak_burst	Flak Burst	misc
+entity-other	createbigcannons:fluid_blob_burst	Fluid Blob Burst	misc
+entity-other	createbigcannons:fluid_shell	Fluid Shell	misc
+entity-other	createbigcannons:gas_cloud	Gas Cloud	misc
+entity-other	createbigcannons:grapeshot_burst	Grapeshot Burst	misc
+entity-other	createbigcannons:he_shell	High Explosive (HE) Shell	misc
+entity-other	createbigcannons:machine_gun_bullet	Machine Gun Bullet	misc
+entity-other	createbigcannons:mortar_stone	Mortar Stone	misc
+entity-other	createbigcannons:pitch_contraption	Pitch Contraption	misc
+entity-other	createbigcannons:primed_propellant	Primed Propellant	misc
+entity-other	createbigcannons:shot	Shot	misc
+entity-other	createbigcannons:shrapnel_burst	Shrapnel Burst	misc
+entity-other	createbigcannons:shrapnel_shell	Shrapnel Shell	misc
+entity-other	createbigcannons:smoke_emitter	Smoke Emitter	misc
+entity-other	createbigcannons:smoke_shell	Smoke Shell	misc
+entity-other	createbigcannons:traffic_cone	Traffic Cone	misc
+item	createbigcannons:ap_autocannon_round	Armor Piercing (AP) Autocannon Round		recipe crafting_shaped×1 [createbigcannons:ap_autocannon_round]
+item	createbigcannons:ap_shell	Armor Piercing (AP) Shell		recipe create:mechanical_crafting×1 [createbigcannons:ap_shell]; mined createbigcannons:ap_shell
+item	createbigcannons:ap_shot	Armor Piercing (AP) Shot		recipe crafting_shaped×1 [createbigcannons:ap_shot]; mined createbigcannons:ap_shot	1: superbwarfare:compat/createbigcannons/large_shell_ap_crafting
+item	createbigcannons:autocannon_ammo_container	Autocannon Ammo Container		recipe crafting_shaped×1 [createbigcannons:autocannon_ammo_container]; mined createbigcannons:autocannon_ammo_container
+item	createbigcannons:autocannon_barrel_cast_mould	Autocannon Barrel Cast Mould		recipe create:cutting×1 [createbigcannons:cutting/autocannon_barrel_cast_mould]; mined createbigcannons:autocannon_barrel_cast_mould
+item	createbigcannons:autocannon_breech_cast_mould	Autocannon Breech Cast Mould		recipe create:cutting×1 [createbigcannons:cutting/autocannon_breech_cast_mould]; mined createbigcannons:autocannon_breech_cast_mould
+item	createbigcannons:autocannon_cartridge	Autocannon Cartridge			1: superbwarfare:compat/createbigcannons/small_shell_ap_crafting
+item	createbigcannons:autocannon_cartridge_sheet	Autocannon Cartridge Sheet		recipe create:cutting×4 [createbigcannons:cutting/autocannon_cartridge_sheet_brass (+3)]	2: createbigcannons:cutting/empty_machine_gun_round, createbigcannons:sequenced_assembly/pressing_autocannon_cartridge
+item	createbigcannons:autocannon_recoil_spring_cast_mould	Autocannon Recoil Spring Cast Mould		recipe create:cutting×1 [createbigcannons:cutting/autocannon_recoil_spring_cast_mould]; mined createbigcannons:autocannon_recoil_spring_cast_mould
+item	createbigcannons:bag_of_grapeshot	Bag of Grapeshot		recipe crafting_shaped×1 [createbigcannons:bag_of_grapeshot]; mined createbigcannons:bag_of_grapeshot	2: cbc_at:munition/grapeshot_cartridge, cbc_at:munition/grapeshot_caseless
+item	createbigcannons:basin_foundry_lid	Basin Foundry Lid		recipe crafting_shaped×1 [createbigcannons:basin_foundry_lid]; mined createbigcannons:basin_foundry_lid
+item	createbigcannons:big_cartridge	Big Cartridge		recipe create:sequenced_assembly×1 [createbigcannons:sequenced_assembly/pressing_big_cartridge]; mined createbigcannons:big_cartridge
+item	createbigcannons:big_cartridge_sheet	Big Cartridge Sheet		recipe crafting_shaped×2 [createbigcannons:big_cartridge_sheet (+1)]	1: createbigcannons:sequenced_assembly/pressing_big_cartridge
+item	createbigcannons:block_armor_inspection_tool	Block Armor Inspection Tool		recipe crafting_shaped×1 [createbigcannons:block_armor_inspection_tool]
+item	createbigcannons:bronze_autocannon_barrel	Bronze Autocannon Barrel		mined createbigcannons:bronze_autocannon_barrel
+item	createbigcannons:bronze_autocannon_breech	Bronze Autocannon Breech		mined createbigcannons:bronze_autocannon_breech
+item	createbigcannons:bronze_autocannon_breech_extractor	Bronze Autocannon Breech Extractor		recipe create:sequenced_assembly×1 [createbigcannons:sequenced_assembly/bronze_autocannon_breech_extractor]
+item	createbigcannons:bronze_autocannon_recoil_spring	Bronze Autocannon Recoil Spring		mined createbigcannons:bronze_autocannon_recoil_spring
+item	createbigcannons:bronze_block	Block of Bronze			15: alloyed:crafting/bronze/cut_bronze, alloyed:crafting/bronze/waxed_bronze_block_from_honeycomb (+13)
+item	createbigcannons:bronze_cannon_barrel	Bronze Cannon Barrel		mined createbigcannons:bronze_cannon_barrel
+item	createbigcannons:bronze_cannon_chamber	Bronze Cannon Chamber		mined createbigcannons:bronze_cannon_chamber
+item	createbigcannons:bronze_cannon_end	Bronze Cannon End		mined createbigcannons:bronze_cannon_end
+item	createbigcannons:bronze_ingot	Bronze Ingot			90: advanced_ae:eaelargeappupgrade, advanced_ae:smallappupgrade (+88)
+item	createbigcannons:bronze_quickfiring_breech	Bronze Quick-Firing Breech		mined createbigcannons:bronze_quickfiring_breech
+item	createbigcannons:bronze_scrap	Bronze Scrap			12: alloyed:crafting/bronze_ingot_from_compacting, ars_unification:crush/modern_industrialization/materials/bronze/macerator/nugget (+10)
+item	createbigcannons:bronze_sliding_breech	Bronze Sliding Breech		mined createbigcannons:bronze_sliding_breech
+item	createbigcannons:bronze_sliding_breechblock	Bronze Sliding Breechblock		recipe crafting_shaped×1 [createbigcannons:bronze_sliding_breechblock]
+item	createbigcannons:built_up_nethersteel_cannon_barrel	Built-Up Nethersteel Cannon Barrel
+item	createbigcannons:built_up_nethersteel_cannon_chamber	Built-Up Nethersteel Cannon Chamber
+item	createbigcannons:built_up_steel_cannon_barrel	Built-Up Steel Cannon Barrel		mined createbigcannons:built_up_steel_cannon_barrel
+item	createbigcannons:built_up_steel_cannon_chamber	Built-Up Steel Cannon Chamber		mined createbigcannons:built_up_steel_cannon_chamber
+item	createbigcannons:cannon_builder	Cannon Builder		recipe crafting_shaped×1 [createbigcannons:cannon_builder]; mined createbigcannons:cannon_builder
+item	createbigcannons:cannon_carriage	Cannon Carriage		recipe crafting_shaped×1 [createbigcannons:cannon_carriage]; mined createbigcannons:cannon_carriage
+item	createbigcannons:cannon_crafting_wand	Cannon Crafting Wand
+item	createbigcannons:cannon_drill	Cannon Drill		recipe crafting_shaped×1 [createbigcannons:cannon_drill]; mined createbigcannons:cannon_drill
+item	createbigcannons:cannon_end_cast_mould	Cannon End Cast Mould		recipe create:cutting×1 [createbigcannons:cutting/cannon_end_cast_mould]; mined createbigcannons:cannon_end_cast_mould
+item	createbigcannons:cannon_loader	Cannon Loader		recipe crafting_shaped×1 [createbigcannons:cannon_loader]; mined createbigcannons:cannon_loader
+item	createbigcannons:cannon_mount	Cannon Mount		recipe crafting_shaped×1 [createbigcannons:cannon_mount]; mined createbigcannons:cannon_mount
+item	createbigcannons:cannon_mount_extension	Cannon Mount Extension		recipe crafting_shaped×1 [createbigcannons:cannon_mount_extension]; mined createbigcannons:cannon_mount_extension
+item	createbigcannons:cannon_welder	Cannon Welder	durability 64	recipe crafting_shaped×2 [createbigcannons:cannon_welder (+1)]
+item	createbigcannons:cast_iron_autocannon_barrel	Cast Iron Autocannon Barrel		mined createbigcannons:cast_iron_autocannon_barrel
+item	createbigcannons:cast_iron_autocannon_breech	Cast Iron Autocannon Breech		mined createbigcannons:cast_iron_autocannon_breech
+item	createbigcannons:cast_iron_autocannon_breech_extractor	Cast Iron Autocannon Breech Extractor		recipe create:sequenced_assembly×1 [createbigcannons:sequenced_assembly/cast_iron_autocannon_breech_extractor]
+item	createbigcannons:cast_iron_autocannon_recoil_spring	Cast Iron Autocannon Recoil Spring		mined createbigcannons:cast_iron_autocannon_recoil_spring
+item	createbigcannons:cast_iron_block	Block of Cast Iron		recipe crafting_shaped×1, create:compacting×2 [createbigcannons:cast_iron_block (+2)]; mined createbigcannons:cast_iron_block	5: createbigcannons:cast_iron_ingot_from_block, createbigcannons:melting/melt_cast_iron_block (+3)
+item	createbigcannons:cast_iron_cannon_barrel	Cast Iron Cannon Barrel		mined createbigcannons:cast_iron_cannon_barrel
+item	createbigcannons:cast_iron_cannon_chamber	Cast Iron Cannon Chamber		mined createbigcannons:cast_iron_cannon_chamber
+item	createbigcannons:cast_iron_cannon_end	Cast Iron Cannon End		mined createbigcannons:cast_iron_cannon_end
+item	createbigcannons:cast_iron_ingot	Cast Iron Ingot		recipe crafting_shaped×1, crafting_shapeless×1, create:compacting×3, tfmg:casting×1 [createbigcannons:cast_iron_ingot_from_block (+5)]	36: cbc_at:munition/autocannon/apds_item, cbc_at:munition/autocannon/apdsfs_item (+34)
+item	createbigcannons:cast_iron_nugget	Cast Iron Nugget		recipe crafting_shapeless×1, create:compacting×1 [createbigcannons:cast_iron_nugget (+1)]; mined createbigcannons:cast_iron_autocannon_barrel, createbigcannons:cast_iron_autocannon_breech (+15); loot createbigcannons:boring_scrap/unbored_cast_iron_autocannon_barrel, createbigcannons:boring_scrap/unbored_cast_iron_autocannon_breech, createbigcannons:boring_scrap/unbored_cast_iron_autocannon_recoil_spring (+3)	8: cbc_at:munition/autocannon/apdsfs_item, cbc_at:munition/heavy_autocannon_munition/ha_apdsfs_item (+6)
+item	createbigcannons:cast_iron_quickfiring_breech	Cast Iron Quick-Firing Breech		mined createbigcannons:cast_iron_quickfiring_breech
+item	createbigcannons:cast_iron_sliding_breech	Cast Iron Sliding Breech		mined createbigcannons:cast_iron_sliding_breech
+item	createbigcannons:cast_iron_sliding_breechblock	Cast Iron Sliding Breechblock		recipe crafting_shaped×1 [createbigcannons:cast_iron_sliding_breechblock]
+item	createbigcannons:casting_sand	Casting Sand		recipe crafting_shapeless×1 [createbigcannons:casting_sand]; mined createbigcannons:casting_sand
+item	createbigcannons:congealed_nitro	Congealed Nitro		recipe create:mixing×2 [createbigcannons:mixing/congealed_nitro (+1)]	1: createbigcannons:hardened_nitro
+item	createbigcannons:creative_autocannon_ammo_container	Creative Autocannon Ammo Container		mined createbigcannons:creative_autocannon_ammo_container
+item	createbigcannons:delayed_impact_fuze	Delayed Impact Fuze		recipe crafting_shapeless×1 [createbigcannons:delayed_impact_fuze]
+item	createbigcannons:delayed_inertia_fuze	Delayed Inertia Fuze		recipe crafting_shapeless×1 [createbigcannons:delayed_inertia_fuze]
+item	createbigcannons:drop_mortar_shell	Drop Mortar Shell		recipe crafting_shaped×1 [createbigcannons:drop_mortar_shell]; mined createbigcannons:drop_mortar_shell
+item	createbigcannons:empty_autocannon_cartridge	Empty Autocannon Cartridge		recipe create:sequenced_assembly×1 [createbigcannons:sequenced_assembly/pressing_autocannon_cartridge]	1: createbigcannons:sequenced_assembly/filling_autocannon_cartridge
+item	createbigcannons:empty_machine_gun_round	Empty Machine Gun Round		recipe create:cutting×1 [createbigcannons:cutting/empty_machine_gun_round]	2: createbigcannons:machine_gun_round, createbigcannons:sequenced_assembly/assembling_machine_gun_round
+item	createbigcannons:empty_powder_charge	Empty Powder Charge		recipe crafting_shaped×1 [createbigcannons:empty_powder_charge]	1: createbigcannons:powder_charge
+item	createbigcannons:filled_autocannon_cartridge	Filled Autocannon Cartridge		recipe create:sequenced_assembly×1 [createbigcannons:sequenced_assembly/filling_autocannon_cartridge]
+item	createbigcannons:fixed_cannon_mount	Fixed Cannon Mount		recipe crafting_shaped×1 [createbigcannons:fixed_cannon_mount]; mined createbigcannons:fixed_cannon_mount
+item	createbigcannons:flak_autocannon_round	Flak Autocannon Round		recipe crafting_shaped×1 [createbigcannons:flak_autocannon_round]
+item	createbigcannons:fluid_shell	Fluid Shell		recipe create:mechanical_crafting×1 [createbigcannons:fluid_shell]; mined createbigcannons:fluid_shell
+item	createbigcannons:gas_mask	Gas Mask		recipe crafting_shaped×1 [createbigcannons:gas_mask]
+item	createbigcannons:guncotton	Guncotton		recipe create:mixing×1 [createbigcannons:mixing/guncotton]	2: createbigcannons:compacting/packed_guncotton, createbigcannons:mixing/congealed_nitro_no_nether
+item	createbigcannons:gunpowder_pinch	Pinch of Gunpowder		recipe crafting_shapeless×1 [createbigcannons:gunpowder_pinch]	2: createbigcannons:gunpowder_from_pinches, createbigcannons:sequenced_assembly/assembling_machine_gun_round
+item	createbigcannons:hardened_nitro	Hardened Nitro		recipe smelting×1 [createbigcannons:hardened_nitro]	1: createbigcannons:milling/nitropowder
+item	createbigcannons:he_shell	High Explosive (HE) Shell		recipe create:mechanical_crafting×1 [createbigcannons:he_shell]; mined createbigcannons:he_shell	1: superbwarfare:compat/createbigcannons/large_shell_he_crafting
+item	createbigcannons:impact_fuze	Impact Fuze		recipe crafting_shaped×1 [createbigcannons:impact_fuze]	3: createbigcannons:delayed_impact_fuze, superbwarfare:compat/createbigcannons/large_shell_ap_crafting (+1)
+item	createbigcannons:incomplete_bronze_autocannon_breech	Incomplete Bronze Autocannon Breech		mined createbigcannons:incomplete_bronze_autocannon_breech
+item	createbigcannons:incomplete_bronze_autocannon_recoil_spring	Incomplete Bronze Autocannon Recoil Spring		mined createbigcannons:incomplete_bronze_autocannon_recoil_spring
+item	createbigcannons:incomplete_bronze_sliding_breech	Incomplete Bronze Sliding Breech		mined createbigcannons:incomplete_bronze_sliding_breech
+item	createbigcannons:incomplete_cast_iron_autocannon_breech	Incomplete Cast Iron Autocannon Breech		mined createbigcannons:incomplete_cast_iron_autocannon_breech
+item	createbigcannons:incomplete_cast_iron_autocannon_recoil_spring	Incomplete Cast Iron Autocannon Recoil Spring		mined createbigcannons:incomplete_cast_iron_autocannon_recoil_spring
+item	createbigcannons:incomplete_cast_iron_sliding_breech	Incomplete Cast Iron Sliding Breech		mined createbigcannons:incomplete_cast_iron_sliding_breech
+item	createbigcannons:incomplete_nethersteel_screw_breech	Incomplete Nethersteel Screw Breech
+item	createbigcannons:incomplete_steel_autocannon_breech	Incomplete Steel Autocannon Breech		mined createbigcannons:incomplete_steel_autocannon_breech
+item	createbigcannons:incomplete_steel_autocannon_recoil_spring	Incomplete Steel Autocannon Recoil Spring		mined createbigcannons:incomplete_steel_autocannon_recoil_spring
+item	createbigcannons:incomplete_steel_screw_breech	Incomplete Steel Screw Breech		mined createbigcannons:incomplete_steel_screw_breech
+item	createbigcannons:incomplete_steel_sliding_breech	Incomplete Steel Sliding Breech		mined createbigcannons:incomplete_steel_sliding_breech
+item	createbigcannons:inertia_fuze	Inertia Fuze		recipe crafting_shaped×1 [createbigcannons:inertia_fuze]	1: createbigcannons:delayed_inertia_fuze
+item	createbigcannons:large_cast_mould	Large Cast Mould		recipe create:cutting×1 [createbigcannons:cutting/large_cast_mould]; mined createbigcannons:large_cast_mould
+item	createbigcannons:large_nethersteel_cannon_layer	Large Nethersteel Cannon Layer
+item	createbigcannons:large_steel_cannon_layer	Large Steel Cannon Layer		mined createbigcannons:large_steel_cannon_layer
+item	createbigcannons:log_cannon_chamber	Log Cannon Chamber		recipe crafting_shaped×1 [createbigcannons:log_cannon_chamber]; mined createbigcannons:log_cannon_chamber
+item	createbigcannons:log_cannon_end	Log Cannon End		recipe crafting_shaped×1 [createbigcannons:log_cannon_end]; mined createbigcannons:log_cannon_end
+item	createbigcannons:machine_gun_round	Machine Gun Round		recipe crafting_shaped×1, create:sequenced_assembly×1 [createbigcannons:machine_gun_round (+1)]
+item	createbigcannons:medium_cast_mould	Medium Cast Mould		recipe create:cutting×1 [createbigcannons:cutting/medium_cast_mould]; mined createbigcannons:medium_cast_mould
+item	createbigcannons:medium_nethersteel_cannon_layer	Medium Nethersteel Cannon Layer
+item	createbigcannons:medium_steel_cannon_layer	Medium Steel Cannon Layer		mined createbigcannons:medium_steel_cannon_layer
+item	createbigcannons:molten_bronze_bucket	Molten Bronze Bucket
+item	createbigcannons:molten_cast_iron_bucket	Molten Cast Iron Bucket
+item	createbigcannons:molten_nethersteel_bucket	Molten Nethersteel Bucket
+item	createbigcannons:molten_steel_bucket	Molten Steel Bucket
+item	createbigcannons:mortar_stone	Mortar Stone		recipe crafting_shaped×1 [createbigcannons:mortar_stone]; mined createbigcannons:mortar_stone
+item	createbigcannons:mortar_stone_projectile	Mortar Stone Projectile		mined createbigcannons:mortar_stone_projectile
+item	createbigcannons:nethersteel_block	Block of Nethersteel		recipe crafting_shaped×1, create:compacting×1 [createbigcannons:compacting/forge_nethersteel_block (+1)]; mined createbigcannons:nethersteel_block	3: createbigcannons:melting/melt_nethersteel_block, createbigcannons:nethersteel_ingot_from_block (+1)
+item	createbigcannons:nethersteel_cannon_barrel	Nethersteel Cannon Barrel
+item	createbigcannons:nethersteel_cannon_chamber	Nethersteel Cannon Chamber
+item	createbigcannons:nethersteel_ingot	Nethersteel Ingot		recipe crafting_shaped×1, crafting_shapeless×1, create:compacting×2, create:mixing×2 (+2) [createbigcannons:compacting/forge_nethersteel_ingot (+8)]	5: createbigcannons:melting/melt_nethersteel_ingot, createbigcannons:nethersteel_block (+3)
+item	createbigcannons:nethersteel_nugget	Nethersteel Nugget		recipe crafting_shapeless×1, create:compacting×1 [createbigcannons:compacting/forge_nethersteel_nugget (+1)]; mined createbigcannons:built_up_nethersteel_cannon_barrel, createbigcannons:built_up_nethersteel_cannon_chamber (+16); loot createbigcannons:boring_scrap/unbored_large_nethersteel_cannon_layer, createbigcannons:boring_scrap/unbored_medium_nethersteel_cannon_layer, createbigcannons:boring_scrap/unbored_nethersteel_screw_breech (+3)	3: createbigcannons:melting/melt_nethersteel_nugget, createbigcannons:nethersteel_ingot_from_nuggets (+1)
+item	createbigcannons:nethersteel_screw_breech	Nethersteel Screw Breech
+item	createbigcannons:nethersteel_screw_lock	Nethersteel Screw Lock		recipe crafting_shaped×1 [createbigcannons:nethersteel_screw_lock]
+item	createbigcannons:nitropowder	Nitropowder		recipe create:milling×1 [createbigcannons:milling/nitropowder]	1: cbc_at:munition/grapeshot_caseless
+item	createbigcannons:packed_guncotton	Packed Guncotton		recipe create:compacting×1 [createbigcannons:compacting/packed_guncotton]	3: cbc_at:munition/heavy_autocannon_munition/ha_he_item, cbc_at:munition/heavy_autocannon_munition/ha_heat_item (+1)
+item	createbigcannons:packed_gunpowder	Packed Gunpowder		recipe create:compacting×1 [createbigcannons:compacting/packed_gunpowder]	1: createbigcannons:powder_charge
+item	createbigcannons:pair_of_cannon_wheels	Pair of Cannon Wheels		recipe crafting_shaped×1 [createbigcannons:pair_of_cannon_wheels]	1: createbigcannons:cannon_carriage
+item	createbigcannons:partial_bronze_autocannon_breech_extractor	Partial Bronze Autocannon Breech Extractor		recipe create:sequenced_assembly×1 [createbigcannons:sequenced_assembly/bronze_autocannon_breech_extractor]	1: createbigcannons:sequenced_assembly/bronze_autocannon_breech_extractor
+item	createbigcannons:partial_cast_iron_autocannon_breech_extractor	Partial Cast Iron Autocannon Breech Extractor		recipe create:sequenced_assembly×1 [createbigcannons:sequenced_assembly/cast_iron_autocannon_breech_extractor]	1: createbigcannons:sequenced_assembly/cast_iron_autocannon_breech_extractor
+item	createbigcannons:partial_recoil_spring	Partial Recoil Spring		recipe create:sequenced_assembly×1 [createbigcannons:sequenced_assembly/recoil_spring]	1: createbigcannons:sequenced_assembly/recoil_spring
+item	createbigcannons:partial_steel_autocannon_breech_extractor	Partial Steel Autocannon Breech Extractor		recipe create:sequenced_assembly×1 [createbigcannons:sequenced_assembly/steel_autocannon_breech_extractor]	1: createbigcannons:sequenced_assembly/steel_autocannon_breech_extractor
+item	createbigcannons:partially_assembled_machine_gun_round	Partially Assembled Machine Gun Round		recipe create:sequenced_assembly×1 [createbigcannons:sequenced_assembly/assembling_machine_gun_round]	1: createbigcannons:sequenced_assembly/assembling_machine_gun_round
+item	createbigcannons:partially_filled_autocannon_cartridge	Partially Filled Autocannon Cartridge		recipe create:sequenced_assembly×1 [createbigcannons:sequenced_assembly/filling_autocannon_cartridge]	1: createbigcannons:sequenced_assembly/filling_autocannon_cartridge
+item	createbigcannons:partially_formed_autocannon_cartridge	Partially Formed Autocannon Cartridge		recipe create:sequenced_assembly×1 [createbigcannons:sequenced_assembly/pressing_autocannon_cartridge]	1: createbigcannons:sequenced_assembly/pressing_autocannon_cartridge
+item	createbigcannons:partially_formed_big_cartridge	Partially Formed Big Cartridge		recipe create:sequenced_assembly×1 [createbigcannons:sequenced_assembly/pressing_big_cartridge]	1: createbigcannons:sequenced_assembly/pressing_big_cartridge
+item	createbigcannons:powder_charge	Powder Charge		recipe crafting_shapeless×1 [createbigcannons:powder_charge]; mined createbigcannons:powder_charge	2: cbc_at:munition/grapeshot_cartridge, createbigcannons:drop_mortar_shell
+item	createbigcannons:proximity_fuze	Proximity Fuze		recipe crafting_shaped×1 [createbigcannons:proximity_fuze]
+item	createbigcannons:quickfiring_mechanism	Quick-Firing Mechanism		recipe crafting_shaped×1 [createbigcannons:quickfiring_mechanism]
+item	createbigcannons:ram_head	Ram Head		recipe crafting_shaped×1 [createbigcannons:ram_head]; mined createbigcannons:ram_head	1: createbigcannons:ram_rod
+item	createbigcannons:ram_rod	Ram Rod	attack_damage +3 mainhand, attack_speed -3.5 mainhand, attack_knockback +2.5 mainhand, epicfight:stamina -4.5 mainhand, epicfight_poise:poise_damage +300 mainhand, epicfight_poise:stance_damage +15 mainhand	recipe crafting_shaped×1 [createbigcannons:ram_rod]
+item	createbigcannons:recoil_spring	Recoil Spring		recipe create:sequenced_assembly×1 [createbigcannons:sequenced_assembly/recoil_spring]	2: createbigcannons:block_armor_inspection_tool, createbigcannons:inertia_fuze
+item	createbigcannons:screw_breech_cast_mould	Screw Breech Cast Mould		recipe create:cutting×1 [createbigcannons:cutting/screw_breech_cast_mould]; mined createbigcannons:screw_breech_cast_mould
+item	createbigcannons:shot_balls	Shot Balls		recipe crafting_shaped×1 [createbigcannons:shot_balls]	4: cbc_at:munition/heavy_autocannon_munition/ha_hef_item, createbigcannons:bag_of_grapeshot (+2)
+item	createbigcannons:shrapnel_shell	Shrapnel Shell		recipe create:mechanical_crafting×1 [createbigcannons:shrapnel_shell]; mined createbigcannons:shrapnel_shell
+item	createbigcannons:sliding_breech_cast_mould	Sliding Breech Cast Mould		recipe create:cutting×1 [createbigcannons:cutting/sliding_breech_cast_mould]; mined createbigcannons:sliding_breech_cast_mould
+item	createbigcannons:small_cast_mould	Small Cast Mould		recipe create:cutting×1 [createbigcannons:cutting/small_cast_mould]; mined createbigcannons:small_cast_mould
+item	createbigcannons:small_nethersteel_cannon_layer	Small Nethersteel Cannon Layer
+item	createbigcannons:small_steel_cannon_layer	Small Steel Cannon Layer		mined createbigcannons:small_steel_cannon_layer
+item	createbigcannons:smoke_shell	Smoke Shell		recipe crafting_shaped×1 [createbigcannons:smoke_shell]; mined createbigcannons:smoke_shell
+item	createbigcannons:solid_shot	Solid Shot		recipe crafting_shaped×1 [createbigcannons:solid_shot]; mined createbigcannons:solid_shot
+item	createbigcannons:spring_wire	Spring Wire		recipe create:cutting×2 [createbigcannons:cutting/spring_wire_iron (+1)]	1: createbigcannons:sequenced_assembly/recoil_spring
+item	createbigcannons:steel_autocannon_barrel	Steel Autocannon Barrel		mined createbigcannons:steel_autocannon_barrel
+item	createbigcannons:steel_autocannon_breech	Steel Autocannon Breech		mined createbigcannons:steel_autocannon_breech
+item	createbigcannons:steel_autocannon_breech_extractor	Steel Autocannon Breech Extractor		recipe create:sequenced_assembly×1 [createbigcannons:sequenced_assembly/steel_autocannon_breech_extractor]
+item	createbigcannons:steel_autocannon_recoil_spring	Steel Autocannon Recoil Spring		mined createbigcannons:steel_autocannon_recoil_spring
+item	createbigcannons:steel_block	Block of Steel			40: alloyed:stonecutting/steel_sheet_metal_from_steel_block, createbigcannons:melting/melt_steel_block (+38)
+item	createbigcannons:steel_cannon_barrel	Steel Cannon Barrel		mined createbigcannons:steel_cannon_barrel
+item	createbigcannons:steel_cannon_chamber	Steel Cannon Chamber		mined createbigcannons:steel_cannon_chamber
+item	createbigcannons:steel_ingot	Steel Ingot			543: advanced_ae:eaelargeappupgrade, advanced_ae:smallappupgrade (+541)
+item	createbigcannons:steel_quickfiring_breech	Steel Quick-Firing Breech		mined createbigcannons:steel_quickfiring_breech
+item	createbigcannons:steel_scrap	Steel Scrap			30: alloyed:crafting/steel_ingot_from_compacting, ars_unification:crush/modern_industrialization/materials/steel/macerator/nugget (+28)
+item	createbigcannons:steel_screw_breech	Steel Screw Breech		mined createbigcannons:steel_screw_breech
+item	createbigcannons:steel_screw_lock	Steel Screw Lock		recipe crafting_shaped×1 [createbigcannons:steel_screw_lock]
+item	createbigcannons:steel_sliding_breech	Steel Sliding Breech		mined createbigcannons:steel_sliding_breech
+item	createbigcannons:steel_sliding_breechblock	Steel Sliding Breechblock		recipe crafting_shaped×1 [createbigcannons:steel_sliding_breechblock]
+item	createbigcannons:thick_nethersteel_cannon_chamber	Thick Nethersteel Cannon Chamber
+item	createbigcannons:thick_steel_cannon_chamber	Thick Steel Cannon Chamber		mined createbigcannons:thick_steel_cannon_chamber
+item	createbigcannons:timed_fuze	Timed Fuze		recipe crafting_shaped×1 [createbigcannons:timed_fuze]	2: createbigcannons:delayed_impact_fuze, createbigcannons:delayed_inertia_fuze
+item	createbigcannons:tracer_tip	Tracer Tip		recipe crafting_shapeless×1 [createbigcannons:tracer_tip]
+item	createbigcannons:traffic_cone	Traffic Cone		mined createbigcannons:traffic_cone
+item	createbigcannons:unbored_bronze_autocannon_barrel	Unbored Bronze Autocannon Barrel		mined createbigcannons:unbored_bronze_autocannon_barrel
+item	createbigcannons:unbored_bronze_autocannon_breech	Unbored Bronze Autocannon Breech		mined createbigcannons:unbored_bronze_autocannon_breech
+item	createbigcannons:unbored_bronze_autocannon_recoil_spring	Unbored Bronze Autocannon Recoil Spring		mined createbigcannons:unbored_bronze_autocannon_recoil_spring
+item	createbigcannons:unbored_bronze_cannon_barrel	Unbored Bronze Cannon Barrel		mined createbigcannons:unbored_bronze_cannon_barrel
+item	createbigcannons:unbored_bronze_cannon_chamber	Unbored Bronze Cannon Chamber		mined createbigcannons:unbored_bronze_cannon_chamber
+item	createbigcannons:unbored_bronze_sliding_breech	Unbored Bronze Sliding Breech		mined createbigcannons:unbored_bronze_sliding_breech
+item	createbigcannons:unbored_cast_iron_autocannon_barrel	Unbored Cast Iron Autocannon Barrel		mined createbigcannons:unbored_cast_iron_autocannon_barrel
+item	createbigcannons:unbored_cast_iron_autocannon_breech	Unbored Cast Iron Autocannon Breech		mined createbigcannons:unbored_cast_iron_autocannon_breech
+item	createbigcannons:unbored_cast_iron_autocannon_recoil_spring	Unbored Cast Iron Autocannon Recoil Spring		mined createbigcannons:unbored_cast_iron_autocannon_recoil_spring
+item	createbigcannons:unbored_cast_iron_cannon_barrel	Unbored Cast Iron Cannon Barrel		mined createbigcannons:unbored_cast_iron_cannon_barrel
+item	createbigcannons:unbored_cast_iron_cannon_chamber	Unbored Cast Iron Cannon Chamber		mined createbigcannons:unbored_cast_iron_cannon_chamber
+item	createbigcannons:unbored_cast_iron_sliding_breech	Unbored Cast Iron Sliding Breech		mined createbigcannons:unbored_cast_iron_sliding_breech
+item	createbigcannons:unbored_large_nethersteel_cannon_layer	Unbored Large Nethersteel Cannon Layer
+item	createbigcannons:unbored_large_steel_cannon_layer	Unbored Large Steel Cannon Layer		mined createbigcannons:unbored_large_steel_cannon_layer
+item	createbigcannons:unbored_medium_nethersteel_cannon_layer	Unbored Medium Nethersteel Cannon Layer
+item	createbigcannons:unbored_medium_steel_cannon_layer	Unbored Medium Steel Cannon Layer		mined createbigcannons:unbored_medium_steel_cannon_layer
+item	createbigcannons:unbored_nethersteel_screw_breech	Unbored Nethersteel Screw Breech
+item	createbigcannons:unbored_small_nethersteel_cannon_layer	Unbored Small Nethersteel Cannon Layer
+item	createbigcannons:unbored_small_steel_cannon_layer	Unbored Small Steel Cannon Layer		mined createbigcannons:unbored_small_steel_cannon_layer
+item	createbigcannons:unbored_steel_autocannon_barrel	Unbored Steel Autocannon Barrel		mined createbigcannons:unbored_steel_autocannon_barrel
+item	createbigcannons:unbored_steel_autocannon_breech	Unbored Steel Autocannon Breech		mined createbigcannons:unbored_steel_autocannon_breech
+item	createbigcannons:unbored_steel_autocannon_recoil_spring	Unbored Steel Autocannon Recoil Spring		mined createbigcannons:unbored_steel_autocannon_recoil_spring
+item	createbigcannons:unbored_steel_screw_breech	Unbored Steel Screw Breech		mined createbigcannons:unbored_steel_screw_breech
+item	createbigcannons:unbored_steel_sliding_breech	Unbored Steel Sliding Breech		mined createbigcannons:unbored_steel_sliding_breech
+item	createbigcannons:unbored_very_large_nethersteel_cannon_layer	Unbored Very Large Nethersteel Cannon Layer
+item	createbigcannons:unbored_very_large_steel_cannon_layer	Unbored Very Large Steel Cannon Layer		mined createbigcannons:unbored_very_large_steel_cannon_layer
+item	createbigcannons:unbored_very_small_nethersteel_cannon_layer	Unbored Very Small Nethersteel Cannon Layer
+item	createbigcannons:unbored_very_small_steel_cannon_layer	Unbored Very Small Steel Cannon Layer		mined createbigcannons:unbored_very_small_steel_cannon_layer
+item	createbigcannons:very_large_cast_mould	Very Large Cast Mould		recipe create:cutting×1 [createbigcannons:cutting/very_large_cast_mould]; mined createbigcannons:very_large_cast_mould
+item	createbigcannons:very_large_nethersteel_cannon_layer	Very Large Nethersteel Cannon Layer
+item	createbigcannons:very_large_steel_cannon_layer	Very Large Steel Cannon Layer		mined createbigcannons:very_large_steel_cannon_layer
+item	createbigcannons:very_small_cast_mould	Very Small Cast Mould		recipe create:cutting×1 [createbigcannons:cutting/very_small_cast_mould]; mined createbigcannons:very_small_cast_mould
+item	createbigcannons:very_small_nethersteel_cannon_layer	Very Small Nethersteel Cannon Layer
+item	createbigcannons:very_small_steel_cannon_layer	Very Small Steel Cannon Layer		mined createbigcannons:very_small_steel_cannon_layer
+item	createbigcannons:wired_fuze	Wired Fuze		recipe crafting_shaped×1 [createbigcannons:wired_fuze]
+item	createbigcannons:worm	Worm	attack_damage +2.5 mainhand, attack_speed -3 mainhand, epicfight:stamina -3 mainhand, epicfight_poise:poise_damage +200 mainhand, epicfight_poise:stance_damage +10 mainhand	recipe crafting_shaped×1 [createbigcannons:worm]
+item	createbigcannons:worm_head	Worm Head		recipe crafting_shaped×1 [createbigcannons:worm_head]; mined createbigcannons:worm_head	1: createbigcannons:worm
+item	createbigcannons:wrought_iron_cannon_chamber	Wrought Iron Cannon Chamber		recipe crafting_shaped×1 [createbigcannons:wrought_iron_cannon_chamber]; mined createbigcannons:wrought_iron_cannon_chamber
+item	createbigcannons:wrought_iron_cannon_end	Wrought Iron Cannon End		recipe crafting_shaped×1 [createbigcannons:wrought_iron_cannon_end]; mined createbigcannons:wrought_iron_cannon_end	2: createbigcannons:wrought_iron_drop_mortar_end, minecraft:wrought_iron_drop_mortar_end_mirrored
+item	createbigcannons:wrought_iron_drop_mortar_end	Wrought Iron Drop Mortar End		recipe crafting_shaped×2 [createbigcannons:wrought_iron_drop_mortar_end (+1)]; mined createbigcannons:wrought_iron_drop_mortar_end
+item	createbigcannons:yaw_controller	Yaw Controller		mined createbigcannons:yaw_controller

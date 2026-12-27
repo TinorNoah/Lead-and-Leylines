@@ -1,0 +1,5 @@
+kind	id	name	stats	obtain	used_in
+biome	blueprint:original_source_marker	Original Source Marker	temperature 0.5	in no dimension	45 spawn rows
+entity-other	blueprint:boat	Boat	misc
+entity-other	blueprint:chest_boat	Boat with Chest	misc
+entity-other	blueprint:falling_block	Falling Block	misc

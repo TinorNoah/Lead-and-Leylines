@@ -1,0 +1,112 @@
+kind	id	name	stats	obtain	used_in
+block	alshanex_familiars:ice_surface_block	Ice Surface	hardness 0.5
+block	alshanex_familiars:sculpture	Sculpture	hardness 1.5
+block	alshanex_familiars:sculpture_filler	Sculpture	hardness 1.5
+effect	alshanex_familiars:end_mayhem	End's Mayhem
+entity	alshanex_familiars:archmage_pet	Archmage Familiar	monster, health 30, damage 3	placed in alshanex_familiars:end_laboratory
+entity	alshanex_familiars:cleric_pet	Cleric Familiar	creature, health 50, damage 3
+entity	alshanex_familiars:decoy	Illusionist's Decoy	misc, health 50, damage 3
+entity	alshanex_familiars:dragon_warrior_pet	Dragoon Familiar	monster, health 50, damage 5	spawns in 14 biomes: betterend:amber_land, betterend:chorus_forest, betterend:dry_shrubland (+11)
+entity	alshanex_familiars:druid_pet	Druid Familiar	monster, health 50, damage 3	spawns in 124 biomes: ars_elemental:blazing_forest, ars_elemental:cascading_forest, ars_elemental:flashing_forest (+121)
+entity	alshanex_familiars:frostling_pet	Frostling Familiar	monster, health 40, damage 3	spawns in 36 biomes: biomeswevegone:eroded_borealis, biomeswevegone:howling_peaks, biomeswevegone:shattered_glacier (+33)
+entity	alshanex_familiars:frozen_entity	Frozen Statue	creature, health 1
+entity	alshanex_familiars:hunter_pet	Hunter Familiar	monster, health 20, damage 3	spawns in 136 biomes: ars_elemental:blazing_forest, ars_elemental:cascading_forest, ars_elemental:flashing_forest (+133); placed in alshanex_familiars:hunter_campsite
+entity	alshanex_familiars:illusionist_pet	Illusionist Familiar	monster, health 30, damage 3
+entity	alshanex_familiars:mage_pet	Lightning Mage Familiar	monster, health 20, damage 3	spawns in 34 biomes: ars_elemental:flashing_forest, biomeswevegone:canadian_shield, biomeswevegone:crag_gardens (+31)
+entity	alshanex_familiars:memory_fragment	Memory Fragment	misc	placed in alshanex_familiars:end_laboratory
+entity	alshanex_familiars:necromancer_pet	Necromancer Familiar	monster, health 30, damage 3	structure spawns alshanex_familiars:graveyard; placed in alshanex_familiars:graveyard/yard
+entity	alshanex_familiars:plague_pet	Plague Doctor Familiar	creature, health 50, damage 3
+entity	alshanex_familiars:scorcher_pet	Scorcher Familiar	monster, health 40, damage 3	spawns in 9 biomes: minecraft:basalt_deltas, minecraft:crimson_forest, minecraft:nether_wastes (+6)
+entity	alshanex_familiars:soul_entity	Lost Soul	monster, health 50, damage 3	structure spawns alshanex_familiars:origin_island
+entity	alshanex_familiars:summoned_shadow	Summoned Shadow	creature, health 20, damage 6, armor 2
+entity	alshanex_familiars:summoner_pet	Summoner Familiar	monster, health 20, damage 3	placed in alshanex_familiars:summoner_lab
+entity-other	alshanex_familiars:chorus_flower_entity	Chorus Flower	misc
+entity-other	alshanex_familiars:dragon_circle	Dragon Circle	misc
+entity-other	alshanex_familiars:dragon_egg_entity	Dragon Egg	misc
+entity-other	alshanex_familiars:end_stone_entity	End Stone	misc
+entity-other	alshanex_familiars:hiken	Fire Fist	misc
+entity-other	alshanex_familiars:purpur_bricks_entity	Purpur Bricks	misc
+entity-other	alshanex_familiars:purpur_pilar_entity	Purpur Pillar	misc
+entity-other	alshanex_familiars:visual_portal	Portal	misc
+item	alshanex_familiars:archmage_shard	Archmage Shard
+item	alshanex_familiars:archmage_trinket	Shiny Crown		loot alshanex_familiars:chests/end_laboratory/treasure, alshanex_familiars:chests/inserts/additional_end_city_loot
+item	alshanex_familiars:armor_plate_tier_1	Iron Plating		recipe familiarslib:shrinking_recipe×1 [alshanex_familiars:shrinking/armor_plate_tier_1]
+item	alshanex_familiars:armor_plate_tier_2	Diamond Plating		recipe familiarslib:shrinking_recipe×1 [alshanex_familiars:shrinking/armor_plate_tier_2]
+item	alshanex_familiars:armor_plate_tier_3	Netherite Plating		recipe familiarslib:shrinking_recipe×2 [alshanex_familiars:shrinking/armor_consumable_conversion (+1)]
+item	alshanex_familiars:broken_shield	Tiny Shield		recipe familiarslib:shrinking_recipe×1 [alshanex_familiars:shrinking/broken_shield]; loot alshanex_familiars:archaeology/origin_island, alshanex_familiars:chests/inserts/additional_blacksmith_loot
+item	alshanex_familiars:cleric_shard	Cleric Shard
+item	alshanex_familiars:cleric_trinket	Blessed Calyx		loot alshanex_familiars:archaeology/origin_island, alshanex_familiars:chests/inserts/additional_priest_house_loot
+item	alshanex_familiars:cracked_hourglass	Cracked Hourglass		recipe irons_spellbooks:alchemist_cauldron_brew×1 [alshanex_familiars:alchemist_cauldron/cracked_hourglass]; loot alshanex_familiars:archaeology/origin_island
+item	alshanex_familiars:crystal_berry	Crystal Berry	nutrition 2, saturation 0.8		4: alshanex_familiars:familiar_boots, alshanex_familiars:familiar_chestplate (+2)
+item	alshanex_familiars:dragon_warrior_shard	Dragoon Shard
+item	alshanex_familiars:dragon_warrior_trinket	Dragon Tear		loot alshanex_familiars:entities/additional_dragon_loot
+item	alshanex_familiars:druid_shard	Druid Shard
+item	alshanex_familiars:evasion_curio	Heart of Ender		loot alshanex_familiars:chests/end_laboratory/treasure, alshanex_familiars:chests/inserts/additional_end_city_loot
+item	alshanex_familiars:familiar_boots	Familiologist Boots	armor +3 feet, armor_toughness +0 feet, irons_spellbooks:max_mana +125 feet, epicfight:stamina -0.75 feet, epicfight_poise:poise +12 feet	recipe smithing_transform×1 [alshanex_familiars:familiar_boots]
+item	alshanex_familiars:familiar_chestplate	Familiologist Chestplate	armor +8 chest, armor_toughness +0 chest, irons_spellbooks:max_mana +125 chest, epicfight:stamina -2.25 chest, epicfight_poise:poise +32 chest	recipe smithing_transform×1 [alshanex_familiars:familiar_chestplate]
+item	alshanex_familiars:familiar_guide	Familiar Guide
+item	alshanex_familiars:familiar_helmet	Familiologist Helmet	armor +3 head, armor_toughness +0 head, irons_spellbooks:max_mana +125 head, epicfight:stamina -0.75 head, epicfight_poise:poise +12 head	recipe smithing_transform×1 [alshanex_familiars:familiar_helmet]
+item	alshanex_familiars:familiar_idol	Familiar Idol	attack_damage +7 mainhand, attack_speed -3 mainhand, familiarslib:familiar_damage +15% mainhand, irons_spellbooks:cooldown_reduction +5% mainhand, irons_spellbooks:spell_power +5% mainhand, epicfight:stamina -3 mainhand, epicfight_poise:poise_damage +200 mainhand	loot alshanex_familiars:archaeology/origin_island
+item	alshanex_familiars:familiar_leggings	Familiologist Leggings	armor +6 legs, armor_toughness +0 legs, irons_spellbooks:max_mana +125 legs, epicfight:stamina -2.25 legs, epicfight_poise:poise +24 legs	recipe smithing_transform×1 [alshanex_familiars:familiar_leggings]
+item	alshanex_familiars:familiar_sculpture	Familiar Sculpture
+item	alshanex_familiars:familiar_spellbook	Tome of Familiar Alignment		recipe crafting_shaped×1 [alshanex_familiars:familiar_spellbook]
+item	alshanex_familiars:familiar_tome	Alshanex's Familiars
+item	alshanex_familiars:forest_trinket	Magic Leaf		loot alshanex_familiars:chests/inserts/additional_jungle_loot
+item	alshanex_familiars:frostling_shard	Frostling Shard
+item	alshanex_familiars:frostling_trinket	Frostbloom		loot alshanex_familiars:chests/inserts/additional_ice_den_loot
+item	alshanex_familiars:healing_curio	Holy Water Grail		loot alshanex_familiars:archaeology/origin_island, alshanex_familiars:chests/inserts/additional_priest_house_loot
+item	alshanex_familiars:hunter_shard	Hunter Shard
+item	alshanex_familiars:hunter_trinket	Chain of the Hunter		loot alshanex_familiars:archaeology/origin_island, alshanex_familiars:chests/hunter_campsite/generic, alshanex_familiars:chests/inserts/additional_evoker_fort_loot
+item	alshanex_familiars:illusionist_shard	Illusionist Shard
+item	alshanex_familiars:illusionist_trinket	Golden Bell		loot alshanex_familiars:archaeology/origin_island, alshanex_familiars:chests/inserts/additional_mansion_loot
+item	alshanex_familiars:invisibility_curio	Invisibility Robes		recipe crafting_shaped×1 [alshanex_familiars:invisibility_curio]
+item	alshanex_familiars:life_fruit_tier_1	Life Fruit		recipe crafting_shapeless×1 [alshanex_familiars:health_tier_1]	1: alshanex_familiars:health_tier_2
+item	alshanex_familiars:life_fruit_tier_2	Golden Life Fruit		recipe crafting_shaped×1, crafting_shapeless×2 [alshanex_familiars:health_consumable_conversion (+2)]	1: alshanex_familiars:health_tier_3
+item	alshanex_familiars:life_fruit_tier_3	Draconic Life Fruit		recipe crafting_shaped×1 [alshanex_familiars:health_tier_3]
+item	alshanex_familiars:life_gem	Life Gem			1: alshanex_familiars:health_consumable_conversion
+item	alshanex_familiars:lightning_mage_shard	Lightning Mage Shard
+item	alshanex_familiars:mage_trinket	Emblem of Electricity		loot alshanex_familiars:archaeology/origin_island, alshanex_familiars:chests/inserts/additional_mountain_tower_loot
+item	alshanex_familiars:magic_power_tier_1	Lesser Magic Power Essence		loot alshanex_familiars:entities/additional_power_essence	1: alshanex_familiars:ritual_recipes/magic_power_tier_2
+item	alshanex_familiars:magic_power_tier_2	Magic Power Essence		recipe alshanex_familiars:ritual_recipe×1 [alshanex_familiars:ritual_recipes/magic_power_tier_2]	1: alshanex_familiars:ritual_recipes/magic_power_tier_3
+item	alshanex_familiars:magic_power_tier_3	Greater Magic Power Essence		recipe alshanex_familiars:ritual_recipe×1 [alshanex_familiars:ritual_recipes/magic_power_tier_3]
+item	alshanex_familiars:magic_resist_tier_1	Lesser Magic Resist Essence		recipe familiarslib:shrinking_recipe×1 [alshanex_familiars:shrinking/magic_resist_tier_1]	1: alshanex_familiars:ritual_recipes/magic_resist_tier_2
+item	alshanex_familiars:magic_resist_tier_2	Magic Resist Essence		recipe alshanex_familiars:ritual_recipe×1 [alshanex_familiars:ritual_recipes/magic_resist_tier_2]	1: alshanex_familiars:ritual_recipes/magic_resist_tier_3
+item	alshanex_familiars:magic_resist_tier_3	Greater Magic Resist Essence		recipe alshanex_familiars:ritual_recipe×1 [alshanex_familiars:ritual_recipes/magic_resist_tier_3]
+item	alshanex_familiars:memory_fragment	Memory Fragment			1: alshanex_familiars:familiar_spellbook
+item	alshanex_familiars:monocle	Magic Eye		recipe crafting_shaped×1 [alshanex_familiars:monocle]
+item	alshanex_familiars:necromancer_shard	Necromancer Shard
+item	alshanex_familiars:necromancer_trinket	Insignia of the Lich		loot alshanex_familiars:chests/graveyard/treasure
+item	alshanex_familiars:pandora_box	Pandora's Box		recipe crafting_shaped×1 [alshanex_familiars:pandora_box]
+item	alshanex_familiars:pet_archmage_statue_model	Archmage Statue
+item	alshanex_familiars:pet_beastmaster_statue_model	Hunter Statue
+item	alshanex_familiars:pet_cleric_statue_model	Cleric Statue
+item	alshanex_familiars:pet_druid_statue_model	Druid Statue
+item	alshanex_familiars:pet_soul	Bottled Familiar Soul			11: alshanex_familiars:ritual_recipes/archmage_shard, alshanex_familiars:ritual_recipes/dragon_warrior_shard (+9)
+item	alshanex_familiars:plague_shard	Plague Doctor Shard
+item	alshanex_familiars:plague_trinket	Contaminated Cheese		loot alshanex_familiars:archaeology/origin_island, alshanex_familiars:chests/inserts/additional_icebreaker_loot
+item	alshanex_familiars:poison_vial	Poison Vial		recipe irons_spellbooks:alchemist_cauldron_brew×1 [alshanex_familiars:alchemist_cauldron/poison_vial]
+item	alshanex_familiars:ritual_automator	Ritual Automator		recipe crafting_shaped×1 [alshanex_familiars:ritual_automator]; mined alshanex_familiars:ritual_automator
+item	alshanex_familiars:ritual_core	Ritual Core
+item	alshanex_familiars:rusty_helmet	Rusty Helmet			1: alshanex_familiars:shrinking/armor_consumable_conversion
+item	alshanex_familiars:scorcher_shard	Scorcher Shard
+item	alshanex_familiars:scorcher_trinket	Conjurer's Candlestick		loot alshanex_familiars:archaeology/origin_island, alshanex_familiars:chests/inserts/additional_pyromancer_tower_loot
+item	alshanex_familiars:scroll_reroll_station	Scroll Reroll Station		recipe alshanex_familiars:ritual_recipe×1 [alshanex_familiars:ritual_recipes/scroll_reroll_station]; mined alshanex_familiars:scroll_reroll_station
+item	alshanex_familiars:sculpture_station	Sculpture Station		recipe alshanex_familiars:ritual_recipe×1 [alshanex_familiars:ritual_recipes/sculpture_workstation]; mined alshanex_familiars:sculpture_station
+item	alshanex_familiars:spider_fang	Venomous Spider Fang		loot alshanex_familiars:entities/additional_spider_loot	1: alshanex_familiars:alchemist_cauldron/poison_vial
+item	alshanex_familiars:statue_curio	Statue of Willpower		recipe crafting_shaped×1 [alshanex_familiars:statue_curio]; loot alshanex_familiars:archaeology/origin_island
+item	alshanex_familiars:strange_mushroom	Strange Mushroom		loot alshanex_familiars:entities/additional_mushroom_cow_loot
+item	alshanex_familiars:summoner_shard	Summoner Shard
+item	alshanex_familiars:summoner_trinket	Forgotten Crown		loot alshanex_familiars:archaeology/origin_island, alshanex_familiars:chests/inserts/additional_ancient_city_loot, alshanex_familiars:chests/summoner_lab/treasure
+item	alshanex_familiars:tiny_totem	Tiny Totem		recipe familiarslib:shrinking_recipe×1 [alshanex_familiars:shrinking/tiny_totem]
+item	alshanex_familiars:truth_mirror	Mirror of Truth	durability 3	recipe alshanex_familiars:ritual_recipe×1 [alshanex_familiars:ritual_recipes/truth_mirror]
+spell	alshanex_familiars:end_mayhem	End's Mayhem		registry irons_spellbooks:spells
+spell	alshanex_familiars:fire_fist	Fire Fist		registry irons_spellbooks:spells
+spell	alshanex_familiars:ice_age	Ice Age		registry irons_spellbooks:spells
+spell	alshanex_familiars:ice_chamber	Ice Chamber		registry irons_spellbooks:spells
+spell	alshanex_familiars:megido	Electric Rain		registry irons_spellbooks:spells
+spell	alshanex_familiars:summon_shadows	Call the Shadows		registry irons_spellbooks:spells
+spell	alshanex_familiars:switcheroo	Switcheroo		registry irons_spellbooks:spells
+structure	alshanex_familiars:end_laboratory		minecraft:jigsaw, surface_structures	alshanex_familiars:end_laboratory spacing 50/20; 14 biomes: betterend:amber_land, betterend:chorus_forest, betterend:dry_shrubland (+11)
+structure	alshanex_familiars:graveyard		minecraft:jigsaw, underground_decoration	alshanex_familiars:graveyard spacing 40/10; 1 biomes: minecraft:soul_sand_valley
+structure	alshanex_familiars:hunter_campsite		minecraft:jigsaw, surface_structures	alshanex_familiars:hunter_campsite spacing 80/20; 56 biomes: ars_elemental:blazing_forest, ars_elemental:cascading_forest, ars_elemental:flashing_forest (+53)
+structure	alshanex_familiars:origin_island		minecraft:jigsaw, top_layer_modification	alshanex_familiars:origin_island spacing ?/?; 16 biomes: biomeswevegone:dead_sea, biomeswevegone:lush_stacks, minecraft:cold_ocean (+13)

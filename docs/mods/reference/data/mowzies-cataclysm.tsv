@@ -1,0 +1,5 @@
+kind	id	name	stats	obtain	used_in
+item	mowzies_cataclysm:frostmaw_eye	Eye of Frost		recipe crafting_shaped×1 [mowzies_cataclysm:frostmaw_eye]
+item	mowzies_cataclysm:sun_eye	Eye of Sunbird		recipe crafting_shaped×1 [mowzies_cataclysm:sun_eye]
+item	mowzies_cataclysm:tongbi_eye	Eye of Sculptor		recipe crafting_shaped×1 [mowzies_cataclysm:tongbi_eye]
+item	mowzies_cataclysm:wrought_eye	Eye of Wrought		recipe crafting_shaped×1 [mowzies_cataclysm:wrought_eye]

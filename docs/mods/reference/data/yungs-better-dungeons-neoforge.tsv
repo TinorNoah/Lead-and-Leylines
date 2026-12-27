@@ -1,0 +1,6 @@
+kind	id	name	stats	obtain	used_in
+structure	betterdungeons:skeleton_dungeon		yungsapi:yung_jigsaw, underground_structures	betterdungeons:skeleton_dungeons spacing 92/46; 148 biomes: ars_elemental:blazing_forest, ars_elemental:cascading_forest, ars_elemental:flashing_forest (+145)
+structure	betterdungeons:small_dungeon		yungsapi:yung_jigsaw, underground_structures	betterdungeons:small_dungeons spacing 20/12; 148 biomes: ars_elemental:blazing_forest, ars_elemental:cascading_forest, ars_elemental:flashing_forest (+145)
+structure	betterdungeons:small_nether_dungeon		betterdungeons:small_nether_dungeon, underground_structures	betterdungeons:small_nether_dungeons spacing 32/20; 37 biomes: betternether:bone_reef, betternether:crimson_glowing_woods, betternether:crimson_pinewood (+34)
+structure	betterdungeons:spider_dungeon		betterdungeons:spider_dungeon, underground_structures	betterdungeons:spider_dungeons spacing 88/44; 148 biomes: ars_elemental:blazing_forest, ars_elemental:cascading_forest, ars_elemental:flashing_forest (+145)
+structure	betterdungeons:zombie_dungeon		yungsapi:yung_jigsaw, underground_structures	betterdungeons:zombie_dungeons spacing 96/48; 148 biomes: ars_elemental:blazing_forest, ars_elemental:cascading_forest, ars_elemental:flashing_forest (+145)

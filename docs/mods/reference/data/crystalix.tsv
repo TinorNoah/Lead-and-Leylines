@@ -1,0 +1,5 @@
+kind	id	name	stats	obtain	used_in
+item	crystalix:bordered_crystalix_glass	Bordered Crystalix Glass		recipe crafting_shaped×1 [crystalix:bordered_crystalix_glass]; mined crystalix:bordered_crystalix_glass	203: agritechevolved:cloche_dome, apotheosis:gem_case (+201)
+item	crystalix:clear_crystalix_glass	Clear Crystalix Glass		recipe crafting_shaped×1 [crystalix:clear_crystalix_glass]; mined crystalix:clear_crystalix_glass	203: agritechevolved:cloche_dome, apotheosis:gem_case (+201)
+item	crystalix:crystalix_glass	Crystalix Glass		recipe crafting_shaped×1 [crystalix:crystalix_glass]; mined crystalix:crystalix_glass	203: agritechevolved:cloche_dome, apotheosis:gem_case (+201)
+item	crystalix:crystalix_wand	Crystalix Wand		recipe crafting_shaped×1 [crystalix:crystalix_wand]

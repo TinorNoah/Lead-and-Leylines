@@ -1,0 +1,36 @@
+kind	id	name	stats	obtain	used_in
+entity	bosses_of_mass_destruction:gauntlet	Nether Gauntlet	monster, health 250, damage 16, armor 8
+entity	bosses_of_mass_destruction:lich	Night Lich	monster, health 300, damage 9		loot bosses_of_mass_destruction:entities/lich
+entity	bosses_of_mass_destruction:obsidilith	Obsidilith	monster, health 300, damage 16, armor 14
+entity	bosses_of_mass_destruction:void_blossom	Void Blossom	monster, health 350, damage 12, armor 4		loot bosses_of_mass_destruction:entities/void_blossom
+entity-other	bosses_of_mass_destruction:blue_fireball	Blue Fireball	misc
+entity-other	bosses_of_mass_destruction:charged_ender_pearl	entity.bosses_of_mass_destruction.charged_ender_pearl	misc
+entity-other	bosses_of_mass_destruction:comet	Comet	misc
+entity-other	bosses_of_mass_destruction:petal_blade	Petal Blade	misc
+entity-other	bosses_of_mass_destruction:soul_star	Soul Star	misc
+entity-other	bosses_of_mass_destruction:spore_ball	Spore	misc
+item	bosses_of_mass_destruction:ancient_anima	Ancient Anima		loot bosses_of_mass_destruction:entities/lich	6: bomd_nouveau:glyph_comet_burst, bomd_nouveau:glyph_lich_comet (+4)
+item	bosses_of_mass_destruction:blazing_eye	Blazing Eye		loot bosses_of_mass_destruction:chests/gauntlet	6: bomd_nouveau:glyph_gauntlet_laser, bosses_of_mass_destruction:blast_amplifier (+4)
+item	bosses_of_mass_destruction:brimstone_nectar	Brimstone Nectar		recipe crafting_shapeless×1 [bosses_of_mass_destruction:brimstone_nectar]
+item	bosses_of_mass_destruction:charged_ender_pearl	Charged Ender Pearl		recipe crafting_shapeless×1 [bosses_of_mass_destruction:charged_ender_pearl]
+item	bosses_of_mass_destruction:chiseled_stone_altar	Chiseled Stone Altar
+item	bosses_of_mass_destruction:crystal_fruit	Crystal Fruit	nutrition 4, saturation 9.6	loot bosses_of_mass_destruction:entities/void_blossom
+item	bosses_of_mass_destruction:earthdive_spear	Earthdive Spear	durability 250, attack_damage +8 mainhand, attack_speed -2.9 mainhand, epicfight:stamina -3 mainhand, epicfight_poise:poise_damage +200 mainhand, epicfight_poise:stance_damage +10 mainhand	recipe crafting_shaped×1 [bosses_of_mass_destruction:earthdive_spear]	1: bomd_nouveau:glyph_earthdive
+item	bosses_of_mass_destruction:gauntlet_blackstone	Ancient Carved Blackstone
+item	bosses_of_mass_destruction:levitation_block	Table of Elevation		recipe crafting_shaped×1 [bosses_of_mass_destruction:levitation_block]; mined bosses_of_mass_destruction:levitation_block
+item	bosses_of_mass_destruction:mob_ward	Staff of Suppression		recipe crafting_shaped×1 [bosses_of_mass_destruction:mob_ward]; mined bosses_of_mass_destruction:mob_ward
+item	bosses_of_mass_destruction:monolith_block	Blast Amplifier		recipe crafting_shaped×1 [bosses_of_mass_destruction:blast_amplifier]; mined bosses_of_mass_destruction:monolith_block
+item	bosses_of_mass_destruction:obsidian_heart	Obsidian Heart		loot bosses_of_mass_destruction:chests/obsidilith	11: bomd_nouveau:glyph_fire_wave, bomd_nouveau:glyph_obsidian_burst (+9)
+item	bosses_of_mass_destruction:obsidilith_end_frame	Obsidian Altar
+item	bosses_of_mass_destruction:obsidilith_rune	Obsidian Rune
+item	bosses_of_mass_destruction:sealed_blackstone	Sealed Blackstone Bricks
+item	bosses_of_mass_destruction:soul_star	Soul Star
+item	bosses_of_mass_destruction:vine_wall	Bramble Wall
+item	bosses_of_mass_destruction:void_blossom	Void Blossom
+item	bosses_of_mass_destruction:void_blossom_block	Void Blossom Boss Spawner
+item	bosses_of_mass_destruction:void_lily	Void Lily		recipe crafting_shapeless×1 [bosses_of_mass_destruction:void_lily]; mined bosses_of_mass_destruction:void_lily	1: lead_leylines:keystone_4_chromatic
+item	bosses_of_mass_destruction:void_thorn	Void Thorn		loot bosses_of_mass_destruction:entities/void_blossom	5: bomd_nouveau:glyph_petal_blade, bomd_nouveau:glyph_spore_ball (+3)
+structure	bosses_of_mass_destruction:gauntlet_arena		minecraft:jigsaw, underground_decoration	bosses_of_mass_destruction:gauntlet_arena spacing 64/32; 37 biomes: betternether:bone_reef, betternether:crimson_glowing_woods, betternether:crimson_pinewood (+34)
+structure	bosses_of_mass_destruction:lich_tower		minecraft:jigsaw, surface_structures	bosses_of_mass_destruction:lich_tower spacing 200/100; 7 biomes: minecraft:frozen_ocean, minecraft:frozen_peaks, minecraft:ice_spikes (+4)
+structure	bosses_of_mass_destruction:obsidilith_arena		minecraft:jigsaw, surface_structures	bosses_of_mass_destruction:obsidilith_arena spacing 128/64; 4 biomes: minecraft:end_barrens, minecraft:end_highlands, minecraft:end_midlands (+1)
+structure	bosses_of_mass_destruction:void_blossom		bosses_of_mass_destruction:void_blossom, surface_structures	bosses_of_mass_destruction:void_blossom spacing 128/48; 167 biomes: ars_elemental:blazing_forest, ars_elemental:cascading_forest, ars_elemental:flashing_forest (+164)

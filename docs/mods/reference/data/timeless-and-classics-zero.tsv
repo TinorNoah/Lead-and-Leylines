@@ -1,0 +1,246 @@
+kind	id	name	stats	obtain	used_in
+ammo	tacz:12g	12 Gauge Bullet		gunsmith table recipe
+ammo	tacz:22wmr	.22 Winchester Magnum		gunsmith table recipe
+ammo	tacz:300blk	.300BLK Bullet		gunsmith table recipe
+ammo	tacz:308	.308 Winchester Bullet		gunsmith table recipe
+ammo	tacz:30_06	.30-06 Springfield Bullet		gunsmith table recipe
+ammo	tacz:338	.338 Lapua Bullet		gunsmith table recipe
+ammo	tacz:357mag	.357 Magnum		gunsmith table recipe
+ammo	tacz:40mm	40mm Grenade		gunsmith table recipe
+ammo	tacz:45_70	.45-70 Bullet		gunsmith table recipe
+ammo	tacz:45acp	.45 ACP Bullet		gunsmith table recipe
+ammo	tacz:46x30	4.6mm AP Bullet		gunsmith table recipe
+ammo	tacz:500mag	.500 Magnum		gunsmith table recipe
+ammo	tacz:50ae	.50 AE		gunsmith table recipe
+ammo	tacz:50bmg	.50 BMG		gunsmith table recipe
+ammo	tacz:545x39	5.45x39mm Bullet		gunsmith table recipe
+ammo	tacz:556x45	5.56x45mm Bullet		gunsmith table recipe
+ammo	tacz:57x28	5.7x28mm AP Bullet		gunsmith table recipe
+ammo	tacz:58x42	5.8mm DBP87 Bullet		gunsmith table recipe
+ammo	tacz:68x51fury	6.8×51mm Fury Bullet		gunsmith table recipe
+ammo	tacz:762x25	7.62x25mm Tokarev Bullet		gunsmith table recipe
+ammo	tacz:762x39	7.62x39mm Bullet		gunsmith table recipe
+ammo	tacz:762x54	7.62x54mm Bullet		gunsmith table recipe
+ammo	tacz:792x57	8mm Mauser Bullet		gunsmith table recipe
+ammo	tacz:9mm	9mm Bullet		gunsmith table recipe
+ammo	tacz:rpg_rocket	RPG-7 Rocket		gunsmith table recipe
+attachment	tacz:ammo_mod_fmj	Full Metal Jacket Ammo	extended_mag	gunsmith table recipe
+attachment	tacz:ammo_mod_he	High Explosive Ammo	extended_mag	gunsmith table recipe
+attachment	tacz:ammo_mod_hp	Hollow-Point Ammo	extended_mag	gunsmith table recipe
+attachment	tacz:ammo_mod_i	Incendiary Ammo	extended_mag	gunsmith table recipe
+attachment	tacz:ammo_mod_overpressure_recoil	Overpressure Recoil Shell	extended_mag	gunsmith table recipe
+attachment	tacz:ammo_mod_slug	Shotgun Slug	extended_mag	gunsmith table recipe
+attachment	tacz:bayonet_6h3	6H3 Bayonet	muzzle	gunsmith table recipe
+attachment	tacz:bayonet_m9	M9 Bayonet	muzzle	gunsmith table recipe
+attachment	tacz:deagle_golden_long_barrel	.357 Golden Deagle Long Barrel	muzzle	gunsmith table recipe
+attachment	tacz:extended_mag_1	Heavy Ammo Extended Mag	extended_mag	gunsmith table recipe
+attachment	tacz:extended_mag_2	Heavy Ammo Extended Mag	extended_mag	gunsmith table recipe
+attachment	tacz:extended_mag_3	Heavy Ammo Extended Mag	extended_mag	gunsmith table recipe
+attachment	tacz:grip_cobra	SI Grip	grip	gunsmith table recipe
+attachment	tacz:grip_cqr	Hera Arms CQR Grip	grip
+attachment	tacz:grip_magpul_afg	Magpul AFG Angled Grip	grip	gunsmith table recipe
+attachment	tacz:grip_magpul_afg_2	Talon AFG1 Handstop	grip	gunsmith table recipe
+attachment	tacz:grip_osovets_black	P-2 Grip	grip	gunsmith table recipe
+attachment	tacz:grip_rk0	RK-0 Grip	grip	gunsmith table recipe
+attachment	tacz:grip_rk1_b25u	RK-1 B25U Grip	grip	gunsmith table recipe
+attachment	tacz:grip_rk6	RK-6 Grip	grip	gunsmith table recipe
+attachment	tacz:grip_se_5	SE-5 Express Grip	grip	gunsmith table recipe
+attachment	tacz:grip_td	TD Grip	grip	gunsmith table recipe
+attachment	tacz:grip_troy	TROY Modular Angled Grip	grip	gunsmith table recipe
+attachment	tacz:grip_vertical_military	Nagoma Military Standard Grip	grip	gunsmith table recipe
+attachment	tacz:grip_vertical_ranger	Koch Ranger Heavy Grip	grip	gunsmith table recipe
+attachment	tacz:grip_vertical_talon	Talon SG2 Grip	grip	gunsmith table recipe
+attachment	tacz:laser_compact	Militech Compact Laser	laser	gunsmith table recipe
+attachment	tacz:laser_lopro	Lopro Tactical Laser	laser	gunsmith table recipe
+attachment	tacz:laser_ngal	NGAL Laser	laser	gunsmith table recipe
+attachment	tacz:laser_nightstick	Nightstick Compact laser	laser	gunsmith table recipe
+attachment	tacz:laser_peq15	tacz.attachment.laser_peq15	laser
+attachment	tacz:laser_peq6	PEQ6 ILLM	laser	gunsmith table recipe
+attachment	tacz:light_extended_mag_1	Light Ammo Extended mag	extended_mag	gunsmith table recipe
+attachment	tacz:light_extended_mag_2	Light Ammo Extended mag	extended_mag	gunsmith table recipe
+attachment	tacz:light_extended_mag_3	Light Ammo Extended mag	extended_mag	gunsmith table recipe
+attachment	tacz:muzzle_brake_cthulhu	Cthulhu K7 Brake	muzzle	gunsmith table recipe
+attachment	tacz:muzzle_brake_cyclone_d2	Cyclone D2 Brake	muzzle	gunsmith table recipe
+attachment	tacz:muzzle_brake_mastiff_sg	Mastiff Shotgun Muzzle Brake	muzzle	gunsmith table recipe
+attachment	tacz:muzzle_brake_pioneer	Pioneer A3 Brake	muzzle	gunsmith table recipe
+attachment	tacz:muzzle_brake_timeless50	Timeless .50 Cal Brake	muzzle	gunsmith table recipe
+attachment	tacz:muzzle_brake_trex	T-Rex Heavy Brake	muzzle	gunsmith table recipe
+attachment	tacz:muzzle_choke_sg	Shotgun Choke	muzzle	gunsmith table recipe
+attachment	tacz:muzzle_compensator_trident	Tempest Trident Compensator	muzzle	gunsmith table recipe
+attachment	tacz:muzzle_silencer_knight_qd	Knight QD Silencer	muzzle	gunsmith table recipe
+attachment	tacz:muzzle_silencer_mirage	Mirage Silencer	muzzle	gunsmith table recipe
+attachment	tacz:muzzle_silencer_phantom_s1	Phantom S1 Silencer	muzzle	gunsmith table recipe
+attachment	tacz:muzzle_silencer_ptilopsis	PO-2 "Ptilopsis" Silencer	muzzle	gunsmith table recipe
+attachment	tacz:muzzle_silencer_sg	12 Gauge Silencer	muzzle	gunsmith table recipe
+attachment	tacz:muzzle_silencer_socom_rc1	SOCOM RC1 Suppressor	muzzle	gunsmith table recipe
+attachment	tacz:muzzle_silencer_ursus	Ursus Military Standard Silencer	muzzle	gunsmith table recipe
+attachment	tacz:muzzle_silencer_vulture	Vulture .50 Cal Suppressor	muzzle	gunsmith table recipe
+attachment	tacz:muzzle_silencer_wraith	Wraith Silencer	muzzle	gunsmith table recipe
+attachment	tacz:oem_barrel_cannon	Factory Issued Artillery Barrel	muzzle
+attachment	tacz:oem_grip_cover	Factory Handguard Cover 2	grip
+attachment	tacz:oem_m16a1_handguard_a2	Assault Handguard	grip
+attachment	tacz:oem_m1897_bayonet	M1897 Factory Bayonet	muzzle
+attachment	tacz:oem_side_cover	Factory Handguard Cover 1	laser
+attachment	tacz:oem_sight_1	Factory Tactical Iron Sight	scope
+attachment	tacz:oem_sight_2	Factory Combat Iron Sight	scope
+attachment	tacz:oem_sight_aug	AUG Factory Iron Sight	scope
+attachment	tacz:oem_sight_hk	HK416 Factory Iron Sight	scope
+attachment	tacz:oem_stock_heavy	Factory Issued Heavy Stock	stock
+attachment	tacz:oem_stock_light	Factory Issued light Stock	stock
+attachment	tacz:oem_stock_removed	Removed Factory Stock	stock
+attachment	tacz:oem_stock_tactical	Factory Issued Tactical Stock	stock
+attachment	tacz:oem_stock_unfolded	Factory Issued Unfolded Stock	stock
+attachment	tacz:scope_1866_4x	Vintage Winchester Sharpshooter Scope	scope	gunsmith table recipe
+attachment	tacz:scope_1873_6x	Vintage Springfield Scope	scope	gunsmith table recipe
+attachment	tacz:scope_98k	Mauser 4x Scope	scope	gunsmith table recipe
+attachment	tacz:scope_acog_ta31	TA31 2x ACOG	scope	gunsmith table recipe
+attachment	tacz:scope_amg_10	Vortex AMG 10 Scope	scope	gunsmith table recipe
+attachment	tacz:scope_aug_default	AUG Builtin Scope	scope
+attachment	tacz:scope_c79	C79 Heavy Duty Optical Sight	scope	gunsmith table recipe
+attachment	tacz:scope_contender	Contender 4x Scope	scope	gunsmith table recipe
+attachment	tacz:scope_elcan_4x	Elcan 4x Scope	scope	gunsmith table recipe
+attachment	tacz:scope_hamr	HAMR 3x Scope	scope	gunsmith table recipe
+attachment	tacz:scope_lpvo_1_6	LPVO 1-6x Scope	scope	gunsmith table recipe
+attachment	tacz:scope_mk4ert	Mark 4 ER/T 8x Scope	scope	gunsmith table recipe
+attachment	tacz:scope_mk5hd	Mark 5 HD 5-25x Scope	scope	gunsmith table recipe
+attachment	tacz:scope_pso_1	PSO-1 Optical Scope	scope
+attachment	tacz:scope_qmk152	QMK-152 3x Scope	scope	gunsmith table recipe
+attachment	tacz:scope_reap_ir	REAP-IR 2-4x Thermal Scope	scope	gunsmith table recipe
+attachment	tacz:scope_retro_2x	Retro 3x Scope	scope	gunsmith table recipe
+attachment	tacz:scope_standard_8x	Scout 4-10x Scope	scope	gunsmith table recipe
+attachment	tacz:scope_vudu	Vudu 1-6x Scope	scope	gunsmith table recipe
+attachment	tacz:scope_xl50	Pulsar XL50 6-10x Thermal Scope	scope	gunsmith table recipe
+attachment	tacz:scope_xm157	XM157 4-8x Fire Control Optic	scope	gunsmith table recipe
+attachment	tacz:shotgun_extended_mag_1	Shotgun Ammo Extended Mag	extended_mag	gunsmith table recipe
+attachment	tacz:shotgun_extended_mag_2	Shotgun Ammo Extended Mag	extended_mag	gunsmith table recipe
+attachment	tacz:shotgun_extended_mag_3	Shotgun Ammo Extended Mag	extended_mag	gunsmith table recipe
+attachment	tacz:sight_1p87	1P87 Reflex Sight	scope	gunsmith table recipe
+attachment	tacz:sight_552	Militech 552 HCOG	scope	gunsmith table recipe
+attachment	tacz:sight_acro_pistol	Aimpoint ACRO P-1 Sight	scope	gunsmith table recipe
+attachment	tacz:sight_acro_rifle	Aimpoint ACRO P-1 Sight Rised	scope
+attachment	tacz:sight_apm4s	APM4s Red Dot Reflex Sight	scope	gunsmith table recipe
+attachment	tacz:sight_coyote	Coyote Sight	scope	gunsmith table recipe
+attachment	tacz:sight_deltapoint_pistol	DeltaPoint Sight	scope	gunsmith table recipe
+attachment	tacz:sight_deltapoint_rifle	DeltaPoint Sight Rised	scope
+attachment	tacz:sight_exp3	EXP3 HCOG	scope	gunsmith table recipe
+attachment	tacz:sight_fastfire_pistol	FastFire Sight	scope	gunsmith table recipe
+attachment	tacz:sight_fastfire_rifle	FastFire Sight Rised	scope
+attachment	tacz:sight_infitac_fmp13	FMP13 Mini Thermal Sight	scope	gunsmith table recipe
+attachment	tacz:sight_okp7	OKP-7 Sight	scope	gunsmith table recipe
+attachment	tacz:sight_p90	tacz.attachment.sight_p90.name	scope
+attachment	tacz:sight_pk06_pistol	PK06 Sight	scope	gunsmith table recipe
+attachment	tacz:sight_pk06_rifle	PK06 Sight Rised	scope
+attachment	tacz:sight_rmr_dot	RMR Mini Red Dot	scope	gunsmith table recipe
+attachment	tacz:sight_sro_dot	SRO Mini Red Dot	scope	gunsmith table recipe
+attachment	tacz:sight_srs_02	Trijicon SRS-02 Reflex Sight	scope	gunsmith table recipe
+attachment	tacz:sight_t1	T1 red dot	scope	gunsmith table recipe
+attachment	tacz:sight_t2	T2 red dot	scope	gunsmith table recipe
+attachment	tacz:sight_uh1	UH-1 Smart Digital Sight	scope	gunsmith table recipe
+attachment	tacz:sniper_extended_mag_1	Sniper Ammo Extended mag	extended_mag	gunsmith table recipe
+attachment	tacz:sniper_extended_mag_2	Sniper Ammo Extended mag	extended_mag	gunsmith table recipe
+attachment	tacz:sniper_extended_mag_3	Sniper Ammo Extended Mag	extended_mag	gunsmith table recipe
+attachment	tacz:stock_ak12	AK-12 Regular Stock	stock	gunsmith table recipe
+attachment	tacz:stock_carbon_bone_c5	Carbon bone C5 Stock	stock	gunsmith table recipe
+attachment	tacz:stock_heavy_ctr	CTR Heavy Stock	stock	gunsmith table recipe
+attachment	tacz:stock_heavy_spas_12	Franchi Heavy Stock	stock	gunsmith table recipe
+attachment	tacz:stock_hk_slim_line	HK Slim Line Stock	stock	gunsmith table recipe
+attachment	tacz:stock_m4ss	M4SS Stock	stock	gunsmith table recipe
+attachment	tacz:stock_militech_b5	Militech B5 Stock	stock	gunsmith table recipe
+attachment	tacz:stock_moe	Magpul MOE Stock	stock	gunsmith table recipe
+attachment	tacz:stock_psg	PSG Marksman Stock	stock
+attachment	tacz:stock_ripstock	CMMG RipStock Stock	stock	gunsmith table recipe
+attachment	tacz:stock_sba3	SBA3 Stock	stock	gunsmith table recipe
+attachment	tacz:stock_tactical_ar	Magpul CTR stock	stock	gunsmith table recipe
+attachment	tacz:stock_tactical_spas_12	Franchi Tactical Stock	stock	gunsmith table recipe
+block	tacz:ammo_workbench	TaCZ Ammo Assembly Table
+block	tacz:attachment_workbench	TaCZ Attachment Table
+block	tacz:gun_smith_table	TaCZ Gun Smith Table		gunsmith table recipe
+entity-other	tacz:bullet	entity.tacz.bullet	misc
+entity-other	tacz:target_minecart	Minecart with Target	misc
+gun	tacz:aa12	AA12 Shotgun	shotgun	gunsmith table recipe
+gun	tacz:ai_awp	Accuracy International AWM	sniper	gunsmith table recipe
+gun	tacz:ak12	AK-12 Assault Rifle	rifle	gunsmith table recipe
+gun	tacz:ak47	AKM	rifle	gunsmith table recipe
+gun	tacz:ak74m	AK-74M	rifle	gunsmith table recipe
+gun	tacz:aug	AUG	rifle	gunsmith table recipe
+gun	tacz:b93r	B93R	pistol	gunsmith table recipe
+gun	tacz:cz75	CZ 75	pistol	gunsmith table recipe
+gun	tacz:db_long	DB-4 Ursus	shotgun	gunsmith table recipe
+gun	tacz:db_short	DB-2 Durin	shotgun	gunsmith table recipe
+gun	tacz:deagle	Deagle 50	pistol	gunsmith table recipe
+gun	tacz:deagle_golden	Golden Deagle 357	pistol	gunsmith table recipe
+gun	tacz:fn_evolys	FN EVOLYS Machine Gun	mg	gunsmith table recipe
+gun	tacz:fn_fal	FN FAL Battle Rifle	rifle	gunsmith table recipe
+gun	tacz:g36k	G36K	rifle	gunsmith table recipe
+gun	tacz:glock_17	Glock 17	pistol	gunsmith table recipe
+gun	tacz:hcar	H.C.A.R "Heavy Counter-Assault Rifle"	rifle	gunsmith table recipe
+gun	tacz:hk416d	HK-416A5	rifle	gunsmith table recipe
+gun	tacz:hk_g3	HK G3 Battle rifle	rifle	gunsmith table recipe
+gun	tacz:hk_mk23	MK23 Offensive Pistol	pistol	gunsmith table recipe
+gun	tacz:hk_mp5a5	HK-MP5A5	smg	gunsmith table recipe
+gun	tacz:hk_mp7a1	MP7A1 PDW	smg	gunsmith table recipe
+gun	tacz:hm50b	HM50B .50 Cal Antimaterial	sniper	gunsmith table recipe
+gun	tacz:kar98	Mauser Kar98k Rifle	sniper	gunsmith table recipe
+gun	tacz:lonetrail	.30-06 Lonetrail Hand Cannon	pistol	gunsmith table recipe
+gun	tacz:m1014	M1014 Battle Shotgun	shotgun	gunsmith table recipe
+gun	tacz:m107	M107 Sniper Rifle	sniper	gunsmith table recipe
+gun	tacz:m16a1	M16A1 Service Rifle	rifle	gunsmith table recipe
+gun	tacz:m16a4	M16A4 Service Rifle	rifle	gunsmith table recipe
+gun	tacz:m1866	Winchester 1866 Rifle	dmr	gunsmith table recipe
+gun	tacz:m1897	M1897 “Trench Gun”	shotgun	gunsmith table recipe
+gun	tacz:m1911	M1911	pistol	gunsmith table recipe
+gun	tacz:m249	M249 Machine Gun	mg	gunsmith table recipe
+gun	tacz:m320	M320 Grenade Launcher	rpg	gunsmith table recipe
+gun	tacz:m4a1	M4A1 Carbine	rifle	gunsmith table recipe
+gun	tacz:m700	M700 Sniper Rifle	sniper	gunsmith table recipe
+gun	tacz:m870	M870	shotgun	gunsmith table recipe
+gun	tacz:m95	M95 .50 Cal Antimaterial	sniper	gunsmith table recipe
+gun	tacz:m9a4	M9A4	pistol	gunsmith table recipe
+gun	tacz:mcx_spear_lt	MCX Spear LT	rifle	gunsmith table recipe
+gun	tacz:minigun	M134 Minigun	mg	gunsmith table recipe
+gun	tacz:mk14	MK14 EBR	dmr	gunsmith table recipe
+gun	tacz:mk18	MK18 MOD 1	rifle	gunsmith table recipe
+gun	tacz:mrad	MRAD Sniper Rifle	sniper	gunsmith table recipe
+gun	tacz:p320	P320	pistol	gunsmith table recipe
+gun	tacz:p90	P90 PDW	smg	gunsmith table recipe
+gun	tacz:pkm	PKM GPMG	mg	gunsmith table recipe
+gun	tacz:qbz_191	QBZ-191 Assault Rifle	rifle	gunsmith table recipe
+gun	tacz:qbz_95	QBZ-95 "Longbow"	rifle	gunsmith table recipe
+gun	tacz:qr_24	QR-24 "Prototype" Assault Rifle	rifle	gunsmith table recipe
+gun	tacz:rhino357	.357 Rhino Revolver	pistol	gunsmith table recipe
+gun	tacz:rpg7	RPG-7	rpg	gunsmith table recipe
+gun	tacz:rpk	RPK	mg	gunsmith table recipe
+gun	tacz:scar_h	SCAR-H Battle Rifle	rifle	gunsmith table recipe
+gun	tacz:scar_l	SCAR-L Assault Rifle	rifle	gunsmith table recipe
+gun	tacz:scar_mk20	SCAR-MK20 DMR	dmr	gunsmith table recipe
+gun	tacz:sks_tactical	Sks Tactical Rifle	dmr	gunsmith table recipe
+gun	tacz:spas_12	SPAS-12 Multi-purpose Shotgun	shotgun	gunsmith table recipe
+gun	tacz:spr15hb	SPR-15 HB "Sagittarius"	dmr	gunsmith table recipe
+gun	tacz:springfield1873	Springfield 1873 Trapdoor Rifle	sniper	gunsmith table recipe
+gun	tacz:svd	SVD	sniper	gunsmith table recipe
+gun	tacz:taurus500	Taurus "Raging Hunter" Hand Cannon	pistol	gunsmith table recipe
+gun	tacz:taurus943	.22 Modle 943 Revolver	pistol	gunsmith table recipe
+gun	tacz:tec_9	TEC-9	pistol	gunsmith table recipe
+gun	tacz:timeless50	Timeless .50 Z-Type	pistol	gunsmith table recipe
+gun	tacz:type_81	Type 81-1 Service Rifle	rifle	gunsmith table recipe
+gun	tacz:ump45	UMP45 SMG	smg	gunsmith table recipe
+gun	tacz:urgi	URGI Assault Rifle	rifle	gunsmith table recipe
+gun	tacz:uzi	UZI	smg	gunsmith table recipe
+gun	tacz:vector45	Vector SMG	smg	gunsmith table recipe
+item	tacz:ammo	item.tacz.ammo		recipe create:sequenced_assembly×24 [tacz_c:bullet_12g_cap (+23)]; loot apotheosis_modern_ragnarok:kits/tacz/heavy/m320, apotheosis_modern_ragnarok:kits/tacz/heavy/rpg7, apotheosis_modern_ragnarok:kits/tacz/mg/m249 (+38)	56: ccrp:gun/aug_a3_dmr, ccrp:gun/ddm4_pdw (+54)
+item	tacz:ammo_box	Iron Ammo Box		recipe crafting_shaped×4 [ccrp:ammo_box/creative_ammo_box (+3)]	2: applied_ammo_box:wireless_ammo_box, tacz:ammo_workbench
+item	tacz:ammo_storage	Iron Ammo Storage		recipe crafting_shaped×1 [tacz:ammo_storage]
+item	tacz:ammo_storage_diamond	Diamond Ammo Storage
+item	tacz:ammo_storage_gold	Gold Ammo Storage
+item	tacz:attachment	item.tacz.attachment			19: ccrp:attachments/sight_gbrs_ogl_viper, ccrp:gun/aug_a3_dmr (+17)
+item	tacz:glow_gun_pegboard	Glow Pegboard		recipe crafting_shaped×1 [tacz:glow_gun_pegboard]; mined tacz:glow_gun_pegboard
+item	tacz:gun_display_case	Gun Display Case		recipe crafting_shaped×1 [tacz:gun_display_case]; mined tacz:gun_display_case
+item	tacz:gun_pegboard	Pegboard		recipe crafting_shaped×1 [tacz:gun_pegboard]; mined tacz:gun_pegboard
+item	tacz:gun_smith_table	Gun Smith Table		recipe crafting_shaped×1, crafting_shapeless×2 [appliedtacz:assembler_upgrade/tacz_assembler_gun/tacz/gun_smith_table (+2)]; mined tacz:gun_smith_table	6: appliedtacz:assembler_upgrade/tacz_assembler_gun/tacz/gun_smith_table, appliedtacz:tacz_pattern_encoding_terminal (+4)
+item	tacz:modern_kinetic_gun	item.tacz.modern_kinetic_gun		loot apotheosis_modern_ragnarok:kits/tacz/heavy/m320, apotheosis_modern_ragnarok:kits/tacz/heavy/rpg7, apotheosis_modern_ragnarok:kits/tacz/mg/m249 (+41)	55: ccrp:gun/akmn_2, ccrp:gun/aug_a3_dmr (+53)
+item	tacz:statue	Stone Statue		recipe crafting_shaped×1 [tacz:statue]; mined tacz:statue
+item	tacz:target	Humanoid Target		recipe crafting_shaped×1 [tacz:target]; mined tacz:target	1: tacz:target_minecart
+item	tacz:target_minecart	Minecart with Target		recipe crafting_shaped×1 [tacz:target_minecart]
+item	tacz:workbench_a	block.tacz.workbench_a		recipe crafting_shaped×1 [tacz:ammo_workbench]; mined tacz:workbench_a	3: appliedtacz:assembler_upgrade/tacz_assembler_ammo/tacz/ammo_workbench, appliedtacz:workbench_upgrade/ammo_workbench/tacz/ammo_workbench (+1)
+item	tacz:workbench_b	block.tacz.workbench_b		recipe crafting_shaped×5 [ccrp:blocks/workbench (+4)]; mined tacz:workbench_b	10: appliedtacz:assembler_upgrade/tacz_assembler_gun/ccrp/workbench, appliedtacz:assembler_upgrade/tacz_assembler_gun/destiny/destiny_workbench (+8)
+item	tacz:workbench_c	block.tacz.workbench_c		recipe crafting_shaped×4 [ccrp:blocks/cdrsimon_sculpture (+3)]; mined tacz:workbench_c	8: appliedtacz:assembler_upgrade/tacz_assembler_attachment/ccrp/cdrsimon_sculpture, appliedtacz:assembler_upgrade/tacz_assembler_attachment/ccrp/sculpture (+6)

@@ -1,0 +1,29 @@
+kind	id	name	stats	obtain	used_in
+block	corn_delight:corn_crop	Corn Crop	hardness 0
+item	corn_delight:boiled_corn	Boiled Corn	nutrition 6, saturation 0.2	recipe farmersdelight:cooking×1 [corn_delight:cooking/boiled_corn]
+item	corn_delight:caramel_popcorn	Caramel Popcorn	nutrition 5, saturation 0.6	recipe crafting_shapeless×1, farmersdelight:cooking×1 [corn_delight:caramel_popcorn (+1)]	1: corn_delight:popcorn_box
+item	corn_delight:classic_corn_dog	Classic Corn Dog	nutrition 10, saturation 0.9	recipe crafting_shapeless×1, farmersdelight:cooking×1 [corn_delight:classic_corn_dog_from_crafting (+1)]
+item	corn_delight:cob_pipe	Cob Pipe		recipe crafting_shapeless×1 [corn_delight:cob_pipe]
+item	corn_delight:corn	Maize	nutrition 2, saturation 0.2	recipe crafting_shapeless×1 [corn_delight:corn_from_crate]; mined corn_delight:corn_crop; loot corn_delight:shipwreck_supply, corn_delight:village_house	49: ars_unification:crush/oritech/pulverizer/biobasic, ars_unification:cut/corn_delight/cutting/corn (+47)
+item	corn_delight:corn_crate	Corn Crate		recipe crafting_shaped×1 [corn_delight:corn_crate]; mined corn_delight:corn_crate	1: corn_delight:corn_from_crate
+item	corn_delight:corn_dog	Corn Dog	nutrition 8, saturation 0.9	recipe farmersdelight:cooking×1 [corn_delight:cooking/corn_dog]	1: corn_delight:classic_corn_dog_from_crafting
+item	corn_delight:corn_kernel_bag	Bag of Corn Kernel		recipe crafting_shaped×1 [corn_delight:corn_kernel_bag]; mined corn_delight:corn_kernel_bag	1: corn_delight:corn_seeds_from_bag
+item	corn_delight:corn_popsicle	Corn Popsicle	nutrition 4, saturation 0.2	recipe crafting_shaped×1 [corn_delight:corn_popsicle]
+item	corn_delight:corn_seeds	Corn Kernel	nutrition 1, saturation 0.2	recipe ars_unification:cut×2, crafting_shapeless×2, farmersdelight:cutting×2 [ars_unification:cut/corn_delight/cutting/corn (+5)]; mined corn_delight:corn_crop, corn_delight:wild_corn; loot corn_delight:shipwreck_supply, corn_delight:village_house	24: alchemistry:dissolver/seeds, ars_nouveau:drygmy_charm (+22)
+item	corn_delight:corn_soup	Corn Soup	nutrition 10, saturation 0.9	recipe farmersdelight:cooking×1 [corn_delight:cooking/corn_soup]	2: ars_unification:crush/oritech/pulverizer/biobasic, not_enough_glyphs:glyph_feed
+item	corn_delight:cornbread	Cornbread	nutrition 4, saturation 0.5	recipe campfire_cooking×1, smelting×1, smoking×1 [corn_delight:cornbread (+2)]	25: ars_unification:crush/oritech/pulverizer/biobasic, barbequesdelight:kebab_sandwich (+23)
+item	corn_delight:cornbread_batter	Cornbread Batter	nutrition 1, saturation 0.2	recipe crafting_shapeless×1 [corn_delight:cornbread_batter]	5: corn_delight:cooking/classic_corn_dog, corn_delight:cooking/corn_dog (+3)
+item	corn_delight:cornbread_stuffing	Cornbread Stuffing	nutrition 12, saturation 1	recipe farmersdelight:cooking×1 [corn_delight:cooking/cornbread_stuffing]
+item	corn_delight:corncob	Corncob		recipe ars_unification:cut×1, farmersdelight:cutting×1 [ars_unification:cut/corn_delight/cutting/corn (+1)]	5: ars_unification:cut/corn_delight/cutting/corncob, corn_delight:cob_pipe (+3)
+item	corn_delight:creamed_corn	Creamed Corn	nutrition 7, saturation 0.5	recipe farmersdelight:cooking×1 [corn_delight:cooking/creamed_corn]
+item	corn_delight:creamy_corn_drink	Creamy Corn Drink	nutrition 2, saturation 0.6	recipe farmersdelight:cooking×1 [corn_delight:cooking/creamy_corn_drink]
+item	corn_delight:grilled_corn	Grilled Corn	nutrition 6, saturation 0.2	recipe campfire_cooking×1, smelting×1, smoking×1 [corn_delight:grilled_corn (+2)]
+item	corn_delight:nachos_block	Nachos		recipe farmersdelight:cooking×1 [corn_delight:cooking/nachos_block]; mined corn_delight:nachos_block
+item	corn_delight:nachos_bowl	Nachos	nutrition 12, saturation 1
+item	corn_delight:popcorn	Popcorn	nutrition 3, saturation 0.5	recipe campfire_cooking×1, smelting×1, smoking×1 [corn_delight:popcorn (+2)]	1: corn_delight:caramel_popcorn
+item	corn_delight:popcorn_box	Popcorn Bucket		recipe crafting_shapeless×1 [corn_delight:popcorn_box]
+item	corn_delight:taco	Taco	nutrition 12, saturation 0.8	recipe crafting_shapeless×1 [corn_delight:taco]
+item	corn_delight:tortilla	Tortilla	nutrition 3, saturation 0.4	recipe campfire_cooking×1, smelting×1, smoking×1 [corn_delight:tortilla (+2)]	3: ars_unification:cut/corn_delight/cutting/tortilla_chip, corn_delight:cutting/tortilla_chip (+1)
+item	corn_delight:tortilla_chip	Tortilla Chip	nutrition 1, saturation 0.1	recipe ars_unification:cut×1, farmersdelight:cutting×1 [ars_unification:cut/corn_delight/cutting/tortilla_chip (+1)]	1: corn_delight:cooking/nachos_block
+item	corn_delight:tortilla_raw	Raw Tortilla	nutrition 1, saturation 0.2	recipe crafting_shaped×1 [corn_delight:tortilla_raw]	3: corn_delight:tortilla, corn_delight:tortilla_from_campfire_cooking (+1)
+item	corn_delight:wild_corn	Wild Corn		mined corn_delight:wild_corn	3: ars_unification:crush/oritech/pulverizer/biobasic, ars_unification:cut/corn_delight/cutting/wild_corn (+1)

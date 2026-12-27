@@ -1,0 +1,8 @@
+kind	id	name	stats	obtain	used_in
+effect	gunsmithlib:crossfire	Crossfire
+entity-other	gunsmithlib:area_effect_cloud_3d	3D Area Effect Cloud	misc
+entity-other	gunsmithlib:magic_laser	entity.gunsmithlib.magic_laser	misc
+entity-other	gunsmithlib:rangefinder_marker	entity.gunsmithlib.rangefinder_marker	misc
+item	gunsmithlib:durability_enchant_probe_1211	item.gunsmithlib.durability_enchant_probe_1211
+item	gunsmithlib:giga_ammo_block	Giga Shell Block		recipe crafting_shaped×1 [gunsmithlib:giga_ammo_block]; mined gunsmithlib:giga_ammo_block	1: gunsmithlib:minecraft_copper_ingot_from_giga_ammo_block
+item	gunsmithlib:gun_steel_block	Gun Metal Block		recipe crafting_shaped×1 [gunsmithlib:gun_steel_block]; mined gunsmithlib:gun_steel_block	1: gunsmithlib:minecraft_iron_ingot_from_gun_steel_block

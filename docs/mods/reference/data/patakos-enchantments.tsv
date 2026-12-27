@@ -1,0 +1,9 @@
+kind	id	name	stats	obtain	used_in
+block	patakos_enchantments:solidified_lava	Solidified Lava	hardness 1.5
+enchantment	patakos_enchantments:leaping	Leaping	max level 3	on #minecraft:enchantable/foot_armor
+enchantment	patakos_enchantments:magma_walker	Magma Walker	max level 3	on #minecraft:enchantable/foot_armor
+item	patakos_enchantments:ancestral_forge	Ancestral Forge		recipe crafting_shaped×1 [patakos_enchantments:ancestral_forge]; mined patakos_enchantments:ancestral_forge
+item	patakos_enchantments:ancestral_protection_stone	Ancestral Protection Stone		recipe crafting_shaped×1 [patakos_enchantments:ancestral_protection_stone]
+item	patakos_enchantments:arcane_pillar	Arcane Pillar		recipe crafting_shaped×1 [patakos_enchantments:arcane_pillar]; mined patakos_enchantments:arcane_pillar
+item	patakos_enchantments:arcane_seal	Arcane Seal		loot patakos_bosses:entities/frost_wendigo, patakos_bosses:entities/hollow_sentinel, patakos_bosses:entities/terracotta_bandit (+1)
+item	patakos_enchantments:protection_fragment	Protection Fragment			1: patakos_enchantments:ancestral_protection_stone

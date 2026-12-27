@@ -1,0 +1,140 @@
+kind	id	name	stats	obtain	used_in
+enchantment	wom:invigoration	Invigoration	max level 5	on #minecraft:enchantable/armor
+entity	wom:ender_hand	entity.wom.ender_hand	misc, health 20, damage 2
+entity	wom:evil_skeleton	Evil Skeleton	monster, health 80, damage 8, armor 10	spawns in 1 biomes: minecraft:soul_sand_valley
+entity	wom:hollow	Hollow	monster, health 40, damage 5, armor 10	spawns in 295 biomes: ars_elemental:blazing_forest, ars_elemental:cascading_forest, ars_elemental:flashing_forest (+292)
+entity	wom:lupus_rex	Lupus Aureum	creature, health 100, damage 2, armor 30	spawns in 2 biomes: minecraft:old_growth_pine_taiga, minecraft:old_growth_spruce_taiga
+entity	wom:lycanth	Lycanth	monster, health 60, damage 9, armor 8	spawns in 295 biomes: ars_elemental:blazing_forest, ars_elemental:cascading_forest, ars_elemental:flashing_forest (+292)
+entity	wom:saulomonk	Saulomonk	monster, health 120, damage 8	spawns in 1 biomes: minecraft:desert
+entity	wom:targeting_helper	entity.wom.targeting_helper	misc, health 20
+entity-other	wom:antitheus_darkness	entity.wom.antitheus_darkness	misc
+entity-other	wom:enderblast	entity.wom.enderblast	misc
+entity-other	wom:napoleon_bullet	entity.wom.napoleon_bullet	misc
+item	wom:agony	Agony	durability 2135, attack_damage +5 mainhand, attack_speed -2 mainhand, epicfight_poise:poise_damage +75 mainhand, epicfight_poise:stance_damage +6 mainhand	loot minecraft:chests/simple_dungeon
+item	wom:antitheus	Antitheus	durability 6666, attack_damage +7 mainhand, attack_speed -2.1 mainhand, epicfight_poise:poise_damage +75 mainhand, epicfight_poise:stance_damage +6 mainhand	recipe smithing_transform×1 [wom:antitheus]
+item	wom:blackstar	Blackstar	durability 2135, attack_damage +8 mainhand, attack_speed -2.7 mainhand, epicfight:stamina -1.5 mainhand, epicfight_poise:poise_damage +150 mainhand, epicfight_poise:stance_damage +8 mainhand
+item	wom:celerity_bracelet	Celerity bracelets	durability 1536, attack_speed +0.2 mainhand, movement_speed +0.02 mainhand, attack_speed +0.2 offhand, movement_speed +0.02 offhand
+item	wom:claw	Claw			2: wom:bonemeal_with_claw, wom:jabberwocky
+item	wom:cursed_mask	Cursed Mask	durability 286, max_health +5 head, epicfight:stamina +20 head, attack_damage +0 head, armor +0 head, armor_toughness +0 head
+item	wom:demon_bracelet	Demon bracelets	durability 1536, attack_damage +4 mainhand, attack_damage +4 offhand
+item	wom:demon_seal	Demon seal		loot minecraft:chests/bastion_bridge, minecraft:chests/bastion_hoglin_stable, minecraft:chests/bastion_other (+2)	2: wom:antitheus, wom:satsujin
+item	wom:diamond_armbracelet	Diamond armlet	durability 592, max_health +5 chest, epicfight:stamina +0 chest, attack_damage +0 chest, armor +4 chest, armor_toughness +1 chest, epicfight_poise:poise +16 chest	recipe smithing_transform×1 [wom:diamond_armbracelet]; loot minecraft:chests/simple_dungeon, minecraft:chests/trial_chambers/reward_ominous_common, minecraft:chests/trial_chambers/reward_ominous_unique	1: wom:netherite_manicle_smithing
+item	wom:diamond_crown	Diamond crown	durability 407, max_health +5 head, epicfight:stamina +0 head, attack_damage +0 head, armor +2 head, armor_toughness +1 head, epicfight_poise:poise +8 head	recipe smithing_transform×1 [wom:diamond_crown]; loot minecraft:chests/simple_dungeon, minecraft:chests/trial_chambers/reward_ominous_common, minecraft:chests/trial_chambers/reward_ominous_unique	1: wom:netherite_mask
+item	wom:diamond_greataxe	Diamond Greataxe	durability 1561, attack_damage +10 mainhand, attack_speed -2.65 mainhand, movement_speed -0.01 mainhand, epicfight:stamina -3 mainhand, epicfight_poise:poise_damage +200 mainhand, epicfight_poise:stance_damage +10 mainhand	recipe crafting_shaped×1 [wom:diamond_greataxe]	1: wom:netherite_greataxe
+item	wom:diamond_legbottomseal	Diamond calf strap	durability 481, max_health +5 feet, epicfight:stamina +0 feet, attack_damage +0 feet, armor +1 feet, armor_toughness +1 feet, epicfight_poise:poise +4 feet	recipe smithing_transform×1 [wom:diamond_legbottomseal]; loot minecraft:chests/simple_dungeon, minecraft:chests/trial_chambers/reward_ominous_common, minecraft:chests/trial_chambers/reward_ominous_unique	1: wom:netherite_chains_smithing
+item	wom:diamond_legtopseal	Diamond thigh strap	durability 555, max_health +5 legs, epicfight:stamina +0 legs, attack_damage +0 legs, armor +3 legs, armor_toughness +1 legs, epicfight_poise:poise +12 legs	recipe smithing_transform×1 [wom:diamond_legtopseal]; loot minecraft:chests/simple_dungeon, minecraft:chests/trial_chambers/reward_ominous_common, minecraft:chests/trial_chambers/reward_ominous_unique	1: wom:netherite_belt_smithing
+item	wom:diamond_staff	Diamond staff	durability 1561, attack_damage +4 mainhand, attack_speed -2.3 mainhand, epicfight_poise:poise_damage +75 mainhand, epicfight_poise:stance_damage +6 mainhand	recipe crafting_shaped×1 [wom:diamond_staff]	1: wom:netherite_staff
+item	wom:emerald_anklebracelet	Emerald ankle bracelet	durability 312, max_health +7 feet, epicfight:stamina +0 feet, attack_damage +0 feet, armor +1 feet, armor_toughness +1.25 feet, epicfight_poise:poise +4 feet	recipe crafting_shaped×1 [wom:emerald_anklebracelet]; loot minecraft:chests/desert_pyramid, minecraft:chests/stronghold_corridor, minecraft:chests/stronghold_crossing
+item	wom:emerald_chakra	Emerald back cercle	durability 384, max_health +8 chest, epicfight:stamina +0 chest, attack_damage +0 chest, armor +4 chest, armor_toughness +1.25 chest, epicfight_poise:poise +16 chest	recipe crafting_shaped×1 [wom:emerald_chakra]; loot minecraft:chests/desert_pyramid, minecraft:chests/stronghold_corridor, minecraft:chests/stronghold_crossing
+item	wom:emerald_earrings	Emerald ear rings	durability 264, max_health +7 head, epicfight:stamina +0 head, attack_damage +0 head, armor +2 head, armor_toughness +1.25 head, epicfight_poise:poise +8 head	recipe crafting_shaped×1 [wom:emerald_earrings]; loot minecraft:chests/desert_pyramid, minecraft:chests/stronghold_corridor, minecraft:chests/stronghold_crossing
+item	wom:emerald_tasset	Emerald tasset	durability 360, max_health +8 legs, epicfight:stamina +0 legs, attack_damage +0 legs, armor +3 legs, armor_toughness +1.25 legs, epicfight_poise:poise +12 legs	recipe crafting_shaped×1 [wom:emerald_tasset]; loot minecraft:chests/desert_pyramid, minecraft:chests/stronghold_corridor, minecraft:chests/stronghold_crossing
+item	wom:ender_blaster	Ender blaster	durability 4738, attack_damage +6 mainhand, attack_speed -0.55 mainhand, movement_speed +0.01 mainhand, epicfight_poise:poise_damage +50 mainhand, epicfight_poise:stance_damage +4 mainhand	loot minecraft:chests/end_city_treasure
+item	wom:eternal_fire_arcane	Eternal fire arcane			2: wom:napoleon, wom:solar
+item	wom:evil_skeleton_spawn_egg	Evil Skeleton Spawn Egg
+item	wom:evil_tachi	Evil Ôdachi	durability 1635, attack_damage +7 mainhand, attack_speed -2.8 mainhand, epicfight_poise:poise_damage +110 mainhand, epicfight_poise:stance_damage +6 mainhand
+item	wom:fur	Fur			1: wom:jabberwocky
+item	wom:gesetz	Gesetz	durability 8128, attack_damage +3 mainhand, attack_speed -2.5 mainhand, armor +6 offhand, armor_toughness +2 offhand, epicfight:stamina -4 mainhand, epicfight:stamina -4 offhand, epicfight_poise:poise +30 mainhand	loot minecraft:chests/underwater_ruin_big, minecraft:chests/underwater_ruin_small
+item	wom:gesetz_aura	item.wom.gesetz_aura
+item	wom:gesetz_handle	item.wom.gesetz_handle
+item	wom:golden_chrono	Golden Pocket watch	durability 195, max_health +4 legs, epicfight:stamina +0 legs, attack_damage +0 legs, armor +1 legs, armor_toughness +0 legs, epicfight_poise:poise +4 legs	recipe crafting_shaped×1 [wom:golden_chrono]; loot minecraft:chests/underwater_ruin_big, minecraft:chests/underwater_ruin_small
+item	wom:golden_greataxe	Golden Greataxe	durability 32, attack_damage +7 mainhand, attack_speed -2.5 mainhand, movement_speed -0.01 mainhand, epicfight:stamina -3 mainhand, epicfight_poise:poise_damage +200 mainhand, epicfight_poise:stance_damage +10 mainhand	recipe crafting_shaped×1 [wom:golden_greataxe]
+item	wom:golden_kit	Golden suspenders	durability 208, max_health +4 chest, epicfight:stamina +0 chest, attack_damage +0 chest, armor +2 chest, armor_toughness +0 chest, epicfight_poise:poise +8 chest	recipe crafting_shaped×1 [wom:golden_kit]; loot minecraft:chests/underwater_ruin_big, minecraft:chests/underwater_ruin_small
+item	wom:golden_mokassin	Golden moccasins	durability 169, max_health +3 feet, epicfight:stamina +0 feet, attack_damage +0 feet, armor +1 feet, armor_toughness +0 feet, epicfight_poise:poise +4 feet	recipe crafting_shaped×1 [wom:golden_mokassin]; loot minecraft:chests/underwater_ruin_big, minecraft:chests/underwater_ruin_small
+item	wom:golden_monocle	Golden monocle	durability 143, max_health +3 head, epicfight:stamina +0 head, attack_damage +0 head, armor +1 head, armor_toughness +0 head, epicfight_poise:poise +4 head	recipe crafting_shaped×1 [wom:golden_monocle]; loot minecraft:chests/underwater_ruin_big, minecraft:chests/underwater_ruin_small
+item	wom:golden_staff	Golden staff	durability 32, attack_damage +1 mainhand, attack_speed -2.2 mainhand, epicfight_poise:poise_damage +75 mainhand, epicfight_poise:stance_damage +6 mainhand	recipe crafting_shaped×1 [wom:golden_staff]
+item	wom:herrscher	Herrscher	durability 1582, attack_damage +5 mainhand, attack_speed -2.25 mainhand, epicfight_poise:poise_damage +110 mainhand, epicfight_poise:stance_damage +6 mainhand	loot minecraft:chests/underwater_ruin_big, minecraft:chests/underwater_ruin_small
+item	wom:herrscher_aura	item.wom.herrscher_aura
+item	wom:hollow_longsword	Hollow Longsword	durability 875, attack_damage +6 mainhand, attack_speed -2.6 mainhand, epicfight_poise:poise_damage +110 mainhand, epicfight_poise:stance_damage +6 mainhand
+item	wom:hollow_spawn_egg	Hollow Spawn Egg
+item	wom:iron_greataxe	Iron Greataxe	durability 250, attack_damage +9 mainhand, attack_speed -2.6 mainhand, movement_speed -0.01 mainhand, epicfight:stamina -3 mainhand, epicfight_poise:poise_damage +200 mainhand, epicfight_poise:stance_damage +10 mainhand	recipe crafting_shaped×1 [wom:iron_greataxe]
+item	wom:iron_staff	Iron staff	durability 250, attack_damage +3 mainhand, attack_speed -2.65 mainhand, epicfight:stamina -1.5 mainhand, epicfight_poise:poise_damage +150 mainhand, epicfight_poise:stance_damage +8 mainhand	recipe crafting_shaped×1 [wom:iron_staff]
+item	wom:jabberwocky	Clawed Gauntle	durability 782	recipe crafting_shaped×1 [wom:jabberwocky]
+item	wom:lupus_rex_spawn_egg	Lupus Rex Spawn Egg
+item	wom:lycanth_spawn_egg	Lycanth Spawn Egg
+item	wom:moonless	Moonless	durability 2135, attack_damage +6 mainhand, attack_speed -2.3 mainhand, epicfight_poise:poise_damage +110 mainhand, epicfight_poise:stance_damage +6 mainhand	loot minecraft:chests/desert_pyramid
+item	wom:moonless_handle	item.wom.moonless_handle
+item	wom:napoleon	Napoleon	durability 2135, attack_damage +6 mainhand, attack_speed -2.5 mainhand, epicfight_poise:poise_damage +110 mainhand, epicfight_poise:stance_damage +6 mainhand	recipe crafting_shaped×1 [wom:napoleon]
+item	wom:netherite_belt	Netherite Belt	durability 630, max_health +10 legs, epicfight:stamina +0 legs, attack_damage +0 legs, armor +3 legs, armor_toughness +1.5 legs, epicfight_poise:poise +12 legs	recipe smithing_transform×2 [wom:netherite_belt (+1)]; loot minecraft:chests/bastion_bridge, minecraft:chests/bastion_hoglin_stable, minecraft:chests/bastion_other (+2)
+item	wom:netherite_chains	Netherite shackles	durability 546, max_health +10 feet, epicfight:stamina +0 feet, attack_damage +0 feet, armor +1 feet, armor_toughness +1.5 feet, epicfight_poise:poise +4 feet	recipe smithing_transform×2 [wom:netherite_chains (+1)]; loot minecraft:chests/bastion_bridge, minecraft:chests/bastion_hoglin_stable, minecraft:chests/bastion_other (+2)
+item	wom:netherite_greataxe	Netherite Greataxe	durability 2031, attack_damage +11 mainhand, attack_speed -2.7 mainhand, movement_speed -0.01 mainhand, epicfight:stamina -3 mainhand, epicfight_poise:poise_damage +200 mainhand, epicfight_poise:stance_damage +10 mainhand	recipe smithing_transform×1 [wom:netherite_greataxe]
+item	wom:netherite_manicle	Netherite chains	durability 672, max_health +10 chest, epicfight:stamina +0 chest, attack_damage +0 chest, armor +4 chest, armor_toughness +1.5 chest, epicfight_poise:poise +16 chest	recipe smithing_transform×2 [wom:netherite_manicle (+1)]; loot minecraft:chests/bastion_bridge, minecraft:chests/bastion_hoglin_stable, minecraft:chests/bastion_other (+2)
+item	wom:netherite_mask	Netherite Mask	durability 462, max_health +10 head, epicfight:stamina +0 head, attack_damage +0 head, armor +2 head, armor_toughness +1.5 head, epicfight_poise:poise +8 head	recipe smithing_transform×2 [wom:netherite_mask (+1)]; loot minecraft:chests/bastion_bridge, minecraft:chests/bastion_hoglin_stable, minecraft:chests/bastion_other (+2)
+item	wom:netherite_staff	Netherite staff	durability 2031, attack_damage +5 mainhand, attack_speed -2.45 mainhand, epicfight_poise:poise_damage +110 mainhand, epicfight_poise:stance_damage +6 mainhand	recipe smithing_transform×1 [wom:netherite_staff]
+item	wom:nova	Nova	durability 2135, attack_damage +4 mainhand, attack_speed -2.4 mainhand, epicfight_poise:poise_damage +110 mainhand, epicfight_poise:stance_damage +6 mainhand
+item	wom:obsidian_bracelet	Obsidian bracelets	durability 1536, armor +8 mainhand, armor_toughness +4 mainhand, armor +8 offhand, armor_toughness +4 offhand
+item	wom:orbit	Orbit	durability 2135, attack_damage +7 mainhand, attack_speed -2.3 mainhand, epicfight_poise:poise_damage +75 mainhand, epicfight_poise:stance_damage +6 mainhand
+item	wom:overly_large_cylinder	Overly large cylinder		loot minecraft:chests/bastion_bridge, minecraft:chests/bastion_hoglin_stable, minecraft:chests/bastion_other (+2)	1: wom:napoleon
+item	wom:ruine	Ruine	durability 2135, attack_damage +6.2 mainhand, attack_speed -2.45 mainhand, epicfight_poise:poise_damage +110 mainhand, epicfight_poise:stance_damage +6 mainhand	loot minecraft:chests/stronghold_corridor, minecraft:chests/stronghold_crossing
+item	wom:satsujin	Satsujin	durability 2135, attack_damage +6 mainhand, attack_speed -1.8 mainhand, epicfight_poise:poise_damage +50 mainhand, epicfight_poise:stance_damage +4 mainhand	recipe smithing_transform×1 [wom:satsujin]
+item	wom:satsujin_sheath	item.wom.satsujin_sheath
+item	wom:saulomonk_spawn_egg	Saulomonk Spawn Egg
+item	wom:solar	Solar	durability 4738, attack_damage +8 mainhand, attack_speed -2.9 mainhand, movement_speed -0.02 mainhand, epicfight:stamina -3 mainhand, epicfight_poise:poise_damage +200 mainhand, epicfight_poise:stance_damage +10 mainhand	recipe crafting_shaped×1 [wom:solar]
+item	wom:solar_obscuridad	item.wom.solar_obscuridad
+item	wom:stone_staff	Stone staff	durability 131, attack_damage +2 mainhand, attack_speed -2.5 mainhand, epicfight_poise:poise_damage +110 mainhand, epicfight_poise:stance_damage +6 mainhand	recipe crafting_shaped×1 [wom:stone_staff]
+item	wom:tormented_mind	Torment	durability 2135, attack_damage +8 mainhand, attack_speed -2.7 mainhand, epicfight:stamina -1.5 mainhand, epicfight_poise:poise_damage +150 mainhand, epicfight_poise:stance_damage +8 mainhand	loot minecraft:chests/pillager_outpost, minecraft:chests/woodland_mansion
+item	wom:unholy_cursed_mask	Unholy Mask	durability 286, max_health +8 head, epicfight:stamina +10 head, attack_damage +2 head, armor +0 head, armor_toughness +0.5 head
+item	wom:wooden_staff	Wooden staff	durability 59, attack_damage +1 mainhand, attack_speed -2.3 mainhand, epicfight_poise:poise_damage +75 mainhand, epicfight_poise:stance_damage +6 mainhand	recipe crafting_shaped×1 [wom:wooden_staff]
+skill	wom:adrenaline	Adrenaline		registry epicfight:skill
+skill	wom:agony_plunge	Sky dive		registry epicfight:skill
+skill	wom:all_eyes_on_me	All Eyes on Me		registry epicfight:skill
+skill	wom:all_eyes_on_you	All Eyes on You		registry epicfight:skill
+skill	wom:aqua_maneuvre	Aqua maneuver		registry epicfight:skill
+skill	wom:arrow_tenacity	Arrow tenacity		registry epicfight:skill
+skill	wom:avatar_of_might	Avatar of Might		registry epicfight:skill
+skill	wom:back_and_forth	Back and ... FORTH !		registry epicfight:skill
+skill	wom:bull_charge	Ravanger force		registry epicfight:skill
+skill	wom:buster_parade	Dread full buster		registry epicfight:skill
+skill	wom:charybdis	Charybdis into Scylla		registry epicfight:skill
+skill	wom:counter_attack	Counter attack		registry epicfight:skill
+skill	wom:critical_knowledge	Critical knowledge		registry epicfight:skill
+skill	wom:dancing_blade	Dancing blade		registry epicfight:skill
+skill	wom:demon_mark_passive			registry epicfight:skill
+skill	wom:demonic_ascension	Demonic Ascension		registry epicfight:skill
+skill	wom:dodge_master	Dodge master		registry epicfight:skill
+skill	wom:dopamine	Dopamine		registry epicfight:skill
+skill	wom:ender_blast	Ender blast		registry epicfight:skill
+skill	wom:ender_fusion	Ender fusion		registry epicfight:skill
+skill	wom:ender_obscuris	Ender obscuris		registry epicfight:skill
+skill	wom:ender_step	Ender step		registry epicfight:skill
+skill	wom:evil_tachi_passive			registry epicfight:skill
+skill	wom:flash_mutilation	Flash mutilation		registry epicfight:skill
+skill	wom:heart_shield	Heart shield		registry epicfight:skill
+skill	wom:herrscher_passive			registry epicfight:skill
+skill	wom:inner_growth	Inner Growth		registry epicfight:skill
+skill	wom:latent_retribution	Latent retribution		registry epicfight:skill
+skill	wom:lethal_focus	Lethal Focus		registry epicfight:skill
+skill	wom:lunar_echo_passive			registry epicfight:skill
+skill	wom:lunar_eclipse	Lunar Eclipse		registry epicfight:skill
+skill	wom:lunatic_vivacity	Lunatic Vivacity		registry epicfight:skill
+skill	wom:manipulator	Manipulator		registry epicfight:skill
+skill	wom:meditation	Meditation		registry epicfight:skill
+skill	wom:mindset	Mindset		registry epicfight:skill
+skill	wom:napoleon_passive			registry epicfight:skill
+skill	wom:natural_sprinter	Natural Sprinter		registry epicfight:skill
+skill	wom:orbital_beam	Orbital beam		registry epicfight:skill
+skill	wom:pain_anticipation	Pain anticipation		registry epicfight:skill
+skill	wom:perfect_bulwark	Perfect bulwark		registry epicfight:skill
+skill	wom:plunder_perdition	Ender Ritual		registry epicfight:skill
+skill	wom:precise_roll	Precise roll		registry epicfight:skill
+skill	wom:proximity_exploiter	Proximity Exploiter		registry epicfight:skill
+skill	wom:punishment_kick	Punishment kick		registry epicfight:skill
+skill	wom:rechargement	Rechargement		registry epicfight:skill
+skill	wom:regierung	Regierung		registry epicfight:skill
+skill	wom:ruine_passive			registry epicfight:skill
+skill	wom:sakura_state	Sakura state		registry epicfight:skill
+skill	wom:satsujin_passive			registry epicfight:skill
+skill	wom:shadow_step	Shadow step		registry epicfight:skill
+skill	wom:shooting_style	Shooting Style		registry epicfight:skill
+skill	wom:shulker_cloak	Shulker cloak		registry epicfight:skill
+skill	wom:solar_arcano	Solar Arcano		registry epicfight:skill
+skill	wom:solar_passive			registry epicfight:skill
+skill	wom:soul_protection	Soul protection		registry epicfight:skill
+skill	wom:spider_techniques	Spider techniques		registry epicfight:skill
+skill	wom:time_travel	Time travel		registry epicfight:skill
+skill	wom:torment_passive			registry epicfight:skill
+skill	wom:true_berserk	True Wrath		registry epicfight:skill
+skill	wom:unbreakable			registry epicfight:skill
+skill	wom:unbreakable_passive			registry epicfight:skill
+skill	wom:vampirize	Essence Extortion		registry epicfight:skill
+skill	wom:vengeful_parry	Vengeful parry		registry epicfight:skill
+skill	wom:voodoo_magic	Voodoo magic		registry epicfight:skill

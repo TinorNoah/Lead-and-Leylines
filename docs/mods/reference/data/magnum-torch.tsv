@@ -1,0 +1,4 @@
+kind	id	name	stats	obtain	used_in
+item	magnumtorch:amethyst_magnum_torch	Amethyst Magnum Torch		recipe crafting_shaped×1 [magnumtorch:amethyst_magnum_torch]; mined magnumtorch:amethyst_magnum_torch
+item	magnumtorch:diamond_magnum_torch	Diamond Magnum Torch		recipe crafting_shaped×1 [magnumtorch:diamond_magnum_torch]; mined magnumtorch:diamond_magnum_torch
+item	magnumtorch:emerald_magnum_torch	Emerald Magnum Torch		recipe crafting_shaped×1 [magnumtorch:emerald_magnum_torch]; mined magnumtorch:emerald_magnum_torch

@@ -1,0 +1,13 @@
+kind	id	name	stats	obtain	used_in
+block	createenchantablemachinery:enchantable_crushing_wheel	Crushing Wheel	hardness 1.5
+block	createenchantablemachinery:enchantable_crushing_wheel_controller	Crushing Wheel Controller	hardness 0
+block	createenchantablemachinery:enchantable_encased_fan	Encased Fan	hardness 1.5
+block	createenchantablemachinery:enchantable_mechanical_drill	Mechanical Drill	hardness 1.5
+block	createenchantablemachinery:enchantable_mechanical_harvester	Mechanical Harvester	hardness 1.5
+block	createenchantablemachinery:enchantable_mechanical_mixer	Mechanical Mixer	hardness 1.5
+block	createenchantablemachinery:enchantable_mechanical_plough	Mechanical Plough	hardness 1.5
+block	createenchantablemachinery:enchantable_mechanical_press	Mechanical Press	hardness 1.5
+block	createenchantablemachinery:enchantable_mechanical_roller	Mechanical Roller	hardness 1.5
+block	createenchantablemachinery:enchantable_mechanical_saw	Mechanical Saw	hardness 1.5
+block	createenchantablemachinery:enchantable_millstone	Millstone	hardness 1.5
+block	createenchantablemachinery:enchantable_spout	Spout	hardness 3

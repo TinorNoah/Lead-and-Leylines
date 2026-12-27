@@ -1,0 +1,227 @@
+kind	id	name	stats	obtain	used_in
+biome	neapolitan:strawberry_fields	Strawberry Fields	temperature 0.8	in excessive_utilities:quantum_quarry, minecraft:overworld	96 spawn rows
+block	neapolitan:adzuki_candle_cake	Adzuki Cake with Candle	hardness 0.5
+block	neapolitan:adzuki_milkshake_cauldron	Adzuki Milkshake Cauldron	hardness 2
+block	neapolitan:adzuki_sprouts	Adzuki Sprouts	hardness 0
+block	neapolitan:banana_candle_cake	Banana Cake with Candle	hardness 0.5
+block	neapolitan:banana_milkshake_cauldron	Banana Milkshake Cauldron	hardness 2
+block	neapolitan:black_adzuki_candle_cake	Adzuki Cake with Black Candle	hardness 0.5
+block	neapolitan:black_banana_candle_cake	Banana Cake with Black Candle	hardness 0.5
+block	neapolitan:black_chocolate_candle_cake	Chocolate Cake with Black Candle	hardness 0.5
+block	neapolitan:black_mint_candle_cake	Mint Cake with Black Candle	hardness 0.5
+block	neapolitan:black_strawberry_candle_cake	Strawberry Cake with Black Candle	hardness 0.5
+block	neapolitan:black_vanilla_candle_cake	Vanilla Cake with Black Candle	hardness 0.5
+block	neapolitan:blue_adzuki_candle_cake	Adzuki Cake with Blue Candle	hardness 0.5
+block	neapolitan:blue_banana_candle_cake	Banana Cake with Blue Candle	hardness 0.5
+block	neapolitan:blue_chocolate_candle_cake	Chocolate Cake with Blue Candle	hardness 0.5
+block	neapolitan:blue_mint_candle_cake	Mint Cake with Blue Candle	hardness 0.5
+block	neapolitan:blue_strawberry_candle_cake	Strawberry Cake with Blue Candle	hardness 0.5
+block	neapolitan:blue_vanilla_candle_cake	Vanilla Cake with Blue Candle	hardness 0.5
+block	neapolitan:brown_adzuki_candle_cake	Adzuki Cake with Brown Candle	hardness 0.5
+block	neapolitan:brown_banana_candle_cake	Banana Cake with Brown Candle	hardness 0.5
+block	neapolitan:brown_chocolate_candle_cake	Chocolate Cake with Brown Candle	hardness 0.5
+block	neapolitan:brown_mint_candle_cake	Mint Cake with Brown Candle	hardness 0.5
+block	neapolitan:brown_strawberry_candle_cake	Strawberry Cake with Brown Candle	hardness 0.5
+block	neapolitan:brown_vanilla_candle_cake	Vanilla Cake with Brown Candle	hardness 0.5
+block	neapolitan:chimpanzee_wall_head	Chimpanzee Head	hardness 1
+block	neapolitan:chocolate_candle_cake	Chocolate Cake with Candle	hardness 0.5
+block	neapolitan:chocolate_milkshake_cauldron	Chocolate Milkshake Cauldron	hardness 2
+block	neapolitan:cyan_adzuki_candle_cake	Adzuki Cake with Cyan Candle	hardness 0.5
+block	neapolitan:cyan_banana_candle_cake	Banana Cake with Cyan Candle	hardness 0.5
+block	neapolitan:cyan_chocolate_candle_cake	Chocolate Cake with Cyan Candle	hardness 0.5
+block	neapolitan:cyan_mint_candle_cake	Mint Cake with Cyan Candle	hardness 0.5
+block	neapolitan:cyan_strawberry_candle_cake	Strawberry Cake with Cyan Candle	hardness 0.5
+block	neapolitan:cyan_vanilla_candle_cake	Vanilla Cake with Cyan Candle	hardness 0.5
+block	neapolitan:gray_adzuki_candle_cake	Adzuki Cake with Gray Candle	hardness 0.5
+block	neapolitan:gray_banana_candle_cake	Banana Cake with Gray Candle	hardness 0.5
+block	neapolitan:gray_chocolate_candle_cake	Chocolate Cake with Gray Candle	hardness 0.5
+block	neapolitan:gray_mint_candle_cake	Mint Cake with Gray Candle	hardness 0.5
+block	neapolitan:gray_strawberry_candle_cake	Strawberry Cake with Gray Candle	hardness 0.5
+block	neapolitan:gray_vanilla_candle_cake	Vanilla Cake with Gray Candle	hardness 0.5
+block	neapolitan:green_adzuki_candle_cake	Adzuki Cake with Green Candle	hardness 0.5
+block	neapolitan:green_banana_candle_cake	Banana Cake with Green Candle	hardness 0.5
+block	neapolitan:green_chocolate_candle_cake	Chocolate Cake with Green Candle	hardness 0.5
+block	neapolitan:green_mint_candle_cake	Mint Cake with Green Candle	hardness 0.5
+block	neapolitan:green_strawberry_candle_cake	Strawberry Cake with Green Candle	hardness 0.5
+block	neapolitan:green_vanilla_candle_cake	Vanilla Cake with Green Candle	hardness 0.5
+block	neapolitan:light_blue_adzuki_candle_cake	Adzuki Cake with Light Blue Candle	hardness 0.5
+block	neapolitan:light_blue_banana_candle_cake	Banana Cake with Light Blue Candle	hardness 0.5
+block	neapolitan:light_blue_chocolate_candle_cake	Chocolate Cake with Light Blue Candle	hardness 0.5
+block	neapolitan:light_blue_mint_candle_cake	Mint Cake with Light Blue Candle	hardness 0.5
+block	neapolitan:light_blue_strawberry_candle_cake	Strawberry Cake with Light Blue Candle	hardness 0.5
+block	neapolitan:light_blue_vanilla_candle_cake	Vanilla Cake with Light Blue Candle	hardness 0.5
+block	neapolitan:light_gray_adzuki_candle_cake	Adzuki Cake with Light Gray Candle	hardness 0.5
+block	neapolitan:light_gray_banana_candle_cake	Banana Cake with Light Gray Candle	hardness 0.5
+block	neapolitan:light_gray_chocolate_candle_cake	Chocolate Cake with Light Gray Candle	hardness 0.5
+block	neapolitan:light_gray_mint_candle_cake	Mint Cake with Light Gray Candle	hardness 0.5
+block	neapolitan:light_gray_strawberry_candle_cake	Strawberry Cake with Light Gray Candle	hardness 0.5
+block	neapolitan:light_gray_vanilla_candle_cake	Vanilla Cake with Light Gray Candle	hardness 0.5
+block	neapolitan:lime_adzuki_candle_cake	Adzuki Cake with Lime Candle	hardness 0.5
+block	neapolitan:lime_banana_candle_cake	Banana Cake with Lime Candle	hardness 0.5
+block	neapolitan:lime_chocolate_candle_cake	Chocolate Cake with Lime Candle	hardness 0.5
+block	neapolitan:lime_mint_candle_cake	Mint Cake with Lime Candle	hardness 0.5
+block	neapolitan:lime_strawberry_candle_cake	Strawberry Cake with Lime Candle	hardness 0.5
+block	neapolitan:lime_vanilla_candle_cake	Vanilla Cake with Lime Candle	hardness 0.5
+block	neapolitan:magenta_adzuki_candle_cake	Adzuki Cake with Magenta Candle	hardness 0.5
+block	neapolitan:magenta_banana_candle_cake	Banana Cake with Magenta Candle	hardness 0.5
+block	neapolitan:magenta_chocolate_candle_cake	Chocolate Cake with Magenta Candle	hardness 0.5
+block	neapolitan:magenta_mint_candle_cake	Mint Cake with Magenta Candle	hardness 0.5
+block	neapolitan:magenta_strawberry_candle_cake	Strawberry Cake with Magenta Candle	hardness 0.5
+block	neapolitan:magenta_vanilla_candle_cake	Vanilla Cake with Magenta Candle	hardness 0.5
+block	neapolitan:milk_cauldron	Milk Cauldron	hardness 2
+block	neapolitan:mint	Mint	hardness 0
+block	neapolitan:mint_candle_cake	Mint Cake with Candle	hardness 0.5
+block	neapolitan:mint_milkshake_cauldron	Mint Milkshake Cauldron	hardness 2
+block	neapolitan:orange_adzuki_candle_cake	Adzuki Cake with Orange Candle	hardness 0.5
+block	neapolitan:orange_banana_candle_cake	Banana Cake with Orange Candle	hardness 0.5
+block	neapolitan:orange_chocolate_candle_cake	Chocolate Cake with Orange Candle	hardness 0.5
+block	neapolitan:orange_mint_candle_cake	Mint Cake with Orange Candle	hardness 0.5
+block	neapolitan:orange_strawberry_candle_cake	Strawberry Cake with Orange Candle	hardness 0.5
+block	neapolitan:orange_vanilla_candle_cake	Vanilla Cake with Orange Candle	hardness 0.5
+block	neapolitan:pink_adzuki_candle_cake	Adzuki Cake with Pink Candle	hardness 0.5
+block	neapolitan:pink_banana_candle_cake	Banana Cake with Pink Candle	hardness 0.5
+block	neapolitan:pink_chocolate_candle_cake	Chocolate Cake with Pink Candle	hardness 0.5
+block	neapolitan:pink_mint_candle_cake	Mint Cake with Pink Candle	hardness 0.5
+block	neapolitan:pink_strawberry_candle_cake	Strawberry Cake with Pink Candle	hardness 0.5
+block	neapolitan:pink_vanilla_candle_cake	Vanilla Cake with Pink Candle	hardness 0.5
+block	neapolitan:potted_banana_frond	Potted Banana Frond	hardness 0
+block	neapolitan:potted_mint	Potted Mint	hardness 0
+block	neapolitan:potted_vanilla_vine	Potted Vanilla Vine	hardness 0
+block	neapolitan:purple_adzuki_candle_cake	Adzuki Cake with Purple Candle	hardness 0.5
+block	neapolitan:purple_banana_candle_cake	Banana Cake with Purple Candle	hardness 0.5
+block	neapolitan:purple_chocolate_candle_cake	Chocolate Cake with Purple Candle	hardness 0.5
+block	neapolitan:purple_mint_candle_cake	Mint Cake with Purple Candle	hardness 0.5
+block	neapolitan:purple_strawberry_candle_cake	Strawberry Cake with Purple Candle	hardness 0.5
+block	neapolitan:purple_vanilla_candle_cake	Vanilla Cake with Purple Candle	hardness 0.5
+block	neapolitan:red_adzuki_candle_cake	Adzuki Cake with Red Candle	hardness 0.5
+block	neapolitan:red_banana_candle_cake	Banana Cake with Red Candle	hardness 0.5
+block	neapolitan:red_chocolate_candle_cake	Chocolate Cake with Red Candle	hardness 0.5
+block	neapolitan:red_mint_candle_cake	Mint Cake with Red Candle	hardness 0.5
+block	neapolitan:red_strawberry_candle_cake	Strawberry Cake with Red Candle	hardness 0.5
+block	neapolitan:red_vanilla_candle_cake	Vanilla Cake with Red Candle	hardness 0.5
+block	neapolitan:strawberry_bush	Strawberry Bush	hardness 0
+block	neapolitan:strawberry_candle_cake	Strawberry Cake with Candle	hardness 0.5
+block	neapolitan:strawberry_milkshake_cauldron	Strawberry Milkshake Cauldron	hardness 2
+block	neapolitan:vanilla_candle_cake	Vanilla Cake with Candle	hardness 0.5
+block	neapolitan:vanilla_milkshake_cauldron	Vanilla Milkshake Cauldron	hardness 2
+block	neapolitan:vanilla_vine	Vanilla Vine	hardness 0
+block	neapolitan:vanilla_vine_plant	Vanilla Vine	hardness 0
+block	neapolitan:white_adzuki_candle_cake	Adzuki Cake with White Candle	hardness 0.5
+block	neapolitan:white_banana_candle_cake	Banana Cake with White Candle	hardness 0.5
+block	neapolitan:white_chocolate_candle_cake	Chocolate Cake with White Candle	hardness 0.5
+block	neapolitan:white_mint_candle_cake	Mint Cake with White Candle	hardness 0.5
+block	neapolitan:white_strawberry_candle_cake	Strawberry Cake with White Candle	hardness 0.5
+block	neapolitan:white_vanilla_candle_cake	Vanilla Cake with White Candle	hardness 0.5
+block	neapolitan:yellow_adzuki_candle_cake	Adzuki Cake with Yellow Candle	hardness 0.5
+block	neapolitan:yellow_banana_candle_cake	Banana Cake with Yellow Candle	hardness 0.5
+block	neapolitan:yellow_chocolate_candle_cake	Chocolate Cake with Yellow Candle	hardness 0.5
+block	neapolitan:yellow_mint_candle_cake	Mint Cake with Yellow Candle	hardness 0.5
+block	neapolitan:yellow_strawberry_candle_cake	Strawberry Cake with Yellow Candle	hardness 0.5
+block	neapolitan:yellow_vanilla_candle_cake	Vanilla Cake with Yellow Candle	hardness 0.5
+effect	neapolitan:agility	Agility
+effect	neapolitan:berserking	Berserking
+effect	neapolitan:harmony	Harmony
+effect	neapolitan:slipping	Slipping
+effect	neapolitan:sugar_crash	Sugar Crash
+effect	neapolitan:sugar_rush	Sugar Rush
+effect	neapolitan:vanilla_scent	Vanilla Scent
+entity	neapolitan:chimpanzee	Chimpanzee	creature, health 10, damage 3		loot neapolitan:entities/chimpanzee
+entity	neapolitan:plantain_spider	Plantain Spider	monster, health 8, damage 2		loot neapolitan:entities/plantain_spider
+entity-other	neapolitan:banana_peel	Banana Peel	misc
+entity-other	neapolitan:bananarrow	Bananarrow	misc
+item	neapolitan:adzuki_beans	Adzuki Beans		recipe crafting_shapeless×1 [neapolitan:adzuki_beans_from_adzuki_crate]; mined neapolitan:adzuki_soil, neapolitan:adzuki_sprouts	5: neapolitan:adzuki_crate, neapolitan:magic_beans (+3)
+item	neapolitan:adzuki_bun	Adzuki Bun	nutrition 5, saturation 3	recipe crafting_shapeless×1 [neapolitan:adzuki_bun]	23: ars_unification:crush/oritech/pulverizer/biobasic, barbequesdelight:kebab_sandwich (+21)
+item	neapolitan:adzuki_cake	Adzuki Cake		recipe crafting_shaped×1 [neapolitan:adzuki_cake]	2: ars_unification:crush/oritech/pulverizer/biobasic, not_enough_glyphs:glyph_feed
+item	neapolitan:adzuki_crate	Crate of Adzuki Beans		recipe crafting_shaped×1 [neapolitan:adzuki_crate]; mined neapolitan:adzuki_crate	1: neapolitan:adzuki_beans_from_adzuki_crate
+item	neapolitan:adzuki_curry	Adzuki Curry	nutrition 6, saturation 14.4	recipe crafting_shapeless×1 [neapolitan:adzuki_curry]	2: ars_unification:crush/oritech/pulverizer/biobasic, not_enough_glyphs:glyph_feed
+item	neapolitan:adzuki_ice_cream	Adzuki Ice Cream	nutrition 6, saturation 3.6	recipe crafting_shapeless×1 [neapolitan:adzuki_ice_cream]	5: ars_unification:crush/oritech/pulverizer/biobasic, neapolitan:adzuki_ice_cream_block (+3)
+item	neapolitan:adzuki_ice_cream_block	Adzuki Ice Cream Block		recipe crafting_shaped×1 [neapolitan:adzuki_ice_cream_block]; mined neapolitan:adzuki_ice_cream_block
+item	neapolitan:adzuki_milkshake	Adzuki Milkshake	nutrition 2, saturation 6	recipe crafting_shapeless×1 [neapolitan:adzuki_milkshake]
+item	neapolitan:adzuki_soil	Adzuki Soil
+item	neapolitan:adzuki_stew	Adzuki Stew	nutrition 8, saturation 9.6	recipe crafting_shapeless×1 [neapolitan:adzuki_stew]	2: ars_unification:crush/oritech/pulverizer/biobasic, not_enough_glyphs:glyph_feed
+item	neapolitan:banana	Banana	nutrition 2, saturation 1.2	recipe crafting_shapeless×1 [neapolitan:banana]	14: ars_unification:crush/oritech/pulverizer/biobasic, barbequesdelight:recipes/skewering/raw_vegetable_skewer (+12)
+item	neapolitan:banana_bread	Banana Bread	nutrition 5, saturation 6	recipe crafting_shapeless×1 [neapolitan:banana_bread]	23: ars_unification:crush/oritech/pulverizer/biobasic, barbequesdelight:kebab_sandwich (+21)
+item	neapolitan:banana_bunch	Banana Bunch		mined neapolitan:banana_bundle	1: neapolitan:banana_bundle
+item	neapolitan:banana_bundle	Banana Bundle		recipe crafting_shapeless×1 [neapolitan:banana_bundle]; mined neapolitan:banana_bundle
+item	neapolitan:banana_cake	Banana Cake		recipe crafting_shaped×1 [neapolitan:banana_cake]	2: ars_unification:crush/oritech/pulverizer/biobasic, not_enough_glyphs:glyph_feed
+item	neapolitan:banana_crate	Crate of Bananas		recipe crafting_shaped×1 [neapolitan:banana_crate]; mined neapolitan:banana_crate	1: neapolitan:banana
+item	neapolitan:banana_frond	Banana Frond		mined neapolitan:banana_frond, neapolitan:potted_banana_frond; loot neapolitan:archaeology/banana_plant_common	3: neapolitan:banana_stalk, neapolitan:frond_thatch (+1)
+item	neapolitan:banana_ice_cream	Banana Ice Cream	nutrition 6, saturation 3.6	recipe crafting_shapeless×1 [neapolitan:banana_ice_cream]	5: ars_unification:crush/oritech/pulverizer/biobasic, neapolitan:banana_ice_cream_block (+3)
+item	neapolitan:banana_ice_cream_block	Banana Ice Cream Block		recipe crafting_shaped×1 [neapolitan:banana_ice_cream_block]; mined neapolitan:banana_ice_cream_block
+item	neapolitan:banana_milkshake	Banana Milkshake	nutrition 2, saturation 6	recipe crafting_shapeless×1 [neapolitan:banana_milkshake]
+item	neapolitan:banana_stalk	Banana Stalk		recipe crafting_shapeless×1 [neapolitan:banana_stalk]; mined neapolitan:banana_stalk	2: neapolitan:carved_banana_stalk, neapolitan:primal_armor_trim_smithing_template
+item	neapolitan:bananarrow	Bananarrow		recipe crafting_shapeless×1 [neapolitan:bananarrow]; loot dungeons_arise:chests/abandoned_temple/abandoned_temple_map, dungeons_arise:chests/abandoned_temple/abandoned_temple_top, dungeons_arise:chests/mushroom_house/mushroom_house_treasure (+4)
+item	neapolitan:beanstalk	Beanstalk		mined neapolitan:beanstalk
+item	neapolitan:beanstalk_thorns	Beanstalk Thorns		mined neapolitan:beanstalk_thorns
+item	neapolitan:carved_banana_stalk	Carved Banana Stalk		recipe crafting_shaped×1 [neapolitan:carved_banana_stalk]; mined neapolitan:carved_banana_stalk
+item	neapolitan:chimpanzee_banner_pattern	Banner Pattern		recipe crafting_shapeless×1 [neapolitan:chimpanzee_banner_pattern]
+item	neapolitan:chimpanzee_head	Chimpanzee Head		mined neapolitan:chimpanzee_head; loot neapolitan:archaeology/banana_plant_rare	1: neapolitan:chimpanzee_banner_pattern
+item	neapolitan:chimpanzee_spawn_egg	Chimpanzee Spawn Egg
+item	neapolitan:chiseled_chocolate_bricks	Chiseled Chocolate Bricks		recipe crafting_shaped×1, stonecutting×1 [neapolitan:chiseled_chocolate_bricks (+1)]; mined neapolitan:chiseled_chocolate_bricks
+item	neapolitan:chocolate_bar	Chocolate Bar	nutrition 4, saturation 2.4	recipe crafting_shapeless×2 [neapolitan:chocolate_bar (+1)]; loot minecraft:chests/jungle_temple	12: ars_unification:crush/oritech/pulverizer/biobasic, neapolitan:chocolate_block (+10)
+item	neapolitan:chocolate_block	Chocolate Block		recipe crafting_shaped×1 [neapolitan:chocolate_block]; mined neapolitan:chocolate_block	1: neapolitan:chocolate_bar_from_chocolate_block
+item	neapolitan:chocolate_brick_slab	Chocolate Brick Slab		recipe crafting_shaped×1, stonecutting×1 [neapolitan:chocolate_brick_slab (+1)]; mined neapolitan:chocolate_brick_slab	1: neapolitan:chiseled_chocolate_bricks
+item	neapolitan:chocolate_brick_stairs	Chocolate Brick Stairs		recipe crafting_shaped×1, stonecutting×1 [neapolitan:chocolate_brick_stairs (+1)]; mined neapolitan:chocolate_brick_stairs
+item	neapolitan:chocolate_brick_wall	Chocolate Brick Wall		recipe crafting_shaped×1, stonecutting×1 [neapolitan:chocolate_brick_wall (+1)]; mined neapolitan:chocolate_brick_wall
+item	neapolitan:chocolate_bricks	Chocolate Bricks		recipe crafting_shaped×1 [neapolitan:chocolate_bricks]; mined neapolitan:chocolate_bricks	12: neapolitan:chiseled_chocolate_bricks_from_chocolate_bricks_stonecutting, neapolitan:chocolate_brick_slab (+10)
+item	neapolitan:chocolate_cake	Chocolate Cake		recipe crafting_shaped×1 [neapolitan:chocolate_cake]	2: ars_unification:crush/oritech/pulverizer/biobasic, not_enough_glyphs:glyph_feed
+item	neapolitan:chocolate_ice_cream	Chocolate Ice Cream	nutrition 6, saturation 3.6	recipe crafting_shapeless×1 [neapolitan:chocolate_ice_cream]	5: ars_unification:crush/oritech/pulverizer/biobasic, neapolitan:chocolate_ice_cream_block (+3)
+item	neapolitan:chocolate_ice_cream_block	Chocolate Ice Cream Block		recipe crafting_shaped×1 [neapolitan:chocolate_ice_cream_block]; mined neapolitan:chocolate_ice_cream_block
+item	neapolitan:chocolate_milkshake	Chocolate Milkshake	nutrition 2, saturation 6	recipe crafting_shapeless×1 [neapolitan:chocolate_milkshake]
+item	neapolitan:chocolate_spider_eye	Chocolate Spider Eye	nutrition 2, saturation 1.2	recipe crafting_shapeless×1 [neapolitan:chocolate_spider_eye]; loot minecraft:chests/jungle_temple	3: ars_unification:crush/oritech/pulverizer/biobasic, not_enough_glyphs:glyph_feed (+1)
+item	neapolitan:chocolate_strawberries	Chocolate Strawberries	nutrition 4, saturation 0.8	recipe crafting_shapeless×1 [neapolitan:chocolate_strawberries]	2: ars_unification:crush/oritech/pulverizer/biobasic, not_enough_glyphs:glyph_feed
+item	neapolitan:chocolate_tile_slab	Chocolate Tile Slab		recipe crafting_shaped×1, stonecutting×2 [neapolitan:chocolate_tile_slab (+2)]; mined neapolitan:chocolate_tile_slab
+item	neapolitan:chocolate_tile_stairs	Chocolate Tile Stairs		recipe crafting_shaped×1, stonecutting×2 [neapolitan:chocolate_tile_stairs (+2)]; mined neapolitan:chocolate_tile_stairs
+item	neapolitan:chocolate_tile_wall	Chocolate Tile Wall		recipe crafting_shaped×1, stonecutting×2 [neapolitan:chocolate_tile_wall (+2)]; mined neapolitan:chocolate_tile_wall
+item	neapolitan:chocolate_tiles	Chocolate Tiles		recipe crafting_shaped×1, stonecutting×1 [neapolitan:chocolate_tiles (+1)]; mined neapolitan:chocolate_tiles	6: neapolitan:chocolate_tile_slab, neapolitan:chocolate_tile_slab_from_chocolate_tiles_stonecutting (+4)
+item	neapolitan:cooked_mint_chops	Cooked Mint Chops	nutrition 7, saturation 16.8	recipe campfire_cooking×1, smelting×1, smoking×1 [neapolitan:cooked_mint_chops (+2)]	4: ars_unification:crush/oritech/pulverizer/biobasic, excessive_utilities:culinary_generator (+2)
+item	neapolitan:dried_banana	Dried Banana	nutrition 4, saturation 2.4	recipe campfire_cooking×1, smelting×1, smoking×1 [neapolitan:dried_banana (+2)]; loot neapolitan:archaeology/banana_plant_common	3: ars_unification:crush/oritech/pulverizer/biobasic, neapolitan:adzuki_curry (+1)
+item	neapolitan:dried_vanilla_pod_block	Dried Vanilla Pod Block		recipe crafting_shaped×1 [neapolitan:dried_vanilla_pod_block]; mined neapolitan:dried_vanilla_pod_block	1: neapolitan:dried_vanilla_pods_from_dried_vanilla_pod_block
+item	neapolitan:dried_vanilla_pods	Dried Vanilla Pods	nutrition 1, saturation 0.2	recipe campfire_cooking×1, crafting_shapeless×1, smelting×1, smoking×1 [neapolitan:dried_vanilla_pods (+3)]	13: ars_unification:crush/oritech/pulverizer/biobasic, neapolitan:dried_vanilla_pod_block (+11)
+item	neapolitan:frond_thatch	Frond Thatch		recipe crafting_shaped×1 [neapolitan:frond_thatch]; mined neapolitan:frond_thatch	2: neapolitan:frond_thatch_slab, neapolitan:frond_thatch_stairs
+item	neapolitan:frond_thatch_slab	Frond Thatch Slab		recipe crafting_shaped×1 [neapolitan:frond_thatch_slab]; mined neapolitan:frond_thatch_slab
+item	neapolitan:frond_thatch_stairs	Frond Thatch Stairs		recipe crafting_shaped×1 [neapolitan:frond_thatch_stairs]; mined neapolitan:frond_thatch_stairs
+item	neapolitan:ice_cubes	Ice Cubes	nutrition 0, saturation 0	recipe create:crushing×1 [create:crushing/compat/neapolitan/ice]; mined minecraft:ice; loot minecraft:chests/village/village_snowy_house	17: ars_unification:crush/oritech/pulverizer/biobasic, neapolitan:adzuki_ice_cream (+15)
+item	neapolitan:magic_beans	Magic Beans		recipe crafting_shapeless×1 [neapolitan:magic_beans]; mined neapolitan:magic_beans
+item	neapolitan:milk_bottle	Milk Bottle		recipe crafting_shapeless×1, create:filling×1 [create:filling/compat/neapolitan/milk_bottle (+1)]	148: arsdelight:cooking/source_berry_cupcake, corn_delight:cooking/corn_soup (+146)
+item	neapolitan:mint_basket	Basket of Mint		recipe crafting_shaped×1 [neapolitan:mint_basket]; mined neapolitan:mint_basket	1: neapolitan:mint_leaves
+item	neapolitan:mint_cake	Mint Cake		recipe crafting_shaped×1 [neapolitan:mint_cake]	2: ars_unification:crush/oritech/pulverizer/biobasic, not_enough_glyphs:glyph_feed
+item	neapolitan:mint_candies	Mint Candies	nutrition 3, saturation 3.6	recipe crafting_shapeless×1 [neapolitan:mint_candies]	2: ars_unification:crush/oritech/pulverizer/biobasic, not_enough_glyphs:glyph_feed
+item	neapolitan:mint_chocolate	Mint Chocolate	nutrition 6, saturation 7.2	recipe crafting_shapeless×1 [neapolitan:mint_chocolate]	2: ars_unification:crush/oritech/pulverizer/biobasic, not_enough_glyphs:glyph_feed
+item	neapolitan:mint_chops	Raw Mint Chops	nutrition 3, saturation 3.6	recipe crafting_shapeless×1 [neapolitan:mint_chops]	27: ars_unification:crush/oritech/pulverizer/biobasic, farmersdelight:cooking/cabbage_rolls (+25)
+item	neapolitan:mint_ice_cream	Mint Ice Cream	nutrition 6, saturation 3.6	recipe crafting_shapeless×1 [neapolitan:mint_ice_cream]	5: ars_unification:crush/oritech/pulverizer/biobasic, neapolitan:mint_ice_cream_block (+3)
+item	neapolitan:mint_ice_cream_block	Mint Ice Cream Block		recipe crafting_shaped×1 [neapolitan:mint_ice_cream_block]; mined neapolitan:mint_ice_cream_block
+item	neapolitan:mint_leaves	Mint Leaves	nutrition 2, saturation 1.2	recipe crafting_shapeless×1 [neapolitan:mint_leaves]; mined neapolitan:mint	9: ars_unification:crush/oritech/pulverizer/biobasic, neapolitan:mint_basket (+7)
+item	neapolitan:mint_milkshake	Mint Milkshake	nutrition 2, saturation 6	recipe crafting_shapeless×1 [neapolitan:mint_milkshake]
+item	neapolitan:mint_sprout	Mint Sprout		recipe crafting_shapeless×1 [neapolitan:mint_sprout_from_mint_leaves]; mined neapolitan:mint, neapolitan:potted_mint
+item	neapolitan:music_disc_hullabaloo	Music Disc		loot dungeons_arise:chests/mines_treasure_small, dungeons_arise:chests/mining_system/mining_system_barrels, dungeons_arise:chests/mushroom_mines/mushroom_mines_ores (+4)	6: ars_technica:blank_disc, eternal_starlight:ether_conversion/music_disc (+4)
+item	neapolitan:neapolitan_ice_cream	Neapolitan Ice Cream	nutrition 12, saturation 7.2	recipe crafting_shapeless×2 [neapolitan:neapolitan_ice_cream (+1)]	2: ars_unification:crush/oritech/pulverizer/biobasic, not_enough_glyphs:glyph_feed
+item	neapolitan:plantain_spider_spawn_egg	Plantain Spider Spawn Egg
+item	neapolitan:primal_armor_trim_smithing_template	Smithing Template		recipe crafting_shaped×1 [neapolitan:primal_armor_trim_smithing_template]; loot neapolitan:archaeology/banana_plant_rare	2: neapolitan:primal_armor_trim_smithing_template, neapolitan:primal_armor_trim_smithing_template_smithing_trim
+item	neapolitan:reflection_pottery_sherd	Reflection Pottery Sherd		loot alshanex_familiars:chests/origin_island/sub_tables/brush, neapolitan:archaeology/banana_plant_rare
+item	neapolitan:roasted_adzuki_beans	Roasted Adzuki Beans	nutrition 3, saturation 1.8	recipe campfire_cooking×1, crafting_shapeless×1, smelting×1, smoking×1 [neapolitan:roasted_adzuki_beans (+3)]	9: ars_unification:crush/oritech/pulverizer/biobasic, neapolitan:adzuki_bun (+7)
+item	neapolitan:roasted_adzuki_crate	Crate of Roasted Adzuki Beans		recipe crafting_shaped×1 [neapolitan:roasted_adzuki_crate]; mined neapolitan:roasted_adzuki_crate	1: neapolitan:roasted_adzuki_beans_from_roasted_adzuki_crate
+item	neapolitan:scream_pottery_sherd	Scream Pottery Sherd		loot alshanex_familiars:chests/origin_island/sub_tables/brush, neapolitan:archaeology/banana_plant_rare
+item	neapolitan:snack_pottery_sherd	Snack Pottery Sherd		loot alshanex_familiars:chests/origin_island/sub_tables/brush, neapolitan:archaeology/banana_plant_rare
+item	neapolitan:spider_pottery_sherd	Spider Pottery Sherd		loot alshanex_familiars:chests/origin_island/sub_tables/brush, neapolitan:archaeology/banana_plant_rare
+item	neapolitan:strawberries	Strawberries	nutrition 3, saturation 0.6	recipe crafting_shapeless×1 [neapolitan:strawberries]; mined neapolitan:strawberry_bush; loot minecraft:chests/village/village_plains_house	15: ars_unification:crush/oritech/pulverizer/biobasic, barbequesdelight:recipes/skewering/raw_vegetable_skewer (+13)
+item	neapolitan:strawberry_banana_smoothie	Strawberry Banana Smoothie	nutrition 3, saturation 0.6	recipe crafting_shapeless×1 [neapolitan:strawberry_banana_smoothie]
+item	neapolitan:strawberry_basket	Basket of Strawberries		recipe crafting_shaped×1 [neapolitan:strawberry_basket]; mined neapolitan:strawberry_basket	1: neapolitan:strawberries
+item	neapolitan:strawberry_bean_bonbons	Strawberry Bean Bonbons	nutrition 4, saturation 0.8	recipe crafting_shapeless×1 [neapolitan:strawberry_bean_bonbons]	2: ars_unification:crush/oritech/pulverizer/biobasic, not_enough_glyphs:glyph_feed
+item	neapolitan:strawberry_cake	Strawberry Cake		recipe crafting_shaped×1 [neapolitan:strawberry_cake]	2: ars_unification:crush/oritech/pulverizer/biobasic, not_enough_glyphs:glyph_feed
+item	neapolitan:strawberry_ice_cream	Strawberry Ice Cream	nutrition 6, saturation 3.6	recipe crafting_shapeless×1 [neapolitan:strawberry_ice_cream]	5: ars_unification:crush/oritech/pulverizer/biobasic, neapolitan:strawberry_ice_cream_block (+3)
+item	neapolitan:strawberry_ice_cream_block	Strawberry Ice Cream Block		recipe crafting_shaped×1 [neapolitan:strawberry_ice_cream_block]; mined neapolitan:strawberry_ice_cream_block
+item	neapolitan:strawberry_milkshake	Strawberry Milkshake	nutrition 2, saturation 4.8	recipe crafting_shapeless×1 [neapolitan:strawberry_milkshake]
+item	neapolitan:strawberry_pips	Strawberry Pips		recipe crafting_shapeless×2 [neapolitan:strawberry_pips_from_strawberries (+1)]; mined neapolitan:strawberry_bush	18: alchemistry:dissolver/seeds, ars_nouveau:drygmy_charm (+16)
+item	neapolitan:strawberry_scones	Strawberry Scones	nutrition 5, saturation 1	recipe crafting_shapeless×1 [neapolitan:strawberry_scones]; loot minecraft:chests/village/village_plains_house	2: ars_unification:crush/oritech/pulverizer/biobasic, not_enough_glyphs:glyph_feed
+item	neapolitan:vanilla_cake	Vanilla Cake		recipe crafting_shaped×1 [neapolitan:vanilla_cake]	2: ars_unification:crush/oritech/pulverizer/biobasic, not_enough_glyphs:glyph_feed
+item	neapolitan:vanilla_chocolate_fingers	Vanilla Chocolate Fingers	nutrition 6, saturation 7.2	recipe crafting_shapeless×1 [neapolitan:vanilla_chocolate_fingers]	2: ars_unification:crush/oritech/pulverizer/biobasic, not_enough_glyphs:glyph_feed
+item	neapolitan:vanilla_fudge	Vanilla Fudge	nutrition 3, saturation 1.8	recipe crafting_shapeless×1 [neapolitan:vanilla_fudge]; loot minecraft:chests/village/village_savanna_house	2: ars_unification:crush/oritech/pulverizer/biobasic, not_enough_glyphs:glyph_feed
+item	neapolitan:vanilla_ice_cream	Vanilla Ice Cream	nutrition 6, saturation 3.6	recipe crafting_shapeless×1 [neapolitan:vanilla_ice_cream]	9: ars_unification:crush/oritech/pulverizer/biobasic, neapolitan:neapolitan_ice_cream_from_vanilla_ice_cream (+7)
+item	neapolitan:vanilla_ice_cream_block	Vanilla Ice Cream Block		recipe crafting_shaped×1 [neapolitan:vanilla_ice_cream_block]; mined neapolitan:vanilla_ice_cream_block
+item	neapolitan:vanilla_milkshake	Vanilla Milkshake	nutrition 2, saturation 6	recipe crafting_shapeless×1 [neapolitan:vanilla_milkshake]
+item	neapolitan:vanilla_pod_block	Vanilla Pod Block		recipe crafting_shaped×1 [neapolitan:vanilla_pod_block]; mined neapolitan:vanilla_pod_block	1: neapolitan:vanilla_pods_from_vanilla_pod_block
+item	neapolitan:vanilla_pods	Vanilla Pods		recipe crafting_shapeless×1 [neapolitan:vanilla_pods_from_vanilla_pod_block]; mined neapolitan:potted_vanilla_vine, neapolitan:vanilla_vine; loot minecraft:chests/village/village_savanna_house	4: neapolitan:dried_vanilla_pods, neapolitan:dried_vanilla_pods_from_campfire_cooking (+2)
+item	neapolitan:vanilla_pudding	Vanilla Pudding	nutrition 6, saturation 14.4	recipe crafting_shapeless×1 [neapolitan:vanilla_pudding]	2: ars_unification:crush/oritech/pulverizer/biobasic, not_enough_glyphs:glyph_feed
+item	neapolitan:white_strawberries	White Strawberries	nutrition 5, saturation 1	recipe crafting_shapeless×1 [neapolitan:white_strawberries]; mined neapolitan:strawberry_bush	4: ars_unification:crush/oritech/pulverizer/biobasic, neapolitan:strawberry_pips_from_white_strawberries (+2)
+item	neapolitan:white_strawberry_basket	Basket of White Strawberries		recipe crafting_shaped×1 [neapolitan:white_strawberry_basket]; mined neapolitan:white_strawberry_basket	1: neapolitan:white_strawberries

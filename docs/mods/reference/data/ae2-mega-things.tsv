@@ -1,0 +1,31 @@
+kind	id	name	stats	obtain	used_in
+item	ae2_mega_things:chemical_disk_drive_16k	16k ME Chemical DISK Drive		recipe crafting_shaped×1, crafting_shapeless×1 [ae2_mega_things:chemical_disk_drive_16k (+1)]
+item	ae2_mega_things:chemical_disk_drive_16m	16M MEGA Chemical DISK Drive		recipe crafting_shaped×1, crafting_shapeless×1 [ae2_mega_things:chemical_disk_drive_16m (+1)]
+item	ae2_mega_things:chemical_disk_drive_1k	1k ME Chemical DISK Drive		recipe crafting_shaped×1, crafting_shapeless×1 [ae2_mega_things:chemical_disk_drive_1k (+1)]
+item	ae2_mega_things:chemical_disk_drive_1m	1M MEGA Chemical DISK Drive		recipe crafting_shaped×1, crafting_shapeless×1 [ae2_mega_things:chemical_disk_drive_1m (+1)]
+item	ae2_mega_things:chemical_disk_drive_256k	256k ME Chemical DISK Drive		recipe crafting_shaped×1, crafting_shapeless×1 [ae2_mega_things:chemical_disk_drive_256k (+1)]
+item	ae2_mega_things:chemical_disk_drive_256m	256M MEGA Chemical DISK Drive		recipe crafting_shaped×1, crafting_shapeless×1 [ae2_mega_things:chemical_disk_drive_256m (+1)]
+item	ae2_mega_things:chemical_disk_drive_4k	4k ME Chemical DISK Drive		recipe crafting_shaped×1, crafting_shapeless×1 [ae2_mega_things:chemical_disk_drive_4k (+1)]
+item	ae2_mega_things:chemical_disk_drive_4m	4M MEGA Chemical DISK Drive		recipe crafting_shaped×1, crafting_shapeless×1 [ae2_mega_things:chemical_disk_drive_4m (+1)]
+item	ae2_mega_things:chemical_disk_drive_64k	64k ME Chemical DISK Drive		recipe crafting_shaped×1, crafting_shapeless×1 [ae2_mega_things:chemical_disk_drive_64k (+1)]
+item	ae2_mega_things:chemical_disk_drive_64m	64M MEGA Chemical DISK Drive		recipe crafting_shaped×1, crafting_shapeless×1 [ae2_mega_things:chemical_disk_drive_64m (+1)]
+item	ae2_mega_things:chemical_disk_housing	ME Chemical DISK Housing		recipe crafting_shaped×1 [ae2_mega_things:chemical_disk_housing]	5: ae2_mega_things:chemical_disk_drive_16k_with_housing, ae2_mega_things:chemical_disk_drive_1k_with_housing (+3)
+item	ae2_mega_things:fluid_disk_drive_16k	16k ME Fluid DISK Drive		recipe crafting_shaped×1, crafting_shapeless×1 [ae2_mega_things:fluid_disk_drive_16k (+1)]
+item	ae2_mega_things:fluid_disk_drive_16m	16M MEGA Fluid DISK Drive		recipe crafting_shaped×1, crafting_shapeless×1 [ae2_mega_things:fluid_disk_drive_16m (+1)]
+item	ae2_mega_things:fluid_disk_drive_1k	1k ME Fluid DISK Drive		recipe crafting_shaped×1, crafting_shapeless×1 [ae2_mega_things:fluid_disk_drive_1k (+1)]
+item	ae2_mega_things:fluid_disk_drive_1m	1M MEGA Fluid DISK Drive		recipe crafting_shaped×1, crafting_shapeless×1 [ae2_mega_things:fluid_disk_drive_1m (+1)]
+item	ae2_mega_things:fluid_disk_drive_256k	256k ME Fluid DISK Drive		recipe crafting_shaped×1, crafting_shapeless×1 [ae2_mega_things:fluid_disk_drive_256k (+1)]
+item	ae2_mega_things:fluid_disk_drive_256m	256M MEGA Fluid DISK Drive		recipe crafting_shaped×1, crafting_shapeless×1 [ae2_mega_things:fluid_disk_drive_256m (+1)]
+item	ae2_mega_things:fluid_disk_drive_4k	4k ME Fluid DISK Drive		recipe crafting_shaped×1, crafting_shapeless×1 [ae2_mega_things:fluid_disk_drive_4k (+1)]
+item	ae2_mega_things:fluid_disk_drive_4m	4M MEGA Fluid DISK Drive		recipe crafting_shaped×1, crafting_shapeless×1 [ae2_mega_things:fluid_disk_drive_4m (+1)]
+item	ae2_mega_things:fluid_disk_drive_64k	64k ME Fluid DISK Drive		recipe crafting_shaped×1, crafting_shapeless×1 [ae2_mega_things:fluid_disk_drive_64k (+1)]
+item	ae2_mega_things:fluid_disk_drive_64m	64M MEGA Fluid DISK Drive		recipe crafting_shaped×1, crafting_shapeless×1 [ae2_mega_things:fluid_disk_drive_64m (+1)]
+item	ae2_mega_things:fluid_disk_housing	ME Fluid DISK Housing		recipe crafting_shaped×1 [ae2_mega_things:fluid_disk_housing]	5: ae2_mega_things:fluid_disk_drive_16k_with_housing, ae2_mega_things:fluid_disk_drive_1k_with_housing (+3)
+item	ae2_mega_things:item_disk_drive_16m	16M MEGA Item DISK Drive		recipe crafting_shaped×1, crafting_shapeless×1 [ae2_mega_things:item_disk_drive_16m (+1)]
+item	ae2_mega_things:item_disk_drive_1m	1M MEGA Item DISK Drive		recipe crafting_shaped×1, crafting_shapeless×1 [ae2_mega_things:item_disk_drive_1m (+1)]
+item	ae2_mega_things:item_disk_drive_256m	256M MEGA Item DISK Drive		recipe crafting_shaped×1, crafting_shapeless×1 [ae2_mega_things:item_disk_drive_256m (+1)]
+item	ae2_mega_things:item_disk_drive_4m	4M MEGA Item DISK Drive		recipe crafting_shaped×1, crafting_shapeless×1 [ae2_mega_things:item_disk_drive_4m (+1)]
+item	ae2_mega_things:item_disk_drive_64m	64M MEGA Item DISK Drive		recipe crafting_shaped×1, crafting_shapeless×1 [ae2_mega_things:item_disk_drive_64m (+1)]
+item	ae2_mega_things:mega_chemical_disk_housing	MEGA Chemical DISK Housing		recipe crafting_shaped×1 [ae2_mega_things:mega_chemical_disk_housing]	5: ae2_mega_things:chemical_disk_drive_16m_with_housing, ae2_mega_things:chemical_disk_drive_1m_with_housing (+3)
+item	ae2_mega_things:mega_fluid_disk_housing	MEGA Fluid DISK Housing		recipe crafting_shaped×1 [ae2_mega_things:mega_fluid_disk_housing]	5: ae2_mega_things:fluid_disk_drive_16m_with_housing, ae2_mega_things:fluid_disk_drive_1m_with_housing (+3)
+item	ae2_mega_things:mega_item_disk_housing	MEGA Item DISK Housing		recipe crafting_shaped×1 [ae2_mega_things:mega_item_disk_housing]	5: ae2_mega_things:item_disk_drive_16m_with_housing, ae2_mega_things:item_disk_drive_1m_with_housing (+3)

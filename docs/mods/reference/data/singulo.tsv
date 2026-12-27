@@ -1,0 +1,680 @@
+kind	id	name	stats	obtain	used_in
+block	singulo:arena_hologram	Hologram Floor	hardness -1
+block	singulo:construction_scaffold	Temporary Hologram Scaffold	hardness 0.3
+block	singulo:mixed_collapsar_glass_slab	Stacked Collapsar Glass Slabs	hardness 3
+block	singulo:mixed_glass_slab	Stacked White and Black Glass Slabs	hardness 3
+block	singulo:mixed_panel_glass_slab	Stacked Glass and Panel Slabs	hardness 20
+block	singulo:mixed_panel_slab	Stacked Panel Slabs	hardness 20
+block	singulo:raid_hologram	Hologram Scaffold	hardness 0.3
+block	singulo:rogue_black_hole	Rogue Black Hole	hardness -1
+block	singulo:strangelet	Strangelet	hardness -1
+block	singulo:teacup	Teacup	hardness 0.3
+entity	singulo:axe_android	Axe Android "Alma"	monster, health 42, damage 7, armor 8
+entity	singulo:bit_android	Bit Android "Nox"	monster, health 26, damage 5, armor 3
+entity	singulo:blade_android	Blade Android "Lumina"	monster, health 30, damage 5, armor 4
+entity	singulo:cargo_drone	Cargo Drone	misc, health 20
+entity	singulo:containment_hauler	Containment Hauler	monster, health 340, damage 9, armor 8		loot singulo:entities/containment_hauler
+entity	singulo:echo_sentinel	Echo Sentinel	monster, health 320, damage 8.5, armor 4		loot singulo:entities/echo_sentinel
+entity	singulo:ergosphere_leviathan	Ergosphere Leviathan	monster, health 1024, damage 5, armor 10		loot singulo:entities/ergosphere_leviathan
+entity	singulo:foundry_overseer	Foundry Overseer	monster, health 380, damage 9, armor 8		loot singulo:entities/foundry_overseer
+entity	singulo:gravity_remnant	Gravity Remnant	monster, health 450, damage 10, armor 6		loot singulo:entities/gravity_remnant
+entity	singulo:gunner_android	Gunner Android "Ciel"	monster, health 28, damage 5, armor 4
+entity	singulo:horizon_warden	Horizon Warden	monster, health 1024, damage 16, armor 10
+entity	singulo:hull_repairer	Rogue Hull Repairer	monster, health 360, damage 8, armor 6		loot singulo:entities/hull_repairer
+entity	singulo:katana_android	Katana Android "Rouge"	monster, health 34, damage 5, armor 6
+entity	singulo:last_archivist	The Last Archivist	monster, health 1024, damage 12, armor 8
+entity	singulo:medic_android	Medic Android "Melisse"	monster, health 26, damage 3, armor 4
+entity	singulo:nine_tails	Nine Tails	monster, health 1600, damage 10, armor 14		loot singulo:entities/nine_tails
+entity	singulo:saber_android	Saber Android "Soleil"	monster, health 30, damage 5, armor 4
+entity	singulo:security_drone	Security Drone	monster, health 6, damage 2
+entity	singulo:shift_android	Shift Android "Renard"	monster, health 32, damage 5, armor 5
+entity	singulo:spark_android	Spark Android "Eclair"	monster, health 30, damage 5, armor 5
+entity	singulo:whip_android	Whip Android "Verna"	monster, health 30, damage 5, armor 4
+entity-other	singulo:android_crescent	Crescent Slash	misc
+entity-other	singulo:android_laser	Light Pillar	misc
+entity-other	singulo:black_hole_bomb	entity.singulo.black_hole_bomb	misc
+entity-other	singulo:charge_black_hole	entity.singulo.charge_black_hole	misc
+entity-other	singulo:drop_pod	Drop Pod	misc
+entity-other	singulo:gravity_debris	Gravity Debris	misc
+entity-other	singulo:horizon_bolt	Horizon Bolt	misc
+entity-other	singulo:infalling_block	Infalling Block	misc
+entity-other	singulo:micro_black_hole_entity	entity.singulo.micro_black_hole_entity	misc
+entity-other	singulo:nine_tails_orb	Foxfire	misc
+entity-other	singulo:portable_printer	Portable Android Printer	misc
+entity-other	singulo:warden_singularity	Warden Singularity	misc
+item	singulo:accelerator_controller	Accelerator Controller		recipe crafting_shaped×1 [singulo:crafting/accelerator_controller]; mined singulo:accelerator_controller
+item	singulo:accelerator_focusing_magnet	Focusing Magnet		recipe crafting_shaped×1 [singulo:crafting/accelerator_focusing_magnet]; mined singulo:accelerator_focusing_magnet	2: singulo:crafting/anti_air_laser_tower, singulo:precision_assembler/strange_matter_collector
+item	singulo:accelerator_tube	Accelerator Tube		recipe crafting_shaped×1 [singulo:crafting/accelerator_tube]; mined singulo:accelerator_tube	1: singulo:crafting/accelerator_controller
+item	singulo:advanced_android_workbench	Advanced Android Workbench		recipe singulo:machine×1 [singulo:precision_assembler/advanced_android_workbench]; mined singulo:advanced_android_workbench	1: singulo:precision_assembler/quantum_android_workbench
+item	singulo:advanced_worldline_anchor	Worldline Anchor (Advanced)		recipe singulo:machine×1 [singulo:precision_assembler/advanced_worldline_anchor]; mined singulo:advanced_worldline_anchor
+item	singulo:afterglow_wings	Afterglow Wings	armor +8 chest, armor_toughness +2 chest, epicfight:stamina -2.25 chest, epicfight_poise:poise +32 chest
+item	singulo:android_apron	Apron		recipe crafting_shaped×1 [singulo:crafting/android_apron]
+item	singulo:android_armor_plate	Android Armor Plate	armor +8 chest, armor_toughness +2 chest	recipe singulo:machine×1 [singulo:precision_assembler/android_armor_plate]	1: singulo:precision_assembler/android_armor_plate_2
+item	singulo:android_armor_plate_2	Android Armor Plate Mk2	armor +10 chest, armor_toughness +4 chest, knockback_resistance +0.1 chest, integrated_superheroes:ability_damage +20% chest	recipe singulo:machine×1 [singulo:precision_assembler/android_armor_plate_2]	1: singulo:precision_assembler/android_armor_plate_3
+item	singulo:android_armor_plate_3	Android Armor Plate Mk3	armor +12 chest, armor_toughness +6 chest, knockback_resistance +0.25 chest, integrated_superheroes:ability_damage +30% chest	recipe singulo:machine×1 [singulo:precision_assembler/android_armor_plate_3]
+item	singulo:android_backpack_upgrade	Backpack Upgrade		recipe singulo:machine×1 [singulo:precision_assembler/android_backpack_upgrade]	2: singulo:precision_assembler/android_reinforced_backpack_upgrade, singulo:precision_assembler/probe_station
+item	singulo:android_barrier_glass	Android Barrier Glass		recipe crafting_shaped×1 [singulo:crafting/android_barrier_glass]; mined singulo:android_barrier_glass	7: singulo:crafting/android_barrier_glass_patterned, singulo:crafting/android_barrier_glass_slab (+5)
+item	singulo:android_barrier_glass_patterned	Patterned Android Barrier Glass		recipe crafting_shaped×1 [singulo:crafting/android_barrier_glass_patterned]; mined singulo:android_barrier_glass_patterned	2: singulo:crafting/android_barrier_glass_patterned_stairs, singulo:stonecutting/android_barrier_glass_patterned_stairs
+item	singulo:android_barrier_glass_patterned_stairs	Patterned Android Barrier Glass Stairs		recipe crafting_shaped×1, stonecutting×1 [singulo:crafting/android_barrier_glass_patterned_stairs (+1)]; mined singulo:android_barrier_glass_patterned_stairs
+item	singulo:android_barrier_glass_slab	Android Barrier Glass Slab		recipe crafting_shaped×1, stonecutting×1 [singulo:crafting/android_barrier_glass_slab (+1)]; mined singulo:android_barrier_glass_slab
+item	singulo:android_barrier_glass_stairs	Android Barrier Glass Stairs		recipe crafting_shaped×1, stonecutting×1 [singulo:crafting/android_barrier_glass_stairs (+1)]; mined singulo:android_barrier_glass_stairs
+item	singulo:android_barrier_glass_wall	Android Barrier Glass Wall		recipe crafting_shaped×1, stonecutting×1 [singulo:crafting/android_barrier_glass_wall (+1)]; mined singulo:android_barrier_glass_wall
+item	singulo:android_battery_upgrade	Battery Upgrade		recipe singulo:machine×1 [singulo:precision_assembler/android_battery_upgrade]
+item	singulo:android_beret	Beret		recipe crafting_shaped×1 [singulo:crafting/android_beret]
+item	singulo:android_book	Paperback		recipe crafting_shaped×1 [singulo:crafting/android_book]
+item	singulo:android_bouquet	Bouquet		recipe crafting_shaped×1 [singulo:crafting/android_bouquet]
+item	singulo:android_broom	Broom		recipe crafting_shaped×1 [singulo:crafting/android_broom]
+item	singulo:android_cape	Cape		recipe crafting_shaped×1 [singulo:crafting/android_cape]
+item	singulo:android_capsule	Body Capsule		recipe crafting_shaped×1 [singulo:crafting/android_capsule]; mined singulo:android_capsule
+item	singulo:android_cat_ears	Cat Ear Headband		recipe crafting_shaped×1 [singulo:crafting/android_cat_ears]
+item	singulo:android_cat_tail	Cat Tail		recipe crafting_shaped×1 [singulo:crafting/android_cat_tail]
+item	singulo:android_charger	Android Wireless Charger		recipe singulo:machine×1 [singulo:precision_assembler/android_charger]	2: singulo:precision_assembler/android_charger_2, singulo:precision_assembler/wireless_power_module
+item	singulo:android_charger_2	Android Wireless Charger Mk2		recipe singulo:machine×1 [singulo:precision_assembler/android_charger_2]	1: singulo:precision_assembler/android_charger_3
+item	singulo:android_charger_3	Android Wireless Charger Mk3		recipe singulo:machine×1 [singulo:precision_assembler/android_charger_3]
+item	singulo:android_delivery_port	Android Delivery Port		recipe crafting_shaped×1 [singulo:crafting/android_delivery_port]; mined singulo:android_delivery_port
+item	singulo:android_diamond_brooch	Diamond Brooch		recipe crafting_shaped×1 [singulo:crafting/android_diamond_brooch]
+item	singulo:android_diamond_earrings	Diamond Earrings		recipe crafting_shaped×1 [singulo:crafting/android_diamond_earrings]
+item	singulo:android_diamond_necklace	Diamond Necklace		recipe crafting_shaped×1 [singulo:crafting/android_diamond_necklace]
+item	singulo:android_diamond_tiara	Diamond Tiara		recipe crafting_shaped×1 [singulo:crafting/android_diamond_tiara]
+item	singulo:android_dual_tank_upgrade	Gas & Liquid Upgrade		recipe singulo:machine×1 [singulo:precision_assembler/android_dual_tank_upgrade]
+item	singulo:android_factory_print_unit	Factory Print Unit		recipe singulo:machine×1 [singulo:precision_assembler/android_factory_print_unit]
+item	singulo:android_fairy_wings	Fairy Wings		recipe crafting_shaped×1 [singulo:crafting/android_fairy_wings]
+item	singulo:android_farming_upgrade	Farming Upgrade		recipe singulo:machine×1 [singulo:precision_assembler/android_farming_upgrade]
+item	singulo:android_felling_upgrade	Felling Upgrade		recipe singulo:machine×1 [singulo:precision_assembler/android_felling_upgrade]
+item	singulo:android_fishing_upgrade	Fishing Upgrade		recipe singulo:machine×1 [singulo:precision_assembler/android_fishing_upgrade]
+item	singulo:android_gas_tank_upgrade	Gas Tank Upgrade		recipe singulo:machine×1 [singulo:precision_assembler/android_gas_tank_upgrade]	1: singulo:precision_assembler/android_dual_tank_upgrade
+item	singulo:android_gate_glass	Android Gate Glass		recipe crafting_shaped×1 [singulo:crafting/android_gate_glass]; mined singulo:android_gate_glass	7: singulo:crafting/android_gate_glass_patterned, singulo:crafting/android_gate_glass_slab (+5)
+item	singulo:android_gate_glass_patterned	Patterned Android Gate Glass		recipe crafting_shaped×1 [singulo:crafting/android_gate_glass_patterned]; mined singulo:android_gate_glass_patterned	2: singulo:crafting/android_gate_glass_patterned_stairs, singulo:stonecutting/android_gate_glass_patterned_stairs
+item	singulo:android_gate_glass_patterned_stairs	Patterned Android Gate Glass Stairs		recipe crafting_shaped×1, stonecutting×1 [singulo:crafting/android_gate_glass_patterned_stairs (+1)]; mined singulo:android_gate_glass_patterned_stairs
+item	singulo:android_gate_glass_slab	Android Gate Glass Slab		recipe crafting_shaped×1, stonecutting×1 [singulo:crafting/android_gate_glass_slab (+1)]; mined singulo:android_gate_glass_slab
+item	singulo:android_gate_glass_stairs	Android Gate Glass Stairs		recipe crafting_shaped×1, stonecutting×1 [singulo:crafting/android_gate_glass_stairs (+1)]; mined singulo:android_gate_glass_stairs
+item	singulo:android_gate_glass_wall	Android Gate Glass Wall		recipe crafting_shaped×1, stonecutting×1 [singulo:crafting/android_gate_glass_wall (+1)]; mined singulo:android_gate_glass_wall
+item	singulo:android_glasses	Glasses		recipe crafting_shaped×1 [singulo:crafting/android_glasses]
+item	singulo:android_hair_flower	Hair Flower		recipe crafting_shaped×1 [singulo:crafting/android_hair_flower]
+item	singulo:android_headdress	Headdress		recipe crafting_shaped×1 [singulo:crafting/android_headdress]
+item	singulo:android_kit	Android Kit		recipe singulo:machine×1 [singulo:precision_assembler/android_kit]; loot singulo:chests/lab_supplies, singulo:entities/foundry_overseer, singulo:ruins/android_lab (+1)	3: singulo:precision_assembler/android_factory_print_unit, singulo:precision_assembler/android_production_upgrade (+1)
+item	singulo:android_lantern	Lantern		recipe crafting_shaped×1 [singulo:crafting/android_lantern]
+item	singulo:android_large_backpack_upgrade	Large Backpack Upgrade		recipe singulo:machine×1 [singulo:precision_assembler/android_large_backpack_upgrade]
+item	singulo:android_memory_axe	Compact Crystal Memory (Axe)
+item	singulo:android_memory_bit	Compact Crystal Memory (Bit)			1: singulo_arsenal:bit_drone_module
+item	singulo:android_memory_blade	Compact Crystal Memory (Blade)
+item	singulo:android_memory_gunner	Compact Crystal Memory (Gunner)		recipe singulo:machine×1 [singulo_arsenal:assembly_railgun]	1: singulo_arsenal:assembly_railgun
+item	singulo:android_memory_katana	Compact Crystal Memory (Katana)
+item	singulo:android_memory_medic	Compact Crystal Memory (Medic)
+item	singulo:android_memory_saber	Compact Crystal Memory (Saber)
+item	singulo:android_memory_shift	Compact Crystal Memory (Shift)		loot singulo:ruins/hangar_first
+item	singulo:android_memory_spark	Compact Crystal Memory (Spark)
+item	singulo:android_memory_whip	Compact Crystal Memory (Whip)
+item	singulo:android_mining_upgrade	Mining Upgrade		recipe singulo:machine×1 [singulo:precision_assembler/android_mining_upgrade]	3: singulo:precision_assembler/mining_speed_module, singulo:precision_assembler/open_pit_station (+1)
+item	singulo:android_monocle	Monocle		recipe crafting_shaped×1 [singulo:crafting/android_monocle]
+item	singulo:android_necktie	Necktie		recipe crafting_shaped×1 [singulo:crafting/android_necktie]
+item	singulo:android_ponytail	Hair Extension (Ponytail)		recipe crafting_shaped×1 [singulo:crafting/android_ponytail]
+item	singulo:android_production_upgrade	Production Upgrade		recipe singulo:machine×1 [singulo:precision_assembler/android_production_upgrade]
+item	singulo:android_recipe_rack	Android Recipe Rack		recipe crafting_shaped×1 [singulo:crafting/android_recipe_rack]; mined singulo:android_recipe_rack
+item	singulo:android_reinforced_backpack_upgrade	Reinforced Backpack Upgrade		recipe singulo:machine×1 [singulo:precision_assembler/android_reinforced_backpack_upgrade]	1: singulo:precision_assembler/android_large_backpack_upgrade
+item	singulo:android_repair_kit	Self-Repair Kit		recipe crafting_shaped×1 [singulo:crafting/android_repair_kit]; loot singulo:chests/lab_medical, singulo:chests/lab_quarters, singulo:chests/lab_supplies (+12)
+item	singulo:android_ribbon	Ribbon		recipe crafting_shaped×1 [singulo:crafting/android_ribbon]
+item	singulo:android_scarf	Scarf		recipe crafting_shaped×1 [singulo:crafting/android_scarf]
+item	singulo:android_station	Android Assembly Station		recipe singulo:machine×1 [singulo:precision_assembler/android_station]; mined singulo:android_station
+item	singulo:android_straw_hat	Straw Hat		recipe crafting_shaped×1 [singulo:crafting/android_straw_hat]
+item	singulo:android_supply_port	Android Supply Port		recipe crafting_shaped×1 [singulo:crafting/android_supply_port]; mined singulo:android_supply_port	1: applied_singulo:android_me_interface
+item	singulo:android_tank_upgrade	Tank Upgrade		recipe singulo:machine×1 [singulo:precision_assembler/android_tank_upgrade]	1: singulo:precision_assembler/android_dual_tank_upgrade
+item	singulo:android_teacup	Teacup		recipe singulo:machine×1, smelting×1 [singulo:kiln/android_teacup_from_kiln (+1)]; mined singulo:teacup
+item	singulo:android_transfer_upgrade	Transfer Upgrade		recipe singulo:machine×1 [singulo:precision_assembler/android_transfer_upgrade]
+item	singulo:android_twin_tails	Hair Extension (Twin Tails)		recipe crafting_shaped×1 [singulo:crafting/android_twin_tails]
+item	singulo:android_umbrella	Umbrella		recipe crafting_shaped×1 [singulo:crafting/android_umbrella]
+item	singulo:android_upgrade_bench	Android Memory Upgrade Bench		recipe singulo:machine×1 [singulo:precision_assembler/android_upgrade_bench]; mined singulo:android_upgrade_bench
+item	singulo:android_waist_ribbon	Waist Ribbon		recipe crafting_shaped×1 [singulo:crafting/android_waist_ribbon]
+item	singulo:android_weapon_module	Output Amplifier		recipe singulo:machine×1 [singulo:precision_assembler/android_weapon_module]	7: singulo:precision_assembler/android_weapon_module_2, singulo:precision_assembler/drain_module (+5)
+item	singulo:android_weapon_module_2	Output Amplifier Mk2		recipe singulo:machine×1 [singulo:precision_assembler/android_weapon_module_2]	1: singulo:precision_assembler/android_weapon_module_3
+item	singulo:android_weapon_module_3	Output Amplifier Mk3		recipe singulo:machine×1 [singulo:precision_assembler/android_weapon_module_3]
+item	singulo:android_witch_hat	Witch Hat		recipe crafting_shaped×1 [singulo:crafting/android_witch_hat]
+item	singulo:android_work_console	Android Work Console		recipe singulo:machine×1 [singulo:precision_assembler/android_work_console]; mined singulo:android_work_console
+item	singulo:android_workbench	Android Workbench		recipe crafting_shaped×1 [singulo:crafting/android_workbench]; mined singulo:android_workbench	1: singulo:precision_assembler/advanced_android_workbench
+item	singulo:annunciator_panel	Annunciator Panel		mined singulo:annunciator_panel
+item	singulo:anomaly_emitter	Anomaly Field Emitter		mined singulo:anomaly_emitter
+item	singulo:anomaly_sample	Anomaly Sample		recipe singulo:machine×1 [singulo:singularity_encapsulator/restore_degraded_anomaly_sample]	2: singulo:singularity_encapsulator/primordial_seed, singulo:singularity_encapsulator/singularity_core
+item	singulo:anti_air_laser_tower	Anti-Air Laser Tower		recipe crafting_shaped×1 [singulo:crafting/anti_air_laser_tower]; mined singulo:anti_air_laser_tower
+item	singulo:antigravity_module	Antigravity Module		recipe singulo:machine×1 [singulo:precision_assembler/antigravity_module]
+item	singulo:archive_terminal	Archive Terminal		recipe crafting_shaped×1 [singulo:crafting/archive_terminal]; mined singulo:archive_terminal
+item	singulo:archivist_halo	Archivist's Halo
+item	singulo:area_card	Area Card		recipe crafting_shaped×1 [singulo:crafting/area_card]
+item	singulo:artificial_sky_panel	Artificial Sky Panel		recipe crafting_shaped×1 [singulo:crafting/artificial_sky_panel]; mined singulo:artificial_sky_panel
+item	singulo:artificial_star_core	Artificial Star Core		recipe singulo:machine×1 [singulo:singularity_encapsulator/artificial_star_core]	6: lead_leylines:reality_recompiler_core, lead_leylines:zero_point_purge_pearl (+4)
+item	singulo:assembly_stock_upgrade	Assembly Stock Upgrade		recipe crafting_shaped×1 [singulo:crafting/assembly_stock_upgrade]
+item	singulo:awakening_echo_core	Awakened Echo Core		recipe singulo:machine×1 [singulo:singularity_encapsulator/awakening_echo_core]	1: lead_leylines:fracture_seal_zenith
+item	singulo:awakening_ergosphere_core	Awakened Ergosphere Core		recipe singulo:machine×1 [singulo:singularity_encapsulator/awakening_ergosphere_core]	2: lead_leylines:ark_singularity_engine, lead_leylines:gated_hbm_rocket_assembly
+item	singulo:awakening_foundry_core	Awakened Foundry Core		recipe singulo:machine×1 [singulo:singularity_encapsulator/awakening_foundry_core]
+item	singulo:awakening_fusion_core	Awakened Fusion Core		recipe singulo:machine×1 [singulo:singularity_encapsulator/awakening_fusion_core]
+item	singulo:awakening_gravity_core	Awakened Gravity Core		recipe singulo:machine×1 [singulo:singularity_encapsulator/awakening_gravity_core]
+item	singulo:awakening_record_core	Awakened Record Core		recipe singulo:machine×1 [singulo:singularity_encapsulator/awakening_record_core]
+item	singulo:axe_android_spawn_egg	Axe Android Spawn Egg
+item	singulo:basic_circuit	Basic Circuit		recipe crafting_shaped×1 [singulo:crafting/basic_circuit]; loot singulo:chests/lab_office, singulo:chests/lab_research, singulo:chests/lab_supplies (+7)	88: singulo:archive_terminal/restore_degraded_control_unit, singulo:crafting/accelerator_controller (+86)
+item	singulo:basic_frame	Basic Frame		recipe crafting_shaped×1 [singulo:crafting/basic_frame]	51: singulo:crafting/accelerator_focusing_magnet, singulo:crafting/accelerator_tube (+49)
+item	singulo:battery_fluid_capsule	Battery Fluid Capsule		recipe crafting_shaped×1 [singulo:crafting/battery_fluid_capsule]	1: singulo:crafting/large_battery_fluid_capsule
+item	singulo:battery_packing_crate	Battery Packing Crate		recipe crafting_shaped×1 [singulo:crafting/battery_packing_crate]	1: singulo:crafting/large_battery_packing_crate
+item	singulo:beam_turret	Particle Beam Turret		recipe crafting_shaped×1 [singulo:crafting/beam_turret]; mined singulo:beam_turret
+item	singulo:bismuth_crystal_block	Bismuth Crystal Block		recipe singulo:machine×1 [singulo:kiln/bismuth_crystal_block]; mined singulo:bismuth_crystal_block	1: singulo:crafting/glowing_bismuth_crystal
+item	singulo:bismuth_ingot	Bismuth Ingot		recipe singulo:machine×1 [singulo:catalytic_reactor/copper_ingot_refined]	26: advanced_ae:eaelargeappupgrade, advanced_ae:smallappupgrade (+24)
+item	singulo:bit_android_spawn_egg	Bit Android Spawn Egg
+item	singulo:black_hole_bomb	Black Hole Bomb		recipe singulo:machine×1 [singulo:singularity_encapsulator/black_hole_bomb]	1: singulo:precision_assembler/black_hole_charge
+item	singulo:black_hole_charge	Black Hole Charge		recipe singulo:machine×1 [singulo:precision_assembler/black_hole_charge]; mined singulo:black_hole_charge
+item	singulo:black_reinforced_glass	Black Reinforced Glass		recipe crafting_shaped×1 [singulo:crafting/black_reinforced_glass]; mined singulo:black_reinforced_glass	8: singulo:crafting/black_reinforced_glass_slab, singulo:crafting/black_reinforced_glass_stairs (+6)
+item	singulo:black_reinforced_glass_slab	Black Reinforced Glass Slab		recipe crafting_shaped×1, stonecutting×1 [singulo:crafting/black_reinforced_glass_slab (+1)]; mined singulo:black_reinforced_glass_slab, singulo:mixed_collapsar_glass_slab (+2)
+item	singulo:black_reinforced_glass_stairs	Black Reinforced Glass Stairs		recipe crafting_shaped×1, stonecutting×1 [singulo:crafting/black_reinforced_glass_stairs (+1)]; mined singulo:black_reinforced_glass_stairs
+item	singulo:black_reinforced_glass_wall	Black Reinforced Glass Wall		recipe crafting_shaped×1, stonecutting×1 [singulo:crafting/black_reinforced_glass_wall (+1)]; mined singulo:black_reinforced_glass_wall
+item	singulo:black_reinforced_light_panel	Glowing Black Reinforced Panel		recipe crafting_shaped×1 [singulo:crafting/black_reinforced_light_panel]; mined singulo:black_reinforced_light_panel
+item	singulo:black_reinforced_panel	Black Reinforced Panel		recipe crafting_shaped×1 [singulo:crafting/black_reinforced_panel]; mined singulo:black_reinforced_panel	9: singulo:crafting/black_reinforced_light_panel, singulo:crafting/black_reinforced_panel_slab (+7)
+item	singulo:black_reinforced_panel_slab	Black Reinforced Panel Slab		recipe crafting_shaped×1, stonecutting×1 [singulo:crafting/black_reinforced_panel_slab (+1)]; mined singulo:black_reinforced_panel_slab, singulo:mixed_panel_glass_slab (+1)
+item	singulo:black_reinforced_panel_stairs	Black Reinforced Panel Stairs		recipe crafting_shaped×1, stonecutting×1 [singulo:crafting/black_reinforced_panel_stairs (+1)]; mined singulo:black_reinforced_panel_stairs
+item	singulo:black_reinforced_panel_wall	Black Reinforced Panel Wall		recipe crafting_shaped×1, stonecutting×1 [singulo:crafting/black_reinforced_panel_wall (+1)]; mined singulo:black_reinforced_panel_wall
+item	singulo:black_star_glass	Starred Black Reinforced Glass		recipe crafting_shaped×1 [singulo:crafting/black_star_glass]; mined singulo:black_star_glass
+item	singulo:blade_android_spawn_egg	Blade Android Spawn Egg
+item	singulo:blank_data_card	Blank Data Card		recipe crafting_shaped×1 [singulo:crafting/blank_data_card]	5: singulo:archive_terminal/data_card_culture_data, singulo:archive_terminal/data_card_observation_log (+3)
+item	singulo:blueprint_lab_building	Laboratory Material Blueprint		loot singulo:chests/lab_research, singulo:chests/lab_supplies	6: singulo:crafting/lab_frame, singulo:crafting/lab_glass (+4)
+item	singulo:blueprint_lab_furniture	Laboratory Furnishing Blueprint		loot singulo:chests/lab_kitchen, singulo:chests/lab_office, singulo:chests/lab_quarters	7: singulo:crafting/android_capsule, singulo:crafting/coffee_maker (+5)
+item	singulo:blueprint_lighting	Lighting Blueprint		loot singulo:chests/lab_supplies, singulo:ruins/culture_facility, singulo:ruins/observation_post	9: singulo:crafting/emergency_light, singulo:crafting/facility_light (+7)
+item	singulo:blueprint_pristine_ruin	Pristine Ruin Material Blueprint		loot singulo:ruins/culture_facility, singulo:ruins/final_lab, singulo:ruins/research_building	3: singulo:crafting/pristine_ruin_panel, singulo:crafting/pristine_ruin_pillar (+1)
+item	singulo:blueprint_rayleigh	Rayleigh Sky Panel Blueprint		loot singulo:chests/lab_research, singulo:chests/lab_test_hut	1: singulo:crafting/rayleigh_panel
+item	singulo:blueprint_ruin_glass	Ruin Glass Blueprint		loot singulo:ruins/culture_facility, singulo:ruins/final_lab, singulo:ruins/research_building	3: singulo:crafting/broken_ruin_glass, singulo:crafting/intact_ruin_glass (+1)
+item	singulo:blueprint_ruin_panels	Ruin Panel Blueprint		loot singulo:ruins/observation_post, singulo:ruins/research_building	7: singulo:crafting/cracked_ruin_panel, singulo:crafting/mossy_ruin_panel (+5)
+item	singulo:blueprint_table	Blueprint Table		recipe singulo:machine×1 [singulo:precision_assembler/blueprint_table]; mined singulo:blueprint_table
+item	singulo:bose_condensate_catalyst	BE Condensate Catalyst		recipe singulo:machine×2 [singulo:catalytic_reactor/bose_condensate_catalyst_recycled (+1)]	32: singulo:precision_assembler/casimir_cavity_controller, singulo:precision_assembler/casimir_cavity_frame (+30)
+item	singulo:broken_ruin_glass	Broken Ruin Glass		recipe crafting_shaped×1 [singulo:crafting/broken_ruin_glass]; mined singulo:broken_ruin_glass
+item	singulo:builder_wand	Builder's Wand
+item	singulo:bulkhead	Bulkhead
+item	singulo:camera_controller	Camera Controller		recipe crafting_shaped×1 [singulo:crafting/camera_controller]; mined singulo:camera_controller	2: singulo:crafting/sky_panel_controller, singulo:crafting/surveillance_server
+item	singulo:camera_monitor	Camera Monitor		recipe crafting_shaped×1 [singulo:crafting/camera_monitor]; mined singulo:camera_monitor	3: singulo:crafting/camera_controller, singulo:crafting/portable_monitor (+1)
+item	singulo:camera_repeater	Camera Repeater		recipe crafting_shaped×1 [singulo:crafting/camera_repeater]; mined singulo:camera_repeater
+item	singulo:canned_soda	Canned Soda	nutrition 2, saturation 0.8	loot singulo:chests/lab_kitchen
+item	singulo:capacity_upgrade_1	Capacity Upgrade Mk1		recipe crafting_shaped×1 [singulo:crafting/capacity_upgrade_1]	1: singulo:precision_assembler/capacity_upgrade_2
+item	singulo:capacity_upgrade_2	Capacity Upgrade Mk2		recipe singulo:machine×1 [singulo:precision_assembler/capacity_upgrade_2]	1: singulo:precision_assembler/capacity_upgrade_3
+item	singulo:capacity_upgrade_3	Capacity Upgrade Mk3		recipe singulo:machine×1 [singulo:precision_assembler/capacity_upgrade_3]
+item	singulo:carbon_dust	Carbon Dust		recipe singulo:machine×1 [singulo:compressor/carbon_dust]	1: singulo:particle_accelerator/gold_ingot_from_bismuth
+item	singulo:casimir_cavity_controller	C-Cavity Controller		recipe singulo:machine×1 [singulo:precision_assembler/casimir_cavity_controller]; mined singulo:casimir_cavity_controller
+item	singulo:casimir_cavity_frame	C-Cavity Frame		recipe singulo:machine×2 [singulo:precision_assembler/casimir_cavity_frame (+1)]; mined singulo:casimir_cavity_frame	7: singulo:precision_assembler/casimir_cavity_controller, singulo:precision_assembler/casimir_cavity_mirror_plate (+5)
+item	singulo:casimir_cavity_mirror_plate	Mirror Plate		recipe singulo:machine×2 [singulo:precision_assembler/casimir_cavity_mirror_plate (+1)]; mined singulo:casimir_cavity_mirror_plate	1: singulo_arsenal:casimir_blade
+item	singulo:casimir_cavity_pump	C-Cavity Vacuum Pump		recipe singulo:machine×1 [singulo:precision_assembler/casimir_cavity_pump]; mined singulo:casimir_cavity_pump
+item	singulo:casimir_cavity_shield	C-Cavity Magnetic Shield		recipe singulo:machine×1 [singulo:precision_assembler/casimir_cavity_shield]; mined singulo:casimir_cavity_shield
+item	singulo:casimir_cavity_wall	C-Cavity Vessel Wall		recipe singulo:machine×1 [singulo:precision_assembler/casimir_cavity_wall]; mined singulo:casimir_cavity_wall
+item	singulo:casimir_cavity_window	C-Cavity Window		recipe singulo:machine×1 [singulo:precision_assembler/casimir_cavity_window]; mined singulo:casimir_cavity_window
+item	singulo:catalyst_stabilizer	Catalyst Stabilizer		loot singulo:sealed/tier_3
+item	singulo:catalytic_reactor	Catalytic Reactor		recipe crafting_shaped×1 [singulo:crafting/catalytic_reactor]; mined singulo:catalytic_reactor
+item	singulo:ceramic_substrate	Ceramic Substrate		recipe singulo:machine×1 [singulo:kiln/ceramic_substrate]	30: singulo:archive_terminal/restore_degraded_control_unit, singulo:archive_terminal/restore_observation_log (+28)
+item	singulo:chemical_sample	item.singulo.chemical_sample
+item	singulo:coffee	Coffee	nutrition 1, saturation 0.4	loot singulo:chests/lab_kitchen
+item	singulo:coffee_maker	Coffee Maker		recipe crafting_shaped×1 [singulo:crafting/coffee_maker]; mined singulo:coffee_maker
+item	singulo:cold_atom_trap	Cold Atom Trap		recipe singulo:machine×1 [singulo:laser_cooler/restore_degraded_cold_atom_trap]	1: singulo:laser_cooler/cold_atoms
+item	singulo:cold_atoms	Cold Atoms		recipe singulo:machine×1 [singulo:laser_cooler/cold_atoms]; loot singulo:sealed/tier_2	6: singulo:entanglement_synthesizer/phase_sync_plate, singulo:laser_cooler/bose_condensate_catalyst (+4)
+item	singulo:collapsar_android_kit	Collapsar Android Kit		recipe singulo:machine×1 [singulo:precision_assembler/collapsar_android_kit]
+item	singulo:collapsar_billet	Collapsar Billet		recipe singulo:machine×1 [singulo:singularity_encapsulator/collapsar_billet]	2: singulo:accretion_jet_forge/collapsar_ingot, singulo:tidal_spindle/tidal_filament
+item	singulo:collapsar_ingot	Collapsar Ingot		recipe singulo:machine×1 [singulo:accretion_jet_forge/collapsar_ingot]	29: advanced_ae:eaelargeappupgrade, advanced_ae:smallappupgrade (+27)
+item	singulo:collapsar_lining	Collapsar Lining		recipe crafting_shaped×1 [singulo:crafting/collapsar_lining]; mined singulo:collapsar_lining	2: singulo:precision_assembler/android_armor_plate_3, singulo:precision_assembler/collapsar_android_kit
+item	singulo:collapsar_parallel_cassette	Collapsar Parallel Cassette		recipe singulo:machine×1 [singulo:precision_assembler/collapsar_parallel_cassette]
+item	singulo:collapsar_reinforced_glass	Collapsar Reinforced Glass		recipe crafting_shaped×1 [singulo:crafting/collapsar_reinforced_glass]; mined singulo:collapsar_reinforced_glass	7: singulo:crafting/collapsar_reinforced_glass_slab, singulo:crafting/collapsar_reinforced_glass_stairs (+5)
+item	singulo:collapsar_reinforced_glass_slab	Collapsar Reinforced Glass Slab		recipe crafting_shaped×1, stonecutting×1 [singulo:crafting/collapsar_reinforced_glass_slab (+1)]; mined singulo:collapsar_reinforced_glass_slab, singulo:mixed_collapsar_glass_slab (+1)
+item	singulo:collapsar_reinforced_glass_stairs	Collapsar Reinforced Glass Stairs		recipe crafting_shaped×1, stonecutting×1 [singulo:crafting/collapsar_reinforced_glass_stairs (+1)]; mined singulo:collapsar_reinforced_glass_stairs
+item	singulo:collapsar_reinforced_glass_wall	Collapsar Reinforced Glass Wall		recipe crafting_shaped×1, stonecutting×1 [singulo:crafting/collapsar_reinforced_glass_wall (+1)]; mined singulo:collapsar_reinforced_glass_wall
+item	singulo:collapsar_reinforced_light_panel	Glowing Collapsar Reinforced Panel		recipe crafting_shaped×1 [singulo:crafting/collapsar_reinforced_light_panel]; mined singulo:collapsar_reinforced_light_panel
+item	singulo:collapsar_reinforced_panel	Collapsar Reinforced Panel		recipe crafting_shaped×1 [singulo:crafting/collapsar_reinforced_panel]; mined singulo:collapsar_reinforced_panel	7: singulo:crafting/collapsar_reinforced_light_panel, singulo:crafting/collapsar_reinforced_panel_slab (+5)
+item	singulo:collapsar_reinforced_panel_slab	Collapsar Reinforced Panel Slab		recipe crafting_shaped×1, stonecutting×1 [singulo:crafting/collapsar_reinforced_panel_slab (+1)]; mined singulo:collapsar_reinforced_panel_slab, singulo:mixed_panel_glass_slab (+1)
+item	singulo:collapsar_reinforced_panel_stairs	Collapsar Reinforced Panel Stairs		recipe crafting_shaped×1, stonecutting×1 [singulo:crafting/collapsar_reinforced_panel_stairs (+1)]; mined singulo:collapsar_reinforced_panel_stairs
+item	singulo:collapsar_reinforced_panel_wall	Collapsar Reinforced Panel Wall		recipe crafting_shaped×1, stonecutting×1 [singulo:crafting/collapsar_reinforced_panel_wall (+1)]; mined singulo:collapsar_reinforced_panel_wall
+item	singulo:collapsar_star_glass	Starred Collapsar Reinforced Glass		recipe crafting_shaped×1 [singulo:crafting/collapsar_star_glass]; mined singulo:collapsar_star_glass
+item	singulo:compressed_block_1	Compressed Block Lv1		recipe singulo:machine×1 [singulo:compressor/compressed_block_1]; mined singulo:compressed_block_1	2: singulo:compressor/compressed_block_2, singulo:compressor/compressed_block_2_mixed
+item	singulo:compressed_block_2	Compressed Block Lv2		recipe singulo:machine×2 [singulo:compressor/compressed_block_2 (+1)]; mined singulo:compressed_block_2; loot singulo:sealed/tier_3	2: singulo:compressor/compressed_block_3, singulo:degenerate_compactor/degenerate_precursor
+item	singulo:compressed_block_3	Compressed Block Lv3		recipe singulo:machine×1 [singulo:compressor/compressed_block_3]; mined singulo:compressed_block_3	1: singulo:degenerate_compactor/degenerate_matter_shell
+item	singulo:compressed_metal_block_1	Compressed Metal Block Lv1		recipe singulo:machine×1 [singulo:compressor/compressed_metal_block_1]; mined singulo:compressed_metal_block_1	2: singulo:compressor/compressed_metal_block_2, singulo:precision_assembler/mass_pellet_module
+item	singulo:compressed_metal_block_2	Compressed Metal Block Lv2		recipe singulo:machine×1 [singulo:compressor/compressed_metal_block_2]; mined singulo:compressed_metal_block_2	3: singulo:degenerate_compactor/degenerate_matter_shell, singulo:degenerate_compactor/degenerate_matter_shell_from_strange_matter (+1)
+item	singulo:compressor	Compressor		recipe crafting_shaped×1 [singulo:crafting/compressor]; mined singulo:compressor	1: singulo:precision_assembler/mass_pellet_module
+item	singulo:confinement_ring	Magnetic Confinement Ring		recipe singulo:machine×1 [singulo:precision_assembler/confinement_ring]	10: singulo:crafting/jet_forge_core, singulo:precision_assembler/black_hole_charge (+8)
+item	singulo:construction_blueprint	Blank Blueprint		recipe crafting_shaped×1 [singulo:crafting/construction_blueprint]
+item	singulo:construction_scanner	Construction Scanner		recipe singulo:machine×1 [singulo:precision_assembler/construction_scanner]; mined singulo:construction_scanner
+item	singulo:construction_station	Construction Station		recipe singulo:machine×1 [singulo:precision_assembler/construction_station]; mined singulo:construction_station
+item	singulo:control_cabinet	Control Cabinet		mined singulo:control_cabinet
+item	singulo:control_unit	Control Unit		recipe singulo:machine×1 [singulo:archive_terminal/restore_degraded_control_unit]	1: singulo:cryogenic_cooling_tower/superconducting_coil
+item	singulo:coolant_cartridge	Coolant Cartridge		recipe singulo:machine×1 [singulo:cryogenic_cooling_tower/coolant_cartridge]	8: singulo:crafting/smes_module, singulo:crafting/smes_module_from_cell (+6)
+item	singulo:coolant_cladding	Coolant Cladding		mined singulo:coolant_cladding
+item	singulo:cooling_tower_base	Cooling Tower Base		recipe crafting_shaped×1 [singulo:crafting/cooling_tower_base]; mined singulo:cooling_tower_base	9: singulo:crafting/cooling_tower_casing, singulo:crafting/cooling_tower_controller (+7)
+item	singulo:cooling_tower_casing	Cooling Tower Casing		recipe crafting_shaped×1 [singulo:crafting/cooling_tower_casing]; mined singulo:cooling_tower_casing
+item	singulo:cooling_tower_controller	Cooling Tower Controller		recipe crafting_shaped×1 [singulo:crafting/cooling_tower_controller]; mined singulo:cooling_tower_controller
+item	singulo:cooling_tower_coolant_band	Cooling Tower Coolant Band		recipe crafting_shaped×2 [singulo:crafting/cooling_tower_coolant_band (+1)]; mined singulo:cooling_tower_coolant_band
+item	singulo:cooling_tower_glass	Cooling Tower Glass		recipe crafting_shaped×1 [singulo:crafting/cooling_tower_glass]; mined singulo:cooling_tower_glass
+item	singulo:cooling_tower_grate	Cooling Tower Vent Grate		recipe crafting_shaped×1 [singulo:crafting/cooling_tower_grate]; mined singulo:cooling_tower_grate
+item	singulo:cooling_tower_heat_exchange_core	Heat Exchange Core		recipe crafting_shaped×2 [singulo:crafting/cooling_tower_heat_exchange_core (+1)]; mined singulo:cooling_tower_heat_exchange_core	7: singulo:crafting/cooling_tower_controller, singulo:crafting/cryogenic_turbine (+5)
+item	singulo:cooling_tower_rim	Cooling Tower Rim		recipe crafting_shaped×1 [singulo:crafting/cooling_tower_rim]; mined singulo:cooling_tower_rim
+item	singulo:copper_wire	Copper Wire		recipe crafting_shaped×1 [singulo:crafting/copper_wire]; mined singulo:copper_wire	9: singulo:crafting/camera_controller, singulo:crafting/camera_repeater (+7)
+item	singulo:cosmic_frame	Gravitational Confinement Frame		recipe crafting_shaped×1 [singulo:crafting/cosmic_frame]; mined singulo:cosmic_frame	7: singulo:crafting/pasta_conductor, singulo:crafting/suspension_crown (+5)
+item	singulo:cosmic_muon_collector	Cosmic Muon Collector		recipe crafting_shaped×1 [singulo:crafting/cosmic_muon_collector]; mined singulo:cosmic_muon_collector
+item	singulo:cover_frame	Cover Frame		recipe crafting_shaped×1 [singulo:crafting/cover_frame]; mined singulo:cover_frame
+item	singulo:cracked_ruin_panel	Cracked Ruin Panel		recipe crafting_shaped×1 [singulo:crafting/cracked_ruin_panel]; mined singulo:cracked_ruin_panel	6: singulo:crafting/cracked_ruin_panel_slab, singulo:crafting/cracked_ruin_panel_stairs (+4)
+item	singulo:cracked_ruin_panel_slab	Cracked Ruin Panel Slab		recipe crafting_shaped×1, stonecutting×1 [singulo:crafting/cracked_ruin_panel_slab (+1)]; mined singulo:cracked_ruin_panel_slab
+item	singulo:cracked_ruin_panel_stairs	Cracked Ruin Panel Stairs		recipe crafting_shaped×1, stonecutting×1 [singulo:crafting/cracked_ruin_panel_stairs (+1)]; mined singulo:cracked_ruin_panel_stairs
+item	singulo:cracked_ruin_panel_wall	Cracked Ruin Panel Wall		recipe crafting_shaped×1, stonecutting×1 [singulo:crafting/cracked_ruin_panel_wall (+1)]; mined singulo:cracked_ruin_panel_wall
+item	singulo:creative_catalyst	Infinite Catalyst
+item	singulo:creative_energy_source	Creative Energy Source		mined singulo:creative_energy_source
+item	singulo:creative_fluid_trash	Creative Fluid Trash Can
+item	singulo:cryogenic_turbine	Cryogenic Turbine		recipe crafting_shaped×1 [singulo:crafting/cryogenic_turbine]; mined singulo:cryogenic_turbine
+item	singulo:crystal_memory	Crystal Memory		loot singulo:chests/lab_office, singulo:chests/lab_quarters, singulo:chests/lab_research (+17)	3: singulo:archive_terminal/decoded_record, singulo:crafting/lure_catalyst_4 (+1)
+item	singulo:culture_data	Culture Data		recipe singulo:machine×1 [singulo:archive_terminal/restore_culture_data]; loot singulo:raid/stage_4, singulo:raid/threat_4, singulo:ruins/culture_facility	2: singulo:archive_terminal/data_card_culture_data, singulo:archive_terminal/restore_culture_data
+item	singulo:data_card_culture_data	Data Card (Culture Data)		recipe singulo:machine×1 [singulo:archive_terminal/data_card_culture_data]	4: singulo:casimir_cavity/exotic_matter, singulo:crafting/lure_catalyst_4 (+2)
+item	singulo:data_card_observation_log	Data Card (Observation Log)		recipe singulo:machine×1 [singulo:archive_terminal/data_card_observation_log]	4: singulo:catalytic_reactor/muon_catalyst, singulo:crafting/lure_catalyst_2 (+2)
+item	singulo:data_card_quantum_fragment	Data Card (Quantum Data Fragment)		recipe singulo:machine×1 [singulo:archive_terminal/data_card_quantum_fragment]	4: singulo:crafting/lure_catalyst_3, singulo:entanglement_synthesizer/entangled_element (+2)
+item	singulo:decoded_record	Decoded Record		recipe singulo:machine×1 [singulo:archive_terminal/decoded_record]
+item	singulo:deep_sea_collector	Deep-Sea Pressure Collector		recipe singulo:machine×1 [singulo:precision_assembler/deep_sea_collector]; mined singulo:deep_sea_collector
+item	singulo:degenerate_compactor_anvil	Degenerate Compactor Anvil		recipe singulo:machine×1 [singulo:precision_assembler/degenerate_compactor_anvil]; mined singulo:degenerate_compactor_anvil
+item	singulo:degenerate_compactor_controller	Degenerate Compactor Controller		recipe singulo:machine×1 [singulo:precision_assembler/degenerate_compactor_controller]; mined singulo:degenerate_compactor_controller
+item	singulo:degenerate_compactor_frame	Degenerate Compactor Frame		recipe singulo:machine×2 [singulo:precision_assembler/degenerate_compactor_frame (+1)]; mined singulo:degenerate_compactor_frame	6: singulo:precision_assembler/degenerate_compactor_anvil, singulo:precision_assembler/degenerate_compactor_controller (+4)
+item	singulo:degenerate_compactor_plate	Degenerate Compactor Armor Plate		recipe singulo:machine×1 [singulo:precision_assembler/degenerate_compactor_plate]; mined singulo:degenerate_compactor_plate
+item	singulo:degenerate_compactor_ram	Degenerate Compactor Ram		recipe singulo:machine×1 [singulo:precision_assembler/degenerate_compactor_ram]; mined singulo:degenerate_compactor_ram
+item	singulo:degenerate_compactor_vent	Degenerate Compactor Cooling Vent		recipe singulo:machine×1 [singulo:precision_assembler/degenerate_compactor_vent]; mined singulo:degenerate_compactor_vent
+item	singulo:degenerate_compactor_window	Degenerate Compactor Window		recipe singulo:machine×1 [singulo:precision_assembler/degenerate_compactor_window]; mined singulo:degenerate_compactor_window
+item	singulo:degenerate_furnace_controller	Degenerate Furnace Controller		recipe singulo:machine×1 [singulo:precision_assembler/degenerate_furnace_controller]; mined singulo:degenerate_furnace_controller
+item	singulo:degenerate_furnace_fin	Degenerate Furnace Radiator Fin		recipe singulo:machine×1 [singulo:precision_assembler/degenerate_furnace_fin]; mined singulo:degenerate_furnace_fin
+item	singulo:degenerate_furnace_frame	Degenerate Furnace Frame		recipe singulo:machine×2 [singulo:precision_assembler/degenerate_furnace_frame (+1)]; mined singulo:degenerate_furnace_frame	6: singulo:precision_assembler/degenerate_furnace_controller, singulo:precision_assembler/degenerate_furnace_fin (+4)
+item	singulo:degenerate_furnace_piston	Degenerate Furnace Piston		recipe singulo:machine×1 [singulo:precision_assembler/degenerate_furnace_piston]; mined singulo:degenerate_furnace_piston
+item	singulo:degenerate_furnace_shell	Degenerate Furnace Shell		recipe singulo:machine×1 [singulo:precision_assembler/degenerate_furnace_shell]; mined singulo:degenerate_furnace_shell
+item	singulo:degenerate_furnace_tube	Degenerate Furnace Heat Exchange Tube		recipe singulo:machine×1 [singulo:precision_assembler/degenerate_furnace_tube]; mined singulo:degenerate_furnace_tube
+item	singulo:degenerate_furnace_window	Degenerate Furnace Window		recipe singulo:machine×1 [singulo:precision_assembler/degenerate_furnace_window]; mined singulo:degenerate_furnace_window
+item	singulo:degenerate_matter_shell	Degenerate Matter Shell		recipe singulo:machine×2 [singulo:degenerate_compactor/degenerate_matter_shell (+1)]; loot singulo:sealed/tier_3	15: singulo:accretion_jet_forge/nuclear_pasta, singulo:crafting/pasta_accumulator (+13)
+item	singulo:degenerate_nucleus	Degenerate Nucleus		recipe singulo:machine×1 [singulo:precision_assembler/degenerate_nucleus_reconstructed]; loot singulo:entities/gravity_remnant	7: lead_leylines:gated_jdt_paradox, singulo:precision_assembler/android_armor_plate_3 (+5)
+item	singulo:degenerate_precursor	Degenerate Precursor		recipe singulo:machine×1 [singulo:degenerate_compactor/degenerate_precursor]	3: singulo:degenerate_compactor/degenerate_matter_shell, singulo:precision_assembler/degenerate_nucleus_reconstructed (+1)
+item	singulo:degraded_anomaly_sample	Degraded Anomaly Sample		loot singulo:raid/stage_5, singulo:raid/stellar, singulo:raid/threat_5 (+1)	1: singulo:singularity_encapsulator/restore_degraded_anomaly_sample
+item	singulo:degraded_cold_atom_trap	Degraded Cold Atom Trap		loot singulo:raid/stage_3, singulo:raid/stage_4, singulo:raid/threat_3 (+2)	1: singulo:laser_cooler/restore_degraded_cold_atom_trap
+item	singulo:degraded_control_unit	Degraded Control Unit		loot singulo:raid/stage_2, singulo:raid/stage_3, singulo:raid/threat_2 (+2)	1: singulo:archive_terminal/restore_degraded_control_unit
+item	singulo:degraded_time_crystal_seed	Degraded Time Crystal Seed		loot singulo:raid/stage_4, singulo:raid/stage_5, singulo:raid/stellar (+3)	1: singulo:time_crystal_incubator/restore_degraded_time_crystal_seed
+item	singulo:desk_monitor	Desk Monitor		recipe crafting_shaped×1 [singulo:crafting/desk_monitor]; mined singulo:desk_monitor	3: applied_singulo:android_order_monitor, singulo:crafting/observatory_core (+1)
+item	singulo:dial_panel	Analog Meter Panel		mined singulo:dial_panel
+item	singulo:dimensional_pocket	Dimensional Pocket		loot singulo:sealed/tier_4
+item	singulo:discard_filter_module	Discard Filter Module		recipe singulo:machine×1 [singulo:precision_assembler/discard_filter_module]	1: singulo:precision_assembler/mass_pellet_module
+item	singulo:dormant_singularity_seed	Dormant Singularity Seed		loot singulo:ruins/final_lab_first	1: singulo:singularity_encapsulator/singularity_seed
+item	singulo:drag_brake	Drag Brake		mined singulo:drag_brake
+item	singulo:drain_module	Drain Module		recipe singulo:machine×1 [singulo:precision_assembler/drain_module]
+item	singulo:drone_kit	Drone Kit		recipe singulo:machine×1 [singulo:precision_assembler/drone_kit]
+item	singulo:drone_memory	Drone Crystal Memory
+item	singulo:drone_memory_gravity	Drone Crystal Memory (Anti-Gravity)
+item	singulo:drone_memory_jet	Drone Crystal Memory (Jet)
+item	singulo:drone_phase_upgrade	Phase Shift Upgrade		recipe singulo:machine×1 [singulo:precision_assembler/drone_phase_upgrade]
+item	singulo:drone_port	Drone Port		recipe crafting_shaped×1 [singulo:crafting/drone_port]; mined singulo:drone_port
+item	singulo:drone_station	Drone Station		recipe crafting_shaped×1 [singulo:crafting/drone_station]; mined singulo:drone_station
+item	singulo:echo_chapter	Chapter of Echoes			1: singulo:singularity_encapsulator/terminus_record
+item	singulo:echo_projector	Echo Projector
+item	singulo:echo_resonator	Echo Resonator		recipe singulo:machine×1 [singulo:precision_assembler/echo_resonator]; mined singulo:echo_resonator
+item	singulo:echo_sentinel_spawn_egg	Echo Sentinel Spawn Egg
+item	singulo:electrolyzer	Electrolyzer		recipe crafting_shaped×1 [singulo:crafting/electrolyzer]; mined singulo:electrolyzer
+item	singulo:emergency_light	Emergency Light		recipe crafting_shaped×1 [singulo:crafting/emergency_light]; mined singulo:emergency_light
+item	singulo:empty_black_hole_vessel	Empty BH Containment Vessel		recipe singulo:machine×1 [singulo:precision_assembler/empty_black_hole_vessel]	2: singulo:precision_assembler/gravitational_containment_tank, singulo:singularity_encapsulator/micro_black_hole_vessel
+item	singulo:empty_coolant_cartridge	Empty Coolant Cartridge		recipe crafting_shaped×1 [singulo:crafting/empty_coolant_cartridge]	2: singulo:cryogenic_cooling_tower/coolant_cartridge, singulo:cryogenic_cooling_tower/helium_cartridge
+item	singulo:energy_drink	Energy Drink	nutrition 1, saturation 0.4	loot singulo:chests/lab_kitchen
+item	singulo:entangled_element	Entangled Element		recipe singulo:machine×1 [singulo:entanglement_synthesizer/entangled_element]; loot singulo:chests/lab_research	56: singulo:archive_terminal/restore_culture_data, singulo:crafting/construction_blueprint (+54)
+item	singulo:entanglement_synthesizer	Entanglement Synthesizer		recipe singulo:machine×1 [singulo:precision_assembler/entanglement_synthesizer]; mined singulo:entanglement_synthesizer
+item	singulo:ergosphere_chapter	Chapter of the Vortex		loot singulo:entities/ergosphere_leviathan	3: singulo:singularity_encapsulator/awakening_ergosphere_core, singulo:singularity_encapsulator/primordial_seed (+1)
+item	singulo:ergosphere_leviathan_spawn_egg	Ergosphere Leviathan Spawn Egg
+item	singulo:ergosphere_ring	Ergosphere Ring		recipe singulo:machine×1 [singulo:precision_assembler/ergosphere_ring]	1: singulo:precision_assembler/sealed_container_4
+item	singulo:exotic_matter	Exotic Matter		recipe singulo:machine×1 [singulo:casimir_cavity/exotic_matter]; loot singulo:entities/ergosphere_leviathan, singulo:entities/hull_repairer, singulo:ruins/sunken_reactor (+2)	49: singulo:catalytic_reactor/time_crystal_catalyst_recycled, singulo:crafting/lure_catalyst_5 (+47)
+item	singulo:explorer_compass	Explorer's Compass		recipe crafting_shaped×1 [singulo:crafting/explorer_compass]
+item	singulo:facility_imprinter_2	Facility Imprinter (Stage 2)		recipe singulo:machine×1 [singulo:precision_assembler/facility_imprinter_2]	1: singulo:precision_assembler/facility_imprinter_3
+item	singulo:facility_imprinter_3	Facility Imprinter (Stage 3)		recipe singulo:machine×1 [singulo:precision_assembler/facility_imprinter_3]	1: singulo:precision_assembler/facility_imprinter_4
+item	singulo:facility_imprinter_4	Facility Imprinter (Stage 4)		recipe singulo:machine×1 [singulo:precision_assembler/facility_imprinter_4]	1: singulo:precision_assembler/facility_imprinter_5
+item	singulo:facility_imprinter_5	Facility Imprinter (Stage 5)		recipe singulo:machine×1 [singulo:precision_assembler/facility_imprinter_5]
+item	singulo:facility_light	Facility Light		recipe crafting_shaped×1 [singulo:crafting/facility_light]; mined singulo:facility_light
+item	singulo:facility_reconstructor	Facility Reconstructor		recipe singulo:facility_reconstructor×1 [singulo:facility_reconstructor]
+item	singulo:factory_controller	Factory Controller		recipe singulo:machine×1 [singulo:precision_assembler/factory_controller]; mined singulo:factory_controller
+item	singulo:factory_conveyor	Factory Conveyor		mined singulo:factory_conveyor
+item	singulo:factory_line	Production Line
+item	singulo:fluid_canister	Fluid Canister		recipe crafting_shaped×1 [singulo:crafting/fluid_canister]
+item	singulo:fluid_capsule	Fluid Capsule		recipe crafting_shaped×1 [singulo:crafting/fluid_capsule]	1: singulo:crafting/battery_fluid_capsule
+item	singulo:fluid_drone_port	Fluid Drone Port		recipe crafting_shaped×1 [singulo:crafting/fluid_drone_port]; mined singulo:fluid_drone_port
+item	singulo:fluid_pipe	Fluid Pipe		recipe crafting_shaped×1 [singulo:crafting/fluid_pipe]; mined singulo:fluid_pipe	3: singulo:crafting/fluid_drone_port, singulo:crafting/fluid_pump (+1)
+item	singulo:fluid_pump	Electric Fluid Pump		recipe crafting_shaped×1 [singulo:crafting/fluid_pump]; mined singulo:fluid_pump
+item	singulo:fluid_sample	item.singulo.fluid_sample
+item	singulo:food_cartridge	Food Cartridge		recipe crafting_shaped×1 [singulo:crafting/food_cartridge]
+item	singulo:food_printer	Food Printer		recipe crafting_shaped×1 [singulo:crafting/food_printer]; mined singulo:food_printer
+item	singulo:foundry_overseer_spawn_egg	Foundry Overseer Spawn Egg
+item	singulo:frame_drag_floor	Frame-Drag Floor		mined singulo:frame_drag_floor
+item	singulo:frost_module	Frost Module		recipe singulo:machine×1 [singulo:precision_assembler/frost_module]
+item	singulo:fruit_gel_cube	Fruit Gel Cube	nutrition 3, saturation 2.4	loot singulo:chests/lab_kitchen
+item	singulo:fulgurite	Fulgurite		mined singulo:fulgurite_block	1: singulo:laser_cooler/optical_lattice_substrate
+item	singulo:fulgurite_block	Fulgurite Block		mined singulo:fulgurite_block
+item	singulo:fusion_circuit	Fusion Circuit		loot singulo:entities/nine_tails	3: singulo:crafting/lure_catalyst_5, singulo:precision_assembler/android_upgrade_bench (+1)
+item	singulo:galaxy_projector	Galaxy Holo Projector		recipe crafting_shaped×1 [singulo:crafting/galaxy_projector]; mined singulo:galaxy_projector	1: singulo:crafting/grand_galaxy_projector
+item	singulo:genesis_core	Genesis Core		recipe singulo:machine×1 [singulo:singularity_encapsulator/genesis_core]; mined singulo:genesis_core
+item	singulo:genesis_frame	Genesis Frame		recipe singulo:machine×1 [singulo:precision_assembler/genesis_frame]; mined singulo:genesis_frame	3: singulo:crafting/grand_galaxy_projector, singulo:precision_assembler/genesis_pylon (+1)
+item	singulo:genesis_pylon	Genesis Pylon		recipe singulo:machine×1 [singulo:precision_assembler/genesis_pylon]; mined singulo:genesis_pylon
+item	singulo:glowing_bismuth_crystal	Glowing Bismuth Crystal		recipe crafting_shapeless×1 [singulo:crafting/glowing_bismuth_crystal]; mined singulo:glowing_bismuth_crystal
+item	singulo:grand_galaxy_projector	Grand Galaxy Holo Projector		recipe crafting_shaped×1 [singulo:crafting/grand_galaxy_projector]; mined singulo:grand_galaxy_projector
+item	singulo:gravitational_containment_tank	Gravitational Containment Tank		recipe singulo:machine×1 [singulo:precision_assembler/gravitational_containment_tank]; mined singulo:gravitational_containment_tank
+item	singulo:gravitational_wave_detector	Gravitational Wave Detector		recipe singulo:machine×1 [singulo:precision_assembler/gravitational_wave_detector]; mined singulo:gravitational_wave_detector	1: singulo:crafting/observatory_core
+item	singulo:graviton_manipulator	Graviton Manipulator		recipe singulo:machine×1 [singulo:precision_assembler/graviton_manipulator]
+item	singulo:gravity_boots	Gravity Boots	durability 520, armor +3 feet, armor_toughness +2 feet, epicfight:stamina -0.75 feet, epicfight_poise:poise +12 feet	loot singulo:sealed/tier_2
+item	singulo:gravity_chapter	Chapter of Weight			1: singulo:singularity_encapsulator/terminus_record
+item	singulo:gravity_field_stabilizer	Gravity Field Stabilizer		recipe singulo:machine×1 [singulo:precision_assembler/gravity_field_stabilizer]	11: singulo:crafting/jet_forge_core, singulo:crafting/tidal_spindle (+9)
+item	singulo:gravity_lift	Gravity Lift		recipe crafting_shaped×1 [singulo:crafting/gravity_lift]; mined singulo:gravity_lift	3: singulo:precision_assembler/antigravity_module, singulo:precision_assembler/construction_station (+1)
+item	singulo:gravity_panel_receiver	Panel Receiver		recipe singulo:machine×1 [singulo:precision_assembler/gravity_panel_receiver]; mined singulo:gravity_panel_receiver	1: singulo:precision_assembler/impact_generator_panel
+item	singulo:gravity_remnant_spawn_egg	Gravity Remnant Spawn Egg
+item	singulo:gravity_well_core	Gravity Well Core		loot singulo:raid/stage_2, singulo:raid/stage_3, singulo:raid/stage_4 (+7)	5: singulo:crafting/gravity_well_trap, singulo:precision_assembler/high_threat_lure_catalyst_2 (+3)
+item	singulo:gravity_well_trap	Gravity Well Trap		recipe crafting_shaped×1 [singulo:crafting/gravity_well_trap]; mined singulo:gravity_well_trap
+item	singulo:guardian_core	Guardian Seal Core		mined singulo:guardian_core
+item	singulo:gunner_android_spawn_egg	Gunner Android Spawn Egg
+item	singulo:halo_collector	Halo Collector		recipe singulo:machine×1 [singulo:precision_assembler/halo_collector]; mined singulo:halo_collector
+item	singulo:handbook	Singulo Handbook		recipe crafting_shapeless×1 [singulo:crafting/handbook]
+item	singulo:hawking_collector	H-Collector		recipe singulo:machine×1 [singulo:precision_assembler/hawking_collector]
+item	singulo:hawking_condensate	H-Condensate		loot singulo:entities/ergosphere_leviathan, singulo:ruins/sunken_reactor, singulo:sealed/tier_4	14: singulo:precision_assembler/facility_imprinter_5, singulo:precision_assembler/singularity_key (+12)
+item	singulo:heavy_strike_module	Heavy Strike Module		recipe singulo:machine×1 [singulo:precision_assembler/heavy_strike_module]
+item	singulo:helium_cartridge	Liquid Helium Cartridge		recipe singulo:machine×1 [singulo:cryogenic_cooling_tower/helium_cartridge]	1: singulo:precision_assembler/frost_module
+item	singulo:high_gravity_panel	High-Gravity Panel		recipe singulo:machine×1 [singulo:precision_assembler/high_gravity_panel]; mined singulo:high_gravity_panel
+item	singulo:high_threat_lure_catalyst_2	High-Threat Lure Catalyst (Stage 2)		recipe singulo:machine×1 [singulo:precision_assembler/high_threat_lure_catalyst_2]
+item	singulo:high_threat_lure_catalyst_3	High-Threat Lure Catalyst (Stage 3)		recipe singulo:machine×1 [singulo:precision_assembler/high_threat_lure_catalyst_3]
+item	singulo:high_threat_lure_catalyst_4	High-Threat Lure Catalyst (Stage 4)		recipe singulo:machine×1 [singulo:precision_assembler/high_threat_lure_catalyst_4]
+item	singulo:high_threat_lure_catalyst_5	High-Threat Lure Catalyst (Stage 5)		recipe singulo:machine×1 [singulo:precision_assembler/high_threat_lure_catalyst_5]	1: singulo:precision_assembler/stellar_lure_catalyst
+item	singulo:holo_projector	Holo Projector		recipe crafting_shaped×1 [singulo:crafting/holo_projector]	3: singulo:crafting/galaxy_projector, singulo:crafting/holo_sign (+1)
+item	singulo:holo_sign	Hologram Sign		recipe crafting_shaped×1 [singulo:crafting/holo_sign]; mined singulo:holo_sign
+item	singulo:honeycomb_cake	Honeycomb Cake	nutrition 7, saturation 7	loot singulo:chests/lab_kitchen
+item	singulo:horizon_bus	Horizon Bus		recipe singulo:machine×1 [singulo:degenerate_compactor/horizon_bus]; mined singulo:horizon_bus	2: singulo:crafting/pasta_accumulator, singulo:crafting/pasta_conductor
+item	singulo:horizon_chapter	Chapter of the Horizon			1: singulo:singularity_encapsulator/terminus_record
+item	singulo:horizon_duct	Horizon Duct		recipe singulo:machine×1 [singulo:degenerate_compactor/horizon_duct]; mined singulo:horizon_duct
+item	singulo:horizon_vault	Event Horizon Vault		recipe crafting_shaped×1 [singulo:crafting/horizon_vault]; mined singulo:horizon_vault
+item	singulo:horizon_warden_spawn_egg	Horizon Warden Spawn Egg
+item	singulo:hydrogen_fuel_cell	Hydrogen Fuel Cell		recipe crafting_shaped×1 [singulo:crafting/hydrogen_fuel_cell]; mined singulo:hydrogen_fuel_cell
+item	singulo:impact_generator_panel	Impact Generator Panel		recipe singulo:machine×1 [singulo:precision_assembler/impact_generator_panel]; mined singulo:impact_generator_panel
+item	singulo:improved_android_kit	Improved Android Kit		recipe singulo:machine×1 [singulo:precision_assembler/improved_android_kit]	1: singulo:precision_assembler/collapsar_android_kit
+item	singulo:inertial_control_gauntlet	Inertial Control Gauntlet		recipe singulo:machine×1 [singulo:precision_assembler/inertial_control_gauntlet]	1: singulo:precision_assembler/graviton_manipulator
+item	singulo:inertial_stabilizer	Inertial Stabilizer		recipe singulo:machine×1 [singulo:precision_assembler/inertial_stabilizer]; mined singulo:inertial_stabilizer
+item	singulo:intact_ruin_glass	Ruin Glass		recipe crafting_shaped×1 [singulo:crafting/intact_ruin_glass]; mined singulo:intact_ruin_glass	2: singulo:crafting/broken_ruin_glass, singulo:crafting/reinforced_ruin_glass
+item	singulo:interferometer_arm	Interferometer Arm		recipe crafting_shaped×1 [singulo:crafting/interferometer_arm]; mined singulo:interferometer_arm
+item	singulo:jammer_tower	Ambush Jammer Tower		recipe crafting_shaped×1 [singulo:crafting/jammer_tower]; mined singulo:jammer_tower
+item	singulo:jamming_signal_core	Jamming Signal Core		loot singulo:raid/stage_2, singulo:raid/stage_3, singulo:raid/stage_4 (+7)	5: singulo:crafting/jammer_tower, singulo:precision_assembler/high_threat_lure_catalyst_2 (+3)
+item	singulo:jet_collector	Jet Collector		recipe singulo:machine×1 [singulo:precision_assembler/jet_collector]
+item	singulo:jet_condensate	Jet Condensate		loot singulo:ruins/sunken_reactor, singulo:sealed/tier_4	8: singulo:precision_assembler/android_weapon_module_3, singulo:precision_assembler/genesis_pylon (+6)
+item	singulo:jet_forge_collector	Jet Forge Collector		recipe singulo:machine×1 [singulo:precision_assembler/jet_forge_collector]; mined singulo:jet_forge_collector
+item	singulo:jet_forge_collimator	Jet Forge Collimator Ring		recipe singulo:machine×1 [singulo:precision_assembler/jet_forge_collimator]; mined singulo:jet_forge_collimator
+item	singulo:jet_forge_confinement_coil	Jet Forge Confinement Coil		recipe singulo:machine×1 [singulo:precision_assembler/jet_forge_confinement_coil]; mined singulo:jet_forge_confinement_coil
+item	singulo:jet_forge_core	Jet Forge Core		recipe crafting_shaped×1 [singulo:crafting/jet_forge_core]; mined singulo:jet_forge_core
+item	singulo:jet_forge_foundation	Jet Forge Foundation		recipe singulo:machine×1 [singulo:precision_assembler/jet_forge_foundation]; mined singulo:jet_forge_foundation	1: singulo:crafting/jet_forge_core
+item	singulo:jet_forge_heat_sink	Jet Forge Heat Sink		recipe singulo:machine×1 [singulo:precision_assembler/jet_forge_heat_sink]; mined singulo:jet_forge_heat_sink
+item	singulo:jet_forge_levitator	Jet Forge Levitator		recipe singulo:machine×1 [singulo:precision_assembler/jet_forge_levitator]; mined singulo:jet_forge_levitator
+item	singulo:jet_forge_truss	Jet Forge Truss		recipe singulo:machine×1 [singulo:precision_assembler/jet_forge_truss]; mined singulo:jet_forge_truss	6: singulo:precision_assembler/jet_forge_collector, singulo:precision_assembler/jet_forge_collimator (+4)
+item	singulo:katana_android_spawn_egg	Katana Android Spawn Egg
+item	singulo:keraunos_tower	Keraunos Discharge Tower		recipe singulo:machine×1 [singulo:precision_assembler/keraunos_tower]; mined singulo:keraunos_tower
+item	singulo:kiln	Kiln		recipe crafting_shaped×1 [singulo:crafting/kiln]; mined singulo:kiln
+item	singulo:lab_door	Lab Sliding Door		mined singulo:lab_door
+item	singulo:lab_frame	Lab Frame		recipe crafting_shaped×1 [singulo:crafting/lab_frame]; mined singulo:lab_frame	2: singulo:crafting/android_capsule, singulo:crafting/power_conduit
+item	singulo:lab_glass	Lab Glass		recipe crafting_shaped×1 [singulo:crafting/lab_glass]; mined singulo:lab_glass
+item	singulo:lab_panel	Lab Panel		recipe crafting_shaped×1 [singulo:crafting/lab_panel]; mined singulo:lab_panel	8: singulo:crafting/lab_panel_lined, singulo:crafting/lab_panel_slab (+6)
+item	singulo:lab_panel_lined	Lined Lab Panel		recipe crafting_shaped×1 [singulo:crafting/lab_panel_lined]; mined singulo:lab_panel_lined
+item	singulo:lab_panel_slab	Lab Panel Slab		recipe crafting_shaped×1, stonecutting×1 [singulo:crafting/lab_panel_slab (+1)]; mined singulo:lab_panel_slab
+item	singulo:lab_panel_stairs	Lab Panel Stairs		recipe crafting_shaped×1, stonecutting×1 [singulo:crafting/lab_panel_stairs (+1)]; mined singulo:lab_panel_stairs
+item	singulo:lab_panel_wall	Lab Panel Wall		recipe crafting_shaped×1, stonecutting×1 [singulo:crafting/lab_panel_wall (+1)]; mined singulo:lab_panel_wall
+item	singulo:lab_rayleigh_panel	Lab Rayleigh Sky Panel
+item	singulo:lab_reactor_console	Reactor Control Panel
+item	singulo:lab_reactor_core	Reactor Core		mined singulo:lab_reactor_core
+item	singulo:lab_terminal	Record Terminal		mined singulo:lab_terminal
+item	singulo:lab_tile_slab	Lab Floor Tile Slab		recipe crafting_shaped×1, stonecutting×1 [singulo:crafting/lab_tile_slab (+1)]; mined singulo:lab_tile_slab
+item	singulo:lab_tile_stairs	Lab Floor Tile Stairs		recipe crafting_shaped×1, stonecutting×1 [singulo:crafting/lab_tile_stairs (+1)]; mined singulo:lab_tile_stairs
+item	singulo:lab_tile_wall	Lab Floor Tile Wall		recipe crafting_shaped×1, stonecutting×1 [singulo:crafting/lab_tile_wall (+1)]; mined singulo:lab_tile_wall
+item	singulo:lab_tiles	Lab Floor Tiles		recipe crafting_shaped×1 [singulo:crafting/lab_tiles]; mined singulo:lab_tiles	6: singulo:crafting/lab_tile_slab, singulo:crafting/lab_tile_stairs (+4)
+item	singulo:large_battery_fluid_capsule	Large Battery Fluid Capsule		recipe crafting_shaped×1 [singulo:crafting/large_battery_fluid_capsule]
+item	singulo:large_battery_packing_crate	Large Battery Packing Crate		recipe crafting_shaped×1 [singulo:crafting/large_battery_packing_crate]
+item	singulo:laser_cooler	Laser Cooler		recipe singulo:machine×1 [singulo:precision_assembler/laser_cooler]; mined singulo:laser_cooler
+item	singulo:last_archivist_spawn_egg	Last Archivist Spawn Egg
+item	singulo:limestone_powder	Limestone Powder		recipe crafting_shapeless×1, singulo:machine×1 [singulo:compressor/limestone_powder (+1)]
+item	singulo:low_gravity_panel	Low-Gravity Panel		recipe singulo:machine×1 [singulo:precision_assembler/low_gravity_panel]; mined singulo:low_gravity_panel
+item	singulo:lure_beacon	Lure Beacon		recipe crafting_shaped×1 [singulo:crafting/lure_beacon]; mined singulo:lure_beacon
+item	singulo:lure_catalyst_2	Lure Catalyst (Stage 2)		recipe crafting_shaped×1 [singulo:crafting/lure_catalyst_2]	1: singulo:precision_assembler/high_threat_lure_catalyst_2
+item	singulo:lure_catalyst_3	Lure Catalyst (Stage 3)		recipe crafting_shaped×1 [singulo:crafting/lure_catalyst_3]	1: singulo:precision_assembler/high_threat_lure_catalyst_3
+item	singulo:lure_catalyst_4	Lure Catalyst (Stage 4)		recipe crafting_shaped×1 [singulo:crafting/lure_catalyst_4]	1: singulo:precision_assembler/high_threat_lure_catalyst_4
+item	singulo:lure_catalyst_5	Lure Catalyst (Stage 5)		recipe crafting_shaped×1 [singulo:crafting/lure_catalyst_5]	1: singulo:precision_assembler/high_threat_lure_catalyst_5
+item	singulo:magnetic_bottle	Magnetic Bottle	durability 8	recipe singulo:machine×1 [singulo:precision_assembler/magnetic_bottle]
+item	singulo:magnetic_key	Magnetic Key		recipe singulo:machine×1 [singulo:precision_assembler/magnetic_key]
+item	singulo:magnetic_monopole	Magnetic Monopole			1: singulo:crafting/monopole_upgrade
+item	singulo:mass_pellet	Mass Pellet		recipe singulo:machine×1 [singulo:compressor/mass_pellet]	3: singulo:accretion_jet_forge/collapsar_ingot, singulo:accretion_jet_forge/nuclear_pasta (+1)
+item	singulo:mass_pellet_module	Mass Pellet Conversion Module		recipe singulo:machine×1 [singulo:precision_assembler/mass_pellet_module]
+item	singulo:medic_android_spawn_egg	Medic Android Spawn Egg
+item	singulo:meteor_compass	Meteor Compass		recipe crafting_shaped×1 [singulo:crafting/meteor_compass]
+item	singulo:meteoric_iron_chunk	Meteoric Iron Chunk		mined singulo:meteoric_iron_chunk
+item	singulo:meteoric_iron_ingot	Meteoric Iron Ingot		recipe blasting×1, singulo:machine×1 [singulo:blasting/meteoric_iron_ingot (+1)]	10: singulo:crafting/accelerator_focusing_magnet, singulo:precision_assembler/casimir_cavity_shield (+8)
+item	singulo:meteorite_core	Meteorite Core		mined singulo:meteorite_core
+item	singulo:meteorite_crust	Meteorite Fusion Crust		mined singulo:meteorite_crust
+item	singulo:metric_drive	Metric Drive		recipe singulo:machine×1 [singulo:precision_assembler/metric_drive]	1: singulo_arsenal:metric_drive_module
+item	singulo:micro_black_hole_vessel	Micro Black Hole Vessel		recipe singulo:machine×1 [singulo:singularity_encapsulator/micro_black_hole_vessel]	6: singulo:precision_assembler/graviton_manipulator, singulo:precision_assembler/singularity_key (+4)
+item	singulo:mimic_panel	Mimic Diagram Panel		mined singulo:mimic_panel
+item	singulo:mining_speed_module	Mining Speed Module		recipe singulo:machine×1 [singulo:precision_assembler/mining_speed_module]
+item	singulo:monopole_upgrade	Monopole Upgrade		recipe crafting_shaped×1 [singulo:crafting/monopole_upgrade]
+item	singulo:mossy_ruin_panel	Mossy Ruin Panel		recipe crafting_shaped×1 [singulo:crafting/mossy_ruin_panel]; mined singulo:mossy_ruin_panel	6: singulo:crafting/mossy_ruin_panel_slab, singulo:crafting/mossy_ruin_panel_stairs (+4)
+item	singulo:mossy_ruin_panel_slab	Mossy Ruin Panel Slab		recipe crafting_shaped×1, stonecutting×1 [singulo:crafting/mossy_ruin_panel_slab (+1)]; mined singulo:mossy_ruin_panel_slab
+item	singulo:mossy_ruin_panel_stairs	Mossy Ruin Panel Stairs		recipe crafting_shaped×1, stonecutting×1 [singulo:crafting/mossy_ruin_panel_stairs (+1)]; mined singulo:mossy_ruin_panel_stairs
+item	singulo:mossy_ruin_panel_wall	Mossy Ruin Panel Wall		recipe crafting_shaped×1, stonecutting×1 [singulo:crafting/mossy_ruin_panel_wall (+1)]; mined singulo:mossy_ruin_panel_wall
+item	singulo:motion_camera	Motion Detection Camera		recipe crafting_shaped×1 [singulo:crafting/motion_camera]; mined singulo:motion_camera
+item	singulo:multiblock_port	Multiblock I/O Port		recipe crafting_shaped×1 [singulo:crafting/multiblock_port]; mined singulo:multiblock_port
+item	singulo:muon_bundle	Muon Bundle		recipe singulo:machine×2 [singulo:catalytic_reactor/muon_bundle_recycled (+1)]; loot singulo:sealed/tier_2	2: singulo:catalytic_reactor/muon_catalyst, singulo_arsenal:thruster_module
+item	singulo:muon_catalyst	Muon Catalyst		recipe singulo:machine×2 [singulo:catalytic_reactor/muon_catalyst (+1)]	10: singulo:precision_assembler/advanced_android_workbench, singulo:precision_assembler/deep_sea_collector (+8)
+item	singulo:muon_fusion_reactor	Muon-Catalyzed Fusion Reactor		recipe singulo:machine×1 [singulo:precision_assembler/muon_fusion_reactor]; mined singulo:muon_fusion_reactor
+item	singulo:neutrino_observatory	Neutrino Observatory		recipe singulo:machine×1 [singulo:precision_assembler/neutrino_observatory]; mined singulo:neutrino_observatory
+item	singulo:neutrino_scanner	Neutrino Scanner		recipe singulo:machine×1 [singulo:precision_assembler/neutrino_scanner]	3: singulo:precision_assembler/neutrino_observatory, singulo:precision_assembler/ore_extraction_module (+1)
+item	singulo:neutrino_scanner_module_2	Neutrino Sensitivity Module Mk2		recipe singulo:machine×1 [singulo:precision_assembler/neutrino_scanner_module_2]	1: singulo:precision_assembler/neutrino_scanner_module_3
+item	singulo:neutrino_scanner_module_3	Neutrino Sensitivity Module Mk3		recipe singulo:machine×1 [singulo:precision_assembler/neutrino_scanner_module_3]
+item	singulo:nihonium	Nihonium		recipe singulo:machine×1 [singulo:particle_accelerator/nihonium]	1: singulo:kiln/nihonium_ingot
+item	singulo:nihonium_frame	Nihonium Frame		recipe singulo:machine×1 [singulo:precision_assembler/nihonium_frame]	28: singulo:crafting/collapsar_lining, singulo:crafting/jet_forge_core (+26)
+item	singulo:nihonium_ingot	Nihonium Ingot		recipe singulo:machine×1 [singulo:kiln/nihonium_ingot]	24: advanced_ae:eaelargeappupgrade, advanced_ae:smallappupgrade (+22)
+item	singulo:nihonium_plate	Nihonium Plate		recipe singulo:machine×1 [singulo:compressor/nihonium_plate]	33: singulo:crafting/collapsar_lining, singulo:crafting/cosmic_frame (+31)
+item	singulo:nine_tails_spawn_egg	Nine Tails Spawn Egg
+item	singulo:nuclear_pasta	Nuclear Pasta		recipe singulo:machine×1 [singulo:accretion_jet_forge/nuclear_pasta]	4: singulo:crafting/horizon_vault, singulo:crafting/pasta_accumulator (+2)
+item	singulo:nutrient_bar	Nutrient Bar	nutrition 6, saturation 8.4	loot singulo:chests/lab_kitchen
+item	singulo:observation_log	Observation Log		recipe singulo:machine×1 [singulo:archive_terminal/restore_observation_log]; loot singulo:raid/stage_2, singulo:raid/threat_2, singulo:ruins/observation_post	2: singulo:archive_terminal/data_card_observation_log, singulo:archive_terminal/restore_observation_log
+item	singulo:observatory_core	Observatory Core		recipe crafting_shaped×1 [singulo:crafting/observatory_core]; mined singulo:observatory_core
+item	singulo:observatory_deck	Reflector Panel		recipe crafting_shaped×1 [singulo:crafting/observatory_deck]; mined singulo:observatory_deck	1: singulo:crafting/observatory_core
+item	singulo:open_pit_station	Open-Pit Mining Station		recipe singulo:machine×1 [singulo:precision_assembler/open_pit_station]; mined singulo:open_pit_station
+item	singulo:operator_chair	Operator Chair		mined singulo:operator_chair
+item	singulo:operator_desk	Operator Desk		mined singulo:operator_desk
+item	singulo:optical_lattice_substrate	Optical Lattice Substrate		recipe singulo:machine×1 [singulo:laser_cooler/optical_lattice_substrate]	49: singulo:archive_terminal/restore_culture_data, singulo:casimir_cavity/exotic_matter (+47)
+item	singulo:ore_extraction_module	Ore Extraction Module		recipe singulo:machine×1 [singulo:precision_assembler/ore_extraction_module]
+item	singulo:overclock_chip	Overclock Chip		loot singulo:ruins/sunken_reactor, singulo:sealed/tier_1	1: singulo_arsenal:assembly_railgun
+item	singulo:packing_crate	Packing Crate		recipe crafting_shaped×1 [singulo:crafting/packing_crate]	1: singulo:crafting/battery_packing_crate
+item	singulo:panoramic_camera	Panoramic Camera		recipe crafting_shaped×1 [singulo:crafting/panoramic_camera]; mined singulo:panoramic_camera
+item	singulo:paper_stack	Stack of Papers		recipe crafting_shaped×1 [singulo:crafting/paper_stack]; mined singulo:paper_stack
+item	singulo:particle_focus_lens	Particle Focus Lens		loot singulo:raid/stage_2, singulo:raid/stage_3, singulo:raid/stage_4 (+7)	6: singulo:crafting/anti_air_laser_tower, singulo:crafting/beam_turret (+4)
+item	singulo:pasta_accumulator	Nuclear Pasta Accumulator		recipe crafting_shaped×1 [singulo:crafting/pasta_accumulator]; mined singulo:pasta_accumulator
+item	singulo:pasta_conductor	Pasta Conductor		recipe crafting_shaped×1 [singulo:crafting/pasta_conductor]; mined singulo:pasta_conductor
+item	singulo:pasta_laminate	Nuclear Pasta Laminate		recipe singulo:machine×1 [singulo:precision_assembler/pasta_laminate]; mined singulo:pasta_laminate	1: singulo:crafting/pasta_accumulator
+item	singulo:peltier_cooler	Peltier Cooler		recipe crafting_shaped×1 [singulo:crafting/peltier_cooler]; mined singulo:peltier_cooler
+item	singulo:phase_sync_plate	Phase Sync Plate		recipe singulo:machine×1 [singulo:entanglement_synthesizer/phase_sync_plate]	4: singulo:precision_assembler/degenerate_nucleus_reconstructed, singulo:precision_assembler/ore_extraction_module (+2)
+item	singulo:piercing_module	Piercing Module		recipe singulo:machine×1 [singulo:precision_assembler/piercing_module]
+item	singulo:portable_android_printer	Portable Android Printer		recipe singulo:machine×1 [singulo:precision_assembler/portable_android_printer]	1: singulo:precision_assembler/portable_android_printer_2
+item	singulo:portable_android_printer_2	Portable Android Printer Mk2		recipe singulo:machine×1 [singulo:precision_assembler/portable_android_printer_2]
+item	singulo:portable_jammer	Portable Jammer		loot singulo:entities/nine_tails
+item	singulo:portable_monitor	Portable Monitor		recipe crafting_shaped×1 [singulo:crafting/portable_monitor]
+item	singulo:power_conduit	Power Conduit		recipe crafting_shaped×1 [singulo:crafting/power_conduit]; mined singulo:power_conduit
+item	singulo:precision_actuator	Precision Actuator		loot singulo:chests/lab_research, singulo:entities/foundry_overseer, singulo:entities/nine_tails (+2)	10: singulo:facility_reconstructor, singulo:precision_assembler/android_factory_print_unit (+8)
+item	singulo:precision_assembler	Precision Assembler		recipe crafting_shaped×1 [singulo:crafting/precision_assembler]; mined singulo:precision_assembler
+item	singulo:pressure_crystal	Pressure Crystal		loot singulo:entities/containment_hauler, singulo:entities/gravity_remnant, singulo:ruins/hangar	2: singulo:degenerate_compactor/degenerate_precursor, singulo:precision_assembler/degenerate_compactor_anvil
+item	singulo:pressure_glass	Pressure Glass		mined singulo:pressure_glass
+item	singulo:pressure_hull	Pressure Hull		mined singulo:pressure_hull
+item	singulo:primordial_seed	Primordial Seed		recipe singulo:machine×1 [singulo:singularity_encapsulator/primordial_seed]
+item	singulo:printed_steak	Layered Steak	nutrition 9, saturation 14.4	loot singulo:chests/lab_kitchen
+item	singulo:pristine_ruin_light	Pristine Ruin Light Strip		recipe crafting_shaped×1 [singulo:crafting/pristine_ruin_light]; mined singulo:pristine_ruin_light
+item	singulo:pristine_ruin_panel	Pristine Ruin Panel		recipe crafting_shaped×1 [singulo:crafting/pristine_ruin_panel]; mined singulo:pristine_ruin_panel	9: singulo:crafting/pristine_ruin_light, singulo:crafting/pristine_ruin_panel_slab (+7)
+item	singulo:pristine_ruin_panel_slab	Pristine Ruin Panel Slab		recipe crafting_shaped×1, stonecutting×1 [singulo:crafting/pristine_ruin_panel_slab (+1)]; mined singulo:pristine_ruin_panel_slab
+item	singulo:pristine_ruin_panel_stairs	Pristine Ruin Panel Stairs		recipe crafting_shaped×1, stonecutting×1 [singulo:crafting/pristine_ruin_panel_stairs (+1)]; mined singulo:pristine_ruin_panel_stairs
+item	singulo:pristine_ruin_panel_wall	Pristine Ruin Panel Wall		recipe crafting_shaped×1, stonecutting×1 [singulo:crafting/pristine_ruin_panel_wall (+1)]; mined singulo:pristine_ruin_panel_wall
+item	singulo:pristine_ruin_pillar	Pristine Ruin Pillar		recipe crafting_shaped×1 [singulo:crafting/pristine_ruin_pillar]; mined singulo:pristine_ruin_pillar
+item	singulo:pristine_ruin_tile_slab	Pristine Ruin Tile Slab		recipe crafting_shaped×1, stonecutting×1 [singulo:crafting/pristine_ruin_tile_slab (+1)]; mined singulo:pristine_ruin_tile_slab
+item	singulo:pristine_ruin_tile_stairs	Pristine Ruin Tile Stairs		recipe crafting_shaped×1, stonecutting×1 [singulo:crafting/pristine_ruin_tile_stairs (+1)]; mined singulo:pristine_ruin_tile_stairs
+item	singulo:pristine_ruin_tile_wall	Pristine Ruin Tile Wall		recipe crafting_shaped×1, stonecutting×1 [singulo:crafting/pristine_ruin_tile_wall (+1)]; mined singulo:pristine_ruin_tile_wall
+item	singulo:pristine_ruin_tiles	Pristine Ruin Tiles		recipe crafting_shaped×1 [singulo:crafting/pristine_ruin_tiles]; mined singulo:pristine_ruin_tiles	6: singulo:crafting/pristine_ruin_tile_slab, singulo:crafting/pristine_ruin_tile_stairs (+4)
+item	singulo:probe_station	Autonomous Probe Station		recipe singulo:machine×1 [singulo:precision_assembler/probe_station]; mined singulo:probe_station
+item	singulo:procedure_card	Procedure Card		recipe crafting_shaped×1 [singulo:crafting/procedure_card]	1: singulo:crafting/program_card
+item	singulo:program_card	Program Card		recipe crafting_shaped×1, singulo:program_card_copy×1 [singulo:crafting/program_card (+1)]; loot singulo:ruins/orbital_drop_pod	1: singulo:crafting/program_card_copy
+item	singulo:quantum_android_workbench	Quantum Android Workbench		recipe singulo:machine×1 [singulo:precision_assembler/quantum_android_workbench]; mined singulo:quantum_android_workbench
+item	singulo:quantum_computing_module	Quantum Computing Module		recipe singulo:machine×1 [singulo:precision_assembler/quantum_computing_module]	54: singulo:casimir_cavity/exotic_matter, singulo:crafting/anti_air_laser_tower (+52)
+item	singulo:quantum_data_fragment	Quantum Data Fragment		recipe singulo:machine×1 [singulo:archive_terminal/restore_quantum_data_fragment]; loot singulo:raid/stage_3, singulo:raid/threat_3, singulo:ruins/research_building	2: singulo:archive_terminal/data_card_quantum_fragment, singulo:archive_terminal/restore_quantum_data_fragment
+item	singulo:quantum_heat_engine	Quantum Heat Engine		recipe singulo:machine×1 [singulo:precision_assembler/quantum_heat_engine]; mined singulo:quantum_heat_engine
+item	singulo:quantum_key	Quantum Key		recipe singulo:machine×1 [singulo:precision_assembler/quantum_key]
+item	singulo:rapid_strike_module	Rapid Strike Module		recipe singulo:machine×1 [singulo:precision_assembler/rapid_strike_module]
+item	singulo:raw_meteoric_iron	Raw Meteoric Iron		mined singulo:meteoric_iron_chunk, singulo:meteorite_core	2: singulo:blasting/meteoric_iron_ingot, singulo:kiln/meteoric_iron_ingot_from_kiln
+item	singulo:rayleigh_panel	Rayleigh Sky Panel		recipe crafting_shaped×1 [singulo:crafting/rayleigh_panel]; mined singulo:rayleigh_panel	1: singulo:crafting/artificial_sky_panel
+item	singulo:reactor_core_controller	Core Controller		recipe singulo:machine×1 [singulo:precision_assembler/reactor_core_controller]; mined singulo:reactor_core_controller
+item	singulo:reactor_extraction_port	Extraction Port		recipe singulo:machine×1 [singulo:precision_assembler/reactor_extraction_port]; mined singulo:reactor_extraction_port
+item	singulo:reactor_gyro_drive	Gyro Drive		recipe singulo:machine×1 [singulo:precision_assembler/reactor_gyro_drive]; mined singulo:reactor_gyro_drive
+item	singulo:reactor_mass_alarm	Reactor Mass Alarm		recipe singulo:machine×1 [singulo:precision_assembler/reactor_mass_alarm]; mined singulo:reactor_mass_alarm
+item	singulo:reactor_shell	Reactor Shell		recipe singulo:machine×1 [singulo:degenerate_compactor/reactor_shell]; mined singulo:reactor_shell	8: singulo:precision_assembler/genesis_frame, singulo:precision_assembler/jet_forge_heat_sink (+6)
+item	singulo:reactor_stabilizer	Reactor Stabilizer Coil		recipe singulo:machine×1 [singulo:precision_assembler/reactor_stabilizer]; mined singulo:reactor_stabilizer
+item	singulo:recipe_card	Recipe Card		recipe crafting_shaped×1 [singulo:crafting/recipe_card]
+item	singulo:regenerating_armor_wall	Self-Repairing Armor Wall		recipe crafting_shaped×1 [singulo:crafting/regenerating_armor_wall]; mined singulo:regenerating_armor_wall
+item	singulo:regenerative_plating	Regenerative Plating		loot singulo:raid/stage_2, singulo:raid/stage_3, singulo:raid/stage_4 (+7)	5: singulo:crafting/regenerating_armor_wall, singulo:precision_assembler/high_threat_lure_catalyst_2 (+3)
+item	singulo:reinforced_ruin_glass	Reinforced Ruin Glass		recipe crafting_shaped×1 [singulo:crafting/reinforced_ruin_glass]; mined singulo:reinforced_ruin_glass
+item	singulo:relocation_wrench	Relocation Wrench		recipe crafting_shapeless×1 [singulo:crafting/relocation_wrench]
+item	singulo:rgb_dye_station	RGB Dye Station		recipe crafting_shaped×1 [singulo:crafting/rgb_dye_station]; mined singulo:rgb_dye_station
+item	singulo:room_light	Room Light		recipe crafting_shaped×1 [singulo:crafting/room_light]; mined singulo:room_light
+item	singulo:ruin_android_fabricator	Ruin Android Fabricator		mined singulo:ruin_android_fabricator
+item	singulo:ruin_cache	Ruin Cache		mined singulo:ruin_cache
+item	singulo:ruin_guard_dock	Guard Dock		mined singulo:ruin_guard_dock
+item	singulo:ruin_lamp	Ruin Lamp		recipe crafting_shaped×1 [singulo:crafting/ruin_lamp]; mined singulo:ruin_lamp	5: applied_singulo:android_status_emitter, singulo:crafting/ruin_lamp_amber (+3)
+item	singulo:ruin_lamp_amber	Ruin Lamp (Amber)		recipe crafting_shaped×1 [singulo:crafting/ruin_lamp_amber]; mined singulo:ruin_lamp_amber; loot singulo:sealed/tier_1
+item	singulo:ruin_lamp_crimson	Ruin Lamp (Crimson)		recipe crafting_shaped×1 [singulo:crafting/ruin_lamp_crimson]; mined singulo:ruin_lamp_crimson; loot singulo:sealed/tier_4
+item	singulo:ruin_lamp_verdant	Ruin Lamp (Verdant)		recipe crafting_shaped×1 [singulo:crafting/ruin_lamp_verdant]; mined singulo:ruin_lamp_verdant; loot singulo:sealed/tier_2
+item	singulo:ruin_lamp_violet	Ruin Lamp (Violet)		recipe crafting_shaped×1 [singulo:crafting/ruin_lamp_violet]; mined singulo:ruin_lamp_violet; loot singulo:sealed/tier_3
+item	singulo:ruin_panel	Ruin Panel		recipe crafting_shaped×1 [singulo:crafting/ruin_panel]; mined singulo:ruin_panel	12: singulo:crafting/cracked_ruin_panel, singulo:crafting/mossy_ruin_panel (+10)
+item	singulo:ruin_panel_slab	Ruin Panel Slab		recipe crafting_shaped×1, stonecutting×1 [singulo:crafting/ruin_panel_slab (+1)]; mined singulo:ruin_panel_slab
+item	singulo:ruin_panel_stairs	Ruin Panel Stairs		recipe crafting_shaped×1, stonecutting×1 [singulo:crafting/ruin_panel_stairs (+1)]; mined singulo:ruin_panel_stairs
+item	singulo:ruin_panel_wall	Ruin Panel Wall		recipe crafting_shaped×1, stonecutting×1 [singulo:crafting/ruin_panel_wall (+1)]; mined singulo:ruin_panel_wall
+item	singulo:ruin_relay	Ruin Relay		mined singulo:ruin_relay
+item	singulo:saber_android_spawn_egg	Saber Android Spawn Egg
+item	singulo:scorched_ruin_panel	Scorched Ruin Panel		recipe crafting_shaped×1 [singulo:crafting/scorched_ruin_panel]; mined singulo:scorched_ruin_panel
+item	singulo:seal_console	Seal Console		mined singulo:seal_console
+item	singulo:sealed_container_1	Sealed Container (Magnetic Lock)		recipe singulo:machine×1 [singulo:precision_assembler/sealed_container_1]; mined singulo:sealed_container_1	1: singulo:precision_assembler/sealed_container_2
+item	singulo:sealed_container_2	Sealed Container (Quantum Lock)		recipe singulo:machine×1 [singulo:precision_assembler/sealed_container_2]; mined singulo:sealed_container_2	1: singulo:precision_assembler/sealed_container_3
+item	singulo:sealed_container_3	Sealed Container (Temporal Lock)		recipe singulo:machine×1 [singulo:precision_assembler/sealed_container_3]; mined singulo:sealed_container_3	1: singulo:precision_assembler/sealed_container_4
+item	singulo:sealed_container_4	Sealed Container (Singularity Lock)		recipe singulo:machine×1 [singulo:precision_assembler/sealed_container_4]; mined singulo:sealed_container_4
+item	singulo:sealed_record	Sealed Record		loot singulo:sealed/tier_4
+item	singulo:security_camera	Security Camera		recipe crafting_shaped×1 [singulo:crafting/security_camera]; mined singulo:security_camera	2: singulo:crafting/motion_camera, singulo:crafting/panoramic_camera
+item	singulo:security_drone_spawn_egg	Security Drone Spawn Egg
+item	singulo:sentinel_core	Sentinel Projection Core		recipe singulo:machine×1 [singulo:precision_assembler/sentinel_core_reconstructed]; loot singulo:entities/echo_sentinel	4: singulo:precision_assembler/echo_resonator, singulo:precision_assembler/laser_cooler (+2)
+item	singulo:server_rack	Server Rack		recipe crafting_shaped×1 [singulo:crafting/server_rack]; mined singulo:server_rack
+item	singulo:settings_card	Settings Card		recipe crafting_shapeless×1 [singulo:crafting/settings_card]
+item	singulo:shield_permit	Shield Permit		recipe singulo:machine×1 [singulo:precision_assembler/shield_permit]
+item	singulo:shield_tower_body	Shield Tower Body		recipe singulo:machine×1 [singulo:precision_assembler/shield_tower_body]; mined singulo:shield_tower_body
+item	singulo:shield_tower_coil	Shield Tower Power Coil		recipe singulo:machine×1 [singulo:precision_assembler/shield_tower_coil]; mined singulo:shield_tower_coil
+item	singulo:shield_tower_core	Shield Tower Core		recipe singulo:machine×1 [singulo:precision_assembler/shield_tower_core]; mined singulo:shield_tower_core
+item	singulo:shield_tower_crown	Shield Tower Emitter Crown		recipe singulo:machine×1 [singulo:precision_assembler/shield_tower_crown]; mined singulo:shield_tower_crown
+item	singulo:shield_tower_plinth	Shield Tower Plinth		recipe singulo:machine×1 [singulo:precision_assembler/shield_tower_plinth]; mined singulo:shield_tower_plinth	5: singulo:precision_assembler/shield_tower_body, singulo:precision_assembler/shield_tower_coil (+3)
+item	singulo:shield_tower_waveguide	Shield Tower Waveguide		recipe singulo:machine×1 [singulo:precision_assembler/shield_tower_waveguide]; mined singulo:shield_tower_waveguide
+item	singulo:shift_android_spawn_egg	Shift Android Spawn Egg
+item	singulo:singularity_core	Singularity Core		recipe singulo:machine×1 [singulo:singularity_encapsulator/singularity_core]
+item	singulo:singularity_encapsulator	Singularity Encapsulator		recipe singulo:machine×1 [singulo:precision_assembler/singularity_encapsulator]; mined singulo:singularity_encapsulator
+item	singulo:singularity_key	Singularity Key		recipe singulo:machine×1 [singulo:precision_assembler/singularity_key]
+item	singulo:singularity_seed	Singularity Seed		recipe singulo:machine×1 [singulo:singularity_encapsulator/singularity_seed]
+item	singulo:sky_panel_cable	Sky Panel Cable		recipe crafting_shaped×1 [singulo:crafting/sky_panel_cable]; mined singulo:sky_panel_cable	1: singulo:crafting/sky_panel_controller
+item	singulo:sky_panel_controller	Sky Panel Controller		recipe crafting_shaped×1 [singulo:crafting/sky_panel_controller]; mined singulo:sky_panel_controller
+item	singulo:smes_cell	SMES Cell		recipe crafting_shaped×1 [singulo:crafting/smes_cell]; mined singulo:smes_cell	1: singulo:crafting/smes_module_from_cell
+item	singulo:smes_module	SMES Module		recipe crafting_shaped×1, singulo:smes_upgrade×1 [singulo:crafting/smes_module (+1)]; mined singulo:smes_module	1: singulo:precision_assembler/android_charger_3
+item	singulo:soundproof_panel	Soundproof Panel		recipe crafting_shaped×1 [singulo:crafting/soundproof_panel]; mined singulo:soundproof_panel
+item	singulo:spark_android_spawn_egg	Spark Android Spawn Egg
+item	singulo:spent_bose_condensate_catalyst	Spent BE Condensate Catalyst			1: singulo:catalytic_reactor/muon_catalyst_recycled
+item	singulo:spent_muon_catalyst	Spent Muon Catalyst			1: singulo:catalytic_reactor/muon_bundle_recycled
+item	singulo:spent_singularity_core	Spent Singularity Core			1: singulo:catalytic_reactor/time_crystal_catalyst_recycled
+item	singulo:spent_time_crystal_catalyst	Spent Time Crystal Catalyst			1: singulo:catalytic_reactor/bose_condensate_catalyst_recycled
+item	singulo:spiral_pasta	Spiral Pasta	nutrition 8, saturation 11.2	loot singulo:chests/lab_kitchen
+item	singulo:split_monitor	Split Monitor		recipe crafting_shaped×1 [singulo:crafting/split_monitor]; mined singulo:split_monitor
+item	singulo:sports_drink	Sports Drink	nutrition 2, saturation 0.8	loot singulo:chests/lab_kitchen
+item	singulo:standby_dock	Android Standby Dock		recipe crafting_shaped×1 [singulo:crafting/standby_dock]; mined singulo:standby_dock
+item	singulo:stardust	Stardust		mined singulo:meteorite_core, singulo:stardust_cluster; loot singulo:raid/stellar	4: singulo:crafting/galaxy_projector, singulo:laser_cooler/cold_atoms (+2)
+item	singulo:stardust_cluster	Stardust Cluster		mined singulo:stardust_cluster
+item	singulo:status_lamp	Status Lamp		recipe crafting_shaped×1 [singulo:crafting/status_lamp]; mined singulo:status_lamp; loot singulo:ruins/orbital_drop_pod
+item	singulo:steel_blend	Steel Blend		recipe crafting_shapeless×1 [singulo:crafting/steel_blend]	2: singulo:blasting/steel_ingot, singulo:kiln/steel_ingot
+item	singulo:steel_ingot	Steel Ingot			543: advanced_ae:eaelargeappupgrade, advanced_ae:smallappupgrade (+541)
+item	singulo:steel_plate	Steel Plate			499: alloyed:crafting/steel_catwalk, alloyed:crafting/steel_mesh_fence (+497)
+item	singulo:stellar_lure_catalyst	Stellar Lure Catalyst		recipe singulo:machine×1 [singulo:precision_assembler/stellar_lure_catalyst]
+item	singulo:strange_matter	Strange Matter		mined singulo:strange_matter	1: singulo:degenerate_compactor/degenerate_matter_shell_from_strange_matter
+item	singulo:strange_matter_collector	Strange Matter Collector		recipe singulo:machine×1 [singulo:precision_assembler/strange_matter_collector]; mined singulo:strange_matter_collector
+item	singulo:striped_ruin_panel	Striped Ruin Panel		recipe crafting_shaped×1 [singulo:crafting/striped_ruin_panel]; mined singulo:striped_ruin_panel
+item	singulo:superconducting_cable	Superconducting Cable		recipe crafting_shaped×1, crafting_shapeless×1 [singulo:crafting/superconducting_cable (+1)]; mined singulo:superconducting_cable	2: singulo:cryogenic_cooling_tower/topological_wire_from_superconducting_cable, singulo:precision_assembler/inertial_control_gauntlet
+item	singulo:superconducting_coil	Superconducting Coil		recipe singulo:machine×1 [singulo:cryogenic_cooling_tower/superconducting_coil]; loot singulo:chests/lab_supplies, singulo:entities/facility_android, singulo:raid/stage_2 (+5)	120: singulo:crafting/accelerator_controller, singulo:crafting/accelerator_focusing_magnet (+118)
+item	singulo:superconducting_wire	Superconducting Wire		recipe singulo:machine×1 [singulo:cryogenic_cooling_tower/superconducting_wire]; loot singulo:sealed/tier_2	16: singulo:archive_terminal/restore_quantum_data_fragment, singulo:crafting/accelerator_tube (+14)
+item	singulo:superfluid_conduit	Superfluid Conduit		recipe singulo:machine×1 [singulo:cryogenic_cooling_tower/superfluid_conduit]; mined singulo:superfluid_conduit	1: singulo:degenerate_compactor/horizon_duct
+item	singulo:surveillance_server	Surveillance Server		recipe crafting_shaped×1 [singulo:crafting/surveillance_server]; mined singulo:surveillance_server
+item	singulo:survey_glasses	Survey Glasses		recipe crafting_shaped×1 [singulo:crafting/survey_glasses]
+item	singulo:suspension_crown	Suspension Crown		recipe crafting_shaped×1 [singulo:crafting/suspension_crown]; mined singulo:suspension_crown
+item	singulo:suspension_reservoir	Suspension Reservoir		recipe crafting_shaped×1 [singulo:crafting/suspension_reservoir]; mined singulo:suspension_reservoir
+item	singulo:suspension_strut	Suspension Strut		recipe crafting_shaped×1 [singulo:crafting/suspension_strut]; mined singulo:suspension_strut
+item	singulo:tactical_composite	Tactical Composite		loot singulo:raid/stage_2, singulo:raid/stage_3, singulo:raid/stage_4 (+7)	14: singulo:precision_assembler/android_armor_plate_2, singulo:precision_assembler/android_armor_plate_3 (+12)
+item	singulo:telescope_mount	Antenna Mount		recipe crafting_shaped×1 [singulo:crafting/telescope_mount]; mined singulo:telescope_mount
+item	singulo:telescope_objective	Radio Receiver		recipe crafting_shaped×1 [singulo:crafting/telescope_objective]; mined singulo:telescope_objective
+item	singulo:telescope_tube	Antenna Mast		recipe crafting_shaped×1 [singulo:crafting/telescope_tube]; mined singulo:telescope_tube
+item	singulo:temporal_key	Temporal Key		recipe singulo:machine×1 [singulo:precision_assembler/temporal_key]
+item	singulo:terminus_record	Terminus Record		recipe singulo:machine×1 [singulo:singularity_encapsulator/terminus_record]
+item	singulo:thermocouple_module	Thermocouple Module		recipe crafting_shaped×1 [singulo:crafting/thermocouple_module]; loot singulo:sealed/tier_1	3: singulo:crafting/peltier_cooler, singulo:crafting/thermoelectric_generator (+1)
+item	singulo:thermoelectric_generator	Thermoelectric Generator		recipe crafting_shaped×1 [singulo:crafting/thermoelectric_generator]; mined singulo:thermoelectric_generator
+item	singulo:tidal_draw_ring	Tidal Draw Ring		recipe crafting_shaped×1 [singulo:crafting/tidal_draw_ring]; mined singulo:tidal_draw_ring	1: singulo:crafting/tidal_spindle
+item	singulo:tidal_filament	Tidal Filament		recipe singulo:machine×1 [singulo:tidal_spindle/tidal_filament]	6: singulo:precision_assembler/wormhole_seam_upgrade, singulo_arsenal:collapsar_chestplate (+4)
+item	singulo:tidal_spindle	Tidal Spindle		recipe crafting_shaped×1 [singulo:crafting/tidal_spindle]; mined singulo:tidal_spindle
+item	singulo:tidal_spindle_cradle	Spool Cradle		recipe crafting_shaped×1 [singulo:crafting/tidal_spindle_cradle]; mined singulo:tidal_spindle_cradle
+item	singulo:tiled_ruin_panel	Tiled Ruin Panel		recipe crafting_shaped×1 [singulo:crafting/tiled_ruin_panel]; mined singulo:tiled_ruin_panel	6: singulo:crafting/tiled_ruin_panel_slab, singulo:crafting/tiled_ruin_panel_stairs (+4)
+item	singulo:tiled_ruin_panel_slab	Tiled Ruin Panel Slab		recipe crafting_shaped×1, stonecutting×1 [singulo:crafting/tiled_ruin_panel_slab (+1)]; mined singulo:tiled_ruin_panel_slab
+item	singulo:tiled_ruin_panel_stairs	Tiled Ruin Panel Stairs		recipe crafting_shaped×1, stonecutting×1 [singulo:crafting/tiled_ruin_panel_stairs (+1)]; mined singulo:tiled_ruin_panel_stairs
+item	singulo:tiled_ruin_panel_wall	Tiled Ruin Panel Wall		recipe crafting_shaped×1, stonecutting×1 [singulo:crafting/tiled_ruin_panel_wall (+1)]; mined singulo:tiled_ruin_panel_wall
+item	singulo:time_crystal_catalyst	Time Crystal Catalyst		recipe singulo:machine×2 [singulo:catalytic_reactor/time_crystal_catalyst_recycled (+1)]	19: singulo:casimir_cavity/exotic_matter, singulo:precision_assembler/degenerate_nucleus_reconstructed (+17)
+item	singulo:time_crystal_incubator	Time Crystal Incubator		recipe singulo:machine×1 [singulo:precision_assembler/time_crystal_incubator]; mined singulo:time_crystal_incubator
+item	singulo:time_crystal_module	Time Crystal Module		recipe singulo:machine×1 [singulo:precision_assembler/time_crystal_module]	16: singulo:crafting/jet_forge_core, singulo:crafting/smes_module (+14)
+item	singulo:time_crystal_seed	Time Crystal Seed		recipe singulo:machine×1 [singulo:time_crystal_incubator/restore_degraded_time_crystal_seed]	1: singulo:time_crystal_incubator/time_crystal_catalyst
+item	singulo:tipler_bearing	T-Cylinder Bearing		recipe singulo:machine×1 [singulo:precision_assembler/tipler_bearing]; mined singulo:tipler_bearing
+item	singulo:tipler_core	T-Core		recipe singulo:machine×1 [singulo:precision_assembler/tipler_core]; mined singulo:tipler_core
+item	singulo:tipler_frame	T-Cylinder Frame		recipe singulo:machine×1 [singulo:precision_assembler/tipler_frame]; mined singulo:tipler_frame	5: singulo:precision_assembler/tipler_bearing, singulo:precision_assembler/tipler_core (+3)
+item	singulo:tipler_holder	T-Cylinder Time Crystal Holder		recipe singulo:machine×1 [singulo:precision_assembler/tipler_holder]; mined singulo:tipler_holder
+item	singulo:tipler_housing	T-Cylinder Housing		recipe singulo:machine×1 [singulo:precision_assembler/tipler_housing]; mined singulo:tipler_housing
+item	singulo:tipler_window	T-Cylinder Window		recipe singulo:machine×1 [singulo:precision_assembler/tipler_window]; mined singulo:tipler_window
+item	singulo:topological_wire	Topological Wire		recipe singulo:machine×2 [singulo:cryogenic_cooling_tower/topological_wire (+1)]; mined singulo:topological_wire	9: singulo:degenerate_compactor/horizon_bus, singulo:precision_assembler/casimir_cavity_controller (+7)
+item	singulo:toroidal_magnetic_coil	Toroidal Magnetic Coil		recipe singulo:machine×1 [singulo:precision_assembler/toroidal_magnetic_coil]	4: singulo:crafting/smes_module, singulo:crafting/smes_module_from_cell (+2)
+item	singulo:trash_bin	Trash Bin		recipe crafting_shaped×1 [singulo:crafting/trash_bin]; mined singulo:trash_bin
+item	singulo:unfired_ceramic	Unfired Ceramic		recipe crafting_shapeless×2 [singulo:crafting/unfired_ceramic (+1)]	2: singulo:kiln/white_ceramic_composite, singulo:smelting/white_ceramic_composite
+item	singulo:unfired_phosphor	Unfired Phosphor		recipe crafting_shapeless×1 [singulo:crafting/unfired_phosphor]	1: singulo:kiln/glowstone_dust_from_phosphor
+item	singulo:unfired_teacup	Unfired Teacup		recipe crafting_shaped×1 [singulo:crafting/unfired_teacup]	2: singulo:kiln/android_teacup_from_kiln, singulo:smelting/android_teacup
+item	singulo:unstable_wormhole_mouth	Unstable Wormhole Mouth
+item	singulo:vacuum_jacketed_pipe	Vacuum-Jacketed Pipe		recipe crafting_shaped×1 [singulo:crafting/vacuum_jacketed_pipe]; mined singulo:vacuum_jacketed_pipe	2: singulo:cryogenic_cooling_tower/superfluid_conduit, singulo:precision_assembler/jet_forge_heat_sink
+item	singulo:vending_machine	Vending Machine		recipe crafting_shaped×1 [singulo:crafting/vending_machine]; mined singulo:vending_machine
+item	singulo:vented_ruin_panel	Vented Ruin Panel		recipe crafting_shaped×1 [singulo:crafting/vented_ruin_panel]; mined singulo:vented_ruin_panel
+item	singulo:video_cable	Video Cable		recipe crafting_shaped×1 [singulo:crafting/video_cable]; mined singulo:video_cable	2: singulo:crafting/split_monitor, singulo:crafting/surveillance_server
+item	singulo:void_collector	Void Collector		recipe singulo:machine×1 [singulo:precision_assembler/void_collector]; mined singulo:void_collector
+item	singulo:void_dust	Void Dust			3: singulo:precision_assembler/gravity_field_stabilizer, singulo:precision_assembler/wormhole_generator_focuser (+1)
+item	singulo:warden_breaker_module	Warden Breaker Module		recipe singulo:machine×1 [singulo:precision_assembler/warden_breaker_module]
+item	singulo:welded_hatch	Welded Hatch		mined singulo:welded_hatch
+item	singulo:whip_android_spawn_egg	Whip Android Spawn Egg
+item	singulo:white_ceramic_composite	White Ceramic Composite		recipe singulo:machine×1, smelting×1 [singulo:kiln/white_ceramic_composite (+1)]	42: singulo:crafting/android_capsule, singulo:crafting/basic_circuit (+40)
+item	singulo:white_glass_panel	White Glass Panel		recipe crafting_shaped×1 [singulo:crafting/white_glass_panel]; mined singulo:white_glass_panel	7: singulo:crafting/white_glass_panel_slab, singulo:crafting/white_glass_panel_stairs (+5)
+item	singulo:white_glass_panel_slab	White Glass Panel Slab		recipe crafting_shaped×1, stonecutting×1 [singulo:crafting/white_glass_panel_slab (+1)]; mined singulo:mixed_collapsar_glass_slab, singulo:mixed_glass_slab (+2)
+item	singulo:white_glass_panel_stairs	White Glass Panel Stairs		recipe crafting_shaped×1, stonecutting×1 [singulo:crafting/white_glass_panel_stairs (+1)]; mined singulo:white_glass_panel_stairs
+item	singulo:white_glass_panel_wall	White Glass Panel Wall		recipe crafting_shaped×1, stonecutting×1 [singulo:crafting/white_glass_panel_wall (+1)]; mined singulo:white_glass_panel_wall
+item	singulo:white_light_panel	Glowing White Panel		recipe crafting_shaped×1 [singulo:crafting/white_light_panel]; mined singulo:white_light_panel
+item	singulo:white_panel	White Panel		recipe crafting_shaped×1 [singulo:crafting/white_panel]; mined singulo:white_panel	13: singulo:crafting/camera_monitor, singulo:crafting/standby_dock (+11)
+item	singulo:white_panel_slab	White Panel Slab		recipe crafting_shaped×1, stonecutting×1 [singulo:crafting/white_panel_slab (+1)]; mined singulo:mixed_panel_glass_slab, singulo:mixed_panel_slab (+1)
+item	singulo:white_panel_stairs	White Panel Stairs		recipe crafting_shaped×1, stonecutting×1 [singulo:crafting/white_panel_stairs (+1)]; mined singulo:white_panel_stairs
+item	singulo:white_panel_wall	White Panel Wall		recipe crafting_shaped×1, stonecutting×1 [singulo:crafting/white_panel_wall (+1)]; mined singulo:white_panel_wall
+item	singulo:white_sliding_door	White Sliding Door		recipe crafting_shaped×1 [singulo:crafting/white_sliding_door]; mined singulo:white_sliding_door
+item	singulo:white_star_glass_panel	Starred White Glass Panel		recipe crafting_shaped×1 [singulo:crafting/white_star_glass_panel]; mined singulo:white_star_glass_panel
+item	singulo:wireless_power_module	Android Wireless Power Module		recipe singulo:machine×1 [singulo:precision_assembler/wireless_power_module]
+item	singulo:work_location_card	Work Location Card		recipe crafting_shaped×1 [singulo:crafting/work_location_card]
+item	singulo:worldline_anchor	Worldline Anchor (Small)		recipe crafting_shaped×1 [singulo:crafting/worldline_anchor]; mined singulo:worldline_anchor
+item	singulo:wormhole_drone_beacon	Wormhole Drone Beacon		recipe crafting_shaped×1 [singulo:crafting/wormhole_drone_beacon]; mined singulo:wormhole_drone_beacon
+item	singulo:wormhole_generator_coil	Wormhole Generator Field Coil		recipe singulo:machine×1 [singulo:precision_assembler/wormhole_generator_coil]; mined singulo:wormhole_generator_coil
+item	singulo:wormhole_generator_core	Wormhole Generator Core		recipe singulo:machine×1 [singulo:precision_assembler/wormhole_generator_core]; mined singulo:wormhole_generator_core
+item	singulo:wormhole_generator_focuser	Wormhole Generator Focuser		recipe singulo:machine×1 [singulo:precision_assembler/wormhole_generator_focuser]; mined singulo:wormhole_generator_focuser
+item	singulo:wormhole_generator_port	Wormhole Generator Port		recipe singulo:machine×1 [singulo:precision_assembler/wormhole_generator_port]; mined singulo:wormhole_generator_port
+item	singulo:wormhole_generator_shell	Wormhole Generator Shell		recipe singulo:machine×1 [singulo:precision_assembler/wormhole_generator_shell]; mined singulo:wormhole_generator_shell	5: singulo:precision_assembler/wormhole_generator_coil, singulo:precision_assembler/wormhole_generator_core (+3)
+item	singulo:wormhole_generator_window	Wormhole Generator Window		recipe singulo:machine×1 [singulo:precision_assembler/wormhole_generator_window]; mined singulo:wormhole_generator_window
+item	singulo:wormhole_mouth	Wormhole Mouth		mined singulo:wormhole_mouth
+item	singulo:wormhole_mouth_casing	Wormhole Mouth Casing		recipe singulo:machine×1 [singulo:precision_assembler/wormhole_mouth_casing]
+item	singulo:wormhole_port	Wormhole Port		recipe singulo:machine×1 [singulo:precision_assembler/wormhole_port]; mined singulo:wormhole_port
+item	singulo:wormhole_seam_upgrade	Wormhole Seam Upgrade		recipe singulo:machine×1 [singulo:precision_assembler/wormhole_seam_upgrade]
+item	singulo:wormhole_stabilizer	Wormhole Stabilizer		recipe singulo:machine×1 [singulo:precision_assembler/wormhole_stabilizer]; mined singulo:wormhole_stabilizer
+item	singulo:zero_gravity_block	Zero-Gravity Block		recipe singulo:machine×1 [singulo:precision_assembler/zero_gravity_block]; mined singulo:zero_gravity_block	4: singulo:crafting/gravity_lift, singulo:crafting/suspension_crown (+2)
+item	singulo:zero_gravity_controller	Zero-Gravity Control Box		recipe singulo:machine×1 [singulo:precision_assembler/zero_gravity_controller]; mined singulo:zero_gravity_controller
+item	singulo:zinc_dust	Zinc Dust			18: alchemistry:dissolver/dusts/zinc, alltheores:crafting/brass/alloy_blending_from_dust (+16)
+item	singulo:zinc_ingot	Zinc Ingot			81: advanced_ae:eaelargeappupgrade, advanced_ae:smallappupgrade (+79)
+structure	singulo:android_lab		singulo:avoiding, fluid_springs	singulo:android_lab spacing 102/38; 297 biomes: ars_elemental:blazing_forest, ars_elemental:cascading_forest, ars_elemental:flashing_forest (+294)
+structure	singulo:culture_facility		singulo:avoiding, top_layer_modification	singulo:culture_facility spacing 102/38; 297 biomes: ars_elemental:blazing_forest, ars_elemental:cascading_forest, ars_elemental:flashing_forest (+294)
+structure	singulo:final_lab		singulo:avoiding, top_layer_modification	singulo:final_lab spacing 154/60; 297 biomes: ars_elemental:blazing_forest, ars_elemental:cascading_forest, ars_elemental:flashing_forest (+294)
+structure	singulo:hangar		singulo:avoiding, top_layer_modification	singulo:hangar spacing 154/60; 297 biomes: ars_elemental:blazing_forest, ars_elemental:cascading_forest, ars_elemental:flashing_forest (+294)
+structure	singulo:meteor_crater		singulo:meteor_crater, surface_structures	singulo:meteor_crater spacing 56/20; 15 biomes: minecraft:badlands, minecraft:birch_forest, minecraft:desert (+12)
+structure	singulo:observation_post		singulo:graded, surface_structures	singulo:observation_post spacing 64/24; 8 biomes: minecraft:badlands, minecraft:desert, minecraft:meadow (+5)
+structure	singulo:orbital_drop_pod		singulo:orbital_drop_pod, surface_structures	singulo:orbital_drop_pod spacing 48/20; 12 biomes: minecraft:badlands, minecraft:birch_forest, minecraft:desert (+9)
+structure	singulo:research_building		singulo:avoiding, top_layer_modification	singulo:research_building spacing 90/32; 297 biomes: ars_elemental:blazing_forest, ars_elemental:cascading_forest, ars_elemental:flashing_forest (+294)
+structure	singulo:sunken_reactor		singulo:avoiding, top_layer_modification	singulo:sunken_reactor spacing 180/72; 297 biomes: ars_elemental:blazing_forest, ars_elemental:cascading_forest, ars_elemental:flashing_forest (+294)

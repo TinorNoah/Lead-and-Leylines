@@ -1,0 +1,18 @@
+kind	id	name	stats	obtain	used_in
+effect	aquamirae_nouveau:cornelia_vortex	Cornelia's Vortex
+effect	aquamirae_nouveau:eel_roar	Eel Roar
+entity-other	aquamirae_nouveau:spell_abyssal_shard	entity.aquamirae_nouveau.spell_abyssal_shard	misc
+entity-other	aquamirae_nouveau:spell_maze_rose	entity.aquamirae_nouveau.spell_maze_rose	misc
+entity-other	aquamirae_nouveau:spell_terrible_chakram	entity.aquamirae_nouveau.spell_terrible_chakram	misc
+item	aquamirae_nouveau:glyph_abyssal_shard	Glyph of Abyssal Shard		recipe ars_nouveau:glyph×1 [aquamirae_nouveau:glyph_abyssal_shard]
+item	aquamirae_nouveau:glyph_armor_burst	Glyph of Armor Burst		recipe ars_nouveau:glyph×1 [aquamirae_nouveau:glyph_armor_burst]
+item	aquamirae_nouveau:glyph_armor_shatter	Glyph of Armor Shatter		recipe ars_nouveau:glyph×1 [aquamirae_nouveau:glyph_armor_shatter]
+item	aquamirae_nouveau:glyph_cornelia_vortex	Glyph of Cornelia's Vortex		recipe ars_nouveau:glyph×1 [aquamirae_nouveau:glyph_cornelia_vortex]
+item	aquamirae_nouveau:glyph_eel_bite	Glyph of Siphoning Bite		recipe ars_nouveau:glyph×1 [aquamirae_nouveau:glyph_eel_bite]
+item	aquamirae_nouveau:glyph_eel_roar	Glyph of Eel Roar		recipe ars_nouveau:glyph×1 [aquamirae_nouveau:glyph_eel_roar]
+item	aquamirae_nouveau:glyph_fury_of_the_depths	Glyph of Fury of the Depths		recipe ars_nouveau:glyph×1 [aquamirae_nouveau:glyph_fury_of_the_depths]
+item	aquamirae_nouveau:glyph_health_burst	Glyph of Health Burst		recipe ars_nouveau:glyph×1 [aquamirae_nouveau:glyph_health_burst]
+item	aquamirae_nouveau:glyph_maze_rose	Glyph of Maze Rose		recipe ars_nouveau:glyph×1 [aquamirae_nouveau:glyph_maze_rose]
+item	aquamirae_nouveau:glyph_resilience_of_the_depths	Glyph of Resilience of the Depths		recipe ars_nouveau:glyph×1 [aquamirae_nouveau:glyph_resilience_of_the_depths]
+item	aquamirae_nouveau:glyph_scyphoid_sting	Glyph of Scyphoid Sting		recipe ars_nouveau:glyph×1 [aquamirae_nouveau:glyph_scyphoid_sting]
+item	aquamirae_nouveau:glyph_terrible_chakram	Glyph of Terrible Chakram		recipe ars_nouveau:glyph×1 [aquamirae_nouveau:glyph_terrible_chakram]

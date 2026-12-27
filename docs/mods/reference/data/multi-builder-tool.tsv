@@ -1,0 +1,3 @@
+kind	id	name	stats	obtain	used_in
+item	mbtool:mbtool	Multibuilder Tool		recipe crafting_shaped×1 [mbtool:mbtool]
+item	mbtool:structure_request	Structure Materials

@@ -1,0 +1,49 @@
+kind	id	name	stats	obtain	used_in
+entity	just_in_nether:bullkin	Bullkin	monster, health 20, damage 3	spawns in 2 biomes: minecraft:nether_wastes, minecraft:warped_forest; structure spawns just_in_nether:bullkin_bastion	loot just_in_nether:entities/bullkin
+entity	just_in_nether:bullkin_brute	Bullkin Brute	monster, health 40, damage 6, armor 2	spawns in 2 biomes: minecraft:nether_wastes, minecraft:warped_forest; structure spawns just_in_nether:bullkin_bastion	loot just_in_nether:entities/bullkin_brute
+entity	just_in_nether:bullkindar	Bullkindar	monster, health 330, damage 13, armor 7	spawns in 2 biomes: minecraft:nether_wastes, minecraft:warped_forest	loot just_in_nether:entities/bullkindar
+entity	just_in_nether:dullkin	Dullkin	monster, health 30, damage 5	spawns in 2 biomes: minecraft:nether_wastes, minecraft:warped_forest	loot just_in_nether:entities/dullkin
+entity	just_in_nether:pigmar	Pigmar	monster, health 350, damage 15, armor 8	spawns in 2 biomes: minecraft:crimson_forest, minecraft:nether_wastes	loot just_in_nether:entities/pigmar
+entity	just_in_nether:zombified_bullkin	Zombified Bullkin	monster, health 20, damage 4, armor 1.5	spawns in 1 biomes: minecraft:nether_wastes; structure spawns just_in_nether:bullkin_bastion	loot just_in_nether:entities/zombified_bullkin
+entity	just_in_nether:zombified_dullkin	Dullkin	monster, health 30, damage 5	spawns in 2 biomes: minecraft:nether_wastes, minecraft:warped_forest	loot just_in_nether:entities/zombified_dullkin
+item	just_in_nether:bullkin_brute_spawn_egg	Bullkin Brute Spawn Egg
+item	just_in_nether:bullkin_head	Bullkin Head		mined just_in_nether:bullkin_head
+item	just_in_nether:bullkin_spawn_egg	Bullkin Spawn Egg
+item	just_in_nether:bullkindar_spawn_egg	Bullkindar Spawn Egg
+item	just_in_nether:cruorite	Cruorite		recipe blasting×1 [just_in_nether:cruorite_blast]
+item	just_in_nether:devourite	Devourite		recipe blasting×1 [just_in_nether:avatrite_blast]
+item	just_in_nether:dullkin_spawn_egg	Dullkin Spawn Egg
+item	just_in_nether:kindarx	Kindarx	durability 1276, attack_damage +12.5 mainhand, attack_speed -3.2 mainhand, epicfight:stamina -4.5 mainhand, epicfight_poise:poise_damage +300 mainhand, epicfight_poise:stance_damage +15 mainhand	loot just_in_nether:entities/bullkindar	1: just_in_nether:cruorite_blast
+item	just_in_nether:modular_axe_cruorite	Modular Broadsword Devourite	attack_damage -1 mainhand, attack_speed -4 mainhand, epicfight:stamina -4.5 mainhand, epicfight_poise:poise_damage +300 mainhand, epicfight_poise:stance_damage +15 mainhand
+item	just_in_nether:modular_axe_devourite	Modular Broadsword Devourite	attack_damage -1 mainhand, attack_speed -4 mainhand, epicfight:stamina -4.5 mainhand, epicfight_poise:poise_damage +300 mainhand, epicfight_poise:stance_damage +15 mainhand
+item	just_in_nether:modular_bow_cruorite	Bow
+item	just_in_nether:modular_bow_devourite	Bow
+item	just_in_nether:modular_broadsword_cruorite	Broadsword	attack_damage -1 mainhand, attack_speed -4 mainhand, epicfight:stamina -4.5 mainhand, epicfight_poise:poise_damage +300 mainhand, epicfight_poise:stance_damage +15 mainhand
+item	just_in_nether:modular_broadsword_devourite	Broadsword	attack_damage -1 mainhand, attack_speed -4 mainhand, epicfight:stamina -4.5 mainhand, epicfight_poise:poise_damage +300 mainhand, epicfight_poise:stance_damage +15 mainhand
+item	just_in_nether:modular_crossbow_cruorite	Crossbow
+item	just_in_nether:modular_crossbow_devourite	Crossbow
+item	just_in_nether:modular_dagger_cruorite	Modular Broadsword Devourite	attack_damage -1 mainhand, attack_speed -4 mainhand, epicfight:stamina -4.5 mainhand, epicfight_poise:poise_damage +300 mainhand, epicfight_poise:stance_damage +15 mainhand
+item	just_in_nether:modular_dagger_devourite	Modular Broadsword Devourite	attack_damage -1 mainhand, attack_speed -4 mainhand, epicfight:stamina -4.5 mainhand, epicfight_poise:poise_damage +300 mainhand, epicfight_poise:stance_damage +15 mainhand
+item	just_in_nether:modular_hammer_cruorite	Modular Broadsword Devourite	attack_damage -1 mainhand, attack_speed -4 mainhand, epicfight:stamina -4.5 mainhand, epicfight_poise:poise_damage +300 mainhand, epicfight_poise:stance_damage +15 mainhand
+item	just_in_nether:modular_hammer_devourite	Modular Broadsword Devourite	attack_damage -1 mainhand, attack_speed -4 mainhand, epicfight:stamina -4.5 mainhand, epicfight_poise:poise_damage +300 mainhand, epicfight_poise:stance_damage +15 mainhand
+item	just_in_nether:modular_hoe_cruorite	Modular Broadsword Devourite	attack_damage -1 mainhand, attack_speed -4 mainhand, epicfight:stamina -4.5 mainhand, epicfight_poise:poise_damage +300 mainhand, epicfight_poise:stance_damage +15 mainhand
+item	just_in_nether:modular_hoe_devourite	Modular Broadsword Devourite	attack_damage -1 mainhand, attack_speed -4 mainhand, epicfight:stamina -4.5 mainhand, epicfight_poise:poise_damage +300 mainhand, epicfight_poise:stance_damage +15 mainhand
+item	just_in_nether:modular_katana_cruorite	Modular Broadsword Devourite	attack_damage -1 mainhand, attack_speed -4 mainhand, epicfight:stamina -4.5 mainhand, epicfight_poise:poise_damage +300 mainhand, epicfight_poise:stance_damage +15 mainhand
+item	just_in_nether:modular_katana_devourite	Modular Broadsword Devourite	attack_damage -1 mainhand, attack_speed -4 mainhand, epicfight:stamina -4.5 mainhand, epicfight_poise:poise_damage +300 mainhand, epicfight_poise:stance_damage +15 mainhand
+item	just_in_nether:modular_pickaxe_cruorite	Modular Broadsword Devourite	attack_damage -1 mainhand, attack_speed -4 mainhand, epicfight:stamina -4.5 mainhand, epicfight_poise:poise_damage +300 mainhand, epicfight_poise:stance_damage +15 mainhand
+item	just_in_nether:modular_pickaxe_devourite	Modular Broadsword Devourite	attack_damage -1 mainhand, attack_speed -4 mainhand, epicfight:stamina -4.5 mainhand, epicfight_poise:poise_damage +300 mainhand, epicfight_poise:stance_damage +15 mainhand
+item	just_in_nether:modular_shovel_cruorite	Modular Broadsword Devourite	attack_damage -1 mainhand, attack_speed -4 mainhand, epicfight:stamina -4.5 mainhand, epicfight_poise:poise_damage +300 mainhand, epicfight_poise:stance_damage +15 mainhand
+item	just_in_nether:modular_shovel_devourite	Modular Broadsword Devourite	attack_damage -1 mainhand, attack_speed -4 mainhand, epicfight:stamina -4.5 mainhand, epicfight_poise:poise_damage +300 mainhand, epicfight_poise:stance_damage +15 mainhand
+item	just_in_nether:modular_spear_cruorite	Modular Broadsword Devourite	attack_damage -1 mainhand, attack_speed -4 mainhand, epicfight:stamina -4.5 mainhand, epicfight_poise:poise_damage +300 mainhand, epicfight_poise:stance_damage +15 mainhand
+item	just_in_nether:modular_spear_devourite	Modular Broadsword Devourite	attack_damage -1 mainhand, attack_speed -4 mainhand, epicfight:stamina -4.5 mainhand, epicfight_poise:poise_damage +300 mainhand, epicfight_poise:stance_damage +15 mainhand
+item	just_in_nether:modular_sword_cruorite	Modular Broadsword Devourite	attack_damage -1 mainhand, attack_speed -4 mainhand, epicfight:stamina -4.5 mainhand, epicfight_poise:poise_damage +300 mainhand, epicfight_poise:stance_damage +15 mainhand
+item	just_in_nether:modular_sword_devourite	Modular Broadsword Devourite	attack_damage -1 mainhand, attack_speed -4 mainhand, epicfight:stamina -4.5 mainhand, epicfight_poise:poise_damage +300 mainhand, epicfight_poise:stance_damage +15 mainhand
+item	just_in_nether:modular_throwing_disc_cruorite	Modular Broadsword Devourite	attack_damage -1 mainhand, attack_speed -4 mainhand, epicfight:stamina -4.5 mainhand, epicfight_poise:poise_damage +300 mainhand, epicfight_poise:stance_damage +15 mainhand
+item	just_in_nether:modular_throwing_disc_devourite	Modular Broadsword Devourite	attack_damage -1 mainhand, attack_speed -4 mainhand, epicfight:stamina -4.5 mainhand, epicfight_poise:poise_damage +300 mainhand, epicfight_poise:stance_damage +15 mainhand
+item	just_in_nether:modular_vihuela_cruorite	Modular Broadsword Devourite	attack_damage -1 mainhand, attack_speed -4 mainhand, epicfight:stamina -4.5 mainhand, epicfight_poise:poise_damage +300 mainhand, epicfight_poise:stance_damage +15 mainhand
+item	just_in_nether:modular_vihuela_devourite	Modular Broadsword Devourite	attack_damage -1 mainhand, attack_speed -4 mainhand, epicfight:stamina -4.5 mainhand, epicfight_poise:poise_damage +300 mainhand, epicfight_poise:stance_damage +15 mainhand
+item	just_in_nether:pigar	Pigar	durability 1276, attack_damage +11 mainhand, attack_speed -2.9 mainhand, epicfight:stamina -3 mainhand, epicfight_poise:poise_damage +200 mainhand, epicfight_poise:stance_damage +10 mainhand	loot just_in_nether:entities/pigmar	1: just_in_nether:avatrite_blast
+item	just_in_nether:pigmar_spawn_egg	Pigmar Spawn Egg
+item	just_in_nether:zombified_bullkin_spawn_egg	Zombified Bullkin Spawn Egg
+item	just_in_nether:zombified_dullkin_spawn_egg	Dullkin Spawn Egg
+structure	just_in_nether:bullkin_bastion		minecraft:jigsaw, surface_structures	just_in_nether:bullkin_bastion_set spacing 48/16; 19 biomes: betternether:gravel_desert, betternether:nether_grasslands, betternether:nether_jungle (+16)

@@ -1,0 +1,5 @@
+kind	id	name	stats	obtain	used_in
+item	create_integrated_farming:chicken_roost	Chicken Roost		mined create_integrated_farming:chicken_roost
+item	create_integrated_farming:fishing_net	Fishing Net		recipe crafting_shaped×1 [create_integrated_farming:crafting/fishing_net]; mined create_integrated_farming:fishing_net
+item	create_integrated_farming:roost	Roost		recipe crafting_shaped×1 [create_integrated_farming:crafting/roost]; mined create_integrated_farming:roost
+item	create_integrated_farming:vacuum_harvester	Vacuum Harvester		recipe crafting_shapeless×1 [create_integrated_farming:crafting/vacuum_harvester]; mined create_integrated_farming:vacuum_harvester

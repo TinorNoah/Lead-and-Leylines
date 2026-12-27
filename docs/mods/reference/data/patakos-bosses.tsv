@@ -1,0 +1,59 @@
+kind	id	name	stats	obtain	used_in
+block	patakos_bosses:cauldron_part	Offering Cauldron	hardness -1
+block	patakos_bosses:colossus_chest	Colossus Chest	hardness -1
+block	patakos_bosses:god_statue	God Statue	hardness -1
+block	patakos_bosses:lair_portal	Lair Portal	hardness -1
+block	patakos_bosses:spoils_chest	Spoils Chest	hardness -1
+block	patakos_bosses:temporary_ice	Frost Ice	hardness 0.5
+dimension	patakos_bosses:colossus_lair		LairGenerator (43529797)     preset     = none     features   = minecraft(1), apotheosis(6), netherite_tweaks_luna(8)	1 biomes
+effect	patakos_bosses:minerva_wisdom	Wisdom of Minerva
+effect	patakos_bosses:pluto_pact	Pact of Pluto
+entity	patakos_bosses:crystal_colossus	Crystal Colossus	monster, health 1024, damage 28.8, armor 20
+entity	patakos_bosses:crystal_guardian	Crystal Guardian	monster, health 20, damage 8, armor 6
+entity	patakos_bosses:frost_wendigo	Frost Wendigo	monster, health 400, damage 13, armor 6		loot patakos_bosses:entities/frost_wendigo
+entity	patakos_bosses:hollow_sentinel	Hollow Sentinel	monster, health 400, damage 14, armor 8		loot patakos_bosses:entities/hollow_sentinel
+entity	patakos_bosses:terracotta_bandit	Terracotta Bandit	monster, health 400, damage 12, armor 10		loot patakos_bosses:entities/terracotta_bandit
+entity	patakos_bosses:wheat_knight	Wheat Knight	monster, health 400, damage 12, armor 14		loot patakos_bosses:entities/wheat_knight
+entity-other	patakos_bosses:crystal_shard	Crystal Shard	misc
+entity-other	patakos_bosses:crystal_spike	Crystal Spike	misc
+entity-other	patakos_bosses:energy_crystal	Energy Crystal	misc
+entity-other	patakos_bosses:missile	Projectile	misc
+item	patakos_bosses:blue_crystal_block	Blue Crystal Block		mined patakos_bosses:blue_crystal_block
+item	patakos_bosses:blue_crystal_cluster	Blue Crystal Cluster		mined patakos_bosses:blue_crystal_cluster
+item	patakos_bosses:colossus_heart	Heart of the Colossus
+item	patakos_bosses:crystal_colossus_spawn_egg	Crystal Colossus Spawn Egg
+item	patakos_bosses:crystal_heart	Crystal Heart		loot patakos_bosses:chests/colossus_reward
+item	patakos_bosses:crystal_key	Colossus Key		loot patakos_bosses:chests/colossus_reward
+item	patakos_bosses:crystal_shard	Crystal Shard
+item	patakos_bosses:dynamite	Dynamite
+item	patakos_bosses:forge_essence	Essence of the Forge			1: patakos_bosses:vulcano_map
+item	patakos_bosses:frost_wendigo_spawn_egg	Frost Wendigo Spawn Egg
+item	patakos_bosses:hollow_sentinel_spawn_egg	Hollow Sentinel Spawn Egg
+item	patakos_bosses:key_altar	Key Altar
+item	patakos_bosses:key_bit	Terracotta Key Bit		loot patakos_bosses:entities/terracotta_bandit
+item	patakos_bosses:key_bow	Golden Key Bow		loot patakos_bosses:entities/wheat_knight
+item	patakos_bosses:key_shank	Amber Key Shank		loot patakos_bosses:entities/hollow_sentinel
+item	patakos_bosses:key_teeth	Frost Key Teeth		loot patakos_bosses:entities/frost_wendigo
+item	patakos_bosses:marte_map	Map of Mars		recipe crafting_shaped×1 [patakos_bosses:marte_map]
+item	patakos_bosses:marte_statuette	Mars Statuette		recipe patakos_bosses:statuette×1 [patakos_bosses:marte_statuette]; mined patakos_bosses:marte_statuette
+item	patakos_bosses:master_key	Master Key
+item	patakos_bosses:minerva_map	Map of Minerva		recipe crafting_shaped×1 [patakos_bosses:minerva_map]
+item	patakos_bosses:minerva_statuette	Minerva Statuette		recipe patakos_bosses:statuette×1 [patakos_bosses:minerva_statuette]; mined patakos_bosses:minerva_statuette
+item	patakos_bosses:pluton_map	Map of Pluto		recipe crafting_shaped×1 [patakos_bosses:pluton_map]
+item	patakos_bosses:pluton_statuette	Pluto Statuette		recipe patakos_bosses:statuette×1 [patakos_bosses:pluton_statuette]; mined patakos_bosses:pluton_statuette
+item	patakos_bosses:portal_pedestal	Portal Pedestal
+item	patakos_bosses:purple_crystal_block	Purple Crystal Block		mined patakos_bosses:purple_crystal_block
+item	patakos_bosses:purple_crystal_cluster	Purple Crystal Cluster		mined patakos_bosses:purple_crystal_cluster
+item	patakos_bosses:razor_leaf	Razor Leaf
+item	patakos_bosses:terracotta_bandit_spawn_egg	Terracotta Bandit Spawn Egg
+item	patakos_bosses:underworld_soul	Soul of the Underworld			1: patakos_bosses:pluton_map
+item	patakos_bosses:vulcano_map	Map of Vulcan		recipe crafting_shaped×1 [patakos_bosses:vulcano_map]
+item	patakos_bosses:vulcano_statuette	Vulcan Statuette		recipe patakos_bosses:statuette×1 [patakos_bosses:vulcano_statuette]; mined patakos_bosses:vulcano_statuette
+item	patakos_bosses:war_heart	Heart of War			1: patakos_bosses:marte_map
+item	patakos_bosses:wheat_knight_spawn_egg	Wheat Knight Spawn Egg
+item	patakos_bosses:wisdom_fragment	Fragment of Wisdom			1: patakos_bosses:minerva_map
+structure	patakos_bosses:marte_sanctuary		minecraft:jigsaw, surface_structures	patakos_bosses:sanctuaries spacing 250/220; 3 biomes: minecraft:plains, minecraft:savanna, minecraft:sunflower_plains
+structure	patakos_bosses:minerva_sanctuary		minecraft:jigsaw, surface_structures	patakos_bosses:sanctuaries spacing 250/220; 3 biomes: minecraft:cherry_grove, minecraft:flower_forest, minecraft:meadow
+structure	patakos_bosses:pluton_sanctuary		minecraft:jigsaw, surface_structures	patakos_bosses:sanctuaries spacing 250/220; 2 biomes: minecraft:desert, minecraft:snowy_plains
+structure	patakos_bosses:portal_room		patakos_bosses:portal_room, underground_structures	patakos_bosses:portal_room spacing 188/160; 297 biomes: ars_elemental:blazing_forest, ars_elemental:cascading_forest, ars_elemental:flashing_forest (+294)
+structure	patakos_bosses:vulcano_sanctuary		minecraft:jigsaw, surface_structures	patakos_bosses:sanctuaries spacing 250/220; 3 biomes: minecraft:badlands, minecraft:savanna_plateau, minecraft:wooded_badlands

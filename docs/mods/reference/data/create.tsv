@@ -1,0 +1,789 @@
+kind	id	name	stats	obtain	used_in
+block	create:andesite_belt_funnel	Andesite Belt Funnel	hardness 1.5
+block	create:belt	Belt	hardness 0.8
+block	create:black_nixie_tube	Black Nixie Tube	hardness 3
+block	create:black_sail	Black Sail	hardness 2
+block	create:blue_nixie_tube	Blue Nixie Tube	hardness 3
+block	create:blue_sail	Blue Sail	hardness 2
+block	create:brass_belt_funnel	Brass Belt Funnel	hardness 3
+block	create:brown_nixie_tube	Brown Nixie Tube	hardness 3
+block	create:brown_sail	Brown Sail	hardness 2
+block	create:chocolate	Chocolate	hardness 100	recipe create:mixing×2, create:sequenced_assembly×8 [create:mixing/chocolate (+9)]
+block	create:copycat_bars	Copycat Bars	hardness 0
+block	create:copycat_base	Copycat Base	hardness 3
+block	create:crushing_wheel_controller	Crushing Wheel Controller	hardness 0
+block	create:cyan_nixie_tube	Cyan Nixie Tube	hardness 3
+block	create:cyan_sail	Cyan Sail	hardness 2
+block	create:encased_fluid_pipe	Encased Fluid Pipe	hardness 3
+block	create:fake_track	Track Marker for Maps	hardness 0
+block	create:glass_fluid_pipe	Glass Fluid Pipe	hardness 3
+block	create:gray_nixie_tube	Gray Nixie Tube	hardness 3
+block	create:gray_sail	Gray Sail	hardness 2
+block	create:green_nixie_tube	Green Nixie Tube	hardness 3
+block	create:green_sail	Green Sail	hardness 2
+block	create:honey	Honey	hardness 100	recipe create:emptying×1, create:mixing×1 [create:emptying/honey_bottle (+1)]
+block	create:large_bogey	Large Bogey	hardness 3
+block	create:lectern_controller	Lectern Controller	hardness 2.5
+block	create:light_blue_nixie_tube	Light Blue Nixie Tube	hardness 3
+block	create:light_blue_sail	Light Blue Sail	hardness 2
+block	create:light_gray_nixie_tube	Light Gray Nixie Tube	hardness 3
+block	create:light_gray_sail	Light Gray Sail	hardness 2
+block	create:lime_nixie_tube	Lime Nixie Tube	hardness 3
+block	create:lime_sail	Lime Sail	hardness 2
+block	create:lit_blaze_burner	Lit Blaze Burner	hardness 3
+block	create:magenta_nixie_tube	Magenta Nixie Tube	hardness 3
+block	create:magenta_sail	Magenta Sail	hardness 2
+block	create:mechanical_piston_head	Mechanical Piston Head	hardness 1.5
+block	create:metal_girder_encased_shaft	Metal Girder Encased Shaft	hardness 3
+block	create:minecart_anchor	Minecart Anchor	hardness 1.5
+block	create:orange_sail	Orange Sail	hardness 2
+block	create:pink_nixie_tube	Pink Nixie Tube	hardness 3
+block	create:pink_sail	Pink Sail	hardness 2
+block	create:powered_shaft	Powered Shaft	hardness 1.5
+block	create:pulley_magnet	Pulley Magnet	hardness 1.5
+block	create:purple_nixie_tube	Purple Nixie Tube	hardness 3
+block	create:purple_sail	Purple Sail	hardness 2
+block	create:red_nixie_tube	Red Nixie Tube	hardness 3
+block	create:red_sail	Red Sail	hardness 2
+block	create:rope	Rope	hardness 0
+block	create:small_bogey	Small Bogey	hardness 3
+block	create:steam_whistle_extension	Steam Whistle Extension	hardness 3
+block	create:water_wheel_structure	Large Water Wheel	hardness 2
+block	create:white_nixie_tube	White Nixie Tube	hardness 3
+block	create:yellow_nixie_tube	Yellow Nixie Tube	hardness 3
+block	create:yellow_sail	Yellow Sail	hardness 2
+enchantment	create:capacity	Capacity	max level 3	on #create:pressurized_air_sources
+enchantment	create:potato_recovery	Potato Recovery	max level 3	on create:potato_cannon
+entity	create:carriage_contraption	Carriage Contraption	misc	placed in create:gametest/contraptions/train_observer
+entity	create:crafting_blueprint	Crafting Blueprint	misc	placed in create_sky_village:create_sky_village4
+entity	create:package	Package	misc, health 5	placed in create_sky_village:2025_sky_village
+entity	create:seat	Seat	misc	placed in compatstructures/compats/create:pink1, create:gametest/fluids/open_pipes, create_sky_village:2025_sky_village (+3)
+entity	create:stationary_contraption	Stationary Contraption	misc	placed in create_sky_village:2025_sky_village
+entity	create:super_glue	Super Glue	misc	placed in betterfortresses:mod_integration/battle_bridge_gate_create, betterfortresses:mod_integration/keep_create, compatstructures/compats/create:dark_factory/dark_factory_crush (+22)
+entity-other	create:contraption	Contraption	misc
+entity-other	create:gantry_contraption	Gantry Contraption	misc
+entity-other	create:potato_projectile	Potato Projectile	misc
+item	create:acacia_window	Acacia Window		recipe crafting_shaped×1 [create:acacia_window]; mined create:acacia_window	1: create:acacia_window_pane
+item	create:acacia_window_pane	Acacia Window Pane		recipe crafting_shaped×1 [create:acacia_window_pane]; mined create:acacia_window_pane	131: create:splashing/stained_glass_pane, dimstorage:dimensional_tablet (+129)
+item	create:adjustable_chain_gearshift	Adjustable Chain Gearshift		recipe crafting_shapeless×2, create:deploying×1 [create:crafting/kinetics/adjustable_chain_gearshift (+2)]; mined create:adjustable_chain_gearshift
+item	create:analog_lever	Analog Lever		recipe crafting_shaped×1 [create:crafting/kinetics/analog_lever]; mined create:analog_lever
+item	create:andesite_alloy	Andesite Alloy		recipe crafting_shaped×2, crafting_shapeless×1, create:compacting×2, create:mixing×2 (+7) [create:crafting/materials/andesite_alloy (+22)]; loot dynamicvillage:chests/village/hydraulic, dynamicvillage:chests/village/mechanical_engineer, dynamicvillage:chests/village/miner (+1)	176: advanced_ae:eaelargeappupgrade, advanced_ae:smallappupgrade (+174)
+item	create:andesite_alloy_block	Block of Andesite Alloy		recipe crafting_shaped×1, modern_industrialization:packer×1 [create:crafting/materials/andesite_alloy_block (+1)]; mined create:andesite_alloy_block	8: appliedcreate:circuit_cutter/stress_circuit_board, create:crafting/materials/andesite_alloy_from_block (+6)
+item	create:andesite_bars	Andesite Bars		recipe stonecutting×1 [create:andesite_bars_from_andesite_alloy_stonecutting]; mined create:andesite_bars	2: minecraft:andesite_catwalk_crafting_create, tfmg:crafting/materials/air_intake
+item	create:andesite_casing	Andesite Casing		recipe create:item_application×2, modern_industrialization:assembler×2 [create:item_application/andesite_casing_from_log (+3)]; mined create:andesite_casing; loot dynamicvillage:chests/village/mechanical_engineer, dynamicvillage:chests/village/train_mechanic	48: appliedcreate:andesite_pattern_provider, create:crafting/kinetics/analog_lever (+46)
+item	create:andesite_door	Andesite Door		recipe crafting_shapeless×1 [create:crafting/kinetics/andesite_door]; mined create:andesite_door
+item	create:andesite_encased_cogwheel	Andesite Encased Cogwheel
+item	create:andesite_encased_large_cogwheel	Andesite Encased Large Cogwheel
+item	create:andesite_encased_shaft	Andesite Encased Shaft
+item	create:andesite_funnel	Andesite Funnel		recipe crafting_shaped×1 [create:crafting/logistics/andesite_funnel]; mined create:andesite_belt_funnel, create:andesite_funnel	1: create_new_age:shaped/reactor_fuel_acceptor
+item	create:andesite_ladder	Andesite Ladder		recipe stonecutting×1 [create:andesite_ladder_from_andesite_alloy_stonecutting]; mined create:andesite_ladder
+item	create:andesite_pillar	Andesite Pillar		recipe stonecutting×1 [create:andesite_pillar_from_stone_types_andesite_stonecutting]; mined create:andesite_pillar
+item	create:andesite_scaffolding	Andesite Scaffolding		recipe stonecutting×1 [create:andesite_scaffolding_from_andesite_alloy_stonecutting]; mined create:andesite_scaffolding
+item	create:andesite_table_cloth	Andesite Table Cover		recipe crafting_shapeless×1, stonecutting×1 [create:andesite_table_cloth_from_andesite_alloy_stonecutting (+1)]; mined create:andesite_table_cloth	1: create:crafting/logistics/andesite_table_cloth_clear
+item	create:andesite_tunnel	Andesite Tunnel		recipe crafting_shaped×1 [create:crafting/logistics/andesite_tunnel]; mined create:andesite_tunnel
+item	create:asurine	Asurine		recipe modern_industrialization:quarry×1, stonecutting×1 [create:asurine_from_stone_types_asurine_stonecutting (+1)]; mined create:asurine	2: create:crushing/asurine, createdeco:blue_bricks
+item	create:asurine_pillar	Asurine Pillar		recipe stonecutting×1 [create:asurine_pillar_from_stone_types_asurine_stonecutting]; mined create:asurine_pillar
+item	create:attribute_filter	Attribute Filter		recipe crafting_shaped×1, crafting_shapeless×1 [create:crafting/appliances/attribute_filter_clear (+1)]	1: create:crafting/appliances/attribute_filter_clear
+item	create:bamboo_window	Bamboo Window		recipe crafting_shaped×1 [create:bamboo_window]; mined create:bamboo_window	1: create:bamboo_window_pane
+item	create:bamboo_window_pane	Bamboo Window Pane		recipe crafting_shaped×1 [create:bamboo_window_pane]; mined create:bamboo_window_pane	131: create:splashing/stained_glass_pane, dimstorage:dimensional_tablet (+129)
+item	create:bar_of_chocolate	Bar of Chocolate	nutrition 6, saturation 3.6	recipe create:compacting×1, createdieselgenerators:casting×1, modulargolems:golem_part_blasting×1, modulargolems:golem_part_smelting×1 [create:compacting/chocolate (+3)]	3: ars_unification:crush/oritech/pulverizer/biobasic, create:mixing/chocolate_melting (+1)
+item	create:basin	Basin		recipe crafting_shaped×1 [create:crafting/kinetics/basin]; mined create:basin	1: create_spellbook:devices/focusing_basin
+item	create:belt_connector	Mechanical Belt		recipe crafting_shaped×2, modern_industrialization:compressor×2 [create:crafting/kinetics/belt_connector (+3)]; mined create:belt
+item	create:birch_window	Birch Window		recipe crafting_shaped×1 [create:birch_window]; mined create:birch_window	1: create:birch_window_pane
+item	create:birch_window_pane	Birch Window Pane		recipe crafting_shaped×1 [create:birch_window_pane]; mined create:birch_window_pane	131: create:splashing/stained_glass_pane, dimstorage:dimensional_tablet (+129)
+item	create:black_postbox	Black Postbox		recipe crafting_shaped×1, crafting_shapeless×1 [create:crafting/logistics/black_postbox (+1)]; mined create:black_postbox
+item	create:black_seat	Black Seat		recipe crafting_shapeless×2 [create:crafting/kinetics/black_seat (+1)]; mined create:black_seat
+item	create:black_table_cloth	Black Table Cloth		recipe crafting_shapeless×3 [create:crafting/logistics/black_table_cloth (+2)]; mined create:black_table_cloth	1: create:crafting/logistics/black_table_cloth_clear
+item	create:black_toolbox	Black Toolbox		mined create:black_toolbox
+item	create:black_valve_handle	Black Valve Handle		recipe crafting_shapeless×1 [create:crafting/kinetics/black_valve_handle_from_other_valve_handle]; mined create:black_valve_handle
+item	create:blaze_burner	Blaze Burner		recipe spectrum:spirit_instiller×1 [spectrum:mod_integration/create/spirit_instiller/blaze_burner]; mined create:blaze_burner, createaddition:liquid_blaze_burner	7: create_enchantment_industry:smithing/blaze_composer, create_enchantment_industry:smithing/blaze_enchanter (+5)
+item	create:blaze_cake	Blaze Cake		recipe create:filling×1 [create:filling/blaze_cake]	1: ars_technica:glyph_superheat
+item	create:blaze_cake_base	Blaze Cake Base		recipe create:compacting×1 [create:compacting/blaze_cake]	1: create:filling/blaze_cake
+item	create:blue_postbox	Blue Postbox		recipe crafting_shaped×1, crafting_shapeless×1 [create:crafting/logistics/blue_postbox (+1)]; mined create:blue_postbox
+item	create:blue_seat	Blue Seat		recipe crafting_shapeless×2 [create:crafting/kinetics/blue_seat (+1)]; mined create:blue_seat
+item	create:blue_table_cloth	Blue Table Cloth		recipe crafting_shapeless×3 [create:crafting/logistics/blue_table_cloth (+2)]; mined create:blue_table_cloth	1: create:crafting/logistics/blue_table_cloth_clear
+item	create:blue_toolbox	Blue Toolbox		mined create:blue_toolbox
+item	create:blue_valve_handle	Blue Valve Handle		recipe crafting_shapeless×1 [create:crafting/kinetics/blue_valve_handle_from_other_valve_handle]; mined create:blue_valve_handle
+item	create:bound_cardboard_block	Bound Block of Cardboard		recipe crafting_shapeless×1, create:item_application×1 [create:crafting/materials/bound_cardboard_block (+1)]; mined create:bound_cardboard_block	1: create:crafting/materials/cardboard_from_bound_block
+item	create:brass_bars	Brass Bars		recipe stonecutting×1 [create:brass_bars_from_ingots_brass_stonecutting]; mined create:brass_bars	1: minecraft:brass_catwalk_crafting_create
+item	create:brass_block	Block of Brass			13: appliedcreate:circuit_cutter/advanced_stress_circuit_board, create:crafting/curiosities/peculiar_bell (+11)
+item	create:brass_casing	Brass Casing		recipe create:item_application×2, modern_industrialization:assembler×2 [create:item_application/brass_casing_from_log (+3)]; mined create:brass_casing	35: apokinetics:apokinetic_table, apokinetics:kinetic_pylon (+33)
+item	create:brass_door	Brass Door		recipe crafting_shapeless×1 [create:crafting/kinetics/brass_door]; mined create:brass_door
+item	create:brass_encased_cogwheel	Brass Encased Cogwheel
+item	create:brass_encased_large_cogwheel	Brass Encased Large Cogwheel
+item	create:brass_encased_shaft	Brass Encased Shaft
+item	create:brass_funnel	Brass Funnel		recipe crafting_shaped×1 [create:crafting/logistics/brass_funnel]; mined create:brass_belt_funnel, create:brass_funnel	2: create_new_age:shaped/reactor_fuel_acceptor, create_spellbook:reactor/reactor_output
+item	create:brass_hand	Brass Hand		recipe crafting_shaped×1 [create:crafting/kinetics/brass_hand]	3: ars_technica:glyph_apply, create:crafting/kinetics/deployer (+1)
+item	create:brass_ingot	Brass Ingot			136: advanced_ae:eaelargeappupgrade, advanced_ae:smallappupgrade (+134)
+item	create:brass_ladder	Brass Ladder		recipe stonecutting×1 [create:brass_ladder_from_ingots_brass_stonecutting]; mined create:brass_ladder
+item	create:brass_nugget	Brass Nugget			19: bellsandwhistles:bogie_steps/brass_bogie_steps, bellsandwhistles:door_steps/brass_grab_rails (+17)
+item	create:brass_scaffolding	Brass Scaffolding		recipe stonecutting×1 [create:brass_scaffolding_from_ingots_brass_stonecutting]; mined create:brass_scaffolding
+item	create:brass_sheet	Brass Sheet			157: apokinetics:factory_locator, apokinetics:factory_scanner (+155)
+item	create:brass_table_cloth	Brass Table Cover		recipe crafting_shapeless×1, stonecutting×1 [create:brass_table_cloth_from_ingots_brass_stonecutting (+1)]; mined create:brass_table_cloth	1: create:crafting/logistics/brass_table_cloth_clear
+item	create:brass_tunnel	Brass Tunnel		recipe crafting_shaped×1 [create:crafting/logistics/brass_tunnel]; mined create:brass_tunnel	1: createoreexcavation:drilling_machine
+item	create:brown_postbox	Brown Postbox		recipe crafting_shaped×1, crafting_shapeless×1 [create:crafting/logistics/brown_postbox (+1)]; mined create:brown_postbox
+item	create:brown_seat	Brown Seat		recipe crafting_shapeless×2 [create:crafting/kinetics/brown_seat (+1)]; mined create:brown_seat
+item	create:brown_table_cloth	Brown Table Cloth		recipe crafting_shapeless×3 [create:crafting/logistics/brown_table_cloth (+2)]; mined create:brown_table_cloth	1: create:crafting/logistics/brown_table_cloth_clear
+item	create:brown_toolbox	Brown Toolbox		recipe crafting_shaped×1 [create:crafting/curiosities/brown_toolbox]; mined create:brown_toolbox
+item	create:brown_valve_handle	Brown Valve Handle		recipe crafting_shapeless×1 [create:crafting/kinetics/brown_valve_handle_from_other_valve_handle]; mined create:brown_valve_handle
+item	create:builders_tea	Builder's Tea	nutrition 1, saturation 1.2	recipe create:filling×1 [create:filling/builders_tea]	3: ars_unification:crush/oritech/pulverizer/biobasic, create:emptying/builders_tea (+1)
+item	create:calcite_pillar	Calcite Pillar		recipe stonecutting×1 [create:calcite_pillar_from_stone_types_calcite_stonecutting]; mined create:calcite_pillar
+item	create:cardboard	Cardboard		recipe ars_unification:press×1, crafting_shapeless×2, create:pressing×1, modern_industrialization:compressor×1 (+3) [ars_unification:press/modern_industrialization/compat/create/compressor/create_pulp_to_create_cardboard (+7)]	16: create:crafting/appliances/book, create:crafting/appliances/cardboard_boots (+14)
+item	create:cardboard_block	Block of Cardboard		recipe crafting_shaped×1, modern_industrialization:compressor×1 [create:crafting/materials/cardboard_block (+1)]; mined create:bound_cardboard_block, create:cardboard_block	5: create:crafting/logistics/packager, create:crafting/materials/bound_cardboard_block (+3)
+item	create:cardboard_boots	Cardboard Boots	durability 52, armor +1 feet, armor_toughness +0 feet, epicfight_poise:poise +4 feet	recipe crafting_shaped×1 [create:crafting/appliances/cardboard_boots]
+item	create:cardboard_chestplate	Cardboard Chestplate	durability 64, armor +1 chest, armor_toughness +0 chest, epicfight_poise:poise +4 chest	recipe crafting_shaped×1 [create:crafting/appliances/cardboard_chestplate]
+item	create:cardboard_helmet	Cardboard Helmet	durability 44, armor +1 head, armor_toughness +0 head, epicfight_poise:poise +4 head	recipe crafting_shaped×1 [create:crafting/appliances/cardboard_helmet]
+item	create:cardboard_leggings	Cardboard Leggings	durability 60, armor +1 legs, armor_toughness +0 legs, epicfight_poise:poise +4 legs	recipe crafting_shaped×1 [create:crafting/appliances/cardboard_leggings]
+item	create:cardboard_package_10x12	Cardboard Package
+item	create:cardboard_package_10x8	Cardboard Package
+item	create:cardboard_package_12x10	Cardboard Package
+item	create:cardboard_package_12x12	Cardboard Package
+item	create:cardboard_sword	Cardboard Sword	attack_damage +5 mainhand, attack_speed +1 mainhand, epicfight_poise:poise_damage +110 mainhand, epicfight_poise:stance_damage +6 mainhand	recipe crafting_shaped×1 [create:crafting/appliances/cardboard_sword]
+item	create:cart_assembler	Cart Assembler		recipe crafting_shaped×1 [create:crafting/kinetics/cart_assembler]; mined create:cart_assembler
+item	create:chain_conveyor	Chain Conveyor		recipe crafting_shaped×1, crafting_shapeless×1, create:deploying×1 [create:crafting/kinetics/chain_conveyor (+2)]; mined create:chain_conveyor
+item	create:cherry_window	Cherry Window		recipe crafting_shaped×1 [create:cherry_window]; mined create:cherry_window	1: create:cherry_window_pane
+item	create:cherry_window_pane	Cherry Window Pane		recipe crafting_shaped×1 [create:cherry_window_pane]; mined create:cherry_window_pane	131: create:splashing/stained_glass_pane, dimstorage:dimensional_tablet (+129)
+item	create:chest_minecart_contraption	Minecart Contraption
+item	create:chocolate_bucket	Chocolate Bucket			1: industrialforegoingextra:shaped/big_dissolution_chamber
+item	create:chocolate_glazed_berries	Chocolate Glazed Berries	nutrition 7, saturation 11.2	recipe create:filling×1 [create:filling/chocolate_glazed_berries]	7: ars_unification:crush/oritech/pulverizer/biobasic, farmers_spell:alchemist_cooking/icebergcream (+5)
+item	create:chromatic_compound	Chromatic Compound
+item	create:chute	Chute		recipe crafting_shaped×1 [create:crafting/kinetics/chute]; mined create:chute	6: create:crafting/kinetics/portable_fluid_interface, create:crafting/kinetics/portable_storage_interface (+4)
+item	create:cinder_flour	Cinder Flour		recipe ars_nouveau:crush×1, create:crushing×1, modern_industrialization:macerator×1, spectrum:anvil_crushing×1 [ars_unification:crush/modern_industrialization/compat/create/macerator/netherrack_to_cinder_flour (+3)]	29: alloyed:forging/bronze_ingot_from_create, alloyed:mixing/bronze_ingot (+27)
+item	create:clipboard	Clipboard		recipe crafting_shaped×1, crafting_shapeless×1 [create:crafting/appliances/clipboard (+1)]	1: create:crafting/appliances/clipboard_clear
+item	create:clockwork_bearing	Clockwork Bearing		recipe crafting_shaped×1 [create:crafting/kinetics/clockwork_bearing]; mined create:clockwork_bearing
+item	create:clutch	Clutch		recipe crafting_shapeless×3, create:deploying×1 [create:crafting/kinetics/clutch (+3)]; mined create:clutch	2: create_connected:crafting/kinetics/inverted_clutch_from_conversion, create_connected:crafting/kinetics/kinetic_bridge
+item	create:cogwheel	Cogwheel		recipe crafting_shapeless×1, create:deploying×1, create:sequenced_assembly×1, modern_industrialization:assembler×1 [create:crafting/kinetics/cogwheel (+3)]; mined alloyed:steel_encased_cogwheel, create:andesite_encased_cogwheel (+14); loot dynamicvillage:chests/village/mechanical_engineer, irons_spellbooks:magic_items/all_focuses	58: appliedcreate:me_gearbox, ars_technica:source_motor (+56)
+item	create:content_observer	Smart Observer		recipe crafting_shaped×1 [create:crafting/logistics/content_observer]; mined create:content_observer	1: createnuclear:mechanical_crafting/reactor_controller
+item	create:contraption_controls	Contraption Controls		recipe crafting_shaped×1 [create:crafting/kinetics/contraption_controls]; mined create:contraption_controls
+item	create:controller_rail	Controller Rail		recipe crafting_shaped×1 [create:crafting/kinetics/controller_rail]; mined create:controller_rail
+item	create:controls	Train Controls		recipe crafting_shaped×1 [create:crafting/kinetics/controls]; mined create:controls
+item	create:copper_backtank	Copper Backtank	armor +4 chest, armor_toughness +0 chest, epicfight_poise:poise +16 chest, create_spellbook:mechanical_spell_power +0.08 chest	recipe crafting_shaped×1 [create:crafting/appliances/copper_backtank]; mined create:copper_backtank	4: ars_technica:thread_pressure, create:crafting/appliances/netherite_backtank (+2)
+item	create:copper_backtank_placeable	Copper Backtank Placeable
+item	create:copper_bars	Copper Bars		recipe stonecutting×1 [create:copper_bars_from_ingots_copper_stonecutting]; mined create:copper_bars	1: minecraft:copper_catwalk_crafting_create
+item	create:copper_casing	Copper Casing		recipe create:item_application×2, modern_industrialization:assembler×2 [create:item_application/copper_casing_from_log (+3)]; mined create:copper_casing	11: create:crafting/kinetics/copper_door, create:crafting/kinetics/hose_pulley (+9)
+item	create:copper_diving_boots	Copper Diving Boots	durability 91, armor +1 feet, armor_toughness +0 feet, epicfight_poise:poise +4 feet, create_spellbook:mechanical_spell_power +0.04 feet	recipe crafting_shaped×1 [create:crafting/appliances/copper_diving_boots]	2: create:crafting/appliances/netherite_diving_boots, create:crafting/appliances/netherite_diving_boots_from_netherite
+item	create:copper_diving_helmet	Copper Diving Helmet	durability 77, armor +2 head, armor_toughness +0 head, epicfight_poise:poise +8 head, create_spellbook:mechanical_spell_power +0.04 head	recipe crafting_shaped×1 [create:crafting/appliances/copper_diving_helmet]	2: create:crafting/appliances/netherite_diving_helmet, create:crafting/appliances/netherite_diving_helmet_from_netherite
+item	create:copper_door	Copper Door		recipe crafting_shapeless×1 [create:crafting/kinetics/copper_door]; mined create:copper_door
+item	create:copper_ladder	Copper Ladder		recipe stonecutting×1 [create:copper_ladder_from_ingots_copper_stonecutting]; mined create:copper_ladder
+item	create:copper_nugget	Copper Nugget			42: ae2:matter_cannon/nuggets/copper, alchemistry:dissolver/nuggets/copper (+40)
+item	create:copper_scaffolding	Copper Scaffolding		recipe stonecutting×1 [create:copper_scaffolding_from_ingots_copper_stonecutting]; mined create:copper_scaffolding
+item	create:copper_sheet	Copper Sheet			206: alchemistry:dissolver/plates/copper, ars_unification:crush/modern_industrialization/materials/copper/macerator/plate (+204)
+item	create:copper_shingle_slab	Copper Shingle Slab		recipe crafting_shaped×1, create:deploying×2, create:sandpaper_polishing×2, createaddition:charging×1 (+1) [create:copper_shingle_slab (+6)]; mined create:copper_shingle_slab	2: create:crafting/copper/waxed_copper_shingle_slab_from_honeycomb, create:deploying/waxed_copper_shingle_slab_from_adding_wax
+item	create:copper_shingle_stairs	Copper Shingle Stairs		recipe crafting_shaped×1, create:deploying×2, create:sandpaper_polishing×2, createaddition:charging×1 (+1) [create:copper_shingle_stairs (+6)]; mined create:copper_shingle_stairs	2: create:crafting/copper/waxed_copper_shingle_stairs_from_honeycomb, create:deploying/waxed_copper_shingle_stairs_from_adding_wax
+item	create:copper_shingles	Copper Shingles		recipe create:deploying×2, create:sandpaper_polishing×2, createaddition:charging×1, stonecutting×1 [create:copper_shingles_from_ingots_copper_stonecutting (+5)]; mined create:copper_shingles	6: create:copper_shingle_slab, create:copper_shingle_slab_from_copper_shingles_stonecutting (+4)
+item	create:copper_table_cloth	Copper Table Cover		recipe crafting_shapeless×1, stonecutting×1 [create:copper_table_cloth_from_ingots_copper_stonecutting (+1)]; mined create:copper_table_cloth	1: create:crafting/logistics/copper_table_cloth_clear
+item	create:copper_tile_slab	Copper Tile Slab		recipe crafting_shaped×1, create:deploying×2, create:sandpaper_polishing×2, createaddition:charging×1 (+1) [create:copper_tile_slab (+6)]; mined create:copper_tile_slab	2: create:crafting/copper/waxed_copper_tile_slab_from_honeycomb, create:deploying/waxed_copper_tile_slab_from_adding_wax
+item	create:copper_tile_stairs	Copper Tile Stairs		recipe crafting_shaped×1, create:deploying×2, create:sandpaper_polishing×2, createaddition:charging×1 (+1) [create:copper_tile_stairs (+6)]; mined create:copper_tile_stairs	2: create:crafting/copper/waxed_copper_tile_stairs_from_honeycomb, create:deploying/waxed_copper_tile_stairs_from_adding_wax
+item	create:copper_tiles	Copper Tiles		recipe create:deploying×2, create:sandpaper_polishing×2, createaddition:charging×1, stonecutting×1 [create:copper_tiles_from_ingots_copper_stonecutting (+5)]; mined create:copper_tiles	6: create:copper_tile_slab, create:copper_tile_slab_from_copper_tiles_stonecutting (+4)
+item	create:copper_valve_handle	Copper Valve Handle		recipe crafting_shaped×1, crafting_shapeless×1 [create:crafting/kinetics/copper_valve_handle (+1)]; mined create:copper_valve_handle
+item	create:copycat_panel	Copycat Panel		recipe stonecutting×1 [create:copycat_panel_from_ingots_zinc_stonecutting]; mined create:copycat_panel	1: create_connected:crafting/palettes/copycat_slab_from_panels
+item	create:copycat_step	Copycat Step		recipe crafting_shapeless×1, stonecutting×1 [create:copycat_step_from_ingots_zinc_stonecutting (+1)]; mined create:copycat_step	2: create_connected:crafting/palettes/copycat_slab_from_steps, create_connected:crafting/palettes/copycat_vertical_step_from_conversion
+item	create:crafter_slot_cover	Crafter Slot Cover		recipe crafting_shaped×1 [create:crafting/kinetics/crafter_slot_cover]	1: create_connected:crafting/kinetics/redstone_link_wildcard
+item	create:crafting_blueprint	Crafting Blueprint		recipe crafting_shapeless×1 [create:crafting/appliances/crafting_blueprint]
+item	create:creative_blaze_cake	Creative Blaze Cake
+item	create:creative_crate	Creative Crate		mined create:creative_crate
+item	create:creative_fluid_tank	Creative Fluid Tank		mined create:creative_fluid_tank
+item	create:creative_motor	Creative Motor		mined create:creative_motor
+item	create:crimsite	Crimsite		recipe modern_industrialization:quarry×1, stonecutting×1 [create:crimsite_from_stone_types_crimsite_stonecutting (+1)]; mined create:crimsite	3: create:crushing/crimsite, createdeco:scarlet_bricks (+1)
+item	create:crimsite_pillar	Crimsite Pillar		recipe stonecutting×1 [create:crimsite_pillar_from_stone_types_crimsite_stonecutting]; mined create:crimsite_pillar
+item	create:crimson_window	Crimson Window		recipe crafting_shaped×1 [create:crimson_window]; mined create:crimson_window	1: create:crimson_window_pane
+item	create:crimson_window_pane	Crimson Window Pane		recipe crafting_shaped×1 [create:crimson_window_pane]; mined create:crimson_window_pane	131: create:splashing/stained_glass_pane, dimstorage:dimensional_tablet (+129)
+item	create:crushed_raw_aluminum	Crushed Raw Aluminum		recipe create:crushing×3 [create:crushing/aluminum_ore (+2)]	7: createmetalwork:compacting/aluminum_ingot_from_crushed_from_alltheores, createmetalwork:crushing/aluminum_dust_from_crushed_from_alltheores (+5)
+item	create:crushed_raw_copper	Crushed Raw Copper		recipe create:crushing×8, spectrum:anvil_crushing×1 [create:crushing/copper_ore (+8)]	17: alltheores:processing/copper/dirty_dust/from_clump, ars_unification:crush/alltheores/processing/copper/dirty_dust/from_clump (+15)
+item	create:crushed_raw_gold	Crushed Raw Gold		recipe create:crushing×7, create:sequenced_assembly×2, spectrum:anvil_crushing×1 [create:crushing/deepslate_gold_ore (+9)]	16: alltheores:processing/gold/dirty_dust/from_clump, ars_unification:crush/alltheores/processing/gold/dirty_dust/from_clump (+14)
+item	create:crushed_raw_iron	Crushed Raw Iron		recipe create:crushing×8, spectrum:anvil_crushing×1 [create:crushing/crimsite (+8)]	16: alltheores:processing/iron/dirty_dust/from_clump, ars_unification:crush/alltheores/processing/iron/dirty_dust/from_clump (+14)
+item	create:crushed_raw_lead	Crushed Raw Lead		recipe create:crushing×4 [create:crushing/galena (+3)]	11: create:splashing/mekanism/crushed_raw_lead, createmetalwork:compacting/lead_ingot_from_crushed_from_alltheores (+9)
+item	create:crushed_raw_nickel	Crushed Raw Nickel		recipe create:crushing×3 [create:crushing/nickel_ore (+2)]	16: alltheores:processing/nickel/dirty_dust/from_clump, ars_unification:crush/alltheores/processing/nickel/dirty_dust/from_clump (+14)
+item	create:crushed_raw_osmium	Crushed Raw Osmium		recipe create:crushing×3 [create:crushing/osmium_ore (+2)]	15: alltheores:processing/osmium/dirty_dust/from_clump, ars_unification:crush/alltheores/processing/osmium/dirty_dust/from_clump (+13)
+item	create:crushed_raw_platinum	Crushed Raw Platinum		recipe create:crushing×3 [create:crushing/platinum_ore (+2)]	16: alltheores:processing/platinum/dirty_dust/from_clump, ars_unification:crush/alltheores/processing/platinum/dirty_dust/from_clump (+14)
+item	create:crushed_raw_quicksilver	Crushed Raw Quicksilver
+item	create:crushed_raw_silver	Crushed Raw Silver		recipe create:crushing×3 [create:crushing/raw_silver (+2)]	9: create:smelting/silver_ingot_compat_iceandfire, create:splashing/iceandfire/crushed_raw_silver (+7)
+item	create:crushed_raw_tin	Crushed Raw Tin		recipe create:crushing×3 [create:crushing/raw_tin (+2)]	9: create:blasting/ingot_tin_compat_mekanism, create:smelting/ingot_tin_compat_mekanism (+7)
+item	create:crushed_raw_uranium	Crushed Raw Uranium		recipe create:crushing×4 [create:crushing/raw_uranium (+3)]	17: alltheores:processing/uranium/dirty_dust/from_clump, ars_unification:crush/alltheores/processing/uranium/dirty_dust/from_clump (+15)
+item	create:crushed_raw_zinc	Crushed Raw Zinc		recipe ars_nouveau:crush×2, create:crushing×7, modern_industrialization:macerator×2, oritech:grinder×1 (+2) [ars_unification:crush/modern_industrialization/compat/create/macerator/asurine (+13)]	16: alltheores:processing/zinc/dirty_dust/from_clump, ars_unification:crush/alltheores/processing/zinc/dirty_dust/from_clump (+14)
+item	create:crushing_wheel	Crushing Wheel		recipe create:mechanical_crafting×1 [create:mechanical_crafting/crushing_wheel]; mined create:crushing_wheel, createenchantablemachinery:enchantable_crushing_wheel	1: create:crafting/kinetics/mechanical_roller
+item	create:cuckoo_clock	Cuckoo Clock		recipe crafting_shaped×1 [create:crafting/kinetics/cuckoo_clock]; mined create:cuckoo_clock	1: create:crafting/kinetics/mysterious_cuckoo_clock
+item	create:cut_andesite	Cut Andesite		recipe crafting_shapeless×1, stonecutting×1 [create:cut_andesite_from_stone_types_andesite_stonecutting (+1)]; mined create:cut_andesite	4: create:cut_andesite_slab, create:cut_andesite_stairs (+2)
+item	create:cut_andesite_brick_slab	Cut Andesite Brick Slab		recipe crafting_shaped×1, stonecutting×1 [create:cut_andesite_brick_slab (+1)]; mined create:cut_andesite_brick_slab	1: create:cut_andesite_brick_slab_recycling
+item	create:cut_andesite_brick_stairs	Cut Andesite Brick Stairs		recipe crafting_shaped×1, stonecutting×1 [create:cut_andesite_brick_stairs (+1)]; mined create:cut_andesite_brick_stairs
+item	create:cut_andesite_brick_wall	Cut Andesite Brick Wall		recipe crafting_shaped×1, stonecutting×1 [create:cut_andesite_brick_wall (+1)]; mined create:cut_andesite_brick_wall
+item	create:cut_andesite_bricks	Cut Andesite Bricks		recipe crafting_shapeless×1, stonecutting×1 [create:cut_andesite_brick_slab_recycling (+1)]; mined create:cut_andesite_bricks	3: create:cut_andesite_brick_slab, create:cut_andesite_brick_stairs (+1)
+item	create:cut_andesite_slab	Cut Andesite Slab		recipe crafting_shaped×1, stonecutting×1 [create:cut_andesite_slab (+1)]; mined create:cut_andesite_slab	2: create:cut_andesite_slab_recycling, create_dragons_plus:sandpaper_polishing/create/cut_andesite_slab
+item	create:cut_andesite_stairs	Cut Andesite Stairs		recipe crafting_shaped×1, stonecutting×1 [create:cut_andesite_stairs (+1)]; mined create:cut_andesite_stairs	1: create_dragons_plus:sandpaper_polishing/create/cut_andesite_stairs
+item	create:cut_andesite_wall	Cut Andesite Wall		recipe crafting_shaped×1, stonecutting×1 [create:cut_andesite_wall (+1)]; mined create:cut_andesite_wall	1: create_dragons_plus:sandpaper_polishing/create/cut_andesite_wall
+item	create:cut_asurine	Cut Asurine		recipe crafting_shapeless×1, stonecutting×1 [create:cut_asurine_from_stone_types_asurine_stonecutting (+1)]; mined create:cut_asurine	4: create:cut_asurine_slab, create:cut_asurine_stairs (+2)
+item	create:cut_asurine_brick_slab	Cut Asurine Brick Slab		recipe crafting_shaped×1, stonecutting×1 [create:cut_asurine_brick_slab (+1)]; mined create:cut_asurine_brick_slab	1: create:cut_asurine_brick_slab_recycling
+item	create:cut_asurine_brick_stairs	Cut Asurine Brick Stairs		recipe crafting_shaped×1, stonecutting×1 [create:cut_asurine_brick_stairs (+1)]; mined create:cut_asurine_brick_stairs
+item	create:cut_asurine_brick_wall	Cut Asurine Brick Wall		recipe crafting_shaped×1, stonecutting×1 [create:cut_asurine_brick_wall (+1)]; mined create:cut_asurine_brick_wall
+item	create:cut_asurine_bricks	Cut Asurine Bricks		recipe crafting_shapeless×1, stonecutting×1 [create:cut_asurine_brick_slab_recycling (+1)]; mined create:cut_asurine_bricks	3: create:cut_asurine_brick_slab, create:cut_asurine_brick_stairs (+1)
+item	create:cut_asurine_slab	Cut Asurine Slab		recipe crafting_shaped×1, stonecutting×1 [create:cut_asurine_slab (+1)]; mined create:cut_asurine_slab	2: create:cut_asurine_slab_recycling, create_dragons_plus:sandpaper_polishing/create/cut_asurine_slab
+item	create:cut_asurine_stairs	Cut Asurine Stairs		recipe crafting_shaped×1, stonecutting×1 [create:cut_asurine_stairs (+1)]; mined create:cut_asurine_stairs	1: create_dragons_plus:sandpaper_polishing/create/cut_asurine_stairs
+item	create:cut_asurine_wall	Cut Asurine Wall		recipe crafting_shaped×1, stonecutting×1 [create:cut_asurine_wall (+1)]; mined create:cut_asurine_wall	1: create_dragons_plus:sandpaper_polishing/create/cut_asurine_wall
+item	create:cut_calcite	Cut Calcite		recipe crafting_shapeless×1, stonecutting×1 [create:cut_calcite_from_stone_types_calcite_stonecutting (+1)]; mined create:cut_calcite	4: create:cut_calcite_slab, create:cut_calcite_stairs (+2)
+item	create:cut_calcite_brick_slab	Cut Calcite Brick Slab		recipe crafting_shaped×1, stonecutting×1 [create:cut_calcite_brick_slab (+1)]; mined create:cut_calcite_brick_slab	1: create:cut_calcite_brick_slab_recycling
+item	create:cut_calcite_brick_stairs	Cut Calcite Brick Stairs		recipe crafting_shaped×1, stonecutting×1 [create:cut_calcite_brick_stairs (+1)]; mined create:cut_calcite_brick_stairs
+item	create:cut_calcite_brick_wall	Cut Calcite Brick Wall		recipe crafting_shaped×1, stonecutting×1 [create:cut_calcite_brick_wall (+1)]; mined create:cut_calcite_brick_wall
+item	create:cut_calcite_bricks	Cut Calcite Bricks		recipe crafting_shapeless×1, stonecutting×1 [create:cut_calcite_brick_slab_recycling (+1)]; mined create:cut_calcite_bricks	3: create:cut_calcite_brick_slab, create:cut_calcite_brick_stairs (+1)
+item	create:cut_calcite_slab	Cut Calcite Slab		recipe crafting_shaped×1, stonecutting×1 [create:cut_calcite_slab (+1)]; mined create:cut_calcite_slab	2: create:cut_calcite_slab_recycling, create_dragons_plus:sandpaper_polishing/create/cut_calcite_slab
+item	create:cut_calcite_stairs	Cut Calcite Stairs		recipe crafting_shaped×1, stonecutting×1 [create:cut_calcite_stairs (+1)]; mined create:cut_calcite_stairs	1: create_dragons_plus:sandpaper_polishing/create/cut_calcite_stairs
+item	create:cut_calcite_wall	Cut Calcite Wall		recipe crafting_shaped×1, stonecutting×1 [create:cut_calcite_wall (+1)]; mined create:cut_calcite_wall	1: create_dragons_plus:sandpaper_polishing/create/cut_calcite_wall
+item	create:cut_crimsite	Cut Crimsite		recipe crafting_shapeless×1, stonecutting×1 [create:cut_crimsite_from_stone_types_crimsite_stonecutting (+1)]; mined create:cut_crimsite	4: create:cut_crimsite_slab, create:cut_crimsite_stairs (+2)
+item	create:cut_crimsite_brick_slab	Cut Crimsite Brick Slab		recipe crafting_shaped×1, stonecutting×1 [create:cut_crimsite_brick_slab (+1)]; mined create:cut_crimsite_brick_slab	1: create:cut_crimsite_brick_slab_recycling
+item	create:cut_crimsite_brick_stairs	Cut Crimsite Brick Stairs		recipe crafting_shaped×1, stonecutting×1 [create:cut_crimsite_brick_stairs (+1)]; mined create:cut_crimsite_brick_stairs
+item	create:cut_crimsite_brick_wall	Cut Crimsite Brick Wall		recipe crafting_shaped×1, stonecutting×1 [create:cut_crimsite_brick_wall (+1)]; mined create:cut_crimsite_brick_wall
+item	create:cut_crimsite_bricks	Cut Crimsite Bricks		recipe crafting_shapeless×1, stonecutting×1 [create:cut_crimsite_brick_slab_recycling (+1)]; mined create:cut_crimsite_bricks	3: create:cut_crimsite_brick_slab, create:cut_crimsite_brick_stairs (+1)
+item	create:cut_crimsite_slab	Cut Crimsite Slab		recipe crafting_shaped×1, stonecutting×1 [create:cut_crimsite_slab (+1)]; mined create:cut_crimsite_slab	2: create:cut_crimsite_slab_recycling, create_dragons_plus:sandpaper_polishing/create/cut_crimsite_slab
+item	create:cut_crimsite_stairs	Cut Crimsite Stairs		recipe crafting_shaped×1, stonecutting×1 [create:cut_crimsite_stairs (+1)]; mined create:cut_crimsite_stairs	1: create_dragons_plus:sandpaper_polishing/create/cut_crimsite_stairs
+item	create:cut_crimsite_wall	Cut Crimsite Wall		recipe crafting_shaped×1, stonecutting×1 [create:cut_crimsite_wall (+1)]; mined create:cut_crimsite_wall	1: create_dragons_plus:sandpaper_polishing/create/cut_crimsite_wall
+item	create:cut_deepslate	Cut Deepslate		recipe crafting_shapeless×1, stonecutting×1 [create:cut_deepslate_from_stone_types_deepslate_stonecutting (+1)]; mined create:cut_deepslate	4: create:cut_deepslate_slab, create:cut_deepslate_stairs (+2)
+item	create:cut_deepslate_brick_slab	Cut Deepslate Brick Slab		recipe crafting_shaped×1, stonecutting×1 [create:cut_deepslate_brick_slab (+1)]; mined create:cut_deepslate_brick_slab	1: create:cut_deepslate_brick_slab_recycling
+item	create:cut_deepslate_brick_stairs	Cut Deepslate Brick Stairs		recipe crafting_shaped×1, stonecutting×1 [create:cut_deepslate_brick_stairs (+1)]; mined create:cut_deepslate_brick_stairs
+item	create:cut_deepslate_brick_wall	Cut Deepslate Brick Wall		recipe crafting_shaped×1, stonecutting×1 [create:cut_deepslate_brick_wall (+1)]; mined create:cut_deepslate_brick_wall
+item	create:cut_deepslate_bricks	Cut Deepslate Bricks		recipe crafting_shapeless×1, stonecutting×1 [create:cut_deepslate_brick_slab_recycling (+1)]; mined create:cut_deepslate_bricks	3: create:cut_deepslate_brick_slab, create:cut_deepslate_brick_stairs (+1)
+item	create:cut_deepslate_slab	Cut Deepslate Slab		recipe crafting_shaped×1, stonecutting×1 [create:cut_deepslate_slab (+1)]; mined create:cut_deepslate_slab	2: create:cut_deepslate_slab_recycling, create_dragons_plus:sandpaper_polishing/create/cut_deepslate_slab
+item	create:cut_deepslate_stairs	Cut Deepslate Stairs		recipe crafting_shaped×1, stonecutting×1 [create:cut_deepslate_stairs (+1)]; mined create:cut_deepslate_stairs	1: create_dragons_plus:sandpaper_polishing/create/cut_deepslate_stairs
+item	create:cut_deepslate_wall	Cut Deepslate Wall		recipe crafting_shaped×1, stonecutting×1 [create:cut_deepslate_wall (+1)]; mined create:cut_deepslate_wall	1: create_dragons_plus:sandpaper_polishing/create/cut_deepslate_wall
+item	create:cut_diorite	Cut Diorite		recipe crafting_shapeless×1, stonecutting×1 [create:cut_diorite_from_stone_types_diorite_stonecutting (+1)]; mined create:cut_diorite	4: create:cut_diorite_slab, create:cut_diorite_stairs (+2)
+item	create:cut_diorite_brick_slab	Cut Diorite Brick Slab		recipe crafting_shaped×1, stonecutting×1 [create:cut_diorite_brick_slab (+1)]; mined create:cut_diorite_brick_slab	1: create:cut_diorite_brick_slab_recycling
+item	create:cut_diorite_brick_stairs	Cut Diorite Brick Stairs		recipe crafting_shaped×1, stonecutting×1 [create:cut_diorite_brick_stairs (+1)]; mined create:cut_diorite_brick_stairs
+item	create:cut_diorite_brick_wall	Cut Diorite Brick Wall		recipe crafting_shaped×1, stonecutting×1 [create:cut_diorite_brick_wall (+1)]; mined create:cut_diorite_brick_wall
+item	create:cut_diorite_bricks	Cut Diorite Bricks		recipe crafting_shapeless×1, stonecutting×1 [create:cut_diorite_brick_slab_recycling (+1)]; mined create:cut_diorite_bricks	3: create:cut_diorite_brick_slab, create:cut_diorite_brick_stairs (+1)
+item	create:cut_diorite_slab	Cut Diorite Slab		recipe crafting_shaped×1, stonecutting×1 [create:cut_diorite_slab (+1)]; mined create:cut_diorite_slab	2: create:cut_diorite_slab_recycling, create_dragons_plus:sandpaper_polishing/create/cut_diorite_slab
+item	create:cut_diorite_stairs	Cut Diorite Stairs		recipe crafting_shaped×1, stonecutting×1 [create:cut_diorite_stairs (+1)]; mined create:cut_diorite_stairs	1: create_dragons_plus:sandpaper_polishing/create/cut_diorite_stairs
+item	create:cut_diorite_wall	Cut Diorite Wall		recipe crafting_shaped×1, stonecutting×1 [create:cut_diorite_wall (+1)]; mined create:cut_diorite_wall	1: create_dragons_plus:sandpaper_polishing/create/cut_diorite_wall
+item	create:cut_dripstone	Cut Dripstone		recipe crafting_shapeless×1, stonecutting×1 [create:cut_dripstone_from_stone_types_dripstone_stonecutting (+1)]; mined create:cut_dripstone	4: create:cut_dripstone_slab, create:cut_dripstone_stairs (+2)
+item	create:cut_dripstone_brick_slab	Cut Dripstone Brick Slab		recipe crafting_shaped×1, stonecutting×1 [create:cut_dripstone_brick_slab (+1)]; mined create:cut_dripstone_brick_slab	1: create:cut_dripstone_brick_slab_recycling
+item	create:cut_dripstone_brick_stairs	Cut Dripstone Brick Stairs		recipe crafting_shaped×1, stonecutting×1 [create:cut_dripstone_brick_stairs (+1)]; mined create:cut_dripstone_brick_stairs
+item	create:cut_dripstone_brick_wall	Cut Dripstone Brick Wall		recipe crafting_shaped×1, stonecutting×1 [create:cut_dripstone_brick_wall (+1)]; mined create:cut_dripstone_brick_wall
+item	create:cut_dripstone_bricks	Cut Dripstone Bricks		recipe crafting_shapeless×1, stonecutting×1 [create:cut_dripstone_brick_slab_recycling (+1)]; mined create:cut_dripstone_bricks	3: create:cut_dripstone_brick_slab, create:cut_dripstone_brick_stairs (+1)
+item	create:cut_dripstone_slab	Cut Dripstone Slab		recipe crafting_shaped×1, stonecutting×1 [create:cut_dripstone_slab (+1)]; mined create:cut_dripstone_slab	2: create:cut_dripstone_slab_recycling, create_dragons_plus:sandpaper_polishing/create/cut_dripstone_slab
+item	create:cut_dripstone_stairs	Cut Dripstone Stairs		recipe crafting_shaped×1, stonecutting×1 [create:cut_dripstone_stairs (+1)]; mined create:cut_dripstone_stairs	1: create_dragons_plus:sandpaper_polishing/create/cut_dripstone_stairs
+item	create:cut_dripstone_wall	Cut Dripstone Wall		recipe crafting_shaped×1, stonecutting×1 [create:cut_dripstone_wall (+1)]; mined create:cut_dripstone_wall	1: create_dragons_plus:sandpaper_polishing/create/cut_dripstone_wall
+item	create:cut_granite	Cut Granite		recipe crafting_shapeless×1, stonecutting×1 [create:cut_granite_from_stone_types_granite_stonecutting (+1)]; mined create:cut_granite	4: create:cut_granite_slab, create:cut_granite_stairs (+2)
+item	create:cut_granite_brick_slab	Cut Granite Brick Slab		recipe crafting_shaped×1, stonecutting×1 [create:cut_granite_brick_slab (+1)]; mined create:cut_granite_brick_slab	1: create:cut_granite_brick_slab_recycling
+item	create:cut_granite_brick_stairs	Cut Granite Brick Stairs		recipe crafting_shaped×1, stonecutting×1 [create:cut_granite_brick_stairs (+1)]; mined create:cut_granite_brick_stairs
+item	create:cut_granite_brick_wall	Cut Granite Brick Wall		recipe crafting_shaped×1, stonecutting×1 [create:cut_granite_brick_wall (+1)]; mined create:cut_granite_brick_wall
+item	create:cut_granite_bricks	Cut Granite Bricks		recipe crafting_shapeless×1, stonecutting×1 [create:cut_granite_brick_slab_recycling (+1)]; mined create:cut_granite_bricks	3: create:cut_granite_brick_slab, create:cut_granite_brick_stairs (+1)
+item	create:cut_granite_slab	Cut Granite Slab		recipe crafting_shaped×1, stonecutting×1 [create:cut_granite_slab (+1)]; mined create:cut_granite_slab	2: create:cut_granite_slab_recycling, create_dragons_plus:sandpaper_polishing/create/cut_granite_slab
+item	create:cut_granite_stairs	Cut Granite Stairs		recipe crafting_shaped×1, stonecutting×1 [create:cut_granite_stairs (+1)]; mined create:cut_granite_stairs	1: create_dragons_plus:sandpaper_polishing/create/cut_granite_stairs
+item	create:cut_granite_wall	Cut Granite Wall		recipe crafting_shaped×1, stonecutting×1 [create:cut_granite_wall (+1)]; mined create:cut_granite_wall	1: create_dragons_plus:sandpaper_polishing/create/cut_granite_wall
+item	create:cut_limestone	Cut Limestone		recipe crafting_shapeless×1, stonecutting×1 [create:cut_limestone_from_stone_types_limestone_stonecutting (+1)]; mined create:cut_limestone	4: create:cut_limestone_slab, create:cut_limestone_stairs (+2)
+item	create:cut_limestone_brick_slab	Cut Limestone Brick Slab		recipe crafting_shaped×1, stonecutting×1 [create:cut_limestone_brick_slab (+1)]; mined create:cut_limestone_brick_slab	1: create:cut_limestone_brick_slab_recycling
+item	create:cut_limestone_brick_stairs	Cut Limestone Brick Stairs		recipe crafting_shaped×1, stonecutting×1 [create:cut_limestone_brick_stairs (+1)]; mined create:cut_limestone_brick_stairs
+item	create:cut_limestone_brick_wall	Cut Limestone Brick Wall		recipe crafting_shaped×1, stonecutting×1 [create:cut_limestone_brick_wall (+1)]; mined create:cut_limestone_brick_wall
+item	create:cut_limestone_bricks	Cut Limestone Bricks		recipe crafting_shapeless×1, stonecutting×1 [create:cut_limestone_brick_slab_recycling (+1)]; mined create:cut_limestone_bricks	3: create:cut_limestone_brick_slab, create:cut_limestone_brick_stairs (+1)
+item	create:cut_limestone_slab	Cut Limestone Slab		recipe crafting_shaped×1, stonecutting×1 [create:cut_limestone_slab (+1)]; mined create:cut_limestone_slab	2: create:cut_limestone_slab_recycling, create_dragons_plus:sandpaper_polishing/create/cut_limestone_slab
+item	create:cut_limestone_stairs	Cut Limestone Stairs		recipe crafting_shaped×1, stonecutting×1 [create:cut_limestone_stairs (+1)]; mined create:cut_limestone_stairs	1: create_dragons_plus:sandpaper_polishing/create/cut_limestone_stairs
+item	create:cut_limestone_wall	Cut Limestone Wall		recipe crafting_shaped×1, stonecutting×1 [create:cut_limestone_wall (+1)]; mined create:cut_limestone_wall	1: create_dragons_plus:sandpaper_polishing/create/cut_limestone_wall
+item	create:cut_ochrum	Cut Ochrum		recipe crafting_shapeless×1, stonecutting×1 [create:cut_ochrum_from_stone_types_ochrum_stonecutting (+1)]; mined create:cut_ochrum	4: create:cut_ochrum_slab, create:cut_ochrum_stairs (+2)
+item	create:cut_ochrum_brick_slab	Cut Ochrum Brick Slab		recipe crafting_shaped×1, stonecutting×1 [create:cut_ochrum_brick_slab (+1)]; mined create:cut_ochrum_brick_slab	1: create:cut_ochrum_brick_slab_recycling
+item	create:cut_ochrum_brick_stairs	Cut Ochrum Brick Stairs		recipe crafting_shaped×1, stonecutting×1 [create:cut_ochrum_brick_stairs (+1)]; mined create:cut_ochrum_brick_stairs
+item	create:cut_ochrum_brick_wall	Cut Ochrum Brick Wall		recipe crafting_shaped×1, stonecutting×1 [create:cut_ochrum_brick_wall (+1)]; mined create:cut_ochrum_brick_wall
+item	create:cut_ochrum_bricks	Cut Ochrum Bricks		recipe crafting_shapeless×1, stonecutting×1 [create:cut_ochrum_brick_slab_recycling (+1)]; mined create:cut_ochrum_bricks	3: create:cut_ochrum_brick_slab, create:cut_ochrum_brick_stairs (+1)
+item	create:cut_ochrum_slab	Cut Ochrum Slab		recipe crafting_shaped×1, stonecutting×1 [create:cut_ochrum_slab (+1)]; mined create:cut_ochrum_slab	2: create:cut_ochrum_slab_recycling, create_dragons_plus:sandpaper_polishing/create/cut_ochrum_slab
+item	create:cut_ochrum_stairs	Cut Ochrum Stairs		recipe crafting_shaped×1, stonecutting×1 [create:cut_ochrum_stairs (+1)]; mined create:cut_ochrum_stairs	1: create_dragons_plus:sandpaper_polishing/create/cut_ochrum_stairs
+item	create:cut_ochrum_wall	Cut Ochrum Wall		recipe crafting_shaped×1, stonecutting×1 [create:cut_ochrum_wall (+1)]; mined create:cut_ochrum_wall	1: create_dragons_plus:sandpaper_polishing/create/cut_ochrum_wall
+item	create:cut_scorchia	Cut Scorchia		recipe crafting_shapeless×1, stonecutting×1 [create:cut_scorchia_from_stone_types_scorchia_stonecutting (+1)]; mined create:cut_scorchia	4: create:cut_scorchia_slab, create:cut_scorchia_stairs (+2)
+item	create:cut_scorchia_brick_slab	Cut Scorchia Brick Slab		recipe crafting_shaped×1, stonecutting×1 [create:cut_scorchia_brick_slab (+1)]; mined create:cut_scorchia_brick_slab	1: create:cut_scorchia_brick_slab_recycling
+item	create:cut_scorchia_brick_stairs	Cut Scorchia Brick Stairs		recipe crafting_shaped×1, stonecutting×1 [create:cut_scorchia_brick_stairs (+1)]; mined create:cut_scorchia_brick_stairs
+item	create:cut_scorchia_brick_wall	Cut Scorchia Brick Wall		recipe crafting_shaped×1, stonecutting×1 [create:cut_scorchia_brick_wall (+1)]; mined create:cut_scorchia_brick_wall
+item	create:cut_scorchia_bricks	Cut Scorchia Bricks		recipe crafting_shapeless×1, stonecutting×1 [create:cut_scorchia_brick_slab_recycling (+1)]; mined create:cut_scorchia_bricks	3: create:cut_scorchia_brick_slab, create:cut_scorchia_brick_stairs (+1)
+item	create:cut_scorchia_slab	Cut Scorchia Slab		recipe crafting_shaped×1, stonecutting×1 [create:cut_scorchia_slab (+1)]; mined create:cut_scorchia_slab	2: create:cut_scorchia_slab_recycling, create_dragons_plus:sandpaper_polishing/create/cut_scorchia_slab
+item	create:cut_scorchia_stairs	Cut Scorchia Stairs		recipe crafting_shaped×1, stonecutting×1 [create:cut_scorchia_stairs (+1)]; mined create:cut_scorchia_stairs	1: create_dragons_plus:sandpaper_polishing/create/cut_scorchia_stairs
+item	create:cut_scorchia_wall	Cut Scorchia Wall		recipe crafting_shaped×1, stonecutting×1 [create:cut_scorchia_wall (+1)]; mined create:cut_scorchia_wall	1: create_dragons_plus:sandpaper_polishing/create/cut_scorchia_wall
+item	create:cut_scoria	Cut Scoria		recipe crafting_shapeless×1, stonecutting×1 [create:cut_scoria_from_stone_types_scoria_stonecutting (+1)]; mined create:cut_scoria	4: create:cut_scoria_slab, create:cut_scoria_stairs (+2)
+item	create:cut_scoria_brick_slab	Cut Scoria Brick Slab		recipe crafting_shaped×1, stonecutting×1 [create:cut_scoria_brick_slab (+1)]; mined create:cut_scoria_brick_slab	1: create:cut_scoria_brick_slab_recycling
+item	create:cut_scoria_brick_stairs	Cut Scoria Brick Stairs		recipe crafting_shaped×1, stonecutting×1 [create:cut_scoria_brick_stairs (+1)]; mined create:cut_scoria_brick_stairs
+item	create:cut_scoria_brick_wall	Cut Scoria Brick Wall		recipe crafting_shaped×1, stonecutting×1 [create:cut_scoria_brick_wall (+1)]; mined create:cut_scoria_brick_wall
+item	create:cut_scoria_bricks	Cut Scoria Bricks		recipe crafting_shapeless×1, stonecutting×1 [create:cut_scoria_brick_slab_recycling (+1)]; mined create:cut_scoria_bricks	3: create:cut_scoria_brick_slab, create:cut_scoria_brick_stairs (+1)
+item	create:cut_scoria_slab	Cut Scoria Slab		recipe crafting_shaped×1, stonecutting×1 [create:cut_scoria_slab (+1)]; mined create:cut_scoria_slab	2: create:cut_scoria_slab_recycling, create_dragons_plus:sandpaper_polishing/create/cut_scoria_slab
+item	create:cut_scoria_stairs	Cut Scoria Stairs		recipe crafting_shaped×1, stonecutting×1 [create:cut_scoria_stairs (+1)]; mined create:cut_scoria_stairs	1: create_dragons_plus:sandpaper_polishing/create/cut_scoria_stairs
+item	create:cut_scoria_wall	Cut Scoria Wall		recipe crafting_shaped×1, stonecutting×1 [create:cut_scoria_wall (+1)]; mined create:cut_scoria_wall	1: create_dragons_plus:sandpaper_polishing/create/cut_scoria_wall
+item	create:cut_tuff	Cut Tuff		recipe crafting_shapeless×1, stonecutting×1 [create:cut_tuff_from_stone_types_tuff_stonecutting (+1)]; mined create:cut_tuff	4: create:cut_tuff_slab, create:cut_tuff_stairs (+2)
+item	create:cut_tuff_brick_slab	Cut Tuff Brick Slab		recipe crafting_shaped×1, stonecutting×1 [create:cut_tuff_brick_slab (+1)]; mined create:cut_tuff_brick_slab	1: create:cut_tuff_brick_slab_recycling
+item	create:cut_tuff_brick_stairs	Cut Tuff Brick Stairs		recipe crafting_shaped×1, stonecutting×1 [create:cut_tuff_brick_stairs (+1)]; mined create:cut_tuff_brick_stairs
+item	create:cut_tuff_brick_wall	Cut Tuff Brick Wall		recipe crafting_shaped×1, stonecutting×1 [create:cut_tuff_brick_wall (+1)]; mined create:cut_tuff_brick_wall
+item	create:cut_tuff_bricks	Cut Tuff Bricks		recipe crafting_shapeless×1, stonecutting×1 [create:cut_tuff_brick_slab_recycling (+1)]; mined create:cut_tuff_bricks	3: create:cut_tuff_brick_slab, create:cut_tuff_brick_stairs (+1)
+item	create:cut_tuff_slab	Cut Tuff Slab		recipe crafting_shaped×1, stonecutting×1 [create:cut_tuff_slab (+1)]; mined create:cut_tuff_slab	2: create:cut_tuff_slab_recycling, create_dragons_plus:sandpaper_polishing/create/cut_tuff_slab
+item	create:cut_tuff_stairs	Cut Tuff Stairs		recipe crafting_shaped×1, stonecutting×1 [create:cut_tuff_stairs (+1)]; mined create:cut_tuff_stairs	1: create_dragons_plus:sandpaper_polishing/create/cut_tuff_stairs
+item	create:cut_tuff_wall	Cut Tuff Wall		recipe crafting_shaped×1, stonecutting×1 [create:cut_tuff_wall (+1)]; mined create:cut_tuff_wall	1: create_dragons_plus:sandpaper_polishing/create/cut_tuff_wall
+item	create:cut_veridium	Cut Veridium		recipe crafting_shapeless×1, stonecutting×1 [create:cut_veridium_from_stone_types_veridium_stonecutting (+1)]; mined create:cut_veridium	4: create:cut_veridium_slab, create:cut_veridium_stairs (+2)
+item	create:cut_veridium_brick_slab	Cut Veridium Brick Slab		recipe crafting_shaped×1, stonecutting×1 [create:cut_veridium_brick_slab (+1)]; mined create:cut_veridium_brick_slab	1: create:cut_veridium_brick_slab_recycling
+item	create:cut_veridium_brick_stairs	Cut Veridium Brick Stairs		recipe crafting_shaped×1, stonecutting×1 [create:cut_veridium_brick_stairs (+1)]; mined create:cut_veridium_brick_stairs
+item	create:cut_veridium_brick_wall	Cut Veridium Brick Wall		recipe crafting_shaped×1, stonecutting×1 [create:cut_veridium_brick_wall (+1)]; mined create:cut_veridium_brick_wall
+item	create:cut_veridium_bricks	Cut Veridium Bricks		recipe crafting_shapeless×1, stonecutting×1 [create:cut_veridium_brick_slab_recycling (+1)]; mined create:cut_veridium_bricks	3: create:cut_veridium_brick_slab, create:cut_veridium_brick_stairs (+1)
+item	create:cut_veridium_slab	Cut Veridium Slab		recipe crafting_shaped×1, stonecutting×1 [create:cut_veridium_slab (+1)]; mined create:cut_veridium_slab	2: create:cut_veridium_slab_recycling, create_dragons_plus:sandpaper_polishing/create/cut_veridium_slab
+item	create:cut_veridium_stairs	Cut Veridium Stairs		recipe crafting_shaped×1, stonecutting×1 [create:cut_veridium_stairs (+1)]; mined create:cut_veridium_stairs	1: create_dragons_plus:sandpaper_polishing/create/cut_veridium_stairs
+item	create:cut_veridium_wall	Cut Veridium Wall		recipe crafting_shaped×1, stonecutting×1 [create:cut_veridium_wall (+1)]; mined create:cut_veridium_wall	1: create_dragons_plus:sandpaper_polishing/create/cut_veridium_wall
+item	create:cyan_postbox	Cyan Postbox		recipe crafting_shaped×1, crafting_shapeless×1 [create:crafting/logistics/cyan_postbox (+1)]; mined create:cyan_postbox
+item	create:cyan_seat	Cyan Seat		recipe crafting_shapeless×2 [create:crafting/kinetics/cyan_seat (+1)]; mined create:cyan_seat
+item	create:cyan_table_cloth	Cyan Table Cloth		recipe crafting_shapeless×3 [create:crafting/logistics/cyan_table_cloth (+2)]; mined create:cyan_table_cloth	1: create:crafting/logistics/cyan_table_cloth_clear
+item	create:cyan_toolbox	Cyan Toolbox		mined create:cyan_toolbox
+item	create:cyan_valve_handle	Cyan Valve Handle		recipe crafting_shapeless×1 [create:crafting/kinetics/cyan_valve_handle_from_other_valve_handle]; mined create:cyan_valve_handle
+item	create:dark_oak_window	Dark Oak Window		recipe crafting_shaped×1 [create:dark_oak_window]; mined create:dark_oak_window	1: create:dark_oak_window_pane
+item	create:dark_oak_window_pane	Dark Oak Window Pane		recipe crafting_shaped×1 [create:dark_oak_window_pane]; mined create:dark_oak_window_pane	131: create:splashing/stained_glass_pane, dimstorage:dimensional_tablet (+129)
+item	create:deepslate_pillar	Deepslate Pillar		recipe stonecutting×1 [create:deepslate_pillar_from_stone_types_deepslate_stonecutting]; mined create:deepslate_pillar
+item	create:deepslate_zinc_ore	Deepslate Zinc Ore			22: alchemistry:dissolver/ores/zinc, alltheores:crafting/hammer/zinc/dust_from_ore (+20)
+item	create:deployer	Deployer		recipe crafting_shaped×1, crafting_shapeless×1, create:deploying×1 [create:crafting/kinetics/deployer (+2)]; mined create:deployer
+item	create:depot	Depot		recipe crafting_shapeless×2, create:deploying×1 [create:crafting/kinetics/depot (+2)]; mined create:depot	1: create:crafting/kinetics/weighted_ejector
+item	create:desk_bell	Desk Bell		recipe crafting_shapeless×1 [create:crafting/logistics/desk_bell]; mined create:desk_bell
+item	create:diorite_pillar	Diorite Pillar		recipe stonecutting×1 [create:diorite_pillar_from_stone_types_diorite_stonecutting]; mined create:diorite_pillar
+item	create:display_board	Display Board		recipe crafting_shaped×1 [create:crafting/kinetics/display_board]; mined create:display_board	2: create_connected:crafting/kinetics/dashboard, createnuclear:crafting/reactor_blueprint_item
+item	create:display_link	Display Link		recipe crafting_shaped×1 [create:crafting/logistics/display_link]; mined create:display_link
+item	create:dough	Dough		recipe crafting_shapeless×1, create:mixing×1, create:splashing×1, createdieselgenerators:basin_fermenting×1 (+2) [create:crafting/appliances/dough (+5)]	21: ars_unification:crush/oritech/pulverizer/biobasic, ars_unification:cut/farmersdelight/cutting/tag_dough (+19)
+item	create:dripstone_pillar	Dripstone Pillar		recipe stonecutting×1 [create:dripstone_pillar_from_stone_types_dripstone_stonecutting]; mined create:dripstone_pillar
+item	create:electron_tube	Electron Tube		recipe crafting_shaped×1, create:sequenced_assembly×1, modern_industrialization:assembler×1 [create:crafting/materials/electron_tube (+2)]	51: apokinetics:factory_scanner, apokinetics:gem_velocity (+49)
+item	create:elevator_contact	Elevator Contact
+item	create:elevator_pulley	Elevator Pulley		recipe crafting_shaped×1 [create:crafting/kinetics/elevator_pulley]; mined create:elevator_pulley
+item	create:empty_blaze_burner	Empty Blaze Burner		recipe crafting_shaped×1 [create:crafting/kinetics/empty_blaze_burner]; mined create:blaze_burner, create:lit_blaze_burner	3: create_new_age:shaped/heater, createdieselgenerators:crafting/burner (+1)
+item	create:empty_schematic	Empty Schematic		recipe crafting_shapeless×1 [create:crafting/schematics/empty_schematic]	2: create:crafting/schematics/schematic_and_quill, createnuclear:crafting/reactor_blueprint_item
+item	create:encased_chain_drive	Encased Chain Drive		recipe crafting_shapeless×3, create:deploying×1 [create:crafting/kinetics/encased_chain_drive (+3)]; mined create:encased_chain_drive	2: create:crafting/kinetics/adjustable_chain_gearshift, create_connected:crafting/kinetics/encased_chain_cogwheel
+item	create:encased_fan	Encased Fan		recipe crafting_shaped×1, crafting_shapeless×1, create:deploying×1 [create:crafting/kinetics/encased_fan (+2)]; mined create:encased_fan, createenchantablemachinery:enchantable_encased_fan	1: create_integrated_farming:crafting/vacuum_harvester
+item	create:experience_block	Block of Experience		recipe crafting_shaped×1, create:compacting×1 [create:crafting/materials/experience_block (+1)]; mined create:experience_block	5: create:crafting/materials/experience_nugget_from_block, create_enchantment_industry:crafting/experience_lantern (+3)
+item	create:experience_nugget	Nugget of Experience		recipe crafting_shapeless×1, create:compacting×3, create:crushing×168, create:sequenced_assembly×1 (+1) [create:crafting/materials/experience_nugget_from_block (+173)]	14: create:crafting/materials/experience_block, create_enchantment_industry:grinding/experience_nugget (+12)
+item	create:exposed_copper_shingle_slab	Exposed Copper Shingle Slab		recipe crafting_shaped×1, create:deploying×2, create:sandpaper_polishing×2, createaddition:charging×1 (+1) [create:deploying/exposed_copper_shingle_slab_from_deoxidising (+6)]; mined create:exposed_copper_shingle_slab	5: create:crafting/copper/waxed_exposed_copper_shingle_slab_from_honeycomb, create:deploying/copper_shingle_slab_from_deoxidising (+3)
+item	create:exposed_copper_shingle_stairs	Exposed Copper Shingle Stairs		recipe crafting_shaped×1, create:deploying×2, create:sandpaper_polishing×2, createaddition:charging×1 (+1) [create:deploying/exposed_copper_shingle_stairs_from_deoxidising (+6)]; mined create:exposed_copper_shingle_stairs	5: create:crafting/copper/waxed_exposed_copper_shingle_stairs_from_honeycomb, create:deploying/copper_shingle_stairs_from_deoxidising (+3)
+item	create:exposed_copper_shingles	Exposed Copper Shingles		recipe create:deploying×2, create:sandpaper_polishing×2, createaddition:charging×1 [create:deploying/exposed_copper_shingles_from_deoxidising (+4)]; mined create:exposed_copper_shingles	9: create:crafting/copper/waxed_exposed_copper_shingles_from_honeycomb, create:deploying/copper_shingles_from_deoxidising (+7)
+item	create:exposed_copper_tile_slab	Exposed Copper Tile Slab		recipe crafting_shaped×1, create:deploying×2, create:sandpaper_polishing×2, createaddition:charging×1 (+1) [create:deploying/exposed_copper_tile_slab_from_deoxidising (+6)]; mined create:exposed_copper_tile_slab	5: create:crafting/copper/waxed_exposed_copper_tile_slab_from_honeycomb, create:deploying/copper_tile_slab_from_deoxidising (+3)
+item	create:exposed_copper_tile_stairs	Exposed Copper Tile Stairs		recipe crafting_shaped×1, create:deploying×2, create:sandpaper_polishing×2, createaddition:charging×1 (+1) [create:deploying/exposed_copper_tile_stairs_from_deoxidising (+6)]; mined create:exposed_copper_tile_stairs	5: create:crafting/copper/waxed_exposed_copper_tile_stairs_from_honeycomb, create:deploying/copper_tile_stairs_from_deoxidising (+3)
+item	create:exposed_copper_tiles	Exposed Copper Tiles		recipe create:deploying×2, create:sandpaper_polishing×2, createaddition:charging×1 [create:deploying/exposed_copper_tiles_from_deoxidising (+4)]; mined create:exposed_copper_tiles	9: create:crafting/copper/waxed_exposed_copper_tiles_from_honeycomb, create:deploying/copper_tiles_from_deoxidising (+7)
+item	create:extendo_grip	Extendo Grip	durability 200	recipe create:mechanical_crafting×1 [create:mechanical_crafting/extendo_grip]	1: modulargolems:push
+item	create:factory_gauge	Factory Gauge		recipe crafting_shapeless×2 [create:crafting/logistics/factory_gauge (+1)]; mined create:factory_gauge	1: create:crafting/logistics/factory_gauge_clear
+item	create:filter	List Filter		recipe crafting_shaped×1, crafting_shapeless×1 [create:crafting/appliances/filter_clear (+1)]	1: create:crafting/appliances/filter_clear
+item	create:fluid_pipe	Fluid Pipe		recipe crafting_shaped×2, crafting_shapeless×1, create:deploying×1 [create:crafting/kinetics/fluid_pipe (+3)]; mined create:encased_fluid_pipe, create:fluid_pipe (+44); loot dynamicvillage:chests/village/hydraulic	20: create:crafting/kinetics/fluid_valve, create:crafting/kinetics/mechanical_pump (+18)
+item	create:fluid_tank	Fluid Tank		recipe crafting_shaped×1, crafting_shapeless×2, create:deploying×1 [create:crafting/kinetics/fluid_tank (+3)]; mined create:fluid_tank, createdieselgenerators:distillation_tank	2: create_connected:crafting/kinetics/fluid_vessel_from_conversion, createdieselgenerators:crafting/diesel_engine
+item	create:fluid_valve	Fluid Valve		recipe crafting_shapeless×2, create:deploying×1 [create:crafting/kinetics/fluid_valve (+2)]; mined create:fluid_valve
+item	create:flywheel	Flywheel		recipe crafting_shaped×1 [create:crafting/kinetics/flywheel]; mined create:flywheel
+item	create:framed_glass	Framed Glass		recipe stonecutting×1 [create:framed_glass_from_glass_blocks_colorless_stonecutting]; mined create:framed_glass	329: agritechevolved:cloche_dome, apotheosis:gem_case (+327)
+item	create:framed_glass_door	Framed Glass Door		recipe crafting_shapeless×1 [create:crafting/kinetics/framed_glass_door]; mined create:framed_glass_door
+item	create:framed_glass_pane	Framed Glass Pane		recipe crafting_shaped×1, stonecutting×1 [create:framed_glass_pane (+1)]; mined create:framed_glass_pane	235: create:framed_glass_pane_from_glass_panes_colorless_stonecutting, create:horizontal_framed_glass_pane_from_glass_panes_colorless_stonecutting (+233)
+item	create:framed_glass_trapdoor	Framed Glass Trapdoor		recipe crafting_shapeless×1 [create:crafting/kinetics/framed_glass_trapdoor]; mined create:framed_glass_trapdoor
+item	create:furnace_minecart_contraption	Minecart Contraption			1: create:crafting/kinetics/furnace_minecart_from_contraption_cart
+item	create:gantry_carriage	Gantry Carriage		recipe crafting_shaped×1 [create:crafting/kinetics/gantry_carriage]; mined create:gantry_carriage
+item	create:gantry_shaft	Gantry Shaft		recipe crafting_shaped×1 [create:crafting/kinetics/gantry_shaft]; mined create:gantry_shaft
+item	create:gearbox	Gearbox		recipe crafting_shaped×1, crafting_shapeless×2, create:deploying×1 [create:crafting/kinetics/gearbox (+3)]; mined create:gearbox	6: create:crafting/kinetics/vertical_gearbox_from_conversion, create_connected:crafting/kinetics/cross_connector (+4)
+item	create:gearshift	Gearshift		recipe crafting_shapeless×3, create:deploying×1 [create:crafting/kinetics/gearshift (+3)]; mined create:gearshift	1: create_connected:crafting/kinetics/inverted_gearshift_from_conversion
+item	create:goggles	Engineer's Goggles	create_spellbook:mechanical_spell_power +0.05 head	recipe crafting_shaped×1 [create:crafting/kinetics/goggles]	6: ars_technica:artificer_cap, ars_technica:artificer_cap_default (+4)
+item	create:golden_sheet	Golden Sheet			64: alchemistry:dissolver/plates/gold, ars_technica:mark_of_technomancy (+62)
+item	create:granite_pillar	Granite Pillar		recipe stonecutting×1 [create:granite_pillar_from_stone_types_granite_stonecutting]; mined create:granite_pillar
+item	create:gray_postbox	Gray Postbox		recipe crafting_shaped×1, crafting_shapeless×1 [create:crafting/logistics/gray_postbox (+1)]; mined create:gray_postbox
+item	create:gray_seat	Gray Seat		recipe crafting_shapeless×2 [create:crafting/kinetics/gray_seat (+1)]; mined create:gray_seat
+item	create:gray_table_cloth	Gray Table Cloth		recipe crafting_shapeless×3 [create:crafting/logistics/gray_table_cloth (+2)]; mined create:gray_table_cloth	1: create:crafting/logistics/gray_table_cloth_clear
+item	create:gray_toolbox	Gray Toolbox		mined create:gray_toolbox
+item	create:gray_valve_handle	Gray Valve Handle		recipe crafting_shapeless×1 [create:crafting/kinetics/gray_valve_handle_from_other_valve_handle]; mined create:gray_valve_handle
+item	create:green_postbox	Green Postbox		recipe crafting_shaped×1, crafting_shapeless×1 [create:crafting/logistics/green_postbox (+1)]; mined create:green_postbox
+item	create:green_seat	Green Seat		recipe crafting_shapeless×2 [create:crafting/kinetics/green_seat (+1)]; mined create:green_seat
+item	create:green_table_cloth	Green Table Cloth		recipe crafting_shapeless×3 [create:crafting/logistics/green_table_cloth (+2)]; mined create:green_table_cloth	1: create:crafting/logistics/green_table_cloth_clear
+item	create:green_toolbox	Green Toolbox		mined create:green_toolbox
+item	create:green_valve_handle	Green Valve Handle		recipe crafting_shapeless×1 [create:crafting/kinetics/green_valve_handle_from_other_valve_handle]; mined create:green_valve_handle
+item	create:hand_crank	Hand Crank		recipe crafting_shaped×1 [create:crafting/kinetics/hand_crank]; mined create:hand_crank	3: create_connected:crafting/kinetics/crank_wheel, create_connected:crafting/kinetics/large_crank_wheel (+1)
+item	create:handheld_worldshaper	Creative Worldshaper
+item	create:haunted_bell	Haunted Bell		recipe create:haunting×1 [create:haunting/haunted_bell]; mined create:haunted_bell
+item	create:honey_bucket	Honey Bucket			1: industrialforegoingextra:shaped/big_dissolution_chamber
+item	create:honeyed_apple	Honeyed Apple	nutrition 8, saturation 12.8	recipe create:filling×1 [create:filling/honeyed_apple]	5: ars_unification:crush/oritech/pulverizer/biobasic, barbequesdelight:recipes/skewering/raw_vegetable_skewer (+3)
+item	create:horizontal_framed_glass	Horizontal Framed Glass		recipe stonecutting×1 [create:horizontal_framed_glass_from_glass_blocks_colorless_stonecutting]; mined create:horizontal_framed_glass	323: agritechevolved:cloche_dome, apotheosis:gem_case (+321)
+item	create:horizontal_framed_glass_pane	Horizontal Framed Glass Pane		recipe crafting_shaped×1, stonecutting×1 [create:horizontal_framed_glass_pane (+1)]; mined create:horizontal_framed_glass_pane	233: create:framed_glass_pane_from_glass_panes_colorless_stonecutting, create:horizontal_framed_glass_pane_from_glass_panes_colorless_stonecutting (+231)
+item	create:hose_pulley	Hose Pulley		recipe crafting_shaped×1, crafting_shapeless×1, create:deploying×1 [create:crafting/kinetics/hose_pulley (+2)]; mined create:hose_pulley	1: createoreexcavation:extractor
+item	create:incomplete_precision_mechanism	Incomplete Precision Mechanism		recipe create:sequenced_assembly×1 [create:sequenced_assembly/precision_mechanism]	1: create:sequenced_assembly/precision_mechanism
+item	create:incomplete_track	Incomplete Track		recipe create:sequenced_assembly×1 [create:sequenced_assembly/track]	1: create:sequenced_assembly/track
+item	create:industrial_iron_block	Block of Industrial Iron		recipe crafting_shaped×1, stonecutting×1 [create:industrial_iron_block_from_ingots_iron_stonecutting (+1)]; mined create:industrial_iron_block	9: create:industrial_iron_window, create:splashing/industrial_iron_block (+7)
+item	create:industrial_iron_window	Industrial Iron Window		recipe crafting_shaped×1 [create:industrial_iron_window]; mined create:industrial_iron_window	2: create:industrial_iron_window_pane, create:splashing/industrial_iron_window
+item	create:industrial_iron_window_pane	Industrial Iron Window Pane		recipe crafting_shaped×1 [create:industrial_iron_window_pane]; mined create:industrial_iron_window_pane	132: create:splashing/industrial_iron_window_pane, create:splashing/stained_glass_pane (+130)
+item	create:iron_sheet	Iron Sheet			266: alchemistry:dissolver/plates/iron, ars_unification:crush/modern_industrialization/materials/iron/macerator/plate (+264)
+item	create:item_drain	Item Drain		recipe crafting_shaped×1, crafting_shapeless×1, create:deploying×1 [create:crafting/kinetics/item_drain (+2)]; mined create:item_drain, create_enchantment_industry:grindstone_drain	2: create_dragons_plus:crafting/fluid_hatch, create_wizardry:mana_siphon
+item	create:item_hatch	Item Hatch		recipe crafting_shapeless×1 [create:crafting/logistics/item_hatch]; mined create:item_hatch
+item	create:item_vault	Item Vault		recipe crafting_shaped×1, crafting_shapeless×1 [create:crafting/kinetics/item_vault (+1)]; mined create:item_vault	21: create:crafting/logistics/package_frogport, create:crafting/logistics/stock_link (+19)
+item	create:jungle_window	Jungle Window		recipe crafting_shaped×1 [create:jungle_window]; mined create:jungle_window	1: create:jungle_window_pane
+item	create:jungle_window_pane	Jungle Window Pane		recipe crafting_shaped×1 [create:jungle_window_pane]; mined create:jungle_window_pane	131: create:splashing/stained_glass_pane, dimstorage:dimensional_tablet (+129)
+item	create:large_cogwheel	Large Cogwheel		recipe crafting_shapeless×3, create:deploying×2, modern_industrialization:assembler×1 [create:crafting/kinetics/large_cogwheel (+5)]; mined alloyed:steel_encased_large_cogwheel, create:andesite_encased_large_cogwheel (+14); loot irons_spellbooks:magic_items/all_focuses	10: create:crafting/kinetics/chain_conveyor, create:sequenced_assembly/precision_mechanism (+8)
+item	create:large_water_wheel	Large Water Wheel		recipe crafting_shaped×1 [create:crafting/kinetics/large_water_wheel]; mined create:large_water_wheel
+item	create:layered_andesite	Layered Andesite		recipe stonecutting×1 [create:layered_andesite_from_stone_types_andesite_stonecutting]; mined create:layered_andesite
+item	create:layered_asurine	Layered Asurine		recipe stonecutting×1 [create:layered_asurine_from_stone_types_asurine_stonecutting]; mined create:layered_asurine
+item	create:layered_calcite	Layered Calcite		recipe stonecutting×1 [create:layered_calcite_from_stone_types_calcite_stonecutting]; mined create:layered_calcite
+item	create:layered_crimsite	Layered Crimsite		recipe stonecutting×1 [create:layered_crimsite_from_stone_types_crimsite_stonecutting]; mined create:layered_crimsite
+item	create:layered_deepslate	Layered Deepslate		recipe stonecutting×1 [create:layered_deepslate_from_stone_types_deepslate_stonecutting]; mined create:layered_deepslate
+item	create:layered_diorite	Layered Diorite		recipe stonecutting×1 [create:layered_diorite_from_stone_types_diorite_stonecutting]; mined create:layered_diorite
+item	create:layered_dripstone	Layered Dripstone		recipe stonecutting×1 [create:layered_dripstone_from_stone_types_dripstone_stonecutting]; mined create:layered_dripstone
+item	create:layered_granite	Layered Granite		recipe stonecutting×1 [create:layered_granite_from_stone_types_granite_stonecutting]; mined create:layered_granite
+item	create:layered_limestone	Layered Limestone		recipe stonecutting×1 [create:layered_limestone_from_stone_types_limestone_stonecutting]; mined create:layered_limestone
+item	create:layered_ochrum	Layered Ochrum		recipe stonecutting×1 [create:layered_ochrum_from_stone_types_ochrum_stonecutting]; mined create:layered_ochrum
+item	create:layered_scorchia	Layered Scorchia		recipe stonecutting×1 [create:layered_scorchia_from_stone_types_scorchia_stonecutting]; mined create:layered_scorchia
+item	create:layered_scoria	Layered Scoria		recipe stonecutting×1 [create:layered_scoria_from_stone_types_scoria_stonecutting]; mined create:layered_scoria
+item	create:layered_tuff	Layered Tuff		recipe stonecutting×1 [create:layered_tuff_from_stone_types_tuff_stonecutting]; mined create:layered_tuff
+item	create:layered_veridium	Layered Veridium		recipe stonecutting×1 [create:layered_veridium_from_stone_types_veridium_stonecutting]; mined create:layered_veridium
+item	create:light_blue_postbox	Light Blue Postbox		recipe crafting_shaped×1, crafting_shapeless×1 [create:crafting/logistics/light_blue_postbox (+1)]; mined create:light_blue_postbox
+item	create:light_blue_seat	Light Blue Seat		recipe crafting_shapeless×2 [create:crafting/kinetics/light_blue_seat (+1)]; mined create:light_blue_seat
+item	create:light_blue_table_cloth	Light Blue Table Cloth		recipe crafting_shapeless×3 [create:crafting/logistics/light_blue_table_cloth (+2)]; mined create:light_blue_table_cloth	1: create:crafting/logistics/light_blue_table_cloth_clear
+item	create:light_blue_toolbox	Light Blue Toolbox		mined create:light_blue_toolbox
+item	create:light_blue_valve_handle	Light Blue Valve Handle		recipe crafting_shapeless×1 [create:crafting/kinetics/light_blue_valve_handle_from_other_valve_handle]; mined create:light_blue_valve_handle
+item	create:light_gray_postbox	Light Gray Postbox		recipe crafting_shaped×1, crafting_shapeless×1 [create:crafting/logistics/light_gray_postbox (+1)]; mined create:light_gray_postbox
+item	create:light_gray_seat	Light Gray Seat		recipe crafting_shapeless×2 [create:crafting/kinetics/light_gray_seat (+1)]; mined create:light_gray_seat
+item	create:light_gray_table_cloth	Light Gray Table Cloth		recipe crafting_shapeless×3 [create:crafting/logistics/light_gray_table_cloth (+2)]; mined create:light_gray_table_cloth	1: create:crafting/logistics/light_gray_table_cloth_clear
+item	create:light_gray_toolbox	Light Gray Toolbox		mined create:light_gray_toolbox
+item	create:light_gray_valve_handle	Light Gray Valve Handle		recipe crafting_shapeless×1 [create:crafting/kinetics/light_gray_valve_handle_from_other_valve_handle]; mined create:light_gray_valve_handle
+item	create:lime_postbox	Lime Postbox		recipe crafting_shaped×1, crafting_shapeless×1 [create:crafting/logistics/lime_postbox (+1)]; mined create:lime_postbox
+item	create:lime_seat	Lime Seat		recipe crafting_shapeless×2 [create:crafting/kinetics/lime_seat (+1)]; mined create:lime_seat
+item	create:lime_table_cloth	Lime Table Cloth		recipe crafting_shapeless×3 [create:crafting/logistics/lime_table_cloth (+2)]; mined create:lime_table_cloth	1: create:crafting/logistics/lime_table_cloth_clear
+item	create:lime_toolbox	Lime Toolbox		mined create:lime_toolbox
+item	create:lime_valve_handle	Lime Valve Handle		recipe crafting_shapeless×1 [create:crafting/kinetics/lime_valve_handle_from_other_valve_handle]; mined create:lime_valve_handle
+item	create:limestone	Limestone		recipe modern_industrialization:quarry×1, stonecutting×1 [create:limestone_from_stone_types_limestone_stonecutting (+1)]; mined create:limestone	6: create:crushing/limestone, create:milling/limestone (+4)
+item	create:limestone_pillar	Limestone Pillar		recipe stonecutting×1 [create:limestone_pillar_from_stone_types_limestone_stonecutting]; mined create:limestone_pillar
+item	create:linear_chassis	Linear Chassis		recipe crafting_shaped×1, crafting_shapeless×1 [create:crafting/kinetics/linear_chassis (+1)]; mined create:linear_chassis	2: create:crafting/kinetics/secondary_linear_chassis_from_conversion, createdieselgenerators:crushing/wood_chip_casings
+item	create:linked_controller	Linked Controller		recipe crafting_shaped×1 [create:crafting/appliances/linked_controller]
+item	create:magenta_postbox	Magenta Postbox		recipe crafting_shaped×1, crafting_shapeless×1 [create:crafting/logistics/magenta_postbox (+1)]; mined create:magenta_postbox
+item	create:magenta_seat	Magenta Seat		recipe crafting_shapeless×2 [create:crafting/kinetics/magenta_seat (+1)]; mined create:magenta_seat
+item	create:magenta_table_cloth	Magenta Table Cloth		recipe crafting_shapeless×3 [create:crafting/logistics/magenta_table_cloth (+2)]; mined create:magenta_table_cloth	1: create:crafting/logistics/magenta_table_cloth_clear
+item	create:magenta_toolbox	Magenta Toolbox		mined create:magenta_toolbox
+item	create:magenta_valve_handle	Magenta Valve Handle		recipe crafting_shapeless×1 [create:crafting/kinetics/magenta_valve_handle_from_other_valve_handle]; mined create:magenta_valve_handle
+item	create:mangrove_window	Mangrove Window		recipe crafting_shaped×1 [create:mangrove_window]; mined create:mangrove_window	1: create:mangrove_window_pane
+item	create:mangrove_window_pane	Mangrove Window Pane		recipe crafting_shaped×1 [create:mangrove_window_pane]; mined create:mangrove_window_pane	131: create:splashing/stained_glass_pane, dimstorage:dimensional_tablet (+129)
+item	create:mechanical_arm	Mechanical Arm		recipe crafting_shaped×1 [create:crafting/kinetics/mechanical_arm]; mined create:mechanical_arm	2: modern_industrialization:compat/create/quarry/mechanical_arm, modulargolems:mechanical_arm
+item	create:mechanical_bearing	Mechanical Bearing		recipe crafting_shaped×1 [create:crafting/kinetics/mechanical_bearing]; mined create:mechanical_bearing	3: createaddition:crafting/servo_motor, createdieselgenerators:crafting/pumpjack_bearing (+1)
+item	create:mechanical_crafter	Mechanical Crafter		recipe crafting_shaped×1 [create:crafting/kinetics/mechanical_crafter]; mined create:mechanical_crafter
+item	create:mechanical_drill	Mechanical Drill		recipe crafting_shaped×1, crafting_shapeless×1, create:deploying×1 [create:crafting/kinetics/mechanical_drill (+2)]; mined create:mechanical_drill, createenchantablemachinery:enchantable_mechanical_drill	3: createoreexcavation:drilling_machine, createoreexcavation:extractor (+1)
+item	create:mechanical_harvester	Mechanical Harvester		recipe crafting_shaped×1, crafting_shapeless×1, create:deploying×1 [create:crafting/kinetics/mechanical_harvester (+2)]; mined create:mechanical_harvester, createenchantablemachinery:enchantable_mechanical_harvester	1: create_integrated_farming:crafting/vacuum_harvester
+item	create:mechanical_mixer	Mechanical Mixer		recipe crafting_shaped×1, crafting_shapeless×1, create:deploying×1 [create:crafting/kinetics/mechanical_mixer (+2)]; mined create:mechanical_mixer, createenchantablemachinery:enchantable_mechanical_mixer
+item	create:mechanical_piston	Mechanical Piston		recipe crafting_shaped×1 [create:crafting/kinetics/mechanical_piston]; mined create:mechanical_piston	1: create:crafting/kinetics/sticky_mechanical_piston
+item	create:mechanical_plough	Mechanical Plough		recipe crafting_shaped×1, crafting_shapeless×1, create:deploying×1 [create:crafting/kinetics/mechanical_plough (+2)]; mined create:mechanical_plough, createenchantablemachinery:enchantable_mechanical_plough
+item	create:mechanical_press	Mechanical Press		recipe crafting_shaped×1, crafting_shapeless×1, create:deploying×1 [create:crafting/kinetics/mechanical_press (+2)]; mined create:mechanical_press, createenchantablemachinery:enchantable_mechanical_press	1: ars_technica:glyph_press
+item	create:mechanical_pump	Mechanical Pump		recipe crafting_shapeless×2, create:deploying×1 [create:crafting/kinetics/mechanical_pump (+2)]; mined create:mechanical_pump	5: create_wizardry:arcane_pump_from_pump, create_wizardry:deploying/arcane_pump (+3)
+item	create:mechanical_roller	Mechanical Roller		recipe crafting_shaped×1, crafting_shapeless×1, create:deploying×1 [create:crafting/kinetics/mechanical_roller (+2)]; mined create:mechanical_roller, createenchantablemachinery:enchantable_mechanical_roller
+item	create:mechanical_saw	Mechanical Saw		recipe crafting_shaped×1, crafting_shapeless×1, create:deploying×1 [create:crafting/kinetics/mechanical_saw (+2)]; mined create:mechanical_saw, createenchantablemachinery:enchantable_mechanical_saw
+item	create:metal_bracket	Metal Bracket		recipe crafting_shaped×1 [create:crafting/kinetics/metal_bracket]; mined create:metal_bracket
+item	create:metal_girder	Metal Girder		recipe crafting_shaped×1 [create:crafting/kinetics/metal_girder]; mined create:metal_girder, create:metal_girder_encased_shaft
+item	create:millstone	Millstone		recipe crafting_shaped×1 [create:crafting/kinetics/millstone]; mined create:millstone, createenchantablemachinery:enchantable_millstone
+item	create:minecart_contraption	Minecart Contraption			1: create:crafting/kinetics/minecart_from_contraption_cart
+item	create:minecart_coupling	Minecart Coupling		recipe crafting_shaped×1, createdieselgenerators:compression_molding×1 [create:crafting/curiosities/minecart_coupling (+1)]
+item	create:mysterious_cuckoo_clock	Cuckoo Clock		recipe crafting_shaped×1 [create:crafting/kinetics/mysterious_cuckoo_clock]; mined create:mysterious_cuckoo_clock
+item	create:netherite_backtank	Netherite Backtank	armor +8 chest, armor_toughness +3 chest, knockback_resistance +0.1 chest, epicfight:stamina -2.25 chest, epicfight_poise:poise +32 chest, create_spellbook:mechanical_spell_power +0.12 chest	recipe smithing_transform×2 [create:crafting/appliances/netherite_backtank (+1)]; mined create:netherite_backtank
+item	create:netherite_backtank_placeable	Netherite Backtank Placeable
+item	create:netherite_diving_boots	Netherite Diving Boots	durability 481, armor +3 feet, armor_toughness +3 feet, knockback_resistance +0.1 feet, epicfight:stamina -0.75 feet, epicfight_poise:poise +12 feet, create_spellbook:mechanical_spell_power +0.08 feet	recipe smithing_transform×2 [create:crafting/appliances/netherite_diving_boots (+1)]
+item	create:netherite_diving_helmet	Netherite Diving Helmet	durability 407, armor +3 head, armor_toughness +3 head, knockback_resistance +0.1 head, epicfight:stamina -0.75 head, epicfight_poise:poise +12 head, create_spellbook:mechanical_spell_power +0.08 head	recipe smithing_transform×2 [create:crafting/appliances/netherite_diving_helmet (+1)]
+item	create:nixie_tube	Nixie Tube		recipe crafting_shapeless×1 [create:crafting/kinetics/nixie_tube]; mined create:black_nixie_tube, create:blue_nixie_tube (+14)	2: create_enchantment_industry:crafting/affix_augmentor, create_enchantment_industry:crafting/infuser
+item	create:nozzle	Nozzle		recipe crafting_shaped×1 [create:crafting/kinetics/nozzle]; mined create:nozzle
+item	create:oak_window	Oak Window		recipe crafting_shaped×1 [create:oak_window]; mined create:oak_window	1: create:oak_window_pane
+item	create:oak_window_pane	Oak Window Pane		recipe crafting_shaped×1 [create:oak_window_pane]; mined create:oak_window_pane	131: create:splashing/stained_glass_pane, dimstorage:dimensional_tablet (+129)
+item	create:ochrum	Ochrum		recipe modern_industrialization:quarry×1, stonecutting×1 [create:ochrum_from_stone_types_ochrum_stonecutting (+1)]; mined create:ochrum	2: create:crushing/ochrum, createdeco:dean_bricks
+item	create:ochrum_pillar	Ochrum Pillar		recipe stonecutting×1 [create:ochrum_pillar_from_stone_types_ochrum_stonecutting]; mined create:ochrum_pillar
+item	create:orange_postbox	Orange Postbox		recipe crafting_shaped×1, crafting_shapeless×1 [create:crafting/logistics/orange_postbox (+1)]; mined create:orange_postbox
+item	create:orange_seat	Orange Seat		recipe crafting_shapeless×2 [create:crafting/kinetics/orange_seat (+1)]; mined create:orange_seat
+item	create:orange_table_cloth	Orange Table Cloth		recipe crafting_shapeless×3 [create:crafting/logistics/orange_table_cloth (+2)]; mined create:orange_table_cloth	1: create:crafting/logistics/orange_table_cloth_clear
+item	create:orange_toolbox	Orange Toolbox		mined create:orange_toolbox
+item	create:orange_valve_handle	Orange Valve Handle		recipe crafting_shapeless×1 [create:crafting/kinetics/orange_valve_handle_from_other_valve_handle]; mined create:orange_valve_handle
+item	create:ornate_iron_window	Ornate Iron Window		recipe crafting_shaped×1 [create:ornate_iron_window]; mined create:ornate_iron_window	2: bellsandwhistles:ornate_iron_window, create:ornate_iron_window_pane
+item	create:ornate_iron_window_pane	Ornate Iron Window Pane		recipe crafting_shaped×1 [create:ornate_iron_window_pane]; mined create:ornate_iron_window_pane	131: create:splashing/stained_glass_pane, dimstorage:dimensional_tablet (+129)
+item	create:oxidized_copper_shingle_slab	Oxidized Copper Shingle Slab		recipe crafting_shaped×1, create:deploying×1, create:sandpaper_polishing×1, stonecutting×1 [create:deploying/oxidized_copper_shingle_slab_from_removing_wax (+3)]; mined create:oxidized_copper_shingle_slab	5: create:crafting/copper/waxed_oxidized_copper_shingle_slab_from_honeycomb, create:deploying/waxed_oxidized_copper_shingle_slab_from_adding_wax (+3)
+item	create:oxidized_copper_shingle_stairs	Oxidized Copper Shingle Stairs		recipe crafting_shaped×1, create:deploying×1, create:sandpaper_polishing×1, stonecutting×1 [create:deploying/oxidized_copper_shingle_stairs_from_removing_wax (+3)]; mined create:oxidized_copper_shingle_stairs	5: create:crafting/copper/waxed_oxidized_copper_shingle_stairs_from_honeycomb, create:deploying/waxed_oxidized_copper_shingle_stairs_from_adding_wax (+3)
+item	create:oxidized_copper_shingles	Oxidized Copper Shingles		recipe create:deploying×1, create:sandpaper_polishing×1 [create:deploying/oxidized_copper_shingles_from_removing_wax (+1)]; mined create:oxidized_copper_shingles	9: create:crafting/copper/waxed_oxidized_copper_shingles_from_honeycomb, create:deploying/waxed_oxidized_copper_shingles_from_adding_wax (+7)
+item	create:oxidized_copper_tile_slab	Oxidized Copper Tile Slab		recipe crafting_shaped×1, create:deploying×1, create:sandpaper_polishing×1, stonecutting×1 [create:deploying/oxidized_copper_tile_slab_from_removing_wax (+3)]; mined create:oxidized_copper_tile_slab	5: create:crafting/copper/waxed_oxidized_copper_tile_slab_from_honeycomb, create:deploying/waxed_oxidized_copper_tile_slab_from_adding_wax (+3)
+item	create:oxidized_copper_tile_stairs	Oxidized Copper Tile Stairs		recipe crafting_shaped×1, create:deploying×1, create:sandpaper_polishing×1, stonecutting×1 [create:deploying/oxidized_copper_tile_stairs_from_removing_wax (+3)]; mined create:oxidized_copper_tile_stairs	5: create:crafting/copper/waxed_oxidized_copper_tile_stairs_from_honeycomb, create:deploying/waxed_oxidized_copper_tile_stairs_from_adding_wax (+3)
+item	create:oxidized_copper_tiles	Oxidized Copper Tiles		recipe create:deploying×1, create:sandpaper_polishing×1 [create:deploying/oxidized_copper_tiles_from_removing_wax (+1)]; mined create:oxidized_copper_tiles	9: create:crafting/copper/waxed_oxidized_copper_tiles_from_honeycomb, create:deploying/waxed_oxidized_copper_tiles_from_adding_wax (+7)
+item	create:package_filter	Package Filter		recipe crafting_shaped×1, crafting_shapeless×1 [create:crafting/appliances/package_filter_clear (+1)]	1: create:crafting/appliances/package_filter_clear
+item	create:package_frogport	Package Frogport		recipe crafting_shaped×1 [create:crafting/logistics/package_frogport]; mined create:package_frogport
+item	create:packager	Packager		recipe crafting_shaped×1, crafting_shapeless×1 [create:crafting/logistics/packager (+1)]; mined create:packager	1: create:crafting/logistics/repackager_from_conversion
+item	create:peculiar_bell	Peculiar Bell		recipe crafting_shaped×1 [create:crafting/curiosities/peculiar_bell]; mined create:peculiar_bell	1: create:haunting/haunted_bell
+item	create:pink_postbox	Pink Postbox		recipe crafting_shaped×1, crafting_shapeless×1 [create:crafting/logistics/pink_postbox (+1)]; mined create:pink_postbox
+item	create:pink_seat	Pink Seat		recipe crafting_shapeless×2 [create:crafting/kinetics/pink_seat (+1)]; mined create:pink_seat
+item	create:pink_table_cloth	Pink Table Cloth		recipe crafting_shapeless×3 [create:crafting/logistics/pink_table_cloth (+2)]; mined create:pink_table_cloth	1: create:crafting/logistics/pink_table_cloth_clear
+item	create:pink_toolbox	Pink Toolbox		mined create:pink_toolbox
+item	create:pink_valve_handle	Pink Valve Handle		recipe crafting_shapeless×1 [create:crafting/kinetics/pink_valve_handle_from_other_valve_handle]; mined create:pink_valve_handle
+item	create:piston_extension_pole	Piston Extension Pole		recipe crafting_shaped×1 [create:crafting/kinetics/piston_extension_pole]; mined create:mechanical_piston_head, create:piston_extension_pole (+2)	6: create:crafting/kinetics/mechanical_piston, createbigcannons:cannon_builder (+4)
+item	create:placard	Placard		recipe crafting_shapeless×1 [create:crafting/kinetics/placard]; mined create:placard
+item	create:polished_cut_andesite	Polished Cut Andesite		recipe crafting_shapeless×1, create:sandpaper_polishing×1, stonecutting×1 [create:polished_cut_andesite_from_stone_types_andesite_stonecutting (+2)]; mined create:polished_cut_andesite	4: bellsandwhistles:pilots/polished_andesite_pilot_from_cut, create:polished_cut_andesite_slab (+2)
+item	create:polished_cut_andesite_slab	Polished Cut Andesite Slab		recipe crafting_shaped×1, create:sandpaper_polishing×1, stonecutting×1 [create:polished_cut_andesite_slab (+2)]; mined create:polished_cut_andesite_slab	1: create:polished_cut_andesite_slab_recycling
+item	create:polished_cut_andesite_stairs	Polished Cut Andesite Stairs		recipe crafting_shaped×1, create:sandpaper_polishing×1, stonecutting×1 [create:polished_cut_andesite_stairs (+2)]; mined create:polished_cut_andesite_stairs	1: bellsandwhistles:pilots/polished_andesite_pilot_from_cut
+item	create:polished_cut_andesite_wall	Polished Cut Andesite Wall		recipe crafting_shaped×1, create:sandpaper_polishing×1, stonecutting×1 [create:polished_cut_andesite_wall (+2)]; mined create:polished_cut_andesite_wall
+item	create:polished_cut_asurine	Polished Cut Asurine		recipe crafting_shapeless×1, create:sandpaper_polishing×1, stonecutting×1 [create:polished_cut_asurine_from_stone_types_asurine_stonecutting (+2)]; mined create:polished_cut_asurine	4: bellsandwhistles:pilots/polished_asurine_pilot, create:polished_cut_asurine_slab (+2)
+item	create:polished_cut_asurine_slab	Polished Cut Asurine Slab		recipe crafting_shaped×1, create:sandpaper_polishing×1, stonecutting×1 [create:polished_cut_asurine_slab (+2)]; mined create:polished_cut_asurine_slab	1: create:polished_cut_asurine_slab_recycling
+item	create:polished_cut_asurine_stairs	Polished Cut Asurine Stairs		recipe crafting_shaped×1, create:sandpaper_polishing×1, stonecutting×1 [create:polished_cut_asurine_stairs (+2)]; mined create:polished_cut_asurine_stairs	1: bellsandwhistles:pilots/polished_asurine_pilot
+item	create:polished_cut_asurine_wall	Polished Cut Asurine Wall		recipe crafting_shaped×1, create:sandpaper_polishing×1, stonecutting×1 [create:polished_cut_asurine_wall (+2)]; mined create:polished_cut_asurine_wall
+item	create:polished_cut_calcite	Polished Cut Calcite		recipe crafting_shapeless×1, create:sandpaper_polishing×1, stonecutting×1 [create:polished_cut_calcite_from_stone_types_calcite_stonecutting (+2)]; mined create:polished_cut_calcite	4: bellsandwhistles:pilots/polished_calcite_pilot, create:polished_cut_calcite_slab (+2)
+item	create:polished_cut_calcite_slab	Polished Cut Calcite Slab		recipe crafting_shaped×1, create:sandpaper_polishing×1, stonecutting×1 [create:polished_cut_calcite_slab (+2)]; mined create:polished_cut_calcite_slab	1: create:polished_cut_calcite_slab_recycling
+item	create:polished_cut_calcite_stairs	Polished Cut Calcite Stairs		recipe crafting_shaped×1, create:sandpaper_polishing×1, stonecutting×1 [create:polished_cut_calcite_stairs (+2)]; mined create:polished_cut_calcite_stairs	1: bellsandwhistles:pilots/polished_calcite_pilot
+item	create:polished_cut_calcite_wall	Polished Cut Calcite Wall		recipe crafting_shaped×1, create:sandpaper_polishing×1, stonecutting×1 [create:polished_cut_calcite_wall (+2)]; mined create:polished_cut_calcite_wall
+item	create:polished_cut_crimsite	Polished Cut Crimsite		recipe crafting_shapeless×1, create:sandpaper_polishing×1, stonecutting×1 [create:polished_cut_crimsite_from_stone_types_crimsite_stonecutting (+2)]; mined create:polished_cut_crimsite	4: bellsandwhistles:pilots/polished_crimsite_pilot.json, create:polished_cut_crimsite_slab (+2)
+item	create:polished_cut_crimsite_slab	Polished Cut Crimsite Slab		recipe crafting_shaped×1, create:sandpaper_polishing×1, stonecutting×1 [create:polished_cut_crimsite_slab (+2)]; mined create:polished_cut_crimsite_slab	1: create:polished_cut_crimsite_slab_recycling
+item	create:polished_cut_crimsite_stairs	Polished Cut Crimsite Stairs		recipe crafting_shaped×1, create:sandpaper_polishing×1, stonecutting×1 [create:polished_cut_crimsite_stairs (+2)]; mined create:polished_cut_crimsite_stairs	1: bellsandwhistles:pilots/polished_crimsite_pilot.json
+item	create:polished_cut_crimsite_wall	Polished Cut Crimsite Wall		recipe crafting_shaped×1, create:sandpaper_polishing×1, stonecutting×1 [create:polished_cut_crimsite_wall (+2)]; mined create:polished_cut_crimsite_wall
+item	create:polished_cut_deepslate	Polished Cut Deepslate		recipe crafting_shapeless×1, create:sandpaper_polishing×1, stonecutting×1 [create:polished_cut_deepslate_from_stone_types_deepslate_stonecutting (+2)]; mined create:polished_cut_deepslate	4: bellsandwhistles:pilots/polished_deepslate_pilot_from_cut, create:polished_cut_deepslate_slab (+2)
+item	create:polished_cut_deepslate_slab	Polished Cut Deepslate Slab		recipe crafting_shaped×1, create:sandpaper_polishing×1, stonecutting×1 [create:polished_cut_deepslate_slab (+2)]; mined create:polished_cut_deepslate_slab	1: create:polished_cut_deepslate_slab_recycling
+item	create:polished_cut_deepslate_stairs	Polished Cut Deepslate Stairs		recipe crafting_shaped×1, create:sandpaper_polishing×1, stonecutting×1 [create:polished_cut_deepslate_stairs (+2)]; mined create:polished_cut_deepslate_stairs	1: bellsandwhistles:pilots/polished_deepslate_pilot_from_cut
+item	create:polished_cut_deepslate_wall	Polished Cut Deepslate Wall		recipe crafting_shaped×1, create:sandpaper_polishing×1, stonecutting×1 [create:polished_cut_deepslate_wall (+2)]; mined create:polished_cut_deepslate_wall
+item	create:polished_cut_diorite	Polished Cut Diorite		recipe crafting_shapeless×1, create:sandpaper_polishing×1, stonecutting×1 [create:polished_cut_diorite_from_stone_types_diorite_stonecutting (+2)]; mined create:polished_cut_diorite	4: bellsandwhistles:pilots/polished_diorite_pilot_from_cut, create:polished_cut_diorite_slab (+2)
+item	create:polished_cut_diorite_slab	Polished Cut Diorite Slab		recipe crafting_shaped×1, create:sandpaper_polishing×1, stonecutting×1 [create:polished_cut_diorite_slab (+2)]; mined create:polished_cut_diorite_slab	1: create:polished_cut_diorite_slab_recycling
+item	create:polished_cut_diorite_stairs	Polished Cut Diorite Stairs		recipe crafting_shaped×1, create:sandpaper_polishing×1, stonecutting×1 [create:polished_cut_diorite_stairs (+2)]; mined create:polished_cut_diorite_stairs	1: bellsandwhistles:pilots/polished_diorite_pilot_from_cut
+item	create:polished_cut_diorite_wall	Polished Cut Diorite Wall		recipe crafting_shaped×1, create:sandpaper_polishing×1, stonecutting×1 [create:polished_cut_diorite_wall (+2)]; mined create:polished_cut_diorite_wall
+item	create:polished_cut_dripstone	Polished Cut Dripstone		recipe crafting_shapeless×1, create:sandpaper_polishing×1, stonecutting×1 [create:polished_cut_dripstone_from_stone_types_dripstone_stonecutting (+2)]; mined create:polished_cut_dripstone	4: bellsandwhistles:pilots/polished_dripstone_pilot, create:polished_cut_dripstone_slab (+2)
+item	create:polished_cut_dripstone_slab	Polished Cut Dripstone Slab		recipe crafting_shaped×1, create:sandpaper_polishing×1, stonecutting×1 [create:polished_cut_dripstone_slab (+2)]; mined create:polished_cut_dripstone_slab	1: create:polished_cut_dripstone_slab_recycling
+item	create:polished_cut_dripstone_stairs	Polished Cut Dripstone Stairs		recipe crafting_shaped×1, create:sandpaper_polishing×1, stonecutting×1 [create:polished_cut_dripstone_stairs (+2)]; mined create:polished_cut_dripstone_stairs	1: bellsandwhistles:pilots/polished_dripstone_pilot
+item	create:polished_cut_dripstone_wall	Polished Cut Dripstone Wall		recipe crafting_shaped×1, create:sandpaper_polishing×1, stonecutting×1 [create:polished_cut_dripstone_wall (+2)]; mined create:polished_cut_dripstone_wall
+item	create:polished_cut_granite	Polished Cut Granite		recipe crafting_shapeless×1, create:sandpaper_polishing×1, stonecutting×1 [create:polished_cut_granite_from_stone_types_granite_stonecutting (+2)]; mined create:polished_cut_granite	4: bellsandwhistles:pilots/polished_granite_pilot_from_cut, create:polished_cut_granite_slab (+2)
+item	create:polished_cut_granite_slab	Polished Cut Granite Slab		recipe crafting_shaped×1, create:sandpaper_polishing×1, stonecutting×1 [create:polished_cut_granite_slab (+2)]; mined create:polished_cut_granite_slab	1: create:polished_cut_granite_slab_recycling
+item	create:polished_cut_granite_stairs	Polished Cut Granite Stairs		recipe crafting_shaped×1, create:sandpaper_polishing×1, stonecutting×1 [create:polished_cut_granite_stairs (+2)]; mined create:polished_cut_granite_stairs	1: bellsandwhistles:pilots/polished_granite_pilot_from_cut
+item	create:polished_cut_granite_wall	Polished Cut Granite Wall		recipe crafting_shaped×1, create:sandpaper_polishing×1, stonecutting×1 [create:polished_cut_granite_wall (+2)]; mined create:polished_cut_granite_wall
+item	create:polished_cut_limestone	Polished Cut Limestone		recipe crafting_shapeless×1, create:sandpaper_polishing×1, stonecutting×1 [create:polished_cut_limestone_from_stone_types_limestone_stonecutting (+2)]; mined create:polished_cut_limestone	4: bellsandwhistles:pilots/polished_limestone_pilot, create:polished_cut_limestone_slab (+2)
+item	create:polished_cut_limestone_slab	Polished Cut Limestone Slab		recipe crafting_shaped×1, create:sandpaper_polishing×1, stonecutting×1 [create:polished_cut_limestone_slab (+2)]; mined create:polished_cut_limestone_slab	1: create:polished_cut_limestone_slab_recycling
+item	create:polished_cut_limestone_stairs	Polished Cut Limestone Stairs		recipe crafting_shaped×1, create:sandpaper_polishing×1, stonecutting×1 [create:polished_cut_limestone_stairs (+2)]; mined create:polished_cut_limestone_stairs	1: bellsandwhistles:pilots/polished_limestone_pilot
+item	create:polished_cut_limestone_wall	Polished Cut Limestone Wall		recipe crafting_shaped×1, create:sandpaper_polishing×1, stonecutting×1 [create:polished_cut_limestone_wall (+2)]; mined create:polished_cut_limestone_wall
+item	create:polished_cut_ochrum	Polished Cut Ochrum		recipe crafting_shapeless×1, create:sandpaper_polishing×1, stonecutting×1 [create:polished_cut_ochrum_from_stone_types_ochrum_stonecutting (+2)]; mined create:polished_cut_ochrum	4: bellsandwhistles:pilots/polished_ochrum_pilot, create:polished_cut_ochrum_slab (+2)
+item	create:polished_cut_ochrum_slab	Polished Cut Ochrum Slab		recipe crafting_shaped×1, create:sandpaper_polishing×1, stonecutting×1 [create:polished_cut_ochrum_slab (+2)]; mined create:polished_cut_ochrum_slab	1: create:polished_cut_ochrum_slab_recycling
+item	create:polished_cut_ochrum_stairs	Polished Cut Ochrum Stairs		recipe crafting_shaped×1, create:sandpaper_polishing×1, stonecutting×1 [create:polished_cut_ochrum_stairs (+2)]; mined create:polished_cut_ochrum_stairs	1: bellsandwhistles:pilots/polished_ochrum_pilot
+item	create:polished_cut_ochrum_wall	Polished Cut Ochrum Wall		recipe crafting_shaped×1, create:sandpaper_polishing×1, stonecutting×1 [create:polished_cut_ochrum_wall (+2)]; mined create:polished_cut_ochrum_wall
+item	create:polished_cut_scorchia	Polished Cut Scorchia		recipe crafting_shapeless×1, create:sandpaper_polishing×1, stonecutting×1 [create:polished_cut_scorchia_from_stone_types_scorchia_stonecutting (+2)]; mined create:polished_cut_scorchia	4: bellsandwhistles:pilots/polished_scorchia_pilot, create:polished_cut_scorchia_slab (+2)
+item	create:polished_cut_scorchia_slab	Polished Cut Scorchia Slab		recipe crafting_shaped×1, create:sandpaper_polishing×1, stonecutting×1 [create:polished_cut_scorchia_slab (+2)]; mined create:polished_cut_scorchia_slab	1: create:polished_cut_scorchia_slab_recycling
+item	create:polished_cut_scorchia_stairs	Polished Cut Scorchia Stairs		recipe crafting_shaped×1, create:sandpaper_polishing×1, stonecutting×1 [create:polished_cut_scorchia_stairs (+2)]; mined create:polished_cut_scorchia_stairs	1: bellsandwhistles:pilots/polished_scorchia_pilot
+item	create:polished_cut_scorchia_wall	Polished Cut Scorchia Wall		recipe crafting_shaped×1, create:sandpaper_polishing×1, stonecutting×1 [create:polished_cut_scorchia_wall (+2)]; mined create:polished_cut_scorchia_wall
+item	create:polished_cut_scoria	Polished Cut Scoria		recipe crafting_shapeless×1, create:sandpaper_polishing×1, stonecutting×1 [create:polished_cut_scoria_from_stone_types_scoria_stonecutting (+2)]; mined create:polished_cut_scoria	4: bellsandwhistles:pilots/polished_scoria_pilot, create:polished_cut_scoria_slab (+2)
+item	create:polished_cut_scoria_slab	Polished Cut Scoria Slab		recipe crafting_shaped×1, create:sandpaper_polishing×1, stonecutting×1 [create:polished_cut_scoria_slab (+2)]; mined create:polished_cut_scoria_slab	1: create:polished_cut_scoria_slab_recycling
+item	create:polished_cut_scoria_stairs	Polished Cut Scoria Stairs		recipe crafting_shaped×1, create:sandpaper_polishing×1, stonecutting×1 [create:polished_cut_scoria_stairs (+2)]; mined create:polished_cut_scoria_stairs	1: bellsandwhistles:pilots/polished_scoria_pilot
+item	create:polished_cut_scoria_wall	Polished Cut Scoria Wall		recipe crafting_shaped×1, create:sandpaper_polishing×1, stonecutting×1 [create:polished_cut_scoria_wall (+2)]; mined create:polished_cut_scoria_wall
+item	create:polished_cut_tuff	Polished Cut Tuff		recipe crafting_shapeless×1, create:sandpaper_polishing×1, stonecutting×1 [create:polished_cut_tuff_from_stone_types_tuff_stonecutting (+2)]; mined create:polished_cut_tuff	4: bellsandwhistles:pilots/polished_tuff_pilot, create:polished_cut_tuff_slab (+2)
+item	create:polished_cut_tuff_slab	Polished Cut Tuff Slab		recipe crafting_shaped×1, create:sandpaper_polishing×1, stonecutting×1 [create:polished_cut_tuff_slab (+2)]; mined create:polished_cut_tuff_slab	1: create:polished_cut_tuff_slab_recycling
+item	create:polished_cut_tuff_stairs	Polished Cut Tuff Stairs		recipe crafting_shaped×1, create:sandpaper_polishing×1, stonecutting×1 [create:polished_cut_tuff_stairs (+2)]; mined create:polished_cut_tuff_stairs	1: bellsandwhistles:pilots/polished_tuff_pilot
+item	create:polished_cut_tuff_wall	Polished Cut Tuff Wall		recipe crafting_shaped×1, create:sandpaper_polishing×1, stonecutting×1 [create:polished_cut_tuff_wall (+2)]; mined create:polished_cut_tuff_wall
+item	create:polished_cut_veridium	Polished Cut Veridium		recipe crafting_shapeless×1, create:sandpaper_polishing×1, stonecutting×1 [create:polished_cut_veridium_from_stone_types_veridium_stonecutting (+2)]; mined create:polished_cut_veridium	4: bellsandwhistles:pilots/polished_veridium_pilot, create:polished_cut_veridium_slab (+2)
+item	create:polished_cut_veridium_slab	Polished Cut Veridium Slab		recipe crafting_shaped×1, create:sandpaper_polishing×1, stonecutting×1 [create:polished_cut_veridium_slab (+2)]; mined create:polished_cut_veridium_slab	1: create:polished_cut_veridium_slab_recycling
+item	create:polished_cut_veridium_stairs	Polished Cut Veridium Stairs		recipe crafting_shaped×1, create:sandpaper_polishing×1, stonecutting×1 [create:polished_cut_veridium_stairs (+2)]; mined create:polished_cut_veridium_stairs	1: bellsandwhistles:pilots/polished_veridium_pilot
+item	create:polished_cut_veridium_wall	Polished Cut Veridium Wall		recipe crafting_shaped×1, create:sandpaper_polishing×1, stonecutting×1 [create:polished_cut_veridium_wall (+2)]; mined create:polished_cut_veridium_wall
+item	create:polished_rose_quartz	Polished Rose Quartz		recipe crafting_shapeless×1, create:sandpaper_polishing×1, mekanism:enriching×1, modern_industrialization:chemical_reactor×1 (+1) [create:sandpaper_polishing/rose_quartz (+4)]	6: create:crafting/kinetics/rose_quartz_lamp, create:crafting/materials/electron_tube (+4)
+item	create:portable_fluid_interface	Portable Fluid Interface		recipe crafting_shapeless×2, create:deploying×1 [create:crafting/kinetics/portable_fluid_interface (+2)]; mined create:portable_fluid_interface
+item	create:portable_storage_interface	Portable Storage Interface		recipe crafting_shapeless×2, create:deploying×1 [create:crafting/kinetics/portable_storage_interface (+2)]; mined create:portable_storage_interface
+item	create:potato_cannon	Potato Cannon	durability 100	recipe create:mechanical_crafting×1 [create:mechanical_crafting/potato_cannon]
+item	create:powdered_obsidian	Powdered Obsidian			9: apokinetics:apokinetic_shard, apokinetics:apokinetic_shard_crafting (+7)
+item	create:powered_latch	Powered Latch		recipe crafting_shaped×1 [create:crafting/logistics/powered_latch]; mined create:powered_latch
+item	create:powered_toggle_latch	Powered Toggle Latch		recipe crafting_shaped×1 [create:crafting/logistics/powered_toggle_latch]; mined create:powered_toggle_latch
+item	create:precision_mechanism	Precision Mechanism		recipe create:sequenced_assembly×1, modern_industrialization:assembler×1 [create:sequenced_assembly/precision_mechanism (+1)]	82: apokinetics:factory_scanner, apokinetics:gem_extension (+80)
+item	create:propeller	Propeller		recipe crafting_shaped×1 [create:crafting/kinetics/propeller]	5: create:crafting/kinetics/encased_fan, createdieselgenerators:crafting/engine_turbocharger (+3)
+item	create:pulp	Pulp		recipe create:mixing×1, createdieselgenerators:bulk_fermenting×1, modern_industrialization:mixer×1 [create:mixing/cardboard_pulp (+2)]	3: ars_unification:press/modern_industrialization/compat/create/compressor/create_pulp_to_create_cardboard, create:pressing/cardboard (+1)
+item	create:pulse_extender	Pulse Extender		recipe crafting_shaped×1 [create:crafting/logistics/pulse_extender]; mined create:pulse_extender
+item	create:pulse_repeater	Pulse Repeater		recipe crafting_shaped×1 [create:crafting/logistics/pulse_repeater]; mined create:pulse_repeater
+item	create:pulse_timer	Pulse Timer		recipe crafting_shaped×1 [create:crafting/logistics/pulse_timer]; mined create:pulse_timer
+item	create:purple_postbox	Purple Postbox		recipe crafting_shaped×1, crafting_shapeless×1 [create:crafting/logistics/purple_postbox (+1)]; mined create:purple_postbox
+item	create:purple_seat	Purple Seat		recipe crafting_shapeless×2 [create:crafting/kinetics/purple_seat (+1)]; mined create:purple_seat
+item	create:purple_table_cloth	Purple Table Cloth		recipe crafting_shapeless×3 [create:crafting/logistics/purple_table_cloth (+2)]; mined create:purple_table_cloth	1: create:crafting/logistics/purple_table_cloth_clear
+item	create:purple_toolbox	Purple Toolbox		mined create:purple_toolbox
+item	create:purple_valve_handle	Purple Valve Handle		recipe crafting_shapeless×1 [create:crafting/kinetics/purple_valve_handle_from_other_valve_handle]; mined create:purple_valve_handle
+item	create:radial_chassis	Radial Chassis		recipe crafting_shaped×1 [create:crafting/kinetics/radial_chassis]; mined create:radial_chassis	1: createdieselgenerators:crushing/wood_chip_casings
+item	create:railway_casing	Train Casing		recipe create:item_application×1, modern_industrialization:assembler×1, modulargolems:golem_part_blasting×1, modulargolems:golem_part_smelting×1 [create:item_application/railway_casing (+3)]; mined create:large_bogey, create:railway_casing (+1)	8: create:crafting/kinetics/controls, create:crafting/kinetics/track_observer (+6)
+item	create:rare_creeper_package	Rare Package
+item	create:rare_darcy_package	Rare Package
+item	create:rare_evan_package	Rare Package
+item	create:rare_jinx_package	Rare Package
+item	create:rare_kryppers_package	Rare Package
+item	create:rare_simi_package	Rare Package
+item	create:rare_starlotte_package	Rare Package
+item	create:rare_thunder_package	Rare Package
+item	create:rare_up_package	Rare Package
+item	create:rare_vector_package	Rare Package
+item	create:raw_zinc	Raw Zinc			29: alltheores:crafting/hammer/zinc/dust_from_raw, alltheores:processing/zinc/clump/from_raw (+27)
+item	create:raw_zinc_block	Block of Raw Zinc			10: alltheores:processing/zinc/clump/from_raw_block, alltheores:processing/zinc/dust/from_raw_block (+8)
+item	create:red_postbox	Red Postbox		recipe crafting_shaped×1, crafting_shapeless×1 [create:crafting/logistics/red_postbox (+1)]; mined create:red_postbox
+item	create:red_sand_paper	Red Sand Paper	durability 8	recipe crafting_shapeless×1 [create:crafting/materials/red_sand_paper]
+item	create:red_seat	Red Seat		recipe crafting_shapeless×2 [create:crafting/kinetics/red_seat (+1)]; mined create:red_seat
+item	create:red_table_cloth	Red Table Cloth		recipe crafting_shapeless×3 [create:crafting/logistics/red_table_cloth (+2)]; mined create:red_table_cloth	1: create:crafting/logistics/red_table_cloth_clear
+item	create:red_toolbox	Red Toolbox		mined create:red_toolbox
+item	create:red_valve_handle	Red Valve Handle		recipe crafting_shapeless×1 [create:crafting/kinetics/red_valve_handle_from_other_valve_handle]; mined create:red_valve_handle
+item	create:redstone_contact	Redstone Contact		recipe crafting_shaped×1 [create:crafting/logistics/redstone_contact]; mined create:elevator_contact, create:redstone_contact
+item	create:redstone_link	Redstone Link		recipe crafting_shaped×1, crafting_shapeless×1 [create:crafting/logistics/redstone_link (+1)]; mined create:redstone_link	2: create:crafting/appliances/linked_controller, create_connected:crafting/kinetics/linked_transmitter_from_conversion
+item	create:redstone_requester	Redstone Requester		recipe crafting_shaped×1, crafting_shapeless×1 [create:crafting/logistics/redstone_requester (+1)]; mined create:redstone_requester	1: create:crafting/logistics/redstone_requester_clear
+item	create:refined_radiance	Refined Radiance			14: advanced_ae:eaelargeappupgrade, advanced_ae:smallappupgrade (+12)
+item	create:refined_radiance_casing	Radiant Casing		mined create:refined_radiance_casing
+item	create:repackager	Re-Packager		recipe crafting_shapeless×1 [create:crafting/logistics/repackager_from_conversion]; mined create:repackager	1: create:crafting/logistics/packager_from_conversion
+item	create:rope_pulley	Rope Pulley		recipe crafting_shaped×1 [create:crafting/kinetics/rope_pulley]; mined create:rope_pulley
+item	create:rose_quartz	Rose Quartz		recipe crafting_shapeless×1, mekanism:metallurgic_infusing×1, modern_industrialization:chemical_reactor×1 [create:crafting/materials/rose_quartz (+2)]	6: create:rose_quartz_block_from_rose_quartz_stonecutting, create:sandpaper_polishing/rose_quartz (+4)
+item	create:rose_quartz_block	Block of Rose Quartz		recipe stonecutting×1 [create:rose_quartz_block_from_rose_quartz_stonecutting]; mined create:rose_quartz_block
+item	create:rose_quartz_lamp	Rose Quartz Lamp		recipe crafting_shapeless×1 [create:crafting/kinetics/rose_quartz_lamp]; mined create:rose_quartz_lamp	1: create_enchantment_industry:crafting/ender_woven_bag
+item	create:rose_quartz_tiles	Rose Quartz Tiles		recipe crafting_shapeless×1, stonecutting×1 [create:crafting/materials/rose_quartz_tiles_from_conversion (+1)]; mined create:rose_quartz_tiles	1: create:crafting/materials/small_rose_quartz_tiles_from_conversion
+item	create:rotation_speed_controller	Rotation Speed Controller		recipe crafting_shaped×1 [create:crafting/kinetics/rotation_speed_controller]; mined create:rotation_speed_controller	1: create_connected:crafting/kinetics/brass_gearbox
+item	create:sail_frame	Windmill Sail Frame		recipe crafting_shapeless×1 [create:crafting/kinetics/sail_frame_from_conversion]; mined create:sail_frame	1: create:crafting/kinetics/white_sail_from_conversion
+item	create:sand_paper	Sand Paper	durability 8	recipe crafting_shapeless×1 [create:crafting/materials/sand_paper]	1: ars_technica:glyph_polish
+item	create:schedule	Train Schedule		recipe crafting_shapeless×2 [create:crafting/appliances/schedule_clear (+1)]	1: create:crafting/appliances/schedule_clear
+item	create:schematic	Schematic
+item	create:schematic_and_quill	Schematic And Quill		recipe crafting_shapeless×1 [create:crafting/schematics/schematic_and_quill]
+item	create:schematic_table	Schematic Table		recipe crafting_shaped×1 [create:crafting/schematics/schematic_table]; mined create:schematic_table
+item	create:schematicannon	Schematicannon		recipe crafting_shaped×1 [create:crafting/schematics/schematicannon]; mined create:schematicannon
+item	create:scorchia	Scorchia		recipe crafting_shaped×1, stonecutting×1 [create:crafting/palettes/scorchia (+1)]; mined create:scorchia	1: createdeco:dusk_bricks
+item	create:scorchia_pillar	Scorchia Pillar		recipe stonecutting×1 [create:scorchia_pillar_from_stone_types_scorchia_stonecutting]; mined create:scorchia_pillar
+item	create:scoria	Scoria		recipe modern_industrialization:quarry×1, smelting×1, stonecutting×1 [create:scoria_from_stone_types_scoria_stonecutting (+2)]; mined create:scoria	2: create:crafting/palettes/scorchia, createdeco:umber_bricks
+item	create:scoria_pillar	Scoria Pillar		recipe stonecutting×1 [create:scoria_pillar_from_stone_types_scoria_stonecutting]; mined create:scoria_pillar
+item	create:secondary_linear_chassis	Secondary Linear Chassis		recipe crafting_shapeless×1 [create:crafting/kinetics/secondary_linear_chassis_from_conversion]; mined create:secondary_linear_chassis	2: create:crafting/kinetics/linear_chassis_from_conversion, createdieselgenerators:crushing/wood_chip_casings
+item	create:sequenced_gearshift	Sequenced Gearshift		recipe crafting_shapeless×1 [create:crafting/kinetics/sequenced_gearshift]; mined create:sequenced_gearshift
+item	create:shadow_steel	Shadow Steel			14: advanced_ae:eaelargeappupgrade, advanced_ae:smallappupgrade (+12)
+item	create:shadow_steel_casing	Shadow Casing		mined create:shadow_steel_casing
+item	create:shaft	Shaft		recipe crafting_shaped×1, crafting_shapeless×1, create:cutting×1, create:deploying×1 (+2) [create:crafting/kinetics/shaft (+5)]; mined alloyed:steel_encased_shaft, create:andesite_encased_shaft (+28); loot dynamicvillage:chests/village/mechanical_engineer	67: apokinetics:apokinetic_table, appliedcreate:kinetic_energy_acceptor (+65)
+item	create:shopping_list	Shopping List
+item	create:small_andesite_brick_slab	Small Andesite Brick Slab		recipe crafting_shaped×1, stonecutting×1 [create:small_andesite_brick_slab (+1)]; mined create:small_andesite_brick_slab	1: create:small_andesite_brick_slab_recycling
+item	create:small_andesite_brick_stairs	Small Andesite Brick Stairs		recipe crafting_shaped×1, stonecutting×1 [create:small_andesite_brick_stairs (+1)]; mined create:small_andesite_brick_stairs
+item	create:small_andesite_brick_wall	Small Andesite Brick Wall		recipe crafting_shaped×1, stonecutting×1 [create:small_andesite_brick_wall (+1)]; mined create:small_andesite_brick_wall
+item	create:small_andesite_bricks	Small Andesite Bricks		recipe crafting_shapeless×1, stonecutting×1 [create:small_andesite_brick_slab_recycling (+1)]; mined create:small_andesite_bricks	3: create:small_andesite_brick_slab, create:small_andesite_brick_stairs (+1)
+item	create:small_asurine_brick_slab	Small Asurine Brick Slab		recipe crafting_shaped×1, stonecutting×1 [create:small_asurine_brick_slab (+1)]; mined create:small_asurine_brick_slab	1: create:small_asurine_brick_slab_recycling
+item	create:small_asurine_brick_stairs	Small Asurine Brick Stairs		recipe crafting_shaped×1, stonecutting×1 [create:small_asurine_brick_stairs (+1)]; mined create:small_asurine_brick_stairs
+item	create:small_asurine_brick_wall	Small Asurine Brick Wall		recipe crafting_shaped×1, stonecutting×1 [create:small_asurine_brick_wall (+1)]; mined create:small_asurine_brick_wall
+item	create:small_asurine_bricks	Small Asurine Bricks		recipe crafting_shapeless×1, stonecutting×1 [create:small_asurine_brick_slab_recycling (+1)]; mined create:small_asurine_bricks	3: create:small_asurine_brick_slab, create:small_asurine_brick_stairs (+1)
+item	create:small_calcite_brick_slab	Small Calcite Brick Slab		recipe crafting_shaped×1, stonecutting×1 [create:small_calcite_brick_slab (+1)]; mined create:small_calcite_brick_slab	1: create:small_calcite_brick_slab_recycling
+item	create:small_calcite_brick_stairs	Small Calcite Brick Stairs		recipe crafting_shaped×1, stonecutting×1 [create:small_calcite_brick_stairs (+1)]; mined create:small_calcite_brick_stairs
+item	create:small_calcite_brick_wall	Small Calcite Brick Wall		recipe crafting_shaped×1, stonecutting×1 [create:small_calcite_brick_wall (+1)]; mined create:small_calcite_brick_wall
+item	create:small_calcite_bricks	Small Calcite Bricks		recipe crafting_shapeless×1, stonecutting×1 [create:small_calcite_brick_slab_recycling (+1)]; mined create:small_calcite_bricks	3: create:small_calcite_brick_slab, create:small_calcite_brick_stairs (+1)
+item	create:small_crimsite_brick_slab	Small Crimsite Brick Slab		recipe crafting_shaped×1, stonecutting×1 [create:small_crimsite_brick_slab (+1)]; mined create:small_crimsite_brick_slab	1: create:small_crimsite_brick_slab_recycling
+item	create:small_crimsite_brick_stairs	Small Crimsite Brick Stairs		recipe crafting_shaped×1, stonecutting×1 [create:small_crimsite_brick_stairs (+1)]; mined create:small_crimsite_brick_stairs
+item	create:small_crimsite_brick_wall	Small Crimsite Brick Wall		recipe crafting_shaped×1, stonecutting×1 [create:small_crimsite_brick_wall (+1)]; mined create:small_crimsite_brick_wall
+item	create:small_crimsite_bricks	Small Crimsite Bricks		recipe crafting_shapeless×1, stonecutting×1 [create:small_crimsite_brick_slab_recycling (+1)]; mined create:small_crimsite_bricks	3: create:small_crimsite_brick_slab, create:small_crimsite_brick_stairs (+1)
+item	create:small_deepslate_brick_slab	Small Deepslate Brick Slab		recipe crafting_shaped×1, stonecutting×1 [create:small_deepslate_brick_slab (+1)]; mined create:small_deepslate_brick_slab	1: create:small_deepslate_brick_slab_recycling
+item	create:small_deepslate_brick_stairs	Small Deepslate Brick Stairs		recipe crafting_shaped×1, stonecutting×1 [create:small_deepslate_brick_stairs (+1)]; mined create:small_deepslate_brick_stairs
+item	create:small_deepslate_brick_wall	Small Deepslate Brick Wall		recipe crafting_shaped×1, stonecutting×1 [create:small_deepslate_brick_wall (+1)]; mined create:small_deepslate_brick_wall
+item	create:small_deepslate_bricks	Small Deepslate Bricks		recipe crafting_shapeless×1, stonecutting×1 [create:small_deepslate_brick_slab_recycling (+1)]; mined create:small_deepslate_bricks	3: create:small_deepslate_brick_slab, create:small_deepslate_brick_stairs (+1)
+item	create:small_diorite_brick_slab	Small Diorite Brick Slab		recipe crafting_shaped×1, stonecutting×1 [create:small_diorite_brick_slab (+1)]; mined create:small_diorite_brick_slab	1: create:small_diorite_brick_slab_recycling
+item	create:small_diorite_brick_stairs	Small Diorite Brick Stairs		recipe crafting_shaped×1, stonecutting×1 [create:small_diorite_brick_stairs (+1)]; mined create:small_diorite_brick_stairs
+item	create:small_diorite_brick_wall	Small Diorite Brick Wall		recipe crafting_shaped×1, stonecutting×1 [create:small_diorite_brick_wall (+1)]; mined create:small_diorite_brick_wall
+item	create:small_diorite_bricks	Small Diorite Bricks		recipe crafting_shapeless×1, stonecutting×1 [create:small_diorite_brick_slab_recycling (+1)]; mined create:small_diorite_bricks	3: create:small_diorite_brick_slab, create:small_diorite_brick_stairs (+1)
+item	create:small_dripstone_brick_slab	Small Dripstone Brick Slab		recipe crafting_shaped×1, stonecutting×1 [create:small_dripstone_brick_slab (+1)]; mined create:small_dripstone_brick_slab	1: create:small_dripstone_brick_slab_recycling
+item	create:small_dripstone_brick_stairs	Small Dripstone Brick Stairs		recipe crafting_shaped×1, stonecutting×1 [create:small_dripstone_brick_stairs (+1)]; mined create:small_dripstone_brick_stairs
+item	create:small_dripstone_brick_wall	Small Dripstone Brick Wall		recipe crafting_shaped×1, stonecutting×1 [create:small_dripstone_brick_wall (+1)]; mined create:small_dripstone_brick_wall
+item	create:small_dripstone_bricks	Small Dripstone Bricks		recipe crafting_shapeless×1, stonecutting×1 [create:small_dripstone_brick_slab_recycling (+1)]; mined create:small_dripstone_bricks	3: create:small_dripstone_brick_slab, create:small_dripstone_brick_stairs (+1)
+item	create:small_granite_brick_slab	Small Granite Brick Slab		recipe crafting_shaped×1, stonecutting×1 [create:small_granite_brick_slab (+1)]; mined create:small_granite_brick_slab	1: create:small_granite_brick_slab_recycling
+item	create:small_granite_brick_stairs	Small Granite Brick Stairs		recipe crafting_shaped×1, stonecutting×1 [create:small_granite_brick_stairs (+1)]; mined create:small_granite_brick_stairs
+item	create:small_granite_brick_wall	Small Granite Brick Wall		recipe crafting_shaped×1, stonecutting×1 [create:small_granite_brick_wall (+1)]; mined create:small_granite_brick_wall
+item	create:small_granite_bricks	Small Granite Bricks		recipe crafting_shapeless×1, stonecutting×1 [create:small_granite_brick_slab_recycling (+1)]; mined create:small_granite_bricks	3: create:small_granite_brick_slab, create:small_granite_brick_stairs (+1)
+item	create:small_limestone_brick_slab	Small Limestone Brick Slab		recipe crafting_shaped×1, stonecutting×1 [create:small_limestone_brick_slab (+1)]; mined create:small_limestone_brick_slab	1: create:small_limestone_brick_slab_recycling
+item	create:small_limestone_brick_stairs	Small Limestone Brick Stairs		recipe crafting_shaped×1, stonecutting×1 [create:small_limestone_brick_stairs (+1)]; mined create:small_limestone_brick_stairs
+item	create:small_limestone_brick_wall	Small Limestone Brick Wall		recipe crafting_shaped×1, stonecutting×1 [create:small_limestone_brick_wall (+1)]; mined create:small_limestone_brick_wall
+item	create:small_limestone_bricks	Small Limestone Bricks		recipe crafting_shapeless×1, stonecutting×1 [create:small_limestone_brick_slab_recycling (+1)]; mined create:small_limestone_bricks	3: create:small_limestone_brick_slab, create:small_limestone_brick_stairs (+1)
+item	create:small_ochrum_brick_slab	Small Ochrum Brick Slab		recipe crafting_shaped×1, stonecutting×1 [create:small_ochrum_brick_slab (+1)]; mined create:small_ochrum_brick_slab	1: create:small_ochrum_brick_slab_recycling
+item	create:small_ochrum_brick_stairs	Small Ochrum Brick Stairs		recipe crafting_shaped×1, stonecutting×1 [create:small_ochrum_brick_stairs (+1)]; mined create:small_ochrum_brick_stairs
+item	create:small_ochrum_brick_wall	Small Ochrum Brick Wall		recipe crafting_shaped×1, stonecutting×1 [create:small_ochrum_brick_wall (+1)]; mined create:small_ochrum_brick_wall
+item	create:small_ochrum_bricks	Small Ochrum Bricks		recipe crafting_shapeless×1, stonecutting×1 [create:small_ochrum_brick_slab_recycling (+1)]; mined create:small_ochrum_bricks	3: create:small_ochrum_brick_slab, create:small_ochrum_brick_stairs (+1)
+item	create:small_rose_quartz_tiles	Small Rose Quartz Tiles		recipe crafting_shapeless×1, stonecutting×1 [create:crafting/materials/small_rose_quartz_tiles_from_conversion (+1)]; mined create:small_rose_quartz_tiles	1: create:crafting/materials/rose_quartz_tiles_from_conversion
+item	create:small_scorchia_brick_slab	Small Scorchia Brick Slab		recipe crafting_shaped×1, stonecutting×1 [create:small_scorchia_brick_slab (+1)]; mined create:small_scorchia_brick_slab	1: create:small_scorchia_brick_slab_recycling
+item	create:small_scorchia_brick_stairs	Small Scorchia Brick Stairs		recipe crafting_shaped×1, stonecutting×1 [create:small_scorchia_brick_stairs (+1)]; mined create:small_scorchia_brick_stairs
+item	create:small_scorchia_brick_wall	Small Scorchia Brick Wall		recipe crafting_shaped×1, stonecutting×1 [create:small_scorchia_brick_wall (+1)]; mined create:small_scorchia_brick_wall
+item	create:small_scorchia_bricks	Small Scorchia Bricks		recipe crafting_shapeless×1, stonecutting×1 [create:small_scorchia_brick_slab_recycling (+1)]; mined create:small_scorchia_bricks	3: create:small_scorchia_brick_slab, create:small_scorchia_brick_stairs (+1)
+item	create:small_scoria_brick_slab	Small Scoria Brick Slab		recipe crafting_shaped×1, stonecutting×1 [create:small_scoria_brick_slab (+1)]; mined create:small_scoria_brick_slab	1: create:small_scoria_brick_slab_recycling
+item	create:small_scoria_brick_stairs	Small Scoria Brick Stairs		recipe crafting_shaped×1, stonecutting×1 [create:small_scoria_brick_stairs (+1)]; mined create:small_scoria_brick_stairs
+item	create:small_scoria_brick_wall	Small Scoria Brick Wall		recipe crafting_shaped×1, stonecutting×1 [create:small_scoria_brick_wall (+1)]; mined create:small_scoria_brick_wall
+item	create:small_scoria_bricks	Small Scoria Bricks		recipe crafting_shapeless×1, stonecutting×1 [create:small_scoria_brick_slab_recycling (+1)]; mined create:small_scoria_bricks	3: create:small_scoria_brick_slab, create:small_scoria_brick_stairs (+1)
+item	create:small_tuff_brick_slab	Small Tuff Brick Slab		recipe crafting_shaped×1, stonecutting×1 [create:small_tuff_brick_slab (+1)]; mined create:small_tuff_brick_slab	1: create:small_tuff_brick_slab_recycling
+item	create:small_tuff_brick_stairs	Small Tuff Brick Stairs		recipe crafting_shaped×1, stonecutting×1 [create:small_tuff_brick_stairs (+1)]; mined create:small_tuff_brick_stairs
+item	create:small_tuff_brick_wall	Small Tuff Brick Wall		recipe crafting_shaped×1, stonecutting×1 [create:small_tuff_brick_wall (+1)]; mined create:small_tuff_brick_wall
+item	create:small_tuff_bricks	Small Tuff Bricks		recipe crafting_shapeless×1, stonecutting×1 [create:small_tuff_brick_slab_recycling (+1)]; mined create:small_tuff_bricks	3: create:small_tuff_brick_slab, create:small_tuff_brick_stairs (+1)
+item	create:small_veridium_brick_slab	Small Veridium Brick Slab		recipe crafting_shaped×1, stonecutting×1 [create:small_veridium_brick_slab (+1)]; mined create:small_veridium_brick_slab	1: create:small_veridium_brick_slab_recycling
+item	create:small_veridium_brick_stairs	Small Veridium Brick Stairs		recipe crafting_shaped×1, stonecutting×1 [create:small_veridium_brick_stairs (+1)]; mined create:small_veridium_brick_stairs
+item	create:small_veridium_brick_wall	Small Veridium Brick Wall		recipe crafting_shaped×1, stonecutting×1 [create:small_veridium_brick_wall (+1)]; mined create:small_veridium_brick_wall
+item	create:small_veridium_bricks	Small Veridium Bricks		recipe crafting_shapeless×1, stonecutting×1 [create:small_veridium_brick_slab_recycling (+1)]; mined create:small_veridium_bricks	3: create:small_veridium_brick_slab, create:small_veridium_brick_stairs (+1)
+item	create:smart_chute	Smart Chute		recipe crafting_shaped×1 [create:crafting/kinetics/smart_chute]; mined create:smart_chute
+item	create:smart_fluid_pipe	Smart Fluid Pipe		recipe crafting_shaped×1, crafting_shapeless×1, create:deploying×1 [create:crafting/kinetics/smart_fluid_pipe (+2)]; mined create:smart_fluid_pipe	2: create_wizardry:deploying/smart_arcane_pipe, create_wizardry:item_application/smart_arcane_pipe
+item	create:speedometer	Speedometer		recipe crafting_shaped×1, crafting_shapeless×1 [create:crafting/kinetics/speedometer (+1)]; mined create:speedometer	2: create:crafting/kinetics/stressometer_from_conversion, create_connected:crafting/kinetics/centrifugal_clutch
+item	create:spout	Spout		recipe crafting_shaped×1, crafting_shapeless×1, create:deploying×1 [create:crafting/kinetics/spout (+2)]; mined create:spout, createenchantablemachinery:enchantable_spout	4: create_enchantment_industry:crafting/infuser, create_enchantment_industry:crafting/printer (+2)
+item	create:spruce_window	Spruce Window		recipe crafting_shaped×1 [create:spruce_window]; mined create:spruce_window	1: create:spruce_window_pane
+item	create:spruce_window_pane	Spruce Window Pane		recipe crafting_shaped×1 [create:spruce_window_pane]; mined create:spruce_window_pane	131: create:splashing/stained_glass_pane, dimstorage:dimensional_tablet (+129)
+item	create:steam_engine	Steam Engine		recipe crafting_shaped×1, crafting_shapeless×1, create:deploying×1 [create:crafting/kinetics/steam_engine (+2)]; mined create:steam_engine	1: createdieselgenerators:crafting/huge_diesel_engine
+item	create:steam_whistle	Steam Whistle		recipe crafting_shaped×1, crafting_shapeless×1, create:deploying×1 [create:crafting/kinetics/steam_whistle (+2)]; mined create:steam_whistle
+item	create:sticker	Sticker		recipe crafting_shaped×1 [create:crafting/kinetics/sticker]; mined create:sticker
+item	create:sticky_mechanical_piston	Sticky Mechanical Piston		recipe crafting_shaped×1 [create:crafting/kinetics/sticky_mechanical_piston]; mined create:sticky_mechanical_piston
+item	create:stock_link	Stock Link		recipe crafting_shaped×1, crafting_shapeless×1 [create:crafting/logistics/stock_link (+1)]; mined create:stock_link	4: create:crafting/logistics/factory_gauge, create:crafting/logistics/redstone_requester (+2)
+item	create:stock_ticker	Stock Ticker		recipe crafting_shaped×1, crafting_shapeless×1 [create:crafting/logistics/stock_ticker (+1)]; mined create:stock_ticker	1: create:crafting/logistics/stock_ticker_clear
+item	create:stockpile_switch	Threshold Switch		recipe crafting_shaped×1 [create:crafting/logistics/stockpile_switch]; mined create:stockpile_switch
+item	create:stressometer	Stressometer		recipe crafting_shapeless×1 [create:crafting/kinetics/stressometer_from_conversion]; mined create:stressometer	1: create:crafting/kinetics/speedometer_from_conversion
+item	create:sturdy_sheet	Sturdy Sheet		recipe create:sequenced_assembly×2, mekanism:injecting×1 [create:sequenced_assembly/sturdy_sheet (+2)]	71: create:crafting/kinetics/schedule, create:item_application/railway_casing (+69)
+item	create:super_glue	Super Glue	durability 99	recipe crafting_shaped×1 [create:crafting/kinetics/super_glue]
+item	create:sweet_roll	Sweet Roll	nutrition 6, saturation 9.6	recipe create:filling×1 [create:filling/sweet_roll]	2: ars_unification:crush/oritech/pulverizer/biobasic, not_enough_glyphs:glyph_feed
+item	create:tiled_glass	Tiled Glass		recipe stonecutting×1 [create:tiled_glass_from_glass_blocks_colorless_stonecutting]; mined create:tiled_glass	323: agritechevolved:cloche_dome, apotheosis:gem_case (+321)
+item	create:tiled_glass_pane	Tiled Glass Pane		recipe crafting_shaped×1, stonecutting×1 [create:tiled_glass_pane (+1)]; mined create:tiled_glass_pane	233: create:framed_glass_pane_from_glass_panes_colorless_stonecutting, create:horizontal_framed_glass_pane_from_glass_panes_colorless_stonecutting (+231)
+item	create:track	Train Track		recipe create:sequenced_assembly×1 [create:sequenced_assembly/track]; mined create:track; loot dynamicvillage:chests/village/train_mechanic
+item	create:track_observer	Train Observer		recipe crafting_shapeless×2 [create:crafting/kinetics/track_observer (+1)]; mined create:track_observer
+item	create:track_signal	Train Signal		recipe crafting_shapeless×1 [create:crafting/kinetics/track_signal]; mined create:track_signal
+item	create:track_station	Train Station		recipe crafting_shapeless×1 [create:crafting/kinetics/track_station]; mined create:track_station
+item	create:train_door	Train Door		recipe crafting_shapeless×1 [create:crafting/kinetics/train_door]; mined create:train_door
+item	create:train_trapdoor	Train Trapdoor		recipe crafting_shapeless×1 [create:crafting/kinetics/train_trapdoor]; mined create:train_trapdoor
+item	create:transmitter	Transmitter		recipe crafting_shaped×1 [create:crafting/materials/transmitter]	4: create:crafting/logistics/display_link, create:crafting/logistics/redstone_link (+2)
+item	create:tree_fertilizer	Tree Fertilizer		recipe crafting_shaped×1, crafting_shapeless×1 [create:crafting/appliances/tree_fertilizer (+1)]	1: create_blaze_burner_fuels:tree_fertilizer_duplication
+item	create:tuff_pillar	Tuff Pillar		recipe stonecutting×1 [create:tuff_pillar_from_stone_types_tuff_stonecutting]; mined create:tuff_pillar
+item	create:turntable	Turntable		recipe crafting_shaped×1 [create:crafting/kinetics/turntable]; mined create:turntable
+item	create:unprocessed_obsidian_sheet	Unprocessed Obsidian Sheet		recipe create:sequenced_assembly×1 [create:sequenced_assembly/sturdy_sheet]	1: create:sequenced_assembly/sturdy_sheet
+item	create:veridium	Veridium		recipe modern_industrialization:quarry×1, smelting×1, stonecutting×1 [create:veridium_from_stone_types_veridium_stonecutting (+2)]; mined create:veridium	2: create:crushing/veridium, createdeco:verdant_bricks
+item	create:veridium_pillar	Veridium Pillar		recipe stonecutting×1 [create:veridium_pillar_from_stone_types_veridium_stonecutting]; mined create:veridium_pillar
+item	create:vertical_framed_glass	Vertical Framed Glass		recipe stonecutting×1 [create:vertical_framed_glass_from_glass_blocks_colorless_stonecutting]; mined create:vertical_framed_glass	323: agritechevolved:cloche_dome, apotheosis:gem_case (+321)
+item	create:vertical_framed_glass_pane	Vertical Framed Glass Pane		recipe crafting_shaped×1, stonecutting×1 [create:vertical_framed_glass_pane (+1)]; mined create:vertical_framed_glass_pane	233: create:framed_glass_pane_from_glass_panes_colorless_stonecutting, create:horizontal_framed_glass_pane_from_glass_panes_colorless_stonecutting (+231)
+item	create:vertical_gearbox	Vertical Gearbox		recipe crafting_shaped×1, crafting_shapeless×1 [create:crafting/kinetics/vertical_gearbox (+1)]	1: create:crafting/kinetics/gearbox_from_conversion
+item	create:wand_of_symmetry	Wand Of Symmetry		recipe create:mechanical_crafting×1 [create:mechanical_crafting/wand_of_symmetry]
+item	create:warped_window	Warped Window		recipe crafting_shaped×1 [create:warped_window]; mined create:warped_window	1: create:warped_window_pane
+item	create:warped_window_pane	Warped Window Pane		recipe crafting_shaped×1 [create:warped_window_pane]; mined create:warped_window_pane	131: create:splashing/stained_glass_pane, dimstorage:dimensional_tablet (+129)
+item	create:water_wheel	Water Wheel		recipe crafting_shaped×1 [create:crafting/kinetics/water_wheel]; mined create:water_wheel	3: ars_creo:starbuncle_wheel, create:crafting/kinetics/large_water_wheel (+1)
+item	create:waxed_copper_shingle_slab	Waxed Copper Shingle Slab		recipe crafting_shaped×1, crafting_shapeless×1, create:deploying×1, stonecutting×1 [create:crafting/copper/waxed_copper_shingle_slab_from_honeycomb (+3)]; mined create:waxed_copper_shingle_slab	2: create:deploying/copper_shingle_slab_from_removing_wax, create_dragons_plus:sandpaper_polishing/create/waxed_copper_shingle_slab
+item	create:waxed_copper_shingle_stairs	Waxed Copper Shingle Stairs		recipe crafting_shaped×1, crafting_shapeless×1, create:deploying×1, stonecutting×1 [create:crafting/copper/waxed_copper_shingle_stairs_from_honeycomb (+3)]; mined create:waxed_copper_shingle_stairs	2: create:deploying/copper_shingle_stairs_from_removing_wax, create_dragons_plus:sandpaper_polishing/create/waxed_copper_shingle_stairs
+item	create:waxed_copper_shingles	Waxed Copper Shingles		recipe crafting_shapeless×1, create:deploying×1 [create:crafting/copper/waxed_copper_shingles_from_honeycomb (+1)]; mined create:waxed_copper_shingles	6: create:deploying/copper_shingles_from_removing_wax, create:waxed_copper_shingle_slab (+4)
+item	create:waxed_copper_tile_slab	Waxed Copper Tile Slab		recipe crafting_shaped×1, crafting_shapeless×1, create:deploying×1, stonecutting×1 [create:crafting/copper/waxed_copper_tile_slab_from_honeycomb (+3)]; mined create:waxed_copper_tile_slab	2: create:deploying/copper_tile_slab_from_removing_wax, create_dragons_plus:sandpaper_polishing/create/waxed_copper_tile_slab
+item	create:waxed_copper_tile_stairs	Waxed Copper Tile Stairs		recipe crafting_shaped×1, crafting_shapeless×1, create:deploying×1, stonecutting×1 [create:crafting/copper/waxed_copper_tile_stairs_from_honeycomb (+3)]; mined create:waxed_copper_tile_stairs	2: create:deploying/copper_tile_stairs_from_removing_wax, create_dragons_plus:sandpaper_polishing/create/waxed_copper_tile_stairs
+item	create:waxed_copper_tiles	Waxed Copper Tiles		recipe crafting_shapeless×1, create:deploying×1 [create:crafting/copper/waxed_copper_tiles_from_honeycomb (+1)]; mined create:waxed_copper_tiles	6: create:deploying/copper_tiles_from_removing_wax, create:waxed_copper_tile_slab (+4)
+item	create:waxed_exposed_copper_shingle_slab	Waxed Exposed Copper Shingle Slab		recipe crafting_shaped×1, crafting_shapeless×1, create:deploying×1, stonecutting×1 [create:crafting/copper/waxed_exposed_copper_shingle_slab_from_honeycomb (+3)]; mined create:waxed_exposed_copper_shingle_slab	2: create:deploying/exposed_copper_shingle_slab_from_removing_wax, create_dragons_plus:sandpaper_polishing/create/waxed_exposed_copper_shingle_slab
+item	create:waxed_exposed_copper_shingle_stairs	Waxed Exposed Copper Shingle Stairs		recipe crafting_shaped×1, crafting_shapeless×1, create:deploying×1, stonecutting×1 [create:crafting/copper/waxed_exposed_copper_shingle_stairs_from_honeycomb (+3)]; mined create:waxed_exposed_copper_shingle_stairs	2: create:deploying/exposed_copper_shingle_stairs_from_removing_wax, create_dragons_plus:sandpaper_polishing/create/waxed_exposed_copper_shingle_stairs
+item	create:waxed_exposed_copper_shingles	Waxed Exposed Copper Shingles		recipe crafting_shapeless×1, create:deploying×1 [create:crafting/copper/waxed_exposed_copper_shingles_from_honeycomb (+1)]; mined create:waxed_exposed_copper_shingles	6: create:deploying/exposed_copper_shingles_from_removing_wax, create:waxed_exposed_copper_shingle_slab (+4)
+item	create:waxed_exposed_copper_tile_slab	Waxed Exposed Copper Tile Slab		recipe crafting_shaped×1, crafting_shapeless×1, create:deploying×1, stonecutting×1 [create:crafting/copper/waxed_exposed_copper_tile_slab_from_honeycomb (+3)]; mined create:waxed_exposed_copper_tile_slab	2: create:deploying/exposed_copper_tile_slab_from_removing_wax, create_dragons_plus:sandpaper_polishing/create/waxed_exposed_copper_tile_slab
+item	create:waxed_exposed_copper_tile_stairs	Waxed Exposed Copper Tile Stairs		recipe crafting_shaped×1, crafting_shapeless×1, create:deploying×1, stonecutting×1 [create:crafting/copper/waxed_exposed_copper_tile_stairs_from_honeycomb (+3)]; mined create:waxed_exposed_copper_tile_stairs	2: create:deploying/exposed_copper_tile_stairs_from_removing_wax, create_dragons_plus:sandpaper_polishing/create/waxed_exposed_copper_tile_stairs
+item	create:waxed_exposed_copper_tiles	Waxed Exposed Copper Tiles		recipe crafting_shapeless×1, create:deploying×1 [create:crafting/copper/waxed_exposed_copper_tiles_from_honeycomb (+1)]; mined create:waxed_exposed_copper_tiles	6: create:deploying/exposed_copper_tiles_from_removing_wax, create:waxed_exposed_copper_tile_slab (+4)
+item	create:waxed_oxidized_copper_shingle_slab	Waxed Oxidized Copper Shingle Slab		recipe crafting_shaped×1, crafting_shapeless×1, create:deploying×1, stonecutting×1 [create:crafting/copper/waxed_oxidized_copper_shingle_slab_from_honeycomb (+3)]; mined create:waxed_oxidized_copper_shingle_slab	2: create:deploying/oxidized_copper_shingle_slab_from_removing_wax, create_dragons_plus:sandpaper_polishing/create/waxed_oxidized_copper_shingle_slab
+item	create:waxed_oxidized_copper_shingle_stairs	Waxed Oxidized Copper Shingle Stairs		recipe crafting_shaped×1, crafting_shapeless×1, create:deploying×1, stonecutting×1 [create:crafting/copper/waxed_oxidized_copper_shingle_stairs_from_honeycomb (+3)]; mined create:waxed_oxidized_copper_shingle_stairs	2: create:deploying/oxidized_copper_shingle_stairs_from_removing_wax, create_dragons_plus:sandpaper_polishing/create/waxed_oxidized_copper_shingle_stairs
+item	create:waxed_oxidized_copper_shingles	Waxed Oxidized Copper Shingles		recipe crafting_shapeless×1, create:deploying×1 [create:crafting/copper/waxed_oxidized_copper_shingles_from_honeycomb (+1)]; mined create:waxed_oxidized_copper_shingles	6: create:deploying/oxidized_copper_shingles_from_removing_wax, create:waxed_oxidized_copper_shingle_slab (+4)
+item	create:waxed_oxidized_copper_tile_slab	Waxed Oxidized Copper Tile Slab		recipe crafting_shaped×1, crafting_shapeless×1, create:deploying×1, stonecutting×1 [create:crafting/copper/waxed_oxidized_copper_tile_slab_from_honeycomb (+3)]; mined create:waxed_oxidized_copper_tile_slab	2: create:deploying/oxidized_copper_tile_slab_from_removing_wax, create_dragons_plus:sandpaper_polishing/create/waxed_oxidized_copper_tile_slab
+item	create:waxed_oxidized_copper_tile_stairs	Waxed Oxidized Copper Tile Stairs		recipe crafting_shaped×1, crafting_shapeless×1, create:deploying×1, stonecutting×1 [create:crafting/copper/waxed_oxidized_copper_tile_stairs_from_honeycomb (+3)]; mined create:waxed_oxidized_copper_tile_stairs	2: create:deploying/oxidized_copper_tile_stairs_from_removing_wax, create_dragons_plus:sandpaper_polishing/create/waxed_oxidized_copper_tile_stairs
+item	create:waxed_oxidized_copper_tiles	Waxed Oxidized Copper Tiles		recipe crafting_shapeless×1, create:deploying×1 [create:crafting/copper/waxed_oxidized_copper_tiles_from_honeycomb (+1)]; mined create:waxed_oxidized_copper_tiles	6: create:deploying/oxidized_copper_tiles_from_removing_wax, create:waxed_oxidized_copper_tile_slab (+4)
+item	create:waxed_weathered_copper_shingle_slab	Waxed Weathered Copper Shingle Slab		recipe crafting_shaped×1, crafting_shapeless×1, create:deploying×1, stonecutting×1 [create:crafting/copper/waxed_weathered_copper_shingle_slab_from_honeycomb (+3)]; mined create:waxed_weathered_copper_shingle_slab	2: create:deploying/weathered_copper_shingle_slab_from_removing_wax, create_dragons_plus:sandpaper_polishing/create/waxed_weathered_copper_shingle_slab
+item	create:waxed_weathered_copper_shingle_stairs	Waxed Weathered Copper Shingle Stairs		recipe crafting_shaped×1, crafting_shapeless×1, create:deploying×1, stonecutting×1 [create:crafting/copper/waxed_weathered_copper_shingle_stairs_from_honeycomb (+3)]; mined create:waxed_weathered_copper_shingle_stairs	2: create:deploying/weathered_copper_shingle_stairs_from_removing_wax, create_dragons_plus:sandpaper_polishing/create/waxed_weathered_copper_shingle_stairs
+item	create:waxed_weathered_copper_shingles	Waxed Weathered Copper Shingles		recipe crafting_shapeless×1, create:deploying×1 [create:crafting/copper/waxed_weathered_copper_shingles_from_honeycomb (+1)]; mined create:waxed_weathered_copper_shingles	6: create:deploying/weathered_copper_shingles_from_removing_wax, create:waxed_weathered_copper_shingle_slab (+4)
+item	create:waxed_weathered_copper_tile_slab	Waxed Weathered Copper Tile Slab		recipe crafting_shaped×1, crafting_shapeless×1, create:deploying×1, stonecutting×1 [create:crafting/copper/waxed_weathered_copper_tile_slab_from_honeycomb (+3)]; mined create:waxed_weathered_copper_tile_slab	2: create:deploying/weathered_copper_tile_slab_from_removing_wax, create_dragons_plus:sandpaper_polishing/create/waxed_weathered_copper_tile_slab
+item	create:waxed_weathered_copper_tile_stairs	Waxed Weathered Copper Tile Stairs		recipe crafting_shaped×1, crafting_shapeless×1, create:deploying×1, stonecutting×1 [create:crafting/copper/waxed_weathered_copper_tile_stairs_from_honeycomb (+3)]; mined create:waxed_weathered_copper_tile_stairs	2: create:deploying/weathered_copper_tile_stairs_from_removing_wax, create_dragons_plus:sandpaper_polishing/create/waxed_weathered_copper_tile_stairs
+item	create:waxed_weathered_copper_tiles	Waxed Weathered Copper Tiles		recipe crafting_shapeless×1, create:deploying×1 [create:crafting/copper/waxed_weathered_copper_tiles_from_honeycomb (+1)]; mined create:waxed_weathered_copper_tiles	6: create:deploying/weathered_copper_tiles_from_removing_wax, create:waxed_weathered_copper_tile_slab (+4)
+item	create:weathered_copper_shingle_slab	Weathered Copper Shingle Slab		recipe crafting_shaped×1, create:deploying×2, create:sandpaper_polishing×2, createaddition:charging×1 (+1) [create:deploying/weathered_copper_shingle_slab_from_deoxidising (+6)]; mined create:weathered_copper_shingle_slab	5: create:crafting/copper/waxed_weathered_copper_shingle_slab_from_honeycomb, create:deploying/exposed_copper_shingle_slab_from_deoxidising (+3)
+item	create:weathered_copper_shingle_stairs	Weathered Copper Shingle Stairs		recipe crafting_shaped×1, create:deploying×2, create:sandpaper_polishing×2, createaddition:charging×1 (+1) [create:deploying/weathered_copper_shingle_stairs_from_deoxidising (+6)]; mined create:weathered_copper_shingle_stairs	5: create:crafting/copper/waxed_weathered_copper_shingle_stairs_from_honeycomb, create:deploying/exposed_copper_shingle_stairs_from_deoxidising (+3)
+item	create:weathered_copper_shingles	Weathered Copper Shingles		recipe create:deploying×2, create:sandpaper_polishing×2, createaddition:charging×1 [create:deploying/weathered_copper_shingles_from_deoxidising (+4)]; mined create:weathered_copper_shingles	9: create:crafting/copper/waxed_weathered_copper_shingles_from_honeycomb, create:deploying/exposed_copper_shingles_from_deoxidising (+7)
+item	create:weathered_copper_tile_slab	Weathered Copper Tile Slab		recipe crafting_shaped×1, create:deploying×2, create:sandpaper_polishing×2, createaddition:charging×1 (+1) [create:deploying/weathered_copper_tile_slab_from_deoxidising (+6)]; mined create:weathered_copper_tile_slab	5: create:crafting/copper/waxed_weathered_copper_tile_slab_from_honeycomb, create:deploying/exposed_copper_tile_slab_from_deoxidising (+3)
+item	create:weathered_copper_tile_stairs	Weathered Copper Tile Stairs		recipe crafting_shaped×1, create:deploying×2, create:sandpaper_polishing×2, createaddition:charging×1 (+1) [create:deploying/weathered_copper_tile_stairs_from_deoxidising (+6)]; mined create:weathered_copper_tile_stairs	5: create:crafting/copper/waxed_weathered_copper_tile_stairs_from_honeycomb, create:deploying/exposed_copper_tile_stairs_from_deoxidising (+3)
+item	create:weathered_copper_tiles	Weathered Copper Tiles		recipe create:deploying×2, create:sandpaper_polishing×2, createaddition:charging×1 [create:deploying/weathered_copper_tiles_from_deoxidising (+4)]; mined create:weathered_copper_tiles	9: create:crafting/copper/waxed_weathered_copper_tiles_from_honeycomb, create:deploying/exposed_copper_tiles_from_deoxidising (+7)
+item	create:weathered_iron_block	Block of Weathered Iron		recipe create:splashing×1, stonecutting×1 [create:splashing/industrial_iron_block (+1)]; mined create:weathered_iron_block	2: create:weathered_iron_window, createcasing:pressing/weathered_iron
+item	create:weathered_iron_window	Weathered Iron Window		recipe crafting_shaped×1, create:splashing×1 [create:splashing/industrial_iron_window (+1)]; mined create:weathered_iron_window	1: create:weathered_iron_window_pane
+item	create:weathered_iron_window_pane	Weathered Iron Window Pane		recipe crafting_shaped×1, create:splashing×1 [create:splashing/industrial_iron_window_pane (+1)]; mined create:weathered_iron_window_pane	131: create:splashing/stained_glass_pane, dimstorage:dimensional_tablet (+129)
+item	create:weighted_ejector	Weighted Ejector		recipe crafting_shaped×1 [create:crafting/kinetics/weighted_ejector]; mined create:weighted_ejector
+item	create:wheat_flour	Wheat Flour		recipe create:milling×1, createdieselgenerators:basin_fermenting×1, modern_industrialization:macerator×1 [create:milling/wheat (+2)]	8: create:crafting/appliances/dough, create:mixing/dough_by_mixing (+6)
+item	create:whisk	Whisk		recipe crafting_shaped×1 [create:crafting/kinetics/whisk]	1: create:crafting/kinetics/mechanical_mixer
+item	create:white_postbox	White Postbox		recipe crafting_shaped×1, crafting_shapeless×1 [create:crafting/logistics/white_postbox (+1)]; mined create:white_postbox
+item	create:white_sail	Windmill Sail		recipe crafting_shaped×1, crafting_shapeless×1 [create:crafting/kinetics/white_sail (+1)]; mined create:black_sail, create:blue_sail (+14)	1: create:crafting/kinetics/sail_frame_from_conversion
+item	create:white_seat	White Seat		recipe crafting_shapeless×2 [create:crafting/kinetics/white_seat (+1)]; mined create:white_seat
+item	create:white_table_cloth	White Table Cloth		recipe crafting_shapeless×3 [create:crafting/logistics/white_table_cloth (+2)]; mined create:white_table_cloth	1: create:crafting/logistics/white_table_cloth_clear
+item	create:white_toolbox	White Toolbox		mined create:white_toolbox
+item	create:white_valve_handle	White Valve Handle		recipe crafting_shapeless×1 [create:crafting/kinetics/white_valve_handle_from_other_valve_handle]; mined create:white_valve_handle
+item	create:windmill_bearing	Windmill Bearing		recipe crafting_shaped×1 [create:crafting/kinetics/windmill_bearing]; mined create:windmill_bearing
+item	create:wooden_bracket	Wooden Bracket		recipe crafting_shaped×1 [create:crafting/kinetics/wooden_bracket]; mined create:wooden_bracket
+item	create:wrench	Wrench		recipe ars_nouveau:enchanting_apparatus×1, crafting_shaped×1 [ars_technica:runic_spanner (+1)]	27: apokinetics:apokinetic_wrench, ars_technica:runic_spanner (+25)
+item	create:yellow_postbox	Yellow Postbox		recipe crafting_shaped×1, crafting_shapeless×1 [create:crafting/logistics/yellow_postbox (+1)]; mined create:yellow_postbox
+item	create:yellow_seat	Yellow Seat		recipe crafting_shapeless×2 [create:crafting/kinetics/yellow_seat (+1)]; mined create:yellow_seat
+item	create:yellow_table_cloth	Yellow Table Cloth		recipe crafting_shapeless×3 [create:crafting/logistics/yellow_table_cloth (+2)]; mined create:yellow_table_cloth	1: create:crafting/logistics/yellow_table_cloth_clear
+item	create:yellow_toolbox	Yellow Toolbox		mined create:yellow_toolbox
+item	create:yellow_valve_handle	Yellow Valve Handle		recipe crafting_shapeless×1 [create:crafting/kinetics/yellow_valve_handle_from_other_valve_handle]; mined create:yellow_valve_handle
+item	create:zinc_block	Block of Zinc			10: alchemistry:dissolver/storage_blocks/zinc, create:crafting/materials/zinc_ingot_from_decompacting (+8)
+item	create:zinc_ingot	Zinc Ingot			81: advanced_ae:eaelargeappupgrade, advanced_ae:smallappupgrade (+79)
+item	create:zinc_nugget	Zinc Nugget			32: ae2:matter_cannon/nuggets/zinc, alchemistry:dissolver/nuggets/zinc (+30)
+item	create:zinc_ore	Zinc Ore			22: alchemistry:dissolver/ores/zinc, alltheores:crafting/hammer/zinc/dust_from_ore (+20)
+potato-projectile	create:apple			registry create:potato_projectile/type
+potato-projectile	create:baked_potato			registry create:potato_projectile/type
+potato-projectile	create:beetroot			registry create:potato_projectile/type
+potato-projectile	create:blaze_cake			registry create:potato_projectile/type
+potato-projectile	create:cake			registry create:potato_projectile/type
+potato-projectile	create:carrot			registry create:potato_projectile/type
+potato-projectile	create:chocolate_berry			registry create:potato_projectile/type
+potato-projectile	create:chorus_fruit			registry create:potato_projectile/type
+potato-projectile	create:enchanted_golden_apple			registry create:potato_projectile/type
+potato-projectile	create:fallback			registry create:potato_projectile/type
+potato-projectile	create:fish			registry create:potato_projectile/type
+potato-projectile	create:glistering_melon			registry create:potato_projectile/type
+potato-projectile	create:glow_berry			registry create:potato_projectile/type
+potato-projectile	create:golden_apple			registry create:potato_projectile/type
+potato-projectile	create:golden_carrot			registry create:potato_projectile/type
+potato-projectile	create:honeyed_apple			registry create:potato_projectile/type
+potato-projectile	create:melon_block			registry create:potato_projectile/type
+potato-projectile	create:melon_slice			registry create:potato_projectile/type
+potato-projectile	create:poison_potato			registry create:potato_projectile/type
+potato-projectile	create:potato			registry create:potato_projectile/type
+potato-projectile	create:pufferfish			registry create:potato_projectile/type
+potato-projectile	create:pumpkin_block			registry create:potato_projectile/type
+potato-projectile	create:pumpkin_pie			registry create:potato_projectile/type
+potato-projectile	create:suspicious_stew			registry create:potato_projectile/type
+potato-projectile	create:sweet_berry			registry create:potato_projectile/type
