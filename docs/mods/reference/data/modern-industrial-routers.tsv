@@ -1,0 +1,6 @@
+kind	id	name	stats	obtain	used_in
+item	modernindustrialrouters:ev_upgrade	EV Energy Upgrade		recipe crafting_shaped×1 [modernindustrialrouters:ev_upgrade]
+item	modernindustrialrouters:hv_upgrade	HV Energy Upgrade		recipe crafting_shaped×1 [modernindustrialrouters:hv_upgrade]
+item	modernindustrialrouters:lv_upgrade	LV Energy Upgrade		recipe crafting_shaped×1 [modernindustrialrouters:lv_upgrade]
+item	modernindustrialrouters:mv_upgrade	MV Energy Upgrade		recipe crafting_shaped×1 [modernindustrialrouters:mv_upgrade]
+item	modernindustrialrouters:superconductor_upgrade	Superconductor Energy Upgrade		recipe crafting_shaped×1 [modernindustrialrouters:superconductor_upgrade]

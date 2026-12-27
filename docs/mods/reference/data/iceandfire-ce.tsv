@@ -1,0 +1,574 @@
+kind	id	name	stats	obtain	used_in
+block	iceandfire:burnt_torch_wall	Burnt Out Torch	hardness 0
+block	iceandfire:dread_torch_wall	Dreadstone Torch	hardness 0
+effect	iceandfire:depetrification	Depetrification
+effect	iceandfire:frozen	Frozen
+effect	iceandfire:siren_charm	Siren Charm
+entity	iceandfire:amphithere	Amphithere	creature, health 50, damage 7	spawns in 16 biomes: ars_elemental:flourishing_forest, biomeswevegone:crag_gardens, biomeswevegone:fragment_jungle (+13); placed in compatstructures/compats/iceandfire:nest_amphithere	loot iceandfire:entities/amphithere
+entity	iceandfire:cockatrice	Cockatrice	creature, health 40, damage 5, armor 2	spawns in 14 biomes: biomeswevegone:araucaria_savanna, biomeswevegone:baobab_savanna, biomeswevegone:ironwood_gour (+11)	loot iceandfire:entities/cockatrice
+entity	iceandfire:cyclops	Cyclops	creature, health 150, damage 15, armor 20		loot iceandfire:entities/cyclops
+entity	iceandfire:deathworm	Death Worm	creature, health 10, damage 3, armor 3
+entity	iceandfire:dragon_egg	Dragon Egg	misc, health 10	placed in compatstructures/compats/iceandfire:nest_fire_dragon/nest_fire_dragon_egg, compatstructures/compats/iceandfire:nest_ice_dragon/nest_ice_dragon_egg, compatstructures/compats/iceandfire:nest_light_dragon/nest_light_dragon_egg (+1)
+entity	iceandfire:dragon_skull	Dragon Skull	misc, health 10
+entity	iceandfire:dread_beast	Dread Beast	monster, health 30, damage 4, armor 1		loot iceandfire:entities/dread_beast
+entity	iceandfire:dread_ghoul	Dread Ghoul	monster, health 30, damage 5, armor 4		loot iceandfire:entities/dread_ghoul
+entity	iceandfire:dread_horse	Dread Knight Horse	monster, health 25, armor 4
+entity	iceandfire:dread_knight	Dread Knight	monster, health 40, damage 2, armor 20		loot iceandfire:entities/dread_knight
+entity	iceandfire:dread_lich	Dread Lich	monster, health 50, damage 1, armor 2	spawns in 91 biomes: biomeswevegone:black_forest, biomeswevegone:canadian_shield, biomeswevegone:cika_woods (+88)	loot iceandfire:entities/dread_lich
+entity	iceandfire:dread_scuttler	Dread Scuttler	monster, health 40, damage 7, armor 10		loot iceandfire:entities/dread_scuttler
+entity	iceandfire:dread_thrall	Dread Thrall	monster, health 20, damage 2, armor 2		loot iceandfire:entities/dread_thrall
+entity	iceandfire:fire_dragon	Fire Dragon	creature, health 20, damage 1, armor 4	placed in compatstructures/compats/iceandfire:nest_fire_dragon/nest_fire_dragon, compatstructures/compats/iceandfire:nest_fire_dragon/nest_fire_dragon_egg, compatstructures/compats/iceandfire:nest_fire_dragon/nest_fire_dragon_full (+6)
+entity	iceandfire:ghost	Ghost	monster, health 30, damage 3, armor 1		loot iceandfire:entities/ghost
+entity	iceandfire:gorgon	Gorgon	creature, health 100, damage 3, armor 1	placed in iceandfire:gorgon_temple/basement, iceandfire:gorgon_temple/gorgon	loot iceandfire:entities/gorgon
+entity	iceandfire:hippocampus	Hippocampus	water_creature, health 40, damage 1		loot iceandfire:entities/hippocampus
+entity	iceandfire:hippogryph	Hippogryph	creature, health 40, damage 5	spawns in 101 biomes: ars_elemental:flashing_forest, biomeswevegone:araucaria_savanna, biomeswevegone:baobab_savanna (+98)	loot iceandfire:entities/hippogryph
+entity	iceandfire:hydra	Hydra	creature, health 250, damage 3, armor 1		loot iceandfire:entities/hydra
+entity	iceandfire:ice_dragon	Ice Dragon	creature, health 20, damage 1, armor 4	placed in compatstructures/compats/iceandfire:nest_ice_dragon/nest_ice_dragon, compatstructures/compats/iceandfire:nest_ice_dragon/nest_ice_dragon_egg, compatstructures/compats/iceandfire:nest_ice_dragon/nest_ice_dragon_full (+2)
+entity	iceandfire:lightning_dragon	Lightning Dragon	creature, health 20, damage 1, armor 4	placed in compatstructures/compats/iceandfire:nest_light_dragon/nest_light_dragon, compatstructures/compats/iceandfire:nest_light_dragon/nest_light_dragon_egg, compatstructures/compats/iceandfire:nest_light_dragon/nest_light_dragon_full (+2)
+entity	iceandfire:mob_skull	Skull	misc, health 10
+entity	iceandfire:pixie	Pixie	creature, health 10		loot iceandfire:entities/pixie
+entity	iceandfire:sea_serpent	Sea Serpent	creature, health 20, damage 1, armor 3	placed in compatstructures/compats/iceandfire:nest_sea	loot iceandfire:entities/sea_serpent
+entity	iceandfire:siren	Siren	creature, health 50, damage 6	placed in compatstructures/compats/iceandfire:large_island	loot iceandfire:entities/siren
+entity	iceandfire:stone_statue	Stone Statue	creature, health 20, damage 1
+entity	iceandfire:stymphalian_bird	Stymphalian Bird	creature, health 24, damage 6, armor 4		loot iceandfire:entities/stymphalian_bird
+entity	iceandfire:troll	Troll	monster, health 50, damage 10, armor 9	spawns in 121 biomes: ars_elemental:blazing_forest, ars_elemental:cascading_forest, ars_elemental:flashing_forest (+118)
+entity-other	iceandfire:amphithere_arrow	Amphithere Arrow	misc
+entity-other	iceandfire:chain_tie	Chain	misc
+entity-other	iceandfire:cockatrice_egg	Cockatrice Egg	misc
+entity-other	iceandfire:deathworm_egg	Death Worm Egg	misc
+entity-other	iceandfire:dragon_arrow	Dragon Bone Arrow	misc
+entity-other	iceandfire:dread_lich_skull	Dread Lich Skull	misc
+entity-other	iceandfire:fire_dragon_charge	Dragon Fire Charge	misc
+entity-other	iceandfire:ghost_sword	entity.iceandfire.ghost_sword	misc
+entity-other	iceandfire:hippogryph_egg	Hippogryph Egg	misc
+entity-other	iceandfire:hydra_arrow	Hydra Arrow	misc
+entity-other	iceandfire:hydra_breath	Hydra Breath	misc
+entity-other	iceandfire:ice_dragon_charge	Dragon Ice Charge	misc
+entity-other	iceandfire:lightning_dragon_charge	Dragon Lightning Charge	misc
+entity-other	iceandfire:pixie_charge	Pixie Wand Beam	misc
+entity-other	iceandfire:sea_serpent_arrow	Sea Serpent Arrow	misc
+entity-other	iceandfire:sea_serpent_bubbles	Sea Serpent Bubbles	misc
+entity-other	iceandfire:stymphalian_arrow	Stymphalian Arrow	misc
+entity-other	iceandfire:stymphalian_feather	Stymphalian Bird Feather	misc
+entity-other	iceandfire:tide_trident	Tide Trident	misc
+item	iceandfire:ambrosia	Ambrosia	nutrition 5, saturation 6	recipe crafting_shapeless×1 [iceandfire:ambrosia]
+item	iceandfire:amphithere_arrow	Amphithere Arrow		recipe crafting_shaped×1 [iceandfire:amphithere_arrow]; loot dungeons_arise:chests/abandoned_temple/abandoned_temple_map, dungeons_arise:chests/abandoned_temple/abandoned_temple_top, dungeons_arise:chests/mushroom_house/mushroom_house_treasure (+3)
+item	iceandfire:amphithere_feather	Amphithere Feather		loot iceandfire:entities/amphithere	3: iceandfire:amphithere_arrow, iceandfire:amphithere_macuahuitl (+1)
+item	iceandfire:amphithere_macuahuitl	Amphithere Macuahuitl	durability 500, attack_damage +4 mainhand, attack_speed -2.4 mainhand, epicfight_poise:poise_damage +110 mainhand, epicfight_poise:stance_damage +6 mainhand	recipe crafting_shaped×1 [iceandfire:amphithere_macuahuitl]
+item	iceandfire:amphithere_skull	Amphithere Skull		loot iceandfire:entities/amphithere
+item	iceandfire:armor_amethyst_boots	Dragon Scale Boots	durability 469, armor +5 feet, armor_toughness +2 feet, epicfight:stamina -2.25 feet, epicfight_poise:poise +15 feet, integrated_superheroes:ability_damage +22% feet	recipe crafting_shaped×1 [iceandfire:armor_amythest_boots]
+item	iceandfire:armor_amethyst_chestplate	Dragon Scale Chestplate	durability 577, armor +9 chest, armor_toughness +2 chest, epicfight:stamina -3 chest, epicfight_poise:poise +36 chest, integrated_superheroes:ability_damage +7% chest	recipe crafting_shaped×1 [iceandfire:armor_amythest_chestplate]
+item	iceandfire:armor_amethyst_helmet	Dragon Scale Helmet	durability 397, armor +5 head, armor_toughness +2 head, epicfight:stamina -2.25 head, epicfight_poise:poise +15 head, integrated_superheroes:ability_damage +22% head	recipe crafting_shaped×1 [iceandfire:armor_amythest_helmet]
+item	iceandfire:armor_amethyst_leggings	Dragon Scale Leggings	durability 541, armor +7 legs, armor_toughness +2 legs, epicfight:stamina -3 legs, epicfight_poise:poise +28 legs, integrated_superheroes:ability_damage +8% legs	recipe crafting_shaped×1 [iceandfire:armor_amythest_leggings]
+item	iceandfire:armor_black_boots	Dragon Scale Boots	durability 469, armor +5 feet, armor_toughness +2 feet, epicfight:stamina -2.25 feet, epicfight_poise:poise +15 feet, integrated_superheroes:ability_damage +22% feet	recipe crafting_shaped×1 [iceandfire:armor_black_boots]
+item	iceandfire:armor_black_chestplate	Dragon Scale Chestplate	durability 577, armor +9 chest, armor_toughness +2 chest, epicfight:stamina -3 chest, epicfight_poise:poise +36 chest, integrated_superheroes:ability_damage +7% chest	recipe crafting_shaped×1 [iceandfire:armor_black_chestplate]
+item	iceandfire:armor_black_helmet	Dragon Scale Helmet	durability 397, armor +5 head, armor_toughness +2 head, epicfight:stamina -2.25 head, epicfight_poise:poise +15 head, integrated_superheroes:ability_damage +22% head	recipe crafting_shaped×1 [iceandfire:armor_black_helmet]
+item	iceandfire:armor_black_leggings	Dragon Scale Leggings	durability 541, armor +7 legs, armor_toughness +2 legs, epicfight:stamina -3 legs, epicfight_poise:poise +28 legs, integrated_superheroes:ability_damage +8% legs	recipe crafting_shaped×1 [iceandfire:armor_black_leggings]
+item	iceandfire:armor_blue_boots	Dragon Scale Boots	durability 469, armor +5 feet, armor_toughness +2 feet, epicfight:stamina -2.25 feet, epicfight_poise:poise +15 feet, integrated_superheroes:ability_damage +22% feet	recipe crafting_shaped×1 [iceandfire:armor_blue_boots]
+item	iceandfire:armor_blue_chestplate	Dragon Scale Chestplate	durability 577, armor +9 chest, armor_toughness +2 chest, epicfight:stamina -3 chest, epicfight_poise:poise +36 chest, integrated_superheroes:ability_damage +7% chest	recipe crafting_shaped×1 [iceandfire:armor_blue_chestplate]
+item	iceandfire:armor_blue_helmet	Dragon Scale Helmet	durability 397, armor +5 head, armor_toughness +2 head, epicfight:stamina -2.25 head, epicfight_poise:poise +15 head, integrated_superheroes:ability_damage +22% head	recipe crafting_shaped×1 [iceandfire:armor_blue_helmet]
+item	iceandfire:armor_blue_leggings	Dragon Scale Leggings	durability 541, armor +7 legs, armor_toughness +2 legs, epicfight:stamina -3 legs, epicfight_poise:poise +28 legs, integrated_superheroes:ability_damage +8% legs	recipe crafting_shaped×1 [iceandfire:armor_blue_leggings]
+item	iceandfire:armor_bronze_boots	Dragon Scale Boots	durability 469, armor +5 feet, armor_toughness +2 feet, epicfight:stamina -2.25 feet, epicfight_poise:poise +15 feet, integrated_superheroes:ability_damage +22% feet	recipe crafting_shaped×1 [iceandfire:armor_bronze_boots]
+item	iceandfire:armor_bronze_chestplate	Dragon Scale Chestplate	durability 577, armor +9 chest, armor_toughness +2 chest, epicfight:stamina -3 chest, epicfight_poise:poise +36 chest, integrated_superheroes:ability_damage +7% chest	recipe crafting_shaped×1 [iceandfire:armor_bronze_chestplate]
+item	iceandfire:armor_bronze_helmet	Dragon Scale Helmet	durability 397, armor +5 head, armor_toughness +2 head, epicfight:stamina -2.25 head, epicfight_poise:poise +15 head, integrated_superheroes:ability_damage +22% head	recipe crafting_shaped×1 [iceandfire:armor_bronze_helmet]
+item	iceandfire:armor_bronze_leggings	Dragon Scale Leggings	durability 541, armor +7 legs, armor_toughness +2 legs, epicfight:stamina -3 legs, epicfight_poise:poise +28 legs, integrated_superheroes:ability_damage +8% legs	recipe crafting_shaped×1 [iceandfire:armor_bronze_leggings]
+item	iceandfire:armor_copper_boots	Dragon Scale Boots	durability 469, armor +5 feet, armor_toughness +2 feet, epicfight:stamina -2.25 feet, epicfight_poise:poise +15 feet, integrated_superheroes:ability_damage +22% feet	recipe crafting_shaped×1 [iceandfire:armor_copper_boots]
+item	iceandfire:armor_copper_chestplate	Dragon Scale Chestplate	durability 577, armor +9 chest, armor_toughness +2 chest, epicfight:stamina -3 chest, epicfight_poise:poise +36 chest, integrated_superheroes:ability_damage +7% chest	recipe crafting_shaped×1 [iceandfire:armor_copper_chestplate]
+item	iceandfire:armor_copper_helmet	Dragon Scale Helmet	durability 397, armor +5 head, armor_toughness +2 head, epicfight:stamina -2.25 head, epicfight_poise:poise +15 head, integrated_superheroes:ability_damage +22% head	recipe crafting_shaped×1 [iceandfire:armor_copper_helmet]
+item	iceandfire:armor_copper_leggings	Dragon Scale Leggings	durability 541, armor +7 legs, armor_toughness +2 legs, epicfight:stamina -3 legs, epicfight_poise:poise +28 legs, integrated_superheroes:ability_damage +8% legs	recipe crafting_shaped×1 [iceandfire:armor_copper_leggings]
+item	iceandfire:armor_copper_metal_boots	Copper Boots	durability 131, armor +1 feet, armor_toughness +0 feet, epicfight_poise:poise +4 feet	recipe crafting_shaped×1 [iceandfire:armor_copper_metal_boots]; loot iceandfire:chest/lightning_dragon_female_cave, iceandfire:chest/lightning_dragon_roost	2: iceandfire:furnace/copper_nugget, iceandfire:furnace/copper_nugget_blasting
+item	iceandfire:armor_copper_metal_chestplate	Copper Chestplate	durability 161, armor +4 chest, armor_toughness +0 chest, epicfight_poise:poise +16 chest	recipe crafting_shaped×1 [iceandfire:armor_copper_metal_chestplate]; loot iceandfire:chest/lightning_dragon_female_cave, iceandfire:chest/lightning_dragon_roost	2: iceandfire:furnace/copper_nugget, iceandfire:furnace/copper_nugget_blasting
+item	iceandfire:armor_copper_metal_helmet	Copper Helmet	durability 111, armor +2 head, armor_toughness +0 head, epicfight_poise:poise +8 head	recipe crafting_shaped×1 [iceandfire:armor_copper_metal_helmet]; loot iceandfire:chest/lightning_dragon_female_cave, iceandfire:chest/lightning_dragon_roost	2: iceandfire:furnace/copper_nugget, iceandfire:furnace/copper_nugget_blasting
+item	iceandfire:armor_copper_metal_leggings	Copper Leggings	durability 151, armor +3 legs, armor_toughness +0 legs, epicfight_poise:poise +12 legs	recipe crafting_shaped×1 [iceandfire:armor_copper_metal_leggings]; loot iceandfire:chest/lightning_dragon_female_cave, iceandfire:chest/lightning_dragon_roost	2: iceandfire:furnace/copper_nugget, iceandfire:furnace/copper_nugget_blasting
+item	iceandfire:armor_electric_boots	Dragon Scale Boots	durability 469, armor +5 feet, armor_toughness +2 feet, epicfight:stamina -2.25 feet, epicfight_poise:poise +15 feet, integrated_superheroes:ability_damage +22% feet	recipe crafting_shaped×1 [iceandfire:armor_electric_boots]
+item	iceandfire:armor_electric_chestplate	Dragon Scale Chestplate	durability 577, armor +9 chest, armor_toughness +2 chest, epicfight:stamina -3 chest, epicfight_poise:poise +36 chest, integrated_superheroes:ability_damage +7% chest	recipe crafting_shaped×1 [iceandfire:armor_electric_chestplate]
+item	iceandfire:armor_electric_helmet	Dragon Scale Helmet	durability 397, armor +5 head, armor_toughness +2 head, epicfight:stamina -2.25 head, epicfight_poise:poise +15 head, integrated_superheroes:ability_damage +22% head	recipe crafting_shaped×1 [iceandfire:armor_electric_helmet]
+item	iceandfire:armor_electric_leggings	Dragon Scale Leggings	durability 541, armor +7 legs, armor_toughness +2 legs, epicfight:stamina -3 legs, epicfight_poise:poise +28 legs, integrated_superheroes:ability_damage +8% legs	recipe crafting_shaped×1 [iceandfire:armor_electric_leggings]
+item	iceandfire:armor_gray_boots	Dragon Scale Boots	durability 469, armor +5 feet, armor_toughness +2 feet, epicfight:stamina -2.25 feet, epicfight_poise:poise +15 feet, integrated_superheroes:ability_damage +22% feet	recipe crafting_shaped×1 [iceandfire:armor_gray_boots]
+item	iceandfire:armor_gray_chestplate	Dragon Scale Chestplate	durability 577, armor +9 chest, armor_toughness +2 chest, epicfight:stamina -3 chest, epicfight_poise:poise +36 chest, integrated_superheroes:ability_damage +7% chest	recipe crafting_shaped×1 [iceandfire:armor_gray_chestplate]
+item	iceandfire:armor_gray_helmet	Dragon Scale Helmet	durability 397, armor +5 head, armor_toughness +2 head, epicfight:stamina -2.25 head, epicfight_poise:poise +15 head, integrated_superheroes:ability_damage +22% head	recipe crafting_shaped×1 [iceandfire:armor_gray_helmet]
+item	iceandfire:armor_gray_leggings	Dragon Scale Leggings	durability 541, armor +7 legs, armor_toughness +2 legs, epicfight:stamina -3 legs, epicfight_poise:poise +28 legs, integrated_superheroes:ability_damage +8% legs	recipe crafting_shaped×1 [iceandfire:armor_gray_leggings]
+item	iceandfire:armor_green_boots	Dragon Scale Boots	durability 469, armor +5 feet, armor_toughness +2 feet, epicfight:stamina -2.25 feet, epicfight_poise:poise +15 feet, integrated_superheroes:ability_damage +22% feet	recipe crafting_shaped×1 [iceandfire:armor_green_boots]
+item	iceandfire:armor_green_chestplate	Dragon Scale Chestplate	durability 577, armor +9 chest, armor_toughness +2 chest, epicfight:stamina -3 chest, epicfight_poise:poise +36 chest, integrated_superheroes:ability_damage +7% chest	recipe crafting_shaped×1 [iceandfire:armor_green_chestplate]
+item	iceandfire:armor_green_helmet	Dragon Scale Helmet	durability 397, armor +5 head, armor_toughness +2 head, epicfight:stamina -2.25 head, epicfight_poise:poise +15 head, integrated_superheroes:ability_damage +22% head	recipe crafting_shaped×1 [iceandfire:armor_green_helmet]
+item	iceandfire:armor_green_leggings	Dragon Scale Leggings	durability 541, armor +7 legs, armor_toughness +2 legs, epicfight:stamina -3 legs, epicfight_poise:poise +28 legs, integrated_superheroes:ability_damage +8% legs	recipe crafting_shaped×1 [iceandfire:armor_green_leggings]
+item	iceandfire:armor_red_boots	Dragon Scale Boots	durability 469, armor +5 feet, armor_toughness +2 feet, epicfight:stamina -2.25 feet, epicfight_poise:poise +15 feet, integrated_superheroes:ability_damage +22% feet	recipe crafting_shaped×1 [iceandfire:armor_red_boots]
+item	iceandfire:armor_red_chestplate	Dragon Scale Chestplate	durability 577, armor +9 chest, armor_toughness +2 chest, epicfight:stamina -3 chest, epicfight_poise:poise +36 chest, integrated_superheroes:ability_damage +7% chest	recipe crafting_shaped×1 [iceandfire:armor_red_chestplate]
+item	iceandfire:armor_red_helmet	Dragon Scale Helmet	durability 397, armor +5 head, armor_toughness +2 head, epicfight:stamina -2.25 head, epicfight_poise:poise +15 head, integrated_superheroes:ability_damage +22% head	recipe crafting_shaped×1 [iceandfire:armor_red_helmet]
+item	iceandfire:armor_red_leggings	Dragon Scale Leggings	durability 541, armor +7 legs, armor_toughness +2 legs, epicfight:stamina -3 legs, epicfight_poise:poise +28 legs, integrated_superheroes:ability_damage +8% legs	recipe crafting_shaped×1 [iceandfire:armor_red_leggings]
+item	iceandfire:armor_sapphire_boots	Dragon Scale Boots	durability 469, armor +5 feet, armor_toughness +2 feet, epicfight:stamina -2.25 feet, epicfight_poise:poise +15 feet, integrated_superheroes:ability_damage +22% feet	recipe crafting_shaped×1 [iceandfire:armor_sapphire_boots]
+item	iceandfire:armor_sapphire_chestplate	Dragon Scale Chestplate	durability 577, armor +9 chest, armor_toughness +2 chest, epicfight:stamina -3 chest, epicfight_poise:poise +36 chest, integrated_superheroes:ability_damage +7% chest	recipe crafting_shaped×1 [iceandfire:armor_sapphire_chestplate]
+item	iceandfire:armor_sapphire_helmet	Dragon Scale Helmet	durability 397, armor +5 head, armor_toughness +2 head, epicfight:stamina -2.25 head, epicfight_poise:poise +15 head, integrated_superheroes:ability_damage +22% head	recipe crafting_shaped×1 [iceandfire:armor_sapphire_helmet]
+item	iceandfire:armor_sapphire_leggings	Dragon Scale Leggings	durability 541, armor +7 legs, armor_toughness +2 legs, epicfight:stamina -3 legs, epicfight_poise:poise +28 legs, integrated_superheroes:ability_damage +8% legs	recipe crafting_shaped×1 [iceandfire:armor_sapphire_leggings]
+item	iceandfire:armor_silver_boots	Dragon Scale Boots	durability 469, armor +5 feet, armor_toughness +2 feet, epicfight:stamina -2.25 feet, epicfight_poise:poise +15 feet, integrated_superheroes:ability_damage +22% feet	recipe crafting_shaped×1 [iceandfire:armor_silver_boots]
+item	iceandfire:armor_silver_chestplate	Dragon Scale Chestplate	durability 577, armor +9 chest, armor_toughness +2 chest, epicfight:stamina -3 chest, epicfight_poise:poise +36 chest, integrated_superheroes:ability_damage +7% chest	recipe crafting_shaped×1 [iceandfire:armor_silver_chestplate]
+item	iceandfire:armor_silver_helmet	Dragon Scale Helmet	durability 397, armor +5 head, armor_toughness +2 head, epicfight:stamina -2.25 head, epicfight_poise:poise +15 head, integrated_superheroes:ability_damage +22% head	recipe crafting_shaped×1 [iceandfire:armor_silver_helmet]
+item	iceandfire:armor_silver_leggings	Dragon Scale Leggings	durability 541, armor +7 legs, armor_toughness +2 legs, epicfight:stamina -3 legs, epicfight_poise:poise +28 legs, integrated_superheroes:ability_damage +8% legs	recipe crafting_shaped×1 [iceandfire:armor_silver_leggings]
+item	iceandfire:armor_silver_metal_boots	Silver Boots	durability 195, armor +1 feet, armor_toughness +0 feet, epicfight_poise:poise +4 feet	recipe crafting_shaped×1 [iceandfire:armor_silver_metal_boots]; loot iceandfire:chest/ice_dragon_female_cave, iceandfire:chest/ice_dragon_roost	2: iceandfire:furnace/silver_nugget, iceandfire:furnace/silver_nugget_blasting
+item	iceandfire:armor_silver_metal_chestplate	Silver Chestplate	durability 240, armor +5 chest, armor_toughness +0 chest, epicfight_poise:poise +20 chest	recipe crafting_shaped×1 [iceandfire:armor_silver_metal_chestplate]; loot iceandfire:chest/ice_dragon_female_cave, iceandfire:chest/ice_dragon_roost	2: iceandfire:furnace/silver_nugget, iceandfire:furnace/silver_nugget_blasting
+item	iceandfire:armor_silver_metal_helmet	Silver Helmet	durability 165, armor +2 head, armor_toughness +0 head, epicfight_poise:poise +8 head	recipe crafting_shaped×1 [iceandfire:armor_silver_metal_helmet]; loot iceandfire:chest/ice_dragon_female_cave, iceandfire:chest/ice_dragon_roost	2: iceandfire:furnace/silver_nugget, iceandfire:furnace/silver_nugget_blasting
+item	iceandfire:armor_silver_metal_leggings	Silver Leggings	durability 225, armor +4 legs, armor_toughness +0 legs, epicfight:stamina -0.75 legs, epicfight_poise:poise +16 legs	recipe crafting_shaped×1 [iceandfire:armor_silver_metal_leggings]; loot iceandfire:chest/ice_dragon_female_cave, iceandfire:chest/ice_dragon_roost	2: iceandfire:furnace/silver_nugget, iceandfire:furnace/silver_nugget_blasting
+item	iceandfire:armor_white_boots	Dragon Scale Boots	durability 469, armor +5 feet, armor_toughness +2 feet, epicfight:stamina -2.25 feet, epicfight_poise:poise +15 feet, integrated_superheroes:ability_damage +22% feet	recipe crafting_shaped×1 [iceandfire:armor_white_boots]
+item	iceandfire:armor_white_chestplate	Dragon Scale Chestplate	durability 577, armor +9 chest, armor_toughness +2 chest, epicfight:stamina -3 chest, epicfight_poise:poise +36 chest, integrated_superheroes:ability_damage +7% chest	recipe crafting_shaped×1 [iceandfire:armor_white_chestplate]
+item	iceandfire:armor_white_helmet	Dragon Scale Helmet	durability 397, armor +5 head, armor_toughness +2 head, epicfight:stamina -2.25 head, epicfight_poise:poise +15 head, integrated_superheroes:ability_damage +22% head	recipe crafting_shaped×1 [iceandfire:armor_white_helmet]
+item	iceandfire:armor_white_leggings	Dragon Scale Leggings	durability 541, armor +7 legs, armor_toughness +2 legs, epicfight:stamina -3 legs, epicfight_poise:poise +28 legs, integrated_superheroes:ability_damage +8% legs	recipe crafting_shaped×1 [iceandfire:armor_white_leggings]
+item	iceandfire:ash	Ash		recipe crafting_shapeless×1 [iceandfire:ash]; mined iceandfire:ash; loot iceandfire:chest/mausoleum_chest	1: iceandfire:ash_to_charcoal
+item	iceandfire:banner_pattern_amphithere	Banner Pattern		recipe crafting_shapeless×1 [iceandfire:banners/banner_pattern_amphithere]
+item	iceandfire:banner_pattern_bird	Banner Pattern		recipe crafting_shapeless×1 [iceandfire:banners/banner_pattern_bird]
+item	iceandfire:banner_pattern_dread	Banner Pattern		recipe crafting_shapeless×1 [iceandfire:banners/banner_pattern_dread]
+item	iceandfire:banner_pattern_eye	Banner Pattern		recipe crafting_shapeless×1 [iceandfire:banners/banner_pattern_eye]
+item	iceandfire:banner_pattern_fae	Banner Pattern		recipe crafting_shapeless×1 [iceandfire:banners/banner_pattern_fae]
+item	iceandfire:banner_pattern_feather	Banner Pattern		recipe crafting_shapeless×1 [iceandfire:banners/banner_pattern_feather]
+item	iceandfire:banner_pattern_fire	Banner Pattern		recipe crafting_shapeless×1 [iceandfire:banners/banner_pattern_fire]
+item	iceandfire:banner_pattern_fire_head	Banner Pattern		recipe crafting_shapeless×1 [iceandfire:banners/banner_pattern_fire_head]
+item	iceandfire:banner_pattern_gorgon	Banner Pattern		recipe crafting_shapeless×1 [iceandfire:banners/banner_pattern_gorgon]
+item	iceandfire:banner_pattern_hippocampus	Banner Pattern		recipe crafting_shapeless×1 [iceandfire:banners/banner_pattern_hippocampus]
+item	iceandfire:banner_pattern_hippogryph_head	Banner Pattern		recipe crafting_shapeless×1 [iceandfire:banners/banner_pattern_hippogryph_head]
+item	iceandfire:banner_pattern_ice	Banner Pattern		recipe crafting_shapeless×1 [iceandfire:banners/banner_pattern_ice]
+item	iceandfire:banner_pattern_ice_head	Banner Pattern		recipe crafting_shapeless×1 [iceandfire:banners/banner_pattern_ice_head]
+item	iceandfire:banner_pattern_lightning	Banner Pattern		recipe crafting_shapeless×1 [iceandfire:banners/banner_pattern_lightning]
+item	iceandfire:banner_pattern_lightning_head	Banner Pattern		recipe crafting_shapeless×1 [iceandfire:banners/banner_pattern_lightning_head]
+item	iceandfire:banner_pattern_mermaid	Banner Pattern		recipe crafting_shapeless×1 [iceandfire:banners/banner_pattern_mermaid]
+item	iceandfire:banner_pattern_sea_serpent	Banner Pattern		recipe crafting_shapeless×1 [iceandfire:banners/banner_pattern_sea_serpent]
+item	iceandfire:banner_pattern_troll	Banner Pattern		recipe crafting_shapeless×1 [iceandfire:banners/banner_pattern_troll]
+item	iceandfire:banner_pattern_weezer	Banner Pattern		recipe crafting_shapeless×1 [iceandfire:banners/banner_pattern_weezer]
+item	iceandfire:bestiary	Bestiary		recipe crafting_shapeless×1 [iceandfire:bestiary]
+item	iceandfire:blindfold	Blindfold	durability 55, armor +1 head, armor_toughness +0 head, epicfight_poise:poise +4 head	recipe crafting_shaped×1 [iceandfire:blindfold]
+item	iceandfire:burnt_torch	Burnt Out Torch		mined iceandfire:burnt_torch, iceandfire:burnt_torch_wall
+item	iceandfire:cannoli	Cannoli	nutrition 20, saturation 80	loot iceandfire:chest/lightning_dragon_female_cave, iceandfire:chest/lightning_dragon_male_cave, iceandfire:chest/lightning_dragon_roost
+item	iceandfire:chain	Chain Line		recipe crafting_shaped×1 [iceandfire:chain]	4: iceandfire:chain_sticky, iceandfire:deathworm_gauntlet_red (+2)
+item	iceandfire:chain_sticky	Sticky Chain Line		recipe crafting_shapeless×1 [iceandfire:chain_sticky]
+item	iceandfire:chared_cobblestone	Charred Cobblestone		mined iceandfire:chared_cobblestone
+item	iceandfire:chared_dirt	Charred Dirt		mined iceandfire:chared_dirt
+item	iceandfire:chared_dirt_path	Charred Dirt Path		mined iceandfire:chared_dirt_path
+item	iceandfire:chared_grass	Charred Grass		mined iceandfire:chared_grass
+item	iceandfire:chared_gravel	Charred Gravel		mined iceandfire:chared_gravel
+item	iceandfire:chared_stone	Charred Stone		mined iceandfire:chared_stone
+item	iceandfire:cockatrice_eye	Cockatrice Eye		loot iceandfire:entities/cockatrice	1: iceandfire:cockatrice_scepter
+item	iceandfire:cockatrice_scepter	Cockatrice Scepter	durability 700	recipe crafting_shaped×1 [iceandfire:cockatrice_scepter]
+item	iceandfire:cockatrice_skull	Cockatrice Skull		loot iceandfire:entities/cockatrice
+item	iceandfire:cooked_rice_with_fire_dragon_meat	Fried Rice with Fire Dragon Flesh	nutrition 4, saturation 4.8	recipe farmersdelight:cooking×1 [iceandfire:delight/cooked_rice_with_fire_dragon_meat]
+item	iceandfire:cooked_rice_with_ice_dragon_meat	Fried Rice with Ice Dragon Flesh	nutrition 4, saturation 4.8	recipe farmersdelight:cooking×1 [iceandfire:delight/cooked_rice_with_ice_dragon_meat]
+item	iceandfire:cooked_rice_with_lightning_dragon_meat	Fried Rice with Lightning Dragon Flesh	nutrition 4, saturation 4.8	recipe farmersdelight:cooking×1 [iceandfire:delight/cooked_rice_with_lightning_dragon_meat]
+item	iceandfire:copper_axe	Copper Axe	durability 300, attack_damage +6 mainhand, attack_speed -3 mainhand, epicfight:stamina -3 mainhand, epicfight_poise:poise_damage +200 mainhand, epicfight_poise:stance_damage +10 mainhand	recipe crafting_shaped×1 [iceandfire:copper_axe]	2: iceandfire:furnace/copper_nugget, iceandfire:furnace/copper_nugget_blasting
+item	iceandfire:copper_hoe	Copper Hoe	durability 300, attack_damage +0 mainhand, attack_speed -1 mainhand, epicfight_poise:poise_damage +50 mainhand, epicfight_poise:stance_damage +4 mainhand	recipe crafting_shaped×1 [iceandfire:copper_hoe]	2: iceandfire:furnace/copper_nugget, iceandfire:furnace/copper_nugget_blasting
+item	iceandfire:copper_nugget	Copper Nugget			42: ae2:matter_cannon/nuggets/copper, alchemistry:dissolver/nuggets/copper (+40)
+item	iceandfire:copper_pickaxe	Copper Pickaxe	durability 300, attack_damage +1 mainhand, attack_speed -2.8 mainhand, epicfight:stamina -1.5 mainhand, epicfight_poise:poise_damage +150 mainhand, epicfight_poise:stance_damage +8 mainhand	recipe crafting_shaped×1 [iceandfire:copper_pickaxe]	2: iceandfire:furnace/copper_nugget, iceandfire:furnace/copper_nugget_blasting
+item	iceandfire:copper_pile	Pile of Copper		recipe crafting_shapeless×1 [iceandfire:copper_pile]
+item	iceandfire:copper_shovel	Copper Shovel	durability 300, attack_damage +1.5 mainhand, attack_speed -2.4 mainhand, epicfight_poise:poise_damage +110 mainhand, epicfight_poise:stance_damage +6 mainhand	recipe crafting_shaped×1 [iceandfire:copper_shovel]	2: iceandfire:furnace/copper_nugget, iceandfire:furnace/copper_nugget_blasting
+item	iceandfire:copper_sword	Copper Sword	durability 300, attack_damage +3 mainhand, attack_speed -2.4 mainhand, epicfight_poise:poise_damage +110 mainhand, epicfight_poise:stance_damage +6 mainhand	recipe crafting_shaped×1 [iceandfire:copper_sword]; loot iceandfire:chest/graveyard, iceandfire:chest/lightning_dragon_female_cave, iceandfire:chest/lightning_dragon_roost	2: iceandfire:furnace/copper_nugget, iceandfire:furnace/copper_nugget_blasting
+item	iceandfire:crackled_cobblestone	Crackled Cobblestone		mined iceandfire:crackled_cobblestone
+item	iceandfire:crackled_dirt	Crackled Dirt		mined iceandfire:crackled_dirt
+item	iceandfire:crackled_dirt_path	Crackled Dirt Path		mined iceandfire:crackled_dirt_path
+item	iceandfire:crackled_grass	Crackled Grass		mined iceandfire:crackled_grass
+item	iceandfire:crackled_gravel	Crackled Gravel		mined iceandfire:crackled_gravel; loot iceandfire:chest/lightning_dragon_female_cave, iceandfire:chest/lightning_dragon_roost
+item	iceandfire:crackled_stone	Crackled Stone		mined iceandfire:crackled_stone
+item	iceandfire:creative_dragon_meal	Creative Dragon Meal
+item	iceandfire:cyclops_eye	Eye of Cyclops	durability 500	loot iceandfire:entities/cyclops	1: iceandfire:banners/banner_pattern_eye
+item	iceandfire:cyclops_skull	Cyclops Skull		loot iceandfire:entities/cyclops
+item	iceandfire:deathworm_chitin_red	Red Death Worm Chitin		loot iceandfire:entities/deathworm_red, iceandfire:entities/deathworm_red_giant	5: iceandfire:deathworm_gauntlet_red, iceandfire:deathworm_red_boots (+3)
+item	iceandfire:deathworm_chitin_white	White Death Worm Chitin		loot iceandfire:entities/deathworm_white, iceandfire:entities/deathworm_white_giant	5: iceandfire:deathworm_gauntlet_white, iceandfire:deathworm_white_boots (+3)
+item	iceandfire:deathworm_chitin_yellow	Tan Death Worm Chitin		loot iceandfire:entities/deathworm_tan, iceandfire:entities/deathworm_tan_giant	5: iceandfire:deathworm_gauntlet_yellow, iceandfire:deathworm_yellow_boots (+3)
+item	iceandfire:deathworm_egg	Death Worm Egg		loot iceandfire:entities/deathworm_red, iceandfire:entities/deathworm_tan, iceandfire:entities/deathworm_white
+item	iceandfire:deathworm_egg_giant	Giant Death Worm Egg		loot iceandfire:entities/deathworm_red, iceandfire:entities/deathworm_red_giant, iceandfire:entities/deathworm_tan (+3)
+item	iceandfire:deathworm_gauntlet_red	Death Worm Gauntlet	durability 500	recipe crafting_shaped×1 [iceandfire:deathworm_gauntlet_red]
+item	iceandfire:deathworm_gauntlet_white	Death Worm Gauntlet	durability 500	recipe crafting_shaped×1 [iceandfire:deathworm_gauntlet_white]
+item	iceandfire:deathworm_gauntlet_yellow	Death Worm Gauntlet	durability 500	recipe crafting_shaped×1 [iceandfire:deathworm_gauntlet_yellow]
+item	iceandfire:deathworm_red_boots	Red Death Worm Chitin Boots	durability 165, armor +2 feet, armor_toughness +1.5 feet, epicfight_poise:poise +8 feet	recipe crafting_shaped×1 [iceandfire:deathworm_red_boots]
+item	iceandfire:deathworm_red_chestplate	Red Death Worm Chitin Chestplate	durability 240, armor +7 chest, armor_toughness +1.5 chest, epicfight:stamina -1.5 chest, epicfight_poise:poise +28 chest	recipe crafting_shaped×1 [iceandfire:deathworm_red_chestplate]
+item	iceandfire:deathworm_red_helmet	Red Death Worm Chitin Helmet	durability 165, armor +3 head, armor_toughness +1.5 head, epicfight:stamina -0.75 head, epicfight_poise:poise +12 head	recipe crafting_shaped×1 [iceandfire:deathworm_red_helmet]
+item	iceandfire:deathworm_red_leggings	Red Death Worm Chitin Leggings	durability 225, armor +5 legs, armor_toughness +1.5 legs, epicfight:stamina -1.5 legs, epicfight_poise:poise +20 legs	recipe crafting_shaped×1 [iceandfire:deathworm_red_leggings]
+item	iceandfire:deathworm_tounge	Death Worm Tongue		loot iceandfire:entities/deathworm_red, iceandfire:entities/deathworm_red_giant, iceandfire:entities/deathworm_tan (+3)	3: iceandfire:deathworm_gauntlet_red, iceandfire:deathworm_gauntlet_white (+1)
+item	iceandfire:deathworm_white_boots	White Death Worm Chitin Boots	durability 165, armor +2 feet, armor_toughness +1.5 feet, epicfight_poise:poise +8 feet	recipe crafting_shaped×1 [iceandfire:deathworm_white_boots]
+item	iceandfire:deathworm_white_chestplate	White Death Worm Chitin Chestplate	durability 240, armor +7 chest, armor_toughness +1.5 chest, epicfight:stamina -1.5 chest, epicfight_poise:poise +28 chest	recipe crafting_shaped×1 [iceandfire:deathworm_white_chestplate]
+item	iceandfire:deathworm_white_helmet	White Death Worm Chitin Helmet	durability 165, armor +3 head, armor_toughness +1.5 head, epicfight:stamina -0.75 head, epicfight_poise:poise +12 head	recipe crafting_shaped×1 [iceandfire:deathworm_white_helmet]
+item	iceandfire:deathworm_white_leggings	White Death Worm Chitin Leggings	durability 225, armor +5 legs, armor_toughness +1.5 legs, epicfight:stamina -1.5 legs, epicfight_poise:poise +20 legs	recipe crafting_shaped×1 [iceandfire:deathworm_white_leggings]
+item	iceandfire:deathworm_yellow_boots	Tan Death Worm Chitin Boots	durability 195, armor +2 feet, armor_toughness +1.5 feet, epicfight_poise:poise +8 feet	recipe crafting_shaped×1 [iceandfire:deathworm_yellow_boots]
+item	iceandfire:deathworm_yellow_chestplate	Tan Death Worm Chitin Chestplate	durability 240, armor +7 chest, armor_toughness +1.5 chest, epicfight:stamina -1.5 chest, epicfight_poise:poise +28 chest	recipe crafting_shaped×1 [iceandfire:deathworm_yellow_chestplate]
+item	iceandfire:deathworm_yellow_helmet	Tan Death Worm Chitin Helmet	durability 165, armor +3 head, armor_toughness +1.5 head, epicfight:stamina -0.75 head, epicfight_poise:poise +12 head	recipe crafting_shaped×1 [iceandfire:deathworm_yellow_helmet]
+item	iceandfire:deathworm_yellow_leggings	Tan Death Worm Chitin Leggings	durability 225, armor +5 legs, armor_toughness +1.5 legs, epicfight:stamina -1.5 legs, epicfight_poise:poise +20 legs	recipe crafting_shaped×1 [iceandfire:deathworm_yellow_leggings]
+item	iceandfire:deepslate_silver_ore	Deepslate Silver Ore			18: alchemistry:dissolver/ores/silver, alltheores:crafting/hammer/silver/dust_from_ore (+16)
+item	iceandfire:diamond_hippogryph_armor	Diamond Hippogryph Armor		recipe crafting_shaped×1 [iceandfire:diamond_hippogryph_armor]	1: iceandfire:netherite_hippogryph_armor
+item	iceandfire:dragon_bone_block	Block of Dragon Bones		recipe crafting_shaped×1 [iceandfire:dragon_bone_block]; mined iceandfire:dragon_bone_block	1: iceandfire:dragonbone
+item	iceandfire:dragon_bone_wall	Dragon Bone Wall		recipe crafting_shaped×1 [iceandfire:dragon_bone_wall]; mined iceandfire:dragon_bone_wall
+item	iceandfire:dragon_debug_stick	Dragon Debug Stick
+item	iceandfire:dragon_flute	Dragon Bone Flute		recipe crafting_shaped×1 [iceandfire:dragon_flute]; loot iceandfire:chest/mausoleum_chest	1: iceandfire:siren_flute
+item	iceandfire:dragon_horn	Dragon Horn		recipe crafting_shaped×1 [iceandfire:dragon_horn]
+item	iceandfire:dragon_ice	Dragon Ice		recipe crafting_shapeless×1 [iceandfire:dragon_ice]; mined iceandfire:dragon_ice	2: iceandfire:dragon_ice_spikes, iceandfire:packed_ice
+item	iceandfire:dragon_ice_spikes	Dragon Ice Spikes		recipe crafting_shaped×1 [iceandfire:dragon_ice_spikes]; mined iceandfire:dragon_ice_spikes
+item	iceandfire:dragon_meal	Dragon Meal		recipe crafting_shaped×1 [iceandfire:dragon_meal]	1: iceandfire:sickly_dragonmeal
+item	iceandfire:dragon_seeker	Dragon Seeker	durability 128	recipe crafting_shaped×1 [iceandfire:dragonseeker]	1: iceandfire:epic_dragon_seeker
+item	iceandfire:dragon_skull_fire	Dragon Skull			1: iceandfire:banners/banner_pattern_fire_head
+item	iceandfire:dragon_skull_ice	Dragon Skull			1: iceandfire:banners/banner_pattern_ice_head
+item	iceandfire:dragon_skull_lightning	Dragon Skull			1: iceandfire:banners/banner_pattern_lightning_head
+item	iceandfire:dragon_stick	Dragon Command Staff		recipe crafting_shaped×1 [iceandfire:dragon_stick]
+item	iceandfire:dragonarmor_copper_body	Copper Dragon Armor		recipe crafting_shaped×1 [iceandfire:dragonarmor_copper_body]
+item	iceandfire:dragonarmor_copper_head	Copper Dragon Armor		recipe crafting_shaped×1 [iceandfire:dragonarmor_copper_head]
+item	iceandfire:dragonarmor_copper_neck	Copper Dragon Armor		recipe crafting_shaped×1 [iceandfire:dragonarmor_copper_neck]
+item	iceandfire:dragonarmor_copper_tail	Copper Dragon Armor		recipe crafting_shaped×1 [iceandfire:dragonarmor_copper_tail]
+item	iceandfire:dragonarmor_diamond_body	Diamond Dragon Armor		recipe crafting_shaped×1 [iceandfire:dragonarmor_diamond_body]	1: iceandfire:dragonarmor_netherite_body
+item	iceandfire:dragonarmor_diamond_head	Diamond Dragon Armor		recipe crafting_shaped×1 [iceandfire:dragonarmor_diamond_head]	1: iceandfire:dragonarmor_netherite_head
+item	iceandfire:dragonarmor_diamond_neck	Diamond Dragon Armor		recipe crafting_shaped×1 [iceandfire:dragonarmor_diamond_neck]	1: iceandfire:dragonarmor_netherite_neck
+item	iceandfire:dragonarmor_diamond_tail	Diamond Dragon Armor		recipe crafting_shaped×1 [iceandfire:dragonarmor_diamond_tail]	1: iceandfire:dragonarmor_netherite_tail
+item	iceandfire:dragonarmor_dragon_steel_fire_body	Fire Dragon Steel Dragon Armor		recipe crafting_shaped×1 [iceandfire:dragonarmor_dragon_steel_fire_body]
+item	iceandfire:dragonarmor_dragon_steel_fire_head	Fire Dragon Steel Dragon Armor		recipe crafting_shaped×1 [iceandfire:dragonarmor_dragon_steel_fire_head]
+item	iceandfire:dragonarmor_dragon_steel_fire_neck	Fire Dragon Steel Dragon Armor		recipe crafting_shaped×1 [iceandfire:dragonarmor_dragon_steel_fire_neck]
+item	iceandfire:dragonarmor_dragon_steel_fire_tail	Fire Dragon Steel Dragon Armor		recipe crafting_shaped×1 [iceandfire:dragonarmor_dragon_steel_fire_tail]
+item	iceandfire:dragonarmor_dragon_steel_ice_body	Ice Dragon Steel Dragon Armor		recipe crafting_shaped×1 [iceandfire:dragonarmor_dragon_steel_ice_body]
+item	iceandfire:dragonarmor_dragon_steel_ice_head	Ice Dragon Steel Dragon Armor		recipe crafting_shaped×1 [iceandfire:dragonarmor_dragon_steel_ice_head]
+item	iceandfire:dragonarmor_dragon_steel_ice_neck	Ice Dragon Steel Dragon Armor		recipe crafting_shaped×1 [iceandfire:dragonarmor_dragon_steel_ice_neck]
+item	iceandfire:dragonarmor_dragon_steel_ice_tail	Ice Dragon Steel Dragon Armor		recipe crafting_shaped×1 [iceandfire:dragonarmor_dragon_steel_ice_tail]
+item	iceandfire:dragonarmor_dragon_steel_lightning_body	Lightning Dragon Steel Dragon Armor		recipe crafting_shaped×1 [iceandfire:dragonarmor_dragon_steel_lightning_body]
+item	iceandfire:dragonarmor_dragon_steel_lightning_head	Lightning Dragon Steel Dragon Armor		recipe crafting_shaped×1 [iceandfire:dragonarmor_dragon_steel_lightning_head]
+item	iceandfire:dragonarmor_dragon_steel_lightning_neck	Lightning Dragon Steel Dragon Armor		recipe crafting_shaped×1 [iceandfire:dragonarmor_dragon_steel_lightning_neck]
+item	iceandfire:dragonarmor_dragon_steel_lightning_tail	Lightning Dragon Steel Dragon Armor		recipe crafting_shaped×1 [iceandfire:dragonarmor_dragon_steel_lightning_tail]
+item	iceandfire:dragonarmor_gold_body	Gold Dragon Armor		recipe crafting_shaped×1 [iceandfire:dragonarmor_gold_body]
+item	iceandfire:dragonarmor_gold_head	Gold Dragon Armor		recipe crafting_shaped×1 [iceandfire:dragonarmor_gold_head]
+item	iceandfire:dragonarmor_gold_neck	Gold Dragon Armor		recipe crafting_shaped×1 [iceandfire:dragonarmor_gold_neck]
+item	iceandfire:dragonarmor_gold_tail	Gold Dragon Armor		recipe crafting_shaped×1 [iceandfire:dragonarmor_gold_tail]
+item	iceandfire:dragonarmor_iron_body	Iron Dragon Armor		recipe crafting_shaped×1 [iceandfire:dragonarmor_iron_body]; loot iceandfire:chest/mausoleum_chest
+item	iceandfire:dragonarmor_iron_head	Iron Dragon Armor		recipe crafting_shaped×1 [iceandfire:dragonarmor_iron_head]; loot iceandfire:chest/mausoleum_chest
+item	iceandfire:dragonarmor_iron_neck	Iron Dragon Armor		recipe crafting_shaped×1 [iceandfire:dragonarmor_iron_neck]; loot iceandfire:chest/mausoleum_chest
+item	iceandfire:dragonarmor_iron_tail	Iron Dragon Armor		recipe crafting_shaped×1 [iceandfire:dragonarmor_iron_tail]; loot iceandfire:chest/mausoleum_chest
+item	iceandfire:dragonarmor_netherite_body	Netherite Dragon Armor		recipe smithing_transform×1 [iceandfire:dragonarmor_netherite_body]
+item	iceandfire:dragonarmor_netherite_head	Netherite Dragon Armor		recipe smithing_transform×1 [iceandfire:dragonarmor_netherite_head]
+item	iceandfire:dragonarmor_netherite_neck	Netherite Dragon Armor		recipe smithing_transform×1 [iceandfire:dragonarmor_netherite_neck]
+item	iceandfire:dragonarmor_netherite_tail	Netherite Dragon Armor		recipe smithing_transform×1 [iceandfire:dragonarmor_netherite_tail]
+item	iceandfire:dragonarmor_silver_body	Silver Dragon Armor		recipe crafting_shaped×1 [iceandfire:dragonarmor_silver_body]
+item	iceandfire:dragonarmor_silver_head	Silver Dragon Armor		recipe crafting_shaped×1 [iceandfire:dragonarmor_silver_head]
+item	iceandfire:dragonarmor_silver_neck	Silver Dragon Armor		recipe crafting_shaped×1 [iceandfire:dragonarmor_silver_neck]
+item	iceandfire:dragonarmor_silver_tail	Silver Dragon Armor		recipe crafting_shaped×1 [iceandfire:dragonarmor_silver_tail]
+item	iceandfire:dragonbone	Dragon Bone		recipe crafting_shapeless×1 [iceandfire:dragonbone]; loot iceandfire:chest/mausoleum_chest, iceandfire:chest/village_scribe, iceandfire:entities/dragon/fire_dragon_skeleton (+2)	32: apotheosis:gateways/tiered/frontier, destiny:gun/bad_juju (+30)
+item	iceandfire:dragonbone_arrow	Dragon Bone Arrow		recipe crafting_shapeless×1 [iceandfire:dragonbone_arrow]; loot dungeons_arise:chests/abandoned_temple/abandoned_temple_map, dungeons_arise:chests/abandoned_temple/abandoned_temple_top, dungeons_arise:chests/mushroom_house/mushroom_house_treasure (+3)
+item	iceandfire:dragonbone_axe	Dragon Bone Axe	durability 1660, attack_damage +9 mainhand, attack_speed -3 mainhand, epicfight:stamina -3 mainhand, epicfight_poise:poise_damage +200 mainhand, epicfight_poise:stance_damage +10 mainhand	recipe crafting_shaped×1 [iceandfire:dragonbone_axe]
+item	iceandfire:dragonbone_bow	Dragon Bone Bow	durability 584	recipe crafting_shaped×1 [iceandfire:dragonbone_bow]
+item	iceandfire:dragonbone_hoe	Dragon Bone Hoe	durability 1660, attack_damage +0 mainhand, attack_speed +0 mainhand, epicfight_poise:poise_damage +50 mainhand, epicfight_poise:stance_damage +4 mainhand	recipe crafting_shaped×1 [iceandfire:dragonbone_hoe]
+item	iceandfire:dragonbone_pickaxe	Dragon Bone Pickaxe	durability 1660, attack_damage +5 mainhand, attack_speed -2.8 mainhand, epicfight:stamina -1.5 mainhand, epicfight_poise:poise_damage +150 mainhand, epicfight_poise:stance_damage +8 mainhand	recipe crafting_shaped×1 [iceandfire:dragonbone_pickaxe]
+item	iceandfire:dragonbone_shovel	Dragon Bone Shovel	durability 1660, attack_damage +5.5 mainhand, attack_speed -2.8 mainhand, epicfight:stamina -1.5 mainhand, epicfight_poise:poise_damage +150 mainhand, epicfight_poise:stance_damage +8 mainhand	recipe crafting_shaped×1 [iceandfire:dragonbone_shovel]
+item	iceandfire:dragonbone_sword	Dragon Bone Sword	durability 1660, attack_damage +7 mainhand, attack_speed -2.4 mainhand, epicfight_poise:poise_damage +110 mainhand, epicfight_poise:stance_damage +6 mainhand	recipe crafting_shaped×1 [iceandfire:dragonbone_sword]	4: iceandfire:dragonbone_sword_fire, iceandfire:dragonbone_sword_ice (+2)
+item	iceandfire:dragonbone_sword_fire	Flamed Dragon Bone Sword	durability 2000, attack_damage +8.5 mainhand, attack_speed -2.4 mainhand, epicfight_poise:poise_damage +110 mainhand, epicfight_poise:stance_damage +6 mainhand	recipe crafting_shapeless×1 [iceandfire:dragonbone_sword_fire]
+item	iceandfire:dragonbone_sword_ice	Iced Dragon Bone Sword	durability 2000, attack_damage +8.5 mainhand, attack_speed -2.4 mainhand, epicfight_poise:poise_damage +110 mainhand, epicfight_poise:stance_damage +6 mainhand	recipe crafting_shapeless×1 [iceandfire:dragonbone_sword_ice]
+item	iceandfire:dragonbone_sword_lightning	Lightning Dragon Bone Sword	durability 2000, attack_damage +8.5 mainhand, attack_speed -2.4 mainhand, epicfight_poise:poise_damage +110 mainhand, epicfight_poise:stance_damage +6 mainhand	recipe crafting_shapeless×1 [iceandfire:dragonbone_sword_lightning]
+item	iceandfire:dragonegg_amethyst	Dragon Egg
+item	iceandfire:dragonegg_black	Dragon Egg
+item	iceandfire:dragonegg_blue	Dragon Egg		loot iceandfire:entities/dragon/ice_dragon_female
+item	iceandfire:dragonegg_bronze	Dragon Egg
+item	iceandfire:dragonegg_copper	Dragon Egg
+item	iceandfire:dragonegg_electric	Dragon Egg		loot iceandfire:entities/dragon/lightning_dragon_female
+item	iceandfire:dragonegg_gray	Dragon Egg
+item	iceandfire:dragonegg_green	Dragon Egg
+item	iceandfire:dragonegg_red	Dragon Egg		loot iceandfire:entities/dragon/fire_dragon_female
+item	iceandfire:dragonegg_sapphire	Dragon Egg
+item	iceandfire:dragonegg_silver	Dragon Egg
+item	iceandfire:dragonegg_white	Dragon Egg
+item	iceandfire:dragonforge_fire_brick	Dragonforge Fire Brick		recipe crafting_shaped×1 [iceandfire:dragonforge_fire_brick]; mined iceandfire:dragonforge_fire_brick	2: iceandfire:dragonforge_fire_core_disabled, iceandfire:dragonforge_fire_input
+item	iceandfire:dragonforge_fire_core	Dragonforge Fire Core
+item	iceandfire:dragonforge_fire_core_disabled	Dragonforge Fire Core		recipe crafting_shaped×1 [iceandfire:dragonforge_fire_core_disabled]; mined iceandfire:dragonforge_fire_core, iceandfire:dragonforge_fire_core_disabled
+item	iceandfire:dragonforge_fire_input	Dragonforge Fire Aperture		recipe crafting_shaped×1 [iceandfire:dragonforge_fire_input]; mined iceandfire:dragonforge_fire_input
+item	iceandfire:dragonforge_ice_brick	Dragonforge Ice Brick		recipe crafting_shaped×1 [iceandfire:dragonforge_ice_brick]; mined iceandfire:dragonforge_ice_brick	2: iceandfire:dragonforge_ice_core_disabled, iceandfire:dragonforge_ice_input
+item	iceandfire:dragonforge_ice_core	Dragonforge Ice Core
+item	iceandfire:dragonforge_ice_core_disabled	Dragonforge Ice Core		recipe crafting_shaped×1 [iceandfire:dragonforge_ice_core_disabled]; mined iceandfire:dragonforge_ice_core, iceandfire:dragonforge_ice_core_disabled
+item	iceandfire:dragonforge_ice_input	Dragonforge Ice Aperture		recipe crafting_shaped×1 [iceandfire:dragonforge_ice_input]; mined iceandfire:dragonforge_ice_input
+item	iceandfire:dragonforge_lightning_brick	Dragonforge Lightning Brick		recipe crafting_shaped×1 [iceandfire:dragonforge_lightning_brick]; mined iceandfire:dragonforge_lightning_brick	2: iceandfire:dragonforge_lightning_core_disabled, iceandfire:dragonforge_lightning_input
+item	iceandfire:dragonforge_lightning_core	Dragonforge Lightning Core
+item	iceandfire:dragonforge_lightning_core_disabled	Dragonforge Lightning Core		recipe crafting_shaped×1 [iceandfire:dragonforge_lightning_core_disabled]; mined iceandfire:dragonforge_lightning_core, iceandfire:dragonforge_lightning_core_disabled
+item	iceandfire:dragonforge_lightning_input	Dragonforge Lightning Aperture		recipe crafting_shaped×1 [iceandfire:dragonforge_lightning_input]; mined iceandfire:dragonforge_lightning_input
+item	iceandfire:dragonscale_amethyst	Block of Dragon Scales		recipe crafting_shaped×1 [iceandfire:dragonscales_amythest_to_dragonscale_amythest]; mined iceandfire:dragonscale_amythest	1: iceandfire:dragonscale_amythest_to_dragonscales_amythest
+item	iceandfire:dragonscale_black	Block of Dragon Scales		recipe crafting_shaped×1 [iceandfire:dragonscales_black_to_dragonscale_black]; mined iceandfire:dragonscale_black	1: iceandfire:dragonscale_black_to_dragonscales_black
+item	iceandfire:dragonscale_blue	Block of Dragon Scales		recipe crafting_shaped×1 [iceandfire:dragonscales_blue_to_dragonscale_blue]; mined iceandfire:dragonscale_blue	1: iceandfire:dragonscale_blue_to_dragonscales_blue
+item	iceandfire:dragonscale_bronze	Block of Dragon Scales		recipe crafting_shaped×1 [iceandfire:dragonscales_bronze_to_dragonscale_bronze]; mined iceandfire:dragonscale_bronze	1: iceandfire:dragonscale_bronze_to_dragonscales_bronze
+item	iceandfire:dragonscale_copper	Block of Dragon Scales		recipe crafting_shaped×1 [iceandfire:dragonscales_copper_to_dragonscale_copper]; mined iceandfire:dragonscale_copper	1: iceandfire:dragonscale_copper_to_dragonscales_copper
+item	iceandfire:dragonscale_electric	Block of Dragon Scales		recipe crafting_shaped×1 [iceandfire:dragonscales_electric_to_dragonscale_electric]; mined iceandfire:dragonscale_electric	1: iceandfire:dragonscale_electric_to_dragonscales_electric
+item	iceandfire:dragonscale_gray	Block of Dragon Scales		recipe crafting_shaped×1 [iceandfire:dragonscales_gray_to_dragonscale_gray]; mined iceandfire:dragonscale_gray	1: iceandfire:dragonscale_gray_to_dragonscales_gray
+item	iceandfire:dragonscale_green	Block of Dragon Scales		recipe crafting_shaped×1 [iceandfire:dragonscales_green_to_dragonscale_green]; mined iceandfire:dragonscale_green	1: iceandfire:dragonscale_green_to_dragonscales_green
+item	iceandfire:dragonscale_red	Block of Dragon Scales		recipe crafting_shaped×1 [iceandfire:dragonscales_red_to_dragonscale_red]; mined iceandfire:dragonscale_red	1: iceandfire:dragonscale_red_to_dragonscales_red
+item	iceandfire:dragonscale_sapphire	Block of Dragon Scales		recipe crafting_shaped×1 [iceandfire:dragonscales_sapphire_to_dragonscale_sapphire]; mined iceandfire:dragonscale_sapphire	1: iceandfire:dragonscale_sapphire_to_dragonscales_sapphire
+item	iceandfire:dragonscale_silver	Block of Dragon Scales		recipe crafting_shaped×1 [iceandfire:dragonscales_silver_to_dragonscale_silver]; mined iceandfire:dragonscale_silver	1: iceandfire:dragonscale_silver_to_dragonscales_silver
+item	iceandfire:dragonscale_white	Block of Dragon Scales		recipe crafting_shaped×1 [iceandfire:dragonscales_white_to_dragonscale_white]; mined iceandfire:dragonscale_white	1: iceandfire:dragonscale_white_to_dragonscales_white
+item	iceandfire:dragonscales_amethyst	Dragon Scales		recipe crafting_shapeless×1 [iceandfire:dragonscale_amythest_to_dragonscales_amythest]	5: iceandfire:armor_amythest_boots, iceandfire:armor_amythest_chestplate (+3)
+item	iceandfire:dragonscales_black	Dragon Scales		recipe crafting_shapeless×1 [iceandfire:dragonscale_black_to_dragonscales_black]	5: iceandfire:armor_black_boots, iceandfire:armor_black_chestplate (+3)
+item	iceandfire:dragonscales_blue	Dragon Scales		recipe crafting_shapeless×1 [iceandfire:dragonscale_blue_to_dragonscales_blue]; loot iceandfire:entities/dragon/ice_dragon_female, iceandfire:entities/dragon/ice_dragon_male	5: iceandfire:armor_blue_boots, iceandfire:armor_blue_chestplate (+3)
+item	iceandfire:dragonscales_bronze	Dragon Scales		recipe crafting_shapeless×1 [iceandfire:dragonscale_bronze_to_dragonscales_bronze]	5: iceandfire:armor_bronze_boots, iceandfire:armor_bronze_chestplate (+3)
+item	iceandfire:dragonscales_copper	Dragon Scales		recipe crafting_shapeless×1 [iceandfire:dragonscale_copper_to_dragonscales_copper]	5: iceandfire:armor_copper_boots, iceandfire:armor_copper_chestplate (+3)
+item	iceandfire:dragonscales_electric	Dragon Scales		recipe crafting_shapeless×1 [iceandfire:dragonscale_electric_to_dragonscales_electric]; loot iceandfire:entities/dragon/lightning_dragon_female, iceandfire:entities/dragon/lightning_dragon_male	5: iceandfire:armor_electric_boots, iceandfire:armor_electric_chestplate (+3)
+item	iceandfire:dragonscales_gray	Dragon Scales		recipe crafting_shapeless×1 [iceandfire:dragonscale_gray_to_dragonscales_gray]	5: iceandfire:armor_gray_boots, iceandfire:armor_gray_chestplate (+3)
+item	iceandfire:dragonscales_green	Dragon Scales		recipe crafting_shapeless×1 [iceandfire:dragonscale_green_to_dragonscales_green]	5: iceandfire:armor_green_boots, iceandfire:armor_green_chestplate (+3)
+item	iceandfire:dragonscales_red	Dragon Scales		recipe crafting_shapeless×1 [iceandfire:dragonscale_red_to_dragonscales_red]; loot iceandfire:entities/dragon/fire_dragon_female, iceandfire:entities/dragon/fire_dragon_male	5: iceandfire:armor_red_boots, iceandfire:armor_red_chestplate (+3)
+item	iceandfire:dragonscales_sapphire	Dragon Scales		recipe crafting_shapeless×1 [iceandfire:dragonscale_sapphire_to_dragonscales_sapphire]	5: iceandfire:armor_sapphire_boots, iceandfire:armor_sapphire_chestplate (+3)
+item	iceandfire:dragonscales_silver	Dragon Scales		recipe crafting_shapeless×1 [iceandfire:dragonscale_silver_to_dragonscales_silver]	5: iceandfire:armor_silver_boots, iceandfire:armor_silver_chestplate (+3)
+item	iceandfire:dragonscales_white	Dragon Scales		recipe crafting_shapeless×1 [iceandfire:dragonscale_white_to_dragonscales_white]	5: iceandfire:armor_white_boots, iceandfire:armor_white_chestplate (+3)
+item	iceandfire:dragonsteel_fire_axe	Fire Dragonsteel Axe	durability 8000, attack_damage +29 mainhand, attack_speed -3 mainhand, epicfight:stamina -3 mainhand, epicfight_poise:poise_damage +200 mainhand, epicfight_poise:stance_damage +10 mainhand	recipe crafting_shaped×1 [iceandfire:dragonsteel_fire_axe]
+item	iceandfire:dragonsteel_fire_block	Block of Fire Dragonsteel		recipe crafting_shaped×1 [iceandfire:dragonsteel_fire_ingot_to_dragonsteel_fire_block]; mined iceandfire:dragonsteel_fire_block	5: iceandfire:dragonarmor_dragon_steel_fire_body, iceandfire:dragonarmor_dragon_steel_fire_head (+3)
+item	iceandfire:dragonsteel_fire_boots	Fire Dragonsteel Boots	durability 2080, armor +6 feet, armor_toughness +6 feet, knockback_resistance +0.1 feet, epicfight:stamina -2.25 feet, epicfight_poise:poise +15 feet, integrated_superheroes:ability_damage +45% feet	recipe crafting_shaped×1 [iceandfire:dragonsteel_fire_boots]
+item	iceandfire:dragonsteel_fire_chestplate	Fire Dragonsteel Chestplate	durability 2560, armor +12 chest, armor_toughness +6 chest, knockback_resistance +0.1 chest, epicfight:stamina -3.75 chest, epicfight_poise:poise +40 chest, integrated_superheroes:ability_damage +30% chest	recipe crafting_shaped×1 [iceandfire:dragonsteel_fire_chestplate]
+item	iceandfire:dragonsteel_fire_helmet	Fire Dragonsteel Helmet	durability 1760, armor +7 head, armor_toughness +6 head, knockback_resistance +0.1 head, epicfight:stamina -2.25 head, epicfight_poise:poise +15 head, integrated_superheroes:ability_damage +50% head	recipe crafting_shaped×1 [iceandfire:dragonsteel_fire_helmet]
+item	iceandfire:dragonsteel_fire_hoe	Fire Dragonsteel Hoe	durability 8000, attack_damage +20 mainhand, attack_speed +0 mainhand, epicfight_poise:poise_damage +50 mainhand, epicfight_poise:stance_damage +4 mainhand	recipe crafting_shaped×1 [iceandfire:dragonsteel_fire_hoe]
+item	iceandfire:dragonsteel_fire_ingot	Fire Dragonsteel Ingot		recipe crafting_shapeless×1, iceandfire:dragonforge×1, modulargolems:golem_part_blasting×1, modulargolems:golem_part_smelting×1 [iceandfire:dragonforge/dragonsteel_fire_ingot (+3)]	46: advanced_ae:eaelargeappupgrade, advanced_ae:smallappupgrade (+44)
+item	iceandfire:dragonsteel_fire_leggings	Fire Dragonsteel Leggings	durability 2400, armor +9 legs, armor_toughness +6 legs, knockback_resistance +0.1 legs, epicfight:stamina -3.75 legs, epicfight_poise:poise +30 legs, integrated_superheroes:ability_damage +28% legs	recipe crafting_shaped×1 [iceandfire:dragonsteel_fire_leggings]
+item	iceandfire:dragonsteel_fire_pickaxe	Fire Dragonsteel Pickaxe	durability 8000, attack_damage +25 mainhand, attack_speed -2.8 mainhand, epicfight:stamina -1.5 mainhand, epicfight_poise:poise_damage +150 mainhand, epicfight_poise:stance_damage +8 mainhand	recipe crafting_shaped×1 [iceandfire:dragonsteel_fire_pickaxe]
+item	iceandfire:dragonsteel_fire_shovel	Fire Dragonsteel Shovel	durability 8000, attack_damage +25.5 mainhand, attack_speed -3 mainhand, epicfight:stamina -3 mainhand, epicfight_poise:poise_damage +200 mainhand, epicfight_poise:stance_damage +10 mainhand	recipe crafting_shaped×1 [iceandfire:dragonsteel_fire_shovel]
+item	iceandfire:dragonsteel_fire_sword	Fire Dragonsteel Sword	durability 8000, attack_damage +27 mainhand, attack_speed -2.4 mainhand, epicfight_poise:poise_damage +110 mainhand, epicfight_poise:stance_damage +6 mainhand	recipe crafting_shaped×1 [iceandfire:dragonsteel_fire_sword]
+item	iceandfire:dragonsteel_ice_axe	Ice Dragonsteel Axe	durability 8000, attack_damage +29 mainhand, attack_speed -3 mainhand, epicfight:stamina -3 mainhand, epicfight_poise:poise_damage +200 mainhand, epicfight_poise:stance_damage +10 mainhand	recipe crafting_shaped×1 [iceandfire:dragonsteel_ice_axe]
+item	iceandfire:dragonsteel_ice_block	Block of Ice Dragonsteel		recipe crafting_shaped×1 [iceandfire:dragonsteel_ice_ingot_to_dragonsteel_ice_block]; mined iceandfire:dragonsteel_ice_block	5: iceandfire:dragonarmor_dragon_steel_ice_body, iceandfire:dragonarmor_dragon_steel_ice_head (+3)
+item	iceandfire:dragonsteel_ice_boots	Ice Dragonsteel Boots	durability 2080, armor +6 feet, armor_toughness +6 feet, knockback_resistance +0.1 feet, epicfight:stamina -2.25 feet, epicfight_poise:poise +15 feet, integrated_superheroes:ability_damage +45% feet	recipe crafting_shaped×1 [iceandfire:dragonsteel_ice_boots]
+item	iceandfire:dragonsteel_ice_chestplate	Ice Dragonsteel Chestplate	durability 2560, armor +12 chest, armor_toughness +6 chest, knockback_resistance +0.1 chest, epicfight:stamina -3.75 chest, epicfight_poise:poise +40 chest, integrated_superheroes:ability_damage +30% chest	recipe crafting_shaped×1 [iceandfire:dragonsteel_ice_chestplate]
+item	iceandfire:dragonsteel_ice_helmet	Ice Dragonsteel Helmet	durability 1760, armor +7 head, armor_toughness +6 head, knockback_resistance +0.1 head, epicfight:stamina -2.25 head, epicfight_poise:poise +15 head, integrated_superheroes:ability_damage +50% head	recipe crafting_shaped×1 [iceandfire:dragonsteel_ice_helmet]
+item	iceandfire:dragonsteel_ice_hoe	Ice Dragonsteel Hoe	durability 8000, attack_damage +20 mainhand, attack_speed +0 mainhand, epicfight_poise:poise_damage +50 mainhand, epicfight_poise:stance_damage +4 mainhand	recipe crafting_shaped×1 [iceandfire:dragonsteel_ice_hoe]
+item	iceandfire:dragonsteel_ice_ingot	Ice Dragonsteel Ingot		recipe crafting_shapeless×1, iceandfire:dragonforge×1, modulargolems:golem_part_blasting×1, modulargolems:golem_part_smelting×1 [iceandfire:dragonforge/dragonsteel_ice_ingot (+3)]	42: advanced_ae:eaelargeappupgrade, advanced_ae:smallappupgrade (+40)
+item	iceandfire:dragonsteel_ice_leggings	Ice Dragonsteel Leggings	durability 2400, armor +9 legs, armor_toughness +6 legs, knockback_resistance +0.1 legs, epicfight:stamina -3.75 legs, epicfight_poise:poise +30 legs, integrated_superheroes:ability_damage +28% legs	recipe crafting_shaped×1 [iceandfire:dragonsteel_ice_leggings]
+item	iceandfire:dragonsteel_ice_pickaxe	Ice Dragonsteel Pickaxe	durability 8000, attack_damage +25 mainhand, attack_speed -2.8 mainhand, epicfight:stamina -1.5 mainhand, epicfight_poise:poise_damage +150 mainhand, epicfight_poise:stance_damage +8 mainhand	recipe crafting_shaped×1 [iceandfire:dragonsteel_ice_pickaxe]
+item	iceandfire:dragonsteel_ice_shovel	Ice Dragonsteel Shovel	durability 8000, attack_damage +25.5 mainhand, attack_speed -3 mainhand, epicfight:stamina -3 mainhand, epicfight_poise:poise_damage +200 mainhand, epicfight_poise:stance_damage +10 mainhand	recipe crafting_shaped×1 [iceandfire:dragonsteel_ice_shovel]
+item	iceandfire:dragonsteel_ice_sword	Ice Dragonsteel Sword	durability 8000, attack_damage +27 mainhand, attack_speed -2.4 mainhand, epicfight_poise:poise_damage +110 mainhand, epicfight_poise:stance_damage +6 mainhand	recipe crafting_shaped×1 [iceandfire:dragonsteel_ice_sword]
+item	iceandfire:dragonsteel_lightning_axe	Lightning Dragonsteel Axe	durability 8000, attack_damage +29 mainhand, attack_speed -3 mainhand, epicfight:stamina -3 mainhand, epicfight_poise:poise_damage +200 mainhand, epicfight_poise:stance_damage +10 mainhand	recipe crafting_shaped×1 [iceandfire:dragonsteel_lightning_axe]
+item	iceandfire:dragonsteel_lightning_block	Block of Lightning Dragonsteel		recipe crafting_shaped×1 [iceandfire:dragonsteel_lightning_ingot_to_dragonsteel_lightning_block]; mined iceandfire:dragonsteel_lightning_block	5: iceandfire:dragonarmor_dragon_steel_lightning_body, iceandfire:dragonarmor_dragon_steel_lightning_head (+3)
+item	iceandfire:dragonsteel_lightning_boots	Lightning Dragonsteel Boots	durability 2080, armor +6 feet, armor_toughness +6 feet, knockback_resistance +0.1 feet, epicfight:stamina -2.25 feet, epicfight_poise:poise +15 feet, integrated_superheroes:ability_damage +45% feet	recipe crafting_shaped×1 [iceandfire:dragonsteel_lightning_boots]
+item	iceandfire:dragonsteel_lightning_chestplate	Lightning Dragonsteel Chestplate	durability 2560, armor +12 chest, armor_toughness +6 chest, knockback_resistance +0.1 chest, epicfight:stamina -3.75 chest, epicfight_poise:poise +40 chest, integrated_superheroes:ability_damage +30% chest	recipe crafting_shaped×1 [iceandfire:dragonsteel_lightning_chestplate]
+item	iceandfire:dragonsteel_lightning_helmet	Lightning Dragonsteel Helmet	durability 1760, armor +7 head, armor_toughness +6 head, knockback_resistance +0.1 head, epicfight:stamina -2.25 head, epicfight_poise:poise +15 head, integrated_superheroes:ability_damage +50% head	recipe crafting_shaped×1 [iceandfire:dragonsteel_lightning_helmet]
+item	iceandfire:dragonsteel_lightning_hoe	Lightning Dragonsteel Hoe	durability 8000, attack_damage +20 mainhand, attack_speed +0 mainhand, epicfight_poise:poise_damage +50 mainhand, epicfight_poise:stance_damage +4 mainhand	recipe crafting_shaped×1 [iceandfire:dragonsteel_lightning_hoe]
+item	iceandfire:dragonsteel_lightning_ingot	Lightning Dragonsteel Ingot		recipe crafting_shapeless×1, iceandfire:dragonforge×1, modulargolems:golem_part_blasting×1, modulargolems:golem_part_smelting×1 [iceandfire:dragonforge/dragonsteel_lightning_ingot (+3)]	45: advanced_ae:eaelargeappupgrade, advanced_ae:smallappupgrade (+43)
+item	iceandfire:dragonsteel_lightning_leggings	Lightning Dragonsteel Leggings	durability 2400, armor +9 legs, armor_toughness +6 legs, knockback_resistance +0.1 legs, epicfight:stamina -3.75 legs, epicfight_poise:poise +30 legs, integrated_superheroes:ability_damage +28% legs	recipe crafting_shaped×1 [iceandfire:dragonsteel_lightning_leggings]
+item	iceandfire:dragonsteel_lightning_pickaxe	Lightning Dragonsteel Pickaxe	durability 8000, attack_damage +25 mainhand, attack_speed -2.8 mainhand, epicfight:stamina -1.5 mainhand, epicfight_poise:poise_damage +150 mainhand, epicfight_poise:stance_damage +8 mainhand	recipe crafting_shaped×1 [iceandfire:dragonsteel_lightning_pickaxe]
+item	iceandfire:dragonsteel_lightning_shovel	Lightning Dragonsteel Shovel	durability 8000, attack_damage +25.5 mainhand, attack_speed -3 mainhand, epicfight:stamina -3 mainhand, epicfight_poise:poise_damage +200 mainhand, epicfight_poise:stance_damage +10 mainhand	recipe crafting_shaped×1 [iceandfire:dragonsteel_lightning_shovel]
+item	iceandfire:dragonsteel_lightning_sword	Lightning Dragonsteel Sword	durability 8000, attack_damage +27 mainhand, attack_speed -2.4 mainhand, epicfight_poise:poise_damage +110 mainhand, epicfight_poise:stance_damage +6 mainhand	recipe crafting_shaped×1 [iceandfire:dragonsteel_lightning_sword]
+item	iceandfire:dread_key	Gravemaster's Key		loot iceandfire:entities/dread_lich
+item	iceandfire:dread_knight_sword	Dread Knight's Sword	durability 1200, attack_damage +16 mainhand, attack_speed -2.4 mainhand, epicfight_poise:poise_damage +110 mainhand, epicfight_poise:stance_damage +6 mainhand
+item	iceandfire:dread_queen_staff	Staff of the Dreaded Queen
+item	iceandfire:dread_queen_sword	Blade of the Dreaded Queen	durability 4000, attack_damage +7 mainhand, attack_speed -2.4 mainhand, epicfight_poise:poise_damage +110 mainhand, epicfight_poise:stance_damage +6 mainhand
+item	iceandfire:dread_shard	Dread Shard		loot iceandfire:chest/mausoleum_chest, iceandfire:entities/dread_beast, iceandfire:entities/dread_ghoul (+3)	3: iceandfire:banners/banner_pattern_dread, iceandfire:dread_stone (+1)
+item	iceandfire:dread_spawner	Dreadstone Mob Spawner
+item	iceandfire:dread_stone	Dreadstone		recipe crafting_shaped×1 [iceandfire:dread_stone]; mined iceandfire:dread_stone	4: iceandfire:dread_stone_bricks, iceandfire:stonecutter/dread_stone_bricks (+2)
+item	iceandfire:dread_stone_bricks	Dreadstone Bricks		recipe crafting_shaped×1, stonecutting×1 [iceandfire:dread_stone_bricks (+1)]; mined iceandfire:dread_stone_bricks	8: iceandfire:dread_stone_bricks_mossy, iceandfire:dread_stone_face (+6)
+item	iceandfire:dread_stone_bricks_chiseled	Chiseled Dreadstone Bricks		recipe crafting_shaped×1, stonecutting×1 [iceandfire:dread_stone_bricks_chiseled (+1)]; mined iceandfire:dread_stone_bricks_chiseled
+item	iceandfire:dread_stone_bricks_cracked	Cracked Dreadstone Bricks		recipe smelting×1 [iceandfire:furnace/dread_stone_bricks_cracked]; mined iceandfire:dread_stone_bricks_cracked
+item	iceandfire:dread_stone_bricks_mossy	Mossy Dreadstone Bricks		recipe crafting_shapeless×1 [iceandfire:dread_stone_bricks_mossy]; mined iceandfire:dread_stone_bricks_mossy
+item	iceandfire:dread_stone_face	Dreadstone Chiseled Skull		recipe crafting_shaped×1 [iceandfire:dread_stone_face]; mined iceandfire:dread_stone_face
+item	iceandfire:dread_stone_slab	Dreadstone Bricks Slab		recipe crafting_shaped×1, stonecutting×1 [iceandfire:dread_stone_slab (+1)]; mined iceandfire:dread_stone_slab	1: iceandfire:dread_stone_bricks_chiseled
+item	iceandfire:dread_stone_stairs	Dreadstone Bricks Stairs		recipe crafting_shaped×1, stonecutting×1 [iceandfire:dread_stone_stairs (+1)]; mined iceandfire:dread_stone_stairs
+item	iceandfire:dread_stone_tile	Dreadstone Tile		recipe crafting_shaped×1, stonecutting×1 [iceandfire:dread_stone_tile (+1)]; mined iceandfire:dread_stone_tile
+item	iceandfire:dread_sword	Dread Thrall's Sword	durability 100, attack_damage +4 mainhand, attack_speed -2.4 mainhand, epicfight_poise:poise_damage +110 mainhand, epicfight_poise:stance_damage +6 mainhand
+item	iceandfire:dread_torch	Dreadstone Torch		recipe crafting_shaped×1 [iceandfire:dread_torch]; mined iceandfire:dread_torch, iceandfire:dread_torch_wall; loot iceandfire:chest/mausoleum_chest
+item	iceandfire:dreadwood_leaves	Dreadwood Leaves
+item	iceandfire:dreadwood_log	Dreadwood Log		mined iceandfire:dreadwood_log	1: iceandfire:dreadwood_planks
+item	iceandfire:dreadwood_planks	Dreadwood Planks		recipe crafting_shapeless×1, create:cutting×1 [create:cutting/runtime_generated/compat/create/tag_runtime_generated/compat/iceandfire/dreadwood_to_dreadwood_planks (+1)]; mined iceandfire:dreadwood_planks
+item	iceandfire:dreadwood_planks_lock	Dreadwood Keyhole		mined iceandfire:dreadwood_planks_lock
+item	iceandfire:dreadwood_sapling	Dreadwood Sapling
+item	iceandfire:earplugs	Earplugs	durability 55, armor +1 head, armor_toughness +0 head, epicfight_poise:poise +4 head	recipe crafting_shaped×1 [iceandfire:earplugs]
+item	iceandfire:ectoplasm	Ectoplasm		loot iceandfire:chest/graveyard, iceandfire:entities/ghost	3: iceandfire:delight/ghost_cream, iceandfire:ghost_chest (+1)
+item	iceandfire:egginice	Frozen Dragon Egg
+item	iceandfire:epic_dragon_seeker	Epic Dragon Seeker	durability 256	recipe smithing_transform×1 [iceandfire:epic_dragon_seeker]
+item	iceandfire:fire_dragon_blood	Fire Dragon Blood		recipe iceandfire:dragonforge×1 [iceandfire:dragonforge/fire_dragon_blood]	3: iceandfire:dragonbone_sword_fire, iceandfire:dragonforge/dragonsteel_fire_ingot (+1)
+item	iceandfire:fire_dragon_flesh	Fire Dragon Flesh	nutrition 8, saturation 12.8	loot iceandfire:entities/dragon/fire_dragon_female, iceandfire:entities/dragon/fire_dragon_male	1: iceandfire:delight/cooked_rice_with_fire_dragon_meat
+item	iceandfire:fire_dragon_heart	Fire Dragon Heart			9: iceandfire:banners/banner_pattern_fire, iceandfire:dragonforge_fire_core_disabled (+7)
+item	iceandfire:fire_lily	Fire Lily		mined iceandfire:fire_lily	3: ars_unification:crush/mekanism/crushing/biofuel/small_flowers, create_shimmer:mixing/shimmer_from_glowing_berries (+1)
+item	iceandfire:fire_stew	Fire Lily Mixture		recipe crafting_shapeless×1 [iceandfire:fire_stew]
+item	iceandfire:fishing_spear	Fishing Spear	durability 64
+item	iceandfire:forest_troll_leather_boots	Forest Troll Leather Boots	durability 260, armor +2 feet, armor_toughness +1 feet, epicfight_poise:poise +8 feet	recipe crafting_shaped×1 [iceandfire:forest_troll_leather_boots]
+item	iceandfire:forest_troll_leather_chestplate	Forest Troll Leather Chestplate	durability 320, armor +7 chest, armor_toughness +1 chest, epicfight:stamina -1.5 chest, epicfight_poise:poise +28 chest	recipe crafting_shaped×1 [iceandfire:forest_troll_leather_chestplate]
+item	iceandfire:forest_troll_leather_helmet	Forest Troll Leather Helmet	durability 220, armor +3 head, armor_toughness +1 head, epicfight:stamina -0.75 head, epicfight_poise:poise +12 head	recipe crafting_shaped×1 [iceandfire:forest_troll_leather_helmet]
+item	iceandfire:forest_troll_leather_leggings	Forest Troll Leather Leggings	durability 300, armor +5 legs, armor_toughness +1 legs, epicfight:stamina -1.5 legs, epicfight_poise:poise +20 legs	recipe crafting_shaped×1 [iceandfire:forest_troll_leather_leggings]
+item	iceandfire:frost_lily	Frost Lily		mined iceandfire:frost_lily	3: ars_unification:crush/mekanism/crushing/biofuel/small_flowers, create_shimmer:mixing/shimmer_from_glowing_berries (+1)
+item	iceandfire:frost_stew	Frost Lily Mixture		recipe crafting_shapeless×1 [iceandfire:frost_stew]
+item	iceandfire:frost_troll_leather_boots	Frost Troll Leather Boots	durability 260, armor +2 feet, armor_toughness +1 feet, epicfight_poise:poise +8 feet	recipe crafting_shaped×1 [iceandfire:frost_troll_leather_boots]
+item	iceandfire:frost_troll_leather_chestplate	Frost Troll Leather Chestplate	durability 320, armor +7 chest, armor_toughness +1 chest, epicfight:stamina -1.5 chest, epicfight_poise:poise +28 chest	recipe crafting_shaped×1 [iceandfire:frost_troll_leather_chestplate]
+item	iceandfire:frost_troll_leather_helmet	Frost Troll Leather Helmet	durability 220, armor +3 head, armor_toughness +1 head, epicfight:stamina -0.75 head, epicfight_poise:poise +12 head	recipe crafting_shaped×1 [iceandfire:frost_troll_leather_helmet]
+item	iceandfire:frost_troll_leather_leggings	Frost Troll Leather Leggings	durability 300, armor +5 legs, armor_toughness +1 legs, epicfight:stamina -1.5 legs, epicfight_poise:poise +20 legs	recipe crafting_shaped×1 [iceandfire:frost_troll_leather_leggings]
+item	iceandfire:frozen_cobblestone	Frozen Cobblestone		mined iceandfire:frozen_cobblestone	1: iceandfire:furnace/frozen_cobblestone
+item	iceandfire:frozen_dirt	Frozen Dirt		mined iceandfire:frozen_dirt	1: iceandfire:furnace/frozen_dirt
+item	iceandfire:frozen_dirt_path	Frozen Dirt Path		mined iceandfire:frozen_dirt_path	1: iceandfire:furnace/frozen_grass_path
+item	iceandfire:frozen_grass	Frozen Grass		mined iceandfire:frozen_grass	1: iceandfire:furnace/frozen_grass
+item	iceandfire:frozen_gravel	Frozen Gravel		mined iceandfire:frozen_gravel	1: iceandfire:furnace/frozen_gravel
+item	iceandfire:frozen_splinters	Frozen Splinters		mined iceandfire:frozen_splinters	1: iceandfire:furnace/frozen_splinters
+item	iceandfire:frozen_stone	Frozen Stone		mined iceandfire:frozen_stone	1: iceandfire:furnace/frozen_stone
+item	iceandfire:ghost_chest	Cursed Chest		recipe crafting_shaped×1 [iceandfire:ghost_chest]; mined iceandfire:ghost_chest
+item	iceandfire:ghost_cream	Ghost Cream	nutrition 4, saturation 4.8	recipe farmersdelight:cooking×1 [iceandfire:delight/ghost_cream]
+item	iceandfire:ghost_ingot	Phantasmal Ingot		loot iceandfire:entities/ghost	14: advanced_ae:eaelargeappupgrade, advanced_ae:smallappupgrade (+12)
+item	iceandfire:ghost_sword	Phantasmal Blade	durability 3000, attack_damage +10 mainhand, attack_speed -1 mainhand, epicfight_poise:poise_damage +110 mainhand, epicfight_poise:stance_damage +6 mainhand	recipe crafting_shapeless×1 [iceandfire:ghost_sword]
+item	iceandfire:godly_dragon_seeker	Godly Dragon Seeker
+item	iceandfire:gold_hippogryph_armor	Gold Hippogryph Armor		recipe crafting_shaped×1 [iceandfire:gold_hippogryph_armor]
+item	iceandfire:gold_pile	Pile of Gold		recipe crafting_shapeless×1 [iceandfire:gold_pile]
+item	iceandfire:gorgon_head	Gorgon Head	durability 1	loot iceandfire:entities/gorgon	1: iceandfire:banners/banner_pattern_gorgon
+item	iceandfire:graveyard_soil	Graveyard Soil		recipe crafting_shaped×1 [iceandfire:graveyard_soil]; mined iceandfire:graveyard_soil; loot iceandfire:chest/graveyard
+item	iceandfire:hippocampus_fin	Hippocampus Fin		loot iceandfire:entities/hippocampus	2: iceandfire:banners/banner_pattern_hippocampus, iceandfire:hippocampus_slapper
+item	iceandfire:hippocampus_slapper	Hippocampus Slapper	durability 500, attack_damage +1 mainhand, attack_speed -2.4 mainhand, epicfight_poise:poise_damage +110 mainhand, epicfight_poise:stance_damage +6 mainhand	recipe crafting_shaped×1 [iceandfire:hippocampus_slapper]
+item	iceandfire:hippogryph_egg	Hippogryph Egg
+item	iceandfire:hippogryph_skull	Hippogryph Skull		loot iceandfire:entities/hippogryph	1: iceandfire:banners/banner_pattern_hippogryph_head
+item	iceandfire:hippogryph_sword	Hippogryph Talon Sword	durability 500, attack_damage +5.5 mainhand, attack_speed -2.4 mainhand, epicfight_poise:poise_damage +110 mainhand, epicfight_poise:stance_damage +6 mainhand	recipe crafting_shaped×1 [iceandfire:hippogryph_sword]
+item	iceandfire:hippogryph_talon	Hippogryph Talon		loot iceandfire:entities/hippogryph	1: iceandfire:hippogryph_sword
+item	iceandfire:hydra_arrow	Hydra Arrow		recipe crafting_shaped×1 [iceandfire:hydra_arrow]; loot dungeons_arise:chests/abandoned_temple/abandoned_temple_map, dungeons_arise:chests/abandoned_temple/abandoned_temple_top, dungeons_arise:chests/mushroom_house/mushroom_house_treasure (+3)
+item	iceandfire:hydra_fang	Hydra Fang		loot iceandfire:entities/hydra	1: iceandfire:hydra_arrow
+item	iceandfire:hydra_heart	Hydra Heart		loot iceandfire:entities/hydra	7: theoreticalsciences:concept_compression/stellar_singularity, theoreticalsciences:concept_compression/theory_of_everything (+5)
+item	iceandfire:hydra_skull	Hydra Skull		loot iceandfire:entities/hydra
+item	iceandfire:ice_dragon_blood	Ice Dragon Blood		recipe iceandfire:dragonforge×1 [iceandfire:dragonforge/ice_dragon_blood]; loot iceandfire:chest/mausoleum_chest	3: iceandfire:dragonbone_sword_ice, iceandfire:dragonforge/dragonsteel_ice_ingot (+1)
+item	iceandfire:ice_dragon_flesh	Ice Dragon Flesh	nutrition 8, saturation 12.8	loot iceandfire:chest/mausoleum_chest, iceandfire:entities/dragon/ice_dragon_female, iceandfire:entities/dragon/ice_dragon_male	1: iceandfire:delight/cooked_rice_with_ice_dragon_meat
+item	iceandfire:ice_dragon_heart	Ice Dragon Heart		loot iceandfire:chest/mausoleum_chest	10: iceandfire:banners/banner_pattern_ice, iceandfire:dragonforge_ice_core_disabled (+8)
+item	iceandfire:iron_hippogryph_armor	Iron Hippogryph Armor		recipe crafting_shaped×1 [iceandfire:iron_hippogryph_armor]
+item	iceandfire:lectern	Bestiary Lectern		recipe crafting_shaped×1 [iceandfire:lectern]; mined iceandfire:lectern
+item	iceandfire:legendary_dragon_seeker	Legendary Dragon Seeker	durability 512	recipe crafting_shaped×3 [iceandfire:legendary_dragon_seeker (+2)]
+item	iceandfire:lich_staff	Dread Lich Staff	durability 100
+item	iceandfire:lightning_dragon_blood	Lightning Dragon Blood		recipe iceandfire:dragonforge×1 [iceandfire:dragonforge/lightning_dragon_blood]	3: iceandfire:dragonbone_sword_lightning, iceandfire:dragonforge/dragonsteel_lightning_ingot (+1)
+item	iceandfire:lightning_dragon_flesh	Lightning Dragon Flesh	nutrition 8, saturation 12.8	loot iceandfire:entities/dragon/lightning_dragon_female, iceandfire:entities/dragon/lightning_dragon_male	1: iceandfire:delight/cooked_rice_with_lightning_dragon_meat
+item	iceandfire:lightning_dragon_heart	Lightning Dragon Heart			7: iceandfire:banners/banner_pattern_lightning, iceandfire:dragonforge_lightning_core_disabled (+5)
+item	iceandfire:lightning_lily	Lightning Lily		mined iceandfire:lightning_lily	3: ars_unification:crush/mekanism/crushing/biofuel/small_flowers, create_shimmer:mixing/shimmer_from_glowing_berries (+1)
+item	iceandfire:lightning_stew	Lightning Lily Mixture		recipe crafting_shapeless×1 [iceandfire:lightning_lily_mixture]
+item	iceandfire:manuscript	Manuscript		loot iceandfire:chest/cyclops_cave, iceandfire:chest/fire_dragon_female_cave, iceandfire:chest/fire_dragon_male_cave (+11)	2: iceandfire:bestiary, iceandfire:lectern
+item	iceandfire:mountain_troll_leather_boots	Mountain Troll Leather Boots	durability 260, armor +2 feet, armor_toughness +1 feet, epicfight_poise:poise +8 feet	recipe crafting_shaped×1 [iceandfire:mountain_troll_leather_boots]
+item	iceandfire:mountain_troll_leather_chestplate	Mountain Troll Leather Chestplate	durability 320, armor +7 chest, armor_toughness +1 chest, epicfight:stamina -1.5 chest, epicfight_poise:poise +28 chest	recipe crafting_shaped×1 [iceandfire:mountain_troll_leather_chestplate]
+item	iceandfire:mountain_troll_leather_helmet	Mountain Troll Leather Helmet	durability 220, armor +3 head, armor_toughness +1 head, epicfight:stamina -0.75 head, epicfight_poise:poise +12 head	recipe crafting_shaped×1 [iceandfire:mountain_troll_leather_helmet]
+item	iceandfire:mountain_troll_leather_leggings	Mountain Troll Leather Leggings	durability 300, armor +5 legs, armor_toughness +1 legs, epicfight:stamina -1.5 legs, epicfight_poise:poise +20 legs	recipe crafting_shaped×1 [iceandfire:mountain_troll_leather_leggings]
+item	iceandfire:nest	Dragon Nest		recipe crafting_shaped×1 [iceandfire:nest]; mined iceandfire:nest
+item	iceandfire:netherite_hippogryph_armor	Netherite Hippogryph Armor		recipe smithing_transform×1 [iceandfire:netherite_hippogryph_armor]
+item	iceandfire:pixie_dust	Pixie Dust	nutrition 1, saturation 0.6	loot iceandfire:chest/village_scribe, iceandfire:entities/pixie	2: iceandfire:ambrosia, iceandfire:delight/pixie_dust_milky_tea
+item	iceandfire:pixie_dust_milky_tea	Pixie Dust Milky Tea	nutrition 4, saturation 4.8	recipe farmersdelight:cooking×1 [iceandfire:delight/pixie_dust_milky_tea]
+item	iceandfire:pixie_house_birch	Birch Pixie Hovel		mined iceandfire:pixie_house_birch
+item	iceandfire:pixie_house_dark_oak	Dark Oak Pixie Hovel		mined iceandfire:pixie_house_dark_oak
+item	iceandfire:pixie_house_mushroom_brown	Brown Mushroom Pixie Hovel		mined iceandfire:pixie_house_mushroom_brown
+item	iceandfire:pixie_house_mushroom_red	Red Mushroom Pixie Hovel		mined iceandfire:pixie_house_mushroom_red
+item	iceandfire:pixie_house_oak	Oak Pixie Hovel		mined iceandfire:pixie_house_oak
+item	iceandfire:pixie_house_spruce	Spruce Pixie Hovel		mined iceandfire:pixie_house_spruce
+item	iceandfire:pixie_jar_0	Pink Pixie Jar
+item	iceandfire:pixie_jar_1	Purple Pixie Jar
+item	iceandfire:pixie_jar_2	Blue Pixie Jar
+item	iceandfire:pixie_jar_3	Green Pixie Jar
+item	iceandfire:pixie_jar_4	Yellow Pixie Jar
+item	iceandfire:pixie_jar_empty	Jar		recipe crafting_shaped×1 [iceandfire:jar_empty]; mined iceandfire:pixie_jar_empty
+item	iceandfire:pixie_wand	Pixie Wand	durability 500	recipe crafting_shaped×1 [iceandfire:pixie_wand]
+item	iceandfire:pixie_wings	Pixie Wings		loot iceandfire:entities/pixie	2: iceandfire:banners/banner_pattern_fae, iceandfire:pixie_wand
+item	iceandfire:podium_acacia	Acacia Podium		recipe crafting_shaped×1 [iceandfire:podium5]; mined iceandfire:podium_acacia
+item	iceandfire:podium_birch	Birch Podium		recipe crafting_shaped×1 [iceandfire:podium2]; mined iceandfire:podium_birch
+item	iceandfire:podium_dark_oak	Dark Oak Podium		recipe crafting_shaped×1 [iceandfire:podium6]; mined iceandfire:podium_dark_oak
+item	iceandfire:podium_jungle	Jungle Podium		recipe crafting_shaped×1 [iceandfire:podium4]; mined iceandfire:podium_jungle
+item	iceandfire:podium_oak	Oak Podium		recipe crafting_shaped×1 [iceandfire:podium1]; mined iceandfire:podium_oak
+item	iceandfire:podium_spruce	Spruce Podium		recipe crafting_shaped×1 [iceandfire:podium3]; mined iceandfire:podium_spruce
+item	iceandfire:raw_silver	Raw Silver			26: alltheores:crafting/hammer/silver/dust_from_raw, alltheores:processing/silver/clump/from_raw (+24)
+item	iceandfire:raw_silver_block	Raw Silver Block			13: alltheores:processing/silver/clump/from_raw_block, alltheores:processing/silver/shard/from_raw_block (+11)
+item	iceandfire:rotten_egg	Rotten Egg		loot iceandfire:chest/village_scribe
+item	iceandfire:sapphire_block	Sapphire Block		recipe crafting_shaped×1 [iceandfire:sapphire_gem_to_sapphire_block]; mined iceandfire:sapphire_block	1: iceandfire:sapphire_block_to_sapphire_gem
+item	iceandfire:sapphire_gem	Sapphire		loot irons_jewelry:chests/village/village_jeweler, irons_jewelry:modifiers/generic_gem_loot, irons_jewelry:modifiers/wealthy_gem_loot	6: alltheores:crafting/hammer/sapphire/dust_from_gem, alltheores:crafting/sapphire/block_from_gem (+4)
+item	iceandfire:sapphire_ore	Sapphire Ore			4: alltheores:crafting/hammer/sapphire/gem_from_ore, alltheores:processing/sapphire/dust/from_ore (+2)
+item	iceandfire:sea_serpent_arrow	Tide Arrow		recipe crafting_shaped×1 [iceandfire:sea_serpent_arrow]; loot dungeons_arise:chests/abandoned_temple/abandoned_temple_map, dungeons_arise:chests/abandoned_temple/abandoned_temple_top, dungeons_arise:chests/mushroom_house/mushroom_house_treasure (+3)
+item	iceandfire:sea_serpent_fang	Sea Serpent Fang		loot iceandfire:chest/mausoleum_chest, iceandfire:entities/sea_serpent	3: iceandfire:banners/banner_pattern_sea_serpent, iceandfire:sea_serpent_arrow (+1)
+item	iceandfire:sea_serpent_scale_block_blue	Block of Sea Serpent Scales		recipe crafting_shaped×1 [iceandfire:sea_serpent_scales_blue_to_sea_serpent_scale_block_blue]	1: iceandfire:sea_serpent_scale_block_blue_to_sea_serpent_scales_blue
+item	iceandfire:sea_serpent_scale_block_bronze	Block of Sea Serpent Scales		recipe crafting_shaped×1 [iceandfire:sea_serpent_scales_bronze_to_sea_serpent_scale_block_bronze]	1: iceandfire:sea_serpent_scale_block_bronze_to_sea_serpent_scales_bronze
+item	iceandfire:sea_serpent_scale_block_deepblue	Block of Sea Serpent Scales		recipe crafting_shaped×1 [iceandfire:sea_serpent_scales_deepblue_to_sea_serpent_scale_block_deepblue]	1: iceandfire:sea_serpent_scale_block_deepblue_to_sea_serpent_scales_deepblue
+item	iceandfire:sea_serpent_scale_block_green	Block of Sea Serpent Scales		recipe crafting_shaped×1 [iceandfire:sea_serpent_scales_green_to_sea_serpent_scale_block_green]	1: iceandfire:sea_serpent_scale_block_green_to_sea_serpent_scales_green
+item	iceandfire:sea_serpent_scale_block_purple	Block of Sea Serpent Scales		recipe crafting_shaped×1 [iceandfire:sea_serpent_scales_purple_to_sea_serpent_scale_block_purple]	1: iceandfire:sea_serpent_scale_block_purple_to_sea_serpent_scales_purple
+item	iceandfire:sea_serpent_scale_block_red	Block of Sea Serpent Scales		recipe crafting_shaped×1 [iceandfire:sea_serpent_scales_red_to_sea_serpent_scale_block_red]	1: iceandfire:sea_serpent_scale_block_red_to_sea_serpent_scales_red
+item	iceandfire:sea_serpent_scale_block_teal	Block of Sea Serpent Scales		recipe crafting_shaped×1 [iceandfire:sea_serpent_scales_teal_to_sea_serpent_scale_block_teal]	1: iceandfire:sea_serpent_scale_block_teal_to_sea_serpent_scales_teal
+item	iceandfire:sea_serpent_scales_blue	Sea Serpent Scales		recipe crafting_shapeless×1 [iceandfire:sea_serpent_scale_block_blue_to_sea_serpent_scales_blue]; loot iceandfire:entities/sea_serpent	5: iceandfire:sea_serpent_scales_blue_to_sea_serpent_scale_block_blue, iceandfire:tide_blue_boots (+3)
+item	iceandfire:sea_serpent_scales_bronze	Sea Serpent Scales		recipe crafting_shapeless×1 [iceandfire:sea_serpent_scale_block_bronze_to_sea_serpent_scales_bronze]	5: iceandfire:sea_serpent_scales_bronze_to_sea_serpent_scale_block_bronze, iceandfire:tide_bronze_boots (+3)
+item	iceandfire:sea_serpent_scales_deepblue	Sea Serpent Scales		recipe crafting_shapeless×1 [iceandfire:sea_serpent_scale_block_deepblue_to_sea_serpent_scales_deepblue]	5: iceandfire:sea_serpent_scales_deepblue_to_sea_serpent_scale_block_deepblue, iceandfire:tide_deepblue_boots (+3)
+item	iceandfire:sea_serpent_scales_green	Sea Serpent Scales		recipe crafting_shapeless×1 [iceandfire:sea_serpent_scale_block_green_to_sea_serpent_scales_green]	5: iceandfire:sea_serpent_scales_green_to_sea_serpent_scale_block_green, iceandfire:tide_green_boots (+3)
+item	iceandfire:sea_serpent_scales_purple	Sea Serpent Scales		recipe crafting_shapeless×1 [iceandfire:sea_serpent_scale_block_purple_to_sea_serpent_scales_purple]	5: iceandfire:sea_serpent_scales_purple_to_sea_serpent_scale_block_purple, iceandfire:tide_purple_boots (+3)
+item	iceandfire:sea_serpent_scales_red	Sea Serpent Scales		recipe crafting_shapeless×1 [iceandfire:sea_serpent_scale_block_red_to_sea_serpent_scales_red]	5: iceandfire:sea_serpent_scales_red_to_sea_serpent_scale_block_red, iceandfire:tide_red_boots (+3)
+item	iceandfire:sea_serpent_scales_teal	Sea Serpent Scales		recipe crafting_shapeless×1 [iceandfire:sea_serpent_scale_block_teal_to_sea_serpent_scales_teal]	5: iceandfire:sea_serpent_scales_teal_to_sea_serpent_scale_block_teal, iceandfire:tide_teal_boots (+3)
+item	iceandfire:seaserpent_skull	Sea Serpent Skull		loot iceandfire:entities/sea_serpent
+item	iceandfire:sheep_boots	Sheep Disguise Boots	durability 65, armor +1 feet, armor_toughness +0 feet, epicfight_poise:poise +4 feet	recipe crafting_shaped×1 [iceandfire:sheep_boots]
+item	iceandfire:sheep_chestplate	Sheep Disguise Chestplate	durability 80, armor +2 chest, armor_toughness +0 chest, epicfight_poise:poise +8 chest	recipe crafting_shaped×1 [iceandfire:sheep_chestplate]
+item	iceandfire:sheep_helmet	Sheep Disguise Helmet	durability 55, armor +1 head, armor_toughness +0 head, epicfight_poise:poise +4 head	recipe crafting_shaped×1 [iceandfire:sheep_helmet]
+item	iceandfire:sheep_leggings	Sheep Disguise Leggings	durability 75, armor +3 legs, armor_toughness +0 legs, epicfight_poise:poise +12 legs	recipe crafting_shaped×1 [iceandfire:sheep_leggings]
+item	iceandfire:shiny_scales	Shiny Scales		loot iceandfire:chest/village_scribe, iceandfire:entities/hippocampus, iceandfire:entities/siren	29: iceandfire:siren_flute, iceandfire:tide_blue_boots (+27)
+item	iceandfire:sickly_dragon_meal	Sickly Dragon Meal		recipe crafting_shaped×1 [iceandfire:sickly_dragonmeal]
+item	iceandfire:silver_axe	Silver Axe	durability 460, attack_damage +7 mainhand, attack_speed -3 mainhand, epicfight:stamina -3 mainhand, epicfight_poise:poise_damage +200 mainhand, epicfight_poise:stance_damage +10 mainhand	recipe crafting_shaped×1 [iceandfire:silver_axe]	2: iceandfire:furnace/silver_nugget, iceandfire:furnace/silver_nugget_blasting
+item	iceandfire:silver_block	Silver Block			13: alchemistry:dissolver/storage_blocks/silver, createmetalwork:bigcannons/melting/silver_block_from_alltheores (+11)
+item	iceandfire:silver_hoe	Silver Hoe	durability 460, attack_damage +1 mainhand, attack_speed -3 mainhand, epicfight:stamina -3 mainhand, epicfight_poise:poise_damage +200 mainhand, epicfight_poise:stance_damage +10 mainhand	recipe crafting_shaped×1 [iceandfire:silver_hoe]	2: iceandfire:furnace/silver_nugget, iceandfire:furnace/silver_nugget_blasting
+item	iceandfire:silver_ingot	Silver Ingot			57: advanced_ae:eaelargeappupgrade, advanced_ae:smallappupgrade (+55)
+item	iceandfire:silver_nugget	Silver Nugget			14: ae2:matter_cannon/nuggets/silver, alchemistry:dissolver/nuggets/silver (+12)
+item	iceandfire:silver_ore	Silver Ore			18: alchemistry:dissolver/ores/silver, alltheores:crafting/hammer/silver/dust_from_ore (+16)
+item	iceandfire:silver_pickaxe	Silver Pickaxe	durability 460, attack_damage +2 mainhand, attack_speed -2.8 mainhand, epicfight:stamina -1.5 mainhand, epicfight_poise:poise_damage +150 mainhand, epicfight_poise:stance_damage +8 mainhand	recipe crafting_shaped×1 [iceandfire:silver_pickaxe]	2: iceandfire:furnace/silver_nugget, iceandfire:furnace/silver_nugget_blasting
+item	iceandfire:silver_pile	Pile of Silver		recipe crafting_shapeless×1 [iceandfire:silver_pile]
+item	iceandfire:silver_shovel	Silver Shovel	durability 460, attack_damage +2.5 mainhand, attack_speed -3 mainhand, epicfight:stamina -3 mainhand, epicfight_poise:poise_damage +200 mainhand, epicfight_poise:stance_damage +10 mainhand	recipe crafting_shaped×1 [iceandfire:silver_shovel]	2: iceandfire:furnace/silver_nugget, iceandfire:furnace/silver_nugget_blasting
+item	iceandfire:silver_sword	Silver Sword	durability 460, attack_damage +4 mainhand, attack_speed -2.4 mainhand, epicfight_poise:poise_damage +110 mainhand, epicfight_poise:stance_damage +6 mainhand	recipe crafting_shaped×1 [iceandfire:silver_sword]; loot iceandfire:chest/graveyard, iceandfire:chest/ice_dragon_female_cave, iceandfire:chest/ice_dragon_roost	2: iceandfire:furnace/silver_nugget, iceandfire:furnace/silver_nugget_blasting
+item	iceandfire:siren_flute	Siren Flute	durability 200	recipe crafting_shaped×1 [iceandfire:siren_flute]
+item	iceandfire:siren_tear	Siren Tear		loot iceandfire:entities/siren	2: iceandfire:banners/banner_pattern_mermaid, iceandfire:siren_flute
+item	iceandfire:spawn_egg_amphithere	Amphithere Spawn Egg
+item	iceandfire:spawn_egg_cockatrice	Cockatrice Spawn Egg
+item	iceandfire:spawn_egg_cyclops	Cyclops Spawn Egg
+item	iceandfire:spawn_egg_death_worm	Death Worm Spawn Egg
+item	iceandfire:spawn_egg_dread_beast	Dread Beast Spawn Egg
+item	iceandfire:spawn_egg_dread_ghoul	Dread Ghoul Spawn Egg
+item	iceandfire:spawn_egg_dread_horse	Dread Knight Horse Spawn Egg
+item	iceandfire:spawn_egg_dread_knight	Dread Knight Spawn Egg
+item	iceandfire:spawn_egg_dread_scuttler	Dread Scuttler Spawn Egg
+item	iceandfire:spawn_egg_dread_thrall	Dread Thrall Spawn Egg
+item	iceandfire:spawn_egg_fire_dragon	Fire Dragon Spawn Egg
+item	iceandfire:spawn_egg_ghost	Ghost Spawn Egg
+item	iceandfire:spawn_egg_gorgon	Gorgon Spawn Egg
+item	iceandfire:spawn_egg_hippocampus	Hippocampus Spawn Egg
+item	iceandfire:spawn_egg_hippogryph	Hippogryph Spawn Egg
+item	iceandfire:spawn_egg_hydra	Hydra Spawn Egg
+item	iceandfire:spawn_egg_ice_dragon	Ice Dragon Spawn Egg
+item	iceandfire:spawn_egg_lich	Dread Lich Spawn Egg
+item	iceandfire:spawn_egg_lightning_dragon	Lightning Dragon Spawn Egg
+item	iceandfire:spawn_egg_pixie	Pixie Spawn Egg
+item	iceandfire:spawn_egg_sea_serpent	Sea Serpent Spawn Egg
+item	iceandfire:spawn_egg_siren	Siren Spawn Egg
+item	iceandfire:spawn_egg_stymphalian_bird	Stymphalian Bird Spawn Egg
+item	iceandfire:spawn_egg_troll	Troll Spawn Egg
+item	iceandfire:stone_statue	Stone Statue
+item	iceandfire:stymphalian_arrow	Stymphalian Arrow		recipe crafting_shaped×1 [iceandfire:stymphalian_arrow]; loot dungeons_arise:chests/abandoned_temple/abandoned_temple_map, dungeons_arise:chests/abandoned_temple/abandoned_temple_top, dungeons_arise:chests/mushroom_house/mushroom_house_treasure (+3)
+item	iceandfire:stymphalian_bird_dagger	Stymphalian Bird Dagger	durability 500, attack_damage +5 mainhand, attack_speed -1 mainhand, epicfight_poise:poise_damage +50 mainhand, epicfight_poise:stance_damage +4 mainhand	recipe crafting_shaped×1 [iceandfire:stymphalian_bird_dagger]
+item	iceandfire:stymphalian_bird_feather	Stymphalian Bird Feather		loot iceandfire:entities/stymphalian_bird	4: iceandfire:banners/banner_pattern_bird, iceandfire:stymphalian_arrow (+2)
+item	iceandfire:stymphalian_feather_bundle	Stymphalian Bird Feather Bundle		recipe crafting_shaped×1 [iceandfire:stymphalian_feather_bundle]
+item	iceandfire:stymphalian_skull	Stymphalian Bird Skull		loot iceandfire:entities/stymphalian_bird
+item	iceandfire:summoning_crystal_fire	Fire Dragon Summoning Crystal		recipe crafting_shapeless×2 [iceandfire:summoning_crystal_fire (+1)]	1: iceandfire:summoning_crystal_fire_reset
+item	iceandfire:summoning_crystal_ice	Ice Dragon Summoning Crystal		recipe crafting_shapeless×2 [iceandfire:summoning_crystal_ice (+1)]	1: iceandfire:summoning_crystal_ice_reset
+item	iceandfire:summoning_crystal_lightning	Lightning Dragon Summoning Crystal		recipe crafting_shapeless×2 [iceandfire:summoning_crystal_lightning (+1)]	1: iceandfire:summoning_crystal_lightning_reset
+item	iceandfire:tide_blue_boots	Tide Guardian Boots	durability 390, armor +4 feet, armor_toughness +2.5 feet, epicfight:stamina -1.5 feet, epicfight_poise:poise +15 feet, integrated_superheroes:ability_damage +8% feet	recipe crafting_shaped×1 [iceandfire:tide_blue_boots]
+item	iceandfire:tide_blue_chestplate	Tide Guardian Chestplate	durability 480, armor +8 chest, armor_toughness +2.5 chest, epicfight:stamina -2.25 chest, epicfight_poise:poise +32 chest	recipe crafting_shaped×1 [iceandfire:tide_blue_chestplate]
+item	iceandfire:tide_blue_helmet	Tide Guardian Helmet	durability 330, armor +4 head, armor_toughness +2.5 head, epicfight:stamina -1.5 head, epicfight_poise:poise +15 head, integrated_superheroes:ability_damage +8% head	recipe crafting_shaped×1 [iceandfire:tide_blue_helmet]
+item	iceandfire:tide_blue_leggings	Tide Guardian Leggings	durability 450, armor +7 legs, armor_toughness +2.5 legs, epicfight:stamina -3 legs, epicfight_poise:poise +28 legs, integrated_superheroes:ability_damage +8% legs	recipe crafting_shaped×1 [iceandfire:tide_blue_leggings]
+item	iceandfire:tide_bronze_boots	Tide Guardian Boots	durability 390, armor +4 feet, armor_toughness +2.5 feet, epicfight:stamina -1.5 feet, epicfight_poise:poise +15 feet, integrated_superheroes:ability_damage +8% feet	recipe crafting_shaped×1 [iceandfire:tide_bronze_boots]
+item	iceandfire:tide_bronze_chestplate	Tide Guardian Chestplate	durability 480, armor +8 chest, armor_toughness +2.5 chest, epicfight:stamina -2.25 chest, epicfight_poise:poise +32 chest	recipe crafting_shaped×1 [iceandfire:tide_bronze_chestplate]
+item	iceandfire:tide_bronze_helmet	Tide Guardian Helmet	durability 330, armor +4 head, armor_toughness +2.5 head, epicfight:stamina -1.5 head, epicfight_poise:poise +15 head, integrated_superheroes:ability_damage +8% head	recipe crafting_shaped×1 [iceandfire:tide_bronze_helmet]
+item	iceandfire:tide_bronze_leggings	Tide Guardian Leggings	durability 450, armor +7 legs, armor_toughness +2.5 legs, epicfight:stamina -3 legs, epicfight_poise:poise +28 legs, integrated_superheroes:ability_damage +8% legs	recipe crafting_shaped×1 [iceandfire:tide_bronze_leggings]
+item	iceandfire:tide_deepblue_boots	Tide Guardian Boots	durability 390, armor +4 feet, armor_toughness +2.5 feet, epicfight:stamina -1.5 feet, epicfight_poise:poise +15 feet, integrated_superheroes:ability_damage +8% feet	recipe crafting_shaped×1 [iceandfire:tide_deepblue_boots]
+item	iceandfire:tide_deepblue_chestplate	Tide Guardian Chestplate	durability 480, armor +8 chest, armor_toughness +2.5 chest, epicfight:stamina -2.25 chest, epicfight_poise:poise +32 chest	recipe crafting_shaped×1 [iceandfire:tide_deepblue_chestplate]
+item	iceandfire:tide_deepblue_helmet	Tide Guardian Helmet	durability 330, armor +4 head, armor_toughness +2.5 head, epicfight:stamina -1.5 head, epicfight_poise:poise +15 head, integrated_superheroes:ability_damage +8% head	recipe crafting_shaped×1 [iceandfire:tide_deepblue_helmet]
+item	iceandfire:tide_deepblue_leggings	Tide Guardian Leggings	durability 450, armor +7 legs, armor_toughness +2.5 legs, epicfight:stamina -3 legs, epicfight_poise:poise +28 legs, integrated_superheroes:ability_damage +8% legs	recipe crafting_shaped×1 [iceandfire:tide_deepblue_leggings]
+item	iceandfire:tide_green_boots	Tide Guardian Boots	durability 390, armor +4 feet, armor_toughness +2.5 feet, epicfight:stamina -1.5 feet, epicfight_poise:poise +15 feet, integrated_superheroes:ability_damage +8% feet	recipe crafting_shaped×1 [iceandfire:tide_green_boots]
+item	iceandfire:tide_green_chestplate	Tide Guardian Chestplate	durability 480, armor +8 chest, armor_toughness +2.5 chest, epicfight:stamina -2.25 chest, epicfight_poise:poise +32 chest	recipe crafting_shaped×1 [iceandfire:tide_green_chestplate]
+item	iceandfire:tide_green_helmet	Tide Guardian Helmet	durability 330, armor +4 head, armor_toughness +2.5 head, epicfight:stamina -1.5 head, epicfight_poise:poise +15 head, integrated_superheroes:ability_damage +8% head	recipe crafting_shaped×1 [iceandfire:tide_green_helmet]
+item	iceandfire:tide_green_leggings	Tide Guardian Leggings	durability 450, armor +7 legs, armor_toughness +2.5 legs, epicfight:stamina -3 legs, epicfight_poise:poise +28 legs, integrated_superheroes:ability_damage +8% legs	recipe crafting_shaped×1 [iceandfire:tide_green_leggings]
+item	iceandfire:tide_purple_boots	Tide Guardian Boots	durability 390, armor +4 feet, armor_toughness +2.5 feet, epicfight:stamina -1.5 feet, epicfight_poise:poise +15 feet, integrated_superheroes:ability_damage +8% feet	recipe crafting_shaped×1 [iceandfire:tide_purple_boots]
+item	iceandfire:tide_purple_chestplate	Tide Guardian Chestplate	durability 480, armor +8 chest, armor_toughness +2.5 chest, epicfight:stamina -2.25 chest, epicfight_poise:poise +32 chest	recipe crafting_shaped×1 [iceandfire:tide_purple_chestplate]
+item	iceandfire:tide_purple_helmet	Tide Guardian Helmet	durability 330, armor +4 head, armor_toughness +2.5 head, epicfight:stamina -1.5 head, epicfight_poise:poise +15 head, integrated_superheroes:ability_damage +8% head	recipe crafting_shaped×1 [iceandfire:tide_purple_helmet]
+item	iceandfire:tide_purple_leggings	Tide Guardian Leggings	durability 450, armor +7 legs, armor_toughness +2.5 legs, epicfight:stamina -3 legs, epicfight_poise:poise +28 legs, integrated_superheroes:ability_damage +8% legs	recipe crafting_shaped×1 [iceandfire:tide_purple_leggings]
+item	iceandfire:tide_red_boots	Tide Guardian Boots	durability 390, armor +4 feet, armor_toughness +2.5 feet, epicfight:stamina -1.5 feet, epicfight_poise:poise +15 feet, integrated_superheroes:ability_damage +8% feet	recipe crafting_shaped×1 [iceandfire:tide_red_boots]
+item	iceandfire:tide_red_chestplate	Tide Guardian Chestplate	durability 480, armor +8 chest, armor_toughness +2.5 chest, epicfight:stamina -2.25 chest, epicfight_poise:poise +32 chest	recipe crafting_shaped×1 [iceandfire:tide_red_chestplate]
+item	iceandfire:tide_red_helmet	Tide Guardian Helmet	durability 330, armor +4 head, armor_toughness +2.5 head, epicfight:stamina -1.5 head, epicfight_poise:poise +15 head, integrated_superheroes:ability_damage +8% head	recipe crafting_shaped×1 [iceandfire:tide_red_helmet]
+item	iceandfire:tide_red_leggings	Tide Guardian Leggings	durability 450, armor +7 legs, armor_toughness +2.5 legs, epicfight:stamina -3 legs, epicfight_poise:poise +28 legs, integrated_superheroes:ability_damage +8% legs	recipe crafting_shaped×1 [iceandfire:tide_red_leggings]
+item	iceandfire:tide_teal_boots	Tide Guardian Boots	durability 390, armor +4 feet, armor_toughness +2.5 feet, epicfight:stamina -1.5 feet, epicfight_poise:poise +15 feet, integrated_superheroes:ability_damage +8% feet	recipe crafting_shaped×1 [iceandfire:tide_teal_boots]
+item	iceandfire:tide_teal_chestplate	Tide Guardian Chestplate	durability 480, armor +8 chest, armor_toughness +2.5 chest, epicfight:stamina -2.25 chest, epicfight_poise:poise +32 chest	recipe crafting_shaped×1 [iceandfire:tide_teal_chestplate]
+item	iceandfire:tide_teal_helmet	Tide Guardian Helmet	durability 330, armor +4 head, armor_toughness +2.5 head, epicfight:stamina -1.5 head, epicfight_poise:poise +15 head, integrated_superheroes:ability_damage +8% head	recipe crafting_shaped×1 [iceandfire:tide_teal_helmet]
+item	iceandfire:tide_teal_leggings	Tide Guardian Leggings	durability 450, armor +7 legs, armor_toughness +2.5 legs, epicfight:stamina -3 legs, epicfight_poise:poise +28 legs, integrated_superheroes:ability_damage +8% legs	recipe crafting_shaped×1 [iceandfire:tide_teal_leggings]
+item	iceandfire:tide_trident	Tide Trident	durability 400, attack_damage +12 mainhand, attack_speed -2.9 mainhand, epicfight:stamina -3 mainhand, epicfight_poise:poise_damage +200 mainhand, epicfight_poise:stance_damage +10 mainhand	recipe crafting_shaped×1 [iceandfire:tide_trident]
+item	iceandfire:tide_trident_inventory	Tide Trident
+item	iceandfire:troll_leather_forest	Forest Troll Leather		loot iceandfire:entities/troll_forest	4: iceandfire:forest_troll_leather_boots, iceandfire:forest_troll_leather_chestplate (+2)
+item	iceandfire:troll_leather_frost	Frost Troll Leather		loot iceandfire:chest/mausoleum_chest, iceandfire:entities/troll_frost	4: iceandfire:frost_troll_leather_boots, iceandfire:frost_troll_leather_chestplate (+2)
+item	iceandfire:troll_leather_mountain	Mountain Troll Leather		loot iceandfire:entities/troll_mountain	4: iceandfire:mountain_troll_leather_boots, iceandfire:mountain_troll_leather_chestplate (+2)
+item	iceandfire:troll_skull	Troll Skull		loot iceandfire:entities/troll_forest, iceandfire:entities/troll_frost, iceandfire:entities/troll_mountain
+item	iceandfire:troll_tusk	Troll Tusk		loot iceandfire:chest/mausoleum_chest, iceandfire:chest/village_scribe, iceandfire:entities/troll_forest (+2)	5: iceandfire:banners/banner_pattern_troll, iceandfire:forest_troll_leather_helmet (+3)
+item	iceandfire:troll_weapon_axe	Troll's Axe	durability 300, attack_damage +16 mainhand, attack_speed -3.5 mainhand, epicfight:stamina -3 mainhand, epicfight_poise:poise_damage +200 mainhand, epicfight_poise:stance_damage +10 mainhand
+item	iceandfire:troll_weapon_column	Troll's Stone Column	durability 300, attack_damage +16 mainhand, attack_speed -3.5 mainhand, epicfight:stamina -3 mainhand, epicfight_poise:poise_damage +200 mainhand, epicfight_poise:stance_damage +10 mainhand
+item	iceandfire:troll_weapon_column_forest	Troll's Mossy Column	durability 300, attack_damage +16 mainhand, attack_speed -3.5 mainhand, epicfight:stamina -3 mainhand, epicfight_poise:poise_damage +200 mainhand, epicfight_poise:stance_damage +10 mainhand
+item	iceandfire:troll_weapon_column_frost	Troll's Frosted Col	durability 300, attack_damage +16 mainhand, attack_speed -3.5 mainhand, epicfight:stamina -3 mainhand, epicfight_poise:poise_damage +200 mainhand, epicfight_poise:stance_damage +10 mainhand
+item	iceandfire:troll_weapon_hammer	Troll's Hammer	durability 300, attack_damage +16 mainhand, attack_speed -3.5 mainhand, epicfight:stamina -3 mainhand, epicfight_poise:poise_damage +200 mainhand, epicfight_poise:stance_damage +10 mainhand
+item	iceandfire:troll_weapon_trunk	Troll's Tree Trunk	durability 300, attack_damage +16 mainhand, attack_speed -3.5 mainhand, epicfight:stamina -3 mainhand, epicfight_poise:poise_damage +200 mainhand, epicfight_poise:stance_damage +10 mainhand
+item	iceandfire:troll_weapon_trunk_frost	Troll's Frosted Tree Trunk	durability 300, attack_damage +16 mainhand, attack_speed -3.5 mainhand, epicfight:stamina -3 mainhand, epicfight_poise:poise_damage +200 mainhand, epicfight_poise:stance_damage +10 mainhand
+item	iceandfire:weezer_blue_album	Weezer			1: iceandfire:banners/banner_pattern_weezer
+item	iceandfire:wither_shard	Witherbone Shard		recipe crafting_shapeless×1 [iceandfire:wither_shard]	2: iceandfire:cockatrice_scepter, iceandfire:dragonbone_arrow
+item	iceandfire:witherbone	Witherbone		loot iceandfire:chest/mausoleum_chest, iceandfire:entities/cockatrice	41: apotheosis:gateways/tiered/frontier, destiny:gun/bad_juju (+39)
+profession	iceandfire:scribe			registry minecraft:villager_profession
+structure	iceandfire:cyclops_cave		iceandfire:cyclops_cave, surface_structures	iceandfire:cyclops_cave spacing 32/12; 10 biomes: ars_elemental:cascading_forest, biomeswevegone:basalt_barrera, biomeswevegone:dacite_shore (+7)
+structure	iceandfire:fire_dragon_cave		iceandfire:fire_dragon_cave, underground_structures	iceandfire:dragon_cave spacing 36/24; 37 biomes: betternether:bone_reef, betternether:crimson_glowing_woods, betternether:crimson_pinewood (+34)
+structure	iceandfire:fire_dragon_roost		iceandfire:fire_dragon_roost, surface_structures	iceandfire:dragon_roost spacing 30/12; 37 biomes: betternether:bone_reef, betternether:crimson_glowing_woods, betternether:crimson_pinewood (+34)
+structure	iceandfire:gorgon_temple		iceandfire:gorgon_temple, surface_structures	iceandfire:gorgon_temple spacing 64/24; 10 biomes: ars_elemental:cascading_forest, biomeswevegone:basalt_barrera, biomeswevegone:dacite_shore (+7)
+structure	iceandfire:graveyard		iceandfire:graveyard, surface_structures	iceandfire:graveyard spacing 56/28; 197 biomes: minecraft:badlands, minecraft:bamboo_jungle, minecraft:birch_forest (+194)
+structure	iceandfire:hydra_cave		iceandfire:hydra_cave, surface_structures	iceandfire:hydra_cave spacing 32/12; 15 biomes: ars_elemental:cascading_forest, biomeswevegone:bayou, biomeswevegone:cypress_swamplands (+12)
+structure	iceandfire:ice_dragon_cave		iceandfire:ice_dragon_cave, underground_structures	iceandfire:dragon_cave spacing 36/24; 93 biomes: biomeswevegone:black_forest, biomeswevegone:canadian_shield, biomeswevegone:cika_woods (+90)
+structure	iceandfire:ice_dragon_roost		iceandfire:ice_dragon_roost, surface_structures	iceandfire:dragon_roost spacing 30/12; 93 biomes: biomeswevegone:black_forest, biomeswevegone:canadian_shield, biomeswevegone:cika_woods (+90)
+structure	iceandfire:lightning_dragon_cave		iceandfire:lightning_dragon_cave, underground_structures	iceandfire:dragon_cave spacing 36/24; 58 biomes: ars_elemental:cascading_forest, ars_elemental:flourishing_forest, biomeswevegone:araucaria_savanna (+55)
+structure	iceandfire:lightning_dragon_roost		iceandfire:lightning_dragon_roost, surface_structures	iceandfire:dragon_roost spacing 30/12; 58 biomes: ars_elemental:cascading_forest, ars_elemental:flourishing_forest, biomeswevegone:araucaria_savanna (+55)
+structure	iceandfire:mausoleum		iceandfire:mausoleum, surface_structures	iceandfire:mausoleum spacing 64/24; 93 biomes: biomeswevegone:black_forest, biomeswevegone:canadian_shield, biomeswevegone:cika_woods (+90)
+structure	iceandfire:pixie_village		iceandfire:pixie_village, surface_structures	iceandfire:pixie_village spacing 16/8; 37 biomes: betternether:bone_reef, betternether:crimson_glowing_woods, betternether:crimson_pinewood (+34)
+structure	iceandfire:siren_island		iceandfire:siren_island, surface_structures	iceandfire:siren_island spacing 60/24; 16 biomes: biomeswevegone:dead_sea, biomeswevegone:lush_stacks, minecraft:cold_ocean (+13)

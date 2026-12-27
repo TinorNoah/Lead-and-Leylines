@@ -1,0 +1,5 @@
+kind	id	name	stats	obtain	used_in
+profession	dynamicvillage:hydraulic_engineer			registry minecraft:villager_profession
+profession	dynamicvillage:mechanical_engineer			registry minecraft:villager_profession
+profession	dynamicvillage:miner			registry minecraft:villager_profession
+profession	dynamicvillage:train_mechanic			registry minecraft:villager_profession

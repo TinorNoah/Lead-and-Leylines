@@ -1,0 +1,534 @@
+kind	id	name	stats	obtain	used_in
+block	eclipse_arcana:conjured_crystal	Conjured Crystal	hardness 1.5
+block	eclipse_arcana:war_trophy	War Trophy	hardness 3
+effect	eclipse_arcana:asleep	Asleep
+effect	eclipse_arcana:bloodlust	Bloodlust
+effect	eclipse_arcana:brittle	Brittle
+effect	eclipse_arcana:crystallized	Crystal Armor
+effect	eclipse_arcana:daydream	Daydreaming
+effect	eclipse_arcana:desynced	Desynced
+effect	eclipse_arcana:diamond_skin	Diamond Skin
+effect	eclipse_arcana:dream_shrunk	Dream-Shrunk
+effect	eclipse_arcana:drowsy	Drowsy
+effect	eclipse_arcana:eclipsed	Eclipsed
+effect	eclipse_arcana:encased	Encased
+effect	eclipse_arcana:ethereal	Ethereal
+effect	eclipse_arcana:excited	Excited State
+effect	eclipse_arcana:feral	Feral
+effect	eclipse_arcana:focused	Focused
+effect	eclipse_arcana:heavy	Heavy
+effect	eclipse_arcana:house_cut	House Cut
+effect	eclipse_arcana:hysteria	Hysteria
+effect	eclipse_arcana:ionized	Ionized
+effect	eclipse_arcana:kindred	Kindred Spirits
+effect	eclipse_arcana:lucid	Lucid
+effect	eclipse_arcana:lucky_streak	Lucky Streak
+effect	eclipse_arcana:maglev	Maglev
+effect	eclipse_arcana:meltdown	Meltdown
+effect	eclipse_arcana:misdealt	Misdealt
+effect	eclipse_arcana:moonlit	Moonlit
+effect	eclipse_arcana:moonstruck	Moonstruck
+effect	eclipse_arcana:quickened	Quickened
+effect	eclipse_arcana:refracting	Refracting
+effect	eclipse_arcana:restless_dead	Restless Dead
+effect	eclipse_arcana:severed	Severed
+effect	eclipse_arcana:silvered	Silvered
+effect	eclipse_arcana:soaked	Soaked
+effect	eclipse_arcana:spirit	Spirit
+effect	eclipse_arcana:split	Split
+effect	eclipse_arcana:stacked_deck	Stacked Deck
+effect	eclipse_arcana:terrified	Terrified
+effect	eclipse_arcana:time_frozen	Time Frozen
+effect	eclipse_arcana:time_slowed	Time Slowed
+effect	eclipse_arcana:veiled	Night Veil
+effect	eclipse_arcana:void_magnet	Void Magnet
+effect	eclipse_arcana:water_walking	Tidewalking
+entity	eclipse_arcana:atomic_adept	Atomic Adept	monster, health 70, damage -3, armor 8	spawns in 2 biomes: minecraft:deep_dark, minecraft:dripstone_caves	loot eclipse_arcana:entities/atomic_adept
+entity	eclipse_arcana:atomic_mount	Bound Fissionling	misc, health 30, armor 2
+entity	eclipse_arcana:card_mount	Bound Deckling	misc, health 28, armor 2
+entity	eclipse_arcana:cardsharp	Cardsharp	monster, health 70, damage -3, armor 4	spawns in 4 biomes: minecraft:birch_forest, minecraft:dark_forest, minecraft:forest (+1)	loot eclipse_arcana:entities/cardsharp
+entity	eclipse_arcana:chrono_mount	Bound Tickshell	misc, health 40, armor 2
+entity	eclipse_arcana:clockwright	Clockwright	creature, health 60, damage 3	placed in eclipse_arcana:stopped_hour
+entity	eclipse_arcana:court_card	Court Card	misc, health 30, damage 4, armor 2
+entity	eclipse_arcana:covenant_mage	Covenant Mage	creature, health 120, damage 6, armor 8
+entity	eclipse_arcana:croupier	Croupier	creature, health 60, damage 3	placed in eclipse_arcana:gilded_ace
+entity	eclipse_arcana:crystal_mount	Bound Prismback	misc, health 50, armor 8
+entity	eclipse_arcana:crystal_turret	Crystal Turret	monster, health 24, damage 2, armor 4
+entity	eclipse_arcana:deckling	Deckling	creature, health 12	spawns in 2 biomes: minecraft:desert, minecraft:savanna	loot eclipse_arcana:entities/deckling
+entity	eclipse_arcana:dream_copy	The Somnambulist	misc, health 50, damage 2
+entity	eclipse_arcana:dream_decoy	Dream Decoy	misc, health 1
+entity	eclipse_arcana:dream_mount	Bound Driftwool	misc, health 26, armor 2
+entity	eclipse_arcana:dream_peddler	Dream Peddler	creature, health 60, damage 3	placed in eclipse_arcana:somnolent_manor
+entity	eclipse_arcana:driftwool	Driftwool	creature, health 14	spawns in 4 biomes: minecraft:birch_forest, minecraft:flower_forest, minecraft:meadow (+1)	loot eclipse_arcana:entities/driftwool
+entity	eclipse_arcana:fissionling	Fissionling	monster, health 6, damage 2	spawns in 4 biomes: minecraft:desert, minecraft:savanna, minecraft:savanna_plateau (+1)	loot eclipse_arcana:entities/fissionling
+entity	eclipse_arcana:gemcutter	Gemcutter	creature, health 60, damage 3	placed in eclipse_arcana:hollow_geode
+entity	eclipse_arcana:gloomray	Gloomray	monster, health 22, damage 5	spawns in 9 biomes: minecraft:badlands, minecraft:end_barrens, minecraft:end_highlands (+6)	loot eclipse_arcana:entities/gloomray
+entity	eclipse_arcana:hourwarden	Hourwarden	monster, health 85, damage -3, armor 8	spawns in 4 biomes: minecraft:badlands, minecraft:desert, minecraft:eroded_badlands (+1)	loot eclipse_arcana:entities/hourwarden
+entity	eclipse_arcana:isotope_broker	Isotope Broker	creature, health 60, damage 3	placed in eclipse_arcana:containment_site
+entity	eclipse_arcana:lunar_mount	Bound Moonstag	misc, health 30, armor 2
+entity	eclipse_arcana:matron_shade	Shade	monster, health 40, damage 3
+entity	eclipse_arcana:matron_soul	Captured Soul	misc, health 8, damage 2
+entity	eclipse_arcana:moonblade	Moonblade	monster, health 75, damage -3, armor 5	spawns in 6 biomes: minecraft:plains, minecraft:savanna, minecraft:snowy_plains (+3)	loot eclipse_arcana:entities/moonblade
+entity	eclipse_arcana:moonstag	Moonstag	creature, health 30, damage 7	spawns in 6 biomes: minecraft:cherry_grove, minecraft:grove, minecraft:meadow (+3)	loot eclipse_arcana:entities/moonstag
+entity	eclipse_arcana:night_terror	Night Terror	misc, health 20
+entity	eclipse_arcana:nightmare_weaver	Nightmare Weaver	monster, health 70, damage -3, armor 4	spawns in 4 biomes: minecraft:cherry_grove, minecraft:flower_forest, minecraft:meadow (+1)	loot eclipse_arcana:entities/nightmare_weaver
+entity	eclipse_arcana:pendulum_anchor	Pendulum Anchor	misc, health 50, damage 2, armor 6
+entity	eclipse_arcana:prism_sentinel	Prism Sentinel	monster, health 95, damage -3, armor 12	spawns in 2 biomes: minecraft:dripstone_caves, minecraft:lush_caves	loot eclipse_arcana:entities/prism_sentinel
+entity	eclipse_arcana:prismback_crab	Prismback Crab	monster, health 24, damage 5, armor 8	spawns in 8 biomes: minecraft:dripstone_caves, minecraft:grove, minecraft:jagged_peaks (+5)	loot eclipse_arcana:entities/prismback_crab
+entity	eclipse_arcana:reef_serpent	Reef Serpent	monster, health 30, damage 6	spawns in 5 biomes: minecraft:deep_lukewarm_ocean, minecraft:deep_ocean, minecraft:lukewarm_ocean (+2)	loot eclipse_arcana:entities/reef_serpent
+entity	eclipse_arcana:reliquarian	Reliquarian	creature, health 60, damage 3	placed in eclipse_arcana:whispering_ossuary
+entity	eclipse_arcana:resonator	Resonator	misc, health 100, damage 2
+entity	eclipse_arcana:severed_spirit	Severed Spirit	misc, health 20
+entity	eclipse_arcana:soul_mount	Bound Wraithhound	misc, health 26, armor 2
+entity	eclipse_arcana:soul_reaper	Soul Reaper	monster, health 80, damage -3, armor 6	spawns in 2 biomes: minecraft:deep_dark, minecraft:soul_sand_valley	loot eclipse_arcana:entities/soul_reaper
+entity	eclipse_arcana:specimen_zero	Specimen Zero	monster, health 650, damage 14, armor 8		loot eclipse_arcana:entities/specimen_zero
+entity	eclipse_arcana:spell_turret	Spell Turret	misc, health 100, damage 1
+entity	eclipse_arcana:star_chartist	Star Chartist	creature, health 60, damage 3	placed in eclipse_arcana:moonseer_observatory
+entity	eclipse_arcana:the_clockwright	The Clockwright	monster, health 600, damage 12, armor 10		loot eclipse_arcana:entities/the_clockwright
+entity	eclipse_arcana:the_eclipse_hart	The Eclipse Hart	monster, health 660, damage 12, armor 8		loot eclipse_arcana:entities/the_eclipse_hart
+entity	eclipse_arcana:the_geode_heart	The Geode Heart	monster, health 600, damage 12, armor 12		loot eclipse_arcana:entities/the_geode_heart
+entity	eclipse_arcana:the_house	The House	monster, health 560, damage 9, armor 6		loot eclipse_arcana:entities/the_house
+entity	eclipse_arcana:the_opposite	Your Opposite	monster, health 200, damage 4
+entity	eclipse_arcana:the_ossuary_matron	The Ossuary Matron	monster, health 620, damage 10, armor 6		loot eclipse_arcana:entities/the_ossuary_matron
+entity	eclipse_arcana:the_somnambulist	The Somnambulist	monster, health 600, damage 10, armor 6		loot eclipse_arcana:entities/the_somnambulist
+entity	eclipse_arcana:the_tidecaller	The Tidecaller	monster, health 640, damage 11, armor 8		loot eclipse_arcana:entities/the_tidecaller
+entity	eclipse_arcana:the_unlit_sovereign	The Unlit Sovereign	monster, health 700, damage 12, armor 10		loot eclipse_arcana:entities/the_unlit_sovereign
+entity	eclipse_arcana:tickshell	Tickshell	creature, health 32, damage 4, armor 8	spawns in 3 biomes: minecraft:meadow, minecraft:plains, minecraft:sunflower_plains	loot eclipse_arcana:entities/tickshell
+entity	eclipse_arcana:tide_warden	Tide Warden	monster, health 80, damage -3, armor 6	spawns in 5 biomes: minecraft:beach, minecraft:mangrove_swamp, minecraft:river (+2)	loot eclipse_arcana:entities/tide_warden
+entity	eclipse_arcana:tidemonger	Tidemonger	creature, health 60, damage 3	placed in eclipse_arcana:tidecaller_rotunda
+entity	eclipse_arcana:town_worker	Worker	creature, health 20, damage 2
+entity	eclipse_arcana:void_archivist	Void Archivist	creature, health 60, damage 3	placed in eclipse_arcana:event_horizon, eclipse_arcana:event_horizon_end
+entity	eclipse_arcana:void_mount	Bound Gloomray	misc, health 30, armor 2
+entity	eclipse_arcana:void_stalker	Void Stalker	monster, health 80, damage -3, armor 6	spawns in 8 biomes: minecraft:end_barrens, minecraft:end_highlands, minecraft:end_midlands (+5)	loot eclipse_arcana:entities/void_stalker
+entity	eclipse_arcana:water_mount	Tideboard	misc, health 24, armor 2
+entity	eclipse_arcana:wraithhound	Wraithhound	monster, health 18, damage 4	spawns in 4 biomes: minecraft:dark_forest, minecraft:old_growth_pine_taiga, minecraft:old_growth_spruce_taiga (+1)	loot eclipse_arcana:entities/wraithhound
+entity-other	eclipse_arcana:atomic_core	Atomic	misc
+entity-other	eclipse_arcana:card_guard	Dealt In	misc
+entity-other	eclipse_arcana:card_spread	Card Spread	misc
+entity-other	eclipse_arcana:card_trick	entity.eclipse_arcana.card_trick	misc
+entity-other	eclipse_arcana:conjured_weapon	entity.eclipse_arcana.conjured_weapon	misc
+entity-other	eclipse_arcana:flood_water	Flood	misc
+entity-other	eclipse_arcana:leviathan	Leviathan	misc
+entity-other	eclipse_arcana:scrying_shard	Scrying Shard	misc
+entity-other	eclipse_arcana:slot_machine	Slot Machine	misc
+entity-other	eclipse_arcana:spell_projectile	Spell Projectile	misc
+entity-other	eclipse_arcana:spell_visual	Spell Effect	misc
+entity-other	eclipse_arcana:stuck_card	entity.eclipse_arcana.stuck_card	misc
+entity-other	eclipse_arcana:surfboard	Surfboard	misc
+entity-other	eclipse_arcana:tide_serpent	The Tidecaller's Serpent	misc
+entity-other	eclipse_arcana:water_splash	Splash	misc
+entity-other	eclipse_arcana:water_whip	entity.eclipse_arcana.water_whip	misc
+item	eclipse_arcana:atomic_adept_spawn_egg	Atomic Adept Spawn Egg
+item	eclipse_arcana:atomic_covenant_altar	Atomic Covenant Altar
+item	eclipse_arcana:atomic_covenant_codex	Atomic Covenant Codex
+item	eclipse_arcana:atomic_covenant_pendant	Atomic Covenant Pendant
+item	eclipse_arcana:atomic_mount_sigil	Fissionling Sigil		recipe crafting_shaped×1 [eclipse_arcana:atomic_mount_sigil]
+item	eclipse_arcana:atomic_ring	Isotope Ring		recipe crafting_shaped×1 [eclipse_arcana:atomic_ring]; loot eclipse_arcana:chests/structures/containment_site_secret, eclipse_arcana:chests/structures/containment_site_vault
+item	eclipse_arcana:atomic_rune	Atomic Rune		recipe crafting_shaped×1 [eclipse_arcana:atomic_rune]; loot eclipse_arcana:chests/structures/containment_site_secret, eclipse_arcana:chests/structures/containment_site_storage, eclipse_arcana:chests/structures/containment_site_vault (+2)	9: eclipse_arcana:atomic_mount_sigil, eclipse_arcana:atomic_upgrade_orb (+7)
+item	eclipse_arcana:atomic_spell_book	Reactor Codex		recipe crafting_shaped×1 [eclipse_arcana:atomic_spell_book]; loot eclipse_arcana:chests/structures/containment_site_secret, eclipse_arcana:chests/structures/containment_site_vault
+item	eclipse_arcana:atomic_upgrade_orb	Atomic Upgrade Orb		recipe crafting_shaped×1 [eclipse_arcana:atomic_upgrade_orb]; loot eclipse_arcana:chests/structures/containment_site_secret, eclipse_arcana:chests/structures/containment_site_vault, eclipse_arcana:entities/specimen_zero
+item	eclipse_arcana:bone_rosary	Bone Rosary		recipe crafting_shaped×1 [eclipse_arcana:bone_rosary]; loot eclipse_arcana:entities/the_ossuary_matron
+item	eclipse_arcana:card_covenant_altar	Card Covenant Altar
+item	eclipse_arcana:card_covenant_codex	Card Covenant Codex
+item	eclipse_arcana:card_covenant_pendant	Card Covenant Pendant
+item	eclipse_arcana:card_mount_sigil	Deckling Sigil		recipe crafting_shaped×1 [eclipse_arcana:card_mount_sigil]
+item	eclipse_arcana:card_ring	Gambler's Signet		recipe crafting_shaped×1 [eclipse_arcana:card_ring]; loot eclipse_arcana:chests/structures/gilded_ace_secret, eclipse_arcana:chests/structures/gilded_ace_vault
+item	eclipse_arcana:card_rune	Card Rune		recipe crafting_shaped×1 [eclipse_arcana:card_rune]; loot eclipse_arcana:chests/structures/gilded_ace_secret, eclipse_arcana:chests/structures/gilded_ace_storage, eclipse_arcana:chests/structures/gilded_ace_vault (+2)	8: eclipse_arcana:card_mount_sigil, eclipse_arcana:card_upgrade_orb (+6)
+item	eclipse_arcana:card_spell_book	The Dealer's Deck		recipe crafting_shaped×1 [eclipse_arcana:card_spell_book]; loot eclipse_arcana:chests/structures/gilded_ace_secret, eclipse_arcana:chests/structures/gilded_ace_vault
+item	eclipse_arcana:card_upgrade_orb	Card Upgrade Orb		recipe crafting_shaped×1 [eclipse_arcana:card_upgrade_orb]; loot eclipse_arcana:chests/structures/gilded_ace_secret, eclipse_arcana:chests/structures/gilded_ace_vault, eclipse_arcana:entities/the_house
+item	eclipse_arcana:cardmaster_boots	Cardmaster Shoes	durability 481, armor +3 feet, armor_toughness +0 feet, irons_spellbooks:max_mana +125 feet, eclipse_arcana:card_spell_power +10% feet, irons_spellbooks:spell_power +5% feet, epicfight:stamina -0.75 feet, epicfight_poise:poise +12 feet	recipe crafting_shaped×1 [eclipse_arcana:cardmaster_boots]; loot eclipse_arcana:chests/structures/gilded_ace_secret, eclipse_arcana:chests/structures/gilded_ace_vault
+item	eclipse_arcana:cardmaster_chestplate	Cardmaster Tailcoat	durability 592, armor +8 chest, armor_toughness +0 chest, irons_spellbooks:max_mana +125 chest, eclipse_arcana:card_spell_power +10% chest, irons_spellbooks:spell_power +5% chest, epicfight:stamina -2.25 chest, epicfight_poise:poise +32 chest	recipe crafting_shaped×1 [eclipse_arcana:cardmaster_chestplate]; loot eclipse_arcana:chests/structures/gilded_ace_secret, eclipse_arcana:chests/structures/gilded_ace_vault
+item	eclipse_arcana:cardmaster_helmet	Cardmaster Top Hat	durability 407, armor +3 head, armor_toughness +0 head, irons_spellbooks:max_mana +125 head, eclipse_arcana:card_spell_power +10% head, irons_spellbooks:spell_power +5% head, epicfight:stamina -0.75 head, epicfight_poise:poise +12 head	recipe crafting_shaped×1 [eclipse_arcana:cardmaster_helmet]; loot eclipse_arcana:chests/structures/gilded_ace_secret, eclipse_arcana:chests/structures/gilded_ace_vault
+item	eclipse_arcana:cardmaster_leggings	Cardmaster Trousers	durability 555, armor +6 legs, armor_toughness +0 legs, irons_spellbooks:max_mana +125 legs, eclipse_arcana:card_spell_power +10% legs, irons_spellbooks:spell_power +5% legs, epicfight:stamina -2.25 legs, epicfight_poise:poise +24 legs	recipe crafting_shaped×1 [eclipse_arcana:cardmaster_leggings]; loot eclipse_arcana:chests/structures/gilded_ace_secret, eclipse_arcana:chests/structures/gilded_ace_vault
+item	eclipse_arcana:cardsharp_spawn_egg	Cardsharp Spawn Egg
+item	eclipse_arcana:chrono_covenant_altar	Chrono Covenant Altar
+item	eclipse_arcana:chrono_covenant_codex	Chrono Covenant Codex
+item	eclipse_arcana:chrono_covenant_pendant	Chrono Covenant Pendant
+item	eclipse_arcana:chrono_mount_sigil	Tickshell Sigil		recipe crafting_shaped×1 [eclipse_arcana:chrono_mount_sigil]
+item	eclipse_arcana:chrono_ring	Clockwork Ring		recipe crafting_shaped×1 [eclipse_arcana:chrono_ring]; loot eclipse_arcana:chests/structures/stopped_hour_secret, eclipse_arcana:chests/structures/stopped_hour_vault
+item	eclipse_arcana:chrono_rune	Chrono Rune		recipe crafting_shaped×1 [eclipse_arcana:chrono_rune]; loot eclipse_arcana:chests/structures/stopped_hour_secret, eclipse_arcana:chests/structures/stopped_hour_storage, eclipse_arcana:chests/structures/stopped_hour_vault (+2)	9: eclipse_arcana:chrono_mount_sigil, eclipse_arcana:chrono_upgrade_orb (+7)
+item	eclipse_arcana:chrono_spell_book	Chronicle of Hours		recipe crafting_shaped×1 [eclipse_arcana:chrono_spell_book]; loot eclipse_arcana:chests/structures/stopped_hour_secret, eclipse_arcana:chests/structures/stopped_hour_vault
+item	eclipse_arcana:chrono_upgrade_orb	Chrono Upgrade Orb		recipe crafting_shaped×1 [eclipse_arcana:chrono_upgrade_orb]; loot eclipse_arcana:chests/structures/stopped_hour_secret, eclipse_arcana:chests/structures/stopped_hour_vault, eclipse_arcana:entities/the_clockwright
+item	eclipse_arcana:chronomancer_boots	Chronomancer Boots	durability 481, armor +3 feet, armor_toughness +0 feet, irons_spellbooks:max_mana +125 feet, eclipse_arcana:chrono_spell_power +10% feet, irons_spellbooks:spell_power +5% feet, epicfight:stamina -0.75 feet, epicfight_poise:poise +12 feet	recipe crafting_shaped×1 [eclipse_arcana:chronomancer_boots]; loot eclipse_arcana:chests/structures/stopped_hour_secret, eclipse_arcana:chests/structures/stopped_hour_vault
+item	eclipse_arcana:chronomancer_chestplate	Chronomancer Coat	durability 592, armor +8 chest, armor_toughness +0 chest, irons_spellbooks:max_mana +125 chest, eclipse_arcana:chrono_spell_power +10% chest, irons_spellbooks:spell_power +5% chest, epicfight:stamina -2.25 chest, epicfight_poise:poise +32 chest	recipe crafting_shaped×1 [eclipse_arcana:chronomancer_chestplate]; loot eclipse_arcana:chests/structures/stopped_hour_secret, eclipse_arcana:chests/structures/stopped_hour_vault
+item	eclipse_arcana:chronomancer_helmet	Chronomancer Hat	durability 407, armor +3 head, armor_toughness +0 head, irons_spellbooks:max_mana +125 head, eclipse_arcana:chrono_spell_power +10% head, irons_spellbooks:spell_power +5% head, epicfight:stamina -0.75 head, epicfight_poise:poise +12 head	recipe crafting_shaped×1 [eclipse_arcana:chronomancer_helmet]; loot eclipse_arcana:chests/structures/stopped_hour_secret, eclipse_arcana:chests/structures/stopped_hour_vault
+item	eclipse_arcana:chronomancer_leggings	Chronomancer Trousers	durability 555, armor +6 legs, armor_toughness +0 legs, irons_spellbooks:max_mana +125 legs, eclipse_arcana:chrono_spell_power +10% legs, irons_spellbooks:spell_power +5% legs, epicfight:stamina -2.25 legs, epicfight_poise:poise +24 legs	recipe crafting_shaped×1 [eclipse_arcana:chronomancer_leggings]; loot eclipse_arcana:chests/structures/stopped_hour_secret, eclipse_arcana:chests/structures/stopped_hour_vault
+item	eclipse_arcana:clockhand_rapier	Clockhand Rapier	durability 1561, attack_damage +6 mainhand, attack_speed -1.8 mainhand, eclipse_arcana:chrono_spell_power +10% mainhand, irons_spellbooks:cooldown_reduction +10% mainhand, epicfight_poise:poise_damage +50 mainhand, epicfight_poise:stance_damage +4 mainhand	recipe crafting_shaped×1 [eclipse_arcana:clockhand_rapier]; loot eclipse_arcana:chests/structures/stopped_hour_secret, eclipse_arcana:chests/structures/stopped_hour_vault
+item	eclipse_arcana:clockwright_altar	Clockwright's Altar
+item	eclipse_arcana:clockwright_spawn_egg	Clockwright Spawn Egg
+item	eclipse_arcana:collapsed_star	Collapsed Star		recipe crafting_shaped×1 [eclipse_arcana:collapsed_star]; loot eclipse_arcana:entities/the_unlit_sovereign
+item	eclipse_arcana:combo_shard	Combo Shard		loot eclipse_arcana:chests/combo_shards, eclipse_arcana:chests/structures/containment_site_secret, eclipse_arcana:chests/structures/containment_site_vault (+16)
+item	eclipse_arcana:containment_boots	Containment Boots	durability 481, armor +3 feet, armor_toughness +0 feet, irons_spellbooks:max_mana +125 feet, eclipse_arcana:atomic_spell_power +10% feet, irons_spellbooks:spell_power +5% feet, epicfight:stamina -0.75 feet, epicfight_poise:poise +12 feet	recipe crafting_shaped×1 [eclipse_arcana:containment_boots]; loot eclipse_arcana:chests/structures/containment_site_secret, eclipse_arcana:chests/structures/containment_site_vault
+item	eclipse_arcana:containment_chestplate	Containment Coat	durability 592, armor +8 chest, armor_toughness +0 chest, irons_spellbooks:max_mana +125 chest, eclipse_arcana:atomic_spell_power +10% chest, irons_spellbooks:spell_power +5% chest, epicfight:stamina -2.25 chest, epicfight_poise:poise +32 chest	recipe crafting_shaped×1 [eclipse_arcana:containment_chestplate]; loot eclipse_arcana:chests/structures/containment_site_secret, eclipse_arcana:chests/structures/containment_site_vault
+item	eclipse_arcana:containment_helmet	Containment Hood	durability 407, armor +3 head, armor_toughness +0 head, irons_spellbooks:max_mana +125 head, eclipse_arcana:atomic_spell_power +10% head, irons_spellbooks:spell_power +5% head, epicfight:stamina -0.75 head, epicfight_poise:poise +12 head	recipe crafting_shaped×1 [eclipse_arcana:containment_helmet]; loot eclipse_arcana:chests/structures/containment_site_secret, eclipse_arcana:chests/structures/containment_site_vault
+item	eclipse_arcana:containment_leggings	Containment Trousers	durability 555, armor +6 legs, armor_toughness +0 legs, irons_spellbooks:max_mana +125 legs, eclipse_arcana:atomic_spell_power +10% legs, irons_spellbooks:spell_power +5% legs, epicfight:stamina -2.25 legs, epicfight_poise:poise +24 legs	recipe crafting_shaped×1 [eclipse_arcana:containment_leggings]; loot eclipse_arcana:chests/structures/containment_site_secret, eclipse_arcana:chests/structures/containment_site_vault
+item	eclipse_arcana:convergence_prism	Convergence Prism		recipe crafting_shapeless×1 [eclipse_arcana:convergence_prism]; loot irons_spellbooks:magic_items/all_focuses
+item	eclipse_arcana:convergence_ring	Ninefold Ring
+item	eclipse_arcana:convergence_spell_book	Ninefold Codex
+item	eclipse_arcana:covenant_mark	Covenant Mark
+item	eclipse_arcana:crescent_saber	Crescent Saber	durability 1561, attack_damage +6 mainhand, attack_speed -2.1 mainhand, eclipse_arcana:lunar_spell_power +10% mainhand, irons_spellbooks:mana_regen +10% mainhand, epicfight_poise:poise_damage +75 mainhand, epicfight_poise:stance_damage +6 mainhand	recipe crafting_shaped×1 [eclipse_arcana:crescent_saber]; loot eclipse_arcana:chests/structures/moonseer_observatory_secret, eclipse_arcana:chests/structures/moonseer_observatory_vault
+item	eclipse_arcana:croupier_spawn_egg	Croupier Spawn Egg
+item	eclipse_arcana:crystal_covenant_altar	Crystal Covenant Altar
+item	eclipse_arcana:crystal_covenant_codex	Crystal Covenant Codex
+item	eclipse_arcana:crystal_covenant_pendant	Crystal Covenant Pendant
+item	eclipse_arcana:crystal_mount_sigil	Prismback Sigil		recipe crafting_shaped×1 [eclipse_arcana:crystal_mount_sigil]
+item	eclipse_arcana:crystal_ring	Prism Ring		recipe crafting_shaped×1 [eclipse_arcana:crystal_ring]; loot eclipse_arcana:chests/structures/hollow_geode_secret, eclipse_arcana:chests/structures/hollow_geode_vault
+item	eclipse_arcana:crystal_rune	Crystal Rune		recipe crafting_shaped×1 [eclipse_arcana:crystal_rune]; loot eclipse_arcana:chests/structures/hollow_geode_secret, eclipse_arcana:chests/structures/hollow_geode_storage, eclipse_arcana:chests/structures/hollow_geode_vault (+2)	9: eclipse_arcana:crystal_mount_sigil, eclipse_arcana:crystal_upgrade_orb (+7)
+item	eclipse_arcana:crystal_spell_book	Prismatic Codex		recipe crafting_shaped×1 [eclipse_arcana:crystal_spell_book]; loot eclipse_arcana:chests/structures/hollow_geode_secret, eclipse_arcana:chests/structures/hollow_geode_vault
+item	eclipse_arcana:crystal_upgrade_orb	Crystal Upgrade Orb		recipe crafting_shaped×1 [eclipse_arcana:crystal_upgrade_orb]; loot eclipse_arcana:chests/structures/hollow_geode_secret, eclipse_arcana:chests/structures/hollow_geode_vault, eclipse_arcana:entities/the_geode_heart
+item	eclipse_arcana:dealers_edge	Dealer's Edge	durability 1561, attack_damage +6 mainhand, attack_speed -2 mainhand, eclipse_arcana:card_spell_power +10% mainhand, irons_spellbooks:cast_time_reduction +10% mainhand, epicfight_poise:poise_damage +75 mainhand, epicfight_poise:stance_damage +6 mainhand	recipe crafting_shaped×1 [eclipse_arcana:dealers_edge]; loot eclipse_arcana:chests/structures/gilded_ace_secret, eclipse_arcana:chests/structures/gilded_ace_vault
+item	eclipse_arcana:deckling_spawn_egg	Deckling Spawn Egg
+item	eclipse_arcana:dream_covenant_altar	Dream Covenant Altar
+item	eclipse_arcana:dream_covenant_codex	Dream Covenant Codex
+item	eclipse_arcana:dream_covenant_pendant	Dream Covenant Pendant
+item	eclipse_arcana:dream_mount_sigil	Driftwool Sigil		recipe crafting_shaped×1 [eclipse_arcana:dream_mount_sigil]
+item	eclipse_arcana:dream_peddler_spawn_egg	Dream Peddler Spawn Egg
+item	eclipse_arcana:dream_ring	Dreamer's Ring		recipe crafting_shaped×1 [eclipse_arcana:dream_ring]; loot eclipse_arcana:chests/structures/somnolent_manor_secret, eclipse_arcana:chests/structures/somnolent_manor_vault
+item	eclipse_arcana:dream_rune	Dream Rune		recipe crafting_shaped×1 [eclipse_arcana:dream_rune]; loot eclipse_arcana:chests/structures/somnolent_manor_secret, eclipse_arcana:chests/structures/somnolent_manor_storage, eclipse_arcana:chests/structures/somnolent_manor_vault (+2)	8: eclipse_arcana:dream_mount_sigil, eclipse_arcana:dream_upgrade_orb (+6)
+item	eclipse_arcana:dream_spell_book	Dream Journal		recipe crafting_shaped×1 [eclipse_arcana:dream_spell_book]; loot eclipse_arcana:chests/structures/somnolent_manor_secret, eclipse_arcana:chests/structures/somnolent_manor_vault
+item	eclipse_arcana:dream_upgrade_orb	Dream Upgrade Orb		recipe crafting_shaped×1 [eclipse_arcana:dream_upgrade_orb]; loot eclipse_arcana:chests/structures/somnolent_manor_secret, eclipse_arcana:chests/structures/somnolent_manor_vault, eclipse_arcana:entities/the_somnambulist
+item	eclipse_arcana:dreamdust	Dreamdust		recipe crafting_shaped×1 [eclipse_arcana:dreamdust]; loot eclipse_arcana:chests/dream_loot, eclipse_arcana:chests/structures/somnolent_manor_secret, eclipse_arcana:chests/structures/somnolent_manor_storage (+5)	4: eclipse_arcana:dream_mount_sigil, eclipse_arcana:dream_spell_book (+2)
+item	eclipse_arcana:dreamweaver_boots	Dreamweaver Slippers	durability 481, armor +3 feet, armor_toughness +0 feet, irons_spellbooks:max_mana +125 feet, eclipse_arcana:dream_spell_power +10% feet, irons_spellbooks:spell_power +5% feet, epicfight:stamina -0.75 feet, epicfight_poise:poise +12 feet	recipe crafting_shaped×1 [eclipse_arcana:dreamweaver_boots]; loot eclipse_arcana:chests/structures/somnolent_manor_secret, eclipse_arcana:chests/structures/somnolent_manor_vault
+item	eclipse_arcana:dreamweaver_chestplate	Dreamweaver Pajamas	durability 592, armor +8 chest, armor_toughness +0 chest, irons_spellbooks:max_mana +125 chest, eclipse_arcana:dream_spell_power +10% chest, irons_spellbooks:spell_power +5% chest, epicfight:stamina -2.25 chest, epicfight_poise:poise +32 chest	recipe crafting_shaped×1 [eclipse_arcana:dreamweaver_chestplate]; loot eclipse_arcana:chests/structures/somnolent_manor_secret, eclipse_arcana:chests/structures/somnolent_manor_vault
+item	eclipse_arcana:dreamweaver_helmet	Dreamweaver Nightcap	durability 407, armor +3 head, armor_toughness +0 head, irons_spellbooks:max_mana +125 head, eclipse_arcana:dream_spell_power +10% head, irons_spellbooks:spell_power +5% head, epicfight:stamina -0.75 head, epicfight_poise:poise +12 head	recipe crafting_shaped×1 [eclipse_arcana:dreamweaver_helmet]; loot eclipse_arcana:chests/structures/somnolent_manor_secret, eclipse_arcana:chests/structures/somnolent_manor_vault
+item	eclipse_arcana:dreamweaver_leggings	Dreamweaver Trousers	durability 555, armor +6 legs, armor_toughness +0 legs, irons_spellbooks:max_mana +125 legs, eclipse_arcana:dream_spell_power +10% legs, irons_spellbooks:spell_power +5% legs, epicfight:stamina -2.25 legs, epicfight_poise:poise +24 legs	recipe crafting_shaped×1 [eclipse_arcana:dreamweaver_leggings]; loot eclipse_arcana:chests/structures/somnolent_manor_secret, eclipse_arcana:chests/structures/somnolent_manor_vault
+item	eclipse_arcana:driftwool_spawn_egg	Driftwool Spawn Egg
+item	eclipse_arcana:drowned_pearl	Drowned Pearl		loot eclipse_arcana:entities/the_tidecaller
+item	eclipse_arcana:eclipse_antler	Eclipse Antler		loot eclipse_arcana:entities/the_eclipse_hart
+item	eclipse_arcana:eminence	Eminence	durability 2531, attack_damage +8 mainhand, attack_speed -2.2 mainhand, eclipse_arcana:void_spell_power +10% mainhand, irons_spellbooks:max_mana +150 mainhand, epicfight_poise:poise_damage +75 mainhand, epicfight_poise:stance_damage +6 mainhand	loot eclipse_arcana:entities/the_unlit_sovereign
+item	eclipse_arcana:enchanted_deck	Enchanted Deck		recipe crafting_shaped×1 [eclipse_arcana:enchanted_deck]; loot eclipse_arcana:chests/card_loot, eclipse_arcana:chests/structures/gilded_ace_secret, eclipse_arcana:chests/structures/gilded_ace_storage (+5)	4: eclipse_arcana:card_mount_sigil, eclipse_arcana:card_spell_book (+2)
+item	eclipse_arcana:escapement_heart	Escapement Heart		loot eclipse_arcana:entities/the_clockwright
+item	eclipse_arcana:fault_shard	Fault Shard		loot irons_spellbooks:magic_items/all_focuses
+item	eclipse_arcana:fissionling_spawn_egg	Fissionling Spawn Egg
+item	eclipse_arcana:gemcutter_spawn_egg	Gemcutter Spawn Egg
+item	eclipse_arcana:geode_altar	The Geode Heart's Seat
+item	eclipse_arcana:geodebreaker	Geodebreaker	durability 2031, attack_damage +11 mainhand, attack_speed -3.1 mainhand, eclipse_arcana:crystal_spell_power +10% mainhand, irons_spellbooks:spell_resist +10% mainhand, epicfight:stamina -3 mainhand, epicfight_poise:poise_damage +200 mainhand, epicfight_poise:stance_damage +10 mainhand	recipe crafting_shaped×1 [eclipse_arcana:geodebreaker]; loot eclipse_arcana:chests/structures/hollow_geode_secret, eclipse_arcana:chests/structures/hollow_geode_vault
+item	eclipse_arcana:gloomray_spawn_egg	Gloomray Spawn Egg
+item	eclipse_arcana:grimoire	Grimoire of Convergence		recipe crafting_shapeless×1 [eclipse_arcana:grimoire]
+item	eclipse_arcana:hart_altar	The Orrery Plinth
+item	eclipse_arcana:hollow_star_staff	Staff of the Hollow Star	attack_damage +3 mainhand, attack_speed -3 mainhand, eclipse_arcana:void_spell_power +15% mainhand, irons_spellbooks:cooldown_reduction +10% mainhand, irons_spellbooks:spell_power +5% mainhand, epicfight:stamina -3 mainhand, epicfight_poise:poise_damage +200 mainhand	recipe crafting_shaped×1 [eclipse_arcana:hollow_star_staff]; loot eclipse_arcana:chests/structures/event_horizon_secret, eclipse_arcana:chests/structures/event_horizon_vault
+item	eclipse_arcana:holo_projector	Holomap Projector		mined eclipse_arcana:holo_projector
+item	eclipse_arcana:hourwarden_spawn_egg	Hourwarden Spawn Egg
+item	eclipse_arcana:house_altar	Altar of The House
+item	eclipse_arcana:house_marker	The House's Marker		loot eclipse_arcana:entities/the_house
+item	eclipse_arcana:isotope_broker_spawn_egg	Isotope Broker Spawn Egg
+item	eclipse_arcana:loaded_dice	Loaded Dice		recipe crafting_shaped×1 [eclipse_arcana:loaded_dice]; loot eclipse_arcana:entities/the_house
+item	eclipse_arcana:lullaby_locket	Lullaby Locket		loot eclipse_arcana:entities/the_somnambulist
+item	eclipse_arcana:lunar_covenant_altar	Lunar Covenant Altar
+item	eclipse_arcana:lunar_covenant_codex	Lunar Covenant Codex
+item	eclipse_arcana:lunar_covenant_pendant	Lunar Covenant Pendant
+item	eclipse_arcana:lunar_mount_sigil	Moonstag Sigil		recipe crafting_shaped×1 [eclipse_arcana:lunar_mount_sigil]
+item	eclipse_arcana:lunar_ring	Moonstone Ring		recipe crafting_shaped×1 [eclipse_arcana:lunar_ring]; loot eclipse_arcana:chests/structures/moonseer_observatory_secret, eclipse_arcana:chests/structures/moonseer_observatory_vault
+item	eclipse_arcana:lunar_rune	Lunar Rune		recipe crafting_shaped×1 [eclipse_arcana:lunar_rune]; loot eclipse_arcana:chests/structures/moonseer_observatory_secret, eclipse_arcana:chests/structures/moonseer_observatory_storage, eclipse_arcana:chests/structures/moonseer_observatory_vault (+2)	9: eclipse_arcana:crescent_saber, eclipse_arcana:lunar_mount_sigil (+7)
+item	eclipse_arcana:lunar_spell_book	Lunar Almanac		recipe crafting_shaped×1 [eclipse_arcana:lunar_spell_book]; loot eclipse_arcana:chests/structures/moonseer_observatory_secret, eclipse_arcana:chests/structures/moonseer_observatory_vault
+item	eclipse_arcana:lunar_upgrade_orb	Lunar Upgrade Orb		recipe crafting_shaped×1 [eclipse_arcana:lunar_upgrade_orb]; loot eclipse_arcana:chests/structures/moonseer_observatory_secret, eclipse_arcana:chests/structures/moonseer_observatory_vault, eclipse_arcana:entities/the_eclipse_hart
+item	eclipse_arcana:matron_altar	The Matron's Bier
+item	eclipse_arcana:matron_reliquary	Matron's Reliquary		loot eclipse_arcana:entities/the_ossuary_matron
+item	eclipse_arcana:moonblade_spawn_egg	Moonblade Spawn Egg
+item	eclipse_arcana:moonseer_boots	Moonseer Boots	durability 481, armor +3 feet, armor_toughness +0 feet, irons_spellbooks:max_mana +125 feet, eclipse_arcana:lunar_spell_power +10% feet, irons_spellbooks:spell_power +5% feet, epicfight:stamina -0.75 feet, epicfight_poise:poise +12 feet	recipe crafting_shaped×1 [eclipse_arcana:moonseer_boots]; loot eclipse_arcana:chests/structures/moonseer_observatory_secret, eclipse_arcana:chests/structures/moonseer_observatory_vault
+item	eclipse_arcana:moonseer_chestplate	Moonseer Robe	durability 592, armor +8 chest, armor_toughness +0 chest, irons_spellbooks:max_mana +125 chest, eclipse_arcana:lunar_spell_power +10% chest, irons_spellbooks:spell_power +5% chest, epicfight:stamina -2.25 chest, epicfight_poise:poise +32 chest	recipe crafting_shaped×1 [eclipse_arcana:moonseer_chestplate]; loot eclipse_arcana:chests/structures/moonseer_observatory_secret, eclipse_arcana:chests/structures/moonseer_observatory_vault
+item	eclipse_arcana:moonseer_helmet	Moonseer Hood	durability 407, armor +3 head, armor_toughness +0 head, irons_spellbooks:max_mana +125 head, eclipse_arcana:lunar_spell_power +10% head, irons_spellbooks:spell_power +5% head, epicfight:stamina -0.75 head, epicfight_poise:poise +12 head	recipe crafting_shaped×1 [eclipse_arcana:moonseer_helmet]; loot eclipse_arcana:chests/structures/moonseer_observatory_secret, eclipse_arcana:chests/structures/moonseer_observatory_vault
+item	eclipse_arcana:moonseer_leggings	Moonseer Leggings	durability 555, armor +6 legs, armor_toughness +0 legs, irons_spellbooks:max_mana +125 legs, eclipse_arcana:lunar_spell_power +10% legs, irons_spellbooks:spell_power +5% legs, epicfight:stamina -2.25 legs, epicfight_poise:poise +24 legs	recipe crafting_shaped×1 [eclipse_arcana:moonseer_leggings]; loot eclipse_arcana:chests/structures/moonseer_observatory_secret, eclipse_arcana:chests/structures/moonseer_observatory_vault
+item	eclipse_arcana:moonspire_staff	Moonspire Staff	attack_damage +3 mainhand, attack_speed -3 mainhand, eclipse_arcana:lunar_spell_power +15% mainhand, irons_spellbooks:mana_regen +25% mainhand, irons_spellbooks:spell_power +5% mainhand, epicfight:stamina -3 mainhand, epicfight_poise:poise_damage +200 mainhand	recipe crafting_shaped×1 [eclipse_arcana:moonspire_staff]; loot eclipse_arcana:chests/structures/moonseer_observatory_secret, eclipse_arcana:chests/structures/moonseer_observatory_vault
+item	eclipse_arcana:moonstag_spawn_egg	Moonstag Spawn Egg
+item	eclipse_arcana:moonstone	Moonstone		recipe crafting_shaped×1 [eclipse_arcana:moonstone]; loot eclipse_arcana:chests/lunar_loot, eclipse_arcana:chests/structures/moonseer_observatory_secret, eclipse_arcana:chests/structures/moonseer_observatory_storage (+5)	4: eclipse_arcana:crescent_saber, eclipse_arcana:lunar_mount_sigil (+2)
+item	eclipse_arcana:music_box	Music Box		recipe crafting_shaped×1 [eclipse_arcana:music_box]; loot eclipse_arcana:entities/the_somnambulist
+item	eclipse_arcana:nightmare_weaver_spawn_egg	Nightmare Weaver Spawn Egg
+item	eclipse_arcana:ninefold_boots	Ninefold Boots	durability 520, armor +3 feet, armor_toughness +0 feet, irons_spellbooks:max_mana +150 feet, eclipse_arcana:convergence_spell_power +15% feet, irons_spellbooks:spell_power +5% feet, irons_spellbooks:cooldown_reduction +5% feet, epicfight:stamina -0.75 feet
+item	eclipse_arcana:ninefold_chestplate	Ninefold Vestment	durability 640, armor +8 chest, armor_toughness +0 chest, irons_spellbooks:max_mana +150 chest, eclipse_arcana:convergence_spell_power +15% chest, irons_spellbooks:spell_power +5% chest, irons_spellbooks:cooldown_reduction +5% chest, epicfight:stamina -2.25 chest
+item	eclipse_arcana:ninefold_helmet	Ninefold Circlet	durability 440, armor +3 head, armor_toughness +0 head, irons_spellbooks:max_mana +150 head, eclipse_arcana:convergence_spell_power +15% head, irons_spellbooks:spell_power +5% head, irons_spellbooks:cooldown_reduction +5% head, epicfight:stamina -0.75 head
+item	eclipse_arcana:ninefold_leggings	Ninefold Leggings	durability 600, armor +6 legs, armor_toughness +0 legs, irons_spellbooks:max_mana +150 legs, eclipse_arcana:convergence_spell_power +15% legs, irons_spellbooks:spell_power +5% legs, irons_spellbooks:cooldown_reduction +5% legs, epicfight:stamina -2.25 legs
+item	eclipse_arcana:ninefold_staff	Ninefold Staff	attack_damage +4 mainhand, attack_speed -3 mainhand, eclipse_arcana:convergence_spell_power +25% mainhand, irons_spellbooks:spell_power +10% mainhand, irons_spellbooks:cooldown_reduction +10% mainhand, epicfight:stamina -3 mainhand, epicfight_poise:poise_damage +200 mainhand
+item	eclipse_arcana:nucleus_glaive	Nucleus Glaive	durability 2031, attack_damage +9 mainhand, attack_speed -2.7 mainhand, eclipse_arcana:atomic_spell_power +10% mainhand, entity_interaction_range +1 mainhand, epicfight:stamina -1.5 mainhand, epicfight_poise:poise_damage +150 mainhand, epicfight_poise:stance_damage +8 mainhand	recipe crafting_shaped×1 [eclipse_arcana:nucleus_glaive]; loot eclipse_arcana:chests/structures/containment_site_secret, eclipse_arcana:chests/structures/containment_site_vault
+item	eclipse_arcana:orbital_staff	Orbital Staff	attack_damage +3 mainhand, attack_speed -3 mainhand, eclipse_arcana:atomic_spell_power +15% mainhand, irons_spellbooks:cooldown_reduction +10% mainhand, irons_spellbooks:spell_power +5% mainhand, epicfight:stamina -3 mainhand, epicfight_poise:poise_damage +200 mainhand	recipe crafting_shaped×1 [eclipse_arcana:orbital_staff]; loot eclipse_arcana:chests/structures/containment_site_secret, eclipse_arcana:chests/structures/containment_site_vault
+item	eclipse_arcana:pendulum_staff	Pendulum Staff	attack_damage +3 mainhand, attack_speed -3 mainhand, eclipse_arcana:chrono_spell_power +15% mainhand, irons_spellbooks:cast_time_reduction +15% mainhand, irons_spellbooks:spell_power +5% mainhand, epicfight:stamina -3 mainhand, epicfight_poise:poise_damage +200 mainhand	recipe crafting_shaped×1 [eclipse_arcana:pendulum_staff]; loot eclipse_arcana:chests/structures/stopped_hour_secret, eclipse_arcana:chests/structures/stopped_hour_vault
+item	eclipse_arcana:prism_scepter	Prism Scepter	attack_damage +4 mainhand, attack_speed -3 mainhand, eclipse_arcana:crystal_spell_power +15% mainhand, irons_spellbooks:spell_resist +10% mainhand, irons_spellbooks:spell_power +5% mainhand, epicfight:stamina -3 mainhand, epicfight_poise:poise_damage +200 mainhand	recipe crafting_shaped×1 [eclipse_arcana:prism_scepter]; loot eclipse_arcana:chests/structures/hollow_geode_secret, eclipse_arcana:chests/structures/hollow_geode_vault
+item	eclipse_arcana:prism_sentinel_spawn_egg	Prism Sentinel Spawn Egg
+item	eclipse_arcana:prism_shard	Prism Shard		recipe crafting_shaped×1 [eclipse_arcana:prism_shard]; loot eclipse_arcana:chests/crystal_loot, eclipse_arcana:chests/structures/hollow_geode_secret, eclipse_arcana:chests/structures/hollow_geode_storage (+5)	4: eclipse_arcana:crystal_mount_sigil, eclipse_arcana:crystal_spell_book (+2)
+item	eclipse_arcana:prismback_crab_spawn_egg	Prismback Crab Spawn Egg
+item	eclipse_arcana:prismguard_boots	Prismguard Sabatons	durability 481, armor +3 feet, armor_toughness +0 feet, irons_spellbooks:max_mana +125 feet, eclipse_arcana:crystal_spell_power +10% feet, irons_spellbooks:spell_power +5% feet, epicfight:stamina -0.75 feet, epicfight_poise:poise +12 feet	recipe crafting_shaped×1 [eclipse_arcana:prismguard_boots]; loot eclipse_arcana:chests/structures/hollow_geode_secret, eclipse_arcana:chests/structures/hollow_geode_vault
+item	eclipse_arcana:prismguard_chestplate	Prismguard Mantle	durability 592, armor +8 chest, armor_toughness +0 chest, irons_spellbooks:max_mana +125 chest, eclipse_arcana:crystal_spell_power +10% chest, irons_spellbooks:spell_power +5% chest, epicfight:stamina -2.25 chest, epicfight_poise:poise +32 chest	recipe crafting_shaped×1 [eclipse_arcana:prismguard_chestplate]; loot eclipse_arcana:chests/structures/hollow_geode_secret, eclipse_arcana:chests/structures/hollow_geode_vault
+item	eclipse_arcana:prismguard_helmet	Prismguard Crown	durability 407, armor +3 head, armor_toughness +0 head, irons_spellbooks:max_mana +125 head, eclipse_arcana:crystal_spell_power +10% head, irons_spellbooks:spell_power +5% head, epicfight:stamina -0.75 head, epicfight_poise:poise +12 head	recipe crafting_shaped×1 [eclipse_arcana:prismguard_helmet]; loot eclipse_arcana:chests/structures/hollow_geode_secret, eclipse_arcana:chests/structures/hollow_geode_vault
+item	eclipse_arcana:prismguard_leggings	Prismguard Greaves	durability 555, armor +6 legs, armor_toughness +0 legs, irons_spellbooks:max_mana +125 legs, eclipse_arcana:crystal_spell_power +10% legs, irons_spellbooks:spell_power +5% legs, epicfight:stamina -2.25 legs, epicfight_poise:poise +24 legs	recipe crafting_shaped×1 [eclipse_arcana:prismguard_leggings]; loot eclipse_arcana:chests/structures/hollow_geode_secret, eclipse_arcana:chests/structures/hollow_geode_vault
+item	eclipse_arcana:reef_serpent_spawn_egg	Reef Serpent Spawn Egg
+item	eclipse_arcana:reliquarian_spawn_egg	Reliquarian Spawn Egg
+item	eclipse_arcana:riftcleaver	Riftcleaver	durability 2031, attack_damage +10 mainhand, attack_speed -2.9 mainhand, eclipse_arcana:void_spell_power +10% mainhand, irons_spellbooks:cooldown_reduction +5% mainhand, epicfight:stamina -3 mainhand, epicfight_poise:poise_damage +200 mainhand, epicfight_poise:stance_damage +10 mainhand	recipe crafting_shaped×1 [eclipse_arcana:riftcleaver]; loot eclipse_arcana:chests/structures/event_horizon_secret, eclipse_arcana:chests/structures/event_horizon_vault
+item	eclipse_arcana:sandmans_sickle	Sandman's Sickle	durability 1561, attack_damage +7 mainhand, attack_speed -2.2 mainhand, eclipse_arcana:dream_spell_power +10% mainhand, irons_spellbooks:cast_time_reduction +10% mainhand, epicfight_poise:poise_damage +75 mainhand, epicfight_poise:stance_damage +6 mainhand	recipe crafting_shaped×1 [eclipse_arcana:sandmans_sickle]; loot eclipse_arcana:chests/structures/somnolent_manor_secret, eclipse_arcana:chests/structures/somnolent_manor_vault
+item	eclipse_arcana:singing_crystal	Singing Crystal		loot eclipse_arcana:entities/the_geode_heart
+item	eclipse_arcana:somnambulist_altar	The Somnambulist's Bed
+item	eclipse_arcana:soul_covenant_altar	Soul Covenant Altar
+item	eclipse_arcana:soul_covenant_codex	Soul Covenant Codex
+item	eclipse_arcana:soul_covenant_pendant	Soul Covenant Pendant
+item	eclipse_arcana:soul_essence	Soul Essence		recipe crafting_shaped×1 [eclipse_arcana:soul_essence]; loot eclipse_arcana:chests/soul_loot, eclipse_arcana:chests/structures/whispering_ossuary_secret, eclipse_arcana:chests/structures/whispering_ossuary_storage (+5)	5: eclipse_arcana:bone_rosary, eclipse_arcana:soul_mount_sigil (+3)
+item	eclipse_arcana:soul_mount_sigil	Wraithhound Sigil		recipe crafting_shaped×1 [eclipse_arcana:soul_mount_sigil]
+item	eclipse_arcana:soul_reaper_spawn_egg	Soul Reaper Spawn Egg
+item	eclipse_arcana:soul_ring	Soulbound Ring		recipe crafting_shaped×1 [eclipse_arcana:soul_ring]; loot eclipse_arcana:chests/structures/whispering_ossuary_secret, eclipse_arcana:chests/structures/whispering_ossuary_vault
+item	eclipse_arcana:soul_rune	Soul Rune		recipe crafting_shaped×1 [eclipse_arcana:soul_rune]; loot eclipse_arcana:chests/structures/whispering_ossuary_secret, eclipse_arcana:chests/structures/whispering_ossuary_storage, eclipse_arcana:chests/structures/whispering_ossuary_vault (+2)	8: eclipse_arcana:bone_rosary, eclipse_arcana:soul_mount_sigil (+6)
+item	eclipse_arcana:soul_spell_book	Grimoire of Whispers		recipe crafting_shaped×1 [eclipse_arcana:soul_spell_book]; loot eclipse_arcana:chests/structures/whispering_ossuary_secret, eclipse_arcana:chests/structures/whispering_ossuary_vault
+item	eclipse_arcana:soul_upgrade_orb	Soul Upgrade Orb		recipe crafting_shaped×1 [eclipse_arcana:soul_upgrade_orb]; loot eclipse_arcana:chests/structures/whispering_ossuary_secret, eclipse_arcana:chests/structures/whispering_ossuary_vault, eclipse_arcana:entities/the_ossuary_matron
+item	eclipse_arcana:soul_vessel	Soul Vessel		recipe crafting_shaped×1 [eclipse_arcana:soul_vessel]
+item	eclipse_arcana:soulbinder_boots	Soulbinder Boots	durability 481, armor +3 feet, armor_toughness +0 feet, irons_spellbooks:max_mana +125 feet, eclipse_arcana:soul_spell_power +10% feet, irons_spellbooks:spell_power +5% feet, epicfight:stamina -0.75 feet, epicfight_poise:poise +12 feet	recipe crafting_shaped×1 [eclipse_arcana:soulbinder_boots]; loot eclipse_arcana:chests/structures/whispering_ossuary_secret, eclipse_arcana:chests/structures/whispering_ossuary_vault
+item	eclipse_arcana:soulbinder_chestplate	Soulbinder Robe	durability 592, armor +8 chest, armor_toughness +0 chest, irons_spellbooks:max_mana +125 chest, eclipse_arcana:soul_spell_power +10% chest, irons_spellbooks:spell_power +5% chest, epicfight:stamina -2.25 chest, epicfight_poise:poise +32 chest	recipe crafting_shaped×1 [eclipse_arcana:soulbinder_chestplate]; loot eclipse_arcana:chests/structures/whispering_ossuary_secret, eclipse_arcana:chests/structures/whispering_ossuary_vault
+item	eclipse_arcana:soulbinder_helmet	Soulbinder Hood	durability 407, armor +3 head, armor_toughness +0 head, irons_spellbooks:max_mana +125 head, eclipse_arcana:soul_spell_power +10% head, irons_spellbooks:spell_power +5% head, epicfight:stamina -0.75 head, epicfight_poise:poise +12 head	recipe crafting_shaped×1 [eclipse_arcana:soulbinder_helmet]; loot eclipse_arcana:chests/structures/whispering_ossuary_secret, eclipse_arcana:chests/structures/whispering_ossuary_vault
+item	eclipse_arcana:soulbinder_leggings	Soulbinder Leggings	durability 555, armor +6 legs, armor_toughness +0 legs, irons_spellbooks:max_mana +125 legs, eclipse_arcana:soul_spell_power +10% legs, irons_spellbooks:spell_power +5% legs, epicfight:stamina -2.25 legs, epicfight_poise:poise +24 legs	recipe crafting_shaped×1 [eclipse_arcana:soulbinder_leggings]; loot eclipse_arcana:chests/structures/whispering_ossuary_secret, eclipse_arcana:chests/structures/whispering_ossuary_vault
+item	eclipse_arcana:soulreaper	Soulreaper	durability 2031, attack_damage +10 mainhand, attack_speed -2.8 mainhand, eclipse_arcana:soul_spell_power +10% mainhand, irons_spellbooks:max_mana +100 mainhand, epicfight:stamina -1.5 mainhand, epicfight_poise:poise_damage +150 mainhand, epicfight_poise:stance_damage +8 mainhand	recipe crafting_shaped×1 [eclipse_arcana:soulreaper]; loot eclipse_arcana:chests/structures/whispering_ossuary_secret, eclipse_arcana:chests/structures/whispering_ossuary_vault
+item	eclipse_arcana:specimen_altar	Specimen Zero's Cell
+item	eclipse_arcana:specimen_sample	Specimen Sample		recipe crafting_shaped×1 [eclipse_arcana:specimen_sample]; loot eclipse_arcana:entities/specimen_zero
+item	eclipse_arcana:spell_power_orb	Spell Power Orb		recipe crafting_shaped×1 [eclipse_arcana:spell_power_orb]; loot eclipse_arcana:chests/structures/containment_site_secret, eclipse_arcana:chests/structures/containment_site_vault, eclipse_arcana:chests/structures/event_horizon_secret (+15)
+item	eclipse_arcana:star_chartist_spawn_egg	Star Chartist Spawn Egg
+item	eclipse_arcana:starlight_lure	Starlight Lure		recipe crafting_shaped×1 [eclipse_arcana:starlight_lure]; loot eclipse_arcana:entities/the_eclipse_hart
+item	eclipse_arcana:storm_conch	Storm Conch		recipe crafting_shaped×1 [eclipse_arcana:storm_conch]; loot eclipse_arcana:entities/the_tidecaller
+item	eclipse_arcana:temporal_sand	Temporal Sand		recipe crafting_shaped×1 [eclipse_arcana:temporal_sand]; loot eclipse_arcana:chests/chrono_loot, eclipse_arcana:chests/structures/stopped_hour_secret, eclipse_arcana:chests/structures/stopped_hour_storage (+5)	4: eclipse_arcana:chrono_mount_sigil, eclipse_arcana:chrono_spell_book (+2)
+item	eclipse_arcana:tickshell_spawn_egg	Tickshell Spawn Egg
+item	eclipse_arcana:tidal_pearl	Tidal Pearl		recipe crafting_shaped×1 [eclipse_arcana:tidal_pearl]; loot eclipse_arcana:chests/structures/tidecaller_rotunda_secret, eclipse_arcana:chests/structures/tidecaller_rotunda_storage, eclipse_arcana:chests/structures/tidecaller_rotunda_vault (+5)	4: eclipse_arcana:storm_conch, eclipse_arcana:tidebreaker (+2)
+item	eclipse_arcana:tide_warden_spawn_egg	Tide Warden Spawn Egg
+item	eclipse_arcana:tidebreaker	Tidebreaker	durability 1561, attack_damage +7 mainhand, attack_speed -2.3 mainhand, eclipse_arcana:water_spell_power +10% mainhand, irons_spellbooks:max_mana +100 mainhand, epicfight_poise:poise_damage +75 mainhand, epicfight_poise:stance_damage +6 mainhand	recipe crafting_shaped×1 [eclipse_arcana:tidebreaker]; loot eclipse_arcana:chests/structures/tidecaller_rotunda_secret, eclipse_arcana:chests/structures/tidecaller_rotunda_vault
+item	eclipse_arcana:tidecaller_altar	The Tidecaller's Font
+item	eclipse_arcana:tidecaller_boots	Tidecaller Boots	durability 481, armor +3 feet, armor_toughness +0 feet, irons_spellbooks:max_mana +125 feet, eclipse_arcana:water_spell_power +10% feet, irons_spellbooks:spell_power +5% feet, epicfight:stamina -0.75 feet, epicfight_poise:poise +12 feet	recipe crafting_shaped×1 [eclipse_arcana:tidecaller_boots]; loot eclipse_arcana:chests/structures/tidecaller_rotunda_secret, eclipse_arcana:chests/structures/tidecaller_rotunda_vault
+item	eclipse_arcana:tidecaller_chestplate	Tidecaller Robe	durability 592, armor +8 chest, armor_toughness +0 chest, irons_spellbooks:max_mana +125 chest, eclipse_arcana:water_spell_power +10% chest, irons_spellbooks:spell_power +5% chest, epicfight:stamina -2.25 chest, epicfight_poise:poise +32 chest	recipe crafting_shaped×1 [eclipse_arcana:tidecaller_chestplate]; loot eclipse_arcana:chests/structures/tidecaller_rotunda_secret, eclipse_arcana:chests/structures/tidecaller_rotunda_vault
+item	eclipse_arcana:tidecaller_helmet	Tidecaller Hood	durability 407, armor +3 head, armor_toughness +0 head, irons_spellbooks:max_mana +125 head, eclipse_arcana:water_spell_power +10% head, irons_spellbooks:spell_power +5% head, epicfight:stamina -0.75 head, epicfight_poise:poise +12 head	recipe crafting_shaped×1 [eclipse_arcana:tidecaller_helmet]; loot eclipse_arcana:chests/structures/tidecaller_rotunda_secret, eclipse_arcana:chests/structures/tidecaller_rotunda_vault
+item	eclipse_arcana:tidecaller_leggings	Tidecaller Leggings	durability 555, armor +6 legs, armor_toughness +0 legs, irons_spellbooks:max_mana +125 legs, eclipse_arcana:water_spell_power +10% legs, irons_spellbooks:spell_power +5% legs, epicfight:stamina -2.25 legs, epicfight_poise:poise +24 legs	recipe crafting_shaped×1 [eclipse_arcana:tidecaller_leggings]; loot eclipse_arcana:chests/structures/tidecaller_rotunda_secret, eclipse_arcana:chests/structures/tidecaller_rotunda_vault
+item	eclipse_arcana:tidemonger_spawn_egg	Tidemonger Spawn Egg
+item	eclipse_arcana:town_ledger	Town Ledger		mined eclipse_arcana:town_ledger
+item	eclipse_arcana:town_planner	Town Planner
+item	eclipse_arcana:tuning_fork	Crystal Tuning Fork		recipe crafting_shaped×1 [eclipse_arcana:tuning_fork]; loot eclipse_arcana:entities/the_geode_heart
+item	eclipse_arcana:unlit_altar	The Unlit Throne
+item	eclipse_arcana:unlit_relic	Unlit Relic		loot eclipse_arcana:entities/the_unlit_sovereign
+item	eclipse_arcana:unstable_isotope	Unstable Isotope		recipe crafting_shaped×1 [eclipse_arcana:unstable_isotope]; loot eclipse_arcana:chests/atomic_loot, eclipse_arcana:chests/structures/containment_site_secret, eclipse_arcana:chests/structures/containment_site_storage (+5)	4: eclipse_arcana:atomic_mount_sigil, eclipse_arcana:atomic_spell_book (+2)
+item	eclipse_arcana:void_archivist_spawn_egg	Void Archivist Spawn Egg
+item	eclipse_arcana:void_covenant_altar	Void Covenant Altar
+item	eclipse_arcana:void_covenant_codex	Void Covenant Codex
+item	eclipse_arcana:void_covenant_pendant	Void Covenant Pendant
+item	eclipse_arcana:void_mount_sigil	Gloomray Sigil		recipe crafting_shaped×1 [eclipse_arcana:void_mount_sigil]
+item	eclipse_arcana:void_ring	Voidwalker's Band		recipe crafting_shaped×1 [eclipse_arcana:void_ring]; loot eclipse_arcana:chests/structures/event_horizon_secret, eclipse_arcana:chests/structures/event_horizon_vault
+item	eclipse_arcana:void_rune	Void Rune		recipe crafting_shaped×1 [eclipse_arcana:void_rune]; loot eclipse_arcana:chests/structures/event_horizon_secret, eclipse_arcana:chests/structures/event_horizon_storage, eclipse_arcana:chests/structures/event_horizon_vault (+2)	9: eclipse_arcana:collapsed_star, eclipse_arcana:hollow_star_staff (+7)
+item	eclipse_arcana:void_shard	Void Shard		recipe crafting_shaped×1 [eclipse_arcana:void_shard]; loot eclipse_arcana:chests/structures/event_horizon_secret, eclipse_arcana:chests/structures/event_horizon_storage, eclipse_arcana:chests/structures/event_horizon_vault (+5)	4: eclipse_arcana:collapsed_star, eclipse_arcana:riftcleaver (+2)
+item	eclipse_arcana:void_spell_book	Tome of the Abyss		recipe crafting_shaped×1 [eclipse_arcana:void_spell_book]; loot eclipse_arcana:chests/structures/event_horizon_secret, eclipse_arcana:chests/structures/event_horizon_vault
+item	eclipse_arcana:void_stalker_spawn_egg	Void Stalker Spawn Egg
+item	eclipse_arcana:void_upgrade_orb	Void Upgrade Orb		recipe crafting_shaped×1 [eclipse_arcana:void_upgrade_orb]; loot eclipse_arcana:chests/structures/event_horizon_secret, eclipse_arcana:chests/structures/event_horizon_vault, eclipse_arcana:entities/the_unlit_sovereign
+item	eclipse_arcana:voidwalker_boots	Voidwalker Boots	durability 481, armor +3 feet, armor_toughness +0 feet, irons_spellbooks:max_mana +125 feet, eclipse_arcana:void_spell_power +10% feet, irons_spellbooks:spell_power +5% feet, epicfight:stamina -0.75 feet, epicfight_poise:poise +12 feet	recipe crafting_shaped×1 [eclipse_arcana:voidwalker_boots]; loot eclipse_arcana:chests/structures/event_horizon_secret, eclipse_arcana:chests/structures/event_horizon_vault
+item	eclipse_arcana:voidwalker_chestplate	Voidwalker Robe	durability 592, armor +8 chest, armor_toughness +0 chest, irons_spellbooks:max_mana +125 chest, eclipse_arcana:void_spell_power +10% chest, irons_spellbooks:spell_power +5% chest, epicfight:stamina -2.25 chest, epicfight_poise:poise +32 chest	recipe crafting_shaped×1 [eclipse_arcana:voidwalker_chestplate]; loot eclipse_arcana:chests/structures/event_horizon_secret, eclipse_arcana:chests/structures/event_horizon_vault
+item	eclipse_arcana:voidwalker_helmet	Voidwalker Hood	durability 407, armor +3 head, armor_toughness +0 head, irons_spellbooks:max_mana +125 head, eclipse_arcana:void_spell_power +10% head, irons_spellbooks:spell_power +5% head, epicfight:stamina -0.75 head, epicfight_poise:poise +12 head	recipe crafting_shaped×1 [eclipse_arcana:voidwalker_helmet]; loot eclipse_arcana:chests/structures/event_horizon_secret, eclipse_arcana:chests/structures/event_horizon_vault
+item	eclipse_arcana:voidwalker_leggings	Voidwalker Leggings	durability 555, armor +6 legs, armor_toughness +0 legs, irons_spellbooks:max_mana +125 legs, eclipse_arcana:void_spell_power +10% legs, irons_spellbooks:spell_power +5% legs, epicfight:stamina -2.25 legs, epicfight_poise:poise +24 legs	recipe crafting_shaped×1 [eclipse_arcana:voidwalker_leggings]; loot eclipse_arcana:chests/structures/event_horizon_secret, eclipse_arcana:chests/structures/event_horizon_vault
+item	eclipse_arcana:water_covenant_altar	Water Covenant Altar
+item	eclipse_arcana:water_covenant_codex	Water Covenant Codex
+item	eclipse_arcana:water_covenant_pendant	Water Covenant Pendant
+item	eclipse_arcana:water_mount_sigil	Tideboard Sigil		recipe crafting_shaped×1 [eclipse_arcana:water_mount_sigil]
+item	eclipse_arcana:water_ring	Tidecaller's Ring		recipe crafting_shaped×1 [eclipse_arcana:water_ring]; loot eclipse_arcana:chests/structures/tidecaller_rotunda_secret, eclipse_arcana:chests/structures/tidecaller_rotunda_vault
+item	eclipse_arcana:water_rune	Water Rune		recipe crafting_shaped×1 [eclipse_arcana:water_rune]; loot eclipse_arcana:chests/structures/tidecaller_rotunda_secret, eclipse_arcana:chests/structures/tidecaller_rotunda_storage, eclipse_arcana:chests/structures/tidecaller_rotunda_vault (+2)	8: eclipse_arcana:storm_conch, eclipse_arcana:tidebreaker (+6)
+item	eclipse_arcana:water_spell_book	Codex of Tides		recipe crafting_shaped×1 [eclipse_arcana:water_spell_book]; loot eclipse_arcana:chests/structures/tidecaller_rotunda_secret, eclipse_arcana:chests/structures/tidecaller_rotunda_vault
+item	eclipse_arcana:water_upgrade_orb	Water Upgrade Orb		recipe crafting_shaped×1 [eclipse_arcana:water_upgrade_orb]; loot eclipse_arcana:chests/structures/tidecaller_rotunda_secret, eclipse_arcana:chests/structures/tidecaller_rotunda_vault, eclipse_arcana:entities/the_tidecaller
+item	eclipse_arcana:wound_mainspring	Wound Mainspring		recipe crafting_shaped×1 [eclipse_arcana:wound_mainspring]; loot eclipse_arcana:entities/the_clockwright
+item	eclipse_arcana:wraithhound_spawn_egg	Wraithhound Spawn Egg
+item	eclipse_arcana:zero_core	Zero Core		loot eclipse_arcana:entities/specimen_zero
+spell	eclipse_arcana:abyssal_grasp	Abyssal Grasp		registry irons_spellbooks:spells
+spell	eclipse_arcana:ace_in_the_hole	Ace in the Hole		registry irons_spellbooks:spells
+spell	eclipse_arcana:antimatter	Antimatter		registry irons_spellbooks:spells
+spell	eclipse_arcana:armory_of_ages	Armory of Ages		registry irons_spellbooks:spells
+spell	eclipse_arcana:as_it_was	As It Was		registry irons_spellbooks:spells
+spell	eclipse_arcana:atom_splitter	Atom Splitter		registry irons_spellbooks:spells
+spell	eclipse_arcana:atomic	Atomic		registry irons_spellbooks:spells
+spell	eclipse_arcana:aurora_veil	Aurora Veil		registry irons_spellbooks:spells
+spell	eclipse_arcana:banishment	Banishment		registry irons_spellbooks:spells
+spell	eclipse_arcana:black_sun	Black Sun		registry irons_spellbooks:spells
+spell	eclipse_arcana:black_tide	Black Tide		registry irons_spellbooks:spells
+spell	eclipse_arcana:blood_moon	Blood Moon		registry irons_spellbooks:spells
+spell	eclipse_arcana:borrowed_blows	Borrowed Blows		registry irons_spellbooks:spells
+spell	eclipse_arcana:bubble_barrier	Bubble Barrier		registry irons_spellbooks:spells
+spell	eclipse_arcana:caltrops	Caltrops		registry irons_spellbooks:spells
+spell	eclipse_arcana:card_toss	Card Toss		registry irons_spellbooks:spells
+spell	eclipse_arcana:chain_reaction	Chain Reaction		registry irons_spellbooks:spells
+spell	eclipse_arcana:collapsing_star	Collapsing Star		registry irons_spellbooks:spells
+spell	eclipse_arcana:cosmic_ray	Cosmic Ray		registry irons_spellbooks:spells
+spell	eclipse_arcana:court_cards	Court Cards		registry irons_spellbooks:spells
+spell	eclipse_arcana:covalent_bond	Covalent Bond		registry irons_spellbooks:spells
+spell	eclipse_arcana:crescent_dance	Crescent Wave		registry irons_spellbooks:spells
+spell	eclipse_arcana:crescent_edge	Crescent Edge		registry irons_spellbooks:spells
+spell	eclipse_arcana:critical_landing	Critical Landing		registry irons_spellbooks:spells
+spell	eclipse_arcana:crushing_depths	Crushing Depths		registry irons_spellbooks:spells
+spell	eclipse_arcana:crushing_weight	Rift Cleave		registry irons_spellbooks:spells
+spell	eclipse_arcana:crystal_bloom	Crystal Bloom		registry irons_spellbooks:spells
+spell	eclipse_arcana:crystal_wall	Crystal Wall		registry irons_spellbooks:spells
+spell	eclipse_arcana:daydream	Daydream		registry irons_spellbooks:spells
+spell	eclipse_arcana:daydream_decoy	Daydream Decoy		registry irons_spellbooks:spells
+spell	eclipse_arcana:dead_mans_hand	Dead Man's Hand		registry irons_spellbooks:spells
+spell	eclipse_arcana:dead_zone	Dead Zone		registry irons_spellbooks:spells
+spell	eclipse_arcana:deal_the_blade	Deal the Blade		registry irons_spellbooks:spells
+spell	eclipse_arcana:diamond_dust	Diamond Dust		registry irons_spellbooks:spells
+spell	eclipse_arcana:diamond_skin	Diamond Skin		registry irons_spellbooks:spells
+spell	eclipse_arcana:dismantle	Dismantle		registry irons_spellbooks:spells
+spell	eclipse_arcana:doomsday_clock	Doomsday Clock		registry irons_spellbooks:spells
+spell	eclipse_arcana:double_exposure	Double Exposure		registry irons_spellbooks:spells
+spell	eclipse_arcana:dream_eater	Dream Eater		registry irons_spellbooks:spells
+spell	eclipse_arcana:dream_legion	Dream Legion		registry irons_spellbooks:spells
+spell	eclipse_arcana:dreamcatcher	Dreamcatcher		registry irons_spellbooks:spells
+spell	eclipse_arcana:dreamwalk	Dreamwalk		registry irons_spellbooks:spells
+spell	eclipse_arcana:drown	Drown		registry irons_spellbooks:spells
+spell	eclipse_arcana:drowsy_bolt	Drowsy Bolt		registry irons_spellbooks:spells
+spell	eclipse_arcana:eclipse	Eclipse		registry irons_spellbooks:spells
+spell	eclipse_arcana:electron_shell	Electron Shell		registry irons_spellbooks:spells
+spell	eclipse_arcana:entropy_field	Entropy Field		registry irons_spellbooks:spells
+spell	eclipse_arcana:ethereal_form	Ethereal Form		registry irons_spellbooks:spells
+spell	eclipse_arcana:event_horizon	Event Horizon		registry irons_spellbooks:spells
+spell	eclipse_arcana:excited_state	Excited State		registry irons_spellbooks:spells
+spell	eclipse_arcana:fan_of_cards	Fan of Cards		registry irons_spellbooks:spells
+spell	eclipse_arcana:fast_forward	Fast Forward		registry irons_spellbooks:spells
+spell	eclipse_arcana:feral_moon	Feral Moon		registry irons_spellbooks:spells
+spell	eclipse_arcana:fever_dream	Fever Dream		registry irons_spellbooks:spells
+spell	eclipse_arcana:fifty_two_pickup	Fifty-Two Pickup		registry irons_spellbooks:spells
+spell	eclipse_arcana:flood	Flood		registry irons_spellbooks:spells
+spell	eclipse_arcana:focusing_lattice	Focusing Lattice		registry irons_spellbooks:spells
+spell	eclipse_arcana:fusion	Fusion		registry irons_spellbooks:spells
+spell	eclipse_arcana:fusion_core	Fusion Core		registry irons_spellbooks:spells
+spell	eclipse_arcana:gem_spikes	Gem Spikes		registry irons_spellbooks:spells
+spell	eclipse_arcana:geode_prison	Geode Prison		registry irons_spellbooks:spells
+spell	eclipse_arcana:geode_sense	Geode Sense		registry irons_spellbooks:spells
+spell	eclipse_arcana:grand_convergence	Grand Convergence		registry irons_spellbooks:spells
+spell	eclipse_arcana:gravity_well	Gravity Well		registry irons_spellbooks:spells
+spell	eclipse_arcana:ground_zero	Ground Zero		registry irons_spellbooks:spells
+spell	eclipse_arcana:half_life_beacon	Half-Life Beacon		registry irons_spellbooks:spells
+spell	eclipse_arcana:harvest_souls	Harvest Souls		registry irons_spellbooks:spells
+spell	eclipse_arcana:haunt	Haunt		registry irons_spellbooks:spells
+spell	eclipse_arcana:healing_rain	Healing Rain		registry irons_spellbooks:spells
+spell	eclipse_arcana:hoofprint_rewind	Hoofprint Rewind		registry irons_spellbooks:spells
+spell	eclipse_arcana:hourglass_nova	Hourglass Nova		registry irons_spellbooks:spells
+spell	eclipse_arcana:house_cut	House Cut		registry irons_spellbooks:spells
+spell	eclipse_arcana:house_of_cards	House of Cards		registry irons_spellbooks:spells
+spell	eclipse_arcana:howl	Howl		registry irons_spellbooks:spells
+spell	eclipse_arcana:ionize	Ionize		registry irons_spellbooks:spells
+spell	eclipse_arcana:jokers_gambit	Joker's Gambit		registry irons_spellbooks:spells
+spell	eclipse_arcana:kaleidoscope	Kaleidoscope		registry irons_spellbooks:spells
+spell	eclipse_arcana:kindred_spirits	Kindred Spirits		registry irons_spellbooks:spells
+spell	eclipse_arcana:last_rites	Last Rites		registry irons_spellbooks:spells
+spell	eclipse_arcana:leviathan	Leviathan		registry irons_spellbooks:spells
+spell	eclipse_arcana:lucid_dream	Lucid Dream		registry irons_spellbooks:spells
+spell	eclipse_arcana:lucky_draw	Lucky Streak		registry irons_spellbooks:spells
+spell	eclipse_arcana:lullaby	Lullaby		registry irons_spellbooks:spells
+spell	eclipse_arcana:lunar_cycle	Lunar Cycle		registry irons_spellbooks:spells
+spell	eclipse_arcana:lunar_lance	Lunar Lance		registry irons_spellbooks:spells
+spell	eclipse_arcana:maelstrom	Maelstrom		registry irons_spellbooks:spells
+spell	eclipse_arcana:maglev	Maglev		registry irons_spellbooks:spells
+spell	eclipse_arcana:marked_card	Marked Card		registry irons_spellbooks:spells
+spell	eclipse_arcana:mass_hysteria	Mass Hysteria		registry irons_spellbooks:spells
+spell	eclipse_arcana:meltdown	Meltdown		registry irons_spellbooks:spells
+spell	eclipse_arcana:mend_time	Mend Time		registry irons_spellbooks:spells
+spell	eclipse_arcana:mirror_image	Mirror Image		registry irons_spellbooks:spells
+spell	eclipse_arcana:misdeal	Misdeal		registry irons_spellbooks:spells
+spell	eclipse_arcana:moonbeam	Moonbeam		registry irons_spellbooks:spells
+spell	eclipse_arcana:moonfall	Moonfall		registry irons_spellbooks:spells
+spell	eclipse_arcana:moonhounds	Moonhounds		registry irons_spellbooks:spells
+spell	eclipse_arcana:moonlit_charge	Moonlit Charge		registry irons_spellbooks:spells
+spell	eclipse_arcana:moonsight	Moonsight		registry irons_spellbooks:spells
+spell	eclipse_arcana:moonwell	Moonwell		registry irons_spellbooks:spells
+spell	eclipse_arcana:neutron_scatter	Neutron Scatter		registry irons_spellbooks:spells
+spell	eclipse_arcana:night_terrors	Night Terrors		registry irons_spellbooks:spells
+spell	eclipse_arcana:night_veil	Night Veil		registry irons_spellbooks:spells
+spell	eclipse_arcana:nightmare	Nightmare		registry irons_spellbooks:spells
+spell	eclipse_arcana:null_step	Null Step		registry irons_spellbooks:spells
+spell	eclipse_arcana:nullify	Nullify		registry irons_spellbooks:spells
+spell	eclipse_arcana:oblivion_rift	Oblivion Rift		registry irons_spellbooks:spells
+spell	eclipse_arcana:past_self	Past Self		registry irons_spellbooks:spells
+spell	eclipse_arcana:phase_shift	Phase Shift		registry irons_spellbooks:spells
+spell	eclipse_arcana:prism_beam	Prism Beam		registry irons_spellbooks:spells
+spell	eclipse_arcana:prismatic_lance	Prismatic Lance		registry irons_spellbooks:spells
+spell	eclipse_arcana:prophetic_dream	Prophetic Dream		registry irons_spellbooks:spells
+spell	eclipse_arcana:quantum_tunnel	Quantum Tunnel		registry irons_spellbooks:spells
+spell	eclipse_arcana:quicken	Quicken		registry irons_spellbooks:spells
+spell	eclipse_arcana:reapers_run	Reaper's Run		registry irons_spellbooks:spells
+spell	eclipse_arcana:reaping_scythe	Reaping Scythe		registry irons_spellbooks:spells
+spell	eclipse_arcana:refraction	Refraction		registry irons_spellbooks:spells
+spell	eclipse_arcana:requiem	Requiem		registry irons_spellbooks:spells
+spell	eclipse_arcana:resonance	Resonance		registry irons_spellbooks:spells
+spell	eclipse_arcana:restless_dead	Restless Dead		registry irons_spellbooks:spells
+spell	eclipse_arcana:rewind	Rewind		registry irons_spellbooks:spells
+spell	eclipse_arcana:rolling_breaker	Rolling Breaker		registry irons_spellbooks:spells
+spell	eclipse_arcana:royal_flush	Royal Flush		registry irons_spellbooks:spells
+spell	eclipse_arcana:scrying_shard	Scrying Shard		registry irons_spellbooks:spells
+spell	eclipse_arcana:severance	Severance		registry irons_spellbooks:spells
+spell	eclipse_arcana:shard_barrage	Shard Barrage		registry irons_spellbooks:spells
+spell	eclipse_arcana:shard_volley	Shard Volley		registry irons_spellbooks:spells
+spell	eclipse_arcana:shardbreaker	Shardbreaker		registry irons_spellbooks:spells
+spell	eclipse_arcana:shatterflow	Shatterflow		registry irons_spellbooks:spells
+spell	eclipse_arcana:shatterpoint	Shatterpoint		registry irons_spellbooks:spells
+spell	eclipse_arcana:shuffle	Pick a Card		registry irons_spellbooks:spells
+spell	eclipse_arcana:silver_tide	Silver Tide		registry irons_spellbooks:spells
+spell	eclipse_arcana:silvered_blade	Silvered Blade		registry irons_spellbooks:spells
+spell	eclipse_arcana:singularity	Singularity		registry irons_spellbooks:spells
+spell	eclipse_arcana:skyfall_snatch	Skyfall Snatch		registry irons_spellbooks:spells
+spell	eclipse_arcana:sleepwalk	Sleepwalk		registry irons_spellbooks:spells
+spell	eclipse_arcana:sleepwalkers_blade	Sleepwalker's Blade		registry irons_spellbooks:spells
+spell	eclipse_arcana:sleight_of_hand	Sleight of Hand		registry irons_spellbooks:spells
+spell	eclipse_arcana:slumber_cloud	Slumber Cloud		registry irons_spellbooks:spells
+spell	eclipse_arcana:snapback	Snapback		registry irons_spellbooks:spells
+spell	eclipse_arcana:soul_edge	Reaper's Harvest		registry irons_spellbooks:spells
+spell	eclipse_arcana:soul_extraction	Soul Extraction		registry irons_spellbooks:spells
+spell	eclipse_arcana:soul_siphon	Soul Siphon		registry irons_spellbooks:spells
+spell	eclipse_arcana:soul_spark	Soul Spark		registry irons_spellbooks:spells
+spell	eclipse_arcana:soulstorm	Soulstorm		registry irons_spellbooks:spells
+spell	eclipse_arcana:spectral_chains	Spectral Chains		registry irons_spellbooks:spells
+spell	eclipse_arcana:spirit_torrent	Spirit Torrent		registry irons_spellbooks:spells
+spell	eclipse_arcana:spirit_ward	Spirit Ward		registry irons_spellbooks:spells
+spell	eclipse_arcana:splash	Splash		registry irons_spellbooks:spells
+spell	eclipse_arcana:stacked_deck	Stacked Deck		registry irons_spellbooks:spells
+spell	eclipse_arcana:starwalk	Starwalk		registry irons_spellbooks:spells
+spell	eclipse_arcana:stasis	Stasis		registry irons_spellbooks:spells
+spell	eclipse_arcana:stutter	Stutter		registry irons_spellbooks:spells
+spell	eclipse_arcana:sundial	Sundial		registry irons_spellbooks:spells
+spell	eclipse_arcana:supernova	Supernova		registry irons_spellbooks:spells
+spell	eclipse_arcana:surf	Surf		registry irons_spellbooks:spells
+spell	eclipse_arcana:sweet_dreams	Sweet Dreams		registry irons_spellbooks:spells
+spell	eclipse_arcana:temporal_shard	Temporal Shard		registry irons_spellbooks:spells
+spell	eclipse_arcana:the_sundering	The Sundering		registry irons_spellbooks:spells
+spell	eclipse_arcana:tidal_wave	Tidal Wave		registry irons_spellbooks:spells
+spell	eclipse_arcana:tidewalker	Tidewalker		registry irons_spellbooks:spells
+spell	eclipse_arcana:time_bomb	Time Bomb		registry irons_spellbooks:spells
+spell	eclipse_arcana:time_dilation	Time Dilation		registry irons_spellbooks:spells
+spell	eclipse_arcana:time_stop	Time Stop		registry irons_spellbooks:spells
+spell	eclipse_arcana:top_deck	Top Deck		registry irons_spellbooks:spells
+spell	eclipse_arcana:transmutation	Transmutation		registry irons_spellbooks:spells
+spell	eclipse_arcana:tsunami	Tsunami		registry irons_spellbooks:spells
+spell	eclipse_arcana:undertow_strikes	Undertow		registry irons_spellbooks:spells
+spell	eclipse_arcana:unwritten_hour	Unwritten Hour		registry irons_spellbooks:spells
+spell	eclipse_arcana:void_bolt	Void Bolt		registry irons_spellbooks:spells
+spell	eclipse_arcana:void_magnet	Void Magnet		registry irons_spellbooks:spells
+spell	eclipse_arcana:wailing_banshee	Wailing Banshee		registry irons_spellbooks:spells
+spell	eclipse_arcana:water_bolt	Water Bolt		registry irons_spellbooks:spells
+spell	eclipse_arcana:water_jet	Water Jet		registry irons_spellbooks:spells
+spell	eclipse_arcana:water_whip	Water Whip		registry irons_spellbooks:spells
+spell	eclipse_arcana:weight_of_ages	Weight of Ages		registry irons_spellbooks:spells
+spell	eclipse_arcana:whirlpool	Whirlpool		registry irons_spellbooks:spells
+spell	eclipse_arcana:wild_deal	Wild Deal		registry irons_spellbooks:spells
+spell	eclipse_arcana:wild_draw	Dealt In		registry irons_spellbooks:spells
+spell	eclipse_arcana:wormhole	Wormhole		registry irons_spellbooks:spells
+spell	eclipse_arcana:zero_gravity	Zero Gravity		registry irons_spellbooks:spells
+spell	eclipse_arcana:zero_hour	Zero Hour		registry irons_spellbooks:spells
+spell-school	eclipse_arcana:atomic	Atomic		registry irons_spellbooks:schools
+spell-school	eclipse_arcana:card	Card		registry irons_spellbooks:schools
+spell-school	eclipse_arcana:chrono	Chrono		registry irons_spellbooks:schools
+spell-school	eclipse_arcana:convergence	Convergence		registry irons_spellbooks:schools
+spell-school	eclipse_arcana:crystal	Crystal		registry irons_spellbooks:schools
+spell-school	eclipse_arcana:divergence	Divergence		registry irons_spellbooks:schools
+spell-school	eclipse_arcana:dream	Dream		registry irons_spellbooks:schools
+spell-school	eclipse_arcana:lunar	Lunar		registry irons_spellbooks:schools
+spell-school	eclipse_arcana:soul	Soul		registry irons_spellbooks:schools
+spell-school	eclipse_arcana:void	Void		registry irons_spellbooks:schools
+spell-school	eclipse_arcana:water	Water		registry irons_spellbooks:schools
+structure	eclipse_arcana:charnel_choir	The Charnel Choir	eclipse_arcana:school_site, surface_structures	eclipse_arcana:charnel_choir spacing 126/50; 4 biomes: minecraft:dark_forest, minecraft:old_growth_pine_taiga, minecraft:old_growth_spruce_taiga (+1)
+structure	eclipse_arcana:containment_site	Containment Site Omega	eclipse_arcana:school_site, surface_structures	eclipse_arcana:containment_site spacing 98/36; 3 biomes: minecraft:savanna, minecraft:savanna_plateau, minecraft:windswept_savanna
+structure	eclipse_arcana:drowned_rotunda	The Drowned Rotunda	eclipse_arcana:school_site, surface_structures	eclipse_arcana:drowned_rotunda spacing 112/42; 3 biomes: minecraft:beach, minecraft:snowy_beach, minecraft:stony_shore
+structure	eclipse_arcana:escapement	The Escapement	eclipse_arcana:school_site, surface_structures	eclipse_arcana:escapement spacing 126/50; 5 biomes: minecraft:forest, minecraft:meadow, minecraft:plains (+2)
+structure	eclipse_arcana:event_horizon	The Event Horizon	eclipse_arcana:school_site, surface_structures	eclipse_arcana:event_horizon spacing 198/78; 5 biomes: minecraft:badlands, minecraft:eroded_badlands, minecraft:ice_spikes (+2)
+structure	eclipse_arcana:event_horizon_end	The Event Horizon	eclipse_arcana:school_site, surface_structures	eclipse_arcana:event_horizon_end spacing 64/24; 4 biomes: minecraft:end_barrens, minecraft:end_highlands, minecraft:end_midlands (+1)
+structure	eclipse_arcana:gilded_ace	The Gilded Ace	eclipse_arcana:school_site, surface_structures	eclipse_arcana:gilded_ace spacing 98/36; 1 biomes: minecraft:desert
+structure	eclipse_arcana:great_orrery	The Great Orrery	eclipse_arcana:school_site, surface_structures	eclipse_arcana:great_orrery spacing 126/50; 4 biomes: minecraft:old_growth_birch_forest, minecraft:snowy_plains, minecraft:snowy_taiga (+1)
+structure	eclipse_arcana:high_table	The High Table	eclipse_arcana:school_site, surface_structures	eclipse_arcana:high_table spacing 126/50; 3 biomes: minecraft:badlands, minecraft:desert, minecraft:wooded_badlands
+structure	eclipse_arcana:hollow_geode	The Hollow Geode	eclipse_arcana:school_site, surface_structures	eclipse_arcana:hollow_geode spacing 98/36; 7 biomes: minecraft:forest, minecraft:grove, minecraft:snowy_slopes (+4)
+structure	eclipse_arcana:moonseer_observatory	The Moonseer Observatory	eclipse_arcana:school_site, surface_structures	eclipse_arcana:moonseer_observatory spacing 112/42; 4 biomes: minecraft:cherry_grove, minecraft:old_growth_birch_forest, minecraft:snowy_taiga (+1)
+structure	eclipse_arcana:singing_geode	The Singing Geode	eclipse_arcana:school_site, surface_structures	eclipse_arcana:singing_geode spacing 126/50; 5 biomes: minecraft:grove, minecraft:meadow, minecraft:windswept_forest (+2)
+structure	eclipse_arcana:somnolent_manor	The Somnolent Manor	eclipse_arcana:school_site, surface_structures	eclipse_arcana:somnolent_manor spacing 84/32; 3 biomes: minecraft:birch_forest, minecraft:flower_forest, minecraft:mushroom_fields
+structure	eclipse_arcana:stopped_hour	The Stopped Hour	eclipse_arcana:school_site, surface_structures	eclipse_arcana:stopped_hour spacing 112/42; 3 biomes: minecraft:meadow, minecraft:plains, minecraft:sunflower_plains
+structure	eclipse_arcana:sublevel_zero	Sublevel Zero	eclipse_arcana:school_site, surface_structures	eclipse_arcana:sublevel_zero spacing 126/50; 4 biomes: minecraft:savanna, minecraft:savanna_plateau, minecraft:sparse_jungle (+1)
+structure	eclipse_arcana:tidecaller_rotunda	The Tidecaller's Rotunda	eclipse_arcana:school_site, surface_structures	eclipse_arcana:tidecaller_rotunda spacing 78/28; 2 biomes: minecraft:beach, minecraft:snowy_beach
+structure	eclipse_arcana:unlit_throne	The Unlit Throne	eclipse_arcana:school_site, surface_structures	eclipse_arcana:unlit_throne spacing 80/28; 4 biomes: minecraft:end_barrens, minecraft:end_highlands, minecraft:end_midlands (+1)
+structure	eclipse_arcana:waking_manor	The Waking Manor	eclipse_arcana:school_site, surface_structures	eclipse_arcana:waking_manor spacing 126/50; 3 biomes: minecraft:birch_forest, minecraft:cherry_grove, minecraft:flower_forest
+structure	eclipse_arcana:whispering_ossuary	The Ossuary of Whispers	eclipse_arcana:school_site, surface_structures	eclipse_arcana:whispering_ossuary spacing 98/36; 4 biomes: minecraft:dark_forest, minecraft:old_growth_pine_taiga, minecraft:old_growth_spruce_taiga (+1)

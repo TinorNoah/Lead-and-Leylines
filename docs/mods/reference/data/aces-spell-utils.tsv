@@ -1,0 +1,33 @@
+kind	id	name	stats	obtain	used_in
+item	aces_spell_utils:example_ap_magic_sword	Darkpulse	durability 1680, attack_damage +7.5 mainhand, attack_speed -3 mainhand, irons_spellbooks:eldritch_spell_power +25% mainhand, irons_spellbooks:spell_power +10% mainhand, aces_spell_utils:magic_projectile_crit_chance +0.7 mainhand, aces_spell_utils:magic_projectile_crit_damage +1.5 mainhand, epicfight_poise:poise_damage +110 mainhand
+item	aces_spell_utils:example_ap_sword	Night Edge	durability 1680, attack_damage +7.5 mainhand, attack_speed -3 mainhand, irons_spellbooks:ender_spell_power +25% mainhand, irons_spellbooks:spell_power +10% mainhand, aces_spell_utils:magic_damage_crit_chance +0.7 mainhand, aces_spell_utils:magic_damage_crit_damage +1.5 mainhand, epicfight_poise:poise_damage +110 mainhand
+item	aces_spell_utils:example_armor_boots	item.aces_spell_utils.example_armor_boots	durability 520, armor +4 feet, armor_toughness +3 feet, knockback_resistance +0.1 feet, irons_spellbooks:max_mana +150 feet, irons_spellbooks:eldritch_spell_power +10% feet, irons_spellbooks:mana_regen +5% feet, irons_spellbooks:spell_power +5% feet
+item	aces_spell_utils:example_armor_chestplate	item.aces_spell_utils.example_armor_chestplate	durability 640, armor +9 chest, armor_toughness +3 chest, knockback_resistance +0.1 chest, irons_spellbooks:max_mana +150 chest, irons_spellbooks:eldritch_spell_power +10% chest, irons_spellbooks:mana_regen +5% chest, irons_spellbooks:spell_power +5% chest
+item	aces_spell_utils:example_armor_helmet	item.aces_spell_utils.example_armor_helmet	durability 440, armor +4 head, armor_toughness +3 head, knockback_resistance +0.1 head, irons_spellbooks:max_mana +150 head, irons_spellbooks:eldritch_spell_power +10% head, irons_spellbooks:mana_regen +5% head, irons_spellbooks:spell_power +5% head
+item	aces_spell_utils:example_armor_leggings	item.aces_spell_utils.example_armor_leggings	durability 600, armor +7 legs, armor_toughness +3 legs, knockback_resistance +0.1 legs, irons_spellbooks:max_mana +150 legs, irons_spellbooks:eldritch_spell_power +10% legs, irons_spellbooks:mana_regen +5% legs, irons_spellbooks:spell_power +5% legs
+item	aces_spell_utils:example_chromatic_aberration	Example Chromatic Aberration
+item	aces_spell_utils:example_curio	Skull Pendant
+item	aces_spell_utils:example_dome	Example Roar Dome
+item	aces_spell_utils:example_gun	Boltripper Plasma-Rifle	durability 1680, attack_damage +7.5 mainhand, attack_speed -3 mainhand, irons_spellbooks:lightning_spell_power +25% mainhand, irons_spellbooks:spell_power +10% mainhand, irons_spellbooks:cooldown_reduction +10% mainhand, aces_spell_utils:magic_projectile_damage +0.5 mainhand, aces_spell_utils:life_recovery +0.1 mainhand
+item	aces_spell_utils:example_imbue_curio	Burning Core
+item	aces_spell_utils:example_imbue_staff	Forsaken Staff	attack_damage +1.5 mainhand, attack_speed -2.5 mainhand, irons_spellbooks:spell_resist +15% mainhand, irons_spellbooks:spell_power +10% mainhand, irons_spellbooks:cooldown_reduction +10% mainhand, aces_spell_utils:mana_rend +0.1 mainhand, epicfight_poise:poise_damage +110 mainhand
+item	aces_spell_utils:example_impact_frame_blue	Example Impact Frame (Blue)
+item	aces_spell_utils:example_impact_frame_green	Example Impact Frame (Green)
+item	aces_spell_utils:example_impact_frame_purple	Example Impact Frame (Purple)
+item	aces_spell_utils:example_impact_frame_red	Example Impact Frame (Red)
+item	aces_spell_utils:example_impact_frame_white	Example Impact Frame (White)
+item	aces_spell_utils:example_impact_frame_white_aberration	Example Impact Frame (White, Aberration)
+item	aces_spell_utils:example_loot_bag	Echo of Tyros Loot Bag
+item	aces_spell_utils:example_passive_ability_spellbook	Cosmonomicon
+item	aces_spell_utils:example_ribbon	Example Ribbon Trail
+item	aces_spell_utils:example_roar	Example Roar Distortion
+item	aces_spell_utils:example_roar_ring	Example Roar Distortion (Ring)
+item	aces_spell_utils:example_sheath	Silver Sheath
+item	aces_spell_utils:example_staff	Silver Staff	attack_damage +1.5 mainhand, attack_speed -2.5 mainhand, irons_spellbooks:ender_spell_power +15% mainhand, irons_spellbooks:mana_regen +10% mainhand, irons_spellbooks:cooldown_reduction +10% mainhand, aces_spell_utils:mana_steal +0.1 mainhand, epicfight_poise:poise_damage +110 mainhand
+item	aces_spell_utils:example_trail	Example Trail
+item	aces_spell_utils:example_unqiue_ability_spellbook	Nexicon
+spell	aces_spell_utils:example_advanced_spells			registry irons_spellbooks:spells
+spell	aces_spell_utils:example_advanced_tp			registry irons_spellbooks:spells
+spell-school	aces_spell_utils:hydro			registry irons_spellbooks:schools
+spell-school	aces_spell_utils:ritual	Occult		registry irons_spellbooks:schools
+spell-school	aces_spell_utils:technomancy			registry irons_spellbooks:schools

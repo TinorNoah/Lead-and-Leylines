@@ -1,0 +1,5 @@
+kind	id	name	stats	obtain	used_in
+effect	p1nero_bow:double_arrow	Double Arrow
+item	p1nero_bow:mortis	Mortis	durability 2025
+item	p1nero_bow:oblivionis	item.p1nero_bow.oblivionis
+skill	p1nero_bow:mortis_innate			registry epicfight:skill

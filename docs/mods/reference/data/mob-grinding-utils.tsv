@@ -1,0 +1,48 @@
+kind	id	name	stats	obtain	used_in
+block	mob_grinding_utils:fluid_xp	block.mob_grinding_utils.fluid_xp	hardness 100
+item	mob_grinding_utils:absorption_hopper	Absorption Hopper		recipe crafting_shaped×1 [mob_grinding_utils:recipe_absorption_hopper]; mined mob_grinding_utils:absorption_hopper
+item	mob_grinding_utils:absorption_upgrade	Absorption Radius Upgrade		recipe crafting_shaped×1 [mob_grinding_utils:recipe_absorbtion_upgrade]
+item	mob_grinding_utils:dark_oak_stone	Dark Oak Stone		mined mob_grinding_utils:dark_oak_stone
+item	mob_grinding_utils:delightful_dirt	Delightful Dirt		mined mob_grinding_utils:delightful_dirt
+item	mob_grinding_utils:dragon_muffler	Ender Dragon Death Muffler		recipe crafting_shaped×1 [mob_grinding_utils:recipe_dragon_muffler]; mined mob_grinding_utils:dragon_muffler
+item	mob_grinding_utils:dreadful_dirt	Dreadful Dirt		mined mob_grinding_utils:dreadful_dirt
+item	mob_grinding_utils:ender_inhibitor_off	Ender Inhibitor Inactive
+item	mob_grinding_utils:ender_inhibitor_on	Ender Inhibitor Active		recipe crafting_shaped×1 [mob_grinding_utils:recipe_ender_inhibitor]; mined mob_grinding_utils:ender_inhibitor_off, mob_grinding_utils:ender_inhibitor_on
+item	mob_grinding_utils:entity_conveyor	Entity Conveyor		recipe crafting_shaped×1 [mob_grinding_utils:recipe_entity_conveyor]; mined mob_grinding_utils:entity_conveyor	1: mob_grinding_utils:recipe_solidifier
+item	mob_grinding_utils:entity_spawner	Entity Spawner		recipe crafting_shaped×1 [mob_grinding_utils:recipe_entity_spawner]; mined mob_grinding_utils:entity_spawner
+item	mob_grinding_utils:fan	Mob Fan		recipe crafting_shaped×1 [mob_grinding_utils:recipe_fan]; mined mob_grinding_utils:fan
+item	mob_grinding_utils:fan_upgrade_height	Mob Fan Height Upgrade		recipe crafting_shaped×1 [mob_grinding_utils:recipe_fan_upgrade_height]
+item	mob_grinding_utils:fan_upgrade_speed	Mob Fan Distance Upgrade		recipe crafting_shaped×1 [mob_grinding_utils:recipe_fan_upgrade_speed]
+item	mob_grinding_utils:fan_upgrade_width	Mob Fan Width Upgrade		recipe crafting_shaped×1 [mob_grinding_utils:recipe_fan_upgrade_width]
+item	mob_grinding_utils:fluid_xp_bucket	Fluid XP Bucket
+item	mob_grinding_utils:gm_chicken_feed	GM Chicken Feed		recipe mob_grinding_utils:chicken_feed×1 [mob_grinding_utils:gm_chicken_feed]
+item	mob_grinding_utils:gm_chicken_feed_cursed	GM Chicken Feed Cursed		recipe crafting_shaped×1 [mob_grinding_utils:recipe_cursed_feed]
+item	mob_grinding_utils:golden_egg	Golden Egg
+item	mob_grinding_utils:jumbo_tank	Jumbo Tank		recipe crafting_shaped×1, crafting_shapeless×1 [mob_grinding_utils:recipe_jumbo_tank_reset (+1)]; mined mob_grinding_utils:jumbo_tank	1: mob_grinding_utils:recipe_jumbo_tank_reset
+item	mob_grinding_utils:mob_swab	Mob Swab		recipe crafting_shaped×1 [mob_grinding_utils:recipe_mob_swab]
+item	mob_grinding_utils:mob_swab_used	Mob Swab Used			1: mob_grinding_utils:gm_chicken_feed
+item	mob_grinding_utils:monocle	Monocle	durability 256, armor +2 head, armor_toughness +0 head, epicfight_poise:poise +8 head
+item	mob_grinding_utils:null_sword	Imaginary Not Here Sword	durability 1561, attack_damage +3 mainhand, attack_speed -2.4 mainhand, epicfight_poise:poise_damage +110 mainhand, epicfight_poise:stance_damage +6 mainhand
+item	mob_grinding_utils:nutritious_chicken_feed	Nutritious Chicken Feed		recipe crafting_shaped×1 [mob_grinding_utils:recipe_nutritious_feed]
+item	mob_grinding_utils:rotten_egg	Rotten Egg
+item	mob_grinding_utils:saw	Mob Masher		recipe crafting_shaped×1 [mob_grinding_utils:recipe_saw]; mined mob_grinding_utils:saw
+item	mob_grinding_utils:saw_upgrade_arthropod	Mob Masher Upgrade Arthropods		recipe crafting_shaped×1 [mob_grinding_utils:recipe_saw_upgrade_arthropod]
+item	mob_grinding_utils:saw_upgrade_beheading	Mob Masher Upgrade Beheading		recipe crafting_shaped×1 [mob_grinding_utils:recipe_saw_upgrade_beheading]
+item	mob_grinding_utils:saw_upgrade_fire	Mob Masher Upgrade Fire		recipe crafting_shaped×1 [mob_grinding_utils:recipe_saw_upgrade_fire]
+item	mob_grinding_utils:saw_upgrade_looting	Mob Masher Upgrade Looting		recipe crafting_shaped×1 [mob_grinding_utils:recipe_saw_upgrade_looting]
+item	mob_grinding_utils:saw_upgrade_sharpness	Mob Masher Upgrade Sharpness		recipe crafting_shaped×1 [mob_grinding_utils:recipe_saw_upgrade_sharpness]
+item	mob_grinding_utils:saw_upgrade_smite	Mob Masher Upgrade Smite		recipe crafting_shaped×1 [mob_grinding_utils:recipe_saw_upgrade_smite]
+item	mob_grinding_utils:solid_xp_baby	XP Jelly Baby	nutrition 0, saturation 0	recipe crafting_shapeless×1, mob_grinding_utils:solidify×1 [mob_grinding_utils:recipe_xp_block_uncraft (+1)]	1: mob_grinding_utils:recipe_xp_block
+item	mob_grinding_utils:solid_xp_block	Solid XP		recipe crafting_shapeless×1 [mob_grinding_utils:recipe_xp_block]; mined mob_grinding_utils:solid_xp_block	2: mob_grinding_utils:recipe_entity_spawner, mob_grinding_utils:recipe_xp_block_uncraft
+item	mob_grinding_utils:solid_xp_mould_baby	XP Mould Jelly Baby		recipe crafting_shapeless×1 [mob_grinding_utils:recipe_mould_baby_upgrade]	2: mob_grinding_utils:recipe_mould_reset, mob_grinding_utils:solidify/jelly_baby
+item	mob_grinding_utils:solid_xp_mould_blank	XP Mould Blank		recipe crafting_shaped×1, crafting_shapeless×1 [mob_grinding_utils:recipe_mould_blank (+1)]	1: mob_grinding_utils:recipe_mould_baby_upgrade
+item	mob_grinding_utils:spawner_upgrade_height	Entity Spawner Height Upgrade		recipe crafting_shaped×1 [mob_grinding_utils:recipe_spawner_upgrade_height]
+item	mob_grinding_utils:spawner_upgrade_width	Entity Spawner Width Upgrade		recipe crafting_shaped×1 [mob_grinding_utils:recipe_spawner_upgrade_width]
+item	mob_grinding_utils:spikes	Iron Spikes		recipe crafting_shaped×1 [mob_grinding_utils:recipe_spikes]; mined mob_grinding_utils:spikes	1: mob_grinding_utils:recipe_saw
+item	mob_grinding_utils:tank	Singularity Tank		recipe crafting_shaped×1, crafting_shapeless×1 [mob_grinding_utils:recipe_tank (+1)]; mined mob_grinding_utils:tank	4: mob_grinding_utils:recipe_jumbotank, mob_grinding_utils:recipe_solidifier (+2)
+item	mob_grinding_utils:tank_sink	XP Drain Singularity Tank		recipe crafting_shaped×1, crafting_shapeless×1 [mob_grinding_utils:recipe_tank_sink (+1)]; mined mob_grinding_utils:tank_sink	1: mob_grinding_utils:recipe_tank_sink_reset
+item	mob_grinding_utils:tinted_glass	Tinted Glass		recipe crafting_shaped×1 [mob_grinding_utils:recipe_tintedglass]; mined mob_grinding_utils:tinted_glass
+item	mob_grinding_utils:wither_muffler	Wither Boss Death Muffler		recipe crafting_shaped×1 [mob_grinding_utils:recipe_wither_muffler]; mined mob_grinding_utils:wither_muffler
+item	mob_grinding_utils:xp_solidifier_upgrade	XP Speed Upgrade		recipe crafting_shaped×1 [mob_grinding_utils:recipe_xpsolidifier_upgrade]
+item	mob_grinding_utils:xp_tap	XP Tap		recipe crafting_shaped×1 [mob_grinding_utils:recipe_xp_tap]; mined mob_grinding_utils:xp_tap
+item	mob_grinding_utils:xpsolidifier	XP Solidifier		recipe crafting_shaped×1, crafting_shapeless×1 [mob_grinding_utils:recipe_solidifier (+1)]; mined mob_grinding_utils:xpsolidifier	1: mob_grinding_utils:recipe_solidifier_reset

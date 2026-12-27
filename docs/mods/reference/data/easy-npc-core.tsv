@@ -1,0 +1,174 @@
+kind	id	name	stats	obtain	used_in
+entity	easy_npc:allay	Allay	misc, health 20
+entity	easy_npc:allay_raw	entity.easy_npc.allay_raw	misc, health 20, damage 2
+entity	easy_npc:bogged	Bogged	monster, health 20, damage 1
+entity	easy_npc:bogged_raw	entity.easy_npc.bogged_raw	monster, health 16, damage 2
+entity	easy_npc:cat	Cat	misc, health 16
+entity	easy_npc:cat_raw	entity.easy_npc.cat_raw	misc, health 10, damage 3
+entity	easy_npc:cave_spider	Cave Spider	monster, health 20, damage 1
+entity	easy_npc:chicken	Chicken	misc, health 16
+entity	easy_npc:chicken_raw	entity.easy_npc.chicken_raw	misc, health 4
+entity	easy_npc:creeper	Creeper	monster, health 20
+entity	easy_npc:creeper_raw	entity.easy_npc.creeper_raw	monster, health 20, damage 2
+entity	easy_npc:doppler	Doppler	misc, health 20, damage 1
+entity	easy_npc:drowned	Drowned	monster, health 20, damage 1
+entity	easy_npc:drowned_raw	entity.easy_npc.drowned_raw	monster, health 20, damage 3, armor 2
+entity	easy_npc:enderman	Enderman	monster, health 40
+entity	easy_npc:enderman_raw	entity.easy_npc.enderman_raw	monster, health 40, damage 7
+entity	easy_npc:epic_fight_cave_spider_raw	[EF] Cave Spider	monster, health 16, damage 2
+entity	easy_npc:epic_fight_creeper_raw	[EF] Creeper	monster, health 20, damage 2
+entity	easy_npc:epic_fight_drowned_raw	[EF] Drowned	monster, health 20, damage 3, armor 2
+entity	easy_npc:epic_fight_enderman_raw	[EF] Enderman	monster, health 40, damage 7
+entity	easy_npc:epic_fight_evoker_raw	[EF] Evoker	monster, health 24, damage 2
+entity	easy_npc:epic_fight_humanoid_raw	[EF] Humanoid	creature, health 20, damage 1
+entity	easy_npc:epic_fight_humanoid_slim_raw	[EF] Humanoid (slim)	creature, health 20, damage 1
+entity	easy_npc:epic_fight_husk_raw	[EF] Husk	monster, health 20, damage 3, armor 2
+entity	easy_npc:epic_fight_iron_golem_raw	[EF] Iron Golem	misc, health 100, damage 15
+entity	easy_npc:epic_fight_piglin_brute_raw	[EF] Piglin Brute	monster, health 50, damage 7
+entity	easy_npc:epic_fight_piglin_raw	[EF] Piglin	monster, health 16, damage 5
+entity	easy_npc:epic_fight_pillager_raw	[EF] Pillager	monster, health 24, damage 5
+entity	easy_npc:epic_fight_skeleton_raw	[EF] Skeleton	monster, health 20, damage 2
+entity	easy_npc:epic_fight_spider_raw	[EF] Spider	monster, health 16, damage 2
+entity	easy_npc:epic_fight_stray_raw	[EF] Stray	monster, health 20, damage 2
+entity	easy_npc:epic_fight_vex_raw	[EF] Vex	monster, health 14, damage 4
+entity	easy_npc:epic_fight_vindicator_raw	[EF] Vindicator	monster, health 24, damage 5
+entity	easy_npc:epic_fight_witch_raw	[EF] Witch	monster, health 26, damage 2
+entity	easy_npc:epic_fight_wither_skeleton_raw	[EF] Wither Skeleton	monster, health 20, damage 2
+entity	easy_npc:epic_fight_zombie_raw	[EF] Zombie	monster, health 20, damage 3, armor 2
+entity	easy_npc:epic_fight_zombie_villager_raw	[EF] Zombie Villager	monster, health 20, damage 3, armor 2
+entity	easy_npc:epic_fight_zombified_piglin_raw	[EF] Zombified Piglin	monster, health 20, damage 5, armor 2
+entity	easy_npc:evoker	Evoker	monster, health 20, damage 1
+entity	easy_npc:evoker_raw	entity.easy_npc.evoker_raw	monster, health 24, damage 2
+entity	easy_npc:fairy	Fairy	misc, health 16
+entity	easy_npc:fox	Fox	misc, health 16, damage 2
+entity	easy_npc:fox_raw	entity.easy_npc.fox_raw	misc, health 10, damage 2
+entity	easy_npc:ghast	Ghast	monster, health 16
+entity	easy_npc:ghast_raw	entity.easy_npc.ghast_raw	misc, health 16
+entity	easy_npc:horse	Horse	misc, health 53
+entity	easy_npc:horse_raw	entity.easy_npc.horse_raw	misc, health 53
+entity	easy_npc:humanoid	Humanoid	misc, health 20, damage 1
+entity	easy_npc:humanoid_slim	Humanoid (slim)	misc, health 20, damage 1
+entity	easy_npc:husk	Husk	monster, health 20, damage 1
+entity	easy_npc:husk_raw	entity.easy_npc.husk_raw	monster, health 20, damage 3, armor 2
+entity	easy_npc:illusioner	Illusioner	misc, health 20, damage 1
+entity	easy_npc:illusioner_raw	entity.easy_npc.illusioner_raw	monster, health 32, damage 2
+entity	easy_npc:iron_golem	Iron Golem	misc, health 100, damage 15
+entity	easy_npc:iron_golem_raw	entity.easy_npc.iron_golem_raw	misc, health 100, damage 15
+entity	easy_npc:orc	Orc	misc, health 20, damage 1
+entity	easy_npc:orc_warrior	Orc Warrior	misc, health 20, damage 1
+entity	easy_npc:pig	Pig	misc, health 16
+entity	easy_npc:pig_raw	entity.easy_npc.pig_raw	misc, health 10
+entity	easy_npc:piglin	Piglin	monster, health 20, damage 1
+entity	easy_npc:piglin_brute	Piglin Brute	monster, health 20, damage 1
+entity	easy_npc:piglin_brute_raw	entity.easy_npc.piglin_brute_raw	monster, health 50, damage 7
+entity	easy_npc:piglin_raw	entity.easy_npc.piglin_raw	monster, health 16, damage 5
+entity	easy_npc:pillager	Pillager	monster, health 20, damage 1
+entity	easy_npc:pillager_raw	entity.easy_npc.pillager_raw	monster, health 24, damage 5
+entity	easy_npc:skeleton	Skeleton	monster, health 20, damage 1
+entity	easy_npc:skeleton_horse	Skeleton Horse	monster, health 53
+entity	easy_npc:skeleton_raw	entity.easy_npc.skeleton_raw	monster, health 20, damage 2
+entity	easy_npc:slime	Slime	monster, health 16
+entity	easy_npc:slime_raw	entity.easy_npc.slime_raw	misc, health 16
+entity	easy_npc:spider	Spider	monster, health 20, damage 1
+entity	easy_npc:spider_raw	entity.easy_npc.spider_raw	monster, health 16, damage 2
+entity	easy_npc:stray	Stray	monster, health 20, damage 1
+entity	easy_npc:stray_raw	entity.easy_npc.stray_raw	monster, health 20, damage 2
+entity	easy_npc:vex	Vex	monster, health 14
+entity	easy_npc:vex_raw	entity.easy_npc.vex_raw	misc, health 14, damage 4
+entity	easy_npc:villager	Villager	misc, health 20, damage 0.5
+entity	easy_npc:villager_raw	entity.easy_npc.villager_raw	misc, health 20
+entity	easy_npc:vindicator	Vindicator	monster, health 20, damage 1
+entity	easy_npc:vindicator_raw	entity.easy_npc.vindicator_raw	monster, health 24, damage 5
+entity	easy_npc:wandering_trader	Wandering Trader	misc, health 20, damage 0.5
+entity	easy_npc:wandering_trader_raw	entity.easy_npc.wandering_trader_raw	misc, health 20
+entity	easy_npc:witch	Witch	monster, health 26
+entity	easy_npc:witch_raw	entity.easy_npc.witch_raw	monster, health 26, damage 2
+entity	easy_npc:wither_skeleton	Wither Skeleton	monster, health 20, damage 1
+entity	easy_npc:wither_skeleton_raw	entity.easy_npc.wither_skeleton_raw	monster, health 20, damage 2
+entity	easy_npc:wolf	Wolf	misc, health 8, damage 2
+entity	easy_npc:wolf_raw	entity.easy_npc.wolf_raw	misc, health 8, damage 4
+entity	easy_npc:zombie	Zombie	monster, health 20, damage 1
+entity	easy_npc:zombie_horse	Zombie Horse	monster, health 53
+entity	easy_npc:zombie_raw	entity.easy_npc.zombie_raw	monster, health 20, damage 3, armor 2
+entity	easy_npc:zombie_villager	Zombie Villager	monster, health 20, damage 0.5
+entity	easy_npc:zombie_villager_raw	entity.easy_npc.zombie_villager_raw	monster, health 20, damage 3, armor 2
+entity	easy_npc:zombified_piglin	Zombified Piglin	monster, health 20, damage 1
+entity	easy_npc:zombified_piglin_raw	entity.easy_npc.zombified_piglin_raw	monster, health 20, damage 5, armor 2
+entity-other	easy_npc:npc_bullet	NPC Bullet	misc
+entity-other	easy_npc:npc_item_projectile	NPC Item Projectile	misc
+item	easy_npc:allay_spawn_egg	Allay NPC Spawn Egg
+item	easy_npc:bogged_spawn_egg	Bogged NPC Spawn Egg
+item	easy_npc:boss_spawner	EasyNPC Boss Spawner
+item	easy_npc:bullet	item.easy_npc.bullet
+item	easy_npc:cat_spawn_egg	Cat NPC Spawn Egg
+item	easy_npc:cave_spider_spawn_egg	Cave Spider NPC Spawn Egg
+item	easy_npc:chicken_spawn_egg	Chicken NPC Spawn Egg
+item	easy_npc:creeper_spawn_egg	Creeper NPC Spawn Egg
+item	easy_npc:custom_data_test	Custom Data Test Item
+item	easy_npc:default_spawner	EasyNPC Default Spawner
+item	easy_npc:doppler_spawn_egg	Doppler NPC Spawn Egg
+item	easy_npc:drowned_spawn_egg	Drowned NPC Spawn Egg
+item	easy_npc:easy_npc_preset	NPC Preset
+item	easy_npc:easy_npc_preset_empty	Empty NPC Preset
+item	easy_npc:enderman_spawn_egg	Enderman NPC Spawn Egg
+item	easy_npc:epic_fight_cave_spider_raw_spawn_egg	Epic Fight Cave Spider Spawn Egg
+item	easy_npc:epic_fight_creeper_raw_spawn_egg	Epic Fight Creeper Spawn Egg
+item	easy_npc:epic_fight_drowned_raw_spawn_egg	Epic Fight Drowned Spawn Egg
+item	easy_npc:epic_fight_enderman_raw_spawn_egg	Epic Fight Enderman Spawn Egg
+item	easy_npc:epic_fight_evoker_raw_spawn_egg	Epic Fight Evoker Spawn Egg
+item	easy_npc:epic_fight_humanoid_raw_spawn_egg	Epic Fight Humanoid Spawn Egg
+item	easy_npc:epic_fight_humanoid_slim_raw_spawn_egg	Epic Fight Humanoid (slim) Spawn Egg
+item	easy_npc:epic_fight_husk_raw_spawn_egg	Epic Fight Husk Spawn Egg
+item	easy_npc:epic_fight_iron_golem_raw_spawn_egg	Epic Fight Iron Golem Spawn Egg
+item	easy_npc:epic_fight_piglin_brute_raw_spawn_egg	Epic Fight Piglin Brute Spawn Egg
+item	easy_npc:epic_fight_piglin_raw_spawn_egg	Epic Fight Piglin Spawn Egg
+item	easy_npc:epic_fight_pillager_raw_spawn_egg	Epic Fight Pillager Spawn Egg
+item	easy_npc:epic_fight_skeleton_raw_spawn_egg	Epic Fight Skeleton Spawn Egg
+item	easy_npc:epic_fight_spider_raw_spawn_egg	Epic Fight Spider Spawn Egg
+item	easy_npc:epic_fight_stray_raw_spawn_egg	Epic Fight Stray Spawn Egg
+item	easy_npc:epic_fight_vex_raw_spawn_egg	Epic Fight Vex Spawn Egg
+item	easy_npc:epic_fight_vindicator_raw_spawn_egg	Epic Fight Vindicator Spawn Egg
+item	easy_npc:epic_fight_witch_raw_spawn_egg	Epic Fight Witch Spawn Egg
+item	easy_npc:epic_fight_wither_skeleton_raw_spawn_egg	Epic Fight Wither Skeleton Spawn Egg
+item	easy_npc:epic_fight_zombie_raw_spawn_egg	Epic Fight Zombie Spawn Egg
+item	easy_npc:epic_fight_zombie_villager_raw_spawn_egg	Epic Fight Zombie Villager Spawn Egg
+item	easy_npc:epic_fight_zombified_piglin_raw_spawn_egg	Epic Fight Zombified Piglin Spawn Egg
+item	easy_npc:evoker_spawn_egg	Evoker NPC Spawn Egg
+item	easy_npc:fairy_spawn_egg	Fairy NPC Spawn Egg
+item	easy_npc:fox_spawn_egg	Fox NPC Spawn Egg
+item	easy_npc:ghast_spawn_egg	Ghast NPC Spawn Egg
+item	easy_npc:group_spawner	EasyNPC Group Spawner
+item	easy_npc:horse_spawn_egg	Horse NPC Spawn Egg
+item	easy_npc:humanoid_slim_spawn_egg	Humanoid (slim) NPC Spawn Egg
+item	easy_npc:humanoid_spawn_egg	Humanoid NPC Spawn Egg
+item	easy_npc:husk_spawn_egg	Husk NPC Spawn Egg
+item	easy_npc:illusioner_spawn_egg	Illusioner NPC Spawn Egg
+item	easy_npc:iron_golem_spawn_egg	Iron Golem NPC Spawn Egg
+item	easy_npc:move_easy_npc	Move EasyNPC
+item	easy_npc:npc_coin	NPC Coin
+item	easy_npc:npc_key	NPC Key
+item	easy_npc:npc_red_token	NPC Red Token
+item	easy_npc:orc_spawn_egg	Orc NPC Spawn Egg
+item	easy_npc:orc_warrior_spawn_egg	Orc Warrior NPC Spawn Egg
+item	easy_npc:pig_spawn_egg	Pig NPC Spawn Egg
+item	easy_npc:piglin_brute_spawn_egg	Piglin Brute NPC Spawn Egg
+item	easy_npc:piglin_spawn_egg	Piglin NPC Spawn Egg
+item	easy_npc:pillager_spawn_egg	Pillager NPC Spawn Egg
+item	easy_npc:single_spawner	EasyNPC Single Spawner
+item	easy_npc:skeleton_horse_spawn_egg	Skeleton Horse NPC Spawn Egg
+item	easy_npc:skeleton_spawn_egg	Skeleton NPC Spawn Egg
+item	easy_npc:slime_spawn_egg	Slime NPC Spawn Egg
+item	easy_npc:spider_spawn_egg	Spider NPC Spawn Egg
+item	easy_npc:stray_spawn_egg	Stray NPC Spawn Egg
+item	easy_npc:vex_spawn_egg	Vex NPC Spawn Egg
+item	easy_npc:villager_spawn_egg	Villager NPC Spawn Egg
+item	easy_npc:vindicator_spawn_egg	Vindicator NPC Spawn Egg
+item	easy_npc:wandering_trader_spawn_egg	Wandering Trader NPC Spawn Egg
+item	easy_npc:witch_spawn_egg	Witch NPC Spawn Egg
+item	easy_npc:wither_skeleton_spawn_egg	Wither Skeleton NPC Spawn Egg
+item	easy_npc:wolf_spawn_egg	Wolf NPC Spawn Egg
+item	easy_npc:world_spawner	EasyNPC World Spawner
+item	easy_npc:zombie_horse_spawn_egg	Zombie Horse NPC Spawn Egg
+item	easy_npc:zombie_spawn_egg	Zombie NPC Spawn Egg
+item	easy_npc:zombie_villager_spawn_egg	Zombie Villager NPC Spawn Egg
+item	easy_npc:zombified_piglin_spawn_egg	Zombified Piglin NPC Spawn Egg

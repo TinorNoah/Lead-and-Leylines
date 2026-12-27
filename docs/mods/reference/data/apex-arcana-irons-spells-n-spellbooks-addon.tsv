@@ -1,0 +1,47 @@
+kind	id	name	stats	obtain	used_in
+effect	grandsigil:bound	Bound
+effect	grandsigil:transfixed	Transfixed
+entity-other	grandsigil:arena	The Colosseum	misc
+entity-other	grandsigil:arsenal	Thousand Blades	misc
+entity-other	grandsigil:blade	Summoned Blade	misc
+entity-other	grandsigil:bolt	Skybreak	misc
+entity-other	grandsigil:caldera	The Caldera	misc
+entity-other	grandsigil:coffin	Black Coffin	misc
+entity-other	grandsigil:crimson_threads	Crimson Threads	misc
+entity-other	grandsigil:dimension_cut	Dimension Cut	misc
+entity-other	grandsigil:five_elements_mountain	Five Elements Mountain	misc
+entity-other	grandsigil:full_bloom	Full Bloom	misc
+entity-other	grandsigil:garuda	Garuda	misc
+entity-other	grandsigil:gashadokuro	Gashadokuro	misc
+entity-other	grandsigil:gate	Gates of Heaven	misc
+entity-other	grandsigil:gaze	The Gaze	misc
+entity-other	grandsigil:geode_heart	Geode Heart	misc
+entity-other	grandsigil:grip	Grip of the Void	misc
+entity-other	grandsigil:ice_age	Ice Age	misc
+entity-other	grandsigil:phoenix	Phoenix	misc
+entity-other	grandsigil:reckoning	Reckoning	misc
+entity-other	grandsigil:sigil	Grand Sigil	misc
+entity-other	grandsigil:stilled_world	The Stilled World	misc
+entity-other	grandsigil:storm_wings	Storm Wings	misc
+entity-other	grandsigil:sun	Sunfall	misc
+entity-other	grandsigil:thunder_dragon	Thunder Dragon	misc
+entity-other	grandsigil:tree	World Tree	misc
+entity-other	grandsigil:worldspine	Worldspine	misc
+spell	grandsigil:black_coffin	Black Coffin		registry irons_spellbooks:spells
+spell	grandsigil:colosseum	The Colosseum		registry irons_spellbooks:spells
+spell	grandsigil:crimson_threads	Crimson Threads		registry irons_spellbooks:spells
+spell	grandsigil:dimension_cut	Dimension Cut		registry irons_spellbooks:spells
+spell	grandsigil:full_bloom	Full Bloom		registry irons_spellbooks:spells
+spell	grandsigil:grand_sigil	Grand Sigil		registry irons_spellbooks:spells
+spell	grandsigil:heaven_gate	Gates of Heaven		registry irons_spellbooks:spells
+spell	grandsigil:ice_age	Ice Age		registry irons_spellbooks:spells
+spell	grandsigil:phoenix	Phoenix		registry irons_spellbooks:spells
+spell	grandsigil:reckoning	Reckoning		registry irons_spellbooks:spells
+spell	grandsigil:skybreak	Skybreak		registry irons_spellbooks:spells
+spell	grandsigil:stilled_world	The Stilled World		registry irons_spellbooks:spells
+spell	grandsigil:sunfall	Sunfall		registry irons_spellbooks:spells
+spell	grandsigil:the_gaze	The Gaze		registry irons_spellbooks:spells
+spell	grandsigil:thousand_blades	Thousand Blades		registry irons_spellbooks:spells
+spell	grandsigil:thunder_dragon	Thunder Dragon		registry irons_spellbooks:spells
+spell	grandsigil:voidgrip	Grip of the Void		registry irons_spellbooks:spells
+spell	grandsigil:world_tree	World Tree		registry irons_spellbooks:spells

@@ -48,3 +48,6 @@ Desktop.ini
 
 # Cursor hook runtime (machine-specific transcript index)
 .cursor/hooks/state/
+
+# Private story drafts (this repo is public)
+/docs/story/

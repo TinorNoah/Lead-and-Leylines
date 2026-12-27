@@ -1,0 +1,418 @@
+kind	id	name	stats	obtain	used_in
+block	f22raptor:interior_station	Vehicle Station	hardness -1
+dimension	f22raptor:interiors		FlatLevelSource (241478a3)     preset     = none     features   = none	1 biomes
+entity-other	f22raptor:a10_warthog	A-10C Thunderbolt II	misc
+entity-other	f22raptor:a6m_zero	Mitsubishi A6M2 Zero	misc
+entity-other	f22raptor:ah64_apache	AH-64D Apache	misc
+entity-other	f22raptor:aircraft_factory_line	entity.f22raptor.aircraft_factory_line	misc
+entity-other	f22raptor:arleigh_burke	Arleigh Burke Destroyer (DDG-51)	misc
+entity-other	f22raptor:av8b_harrier	AV-8B Harrier II	misc
+entity-other	f22raptor:b2_spirit	B-2A Spirit	misc
+entity-other	f22raptor:bf109	Messerschmitt Bf 109 G-6	misc
+entity-other	f22raptor:c130_hercules	C-130H Hercules	misc
+entity-other	f22raptor:cannon_round	Cannon Round	misc
+entity-other	f22raptor:ch47_chinook	CH-47F Chinook	misc
+entity-other	f22raptor:ciws	CIWS Phalanx	misc
+entity-other	f22raptor:command_console	Command Console	misc
+entity-other	f22raptor:e2_hawkeye	E-2D Hawkeye	misc
+entity-other	f22raptor:ejection_seat	Ejection Seat	misc
+entity-other	f22raptor:eurofighter_typhoon	Eurofighter Typhoon	misc
+entity-other	f22raptor:f14_tomcat	F-14 Tomcat	misc
+entity-other	f22raptor:f15e_strike_eagle	F-15E Strike Eagle	misc
+entity-other	f22raptor:f16_fighting_falcon	F-16 Fighting Falcon	misc
+entity-other	f22raptor:f18_super_hornet	F/A-18E Super Hornet	misc
+entity-other	f22raptor:f22_raptor	F-22 Raptor	misc
+entity-other	f22raptor:f2_viper_zero	Mitsubishi F-2A	misc
+entity-other	f22raptor:f35_lightning	F-35A Lightning II	misc
+entity-other	f22raptor:f35b_lightning	F-35B Lightning II	misc
+entity-other	f22raptor:flare	Flare	misc
+entity-other	f22raptor:fuel_truck	Refueller Truck	misc
+entity-other	f22raptor:gato_submarine	Gato-class Submarine	misc
+entity-other	f22raptor:heavy_hangar_line	entity.f22raptor.heavy_hangar_line	misc
+entity-other	f22raptor:i201_submarine	I-201 Sentaka Submarine	misc
+entity-other	f22raptor:j20_dragon	J-20 Mighty Dragon	misc
+entity-other	f22raptor:jas39_gripen	JAS 39 Gripen	misc
+entity-other	f22raptor:kc135_tanker	KC-135R Stratotanker	misc
+entity-other	f22raptor:mig29_fulcrum	MiG-29A Fulcrum	misc
+entity-other	f22raptor:mirage_2000	Mirage 2000-5	misc
+entity-other	f22raptor:missile	Missile	misc
+entity-other	f22raptor:mq9_reaper	MQ-9 Reaper	misc
+entity-other	f22raptor:munitions_loader	Weapons Loader	misc
+entity-other	f22raptor:nimitz_carrier	Nimitz Class Carrier (CVN-68)	misc
+entity-other	f22raptor:p51_mustang	P-51D Mustang	misc
+entity-other	f22raptor:patriot_launcher	Patriot Launcher	misc
+entity-other	f22raptor:radar_antenna	Search Radar	misc
+entity-other	f22raptor:rafale	Dassault Rafale C	misc
+entity-other	f22raptor:ship_radar	Ship Air Search Radar	misc
+entity-other	f22raptor:shipyard_line	entity.f22raptor.shipyard_line	misc
+entity-other	f22raptor:spitfire	Supermarine Spitfire Mk IX	misc
+entity-other	f22raptor:sr71_blackbird	SR-71A Blackbird	misc
+entity-other	f22raptor:su27_flanker	Su-27 Flanker	misc
+entity-other	f22raptor:su30_sm	Su-30SM	misc
+entity-other	f22raptor:su57_felon	Su-57 Felon	misc
+entity-other	f22raptor:supply_crate	Supply Crate	misc
+entity-other	f22raptor:t_class_submarine	T-class Submarine	misc
+entity-other	f22raptor:type_vii_uboat	Type VIIC U-boat	misc
+entity-other	f22raptor:uh60_black_hawk	UH-60L Black Hawk	misc
+entity-other	f22raptor:v22_osprey	MV-22B Osprey	misc
+entity-other	f22raptor:warbird_workshop_line	entity.f22raptor.warbird_workshop_line	misc
+entity-other	f22raptor:yak3	Yakovlev Yak-3	misc
+item	f22raptor:a10_warthog	A-10C Thunderbolt II		recipe f22raptor:workbench×1 [f22raptor:a10_warthog]
+item	f22raptor:a6m_zero	Mitsubishi A6M2 Zero		recipe f22raptor:workbench×1 [f22raptor:a6m_zero]
+item	f22raptor:aa_searchlight	AA Searchlight		recipe f22raptor:workbench×1 [f22raptor:aa_searchlight]; mined f22raptor:aa_searchlight
+item	f22raptor:ah64_apache	AH-64D Apache		recipe f22raptor:workbench×1 [f22raptor:ah64_apache]
+item	f22raptor:air_compressor	Air Compressor		recipe f22raptor:workbench×1 [f22raptor:air_compressor]; mined f22raptor:air_compressor
+item	f22raptor:aircraft_assembly_table	Aircraft Assembly Table		recipe crafting_shaped×1 [f22raptor:aircraft_assembly_table]; mined f22raptor:aircraft_assembly_table
+item	f22raptor:aircraft_chalkboard	Aircraft Chalkboard		recipe f22raptor:workbench×1 [f22raptor:aircraft_chalkboard]; mined f22raptor:aircraft_chalkboard
+item	f22raptor:aircraft_factory	Aircraft Factory		recipe f22raptor:workbench×1 [f22raptor:aircraft_factory]; mined f22raptor:aircraft_factory
+item	f22raptor:airdrop_beacon	Airdrop Beacon		recipe f22raptor:workbench×1 [f22raptor:airdrop_beacon]
+item	f22raptor:airframe_panel	Aluminium Airframe Panel		recipe f22raptor:workbench×1 [f22raptor:airframe_panel]	22: f22raptor:a6m_zero, f22raptor:ah64_apache (+20)
+item	f22raptor:airshow_billboard	Air Show Billboard		recipe f22raptor:workbench×1 [f22raptor:airshow_billboard]; mined f22raptor:airshow_billboard
+item	f22raptor:ammo_crate_stack	Ammo Crate Stack		recipe f22raptor:workbench×1 [f22raptor:ammo_crate_stack]; mined f22raptor:ammo_crate_stack
+item	f22raptor:ammo_crates	Ammo Crates		recipe f22raptor:workbench×1 [f22raptor:ammo_crates]; mined f22raptor:ammo_crates
+item	f22raptor:anemometer	Anemometer		recipe f22raptor:workbench×1 [f22raptor:anemometer]; mined f22raptor:anemometer
+item	f22raptor:anemometer_mast	Anemometer Mast		recipe f22raptor:workbench×1 [f22raptor:anemometer_mast]; mined f22raptor:anemometer_mast
+item	f22raptor:antenna_mast	Antenna Mast		recipe f22raptor:workbench×1 [f22raptor:antenna_mast]; mined f22raptor:antenna_mast
+item	f22raptor:anti_g_suit	Anti-G Suit	durability 270, armor +3 legs, armor_toughness +0 legs, epicfight_poise:poise +12 legs	recipe f22raptor:workbench×1 [f22raptor:anti_g_suit]
+item	f22raptor:approach_light	PAPI Approach Light		recipe f22raptor:workbench×1 [f22raptor:approach_light]; mined f22raptor:approach_light
+item	f22raptor:apron_bollard	Apron Bollard		recipe f22raptor:workbench×1 [f22raptor:apron_bollard]; mined f22raptor:apron_bollard
+item	f22raptor:arcade_cabinet	Arcade Cabinet		recipe f22raptor:workbench×1 [f22raptor:arcade_cabinet]; mined f22raptor:arcade_cabinet
+item	f22raptor:arleigh_burke	Arleigh Burke Destroyer (DDG-51)		recipe f22raptor:workbench×1 [f22raptor:arleigh_burke]
+item	f22raptor:armament_table	Armament Table		recipe crafting_shaped×1 [f22raptor:armament_table]; mined f22raptor:armament_table
+item	f22raptor:armory_counter	Armory Counter		recipe f22raptor:workbench×1 [f22raptor:armory_counter]; mined f22raptor:armory_counter
+item	f22raptor:arresting_gear	Carrier Arresting Gear		recipe f22raptor:workbench×1 [f22raptor:arresting_gear]	1: f22raptor:deployable_carrier
+item	f22raptor:arresting_hook	Arresting Hook		recipe f22raptor:workbench×1 [f22raptor:arresting_hook]	2: f22raptor:f14_tomcat, f22raptor:f18_super_hornet
+item	f22raptor:arresting_wire	Arresting Wire		mined f22raptor:arresting_wire
+item	f22raptor:assembly_conveyor	Assembly Conveyor		recipe f22raptor:workbench×1 [f22raptor:assembly_conveyor]; mined f22raptor:assembly_conveyor
+item	f22raptor:atc_console	ATC Console		recipe f22raptor:workbench×1 [f22raptor:atc_console]; mined f22raptor:atc_console
+item	f22raptor:atc_desk	ATC Desk		recipe f22raptor:workbench×1 [f22raptor:atc_desk]; mined f22raptor:atc_desk
+item	f22raptor:av8b_harrier	AV-8B Harrier II		recipe f22raptor:workbench×1 [f22raptor:av8b_harrier]
+item	f22raptor:avionics_module	Avionics Module		recipe f22raptor:workbench×1 [f22raptor:avionics_module]	45: f22raptor:a10_warthog, f22raptor:ah64_apache (+43)
+item	f22raptor:b2_spirit	B-2A Spirit		recipe f22raptor:workbench×1 [f22raptor:b2_spirit]
+item	f22raptor:baggage_carousel	Baggage Carousel		recipe f22raptor:workbench×1 [f22raptor:baggage_carousel]; mined f22raptor:baggage_carousel
+item	f22raptor:baggage_cart	Baggage Cart		recipe f22raptor:workbench×1 [f22raptor:baggage_cart]; mined f22raptor:baggage_cart
+item	f22raptor:barometer_panel	Barometer Panel		recipe f22raptor:workbench×1 [f22raptor:barometer_panel]; mined f22raptor:barometer_panel
+item	f22raptor:bf109	Messerschmitt Bf 109 G-6		recipe f22raptor:workbench×1 [f22raptor:bf109]
+item	f22raptor:blast_fence	Jet Blast Fence		recipe f22raptor:workbench×1 [f22raptor:blast_fence]; mined f22raptor:blast_fence
+item	f22raptor:bleacher_bench	Bleacher Bench		recipe f22raptor:workbench×1 [f22raptor:bleacher_bench]; mined f22raptor:bleacher_bench
+item	f22raptor:boarding_ladder	Boarding Ladder		recipe f22raptor:workbench×1 [f22raptor:boarding_ladder]; mined f22raptor:boarding_ladder
+item	f22raptor:bomb	Mk 82 Bomb		recipe f22raptor:workbench×1 [f22raptor:bomb]	1: f22raptor:laser_bomb
+item	f22raptor:bomb_cart	Bomb Cart		recipe f22raptor:workbench×1 [f22raptor:bomb_cart]; mined f22raptor:bomb_cart
+item	f22raptor:bomb_stack	Bomb Stack		recipe f22raptor:workbench×1 [f22raptor:bomb_stack]; mined f22raptor:bomb_stack
+item	f22raptor:briefing_board	Briefing Board		recipe f22raptor:workbench×1 [f22raptor:briefing_board]; mined f22raptor:briefing_board
+item	f22raptor:briefing_lectern	Briefing Lectern		recipe f22raptor:workbench×1 [f22raptor:briefing_lectern]; mined f22raptor:briefing_lectern
+item	f22raptor:buffet_counter	Buffet Counter		recipe f22raptor:workbench×1 [f22raptor:buffet_counter]; mined f22raptor:buffet_counter
+item	f22raptor:bunting_pole	Bunting Pole		recipe f22raptor:workbench×1 [f22raptor:bunting_pole]; mined f22raptor:bunting_pole
+item	f22raptor:c130_hercules	C-130H Hercules		recipe f22raptor:workbench×1 [f22raptor:c130_hercules]
+item	f22raptor:c4_charge	C4 Charge		recipe f22raptor:workbench×1 [f22raptor:c4_charge]
+item	f22raptor:cake_display	Cake Display		recipe f22raptor:workbench×1 [f22raptor:cake_display]; mined f22raptor:cake_display
+item	f22raptor:camo_net_post	Camouflage Net		recipe f22raptor:workbench×1 [f22raptor:camo_net_post]; mined f22raptor:camo_net_post
+item	f22raptor:camo_netting	Camo Netting		recipe f22raptor:workbench×1 [f22raptor:camo_netting]; mined f22raptor:camo_netting
+item	f22raptor:camp_cot	Camp Cot		recipe f22raptor:workbench×1 [f22raptor:camp_cot]; mined f22raptor:camp_cot
+item	f22raptor:camp_stove	Camp Stove		recipe f22raptor:workbench×1 [f22raptor:camp_stove]; mined f22raptor:camp_stove
+item	f22raptor:cannon_ammo	20mm Ammunition Box		recipe f22raptor:workbench×1 [f22raptor:cannon_ammo]	1: f22raptor:ciws
+item	f22raptor:cargo_container	Cargo Container		recipe f22raptor:workbench×1 [f22raptor:cargo_container]; mined f22raptor:cargo_container
+item	f22raptor:cargo_net_pile	Netted Cargo		recipe f22raptor:workbench×1 [f22raptor:cargo_net_pile]; mined f22raptor:cargo_net_pile
+item	f22raptor:cargo_scale	Cargo Scale		recipe f22raptor:workbench×1 [f22raptor:cargo_scale]; mined f22raptor:cargo_scale
+item	f22raptor:carrier_deck	Carrier Flight Deck		mined f22raptor:carrier_deck
+item	f22raptor:catapult_track	Catapult Track		mined f22raptor:catapult_track
+item	f22raptor:ch47_chinook	CH-47F Chinook		recipe f22raptor:workbench×1 [f22raptor:ch47_chinook]
+item	f22raptor:check_in_desk	Check-in Desk		recipe f22raptor:workbench×1 [f22raptor:check_in_desk]; mined f22raptor:check_in_desk
+item	f22raptor:chock_and_cones	Wheel Chocks & Cones		recipe f22raptor:workbench×1 [f22raptor:chock_and_cones]; mined f22raptor:chock_and_cones
+item	f22raptor:chute_drying_rack	Chute Drying Rack		recipe f22raptor:workbench×1 [f22raptor:chute_drying_rack]; mined f22raptor:chute_drying_rack
+item	f22raptor:chute_locker	Chute Locker		recipe f22raptor:workbench×1 [f22raptor:chute_locker]; mined f22raptor:chute_locker
+item	f22raptor:chute_packing_table	Chute Packing Table		recipe f22raptor:workbench×1 [f22raptor:chute_packing_table]; mined f22raptor:chute_packing_table
+item	f22raptor:ciws	CIWS Phalanx		recipe f22raptor:workbench×1 [f22raptor:ciws]	1: f22raptor:deployable_airbase
+item	f22raptor:classroom_desk	Classroom Desk		recipe f22raptor:workbench×1 [f22raptor:classroom_desk]; mined f22raptor:classroom_desk
+item	f22raptor:coffee_counter	Ready Room Coffee Counter		recipe f22raptor:workbench×1 [f22raptor:coffee_counter]; mined f22raptor:coffee_counter
+item	f22raptor:coffee_kiosk	Coffee Kiosk		recipe f22raptor:workbench×1 [f22raptor:coffee_kiosk]; mined f22raptor:coffee_kiosk
+item	f22raptor:coffee_urn	Coffee Urn		recipe f22raptor:workbench×1 [f22raptor:coffee_urn]; mined f22raptor:coffee_urn
+item	f22raptor:command_console	Command Console		recipe f22raptor:workbench×1 [f22raptor:command_console]	1: f22raptor:deployable_airbase
+item	f22raptor:comms_console	Comms Console		recipe f22raptor:workbench×1 [f22raptor:comms_console]; mined f22raptor:comms_console
+item	f22raptor:crash_axe_board	Crash Tool Board		recipe f22raptor:workbench×1 [f22raptor:crash_axe_board]; mined f22raptor:crash_axe_board
+item	f22raptor:crew_bench	Crew Bench		recipe f22raptor:workbench×1 [f22raptor:crew_bench]; mined f22raptor:crew_bench
+item	f22raptor:crew_bunk	Crew Bunk		recipe f22raptor:workbench×1 [f22raptor:crew_bunk]; mined f22raptor:crew_bunk
+item	f22raptor:crew_contract	Crew Contract		recipe f22raptor:workbench×1 [f22raptor:crew_contract]
+item	f22raptor:crew_fridge	Crew Fridge		recipe f22raptor:workbench×1 [f22raptor:crew_fridge]; mined f22raptor:crew_fridge
+item	f22raptor:crypto_terminal	Crypto Terminal		recipe f22raptor:workbench×1 [f22raptor:crypto_terminal]; mined f22raptor:crypto_terminal
+item	f22raptor:dart_board_stand	Dart Board		recipe f22raptor:workbench×1 [f22raptor:dart_board_stand]; mined f22raptor:dart_board_stand
+item	f22raptor:dartboard	Dartboard		recipe f22raptor:workbench×1 [f22raptor:dartboard]; mined f22raptor:dartboard
+item	f22raptor:de_icing_wand	De-Icing Wand	durability 120	recipe f22raptor:workbench×1 [f22raptor:de_icing_wand]
+item	f22raptor:deck_line_red	Carrier Flight Deck (Red Foul Line)		mined f22raptor:deck_line_red
+item	f22raptor:deck_line_white	Flight Deck (White Line)		mined f22raptor:deck_line_white
+item	f22raptor:deck_line_yellow	Flight Deck (Yellow Line)		mined f22raptor:deck_line_yellow
+item	f22raptor:deck_tractor	Aircraft Tow Tractor		recipe f22raptor:workbench×1 [f22raptor:deck_tractor]; mined f22raptor:deck_tractor
+item	f22raptor:deicing_cart	De-icing Cart		recipe f22raptor:workbench×1 [f22raptor:deicing_cart]; mined f22raptor:deicing_cart
+item	f22raptor:departure_board	Departures Board		recipe f22raptor:workbench×1 [f22raptor:departure_board]; mined f22raptor:departure_board
+item	f22raptor:deployable_carrier	Deployable Aircraft Carrier		recipe f22raptor:workbench×1 [f22raptor:deployable_carrier]
+item	f22raptor:depth_charge	Depth Charge		recipe f22raptor:workbench×1 [f22raptor:depth_charge]
+item	f22raptor:detonator	Detonator		recipe f22raptor:workbench×1 [f22raptor:detonator]
+item	f22raptor:dining_chair	Mess Dining Chair		recipe f22raptor:workbench×1 [f22raptor:dining_chair]; mined f22raptor:dining_chair
+item	f22raptor:drop_tank	Drop Tank		recipe f22raptor:workbench×1 [f22raptor:drop_tank]
+item	f22raptor:drop_tank_cradle	Drop Tank Cradle		recipe f22raptor:workbench×1 [f22raptor:drop_tank_cradle]; mined f22raptor:drop_tank_cradle
+item	f22raptor:dumbbell_rack	Dumbbell Rack		recipe f22raptor:workbench×1 [f22raptor:dumbbell_rack]; mined f22raptor:dumbbell_rack
+item	f22raptor:duty_free_shelf	Duty Free Shelf		recipe f22raptor:workbench×1 [f22raptor:duty_free_shelf]; mined f22raptor:duty_free_shelf
+item	f22raptor:e2_hawkeye	E-2D Hawkeye		recipe f22raptor:workbench×1 [f22raptor:e2_hawkeye]
+item	f22raptor:ecm_pod	ECM Jammer Pod		recipe f22raptor:workbench×1 [f22raptor:ecm_pod]
+item	f22raptor:ejection_seat	ACES II Ejection Seat		recipe f22raptor:workbench×1 [f22raptor:ejection_seat]	20: f22raptor:a10_warthog, f22raptor:av8b_harrier (+18)
+item	f22raptor:ejection_seat_display	Ejection Seat Display		recipe f22raptor:workbench×1 [f22raptor:ejection_seat_display]; mined f22raptor:ejection_seat_display
+item	f22raptor:elevator_control	Aircraft Elevator Control Station		mined f22raptor:elevator_control
+item	f22raptor:elevator_platform	Aircraft Elevator Platform		mined f22raptor:elevator_platform
+item	f22raptor:engine_stand	Jet Engine Stand		recipe f22raptor:workbench×1 [f22raptor:engine_stand]; mined f22raptor:engine_stand
+item	f22raptor:eurofighter_typhoon	Eurofighter Typhoon		recipe f22raptor:workbench×1 [f22raptor:eurofighter_typhoon]
+item	f22raptor:extinguisher_stand	Extinguisher Stand		recipe f22raptor:workbench×1 [f22raptor:extinguisher_stand]; mined f22raptor:extinguisher_stand
+item	f22raptor:f14_tomcat	F-14 Tomcat		recipe f22raptor:workbench×1 [f22raptor:f14_tomcat]
+item	f22raptor:f15e_strike_eagle	F-15E Strike Eagle		recipe f22raptor:workbench×1 [f22raptor:f15e_strike_eagle]
+item	f22raptor:f16_fighting_falcon	F-16 Fighting Falcon		recipe f22raptor:workbench×1 [f22raptor:f16_fighting_falcon]
+item	f22raptor:f18_super_hornet	F/A-18E Super Hornet		recipe f22raptor:workbench×1 [f22raptor:f18_super_hornet]
+item	f22raptor:f22_raptor	F-22 Raptor		recipe f22raptor:workbench×1 [f22raptor:f22_raptor]
+item	f22raptor:f2_viper_zero	Mitsubishi F-2A		recipe f22raptor:workbench×1 [f22raptor:f2_viper_zero]
+item	f22raptor:f35_lightning	F-35A Lightning II		recipe f22raptor:workbench×1 [f22raptor:f35_lightning]
+item	f22raptor:f35b_lightning	F-35B Lightning II		recipe f22raptor:workbench×1 [f22raptor:f35b_lightning]
+item	f22raptor:field_generator	Field Generator		recipe f22raptor:workbench×1 [f22raptor:field_generator]; mined f22raptor:field_generator
+item	f22raptor:field_phone	Field Telephone		recipe f22raptor:workbench×1 [f22raptor:field_phone]; mined f22raptor:field_phone
+item	f22raptor:field_stretcher	Field Stretcher		recipe f22raptor:workbench×1 [f22raptor:field_stretcher]; mined f22raptor:field_stretcher
+item	f22raptor:field_tent	Field Tent		recipe f22raptor:workbench×1 [f22raptor:field_tent]; mined f22raptor:field_tent
+item	f22raptor:fire_bell	Fire Bell		recipe f22raptor:workbench×1 [f22raptor:fire_bell]; mined f22raptor:fire_bell
+item	f22raptor:fire_control_console	Fire Control Console		recipe f22raptor:workbench×1 [f22raptor:fire_control_console]; mined f22raptor:fire_control_console
+item	f22raptor:fire_extinguisher	Fire Extinguisher	durability 32	recipe f22raptor:workbench×1 [f22raptor:fire_extinguisher]
+item	f22raptor:fire_extinguisher_cart	Fire Extinguisher Cart		recipe f22raptor:workbench×1 [f22raptor:fire_extinguisher_cart]; mined f22raptor:fire_extinguisher_cart
+item	f22raptor:fire_hydrant	Fire Hydrant		recipe f22raptor:workbench×1 [f22raptor:fire_hydrant]; mined f22raptor:fire_hydrant
+item	f22raptor:flag_stand	Flag Stand		recipe f22raptor:workbench×1 [f22raptor:flag_stand]; mined f22raptor:flag_stand
+item	f22raptor:flak_battery	Flak Battery		recipe f22raptor:workbench×1 [f22raptor:flak_battery]; mined f22raptor:flak_battery
+item	f22raptor:flare_cartridge	Countermeasure Flare Cartridges		recipe f22raptor:workbench×1 [f22raptor:flare_cartridge]	1: f22raptor:signal_flare
+item	f22raptor:flight_helmet	Flight Helmet	durability 198, armor +1 head, armor_toughness +0 head, epicfight_poise:poise +4 head	recipe f22raptor:workbench×1 [f22raptor:flight_helmet]	1: f22raptor:jhmcs_helmet
+item	f22raptor:flight_simulator	Flight Simulator		recipe f22raptor:workbench×1 [f22raptor:flight_simulator]; mined f22raptor:flight_simulator
+item	f22raptor:flight_strip_board	Flight Strip Board		recipe f22raptor:workbench×1 [f22raptor:flight_strip_board]; mined f22raptor:flight_strip_board
+item	f22raptor:floodlight_tower	Floodlight Tower		recipe f22raptor:workbench×1 [f22raptor:floodlight_tower]; mined f22raptor:floodlight_tower
+item	f22raptor:fly_by_wire_computer	Fly-by-Wire Flight Computer		recipe f22raptor:workbench×1 [f22raptor:fly_by_wire_computer]	15: f22raptor:ah64_apache, f22raptor:av8b_harrier (+13)
+item	f22raptor:foam_tank	Foam Tank		recipe f22raptor:workbench×1 [f22raptor:foam_tank]; mined f22raptor:foam_tank
+item	f22raptor:fod_bin	FOD Bin		recipe f22raptor:workbench×1 [f22raptor:fod_bin]; mined f22raptor:fod_bin
+item	f22raptor:fod_sweeper	FOD Sweeper	durability 200	recipe f22raptor:workbench×1 [f22raptor:fod_sweeper]
+item	f22raptor:foot_locker	Foot Locker		recipe f22raptor:workbench×1 [f22raptor:foot_locker]; mined f22raptor:foot_locker
+item	f22raptor:forecast_board	Forecast Board		recipe f22raptor:workbench×1 [f22raptor:forecast_board]; mined f22raptor:forecast_board
+item	f22raptor:forklift_pallet	Forklift		recipe f22raptor:workbench×1 [f22raptor:forklift_pallet]; mined f22raptor:forklift_pallet
+item	f22raptor:fpv_drone	FPV Kamikaze Drone		recipe f22raptor:workbench×1 [f22raptor:fpv_drone]
+item	f22raptor:fuel_bowser_hose	Fuel Pump Cabinet		recipe f22raptor:workbench×1 [f22raptor:fuel_bowser_hose]; mined f22raptor:fuel_bowser_hose
+item	f22raptor:fuel_drums	Fuel Drums		recipe f22raptor:workbench×1 [f22raptor:fuel_drums]; mined f22raptor:fuel_drums
+item	f22raptor:fuel_nozzle	Fuel Nozzle
+item	f22raptor:fuel_pump	Fuel Pump		recipe f22raptor:workbench×1 [f22raptor:fuel_pump]; mined f22raptor:fuel_pump
+item	f22raptor:fuel_refinery	Fuel Refinery		recipe crafting_shaped×1 [f22raptor:fuel_refinery]; mined f22raptor:fuel_refinery
+item	f22raptor:fuel_truck	Refueller Truck		recipe f22raptor:workbench×1 [f22raptor:fuel_truck]	1: f22raptor:deployable_airbase
+item	f22raptor:g_suit_rack	G-Suit Rack		recipe f22raptor:workbench×1 [f22raptor:g_suit_rack]; mined f22raptor:g_suit_rack
+item	f22raptor:gate_podium	Boarding Gate Podium		recipe f22raptor:workbench×1 [f22raptor:gate_podium]; mined f22raptor:gate_podium
+item	f22raptor:gate_sign	Gate Sign		recipe f22raptor:workbench×1 [f22raptor:gate_sign]; mined f22raptor:gate_sign
+item	f22raptor:gato_submarine	Gato-class Submarine		recipe f22raptor:workbench×1 [f22raptor:gato_submarine]
+item	f22raptor:globe_stand	Globe Stand		recipe f22raptor:workbench×1 [f22raptor:globe_stand]; mined f22raptor:globe_stand
+item	f22raptor:ground_control_terminal	Ground Control Terminal		recipe f22raptor:workbench×1 [f22raptor:ground_control_terminal]
+item	f22raptor:gym_bench	Weight Bench		recipe f22raptor:workbench×1 [f22raptor:gym_bench]; mined f22raptor:gym_bench
+item	f22raptor:gym_mat_stack	Gym Mat Stack		recipe f22raptor:workbench×1 [f22raptor:gym_mat_stack]; mined f22raptor:gym_mat_stack
+item	f22raptor:harm	AGM-88 HARM		recipe f22raptor:workbench×1 [f22raptor:harm]
+item	f22raptor:harness_bench	Harness Bench		recipe f22raptor:workbench×1 [f22raptor:harness_bench]; mined f22raptor:harness_bench
+item	f22raptor:hazard_stripe_block	Hazard Stripe Block		recipe f22raptor:workbench×1 [f22raptor:hazard_stripe_block]; mined f22raptor:hazard_stripe_block
+item	f22raptor:headset_hook	Headset Hook		recipe f22raptor:workbench×1 [f22raptor:headset_hook]; mined f22raptor:headset_hook
+item	f22raptor:headset_rack	Headset Rack		recipe f22raptor:workbench×1 [f22raptor:headset_rack]; mined f22raptor:headset_rack
+item	f22raptor:heavy_hangar	Heavy Aircraft Hangar		recipe f22raptor:workbench×1 [f22raptor:heavy_hangar]; mined f22raptor:heavy_hangar
+item	f22raptor:hellfire	AGM-114 Hellfire		recipe f22raptor:workbench×1 [f22raptor:hellfire]
+item	f22raptor:helmet_shelf	Pilot Helmet Shelf		recipe f22raptor:workbench×1 [f22raptor:helmet_shelf]; mined f22raptor:helmet_shelf
+item	f22raptor:hose_cabinet	Fire Hose Cabinet		recipe f22raptor:workbench×1 [f22raptor:hose_cabinet]; mined f22raptor:hose_cabinet
+item	f22raptor:hose_reel	Fuel Hose Reel		recipe f22raptor:workbench×1 [f22raptor:hose_reel]; mined f22raptor:hose_reel
+item	f22raptor:hull_plate	Hull Plate		recipe f22raptor:workbench×1 [f22raptor:hull_plate]	7: f22raptor:arleigh_burke, f22raptor:gato_submarine (+5)
+item	f22raptor:hydraulic_jack	Hydraulic Jack		recipe f22raptor:workbench×1 [f22raptor:hydraulic_jack]; mined f22raptor:hydraulic_jack
+item	f22raptor:hydraulic_mule	Hydraulic Mule		recipe f22raptor:workbench×1 [f22raptor:hydraulic_mule]; mined f22raptor:hydraulic_mule
+item	f22raptor:i201_submarine	I-201 Sentaka Submarine		recipe f22raptor:workbench×1 [f22raptor:i201_submarine]
+item	f22raptor:info_kiosk	Flight Info Kiosk		recipe f22raptor:workbench×1 [f22raptor:info_kiosk]; mined f22raptor:info_kiosk
+item	f22raptor:ir_missile	IR Short-Range Missile		recipe f22raptor:workbench×1 [f22raptor:ir_missile]	1: f22raptor:stinger
+item	f22raptor:j20_dragon	J-20 Mighty Dragon		recipe f22raptor:workbench×1 [f22raptor:j20_dragon]
+item	f22raptor:jas39_gripen	JAS 39 Gripen		recipe f22raptor:workbench×1 [f22raptor:jas39_gripen]
+item	f22raptor:jerry_cans	Jerry Cans		recipe f22raptor:workbench×1 [f22raptor:jerry_cans]; mined f22raptor:jerry_cans
+item	f22raptor:jerrycan_rack	Jerrycan Rack		recipe f22raptor:workbench×1 [f22raptor:jerrycan_rack]; mined f22raptor:jerrycan_rack
+item	f22raptor:jersey_barrier	Jersey Barrier		recipe f22raptor:workbench×1 [f22raptor:jersey_barrier]; mined f22raptor:jersey_barrier
+item	f22raptor:jet_blast_deflector	Jet Blast Deflector		mined f22raptor:jet_blast_deflector
+item	f22raptor:jet_engine	Turbofan Engine		recipe f22raptor:workbench×1 [f22raptor:jet_engine]	30: f22raptor:a10_warthog, f22raptor:ah64_apache (+28)
+item	f22raptor:jet_fuel	Jet Fuel Canister		recipe f22raptor:workbench×2 [f22raptor:jet_fuel (+1)]	1: f22raptor:fuel_truck
+item	f22raptor:jet_fuel_pump	Jet Fuel Pump		recipe f22raptor:workbench×1 [f22raptor:jet_fuel_pump]; mined f22raptor:jet_fuel_pump
+item	f22raptor:jhmcs_helmet	JHMCS Helmet	durability 198, armor +1 head, armor_toughness +0 head, epicfight_poise:poise +4 head	recipe f22raptor:workbench×1 [f22raptor:jhmcs_helmet]
+item	f22raptor:jump_light	Jump Light		recipe f22raptor:workbench×1 [f22raptor:jump_light]; mined f22raptor:jump_light
+item	f22raptor:kc135_tanker	KC-135R Stratotanker		recipe f22raptor:workbench×1 [f22raptor:kc135_tanker]
+item	f22raptor:kettlebell_rack	Kettlebell Rack		recipe f22raptor:workbench×1 [f22raptor:kettlebell_rack]; mined f22raptor:kettlebell_rack
+item	f22raptor:kevlar_shelf	Kevlar Shelf		recipe f22raptor:workbench×1 [f22raptor:kevlar_shelf]; mined f22raptor:kevlar_shelf
+item	f22raptor:kill_board	Kill Tally Board		recipe f22raptor:workbench×1 [f22raptor:kill_board]; mined f22raptor:kill_board
+item	f22raptor:landing_lens	Optical Landing System (IFLOLS) / ILS		mined f22raptor:landing_lens
+item	f22raptor:laser_bomb	GBU-12 Paveway II		recipe f22raptor:workbench×1 [f22raptor:laser_bomb]
+item	f22raptor:laser_designator	Laser Designator		recipe f22raptor:workbench×1 [f22raptor:laser_designator]
+item	f22raptor:laundry_cart	Laundry Cart		recipe f22raptor:workbench×1 [f22raptor:laundry_cart]; mined f22raptor:laundry_cart
+item	f22raptor:life_raft_pack	Life Raft Pack		recipe f22raptor:workbench×1 [f22raptor:life_raft_pack]; mined f22raptor:life_raft_pack
+item	f22raptor:locker_bench	Locker Room Bench		recipe f22raptor:workbench×1 [f22raptor:locker_bench]; mined f22raptor:locker_bench
+item	f22raptor:loudspeaker_pole	Loudspeaker Pole		recipe f22raptor:workbench×1 [f22raptor:loudspeaker_pole]; mined f22raptor:loudspeaker_pole
+item	f22raptor:lounge_sofa	Lounge Sofa		recipe f22raptor:workbench×1 [f22raptor:lounge_sofa]; mined f22raptor:lounge_sofa
+item	f22raptor:luggage_trolley	Luggage Trolley		recipe f22raptor:workbench×1 [f22raptor:luggage_trolley]; mined f22raptor:luggage_trolley
+item	f22raptor:magazine_crate	Magazine Crate		recipe f22raptor:workbench×1 [f22raptor:magazine_crate]; mined f22raptor:magazine_crate
+item	f22raptor:maintenance_kit	Aircraft Maintenance Kit		recipe f22raptor:workbench×1 [f22raptor:maintenance_kit]
+item	f22raptor:maintenance_logbook	Maintenance Logbook		recipe f22raptor:workbench×1 [f22raptor:maintenance_logbook]
+item	f22raptor:manpads_rack	MANPADS Rack		recipe f22raptor:workbench×1 [f22raptor:manpads_rack]; mined f22raptor:manpads_rack
+item	f22raptor:map_table	Mission Map Table		recipe f22raptor:workbench×1 [f22raptor:map_table]; mined f22raptor:map_table
+item	f22raptor:marine_diesel	Marine Diesel		recipe f22raptor:workbench×1 [f22raptor:marine_diesel]	4: f22raptor:gato_submarine, f22raptor:i201_submarine (+2)
+item	f22raptor:marker_smoke	Marker Smoke Grenade		recipe f22raptor:workbench×1 [f22raptor:marker_smoke]
+item	f22raptor:marshaller_stand	Marshaller Stand		recipe f22raptor:workbench×1 [f22raptor:marshaller_stand]; mined f22raptor:marshaller_stand
+item	f22raptor:mechanic_tool_cart	Mechanic Tool Cart		recipe f22raptor:workbench×1 [f22raptor:mechanic_tool_cart]; mined f22raptor:mechanic_tool_cart
+item	f22raptor:medical_cabinet	Flight Surgeon Cabinet		recipe f22raptor:workbench×1 [f22raptor:medical_cabinet]; mined f22raptor:medical_cabinet
+item	f22raptor:mess_table	Mess Table		recipe f22raptor:workbench×1 [f22raptor:mess_table]; mined f22raptor:mess_table
+item	f22raptor:mig29_fulcrum	MiG-29A Fulcrum		recipe f22raptor:workbench×1 [f22raptor:mig29_fulcrum]
+item	f22raptor:mirage_2000	Mirage 2000-5		recipe f22raptor:workbench×1 [f22raptor:mirage_2000]
+item	f22raptor:missile_crate	SAM Missile Crate		recipe f22raptor:workbench×1 [f22raptor:missile_crate]; mined f22raptor:missile_crate
+item	f22raptor:missile_rack	Missile Rack		recipe f22raptor:workbench×1 [f22raptor:missile_rack]; mined f22raptor:missile_rack
+item	f22raptor:mobile_airstairs	Mobile Airstairs		recipe f22raptor:workbench×1 [f22raptor:mobile_airstairs]; mined f22raptor:mobile_airstairs
+item	f22raptor:model_jet_stand	Model Jet Stand		recipe f22raptor:workbench×1 [f22raptor:model_jet_stand]; mined f22raptor:model_jet_stand
+item	f22raptor:model_plane_stand	Model Plane Stand		recipe f22raptor:workbench×1 [f22raptor:model_plane_stand]; mined f22raptor:model_plane_stand
+item	f22raptor:mq9_reaper	MQ-9 Reaper		recipe f22raptor:workbench×1 [f22raptor:mq9_reaper]
+item	f22raptor:munitions_loader	Weapons Loader		recipe f22raptor:workbench×1 [f22raptor:munitions_loader]	1: f22raptor:deployable_airbase
+item	f22raptor:nav_globe	Navigation Globe		recipe f22raptor:workbench×1 [f22raptor:nav_globe]; mined f22raptor:nav_globe
+item	f22raptor:nav_kit	Wrist Compass & Altimeter		recipe f22raptor:workbench×1 [f22raptor:nav_kit]
+item	f22raptor:naval_landing_gear	Naval Landing Gear		recipe f22raptor:workbench×1 [f22raptor:naval_landing_gear]	2: f22raptor:f14_tomcat, f22raptor:f18_super_hornet
+item	f22raptor:nimitz_carrier	Nimitz Class Carrier (CVN-68)		recipe f22raptor:workbench×1 [f22raptor:nimitz_carrier]
+item	f22raptor:nitrogen_cart	Nitrogen Cart		recipe f22raptor:workbench×1 [f22raptor:nitrogen_cart]; mined f22raptor:nitrogen_cart
+item	f22raptor:officers_dining_table	Officers' Dining Table		recipe f22raptor:workbench×1 [f22raptor:officers_dining_table]; mined f22raptor:officers_dining_table
+item	f22raptor:oil_drum_pair	Oil Drums		recipe f22raptor:workbench×1 [f22raptor:oil_drum_pair]; mined f22raptor:oil_drum_pair
+item	f22raptor:oxygen_bottle_rack	Oxygen Bottle Rack		recipe f22raptor:workbench×1 [f22raptor:oxygen_bottle_rack]; mined f22raptor:oxygen_bottle_rack
+item	f22raptor:oxygen_bottles	Oxygen Bottles		recipe f22raptor:workbench×1 [f22raptor:oxygen_bottles]; mined f22raptor:oxygen_bottles
+item	f22raptor:p51_mustang	P-51D Mustang		recipe f22raptor:workbench×1 [f22raptor:p51_mustang]
+item	f22raptor:packed_chute_rack	Packed Chute Rack		recipe f22raptor:workbench×1 [f22raptor:packed_chute_rack]; mined f22raptor:packed_chute_rack
+item	f22raptor:paint_kit	Paint Kit		recipe f22raptor:workbench×1 [f22raptor:paint_kit]
+item	f22raptor:pallet_stack	Pallet of Boxes		recipe f22raptor:workbench×1 [f22raptor:pallet_stack]; mined f22raptor:pallet_stack
+item	f22raptor:parachute_rack	Parachute Rack		recipe f22raptor:workbench×1 [f22raptor:parachute_rack]; mined f22raptor:parachute_rack
+item	f22raptor:parts_shelf	Spare Parts Shelf		recipe f22raptor:workbench×1 [f22raptor:parts_shelf]; mined f22raptor:parts_shelf
+item	f22raptor:patriot_launcher	Patriot Launcher		recipe f22raptor:workbench×1 [f22raptor:patriot_launcher]	1: f22raptor:deployable_airbase
+item	f22raptor:pilot_lockers	Pilot Lockers		recipe f22raptor:workbench×1 [f22raptor:pilot_lockers]; mined f22raptor:pilot_lockers
+item	f22raptor:pilot_manual	Pilot's Manual		recipe f22raptor:workbench×1 [f22raptor:pilot_manual]
+item	f22raptor:pilot_radio	Pilot Radio		recipe f22raptor:workbench×1 [f22raptor:pilot_radio]
+item	f22raptor:pilot_ready_bench	Pilot Ready Bench		recipe f22raptor:workbench×1 [f22raptor:pilot_ready_bench]; mined f22raptor:pilot_ready_bench
+item	f22raptor:pinball_machine	Pinball Machine		recipe f22raptor:workbench×1 [f22raptor:pinball_machine]; mined f22raptor:pinball_machine
+item	f22raptor:ping_pong_table	Ping Pong Table		recipe f22raptor:workbench×1 [f22raptor:ping_pong_table]; mined f22raptor:ping_pong_table
+item	f22raptor:piston_engine	Piston Engine		recipe f22raptor:workbench×1 [f22raptor:piston_engine]	7: f22raptor:a6m_zero, f22raptor:bf109 (+5)
+item	f22raptor:plotting_table	Plotting Table		recipe f22raptor:workbench×1 [f22raptor:plotting_table]; mined f22raptor:plotting_table
+item	f22raptor:pool_table	Pool Table		recipe f22raptor:workbench×1 [f22raptor:pool_table]; mined f22raptor:pool_table
+item	f22raptor:popcorn_cart	Popcorn Cart		recipe f22raptor:workbench×1 [f22raptor:popcorn_cart]; mined f22raptor:popcorn_cart
+item	f22raptor:portable_hangar	Portable Hangar		recipe f22raptor:workbench×1 [f22raptor:portable_hangar]	1: lead_leylines:ark_hull_grid
+item	f22raptor:power_cart	Ground Power Unit		recipe f22raptor:workbench×1 [f22raptor:power_cart]; mined f22raptor:power_cart
+item	f22raptor:preflight_checklist	Pre-Flight Checklist		recipe f22raptor:workbench×1 [f22raptor:preflight_checklist]
+item	f22raptor:pressure_suit	Full Pressure Suit	durability 288, armor +3 chest, armor_toughness +0 chest, epicfight_poise:poise +12 chest	recipe f22raptor:workbench×1 [f22raptor:pressure_suit]
+item	f22raptor:propeller	Propeller		recipe f22raptor:workbench×1 [f22raptor:propeller]	19: f22raptor:a6m_zero, f22raptor:ah64_apache (+17)
+item	f22raptor:propeller_display	Propeller Display		recipe f22raptor:workbench×1 [f22raptor:propeller_display]; mined f22raptor:propeller_display
+item	f22raptor:punching_bag	Punching Bag		recipe f22raptor:workbench×1 [f22raptor:punching_bag]; mined f22raptor:punching_bag
+item	f22raptor:pyrotechnic_compound	Magnesium Pyrotechnic Compound		recipe f22raptor:workbench×1 [f22raptor:pyrotechnic_compound]	1: f22raptor:flare_cartridge
+item	f22raptor:radar_antenna	Search Radar		recipe f22raptor:workbench×1 [f22raptor:radar_antenna]	1: f22raptor:deployable_airbase
+item	f22raptor:radar_console	Radar Console		recipe f22raptor:workbench×1 [f22raptor:radar_console]; mined f22raptor:radar_console
+item	f22raptor:radar_dish	Radar Dish		recipe f22raptor:workbench×1 [f22raptor:radar_dish]; mined f22raptor:radar_dish
+item	f22raptor:radar_dish_mast	Radar Dish Mast		recipe f22raptor:workbench×1 [f22raptor:radar_dish_mast]; mined f22raptor:radar_dish_mast
+item	f22raptor:radar_dome_model	Radar Dome Model		recipe f22raptor:workbench×1 [f22raptor:radar_dome_model]; mined f22raptor:radar_dome_model
+item	f22raptor:radar_jammer	Radar Jammer	durability 24	recipe f22raptor:workbench×1 [f22raptor:radar_jammer]
+item	f22raptor:radar_missile	Radar-Guided Missile		recipe f22raptor:workbench×1 [f22raptor:radar_missile]	3: f22raptor:harm, f22raptor:patriot_launcher (+1)
+item	f22raptor:radar_plot_table	Radar Plot Table		recipe f22raptor:workbench×1 [f22raptor:radar_plot_table]; mined f22raptor:radar_plot_table
+item	f22raptor:radar_scope_console	Radar Scope Console		recipe f22raptor:workbench×1 [f22raptor:radar_scope_console]; mined f22raptor:radar_scope_console
+item	f22raptor:radio_rack	Radio Equipment Rack		recipe f22raptor:workbench×1 [f22raptor:radio_rack]; mined f22raptor:radio_rack
+item	f22raptor:rafale	Dassault Rafale C		recipe f22raptor:workbench×1 [f22raptor:rafale]
+item	f22raptor:rain_gauge	Rain Gauge		recipe f22raptor:workbench×1 [f22raptor:rain_gauge]; mined f22raptor:rain_gauge
+item	f22raptor:ration_crates	Ration Crates		recipe f22raptor:workbench×1 [f22raptor:ration_crates]; mined f22raptor:ration_crates
+item	f22raptor:rbf_stand	Remove Before Flight Stand		recipe f22raptor:workbench×1 [f22raptor:rbf_stand]; mined f22raptor:rbf_stand
+item	f22raptor:rec_couch	Rec Room Couch		recipe f22raptor:workbench×1 [f22raptor:rec_couch]; mined f22raptor:rec_couch
+item	f22raptor:red_alert_lamp	Red Alert Lamp		recipe f22raptor:workbench×1 [f22raptor:red_alert_lamp]; mined f22raptor:red_alert_lamp
+item	f22raptor:repair_wrench	Repair Wrench	durability 400	recipe f22raptor:workbench×1 [f22raptor:repair_wrench]
+item	f22raptor:reserve_chute_crate	Reserve Chute Crate		recipe f22raptor:workbench×1 [f22raptor:reserve_chute_crate]; mined f22raptor:reserve_chute_crate
+item	f22raptor:rifle_rack	Rifle Rack		recipe f22raptor:workbench×1 [f22raptor:rifle_rack]; mined f22raptor:rifle_rack
+item	f22raptor:rocket	Unguided Rocket		recipe f22raptor:workbench×1 [f22raptor:rocket]
+item	f22raptor:rope_barrier	Rope Barrier		recipe f22raptor:workbench×1 [f22raptor:rope_barrier]; mined f22raptor:rope_barrier
+item	f22raptor:rotor_blade_rack	Rotor Blade Rack		recipe f22raptor:workbench×1 [f22raptor:rotor_blade_rack]; mined f22raptor:rotor_blade_rack
+item	f22raptor:rowing_machine	Rowing Machine		recipe f22raptor:workbench×1 [f22raptor:rowing_machine]; mined f22raptor:rowing_machine
+item	f22raptor:runway_edge_light	Runway Edge Light		recipe f22raptor:workbench×1 [f22raptor:runway_edge_light]; mined f22raptor:runway_edge_light
+item	f22raptor:runway_floodlight	Runway Floodlight		recipe f22raptor:workbench×1 [f22raptor:runway_floodlight]; mined f22raptor:runway_floodlight
+item	f22raptor:runway_light	Runway Edge Light		recipe f22raptor:workbench×1 [f22raptor:runway_light]; mined f22raptor:runway_light
+item	f22raptor:runway_repair_kit	Rapid Runway Repair Kit		recipe f22raptor:workbench×1 [f22raptor:runway_repair_kit]
+item	f22raptor:runway_sign	Runway Holding Sign		recipe f22raptor:workbench×1 [f22raptor:runway_sign]; mined f22raptor:runway_sign
+item	f22raptor:runway_sign_board	Taxiway Sign		recipe f22raptor:workbench×1 [f22raptor:runway_sign_board]; mined f22raptor:runway_sign_board
+item	f22raptor:runway_threshold_light	Runway Threshold Light		recipe f22raptor:workbench×1 [f22raptor:runway_threshold_light]; mined f22raptor:runway_threshold_light
+item	f22raptor:sam_site	SAM Launcher		recipe f22raptor:workbench×1 [f22raptor:sam_site]; mined f22raptor:sam_site
+item	f22raptor:sand_buckets	Sand Buckets		recipe f22raptor:workbench×1 [f22raptor:sand_buckets]; mined f22raptor:sand_buckets
+item	f22raptor:sandbag_wall	Sandbag Wall		recipe f22raptor:workbench×1 [f22raptor:sandbag_wall]; mined f22raptor:sandbag_wall
+item	f22raptor:sandbags	Sandbags		recipe f22raptor:workbench×1 [f22raptor:sandbags]; mined f22raptor:sandbags
+item	f22raptor:sat_dish	Satellite Dish		recipe f22raptor:workbench×1 [f22raptor:sat_dish]; mined f22raptor:sat_dish
+item	f22raptor:sat_uplink	Satellite Uplink		recipe f22raptor:workbench×1 [f22raptor:sat_uplink]; mined f22raptor:sat_uplink
+item	f22raptor:searchlight	Searchlight		recipe f22raptor:workbench×1 [f22raptor:searchlight]; mined f22raptor:searchlight
+item	f22raptor:security_scanner	Security Scanner		recipe f22raptor:workbench×1 [f22raptor:security_scanner]; mined f22raptor:security_scanner
+item	f22raptor:ship_radar	Ship Air Search Radar		recipe f22raptor:workbench×1 [f22raptor:ship_radar]
+item	f22raptor:shipyard	Shipyard		recipe f22raptor:workbench×1 [f22raptor:shipyard]; mined f22raptor:shipyard
+item	f22raptor:sidearm_case	Sidearm Case		recipe f22raptor:workbench×1 [f22raptor:sidearm_case]; mined f22raptor:sidearm_case
+item	f22raptor:signal_flag_rack	Signal Flag Rack		recipe f22raptor:workbench×1 [f22raptor:signal_flag_rack]; mined f22raptor:signal_flag_rack
+item	f22raptor:signal_flare	Signal Flare		recipe f22raptor:workbench×1 [f22raptor:signal_flare]
+item	f22raptor:signal_light_gun	Signal Light Gun		recipe f22raptor:workbench×1 [f22raptor:signal_light_gun]; mined f22raptor:signal_light_gun
+item	f22raptor:sim_cockpit	Flight Simulator Cockpit		recipe f22raptor:workbench×1 [f22raptor:sim_cockpit]; mined f22raptor:sim_cockpit
+item	f22raptor:smoke_canister_rack	Smoke Canister Rack		recipe f22raptor:workbench×1 [f22raptor:smoke_canister_rack]; mined f22raptor:smoke_canister_rack
+item	f22raptor:snack_machine	Snack Machine		recipe f22raptor:workbench×1 [f22raptor:snack_machine]; mined f22raptor:snack_machine
+item	f22raptor:sonar_array	Sonar Array		recipe f22raptor:workbench×1 [f22raptor:sonar_array]	6: f22raptor:arleigh_burke, f22raptor:gato_submarine (+4)
+item	f22raptor:sonobuoy	Sonobuoy		recipe f22raptor:workbench×1 [f22raptor:sonobuoy]
+item	f22raptor:souvenir_stand	Souvenir Stand		recipe f22raptor:workbench×1 [f22raptor:souvenir_stand]; mined f22raptor:souvenir_stand
+item	f22raptor:spitfire	Supermarine Spitfire Mk IX		recipe f22raptor:workbench×1 [f22raptor:spitfire]
+item	f22raptor:spotting_scope	Spotting Scope		recipe f22raptor:workbench×1 [f22raptor:spotting_scope]; mined f22raptor:spotting_scope
+item	f22raptor:squadron_flag	Squadron Flag		recipe f22raptor:workbench×1 [f22raptor:squadron_flag]; mined f22raptor:squadron_flag
+item	f22raptor:sr71_blackbird	SR-71A Blackbird		recipe f22raptor:workbench×1 [f22raptor:sr71_blackbird]
+item	f22raptor:static_line_board	Static Line Board		recipe f22raptor:workbench×1 [f22raptor:static_line_board]; mined f22raptor:static_line_board
+item	f22raptor:status_board	Status Board		recipe f22raptor:workbench×1 [f22raptor:status_board]; mined f22raptor:status_board
+item	f22raptor:stealth_plate	Stealth Composite Plate		recipe f22raptor:workbench×1 [f22raptor:stealth_plate]	8: f22raptor:b2_spirit, f22raptor:f22_raptor (+6)
+item	f22raptor:steam_catapult	Steam Catapult		recipe f22raptor:workbench×1 [f22raptor:steam_catapult]	1: f22raptor:deployable_carrier
+item	f22raptor:stinger	Stinger MANPADS		recipe f22raptor:workbench×1 [f22raptor:stinger]
+item	f22raptor:su27_flanker	Su-27 Flanker
+item	f22raptor:su30_sm	Su-30SM		recipe f22raptor:workbench×1 [f22raptor:su30_sm]
+item	f22raptor:su57_felon	Su-57 Felon		recipe f22raptor:workbench×1 [f22raptor:su57_felon]
+item	f22raptor:supply_pallet	Supply Pallet		recipe f22raptor:workbench×1 [f22raptor:supply_pallet]; mined f22raptor:supply_pallet
+item	f22raptor:survival_kit	Survival Kit		recipe f22raptor:workbench×1 [f22raptor:survival_kit]
+item	f22raptor:survival_suit	Sea Survival Suit	durability 288, armor +3 chest, armor_toughness +0 chest, epicfight_poise:poise +12 chest	recipe f22raptor:workbench×1 [f22raptor:survival_suit]
+item	f22raptor:t_class_submarine	T-class Submarine		recipe f22raptor:workbench×1 [f22raptor:t_class_submarine]
+item	f22raptor:tactical_radio	Tactical Radio		recipe f22raptor:workbench×1 [f22raptor:tactical_radio]; mined f22raptor:tactical_radio
+item	f22raptor:taxiway_sign	Taxiway Sign		recipe f22raptor:workbench×1 [f22raptor:taxiway_sign]; mined f22raptor:taxiway_sign
+item	f22raptor:teleprinter	Teleprinter		recipe f22raptor:workbench×1 [f22raptor:teleprinter]; mined f22raptor:teleprinter
+item	f22raptor:teletype	Teletype		recipe f22raptor:workbench×1 [f22raptor:teletype]; mined f22raptor:teletype
+item	f22raptor:terminal_planter	Terminal Planter		recipe f22raptor:workbench×1 [f22raptor:terminal_planter]; mined f22raptor:terminal_planter
+item	f22raptor:terminal_seats	Terminal Seats		recipe f22raptor:workbench×1 [f22raptor:terminal_seats]; mined f22raptor:terminal_seats
+item	f22raptor:ticket_booth	Ticket Booth		recipe f22raptor:workbench×1 [f22raptor:ticket_booth]; mined f22raptor:ticket_booth
+item	f22raptor:tie_down_chains	Tie-down Chains		recipe f22raptor:workbench×1 [f22raptor:tie_down_chains]; mined f22raptor:tie_down_chains
+item	f22raptor:tire_stack	Aircraft Tire Stack		recipe f22raptor:workbench×1 [f22raptor:tire_stack]; mined f22raptor:tire_stack
+item	f22raptor:tool_cart	Mechanic's Tool Cart		recipe f22raptor:workbench×1 [f22raptor:tool_cart]; mined f22raptor:tool_cart
+item	f22raptor:tool_chest	Tool Chest		recipe f22raptor:workbench×1 [f22raptor:tool_chest]; mined f22raptor:tool_chest
+item	f22raptor:tool_pegboard	Tool Pegboard		recipe f22raptor:workbench×1 [f22raptor:tool_pegboard]; mined f22raptor:tool_pegboard
+item	f22raptor:torpedo	Torpedo		recipe f22raptor:workbench×1 [f22raptor:torpedo]
+item	f22raptor:tow_bar	Tow Bar		recipe f22raptor:workbench×1 [f22raptor:tow_bar]
+item	f22raptor:tower_binoculars	Tower Binoculars		recipe f22raptor:workbench×1 [f22raptor:tower_binoculars]; mined f22raptor:tower_binoculars
+item	f22raptor:tower_chair	Tower Chair		recipe f22raptor:workbench×1 [f22raptor:tower_chair]; mined f22raptor:tower_chair
+item	f22raptor:tower_radar_scope	Tower Radar Scope		recipe f22raptor:workbench×1 [f22raptor:tower_radar_scope]; mined f22raptor:tower_radar_scope
+item	f22raptor:tower_wind_vane	Tower Wind Vane		recipe f22raptor:workbench×1 [f22raptor:tower_wind_vane]; mined f22raptor:tower_wind_vane
+item	f22raptor:traffic_cone	Traffic Cone		recipe f22raptor:workbench×1 [f22raptor:traffic_cone]; mined f22raptor:traffic_cone
+item	f22raptor:treadmill	Treadmill		recipe f22raptor:workbench×1 [f22raptor:treadmill]; mined f22raptor:treadmill
+item	f22raptor:trophy_cabinet	Trophy Cabinet		recipe f22raptor:workbench×1 [f22raptor:trophy_cabinet]; mined f22raptor:trophy_cabinet
+item	f22raptor:trophy_case	Squadron Trophy Case		recipe f22raptor:workbench×1 [f22raptor:trophy_case]; mined f22raptor:trophy_case
+item	f22raptor:turnout_gear_rack	Turnout Gear Rack		recipe f22raptor:workbench×1 [f22raptor:turnout_gear_rack]; mined f22raptor:turnout_gear_rack
+item	f22raptor:type_vii_uboat	Type VIIC U-boat		recipe f22raptor:workbench×1 [f22raptor:type_vii_uboat]
+item	f22raptor:uh60_black_hawk	UH-60L Black Hawk		recipe f22raptor:workbench×1 [f22raptor:uh60_black_hawk]
+item	f22raptor:uld_container	Air Cargo Container		recipe f22raptor:workbench×1 [f22raptor:uld_container]; mined f22raptor:uld_container
+item	f22raptor:v22_osprey	MV-22B Osprey		recipe f22raptor:workbench×1 [f22raptor:v22_osprey]
+item	f22raptor:variable_sweep_wing	Variable-Sweep Wing		recipe f22raptor:workbench×1 [f22raptor:variable_sweep_wing]	1: f22raptor:f14_tomcat
+item	f22raptor:vending_machine	Snack Vending Machine		recipe f22raptor:workbench×1 [f22raptor:vending_machine]; mined f22raptor:vending_machine
+item	f22raptor:vest_stand	Flak Vest Stand		recipe f22raptor:workbench×1 [f22raptor:vest_stand]; mined f22raptor:vest_stand
+item	f22raptor:warbird_workshop	Warbird Workshop		recipe f22raptor:workbench×1 [f22raptor:warbird_workshop]; mined f22raptor:warbird_workshop
+item	f22raptor:warning_beacon	Warning Beacon		recipe f22raptor:workbench×1 [f22raptor:warning_beacon]; mined f22raptor:warning_beacon
+item	f22raptor:water_bomber	Water Bomber Tank	durability 6	recipe f22raptor:workbench×1 [f22raptor:water_bomber]
+item	f22raptor:water_cooler	Water Cooler		recipe f22raptor:workbench×1 [f22raptor:water_cooler]; mined f22raptor:water_cooler
+item	f22raptor:weapons_loader	Weapons Loader		recipe f22raptor:workbench×1 [f22raptor:weapons_loader]; mined f22raptor:weapons_loader
+item	f22raptor:weather_balloon_crate	Weather Balloon Crate		recipe f22raptor:workbench×1 [f22raptor:weather_balloon_crate]; mined f22raptor:weather_balloon_crate
+item	f22raptor:weather_station	Weather Station		recipe f22raptor:workbench×1 [f22raptor:weather_station]; mined f22raptor:weather_station
+item	f22raptor:weight_bench	Weight Bench		recipe f22raptor:workbench×1 [f22raptor:weight_bench]; mined f22raptor:weight_bench
+item	f22raptor:wheel_chock_rack	Wheel Chock Rack		recipe f22raptor:workbench×1 [f22raptor:wheel_chock_rack]; mined f22raptor:wheel_chock_rack
+item	f22raptor:wheel_chocks	Wheel Chocks		recipe f22raptor:workbench×1 [f22raptor:wheel_chocks]; mined f22raptor:wheel_chocks
+item	f22raptor:windsock	Windsock		recipe f22raptor:workbench×1 [f22raptor:windsock]; mined f22raptor:windsock
+item	f22raptor:windsock_pole	Windsock Pole		recipe f22raptor:workbench×1 [f22raptor:windsock_pole]; mined f22raptor:windsock_pole
+item	f22raptor:wine_cabinet	Wine Cabinet		recipe f22raptor:workbench×1 [f22raptor:wine_cabinet]; mined f22raptor:wine_cabinet
+item	f22raptor:wing_jack	Wing Jack		recipe f22raptor:workbench×1 [f22raptor:wing_jack]; mined f22raptor:wing_jack
+item	f22raptor:wing_portrait	Wing Commander Portrait		recipe f22raptor:workbench×1 [f22raptor:wing_portrait]; mined f22raptor:wing_portrait
+item	f22raptor:workbench_vice	Workbench with Vice		recipe f22raptor:workbench×1 [f22raptor:workbench_vice]; mined f22raptor:workbench_vice
+item	f22raptor:workshop_lamp	Workshop Lamp		recipe f22raptor:workbench×1 [f22raptor:workshop_lamp]; mined f22raptor:workshop_lamp
+item	f22raptor:yak3	Yakovlev Yak-3		recipe f22raptor:workbench×1 [f22raptor:yak3]
+item	f22raptor:zulu_clock_stand	Zulu Time Clocks		recipe f22raptor:workbench×1 [f22raptor:zulu_clock_stand]; mined f22raptor:zulu_clock_stand

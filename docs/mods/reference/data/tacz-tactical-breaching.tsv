@@ -1,0 +1,14 @@
+kind	id	name	stats	obtain	used_in
+entity-other	tacz_tactical_breaching:dropped_magazine	entity.tacz_tactical_breaching.dropped_magazine	misc
+entity-other	tacz_tactical_breaching:flashbang_grenade	entity.tacz_tactical_breaching.flashbang_grenade	misc
+entity-other	tacz_tactical_breaching:frag_grenade	entity.tacz_tactical_breaching.frag_grenade	misc
+entity-other	tacz_tactical_breaching:shell_casing	entity.tacz_tactical_breaching.shell_casing	misc
+item	tacz_tactical_breaching:advanced_nbc_filter	Advanced NBC Filter		recipe tacz:gun_smith_table_crafting×1 [tacz_tactical_breaching:advanced_nbc_filter]
+item	tacz_tactical_breaching:basic_filter	Basic Filter		recipe tacz:gun_smith_table_crafting×1 [tacz_tactical_breaching:basic_filter]
+item	tacz_tactical_breaching:dropped_magazine	Tactical Magazine		recipe tacz:gun_smith_table_crafting×1 [tacz_tactical_breaching:dropped_magazine]
+item	tacz_tactical_breaching:flashbang_grenade	Flashbang Grenade		recipe tacz:gun_smith_table_crafting×1 [tacz_tactical_breaching:flashbang_grenade]
+item	tacz_tactical_breaching:frag_grenade	Frag Grenade		recipe tacz:gun_smith_table_crafting×1 [tacz_tactical_breaching:frag_grenade]
+item	tacz_tactical_breaching:gas_mask	Gas Mask	armor +0 head, armor_toughness +0 head	recipe tacz:gun_smith_table_crafting×1 [tacz_tactical_breaching:gas_mask]
+item	tacz_tactical_breaching:handcuff_key	Handcuff Key		recipe tacz:gun_smith_table_crafting×1 [tacz_tactical_breaching:handcuff_key]
+item	tacz_tactical_breaching:handcuffs	Handcuffs		recipe tacz:gun_smith_table_crafting×1 [tacz_tactical_breaching:handcuffs]
+item	tacz_tactical_breaching:military_filter	Military Filter		recipe tacz:gun_smith_table_crafting×1 [tacz_tactical_breaching:military_filter]

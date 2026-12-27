@@ -1,0 +1,58 @@
+kind	id	name	stats	obtain	used_in
+item	ars_arcane_matrix:advanced_imbuement_chamber	Advanced Imbuement Chamber		recipe ars_nouveau:enchanting_apparatus×1 [ars_arcane_matrix:advanced_imbuement_chamber]; mined ars_arcane_matrix:advanced_imbuement_chamber
+item	ars_arcane_matrix:advanced_storage_lectern	Advanced Storage Lectern		recipe crafting_shaped×1 [ars_arcane_matrix:advanced_storage_lectern]; mined ars_arcane_matrix:advanced_storage_lectern
+item	ars_arcane_matrix:ancient_debris_dust	Ancient Debris Dust			4: ars_arcane_matrix:ancient_debris_dust_smelting, celestech:polvos/netherite_scrap_dust_blasting (+2)
+item	ars_arcane_matrix:ancient_grove_catalyst	Ancient Grove Catalyst		recipe crafting_shapeless×1 [ars_arcane_matrix:ancient_grove_catalyst]
+item	ars_arcane_matrix:arcane_amplifier	Arcane Amplifier		mined ars_arcane_matrix:arcane_amplifier	2: ars_arcane_matrix:arcane_amplifier_recycling, ars_arcane_matrix:fluid_speed_upgrade
+item	ars_arcane_matrix:arcane_crusher_core	Arcane Crusher Core		recipe ars_nouveau:enchanting_apparatus×1 [ars_arcane_matrix:arcane_crusher_core]; mined ars_arcane_matrix:arcane_crusher_core
+item	ars_arcane_matrix:arcane_fluid_reservoir	Arcane Fluid Controller		recipe crafting_shaped×1 [ars_arcane_matrix:arcane_fluid_reservoir]; mined ars_arcane_matrix:arcane_fluid_reservoir
+item	ars_arcane_matrix:arcane_fluid_tank	Arcane Fluid Reservoir		recipe crafting_shaped×1, crafting_shapeless×1 [ars_arcane_matrix:arcane_fluid_tank (+1)]; mined ars_arcane_matrix:arcane_fluid_tank	1: ars_arcane_matrix:arcane_fluid_tank_clearing
+item	ars_arcane_matrix:arcane_imbuement_core	Arcane Imbuement Core		recipe ars_nouveau:enchanting_apparatus×1 [ars_arcane_matrix:arcane_imbuement_core]; mined ars_arcane_matrix:arcane_imbuement_core
+item	ars_arcane_matrix:arcane_mine_core	Arcane Mine Core		recipe ars_nouveau:enchanting_apparatus×1 [ars_arcane_matrix:arcane_mine_core]; mined ars_arcane_matrix:arcane_mine_core
+item	ars_arcane_matrix:arcane_order_pedestal	Wixie Order Pedestal		recipe ars_arcane_matrix:arcane_machine_upgrade×3, crafting_shaped×1 [ars_arcane_matrix:arcane_order_pedestal (+3)]; mined ars_arcane_matrix:arcane_order_pedestal	3: ars_arcane_matrix:arcane_order_pedestal_tier_1, ars_arcane_matrix:arcane_order_pedestal_tier_2 (+1)
+item	ars_arcane_matrix:arcane_processor_core	Arcane Processor Core		recipe ars_nouveau:enchanting_apparatus×1 [ars_arcane_matrix:arcane_processor_core]; mined ars_arcane_matrix:arcane_processor_core	1: ars_arcane_matrix:arcane_smelter_core
+item	ars_arcane_matrix:arcane_reaction_vessel	Arcane Reaction Vessel		recipe crafting_shaped×1 [ars_arcane_matrix:arcane_reaction_vessel]
+item	ars_arcane_matrix:arcane_smelter_core	Arcane Smelter Core		recipe ars_nouveau:enchanting_apparatus×1 [ars_arcane_matrix:arcane_smelter_core]; mined ars_arcane_matrix:arcane_smelter_core	1: ars_arcane_matrix:arcane_crusher_core
+item	ars_arcane_matrix:arcane_source_jar	Arcane Source Jar		recipe ars_nouveau:enchanting_apparatus×1 [ars_arcane_matrix:arcane_source_jar]; mined ars_arcane_matrix:arcane_source_jar	1: ars_arcane_matrix:super_source_jar_core
+item	ars_arcane_matrix:arcane_structural_frame	Arcane Structural Frame		recipe crafting_shaped×1 [ars_arcane_matrix:arcane_structural_frame]; mined ars_arcane_matrix:arcane_structural_frame	4: ars_arcane_matrix:advanced_storage_lectern, ars_arcane_matrix:grid_expansion_warehouse (+2)
+item	ars_arcane_matrix:arcane_vacuum_hopper	Arcane Vacuum Hopper		recipe ars_nouveau:enchanting_apparatus×1 [ars_arcane_matrix:arcane_vacuum_hopper]; mined ars_arcane_matrix:arcane_vacuum_hopper
+item	ars_arcane_matrix:automatic_stock_requester	Wixie Automatic Stock Request Display		recipe ars_arcane_matrix:arcane_machine_upgrade×3, ars_nouveau:enchanting_apparatus×1 [ars_arcane_matrix:automatic_stock_requester (+3)]; mined ars_arcane_matrix:automatic_stock_requester	3: ars_arcane_matrix:automatic_stock_requester_tier_1, ars_arcane_matrix:automatic_stock_requester_tier_2 (+1)
+item	ars_arcane_matrix:casting_crystal	Casting Crystal			16: ars_arcane_matrix:advanced_imbuement_chamber, ars_arcane_matrix:arcane_crusher_core (+14)
+item	ars_arcane_matrix:casting_machine_upgrade_component	Casting Machine Upgrade Component		recipe ars_nouveau:enchanting_apparatus×1 [ars_arcane_matrix:casting_machine_upgrade_component]
+item	ars_arcane_matrix:chunk_excavation	Tablet of Tablet of Deep Excavation		recipe crafting_shapeless×1 [ars_arcane_matrix:chunk_excavation]
+item	ars_arcane_matrix:condensed_summoning_catalyst	Condensed Summoning Core		recipe crafting_shapeless×1 [ars_arcane_matrix:condensed_summoning_catalyst]	1: ars_arcane_matrix:ominous_trial_key
+item	ars_arcane_matrix:copper_dust	Copper Dust			44: alchemistry:dissolver/dusts/copper, alltheores:crafting/brass/alloy_blending_from_dust (+42)
+item	ars_arcane_matrix:crafting_guide	Wixie Crafting Guide		recipe crafting_shapeless×2 [ars_arcane_matrix:crafting_guide (+1)]	1: ars_arcane_matrix:crafting_guide_clear
+item	ars_arcane_matrix:device_tier_debug_tool	Device Tier Debug Tool
+item	ars_arcane_matrix:dimension_anchor	Dimensional Anchor		recipe crafting_shaped×2 [ars_arcane_matrix:dimension_anchor (+1)]; mined ars_arcane_matrix:dimension_anchor
+item	ars_arcane_matrix:drygmy_arena	Arcane Hunting Grounds		recipe ars_nouveau:enchanting_apparatus×1 [ars_arcane_matrix:drygmy_arena]; mined ars_arcane_matrix:drygmy_arena
+item	ars_arcane_matrix:enchanted_archwood_charcoal	Enchanted Archwood Charcoal		recipe crafting_shaped×1 [ars_arcane_matrix:enchanted_archwood_charcoal]	2: ars_arcane_matrix:arcane_crusher_core, ars_arcane_matrix:arcane_smelter_core
+item	ars_arcane_matrix:enchanted_archwood_charcoal_block	Enchanted Archwood Charcoal Block		mined ars_arcane_matrix:enchanted_archwood_charcoal_block
+item	ars_arcane_matrix:enchanted_crystal	Enchanted Crystal			14: ars_arcane_matrix:advanced_imbuement_chamber, ars_arcane_matrix:ancient_grove_catalyst (+12)
+item	ars_arcane_matrix:enchanted_machine_upgrade_component	Enchanted Machine Upgrade Component		recipe ars_nouveau:enchanting_apparatus×1 [ars_arcane_matrix:enchanted_machine_upgrade_component]
+item	ars_arcane_matrix:enchanters_pocket_watch	Enchanter's Pocket Watch
+item	ars_arcane_matrix:enriched_machine_upgrade_component	Enriched Machine Upgrade Component		recipe ars_nouveau:enchanting_apparatus×1 [ars_arcane_matrix:enriched_machine_upgrade_component]
+item	ars_arcane_matrix:enriched_mineral_crystal	Enriched Mineral Crystal			20: ars_arcane_matrix:alakarkinos_token_stonecutting, ars_arcane_matrix:arcane_fluid_tank (+18)
+item	ars_arcane_matrix:fluid_capacity_upgrade	Arcane Reservoir Capacity Upgrade		recipe crafting_shaped×1 [ars_arcane_matrix:fluid_capacity_upgrade]
+item	ars_arcane_matrix:fluid_range_upgrade	Arcane Reservoir Range Upgrade		recipe crafting_shaped×1 [ars_arcane_matrix:fluid_range_upgrade]
+item	ars_arcane_matrix:fluid_speed_upgrade	Arcane Reservoir Speed Upgrade		recipe crafting_shaped×1 [ars_arcane_matrix:fluid_speed_upgrade]
+item	ars_arcane_matrix:formless_essence	Formless Essence		recipe ars_nouveau:imbuement×1 [ars_arcane_matrix:formless_essence_imbuement]	8: ars_arcane_matrix:formless_to_abjuration_essence, ars_arcane_matrix:formless_to_air_essence (+6)
+item	ars_arcane_matrix:glyph_acceleration	Glyph of Acceleration		recipe ars_nouveau:glyph×1 [ars_arcane_matrix:glyph_acceleration]
+item	ars_arcane_matrix:glyph_capture	Glyph of Capture		recipe ars_nouveau:glyph×1 [ars_arcane_matrix:glyph_capture]
+item	ars_arcane_matrix:gold_dust	Gold Dust			36: alchemistry:dissolver/dusts/gold, alltheores:crafting/electrum/alloy_blending_from_dust (+34)
+item	ars_arcane_matrix:grid_expansion_warehouse	Grid Expansion Repository		recipe crafting_shaped×1 [ars_arcane_matrix:grid_expansion_warehouse]	1: ars_arcane_matrix:starbuncle_logistics_hub_tier_4
+item	ars_arcane_matrix:hub_filter_scroll	Denylist Mode
+item	ars_arcane_matrix:integrated_source_relay	Integrated Source Relay		recipe crafting_shaped×2 [ars_arcane_matrix:integrated_source_relay (+1)]; mined ars_arcane_matrix:integrated_source_relay
+item	ars_arcane_matrix:iron_dust	Iron Dust			56: alchemistry:dissolver/dusts/iron, alltheores:crafting/invar/alloy_blending_from_dust (+54)
+item	ars_arcane_matrix:matrix_construction_wand	Matrix Construction Wand		recipe crafting_shaped×1 [ars_arcane_matrix:matrix_construction_wand]
+item	ars_arcane_matrix:matrix_core	Arcane Matrix Core		recipe ars_nouveau:enchanting_apparatus×1 [ars_arcane_matrix:matrix_core]; mined ars_arcane_matrix:matrix_core	1: ars_arcane_matrix:super_source_jar_core
+item	ars_arcane_matrix:rare_creature_summoning	Tablet of Forgotten Call		recipe crafting_shapeless×1 [ars_arcane_matrix:rare_creature_summoning_tablet]
+item	ars_arcane_matrix:source_stone_furnace	Source Stone Furnace		recipe crafting_shaped×1 [ars_arcane_matrix:source_stone_furnace]; mined ars_arcane_matrix:source_stone_furnace
+item	ars_arcane_matrix:source_stone_generator	Source Stone Generator		recipe crafting_shaped×1 [ars_arcane_matrix:source_stone_generator]; mined ars_arcane_matrix:source_stone_generator
+item	ars_arcane_matrix:sourcebound_copper_alloy	Sourcebound Copper Alloy		recipe crafting_shapeless×2, smelting×1 [ars_arcane_matrix:sourcebound_copper_alloy (+2)]	21: ars_arcane_matrix:arcane_order_pedestal_tier_1, ars_arcane_matrix:arcane_order_pedestal_tier_2 (+19)
+item	ars_arcane_matrix:sourcebound_copper_alloy_dust	Sourcebound Copper Alloy Dust			2: ars_arcane_matrix:sourcebound_copper_alloy_dust_smelting, irons_spellbooks:filling/arcane_essence
+item	ars_arcane_matrix:starbuncle_logistics_hub	Starbuncle Logistics Hub		recipe ars_arcane_matrix:arcane_machine_upgrade×4, ars_nouveau:enchanting_apparatus×1 [ars_arcane_matrix:starbuncle_logistics_hub (+4)]; mined ars_arcane_matrix:starbuncle_logistics_hub	4: ars_arcane_matrix:starbuncle_logistics_hub_tier_1, ars_arcane_matrix:starbuncle_logistics_hub_tier_2 (+2)
+item	ars_arcane_matrix:storage_grid_directory	Storage Grid Directory		recipe crafting_shaped×1 [ars_arcane_matrix:storage_grid_directory]; mined ars_arcane_matrix:storage_grid_directory
+item	ars_arcane_matrix:super_source_jar_core	Matrix Source Reservoir Core		recipe crafting_shaped×1 [ars_arcane_matrix:super_source_jar_core]; mined ars_arcane_matrix:super_source_jar_core
+item	ars_arcane_matrix:wixie_order_terminal	Wixie Order Terminal		recipe crafting_shaped×1 [ars_arcane_matrix:wixie_order_terminal]; mined ars_arcane_matrix:wixie_order_terminal	1: ars_arcane_matrix:advanced_storage_lectern
+item	ars_arcane_matrix:wixie_pattern_provider	Wixie Pattern Provider		recipe ars_arcane_matrix:arcane_machine_upgrade×3, crafting_shaped×1 [ars_arcane_matrix:wixie_pattern_provider (+3)]; mined ars_arcane_matrix:wixie_pattern_provider	3: ars_arcane_matrix:wixie_pattern_provider_tier_1, ars_arcane_matrix:wixie_pattern_provider_tier_2 (+1)

@@ -1,0 +1,9 @@
+kind	id	name	stats	obtain	used_in
+block	laserbridges:laser_block_powered	Laser Block	hardness -1
+block	laserbridges:laser_fence_powered	Laser Block	hardness -1
+item	laserbridges:laser_attached_receiver	Laser Receiver		recipe crafting_shaped×1, crafting_shapeless×1 [deimos:deimosgeneratedcrafting11 (+1)]; mined laserbridges:laser_attached_receiver	1: deimos:deimosgeneratedcrafting10
+item	laserbridges:laser_attached_receiver_fence	Laser Fence Receiver		recipe crafting_shaped×1, crafting_shapeless×1 [deimos:deimosgeneratedcrafting10 (+1)]; mined laserbridges:laser_attached_receiver_fence	1: deimos:deimosgeneratedcrafting11
+item	laserbridges:laser_fence_source_block	Laser Fence Source		recipe crafting_shaped×1, crafting_shapeless×1 [deimos:deimosgeneratedcrafting1 (+1)]; mined laserbridges:laser_fence_source_block	2: deimos:deimosgeneratedcrafting3, deimos:deimosgeneratedcrafting5
+item	laserbridges:laser_fence_source_fullblock	Laser Fence Source Block		recipe crafting_shaped×1, crafting_shapeless×1 [deimos:deimosgeneratedcrafting5 (+1)]; mined laserbridges:laser_fence_source_fullblock	1: deimos:deimosgeneratedcrafting7
+item	laserbridges:laser_source_block	Laser Source		recipe crafting_shaped×1, crafting_shapeless×1 [deimos:deimosgeneratedcrafting0 (+1)]; mined laserbridges:laser_source_block	2: deimos:deimosgeneratedcrafting2, deimos:deimosgeneratedcrafting4
+item	laserbridges:laser_source_fullblock	Laser Source Block		recipe crafting_shaped×1, crafting_shapeless×1 [deimos:deimosgeneratedcrafting4 (+1)]; mined laserbridges:laser_source_fullblock	1: deimos:deimosgeneratedcrafting6

@@ -1,0 +1,356 @@
+kind	id	name	stats	obtain	used_in
+biome	unusualend:gloopstone_lands	Gloopstone Highlands	temperature 1.6	in excessive_utilities:quantum_quarry_end, minecraft:the_end	53 spawn rows
+biome	unusualend:warped_reef	Warped Reef	temperature 0.5	in excessive_utilities:quantum_quarry_end, minecraft:the_end	53 spawn rows
+effect	unusualend:breach_linked	Breach Linked
+effect	unusualend:crystallization	Crystallization
+effect	unusualend:disruption	Disruption
+effect	unusualend:ender_infection	Ender Infection
+effect	unusualend:heaviness	Heaviness
+effect	unusualend:serenity	Serenity
+effect	unusualend:spectral_stride	Spectral Stride
+effect	unusualend:swift_strikes	Swift Strikes
+effect	unusualend:warped_tenacity	Warped Tenacity
+enchantment	unusualend:arcane_recovery	Arcane Recovery	max level 3	on #unusualend:arcane_enchantable
+enchantment	unusualend:benevolence	Benevolence	max level 1	on #unusualend:leeching_wand_enchantable
+enchantment	unusualend:boloks_fury	Bolok's Fury	max level 3	on #unusualend:bolok_enchantable
+enchantment	unusualend:boloks_head	Bolok's Head	max level 3	on #minecraft:enchantable/head_armor
+enchantment	unusualend:boloks_wings	Bolok's Wings	max level 3	on #unusualend:elytra_enchantable
+enchantment	unusualend:bonding	Bonding	max level 1	on #unusualend:leeching_wand_enchantable
+enchantment	unusualend:everlasting	Everlasting	max level 1	on #minecraft:enchantable/armor
+enchantment	unusualend:joust	Joust	max level 2	on #unusualend:spear_enchantable
+entity	unusualend:block_updater	Structure Updater	monster, health 10, damage 3	placed in unusualend:updater
+entity	unusualend:bluk	Bluk	monster, health 4, damage 1, armor 10	spawns in 1 biomes: unusualend:warped_reef; structure spawns unusualend:warped_flying_end_ship
+entity	unusualend:bolok	Bolok	monster, health 6, damage 1, armor 20	spawns in 1 biomes: unusualend:warped_reef; structure spawns unusualend:warped_flying_end_ship; placed in unusualend:warped_flying_end_ship, unusualend:warped_ship, unusualend:warped_station	loot unusualend:entities/bolok
+entity	unusualend:dragling	Dragling	monster, health 15, damage 3, armor 0.5	placed in unusualend:end_house, unusualend:end_house_04, unusualend:end_house_05 (+7)
+entity	unusualend:ender_blob	Enderblob	monster, health 24, damage 4	spawns in 1 biomes: unusualend:gloopstone_lands	loot unusualend:entities/ender_blob
+entity	unusualend:ender_firefly	Flampyr	monster, health 40	placed in unusualend:firefly_nest
+entity	unusualend:enderblob_queen	EnderBlob Queen [In Dev]	monster, health 500, damage 10, armor 30		loot unusualend:entities/enderblob_queen
+entity	unusualend:enderbulb	Enderbulb	monster, health 48, damage 4, armor 4	spawns in 1 biomes: unusualend:gloopstone_lands	loot unusualend:entities/enderbulb
+entity	unusualend:endstone_golem	Endstone Golem	monster, health 500, damage 8, armor 20
+entity	unusualend:endstone_trapper	Ender Trapper	monster, health 100, damage 4, armor 3
+entity	unusualend:glub	Glub	monster, health 20, damage 1, armor 8	spawns in 1 biomes: unusualend:warped_reef; placed in unusualend:warped_station
+entity	unusualend:small_enderbulb	Small Enderbulb	monster, health 12, damage 3	spawns in 1 biomes: unusualend:gloopstone_lands; placed in unusualend:gloopy_citadel	loot unusualend:entities/small_enderbulb
+entity	unusualend:spunkler	Spunkler	monster, health 30, armor 10	spawns in 1 biomes: unusualend:warped_reef; structure spawns unusualend:warped_flying_end_ship; placed in unusualend:warped_flying_end_ship, unusualend:warped_ship	loot unusualend:entities/spunkler
+entity	unusualend:summoned_dragling	Tamed Dragling	monster, health 20, damage 3, armor 1
+entity	unusualend:undead_enderling	Undead Enderling	monster, health 30, damage 4	spawns in 4 biomes: minecraft:end_barrens, minecraft:end_midlands, minecraft:small_end_islands (+1); structure spawns unusualend:flying_end_ship	loot unusualend:entities/undead_enderling
+entity	unusualend:void_bomb	Void Explosive	monster, health 80, damage 1, armor 80
+entity	unusualend:void_crack	Void Crack	monster, health 10	placed in unusualend:gloopstone_nest, unusualend:gloopy_citadel
+entity	unusualend:warped_balloon	Warped Balloon	monster, health 10
+entity-other	unusualend:benevolent_leeching_charge_projectile	entity.unusualend.benevolent_leeching_charge_projectile	misc
+entity-other	unusualend:bond_leeching_charge_projectile	entity.unusualend.bond_leeching_charge_projectile	misc
+entity-other	unusualend:leeching_charge_projectile	entity.unusualend.leeching_charge_projectile	misc
+entity-other	unusualend:phantom_arrow_projectile	Phantom Arrow	misc
+entity-other	unusualend:shiny_grenade_projectile		misc
+entity-other	unusualend:void_arrow_projectile	entity.unusualend.void_arrow_projectile	misc
+entity-other	unusualend:wandering_pearl_projectile		misc
+entity-other	unusualend:warped_balloon_proj	entity.unusualend.warped_balloon_proj	misc
+item	unusualend:ancient_armor_trim_smithing_template	Smithing Template		recipe crafting_shaped×1 [unusualend:ancient_trim_duplication]; loot minecraft:chests/ancient_end_city, minecraft:end_house_loot, unusualend:chests/end_city_additional_loots (+1)	3: unusualend:ancient_armor_trim_trim_smithing_template_smithing_trim, unusualend:ancient_trim_duplication (+1)
+item	unusualend:ancient_encased_end_stone	Ancient Polished End Stone		recipe crafting_shapeless×1, create:deploying×1 [unusualend:ancient_encased_end_stone_via_deploy (+1)]; mined unusualend:ancient_encased_end_stone
+item	unusualend:ancient_encased_purpur	Ancient Polished Raw Purpur		recipe crafting_shapeless×1, create:deploying×1 [unusualend:ancient_encased_purpur_recipe_via_deploy_polished (+1)]; mined unusualend:ancient_encased_purpur
+item	unusualend:ancient_podium	Ancient Podium		recipe crafting_shaped×1 [unusualend:ancient_podium_recipe]; mined unusualend:ancient_podium
+item	unusualend:ancient_shard	Ancient Shard		loot minecraft:chests/ancient_end_city, minecraft:end_house_loot, unusualend:chests/end_city_additional_loots	10: unusualend:ancient_encased_end_stone_via_deploy, unusualend:ancient_encased_polished_end_stone (+8)
+item	unusualend:ancient_shortbow	Ancient Shortbow	durability 1024
+item	unusualend:ancient_sword	Ancient Sword	durability 1024, entity_interaction_range +0.5 mainhand
+item	unusualend:blazing_orb	Blazing Orb		recipe crafting_shaped×1 [unusualend:nether_orb]
+item	unusualend:blob_stew	Blob Stew	nutrition 6, saturation 7.2	recipe crafting_shaped×1 [unusualend:blob_stew_recipe]; mined unusualend:gloopy_urn; loot unusualend:chests/gloopy_altar, unusualend:chests/wandering_house
+item	unusualend:blooming_chorus_cane	Blooming Chorus Cane		mined unusualend:blooming_chorus_cane	1: unusualend:chorus_cane_conversion
+item	unusualend:bluk_au_chocolat	Chocolate Cooked Bluk	nutrition 8, saturation 14.4	recipe crafting_shapeless×1, create:filling×1 [unusualend:bluk_au_chocolat_recipe (+1)]	3: ars_unification:crush/oritech/pulverizer/biobasic, not_enough_glyphs:glyph_feed (+1)
+item	unusualend:bluk_bucket	Bucket of Bluk		loot unusualend:chests/warped_ship
+item	unusualend:bluk_skewer	Bluk Skewer	nutrition 7, saturation 11.2	recipe crafting_shaped×1 [unusualend:bluk_skewer_recipe]; loot unusualend:chests/warped_ship
+item	unusualend:bluk_spawn_egg	Bluk Spawn Egg
+item	unusualend:bolok_bucket	Bucket of Bolok		loot unusualend:chests/warped_ship
+item	unusualend:bolok_fin	Bolok Fin	nutrition 6, saturation 6	recipe unusualend:bolok_trading×1 [unusualend:kill_bolok]; loot minecraft:warped_reef_fishing, unusualend:chests/warped_ship, unusualend:entities/bolok	4: ars_unification:crush/oritech/pulverizer/biobasic, not_enough_glyphs:glyph_feed (+2)
+item	unusualend:bolok_research_notes	Boloks Research Notes		loot minecraft:chests/end_house_library, unusualend:chests/warped_ship
+item	unusualend:bolok_scale	Bolok Scale		loot minecraft:warped_reef_fishing, unusualend:chests/warped_ship, unusualend:entities/bolok	6: unusualend:bolok_scales_block, unusualend:gneiss_via_bolok (+4)
+item	unusualend:bolok_scale_block	Block of Bolok Scale		recipe crafting_shaped×1 [unusualend:bolok_scales_block]; mined unusualend:bolok_scale_block
+item	unusualend:bolok_spawn_egg	Bolok Spawn Egg
+item	unusualend:bouncy_dagger	Bouncy Dagger	durability 64, attack_damage +2 mainhand, attack_speed -3 mainhand, entity_interaction_range -0.5 mainhand, attack_knockback +2 mainhand, epicfight_poise:poise_damage +50 mainhand, epicfight_poise:stance_damage +4 mainhand, entity_interaction_range +0 mainhand	recipe crafting_shaped×1 [unusualend:moult_dagger_recipe]; mined unusualend:gloopy_urn
+item	unusualend:bouncy_gloopslate	Bouncy Gloopslate		recipe crafting_shapeless×1 [unusualend:bouncy_gloopslate_recipe]; mined unusualend:bouncy_gloopslate
+item	unusualend:bouncy_gloopstone	Bouncy Gloopstone		recipe crafting_shapeless×1 [unusualend:bouncy_gloopstone_recipe]; mined unusualend:bouncy_gloopstone
+item	unusualend:budding_citrine	Budding Citrine
+item	unusualend:building_inhibitor	Building Inhibitor		recipe crafting_shaped×1 [unusualend:building_inhibitor_recipe]; mined unusualend:building_inhibitor
+item	unusualend:carved_warped_squash	Carved Warped Squash		mined unusualend:carved_warped_squash	1: unusualend:squash_lantern_recipe
+item	unusualend:central_pedestal	Gloopslate Central Pedestral		mined unusualend:central_pedestal
+item	unusualend:charged_gloopstone	Charged Gloopstone		recipe crafting_shaped×1 [unusualend:charged_gloopstone_recipe]; mined unusualend:charged_gloopstone
+item	unusualend:chiseled_endstone_builder	Chiseled End Stone		recipe stonecutting×1 [unusualend:chiseled_endstone_recipe]; mined unusualend:chiseled_endstone_builder	1: unusualend:warped_chiseled_trade
+item	unusualend:chiseled_endstone_dragon	Chiseled End Stone		recipe stonecutting×1 [unusualend:chiseled_endstone_recipe_3]; mined unusualend:chiseled_endstone_dragon	1: unusualend:warped_chiseled_trade
+item	unusualend:chiseled_endstone_friendship	Chiseled End Stone		recipe stonecutting×1 [unusualend:chiseled_endstone_recipe_6]; mined unusualend:chiseled_endstone_friendship	1: unusualend:warped_chiseled_trade
+item	unusualend:chiseled_endstone_scared	Chiseled End Stone		recipe stonecutting×1 [unusualend:chiseled_endstone_recipe_4]; mined unusualend:chiseled_endstone_scared	1: unusualend:warped_chiseled_trade
+item	unusualend:chiseled_endstone_us	Chiseled End Stone		recipe stonecutting×1 [unusualend:chiseled_endstone_recipe_2]; mined unusualend:chiseled_endstone_us	1: unusualend:warped_chiseled_trade
+item	unusualend:chiseled_endstone_work	Chiseled End Stone		recipe stonecutting×1 [unusualend:chiseled_endstone_recipe_5]; mined unusualend:chiseled_endstone_work	1: unusualend:warped_chiseled_trade
+item	unusualend:chiseled_glass	Chiseled Glass		recipe crafting_shaped×1 [unusualend:chiseled_glass_recipe]; mined unusualend:chiseled_glass	5: alchemistry:dissolver/glass, bellsandwhistles:metro/metro_window (+3)
+item	unusualend:chiseled_glass_pane	Chiseled Glass Pane		recipe crafting_shaped×1 [unusualend:chiseled_glass_panes_recipe]; mined unusualend:chiseled_glass_pane	232: create:framed_glass_pane_from_glass_panes_colorless_stonecutting, create:horizontal_framed_glass_pane_from_glass_panes_colorless_stonecutting (+230)
+item	unusualend:chiseled_gloopstone_bricks	Chiseled Gloopstone Bricks		recipe crafting_shaped×1 [unusualend:chiseled_gloopstone]; mined unusualend:chiseled_gloopstone_bricks
+item	unusualend:chiseled_gneiss_brick	Chiseled Gneiss Brick		recipe crafting_shaped×1, stonecutting×2, unusualend:bolok_trading×1 [unusualend:chiseled_gneiss (+3)]; mined unusualend:chiseled_gneiss_brick
+item	unusualend:chiseled_polished_gloopslate	Chiseled Polished Gloopslate		recipe crafting_shaped×1 [unusualend:chiseled_polished_gloopslate_recipe]; mined unusualend:chiseled_polished_gloopslate
+item	unusualend:chiseled_polished_purpur_tiles	Chiseled Polished Raw Purpur Tiles		recipe crafting_shaped×1, stonecutting×2 [unusualend:chiseled_polished_purpur_tiles_by_stonecutter (+2)]; mined unusualend:chiseled_polished_purpur_tiles	1: unusualend:chiseled_gneiss_trade
+item	unusualend:chiseled_polished_warped_stone	Chiseled Polished Warped Stone		recipe crafting_shaped×1, stonecutting×2, unusualend:bolok_trading×1 [unusualend:chiseled_polished_warped_stone_recipe (+3)]; mined unusualend:chiseled_polished_warped_stone
+item	unusualend:chorus_cane	Chorus Cane		recipe crafting_shaped×1 [unusualend:chorus_cane_conversion]; mined unusualend:blooming_chorus_cane, unusualend:chorus_cane; loot unusualend:chests/wandering_house	4: unusualend:chorus_cane_block_recipe, unusualend:chorus_cane_plank (+2)
+item	unusualend:chorus_cane_block	Block of Chorus Cane		recipe crafting_shaped×1 [unusualend:chorus_cane_block_recipe]; mined unusualend:chorus_cane_block	3: create:cutting/runtime_generated/compat/unusualend/chorus_cane_block_to_stripped_chorus_cane_block, unusualend:chorus_cane_planks (+1)
+item	unusualend:chorus_cane_flower	Chorus Cane Flower		mined unusualend:chorus_cane_flower; loot minecraft:chests/end_house_library	4: unusualend:chorus_flower_coton, unusualend:chorus_helmet_recipe (+2)
+item	unusualend:chorus_flute	Chorus Flute		recipe crafting_shaped×14 [unusualend:chorus_flute_recipe (+13)]; loot unusualend:chests/wandering_house	13: unusualend:flute_aria, unusualend:flute_circus (+11)
+item	unusualend:chorus_fungus	Chorus Fungus		mined unusualend:chorus_fungus; loot minecraft:chests/ancient_end_city, minecraft:chests/end_house_library, minecraft:end_house_loot (+3)	47: ars_unification:crush/mekanism/crushing/biofuel/mushrooms, biomeswevegone:foragers_table (+45)
+item	unusualend:chorus_helmet	Chorus Helmet	armor +2 head, armor_toughness +0 head, epicfight_poise:poise +8 head	recipe crafting_shaped×1 [unusualend:chorus_helmet_recipe]; loot minecraft:end_house_loot
+item	unusualend:chorus_juice	Chorus Juice	nutrition 1, saturation 0.6	recipe crafting_shapeless×1 [unusualend:chorus_juice]; mined unusualend:gloopy_urn; loot minecraft:end_house_loot, unusualend:chests/gloopy_altar, unusualend:chests/wandering_house	1: unusualend:chorus_tea_recipe
+item	unusualend:chorus_nest_fence_gate	Chorus Cane Fence Gate		recipe crafting_shaped×1 [unusualend:chorus_nest_fence_gate_craft]; mined unusualend:chorus_nest_fence_gate
+item	unusualend:chorus_nest_mosaic	Chorus Cane Mosaic		recipe crafting_shaped×1 [unusualend:chorus_nest_mosaic_craft]; mined unusualend:chorus_nest_mosaic	2: unusualend:chorus_nest_mosaic_slab_craft, unusualend:chorus_nest_mosaic_stairs_craft
+item	unusualend:chorus_nest_mosaic_fence	Chorus Cane Fence		recipe crafting_shaped×1 [unusualend:chorus_nest_fence_craft]; mined unusualend:chorus_nest_mosaic_fence
+item	unusualend:chorus_nest_mosaic_slab	Chorus Cane Mosaic Slab		recipe crafting_shaped×1 [unusualend:chorus_nest_mosaic_slab_craft]; mined unusualend:chorus_nest_mosaic_slab
+item	unusualend:chorus_nest_mosaic_stairs	Chorus Cane Mosaic Stairs		recipe crafting_shaped×1 [unusualend:chorus_nest_mosaic_stairs_craft]; mined unusualend:chorus_nest_mosaic_stairs
+item	unusualend:chorus_nest_planks	Chorus Cane Planks		recipe crafting_shaped×2 [unusualend:chorus_cane_plank (+1)]; mined unusualend:chorus_nest_planks, unusualend:gloopy_urn; loot unusualend:chests/flying_ship	3: unusualend:chorusnestslabrecipe, unusualend:chorusneststairsrecipe (+1)
+item	unusualend:chorus_nest_planks_door	Chorus Cane Door		recipe crafting_shaped×1 [unusualend:chorus_nest_door_craft]; mined unusualend:chorus_nest_planks_door
+item	unusualend:chorus_nest_slab	Chorus Cane Slab		recipe crafting_shaped×1 [unusualend:chorusnestslabrecipe]; mined unusualend:chorus_nest_slab	2: unusualend:chorus_nest_mosaic_craft, unusualend:stripped_chorus_slab_compa
+item	unusualend:chorus_nest_stairs	Chorus Cane Stairs		recipe crafting_shaped×1 [unusualend:chorusneststairsrecipe]; mined unusualend:chorus_nest_stairs	1: unusualend:stripped_chorus_stairs_compa
+item	unusualend:chorus_nest_trapdoor	Chorus Cane Trapdoor		recipe crafting_shaped×1 [unusualend:chorus_nest_trapdoor_craft]; mined unusualend:chorus_nest_trapdoor
+item	unusualend:chorus_petal	Chorus Petal	nutrition 1, saturation 0.4	recipe crafting_shaped×2, unusualend:bolok_trading×1 [unusualend:chorus_petals_block_uncraft (+2)]; mined unusualend:flowering_purpur_grass; loot minecraft:chests/ancient_end_city, minecraft:chests/end_house_library, minecraft:end_house_loot (+2)	7: unusualend:chorus_paper_via_press, unusualend:chorus_petals_block_craft (+5)
+item	unusualend:chorus_petals_block	Block of Chorus Petals		recipe crafting_shaped×1 [unusualend:chorus_petals_block_craft]; mined unusualend:chorus_petals_block	1: unusualend:chorus_petals_block_uncraft
+item	unusualend:chorus_pie	Chorus Pie	nutrition 8, saturation 9.6	recipe crafting_shapeless×1 [unusualend:chorus_pie_recipe]; mined unusualend:gloopy_urn; loot minecraft:chests/ancient_end_city, minecraft:end_house_loot, unusualend:chests/gloopy_altar (+1)
+item	unusualend:chorus_roots	Chorus Roots		recipe crafting_shapeless×1 [unusualend:unwarp_roots]; mined unusualend:chorus_roots; loot minecraft:chests/end_house_library, unusualend:chests/flying_ship, unusualend:chests/wandering_house (+1)	6: unusualend:chorus_flower_coton, unusualend:chorus_roots_dye (+4)
+item	unusualend:chorus_tea	Chorus Tea	nutrition 2, saturation 2.4	recipe crafting_shapeless×1 [unusualend:chorus_tea_recipe]; loot unusualend:chests/gloopy_altar
+item	unusualend:citrine_amulet	Citrine Amulet	luck +1 offhand	recipe crafting_shaped×1 [unusualend:citrine_amulet_recipe]
+item	unusualend:citrine_block	Block of Citrine		recipe crafting_shaped×1 [unusualend:citrine_block_recipe]; mined unusualend:budding_citrine, unusualend:citrine_block	5: unusualend:citrine_crushing_create_compa, unusualend:polished_citrine_recipe (+3)
+item	unusualend:citrine_bud	Citrine Bud		mined unusualend:citrine_bud
+item	unusualend:citrine_candle	Citrine Candle		recipe crafting_shaped×1 [unusualend:citrine_candle_recipe]; mined unusualend:citrine_candle; loot minecraft:chests/end_house_library
+item	unusualend:citrine_chunk	Citrine Chunk		recipe crafting_shaped×1, create:crushing×1 [unusualend:citrine_crushing_create_compa (+1)]; mined unusualend:citrine_cluster, unusualend:large_citrine_bud; loot minecraft:chests/end_house_library, minecraft:warped_reef_fishing, unusualend:chests/wandering_house (+1)	14: hephaestus:smeltery/casting/casts/gem_cast, unusualend:citrine_amulet_recipe (+12)
+item	unusualend:citrine_cluster	Citrine Cluster		mined unusualend:citrine_cluster
+item	unusualend:citrine_gum	Citrine Gum	nutrition 1, saturation 0.6	recipe crafting_shapeless×1 [unusualend:citrine_gum_recipe]
+item	unusualend:citrine_pillar	Citrine Pillar		recipe crafting_shaped×1, stonecutting×1 [unusualend:citrine_pillar_recipe (+1)]; mined unusualend:citrine_pillar
+item	unusualend:citrine_totem	Citrine Totem		recipe crafting_shaped×1 [unusualend:citrine_totem_recipe]; mined unusualend:citrine_totem
+item	unusualend:condensed_citrine_block	Condensed Block of Citrine		recipe crafting_shaped×1 [unusualend:condensed_citrine_block_recipe]; mined unusualend:condensed_citrine_block	2: unusualend:citrine_candle_recipe, unusualend:condensed_citrine_block_uncraft
+item	unusualend:cooked_bluk	Cooked Bluk	nutrition 6, saturation 6	recipe campfire_cooking×1, smelting×1, smoking×1 [unusualend:cooked_bluk_recipe_1 (+2)]; loot unusualend:chests/warped_ship	5: ars_unification:crush/oritech/pulverizer/biobasic, not_enough_glyphs:glyph_feed (+3)
+item	unusualend:cooked_bolok_fin	Cooked Bolok Fin	nutrition 9, saturation 18	recipe smelting×1 [unusualend:cooked_bolok_fin_recipe]	2: ars_unification:crush/oritech/pulverizer/biobasic, not_enough_glyphs:glyph_feed
+item	unusualend:cracked_endermite_eggs	Cracked Endermite Eggs		mined unusualend:endermite_eggs, unusualend:gloopy_urn; loot unusualend:chests/gloopy_altar
+item	unusualend:cracked_lens_hardglass	Cracked Reinforced Glass
+item	unusualend:creative_health_boost	Health Boost II
+item	unusualend:creative_serenity	Serenity
+item	unusualend:creative_swift_strikes	Swift Strikes
+item	unusualend:crystal_catalyst	Crystal Catalyst	durability 64	recipe crafting_shaped×1 [unusualend:crystal_catalyst_recipe]
+item	unusualend:crystal_flower	Crystal Flower		mined unusualend:crystal_flower	2: create_shimmer:mixing/shimmer_from_glowing_berries, unusualend:melt_crystal_flower
+item	unusualend:crystal_torch	Crystal Torch		recipe crafting_shaped×1 [unusualend:crystal_torch_recipe]; mined unusualend:crystal_torch
+item	unusualend:disc_fragment_flying_ships	Disc Fragment		mined unusualend:gloopy_urn; loot minecraft:chests/ancient_end_city, minecraft:chests/end_house_library, minecraft:end_house_loot (+3)	1: unusualend:disc_flying_ships
+item	unusualend:dragling_plush	Dragling Plush		recipe crafting_shaped×1 [unusualend:dragling_plush_recipe]; mined unusualend:dragling_plush
+item	unusualend:dragling_spawn_egg	Dragling Spawn Egg
+item	unusualend:dragon_lamp	Dragon Lamp		recipe crafting_shapeless×1 [unusualend:dragon_lamp_recipe]; mined unusualend:dragon_lamp
+item	unusualend:dripping_gloopstone	Dripping Gloopstone		mined unusualend:dripping_gloopstone
+item	unusualend:end_blob	End Blob	nutrition 2, saturation 0.8	recipe crafting_shapeless×1 [unusualend:endblob_block_uncraft]; mined unusualend:gloopy_urn; loot minecraft:chests/ancient_end_city, minecraft:end_house_loot, unusualend:chests/flying_ship (+4)	16: unusualend:blob_stew_recipe, unusualend:bouncy_gloopslate_recipe (+14)
+item	unusualend:end_blob_jelly	End Blob Jelly	nutrition 4, saturation 4	recipe smelting×1 [unusualend:jelly_recipe]; mined unusualend:gloopy_urn; loot minecraft:chests/ancient_end_city, unusualend:chests/gloopy_altar, unusualend:chests/wandering_house	3: unusualend:citrine_gum_recipe, unusualend:prismy_gum_recipe (+1)
+item	unusualend:ender_blob_spawn_egg	Enderblob Spawn Egg
+item	unusualend:ender_firefly_egg	Flampyr Egg		mined unusualend:gloopy_urn; loot minecraft:chests/ancient_end_city, minecraft:end_house_loot, unusualend:chests/flying_ship (+1)	61: arsdelight:cooking/source_berry_cupcake, biomeswevegone:blooming_oddion (+59)
+item	unusualend:ender_firefly_spawn_egg	Flampyr Spawn Egg
+item	unusualend:ender_stew	Ender Stew	nutrition 7, saturation 11.2	recipe crafting_shapeless×1 [unusualend:ender_stew_recipe]; mined unusualend:gloopy_urn; loot minecraft:end_house_loot, unusualend:chests/flying_ship, unusualend:chests/wandering_house	2: ars_unification:crush/oritech/pulverizer/biobasic, not_enough_glyphs:glyph_feed
+item	unusualend:enderblob_block	Enderblob Block		recipe crafting_shaped×1 [unusualend:ender_blob_block_recipe]; mined unusualend:enderblob_block, unusualend:gloopy_urn	3: unusualend:end_blob_shield, unusualend:endblob_block_uncraft (+1)
+item	unusualend:enderblob_moult	Enderblob Moult		recipe crafting_shaped×1 [unusualend:endermite_moult_block_uncraft]; mined unusualend:gloopy_urn; loot minecraft:chests/ancient_end_city, minecraft:end_house_loot, minecraft:entities/endermite (+2)	3: unusualend:endermite_moult_block_craft, unusualend:moult_to_bottle (+1)
+item	unusualend:enderblob_moult_block	Block of Enderblob Moult		recipe crafting_shaped×1 [unusualend:endermite_moult_block_craft]; mined unusualend:enderblob_moult_block	3: unusualend:endermite_moult_block_uncraft, unusualend:endermite_moult_bricks_recipe (+1)
+item	unusualend:enderblob_moult_brick_slab	Enderblob Moult Brick Slab		recipe crafting_shaped×1, stonecutting×1 [unusualend:endermite_moult_slab (+1)]; mined unusualend:enderblob_moult_brick_slab
+item	unusualend:enderblob_moult_brick_stairs	Enderblob Moult Brick Stairs		recipe crafting_shaped×1, stonecutting×1 [unusualend:endermite_moult_slab_via_stonecutter (+1)]; mined unusualend:enderblob_moult_brick_stairs
+item	unusualend:enderblob_moult_bricks	Enderblob Moult Bricks		recipe crafting_shaped×1, stonecutting×1 [unusualend:endermite_moult_bricks_recipe (+1)]; mined unusualend:enderblob_moult_bricks	6: unusualend:enderblob_moult_brick_wall_recipe, unusualend:enderblob_moult_brick_wall_recipe_via_stonecutter (+4)
+item	unusualend:enderblob_moult_wall	Enderblob Moult Brick Wall		recipe crafting_shaped×1, stonecutting×1 [unusualend:enderblob_moult_brick_wall_recipe (+1)]; mined unusualend:enderblob_moult_wall
+item	unusualend:enderblob_shield	Enderblob Shield	durability 224, epicfight:stamina -4 mainhand, epicfight:stamina -4 offhand, epicfight_poise:poise +30 mainhand, epicfight_poise:poise +30 offhand	recipe crafting_shaped×1 [unusualend:end_blob_shield]
+item	unusualend:enderbulb_lens	Enderbulb Lens		mined unusualend:gloopy_urn; loot unusualend:entities/enderbulb, unusualend:entities/small_enderbulb	4: unusualend:healing_lantern_recipe, unusualend:leeching_wand_recipe (+2)
+item	unusualend:enderbulb_spawn_egg	Enderbulb Spawn Egg
+item	unusualend:enderfirefly_bucket	Bucket of Flampyr
+item	unusualend:enderling_scrap	Spectral Scrap		loot minecraft:chests/ancient_end_city, minecraft:end_house_loot, unusualend:chests/flying_ship (+1)	9: unusualend:black_wool_via_scrap, unusualend:dragling_plush_recipe (+7)
+item	unusualend:endermite_eggs	Endermite Eggs
+item	unusualend:endstone_golem_spawn_egg	Endstone Golem Spawn Egg
+item	unusualend:endstone_pillar	End Stone Pillar		recipe crafting_shaped×1, stonecutting×2 [unusualend:endstone_pillar_recipe (+2)]; mined unusualend:endstone_pillar
+item	unusualend:endstone_sprouts	Endstone Sprouts		mined unusualend:endstone_sprouts	2: unusualend:endstone_sprouts_dye, unusualend:sprouts_trade
+item	unusualend:endstone_tiles	End Stone Tiles		recipe crafting_shaped×1, stonecutting×1 [unusualend:end_stone_tiles_craft (+1)]; mined unusualend:endstone_tiles, unusualend:infused_end_stone_tiles	9: unusualend:ancient_podium_recipe, unusualend:building_inhibitor_recipe (+7)
+item	unusualend:endstone_trapper_spawn_egg	Ender Trapper Spawn Egg
+item	unusualend:fading_block	Fading Block		recipe crafting_shaped×1 [unusualend:fading_block_recipe]; mined unusualend:fading_block
+item	unusualend:firefly_bulb	Flampyr Bulb		mined unusualend:firefly_bulb, unusualend:gloopy_urn	2: unusualend:end_rod, unusualend:polished_purpur_tiles_lantern_craft
+item	unusualend:floating_pouch	Floating Pouch	durability 384	recipe crafting_shaped×1 [unusualend:floating_pouch_recipe]
+item	unusualend:flower_pot_cane	block.unusualend.flower_pot_cane
+item	unusualend:flower_pot_chorus_fungus	block.unusualend.flower_pot_chorus_fungus
+item	unusualend:flower_pot_chorus_roots	block.unusualend.flower_pot_chorus_roots
+item	unusualend:flower_pot_crystal_flower	block.unusualend.flower_pot_crystal_flower
+item	unusualend:flower_pot_gloopy_bush	block.unusualend.flower_pot_gloopy_bush
+item	unusualend:flower_pot_gloopy_tendrils	block.unusualend.flower_pot_gloopy_tendrils
+item	unusualend:flower_pot_purpur_grass	block.unusualend.flower_pot_purpur_grass
+item	unusualend:flower_pot_shiny_spirea	block.unusualend.flower_pot_shiny_spirea
+item	unusualend:flower_pot_warped_bush	block.unusualend.flower_pot_warped_bush
+item	unusualend:flowering_gloopy_pile	Flowering Gloopy Pile		mined unusualend:flowering_gloopy_pile
+item	unusualend:flowering_purpur_grass	Flowering Chorus Grass		mined unusualend:flowering_purpur_grass	1: create_shimmer:mixing/shimmer_from_glowing_berries
+item	unusualend:gloopilon_bulb	Gloopilon Bulb
+item	unusualend:gloopilon_seeds	Gloopilon Seeds		recipe crafting_shaped×1 [unusualend:gloopilon_seeds]; mined unusualend:gloopilon_seeds, unusualend:gloopilon_stem (+1); loot unusualend:chests/gloopy_altar, unusualend:chests/wandering_house_barrel	18: alchemistry:dissolver/seeds, ars_nouveau:drygmy_charm (+16)
+item	unusualend:gloopilon_slice	Gloopilon Slice	nutrition 3, saturation 1.8	mined unusualend:gloopilon_bulb, unusualend:gloopy_urn; loot unusualend:chests/gloopy_altar	5: ars_unification:crush/oritech/pulverizer/biobasic, not_enough_glyphs:glyph_feed (+3)
+item	unusualend:gloopilon_stem	Gloopilon Stem
+item	unusualend:gloopslate	Gloopslate		recipe crafting_shaped×1 [unusualend:gloopslate_recipe]; mined unusualend:gloopslate	5: create_dragons_plus:sandpaper_polishing/unusualend/gloopslate, unusualend:bouncy_gloopslate_recipe (+3)
+item	unusualend:gloopslate_bricks	Gloopslate Bricks		recipe crafting_shaped×1 [unusualend:gloopslate_bricks_recipe]; mined unusualend:gloopslate_bricks	2: unusualend:gloopslate_bricks_slab_recipe, unusualend:gloopslate_bricks_stairs_recipe
+item	unusualend:gloopslate_bricks_slab	Gloopslate Brick Slab		recipe crafting_shaped×1 [unusualend:gloopslate_bricks_slab_recipe]; mined unusualend:gloopslate_bricks_slab
+item	unusualend:gloopslate_bricks_stairs	Gloopslate Brick Stairs		recipe crafting_shaped×1 [unusualend:gloopslate_bricks_stairs_recipe]; mined unusualend:gloopslate_bricks_stairs
+item	unusualend:gloopslate_pedestral	Gloopslate Pedestral		mined unusualend:gloopslate_pedestral
+item	unusualend:gloopstone	Gloopstone		recipe crafting_shaped×2 [unusualend:gloopstone_recipe (+1)]; mined unusualend:gloopstone	4: create_dragons_plus:sandpaper_polishing/unusualend/gloopstone, unusualend:bouncy_gloopstone_recipe (+2)
+item	unusualend:gloopstone_brick_slab	Gloopstone Brick Slab		recipe crafting_shaped×1 [unusualend:gloopstone_bricks_slab_recipe]; mined unusualend:gloopstone_brick_slab	1: unusualend:chiseled_gloopstone
+item	unusualend:gloopstone_brick_stairs	Gloopstone Brick Stairs		recipe crafting_shaped×1 [unusualend:gloopstone_bricks_stairs_recipe]; mined unusualend:gloopstone_brick_stairs
+item	unusualend:gloopstone_brick_wall	Gloopstone Brick Wall		recipe crafting_shaped×1 [unusualend:gloopstone_brick_wall_recipe]; mined unusualend:gloopstone_brick_wall
+item	unusualend:gloopstone_bricks	Gloopstone Bricks		recipe crafting_shaped×1 [unusualend:gloopstone_bricks_recipe]; mined unusualend:gloopstone_bricks	4: unusualend:gloopstone_brick_wall_recipe, unusualend:gloopstone_bricks_slab_recipe (+2)
+item	unusualend:gloopstone_lamp	Gloopstone Lamp		recipe crafting_shaped×1 [unusualend:gloopstone_lamp_recipe]; mined unusualend:gloopstone_lamp
+item	unusualend:gloopstone_lantern	Gloopstone Lantern		recipe crafting_shaped×1, create:deploying×1 [unusualend:gloopstone_lantern_recipe (+1)]; mined unusualend:gloopstone_lantern
+item	unusualend:gloopstone_tiles	Gloopstone Tiles		recipe crafting_shaped×1 [unusualend:gloopstone_tiles_recipe]; mined unusualend:gloopstone_tiles
+item	unusualend:gloopy_bush	Gloopy Bush		mined unusualend:gloopy_bush	1: unusualend:bush_dye
+item	unusualend:gloopy_endstone	Gloopy End Stone		mined unusualend:gloopy_endstone
+item	unusualend:gloopy_tendrils	Gloopy Tendrils		mined unusualend:gloopy_tendrils	1: unusualend:tendrils_dye
+item	unusualend:gloopy_urn	Gloopy Urn		mined unusualend:gloopy_urn
+item	unusualend:glub_bucket	Bucket of Glub		loot unusualend:chests/warped_ship
+item	unusualend:glub_spawn_egg	Glub Spawn Egg
+item	unusualend:gneiss	Gneiss		recipe crafting_shaped×1, unusualend:bolok_trading×1 [unusualend:gneiss_trade (+1)]; mined unusualend:gneiss; loot unusualend:chests/warped_ship	5: create_dragons_plus:sandpaper_polishing/unusualend/gneiss, unusualend:gneiss_pile_recipe (+3)
+item	unusualend:gneiss_brick_slab	Gneiss Brick Slab		recipe crafting_shaped×1, stonecutting×1 [unusualend:gneiss_bricks_slab_recipe (+1)]; mined unusualend:gneiss_brick_slab	2: unusualend:chiseled_gneiss, unusualend:gneiss_pillar_via_crafting
+item	unusualend:gneiss_brick_stairs	Gneiss Brick Stairs		recipe crafting_shaped×1, stonecutting×1 [unusualend:gneiss_bricks_stairs_recipe (+1)]; mined unusualend:gneiss_brick_stairs
+item	unusualend:gneiss_brick_wall	Gneiss Brick Wall		recipe crafting_shaped×1, stonecutting×1 [unusualend:gneiss_bricks_wall_recipe (+1)]; mined unusualend:gneiss_brick_wall
+item	unusualend:gneiss_bricks	Gneiss Bricks		recipe crafting_shaped×1, stonecutting×1, unusualend:bolok_trading×1 [unusualend:bricks_gneiss_trade (+2)]; mined unusualend:gneiss_bricks	7: unusualend:chiseled_gneiss_brick_via_stonecutter, unusualend:gneiss_bricks_slab_recipe (+5)
+item	unusualend:gneiss_pile	Gneiss Pile		recipe crafting_shaped×1 [unusualend:gneiss_pile_recipe]; mined unusualend:gneiss_pile
+item	unusualend:gneiss_pillar	Gneiss Pillar		recipe crafting_shaped×1, stonecutting×2, unusualend:bolok_trading×1 [unusualend:gneiss_pillar_trade (+3)]; mined unusualend:gneiss_pillar
+item	unusualend:golem_altar	Golem Altar		mined unusualend:golem_altar
+item	unusualend:golem_orb	Golem Orb			7: unusualend:building_inhibitor_recipe, unusualend:music_disc_endstone_golem (+5)
+item	unusualend:grown_warped_bush	Grown Warped Bush
+item	unusualend:healing_lantern	Healing Lantern		recipe crafting_shaped×1 [unusualend:healing_lantern_recipe]; mined unusualend:healing_lantern
+item	unusualend:infested_end_stone	Infested End Stone
+item	unusualend:infused_end_stone_tiles	Infused End Stone Tiles		recipe crafting_shaped×1, create:deploying×1 [unusualend:infused_end_stone_tiles_recipe (+1)]; mined unusualend:infused_end_stone_tiles
+item	unusualend:infuser_infos	Informations
+item	unusualend:large_citrine_bud	Large Citrine Bud		mined unusualend:large_citrine_bud
+item	unusualend:leeching_wand	Leeching Wand	durability 256	recipe crafting_shaped×1 [unusualend:leeching_wand_recipe]
+item	unusualend:lens_hardglass	Reinforced Glass		recipe crafting_shaped×1 [unusualend:lens_hardglass_recipe]; mined unusualend:lens_hardglass
+item	unusualend:lurker_sludge	Lurker Sludge	nutrition 2, saturation 1.2	loot minecraft:chests/ancient_end_city, minecraft:end_house_loot, minecraft:warped_reef_fishing (+3)	2: unusualend:floating_pouch_recipe, unusualend:shulker_shooter_craft
+item	unusualend:lurker_spine	Spunkler Spine		loot unusualend:chests/warped_ship, unusualend:entities/spunkler	3: unusualend:heavy_arrows, unusualend:warped_chestplate (+1)
+item	unusualend:music_disc_endstone_golem_theme	Music Disc		recipe create:pressing×1, smithing_transform×1 [unusualend:music_disc_endstone_golem (+1)]; loot dungeons_arise:chests/mines_treasure_small, dungeons_arise:chests/mining_system/mining_system_barrels, dungeons_arise:chests/mushroom_mines/mushroom_mines_ores (+3)	6: ars_technica:blank_disc, eternal_starlight:ether_conversion/music_disc (+4)
+item	unusualend:music_disc_flying_ships	Music Disc		recipe crafting_shaped×1 [unusualend:disc_flying_ships]; loot dungeons_arise:chests/mines_treasure_small, dungeons_arise:chests/mining_system/mining_system_barrels, dungeons_arise:chests/mushroom_mines/mushroom_mines_ores (+3)	6: ars_technica:blank_disc, eternal_starlight:ether_conversion/music_disc (+4)
+item	unusualend:music_disc_queen	Music Disc		mined unusualend:gloopy_urn; loot dungeons_arise:chests/mines_treasure_small, dungeons_arise:chests/mining_system/mining_system_barrels, dungeons_arise:chests/mushroom_mines/mushroom_mines_ores (+3)	6: ars_technica:blank_disc, eternal_starlight:ether_conversion/music_disc (+4)
+item	unusualend:pearlescent_axe	Pearlescent Axe	durability 1024, attack_damage +8 mainhand, attack_speed -3 mainhand, entity_interaction_range +0.5 mainhand, block_interaction_range +1.5 mainhand, epicfight:stamina -3 mainhand, epicfight_poise:poise_damage +200 mainhand, epicfight_poise:stance_damage +10 mainhand	recipe smithing_transform×1 [unusualend:pearl_axe]
+item	unusualend:pearlescent_block	Block of Pearlescent Alloy		recipe crafting_shaped×1 [unusualend:pearlescent_alloy_block]; mined unusualend:pearlescent_block	2: unusualend:pearlescent_block_uncraft, unusualend:pearlescent_infuser
+item	unusualend:pearlescent_hoe	Pearlescent Hoe	durability 1024, attack_damage +0 mainhand, attack_speed +0 mainhand, entity_interaction_range +0.5 mainhand, block_interaction_range +1.5 mainhand, epicfight_poise:poise_damage +50 mainhand, epicfight_poise:stance_damage +4 mainhand, entity_interaction_range +0 mainhand	recipe smithing_transform×1 [unusualend:pearl_hoe]
+item	unusualend:pearlescent_infuser	Pearlescent Infuser		recipe crafting_shaped×1 [unusualend:pearlescent_infuser]; mined unusualend:pearlescent_infuser
+item	unusualend:pearlescent_ingot	Pearlescent Ingot		recipe crafting_shaped×1, crafting_shapeless×1 [unusualend:pearlescent_block_uncraft (+1)]; loot unusualend:chests/gloopy_altar	23: advanced_ae:eaelargeappupgrade, advanced_ae:smallappupgrade (+21)
+item	unusualend:pearlescent_pickaxe	Pearlescent Pickaxe	durability 1024, attack_damage +4 mainhand, attack_speed -2.8 mainhand, entity_interaction_range +0.5 mainhand, block_interaction_range +1.5 mainhand, epicfight:stamina -1.5 mainhand, epicfight_poise:poise_damage +150 mainhand, epicfight_poise:stance_damage +8 mainhand	recipe smithing_transform×1 [unusualend:pearl_pickaxe]
+item	unusualend:pearlescent_ring	Pearlescent Ring		recipe crafting_shaped×1 [unusualend:pearlescent_ring_recipe]
+item	unusualend:pearlescent_shovel	Pearlescent Shovel	durability 1024, attack_damage +4.5 mainhand, attack_speed -3 mainhand, entity_interaction_range +0.5 mainhand, block_interaction_range +1.5 mainhand, epicfight:stamina -3 mainhand, epicfight_poise:poise_damage +200 mainhand, epicfight_poise:stance_damage +10 mainhand	recipe smithing_transform×1 [unusualend:pearl_shovel]
+item	unusualend:pearlescent_sword	Pearlescent Sword	durability 1024, attack_damage +6 mainhand, attack_speed -2.4 mainhand, entity_interaction_range +0.5 mainhand, block_interaction_range +1.5 mainhand, epicfight_poise:poise_damage +110 mainhand, epicfight_poise:stance_damage +6 mainhand, entity_interaction_range +0 mainhand	recipe smithing_transform×1 [unusualend:pearl_sword]
+item	unusualend:pearlescent_upgrade_smithing_template	Smithing Template		recipe crafting_shaped×1 [unusualend:pearlescent_upgrade_duplication]; mined unusualend:gloopy_urn; loot minecraft:chests/ancient_end_city, minecraft:end_house_loot, unusualend:chests/end_city_additional_loots (+2)	6: unusualend:pearl_axe, unusualend:pearl_hoe (+4)
+item	unusualend:phantom_arrow	Phantom Arrow		recipe crafting_shaped×1 [unusualend:phantom_arrows]; loot dungeons_arise:chests/abandoned_temple/abandoned_temple_map, dungeons_arise:chests/abandoned_temple/abandoned_temple_top, dungeons_arise:chests/mushroom_house/mushroom_house_treasure (+5)
+item	unusualend:phantom_membrane_block	Phantom Membrane Block		recipe crafting_shaped×1 [unusualend:phantom_membrane_block_craft]; mined unusualend:phantom_membrane_block	1: unusualend:phantom_membrane_block_uncraft
+item	unusualend:polished_citrine	Polished Citrine		recipe crafting_shaped×1 [unusualend:polished_citrine_recipe]; mined unusualend:polished_citrine	3: unusualend:citrine_pillar_recipe, unusualend:citrine_pillar_via_stonecutter (+1)
+item	unusualend:polished_citrine_tiles	Polished Citrine Tiles		recipe crafting_shaped×1 [unusualend:polished_citrine_tiles_recipe]; mined unusualend:polished_citrine_tiles
+item	unusualend:polished_gloopslate	Polished Gloopslate		recipe crafting_shaped×1, create:sandpaper_polishing×1 [create_dragons_plus:sandpaper_polishing/unusualend/gloopslate (+1)]; mined unusualend:polished_gloopslate	4: unusualend:charged_gloopstone_recipe, unusualend:gloopslate_bricks_recipe (+2)
+item	unusualend:polished_gloopslate_slab	Polished Gloopslate Slab		recipe crafting_shaped×1 [unusualend:polished_gloopslate_slab_recipe]; mined unusualend:polished_gloopslate_slab	1: unusualend:chiseled_polished_gloopslate_recipe
+item	unusualend:polished_gloopslate_stairs	Polished Gloopslate Stairs		recipe crafting_shaped×1 [unusualend:polished_gloopslate_stairs_recipe]; mined unusualend:polished_gloopslate_stairs
+item	unusualend:polished_gloopstone	Polished Gloopstone		recipe crafting_shaped×1, create:sandpaper_polishing×1 [create_dragons_plus:sandpaper_polishing/unusualend/gloopstone (+1)]; mined unusualend:polished_gloopstone	7: unusualend:charged_gloopstone_recipe, unusualend:gloopstone_bricks_recipe (+5)
+item	unusualend:polished_gloopstone_slab	Polished Gloopstone Slab		recipe crafting_shaped×1 [unusualend:polished_gloopstone_slabs_recipe]; mined unusualend:polished_gloopstone_slab
+item	unusualend:polished_gloopstone_stairs	Polished Gloopstone Stairs		recipe crafting_shaped×1 [unusualend:polished_gloopstone_stairs_recipe]; mined unusualend:polished_gloopstone_stairs
+item	unusualend:polished_gneiss	Polished Gneiss		recipe crafting_shaped×1, create:sandpaper_polishing×1, stonecutting×1, unusualend:bolok_trading×1 [create_dragons_plus:sandpaper_polishing/unusualend/gneiss (+3)]; mined unusualend:polished_gneiss	8: unusualend:chiseled_gneiss_brick_via_stonecutter_2, unusualend:gneiss_bricks_recipe (+6)
+item	unusualend:polished_gneiss_slab	Polished Gneiss Slab		recipe crafting_shaped×1, stonecutting×1 [unusualend:polished_gneiss_slab_recipe (+1)]; mined unusualend:polished_gneiss_slab
+item	unusualend:polished_gneiss_stairs	Polished Gneiss Stairs		recipe crafting_shaped×1, stonecutting×1 [unusualend:polished_gneiss_stairs_recipe (+1)]; mined unusualend:polished_gneiss_stairs
+item	unusualend:polished_purpur	Polished Raw Purpur		recipe crafting_shaped×1, stonecutting×1 [unusualend:polished_purpur_blocks (+1)]; mined unusualend:polished_purpur	18: unusualend:ancient_encased_purpur_recipe_via_deploy_polished, unusualend:ancient_encased_purpur_recipe_via_polished (+16)
+item	unusualend:polished_purpur_brick_slab	Polished Raw Purpur Brick Slab		recipe crafting_shaped×1, stonecutting×2 [unusualend:polished_purpur_bricks_slab_by_stonecutter (+2)]; mined unusualend:polished_purpur_brick_slab
+item	unusualend:polished_purpur_brick_stairs	Polished Raw Purpur Brick Stairs		recipe crafting_shaped×1, stonecutting×2 [unusualend:polished_purpur_bricks_stairs_by_stonecutter (+2)]; mined unusualend:polished_purpur_brick_stairs
+item	unusualend:polished_purpur_bricks	Polished Raw Purpur Bricks		recipe crafting_shaped×1, stonecutting×1 [unusualend:purpur_blocks (+1)]; mined unusualend:polished_purpur_bricks	8: unusualend:bricks_gneiss_trade, unusualend:polished_purpur_bricks_slab_by_stonecutter_2 (+6)
+item	unusualend:polished_purpur_slab	Polished Raw Purpur Slab		recipe crafting_shaped×1, stonecutting×1 [unusualend:polished_purpur_slabs (+1)]; mined unusualend:polished_purpur_slab
+item	unusualend:polished_purpur_stairs	Polished Raw Purpur Stairs		recipe crafting_shaped×1, stonecutting×1 [unusualend:polished_purpur_stairs_by_stonecutter (+1)]; mined unusualend:polished_purpur_stairs
+item	unusualend:polished_purpur_tiles	Polished Raw Purpur Tiles		recipe crafting_shaped×1, stonecutting×1 [unusualend:polished_purpur_tiles_by_stonecutter (+1)]; mined unusualend:polished_purpur_tiles	7: unusualend:polished_purpur_tiles_by_stonecutter_2, unusualend:polished_purpur_tiles_lantern_craft (+5)
+item	unusualend:polished_purpur_tiles_lantern	Polished Raw Purpur Tiles Lantern		recipe crafting_shaped×1 [unusualend:polished_purpur_tiles_lantern_craft]; mined unusualend:polished_purpur_tiles_lantern
+item	unusualend:polished_purpur_tiles_slab	Polished Raw Purpur Tile Slab		recipe crafting_shaped×1, stonecutting×2 [unusualend:polished_purpur_tiles_slab_by_stonecutter (+2)]; mined unusualend:polished_purpur_tiles_slab	1: unusualend:chiseled_raw_purpur_tiles_craft
+item	unusualend:polished_purpur_tiles_stairs	Polished Raw Purpur Tiles Stairs		recipe crafting_shaped×1, stonecutting×2 [unusualend:polished_purpur_tiles_stairs_by_stonecutter (+2)]; mined unusualend:polished_purpur_tiles_stairs
+item	unusualend:polished_raw_purpur_brick_wall	Polished Raw Purpur Brick Wall		recipe crafting_shaped×1, stonecutting×2 [unusualend:polished_raw_purpur_wall_recipe (+2)]; mined unusualend:polished_raw_purpur_brick_wall
+item	unusualend:polished_warped_stone	Polished Warped Stone		recipe crafting_shaped×1, create:sandpaper_polishing×1, stonecutting×1 [create_dragons_plus:sandpaper_polishing/unusualend/warped_stone (+2)]; mined unusualend:polished_warped_stone	18: unusualend:chiseled_polished_warped_stone_recipe_via_stonecutter, unusualend:citrine_candle_recipe (+16)
+item	unusualend:polished_warped_stone_slab	Polished Warped Stone Slab		recipe crafting_shaped×1, stonecutting×2 [unusualend:polished_warped_stone_slab_recipe (+2)]; mined unusualend:polished_warped_stone_slab	1: unusualend:chiseled_polished_warped_stone_recipe
+item	unusualend:polished_warped_stone_stairs	Polished Warped Stone Stairs		recipe crafting_shaped×1, stonecutting×2 [unusualend:polished_warped_stone_stair_via_stonecutter (+2)]; mined unusualend:polished_warped_stone_stairs
+item	unusualend:prismalite_block	Block of Prismalite		recipe crafting_shaped×1 [unusualend:prismalite_block_recipe]; mined unusualend:prismalite_block	1: unusualend:prismalite_block_uncraft
+item	unusualend:prismalite_gem	Prismalite Gem		recipe crafting_shaped×2 [unusualend:prismalite_block_uncraft (+1)]; mined unusualend:gloopy_urn; loot unusualend:chests/gloopy_altar	10: hephaestus:smeltery/casting/casts/gem_cast, unusualend:ancient_podium_recipe (+8)
+item	unusualend:prismalite_shard	Prismalite Shard		recipe blasting×2, crafting_shaped×1, smelting×2 [unusualend:prismalite_gem_uncraft_recipe (+4)]; mined unusualend:gloopy_urn, unusualend:prismalitic_gloopslate; loot unusualend:chests/end_city_additional_loots, unusualend:chests/flying_ship, unusualend:chests/gloopy_altar	7: eternal_starlight:chain_of_souls, hephaestus:smeltery/casting/casts/nugget_cast (+5)
+item	unusualend:prismalitic_gloopslate	Prismalitic Gloopslate			2: unusualend:prismalite_gem_via_blast, unusualend:prismalite_gem_via_smelt
+item	unusualend:prismatic_gum	Prismatic Gum	nutrition 1, saturation 0.6	recipe crafting_shapeless×1 [unusualend:prismy_gum_recipe]
+item	unusualend:prismatic_mirror	Prismatic Mirror	durability 32	recipe crafting_shaped×1 [unusualend:prismatic_mirror_recipe]
+item	unusualend:prismatic_pearl	Prismatic Pearl
+item	unusualend:prismatic_pearl_display	Pearlescent Pearl Block
+item	unusualend:purpur_embedded_end_stone	Purpur Embedded End Stone		recipe crafting_shapeless×1, create:deploying×1 [unusualend:purpur_embedded_end_stone_recipe (+1)]; mined unusualend:purpur_embedded_end_stone
+item	unusualend:purpur_grass	Chorus Grass		mined unusualend:purpur_grass	1: unusualend:chorus_grass_dye
+item	unusualend:purpur_tank	Purpur Tank		recipe crafting_shaped×1 [unusualend:purpur_tank_recipe]; mined unusualend:purpur_tank
+item	unusualend:raw_bluk	Raw Bluk	nutrition 4, saturation 3.2	loot minecraft:warped_reef_fishing, unusualend:chests/warped_ship	5: ars_unification:crush/oritech/pulverizer/biobasic, not_enough_glyphs:glyph_feed (+3)
+item	unusualend:raw_purpur_block	Raw Purpur		recipe crafting_shaped×1 [unusualend:raw_purpur]; mined unusualend:raw_purpur_block; loot minecraft:chests/ancient_end_city, unusualend:chests/wandering_house	12: unusualend:gloopslate_recipe, unusualend:gloopstone_recipe (+10)
+item	unusualend:raw_purpur_block_slab	Raw Purpur Slab		recipe crafting_shaped×1, stonecutting×1 [unusualend:raw_purpur_slab_by_stonecutter (+1)]; mined unusualend:raw_purpur_block_slab
+item	unusualend:raw_purpur_block_stairs	Raw Purpur Stairs		recipe crafting_shaped×1, stonecutting×1 [unusualend:raw_purpur_stairs_by_stonecutter (+1)]; mined unusualend:raw_purpur_block_stairs
+item	unusualend:raw_purpur_wall	Raw Purpur Wall		recipe crafting_shaped×1, stonecutting×1 [unusualend:raw_purpur_wall_recipe (+1)]; mined unusualend:raw_purpur_wall
+item	unusualend:rooted_raw_purpur	Rooted Raw Purpur		recipe crafting_shaped×1 [unusualend:rooted_purpur]; mined unusualend:rooted_raw_purpur
+item	unusualend:scale_horse_armor	Scale Horse Armor	armor +11 body, armor_toughness +0 body, neoforge:swim_speed +200% body, step_height +1 body	recipe crafting_shaped×1, unusualend:bolok_trading×1 [unusualend:scale_armor_trade (+1)]
+item	unusualend:shiny_charge	Shiny Charge		recipe crafting_shaped×1 [unusualend:shiny_charge_recipe]; mined unusualend:gloopy_urn; loot unusualend:chests/gloopy_altar
+item	unusualend:shiny_crystal	Shiny Crystal		recipe blasting×2, crafting_shaped×1, smelting×1 [unusualend:melt_crystal_flower (+3)]; mined unusualend:crystal_flower, unusualend:gloopy_urn (+1); loot unusualend:chests/gloopy_altar, unusualend:chests/wandering_house, unusualend:entities/enderbulb	31: hephaestus:smeltery/casting/casts/gem_cast, unusualend:citrine_totem_recipe (+29)
+item	unusualend:shiny_crystal_block	Block of Shiny Crystal		recipe crafting_shaped×1 [unusualend:shiny_crystal_block_recipe]; mined unusualend:gloopy_urn, unusualend:shiny_crystal_block	4: unusualend:citrine_totem_recipe, unusualend:end_crystal (+2)
+item	unusualend:shiny_crystal_bricks	Shiny Crystal Bricks		recipe crafting_shaped×1, stonecutting×1 [unusualend:shiny_bricks (+1)]; mined unusualend:shiny_crystal_bricks
+item	unusualend:shiny_crystal_tile_stairs	Shiny Crystal Tile Stairs		recipe crafting_shaped×1, stonecutting×1 [unusualend:shiny_crystal_tile_stairs_recipe (+1)]; mined unusualend:shiny_crystal_tile_stairs
+item	unusualend:shiny_crystal_tiles	Shiny Crystal Tiles		recipe crafting_shaped×1 [unusualend:shiny_tiles]; mined unusualend:shiny_crystal_tiles	6: unusualend:shiny_bricks, unusualend:shiny_bricks_via_cutter (+4)
+item	unusualend:shiny_crystal_tiles_slab	Shiny Crystal Tile Slab		recipe crafting_shaped×1, stonecutting×1 [unusualend:shiny_crystal_tiles_slab_recipe (+1)]; mined unusualend:shiny_crystal_tiles_slab
+item	unusualend:shiny_gloopstone	Shiny Gloopstone		mined unusualend:shiny_gloopstone	2: unusualend:shiny_crystal_via_blast, unusualend:shiny_crystal_via_smelt
+item	unusualend:shiny_gum	Shiny Gum	nutrition 1, saturation 0.6	recipe crafting_shapeless×1 [unusualend:shiny_gum_recipe]; mined unusualend:gloopy_urn; loot unusualend:chests/gloopy_altar
+item	unusualend:shiny_spirea	Shiny Spirea		mined unusualend:gloopy_urn, unusualend:shiny_spirea	2: create_shimmer:mixing/shimmer_from_glowing_berries, unusualend:flute_tapion
+item	unusualend:shulker_orb	Shulker Orb		recipe crafting_shaped×1 [unusualend:shulker_orb_recipe]
+item	unusualend:shulker_shooter	Shulker Shooter		recipe crafting_shaped×1 [unusualend:shulker_shooter_craft]; mined unusualend:shulker_shooter
+item	unusualend:small_enderbulb_spawn_egg	Small Enderbulb Spawn Egg
+item	unusualend:small_warped_algae	Small Warped Algae		mined unusualend:small_warped_algae
+item	unusualend:small_warped_squash	Small Warped Squash		recipe crafting_shaped×1, unusualend:bolok_trading×1 [unusualend:small_squash_recipe (+1)]; mined unusualend:small_warped_squash; loot minecraft:warped_reef_fishing
+item	unusualend:spectral_block	Spectral Block		recipe crafting_shaped×1 [unusualend:phantom_block]; mined unusualend:spectral_block
+item	unusualend:spectral_cloth	Spectral Cloth		recipe crafting_shaped×1 [unusualend:scrape_cloth_recipe]
+item	unusualend:spectral_leggings	Spectral Leggings	armor +5 legs, armor_toughness +0 legs, epicfight:stamina -1.5 legs, epicfight_poise:poise +20 legs	recipe crafting_shaped×1 [unusualend:spectral_leggings]
+item	unusualend:spirit_grim_helmet	Spirit Mask	armor +2 head, armor_toughness +0 head, epicfight_poise:poise +8 head
+item	unusualend:spirit_malice_helmet	Spirit Mask	armor +2 head, armor_toughness +0 head, epicfight_poise:poise +8 head
+item	unusualend:spirit_mania_helmet	Spirit Mask	armor +2 head, armor_toughness +0 head, epicfight_poise:poise +8 head
+item	unusualend:spirit_smile_helmet	Spirit Mask	armor +2 head, armor_toughness +0 head, epicfight_poise:poise +8 head
+item	unusualend:spirit_twist_helmet	Spirit Mask	armor +2 head, armor_toughness +0 head, epicfight_poise:poise +8 head
+item	unusualend:spirit_vice_helmet	Spirit Mask	armor +2 head, armor_toughness +0 head, epicfight_poise:poise +8 head
+item	unusualend:spunkler_spawn_egg	Spunkler Spawn Egg
+item	unusualend:squash_o_lantern	Squash O' Lantern		recipe crafting_shaped×1 [unusualend:squash_lantern_recipe]; mined unusualend:squash_o_lantern
+item	unusualend:stabilised_void	Stabilised Void		loot unusualend:entities/enderblob_queen
+item	unusualend:stripped_chorus_cane_block	Block of Stripped Chorus Cane		recipe create:cutting×2 [create:cutting/runtime_generated/compat/unusualend/chorus_cane_block_to_stripped_chorus_cane_block (+1)]; mined unusualend:stripped_chorus_cane_block	10: alloyed:item_application/bronze_casing_from_log, alloyed:item_application/steel_casing_from_log (+8)
+item	unusualend:stripped_chorus_nest_planks	Stripped Chorus Cane Planks		recipe crafting_shaped×1, create:cutting×2 [unusualend:chorus_cane_planks_via_stripped (+2)]; mined unusualend:stripped_chorus_nest_planks	2: unusualend:strippedchorusnestslabrecipe, unusualend:strippedchorusneststairsrecipe
+item	unusualend:stripped_chorus_nest_slab	Stripped Chorus Cane Slab		recipe crafting_shaped×1, create:cutting×1 [unusualend:stripped_chorus_slab_compa (+1)]; mined unusualend:stripped_chorus_nest_slab
+item	unusualend:stripped_chorus_nest_stairs	Stripped Chorus Cane Stairs		recipe crafting_shaped×1, create:cutting×1 [unusualend:stripped_chorus_stairs_compa (+1)]; mined unusualend:stripped_chorus_nest_stairs
+item	unusualend:teleportation_anchor	Teleportation Anchor		recipe crafting_shaped×1 [unusualend:teleportation_anchor]; mined unusualend:teleportation_anchor
+item	unusualend:undead_enderling_spawn_egg	Undead Enderling Spawn Egg
+item	unusualend:void_explosive	Void Explosive		mined unusualend:void_explosive
+item	unusualend:void_mirror	Void Mirror	durability 500
+item	unusualend:void_particles_block	Void Particles Block
+item	unusualend:void_rune	Void Rune
+item	unusualend:void_totem	Totem of the Void		mined unusualend:gloopy_urn; loot minecraft:chests/ancient_end_city, unusualend:chests/end_city_additional_loots, unusualend:chests/wandering_house (+1)
+item	unusualend:wandering_pearl	Wandering Pearl		recipe crafting_shaped×1 [unusualend:wandering_pearl_recipe]; mined unusualend:gloopy_urn; loot minecraft:chests/ancient_end_city, minecraft:end_house_loot, unusualend:chests/end_city_additional_loots (+1)	158: ae2:misc/fluixpearl, ae2:transform/entangled_singularity_from_pearl (+156)
+item	unusualend:wandering_stew	Wandering Stew	nutrition 5, saturation 6		2: ars_unification:crush/oritech/pulverizer/biobasic, not_enough_glyphs:glyph_feed
+item	unusualend:warped_algae	Warped Algae		mined unusualend:warped_algae
+item	unusualend:warped_anchor	Warped Anchor	durability 1561, attack_damage +15 mainhand, attack_speed -3.3 mainhand, entity_interaction_range -0.5 mainhand, epicfight:stamina -4.5 mainhand, epicfight_poise:poise_damage +300 mainhand, epicfight_poise:stance_damage +15 mainhand, entity_interaction_range +0 mainhand	loot unusualend:chests/warped_ship
+item	unusualend:warped_balloon	Warped Balloon		recipe crafting_shaped×1 [unusualend:large_bubble_recipe]
+item	unusualend:warped_berries	Warped Berries	nutrition 3, saturation 1.8	recipe unusualend:bolok_trading×1 [unusualend:berry_trade]; loot minecraft:warped_reef_fishing, unusualend:chests/wandering_house_barrel, unusualend:chests/warped_ship	7: ars_unification:crush/oritech/pulverizer/biobasic, not_enough_glyphs:glyph_feed (+5)
+item	unusualend:warped_boots	Warped Boots	armor +2 feet, armor_toughness +0 feet, knockback_resistance +0.3 feet, neoforge:swim_speed +50% feet, epicfight_poise:poise +8 feet	recipe crafting_shaped×1, unusualend:bolok_trading×1 [unusualend:boots_trade (+1)]
+item	unusualend:warped_bubble	Warped Bubble		recipe crafting_shapeless×1, unusualend:bolok_trading×1 [unusualend:bubble_trade (+1)]; mined unusualend:warped_bubble	1: unusualend:large_bubble_recipe
+item	unusualend:warped_bush	Warped Bush		recipe crafting_shaped×1 [unusualend:warped_bush_recipe]; mined unusualend:grown_warped_bush, unusualend:warped_bush
+item	unusualend:warped_chest	Warped Chest
+item	unusualend:warped_chestplate	Warped Chestplate	armor +8 chest, armor_toughness +0 chest, knockback_resistance +0.3 chest, movement_speed -5% chest, epicfight:stamina -2.25 chest, epicfight_poise:poise +32 chest	recipe crafting_shaped×1 [unusualend:warped_chestplate]
+item	unusualend:warped_end_stone	Warped End Stone		recipe crafting_shaped×1, create:deploying×1, unusualend:bolok_trading×1 [unusualend:endstone_trade (+2)]; mined unusualend:warped_end_stone	2: unusualend:unwarp_endstone, unusualend:warped_stone_trade
+item	unusualend:warped_infusion	Warped Infusion	nutrition 0, saturation 0	loot unusualend:chests/warped_ship
+item	unusualend:warped_lamp	Warped Lamp		recipe crafting_shaped×1 [unusualend:warped_lamp_recipe]; mined unusualend:warped_lamp
+item	unusualend:warped_lantern	Warped Lantern		recipe crafting_shaped×1 [unusualend:warped_lantern_recipe]; mined unusualend:warped_lantern
+item	unusualend:warped_moss	Warped Moss		recipe crafting_shaped×2, unusualend:bolok_trading×1 [unusualend:moss_trade (+2)]; mined unusualend:warped_moss; loot minecraft:warped_reef_fishing, unusualend:chests/warped_ship, unusualend:entities/bolok	6: unusualend:scale_horse_armor_recipe, unusualend:warp_endstone_deploy (+4)
+item	unusualend:warped_potion	Warped Potion	nutrition 0, saturation 0	loot unusualend:chests/warped_ship
+item	unusualend:warped_spear	Warped Spear	durability 1024, attack_damage +9 mainhand, attack_speed -3.4 mainhand, entity_interaction_range +2 mainhand, epicfight:stamina -4.5 mainhand, epicfight_poise:poise_damage +300 mainhand, epicfight_poise:stance_damage +15 mainhand, entity_interaction_range +0 mainhand	recipe crafting_shaped×1 [unusualend:warped_spear_recipe]
+item	unusualend:warped_spores	Warped Spores		recipe unusualend:bolok_trading×2 [unusualend:eating_warped_fungus_trade (+1)]; loot minecraft:warped_reef_fishing, unusualend:chests/warped_ship	6: unusualend:flute_aria, unusualend:small_squash_recipe (+4)
+item	unusualend:warped_sprouts	block.unusualend.warped_sprouts		recipe unusualend:bolok_trading×1 [unusualend:sprouts_trade]; mined unusualend:warped_sprouts
+item	unusualend:warped_squash	Warped Squash		recipe crafting_shaped×1, create:haunting×1 [unusualend:warped_squash_block (+1)]; mined unusualend:warped_squash
+item	unusualend:warped_squash_wedge	Warped Squash Wedge	nutrition 4, saturation 3.2	recipe unusualend:bolok_trading×1 [unusualend:squash_slice_trade]; mined unusualend:warped_squash; loot minecraft:warped_reef_fishing, unusualend:chests/warped_ship	4: ars_unification:crush/oritech/pulverizer/biobasic, not_enough_glyphs:glyph_feed (+2)
+item	unusualend:warped_stew	Warped Stew	nutrition 11, saturation 30.8	recipe crafting_shapeless×1 [unusualend:warped_stew_recipe]; loot unusualend:chests/wandering_house, unusualend:chests/warped_ship	2: ars_unification:crush/oritech/pulverizer/biobasic, not_enough_glyphs:glyph_feed
+item	unusualend:warped_stone	Warped Stone		recipe crafting_shaped×1, unusualend:bolok_trading×1 [unusualend:warped_stone_recipe (+1)]; mined unusualend:warped_stone	14: create_dragons_plus:sandpaper_polishing/unusualend/warped_stone, unusualend:chiseled_polished_warped_stone_via_stonecutter (+12)
+item	unusualend:warped_stone_brick_wall	Warped Stone Brick Wall		recipe crafting_shaped×1, stonecutting×1 [unusualend:warped_stone_brick_wall_recipe (+1)]; mined unusualend:warped_stone_brick_wall
+item	unusualend:warped_stone_bricks	Warped Stone Bricks		recipe crafting_shaped×1, stonecutting×2, unusualend:bolok_trading×1 [unusualend:warped_bricks_trade (+3)]; mined unusualend:warped_stone_bricks	10: unusualend:warped_stone_brick_slab_recipe, unusualend:warped_stone_brick_slab_via_stonecutter (+8)
+item	unusualend:warped_stone_bricks_slab	Warped Stone Brick Slab		recipe crafting_shaped×1, stonecutting×3 [unusualend:warped_stone_brick_slab_recipe (+3)]; mined unusualend:warped_stone_bricks_slab	1: unusualend:warped_stone_pillar_recipe
+item	unusualend:warped_stone_bricks_stairs	Warped Stone Brick Stairs		recipe crafting_shaped×1, stonecutting×3 [unusualend:warped_stone_brick_stairs_recipe (+3)]; mined unusualend:warped_stone_bricks_stairs
+item	unusualend:warped_stone_embedded_citrine	Warped Stone Embedded Citrine		recipe crafting_shapeless×1, create:deploying×1 [unusualend:warped_embedded_citrine_from_deploying (+1)]; mined unusualend:warped_stone_embedded_citrine
+item	unusualend:warped_stone_pillar	Warped Stone Pillar		recipe crafting_shaped×1, stonecutting×2 [unusualend:warped_stone_pillar_recipe (+2)]; mined unusualend:warped_stone_pillar
+item	unusualend:warped_stone_tiles	Warped Stone Tiles		recipe crafting_shaped×1, stonecutting×3, unusualend:bolok_trading×1 [unusualend:warped_stone_tiles_recipe (+4)]; mined unusualend:warped_stone_tiles	3: unusualend:warped_stone_tiles_slab_recipe, unusualend:warped_stone_tiles_stairs_recipe (+1)
+item	unusualend:warped_stone_tiles_slab	Warped Stone Tile Slab		recipe crafting_shaped×1, stonecutting×3 [unusualend:warped_stone_tiles_slab_recipe (+3)]; mined unusualend:warped_stone_tiles_slab
+item	unusualend:warped_stone_tiles_stairs	Warped Stone Tile Stairs		recipe crafting_shaped×1, stonecutting×3 [unusualend:warped_stone_tiles_stairs_recipe (+3)]; mined unusualend:warped_stone_tiles_stairs
+item	unusualend:warping_waystone	Warping Waystone		recipe crafting_shaped×1 [unusualend:warping_waystone_recipe]; mined unusualend:warping_waystone
+item	unusualend:weak_end_stone_bricks	Weak End Stone Bricks		recipe create:crushing×1, smelting×1 [unusualend:break_endstone_bricks (+1)]; mined minecraft:weak_end_stone_bricks, unusualend:weak_end_stone_bricks	2: unusualend:ancient_podium_recipe, unusualend:shulker_shooter_craft
+item	unusualend:withering_orb	Withering Orb		recipe crafting_shaped×1 [unusualend:withered_orb_recipe]
+structure	unusualend:ancient_end_tower		minecraft:jigsaw, surface_structures	unusualend:ancient_end_tower spacing 68/66; 1 biomes: minecraft:end_highlands
+structure	unusualend:chorus_cane		minecraft:jigsaw, surface_structures	unusualend:chorus_cane spacing 14/10; 1 biomes: minecraft:end_highlands
+structure	unusualend:end_house		minecraft:jigsaw, surface_structures	unusualend:end_house spacing 60/58; 1 biomes: minecraft:end_highlands
+structure	unusualend:firefly_nest		minecraft:jigsaw, surface_structures	unusualend:firefly_nest spacing 30/10; 1 biomes: minecraft:end_highlands
+structure	unusualend:flying_end_ship		minecraft:jigsaw, surface_structures	unusualend:flying_end_ship spacing 80/70; 1 biomes: minecraft:small_end_islands
+structure	unusualend:gloopy_nest		unusualend:void_limited_jigsaw, surface_structures	unusualend:gloopy_nest spacing 8/6; 1 biomes: unusualend:gloopstone_lands
+structure	unusualend:small_gloopy_ruins		unusualend:void_limited_jigsaw, surface_structures	unusualend:small_gloopy_ruins spacing 6/4; 1 biomes: unusualend:gloopstone_lands
+structure	unusualend:wanderer_island		minecraft:jigsaw, surface_structures	unusualend:wanderer_island spacing 80/70; 1 biomes: minecraft:small_end_islands
+structure	unusualend:warped_flying_end_ship		minecraft:jigsaw, surface_structures	unusualend:warped_flying_end_ship spacing 22/20; 1 biomes: unusualend:warped_reef
+structure	unusualend:warped_station		minecraft:jigsaw, fluid_springs	unusualend:warped_station spacing 14/8; 1 biomes: unusualend:warped_reef

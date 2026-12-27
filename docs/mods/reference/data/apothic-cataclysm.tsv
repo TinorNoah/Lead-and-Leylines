@@ -1,0 +1,4 @@
+kind	id	name	stats	obtain	used_in
+item	mob_weapon_api:laser_gatling	item.mob_weapon_api.laser_gatling
+item	mob_weapon_api:lifedrain_wand	item.mob_weapon_api.lifedrain_wand
+item	mob_weapon_api:twilight_wand	item.mob_weapon_api.twilight_wand

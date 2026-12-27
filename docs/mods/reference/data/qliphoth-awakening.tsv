@@ -1,0 +1,105 @@
+kind	id	name	stats	obtain	used_in
+effect	fdbosses:chesed_darken	effect.fdbosses.chesed_darken
+effect	fdbosses:chesed_energized	Energized
+effect	fdbosses:chesed_gaze	Chesed Gaze
+effect	fdbosses:coward	Mark of a Coward
+effect	fdbosses:knight	Mark of a Knight
+effect	fdbosses:shocked	Shocked
+effect	fdbosses:sinner	Sinner
+entity	fdbosses:chesed	Chesed	creature, health 10		loot fdbosses:entities/chesed
+entity	fdbosses:chesed_boss_spawner	Chesed Boss Spawner	misc	placed in fdbosses:chesed_arena_part_1
+entity	fdbosses:chesed_crystal	Condensed Lightning	misc, health 20
+entity	fdbosses:chesed_electric_sphere	entity.fdbosses.chesed_electric_sphere	misc, health 20
+entity	fdbosses:chesed_monolith	Chesed Monolith	creature, health 50
+entity	fdbosses:chesed_ray_reflector	Lightning Ray Reflector	misc	placed in fdbosses:chesed_arena_part_1, fdbosses:chesed_arena_part_3
+entity	fdbosses:chesed_vertical_ray_attack	entity.fdbosses.chesed_vertical_ray_attack	misc, health 20
+entity	fdbosses:fire_malkuth_warrior	Malkuth Warrior	monster, health 60	placed in fdbosses:malkuth_arena/malkuth_arena_part_11, fdbosses:malkuth_arena/malkuth_arena_part_13, fdbosses:malkuth_arena/malkuth_arena_part_21 (+3)	loot fdbosses:entities/fire_malkuth_warrior
+entity	fdbosses:geburah	Geburah	misc, health 20		loot fdbosses:entities/geburah
+entity	fdbosses:geburah_bell	entity.fdbosses.geburah_bell	creature, health 2
+entity	fdbosses:geburah_boss_spawner	Geburah Boss Spawner	misc	placed in fdbosses:geburah_arena/geburah_arena_part_1
+entity	fdbosses:ice_malkuth_warrior	Malkuth Warrior	monster, health 60	placed in fdbosses:malkuth_arena/malkuth_arena_part_1, fdbosses:malkuth_arena/malkuth_arena_part_2, fdbosses:malkuth_arena/malkuth_arena_part_3 (+1)	loot fdbosses:entities/ice_malkuth_warrior
+entity	fdbosses:judgement_bird	Judgement Bird	creature, health 20
+entity	fdbosses:malkuth	Malkuth	creature, health 20	placed in fdbosses:malkuth_arena/malkuth_arena_part_33	loot fdbosses:entities/malkuth
+entity	fdbosses:malkuth_boss_spawner	Malkuth Boss Spawner	misc	placed in fdbosses:malkuth_arena/malkuth_arena_part_1
+entity	fdbosses:malkuth_cannon	Malkuth Cannon	misc, health 20	placed in fdbosses:malkuth_arena/malkuth_arena_part_3, fdbosses:malkuth_arena/malkuth_arena_part_4
+entity	fdbosses:malkuth_chain	entity.fdbosses.malkuth_chain	misc, health 20
+entity	fdbosses:netzach	entity.fdbosses.netzach	misc, health 20
+entity-other	fdbosses:backtrack_entity	entity.fdbosses.backtrack_entity	misc
+entity-other	fdbosses:block_projectile	entity.fdbosses.block_projectile	misc
+entity-other	fdbosses:chesed_falling_block	entity.fdbosses.chesed_falling_block	misc
+entity-other	fdbosses:chesed_fire_trail	entity.fdbosses.chesed_fire_trail	misc
+entity-other	fdbosses:chesed_kinetic_field	entity.fdbosses.chesed_kinetic_field	misc
+entity-other	fdbosses:chesed_mini_ray	entity.fdbosses.chesed_mini_ray	misc
+entity-other	fdbosses:chesed_one_shot_vertical_ray_attack	entity.fdbosses.chesed_one_shot_vertical_ray_attack	misc
+entity-other	fdbosses:divine_gear	entity.fdbosses.divine_gear	misc
+entity-other	fdbosses:earth_shatter	entity.fdbosses.earth_shatter	misc
+entity-other	fdbosses:eye_of_chesed	entity.fdbosses.eye_of_chesed	misc
+entity-other	fdbosses:eye_of_geburah	entity.fdbosses.eye_of_geburah	misc
+entity-other	fdbosses:eye_of_malkuth	entity.fdbosses.eye_of_malkuth	misc
+entity-other	fdbosses:flying_block	entity.fdbosses.flying_block	misc
+entity-other	fdbosses:flying_sword	entity.fdbosses.flying_sword	misc
+entity-other	fdbosses:geburah_casting_circle_chain_trap	entity.fdbosses.geburah_casting_circle_chain_trap	misc
+entity-other	fdbosses:geburah_casting_circle_judgement_bird	entity.fdbosses.geburah_casting_circle_judgement_bird	misc
+entity-other	fdbosses:geburah_casting_circle_ray	entity.fdbosses.geburah_casting_circle_ray	misc
+entity-other	fdbosses:geburah_casting_circle_sin_crystal	entity.fdbosses.geburah_casting_circle_sin_crystal	misc
+entity-other	fdbosses:geburah_chain_trap	entity.fdbosses.geburah_chain_trap	misc
+entity-other	fdbosses:geburah_chain_trap_summon_projectile	entity.fdbosses.geburah_chain_trap_summon_projectile	misc
+entity-other	fdbosses:geburah_earthquake	entity.fdbosses.geburah_earthquake	misc
+entity-other	fdbosses:geburah_judgement_ball	entity.fdbosses.geburah_judgement_ball	misc
+entity-other	fdbosses:geburah_opening_floor	entity.fdbosses.geburah_opening_floor	misc
+entity-other	fdbosses:geburah_sin_crystal	entity.fdbosses.geburah_sin_crystal	misc
+entity-other	fdbosses:justice_hammer	entity.fdbosses.justice_hammer	misc
+entity-other	fdbosses:malkuth_boulder	entity.fdbosses.malkuth_boulder	misc
+entity-other	fdbosses:malkuth_cannon_projectile	entity.fdbosses.malkuth_cannon_projectile	misc
+entity-other	fdbosses:malkuth_crush	entity.fdbosses.malkuth_crush	misc
+entity-other	fdbosses:malkuth_earthquake	entity.fdbosses.malkuth_earthquake	misc
+entity-other	fdbosses:malkuth_fireball	entity.fdbosses.malkuth_fireball	misc
+entity-other	fdbosses:malkuth_fist_chain	entity.fdbosses.malkuth_fist_chain	misc
+entity-other	fdbosses:malkuth_floor	entity.fdbosses.malkuth_floor	misc
+entity-other	fdbosses:malkuth_giant_sword_slash	entity.fdbosses.malkuth_giant_sword_slash	misc
+entity-other	fdbosses:malkuth_platform	entity.fdbosses.malkuth_platform	misc
+entity-other	fdbosses:malkuth_player_fireball	entity.fdbosses.malkuth_player_fireball	misc
+entity-other	fdbosses:malkuth_repair_crystal	entity.fdbosses.malkuth_repair_crystal	misc
+entity-other	fdbosses:malkuth_repair_entity	entity.fdbosses.malkuth_repair_entity	misc
+entity-other	fdbosses:malkuth_slash	entity.fdbosses.malkuth_slash	misc
+entity-other	fdbosses:netzach_aerial_gear	entity.fdbosses.netzach_aerial_gear	misc
+entity-other	fdbosses:netzach_clock_pendulum	entity.fdbosses.netzach_clock_pendulum	misc
+entity-other	fdbosses:netzach_gear_crush	entity.fdbosses.netzach_gear_crush	misc
+entity-other	fdbosses:netzach_rolling_gear	entity.fdbosses.netzach_rolling_gear	misc
+entity-other	fdbosses:radial_earthquake	entity.fdbosses.radial_earthquake	misc
+entity-other	fdbosses:sector_attack	entity.fdbosses.sector_attack	misc
+item	fdbosses:chesed_trophy	Chesed Trophy		mined fdbosses:chesed_trophy; loot fdbosses:entities/chesed
+item	fdbosses:chiseled_justicestone_bricks	Chiseled Justicestone Bricks		recipe crafting_shaped×1 [fdbosses:chiseled_justicestone_bricks]; mined fdbosses:chiseled_justicestone_bricks
+item	fdbosses:debug	item.fdbosses.debug
+item	fdbosses:divine_gear	Divine Gear		loot fdbosses:entities/geburah
+item	fdbosses:eye_of_chesed	Eye Of Chesed		recipe crafting_shaped×1 [fdbosses:eye_of_chesed]	7: theoreticalsciences:concept_compression/cognitive_singularity, theoreticalsciences:concept_compression/omnium_ingot (+5)
+item	fdbosses:eye_of_geburah	Eye Of Geburah		recipe crafting_shaped×1 [fdbosses:eye_of_geburah]
+item	fdbosses:eye_of_malkuth	Eye Of Malkuth		recipe crafting_shaped×1 [fdbosses:eye_of_malkuth]
+item	fdbosses:fire_and_ice_core	Fire and Ice Core		loot fdbosses:entities/malkuth	9: lead_leylines:cross_titan_insigna, lead_leylines:keystone_4_chromatic (+7)
+item	fdbosses:geburah_explosive_crystal	Crystal Of Sin	durability 450
+item	fdbosses:geburah_respite_point	Respite Point
+item	fdbosses:geburah_trophy	Geburah Trophy		mined fdbosses:geburah_trophy; loot fdbosses:entities/geburah
+item	fdbosses:justice_core	Justice Core		loot fdbosses:entities/geburah	4: lead_leylines:keystone_4_chromatic, theoreticalsciences:concept_compression/cognitive_singularity (+2)
+item	fdbosses:justicestone_beam	Justicestone Beam		recipe crafting_shaped×1 [fdbosses:justicestone_beam]; mined fdbosses:justicestone_beam
+item	fdbosses:justicestone_bricks	Justicestone Bricks		recipe crafting_shaped×1 [fdbosses:justicestone_bricks]; mined fdbosses:justicestone_bricks	6: fdbosses:chiseled_justicestone_bricks, fdbosses:justicestone_beam (+4)
+item	fdbosses:justicestone_bricks_slab	Justicestone Bricks Slab		recipe crafting_shaped×1 [fdbosses:justicestone_bricks_slab]; mined fdbosses:justicestone_bricks_slab
+item	fdbosses:justicestone_column	Justicestone Column		recipe crafting_shaped×1 [fdbosses:justicestone_column]; mined fdbosses:justicestone_column	1: fdbosses:justicestone_column_wall
+item	fdbosses:justicestone_column_wall	Justicestone Column Wall		recipe crafting_shaped×1 [fdbosses:justicestone_column_wall]; mined fdbosses:justicestone_column_wall
+item	fdbosses:justicestone_stairs	Justicestone Stairs		recipe crafting_shaped×1 [fdbosses:justicestone_stairs]; mined fdbosses:justicestone_stairs	1: create_dragons_plus:sandpaper_polishing/fdbosses/justicestone_stairs
+item	fdbosses:justicestone_wall	Justicestone Wall		recipe crafting_shaped×1 [fdbosses:justicestone_wall]; mined fdbosses:justicestone_wall
+item	fdbosses:lightning_core	Lightning Core		loot fdbosses:entities/chesed	1: lead_leylines:fracture_seal_calamity
+item	fdbosses:malkuth_cannon_repair_material_fire	item.fdbosses.malkuth_cannon_repair_material_fire
+item	fdbosses:malkuth_cannon_repair_material_ice	item.fdbosses.malkuth_cannon_repair_material_ice
+item	fdbosses:malkuth_fire_warrior_spawn_egg	Malkuth Warrior Spawn Egg (Fire)
+item	fdbosses:malkuth_fist	Emberfrost Gauntlet		loot fdbosses:entities/malkuth
+item	fdbosses:malkuth_ice_warrior_spawn_egg	Malkuth Warrior Spawn Egg (Ice)
+item	fdbosses:malkuth_trophy	Malkuth Trophy		mined fdbosses:malkuth_trophy; loot fdbosses:entities/malkuth
+item	fdbosses:no_entity_spawn_block	block.fdbosses.no_entity_spawn_block
+item	fdbosses:phase_sphere	Phase Sphere		loot fdbosses:entities/chesed
+item	fdbosses:polished_justicestone	Polished Justicestone		mined fdbosses:polished_justicestone; loot fdbosses:entities/geburah	3: fdbosses:justicestone_bricks, fdbosses:polished_justicestone_slab (+1)
+item	fdbosses:polished_justicestone_slab	Polished Justicestone Slab		recipe crafting_shaped×1 [fdbosses:polished_justicestone_slab]; mined fdbosses:polished_justicestone_slab
+item	fdbosses:polished_justicestone_stairs	Polished Justicestone Stairs		recipe crafting_shaped×1, create:sandpaper_polishing×1 [create_dragons_plus:sandpaper_polishing/fdbosses/justicestone_stairs (+1)]; mined fdbosses:polished_justicestone_stairs
+item	fdbosses:qliphothic_codex	Qliphothic Codex		recipe crafting_shaped×1 [fdbosses:qliphothic_codex]
+structure	fdbosses:chesed_arena		minecraft:jigsaw, top_layer_modification	fdbosses:chesed_arena spacing 200/100; 297 biomes: ars_elemental:blazing_forest, ars_elemental:cascading_forest, ars_elemental:flashing_forest (+294)
+structure	fdbosses:geburah_arena		fdbosses:geburah_arena, top_layer_modification	fdbosses:geburah_arena spacing 200/100; 14 biomes: betterend:amber_land, betterend:chorus_forest, betterend:dry_shrubland (+11)
+structure	fdbosses:malkuth_arena		fdbosses:malkuth_arena, top_layer_modification	fdbosses:malkuth_arena spacing 200/160; 7 biomes: minecraft:deep_cold_ocean, minecraft:deep_frozen_ocean, minecraft:deep_lukewarm_ocean (+4)

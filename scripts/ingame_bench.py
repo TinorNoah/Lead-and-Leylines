@@ -46,7 +46,7 @@ JAVA21_G1GC_ARGS = (
     "-XX:G1NewSizePercent=20 -XX:G1ReservePercent=20 "
     "-XX:MaxGCPauseMillis=50 -XX:G1HeapRegionSize=32M "
     "-XX:+ParallelRefProcEnabled -XX:+DisableExplicitGC -XX:+AlwaysPreTouch "
-    "-Dfml.loginTimeout=150 -Dfml.readTimeout=150"
+    "-Dneoforge.readTimeout=300"
 )
 
 KUBEJS_STARTUP_SCRIPT = r"""// Temporary local-only shared IPC map (removed automatically by scripts/ingame_bench.py)

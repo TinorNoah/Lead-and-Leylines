@@ -1,0 +1,6 @@
+kind	id	name	stats	obtain	used_in
+structure	medieval_buildings:fort		minecraft:jigsaw, surface_structures	medieval_buildings:houses spacing 210/154; 33 biomes: biomeswevegone:allium_shrubland, biomeswevegone:araucaria_savanna, biomeswevegone:aspen_boreal (+30)
+structure	medieval_buildings:house_1		minecraft:jigsaw, surface_structures	medieval_buildings:houses spacing 210/154; 119 biomes: ars_elemental:blazing_forest, ars_elemental:cascading_forest, ars_elemental:flashing_forest (+116)
+structure	medieval_buildings:house_2		minecraft:jigsaw, surface_structures	medieval_buildings:houses spacing 210/154; 119 biomes: ars_elemental:blazing_forest, ars_elemental:cascading_forest, ars_elemental:flashing_forest (+116)
+structure	medieval_buildings:ship		minecraft:jigsaw, surface_structures	medieval_buildings:ship spacing 180/100; 16 biomes: biomeswevegone:dead_sea, biomeswevegone:lush_stacks, minecraft:cold_ocean (+13)
+structure	medieval_buildings:tower		minecraft:jigsaw, surface_structures	medieval_buildings:houses spacing 210/154; 119 biomes: ars_elemental:blazing_forest, ars_elemental:cascading_forest, ars_elemental:flashing_forest (+116)

@@ -1,0 +1,45 @@
+kind	id	name	stats	obtain	used_in
+item	nep:amadron_pattern	Amadron Pattern
+item	nep:andesite_crafting_pattern	Andesite Crafting Pattern
+item	nep:apothic_enchanting_encoding_module	Apothic Enchanting Encoding Module		recipe nep:decoder_shaped×1 [nep:apothic_enchanting_encoding_module]
+item	nep:apparatus_pattern	Apparatus Pattern
+item	nep:arcane_enchanting_matrix	Arcane Enchanting Matrix		recipe ars_nouveau:enchanting_apparatus×1 [nep:arcane_enchanting_matrix]; mined nep:arcane_enchanting_matrix
+item	nep:arcane_lectern	Arcane Lectern		recipe crafting_shaped×1 [nep:arcane_lectern]; mined nep:arcane_lectern
+item	nep:ars_nouveau_encoding_module	Ars Nouveau Encoding Module		recipe nep:decoder_shaped×1 [nep:ars_nouveau_encoding_module]
+item	nep:assembly_line_pattern	Assembly Line Pattern
+item	nep:atomic_reconstruction_pattern	Atomic Reconstruction Pattern
+item	nep:awakening_pattern	Awakening Pattern
+item	nep:create_encoding_module	Create Encoding Module		recipe nep:decoder_shaped×1 [nep:create_encoding_module]
+item	nep:empowering_pattern	Empowering Pattern
+item	nep:enchanting_pattern	Enchanting Pattern
+item	nep:etching_pattern	Etching Pattern
+item	nep:fluid_mixing_pattern	Fluid Mixing Pattern
+item	nep:fusion_crafting_pattern	Fusion Crafting Pattern
+item	nep:hardened_obsidian_plate	Hardened Obsidian Plate		recipe create:sequenced_assembly×1 [nep:hardened_obsidian_plate]	1: nep:sequenced_assembly_matrix
+item	nep:imbuement_pattern	Imbuement Pattern
+item	nep:import_card	Import Card		recipe crafting_shapeless×1 [nep:import_card]
+item	nep:incomplete_hardened_obsidian_plate	Incomplete Hardened Obsidian Plate		recipe create:sequenced_assembly×1 [nep:hardened_obsidian_plate]	1: nep:hardened_obsidian_plate
+item	nep:incomplete_sequenced_assembly_matrix	Incomplete Assembly Matrix		recipe create:sequenced_assembly×1 [nep:sequenced_assembly_matrix]	1: nep:sequenced_assembly_matrix
+item	nep:infusion_pattern	Infusion Pattern
+item	nep:linker	Linker		recipe crafting_shaped×1 [nep:linker]
+item	nep:machine_hub	Machine Hub		recipe crafting_shaped×1 [nep:machine_hub]; mined nep:machine_hub
+item	nep:matrix_circuitry	Matrix Circuitry		recipe crafting_shaped×1 [nep:matrix_circuitry]	3: nep:arcane_enchanting_matrix, nep:particle_collision_core (+1)
+item	nep:mechanical_crafting_pattern	Mechanical Crafting Pattern
+item	nep:miniaturization_pattern	Miniaturization Pattern
+item	nep:oritech_encoding_module	Oritech Encoding Module		recipe nep:decoder_shaped×1 [nep:oritech_encoding_module]
+item	nep:particle_collision_controller	Particle Collision Controller		recipe crafting_shaped×1 [nep:particle_collision_controller]; mined nep:particle_collision_controller	1: nep:particle_collision_matrix
+item	nep:particle_collision_core	Particle Collision Core		recipe crafting_shaped×1 [nep:particle_collision_core]	1: nep:particle_collision_matrix
+item	nep:particle_collision_matrix	Particle Collision Matrix		recipe oritech:particle_collision×1 [nep:particle_collision_matrix]; mined nep:particle_collision_matrix
+item	nep:particle_collision_pattern	Particle Collision Pattern
+item	nep:pattern_decoder	Pattern Decoder		recipe nep:decoder_shaped×1 [nep:pattern_decoder]; mined nep:pattern_decoder
+item	nep:pressure_chamber_pattern	Pressure Chamber Pattern
+item	nep:refining_pattern	Refining Pattern
+item	nep:ritual_conductor	Ritual Conductor		recipe crafting_shaped×1 [nep:ritual_conductor]; mined nep:ritual_conductor
+item	nep:ritual_pattern	Ritual Pattern
+item	nep:runeworking_pattern	Runeworking Pattern
+item	nep:sequenced_assembly_controller	Sequenced Assembly Controller		recipe crafting_shaped×1 [nep:sequenced_assembly_controller]; mined nep:sequenced_assembly_controller	1: nep:sequenced_assembly_matrix
+item	nep:sequenced_assembly_matrix	Assembly Matrix		recipe create:sequenced_assembly×1 [nep:sequenced_assembly_matrix]; mined nep:sequenced_assembly_matrix
+item	nep:sequenced_assembly_pattern	Sequenced Assembly Pattern
+item	nep:spirit_focusing_pattern	Spirit Focusing Pattern
+item	nep:spirit_infusion_pattern	Spirit Infusion Pattern
+item	nep:thermopneumatic_pattern	Thermopneumatic Pattern

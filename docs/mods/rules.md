@@ -80,7 +80,7 @@ Under `pack/global_packs/`. Edit these instead of adding a mod or a KubeJS scrip
 
 - `lead-leylines-starting-kit`: the pack's only first-join give (one iron backpack per world), plus empty overrides for four mods' guide-grant loot tables.
 - `lead-leylines-load-fixes`: broken-data repairs (see `docs/mods/load-fixes-inventory.md`).
-- `lead-leylines-orphan-loot`, `-nether-fire-dragons`, `-nether-pixies`, `-no-vanilla-stone` (not ore dedup; Almost Unified does recipes/tags only), `-large-climate`, `-compat-recipes`, `-oritech-create-compat`, `-ru-in-structure`.
+- `lead-leylines-orphan-loot`, `-nether-fire-dragons`, `-nether-pixies`, `-no-vanilla-stone` (not ore dedup; Almost Unified does recipes/tags only), `-large-climate`, `-compat-recipes`, `-oritech-create-compat`, `-ru-in-structure`, `-theoretical-sciences`.
 - Resource packs `lead-leylines-armageddon-models` and `lead-leylines-item-atlas-fixes`.
 
 ## Not overlap

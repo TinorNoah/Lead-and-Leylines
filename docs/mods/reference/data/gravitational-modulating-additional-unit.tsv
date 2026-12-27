@@ -1,0 +1,3 @@
+kind	id	name	stats	obtain	used_in
+item	gmut:module_gravitational_modulating_additional_unit	Gravitational Modulating Additional Unit		recipe crafting_shaped×1 [gmut:module_gravitational_modulating_additional_unit]
+module	gmut:gravitational_modulating_additional_unit	Gravitational Modulating Additional Unit		registry mekanism:module

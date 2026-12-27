@@ -1,0 +1,73 @@
+kind	id	name	stats	obtain	used_in
+enchantment	apothic_enchanting:berserkers_fury	Berserker's Fury	max level 3	on #minecraft:enchantable/chest_armor
+enchantment	apothic_enchanting:boon_of_the_earth	Boon of the Earth	max level 5	on #minecraft:pickaxes
+enchantment	apothic_enchanting:chainsaw	Chainsaw	max level 1	on #minecraft:axes
+enchantment	apothic_enchanting:chromatic	Chromatic Aberration	max level 1	on #c:tools/shear
+enchantment	apothic_enchanting:crescendo_of_bolts	Crescendo of Bolts	max level 5	on #minecraft:enchantable/crossbow
+enchantment	apothic_enchanting:endless_quiver	Endless Quiver	max level 1	on #minecraft:enchantable/bow
+enchantment	apothic_enchanting:growth_serum	Growth Serum	max level 1	on #c:tools/shear
+enchantment	apothic_enchanting:icy_thorns	Icy Thorns	max level 3	on #minecraft:enchantable/chest_armor
+enchantment	apothic_enchanting:infusion	Infusion	max level 1	on []
+enchantment	apothic_enchanting:knowledge_of_the_ages	Knowledge of the Ages	max level 3	on #minecraft:enchantable/sharp_weapon
+enchantment	apothic_enchanting:life_mending	Life-Mending	max level 3	on #minecraft:enchantable/durability
+enchantment	apothic_enchanting:miners_fervor	Miner's Fervor	max level 5	on #minecraft:enchantable/mining
+enchantment	apothic_enchanting:natures_blessing	Nature's Blessing	max level 3	on #minecraft:hoes
+enchantment	apothic_enchanting:rebounding	Rebounding	max level 3	on {'values': ['#minecraft:enchantable/chest_armor', '#minecraft:enchantable/leg_armor'], 'type': 'neoforge:or'}
+enchantment	apothic_enchanting:reflective_defenses	Reflective Defenses	max level 5	on #c:tools/shield
+enchantment	apothic_enchanting:scavenger	Scavenger	max level 3	on #minecraft:enchantable/sharp_weapon
+enchantment	apothic_enchanting:shield_bash	Shield Bash	max level 4	on #c:tools/shield
+enchantment	apothic_enchanting:stable_footing	Stable Footing	max level 1	on #minecraft:enchantable/foot_armor
+enchantment	apothic_enchanting:tempting	Temptation	max level 1	on #minecraft:hoes
+enchantment	apothic_enchanting:worker_exploitation	Worker Exploitation	max level 1	on #c:tools/shear
+item	apothic_enchanting:apothic_enchanting_table	Apothic Enchanting Table		recipe crafting_shaped×1 [apothic_enchanting:apothic_enchanting_table]; mined apothic_enchanting:apothic_enchanting_table	1: apotheosis:raven_enchanting_table
+item	apothic_enchanting:basic_bookshelf	Basic Bookshelf		recipe crafting_shaped×1 [apothic_enchanting:basic_bookshelf]; mined apothic_enchanting:basic_bookshelf	12: akashictome:tome, apothic_enchanting:beeshelf (+10)
+item	apothic_enchanting:beeshelf	Beeshelf		recipe crafting_shaped×1 [apothic_enchanting:beeshelf]; mined apothic_enchanting:beeshelf	12: akashictome:tome, apothic_enchanting:beeshelf (+10)
+item	apothic_enchanting:blazing_hellshelf	Blazing Hellshelf		recipe crafting_shaped×1 [apothic_enchanting:blazing_hellshelf]; mined apothic_enchanting:blazing_hellshelf
+item	apothic_enchanting:boots_tome	Tome of Boots		recipe crafting_shaped×1 [apothic_enchanting:boots_tome]
+item	apothic_enchanting:bow_tome	Tome of the Archers		recipe crafting_shaped×1 [apothic_enchanting:bow_tome]
+item	apothic_enchanting:chestplate_tome	Tome of Chestplates		recipe crafting_shaped×1 [apothic_enchanting:chestplate_tome]
+item	apothic_enchanting:crystal_seashelf	Crystalline Seashelf		recipe crafting_shaped×1 [apothic_enchanting:crystal_seashelf]; mined apothic_enchanting:crystal_seashelf
+item	apothic_enchanting:deepshelf	Deepshelf		recipe apothic_enchanting:infusion×1 [apothic_enchanting:infusion/deepshelf]; mined apothic_enchanting:deepshelf	3: apothic_enchanting:echoing_deepshelf, apothic_enchanting:soul_touched_deepshelf (+1)
+item	apothic_enchanting:dormant_deepshelf	Dormant Deepshelf		recipe crafting_shaped×1 [apothic_enchanting:dormant_deepshelf]; mined apothic_enchanting:dormant_deepshelf	13: akashictome:tome, apothic_enchanting:beeshelf (+11)
+item	apothic_enchanting:draconic_endshelf	Draconic Endshelf		recipe crafting_shaped×1 [apothic_enchanting:draconic_endshelf]; mined apothic_enchanting:draconic_endshelf
+item	apothic_enchanting:echoing_deepshelf	Echoing Deepshelf		recipe crafting_shaped×1 [apothic_enchanting:echoing_deepshelf]; mined apothic_enchanting:echoing_deepshelf	1: apothic_enchanting:echoing_sculkshelf
+item	apothic_enchanting:echoing_sculkshelf	Echoing Sculkshelf		recipe crafting_shaped×1 [apothic_enchanting:echoing_sculkshelf]; mined apothic_enchanting:echoing_sculkshelf
+item	apothic_enchanting:ender_lead	Ender Lead	durability 64	recipe apothic_enchanting:infusion×1 [apothic_enchanting:infusion/ender_lead]	2: apothic_enchanting:infusion/occult_ender_lead, create_enchantment_industry:crafting/ender_woven_bag
+item	apothic_enchanting:ender_library	Library of Alexandria		recipe apothic_enchanting:keep_nbt_infusion×1 [apothic_enchanting:infusion/ender_library]; mined apothic_enchanting:ender_library
+item	apothic_enchanting:endshelf	Endshelf		recipe crafting_shaped×1 [apothic_enchanting:endshelf]; mined apothic_enchanting:endshelf	2: apothic_enchanting:draconic_endshelf, apothic_enchanting:pearl_endshelf
+item	apothic_enchanting:extraction_tome	Tome of Extraction		recipe apothic_enchanting:infusion×1 [apothic_enchanting:infusion/extraction_tome]
+item	apothic_enchanting:filtering_shelf	Seashelf of Aquatic Filtration		recipe crafting_shaped×1 [apothic_enchanting:filtering_shelf]; mined apothic_enchanting:filtering_shelf
+item	apothic_enchanting:fishing_tome	Tome of the Fishers		recipe crafting_shaped×1 [apothic_enchanting:fishing_tome]
+item	apothic_enchanting:flimsy_ender_lead	Flimsy Ender Lead	durability 8	recipe crafting_shapeless×1 [apothic_enchanting:flimsy_ender_lead]	1: apothic_enchanting:infusion/ender_lead
+item	apothic_enchanting:geode_shelf	Geode-Encased Bookshelf of Stability		recipe crafting_shaped×1 [apothic_enchanting:geode_shelf]; mined apothic_enchanting:geode_shelf
+item	apothic_enchanting:glowing_hellshelf	Glowing Hellshelf		recipe crafting_shaped×1 [apothic_enchanting:glowing_hellshelf]; mined apothic_enchanting:glowing_hellshelf
+item	apothic_enchanting:heart_seashelf	Heart-Forged Seashelf		recipe crafting_shaped×1 [apothic_enchanting:heart_seashelf]; mined apothic_enchanting:heart_seashelf
+item	apothic_enchanting:hellshelf	Hellshelf		recipe crafting_shaped×1 [apothic_enchanting:hellshelf]; mined apothic_enchanting:hellshelf	1: apothic_enchanting:infusion/infused_hellshelf
+item	apothic_enchanting:helmet_tome	Tome of Helmets		recipe crafting_shaped×1 [apothic_enchanting:helmet_tome]
+item	apothic_enchanting:improved_scrap_tome	Tome of Superior Scrapping		recipe apothic_enchanting:infusion×1 [apothic_enchanting:infusion/improved_scrap_tome]	1: apothic_enchanting:infusion/extraction_tome
+item	apothic_enchanting:inert_trident	Inert Trident		recipe crafting_shaped×1 [apothic_enchanting:inert_trident]	1: apothic_enchanting:infusion/trident
+item	apothic_enchanting:infused_breath	Infused Dragon's Breath		recipe apothic_enchanting:infusion×1, create:filling×1 [apothic_enchanting:infusion/infused_breath (+1)]	5: apotheosis:gateways/tiered/pinnacle, apotheosis:pinnacle_spawner_upgrade_rune (+3)
+item	apothic_enchanting:infused_hellshelf	Infused Hellshelf		recipe apothic_enchanting:infusion×1 [apothic_enchanting:infusion/infused_hellshelf]; mined apothic_enchanting:infused_hellshelf	3: apothic_enchanting:blazing_hellshelf, apothic_enchanting:glowing_hellshelf (+1)
+item	apothic_enchanting:infused_seashelf	Infused Seashelf		recipe apothic_enchanting:infusion×1 [apothic_enchanting:infusion/infused_seashelf]; mined apothic_enchanting:infused_seashelf	3: apothic_enchanting:crystal_seashelf, apothic_enchanting:filtering_shelf (+1)
+item	apothic_enchanting:leggings_tome	Tome of Legplates		recipe crafting_shaped×1 [apothic_enchanting:leggings_tome]
+item	apothic_enchanting:library	Enchantment Library		recipe crafting_shaped×1 [apothic_enchanting:library]; mined apothic_enchanting:library	1: apothic_enchanting:infusion/ender_library
+item	apothic_enchanting:melonshelf	Melonshelf		recipe crafting_shaped×1 [apothic_enchanting:melonshelf]; mined apothic_enchanting:melonshelf	12: akashictome:tome, apothic_enchanting:beeshelf (+10)
+item	apothic_enchanting:music_disc_arcana	Music Disc		recipe apothic_enchanting:infusion×1 [apothic_enchanting:infusion/music_disc_arcana]; loot creeperoverhaul:entities/badlands_creeper, creeperoverhaul:entities/bamboo_creeper, creeperoverhaul:entities/beach_creeper (+14)
+item	apothic_enchanting:music_disc_eterna	Music Disc		recipe apothic_enchanting:infusion×1 [apothic_enchanting:infusion/music_disc_eterna]; loot creeperoverhaul:entities/badlands_creeper, creeperoverhaul:entities/bamboo_creeper, creeperoverhaul:entities/beach_creeper (+14)
+item	apothic_enchanting:music_disc_quanta	Music Disc		recipe apothic_enchanting:infusion×1 [apothic_enchanting:infusion/music_disc_quanta]; loot creeperoverhaul:entities/badlands_creeper, creeperoverhaul:entities/bamboo_creeper, creeperoverhaul:entities/beach_creeper (+14)
+item	apothic_enchanting:occult_ender_lead	Occult Ender Lead	durability 1024	recipe apothic_enchanting:infusion×1 [apothic_enchanting:infusion/occult_ender_lead]
+item	apothic_enchanting:other_tome	Tome of the Others		recipe crafting_shapeless×1 [apothic_enchanting:other_tome]
+item	apothic_enchanting:pearl_endshelf	Pearlescent Endshelf		recipe crafting_shaped×1 [apothic_enchanting:pearl_endshelf]; mined apothic_enchanting:pearl_endshelf	1: create_enchantment_industry:sequenced_assembly/brass_bookshelf
+item	apothic_enchanting:pickaxe_tome	Tome of the Miners		recipe crafting_shaped×1 [apothic_enchanting:pickaxe_tome]
+item	apothic_enchanting:prismatic_web	Prismatic Cobweb		recipe crafting_shaped×1 [apothic_enchanting:prismatic_web]
+item	apothic_enchanting:raven_enchanting_table	Enchanting Table of the Raven		recipe crafting_shaped×1 [apotheosis:raven_enchanting_table]; mined apothic_enchanting:raven_enchanting_table
+item	apothic_enchanting:scrap_tome	Tome of Scrapping		recipe crafting_shaped×1 [apothic_enchanting:scrap_tome]	1: apothic_enchanting:infusion/improved_scrap_tome
+item	apothic_enchanting:seashelf	Seashelf		recipe crafting_shaped×1 [apothic_enchanting:seashelf]; mined apothic_enchanting:seashelf	1: apothic_enchanting:infusion/infused_seashelf
+item	apothic_enchanting:sightshelf	Hellshelf of Sight		recipe crafting_shaped×1 [apothic_enchanting:sightshelf]; mined apothic_enchanting:sightshelf	1: apothic_enchanting:sightshelf_t2
+item	apothic_enchanting:sightshelf_t2	Hellshelf of Masterful Sight		recipe crafting_shaped×1 [apothic_enchanting:sightshelf_t2]; mined apothic_enchanting:sightshelf_t2
+item	apothic_enchanting:soul_touched_deepshelf	Soul-Touched Deepshelf		recipe crafting_shaped×1 [apothic_enchanting:soul_touched_deepshelf]; mined apothic_enchanting:soul_touched_deepshelf	1: apothic_enchanting:soul_touched_sculkshelf
+item	apothic_enchanting:soul_touched_sculkshelf	Soul-Touched Sculkshelf		recipe crafting_shaped×1 [apothic_enchanting:soul_touched_sculkshelf]; mined apothic_enchanting:soul_touched_sculkshelf
+item	apothic_enchanting:stoneshelf	Stoneshelf		recipe crafting_shaped×1 [apothic_enchanting:stoneshelf]; mined apothic_enchanting:stoneshelf	12: akashictome:tome, apothic_enchanting:beeshelf (+10)
+item	apothic_enchanting:treasure_shelf	Deepshelf of Arcane Treasures		recipe crafting_shaped×1 [apothic_enchanting:treasure_shelf]; mined apothic_enchanting:treasure_shelf
+item	apothic_enchanting:warden_tendril	Warden Tendril			4: apotheosis:gateways/tiered/pinnacle, apotheosis:summit_spawner_upgrade_rune (+2)
+item	apothic_enchanting:weapon_tome	Tome of Weaponry		recipe crafting_shaped×1 [apothic_enchanting:weapon_tome]

@@ -1,0 +1,12 @@
+kind	id	name	stats	obtain	used_in
+item	fluxnetworks:admin_configurator	Admin Configurator
+item	fluxnetworks:basic_flux_storage	Basic Flux Storage		recipe crafting_shaped×1, fluxnetworks:config_wipe_recipe×1 [fluxnetworks:basic_flux_storage (+1)]; mined fluxnetworks:basic_flux_storage	2: fluxnetworks:herculean_flux_storage, fluxnetworks:wipe_basic_flux_storage
+item	fluxnetworks:flux_block	Flux Block		recipe crafting_shaped×1 [fluxnetworks:flux_block]; mined fluxnetworks:flux_block	3: fluxnetworks:basic_flux_storage, fluxnetworks:flux_controller (+1)
+item	fluxnetworks:flux_configurator	Flux Configurator		recipe crafting_shaped×1 [fluxnetworks:flux_configurator]
+item	fluxnetworks:flux_controller	Flux Controller		recipe crafting_shaped×1, fluxnetworks:config_wipe_recipe×1 [fluxnetworks:flux_controller (+1)]; mined fluxnetworks:flux_controller	1: fluxnetworks:wipe_flux_controller
+item	fluxnetworks:flux_core	Flux Core		recipe crafting_shaped×1 [fluxnetworks:flux_core]	4: fluxnetworks:flux_block, fluxnetworks:flux_controller (+2)
+item	fluxnetworks:flux_dust	Flux Dust			4: fluxnetworks:flux_block, fluxnetworks:flux_configurator (+2)
+item	fluxnetworks:flux_plug	Flux Plug		recipe crafting_shaped×1, fluxnetworks:config_wipe_recipe×1 [fluxnetworks:flux_plug (+1)]; mined fluxnetworks:flux_plug	1: fluxnetworks:wipe_flux_plug
+item	fluxnetworks:flux_point	Flux Point		recipe crafting_shaped×1, fluxnetworks:config_wipe_recipe×1 [fluxnetworks:flux_point (+1)]; mined fluxnetworks:flux_point	1: fluxnetworks:wipe_flux_point
+item	fluxnetworks:gargantuan_flux_storage	Gargantuan Flux Storage		recipe fluxnetworks:config_wipe_recipe×1, fluxnetworks:flux_storage_recipe×1 [fluxnetworks:gargantuan_flux_storage (+1)]; mined fluxnetworks:gargantuan_flux_storage	1: fluxnetworks:wipe_gargantuan_flux_storage
+item	fluxnetworks:herculean_flux_storage	Herculean Flux Storage		recipe fluxnetworks:config_wipe_recipe×1, fluxnetworks:flux_storage_recipe×1 [fluxnetworks:herculean_flux_storage (+1)]; mined fluxnetworks:herculean_flux_storage	2: fluxnetworks:gargantuan_flux_storage, fluxnetworks:wipe_herculean_flux_storage

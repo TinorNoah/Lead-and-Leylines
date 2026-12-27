@@ -1,0 +1,106 @@
+kind	id	name	stats	obtain	used_in
+entity-other	little_big_redstone:sticky_note	Sticky Note	misc
+item	little_big_redstone:and_gate	AND Gate		recipe crafting_shaped×1 [little_big_redstone:logic/and_gate]	1: little_big_redstone:logic/xor_gate
+item	little_big_redstone:battery	Battery		recipe crafting_shaped×1 [little_big_redstone:logic/battery]
+item	little_big_redstone:black_floppy_disk	Black Floppy Disk		recipe crafting_shaped×1 [little_big_redstone:floppy_disk/black]
+item	little_big_redstone:black_logic_array	Black Logic Array		recipe crafting_shaped×1 [little_big_redstone:logic_array/black]
+item	little_big_redstone:black_microchip	Black Microchip		recipe crafting_shaped×1 [little_big_redstone:microchip/black]; mined little_big_redstone:black_microchip
+item	little_big_redstone:black_sticky_note	Black Sticky Note		recipe crafting_shapeless×1 [little_big_redstone:sticky_note/black]
+item	little_big_redstone:blue_floppy_disk	Blue Floppy Disk		recipe crafting_shaped×1 [little_big_redstone:floppy_disk/blue]
+item	little_big_redstone:blue_logic_array	Blue Logic Array		recipe crafting_shaped×1 [little_big_redstone:logic_array/blue]
+item	little_big_redstone:blue_microchip	Blue Microchip		recipe crafting_shaped×1 [little_big_redstone:microchip/blue]; mined little_big_redstone:blue_microchip
+item	little_big_redstone:blue_sticky_note	Blue Sticky Note		recipe crafting_shapeless×1 [little_big_redstone:sticky_note/blue]
+item	little_big_redstone:brown_floppy_disk	Brown Floppy Disk		recipe crafting_shaped×1 [little_big_redstone:floppy_disk/brown]
+item	little_big_redstone:brown_logic_array	Brown Logic Array		recipe crafting_shaped×1 [little_big_redstone:logic_array/brown]
+item	little_big_redstone:brown_microchip	Brown Microchip		recipe crafting_shaped×1 [little_big_redstone:microchip/brown]; mined little_big_redstone:brown_microchip
+item	little_big_redstone:brown_sticky_note	Brown Sticky Note		recipe crafting_shapeless×1 [little_big_redstone:sticky_note/brown]
+item	little_big_redstone:calculator	Calculator		recipe crafting_shaped×1 [little_big_redstone:logic/calculator]
+item	little_big_redstone:comparator	Comparator		recipe crafting_shaped×1 [little_big_redstone:logic/comparator]
+item	little_big_redstone:cyan_floppy_disk	Cyan Floppy Disk		recipe crafting_shaped×1 [little_big_redstone:floppy_disk/cyan]
+item	little_big_redstone:cyan_logic_array	Cyan Logic Array		recipe crafting_shaped×1 [little_big_redstone:logic_array/cyan]
+item	little_big_redstone:cyan_microchip	Cyan Microchip		recipe crafting_shaped×1 [little_big_redstone:microchip/cyan]; mined little_big_redstone:cyan_microchip
+item	little_big_redstone:cyan_sticky_note	Cyan Sticky Note		recipe crafting_shapeless×1 [little_big_redstone:sticky_note/cyan]
+item	little_big_redstone:debugger	Debugger
+item	little_big_redstone:gray_floppy_disk	Gray Floppy Disk		recipe crafting_shaped×1 [little_big_redstone:floppy_disk/gray]
+item	little_big_redstone:gray_logic_array	Gray Logic Array		recipe crafting_shaped×1 [little_big_redstone:logic_array/gray]
+item	little_big_redstone:gray_microchip	Gray Microchip		recipe crafting_shaped×1 [little_big_redstone:microchip/gray]; mined little_big_redstone:gray_microchip
+item	little_big_redstone:gray_sticky_note	Gray Sticky Note		recipe crafting_shapeless×1 [little_big_redstone:sticky_note/gray]
+item	little_big_redstone:green_floppy_disk	Green Floppy Disk		recipe crafting_shaped×1 [little_big_redstone:floppy_disk/green]
+item	little_big_redstone:green_logic_array	Green Logic Array		recipe crafting_shaped×1 [little_big_redstone:logic_array/green]
+item	little_big_redstone:green_microchip	Green Microchip		recipe crafting_shaped×1 [little_big_redstone:microchip/green]; mined little_big_redstone:green_microchip
+item	little_big_redstone:green_sticky_note	Green Sticky Note		recipe crafting_shapeless×1 [little_big_redstone:sticky_note/green]
+item	little_big_redstone:io	I/O Port		recipe crafting_shaped×1 [little_big_redstone:logic/io]
+item	little_big_redstone:light_blue_floppy_disk	Light Blue Floppy Disk		recipe crafting_shaped×1 [little_big_redstone:floppy_disk/light_blue]
+item	little_big_redstone:light_blue_logic_array	Light Blue Logic Array		recipe crafting_shaped×1 [little_big_redstone:logic_array/light_blue]
+item	little_big_redstone:light_blue_microchip	Light Blue Microchip		recipe crafting_shaped×1 [little_big_redstone:microchip/light_blue]; mined little_big_redstone:light_blue_microchip
+item	little_big_redstone:light_blue_sticky_note	Light Blue Sticky Note		recipe crafting_shapeless×1 [little_big_redstone:sticky_note/light_blue]
+item	little_big_redstone:light_gray_floppy_disk	Light Gray Floppy Disk		recipe crafting_shaped×1 [little_big_redstone:floppy_disk/light_gray]
+item	little_big_redstone:light_gray_logic_array	Light Gray Logic Array		recipe crafting_shaped×1 [little_big_redstone:logic_array/light_gray]
+item	little_big_redstone:light_gray_microchip	Light Gray Microchip		recipe crafting_shaped×1 [little_big_redstone:microchip/light_gray]; mined little_big_redstone:light_gray_microchip
+item	little_big_redstone:light_gray_sticky_note	Light Gray Sticky Note		recipe crafting_shapeless×1 [little_big_redstone:sticky_note/light_gray]
+item	little_big_redstone:lime_floppy_disk	Lime Floppy Disk		recipe crafting_shaped×1 [little_big_redstone:floppy_disk/lime]
+item	little_big_redstone:lime_logic_array	Lime Logic Array		recipe crafting_shaped×1 [little_big_redstone:logic_array/lime]
+item	little_big_redstone:lime_microchip	Lime Microchip		recipe crafting_shaped×1 [little_big_redstone:microchip/lime]; mined little_big_redstone:lime_microchip
+item	little_big_redstone:lime_sticky_note	Lime Sticky Note		recipe crafting_shapeless×1 [little_big_redstone:sticky_note/lime]
+item	little_big_redstone:magenta_floppy_disk	Magenta Floppy Disk		recipe crafting_shaped×1 [little_big_redstone:floppy_disk/magenta]
+item	little_big_redstone:magenta_logic_array	Magenta Logic Array		recipe crafting_shaped×1 [little_big_redstone:logic_array/magenta]
+item	little_big_redstone:magenta_microchip	Magenta Microchip		recipe crafting_shaped×1 [little_big_redstone:microchip/magenta]; mined little_big_redstone:magenta_microchip
+item	little_big_redstone:magenta_sticky_note	Magenta Sticky Note		recipe crafting_shapeless×1 [little_big_redstone:sticky_note/magenta]
+item	little_big_redstone:nand_gate	NAND Gate		recipe crafting_shaped×1 [little_big_redstone:logic/nand_gate]	1: little_big_redstone:logic/t_flip_flop
+item	little_big_redstone:nor_gate	NOR Gate		recipe crafting_shaped×1 [little_big_redstone:logic/nor_gate]	2: little_big_redstone:logic/rs_nor_latch, little_big_redstone:logic/xor_gate
+item	little_big_redstone:not_gate	NOT Gate		recipe crafting_shaped×1 [little_big_redstone:logic/not_gate]
+item	little_big_redstone:or_gate	OR Gate		recipe crafting_shaped×1 [little_big_redstone:logic/or_gate]
+item	little_big_redstone:orange_floppy_disk	Orange Floppy Disk		recipe crafting_shaped×1 [little_big_redstone:floppy_disk/orange]
+item	little_big_redstone:orange_logic_array	Orange Logic Array		recipe crafting_shaped×1 [little_big_redstone:logic_array/orange]
+item	little_big_redstone:orange_microchip	Orange Microchip		recipe crafting_shaped×1 [little_big_redstone:microchip/orange]; mined little_big_redstone:orange_microchip
+item	little_big_redstone:orange_sticky_note	Orange Sticky Note		recipe crafting_shapeless×1 [little_big_redstone:sticky_note/orange]
+item	little_big_redstone:pink_floppy_disk	Pink Floppy Disk		recipe crafting_shaped×1 [little_big_redstone:floppy_disk/pink]
+item	little_big_redstone:pink_logic_array	Pink Logic Array		recipe crafting_shaped×1 [little_big_redstone:logic_array/pink]
+item	little_big_redstone:pink_microchip	Pink Microchip		recipe crafting_shaped×1 [little_big_redstone:microchip/pink]; mined little_big_redstone:pink_microchip
+item	little_big_redstone:pink_sticky_note	Pink Sticky Note		recipe crafting_shapeless×1 [little_big_redstone:sticky_note/pink]
+item	little_big_redstone:pulse_throttler	Pulse Throttler		recipe crafting_shaped×1 [little_big_redstone:logic/pulse_throttler]
+item	little_big_redstone:purple_floppy_disk	Purple Floppy Disk		recipe crafting_shaped×1 [little_big_redstone:floppy_disk/purple]
+item	little_big_redstone:purple_logic_array	Purple Logic Array		recipe crafting_shaped×1 [little_big_redstone:logic_array/purple]
+item	little_big_redstone:purple_microchip	Purple Microchip		recipe crafting_shaped×1 [little_big_redstone:microchip/purple]; mined little_big_redstone:purple_microchip
+item	little_big_redstone:purple_sticky_note	Purple Sticky Note		recipe crafting_shapeless×1 [little_big_redstone:sticky_note/purple]
+item	little_big_redstone:randomizer	Randomizer		recipe crafting_shaped×1 [little_big_redstone:logic/randomizer]
+item	little_big_redstone:reader	Reader		recipe crafting_shaped×1 [little_big_redstone:logic/reader]
+item	little_big_redstone:red_floppy_disk	Red Floppy Disk		recipe crafting_shaped×1 [little_big_redstone:floppy_disk/red]
+item	little_big_redstone:red_logic_array	Red Logic Array		recipe crafting_shaped×1 [little_big_redstone:logic_array/red]
+item	little_big_redstone:red_microchip	Red Microchip		recipe crafting_shaped×1 [little_big_redstone:microchip/red]; mined little_big_redstone:red_microchip
+item	little_big_redstone:red_sticky_note	Red Sticky Note		recipe crafting_shapeless×1 [little_big_redstone:sticky_note/red]
+item	little_big_redstone:redstone_bit	Redstone Bit		recipe crafting_shaped×1 [little_big_redstone:redstone_bit]	18: little_big_redstone:logic/and_gate, little_big_redstone:logic/battery (+16)
+item	little_big_redstone:redstone_circuit_board	Redstone Circuit Board		recipe crafting_shaped×1 [little_big_redstone:redstone_circuit_board]	16: little_big_redstone:microchip/black, little_big_redstone:microchip/blue (+14)
+item	little_big_redstone:rs_nor_latch	RS NOR Latch		recipe crafting_shaped×1 [little_big_redstone:logic/rs_nor_latch]	1: little_big_redstone:logic/t_flip_flop
+item	little_big_redstone:selector	Selector		recipe crafting_shaped×1 [little_big_redstone:logic/selector]
+item	little_big_redstone:sequencer	Sequencer		recipe crafting_shaped×1 [little_big_redstone:logic/sequencer]
+item	little_big_redstone:t_flip_flop	T Flip-Flop		recipe crafting_shaped×1 [little_big_redstone:logic/t_flip_flop]
+item	little_big_redstone:tag	Tag		recipe crafting_shaped×1 [little_big_redstone:logic/tag]
+item	little_big_redstone:white_floppy_disk	White Floppy Disk		recipe crafting_shaped×1 [little_big_redstone:floppy_disk/white]
+item	little_big_redstone:white_logic_array	White Logic Array		recipe crafting_shaped×1 [little_big_redstone:logic_array/white]
+item	little_big_redstone:white_microchip	White Microchip		recipe crafting_shaped×1 [little_big_redstone:microchip/white]; mined little_big_redstone:white_microchip
+item	little_big_redstone:white_sticky_note	White Sticky Note		recipe crafting_shapeless×1 [little_big_redstone:sticky_note/white]
+item	little_big_redstone:xor_gate	XOR Gate		recipe crafting_shaped×1 [little_big_redstone:logic/xor_gate]
+item	little_big_redstone:yellow_floppy_disk	Yellow Floppy Disk		recipe crafting_shaped×1 [little_big_redstone:floppy_disk/yellow]
+item	little_big_redstone:yellow_logic_array	Yellow Logic Array		recipe crafting_shaped×1 [little_big_redstone:logic_array/yellow]
+item	little_big_redstone:yellow_microchip	Yellow Microchip		recipe crafting_shaped×1 [little_big_redstone:microchip/yellow]; mined little_big_redstone:yellow_microchip
+item	little_big_redstone:yellow_sticky_note	Yellow Sticky Note		recipe crafting_shapeless×1 [little_big_redstone:sticky_note/yellow]
+logic-part	little_big_redstone:and_gate			registry little_big_redstone:logic
+logic-part	little_big_redstone:battery			registry little_big_redstone:logic
+logic-part	little_big_redstone:calculator			registry little_big_redstone:logic
+logic-part	little_big_redstone:comparator			registry little_big_redstone:logic
+logic-part	little_big_redstone:debugger			registry little_big_redstone:logic
+logic-part	little_big_redstone:io			registry little_big_redstone:logic
+logic-part	little_big_redstone:nand_gate			registry little_big_redstone:logic
+logic-part	little_big_redstone:nor_gate			registry little_big_redstone:logic
+logic-part	little_big_redstone:not_gate			registry little_big_redstone:logic
+logic-part	little_big_redstone:or_gate			registry little_big_redstone:logic
+logic-part	little_big_redstone:pulse_throttler			registry little_big_redstone:logic
+logic-part	little_big_redstone:randomizer			registry little_big_redstone:logic
+logic-part	little_big_redstone:reader			registry little_big_redstone:logic
+logic-part	little_big_redstone:rs_nor_latch			registry little_big_redstone:logic
+logic-part	little_big_redstone:selector			registry little_big_redstone:logic
+logic-part	little_big_redstone:sequencer			registry little_big_redstone:logic
+logic-part	little_big_redstone:t_flip_flop			registry little_big_redstone:logic
+logic-part	little_big_redstone:tag			registry little_big_redstone:logic
+logic-part	little_big_redstone:xor_gate			registry little_big_redstone:logic

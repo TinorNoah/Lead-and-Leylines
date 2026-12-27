@@ -1,0 +1,56 @@
+kind	id	name	stats	obtain	used_in
+block	eclipticseasons:block_in_copper_grate_block	Copper Grate Humidifier	hardness 3
+block	eclipticseasons:block_in_exposed_copper_grate_block	Exposed Copper Grate Humidifier	hardness 3
+block	eclipticseasons:block_in_oxidized_copper_grate_block	Oxidized Copper Grate Humidifier	hardness 3
+block	eclipticseasons:block_in_weathered_copper_grate_block	Weathered Copper Grate Humidifier	hardness 3
+block	eclipticseasons:ice_cauldron	Ice Cauldron	hardness 2
+block	eclipticseasons:season_quest_ceiling_hanging_sign	Season Quest Sign	hardness 0.5
+block	eclipticseasons:season_quest_wall_hanging_sign	Season Quest Sign	hardness 0.5
+block	eclipticseasons:snow_cauldron	Snow Cauldron	hardness 2
+block	eclipticseasons:snowy_block	block.eclipticseasons.snowy_block	hardness 0.2
+block	eclipticseasons:snowy_leaves	block.eclipticseasons.snowy_leaves	hardness 0.2
+block	eclipticseasons:snowy_slab	block.eclipticseasons.snowy_slab	hardness 2
+block	eclipticseasons:snowy_stairs	block.eclipticseasons.snowy_stairs	hardness 2
+block	eclipticseasons:snowy_vine	block.eclipticseasons.snowy_vine	hardness 0.2
+block	eclipticseasons:waxed_block_in_copper_grate_block	Waxed Copper Grate Humidifier	hardness 3
+block	eclipticseasons:waxed_block_in_exposed_copper_grate_block	Waxed Exposed Copper Grate Humidifier	hardness 3
+block	eclipticseasons:waxed_block_in_oxidized_copper_grate_block	Waxed Oxidized Copper Grate Humidifier	hardness 3
+block	eclipticseasons:waxed_block_in_weathered_copper_grate_block	Waxed Weathered Copper Grate Humidifier	hardness 3
+effect	eclipticseasons:heat_stroke	Heat Stroke
+item	eclipticseasons:autumn_greenhouse_core	Autumn Greenhouse Core		recipe crafting_shapeless×1 [eclipticseasons:autumn_greenhouse_core]; mined eclipticseasons:autumn_greenhouse_core
+item	eclipticseasons:autumn_greenhouse_essence	Autumn Greenhouse Essence		mined eclipticseasons:autumn_greenhouse_core; loot eclipticseasons:gifts/autumn_greenhouse_essence	1: eclipticseasons:autumn_greenhouse_core
+item	eclipticseasons:bamboo_wind_chimes	Bamboo Wind Chimes		recipe crafting_shaped×1 [eclipticseasons:bamboo_wind_chimes]; mined eclipticseasons:bamboo_wind_chimes
+item	eclipticseasons:block_in_wooden_grate_block	Wooden Grate Humidifier		recipe crafting_shaped×1 [eclipticseasons:block_in_wooden_grate_block]; mined eclipticseasons:block_in_wooden_grate_block
+item	eclipticseasons:broom	Broom	durability 256	recipe crafting_shaped×1 [eclipticseasons:broom]
+item	eclipticseasons:calendar	Calendar		recipe crafting_shaped×1 [eclipticseasons:calendar]; mined eclipticseasons:calendar
+item	eclipticseasons:dehumidifier	Humidity Vent		recipe crafting_shaped×1 [eclipticseasons:dehumidifier]; mined eclipticseasons:dehumidifier
+item	eclipticseasons:greenhouse_core_container	Container of Greenhouse Core		recipe crafting_shaped×1 [eclipticseasons:greenhouse_core_container]; mined eclipticseasons:greenhouse_core_container	4: eclipticseasons:autumn_greenhouse_core, eclipticseasons:spring_greenhouse_core (+2)
+item	eclipticseasons:growth_detector	Growth Detector		recipe crafting_shaped×1 [eclipticseasons:growth_detector]
+item	eclipticseasons:humidity_tank	Humidity Tank		recipe crafting_shaped×1 [eclipticseasons:humidity_tank]; mined eclipticseasons:humidity_tank
+item	eclipticseasons:hyetometer	Hyetometer
+item	eclipticseasons:hygrometer	Hygrometer		recipe crafting_shaped×1 [eclipticseasons:hygrometer]; mined eclipticseasons:hygrometer
+item	eclipticseasons:ice_wand	Ice Wand
+item	eclipticseasons:paper_wind_chimes	Paper Wind Chimes		recipe crafting_shaped×1 [eclipticseasons:paper_wind_chimes]; mined eclipticseasons:paper_wind_chimes
+item	eclipticseasons:pinwheel_blue	Blue Pinwheel		recipe crafting_shaped×1 [eclipticseasons:pinwheel_blue]; mined eclipticseasons:pinwheel_blue
+item	eclipticseasons:pinwheel_lime	Lime Pinwheel		recipe crafting_shaped×1 [eclipticseasons:pinwheel_lime]; mined eclipticseasons:pinwheel_lime
+item	eclipticseasons:pinwheel_orange	Orange Pinwheel		recipe crafting_shaped×1 [eclipticseasons:pinwheel_orange]; mined eclipticseasons:pinwheel_orange
+item	eclipticseasons:salt_wand	Salt Wand	durability 4096	recipe crafting_shaped×1 [eclipticseasons:salt_wand]
+item	eclipticseasons:season_sensor	Season Sensor		recipe crafting_shaped×1 [eclipticseasons:season_sensor]; mined eclipticseasons:season_sensor
+item	eclipticseasons:seasonal_prayer_scroll	Seasonal Prayer Scroll		recipe crafting_shaped×1 [eclipticseasons:seasonal_prayer_scroll]
+item	eclipticseasons:snowless_hometown	Snowless Homeland		loot eclipticseasons:gifts/snowless_hometown
+item	eclipticseasons:spring_greenhouse_core	Spring Greenhouse Core		recipe crafting_shapeless×1 [eclipticseasons:spring_greenhouse_core]; mined eclipticseasons:spring_greenhouse_core
+item	eclipticseasons:spring_greenhouse_essence	Spring Greenhouse Essence		mined eclipticseasons:spring_greenhouse_core; loot eclipticseasons:gifts/spring_greenhouse_essence	1: eclipticseasons:spring_greenhouse_core
+item	eclipticseasons:summer_greenhouse_core	Summer Greenhouse Core		recipe crafting_shapeless×1 [eclipticseasons:summer_greenhouse_core]; mined eclipticseasons:summer_greenhouse_core
+item	eclipticseasons:summer_greenhouse_essence	Summer Greenhouse Essence		mined eclipticseasons:summer_greenhouse_core; loot eclipticseasons:gifts/summer_greenhouse_essence	1: eclipticseasons:summer_greenhouse_core
+item	eclipticseasons:thermometer	Thermometer
+item	eclipticseasons:wind_chimes	Wind Chimes		recipe crafting_shaped×1 [eclipticseasons:wind_chimes]; mined eclipticseasons:wind_chimes
+item	eclipticseasons:winter_greenhouse_core	Winter Greenhouse Core		recipe crafting_shapeless×1 [eclipticseasons:winter_greenhouse_core]; mined eclipticseasons:winter_greenhouse_core
+item	eclipticseasons:winter_greenhouse_essence	Winter Greenhouse Essence		mined eclipticseasons:winter_greenhouse_core; loot eclipticseasons:gifts/winter_greenhouse_essence	1: eclipticseasons:winter_greenhouse_core
+special-day	eclipticseasons:chinese_valentines_day	Chinese Valentine's Day		registry eclipticseasons:special_days
+special-day	eclipticseasons:christmas	Christmas		registry eclipticseasons:special_days
+special-day	eclipticseasons:easter	Easter		registry eclipticseasons:special_days
+special-day	eclipticseasons:flower_festival	Flower Festival		registry eclipticseasons:special_days
+special-day	eclipticseasons:mid_autumn	Mid-Autumn Festival		registry eclipticseasons:special_days
+special-day	eclipticseasons:new_year	New Year		registry eclipticseasons:special_days
+special-day	eclipticseasons:spring_festival	Spring Festival		registry eclipticseasons:special_days
+special-day	eclipticseasons:spring_outing	Spring Outing		registry eclipticseasons:special_days

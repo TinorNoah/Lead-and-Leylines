@@ -1,0 +1,13 @@
+kind	id	name	stats	obtain	used_in
+item	appliedtacz:ammo_workbench	ME Ammo Workbench		recipe crafting_shapeless×1 [appliedtacz:workbench_upgrade/ammo_workbench/tacz/ammo_workbench]; mined appliedtacz:ammo_workbench
+item	appliedtacz:attachment_workbench	ME Attachment Workbench		recipe crafting_shapeless×4 [appliedtacz:workbench_upgrade/attachment_workbench/ccrp/cdrsimon_sculpture (+3)]; mined appliedtacz:attachment_workbench
+item	appliedtacz:extended_tacz_assembler_ammo	Extended Ammo Assembly Assembler		recipe crafting_shaped×1 [appliedtacz:extended_tacz_assembler_ammo]
+item	appliedtacz:extended_tacz_assembler_attachment	Extended Attachment Assembler		recipe crafting_shaped×1 [appliedtacz:extended_tacz_assembler_attachment]
+item	appliedtacz:extended_tacz_assembler_gun	Extended Gun Smith Assembler		recipe crafting_shaped×1 [appliedtacz:extended_tacz_assembler_gun]
+item	appliedtacz:gun_smith_table	ME Gun Smith Table		recipe crafting_shapeless×6 [appliedtacz:workbench_upgrade/gun_smith_table/ccrp/workbench (+5)]; mined appliedtacz:gun_smith_table
+item	appliedtacz:molecular_assembler	TaCZ Molecular Assembler
+item	appliedtacz:tacz_assembler_ammo	Ammo Assembly Assembler		recipe crafting_shapeless×1 [appliedtacz:assembler_upgrade/tacz_assembler_ammo/tacz/ammo_workbench]	1: appliedtacz:extended_tacz_assembler_ammo
+item	appliedtacz:tacz_assembler_attachment	Attachment Assembler		recipe crafting_shapeless×4 [appliedtacz:assembler_upgrade/tacz_assembler_attachment/ccrp/cdrsimon_sculpture (+3)]	1: appliedtacz:extended_tacz_assembler_attachment
+item	appliedtacz:tacz_assembler_gun	Gun Smith Assembler		recipe crafting_shapeless×6 [appliedtacz:assembler_upgrade/tacz_assembler_gun/ccrp/workbench (+5)]	1: appliedtacz:extended_tacz_assembler_gun
+item	appliedtacz:tacz_assembler_universal	Universal Assembler
+item	appliedtacz:tacz_pattern_encoding_terminal	ME TaCZ Pattern Encoding Terminal		recipe crafting_shapeless×1 [appliedtacz:tacz_pattern_encoding_terminal]

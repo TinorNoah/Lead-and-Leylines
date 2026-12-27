@@ -16,8 +16,7 @@ export const JVM_ARGS_SNIPPET = `-XX:+UseG1GC
 -XX:SurvivorRatio=32
 -XX:+PerfDisableSharedMem
 -XX:MaxTenuringThreshold=1
--Dfml.loginTimeout=150
--Dfml.readTimeout=150`;
+-Dneoforge.readTimeout=300`;
 
 export const FAQ_ITEMS = [
   {

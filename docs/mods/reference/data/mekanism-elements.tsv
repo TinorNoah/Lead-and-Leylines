@@ -1,0 +1,199 @@
+kind	id	name	stats	obtain	used_in
+block	mekanismelements:ammonia	Liquid Ammonia	hardness 100	recipe mekanism:chemical_infusing×1, mekanism:rotary×1 [mekanismelements:chemical_infusing/ammonia (+1)]
+block	mekanismelements:ammonium_nitrate	Liquid Ammonium Nitrate	hardness 100	recipe mekanism:chemical_infusing×1, mekanism:rotary×1 [mekanismelements:chemical_infusing/ammonium_nitrate (+1)]
+block	mekanismelements:ammonium_nitrate_solution	Liquid Ammonium Nitrate Solution	hardness 100	recipe mekanism:washing×1 [mekanismelements:washing/ammonium_nitrate_solution]
+block	mekanismelements:antimatter_fluid	Liquid Antimatter	hardness 100	recipe mekanism:rotary×1 [mekanismelements:rotary/antimatter_fluid]
+block	mekanismelements:beryllium	Liquid Beryllium	hardness 100	recipe mekanism:rotary×1, mekanismelements:adsorption×1 [mekanismelements:adsorption/beryllium (+1)]
+block	mekanismelements:bromine	Liquid Bromine	hardness 100	recipe mekanism:chemical_infusing×1, mekanism:rotary×1 [mekanismelements:chemical_infusing/bromine (+1)]
+block	mekanismelements:compressed_air	Liquid Compressed Air	hardness 100	recipe mekanism:rotary×1 [mekanismelements:rotary/compressed_air]
+block	mekanismelements:helium	Liquid Helium	hardness 100	recipe mekanism:centrifuging×1, mekanism:rotary×1 [mekanismelements:centrifuging/helium (+1)]
+block	mekanismelements:hydrogen_cyanide	Hydrogen Cyanide	hardness 100	recipe mekanism:chemical_infusing×1, mekanism:rotary×1 [mekanismelements:chemical_infusing/hydrogen_cyanide (+1)]
+block	mekanismelements:iodine	Liquid Iodine	hardness 100	recipe mekanism:rotary×1, mekanismelements:adsorption×1 [mekanismelements:adsorption/iodine (+1)]
+block	mekanismelements:methane	Liquid Methane	hardness 100	recipe mekanism:oxidizing×1, mekanism:rotary×1 [mekanismelements:oxidizing/methane (+1)]
+block	mekanismelements:nitric_acid	Liquid Nitric Acid	hardness 100	recipe mekanism:chemical_infusing×1, mekanism:rotary×1 [mekanismelements:chemical_infusing/nitric_acid (+1)]
+block	mekanismelements:nitric_oxide	Liquid Nitric Oxide	hardness 100	recipe mekanism:chemical_infusing×1, mekanism:rotary×1 [mekanismelements:chemical_infusing/nitric_oxide (+1)]
+block	mekanismelements:nitrogen	Liquid Nitrogen	hardness 100	recipe mekanism:rotary×1, mekanismelements:adsorption×1 [mekanismelements:adsorption/nitrogen (+1)]
+block	mekanismelements:nitrogen_dioxide	Liquid Nitrogen Dioxide	hardness 100	recipe mekanism:chemical_infusing×1, mekanism:rotary×1 [mekanismelements:chemical_infusing/nitrogen_dioxide (+1)]
+block	mekanismelements:potassium_chloride	Liquid Potassium Chloride	hardness 100	recipe mekanism:evaporating×1, mekanism:rotary×1 [mekanismelements:evaporating/potassium_chloride (+1)]
+block	mekanismelements:potassium_cyanide	Liquid Potassium Cyanide	hardness 100	recipe mekanism:chemical_infusing×1, mekanism:rotary×1 [mekanismelements:chemical_infusing/potassium_cyanide (+1)]
+block	mekanismelements:potassium_hydroxide	Liquid Potassium Hydroxide	hardness 100	recipe mekanism:rotary×1, mekanism:separating×1 [mekanismelements:rotary/potassium_hydroxide (+1)]
+block	mekanismelements:potassium_iodide	Liquid Potassium Iodide	hardness 100	recipe mekanism:chemical_infusing×1, mekanism:rotary×1 [mekanismelements:chemical_infusing/potassium_iodide (+1)]
+block	mekanismelements:seawater	Seawater	hardness 100	recipe mekanism:rotary×1 [mekanismelements:rotary/seawater]
+block	mekanismelements:strontium	Liquid Strontium	hardness 100	recipe mekanism:activating×1, mekanism:rotary×1, mekanismelements:radiation_irradiating×1 [mekanismelements:activating/strontium (+2)]
+block	mekanismelements:superheated_helium	Liquid Superheated Helium	hardness 100	recipe mekanism:rotary×1 [mekanismelements:rotary/superheated_helium]
+block	mekanismelements:xenon	Liquid Xenon	hardness 100	recipe mekanism:centrifuging×1, mekanism:rotary×1 [mekanismelements:centrifuging/xenon (+1)]
+block	mekanismelements:yttrium	Liquid Yttrium	hardness 100	recipe mekanism:reaction×1, mekanism:rotary×1 [mekanismelements:reaction/yttrium (+1)]
+chemical	mekanismelements:americium	Americium		registry mekanism:chemical
+chemical	mekanismelements:ammonia	Ammonia		registry mekanism:chemical
+chemical	mekanismelements:ammonium_nitrate	Ammonium Nitrate		registry mekanism:chemical
+chemical	mekanismelements:ammonium_nitrate_solution	Ammonium Nitrate Solution		registry mekanism:chemical
+chemical	mekanismelements:aqua_regia	Aqua Regia		registry mekanism:chemical
+chemical	mekanismelements:beryllium	Beryllium		registry mekanism:chemical
+chemical	mekanismelements:bromine	Bromine		registry mekanism:chemical
+chemical	mekanismelements:californium	Californium		registry mekanism:chemical
+chemical	mekanismelements:compressed_air	Compressed Air		registry mekanism:chemical
+chemical	mekanismelements:curium	Curium		registry mekanism:chemical
+chemical	mekanismelements:dissolved_spent_nuclear_waste	Dissolved Spent Nuclear Waste		registry mekanism:chemical
+chemical	mekanismelements:helium	Helium		registry mekanism:chemical
+chemical	mekanismelements:hydrogen_cyanide	Hydrogen Cyanide		registry mekanism:chemical
+chemical	mekanismelements:iodine	Iodine		registry mekanism:chemical
+chemical	mekanismelements:methane	Methane		registry mekanism:chemical
+chemical	mekanismelements:netherite_acid	Netherite Acid		registry mekanism:chemical
+chemical	mekanismelements:nitric_acid	Nitric Acid		registry mekanism:chemical
+chemical	mekanismelements:nitric_oxide	Nitric Oxide		registry mekanism:chemical
+chemical	mekanismelements:nitrogen	Nitrogen		registry mekanism:chemical
+chemical	mekanismelements:nitrogen_dioxide	Nitrogen Dioxide		registry mekanism:chemical
+chemical	mekanismelements:potassium_chloride	Potassium Chloride		registry mekanism:chemical
+chemical	mekanismelements:potassium_cyanide	Potassium Cyanide		registry mekanism:chemical
+chemical	mekanismelements:potassium_hydroxide	Potassium Hydroxide		registry mekanism:chemical
+chemical	mekanismelements:potassium_iodide	Potassium Iodide		registry mekanism:chemical
+chemical	mekanismelements:seawater	Gaseous Seawater		registry mekanism:chemical
+chemical	mekanismelements:strontium	Strontium		registry mekanism:chemical
+chemical	mekanismelements:superheated_helium	Superheated Helium		registry mekanism:chemical
+chemical	mekanismelements:xenon	Xenon		registry mekanism:chemical
+chemical	mekanismelements:yttrium	Yttrium		registry mekanism:chemical
+effect	mekanismelements:radiation_resistance	Radiation Resistance
+effect	mekanismelements:sensory_paralysis	Sensory Paralysis
+item	mekanismelements:adsorption_separator	Adsorption Separator		recipe crafting_shaped×1 [mekanismelements:adsorption_separator]; mined mekanismelements:adsorption_separator	2: mekanismelements:chemical_demolition_machine, mekanismelements:infinity_ore_reprocessing
+item	mekanismelements:air_compressor	Air Compressor		recipe crafting_shaped×1 [mekanismelements:air_compressor]; mined mekanismelements:air_compressor
+item	mekanismelements:ammonia_bucket	Liquid Ammonia Bucket
+item	mekanismelements:ammonium_nitrate_bucket	Liquid Ammonium Nitrate Bucket
+item	mekanismelements:ammonium_nitrate_solution_bucket	Liquid Ammonium Nitrate Solution Bucket
+item	mekanismelements:antimatter_fluid_bucket	Liquid Antimatter Bucket
+item	mekanismelements:aqua_high_quality_concrete	Aqua High-Quality Concrete		recipe crafting_shaped×1 [mekanismelements:aqua_high_quality_concrete]; mined mekanismelements:aqua_high_quality_concrete	4: mekanismelements:aqua_high_quality_concrete_slab, mekanismelements:aqua_high_quality_concrete_stairs (+2)
+item	mekanismelements:aqua_high_quality_concrete_slab	Aqua High-Quality Concrete Slab		recipe crafting_shaped×1, stonecutting×1 [mekanismelements:aqua_high_quality_concrete_slab (+1)]; mined mekanismelements:aqua_high_quality_concrete_slab
+item	mekanismelements:aqua_high_quality_concrete_stairs	Aqua High-Quality Concrete Stairs		recipe crafting_shaped×1, stonecutting×1 [mekanismelements:aqua_high_quality_concrete_stairs (+1)]; mined mekanismelements:aqua_high_quality_concrete_stairs
+item	mekanismelements:beryllium_bucket	Liquid Beryllium Bucket
+item	mekanismelements:black_high_quality_concrete	Black High-Quality Concrete		recipe crafting_shaped×1 [mekanismelements:black_high_quality_concrete]; mined mekanismelements:black_high_quality_concrete	4: mekanismelements:black_high_quality_concrete_slab, mekanismelements:black_high_quality_concrete_stairs (+2)
+item	mekanismelements:black_high_quality_concrete_slab	Black High-Quality Concrete Slab		recipe crafting_shaped×1, stonecutting×1 [mekanismelements:black_high_quality_concrete_slab (+1)]; mined mekanismelements:black_high_quality_concrete_slab
+item	mekanismelements:black_high_quality_concrete_stairs	Black High-Quality Concrete Stairs		recipe crafting_shaped×1, stonecutting×1 [mekanismelements:black_high_quality_concrete_stairs (+1)]; mined mekanismelements:black_high_quality_concrete_stairs
+item	mekanismelements:blue_high_quality_concrete	Blue High-Quality Concrete		recipe crafting_shaped×1 [mekanismelements:blue_high_quality_concrete]; mined mekanismelements:blue_high_quality_concrete	4: mekanismelements:blue_high_quality_concrete_slab, mekanismelements:blue_high_quality_concrete_stairs (+2)
+item	mekanismelements:blue_high_quality_concrete_slab	Blue High-Quality Concrete Slab		recipe crafting_shaped×1, stonecutting×1 [mekanismelements:blue_high_quality_concrete_slab (+1)]; mined mekanismelements:blue_high_quality_concrete_slab
+item	mekanismelements:blue_high_quality_concrete_stairs	Blue High-Quality Concrete Stairs		recipe crafting_shaped×1, stonecutting×1 [mekanismelements:blue_high_quality_concrete_stairs (+1)]; mined mekanismelements:blue_high_quality_concrete_stairs
+item	mekanismelements:bromine_bucket	Liquid Bromine Bucket
+item	mekanismelements:brown_high_quality_concrete	Brown High-Quality Concrete		recipe crafting_shaped×1 [mekanismelements:brown_high_quality_concrete]; mined mekanismelements:brown_high_quality_concrete	4: mekanismelements:brown_high_quality_concrete_slab, mekanismelements:brown_high_quality_concrete_stairs (+2)
+item	mekanismelements:brown_high_quality_concrete_slab	Brown High-Quality Concrete Slab		recipe crafting_shaped×1, stonecutting×1 [mekanismelements:brown_high_quality_concrete_slab (+1)]; mined mekanismelements:brown_high_quality_concrete_slab
+item	mekanismelements:brown_high_quality_concrete_stairs	Brown High-Quality Concrete Stairs		recipe crafting_shaped×1, stonecutting×1 [mekanismelements:brown_high_quality_concrete_stairs (+1)]; mined mekanismelements:brown_high_quality_concrete_stairs
+item	mekanismelements:chemical_demolition_machine	Chemical Demolition Machine		recipe crafting_shaped×1 [mekanismelements:chemical_demolition_machine]; mined mekanismelements:chemical_demolition_machine
+item	mekanismelements:clump_high_quality_concrete	High-Quality Concrete Clump		recipe mekanism:injecting×1 [mekanismelements:injecting/high_quality_concrete/high_quality_concrete]	2: mekanismelements:high_quality_concrete, mekanismelements:radiation_irradiator
+item	mekanismelements:clump_high_quality_concrete_aqua	Aqua High-Quality Concrete Clump		recipe mekanism:injecting×1 [mekanismelements:injecting/high_quality_concrete/high_quality_concrete_aqua]	1: mekanismelements:aqua_high_quality_concrete
+item	mekanismelements:clump_high_quality_concrete_black	Black High-Quality Concrete Clump		recipe mekanism:injecting×1 [mekanismelements:injecting/high_quality_concrete/high_quality_concrete_black]	1: mekanismelements:black_high_quality_concrete
+item	mekanismelements:clump_high_quality_concrete_blue	Blue High-Quality Concrete Clump		recipe mekanism:injecting×1 [mekanismelements:injecting/high_quality_concrete/high_quality_concrete_blue]	1: mekanismelements:blue_high_quality_concrete
+item	mekanismelements:clump_high_quality_concrete_brown	Brown High-Quality Concrete Clump		recipe mekanism:injecting×1 [mekanismelements:injecting/high_quality_concrete/high_quality_concrete_brown]	1: mekanismelements:brown_high_quality_concrete
+item	mekanismelements:clump_high_quality_concrete_cyan	Cyan High-Quality Concrete Clump		recipe mekanism:injecting×1 [mekanismelements:injecting/high_quality_concrete/high_quality_concrete_cyan]	1: mekanismelements:cyan_high_quality_concrete
+item	mekanismelements:clump_high_quality_concrete_dark_red	Dark Red High-Quality Concrete Clump		recipe mekanism:injecting×1 [mekanismelements:injecting/high_quality_concrete/high_quality_concrete_dark_red]	1: mekanismelements:dark_red_high_quality_concrete
+item	mekanismelements:clump_high_quality_concrete_gray	Gray High-Quality Concrete Clump		recipe mekanism:injecting×1 [mekanismelements:injecting/high_quality_concrete/high_quality_concrete_gray]	1: mekanismelements:gray_high_quality_concrete
+item	mekanismelements:clump_high_quality_concrete_green	Green High-Quality Concrete Clump		recipe mekanism:injecting×1 [mekanismelements:injecting/high_quality_concrete/high_quality_concrete_green]	1: mekanismelements:green_high_quality_concrete
+item	mekanismelements:clump_high_quality_concrete_light_blue	Light Blue High-Quality Concrete Clump		recipe mekanism:injecting×1 [mekanismelements:injecting/high_quality_concrete/high_quality_concrete_light_blue]	1: mekanismelements:light_blue_high_quality_concrete
+item	mekanismelements:clump_high_quality_concrete_light_gray	Light Gray High-Quality Concrete Clump		recipe mekanism:injecting×1 [mekanismelements:injecting/high_quality_concrete/high_quality_concrete_light_gray]	1: mekanismelements:light_gray_high_quality_concrete
+item	mekanismelements:clump_high_quality_concrete_lime	Lime High-Quality Concrete Clump		recipe mekanism:injecting×1 [mekanismelements:injecting/high_quality_concrete/high_quality_concrete_lime]	1: mekanismelements:lime_high_quality_concrete
+item	mekanismelements:clump_high_quality_concrete_magenta	Magenta High-Quality Concrete Clump		recipe mekanism:injecting×2 [mekanismelements:injecting/high_quality_concrete/high_quality_concrete_magenta (+1)]	1: mekanismelements:magenta_high_quality_concrete
+item	mekanismelements:clump_high_quality_concrete_orange	Orange High-Quality Concrete Clump		recipe mekanism:injecting×1 [mekanismelements:injecting/high_quality_concrete/high_quality_concrete_orange]	1: mekanismelements:orange_high_quality_concrete
+item	mekanismelements:clump_high_quality_concrete_pink	Pink High-Quality Concrete Clump		recipe mekanism:injecting×1 [mekanismelements:injecting/high_quality_concrete/high_quality_concrete_pink]	1: mekanismelements:pink_high_quality_concrete
+item	mekanismelements:clump_high_quality_concrete_purple	Purple High-Quality Concrete Clump		recipe mekanism:injecting×1 [mekanismelements:injecting/high_quality_concrete/high_quality_concrete_purple]	1: mekanismelements:purple_high_quality_concrete
+item	mekanismelements:clump_high_quality_concrete_red	Red High-Quality Concrete Clump		recipe mekanism:injecting×1 [mekanismelements:injecting/high_quality_concrete/high_quality_concrete_red]	1: mekanismelements:red_high_quality_concrete
+item	mekanismelements:clump_high_quality_concrete_white	White High-Quality Concrete Clump		recipe mekanism:injecting×1 [mekanismelements:injecting/high_quality_concrete/high_quality_concrete_white]	1: mekanismelements:white_high_quality_concrete
+item	mekanismelements:clump_high_quality_concrete_yellow	Yellow High-Quality Concrete Clump		recipe mekanism:injecting×1 [mekanismelements:injecting/high_quality_concrete/high_quality_concrete_yellow]	1: mekanismelements:yellow_high_quality_concrete
+item	mekanismelements:compressed_air_bucket	Liquid Compressed Air Bucket
+item	mekanismelements:cyan_high_quality_concrete	Cyan High-Quality Concrete		recipe crafting_shaped×1 [mekanismelements:cyan_high_quality_concrete]; mined mekanismelements:cyan_high_quality_concrete	4: mekanismelements:cyan_high_quality_concrete_slab, mekanismelements:cyan_high_quality_concrete_stairs (+2)
+item	mekanismelements:cyan_high_quality_concrete_slab	Cyan High-Quality Concrete Slab		recipe crafting_shaped×1, stonecutting×1 [mekanismelements:cyan_high_quality_concrete_slab (+1)]; mined mekanismelements:cyan_high_quality_concrete_slab
+item	mekanismelements:cyan_high_quality_concrete_stairs	Cyan High-Quality Concrete Stairs		recipe crafting_shaped×1, stonecutting×1 [mekanismelements:cyan_high_quality_concrete_stairs (+1)]; mined mekanismelements:cyan_high_quality_concrete_stairs
+item	mekanismelements:dark_red_high_quality_concrete	Dark Red High-Quality Concrete		recipe crafting_shaped×1 [mekanismelements:dark_red_high_quality_concrete]; mined mekanismelements:dark_red_high_quality_concrete	4: mekanismelements:dark_red_high_quality_concrete_slab, mekanismelements:dark_red_high_quality_concrete_stairs (+2)
+item	mekanismelements:dark_red_high_quality_concrete_slab	Dark Red High-Quality Concrete Slab		recipe crafting_shaped×1, stonecutting×1 [mekanismelements:dark_red_high_quality_concrete_slab (+1)]; mined mekanismelements:dark_red_high_quality_concrete_slab
+item	mekanismelements:dark_red_high_quality_concrete_stairs	Dark Red High-Quality Concrete Stairs		recipe crafting_shaped×1, stonecutting×1 [mekanismelements:dark_red_high_quality_concrete_stairs (+1)]; mined mekanismelements:dark_red_high_quality_concrete_stairs
+item	mekanismelements:dust_beryllium	Beryllium Dust		recipe ars_nouveau:crush×1, mekanism:crushing×1, mekanism:crystallizing×1, mekanism:injecting×1 (+1) [ars_unification:crush/mekanismelements/crushing/beryllium_dust (+4)]	11: alchemistry:dissolver/dusts/beryllium, irons_spellbooks:filling/arcane_essence (+9)
+item	mekanismelements:dust_calcium_oxide	Calcium Oxide Dust		recipe mekanism:reaction×1, smelting×8 [mekanism_utilities:smelting/calcium_oxide_dust (+8)]	2: mekanism_utilities:metallurgic_infusing/calcium_carbide_dust, mekanismelements:powder_high_quality_concrete
+item	mekanismelements:gray_high_quality_concrete	Gray High-Quality Concrete		recipe crafting_shaped×1 [mekanismelements:gray_high_quality_concrete]; mined mekanismelements:gray_high_quality_concrete	4: mekanismelements:gray_high_quality_concrete_slab, mekanismelements:gray_high_quality_concrete_stairs (+2)
+item	mekanismelements:gray_high_quality_concrete_slab	Gray High-Quality Concrete Slab		recipe crafting_shaped×1, stonecutting×1 [mekanismelements:gray_high_quality_concrete_slab (+1)]; mined mekanismelements:gray_high_quality_concrete_slab
+item	mekanismelements:gray_high_quality_concrete_stairs	Gray High-Quality Concrete Stairs		recipe crafting_shaped×1, stonecutting×1 [mekanismelements:gray_high_quality_concrete_stairs (+1)]; mined mekanismelements:gray_high_quality_concrete_stairs
+item	mekanismelements:green_high_quality_concrete	Green High-Quality Concrete		recipe crafting_shaped×1 [mekanismelements:green_high_quality_concrete]; mined mekanismelements:green_high_quality_concrete	4: mekanismelements:green_high_quality_concrete_slab, mekanismelements:green_high_quality_concrete_stairs (+2)
+item	mekanismelements:green_high_quality_concrete_slab	Green High-Quality Concrete Slab		recipe crafting_shaped×1, stonecutting×1 [mekanismelements:green_high_quality_concrete_slab (+1)]; mined mekanismelements:green_high_quality_concrete_slab
+item	mekanismelements:green_high_quality_concrete_stairs	Green High-Quality Concrete Stairs		recipe crafting_shaped×1, stonecutting×1 [mekanismelements:green_high_quality_concrete_stairs (+1)]; mined mekanismelements:green_high_quality_concrete_stairs
+item	mekanismelements:helium_bucket	Liquid Helium Bucket
+item	mekanismelements:high_performance_adsorbent	High Performance Absorbent		recipe crafting_shaped×1 [mekanismelements:high_performance_adsorbent]	8: mekanismelements:high_performance_adsorbent_beryllium, mekanismelements:high_performance_adsorbent_copper (+6)
+item	mekanismelements:high_performance_adsorbent_beryllium	Beryllium High Performance Absorbent		recipe crafting_shaped×1 [mekanismelements:high_performance_adsorbent_beryllium]	1: mekanismelements:adsorption/beryllium
+item	mekanismelements:high_performance_adsorbent_copper	Copper High Performance Absorbent		recipe crafting_shaped×1 [mekanismelements:high_performance_adsorbent_copper]	1: mekanismelements:adsorption/dirty_copper
+item	mekanismelements:high_performance_adsorbent_gold	Gold High Performance Absorbent		recipe crafting_shaped×1 [mekanismelements:high_performance_adsorbent_gold]	1: mekanismelements:adsorption/dirty_gold
+item	mekanismelements:high_performance_adsorbent_iron	Iron High Performance Absorbent		recipe crafting_shaped×1 [mekanismelements:high_performance_adsorbent_iron]	1: mekanismelements:adsorption/dirty_iron
+item	mekanismelements:high_performance_adsorbent_lead	Lead High Performance Absorbent		recipe crafting_shaped×1 [mekanismelements:high_performance_adsorbent_lead]	1: mekanismelements:adsorption/dirty_lead
+item	mekanismelements:high_performance_adsorbent_osmium	Osmium High Performance Absorbent		recipe crafting_shaped×1 [mekanismelements:high_performance_adsorbent_osmium]	1: mekanismelements:adsorption/dirty_osmium
+item	mekanismelements:high_performance_adsorbent_tin	Tin High Performance Absorbent		recipe crafting_shaped×1 [mekanismelements:high_performance_adsorbent_tin]	1: mekanismelements:adsorption/dirty_tin
+item	mekanismelements:high_performance_adsorbent_uranium	Uranium High Performance Absorbent		recipe crafting_shaped×1 [mekanismelements:high_performance_adsorbent_uranium]	1: mekanismelements:adsorption/dirty_uranium
+item	mekanismelements:high_quality_concrete	High-Quality Concrete		recipe crafting_shaped×1 [mekanismelements:high_quality_concrete]; mined mekanismelements:high_quality_concrete	4: mekanismelements:high_quality_concrete_slab, mekanismelements:high_quality_concrete_stairs (+2)
+item	mekanismelements:high_quality_concrete_slab	High-Quality Concrete Slab		recipe crafting_shaped×1, stonecutting×1 [mekanismelements:high_quality_concrete_slab (+1)]; mined mekanismelements:high_quality_concrete_slab
+item	mekanismelements:high_quality_concrete_stairs	High-Quality Concrete Stairs		recipe crafting_shaped×1, stonecutting×1 [mekanismelements:high_quality_concrete_stairs (+1)]; mined mekanismelements:high_quality_concrete_stairs
+item	mekanismelements:hydrogen_cyanide_bucket	Liquid Hydrogen Cyanide Bucket
+item	mekanismelements:infinity_ore_reprocessing	Infinity Ore Reprocessing		recipe crafting_shaped×1 [mekanismelements:infinity_ore_reprocessing]
+item	mekanismelements:ingot_beryllium	Beryllium Ingot		recipe blasting×1, smelting×1 [mekanismelements:blasting/beryllium_ingot_from_dust (+1)]	37: advanced_ae:eaelargeappupgrade, advanced_ae:smallappupgrade (+35)
+item	mekanismelements:iodine_bucket	Liquid Iodine Bucket
+item	mekanismelements:light_blue_high_quality_concrete	Light Blue High-Quality Concrete		recipe crafting_shaped×1 [mekanismelements:light_blue_high_quality_concrete]; mined mekanismelements:light_blue_high_quality_concrete	4: mekanismelements:light_blue_high_quality_concrete_slab, mekanismelements:light_blue_high_quality_concrete_stairs (+2)
+item	mekanismelements:light_blue_high_quality_concrete_slab	Light Blue High-Quality Concrete Slab		recipe crafting_shaped×1, stonecutting×1 [mekanismelements:light_blue_high_quality_concrete_slab (+1)]; mined mekanismelements:light_blue_high_quality_concrete_slab
+item	mekanismelements:light_blue_high_quality_concrete_stairs	Light Blue High-Quality Concrete Stairs		recipe crafting_shaped×1, stonecutting×1 [mekanismelements:light_blue_high_quality_concrete_stairs (+1)]; mined mekanismelements:light_blue_high_quality_concrete_stairs
+item	mekanismelements:light_gray_high_quality_concrete	Light Gray High-Quality Concrete		recipe crafting_shaped×1 [mekanismelements:light_gray_high_quality_concrete]; mined mekanismelements:light_gray_high_quality_concrete	4: mekanismelements:light_gray_high_quality_concrete_slab, mekanismelements:light_gray_high_quality_concrete_stairs (+2)
+item	mekanismelements:light_gray_high_quality_concrete_slab	Light Gray High-Quality Concrete Slab		recipe crafting_shaped×1, stonecutting×1 [mekanismelements:light_gray_high_quality_concrete_slab (+1)]; mined mekanismelements:light_gray_high_quality_concrete_slab
+item	mekanismelements:light_gray_high_quality_concrete_stairs	Light Gray High-Quality Concrete Stairs		recipe crafting_shaped×1, stonecutting×1 [mekanismelements:light_gray_high_quality_concrete_stairs (+1)]; mined mekanismelements:light_gray_high_quality_concrete_stairs
+item	mekanismelements:lime_high_quality_concrete	Lime High-Quality Concrete		recipe crafting_shaped×1 [mekanismelements:lime_high_quality_concrete]; mined mekanismelements:lime_high_quality_concrete	4: mekanismelements:lime_high_quality_concrete_slab, mekanismelements:lime_high_quality_concrete_stairs (+2)
+item	mekanismelements:lime_high_quality_concrete_slab	Lime High-Quality Concrete Slab		recipe crafting_shaped×1, stonecutting×1 [mekanismelements:lime_high_quality_concrete_slab (+1)]; mined mekanismelements:lime_high_quality_concrete_slab
+item	mekanismelements:lime_high_quality_concrete_stairs	Lime High-Quality Concrete Stairs		recipe crafting_shaped×1, stonecutting×1 [mekanismelements:lime_high_quality_concrete_stairs (+1)]; mined mekanismelements:lime_high_quality_concrete_stairs
+item	mekanismelements:magenta_high_quality_concrete	Magenta High-Quality Concrete		recipe crafting_shaped×1 [mekanismelements:magenta_high_quality_concrete]; mined mekanismelements:magenta_high_quality_concrete	4: mekanismelements:magenta_high_quality_concrete_slab, mekanismelements:magenta_high_quality_concrete_stairs (+2)
+item	mekanismelements:magenta_high_quality_concrete_slab	Magenta High-Quality Concrete Slab		recipe crafting_shaped×1, stonecutting×1 [mekanismelements:magenta_high_quality_concrete_slab (+1)]; mined mekanismelements:magenta_high_quality_concrete_slab
+item	mekanismelements:magenta_high_quality_concrete_stairs	Magenta High-Quality Concrete Stairs		recipe crafting_shaped×1, stonecutting×1 [mekanismelements:magenta_high_quality_concrete_stairs (+1)]; mined mekanismelements:magenta_high_quality_concrete_stairs
+item	mekanismelements:methane_bucket	Liquid Methane Bucket
+item	mekanismelements:nitric_acid_bucket	Liquid Nitric Acid Bucket
+item	mekanismelements:nitric_oxide_bucket	Liquid Nitric Oxide Bucket
+item	mekanismelements:nitrogen_bucket	Liquid Nitrogen Bucket
+item	mekanismelements:nitrogen_dioxide_bucket	Liquid Nitrogen Dioxide Bucket
+item	mekanismelements:orange_high_quality_concrete	Orange High-Quality Concrete		recipe crafting_shaped×1 [mekanismelements:orange_high_quality_concrete]; mined mekanismelements:orange_high_quality_concrete	4: mekanismelements:orange_high_quality_concrete_slab, mekanismelements:orange_high_quality_concrete_stairs (+2)
+item	mekanismelements:orange_high_quality_concrete_slab	Orange High-Quality Concrete Slab		recipe crafting_shaped×1, stonecutting×1 [mekanismelements:orange_high_quality_concrete_slab (+1)]; mined mekanismelements:orange_high_quality_concrete_slab
+item	mekanismelements:orange_high_quality_concrete_stairs	Orange High-Quality Concrete Stairs		recipe crafting_shaped×1, stonecutting×1 [mekanismelements:orange_high_quality_concrete_stairs (+1)]; mined mekanismelements:orange_high_quality_concrete_stairs
+item	mekanismelements:pellet_neutron_source	Neutron Source Pellet		recipe mekanism:reaction×1, mekanism_utilities:small_digital_reaction_chamber×1 [mekanism_utilities:small_digital_reaction_chamber/neutron_source_pellet (+1)]	6: mekanismelements:radiation_irradiating/americium, mekanismelements:radiation_irradiating/californium (+4)
+item	mekanismelements:pink_high_quality_concrete	Pink High-Quality Concrete		recipe crafting_shaped×1 [mekanismelements:pink_high_quality_concrete]; mined mekanismelements:pink_high_quality_concrete	4: mekanismelements:pink_high_quality_concrete_slab, mekanismelements:pink_high_quality_concrete_stairs (+2)
+item	mekanismelements:pink_high_quality_concrete_slab	Pink High-Quality Concrete Slab		recipe crafting_shaped×1, stonecutting×1 [mekanismelements:pink_high_quality_concrete_slab (+1)]; mined mekanismelements:pink_high_quality_concrete_slab
+item	mekanismelements:pink_high_quality_concrete_stairs	Pink High-Quality Concrete Stairs		recipe crafting_shaped×1, stonecutting×1 [mekanismelements:pink_high_quality_concrete_stairs (+1)]; mined mekanismelements:pink_high_quality_concrete_stairs
+item	mekanismelements:potassium_chloride_bucket	Liquid Potassium Chloride Bucket
+item	mekanismelements:potassium_cyanide_bucket	Liquid Potassium Cyanide Bucket
+item	mekanismelements:potassium_hydroxide_bucket	Liquid Potassium Hydroxide Bucket
+item	mekanismelements:potassium_iodide_bucket	Liquid Potassium Iodide Bucket
+item	mekanismelements:powder_high_quality_concrete	High-Quality Concrete Powder		recipe crafting_shapeless×1 [mekanismelements:powder_high_quality_concrete]	23: mekanism_utilities:crafting/hq_concreate/aqua_powder, mekanism_utilities:crafting/hq_concreate/dark_red_powder (+21)
+item	mekanismelements:powder_high_quality_concrete_aqua	Aqua High-Quality Concrete Powder		recipe crafting_shapeless×2, mekanism:painting×1 [mekanism_utilities:crafting/hq_concreate/aqua_powder (+2)]	1: mekanismelements:injecting/high_quality_concrete/high_quality_concrete_aqua
+item	mekanismelements:powder_high_quality_concrete_black	Black High-Quality Concrete Powder		recipe crafting_shapeless×1 [mekanismelements:powder_high_quality_concrete_black]	1: mekanismelements:injecting/high_quality_concrete/high_quality_concrete_black
+item	mekanismelements:powder_high_quality_concrete_blue	Blue High-Quality Concrete Powder		recipe crafting_shapeless×1 [mekanismelements:powder_high_quality_concrete_blue]	1: mekanismelements:injecting/high_quality_concrete/high_quality_concrete_blue
+item	mekanismelements:powder_high_quality_concrete_brown	Brown High-Quality Concrete Powder		recipe crafting_shapeless×1 [mekanismelements:powder_high_quality_concrete_brown]	1: mekanismelements:injecting/high_quality_concrete/high_quality_concrete_brown
+item	mekanismelements:powder_high_quality_concrete_cyan	Cyan High-Quality Concrete Powder		recipe crafting_shapeless×1 [mekanismelements:powder_high_quality_concrete_cyan]	1: mekanismelements:injecting/high_quality_concrete/high_quality_concrete_cyan
+item	mekanismelements:powder_high_quality_concrete_dark_red	Dark Red High-Quality Concrete Powder		recipe crafting_shapeless×2, mekanism:painting×1 [mekanism_utilities:crafting/hq_concreate/dark_red_powder (+2)]	1: mekanismelements:injecting/high_quality_concrete/high_quality_concrete_dark_red
+item	mekanismelements:powder_high_quality_concrete_gray	Gray High-Quality Concrete Powder		recipe crafting_shapeless×1 [mekanismelements:powder_high_quality_concrete_gray]	1: mekanismelements:injecting/high_quality_concrete/high_quality_concrete_gray
+item	mekanismelements:powder_high_quality_concrete_green	Green High-Quality Concrete Powder		recipe crafting_shapeless×1 [mekanismelements:powder_high_quality_concrete_green]	1: mekanismelements:injecting/high_quality_concrete/high_quality_concrete_green
+item	mekanismelements:powder_high_quality_concrete_light_blue	Light Blue High-Quality Concrete Powder		recipe crafting_shapeless×1 [mekanismelements:powder_high_quality_concrete_light_blue]	1: mekanismelements:injecting/high_quality_concrete/high_quality_concrete_light_blue
+item	mekanismelements:powder_high_quality_concrete_light_gray	Light Gray High-Quality Concrete Powder		recipe crafting_shapeless×1 [mekanismelements:powder_high_quality_concrete_light_gray]	1: mekanismelements:injecting/high_quality_concrete/high_quality_concrete_light_gray
+item	mekanismelements:powder_high_quality_concrete_lime	Lime High-Quality Concrete Powder		recipe crafting_shapeless×1 [mekanismelements:powder_high_quality_concrete_lime]	1: mekanismelements:injecting/high_quality_concrete/high_quality_concrete_lime
+item	mekanismelements:powder_high_quality_concrete_magenta	Magenta High-Quality Concrete Powder		recipe crafting_shapeless×1 [mekanismelements:powder_high_quality_concrete_magenta]	2: mekanismelements:injecting/high_quality_concrete/high_quality_concrete_magenta, mekanismelements:injecting/high_quality_concrete/high_quality_concrete_magenta_alt
+item	mekanismelements:powder_high_quality_concrete_orange	Orange High-Quality Concrete Powder		recipe crafting_shapeless×1 [mekanismelements:powder_high_quality_concrete_orange]	1: mekanismelements:injecting/high_quality_concrete/high_quality_concrete_orange
+item	mekanismelements:powder_high_quality_concrete_pink	Pink High-Quality Concrete Powder		recipe crafting_shapeless×1 [mekanismelements:powder_high_quality_concrete_pink]	1: mekanismelements:injecting/high_quality_concrete/high_quality_concrete_pink
+item	mekanismelements:powder_high_quality_concrete_purple	Purple High-Quality Concrete Powder		recipe crafting_shapeless×1 [mekanismelements:powder_high_quality_concrete_purple]	1: mekanismelements:injecting/high_quality_concrete/high_quality_concrete_purple
+item	mekanismelements:powder_high_quality_concrete_red	Red High-Quality Concrete Powder		recipe crafting_shapeless×1 [mekanismelements:powder_high_quality_concrete_red]	1: mekanismelements:injecting/high_quality_concrete/high_quality_concrete_red
+item	mekanismelements:powder_high_quality_concrete_white	White High-Quality Concrete Powder		recipe crafting_shapeless×1 [mekanismelements:powder_high_quality_concrete_white]	1: mekanismelements:injecting/high_quality_concrete/high_quality_concrete_white
+item	mekanismelements:powder_high_quality_concrete_yellow	Yellow High-Quality Concrete Powder		recipe crafting_shapeless×1 [mekanismelements:powder_high_quality_concrete_yellow]	1: mekanismelements:injecting/high_quality_concrete/high_quality_concrete_yellow
+item	mekanismelements:purple_high_quality_concrete	Purple High-Quality Concrete		recipe crafting_shaped×1 [mekanismelements:purple_high_quality_concrete]; mined mekanismelements:purple_high_quality_concrete	4: mekanismelements:purple_high_quality_concrete_slab, mekanismelements:purple_high_quality_concrete_stairs (+2)
+item	mekanismelements:purple_high_quality_concrete_slab	Purple High-Quality Concrete Slab		recipe crafting_shaped×1, stonecutting×1 [mekanismelements:purple_high_quality_concrete_slab (+1)]; mined mekanismelements:purple_high_quality_concrete_slab
+item	mekanismelements:purple_high_quality_concrete_stairs	Purple High-Quality Concrete Stairs		recipe crafting_shaped×1, stonecutting×1 [mekanismelements:purple_high_quality_concrete_stairs (+1)]; mined mekanismelements:purple_high_quality_concrete_stairs
+item	mekanismelements:radiation_irradiator	Radiation Irradiator		recipe crafting_shaped×1 [mekanismelements:radiation_irradiator]; mined mekanismelements:radiation_irradiator
+item	mekanismelements:red_high_quality_concrete	Red High-Quality Concrete		recipe crafting_shaped×1 [mekanismelements:red_high_quality_concrete]; mined mekanismelements:red_high_quality_concrete	4: mekanismelements:red_high_quality_concrete_slab, mekanismelements:red_high_quality_concrete_stairs (+2)
+item	mekanismelements:red_high_quality_concrete_slab	Red High-Quality Concrete Slab		recipe crafting_shaped×1, stonecutting×1 [mekanismelements:red_high_quality_concrete_slab (+1)]; mined mekanismelements:red_high_quality_concrete_slab
+item	mekanismelements:red_high_quality_concrete_stairs	Red High-Quality Concrete Stairs		recipe crafting_shaped×1, stonecutting×1 [mekanismelements:red_high_quality_concrete_stairs (+1)]; mined mekanismelements:red_high_quality_concrete_stairs
+item	mekanismelements:seawater_bucket	Seawater Bucket
+item	mekanismelements:seawater_pump	Seawater Pump		recipe crafting_shaped×1 [mekanismelements:seawater_pump]; mined mekanismelements:seawater_pump	1: mekanismelements:infinity_ore_reprocessing
+item	mekanismelements:strontium_bucket	Liquid Strontium Bucket
+item	mekanismelements:superheated_helium_bucket	Liquid Superheated Helium Bucket
+item	mekanismelements:syringe	Syringe		recipe crafting_shaped×1 [mekanismelements:syringe]	4: mekanismelements:guide_book, mekanismelements:injecting/syringe_anesthetic (+2)
+item	mekanismelements:syringe_anesthetic	Anesthetic Syringe		recipe mekanism:injecting×1 [mekanismelements:injecting/syringe_anesthetic]
+item	mekanismelements:syringe_flame_retardant	Flame Retardant Syringe		recipe mekanism:injecting×1 [mekanismelements:injecting/syringe_flame_retardant]
+item	mekanismelements:syringe_levitation	Levitation Syringe		recipe mekanism:injecting×1 [mekanismelements:injecting/syringe_levitation]
+item	mekanismelements:tablet_iodine	Iodine Tablet	nutrition 0, saturation 0	recipe mekanism:crystallizing×1 [mekanismelements:crystallizing/tablet_iodine]
+item	mekanismelements:white_high_quality_concrete	White High-Quality Concrete		recipe crafting_shaped×1 [mekanismelements:white_high_quality_concrete]; mined mekanismelements:white_high_quality_concrete	4: mekanismelements:stonecutting/white_high_quality_concrete_slab_alt, mekanismelements:stonecutting/white_high_quality_concrete_stairs_alt (+2)
+item	mekanismelements:white_high_quality_concrete_slab	White High-Quality Concrete Slab		recipe crafting_shaped×1, stonecutting×1 [mekanismelements:stonecutting/white_high_quality_concrete_slab_alt (+1)]; mined mekanismelements:white_high_quality_concrete_slab
+item	mekanismelements:white_high_quality_concrete_stairs	White High-Quality Concrete Stairs		recipe crafting_shaped×1, stonecutting×1 [mekanismelements:stonecutting/white_high_quality_concrete_stairs_alt (+1)]; mined mekanismelements:white_high_quality_concrete_stairs
+item	mekanismelements:xenon_bucket	Liquid Xenon Bucket
+item	mekanismelements:yellow_high_quality_concrete	Yellow High-Quality Concrete		recipe crafting_shaped×1 [mekanismelements:yellow_high_quality_concrete]; mined mekanismelements:yellow_high_quality_concrete	4: mekanismelements:stonecutting/yellow_high_quality_concrete_slab_alt, mekanismelements:stonecutting/yellow_high_quality_concrete_stairs_alt (+2)
+item	mekanismelements:yellow_high_quality_concrete_slab	Yellow High-Quality Concrete Slab		recipe crafting_shaped×1, stonecutting×1 [mekanismelements:stonecutting/yellow_high_quality_concrete_slab_alt (+1)]; mined mekanismelements:yellow_high_quality_concrete_slab
+item	mekanismelements:yellow_high_quality_concrete_stairs	Yellow High-Quality Concrete Stairs		recipe crafting_shaped×1, stonecutting×1 [mekanismelements:stonecutting/yellow_high_quality_concrete_stairs_alt (+1)]; mined mekanismelements:yellow_high_quality_concrete_stairs
+item	mekanismelements:yttrium_bucket	Liquid Yttrium Bucket

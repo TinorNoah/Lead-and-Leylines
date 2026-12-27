@@ -1,0 +1,111 @@
+kind	id	name	stats	obtain	used_in
+block	mowziesmobs:gong_part	block.mowziesmobs.gong_part	hardness 5
+effect	mowziesmobs:eclipsed	Eclipse
+effect	mowziesmobs:fragility	Fragility
+effect	mowziesmobs:frozen	Frozen
+effect	mowziesmobs:geomancy	Geomancy
+effect	mowziesmobs:moons_curse	effect.mowziesmobs.moons_curse
+effect	mowziesmobs:poison_resist	Poison Resistance
+effect	mowziesmobs:sunblock	Sunblock
+effect	mowziesmobs:suns_blessing	Sun's Blessing
+entity	mowziesmobs:baby_foliaath	Baby Foliaath	monster, health 1, damage 2
+entity	mowziesmobs:bluff	Bluff	monster, health 45, damage 18	structure spawns mowziesmobs:monastery; placed in compatstructures/compats/mowziesmobs:peace, mowziesmobs:monastery/interior/monastery_bluff, mowziesmobs:monastery/monastery_stairs_end_spawner	loot mowziesmobs:entities/bluff
+entity	mowziesmobs:elokosa_follower_howler	Elokosa	monster, health 17, damage 5
+entity	mowziesmobs:elokosa_howler	Elokosa Howler	monster, health 20, damage 6	spawns in 16 biomes: ars_elemental:flourishing_forest, biomeswevegone:crag_gardens, biomeswevegone:fragment_jungle (+13)
+entity	mowziesmobs:ferrous_wroughtnaut	Ferrous Wroughtnaut	monster, health 40, damage 30	placed in mowziesmobs:wroughtnaut_chamber	loot mowziesmobs:entities/ferrous_wroughtnaut
+entity	mowziesmobs:foliaath	Foliaath	monster, health 10, damage 8	spawns in 16 biomes: ars_elemental:flourishing_forest, biomeswevegone:crag_gardens, biomeswevegone:fragment_jungle (+13); placed in compatstructures/compats/mowziesmobs:garden	loot mowziesmobs:entities/foliaath
+entity	mowziesmobs:frostmaw	Frostmaw	monster, health 250, damage 10	placed in mowziesmobs:frostmaw_spawn	loot mowziesmobs:entities/frostmaw
+entity	mowziesmobs:grottol	Grottol	monster, health 20, damage 2	spawns in 541 biomes: ae2:spatial_storage, ars_elemental:blazing_forest, ars_elemental:cascading_forest (+538)	loot mowziesmobs:entities/grottol
+entity	mowziesmobs:lantern	Lantern	ambient, health 4, damage 2	spawns in 1 biomes: minecraft:dark_forest	loot mowziesmobs:entities/lantern
+entity	mowziesmobs:naga	Naga	monster, health 30, damage 4	spawns in 1 biomes: minecraft:stony_shore; placed in compatstructures/compats/mowziesmobs:naga_nest	loot mowziesmobs:entities/naga
+entity	mowziesmobs:sculptor	Tongbi, the Sculptor	misc, health 140, damage 10	placed in mowziesmobs:monastery/monastery_center	loot mowziesmobs:entities/sculptor
+entity	mowziesmobs:umvuthana	Umvuthana	monster, health 8, damage 3
+entity	mowziesmobs:umvuthana_crane	Umvuthana Crane	monster, health 8, damage 3
+entity	mowziesmobs:umvuthana_crane_player	Umvuthana Crane	monster, health 20, damage 7	placed in compatstructures/compats/mowziesmobs:camp
+entity	mowziesmobs:umvuthana_follower_player	Umvuthana	monster, health 20, damage 7	placed in compatstructures/compats/mowziesmobs:camp
+entity	mowziesmobs:umvuthana_follower_raptor	Umvuthana	monster, health 8, damage 3
+entity	mowziesmobs:umvuthana_raptor	Umvuthana Raptor	monster, health 10, damage 6	spawns in 14 biomes: biomeswevegone:araucaria_savanna, biomeswevegone:baobab_savanna, biomeswevegone:ironwood_gour (+11)
+entity	mowziesmobs:umvuthi	Umvuthi, the Sunbird	monster, health 150, damage 2		loot mowziesmobs:entities/umvuthi
+entity-other	mowziesmobs:axe_attack	entity.mowziesmobs.axe_attack	misc
+entity-other	mowziesmobs:block_swapper	entity.mowziesmobs.block_swapper	misc
+entity-other	mowziesmobs:block_swapper_tunneling	entity.mowziesmobs.block_swapper_tunneling	misc
+entity-other	mowziesmobs:boulder_platform	entity.mowziesmobs.boulder_platform	misc
+entity-other	mowziesmobs:boulder_platform_crumbling	entity.mowziesmobs.boulder_platform_crumbling	misc
+entity-other	mowziesmobs:boulder_projectile	entity.mowziesmobs.boulder_projectile	misc
+entity-other	mowziesmobs:camera_shake	entity.mowziesmobs.camera_shake	misc
+entity-other	mowziesmobs:dart	entity.mowziesmobs.dart	misc
+entity-other	mowziesmobs:earth_spike	entity.mowziesmobs.earth_spike	misc
+entity-other	mowziesmobs:falling_block	entity.mowziesmobs.falling_block	misc
+entity-other	mowziesmobs:fissure	entity.mowziesmobs.fissure	misc
+entity-other	mowziesmobs:fissure_piece	entity.mowziesmobs.fissure_piece	misc
+entity-other	mowziesmobs:frozen_controller	entity.mowziesmobs.frozen_controller	misc
+entity-other	mowziesmobs:ice_ball	entity.mowziesmobs.ice_ball	misc
+entity-other	mowziesmobs:ice_breath	entity.mowziesmobs.ice_breath	misc
+entity-other	mowziesmobs:pillar	entity.mowziesmobs.pillar	misc
+entity-other	mowziesmobs:pillar_piece	entity.mowziesmobs.pillar_piece	misc
+entity-other	mowziesmobs:pillar_sculptor	entity.mowziesmobs.pillar_sculptor	misc
+entity-other	mowziesmobs:poison_ball	entity.mowziesmobs.poison_ball	misc
+entity-other	mowziesmobs:rock_sling	entity.mowziesmobs.rock_sling	misc
+entity-other	mowziesmobs:solar_beam	entity.mowziesmobs.solar_beam	misc
+entity-other	mowziesmobs:sunstrike	entity.mowziesmobs.sunstrike	misc
+entity-other	mowziesmobs:super_nova	entity.mowziesmobs.super_nova	misc
+item	mowziesmobs:blowgun	Blowgun	durability 300	recipe crafting_shaped×1 [mowziesmobs:blowgun]
+item	mowziesmobs:bluff_rod	Bluff Rod		loot mowziesmobs:entities/bluff	1: mowzies_nouveau:glyph_geomantic_mass
+item	mowziesmobs:bluff_spawn_egg	Bluff Spawn Egg
+item	mowziesmobs:captured_grottol	Captured Grottol			2: mowziesmobs:grottol_blast, mowziesmobs:grottol_smelt
+item	mowziesmobs:clawed_log	Clawed Log		mined mowziesmobs:clawed_log	2: mowziesmobs:charcoal, mowziesmobs:jungle_planks_from_clawed_log
+item	mowziesmobs:dart	Dart		recipe crafting_shaped×1 [mowziesmobs:dart]
+item	mowziesmobs:earthrend_gauntlet	Earthrend Gauntlet	durability 400, attack_damage +5 mainhand, attack_speed -2.8 mainhand, epicfight:stamina -1.5 mainhand, epicfight_poise:poise_damage +150 mainhand, epicfight_poise:stance_damage +8 mainhand	loot mowziesmobs:entities/sculptor_test	3: mowzies_nouveau:glyph_boulder_lift, mowzies_nouveau:glyph_pillar_rise (+1)
+item	mowziesmobs:elokosa_howler_spawn_egg	Elokosa Howler Spawn Egg
+item	mowziesmobs:elokosa_paw_crescent	Paw of the Crescent Moon	durability 3	loot mowziesmobs:entities/elokosa	1: mowzies_nouveau:glyph_paw_crescent
+item	mowziesmobs:elokosa_paw_full	Paw of the Full Moon	durability 3	loot mowziesmobs:entities/elokosa	1: mowzies_nouveau:glyph_paw_full
+item	mowziesmobs:elokosa_paw_gibbous	Paw of the Gibbous Moon	durability 3	loot mowziesmobs:entities/elokosa	1: mowzies_nouveau:glyph_paw_gibbous
+item	mowziesmobs:elokosa_paw_half	Paw of the Half Moon	durability 3	loot mowziesmobs:entities/elokosa	1: mowzies_nouveau:glyph_paw_half
+item	mowziesmobs:elokosa_paw_new	Paw of the New Moon	durability 3	loot mowziesmobs:entities/elokosa	1: mowzies_nouveau:glyph_paw_new
+item	mowziesmobs:elokosa_spawn_egg	Elokosa Spawn Egg
+item	mowziesmobs:foliaath_seed	Foliaath Seed		loot mowziesmobs:entities/foliaath	18: alchemistry:dissolver/seeds, ars_nouveau:drygmy_charm (+16)
+item	mowziesmobs:foliaath_spawn_egg	Foliaath Spawn Egg
+item	mowziesmobs:frostmaw_spawn_egg	Frostmaw Spawn Egg
+item	mowziesmobs:geomancer_beads	Geomancer Beads	durability 363, armor +2 head, armor_toughness +0 head, epicfight_poise:poise +8 head	loot mowziesmobs:chests/monastery_chest, mowziesmobs:entities/sculptor
+item	mowziesmobs:geomancer_belt	Geomancer Belt	durability 495, armor +6 legs, armor_toughness +0 legs, epicfight:stamina -2.25 legs, epicfight_poise:poise +24 legs	loot mowziesmobs:chests/monastery_chest, mowziesmobs:entities/sculptor
+item	mowziesmobs:geomancer_robe	Geomancer Robe	durability 528, armor +7 chest, armor_toughness +0 chest, epicfight:stamina -1.5 chest, epicfight_poise:poise +28 chest	loot mowziesmobs:chests/monastery_chest, mowziesmobs:entities/sculptor
+item	mowziesmobs:geomancer_sandals	Geomancer Sandals	durability 429, armor +2 feet, armor_toughness +0 feet, epicfight_poise:poise +8 feet	loot mowziesmobs:chests/monastery_chest, mowziesmobs:entities/sculptor
+item	mowziesmobs:glowing_jelly	Luminous Jelly	nutrition 1, saturation 0.2	loot mowziesmobs:entities/lantern	37: ars_nouveau:feather_falling_1, ars_nouveau:feather_falling_2 (+35)
+item	mowziesmobs:gong	Gong		mined mowziesmobs:gong
+item	mowziesmobs:grant_suns_blessing	Receive Sun's Blessing
+item	mowziesmobs:grottol_spawn_egg	Grottol Spawn Egg
+item	mowziesmobs:ice_crystal	Ice Crystal	durability 600	loot mowziesmobs:entities/frostmaw	2: mowzies_nouveau:glyph_ice_ball, mowzies_nouveau:glyph_ice_breath
+item	mowziesmobs:lantern_spawn_egg	Lantern Spawn Egg
+item	mowziesmobs:logo	item.mowziesmobs.logo
+item	mowziesmobs:mob_remover	Mob Remover
+item	mowziesmobs:music_disc_petiole	Music Disc		loot dungeons_arise:chests/mines_treasure_small, dungeons_arise:chests/mining_system/mining_system_barrels, dungeons_arise:chests/mushroom_mines/mushroom_mines_ores (+4)	6: ars_technica:blank_disc, eternal_starlight:ether_conversion/music_disc (+4)
+item	mowziesmobs:naga_fang	Naga Fang		loot mowziesmobs:entities/naga	4: mowzies_nouveau:glyph_acid_ball, mowzies_nouveau:glyph_acid_splash (+2)
+item	mowziesmobs:naga_fang_dagger	Naga Fang Dagger	durability 131, attack_damage +2 mainhand, attack_speed -2 mainhand, epicfight_poise:poise_damage +50 mainhand, epicfight_poise:stance_damage +4 mainhand	recipe crafting_shaped×1 [mowziesmobs:naga_fang_dagger]
+item	mowziesmobs:naga_spawn_egg	Naga Spawn Egg
+item	mowziesmobs:painted_acacia	Painted Acacia Wood		recipe crafting_shaped×1, crafting_shapeless×1 [mowziesmobs:painted_acacia (+1)]; mined mowziesmobs:painted_acacia	1: mowziesmobs:painted_acacia_slab
+item	mowziesmobs:painted_acacia_slab	Painted Acacia Wood Slab		recipe crafting_shaped×1 [mowziesmobs:painted_acacia_slab]; mined mowziesmobs:painted_acacia_slab	1: mowziesmobs:painted_acacia_block_from_slab
+item	mowziesmobs:raked_sand	Raked Sand
+item	mowziesmobs:red_raked_sand	Red Raked Sand
+item	mowziesmobs:sand_rake	Sand Rake	durability 64	loot mowziesmobs:chests/monastery_chest
+item	mowziesmobs:sculptor_spawn_egg	Tongbi, the Sculptor Spawn Egg
+item	mowziesmobs:sculptor_staff	Geomancer Staff	durability 200, attack_damage +2 mainhand, attack_speed -3 mainhand, epicfight:stamina -3 mainhand, epicfight_poise:poise_damage +200 mainhand, epicfight_poise:stance_damage +10 mainhand	loot mowziesmobs:chests/monastery_chest, mowziesmobs:entities/sculptor	1: mowzies_nouveau:glyph_rock_sling
+item	mowziesmobs:sol_visage	Sol Visage	armor +2 head, armor_toughness +0 head, epicfight_poise:poise +8 head	loot mowziesmobs:entities/umvuthi	3: mowzies_nouveau:glyph_solar_beam, mowzies_nouveau:glyph_sunstrike (+1)
+item	mowziesmobs:spear	Spear	durability 131, attack_damage +4 mainhand, attack_speed -2.4 mainhand, entity_interaction_range +1.5 mainhand, epicfight_poise:poise_damage +110 mainhand, epicfight_poise:stance_damage +6 mainhand, entity_interaction_range +0 mainhand	recipe crafting_shaped×1 [mowziesmobs:spear]
+item	mowziesmobs:thatch_block	Thatch		recipe crafting_shapeless×1 [mowziesmobs:thatch_block]; mined mowziesmobs:thatch_block
+item	mowziesmobs:umvuthana_crane_spawn_egg	Umvuthana Crane Spawn Egg
+item	mowziesmobs:umvuthana_mask_bliss	Mask of Bliss	durability 55, armor +1 head, armor_toughness +0 head, epicfight_poise:poise +4 head	loot mowziesmobs:chests/umvuthana_grove_chest, mowziesmobs:entities/umvuthana_bliss
+item	mowziesmobs:umvuthana_mask_faith	Mask of Faith	durability 55, armor +1 head, armor_toughness +0 head, epicfight_poise:poise +4 head	loot mowziesmobs:chests/umvuthana_grove_chest, mowziesmobs:entities/umvuthana_faith
+item	mowziesmobs:umvuthana_mask_fear	Mask of Fear	durability 55, armor +1 head, armor_toughness +0 head, epicfight_poise:poise +4 head	loot mowziesmobs:chests/umvuthana_grove_chest, mowziesmobs:entities/umvuthana_fear
+item	mowziesmobs:umvuthana_mask_fury	Mask of Fury	durability 55, armor +1 head, armor_toughness +0 head, epicfight_poise:poise +4 head	loot mowziesmobs:chests/umvuthana_grove_chest, mowziesmobs:entities/umvuthana_fury	1: mowzies_nouveau:glyph_solar_flare
+item	mowziesmobs:umvuthana_mask_misery	Mask of Misery	durability 55, armor +1 head, armor_toughness +0 head, epicfight_poise:poise +4 head	loot mowziesmobs:chests/umvuthana_grove_chest, mowziesmobs:entities/umvuthana_misery
+item	mowziesmobs:umvuthana_mask_rage	Mask of Rage	durability 55, armor +1 head, armor_toughness +0 head, epicfight_poise:poise +4 head	loot mowziesmobs:chests/umvuthana_grove_chest, mowziesmobs:entities/umvuthana_rage
+item	mowziesmobs:umvuthana_raptor_spawn_egg	Umvuthana Raptor Spawn Egg
+item	mowziesmobs:umvuthana_spawn_egg	Umvuthana Spawn Egg
+item	mowziesmobs:umvuthi_spawn_egg	Umvuthi, the Sunbird Spawn Egg
+item	mowziesmobs:wrought_axe	Axe of a Thousand Metals	attack_damage +9 mainhand, attack_speed -3.1 mainhand, epicfight:stamina -3 mainhand, epicfight_poise:poise_damage +200 mainhand, epicfight_poise:stance_damage +10 mainhand	recipe crafting_shaped×1 [eternal_hunts:wrought_axe_from_heavy_ingot]; loot mowziesmobs:entities/ferrous_wroughtnaut	4: eternal_hunts:heavy_ingot_from_wrought_axe, eternal_hunts:heavy_ingot_from_wrought_axe_blasting (+2)
+item	mowziesmobs:wrought_helmet	Wrought Helm	armor +2 head, armor_toughness +0 head, knockback_resistance +0.1 head, epicfight_poise:poise +8 head	recipe crafting_shaped×1 [eternal_hunts:wrought_helmet_from_heavy_ingot]; loot mowziesmobs:entities/ferrous_wroughtnaut	2: eternal_hunts:heavy_ingot_from_wrought_helmet, eternal_hunts:heavy_ingot_from_wrought_helmet_blasting
+item	mowziesmobs:wroughtnaut_spawn_egg	Ferrous Wroughtnaut Spawn Egg
+structure	mowziesmobs:frostmaw_spawn		mowziesmobs:frostmaw_spawn, surface_structures	mowziesmobs:frostmaw_spawns spacing 50/16; 298 biomes: ars_elemental:blazing_forest, ars_elemental:cascading_forest, ars_elemental:flashing_forest (+295)
+structure	mowziesmobs:monastery		mowziesmobs:monastery, surface_structures	mowziesmobs:monasteries spacing 50/16; 298 biomes: ars_elemental:blazing_forest, ars_elemental:cascading_forest, ars_elemental:flashing_forest (+295)
+structure	mowziesmobs:umvuthana_grove		mowziesmobs:umvuthana_grove, surface_structures	mowziesmobs:umvuthana_groves spacing 50/16; 298 biomes: ars_elemental:blazing_forest, ars_elemental:cascading_forest, ars_elemental:flashing_forest (+295)
+structure	mowziesmobs:wrought_chamber		mowziesmobs:wrought_chamber, surface_structures	mowziesmobs:wrought_chambers spacing 30/10; 298 biomes: ars_elemental:blazing_forest, ars_elemental:cascading_forest, ars_elemental:flashing_forest (+295)

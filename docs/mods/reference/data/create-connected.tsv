@@ -1,0 +1,105 @@
+kind	id	name	stats	obtain	used_in
+block	create_connected:kinetic_bridge_destination	Kinetic Bridge	hardness 1.5
+block	create_connected:linked_acacia_button	Linked Acacia Button	hardness 0.5
+block	create_connected:linked_analog_lever	Linked Analog Lever	hardness 0.5
+block	create_connected:linked_bamboo_button	Linked Bamboo Button	hardness 0.5
+block	create_connected:linked_birch_button	Linked Birch Button	hardness 0.5
+block	create_connected:linked_cherry_button	Linked Cherry Button	hardness 0.5
+block	create_connected:linked_crimson_button	Linked Crimson Button	hardness 0.5
+block	create_connected:linked_dark_oak_button	Linked Dark Oak Button	hardness 0.5
+block	create_connected:linked_jungle_button	Linked Jungle Button	hardness 0.5
+block	create_connected:linked_lever	Linked Lever	hardness 0.5
+block	create_connected:linked_mangrove_button	Linked Mangrove Button	hardness 0.5
+block	create_connected:linked_oak_button	Linked Oak Button	hardness 0.5
+block	create_connected:linked_polished_blackstone_button	Linked Polished Blackstone Button	hardness 0.5
+block	create_connected:linked_spruce_button	Linked Spruce Button	hardness 0.5
+block	create_connected:linked_stone_button	Linked Stone Button	hardness 0.5
+block	create_connected:linked_warped_button	Linked Warped Button	hardness 0.5
+block	create_connected:wrapped_copycat_fence	Wrapped Copycat Fence	hardness 2
+block	create_connected:wrapped_copycat_fence_gate	Wrapped Copycat Fence Gate	hardness 2
+block	create_connected:wrapped_copycat_stairs	Wrapped Copycat Stairs	hardness 1.5
+block	create_connected:wrapped_copycat_wall	Wrapped Copycat Wall	hardness 2
+item	create_connected:andesite_encased_cross_connector	Andesite Encased Cross Connector
+item	create_connected:black_fan_dyeing_catalyst	Black Fan Dyeing Catalyst		recipe create:filling×1, create:item_application×1 [create_connected:filling/black_fan_dyeing_catalyst_dragons_plus (+1)]; mined create_connected:black_fan_dyeing_catalyst	1: create_connected:crafting/kinetics/empty_fan_catalyst_from_black_dye
+item	create_connected:blue_fan_dyeing_catalyst	Blue Fan Dyeing Catalyst		recipe create:filling×1, create:item_application×1 [create_connected:filling/blue_fan_dyeing_catalyst_dragons_plus (+1)]; mined create_connected:blue_fan_dyeing_catalyst	1: create_connected:crafting/kinetics/empty_fan_catalyst_from_blue_dye
+item	create_connected:brake	Brake		recipe crafting_shapeless×1 [create_connected:crafting/kinetics/brake]; mined create_connected:brake
+item	create_connected:brass_chute	Brass Chute		recipe crafting_shaped×1 [create_connected:crafting/kinetics/brass_chute]; mined create_connected:brass_chute
+item	create_connected:brass_encased_cross_connector	Brass Encased Cross Connector
+item	create_connected:brass_gearbox	Brass Gearbox		recipe crafting_shaped×1, crafting_shapeless×1 [create_connected:crafting/kinetics/brass_gearbox (+1)]; mined create_connected:brass_gearbox	1: create_connected:crafting/kinetics/vertical_brass_gearbox_from_conversion
+item	create_connected:brown_fan_dyeing_catalyst	Brown Fan Dyeing Catalyst		recipe create:filling×1, create:item_application×1 [create_connected:filling/brown_fan_dyeing_catalyst_dragons_plus (+1)]; mined create_connected:brown_fan_dyeing_catalyst	1: create_connected:crafting/kinetics/empty_fan_catalyst_from_brown_dye
+item	create_connected:centrifugal_clutch	Centrifugal Clutch		recipe crafting_shapeless×1 [create_connected:crafting/kinetics/centrifugal_clutch]; mined create_connected:centrifugal_clutch
+item	create_connected:charged_kinetic_battery	Charged Kinetic Battery			1: create_connected:crafting/kinetics/kinetic_battery_from_charged
+item	create_connected:control_chip	Control Chip		recipe create:sequenced_assembly×1 [create_connected:sequenced_assembly/control_chip]	1: create_connected:crafting/kinetics/sequenced_pulse_generator
+item	create_connected:copycat_beam	Copycat Beam		recipe stonecutting×1 [create_connected:crafting/palettes/copycat_beam]; mined create_connected:copycat_beam	1: create_connected:crafting/palettes/copycat_slab_from_beams
+item	create_connected:copycat_block	Copycat Block		recipe crafting_shaped×1, stonecutting×1 [create_connected:crafting/palettes/copycat_block (+1)]; mined create_connected:copycat_block
+item	create_connected:copycat_board	Copycat Board		recipe stonecutting×1 [create_connected:crafting/palettes/copycat_board]; mined create_connected:copycat_board	2: create_connected:crafting/palettes/copycat_box, create_connected:crafting/palettes/copycat_catwalk
+item	create_connected:copycat_box	Copycat Box		recipe crafting_shaped×1 [create_connected:crafting/palettes/copycat_box]
+item	create_connected:copycat_catwalk	Copycat Catwalk		recipe crafting_shaped×1 [create_connected:crafting/palettes/copycat_catwalk]
+item	create_connected:copycat_fence	Copycat Fence		recipe stonecutting×1 [create_connected:crafting/palettes/copycat_fence]; mined create_connected:copycat_fence
+item	create_connected:copycat_fence_gate	Copycat Fence Gate		recipe stonecutting×1 [create_connected:crafting/palettes/copycat_fence_gate]; mined create_connected:copycat_fence_gate
+item	create_connected:copycat_slab	Copycat Slab		recipe crafting_shaped×3, stonecutting×1 [create_connected:crafting/palettes/copycat_slab (+3)]; mined create_connected:copycat_slab	1: create_connected:crafting/palettes/copycat_block_from_slabs
+item	create_connected:copycat_stairs	Copycat Stairs		recipe stonecutting×1 [create_connected:crafting/palettes/copycat_stairs]; mined create_connected:copycat_stairs
+item	create_connected:copycat_vertical_step	Copycat Vertical Step		recipe crafting_shapeless×1, stonecutting×1 [create_connected:crafting/palettes/copycat_vertical_step (+1)]; mined create_connected:copycat_vertical_step	1: create_connected:crafting/palettes/copycat_step_from_conversion
+item	create_connected:copycat_wall	Copycat Wall		recipe stonecutting×1 [create_connected:crafting/palettes/copycat_wall]; mined create_connected:copycat_wall
+item	create_connected:crank_wheel	Crank Wheel		recipe crafting_shapeless×1 [create_connected:crafting/kinetics/crank_wheel]; mined create_connected:crank_wheel
+item	create_connected:creative_fluid_vessel	Creative Fluid Vessel		mined create_connected:creative_fluid_vessel
+item	create_connected:cross_connector	Cross Connector		recipe crafting_shaped×1 [create_connected:crafting/kinetics/cross_connector]; mined create_connected:andesite_encased_cross_connector, create_connected:brass_encased_cross_connector (+1)
+item	create_connected:cyan_fan_dyeing_catalyst	Cyan Fan Dyeing Catalyst		recipe create:filling×1, create:item_application×1 [create_connected:filling/cyan_fan_dyeing_catalyst_dragons_plus (+1)]; mined create_connected:cyan_fan_dyeing_catalyst	1: create_connected:crafting/kinetics/empty_fan_catalyst_from_cyan_dye
+item	create_connected:dashboard	Dashboard		recipe crafting_shaped×1 [create_connected:crafting/kinetics/dashboard]; mined create_connected:dashboard
+item	create_connected:empty_fan_catalyst	Empty Fan Catalyst		recipe crafting_shaped×1, crafting_shapeless×27 [create_connected:crafting/kinetics/empty_fan_catalyst (+27)]; mined create_connected:empty_fan_catalyst	47: create_connected:filling/black_fan_dyeing_catalyst_dragons_plus, create_connected:filling/blue_fan_dyeing_catalyst_dragons_plus (+45)
+item	create_connected:encased_chain_cogwheel	Encased Chain Cogwheel		recipe crafting_shapeless×1 [create_connected:crafting/kinetics/encased_chain_cogwheel]; mined create_connected:encased_chain_cogwheel
+item	create_connected:fan_blasting_catalyst	Fan Blasting Catalyst		recipe create:filling×1, create:item_application×1 [create_connected:filling/fan_blasting_catalyst (+1)]; mined create_connected:fan_blasting_catalyst	1: create_connected:crafting/kinetics/empty_fan_catalyst_from_blasting
+item	create_connected:fan_chocolate_coating_catalyst	Fan Chocolate Coating Catalyst		mined create_connected:fan_chocolate_coating_catalyst
+item	create_connected:fan_ending_catalyst_dragon_head	Fan Ending Catalyst with Dragon Head		recipe create:item_application×1 [create_connected:item_application/ending_catalyst_dragon_head_from_empty]; mined create_connected:fan_ending_catalyst_dragon_head	1: create_connected:crafting/kinetics/empty_fan_catalyst_from_ending_dragon_head
+item	create_connected:fan_ending_catalyst_dragons_breath	Fan Ending Catalyst with Dragon's Breath		recipe create:filling×1, create:item_application×1 [create_connected:filling/fan_ending_catalyst_dragons_breath (+1)]; mined create_connected:fan_ending_catalyst_dragons_breath	1: create_connected:crafting/kinetics/empty_fan_catalyst_from_ending_dragons_breath
+item	create_connected:fan_enriched_catalyst	Fan Enriched Catalyst		recipe create:item_application×1 [create_connected:item_application/enriched_catalyst_from_empty]; mined create_connected:fan_enriched_catalyst	1: create_connected:crafting/kinetics/empty_fan_catalyst_from_enriched
+item	create_connected:fan_exploding_catalyst	Fan Exploding Catalyst		mined create_connected:fan_exploding_catalyst
+item	create_connected:fan_freezing_catalyst	Fan Freezing Catalyst		recipe create:item_application×1 [create_connected:item_application/freezing_catalyst_from_empty]; mined create_connected:fan_freezing_catalyst	1: create_connected:crafting/kinetics/empty_fan_catalyst_from_freezing
+item	create_connected:fan_glooming_catalyst	Fan Glooming Catalyst		recipe create:item_application×1 [create_connected:item_application/glooming_catalyst_from_empty]; mined create_connected:fan_glooming_catalyst	1: create_connected:crafting/kinetics/empty_fan_catalyst_from_glooming
+item	create_connected:fan_haunting_catalyst	Fan Haunting Catalyst		recipe create:item_application×1 [create_connected:item_application/haunting_catalyst_from_empty]; mined create_connected:fan_haunting_catalyst	1: create_connected:crafting/kinetics/empty_fan_catalyst_from_haunting
+item	create_connected:fan_honey_coating_catalyst	Fan Honey Coating Catalyst		mined create_connected:fan_honey_coating_catalyst
+item	create_connected:fan_purifying_catalyst	Fan Purifying Catalyst		mined create_connected:fan_purifying_catalyst
+item	create_connected:fan_resonance_catalyst	Fan Resonance Catalyst		mined create_connected:fan_resonance_catalyst
+item	create_connected:fan_sanding_catalyst	Fan Sanding Catalyst		recipe create:item_application×1 [create_connected:item_application/sanding_catalyst_from_empty]; mined create_connected:fan_sanding_catalyst	1: create_connected:crafting/kinetics/empty_fan_catalyst_from_sanding
+item	create_connected:fan_sculking_catalyst	Fan Sculking Catalyst		mined create_connected:fan_sculking_catalyst
+item	create_connected:fan_seething_catalyst	Fan Seething Catalyst		mined create_connected:fan_seething_catalyst
+item	create_connected:fan_smoking_catalyst	Fan Smoking Catalyst		recipe create:item_application×1 [create_connected:item_application/smoking_catalyst_from_empty]; mined create_connected:fan_smoking_catalyst	1: create_connected:crafting/kinetics/empty_fan_catalyst_from_smoking
+item	create_connected:fan_soul_stripping_catalyst	Fan Soul Stripping Catalyst		mined create_connected:fan_soul_stripping_catalyst
+item	create_connected:fan_splashing_catalyst	Fan Washing Catalyst		recipe create:filling×1, create:item_application×1 [create_connected:filling/fan_splashing_catalyst (+1)]; mined create_connected:fan_splashing_catalyst	1: create_connected:crafting/kinetics/empty_fan_catalyst_from_splashing
+item	create_connected:fan_transmutation_catalyst	Fan Transmutation Catalyst		recipe create:filling×1, create:item_application×1 [create_connected:filling/fan_transmutation_catalyst (+1)]; mined create_connected:fan_transmutation_catalyst	1: create_connected:crafting/kinetics/empty_fan_catalyst_from_transmutation
+item	create_connected:fan_withering_catalyst	Fan Withering Catalyst		mined create_connected:fan_withering_catalyst
+item	create_connected:fluid_vessel	Fluid Vessel		recipe crafting_shaped×1, crafting_shapeless×1 [create_connected:crafting/kinetics/fluid_vessel (+1)]; mined create_connected:fluid_vessel	1: create_connected:crafting/kinetics/fluid_tank_from_conversion
+item	create_connected:freewheel_clutch	Freewheel Clutch		recipe crafting_shapeless×1 [create_connected:crafting/kinetics/freewheel_clutch]; mined create_connected:freewheel_clutch
+item	create_connected:gray_fan_dyeing_catalyst	Gray Fan Dyeing Catalyst		recipe create:filling×1, create:item_application×1 [create_connected:filling/gray_fan_dyeing_catalyst_dragons_plus (+1)]; mined create_connected:gray_fan_dyeing_catalyst	1: create_connected:crafting/kinetics/empty_fan_catalyst_from_gray_dye
+item	create_connected:green_fan_dyeing_catalyst	Green Fan Dyeing Catalyst		recipe create:filling×1, create:item_application×1 [create_connected:filling/green_fan_dyeing_catalyst_dragons_plus (+1)]; mined create_connected:green_fan_dyeing_catalyst	1: create_connected:crafting/kinetics/empty_fan_catalyst_from_green_dye
+item	create_connected:incomplete_control_chip	Incomplete Control Chip		recipe create:sequenced_assembly×1 [create_connected:sequenced_assembly/control_chip]	1: create_connected:sequenced_assembly/control_chip
+item	create_connected:inventory_access_port	Inventory Access Port		recipe crafting_shaped×1 [create_connected:crafting/kinetics/inventory_access_port]; mined create_connected:inventory_access_port	1: create_connected:crafting/kinetics/inventory_bridge
+item	create_connected:inventory_bridge	Inventory Bridge		recipe crafting_shapeless×1 [create_connected:crafting/kinetics/inventory_bridge]; mined create_connected:inventory_bridge
+item	create_connected:inverted_clutch	Inverted Clutch		recipe crafting_shapeless×1 [create_connected:crafting/kinetics/inverted_clutch_from_conversion]; mined create_connected:inverted_clutch	1: create_connected:crafting/kinetics/clutch_from_conversion
+item	create_connected:inverted_gearshift	Inverted Gearshift		recipe crafting_shapeless×1 [create_connected:crafting/kinetics/inverted_gearshift_from_conversion]; mined create_connected:inverted_gearshift	1: create_connected:crafting/kinetics/gearshift_from_conversion
+item	create_connected:item_silo	Item Silo		recipe crafting_shaped×1, crafting_shapeless×1 [create_connected:crafting/kinetics/item_silo (+1)]; mined create_connected:item_silo	1: create_connected:crafting/kinetics/item_vault_from_conversion
+item	create_connected:kinetic_battery	Kinetic Battery		recipe crafting_shaped×1, crafting_shapeless×2 [create_connected:crafting/kinetics/kinetic_battery (+2)]; mined create_connected:kinetic_battery	1: create_connected:crafting/kinetics/kinetic_battery_discharge
+item	create_connected:kinetic_bridge	Kinetic Bridge		recipe crafting_shaped×1 [create_connected:crafting/kinetics/kinetic_bridge]; mined create_connected:kinetic_bridge
+item	create_connected:large_crank_wheel	Large Crank Wheel		recipe crafting_shapeless×1 [create_connected:crafting/kinetics/large_crank_wheel]; mined create_connected:large_crank_wheel
+item	create_connected:light_blue_fan_dyeing_catalyst	Light Blue Fan Dyeing Catalyst		recipe create:filling×1, create:item_application×1 [create_connected:filling/light_blue_fan_dyeing_catalyst_dragons_plus (+1)]; mined create_connected:light_blue_fan_dyeing_catalyst	1: create_connected:crafting/kinetics/empty_fan_catalyst_from_light_blue_dye
+item	create_connected:light_gray_fan_dyeing_catalyst	Light Gray Fan Dyeing Catalyst		recipe create:filling×1, create:item_application×1 [create_connected:filling/light_gray_fan_dyeing_catalyst_dragons_plus (+1)]; mined create_connected:light_gray_fan_dyeing_catalyst	1: create_connected:crafting/kinetics/empty_fan_catalyst_from_light_gray_dye
+item	create_connected:lime_fan_dyeing_catalyst	Lime Fan Dyeing Catalyst		recipe create:filling×1, create:item_application×1 [create_connected:filling/lime_fan_dyeing_catalyst_dragons_plus (+1)]; mined create_connected:lime_fan_dyeing_catalyst	1: create_connected:crafting/kinetics/empty_fan_catalyst_from_lime_dye
+item	create_connected:linked_transmitter	Linked Transmitter		recipe crafting_shapeless×1 [create_connected:crafting/kinetics/linked_transmitter_from_conversion]	1: create_connected:crafting/kinetics/redstone_link_from_conversion
+item	create_connected:magenta_fan_dyeing_catalyst	Magenta Fan Dyeing Catalyst		recipe create:filling×1, create:item_application×1 [create_connected:filling/magenta_fan_dyeing_catalyst_dragons_plus (+1)]; mined create_connected:magenta_fan_dyeing_catalyst	1: create_connected:crafting/kinetics/empty_fan_catalyst_from_magenta_dye
+item	create_connected:music_disc_elevator	Music Disc		loot creeperoverhaul:entities/badlands_creeper, creeperoverhaul:entities/bamboo_creeper, creeperoverhaul:entities/beach_creeper (+20)	6: ars_technica:blank_disc, eternal_starlight:ether_conversion/music_disc (+4)
+item	create_connected:music_disc_interlude	Music Disc		loot creeperoverhaul:entities/badlands_creeper, creeperoverhaul:entities/bamboo_creeper, creeperoverhaul:entities/beach_creeper (+20)	6: ars_technica:blank_disc, eternal_starlight:ether_conversion/music_disc (+4)
+item	create_connected:orange_fan_dyeing_catalyst	Orange Fan Dyeing Catalyst		recipe create:filling×1, create:item_application×1 [create_connected:filling/orange_fan_dyeing_catalyst_dragons_plus (+1)]; mined create_connected:orange_fan_dyeing_catalyst	1: create_connected:crafting/kinetics/empty_fan_catalyst_from_orange_dye
+item	create_connected:overstress_clutch	Overstress Clutch		recipe crafting_shapeless×1 [create_connected:crafting/kinetics/overstress_clutch]; mined create_connected:overstress_clutch
+item	create_connected:parallel_gearbox	Parallel Gearbox		recipe crafting_shapeless×2 [create_connected:crafting/kinetics/parallel_gearbox (+1)]; mined create_connected:parallel_gearbox	2: create_connected:crafting/kinetics/six_way_gearbox_from_parallel, create_connected:crafting/kinetics/vertical_parallel_gearbox_from_conversion
+item	create_connected:pink_fan_dyeing_catalyst	Pink Fan Dyeing Catalyst		recipe create:filling×1, create:item_application×1 [create_connected:filling/pink_fan_dyeing_catalyst_dragons_plus (+1)]; mined create_connected:pink_fan_dyeing_catalyst	1: create_connected:crafting/kinetics/empty_fan_catalyst_from_pink_dye
+item	create_connected:purple_fan_dyeing_catalyst	Purple Fan Dyeing Catalyst		recipe create:filling×1, create:item_application×1 [create_connected:filling/purple_fan_dyeing_catalyst_dragons_plus (+1)]; mined create_connected:purple_fan_dyeing_catalyst	1: create_connected:crafting/kinetics/empty_fan_catalyst_from_purple_dye
+item	create_connected:red_fan_dyeing_catalyst	Red Fan Dyeing Catalyst		recipe create:filling×1, create:item_application×1 [create_connected:filling/red_fan_dyeing_catalyst_dragons_plus (+1)]; mined create_connected:red_fan_dyeing_catalyst	1: create_connected:crafting/kinetics/empty_fan_catalyst_from_red_dye
+item	create_connected:redstone_link_wildcard	Redstone Link Wildcard		recipe crafting_shapeless×1 [create_connected:crafting/kinetics/redstone_link_wildcard]
+item	create_connected:sequenced_pulse_generator	Sequenced Pulse Generator		recipe crafting_shaped×1 [create_connected:crafting/kinetics/sequenced_pulse_generator]; mined create_connected:sequenced_pulse_generator
+item	create_connected:shear_pin	Shear Pin		recipe create:cutting×1 [create:cutting/shaft]; mined create_connected:shear_pin
+item	create_connected:six_way_gearbox	6-way Gearbox		recipe crafting_shaped×1, crafting_shapeless×3 [create_connected:crafting/kinetics/six_way_gearbox (+3)]; mined create_connected:six_way_gearbox	1: create_connected:crafting/kinetics/vertical_six_way_gearbox_from_conversion
+item	create_connected:vertical_brass_gearbox	Vertical Brass Gearbox		recipe crafting_shapeless×1 [create_connected:crafting/kinetics/vertical_brass_gearbox_from_conversion]	1: create_connected:crafting/kinetics/brass_gearbox_from_conversion
+item	create_connected:vertical_parallel_gearbox	Vertical Parallel Gearbox		recipe crafting_shapeless×1 [create_connected:crafting/kinetics/vertical_parallel_gearbox_from_conversion]	1: create_connected:crafting/kinetics/parallel_gearbox_from_conversion
+item	create_connected:vertical_six_way_gearbox	Vertical 6-way Gearbox		recipe crafting_shapeless×1 [create_connected:crafting/kinetics/vertical_six_way_gearbox_from_conversion]	1: create_connected:crafting/kinetics/six_way_gearbox_from_conversion
+item	create_connected:white_fan_dyeing_catalyst	White Fan Dyeing Catalyst		recipe create:filling×1, create:item_application×1 [create_connected:filling/white_fan_dyeing_catalyst_dragons_plus (+1)]; mined create_connected:white_fan_dyeing_catalyst	1: create_connected:crafting/kinetics/empty_fan_catalyst_from_white_dye
+item	create_connected:yellow_fan_dyeing_catalyst	Yellow Fan Dyeing Catalyst		recipe create:filling×1, create:item_application×1 [create_connected:filling/yellow_fan_dyeing_catalyst_dragons_plus (+1)]; mined create_connected:yellow_fan_dyeing_catalyst	1: create_connected:crafting/kinetics/empty_fan_catalyst_from_yellow_dye

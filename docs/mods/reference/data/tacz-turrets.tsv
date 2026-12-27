@@ -1,0 +1,36 @@
+kind	id	name	stats	obtain	used_in
+block	tacz_turrets:turret_workbench	Turret Workbench
+entity	tacz_turrets:sentry_turret	Sentry Turret	misc, health 200, armor 6
+entity	tacz_turrets:turret	Turret	misc, health 200, armor 6
+item	tacz_turrets:acacia_camo	Acacia Camo		recipe tacz:gun_smith_table_crafting×1 [tacz_turrets:acacia_camo]
+item	tacz_turrets:advanced_turret	Advanced Turret		recipe tacz:gun_smith_table_crafting×1 [tacz_turrets:advanced_turret]	1: tacz_turrets:elite_turret
+item	tacz_turrets:autumn_camo	Autumn Camo		recipe tacz:gun_smith_table_crafting×1 [tacz_turrets:autumn_camo]
+item	tacz_turrets:badlands_camo	Badlands Camo		recipe tacz:gun_smith_table_crafting×1 [tacz_turrets:badlands_camo]
+item	tacz_turrets:basic_turret	Basic Turret		recipe tacz:gun_smith_table_crafting×1 [tacz_turrets:basic_turret]	1: tacz_turrets:advanced_turret
+item	tacz_turrets:birch_camo	Birch Camo		recipe tacz:gun_smith_table_crafting×1 [tacz_turrets:birch_camo]
+item	tacz_turrets:brass_turret	Brass Turret		recipe tacz:gun_smith_table_crafting×1 [tacz_turrets:brass_turret]
+item	tacz_turrets:cherry_camo	Cherry Camo		recipe tacz:gun_smith_table_crafting×1 [tacz_turrets:cherry_camo]
+item	tacz_turrets:dark_oak_camo	Dark Oak Camo		recipe tacz:gun_smith_table_crafting×1 [tacz_turrets:dark_oak_camo]
+item	tacz_turrets:desert_camo	Desert Camo		recipe tacz:gun_smith_table_crafting×1 [tacz_turrets:desert_camo]
+item	tacz_turrets:elite_turret	Elite Turret		recipe tacz:gun_smith_table_crafting×1 [tacz_turrets:elite_turret]	1: tacz_turrets:ultimate_turret
+item	tacz_turrets:end_camo	End Camo		recipe tacz:gun_smith_table_crafting×1 [tacz_turrets:end_camo]
+item	tacz_turrets:forest_camo	Forest Camo		recipe tacz:gun_smith_table_crafting×1 [tacz_turrets:forest_camo]
+item	tacz_turrets:industrial_turret	Industrial Turret		recipe tacz:gun_smith_table_crafting×1 [tacz_turrets:industrial_turret]
+item	tacz_turrets:jungle_camo	Jungle Camo		recipe tacz:gun_smith_table_crafting×1 [tacz_turrets:jungle_camo]
+item	tacz_turrets:laser_designator	Laser Designator		recipe tacz:gun_smith_table_crafting×1 [tacz_turrets:laser_designator]
+item	tacz_turrets:mangrove_camo	Mangrove Camo		recipe tacz:gun_smith_table_crafting×1 [tacz_turrets:mangrove_camo]
+item	tacz_turrets:modern_turret	Modern Turret		recipe tacz:gun_smith_table_crafting×1 [tacz_turrets:modern_turret]
+item	tacz_turrets:nether_camo	Nether Camo		recipe tacz:gun_smith_table_crafting×1 [tacz_turrets:nether_camo]
+item	tacz_turrets:night_camo	Night Camo		recipe tacz:gun_smith_table_crafting×1 [tacz_turrets:night_camo]
+item	tacz_turrets:oak_camo	Oak Camo		recipe tacz:gun_smith_table_crafting×1 [tacz_turrets:oak_camo]
+item	tacz_turrets:ocean_camo	Ocean Camo		recipe tacz:gun_smith_table_crafting×1 [tacz_turrets:ocean_camo]
+item	tacz_turrets:oritech_turret	Oritech Turret		recipe tacz:gun_smith_table_crafting×1 [tacz_turrets:oritech_turret]
+item	tacz_turrets:scrap_turret	Scrap Turret		recipe tacz:gun_smith_table_crafting×1 [tacz_turrets:scrap_turret]
+item	tacz_turrets:sentry_turret_spawn_egg	Sentry Turret Spawn Egg
+item	tacz_turrets:snow_camo	Snow Camo		recipe tacz:gun_smith_table_crafting×1 [tacz_turrets:snow_camo]
+item	tacz_turrets:spruce_camo	Spruce Camo		recipe tacz:gun_smith_table_crafting×1 [tacz_turrets:spruce_camo]
+item	tacz_turrets:steel_turret	Steel Turret
+item	tacz_turrets:swamp_camo	Swamp Camo		recipe tacz:gun_smith_table_crafting×1 [tacz_turrets:swamp_camo]
+item	tacz_turrets:tactical_turret	Tactical Turret		recipe tacz:gun_smith_table_crafting×1 [tacz_turrets:tactical_turret]
+item	tacz_turrets:ultimate_turret	Ultimate Turret		recipe tacz:gun_smith_table_crafting×1 [tacz_turrets:ultimate_turret]
+item	tacz_turrets:urban_camo	Urban Camo		recipe tacz:gun_smith_table_crafting×1 [tacz_turrets:urban_camo]

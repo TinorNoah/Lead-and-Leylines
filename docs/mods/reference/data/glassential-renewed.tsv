@@ -1,0 +1,124 @@
+kind	id	name	stats	obtain	used_in
+item	glassential:acacia_glass_door	Acacia Glass Door		recipe crafting_shapeless×1 [glassential:acacia_glass_door]; mined glassential:acacia_glass_door	1: glassential:acacia_door_from_acacia_glass_door
+item	glassential:acacia_glass_trapdoor	Acacia Glass Trapdoor		recipe crafting_shapeless×1 [glassential:acacia_glass_trapdoor]; mined glassential:acacia_glass_trapdoor	1: glassential:acacia_trapdoor_from_acacia_glass_trapdoor
+item	glassential:bamboo_glass_door	Bamboo Glass Door		recipe crafting_shapeless×1 [glassential:bamboo_glass_door]; mined glassential:bamboo_glass_door	1: glassential:bamboo_door_from_bamboo_glass_door
+item	glassential:bamboo_glass_trapdoor	Bamboo Glass Trapdoor		recipe crafting_shapeless×1 [glassential:bamboo_glass_trapdoor]; mined glassential:bamboo_glass_trapdoor	1: glassential:bamboo_trapdoor_from_bamboo_glass_trapdoor
+item	glassential:birch_glass_door	Birch Glass Door		recipe crafting_shapeless×1 [glassential:birch_glass_door]; mined glassential:birch_glass_door	1: glassential:birch_door_from_birch_glass_door
+item	glassential:birch_glass_trapdoor	Birch Glass Trapdoor		recipe crafting_shapeless×1 [glassential:birch_glass_trapdoor]; mined glassential:birch_glass_trapdoor	1: glassential:birch_trapdoor_from_birch_glass_trapdoor
+item	glassential:black_glass_door	Black Glass Door		recipe crafting_shaped×1 [glassential:black_glass_door_recipe]; mined glassential:black_glass_door	8: mekanism:pigment_extracting/candle/black, mekanism:pigment_extracting/carpet/black (+6)
+item	glassential:black_glass_trapdoor	Black Glass Trapdoor		recipe crafting_shaped×1 [glassential:black_glass_trapdoor_recipe]; mined glassential:black_glass_trapdoor	8: mekanism:pigment_extracting/candle/black, mekanism:pigment_extracting/carpet/black (+6)
+item	glassential:blue_glass_door	Blue Glass Door		recipe crafting_shaped×1 [glassential:blue_glass_door_recipe]; mined glassential:blue_glass_door	8: mekanism:pigment_extracting/candle/blue, mekanism:pigment_extracting/carpet/blue (+6)
+item	glassential:blue_glass_trapdoor	Blue Glass Trapdoor		recipe crafting_shaped×1 [glassential:blue_glass_trapdoor_recipe]; mined glassential:blue_glass_trapdoor	8: mekanism:pigment_extracting/candle/blue, mekanism:pigment_extracting/carpet/blue (+6)
+item	glassential:brown_glass_door	Brown Glass Door		recipe crafting_shaped×1 [glassential:brown_glass_door_recipe]; mined glassential:brown_glass_door	8: mekanism:pigment_extracting/candle/brown, mekanism:pigment_extracting/carpet/brown (+6)
+item	glassential:brown_glass_trapdoor	Brown Glass Trapdoor		recipe crafting_shaped×1 [glassential:brown_glass_trapdoor_recipe]; mined glassential:brown_glass_trapdoor	8: mekanism:pigment_extracting/candle/brown, mekanism:pigment_extracting/carpet/brown (+6)
+item	glassential:cherry_glass_door	Cherry Glass Door		recipe crafting_shapeless×1 [glassential:cherry_glass_door]; mined glassential:cherry_glass_door	1: glassential:cherry_door_from_cherry_glass_door
+item	glassential:cherry_glass_trapdoor	Cherry Glass Trapdoor		recipe crafting_shapeless×1 [glassential:cherry_glass_trapdoor]; mined glassential:cherry_glass_trapdoor	1: glassential:cherry_trapdoor_from_cherry_glass_trapdoor
+item	glassential:clear_fluid_fake_glass	Clear Fluid Fake Glass		recipe crafting_shaped×1 [glassential:clear_fluid_fake_glass]; mined glassential:clear_fluid_fake_glass
+item	glassential:clear_fluid_glass	Clear Fluid Glass		recipe crafting_shaped×1 [glassential:clear_fluid_glass]; mined glassential:clear_fluid_glass	1: glassential:clear_fluid_fake_glass
+item	glassential:colorable_glass	Colorable Glass		recipe crafting_shaped×1 [glassential:colorable_glass]; mined glassential:colorable_glass	5: glassential:colorable_glass_door, glassential:colorable_glass_pane (+3)
+item	glassential:colorable_glass_door	Colorable Glass Door		recipe crafting_shaped×1 [glassential:colorable_glass_door]; mined glassential:colorable_glass_door
+item	glassential:colorable_glass_pane	Colorable Glass Pane		recipe crafting_shaped×1 [glassential:colorable_glass_pane]; mined glassential:colorable_glass_pane
+item	glassential:colorable_glass_slab	Colorable Glass Slab		recipe crafting_shaped×1 [glassential:colorable_glass_slab]; mined glassential:colorable_glass_slab	1: glassential:colorable_glass_trapdoor
+item	glassential:colorable_glass_stairs	Colorable Glass Stairs		recipe crafting_shaped×1 [glassential:colorable_glass_stairs]; mined glassential:colorable_glass_stairs
+item	glassential:colorable_glass_trapdoor	Colorable Glass Trapdoor		recipe crafting_shaped×1 [glassential:colorable_glass_trapdoor]; mined glassential:colorable_glass_trapdoor
+item	glassential:colorable_stained_glass	Colorable Stained Glass		recipe crafting_shaped×1 [glassential:colorable_stained_glass]; mined glassential:colorable_stained_glass	5: glassential:colorable_stained_glass_door, glassential:colorable_stained_glass_pane (+3)
+item	glassential:colorable_stained_glass_door	Colorable Stained Glass Door		recipe crafting_shaped×1 [glassential:colorable_stained_glass_door]; mined glassential:colorable_stained_glass_door
+item	glassential:colorable_stained_glass_pane	Colorable Stained Glass Pane		recipe crafting_shaped×1 [glassential:colorable_stained_glass_pane]; mined glassential:colorable_stained_glass_pane
+item	glassential:colorable_stained_glass_slab	Colorable Stained Glass Slab		recipe crafting_shaped×1 [glassential:colorable_stained_glass_slab]; mined glassential:colorable_stained_glass_slab	1: glassential:colorable_stained_glass_trapdoor
+item	glassential:colorable_stained_glass_stairs	Colorable Stained Glass Stairs		recipe crafting_shaped×1 [glassential:colorable_stained_glass_stairs]; mined glassential:colorable_stained_glass_stairs
+item	glassential:colorable_stained_glass_trapdoor	Colorable Stained Glass Trapdoor		recipe crafting_shaped×1 [glassential:colorable_stained_glass_trapdoor]; mined glassential:colorable_stained_glass_trapdoor
+item	glassential:crimson_glass_door	Crimson Glass Door		recipe crafting_shapeless×1 [glassential:crimson_glass_door]; mined glassential:crimson_glass_door	1: glassential:crimson_door_from_crimson_glass_door
+item	glassential:crimson_glass_trapdoor	Crimson Glass Trapdoor		recipe crafting_shapeless×1 [glassential:crimson_glass_trapdoor]; mined glassential:crimson_glass_trapdoor	1: glassential:crimson_trapdoor_from_crimson_glass_trapdoor
+item	glassential:cyan_glass_door	Cyan Glass Door		recipe crafting_shaped×1 [glassential:cyan_glass_door_recipe]; mined glassential:cyan_glass_door	8: mekanism:pigment_extracting/candle/cyan, mekanism:pigment_extracting/carpet/cyan (+6)
+item	glassential:cyan_glass_trapdoor	Cyan Glass Trapdoor		recipe crafting_shaped×1 [glassential:cyan_glass_trapdoor_recipe]; mined glassential:cyan_glass_trapdoor	8: mekanism:pigment_extracting/candle/cyan, mekanism:pigment_extracting/carpet/cyan (+6)
+item	glassential:dark_ethereal_door	Tinted Ethereal Glass Door		recipe crafting_shaped×1 [glassential:dark_ethereal_door]; mined glassential:dark_ethereal_door
+item	glassential:dark_ethereal_reverse_door	Tinted Reverse Ethereal Glass Door		recipe crafting_shaped×1 [glassential:dark_ethereal_reverse_door]; mined glassential:dark_ethereal_reverse_door
+item	glassential:dark_ethereal_reverse_trapdoor	Tinted Reverse Ethereal Glass TrapDoor		recipe crafting_shaped×1 [glassential:dark_ethereal_reverse_trapdoor]; mined glassential:dark_ethereal_reverse_trapdoor
+item	glassential:dark_ethereal_trapdoor	Tinted Ethereal Glass TrapDoor		recipe crafting_shaped×1 [glassential:dark_ethereal_trapdoor]; mined glassential:dark_ethereal_trapdoor
+item	glassential:dark_oak_glass_door	Dark Oak Glass Door		recipe crafting_shapeless×1 [glassential:dark_oak_glass_door]; mined glassential:dark_oak_glass_door	1: glassential:dark_oak_door_from_dark_oak_glass_door
+item	glassential:dark_oak_glass_trapdoor	Dark Oak Glass Trapdoor		recipe crafting_shapeless×1 [glassential:dark_oak_glass_trapdoor]; mined glassential:dark_oak_glass_trapdoor	1: glassential:dark_oak_trapdoor_from_dark_oak_glass_trapdoor
+item	glassential:ethereal_door	Ethereal Glass Door		recipe crafting_shaped×1 [glassential:ethereal_door]; mined glassential:ethereal_door
+item	glassential:ethereal_reverse_door	Ethereal Reverse Glass Door		recipe crafting_shaped×1 [glassential:ethereal_reverse_door]; mined glassential:ethereal_reverse_door
+item	glassential:ethereal_reverse_trapdoor	Ethereal Reverse Glass TrapDoor		recipe crafting_shaped×1 [glassential:ethereal_reverse_trapdoor]; mined glassential:ethereal_reverse_trapdoor
+item	glassential:ethereal_trapdoor	Ethereal Glass TrapDoor		recipe crafting_shaped×1 [glassential:ethereal_trapdoor]; mined glassential:ethereal_trapdoor
+item	glassential:ghostly_door	Ghostly Glass Door		recipe crafting_shaped×1 [glassential:ghostly_door]; mined glassential:ghostly_door
+item	glassential:ghostly_trapdoor	Ghostly Glass TrapDoor		recipe crafting_shaped×1 [glassential:ghostly_trapdoor]; mined glassential:ghostly_trapdoor
+item	glassential:glass_dark_ethereal	Tinted Ethereal Glass		recipe crafting_shaped×1, crafting_shapeless×2 [glassential:glass_dark_ethereal (+2)]; mined glassential:glass_dark_ethereal	4: glassential:dark_ethereal_door, glassential:dark_ethereal_trapdoor (+2)
+item	glassential:glass_dark_ethereal_pane	Tinted Ethereal Glass Pane		recipe crafting_shaped×1 [glassential:glass_dark_ethereal_pane]; mined glassential:glass_dark_ethereal_pane
+item	glassential:glass_dark_ethereal_reverse	Tinted Reverse Ethereal Glass		recipe crafting_shaped×1, crafting_shapeless×1 [glassential:glass_dark_ethereal_reverse (+1)]; mined glassential:glass_dark_ethereal_reverse	4: glassential:dark_ethereal_reverse_door, glassential:dark_ethereal_reverse_trapdoor (+2)
+item	glassential:glass_dark_ethereal_reverse_pane	Tinted Reverse Ethereal Glass Pane		recipe crafting_shaped×1 [glassential:glass_dark_ethereal_reverse_pane]; mined glassential:glass_dark_ethereal_reverse_pane
+item	glassential:glass_door	Glass Door		recipe crafting_shaped×1 [glassential:glass_door]; mined glassential:glass_door
+item	glassential:glass_ethereal	Ethereal Glass		recipe crafting_shapeless×2 [glassential:glass_ethereal (+1)]; mined glassential:glass_ethereal	5: glassential:ethereal_door, glassential:ethereal_trapdoor (+3)
+item	glassential:glass_ethereal_pane	Ethereal Glass Pane		recipe crafting_shaped×1 [glassential:glass_ethereal_pane]; mined glassential:glass_ethereal_pane
+item	glassential:glass_ethereal_reverse	Reverse Ethereal Glass		recipe crafting_shapeless×1 [glassential:glass_ethereal_reverse]; mined glassential:glass_ethereal_reverse	5: glassential:ethereal_reverse_door, glassential:ethereal_reverse_trapdoor (+3)
+item	glassential:glass_ethereal_reverse_pane	Reverse Ethereal Glass Pane		recipe crafting_shaped×1 [glassential:glass_ethereal_reverse_pane]; mined glassential:glass_ethereal_reverse_pane
+item	glassential:glass_ghostly	Ghostly Glass		recipe crafting_shapeless×1 [glassential:glass_ghostly]; mined glassential:glass_ghostly	3: glassential:ghostly_door, glassential:ghostly_trapdoor (+1)
+item	glassential:glass_ghostly_pane	Ghostly Glass Pane		recipe crafting_shaped×1 [glassential:glass_ghostly_pane]; mined glassential:glass_ghostly_pane
+item	glassential:glass_glowstone_lamp	Glowstone Lamp		recipe crafting_shaped×1 [glassential:glass_glowstone_lamp]; mined glassential:glass_glowstone_lamp
+item	glassential:glass_glowstone_lamp_tinted	Glowstone Tinted lamp		recipe crafting_shaped×1 [glassential:glass_glowstone_lamp_tinted]; mined glassential:glass_glowstone_lamp_tinted
+item	glassential:glass_lava_lamp	Lava Lamp		recipe crafting_shaped×1 [glassential:glass_lava_lamp]; mined glassential:glass_lava_lamp
+item	glassential:glass_lava_lamp_tinted	Tinted Lava Lamp		recipe crafting_shaped×1 [glassential:glass_lava_lamp_tinted]; mined glassential:glass_lava_lamp_tinted
+item	glassential:glass_light	Luminous Glass		recipe crafting_shaped×1 [glassential:glass_light]; mined glassential:glass_light	6: glassential:glass_glowstone_lamp, glassential:glass_glowstone_lamp_tinted (+4)
+item	glassential:glass_light_pane	Luminous Glass Pane		recipe crafting_shaped×1 [glassential:glass_light_pane]; mined glassential:glass_light_pane
+item	glassential:glass_light_tinted	Tinted Luminous Glass		recipe crafting_shaped×1 [glassential:glass_light_tinted]; mined glassential:glass_light_tinted	1: glassential:glass_light_tinted_pane
+item	glassential:glass_light_tinted_pane	Tinted Luminous Glass Pane		recipe crafting_shaped×1 [glassential:glass_light_tinted_pane]; mined glassential:glass_light_tinted_pane
+item	glassential:glass_painter	Glassential Brush		recipe crafting_shaped×1 [glassential:glass_painter]
+item	glassential:glass_redstone	Redstone Glass		recipe crafting_shaped×1 [glassential:glass_redstone]; mined glassential:glass_redstone	4: glassential:glass_redstone_pane, glassential:glass_redstone_tinted (+2)
+item	glassential:glass_redstone_pane	Redstone Glass Pane		recipe crafting_shaped×1 [glassential:glass_redstone_pane]; mined glassential:glass_redstone_pane
+item	glassential:glass_redstone_tinted	Tinted Redstone Glass		recipe crafting_shaped×1 [glassential:glass_redstone_tinted]; mined glassential:glass_redstone_tinted	1: glassential:glass_redstone_tinted_pane
+item	glassential:glass_redstone_tinted_pane	Tinted Redstone Glass Pane		recipe crafting_shaped×1 [glassential:glass_redstone_tinted_pane]; mined glassential:glass_redstone_tinted_pane
+item	glassential:glass_slab	Glass slab		recipe crafting_shaped×1 [glassential:glass_slab]; mined glassential:glass_slab	1: glassential:glass_trapdoor
+item	glassential:glass_trapdoor	Glass TrapDoor		recipe crafting_shaped×1 [glassential:glass_trapdoor]; mined glassential:glass_trapdoor
+item	glassential:gravity_glass	Gravity Glass		recipe crafting_shaped×1 [glassential:gravity_glass]; mined glassential:gravity_glass
+item	glassential:gray_glass_door	Gray Glass Door		recipe crafting_shaped×1 [glassential:gray_glass_door_recipe]; mined glassential:gray_glass_door	8: mekanism:pigment_extracting/candle/gray, mekanism:pigment_extracting/carpet/gray (+6)
+item	glassential:gray_glass_trapdoor	Gray Glass Trapdoor		recipe crafting_shaped×1 [glassential:gray_glass_trapdoor_recipe]; mined glassential:gray_glass_trapdoor	8: mekanism:pigment_extracting/candle/gray, mekanism:pigment_extracting/carpet/gray (+6)
+item	glassential:green_glass_door	Green Glass Door		recipe crafting_shaped×1 [glassential:green_glass_door_recipe]; mined glassential:green_glass_door	8: mekanism:pigment_extracting/candle/green, mekanism:pigment_extracting/carpet/green (+6)
+item	glassential:green_glass_trapdoor	Green Glass Trapdoor		recipe crafting_shaped×1 [glassential:green_glass_trapdoor_recipe]; mined glassential:green_glass_trapdoor	8: mekanism:pigment_extracting/candle/green, mekanism:pigment_extracting/carpet/green (+6)
+item	glassential:ice_glass	Ice Glass		recipe crafting_shaped×1 [glassential:ice_glass]; mined glassential:ice_glass
+item	glassential:iron_glass	Iron Glass		recipe crafting_shaped×1 [glassential:iron_glass]; mined glassential:iron_glass	1: glassential:gravity_glass
+item	glassential:iron_glass_door	Iron Glass Door		recipe crafting_shapeless×1 [glassential:iron_glass_door]; mined glassential:iron_glass_door	1: glassential:iron_door_from_iron_glass_door
+item	glassential:iron_glass_trapdoor	Iron Glass Trapdoor		recipe crafting_shapeless×1 [glassential:iron_glass_trapdoor]; mined glassential:iron_glass_trapdoor	1: glassential:iron_trapdoor_from_iron_glass_trapdoor
+item	glassential:jungle_glass_door	Jungle Glass Door		recipe crafting_shapeless×1 [glassential:jungle_glass_door]; mined glassential:jungle_glass_door	1: glassential:jungle_door_from_jungle_glass_door
+item	glassential:jungle_glass_trapdoor	Jungle Glass Trapdoor		recipe crafting_shapeless×1 [glassential:jungle_glass_trapdoor]; mined glassential:jungle_glass_trapdoor	1: glassential:jungle_trapdoor_from_jungle_glass_trapdoor
+item	glassential:light_blue_glass_door	Light Blue Glass Door		recipe crafting_shaped×1 [glassential:light_blue_glass_door_recipe]; mined glassential:light_blue_glass_door	8: mekanism:pigment_extracting/candle/light_blue, mekanism:pigment_extracting/carpet/light_blue (+6)
+item	glassential:light_blue_glass_trapdoor	Light Blue Glass Trapdoor		recipe crafting_shaped×1 [glassential:light_blue_glass_trapdoor_recipe]; mined glassential:light_blue_glass_trapdoor	8: mekanism:pigment_extracting/candle/light_blue, mekanism:pigment_extracting/carpet/light_blue (+6)
+item	glassential:light_door	Luminous Glass Door		recipe crafting_shaped×1 [glassential:light_door]; mined glassential:light_door
+item	glassential:light_gray_glass_door	Light Gray Glass Door		recipe crafting_shaped×1 [glassential:light_gray_glass_door_recipe]; mined glassential:light_gray_glass_door	8: mekanism:pigment_extracting/candle/light_gray, mekanism:pigment_extracting/carpet/light_gray (+6)
+item	glassential:light_gray_glass_trapdoor	Light Gray Glass Trapdoor		recipe crafting_shaped×1 [glassential:light_gray_glass_trapdoor_recipe]; mined glassential:light_gray_glass_trapdoor	8: mekanism:pigment_extracting/candle/light_gray, mekanism:pigment_extracting/carpet/light_gray (+6)
+item	glassential:light_trapdoor	Luminous Glass TrapDoor		recipe crafting_shaped×1 [glassential:light_trapdoor]; mined glassential:light_trapdoor
+item	glassential:lime_glass_door	Lime Glass Door		recipe crafting_shaped×1 [glassential:lime_glass_door_recipe]; mined glassential:lime_glass_door	8: mekanism:pigment_extracting/candle/lime, mekanism:pigment_extracting/carpet/lime (+6)
+item	glassential:lime_glass_trapdoor	Lime Glass Trapdoor		recipe crafting_shaped×1 [glassential:lime_glass_trapdoor_recipe]; mined glassential:lime_glass_trapdoor	8: mekanism:pigment_extracting/candle/lime, mekanism:pigment_extracting/carpet/lime (+6)
+item	glassential:magenta_glass_door	Magenta Glass Door		recipe crafting_shaped×1 [glassential:magenta_glass_door_recipe]; mined glassential:magenta_glass_door	8: mekanism:pigment_extracting/candle/magenta, mekanism:pigment_extracting/carpet/magenta (+6)
+item	glassential:magenta_glass_trapdoor	Magenta Glass Trapdoor		recipe crafting_shaped×1 [glassential:magenta_glass_trapdoor_recipe]; mined glassential:magenta_glass_trapdoor	8: mekanism:pigment_extracting/candle/magenta, mekanism:pigment_extracting/carpet/magenta (+6)
+item	glassential:mangrove_glass_door	Mangrove Glass Door		recipe crafting_shapeless×1 [glassential:mangrove_glass_door]; mined glassential:mangrove_glass_door	1: glassential:mangrove_door_from_mangrove_glass_door
+item	glassential:mangrove_glass_trapdoor	Mangrove Glass Trapdoor		recipe crafting_shapeless×1 [glassential:mangrove_glass_trapdoor]; mined glassential:mangrove_glass_trapdoor	1: glassential:mangrove_trapdoor_from_mangrove_glass_trapdoor
+item	glassential:oak_glass_door	Oak Glass Door		recipe crafting_shapeless×1 [glassential:oak_glass_door]; mined glassential:oak_glass_door	1: glassential:oak_door_from_oak_glass_door
+item	glassential:oak_glass_trapdoor	Oak Glass Trapdoor		recipe crafting_shapeless×1 [glassential:oak_glass_trapdoor]; mined glassential:oak_glass_trapdoor	1: glassential:oak_trapdoor_from_oak_glass_trapdoor
+item	glassential:obsidian_door	Obsidian Glass Door		recipe crafting_shaped×1 [glassential:obsidian_door]; mined glassential:obsidian_door
+item	glassential:obsidian_glass	Obsidian Glass		recipe crafting_shaped×1 [glassential:obsidian_glass]; mined glassential:obsidian_glass	2: glassential:obsidian_door, glassential:obsidian_trapdoor
+item	glassential:obsidian_trapdoor	Obsidian Glass TrapDoor		recipe crafting_shaped×1 [glassential:obsidian_trapdoor]; mined glassential:obsidian_trapdoor
+item	glassential:one_way_glass	One Way Glass		recipe crafting_shaped×1 [glassential:one_way_glass]; mined glassential:one_way_glass
+item	glassential:orange_glass_door	Orange Glass Door		recipe crafting_shaped×1 [glassential:orange_glass_door_recipe]; mined glassential:orange_glass_door	8: mekanism:pigment_extracting/candle/orange, mekanism:pigment_extracting/carpet/orange (+6)
+item	glassential:orange_glass_trapdoor	Orange Glass Trapdoor		recipe crafting_shaped×1 [glassential:orange_glass_trapdoor_recipe]; mined glassential:orange_glass_trapdoor	8: mekanism:pigment_extracting/candle/orange, mekanism:pigment_extracting/carpet/orange (+6)
+item	glassential:pink_glass_door	Pink Glass Door		recipe crafting_shaped×1 [glassential:pink_glass_door_recipe]; mined glassential:pink_glass_door	9: excessive_utilities:generator_fuel/pink/dyed_pink, mekanism:pigment_extracting/candle/pink (+7)
+item	glassential:pink_glass_trapdoor	Pink Glass Trapdoor		recipe crafting_shaped×1 [glassential:pink_glass_trapdoor_recipe]; mined glassential:pink_glass_trapdoor	9: excessive_utilities:generator_fuel/pink/dyed_pink, mekanism:pigment_extracting/candle/pink (+7)
+item	glassential:purple_glass_door	Purple Glass Door		recipe crafting_shaped×1 [glassential:purple_glass_door_recipe]; mined glassential:purple_glass_door	8: mekanism:pigment_extracting/candle/purple, mekanism:pigment_extracting/carpet/purple (+6)
+item	glassential:purple_glass_trapdoor	Purple Glass Trapdoor		recipe crafting_shaped×1 [glassential:purple_glass_trapdoor_recipe]; mined glassential:purple_glass_trapdoor	8: mekanism:pigment_extracting/candle/purple, mekanism:pigment_extracting/carpet/purple (+6)
+item	glassential:red_glass_door	Red Glass Door		recipe crafting_shaped×1 [glassential:red_glass_door_recipe]; mined glassential:red_glass_door	8: mekanism:pigment_extracting/candle/red, mekanism:pigment_extracting/carpet/red (+6)
+item	glassential:red_glass_trapdoor	Red Glass Trapdoor		recipe crafting_shaped×1 [glassential:red_glass_trapdoor_recipe]; mined glassential:red_glass_trapdoor	8: mekanism:pigment_extracting/candle/red, mekanism:pigment_extracting/carpet/red (+6)
+item	glassential:redstone_door	Redstone Glass Door		recipe crafting_shaped×1 [glassential:redstone_door]; mined glassential:redstone_door
+item	glassential:redstone_trapdoor	Redstone Glass TrapDoor		recipe crafting_shaped×1 [glassential:redstone_trapdoor]; mined glassential:redstone_trapdoor
+item	glassential:sandstone_glass	Sandstone Glass		recipe crafting_shaped×1 [glassential:sandstone_glass]; mined glassential:sandstone_glass
+item	glassential:smart_glass	Smart Glass		recipe crafting_shaped×1 [glassential:smart_glass]; mined glassential:smart_glass
+item	glassential:spruce_glass_door	Spruce Glass Door		recipe crafting_shapeless×1 [glassential:spruce_glass_door]; mined glassential:spruce_glass_door	1: glassential:spruce_door_from_spruce_glass_door
+item	glassential:spruce_glass_trapdoor	Spruce Glass Trapdoor		recipe crafting_shapeless×1 [glassential:spruce_glass_trapdoor]; mined glassential:spruce_glass_trapdoor	1: glassential:spruce_trapdoor_from_spruce_glass_trapdoor
+item	glassential:stone_glass	Stone Glass		recipe crafting_shaped×1 [glassential:stone_glass]; mined glassential:stone_glass
+item	glassential:tinted_glass_door	Tinted Glass Door		recipe crafting_shaped×1 [glassential:tinted_glass_door_recipe]; mined glassential:tinted_glass_door
+item	glassential:tinted_glass_trapdoor	Tinted Glass Trapdoor		recipe crafting_shaped×1 [glassential:tinted_glass_trapdoor_recipe]; mined glassential:tinted_glass_trapdoor
+item	glassential:tinted_one_way_glass	Tinted One Way Glass		recipe crafting_shaped×1 [glassential:tinted_one_way_glass]; mined glassential:tinted_one_way_glass
+item	glassential:warped_glass_door	Warped Glass Door		recipe crafting_shapeless×1 [glassential:warped_glass_door]; mined glassential:warped_glass_door	1: glassential:warped_door_from_warped_glass_door
+item	glassential:warped_glass_trapdoor	Warped Glass Trapdoor		recipe crafting_shapeless×1 [glassential:warped_glass_trapdoor]; mined glassential:warped_glass_trapdoor	1: glassential:warped_trapdoor_from_warped_glass_trapdoor
+item	glassential:white_glass_door	White Glass Door		recipe crafting_shaped×1 [glassential:white_glass_door_recipe]; mined glassential:white_glass_door	8: mekanism:pigment_extracting/candle/white, mekanism:pigment_extracting/carpet/white (+6)
+item	glassential:white_glass_trapdoor	White Glass Trapdoor		recipe crafting_shaped×1 [glassential:white_glass_trapdoor_recipe]; mined glassential:white_glass_trapdoor	8: mekanism:pigment_extracting/candle/white, mekanism:pigment_extracting/carpet/white (+6)
+item	glassential:yellow_glass_door	Yellow Glass Door		recipe crafting_shaped×1 [glassential:yellow_glass_door_recipe]; mined glassential:yellow_glass_door	8: mekanism:pigment_extracting/candle/yellow, mekanism:pigment_extracting/carpet/yellow (+6)
+item	glassential:yellow_glass_trapdoor	Yellow Glass Trapdoor		recipe crafting_shaped×1 [glassential:yellow_glass_trapdoor_recipe]; mined glassential:yellow_glass_trapdoor	8: mekanism:pigment_extracting/candle/yellow, mekanism:pigment_extracting/carpet/yellow (+6)

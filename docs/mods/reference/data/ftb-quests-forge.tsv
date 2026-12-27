@@ -1,0 +1,15 @@
+kind	id	name	stats	obtain	used_in
+block	ftbquests:aux_task_screen	Task Screen	hardness 0.3
+item	ftbquests:barrier	Quest Barrier
+item	ftbquests:book	Quest Book		recipe crafting_shapeless×1 [ftbquests:book]
+item	ftbquests:custom_icon	Texture: minecraft:textures/misc/unknown_pack.png
+item	ftbquests:detector	Quest Detector
+item	ftbquests:loot_crate_opener	Loot Crate Opener		recipe crafting_shaped×1 [ftbquests:loot_crate_opener]; mined ftbquests:loot_crate_opener
+item	ftbquests:lootcrate	Loot Crate
+item	ftbquests:missing_item	Missing Item
+item	ftbquests:screen_1	Task Screen (1x1)		recipe crafting_shaped×1 [ftbquests:screen_1]; mined ftbquests:screen_1	4: ftbquests:screen_3, ftbquests:screen_5 (+2)
+item	ftbquests:screen_3	Task Screen (3x3)		recipe crafting_shaped×1 [ftbquests:screen_3]; mined ftbquests:screen_3	2: ftbquests:screen_5, ftbquests:screen_7
+item	ftbquests:screen_5	Task Screen (5x5)		recipe crafting_shaped×1 [ftbquests:screen_5]; mined ftbquests:screen_5	1: ftbquests:screen_7
+item	ftbquests:screen_7	Task Screen (7x7)		recipe crafting_shaped×1 [ftbquests:screen_7]; mined ftbquests:screen_7
+item	ftbquests:stage_barrier	Stage Barrier
+item	ftbquests:task_screen_configurator	Task Screen Configurator		recipe crafting_shaped×1 [ftbquests:task_screen_configurator]

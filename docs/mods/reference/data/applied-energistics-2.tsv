@@ -1,0 +1,370 @@
+kind	id	name	stats	obtain	used_in
+biome	ae2:spatial_storage	Spatial Storage	temperature 0.5	in ae2:spatial_storage	45 spawn rows
+dimension	ae2:spatial_storage	Spatial Storage	SpatialStorageChunkGenerator (4809916b)     preset     = none     features   = apotheosis(6), netherite_tweaks_luna(8)	1 biomes
+entity-other	ae2:tiny_tnt_primed	Tiny TNT Primed	misc
+item	ae2:16k_crafting_storage	16k Crafting Storage		recipe crafting_shapeless×1 [ae2:network/crafting/16k_cpu_crafting_storage]; mined ae2:16k_crafting_storage	1: ae2:crafting_unit_upgrade/16k_crafting_storage
+item	ae2:1k_crafting_storage	1k Crafting Storage		recipe crafting_shapeless×1 [ae2:network/crafting/1k_cpu_crafting_storage]; mined ae2:1k_crafting_storage	1: ae2:crafting_unit_upgrade/1k_crafting_storage
+item	ae2:256k_crafting_storage	256k Crafting Storage		recipe crafting_shapeless×1 [ae2:network/crafting/256k_cpu_crafting_storage]; mined ae2:256k_crafting_storage	3: ae2:crafting_unit_upgrade/256k_crafting_storage, crazyae:crafting_units_combiner (+1)
+item	ae2:4k_crafting_storage	4k Crafting Storage		recipe crafting_shapeless×1 [ae2:network/crafting/4k_cpu_crafting_storage]; mined ae2:4k_crafting_storage	1: ae2:crafting_unit_upgrade/4k_crafting_storage
+item	ae2:64k_crafting_storage	64k Crafting Storage		recipe crafting_shapeless×1 [ae2:network/crafting/64k_cpu_crafting_storage]; mined ae2:64k_crafting_storage	1: ae2:crafting_unit_upgrade/64k_crafting_storage
+item	ae2:advanced_card	Advanced Card		recipe crafting_shaped×1 [ae2:materials/advancedcard]	15: ae2:materials/carddistribution, ae2:materials/cardenergy (+13)
+item	ae2:annihilation_core	Annihilation Core		recipe crafting_shaped×1 [ae2:materials/annihilationcore]	14: ae2:network/blocks/interfaces_interface, ae2:network/blocks/pattern_providers_interface (+12)
+item	ae2:annihilation_plane	ME Annihilation Plane		recipe crafting_shaped×2 [ae2:network/parts/annihilation_plane_alt (+1)]	2: ae2wtlib:magnet_card, extendedae:assembler/smart_annihilation_plane
+item	ae2:basic_card	Basic Card		recipe crafting_shaped×1 [ae2:materials/basiccard]	5: ae2:materials/cardcapacity, ae2:materials/cardcrafting (+3)
+item	ae2:black_covered_cable	Black ME Covered Cable		recipe crafting_shaped×1, modern_industrialization:mixer×1 [ae2:network/cables/covered_black (+1)]
+item	ae2:black_covered_dense_cable	Black ME Dense Covered Cable		recipe crafting_shaped×1, modern_industrialization:mixer×1 [ae2:network/cables/dense_covered_black (+1)]
+item	ae2:black_glass_cable	Black ME Glass Cable		recipe crafting_shaped×1, modern_industrialization:mixer×1 [ae2:network/cables/glass_black (+1)]
+item	ae2:black_lumen_paint_ball	Black Lumen Paint Ball		recipe crafting_shaped×1 [ae2:tools/paintballs_lumen_black]
+item	ae2:black_paint_ball	Black Paint Ball		recipe crafting_shaped×1 [ae2:tools/paintballs_black]	1: ae2:tools/paintballs_lumen_black
+item	ae2:black_smart_cable	Black ME Smart Cable		recipe crafting_shaped×1, modern_industrialization:mixer×1 [ae2:network/cables/smart_black (+1)]
+item	ae2:black_smart_dense_cable	Black ME Dense Smart Cable		recipe crafting_shaped×1, modern_industrialization:mixer×1 [ae2:network/cables/dense_smart_black (+1)]
+item	ae2:blank_pattern	Blank Pattern		recipe crafting_shaped×1 [ae2:network/crafting/patterns_blank]	10: bmaddon:blood_altar_pattern, extendedae:config_modifier (+8)
+item	ae2:blue_covered_cable	Blue ME Covered Cable		recipe crafting_shaped×1, modern_industrialization:mixer×1 [ae2:network/cables/covered_blue (+1)]
+item	ae2:blue_covered_dense_cable	Blue ME Dense Covered Cable		recipe crafting_shaped×1, modern_industrialization:mixer×1 [ae2:network/cables/dense_covered_blue (+1)]
+item	ae2:blue_glass_cable	Blue ME Glass Cable		recipe crafting_shaped×1, modern_industrialization:mixer×1 [ae2:network/cables/glass_blue (+1)]
+item	ae2:blue_lumen_paint_ball	Blue Lumen Paint Ball		recipe crafting_shaped×1 [ae2:tools/paintballs_lumen_blue]	2: extendedae:assembler/assembler_matrix_pattern, molecularmanipulator:fabrication/research_materials/extendedae/assembler_matrix_pattern
+item	ae2:blue_paint_ball	Blue Paint Ball		recipe crafting_shaped×1 [ae2:tools/paintballs_blue]	1: ae2:tools/paintballs_lumen_blue
+item	ae2:blue_smart_cable	Blue ME Smart Cable		recipe crafting_shaped×1, modern_industrialization:mixer×1 [ae2:network/cables/smart_blue (+1)]
+item	ae2:blue_smart_dense_cable	Blue ME Dense Smart Cable		recipe crafting_shaped×1, modern_industrialization:mixer×1 [ae2:network/cables/dense_smart_blue (+1)]
+item	ae2:brown_covered_cable	Brown ME Covered Cable		recipe crafting_shaped×1, modern_industrialization:mixer×1 [ae2:network/cables/covered_brown (+1)]
+item	ae2:brown_covered_dense_cable	Brown ME Dense Covered Cable		recipe crafting_shaped×1, modern_industrialization:mixer×1 [ae2:network/cables/dense_covered_brown (+1)]
+item	ae2:brown_glass_cable	Brown ME Glass Cable		recipe crafting_shaped×1, modern_industrialization:mixer×1 [ae2:network/cables/glass_brown (+1)]
+item	ae2:brown_lumen_paint_ball	Brown Lumen Paint Ball		recipe crafting_shaped×1 [ae2:tools/paintballs_lumen_brown]
+item	ae2:brown_paint_ball	Brown Paint Ball		recipe crafting_shaped×1 [ae2:tools/paintballs_brown]	1: ae2:tools/paintballs_lumen_brown
+item	ae2:brown_smart_cable	Brown ME Smart Cable		recipe crafting_shaped×1, modern_industrialization:mixer×1 [ae2:network/cables/smart_brown (+1)]
+item	ae2:brown_smart_dense_cable	Brown ME Dense Smart Cable		recipe crafting_shaped×1, modern_industrialization:mixer×1 [ae2:network/cables/dense_smart_brown (+1)]
+item	ae2:cable_anchor	Cable Anchor		recipe ae2:quartz_cutting×1 [ae2:network/parts/cable_anchor]	2: ae2:decorative/light_detector, ae2:decorative/quartz_fixture_from_anchors
+item	ae2:cable_bus	AE2 Cable and/or Bus
+item	ae2:cable_energy_acceptor	Energy Acceptor		recipe crafting_shapeless×1 [ae2:network/parts/energy_acceptor]	1: ae2:network/blocks/energy_energy_acceptor_alt
+item	ae2:cable_interface	ME Interface		recipe crafting_shapeless×1 [ae2:network/blocks/interfaces_interface_part]	1: ae2:network/blocks/interfaces_interface_alt
+item	ae2:cable_pattern_provider	ME Pattern Provider		recipe crafting_shapeless×1 [ae2:network/blocks/pattern_providers_interface_part]	1: ae2:network/blocks/pattern_providers_interface_alt
+item	ae2:calculation_processor	Calculation Processor		recipe create:sequenced_assembly×1, extendedae:crystal_assembler×1, mekanism_utilities:small_digital_assembler×1, mekmm:pressing×1 (+3) [createappliedkinetics:calculation_processor (+6)]	59: advanced_ae:stock_export_bus, advanced_ae:throughput_monitor (+57)
+item	ae2:calculation_processor_press	Inscriber Calculation Press		recipe create:sequenced_assembly×1 [createappliedkinetics:calculation_processor_press]; mined ae2:mysterious_cube	8: ae2:shaped/not_so_mysterious_cube, ae_universal_press:universal_press_mega (+6)
+item	ae2:capacity_card	Capacity Card		recipe crafting_shapeless×1 [ae2:materials/cardcapacity]	15: advanced_ae:eaelargeappupgrade, aeind:advanced_extended_pattern_input_hatch (+13)
+item	ae2:cell_component_16k	16k ME Storage Component		recipe ae2:storage_cell_upgrade×12, crafting_shaped×1 [ae2:network/cells/item_storage_components_cell_16k_part (+12)]	52: ae2:cell_upgrade/fluid_storage_cell_16k, ae2:cell_upgrade/item_storage_cell_16k (+50)
+item	ae2:cell_component_1k	1k ME Storage Component		recipe ae2:storage_cell_upgrade×24, crafting_shaped×1 [ae2:network/cells/item_storage_components_cell_1k_part (+24)]	40: ae2:cell_upgrade/fluid_storage_cell_1k, ae2:cell_upgrade/item_storage_cell_1k (+38)
+item	ae2:cell_component_256k	256k ME Storage Component		recipe crafting_shaped×1 [ae2:network/cells/item_storage_components_cell_256k_part]	81: advanced_ae:quantum_storage_component, ae2:cell_upgrade/fluid_storage_cell_256k (+79)
+item	ae2:cell_component_4k	4k ME Storage Component		recipe ae2:storage_cell_upgrade×18, crafting_shaped×1 [ae2:network/cells/item_storage_components_cell_4k_part (+18)]	46: ae2:cell_upgrade/fluid_storage_cell_4k, ae2:cell_upgrade/item_storage_cell_4k (+44)
+item	ae2:cell_component_64k	64k ME Storage Component		recipe ae2:storage_cell_upgrade×6, crafting_shaped×1 [ae2:network/cells/item_storage_components_cell_64k_part (+6)]	59: advanced_ae:quantumcrafter, ae2:cell_upgrade/fluid_storage_cell_64k (+57)
+item	ae2:cell_workbench	Cell Workbench		recipe crafting_shaped×1 [ae2:network/blocks/cell_workbench]; mined ae2:cell_workbench	2: advanced_ae:portable_workbench_card, megacells:network/portable_cell_workbench
+item	ae2:certus_quartz_axe	Certus Quartz Axe	durability 250, attack_damage +8 mainhand, attack_speed -3.1 mainhand, epicfight:stamina -3 mainhand, epicfight_poise:poise_damage +200 mainhand, epicfight_poise:stance_damage +10 mainhand	recipe crafting_shaped×1 [ae2:tools/certus_quartz_axe]	1: apothic_compats:salvaging/ae2/certus_tools
+item	ae2:certus_quartz_crystal	Certus Quartz Crystal		recipe advanced_ae:reaction×1, ae2:transform×1, apotheosis:salvaging×1, blasting×1 (+7) [advanced_ae:quartzcrystal (+23)]; mined ae2:quartz_cluster; loot ae2:gameplay/hero_of_the_village/fluix_researcher_gifts	36: advanced_ae:certuscharger, ae2:charger/charged_certus_quartz_crystal (+34)
+item	ae2:certus_quartz_cutting_knife	Certus Quartz Cutting Knife	durability 50	recipe crafting_shaped×1 [ae2:tools/certus_quartz_cutting_knife]
+item	ae2:certus_quartz_dust	Certus Quartz Dust		recipe ars_nouveau:crush×2, create:crushing×5, create:milling×1, mekanism:crushing×2 (+6) [ars_unification:crush/mekanism_utilities/processing/certus_quartz/dust/from_clump (+22)]; mined ae2:large_quartz_bud, ae2:medium_quartz_bud (+1)	14: advanced_ae:quartzcrystal, ae2:blasting/silicon_from_certus_quartz_dust (+12)
+item	ae2:certus_quartz_hoe	Certus Quartz Hoe	durability 250, attack_damage +0 mainhand, attack_speed -1 mainhand, epicfight_poise:poise_damage +50 mainhand, epicfight_poise:stance_damage +4 mainhand	recipe crafting_shaped×1 [ae2:tools/certus_quartz_hoe]	1: apothic_compats:salvaging/ae2/certus_tools
+item	ae2:certus_quartz_pickaxe	Certus Quartz Pickaxe	durability 250, attack_damage +3 mainhand, attack_speed -2.8 mainhand, epicfight:stamina -1.5 mainhand, epicfight_poise:poise_damage +150 mainhand, epicfight_poise:stance_damage +8 mainhand	recipe crafting_shaped×1 [ae2:tools/certus_quartz_pickaxe]	1: apothic_compats:salvaging/ae2/certus_tools
+item	ae2:certus_quartz_shovel	Certus Quartz Shovel	durability 250, attack_damage +3.5 mainhand, attack_speed -3 mainhand, epicfight:stamina -3 mainhand, epicfight_poise:poise_damage +200 mainhand, epicfight_poise:stance_damage +10 mainhand	recipe crafting_shaped×1 [ae2:tools/certus_quartz_spade]	1: apothic_compats:salvaging/ae2/certus_tools
+item	ae2:certus_quartz_sword	Certus Quartz Sword	durability 250, attack_damage +5 mainhand, attack_speed -2.4 mainhand, epicfight_poise:poise_damage +110 mainhand, epicfight_poise:stance_damage +6 mainhand	recipe crafting_shaped×1 [ae2:tools/certus_quartz_sword]	2: advanced_ae:strength_card, apothic_compats:salvaging/ae2/certus_tools
+item	ae2:certus_quartz_wrench	Certus Quartz Wrench		recipe crafting_shaped×1 [ae2:tools/certus_quartz_wrench]
+item	ae2:charged_certus_quartz_crystal	Charged Certus Quartz Crystal		recipe advanced_ae:reaction×1, ae2:charger×1, createaddition:charging×1, modern_industrialization:electrolyzer×1 (+3) [advanced_ae:certuscharger (+6)]	59: advanced_ae:advpartenc, advanced_ae:chippedbudding (+57)
+item	ae2:charged_staff	Charged Staff		recipe crafting_shaped×1 [ae2:tools/misctools_charged_staff]	1: advanced_ae:recharging_card
+item	ae2:charger	Charger		recipe crafting_shaped×1 [ae2:network/blocks/crystal_processing_charger]; mined ae2:charger	3: crazyae:improved_crystal_charger, extendedae:assembler/ex_charger (+1)
+item	ae2:chest	ME Chest		recipe crafting_shaped×1 [ae2:network/blocks/storage_chest]; mined ae2:chest	120: ae2:cell_upgrade/portable_fluid_cell_16k, ae2:cell_upgrade/portable_fluid_cell_1k (+118)
+item	ae2:chipped_budding_quartz	Chipped Budding Certus Quartz		recipe advanced_ae:reaction×1, ae2:transform×1, extendedae:crystal_fixer×1 [advanced_ae:chippedbudding (+2)]; mined ae2:chipped_budding_quartz, ae2:flawed_budding_quartz	4: advanced_ae:flawedbudding, ae2:transform/flawed_budding_quartz (+2)
+item	ae2:chiseled_quartz_block	Chiseled Certus Quartz Block		recipe ars_nouveau:crush×1, crafting_shaped×1, mekanism:crushing×1, mekanism:enriching×1 (+1) [ae2:decorative/chiseled_quartz_block (+4)]; mined ae2:chiseled_quartz_block	10: ae2:block_cutter/slabs/chiseled_quartz_slab, ae2:block_cutter/stairs/chiseled_quartz_stairs (+8)
+item	ae2:chiseled_quartz_slab	Chiseled Certus Quartz Slab		recipe ars_nouveau:crush×1, crafting_shaped×1, mekanism:crushing×1, mekanism:enriching×1 (+1) [ae2:block_cutter/slabs/chiseled_quartz_slab (+4)]; mined ae2:chiseled_quartz_slab	3: ars_unification:crush/mekanism/compat/ae2/decorative/certus_quartz/crushing/chiseled_slab_to_pillar_slab, mekanism:compat/ae2/decorative/certus_quartz/crushing/chiseled_slab_to_pillar_slab (+1)
+item	ae2:chiseled_quartz_stairs	Chiseled Certus Quartz Stairs		recipe ars_nouveau:crush×1, crafting_shaped×1, mekanism:crushing×1, mekanism:enriching×1 (+1) [ae2:block_cutter/stairs/chiseled_quartz_stairs (+4)]; mined ae2:chiseled_quartz_stairs	3: ars_unification:crush/mekanism/compat/ae2/decorative/certus_quartz/crushing/chiseled_stairs_to_pillar_stairs, mekanism:compat/ae2/decorative/certus_quartz/crushing/chiseled_stairs_to_pillar_stairs (+1)
+item	ae2:chiseled_quartz_wall	Chiseled Certus Quartz Wall		recipe ars_nouveau:crush×1, crafting_shaped×1, mekanism:crushing×1, mekanism:enriching×1 (+1) [ae2:block_cutter/walls/chiseled_quartz_wall (+4)]; mined ae2:chiseled_quartz_wall	3: ars_unification:crush/mekanism/compat/ae2/decorative/certus_quartz/crushing/chiseled_wall_to_pillar_wall, mekanism:compat/ae2/decorative/certus_quartz/crushing/chiseled_wall_to_pillar_wall (+1)
+item	ae2:color_applicator	Color Applicator - Empty		recipe crafting_shaped×1 [ae2:tools/network_color_applicator]
+item	ae2:condenser	Matter Condenser		recipe crafting_shaped×1 [ae2:network/blocks/io_condenser]; mined ae2:condenser	3: advanced_ae:reactionchamber, crazyae:improved_condenser (+1)
+item	ae2:controller	ME Controller		recipe kubejs:shaped×1 [lead_leylines:gated_ae2_controller]; mined ae2:controller	7: advanced_ae:auto_stock_card, ae2:shaped/not_so_mysterious_cube (+5)
+item	ae2:conversion_monitor	ME Conversion Monitor		recipe crafting_shapeless×1 [ae2:network/parts/monitors_conversion]	1: crazyae:throughput_conversion_monitor
+item	ae2:crafting_accelerator	Crafting Co-Processing Unit		recipe crafting_shapeless×1 [ae2:network/crafting/cpu_crafting_accelerator]; mined ae2:crafting_accelerator	5: ae2:crafting_unit_upgrade/crafting_accelerator, aeind:cross_thread_parallel_warehouse (+3)
+item	ae2:crafting_card	Crafting Card		recipe crafting_shapeless×1 [ae2:materials/cardcrafting]
+item	ae2:crafting_monitor	Crafting Monitor		recipe crafting_shapeless×1 [ae2:network/crafting/cpu_crafting_monitor]; mined ae2:crafting_monitor	1: ae2:crafting_unit_upgrade/crafting_monitor
+item	ae2:crafting_pattern	Crafting Pattern
+item	ae2:crafting_terminal	ME Crafting Terminal		recipe crafting_shapeless×1 [ae2:network/parts/terminals_crafting]	3: ae2:network/parts/terminals_pattern_encoding, ae2:network/wireless_crafting_terminal (+1)
+item	ae2:crafting_unit	Crafting Unit		recipe crafting_shaped×1 [ae2:network/crafting/cpu_crafting_unit]; mined ae2:crafting_unit	31: advanced_ae:eaequantumunit, ae2:network/crafting/16k_cpu_crafting_storage (+29)
+item	ae2:crank	Wooden Crank		recipe crafting_shaped×1 [ae2:network/blocks/crank]; mined ae2:crank	2: crazyae:improved_crank, growthacceleratortiers:cranked_growth_accelerator
+item	ae2:creative_energy_cell	Creative Energy Cell		mined ae2:creative_energy_cell
+item	ae2:creative_storage_cell	Creative ME Storage Cell
+item	ae2:crystal_resonance_generator	Crystal Resonance Generator		recipe crafting_shaped×1 [ae2:network/crystal_resonance_generator]; mined ae2:crystal_resonance_generator
+item	ae2:cut_quartz_block	Cut Certus Quartz Block		recipe crafting_shaped×1, stonecutting×1 [ae2:decorative/cut_quartz_block (+1)]; mined ae2:cut_quartz_block	13: ae2:block_cutter/slabs/cut_quartz_slab, ae2:block_cutter/stairs/cut_quartz_stairs (+11)
+item	ae2:cut_quartz_slab	Cut Certus Quartz Slab		recipe crafting_shaped×1, stonecutting×1 [ae2:block_cutter/slabs/cut_quartz_slab (+1)]; mined ae2:cut_quartz_slab	1: ae2:decorative/chiseled_quartz_block
+item	ae2:cut_quartz_stairs	Cut Certus Quartz Stairs		recipe crafting_shaped×1, stonecutting×1 [ae2:block_cutter/stairs/cut_quartz_stairs (+1)]; mined ae2:cut_quartz_stairs
+item	ae2:cut_quartz_wall	Cut Certus Quartz Wall		recipe crafting_shaped×1, stonecutting×1 [ae2:block_cutter/walls/cut_quartz_wall (+1)]; mined ae2:cut_quartz_wall
+item	ae2:cyan_covered_cable	Cyan ME Covered Cable		recipe crafting_shaped×1, modern_industrialization:mixer×1 [ae2:network/cables/covered_cyan (+1)]
+item	ae2:cyan_covered_dense_cable	Cyan ME Dense Covered Cable		recipe crafting_shaped×1, modern_industrialization:mixer×1 [ae2:network/cables/dense_covered_cyan (+1)]
+item	ae2:cyan_glass_cable	Cyan ME Glass Cable		recipe crafting_shaped×1, modern_industrialization:mixer×1 [ae2:network/cables/glass_cyan (+1)]
+item	ae2:cyan_lumen_paint_ball	Cyan Lumen Paint Ball		recipe crafting_shaped×1 [ae2:tools/paintballs_lumen_cyan]
+item	ae2:cyan_paint_ball	Cyan Paint Ball		recipe crafting_shaped×1 [ae2:tools/paintballs_cyan]	1: ae2:tools/paintballs_lumen_cyan
+item	ae2:cyan_smart_cable	Cyan ME Smart Cable		recipe crafting_shaped×1, modern_industrialization:mixer×1 [ae2:network/cables/smart_cyan (+1)]
+item	ae2:cyan_smart_dense_cable	Cyan ME Dense Smart Cable		recipe crafting_shaped×1, modern_industrialization:mixer×1 [ae2:network/cables/dense_smart_cyan (+1)]
+item	ae2:damaged_budding_quartz	Damaged Budding Certus Quartz		recipe advanced_ae:reaction×1, ae2:transform×1 [advanced_ae:damagedbudding (+1)]; mined ae2:chipped_budding_quartz, ae2:damaged_budding_quartz	4: advanced_ae:chippedbudding, ae2:transform/chipped_budding_quartz (+2)
+item	ae2:dark_monitor	Dark Illuminated Panel		recipe crafting_shapeless×1 [ae2:network/parts/panels_dark_monitor]	1: ae2:network/parts/panels_semi_dark_monitor_alt
+item	ae2:debug_card	Dev.DebugCard
+item	ae2:debug_cube_gen	Dev.CubeGen		mined ae2:debug_cube_gen
+item	ae2:debug_energy_gen	Dev.EnergyGen		mined ae2:debug_energy_gen
+item	ae2:debug_eraser	Dev.Eraser
+item	ae2:debug_item_gen	Dev.ItemGen		mined ae2:debug_item_gen
+item	ae2:debug_meteorite_placer	Dev.MeteoritePlacer
+item	ae2:debug_phantom_node	Dev.PhantomNode		mined ae2:debug_phantom_node
+item	ae2:debug_replicator_card	Dev.ReplicatorCard
+item	ae2:dense_energy_cell	Dense Energy Cell		recipe crafting_shaped×1 [ae2:network/blocks/energy_dense_energy_cell]; mined ae2:dense_energy_cell	88: advanced_ae:recharging_card, advanced_ae:wireless_quantum_crafter_terminal (+86)
+item	ae2:drive	ME Drive		recipe crafting_shaped×1 [ae2:network/blocks/storage_drive]; mined ae2:drive	3: ae2:network/blocks/io_port, crazyae:improved_drive (+1)
+item	ae2:ender_dust	Ender Dust		recipe create:milling×1, mekanism:crushing×1, modern_industrialization:macerator×1, spectrum:anvil_crushing×1 [create:milling/compat/ae2/ender_pearl (+3)]	18: advanced_ae:shatteredsingularity, ae2:network/wireless_booster (+16)
+item	ae2:energy_acceptor	Energy Acceptor		recipe crafting_shaped×1, crafting_shapeless×1 [ae2:network/blocks/energy_energy_acceptor (+1)]; mined ae2:energy_acceptor	5: ae2:network/blocks/energy_vibration_chamber, ae2:network/parts/energy_acceptor (+3)
+item	ae2:energy_card	Energy Card		recipe crafting_shaped×1 [ae2:materials/cardenergy]	2: advanced_ae:recharging_card, megacells:crafting/greater_energy_card_upgraded
+item	ae2:energy_cell	Energy Cell		recipe crafting_shaped×1 [ae2:network/blocks/energy_energy_cell]; mined ae2:energy_cell	57: ae2:cell_upgrade/portable_fluid_cell_16k, ae2:cell_upgrade/portable_fluid_cell_1k (+55)
+item	ae2:energy_level_emitter	ME Energy Level Emitter		recipe crafting_shapeless×1 [ae2:network/parts/energy_level_emitter]
+item	ae2:engineering_processor	Engineering Processor		recipe create:sequenced_assembly×1, extendedae:crystal_assembler×1, mekanism_utilities:small_digital_assembler×1, mekmm:pressing×1 (+3) [createappliedkinetics:engineering_processor (+6)]	93: advanced_ae:advpartenc, ae2:crafting_unit_upgrade/crafting_accelerator (+91)
+item	ae2:engineering_processor_press	Inscriber Engineering Press		recipe create:sequenced_assembly×1 [createappliedkinetics:engineering_processor_press]; mined ae2:mysterious_cube	9: advanced_ae:quantum_processor_press, ae2:shaped/not_so_mysterious_cube (+7)
+item	ae2:entropy_manipulator	Entropy Manipulator		recipe crafting_shaped×1 [ae2:tools/misctools_entropy_manipulator]	2: advanced_ae:water_breathing_card, mekanism_utilities:crafting/machine/ice_maker_ae2
+item	ae2:equal_distribution_card	Equal Distribution Card		recipe crafting_shapeless×1 [ae2:materials/carddistribution]
+item	ae2:export_bus	ME Export Bus		recipe crafting_shaped×1 [ae2:network/parts/export_bus]	14: advanced_ae:hp_buffer_card, advanced_ae:import_export_bus (+12)
+item	ae2:facade	Cable Facade
+item	ae2:fe_p2p_tunnel	Energy P2P Tunnel
+item	ae2:flawed_budding_quartz	Flawed Budding Certus Quartz		recipe advanced_ae:reaction×1, ae2:transform×1, extendedae:crystal_fixer×1 [advanced_ae:flawedbudding (+2)]; mined ae2:flawed_budding_quartz, ae2:flawless_budding_quartz	3: extendedae:fixer/certus_flawed, industrial_core:grow/certus_quartz_crystal_flawed (+1)
+item	ae2:flawless_budding_quartz	Flawless Budding Certus Quartz		recipe extendedae:crystal_fixer×1, industrial_core:machine_recipe×1, mekanism_utilities:meteor_collector×1, spectrum:spirit_instiller×1 [extendedae:fixer/certus_flawed (+3)]	1: industrial_core:grow/certus_quartz_crystal
+item	ae2:fluid_cell_housing	ME Fluid Cell Housing		recipe crafting_shaped×1 [ae2:network/cells/fluid_cell_housing]	65: ae2:cell_upgrade/fluid_storage_cell_16k, ae2:cell_upgrade/fluid_storage_cell_1k (+63)
+item	ae2:fluid_p2p_tunnel	Fluid P2P Tunnel
+item	ae2:fluid_storage_cell_16k	16k ME Fluid Storage Cell		recipe ae2:storage_cell_upgrade×2, crafting_shaped×1, crafting_shapeless×1 [ae2:network/cells/fluid_storage_cell_16k (+3)]	3: ae2:cell_upgrade/fluid_storage_cell_16k, ae2:upgrade/fluid_storage_cell_16k_to_256k (+1)
+item	ae2:fluid_storage_cell_1k	1k ME Fluid Storage Cell		recipe crafting_shaped×1, crafting_shapeless×1 [ae2:network/cells/fluid_storage_cell_1k (+1)]	5: ae2:cell_upgrade/fluid_storage_cell_1k, ae2:upgrade/fluid_storage_cell_1k_to_16k (+3)
+item	ae2:fluid_storage_cell_256k	256k ME Fluid Storage Cell		recipe ae2:storage_cell_upgrade×4, crafting_shaped×1, crafting_shapeless×1 [ae2:network/cells/fluid_storage_cell_256k (+5)]	1: ae2:cell_upgrade/fluid_storage_cell_256k
+item	ae2:fluid_storage_cell_4k	4k ME Fluid Storage Cell		recipe ae2:storage_cell_upgrade×1, crafting_shaped×1, crafting_shapeless×1 [ae2:network/cells/fluid_storage_cell_4k (+2)]	4: ae2:cell_upgrade/fluid_storage_cell_4k, ae2:upgrade/fluid_storage_cell_4k_to_16k (+2)
+item	ae2:fluid_storage_cell_64k	64k ME Fluid Storage Cell		recipe ae2:storage_cell_upgrade×3, crafting_shaped×1, crafting_shapeless×1 [ae2:network/cells/fluid_storage_cell_64k (+4)]	2: ae2:cell_upgrade/fluid_storage_cell_64k, ae2:upgrade/fluid_storage_cell_64k_to_256k
+item	ae2:fluix_axe	Fluix Axe	durability 750, attack_damage +8.4 mainhand, attack_speed -3.1 mainhand, epicfight:stamina -3 mainhand, epicfight_poise:poise_damage +200 mainhand, epicfight_poise:stance_damage +10 mainhand	recipe smithing_transform×1 [ae2:tools/fluix_axe]	1: apothic_compats:salvaging/ae2/fluix_tools
+item	ae2:fluix_block	Fluix Block		recipe crafting_shaped×1 [ae2:decorative/fluix_block]; mined ae2:fluix_block	29: ae2:block_cutter/slabs/fluix_slab, ae2:block_cutter/stairs/fluix_stairs (+27)
+item	ae2:fluix_covered_cable	Fluix ME Covered Cable		recipe crafting_shapeless×2, modern_industrialization:mixer×1 [ae2:network/cables/covered_fluix (+2)]	19: ae2:network/cables/covered_black, ae2:network/cables/covered_blue (+17)
+item	ae2:fluix_covered_dense_cable	Fluix ME Dense Covered Cable		recipe crafting_shapeless×2, modern_industrialization:mixer×1 [ae2:network/cables/dense_covered_fluix (+2)]	18: ae2:network/cables/dense_covered_black, ae2:network/cables/dense_covered_blue (+16)
+item	ae2:fluix_crystal	Fluix Crystal		recipe advanced_ae:reaction×2, ae2:transform×2, apotheosis:salvaging×1, blasting×1 (+11) [advanced_ae:fluixcrystalfromdust (+18)]; loot ae2:gameplay/hero_of_the_village/fluix_researcher_gifts	45: advanced_ae:entrocrystal, advanced_ae:redstonecrystal (+43)
+item	ae2:fluix_dust	Fluix Dust		recipe ars_nouveau:crush×1, create:crushing×5, create:milling×1, mekanism:crushing×1 (+5) [ars_unification:crush/oritech/pulverizer/compat/ae2/fluixdust (+17)]	57: advanced_ae:fluixcrystalfromdust, advanced_ae:reactionchamber (+55)
+item	ae2:fluix_glass_cable	Fluix ME Glass Cable		recipe crafting_shapeless×2, modern_industrialization:mixer×1 [ae2:network/cables/glass_fluix (+2)]	31: ae2:network/blocks/crystal_processing_growth_accelerator, ae2:network/blocks/io_port (+29)
+item	ae2:fluix_hoe	Fluix Hoe	durability 750, attack_damage +0.4 mainhand, attack_speed -1 mainhand, epicfight_poise:poise_damage +50 mainhand, epicfight_poise:stance_damage +4 mainhand	recipe smithing_transform×1 [ae2:tools/fluix_hoe]	1: apothic_compats:salvaging/ae2/fluix_tools
+item	ae2:fluix_pearl	Fluix Pearl		recipe crafting_shaped×1 [ae2:misc/fluixpearl]	11: ae2:network/blocks/quantum_link, ae2:network/cells/spatial_components (+9)
+item	ae2:fluix_pickaxe	Fluix Pickaxe	durability 750, attack_damage +3.4 mainhand, attack_speed -2.8 mainhand, epicfight:stamina -1.5 mainhand, epicfight_poise:poise_damage +150 mainhand, epicfight_poise:stance_damage +8 mainhand	recipe smithing_transform×1 [ae2:tools/fluix_pickaxe]	1: apothic_compats:salvaging/ae2/fluix_tools
+item	ae2:fluix_shovel	Fluix Shovel	durability 750, attack_damage +3.9 mainhand, attack_speed -3 mainhand, epicfight:stamina -3 mainhand, epicfight_poise:poise_damage +200 mainhand, epicfight_poise:stance_damage +10 mainhand	recipe smithing_transform×1 [ae2:tools/fluix_shovel]	1: apothic_compats:salvaging/ae2/fluix_tools
+item	ae2:fluix_slab	Fluix Slab		recipe crafting_shaped×1, stonecutting×1 [ae2:block_cutter/slabs/fluix_slab (+1)]; mined ae2:fluix_slab	2: create:crushing/ae2_fluix_slab_to_fluix_dust, reinhardtshbm:shredder/ae2_fluix_slab_to_fluix_dust
+item	ae2:fluix_smart_cable	Fluix ME Smart Cable		recipe crafting_shapeless×2, modern_industrialization:mixer×1 [ae2:network/cables/smart_fluix (+2)]	19: ae2:network/cables/dense_smart_from_smart, ae2:network/cables/smart_black (+17)
+item	ae2:fluix_smart_dense_cable	Fluix ME Dense Smart Cable		recipe crafting_shapeless×3, modern_industrialization:mixer×1 [ae2:network/cables/dense_smart_fluix (+3)]	18: ae2:network/cables/dense_smart_black, ae2:network/cables/dense_smart_blue (+16)
+item	ae2:fluix_stairs	Fluix Stairs		recipe crafting_shaped×1, stonecutting×1 [ae2:block_cutter/stairs/fluix_stairs (+1)]; mined ae2:fluix_stairs	2: create:crushing/ae2_fluix_stairs_to_fluix_dust, reinhardtshbm:shredder/ae2_fluix_stairs_to_fluix_dust
+item	ae2:fluix_sword	Fluix Sword	durability 750, attack_damage +5.4 mainhand, attack_speed -2.4 mainhand, epicfight_poise:poise_damage +110 mainhand, epicfight_poise:stance_damage +6 mainhand	recipe smithing_transform×1 [ae2:tools/fluix_sword]	2: advanced_ae:strength_card, apothic_compats:salvaging/ae2/fluix_tools
+item	ae2:fluix_upgrade_smithing_template	Fluix Upgrade		recipe crafting_shapeless×1 [ae2:tools/fluix_upgrade_smithing_template]	5: ae2:tools/fluix_axe, ae2:tools/fluix_hoe (+3)
+item	ae2:fluix_wall	Fluix Wall		recipe crafting_shaped×1, stonecutting×1 [ae2:block_cutter/walls/fluix_wall (+1)]; mined ae2:fluix_wall	2: create:crushing/ae2_fluix_wall_to_fluix_dust, reinhardtshbm:shredder/ae2_fluix_wall_to_fluix_dust
+item	ae2:formation_core	Formation Core		recipe crafting_shaped×1 [ae2:materials/formationcore]	17: ae2:network/blocks/interfaces_interface, ae2:network/blocks/pattern_providers_interface (+15)
+item	ae2:formation_plane	ME Formation Plane		recipe crafting_shaped×2 [ae2:network/parts/formation_plane (+1)]	1: extendedae:assembler/active_formation_plane
+item	ae2:fuzzy_card	Fuzzy Card		recipe crafting_shapeless×1 [ae2:materials/cardfuzzy]	1: ae2utility:nbt_tear_card
+item	ae2:gray_covered_cable	Gray ME Covered Cable		recipe crafting_shaped×1, modern_industrialization:mixer×1 [ae2:network/cables/covered_gray (+1)]
+item	ae2:gray_covered_dense_cable	Gray ME Dense Covered Cable		recipe crafting_shaped×1, modern_industrialization:mixer×1 [ae2:network/cables/dense_covered_gray (+1)]
+item	ae2:gray_glass_cable	Gray ME Glass Cable		recipe crafting_shaped×1, modern_industrialization:mixer×1 [ae2:network/cables/glass_gray (+1)]
+item	ae2:gray_lumen_paint_ball	Gray Lumen Paint Ball		recipe crafting_shaped×1 [ae2:tools/paintballs_lumen_gray]
+item	ae2:gray_paint_ball	Gray Paint Ball		recipe crafting_shaped×1 [ae2:tools/paintballs_gray]	1: ae2:tools/paintballs_lumen_gray
+item	ae2:gray_smart_cable	Gray ME Smart Cable		recipe crafting_shaped×1, modern_industrialization:mixer×1 [ae2:network/cables/smart_gray (+1)]
+item	ae2:gray_smart_dense_cable	Gray ME Dense Smart Cable		recipe crafting_shaped×1, modern_industrialization:mixer×1 [ae2:network/cables/dense_smart_gray (+1)]
+item	ae2:green_covered_cable	Green ME Covered Cable		recipe crafting_shaped×1, modern_industrialization:mixer×1 [ae2:network/cables/covered_green (+1)]
+item	ae2:green_covered_dense_cable	Green ME Dense Covered Cable		recipe crafting_shaped×1, modern_industrialization:mixer×1 [ae2:network/cables/dense_covered_green (+1)]
+item	ae2:green_glass_cable	Green ME Glass Cable		recipe crafting_shaped×1, modern_industrialization:mixer×1 [ae2:network/cables/glass_green (+1)]
+item	ae2:green_lumen_paint_ball	Green Lumen Paint Ball		recipe crafting_shaped×1 [ae2:tools/paintballs_lumen_green]
+item	ae2:green_paint_ball	Green Paint Ball		recipe crafting_shaped×1 [ae2:tools/paintballs_green]	1: ae2:tools/paintballs_lumen_green
+item	ae2:green_smart_cable	Green ME Smart Cable		recipe crafting_shaped×1, modern_industrialization:mixer×1 [ae2:network/cables/smart_green (+1)]
+item	ae2:green_smart_dense_cable	Green ME Dense Smart Cable		recipe crafting_shaped×1, modern_industrialization:mixer×1 [ae2:network/cables/dense_smart_green (+1)]
+item	ae2:growth_accelerator	Growth Accelerator		recipe crafting_shaped×1 [ae2:network/blocks/crystal_processing_growth_accelerator]; mined ae2:growth_accelerator	2: growthacceleratortiers:boosted_growth_accelerator, growthacceleratortiers:directional_growth_accelerator
+item	ae2:guide	Guide		recipe ae2:charger×1 [ae2:charger/guide]; mined ae2:mysterious_cube
+item	ae2:import_bus	ME Import Bus		recipe crafting_shaped×1 [ae2:network/parts/import_bus]	10: advanced_ae:hp_buffer_card, advanced_ae:import_export_bus (+8)
+item	ae2:inscriber	Inscriber		mined ae2:inscriber	2: extendedae:assembler/ex_inscriber, molecularmanipulator:research/ae_foundation
+item	ae2:interface	ME Interface		recipe crafting_shaped×1, crafting_shapeless×1 [ae2:network/blocks/interfaces_interface (+1)]; mined ae2:interface	40: ae2:network/blocks/interfaces_interface_part, ae2:network/parts/storage_bus (+38)
+item	ae2:inverted_toggle_bus	ME Inverted Toggle Bus		recipe crafting_shapeless×1 [ae2:network/parts/toggle_bus_inverted_alt]	1: ae2:network/parts/toggle_bus_alt
+item	ae2:inverter_card	Inverter Card		recipe crafting_shapeless×1 [ae2:materials/cardinverter]
+item	ae2:io_port	ME IO Port		recipe crafting_shaped×1 [ae2:network/blocks/io_port]; mined ae2:io_port	3: ae2:network/blocks/spatial_io_port, crazyae:improved_io_port (+1)
+item	ae2:item_cell_housing	ME Item Cell Housing		recipe crafting_shaped×1 [ae2:network/cells/item_cell_housing]	49: ae2:cell_upgrade/item_storage_cell_16k, ae2:cell_upgrade/item_storage_cell_1k (+47)
+item	ae2:item_p2p_tunnel	Item P2P Tunnel
+item	ae2:item_storage_cell_16k	16k ME Item Storage Cell		recipe ae2:storage_cell_upgrade×2, crafting_shaped×1, crafting_shapeless×1 [ae2:network/cells/item_storage_cell_16k (+3)]	3: ae2:cell_upgrade/item_storage_cell_16k, ae2:upgrade/item_storage_cell_16k_to_256k (+1)
+item	ae2:item_storage_cell_1k	1k ME Item Storage Cell		recipe crafting_shaped×1, crafting_shapeless×1 [ae2:network/cells/item_storage_cell_1k (+1)]	5: ae2:cell_upgrade/item_storage_cell_1k, ae2:upgrade/item_storage_cell_1k_to_16k (+3)
+item	ae2:item_storage_cell_256k	256k ME Item Storage Cell		recipe ae2:storage_cell_upgrade×4, crafting_shaped×1, crafting_shapeless×1 [ae2:network/cells/item_storage_cell_256k (+5)]	1: ae2:cell_upgrade/item_storage_cell_256k
+item	ae2:item_storage_cell_4k	4k ME Item Storage Cell		recipe ae2:storage_cell_upgrade×1, crafting_shaped×1, crafting_shapeless×1 [ae2:network/cells/item_storage_cell_4k (+2)]	4: ae2:cell_upgrade/item_storage_cell_4k, ae2:upgrade/item_storage_cell_4k_to_16k (+2)
+item	ae2:item_storage_cell_64k	64k ME Item Storage Cell		recipe ae2:storage_cell_upgrade×3, crafting_shaped×1, crafting_shapeless×1 [ae2:network/cells/item_storage_cell_64k (+4)]	2: ae2:cell_upgrade/item_storage_cell_64k, ae2:upgrade/item_storage_cell_64k_to_256k
+item	ae2:large_quartz_bud	Large Certus Quartz Bud		mined ae2:large_quartz_bud	1: spectrum:mod_integration/ae2/anvil_crushing/certus_quartz_from_certus_buds
+item	ae2:level_emitter	ME Level Emitter		recipe crafting_shapeless×1 [ae2:network/parts/level_emitter]	4: ae2:network/parts/monitors_storage, applied_singulo:android_status_emitter (+2)
+item	ae2:light_blue_covered_cable	Light Blue ME Covered Cable		recipe crafting_shaped×1, modern_industrialization:mixer×1 [ae2:network/cables/covered_light_blue (+1)]
+item	ae2:light_blue_covered_dense_cable	Light Blue ME Dense Covered Cable		recipe crafting_shaped×1, modern_industrialization:mixer×1 [ae2:network/cables/dense_covered_light_blue (+1)]
+item	ae2:light_blue_glass_cable	Light Blue ME Glass Cable		recipe crafting_shaped×1, modern_industrialization:mixer×1 [ae2:network/cables/glass_light_blue (+1)]
+item	ae2:light_blue_lumen_paint_ball	Light Blue Lumen Paint Ball		recipe crafting_shaped×1 [ae2:tools/paintballs_lumen_light_blue]
+item	ae2:light_blue_paint_ball	Light Blue Paint Ball		recipe crafting_shaped×1 [ae2:tools/paintballs_light_blue]	1: ae2:tools/paintballs_lumen_light_blue
+item	ae2:light_blue_smart_cable	Light Blue ME Smart Cable		recipe crafting_shaped×1, modern_industrialization:mixer×1 [ae2:network/cables/smart_light_blue (+1)]
+item	ae2:light_blue_smart_dense_cable	Light Blue ME Dense Smart Cable		recipe crafting_shaped×1, modern_industrialization:mixer×1 [ae2:network/cables/dense_smart_light_blue (+1)]
+item	ae2:light_detector	Light Detecting Fixture		recipe crafting_shaped×1 [ae2:decorative/light_detector]; mined ae2:light_detector
+item	ae2:light_gray_covered_cable	Light Gray ME Covered Cable		recipe crafting_shaped×1, modern_industrialization:mixer×1 [ae2:network/cables/covered_light_gray (+1)]
+item	ae2:light_gray_covered_dense_cable	Light Gray ME Dense Covered Cable		recipe crafting_shaped×1, modern_industrialization:mixer×1 [ae2:network/cables/dense_covered_light_gray (+1)]
+item	ae2:light_gray_glass_cable	Light Gray ME Glass Cable		recipe crafting_shaped×1, modern_industrialization:mixer×1 [ae2:network/cables/glass_light_gray (+1)]
+item	ae2:light_gray_lumen_paint_ball	Light Gray Lumen Paint Ball		recipe crafting_shaped×1 [ae2:tools/paintballs_lumen_light_gray]
+item	ae2:light_gray_paint_ball	Light Gray Paint Ball		recipe crafting_shaped×1 [ae2:tools/paintballs_light_gray]	1: ae2:tools/paintballs_lumen_light_gray
+item	ae2:light_gray_smart_cable	Light Gray ME Smart Cable		recipe crafting_shaped×1, modern_industrialization:mixer×1 [ae2:network/cables/smart_light_gray (+1)]
+item	ae2:light_gray_smart_dense_cable	Light Gray ME Dense Smart Cable		recipe crafting_shaped×1, modern_industrialization:mixer×1 [ae2:network/cables/dense_smart_light_gray (+1)]
+item	ae2:light_p2p_tunnel	Light P2P Tunnel
+item	ae2:lime_covered_cable	Lime ME Covered Cable		recipe crafting_shaped×1, modern_industrialization:mixer×1 [ae2:network/cables/covered_lime (+1)]
+item	ae2:lime_covered_dense_cable	Lime ME Dense Covered Cable		recipe crafting_shaped×1, modern_industrialization:mixer×1 [ae2:network/cables/dense_covered_lime (+1)]
+item	ae2:lime_glass_cable	Lime ME Glass Cable		recipe crafting_shaped×1, modern_industrialization:mixer×1 [ae2:network/cables/glass_lime (+1)]
+item	ae2:lime_lumen_paint_ball	Lime Lumen Paint Ball		recipe crafting_shaped×1 [ae2:tools/paintballs_lumen_lime]
+item	ae2:lime_paint_ball	Lime Paint Ball		recipe crafting_shaped×1 [ae2:tools/paintballs_lime]	1: ae2:tools/paintballs_lumen_lime
+item	ae2:lime_smart_cable	Lime ME Smart Cable		recipe crafting_shaped×1, modern_industrialization:mixer×1 [ae2:network/cables/smart_lime (+1)]
+item	ae2:lime_smart_dense_cable	Lime ME Dense Smart Cable		recipe crafting_shaped×1, modern_industrialization:mixer×1 [ae2:network/cables/dense_smart_lime (+1)]
+item	ae2:logic_processor	Logic Processor		recipe create:sequenced_assembly×1, extendedae:crystal_assembler×1, mekanism_utilities:small_digital_assembler×1, mekmm:pressing×1 (+3) [createappliedkinetics:logic_processor (+6)]	51: advanced_ae:eaeadvpatpro, advanced_ae:import_export_bus (+49)
+item	ae2:logic_processor_press	Inscriber Logic Press		recipe create:sequenced_assembly×1 [createappliedkinetics:logic_processor_press]; mined ae2:mysterious_cube	8: advanced_ae:quantum_processor_press, ae2:shaped/not_so_mysterious_cube (+6)
+item	ae2:magenta_covered_cable	Magenta ME Covered Cable		recipe crafting_shaped×1, modern_industrialization:mixer×1 [ae2:network/cables/covered_magenta (+1)]
+item	ae2:magenta_covered_dense_cable	Magenta ME Dense Covered Cable		recipe crafting_shaped×1, modern_industrialization:mixer×1 [ae2:network/cables/dense_covered_magenta (+1)]
+item	ae2:magenta_glass_cable	Magenta ME Glass Cable		recipe crafting_shaped×1, modern_industrialization:mixer×1 [ae2:network/cables/glass_magenta (+1)]
+item	ae2:magenta_lumen_paint_ball	Magenta Lumen Paint Ball		recipe crafting_shaped×1 [ae2:tools/paintballs_lumen_magenta]
+item	ae2:magenta_paint_ball	Magenta Paint Ball		recipe crafting_shaped×1 [ae2:tools/paintballs_magenta]	1: ae2:tools/paintballs_lumen_magenta
+item	ae2:magenta_smart_cable	Magenta ME Smart Cable		recipe crafting_shaped×1, modern_industrialization:mixer×1 [ae2:network/cables/smart_magenta (+1)]
+item	ae2:magenta_smart_dense_cable	Magenta ME Dense Smart Cable		recipe crafting_shaped×1, modern_industrialization:mixer×1 [ae2:network/cables/dense_smart_magenta (+1)]
+item	ae2:matrix_frame	Matrix Frame
+item	ae2:matter_ball	Matter Ball		recipe ufo:dimensional_assembly×1, ufo:stellar_simulation×2 [ufo:dma/scrap_from_matrix (+2)]	32: advanced_ae:singularity, ae2:matter_cannon/matter_ball (+30)
+item	ae2:matter_cannon	Matter Cannon		recipe crafting_shaped×1 [ae2:tools/matter_cannon]
+item	ae2:me_p2p_tunnel	ME P2P Tunnel		recipe crafting_shaped×1 [ae2:network/parts/tunnels_me]
+item	ae2:medium_quartz_bud	Medium Certus Quartz Bud		mined ae2:medium_quartz_bud	1: spectrum:mod_integration/ae2/anvil_crushing/certus_quartz_from_certus_buds
+item	ae2:memory_card	Memory Card		recipe crafting_shaped×1 [ae2:tools/network_memory_card]	1: betterp2p:advanced_memory_card
+item	ae2:meteorite_compass	Meteorite Compass		recipe ae2:charger×1 [ae2:charger/meteorite_compass]
+item	ae2:missing_content	Missing Content
+item	ae2:molecular_assembler	Molecular Assembler		recipe crafting_shaped×1 [ae2:network/crafting/molecular_assembler]; mined ae2:molecular_assembler	22: appliedtacz:assembler_upgrade/tacz_assembler_ammo/tacz/ammo_workbench, appliedtacz:assembler_upgrade/tacz_assembler_attachment/ccrp/cdrsimon_sculpture (+20)
+item	ae2:monitor	Bright Illuminated Panel		recipe crafting_shapeless×1 [ae2:network/parts/panels_monitor]	1: ae2:network/parts/panels_dark_monitor
+item	ae2:mysterious_cube	Mysterious Cube		mined ae2:mysterious_cube
+item	ae2:name_press	Inscriber Name Press
+item	ae2:nether_quartz_axe	Nether Quartz Axe	durability 250, attack_damage +8 mainhand, attack_speed -3.1 mainhand, epicfight:stamina -3 mainhand, epicfight_poise:poise_damage +200 mainhand, epicfight_poise:stance_damage +10 mainhand	recipe crafting_shaped×1 [ae2:tools/nether_quartz_axe]	1: apothic_compats:salvaging/ae2/quartz_tools
+item	ae2:nether_quartz_cutting_knife	Nether Quartz Cutting Knife	durability 50	recipe crafting_shaped×1 [ae2:tools/nether_quartz_cutting_knife]
+item	ae2:nether_quartz_hoe	Nether Quartz Hoe	durability 250, attack_damage +0 mainhand, attack_speed -1 mainhand, epicfight_poise:poise_damage +50 mainhand, epicfight_poise:stance_damage +4 mainhand	recipe crafting_shaped×1 [ae2:tools/nether_quartz_hoe]	1: apothic_compats:salvaging/ae2/quartz_tools
+item	ae2:nether_quartz_pickaxe	Nether Quartz Pickaxe	durability 250, attack_damage +3 mainhand, attack_speed -2.8 mainhand, epicfight:stamina -1.5 mainhand, epicfight_poise:poise_damage +150 mainhand, epicfight_poise:stance_damage +8 mainhand	recipe crafting_shaped×1 [ae2:tools/nether_quartz_pickaxe]	1: apothic_compats:salvaging/ae2/quartz_tools
+item	ae2:nether_quartz_shovel	Nether Quartz Shovel	durability 250, attack_damage +3.5 mainhand, attack_speed -3 mainhand, epicfight:stamina -3 mainhand, epicfight_poise:poise_damage +200 mainhand, epicfight_poise:stance_damage +10 mainhand	recipe crafting_shaped×1 [ae2:tools/nether_quartz_spade]	1: apothic_compats:salvaging/ae2/quartz_tools
+item	ae2:nether_quartz_sword	Nether Quartz Sword	durability 250, attack_damage +5 mainhand, attack_speed -2.4 mainhand, epicfight_poise:poise_damage +110 mainhand, epicfight_poise:stance_damage +6 mainhand	recipe crafting_shaped×1 [ae2:tools/nether_quartz_sword]	1: apothic_compats:salvaging/ae2/quartz_tools
+item	ae2:nether_quartz_wrench	Nether Quartz Wrench		recipe crafting_shaped×1 [ae2:tools/nether_quartz_wrench]
+item	ae2:network_tool	Network Tool		recipe crafting_shapeless×1 [ae2:tools/network_tool]	1: betterp2p:advanced_memory_card
+item	ae2:not_so_mysterious_cube	Not So Mysterious Cube		recipe crafting_shaped×1 [ae2:shaped/not_so_mysterious_cube]; mined ae2:not_so_mysterious_cube
+item	ae2:orange_covered_cable	Orange ME Covered Cable		recipe crafting_shaped×1, modern_industrialization:mixer×1 [ae2:network/cables/covered_orange (+1)]
+item	ae2:orange_covered_dense_cable	Orange ME Dense Covered Cable		recipe crafting_shaped×1, modern_industrialization:mixer×1 [ae2:network/cables/dense_covered_orange (+1)]
+item	ae2:orange_glass_cable	Orange ME Glass Cable		recipe crafting_shaped×1, modern_industrialization:mixer×1 [ae2:network/cables/glass_orange (+1)]
+item	ae2:orange_lumen_paint_ball	Orange Lumen Paint Ball		recipe crafting_shaped×1 [ae2:tools/paintballs_lumen_orange]
+item	ae2:orange_paint_ball	Orange Paint Ball		recipe crafting_shaped×1 [ae2:tools/paintballs_orange]	1: ae2:tools/paintballs_lumen_orange
+item	ae2:orange_smart_cable	Orange ME Smart Cable		recipe crafting_shaped×1, modern_industrialization:mixer×1 [ae2:network/cables/smart_orange (+1)]
+item	ae2:orange_smart_dense_cable	Orange ME Dense Smart Cable		recipe crafting_shaped×1, modern_industrialization:mixer×1 [ae2:network/cables/dense_smart_orange (+1)]
+item	ae2:paint	Paint		mined ae2:paint
+item	ae2:pattern_access_terminal	ME Pattern Access Terminal		recipe crafting_shapeless×1 [ae2:network/parts/terminals_pattern_access]	3: advanced_ae:quantum_crafter_terminal, ae2wtlib:pattern_access/wireless_pattern_access_terminal (+1)
+item	ae2:pattern_encoding_terminal	ME Pattern Encoding Terminal		recipe crafting_shapeless×1 [ae2:network/parts/terminals_pattern_encoding]	2: ae2wtlib:pattern_encoding/wireless_pattern_encoding_terminal, appliedtacz:tacz_pattern_encoding_terminal
+item	ae2:pattern_provider	ME Pattern Provider		recipe crafting_shaped×1, crafting_shapeless×1 [ae2:network/blocks/pattern_providers_interface (+1)]; mined ae2:pattern_provider	34: advanced_ae:smalladvpatpro, ae2:network/blocks/pattern_providers_interface_part (+32)
+item	ae2:pink_covered_cable	Pink ME Covered Cable		recipe crafting_shaped×1, modern_industrialization:mixer×1 [ae2:network/cables/covered_pink (+1)]
+item	ae2:pink_covered_dense_cable	Pink ME Dense Covered Cable		recipe crafting_shaped×1, modern_industrialization:mixer×1 [ae2:network/cables/dense_covered_pink (+1)]
+item	ae2:pink_glass_cable	Pink ME Glass Cable		recipe crafting_shaped×1, modern_industrialization:mixer×1 [ae2:network/cables/glass_pink (+1)]
+item	ae2:pink_lumen_paint_ball	Pink Lumen Paint Ball		recipe crafting_shaped×1 [ae2:tools/paintballs_lumen_pink]
+item	ae2:pink_paint_ball	Pink Paint Ball		recipe crafting_shaped×1 [ae2:tools/paintballs_pink]	1: ae2:tools/paintballs_lumen_pink
+item	ae2:pink_smart_cable	Pink ME Smart Cable		recipe crafting_shaped×1, modern_industrialization:mixer×1 [ae2:network/cables/smart_pink (+1)]
+item	ae2:pink_smart_dense_cable	Pink ME Dense Smart Cable		recipe crafting_shaped×1, modern_industrialization:mixer×1 [ae2:network/cables/dense_smart_pink (+1)]
+item	ae2:portable_fluid_cell_16k	16k Portable Fluid Cell		recipe ae2:storage_cell_upgrade×2, crafting_shapeless×1 [ae2:tools/portable_fluid_cell_16k (+2)]	3: ae2:cell_upgrade/portable_fluid_cell_16k, ae2:upgrade/portable_fluid_cell_16k_to_256k (+1)
+item	ae2:portable_fluid_cell_1k	1k Portable Fluid Cell		recipe crafting_shapeless×1 [ae2:tools/portable_fluid_cell_1k]	5: ae2:cell_upgrade/portable_fluid_cell_1k, ae2:upgrade/portable_fluid_cell_1k_to_16k (+3)
+item	ae2:portable_fluid_cell_256k	256k Portable Fluid Cell		recipe ae2:storage_cell_upgrade×4, crafting_shapeless×1 [ae2:tools/portable_fluid_cell_256k (+4)]	1: ae2:cell_upgrade/portable_fluid_cell_256k
+item	ae2:portable_fluid_cell_4k	4k Portable Fluid Cell		recipe ae2:storage_cell_upgrade×1, crafting_shapeless×1 [ae2:tools/portable_fluid_cell_4k (+1)]	4: ae2:cell_upgrade/portable_fluid_cell_4k, ae2:upgrade/portable_fluid_cell_4k_to_16k (+2)
+item	ae2:portable_fluid_cell_64k	64k Portable Fluid Cell		recipe ae2:storage_cell_upgrade×3, crafting_shapeless×1 [ae2:tools/portable_fluid_cell_64k (+3)]	2: ae2:cell_upgrade/portable_fluid_cell_64k, ae2:upgrade/portable_fluid_cell_64k_to_256k
+item	ae2:portable_item_cell_16k	16k Portable Item Cell		recipe ae2:storage_cell_upgrade×2, crafting_shapeless×1 [ae2:tools/portable_item_cell_16k (+2)]	3: ae2:cell_upgrade/portable_item_cell_16k, ae2:upgrade/portable_item_cell_16k_to_256k (+1)
+item	ae2:portable_item_cell_1k	1k Portable Item Cell		recipe crafting_shapeless×1 [ae2:tools/portable_item_cell_1k]	5: ae2:cell_upgrade/portable_item_cell_1k, ae2:upgrade/portable_item_cell_1k_to_16k (+3)
+item	ae2:portable_item_cell_256k	256k Portable Item Cell		recipe ae2:storage_cell_upgrade×4, crafting_shapeless×1 [ae2:tools/portable_item_cell_256k (+4)]	1: ae2:cell_upgrade/portable_item_cell_256k
+item	ae2:portable_item_cell_4k	4k Portable Item Cell		recipe ae2:storage_cell_upgrade×1, crafting_shapeless×1 [ae2:tools/portable_item_cell_4k (+1)]	4: ae2:cell_upgrade/portable_item_cell_4k, ae2:upgrade/portable_item_cell_4k_to_16k (+2)
+item	ae2:portable_item_cell_64k	64k Portable Item Cell		recipe ae2:storage_cell_upgrade×3, crafting_shapeless×1 [ae2:tools/portable_item_cell_64k (+3)]	3: advanced_ae:hp_buffer_card, ae2:cell_upgrade/portable_item_cell_64k (+1)
+item	ae2:printed_calculation_processor	Printed Calculation Circuit		recipe ae2:inscriber×1, create:sequenced_assembly×1, extendedae:circuit_cutter×1, mekanism_utilities:chemical_cut×1 (+3) [ae_universal_press:calculationprocessorprint (+6)]	6: createappliedkinetics:calculation_processor, extendedae:assembler/calculation_processor (+4)
+item	ae2:printed_engineering_processor	Printed Engineering Circuit		recipe ae2:inscriber×1, create:sequenced_assembly×1, extendedae:circuit_cutter×1, mekanism_utilities:chemical_cut×1 (+3) [ae_universal_press:engineeringprocessorprint (+6)]	6: createappliedkinetics:engineering_processor, extendedae:assembler/engineering_processor (+4)
+item	ae2:printed_logic_processor	Printed Logic Circuit		recipe ae2:inscriber×1, create:sequenced_assembly×1, extendedae:circuit_cutter×1, mekanism_utilities:chemical_cut×1 (+3) [ae_universal_press:logicprocessorprint (+6)]	6: createappliedkinetics:logic_processor, extendedae:assembler/logic_processor (+4)
+item	ae2:printed_silicon	Printed Silicon		recipe ae2:inscriber×1, create:sequenced_assembly×1, extendedae:circuit_cutter×1, mekanism_utilities:chemical_cut×1 (+3) [ae_universal_press:siliconprint (+7)]	47: advanced_ae:quantum_processor, advanced_ae:quantum_processor_eae (+45)
+item	ae2:processing_pattern	Processing Pattern
+item	ae2:purple_covered_cable	Purple ME Covered Cable		recipe crafting_shaped×1, modern_industrialization:mixer×1 [ae2:network/cables/covered_purple (+1)]
+item	ae2:purple_covered_dense_cable	Purple ME Dense Covered Cable		recipe crafting_shaped×1, modern_industrialization:mixer×1 [ae2:network/cables/dense_covered_purple (+1)]
+item	ae2:purple_glass_cable	Purple ME Glass Cable		recipe crafting_shaped×1, modern_industrialization:mixer×1 [ae2:network/cables/glass_purple (+1)]
+item	ae2:purple_lumen_paint_ball	Purple Lumen Paint Ball		recipe crafting_shaped×1 [ae2:tools/paintballs_lumen_purple]	2: extendedae:assembler/assembler_matrix_crafter, molecularmanipulator:fabrication/research_materials/extendedae/assembler_matrix_crafter
+item	ae2:purple_paint_ball	Purple Paint Ball		recipe crafting_shaped×1 [ae2:tools/paintballs_purple]	1: ae2:tools/paintballs_lumen_purple
+item	ae2:purple_smart_cable	Purple ME Smart Cable		recipe crafting_shaped×1, modern_industrialization:mixer×1 [ae2:network/cables/smart_purple (+1)]
+item	ae2:purple_smart_dense_cable	Purple ME Dense Smart Cable		recipe crafting_shaped×1, modern_industrialization:mixer×1 [ae2:network/cables/dense_smart_purple (+1)]
+item	ae2:quantum_entangled_singularity	Quantum Entangled Singularity		recipe ae2:transform×2 [ae2:transform/entangled_singularity (+1)]	4: crazyae:quantum_solar_panel, lead_leylines:fracture_seal_voiderite (+2)
+item	ae2:quantum_link	ME Quantum Link Chamber		recipe crafting_shaped×1 [ae2:network/blocks/quantum_link]; mined ae2:quantum_link	4: ae2wtlib:quantum_bridge_card, extendedae:assembler/wireless_hub (+2)
+item	ae2:quantum_ring	ME Quantum Ring		recipe crafting_shaped×1 [ae2:network/blocks/quantum_ring]; mined ae2:quantum_ring	4: ae2wtlib:quantum_bridge_card, molecularmanipulator:infinite_crafting_storage (+2)
+item	ae2:quartz_block	Certus Quartz Block		recipe ars_nouveau:crush×1, crafting_shaped×1, mekanism:crushing×1, mekanism:enriching×1 [ae2:decorative/quartz_block (+3)]; mined ae2:damaged_budding_quartz, ae2:quartz_block	23: advanced_ae:damagedbudding, ae2:block_cutter/slabs/quartz_slab (+21)
+item	ae2:quartz_brick_slab	Certus Quartz Brick Slab		recipe crafting_shaped×1, stonecutting×1 [ae2:block_cutter/slabs/quartz_brick_slab (+1)]; mined ae2:quartz_brick_slab
+item	ae2:quartz_brick_stairs	Certus Quartz Brick Stairs		recipe crafting_shaped×1, stonecutting×1 [ae2:block_cutter/stairs/quartz_brick_stairs (+1)]; mined ae2:quartz_brick_stairs
+item	ae2:quartz_brick_wall	Certus Quartz Brick Wall		recipe crafting_shaped×1, stonecutting×1 [ae2:block_cutter/walls/quartz_brick_wall (+1)]; mined ae2:quartz_brick_wall
+item	ae2:quartz_bricks	Certus Quartz Bricks		recipe crafting_shaped×1, stonecutting×1 [ae2:decorative/certus_quartz_bricks (+1)]; mined ae2:quartz_bricks	7: ae2:block_cutter/slabs/quartz_brick_slab, ae2:block_cutter/stairs/quartz_brick_stairs (+5)
+item	ae2:quartz_cluster	Certus Quartz Cluster		mined ae2:quartz_cluster	2: oritech:laser/compat/ae2/chargedquartz, spectrum:mod_integration/ae2/anvil_crushing/certus_quartz_from_certus_cluster
+item	ae2:quartz_fiber	Quartz Fiber		recipe crafting_shaped×1 [ae2:network/parts/quartz_fiber_part]	38: ae2:network/cables/glass_fluix, ae2:network/wireless_part (+36)
+item	ae2:quartz_fixture	Charged Quartz Fixture		recipe crafting_shaped×2 [ae2:decorative/quartz_fixture (+1)]; mined ae2:quartz_fixture	1: extendedae:assembler/ex_pattern_access_terminal
+item	ae2:quartz_glass	Quartz Glass		recipe crafting_shaped×1 [ae2:decorative/quartz_glass]; mined ae2:quartz_glass	369: advanced_ae:lava_immunity_card, advanced_ae:quantumstructure (+367)
+item	ae2:quartz_pillar	Certus Quartz Pillar		recipe ars_nouveau:crush×1, crafting_shaped×1, mekanism:crushing×1, mekanism:enriching×1 (+1) [ae2:decorative/certus_quartz_pillar (+4)]; mined ae2:quartz_pillar	10: ae2:block_cutter/slabs/quartz_pillar_slab, ae2:block_cutter/stairs/quartz_pillar_stairs (+8)
+item	ae2:quartz_pillar_slab	Certus Quartz Pillar Slab		recipe ars_nouveau:crush×1, crafting_shaped×1, mekanism:crushing×1, mekanism:enriching×1 (+1) [ae2:block_cutter/slabs/quartz_pillar_slab (+4)]; mined ae2:quartz_pillar_slab	3: ars_unification:crush/mekanism/compat/ae2/decorative/certus_quartz/crushing/pillar_slab_to_slab, mekanism:compat/ae2/decorative/certus_quartz/crushing/pillar_slab_to_slab (+1)
+item	ae2:quartz_pillar_stairs	Certus Quartz Pillar Stairs		recipe ars_nouveau:crush×1, crafting_shaped×1, mekanism:crushing×1, mekanism:enriching×1 (+1) [ae2:block_cutter/stairs/quartz_pillar_stairs (+4)]; mined ae2:quartz_pillar_stairs	3: ars_unification:crush/mekanism/compat/ae2/decorative/certus_quartz/crushing/pillar_stairs_to_stairs, mekanism:compat/ae2/decorative/certus_quartz/crushing/pillar_stairs_to_stairs (+1)
+item	ae2:quartz_pillar_wall	Certus Quartz Pillar Wall		recipe ars_nouveau:crush×1, crafting_shaped×1, mekanism:crushing×1, mekanism:enriching×1 (+1) [ae2:block_cutter/walls/quartz_pillar_wall (+4)]; mined ae2:quartz_pillar_wall	3: ars_unification:crush/mekanism/compat/ae2/decorative/certus_quartz/crushing/pillar_wall_to_wall, mekanism:compat/ae2/decorative/certus_quartz/crushing/pillar_wall_to_wall (+1)
+item	ae2:quartz_slab	Certus Quartz Slab		recipe ars_nouveau:crush×1, crafting_shaped×1, mekanism:crushing×1, mekanism:enriching×1 (+1) [ae2:block_cutter/slabs/quartz_slab (+4)]; mined ae2:quartz_slab	3: ars_unification:crush/mekanism/compat/ae2/decorative/certus_quartz/crushing/slab_to_chiseled_slab, mekanism:compat/ae2/decorative/certus_quartz/crushing/slab_to_chiseled_slab (+1)
+item	ae2:quartz_stairs	Certus Quartz Stairs		recipe ars_nouveau:crush×1, crafting_shaped×1, mekanism:crushing×1, mekanism:enriching×1 (+1) [ae2:block_cutter/stairs/quartz_stairs (+4)]; mined ae2:quartz_stairs	3: ars_unification:crush/mekanism/compat/ae2/decorative/certus_quartz/crushing/stairs_to_chiseled_stairs, mekanism:compat/ae2/decorative/certus_quartz/crushing/stairs_to_chiseled_stairs (+1)
+item	ae2:quartz_vibrant_glass	Vibrant Quartz Glass		recipe crafting_shaped×1 [ae2:decorative/quartz_vibrant_glass]; mined ae2:quartz_vibrant_glass	301: advanced_ae:quantum_storage_component, ae2_mega_things:chemical_disk_drive_16k (+299)
+item	ae2:quartz_wall	Certus Quartz Wall		recipe ars_nouveau:crush×1, crafting_shaped×1, mekanism:crushing×1, mekanism:enriching×1 (+1) [ae2:block_cutter/walls/quartz_wall (+4)]; mined ae2:quartz_wall	3: ars_unification:crush/mekanism/compat/ae2/decorative/certus_quartz/crushing/wall_to_chiseled_wall, mekanism:compat/ae2/decorative/certus_quartz/crushing/wall_to_chiseled_wall (+1)
+item	ae2:red_covered_cable	Red ME Covered Cable		recipe crafting_shaped×1, modern_industrialization:mixer×1 [ae2:network/cables/covered_red (+1)]
+item	ae2:red_covered_dense_cable	Red ME Dense Covered Cable		recipe crafting_shaped×1, modern_industrialization:mixer×1 [ae2:network/cables/dense_covered_red (+1)]
+item	ae2:red_glass_cable	Red ME Glass Cable		recipe crafting_shaped×1, modern_industrialization:mixer×1 [ae2:network/cables/glass_red (+1)]
+item	ae2:red_lumen_paint_ball	Red Lumen Paint Ball		recipe crafting_shaped×1 [ae2:tools/paintballs_lumen_red]	2: extendedae:assembler/assembler_matrix_speed, molecularmanipulator:fabrication/research_materials/extendedae/assembler_matrix_speed
+item	ae2:red_paint_ball	Red Paint Ball		recipe crafting_shaped×1 [ae2:tools/paintballs_red]	1: ae2:tools/paintballs_lumen_red
+item	ae2:red_smart_cable	Red ME Smart Cable		recipe crafting_shaped×1, modern_industrialization:mixer×1 [ae2:network/cables/smart_red (+1)]
+item	ae2:red_smart_dense_cable	Red ME Dense Smart Cable		recipe crafting_shaped×1, modern_industrialization:mixer×1 [ae2:network/cables/dense_smart_red (+1)]
+item	ae2:redstone_card	Redstone Card		recipe crafting_shapeless×1 [ae2:materials/cardredstone]
+item	ae2:redstone_p2p_tunnel	Redstone P2P Tunnel
+item	ae2:semi_dark_monitor	Illuminated Panel		recipe crafting_shaped×1, crafting_shapeless×1 [ae2:network/parts/panels_semi_dark_monitor (+1)]	1: ae2:network/parts/panels_monitor
+item	ae2:silicon	Silicon		recipe ae2:entropy×2, ae2:transform×1, ars_nouveau:crush×1, blasting×2 (+6) [ae2:blasting/silicon_from_certus_quartz_dust (+14)]	32: ae_universal_press:siliconprint, appflux:insulating_resin (+30)
+item	ae2:silicon_press	Inscriber Silicon Press		recipe create:sequenced_assembly×1 [createappliedkinetics:silicon_press]; mined ae2:mysterious_cube	9: ae2:shaped/not_so_mysterious_cube, ae_universal_press:universal_press_mega (+7)
+item	ae2:singularity	Singularity		recipe advanced_ae:reaction×1, rep_ae2_bridge:matter_foundry×1, ufo:stellar_simulation×4 [advanced_ae:singularity (+5)]	54: advanced_ae:eaequantumunit, advanced_ae:quantum_alloy (+52)
+item	ae2:sky_dust	Sky Stone Dust		recipe ars_nouveau:crush×1, create:milling×1, mekanism:crushing×1, mekanism_utilities:meteor_collector×1 (+5) [ars_unification:crush/oritech/pulverizer/compat/ae2/skydust (+10)]	37: advanced_ae:shatteredsingularity, ae2:blasting/sky_stone_block (+35)
+item	ae2:sky_stone_block	Sky Stone		recipe ars_nouveau:crush×1, mekanism:crushing×1, mekanism:enriching×1, smelting×1 [ae2:blasting/sky_stone_block (+3)]; mined ae2:sky_stone_block; loot ae2:gameplay/hero_of_the_village/fluix_researcher_gifts	35: advanced_ae:quantumstructure, advanced_ae:skybronze (+33)
+item	ae2:sky_stone_brick	Sky Stone Brick		recipe ars_nouveau:crush×1, crafting_shaped×1, mekanism:crushing×1, mekanism:enriching×1 (+1) [ae2:decorative/sky_stone_brick (+4)]; mined ae2:sky_stone_brick	10: ae2:block_cutter/slabs/sky_stone_brick_slab, ae2:block_cutter/stairs/sky_stone_brick_stairs (+8)
+item	ae2:sky_stone_brick_slab	Sky Stone Brick Slab		recipe ars_nouveau:crush×1, crafting_shaped×1, mekanism:crushing×1, mekanism:enriching×1 (+1) [ae2:block_cutter/slabs/sky_stone_brick_slab (+4)]; mined ae2:sky_stone_brick_slab	3: ars_unification:crush/mekanism/compat/ae2/decorative/sky_stone/crushing/brick_slab_to_smooth_slab, mekanism:compat/ae2/decorative/sky_stone/crushing/brick_slab_to_smooth_slab (+1)
+item	ae2:sky_stone_brick_stairs	Sky Stone Brick Stairs		recipe ars_nouveau:crush×1, crafting_shaped×1, mekanism:crushing×1, mekanism:enriching×1 (+1) [ae2:block_cutter/stairs/sky_stone_brick_stairs (+4)]; mined ae2:sky_stone_brick_stairs	3: ars_unification:crush/mekanism/compat/ae2/decorative/sky_stone/crushing/brick_stairs_to_smooth_stairs, mekanism:compat/ae2/decorative/sky_stone/crushing/brick_stairs_to_smooth_stairs (+1)
+item	ae2:sky_stone_brick_wall	Sky Stone Brick Wall		recipe ars_nouveau:crush×1, crafting_shaped×1, mekanism:crushing×1, mekanism:enriching×1 (+1) [ae2:block_cutter/walls/sky_stone_brick_wall (+4)]; mined ae2:sky_stone_brick_wall	3: ars_unification:crush/mekanism/compat/ae2/decorative/sky_stone/crushing/brick_wall_to_smooth_wall, mekanism:compat/ae2/decorative/sky_stone/crushing/brick_wall_to_smooth_wall (+1)
+item	ae2:sky_stone_chest	Sky Stone Chest		recipe ars_nouveau:crush×1, crafting_shaped×1, mekanism:crushing×1 [ae2:misc/chests_sky_stone (+2)]; mined ae2:sky_stone_chest	47: agritechevolved:fertilizer_spreader, agritechevolved:silo (+45)
+item	ae2:sky_stone_slab	Sky Stone Slab		recipe ars_nouveau:crush×1, crafting_shaped×1, mekanism:crushing×1, stonecutting×1 [ae2:block_cutter/slabs/sky_stone_slab (+3)]; mined ae2:sky_stone_slab	1: mekanism:compat/ae2/decorative/sky_stone/enriching/slab_to_smooth_slab
+item	ae2:sky_stone_small_brick	Sky Stone Small Brick		recipe crafting_shaped×1, mekanism:enriching×1, stonecutting×1 [ae2:decorative/sky_stone_small_brick (+2)]; mined ae2:sky_stone_small_brick	8: ae2:block_cutter/slabs/sky_stone_small_brick_slab, ae2:block_cutter/stairs/sky_stone_small_brick_stairs (+6)
+item	ae2:sky_stone_small_brick_slab	Sky Stone Small Brick Slab		recipe crafting_shaped×1, mekanism:enriching×1, stonecutting×1 [ae2:block_cutter/slabs/sky_stone_small_brick_slab (+2)]; mined ae2:sky_stone_small_brick_slab	2: ars_unification:crush/mekanism/compat/ae2/decorative/sky_stone/crushing/small_brick_slab_to_brick_slab, mekanism:compat/ae2/decorative/sky_stone/crushing/small_brick_slab_to_brick_slab
+item	ae2:sky_stone_small_brick_stairs	Sky Stone Small Brick Stairs		recipe crafting_shaped×1, mekanism:enriching×1, stonecutting×1 [ae2:block_cutter/stairs/sky_stone_small_brick_stairs (+2)]; mined ae2:sky_stone_small_brick_stairs	2: ars_unification:crush/mekanism/compat/ae2/decorative/sky_stone/crushing/small_brick_stairs_to_brick_stairs, mekanism:compat/ae2/decorative/sky_stone/crushing/small_brick_stairs_to_brick_stairs
+item	ae2:sky_stone_small_brick_wall	Sky Stone Small Brick Wall		recipe crafting_shaped×1, mekanism:enriching×1, stonecutting×1 [ae2:block_cutter/walls/sky_stone_small_brick_wall (+2)]; mined ae2:sky_stone_small_brick_wall	2: ars_unification:crush/mekanism/compat/ae2/decorative/sky_stone/crushing/small_brick_wall_to_brick_wall, mekanism:compat/ae2/decorative/sky_stone/crushing/small_brick_wall_to_brick_wall
+item	ae2:sky_stone_stairs	Sky Stone Stairs		recipe ars_nouveau:crush×1, crafting_shaped×1, mekanism:crushing×1, stonecutting×1 [ae2:block_cutter/stairs/sky_stone_stairs (+3)]; mined ae2:sky_stone_stairs	1: mekanism:compat/ae2/decorative/sky_stone/enriching/stairs_to_smooth_stairs
+item	ae2:sky_stone_tank	Sky Stone Tank		recipe crafting_shaped×1 [ae2:misc/tank_sky_stone]; mined ae2:sky_stone_tank	1: extendedae:crystal_assembler
+item	ae2:sky_stone_wall	Sky Stone Wall		recipe ars_nouveau:crush×1, crafting_shaped×1, mekanism:crushing×1, stonecutting×1 [ae2:block_cutter/walls/sky_stone_wall (+3)]; mined ae2:sky_stone_wall	1: mekanism:compat/ae2/decorative/sky_stone/enriching/wall_to_smooth_wall
+item	ae2:small_quartz_bud	Small Certus Quartz Bud		mined ae2:small_quartz_bud	1: spectrum:mod_integration/ae2/anvil_crushing/certus_quartz_from_certus_buds
+item	ae2:smithing_table_pattern	Smithing Table Pattern
+item	ae2:smooth_quartz_block	Smooth Certus Quartz Block		recipe smelting×1 [ae2:decorative/smooth_quartz_block]; mined ae2:smooth_quartz_block	7: ae2:block_cutter/slabs/smooth_quartz_slab, ae2:block_cutter/stairs/smooth_quartz_stairs (+5)
+item	ae2:smooth_quartz_slab	Smooth Certus Quartz Slab		recipe crafting_shaped×1, stonecutting×1 [ae2:block_cutter/slabs/smooth_quartz_slab (+1)]; mined ae2:smooth_quartz_slab
+item	ae2:smooth_quartz_stairs	Smooth Certus Quartz Stairs		recipe crafting_shaped×1, stonecutting×1 [ae2:block_cutter/stairs/smooth_quartz_stairs (+1)]; mined ae2:smooth_quartz_stairs
+item	ae2:smooth_quartz_wall	Smooth Certus Quartz Wall		recipe crafting_shaped×1, stonecutting×1 [ae2:block_cutter/walls/smooth_quartz_wall (+1)]; mined ae2:smooth_quartz_wall
+item	ae2:smooth_sky_stone_block	Sky Stone Block		recipe ars_nouveau:crush×1, mekanism:crushing×1, smelting×1 [ae2:smelting/smooth_sky_stone_block (+2)]; mined ae2:smooth_sky_stone_block	18: ae2:block_cutter/slabs/smooth_sky_stone_slab, ae2:block_cutter/stairs/smooth_sky_stone_stairs (+16)
+item	ae2:smooth_sky_stone_chest	Sky Stone Block Chest		recipe crafting_shaped×1, mekanism:enriching×1 [ae2:misc/chests_smooth_sky_stone (+1)]; mined ae2:smooth_sky_stone_chest	48: agritechevolved:fertilizer_spreader, agritechevolved:silo (+46)
+item	ae2:smooth_sky_stone_slab	Sky Stone Block Slab		recipe ars_nouveau:crush×1, crafting_shaped×1, mekanism:crushing×1, mekanism:enriching×1 (+1) [ae2:block_cutter/slabs/smooth_sky_stone_slab (+4)]; mined ae2:smooth_sky_stone_slab	3: ars_unification:crush/mekanism/compat/ae2/decorative/sky_stone/crushing/smooth_slab_to_slab, mekanism:compat/ae2/decorative/sky_stone/crushing/smooth_slab_to_slab (+1)
+item	ae2:smooth_sky_stone_stairs	Sky Stone Block Stairs		recipe ars_nouveau:crush×1, crafting_shaped×1, mekanism:crushing×1, mekanism:enriching×1 (+1) [ae2:block_cutter/stairs/smooth_sky_stone_stairs (+4)]; mined ae2:smooth_sky_stone_stairs	3: ars_unification:crush/mekanism/compat/ae2/decorative/sky_stone/crushing/smooth_stairs_to_stairs, mekanism:compat/ae2/decorative/sky_stone/crushing/smooth_stairs_to_stairs (+1)
+item	ae2:smooth_sky_stone_wall	Sky Stone Block Wall		recipe ars_nouveau:crush×1, crafting_shaped×1, mekanism:crushing×1, mekanism:enriching×1 (+1) [ae2:block_cutter/walls/smooth_sky_stone_wall (+4)]; mined ae2:smooth_sky_stone_wall	3: ars_unification:crush/mekanism/compat/ae2/decorative/sky_stone/crushing/smooth_wall_to_wall, mekanism:compat/ae2/decorative/sky_stone/crushing/smooth_wall_to_wall (+1)
+item	ae2:spatial_anchor	Spatial Anchor		recipe crafting_shaped×1 [ae2:network/blocks/spatial_anchor]; mined ae2:spatial_anchor
+item	ae2:spatial_cell_component_128	128³ Spatial Component		recipe crafting_shaped×1 [ae2:network/cells/spatial_components_1]	4: ae2:network/blocks/spatial_anchor, ae2:network/cells/spatial_storage_cell_128_cubed (+2)
+item	ae2:spatial_cell_component_16	16³ Spatial Component		recipe crafting_shaped×1 [ae2:network/cells/spatial_components_0]	3: ae2:network/cells/spatial_components_1, ae2:network/cells/spatial_storage_cell_16_cubed (+1)
+item	ae2:spatial_cell_component_2	2³ Spatial Component		recipe crafting_shaped×1 [ae2:network/cells/spatial_components]	7: advanced_ae:quantum_storage_component, ae2:network/cells/spatial_components_0 (+5)
+item	ae2:spatial_io_port	Spatial IO Port		recipe crafting_shaped×1 [ae2:network/blocks/spatial_io_port]; mined ae2:spatial_io_port
+item	ae2:spatial_pylon	Spatial Pylon		recipe crafting_shaped×1 [ae2:network/blocks/spatial_io_pylon]; mined ae2:spatial_pylon	1: ae2:network/blocks/spatial_anchor
+item	ae2:spatial_storage_cell_128	128³ Spatial Storage Cell		recipe crafting_shaped×1, crafting_shapeless×1 [ae2:network/cells/spatial_storage_cell_128_cubed (+1)]
+item	ae2:spatial_storage_cell_16	16³ Spatial Storage Cell		recipe crafting_shaped×1, crafting_shapeless×1 [ae2:network/cells/spatial_storage_cell_16_cubed (+1)]
+item	ae2:spatial_storage_cell_2	2³ Spatial Storage Cell		recipe crafting_shaped×1, crafting_shapeless×1 [ae2:network/cells/spatial_storage_cell_2_cubed (+1)]
+item	ae2:speed_card	Acceleration Card		recipe crafting_shapeless×1 [ae2:materials/cardspeed]	21: advanced_ae:advanced_io_bus, advanced_ae:attack_speed_card (+19)
+item	ae2:stonecutting_pattern	Stonecutting Pattern
+item	ae2:storage_bus	ME Storage Bus		recipe crafting_shapeless×1 [ae2:network/parts/storage_bus]	5: extendedae:mod_storage_bus, extendedae:precise_storage_bus (+3)
+item	ae2:storage_monitor	ME Storage Monitor		recipe crafting_shapeless×1 [ae2:network/parts/monitors_storage]	8: advanced_ae:throughput_monitor, ae2:crafting_unit_upgrade/crafting_monitor (+6)
+item	ae2:terminal	ME Terminal		recipe crafting_shapeless×1 [ae2:network/parts/terminals]	4: ae2:network/blocks/storage_chest, ae2:network/parts/terminals_crafting (+2)
+item	ae2:tiny_tnt	Tiny TNT		recipe crafting_shaped×1 [ae2:misc/tiny_tnt]; mined ae2:tiny_tnt	7: appliedenhancements:giant_tnt, ufo:dma/neutron_star_dust (+5)
+item	ae2:toggle_bus	ME Toggle Bus		recipe crafting_shaped×1, crafting_shapeless×1 [ae2:network/parts/toggle_bus (+1)]	1: ae2:network/parts/toggle_bus_inverted_alt
+item	ae2:vibration_chamber	Vibration Chamber		recipe crafting_shaped×1 [ae2:network/blocks/energy_vibration_chamber]; mined ae2:vibration_chamber	1: advanced_ae:reactionchamber
+item	ae2:view_cell	View Cell		recipe crafting_shaped×1, crafting_shapeless×1 [ae2:network/cells/view_cell (+1)]
+item	ae2:void_card	Overflow Destruction Card		recipe crafting_shapeless×1 [ae2:materials/cardvoid]	1: extendedae:void_cell
+item	ae2:white_covered_cable	White ME Covered Cable		recipe crafting_shaped×1, modern_industrialization:mixer×1 [ae2:network/cables/covered_white (+1)]
+item	ae2:white_covered_dense_cable	White ME Dense Covered Cable		recipe crafting_shaped×1, modern_industrialization:mixer×1 [ae2:network/cables/dense_covered_white (+1)]
+item	ae2:white_glass_cable	White ME Glass Cable		recipe crafting_shaped×1, modern_industrialization:mixer×1 [ae2:network/cables/glass_white (+1)]
+item	ae2:white_lumen_paint_ball	White Lumen Paint Ball		recipe crafting_shaped×1 [ae2:tools/paintballs_lumen_white]	1: crazyae:improved_solar_panel
+item	ae2:white_paint_ball	White Paint Ball		recipe crafting_shaped×1 [ae2:tools/paintballs_white]	1: ae2:tools/paintballs_lumen_white
+item	ae2:white_smart_cable	White ME Smart Cable		recipe crafting_shaped×1, modern_industrialization:mixer×1 [ae2:network/cables/smart_white (+1)]
+item	ae2:white_smart_dense_cable	White ME Dense Smart Cable		recipe crafting_shaped×1, modern_industrialization:mixer×1 [ae2:network/cables/dense_smart_white (+1)]
+item	ae2:wireless_access_point	ME Wireless Access Point		recipe crafting_shaped×1 [ae2:network/wireless_access_point]; mined ae2:wireless_access_point	9: advanced_ae:auto_feed_card, advanced_ae:auto_stock_card (+7)
+item	ae2:wireless_booster	Wireless Booster		recipe crafting_shaped×1 [ae2:network/wireless_booster]	3: extendedae:assembler/wireless_connector, lead_leylines:gated_aeinfinity_card (+1)
+item	ae2:wireless_crafting_terminal	Wireless Crafting Terminal		recipe crafting_shaped×1, crafting_shapeless×1 [ae2:network/upgrade_wireless_crafting_terminal (+1)]	7: advanced_ae:wt_combine_crafting, ae2wtlib:pattern_encoding/upgrade_wireless_pattern_encoding_terminal (+5)
+item	ae2:wireless_receiver	Wireless Receiver		recipe crafting_shaped×1 [ae2:network/wireless_part]	15: advanced_ae:wireless_quantum_crafter_terminal, ae2:network/wireless_access_point (+13)
+item	ae2:wireless_terminal	Wireless Terminal		recipe crafting_shaped×1 [ae2:network/wireless_terminal]	2: ae2:network/upgrade_wireless_crafting_terminal, forever_production_monitor:production_tablet
+item	ae2:wrapped_generic_stack	Wrapped Generic Stack
+item	ae2:yellow_covered_cable	Yellow ME Covered Cable		recipe crafting_shaped×1, modern_industrialization:mixer×1 [ae2:network/cables/covered_yellow (+1)]
+item	ae2:yellow_covered_dense_cable	Yellow ME Dense Covered Cable		recipe crafting_shaped×1, modern_industrialization:mixer×1 [ae2:network/cables/dense_covered_yellow (+1)]
+item	ae2:yellow_glass_cable	Yellow ME Glass Cable		recipe crafting_shaped×1, modern_industrialization:mixer×1 [ae2:network/cables/glass_yellow (+1)]
+item	ae2:yellow_lumen_paint_ball	Yellow Lumen Paint Ball		recipe crafting_shaped×1 [ae2:tools/paintballs_lumen_yellow]
+item	ae2:yellow_paint_ball	Yellow Paint Ball		recipe crafting_shaped×1 [ae2:tools/paintballs_yellow]	1: ae2:tools/paintballs_lumen_yellow
+item	ae2:yellow_smart_cable	Yellow ME Smart Cable		recipe crafting_shaped×1, modern_industrialization:mixer×1 [ae2:network/cables/smart_yellow (+1)]
+item	ae2:yellow_smart_dense_cable	Yellow ME Dense Smart Cable		recipe crafting_shaped×1, modern_industrialization:mixer×1 [ae2:network/cables/dense_smart_yellow (+1)]
+profession	ae2:fluix_researcher			registry minecraft:villager_profession
+structure	ae2:meteorite		ae2:ae2mtrt, top_layer_modification	ae2:meteorite spacing 64/16; 297 biomes: ars_elemental:blazing_forest, ars_elemental:cascading_forest, ars_elemental:flashing_forest (+294)

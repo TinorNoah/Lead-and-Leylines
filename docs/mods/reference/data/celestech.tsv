@@ -1,0 +1,372 @@
+kind	id	name	stats	obtain	used_in
+block	celestech:advanced_kinetic_transducer	Kinetic Transducer	hardness 4
+block	celestech:machine_part	Machine	hardness 4
+block	celestech:machine_structure_1	Machine structure (tier I)	hardness 4
+block	celestech:machine_structure_2	Machine structure (tier II)	hardness 5
+block	celestech:machine_structure_3	Machine structure (tier III)	hardness 6
+block	celestech:machine_structure_4	Machine structure (tier IV)	hardness 7
+block	celestech:machine_structure_5	Machine structure (tier V)	hardness 8
+block	celestech:machine_volume	Machine volume (invisible)	hardness -1
+entity	celestech:combat_drone	Combat Drone	misc, health 80, armor 8
+entity	celestech:stellar_alien	Stellar Alien	creature, health 12
+entity-other	celestech:drone_bolt	Drone Round	misc
+item	celestech:advanced_analysis_chip	Advanced Analysis Chip			1: celestech:fabricador/chip_analisis_2
+item	celestech:advanced_neural_visor	Advanced Neural Visor	armor +1 head, armor_toughness +0 head, epicfight_poise:poise +4 head		2: celestech:fabricador/visor_neuronal_avanzado, celestech:fabricador/visor_neuronal_hiperavanzado
+item	celestech:air_intake	Air Intake		mined celestech:air_intake	1: celestech:fabricador/toma_aire
+item	celestech:assisted_return_chip	Assisted Return Chip			1: celestech:fabricador/chip_regreso_1
+item	celestech:auto_aim_chip	Auto-Aim Chip			1: celestech:fabricador/chip_punteria_1
+item	celestech:auto_loading_chip_1	Auto-loading Chip			1: celestech:fabricador/chip_carga_automatica_1
+item	celestech:auto_scanner_chip	Auto-Scanner Chip			1: celestech:fabricador/chip_escaner_1
+item	celestech:basic_analysis_chip	Basic Analysis Chip			2: celestech:fabricador/chip_analisis_1, celestech:fabricador/chip_analisis_2
+item	celestech:basic_circuit	Basic Circuit			140: celestech:astillero/avionica, celestech:astillero/bodega (+138)
+item	celestech:battery_cell_1	Battery Cell I			38: celestech:astillero/avionica, celestech:astillero/bodega (+36)
+item	celestech:bay_module	Bay Module			1: celestech:fabricador/modulo_bahia
+item	celestech:cadence_chip_1	Cadence Chip I			2: celestech:fabricador/chip_cadencia_1, celestech:fabricador/chip_cadencia_2
+item	celestech:cadence_chip_2	Cadence Chip II			2: celestech:fabricador/chip_cadencia_2, celestech:fabricador/chip_cadencia_3
+item	celestech:cadence_chip_3	Cadence Chip III			1: celestech:fabricador/chip_cadencia_3
+item	celestech:capacity_chip_1	Capacity Chip I			2: celestech:fabricador/chip_capacidad_1, celestech:fabricador/chip_capacidad_2
+item	celestech:capacity_chip_2	Capacity Chip II			2: celestech:fabricador/chip_capacidad_2, celestech:fabricador/chip_capacidad_3
+item	celestech:capacity_chip_3	Capacity Chip III			1: celestech:fabricador/chip_capacidad_3
+item	celestech:carbonaceous_chondrite	Carbonaceous Chondrite		mined celestech:carbonaceous_chondrite
+item	celestech:ceramic_crucible	Ceramic Crucible		recipe smelting×1 [celestech:mesa/crisol_ceramico]
+item	celestech:charger	Charger		mined celestech:charger	1: celestech:fabricador/cargador
+item	celestech:chip_bank	Chip Bank		recipe crafting_shaped×1 [celestech:mesa/banco_chips]
+item	celestech:coal_dust	Coal Dust			76: ars_unification:press/modern_industrialization/materials/coal/compressor/coal, celestech:polvos/coal_dust_blasting (+74)
+item	celestech:combat_drone	Combat Drone			1: celestech:fabricador/dron_combate
+item	celestech:combat_drone_spawn_egg	Combat Drone Spawn Egg
+item	celestech:compressed_matter	Compressed Matter
+item	celestech:condensed_plasma	Condensed Plasma		recipe celestech:fundicion×1 [celestech:fundicion/plasma_condensado]	1: celestech:horno_arco/aleacion_solar
+item	celestech:condensed_stellar_wind	Condensed Stellar Wind			1: celestech:condensador/nucleo_hipergigante
+item	celestech:containment_cell_1	Containment Cell I			3: celestech:fabricador/celda_contencion_1, celestech:fabricador/celda_contencion_2 (+1)
+item	celestech:containment_cell_2	Containment Cell II			2: celestech:fabricador/celda_contencion_2, celestech:fabricador/celda_contencion_3
+item	celestech:containment_cell_3	Containment Cell III			2: celestech:fabricador/celda_contencion_3, celestech:fabricador/celda_contencion_4
+item	celestech:containment_cell_4	Containment Cell IV			2: celestech:fabricador/celda_contencion_4, celestech:fabricador/celda_contencion_5
+item	celestech:containment_cell_5	Containment Cell V			1: celestech:fabricador/celda_contencion_5
+item	celestech:containment_crystal	Containment Crystal		recipe crafting_shaped×1 [celestech:mesa/cristal_contencion]; mined celestech:containment_crystal	39: celestech:fabricador/cargador, celestech:fabricador/celda_contencion_1 (+37)
+item	celestech:containment_glass	Containment Glass		recipe celestech:fundicion×1 [celestech:fundicion/vidrio_contencion]; mined celestech:insulated_pipe, celestech:iridium_pipe (+3)	21: celestech:astillero/avionica, celestech:astillero/tanques (+19)
+item	celestech:cooling_chip_1	Cooling Chip			1: celestech:fabricador/chip_refrigeracion_1
+item	celestech:copper_cable	Copper Cable		recipe crafting_shaped×1 [celestech:mesa/cable_cobre]; mined celestech:copper_cable
+item	celestech:copper_coil	Copper Coil			84: celestech:astillero/avionica, celestech:astillero/bodega (+82)
+item	celestech:copper_dust	Copper Dust			46: alchemistry:dissolver/dusts/copper, alltheores:crafting/brass/alloy_blending_from_dust (+44)
+item	celestech:core_iron	Core Iron			1: celestech:condensador/nucleo_supergigante_roja
+item	celestech:creative_energy_source	Creative Energy Source		mined celestech:creative_energy_source
+item	celestech:creative_tank	Creative Tank		mined celestech:creative_tank
+item	celestech:cryogenizer	Cryogenizer		mined celestech:cryogenizer	1: celestech:fabricador/criogenizador
+item	celestech:dark_matter	Dark Matter			1: celestech:fabricador/celda_singularidad
+item	celestech:dark_matter_collector	Dark Matter Collector		mined celestech:dark_matter_collector
+item	celestech:deepslate_ilmenite_ore	Deepslate Ilmenite Ore		mined celestech:deepslate_ilmenite_ore	7: alchemistry:dissolver/ores/titanium, ars_unification:crush/modern_industrialization/materials/titanium/macerator/ore_to_raw (+5)
+item	celestech:deepslate_pentlandite_ore	Deepslate Pentlandite Ore			20: alchemistry:dissolver/ores/nickel, alltheores:crafting/hammer/nickel/dust_from_ore (+18)
+item	celestech:deepslate_spodumene_ore	Deepslate Spodumene Ore		mined celestech:deepslate_spodumene_ore	4: alchemistry:dissolver/ores/lithium, celestech:triturador/polvo_litio_de_mena (+2)
+item	celestech:degenerate_matter	Degenerate Matter			3: celestech:compresor/placa_degenerada, celestech:condensador/nucleo_enana_blanca (+1)
+item	celestech:degenerate_plate	Degenerate Plate			6: celestech:compresor/placa_degenerada, celestech:fabricador/celda_contencion_3 (+4)
+item	celestech:detection_array	Detection Array			2: celestech:fabricador/antena_matriz, celestech:fabricador/chip_rastreo_1
+item	celestech:diamond_dust	Diamond Dust			36: alltheores:processing/diamond/from_dust, appflux:16m_core (+34)
+item	celestech:drone_hangar	Drone Hangar		mined celestech:drone_hangar
+item	celestech:dwarf_reactor	Dwarf Reactor		mined celestech:dwarf_reactor
+item	celestech:efficiency_chip_1	Efficiency Chip I			2: celestech:fabricador/chip_eficiencia_1, celestech:fabricador/chip_eficiencia_2
+item	celestech:efficiency_chip_2	Efficiency Chip II			2: celestech:fabricador/chip_eficiencia_2, celestech:fabricador/chip_eficiencia_3
+item	celestech:efficiency_chip_3	Efficiency Chip III			1: celestech:fabricador/chip_eficiencia_3
+item	celestech:emerald_dust	Emerald Dust			15: appflux:256m_core, appflux:64m_core (+13)
+item	celestech:energy_bank	Energy Bank		mined celestech:energy_bank
+item	celestech:exotic_matter	Exotic Matter			2: celestech:fabricador/corona_cuasar, celestech:mesa/conducto_plasma
+item	celestech:fast_crane_chip	Fast Crane Chip			1: celestech:fabricador/chip_grua_1
+item	celestech:flare_plasma	Flare Plasma			2: celestech:condensador/nucleo_estrella_fulgurante, celestech:fundicion/plasma_condensado
+item	celestech:fleet_chip_1	Fleet Chip I			2: celestech:fabricador/chip_flota_1, celestech:fabricador/chip_flota_2
+item	celestech:fleet_chip_2	Fleet Chip II			2: celestech:fabricador/chip_flota_2, celestech:fabricador/chip_flota_3
+item	celestech:fleet_chip_3	Fleet Chip III			1: celestech:fabricador/chip_flota_3
+item	celestech:fluid_tank_1	Fluid Tank T1		recipe crafting_shaped×1 [celestech:mesa/fluid_tank_1]; mined celestech:fluid_tank_1	2: celestech:mesa/fluid_tank_2, celestech:mesa/gas_tank_1
+item	celestech:fluid_tank_2	Fluid Tank T2		recipe crafting_shaped×1 [celestech:mesa/fluid_tank_2]; mined celestech:fluid_tank_2	2: celestech:mesa/fluid_tank_3, celestech:mesa/gas_tank_2
+item	celestech:fluid_tank_3	Fluid Tank T3		recipe crafting_shaped×1 [celestech:mesa/fluid_tank_3]; mined celestech:fluid_tank_3	2: celestech:mesa/fluid_tank_4, celestech:mesa/gas_tank_3
+item	celestech:fluid_tank_4	Fluid Tank T4		recipe crafting_shaped×1 [celestech:mesa/fluid_tank_4]; mined celestech:fluid_tank_4	2: celestech:mesa/fluid_tank_5, celestech:mesa/gas_tank_4
+item	celestech:fluid_tank_5	Fluid Tank T5		recipe crafting_shaped×1 [celestech:mesa/fluid_tank_5]; mined celestech:fluid_tank_5	1: celestech:mesa/gas_tank_5
+item	celestech:folding_solar_charger	Folding Solar Charger			1: celestech:fabricador/cargador_solar
+item	celestech:forge_core	Forge		mined celestech:forge_core
+item	celestech:foundry_core	Foundry		mined celestech:foundry_core
+item	celestech:gas_centrifuge	Gas Centrifuge		mined celestech:gas_centrifuge	1: celestech:fabricador/centrifugadora_gases
+item	celestech:gas_tank_1	Gas Tank T1		recipe crafting_shaped×1 [celestech:mesa/gas_tank_1]; mined celestech:gas_tank_1
+item	celestech:gas_tank_2	Gas Tank T2		recipe crafting_shaped×1 [celestech:mesa/gas_tank_2]; mined celestech:gas_tank_2
+item	celestech:gas_tank_3	Gas Tank T3		recipe crafting_shaped×1 [celestech:mesa/gas_tank_3]; mined celestech:gas_tank_3
+item	celestech:gas_tank_4	Gas Tank T4		recipe crafting_shaped×1 [celestech:mesa/gas_tank_4]; mined celestech:gas_tank_4
+item	celestech:gas_tank_5	Gas Tank T5		recipe crafting_shaped×1 [celestech:mesa/gas_tank_5]; mined celestech:gas_tank_5
+item	celestech:giant_crucible	Giant Crucible		mined celestech:giant_crucible
+item	celestech:gold_dust	Gold Dust			38: alchemistry:dissolver/dusts/gold, alltheores:crafting/electrum/alloy_blending_from_dust (+36)
+item	celestech:gravitational_collapser	Gravitational Collapser		mined celestech:gravitational_collapser
+item	celestech:gravitons	Gravitons			2: celestech:fabricador/celda_singularidad, celestech:fabricador/circuito_cuantico
+item	celestech:hold_chip_1	Hold Chip I			2: celestech:fabricador/chip_bodega_1, celestech:fabricador/chip_bodega_2
+item	celestech:hold_chip_2	Hold Chip II			2: celestech:fabricador/chip_bodega_2, celestech:fabricador/chip_bodega_3
+item	celestech:hold_chip_3	Hold Chip III			1: celestech:fabricador/chip_bodega_3
+item	celestech:holotablet	Holotablet		recipe crafting_shaped×1 [celestech:mesa/holotableta]
+item	celestech:hyperadvanced_neural_visor	Hyperadvanced Neural Visor	armor +1 head, armor_toughness +0 head, epicfight_poise:poise +4 head		1: celestech:fabricador/visor_neuronal_hiperavanzado
+item	celestech:ilmenite	Ilmenite		mined celestech:deepslate_ilmenite_ore, celestech:ilmenite_ore	7: celestech:triturador/polvo_ilmenita, create:crushing/hbm_raw_titanium (+5)
+item	celestech:ilmenite_dust	Ilmenite Dust			4: celestech:horno_arco/lingote_titanio, celestech:triturador/polvo_ilmenita (+2)
+item	celestech:ilmenite_ore	Ilmenite Ore		mined celestech:ilmenite_ore	7: alchemistry:dissolver/ores/titanium, ars_unification:crush/modern_industrialization/materials/titanium/macerator/ore_to_raw (+5)
+item	celestech:implant_table	Implant Table		recipe crafting_shaped×1 [celestech:mesa/mesa_implantes]; mined celestech:implant_table	1: celestech:mesa/mesa_implantes_2
+item	celestech:implant_table_2	Implant Table II		recipe crafting_shaped×1 [celestech:mesa/mesa_implantes_2]; mined celestech:implant_table_2	1: celestech:mesa/mesa_implantes_3
+item	celestech:implant_table_3	Implant Table III		recipe crafting_shaped×1 [celestech:mesa/mesa_implantes_3]; mined celestech:implant_table_3	1: celestech:mesa/mesa_implantes_4
+item	celestech:implant_table_4	Implant Table IV		recipe crafting_shaped×1 [celestech:mesa/mesa_implantes_4]; mined celestech:implant_table_4	1: celestech:mesa/mesa_implantes_5
+item	celestech:implant_table_5	Implant Table V		recipe crafting_shaped×1 [celestech:mesa/mesa_implantes_5]; mined celestech:implant_table_5
+item	celestech:implante_adrenalina_1	Implant: Adrenaline I			1: celestech:mesa_implantes/implante_adrenalina_1
+item	celestech:implante_adrenalina_2	Implant: Adrenaline II			1: celestech:mesa_implantes/implante_adrenalina_2
+item	celestech:implante_adrenalina_3	Implant: Adrenaline III			1: celestech:mesa_implantes/implante_adrenalina_3
+item	celestech:implante_aislante_termico_1	Implant: Thermal insulator I			1: celestech:mesa_implantes/implante_aislante_termico_1
+item	celestech:implante_aislante_termico_2	Implant: Thermal insulator II			1: celestech:mesa_implantes/implante_aislante_termico_2
+item	celestech:implante_aislante_termico_3	Implant: Thermal insulator III			1: celestech:mesa_implantes/implante_aislante_termico_3
+item	celestech:implante_aletas_hidraulicas_1	Implant: Hydraulic fins I			1: celestech:mesa_implantes/implante_aletas_hidraulicas_1
+item	celestech:implante_aletas_hidraulicas_2	Implant: Hydraulic fins II			1: celestech:mesa_implantes/implante_aletas_hidraulicas_2
+item	celestech:implante_aletas_hidraulicas_3	Implant: Hydraulic fins III			1: celestech:mesa_implantes/implante_aletas_hidraulicas_3
+item	celestech:implante_amortiguadores_1	Implant: Shock absorbers I			1: celestech:mesa_implantes/implante_amortiguadores_1
+item	celestech:implante_amortiguadores_2	Implant: Shock absorbers II			1: celestech:mesa_implantes/implante_amortiguadores_2
+item	celestech:implante_amortiguadores_3	Implant: Shock absorbers III			1: celestech:mesa_implantes/implante_amortiguadores_3
+item	celestech:implante_analizador_tejidos_1	Implant: Tissue analyzer I			1: celestech:mesa_implantes/implante_analizador_tejidos_1
+item	celestech:implante_analizador_tejidos_2	Implant: Tissue analyzer II			1: celestech:mesa_implantes/implante_analizador_tejidos_2
+item	celestech:implante_analizador_tejidos_3	Implant: Tissue analyzer III			1: celestech:mesa_implantes/implante_analizador_tejidos_3
+item	celestech:implante_aprendizaje_1	Implant: Learning I			1: celestech:mesa_implantes/implante_aprendizaje_1
+item	celestech:implante_aprendizaje_2	Implant: Learning II			1: celestech:mesa_implantes/implante_aprendizaje_2
+item	celestech:implante_aprendizaje_3	Implant: Learning III			1: celestech:mesa_implantes/implante_aprendizaje_3
+item	celestech:implante_armazon_reforzado_1	Implant: Reinforced frame I			1: celestech:mesa_implantes/implante_armazon_reforzado_1
+item	celestech:implante_armazon_reforzado_2	Implant: Reinforced frame II			1: celestech:mesa_implantes/implante_armazon_reforzado_2
+item	celestech:implante_armazon_reforzado_3	Implant: Reinforced frame III			1: celestech:mesa_implantes/implante_armazon_reforzado_3
+item	celestech:implante_biogenerador_1	Implant: Biogenerator I			1: celestech:mesa_implantes/implante_biogenerador_1
+item	celestech:implante_biogenerador_2	Implant: Biogenerator II			1: celestech:mesa_implantes/implante_biogenerador_2
+item	celestech:implante_biogenerador_3	Implant: Biogenerator III			1: celestech:mesa_implantes/implante_biogenerador_3
+item	celestech:implante_blindaje_antiexplosion_1	Implant: Blast shielding I			1: celestech:mesa_implantes/implante_blindaje_antiexplosion_1
+item	celestech:implante_blindaje_antiexplosion_2	Implant: Blast shielding II			1: celestech:mesa_implantes/implante_blindaje_antiexplosion_2
+item	celestech:implante_blindaje_antiexplosion_3	Implant: Blast shielding III			1: celestech:mesa_implantes/implante_blindaje_antiexplosion_3
+item	celestech:implante_bolsillo_implantado_1	Implant: Implanted pocket I			1: celestech:mesa_implantes/implante_bolsillo_implantado_1
+item	celestech:implante_bolsillo_implantado_2	Implant: Implanted pocket II			1: celestech:mesa_implantes/implante_bolsillo_implantado_2
+item	celestech:implante_bolsillo_implantado_3	Implant: Implanted pocket III			1: celestech:mesa_implantes/implante_bolsillo_implantado_3
+item	celestech:implante_brazos_telescopicos_1	Implant: Telescopic arms I			1: celestech:mesa_implantes/implante_brazos_telescopicos_1
+item	celestech:implante_brazos_telescopicos_2	Implant: Telescopic arms II			1: celestech:mesa_implantes/implante_brazos_telescopicos_2
+item	celestech:implante_brazos_telescopicos_3	Implant: Telescopic arms III			1: celestech:mesa_implantes/implante_brazos_telescopicos_3
+item	celestech:implante_calibrador_herramienta_1	Implant: Tool calibrator I			1: celestech:mesa_implantes/implante_calibrador_herramienta_1
+item	celestech:implante_calibrador_herramienta_2	Implant: Tool calibrator II			1: celestech:mesa_implantes/implante_calibrador_herramienta_2
+item	celestech:implante_calibrador_herramienta_3	Implant: Tool calibrator III			1: celestech:mesa_implantes/implante_calibrador_herramienta_3
+item	celestech:implante_calibrador_veta_1	Implant: Vein calibrator I			1: celestech:mesa_implantes/implante_calibrador_veta_1
+item	celestech:implante_calibrador_veta_2	Implant: Vein calibrator II			1: celestech:mesa_implantes/implante_calibrador_veta_2
+item	celestech:implante_calibrador_veta_3	Implant: Vein calibrator III			1: celestech:mesa_implantes/implante_calibrador_veta_3
+item	celestech:implante_camuflaje_optico_1	Implant: Optical camouflage I			1: celestech:mesa_implantes/implante_camuflaje_optico_1
+item	celestech:implante_camuflaje_optico_2	Implant: Optical camouflage II			1: celestech:mesa_implantes/implante_camuflaje_optico_2
+item	celestech:implante_camuflaje_optico_3	Implant: Optical camouflage III			1: celestech:mesa_implantes/implante_camuflaje_optico_3
+item	celestech:implante_corazon_reforzado_1	Implant: Reinforced heart I			1: celestech:mesa_implantes/implante_corazon_reforzado_1
+item	celestech:implante_corazon_reforzado_2	Implant: Reinforced heart II			1: celestech:mesa_implantes/implante_corazon_reforzado_2
+item	celestech:implante_corazon_reforzado_3	Implant: Reinforced heart III			1: celestech:mesa_implantes/implante_corazon_reforzado_3
+item	celestech:implante_descarga_reactiva_1	Implant: Reactive discharge I			1: celestech:mesa_implantes/implante_descarga_reactiva_1
+item	celestech:implante_descarga_reactiva_2	Implant: Reactive discharge II			1: celestech:mesa_implantes/implante_descarga_reactiva_2
+item	celestech:implante_descarga_reactiva_3	Implant: Reactive discharge III			1: celestech:mesa_implantes/implante_descarga_reactiva_3
+item	celestech:implante_filo_termico_1	Implant: Thermal edge I			1: celestech:mesa_implantes/implante_filo_termico_1
+item	celestech:implante_filo_termico_2	Implant: Thermal edge II			1: celestech:mesa_implantes/implante_filo_termico_2
+item	celestech:implante_filo_termico_3	Implant: Thermal edge III			1: celestech:mesa_implantes/implante_filo_termico_3
+item	celestech:implante_golpe_certero_1	Implant: Precise strike I			1: celestech:mesa_implantes/implante_golpe_certero_1
+item	celestech:implante_golpe_certero_2	Implant: Precise strike II			1: celestech:mesa_implantes/implante_golpe_certero_2
+item	celestech:implante_golpe_certero_3	Implant: Precise strike III			1: celestech:mesa_implantes/implante_golpe_certero_3
+item	celestech:implante_gravedad_reducida_1	Implant: Reduced gravity I			1: celestech:mesa_implantes/implante_gravedad_reducida_1
+item	celestech:implante_gravedad_reducida_2	Implant: Reduced gravity II			1: celestech:mesa_implantes/implante_gravedad_reducida_2
+item	celestech:implante_gravedad_reducida_3	Implant: Reduced gravity III			1: celestech:mesa_implantes/implante_gravedad_reducida_3
+item	celestech:implante_hoja_barrida_1	Implant: Sweeping blade I			1: celestech:mesa_implantes/implante_hoja_barrida_1
+item	celestech:implante_hoja_barrida_2	Implant: Sweeping blade II			1: celestech:mesa_implantes/implante_hoja_barrida_2
+item	celestech:implante_hoja_barrida_3	Implant: Sweeping blade III			1: celestech:mesa_implantes/implante_hoja_barrida_3
+item	celestech:implante_impulso_1	Implant: Boost I			1: celestech:mesa_implantes/implante_impulso_1
+item	celestech:implante_impulso_2	Implant: Boost II			1: celestech:mesa_implantes/implante_impulso_2
+item	celestech:implante_impulso_3	Implant: Boost III			1: celestech:mesa_implantes/implante_impulso_3
+item	celestech:implante_induccion_1	Implant: Induction I			1: celestech:mesa_implantes/implante_induccion_1
+item	celestech:implante_induccion_2	Implant: Induction II			1: celestech:mesa_implantes/implante_induccion_2
+item	celestech:implante_induccion_3	Implant: Induction III			1: celestech:mesa_implantes/implante_induccion_3
+item	celestech:implante_intuicion_1	Implant: Intuition I			1: celestech:mesa_implantes/implante_intuicion_1
+item	celestech:implante_intuicion_2	Implant: Intuition II			1: celestech:mesa_implantes/implante_intuicion_2
+item	celestech:implante_intuicion_3	Implant: Intuition III			1: celestech:mesa_implantes/implante_intuicion_3
+item	celestech:implante_manos_magneticas_1	Implant: Magnetic hands I			1: celestech:mesa_implantes/implante_manos_magneticas_1
+item	celestech:implante_manos_magneticas_2	Implant: Magnetic hands II			1: celestech:mesa_implantes/implante_manos_magneticas_2
+item	celestech:implante_manos_magneticas_3	Implant: Magnetic hands III			1: celestech:mesa_implantes/implante_manos_magneticas_3
+item	celestech:implante_metabolismo_1	Implant: Metabolism I			1: celestech:mesa_implantes/implante_metabolismo_1
+item	celestech:implante_metabolismo_2	Implant: Metabolism II			1: celestech:mesa_implantes/implante_metabolismo_2
+item	celestech:implante_metabolismo_3	Implant: Metabolism III			1: celestech:mesa_implantes/implante_metabolismo_3
+item	celestech:implante_muelles_1	Implant: Springs I			1: celestech:mesa_implantes/implante_muelles_1
+item	celestech:implante_muelles_2	Implant: Springs II			1: celestech:mesa_implantes/implante_muelles_2
+item	celestech:implante_muelles_3	Implant: Springs III			1: celestech:mesa_implantes/implante_muelles_3
+item	celestech:implante_musculo_combate_1	Implant: Combat muscle I			1: celestech:mesa_implantes/implante_musculo_combate_1
+item	celestech:implante_musculo_combate_2	Implant: Combat muscle II			1: celestech:mesa_implantes/implante_musculo_combate_2
+item	celestech:implante_musculo_combate_3	Implant: Combat muscle III			1: celestech:mesa_implantes/implante_musculo_combate_3
+item	celestech:implante_nanomedicina_1	Implant: Nanomedicine I			1: celestech:mesa_implantes/implante_nanomedicina_1
+item	celestech:implante_nanomedicina_2	Implant: Nanomedicine II			1: celestech:mesa_implantes/implante_nanomedicina_2
+item	celestech:implante_nanomedicina_3	Implant: Nanomedicine III			1: celestech:mesa_implantes/implante_nanomedicina_3
+item	celestech:implante_nucleo_energetico_1	Implant: Energy core I			1: celestech:mesa_implantes/implante_nucleo_energetico_1
+item	celestech:implante_nucleo_energetico_2	Implant: Energy core II			1: celestech:mesa_implantes/implante_nucleo_energetico_2
+item	celestech:implante_nucleo_energetico_3	Implant: Energy core III			1: celestech:mesa_implantes/implante_nucleo_energetico_3
+item	celestech:implante_percutor_1	Implant: Percussor I			1: celestech:mesa_implantes/implante_percutor_1
+item	celestech:implante_percutor_2	Implant: Percussor II			1: celestech:mesa_implantes/implante_percutor_2
+item	celestech:implante_percutor_3	Implant: Percussor III			1: celestech:mesa_implantes/implante_percutor_3
+item	celestech:implante_pisada_felina_1	Implant: Feline step I			1: celestech:mesa_implantes/implante_pisada_felina_1
+item	celestech:implante_pisada_felina_2	Implant: Feline step II			1: celestech:mesa_implantes/implante_pisada_felina_2
+item	celestech:implante_pisada_felina_3	Implant: Feline step III			1: celestech:mesa_implantes/implante_pisada_felina_3
+item	celestech:implante_pisada_firme_1	Implant: Firm step I			1: celestech:mesa_implantes/implante_pisada_firme_1
+item	celestech:implante_pisada_firme_2	Implant: Firm step II			1: celestech:mesa_implantes/implante_pisada_firme_2
+item	celestech:implante_pisada_firme_3	Implant: Firm step III			1: celestech:mesa_implantes/implante_pisada_firme_3
+item	celestech:implante_placas_subdermicas_1	Implant: Subdermal plates I			1: celestech:mesa_implantes/implante_placas_subdermicas_1
+item	celestech:implante_placas_subdermicas_2	Implant: Subdermal plates II			1: celestech:mesa_implantes/implante_placas_subdermicas_2
+item	celestech:implante_placas_subdermicas_3	Implant: Subdermal plates III			1: celestech:mesa_implantes/implante_placas_subdermicas_3
+item	celestech:implante_procesador_neural_1	Implant: Neural processor I			1: celestech:mesa_implantes/implante_procesador_neural_1
+item	celestech:implante_procesador_neural_2	Implant: Neural processor II			1: celestech:mesa_implantes/implante_procesador_neural_2
+item	celestech:implante_procesador_neural_3	Implant: Neural processor III			1: celestech:mesa_implantes/implante_procesador_neural_3
+item	celestech:implante_pulmones_1	Implant: Lungs I			1: celestech:mesa_implantes/implante_pulmones_1
+item	celestech:implante_pulmones_2	Implant: Lungs II			1: celestech:mesa_implantes/implante_pulmones_2
+item	celestech:implante_pulmones_3	Implant: Lungs III			1: celestech:mesa_implantes/implante_pulmones_3
+item	celestech:implante_reflejos_1	Implant: Reflexes I			1: celestech:mesa_implantes/implante_reflejos_1
+item	celestech:implante_reflejos_2	Implant: Reflexes II			1: celestech:mesa_implantes/implante_reflejos_2
+item	celestech:implante_reflejos_3	Implant: Reflexes III			1: celestech:mesa_implantes/implante_reflejos_3
+item	celestech:implante_selector_extraccion_1	Implant: Extraction selector I			1: celestech:mesa_implantes/implante_selector_extraccion_1
+item	celestech:implante_selector_extraccion_2	Implant: Extraction selector II			1: celestech:mesa_implantes/implante_selector_extraccion_2
+item	celestech:implante_selector_extraccion_3	Implant: Extraction selector III			1: celestech:mesa_implantes/implante_selector_extraccion_3
+item	celestech:implante_sellado_hermetico_1	Implant: Hermetic seal I			1: celestech:mesa_implantes/implante_sellado_hermetico_1
+item	celestech:implante_sellado_hermetico_2	Implant: Hermetic seal II			1: celestech:mesa_implantes/implante_sellado_hermetico_2
+item	celestech:implante_sellado_hermetico_3	Implant: Hermetic seal III			1: celestech:mesa_implantes/implante_sellado_hermetico_3
+item	celestech:implante_servos_brazo_1	Implant: Arm servos I			1: celestech:mesa_implantes/implante_servos_brazo_1
+item	celestech:implante_servos_brazo_2	Implant: Arm servos II			1: celestech:mesa_implantes/implante_servos_brazo_2
+item	celestech:implante_servos_brazo_3	Implant: Arm servos III			1: celestech:mesa_implantes/implante_servos_brazo_3
+item	celestech:implante_servos_pierna_1	Implant: Leg servos I			1: celestech:mesa_implantes/implante_servos_pierna_1
+item	celestech:implante_servos_pierna_2	Implant: Leg servos II			1: celestech:mesa_implantes/implante_servos_pierna_2
+item	celestech:implante_servos_pierna_3	Implant: Leg servos III			1: celestech:mesa_implantes/implante_servos_pierna_3
+item	celestech:implante_sistema_inmune_1	Implant: Immune system I			1: celestech:mesa_implantes/implante_sistema_inmune_1
+item	celestech:implante_sistema_inmune_2	Implant: Immune system II			1: celestech:mesa_implantes/implante_sistema_inmune_2
+item	celestech:implante_sistema_inmune_3	Implant: Immune system III			1: celestech:mesa_implantes/implante_sistema_inmune_3
+item	celestech:implante_sobremarcha_1	Implant: Overdrive I			1: celestech:mesa_implantes/implante_sobremarcha_1
+item	celestech:implante_sobremarcha_2	Implant: Overdrive II			1: celestech:mesa_implantes/implante_sobremarcha_2
+item	celestech:implante_sobremarcha_3	Implant: Overdrive III			1: celestech:mesa_implantes/implante_sobremarcha_3
+item	celestech:implante_trepador_1	Implant: Climber I			1: celestech:mesa_implantes/implante_trepador_1
+item	celestech:implante_trepador_2	Implant: Climber II			1: celestech:mesa_implantes/implante_trepador_2
+item	celestech:implante_trepador_3	Implant: Climber III			1: celestech:mesa_implantes/implante_trepador_3
+item	celestech:implante_tunel_1	Implant: Tunnel I			1: celestech:mesa_implantes/implante_tunel_1
+item	celestech:implante_tunel_2	Implant: Tunnel II			1: celestech:mesa_implantes/implante_tunel_2
+item	celestech:implante_tunel_3	Implant: Tunnel III			1: celestech:mesa_implantes/implante_tunel_3
+item	celestech:implante_veta_1	Implant: Vein miner I			1: celestech:mesa_implantes/implante_veta_1
+item	celestech:implante_veta_2	Implant: Vein miner II			1: celestech:mesa_implantes/implante_veta_2
+item	celestech:implante_veta_3	Implant: Vein miner III			1: celestech:mesa_implantes/implante_veta_3
+item	celestech:insulated_pipe	Insulated Pipe		recipe crafting_shaped×1 [celestech:mesa/tuberia_aislada]; mined celestech:insulated_pipe	5: celestech:astillero/propulsion, celestech:astillero/tanques (+3)
+item	celestech:insulation_chip	Insulation Chip			1: celestech:fabricador/chip_aislamiento_1
+item	celestech:invar_ingot	Invar Ingot		recipe celestech:fundicion×1 [celestech:fundicion/lingote_invar]	46: advanced_ae:eaelargeappupgrade, advanced_ae:smallappupgrade (+44)
+item	celestech:iridium_alloy	Iridium Alloy		recipe celestech:fundicion×2 [celestech:fundicion/aleacion_iridio (+1)]	49: celestech:compresor/placa_iridio, celestech:fabricador/celda_contencion_4 (+47)
+item	celestech:iridium_gas_pipe	Iridium Gas Pipe		recipe crafting_shaped×1 [celestech:mesa/tuberia_gas_iridio]; mined celestech:iridium_gas_pipe
+item	celestech:iridium_item_tube	Iridium Item Tube		recipe crafting_shaped×1 [celestech:mesa/tubo_items_iridio]; mined celestech:iridium_item_tube
+item	celestech:iridium_pipe	Iridium Pipe		recipe crafting_shaped×1 [celestech:mesa/tuberia_iridio]; mined celestech:iridium_pipe	2: celestech:fabricador/tuberia_iridio, celestech:mesa/tuberia_gas_iridio
+item	celestech:iridium_plate	Iridium Plate			22: alchemistry:dissolver/plates/iridium, ars_unification:crush/modern_industrialization/materials/iridium/macerator/plate (+20)
+item	celestech:iron_dust	Iron Dust			60: alchemistry:dissolver/dusts/iron, alltheores:crafting/invar/alloy_blending_from_dust (+58)
+item	celestech:iron_gas_pipe	Iron Gas Pipe		recipe crafting_shaped×1 [celestech:mesa/tuberia_gas_hierro]; mined celestech:iron_gas_pipe
+item	celestech:iron_item_tube	Iron Item Tube		recipe crafting_shaped×1 [celestech:mesa/tubo_items_hierro]; mined celestech:iron_item_tube
+item	celestech:iron_pipe	Iron Pipe		recipe crafting_shaped×1 [celestech:mesa/tuberia_hierro]; mined celestech:iron_pipe	4: celestech:fabricador/bomba_agua, celestech:fabricador/chip_alcance_1 (+2)
+item	celestech:junction_sorter	Junction Sorter		recipe crafting_shaped×1 [celestech:mesa/clasificador_cruce]
+item	celestech:kilonova_gold	Kilonova Gold			2: celestech:fabricador/circuito_cuantico, celestech:fabricador/corona_cuasar
+item	celestech:kinetic_transducer	Kinetic Transducer		mined celestech:kinetic_transducer	1: celestech:fabricador/transductor_cinetico
+item	celestech:lapis_dust	Lapis Dust			31: ars_unification:crush/modern_industrialization/vanilla_recipes/macerator/blue_dye1, ars_unification:press/modern_industrialization/materials/lapis/compressor/lapis (+29)
+item	celestech:launch_platform	Launch Platform		mined celestech:launch_platform
+item	celestech:lithium_dust	Lithium Dust			30: alchemistry:dissolver/dusts/lithium, celestech:horno_arco/lingote_litio (+28)
+item	celestech:lithium_ingot	Lithium Ingot		recipe celestech:fundicion×2 [celestech:fundicion/lingote_litio (+1)]	54: advanced_ae:eaelargeappupgrade, advanced_ae:smallappupgrade (+52)
+item	celestech:magnetic_rolling_mill	Magnetic Rolling Mill		recipe crafting_shaped×1 [celestech:mesa/compresor]; mined celestech:magnetic_rolling_mill
+item	celestech:matter_compactor	Matter Compactor		mined celestech:matter_compactor
+item	celestech:matter_injector	Matter Injector		mined celestech:matter_injector
+item	celestech:minor_body_tracking_chip	Minor Body Tracking Chip			1: celestech:fabricador/chip_rastreo_1
+item	celestech:minor_body_tracking_module	Minor Body Tracking Module
+item	celestech:mission_tablet	Mission Tablet			1: celestech:fabricador/tableta_mision
+item	celestech:mob_tracking_chip	Mob Tracking Chip			1: celestech:fabricador/chip_rastreo_mobs
+item	celestech:moissanite_lens	Moissanite Lens		recipe celestech:fundicion×1 [celestech:fundicion/lente_moissanita]	33: celestech:fabricador/antena_radar, celestech:fabricador/celda_contencion_3 (+31)
+item	celestech:nebula_condenser	Nebula Condenser		mined celestech:nebula_condenser
+item	celestech:nebula_core	Nebula Core			15: celestech:condensador/nucleo_enana_amarilla, celestech:condensador/nucleo_enana_blanca (+13)
+item	celestech:netherite_scrap_dust	Netherite Scrap Dust			4: celestech:polvos/netherite_scrap_dust_blasting, celestech:polvos/netherite_scrap_dust_smelting (+2)
+item	celestech:network_chip_1	Network Chip			1: celestech:fabricador/chip_red_1
+item	celestech:neural_visor	Neural Visor	armor +1 head, armor_toughness +0 head, epicfight_poise:poise +4 head	recipe crafting_shaped×1 [celestech:gafas_estelares]	1: celestech:fabricador/visor_neuronal_avanzado
+item	celestech:neutron_stabilizer	Neutron Stabilizer		mined celestech:neutron_stabilizer
+item	celestech:neutronium	Neutronium		recipe celestech:fundicion×1 [celestech:fundicion/neutronio]	39: celestech:fabricador/celda_contencion_5, celestech:fabricador/celda_singularidad (+37)
+item	celestech:neutronium_cable	Neutronium Cable		recipe crafting_shaped×1 [celestech:mesa/cable_neutronio]; mined celestech:neutronium_cable	1: celestech:mesa/conducto_estelar
+item	celestech:nickel_dust	Nickel Dust			26: alchemistry:dissolver/dusts/nickel, alltheores:crafting/constantan/alloy_blending_from_dust (+24)
+item	celestech:nickel_ingot	Nickel Ingot		recipe celestech:fundicion×1 [celestech:fundicion/lingote_niquel]	88: advanced_ae:eaelargeappupgrade, advanced_ae:smallappupgrade (+86)
+item	celestech:nickel_plate	Nickel Plate			45: alchemistry:dissolver/plates/nickel, ars_unification:crush/modern_industrialization/materials/nickel/macerator/plate (+43)
+item	celestech:pem_electrolyzer	PEM Electrolyzer		recipe crafting_shaped×1 [celestech:mesa/electrolizador]; mined celestech:pem_electrolyzer
+item	celestech:penrose_engine	Penrose Engine		mined celestech:penrose_engine
+item	celestech:pentlandite	Pentlandite			26: alltheores:crafting/hammer/nickel/dust_from_raw, alltheores:processing/nickel/clump/from_raw (+24)
+item	celestech:pentlandite_ore	Pentlandite Ore			20: alchemistry:dissolver/ores/nickel, alltheores:crafting/hammer/nickel/dust_from_ore (+18)
+item	celestech:plasma_arc_furnace	Plasma Arc Furnace		recipe crafting_shaped×1 [celestech:mesa/horno_arco]; mined celestech:plasma_arc_furnace
+item	celestech:plasma_conduit	Plasma Conduit		recipe crafting_shaped×1 [celestech:mesa/conducto_plasma]; mined celestech:plasma_conduit	61: celestech:mesa/cable_neutronio, celestech:mesa_implantes/implante_adrenalina_1 (+59)
+item	celestech:presolar_grain	Presolar Grain		mined celestech:carbonaceous_chondrite	1: celestech:triturador/polvo_estelar_grano
+item	celestech:prospecting_chip	Prospecting Chip			1: celestech:fabricador/chip_prospeccion
+item	celestech:pulsing_crystal	Pulsing Crystal			1: celestech:condensador/nucleo_variable_cefeida
+item	celestech:quantum_circuit	Quantum Circuit			6: celestech:fabricador/celda_singularidad, celestech:fabricador/circuito_cuantico (+4)
+item	celestech:quartz_dust	Quartz Dust			20: ars_unification:press/modern_industrialization/materials/quartz/compressor/quartz, celestech:polvos/quartz_dust_blasting (+18)
+item	celestech:quasar_crown	Quasar Crown			2: celestech:fabricador/corona_cuasar, lead_leylines:ark_singularity_engine
+item	celestech:rapid_repair_chip_1	Rapid Repair Chip I			2: celestech:fabricador/chip_reparacion_1, celestech:fabricador/chip_reparacion_2
+item	celestech:rapid_repair_chip_2	Rapid Repair Chip II			2: celestech:fabricador/chip_reparacion_2, celestech:fabricador/chip_reparacion_3
+item	celestech:rapid_repair_chip_3	Rapid Repair Chip III			1: celestech:fabricador/chip_reparacion_3
+item	celestech:reach_chip_1	Reach Chip			1: celestech:fabricador/chip_alcance_1
+item	celestech:recycling_chip_1	Recycling Chip I			2: celestech:fabricador/chip_reciclaje_1, celestech:fabricador/chip_reciclaje_2
+item	celestech:recycling_chip_2	Recycling Chip II			2: celestech:fabricador/chip_reciclaje_2, celestech:fabricador/chip_reciclaje_3
+item	celestech:recycling_chip_3	Recycling Chip III			1: celestech:fabricador/chip_reciclaje_3
+item	celestech:resonant_pulverizer	Resonant Pulverizer		recipe crafting_shaped×1 [celestech:mesa/triturador]; mined celestech:resonant_pulverizer
+item	celestech:rocket_part	Rocket Part
+item	celestech:rocket_shipyard	Rocket Shipyard		mined celestech:rocket_shipyard
+item	celestech:security_chip	Security Chip		recipe crafting_shaped×1 [celestech:mesa/chip_seguridad]	1: celestech:mesa/banco_chips
+item	celestech:security_console	Security Console		recipe crafting_shaped×1 [celestech:mesa/consola_seguridad]; mined celestech:security_console
+item	celestech:security_core	Security Core		recipe crafting_shaped×1 [celestech:mesa/nucleo_seguridad]	1: celestech:mesa/consola_seguridad
+item	celestech:silicon	Silicon			25: ae_universal_press:siliconprint, appflux:insulating_resin (+23)
+item	celestech:singularity_cell	Singularity Cell			1: celestech:fabricador/celda_singularidad
+item	celestech:slow_burn_chip_1	Slow Burn Chip I			2: celestech:fabricador/chip_combustion_1, celestech:fabricador/chip_combustion_2
+item	celestech:slow_burn_chip_2	Slow Burn Chip II			2: celestech:fabricador/chip_combustion_2, celestech:fabricador/chip_combustion_3
+item	celestech:slow_burn_chip_3	Slow Burn Chip III			1: celestech:fabricador/chip_combustion_3
+item	celestech:solar_alloy	Solar Alloy		recipe celestech:fundicion×1 [celestech:fundicion/aleacion_solar]	43: celestech:compresor/placa_aleacion_solar, celestech:fabricador/celda_contencion_2 (+41)
+item	celestech:solar_alloy_cable	Solar Alloy Cable		recipe crafting_shaped×1 [celestech:mesa/cable_aleacion_solar]; mined celestech:solar_alloy_cable	1: celestech:mesa/cable_superconductor
+item	celestech:solar_alloy_gas_pipe	Solar Alloy Gas Pipe		recipe crafting_shaped×1 [celestech:mesa/tuberia_gas_aleacion_solar]; mined celestech:solar_alloy_gas_pipe
+item	celestech:solar_alloy_item_tube	Solar Alloy Item Tube		recipe crafting_shaped×1 [celestech:mesa/tubo_items_aleacion_solar]; mined celestech:solar_alloy_item_tube	1: celestech:mesa/tubo_items_iridio
+item	celestech:solar_alloy_pipe	Solar Alloy Pipe		recipe crafting_shaped×1 [celestech:mesa/tuberia_aleacion_solar]; mined celestech:solar_alloy_pipe	4: celestech:fabricador/tuberia_aleacion_solar, celestech:fabricador/tuberia_iridio (+2)
+item	celestech:solar_alloy_plate	Solar Alloy Plate			4: celestech:compresor/placa_aleacion_solar, celestech:mesa/fluid_tank_2 (+2)
+item	celestech:solar_panel	Solar Panel		mined celestech:solar_panel
+item	celestech:solar_tracker_chip	Solar Tracker Chip			1: celestech:fabricador/chip_seguidor_1
+item	celestech:speed_chip_1	Speed Chip I			2: celestech:fabricador/chip_velocidad_1, celestech:fabricador/chip_velocidad_2
+item	celestech:speed_chip_2	Speed Chip II			2: celestech:fabricador/chip_velocidad_2, celestech:fabricador/chip_velocidad_3
+item	celestech:speed_chip_3	Speed Chip III			1: celestech:fabricador/chip_velocidad_3
+item	celestech:spodumene	Spodumene		mined celestech:deepslate_spodumene_ore, celestech:spodumene_ore	8: celestech:fundicion/lingote_litio, celestech:triturador/polvo_litio (+6)
+item	celestech:spodumene_ore	Spodumene Ore		mined celestech:spodumene_ore	4: alchemistry:dissolver/ores/lithium, celestech:triturador/polvo_litio_de_mena (+2)
+item	celestech:stability_chip_1	Stability Chip I			2: celestech:fabricador/chip_estabilidad_1, celestech:fabricador/chip_estabilidad_2
+item	celestech:stability_chip_2	Stability Chip II			2: celestech:fabricador/chip_estabilidad_2, celestech:fabricador/chip_estabilidad_3
+item	celestech:stability_chip_3	Stability Chip III			1: celestech:fabricador/chip_estabilidad_3
+item	celestech:star_radar	Star Radar		mined celestech:star_radar
+item	celestech:star_tablet	Star Tablet			2: celestech:fabricador/tableta_estelar, celestech:fabricador/tableta_mision
+item	celestech:stardust	Stardust		mined celestech:starlight_crystal	13: celestech:condensador/nucleo_enana_amarilla, celestech:condensador/nucleo_enana_marron (+11)
+item	celestech:starlight_crystal	Starlight Crystal		mined celestech:starlight_crystal	30: celestech:mesa_implantes/implante_aislante_termico_2, celestech:mesa_implantes/implante_aletas_hidraulicas_2 (+28)
+item	celestech:steel_cable	Steel Cable		recipe crafting_shaped×1 [celestech:mesa/cable_acero]; mined celestech:steel_cable	1: celestech:mesa/cable_aleacion_solar
+item	celestech:steel_gas_pipe	Steel Gas Pipe		recipe crafting_shaped×1 [celestech:mesa/tuberia_gas_acero]; mined celestech:steel_gas_pipe
+item	celestech:steel_ingot	Steel Ingot		recipe celestech:fundicion×1 [celestech:fundicion/lingote_acero]	544: advanced_ae:eaelargeappupgrade, advanced_ae:smallappupgrade (+542)
+item	celestech:steel_item_tube	Steel Item Tube		recipe crafting_shaped×1 [celestech:mesa/tubo_items_acero]; mined celestech:steel_item_tube	1: celestech:mesa/tubo_items_aleacion_solar
+item	celestech:steel_pipe	Steel Pipe		recipe crafting_shaped×1 [celestech:mesa/tuberia_acero]; mined celestech:steel_pipe	4: celestech:fabricador/tuberia_acero, celestech:fabricador/tuberia_aislada (+2)
+item	celestech:steel_plate	Steel Plate			500: alloyed:crafting/steel_catwalk, alloyed:crafting/steel_mesh_fence (+498)
+item	celestech:stellar_alien_spawn_egg	Stellar Alien Spawn Egg
+item	celestech:stellar_cannon	Stellar Cannon		mined celestech:stellar_cannon
+item	celestech:stellar_conduit	Stellar Conduit		recipe crafting_shaped×1 [celestech:mesa/conducto_estelar]; mined celestech:stellar_conduit
+item	celestech:stellar_diamond	Stellar Diamond		recipe celestech:fundicion×1 [celestech:fundicion/diamante_estelar]	65: celestech:fabricador/chip_analisis_2, celestech:fabricador/chip_rendimiento_1 (+63)
+item	celestech:stellar_fabricator	Stellar Fabricator		mined celestech:stellar_fabricator
+item	celestech:stellar_hydrogen	Stellar Hydrogen
+item	celestech:stellar_lithium	Stellar Lithium			1: celestech:fundicion/lingote_litio_estelar
+item	celestech:stellar_matter	Stellar Matter			12: celestech:condensador/nucleo_enana_amarilla, celestech:condensador/nucleo_enana_blanca (+10)
+item	celestech:stellar_ramp	Stellar Ramp		recipe crafting_shaped×1 [celestech:mesa/rampa]; mined celestech:stellar_ramp
+item	celestech:stellar_slag	Stellar Slag			1: celestech:triturador/escoria
+item	celestech:structure_assembler	Structure Assembler		recipe crafting_shaped×1 [celestech:mesa/ensamblador_fabricador]	1: celestech:fabricador/ensamblador_estructuras
+item	celestech:structure_loader	Structure Loader		recipe crafting_shaped×1 [celestech:mesa/nucleo_cargador_estructuras]; mined celestech:structure_loader
+item	celestech:superconductor	Superconductor		recipe celestech:fundicion×1 [celestech:fundicion/superconductor]	76: celestech:fabricador/celda_contencion_5, celestech:fabricador/chip_bodega_3 (+74)
+item	celestech:superconductor_cable	Superconductor Cable		recipe crafting_shaped×1 [celestech:mesa/cable_superconductor]; mined celestech:superconductor_cable
+item	celestech:supernova_chamber	Supernova Chamber		mined celestech:supernova_chamber
+item	celestech:surgery_chair	Surgery Chair		mined celestech:surgery_chair
+item	celestech:surveillance_beacon	Surveillance Beacon			1: celestech:fabricador/antena_baliza
+item	celestech:surveillance_radar	Surveillance Radar			1: celestech:fabricador/antena_radar
+item	celestech:targeted_prospecting_chip	Targeted Prospecting Chip			1: celestech:fabricador/chip_prospeccion_1
+item	celestech:technetium_rod	Technetium Rod		recipe celestech:fundicion×1 [celestech:fundicion/barra_tecnecio]	45: celestech:fabricador/chip_cadencia_2, celestech:fabricador/chip_capacidad_3 (+43)
+item	celestech:telemetry_cartridge	Telemetry Cartridge		recipe crafting_shaped×1 [celestech:mesa/cartucho_telemetria]
+item	celestech:telemetry_chip_1	Telemetry Chip			1: celestech:fabricador/chip_telemetria_1
+item	celestech:thermoelectric_generator	Thermoelectric Generator		recipe crafting_shaped×1 [celestech:mesa/generador_termoelectrico]; mined celestech:thermoelectric_generator
+item	celestech:throughput_chip_1	Throughput Chip I			2: celestech:fabricador/chip_caudal_1, celestech:fabricador/chip_caudal_2
+item	celestech:throughput_chip_2	Throughput Chip II			2: celestech:fabricador/chip_caudal_2, celestech:fabricador/chip_caudal_3
+item	celestech:throughput_chip_3	Throughput Chip III			1: celestech:fabricador/chip_caudal_3
+item	celestech:titanium_ingot	Titanium Ingot			207: advanced_ae:eaelargeappupgrade, advanced_ae:smallappupgrade (+205)
+item	celestech:titanium_plate	Titanium Plate			105: alchemistry:dissolver/plates/titanium, ars_unification:crush/modern_industrialization/materials/titanium/macerator/plate (+103)
+item	celestech:tracking_antenna	Tracking Antenna		recipe crafting_shaped×1 [celestech:mesa/antena_rastreo]; mined celestech:tracking_antenna
+item	celestech:unfired_ceramic_crucible	Unfired Ceramic Crucible		recipe crafting_shaped×1 [celestech:mesa/crisol_ceramico_crudo]	1: celestech:mesa/crisol_ceramico
+item	celestech:water_pump	Water Pump		mined celestech:water_pump	1: celestech:fabricador/bomba_agua
+item	celestech:weather_shield_chip	Weather Shield Chip			1: celestech:fabricador/chip_blindaje_1
+item	celestech:wrench	Wrench		recipe crafting_shaped×1 [celestech:mesa/llave_inglesa]
+item	celestech:yield_chip_1	Yield Chip I			2: celestech:fabricador/chip_rendimiento_1, celestech:fabricador/chip_rendimiento_2
+item	celestech:yield_chip_2	Yield Chip II			2: celestech:fabricador/chip_rendimiento_2, celestech:fabricador/chip_rendimiento_3
+item	celestech:yield_chip_3	Yield Chip III			1: celestech:fabricador/chip_rendimiento_3

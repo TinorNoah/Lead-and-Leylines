@@ -1,0 +1,29 @@
+kind	id	name	stats	obtain	used_in
+block	xnet:advanced_connector	Advanced Connector	hardness 1
+block	xnet:connector	Connector	hardness 1
+block	xnet:netcable	Network Cable	hardness 1
+item	xnet:advanced_connector_blue	Advanced Blue Connector		recipe crafting_shaped×1, crafting_shapeless×1 [xnet:advanced_connector_blue (+1)]; mined xnet:advanced_connector
+item	xnet:advanced_connector_green	Advanced Green Connector		recipe crafting_shaped×1, crafting_shapeless×1 [xnet:advanced_connector_green (+1)]; mined xnet:advanced_connector
+item	xnet:advanced_connector_red	Advanced Red Connector		recipe crafting_shaped×1, crafting_shapeless×1 [xnet:advanced_connector_red (+1)]; mined xnet:advanced_connector
+item	xnet:advanced_connector_routing	Advanced Routing Connector (NOT)		recipe crafting_shaped×1 [xnet:advanced_connector_routing]; mined xnet:advanced_connector
+item	xnet:advanced_connector_yellow	Advanced Yellow Connector		recipe crafting_shaped×1, crafting_shapeless×1 [xnet:advanced_connector_yellow (+1)]; mined xnet:advanced_connector
+item	xnet:antenna	Antenna		recipe crafting_shaped×1 [xnet:antenna]; mined xnet:antenna
+item	xnet:antenna_base	Antenna Base		recipe crafting_shaped×1 [xnet:antenna_base]; mined xnet:antenna_base
+item	xnet:antenna_dish	Antenna Dish		recipe crafting_shaped×1 [xnet:antenna_dish]; mined xnet:antenna_dish
+item	xnet:connector_blue	Blue Connector		recipe crafting_shaped×1, crafting_shapeless×1 [xnet:connector_blue (+1)]; mined xnet:connector	1: xnet:advanced_connector_blue
+item	xnet:connector_green	Green Connector		recipe crafting_shaped×1, crafting_shapeless×1 [xnet:connector_green (+1)]; mined xnet:connector	1: xnet:advanced_connector_green
+item	xnet:connector_red	Red Connector		recipe crafting_shaped×1, crafting_shapeless×1 [xnet:connector_red (+1)]; mined xnet:connector	1: xnet:advanced_connector_red
+item	xnet:connector_routing	Routing Connector		recipe crafting_shaped×1 [xnet:connector_routing]; mined xnet:connector	1: xnet:advanced_connector_routing
+item	xnet:connector_upgrade	Connector Upgrade Kit		recipe crafting_shaped×1 [xnet:connector_upgrade]
+item	xnet:connector_yellow	Yellow Connector		recipe crafting_shaped×1, crafting_shapeless×1 [xnet:connector_yellow (+1)]; mined xnet:connector	1: xnet:advanced_connector_yellow
+item	xnet:controller	Controller		recipe crafting_shaped×1 [xnet:controller]; mined xnet:controller
+item	xnet:facade	Facade		recipe crafting_shaped×1 [xnet:facade]
+item	xnet:netcable_blue	Blue Network Cable		recipe crafting_shaped×1, crafting_shapeless×1 [xnet:netcable_blue (+1)]; mined xnet:netcable
+item	xnet:netcable_green	Green Network Cable		recipe crafting_shaped×1, crafting_shapeless×1 [xnet:netcable_green (+1)]; mined xnet:netcable
+item	xnet:netcable_red	Red Network Cable		recipe crafting_shaped×1, crafting_shapeless×1 [xnet:netcable_red (+1)]; mined xnet:netcable
+item	xnet:netcable_routing	Routing Network Cable		recipe crafting_shaped×1 [xnet:netcable_routing]; mined xnet:netcable
+item	xnet:netcable_yellow	Yellow Network Cable		recipe crafting_shaped×1, crafting_shapeless×1 [xnet:netcable_yellow (+1)]; mined xnet:netcable
+item	xnet:redstone_proxy	Redstone Proxy		recipe crafting_shaped×1 [xnet:redstone_proxy]; mined xnet:redstone_proxy	1: xnet:redstoneproxy_update
+item	xnet:redstone_proxy_upd	Redstone Proxy (update)		recipe crafting_shapeless×1 [xnet:redstoneproxy_update]; mined xnet:redstone_proxy_upd
+item	xnet:router	Router		recipe crafting_shaped×1 [xnet:router]; mined xnet:router
+item	xnet:wireless_router	Wireless Router		recipe crafting_shaped×1 [xnet:wireless_router]; mined xnet:wireless_router

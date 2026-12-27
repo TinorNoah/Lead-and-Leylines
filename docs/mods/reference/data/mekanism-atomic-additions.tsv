@@ -1,0 +1,11 @@
+kind	id	name	stats	obtain	used_in
+chemical	atomicadditions:copper	Copper		registry mekanism:chemical
+chemical	atomicadditions:germanium	Germanium		registry mekanism:chemical
+chemical	atomicadditions:niobium	Niobium		registry mekanism:chemical
+chemical	atomicadditions:palladium	Palladium		registry mekanism:chemical
+chemical	atomicadditions:rhenium	Rhenium		registry mekanism:chemical
+chemical	atomicadditions:tantalum	Tantalum		registry mekanism:chemical
+item	atomicadditions:activated_crystal	Activated Crystal		recipe atomicadditions:activated_crystal×36 [atomicadditions:activated_crystal_rhenium (+35)]	71: atomicadditions:activated_crystal_hcl, atomicadditions:generated/activated_crystal/alltheores/aluminum_crystal/hydrogen_chloride (+69)
+item	atomicadditions:advancement_icon	Advancement Icon
+item	atomicadditions:casing	AMR Casing		recipe crafting_shaped×1 [atomicadditions:casing]	1: atomicadditions:manual
+item	atomicadditions:casing_port	AMR Port		recipe crafting_shaped×1 [atomicadditions:casing_port]

@@ -1,0 +1,317 @@
+kind	id	name	stats	obtain	used_in
+block	resonant_arcana:planet_befall_meteor	block.resonant_arcana.planet_befall_meteor	hardness -1
+dimension	resonant_arcana:void_exile		FlatLevelSource (4f0eb954)     preset     = none     features   = none	1 biomes
+effect	resonant_arcana:arcane_edge	Arcane Edge
+effect	resonant_arcana:battle_tempo	Battle Tempo
+effect	resonant_arcana:cadence	Cadence
+effect	resonant_arcana:covenant_grace	Covenant Grace
+effect	resonant_arcana:deafened	Deafened
+effect	resonant_arcana:dragon_wings	Dragon Wings
+effect	resonant_arcana:encore_rest	Encore Recovery
+effect	resonant_arcana:fortune_talisman	Fortune Talisman
+effect	resonant_arcana:glacial_guard	Glacial Guard
+effect	resonant_arcana:hammer_song	Hammer and String
+effect	resonant_arcana:hunt_mark	Marked Quarry
+effect	resonant_arcana:hunting_song	Horn of the Hunt
+effect	resonant_arcana:petrified	Petrified
+effect	resonant_arcana:phantom_formation	Phantom Formation
+effect	resonant_arcana:primal_instinct	Primal Instinct
+effect	resonant_arcana:royal_encore	Royal Encore
+effect	resonant_arcana:seraph_flight	Seraph Wings
+effect	resonant_arcana:seraph_grace	Seraphic Grace
+effect	resonant_arcana:stellar_attunement	Stellar Attunement
+effect	resonant_arcana:thunderbrand	Thunderbrand
+effect	resonant_arcana:void_empowerment	Void Empowerment
+effect	resonant_arcana:warcry	Warcry
+entity	resonant_arcana:kraken_grasp_visual	entity.resonant_arcana.kraken_grasp_visual	misc, health 20, damage 5, armor 6
+entity	resonant_arcana:kraken_spell_visual	entity.resonant_arcana.kraken_spell_visual	misc, health 20, damage 5, armor 6
+entity	resonant_arcana:tactical_construct	entity.resonant_arcana.tactical_construct	misc, health 20
+entity-other	resonant_arcana:dragon_flame_spell_visual	entity.resonant_arcana.dragon_flame_spell_visual	misc
+entity-other	resonant_arcana:god_avatar	entity.resonant_arcana.god_avatar	misc
+entity-other	resonant_arcana:helvar_sword_spell_visual	entity.resonant_arcana.helvar_sword_spell_visual	misc
+entity-other	resonant_arcana:holy_sword	entity.resonant_arcana.holy_sword	misc
+entity-other	resonant_arcana:ice_spell_visual	entity.resonant_arcana.ice_spell_visual	misc
+entity-other	resonant_arcana:rift_spell_visual	entity.resonant_arcana.rift_spell_visual	misc
+entity-other	resonant_arcana:sand_spell_visual	entity.resonant_arcana.sand_spell_visual	misc
+entity-other	resonant_arcana:spell_centrepiece	entity.resonant_arcana.spell_centrepiece	misc
+entity-other	resonant_arcana:spell_item	entity.resonant_arcana.spell_item	misc
+item	resonant_arcana:book_of_blood	Grimoire of Blood		recipe crafting_shaped×1 [resonant_arcana:book_of_blood]
+item	resonant_arcana:book_of_dead	Book of the Dead		recipe crafting_shaped×1 [resonant_arcana:book_of_dead]
+item	resonant_arcana:book_of_forrest_spirit	Grimoire of the Forest Spirit		recipe crafting_shaped×1 [resonant_arcana:book_of_forrest_spirit]
+item	resonant_arcana:book_of_star	Grimoire of Stars		recipe crafting_shaped×1 [resonant_arcana:book_of_star]
+item	resonant_arcana:deathchill_spell_book	Deathchill Grimoire		recipe crafting_shaped×1 [resonant_arcana:deathchill_spell_book]
+item	resonant_arcana:debug_wand	Debug Wand
+item	resonant_arcana:dragon_upgrade_orb	Dragon Upgrade Orb		recipe crafting_shaped×1 [resonant_arcana:dragon_upgrade_orb]
+item	resonant_arcana:golden_book	Golden Grimoire		recipe crafting_shaped×1 [resonant_arcana:golden_book]
+item	resonant_arcana:gravity_upgrade_orb	Gravity Upgrade Orb		recipe crafting_shaped×1 [resonant_arcana:gravity_upgrade_orb]
+item	resonant_arcana:helvar_upgrade_orb	Helvar Upgrade Orb		recipe crafting_shaped×1 [resonant_arcana:helvar_upgrade_orb]
+item	resonant_arcana:kraken_upgrade_orb	Kraken Upgrade Orb		recipe crafting_shaped×1 [resonant_arcana:kraken_upgrade_orb]
+item	resonant_arcana:music_upgrade_orb	Music Upgrade Orb		recipe crafting_shaped×1 [resonant_arcana:music_upgrade_orb]
+item	resonant_arcana:mythic_book	Mythic Grimoire		recipe crafting_shaped×1 [resonant_arcana:mythic_book]
+item	resonant_arcana:phoenix_spell_book	Codex of the Phoenix		recipe crafting_shaped×1 [resonant_arcana:phoenix_spell_book]
+item	resonant_arcana:runic_echoes_spell_book	Grimoire of Runic Echoes		recipe crafting_shaped×1 [resonant_arcana:runic_echoes_spell_book]
+item	resonant_arcana:sandworm_upgrade_orb	Sandworm Upgrade Orb		recipe crafting_shaped×1 [resonant_arcana:sandworm_upgrade_orb]
+item	resonant_arcana:shadow_upgrade_orb	Shadow Upgrade Orb		recipe crafting_shaped×1 [resonant_arcana:shadow_upgrade_orb]
+item	resonant_arcana:soul_upgrade_orb	Soul Upgrade Orb		recipe crafting_shaped×1 [resonant_arcana:soul_upgrade_orb]
+item	resonant_arcana:stellar_upgrade_orb	Stellar Upgrade Orb		recipe crafting_shaped×1 [resonant_arcana:stellar_upgrade_orb]
+item	resonant_arcana:venom_upgrade_orb	Venom Upgrade Orb		recipe crafting_shaped×1 [resonant_arcana:venom_upgrade_orb]
+item	resonant_arcana:yeti_upgrade_orb	Yeti Upgrade Orb		recipe crafting_shaped×1 [resonant_arcana:yeti_upgrade_orb]
+spell	resonant_arcana:absolute_glaciation	Absolute Glaciation		registry irons_spellbooks:spells
+spell	resonant_arcana:absolute_zero	Absolute Zero		registry irons_spellbooks:spells
+spell	resonant_arcana:absolution	Absolution		registry irons_spellbooks:spells
+spell	resonant_arcana:amethyst_nova	Amethyst Nova		registry irons_spellbooks:spells
+spell	resonant_arcana:angel_scream	Angel Scream		registry irons_spellbooks:spells
+spell	resonant_arcana:arc_ricochet	Arc Ricochet		registry irons_spellbooks:spells
+spell	resonant_arcana:arcane_creation	Arcane Creation		registry irons_spellbooks:spells
+spell	resonant_arcana:arcane_devastator	Arcane Devastator		registry irons_spellbooks:spells
+spell	resonant_arcana:arcane_edge	Arcane Edge		registry irons_spellbooks:spells
+spell	resonant_arcana:arcane_hand	Arcane Hand		registry irons_spellbooks:spells
+spell	resonant_arcana:arcane_repulse	Arcane Repulse		registry irons_spellbooks:spells
+spell	resonant_arcana:arcane_step	Arcane Step		registry irons_spellbooks:spells
+spell	resonant_arcana:arcane_strike	Arcane Strike		registry irons_spellbooks:spells
+spell	resonant_arcana:arcane_volley	Arcane Volley		registry irons_spellbooks:spells
+spell	resonant_arcana:ashen_rebirth	Ashen Rebirth		registry irons_spellbooks:spells
+spell	resonant_arcana:astral_apocalypse	Astral Apocalypse		registry irons_spellbooks:spells
+spell	resonant_arcana:astral_comet	Astral Comet		registry irons_spellbooks:spells
+spell	resonant_arcana:battle_tempo	Battle Tempo		registry irons_spellbooks:spells
+spell	resonant_arcana:blessing_of_vigor	Blessing of Vigor		registry irons_spellbooks:spells
+spell	resonant_arcana:blood_block	Crimson Ward		registry irons_spellbooks:spells
+spell	resonant_arcana:blood_explode	Crimson Rupture		registry irons_spellbooks:spells
+spell	resonant_arcana:blood_lance	Blood Lance		registry irons_spellbooks:spells
+spell	resonant_arcana:blood_needles	Blood Needles		registry irons_spellbooks:spells
+spell	resonant_arcana:blood_price	Blood Price		registry irons_spellbooks:spells
+spell	resonant_arcana:blood_reap	Blood Reap		registry irons_spellbooks:spells
+spell	resonant_arcana:blood_rend	Blood Rend		registry irons_spellbooks:spells
+spell	resonant_arcana:blood_spark	Crimson Strike		registry irons_spellbooks:spells
+spell	resonant_arcana:blood_stun	Hemorrhagic Shock		registry irons_spellbooks:spells
+spell	resonant_arcana:blood_wave	Blood Wave		registry irons_spellbooks:spells
+spell	resonant_arcana:bramble_ring	Bramble Ring		registry irons_spellbooks:spells
+spell	resonant_arcana:bulwark_chant	Bulwark Chant		registry irons_spellbooks:spells
+spell	resonant_arcana:capture	Arcane Bind		registry irons_spellbooks:spells
+spell	resonant_arcana:celestial_shower	Celestial Shower		registry irons_spellbooks:spells
+spell	resonant_arcana:chain_lightning	Chain Lightning		registry irons_spellbooks:spells
+spell	resonant_arcana:choir_of_the_lost	Choir of the Lost		registry irons_spellbooks:spells
+spell	resonant_arcana:cinder_cleave	Cinder Cleave		registry irons_spellbooks:spells
+spell	resonant_arcana:cinder_fuse	Cinder Fuse		registry irons_spellbooks:spells
+spell	resonant_arcana:cinder_step	Cinder Step		registry irons_spellbooks:spells
+spell	resonant_arcana:confuse	Mind Haze		registry irons_spellbooks:spells
+spell	resonant_arcana:consecration	Consecration		registry irons_spellbooks:spells
+spell	resonant_arcana:corrosive_rain	Corrosive Rain		registry irons_spellbooks:spells
+spell	resonant_arcana:crimson_apotheosis	Crimson Apotheosis		registry irons_spellbooks:spells
+spell	resonant_arcana:crimson_eclipse	Crimson Eclipse		registry irons_spellbooks:spells
+spell	resonant_arcana:crimson_harvest	Crimson Harvest		registry irons_spellbooks:spells
+spell	resonant_arcana:crimson_reversal	Crimson Reversal		registry irons_spellbooks:spells
+spell	resonant_arcana:crimson_tether	Crimson Tether		registry irons_spellbooks:spells
+spell	resonant_arcana:cryo_lance	Cryo Lance		registry irons_spellbooks:spells
+spell	resonant_arcana:crystal_barrage	Crystal Barrage		registry irons_spellbooks:spells
+spell	resonant_arcana:dark_wave	Umbral Wave		registry irons_spellbooks:spells
+spell	resonant_arcana:dawn_ward	Dawn Ward		registry irons_spellbooks:spells
+spell	resonant_arcana:doom	DOOM		registry irons_spellbooks:spells
+spell	resonant_arcana:doom_beam	Doom Beam		registry irons_spellbooks:spells
+spell	resonant_arcana:dragon_breath	Dragon Breath		registry irons_spellbooks:spells
+spell	resonant_arcana:dragon_primordial_inferno	Dragon’s Primordial Inferno		registry irons_spellbooks:spells
+spell	resonant_arcana:dragons_guard	Dragon’s Volley		registry irons_spellbooks:spells
+spell	resonant_arcana:dragons_pyre	Dragon’s Cataclysm		registry irons_spellbooks:spells
+spell	resonant_arcana:dread_effigy	Dread Effigy		registry irons_spellbooks:spells
+spell	resonant_arcana:dusk_cleave	Dusk Cleave		registry irons_spellbooks:spells
+spell	resonant_arcana:echo_bolt	Echo Bolt		registry irons_spellbooks:spells
+spell	resonant_arcana:echo_decoy	Echo Decoy		registry irons_spellbooks:spells
+spell	resonant_arcana:echo_ward	Echo Ward		registry irons_spellbooks:spells
+spell	resonant_arcana:ember_veil	Ember Veil		registry irons_spellbooks:spells
+spell	resonant_arcana:eternal_winter	Eternal Winter		registry irons_spellbooks:spells
+spell	resonant_arcana:event_horizon	Event Horizon		registry irons_spellbooks:spells
+spell	resonant_arcana:eventide_horizon	Eventide Horizon		registry irons_spellbooks:spells
+spell	resonant_arcana:evokers_edict	Evoker's Edict		registry irons_spellbooks:spells
+spell	resonant_arcana:explosion	Explosion		registry irons_spellbooks:spells
+spell	resonant_arcana:final_judgement	Final Judgement		registry irons_spellbooks:spells
+spell	resonant_arcana:fire_comet	Fire Comet		registry irons_spellbooks:spells
+spell	resonant_arcana:fire_twister	Cinder Vortex		registry irons_spellbooks:spells
+spell	resonant_arcana:fireball	Fireball		registry irons_spellbooks:spells
+spell	resonant_arcana:flame_shock_wave	Cinder Surge		registry irons_spellbooks:spells
+spell	resonant_arcana:flame_thrower	Flamethrower		registry irons_spellbooks:spells
+spell	resonant_arcana:flame_wave	Flame Wave		registry irons_spellbooks:spells
+spell	resonant_arcana:folded_passage	Folded Passage		registry irons_spellbooks:spells
+spell	resonant_arcana:force_pull	Force Pull		registry irons_spellbooks:spells
+spell	resonant_arcana:force_push	Force Push		registry irons_spellbooks:spells
+spell	resonant_arcana:frost_needle	Frost Needle		registry irons_spellbooks:spells
+spell	resonant_arcana:frozen_aegis	Frozen Aegis		registry irons_spellbooks:spells
+spell	resonant_arcana:funeral_bell	Funeral Bell		registry irons_spellbooks:spells
+spell	resonant_arcana:glacial_counter	Glacial Counter		registry irons_spellbooks:spells
+spell	resonant_arcana:glacial_prison	Glacial Prison		registry irons_spellbooks:spells
+spell	resonant_arcana:glacial_rupture	Glacial Rupture		registry irons_spellbooks:spells
+spell	resonant_arcana:glacier_step	Glacier Step		registry irons_spellbooks:spells
+spell	resonant_arcana:gorgon_gaze	Gorgon Gaze		registry irons_spellbooks:spells
+spell	resonant_arcana:gravity_bolt	Rift Bolt		registry irons_spellbooks:spells
+spell	resonant_arcana:gravity_choke	Suspension		registry irons_spellbooks:spells
+spell	resonant_arcana:gravity_stamp	Gravity Stamp		registry irons_spellbooks:spells
+spell	resonant_arcana:gravity_well	Rift Well		registry irons_spellbooks:spells
+spell	resonant_arcana:hailstorm	Hailstorm		registry irons_spellbooks:spells
+spell	resonant_arcana:heavens_covenant	Heaven’s Covenant		registry irons_spellbooks:spells
+spell	resonant_arcana:heavens_thunder	Heaven’s Thunder		registry irons_spellbooks:spells
+spell	resonant_arcana:helvar_final_edict	Helvar’s Final Edict		registry irons_spellbooks:spells
+spell	resonant_arcana:helvars_fracture	Helvar’s Fracture		registry irons_spellbooks:spells
+spell	resonant_arcana:helvars_rift	Helvar’s Rift		registry irons_spellbooks:spells
+spell	resonant_arcana:helvars_swordfall	Helvar’s Swordfall		registry irons_spellbooks:spells
+spell	resonant_arcana:i_am_atomic	I Am Atomic		registry irons_spellbooks:spells
+spell	resonant_arcana:ice_serpent	Ice Serpent		registry irons_spellbooks:spells
+spell	resonant_arcana:ice_spike_eruption	Ice Spike Eruption		registry irons_spellbooks:spells
+spell	resonant_arcana:ignite	Ignite		registry irons_spellbooks:spells
+spell	resonant_arcana:judgement_ray	Judgement Ray		registry irons_spellbooks:spells
+spell	resonant_arcana:kraken_world_drown	Kraken’s World Drown		registry irons_spellbooks:spells
+spell	resonant_arcana:krakens_grasp	Kraken’s Grasp		registry irons_spellbooks:spells
+spell	resonant_arcana:krakens_undertow	Kraken’s Undertow		registry irons_spellbooks:spells
+spell	resonant_arcana:krakens_wrath	Kraken’s Wrath		registry irons_spellbooks:spells
+spell	resonant_arcana:last_stand	Last Stand		registry irons_spellbooks:spells
+spell	resonant_arcana:launch	Launch		registry irons_spellbooks:spells
+spell	resonant_arcana:leap	Leap		registry irons_spellbooks:spells
+spell	resonant_arcana:lightning	Lightning		registry irons_spellbooks:spells
+spell	resonant_arcana:luminous_dart	Luminous Dart		registry irons_spellbooks:spells
+spell	resonant_arcana:martyrs_aegis	Martyr’s Aegis		registry irons_spellbooks:spells
+spell	resonant_arcana:memory_fracture	Memory Fracture		registry irons_spellbooks:spells
+spell	resonant_arcana:mending_light	Mending Light		registry irons_spellbooks:spells
+spell	resonant_arcana:miasma_field	Miasma Field		registry irons_spellbooks:spells
+spell	resonant_arcana:mirror_ice	Mirror Ice		registry irons_spellbooks:spells
+spell	resonant_arcana:music_bastion	Cathedral of Silence		registry irons_spellbooks:spells
+spell	resonant_arcana:music_bell	The Thirteenth Bell		registry irons_spellbooks:spells
+spell	resonant_arcana:music_bolero	Boléro of Blades		registry irons_spellbooks:spells
+spell	resonant_arcana:music_canon	Canon of Arrows		registry irons_spellbooks:spells
+spell	resonant_arcana:music_counterpoint	Twin Counterpoint		registry irons_spellbooks:spells
+spell	resonant_arcana:music_dies_irae	Dies Irae		registry irons_spellbooks:spells
+spell	resonant_arcana:music_encore	Royal Encore		registry irons_spellbooks:spells
+spell	resonant_arcana:music_faultline	Timpani Faultline		registry irons_spellbooks:spells
+spell	resonant_arcana:music_fervor	Fervor in D Minor		registry irons_spellbooks:spells
+spell	resonant_arcana:music_glissando	Glissando		registry irons_spellbooks:spells
+spell	resonant_arcana:music_highland_call	Highland Call		registry irons_spellbooks:spells
+spell	resonant_arcana:music_hunt	Horn of the Hunt		registry irons_spellbooks:spells
+spell	resonant_arcana:music_lullaby	Lullaby of the Vale		registry irons_spellbooks:spells
+spell	resonant_arcana:music_ode	Ode to Eternity		registry irons_spellbooks:spells
+spell	resonant_arcana:music_parry	Silver Parry		registry irons_spellbooks:spells
+spell	resonant_arcana:music_quickstep	Piper’s Quickstep		registry irons_spellbooks:spells
+spell	resonant_arcana:music_requiem	The Hollow Requiem		registry irons_spellbooks:spells
+spell	resonant_arcana:music_sanctum	Sanctum of Glass		registry irons_spellbooks:spells
+spell	resonant_arcana:music_staccato	Staccato		registry irons_spellbooks:spells
+spell	resonant_arcana:music_symphony	Symphony of the Last Dawn		registry irons_spellbooks:spells
+spell	resonant_arcana:music_tempest	Tempest Concerto		registry irons_spellbooks:spells
+spell	resonant_arcana:music_vigil	Cellist’s Vigil		registry irons_spellbooks:spells
+spell	resonant_arcana:music_wellspring	Wellspring Aria		registry irons_spellbooks:spells
+spell	resonant_arcana:music_work_song	Hammer and String		registry irons_spellbooks:spells
+spell	resonant_arcana:musou_shinsetsu	Secret Art: Musou Shinsetsu		registry irons_spellbooks:spells
+spell	resonant_arcana:mycelial_relay	Mycelial Relay		registry irons_spellbooks:spells
+spell	resonant_arcana:night_bloom	Night Bloom		registry irons_spellbooks:spells
+spell	resonant_arcana:nightfall	Nightfall		registry irons_spellbooks:spells
+spell	resonant_arcana:oathbreaker_chains	Oathbreaker Chains		registry irons_spellbooks:spells
+spell	resonant_arcana:orbit_exchange	Orbit Exchange		registry irons_spellbooks:spells
+spell	resonant_arcana:orbital_blades	Orbital Blades		registry irons_spellbooks:spells
+spell	resonant_arcana:orbital_ray	Orbital Ray		registry irons_spellbooks:spells
+spell	resonant_arcana:phantom_formation	Phantom Formation		registry irons_spellbooks:spells
+spell	resonant_arcana:phoenix_rush	Phoenix Rush		registry irons_spellbooks:spells
+spell	resonant_arcana:pilgrim_step	Pilgrim Step		registry irons_spellbooks:spells
+spell	resonant_arcana:planet_befall	Planet Befall		registry irons_spellbooks:spells
+spell	resonant_arcana:poison_spark	Venom Sting		registry irons_spellbooks:spells
+spell	resonant_arcana:poison_wave	Poison Wave		registry irons_spellbooks:spells
+spell	resonant_arcana:preserver_of_fortune	Adeptus Art: Preserver of Fortune		registry irons_spellbooks:spells
+spell	resonant_arcana:prismatic_ruin	Prismatic Ruin		registry irons_spellbooks:spells
+spell	resonant_arcana:radiant_sweep	Radiant Sweep		registry irons_spellbooks:spells
+spell	resonant_arcana:renewal_hymn	Renewal Hymn		registry irons_spellbooks:spells
+spell	resonant_arcana:resonant_guard	Resonant Guard		registry irons_spellbooks:spells
+spell	resonant_arcana:rho_aias	Rho Aias		registry irons_spellbooks:spells
+spell	resonant_arcana:rift_blink	Rift Blink		registry irons_spellbooks:spells
+spell	resonant_arcana:rift_collision	Rift Collision		registry irons_spellbooks:spells
+spell	resonant_arcana:rift_draw	Rift Draw		registry irons_spellbooks:spells
+spell	resonant_arcana:rime_nova	Rime Nova		registry irons_spellbooks:spells
+spell	resonant_arcana:rime_thrust	Rime Thrust		registry irons_spellbooks:spells
+spell	resonant_arcana:sanctuary	Sanctuary		registry irons_spellbooks:spells
+spell	resonant_arcana:sandworm_world_devourer	Sandworm’s World Devourer		registry irons_spellbooks:spells
+spell	resonant_arcana:sandworms_eruption	Sandworm’s Eruption		registry irons_spellbooks:spells
+spell	resonant_arcana:sandworms_quicksand	Sandworm’s Quicksand		registry irons_spellbooks:spells
+spell	resonant_arcana:sanguine_drain	Sanguine Drain		registry irons_spellbooks:spells
+spell	resonant_arcana:sanguine_pact	Sanguine Pact		registry irons_spellbooks:spells
+spell	resonant_arcana:sculk_wave	Sculk Wave		registry irons_spellbooks:spells
+spell	resonant_arcana:sekai_no_hakaisha	Sekai No Hakaisha (Destroyer of Worlds)		registry irons_spellbooks:spells
+spell	resonant_arcana:seraph_ascendant	Seraph Ascendant		registry irons_spellbooks:spells
+spell	resonant_arcana:seraphic_descent	Seraphic Descent		registry irons_spellbooks:spells
+spell	resonant_arcana:shadow_bolt	Shadow Bolt		registry irons_spellbooks:spells
+spell	resonant_arcana:shadow_cage	Dread Mark		registry irons_spellbooks:spells
+spell	resonant_arcana:shatter	Shatter		registry irons_spellbooks:spells
+spell	resonant_arcana:shrieking_pulse	Shrieking Pulse		registry irons_spellbooks:spells
+spell	resonant_arcana:singularity	Singularity		registry irons_spellbooks:spells
+spell	resonant_arcana:smite	Smite		registry irons_spellbooks:spells
+spell	resonant_arcana:solar_cataclysm	Solar Cataclysm		registry irons_spellbooks:spells
+spell	resonant_arcana:solar_supernova	Solar Supernova		registry irons_spellbooks:spells
+spell	resonant_arcana:sonic_scream	Sonic Scream		registry irons_spellbooks:spells
+spell	resonant_arcana:soul_ascendancy	Soul Ascendancy		registry irons_spellbooks:spells
+spell	resonant_arcana:soul_aura	Umbral Veil		registry irons_spellbooks:spells
+spell	resonant_arcana:soul_cannon	Soul Cannon		registry irons_spellbooks:spells
+spell	resonant_arcana:soul_prison	Soul Prison		registry irons_spellbooks:spells
+spell	resonant_arcana:soul_requiem	Soul Requiem		registry irons_spellbooks:spells
+spell	resonant_arcana:soul_seeker	Umbral Seeker		registry irons_spellbooks:spells
+spell	resonant_arcana:soul_siphon	Soul Siphon		registry irons_spellbooks:spells
+spell	resonant_arcana:soulblast	Soulblast		registry irons_spellbooks:spells
+spell	resonant_arcana:spark	Spark		registry irons_spellbooks:spells
+spell	resonant_arcana:spatial_shear	Spatial Shear		registry irons_spellbooks:spells
+spell	resonant_arcana:spell_prism	Spell Prism		registry irons_spellbooks:spells
+spell	resonant_arcana:spellbreaker	Spellbreaker		registry irons_spellbooks:spells
+spell	resonant_arcana:spore_totem	Spore Totem		registry irons_spellbooks:spells
+spell	resonant_arcana:static_shock	Static Shock		registry irons_spellbooks:spells
+spell	resonant_arcana:stellar_andromeda	Andromeda Chain		registry irons_spellbooks:spells
+spell	resonant_arcana:stellar_antigravity	Antigravity		registry irons_spellbooks:spells
+spell	resonant_arcana:stellar_aries	Aries’ Ember Crown		registry irons_spellbooks:spells
+spell	resonant_arcana:stellar_cancer	Cancer’s Frost Shell		registry irons_spellbooks:spells
+spell	resonant_arcana:stellar_eclipse	Eclipse Sanctuary		registry irons_spellbooks:spells
+spell	resonant_arcana:stellar_gemini	Gemini’s Twin Wells		registry irons_spellbooks:spells
+spell	resonant_arcana:stellar_leo	Leo’s Thunder Mane		registry irons_spellbooks:spells
+spell	resonant_arcana:stellar_libra	Libra’s Radiant Balance		registry irons_spellbooks:spells
+spell	resonant_arcana:stellar_meteor_dive	Meteor Dive		registry irons_spellbooks:spells
+spell	resonant_arcana:stellar_nebula	Nebula		registry irons_spellbooks:spells
+spell	resonant_arcana:stellar_north_star	North Star		registry irons_spellbooks:spells
+spell	resonant_arcana:stellar_orion	Orion’s Belt		registry irons_spellbooks:spells
+spell	resonant_arcana:stellar_pisces	Pisces’ Echo Sight		registry irons_spellbooks:spells
+spell	resonant_arcana:stellar_pleiades	Pleiades		registry irons_spellbooks:spells
+spell	resonant_arcana:stellar_pulsar	Pulsar		registry irons_spellbooks:spells
+spell	resonant_arcana:stellar_sagittarius	Sagittarius’ Voidstride		registry irons_spellbooks:spells
+spell	resonant_arcana:stellar_scorpio	Scorpio’s Sanguine Sting		registry irons_spellbooks:spells
+spell	resonant_arcana:stellar_starfall	Starfall		registry irons_spellbooks:spells
+spell	resonant_arcana:stellar_taurus	Taurus’ Stone Mantle		registry irons_spellbooks:spells
+spell	resonant_arcana:stellar_virgo	Virgo’s Verdant Halo		registry irons_spellbooks:spells
+spell	resonant_arcana:storm_call	Storm Call		registry irons_spellbooks:spells
+spell	resonant_arcana:storm_rail	Storm Rail		registry irons_spellbooks:spells
+spell	resonant_arcana:storm_step	Storm Step		registry irons_spellbooks:spells
+spell	resonant_arcana:stun	Stun		registry irons_spellbooks:spells
+spell	resonant_arcana:tempest_spear	Tempest Spear		registry irons_spellbooks:spells
+spell	resonant_arcana:thorn_lash	Thorn Lash		registry irons_spellbooks:spells
+spell	resonant_arcana:thunder_bolt	Thunder Bolt		registry irons_spellbooks:spells
+spell	resonant_arcana:thunder_of_the_heavens	Thunder of the Heavens		registry irons_spellbooks:spells
+spell	resonant_arcana:thunder_pulse	Thunder Pulse		registry irons_spellbooks:spells
+spell	resonant_arcana:thunder_wave	Thunder Wave		registry irons_spellbooks:spells
+spell	resonant_arcana:thunderbrand	Thunderbrand		registry irons_spellbooks:spells
+spell	resonant_arcana:thunderclap	Thunderclap		registry irons_spellbooks:spells
+spell	resonant_arcana:toxic_molt	Toxic Molt		registry irons_spellbooks:spells
+spell	resonant_arcana:umbral_step	Umbral Step		registry irons_spellbooks:spells
+spell	resonant_arcana:veil_of_night	Veil of Night		registry irons_spellbooks:spells
+spell	resonant_arcana:venom_bolt	Venom Bolt		registry irons_spellbooks:spells
+spell	resonant_arcana:verdant_awakening	Verdant Awakening		registry irons_spellbooks:spells
+spell	resonant_arcana:viper_fangs	Viper Fangs		registry irons_spellbooks:spells
+spell	resonant_arcana:void_coronation	Void Coronation		registry irons_spellbooks:spells
+spell	resonant_arcana:void_domain	Void Domain		registry irons_spellbooks:spells
+spell	resonant_arcana:void_exile	Void Exile		registry irons_spellbooks:spells
+spell	resonant_arcana:wardens_judgement	Warden’s Judgement		registry irons_spellbooks:spells
+spell	resonant_arcana:warscream	Warscream		registry irons_spellbooks:spells
+spell	resonant_arcana:whiteout_hunt	Whiteout Hunt		registry irons_spellbooks:spells
+spell	resonant_arcana:winds_grand_ode	Wind's Grand Ode		registry irons_spellbooks:spells
+spell	resonant_arcana:wisp_lantern	Wisp Lantern		registry irons_spellbooks:spells
+spell	resonant_arcana:withering_hex	Withering Hex		registry irons_spellbooks:spells
+spell	resonant_arcana:world_pyre	World Pyre		registry irons_spellbooks:spells
+spell	resonant_arcana:worldroot_catastrophe	Worldroot Blessing		registry irons_spellbooks:spells
+spell	resonant_arcana:yeti_world_heart	Yeti’s World Heart		registry irons_spellbooks:spells
+spell	resonant_arcana:yetis_glacial_wall	Yeti’s Glacial Wall		registry irons_spellbooks:spells
+spell-school	resonant_arcana:dragon	Dragon		registry irons_spellbooks:schools
+spell-school	resonant_arcana:gravity	Gravity		registry irons_spellbooks:schools
+spell-school	resonant_arcana:helvar	Helvar		registry irons_spellbooks:schools
+spell-school	resonant_arcana:kraken	Kraken		registry irons_spellbooks:schools
+spell-school	resonant_arcana:music	Music		registry irons_spellbooks:schools
+spell-school	resonant_arcana:sandworm	Sandworm		registry irons_spellbooks:schools
+spell-school	resonant_arcana:shadow	Shadow		registry irons_spellbooks:schools
+spell-school	resonant_arcana:soul	Soul		registry irons_spellbooks:schools
+spell-school	resonant_arcana:stellar	Stellar		registry irons_spellbooks:schools
+spell-school	resonant_arcana:venom	Venom		registry irons_spellbooks:schools
+spell-school	resonant_arcana:yeti	Yeti		registry irons_spellbooks:schools

@@ -1,0 +1,55 @@
+kind	id	name	stats	obtain	used_in
+effect	archaion:armor_break	Armor Break
+entity	archaion:brave	Brave	monster, health 55, damage 12		loot archaion:entities/brave
+entity	archaion:deepslate_sentinel	Deepslate Sentinel	monster, health 100, damage 15, armor 8
+entity	archaion:grimoray	Grimoray	monster, health 24, damage 2		loot archaion:entities/grimoray
+entity	archaion:haunter	Haunter	monster, health 40, damage 2		loot archaion:entities/haunter
+entity	archaion:last_of_deepslate	Last of Deepslate	monster, health 600, damage 35, armor 15	placed in archaion:ancient_keep/arena	loot archaion:entities/last_of_deepslate
+entity	archaion:slated	Slated	monster, health 30, damage 10, armor 2
+entity	archaion:wight	Wight	monster, health 22, damage 2
+entity-other	archaion:echo_star	Echo Star	misc
+entity-other	archaion:grimoray_spell	Grimoray Spell	misc
+entity-other	archaion:lod_falling_block	Lod Falling Block	misc
+entity-other	archaion:lod_intercept_blast	Lod Intercept Blast	misc
+entity-other	archaion:lod_slam	Lod Slam	misc
+entity-other	archaion:thrown_echo_mace	Thrown Echo Mace	misc
+entity-other	archaion:thrown_impact_pearl	Thrown Impact Pearl	misc
+item	archaion:brave_essence	Brave Essence		recipe crafting_shapeless×1 [archaion:brave_essence]	1: archaion:impact_pearl
+item	archaion:brave_rod	Brave Rod		loot archaion:entities/brave	1: archaion:brave_essence
+item	archaion:brave_spawn_egg	Brave Spawn Egg
+item	archaion:deepslate_hologram	Deepslate Hologram
+item	archaion:deepslate_pillar	Deepslate Pillar		mined archaion:deepslate_pillar
+item	archaion:deepslate_sentinel_spawn_egg	Deepslate Sentinel Spawn Egg
+item	archaion:deepslate_spawner	Deepslate Spawner
+item	archaion:deepslate_teleporter	Deepslate Teleporter
+item	archaion:deepslate_vault	Deepslate Vault
+item	archaion:echo_charge	Echo Charge		loot archaion:chests/deepslate_vault, archaion:entities/last_of_deepslate	1: archaion:echos_grace_upgrade_smithing
+item	archaion:echo_key	Echo Key		loot archaion:spawners/trial_chamber/deepslate_spawner_key
+item	archaion:echo_mace	Echo Mace	durability 250, attack_damage +7 mainhand, attack_speed -3.2 mainhand, epicfight:stamina -4.5 mainhand, epicfight_poise:poise_damage +300 mainhand, epicfight_poise:stance_damage +15 mainhand	recipe smithing_transform×1 [archaion:echo_mace_upgrade_smithing]
+item	archaion:echo_mace_upgrade_smithing_template	Smithing Template		loot archaion:entities/last_of_deepslate	1: archaion:echo_mace_upgrade_smithing
+item	archaion:echos_grace	Echo's Grace	durability 512	recipe smithing_transform×1 [archaion:echos_grace_upgrade_smithing]
+item	archaion:echos_grace_upgrade_smithing_template	Smithing Template		loot archaion:chests/deepslate_vault	1: archaion:echos_grace_upgrade_smithing
+item	archaion:grimoray_spawn_egg	Grimoray Spawn Egg
+item	archaion:haunter_spawn_egg	Haunter Spawn Egg
+item	archaion:impact_pearl	Impact Pearl		recipe crafting_shapeless×1 [archaion:impact_pearl]
+item	archaion:last_of_deepslate_spawn_egg	Last Of Deepslate Spawn Egg
+item	archaion:reinforced_bars	Reinforced Bars
+item	archaion:reinforced_chain	Reinforced Chain
+item	archaion:reinforced_deepslate_brick_slab	Reinforced Deepslate Brick Slab
+item	archaion:reinforced_deepslate_brick_stairs	Reinforced Deepslate Brick Stairs
+item	archaion:reinforced_deepslate_brick_wall	Reinforced Deepslate Brick Wall
+item	archaion:reinforced_deepslate_bricks	Reinforced Deepslate Bricks
+item	archaion:reinforced_deepslate_pillar	Reinforced Deepslate Pillar
+item	archaion:reinforced_deepslate_tile_slab	Reinforced Deepslate Tile Slab
+item	archaion:reinforced_deepslate_tile_stairs	Reinforced Deepslate Tile Stairs
+item	archaion:reinforced_deepslate_tile_wall	Reinforced Deepslate Tile Wall
+item	archaion:reinforced_deepslate_tiles	Reinforced Deepslate Tiles
+item	archaion:reinforced_grate	Reinforced Grate
+item	archaion:reinforced_polished_deepslate	Reinforced Polished Deepslate
+item	archaion:reinforced_polished_deepslate_slab	Reinforced Polished Deepslate Slab
+item	archaion:reinforced_polished_deepslate_stairs	Reinforced Polished Deepslate Stairs
+item	archaion:reinforced_polished_deepslate_wall	Reinforced Polished Deepslate Wall
+item	archaion:slated_spawn_egg	Slated Spawn Egg
+item	archaion:soul_lamp	Soul Lamp		mined archaion:soul_lamp
+item	archaion:wight_spawn_egg	Wight Spawn Egg
+structure	archaion:ancient_keep		archaion:ancient_keep, surface_structures	archaion:ancient_keep spacing 96/48; 268 biomes: biomeswevegone:allium_shrubland, biomeswevegone:amaranth_grassland, biomeswevegone:araucaria_savanna (+265)

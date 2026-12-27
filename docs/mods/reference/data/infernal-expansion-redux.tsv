@@ -1,0 +1,117 @@
+kind	id	name	stats	obtain	used_in
+biome	infernalexp:delta_shores	Delta Shores	temperature 2	in excessive_utilities:quantum_quarry_nether, minecraft:the_nether	50 spawn rows
+biome	infernalexp:glowstone_canyon	Glowstone Canyon	temperature 2	in excessive_utilities:quantum_quarry_nether, minecraft:the_nether	49 spawn rows
+block	infernalexp:buried_bone	Buried Bone	hardness 0
+block	infernalexp:glowlight_fire	Glowlight Fire	hardness 0
+block	infernalexp:glowlight_wall_torch	Glowlight Torch	hardness 0
+block	infernalexp:luminous_wall_hanging_sign	Luminous Hanging Sign	hardness 1
+block	infernalexp:luminous_wall_sign	Luminous Sign	hardness 1
+block	infernalexp:planted_quartz	Planted Quartz	hardness 0
+effect	infernalexp:luminous	Luminous
+effect	infernalexp:warped	Warped
+enchantment	infernalexp:disarming	Disarming	max level 3	on #infernalexp:enchantable/tongue_whip
+enchantment	infernalexp:illuminating	Illuminating	max level 2	on #infernalexp:enchantable/tongue_whip
+enchantment	infernalexp:lashing	Lashing	max level 5	on #infernalexp:enchantable/tongue_whip
+enchantment	infernalexp:leaping	Leaping	max level 1	on #infernalexp:enchantable/tongue_whip
+entity	infernalexp:blindsight	Blindsight	monster, health 24, damage 4	spawns in 1 biomes: infernalexp:glowstone_canyon	loot infernalexp:entities/blindsight
+entity	infernalexp:glowsilk_moth	Glowsilk Moth	ambient, health 6	spawns in 3 biomes: infernalexp:delta_shores, infernalexp:glowstone_canyon, minecraft:basalt_deltas	loot infernalexp:entities/glowsilk_moth
+entity	infernalexp:glowsquito	Glowsquito	monster, health 10, damage 2	spawns in 1 biomes: infernalexp:glowstone_canyon	loot infernalexp:entities/glowsquito
+entity	infernalexp:voline	Voline	monster, health 20, damage 1	spawns in 1 biomes: minecraft:nether_wastes	loot infernalexp:entities/voline
+entity	infernalexp:warpbeetle	Warpbeetle	ambient, health 10, damage 2	spawns in 1 biomes: minecraft:warped_forest	loot infernalexp:entities/warpbeetle
+entity-other	infernalexp:glowsilk_arrow	Glowsilk Arrow	misc
+entity-other	infernalexp:throwable_fire_charge	Throwable Fire Charge	misc
+entity-other	infernalexp:throwable_magma_cream	Throwable Magma Cream	misc
+item	infernalexp:basalt_iron_ore	Basalt Iron Ore			42: alchemistry:dissolver/ores/iron, alltheores:crafting/hammer/iron/dust_from_ore (+40)
+item	infernalexp:basalt_sand	Basalt Sand		mined infernalexp:basalt_sand
+item	infernalexp:basalt_slab	Basalt Slab		recipe crafting_shaped×1, stonecutting×1 [infernalexp:basalt_slab (+1)]; mined infernalexp:basalt_slab	1: create_dragons_plus:sandpaper_polishing/infernalexp/basalt_slab
+item	infernalexp:basalt_stairs	Basalt Stairs		recipe crafting_shaped×1, stonecutting×1 [infernalexp:basalt_stairs (+1)]; mined infernalexp:basalt_stairs	1: create_dragons_plus:sandpaper_polishing/infernalexp/basalt_stairs
+item	infernalexp:basalt_wall	Basalt Wall		recipe crafting_shaped×1, stonecutting×1 [infernalexp:basalt_wall (+1)]; mined infernalexp:basalt_wall	1: create_dragons_plus:sandpaper_polishing/infernalexp/basalt_wall
+item	infernalexp:blindsight_spawn_egg	Blindsight Spawn Egg
+item	infernalexp:blindsight_tongue	Blindsight Tongue	nutrition 3, saturation 3	loot infernalexp:entities/blindsight	2: infernalexp:blindsight_tongue_stew, infernalexp:blindsight_tongue_whip
+item	infernalexp:blindsight_tongue_stew	Blindsight Tongue Stew	nutrition 6, saturation 10.8	recipe crafting_shapeless×1 [infernalexp:blindsight_tongue_stew]
+item	infernalexp:blindsight_tongue_whip	Blindsight Tongue Whip	durability 300, attack_damage +3 mainhand, attack_speed -2.4 mainhand, epicfight_poise:poise_damage +110 mainhand, epicfight_poise:stance_damage +6 mainhand	recipe crafting_shaped×1 [infernalexp:blindsight_tongue_whip]
+item	infernalexp:chiseled_polished_basalt	Chiseled Polished Basalt		recipe crafting_shaped×1, stonecutting×2 [infernalexp:chiseled_basalt_bricks_from_slabs (+2)]; mined infernalexp:chiseled_polished_basalt
+item	infernalexp:chiseled_shimmer_stone_bricks	Chiseled Shimmer Stone Bricks		recipe crafting_shaped×1, stonecutting×2 [infernalexp:chiseled_shimmer_stone_bricks_from_shimmer_stone_bricks_stonecutting (+2)]; mined infernalexp:chiseled_shimmer_stone_bricks
+item	infernalexp:cracked_polished_basalt_bricks	Cracked Polished Basalt Bricks		recipe smelting×1 [infernalexp:cracked_polished_basalt_bricks_from_smelting_polished_basalt_bricks]; mined infernalexp:cracked_polished_basalt_bricks
+item	infernalexp:crimson_fungus_cap	Crimson Fungus Cap		recipe crafting_shapeless×1 [infernalexp:crimson_fungus_cap]; mined infernalexp:crimson_fungus_cap	1: infernalexp:crimson_fungus
+item	infernalexp:dimstone	Dimstone		recipe crafting_shaped×1 [infernalexp:dimstone]; mined infernalexp:dimstone	4: create_dragons_plus:sandpaper_polishing/infernalexp/dimstone, infernalexp:crushing/dimstone (+2)
+item	infernalexp:dullrocks	Dullrocks		recipe create:crushing×2 [infernalexp:crushing/dimstone (+1)]; mined infernalexp:dimstone, infernalexp:dullstone; loot infernalexp:chests/heaven_portal	2: infernalexp:dimstone, infernalexp:dullstone
+item	infernalexp:dullstone	Dullstone		recipe crafting_shaped×1 [infernalexp:dullstone]; mined infernalexp:dullstone	4: create_dragons_plus:sandpaper_polishing/infernalexp/dullstone, infernalexp:crushing/dullstone (+2)
+item	infernalexp:dullstone_button	Dullstone Button		recipe crafting_shapeless×1 [infernalexp:dullstone_button]; mined infernalexp:dullstone_button
+item	infernalexp:dullstone_pressure_plate	Dullstone Pressure Plate		recipe crafting_shaped×1 [infernalexp:dullstone_pressure_plate]; mined infernalexp:dullstone_pressure_plate
+item	infernalexp:dullthorns	Dullthorns		mined infernalexp:dullthorns	1: infernalexp:dullthorns_block
+item	infernalexp:dullthorns_block	Dullthorns Block		recipe crafting_shaped×1 [infernalexp:dullthorns_block]; mined infernalexp:dullthorns_block
+item	infernalexp:glimmer_gravel	Glimmer Gravel		mined infernalexp:glimmer_gravel
+item	infernalexp:glowcoke	Glowcoke		mined infernalexp:glowlight_campfire; loot infernalexp:chests/heaven_portal, infernalexp:entities/glowsquito	2: infernalexp:glowlight_campfire, infernalexp:glowlight_torch
+item	infernalexp:glowlight_campfire	Glowlight Campfire		recipe crafting_shaped×1 [infernalexp:glowlight_campfire]; mined infernalexp:glowlight_campfire
+item	infernalexp:glowlight_glass	Glowlight Glass		recipe smelting×1 [infernalexp:glowlight_glass_from_smelting_shimmer_sand]; mined infernalexp:glowlight_glass	204: agritechevolved:cloche_dome, apotheosis:gem_case (+202)
+item	infernalexp:glowlight_glass_pane	Glowlight Glass Pane		recipe crafting_shaped×1 [infernalexp:glowlight_glass_pane]; mined infernalexp:glowlight_glass_pane	131: create:splashing/stained_glass_pane, dimstorage:dimensional_tablet (+129)
+item	infernalexp:glowlight_lantern	Glowlight Lantern		recipe crafting_shaped×1 [infernalexp:glowlight_lantern]
+item	infernalexp:glowlight_torch	Glowlight Torch		recipe crafting_shaped×1 [infernalexp:glowlight_torch]	2: infernalexp:glowlight_lantern, supplementaries:sconce_glow
+item	infernalexp:glowsilk_bow	Glowsilk Bow	durability 384	recipe crafting_shaped×1 [infernalexp:glowsilk_bow]; loot infernalexp:chests/heaven_portal
+item	infernalexp:glowsilk_cocoon	Glowsilk Cocoon		recipe crafting_shaped×1 [infernalexp:glowsilk_cocoon]; mined infernalexp:glowsilk_cocoon	1: infernalexp:glowsilk_string
+item	infernalexp:glowsilk_moth_bottle	Bottle of Glowsilk Moth
+item	infernalexp:glowsilk_moth_spawn_egg	Glowsilk Moth Spawn Egg
+item	infernalexp:glowsilk_string	Glowsilk String		recipe crafting_shapeless×1 [infernalexp:glowsilk_string]; loot infernalexp:chests/heaven_portal, infernalexp:entities/glowsilk_moth	3: infernalexp:blindsight_tongue_whip, infernalexp:glowsilk_bow (+1)
+item	infernalexp:glowsquito_spawn_egg	Glowsquito Spawn Egg
+item	infernalexp:hollowblight	Hollowblight		mined infernalexp:hollowblight
+item	infernalexp:hollowbright	Hollowbright		mined infernalexp:hollowbright
+item	infernalexp:hollowlight	Hollowlight		mined infernalexp:hollowlight
+item	infernalexp:hollownight	Hollownight		mined infernalexp:hollownight
+item	infernalexp:luminous_door	Luminous Door		recipe crafting_shaped×1, create:cutting×1 [create:cutting/runtime_generated/compat/infernalexp/luminous_planks_to_luminous_door (+1)]; mined infernalexp:luminous_door
+item	infernalexp:luminous_fungus	Luminous Fungus		recipe crafting_shapeless×1 [infernalexp:luminous_fungus]; mined infernalexp:luminous_fungus	2: infernalexp:blindsight_tongue_stew, infernalexp:luminous_fungus_cap
+item	infernalexp:luminous_fungus_cap	Luminous Fungus Cap		recipe crafting_shapeless×1 [infernalexp:luminous_fungus_cap]; mined infernalexp:luminous_fungus_cap	1: infernalexp:luminous_fungus
+item	infernalexp:luminous_hanging_sign	Luminous Hanging Sign		recipe crafting_shaped×1 [infernalexp:luminous_hanging_sign]; mined infernalexp:luminous_hanging_sign, minecraft:crimson_hanging_sign
+item	infernalexp:luminous_hyphae	Luminous Hyphae		recipe crafting_shaped×1 [infernalexp:luminous_hyphae]; mined infernalexp:luminous_hyphae	2: create:cutting/runtime_generated/compat/infernalexp/luminous_hyphae_to_stripped_luminous_hyphae, infernalexp:luminous_planks_from_hyphae
+item	infernalexp:luminous_planks	Luminous Planks		recipe crafting_shapeless×4, create:cutting×2 [create:cutting/runtime_generated/compat/infernalexp/stripped_luminous_hyphae_to_luminous_planks (+5)]; mined infernalexp:luminous_planks	12: create:cutting/runtime_generated/compat/infernalexp/luminous_planks_to_luminous_door, create:cutting/runtime_generated/compat/infernalexp/luminous_planks_to_luminous_sign (+10)
+item	infernalexp:luminous_planks_button	Luminous Button		recipe crafting_shapeless×1 [infernalexp:luminous_planks_button]; mined infernalexp:luminous_planks_button
+item	infernalexp:luminous_planks_fence	Luminous Fence		recipe crafting_shaped×1 [infernalexp:luminous_planks_fence]; mined infernalexp:luminous_planks_fence
+item	infernalexp:luminous_planks_fence_gate	Luminous Fence Gate		recipe crafting_shaped×1 [infernalexp:luminous_planks_fence_gate]; mined infernalexp:luminous_planks_fence_gate
+item	infernalexp:luminous_planks_pressure_plate	Luminous Pressure Plate		recipe crafting_shaped×1 [infernalexp:luminous_planks_pressure_plate]; mined infernalexp:luminous_planks_pressure_plate
+item	infernalexp:luminous_planks_slab	Luminous Slab		recipe crafting_shaped×1 [infernalexp:luminous_planks_slab]; mined infernalexp:luminous_planks_slab
+item	infernalexp:luminous_planks_stairs	Luminous Stairs		recipe crafting_shaped×1 [infernalexp:luminous_planks_stairs]; mined infernalexp:luminous_planks_stairs
+item	infernalexp:luminous_sign	Luminous Sign		recipe crafting_shaped×1, create:cutting×1 [create:cutting/runtime_generated/compat/infernalexp/luminous_planks_to_luminous_sign (+1)]; mined infernalexp:luminous_sign, minecraft:crimson_sign
+item	infernalexp:luminous_stem	Luminous Stem		mined infernalexp:luminous_stem	3: create:cutting/runtime_generated/compat/infernalexp/luminous_stem_to_stripped_luminous_stem, infernalexp:luminous_hyphae (+1)
+item	infernalexp:luminous_trapdoor	Luminous Trapdoor		recipe crafting_shaped×1, create:cutting×1 [create:cutting/runtime_generated/compat/infernalexp/luminous_planks_to_luminous_trapdoor (+1)]; mined infernalexp:luminous_trapdoor
+item	infernalexp:luminous_wart_block	Luminous Wart Block		mined infernalexp:luminous_wart_block
+item	infernalexp:magma_cube_bucket	Magma Cube Bucket
+item	infernalexp:music_disc_flush	Music Disc		loot dungeons_arise:chests/mines_treasure_small, dungeons_arise:chests/mining_system/mining_system_barrels, dungeons_arise:chests/mushroom_mines/mushroom_mines_ores (+4)	6: ars_technica:blank_disc, eternal_starlight:ether_conversion/music_disc (+4)
+item	infernalexp:phosphor_hollowlight	Phosphor Hollowlight		mined infernalexp:phosphor_hollowlight
+item	infernalexp:phosphor_shroomlight_tear	Phosphor Shroomlight Tear		mined infernalexp:phosphor_shroomlight_tear
+item	infernalexp:polished_basalt_bricks	Polished Basalt Bricks		recipe crafting_shaped×1, stonecutting×1 [infernalexp:polished_basalt_bricks (+1)]; mined infernalexp:polished_basalt_bricks	8: infernalexp:chiseled_polished_basalt_from_polished_basalt_bricks_stonecutting, infernalexp:cracked_polished_basalt_bricks_from_smelting_polished_basalt_bricks (+6)
+item	infernalexp:polished_basalt_bricks_slab	Polished Basalt Brick Slab		recipe crafting_shaped×1, stonecutting×2 [infernalexp:polished_basalt_bricks_slab (+2)]; mined infernalexp:polished_basalt_bricks_slab
+item	infernalexp:polished_basalt_bricks_stairs	Polished Basalt Brick Stairs		recipe crafting_shaped×1, stonecutting×2 [infernalexp:polished_basalt_bricks_stairs (+2)]; mined infernalexp:polished_basalt_bricks_stairs
+item	infernalexp:polished_basalt_bricks_wall	Polished Basalt Brick Wall		recipe crafting_shaped×1, stonecutting×2 [infernalexp:polished_basalt_bricks_wall (+2)]; mined infernalexp:polished_basalt_bricks_wall
+item	infernalexp:polished_basalt_slab	Polished Basalt Slab		recipe crafting_shaped×1, create:sandpaper_polishing×1, stonecutting×2 [create_dragons_plus:sandpaper_polishing/infernalexp/basalt_slab (+3)]; mined infernalexp:polished_basalt_slab	1: infernalexp:chiseled_basalt_bricks_from_slabs
+item	infernalexp:polished_basalt_stairs	Polished Basalt Stairs		recipe crafting_shaped×1, create:sandpaper_polishing×1, stonecutting×2 [create_dragons_plus:sandpaper_polishing/infernalexp/basalt_stairs (+3)]; mined infernalexp:polished_basalt_stairs
+item	infernalexp:polished_basalt_wall	Polished Basalt Wall		recipe crafting_shaped×1, create:sandpaper_polishing×1, stonecutting×2 [create_dragons_plus:sandpaper_polishing/infernalexp/basalt_wall (+3)]; mined infernalexp:polished_basalt_wall
+item	infernalexp:polished_dimstone	Polished Dimstone		recipe crafting_shaped×1, create:sandpaper_polishing×1, stonecutting×1 [create_dragons_plus:sandpaper_polishing/infernalexp/dimstone (+2)]; mined infernalexp:polished_dimstone
+item	infernalexp:polished_dullstone	Polished Dullstone		recipe crafting_shaped×1, create:sandpaper_polishing×1, stonecutting×1 [create_dragons_plus:sandpaper_polishing/infernalexp/dullstone (+2)]; mined infernalexp:polished_dullstone	2: infernalexp:dullstone_button, infernalexp:dullstone_pressure_plate
+item	infernalexp:polished_glowstone	Polished Glowstone		recipe crafting_shaped×1, stonecutting×1 [infernalexp:polished_glowstone (+1)]; mined infernalexp:polished_glowstone
+item	infernalexp:quartz_glass	Quartz Glass		recipe crafting_shaped×1 [infernalexp:quartz_glass]; mined infernalexp:quartz_glass	322: agritechevolved:cloche_dome, apotheosis:gem_case (+320)
+item	infernalexp:quartz_glass_pane	Quartz Glass Pane		recipe crafting_shaped×1 [infernalexp:quartz_glass_pane]; mined infernalexp:quartz_glass_pane	232: create:framed_glass_pane_from_glass_panes_colorless_stonecutting, create:horizontal_framed_glass_pane_from_glass_panes_colorless_stonecutting (+230)
+item	infernalexp:shimmer_sand	Shimmer Sand		recipe create:crushing×1 [infernalexp:crushing/shimmer_stone]; mined infernalexp:shimmer_sand	2: infernalexp:crushing/shimmer_sand, infernalexp:glowlight_glass_from_smelting_shimmer_sand
+item	infernalexp:shimmer_stone	Shimmer Stone		mined infernalexp:shimmer_stone	13: infernalexp:chiseled_shimmer_stone_bricks_from_shimmer_stone_stonecutting, infernalexp:crushing/shimmer_stone (+11)
+item	infernalexp:shimmer_stone_bricks	Shimmer Stone Bricks		recipe crafting_shaped×1, stonecutting×1 [infernalexp:shimmer_stone_bricks (+1)]; mined infernalexp:shimmer_stone_bricks	7: infernalexp:chiseled_shimmer_stone_bricks_from_shimmer_stone_bricks_stonecutting, infernalexp:shimmer_stone_bricks_slab (+5)
+item	infernalexp:shimmer_stone_bricks_slab	Shimmer Stone Brick Slab		recipe crafting_shaped×1, stonecutting×2 [infernalexp:shimmer_stone_bricks_slab (+2)]; mined infernalexp:shimmer_stone_bricks_slab	1: infernalexp:chiseled_shimmer_stone_bricks_from_slabs
+item	infernalexp:shimmer_stone_bricks_stairs	Shimmer Stone Brick Stairs		recipe crafting_shaped×1, stonecutting×2 [infernalexp:shimmer_stone_bricks_stairs (+2)]; mined infernalexp:shimmer_stone_bricks_stairs
+item	infernalexp:shimmer_stone_bricks_wall	Shimmer Stone Brick Wall		recipe crafting_shaped×1, stonecutting×2 [infernalexp:shimmer_stone_bricks_wall (+2)]; mined infernalexp:shimmer_stone_bricks_wall
+item	infernalexp:shimmer_stone_slab	Shimmer Stone Slab		recipe crafting_shaped×1, stonecutting×1 [infernalexp:shimmer_stone_slab (+1)]; mined infernalexp:shimmer_stone_slab
+item	infernalexp:shimmer_stone_stairs	Shimmer Stone Stairs		recipe crafting_shaped×1, stonecutting×1 [infernalexp:shimmer_stone_stairs (+1)]; mined infernalexp:shimmer_stone_stairs
+item	infernalexp:shimmer_stone_wall	Shimmer Stone Wall		recipe crafting_shaped×1, stonecutting×1 [infernalexp:shimmer_stone_wall (+1)]; mined infernalexp:shimmer_stone_wall
+item	infernalexp:shroomblight_tear	Shroomblight Tear		mined infernalexp:shroomblight_tear
+item	infernalexp:shroombright_tear	Shroombright Tear		mined infernalexp:shroombright_tear
+item	infernalexp:shroomlight_tear	Shroomlight Tear		mined infernalexp:shroomlight_tear	1: infernalexp:shroomlight
+item	infernalexp:shroomnight_tear	Shroomnight Tear		mined infernalexp:shroomnight_tear	1: infernalexp:shroomnight_from_tears
+item	infernalexp:strider_bucket	Strider Bucket
+item	infernalexp:stripped_luminous_hyphae	Stripped Luminous Hyphae		recipe crafting_shaped×1, create:cutting×1 [create:cutting/runtime_generated/compat/infernalexp/luminous_hyphae_to_stripped_luminous_hyphae (+1)]; mined infernalexp:stripped_luminous_hyphae	2: create:cutting/runtime_generated/compat/infernalexp/stripped_luminous_hyphae_to_luminous_planks, infernalexp:luminous_planks_from_stripped_hyphae
+item	infernalexp:stripped_luminous_stem	Stripped Luminous Stem		recipe create:cutting×1 [create:cutting/runtime_generated/compat/infernalexp/luminous_stem_to_stripped_luminous_stem]; mined infernalexp:stripped_luminous_stem	4: create:cutting/runtime_generated/compat/infernalexp/stripped_luminous_stem_to_luminous_planks, infernalexp:luminous_hanging_sign (+2)
+item	infernalexp:tab_icon	Infernal Expansion
+item	infernalexp:volatile_geyser	Volatile Geyser		mined infernalexp:volatile_geyser
+item	infernalexp:voline_bucket	Voline Bucket
+item	infernalexp:voline_spawn_egg	Voline Spawn Egg
+item	infernalexp:warpbeetle_spawn_egg	Warpbeetle Spawn Egg
+item	infernalexp:warped_fungus_cap	Warped Fungus Cap		recipe crafting_shapeless×1 [infernalexp:warped_fungus_cap]; mined infernalexp:warped_fungus_cap	1: infernalexp:warped_fungus
+item	infernalexp:warped_shell	Warped Shell	nutrition 2, saturation 1.6	loot infernalexp:entities/warpbeetle
+item	infernalexp:waxed_glowstone	Waxed Glowstone		recipe crafting_shapeless×1 [infernalexp:waxed_glowstone]; mined infernalexp:waxed_glowstone	1: create_dragons_plus:sandpaper_polishing/infernalexp/waxed_glowstone
+structure	infernalexp:heaven_portal		infernalexp:heaven_portal, surface_structures	infernalexp:heaven_portals spacing 16/8; 1 biomes: infernalexp:glowstone_canyon

@@ -4,7 +4,7 @@
   // silently change join-time network behaviour. The lowered rates here
   // (maxChunksPerTick 15, unacknowledged batches 5, desired-rate modifier 0.8)
   // are the reason joins stay inside the login timeout: this pack raises
-  // -Dfml.loginTimeout/-Dfml.readTimeout to 150 in pack/user_jvm_args.txt
+  // logintimeout/disconnectTimeout to 300 in pack/config/connectivity.json
   // because a registry-heavy join is slow, and over-eager chunk sending is what
   // pushes it over.
   //

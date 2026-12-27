@@ -1,0 +1,535 @@
+kind	id	name	stats	obtain	used_in
+effect	born_in_chaos_v1:bad_feeling	Bad Feeling
+effect	born_in_chaos_v1:barbedattack	Barbed attack
+effect	born_in_chaos_v1:block_break	Block Break
+effect	born_in_chaos_v1:bone_barrier	Bone Barrier
+effect	born_in_chaos_v1:bone_chilling	Bone Chilling
+effect	born_in_chaos_v1:bone_fracture	Bone Fracture
+effect	born_in_chaos_v1:cursed_mark	Cursed Mark
+effect	born_in_chaos_v1:curseofthe_boat	Curse of the Boat
+effect	born_in_chaos_v1:dark_splash	Dark Splash
+effect	born_in_chaos_v1:dark_ward	Dark Ward
+effect	born_in_chaos_v1:detonation	Detonation
+effect	born_in_chaos_v1:dogtruce	Dog Truce
+effect	born_in_chaos_v1:experience_container	Experience Container
+effect	born_in_chaos_v1:fish_breath	Fish Breath
+effect	born_in_chaos_v1:furious_rampage	Rampage
+effect	born_in_chaos_v1:gaze_of_terror	Gaze of Terror
+effect	born_in_chaos_v1:ice_barrier	Ice Barrier
+effect	born_in_chaos_v1:infernal_flame	Infernal Flame
+effect	born_in_chaos_v1:infestationof_flies	Infestation of Flies
+effect	born_in_chaos_v1:insect_protection	Insect Protection
+effect	born_in_chaos_v1:intoxication	Intoxication
+effect	born_in_chaos_v1:jawattack	jaw attack
+effect	born_in_chaos_v1:lifesteal	Lifesteal
+effect	born_in_chaos_v1:light_rampage	Rampage
+effect	born_in_chaos_v1:living_bomb	Living Bomb
+effect	born_in_chaos_v1:living_cocoon	Living Cocoon
+effect	born_in_chaos_v1:living_cocoon_player_side	Living Cocoon
+effect	born_in_chaos_v1:lost_items	Lost Items
+effect	born_in_chaos_v1:magic_depletion	Magic Depletion
+effect	born_in_chaos_v1:medium_rampage	Rampage
+effect	born_in_chaos_v1:minion_summon	Minion Summon
+effect	born_in_chaos_v1:myiasis	Myiasis
+effect	born_in_chaos_v1:obsession	Obsession
+effect	born_in_chaos_v1:overly_heavy_weapon	Overly Heavy Weapon
+effect	born_in_chaos_v1:predators_desire	Predator's Desire
+effect	born_in_chaos_v1:rabbit_agility	Rabbit Agility
+effect	born_in_chaos_v1:rampant_rampage	Rampage
+effect	born_in_chaos_v1:rotten_smell	Rotten Stink
+effect	born_in_chaos_v1:sacrifice	Sacrifice
+effect	born_in_chaos_v1:snow_storm	Snow Storm
+effect	born_in_chaos_v1:soul_stratification	Soul Stratification
+effect	born_in_chaos_v1:stimulatingsurge	Stimulating Surge
+effect	born_in_chaos_v1:stimulation	Stimulation
+effect	born_in_chaos_v1:stone_persistence	Stone Persistence
+effect	born_in_chaos_v1:stranglehold	Stranglehold
+effect	born_in_chaos_v1:strong_rampage	Rampage
+effect	born_in_chaos_v1:stun	Stun
+effect	born_in_chaos_v1:stunning_strike	Stunning Strike
+effect	born_in_chaos_v1:sweet_madness	Sweet Madness
+effect	born_in_chaos_v1:terrifying_presence	Terrifying Presence
+effect	born_in_chaos_v1:undead_summonun	Undead Summonundead
+effect	born_in_chaos_v1:unity_with_darkness	Unity With Darkness
+effect	born_in_chaos_v1:vampiric_touch	Vampiric Touch
+effect	born_in_chaos_v1:wither_resistance	Wither Resistance
+entity	born_in_chaos_v1:baby_skeleton	Baby Skeleton	monster, health 10, damage 2, armor 1	spawns in 547 biomes: ae2:spatial_storage, ars_elemental:blazing_forest, ars_elemental:cascading_forest (+544); placed in born_in_chaos_v1:dark_tower
+entity	born_in_chaos_v1:baby_skeleton_minion	Baby Skeleton	monster, health 10, damage 2, armor 1
+entity	born_in_chaos_v1:baby_spider	Baby Spider	monster, health 10, damage 2	spawns in 547 biomes: ae2:spatial_storage, ars_elemental:blazing_forest, ars_elemental:cascading_forest (+544)	loot born_in_chaos_v1:entities/baby_spider
+entity	born_in_chaos_v1:baby_spider_controlled	Baby Spider	creature, health 10, damage 2
+entity	born_in_chaos_v1:barrel_zombie	Barrel Zombie	monster, health 30, damage 3, armor 6	spawns in 547 biomes: ae2:spatial_storage, ars_elemental:blazing_forest, ars_elemental:cascading_forest (+544)	loot born_in_chaos_v1:entities/barrel_zombie
+entity	born_in_chaos_v1:bloody_gadfly	Bloody Gadfly	monster, health 20, damage 3, armor 0.5	spawns in 547 biomes: ae2:spatial_storage, ars_elemental:blazing_forest, ars_elemental:cascading_forest (+544)	loot born_in_chaos_v1:entities/bloody_gadfly
+entity	born_in_chaos_v1:bone_imp	Bone Imp	monster, health 20, damage 3, armor 3.5	spawns in 2 biomes: minecraft:basalt_deltas, minecraft:nether_wastes	loot born_in_chaos_v1:entities/bone_imp
+entity	born_in_chaos_v1:bone_imp_minion	Bone Imp	monster, health 20, damage 3, armor 3.5
+entity	born_in_chaos_v1:bonescaller	Bonescaller	monster, health 25, damage 3, armor 1	spawns in 547 biomes: ae2:spatial_storage, ars_elemental:blazing_forest, ars_elemental:cascading_forest (+544)	loot born_in_chaos_v1:entities/bonescaller
+entity	born_in_chaos_v1:bonescaller_not_despawn	Bonescaller	monster, health 25, damage 3, armor 0.5	placed in born_in_chaos_v1:dark_tower	loot born_in_chaos_v1:entities/bonescaller_not_despawn
+entity	born_in_chaos_v1:controlled_baby_skeleton	Controlled Baby Skeleton	monster, health 20, damage 4, armor 1
+entity	born_in_chaos_v1:controlled_spiritual_assistant	Controlled Baby Skeleton	monster, health 30, damage 6, armor 3
+entity	born_in_chaos_v1:corpse_fish	Corpse Fish	water_creature, health 12, damage 2	spawns in 547 biomes: ae2:spatial_storage, ars_elemental:blazing_forest, ars_elemental:cascading_forest (+544)	loot born_in_chaos_v1:entities/corpse_fish
+entity	born_in_chaos_v1:corpse_fly	Corpse Fly	monster, health 10, damage 2	spawns in 547 biomes: ae2:spatial_storage, ars_elemental:blazing_forest, ars_elemental:cascading_forest (+544)	loot born_in_chaos_v1:entities/corpse_fly
+entity	born_in_chaos_v1:dark_vortex	Dark Vortex	monster, health 35, damage 4	spawns in 547 biomes: ae2:spatial_storage, ars_elemental:blazing_forest, ars_elemental:cascading_forest (+544)	loot born_in_chaos_v1:entities/dark_vortex
+entity	born_in_chaos_v1:decaying_zombie	Decaying Zombie	monster, health 25, damage 4, armor 0.5	spawns in 547 biomes: ae2:spatial_storage, ars_elemental:blazing_forest, ars_elemental:cascading_forest (+544)
+entity	born_in_chaos_v1:decaying_zombie_not_despawn	Decaying Zombie	monster, health 30, damage 4, armor 0.5	placed in born_in_chaos_v1:lookout_tower
+entity	born_in_chaos_v1:decrepit_skeleton	Decrepit Skeleton	monster, health 15, damage 3	spawns in 547 biomes: ae2:spatial_storage, ars_elemental:blazing_forest, ars_elemental:cascading_forest (+544); placed in born_in_chaos_v1:dark_tower	loot born_in_chaos_v1:entities/decrepit_skeleton
+entity	born_in_chaos_v1:diamond_termite	Diamond Termite	monster, health 14, damage 2, armor 8		loot born_in_chaos_v1:entities/diamond_termite
+entity	born_in_chaos_v1:dire_hound_leader	Dire Hound Leader	monster, health 100, damage 10, armor 0.5	spawns in 547 biomes: ae2:spatial_storage, ars_elemental:blazing_forest, ars_elemental:cascading_forest (+544)	loot born_in_chaos_v1:entities/dire_hound_leader
+entity	born_in_chaos_v1:door_knight	Door Knight	monster, health 30, damage 6, armor 7	spawns in 547 biomes: ae2:spatial_storage, ars_elemental:blazing_forest, ars_elemental:cascading_forest (+544)	loot born_in_chaos_v1:entities/door_knight
+entity	born_in_chaos_v1:door_knight_not_despawn	Door Knight	monster, health 30, damage 6, armor 7	placed in born_in_chaos_v1:lookout_tower	loot born_in_chaos_v1:entities/door_knight_not_despawn
+entity	born_in_chaos_v1:dread_hound	Dread Hound	monster, health 17, damage 5, armor 0.5	spawns in 547 biomes: ae2:spatial_storage, ars_elemental:blazing_forest, ars_elemental:cascading_forest (+544); placed in born_in_chaos_v1:mound_of_hounds	loot born_in_chaos_v1:entities/dread_hound
+entity	born_in_chaos_v1:dread_hound_not_despawn	Dread Hound	monster, health 17, damage 5, armor 0.5	placed in born_in_chaos_v1:mound_of_hounds	loot born_in_chaos_v1:entities/dread_hound_not_despawn
+entity	born_in_chaos_v1:fallen_chaos_knight	Fallen Chaos Knight	monster, health 40, damage 5, armor 20	spawns in 547 biomes: ae2:spatial_storage, ars_elemental:blazing_forest, ars_elemental:cascading_forest (+544)	loot born_in_chaos_v1:entities/fallen_chaos_knight
+entity	born_in_chaos_v1:felsteed	Felsteed	monster, health 60, damage 3, armor 2
+entity	born_in_chaos_v1:firelight	Firelight	monster, health 15, damage 2	spawns in 2 biomes: minecraft:crimson_forest, minecraft:nether_wastes	loot born_in_chaos_v1:entities/firelight
+entity	born_in_chaos_v1:firelight_not_despawn	Firelight	monster, health 15, damage 2	placed in born_in_chaos_v1:firewell
+entity	born_in_chaos_v1:glutton_fish	Glutton Fish	water_creature, health 90, damage 12, armor 3	spawns in 547 biomes: ae2:spatial_storage, ars_elemental:blazing_forest, ars_elemental:cascading_forest (+544)	loot born_in_chaos_v1:entities/glutton_fish
+entity	born_in_chaos_v1:infernal_spirit	Infernal Spirit	monster, health 90, damage 16, armor 12		loot born_in_chaos_v1:entities/infernal_spirit
+entity	born_in_chaos_v1:krampus	Krampus	monster, health 250, damage 14, armor 10	spawns in 547 biomes: ae2:spatial_storage, ars_elemental:blazing_forest, ars_elemental:cascading_forest (+544)	loot born_in_chaos_v1:entities/krampus
+entity	born_in_chaos_v1:krampus_henchman	Krampus Henchman	monster, health 30, damage 4, armor 5	spawns in 547 biomes: ae2:spatial_storage, ars_elemental:blazing_forest, ars_elemental:cascading_forest (+544)	loot born_in_chaos_v1:entities/krampus_henchman
+entity	born_in_chaos_v1:lifestealer	Lifestealer	monster, health 100, damage 7, armor 16	spawns in 547 biomes: ae2:spatial_storage, ars_elemental:blazing_forest, ars_elemental:cascading_forest (+544); placed in cataclysm_of_chaos:grave_ubee
+entity	born_in_chaos_v1:lifestealer_true_form	Lifestealer	monster, health 100, damage 7, armor 15		loot born_in_chaos_v1:entities/lifestealer_true_form
+entity	born_in_chaos_v1:lord_pumpkinhead	Lord Pumpkinhead	monster, health 666, damage 13, armor 20
+entity	born_in_chaos_v1:lord_pumpkinhead_head	Lord Pumpkinhead	monster, health 200, damage 6, armor 9		loot born_in_chaos_v1:entities/lord_pumpkinhead_head
+entity	born_in_chaos_v1:lord_pumpkinhead_withouta_horse	Lord Pumpkinhead	monster, health 400, damage 6, armor 13
+entity	born_in_chaos_v1:lord_the_headless	Lord The Headless	monster, health 300, damage 12, armor 13
+entity	born_in_chaos_v1:lords_felsteed	Lord's Felsteed	monster, health 260, damage 9, armor 16
+entity	born_in_chaos_v1:maggot	Corpse Maggot	monster, health 6, damage 1		loot born_in_chaos_v1:entities/maggot
+entity	born_in_chaos_v1:missionary_raider	Missionary	monster, health 150, damage 9, armor 10		loot born_in_chaos_v1:entities/missionary_raider
+entity	born_in_chaos_v1:missioner	Missionary	monster, health 150, damage 9, armor 10	spawns in 547 biomes: ae2:spatial_storage, ars_elemental:blazing_forest, ars_elemental:cascading_forest (+544)	loot born_in_chaos_v1:entities/missioner
+entity	born_in_chaos_v1:mother_spider	Spiders Mother	monster, health 90, damage 6	spawns in 547 biomes: ae2:spatial_storage, ars_elemental:blazing_forest, ars_elemental:cascading_forest (+544)	loot born_in_chaos_v1:entities/mother_spider
+entity	born_in_chaos_v1:mr_pumpkin	Mr. Pumpkin	monster, health 12, damage 3	spawns in 547 biomes: ae2:spatial_storage, ars_elemental:blazing_forest, ars_elemental:cascading_forest (+544)	loot born_in_chaos_v1:entities/mr_pumpkin
+entity	born_in_chaos_v1:mr_pumpkin_controlled	Mr. Pumpkin	monster, health 26, damage 3
+entity	born_in_chaos_v1:mrs_pumpkin	Mrs Pumpkin	monster, health 30, damage 3, armor 1	spawns in 547 biomes: ae2:spatial_storage, ars_elemental:blazing_forest, ars_elemental:cascading_forest (+544)
+entity	born_in_chaos_v1:nightmare_stalker	Nightmare Stalker	monster, health 70, damage 7, armor 4	spawns in 547 biomes: ae2:spatial_storage, ars_elemental:blazing_forest, ars_elemental:cascading_forest (+544)	loot born_in_chaos_v1:entities/nightmare_stalker
+entity	born_in_chaos_v1:phantom_bomb_entity	Phantom Bomb	monster, health 15, damage 1
+entity	born_in_chaos_v1:phantom_creeper	Phantom Creeper	monster, health 20, damage 3	spawns in 547 biomes: ae2:spatial_storage, ars_elemental:blazing_forest, ars_elemental:cascading_forest (+544)
+entity	born_in_chaos_v1:phantom_creeper_copy	Phantom Creeper	monster, health 20, damage 3, armor 4		loot born_in_chaos_v1:entities/phantom_creeper_copy
+entity	born_in_chaos_v1:pumpkin_bomb	Pumpkin Bomb	monster, health 15, damage 1
+entity	born_in_chaos_v1:pumpkin_bruiser	Pumpkin Bruiser	monster, health 90, damage 9, armor 6	spawns in 547 biomes: ae2:spatial_storage, ars_elemental:blazing_forest, ars_elemental:cascading_forest (+544)	loot born_in_chaos_v1:entities/pumpkin_bruiser
+entity	born_in_chaos_v1:pumpkin_dunce	Pumpkin Dunce	monster, health 20, damage 3	spawns in 547 biomes: ae2:spatial_storage, ars_elemental:blazing_forest, ars_elemental:cascading_forest (+544)	loot born_in_chaos_v1:entities/pumpkin_dunce
+entity	born_in_chaos_v1:pumpkin_spirit	Pumpkin Spirit	monster, health 66, damage 13, armor 12	placed in born_in_chaos_v1:mini_ferma	loot born_in_chaos_v1:entities/pumpkin_spirit
+entity	born_in_chaos_v1:pumpkinhead	Pumpkinhead	monster, health 65, damage 3, armor 4		loot born_in_chaos_v1:entities/pumpkinhead
+entity	born_in_chaos_v1:restless_spirit	Restless Spirit	monster, health 24, damage 2	spawns in 547 biomes: ae2:spatial_storage, ars_elemental:blazing_forest, ars_elemental:cascading_forest (+544); placed in born_in_chaos_v1:lookout_tower	loot born_in_chaos_v1:entities/restless_spirit
+entity	born_in_chaos_v1:riding_felsteed	Felsteed	monster, health 60, damage 3, armor 10
+entity	born_in_chaos_v1:riding_lords_felsteed	Felsteed	monster, health 90, damage 9, armor 12
+entity	born_in_chaos_v1:scarlet_persecutor	Scarlet Persecutor	monster, health 35, damage 5
+entity	born_in_chaos_v1:seared_spirit	Seared Spirit	monster, health 50, damage 10, armor 3	spawns in 2 biomes: minecraft:plains, minecraft:sunflower_plains	loot born_in_chaos_v1:entities/seared_spirit
+entity	born_in_chaos_v1:seared_spirit_not_despawn	Seared Spirit	monster, health 50, damage 10, armor 3		loot born_in_chaos_v1:entities/seared_spirit_not_despawn
+entity	born_in_chaos_v1:senor_pumpkin	Senor Pumpkin	monster, health 35, damage 5, armor 2	spawns in 547 biomes: ae2:spatial_storage, ars_elemental:blazing_forest, ars_elemental:cascading_forest (+544)	loot born_in_chaos_v1:entities/senor_pumpkin
+entity	born_in_chaos_v1:siamese_skeletons	Siamese Skeletons	monster, health 20, damage 3, armor 2	spawns in 547 biomes: ae2:spatial_storage, ars_elemental:blazing_forest, ars_elemental:cascading_forest (+544)
+entity	born_in_chaos_v1:siamese_skeletonsleft	Siamese Skeleton	monster, health 10, damage 2, armor 1
+entity	born_in_chaos_v1:siamese_skeletonsright	Siamese Skeleton	monster, health 10, damage 2, armor 1
+entity	born_in_chaos_v1:sir_pumpkinhead	Sir Pumpkinhead	monster, health 160, damage 6, armor 9	spawns in 547 biomes: ae2:spatial_storage, ars_elemental:blazing_forest, ars_elemental:cascading_forest (+544)
+entity	born_in_chaos_v1:sir_pumpkinhead_without_horse	Sir Pumpkinhead	monster, health 120, damage 3, armor 4
+entity	born_in_chaos_v1:sir_the_headless	Sir The Headless	monster, health 70, damage 4, armor 4
+entity	born_in_chaos_v1:skeleton_demoman	Skeleton Demoman	monster, health 25, damage 3, armor 2	spawns in 547 biomes: ae2:spatial_storage, ars_elemental:blazing_forest, ars_elemental:cascading_forest (+544)	loot born_in_chaos_v1:entities/skeleton_demoman
+entity	born_in_chaos_v1:skeleton_thrasher	Skeleton Thrasher	monster, health 50, damage 8, armor 10	spawns in 547 biomes: ae2:spatial_storage, ars_elemental:blazing_forest, ars_elemental:cascading_forest (+544)	loot born_in_chaos_v1:entities/skeleton_thrasher
+entity	born_in_chaos_v1:skeleton_thrasher_not_despawn	Skeleton Thrasher	monster, health 50, damage 8, armor 8	placed in born_in_chaos_v1:dark_tower	loot born_in_chaos_v1:entities/skeleton_thrasher_not_despawn
+entity	born_in_chaos_v1:spirit_guide	Spirit Guide	monster, health 32, damage 3, armor 3	spawns in 547 biomes: ae2:spatial_storage, ars_elemental:blazing_forest, ars_elemental:cascading_forest (+544)	loot born_in_chaos_v1:entities/spirit_guide
+entity	born_in_chaos_v1:spirit_guide_assistant	Spirit Guide Assistant	monster, health 15, damage 2, armor 3	spawns in 547 biomes: ae2:spatial_storage, ars_elemental:blazing_forest, ars_elemental:cascading_forest (+544)
+entity	born_in_chaos_v1:spiritof_chaos	Spirit of Chaos	monster, health 15, damage 3	spawns in 547 biomes: ae2:spatial_storage, ars_elemental:blazing_forest, ars_elemental:cascading_forest (+544)	loot born_in_chaos_v1:entities/spiritof_chaos
+entity	born_in_chaos_v1:supreme_bonescaller	Supreme Bonescaller	monster, health 65, damage 5, armor 5	spawns in 547 biomes: ae2:spatial_storage, ars_elemental:blazing_forest, ars_elemental:cascading_forest (+544)
+entity	born_in_chaos_v1:supreme_bonescaller_not_despawn	Supreme Bonescaller	monster, health 65, damage 5, armor 5	placed in born_in_chaos_v1:dark_tower
+entity	born_in_chaos_v1:supreme_bonescaller_stage_2	Supreme Bonescaller	monster, health 60, damage 5, armor 5		loot born_in_chaos_v1:entities/supreme_bonescaller_stage_2
+entity	born_in_chaos_v1:swarmer	Swarmer	monster, health 40, damage 4, armor 4	spawns in 547 biomes: ae2:spatial_storage, ars_elemental:blazing_forest, ars_elemental:cascading_forest (+544)	loot born_in_chaos_v1:entities/swarmer
+entity	born_in_chaos_v1:thornshell_crab	Thornshell Crab	creature, health 25, damage 4, armor 14	spawns in 6 biomes: minecraft:beach, minecraft:frozen_river, minecraft:mangrove_swamp (+3)	loot born_in_chaos_v1:entities/thornshell_crab
+entity	born_in_chaos_v1:zombie_bruiser	Zombie Bruiser	monster, health 60, damage 6, armor 2	spawns in 547 biomes: ae2:spatial_storage, ars_elemental:blazing_forest, ars_elemental:cascading_forest (+544)	loot born_in_chaos_v1:entities/zombie_bruiser
+entity	born_in_chaos_v1:zombie_clown	Zombie Clown	monster, health 35, damage 3, armor 4	spawns in 547 biomes: ae2:spatial_storage, ars_elemental:blazing_forest, ars_elemental:cascading_forest (+544)	loot born_in_chaos_v1:entities/zombie_clown
+entity	born_in_chaos_v1:zombie_clown_not_despawn	Zombie Clown	monster, health 60, damage 5, armor 4	placed in born_in_chaos_v1:clown_caravan	loot born_in_chaos_v1:entities/zombie_clown_not_despawn
+entity	born_in_chaos_v1:zombie_fisherman	Zombie Fisherman	monster, health 25, damage 4, armor 4	spawns in 547 biomes: ae2:spatial_storage, ars_elemental:blazing_forest, ars_elemental:cascading_forest (+544)	loot born_in_chaos_v1:entities/zombie_fisherman
+entity	born_in_chaos_v1:zombie_lumberjack	Zombie Lumberjack	monster, health 25, damage 9, armor 4	spawns in 547 biomes: ae2:spatial_storage, ars_elemental:blazing_forest, ars_elemental:cascading_forest (+544)	loot born_in_chaos_v1:entities/zombie_lumberjack
+entity-other	born_in_chaos_v1:intoxicatind_bomb_projectile	entity.born_in_chaos_v1.intoxicatind_bomb_projectile	misc
+entity-other	born_in_chaos_v1:missionary_charge	entity.born_in_chaos_v1.missionary_charge	misc
+entity-other	born_in_chaos_v1:monstrous_easter_egg_projectile	entity.born_in_chaos_v1.monstrous_easter_egg_projectile	misc
+entity-other	born_in_chaos_v1:phantom_bomb_projectile	entity.born_in_chaos_v1.phantom_bomb_projectile	misc
+entity-other	born_in_chaos_v1:pumpkin_pistol_2_projectile	entity.born_in_chaos_v1.pumpkin_pistol_2_projectile	misc
+entity-other	born_in_chaos_v1:pumpkin_pistol_projectile	entity.born_in_chaos_v1.pumpkin_pistol_projectile	misc
+entity-other	born_in_chaos_v1:pumpkin_staff_2_projectile	entity.born_in_chaos_v1.pumpkin_staff_2_projectile	misc
+entity-other	born_in_chaos_v1:pumpkin_staff_projectile	entity.born_in_chaos_v1.pumpkin_staff_projectile	misc
+entity-other	born_in_chaos_v1:rotten_easter_egg_projectile	entity.born_in_chaos_v1.rotten_easter_egg_projectile	misc
+entity-other	born_in_chaos_v1:spiritual_easter_egg_projectile	entity.born_in_chaos_v1.spiritual_easter_egg_projectile	misc
+entity-other	born_in_chaos_v1:staffof_blindness_projectile	entity.born_in_chaos_v1.staffof_blindness_projectile	misc
+entity-other	born_in_chaos_v1:staffof_magic_arrows_2_projectile	entity.born_in_chaos_v1.staffof_magic_arrows_2_projectile	misc
+entity-other	born_in_chaos_v1:staffof_magic_arrows_projectile	entity.born_in_chaos_v1.staffof_magic_arrows_projectile	misc
+entity-other	born_in_chaos_v1:stimulating_bombprojectile	entity.born_in_chaos_v1.stimulating_bombprojectile	misc
+item	born_in_chaos_v1:ai	Ai
+item	born_in_chaos_v1:all_charm	All Charm
+item	born_in_chaos_v1:anluka_doors	Music Disc		loot dungeons_arise:chests/mines_treasure_small, dungeons_arise:chests/mining_system/mining_system_barrels, dungeons_arise:chests/mushroom_mines/mushroom_mines_ores (+6)
+item	born_in_chaos_v1:argillite_lamp	Argillite Lamp		recipe crafting_shaped×1 [born_in_chaos_v1:argillite_lamp_k]; mined born_in_chaos_v1:argillite_lamp
+item	born_in_chaos_v1:armor_plate_from_dark_metal	Dark Metal Armor Plate		recipe crafting_shaped×1 [born_in_chaos_v1:armor_plate_from_dark_metal_k]	4: born_in_chaos_v1:armor_plate_from_dark_metal_k_2, born_in_chaos_v1:armor_plate_from_dark_metal_k_3 (+2)
+item	born_in_chaos_v1:baby_skeleton_minion_spawn_egg	Baby Skeleton Spawn Egg
+item	born_in_chaos_v1:baby_skeleton_spawn_egg	Baby Skeleton Spawn Egg
+item	born_in_chaos_v1:baby_spider_controlled_spawn_egg	Baby Spider Spawn Egg
+item	born_in_chaos_v1:baby_spider_spawn_egg	Baby Spider Spawn Egg
+item	born_in_chaos_v1:bagof_candy	Bag of Candy		loot born_in_chaos_v1:entities/lord_pumpkinhead_head, born_in_chaos_v1:entities/pumpkinhead
+item	born_in_chaos_v1:barrel_zombie_spawn_egg	Barrel Zombie Spawn Egg
+item	born_in_chaos_v1:birch_branches	Birch Branches	durability 300, attack_damage +2 mainhand, attack_speed -2.4 mainhand, epicfight_poise:poise_damage +110 mainhand, epicfight_poise:stance_damage +6 mainhand	loot born_in_chaos_v1:entities/krampus
+item	born_in_chaos_v1:black_argillite	Black Argillite		recipe crafting_shapeless×1 [born_in_chaos_v1:black_argilite_craft]; mined born_in_chaos_v1:black_argillite	9: born_in_chaos_v1:black_argillite_button_k, born_in_chaos_v1:black_argillite_pressure_plate_k (+7)
+item	born_in_chaos_v1:black_argillite_brick	Black Argillite Brick		recipe crafting_shaped×1, stonecutting×1 [born_in_chaos_v1:black_argillite_brick_k (+1)]; mined born_in_chaos_v1:black_argillite_brick	10: born_in_chaos_v1:black_argillite_brick_st_k, born_in_chaos_v1:black_argillite_brick_wall_k (+8)
+item	born_in_chaos_v1:black_argillite_brick_n	Cursed Black Argillite Brick
+item	born_in_chaos_v1:black_argillite_brick_slab	Black Argillite Brick Slab		recipe crafting_shaped×1, stonecutting×2 [born_in_chaos_v1:blackargillitebrickslk (+2)]; mined born_in_chaos_v1:black_argillite_brick_slab
+item	born_in_chaos_v1:black_argillite_brick_slab_n	Cursed Black Argillite Brick Slab
+item	born_in_chaos_v1:black_argillite_brick_stairs	Black Argillite Brick Stairs		recipe crafting_shaped×1, stonecutting×2 [born_in_chaos_v1:black_argillite_brick_st_k (+2)]; mined born_in_chaos_v1:black_argillite_brick_stairs
+item	born_in_chaos_v1:black_argillite_brick_stairs_n	Cursed Black Argillite Brick Stairs
+item	born_in_chaos_v1:black_argillite_brick_wall	Black Argillite Brick Wall		recipe crafting_shaped×1, stonecutting×2 [born_in_chaos_v1:black_argillite_brick_wall_k (+2)]; mined born_in_chaos_v1:black_argillite_brick_wall
+item	born_in_chaos_v1:black_argillite_brick_wall_n	Cursed Black Argillite Brick Wall
+item	born_in_chaos_v1:black_argillite_button	Black Argillite Button		recipe crafting_shapeless×1 [born_in_chaos_v1:black_argillite_button_k]; mined born_in_chaos_v1:black_argillite_button
+item	born_in_chaos_v1:black_argillite_column	Black Argillite Column		recipe crafting_shaped×1, stonecutting×1 [born_in_chaos_v1:black_argillite_column_k (+1)]; mined born_in_chaos_v1:black_argillite_column	2: born_in_chaos_v1:black_argillite_column_slab_k, born_in_chaos_v1:black_argillite_column_slab_k_2
+item	born_in_chaos_v1:black_argillite_column_n	Cursed Black Argillite Column
+item	born_in_chaos_v1:black_argillite_column_slab	Black Argillite Column Slab		recipe crafting_shaped×1, stonecutting×2 [born_in_chaos_v1:black_argillite_column_slab_k (+2)]; mined born_in_chaos_v1:black_argillite_column_slab
+item	born_in_chaos_v1:black_argillite_column_slab_n	Cursed Black Argillite Column Slab
+item	born_in_chaos_v1:black_argillite_n	Cursed Black Argillite
+item	born_in_chaos_v1:black_argillite_slab	Black Argillite Slab		recipe crafting_shaped×1, stonecutting×1 [born_in_chaos_v1:black_argillite_sl_k (+1)]; mined born_in_chaos_v1:black_argillite_slab
+item	born_in_chaos_v1:black_argillite_slab_n	Cursed Black Argillite Slab
+item	born_in_chaos_v1:black_argillite_stairs	Black Argillite Stairs		recipe crafting_shaped×1, stonecutting×1 [born_in_chaos_v1:black_argillite_sk (+1)]; mined born_in_chaos_v1:black_argillite_stairs
+item	born_in_chaos_v1:black_argillite_stairs_n	Cursed Black Argillite Stairs
+item	born_in_chaos_v1:black_argillite_wall	Black Argillite Wall		recipe crafting_shaped×1, stonecutting×1 [born_in_chaos_v1:black_argillite_wk (+1)]; mined born_in_chaos_v1:black_argillite_wall
+item	born_in_chaos_v1:black_argillite_wall_n	Cursed Black Argillite Wall
+item	born_in_chaos_v1:black_argillitepressureplate	Black Argillite Pressure Plate		recipe crafting_shaped×1 [born_in_chaos_v1:black_argillite_pressure_plate_k]; mined born_in_chaos_v1:black_argillitepressureplate
+item	born_in_chaos_v1:bloody_gadfly_eye	Bloody Gadfly Eye	nutrition 1, saturation 0	loot born_in_chaos_v1:entities/bloody_gadfly
+item	born_in_chaos_v1:bloody_gadfly_spawn_egg	Bloody Gadfly Spawn Egg
+item	born_in_chaos_v1:bone_handle	Bone Handle		recipe crafting_shaped×1 [born_in_chaos_v1:bone_handle_k]	14: born_in_chaos_v1:dark_ritual_dagger_k, born_in_chaos_v1:frostbitten_blade_craft (+12)
+item	born_in_chaos_v1:bone_heart	Bone Heart		recipe crafting_shaped×1 [born_in_chaos_v1:bone_heart_k]	2: born_in_chaos_v1:dark_atrium_craft, cataclysm:bone_reptile_chestplate
+item	born_in_chaos_v1:bone_imp_minion_spawn_egg	Bone Imp Spawn Egg
+item	born_in_chaos_v1:bone_imp_spawn_egg	Bone Imp Spawn Egg
+item	born_in_chaos_v1:bonescaller_not_despawn_spawn_egg	Bonescaller Spawn Egg
+item	born_in_chaos_v1:bonescaller_spawn_egg	Bonescaller Spawn Egg
+item	born_in_chaos_v1:bonescaller_staff	Bonescaller Staff	durability 150	recipe crafting_shaped×1 [born_in_chaos_v1:staffofthe_summoner_k]
+item	born_in_chaos_v1:bottle_of_magical_energy	Bottle of Magical Energy	nutrition 0, saturation 0
+item	born_in_chaos_v1:bundle_of_bones	Bundle of Bones		recipe crafting_shaped×1 [born_in_chaos_v1:bundleof_bones_l]; mined born_in_chaos_v1:bundle_of_bones	1: born_in_chaos_v1:bundleof_bones_k
+item	born_in_chaos_v1:burythemall_icon	Bury them all
+item	born_in_chaos_v1:c_black_argillite_brick_n	Cursed Cracked Black Argillite Brick
+item	born_in_chaos_v1:caramel_pepper	Caramel Pepper	nutrition 3, saturation 6	mined born_in_chaos_v1:mrspumpkin_d; loot born_in_chaos_v1:entities/pumpkin_bruiser, born_in_chaos_v1:entities/pumpkin_dunce, born_in_chaos_v1:entities/senor_pumpkin (+1)	1: born_in_chaos_v1:eternalcandy_craft
+item	born_in_chaos_v1:carrot_sword	Carrot Sword	durability 600, attack_damage +5.5 mainhand, attack_speed -2.4 mainhand, epicfight_poise:poise_damage +110 mainhand, epicfight_poise:stance_damage +6 mainhand	recipe smithing_transform×1 [born_in_chaos_v1:carrotsword_craft]
+item	born_in_chaos_v1:carved_black_argillite	Carved Black Argillite		recipe stonecutting×1 [born_in_chaos_v1:carved_black_argillite_k]; mined born_in_chaos_v1:carved_black_argillite
+item	born_in_chaos_v1:carved_black_argillite_n	Cursed Carved Black Argillite
+item	born_in_chaos_v1:chaos_component	Chaos Component			1: born_in_chaos_v1:transmuting_elixirkraft
+item	born_in_chaos_v1:chaos_icon	Chaos Icon
+item	born_in_chaos_v1:charmof_endurance	Charm of Endurance	durability 5	loot born_in_chaos_v1:entities/missionary_raider, born_in_chaos_v1:entities/missioner
+item	born_in_chaos_v1:charmof_fury	Charm of Fury	durability 5	loot born_in_chaos_v1:entities/missionary_raider, born_in_chaos_v1:entities/missioner
+item	born_in_chaos_v1:charmof_power	Charm of Strength	durability 5	loot born_in_chaos_v1:entities/missionary_raider, born_in_chaos_v1:entities/missioner
+item	born_in_chaos_v1:charmof_resistance	Charm of Resistance	durability 5	loot born_in_chaos_v1:entities/missionary_raider, born_in_chaos_v1:entities/missioner
+item	born_in_chaos_v1:charmof_stealth	Charm of Stealth	durability 5	loot born_in_chaos_v1:entities/missionary_raider, born_in_chaos_v1:entities/missioner
+item	born_in_chaos_v1:chipped_black_argillite_brick	Cracked Black Argillite Brick		recipe smelting×1, stonecutting×2 [born_in_chaos_v1:chipped_black_argillite_brick_k (+2)]; mined born_in_chaos_v1:chipped_black_argillite_brick
+item	born_in_chaos_v1:chocolate_heart	Chocolate Heart	nutrition 3, saturation 6	mined born_in_chaos_v1:mrspumpkin_d; loot born_in_chaos_v1:entities/pumpkin_bruiser, born_in_chaos_v1:entities/pumpkin_dunce, born_in_chaos_v1:entities/senor_pumpkin (+1)	1: born_in_chaos_v1:eternalcandy_craft
+item	born_in_chaos_v1:closed_hound_trap	Closed Hound Trap
+item	born_in_chaos_v1:cobweb_cover	Cobweb Cover		recipe crafting_shaped×1 [born_in_chaos_v1:cobwebcover_craft]; mined born_in_chaos_v1:cobweb_cover	1: born_in_chaos_v1:webbed_cobblestone_craft
+item	born_in_chaos_v1:coffee_candy	Coffee Candy	nutrition 3, saturation 6	mined born_in_chaos_v1:mrspumpkin_d; loot born_in_chaos_v1:entities/pumpkin_bruiser, born_in_chaos_v1:entities/pumpkin_dunce, born_in_chaos_v1:entities/senor_pumpkin (+1)	1: born_in_chaos_v1:eternalcandy_craft
+item	born_in_chaos_v1:controlled_baby_skeleton_spawn_egg	Controlled Baby Skeleton Spawn Egg
+item	born_in_chaos_v1:controlled_spiritual_assistant_spawn_egg	Controlled Baby Skeleton Spawn Egg
+item	born_in_chaos_v1:corpse_fish_spawn_egg	Corpse Fish Spawn Egg
+item	born_in_chaos_v1:corpse_fly_spawn_egg	Corpse Fly Spawn Egg
+item	born_in_chaos_v1:corpse_maggot	Corpse Maggot	nutrition 1, saturation 2	loot born_in_chaos_v1:entities/bloody_gadfly, born_in_chaos_v1:entities/corpse_fly, born_in_chaos_v1:entities/maggot (+1)	4: born_in_chaos_v1:fried_maggot_k, born_in_chaos_v1:fried_maggot_k_2 (+2)
+item	born_in_chaos_v1:creepy_cookies_with_milk	Creepy Cookies With Milk	nutrition 4, saturation 8.8	recipe crafting_shapeless×1 [born_in_chaos_v1:creepy_cookies_with_milk_craft]
+item	born_in_chaos_v1:creepy_gift	Creepy Gift
+item	born_in_chaos_v1:creepy_nutcracker	Creepy Nutcracker		recipe crafting_shaped×1 [born_in_chaos_v1:creepy_nutcracker_craft]; mined born_in_chaos_v1:creepy_nutcracker
+item	born_in_chaos_v1:cultivated_pumpkin	Cultivated Pumpkin		recipe crafting_shapeless×1 [born_in_chaos_v1:cultivated_pumpkin_k]; mined born_in_chaos_v1:cultivated_pumpkin; loot minecraft:chests/shater	5: born_in_chaos_v1:cultivated_pumpkink_2, born_in_chaos_v1:cultivated_pumpkink_3 (+3)
+item	born_in_chaos_v1:cursed_scarlet_ornate_glass_pane	Cursed Scarlet Ornate Glass Pane
+item	born_in_chaos_v1:damned_demomans_hat_helmet	Damned Demoman's Hat	durability 330, armor +2 head, armor_toughness +0 head, epicfight_poise:poise +8 head	loot born_in_chaos_v1:entities/skeleton_demoman
+item	born_in_chaos_v1:dark_atrium	Dark Atrium		recipe crafting_shaped×1 [born_in_chaos_v1:dark_atrium_craft]
+item	born_in_chaos_v1:dark_charge	Dark Charge		recipe crafting_shapeless×1 [born_in_chaos_v1:darkcharge_k]
+item	born_in_chaos_v1:dark_grid	Dark Grid		recipe crafting_shaped×1 [born_in_chaos_v1:dark_grid_k]; mined born_in_chaos_v1:dark_grid
+item	born_in_chaos_v1:dark_ice	Dark Ice
+item	born_in_chaos_v1:dark_metal_armor_boots	Dark Metal Boots	durability 650, armor +3 feet, armor_toughness +5 feet, knockback_resistance +0.1 feet, epicfight:stamina -0.75 feet, epicfight_poise:poise +12 feet	recipe smithing_transform×1 [born_in_chaos_v1:armor_plate_from_dark_metal_k_5]	2: cataclysm:smithing/cursium_boots, eternal_hunts:soul_boots
+item	born_in_chaos_v1:dark_metal_armor_chestplate	Dark Metal Chestplate	durability 800, armor +10 chest, armor_toughness +5 chest, knockback_resistance +0.1 chest, epicfight:stamina -3.75 chest, epicfight_poise:poise +40 chest, integrated_superheroes:ability_damage +20% chest	recipe smithing_transform×1 [born_in_chaos_v1:armor_plate_from_dark_metal_k_3]	3: cataclysm:smithing/cursium_chestplate, eternal_hunts:soul_chestplate (+1)
+item	born_in_chaos_v1:dark_metal_armor_helmet	Dark Metal Helmet	durability 550, armor +4 head, armor_toughness +5 head, knockback_resistance +0.1 head, epicfight:stamina -1.5 head, epicfight_poise:poise +15 head, integrated_superheroes:ability_damage +8% head	recipe smithing_transform×1 [born_in_chaos_v1:armor_plate_from_dark_metal_k_2]	2: cataclysm:smithing/cursium_helmet, eternal_hunts:soul_helmet
+item	born_in_chaos_v1:dark_metal_armor_leggings	Dark Metal Leggings	durability 750, armor +7 legs, armor_toughness +5 legs, knockback_resistance +0.1 legs, epicfight:stamina -3 legs, epicfight_poise:poise +28 legs, integrated_superheroes:ability_damage +8% legs	recipe smithing_transform×1 [born_in_chaos_v1:armor_plate_from_dark_metal_k_4]	2: cataclysm:smithing/cursium_leggings, eternal_hunts:soul_leggings
+item	born_in_chaos_v1:dark_metal_block	Dark Metal Block		recipe crafting_shaped×1 [born_in_chaos_v1:dark_metal_block_k]; mined born_in_chaos_v1:dark_metal_block	3: born_in_chaos_v1:darkmetalblockk_2, born_in_chaos_v1:great_dark_crusher_k (+1)
+item	born_in_chaos_v1:dark_metal_deposit	Dark Metal Deposit		mined born_in_chaos_v1:dark_metal_deposit
+item	born_in_chaos_v1:dark_metal_ingot	Dark Metal Ingot		recipe blasting×1, crafting_shaped×1, crafting_shapeless×1 [born_in_chaos_v1:dark_metal_nugget_craft_2 (+2)]	30: advanced_ae:eaelargeappupgrade, advanced_ae:smallappupgrade (+28)
+item	born_in_chaos_v1:dark_metal_nugget	Dark Metal Nugget		recipe blasting×1, crafting_shapeless×1 [born_in_chaos_v1:dark_metal_nugget_craft (+1)]	15: born_in_chaos_v1:bone_handle_k, born_in_chaos_v1:dark_metal_nugget_craft_2 (+13)
+item	born_in_chaos_v1:dark_ritual_dagger	Dark Ritual Dagger	durability 700, attack_damage +5 mainhand, attack_speed -2 mainhand, epicfight_poise:poise_damage +50 mainhand, epicfight_poise:stance_damage +4 mainhand	recipe crafting_shaped×1 [born_in_chaos_v1:dark_ritual_dagger_k]; loot minecraft:chests/chest_level_3
+item	born_in_chaos_v1:dark_rod	Dark Rod		loot born_in_chaos_v1:entities/dark_vortex, minecraft:chests/chest_level_3	2: born_in_chaos_v1:bone_handle_k, born_in_chaos_v1:darkcharge_k
+item	born_in_chaos_v1:dark_stained_glass	Ornate Glass		recipe crafting_shaped×1 [born_in_chaos_v1:dark_stained_glass_k]; mined born_in_chaos_v1:dark_stained_glass	1: born_in_chaos_v1:dark_stained_glass_panel_k
+item	born_in_chaos_v1:dark_stained_glass_panel	Ornate Glass Pane		recipe crafting_shaped×1 [born_in_chaos_v1:dark_stained_glass_panel_k]; mined born_in_chaos_v1:dark_stained_glass_panel
+item	born_in_chaos_v1:dark_upgrade	Smithing Template		recipe crafting_shaped×1 [born_in_chaos_v1:darkupgradek]; loot born_in_chaos_v1:entities/fallen_chaos_knight, cataclysm_of_chaos:chests/chaos_cache, minecraft:chests/basic_chest (+5)	7: born_in_chaos_v1:armor_plate_from_dark_metal_k_2, born_in_chaos_v1:armor_plate_from_dark_metal_k_3 (+5)
+item	born_in_chaos_v1:dark_vortex_spawn_egg	Dark Vortex Spawn Egg
+item	born_in_chaos_v1:darkwarblade	Dark Warblade	durability 4000, attack_damage +19 mainhand, attack_speed -3.2 mainhand, epicfight:stamina -4.5 mainhand, epicfight_poise:poise_damage +300 mainhand, epicfight_poise:stance_damage +15 mainhand	recipe crafting_shaped×1 [born_in_chaos_v1:great_dark_crusher_k]	1: cataclysm:the_incinerator
+item	born_in_chaos_v1:death_totem	Death Totem		recipe crafting_shaped×1 [born_in_chaos_v1:death_totem_k]; loot born_in_chaos_v1:entities/supreme_bonescaller_stage_2, minecraft:chests/chest_level_3	1: cataclysm:netherite_effigy
+item	born_in_chaos_v1:decaying_zombie_not_despawn_spawn_egg	Decaying Zombie Spawn Egg
+item	born_in_chaos_v1:decaying_zombie_spawn_egg	Decaying Zombie Spawn Egg
+item	born_in_chaos_v1:deceived_hopes_icon	Deceived Hopes Icon
+item	born_in_chaos_v1:decrepit_skeleton_spawn_egg	Decrepit Skeleton Spawn Egg
+item	born_in_chaos_v1:diamond_termite_shard	Diamond Termite Shard		loot born_in_chaos_v1:entities/diamond_termite	1: born_in_chaos_v1:diamond_thermite_shard_k
+item	born_in_chaos_v1:diamond_termite_spawn_egg	Diamond Termite Spawn Egg
+item	born_in_chaos_v1:dire_hound_leader_spawn_egg	Dire Hound Leader Spawn Egg
+item	born_in_chaos_v1:door_knight_not_despawn_spawn_egg	Door Knight Spawn Egg
+item	born_in_chaos_v1:door_knight_spawn_egg	Door Knight Spawn Egg
+item	born_in_chaos_v1:double_troubleicon	Double Troubleicon
+item	born_in_chaos_v1:dread_hound_not_despawn_spawn_egg	Dread Hound Spawn Egg
+item	born_in_chaos_v1:dread_hound_spawn_egg	Dread Hound Spawn Egg
+item	born_in_chaos_v1:elixir_of_vampirism	Elixir of Vampirism	nutrition 0, saturation 0
+item	born_in_chaos_v1:elixirof_ice_barrier	Elixir of Ice Barrier	nutrition 0, saturation 0
+item	born_in_chaos_v1:elixirof_insect_protection	Elixir of Insect Protection	nutrition 0, saturation 0
+item	born_in_chaos_v1:elixirof_wither_resistance	Elixir of Wither Resistance	nutrition 0, saturation 0
+item	born_in_chaos_v1:empty_fel_lamp	Empty Fel Lamp			1: born_in_chaos_v1:fel_lamp_k
+item	born_in_chaos_v1:eternal_candy	Et er na l  C an dy	nutrition 3, saturation 8.4	recipe crafting_shaped×1 [born_in_chaos_v1:eternalcandy_craft]
+item	born_in_chaos_v1:ethereal_spirit	Ethereal Spirit		loot born_in_chaos_v1:entities/dark_vortex, born_in_chaos_v1:entities/infernal_spirit, born_in_chaos_v1:entities/missionary_raider (+7)	7: born_in_chaos_v1:death_totem_k, born_in_chaos_v1:fel_lamp_k (+5)
+item	born_in_chaos_v1:evil_carved_pumpkin	Evil Carved Pumpkin		mined born_in_chaos_v1:evil_carved_pumpkin	2: born_in_chaos_v1:flaming_evil_pumpkin_k, born_in_chaos_v1:infernal_evil_pumpkink
+item	born_in_chaos_v1:evilometer	Evilometer		recipe crafting_shaped×1 [born_in_chaos_v1:evilometer_craft]
+item	born_in_chaos_v1:excessflyswattericon	Excessflyswattericon
+item	born_in_chaos_v1:exorcism_icon	Exorcism Icon
+item	born_in_chaos_v1:fallen_chaos_knight_spawn_egg	Fallen Chaos Knight Spawn Egg
+item	born_in_chaos_v1:fangofthe_hound_leader	Fang of the Hound Leader		loot born_in_chaos_v1:entities/dire_hound_leader	1: born_in_chaos_v1:houndtrapk
+item	born_in_chaos_v1:fel_lamp	Fel Lamp		recipe crafting_shaped×1 [born_in_chaos_v1:fel_lamp_k]; loot born_in_chaos_v1:entities/pumpkinhead
+item	born_in_chaos_v1:fel_soil	Fel Soil		recipe crafting_shaped×1 [born_in_chaos_v1:smoldering_infernal_ember_craft]
+item	born_in_chaos_v1:fel_soil_destructible	Fel Soil
+item	born_in_chaos_v1:felsteed_spawn_egg	Felsteed Spawn Egg
+item	born_in_chaos_v1:fire_dust	Fire Light Dust		loot born_in_chaos_v1:entities/bone_imp, born_in_chaos_v1:entities/bone_imp_2, born_in_chaos_v1:entities/firelight (+3)	10: born_in_chaos_v1:fire_dust_k_1, born_in_chaos_v1:fire_dust_k_2 (+8)
+item	born_in_chaos_v1:fired_black_argillite	Fired Black Argillite		recipe smelting×1 [born_in_chaos_v1:fired_black_argillite_k]; mined born_in_chaos_v1:fired_black_argillite	16: born_in_chaos_v1:argillite_lamp_k, born_in_chaos_v1:black_argillite_brick_k (+14)
+item	born_in_chaos_v1:fired_black_argillite_n	Cursed Fired Black Argillite
+item	born_in_chaos_v1:firelight_not_despawn_spawn_egg	Firelight Spawn Egg
+item	born_in_chaos_v1:firelight_spawn_egg	Firelight Spawn Egg
+item	born_in_chaos_v1:flaming_evil_pumpkin	Flaming Evil Pumpkin		recipe crafting_shapeless×1 [born_in_chaos_v1:flaming_evil_pumpkin_k]; mined born_in_chaos_v1:flaming_evil_pumpkin; loot born_in_chaos_v1:entities/seared_spirit, born_in_chaos_v1:entities/seared_spirit_not_despawn	1: born_in_chaos_v1:infernal_evil_pumpkin_k_2
+item	born_in_chaos_v1:fragile_scorched_boards	Fragile Scorched Planks		mined born_in_chaos_v1:fragile_scorched_boards
+item	born_in_chaos_v1:fried_maggot	Fried Maggot	nutrition 2, saturation 2.8	recipe campfire_cooking×1, smelting×1, smoking×1 [born_in_chaos_v1:fried_maggot_k (+2)]
+item	born_in_chaos_v1:frostbitten_blade	Frostbitten Blade	durability 1100, attack_damage +5 mainhand, attack_speed -2.6 mainhand, epicfight_poise:poise_damage +110 mainhand, epicfight_poise:stance_damage +6 mainhand	recipe crafting_shaped×1 [born_in_chaos_v1:frostbitten_blade_craft]	1: born_in_chaos_v1:icy_sweetness_craft
+item	born_in_chaos_v1:fused_bone	Fused Bone			3: born_in_chaos_v1:bone_heart_k, born_in_chaos_v1:fused_bone_k (+1)
+item	born_in_chaos_v1:glutton_fish_spawn_egg	Glutton Fish Spawn Egg
+item	born_in_chaos_v1:gnawed_bones	Gnawed Bones		mined born_in_chaos_v1:gnawed_bones; loot born_in_chaos_v1:entities/dire_hound_leader, born_in_chaos_v1:entities/dread_hound, born_in_chaos_v1:entities/dread_hound_not_despawn	2: born_in_chaos_v1:gnawed_bones_k, cataclysm:bone_reptile_chestplate
+item	born_in_chaos_v1:good_demoman_icon	Good Demoman Icon
+item	born_in_chaos_v1:gravestone_icon	Gravestone Icon
+item	born_in_chaos_v1:great_reaper_axe	Great Reaper Axe	durability 1100, attack_damage +9 mainhand, attack_speed -3 mainhand, epicfight:stamina -3 mainhand, epicfight_poise:poise_damage +200 mainhand, epicfight_poise:stance_damage +10 mainhand	recipe crafting_shaped×1 [born_in_chaos_v1:great_reaper_ax_k]; loot minecraft:chests/chest_level_3
+item	born_in_chaos_v1:green_stained_glass	Green Ornate Glass		recipe crafting_shaped×1 [born_in_chaos_v1:green_stained_glass_k]; mined born_in_chaos_v1:green_stained_glass	1: born_in_chaos_v1:green_stained_glass_panel_k
+item	born_in_chaos_v1:green_stained_glass_panel	Green Ornate Glass Pane		recipe crafting_shaped×1 [born_in_chaos_v1:green_stained_glass_panel_k]; mined born_in_chaos_v1:green_stained_glass_panel
+item	born_in_chaos_v1:gummy_vampire_teeth	Gummy Vampire Teeth	nutrition 3, saturation 6	mined born_in_chaos_v1:mrspumpkin_d; loot born_in_chaos_v1:entities/pumpkin_bruiser, born_in_chaos_v1:entities/pumpkin_dunce, born_in_chaos_v1:entities/senor_pumpkin (+1)	1: born_in_chaos_v1:eternalcandy_craft
+item	born_in_chaos_v1:hats	Hats
+item	born_in_chaos_v1:holiday_candy	Holiday Candy	nutrition 2, saturation 8	mined born_in_chaos_v1:mrspumpkin_d; loot born_in_chaos_v1:entities/pumpkin_bruiser, born_in_chaos_v1:entities/pumpkin_dunce, born_in_chaos_v1:entities/pumpkinhead (+2)	3: born_in_chaos_v1:sweet_axe_craft, born_in_chaos_v1:sweet_sword_craft (+1)
+item	born_in_chaos_v1:hound_trap	Hound Trap		recipe crafting_shaped×1 [born_in_chaos_v1:houndtrapk]; mined born_in_chaos_v1:closed_hound_trap, born_in_chaos_v1:hound_trap
+item	born_in_chaos_v1:icy_sweetness	Icy Sweetness	durability 2000, attack_damage +5 mainhand, attack_speed -2.6 mainhand, epicfight_poise:poise_damage +110 mainhand, epicfight_poise:stance_damage +6 mainhand	recipe smithing_transform×1 [born_in_chaos_v1:icy_sweetness_craft]
+item	born_in_chaos_v1:infected_deepslate_diamond_ore	Infected Diamond Ore
+item	born_in_chaos_v1:infected_diamond_ore	Infected Diamond Ore
+item	born_in_chaos_v1:infernal_evil_pumpkin	Infernal Evil Pumpkin		recipe crafting_shapeless×2 [born_in_chaos_v1:infernal_evil_pumpkin_k_2 (+1)]; mined born_in_chaos_v1:infernal_evil_pumpkin; loot born_in_chaos_v1:entities/infernal_spirit	1: born_in_chaos_v1:rotteninfernalpumpkin_craft
+item	born_in_chaos_v1:infernal_evil_pumpkin_s	Infernal Evil Pumpkin
+item	born_in_chaos_v1:infernal_medicine_icon	Infernal Medicine Icon
+item	born_in_chaos_v1:infernal_spirit_spawn_egg	Infernal Spirit Spawn Egg
+item	born_in_chaos_v1:intoxicatind_bomb	Intoxicating Bomb		recipe crafting_shapeless×1 [born_in_chaos_v1:intoxicatind_bomb_k]
+item	born_in_chaos_v1:intoxicating_dagger	Intoxicating Dagger	durability 1100, attack_damage +5 mainhand, attack_speed -2 mainhand, epicfight_poise:poise_damage +50 mainhand, epicfight_poise:stance_damage +4 mainhand	recipe crafting_shaped×1 [born_in_chaos_v1:intoxicating_dagger_k]; loot born_in_chaos_v1:entities/zombie_clown, born_in_chaos_v1:entities/zombie_clown_not_despawn, minecraft:chests/shater
+item	born_in_chaos_v1:intoxicating_decoction	Intoxicating Decoction	nutrition 0, saturation 0	loot born_in_chaos_v1:entities/zombie_clown, born_in_chaos_v1:entities/zombie_clown_not_despawn, minecraft:chests/shater	3: born_in_chaos_v1:intoxicatind_bomb_k, born_in_chaos_v1:intoxicating_dagger_k (+1)
+item	born_in_chaos_v1:killer_rabbit_ears_helmet	Killer Rabbit Ears	durability 220, armor +2 head, armor_toughness +0 head, epicfight_poise:poise +8 head	loot minecraft:chests/shater
+item	born_in_chaos_v1:krampus_henchman_spawn_egg	Krampus Henchman Spawn Egg
+item	born_in_chaos_v1:krampus_horn	Krampus Horn		loot born_in_chaos_v1:entities/krampus	1: born_in_chaos_v1:stormcallers_horn_craft
+item	born_in_chaos_v1:krampus_spawn_egg	Krampus Spawn Egg
+item	born_in_chaos_v1:krampuss_bag	Krampus's Bag		loot born_in_chaos_v1:entities/krampus
+item	born_in_chaos_v1:lifestealer_bone	Lifestealer Bone		loot born_in_chaos_v1:entities/lifestealer_true_form	1: born_in_chaos_v1:dark_atrium_craft
+item	born_in_chaos_v1:lifestealer_skull	Lifestealer Skull		mined born_in_chaos_v1:lifestealer_skull; loot born_in_chaos_v1:entities/lifestealer_true_form
+item	born_in_chaos_v1:lifestealer_spawn_egg	Lifestealer Spawn Egg
+item	born_in_chaos_v1:lifestealer_true_form_spawn_egg	Lifestealer Spawn Egg
+item	born_in_chaos_v1:lifeturnedouttobeacomedyicon	Lifeturnedouttobeacomedyicon
+item	born_in_chaos_v1:lord_pumpkinhead_head_spawn_egg	Lord Pumpkinhead Spawn Egg
+item	born_in_chaos_v1:lord_pumpkinhead_icon	Lord Pumpkinhead Icon
+item	born_in_chaos_v1:lord_pumpkinhead_spawn_egg	Lord Pumpkinhead Spawn Egg
+item	born_in_chaos_v1:lord_pumpkinhead_withouta_horse_spawn_egg	Lord Pumpkinhead Spawn Egg
+item	born_in_chaos_v1:lord_pumpkinheads_empty_lamp	Lord Pumpkinhead's Empty Lamp			1: born_in_chaos_v1:lordpumpkinheadslampk
+item	born_in_chaos_v1:lord_pumpkinheads_hat_helmet	Lord Pumpkinhead's Hat	durability 3300, armor +3 head, armor_toughness +1.5 head, epicfight:stamina -0.75 head, epicfight_poise:poise +12 head	loot born_in_chaos_v1:entities/lord_pumpkinhead_head
+item	born_in_chaos_v1:lord_pumpkinheads_lamp	Lord Pumpkinhead's Lamp		recipe crafting_shaped×1 [born_in_chaos_v1:lordpumpkinheadslampk]; loot born_in_chaos_v1:entities/lord_pumpkinhead_head
+item	born_in_chaos_v1:lord_the_headless_spawn_egg	Lord The Headless Spawn Egg
+item	born_in_chaos_v1:lords_felsteed_spawn_egg	Lord's Felsteed Spawn Egg
+item	born_in_chaos_v1:maggot_spawn_egg	Corpse Maggot Spawn Egg
+item	born_in_chaos_v1:magical_holiday_candy	Magical Holiday Candy	nutrition 2, saturation 20	mined born_in_chaos_v1:mrspumpkin_d; loot born_in_chaos_v1:entities/lord_pumpkinhead_head
+item	born_in_chaos_v1:magicskull	Magicskull
+item	born_in_chaos_v1:marigolds	Marigolds		mined born_in_chaos_v1:marigolds; loot born_in_chaos_v1:entities/spirit_guide	4: ars_unification:crush/mekanism/crushing/biofuel/small_flowers, born_in_chaos_v1:marigolds_k (+2)
+item	born_in_chaos_v1:mesh_door	Mesh Door		mined born_in_chaos_v1:mesh_door; loot born_in_chaos_v1:entities/door_knight, born_in_chaos_v1:entities/door_knight_not_despawn
+item	born_in_chaos_v1:mint_candy	Mint Candy	nutrition 1, saturation 4	recipe crafting_shaped×1 [born_in_chaos_v1:mint_candy_k]; mined born_in_chaos_v1:mrspumpkin_d; loot born_in_chaos_v1:entities/pumpkin_bruiser, born_in_chaos_v1:entities/pumpkin_dunce, born_in_chaos_v1:entities/senor_pumpkin (+1)	1: born_in_chaos_v1:eternalcandy_craft
+item	born_in_chaos_v1:mint_ice_cream	Mint Ice Cream	nutrition 3, saturation 6	recipe crafting_shaped×1 [born_in_chaos_v1:minticecream_k]; mined born_in_chaos_v1:mrspumpkin_d; loot born_in_chaos_v1:entities/pumpkin_bruiser, born_in_chaos_v1:entities/pumpkin_dunce, minecraft:chests/shater
+item	born_in_chaos_v1:missionary_hat_helmet	Missionary Hat	durability 440, armor +3 head, armor_toughness +0.5 head, epicfight:stamina -0.75 head, epicfight_poise:poise +12 head	loot born_in_chaos_v1:entities/missionary_raider, born_in_chaos_v1:entities/missioner
+item	born_in_chaos_v1:missionary_raider_spawn_egg	Missionary Spawn Egg
+item	born_in_chaos_v1:missionaryicon	Missionary icon
+item	born_in_chaos_v1:missioner_spawn_egg	Missionary Spawn Egg
+item	born_in_chaos_v1:monster_flesh	Monster Flesh	nutrition 6, saturation 1.2, attack_damage +3 mainhand, attack_speed -2.4 mainhand, epicfight_poise:poise_damage +110 mainhand, epicfight_poise:stance_damage +6 mainhand	loot born_in_chaos_v1:entities/dire_hound_leader, born_in_chaos_v1:entities/dread_hound, born_in_chaos_v1:entities/dread_hound_not_despawn (+7)	3: born_in_chaos_v1:smoked_monster_flesh_k, born_in_chaos_v1:smoked_monster_flesh_k_2 (+1)
+item	born_in_chaos_v1:monster_skin	Monster Skin		loot born_in_chaos_v1:entities/dire_hound_leader, born_in_chaos_v1:entities/dread_hound, born_in_chaos_v1:entities/dread_hound_not_despawn (+5)	6: born_in_chaos_v1:armor_plate_from_dark_metal_k, born_in_chaos_v1:monster_skin_k (+4)
+item	born_in_chaos_v1:monstrous_easter_egg	Monstrous Easter Egg		loot minecraft:chests/shater
+item	born_in_chaos_v1:mossy_black_argillite_brick	Mossy Black Argillite Brick		recipe crafting_shapeless×1 [born_in_chaos_v1:mossy_black_argillite_brick_k]; mined born_in_chaos_v1:mossy_black_argillite_brick
+item	born_in_chaos_v1:mossy_black_argillite_brick_n	Cursed Mossy Black Argillite Brick
+item	born_in_chaos_v1:mother_spider_spawn_egg	Spiders Mother Spawn Egg
+item	born_in_chaos_v1:mr_pumpkin_controlled_spawn_egg	Mr. Pumpkin Spawn Egg
+item	born_in_chaos_v1:mr_pumpkin_spawn_egg	Mr. Pumpkin Spawn Egg
+item	born_in_chaos_v1:mrs_pumpkin_spawn_egg	Mrs Pumpkin Spawn Egg
+item	born_in_chaos_v1:nightmare_claw	Nightmare Claw		loot born_in_chaos_v1:entities/nightmare_stalker, minecraft:chests/chest_level_2, minecraft:chests/chest_level_3	4: born_in_chaos_v1:dark_ritual_dagger_k, born_in_chaos_v1:nightmare_scythe_k (+2)
+item	born_in_chaos_v1:nightmare_mantleofthe_night_boots	Nightmare Boots	durability 390, armor +2 feet, armor_toughness +1 feet, epicfight_poise:poise +8 feet	recipe crafting_shaped×1 [born_in_chaos_v1:nightmare_boots_k]	1: eternal_hunts:soul_boots
+item	born_in_chaos_v1:nightmare_mantleofthe_night_chestplate	Nightmare Robe	durability 480, armor +7 chest, armor_toughness +1 chest, epicfight:stamina -1.5 chest, epicfight_poise:poise +28 chest	recipe crafting_shaped×1 [born_in_chaos_v1:nightmare_robe_k]	2: eternal_hunts:soul_chestplate, eternal_hunts:soul_elytra_chestplate
+item	born_in_chaos_v1:nightmare_mantleofthe_night_helmet	Nightmare Mask	durability 330, armor +4 head, armor_toughness +1 head, epicfight:stamina -1.5 head, epicfight_poise:poise +15 head, integrated_superheroes:ability_damage +8% head	recipe crafting_shaped×1 [born_in_chaos_v1:nightmare_mask_k]	1: eternal_hunts:soul_helmet
+item	born_in_chaos_v1:nightmare_mantleofthe_night_leggings	Nightmare Pants	durability 450, armor +6 legs, armor_toughness +1 legs, epicfight:stamina -2.25 legs, epicfight_poise:poise +24 legs	recipe crafting_shaped×1 [born_in_chaos_v1:nightmare_pantsk]	1: eternal_hunts:soul_leggings
+item	born_in_chaos_v1:nightmare_scythe	Nightmare Scythe	durability 700, attack_damage +8 mainhand, attack_speed -2.9 mainhand, epicfight:stamina -3 mainhand, epicfight_poise:poise_damage +200 mainhand, epicfight_poise:stance_damage +10 mainhand	recipe crafting_shaped×1 [born_in_chaos_v1:nightmare_scythe_k]; loot minecraft:chests/chest_level_3
+item	born_in_chaos_v1:nightmare_stalker_skull	Nightmare Stalker Skull		mined born_in_chaos_v1:nightmare_stalker_skull; loot born_in_chaos_v1:entities/nightmare_stalker	2: born_in_chaos_v1:nightmare_mask_k, born_in_chaos_v1:nightmarestalkerskullk
+item	born_in_chaos_v1:nightmare_stalker_spawn_egg	Nightmare Stalker Spawn Egg
+item	born_in_chaos_v1:nut_hammer	Nut Hammer	durability 250, attack_damage +4 mainhand, attack_speed -2.7 mainhand, epicfight:stamina -1.5 mainhand, epicfight_poise:poise_damage +150 mainhand, epicfight_poise:stance_damage +8 mainhand	recipe crafting_shaped×1 [born_in_chaos_v1:nut_hammer_craft]
+item	born_in_chaos_v1:orange_stained_glass	Orange Ornate Glass		recipe crafting_shaped×1 [born_in_chaos_v1:orange_stained_glass_k]; mined born_in_chaos_v1:orange_stained_glass	1: born_in_chaos_v1:orange_stained_glass_panel_k
+item	born_in_chaos_v1:orange_stained_glass_panel	Orange Ornate Glass Pane		recipe crafting_shaped×1 [born_in_chaos_v1:orange_stained_glass_panel_k]; mined born_in_chaos_v1:orange_stained_glass_panel
+item	born_in_chaos_v1:orbofthe_summoner	Orb of the Summoner		loot born_in_chaos_v1:entities/bonescaller, born_in_chaos_v1:entities/bonescaller_not_despawn, born_in_chaos_v1:entities/missionary_raider (+2)	4: born_in_chaos_v1:fel_lamp_k, born_in_chaos_v1:lordpumpkinheadslampk (+2)
+item	born_in_chaos_v1:permafrost_shard	Permafrost Shard		loot born_in_chaos_v1:entities/krampus, born_in_chaos_v1:entities/krampus_henchman	5: born_in_chaos_v1:creepy_nutcracker_craft, born_in_chaos_v1:creepy_snowman_head_craft (+3)
+item	born_in_chaos_v1:phantom_bomb	Phantom Bomb		recipe crafting_shaped×1 [born_in_chaos_v1:phantom_bomb_k]
+item	born_in_chaos_v1:phantom_creeper_copy_spawn_egg	Phantom Creeper Spawn Egg
+item	born_in_chaos_v1:phantom_creeper_spawn_egg	Phantom Creeper Spawn Egg
+item	born_in_chaos_v1:phantom_powder	Phantom Powder		loot born_in_chaos_v1:entities/phantom_creeper_copy	3: born_in_chaos_v1:phantom_bomb_k, born_in_chaos_v1:phantom_powder_k (+1)
+item	born_in_chaos_v1:pieceofdarkmetal	Piece of Dark Metal		recipe crafting_shapeless×1 [born_in_chaos_v1:pileof_dark_metal_k_2]; mined born_in_chaos_v1:dark_metal_deposit; loot born_in_chaos_v1:entities/barrel_zombie, born_in_chaos_v1:entities/bonescaller, born_in_chaos_v1:entities/bonescaller_not_despawn (+18)	2: born_in_chaos_v1:dark_metal_nugget_craft_4, born_in_chaos_v1:pileof_dark_metal_d
+item	born_in_chaos_v1:pile_of_skulls	Pile of Skulls		recipe crafting_shaped×1 [born_in_chaos_v1:pileof_skulls_k]; mined born_in_chaos_v1:pile_of_skulls	1: born_in_chaos_v1:pileof_skulls_k_2
+item	born_in_chaos_v1:pileof_dark_metal	Pile of Dark Metal		recipe crafting_shaped×1 [born_in_chaos_v1:pileof_dark_metal_d]; loot born_in_chaos_v1:entities/fallen_chaos_knight, born_in_chaos_v1:entities/missionary_raider, born_in_chaos_v1:entities/missioner (+5)	2: born_in_chaos_v1:dark_metalngot_k, born_in_chaos_v1:pileof_dark_metal_k_2
+item	born_in_chaos_v1:potion_of_rampage	Elixir of Rampage	nutrition 0, saturation 0
+item	born_in_chaos_v1:puddleof_stimulation	Puddle of stimulation
+item	born_in_chaos_v1:puddleofintoxication	Puddle of intoxication
+item	born_in_chaos_v1:pumpkin_bomb_spawn_egg	Pumpkin Bomb Spawn Egg
+item	born_in_chaos_v1:pumpkin_bruiser_spawn_egg	Pumpkin Bruiser Spawn Egg
+item	born_in_chaos_v1:pumpkin_bullet	Pumpkin Bullet		recipe crafting_shaped×1 [born_in_chaos_v1:pumpkin_bullet_k]; loot born_in_chaos_v1:entities/lord_pumpkinhead_head
+item	born_in_chaos_v1:pumpkin_dunce_spawn_egg	Pumpkin Dunce Spawn Egg
+item	born_in_chaos_v1:pumpkin_spirit_icon	Pumpkin Spirit Icon
+item	born_in_chaos_v1:pumpkin_spirit_spawn_egg	Pumpkin Spirit Spawn Egg
+item	born_in_chaos_v1:pumpkinhandgun	Pumpkin Pistol	durability 3000	loot born_in_chaos_v1:entities/lord_pumpkinhead_head
+item	born_in_chaos_v1:pumpkinhead_icon	Pumpkinhead Icon
+item	born_in_chaos_v1:pumpkinhead_spawn_egg	Pumpkinhead Spawn Egg
+item	born_in_chaos_v1:pumpkinstaffa	Pumpkin Staff	durability 360, attack_damage +5 mainhand, attack_speed -2.4 mainhand, epicfight_poise:poise_damage +110 mainhand, epicfight_poise:stance_damage +6 mainhand	loot born_in_chaos_v1:entities/pumpkinhead
+item	born_in_chaos_v1:purple_stained_glass	Purple Ornate Glass		recipe crafting_shaped×1 [born_in_chaos_v1:purple_stained_glass_k]; mined born_in_chaos_v1:purple_stained_glass	1: born_in_chaos_v1:purple_stained_glass_panel_k
+item	born_in_chaos_v1:purple_stained_glass_panel	Purple Ornate Glass Pane		recipe crafting_shaped×1 [born_in_chaos_v1:purple_stained_glass_panel_k]; mined born_in_chaos_v1:purple_stained_glass_panel
+item	born_in_chaos_v1:restless_spirit_spawn_egg	Restless Spirit Spawn Egg
+item	born_in_chaos_v1:riding_felsteed_spawn_egg	Felsteed Spawn Egg
+item	born_in_chaos_v1:riding_lords_felsteed_spawn_egg	Felsteed Spawn Egg
+item	born_in_chaos_v1:river_mint	River Mint		mined born_in_chaos_v1:river_mint; loot born_in_chaos_v1:entities/barrel_zombie, born_in_chaos_v1:entities/zombie_fisherman	4: ars_unification:crush/mekanism/crushing/biofuel/small_flowers, born_in_chaos_v1:mint_candy_k (+2)
+item	born_in_chaos_v1:rotten_easter_egg	Rotten Easter Egg		loot minecraft:chests/shater
+item	born_in_chaos_v1:rotten_fish	Rotten Fish	nutrition 3, saturation 1.8	loot born_in_chaos_v1:entities/barrel_zombie, born_in_chaos_v1:entities/corpse_fish, born_in_chaos_v1:entities/glutton_fish (+2)	1: born_in_chaos_v1:smokedfish_k
+item	born_in_chaos_v1:rotten_infernal_pumpkin	Rotten Infernal Pumpkin		recipe crafting_shapeless×1 [born_in_chaos_v1:rotteninfernalpumpkin_craft]; mined born_in_chaos_v1:rotten_infernal_pumpkin; loot born_in_chaos_v1:entities/pumpkin_bruiser
+item	born_in_chaos_v1:rotten_soil	Rotten Soil		recipe crafting_shapeless×1 [born_in_chaos_v1:rotten_soil_k]
+item	born_in_chaos_v1:scarlet_persecutor_spawn_egg	Scarlet Persecutor Spawn Egg
+item	born_in_chaos_v1:scarlet_stained_glass	Scarlet Ornate Glass		recipe crafting_shaped×1 [born_in_chaos_v1:scarlet_stained_glass_k]; mined born_in_chaos_v1:scarlet_stained_glass	1: born_in_chaos_v1:scarlet_stained_glass_panel_k
+item	born_in_chaos_v1:scarlet_stained_glass_panel	Scarlet Ornate Glass Pane		recipe crafting_shaped×1 [born_in_chaos_v1:scarlet_stained_glass_panel_k]; mined born_in_chaos_v1:scarlet_stained_glass_panel
+item	born_in_chaos_v1:scorched_log	Scorched Log		recipe crafting_shaped×1 [born_in_chaos_v1:scorched_log_k]; mined born_in_chaos_v1:scorched_log	3: born_in_chaos_v1:scorched_wood_k, born_in_chaos_v1:smoldering_scorche_log_k (+1)
+item	born_in_chaos_v1:scorched_planks	Scorched Planks		recipe crafting_shapeless×1, create:cutting×2 [born_in_chaos_v1:scorched_planks_k (+2)]; mined born_in_chaos_v1:scorched_planks	8: born_in_chaos_v1:scorched_planks_button_k, born_in_chaos_v1:scorched_planks_door_k (+6)
+item	born_in_chaos_v1:scorched_planks_button	Scorched Button		recipe crafting_shaped×1 [born_in_chaos_v1:scorched_planks_button_k]; mined born_in_chaos_v1:scorched_planks_button
+item	born_in_chaos_v1:scorched_planks_door	Scorched Planks Door		recipe crafting_shaped×1 [born_in_chaos_v1:scorched_planks_door_k]; mined born_in_chaos_v1:scorched_planks_door
+item	born_in_chaos_v1:scorched_planks_fence	Scorched Fence		recipe crafting_shaped×1 [born_in_chaos_v1:scorched_planks_fence_k]; mined born_in_chaos_v1:scorched_planks_fence	4: alchemistry:dissolver/fences/wooden, ars_unification:cut/mekanism/sawing/fences (+2)
+item	born_in_chaos_v1:scorched_planks_fence_gate	Scorched Fence Gate		recipe crafting_shaped×1 [born_in_chaos_v1:scorched_planks_fence_gate_k]; mined born_in_chaos_v1:scorched_planks_fence_gate
+item	born_in_chaos_v1:scorched_planks_pressure_plates	Scorched Pressure Plate		recipe crafting_shaped×1 [born_in_chaos_v1:scorched_planks_pressure_plates_k]; mined born_in_chaos_v1:scorched_planks_pressure_plates
+item	born_in_chaos_v1:scorched_planks_slab	Scorched Planks Slab		recipe crafting_shaped×1 [born_in_chaos_v1:scorched_planks_slab_k]; mined born_in_chaos_v1:scorched_planks_slab
+item	born_in_chaos_v1:scorched_planks_stairs	Scorched Planks Stairs		recipe crafting_shaped×1 [born_in_chaos_v1:scorched_planks_stairs_k]; mined born_in_chaos_v1:scorched_planks_stairs
+item	born_in_chaos_v1:scorched_planks_trapdoor	Scorched Trapdoor		recipe crafting_shaped×1 [born_in_chaos_v1:scorched_planks_trapdoor_k]; mined born_in_chaos_v1:scorched_planks_trapdoor
+item	born_in_chaos_v1:scorched_wood	Scorched Wood		recipe crafting_shaped×1 [born_in_chaos_v1:scorched_wood_k]; mined born_in_chaos_v1:scorched_wood	1: create:cutting/runtime_generated/compat/born_in_chaos_v1/scorched_wood_to_stripped_scorched_wood
+item	born_in_chaos_v1:sea_terror_eye	Glutton Fish Eye	nutrition 1, saturation 1	loot born_in_chaos_v1:entities/glutton_fish	1: cataclysm:abyss_eye
+item	born_in_chaos_v1:sea_terror_stomach	Glutton Fish Stomach		loot born_in_chaos_v1:entities/glutton_fish	1: cataclysm:storm_eye
+item	born_in_chaos_v1:seared_spirit_not_despawn_spawn_egg	Seared Spirit Spawn Egg
+item	born_in_chaos_v1:seared_spirit_spawn_egg	Seared Spirit Spawn Egg
+item	born_in_chaos_v1:seedof_chaos	Seed of Chaos		loot born_in_chaos_v1:entities/barrel_zombie, born_in_chaos_v1:entities/bonescaller, born_in_chaos_v1:entities/bonescaller_not_despawn (+9)	7: born_in_chaos_v1:dark_ritual_dagger_k, born_in_chaos_v1:darkupgradek (+5)
+item	born_in_chaos_v1:senor_pumpkin_spawn_egg	Senor Pumpkin Spawn Egg
+item	born_in_chaos_v1:serpumpkinhead_m	Music Disc		loot born_in_chaos_v1:entities/pumpkinhead, dungeons_arise:chests/mines_treasure_small, dungeons_arise:chests/mining_system/mining_system_barrels (+5)
+item	born_in_chaos_v1:shakeand_mixicon	Shake and Mix
+item	born_in_chaos_v1:sharpened_dark_metal_sword	Sharpened Dark Metal Sword	durability 1100, attack_damage +6 mainhand, attack_speed -2.3 mainhand, epicfight_poise:poise_damage +110 mainhand, epicfight_poise:stance_damage +6 mainhand	recipe crafting_shaped×1 [born_in_chaos_v1:sharpened_darketal_sword_k]
+item	born_in_chaos_v1:shattered_skull	Shattered Skull		recipe crafting_shapeless×1 [born_in_chaos_v1:pileof_skulls_k_2]; loot born_in_chaos_v1:entities/bonescaller, born_in_chaos_v1:entities/bonescaller_not_despawn, born_in_chaos_v1:entities/decrepit_skeleton (+8)	5: born_in_chaos_v1:death_totem_k, born_in_chaos_v1:pileof_skulls_k (+3)
+item	born_in_chaos_v1:shell_mace	Shell Mace	durability 400, attack_damage +7 mainhand, attack_speed -2.6 mainhand, epicfight_poise:poise_damage +110 mainhand, epicfight_poise:stance_damage +6 mainhand	recipe crafting_shaped×1 [born_in_chaos_v1:shellmace_k]
+item	born_in_chaos_v1:siamese_skeletons_spawn_egg	Siamese Skeletons Spawn Egg
+item	born_in_chaos_v1:siamese_skeletonsleft_spawn_egg	Siamese Skeleton Spawn Egg
+item	born_in_chaos_v1:siamese_skeletonsright_spawn_egg	Siamese Skeleton Spawn Egg
+item	born_in_chaos_v1:sir_pumpkinhead_spawn_egg	Sir Pumpkinhead Spawn Egg
+item	born_in_chaos_v1:sir_pumpkinhead_without_horse_spawn_egg	Sir Pumpkinhead Spawn Egg
+item	born_in_chaos_v1:sir_the_headless_spawn_egg	Sir The Headless Spawn Egg
+item	born_in_chaos_v1:skeleton_demoman_spawn_egg	Skeleton Demoman Spawn Egg
+item	born_in_chaos_v1:skeleton_thrasher_not_despawn_spawn_egg	Skeleton Thrasher Spawn Egg
+item	born_in_chaos_v1:skeleton_thrasher_spawn_egg	Skeleton Thrasher Spawn Egg
+item	born_in_chaos_v1:skullbreaker_hammer	Skullbreaker Hammer	durability 1700, attack_damage +10 mainhand, attack_speed -3.1 mainhand, epicfight:stamina -3 mainhand, epicfight_poise:poise_damage +200 mainhand, epicfight_poise:stance_damage +10 mainhand	recipe crafting_shaped×1 [born_in_chaos_v1:skull_crusher_k]; loot born_in_chaos_v1:entities/skeleton_thrasher, born_in_chaos_v1:entities/skeleton_thrasher_not_despawn, minecraft:chests/chest_level_3
+item	born_in_chaos_v1:smoked_fish	Smoked Fish	nutrition 3, saturation 6	recipe smoking×1 [born_in_chaos_v1:smokedfish_k]
+item	born_in_chaos_v1:smoked_flesh	Smoked Flesh	nutrition 4, saturation 2.4	recipe smoking×1 [born_in_chaos_v1:smoked_flesh_k]; loot minecraft:chests/basic_chest, minecraft:chests/chest_level_1, minecraft:chests/shater	1: cataclysm:desert_eye
+item	born_in_chaos_v1:smoked_monster_flesh	Smoked Monster Flesh	nutrition 6, saturation 6, attack_damage +3 mainhand, attack_speed -2.4 mainhand, epicfight_poise:poise_damage +110 mainhand, epicfight_poise:stance_damage +6 mainhand	recipe campfire_cooking×1, smoking×1 [born_in_chaos_v1:smoked_monster_flesh_k (+1)]
+item	born_in_chaos_v1:smoldering_infernal_ember	Smoldering Infernal Ember		mined born_in_chaos_v1:fel_soil; loot born_in_chaos_v1:entities/infernal_spirit, born_in_chaos_v1:entities/lord_pumpkinhead_head, born_in_chaos_v1:entities/mr_pumpkin (+4)	4: born_in_chaos_v1:infernal_evil_pumpkin_k_2, born_in_chaos_v1:infernal_evil_pumpkink (+2)
+item	born_in_chaos_v1:smoldering_scorched_log	Smoldering Scorched Log		recipe crafting_shaped×1 [born_in_chaos_v1:smoldering_scorche_log_k]; mined born_in_chaos_v1:smoldering_scorched_log; loot minecraft:chests/firewell_d	1: born_in_chaos_v1:smoldering_scorched_wood_k
+item	born_in_chaos_v1:smoldering_scorched_wood	Smoldering Scorched Wood		recipe crafting_shaped×1 [born_in_chaos_v1:smoldering_scorched_wood_k]; mined born_in_chaos_v1:smoldering_scorched_wood
+item	born_in_chaos_v1:soul_cutlass	Soul Saber	durability 700, attack_damage +5 mainhand, attack_speed -2.2 mainhand, epicfight_poise:poise_damage +75 mainhand, epicfight_poise:stance_damage +6 mainhand	recipe crafting_shaped×1 [born_in_chaos_v1:soul_saber_k]; loot born_in_chaos_v1:entities/pumpkinhead
+item	born_in_chaos_v1:soulbane	Soulbane	durability 3000, attack_damage +11 mainhand, attack_speed -2.3 mainhand, epicfight_poise:poise_damage +75 mainhand, epicfight_poise:stance_damage +6 mainhand	loot born_in_chaos_v1:entities/lord_pumpkinhead_head
+item	born_in_chaos_v1:spawn_structure_mound_hounds	Spawn Structure:  Mound Hounds
+item	born_in_chaos_v1:spawn_structures_clown_cart	Spawn Structures:  Clown Caravan
+item	born_in_chaos_v1:spawn_structures_dark_tower	Spawn Structures:  Dark Tower
+item	born_in_chaos_v1:spawn_structures_farm	Spawn Structures:  Farm
+item	born_in_chaos_v1:spawn_structures_firewell	Spawn Structures:  Firewell
+item	born_in_chaos_v1:spawn_structures_lookout_tower	Spawn Structures:  Lookout Tower
+item	born_in_chaos_v1:spider_bite_sword	Spider Bite	durability 1100, attack_damage +5 mainhand, attack_speed -2.4 mainhand, epicfight_poise:poise_damage +110 mainhand, epicfight_poise:stance_damage +6 mainhand	recipe crafting_shaped×1 [born_in_chaos_v1:spider_bite_craft]
+item	born_in_chaos_v1:spider_mandible	Spider Mandible	attack_damage +0 mainhand, attack_speed -2.4 mainhand, epicfight_poise:poise_damage +110 mainhand, epicfight_poise:stance_damage +6 mainhand	loot born_in_chaos_v1:entities/mother_spider	1: born_in_chaos_v1:spider_bite_craft
+item	born_in_chaos_v1:spiny_shell	Spiny Shell		loot born_in_chaos_v1:entities/barrel_zombie, born_in_chaos_v1:entities/thornshell_crab	5: born_in_chaos_v1:shellmace_k, born_in_chaos_v1:spiny_shell_chestplate_k (+3)
+item	born_in_chaos_v1:spiny_shell_armor_chestplate	Spiny Shell Chestplate	durability 320, armor +7 chest, armor_toughness +1 chest, epicfight:stamina -1.5 chest, epicfight_poise:poise +28 chest	recipe crafting_shaped×1 [born_in_chaos_v1:spiny_shell_chestplate_k]	1: cataclysm:bone_reptile_chestplate
+item	born_in_chaos_v1:spiny_shell_armor_helmet	Spiny Shell Helmet	durability 220, armor +3 head, armor_toughness +1 head, epicfight:stamina -0.75 head, epicfight_poise:poise +12 head	recipe crafting_shaped×1 [born_in_chaos_v1:spiny_shell_helm_k]	1: cataclysm:bone_reptile_helmet
+item	born_in_chaos_v1:spiny_shell_trap	Spiny Shell Trap		recipe crafting_shaped×1 [born_in_chaos_v1:spinyshelltrap_k]; mined born_in_chaos_v1:spiny_shell_trap
+item	born_in_chaos_v1:spirit_guide_assistant_spawn_egg	Spirit Guide Assistant Spawn Egg
+item	born_in_chaos_v1:spirit_guide_spawn_egg	Spirit Guide Spawn Egg
+item	born_in_chaos_v1:spirit_guideicon	Spirit Guideicon
+item	born_in_chaos_v1:spiritof_chaos_spawn_egg	Spirit of Chaos Spawn Egg
+item	born_in_chaos_v1:spiritual_dust	Spiritual Dust		recipe crafting_shapeless×1 [born_in_chaos_v1:spiritual_dust_k]; loot born_in_chaos_v1:entities/bonescaller, born_in_chaos_v1:entities/supreme_bonescaller_stage_2	2: born_in_chaos_v1:evilometer_craft, born_in_chaos_v1:spiritual_gingerbread_craft
+item	born_in_chaos_v1:spiritual_easter_egg	Spiritual Easter Egg		loot minecraft:chests/shater
+item	born_in_chaos_v1:spiritual_gingerbread	Spiritual Gingerbread	nutrition 4, saturation 8.8	recipe crafting_shaped×1 [born_in_chaos_v1:spiritual_gingerbread_craft]
+item	born_in_chaos_v1:spiritual_guide_sombrero_helmet	Spiritual Guide Sombrero	durability 385, armor +3 head, armor_toughness +0.5 head, epicfight:stamina -0.75 head, epicfight_poise:poise +12 head	loot born_in_chaos_v1:entities/spirit_guide
+item	born_in_chaos_v1:spiritual_sword	Spirit Divider	durability 500, attack_damage +4 mainhand, attack_speed -2.2 mainhand, epicfight_poise:poise_damage +110 mainhand, epicfight_poise:stance_damage +6 mainhand	recipe crafting_shaped×1 [born_in_chaos_v1:spiritual_divider_k]
+item	born_in_chaos_v1:spooky_snowman_head	Creepy Snowman Head		recipe crafting_shapeless×1 [born_in_chaos_v1:creepy_snowman_head_craft]; mined born_in_chaos_v1:spooky_snowman_head
+item	born_in_chaos_v1:spruce_cowboy_in_the_moonlighticon	Spruce Cowboy In The Moonlighticon
+item	born_in_chaos_v1:squireofthedarklordicon	Squire of the dark lord
+item	born_in_chaos_v1:staff_of_magic_arrows	Staff of Magic Arrows	durability 150, attack_damage +3 mainhand, attack_speed -2.4 mainhand, epicfight_poise:poise_damage +110 mainhand, epicfight_poise:stance_damage +6 mainhand	recipe crafting_shaped×1 [born_in_chaos_v1:seedof_chaos_k_1]; loot born_in_chaos_v1:entities/bonescaller, born_in_chaos_v1:entities/bonescaller_not_despawn, born_in_chaos_v1:entities/supreme_bonescaller_stage_2
+item	born_in_chaos_v1:staffof_blindness	Staff of Blindness	durability 100
+item	born_in_chaos_v1:stained_black_argillite_brick	Stained Black Argillite Brick		recipe crafting_shaped×1 [born_in_chaos_v1:stained_black_argillite_brick_k]; mined born_in_chaos_v1:stained_black_argillite_brick
+item	born_in_chaos_v1:stained_black_argillite_brick_n	Cursed Stained Black Argillite Brick
+item	born_in_chaos_v1:stimulating_bomb	Stimulating Bomb		recipe crafting_shapeless×1 [born_in_chaos_v1:stimulating_bomb_k]
+item	born_in_chaos_v1:stimulating_decoction	Stimulating Decoction	nutrition 0, saturation 0	loot born_in_chaos_v1:entities/zombie_clown, born_in_chaos_v1:entities/zombie_clown_not_despawn	1: born_in_chaos_v1:stimulating_bomb_k
+item	born_in_chaos_v1:stop_hammer	Stop Hammer	attack_damage -0.5 mainhand, attack_speed -2.4 mainhand, epicfight_poise:poise_damage +110 mainhand, epicfight_poise:stance_damage +6 mainhand
+item	born_in_chaos_v1:stormcallers_horn	Stormcaller's Horn	durability 150	recipe crafting_shaped×1 [born_in_chaos_v1:stormcallers_horn_craft]
+item	born_in_chaos_v1:stripped_scorched_log	Stripped Scorched Log		recipe create:cutting×1 [create:cutting/runtime_generated/compat/born_in_chaos_v1/scorched_log_to_stripped_scorched_log]; mined born_in_chaos_v1:stripped_scorched_log	1: create:cutting/runtime_generated/compat/born_in_chaos_v1/stripped_scorched_log_to_scorched_planks
+item	born_in_chaos_v1:stripped_scorched_wood	Stripped Scorched Wood		recipe create:cutting×1 [create:cutting/runtime_generated/compat/born_in_chaos_v1/scorched_wood_to_stripped_scorched_wood]; mined born_in_chaos_v1:stripped_scorched_wood	1: create:cutting/runtime_generated/compat/born_in_chaos_v1/stripped_scorched_wood_to_scorched_planks
+item	born_in_chaos_v1:supreme_bonescaller_not_despawn_spawn_egg	Supreme Bonescaller Spawn Egg
+item	born_in_chaos_v1:supreme_bonescaller_spawn_egg	Supreme Bonescaller Spawn Egg
+item	born_in_chaos_v1:supreme_bonescaller_stage_2_spawn_egg	Supreme Bonescaller Spawn Egg
+item	born_in_chaos_v1:supreme_measure	Supreme Measure	attack_damage +5e+03 mainhand, attack_speed -3 mainhand, epicfight:stamina -3 mainhand, epicfight_poise:poise_damage +200 mainhand, epicfight_poise:stance_damage +10 mainhand
+item	born_in_chaos_v1:swarmer_spawn_egg	Swarmer Spawn Egg
+item	born_in_chaos_v1:sweet_axe	Sweet Axe	durability 600, attack_damage +8 mainhand, attack_speed -3.1 mainhand, epicfight:stamina -3 mainhand, epicfight_poise:poise_damage +200 mainhand, epicfight_poise:stance_damage +10 mainhand	recipe crafting_shaped×1 [born_in_chaos_v1:sweet_axe_craft]
+item	born_in_chaos_v1:sweet_sword	Sweet Sword	durability 600, attack_damage +5.5 mainhand, attack_speed -2.4 mainhand, epicfight_poise:poise_damage +110 mainhand, epicfight_poise:stance_damage +6 mainhand	recipe crafting_shaped×1 [born_in_chaos_v1:sweet_sword_craft]	1: born_in_chaos_v1:carrotsword_craft
+item	born_in_chaos_v1:thornshell_crab_spawn_egg	Thornshell Crab Spawn Egg
+item	born_in_chaos_v1:tombstone_2003wise	Tombstone: 2003wise		mined born_in_chaos_v1:tombstone_2003wise
+item	born_in_chaos_v1:tombstone_2_dling	Tombstone: 2D_ling		mined born_in_chaos_v1:tombstone_2_dling
+item	born_in_chaos_v1:tombstone_carrion	Tombstone: Carrion.exe		mined born_in_chaos_v1:tombstone_carrion
+item	born_in_chaos_v1:tombstone_d_4rkdevilx	Tombstone: D4rkDevilX		mined born_in_chaos_v1:tombstone_d_4rkdevilx
+item	born_in_chaos_v1:tombstone_dark_titan_066	Tombstone: DarkTitan066		mined born_in_chaos_v1:tombstone_dark_titan_066
+item	born_in_chaos_v1:tombstone_derivas	Tombstone: Derivas		mined born_in_chaos_v1:tombstone_derivas
+item	born_in_chaos_v1:tombstone_euthymia	Tombstone: Euthymia_		mined born_in_chaos_v1:tombstone_euthymia
+item	born_in_chaos_v1:tombstone_feral	Tombstone: Feral		mined born_in_chaos_v1:tombstone_feral
+item	born_in_chaos_v1:tombstone_fubuki_banzai	Tombstone: Fubuki Banzai		mined born_in_chaos_v1:tombstone_fubuki_banzai
+item	born_in_chaos_v1:tombstone_memesus	Tombstone: Memesus		mined born_in_chaos_v1:tombstone_memesus
+item	born_in_chaos_v1:tombstone_mike_rory	Tombstone: Mike & Rory		mined born_in_chaos_v1:tombstone_mike_rory
+item	born_in_chaos_v1:tombstone_nino_4416	Tombstone: Nino4416		mined born_in_chaos_v1:tombstone_nino_4416
+item	born_in_chaos_v1:tombstone_orion	Tombstone: Orion		mined born_in_chaos_v1:tombstone_orion
+item	born_in_chaos_v1:tombstone_petasi	Tombstone: Petasi		mined born_in_chaos_v1:tombstone_petasi
+item	born_in_chaos_v1:tombstone_plug	Tombstone: Plug		mined born_in_chaos_v1:tombstone_plug
+item	born_in_chaos_v1:tombstone_rotborne	Tombstone: Rotborne		mined born_in_chaos_v1:tombstone_rotborne
+item	born_in_chaos_v1:tombstone_somfunambulist	Tombstone: Somfunambulist		mined born_in_chaos_v1:tombstone_somfunambulist
+item	born_in_chaos_v1:tombstone_tem_187	Tombstone: TEM187		mined born_in_chaos_v1:tombstone_tem_187
+item	born_in_chaos_v1:tombstone_the_gentleman_frog	Tombstone: The Gentleman Frog		mined born_in_chaos_v1:tombstone_the_gentleman_frog
+item	born_in_chaos_v1:transformative_flower	Transformative Flower		recipe crafting_shaped×1 [born_in_chaos_v1:transformativeflower_k]	2: born_in_chaos_v1:carrotsword_craft, born_in_chaos_v1:icy_sweetness_craft
+item	born_in_chaos_v1:transforming_easter_cake	Transmuting Easter Cake	nutrition 6, saturation 12	recipe crafting_shaped×1 [born_in_chaos_v1:transformingeastercake_craft]
+item	born_in_chaos_v1:transmuting_elixir	Transmuting Elixir		recipe crafting_shapeless×1 [born_in_chaos_v1:transmuting_elixirkraft]; loot minecraft:chests/shater	2: born_in_chaos_v1:eternalcandy_craft, born_in_chaos_v1:transformingeastercake_craft
+item	born_in_chaos_v1:trident_hayfork	Pitchfork	durability 270, attack_damage +8 mainhand, attack_speed -2.7 mainhand, epicfight:stamina -1.5 mainhand, epicfight_poise:poise_damage +150 mainhand, epicfight_poise:stance_damage +8 mainhand	loot born_in_chaos_v1:entities/door_knight, born_in_chaos_v1:entities/door_knight_not_despawn
+item	born_in_chaos_v1:webbed_cobblestone	Webbed Stone		recipe crafting_shapeless×1 [born_in_chaos_v1:webbed_cobblestone_craft]; mined born_in_chaos_v1:webbed_cobblestone
+item	born_in_chaos_v1:wood_splitter_axe	Wood Splitter	durability 270, attack_damage +9 mainhand, attack_speed -3 mainhand, epicfight:stamina -3 mainhand, epicfight_poise:poise_damage +200 mainhand, epicfight_poise:stance_damage +10 mainhand	loot born_in_chaos_v1:entities/zombie_lumberjack
+item	born_in_chaos_v1:zombie_bruiser_spawn_egg	Zombie Bruiser Spawn Egg
+item	born_in_chaos_v1:zombie_clown_not_despawn_spawn_egg	Zombie Clown Spawn Egg
+item	born_in_chaos_v1:zombie_clown_spawn_egg	Zombie Clown Spawn Egg
+item	born_in_chaos_v1:zombie_fisherman_spawn_egg	Zombie Fisherman Spawn Egg
+item	born_in_chaos_v1:zombie_lumberjack_spawn_egg	Zombie Lumberjack Spawn Egg
+structure	born_in_chaos_v1:clown_caravan_plains		minecraft:jigsaw, surface_structures	born_in_chaos_v1:clown_caravan_plains spacing 240/16; 1 biomes: minecraft:plains
+structure	born_in_chaos_v1:clown_caravan_savanna		minecraft:jigsaw, surface_structures	born_in_chaos_v1:clown_caravan_savanna spacing 180/20; 14 biomes: biomeswevegone:araucaria_savanna, biomeswevegone:baobab_savanna, biomeswevegone:ironwood_gour (+11)
+structure	born_in_chaos_v1:clown_caravan_taiga		minecraft:jigsaw, surface_structures	born_in_chaos_v1:clown_caravan_taiga spacing 160/16; 24 biomes: biomeswevegone:frosted_taiga, biomeswevegone:maple_taiga, minecraft:old_growth_pine_taiga (+21)
+structure	born_in_chaos_v1:dark_tower_forest		minecraft:jigsaw, surface_structures	born_in_chaos_v1:dark_tower_forest spacing 150/28; 57 biomes: ars_elemental:blazing_forest, ars_elemental:cascading_forest, ars_elemental:flashing_forest (+54)
+structure	born_in_chaos_v1:dark_tower_plain		minecraft:jigsaw, surface_structures	born_in_chaos_v1:dark_tower_plain spacing 170/28; 4 biomes: minecraft:meadow, minecraft:plains, minecraft:snowy_plains (+1)
+structure	born_in_chaos_v1:dark_tower_taiga		minecraft:jigsaw, surface_structures	born_in_chaos_v1:dark_tower_taiga spacing 150/20; 24 biomes: biomeswevegone:frosted_taiga, biomeswevegone:maple_taiga, minecraft:old_growth_pine_taiga (+21)
+structure	born_in_chaos_v1:farm		minecraft:jigsaw, surface_structures	born_in_chaos_v1:farm spacing 130/12; 4 biomes: minecraft:meadow, minecraft:plains, minecraft:savanna (+1)
+structure	born_in_chaos_v1:firewell		minecraft:jigsaw, surface_structures	born_in_chaos_v1:firewell spacing 130/18; 197 biomes: minecraft:badlands, minecraft:bamboo_jungle, minecraft:birch_forest (+194)
+structure	born_in_chaos_v1:grave_2003wise		minecraft:jigsaw, surface_structures	born_in_chaos_v1:grave_2003wise spacing 190/20; 1 biomes: minecraft:dark_forest
+structure	born_in_chaos_v1:grave_2_dling		minecraft:jigsaw, surface_structures	born_in_chaos_v1:grave_2_dling spacing 192/18; 2 biomes: minecraft:badlands, minecraft:eroded_badlands
+structure	born_in_chaos_v1:grave_d_4rk_devil_x		minecraft:jigsaw, surface_structures	born_in_chaos_v1:grave_d_4rk_devil_x spacing 120/12; 1 biomes: minecraft:cherry_grove
+structure	born_in_chaos_v1:grave_darktitan		minecraft:jigsaw, surface_structures	born_in_chaos_v1:grave_darktitan spacing 210/30; 3 biomes: minecraft:meadow, minecraft:plains, minecraft:sunflower_plains
+structure	born_in_chaos_v1:grave_derivas		minecraft:jigsaw, surface_structures	born_in_chaos_v1:grave_derivas spacing 180/20; 1 biomes: minecraft:old_growth_pine_taiga
+structure	born_in_chaos_v1:grave_euthymia		minecraft:jigsaw, surface_structures	born_in_chaos_v1:grave_euthymia spacing 200/20; 1 biomes: minecraft:dark_forest
+structure	born_in_chaos_v1:grave_feral		minecraft:jigsaw, surface_structures	born_in_chaos_v1:grave_feral spacing 190/18; 1 biomes: minecraft:old_growth_spruce_taiga
+structure	born_in_chaos_v1:grave_fubuki_banzai		minecraft:jigsaw, surface_structures	born_in_chaos_v1:grave_fubuki_banzai spacing 168/20; 1 biomes: minecraft:cherry_grove
+structure	born_in_chaos_v1:grave_memesus		minecraft:jigsaw, surface_structures	born_in_chaos_v1:grave_memesus spacing 202/22; 2 biomes: minecraft:snowy_plains, minecraft:snowy_slopes
+structure	born_in_chaos_v1:grave_mike_and_rory		minecraft:jigsaw, surface_structures	born_in_chaos_v1:grave_mike_and_rory spacing 170/12; 1 biomes: minecraft:flower_forest
+structure	born_in_chaos_v1:grave_nino_4416		minecraft:jigsaw, surface_structures	born_in_chaos_v1:grave_nino_4416 spacing 192/18; 1 biomes: minecraft:swamp
+structure	born_in_chaos_v1:grave_orion		minecraft:jigsaw, surface_structures	born_in_chaos_v1:grave_orion spacing 200/24; 2 biomes: minecraft:birch_forest, minecraft:old_growth_birch_forest
+structure	born_in_chaos_v1:grave_petasi		minecraft:jigsaw, surface_structures	born_in_chaos_v1:grave_petasi spacing 180/20; 2 biomes: minecraft:snowy_plains, minecraft:snowy_taiga
+structure	born_in_chaos_v1:grave_plug		minecraft:jigsaw, surface_structures	born_in_chaos_v1:grave_plug spacing 200/20; 1 biomes: minecraft:dark_forest
+structure	born_in_chaos_v1:grave_rotborne		minecraft:jigsaw, surface_structures	born_in_chaos_v1:grave_rotborne spacing 194/14; 1 biomes: minecraft:snowy_plains
+structure	born_in_chaos_v1:grave_somfunambulist		minecraft:jigsaw, surface_structures	born_in_chaos_v1:grave_somfunambulist spacing 200/24; 1 biomes: minecraft:forest
+structure	born_in_chaos_v1:grave_tem_187		minecraft:jigsaw, surface_structures	born_in_chaos_v1:grave_tem_187 spacing 230/12; 2 biomes: minecraft:savanna, minecraft:sparse_jungle
+structure	born_in_chaos_v1:grave_the_gentleman_frog		minecraft:jigsaw, surface_structures	born_in_chaos_v1:grave_the_gentleman_frog spacing 130/12; 1 biomes: minecraft:mangrove_swamp
+structure	born_in_chaos_v1:gravecarrionexe		minecraft:jigsaw, surface_structures	born_in_chaos_v1:gravecarrionexe spacing 200/18; 1 biomes: minecraft:old_growth_spruce_taiga
+structure	born_in_chaos_v1:infernal_pumpkin		minecraft:jigsaw, surface_structures	born_in_chaos_v1:infernal_pumpkin spacing 72/12; 10 biomes: minecraft:birch_forest, minecraft:dark_forest, minecraft:forest (+7)
+structure	born_in_chaos_v1:mound_of_hounds		minecraft:jigsaw, surface_structures	born_in_chaos_v1:mound_of_hounds spacing 100/6; 1 biomes: minecraft:desert
+structure	born_in_chaos_v1:observation_tower_forest		minecraft:jigsaw, surface_structures	born_in_chaos_v1:observation_tower_forest spacing 130/24; 57 biomes: ars_elemental:blazing_forest, ars_elemental:cascading_forest, ars_elemental:flashing_forest (+54)
+structure	born_in_chaos_v1:observation_tower_plains		minecraft:jigsaw, surface_structures	born_in_chaos_v1:observation_tower_plains spacing 400/24; 1 biomes: minecraft:plains

@@ -1,0 +1,52 @@
+kind	id	name	stats	obtain	used_in
+item	irons_jewelry:garnet	Garnet		recipe hephaestus:casting_table×1 [hephaestus:smeltery/casting/table/irons_jewelry_compat/gem/garnet/gem_cast]; loot irons_jewelry:chests/village/village_jeweler, irons_jewelry:modifiers/generic_gem_loot, irons_jewelry:modifiers/wealthy_gem_loot	2: hephaestus:smeltery/casting/casts/gem_cast, hephaestus:smeltery/melting/irons_jewelry_compat/gem/garnet/gem
+item	irons_jewelry:jewelcrafting_guide	Jewelcrafting and You		recipe crafting_shapeless×2 [irons_jewelry:jewelcrafting_guide (+1)]	1: irons_jewelry:jewelcrafting_guide_duplicate
+item	irons_jewelry:jewelcrafting_station	Jewelcrafting Station		recipe crafting_shaped×1 [irons_jewelry:jewelcrafting_station]; mined irons_jewelry:jewelcrafting_station
+item	irons_jewelry:moonstone	Moonstone		loot irons_jewelry:chests/village/village_jeweler, irons_jewelry:modifiers/generic_gem_loot, irons_jewelry:modifiers/wealthy_gem_loot	1: hephaestus:smeltery/casting/casts/gem_cast
+item	irons_jewelry:necklace	Invalid Jewelry		loot irons_jewelry:chests/village/village_jeweler, irons_jewelry:modifiers/inject_jewelry, irons_jewelry:trades/sell_default_jewelry (+1)
+item	irons_jewelry:onyx	Onyx		recipe hephaestus:casting_table×1 [hephaestus:smeltery/casting/table/irons_jewelry_compat/gem/onyx/gem_cast]; loot irons_jewelry:chests/village/village_jeweler, irons_jewelry:modifiers/generic_gem_loot, irons_jewelry:modifiers/wealthy_gem_loot	2: hephaestus:smeltery/casting/casts/gem_cast, hephaestus:smeltery/melting/irons_jewelry_compat/gem/onyx/gem
+item	irons_jewelry:peridot	Peridot		loot irons_jewelry:chests/village/village_jeweler, irons_jewelry:modifiers/generic_gem_loot, irons_jewelry:modifiers/wealthy_gem_loot	14: alltheores:crafting/hammer/peridot/dust_from_gem, alltheores:crafting/peridot/block_from_gem (+12)
+item	irons_jewelry:recipe	Artisan Scroll		loot irons_jewelry:chests/village/village_jeweler, irons_jewelry:modifiers/generic_pattern_loot, irons_jewelry:modifiers/library_pattern_loot (+8)
+item	irons_jewelry:ring	Invalid Jewelry		loot irons_jewelry:chests/village/village_jeweler, irons_jewelry:generate_jewelry_test, irons_jewelry:modifiers/inject_jewelry (+2)
+item	irons_jewelry:ruby	Ruby		loot irons_jewelry:chests/village/village_jeweler, irons_jewelry:modifiers/generic_gem_loot, irons_jewelry:modifiers/wealthy_gem_loot	16: alltheores:crafting/hammer/ruby/dust_from_gem, alltheores:processing/ruby/dust/from_gem (+14)
+item	irons_jewelry:sapphire	Sapphire		loot irons_jewelry:chests/village/village_jeweler, irons_jewelry:modifiers/generic_gem_loot, irons_jewelry:modifiers/wealthy_gem_loot	6: alltheores:crafting/hammer/sapphire/dust_from_gem, alltheores:crafting/sapphire/block_from_gem (+4)
+item	irons_jewelry:topaz	Topaz		loot irons_jewelry:chests/village/village_jeweler, irons_jewelry:modifiers/generic_gem_loot, irons_jewelry:modifiers/wealthy_gem_loot	1: hephaestus:smeltery/casting/casts/gem_cast
+jewelry-material	irons_jewelry:allthemodium	Allthemodium		registry irons_jewelry:material
+jewelry-material	irons_jewelry:amethyst	Amethyst		registry irons_jewelry:material
+jewelry-material	irons_jewelry:brass	Brass		registry irons_jewelry:material
+jewelry-material	irons_jewelry:bronze	Bronze		registry irons_jewelry:material
+jewelry-material	irons_jewelry:copper	Copper		registry irons_jewelry:material
+jewelry-material	irons_jewelry:diamond	Diamond		registry irons_jewelry:material
+jewelry-material	irons_jewelry:emerald	Emerald		registry irons_jewelry:material
+jewelry-material	irons_jewelry:example	Example		registry irons_jewelry:material
+jewelry-material	irons_jewelry:garnet	Garnet		registry irons_jewelry:material
+jewelry-material	irons_jewelry:gold	Gold		registry irons_jewelry:material
+jewelry-material	irons_jewelry:iron	Iron		registry irons_jewelry:material
+jewelry-material	irons_jewelry:lapis	Lapis Lazuli		registry irons_jewelry:material
+jewelry-material	irons_jewelry:moonstone	Moonstone		registry irons_jewelry:material
+jewelry-material	irons_jewelry:netherite	Netherite		registry irons_jewelry:material
+jewelry-material	irons_jewelry:onyx	Onyx		registry irons_jewelry:material
+jewelry-material	irons_jewelry:peridot	Peridot		registry irons_jewelry:material
+jewelry-material	irons_jewelry:platinum	Platinum		registry irons_jewelry:material
+jewelry-material	irons_jewelry:ruby	Ruby		registry irons_jewelry:material
+jewelry-material	irons_jewelry:sapphire	Sapphire		registry irons_jewelry:material
+jewelry-material	irons_jewelry:silver	Silver		registry irons_jewelry:material
+jewelry-material	irons_jewelry:topaz	Topaz		registry irons_jewelry:material
+jewelry-material	irons_jewelry:unobtainium	Unobtainium		registry irons_jewelry:material
+jewelry-material	irons_jewelry:vibranium	Vibranium		registry irons_jewelry:material
+jewelry-pattern	irons_jewelry:amulet_of_protection	Amulet of Protection		registry irons_jewelry:pattern
+jewelry-pattern	irons_jewelry:bane_ring	Bane Ring		registry irons_jewelry:pattern
+jewelry-pattern	irons_jewelry:barbed_band	Barbed Band		registry irons_jewelry:pattern
+jewelry-pattern	irons_jewelry:gemset_ring	Gemset Ring		registry irons_jewelry:pattern
+jewelry-pattern	irons_jewelry:haggler_ring	Ring of Haggling		registry irons_jewelry:pattern
+jewelry-pattern	irons_jewelry:improved_gemset_ring	Improved Gemset Ring		registry irons_jewelry:pattern
+jewelry-pattern	irons_jewelry:piglin_signet_ring	Piglin Signet Ring		registry irons_jewelry:pattern
+jewelry-pattern	irons_jewelry:rhinestone_amulet	Rhinestone Amulet		registry irons_jewelry:pattern
+jewelry-pattern	irons_jewelry:sharpshooter_loop	Sharpshooter's Loop		registry irons_jewelry:pattern
+jewelry-pattern	irons_jewelry:simple_amulet	Simple Amulet		registry irons_jewelry:pattern
+jewelry-pattern	irons_jewelry:simple_band	Simple Ring		registry irons_jewelry:pattern
+jewelry-pattern	irons_jewelry:simple_chain	Simple Chain		registry irons_jewelry:pattern
+jewelry-pattern	irons_jewelry:stalwart_ring	Stalwart Ring		registry irons_jewelry:pattern
+jewelry-pattern	irons_jewelry:superior_gemset_ring	Superior Gemset Ring		registry irons_jewelry:pattern
+jewelry-pattern	irons_jewelry:tearstone_ring	Tearstone Ring		registry irons_jewelry:pattern
+profession	irons_jewelry:jeweler			registry minecraft:villager_profession

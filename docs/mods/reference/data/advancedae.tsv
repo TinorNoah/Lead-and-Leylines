@@ -1,0 +1,69 @@
+kind	id	name	stats	obtain	used_in
+block	advanced_ae:quantum_infusion_block	Quantum Infusion	hardness 20
+item	advanced_ae:adv_pattern_encoder	Advanced Pattern Encoder		recipe crafting_shaped×1 [advanced_ae:advpartenc]
+item	advanced_ae:adv_pattern_provider	Advanced Extended Pattern Provider		recipe crafting_shaped×1, crafting_shapeless×1 [advanced_ae:advpatpro2 (+1)]; mined advanced_ae:adv_pattern_provider	1: advanced_ae:advpatpropart
+item	advanced_ae:adv_pattern_provider_capacity_upgrade	Advanced Pattern Provider Capacity Upgrade		recipe extendedae:crystal_assembler×1 [advanced_ae:eaelargeappupgrade]
+item	advanced_ae:adv_pattern_provider_part	Advanced Extended Pattern Provider		recipe crafting_shapeless×1 [advanced_ae:advpatpropart]	1: advanced_ae:advpatpro2
+item	advanced_ae:adv_pattern_provider_upgrade	Advanced Pattern Provider Upgrade		recipe crafting_shaped×1 [advanced_ae:smallappupgrade]
+item	advanced_ae:adv_processing_pattern	Advanced Processing Pattern
+item	advanced_ae:advanced_io_bus_part	ME Advanced IO Bus		recipe crafting_shaped×1 [advanced_ae:advanced_io_bus]
+item	advanced_ae:attack_speed_card	Attack Speed Card		recipe crafting_shaped×1 [advanced_ae:attack_speed_card]
+item	advanced_ae:auto_feeding_card	Auto Feeding Card		recipe crafting_shaped×1 [advanced_ae:auto_feed_card]
+item	advanced_ae:auto_stock_card	Auto Stock Card		recipe crafting_shaped×1 [advanced_ae:auto_stock_card]
+item	advanced_ae:camo_card	Camo Card		recipe crafting_shaped×1 [advanced_ae:camo_card]
+item	advanced_ae:data_entangler	Quantum Data Entangler		recipe extendedae:crystal_assembler×1, molecularmanipulator:matter_fabrication×1 [advanced_ae:eaequantumdataentangler (+1)]; mined advanced_ae:data_entangler	4: molecularmanipulator:computation_data_entangler, molecularmanipulator:omni_computation_controller (+2)
+item	advanced_ae:evasion_card	Evasion Card		recipe crafting_shaped×1 [advanced_ae:evasion_card]
+item	advanced_ae:flight_card	Flight Card		recipe crafting_shaped×1 [advanced_ae:flight_card]
+item	advanced_ae:flight_drift_card	Flight Drift Card		recipe crafting_shaped×1 [advanced_ae:flight_drift_card]
+item	advanced_ae:hp_buffer_card	HP Buffer Card		recipe crafting_shaped×1 [advanced_ae:hp_buffer_card]
+item	advanced_ae:import_export_bus_part	ME Import Export Bus		recipe crafting_shaped×1 [advanced_ae:import_export_bus]	1: advanced_ae:advanced_io_bus
+item	advanced_ae:jump_height_card	Jump Height Card		recipe crafting_shaped×1 [advanced_ae:jump_height_card]
+item	advanced_ae:lava_immunity_card	Lava Immunity Card		recipe crafting_shaped×1 [advanced_ae:lava_immunity_card]
+item	advanced_ae:luck_card	Luck Card		recipe crafting_shaped×2 [advanced_ae:luck_card (+1)]
+item	advanced_ae:magnet_card	Magnet Card		recipe crafting_shaped×1 [advanced_ae:magnet_card]
+item	advanced_ae:night_vision_card	Night Vision Card		recipe crafting_shaped×1 [advanced_ae:night_vision_card]
+item	advanced_ae:pick_craft_card	Pick Craft Card		recipe crafting_shaped×1 [advanced_ae:pick_craft_card]
+item	advanced_ae:portable_workbench_card	Portable Workbench Card		recipe crafting_shaped×1 [advanced_ae:portable_workbench_card]
+item	advanced_ae:printed_quantum_processor	Printed Quantum Circuit		recipe ae2:inscriber×2, ars_unification:press×1, extendedae:circuit_cutter×1, mekanism_utilities:chemical_cut×1 (+3) [advanced_ae:quantum_processor_print (+8)]	4: advanced_ae:quantum_processor, advanced_ae:quantum_processor_eae (+2)
+item	advanced_ae:quantum_accelerator	Quantum Computer Accelerator		recipe crafting_shaped×1, molecularmanipulator:matter_fabrication×1 [advanced_ae:eaequantumaccel (+1)]; mined advanced_ae:quantum_accelerator	7: advanced_ae:eaequantummultithreader, advanced_ae:quantumcore (+5)
+item	advanced_ae:quantum_alloy	Quantum Alloy		recipe advanced_ae:reaction×1, crafting_shapeless×1, mekanism_utilities:small_digital_reaction_chamber×1, molecularmanipulator:matter_fabrication×1 (+1) [advanced_ae:quantum_alloy (+5)]	33: advanced_ae:eaelargeappupgrade, advanced_ae:magnet_card (+31)
+item	advanced_ae:quantum_alloy_block	Quantum Alloy Block		recipe crafting_shaped×1 [advanced_ae:quantum_alloy_block]; mined advanced_ae:quantum_alloy_block	10: advanced_ae:quantum_alloy_block_slab, advanced_ae:quantum_alloy_block_stair (+8)
+item	advanced_ae:quantum_alloy_plate	Quantum Alloy Plate		recipe advanced_ae:reaction×2 [advanced_ae:quantum_alloy_plate (+1)]	9: advanced_ae:evasion_card, advanced_ae:flight_card (+7)
+item	advanced_ae:quantum_alloy_slab	Quantum Alloy Slab		recipe crafting_shaped×1, stonecutting×1 [advanced_ae:quantum_alloy_block_slab (+1)]; mined advanced_ae:quantum_alloy_slab
+item	advanced_ae:quantum_alloy_stairs	Quantum Alloy Stairs		recipe crafting_shaped×1, stonecutting×1 [advanced_ae:quantum_alloy_block_stair (+1)]; mined advanced_ae:quantum_alloy_stairs	1: advanced_ae:step_assist_card
+item	advanced_ae:quantum_alloy_wall	Quantum Alloy Wall		recipe crafting_shaped×1, stonecutting×1 [advanced_ae:quantum_alloy_block_wall (+1)]; mined advanced_ae:quantum_alloy_wall
+item	advanced_ae:quantum_boots	Quantum Boots	armor +4 feet, armor_toughness +10 feet, knockback_resistance +0.25 feet, epicfight:stamina -1.5 feet, epicfight_poise:poise +15 feet, integrated_superheroes:ability_damage +8% feet	recipe crafting_shaped×1, crafting_shapeless×1 [advanced_ae:quantum_boots (+1)]	1: advanced_ae:quantum_boots_item_reset
+item	advanced_ae:quantum_chestplate	Quantum Chestplate	armor +9 chest, armor_toughness +10 chest, knockback_resistance +0.25 chest, epicfight:stamina -3 chest, epicfight_poise:poise +36 chest, integrated_superheroes:ability_damage +7% chest	recipe crafting_shaped×1, crafting_shapeless×1 [advanced_ae:quantum_chest (+1)]	1: advanced_ae:quantum_chestplate_item_reset
+item	advanced_ae:quantum_core	Quantum Computer Core		recipe crafting_shaped×1, molecularmanipulator:matter_fabrication×1 [advanced_ae:quantumcore (+1)]; mined advanced_ae:quantum_core	8: advanced_ae:eaequantumdataentangler, advanced_ae:eaequantummultithreader (+6)
+item	advanced_ae:quantum_crafter	Quantum Crafter		recipe crafting_shaped×1, molecularmanipulator:matter_fabrication×1 [advanced_ae:quantumcrafter (+1)]; mined advanced_ae:quantum_crafter	3: molecularmanipulator:computation_output_node, molecularmanipulator:omni_computation_controller (+1)
+item	advanced_ae:quantum_crafter_terminal	Quantum Crafter Terminal		recipe crafting_shapeless×1 [advanced_ae:quantum_crafter_terminal]	1: advanced_ae:wireless_quantum_crafter_terminal
+item	advanced_ae:quantum_helmet	Quantum Helmet	armor +4 head, armor_toughness +10 head, knockback_resistance +0.25 head, epicfight:stamina -1.5 head, epicfight_poise:poise +15 head, integrated_superheroes:ability_damage +8% head	recipe crafting_shaped×1, crafting_shapeless×1 [advanced_ae:quantum_helmet (+1)]	1: advanced_ae:quantum_helmet_item_reset
+item	advanced_ae:quantum_infused_dust	Quantum Infused Dust		recipe ae2:inscriber×1, ars_nouveau:crush×1, mekanism:crushing×1, molecularmanipulator:matter_fabrication×1 (+1) [advanced_ae:quantum_infused_dust (+4)]	4: advanced_ae:quantum_infusion, irons_spellbooks:filling/arcane_essence (+2)
+item	advanced_ae:quantum_infusion_bucket	Quantum Infusion Bucket			1: industrialforegoingextra:shaped/big_dissolution_chamber
+item	advanced_ae:quantum_leggings	Quantum Leggings	armor +6 legs, armor_toughness +10 legs, knockback_resistance +0.25 legs, epicfight:stamina -2.25 legs, epicfight_poise:poise +24 legs	recipe crafting_shaped×1, crafting_shapeless×1 [advanced_ae:quantum_leggings (+1)]	1: advanced_ae:quantum_leggings_item_reset
+item	advanced_ae:quantum_multi_threader	Quantum Computer Multi-Threader		recipe extendedae:crystal_assembler×1 [advanced_ae:eaequantummultithreader]; mined advanced_ae:quantum_multi_threader	1: molecularmanipulator:infinite_parallel_matrix
+item	advanced_ae:quantum_processor	Quantum Processor		recipe ae2:inscriber×1, extendedae:crystal_assembler×1, mekmm:pressing×1, molecularmanipulator:matter_fabrication×1 (+2) [advanced_ae:quantum_processor (+6)]	28: advanced_ae:advanced_io_bus, advanced_ae:attack_speed_card (+26)
+item	advanced_ae:quantum_processor_press	Inscriber Quantum Press		recipe ae2:inscriber×2 [advanced_ae:quantum_processor_press (+1)]	3: advanced_ae:quantum_processor_press_from_iron, advanced_ae:quantum_processor_print (+1)
+item	advanced_ae:quantum_storage_128	128M Quantum Computer Storage		recipe crafting_shaped×1, molecularmanipulator:matter_fabrication×1 [advanced_ae:quantumstorage128 (+1)]; mined advanced_ae:quantum_storage_128	2: advanced_ae:quantumstorage256, molecularmanipulator:fabrication/research_materials/advanced_ae/quantum_storage_256
+item	advanced_ae:quantum_storage_256	256M Quantum Computer Storage		recipe crafting_shapeless×1, molecularmanipulator:matter_fabrication×1 [advanced_ae:quantumstorage256 (+1)]; mined advanced_ae:quantum_storage_256	6: advanced_ae:eaequantumdataentangler, advanced_ae:quantumcore (+4)
+item	advanced_ae:quantum_storage_component	Quantum Storage Component		recipe crafting_shaped×1, molecularmanipulator:matter_fabrication×1 [advanced_ae:quantum_storage_component (+1)]	6: advanced_ae:quantum_boots, advanced_ae:quantum_chest (+4)
+item	advanced_ae:quantum_structure	Quantum Computer Structural Glass		recipe crafting_shaped×1 [advanced_ae:quantumstructure]; mined advanced_ae:quantum_structure	1: molecularmanipulator:omni_computation_glass
+item	advanced_ae:quantum_unit	Quantum Crafting Unit		recipe crafting_shapeless×1, molecularmanipulator:matter_fabrication×1 [advanced_ae:eaequantumunit (+1)]; mined advanced_ae:quantum_unit	16: advanced_ae:eaequantumaccel, advanced_ae:eaequantumdataentangler (+14)
+item	advanced_ae:quantum_upgrade_base	Quantum Upgrade Base Card		recipe crafting_shaped×1 [advanced_ae:quantum_base_card]	25: advanced_ae:attack_speed_card, advanced_ae:auto_feed_card (+23)
+item	advanced_ae:reach_card	Reach Card		recipe crafting_shaped×1 [advanced_ae:reach_card]
+item	advanced_ae:reaction_chamber	Reaction Chamber		recipe crafting_shaped×1 [advanced_ae:reactionchamber]; mined advanced_ae:reaction_chamber	2: mekanism_utilities:crafting/machine/small_digital_reaction_chamber_aae, molecularmanipulator:research/quantum_materials
+item	advanced_ae:recharging_card	ME Recharging Card		recipe crafting_shaped×1 [advanced_ae:recharging_card]
+item	advanced_ae:regeneration_card	Regeneration Card		recipe crafting_shaped×1 [advanced_ae:regeneration_card]
+item	advanced_ae:shattered_singularity	Shattered Singularity		recipe advanced_ae:reaction×1, molecularmanipulator:matter_fabrication×1, ufo:stellar_simulation×1 [advanced_ae:shatteredsingularity (+2)]	21: advanced_ae:eaequantumaccel, advanced_ae:eaequantumdataentangler (+19)
+item	advanced_ae:small_adv_pattern_provider	Advanced Pattern Provider		recipe crafting_shaped×1, crafting_shapeless×1 [advanced_ae:smalladvpatpro (+1)]; mined advanced_ae:small_adv_pattern_provider	1: advanced_ae:smalladvpatpropart
+item	advanced_ae:small_adv_pattern_provider_part	Advanced Pattern Provider		recipe crafting_shapeless×1 [advanced_ae:smalladvpatpropart]	1: advanced_ae:smalladvpatpro2
+item	advanced_ae:sprint_speed_card	Sprint Speed Card		recipe crafting_shaped×1 [advanced_ae:sprint_speed_card]
+item	advanced_ae:step_assist_card	Step Assist Card		recipe crafting_shaped×1 [advanced_ae:step_assist_card]
+item	advanced_ae:stock_export_bus_part	ME Stock Export Bus		recipe crafting_shaped×1 [advanced_ae:stock_export_bus]	1: advanced_ae:advanced_io_bus
+item	advanced_ae:strength_card	Strength Card		recipe crafting_shaped×1 [advanced_ae:strength_card]
+item	advanced_ae:swim_speed_card	Swim Speed Card		recipe crafting_shaped×1 [advanced_ae:swim_speed_card]
+item	advanced_ae:throughput_monitor	ME Throughput Monitor		recipe crafting_shapeless×1 [advanced_ae:throughput_monitor]
+item	advanced_ae:throughput_monitor_configurator	Throughput Monitor Configurator		recipe crafting_shaped×1 [advanced_ae:throughput_monitor_configurator]
+item	advanced_ae:walk_speed_card	Walk Speed Card		recipe crafting_shaped×1 [advanced_ae:walk_speed_card]
+item	advanced_ae:water_breathing_card	Water Breathing Card		recipe crafting_shaped×1 [advanced_ae:water_breathing_card]
+item	advanced_ae:wireless_quantum_crafter_terminal	Wireless Quantum Crafter Terminal		recipe crafting_shaped×1 [advanced_ae:wireless_quantum_crafter_terminal]	4: advanced_ae:wt_combine_access, advanced_ae:wt_combine_crafting (+2)

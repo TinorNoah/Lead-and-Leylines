@@ -1,0 +1,10 @@
+kind	id	name	stats	obtain	used_in
+item	applied_oritech:me_dock	ME Dock		recipe crafting_shaped×1 [applied_oritech:me_dock]; mined applied_oritech:me_dock
+item	applied_oritech:me_extended_interface_addon	ME Extended Interface Addon		recipe crafting_shaped×1 [applied_oritech:me_extended_interface_addon]; mined applied_oritech:me_extended_interface_addon
+item	applied_oritech:me_extended_interface_core	ME Extended Interface Core		recipe crafting_shaped×1 [applied_oritech:me_extended_interface_core]; mined applied_oritech:me_extended_interface_core
+item	applied_oritech:me_extended_pattern_core	ME Extended Pattern Core		recipe crafting_shaped×1 [applied_oritech:me_extended_pattern_core]; mined applied_oritech:me_extended_pattern_core
+item	applied_oritech:me_extended_pattern_provider_addon	ME Extended Pattern Provider Addon		recipe crafting_shaped×1 [applied_oritech:me_extended_pattern_provider_addon]; mined applied_oritech:me_extended_pattern_provider_addon
+item	applied_oritech:me_interface_addon	ME Interface Addon		recipe crafting_shaped×1 [applied_oritech:me_interface_addon]; mined applied_oritech:me_interface_addon
+item	applied_oritech:me_interface_core	ME Interface Core		recipe crafting_shaped×1 [applied_oritech:me_interface_core]; mined applied_oritech:me_interface_core
+item	applied_oritech:me_pattern_core	ME Pattern Core		recipe crafting_shaped×1 [applied_oritech:me_pattern_core]; mined applied_oritech:me_pattern_core
+item	applied_oritech:me_pattern_provider_addon	ME Pattern Provider Addon		recipe crafting_shaped×1 [applied_oritech:me_pattern_provider_addon]; mined applied_oritech:me_pattern_provider_addon

@@ -1,0 +1,8 @@
+kind	id	name	stats	obtain	used_in
+item	militarybackpack:ammo_reload_upgrade	Ammo Reload Upgrade		recipe crafting_shaped×1 [militarybackpack:ammo_reload_upgrade]
+item	militarybackpack:gravel_camouflage	Gravel Camouflage		recipe crafting_shaped×1 [militarybackpack:make_camouflage_gravel]
+item	militarybackpack:jungle_camouflage	Jungle Camouflage		recipe crafting_shaped×1 [militarybackpack:make_camouflage_jungle]
+item	militarybackpack:nether_camouflage	Nether Camouflage		recipe crafting_shaped×1 [militarybackpack:make_camouflage_nether]
+item	militarybackpack:ocean_camouflage	Ocean Camouflage		recipe crafting_shaped×1 [militarybackpack:make_camouflage_ocean]
+item	militarybackpack:sand_camouflage	Desert Camouflage		recipe crafting_shaped×1 [militarybackpack:make_camouflage_sand]
+item	militarybackpack:snow_camouflage	Snow Camouflage		recipe crafting_shaped×1 [militarybackpack:make_camouflage_snow]

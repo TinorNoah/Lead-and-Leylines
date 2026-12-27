@@ -1,0 +1,546 @@
+kind	id	name	stats	obtain	used_in
+block	supplementaries:ashen_basalt	Basalt	hardness 1.25
+block	supplementaries:blaze_rod	Blaze Rod	hardness 0.25
+block	supplementaries:block_generator	block.supplementaries.block_generator	hardness 0
+block	supplementaries:book_pile	Book Pile	hardness 0.5
+block	supplementaries:book_pile_horizontal	Book Pile	hardness 0.5
+block	supplementaries:breeze_rod	Breeze Rod	hardness 0.25
+block	supplementaries:bunting_wall_black	block.supplementaries.bunting_wall_black	hardness 0
+block	supplementaries:bunting_wall_blue	block.supplementaries.bunting_wall_blue	hardness 0
+block	supplementaries:bunting_wall_brown	block.supplementaries.bunting_wall_brown	hardness 0
+block	supplementaries:bunting_wall_cyan	block.supplementaries.bunting_wall_cyan	hardness 0
+block	supplementaries:bunting_wall_gray	block.supplementaries.bunting_wall_gray	hardness 0
+block	supplementaries:bunting_wall_green	block.supplementaries.bunting_wall_green	hardness 0
+block	supplementaries:bunting_wall_light_blue	block.supplementaries.bunting_wall_light_blue	hardness 0
+block	supplementaries:bunting_wall_light_gray	block.supplementaries.bunting_wall_light_gray	hardness 0
+block	supplementaries:bunting_wall_lime	block.supplementaries.bunting_wall_lime	hardness 0
+block	supplementaries:bunting_wall_magenta	block.supplementaries.bunting_wall_magenta	hardness 0
+block	supplementaries:bunting_wall_orange	block.supplementaries.bunting_wall_orange	hardness 0
+block	supplementaries:bunting_wall_pink	block.supplementaries.bunting_wall_pink	hardness 0
+block	supplementaries:bunting_wall_purple	block.supplementaries.bunting_wall_purple	hardness 0
+block	supplementaries:bunting_wall_red	block.supplementaries.bunting_wall_red	hardness 0
+block	supplementaries:bunting_wall_white	block.supplementaries.bunting_wall_white	hardness 0
+block	supplementaries:bunting_wall_yellow	block.supplementaries.bunting_wall_yellow	hardness 0
+block	supplementaries:confetti_litter	block.supplementaries.confetti_litter	hardness 0
+block	supplementaries:enderman_wall_head	Enderman Head	hardness 1
+block	supplementaries:gunpowder	Gunpowder	hardness 0
+block	supplementaries:lumisene	Lumisene	hardness 0	recipe create:mixing×1 [supplementaries:integration/lumisene_mixing]
+block	supplementaries:moving_pulley_block	block.supplementaries.moving_pulley_block	hardness -1
+block	supplementaries:moving_slidy_block	block.supplementaries.moving_slidy_block	hardness -1
+block	supplementaries:moving_slidy_block_source	block.supplementaries.moving_slidy_block_source	hardness 0
+block	supplementaries:pignata_anchor	Pigñata Anchor	hardness 0
+block	supplementaries:potted_flax	Potted Flax	hardness 0
+block	supplementaries:rope_buntings	block.supplementaries.rope_buntings	hardness 0.25
+block	supplementaries:rope_knot	Roped Post	hardness 2
+block	supplementaries:rope_tomatoes	block.supplementaries.rope_tomatoes	hardness 0
+block	supplementaries:sconce_wall	Sconce	hardness 0
+block	supplementaries:sconce_wall_glow	Glowlight Sconce	hardness 0
+block	supplementaries:sconce_wall_green	Cupric Sconce	hardness 0
+block	supplementaries:sconce_wall_soul	Soul Sconce	hardness 0
+block	supplementaries:spider_wall_head	Spider Head	hardness 1
+block	supplementaries:spring_launcher_arm	Spring Launcher Arm	hardness 50
+block	supplementaries:spring_launcher_head	Spring Launcher	hardness 4
+block	supplementaries:stick	Stick	hardness 0.25
+block	supplementaries:stick_tomatoes	block.supplementaries.stick_tomatoes	hardness 0
+block	supplementaries:structure_temp	0	hardness 0
+block	supplementaries:way_sign	Way Sign	hardness 2
+block	supplementaries:way_sign_wall	block.supplementaries.way_sign_wall	hardness 1
+effect	supplementaries:flammable	Flammable
+effect	supplementaries:overencumbered	Overencumbered
+enchantment	supplementaries:carousel	Carousel	max level 1	on #supplementaries:enchantable/selectable_container
+enchantment	supplementaries:stasis	Stasis	max level 1	on #supplementaries:enchantable/stasis
+enchantment	supplementaries:whimsy	Whimsy	max level 1	on #supplementaries:enchantable/selectable_container
+entity	supplementaries:cannonball	Cannonball	misc	placed in supplementaries:galleon/galleon, supplementaries:galleon/hull_back02, supplementaries:galleon/hull_front02
+entity	supplementaries:hat_stand	Hat Stand	misc, health 20
+entity	supplementaries:plunderer	Plunderer	monster, health 24, damage 6		loot supplementaries:entities/plunderer
+entity	supplementaries:red_merchant	Red Merchant	creature, health 20
+entity-other	supplementaries:bomb	entity.supplementaries.bomb	misc
+entity-other	supplementaries:brick_projectile	Brick Projectile	misc
+entity-other	supplementaries:cannon_boat	Cannon Boat	misc
+entity-other	supplementaries:dispenser_minecart	Minecart with Dispenser	misc
+entity-other	supplementaries:falling_ash	Falling Ash	misc
+entity-other	supplementaries:falling_sack	entity.supplementaries.falling_sack	misc
+entity-other	supplementaries:falling_urn	Falling Urn	misc
+entity-other	supplementaries:pearl_marker	entity.supplementaries.pearl_marker	misc
+entity-other	supplementaries:pignata	Pigñata	misc
+entity-other	supplementaries:rope_arrow	Rope Arrow	misc
+entity-other	supplementaries:slimeball_projectile	Slimeball Projectile	misc
+entity-other	supplementaries:slingshot_projectile	Slingshot Projectile	misc
+item	supplementaries:altimeter	Altimeter		recipe crafting_shaped×1 [supplementaries:altimeter]
+item	supplementaries:antique_ink	Antique Ink		recipe spectrum:titration_barrel×1 [spectrum:mod_integration/supplementaries/titration_barrel/antique_ink]; loot supplementaries:inject/fishing_treasure_antique_ink, supplementaries:loot/urn_loot/uncommon	3: supplementaries:antique_book, supplementaries:antique_map (+1)
+item	supplementaries:ars_nouveau/cannon_boat_archwood	item.supplementaries.ars_nouveau.cannon_boat_archwood		recipe crafting_shapeless×1 [supplementaries:cannon_boat_archwood]
+item	supplementaries:ars_nouveau/way_sign_archwood	item.supplementaries.ars_nouveau.way_sign_archwood		recipe crafting_shapeless×1 [supplementaries:way_sign_archwood]
+item	supplementaries:ash	Ash		mined supplementaries:ash; loot supplementaries:loot/urn_loot/common, supplementaries:loot/urn_loot/uncommon	4: irons_spellbooks:filling/arcane_essence, reinhardtshbm:powder_fertilizer_ash (+2)
+item	supplementaries:ash_brick	Ash Brick		recipe ars_unification:cut×1, farmersdelight:cutting×1, smelting×2 [ars_unification:cut/supplementaries/integration/ash_bricks_salvaging_fd (+3)]	3: excessive_utilities:furnace, modularrouters:stack_upgrade (+1)
+item	supplementaries:ash_bricks	Ash Bricks		recipe crafting_shaped×1 [supplementaries:ash_bricks]; mined supplementaries:ash_bricks	8: ars_unification:cut/supplementaries/integration/ash_bricks_salvaging_fd, supplementaries:ash_brick_slab (+6)
+item	supplementaries:ash_bricks_slab	Ash Brick Slab		recipe crafting_shaped×1, stonecutting×1 [supplementaries:ash_brick_slab (+1)]; mined supplementaries:ash_bricks_slab
+item	supplementaries:ash_bricks_stairs	Ash Brick Stairs		recipe crafting_shaped×1, stonecutting×1 [supplementaries:ash_brick_stairs (+1)]; mined supplementaries:ash_bricks_stairs
+item	supplementaries:ash_bricks_wall	Ash Brick Wall		recipe crafting_shaped×1, stonecutting×1 [supplementaries:ash_brick_wall (+1)]; mined supplementaries:ash_bricks_wall
+item	supplementaries:awning	Awning		recipe crafting_shaped×1 [supplementaries:awnings/awning]; mined supplementaries:awning	16: supplementaries:awnings/awning_black, supplementaries:awnings/awning_blue (+14)
+item	supplementaries:awning_black	Black Awning		recipe crafting_shapeless×1 [supplementaries:awnings/awning_black]; mined supplementaries:awning_black	8: mekanism:pigment_extracting/candle/black, mekanism:pigment_extracting/carpet/black (+6)
+item	supplementaries:awning_blue	Blue Awning		recipe crafting_shapeless×1 [supplementaries:awnings/awning_blue]; mined supplementaries:awning_blue	8: mekanism:pigment_extracting/candle/blue, mekanism:pigment_extracting/carpet/blue (+6)
+item	supplementaries:awning_brown	Brown Awning		recipe crafting_shapeless×1 [supplementaries:awnings/awning_brown]; mined supplementaries:awning_brown	8: mekanism:pigment_extracting/candle/brown, mekanism:pigment_extracting/carpet/brown (+6)
+item	supplementaries:awning_cyan	Cyan Awning		recipe crafting_shapeless×1 [supplementaries:awnings/awning_cyan]; mined supplementaries:awning_cyan	8: mekanism:pigment_extracting/candle/cyan, mekanism:pigment_extracting/carpet/cyan (+6)
+item	supplementaries:awning_gray	Gray Awning		recipe crafting_shapeless×1 [supplementaries:awnings/awning_gray]; mined supplementaries:awning_gray	8: mekanism:pigment_extracting/candle/gray, mekanism:pigment_extracting/carpet/gray (+6)
+item	supplementaries:awning_green	Green Awning		recipe crafting_shapeless×1 [supplementaries:awnings/awning_green]; mined supplementaries:awning_green	8: mekanism:pigment_extracting/candle/green, mekanism:pigment_extracting/carpet/green (+6)
+item	supplementaries:awning_light_blue	Light Blue Awning		recipe crafting_shapeless×1 [supplementaries:awnings/awning_light_blue]; mined supplementaries:awning_light_blue	8: mekanism:pigment_extracting/candle/light_blue, mekanism:pigment_extracting/carpet/light_blue (+6)
+item	supplementaries:awning_light_gray	Light Gray Awning		recipe crafting_shapeless×1 [supplementaries:awnings/awning_light_gray]; mined supplementaries:awning_light_gray	8: mekanism:pigment_extracting/candle/light_gray, mekanism:pigment_extracting/carpet/light_gray (+6)
+item	supplementaries:awning_lime	Lime Awning		recipe crafting_shapeless×1 [supplementaries:awnings/awning_lime]; mined supplementaries:awning_lime	8: mekanism:pigment_extracting/candle/lime, mekanism:pigment_extracting/carpet/lime (+6)
+item	supplementaries:awning_magenta	Magenta Awning		recipe crafting_shapeless×1 [supplementaries:awnings/awning_magenta]; mined supplementaries:awning_magenta	8: mekanism:pigment_extracting/candle/magenta, mekanism:pigment_extracting/carpet/magenta (+6)
+item	supplementaries:awning_orange	Orange Awning		recipe crafting_shapeless×1 [supplementaries:awnings/awning_orange]; mined supplementaries:awning_orange	8: mekanism:pigment_extracting/candle/orange, mekanism:pigment_extracting/carpet/orange (+6)
+item	supplementaries:awning_pink	Pink Awning		recipe crafting_shapeless×1 [supplementaries:awnings/awning_pink]; mined supplementaries:awning_pink	9: excessive_utilities:generator_fuel/pink/dyed_pink, mekanism:pigment_extracting/candle/pink (+7)
+item	supplementaries:awning_purple	Purple Awning		recipe crafting_shapeless×1 [supplementaries:awnings/awning_purple]; mined supplementaries:awning_purple	8: mekanism:pigment_extracting/candle/purple, mekanism:pigment_extracting/carpet/purple (+6)
+item	supplementaries:awning_red	Red Awning		recipe crafting_shapeless×1 [supplementaries:awnings/awning_red]; mined supplementaries:awning_red	8: mekanism:pigment_extracting/candle/red, mekanism:pigment_extracting/carpet/red (+6)
+item	supplementaries:awning_white	White Awning		recipe crafting_shapeless×1 [supplementaries:awnings/awning_white]; mined supplementaries:awning_white	8: mekanism:pigment_extracting/candle/white, mekanism:pigment_extracting/carpet/white (+6)
+item	supplementaries:awning_yellow	Yellow Awning		recipe crafting_shapeless×1 [supplementaries:awnings/awning_yellow]; mined supplementaries:awning_yellow	8: mekanism:pigment_extracting/candle/yellow, mekanism:pigment_extracting/carpet/yellow (+6)
+item	supplementaries:bamboo_spikes	Bamboo Spikes		recipe crafting_shaped×1, crafting_shapeless×1, create:splashing×1 [supplementaries:bamboo_spikes (+2)]; loot supplementaries:inject/temple_spikes
+item	supplementaries:bamboo_spikes_tipped	item.supplementaries.bamboo_spikes_tipped.effect.poison		loot supplementaries:inject/temple_spikes	2: supplementaries:integration/tipped_spikes_washing, supplementaries:soap/spike
+item	supplementaries:barnacles	Barnacles		mined supplementaries:barnacles
+item	supplementaries:bellows	Bellows		recipe crafting_shaped×1 [supplementaries:bellows]; mined supplementaries:bellows
+item	supplementaries:betterend/cannon_boat_dragon_tree	item.supplementaries.betterend.cannon_boat_dragon_tree		recipe crafting_shapeless×1 [supplementaries:cannon_boat_dragon_tree]
+item	supplementaries:betterend/cannon_boat_end_lotus	item.supplementaries.betterend.cannon_boat_end_lotus		recipe crafting_shapeless×1 [supplementaries:cannon_boat_end_lotus]
+item	supplementaries:betterend/cannon_boat_helix_tree	item.supplementaries.betterend.cannon_boat_helix_tree		recipe crafting_shapeless×1 [supplementaries:cannon_boat_helix_tree]
+item	supplementaries:betterend/cannon_boat_jellyshroom	item.supplementaries.betterend.cannon_boat_jellyshroom		recipe crafting_shapeless×1 [supplementaries:cannon_boat_jellyshroom]
+item	supplementaries:betterend/cannon_boat_lacugrove	item.supplementaries.betterend.cannon_boat_lacugrove		recipe crafting_shapeless×1 [supplementaries:cannon_boat_lacugrove]
+item	supplementaries:betterend/cannon_boat_lucernia	item.supplementaries.betterend.cannon_boat_lucernia		recipe crafting_shapeless×1 [supplementaries:cannon_boat_lucernia]
+item	supplementaries:betterend/cannon_boat_mossy_glowshroom	item.supplementaries.betterend.cannon_boat_mossy_glowshroom		recipe crafting_shapeless×1 [supplementaries:cannon_boat_mossy_glowshroom]
+item	supplementaries:betterend/cannon_boat_pythadendron	item.supplementaries.betterend.cannon_boat_pythadendron		recipe crafting_shapeless×1 [supplementaries:cannon_boat_pythadendron]
+item	supplementaries:betterend/cannon_boat_tenanea	item.supplementaries.betterend.cannon_boat_tenanea		recipe crafting_shapeless×1 [supplementaries:cannon_boat_tenanea]
+item	supplementaries:betterend/cannon_boat_umbrella_tree	item.supplementaries.betterend.cannon_boat_umbrella_tree		recipe crafting_shapeless×1 [supplementaries:cannon_boat_umbrella_tree]
+item	supplementaries:betterend/way_sign_dragon_tree	item.supplementaries.betterend.way_sign_dragon_tree		recipe crafting_shapeless×1 [supplementaries:way_sign_dragon_tree]
+item	supplementaries:betterend/way_sign_end_lotus	item.supplementaries.betterend.way_sign_end_lotus		recipe crafting_shapeless×1 [supplementaries:way_sign_end_lotus]
+item	supplementaries:betterend/way_sign_helix_tree	item.supplementaries.betterend.way_sign_helix_tree		recipe crafting_shapeless×1 [supplementaries:way_sign_helix_tree]
+item	supplementaries:betterend/way_sign_jellyshroom	item.supplementaries.betterend.way_sign_jellyshroom		recipe crafting_shapeless×1 [supplementaries:way_sign_jellyshroom]
+item	supplementaries:betterend/way_sign_lacugrove	item.supplementaries.betterend.way_sign_lacugrove		recipe crafting_shapeless×1 [supplementaries:way_sign_lacugrove]
+item	supplementaries:betterend/way_sign_lucernia	item.supplementaries.betterend.way_sign_lucernia		recipe crafting_shapeless×1 [supplementaries:way_sign_lucernia]
+item	supplementaries:betterend/way_sign_mossy_glowshroom	item.supplementaries.betterend.way_sign_mossy_glowshroom		recipe crafting_shapeless×1 [supplementaries:way_sign_mossy_glowshroom]
+item	supplementaries:betterend/way_sign_pythadendron	item.supplementaries.betterend.way_sign_pythadendron		recipe crafting_shapeless×1 [supplementaries:way_sign_pythadendron]
+item	supplementaries:betterend/way_sign_tenanea	item.supplementaries.betterend.way_sign_tenanea		recipe crafting_shapeless×1 [supplementaries:way_sign_tenanea]
+item	supplementaries:betterend/way_sign_umbrella_tree	item.supplementaries.betterend.way_sign_umbrella_tree		recipe crafting_shapeless×1 [supplementaries:way_sign_umbrella_tree]
+item	supplementaries:betternether/cannon_boat_anchor_tree	item.supplementaries.betternether.cannon_boat_anchor_tree		recipe crafting_shapeless×1 [supplementaries:cannon_boat_anchor_tree]
+item	supplementaries:betternether/cannon_boat_gloomwood	item.supplementaries.betternether.cannon_boat_gloomwood		recipe crafting_shapeless×1 [supplementaries:cannon_boat_gloomwood]
+item	supplementaries:betternether/cannon_boat_mushroom_fir	item.supplementaries.betternether.cannon_boat_mushroom_fir		recipe crafting_shapeless×1 [supplementaries:cannon_boat_mushroom_fir]
+item	supplementaries:betternether/cannon_boat_nether_mushroom	item.supplementaries.betternether.cannon_boat_nether_mushroom		recipe crafting_shapeless×1 [supplementaries:cannon_boat_nether_mushroom]
+item	supplementaries:betternether/cannon_boat_nether_reed	item.supplementaries.betternether.cannon_boat_nether_reed		recipe crafting_shapeless×1 [supplementaries:cannon_boat_nether_reed]
+item	supplementaries:betternether/cannon_boat_nether_sakura	item.supplementaries.betternether.cannon_boat_nether_sakura		recipe crafting_shapeless×1 [supplementaries:cannon_boat_nether_sakura]
+item	supplementaries:betternether/cannon_boat_rubeus	item.supplementaries.betternether.cannon_boat_rubeus		recipe crafting_shapeless×1 [supplementaries:cannon_boat_rubeus]
+item	supplementaries:betternether/cannon_boat_stalagnate	item.supplementaries.betternether.cannon_boat_stalagnate		recipe crafting_shapeless×1 [supplementaries:cannon_boat_stalagnate]
+item	supplementaries:betternether/cannon_boat_wart	item.supplementaries.betternether.cannon_boat_wart		recipe crafting_shapeless×1 [supplementaries:cannon_boat_wart]
+item	supplementaries:betternether/cannon_boat_willow	item.supplementaries.betternether.cannon_boat_willow
+item	supplementaries:betternether/way_sign_anchor_tree	item.supplementaries.betternether.way_sign_anchor_tree		recipe crafting_shapeless×1 [supplementaries:way_sign_anchor_tree]
+item	supplementaries:betternether/way_sign_gloomwood	item.supplementaries.betternether.way_sign_gloomwood		recipe crafting_shapeless×1 [supplementaries:way_sign_gloomwood]
+item	supplementaries:betternether/way_sign_gloomwood_dark	item.supplementaries.betternether.way_sign_gloomwood_dark		recipe crafting_shapeless×1 [supplementaries:way_sign_gloomwood_dark]
+item	supplementaries:betternether/way_sign_gloomwood_transition	item.supplementaries.betternether.way_sign_gloomwood_transition
+item	supplementaries:betternether/way_sign_mushroom_fir	item.supplementaries.betternether.way_sign_mushroom_fir		recipe crafting_shapeless×1 [supplementaries:way_sign_mushroom_fir]
+item	supplementaries:betternether/way_sign_nether_mushroom	item.supplementaries.betternether.way_sign_nether_mushroom		recipe crafting_shapeless×1 [supplementaries:way_sign_nether_mushroom]
+item	supplementaries:betternether/way_sign_nether_reed	item.supplementaries.betternether.way_sign_nether_reed		recipe crafting_shapeless×1 [supplementaries:way_sign_nether_reed]
+item	supplementaries:betternether/way_sign_nether_sakura	item.supplementaries.betternether.way_sign_nether_sakura		recipe crafting_shapeless×1 [supplementaries:way_sign_nether_sakura]
+item	supplementaries:betternether/way_sign_rubeus	item.supplementaries.betternether.way_sign_rubeus		recipe crafting_shapeless×1 [supplementaries:way_sign_rubeus]
+item	supplementaries:betternether/way_sign_stalagnate	item.supplementaries.betternether.way_sign_stalagnate		recipe crafting_shapeless×1 [supplementaries:way_sign_stalagnate]
+item	supplementaries:betternether/way_sign_wart	item.supplementaries.betternether.way_sign_wart		recipe crafting_shapeless×1 [supplementaries:way_sign_wart]
+item	supplementaries:betternether/way_sign_willow	item.supplementaries.betternether.way_sign_willow
+item	supplementaries:biomeswevegone/cannon_boat_aspen	item.supplementaries.biomeswevegone.cannon_boat_aspen		recipe crafting_shapeless×1 [supplementaries:cannon_boat_aspen]
+item	supplementaries:biomeswevegone/cannon_boat_baobab	item.supplementaries.biomeswevegone.cannon_boat_baobab
+item	supplementaries:biomeswevegone/cannon_boat_blue_enchanted	item.supplementaries.biomeswevegone.cannon_boat_blue_enchanted		recipe crafting_shapeless×1 [supplementaries:cannon_boat_blue_enchanted]
+item	supplementaries:biomeswevegone/cannon_boat_cika	item.supplementaries.biomeswevegone.cannon_boat_cika		recipe crafting_shapeless×1 [supplementaries:cannon_boat_cika]
+item	supplementaries:biomeswevegone/cannon_boat_cypress	item.supplementaries.biomeswevegone.cannon_boat_cypress
+item	supplementaries:biomeswevegone/cannon_boat_ebony	item.supplementaries.biomeswevegone.cannon_boat_ebony		recipe crafting_shapeless×1 [supplementaries:cannon_boat_ebony]
+item	supplementaries:biomeswevegone/cannon_boat_fir	item.supplementaries.biomeswevegone.cannon_boat_fir		recipe crafting_shapeless×1 [supplementaries:cannon_boat_fir]
+item	supplementaries:biomeswevegone/cannon_boat_florus	item.supplementaries.biomeswevegone.cannon_boat_florus		recipe crafting_shapeless×1 [supplementaries:cannon_boat_florus]
+item	supplementaries:biomeswevegone/cannon_boat_green_enchanted	item.supplementaries.biomeswevegone.cannon_boat_green_enchanted		recipe crafting_shapeless×1 [supplementaries:cannon_boat_green_enchanted]
+item	supplementaries:biomeswevegone/cannon_boat_holly	item.supplementaries.biomeswevegone.cannon_boat_holly		recipe crafting_shapeless×1 [supplementaries:cannon_boat_holly]
+item	supplementaries:biomeswevegone/cannon_boat_ironwood	item.supplementaries.biomeswevegone.cannon_boat_ironwood		recipe crafting_shapeless×1 [supplementaries:cannon_boat_ironwood]
+item	supplementaries:biomeswevegone/cannon_boat_jacaranda	item.supplementaries.biomeswevegone.cannon_boat_jacaranda		recipe crafting_shapeless×1 [supplementaries:cannon_boat_jacaranda]
+item	supplementaries:biomeswevegone/cannon_boat_mahogany	item.supplementaries.biomeswevegone.cannon_boat_mahogany		recipe crafting_shapeless×1 [supplementaries:cannon_boat_mahogany]
+item	supplementaries:biomeswevegone/cannon_boat_maple	item.supplementaries.biomeswevegone.cannon_boat_maple
+item	supplementaries:biomeswevegone/cannon_boat_palm	item.supplementaries.biomeswevegone.cannon_boat_palm
+item	supplementaries:biomeswevegone/cannon_boat_pine	item.supplementaries.biomeswevegone.cannon_boat_pine
+item	supplementaries:biomeswevegone/cannon_boat_rainbow_eucalyptus	item.supplementaries.biomeswevegone.cannon_boat_rainbow_eucalyptus		recipe crafting_shapeless×1 [supplementaries:cannon_boat_rainbow_eucalyptus]
+item	supplementaries:biomeswevegone/cannon_boat_redwood	item.supplementaries.biomeswevegone.cannon_boat_redwood
+item	supplementaries:biomeswevegone/cannon_boat_sakura	item.supplementaries.biomeswevegone.cannon_boat_sakura		recipe crafting_shapeless×1 [supplementaries:cannon_boat_sakura]
+item	supplementaries:biomeswevegone/cannon_boat_skyris	item.supplementaries.biomeswevegone.cannon_boat_skyris		recipe crafting_shapeless×1 [supplementaries:cannon_boat_skyris]
+item	supplementaries:biomeswevegone/cannon_boat_spirit	item.supplementaries.biomeswevegone.cannon_boat_spirit		recipe crafting_shapeless×1 [supplementaries:cannon_boat_spirit]
+item	supplementaries:biomeswevegone/cannon_boat_white_mangrove	item.supplementaries.biomeswevegone.cannon_boat_white_mangrove		recipe crafting_shapeless×1 [supplementaries:cannon_boat_white_mangrove]
+item	supplementaries:biomeswevegone/cannon_boat_willow	item.supplementaries.biomeswevegone.cannon_boat_willow
+item	supplementaries:biomeswevegone/cannon_boat_witch_hazel	item.supplementaries.biomeswevegone.cannon_boat_witch_hazel		recipe crafting_shapeless×1 [supplementaries:cannon_boat_witch_hazel]
+item	supplementaries:biomeswevegone/cannon_boat_zelkova	item.supplementaries.biomeswevegone.cannon_boat_zelkova		recipe crafting_shapeless×1 [supplementaries:cannon_boat_zelkova]
+item	supplementaries:biomeswevegone/way_sign_aspen	item.supplementaries.biomeswevegone.way_sign_aspen		recipe crafting_shapeless×1 [supplementaries:way_sign_aspen]
+item	supplementaries:biomeswevegone/way_sign_baobab	item.supplementaries.biomeswevegone.way_sign_baobab
+item	supplementaries:biomeswevegone/way_sign_blue_enchanted	item.supplementaries.biomeswevegone.way_sign_blue_enchanted		recipe crafting_shapeless×1 [supplementaries:way_sign_blue_enchanted]
+item	supplementaries:biomeswevegone/way_sign_cika	item.supplementaries.biomeswevegone.way_sign_cika		recipe crafting_shapeless×1 [supplementaries:way_sign_cika]
+item	supplementaries:biomeswevegone/way_sign_cypress	item.supplementaries.biomeswevegone.way_sign_cypress
+item	supplementaries:biomeswevegone/way_sign_ebony	item.supplementaries.biomeswevegone.way_sign_ebony		recipe crafting_shapeless×1 [supplementaries:way_sign_ebony]
+item	supplementaries:biomeswevegone/way_sign_fir	item.supplementaries.biomeswevegone.way_sign_fir		recipe crafting_shapeless×1 [supplementaries:way_sign_fir]
+item	supplementaries:biomeswevegone/way_sign_florus	item.supplementaries.biomeswevegone.way_sign_florus		recipe crafting_shapeless×1 [supplementaries:way_sign_florus]
+item	supplementaries:biomeswevegone/way_sign_green_enchanted	item.supplementaries.biomeswevegone.way_sign_green_enchanted		recipe crafting_shapeless×1 [supplementaries:way_sign_green_enchanted]
+item	supplementaries:biomeswevegone/way_sign_holly	item.supplementaries.biomeswevegone.way_sign_holly		recipe crafting_shapeless×1 [supplementaries:way_sign_holly]
+item	supplementaries:biomeswevegone/way_sign_ironwood	item.supplementaries.biomeswevegone.way_sign_ironwood		recipe crafting_shapeless×1 [supplementaries:way_sign_ironwood]
+item	supplementaries:biomeswevegone/way_sign_jacaranda	item.supplementaries.biomeswevegone.way_sign_jacaranda		recipe crafting_shapeless×1 [supplementaries:way_sign_jacaranda]
+item	supplementaries:biomeswevegone/way_sign_mahogany	item.supplementaries.biomeswevegone.way_sign_mahogany		recipe crafting_shapeless×1 [supplementaries:way_sign_mahogany]
+item	supplementaries:biomeswevegone/way_sign_maple	item.supplementaries.biomeswevegone.way_sign_maple
+item	supplementaries:biomeswevegone/way_sign_palm	item.supplementaries.biomeswevegone.way_sign_palm
+item	supplementaries:biomeswevegone/way_sign_pine	item.supplementaries.biomeswevegone.way_sign_pine
+item	supplementaries:biomeswevegone/way_sign_rainbow_eucalyptus	item.supplementaries.biomeswevegone.way_sign_rainbow_eucalyptus		recipe crafting_shapeless×1 [supplementaries:way_sign_rainbow_eucalyptus]
+item	supplementaries:biomeswevegone/way_sign_redwood	item.supplementaries.biomeswevegone.way_sign_redwood
+item	supplementaries:biomeswevegone/way_sign_sakura	item.supplementaries.biomeswevegone.way_sign_sakura		recipe crafting_shapeless×1 [supplementaries:way_sign_sakura]
+item	supplementaries:biomeswevegone/way_sign_skyris	item.supplementaries.biomeswevegone.way_sign_skyris		recipe crafting_shapeless×1 [supplementaries:way_sign_skyris]
+item	supplementaries:biomeswevegone/way_sign_spirit	item.supplementaries.biomeswevegone.way_sign_spirit		recipe crafting_shapeless×1 [supplementaries:way_sign_spirit]
+item	supplementaries:biomeswevegone/way_sign_white_mangrove	item.supplementaries.biomeswevegone.way_sign_white_mangrove		recipe crafting_shapeless×1 [supplementaries:way_sign_white_mangrove]
+item	supplementaries:biomeswevegone/way_sign_willow	item.supplementaries.biomeswevegone.way_sign_willow
+item	supplementaries:biomeswevegone/way_sign_witch_hazel	item.supplementaries.biomeswevegone.way_sign_witch_hazel		recipe crafting_shapeless×1 [supplementaries:way_sign_witch_hazel]
+item	supplementaries:biomeswevegone/way_sign_zelkova	item.supplementaries.biomeswevegone.way_sign_zelkova		recipe crafting_shapeless×1 [supplementaries:way_sign_zelkova]
+item	supplementaries:blackboard	Blackboard		recipe crafting_shaped×1, crafting_shapeless×1, create:splashing×1 [create:splashing/supplementaries/blackboard (+2)]; mined supplementaries:blackboard	2: create:splashing/supplementaries/blackboard, supplementaries:soap/blackboard
+item	supplementaries:blackstone_lamp	Blackstone Lamp		recipe crafting_shaped×1 [supplementaries:blackstone_lamp]; mined supplementaries:blackstone_lamp
+item	supplementaries:blackstone_tile	Blackstone Tiles		recipe crafting_shaped×1, stonecutting×1 [supplementaries:blackstone_tile (+1)]; mined supplementaries:blackstone_tile	6: supplementaries:blackstone_tile_slab, supplementaries:blackstone_tile_stairs (+4)
+item	supplementaries:blackstone_tile_slab	Blackstone Tile Slab		recipe crafting_shaped×1, stonecutting×1 [supplementaries:blackstone_tile_slab (+1)]; mined supplementaries:blackstone_tile_slab
+item	supplementaries:blackstone_tile_stairs	Blackstone Tile Stairs		recipe crafting_shaped×1, stonecutting×1 [supplementaries:blackstone_tile_stairs (+1)]; mined supplementaries:blackstone_tile_stairs
+item	supplementaries:blackstone_tile_wall	Blackstone Tile Wall		recipe crafting_shaped×1, stonecutting×1 [supplementaries:blackstone_tile_wall (+1)]; mined supplementaries:blackstone_tile_wall
+item	supplementaries:blast_armor_trim_smithing_template	Smithing Template		recipe crafting_shaped×1 [supplementaries:blast_armor_trim_smithing_template]; loot supplementaries:loot/galleon/safe	2: supplementaries:blast_armor_trim_smithing_template, supplementaries:blast_armor_trim_smithing_template_smithing_trim
+item	supplementaries:bomb	Bomb		recipe crafting_shaped×1 [supplementaries:bomb]; loot supplementaries:inject/fortress_bomb, supplementaries:inject/mineshaft_bomb, supplementaries:inject/stronghold_bomb (+4)
+item	supplementaries:bomb_blue	Blue Bomb		loot supplementaries:inject/dungeon_blue_bomb, supplementaries:inject/fortress_blue_bomb, supplementaries:inject/mineshaft_blue_bomb (+4)
+item	supplementaries:born_in_chaos_v1/way_sign_scorched	item.supplementaries.born_in_chaos_v1.way_sign_scorched
+item	supplementaries:bubble_block	Bubble Block
+item	supplementaries:bubble_blower	Bubble Blower		recipe crafting_shaped×1, supplementaries:add_charges×1 [supplementaries:bubble_blower (+1)]	1: supplementaries:bubble_blower_charge
+item	supplementaries:bunting_black	Black Bunting		recipe crafting_shaped×1, crafting_shapeless×1 [supplementaries:buntings/bunting_black (+1)]; mined supplementaries:bunting_black, supplementaries:bunting_wall_black	8: mekanism:pigment_extracting/candle/black, mekanism:pigment_extracting/carpet/black (+6)
+item	supplementaries:bunting_blue	Blue Bunting		recipe crafting_shaped×1, crafting_shapeless×1 [supplementaries:buntings/bunting_blue (+1)]; mined supplementaries:bunting_blue, supplementaries:bunting_wall_blue	8: mekanism:pigment_extracting/candle/blue, mekanism:pigment_extracting/carpet/blue (+6)
+item	supplementaries:bunting_brown	Brown Bunting		recipe crafting_shaped×1, crafting_shapeless×1 [supplementaries:buntings/bunting_brown (+1)]; mined supplementaries:bunting_brown, supplementaries:bunting_wall_brown	8: mekanism:pigment_extracting/candle/brown, mekanism:pigment_extracting/carpet/brown (+6)
+item	supplementaries:bunting_cyan	Cyan Bunting		recipe crafting_shaped×1, crafting_shapeless×1 [supplementaries:buntings/bunting_cyan (+1)]; mined supplementaries:bunting_cyan, supplementaries:bunting_wall_cyan	8: mekanism:pigment_extracting/candle/cyan, mekanism:pigment_extracting/carpet/cyan (+6)
+item	supplementaries:bunting_gray	Gray Bunting		recipe crafting_shaped×1, crafting_shapeless×1 [supplementaries:buntings/bunting_gray (+1)]; mined supplementaries:bunting_gray, supplementaries:bunting_wall_gray	8: mekanism:pigment_extracting/candle/gray, mekanism:pigment_extracting/carpet/gray (+6)
+item	supplementaries:bunting_green	Green Bunting		recipe crafting_shaped×1, crafting_shapeless×1 [supplementaries:buntings/bunting_green (+1)]; mined supplementaries:bunting_green, supplementaries:bunting_wall_green	8: mekanism:pigment_extracting/candle/green, mekanism:pigment_extracting/carpet/green (+6)
+item	supplementaries:bunting_light_blue	Light Blue Bunting		recipe crafting_shaped×1, crafting_shapeless×1 [supplementaries:buntings/bunting_light_blue (+1)]; mined supplementaries:bunting_light_blue, supplementaries:bunting_wall_light_blue	8: mekanism:pigment_extracting/candle/light_blue, mekanism:pigment_extracting/carpet/light_blue (+6)
+item	supplementaries:bunting_light_gray	Light Gray Bunting		recipe crafting_shaped×1, crafting_shapeless×1 [supplementaries:buntings/bunting_light_gray (+1)]; mined supplementaries:bunting_light_gray, supplementaries:bunting_wall_light_gray	8: mekanism:pigment_extracting/candle/light_gray, mekanism:pigment_extracting/carpet/light_gray (+6)
+item	supplementaries:bunting_lime	Lime Bunting		recipe crafting_shaped×1, crafting_shapeless×1 [supplementaries:buntings/bunting_lime (+1)]; mined supplementaries:bunting_lime, supplementaries:bunting_wall_lime	8: mekanism:pigment_extracting/candle/lime, mekanism:pigment_extracting/carpet/lime (+6)
+item	supplementaries:bunting_magenta	Magenta Bunting		recipe crafting_shaped×1, crafting_shapeless×1 [supplementaries:buntings/bunting_magenta (+1)]; mined supplementaries:bunting_magenta, supplementaries:bunting_wall_magenta	8: mekanism:pigment_extracting/candle/magenta, mekanism:pigment_extracting/carpet/magenta (+6)
+item	supplementaries:bunting_orange	Orange Bunting		recipe crafting_shaped×1, crafting_shapeless×1 [supplementaries:buntings/bunting_orange (+1)]; mined supplementaries:bunting_orange, supplementaries:bunting_wall_orange	8: mekanism:pigment_extracting/candle/orange, mekanism:pigment_extracting/carpet/orange (+6)
+item	supplementaries:bunting_pink	Pink Bunting		recipe crafting_shaped×1, crafting_shapeless×1 [supplementaries:buntings/bunting_pink (+1)]; mined supplementaries:bunting_pink, supplementaries:bunting_wall_pink	9: excessive_utilities:generator_fuel/pink/dyed_pink, mekanism:pigment_extracting/candle/pink (+7)
+item	supplementaries:bunting_purple	Purple Bunting		recipe crafting_shaped×1, crafting_shapeless×1 [supplementaries:buntings/bunting_purple (+1)]; mined supplementaries:bunting_purple, supplementaries:bunting_wall_purple	8: mekanism:pigment_extracting/candle/purple, mekanism:pigment_extracting/carpet/purple (+6)
+item	supplementaries:bunting_red	Red Bunting		recipe crafting_shaped×1, crafting_shapeless×1 [supplementaries:buntings/bunting_red (+1)]; mined supplementaries:bunting_red, supplementaries:bunting_wall_red	8: mekanism:pigment_extracting/candle/red, mekanism:pigment_extracting/carpet/red (+6)
+item	supplementaries:bunting_white	White Bunting		recipe crafting_shaped×1, crafting_shapeless×1 [supplementaries:buntings/bunting_white (+1)]; mined supplementaries:bunting_wall_white, supplementaries:bunting_white	24: mekanism:pigment_extracting/candle/white, mekanism:pigment_extracting/carpet/white (+22)
+item	supplementaries:bunting_yellow	Yellow Bunting		recipe crafting_shaped×1, crafting_shapeless×1 [supplementaries:buntings/bunting_yellow (+1)]; mined supplementaries:bunting_wall_yellow, supplementaries:bunting_yellow	8: mekanism:pigment_extracting/candle/yellow, mekanism:pigment_extracting/carpet/yellow (+6)
+item	supplementaries:cage	Cage		recipe crafting_shaped×1 [supplementaries:cage]
+item	supplementaries:candle_holder	Candle Holder		recipe crafting_shaped×1 [supplementaries:candle_holders/candle_holder]; mined supplementaries:candle_holder	16: supplementaries:candle_holders/candle_holder_black_dye, supplementaries:candle_holders/candle_holder_blue_dye (+14)
+item	supplementaries:candle_holder_black	Black Candle Holder		recipe crafting_shaped×1, crafting_shapeless×1 [supplementaries:candle_holders/candle_holder_black (+1)]; mined supplementaries:candle_holder_black	8: mekanism:pigment_extracting/candle/black, mekanism:pigment_extracting/carpet/black (+6)
+item	supplementaries:candle_holder_blue	Blue Candle Holder		recipe crafting_shaped×1, crafting_shapeless×1 [supplementaries:candle_holders/candle_holder_blue (+1)]; mined supplementaries:candle_holder_blue	8: mekanism:pigment_extracting/candle/blue, mekanism:pigment_extracting/carpet/blue (+6)
+item	supplementaries:candle_holder_brown	Brown Candle Holder		recipe crafting_shaped×1, crafting_shapeless×1 [supplementaries:candle_holders/candle_holder_brown (+1)]; mined supplementaries:candle_holder_brown	8: mekanism:pigment_extracting/candle/brown, mekanism:pigment_extracting/carpet/brown (+6)
+item	supplementaries:candle_holder_cyan	Cyan Candle Holder		recipe crafting_shaped×1, crafting_shapeless×1 [supplementaries:candle_holders/candle_holder_cyan (+1)]; mined supplementaries:candle_holder_cyan	8: mekanism:pigment_extracting/candle/cyan, mekanism:pigment_extracting/carpet/cyan (+6)
+item	supplementaries:candle_holder_gray	Gray Candle Holder		recipe crafting_shaped×1, crafting_shapeless×1 [supplementaries:candle_holders/candle_holder_gray (+1)]; mined supplementaries:candle_holder_gray	8: mekanism:pigment_extracting/candle/gray, mekanism:pigment_extracting/carpet/gray (+6)
+item	supplementaries:candle_holder_green	Green Candle Holder		recipe crafting_shaped×1, crafting_shapeless×1 [supplementaries:candle_holders/candle_holder_green (+1)]; mined supplementaries:candle_holder_green	8: mekanism:pigment_extracting/candle/green, mekanism:pigment_extracting/carpet/green (+6)
+item	supplementaries:candle_holder_light_blue	Light Blue Candle Holder		recipe crafting_shaped×1, crafting_shapeless×1 [supplementaries:candle_holders/candle_holder_light_blue (+1)]; mined supplementaries:candle_holder_light_blue	8: mekanism:pigment_extracting/candle/light_blue, mekanism:pigment_extracting/carpet/light_blue (+6)
+item	supplementaries:candle_holder_light_gray	Light Gray Candle Holder		recipe crafting_shaped×1, crafting_shapeless×1 [supplementaries:candle_holders/candle_holder_light_gray (+1)]; mined supplementaries:candle_holder_light_gray	8: mekanism:pigment_extracting/candle/light_gray, mekanism:pigment_extracting/carpet/light_gray (+6)
+item	supplementaries:candle_holder_lime	Lime Candle Holder		recipe crafting_shaped×1, crafting_shapeless×1 [supplementaries:candle_holders/candle_holder_lime (+1)]; mined supplementaries:candle_holder_lime	8: mekanism:pigment_extracting/candle/lime, mekanism:pigment_extracting/carpet/lime (+6)
+item	supplementaries:candle_holder_magenta	Magenta Candle Holder		recipe crafting_shaped×1, crafting_shapeless×1 [supplementaries:candle_holders/candle_holder_magenta (+1)]; mined supplementaries:candle_holder_magenta	8: mekanism:pigment_extracting/candle/magenta, mekanism:pigment_extracting/carpet/magenta (+6)
+item	supplementaries:candle_holder_orange	Orange Candle Holder		recipe crafting_shaped×1, crafting_shapeless×1 [supplementaries:candle_holders/candle_holder_orange (+1)]; mined supplementaries:candle_holder_orange	8: mekanism:pigment_extracting/candle/orange, mekanism:pigment_extracting/carpet/orange (+6)
+item	supplementaries:candle_holder_pink	Pink Candle Holder		recipe crafting_shaped×1, crafting_shapeless×1 [supplementaries:candle_holders/candle_holder_pink (+1)]; mined supplementaries:candle_holder_pink	9: excessive_utilities:generator_fuel/pink/dyed_pink, mekanism:pigment_extracting/candle/pink (+7)
+item	supplementaries:candle_holder_purple	Purple Candle Holder		recipe crafting_shaped×1, crafting_shapeless×1 [supplementaries:candle_holders/candle_holder_purple (+1)]; mined supplementaries:candle_holder_purple	8: mekanism:pigment_extracting/candle/purple, mekanism:pigment_extracting/carpet/purple (+6)
+item	supplementaries:candle_holder_red	Red Candle Holder		recipe crafting_shaped×1, crafting_shapeless×1 [supplementaries:candle_holders/candle_holder_red (+1)]; mined supplementaries:candle_holder_red	8: mekanism:pigment_extracting/candle/red, mekanism:pigment_extracting/carpet/red (+6)
+item	supplementaries:candle_holder_white	White Candle Holder		recipe crafting_shaped×1, crafting_shapeless×1 [supplementaries:candle_holders/candle_holder_white (+1)]; mined supplementaries:candle_holder_white	8: mekanism:pigment_extracting/candle/white, mekanism:pigment_extracting/carpet/white (+6)
+item	supplementaries:candle_holder_yellow	Yellow Candle Holder		recipe crafting_shaped×1, crafting_shapeless×1 [supplementaries:candle_holders/candle_holder_yellow (+1)]; mined supplementaries:candle_holder_yellow	8: mekanism:pigment_extracting/candle/yellow, mekanism:pigment_extracting/carpet/yellow (+6)
+item	supplementaries:candy	Candy	nutrition 1, saturation 0.4	recipe crafting_shapeless×1 [supplementaries:candy]; loot supplementaries:loot/galleon/chest	2: ars_unification:crush/oritech/pulverizer/biobasic, not_enough_glyphs:glyph_feed
+item	supplementaries:cannon	Cannon		recipe ars_unification:cut×2, crafting_shaped×2, farmersdelight:cutting×2 [ars_unification:cut/supplementaries/integration/cannon_boat_oak_salvaging_fd (+5)]; mined supplementaries:cannon	86: supplementaries:cannon_boat_acacia, supplementaries:cannon_boat_anchor_tree (+84)
+item	supplementaries:cannon_boat_acacia	item.supplementaries.cannon_boat_acacia		recipe crafting_shapeless×1 [supplementaries:cannon_boat_acacia]
+item	supplementaries:cannon_boat_birch	item.supplementaries.cannon_boat_birch		recipe crafting_shapeless×1 [supplementaries:cannon_boat_birch]
+item	supplementaries:cannon_boat_cherry	item.supplementaries.cannon_boat_cherry		recipe crafting_shapeless×1 [supplementaries:cannon_boat_cherry]
+item	supplementaries:cannon_boat_dark_oak	item.supplementaries.cannon_boat_dark_oak		recipe crafting_shapeless×1 [supplementaries:cannon_boat_dark_oak/minecraft/dark_oak]
+item	supplementaries:cannon_boat_jungle	item.supplementaries.cannon_boat_jungle		recipe crafting_shapeless×1 [supplementaries:cannon_boat_jungle]
+item	supplementaries:cannon_boat_mangrove	item.supplementaries.cannon_boat_mangrove
+item	supplementaries:cannon_boat_oak	item.supplementaries.cannon_boat_oak		recipe crafting_shapeless×1 [supplementaries:cannon_boat_oak]	2: ars_unification:cut/supplementaries/integration/cannon_boat_oak_salvaging_fd, supplementaries:integration/cannon_boat_oak_salvaging_fd
+item	supplementaries:cannon_boat_spruce	item.supplementaries.cannon_boat_spruce		recipe crafting_shapeless×1 [supplementaries:cannon_boat_spruce]
+item	supplementaries:cannon_raft_bamboo	Bamboo Raft with Cannon		recipe crafting_shapeless×1 [supplementaries:cannon_raft_bamboo]	2: ars_unification:cut/supplementaries/integration/cannon_raft_bamboo_salvaging_fd, supplementaries:integration/cannon_raft_bamboo_salvaging_fd
+item	supplementaries:cannonball	Cannonball		recipe crafting_shaped×1 [supplementaries:cannonball_2]; mined supplementaries:cannonball; loot supplementaries:loot/galleon/cannon, supplementaries:loot/galleon/chest
+item	supplementaries:cataclysm/way_sign_chorus	item.supplementaries.cataclysm.way_sign_chorus
+item	supplementaries:checker_block	Checker Block		recipe crafting_shaped×1 [supplementaries:checker]; mined supplementaries:checker_block	2: supplementaries:checker_slab, supplementaries:stonecutting/checker_slab
+item	supplementaries:checker_slab	Checker Slab		recipe crafting_shaped×1, stonecutting×1 [supplementaries:checker_slab (+1)]; mined supplementaries:checker_slab
+item	supplementaries:clock_block	Clock Block		recipe crafting_shaped×1 [supplementaries:clock_block]; mined supplementaries:clock_block
+item	supplementaries:cog_block	Cog Block		recipe crafting_shaped×1 [supplementaries:cog_block]; mined supplementaries:cog_block
+item	supplementaries:confetti_popper	Confetti Popper		recipe crafting_shaped×1 [supplementaries:confetti_popper]	2: supplementaries:confetti_popper_dye, supplementaries:pignata
+item	supplementaries:crank	Crank		recipe crafting_shaped×1 [supplementaries:crank]; mined supplementaries:crank
+item	supplementaries:createdieselgenerators/way_sign_chip_wood	item.supplementaries.createdieselgenerators.way_sign_chip_wood
+item	supplementaries:crystal_display	Crystal Display		recipe crafting_shaped×1 [supplementaries:crystal_display]; mined supplementaries:crystal_display
+item	supplementaries:daub	Daub		recipe crafting_shaped×1 [supplementaries:daub]; mined supplementaries:daub	3: supplementaries:daub_brace, supplementaries:daub_cross_brace (+1)
+item	supplementaries:daub_brace	Wattle and Daub Brace		recipe crafting_shaped×1 [supplementaries:daub_brace]; mined supplementaries:daub_brace
+item	supplementaries:daub_cross_brace	Wattle and Daub Cross Brace		recipe crafting_shaped×1 [supplementaries:daub_cross_brace]; mined supplementaries:daub_cross_brace
+item	supplementaries:daub_frame	Wattle and Daub Frame		recipe crafting_shaped×1 [supplementaries:daub_frame]; mined supplementaries:daub_frame
+item	supplementaries:deeperdarker/cannon_boat_bloom	item.supplementaries.deeperdarker.cannon_boat_bloom		recipe crafting_shapeless×1 [supplementaries:cannon_boat_bloom]
+item	supplementaries:deeperdarker/cannon_boat_echo	item.supplementaries.deeperdarker.cannon_boat_echo		recipe crafting_shapeless×1 [supplementaries:cannon_boat_echo]
+item	supplementaries:deeperdarker/way_sign_bloom	item.supplementaries.deeperdarker.way_sign_bloom		recipe crafting_shapeless×1 [supplementaries:way_sign_bloom]
+item	supplementaries:deeperdarker/way_sign_echo	item.supplementaries.deeperdarker.way_sign_echo		recipe crafting_shapeless×1 [supplementaries:way_sign_echo]
+item	supplementaries:deepslate_lamp	Deepslate Lamp		recipe crafting_shaped×1 [supplementaries:deepslate_lamp]; mined supplementaries:deepslate_lamp
+item	supplementaries:dispenser_minecart	Minecart with Dispenser		recipe crafting_shapeless×1 [supplementaries:dispenser_minecart]	2: ars_unification:cut/supplementaries/integration/dispenser_minecart_salvaging_fd, supplementaries:integration/dispenser_minecart_salvaging_fd
+item	supplementaries:doormat	Doormat		recipe crafting_shaped×1 [supplementaries:doormat_2]; mined supplementaries:doormat
+item	supplementaries:dragon_banner_pattern	Banner Pattern		recipe crafting_shapeless×1 [supplementaries:dragon_banner_pattern]
+item	supplementaries:end_stone_lamp	End Stone Lamp		recipe crafting_shaped×1 [supplementaries:end_stone_lamp]; mined supplementaries:end_stone_lamp
+item	supplementaries:enderman_head	Enderman Head		mined supplementaries:enderman_head, supplementaries:enderman_wall_head
+item	supplementaries:eternal_starlight/cannon_boat_banyin	item.supplementaries.eternal_starlight.cannon_boat_banyin		recipe crafting_shapeless×1 [supplementaries:cannon_boat_banyin]
+item	supplementaries:eternal_starlight/cannon_boat_cradlewood	item.supplementaries.eternal_starlight.cannon_boat_cradlewood		recipe crafting_shapeless×1 [supplementaries:cannon_boat_cradlewood]
+item	supplementaries:eternal_starlight/cannon_boat_jinglestem	item.supplementaries.eternal_starlight.cannon_boat_jinglestem		recipe crafting_shapeless×1 [supplementaries:cannon_boat_jinglestem]
+item	supplementaries:eternal_starlight/cannon_boat_lunar	item.supplementaries.eternal_starlight.cannon_boat_lunar		recipe crafting_shapeless×1 [supplementaries:cannon_boat_lunar]
+item	supplementaries:eternal_starlight/cannon_boat_northland	item.supplementaries.eternal_starlight.cannon_boat_northland		recipe crafting_shapeless×1 [supplementaries:cannon_boat_northland]
+item	supplementaries:eternal_starlight/cannon_boat_scarlet	item.supplementaries.eternal_starlight.cannon_boat_scarlet		recipe crafting_shapeless×1 [supplementaries:cannon_boat_scarlet]
+item	supplementaries:eternal_starlight/cannon_boat_torreya	item.supplementaries.eternal_starlight.cannon_boat_torreya		recipe crafting_shapeless×1 [supplementaries:cannon_boat_torreya]
+item	supplementaries:eternal_starlight/way_sign_banyin	item.supplementaries.eternal_starlight.way_sign_banyin		recipe crafting_shapeless×1 [supplementaries:way_sign_banyin]
+item	supplementaries:eternal_starlight/way_sign_cradlewood	item.supplementaries.eternal_starlight.way_sign_cradlewood		recipe crafting_shapeless×1 [supplementaries:way_sign_cradlewood]
+item	supplementaries:eternal_starlight/way_sign_jinglestem	item.supplementaries.eternal_starlight.way_sign_jinglestem		recipe crafting_shapeless×1 [supplementaries:way_sign_jinglestem]
+item	supplementaries:eternal_starlight/way_sign_lunar	item.supplementaries.eternal_starlight.way_sign_lunar		recipe crafting_shapeless×1 [supplementaries:way_sign_lunar]
+item	supplementaries:eternal_starlight/way_sign_northland	item.supplementaries.eternal_starlight.way_sign_northland		recipe crafting_shapeless×1 [supplementaries:way_sign_northland]
+item	supplementaries:eternal_starlight/way_sign_scarlet	item.supplementaries.eternal_starlight.way_sign_scarlet		recipe crafting_shapeless×1 [supplementaries:way_sign_scarlet]
+item	supplementaries:eternal_starlight/way_sign_torreya	item.supplementaries.eternal_starlight.way_sign_torreya		recipe crafting_shapeless×1 [supplementaries:way_sign_torreya]
+item	supplementaries:faucet	Faucet		recipe crafting_shaped×1 [supplementaries:faucet]; mined supplementaries:faucet
+item	supplementaries:feather_block	Feather Block		recipe crafting_shaped×1 [supplementaries:feather_block]; mined supplementaries:feather_block	2: supplementaries:bed_from_feather_block, supplementaries:feather_block_uncrafting
+item	supplementaries:fine_wood	Fine Wood		recipe crafting_shaped×1 [supplementaries:fine_wood]; mined supplementaries:fine_wood	2: supplementaries:fine_wood_slab, supplementaries:fine_wood_stairs
+item	supplementaries:fine_wood_slab	Fine Wood Slab		recipe crafting_shaped×1 [supplementaries:fine_wood_slab]; mined supplementaries:fine_wood_slab
+item	supplementaries:fine_wood_stairs	Fine Wood Stairs		recipe crafting_shaped×1 [supplementaries:fine_wood_stairs]; mined supplementaries:fine_wood_stairs
+item	supplementaries:fire_pit	Fire Pit		recipe crafting_shaped×1 [supplementaries:fire_pit]; mined supplementaries:fire_pit
+item	supplementaries:flag_black	Black Flag		recipe crafting_shaped×1 [supplementaries:flags/flag_black]; mined supplementaries:flag_black	8: mekanism:pigment_extracting/candle/black, mekanism:pigment_extracting/carpet/black (+6)
+item	supplementaries:flag_blue	Blue Flag		recipe crafting_shaped×1 [supplementaries:flags/flag_blue]; mined supplementaries:flag_blue	8: mekanism:pigment_extracting/candle/blue, mekanism:pigment_extracting/carpet/blue (+6)
+item	supplementaries:flag_brown	Brown Flag		recipe crafting_shaped×1 [supplementaries:flags/flag_brown]; mined supplementaries:flag_brown	8: mekanism:pigment_extracting/candle/brown, mekanism:pigment_extracting/carpet/brown (+6)
+item	supplementaries:flag_cyan	Cyan Flag		recipe crafting_shaped×1 [supplementaries:flags/flag_cyan]; mined supplementaries:flag_cyan	8: mekanism:pigment_extracting/candle/cyan, mekanism:pigment_extracting/carpet/cyan (+6)
+item	supplementaries:flag_gray	Gray Flag		recipe crafting_shaped×1 [supplementaries:flags/flag_gray]; mined supplementaries:flag_gray	8: mekanism:pigment_extracting/candle/gray, mekanism:pigment_extracting/carpet/gray (+6)
+item	supplementaries:flag_green	Green Flag		recipe crafting_shaped×1 [supplementaries:flags/flag_green]; mined supplementaries:flag_green	8: mekanism:pigment_extracting/candle/green, mekanism:pigment_extracting/carpet/green (+6)
+item	supplementaries:flag_light_blue	Light Blue Flag		recipe crafting_shaped×1 [supplementaries:flags/flag_light_blue]; mined supplementaries:flag_light_blue	8: mekanism:pigment_extracting/candle/light_blue, mekanism:pigment_extracting/carpet/light_blue (+6)
+item	supplementaries:flag_light_gray	Light Gray Flag		recipe crafting_shaped×1 [supplementaries:flags/flag_light_gray]; mined supplementaries:flag_light_gray	8: mekanism:pigment_extracting/candle/light_gray, mekanism:pigment_extracting/carpet/light_gray (+6)
+item	supplementaries:flag_lime	Lime Flag		recipe crafting_shaped×1 [supplementaries:flags/flag_lime]; mined supplementaries:flag_lime	8: mekanism:pigment_extracting/candle/lime, mekanism:pigment_extracting/carpet/lime (+6)
+item	supplementaries:flag_magenta	Magenta Flag		recipe crafting_shaped×1 [supplementaries:flags/flag_magenta]; mined supplementaries:flag_magenta	8: mekanism:pigment_extracting/candle/magenta, mekanism:pigment_extracting/carpet/magenta (+6)
+item	supplementaries:flag_orange	Orange Flag		recipe crafting_shaped×1 [supplementaries:flags/flag_orange]; mined supplementaries:flag_orange	8: mekanism:pigment_extracting/candle/orange, mekanism:pigment_extracting/carpet/orange (+6)
+item	supplementaries:flag_pink	Pink Flag		recipe crafting_shaped×1 [supplementaries:flags/flag_pink]; mined supplementaries:flag_pink	9: excessive_utilities:generator_fuel/pink/dyed_pink, mekanism:pigment_extracting/candle/pink (+7)
+item	supplementaries:flag_purple	Purple Flag		recipe crafting_shaped×1 [supplementaries:flags/flag_purple]; mined supplementaries:flag_purple	8: mekanism:pigment_extracting/candle/purple, mekanism:pigment_extracting/carpet/purple (+6)
+item	supplementaries:flag_red	Red Flag		recipe crafting_shaped×1 [supplementaries:flags/flag_red]; mined supplementaries:flag_red	8: mekanism:pigment_extracting/candle/red, mekanism:pigment_extracting/carpet/red (+6)
+item	supplementaries:flag_white	White Flag		recipe crafting_shaped×1 [supplementaries:flags/flag_white]; mined supplementaries:flag_white	8: mekanism:pigment_extracting/candle/white, mekanism:pigment_extracting/carpet/white (+6)
+item	supplementaries:flag_yellow	Yellow Flag		recipe crafting_shaped×1 [supplementaries:flags/flag_yellow]; mined supplementaries:flag_yellow	8: mekanism:pigment_extracting/candle/yellow, mekanism:pigment_extracting/carpet/yellow (+6)
+item	supplementaries:flax	Flax		recipe botanypots:crop×1, crafting_shaped×1 [botanypots:supplementaries/crop/flax_seeds (+1)]; mined supplementaries:flax	16: ars_unification:crush/oritech/pulverizer/biobasic, botanypots:supplementaries/crop/flax_seeds (+14)
+item	supplementaries:flax_block	Flax Bale		recipe crafting_shaped×1 [supplementaries:flax_block]; mined supplementaries:flax_block	2: supplementaries:flax_block_uncrafting, supplementaries:fodder
+item	supplementaries:flax_seeds	Flax Seeds		recipe create:milling×1 [create:milling/compat/supplementaries/flax]; mined supplementaries:flax, supplementaries:potted_flax (+1); loot supplementaries:inject/dungeon_flax, supplementaries:inject/mineshaft_flax, supplementaries:inject/pillager_flax (+4)	19: alchemistry:dissolver/seeds, ars_nouveau:drygmy_charm (+17)
+item	supplementaries:flint_block	Block of Flint		recipe crafting_shaped×1 [supplementaries:flint_block]; mined supplementaries:flint_block	1: supplementaries:flint_block_uncrafting
+item	supplementaries:flower_box	Flower Box		recipe crafting_shaped×1 [supplementaries:flower_box]; mined supplementaries:flower_box
+item	supplementaries:flute	Flute	durability 64	recipe crafting_shaped×1 [supplementaries:flute]
+item	supplementaries:fodder	Fodder		recipe crafting_shapeless×1 [supplementaries:fodder]; mined supplementaries:fodder
+item	supplementaries:forbidden_arcanus/cannon_boat_aurum	item.supplementaries.forbidden_arcanus.cannon_boat_aurum		recipe crafting_shapeless×1 [supplementaries:cannon_boat_aurum]
+item	supplementaries:forbidden_arcanus/cannon_boat_edelwood	item.supplementaries.forbidden_arcanus.cannon_boat_edelwood		recipe crafting_shapeless×1 [supplementaries:cannon_boat_edelwood]
+item	supplementaries:forbidden_arcanus/way_sign_aurum	item.supplementaries.forbidden_arcanus.way_sign_aurum
+item	supplementaries:forbidden_arcanus/way_sign_edelwood	item.supplementaries.forbidden_arcanus.way_sign_edelwood
+item	supplementaries:forbidden_arcanus/way_sign_fungyss	item.supplementaries.forbidden_arcanus.way_sign_fungyss
+item	supplementaries:globe	Globe		recipe crafting_shapeless×1 [supplementaries:soap/globe_sepia]; mined supplementaries:globe; loot supplementaries:inject/shipwreck_treasure_globe, supplementaries:loot/galleon/chest	1: supplementaries:globe_sepia
+item	supplementaries:globe_sepia	Sepia Globe		recipe crafting_shapeless×1 [supplementaries:globe_sepia]; mined supplementaries:globe_sepia	1: supplementaries:soap/globe_sepia
+item	supplementaries:goblet	Goblet		recipe crafting_shaped×1 [supplementaries:goblet]; mined supplementaries:goblet
+item	supplementaries:gold_bars	Gold Bars		recipe crafting_shaped×1 [supplementaries:gold_bars]; mined supplementaries:gold_bars
+item	supplementaries:gold_door	Gold Door		recipe crafting_shaped×1 [supplementaries:gold_door]; mined supplementaries:gold_door	1: supplementaries:netherite_door
+item	supplementaries:gold_gate	Gold Gate		recipe crafting_shaped×1 [supplementaries:gold_gate]; mined supplementaries:gold_gate
+item	supplementaries:gold_trapdoor	Gold Trapdoor		recipe crafting_shaped×1 [supplementaries:gold_trapdoor]; mined supplementaries:gold_trapdoor	1: supplementaries:netherite_trapdoor
+item	supplementaries:gravel_bricks	Gravel Bricks		recipe crafting_shaped×1 [supplementaries:gravel_bricks]; mined supplementaries:gravel_bricks	1: supplementaries:sus_bricks
+item	supplementaries:grouper	Grouper		recipe crafting_shaped×1 [supplementaries:grouper]; mined supplementaries:grouper
+item	supplementaries:hat_stand	Hat Stand		recipe crafting_shaped×1 [supplementaries:hat_stand]
+item	supplementaries:hazennstuff/way_sign_frostbite_birch	item.supplementaries.hazennstuff.way_sign_frostbite_birch
+item	supplementaries:hazennstuff/way_sign_wisewood	item.supplementaries.hazennstuff.way_sign_wisewood
+item	supplementaries:hourglass	Hourglass		recipe crafting_shaped×1 [supplementaries:hourglass]; mined supplementaries:hourglass; loot supplementaries:loot/galleon/safe_tools
+item	supplementaries:iceandfire/way_sign_dreadwood	item.supplementaries.iceandfire.way_sign_dreadwood
+item	supplementaries:infernalexp/way_sign_luminous	item.supplementaries.infernalexp.way_sign_luminous		recipe crafting_shapeless×1 [supplementaries:way_sign_luminous]
+item	supplementaries:iron_gate	Iron Gate		recipe crafting_shaped×1 [supplementaries:iron_gate]; mined supplementaries:iron_gate
+item	supplementaries:item_shelf	Item Shelf		recipe crafting_shaped×1 [supplementaries:item_shelf]; mined supplementaries:item_shelf
+item	supplementaries:jar	Jar		recipe crafting_shaped×1 [supplementaries:jar]	1: supplementaries:boat_jar
+item	supplementaries:jar_boat	Boat in a Jar		recipe crafting_shapeless×1 [supplementaries:boat_jar]; mined supplementaries:jar_boat
+item	supplementaries:key	Key		recipe crafting_shaped×1 [supplementaries:key]; loot supplementaries:loot/galleon/key
+item	supplementaries:kryzenth/cannon_boat_pale	item.supplementaries.kryzenth.cannon_boat_pale		recipe crafting_shapeless×1 [supplementaries:cannon_boat_pale]
+item	supplementaries:kryzenth/way_sign_maple	item.supplementaries.kryzenth.way_sign_maple
+item	supplementaries:kryzenth/way_sign_pale	item.supplementaries.kryzenth.way_sign_pale
+item	supplementaries:kryzenth/way_sign_voidwood	item.supplementaries.kryzenth.way_sign_voidwood
+item	supplementaries:kryzenth/way_sign_voltbark	item.supplementaries.kryzenth.way_sign_voltbark
+item	supplementaries:lapis_bricks	Lapis Bricks		recipe crafting_shaped×1 [supplementaries:lapis_bricks]; mined supplementaries:lapis_bricks	8: ars_unification:cut/supplementaries/integration/lapis_bricks_salvaging_fd, supplementaries:integration/lapis_bricks_salvaging_fd (+6)
+item	supplementaries:lapis_bricks_slab	Lapis Brick Slab		recipe crafting_shaped×1, stonecutting×1 [supplementaries:lapis_brick_slab (+1)]; mined supplementaries:lapis_bricks_slab
+item	supplementaries:lapis_bricks_stairs	Lapis Brick Stairs		recipe crafting_shaped×1, stonecutting×1 [supplementaries:lapis_brick_stairs (+1)]; mined supplementaries:lapis_bricks_stairs
+item	supplementaries:lapis_bricks_wall	Lapis Brick Wall		recipe crafting_shaped×1, stonecutting×1 [supplementaries:lapis_brick_wall (+1)]; mined supplementaries:lapis_bricks_wall
+item	supplementaries:lock_block	Lock Block		recipe crafting_shaped×1 [supplementaries:lock_block]; mined supplementaries:lock_block
+item	supplementaries:lumisene_bottle	Lumisene Bottle	nutrition 0, saturation 0	recipe crafting_shapeless×1, create:filling×1 [supplementaries:lumisene_bottle (+1)]; loot supplementaries:loot/galleon/safe	1: supplementaries:fire_pit
+item	supplementaries:lumisene_bucket	Lumisene Bucket		recipe crafting_shapeless×1 [supplementaries:lumisene_bucket]	1: industrialforegoingextra:shaped/big_dissolution_chamber
+item	supplementaries:lunch_basket	Lunch Basket		recipe crafting_shaped×1 [supplementaries:lunch_basket]
+item	supplementaries:music_disc_heave_ho	Music Disc		loot dungeons_arise:chests/mines_treasure_small, dungeons_arise:chests/mining_system/mining_system_barrels, dungeons_arise:chests/mushroom_mines/mushroom_mines_ores (+3)	6: ars_technica:blank_disc, eternal_starlight:ether_conversion/music_disc (+4)
+item	supplementaries:mynethersdelight/way_sign_powdery	item.supplementaries.mynethersdelight.way_sign_powdery		recipe crafting_shapeless×1 [supplementaries:way_sign_powdery]
+item	supplementaries:netherexp/way_sign_claret	item.supplementaries.netherexp.way_sign_claret		recipe crafting_shapeless×1 [supplementaries:way_sign_claret]
+item	supplementaries:netherite_door	Netherite Door		recipe crafting_shapeless×1 [supplementaries:netherite_door]; mined supplementaries:netherite_door
+item	supplementaries:netherite_trapdoor	Netherite Trapdoor		recipe crafting_shapeless×1 [supplementaries:netherite_trapdoor]; mined supplementaries:netherite_trapdoor
+item	supplementaries:notice_board	Notice Board		recipe crafting_shaped×1 [supplementaries:notice_board]; mined supplementaries:notice_board
+item	supplementaries:pancake	Pancake		recipe crafting_shapeless×1 [supplementaries:integration/pancake_fd]	2: ars_unification:crush/oritech/pulverizer/biobasic, not_enough_glyphs:glyph_feed
+item	supplementaries:patakos_material/way_sign_agarwood	item.supplementaries.patakos_material.way_sign_agarwood		recipe crafting_shapeless×1 [supplementaries:way_sign_agarwood]
+item	supplementaries:patakos_material/way_sign_amaranth	item.supplementaries.patakos_material.way_sign_amaranth		recipe crafting_shapeless×1 [supplementaries:way_sign_amaranth]
+item	supplementaries:patakos_material/way_sign_blackwood	item.supplementaries.patakos_material.way_sign_blackwood
+item	supplementaries:patakos_material/way_sign_bubinga	item.supplementaries.patakos_material.way_sign_bubinga		recipe crafting_shapeless×1 [supplementaries:way_sign_bubinga]
+item	supplementaries:patakos_material/way_sign_lignum_vitae	item.supplementaries.patakos_material.way_sign_lignum_vitae		recipe crafting_shapeless×1 [supplementaries:way_sign_lignum_vitae]
+item	supplementaries:pedestal	Pedestal		recipe crafting_shaped×1 [supplementaries:pedestal]; mined supplementaries:pedestal
+item	supplementaries:pignata	Pigñata		recipe crafting_shaped×1 [supplementaries:pignata]
+item	supplementaries:planter	Planter		recipe crafting_shaped×1 [supplementaries:integration/planter_rich_fd]; mined supplementaries:planter	1: botanypots:supplementaries/soil/planter
+item	supplementaries:plunderer_spawn_egg	Plunderer Spawn Egg
+item	supplementaries:present	Present		recipe crafting_shaped×2 [supplementaries:present (+1)]
+item	supplementaries:present_black	Black Present			8: mekanism:pigment_extracting/candle/black, mekanism:pigment_extracting/carpet/black (+6)
+item	supplementaries:present_blue	Blue Present			8: mekanism:pigment_extracting/candle/blue, mekanism:pigment_extracting/carpet/blue (+6)
+item	supplementaries:present_brown	Brown Present			8: mekanism:pigment_extracting/candle/brown, mekanism:pigment_extracting/carpet/brown (+6)
+item	supplementaries:present_cyan	Cyan Present			8: mekanism:pigment_extracting/candle/cyan, mekanism:pigment_extracting/carpet/cyan (+6)
+item	supplementaries:present_gray	Gray Present			8: mekanism:pigment_extracting/candle/gray, mekanism:pigment_extracting/carpet/gray (+6)
+item	supplementaries:present_green	Green Present			8: mekanism:pigment_extracting/candle/green, mekanism:pigment_extracting/carpet/green (+6)
+item	supplementaries:present_light_blue	Light Blue Present			8: mekanism:pigment_extracting/candle/light_blue, mekanism:pigment_extracting/carpet/light_blue (+6)
+item	supplementaries:present_light_gray	Light Gray Present			8: mekanism:pigment_extracting/candle/light_gray, mekanism:pigment_extracting/carpet/light_gray (+6)
+item	supplementaries:present_lime	Lime Present			8: mekanism:pigment_extracting/candle/lime, mekanism:pigment_extracting/carpet/lime (+6)
+item	supplementaries:present_magenta	Magenta Present			8: mekanism:pigment_extracting/candle/magenta, mekanism:pigment_extracting/carpet/magenta (+6)
+item	supplementaries:present_orange	Orange Present			8: mekanism:pigment_extracting/candle/orange, mekanism:pigment_extracting/carpet/orange (+6)
+item	supplementaries:present_pink	Pink Present			9: excessive_utilities:generator_fuel/pink/dyed_pink, mekanism:pigment_extracting/candle/pink (+7)
+item	supplementaries:present_purple	Purple Present			8: mekanism:pigment_extracting/candle/purple, mekanism:pigment_extracting/carpet/purple (+6)
+item	supplementaries:present_red	Red Present			8: mekanism:pigment_extracting/candle/red, mekanism:pigment_extracting/carpet/red (+6)
+item	supplementaries:present_white	White Present			8: mekanism:pigment_extracting/candle/white, mekanism:pigment_extracting/carpet/white (+6)
+item	supplementaries:present_yellow	Yellow Present			8: mekanism:pigment_extracting/candle/yellow, mekanism:pigment_extracting/carpet/yellow (+6)
+item	supplementaries:pulley_block	Pulley Block		recipe crafting_shaped×1 [supplementaries:pulley]; mined supplementaries:pulley_block
+item	supplementaries:quiver	Quiver		loot supplementaries:inject/dungeon_quiver, supplementaries:inject/mansion_quiver, supplementaries:inject/pillager_quiver	2: ars_unification:cut/supplementaries/integration/quiver_salvaging_fd, supplementaries:integration/quiver_salvaging_fd
+item	supplementaries:raked_gravel	Raked Gravel		mined supplementaries:raked_gravel
+item	supplementaries:redstone_illuminator	Redstone Illuminator		recipe crafting_shaped×1 [supplementaries:redstone_illuminator]; mined supplementaries:redstone_illuminator
+item	supplementaries:redstone_lantern	Redstone Lantern		recipe crafting_shaped×1 [supplementaries:redstone_lantern]; mined supplementaries:redstone_lantern
+item	supplementaries:regions_unexplored/cannon_boat_baobab	item.supplementaries.regions_unexplored.cannon_boat_baobab		recipe crafting_shapeless×1 [supplementaries:cannon_boat_baobab]
+item	supplementaries:regions_unexplored/cannon_boat_blackwood	item.supplementaries.regions_unexplored.cannon_boat_blackwood		recipe crafting_shapeless×1 [supplementaries:cannon_boat_blackwood]
+item	supplementaries:regions_unexplored/cannon_boat_cypress	item.supplementaries.regions_unexplored.cannon_boat_cypress		recipe crafting_shapeless×1 [supplementaries:cannon_boat_cypress]
+item	supplementaries:regions_unexplored/cannon_boat_dead	item.supplementaries.regions_unexplored.cannon_boat_dead		recipe crafting_shapeless×1 [supplementaries:cannon_boat_dead]
+item	supplementaries:regions_unexplored/cannon_boat_eucalyptus	item.supplementaries.regions_unexplored.cannon_boat_eucalyptus		recipe crafting_shapeless×1 [supplementaries:cannon_boat_eucalyptus]
+item	supplementaries:regions_unexplored/cannon_boat_joshua	item.supplementaries.regions_unexplored.cannon_boat_joshua		recipe crafting_shapeless×1 [supplementaries:cannon_boat_joshua]
+item	supplementaries:regions_unexplored/cannon_boat_kapok	item.supplementaries.regions_unexplored.cannon_boat_kapok		recipe crafting_shapeless×1 [supplementaries:cannon_boat_kapok]
+item	supplementaries:regions_unexplored/cannon_boat_larch	item.supplementaries.regions_unexplored.cannon_boat_larch		recipe crafting_shapeless×1 [supplementaries:cannon_boat_larch]
+item	supplementaries:regions_unexplored/cannon_boat_magnolia	item.supplementaries.regions_unexplored.cannon_boat_magnolia		recipe crafting_shapeless×1 [supplementaries:cannon_boat_magnolia]
+item	supplementaries:regions_unexplored/cannon_boat_maple	item.supplementaries.regions_unexplored.cannon_boat_maple		recipe crafting_shapeless×1 [supplementaries:cannon_boat_maple]
+item	supplementaries:regions_unexplored/cannon_boat_palm	item.supplementaries.regions_unexplored.cannon_boat_palm		recipe crafting_shapeless×1 [supplementaries:cannon_boat_palm]
+item	supplementaries:regions_unexplored/cannon_boat_pine	item.supplementaries.regions_unexplored.cannon_boat_pine		recipe crafting_shapeless×1 [supplementaries:cannon_boat_pine]
+item	supplementaries:regions_unexplored/cannon_boat_redwood	item.supplementaries.regions_unexplored.cannon_boat_redwood		recipe crafting_shapeless×1 [supplementaries:cannon_boat_redwood]
+item	supplementaries:regions_unexplored/cannon_boat_socotra	item.supplementaries.regions_unexplored.cannon_boat_socotra		recipe crafting_shapeless×1 [supplementaries:cannon_boat_socotra]
+item	supplementaries:regions_unexplored/cannon_boat_willow	item.supplementaries.regions_unexplored.cannon_boat_willow		recipe crafting_shapeless×1 [supplementaries:cannon_boat_willow]
+item	supplementaries:regions_unexplored/cannon_boat_wisteria	item.supplementaries.regions_unexplored.cannon_boat_wisteria		recipe crafting_shapeless×1 [supplementaries:cannon_boat_wisteria]
+item	supplementaries:regions_unexplored/way_sign_alpha	item.supplementaries.regions_unexplored.way_sign_alpha
+item	supplementaries:regions_unexplored/way_sign_baobab	item.supplementaries.regions_unexplored.way_sign_baobab		recipe crafting_shapeless×1 [supplementaries:way_sign_baobab]
+item	supplementaries:regions_unexplored/way_sign_blackwood	item.supplementaries.regions_unexplored.way_sign_blackwood		recipe crafting_shapeless×1 [supplementaries:way_sign_blackwood]
+item	supplementaries:regions_unexplored/way_sign_blue_bioshroom	item.supplementaries.regions_unexplored.way_sign_blue_bioshroom		recipe crafting_shapeless×1 [supplementaries:way_sign_blue_bioshroom]
+item	supplementaries:regions_unexplored/way_sign_brimwood	item.supplementaries.regions_unexplored.way_sign_brimwood		recipe crafting_shapeless×1 [supplementaries:way_sign_brimwood]
+item	supplementaries:regions_unexplored/way_sign_cobalt	item.supplementaries.regions_unexplored.way_sign_cobalt		recipe crafting_shapeless×1 [supplementaries:way_sign_cobalt]
+item	supplementaries:regions_unexplored/way_sign_cypress	item.supplementaries.regions_unexplored.way_sign_cypress		recipe crafting_shapeless×1 [supplementaries:way_sign_cypress]
+item	supplementaries:regions_unexplored/way_sign_dead	item.supplementaries.regions_unexplored.way_sign_dead		recipe crafting_shapeless×1 [supplementaries:way_sign_dead]
+item	supplementaries:regions_unexplored/way_sign_eucalyptus	item.supplementaries.regions_unexplored.way_sign_eucalyptus		recipe crafting_shapeless×1 [supplementaries:way_sign_eucalyptus]
+item	supplementaries:regions_unexplored/way_sign_green_bioshroom	item.supplementaries.regions_unexplored.way_sign_green_bioshroom		recipe crafting_shapeless×1 [supplementaries:way_sign_green_bioshroom]
+item	supplementaries:regions_unexplored/way_sign_joshua	item.supplementaries.regions_unexplored.way_sign_joshua		recipe crafting_shapeless×1 [supplementaries:way_sign_joshua]
+item	supplementaries:regions_unexplored/way_sign_kapok	item.supplementaries.regions_unexplored.way_sign_kapok		recipe crafting_shapeless×1 [supplementaries:way_sign_kapok]
+item	supplementaries:regions_unexplored/way_sign_larch	item.supplementaries.regions_unexplored.way_sign_larch		recipe crafting_shapeless×1 [supplementaries:way_sign_larch]
+item	supplementaries:regions_unexplored/way_sign_magnolia	item.supplementaries.regions_unexplored.way_sign_magnolia		recipe crafting_shapeless×1 [supplementaries:way_sign_magnolia]
+item	supplementaries:regions_unexplored/way_sign_maple	item.supplementaries.regions_unexplored.way_sign_maple		recipe crafting_shapeless×1 [supplementaries:way_sign_maple]
+item	supplementaries:regions_unexplored/way_sign_palm	item.supplementaries.regions_unexplored.way_sign_palm		recipe crafting_shapeless×1 [supplementaries:way_sign_palm]
+item	supplementaries:regions_unexplored/way_sign_pine	item.supplementaries.regions_unexplored.way_sign_pine		recipe crafting_shapeless×1 [supplementaries:way_sign_pine]
+item	supplementaries:regions_unexplored/way_sign_pink_bioshroom	item.supplementaries.regions_unexplored.way_sign_pink_bioshroom		recipe crafting_shapeless×1 [supplementaries:way_sign_pink_bioshroom]
+item	supplementaries:regions_unexplored/way_sign_redwood	item.supplementaries.regions_unexplored.way_sign_redwood		recipe crafting_shapeless×1 [supplementaries:way_sign_redwood]
+item	supplementaries:regions_unexplored/way_sign_socotra	item.supplementaries.regions_unexplored.way_sign_socotra		recipe crafting_shapeless×1 [supplementaries:way_sign_socotra]
+item	supplementaries:regions_unexplored/way_sign_willow	item.supplementaries.regions_unexplored.way_sign_willow		recipe crafting_shapeless×1 [supplementaries:way_sign_willow]
+item	supplementaries:regions_unexplored/way_sign_wisteria	item.supplementaries.regions_unexplored.way_sign_wisteria		recipe crafting_shapeless×1 [supplementaries:way_sign_wisteria]
+item	supplementaries:regions_unexplored/way_sign_yellow_bioshroom	item.supplementaries.regions_unexplored.way_sign_yellow_bioshroom		recipe crafting_shapeless×1 [supplementaries:way_sign_yellow_bioshroom]
+item	supplementaries:reinhardtshbm/way_sign_frozen	item.supplementaries.reinhardtshbm.way_sign_frozen
+item	supplementaries:reinhardtshbm/way_sign_pink	item.supplementaries.reinhardtshbm.way_sign_pink
+item	supplementaries:reinhardtshbm/way_sign_pvc	item.supplementaries.reinhardtshbm.way_sign_pvc
+item	supplementaries:reinhardtshbm/way_sign_vinyl	item.supplementaries.reinhardtshbm.way_sign_vinyl
+item	supplementaries:reinhardtshbm/way_sign_waste	item.supplementaries.reinhardtshbm.way_sign_waste
+item	supplementaries:relayer	Relayer		recipe crafting_shaped×1 [supplementaries:relayer]; mined supplementaries:relayer
+item	supplementaries:rope	Rope		recipe crafting_shaped×1 [supplementaries:rope]; mined supplementaries:rope, supplementaries:rope_knot; loot supplementaries:inject/mineshaft_rope, supplementaries:loot/galleon/chest	1: comforts:shapeless_rope_and_nail
+item	supplementaries:rope_arrow	Rope Arrow		recipe supplementaries:add_charges×2 [supplementaries:rope_arrow_add (+1)]; loot dungeons_arise:chests/abandoned_temple/abandoned_temple_map, dungeons_arise:chests/abandoned_temple/abandoned_temple_top, dungeons_arise:chests/mushroom_house/mushroom_house_treasure (+3)	1: supplementaries:rope_arrow_add
+item	supplementaries:sack	Sack		recipe crafting_shaped×2 [supplementaries:sack (+1)]; mined supplementaries:sack
+item	supplementaries:safe	Safe		mined supplementaries:safe
+item	supplementaries:sconce	Sconce		recipe crafting_shaped×1 [supplementaries:sconce]; mined supplementaries:sconce	2: supplementaries:integration/sconce_haunting, supplementaries:sconce_lever
+item	supplementaries:sconce_glow	Glowlight Sconce		recipe crafting_shaped×1 [supplementaries:sconce_glow]
+item	supplementaries:sconce_green	Cupric Sconce		mined supplementaries:sconce_green
+item	supplementaries:sconce_lever	Sconce Lever		recipe crafting_shaped×1 [supplementaries:sconce_lever]; mined supplementaries:sconce_lever
+item	supplementaries:sconce_soul	Soul Sconce		recipe crafting_shaped×1, create:haunting×1 [supplementaries:integration/sconce_haunting (+1)]; mined supplementaries:sconce_soul
+item	supplementaries:slice_map	Slice Map		recipe crafting_shapeless×1 [supplementaries:slice_map]
+item	supplementaries:slidy_block	Sliding Block		recipe crafting_shaped×1 [supplementaries:slidy_block]; mined supplementaries:slidy_block
+item	supplementaries:slingshot	Slingshot	durability 192	recipe crafting_shaped×1 [supplementaries:slingshot]	1: supplementaries:cannon_2
+item	supplementaries:soap	Soap	nutrition 0, saturation 0	recipe crafting_shaped×1, crafting_shapeless×1, spectrum:pedestal_shapeless×1 [spectrum:mod_integration/supplementaries/pedestal/soap (+2)]	12: supplementaries:antique_book_clean, supplementaries:antique_map_clean (+10)
+item	supplementaries:soap_block	Soap Block		recipe crafting_shaped×1 [supplementaries:soap_block]; mined supplementaries:soap_block	1: supplementaries:soap_block_uncrafting
+item	supplementaries:spawn/cannon_boat_date	item.supplementaries.spawn.cannon_boat_date		recipe crafting_shapeless×1 [supplementaries:cannon_boat_date]
+item	supplementaries:spawn/cannon_boat_rotten	item.supplementaries.spawn.cannon_boat_rotten		recipe crafting_shapeless×1 [supplementaries:cannon_boat_rotten]
+item	supplementaries:spawn/way_sign_date	item.supplementaries.spawn.way_sign_date		recipe crafting_shapeless×1 [supplementaries:way_sign_date]
+item	supplementaries:spawn/way_sign_rotten	item.supplementaries.spawn.way_sign_rotten		recipe crafting_shapeless×1 [supplementaries:way_sign_rotten]
+item	supplementaries:speaker_block	Speaker Block		recipe crafting_shaped×1 [supplementaries:speaker_block]; mined supplementaries:speaker_block
+item	supplementaries:spectrum/way_sign_black	item.supplementaries.spectrum.way_sign_black		recipe crafting_shapeless×1 [supplementaries:way_sign_black]
+item	supplementaries:spectrum/way_sign_blue	item.supplementaries.spectrum.way_sign_blue		recipe crafting_shapeless×1 [supplementaries:way_sign_blue]
+item	supplementaries:spectrum/way_sign_brown	item.supplementaries.spectrum.way_sign_brown		recipe crafting_shapeless×1 [supplementaries:way_sign_brown]
+item	supplementaries:spectrum/way_sign_chestnut_noxwood	item.supplementaries.spectrum.way_sign_chestnut_noxwood		recipe crafting_shapeless×1 [supplementaries:way_sign_chestnut_noxwood]
+item	supplementaries:spectrum/way_sign_cyan	item.supplementaries.spectrum.way_sign_cyan		recipe crafting_shapeless×1 [supplementaries:way_sign_cyan]
+item	supplementaries:spectrum/way_sign_ebony_noxwood	item.supplementaries.spectrum.way_sign_ebony_noxwood		recipe crafting_shapeless×1 [supplementaries:way_sign_ebony_noxwood]
+item	supplementaries:spectrum/way_sign_gray	item.supplementaries.spectrum.way_sign_gray		recipe crafting_shapeless×1 [supplementaries:way_sign_gray]
+item	supplementaries:spectrum/way_sign_green	item.supplementaries.spectrum.way_sign_green		recipe crafting_shapeless×1 [supplementaries:way_sign_green]
+item	supplementaries:spectrum/way_sign_ivory_noxwood	item.supplementaries.spectrum.way_sign_ivory_noxwood		recipe crafting_shapeless×1 [supplementaries:way_sign_ivory_noxwood]
+item	supplementaries:spectrum/way_sign_light_blue	item.supplementaries.spectrum.way_sign_light_blue		recipe crafting_shapeless×1 [supplementaries:way_sign_light_blue]
+item	supplementaries:spectrum/way_sign_light_gray	item.supplementaries.spectrum.way_sign_light_gray		recipe crafting_shapeless×1 [supplementaries:way_sign_light_gray]
+item	supplementaries:spectrum/way_sign_lime	item.supplementaries.spectrum.way_sign_lime		recipe crafting_shapeless×1 [supplementaries:way_sign_lime]
+item	supplementaries:spectrum/way_sign_magenta	item.supplementaries.spectrum.way_sign_magenta		recipe crafting_shapeless×1 [supplementaries:way_sign_magenta]
+item	supplementaries:spectrum/way_sign_orange	item.supplementaries.spectrum.way_sign_orange		recipe crafting_shapeless×1 [supplementaries:way_sign_orange]
+item	supplementaries:spectrum/way_sign_pink	item.supplementaries.spectrum.way_sign_pink		recipe crafting_shapeless×1 [supplementaries:way_sign_pink]
+item	supplementaries:spectrum/way_sign_purple	item.supplementaries.spectrum.way_sign_purple		recipe crafting_shapeless×1 [supplementaries:way_sign_purple]
+item	supplementaries:spectrum/way_sign_red	item.supplementaries.spectrum.way_sign_red		recipe crafting_shapeless×1 [supplementaries:way_sign_red]
+item	supplementaries:spectrum/way_sign_slate_noxwood	item.supplementaries.spectrum.way_sign_slate_noxwood		recipe crafting_shapeless×1 [supplementaries:way_sign_slate_noxwood]
+item	supplementaries:spectrum/way_sign_weeping_gala	item.supplementaries.spectrum.way_sign_weeping_gala		recipe crafting_shapeless×1 [supplementaries:way_sign_weeping_gala]
+item	supplementaries:spectrum/way_sign_white	item.supplementaries.spectrum.way_sign_white		recipe crafting_shapeless×1 [supplementaries:way_sign_white]
+item	supplementaries:spectrum/way_sign_yellow	item.supplementaries.spectrum.way_sign_yellow		recipe crafting_shapeless×1 [supplementaries:way_sign_yellow]
+item	supplementaries:spider_head	Spider Head		mined supplementaries:spider_head, supplementaries:spider_wall_head
+item	supplementaries:spring_launcher	Spring Launcher		recipe crafting_shaped×1 [supplementaries:spring_launcher]; mined supplementaries:spring_launcher
+item	supplementaries:statue	Statue		recipe crafting_shaped×1 [supplementaries:statue]; mined supplementaries:statue
+item	supplementaries:stone_lamp	Stone Lamp		recipe crafting_shaped×1 [supplementaries:stone_lamp]; mined supplementaries:stone_lamp
+item	supplementaries:stone_tile	Stone Tiles		recipe crafting_shaped×1, stonecutting×1 [supplementaries:stone_tile (+1)]; mined supplementaries:stone_tile	6: supplementaries:stone_tile_slab, supplementaries:stone_tile_stairs (+4)
+item	supplementaries:stone_tile_slab	Stone Tile Slab		recipe crafting_shaped×1, stonecutting×1 [supplementaries:stone_tile_slab (+1)]; mined supplementaries:stone_tile_slab
+item	supplementaries:stone_tile_stairs	Stone Tile Stairs		recipe crafting_shaped×1, stonecutting×1 [supplementaries:stone_tile_stairs (+1)]; mined supplementaries:stone_tile_stairs
+item	supplementaries:stone_tile_wall	Stone Tile Wall		recipe crafting_shaped×1, stonecutting×1 [supplementaries:stone_tile_wall (+1)]; mined supplementaries:stone_tile_wall
+item	supplementaries:subterrous/cannon_boat_rootwood	item.supplementaries.subterrous.cannon_boat_rootwood		recipe crafting_shapeless×1 [supplementaries:cannon_boat_rootwood]
+item	supplementaries:subterrous/cannon_boat_virid	item.supplementaries.subterrous.cannon_boat_virid		recipe crafting_shapeless×1 [supplementaries:cannon_boat_virid]
+item	supplementaries:subterrous/way_sign_rootwood	item.supplementaries.subterrous.way_sign_rootwood		recipe crafting_shapeless×1 [supplementaries:way_sign_rootwood]
+item	supplementaries:subterrous/way_sign_virid	item.supplementaries.subterrous.way_sign_virid		recipe crafting_shapeless×1 [supplementaries:way_sign_virid]
+item	supplementaries:sugar_cube	Sugar Cube		recipe crafting_shaped×1 [supplementaries:sugar_cube]; mined supplementaries:sugar_cube	1: supplementaries:sugar_cube_uncrafting
+item	supplementaries:suspicious_gravel_bricks	Suspicious Gravel Bricks		recipe supplementaries:sus_crafting×1 [supplementaries:sus_bricks]
+item	supplementaries:timber_brace	Timber Brace		recipe crafting_shaped×1 [supplementaries:timber_brace]; mined supplementaries:timber_brace
+item	supplementaries:timber_cross_brace	Timber Cross Brace		recipe crafting_shaped×1 [supplementaries:timber_cross_brace]; mined supplementaries:timber_cross_brace
+item	supplementaries:timber_frame	Timber Frame		recipe crafting_shaped×1 [supplementaries:timber_frame]; mined supplementaries:timber_frame
+item	supplementaries:trapped_present	Trapped Present		recipe crafting_shaped×2 [supplementaries:trapped_present_2 (+1)]
+item	supplementaries:trapped_present_black	Trapped Black Present			8: mekanism:pigment_extracting/candle/black, mekanism:pigment_extracting/carpet/black (+6)
+item	supplementaries:trapped_present_blue	Trapped Blue Present			8: mekanism:pigment_extracting/candle/blue, mekanism:pigment_extracting/carpet/blue (+6)
+item	supplementaries:trapped_present_brown	Trapped Brown Present			8: mekanism:pigment_extracting/candle/brown, mekanism:pigment_extracting/carpet/brown (+6)
+item	supplementaries:trapped_present_cyan	Trapped Cyan Present			8: mekanism:pigment_extracting/candle/cyan, mekanism:pigment_extracting/carpet/cyan (+6)
+item	supplementaries:trapped_present_gray	Trapped Gray Present			8: mekanism:pigment_extracting/candle/gray, mekanism:pigment_extracting/carpet/gray (+6)
+item	supplementaries:trapped_present_green	Trapped Green Present			8: mekanism:pigment_extracting/candle/green, mekanism:pigment_extracting/carpet/green (+6)
+item	supplementaries:trapped_present_light_blue	Trapped Light Blue Present			8: mekanism:pigment_extracting/candle/light_blue, mekanism:pigment_extracting/carpet/light_blue (+6)
+item	supplementaries:trapped_present_light_gray	Trapped Light Gray Present			8: mekanism:pigment_extracting/candle/light_gray, mekanism:pigment_extracting/carpet/light_gray (+6)
+item	supplementaries:trapped_present_lime	Trapped Lime Present			8: mekanism:pigment_extracting/candle/lime, mekanism:pigment_extracting/carpet/lime (+6)
+item	supplementaries:trapped_present_magenta	Trapped Magenta Present			8: mekanism:pigment_extracting/candle/magenta, mekanism:pigment_extracting/carpet/magenta (+6)
+item	supplementaries:trapped_present_orange	Trapped Orange Present			8: mekanism:pigment_extracting/candle/orange, mekanism:pigment_extracting/carpet/orange (+6)
+item	supplementaries:trapped_present_pink	Trapped Pink Present			9: excessive_utilities:generator_fuel/pink/dyed_pink, mekanism:pigment_extracting/candle/pink (+7)
+item	supplementaries:trapped_present_purple	Trapped Purple Present			8: mekanism:pigment_extracting/candle/purple, mekanism:pigment_extracting/carpet/purple (+6)
+item	supplementaries:trapped_present_red	Trapped Red Present			8: mekanism:pigment_extracting/candle/red, mekanism:pigment_extracting/carpet/red (+6)
+item	supplementaries:trapped_present_white	Trapped White Present			8: mekanism:pigment_extracting/candle/white, mekanism:pigment_extracting/carpet/white (+6)
+item	supplementaries:trapped_present_yellow	Trapped Yellow Present			8: mekanism:pigment_extracting/candle/yellow, mekanism:pigment_extracting/carpet/yellow (+6)
+item	supplementaries:turn_table	Turn Table		recipe crafting_shaped×1 [supplementaries:turn_table]; mined supplementaries:turn_table
+item	supplementaries:twilightforest/cannon_boat_canopy	item.supplementaries.twilightforest.cannon_boat_canopy		recipe crafting_shapeless×1 [supplementaries:cannon_boat_canopy]
+item	supplementaries:twilightforest/cannon_boat_dark	item.supplementaries.twilightforest.cannon_boat_dark		recipe crafting_shapeless×1 [supplementaries:cannon_boat_dark]
+item	supplementaries:twilightforest/cannon_boat_mangrove	item.supplementaries.twilightforest.cannon_boat_mangrove		recipe crafting_shapeless×1 [supplementaries:cannon_boat_mangrove]
+item	supplementaries:twilightforest/cannon_boat_mining	item.supplementaries.twilightforest.cannon_boat_mining		recipe crafting_shapeless×1 [supplementaries:cannon_boat_mining]
+item	supplementaries:twilightforest/cannon_boat_sorting	item.supplementaries.twilightforest.cannon_boat_sorting		recipe crafting_shapeless×1 [supplementaries:cannon_boat_sorting]
+item	supplementaries:twilightforest/cannon_boat_time	item.supplementaries.twilightforest.cannon_boat_time		recipe crafting_shapeless×1 [supplementaries:cannon_boat_time]
+item	supplementaries:twilightforest/cannon_boat_transformation	item.supplementaries.twilightforest.cannon_boat_transformation		recipe crafting_shapeless×1 [supplementaries:cannon_boat_transformation]
+item	supplementaries:twilightforest/cannon_boat_twilight_oak	item.supplementaries.twilightforest.cannon_boat_twilight_oak		recipe crafting_shapeless×1 [supplementaries:cannon_boat_twilight_oak/twilightforest/twilight_oak]
+item	supplementaries:twilightforest/way_sign_canopy	item.supplementaries.twilightforest.way_sign_canopy		recipe crafting_shapeless×1 [supplementaries:way_sign_canopy]
+item	supplementaries:twilightforest/way_sign_dark	item.supplementaries.twilightforest.way_sign_dark		recipe crafting_shapeless×1 [supplementaries:way_sign_dark]
+item	supplementaries:twilightforest/way_sign_mangrove	item.supplementaries.twilightforest.way_sign_mangrove		recipe crafting_shapeless×1 [supplementaries:way_sign_mangrove]
+item	supplementaries:twilightforest/way_sign_mining	item.supplementaries.twilightforest.way_sign_mining		recipe crafting_shapeless×1 [supplementaries:way_sign_mining]
+item	supplementaries:twilightforest/way_sign_sorting	item.supplementaries.twilightforest.way_sign_sorting		recipe crafting_shapeless×1 [supplementaries:way_sign_sorting]
+item	supplementaries:twilightforest/way_sign_time	item.supplementaries.twilightforest.way_sign_time		recipe crafting_shapeless×1 [supplementaries:way_sign_time]
+item	supplementaries:twilightforest/way_sign_transformation	item.supplementaries.twilightforest.way_sign_transformation		recipe crafting_shapeless×1 [supplementaries:way_sign_transformation]
+item	supplementaries:twilightforest/way_sign_twilight_oak	item.supplementaries.twilightforest.way_sign_twilight_oak		recipe crafting_shapeless×1 [supplementaries:way_sign_twilight_oak/twilightforest/twilight_oak]
+item	supplementaries:unusualend/way_sign_chorus_nest	item.supplementaries.unusualend.way_sign_chorus_nest
+item	supplementaries:urn	Urn		mined supplementaries:urn
+item	supplementaries:way_sign_acacia	item.supplementaries.way_sign_acacia		recipe crafting_shapeless×1 [supplementaries:way_sign_acacia]
+item	supplementaries:way_sign_bamboo	item.supplementaries.way_sign_bamboo		recipe crafting_shapeless×1 [supplementaries:way_sign_bamboo]
+item	supplementaries:way_sign_birch	item.supplementaries.way_sign_birch		recipe crafting_shapeless×1 [supplementaries:way_sign_birch]
+item	supplementaries:way_sign_cherry	item.supplementaries.way_sign_cherry		recipe crafting_shapeless×1 [supplementaries:way_sign_cherry]
+item	supplementaries:way_sign_crimson	item.supplementaries.way_sign_crimson		recipe crafting_shapeless×1 [supplementaries:way_sign_crimson]
+item	supplementaries:way_sign_dark_oak	item.supplementaries.way_sign_dark_oak		recipe crafting_shapeless×1 [supplementaries:way_sign_dark_oak/minecraft/dark_oak]
+item	supplementaries:way_sign_jungle	item.supplementaries.way_sign_jungle		recipe crafting_shapeless×1 [supplementaries:way_sign_jungle]
+item	supplementaries:way_sign_mangrove	item.supplementaries.way_sign_mangrove
+item	supplementaries:way_sign_oak	item.supplementaries.way_sign_oak		recipe crafting_shapeless×1 [supplementaries:way_sign_oak]
+item	supplementaries:way_sign_spruce	item.supplementaries.way_sign_spruce		recipe crafting_shapeless×1 [supplementaries:way_sign_spruce]
+item	supplementaries:way_sign_warped	item.supplementaries.way_sign_warped		recipe crafting_shapeless×1 [supplementaries:way_sign_warped]
+item	supplementaries:wicker_fence	Wicker Fence		recipe crafting_shaped×1 [supplementaries:wicker_fence]; mined supplementaries:wicker_fence
+item	supplementaries:wild_flax	Wild Flax		recipe botanypots:crop×1 [botanypots:supplementaries/crop/wild_flax]; mined supplementaries:wild_flax	2: botanypots:supplementaries/crop/wild_flax, create_shimmer:mixing/shimmer_from_glowing_berries
+item	supplementaries:wind_vane	Wind Vane		recipe crafting_shaped×1 [supplementaries:wind_vane]; mined supplementaries:wind_vane
+item	supplementaries:wrench	Wrench	durability 200, attack_damage +2.5 mainhand, attack_speed -2 mainhand, epicfight_poise:poise_damage +75 mainhand, epicfight_poise:stance_damage +6 mainhand	recipe crafting_shaped×1 [supplementaries:wrench]
+structure	supplementaries:galleon		supplementaries:galleon, surface_structures	supplementaries:galleons spacing 62/38; 16 biomes: biomeswevegone:dead_sea, biomeswevegone:lush_stacks, minecraft:cold_ocean (+13)
+structure	supplementaries:road_sign		supplementaries:road_sign, strongholds	supplementaries:road_signs spacing 38/20; 297 biomes: ars_elemental:blazing_forest, ars_elemental:cascading_forest, ars_elemental:flashing_forest (+294)

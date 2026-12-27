@@ -1,0 +1,22 @@
+kind	id	name	stats	obtain	used_in
+block	hazentouvelib:ender_fire	Ender Fire	hardness 0
+effect	hazentouvelib:hexed	Hexed
+item	hazentouvelib:cosmic_rune	Cosmic Rune		recipe crafting_shaped×1 [hazentouvelib:crafting/runes/cosmic_rune]; loot hazennstuff:entities/void_wanderer	11: hazennstuff:crafting/armor/astraconic_weaver/astraconic_weaver_boots, hazennstuff:crafting/armor/astraconic_weaver/astraconic_weaver_chestplate (+9)
+item	hazentouvelib:cosmic_upgrade_orb	Cosmic Upgrade Orb		recipe crafting_shaped×1 [hazentouvelib:crafting/upgrade_orbs/cosmic_upgrade_orb]
+item	hazentouvelib:crude_metal	Crude Metal
+item	hazentouvelib:crude_metal_block	Crude Metal Block		mined hazentouvelib:crude_metal_block
+item	hazentouvelib:ender_igniter	Ender Igniter
+item	hazentouvelib:radiance_rune	Radiance Rune		recipe crafting_shaped×1 [hazentouvelib:crafting/runes/radiance_rune]	13: hazennstuff:crafting/armor/glassweaver/glassweaver_boots, hazennstuff:crafting/armor/glassweaver/glassweaver_chestplate (+11)
+item	hazentouvelib:radiance_upgrade_orb	Radiance Upgrade Orb		recipe crafting_shaped×1 [hazentouvelib:crafting/upgrade_orbs/radiance_upgrade_orb]
+item	hazentouvelib:shadow_rune	Shadow Rune		recipe crafting_shaped×1 [hazentouvelib:crafting/runes/shadow_rune]	23: hazennstuff:crafting/armor/elder_guardian/elder_guardian_boots, hazennstuff:crafting/armor/elder_guardian/elder_guardian_chestplate (+21)
+item	hazentouvelib:shadow_upgrade_orb	Shadow Upgrade Orb		recipe crafting_shaped×1 [hazentouvelib:crafting/upgrade_orbs/shadow_upgrade_orb]
+item	hazentouvelib:steel_block	Steel Block		mined hazentouvelib:steel_block
+item	hazentouvelib:steel_ingot	Steel Ingot			543: advanced_ae:eaelargeappupgrade, advanced_ae:smallappupgrade (+541)
+item	hazentouvelib:steel_nugget	Steel Nugget
+jewelry-material	hazentouvelib:cosmic_rune			registry irons_jewelry:material
+jewelry-material	hazentouvelib:radiance_rune			registry irons_jewelry:material
+jewelry-material	hazentouvelib:shadow_rune			registry irons_jewelry:material
+jewelry-material	hazentouvelib:steel	Steel		registry irons_jewelry:material
+spell-school	hazentouvelib:cosmic	Cosmic		registry irons_spellbooks:schools
+spell-school	hazentouvelib:radiance	Radiance		registry irons_spellbooks:schools
+spell-school	hazentouvelib:shadow	Shadow		registry irons_spellbooks:schools

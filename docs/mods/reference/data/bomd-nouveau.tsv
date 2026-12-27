@@ -1,0 +1,12 @@
+kind	id	name	stats	obtain	used_in
+item	bomd_nouveau:glyph_comet_burst	Glyph of Comet Burst		recipe ars_nouveau:glyph×1 [bomd_nouveau:glyph_comet_burst]
+item	bomd_nouveau:glyph_earthdive	Glyph of Earthdive		recipe ars_nouveau:glyph×1 [bomd_nouveau:glyph_earthdive]
+item	bomd_nouveau:glyph_fire_wave	Glyph of Fire Wave		recipe ars_nouveau:glyph×1 [bomd_nouveau:glyph_fire_wave]
+item	bomd_nouveau:glyph_gauntlet_laser	Glyph of Gauntlet Laser		recipe ars_nouveau:glyph×1 [bomd_nouveau:glyph_gauntlet_laser]
+item	bomd_nouveau:glyph_lich_comet	Glyph of Lich Comet		recipe ars_nouveau:glyph×1 [bomd_nouveau:glyph_lich_comet]
+item	bomd_nouveau:glyph_lich_missile	Glyph of Lich Missile		recipe ars_nouveau:glyph×1 [bomd_nouveau:glyph_lich_missile]
+item	bomd_nouveau:glyph_obsidian_burst	Glyph of Obsidian Burst		recipe ars_nouveau:glyph×1 [bomd_nouveau:glyph_obsidian_burst]
+item	bomd_nouveau:glyph_obsidian_spikes	Glyph of Obsidian Spikes		recipe ars_nouveau:glyph×1 [bomd_nouveau:glyph_obsidian_spikes]
+item	bomd_nouveau:glyph_petal_blade	Glyph of Petal Blade		recipe ars_nouveau:glyph×1 [bomd_nouveau:glyph_petal_blade]
+item	bomd_nouveau:glyph_spore_ball	Glyph of Spore Ball		recipe ars_nouveau:glyph×1 [bomd_nouveau:glyph_spore_ball]
+item	bomd_nouveau:glyph_spore_burst	Glyph of Spore Burst		recipe ars_nouveau:glyph×1 [bomd_nouveau:glyph_spore_burst]

@@ -1,0 +1,75 @@
+kind	id	name	stats	obtain	used_in
+effect	celestial_core:arrow_damage	Arrow Damage
+effect	celestial_core:crit_damage	Crit Damage
+effect	celestial_core:crit_rate	Crit Rate
+effect	celestial_core:fear_curse	Fear Curse
+effect	celestial_core:hidden	Hidden
+effect	celestial_core:reinforced_blade	Reinforced Blade
+effect	celestial_core:rotten_curse	Rotten Curse
+effect	celestial_core:silent	Silent
+effect	celestial_core:soul_shatter	Soul Shatter
+effect	celestial_core:unyielding	Unyielding
+effect	celestial_core:violent	Violent
+entity-other	celestial_invoker:air_blade	Air Blade	misc
+entity-other	celestial_invoker:generic_arrow	Generic Arrow	misc
+item	celestial_core:broken_totem	Broken Totem			2: celestial_artifacts:cursed_totem, celestial_core:totem_of_undying
+item	celestial_core:celestial_fragment	Celestial Fragment			2: celestial_artifacts:deer_inscribed_amulet, celestial_artifacts:holy_talisman
+item	celestial_core:cursed_essence	Cursed Essence			5: celestial_artifacts:abyss_will_badge, celestial_artifacts:cursed_protector (+3)
+item	celestial_core:death_essence	Death Essence			9: celestial_artifacts:cursed_totem, celestial_artifacts:destroyer_badge (+7)
+item	celestial_core:desert_pyramid_loot_box	Desert Pyramid Loot Box
+item	celestial_core:earth_core	Earth Core		recipe crafting_shaped×1 [celestial_core:earth_core]	4: celestial_artifacts:earth_axe, celestial_artifacts:earth_hoe (+2)
+item	celestial_core:fire_essence	Fire Essence			10: celestial_artifacts:bearing_stamen, celestial_artifacts:holy_sword (+8)
+item	celestial_core:guardian_spike	Guardian Spike			6: celestial_core:generated_tools/ocean/craft/ocean_axe, celestial_core:generated_tools/ocean/craft/ocean_hoe (+4)
+item	celestial_core:heart_fragment	Heart Fragment			4: celestial_artifacts:gaia_totem, celestial_artifacts:greedy_heart (+2)
+item	celestial_core:igloo_loot_box	Igloo Loot Box
+item	celestial_core:jungle_pyramid_loot_box	Jungle Pyramid Loot Box
+item	celestial_core:light_fragment	Light Fragment			15: celestial_artifacts:angel_desire, celestial_artifacts:deer_inscribed_amulet (+13)
+item	celestial_core:manson_loot_box	Manson Loot Box
+item	celestial_core:midnight_fragment	Midnight Fragment			6: celestial_artifacts:cursed_talisman, celestial_artifacts:ender_jump_scepter (+4)
+item	celestial_core:ocean_axe	Ocean Axe	durability 1200, attack_damage +7 mainhand, attack_speed -3 mainhand, epicfight:stamina -3 mainhand, epicfight_poise:poise_damage +200 mainhand, epicfight_poise:stance_damage +10 mainhand	recipe crafting_shaped×1 [celestial_core:generated_tools/ocean/craft/ocean_axe]
+item	celestial_core:ocean_boots	Ocean Boots	durability 390, armor +3 feet, armor_toughness +2 feet, epicfight:stamina -0.75 feet, epicfight_poise:poise +12 feet	recipe smithing_transform×1 [celestial_core:generated_tools/ocean/craft/ocean_boots]
+item	celestial_core:ocean_chestplate	Ocean Chestplate	durability 480, armor +8 chest, armor_toughness +2 chest, epicfight:stamina -2.25 chest, epicfight_poise:poise +32 chest	recipe smithing_transform×1 [celestial_core:generated_tools/ocean/craft/ocean_chestplate]
+item	celestial_core:ocean_essence	Ocean Essence			10: celestial_artifacts:bearing_stamen, celestial_artifacts:sea_god_crown (+8)
+item	celestial_core:ocean_helmet	Ocean Helmet	durability 330, armor +3 head, armor_toughness +2 head, epicfight:stamina -0.75 head, epicfight_poise:poise +12 head	recipe smithing_transform×1 [celestial_core:generated_tools/ocean/craft/ocean_helmet]
+item	celestial_core:ocean_hoe	Ocean Hoe	durability 1200, attack_damage +0 mainhand, attack_speed +0 mainhand, epicfight_poise:poise_damage +50 mainhand, epicfight_poise:stance_damage +4 mainhand	recipe crafting_shaped×1 [celestial_core:generated_tools/ocean/craft/ocean_hoe]
+item	celestial_core:ocean_ingot	Ocean Ingot		recipe crafting_shapeless×1 [celestial_core:ocean_ingot]	2: celestial_artifacts:sea_god_crown, celestial_core:reinforced_ocean_ingot
+item	celestial_core:ocean_leggings	Ocean Leggings	durability 450, armor +6 legs, armor_toughness +2 legs, epicfight:stamina -2.25 legs, epicfight_poise:poise +24 legs	recipe smithing_transform×1 [celestial_core:generated_tools/ocean/craft/ocean_leggings]
+item	celestial_core:ocean_pickaxe	Ocean Pickaxe	durability 1200, attack_damage +3 mainhand, attack_speed -2.8 mainhand, epicfight:stamina -1.5 mainhand, epicfight_poise:poise_damage +150 mainhand, epicfight_poise:stance_damage +8 mainhand	recipe crafting_shaped×1 [celestial_core:generated_tools/ocean/craft/ocean_pickaxe]
+item	celestial_core:ocean_shovel	Ocean Shovel	durability 1200, attack_damage +3 mainhand, attack_speed -3 mainhand, epicfight:stamina -3 mainhand, epicfight_poise:poise_damage +200 mainhand, epicfight_poise:stance_damage +10 mainhand	recipe crafting_shaped×1 [celestial_core:generated_tools/ocean/craft/ocean_shovel]
+item	celestial_core:ocean_sword	Ocean Sword	durability 1200, attack_damage +5 mainhand, attack_speed -2.4 mainhand, epicfight_poise:poise_damage +110 mainhand, epicfight_poise:stance_damage +6 mainhand	recipe crafting_shaped×1 [celestial_core:generated_tools/ocean/craft/ocean_sword]
+item	celestial_core:permafrost_crystal	Permafrost Crystal		loot celestial_core:igloo_chest
+item	celestial_core:pillager_outpost_loot_box	Pillager Outpost Loot Box
+item	celestial_core:pure_nether_star	Pure Nether Star			4: celestial_artifacts:angel_desire, celestial_artifacts:angel_heart (+2)
+item	celestial_core:reinforced_ocean_block	Reinforced Ocean Block		recipe crafting_shaped×1 [celestial_core:storage/reinforced_ocean_block]; mined celestial_core:reinforced_ocean_block	1: celestial_core:reinforced_ocean_ingotfrom_block
+item	celestial_core:reinforced_ocean_ingot	Reinforced Ocean Ingot		recipe crafting_shaped×1, crafting_shapeless×2 [celestial_core:reinforced_ocean_ingot (+2)]	12: celestial_artifacts:sea_god_scroll, celestial_core:generated_tools/ocean/craft/ocean_axe (+10)
+item	celestial_core:reinforced_ocean_nugget	Reinforced Ocean Nugget		recipe crafting_shapeless×1 [celestial_core:storage/reinforced_ocean_nugget]	1: celestial_core:reinforced_ocean_ingotfrom_nugget
+item	celestial_core:sakura_axe	Sakura Axe	durability 260, attack_damage +6 mainhand, attack_speed -3 mainhand, epicfight:stamina -3 mainhand, epicfight_poise:poise_damage +200 mainhand, epicfight_poise:stance_damage +10 mainhand	recipe crafting_shaped×1 [celestial_core:generated_tools/sakura/craft/sakura_axe]
+item	celestial_core:sakura_boots	Sakura Boots	durability 195, armor +2 feet, epicfight_poise:poise +8 feet	recipe crafting_shaped×1 [celestial_core:generated_tools/sakura/craft/sakura_boots]
+item	celestial_core:sakura_chestplate	Sakura Chestplate	durability 240, armor +6 chest, epicfight:stamina -0.75 chest, epicfight_poise:poise +24 chest	recipe crafting_shaped×1 [celestial_core:generated_tools/sakura/craft/sakura_chestplate]
+item	celestial_core:sakura_fragment	Sakura Fragment			3: celestial_artifacts:sakura_hairpin, celestial_core:sakura_steel (+1)
+item	celestial_core:sakura_helmet	Sakura Helmet	durability 165, armor +2 head, epicfight_poise:poise +8 head	recipe crafting_shaped×1 [celestial_core:generated_tools/sakura/craft/sakura_helmet]
+item	celestial_core:sakura_hoe	Sakura Hoe	durability 260, attack_damage -1 mainhand, attack_speed +0 mainhand, epicfight_poise:poise_damage +50 mainhand, epicfight_poise:stance_damage +4 mainhand	recipe crafting_shaped×1 [celestial_core:generated_tools/sakura/craft/sakura_hoe]
+item	celestial_core:sakura_leggings	Sakura Leggings	durability 225, armor +5 legs, epicfight:stamina -1.5 legs, epicfight_poise:poise +20 legs	recipe crafting_shaped×1 [celestial_core:generated_tools/sakura/craft/sakura_leggings]
+item	celestial_core:sakura_pickaxe	Sakura Pickaxe	durability 260, attack_damage +3 mainhand, attack_speed -2.8 mainhand, epicfight:stamina -1.5 mainhand, epicfight_poise:poise_damage +150 mainhand, epicfight_poise:stance_damage +8 mainhand	recipe crafting_shaped×1 [celestial_core:generated_tools/sakura/craft/sakura_pickaxe]
+item	celestial_core:sakura_shovel	Sakura Shovel	durability 260, attack_damage +3 mainhand, attack_speed -3 mainhand, epicfight:stamina -3 mainhand, epicfight_poise:poise_damage +200 mainhand, epicfight_poise:stance_damage +10 mainhand	recipe crafting_shaped×1 [celestial_core:generated_tools/sakura/craft/sakura_shovel]
+item	celestial_core:sakura_steel	Sakura Steel		recipe crafting_shaped×1, crafting_shapeless×2 [celestial_core:sakura_steel (+2)]	12: celestial_artifacts:sakura_hairpin, celestial_core:generated_tools/sakura/craft/sakura_axe (+10)
+item	celestial_core:sakura_steel_block	Sakura Steel Block		recipe crafting_shaped×1 [celestial_core:storage/sakura_steel_block]; mined celestial_core:sakura_steel_block	1: celestial_core:sakura_steelfrom_block
+item	celestial_core:sakura_steel_nugget	Sakura Steel Nugget		recipe crafting_shapeless×1 [celestial_core:storage/sakura_steel_nugget]	1: celestial_core:sakura_steelfrom_nugget
+item	celestial_core:sakura_sword	Sakura Sword	durability 260, attack_damage +4 mainhand, attack_speed -2.4 mainhand, epicfight_poise:poise_damage +110 mainhand, epicfight_poise:stance_damage +6 mainhand	recipe crafting_shaped×1 [celestial_core:generated_tools/sakura/craft/sakura_sword]
+item	celestial_core:shulker_scrap	Shulker Scrap			4: celestial_artifacts:corrupt_badge, celestial_artifacts:cursed_protector (+2)
+item	celestial_core:soaring_wings	Soaring Wings			5: celestial_artifacts:angel_heart, celestial_artifacts:angel_pearl (+3)
+item	celestial_core:treasure_fragment	Treasure Fragment		loot celestial_core:abandoned_mineshaft	15: celestial_artifacts:deers_mercy_amulet, celestial_artifacts:diamond_ring (+13)
+item	celestial_core:virtual_gold_axe	Virtual Gold Axe	durability 1200, attack_damage +9 mainhand, attack_speed -3 mainhand, epicfight:stamina -3 mainhand, epicfight_poise:poise_damage +200 mainhand, epicfight_poise:stance_damage +10 mainhand	recipe crafting_shaped×1 [celestial_core:generated_tools/virtual_gold/craft/virtual_gold_axe]
+item	celestial_core:virtual_gold_block	Virtual Gold Block		recipe crafting_shaped×1 [celestial_core:storage/virtual_gold_block]; mined celestial_core:virtual_gold_block	1: celestial_core:virtual_gold_ingotfrom_block
+item	celestial_core:virtual_gold_boots	Virtual Gold Boots	durability 286, armor +3 feet, armor_toughness +2 feet, epicfight:stamina -0.75 feet, epicfight_poise:poise +12 feet	recipe crafting_shaped×1 [celestial_core:generated_tools/virtual_gold/craft/virtual_gold_boots]
+item	celestial_core:virtual_gold_chestplate	Virtual Gold Chestplate	durability 352, armor +8 chest, armor_toughness +2 chest, epicfight:stamina -2.25 chest, epicfight_poise:poise +32 chest	recipe crafting_shaped×1 [celestial_core:generated_tools/virtual_gold/craft/virtual_gold_chestplate]
+item	celestial_core:virtual_gold_helmet	Virtual Gold Helmet	durability 242, armor +3 head, armor_toughness +2 head, epicfight:stamina -0.75 head, epicfight_poise:poise +12 head	recipe crafting_shaped×1 [celestial_core:generated_tools/virtual_gold/craft/virtual_gold_helmet]
+item	celestial_core:virtual_gold_hoe	Virtual Gold Hoe	durability 1200, attack_damage +0 mainhand, attack_speed +0 mainhand, epicfight_poise:poise_damage +50 mainhand, epicfight_poise:stance_damage +4 mainhand	recipe crafting_shaped×1 [celestial_core:generated_tools/virtual_gold/craft/virtual_gold_hoe]
+item	celestial_core:virtual_gold_ingot	Virtual Gold Ingot		recipe crafting_shaped×1, crafting_shapeless×1 [celestial_core:virtual_gold_ingotfrom_block (+1)]	11: celestial_core:generated_tools/virtual_gold/craft/virtual_gold_axe, celestial_core:generated_tools/virtual_gold/craft/virtual_gold_boots (+9)
+item	celestial_core:virtual_gold_leggings	Virtual Gold Leggings	durability 330, armor +6 legs, armor_toughness +2 legs, epicfight:stamina -2.25 legs, epicfight_poise:poise +24 legs	recipe crafting_shaped×1 [celestial_core:generated_tools/virtual_gold/craft/virtual_gold_leggings]
+item	celestial_core:virtual_gold_nugget	Virtual Gold Nugget		recipe crafting_shapeless×1 [celestial_core:storage/virtual_gold_nugget]	2: celestial_core:virtual_gold_ingotfrom_nugget, minecraft:experience_bottle
+item	celestial_core:virtual_gold_pickaxe	Virtual Gold Pickaxe	durability 1200, attack_damage +4 mainhand, attack_speed -2.8 mainhand, epicfight:stamina -1.5 mainhand, epicfight_poise:poise_damage +150 mainhand, epicfight_poise:stance_damage +8 mainhand	recipe crafting_shaped×1 [celestial_core:generated_tools/virtual_gold/craft/virtual_gold_pickaxe]
+item	celestial_core:virtual_gold_shovel	Virtual Gold Shovel	durability 1200, attack_damage +4 mainhand, attack_speed -3 mainhand, epicfight:stamina -3 mainhand, epicfight_poise:poise_damage +200 mainhand, epicfight_poise:stance_damage +10 mainhand	recipe crafting_shaped×1 [celestial_core:generated_tools/virtual_gold/craft/virtual_gold_shovel]
+item	celestial_core:virtual_gold_sword	Virtual Gold Sword	durability 1200, attack_damage +6 mainhand, attack_speed -2.4 mainhand, epicfight_poise:poise_damage +110 mainhand, epicfight_poise:stance_damage +6 mainhand	recipe crafting_shaped×1 [celestial_core:generated_tools/virtual_gold/craft/virtual_gold_sword]
+item	celestial_core:void_essence	Void Essence		loot celestial_core:end_city_treasure	5: celestial_artifacts:abyss_core, celestial_artifacts:ender_protector (+3)
+item	celestial_core:warden_sclerite	Warden Sclerite			5: celestial_artifacts:backtrack_mirror, celestial_artifacts:ender_jump_scepter (+3)

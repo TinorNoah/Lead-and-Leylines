@@ -1,0 +1,124 @@
+kind	id	name	stats	obtain	used_in
+biome	terralith:alpha_islands	Alpha Islands	temperature 0.7	in excessive_utilities:quantum_quarry, minecraft:overworld	75 spawn rows
+biome	terralith:alpha_islands_winter	Alpha Islands (Winter)	temperature 0	in excessive_utilities:quantum_quarry, minecraft:overworld	75 spawn rows
+biome	terralith:alpine_grove	Alpine Grove	temperature -0.2	in excessive_utilities:quantum_quarry, minecraft:overworld	113 spawn rows
+biome	terralith:alpine_highlands	Alpine Highlands	temperature 0.45	in excessive_utilities:quantum_quarry, minecraft:overworld	97 spawn rows
+biome	terralith:amethyst_canyon	Amethyst Canyon	temperature 0.95	in excessive_utilities:quantum_quarry, minecraft:overworld	104 spawn rows
+biome	terralith:amethyst_rainforest	Amethyst Rainforest	temperature 0.95	in excessive_utilities:quantum_quarry, minecraft:overworld	104 spawn rows
+biome	terralith:ancient_sands	Ancient Sands	temperature 2	in excessive_utilities:quantum_quarry, minecraft:overworld	91 spawn rows
+biome	terralith:arid_highlands	Arid Highlands	temperature 1.6	in excessive_utilities:quantum_quarry, minecraft:overworld	109 spawn rows
+biome	terralith:ashen_savanna	Ashen Savanna	temperature 1	in excessive_utilities:quantum_quarry, minecraft:overworld	106 spawn rows
+biome	terralith:basalt_cliffs	Basalt Cliffs	temperature 0.5	in excessive_utilities:quantum_quarry, minecraft:overworld	78 spawn rows
+biome	terralith:birch_taiga	Birch Taiga	temperature 0.22	in excessive_utilities:quantum_quarry, minecraft:overworld	115 spawn rows
+biome	terralith:blooming_plateau	Blooming Plateau	temperature 0.5	in excessive_utilities:quantum_quarry, minecraft:overworld	86 spawn rows
+biome	terralith:blooming_valley	Blooming Valley	temperature 0.7	in excessive_utilities:quantum_quarry, minecraft:overworld	113 spawn rows
+biome	terralith:brushland	Brushland	temperature 1.2	in excessive_utilities:quantum_quarry, minecraft:overworld	95 spawn rows
+biome	terralith:bryce_canyon	Bryce Canyon	temperature 2	in excessive_utilities:quantum_quarry, minecraft:overworld	87 spawn rows
+biome	terralith:caldera	Caldera	temperature 0.45	in excessive_utilities:quantum_quarry, minecraft:overworld	92 spawn rows
+biome	terralith:cave/andesite_caves	Andesite Caves	temperature 1	in excessive_utilities:quantum_quarry, minecraft:overworld	78 spawn rows
+biome	terralith:cave/deep_caves	Deep Caves	temperature 0.6	in excessive_utilities:quantum_quarry, minecraft:overworld	78 spawn rows
+biome	terralith:cave/diorite_caves	Diorite Caves	temperature 1	in excessive_utilities:quantum_quarry, minecraft:overworld	78 spawn rows
+biome	terralith:cave/frostfire_caves	Frostfire Caves	temperature 0.8	in excessive_utilities:quantum_quarry, minecraft:overworld	67 spawn rows
+biome	terralith:cave/fungal_caves	Fungal Caves	temperature 1	in excessive_utilities:quantum_quarry, minecraft:overworld	78 spawn rows
+biome	terralith:cave/granite_caves	Granite Caves	temperature 1	in excessive_utilities:quantum_quarry, minecraft:overworld	78 spawn rows
+biome	terralith:cave/infested_caves	Infested Caves	temperature 1	in excessive_utilities:quantum_quarry, minecraft:overworld	71 spawn rows
+biome	terralith:cave/mantle_caves	Mantle Caves	temperature 2	in excessive_utilities:quantum_quarry, minecraft:overworld	78 spawn rows
+biome	terralith:cave/thermal_caves	Thermal Caves	temperature 0.8	in excessive_utilities:quantum_quarry, minecraft:overworld	79 spawn rows
+biome	terralith:cave/tuff_caves	Tuff Caves	temperature 1	in excessive_utilities:quantum_quarry, minecraft:overworld	78 spawn rows
+biome	terralith:cave/underground_jungle	Underground Jungle	temperature 0.5	in excessive_utilities:quantum_quarry, minecraft:overworld	75 spawn rows
+biome	terralith:cloud_forest	Cloud Forest	temperature 0.25	in excessive_utilities:quantum_quarry, minecraft:overworld	116 spawn rows
+biome	terralith:cold_shrubland	Cold Shrubland	temperature 0.14	in excessive_utilities:quantum_quarry, minecraft:overworld	98 spawn rows
+biome	terralith:deep_warm_ocean	Deep Warm Ocean	temperature 0.5	in minecraft:overworld	72 spawn rows
+biome	terralith:desert_canyon	Desert Canyon	temperature 2	in excessive_utilities:quantum_quarry, minecraft:overworld	91 spawn rows
+biome	terralith:desert_oasis	Desert Oasis	temperature 2	in excessive_utilities:quantum_quarry, minecraft:overworld	91 spawn rows
+biome	terralith:desert_spires	Desert Spires	temperature 2	in excessive_utilities:quantum_quarry, minecraft:overworld	91 spawn rows
+biome	terralith:emerald_peaks	Emerald Peaks	temperature 0.1	in excessive_utilities:quantum_quarry, minecraft:overworld	97 spawn rows
+biome	terralith:forested_highlands	Forested Highlands	temperature 0.36	in excessive_utilities:quantum_quarry, minecraft:overworld	97 spawn rows
+biome	terralith:fractured_savanna	Fractured Savanna	temperature 1.1	in excessive_utilities:quantum_quarry, minecraft:overworld	101 spawn rows
+biome	terralith:frozen_cliffs	Frozen Cliffs	temperature 0	in excessive_utilities:quantum_quarry, minecraft:overworld	95 spawn rows
+biome	terralith:glacial_chasm	Glacial Chasm	temperature 0	in excessive_utilities:quantum_quarry, minecraft:overworld	95 spawn rows
+biome	terralith:granite_cliffs	Granite Cliffs	temperature 0.4	in excessive_utilities:quantum_quarry, minecraft:overworld	78 spawn rows
+biome	terralith:gravel_beach	Gravel Beach	temperature 0.8	in excessive_utilities:quantum_quarry, minecraft:overworld	81 spawn rows
+biome	terralith:gravel_desert	Gravel Desert	temperature 0.14	in excessive_utilities:quantum_quarry, minecraft:overworld	96 spawn rows
+biome	terralith:haze_mountain	Haze Mountain	temperature 0.3	in excessive_utilities:quantum_quarry, minecraft:overworld	86 spawn rows
+biome	terralith:highlands	Highlands	temperature 0.4	in excessive_utilities:quantum_quarry, minecraft:overworld	95 spawn rows
+biome	terralith:hot_shrubland	Hot Shrubland	temperature 0.8	in excessive_utilities:quantum_quarry, minecraft:overworld	85 spawn rows
+biome	terralith:ice_marsh	Ice Marsh	temperature 0.14	in excessive_utilities:quantum_quarry, minecraft:overworld	118 spawn rows
+biome	terralith:jungle_mountains	Jungle Mountains	temperature 0.95	in excessive_utilities:quantum_quarry, minecraft:overworld	104 spawn rows
+biome	terralith:lavender_forest	Lavender Forest	temperature 0.7	in excessive_utilities:quantum_quarry, minecraft:overworld	114 spawn rows
+biome	terralith:lavender_valley	Lavender Valley	temperature 0.7	in excessive_utilities:quantum_quarry, minecraft:overworld	114 spawn rows
+biome	terralith:lush_desert	Lush Desert	temperature 2	in excessive_utilities:quantum_quarry, minecraft:overworld	91 spawn rows
+biome	terralith:lush_valley	Lush Valley	temperature 0.4	in excessive_utilities:quantum_quarry, minecraft:overworld	86 spawn rows
+biome	terralith:mirage_isles	Mirage Isles	temperature 0.7	in excessive_utilities:quantum_quarry, minecraft:overworld	70 spawn rows
+biome	terralith:moonlight_grove	Moonlight Grove	temperature 0.7	in excessive_utilities:quantum_quarry, minecraft:overworld	114 spawn rows
+biome	terralith:moonlight_valley	Moonlight Valley	temperature 0.7	in excessive_utilities:quantum_quarry, minecraft:overworld	114 spawn rows
+biome	terralith:orchid_swamp	Orchid Swamp	temperature 0.8	in excessive_utilities:quantum_quarry, minecraft:overworld	105 spawn rows
+biome	terralith:painted_mountains	Painted Mountains	temperature 1	in excessive_utilities:quantum_quarry, minecraft:overworld	95 spawn rows
+biome	terralith:red_oasis	Red Oasis	temperature 2	in excessive_utilities:quantum_quarry, minecraft:overworld	89 spawn rows
+biome	terralith:rocky_jungle	Rocky Jungle	temperature 0.95	in excessive_utilities:quantum_quarry, minecraft:overworld	104 spawn rows
+biome	terralith:rocky_mountains	Rocky Mountains	temperature 0.3	in excessive_utilities:quantum_quarry, minecraft:overworld	97 spawn rows
+biome	terralith:rocky_shrubland	Rocky Shrubland	temperature 0.14	in excessive_utilities:quantum_quarry, minecraft:overworld	98 spawn rows
+biome	terralith:sakura_grove	Sakura Grove	temperature 0.7	in excessive_utilities:quantum_quarry, minecraft:overworld	115 spawn rows
+biome	terralith:sakura_valley	Sakura Valley	temperature 0.7	in excessive_utilities:quantum_quarry, minecraft:overworld	115 spawn rows
+biome	terralith:sandstone_valley	Sandstone Valley	temperature 2	in excessive_utilities:quantum_quarry, minecraft:overworld	91 spawn rows
+biome	terralith:savanna_badlands	Savanna Badlands	temperature 1	in excessive_utilities:quantum_quarry, minecraft:overworld	103 spawn rows
+biome	terralith:savanna_slopes	Savanna Slopes	temperature 1	in excessive_utilities:quantum_quarry, minecraft:overworld	106 spawn rows
+biome	terralith:scarlet_mountains	Scarlet Mountains	temperature 0.1	in excessive_utilities:quantum_quarry, minecraft:overworld	97 spawn rows
+biome	terralith:shield	Shield	temperature 0.4	in excessive_utilities:quantum_quarry, minecraft:overworld	97 spawn rows
+biome	terralith:shield_clearing	Shield Clearing	temperature 0.4	in excessive_utilities:quantum_quarry, minecraft:overworld	85 spawn rows
+biome	terralith:shrubland	Shrubland	temperature 1.2	in excessive_utilities:quantum_quarry, minecraft:overworld	84 spawn rows
+biome	terralith:siberian_grove	Siberian Grove	temperature 0.13	in excessive_utilities:quantum_quarry, minecraft:overworld	113 spawn rows
+biome	terralith:siberian_taiga	Siberian Taiga	temperature 0.13	in excessive_utilities:quantum_quarry, minecraft:overworld	108 spawn rows
+biome	terralith:skylands_autumn	Skylands (Autumn)	temperature 0.5	in minecraft:overworld	70 spawn rows
+biome	terralith:skylands_spring	Skylands (Spring)	temperature 0.5	in minecraft:overworld	69 spawn rows
+biome	terralith:skylands_summer	Skylands (Summer)	temperature 0.5	in minecraft:overworld	71 spawn rows
+biome	terralith:skylands_winter	Skylands (Winter)	temperature 0.2	in minecraft:overworld	68 spawn rows
+biome	terralith:snowy_badlands	Snowy Badlands	temperature 0	in excessive_utilities:quantum_quarry, minecraft:overworld	99 spawn rows
+biome	terralith:snowy_cherry_grove	Snowy Cherry Grove	temperature 0.1	in excessive_utilities:quantum_quarry, minecraft:overworld	123 spawn rows
+biome	terralith:snowy_maple_forest	Snowy Maple Forest	temperature 0.1	in excessive_utilities:quantum_quarry, minecraft:overworld	113 spawn rows
+biome	terralith:snowy_shield	Snowy Shield	temperature 0.1	in excessive_utilities:quantum_quarry, minecraft:overworld	113 spawn rows
+biome	terralith:steppe	Steppe	temperature 0.4	in excessive_utilities:quantum_quarry, minecraft:overworld	95 spawn rows
+biome	terralith:stony_spires	Stony Spires	temperature 0.7	in excessive_utilities:quantum_quarry, minecraft:overworld	84 spawn rows
+biome	terralith:temperate_highlands	Temperate Highlands	temperature 0.5	in excessive_utilities:quantum_quarry, minecraft:overworld	113 spawn rows
+biome	terralith:tropical_jungle	Tropical Jungle	temperature 0.95	in excessive_utilities:quantum_quarry, minecraft:overworld	111 spawn rows
+biome	terralith:valley_clearing	Valley Clearing	temperature 0.4	in excessive_utilities:quantum_quarry, minecraft:overworld	84 spawn rows
+biome	terralith:volcanic_crater	Volcanic Crater	temperature 1	in excessive_utilities:quantum_quarry, minecraft:overworld	85 spawn rows
+biome	terralith:volcanic_peaks	Volcanic Peaks	temperature 1	in excessive_utilities:quantum_quarry, minecraft:overworld	86 spawn rows
+biome	terralith:warm_river	Warm River	temperature 0.5	in excessive_utilities:quantum_quarry, minecraft:overworld	85 spawn rows
+biome	terralith:warped_mesa	Warped Mesa	temperature 2	in excessive_utilities:quantum_quarry, minecraft:overworld	78 spawn rows
+biome	terralith:white_cliffs	White Cliffs	temperature 0.4	in excessive_utilities:quantum_quarry, minecraft:overworld	80 spawn rows
+biome	terralith:white_mesa	White Mesa	temperature 2	in excessive_utilities:quantum_quarry, minecraft:overworld	87 spawn rows
+biome	terralith:windswept_spires	Windswept Spires	temperature 0.2	in excessive_utilities:quantum_quarry, minecraft:overworld	86 spawn rows
+biome	terralith:wintry_forest	Wintry Forest	temperature -0.5	in excessive_utilities:quantum_quarry, minecraft:overworld	108 spawn rows
+biome	terralith:wintry_lowlands	Wintry Lowlands	temperature -0.5	in excessive_utilities:quantum_quarry, minecraft:overworld	108 spawn rows
+biome	terralith:yellowstone	Yellowstone	temperature 0.24775	in excessive_utilities:quantum_quarry, minecraft:overworld	86 spawn rows
+biome	terralith:yosemite_cliffs	Yosemite Cliffs	temperature 0.375	in excessive_utilities:quantum_quarry, minecraft:overworld	86 spawn rows
+biome	terralith:yosemite_lowlands	Yosemite Lowlands	temperature 0.25	in excessive_utilities:quantum_quarry, minecraft:overworld	114 spawn rows
+structure	terralith:desert_outpost		minecraft:jigsaw, surface_structures	terralith:regular spacing 54/30; 3 biomes: minecraft:desert, terralith:desert_oasis, terralith:lush_desert
+structure	terralith:fortified_desert_village	Fortified Desert Village	minecraft:jigsaw, surface_structures	terralith:rare_village spacing 92/36; 3 biomes: minecraft:desert, terralith:desert_oasis, terralith:lush_desert
+structure	terralith:fortified_village	Fortified Village	minecraft:jigsaw, surface_structures	terralith:rare_village spacing 92/36; 7 biomes: minecraft:meadow, minecraft:plains, minecraft:sunflower_plains (+4)
+structure	terralith:glacial_hut	Glacial Hut	minecraft:jigsaw, surface_structures	terralith:regular spacing 54/30; 1 biomes: terralith:glacial_chasm
+structure	terralith:igloo		minecraft:jigsaw, surface_structures	terralith:regular spacing 54/30; 1 biomes: terralith:snowy_cherry_grove
+structure	terralith:mage_complex		minecraft:jigsaw, surface_structures	terralith:mage spacing 56/32; 3 biomes: terralith:amethyst_rainforest, terralith:lavender_forest, terralith:moonlight_grove
+structure	terralith:mage_tower		minecraft:jigsaw, surface_structures	terralith:mage spacing 56/32; 4 biomes: terralith:amethyst_canyon, terralith:lavender_valley, terralith:mirage_isles (+1)
+structure	terralith:mage_tower_autumn		minecraft:jigsaw, fluid_springs	terralith:mage spacing 56/32; 1 biomes: terralith:skylands_autumn
+structure	terralith:mage_tower_spring		minecraft:jigsaw, fluid_springs	terralith:mage spacing 56/32; 1 biomes: terralith:skylands_spring
+structure	terralith:mage_tower_summer		minecraft:jigsaw, fluid_springs	terralith:mage spacing 56/32; 1 biomes: terralith:skylands_summer
+structure	terralith:mage_tower_winter		minecraft:jigsaw, fluid_springs	terralith:mage spacing 56/32; 1 biomes: terralith:skylands_winter
+structure	terralith:rubble_desert		minecraft:jigsaw, surface_structures	terralith:rubble spacing 52/40; 4 biomes: minecraft:desert, terralith:ancient_sands, terralith:desert_oasis (+1)
+structure	terralith:rubble_forest		minecraft:jigsaw, surface_structures	terralith:rubble spacing 52/40; 15 biomes: minecraft:birch_forest, minecraft:dark_forest, minecraft:flower_forest (+12)
+structure	terralith:rubble_jungle		minecraft:jigsaw, surface_structures	terralith:rubble spacing 52/40; 8 biomes: minecraft:bamboo_jungle, minecraft:jungle, minecraft:sparse_jungle (+5)
+structure	terralith:rubble_mesa		minecraft:jigsaw, surface_structures	terralith:rubble spacing 52/40; 10 biomes: minecraft:badlands, minecraft:eroded_badlands, minecraft:wooded_badlands (+7)
+structure	terralith:rubble_mountain		minecraft:jigsaw, surface_structures	terralith:rubble spacing 52/40; 10 biomes: minecraft:frozen_peaks, minecraft:jagged_peaks, minecraft:stony_peaks (+7)
+structure	terralith:rubble_taiga		minecraft:jigsaw, surface_structures	terralith:rubble spacing 52/40; 15 biomes: minecraft:grove, minecraft:old_growth_pine_taiga, minecraft:old_growth_spruce_taiga (+12)
+structure	terralith:spire	Spire	minecraft:jigsaw, surface_structures	terralith:rare_dungeon spacing 72/56; 1 biomes: minecraft:frozen_river
+structure	terralith:underground/frosted_dungeon		minecraft:jigsaw, surface_structures	terralith:underground_dungeon spacing 18/12; 1 biomes: terralith:cave/frostfire_caves
+structure	terralith:underground/giant_bee_hive		minecraft:jigsaw, surface_structures	terralith:underground spacing 22/6; 2 biomes: minecraft:lush_caves, terralith:cave/underground_jungle
+structure	terralith:underground/mining_outpost		minecraft:jigsaw, surface_structures	terralith:underground spacing 22/6; 1 biomes: terralith:cave/deep_caves
+structure	terralith:underground/oak_cabin		minecraft:jigsaw, surface_structures	terralith:underground spacing 22/6; 1 biomes: minecraft:lush_caves
+structure	terralith:underground/old_refinery		minecraft:jigsaw, surface_structures	terralith:underground spacing 22/6; 3 biomes: terralith:cave/deep_caves, terralith:cave/fungal_caves, terralith:cave/infested_caves
+structure	terralith:underground/sunken_tower		minecraft:jigsaw, surface_structures	terralith:underground spacing 22/6; 2 biomes: minecraft:lush_caves, terralith:cave/underground_jungle
+structure	terralith:underground/witch_hut		minecraft:jigsaw, surface_structures	in no structure set; 0 biomes:
+structure	terralith:underground_cabin		minecraft:jigsaw, surface_structures	in no structure set; 1 biomes: minecraft:lush_caves
+structure	terralith:valley_lodge		minecraft:jigsaw, surface_structures	terralith:regular spacing 54/30; 2 biomes: terralith:shield_clearing, terralith:valley_clearing
+structure	terralith:witch_hut		minecraft:jigsaw, surface_structures	terralith:regular spacing 54/30; 3 biomes: minecraft:swamp, terralith:ice_marsh, terralith:orchid_swamp

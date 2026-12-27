@@ -1,0 +1,33 @@
+kind	id	name	stats	obtain	used_in
+item	grimsoul:beheading_card	Beheading Card		recipe crafting_shaped×1 [grimsoul:beheading_card]
+item	grimsoul:boss_core_card	Boss Core Card
+item	grimsoul:count_card	Count Card		recipe crafting_shaped×1 [grimsoul:count_card]
+item	grimsoul:damage_card	Damage Card		recipe crafting_shaped×1 [grimsoul:damage_card]
+item	grimsoul:data_core	Reaper Soul Card		recipe crafting_shaped×1 [grimsoul:data_core]	1: grimsoul:simulation_chamber
+item	grimsoul:efficiency_card	Efficiency Card		recipe crafting_shaped×1 [grimsoul:efficiency_card]
+item	grimsoul:energy_cell	Reaper Energy Cell		recipe crafting_shaped×1 [grimsoul:energy_cell]; mined grimsoul:energy_cell
+item	grimsoul:essence_spawner	Reaper Spawner		recipe crafting_shaped×1 [grimsoul:essence_spawner]; mined grimsoul:essence_spawner
+item	grimsoul:fire_aspect_card	Fire Aspect Card		recipe crafting_shaped×1 [grimsoul:fire_aspect_card]
+item	grimsoul:guide_book	Grim Soul Codex		recipe crafting_shapeless×1 [grimsoul:guide_book]
+item	grimsoul:harvest_card	Harvest Card		recipe crafting_shaped×1 [grimsoul:harvest_card]
+item	grimsoul:ignore_light_card	Ignore Light Card		recipe crafting_shaped×1 [grimsoul:ignore_light_card]
+item	grimsoul:ignore_spawn_conditions_card	Ignore Spawn Conditions Card		recipe crafting_shaped×1 [grimsoul:ignore_spawn_conditions_card]
+item	grimsoul:looting_card	Looting Card		recipe crafting_shaped×1 [grimsoul:looting_card]
+item	grimsoul:mob_fan	Reaper Fan		recipe crafting_shaped×1 [grimsoul:mob_fan]; mined grimsoul:mob_fan
+item	grimsoul:no_ai_card	No AI Card		recipe crafting_shaped×1 [grimsoul:no_ai_card]
+item	grimsoul:no_player_needed_card	No Player Needed Card		recipe crafting_shaped×1 [grimsoul:no_player_needed_card]
+item	grimsoul:output_crate	Reaper Output Crate		recipe crafting_shaped×1 [grimsoul:output_crate]; mined grimsoul:output_crate
+item	grimsoul:player_kill_card	Player Kill Card		recipe crafting_shaped×1 [grimsoul:player_kill_card]
+item	grimsoul:range_card	Range Card		recipe crafting_shaped×1 [grimsoul:range_card]
+item	grimsoul:reaper_block	Reaper Block		recipe crafting_shaped×1 [grimsoul:reaper_block]; mined grimsoul:reaper_block
+item	grimsoul:reaper_generator	Reaper Generator		recipe crafting_shaped×1 [grimsoul:reaper_generator]; mined grimsoul:reaper_generator	1: grimsoul:simulation_chamber
+item	grimsoul:reapers_lantern	Reaper's Lantern		recipe crafting_shaped×1 [grimsoul:reapers_lantern]	2: grimpipes:soul_link_from_grim_soul, grimsoul:essence_spawner
+item	grimsoul:settings_card	Settings Card		recipe crafting_shaped×1 [grimsoul:settings_card]
+item	grimsoul:simulation_chamber	Reaper Virtualization Chamber		recipe crafting_shaped×1 [grimsoul:simulation_chamber]; mined grimsoul:simulation_chamber
+item	grimsoul:soul_forge	Soul Forge		recipe crafting_shaped×1 [grimsoul:soul_forge]
+item	grimsoul:soul_forge_casing	Soul Forge Casing		recipe crafting_shaped×1 [grimsoul:soul_forge_casing]	1: grimsoul:soul_forge
+item	grimsoul:soul_steel	Soul Steel		recipe crafting_shapeless×1 [grimsoul:soul_steel]	1: grimsoul:soul_forge_casing
+item	grimsoul:speed_card	Speed Card		recipe crafting_shaped×1 [grimsoul:speed_card]	1: grimpipes:soulforged_upgrade_from_grim_soul
+item	grimsoul:storage_card	Storage Card		recipe crafting_shaped×1 [grimsoul:storage_card]
+item	grimsoul:void_card	Void Card		recipe crafting_shaped×1 [grimsoul:void_card]
+item	grimsoul:xp_tank	Reaper XP Tank		recipe crafting_shaped×1 [grimsoul:xp_tank]; mined grimsoul:xp_tank

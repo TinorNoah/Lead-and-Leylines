@@ -1,0 +1,75 @@
+kind	id	name	stats	obtain	used_in
+item	grimstorage:chemical_cell_copper	Copper Chemical Cell (256 B)		recipe crafting_shaped×1 [grimstorage:chemical_cell_copper]
+item	grimstorage:chemical_cell_diamond	Diamond Chemical Cell (65,536 B)		recipe crafting_shaped×1 [grimstorage:chemical_cell_diamond]
+item	grimstorage:chemical_cell_gold	Gold Chemical Cell (4,096 B)		recipe crafting_shaped×1 [grimstorage:chemical_cell_gold]
+item	grimstorage:chemical_cell_netherite	Netherite Chemical Cell (1M B)		recipe crafting_shaped×1 [grimstorage:chemical_cell_netherite]
+item	grimstorage:chest_link	Chest Link		recipe crafting_shaped×1 [grimstorage:chest_link]; mined grimstorage:chest_link
+item	grimstorage:creative_energy_battery	Creative Energy Battery (infinite FE)
+item	grimstorage:deepslate_soulite_ore	Deepslate Soulite Ore		mined grimstorage:deepslate_soulite_ore	2: grimstorage:soulite_ingot_from_ore_blasting, grimstorage:soulite_ingot_from_ore_smelting
+item	grimstorage:echo_soulite_alloy	Echo Soulite Alloy		recipe crafting_shapeless×1 [grimstorage:echo_soulite_alloy]	22: advanced_ae:eaelargeappupgrade, advanced_ae:smallappupgrade (+20)
+item	grimstorage:echo_soulite_ore	Echo Soulite Ore		mined grimstorage:echo_soulite_ore	2: grimstorage:echo_soulite_shard_from_ore_blasting, grimstorage:echo_soulite_shard_from_ore_smelting
+item	grimstorage:echo_soulite_shard	Echo Soulite Shard		recipe blasting×1, smelting×1 [grimstorage:echo_soulite_shard_from_ore_blasting (+1)]; mined grimstorage:echo_soulite_ore	9: grimstorage:echo_soulite_alloy, grimstorage:quantum_link (+7)
+item	grimstorage:energy_cell_copper	Copper Energy Cell (16M FE)		recipe crafting_shaped×1 [grimstorage:energy_cell_copper]
+item	grimstorage:energy_cell_diamond	Diamond Energy Cell (4B FE)		recipe crafting_shaped×1 [grimstorage:energy_cell_diamond]
+item	grimstorage:energy_cell_gold	Gold Energy Cell (256M FE)		recipe crafting_shaped×1 [grimstorage:energy_cell_gold]
+item	grimstorage:energy_cell_netherite	Netherite Energy Cell (64B FE)		recipe crafting_shaped×1 [grimstorage:energy_cell_netherite]
+item	grimstorage:experience_cell_copper	Copper Experience Cell (100k XP)		recipe crafting_shaped×1 [grimstorage:experience_cell_copper]
+item	grimstorage:experience_cell_diamond	Diamond Experience Cell (50M XP)		recipe crafting_shaped×1 [grimstorage:experience_cell_diamond]
+item	grimstorage:experience_cell_gold	Gold Experience Cell (2M XP)		recipe crafting_shaped×1 [grimstorage:experience_cell_gold]
+item	grimstorage:experience_cell_netherite	Netherite Experience Cell (2B XP)		recipe crafting_shaped×1 [grimstorage:experience_cell_netherite]
+item	grimstorage:export_bus	Export Bus		recipe crafting_shaped×1 [grimstorage:export_bus]; mined grimstorage:export_bus	2: grimstorage:machine_bus, grimstorage:wireless_export_bus
+item	grimstorage:fluid_cell_copper	Copper Fluid Cell (256 B)		recipe crafting_shaped×1 [grimstorage:fluid_cell_copper]
+item	grimstorage:fluid_cell_diamond	Diamond Fluid Cell (65,536 B)		recipe crafting_shaped×1 [grimstorage:fluid_cell_diamond]
+item	grimstorage:fluid_cell_gold	Gold Fluid Cell (4,096 B)		recipe crafting_shaped×1 [grimstorage:fluid_cell_gold]
+item	grimstorage:fluid_cell_netherite	Netherite Fluid Cell (1M B)		recipe crafting_shaped×1 [grimstorage:fluid_cell_netherite]
+item	grimstorage:guide_book	Grim Storage Guide		recipe crafting_shapeless×1 [grimstorage:guide_book]
+item	grimstorage:import_bus	Import Bus		recipe crafting_shaped×1 [grimstorage:import_bus]; mined grimstorage:import_bus	3: grimstorage:chest_link, grimstorage:machine_bus (+1)
+item	grimstorage:infused_soulite	Infused Soulite		recipe grimstorage:infusing×1 [grimstorage:infused_soulite]	29: advanced_ae:eaelargeappupgrade, advanced_ae:smallappupgrade (+27)
+item	grimstorage:machine_bus	Machine Bus		recipe crafting_shaped×1 [grimstorage:machine_bus]; mined grimstorage:machine_bus	1: grimstorage:wireless_machine_bus
+item	grimstorage:netherite_infused_diamond	Netherite Infused Diamond		recipe grimstorage:infusing×1 [grimstorage:netherite_infused_diamond]	1: grimstorage:wireless_range_infinite
+item	grimstorage:network_controller	Network Controller		recipe crafting_shaped×1 [grimstorage:network_controller]; mined grimstorage:network_controller
+item	grimstorage:network_interface	Network Interface		recipe crafting_shaped×1 [grimstorage:network_interface]; mined grimstorage:network_interface	1: grimstorage:processing_interface
+item	grimstorage:network_wrench	Network Wrench		recipe crafting_shapeless×1 [grimstorage:network_wrench]
+item	grimstorage:processing_card	Processing Card		recipe crafting_shapeless×1 [grimstorage:processing_card]	1: grimstorage:machine_bus
+item	grimstorage:processing_interface	Processing Interface		recipe crafting_shaped×1 [grimstorage:processing_interface]; mined grimstorage:processing_interface
+item	grimstorage:quantum_link	Quantum Link		recipe crafting_shaped×1 [grimstorage:quantum_link]; mined grimstorage:quantum_link
+item	grimstorage:raw_soulite	Raw Soulite		recipe crafting_shapeless×1 [grimstorage:raw_soulite_from_block]; mined grimstorage:deepslate_soulite_ore, grimstorage:soul_sand_soulite_ore (+1)	3: grimstorage:raw_soulite_block, grimstorage:soulite_ingot_from_raw_blasting (+1)
+item	grimstorage:raw_soulite_block	Block of Raw Soulite		recipe crafting_shaped×1 [grimstorage:raw_soulite_block]; mined grimstorage:raw_soulite_block	1: grimstorage:raw_soulite_from_block
+item	grimstorage:recipe_card	Recipe Card		recipe crafting_shaped×1 [grimstorage:recipe_card]	1: grimstorage:processing_card
+item	grimstorage:redstone_emitter	Redstone Emitter		recipe crafting_shaped×1 [grimstorage:redstone_emitter]; mined grimstorage:redstone_emitter
+item	grimstorage:singularity_cell	Singularity Cell		recipe crafting_shaped×1 [grimstorage:singularity_cell]
+item	grimstorage:singularity_core	Singularity Core		recipe crafting_shaped×1 [grimstorage:singularity_core]	2: grimstorage:singularity_cell, grimstorage:singularity_terminal
+item	grimstorage:singularity_terminal	Singularity Terminal		recipe crafting_shapeless×1 [grimstorage:singularity_terminal]
+item	grimstorage:soul_assembler	Soul Assembler		recipe crafting_shaped×1 [grimstorage:soul_assembler]; mined grimstorage:soul_assembler
+item	grimstorage:soul_cable	Soul Cable		recipe crafting_shaped×1 [grimstorage:soul_cable]; mined grimstorage:soul_cable	1: grimstorage:chest_link
+item	grimstorage:soul_drive	Soul Drive		recipe crafting_shaped×1 [grimstorage:soul_drive]; mined grimstorage:soul_drive
+item	grimstorage:soul_infuser	Soul Infuser		recipe crafting_shaped×1 [grimstorage:soul_infuser]; mined grimstorage:soul_infuser
+item	grimstorage:soul_sand_soulite_ore	Soul Sand Soulite Ore		mined grimstorage:soul_sand_soulite_ore	2: grimstorage:soulite_ingot_from_ore_blasting, grimstorage:soulite_ingot_from_ore_smelting
+item	grimstorage:soul_terminal	Soul Terminal		recipe crafting_shaped×1 [grimstorage:soul_terminal]; mined grimstorage:soul_terminal	1: grimstorage:wireless_terminal
+item	grimstorage:soul_tether	Soul Tether		recipe crafting_shapeless×1 [grimstorage:soul_tether]
+item	grimstorage:soul_wrench	Soul Wrench		recipe crafting_shaped×1 [grimstorage:soul_wrench]	1: grimstorage:network_wrench
+item	grimstorage:soulite_block	Block of Soulite		recipe crafting_shaped×1 [grimstorage:soulite_block]; mined grimstorage:soulite_block	9: grimstorage:chemical_cell_gold, grimstorage:energy_cell_gold (+7)
+item	grimstorage:soulite_dust	Soulite Dust			3: grimstorage:soulite_ingot_from_dust_blasting, grimstorage:soulite_ingot_from_dust_smelting (+1)
+item	grimstorage:soulite_glass	Soulite Glass		recipe crafting_shaped×1 [grimstorage:soulite_glass]; mined grimstorage:soulite_glass	1: grimstorage:soul_terminal
+item	grimstorage:soulite_ingot	Soulite Ingot		recipe blasting×3, crafting_shaped×1, crafting_shapeless×1, smelting×3 [grimstorage:soulite_ingot_from_block (+7)]	40: advanced_ae:eaelargeappupgrade, advanced_ae:smallappupgrade (+38)
+item	grimstorage:soulite_nugget	Soulite Nugget		recipe crafting_shapeless×1 [grimstorage:soulite_nugget]	4: eternal_starlight:chain_of_souls, grimstorage:recipe_card (+2)
+item	grimstorage:soulite_ore	Soulite Ore		mined grimstorage:soulite_ore	2: grimstorage:soulite_ingot_from_ore_blasting, grimstorage:soulite_ingot_from_ore_smelting
+item	grimstorage:source_cell_copper	Copper Source Cell (10k)		recipe crafting_shaped×1 [grimstorage:source_cell_copper]
+item	grimstorage:source_cell_diamond	Diamond Source Cell (1M)		recipe crafting_shaped×1 [grimstorage:source_cell_diamond]
+item	grimstorage:source_cell_gold	Gold Source Cell (100k)		recipe crafting_shaped×1 [grimstorage:source_cell_gold]
+item	grimstorage:source_cell_netherite	Netherite Source Cell (10M)		recipe crafting_shaped×1 [grimstorage:source_cell_netherite]
+item	grimstorage:speed_upgrade	Speed Upgrade		recipe crafting_shaped×1 [grimstorage:speed_upgrade]
+item	grimstorage:stock_keeper	Stock Keeper		recipe crafting_shaped×1 [grimstorage:stock_keeper]; mined grimstorage:stock_keeper
+item	grimstorage:storage_cell_1m	Diamond Storage Cell (1M)		recipe crafting_shaped×1 [grimstorage:storage_cell_1m]
+item	grimstorage:storage_cell_4k	Copper Storage Cell (4k)		recipe crafting_shaped×1 [grimstorage:storage_cell_4k]
+item	grimstorage:storage_cell_64k	Gold Storage Cell (64k)		recipe crafting_shaped×1 [grimstorage:storage_cell_64k]
+item	grimstorage:storage_cell_64m	Netherite Storage Cell (64M)		recipe crafting_shaped×1 [grimstorage:storage_cell_64m]
+item	grimstorage:void_filter	Void Filter		recipe crafting_shaped×1 [grimstorage:void_filter]; mined grimstorage:void_filter
+item	grimstorage:wireless_export_bus	Wireless Export Bus		recipe crafting_shapeless×1 [grimstorage:wireless_export_bus]; mined grimstorage:wireless_export_bus
+item	grimstorage:wireless_import_bus	Wireless Import Bus		recipe crafting_shapeless×1 [grimstorage:wireless_import_bus]; mined grimstorage:wireless_import_bus
+item	grimstorage:wireless_machine_bus	Wireless Machine Bus		recipe crafting_shapeless×1 [grimstorage:wireless_machine_bus]; mined grimstorage:wireless_machine_bus
+item	grimstorage:wireless_range_high	High Range Card		recipe crafting_shapeless×1 [grimstorage:wireless_range_high]
+item	grimstorage:wireless_range_infinite	Infinite Range Card		recipe crafting_shapeless×1 [grimstorage:wireless_range_infinite]
+item	grimstorage:wireless_range_low	Low Range Card		recipe crafting_shapeless×1 [grimstorage:wireless_range_low]
+item	grimstorage:wireless_range_medium	Medium Range Card		recipe crafting_shapeless×1 [grimstorage:wireless_range_medium]
+item	grimstorage:wireless_terminal	Wireless Terminal		recipe crafting_shaped×1 [grimstorage:wireless_terminal]	1: grimstorage:singularity_terminal

@@ -1,0 +1,7 @@
+kind	id	name	stats	obtain	used_in
+block	anthology:turning_slab_collision	block.anthology.turning_slab_collision	hardness -1
+effect	anthology:contracted	Temporal Contraction
+effect	anthology:dilated	Temporal Dilation
+effect	anthology:inverted	Inverted
+entity-other	anthology:time_dilation_field	Time Dilation Field	misc
+entity-other	anthology:turning_slab	entity.anthology.turning_slab	misc

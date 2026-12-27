@@ -1,0 +1,158 @@
+kind	id	name	stats	obtain	used_in
+block	industrialforegoing:biofuel	block.industrialforegoing.biofuel	hardness 100
+block	industrialforegoing:essence	block.industrialforegoing.essence	hardness 100	recipe industrialforegoingextra:arcane_dragon_egg_forging×1 [industrialforegoingextra:arcane_dragon_egg_forging/egg_1]
+block	industrialforegoing:ether_gas	block.industrialforegoing.ether_gas	hardness 100	recipe industrialforegoing:laser_drill_fluid×1 [industrialforegoing:laser_drill_fluid/ether]
+block	industrialforegoing:fermented_ore_meat	block.industrialforegoing.fermented_ore_meat	hardness 100
+block	industrialforegoing:infinity_backpack_block	block.industrialforegoing.infinity_backpack_block	hardness 5
+block	industrialforegoing:latex	block.industrialforegoing.latex	hardness 100	recipe industrialforegoing:fluid_extractor×9 [industrialforegoing:fluid_extractor/acacia (+8)]
+block	industrialforegoing:meat	block.industrialforegoing.meat	hardness 100
+block	industrialforegoing:raw_ore_meat	block.industrialforegoing.raw_ore_meat	hardness 100
+block	industrialforegoing:sewage	block.industrialforegoing.sewage	hardness 100
+block	industrialforegoing:sludge	block.industrialforegoing.sludge	hardness 100
+entity-other	industrialforegoing:infinity_nuke	Infinity Nuke	misc
+entity-other	industrialforegoing:launcher_projectile_entity	Plunger	misc
+entity-other	industrialforegoing:trident_entity	entity.industrialforegoing.trident_entity	misc
+item	industrialforegoing:animal_baby_separator	Animal Baby Separator		recipe crafting_shaped×1 [industrialforegoing:animal_baby_separator]; mined industrialforegoing:animal_baby_separator
+item	industrialforegoing:animal_feeder	Animal Feeder		recipe crafting_shaped×1 [industrialforegoing:animal_feeder]; mined industrialforegoing:animal_feeder
+item	industrialforegoing:animal_rancher	Animal Rancher		recipe crafting_shaped×1 [industrialforegoing:animal_rancher]; mined industrialforegoing:animal_rancher
+item	industrialforegoing:biofuel_bucket	Biofuel Bucket
+item	industrialforegoing:biofuel_generator	Biofuel Generator		recipe crafting_shaped×1 [industrialforegoing:biofuel_generator]; mined industrialforegoing:biofuel_generator
+item	industrialforegoing:bioreactor	Bioreactor		recipe crafting_shaped×1 [industrialforegoing:bioreactor]; mined industrialforegoing:bioreactor
+item	industrialforegoing:black_laser_lens	Black Laser Lens		recipe crafting_shapeless×1, industrialforegoing:dissolution_chamber×1 [industrialforegoing:dissolution_chamber/black_laser_lens (+1)]	21: industrialforegoing:laser_drill_fluid/darkest_void, industrialforegoing:laser_drill_ore/coal_ore (+19)
+item	industrialforegoing:block_breaker	Block Breaker		recipe crafting_shaped×1 [industrialforegoing:block_breaker]; mined industrialforegoing:block_breaker
+item	industrialforegoing:block_placer	Block Placer		recipe crafting_shaped×1 [industrialforegoing:block_placer]; mined industrialforegoing:block_placer
+item	industrialforegoing:blue_laser_lens	Blue Laser Lens		recipe crafting_shapeless×1, industrialforegoing:dissolution_chamber×1 [industrialforegoing:dissolution_chamber/blue_laser_lens (+1)]	22: industrialforegoing:laser_drill_ore/lapis_ore, industrialforegoing:laser_drill_ore/ores/sapphire (+20)
+item	industrialforegoing:brown_laser_lens	Brown Laser Lens		recipe crafting_shapeless×1, industrialforegoing:dissolution_chamber×1 [industrialforegoing:dissolution_chamber/brown_laser_lens (+1)]	22: industrialforegoing:laser_drill_ore/ancient_debris, industrialforegoing:laser_drill_ore/raw_materials/aluminum (+20)
+item	industrialforegoing:conveyor	Conveyor Belt		recipe crafting_shaped×1 [industrialforegoing:conveyor]; mined industrialforegoing:conveyor	7: industrialforegoing:conveyor_blinking_upgrade, industrialforegoing:conveyor_bouncing_upgrade (+5)
+item	industrialforegoing:conveyor_blinking_upgrade	Blinking Conveyor Upgrade		recipe crafting_shaped×1 [industrialforegoing:conveyor_blinking_upgrade]
+item	industrialforegoing:conveyor_bouncing_upgrade	Bouncing Conveyor Upgrade		recipe crafting_shaped×1 [industrialforegoing:conveyor_bouncing_upgrade]
+item	industrialforegoing:conveyor_detection_upgrade	Detection Conveyor Upgrade		recipe crafting_shaped×1 [industrialforegoing:conveyor_detection_upgrade]
+item	industrialforegoing:conveyor_dropping_upgrade	Dropping Conveyor Upgrade		recipe crafting_shaped×1 [industrialforegoing:conveyor_dropping_upgrade]
+item	industrialforegoing:conveyor_extraction_upgrade	Extraction Conveyor Upgrade		recipe crafting_shaped×1 [industrialforegoing:conveyor_extraction_upgrade]
+item	industrialforegoing:conveyor_insertion_upgrade	Insertion Conveyor Upgrade		recipe crafting_shaped×1 [industrialforegoing:conveyor_insertion_upgrade]
+item	industrialforegoing:conveyor_splitting_upgrade	Splitting Conveyor Upgrade		recipe crafting_shaped×1 [industrialforegoing:conveyor_splitting_upgrade]
+item	industrialforegoing:cyan_laser_lens	Cyan Laser Lens		recipe crafting_shapeless×1, industrialforegoing:dissolution_chamber×1 [industrialforegoing:dissolution_chamber/cyan_laser_lens (+1)]	18: industrialforegoing:laser_lens_black_recolor, industrialforegoing:laser_lens_blue_recolor (+16)
+item	industrialforegoing:diamond_gear	Diamond Gear			26: hephaestus:smeltery/casting/casts/gear_cast, industrialforegoing:bioreactor (+24)
+item	industrialforegoing:dissolution_chamber	Dissolution Chamber		recipe crafting_shaped×1 [industrialforegoing:dissolution_chamber]; mined industrialforegoing:dissolution_chamber	3: industrialforegoing:dissolution_chamber/factory_constructor, industrialforegoingadditional:factory_constructor/upgraded_constructor (+1)
+item	industrialforegoing:dryrubber	Dry Rubber		recipe industrialforegoingadditional:solidifier×1 [industrialforegoingadditional:solidifier/dry_rubber]	1: industrialforegoing:plastic
+item	industrialforegoing:dye_mixer	Dye Mixer		recipe crafting_shaped×1 [industrialforegoing:dye_mixer]; mined industrialforegoing:dye_mixer
+item	industrialforegoing:efficiency_addon_tier_1	Addon: Efficiency Tier 1		recipe industrialforegoing:dissolution_chamber×1 [industrialforegoing:dissolution_chamber/efficiency_addon_tier_1]
+item	industrialforegoing:efficiency_addon_tier_2	Addon: Efficiency Tier 2		recipe industrialforegoing:dissolution_chamber×1 [industrialforegoing:dissolution_chamber/efficiency_addon_tier_2]	1: industrialforegoing:dissolution_chamber/efficiency_addon_3
+item	industrialforegoing:enchantment_applicator	Enchantment Applicator		recipe crafting_shaped×1 [industrialforegoing:enchantment_applicator]; mined industrialforegoing:enchantment_applicator
+item	industrialforegoing:enchantment_extractor	Enchantment Extractor		recipe crafting_shaped×1 [industrialforegoing:enchantment_extractor]; mined industrialforegoing:enchantment_extractor
+item	industrialforegoing:enchantment_factory	Enchantment Factory		recipe crafting_shaped×1 [industrialforegoing:enchantment_factory]; mined industrialforegoing:enchantment_factory
+item	industrialforegoing:enchantment_sorter	Enchantment Sorter		recipe crafting_shaped×1 [industrialforegoing:enchantment_sorter]; mined industrialforegoing:enchantment_sorter
+item	industrialforegoing:essence_bucket	Essence Bucket
+item	industrialforegoing:ether_gas_bucket	Ether Gas Bucket
+item	industrialforegoing:fermentation_station	Fermentation Station		recipe crafting_shaped×1 [industrialforegoing:fermentation_station]; mined industrialforegoing:fermentation_station
+item	industrialforegoing:fermented_ore_meat_bucket	Fermented Ore Meat Bucket
+item	industrialforegoing:fertilizer	Fertilizer			2: industrialforegoing:hydroponic_bed, industrialforegoing:simulated_hydroponic_bed
+item	industrialforegoing:fluid_collector	Fluid Collector		recipe crafting_shaped×1 [industrialforegoing:fluid_collector]; mined industrialforegoing:fluid_collector
+item	industrialforegoing:fluid_extractor	Fluid Extractor		recipe crafting_shaped×1 [industrialforegoing:fluid_extractor]; mined industrialforegoing:fluid_extractor
+item	industrialforegoing:fluid_laser_base	Fluid Laser Base		recipe crafting_shaped×1 [industrialforegoing:fluid_laser_base]; mined industrialforegoing:fluid_laser_base	1: industrialforegoing:dissolution_chamber/simulated_fluid_laser_base
+item	industrialforegoing:fluid_placer	Fluid Placer		recipe crafting_shaped×1 [industrialforegoing:fluid_placer]; mined industrialforegoing:fluid_placer
+item	industrialforegoing:fluid_sieving_machine	Fluid Sieving Machine		recipe crafting_shaped×1 [industrialforegoing:fluid_sieving_machine]; mined industrialforegoing:fluid_sieving_machine
+item	industrialforegoing:fluid_transporter_type	Fluid Transporter		recipe crafting_shaped×1 [industrialforegoing:fluid_transporter_type]
+item	industrialforegoing:gold_gear	Gold Gear			43: ars_unification:crush/modern_industrialization/materials/gold/macerator/gear, hephaestus:smeltery/casting/casts/gear_cast (+41)
+item	industrialforegoing:gray_laser_lens	Gray Laser Lens		recipe crafting_shapeless×1, industrialforegoing:dissolution_chamber×1 [industrialforegoing:dissolution_chamber/gray_laser_lens (+1)]	19: industrialforegoing:laser_drill_ore/raw_materials/silver, industrialforegoing:laser_lens_black_recolor (+17)
+item	industrialforegoing:green_laser_lens	Green Laser Lens		recipe crafting_shapeless×1, industrialforegoing:dissolution_chamber×1 [industrialforegoing:dissolution_chamber/green_laser_lens (+1)]	19: industrialforegoing:laser_drill_ore/ores/peridot, industrialforegoing:laser_lens_black_recolor (+17)
+item	industrialforegoing:hydroponic_bed	Hydroponic Bed		recipe crafting_shaped×1 [industrialforegoing:hydroponic_bed]; mined industrialforegoing:hydroponic_bed
+item	industrialforegoing:hydroponic_simulation_processor	Hydroponic Simulation Processor		recipe crafting_shaped×1 [industrialforegoing:hydroponic_simulation_processor]	1: industrialforegoing:simulated_hydroponic_bed
+item	industrialforegoing:infinity_backpack	Infinity Backpack		recipe crafting_shaped×1 [industrialforegoing:infinity_backpack]
+item	industrialforegoing:infinity_charger	Infinity Charger		recipe crafting_shaped×1 [industrialforegoing:infinity_charger]; mined industrialforegoing:infinity_charger	7: industrialforegoing:dissolution_chamber/energy_addon_1, industrialforegoing:dissolution_chamber/energy_addon_2 (+5)
+item	industrialforegoing:infinity_drill	Infinity Drill	attack_damage +3 any, attack_speed -2.5 any, epicfight_poise:poise_damage +110 mainhand, epicfight_poise:stance_damage +6 mainhand	recipe industrialforegoing:dissolution_chamber×1 [industrialforegoing:dissolution_chamber/infinity_drill]
+item	industrialforegoing:infinity_hammer	Infinity Hammer	attack_damage +11 mainhand, attack_speed -2 mainhand, epicfight_poise:poise_damage +75 mainhand, epicfight_poise:stance_damage +6 mainhand	recipe industrialforegoing:dissolution_chamber×1 [industrialforegoing:dissolution_chamber/infinity_hammer]
+item	industrialforegoing:infinity_launcher	Infinity Launcher	attack_damage +3 any, attack_speed -2.5 any, epicfight_poise:poise_damage +110 mainhand, epicfight_poise:stance_damage +6 mainhand	recipe industrialforegoing:dissolution_chamber×1 [industrialforegoing:dissolution_chamber/infinity_launcher]
+item	industrialforegoing:infinity_nuke	Infinity Nuke	attack_damage +3 any, attack_speed -2.5 any, epicfight_poise:poise_damage +110 mainhand, epicfight_poise:stance_damage +6 mainhand	recipe industrialforegoing:dissolution_chamber×1 [industrialforegoing:dissolution_chamber/infinity_nuke]
+item	industrialforegoing:infinity_saw	Infinity Saw	attack_damage +3 any, attack_speed -2.5 any, epicfight_poise:poise_damage +110 mainhand, epicfight_poise:stance_damage +6 mainhand	recipe industrialforegoing:dissolution_chamber×1 [industrialforegoing:dissolution_chamber/infinity_saw]
+item	industrialforegoing:infinity_trident	Infinity Trident	attack_damage +3 any, attack_speed -2.5 any, epicfight_poise:poise_damage +110 mainhand, epicfight_poise:stance_damage +6 mainhand	recipe industrialforegoing:dissolution_chamber×1 [industrialforegoing:dissolution_chamber/infinity_trident]
+item	industrialforegoing:iron_gear	Iron Gear			30: ars_unification:crush/modern_industrialization/materials/iron/macerator/gear, hephaestus:smeltery/casting/casts/gear_cast (+28)
+item	industrialforegoing:item_transporter_type	Item Transporter		recipe crafting_shaped×1 [industrialforegoing:item_transporter_type]
+item	industrialforegoing:laser_drill	Laser Drill		recipe crafting_shaped×1 [industrialforegoing:laser_drill]; mined industrialforegoing:laser_drill	1: industrialforegoingadditional:factory_constructor/polishing_machine
+item	industrialforegoing:latex_bucket	Latex Bucket
+item	industrialforegoing:latex_processing_unit	Latex Processing Unit		recipe crafting_shaped×1 [industrialforegoing:latex_processing_unit]; mined industrialforegoing:latex_processing_unit
+item	industrialforegoing:light_blue_laser_lens	Light Blue Laser Lens		recipe crafting_shapeless×1, industrialforegoing:dissolution_chamber×1 [industrialforegoing:dissolution_chamber/light_blue_laser_lens (+1)]	20: industrialforegoing:laser_drill_ore/diamond_ore, industrialforegoing:laser_drill_ore/raw_materials/platinum (+18)
+item	industrialforegoing:light_gray_laser_lens	Light Gray Laser Lens		recipe crafting_shapeless×1, industrialforegoing:dissolution_chamber×1 [industrialforegoing:dissolution_chamber/light_gray_laser_lens (+1)]	21: industrialforegoing:laser_drill_ore/ores/fluorite, industrialforegoing:laser_drill_ore/raw_materials/osmium (+19)
+item	industrialforegoing:lime_laser_lens	Lime Laser Lens		recipe crafting_shapeless×1, industrialforegoing:dissolution_chamber×1 [industrialforegoing:dissolution_chamber/lime_laser_lens (+1)]	20: industrialforegoing:laser_drill_ore/emerald_ore, industrialforegoing:laser_drill_ore/raw_materials/uranium (+18)
+item	industrialforegoing:machine_frame_advanced	Advanced Machine Frame		recipe industrialforegoing:dissolution_chamber×1 [industrialforegoing:dissolution_chamber/advanced_machine_frame]; mined industrialforegoing:machine_frame_advanced
+item	industrialforegoing:machine_frame_pity	Pity Machine Frame		recipe crafting_shaped×1 [industrialforegoing:machine_frame_pity]; mined industrialforegoing:machine_frame_pity	1: industrialforegoingadditional:block_detector
+item	industrialforegoing:machine_frame_simple	Simple Machine Frame		recipe industrialforegoing:dissolution_chamber×1 [industrialforegoing:dissolution_chamber/simple_machine_frame]; mined industrialforegoing:machine_frame_simple
+item	industrialforegoing:machine_frame_supreme	Supreme Machine Frame		recipe industrialforegoing:dissolution_chamber×1 [industrialforegoing:dissolution_chamber/supreme_machine_frame]; mined industrialforegoing:machine_frame_supreme	1: industrialforegoing:dissolution_chamber/machine_frame_ultimate
+item	industrialforegoing:machine_settings_copier	Machine Settings Copier		recipe crafting_shaped×1 [industrialforegoing:machine_settings_copier]
+item	industrialforegoing:magenta_laser_lens	Magenta Laser Lens		recipe crafting_shapeless×1, industrialforegoing:dissolution_chamber×1 [industrialforegoing:dissolution_chamber/magenta_laser_lens (+1)]	18: industrialforegoing:laser_lens_black_recolor, industrialforegoing:laser_lens_blue_recolor (+16)
+item	industrialforegoing:marine_fisher	Marine Fisher		recipe crafting_shaped×1 [industrialforegoing:marine_fisher]; mined industrialforegoing:marine_fisher
+item	industrialforegoing:material_stonework_factory	Material StoneWork Factory		recipe crafting_shaped×1 [industrialforegoing:material_stonework_factory]; mined industrialforegoing:material_stonework_factory
+item	industrialforegoing:meat_bucket	Liquid Meat Bucket			1: industrialforegoing:mycelial_meatallurgic
+item	industrialforegoing:meat_feeder	Meat Feeder		recipe crafting_shaped×1 [industrialforegoing:meat_feeder]	1: industrialforegoing:washing_factory
+item	industrialforegoing:mechanical_dirt	Mechanical Dirt		recipe industrialforegoing:dissolution_chamber×1 [industrialforegoing:dissolution_chamber/mechanical_dirt]; mined industrialforegoing:mechanical_dirt
+item	industrialforegoing:mob_crusher	Mob Crusher		recipe crafting_shaped×1 [industrialforegoing:mob_crusher]; mined industrialforegoing:mob_crusher	1: industrialforegoing:dissolution_chamber/simulated_mob_crusher
+item	industrialforegoing:mob_detector	Mob Detector		recipe crafting_shaped×1 [industrialforegoing:mob_detector]; mined industrialforegoing:mob_detector
+item	industrialforegoing:mob_duplicator	Mob Duplicator		recipe crafting_shaped×1 [industrialforegoing:mob_duplicator]; mined industrialforegoing:mob_duplicator	1: industrialforegoing:dissolution_chamber/simulated_mob_duplicator
+item	industrialforegoing:mob_imprisonment_tool	Mob Imprisonment Tool		recipe crafting_shaped×1 [industrialforegoing:mob_imprisonment_tool]	2: industrialforegoing:dissolution_chamber/advanced_mob_imprisonment_tool, industrialforegoing:dissolution_chamber/infinity_launcher
+item	industrialforegoing:mob_slaughter_factory	Mob Slaughter Factory		recipe crafting_shaped×1 [industrialforegoing:mob_slaughter_factory]; mined industrialforegoing:mob_slaughter_factory
+item	industrialforegoing:mycelial_crimed	Crimed Mycelial Generator		recipe crafting_shaped×1 [industrialforegoing:mycelial_crimed]; mined industrialforegoing:mycelial_crimed
+item	industrialforegoing:mycelial_culinary	Culinary Mycelial Generator		recipe crafting_shaped×1 [industrialforegoing:mycelial_culinary]; mined industrialforegoing:mycelial_culinary
+item	industrialforegoing:mycelial_death	Death Mycelial Generator		recipe crafting_shaped×1 [industrialforegoing:mycelial_death]; mined industrialforegoing:mycelial_death
+item	industrialforegoing:mycelial_disenchantment	Disenchantment Mycelial Generator		recipe crafting_shaped×1 [industrialforegoing:mycelial_disenchantment]; mined industrialforegoing:mycelial_disenchantment
+item	industrialforegoing:mycelial_ender	Ender Mycelial Generator		recipe crafting_shaped×1 [industrialforegoing:mycelial_ender]; mined industrialforegoing:mycelial_ender
+item	industrialforegoing:mycelial_explosive	Explosive Mycelial Generator		recipe crafting_shaped×1 [industrialforegoing:mycelial_explosive]; mined industrialforegoing:mycelial_explosive
+item	industrialforegoing:mycelial_frosty	Frosty Mycelial Generator		recipe crafting_shaped×1 [industrialforegoing:mycelial_frosty]; mined industrialforegoing:mycelial_frosty
+item	industrialforegoing:mycelial_furnace	Furnace Mycelial Generator		recipe crafting_shaped×1 [industrialforegoing:mycelial_furnace]; mined industrialforegoing:mycelial_furnace
+item	industrialforegoing:mycelial_halitosis	Halitosis Mycelial Generator		recipe crafting_shaped×1 [industrialforegoing:mycelial_halitosis]; mined industrialforegoing:mycelial_halitosis
+item	industrialforegoing:mycelial_magma	Magma Mycelial Generator		recipe crafting_shaped×1 [industrialforegoing:mycelial_magma]; mined industrialforegoing:mycelial_magma	6: industrialforegoing:dissolution_chamber/energy_addon_1, industrialforegoing:dissolution_chamber/energy_addon_2 (+4)
+item	industrialforegoing:mycelial_meatallurgic	Meatallurgic Mycelial Generator		recipe crafting_shaped×1 [industrialforegoing:mycelial_meatallurgic]; mined industrialforegoing:mycelial_meatallurgic
+item	industrialforegoing:mycelial_netherstar	Netherstar Mycelial Generator		recipe crafting_shaped×1 [industrialforegoing:mycelial_netherstar]; mined industrialforegoing:mycelial_netherstar
+item	industrialforegoing:mycelial_pink	Pink Mycelial Generator		recipe crafting_shaped×1 [industrialforegoing:mycelial_pink]; mined industrialforegoing:mycelial_pink
+item	industrialforegoing:mycelial_potion	Potion Mycelial Generator		recipe crafting_shaped×1 [industrialforegoing:mycelial_potion]; mined industrialforegoing:mycelial_potion
+item	industrialforegoing:mycelial_reactor	Mycelial Reactor		recipe industrialforegoing:dissolution_chamber×1 [industrialforegoing:dissolution_chamber/mycelial_reactor]; mined industrialforegoing:mycelial_reactor
+item	industrialforegoing:mycelial_rocket	Rocket Mycelial Generator		recipe crafting_shaped×1 [industrialforegoing:mycelial_rocket]; mined industrialforegoing:mycelial_rocket
+item	industrialforegoing:mycelial_slimey	Slimey Mycelial Generator		recipe crafting_shaped×1 [industrialforegoing:mycelial_slimey]; mined industrialforegoing:mycelial_slimey
+item	industrialforegoing:orange_laser_lens	Orange Laser Lens		recipe crafting_shapeless×1, industrialforegoing:dissolution_chamber×1 [industrialforegoing:dissolution_chamber/orange_laser_lens (+1)]	20: industrialforegoing:laser_drill_fluid/lava, industrialforegoing:laser_drill_ore/raw_materials/copper (+18)
+item	industrialforegoing:ore_laser_base	Ore Laser Base		recipe crafting_shaped×1 [industrialforegoing:ore_laser_base]; mined industrialforegoing:ore_laser_base	1: industrialforegoing:dissolution_chamber/simulated_ore_laser_base
+item	industrialforegoing:pink_laser_lens	Pink Laser Lens		recipe crafting_shapeless×1, industrialforegoing:dissolution_chamber×1 [industrialforegoing:dissolution_chamber/pink_laser_lens (+1)]	18: industrialforegoing:laser_lens_black_recolor, industrialforegoing:laser_lens_blue_recolor (+16)
+item	industrialforegoing:pink_slime	Pink Slime		recipe crafting_shapeless×1, industrialforegoing:dissolution_chamber×1, industrialforegoingadditional:solidifier×1 [industrialforegoing:dissolution_chamber/pink_slime_ball (+2)]	86: ae_universal_press:universal_press_mega, ars_nouveau:feather_falling_1 (+84)
+item	industrialforegoing:pink_slime_block	Pink Slime Block		recipe crafting_shaped×1 [industrialforegoing:pink_slime_block]; mined industrialforegoing:pink_slime_block	3: industrialforegoing:pink_slime, industrialforegoingadditional:factory_constructor/polishing_machine (+1)
+item	industrialforegoing:pink_slime_bucket	Pink Slime Bucket
+item	industrialforegoing:pink_slime_ingot	Pink Slime Ingot		recipe industrialforegoing:dissolution_chamber×1 [industrialforegoing:dissolution_chamber/pink_slime_ingot]	22: advanced_ae:eaelargeappupgrade, advanced_ae:smallappupgrade (+20)
+item	industrialforegoing:pitiful_generator	Pitiful Generator		recipe crafting_shaped×1 [industrialforegoing:pitiful_generator]; mined industrialforegoing:pitiful_generator
+item	industrialforegoing:plant_fertilizer	Plant Fertilizer		recipe crafting_shaped×1 [industrialforegoing:plant_fertilizer]; mined industrialforegoing:plant_fertilizer
+item	industrialforegoing:plant_gatherer	Plant Gatherer		recipe crafting_shaped×1 [industrialforegoing:plant_gatherer]; mined industrialforegoing:plant_gatherer
+item	industrialforegoing:plant_sower	Plant Sower		recipe crafting_shaped×1 [industrialforegoing:plant_sower]; mined industrialforegoing:plant_sower
+item	industrialforegoing:plastic	Plastic		recipe smelting×1 [industrialforegoing:plastic]	76: appliedsoul:soul_cell_housing, appliedsoul:soul_storage_cell_16k (+74)
+item	industrialforegoing:potion_brewer	Potion Brewer		recipe crafting_shaped×1 [industrialforegoing:potion_brewer]; mined industrialforegoing:potion_brewer
+item	industrialforegoing:processing_addon_tier_1	Addon: Processing Tier 1		recipe industrialforegoing:dissolution_chamber×1 [industrialforegoing:dissolution_chamber/processing_addon_tier_1]
+item	industrialforegoing:processing_addon_tier_2	Addon: Processing Tier 2		recipe industrialforegoing:dissolution_chamber×1 [industrialforegoing:dissolution_chamber/processing_addon_tier_2]	1: industrialforegoing:dissolution_chamber/processing_addon_3
+item	industrialforegoing:purple_laser_lens	Purple Laser Lens		recipe crafting_shapeless×1, industrialforegoing:dissolution_chamber×1 [industrialforegoing:dissolution_chamber/purple_laser_lens (+1)]	20: industrialforegoing:laser_drill_fluid/ether, industrialforegoing:laser_drill_ore/raw_materials/lead (+18)
+item	industrialforegoing:range_addon_tier_0	Addon: Range Tier 1		recipe industrialforegoing:dissolution_chamber×1 [industrialforegoing:dissolution_chamber/range_addon_tier_0]
+item	industrialforegoing:range_addon_tier_1	Addon: Range Tier 2		recipe industrialforegoing:dissolution_chamber×1 [industrialforegoing:dissolution_chamber/range_addon_tier_1]
+item	industrialforegoing:range_addon_tier_10	Addon: Range Tier 11		recipe industrialforegoing:dissolution_chamber×1 [industrialforegoing:dissolution_chamber/range_addon_tier_10]
+item	industrialforegoing:range_addon_tier_11	Addon: Range Tier 12		recipe industrialforegoing:dissolution_chamber×1 [industrialforegoing:dissolution_chamber/range_addon_tier_11]	6: industrialforegoing:dissolution_chamber/infinity_drill, industrialforegoing:dissolution_chamber/infinity_hammer (+4)
+item	industrialforegoing:range_addon_tier_2	Addon: Range Tier 3		recipe industrialforegoing:dissolution_chamber×1 [industrialforegoing:dissolution_chamber/range_addon_tier_2]
+item	industrialforegoing:range_addon_tier_3	Addon: Range Tier 4		recipe industrialforegoing:dissolution_chamber×1 [industrialforegoing:dissolution_chamber/range_addon_tier_3]
+item	industrialforegoing:range_addon_tier_4	Addon: Range Tier 5		recipe industrialforegoing:dissolution_chamber×1 [industrialforegoing:dissolution_chamber/range_addon_tier_4]
+item	industrialforegoing:range_addon_tier_5	Addon: Range Tier 6		recipe industrialforegoing:dissolution_chamber×1 [industrialforegoing:dissolution_chamber/range_addon_tier_5]
+item	industrialforegoing:range_addon_tier_6	Addon: Range Tier 7		recipe industrialforegoing:dissolution_chamber×1 [industrialforegoing:dissolution_chamber/range_addon_tier_6]
+item	industrialforegoing:range_addon_tier_7	Addon: Range Tier 8		recipe industrialforegoing:dissolution_chamber×1 [industrialforegoing:dissolution_chamber/range_addon_tier_7]
+item	industrialforegoing:range_addon_tier_8	Addon: Range Tier 9		recipe industrialforegoing:dissolution_chamber×1 [industrialforegoing:dissolution_chamber/range_addon_tier_8]
+item	industrialforegoing:range_addon_tier_9	Addon: Range Tier 10		recipe industrialforegoing:dissolution_chamber×1 [industrialforegoing:dissolution_chamber/range_addon_tier_9]
+item	industrialforegoing:raw_ore_meat_bucket	Raw Ore Meat Bucket
+item	industrialforegoing:red_laser_lens	Red Laser Lens		recipe crafting_shapeless×1, industrialforegoing:dissolution_chamber×1 [industrialforegoing:dissolution_chamber/red_laser_lens (+1)]	21: industrialforegoing:laser_drill_ore/ores/cinnabar, industrialforegoing:laser_drill_ore/ores/ruby (+19)
+item	industrialforegoing:resourceful_furnace	Resourceful Furnace		recipe crafting_shaped×1 [industrialforegoing:resourceful_furnace]; mined industrialforegoing:resourceful_furnace
+item	industrialforegoing:sewage_bucket	Sewage Bucket
+item	industrialforegoing:sewage_composter	Sewage Composter		recipe crafting_shaped×1 [industrialforegoing:sewage_composter]; mined industrialforegoing:sewage_composter
+item	industrialforegoing:sewer	Sewer		recipe crafting_shaped×1 [industrialforegoing:sewer]; mined industrialforegoing:sewer
+item	industrialforegoing:simulated_hydroponic_bed	Simulated Hydroponic Bed		recipe crafting_shaped×1 [industrialforegoing:simulated_hydroponic_bed]; mined industrialforegoing:simulated_hydroponic_bed
+item	industrialforegoing:sludge_bucket	Sludge Bucket
+item	industrialforegoing:sludge_refiner	Sludge Refiner		recipe crafting_shaped×1 [industrialforegoing:sludge_refiner]; mined industrialforegoing:sludge_refiner
+item	industrialforegoing:speed_addon_tier_1	Addon: Speed Tier 1		recipe industrialforegoing:dissolution_chamber×1 [industrialforegoing:dissolution_chamber/speed_addon_tier_1]
+item	industrialforegoing:speed_addon_tier_2	Addon: Speed Tier 2		recipe industrialforegoing:dissolution_chamber×1 [industrialforegoing:dissolution_chamber/speed_addon_tier_2]	1: industrialforegoing:dissolution_chamber/speed_addon_3
+item	industrialforegoing:spores_recreator	Spores Recreator		recipe crafting_shaped×1 [industrialforegoing:spores_recreator]; mined industrialforegoing:spores_recreator
+item	industrialforegoing:stasis_chamber	Stasis Chamber		recipe crafting_shaped×1 [industrialforegoing:stasis_chamber]; mined industrialforegoing:stasis_chamber	1: industrialforegoingadditional:factory_constructor/solidifier
+item	industrialforegoing:straw	Straw		recipe crafting_shaped×1 [industrialforegoing:straw]
+item	industrialforegoing:transporter	block.industrialforegoing.transporter
+item	industrialforegoing:washing_factory	Washing Factory		recipe crafting_shaped×1 [industrialforegoing:washing_factory]; mined industrialforegoing:washing_factory
+item	industrialforegoing:water_condensator	Water Condensator		recipe crafting_shaped×1 [industrialforegoing:water_condensator]; mined industrialforegoing:water_condensator
+item	industrialforegoing:white_laser_lens	White Laser Lens		recipe crafting_shapeless×3, industrialforegoing:dissolution_chamber×1 [industrialforegoing:dissolution_chamber/white_laser_lens (+3)]	24: industrialforegoing:laser_drill_ore/nether_quartz_ore, industrialforegoing:laser_drill_ore/raw_materials/iridium (+22)
+item	industrialforegoing:wither_builder	Wither Builder		recipe crafting_shaped×1 [industrialforegoing:wither_builder]; mined industrialforegoing:wither_builder
+item	industrialforegoing:world_transporter_type	World Transporter		recipe crafting_shaped×1 [industrialforegoing:world_transporter_type]
+item	industrialforegoing:yellow_laser_lens	Yellow Laser Lens		recipe crafting_shapeless×1, industrialforegoing:dissolution_chamber×1 [industrialforegoing:dissolution_chamber/yellow_laser_lens (+1)]	22: industrialforegoing:laser_drill_ore/glowstone, industrialforegoing:laser_drill_ore/ores/niter (+20)

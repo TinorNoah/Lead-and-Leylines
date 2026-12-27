@@ -1,0 +1,15 @@
+kind	id	name	stats	obtain	used_in
+item	smartstock:alchemy_nozzle	Alchemy Nozzle		recipe crafting_shaped×1 [smartstock:alchemy_nozzle]
+item	smartstock:crop_farmer	Auto Farmer		recipe crafting_shaped×1 [smartstock:crop_farmer]; mined smartstock:crop_farmer
+item	smartstock:item_display	Item Display		recipe crafting_shaped×1 [smartstock:item_display]; mined smartstock:item_display
+item	smartstock:linking_tool	Linking Tool		recipe crafting_shaped×1 [smartstock:linking_tool]
+item	smartstock:me_bridge	ME Bridge		recipe crafting_shaped×1 [smartstock:me_bridge]; mined smartstock:me_bridge
+item	smartstock:range_upgrade_copper	Range Upgrade (Copper)		recipe crafting_shaped×1 [smartstock:range_upgrade_copper]	1: smartstock:range_upgrade_gold
+item	smartstock:range_upgrade_diamond	Range Upgrade (Diamond)		recipe crafting_shaped×1 [smartstock:range_upgrade_diamond]	1: smartstock:range_upgrade_netherite
+item	smartstock:range_upgrade_gold	Range Upgrade (Gold)		recipe crafting_shaped×1 [smartstock:range_upgrade_gold]	1: smartstock:range_upgrade_diamond
+item	smartstock:range_upgrade_netherite	Range Upgrade (Netherite)		recipe crafting_shapeless×1 [smartstock:range_upgrade_netherite]
+item	smartstock:stock_terminal	Stock Terminal		recipe crafting_shaped×1 [smartstock:stock_terminal]; mined smartstock:stock_terminal	1: smartstock:wireless_terminal
+item	smartstock:storage_hub	Storage Hub		recipe crafting_shaped×1 [smartstock:storage_hub]; mined smartstock:storage_hub
+item	smartstock:water_drain	Water Drain		recipe crafting_shaped×1 [smartstock:water_drain]; mined smartstock:water_drain
+item	smartstock:water_faucet	Water Faucet		recipe crafting_shaped×1 [smartstock:water_faucet]; mined smartstock:water_faucet
+item	smartstock:wireless_terminal	Wireless Terminal		recipe crafting_shaped×1 [smartstock:wireless_terminal]; mined smartstock:wireless_terminal

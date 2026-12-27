@@ -1,0 +1,6 @@
+kind	id	name	stats	obtain	used_in
+structure	dungeons_arise_seven_seas:corsair_corvette		minecraft:jigsaw, surface_structures	dungeons_arise_seven_seas:minor_structures spacing 136/120; 16 biomes: biomeswevegone:dead_sea, biomeswevegone:lush_stacks, minecraft:cold_ocean (+13)
+structure	dungeons_arise_seven_seas:pirate_junk		minecraft:jigsaw, surface_structures	dungeons_arise_seven_seas:minor_structures spacing 136/120; 16 biomes: biomeswevegone:dead_sea, biomeswevegone:lush_stacks, minecraft:cold_ocean (+13)
+structure	dungeons_arise_seven_seas:small_yacht		minecraft:jigsaw, surface_structures	dungeons_arise_seven_seas:minor_structures spacing 136/120; 16 biomes: biomeswevegone:dead_sea, biomeswevegone:lush_stacks, minecraft:cold_ocean (+13)
+structure	dungeons_arise_seven_seas:unicorn_galleon		minecraft:jigsaw, surface_structures	dungeons_arise_seven_seas:minor_structures spacing 136/120; 16 biomes: biomeswevegone:dead_sea, biomeswevegone:lush_stacks, minecraft:cold_ocean (+13)
+structure	dungeons_arise_seven_seas:victory_frigate		minecraft:jigsaw, surface_structures	dungeons_arise_seven_seas:minor_structures spacing 136/120; 16 biomes: biomeswevegone:dead_sea, biomeswevegone:lush_stacks, minecraft:cold_ocean (+13)

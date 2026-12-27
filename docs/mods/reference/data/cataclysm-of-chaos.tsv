@@ -1,0 +1,3 @@
+kind	id	name	stats	obtain	used_in
+item	cataclysm_of_chaos:tombstone_ubee	Tombstone: ubee		mined cataclysm_of_chaos:tombstone_ubee
+structure	cataclysm_of_chaos:grave_ubee		minecraft:jigsaw, surface_structures	cataclysm_of_chaos:grave_ubee spacing 180/20; 1 biomes: minecraft:cherry_grove

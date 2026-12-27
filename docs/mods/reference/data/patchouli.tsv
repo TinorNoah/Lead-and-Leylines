@@ -1,0 +1,2 @@
+kind	id	name	stats	obtain	used_in
+item	patchouli:guide_book	Guide Book		recipe crafting_shaped×1, crafting_shapeless×11 [animal_pen:guide_book (+11)]; loot modulargolems:golem_guide

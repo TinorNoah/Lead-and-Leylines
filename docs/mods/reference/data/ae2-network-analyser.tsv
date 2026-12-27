@@ -1,0 +1,3 @@
+kind	id	name	stats	obtain	used_in
+item	ae2netanalyser:network_analyser	ME Network Analyzer		recipe crafting_shaped×1 [ae2netanalyser:analyser]
+item	ae2netanalyser:tick_analyser	ME Tick Profiler

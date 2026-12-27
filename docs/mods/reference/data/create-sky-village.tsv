@@ -1,0 +1,3 @@
+kind	id	name	stats	obtain	used_in
+structure	create_sky_village:highwind_village		create_sky_village:chunk_safe_template_grid, surface_structures	create_sky_village:highwind_village spacing 192/64; 297 biomes: ars_elemental:blazing_forest, ars_elemental:cascading_forest, ars_elemental:flashing_forest (+294)
+structure	create_sky_village:skyvillage		create_sky_village:chunk_safe_template_grid, surface_structures	create_sky_village:skyvillage spacing 256/64; 297 biomes: ars_elemental:blazing_forest, ars_elemental:cascading_forest, ars_elemental:flashing_forest (+294)
