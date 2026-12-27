@@ -1,0 +1,68 @@
+kind	id	name	stats	obtain	used_in
+entity	endermanoverhaul:axolotl_pet_enderman	Axolotl Pet Enderman	creature, health 30, damage 8
+entity	endermanoverhaul:badlands_enderman	Badlands Enderman	monster, health 40, damage 8	spawns in 14 biomes: biomeswevegone:red_rock_peaks, biomeswevegone:red_rock_valley, biomeswevegone:rugged_badlands (+11)	loot endermanoverhaul:entities/badlands_enderman
+entity	endermanoverhaul:cave_enderman	Cave Enderman	monster, health 40, damage 6	spawns in 111 biomes: ars_elemental:blazing_forest, ars_elemental:cascading_forest, ars_elemental:flashing_forest (+108)	loot endermanoverhaul:entities/cave_enderman
+entity	endermanoverhaul:coral_enderman	Coral Enderman	monster, health 30, damage 6	spawns in 1 biomes: minecraft:warm_ocean	loot endermanoverhaul:entities/coral_enderman
+entity	endermanoverhaul:crimson_forest_enderman	Crimson Forest Enderman	monster, health 30, damage 8	spawns in 5 biomes: betternether:crimson_glowing_woods, betternether:crimson_pinewood, betternether:nether_swampland (+2)	loot endermanoverhaul:entities/crimson_forest_enderman
+entity	endermanoverhaul:dark_oak_enderman	Dark Oak Enderman	monster, health 50, damage 8	spawns in 17 biomes: ars_elemental:blazing_forest, ars_elemental:cascading_forest, ars_elemental:flashing_forest (+14)	loot endermanoverhaul:entities/dark_oak_enderman
+entity	endermanoverhaul:desert_enderman	Desert Enderman	monster, health 40, damage 6	spawns in 8 biomes: minecraft:desert, regions_unexplored:joshua_desert, regions_unexplored:outback (+5)	loot endermanoverhaul:entities/desert_enderman
+entity	endermanoverhaul:end_enderman	End Enderman	monster, health 40, damage 10	spawns in 38 biomes: betterend:amber_land, betterend:blossoming_spires, betterend:chorus_forest (+35)	loot endermanoverhaul:entities/end_enderman
+entity	endermanoverhaul:end_islands_enderman	End Islands Enderman	monster, health 80, damage 10	spawns in 17 biomes: betterend:amber_land, betterend:chorus_forest, betterend:dry_shrubland (+14)	loot endermanoverhaul:entities/end_islands_enderman
+entity	endermanoverhaul:flower_fields_enderman	Flower Fields Enderman	creature, health 20, damage 1	spawns in 18 biomes: minecraft:cherry_grove, minecraft:flower_forest, minecraft:meadow (+15)	loot endermanoverhaul:entities/flower_fields_enderman
+entity	endermanoverhaul:hammerhead_pet_enderman	Hammerhead Pet Enderman	creature, health 50, damage 6
+entity	endermanoverhaul:ice_spikes_enderman	Ice Spikes Enderman	monster, health 60, damage 8	spawns in 1 biomes: minecraft:ice_spikes	loot endermanoverhaul:entities/ice_spikes_enderman
+entity	endermanoverhaul:mushroom_fields_enderman	Mushroom Fields Enderman	creature, health 40, damage 1		loot endermanoverhaul:entities/mushroom_fields_enderman
+entity	endermanoverhaul:nether_wastes_enderman	Nether Wastes Enderman	monster, health 40, damage 7	spawns in 1 biomes: minecraft:nether_wastes	loot endermanoverhaul:entities/nether_wastes_enderman
+entity	endermanoverhaul:pet_enderman	Pet Enderman	creature, health 40, damage 7
+entity	endermanoverhaul:savanna_enderman	Savanna Enderman	monster, health 40, damage 7	spawns in 17 biomes: biomeswevegone:araucaria_savanna, biomeswevegone:baobab_savanna, biomeswevegone:ironwood_gour (+14)	loot endermanoverhaul:entities/savanna_enderman
+entity	endermanoverhaul:scarab	Scarab	monster, health 4, damage 2
+entity	endermanoverhaul:snowy_enderman	Snowy Enderman	monster, health 35, damage 6	spawns in 16 biomes: minecraft:snowy_plains, regions_unexplored:cold_boreal_taiga, regions_unexplored:frozen_tundra (+13)	loot endermanoverhaul:entities/snowy_enderman
+entity	endermanoverhaul:soulsand_valley_enderman	Soulsand Valley Enderman	monster, health 30, damage 10	spawns in 6 biomes: betternether:nether_grasslands, betternether:poor_nether_grasslands, betternether:soul_plain (+3)	loot endermanoverhaul:entities/soulsand_valley_enderman
+entity	endermanoverhaul:spirit	Spirit	monster, health 2, damage 2
+entity	endermanoverhaul:swamp_enderman	Swamp Enderman	monster, health 50, damage 7	spawns in 12 biomes: ars_elemental:cascading_forest, biomeswevegone:bayou, biomeswevegone:cypress_swamplands (+9)	loot endermanoverhaul:entities/swamp_enderman
+entity	endermanoverhaul:warped_forest_enderman	Warped Forest Enderman	monster, health 50, damage 6	spawns in 6 biomes: betternether:bone_reef, betternether:nether_jungle, betternether:old_warped_woods (+3)	loot endermanoverhaul:entities/warped_forest_enderman
+entity	endermanoverhaul:windswept_hills_enderman	Windswept Hills Enderman	monster, health 50, damage 8	spawns in 1 biomes: minecraft:windswept_hills	loot endermanoverhaul:entities/windswept_hills_enderman
+entity-other	endermanoverhaul:ancient_pearl	Ancient Pearl	misc
+entity-other	endermanoverhaul:bubble_pearl	Bubble Pearl	misc
+entity-other	endermanoverhaul:corrupted_pearl	Corrupted Pearl	misc
+entity-other	endermanoverhaul:crimson_pearl	Crimson Pearl	misc
+entity-other	endermanoverhaul:ender_bullet	Ender Bullet	misc
+entity-other	endermanoverhaul:icy_pearl	Icy Pearl	misc
+entity-other	endermanoverhaul:soul_pearl	Soul Pearl	misc
+entity-other	endermanoverhaul:summoner_pearl	Summoner Pearl	misc
+entity-other	endermanoverhaul:warped_pearl	Warped Pearl	misc
+item	endermanoverhaul:ancient_pearl	Ancient Pearl		loot endermanoverhaul:entities/end_islands_enderman	158: ae2:misc/fluixpearl, ae2:transform/entangled_singularity_from_pearl (+156)
+item	endermanoverhaul:badlands_enderman_spawn_egg	Badlands Enderman Spawn Egg
+item	endermanoverhaul:badlands_hood	Badlands Hood	durability 165, armor +5 chest, armor_toughness +0 chest, epicfight_poise:poise +20 chest	loot endermanoverhaul:entities/badlands_enderman
+item	endermanoverhaul:bubble_pearl	Bubble Pearl		loot endermanoverhaul:entities/coral_enderman	158: ae2:misc/fluixpearl, ae2:transform/entangled_singularity_from_pearl (+156)
+item	endermanoverhaul:cave_enderman_spawn_egg	Cave Enderman Spawn Egg
+item	endermanoverhaul:coral_enderman_spawn_egg	Coral Enderman Spawn Egg
+item	endermanoverhaul:corrupted_blade	Corrupted Blade	durability 250, attack_damage +5 mainhand, attack_speed -2.4 mainhand, epicfight_poise:poise_damage +110 mainhand, epicfight_poise:stance_damage +6 mainhand	recipe crafting_shaped×1 [endermanoverhaul:corrupted_blade]
+item	endermanoverhaul:corrupted_pearl	Corrupted Pearl		loot endermanoverhaul:entities/end_enderman	158: ae2:misc/fluixpearl, ae2:transform/entangled_singularity_from_pearl (+156)
+item	endermanoverhaul:corrupted_shield	Corrupted Shield	durability 672, epicfight:stamina -4 mainhand, epicfight:stamina -4 offhand, epicfight_poise:poise +30 mainhand, epicfight_poise:poise +30 offhand	recipe crafting_shaped×1 [endermanoverhaul:corrupted_shield]
+item	endermanoverhaul:crimson_forest_enderman_spawn_egg	Crimson Forest Enderman Spawn Egg
+item	endermanoverhaul:crimson_pearl	Crimson Pearl		loot endermanoverhaul:entities/crimson_forest_enderman	158: ae2:misc/fluixpearl, ae2:transform/entangled_singularity_from_pearl (+156)
+item	endermanoverhaul:dark_oak_enderman_spawn_egg	Dark Oak Enderman Spawn Egg
+item	endermanoverhaul:desert_enderman_spawn_egg	Desert Enderman Spawn Egg
+item	endermanoverhaul:end_enderman_spawn_egg	End Enderman Spawn Egg
+item	endermanoverhaul:end_islands_enderman_spawn_egg	End Islands Enderman Spawn Egg
+item	endermanoverhaul:enderman_tooth	Enderman Tooth		loot endermanoverhaul:entities/end_enderman	2: endermanoverhaul:corrupted_blade, endermanoverhaul:corrupted_shield
+item	endermanoverhaul:flower_fields_enderman_spawn_egg	Flower Fields Enderman Spawn Egg
+item	endermanoverhaul:ice_spikes_enderman_spawn_egg	Ice Spikes Enderman Spawn Egg
+item	endermanoverhaul:icy_pearl	Icy Pearl		loot endermanoverhaul:entities/ice_spikes_enderman, endermanoverhaul:entities/snowy_enderman	158: ae2:misc/fluixpearl, ae2:transform/entangled_singularity_from_pearl (+156)
+item	endermanoverhaul:mushroom_fields_enderman_spawn_egg	Mushroom Fields Enderman Spawn Egg
+item	endermanoverhaul:nether_wastes_enderman_spawn_egg	Nether Wastes Enderman Spawn Egg
+item	endermanoverhaul:savanna_enderman_spawn_egg	Savanna Enderman Spawn Egg
+item	endermanoverhaul:savanna_hood	Savanna Hood	durability 165, armor +5 chest, armor_toughness +0 chest, epicfight_poise:poise +20 chest	loot endermanoverhaul:entities/savanna_enderman
+item	endermanoverhaul:scarab_spawn_egg	Scarab Spawn Egg
+item	endermanoverhaul:snowy_enderman_spawn_egg	Snowy Enderman Spawn Egg
+item	endermanoverhaul:snowy_hood	Snowy Hood	durability 165, armor +5 chest, armor_toughness +0 chest, epicfight_poise:poise +20 chest	loot endermanoverhaul:entities/snowy_enderman
+item	endermanoverhaul:soul_pearl	Soul Pearl		loot endermanoverhaul:entities/soulsand_valley_enderman	158: ae2:misc/fluixpearl, ae2:transform/entangled_singularity_from_pearl (+156)
+item	endermanoverhaul:soulsand_valley_enderman_spawn_egg	Soulsand Valley Enderman Spawn Egg
+item	endermanoverhaul:spirit_spawn_egg	Spirit Spawn Egg
+item	endermanoverhaul:summoner_pearl	Summoner Pearl		loot endermanoverhaul:entities/swamp_enderman, endermanoverhaul:entities/windswept_hills_enderman	158: ae2:misc/fluixpearl, ae2:transform/entangled_singularity_from_pearl (+156)
+item	endermanoverhaul:swamp_enderman_spawn_egg	Swamp Enderman Spawn Egg
+item	endermanoverhaul:tiny_skull	Tiny Skull		loot endermanoverhaul:entities/badlands_enderman
+item	endermanoverhaul:warped_forest_enderman_spawn_egg	Warped Forest Enderman Spawn Egg
+item	endermanoverhaul:warped_pearl	Warped Pearl		loot endermanoverhaul:entities/warped_forest_enderman	158: ae2:misc/fluixpearl, ae2:transform/entangled_singularity_from_pearl (+156)
+item	endermanoverhaul:windswept_hills_enderman_spawn_egg	Windswept Hills Enderman Spawn Egg

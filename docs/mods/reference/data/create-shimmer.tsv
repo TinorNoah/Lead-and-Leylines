@@ -1,0 +1,27 @@
+kind	id	name	stats	obtain	used_in
+block	create_shimmer:carminite_solution	Carminite Solution	hardness 100	recipe create:mixing×1 [create_shimmer:mixing/carminite_solution_from_ore]
+block	create_shimmer:fiery_tear	Fiery Tear	hardness 100	recipe create:emptying×1, create:mixing×2 [create_shimmer:emptying/fiery_tear (+2)]
+block	create_shimmer:shimmer	Shimmer	hardness 100	recipe create:emptying×2, create:mixing×1 [create_shimmer:emptying/shimmer_bucket (+2)]
+effect	create_shimmer:shimmer	Shimmer
+item	create_shimmer:blaze_uncrafter	Blaze Uncrafter		recipe smithing_transform×1 [create_shimmer:blaze_uncrafter]; mined create_shimmer:blaze_uncrafter
+item	create_shimmer:carminite_solution_bucket	Carminite Solution Bucket			1: industrialforegoingextra:shaped/big_dissolution_chamber
+item	create_shimmer:castle_door	Castle Door		recipe crafting_shaped×1 [create_shimmer:crafting/castle_door]; mined create_shimmer:castle_door	4: create_shimmer:crafting/blue_castle_door, create_shimmer:crafting/pink_castle_door (+2)
+item	create_shimmer:charm_of_shimmer_1	Charm of Shimmer I		recipe create:filling×1 [create_shimmer:filling/charm_of_shimmer_1]	1: create_shimmer:crafting/charm_of_shimmer_2
+item	create_shimmer:charm_of_shimmer_2	Charm of Shimmer II		recipe crafting_shaped×1 [create_shimmer:crafting/charm_of_shimmer_2]
+item	create_shimmer:charm_of_shimmer_base	Charm of Shimmer Base		recipe create:compacting×1 [create_shimmer:compacting/charm_of_shimmer_base]	1: create_shimmer:filling/charm_of_shimmer_1
+item	create_shimmer:fiery_tear_bucket	Fiery Tear Bucket			1: industrialforegoingextra:shaped/big_dissolution_chamber
+item	create_shimmer:magic_soil	Magic Soil		recipe create:filling×1 [create_shimmer:filling/magic_soil]; mined create_shimmer:magic_soil
+item	create_shimmer:ominous_campfire	Ominous Campfire		recipe crafting_shaped×1, create_shimmer:glooming×1 [create_shimmer:crafting/ominous_campfire (+1)]
+item	create_shimmer:raw_knightmetal	Raw Knightmetal		recipe create:mixing×1 [create_shimmer:mixing/raw_knightmetal]	2: create_shimmer:blasting/raw_knightmetal, create_shimmer:smelting/raw_knightmetal
+item	create_shimmer:shimmer_axe	Shimmer Axe	durability 2.14748e+09, attack_damage +6 mainhand, attack_speed -3 mainhand, epicfight:stamina -3 mainhand, epicfight_poise:poise_damage +200 mainhand, epicfight_poise:stance_damage +10 mainhand	recipe crafting_shaped×1 [create_shimmer:crafting/shimmer_block_axe]
+item	create_shimmer:shimmer_block	Block of Shimmer		recipe crafting_shaped×2, create:compacting×1 [create_shimmer:compacting/shimmer_block (+2)]; mined create_shimmer:shimmer_block	5: create_shimmer:crafting/shimmer_block_axe, create_shimmer:crafting/shimmer_block_pickaxe (+3)
+item	create_shimmer:shimmer_bucket	Shimmer Bucket			3: create_connected:item_application/transmutation_catalyst_from_empty, create_shimmer:emptying/shimmer_bucket (+1)
+item	create_shimmer:shimmer_crystal	Shimmer Crystal
+item	create_shimmer:shimmer_nugget	Shimmer Nugget		recipe crafting_shapeless×1 [create_shimmer:crafting/shimmer_block_to_nugget]	6: create_shimmer:blaze_uncrafter_template, create_shimmer:crafting/shimmer_block_axe (+4)
+item	create_shimmer:shimmer_package	Shimmer Package
+item	create_shimmer:shimmer_pickaxe	Shimmer Pickaxe	durability 2.14748e+09, attack_damage +1 mainhand, attack_speed -2.8 mainhand, epicfight:stamina -1.5 mainhand, epicfight_poise:poise_damage +150 mainhand, epicfight_poise:stance_damage +8 mainhand	recipe crafting_shaped×1 [create_shimmer:crafting/shimmer_block_pickaxe]
+item	create_shimmer:shimmer_reagent	Shimmer Reagent		recipe create:filling×1 [create_shimmer:filling/shimmer_reagent]	6: create_shimmer:crafting/shimmer_block_reagent, create_shimmer:emptying/shimmer_reagent (+4)
+item	create_shimmer:shimmer_shovel	Shimmer Shovel	durability 2.14748e+09, attack_damage +1.5 mainhand, attack_speed -3 mainhand, epicfight:stamina -3 mainhand, epicfight_poise:poise_damage +200 mainhand, epicfight_poise:stance_damage +10 mainhand	recipe crafting_shaped×1 [create_shimmer:crafting/shimmer_block_shovel]
+item	create_shimmer:shimmer_sword	Shimmer Sword	durability 2.14748e+09, attack_damage +3 mainhand, attack_speed -2.4 mainhand, epicfight_poise:poise_damage +110 mainhand, epicfight_poise:stance_damage +6 mainhand	recipe crafting_shaped×1 [create_shimmer:crafting/shimmer_block_sword]
+item	create_shimmer:thorn_flour	Thorn Flour		recipe create:crushing×3 [create_shimmer:crushing/deadrock_powder_from_cracked (+2)]	3: create_shimmer:compacting/castle_brick, create_shimmer:compacting/charm_of_shimmer_base (+1)
+item	create_shimmer:uncrafter_template	Smithing Template		recipe crafting_shaped×1 [create_shimmer:blaze_uncrafter_template]; loot twilightforest:chests/tower_enchanting, twilightforest:chests/tower_foyer, twilightforest:chests/tower_library (+3)	2: create_shimmer:blaze_uncrafter, create_shimmer:blaze_uncrafter_template

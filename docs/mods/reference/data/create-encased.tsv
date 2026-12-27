@@ -1,0 +1,782 @@
+kind	id	name	stats	obtain	used_in
+block	createcasing:andesite_encased_andesite_fluid_pipe	Andesite Encased Andesite Fluid Pipe	hardness 3
+block	createcasing:andesite_encased_brass_fluid_pipe	Andesite Encased Brass Fluid Pipe	hardness 3
+block	createcasing:andesite_encased_fluid_pipe	Andesite Encased Fluid Pipe	hardness 3
+block	createcasing:andesite_encased_zinc_fluid_pipe	Andesite Encased Zinc Fluid Pipe	hardness 3
+block	createcasing:andesite_glass_fluid_pipe	Andesite Glass Fluid Pipe	hardness 3
+block	createcasing:brass_encased_andesite_fluid_pipe	Brass Encased Andesite Fluid Pipe	hardness 3
+block	createcasing:brass_encased_brass_fluid_pipe	Brass Encased Brass Fluid Pipe	hardness 3
+block	createcasing:brass_encased_fluid_pipe	Brass Encased Fluid Pipe	hardness 3
+block	createcasing:brass_encased_zinc_fluid_pipe	Brass Encased Zinc Fluid Pipe	hardness 3
+block	createcasing:brass_glass_fluid_pipe	Brass Glass Fluid Pipe	hardness 3
+block	createcasing:copper_encased_andesite_fluid_pipe	Copper Encased Andesite Fluid Pipe	hardness 3
+block	createcasing:copper_encased_brass_fluid_pipe	Copper Encased Brass Fluid Pipe	hardness 3
+block	createcasing:copper_encased_zinc_fluid_pipe	Copper Encased Zinc Fluid Pipe	hardness 3
+block	createcasing:creative_encased_andesite_fluid_pipe	Creative Encased Andesite Fluid Pipe	hardness 3
+block	createcasing:creative_encased_brass_fluid_pipe	Creative Encased Brass Fluid Pipe	hardness 3
+block	createcasing:creative_encased_fluid_pipe	Creative Encased Fluid Pipe	hardness 3
+block	createcasing:creative_encased_zinc_fluid_pipe	Creative Encased Zinc Fluid Pipe	hardness 3
+block	createcasing:industrial_iron_encased_andesite_fluid_pipe	Industrial Iron Encased Andesite Fluid Pipe	hardness 3
+block	createcasing:industrial_iron_encased_brass_fluid_pipe	Industrial Iron Encased Brass Fluid Pipe	hardness 3
+block	createcasing:industrial_iron_encased_fluid_pipe	Industrial Iron Encased Fluid Pipe	hardness 3
+block	createcasing:industrial_iron_encased_zinc_fluid_pipe	Industrial Iron Encased Zinc Fluid Pipe	hardness 3
+block	createcasing:railway_encased_andesite_fluid_pipe	Train Encased Andesite Fluid Pipe	hardness 3
+block	createcasing:railway_encased_brass_fluid_pipe	Train Encased Brass Fluid Pipe	hardness 3
+block	createcasing:railway_encased_fluid_pipe	Train Encased Fluid Pipe	hardness 3
+block	createcasing:railway_encased_zinc_fluid_pipe	Train Encased Zinc Fluid Pipe	hardness 3
+block	createcasing:refined_radiance_encased_andesite_fluid_pipe	Refined Radiance Encased Andesite Fluid Pipe	hardness 3
+block	createcasing:refined_radiance_encased_brass_fluid_pipe	Refined Radiance Encased Brass Fluid Pipe	hardness 3
+block	createcasing:refined_radiance_encased_fluid_pipe	Refined Radiance Encased Fluid Pipe	hardness 3
+block	createcasing:refined_radiance_encased_zinc_fluid_pipe	Refined Radiance Encased Zinc Fluid Pipe	hardness 3
+block	createcasing:shadow_steel_encased_andesite_fluid_pipe	Shadow Steel Encased Andesite Fluid Pipe	hardness 3
+block	createcasing:shadow_steel_encased_brass_fluid_pipe	Shadow Steel Encased Brass Fluid Pipe	hardness 3
+block	createcasing:shadow_steel_encased_fluid_pipe	Shadow Steel Encased Fluid Pipe	hardness 3
+block	createcasing:shadow_steel_encased_zinc_fluid_pipe	Shadow Steel Encased Zinc Fluid Pipe	hardness 3
+block	createcasing:weathered_iron_encased_andesite_fluid_pipe	Weathered Iron Encased Andesite Fluid Pipe	hardness 3
+block	createcasing:weathered_iron_encased_brass_fluid_pipe	Weathered Iron Encased Brass Fluid Pipe	hardness 3
+block	createcasing:weathered_iron_encased_fluid_pipe	Weathered Iron Encased Fluid Pipe	hardness 3
+block	createcasing:weathered_iron_encased_zinc_fluid_pipe	Weathered Iron Encased Zinc Fluid Pipe	hardness 3
+block	createcasing:zinc_encased_andesite_fluid_pipe	Zinc Encased Andesite Fluid Pipe	hardness 3
+block	createcasing:zinc_encased_brass_fluid_pipe	Zinc Encased Brass Fluid Pipe	hardness 3
+block	createcasing:zinc_encased_fluid_pipe	Zinc Encased Fluid Pipe	hardness 3
+block	createcasing:zinc_encased_zinc_fluid_pipe	Zinc Encased Zinc Fluid Pipe	hardness 3
+block	createcasing:zinc_glass_fluid_pipe	Zinc Glass Fluid Pipe	hardness 3
+item	createcasing:acacia_cogwheel	Acacia Cogwheel		mined createcasing:acacia_cogwheel, createcasing:andesite_encased_acacia_cogwheel (+9)
+item	createcasing:acacia_large_cogwheel	Acacia Large Cogwheel		recipe crafting_shapeless×1, create:deploying×1 [createcasing:crafting/large_cogwheels/acacia_manual_only (+1)]; mined createcasing:acacia_large_cogwheel, createcasing:andesite_encased_acacia_large_cogwheel (+9)
+item	createcasing:acacia_shaft	Acacia Shaft		recipe crafting_shaped×1 [createcasing:crafting/shafts/acacia]; mined createcasing:acacia_shaft, createcasing:andesite_encased_acacia_shaft (+9)
+item	createcasing:andesite_automatic_clutch	Andesite Automatic Clutch		recipe crafting_shapeless×2, create:deploying×1 [createcasing:crafting/auto_clutch (+2)]; mined createcasing:andesite_automatic_clutch
+item	createcasing:andesite_cogwheel	Andesite Cogwheel		recipe crafting_shapeless×1, create:deploying×1 [createcasing:crafting/cogwheels/andesite_manual_only (+1)]; mined createcasing:andesite_cogwheel, createcasing:andesite_encased_andesite_cogwheel (+9)
+item	createcasing:andesite_configurable_gearbox	Andesite Configurable Gearbox		recipe crafting_shaped×1, crafting_shapeless×1, create:deploying×1 [createcasing:crafting/configurable_gearbox (+2)]; mined createcasing:andesite_configurable_gearbox
+item	createcasing:andesite_encased_acacia_cogwheel	Andesite Encased Acacia Cogwheel
+item	createcasing:andesite_encased_acacia_large_cogwheel	Andesite Encased Acacia Large Cogwheel
+item	createcasing:andesite_encased_acacia_shaft	Andesite Encased Acacia Shaft
+item	createcasing:andesite_encased_andesite_cogwheel	Andesite Encased Andesite Cogwheel
+item	createcasing:andesite_encased_andesite_large_cogwheel	Andesite Encased Andesite Large Cogwheel
+item	createcasing:andesite_encased_bamboo_cogwheel	Andesite Encased Bamboo Cogwheel
+item	createcasing:andesite_encased_bamboo_large_cogwheel	Andesite Encased Bamboo Large Cogwheel
+item	createcasing:andesite_encased_bamboo_shaft	Andesite Encased Bamboo Shaft
+item	createcasing:andesite_encased_birch_cogwheel	Andesite Encased Birch Cogwheel
+item	createcasing:andesite_encased_birch_large_cogwheel	Andesite Encased Birch Large Cogwheel
+item	createcasing:andesite_encased_birch_shaft	Andesite Encased Birch Shaft
+item	createcasing:andesite_encased_brass_cogwheel	Andesite Encased Brass Cogwheel
+item	createcasing:andesite_encased_brass_large_cogwheel	Andesite Encased Brass Large Cogwheel
+item	createcasing:andesite_encased_brass_shaft	Andesite Encased Brass Shaft
+item	createcasing:andesite_encased_cherry_cogwheel	Andesite Encased Cherry Cogwheel
+item	createcasing:andesite_encased_cherry_large_cogwheel	Andesite Encased Cherry Large Cogwheel
+item	createcasing:andesite_encased_cherry_shaft	Andesite Encased Cherry Shaft
+item	createcasing:andesite_encased_copper_cogwheel	Andesite Encased Copper Cogwheel
+item	createcasing:andesite_encased_copper_large_cogwheel	Andesite Encased Copper Large Cogwheel
+item	createcasing:andesite_encased_copper_shaft	Andesite Encased Copper Shaft
+item	createcasing:andesite_encased_crimson_cogwheel	Andesite Encased Crimson Cogwheel
+item	createcasing:andesite_encased_crimson_large_cogwheel	Andesite Encased Crimson Large Cogwheel
+item	createcasing:andesite_encased_crimson_shaft	Andesite Encased Crimson Shaft
+item	createcasing:andesite_encased_dark_oak_cogwheel	Andesite Encased Dark Oak Cogwheel
+item	createcasing:andesite_encased_dark_oak_large_cogwheel	Andesite Encased Dark Oak Large Cogwheel
+item	createcasing:andesite_encased_dark_oak_shaft	Andesite Encased Dark Oak Shaft
+item	createcasing:andesite_encased_glass_shaft	Andesite Encased Glass Shaft
+item	createcasing:andesite_encased_jungle_cogwheel	Andesite Encased Jungle Cogwheel
+item	createcasing:andesite_encased_jungle_large_cogwheel	Andesite Encased Jungle Large Cogwheel
+item	createcasing:andesite_encased_jungle_shaft	Andesite Encased Jungle Shaft
+item	createcasing:andesite_encased_mangrove_cogwheel	Andesite Encased Mangrove Cogwheel
+item	createcasing:andesite_encased_mangrove_large_cogwheel	Andesite Encased Mangrove Large Cogwheel
+item	createcasing:andesite_encased_mangrove_shaft	Andesite Encased Mangrove Shaft
+item	createcasing:andesite_encased_mldeg_shaft	Andesite Encased MLDEG Shaft
+item	createcasing:andesite_encased_oak_cogwheel	Andesite Encased Oak Cogwheel
+item	createcasing:andesite_encased_oak_large_cogwheel	Andesite Encased Oak Large Cogwheel
+item	createcasing:andesite_encased_oak_shaft	Andesite Encased Oak Shaft
+item	createcasing:andesite_encased_spruce_shaft	Andesite Encased Spruce Shaft
+item	createcasing:andesite_encased_warped_cogwheel	Andesite Encased Warped Cogwheel
+item	createcasing:andesite_encased_warped_large_cogwheel	Andesite Encased Warped Large Cogwheel
+item	createcasing:andesite_encased_warped_shaft	Andesite Encased Warped Shaft
+item	createcasing:andesite_encased_zinc_cogwheel	Andesite Encased Zinc Cogwheel
+item	createcasing:andesite_encased_zinc_large_cogwheel	Andesite Encased Zinc Large Cogwheel
+item	createcasing:andesite_encased_zinc_shaft	Andesite Encased Zinc Shaft
+item	createcasing:andesite_fluid_pipe	Andesite Fluid Pipe		recipe crafting_shapeless×1, create:deploying×1 [createcasing:crafting/fluid_pipes/andesite_manual_only (+1)]; mined createcasing:andesite_encased_andesite_fluid_pipe, createcasing:andesite_fluid_pipe (+10)
+item	createcasing:andesite_fluid_tank	Andesite Fluid Tank		recipe crafting_shapeless×1, create:deploying×1 [createcasing:crafting/fluid_tanks/andesite_manual_only (+1)]; mined createcasing:andesite_fluid_tank
+item	createcasing:andesite_fluid_valve	Andesite Fluid Valve		recipe crafting_shapeless×1, create:deploying×1 [createcasing:crafting/fluid_valves/andesite_manual_only (+1)]; mined createcasing:andesite_fluid_valve
+item	createcasing:andesite_hose_pulley	Andesite Hose Pulley		recipe crafting_shapeless×1, create:deploying×1 [createcasing:crafting/hose_pulleys/andesite_manual_only (+1)]; mined createcasing:andesite_hose_pulley
+item	createcasing:andesite_item_drain	Andesite Item Drain		recipe crafting_shapeless×1, create:deploying×1 [createcasing:crafting/item_drains/andesite_manual_only (+1)]; mined createcasing:andesite_item_drain
+item	createcasing:andesite_large_cogwheel	Andesite Large Cogwheel		recipe crafting_shapeless×1, create:deploying×1 [createcasing:crafting/large_cogwheels/andesite_manual_only (+1)]; mined createcasing:andesite_encased_andesite_large_cogwheel, createcasing:andesite_large_cogwheel (+9)
+item	createcasing:andesite_mechanical_pump	Andesite Mechanical Pump		recipe crafting_shapeless×1, create:deploying×1 [createcasing:crafting/mechanical_pumps/andesite_manual_only (+1)]; mined createcasing:andesite_mechanical_pump
+item	createcasing:andesite_portable_fluid_interface	Andesite Portable Fluid Interface		recipe crafting_shapeless×1, create:deploying×1 [createcasing:crafting/portable_fluid_interfaces/andesite_manual_only (+1)]; mined createcasing:andesite_portable_fluid_interface
+item	createcasing:andesite_sheet	Andesite Alloy Sheet		recipe create:pressing×1 [createcasing:pressing/andesite_alloy]	81: createcasing:crafting/auto_clutches/andesite_manual_only, createcasing:crafting/chain_conveyors/andesite_manual_only (+79)
+item	createcasing:andesite_smart_fluid_pipe	Andesite Smart Fluid Pipe		recipe crafting_shapeless×1, create:deploying×1 [createcasing:crafting/smart_fluid_pipes/andesite_manual_only (+1)]; mined createcasing:andesite_smart_fluid_pipe
+item	createcasing:andesite_spout	Andesite Spout		recipe crafting_shapeless×1, create:deploying×1 [createcasing:crafting/spouts/andesite_manual_only (+1)]; mined createcasing:andesite_spout
+item	createcasing:andesite_steam_engine	Andesite Steam Engine		recipe crafting_shapeless×1, create:deploying×1 [createcasing:crafting/steam_engines/andesite_manual_only (+1)]; mined createcasing:andesite_steam_engine
+item	createcasing:andesite_steam_whistle	Andesite Steam Whistle		recipe crafting_shapeless×1, create:deploying×1 [createcasing:crafting/steam_whistles/andesite_manual_only (+1)]; mined createcasing:andesite_steam_whistle
+item	createcasing:andesite_valve_handle	Andesite Valve Handle		mined createcasing:andesite_valve_handle
+item	createcasing:bamboo_cogwheel	Bamboo Cogwheel		mined createcasing:andesite_encased_bamboo_cogwheel, createcasing:bamboo_cogwheel (+9)
+item	createcasing:bamboo_large_cogwheel	Bamboo Large Cogwheel		recipe crafting_shapeless×1, create:deploying×1 [createcasing:crafting/large_cogwheels/bamboo_manual_only (+1)]; mined createcasing:andesite_encased_bamboo_large_cogwheel, createcasing:bamboo_large_cogwheel (+9)
+item	createcasing:bamboo_shaft	Bamboo Shaft		recipe crafting_shaped×1 [createcasing:crafting/shafts/bamboo]; mined createcasing:andesite_encased_bamboo_shaft, createcasing:bamboo_shaft (+9)
+item	createcasing:birch_cogwheel	Birch Cogwheel		mined createcasing:andesite_encased_birch_cogwheel, createcasing:birch_cogwheel (+9)
+item	createcasing:birch_large_cogwheel	Birch Large Cogwheel		recipe crafting_shapeless×1, create:deploying×1 [createcasing:crafting/large_cogwheels/birch_manual_only (+1)]; mined createcasing:andesite_encased_birch_large_cogwheel, createcasing:birch_large_cogwheel (+9)
+item	createcasing:birch_shaft	Birch Shaft		recipe crafting_shaped×1 [createcasing:crafting/shafts/birch]; mined createcasing:andesite_encased_birch_shaft, createcasing:birch_shaft (+9)
+item	createcasing:brass_adjustable_chain_gearshift	Brass Adjustable Chain Gearshift		recipe crafting_shapeless×1, create:deploying×1 [createcasing:crafting/chain_gearshifts/brass_manual_only (+1)]; mined createcasing:brass_adjustable_chain_gearshift
+item	createcasing:brass_automatic_clutch	Brass Automatic Clutch		recipe crafting_shapeless×1, create:deploying×1 [createcasing:crafting/auto_clutches/brass_manual_only (+1)]; mined createcasing:brass_automatic_clutch
+item	createcasing:brass_chain_conveyor	Brass Chain Conveyor		recipe crafting_shapeless×1, create:deploying×1 [createcasing:crafting/chain_conveyors/brass_manual_only (+1)]; mined createcasing:brass_chain_conveyor
+item	createcasing:brass_clutch	Brass Clutch		recipe crafting_shapeless×1, create:deploying×1 [createcasing:crafting/clutches/brass_manual_only (+1)]; mined createcasing:brass_clutch
+item	createcasing:brass_cogwheel	Brass Cogwheel		recipe crafting_shapeless×1, create:deploying×1 [createcasing:crafting/cogwheels/brass_manual_only (+1)]; mined createcasing:andesite_encased_brass_cogwheel, createcasing:brass_cogwheel (+9)
+item	createcasing:brass_configurable_gearbox	Brass Configurable Gearbox		recipe crafting_shapeless×1, create:deploying×1 [createcasing:crafting/configurable_gearboxes/brass_manual_only (+1)]; mined createcasing:brass_configurable_gearbox
+item	createcasing:brass_deployer	Brass Deployer		recipe crafting_shapeless×1, create:deploying×1 [createcasing:crafting/deployers/brass_manual_only (+1)]; mined createcasing:brass_deployer
+item	createcasing:brass_depot	Brass Depot		recipe crafting_shapeless×1, create:deploying×1 [createcasing:crafting/depots/brass_manual_only (+1)]; mined createcasing:brass_depot
+item	createcasing:brass_encased_acacia_cogwheel	Brass Encased Acacia Cogwheel
+item	createcasing:brass_encased_acacia_large_cogwheel	Brass Encased Acacia Large Cogwheel
+item	createcasing:brass_encased_acacia_shaft	Brass Encased Acacia Shaft
+item	createcasing:brass_encased_andesite_cogwheel	Brass Encased Andesite Cogwheel
+item	createcasing:brass_encased_andesite_large_cogwheel	Brass Encased Andesite Large Cogwheel
+item	createcasing:brass_encased_bamboo_cogwheel	Brass Encased Bamboo Cogwheel
+item	createcasing:brass_encased_bamboo_large_cogwheel	Brass Encased Bamboo Large Cogwheel
+item	createcasing:brass_encased_bamboo_shaft	Brass Encased Bamboo Shaft
+item	createcasing:brass_encased_birch_cogwheel	Brass Encased Birch Cogwheel
+item	createcasing:brass_encased_birch_large_cogwheel	Brass Encased Birch Large Cogwheel
+item	createcasing:brass_encased_birch_shaft	Brass Encased Birch Shaft
+item	createcasing:brass_encased_brass_cogwheel	Brass Encased Brass Cogwheel
+item	createcasing:brass_encased_brass_large_cogwheel	Brass Encased Brass Large Cogwheel
+item	createcasing:brass_encased_brass_shaft	Brass Encased Brass Shaft
+item	createcasing:brass_encased_chain_drive	Brass Encased Chain Drive		recipe crafting_shapeless×1, create:deploying×1 [createcasing:crafting/chain_drives/brass_manual_only (+1)]; mined createcasing:brass_encased_chain_drive
+item	createcasing:brass_encased_cherry_cogwheel	Brass Encased Cherry Cogwheel
+item	createcasing:brass_encased_cherry_large_cogwheel	Brass Encased Cherry Large Cogwheel
+item	createcasing:brass_encased_cherry_shaft	Brass Encased Cherry Shaft
+item	createcasing:brass_encased_copper_cogwheel	Brass Encased Copper Cogwheel
+item	createcasing:brass_encased_copper_large_cogwheel	Brass Encased Copper Large Cogwheel
+item	createcasing:brass_encased_copper_shaft	Brass Encased Copper Shaft
+item	createcasing:brass_encased_crimson_cogwheel	Brass Encased Crimson Cogwheel
+item	createcasing:brass_encased_crimson_large_cogwheel	Brass Encased Crimson Large Cogwheel
+item	createcasing:brass_encased_crimson_shaft	Brass Encased Crimson Shaft
+item	createcasing:brass_encased_dark_oak_cogwheel	Brass Encased Dark Oak Cogwheel
+item	createcasing:brass_encased_dark_oak_large_cogwheel	Brass Encased Dark Oak Large Cogwheel
+item	createcasing:brass_encased_dark_oak_shaft	Brass Encased Dark Oak Shaft
+item	createcasing:brass_encased_fan	Brass Encased Fan		recipe crafting_shapeless×1, create:deploying×1 [createcasing:crafting/encased_fans/brass_manual_only (+1)]; mined createcasing:brass_encased_fan
+item	createcasing:brass_encased_glass_shaft	Brass Encased Glass Shaft
+item	createcasing:brass_encased_jungle_cogwheel	Brass Encased Jungle Cogwheel
+item	createcasing:brass_encased_jungle_large_cogwheel	Brass Encased Jungle Large Cogwheel
+item	createcasing:brass_encased_jungle_shaft	Brass Encased Jungle Shaft
+item	createcasing:brass_encased_mangrove_cogwheel	Brass Encased Mangrove Cogwheel
+item	createcasing:brass_encased_mangrove_large_cogwheel	Brass Encased Mangrove Large Cogwheel
+item	createcasing:brass_encased_mangrove_shaft	Brass Encased Mangrove Shaft
+item	createcasing:brass_encased_mldeg_shaft	Brass Encased MLDEG Shaft
+item	createcasing:brass_encased_oak_cogwheel	Brass Encased Oak Cogwheel
+item	createcasing:brass_encased_oak_large_cogwheel	Brass Encased Oak Large Cogwheel
+item	createcasing:brass_encased_oak_shaft	Brass Encased Oak Shaft
+item	createcasing:brass_encased_spruce_shaft	Brass Encased Spruce Shaft
+item	createcasing:brass_encased_warped_cogwheel	Brass Encased Warped Cogwheel
+item	createcasing:brass_encased_warped_large_cogwheel	Brass Encased Warped Large Cogwheel
+item	createcasing:brass_encased_warped_shaft	Brass Encased Warped Shaft
+item	createcasing:brass_encased_zinc_cogwheel	Brass Encased Zinc Cogwheel
+item	createcasing:brass_encased_zinc_large_cogwheel	Brass Encased Zinc Large Cogwheel
+item	createcasing:brass_encased_zinc_shaft	Brass Encased Zinc Shaft
+item	createcasing:brass_fluid_pipe	Brass Fluid Pipe		recipe crafting_shapeless×1, create:deploying×1 [createcasing:crafting/fluid_pipes/brass_manual_only (+1)]; mined createcasing:andesite_encased_brass_fluid_pipe, createcasing:brass_encased_brass_fluid_pipe (+10)
+item	createcasing:brass_fluid_tank	Brass Fluid Tank		recipe crafting_shapeless×1, create:deploying×1 [createcasing:crafting/fluid_tanks/brass_manual_only (+1)]; mined createcasing:brass_fluid_tank
+item	createcasing:brass_fluid_valve	Brass Fluid Valve		recipe crafting_shapeless×1, create:deploying×1 [createcasing:crafting/fluid_valves/brass_manual_only (+1)]; mined createcasing:brass_fluid_valve
+item	createcasing:brass_gearbox	Brass Gearbox		recipe crafting_shapeless×2, create:deploying×1 [createcasing:crafting/gearboxes/brass_from_vertical (+2)]; mined createcasing:brass_gearbox	1: createcasing:crafting/gearboxes/brass_vertical
+item	createcasing:brass_gearshift	Brass Gearshift		recipe crafting_shapeless×1, create:deploying×1 [createcasing:crafting/gearshifts/brass_manual_only (+1)]; mined createcasing:brass_gearshift
+item	createcasing:brass_hose_pulley	Brass Hose Pulley		recipe crafting_shapeless×1, create:deploying×1 [createcasing:crafting/hose_pulleys/brass_manual_only (+1)]; mined createcasing:brass_hose_pulley
+item	createcasing:brass_item_drain	Brass Item Drain		recipe crafting_shapeless×1, create:deploying×1 [createcasing:crafting/item_drains/brass_manual_only (+1)]; mined createcasing:brass_item_drain
+item	createcasing:brass_large_cogwheel	Brass Large Cogwheel		recipe crafting_shapeless×1, create:deploying×1 [createcasing:crafting/large_cogwheels/brass_manual_only (+1)]; mined createcasing:andesite_encased_brass_large_cogwheel, createcasing:brass_encased_brass_large_cogwheel (+9)
+item	createcasing:brass_mechanical_drill	Brass Mechanical Drill		recipe crafting_shapeless×1, create:deploying×1 [createcasing:crafting/drills/brass_manual_only (+1)]; mined createcasing:brass_mechanical_drill
+item	createcasing:brass_mechanical_harvester	Brass Mechanical Harvester		recipe crafting_shapeless×1, create:deploying×1 [createcasing:crafting/harvesters/brass_manual_only (+1)]; mined createcasing:brass_mechanical_harvester
+item	createcasing:brass_mechanical_plough	Brass Mechanical Plough		recipe crafting_shapeless×1, create:deploying×1 [createcasing:crafting/ploughs/brass_manual_only (+1)]; mined createcasing:brass_mechanical_plough
+item	createcasing:brass_mechanical_pump	Brass Mechanical Pump		recipe crafting_shapeless×1, create:deploying×1 [createcasing:crafting/mechanical_pumps/brass_manual_only (+1)]; mined createcasing:brass_mechanical_pump
+item	createcasing:brass_mechanical_roller	Brass Mechanical Roller		recipe crafting_shapeless×1, create:deploying×1 [createcasing:crafting/rollers/brass_manual_only (+1)]; mined createcasing:brass_mechanical_roller
+item	createcasing:brass_mechanical_saw	Brass Mechanical Saw		recipe crafting_shapeless×1, create:deploying×1 [createcasing:crafting/saws/brass_manual_only (+1)]; mined createcasing:brass_mechanical_saw
+item	createcasing:brass_mixer	Brass Mixer		recipe crafting_shapeless×1, create:deploying×1 [createcasing:crafting/mixers/brass_manual_only (+1)]; mined createcasing:brass_mixer
+item	createcasing:brass_portable_fluid_interface	Brass Portable Fluid Interface		recipe crafting_shapeless×1, create:deploying×1 [createcasing:crafting/portable_fluid_interfaces/brass_manual_only (+1)]; mined createcasing:brass_portable_fluid_interface
+item	createcasing:brass_portable_storage_interface	Brass Portable Storage Interface		recipe crafting_shapeless×1, create:deploying×1 [createcasing:crafting/storage_interfaces/brass_manual_only (+1)]; mined createcasing:brass_portable_storage_interface
+item	createcasing:brass_press	Brass Press		recipe crafting_shapeless×1, create:deploying×1 [createcasing:crafting/presses/brass_manual_only (+1)]; mined createcasing:brass_press
+item	createcasing:brass_shaft	Brass Shaft		recipe crafting_shapeless×1, create:cutting×1, create:deploying×1 [createcasing:crafting/shafts/brass_manual_only (+2)]; mined createcasing:andesite_encased_brass_shaft, createcasing:brass_encased_brass_shaft (+9)
+item	createcasing:brass_smart_fluid_pipe	Brass Smart Fluid Pipe		recipe crafting_shapeless×1, create:deploying×1 [createcasing:crafting/smart_fluid_pipes/brass_manual_only (+1)]; mined createcasing:brass_smart_fluid_pipe
+item	createcasing:brass_spout	Brass Spout		recipe crafting_shapeless×1, create:deploying×1 [createcasing:crafting/spouts/brass_manual_only (+1)]; mined createcasing:brass_spout
+item	createcasing:brass_steam_engine	Brass Steam Engine		recipe crafting_shapeless×1, create:deploying×1 [createcasing:crafting/steam_engines/brass_manual_only (+1)]; mined createcasing:brass_steam_engine
+item	createcasing:brass_steam_whistle	Brass Steam Whistle		recipe crafting_shapeless×1, create:deploying×1 [createcasing:crafting/steam_whistles/brass_manual_only (+1)]; mined createcasing:brass_steam_whistle
+item	createcasing:brass_valve_handle	Brass Valve Handle		mined createcasing:brass_valve_handle
+item	createcasing:cherry_cogwheel	Cherry Cogwheel		mined createcasing:andesite_encased_cherry_cogwheel, createcasing:brass_encased_cherry_cogwheel (+9)
+item	createcasing:cherry_large_cogwheel	Cherry Large Cogwheel		recipe crafting_shapeless×1, create:deploying×1 [createcasing:crafting/large_cogwheels/cherry_manual_only (+1)]; mined createcasing:andesite_encased_cherry_large_cogwheel, createcasing:brass_encased_cherry_large_cogwheel (+9)
+item	createcasing:cherry_shaft	Cherry Shaft		recipe crafting_shaped×1 [createcasing:crafting/shafts/cherry]; mined createcasing:andesite_encased_cherry_shaft, createcasing:brass_encased_cherry_shaft (+9)
+item	createcasing:chorium_ingot	Chorium Ingot		recipe create:sequenced_assembly×1 [createcasing:sequenced_assembly/chorium_ingot]	14: advanced_ae:eaelargeappupgrade, advanced_ae:smallappupgrade (+12)
+item	createcasing:chorium_sheet	Chorium Sheet		recipe create:pressing×1 [createcasing:pressing/chorium]	2: hephaestus:smeltery/casting/casts/plate_cast, reinhardtshbm:coil_copper_torus
+item	createcasing:copper_adjustable_chain_gearshift	Copper Adjustable Chain Gearshift		recipe crafting_shapeless×1, create:deploying×1 [createcasing:crafting/chain_gearshifts/copper_manual_only (+1)]; mined createcasing:copper_adjustable_chain_gearshift
+item	createcasing:copper_automatic_clutch	Copper Automatic Clutch		recipe crafting_shapeless×1, create:deploying×1 [createcasing:crafting/auto_clutches/copper_manual_only (+1)]; mined createcasing:copper_automatic_clutch
+item	createcasing:copper_chain_conveyor	Copper Chain Conveyor		recipe crafting_shapeless×1, create:deploying×1 [createcasing:crafting/chain_conveyors/copper_manual_only (+1)]; mined createcasing:copper_chain_conveyor
+item	createcasing:copper_clutch	Copper Clutch		recipe crafting_shapeless×1, create:deploying×1 [createcasing:crafting/clutches/copper_manual_only (+1)]; mined createcasing:copper_clutch
+item	createcasing:copper_cogwheel	Copper Cogwheel		recipe crafting_shapeless×1, create:deploying×1 [createcasing:crafting/cogwheels/copper_manual_only (+1)]; mined createcasing:andesite_encased_copper_cogwheel, createcasing:brass_encased_copper_cogwheel (+9)
+item	createcasing:copper_configurable_gearbox	Copper Configurable Gearbox		recipe crafting_shapeless×1, create:deploying×1 [createcasing:crafting/configurable_gearboxes/copper_manual_only (+1)]; mined createcasing:copper_configurable_gearbox
+item	createcasing:copper_deployer	Copper Deployer		recipe crafting_shapeless×1, create:deploying×1 [createcasing:crafting/deployers/copper_manual_only (+1)]; mined createcasing:copper_deployer
+item	createcasing:copper_depot	Copper Depot		recipe crafting_shapeless×1, create:deploying×1 [createcasing:crafting/depots/copper_manual_only (+1)]; mined createcasing:copper_depot
+item	createcasing:copper_encased_acacia_cogwheel	Copper Encased Acacia Cogwheel
+item	createcasing:copper_encased_acacia_large_cogwheel	Copper Encased Acacia Large Cogwheel
+item	createcasing:copper_encased_acacia_shaft	Copper Encased Acacia Shaft
+item	createcasing:copper_encased_andesite_cogwheel	Copper Encased Andesite Cogwheel
+item	createcasing:copper_encased_andesite_large_cogwheel	Copper Encased Andesite Large Cogwheel
+item	createcasing:copper_encased_bamboo_cogwheel	Copper Encased Bamboo Cogwheel
+item	createcasing:copper_encased_bamboo_large_cogwheel	Copper Encased Bamboo Large Cogwheel
+item	createcasing:copper_encased_bamboo_shaft	Copper Encased Bamboo Shaft
+item	createcasing:copper_encased_birch_cogwheel	Copper Encased Birch Cogwheel
+item	createcasing:copper_encased_birch_large_cogwheel	Copper Encased Birch Large Cogwheel
+item	createcasing:copper_encased_birch_shaft	Copper Encased Birch Shaft
+item	createcasing:copper_encased_brass_cogwheel	Copper Encased Brass Cogwheel
+item	createcasing:copper_encased_brass_large_cogwheel	Copper Encased Brass Large Cogwheel
+item	createcasing:copper_encased_brass_shaft	Copper Encased Brass Shaft
+item	createcasing:copper_encased_chain_drive	Copper Encased Chain Drive		recipe crafting_shapeless×1, create:deploying×1 [createcasing:crafting/chain_drives/copper_manual_only (+1)]; mined createcasing:copper_encased_chain_drive
+item	createcasing:copper_encased_cherry_cogwheel	Copper Encased Cherry Cogwheel
+item	createcasing:copper_encased_cherry_large_cogwheel	Copper Encased Cherry Large Cogwheel
+item	createcasing:copper_encased_cherry_shaft	Copper Encased Cherry Shaft
+item	createcasing:copper_encased_cogwheel	Copper Encased Cogwheel
+item	createcasing:copper_encased_copper_cogwheel	Copper Encased Copper Cogwheel
+item	createcasing:copper_encased_copper_large_cogwheel	Copper Encased Copper Large Cogwheel
+item	createcasing:copper_encased_copper_shaft	Copper Encased Copper Shaft
+item	createcasing:copper_encased_crimson_cogwheel	Copper Encased Crimson Cogwheel
+item	createcasing:copper_encased_crimson_large_cogwheel	Copper Encased Crimson Large Cogwheel
+item	createcasing:copper_encased_crimson_shaft	Copper Encased Crimson Shaft
+item	createcasing:copper_encased_dark_oak_cogwheel	Copper Encased Dark Oak Cogwheel
+item	createcasing:copper_encased_dark_oak_large_cogwheel	Copper Encased Dark Oak Large Cogwheel
+item	createcasing:copper_encased_dark_oak_shaft	Copper Encased Dark Oak Shaft
+item	createcasing:copper_encased_fan	Copper Encased Fan		recipe crafting_shapeless×1, create:deploying×1 [createcasing:crafting/encased_fans/copper_manual_only (+1)]; mined createcasing:copper_encased_fan
+item	createcasing:copper_encased_glass_shaft	Copper Encased Glass Shaft
+item	createcasing:copper_encased_jungle_cogwheel	Copper Encased Jungle Cogwheel
+item	createcasing:copper_encased_jungle_large_cogwheel	Copper Encased Jungle Large Cogwheel
+item	createcasing:copper_encased_jungle_shaft	Copper Encased Jungle Shaft
+item	createcasing:copper_encased_large_cogwheel	Copper Encased Large Cogwheel
+item	createcasing:copper_encased_mangrove_cogwheel	Copper Encased Mangrove Cogwheel
+item	createcasing:copper_encased_mangrove_large_cogwheel	Copper Encased Mangrove Large Cogwheel
+item	createcasing:copper_encased_mangrove_shaft	Copper Encased Mangrove Shaft
+item	createcasing:copper_encased_mldeg_shaft	Copper Encased MLDEG Shaft
+item	createcasing:copper_encased_oak_cogwheel	Copper Encased Oak Cogwheel
+item	createcasing:copper_encased_oak_large_cogwheel	Copper Encased Oak Large Cogwheel
+item	createcasing:copper_encased_oak_shaft	Copper Encased Oak Shaft
+item	createcasing:copper_encased_shaft	Copper Encased Shaft
+item	createcasing:copper_encased_spruce_shaft	Copper Encased Spruce Shaft
+item	createcasing:copper_encased_warped_cogwheel	Copper Encased Warped Cogwheel
+item	createcasing:copper_encased_warped_large_cogwheel	Copper Encased Warped Large Cogwheel
+item	createcasing:copper_encased_warped_shaft	Copper Encased Warped Shaft
+item	createcasing:copper_encased_zinc_cogwheel	Copper Encased Zinc Cogwheel
+item	createcasing:copper_encased_zinc_large_cogwheel	Copper Encased Zinc Large Cogwheel
+item	createcasing:copper_encased_zinc_shaft	Copper Encased Zinc Shaft
+item	createcasing:copper_gearbox	Copper Gearbox		recipe crafting_shapeless×2, create:deploying×1 [createcasing:crafting/gearboxes/copper_from_vertical (+2)]; mined createcasing:copper_gearbox	1: createcasing:crafting/gearboxes/copper_vertical
+item	createcasing:copper_gearshift	Copper Gearshift		recipe crafting_shapeless×1, create:deploying×1 [createcasing:crafting/gearshifts/copper_manual_only (+1)]; mined createcasing:copper_gearshift
+item	createcasing:copper_large_cogwheel	Copper Large Cogwheel		recipe crafting_shapeless×1, create:deploying×1 [createcasing:crafting/large_cogwheels/copper_manual_only (+1)]; mined createcasing:andesite_encased_copper_large_cogwheel, createcasing:brass_encased_copper_large_cogwheel (+9)
+item	createcasing:copper_mechanical_drill	Copper Mechanical Drill		recipe crafting_shapeless×1, create:deploying×1 [createcasing:crafting/drills/copper_manual_only (+1)]; mined createcasing:copper_mechanical_drill
+item	createcasing:copper_mechanical_harvester	Copper Mechanical Harvester		recipe crafting_shapeless×1, create:deploying×1 [createcasing:crafting/harvesters/copper_manual_only (+1)]; mined createcasing:copper_mechanical_harvester
+item	createcasing:copper_mechanical_plough	Copper Mechanical Plough		recipe crafting_shapeless×1, create:deploying×1 [createcasing:crafting/ploughs/copper_manual_only (+1)]; mined createcasing:copper_mechanical_plough
+item	createcasing:copper_mechanical_roller	Copper Mechanical Roller		recipe crafting_shapeless×1, create:deploying×1 [createcasing:crafting/rollers/copper_manual_only (+1)]; mined createcasing:copper_mechanical_roller
+item	createcasing:copper_mechanical_saw	Copper Mechanical Saw		recipe crafting_shapeless×1, create:deploying×1 [createcasing:crafting/saws/copper_manual_only (+1)]; mined createcasing:copper_mechanical_saw
+item	createcasing:copper_mixer	Copper Mixer		recipe crafting_shapeless×1, create:deploying×1 [createcasing:crafting/mixers/copper_manual_only (+1)]; mined createcasing:copper_mixer
+item	createcasing:copper_portable_storage_interface	Copper Portable Storage Interface		recipe crafting_shapeless×1, create:deploying×1 [createcasing:crafting/storage_interfaces/copper_manual_only (+1)]; mined createcasing:copper_portable_storage_interface
+item	createcasing:copper_press	Copper Press		recipe crafting_shapeless×1, create:deploying×1 [createcasing:crafting/presses/copper_manual_only (+1)]; mined createcasing:copper_press
+item	createcasing:copper_shaft	Copper Shaft		recipe crafting_shapeless×1, create:cutting×1, create:deploying×1 [createcasing:crafting/shafts/copper_manual_only (+2)]; mined createcasing:andesite_encased_copper_shaft, createcasing:brass_encased_copper_shaft (+9)
+item	createcasing:creative_adjustable_chain_gearshift	Creative Adjustable Chain Gearshift		mined createcasing:creative_adjustable_chain_gearshift
+item	createcasing:creative_automatic_clutch	Creative Automatic Clutch		mined createcasing:creative_automatic_clutch
+item	createcasing:creative_casing	Creative Casing		mined createcasing:creative_casing
+item	createcasing:creative_chain_conveyor	Creative Chain Conveyor		mined createcasing:creative_chain_conveyor
+item	createcasing:creative_clutch	Creative Clutch		mined createcasing:creative_clutch
+item	createcasing:creative_cogwheel	Creative Cogwheel		mined createcasing:creative_cogwheel
+item	createcasing:creative_configurable_gearbox	Creative Configurable Gearbox		mined createcasing:creative_configurable_gearbox
+item	createcasing:creative_deployer	Creative Deployer		mined createcasing:creative_deployer
+item	createcasing:creative_depot	Creative Depot		mined createcasing:creative_depot
+item	createcasing:creative_encased_acacia_cogwheel	Creative Encased Acacia Cogwheel
+item	createcasing:creative_encased_acacia_large_cogwheel	Creative Encased Acacia Large Cogwheel
+item	createcasing:creative_encased_acacia_shaft	Creative Encased Acacia Shaft
+item	createcasing:creative_encased_andesite_cogwheel	Creative Encased Andesite Cogwheel
+item	createcasing:creative_encased_andesite_large_cogwheel	Creative Encased Andesite Large Cogwheel
+item	createcasing:creative_encased_bamboo_cogwheel	Creative Encased Bamboo Cogwheel
+item	createcasing:creative_encased_bamboo_large_cogwheel	Creative Encased Bamboo Large Cogwheel
+item	createcasing:creative_encased_bamboo_shaft	Creative Encased Bamboo Shaft
+item	createcasing:creative_encased_birch_cogwheel	Creative Encased Birch Cogwheel
+item	createcasing:creative_encased_birch_large_cogwheel	Creative Encased Birch Large Cogwheel
+item	createcasing:creative_encased_birch_shaft	Creative Encased Birch Shaft
+item	createcasing:creative_encased_brass_cogwheel	Creative Encased Brass Cogwheel
+item	createcasing:creative_encased_brass_large_cogwheel	Creative Encased Brass Large Cogwheel
+item	createcasing:creative_encased_brass_shaft	Creative Encased Brass Shaft
+item	createcasing:creative_encased_chain_drive	Creative Encased Chain Drive		mined createcasing:creative_encased_chain_drive
+item	createcasing:creative_encased_cherry_cogwheel	Creative Encased Cherry Cogwheel
+item	createcasing:creative_encased_cherry_large_cogwheel	Creative Encased Cherry Large Cogwheel
+item	createcasing:creative_encased_cherry_shaft	Creative Encased Cherry Shaft
+item	createcasing:creative_encased_cogwheel	Creative Encased Cogwheel
+item	createcasing:creative_encased_copper_cogwheel	Creative Encased Copper Cogwheel
+item	createcasing:creative_encased_copper_large_cogwheel	Creative Encased Copper Large Cogwheel
+item	createcasing:creative_encased_copper_shaft	Creative Encased Copper Shaft
+item	createcasing:creative_encased_crimson_cogwheel	Creative Encased Crimson Cogwheel
+item	createcasing:creative_encased_crimson_large_cogwheel	Creative Encased Crimson Large Cogwheel
+item	createcasing:creative_encased_crimson_shaft	Creative Encased Crimson Shaft
+item	createcasing:creative_encased_dark_oak_cogwheel	Creative Encased Dark Oak Cogwheel
+item	createcasing:creative_encased_dark_oak_large_cogwheel	Creative Encased Dark Oak Large Cogwheel
+item	createcasing:creative_encased_dark_oak_shaft	Creative Encased Dark Oak Shaft
+item	createcasing:creative_encased_fan	Creative Encased Fan		mined createcasing:creative_encased_fan
+item	createcasing:creative_encased_glass_shaft	Creative Encased Glass Shaft
+item	createcasing:creative_encased_jungle_cogwheel	Creative Encased Jungle Cogwheel
+item	createcasing:creative_encased_jungle_large_cogwheel	Creative Encased Jungle Large Cogwheel
+item	createcasing:creative_encased_jungle_shaft	Creative Encased Jungle Shaft
+item	createcasing:creative_encased_large_cogwheel	Creative Encased Large Cogwheel
+item	createcasing:creative_encased_mangrove_cogwheel	Creative Encased Mangrove Cogwheel
+item	createcasing:creative_encased_mangrove_large_cogwheel	Creative Encased Mangrove Large Cogwheel
+item	createcasing:creative_encased_mangrove_shaft	Creative Encased Mangrove Shaft
+item	createcasing:creative_encased_mldeg_shaft	Creative Encased MLDEG Shaft
+item	createcasing:creative_encased_oak_cogwheel	Creative Encased Oak Cogwheel
+item	createcasing:creative_encased_oak_large_cogwheel	Creative Encased Oak Large Cogwheel
+item	createcasing:creative_encased_oak_shaft	Creative Encased Oak Shaft
+item	createcasing:creative_encased_shaft	Creative Encased Shaft
+item	createcasing:creative_encased_spruce_shaft	Creative Encased Spruce Shaft
+item	createcasing:creative_encased_warped_cogwheel	Creative Encased Warped Cogwheel
+item	createcasing:creative_encased_warped_large_cogwheel	Creative Encased Warped Large Cogwheel
+item	createcasing:creative_encased_warped_shaft	Creative Encased Warped Shaft
+item	createcasing:creative_encased_zinc_cogwheel	Creative Encased Zinc Cogwheel
+item	createcasing:creative_encased_zinc_large_cogwheel	Creative Encased Zinc Large Cogwheel
+item	createcasing:creative_encased_zinc_shaft	Creative Encased Zinc Shaft
+item	createcasing:creative_gearbox	Creative Gearbox		mined createcasing:creative_gearbox
+item	createcasing:creative_gearshift	Creative Gearshift		mined createcasing:creative_gearshift
+item	createcasing:creative_mechanical_drill	Creative Mechanical Drill		mined createcasing:creative_mechanical_drill
+item	createcasing:creative_mechanical_harvester	Creative Mechanical Harvester		mined createcasing:creative_mechanical_harvester
+item	createcasing:creative_mechanical_plough	Creative Mechanical Plough		mined createcasing:creative_mechanical_plough
+item	createcasing:creative_mechanical_roller	Creative Mechanical Roller		mined createcasing:creative_mechanical_roller
+item	createcasing:creative_mechanical_saw	Creative Mechanical Saw		mined createcasing:creative_mechanical_saw
+item	createcasing:creative_mixer	Creative Mixer		mined createcasing:creative_mixer
+item	createcasing:creative_portable_storage_interface	Creative Portable Storage Interface		mined createcasing:creative_portable_storage_interface
+item	createcasing:creative_press	Creative Press		mined createcasing:creative_press
+item	createcasing:crimson_cogwheel	Crimson Cogwheel		mined createcasing:andesite_encased_crimson_cogwheel, createcasing:brass_encased_crimson_cogwheel (+9)
+item	createcasing:crimson_large_cogwheel	Crimson Large Cogwheel		recipe crafting_shapeless×1, create:deploying×1 [createcasing:crafting/large_cogwheels/crimson_manual_only (+1)]; mined createcasing:andesite_encased_crimson_large_cogwheel, createcasing:brass_encased_crimson_large_cogwheel (+9)
+item	createcasing:crimson_shaft	Crimson Shaft		recipe crafting_shaped×1 [createcasing:crafting/shafts/crimson]; mined createcasing:andesite_encased_crimson_shaft, createcasing:brass_encased_crimson_shaft (+9)
+item	createcasing:dark_oak_cogwheel	Dark Oak Cogwheel		mined createcasing:andesite_encased_dark_oak_cogwheel, createcasing:brass_encased_dark_oak_cogwheel (+9)
+item	createcasing:dark_oak_large_cogwheel	Dark Oak Large Cogwheel		recipe crafting_shapeless×1, create:deploying×1 [createcasing:crafting/large_cogwheels/dark_oak_manual_only (+1)]; mined createcasing:andesite_encased_dark_oak_large_cogwheel, createcasing:brass_encased_dark_oak_large_cogwheel (+9)
+item	createcasing:dark_oak_shaft	Dark Oak Shaft		recipe crafting_shaped×1 [createcasing:crafting/shafts/dark_oak]; mined createcasing:andesite_encased_dark_oak_shaft, createcasing:brass_encased_dark_oak_shaft (+9)
+item	createcasing:glass_shaft	Glass Shaft		recipe crafting_shapeless×1, create:deploying×1 [createcasing:crafting/shafts/glass_manual_only (+1)]; mined createcasing:andesite_encased_glass_shaft, createcasing:brass_encased_glass_shaft (+9)
+item	createcasing:industrial_iron_adjustable_chain_gearshift	Industrial Iron Adjustable Chain Gearshift		recipe crafting_shapeless×1, create:deploying×1 [createcasing:crafting/chain_gearshifts/industrial_iron_manual_only (+1)]; mined createcasing:industrial_iron_adjustable_chain_gearshift
+item	createcasing:industrial_iron_automatic_clutch	Industrial Iron Automatic Clutch		recipe crafting_shapeless×1, create:deploying×1 [createcasing:crafting/auto_clutches/industrial_iron_manual_only (+1)]; mined createcasing:industrial_iron_automatic_clutch
+item	createcasing:industrial_iron_chain_conveyor	Industrial Iron Chain Conveyor		recipe crafting_shapeless×1, create:deploying×1 [createcasing:crafting/chain_conveyors/industrial_iron_manual_only (+1)]; mined createcasing:industrial_iron_chain_conveyor
+item	createcasing:industrial_iron_clutch	Industrial Iron Clutch		recipe crafting_shapeless×1, create:deploying×1 [createcasing:crafting/clutches/industrial_iron_manual_only (+1)]; mined createcasing:industrial_iron_clutch
+item	createcasing:industrial_iron_configurable_gearbox	Industrial Iron Configurable Gearbox		recipe crafting_shapeless×1, create:deploying×1 [createcasing:crafting/configurable_gearboxes/industrial_iron_manual_only (+1)]; mined createcasing:industrial_iron_configurable_gearbox
+item	createcasing:industrial_iron_deployer	Industrial Iron Deployer		recipe crafting_shapeless×1, create:deploying×1 [createcasing:crafting/deployers/industrial_iron_manual_only (+1)]; mined createcasing:industrial_iron_deployer
+item	createcasing:industrial_iron_depot	Industrial Iron Depot		recipe crafting_shapeless×1, create:deploying×1 [createcasing:crafting/depots/industrial_iron_manual_only (+1)]; mined createcasing:industrial_iron_depot
+item	createcasing:industrial_iron_encased_acacia_cogwheel	Industrial Iron Encased Acacia Cogwheel
+item	createcasing:industrial_iron_encased_acacia_large_cogwheel	Industrial Iron Encased Acacia Large Cogwheel
+item	createcasing:industrial_iron_encased_acacia_shaft	Industrial Iron Encased Acacia Shaft
+item	createcasing:industrial_iron_encased_andesite_cogwheel	Industrial Iron Encased Andesite Cogwheel
+item	createcasing:industrial_iron_encased_andesite_large_cogwheel	Industrial Iron Encased Andesite Large Cogwheel
+item	createcasing:industrial_iron_encased_bamboo_cogwheel	Industrial Iron Encased Bamboo Cogwheel
+item	createcasing:industrial_iron_encased_bamboo_large_cogwheel	Industrial Iron Encased Bamboo Large Cogwheel
+item	createcasing:industrial_iron_encased_bamboo_shaft	Industrial Iron Encased Bamboo Shaft
+item	createcasing:industrial_iron_encased_birch_cogwheel	Industrial Iron Encased Birch Cogwheel
+item	createcasing:industrial_iron_encased_birch_large_cogwheel	Industrial Iron Encased Birch Large Cogwheel
+item	createcasing:industrial_iron_encased_birch_shaft	Industrial Iron Encased Birch Shaft
+item	createcasing:industrial_iron_encased_brass_cogwheel	Industrial Iron Encased Brass Cogwheel
+item	createcasing:industrial_iron_encased_brass_large_cogwheel	Industrial Iron Encased Brass Large Cogwheel
+item	createcasing:industrial_iron_encased_brass_shaft	Industrial Iron Encased Brass Shaft
+item	createcasing:industrial_iron_encased_chain_drive	Industrial Iron Encased Chain Drive		recipe crafting_shapeless×1, create:deploying×1 [createcasing:crafting/chain_drives/industrial_iron_manual_only (+1)]; mined createcasing:industrial_iron_encased_chain_drive
+item	createcasing:industrial_iron_encased_cherry_cogwheel	Industrial Iron Encased Cherry Cogwheel
+item	createcasing:industrial_iron_encased_cherry_large_cogwheel	Industrial Iron Encased Cherry Large Cogwheel
+item	createcasing:industrial_iron_encased_cherry_shaft	Industrial Iron Encased Cherry Shaft
+item	createcasing:industrial_iron_encased_cogwheel	Industrial Iron Encased Cogwheel
+item	createcasing:industrial_iron_encased_copper_cogwheel	Industrial Iron Encased Copper Cogwheel
+item	createcasing:industrial_iron_encased_copper_large_cogwheel	Industrial Iron Encased Copper Large Cogwheel
+item	createcasing:industrial_iron_encased_copper_shaft	Industrial Iron Encased Copper Shaft
+item	createcasing:industrial_iron_encased_crimson_cogwheel	Industrial Iron Encased Crimson Cogwheel
+item	createcasing:industrial_iron_encased_crimson_large_cogwheel	Industrial Iron Encased Crimson Large Cogwheel
+item	createcasing:industrial_iron_encased_crimson_shaft	Industrial Iron Encased Crimson Shaft
+item	createcasing:industrial_iron_encased_dark_oak_cogwheel	Industrial Iron Encased Dark Oak Cogwheel
+item	createcasing:industrial_iron_encased_dark_oak_large_cogwheel	Industrial Iron Encased Dark Oak Large Cogwheel
+item	createcasing:industrial_iron_encased_dark_oak_shaft	Industrial Iron Encased Dark Oak Shaft
+item	createcasing:industrial_iron_encased_fan	Industrial Iron Encased Fan		recipe crafting_shapeless×1, create:deploying×1 [createcasing:crafting/encased_fans/industrial_iron_manual_only (+1)]; mined createcasing:industrial_iron_encased_fan
+item	createcasing:industrial_iron_encased_glass_shaft	Industrial Iron Encased Glass Shaft
+item	createcasing:industrial_iron_encased_jungle_cogwheel	Industrial Iron Encased Jungle Cogwheel
+item	createcasing:industrial_iron_encased_jungle_large_cogwheel	Industrial Iron Encased Jungle Large Cogwheel
+item	createcasing:industrial_iron_encased_jungle_shaft	Industrial Iron Encased Jungle Shaft
+item	createcasing:industrial_iron_encased_large_cogwheel	Industrial Iron Encased Large Cogwheel
+item	createcasing:industrial_iron_encased_mangrove_cogwheel	Industrial Iron Encased Mangrove Cogwheel
+item	createcasing:industrial_iron_encased_mangrove_large_cogwheel	Industrial Iron Encased Mangrove Large Cogwheel
+item	createcasing:industrial_iron_encased_mangrove_shaft	Industrial Iron Encased Mangrove Shaft
+item	createcasing:industrial_iron_encased_mldeg_shaft	Industrial Iron Encased MLDEG Shaft
+item	createcasing:industrial_iron_encased_oak_cogwheel	Industrial Iron Encased Oak Cogwheel
+item	createcasing:industrial_iron_encased_oak_large_cogwheel	Industrial Iron Encased Oak Large Cogwheel
+item	createcasing:industrial_iron_encased_oak_shaft	Industrial Iron Encased Oak Shaft
+item	createcasing:industrial_iron_encased_shaft	Industrial Iron Encased Shaft
+item	createcasing:industrial_iron_encased_spruce_shaft	Industrial Iron Encased Spruce Shaft
+item	createcasing:industrial_iron_encased_warped_cogwheel	Industrial Iron Encased Warped Cogwheel
+item	createcasing:industrial_iron_encased_warped_large_cogwheel	Industrial Iron Encased Warped Large Cogwheel
+item	createcasing:industrial_iron_encased_warped_shaft	Industrial Iron Encased Warped Shaft
+item	createcasing:industrial_iron_encased_zinc_cogwheel	Industrial Iron Encased Zinc Cogwheel
+item	createcasing:industrial_iron_encased_zinc_large_cogwheel	Industrial Iron Encased Zinc Large Cogwheel
+item	createcasing:industrial_iron_encased_zinc_shaft	Industrial Iron Encased Zinc Shaft
+item	createcasing:industrial_iron_gearbox	Industrial Iron Gearbox		recipe crafting_shapeless×2, create:deploying×1 [createcasing:crafting/gearboxes/industrial_iron_from_vertical (+2)]; mined createcasing:industrial_iron_gearbox	1: createcasing:crafting/gearboxes/industrial_iron_vertical
+item	createcasing:industrial_iron_gearshift	Industrial Iron Gearshift		recipe crafting_shapeless×1, create:deploying×1 [createcasing:crafting/gearshifts/industrial_iron_manual_only (+1)]; mined createcasing:industrial_iron_gearshift
+item	createcasing:industrial_iron_mechanical_drill	Industrial Iron Mechanical Drill		recipe crafting_shapeless×1, create:deploying×1 [createcasing:crafting/drills/industrial_iron_manual_only (+1)]; mined createcasing:industrial_iron_mechanical_drill
+item	createcasing:industrial_iron_mechanical_harvester	Industrial Iron Mechanical Harvester		recipe crafting_shapeless×1, create:deploying×1 [createcasing:crafting/harvesters/industrial_iron_manual_only (+1)]; mined createcasing:industrial_iron_mechanical_harvester
+item	createcasing:industrial_iron_mechanical_plough	Industrial Iron Mechanical Plough		recipe crafting_shapeless×1, create:deploying×1 [createcasing:crafting/ploughs/industrial_iron_manual_only (+1)]; mined createcasing:industrial_iron_mechanical_plough
+item	createcasing:industrial_iron_mechanical_roller	Industrial Iron Mechanical Roller		recipe crafting_shapeless×1, create:deploying×1 [createcasing:crafting/rollers/industrial_iron_manual_only (+1)]; mined createcasing:industrial_iron_mechanical_roller
+item	createcasing:industrial_iron_mechanical_saw	Industrial Iron Mechanical Saw		recipe crafting_shapeless×1, create:deploying×1 [createcasing:crafting/saws/industrial_iron_manual_only (+1)]; mined createcasing:industrial_iron_mechanical_saw
+item	createcasing:industrial_iron_mixer	Industrial Iron Mixer		recipe crafting_shapeless×1, create:deploying×1 [createcasing:crafting/mixers/industrial_iron_manual_only (+1)]; mined createcasing:industrial_iron_mixer
+item	createcasing:industrial_iron_portable_storage_interface	Industrial Iron Portable Storage Interface		recipe crafting_shapeless×1, create:deploying×1 [createcasing:crafting/storage_interfaces/industrial_iron_manual_only (+1)]; mined createcasing:industrial_iron_portable_storage_interface
+item	createcasing:industrial_iron_press	Industrial Iron Press		recipe crafting_shapeless×1, create:deploying×1 [createcasing:crafting/presses/industrial_iron_manual_only (+1)]; mined createcasing:industrial_iron_press
+item	createcasing:industrial_iron_sheet	Industrial Iron Sheet		recipe create:pressing×1 [createcasing:pressing/industrial_iron]	51: createcasing:crafting/auto_clutches/industrial_iron_manual_only, createcasing:crafting/chain_conveyors/industrial_iron_manual_only (+49)
+item	createcasing:jungle_cogwheel	Jungle Cogwheel		mined createcasing:andesite_encased_jungle_cogwheel, createcasing:brass_encased_jungle_cogwheel (+9)
+item	createcasing:jungle_large_cogwheel	Jungle Large Cogwheel		recipe crafting_shapeless×1, create:deploying×1 [createcasing:crafting/large_cogwheels/jungle_manual_only (+1)]; mined createcasing:andesite_encased_jungle_large_cogwheel, createcasing:brass_encased_jungle_large_cogwheel (+9)
+item	createcasing:jungle_shaft	Jungle Shaft		recipe crafting_shaped×1 [createcasing:crafting/shafts/jungle]; mined createcasing:andesite_encased_jungle_shaft, createcasing:brass_encased_jungle_shaft (+9)
+item	createcasing:mangrove_cogwheel	Mangrove Cogwheel		mined createcasing:andesite_encased_mangrove_cogwheel, createcasing:brass_encased_mangrove_cogwheel (+9)
+item	createcasing:mangrove_large_cogwheel	Mangrove Large Cogwheel		recipe crafting_shapeless×1, create:deploying×1 [createcasing:crafting/large_cogwheels/mangrove_manual_only (+1)]; mined createcasing:andesite_encased_mangrove_large_cogwheel, createcasing:brass_encased_mangrove_large_cogwheel (+9)
+item	createcasing:mangrove_shaft	Mangrove Shaft		recipe crafting_shaped×1 [createcasing:crafting/shafts/mangrove]; mined createcasing:andesite_encased_mangrove_shaft, createcasing:brass_encased_mangrove_shaft (+9)
+item	createcasing:mldeg_shaft	MLDEG Shaft		recipe crafting_shapeless×1, create:deploying×1 [createcasing:crafting/shafts/mldeg_manual_only (+1)]; mined createcasing:andesite_encased_mldeg_shaft, createcasing:brass_encased_mldeg_shaft (+9)
+item	createcasing:oak_cogwheel	Oak Cogwheel		mined createcasing:andesite_encased_oak_cogwheel, createcasing:brass_encased_oak_cogwheel (+9)
+item	createcasing:oak_large_cogwheel	Oak Large Cogwheel		recipe crafting_shapeless×1, create:deploying×1 [createcasing:crafting/large_cogwheels/oak_manual_only (+1)]; mined createcasing:andesite_encased_oak_large_cogwheel, createcasing:brass_encased_oak_large_cogwheel (+9)
+item	createcasing:oak_shaft	Oak Shaft		recipe crafting_shaped×1 [createcasing:crafting/shafts/oak]; mined createcasing:andesite_encased_oak_shaft, createcasing:brass_encased_oak_shaft (+9)
+item	createcasing:processing_chorium	Processing Chorium Ingot		recipe create:sequenced_assembly×1 [createcasing:sequenced_assembly/chorium_ingot]	1: createcasing:sequenced_assembly/chorium_ingot
+item	createcasing:railway_adjustable_chain_gearshift	Train Adjustable Chain Gearshift		recipe crafting_shapeless×1, create:deploying×1 [createcasing:crafting/chain_gearshifts/railway_manual_only (+1)]; mined createcasing:railway_adjustable_chain_gearshift
+item	createcasing:railway_automatic_clutch	Train Automatic Clutch		recipe crafting_shapeless×1, create:deploying×1 [createcasing:crafting/auto_clutches/railway_manual_only (+1)]; mined createcasing:railway_automatic_clutch
+item	createcasing:railway_chain_conveyor	Train Chain Conveyor		recipe crafting_shapeless×1, create:deploying×1 [createcasing:crafting/chain_conveyors/railway_manual_only (+1)]; mined createcasing:railway_chain_conveyor
+item	createcasing:railway_clutch	Train Clutch		recipe crafting_shapeless×1, create:deploying×1 [createcasing:crafting/clutches/railway_manual_only (+1)]; mined createcasing:railway_clutch
+item	createcasing:railway_configurable_gearbox	Train Configurable Gearbox		recipe crafting_shapeless×1, create:deploying×1 [createcasing:crafting/configurable_gearboxes/railway_manual_only (+1)]; mined createcasing:railway_configurable_gearbox
+item	createcasing:railway_deployer	Train Deployer		recipe crafting_shapeless×1, create:deploying×1 [createcasing:crafting/deployers/railway_manual_only (+1)]; mined createcasing:railway_deployer
+item	createcasing:railway_depot	Train Depot		recipe crafting_shapeless×1, create:deploying×1 [createcasing:crafting/depots/railway_manual_only (+1)]; mined createcasing:railway_depot
+item	createcasing:railway_encased_acacia_cogwheel	Train Encased Acacia Cogwheel
+item	createcasing:railway_encased_acacia_large_cogwheel	Train Encased Acacia Large Cogwheel
+item	createcasing:railway_encased_acacia_shaft	Train Encased Acacia Shaft
+item	createcasing:railway_encased_andesite_cogwheel	Train Encased Andesite Cogwheel
+item	createcasing:railway_encased_andesite_large_cogwheel	Train Encased Andesite Large Cogwheel
+item	createcasing:railway_encased_bamboo_cogwheel	Train Encased Bamboo Cogwheel
+item	createcasing:railway_encased_bamboo_large_cogwheel	Train Encased Bamboo Large Cogwheel
+item	createcasing:railway_encased_bamboo_shaft	Train Encased Bamboo Shaft
+item	createcasing:railway_encased_birch_cogwheel	Train Encased Birch Cogwheel
+item	createcasing:railway_encased_birch_large_cogwheel	Train Encased Birch Large Cogwheel
+item	createcasing:railway_encased_birch_shaft	Train Encased Birch Shaft
+item	createcasing:railway_encased_brass_cogwheel	Train Encased Brass Cogwheel
+item	createcasing:railway_encased_brass_large_cogwheel	Train Encased Brass Large Cogwheel
+item	createcasing:railway_encased_brass_shaft	Train Encased Brass Shaft
+item	createcasing:railway_encased_chain_drive	Train Encased Chain Drive		recipe crafting_shapeless×1, create:deploying×1 [createcasing:crafting/chain_drives/railway_manual_only (+1)]; mined createcasing:railway_encased_chain_drive
+item	createcasing:railway_encased_cherry_cogwheel	Train Encased Cherry Cogwheel
+item	createcasing:railway_encased_cherry_large_cogwheel	Train Encased Cherry Large Cogwheel
+item	createcasing:railway_encased_cherry_shaft	Train Encased Cherry Shaft
+item	createcasing:railway_encased_cogwheel	Train Encased Cogwheel
+item	createcasing:railway_encased_copper_cogwheel	Train Encased Copper Cogwheel
+item	createcasing:railway_encased_copper_large_cogwheel	Train Encased Copper Large Cogwheel
+item	createcasing:railway_encased_copper_shaft	Train Encased Copper Shaft
+item	createcasing:railway_encased_crimson_cogwheel	Train Encased Crimson Cogwheel
+item	createcasing:railway_encased_crimson_large_cogwheel	Train Encased Crimson Large Cogwheel
+item	createcasing:railway_encased_crimson_shaft	Train Encased Crimson Shaft
+item	createcasing:railway_encased_dark_oak_cogwheel	Train Encased Dark Oak Cogwheel
+item	createcasing:railway_encased_dark_oak_large_cogwheel	Train Encased Dark Oak Large Cogwheel
+item	createcasing:railway_encased_dark_oak_shaft	Train Encased Dark Oak Shaft
+item	createcasing:railway_encased_fan	Train Encased Fan		recipe crafting_shapeless×1, create:deploying×1 [createcasing:crafting/encased_fans/railway_manual_only (+1)]; mined createcasing:railway_encased_fan
+item	createcasing:railway_encased_glass_shaft	Train Encased Glass Shaft
+item	createcasing:railway_encased_jungle_cogwheel	Train Encased Jungle Cogwheel
+item	createcasing:railway_encased_jungle_large_cogwheel	Train Encased Jungle Large Cogwheel
+item	createcasing:railway_encased_jungle_shaft	Train Encased Jungle Shaft
+item	createcasing:railway_encased_large_cogwheel	Train Encased Large Cogwheel
+item	createcasing:railway_encased_mangrove_cogwheel	Train Encased Mangrove Cogwheel
+item	createcasing:railway_encased_mangrove_large_cogwheel	Train Encased Mangrove Large Cogwheel
+item	createcasing:railway_encased_mangrove_shaft	Train Encased Mangrove Shaft
+item	createcasing:railway_encased_mldeg_shaft	Train Encased MLDEG Shaft
+item	createcasing:railway_encased_oak_cogwheel	Train Encased Oak Cogwheel
+item	createcasing:railway_encased_oak_large_cogwheel	Train Encased Oak Large Cogwheel
+item	createcasing:railway_encased_oak_shaft	Train Encased Oak Shaft
+item	createcasing:railway_encased_shaft	Train Encased Shaft
+item	createcasing:railway_encased_spruce_shaft	Train Encased Spruce Shaft
+item	createcasing:railway_encased_warped_cogwheel	Train Encased Warped Cogwheel
+item	createcasing:railway_encased_warped_large_cogwheel	Train Encased Warped Large Cogwheel
+item	createcasing:railway_encased_warped_shaft	Train Encased Warped Shaft
+item	createcasing:railway_encased_zinc_cogwheel	Train Encased Zinc Cogwheel
+item	createcasing:railway_encased_zinc_large_cogwheel	Train Encased Zinc Large Cogwheel
+item	createcasing:railway_encased_zinc_shaft	Train Encased Zinc Shaft
+item	createcasing:railway_gearbox	Train Gearbox		recipe crafting_shapeless×2, create:deploying×1 [createcasing:crafting/gearboxes/railway_from_vertical (+2)]; mined createcasing:railway_gearbox	1: createcasing:crafting/gearboxes/railway_vertical
+item	createcasing:railway_gearshift	Train Gearshift		recipe crafting_shapeless×1, create:deploying×1 [createcasing:crafting/gearshifts/railway_manual_only (+1)]; mined createcasing:railway_gearshift
+item	createcasing:railway_mechanical_drill	Train Mechanical Drill		recipe crafting_shapeless×1, create:deploying×1 [createcasing:crafting/drills/railway_manual_only (+1)]; mined createcasing:railway_mechanical_drill
+item	createcasing:railway_mechanical_harvester	Train Mechanical Harvester		recipe crafting_shapeless×1, create:deploying×1 [createcasing:crafting/harvesters/railway_manual_only (+1)]; mined createcasing:railway_mechanical_harvester
+item	createcasing:railway_mechanical_plough	Train Mechanical Plough		recipe crafting_shapeless×1, create:deploying×1 [createcasing:crafting/ploughs/railway_manual_only (+1)]; mined createcasing:railway_mechanical_plough
+item	createcasing:railway_mechanical_roller	Train Mechanical Roller		recipe crafting_shapeless×1, create:deploying×1 [createcasing:crafting/rollers/railway_manual_only (+1)]; mined createcasing:railway_mechanical_roller
+item	createcasing:railway_mechanical_saw	Train Mechanical Saw		recipe crafting_shapeless×1, create:deploying×1 [createcasing:crafting/saws/railway_manual_only (+1)]; mined createcasing:railway_mechanical_saw
+item	createcasing:railway_mixer	Train Mixer		recipe crafting_shapeless×1, create:deploying×1 [createcasing:crafting/mixers/railway_manual_only (+1)]; mined createcasing:railway_mixer
+item	createcasing:railway_portable_storage_interface	Train Portable Storage Interface		recipe crafting_shapeless×1, create:deploying×1 [createcasing:crafting/storage_interfaces/railway_manual_only (+1)]; mined createcasing:railway_portable_storage_interface
+item	createcasing:railway_press	Train Press		recipe crafting_shapeless×1, create:deploying×1 [createcasing:crafting/presses/railway_manual_only (+1)]; mined createcasing:railway_press
+item	createcasing:recaser	Recaser		recipe crafting_shaped×1 [createcasing:crafting/recaser]
+item	createcasing:refined_radiance_adjustable_chain_gearshift	Refined Radiance Adjustable Chain Gearshift		recipe crafting_shapeless×1, create:deploying×1 [createcasing:crafting/chain_gearshifts/refined_radiance_manual_only (+1)]; mined createcasing:refined_radiance_adjustable_chain_gearshift
+item	createcasing:refined_radiance_automatic_clutch	Refined Radiance Automatic Clutch		recipe crafting_shapeless×1, create:deploying×1 [createcasing:crafting/auto_clutches/refined_radiance_manual_only (+1)]; mined createcasing:refined_radiance_automatic_clutch
+item	createcasing:refined_radiance_chain_conveyor	Refined Radiance Chain Conveyor		recipe crafting_shapeless×1, create:deploying×1 [createcasing:crafting/chain_conveyors/refined_radiance_manual_only (+1)]; mined createcasing:refined_radiance_chain_conveyor
+item	createcasing:refined_radiance_clutch	Refined Radiance Clutch		recipe crafting_shapeless×1, create:deploying×1 [createcasing:crafting/clutches/refined_radiance_manual_only (+1)]; mined createcasing:refined_radiance_clutch
+item	createcasing:refined_radiance_configurable_gearbox	Refined Radiance Configurable Gearbox		recipe crafting_shapeless×1, create:deploying×1 [createcasing:crafting/configurable_gearboxes/refined_radiance_manual_only (+1)]; mined createcasing:refined_radiance_configurable_gearbox
+item	createcasing:refined_radiance_deployer	Refined Radiance Deployer		recipe crafting_shapeless×1, create:deploying×1 [createcasing:crafting/deployers/refined_radiance_manual_only (+1)]; mined createcasing:refined_radiance_deployer
+item	createcasing:refined_radiance_depot	Refined Radiance Depot		recipe crafting_shapeless×1, create:deploying×1 [createcasing:crafting/depots/refined_radiance_manual_only (+1)]; mined createcasing:refined_radiance_depot
+item	createcasing:refined_radiance_encased_acacia_cogwheel	Refined Radiance Encased Acacia Cogwheel
+item	createcasing:refined_radiance_encased_acacia_large_cogwheel	Refined Radiance Encased Acacia Large Cogwheel
+item	createcasing:refined_radiance_encased_acacia_shaft	Refined Radiance Encased Acacia Shaft
+item	createcasing:refined_radiance_encased_andesite_cogwheel	Refined Radiance Encased Andesite Cogwheel
+item	createcasing:refined_radiance_encased_andesite_large_cogwheel	Refined Radiance Encased Andesite Large Cogwheel
+item	createcasing:refined_radiance_encased_bamboo_cogwheel	Refined Radiance Encased Bamboo Cogwheel
+item	createcasing:refined_radiance_encased_bamboo_large_cogwheel	Refined Radiance Encased Bamboo Large Cogwheel
+item	createcasing:refined_radiance_encased_bamboo_shaft	Refined Radiance Encased Bamboo Shaft
+item	createcasing:refined_radiance_encased_birch_cogwheel	Refined Radiance Encased Birch Cogwheel
+item	createcasing:refined_radiance_encased_birch_large_cogwheel	Refined Radiance Encased Birch Large Cogwheel
+item	createcasing:refined_radiance_encased_birch_shaft	Refined Radiance Encased Birch Shaft
+item	createcasing:refined_radiance_encased_brass_cogwheel	Refined Radiance Encased Brass Cogwheel
+item	createcasing:refined_radiance_encased_brass_large_cogwheel	Refined Radiance Encased Brass Large Cogwheel
+item	createcasing:refined_radiance_encased_brass_shaft	Refined Radiance Encased Brass Shaft
+item	createcasing:refined_radiance_encased_chain_drive	Refined Radiance Encased Chain Drive		recipe crafting_shapeless×1, create:deploying×1 [createcasing:crafting/chain_drives/refined_radiance_manual_only (+1)]; mined createcasing:refined_radiance_encased_chain_drive
+item	createcasing:refined_radiance_encased_cherry_cogwheel	Refined Radiance Encased Cherry Cogwheel
+item	createcasing:refined_radiance_encased_cherry_large_cogwheel	Refined Radiance Encased Cherry Large Cogwheel
+item	createcasing:refined_radiance_encased_cherry_shaft	Refined Radiance Encased Cherry Shaft
+item	createcasing:refined_radiance_encased_cogwheel	Refined Radiance Encased Cogwheel
+item	createcasing:refined_radiance_encased_copper_cogwheel	Refined Radiance Encased Copper Cogwheel
+item	createcasing:refined_radiance_encased_copper_large_cogwheel	Refined Radiance Encased Copper Large Cogwheel
+item	createcasing:refined_radiance_encased_copper_shaft	Refined Radiance Encased Copper Shaft
+item	createcasing:refined_radiance_encased_crimson_cogwheel	Refined Radiance Encased Crimson Cogwheel
+item	createcasing:refined_radiance_encased_crimson_large_cogwheel	Refined Radiance Encased Crimson Large Cogwheel
+item	createcasing:refined_radiance_encased_crimson_shaft	Refined Radiance Encased Crimson Shaft
+item	createcasing:refined_radiance_encased_dark_oak_cogwheel	Refined Radiance Encased Dark Oak Cogwheel
+item	createcasing:refined_radiance_encased_dark_oak_large_cogwheel	Refined Radiance Encased Dark Oak Large Cogwheel
+item	createcasing:refined_radiance_encased_dark_oak_shaft	Refined Radiance Encased Dark Oak Shaft
+item	createcasing:refined_radiance_encased_fan	Refined Radiance Encased Fan		recipe crafting_shapeless×1, create:deploying×1 [createcasing:crafting/encased_fans/refined_radiance_manual_only (+1)]; mined createcasing:refined_radiance_encased_fan
+item	createcasing:refined_radiance_encased_glass_shaft	Refined Radiance Encased Glass Shaft
+item	createcasing:refined_radiance_encased_jungle_cogwheel	Refined Radiance Encased Jungle Cogwheel
+item	createcasing:refined_radiance_encased_jungle_large_cogwheel	Refined Radiance Encased Jungle Large Cogwheel
+item	createcasing:refined_radiance_encased_jungle_shaft	Refined Radiance Encased Jungle Shaft
+item	createcasing:refined_radiance_encased_large_cogwheel	Refined Radiance Encased Large Cogwheel
+item	createcasing:refined_radiance_encased_mangrove_cogwheel	Refined Radiance Encased Mangrove Cogwheel
+item	createcasing:refined_radiance_encased_mangrove_large_cogwheel	Refined Radiance Encased Mangrove Large Cogwheel
+item	createcasing:refined_radiance_encased_mangrove_shaft	Refined Radiance Encased Mangrove Shaft
+item	createcasing:refined_radiance_encased_mldeg_shaft	Refined Radiance Encased MLDEG Shaft
+item	createcasing:refined_radiance_encased_oak_cogwheel	Refined Radiance Encased Oak Cogwheel
+item	createcasing:refined_radiance_encased_oak_large_cogwheel	Refined Radiance Encased Oak Large Cogwheel
+item	createcasing:refined_radiance_encased_oak_shaft	Refined Radiance Encased Oak Shaft
+item	createcasing:refined_radiance_encased_shaft	Refined Radiance Encased Shaft
+item	createcasing:refined_radiance_encased_spruce_shaft	Refined Radiance Encased Spruce Shaft
+item	createcasing:refined_radiance_encased_warped_cogwheel	Refined Radiance Encased Warped Cogwheel
+item	createcasing:refined_radiance_encased_warped_large_cogwheel	Refined Radiance Encased Warped Large Cogwheel
+item	createcasing:refined_radiance_encased_warped_shaft	Refined Radiance Encased Warped Shaft
+item	createcasing:refined_radiance_encased_zinc_cogwheel	Refined Radiance Encased Zinc Cogwheel
+item	createcasing:refined_radiance_encased_zinc_large_cogwheel	Refined Radiance Encased Zinc Large Cogwheel
+item	createcasing:refined_radiance_encased_zinc_shaft	Refined Radiance Encased Zinc Shaft
+item	createcasing:refined_radiance_gearbox	Refined Radiance Gearbox		recipe crafting_shapeless×2, create:deploying×1 [createcasing:crafting/gearboxes/refined_radiance_from_vertical (+2)]; mined createcasing:refined_radiance_gearbox	1: createcasing:crafting/gearboxes/refined_radiance_vertical
+item	createcasing:refined_radiance_gearshift	Refined Radiance Gearshift		recipe crafting_shapeless×1, create:deploying×1 [createcasing:crafting/gearshifts/refined_radiance_manual_only (+1)]; mined createcasing:refined_radiance_gearshift
+item	createcasing:refined_radiance_mechanical_drill	Refined Radiance Mechanical Drill		recipe crafting_shapeless×1, create:deploying×1 [createcasing:crafting/drills/refined_radiance_manual_only (+1)]; mined createcasing:refined_radiance_mechanical_drill
+item	createcasing:refined_radiance_mechanical_harvester	Refined Radiance Mechanical Harvester		recipe crafting_shapeless×1, create:deploying×1 [createcasing:crafting/harvesters/refined_radiance_manual_only (+1)]; mined createcasing:refined_radiance_mechanical_harvester
+item	createcasing:refined_radiance_mechanical_plough	Refined Radiance Mechanical Plough		recipe crafting_shapeless×1, create:deploying×1 [createcasing:crafting/ploughs/refined_radiance_manual_only (+1)]; mined createcasing:refined_radiance_mechanical_plough
+item	createcasing:refined_radiance_mechanical_roller	Refined Radiance Mechanical Roller		recipe crafting_shapeless×1, create:deploying×1 [createcasing:crafting/rollers/refined_radiance_manual_only (+1)]; mined createcasing:refined_radiance_mechanical_roller
+item	createcasing:refined_radiance_mechanical_saw	Refined Radiance Mechanical Saw		recipe crafting_shapeless×1, create:deploying×1 [createcasing:crafting/saws/refined_radiance_manual_only (+1)]; mined createcasing:refined_radiance_mechanical_saw
+item	createcasing:refined_radiance_mixer	Refined Radiance Mixer		recipe crafting_shapeless×1, create:deploying×1 [createcasing:crafting/mixers/refined_radiance_manual_only (+1)]; mined createcasing:refined_radiance_mixer
+item	createcasing:refined_radiance_portable_storage_interface	Refined Radiance Portable Storage Interface		recipe crafting_shapeless×1, create:deploying×1 [createcasing:crafting/storage_interfaces/refined_radiance_manual_only (+1)]; mined createcasing:refined_radiance_portable_storage_interface
+item	createcasing:refined_radiance_press	Refined Radiance Press		recipe crafting_shapeless×1, create:deploying×1 [createcasing:crafting/presses/refined_radiance_manual_only (+1)]; mined createcasing:refined_radiance_press
+item	createcasing:refined_radiance_sheet	Refined Radiance Sheet		recipe create:pressing×1 [createcasing:pressing/refined_radiance]	40: createcasing:crafting/auto_clutches/refined_radiance_manual_only, createcasing:crafting/chain_conveyors/refined_radiance_manual_only (+38)
+item	createcasing:shadow_steel_adjustable_chain_gearshift	Shadow Steel Adjustable Chain Gearshift		recipe crafting_shapeless×1, create:deploying×1 [createcasing:crafting/chain_gearshifts/shadow_steel_manual_only (+1)]; mined createcasing:shadow_steel_adjustable_chain_gearshift
+item	createcasing:shadow_steel_automatic_clutch	Shadow Steel Automatic Clutch		recipe crafting_shapeless×1, create:deploying×1 [createcasing:crafting/auto_clutches/shadow_steel_manual_only (+1)]; mined createcasing:shadow_steel_automatic_clutch
+item	createcasing:shadow_steel_chain_conveyor	Shadow Steel Chain Conveyor		recipe crafting_shapeless×1, create:deploying×1 [createcasing:crafting/chain_conveyors/shadow_steel_manual_only (+1)]; mined createcasing:shadow_steel_chain_conveyor
+item	createcasing:shadow_steel_clutch	Shadow Steel Clutch		recipe crafting_shapeless×1, create:deploying×1 [createcasing:crafting/clutches/shadow_steel_manual_only (+1)]; mined createcasing:shadow_steel_clutch
+item	createcasing:shadow_steel_configurable_gearbox	Shadow Steel Configurable Gearbox		recipe crafting_shapeless×1, create:deploying×1 [createcasing:crafting/configurable_gearboxes/shadow_steel_manual_only (+1)]; mined createcasing:shadow_steel_configurable_gearbox
+item	createcasing:shadow_steel_deployer	Shadow Steel Deployer		recipe crafting_shapeless×1, create:deploying×1 [createcasing:crafting/deployers/shadow_steel_manual_only (+1)]; mined createcasing:shadow_steel_deployer
+item	createcasing:shadow_steel_depot	Shadow Steel Depot		recipe crafting_shapeless×1, create:deploying×1 [createcasing:crafting/depots/shadow_steel_manual_only (+1)]; mined createcasing:shadow_steel_depot
+item	createcasing:shadow_steel_encased_acacia_cogwheel	Shadow Steel Encased Acacia Cogwheel
+item	createcasing:shadow_steel_encased_acacia_large_cogwheel	Shadow Steel Encased Acacia Large Cogwheel
+item	createcasing:shadow_steel_encased_acacia_shaft	Shadow Steel Encased Acacia Shaft
+item	createcasing:shadow_steel_encased_andesite_cogwheel	Shadow Steel Encased Andesite Cogwheel
+item	createcasing:shadow_steel_encased_andesite_large_cogwheel	Shadow Steel Encased Andesite Large Cogwheel
+item	createcasing:shadow_steel_encased_bamboo_cogwheel	Shadow Steel Encased Bamboo Cogwheel
+item	createcasing:shadow_steel_encased_bamboo_large_cogwheel	Shadow Steel Encased Bamboo Large Cogwheel
+item	createcasing:shadow_steel_encased_bamboo_shaft	Shadow Steel Encased Bamboo Shaft
+item	createcasing:shadow_steel_encased_birch_cogwheel	Shadow Steel Encased Birch Cogwheel
+item	createcasing:shadow_steel_encased_birch_large_cogwheel	Shadow Steel Encased Birch Large Cogwheel
+item	createcasing:shadow_steel_encased_birch_shaft	Shadow Steel Encased Birch Shaft
+item	createcasing:shadow_steel_encased_brass_cogwheel	Shadow Steel Encased Brass Cogwheel
+item	createcasing:shadow_steel_encased_brass_large_cogwheel	Shadow Steel Encased Brass Large Cogwheel
+item	createcasing:shadow_steel_encased_brass_shaft	Shadow Steel Encased Brass Shaft
+item	createcasing:shadow_steel_encased_chain_drive	Shadow Steel Encased Chain Drive		recipe crafting_shapeless×1, create:deploying×1 [createcasing:crafting/chain_drives/shadow_steel_manual_only (+1)]; mined createcasing:shadow_steel_encased_chain_drive
+item	createcasing:shadow_steel_encased_cherry_cogwheel	Shadow Steel Encased Cherry Cogwheel
+item	createcasing:shadow_steel_encased_cherry_large_cogwheel	Shadow Steel Encased Cherry Large Cogwheel
+item	createcasing:shadow_steel_encased_cherry_shaft	Shadow Steel Encased Cherry Shaft
+item	createcasing:shadow_steel_encased_cogwheel	Shadow Steel Encased Cogwheel
+item	createcasing:shadow_steel_encased_copper_cogwheel	Shadow Steel Encased Copper Cogwheel
+item	createcasing:shadow_steel_encased_copper_large_cogwheel	Shadow Steel Encased Copper Large Cogwheel
+item	createcasing:shadow_steel_encased_copper_shaft	Shadow Steel Encased Copper Shaft
+item	createcasing:shadow_steel_encased_crimson_cogwheel	Shadow Steel Encased Crimson Cogwheel
+item	createcasing:shadow_steel_encased_crimson_large_cogwheel	Shadow Steel Encased Crimson Large Cogwheel
+item	createcasing:shadow_steel_encased_crimson_shaft	Shadow Steel Encased Crimson Shaft
+item	createcasing:shadow_steel_encased_dark_oak_cogwheel	Shadow Steel Encased Dark Oak Cogwheel
+item	createcasing:shadow_steel_encased_dark_oak_large_cogwheel	Shadow Steel Encased Dark Oak Large Cogwheel
+item	createcasing:shadow_steel_encased_dark_oak_shaft	Shadow Steel Encased Dark Oak Shaft
+item	createcasing:shadow_steel_encased_fan	Shadow Steel Encased Fan		recipe crafting_shapeless×1, create:deploying×1 [createcasing:crafting/encased_fans/shadow_steel_manual_only (+1)]; mined createcasing:shadow_steel_encased_fan
+item	createcasing:shadow_steel_encased_glass_shaft	Shadow Steel Encased Glass Shaft
+item	createcasing:shadow_steel_encased_jungle_cogwheel	Shadow Steel Encased Jungle Cogwheel
+item	createcasing:shadow_steel_encased_jungle_large_cogwheel	Shadow Steel Encased Jungle Large Cogwheel
+item	createcasing:shadow_steel_encased_jungle_shaft	Shadow Steel Encased Jungle Shaft
+item	createcasing:shadow_steel_encased_large_cogwheel	Shadow Steel Encased Large Cogwheel
+item	createcasing:shadow_steel_encased_mangrove_cogwheel	Shadow Steel Encased Mangrove Cogwheel
+item	createcasing:shadow_steel_encased_mangrove_large_cogwheel	Shadow Steel Encased Mangrove Large Cogwheel
+item	createcasing:shadow_steel_encased_mangrove_shaft	Shadow Steel Encased Mangrove Shaft
+item	createcasing:shadow_steel_encased_mldeg_shaft	Shadow Steel Encased MLDEG Shaft
+item	createcasing:shadow_steel_encased_oak_cogwheel	Shadow Steel Encased Oak Cogwheel
+item	createcasing:shadow_steel_encased_oak_large_cogwheel	Shadow Steel Encased Oak Large Cogwheel
+item	createcasing:shadow_steel_encased_oak_shaft	Shadow Steel Encased Oak Shaft
+item	createcasing:shadow_steel_encased_shaft	Shadow Steel Encased Shaft
+item	createcasing:shadow_steel_encased_spruce_shaft	Shadow Steel Encased Spruce Shaft
+item	createcasing:shadow_steel_encased_warped_cogwheel	Shadow Steel Encased Warped Cogwheel
+item	createcasing:shadow_steel_encased_warped_large_cogwheel	Shadow Steel Encased Warped Large Cogwheel
+item	createcasing:shadow_steel_encased_warped_shaft	Shadow Steel Encased Warped Shaft
+item	createcasing:shadow_steel_encased_zinc_cogwheel	Shadow Steel Encased Zinc Cogwheel
+item	createcasing:shadow_steel_encased_zinc_large_cogwheel	Shadow Steel Encased Zinc Large Cogwheel
+item	createcasing:shadow_steel_encased_zinc_shaft	Shadow Steel Encased Zinc Shaft
+item	createcasing:shadow_steel_gearbox	Shadow Steel Gearbox		recipe crafting_shapeless×2, create:deploying×1 [createcasing:crafting/gearboxes/shadow_steel_from_vertical (+2)]; mined createcasing:shadow_steel_gearbox	1: createcasing:crafting/gearboxes/shadow_steel_vertical
+item	createcasing:shadow_steel_gearshift	Shadow Steel Gearshift		recipe crafting_shapeless×1, create:deploying×1 [createcasing:crafting/gearshifts/shadow_steel_manual_only (+1)]; mined createcasing:shadow_steel_gearshift
+item	createcasing:shadow_steel_mechanical_drill	Shadow Steel Mechanical Drill		recipe crafting_shapeless×1, create:deploying×1 [createcasing:crafting/drills/shadow_steel_manual_only (+1)]; mined createcasing:shadow_steel_mechanical_drill
+item	createcasing:shadow_steel_mechanical_harvester	Shadow Steel Mechanical Harvester		recipe crafting_shapeless×1, create:deploying×1 [createcasing:crafting/harvesters/shadow_steel_manual_only (+1)]; mined createcasing:shadow_steel_mechanical_harvester
+item	createcasing:shadow_steel_mechanical_plough	Shadow Steel Mechanical Plough		recipe crafting_shapeless×1, create:deploying×1 [createcasing:crafting/ploughs/shadow_steel_manual_only (+1)]; mined createcasing:shadow_steel_mechanical_plough
+item	createcasing:shadow_steel_mechanical_roller	Shadow Steel Mechanical Roller		recipe crafting_shapeless×1, create:deploying×1 [createcasing:crafting/rollers/shadow_steel_manual_only (+1)]; mined createcasing:shadow_steel_mechanical_roller
+item	createcasing:shadow_steel_mechanical_saw	Shadow Steel Mechanical Saw		recipe crafting_shapeless×1, create:deploying×1 [createcasing:crafting/saws/shadow_steel_manual_only (+1)]; mined createcasing:shadow_steel_mechanical_saw
+item	createcasing:shadow_steel_mixer	Shadow Steel Mixer		recipe crafting_shapeless×1, create:deploying×1 [createcasing:crafting/mixers/shadow_steel_manual_only (+1)]; mined createcasing:shadow_steel_mixer
+item	createcasing:shadow_steel_portable_storage_interface	Shadow Steel Portable Storage Interface		recipe crafting_shapeless×1, create:deploying×1 [createcasing:crafting/storage_interfaces/shadow_steel_manual_only (+1)]; mined createcasing:shadow_steel_portable_storage_interface
+item	createcasing:shadow_steel_press	Shadow Steel Press		recipe crafting_shapeless×1, create:deploying×1 [createcasing:crafting/presses/shadow_steel_manual_only (+1)]; mined createcasing:shadow_steel_press
+item	createcasing:shadow_steel_sheet	Shadow Steel Sheet		recipe create:pressing×1 [createcasing:pressing/shadow_steel]	40: createcasing:crafting/auto_clutches/shadow_steel_manual_only, createcasing:crafting/chain_conveyors/shadow_steel_manual_only (+38)
+item	createcasing:spruce_shaft	Spruce Shaft		recipe crafting_shaped×1 [createcasing:crafting/shafts/spruce]; mined createcasing:andesite_encased_spruce_shaft, createcasing:brass_encased_spruce_shaft (+9)
+item	createcasing:vertical_brass_gearbox	Brass Vertical Gearbox		recipe crafting_shapeless×1 [createcasing:crafting/gearboxes/brass_vertical]	1: createcasing:crafting/gearboxes/brass_from_vertical
+item	createcasing:vertical_copper_gearbox	Copper Vertical Gearbox		recipe crafting_shapeless×1 [createcasing:crafting/gearboxes/copper_vertical]	1: createcasing:crafting/gearboxes/copper_from_vertical
+item	createcasing:vertical_creative_gearbox	Creative Vertical Gearbox
+item	createcasing:vertical_industrial_iron_gearbox	Industrial Iron Vertical Gearbox		recipe crafting_shapeless×1 [createcasing:crafting/gearboxes/industrial_iron_vertical]	1: createcasing:crafting/gearboxes/industrial_iron_from_vertical
+item	createcasing:vertical_railway_gearbox	Train Vertical Gearbox		recipe crafting_shapeless×1 [createcasing:crafting/gearboxes/railway_vertical]	1: createcasing:crafting/gearboxes/railway_from_vertical
+item	createcasing:vertical_refined_radiance_gearbox	Vertical Refined Radiance Gearbox		recipe crafting_shapeless×1 [createcasing:crafting/gearboxes/refined_radiance_vertical]	1: createcasing:crafting/gearboxes/refined_radiance_from_vertical
+item	createcasing:vertical_shadow_steel_gearbox	Vertical Shadow Steel Gearbox		recipe crafting_shapeless×1 [createcasing:crafting/gearboxes/shadow_steel_vertical]	1: createcasing:crafting/gearboxes/shadow_steel_from_vertical
+item	createcasing:vertical_weathered_iron_gearbox	Weathered Iron Vertical Gearbox		recipe crafting_shapeless×1 [createcasing:crafting/gearboxes/weathered_iron_vertical]	1: createcasing:crafting/gearboxes/weathered_iron_from_vertical
+item	createcasing:vertical_zinc_gearbox	Vertical Zinc Gearbox		recipe crafting_shapeless×1 [createcasing:crafting/gearboxes/zinc_vertical]	1: createcasing:crafting/gearboxes/zinc_from_vertical
+item	createcasing:warped_cogwheel	Warped Cogwheel		mined createcasing:andesite_encased_warped_cogwheel, createcasing:brass_encased_warped_cogwheel (+9)
+item	createcasing:warped_large_cogwheel	Warped Large Cogwheel		recipe crafting_shapeless×1, create:deploying×1 [createcasing:crafting/large_cogwheels/warped_manual_only (+1)]; mined createcasing:andesite_encased_warped_large_cogwheel, createcasing:brass_encased_warped_large_cogwheel (+9)
+item	createcasing:warped_shaft	Warped Shaft		recipe crafting_shaped×1 [createcasing:crafting/shafts/warped]; mined createcasing:andesite_encased_warped_shaft, createcasing:brass_encased_warped_shaft (+9)
+item	createcasing:weathered_iron_adjustable_chain_gearshift	Weathered Iron Adjustable Chain Gearshift		recipe crafting_shapeless×1, create:deploying×1 [createcasing:crafting/chain_gearshifts/weathered_iron_manual_only (+1)]; mined createcasing:weathered_iron_adjustable_chain_gearshift
+item	createcasing:weathered_iron_automatic_clutch	Weathered Iron Automatic Clutch		recipe crafting_shapeless×1, create:deploying×1 [createcasing:crafting/auto_clutches/weathered_iron_manual_only (+1)]; mined createcasing:weathered_iron_automatic_clutch
+item	createcasing:weathered_iron_chain_conveyor	Weathered Iron Chain Conveyor		recipe crafting_shapeless×1, create:deploying×1 [createcasing:crafting/chain_conveyors/weathered_iron_manual_only (+1)]; mined createcasing:weathered_iron_chain_conveyor
+item	createcasing:weathered_iron_clutch	Weathered Iron Clutch		recipe crafting_shapeless×1, create:deploying×1 [createcasing:crafting/clutches/weathered_iron_manual_only (+1)]; mined createcasing:weathered_iron_clutch
+item	createcasing:weathered_iron_configurable_gearbox	Weathered Iron Configurable Gearbox		recipe crafting_shapeless×1, create:deploying×1 [createcasing:crafting/configurable_gearboxes/weathered_iron_manual_only (+1)]; mined createcasing:weathered_iron_configurable_gearbox
+item	createcasing:weathered_iron_deployer	Weathered Iron Deployer		recipe crafting_shapeless×1, create:deploying×1 [createcasing:crafting/deployers/weathered_iron_manual_only (+1)]; mined createcasing:weathered_iron_deployer
+item	createcasing:weathered_iron_depot	Weathered Iron Depot		recipe crafting_shapeless×1, create:deploying×1 [createcasing:crafting/depots/weathered_iron_manual_only (+1)]; mined createcasing:weathered_iron_depot
+item	createcasing:weathered_iron_encased_acacia_cogwheel	Weathered Iron Encased Acacia Cogwheel
+item	createcasing:weathered_iron_encased_acacia_large_cogwheel	Weathered Iron Encased Acacia Large Cogwheel
+item	createcasing:weathered_iron_encased_acacia_shaft	Weathered Iron Encased Acacia Shaft
+item	createcasing:weathered_iron_encased_andesite_cogwheel	Weathered Iron Encased Andesite Cogwheel
+item	createcasing:weathered_iron_encased_andesite_large_cogwheel	Weathered Iron Encased Andesite Large Cogwheel
+item	createcasing:weathered_iron_encased_bamboo_cogwheel	Weathered Iron Encased Bamboo Cogwheel
+item	createcasing:weathered_iron_encased_bamboo_large_cogwheel	Weathered Iron Encased Bamboo Large Cogwheel
+item	createcasing:weathered_iron_encased_bamboo_shaft	Weathered Iron Encased Bamboo Shaft
+item	createcasing:weathered_iron_encased_birch_cogwheel	Weathered Iron Encased Birch Cogwheel
+item	createcasing:weathered_iron_encased_birch_large_cogwheel	Weathered Iron Encased Birch Large Cogwheel
+item	createcasing:weathered_iron_encased_birch_shaft	Weathered Iron Encased Birch Shaft
+item	createcasing:weathered_iron_encased_brass_cogwheel	Weathered Iron Encased Brass Cogwheel
+item	createcasing:weathered_iron_encased_brass_large_cogwheel	Weathered Iron Encased Brass Large Cogwheel
+item	createcasing:weathered_iron_encased_brass_shaft	Weathered Iron Encased Brass Shaft
+item	createcasing:weathered_iron_encased_chain_drive	Weathered Iron Encased Chain Drive		recipe crafting_shapeless×1, create:deploying×1 [createcasing:crafting/chain_drives/weathered_iron_manual_only (+1)]; mined createcasing:weathered_iron_encased_chain_drive
+item	createcasing:weathered_iron_encased_cherry_cogwheel	Weathered Iron Encased Cherry Cogwheel
+item	createcasing:weathered_iron_encased_cherry_large_cogwheel	Weathered Iron Encased Cherry Large Cogwheel
+item	createcasing:weathered_iron_encased_cherry_shaft	Weathered Iron Encased Cherry Shaft
+item	createcasing:weathered_iron_encased_cogwheel	Weathered Iron Encased Cogwheel
+item	createcasing:weathered_iron_encased_copper_cogwheel	Weathered Iron Encased Copper Cogwheel
+item	createcasing:weathered_iron_encased_copper_large_cogwheel	Weathered Iron Encased Copper Large Cogwheel
+item	createcasing:weathered_iron_encased_copper_shaft	Weathered Iron Encased Copper Shaft
+item	createcasing:weathered_iron_encased_crimson_cogwheel	Weathered Iron Encased Crimson Cogwheel
+item	createcasing:weathered_iron_encased_crimson_large_cogwheel	Weathered Iron Encased Crimson Large Cogwheel
+item	createcasing:weathered_iron_encased_crimson_shaft	Weathered Iron Encased Crimson Shaft
+item	createcasing:weathered_iron_encased_dark_oak_cogwheel	Weathered Iron Encased Dark Oak Cogwheel
+item	createcasing:weathered_iron_encased_dark_oak_large_cogwheel	Weathered Iron Encased Dark Oak Large Cogwheel
+item	createcasing:weathered_iron_encased_dark_oak_shaft	Weathered Iron Encased Dark Oak Shaft
+item	createcasing:weathered_iron_encased_fan	Weathered Iron Encased Fan		recipe crafting_shapeless×1, create:deploying×1 [createcasing:crafting/encased_fans/weathered_iron_manual_only (+1)]; mined createcasing:weathered_iron_encased_fan
+item	createcasing:weathered_iron_encased_glass_shaft	Weathered Iron Encased Glass Shaft
+item	createcasing:weathered_iron_encased_jungle_cogwheel	Weathered Iron Encased Jungle Cogwheel
+item	createcasing:weathered_iron_encased_jungle_large_cogwheel	Weathered Iron Encased Jungle Large Cogwheel
+item	createcasing:weathered_iron_encased_jungle_shaft	Weathered Iron Encased Jungle Shaft
+item	createcasing:weathered_iron_encased_large_cogwheel	Weathered Iron Encased Large Cogwheel
+item	createcasing:weathered_iron_encased_mangrove_cogwheel	Weathered Iron Encased Mangrove Cogwheel
+item	createcasing:weathered_iron_encased_mangrove_large_cogwheel	Weathered Iron Encased Mangrove Large Cogwheel
+item	createcasing:weathered_iron_encased_mangrove_shaft	Weathered Iron Encased Mangrove Shaft
+item	createcasing:weathered_iron_encased_mldeg_shaft	Weathered Iron Encased MLDEG Shaft
+item	createcasing:weathered_iron_encased_oak_cogwheel	Weathered Iron Encased Oak Cogwheel
+item	createcasing:weathered_iron_encased_oak_large_cogwheel	Weathered Iron Encased Oak Large Cogwheel
+item	createcasing:weathered_iron_encased_oak_shaft	Weathered Iron Encased Oak Shaft
+item	createcasing:weathered_iron_encased_shaft	Weathered Iron Encased Shaft
+item	createcasing:weathered_iron_encased_spruce_shaft	Weathered Iron Encased Spruce Shaft
+item	createcasing:weathered_iron_encased_warped_cogwheel	Weathered Iron Encased Warped Cogwheel
+item	createcasing:weathered_iron_encased_warped_large_cogwheel	Weathered Iron Encased Warped Large Cogwheel
+item	createcasing:weathered_iron_encased_warped_shaft	Weathered Iron Encased Warped Shaft
+item	createcasing:weathered_iron_encased_zinc_cogwheel	Weathered Iron Encased Zinc Cogwheel
+item	createcasing:weathered_iron_encased_zinc_large_cogwheel	Weathered Iron Encased Zinc Large Cogwheel
+item	createcasing:weathered_iron_encased_zinc_shaft	Weathered Iron Encased Zinc Shaft
+item	createcasing:weathered_iron_gearbox	Weathered Iron Gearbox		recipe crafting_shapeless×2, create:deploying×1 [createcasing:crafting/gearboxes/weathered_iron_from_vertical (+2)]; mined createcasing:weathered_iron_gearbox	1: createcasing:crafting/gearboxes/weathered_iron_vertical
+item	createcasing:weathered_iron_gearshift	Weathered Iron Gearshift		recipe crafting_shapeless×1, create:deploying×1 [createcasing:crafting/gearshifts/weathered_iron_manual_only (+1)]; mined createcasing:weathered_iron_gearshift
+item	createcasing:weathered_iron_mechanical_drill	Weathered Iron Mechanical Drill		recipe crafting_shapeless×1, create:deploying×1 [createcasing:crafting/drills/weathered_iron_manual_only (+1)]; mined createcasing:weathered_iron_mechanical_drill
+item	createcasing:weathered_iron_mechanical_harvester	Weathered Iron Mechanical Harvester		recipe crafting_shapeless×1, create:deploying×1 [createcasing:crafting/harvesters/weathered_iron_manual_only (+1)]; mined createcasing:weathered_iron_mechanical_harvester
+item	createcasing:weathered_iron_mechanical_plough	Weathered Iron Mechanical Plough		recipe crafting_shapeless×1, create:deploying×1 [createcasing:crafting/ploughs/weathered_iron_manual_only (+1)]; mined createcasing:weathered_iron_mechanical_plough
+item	createcasing:weathered_iron_mechanical_roller	Weathered Iron Mechanical Roller		recipe crafting_shapeless×1, create:deploying×1 [createcasing:crafting/rollers/weathered_iron_manual_only (+1)]; mined createcasing:weathered_iron_mechanical_roller
+item	createcasing:weathered_iron_mechanical_saw	Weathered Iron Mechanical Saw		recipe crafting_shapeless×1, create:deploying×1 [createcasing:crafting/saws/weathered_iron_manual_only (+1)]; mined createcasing:weathered_iron_mechanical_saw
+item	createcasing:weathered_iron_mixer	Weathered Iron Mixer		recipe crafting_shapeless×1, create:deploying×1 [createcasing:crafting/mixers/weathered_iron_manual_only (+1)]; mined createcasing:weathered_iron_mixer
+item	createcasing:weathered_iron_portable_storage_interface	Weathered Iron Portable Storage Interface		recipe crafting_shapeless×1, create:deploying×1 [createcasing:crafting/storage_interfaces/weathered_iron_manual_only (+1)]; mined createcasing:weathered_iron_portable_storage_interface
+item	createcasing:weathered_iron_press	Weathered Iron Press		recipe crafting_shapeless×1, create:deploying×1 [createcasing:crafting/presses/weathered_iron_manual_only (+1)]; mined createcasing:weathered_iron_press
+item	createcasing:weathered_iron_sheet	Weathered Iron Sheet		recipe create:pressing×1 [createcasing:pressing/weathered_iron]	40: createcasing:crafting/auto_clutches/weathered_iron_manual_only, createcasing:crafting/chain_conveyors/weathered_iron_manual_only (+38)
+item	createcasing:zinc_adjustable_chain_gearshift	Zinc Adjustable Chain Gearshift		recipe crafting_shapeless×1, create:deploying×1 [createcasing:crafting/chain_gearshifts/zinc_manual_only (+1)]; mined createcasing:zinc_adjustable_chain_gearshift
+item	createcasing:zinc_automatic_clutch	Zinc Automatic Clutch		recipe crafting_shapeless×1, create:deploying×1 [createcasing:crafting/auto_clutches/zinc_manual_only (+1)]; mined createcasing:zinc_automatic_clutch
+item	createcasing:zinc_casing	Zinc Casing		recipe create:item_application×1 [createcasing:item_application/zinc_casing]; mined createcasing:zinc_casing
+item	createcasing:zinc_chain_conveyor	Zinc Chain Conveyor		recipe crafting_shapeless×1, create:deploying×1 [createcasing:crafting/chain_conveyors/zinc_manual_only (+1)]; mined createcasing:zinc_chain_conveyor
+item	createcasing:zinc_clutch	Zinc Clutch		recipe crafting_shapeless×1, create:deploying×1 [createcasing:crafting/clutches/zinc_manual_only (+1)]; mined createcasing:zinc_clutch
+item	createcasing:zinc_cogwheel	Zinc Cogwheel		recipe crafting_shapeless×1, create:deploying×1 [createcasing:crafting/cogwheels/zinc_manual_only (+1)]; mined createcasing:andesite_encased_zinc_cogwheel, createcasing:brass_encased_zinc_cogwheel (+9)
+item	createcasing:zinc_configurable_gearbox	Zinc Configurable Gearbox		recipe crafting_shapeless×1, create:deploying×1 [createcasing:crafting/configurable_gearboxes/zinc_manual_only (+1)]; mined createcasing:zinc_configurable_gearbox
+item	createcasing:zinc_deployer	Zinc Deployer		recipe crafting_shapeless×1, create:deploying×1 [createcasing:crafting/deployers/zinc_manual_only (+1)]; mined createcasing:zinc_deployer
+item	createcasing:zinc_depot	Zinc Depot		recipe crafting_shapeless×1, create:deploying×1 [createcasing:crafting/depots/zinc_manual_only (+1)]; mined createcasing:zinc_depot
+item	createcasing:zinc_encased_acacia_cogwheel	Zinc Encased Acacia Cogwheel
+item	createcasing:zinc_encased_acacia_large_cogwheel	Zinc Encased Acacia Large Cogwheel
+item	createcasing:zinc_encased_acacia_shaft	Zinc Encased Acacia Shaft
+item	createcasing:zinc_encased_andesite_cogwheel	Zinc Encased Andesite Cogwheel
+item	createcasing:zinc_encased_andesite_large_cogwheel	Zinc Encased Andesite Large Cogwheel
+item	createcasing:zinc_encased_bamboo_cogwheel	Zinc Encased Bamboo Cogwheel
+item	createcasing:zinc_encased_bamboo_large_cogwheel	Zinc Encased Bamboo Large Cogwheel
+item	createcasing:zinc_encased_bamboo_shaft	Zinc Encased Bamboo Shaft
+item	createcasing:zinc_encased_birch_cogwheel	Zinc Encased Birch Cogwheel
+item	createcasing:zinc_encased_birch_large_cogwheel	Zinc Encased Birch Large Cogwheel
+item	createcasing:zinc_encased_birch_shaft	Zinc Encased Birch Shaft
+item	createcasing:zinc_encased_brass_cogwheel	Zinc Encased Brass Cogwheel
+item	createcasing:zinc_encased_brass_large_cogwheel	Zinc Encased Brass Large Cogwheel
+item	createcasing:zinc_encased_brass_shaft	Zinc Encased Brass Shaft
+item	createcasing:zinc_encased_chain_drive	Zinc Encased Chain Drive		recipe crafting_shapeless×1, create:deploying×1 [createcasing:crafting/chain_drives/zinc_manual_only (+1)]; mined createcasing:zinc_encased_chain_drive
+item	createcasing:zinc_encased_cherry_cogwheel	Zinc Encased Cherry Cogwheel
+item	createcasing:zinc_encased_cherry_large_cogwheel	Zinc Encased Cherry Large Cogwheel
+item	createcasing:zinc_encased_cherry_shaft	Zinc Encased Cherry Shaft
+item	createcasing:zinc_encased_cogwheel	Zinc Encased Cogwheel
+item	createcasing:zinc_encased_copper_cogwheel	Zinc Encased Copper Cogwheel
+item	createcasing:zinc_encased_copper_large_cogwheel	Zinc Encased Copper Large Cogwheel
+item	createcasing:zinc_encased_copper_shaft	Zinc Encased Copper Shaft
+item	createcasing:zinc_encased_crimson_cogwheel	Zinc Encased Crimson Cogwheel
+item	createcasing:zinc_encased_crimson_large_cogwheel	Zinc Encased Crimson Large Cogwheel
+item	createcasing:zinc_encased_crimson_shaft	Zinc Encased Crimson Shaft
+item	createcasing:zinc_encased_dark_oak_cogwheel	Zinc Encased Dark Oak Cogwheel
+item	createcasing:zinc_encased_dark_oak_large_cogwheel	Zinc Encased Dark Oak Large Cogwheel
+item	createcasing:zinc_encased_dark_oak_shaft	Zinc Encased Dark Oak Shaft
+item	createcasing:zinc_encased_fan	Zinc Encased Fan		recipe crafting_shapeless×1, create:deploying×1 [createcasing:crafting/encased_fans/zinc_manual_only (+1)]; mined createcasing:zinc_encased_fan
+item	createcasing:zinc_encased_glass_shaft	Zinc Encased Glass Shaft
+item	createcasing:zinc_encased_jungle_cogwheel	Zinc Encased Jungle Cogwheel
+item	createcasing:zinc_encased_jungle_large_cogwheel	Zinc Encased Jungle Large Cogwheel
+item	createcasing:zinc_encased_jungle_shaft	Zinc Encased Jungle Shaft
+item	createcasing:zinc_encased_large_cogwheel	Zinc Encased Large Cogwheel
+item	createcasing:zinc_encased_mangrove_cogwheel	Zinc Encased Mangrove Cogwheel
+item	createcasing:zinc_encased_mangrove_large_cogwheel	Zinc Encased Mangrove Large Cogwheel
+item	createcasing:zinc_encased_mangrove_shaft	Zinc Encased Mangrove Shaft
+item	createcasing:zinc_encased_mldeg_shaft	Zinc Encased MLDEG Shaft
+item	createcasing:zinc_encased_oak_cogwheel	Zinc Encased Oak Cogwheel
+item	createcasing:zinc_encased_oak_large_cogwheel	Zinc Encased Oak Large Cogwheel
+item	createcasing:zinc_encased_oak_shaft	Zinc Encased Oak Shaft
+item	createcasing:zinc_encased_shaft	Zinc Encased Shaft
+item	createcasing:zinc_encased_spruce_shaft	Zinc Encased Spruce Shaft
+item	createcasing:zinc_encased_warped_cogwheel	Zinc Encased Warped Cogwheel
+item	createcasing:zinc_encased_warped_large_cogwheel	Zinc Encased Warped Large Cogwheel
+item	createcasing:zinc_encased_warped_shaft	Zinc Encased Warped Shaft
+item	createcasing:zinc_encased_zinc_cogwheel	Zinc Encased Zinc Cogwheel
+item	createcasing:zinc_encased_zinc_large_cogwheel	Zinc Encased Zinc Large Cogwheel
+item	createcasing:zinc_encased_zinc_shaft	Zinc Encased Zinc Shaft
+item	createcasing:zinc_fluid_pipe	Zinc Fluid Pipe		recipe crafting_shapeless×1, create:deploying×1 [createcasing:crafting/fluid_pipes/zinc_manual_only (+1)]; mined createcasing:andesite_encased_zinc_fluid_pipe, createcasing:brass_encased_zinc_fluid_pipe (+10)
+item	createcasing:zinc_fluid_tank	Zinc Fluid Tank		recipe crafting_shapeless×1, create:deploying×1 [createcasing:crafting/fluid_tanks/zinc_manual_only (+1)]; mined createcasing:zinc_fluid_tank
+item	createcasing:zinc_fluid_valve	Zinc Fluid Valve		recipe crafting_shapeless×1, create:deploying×1 [createcasing:crafting/fluid_valves/zinc_manual_only (+1)]; mined createcasing:zinc_fluid_valve
+item	createcasing:zinc_gearbox	Zinc Gearbox		recipe crafting_shapeless×2, create:deploying×1 [createcasing:crafting/gearboxes/zinc_from_vertical (+2)]; mined createcasing:zinc_gearbox	1: createcasing:crafting/gearboxes/zinc_vertical
+item	createcasing:zinc_gearshift	Zinc Gearshift		recipe crafting_shapeless×1, create:deploying×1 [createcasing:crafting/gearshifts/zinc_manual_only (+1)]; mined createcasing:zinc_gearshift
+item	createcasing:zinc_hose_pulley	Zinc Hose Pulley		recipe crafting_shapeless×1, create:deploying×1 [createcasing:crafting/hose_pulleys/zinc_manual_only (+1)]; mined createcasing:zinc_hose_pulley
+item	createcasing:zinc_item_drain	Zinc Item Drain		recipe crafting_shapeless×1, create:deploying×1 [createcasing:crafting/item_drains/zinc_manual_only (+1)]; mined createcasing:zinc_item_drain
+item	createcasing:zinc_large_cogwheel	Zinc Large Cogwheel		recipe crafting_shapeless×1, create:deploying×1 [createcasing:crafting/large_cogwheels/zinc_manual_only (+1)]; mined createcasing:andesite_encased_zinc_large_cogwheel, createcasing:brass_encased_zinc_large_cogwheel (+9)
+item	createcasing:zinc_mechanical_drill	Zinc Mechanical Drill		recipe crafting_shapeless×1, create:deploying×1 [createcasing:crafting/drills/zinc_manual_only (+1)]; mined createcasing:zinc_mechanical_drill
+item	createcasing:zinc_mechanical_harvester	Zinc Mechanical Harvester		recipe crafting_shapeless×1, create:deploying×1 [createcasing:crafting/harvesters/zinc_manual_only (+1)]; mined createcasing:zinc_mechanical_harvester
+item	createcasing:zinc_mechanical_plough	Zinc Mechanical Plough		recipe crafting_shapeless×1, create:deploying×1 [createcasing:crafting/ploughs/zinc_manual_only (+1)]; mined createcasing:zinc_mechanical_plough
+item	createcasing:zinc_mechanical_pump	Zinc Mechanical Pump		recipe crafting_shapeless×1, create:deploying×1 [createcasing:crafting/mechanical_pumps/zinc_manual_only (+1)]; mined createcasing:zinc_mechanical_pump
+item	createcasing:zinc_mechanical_roller	Zinc Mechanical Roller		recipe crafting_shapeless×1, create:deploying×1 [createcasing:crafting/rollers/zinc_manual_only (+1)]; mined createcasing:zinc_mechanical_roller
+item	createcasing:zinc_mechanical_saw	Zinc Mechanical Saw		recipe crafting_shapeless×1, create:deploying×1 [createcasing:crafting/saws/zinc_manual_only (+1)]; mined createcasing:zinc_mechanical_saw
+item	createcasing:zinc_mixer	Zinc Mixer		recipe crafting_shapeless×1, create:deploying×1 [createcasing:crafting/mixers/zinc_manual_only (+1)]; mined createcasing:zinc_mixer
+item	createcasing:zinc_portable_fluid_interface	Zinc Portable Fluid Interface		recipe crafting_shapeless×1, create:deploying×1 [createcasing:crafting/portable_fluid_interfaces/zinc_manual_only (+1)]; mined createcasing:zinc_portable_fluid_interface
+item	createcasing:zinc_portable_storage_interface	Zinc Portable Storage Interface		recipe crafting_shapeless×1, create:deploying×1 [createcasing:crafting/storage_interfaces/zinc_manual_only (+1)]; mined createcasing:zinc_portable_storage_interface
+item	createcasing:zinc_press	Zinc Press		recipe crafting_shapeless×1, create:deploying×1 [createcasing:crafting/presses/zinc_manual_only (+1)]; mined createcasing:zinc_press
+item	createcasing:zinc_shaft	Zinc Shaft		recipe crafting_shapeless×1, create:cutting×1, create:deploying×1 [createcasing:crafting/shafts/zinc_manual_only (+2)]; mined createcasing:andesite_encased_zinc_shaft, createcasing:brass_encased_zinc_shaft (+9)
+item	createcasing:zinc_sheet	Zinc Sheet			84: alchemistry:dissolver/plates/zinc, createaddition:crafting/capacitor_1 (+82)
+item	createcasing:zinc_smart_fluid_pipe	Zinc Smart Fluid Pipe		recipe crafting_shapeless×1, create:deploying×1 [createcasing:crafting/smart_fluid_pipes/zinc_manual_only (+1)]; mined createcasing:zinc_smart_fluid_pipe
+item	createcasing:zinc_spout	Zinc Spout		recipe crafting_shapeless×1, create:deploying×1 [createcasing:crafting/spouts/zinc_manual_only (+1)]; mined createcasing:zinc_spout
+item	createcasing:zinc_steam_engine	Zinc Steam Engine		recipe crafting_shapeless×1, create:deploying×1 [createcasing:crafting/steam_engines/zinc_manual_only (+1)]; mined createcasing:zinc_steam_engine
+item	createcasing:zinc_steam_whistle	Zinc Steam Whistle		recipe crafting_shapeless×1, create:deploying×1 [createcasing:crafting/steam_whistles/zinc_manual_only (+1)]; mined createcasing:zinc_steam_whistle
+item	createcasing:zinc_valve_handle	Zinc Valve Handle		mined createcasing:zinc_valve_handle

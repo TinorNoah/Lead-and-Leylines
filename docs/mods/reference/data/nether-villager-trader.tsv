@@ -1,0 +1,14 @@
+kind	id	name	stats	obtain	used_in
+effect	nethervillagertrader:ghasteffect	Ghast protection
+item	nethervillagertrader:hell_armor_boots	Hell Armor Boots	durability 364, armor +3 feet, armor_toughness +1 feet, knockback_resistance +0.1 feet, epicfight:stamina -0.75 feet, epicfight_poise:poise +12 feet
+item	nethervillagertrader:hell_armor_chestplate	Hell Armor Chestplate	durability 448, armor +7 chest, armor_toughness +1 chest, knockback_resistance +0.1 chest, epicfight:stamina -1.5 chest, epicfight_poise:poise +28 chest
+item	nethervillagertrader:hell_armor_helmet	Hell Armor Helmet	durability 308, armor +3 head, armor_toughness +1 head, knockback_resistance +0.1 head, epicfight:stamina -0.75 head, epicfight_poise:poise +12 head
+item	nethervillagertrader:hell_armor_leggings	Hell Armor Leggings	durability 420, armor +6 legs, armor_toughness +1 legs, knockback_resistance +0.1 legs, epicfight:stamina -2.25 legs, epicfight_poise:poise +24 legs
+item	nethervillagertrader:hell_axe	Hell Axe	durability 1000, attack_damage +5 mainhand, attack_speed -3 mainhand, epicfight:stamina -3 mainhand, epicfight_poise:poise_damage +200 mainhand, epicfight_poise:stance_damage +10 mainhand
+item	nethervillagertrader:hell_ingot	Hell Ingot		recipe crafting_shapeless×1 [nethervillagertrader:hell_ingot_recipe]	2: nethervillagertrader:hell_sword_recipe, nethervillagertrader:tradingblockrecipe
+item	nethervillagertrader:hell_potion	Hell Potion	nutrition 0, saturation 0
+item	nethervillagertrader:hell_sword	Hell Sword	durability 1000, attack_damage +6 mainhand, attack_speed -2.4 mainhand, epicfight_poise:poise_damage +110 mainhand, epicfight_poise:stance_damage +6 mainhand	recipe crafting_shaped×1 [nethervillagertrader:hell_sword_recipe]
+item	nethervillagertrader:nether_sickle	Hell Sickle	durability 1000, attack_damage +4 mainhand, attack_speed -2.3 mainhand, epicfight_poise:poise_damage +75 mainhand, epicfight_poise:stance_damage +6 mainhand
+item	nethervillagertrader:nether_trader_profession_block	Nether Trader Profession Block		recipe crafting_shaped×1 [nethervillagertrader:tradingblockrecipe]; mined nethervillagertrader:nether_trader_profession_block
+profession	nethervillagertrader:nether_trader			registry minecraft:villager_profession
+structure	nethervillagertrader:nether_trader_mansion		minecraft:jigsaw, surface_structures	nethervillagertrader:nether_trader_mansion spacing 70/50; 1 biomes: minecraft:warped_forest

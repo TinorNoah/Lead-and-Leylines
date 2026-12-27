@@ -1,0 +1,3 @@
+kind	id	name	stats	obtain	used_in
+item	packingtape:packaged_block	Packaged Block		mined packingtape:packaged_block
+item	packingtape:tape	Packing Tape	durability 8	recipe crafting_shapeless×1 [packingtape:tape]

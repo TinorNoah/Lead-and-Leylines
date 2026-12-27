@@ -4,7 +4,7 @@
 
 ServerEvents.recipes(event => {
   // =========================================================================
-  // 1. ANTI-BYPASS GATES (Alchemistry, Replication, Tempad, AE2/RS, Warfare)
+  // 1. ANTI-BYPASS GATES (Alchemistry, Replication, Tempad, AE2, Warfare)
   // =========================================================================
 
   // Prevent Alchemistry from synthesizing Armageddon-gated metals/gems out of thin air
@@ -363,7 +363,7 @@ ServerEvents.recipes(event => {
   event.shaped('kubejs:keystone_bastion_core', [
     'CBC',
     'RMS',
-    'GEG',
+    ' GE',
   ], {
     C: 'create:precision_mechanism',
     B: 'armageddon_mod:eldorath_relic',
@@ -380,7 +380,7 @@ ServerEvents.recipes(event => {
   // Keystone II: Verdant Crown
   event.shaped('kubejs:keystone_verdant_crown', [
     'DFD',
-    'TWT',
+    ' WT',
     'IAR',
   ], {
     D: 'iceandfire:fire_dragon_heart',
@@ -394,7 +394,7 @@ ServerEvents.recipes(event => {
 
   // Keystone III: Crucible Seal
   event.shaped('kubejs:keystone_crucible_seal', [
-    'ZNZ',
+    'ZN ',
     'FBF',
     'ILI',
   ], {
@@ -438,7 +438,7 @@ ServerEvents.recipes(event => {
 
   // Keystone VI: Apex Catalyst
   event.shaped('kubejs:keystone_apex_catalyst', [
-    'VCV',
+    'VC ',
     'IOI',
     'MAM',
   ], {
@@ -496,26 +496,7 @@ ServerEvents.recipes(event => {
   makeSeal('kubejs:fracture_seal_zenith', 'armageddon_mod:zoranth_newborn_of_the_zenith_relic', 'armageddon_mod:helionite_ingot', 'singulo:awakening_echo_core', 'celestech:quantum_circuit')
   makeSeal('kubejs:fracture_seal_oblivion', 'armageddon_mod:nyxaris_the_veil_of_oblivion_relic', 'armageddon_mod:shadowed_ingot', 'mekanism:pellet_antimatter', 'marvel:vibranium_ingot')
 
-  // Compress Seals 1-6 & 7-12 cleanly using two intermediate bundles -> Dormant Sovereign's Crown
-  // (Uses vanilla-compatible 3x3 crafting + Hephaestus/MI style density without extra mod recipe schema traps)
-  event.shaped('kubejs:dormant_sovereigns_crown', [
-    'ABC',
-    'DEF',
-    'GHI',
-  ], {
-    A: 'kubejs:fracture_seal_iron',
-    B: 'kubejs:fracture_seal_gold',
-    C: 'kubejs:fracture_seal_emerald',
-    D: 'kubejs:fracture_seal_diamond',
-    E: 'kubejs:fracture_seal_netherite',
-    F: 'kubejs:fracture_seal_elvenite',
-    G: 'kubejs:fracture_seal_voiderite',
-    H: 'kubejs:fracture_seal_doom',
-    I: 'kubejs:fracture_seal_calamity',
-  }).id('lead_leylines:dormant_crown_stage_1_temp')
-
-  // Upgrade stage with Seals 10-12 + Eternal Stella + Trapped Souls
-  event.remove({ id: 'lead_leylines:dormant_crown_stage_1_temp' })
+  // Seven Seals hold the Crown. The remaining five go into the hull, engine and archive.
   event.shapeless('kubejs:dormant_sovereigns_crown', [
     'kubejs:fracture_seal_blood',
     'kubejs:fracture_seal_zenith',
@@ -527,9 +508,6 @@ ServerEvents.recipes(event => {
     'kubejs:fracture_seal_elvenite',
     'kubejs:fracture_seal_calamity',
   ]).id('lead_leylines:dormant_sovereigns_crown_ritual')
-
-  // Also ensure Seals 2,3,4,7,8 feed into keystone/ark or add a second shapeless seal-binding catalyst so ALL 12 Seals are mandatory!
-  // We require Seals 2, 3, 4, 7, 8 directly in Ark Apex Genome and Reality Recompiler Core below!
 
   // =========================================================================
   // 5. ACT III: THE CHRONOS-SINGULARITY ARK SUBSYSTEMS
@@ -586,7 +564,7 @@ ServerEvents.recipes(event => {
   // Subsystem 4: Sovereign's Apex Genome
   event.shaped('kubejs:ark_apex_genome', [
     'VCN',
-    'RSR',
+    'RS ',
     'MZM',
   ], {
     V: 'marvel:vibranium_block',
@@ -623,9 +601,9 @@ ServerEvents.recipes(event => {
 
   event.remove({ output: 'modern_industrialization:replicator' })
   event.shaped('modern_industrialization:replicator', [
-    'OAO',
+    ' A ',
     'QSQ',
-    'ORO',
+    'OR ',
   ], {
     O: 'kubejs:omniversal_core',
     A: 'mekanism:pellet_antimatter',

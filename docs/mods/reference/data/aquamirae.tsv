@@ -1,0 +1,119 @@
+kind	id	name	stats	obtain	used_in
+ability-set	aquamirae:abyssal_armor			registry aquamirae:ability_set
+ability-set	aquamirae:abyssal_warlock_armor			registry aquamirae:ability_set
+ability-set	aquamirae:dagger_of_greed			registry aquamirae:ability_set
+ability-set	aquamirae:dreadwake			registry aquamirae:ability_set
+ability-set	aquamirae:jawbreaker			registry aquamirae:ability_set
+ability-set	aquamirae:remnant_saber			registry aquamirae:ability_set
+ability-set	aquamirae:salvager_armor			registry aquamirae:ability_set
+ability-set	aquamirae:shatterblade			registry aquamirae:ability_set
+ability-set	aquamirae:shatterspike			registry aquamirae:ability_set
+ability-set	aquamirae:tempest_trident			registry aquamirae:ability_set
+ability-set	aquamirae:terrible_armor			registry aquamirae:ability_set
+ability-set	aquamirae:terrible_blade			registry aquamirae:ability_set
+ability-set	aquamirae:terrible_cleaver			registry aquamirae:ability_set
+ability-set	aquamirae:terrible_fang			registry aquamirae:ability_set
+ability-set	aquamirae:terrible_warlock_armor			registry aquamirae:ability_set
+ability-set	aquamirae:tidepiercer			registry aquamirae:ability_set
+effect	aquamirae:armor_shatter	Armor Shatter
+effect	aquamirae:crystallization	Crystallization
+effect	aquamirae:devouring_curse	Devouring Curse
+effect	aquamirae:fury_of_the_depths	Fury of the Depths
+effect	aquamirae:health_shatter	Health Shatter
+effect	aquamirae:poison_immunity	Poison Immunity
+effect	aquamirae:resilience_of_the_depths	Resilience of the Depths
+entity	aquamirae:abyssal_scyphoid	Abyssal Scyphoid	water_ambient, health 20	spawns in 2 biomes: minecraft:deep_cold_ocean, minecraft:deep_frozen_ocean	loot aquamirae:entities/abyssal_scyphoid
+entity	aquamirae:anglerfish	Anglerfish	monster, health 20, damage 2	spawns in 2 biomes: minecraft:deep_cold_ocean, minecraft:deep_frozen_ocean	loot aquamirae:entities/anglerfish
+entity	aquamirae:captain_cornelia	Ghost of Captain Cornelia	monster, health 20, damage 2		loot aquamirae:entities/captain_cornelia
+entity	aquamirae:eel	Eel	monster, health 20, damage 2	placed in aquamirae:pirate_shelter/main	loot aquamirae:entities/eel
+entity	aquamirae:golden_moth	Golden Moth	ambient, health 20	structure spawns aquamirae:surface/arch; placed in aquamirae:pirate_shelter/main	loot aquamirae:entities/golden_moth
+entity	aquamirae:maw	Maw	monster, health 20, damage 2	spawns in 2 biomes: minecraft:deep_cold_ocean, minecraft:deep_frozen_ocean	loot aquamirae:entities/maw
+entity	aquamirae:maze_mother	Maze Mother	monster, health 20, damage 2		loot aquamirae:entities/maze_mother
+entity	aquamirae:scuttler	Scuttler	ambient, health 20	spawns in 2 biomes: minecraft:deep_cold_ocean, minecraft:deep_frozen_ocean	loot aquamirae:entities/scuttler
+entity	aquamirae:shellback	Shellback	creature, health 20
+entity	aquamirae:spinefish	Spinefish	water_ambient, health 20	spawns in 2 biomes: minecraft:deep_cold_ocean, minecraft:deep_frozen_ocean	loot aquamirae:entities/spinefish
+entity	aquamirae:tortured_soul	Tortured Soul	monster, health 20, damage 2	placed in aquamirae:pirate_shelter/main
+entity-other	aquamirae:abyssal_shard	entity.aquamirae.abyssal_shard	misc
+entity-other	aquamirae:maze_rose	Maze Rose	misc
+entity-other	aquamirae:terrible_chakram	Terrible Chakram	misc
+item	aquamirae:abyssal_amethyst	Abyssal Amethyst		loot aquamirae:entities/maze_mother, aquamirae:stashes/treasure_pouch	17: aquamirae:abyssal_boots_smithing, aquamirae:abyssal_brigandine_smithing (+15)
+item	aquamirae:abyssal_boots	Abyssal Boots	durability 650, armor +3 feet, armor_toughness +2 feet, aquamirae:depths_resilience +20% feet, epicfight:stamina -0.75 feet, epicfight_poise:poise +12 feet	recipe smithing_transform×1 [aquamirae:abyssal_boots_smithing]
+item	aquamirae:abyssal_brigandine	Abyssal Brigandine	durability 800, armor +8 chest, armor_toughness +2 chest, aquamirae:depths_resilience +20% chest, epicfight:stamina -2.25 chest, epicfight_poise:poise +32 chest	recipe smithing_transform×1 [aquamirae:abyssal_brigandine_smithing]
+item	aquamirae:abyssal_heaume	Abyssal Heaume	durability 550, armor +3 head, armor_toughness +2 head, aquamirae:depths_resilience +20% head, epicfight:stamina -0.75 head, epicfight_poise:poise +12 head	recipe smithing_transform×1 [aquamirae:abyssal_heaume_smithing]
+item	aquamirae:abyssal_leggings	Abyssal Leggings	durability 750, armor +6 legs, armor_toughness +2 legs, aquamirae:depths_resilience +20% legs, epicfight:stamina -2.25 legs, epicfight_poise:poise +24 legs	recipe smithing_transform×1 [aquamirae:abyssal_leggings_smithing]
+item	aquamirae:abyssal_scyphoid_spawn_egg	Abyssal Scyphoid Spawn Egg
+item	aquamirae:abyssal_tiara	Abyssal Tiara	durability 550, armor +3 head, armor_toughness +2 head, aquamirae:depths_resilience +30% head, epicfight:stamina -0.75 head, epicfight_poise:poise +12 head	recipe crafting_shaped×1 [aquamirae:abyssal_tiara]
+item	aquamirae:abyssal_upgrade_smithing_template	Smithing Template		recipe crafting_shaped×1 [aquamirae:abyssal_upgrade_smithing_template]	8: aquamirae:abyssal_boots_smithing, aquamirae:abyssal_brigandine_smithing (+6)
+item	aquamirae:angler_fang	Angler Fang		loot aquamirae:entities/anglerfish	4: aquamirae:bone_meal_from_angler_fang, aquamirae:terrible_chakram (+2)
+item	aquamirae:anglerfish_spawn_egg	Anglerfish Spawn Egg
+item	aquamirae:captain_cornelia_spawn_egg	Captain Cornelia Spawn Egg
+item	aquamirae:cooked_spinefish	Cooked Spinefish	nutrition 8, saturation 12.8	recipe campfire_cooking×1, smelting×1, smoking×1 [aquamirae:cooked_spinefish_from_campfire (+2)]; loot dungeons_arise:chests/illager_corsair/illager_corsair_supply, dungeons_arise:chests/illager_galley/illager_galley_supply, dungeons_arise:chests/monastery/monastery_barrels (+5)	3: aquamirae:poseidon_breakfast, aquamirae:sea_stew (+1)
+item	aquamirae:cracked_record	Cracked Record		loot aquamirae:stashes/treasure_pouch, dungeons_arise:chests/mines_treasure_small, dungeons_arise:chests/mining_system/mining_system_barrels (+4)
+item	aquamirae:dagger_of_greed	Dagger of Greed	attack_damage +8 mainhand, attack_speed -2 mainhand, aquamirae:depths_fury +100% mainhand, epicfight_poise:poise_damage +110 mainhand, epicfight_poise:stance_damage +6 mainhand	loot aquamirae:chests/frozen_chest, aquamirae:chests/ship_2
+item	aquamirae:dead_sea_scroll	Dead Sea Scroll		loot aquamirae:entities/eel	1: aquamirae_nouveau:glyph_eel_roar
+item	aquamirae:dreadwake	Dreadwake	durability 4400, attack_damage +6 mainhand, attack_speed -2 mainhand, aquamirae:depths_fury +50% mainhand, epicfight_poise:poise_damage +75 mainhand, epicfight_poise:stance_damage +6 mainhand	recipe crafting_shaped×1 [aquamirae:dreadwake]	1: aquamirae_nouveau:glyph_abyssal_shard
+item	aquamirae:echo_compass	Echo Compass		recipe crafting_shaped×1 [aquamirae:echo_compass]
+item	aquamirae:eel_spawn_egg	Eel Spawn Egg
+item	aquamirae:esca	Esca	nutrition 2, saturation 4.8	loot aquamirae:chests/ship_1, aquamirae:entities/anglerfish	6: aquamirae:esca_skewer, aquamirae:luminescent_bubble (+4)
+item	aquamirae:esca_skewer	Esca Skewer	nutrition 8, saturation 19.2	recipe crafting_shaped×1 [aquamirae:esca_skewer]; loot aquamirae:stashes/treasure_pouch
+item	aquamirae:fin	Fin	nutrition 1, saturation 0	loot aquamirae:chests/ship_1, aquamirae:entities/anglerfish, aquamirae:entities/eel (+2)	13: aquamirae:sea_stew, aquamirae:terrible_blade (+11)
+item	aquamirae:frozen_chest	Frozen Chest
+item	aquamirae:frozen_key	Frozen Key		loot aquamirae:entities/captain_cornelia	1: aquamirae_nouveau:glyph_cornelia_vortex
+item	aquamirae:golden_moth_jar	Golden Moth Jar
+item	aquamirae:golden_moth_spawn_egg	Golden Moth Spawn Egg
+item	aquamirae:jawbreaker	Jawbreaker	durability 4400, nutrition 2, saturation 1.2, attack_damage +13 mainhand, attack_speed -2.8 mainhand, aquamirae:depths_fury +80% mainhand, entity_interaction_range +33% mainhand, epicfight:stamina -1.5 mainhand, epicfight_poise:poise_damage +150 mainhand, epicfight_poise:stance_damage +8 mainhand
+item	aquamirae:jellyfish_jelly	Jellyfish Jelly	nutrition 1, saturation 4	loot aquamirae:entities/abyssal_scyphoid	2: aquamirae:poseidon_breakfast, aquamirae_nouveau:glyph_scyphoid_sting
+item	aquamirae:logbook	Logbook
+item	aquamirae:luminescent_bubble	Luminescent Bubble		recipe crafting_shaped×1 [aquamirae:luminescent_bubble]; mined aquamirae:luminescent_bubble
+item	aquamirae:luminescent_lamp	Luminescent Lamp		recipe crafting_shaped×1 [aquamirae:luminescent_lamp]; mined aquamirae:luminescent_lamp
+item	aquamirae:maelstrom_vestige	Maelstrom Vestige			1: aquamirae:dreadwake
+item	aquamirae:maw_spawn_egg	Maw Spawn Egg
+item	aquamirae:maze_mother_spawn_egg	Maze Mother Spawn Egg
+item	aquamirae:maze_rose	Maze Rose		recipe crafting_shaped×1 [aquamirae:maze_rose]	1: aquamirae_nouveau:glyph_maze_rose
+item	aquamirae:music_disc_forsaken_drownage	Music Disc		loot aquamirae:entities/captain_cornelia, dungeons_arise:chests/mines_treasure_small, dungeons_arise:chests/mining_system/mining_system_barrels (+4)
+item	aquamirae:music_disc_horizon	Music Disc		loot aquamirae:chests/ship_2, dungeons_arise:chests/mines_treasure_small, dungeons_arise:chests/mining_system/mining_system_barrels (+4)
+item	aquamirae:oxyhelium	Oxyhelium		mined aquamirae:oxyhelium	5: aquamirae:esca_skewer, aquamirae:luminescent_bubble (+3)
+item	aquamirae:painting_anglerfish	Collectible Painting		loot aquamirae:chests/frozen_chest
+item	aquamirae:painting_aurora	Collectible Painting		loot aquamirae:chests/frozen_chest
+item	aquamirae:painting_oxyhelium	Collectible Painting		loot aquamirae:chests/frozen_chest
+item	aquamirae:painting_tortured_soul	Collectible Painting		loot aquamirae:chests/frozen_chest
+item	aquamirae:pirate_pouch	Pirate Pouch		mined aquamirae:pirate_pouch; loot aquamirae:chests/camp_barrel, aquamirae:entities/maze_captain, aquamirae:entities/maze_pillager
+item	aquamirae:poseidon_breakfast	Poseidon Breakfast	nutrition 20, saturation 64	recipe crafting_shaped×1 [aquamirae:poseidon_breakfast]
+item	aquamirae:remnant_saber	Remnant Saber	durability 250, attack_damage +4 mainhand, attack_speed -2 mainhand, aquamirae:depths_fury +20% mainhand, epicfight_poise:poise_damage +110 mainhand, epicfight_poise:stance_damage +6 mainhand	recipe crafting_shaped×1 [aquamirae:remnant_saber]	1: aquamirae:bone_meal_from_remnant_saber
+item	aquamirae:rune_of_the_storm	Rune of the Storm		loot aquamirae:chests/frozen_chest
+item	aquamirae:salvager_boots	Salvager Boots	durability 520, armor +1 feet, armor_toughness +0 feet, aquamirae:depths_resilience +10% feet, water_movement_efficiency +0.33 feet, submerged_mining_speed +0.33 feet, epicfight_poise:poise +4 feet	recipe crafting_shaped×1 [aquamirae:salvager_boots]
+item	aquamirae:salvager_helmet	Salvager Helmet	durability 550, armor +3 head, armor_toughness +3 head, knockback_resistance +0.1 head, aquamirae:depths_resilience +50% head, epicfight:stamina -0.75 head, epicfight_poise:poise +12 head	loot aquamirae:entities/captain_cornelia
+item	aquamirae:salvager_suit	Salvager Suit	durability 640, armor +5 chest, armor_toughness +0 chest, aquamirae:depths_resilience +10% chest, water_movement_efficiency +0.33 chest, submerged_mining_speed +0.33 chest, epicfight_poise:poise +20 chest	recipe crafting_shaped×1 [aquamirae:salvager_suit]
+item	aquamirae:salvager_waders	Salvager Waders	durability 600, armor +3 legs, armor_toughness +0 legs, aquamirae:depths_resilience +10% legs, water_movement_efficiency +0.33 legs, submerged_mining_speed +0.33 legs, epicfight_poise:poise +12 legs	recipe crafting_shaped×1 [aquamirae:salvager_waders]
+item	aquamirae:scuttler_spawn_egg	Scuttler Spawn Egg
+item	aquamirae:sea_casserole	Sea Casserole	nutrition 6, saturation 4.8	loot aquamirae:stashes/treasure_pouch
+item	aquamirae:sea_stew	Sea Stew	nutrition 12, saturation 28.8	recipe crafting_shaped×1 [aquamirae:sea_stew]; loot aquamirae:chests/frozen_chest, aquamirae:chests/ship_2
+item	aquamirae:sharp_bones	Sharp Bones	nutrition 1, saturation 0	loot aquamirae:chests/camp_barrel, aquamirae:entities/eel, aquamirae:entities/maw (+1)	3: aquamirae:bone_meal_from_sharp_bones, aquamirae:remnant_saber (+1)
+item	aquamirae:shatterblade	Shatterblade	durability 2200, attack_damage +6 mainhand, attack_speed -2.6 mainhand, aquamirae:depths_fury +60% mainhand, epicfight_poise:poise_damage +110 mainhand, epicfight_poise:stance_damage +6 mainhand	recipe crafting_shaped×1 [aquamirae:shatterblade]	1: aquamirae_nouveau:glyph_health_burst
+item	aquamirae:shatterspike	Shatterspike	durability 1400, attack_damage +13 mainhand, attack_speed -3.2 mainhand, aquamirae:depths_fury +60% mainhand, entity_interaction_range +33% mainhand, epicfight_poise:poise_damage +110 mainhand, epicfight_poise:stance_damage +6 mainhand, entity_interaction_range +0 mainhand	recipe crafting_shaped×1 [aquamirae:shatterspike]	2: aquamirae_nouveau:glyph_armor_burst, aquamirae_nouveau:glyph_armor_shatter
+item	aquamirae:shell_horn	Shell Horn		loot aquamirae:entities/maze_captain
+item	aquamirae:shellback_spawn_egg	Shellback Spawn Egg
+item	aquamirae:ship_graveyard_echo	Ship Graveyard Echo		loot aquamirae:entities/abyssal_scyphoid, aquamirae:entities/anglerfish, aquamirae:entities/maw (+2)	11: aquamirae:abyssal_upgrade_smithing_template, aquamirae:dreadwake (+9)
+item	aquamirae:spinefish	Raw Spinefish	nutrition 3, saturation 0	loot aquamirae:chests/ship_1, aquamirae:entities/eel, aquamirae:entities/spinefish (+8)	3: aquamirae:cooked_spinefish_from_campfire, aquamirae:cooked_spinefish_from_smelting (+1)
+item	aquamirae:spinefish_spawn_egg	Spinefish Spawn Egg
+item	aquamirae:tempest_trident	Tempest Trident	durability 4400, attack_damage +13 mainhand, attack_speed -2.8 mainhand, aquamirae:depths_fury +80% mainhand, entity_interaction_range +33% mainhand, epicfight_poise:poise_damage +110 mainhand, epicfight_poise:stance_damage +6 mainhand, entity_interaction_range +0 mainhand
+item	aquamirae:terrible_blade	Terrible Blade	durability 750, attack_damage +4 mainhand, attack_speed -1 mainhand, aquamirae:depths_fury +40% mainhand, epicfight_poise:poise_damage +110 mainhand, epicfight_poise:stance_damage +6 mainhand	recipe crafting_shaped×1 [aquamirae:terrible_blade]
+item	aquamirae:terrible_boots	Terrible Boots	durability 390, armor +2 feet, armor_toughness +0 feet, aquamirae:depths_resilience +15% feet, epicfight_poise:poise +8 feet	recipe smithing_transform×1 [aquamirae:terrible_boots_smithing]
+item	aquamirae:terrible_chakram	Terrible Chakram		recipe crafting_shaped×1 [aquamirae:terrible_chakram]	1: aquamirae_nouveau:glyph_terrible_chakram
+item	aquamirae:terrible_chestplate	Terrible Chestplate	durability 480, armor +6 chest, armor_toughness +0 chest, aquamirae:depths_resilience +15% chest, epicfight:stamina -0.75 chest, epicfight_poise:poise +24 chest	recipe smithing_transform×1 [aquamirae:terrible_chestplate_smithing]
+item	aquamirae:terrible_cleaver	Terrible Cleaver	durability 750, attack_damage +6 mainhand, attack_speed -3 mainhand, aquamirae:depths_fury +40% mainhand, epicfight_poise:poise_damage +110 mainhand, epicfight_poise:stance_damage +6 mainhand	recipe crafting_shaped×1 [aquamirae:terrible_cleaver]
+item	aquamirae:terrible_fang	Terrible Fang	durability 750, attack_damage +5 mainhand, attack_speed -2 mainhand, aquamirae:depths_fury +40% mainhand, epicfight_poise:poise_damage +110 mainhand, epicfight_poise:stance_damage +6 mainhand	recipe crafting_shaped×1 [aquamirae:terrible_fang]
+item	aquamirae:terrible_helmet	Terrible Helmet	durability 330, armor +2 head, armor_toughness +0 head, aquamirae:depths_resilience +15% head, epicfight_poise:poise +8 head	recipe smithing_transform×1 [aquamirae:terrible_helmet_smithing]
+item	aquamirae:terrible_leggings	Terrible Leggings	durability 450, armor +5 legs, armor_toughness +0 legs, aquamirae:depths_resilience +15% legs, epicfight:stamina -1.5 legs, epicfight_poise:poise +20 legs	recipe smithing_transform×1 [aquamirae:terrible_leggings_smithing]
+item	aquamirae:terrible_upgrade_smithing_template	Smithing Template		recipe crafting_shaped×1 [aquamirae:terrible_upgrade_smithing_template]; loot aquamirae:stashes/pirate_pouch, aquamirae:stashes/treasure_pouch	10: aquamirae:abyssal_upgrade_smithing_template, aquamirae:terrible_boots_smithing (+8)
+item	aquamirae:tidepiercer	Tidepiercer	durability 4400, attack_damage +13 mainhand, attack_speed -2.8 mainhand, aquamirae:depths_fury +80% mainhand, entity_interaction_range +33% mainhand, epicfight_poise:poise_damage +110 mainhand, epicfight_poise:stance_damage +6 mainhand, entity_interaction_range +0 mainhand
+item	aquamirae:tortured_soul_spawn_egg	Tortured Soul Spawn Egg
+item	aquamirae:treasure_pouch	Treasure Pouch		mined aquamirae:treasure_pouch; loot aquamirae:chests/frozen_chest, aquamirae:entities/captain_cornelia, aquamirae:entities/eel (+2)
+item	aquamirae:void_squid	Void Squid	nutrition 20, saturation 80	loot aquamirae:stashes/treasure_pouch	1: aquamirae:poseidon_breakfast
+item	aquamirae:wisteria_niveis	Wisteria Niveis		mined aquamirae:wisteria_niveis	2: aquamirae:esca_skewer, aquamirae:green_dye_from_wisteria
+structure	aquamirae:pirate_outpost		minecraft:jigsaw, top_layer_modification	aquamirae:pirate_outpost spacing ?/?; 2 biomes: minecraft:deep_cold_ocean, minecraft:deep_frozen_ocean
+structure	aquamirae:pirate_shelter		minecraft:jigsaw, top_layer_modification	aquamirae:pirate_shelter spacing ?/?; 2 biomes: minecraft:deep_cold_ocean, minecraft:deep_frozen_ocean
+structure	aquamirae:pirate_ship		minecraft:jigsaw, top_layer_modification	aquamirae:pirate_ship spacing ?/?; 2 biomes: minecraft:deep_cold_ocean, minecraft:deep_frozen_ocean
+structure	aquamirae:shipwreck		minecraft:shipwreck, surface_structures	aquamirae:shipwreck spacing 12/2; 2 biomes: minecraft:deep_cold_ocean, minecraft:deep_frozen_ocean
+structure	aquamirae:surface/arch		minecraft:jigsaw, fluid_springs	aquamirae:surface spacing 8/0; 2 biomes: minecraft:deep_cold_ocean, minecraft:deep_frozen_ocean
+structure	aquamirae:surface/spiral		minecraft:jigsaw, fluid_springs	aquamirae:surface spacing 8/0; 2 biomes: minecraft:deep_cold_ocean, minecraft:deep_frozen_ocean

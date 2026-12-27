@@ -1,0 +1,48 @@
+kind	id	name	stats	obtain	used_in
+effect	olympusmythology:invisibility_of_hades	Invisibility of Hades
+effect	olympusmythology:lightning_stun	Lightning Stun
+entity	olympusmythology:elite_harpy	Elite Harpy	monster, health 70, damage 8, armor 8	spawns in 34 biomes: ars_elemental:flashing_forest, biomeswevegone:canadian_shield, biomeswevegone:crag_gardens (+31)	loot olympusmythology:entities/elite_harpy
+entity	olympusmythology:harpy	Harpy	monster, health 35, damage 5, armor 6	spawns in 34 biomes: ars_elemental:flashing_forest, biomeswevegone:canadian_shield, biomeswevegone:crag_gardens (+31)	loot olympusmythology:entities/harpy
+entity-other	olympusmythology:absorbed_soul	Absorbed Soul	misc
+entity-other	olympusmythology:harpy_projectile	entity.olympusmythology.harpy_projectile	misc
+entity-other	olympusmythology:poseidon_trident	entity.olympusmythology.poseidon_trident	misc
+entity-other	olympusmythology:spear_of_ares	entity.olympusmythology.spear_of_ares	misc
+entity-other	olympusmythology:summoning_spears	entity.olympusmythology.summoning_spears	misc
+item	olympusmythology:air_cloud_block	Air Cloud Block		recipe crafting_shaped×1 [olympusmythology:air_cloud_block]; mined olympusmythology:air_cloud_block
+item	olympusmythology:aphrodite_lyre	Aphrodite's Lyre		loot olympusmythology:chests/parthenon_chest
+item	olympusmythology:bow_of_artemis	Artemis's Bow	durability 2000	loot olympusmythology:chests/parthenon_chest
+item	olympusmythology:bracers_of_zeus	Bracers of Zeus		loot olympusmythology:chests/parthenon_chest
+item	olympusmythology:climbing_rose	Climbing Rose		recipe crafting_shaped×1 [olympusmythology:climbing_rose]; mined olympusmythology:climbing_rose
+item	olympusmythology:cracked_pentelic_marble_brick	Cracked Pentelic Marble Brick		recipe smelting×1 [olympusmythology:cracked_pentelic_marble_brick]; mined olympusmythology:cracked_pentelic_marble_brick	6: olympusmythology:cracked_pentelic_marble_brick_slab, olympusmythology:cracked_pentelic_marble_brick_slab_from_cracked_pentelic_marble_brick_stonecutting (+4)
+item	olympusmythology:cracked_pentelic_marble_brick_slab	Cracked Pentelic Marble Brick Slab		recipe crafting_shaped×1, stonecutting×1 [olympusmythology:cracked_pentelic_marble_brick_slab (+1)]; mined olympusmythology:cracked_pentelic_marble_brick_slab
+item	olympusmythology:cracked_pentelic_marble_brick_stairs	Cracked Pentelic Marble Brick Stairs		recipe crafting_shaped×1, stonecutting×1 [olympusmythology:cracked_pentelic_marble_brick_stairs (+1)]; mined olympusmythology:cracked_pentelic_marble_brick_stairs
+item	olympusmythology:cracked_pentelic_marble_brick_wall	Cracked Pentelic Marble Brick Wall		recipe crafting_shaped×1, stonecutting×1 [olympusmythology:cracked_pentelic_marble_brick_wall (+1)]; mined olympusmythology:cracked_pentelic_marble_brick_wall
+item	olympusmythology:elite_harpy_spawn_egg	Elite Harpy Spawn Egg
+item	olympusmythology:harpy_spawn_egg	Harpy Spawn Egg
+item	olympusmythology:helmet_of_hades	Helmet of Hades		loot olympusmythology:chests/parthenon_chest
+item	olympusmythology:hermes_sandals	Hermes' Sandals		loot olympusmythology:chests/parthenon_chest
+item	olympusmythology:instruments_of_hephaestus	Instruments of Hephaestus		loot olympusmythology:chests/parthenon_chest
+item	olympusmythology:locked_chest	Locked Chest
+item	olympusmythology:parthenon_key	Parthenon Key
+item	olympusmythology:parthenon_spawner	Parthenon Spawner
+item	olympusmythology:parthenon_terracotta_tile_slab	Parthenon Terracotta Tile Slab		recipe crafting_shaped×1, stonecutting×1 [olympusmythology:parthenon_terracotta_tile_slab (+1)]; mined olympusmythology:parthenon_terracotta_tile_slab
+item	olympusmythology:parthenon_terracotta_tile_stairs	Parthenon Terracotta Tile Stairs		recipe crafting_shaped×1, stonecutting×1 [olympusmythology:parthenon_terracotta_tile_stairs (+1)]; mined olympusmythology:parthenon_terracotta_tile_stairs
+item	olympusmythology:parthenon_terracotta_tiles	Parthenon Terracotta Tiles		recipe stonecutting×1 [olympusmythology:parthenon_terracotta_tiles_from_terracotta_stonecutting]; mined olympusmythology:parthenon_terracotta_tiles	4: olympusmythology:parthenon_terracotta_tile_slab, olympusmythology:parthenon_terracotta_tile_slab_from_parthenon_terracotta_tiles_stonecutting (+2)
+item	olympusmythology:pentelic_marble	Pentelic Marble		mined olympusmythology:pentelic_marble	17: create_dragons_plus:sandpaper_polishing/olympusmythology/pentelic_marble, olympusmythology:pentelic_marble_brick_from_pentelic_marble_stonecutting (+15)
+item	olympusmythology:pentelic_marble_brick	Pentelic Marble Brick		recipe crafting_shaped×1, stonecutting×2 [olympusmythology:pentelic_marble_brick (+2)]; mined olympusmythology:pentelic_marble_brick	7: olympusmythology:cracked_pentelic_marble_brick, olympusmythology:pentelic_marble_brick_slab (+5)
+item	olympusmythology:pentelic_marble_brick_slab	Pentelic Marble Brick Slab		recipe crafting_shaped×1, stonecutting×3 [olympusmythology:pentelic_marble_brick_slab (+3)]; mined olympusmythology:pentelic_marble_brick_slab
+item	olympusmythology:pentelic_marble_brick_stairs	Pentelic Marble Brick Stairs		recipe crafting_shaped×1, stonecutting×3 [olympusmythology:pentelic_marble_brick_stairs (+3)]; mined olympusmythology:pentelic_marble_brick_stairs
+item	olympusmythology:pentelic_marble_brick_wall	Pentelic Marble Brick Wall		recipe crafting_shaped×1, stonecutting×3 [olympusmythology:pentelic_marble_brick_wall (+3)]; mined olympusmythology:pentelic_marble_brick_wall
+item	olympusmythology:pentelic_marble_column	Pentelic Marble Column		recipe crafting_shaped×1, stonecutting×2 [olympusmythology:pentelic_marble_column (+2)]; mined olympusmythology:pentelic_marble_column
+item	olympusmythology:pentelic_marble_slab	Pentelic Marble Slab		recipe crafting_shaped×1, stonecutting×1 [olympusmythology:pentelic_marble_slab (+1)]; mined olympusmythology:pentelic_marble_slab	1: create_dragons_plus:sandpaper_polishing/olympusmythology/pentelic_marble_slab
+item	olympusmythology:pentelic_marble_stairs	Pentelic Marble Stairs		recipe crafting_shaped×1, stonecutting×1 [olympusmythology:pentelic_marble_stairs (+1)]; mined olympusmythology:pentelic_marble_stairs	1: create_dragons_plus:sandpaper_polishing/olympusmythology/pentelic_marble_stairs
+item	olympusmythology:pentelic_marble_wall	Pentelic Marble Wall		recipe crafting_shaped×1, stonecutting×1 [olympusmythology:pentelic_marble_wall (+1)]; mined olympusmythology:pentelic_marble_wall	1: create_dragons_plus:sandpaper_polishing/olympusmythology/pentelic_marble_wall
+item	olympusmythology:persephone_cup	Persephone's Cup		loot olympusmythology:chests/parthenon_chest
+item	olympusmythology:polished_pentelic_marble	Polished Pentelic Marble		recipe crafting_shaped×1, create:sandpaper_polishing×1, stonecutting×1 [create_dragons_plus:sandpaper_polishing/olympusmythology/pentelic_marble (+2)]; mined olympusmythology:polished_pentelic_marble	13: olympusmythology:pentelic_marble_brick, olympusmythology:pentelic_marble_brick_from_polished_pentelic_marble_stonecutting (+11)
+item	olympusmythology:polished_pentelic_marble_slab	Polished Pentelic Marble Slab		recipe crafting_shaped×1, create:sandpaper_polishing×1, stonecutting×2 [create_dragons_plus:sandpaper_polishing/olympusmythology/pentelic_marble_slab (+3)]; mined olympusmythology:polished_pentelic_marble_slab
+item	olympusmythology:polished_pentelic_marble_stairs	Polished Pentelic Marble Stairs		recipe crafting_shaped×1, create:sandpaper_polishing×1, stonecutting×2 [create_dragons_plus:sandpaper_polishing/olympusmythology/pentelic_marble_stairs (+3)]; mined olympusmythology:polished_pentelic_marble_stairs
+item	olympusmythology:polished_pentelic_marble_wall	Polished Pentelic Marble Wall		recipe crafting_shaped×1, create:sandpaper_polishing×1, stonecutting×2 [create_dragons_plus:sandpaper_polishing/olympusmythology/pentelic_marble_wall (+3)]; mined olympusmythology:polished_pentelic_marble_wall
+item	olympusmythology:poppy_of_demeter	Poppy of Demeter		mined olympusmythology:poppy_of_demeter; loot olympusmythology:chests/parthenon_chest
+item	olympusmythology:poseidon_trident	Poseidon's Trident	durability 2000, attack_damage +9 mainhand, attack_speed -2.8 mainhand, neoforge:swim_speed +40% hand	loot olympusmythology:chests/parthenon_chest
+item	olympusmythology:spear_of_ares	Spear of Ares	durability 2000, attack_damage +8 mainhand, attack_speed -2.7 mainhand, entity_interaction_range +1.5 mainhand, entity_interaction_range +0 mainhand	loot olympusmythology:chests/parthenon_chest
+structure	olympusmythology:celestial_parthenon		olympusmythology:celestial_parthenon, top_layer_modification	olympusmythology:celestial_parthenon spacing 48/16; 8 biomes: minecraft:windswept_forest, minecraft:windswept_gravelly_hills, minecraft:windswept_hills (+5)

@@ -17,6 +17,7 @@ The player knows nothing yet, and neither do the people they meet. Keep it that 
 | Place | Where (from the Anchor) | Who | What it is for |
 |---|---|---|---|
 | Arrival hall | south | Commander Vance | Players spawn here, facing the Anchor |
+| Ferry landing | south courtyard | — | A torn bow, the last timetable and a bell with no boat to call |
 | Archive | north-west tower | Archivist Lyra | Four floors of books from seven worlds, under a torn dome |
 | Map hall | north | Ilse Varn | The live map table, with a gap in the middle |
 | Laboratory | north-east | Dr. Aris Solis | Leftovers from the seams, and a locked room |
@@ -30,16 +31,30 @@ The player knows nothing yet, and neither do the people they meet. Keep it that 
 
 People, door plates, and the floating map pieces come from [`populate.mcfunction`](../pack/global_packs/required_data/lead-leylines-fractured-realities/data/lead_leylines/function/bastion_zero/populate.mcfunction).
 
+## The night watch
+
+From spawn, face north. The gold line connects the workshop and the Commons. The rotated pylons leave the approach to the Anchor open. Keep the skylight open above (0, 38) or Minecraft will choose the roof as the spawn floor. Each brass plaque takes an empty main-hand right-click and can replay its recording.
+
+| Instrument | Offset from the Anchor floor (x, y, z) | Opens for the listener |
+|---|---|---|
+| Bell at Intake | −5, 2, 32 · south face | Immediately |
+| Spanner at the orange flags | 16, 2, 24 · west face | Iron Keeper advancement |
+| Tide gauge at the teal flags | −16, 2, 24 · east face | Gold Keeper advancement |
+
+The three hidden advancements belong to the listener. FTB Quests links their optional tasks in order. The world travel ledger never substitutes for a personal victory here. [The Night Ferry](plan/story-and-realities.md) explains what the residents know on each return.
+
+A successful placement sets `ll_first_watch`. Older worlds retain their terrain and existing residents. The water-stained datapad from Vance’s quest plays every eligible recording there. Reopen it after each fight. On a protected server, sneak and right-click the air with the datapad to hear eligible recordings without touching the blocks.
+
 ## Placement
 
-[`bastion_zero.js`](../pack/kubejs/server_scripts/bastion_zero.js) runs once, on the first start of a new world. It asks the terrain generator for heights around the nearest Big Lost City landmark, picks the most level dry site, places the base, carries the foundations down to solid ground, and builds steps from the south gate to the terrain. Then it sets world spawn inside the arrival hall with `spawnRadius 0`. Existing saves are never touched.
+[`bastion_zero.js`](../pack/kubejs/server_scripts/bastion_zero.js) runs once, on the first start of a new world. It asks the terrain generator for heights around the nearest Big Lost City landmark, picks the most level dry site, places the base, carries the foundations down to solid ground, and builds steps from the south gate to the terrain. Then it sets world spawn inside the arrival hall with `spawnRadius 0`. The structure only generates in new worlds.
 
 ## The ward
 
 The same script keeps players safe at spawn:
 
 - Within 56 blocks of the Anchor, no hostile mob can appear by any means, and any that walks in is removed within half a second. Neutral mobs stop attacking.
-- Within 128 blocks, wild hostile spawns are cancelled. Bosses a player summons out there still work.
+- Within 128 blocks, wild hostile spawns are cancelled. The ward also cancels block use with Keeper summoners and Gate Pearls inside this square before a charge is spent. Walk 100 blocks beyond the south gate for a safe margin.
 
 InControl (`pack/config/incontrol/spawn.json`) also blocks hostile spawns within 96 blocks, but only for mobs that use the normal spawn checks, so it is not enough alone.
 
@@ -53,6 +68,10 @@ Each conversation opens at `start` and branches through buttons (`OPEN_NAMED_DIA
 
 | Advancement | Priority | Mood at the base |
 |---|---|---|
+| `lead_leylines:watch_bell` | 2 | Vance, Maren and Pell hear the signal |
+| `armageddon_mod:the_iron_keeper` | 5 | A hinge moves, the contact closes and a voice comes through |
+| `armageddon_mod:the_gold_keeper` | 8 | Ilse and Solis offer new leads at the landing |
+| `lead_leylines:watch_tide` | 9 | Maren asks the listener to touch the brass |
 | `lead_leylines:collision_1_nether` | 10 | Something noticed |
 | `lead_leylines:collision_2_orbital` | 20 | Something is looking back |
 | `lead_leylines:act1_anchor_failed` | 30 | Grief, and doubt about what they were trying to fix |

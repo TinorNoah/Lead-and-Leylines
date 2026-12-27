@@ -1,0 +1,2 @@
+kind	id	name	stats	obtain	used_in
+structure	betterdeserttemples:desert_temple		yungsapi:yung_jigsaw, surface_structures	betterdeserttemples:desert_temples spacing 60/40; 2 biomes: minecraft:desert, terralith:lush_desert

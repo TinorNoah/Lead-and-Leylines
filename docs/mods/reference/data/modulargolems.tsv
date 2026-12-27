@@ -1,0 +1,300 @@
+kind	id	name	stats	obtain	used_in
+effect	modulargolems:maledictus_rage	Maledictus Rage
+effect	modulargolems:mechanical_force	Mechanical Force
+effect	modulargolems:mechanical_mobility	Mechanical Mobility
+entity	modulargolems:dog_golem	Dog Golem	misc, health 8, damage 4
+entity	modulargolems:humanoid_golem	Humanoid Golem	misc, health 20, damage 4
+entity	modulargolems:metal_golem	Metal Golem	misc, health 100, damage 15
+entity-other	modulargolems:beacon_laser	Beacon Laser	misc
+entity-other	modulargolems:dragon_charge	Dragon Charge	misc
+entity-other	modulargolems:dragon_lightning	Dragon Lightning	misc
+golem-modifier	modulargolems:add_slot	Add Slot		registry modulargolems:modifier
+golem-modifier	modulargolems:add_slot_diamond	Diamond Expansion		registry modulargolems:modifier
+golem-modifier	modulargolems:add_slot_netherite	Netherite Expansion		registry modulargolems:modifier
+golem-modifier	modulargolems:ancient_remnant_charge	Rage Charge		registry modulargolems:modifier
+golem-modifier	modulargolems:ancient_remnant_desert_stele	Desert Stele		registry modulargolems:modifier
+golem-modifier	modulargolems:ancient_remnant_leap	Ancient Leap		registry modulargolems:modifier
+golem-modifier	modulargolems:ancient_remnant_reformation	Remnant Reformation		registry modulargolems:modifier
+golem-modifier	modulargolems:ancient_remnant_sandstorm	Ancient Sandstorm		registry modulargolems:modifier
+golem-modifier	modulargolems:ancient_remnant_stomp	Ground Stomp		registry modulargolems:modifier
+golem-modifier	modulargolems:armor_penetration	Armor Penetration		registry modulargolems:modifier
+golem-modifier	modulargolems:armor_up	Armor Up		registry modulargolems:modifier
+golem-modifier	modulargolems:bell	Bell		registry modulargolems:modifier
+golem-modifier	modulargolems:big_rig_charge	Big Rig Rider		registry modulargolems:modifier
+golem-modifier	modulargolems:carminite	Carminite		registry modulargolems:modifier
+golem-modifier	modulargolems:cauldron	Cauldron		registry modulargolems:modifier
+golem-modifier	modulargolems:choco_body	Choco Body		registry modulargolems:modifier
+golem-modifier	modulargolems:coating	Coating		registry modulargolems:modifier
+golem-modifier	modulargolems:damage_cap	Damage Cap		registry modulargolems:modifier
+golem-modifier	modulargolems:damage_up	Damage Up		registry modulargolems:modifier
+golem-modifier	modulargolems:dynamic_reduction	Dynamic Reduction		registry modulargolems:modifier
+golem-modifier	modulargolems:emerald	Emerald		registry modulargolems:modifier
+golem-modifier	modulargolems:emergency_escape	Emergency Escape		registry modulargolems:modifier
+golem-modifier	modulargolems:ender_guardian_hug	Rocket Fist		registry modulargolems:modifier
+golem-modifier	modulargolems:ender_guardian_rocket_punch	Gravity Charge		registry modulargolems:modifier
+golem-modifier	modulargolems:ender_guardian_teleport_slam	Teleport Slam		registry modulargolems:modifier
+golem-modifier	modulargolems:ender_guardian_void_rune	Void Rune		registry modulargolems:modifier
+golem-modifier	modulargolems:ender_sight	Ender Sight		registry modulargolems:modifier
+golem-modifier	modulargolems:explosion_resistant	Explosion Resistant		registry modulargolems:modifier
+golem-modifier	modulargolems:fiery	Fiery		registry modulargolems:modifier
+golem-modifier	modulargolems:fire_dragon_breath	Fire Dragon Breath		registry modulargolems:modifier
+golem-modifier	modulargolems:fire_dragon_charge	Fire Dragon Charge		registry modulargolems:modifier
+golem-modifier	modulargolems:fire_dragonsteel_attack	Fire Dragonsteel Attack		registry modulargolems:modifier
+golem-modifier	modulargolems:fire_immune	Fire Immune		registry modulargolems:modifier
+golem-modifier	modulargolems:float	Float		registry modulargolems:modifier
+golem-modifier	modulargolems:guardian_rescue	Lone Rescue		registry modulargolems:modifier
+golem-modifier	modulargolems:harbinger_charge	Harbinger Charge		registry modulargolems:modifier
+golem-modifier	modulargolems:harbinger_death_beam	Death Beam		registry modulargolems:modifier
+golem-modifier	modulargolems:harbinger_force_field	Harbinger Force Field		registry modulargolems:modifier
+golem-modifier	modulargolems:harbinger_howitzer	Harbinger Howitzer		registry modulargolems:modifier
+golem-modifier	modulargolems:harbinger_missile	Harbinger Homing Missile		registry modulargolems:modifier
+golem-modifier	modulargolems:harbinger_wither_missile	Harbinger Wither Missile		registry modulargolems:modifier
+golem-modifier	modulargolems:ice_dragon_breath	Ice Dragon Breath		registry modulargolems:modifier
+golem-modifier	modulargolems:ice_dragon_charge	Ice Dragon Charge		registry modulargolems:modifier
+golem-modifier	modulargolems:ice_dragonsteel_armor	Ice Dragonsteel Armor		registry modulargolems:modifier
+golem-modifier	modulargolems:ice_dragonsteel_attack	Ice Dragonsteel Attack		registry modulargolems:modifier
+golem-modifier	modulargolems:ignis_attack	Ignis Blade		registry modulargolems:modifier
+golem-modifier	modulargolems:ignis_charge	Raging Charge		registry modulargolems:modifier
+golem-modifier	modulargolems:ignis_counter	Flame Counter		registry modulargolems:modifier
+golem-modifier	modulargolems:ignis_fireball	Blazing Fireball		registry modulargolems:modifier
+golem-modifier	modulargolems:ignis_jump	Blazing Strike		registry modulargolems:modifier
+golem-modifier	modulargolems:immunity	Immunity		registry modulargolems:modifier
+golem-modifier	modulargolems:leviathan_blast_portal	Abyssal Blast Portal		registry modulargolems:modifier
+golem-modifier	modulargolems:lightning_dragon_breath	Lightning Dragon Breath		registry modulargolems:modifier
+golem-modifier	modulargolems:lightning_dragon_charge	Lightning Dragon Charge		registry modulargolems:modifier
+golem-modifier	modulargolems:lightning_dragonsteel_attack	Lightning Dragonsteel Attack		registry modulargolems:modifier
+golem-modifier	modulargolems:magic_immune	Magic Immune		registry modulargolems:modifier
+golem-modifier	modulargolems:magic_resistant	Magic Resistant		registry modulargolems:modifier
+golem-modifier	modulargolems:maledictus_arrow	Cursed Arrow		registry modulargolems:modifier
+golem-modifier	modulargolems:maledictus_attack	Cursed Blade		registry modulargolems:modifier
+golem-modifier	modulargolems:maledictus_charge	Cursed Charge		registry modulargolems:modifier
+golem-modifier	modulargolems:maledictus_earthquake	Phantom Halberd Jump Attack		registry modulargolems:modifier
+golem-modifier	modulargolems:maledictus_halberd_fan	Halberd Fan		registry modulargolems:modifier
+golem-modifier	modulargolems:mechanical_engine	Mechanical Engine		registry modulargolems:modifier
+golem-modifier	modulargolems:mechanical_force	Mechanical Force		registry modulargolems:modifier
+golem-modifier	modulargolems:mechanical_mobility	Mechanical Mobility		registry modulargolems:modifier
+golem-modifier	modulargolems:naga	Naga		registry modulargolems:modifier
+golem-modifier	modulargolems:netherite_monstrosity_earthquake	Netherite Monstrosity Earthquake		registry modulargolems:modifier
+golem-modifier	modulargolems:pickup	Pickup		registry modulargolems:modifier
+golem-modifier	modulargolems:pickup_mending	Pickup Augment: Mending		registry modulargolems:modifier
+golem-modifier	modulargolems:pickup_no_destroy	Pickup Augment: No Destroy		registry modulargolems:modifier
+golem-modifier	modulargolems:player_immune	Player Immune		registry modulargolems:modifier
+golem-modifier	modulargolems:projectile_reject	Projectile Reject		registry modulargolems:modifier
+golem-modifier	modulargolems:push	Push		registry modulargolems:modifier
+golem-modifier	modulargolems:recycle	Recycle		registry modulargolems:modifier
+golem-modifier	modulargolems:regeneration_up	Regeneration Up		registry modulargolems:modifier
+golem-modifier	modulargolems:ridding_speed_up	Mount Upgrade		registry modulargolems:modifier
+golem-modifier	modulargolems:scylla_anchor_slam	Thunder Slam		registry modulargolems:modifier
+golem-modifier	modulargolems:scylla_lightning	Thunder Lance		registry modulargolems:modifier
+golem-modifier	modulargolems:scylla_lightning_storm	Storm Fury		registry modulargolems:modifier
+golem-modifier	modulargolems:scylla_line_lightning	Line Lightning		registry modulargolems:modifier
+golem-modifier	modulargolems:scylla_spin_charge	Storm Spin Charge		registry modulargolems:modifier
+golem-modifier	modulargolems:scylla_water_bolt	Tidal Spike		registry modulargolems:modifier
+golem-modifier	modulargolems:scylla_wave	Tidal Anchor		registry modulargolems:modifier
+golem-modifier	modulargolems:size_up	Size Up		registry modulargolems:modifier
+golem-modifier	modulargolems:slow	Potion Upgrade: Slowness		registry modulargolems:modifier
+golem-modifier	modulargolems:sonic_boom	Sonic Boom		registry modulargolems:modifier
+golem-modifier	modulargolems:speed_up	Speed Up		registry modulargolems:modifier
+golem-modifier	modulargolems:swim	Swim		registry modulargolems:modifier
+golem-modifier	modulargolems:talented	Talented		registry modulargolems:modifier
+golem-modifier	modulargolems:tf_damage	TF Damage Bonus		registry modulargolems:modifier
+golem-modifier	modulargolems:tf_healing	TF Healing Bonus		registry modulargolems:modifier
+golem-modifier	modulargolems:thorn	Thorn		registry modulargolems:modifier
+golem-modifier	modulargolems:thunder_immune	Thunder Immune		registry modulargolems:modifier
+golem-modifier	modulargolems:toughness_up	Toughness Up		registry modulargolems:modifier
+golem-modifier	modulargolems:weak	Potion Upgrade: Weakness		registry modulargolems:modifier
+golem-modifier	modulargolems:wither	Potion Upgrade: Wither		registry modulargolems:modifier
+golem-modifier	modulargolems:wroughtnaut	Wroughtnaut Slamming		registry modulargolems:modifier
+item	modulargolems:add_100_slot	Add 100 Upgrade Slots
+item	modulargolems:add_1_slot	Add 1 Upgrade Slot
+item	modulargolems:ancient_metal_chestplate	Ancient Metal Chestplate	armor +18 chest, armor_toughness +8 chest, l2damagetracker:damage_reduction -20% chest, modulargolems:golem_sweep +1 chest, knockback_resistance +0.3 chest, integrated_superheroes:ability_damage +50% chest	recipe smithing_transform×1 [modulargolems:ancient_metal_chestplate]
+item	modulargolems:ancient_metal_helmet	Ancient Metal Helmet	armor +14 head, armor_toughness +8 head, l2damagetracker:damage_reduction -20% head, modulargolems:golem_regen +1 head, knockback_resistance +0.3 head, integrated_superheroes:ability_damage +50% head	recipe smithing_transform×1 [modulargolems:ancient_metal_helmet]
+item	modulargolems:ancient_metal_shinguard	Ancient Metal Shinguard	armor +10 legs, armor_toughness +8 legs, l2damagetracker:damage_reduction -20% legs, movement_speed +50% legs, knockback_resistance +0.3 legs, integrated_superheroes:ability_damage +35% legs	recipe smithing_transform×1 [modulargolems:ancient_metal_shinguard]
+item	modulargolems:ancient_metal_upgrade_template	Ancient Metal Upgrade Template		recipe crafting_shaped×1 [modulargolems:ancient_metal_upgrade_template]	3: modulargolems:ancient_metal_chestplate, modulargolems:ancient_metal_helmet (+1)
+item	modulargolems:ancient_remnant_sandstorm	Ancient Remnant Upgrade		recipe crafting_shapeless×1 [modulargolems:ancient_remnant_sandstorm]
+item	modulargolems:azure_cube	Azure Cube		recipe crafting_shaped×1 [modulargolems:azure_cube]	1: modulargolems:storm_construct
+item	modulargolems:barbaric_vanguard_boots	Barbaric Vanguard Boots	armor +10 feet, armor_toughness +8 feet, movement_speed -50% feet, knockback_resistance +0.2 feet, integrated_superheroes:ability_damage +50% feet	recipe crafting_shaped×1 [modulargolems:barbaric_vanguard_boots]
+item	modulargolems:barbaric_vanguard_chestplate	Barbaric Vanguard Chestplate	armor +18 chest, armor_toughness +8 chest, knockback_resistance +0.2 chest, integrated_superheroes:ability_damage +50% chest	recipe crafting_shaped×1 [modulargolems:barbaric_vanguard_chestplate]	8: modulargolems:ancient_metal_chestplate, modulargolems:crushing/barbaric_vanguard_chestplate (+6)
+item	modulargolems:barbaric_vanguard_helmet	Barbaric Vanguard Helmet	armor +14 head, armor_toughness +8 head, knockback_resistance +0.2 head, integrated_superheroes:ability_damage +50% head	recipe crafting_shaped×1 [modulargolems:barbaric_vanguard_helmet]	8: modulargolems:ancient_metal_helmet, modulargolems:crushing/barbaric_vanguard_helmet (+6)
+item	modulargolems:barbaric_vanguard_shinguard	Barbaric Vanguard Shinguard	armor +10 legs, armor_toughness +8 legs, knockback_resistance +0.2 legs, integrated_superheroes:ability_damage +35% legs	recipe crafting_shaped×1 [modulargolems:barbaric_vanguard_shinguard]	8: modulargolems:ancient_metal_shinguard, modulargolems:crushing/barbaric_vanguard_shinguard (+6)
+item	modulargolems:beacon_boots	Beacon Boots	armor +6 feet, armor_toughness +6 feet, movement_speed -50% feet, integrated_superheroes:ability_damage +45% feet	recipe crafting_shaped×1 [modulargolems:beacon_boots]
+item	modulargolems:beacon_cannon	Beacon Cannon		recipe crafting_shaped×1 [modulargolems:beacon_cannon]
+item	modulargolems:bell	Bell Upgrade		recipe crafting_shapeless×1 [modulargolems:bell]
+item	modulargolems:black_config_card	Black Config Card		recipe crafting_shapeless×1 [modulargolems:black_config_card]
+item	modulargolems:blue_config_card	Blue Config Card		recipe crafting_shapeless×1 [modulargolems:blue_config_card]
+item	modulargolems:brass_mechanical_crossbow	Brass Mechanical Crossbow	attack_damage +3 mainhand	recipe create:mechanical_crafting×1 [modulargolems:brass_mechanical_crossbow]
+item	modulargolems:brown_config_card	Brown Config Card		recipe crafting_shapeless×1 [modulargolems:brown_config_card]
+item	modulargolems:carminite	Carminite Upgrade		recipe crafting_shaped×1 [modulargolems:carminite]
+item	modulargolems:cauldron	Meta Upgrade: Cauldron		recipe crafting_shaped×1 [modulargolems:cauldron]
+item	modulargolems:coating	Zinc Upgrade		recipe crafting_shaped×1 [modulargolems:coating]
+item	modulargolems:command_wand	Command Wand	attack_damage +3 mainhand, attack_speed -2.6 mainhand, epicfight_poise:poise_damage +110 mainhand, epicfight_poise:stance_damage +6 mainhand	recipe crafting_shaped×1 [modulargolems:command_wand]	1: modulargolems:omnipotent_wand_command
+item	modulargolems:comparator	Comparator Upgrade		recipe crafting_shapeless×1 [modulargolems:comparator]
+item	modulargolems:cyan_config_card	Cyan Config Card		recipe crafting_shapeless×1 [modulargolems:cyan_config_card]
+item	modulargolems:diamond	Diamond Upgrade		recipe crafting_shaped×1 [modulargolems:diamond]
+item	modulargolems:diamond_expansion_template	Diamond Expansion Template		recipe crafting_shaped×1 [modulargolems:diamond_expansion_template]
+item	modulargolems:diamond_golem_axe	Diamond Golem Axe	attack_damage +40% mainhand, modulargolems:golem_sweep +2 mainhand	recipe crafting_shaped×1 [modulargolems:diamond_golem_axe]	3: minecraft:golem_slicing_axe, modulargolems:crushing/diamond_golem_axe (+1)
+item	modulargolems:diamond_golem_spear	Diamond Golem Spear	attack_damage +8 mainhand, entity_interaction_range +2 mainhand	recipe crafting_shaped×1 [modulargolems:diamond_golem_spear]	2: modulargolems:crushing/diamond_golem_spear, modulargolems:netherite_golem_spear
+item	modulargolems:diamond_golem_sword	Diamond Golem Sword	attack_damage +8 mainhand, entity_interaction_range +1 mainhand, modulargolems:golem_sweep +2 mainhand	recipe crafting_shaped×1 [modulargolems:diamond_golem_sword]	2: modulargolems:crushing/diamond_golem_sword, modulargolems:netherite_golem_sword
+item	modulargolems:dog_golem_body	Dog Golem Body		recipe create:sequenced_assembly×26, stonecutting×1 [modulargolems:dog_golem_body_from_metal_golem_template_stonecutting (+26)]	82: modulargolems:dog_golem_holder, modulargolems:dog_golem_holder_replace_body (+80)
+item	modulargolems:dog_golem_holder	Dog Golem Holder		recipe modulargolems:golem_add_slot×1, modulargolems:golem_assemble×1, modulargolems:golem_replace_part×2 [modulargolems:dog_golem_holder (+3)]	3: modulargolems:dog_golem_holder_replace_body, modulargolems:dog_golem_holder_replace_legs (+1)
+item	modulargolems:dog_golem_legs	Dog Golem Legs		recipe create:sequenced_assembly×26, stonecutting×1 [modulargolems:dog_golem_legs_from_metal_golem_template_stonecutting (+26)]	82: modulargolems:dog_golem_holder, modulargolems:dog_golem_holder_replace_legs (+80)
+item	modulargolems:dummy_furnace	Dummy Furnace
+item	modulargolems:emerald	Emerald Upgrade		recipe crafting_shaped×1 [modulargolems:emerald]
+item	modulargolems:empty_upgrade	Empty Upgrade		recipe crafting_shaped×1 [modulargolems:empty_upgrade]	47: modulargolems:ancient_remnant_sandstorm, modulargolems:bell (+45)
+item	modulargolems:enchanted_gold	Enchanted Golden Apple Upgrade		recipe crafting_shapeless×1 [modulargolems:enchanted_gold]
+item	modulargolems:ender_guardian_chestplate	Ender Guardian Chestplate	armor +18 chest, armor_toughness +8 chest, l2damagetracker:damage_reduction -20% chest, modulargolems:golem_sweep +1 chest, knockback_resistance +0.3 chest, integrated_superheroes:ability_damage +50% chest	recipe smithing_transform×1 [modulargolems:ender_guardian_chestplate]
+item	modulargolems:ender_guardian_helmet	Ender Guardian Helmet	armor +14 head, armor_toughness +8 head, l2damagetracker:damage_reduction -20% head, modulargolems:golem_regen +1 head, knockback_resistance +0.3 head, integrated_superheroes:ability_damage +50% head	recipe smithing_transform×1 [modulargolems:ender_guardian_helmet]
+item	modulargolems:ender_guardian_shinguard	Ender Guardian Shinguard	armor +10 legs, armor_toughness +8 legs, l2damagetracker:damage_reduction -20% legs, movement_speed +50% legs, knockback_resistance +0.3 legs, integrated_superheroes:ability_damage +35% legs	recipe smithing_transform×1 [modulargolems:ender_guardian_shinguard]
+item	modulargolems:ender_guardian_upgrade_template	Ender Guardian Upgrade Template		recipe crafting_shaped×1 [modulargolems:ender_guardian_upgrade_template]	3: modulargolems:ender_guardian_chestplate, modulargolems:ender_guardian_helmet (+1)
+item	modulargolems:ender_guardian_void_rune	Ender Guardian Upgrade		recipe crafting_shapeless×1 [modulargolems:ender_guardian_void_rune]
+item	modulargolems:ender_sight	Ender Sight Upgrade		recipe crafting_shapeless×1 [modulargolems:ender_sight]
+item	modulargolems:fiery	Fiery Upgrade		recipe crafting_shaped×1 [modulargolems:fiery]
+item	modulargolems:fiery_boots	Fiery Boots	armor +6 feet, armor_toughness +6 feet, integrated_superheroes:ability_damage +45% feet	recipe crafting_shaped×1 [modulargolems:fiery_boots]	1: modulargolems:crushing/fiery_boots
+item	modulargolems:fiery_chestplate	Fiery Chestplate	armor +14 chest, armor_toughness +6 chest, integrated_superheroes:ability_damage +50% chest	recipe crafting_shaped×1 [modulargolems:fiery_chestplate]	1: modulargolems:crushing/fiery_chestplate
+item	modulargolems:fiery_golem_axe	Fiery Golem Axe	attack_damage +50% mainhand, modulargolems:golem_sweep +2 mainhand	recipe crafting_shaped×1 [modulargolems:fiery_golem_axe]	1: modulargolems:crushing/fiery_golem_axe
+item	modulargolems:fiery_golem_spear	Fiery Golem Spear	attack_damage +10 mainhand, entity_interaction_range +2 mainhand	recipe crafting_shaped×1 [modulargolems:fiery_golem_spear]	1: modulargolems:crushing/fiery_golem_spear
+item	modulargolems:fiery_golem_sword	Fiery Golem Sword	attack_damage +10 mainhand, entity_interaction_range +1 mainhand, modulargolems:golem_sweep +2 mainhand	recipe crafting_shaped×1 [modulargolems:fiery_golem_sword]	1: modulargolems:crushing/fiery_golem_sword
+item	modulargolems:fiery_helmet	Fiery Helmet	armor +11 head, armor_toughness +6 head, integrated_superheroes:ability_damage +50% head	recipe crafting_shaped×1 [modulargolems:fiery_helmet]	1: modulargolems:crushing/fiery_helmet
+item	modulargolems:fiery_shinguard	Fiery Shinguard	armor +8 legs, armor_toughness +6 legs, integrated_superheroes:ability_damage +20% legs	recipe crafting_shaped×1 [modulargolems:fiery_shinguard]	1: modulargolems:crushing/fiery_shinguard
+item	modulargolems:fire_immune	Fire Immune Upgrade		recipe crafting_shaped×1 [modulargolems:fire_immune]
+item	modulargolems:flame_thrower	Flame Thrower		recipe crafting_shaped×1 [modulargolems:flame_thrower]
+item	modulargolems:float	Float Upgrade		recipe crafting_shapeless×1 [modulargolems:float]
+item	modulargolems:gold	Golden Apple Upgrade		recipe crafting_shaped×1, create:sequenced_assembly×8 [modulargolems:gold (+8)]	2: modulargolems:golem_part_blasting/modulargolems_gold, modulargolems:golem_part_smelting/modulargolems_gold
+item	modulargolems:golem_facade	Golem Facade: Iron
+item	modulargolems:golem_saddle	Golem Saddle		recipe crafting_shapeless×1 [modulargolems:golem_saddle]
+item	modulargolems:golem_slicing_axe	Golem Slicing Axe	attack_damage +40% mainhand, modulargolems:golem_sweep +2 mainhand	recipe smithing_transform×1 [minecraft:golem_slicing_axe]	1: modulargolems:golem_workbench
+item	modulargolems:golem_workbench	Golem Workbench		recipe crafting_shaped×1 [modulargolems:golem_workbench]; mined modulargolems:golem_workbench
+item	modulargolems:golem_workbench_simple	Golem Workbench Simple		recipe crafting_shaped×1 [modulargolems:golem_workbench_simple]; mined modulargolems:golem_workbench_simple	1: modulargolems:golem_workbench
+item	modulargolems:gray_config_card	Gray Config Card		recipe crafting_shapeless×1 [modulargolems:gray_config_card]
+item	modulargolems:green_config_card	Green Config Card		recipe crafting_shapeless×1 [modulargolems:green_config_card]
+item	modulargolems:harbinger_chestplate	Harbinger Chestplate	armor +18 chest, armor_toughness +8 chest, l2damagetracker:damage_absorption +1 chest, modulargolems:golem_sweep +1 chest, knockback_resistance +0.2 chest, integrated_superheroes:ability_damage +50% chest	recipe smithing_transform×1 [modulargolems:harbinger_chestplate]
+item	modulargolems:harbinger_helmet	Harbinger Helmet	armor +14 head, armor_toughness +8 head, l2damagetracker:damage_absorption +1 head, modulargolems:golem_regen +1 head, knockback_resistance +0.2 head, integrated_superheroes:ability_damage +50% head	recipe smithing_transform×1 [modulargolems:harbinger_helmet]
+item	modulargolems:harbinger_shinguard	Harbinger Shinguard	armor +10 legs, armor_toughness +8 legs, l2damagetracker:damage_absorption +1 legs, movement_speed +50% legs, knockback_resistance +0.2 legs, integrated_superheroes:ability_damage +35% legs	recipe smithing_transform×1 [modulargolems:harbinger_shinguard]
+item	modulargolems:harbinger_upgrade_template	Harbinger Upgrade Template		recipe crafting_shaped×1 [modulargolems:harbinger_upgrade_template]	3: modulargolems:harbinger_chestplate, modulargolems:harbinger_helmet (+1)
+item	modulargolems:heavy_golem_spear	Heavy Golem Spear	attack_damage +10 mainhand, entity_interaction_range +2 mainhand, modulargolems:golem_sweep +2 mainhand	recipe crafting_shaped×1 [modulargolems:heavy_golem_spear]
+item	modulargolems:hostile_wand	Hostile Wand	attack_damage +3 mainhand, attack_speed -2.6 mainhand, epicfight_poise:poise_damage +110 mainhand, epicfight_poise:stance_damage +6 mainhand
+item	modulargolems:humanoid_golem_arms	Humanoid Golem Arms		recipe create:sequenced_assembly×26, stonecutting×1 [modulargolems:humanoid_golem_arms_from_metal_golem_template_stonecutting (+26)]	82: modulargolems:golem_part_blasting/cataclysm_ancient_metal, modulargolems:golem_part_blasting/cataclysm_cursium (+80)
+item	modulargolems:humanoid_golem_body	Humanoid Golem Body		recipe create:sequenced_assembly×26, stonecutting×1 [modulargolems:humanoid_golem_body_from_metal_golem_template_stonecutting (+26)]	82: modulargolems:golem_part_blasting/cataclysm_ancient_metal, modulargolems:golem_part_blasting/cataclysm_cursium (+80)
+item	modulargolems:humanoid_golem_holder	Humanoid Golem Holder		recipe modulargolems:golem_add_slot×1, modulargolems:golem_assemble×1, modulargolems:golem_replace_part×3 [modulargolems:expansion_humanoid_golem_holder (+4)]	4: modulargolems:expansion_humanoid_golem_holder, modulargolems:humanoid_golem_holder_replace_arms (+2)
+item	modulargolems:humanoid_golem_legs	Humanoid Golem Legs		recipe create:sequenced_assembly×26, stonecutting×1 [modulargolems:humanoid_golem_legs_from_metal_golem_template_stonecutting (+26)]	82: modulargolems:golem_part_blasting/cataclysm_ancient_metal, modulargolems:golem_part_blasting/cataclysm_cursium (+80)
+item	modulargolems:ignis_chestplate	Ignitium Golem Chestplate	armor +18 chest, armor_toughness +8 chest, l2damagetracker:damage_reduction -20% chest, modulargolems:golem_sweep +1 chest, knockback_resistance +0.3 chest, integrated_superheroes:ability_damage +50% chest	recipe smithing_transform×1 [modulargolems:ignis_chestplate]
+item	modulargolems:ignis_helmet	Ignitium Golem Helmet	armor +14 head, armor_toughness +8 head, l2damagetracker:damage_reduction -20% head, modulargolems:golem_regen +1 head, knockback_resistance +0.3 head, integrated_superheroes:ability_damage +50% head	recipe smithing_transform×1 [modulargolems:ignis_helmet]
+item	modulargolems:ignis_shinguard	Ignitium Golem Shinguard	armor +10 legs, armor_toughness +8 legs, l2damagetracker:damage_reduction -20% legs, movement_speed +50% legs, knockback_resistance +0.3 legs, integrated_superheroes:ability_damage +35% legs	recipe smithing_transform×1 [modulargolems:ignis_shinguard]
+item	modulargolems:incomplete_dog_golem_body	Incomplete Dog Golem Body		recipe create:sequenced_assembly×26 [modulargolems:inject_ancient_metal_assemble_dog_golem_body (+25)]	26: modulargolems:inject_ancient_metal_assemble_dog_golem_body, modulargolems:inject_copper_assemble_dog_golem_body (+24)
+item	modulargolems:incomplete_dog_golem_legs	Incomplete Dog Golem Legs		recipe create:sequenced_assembly×26 [modulargolems:inject_ancient_metal_assemble_dog_golem_legs (+25)]	26: modulargolems:inject_ancient_metal_assemble_dog_golem_legs, modulargolems:inject_copper_assemble_dog_golem_legs (+24)
+item	modulargolems:incomplete_humanoid_golem_arms	Incomplete Humanoid Golem Arms		recipe create:sequenced_assembly×26 [modulargolems:inject_ancient_metal_assemble_humanoid_golem_arms (+25)]	26: modulargolems:inject_ancient_metal_assemble_humanoid_golem_arms, modulargolems:inject_copper_assemble_humanoid_golem_arms (+24)
+item	modulargolems:incomplete_humanoid_golem_body	Incomplete Humanoid Golem Body		recipe create:sequenced_assembly×26 [modulargolems:inject_ancient_metal_assemble_humanoid_golem_body (+25)]	26: modulargolems:inject_ancient_metal_assemble_humanoid_golem_body, modulargolems:inject_copper_assemble_humanoid_golem_body (+24)
+item	modulargolems:incomplete_humanoid_golem_legs	Incomplete Humanoid Golem Legs		recipe create:sequenced_assembly×26 [modulargolems:inject_ancient_metal_assemble_humanoid_golem_legs (+25)]	26: modulargolems:inject_ancient_metal_assemble_humanoid_golem_legs, modulargolems:inject_copper_assemble_humanoid_golem_legs (+24)
+item	modulargolems:incomplete_metal_golem_arm	Incomplete Metal Golem Arm		recipe create:sequenced_assembly×26 [modulargolems:inject_ancient_metal_assemble_metal_golem_arm (+25)]	26: modulargolems:inject_ancient_metal_assemble_metal_golem_arm, modulargolems:inject_copper_assemble_metal_golem_arm (+24)
+item	modulargolems:incomplete_metal_golem_body	Incomplete Metal Golem Body		recipe create:sequenced_assembly×26 [modulargolems:inject_ancient_metal_assemble_metal_golem_body (+25)]	26: modulargolems:inject_ancient_metal_assemble_metal_golem_body, modulargolems:inject_copper_assemble_metal_golem_body (+24)
+item	modulargolems:incomplete_metal_golem_legs	Incomplete Metal Golem Legs		recipe create:sequenced_assembly×26 [modulargolems:inject_ancient_metal_assemble_metal_golem_legs (+25)]	26: modulargolems:inject_ancient_metal_assemble_metal_golem_legs, modulargolems:inject_copper_assemble_metal_golem_legs (+24)
+item	modulargolems:iron_golem_axe	Iron Golem Axe	attack_damage +30% mainhand, modulargolems:golem_sweep +2 mainhand	recipe crafting_shaped×1 [modulargolems:iron_golem_axe]	1: modulargolems:crushing/iron_golem_axe
+item	modulargolems:iron_golem_spear	Iron Golem Spear	attack_damage +6 mainhand, entity_interaction_range +2 mainhand	recipe crafting_shaped×1 [modulargolems:iron_golem_spear]	1: modulargolems:crushing/iron_golem_spear
+item	modulargolems:iron_golem_sword	Iron Golem Sword	attack_damage +6 mainhand, entity_interaction_range +1 mainhand, modulargolems:golem_sweep +2 mainhand	recipe crafting_shaped×1 [modulargolems:iron_golem_sword]	1: modulargolems:crushing/iron_golem_sword
+item	modulargolems:iron_mecha_bow	Iron Mecha Bow		recipe crafting_shaped×1 [modulargolems:iron_mecha_bow]	1: modulargolems:netherite_mecha_bow
+item	modulargolems:ironwood	Ironwood Upgrade		recipe crafting_shaped×1 [modulargolems:ironwood]
+item	modulargolems:ironwood_boots	Ironwood Boots	armor +4 feet, armor_toughness +4 feet, modulargolems:golem_regen +0.5 feet, integrated_superheroes:ability_damage +8% feet	recipe crafting_shaped×1 [modulargolems:ironwood_boots]	1: modulargolems:crushing/ironwood_boots
+item	modulargolems:ironwood_chestplate	Ironwood Chestplate	armor +10 chest, armor_toughness +4 chest, modulargolems:golem_regen +0.5 chest, integrated_superheroes:ability_damage +20% chest	recipe crafting_shaped×1 [modulargolems:ironwood_chestplate]	1: modulargolems:crushing/ironwood_chestplate
+item	modulargolems:ironwood_golem_axe	Ironwood Golem Axe	attack_damage +30% mainhand, modulargolems:golem_sweep +2 mainhand	recipe crafting_shaped×1 [modulargolems:ironwood_golem_axe]	1: modulargolems:crushing/ironwood_golem_axe
+item	modulargolems:ironwood_golem_spear	Ironwood Golem Spear	attack_damage +6 mainhand, entity_interaction_range +2 mainhand	recipe crafting_shaped×1 [modulargolems:ironwood_golem_spear]	1: modulargolems:crushing/ironwood_golem_spear
+item	modulargolems:ironwood_golem_sword	Ironwood Golem Sword	attack_damage +6 mainhand, entity_interaction_range +1 mainhand, modulargolems:golem_sweep +2 mainhand	recipe crafting_shaped×1 [modulargolems:ironwood_golem_sword]	1: modulargolems:crushing/ironwood_golem_sword
+item	modulargolems:ironwood_helmet	Ironwood Helmet	armor +8 head, armor_toughness +4 head, modulargolems:golem_regen +0.5 head, integrated_superheroes:ability_damage +50% head	recipe crafting_shaped×1 [modulargolems:ironwood_helmet]	1: modulargolems:crushing/ironwood_helmet
+item	modulargolems:ironwood_shinguard	Ironwood Shinguard	armor +6 legs, armor_toughness +4 legs, modulargolems:golem_regen +0.5 legs	recipe crafting_shaped×1 [modulargolems:ironwood_shinguard]	1: modulargolems:crushing/ironwood_shinguard
+item	modulargolems:knightmetal	Knightmetal Upgrade		recipe crafting_shaped×1 [modulargolems:knightmetal]
+item	modulargolems:knightmetal_boots	Knightmetal Boots	armor +6 feet, armor_toughness +6 feet, integrated_superheroes:ability_damage +45% feet	recipe crafting_shaped×1 [modulargolems:knightmetal_boots]	1: modulargolems:crushing/knightmetal_boots
+item	modulargolems:knightmetal_chestplate	Knightmetal Chestplate	armor +14 chest, armor_toughness +6 chest, integrated_superheroes:ability_damage +50% chest	recipe crafting_shaped×1 [modulargolems:knightmetal_chestplate]	1: modulargolems:crushing/knightmetal_chestplate
+item	modulargolems:knightmetal_golem_axe	Knightmetal Golem Axe	attack_damage +40% mainhand, modulargolems:golem_sweep +2 mainhand	recipe crafting_shaped×1 [modulargolems:knightmetal_golem_axe]	1: modulargolems:crushing/knightmetal_golem_axe
+item	modulargolems:knightmetal_golem_spear	Knightmetal Golem Spear	attack_damage +8 mainhand, entity_interaction_range +2 mainhand	recipe crafting_shaped×1 [modulargolems:knightmetal_golem_spear]	1: modulargolems:crushing/knightmetal_golem_spear
+item	modulargolems:knightmetal_golem_sword	Knightmetal Golem Sword	attack_damage +8 mainhand, entity_interaction_range +1 mainhand, modulargolems:golem_sweep +2 mainhand	recipe crafting_shaped×1 [modulargolems:knightmetal_golem_sword]	1: modulargolems:crushing/knightmetal_golem_sword
+item	modulargolems:knightmetal_helmet	Knightmetal Helmet	armor +11 head, armor_toughness +6 head, integrated_superheroes:ability_damage +50% head	recipe crafting_shaped×1 [modulargolems:knightmetal_helmet]	1: modulargolems:crushing/knightmetal_helmet
+item	modulargolems:knightmetal_shinguard	Knightmetal Shinguard	armor +8 legs, armor_toughness +6 legs, integrated_superheroes:ability_damage +20% legs	recipe crafting_shaped×1 [modulargolems:knightmetal_shinguard]	1: modulargolems:crushing/knightmetal_shinguard
+item	modulargolems:leviathan_blast_portal	Leviathan Upgrade		recipe crafting_shapeless×1 [modulargolems:leviathan_blast_portal]
+item	modulargolems:light_blue_config_card	Light Blue Config Card		recipe crafting_shapeless×1 [modulargolems:light_blue_config_card]
+item	modulargolems:light_gray_config_card	Light Gray Config Card		recipe crafting_shapeless×1 [modulargolems:light_gray_config_card]
+item	modulargolems:lime_config_card	Lime Config Card		recipe crafting_shapeless×1 [modulargolems:lime_config_card]
+item	modulargolems:magenta_config_card	Magenta Config Card		recipe crafting_shapeless×1 [modulargolems:magenta_config_card]
+item	modulargolems:maledictus_chestplate	Cursium Golem Chestplate	armor +18 chest, armor_toughness +8 chest, l2damagetracker:damage_absorption +1 chest, modulargolems:dynamic_reduction +1 chest, knockback_resistance +0.1 chest, integrated_superheroes:ability_damage +50% chest	recipe smithing_transform×1 [modulargolems:maledictus_chestplate]
+item	modulargolems:maledictus_helmet	Cursium Golem Helmet	armor +14 head, armor_toughness +8 head, l2damagetracker:damage_absorption +1 head, modulargolems:golem_regen +1 head, knockback_resistance +0.1 head, integrated_superheroes:ability_damage +50% head	recipe smithing_transform×1 [modulargolems:maledictus_helmet]
+item	modulargolems:maledictus_shinguard	Cursium Golem Shinguard	armor +10 legs, armor_toughness +8 legs, l2damagetracker:damage_absorption +1 legs, movement_speed +50% legs, knockback_resistance +0.1 legs, integrated_superheroes:ability_damage +35% legs	recipe smithing_transform×1 [modulargolems:maledictus_shinguard]
+item	modulargolems:mechanical_arm	Mechanic Repair Arm		recipe create:mechanical_crafting×1 [modulargolems:mechanical_arm]
+item	modulargolems:metal_golem_arm	Metal Golem Arm		recipe create:sequenced_assembly×26, stonecutting×1 [modulargolems:inject_ancient_metal_assemble_metal_golem_arm (+26)]	83: modulargolems:golem_part_blasting/cataclysm_ancient_metal, modulargolems:golem_part_blasting/cataclysm_cursium (+81)
+item	modulargolems:metal_golem_body	Metal Golem Body		recipe create:sequenced_assembly×26, stonecutting×1 [modulargolems:inject_ancient_metal_assemble_metal_golem_body (+26)]	82: modulargolems:golem_part_blasting/cataclysm_ancient_metal, modulargolems:golem_part_blasting/cataclysm_cursium (+80)
+item	modulargolems:metal_golem_holder	Metal Golem Holder		recipe modulargolems:golem_add_slot×1, modulargolems:golem_assemble×1, modulargolems:golem_replace_part×4 [modulargolems:expansion_metal_golem_holder (+5)]	5: modulargolems:expansion_metal_golem_holder, modulargolems:metal_golem_holder_replace_body (+3)
+item	modulargolems:metal_golem_legs	Metal Golem Legs		recipe create:sequenced_assembly×26, stonecutting×1 [modulargolems:inject_ancient_metal_assemble_metal_golem_legs (+26)]	82: modulargolems:golem_part_blasting/cataclysm_ancient_metal, modulargolems:golem_part_blasting/cataclysm_cursium (+80)
+item	modulargolems:metal_golem_template	Metal Golem Template		recipe crafting_shaped×1 [modulargolems:metal_golem_template]	76: modulargolems:barbaric_vanguard_boots, modulargolems:barbaric_vanguard_chestplate (+74)
+item	modulargolems:monstrosity_chestplate	Monstrosity Chestplate	armor +18 chest, armor_toughness +8 chest, l2damagetracker:damage_reduction -20% chest, modulargolems:golem_sweep +1 chest, knockback_resistance +0.3 chest, integrated_superheroes:ability_damage +50% chest	recipe smithing_transform×1 [modulargolems:monstrosity_chestplate]
+item	modulargolems:monstrosity_helmet	Monstrosity Helmet	armor +14 head, armor_toughness +8 head, l2damagetracker:damage_reduction -20% head, modulargolems:golem_regen +1 head, knockback_resistance +0.3 head, integrated_superheroes:ability_damage +50% head	recipe smithing_transform×1 [modulargolems:monstrosity_helmet]
+item	modulargolems:monstrosity_shinguard	Monstrosity Shinguard	armor +10 legs, armor_toughness +8 legs, l2damagetracker:damage_reduction -20% legs, movement_speed +50% legs, knockback_resistance +0.3 legs, integrated_superheroes:ability_damage +35% legs	recipe smithing_transform×1 [modulargolems:monstrosity_shinguard]
+item	modulargolems:monstrosity_upgrade_template	Monstrosity Upgrade Template		recipe crafting_shaped×1 [modulargolems:monstrosity_upgrade_template]	3: modulargolems:monstrosity_chestplate, modulargolems:monstrosity_helmet (+1)
+item	modulargolems:mount_upgrade	Mount Upgrade		recipe crafting_shapeless×1 [modulargolems:mount_upgrade]
+item	modulargolems:naga	Naga Upgrade		recipe crafting_shaped×1 [modulargolems:naga]
+item	modulargolems:naga_boots	Naga Boots	armor +5 feet, armor_toughness +5 feet, modulargolems:golem_regen +0.5 feet, movement_speed +20% feet, integrated_superheroes:ability_damage +22% feet	recipe crafting_shaped×1 [modulargolems:naga_boots]	1: modulargolems:crushing/naga_boots
+item	modulargolems:naga_chestplate	Naga Chestplate	armor +13 chest, armor_toughness +5 chest, modulargolems:golem_regen +0.5 chest, attack_knockback +1 chest, integrated_superheroes:ability_damage +40% chest	recipe crafting_shaped×1 [modulargolems:naga_chestplate]	1: modulargolems:crushing/naga_chestplate
+item	modulargolems:naga_helmet	Naga Helmet	armor +10 head, armor_toughness +5 head, modulargolems:golem_regen +0.5 head, integrated_superheroes:ability_damage +50% head	recipe crafting_shaped×1 [modulargolems:naga_helmet]	1: modulargolems:crushing/naga_helmet
+item	modulargolems:naga_shinguard	Naga Shinguard	armor +7 legs, armor_toughness +5 legs, modulargolems:golem_regen +0.5 legs, movement_speed +20% legs, integrated_superheroes:ability_damage +8% legs	recipe crafting_shaped×1 [modulargolems:naga_shinguard]	1: modulargolems:crushing/naga_shinguard
+item	modulargolems:netherite	Netherite Upgrade		recipe crafting_shaped×1, create:sequenced_assembly×8 [modulargolems:inject_netherite_assemble_dog_golem_body (+8)]	2: modulargolems:golem_part_blasting/modulargolems_netherite, modulargolems:golem_part_smelting/modulargolems_netherite
+item	modulargolems:netherite_expansion_template	Netherite Expansion Template		recipe crafting_shaped×1 [modulargolems:netherite_expansion_template]
+item	modulargolems:netherite_golem_axe	Netherite Golem Axe	attack_damage +50% mainhand, modulargolems:golem_sweep +2 mainhand	recipe smithing_transform×1 [modulargolems:netherite_golem_axe]	1: modulargolems:crushing/netherite_golem_axe
+item	modulargolems:netherite_golem_spear	Netherite Golem Spear	attack_damage +10 mainhand, entity_interaction_range +2 mainhand	recipe smithing_transform×1 [modulargolems:netherite_golem_spear]	1: modulargolems:crushing/netherite_golem_spear
+item	modulargolems:netherite_golem_sword	Netherite Golem Sword	attack_damage +10 mainhand, entity_interaction_range +1 mainhand, modulargolems:golem_sweep +2 mainhand	recipe smithing_transform×1 [modulargolems:netherite_golem_sword]	1: modulargolems:crushing/netherite_golem_sword
+item	modulargolems:netherite_mecha_bow	Netherite Mecha Bow	attack_damage +5 mainhand	recipe smithing_transform×1 [modulargolems:netherite_mecha_bow]
+item	modulargolems:netherite_monstrosity_earthquake	Netherite Monstrosity Upgrade		recipe crafting_shapeless×1 [modulargolems:netherite_monstrosity_earthquake]
+item	modulargolems:omnipotent_wand_command	Omnipotent Wand: Command	attack_damage +5 mainhand, attack_speed -2.6 mainhand, epicfight_poise:poise_damage +110 mainhand, epicfight_poise:stance_damage +6 mainhand	recipe crafting_shaped×1 [modulargolems:omnipotent_wand_command]
+item	modulargolems:omnipotent_wand_retrieval	Omnipotent Wand: Retrieval	attack_damage +5 mainhand, attack_speed -2.6 mainhand, epicfight_poise:poise_damage +110 mainhand, epicfight_poise:stance_damage +6 mainhand
+item	modulargolems:omnipotent_wand_rider	Omnipotent Wand: Rider	attack_damage +5 mainhand, attack_speed -2.6 mainhand, epicfight_poise:poise_damage +110 mainhand, epicfight_poise:stance_damage +6 mainhand
+item	modulargolems:omnipotent_wand_squad	Omnipotent Wand: Squad	attack_damage +5 mainhand, attack_speed -2.6 mainhand, epicfight_poise:poise_damage +110 mainhand, epicfight_poise:stance_damage +6 mainhand
+item	modulargolems:omnipotent_wand_summon	Omnipotent Wand: Summon	attack_damage +5 mainhand, attack_speed -2.6 mainhand, epicfight_poise:poise_damage +110 mainhand, epicfight_poise:stance_damage +6 mainhand
+item	modulargolems:orange_config_card	Orange Config Card		recipe crafting_shapeless×1 [modulargolems:orange_config_card]
+item	modulargolems:patrol_path_recorder	Patrol Path Recorder		recipe crafting_shapeless×1 [modulargolems:patrol_path_recorder]
+item	modulargolems:pickup	Pickup Upgrade		recipe crafting_shaped×1 [modulargolems:pickup]
+item	modulargolems:pickup_mending	Pickup Augment: Mending		recipe crafting_shapeless×1 [modulargolems:pickup_mending]
+item	modulargolems:pickup_no_destroy	Pickup Augment: No Destroy		recipe crafting_shapeless×1 [modulargolems:pickup_no_destroy]
+item	modulargolems:pink_config_card	Pink Config Card		recipe crafting_shapeless×1 [modulargolems:pink_config_card]
+item	modulargolems:player	Player Immune Upgrade		recipe crafting_shapeless×1 [modulargolems:player]
+item	modulargolems:purple_config_card	Purple Config Card		recipe crafting_shapeless×1 [modulargolems:purple_config_card]
+item	modulargolems:push	Extendo Upgrade		recipe crafting_shaped×1 [modulargolems:push]
+item	modulargolems:quartz	Quartz Upgrade		recipe crafting_shaped×1 [modulargolems:quartz]
+item	modulargolems:recovery_compass	Recovery Compass Upgrade		recipe crafting_shapeless×1 [modulargolems:recovery_compass]
+item	modulargolems:recycle	Recycle Ugpgrade		recipe crafting_shaped×3, crafting_shapeless×1 [modulargolems:recycle (+3)]
+item	modulargolems:red_config_card	Red Config Card		recipe crafting_shapeless×1 [modulargolems:red_config_card]
+item	modulargolems:retrieval_wand	Retrieval Wand	attack_damage +3 mainhand, attack_speed -2.6 mainhand, epicfight_poise:poise_damage +110 mainhand, epicfight_poise:stance_damage +6 mainhand	recipe crafting_shaped×1 [modulargolems:retrieval_wand]	1: modulargolems:omnipotent_wand_command
+item	modulargolems:rider_wand	Rider Wand	attack_damage +3 mainhand, attack_speed -2.6 mainhand, epicfight_poise:poise_damage +110 mainhand, epicfight_poise:stance_damage +6 mainhand	recipe crafting_shaped×1 [modulargolems:rider_wand]	1: modulargolems:omnipotent_wand_command
+item	modulargolems:roman_guard_boots	Roman Guard Boots	armor +4 feet, armor_toughness +4 feet, integrated_superheroes:ability_damage +8% feet	recipe crafting_shaped×1 [modulargolems:roman_guard_boots]
+item	modulargolems:roman_guard_chestplate	Roman Guard Chestplate	armor +10 chest, armor_toughness +4 chest, integrated_superheroes:ability_damage +20% chest	recipe crafting_shaped×1 [modulargolems:roman_guard_chestplate]	1: modulargolems:crushing/roman_guard_chestplate
+item	modulargolems:roman_guard_helmet	Roman Guard Helmet	armor +8 head, armor_toughness +4 head, integrated_superheroes:ability_damage +50% head	recipe crafting_shaped×1 [modulargolems:roman_guard_helmet]	1: modulargolems:crushing/roman_guard_helmet
+item	modulargolems:roman_guard_shinguard	Roman Guard Shinguard	armor +6 legs, armor_toughness +4 legs	recipe crafting_shaped×1 [modulargolems:roman_guard_shinguard]	1: modulargolems:crushing/roman_guard_shinguard
+item	modulargolems:scylla_lightning_upgrade	Scylla Upgrade		recipe crafting_shaped×1 [modulargolems:scylla_lightning_upgrade]
+item	modulargolems:size_upgrade	Size Upgrade		recipe crafting_shaped×1 [modulargolems:size_upgrade]
+item	modulargolems:slow	Potion Upgrade: Slowness		recipe crafting_shaped×1 [modulargolems:slow]
+item	modulargolems:speed	Speed Upgrade		recipe crafting_shapeless×1 [modulargolems:speed]
+item	modulargolems:sponge	Sponge Upgrade		recipe crafting_shaped×1 [modulargolems:sponge]
+item	modulargolems:squad_wand	Squad Wand	attack_damage +3 mainhand, attack_speed -2.6 mainhand, epicfight_poise:poise_damage +110 mainhand, epicfight_poise:stance_damage +6 mainhand	recipe crafting_shaped×1 [modulargolems:squad_wand]
+item	modulargolems:steeleaf	Steeleaf Upgrade		recipe crafting_shaped×1 [modulargolems:steeleaf]
+item	modulargolems:steeleaf_golem_axe	Steeleaf Golem Axe	attack_damage +40% mainhand, modulargolems:golem_sweep +2 mainhand	recipe crafting_shaped×1 [modulargolems:steeleaf_golem_axe]	1: modulargolems:crushing/steeleaf_golem_axe
+item	modulargolems:steeleaf_golem_spear	Steeleaf Golem Spear	attack_damage +8 mainhand, entity_interaction_range +2 mainhand	recipe crafting_shaped×1 [modulargolems:steeleaf_golem_spear]	1: modulargolems:crushing/steeleaf_golem_spear
+item	modulargolems:steeleaf_golem_sword	Steeleaf Golem Sword	attack_damage +8 mainhand, entity_interaction_range +1 mainhand, modulargolems:golem_sweep +2 mainhand	recipe crafting_shaped×1 [modulargolems:steeleaf_golem_sword]	1: modulargolems:crushing/steeleaf_golem_sword
+item	modulargolems:storm_chestplate	Storm Chestplate	armor +18 chest, armor_toughness +8 chest, l2damagetracker:damage_absorption +1 chest, modulargolems:golem_sweep +1 chest, knockback_resistance +0.1 chest, integrated_superheroes:ability_damage +50% chest	recipe smithing_transform×1 [modulargolems:storm_chestplate]
+item	modulargolems:storm_construct	Storm Construct		recipe crafting_shaped×1, modulargolems:golem_part_blasting×1, modulargolems:golem_part_smelting×1 [modulargolems:golem_part_blasting/cataclysm_storm (+2)]	8: modulargolems:inject_storm_assemble_dog_golem_body, modulargolems:inject_storm_assemble_dog_golem_legs (+6)
+item	modulargolems:storm_helmet	Storm Helmet	armor +14 head, armor_toughness +8 head, l2damagetracker:damage_absorption +1 head, modulargolems:golem_regen +1 head, knockback_resistance +0.1 head, integrated_superheroes:ability_damage +50% head	recipe smithing_transform×1 [modulargolems:storm_helmet]
+item	modulargolems:storm_shinguard	Storm Shinguard	armor +10 legs, armor_toughness +8 legs, l2damagetracker:damage_absorption +1 legs, movement_speed +50% legs, knockback_resistance +0.1 legs, integrated_superheroes:ability_damage +35% legs	recipe smithing_transform×1 [modulargolems:storm_shinguard]
+item	modulargolems:storm_upgrade_template	Storm Upgrade Template		recipe crafting_shaped×1 [modulargolems:storm_upgrade_template]	3: modulargolems:storm_chestplate, modulargolems:storm_helmet (+1)
+item	modulargolems:summon_wand	Summon Wand	attack_damage +3 mainhand, attack_speed -2.6 mainhand, epicfight_poise:poise_damage +110 mainhand, epicfight_poise:stance_damage +6 mainhand	recipe crafting_shaped×1 [modulargolems:summon_wand]	1: modulargolems:omnipotent_wand_command
+item	modulargolems:swim	Swim Upgrade		recipe crafting_shapeless×1 [modulargolems:swim]
+item	modulargolems:talented	Meta Upgrade: Talented		recipe crafting_shaped×1 [modulargolems:talented]
+item	modulargolems:target_filter_default	Target Filter: Default Target		recipe crafting_shapeless×1 [modulargolems:target_filter_default]
+item	modulargolems:target_filter_name	Target Filter: Datapack		recipe crafting_shapeless×2 [modulargolems:target_filter_friendly (+1)]
+item	modulargolems:target_filter_type	Target Filter: Entity Type		recipe crafting_shapeless×1 [modulargolems:target_filter_type]
+item	modulargolems:target_filter_uuid	Target Filter: Entity UUID		recipe crafting_shapeless×1 [modulargolems:target_filter_uuid]
+item	modulargolems:thunder_immune	Thunder Immune Upgrade		recipe crafting_shaped×1 [modulargolems:thunder_immune]
+item	modulargolems:void_construct	Void Construct		recipe crafting_shaped×1, modulargolems:golem_part_blasting×1, modulargolems:golem_part_smelting×1 [modulargolems:golem_part_blasting/cataclysm_ender_guardian (+2)]	8: modulargolems:inject_ender_guardian_assemble_dog_golem_body, modulargolems:inject_ender_guardian_assemble_dog_golem_legs (+6)
+item	modulargolems:void_cube	Void Cube		recipe crafting_shaped×1 [modulargolems:void_cube]	1: modulargolems:void_construct
+item	modulargolems:weak	Potion Upgrade: Weakness		recipe crafting_shaped×1 [modulargolems:weak]
+item	modulargolems:white_config_card	White Config Card		recipe crafting_shaped×1, crafting_shapeless×1 [modulargolems:craft_config_card (+1)]
+item	modulargolems:wind_spirit_boots	Wind Spirit Boots	armor +6 feet, armor_toughness +6 feet, integrated_superheroes:ability_damage +45% feet	recipe crafting_shaped×1 [modulargolems:wind_spirit_boots]	2: modulargolems:beacon_boots, modulargolems:crushing/wind_spirit_boots
+item	modulargolems:wind_spirit_chestplate	Wind Spirit Chestplate	armor +14 chest, armor_toughness +6 chest, integrated_superheroes:ability_damage +50% chest	recipe crafting_shaped×1 [modulargolems:wind_spirit_chestplate]	1: modulargolems:crushing/wind_spirit_chestplate
+item	modulargolems:wind_spirit_helmet	Wind Spirit Helmet	armor +11 head, armor_toughness +6 head, integrated_superheroes:ability_damage +50% head	recipe crafting_shaped×1 [modulargolems:wind_spirit_helmet]	1: modulargolems:crushing/wind_spirit_helmet
+item	modulargolems:wind_spirit_shinguard	Wind Spirit Shinguard	armor +8 legs, armor_toughness +6 legs, integrated_superheroes:ability_damage +20% legs	recipe crafting_shaped×1 [modulargolems:wind_spirit_shinguard]	1: modulargolems:crushing/wind_spirit_shinguard
+item	modulargolems:wither	Potion Upgrade: Wither		recipe crafting_shaped×1 [modulargolems:wither]
+item	modulargolems:wroughtnaut	Wroughtnaut Slamming Upgrade		recipe crafting_shapeless×1 [modulargolems:wroughtnaut]
+item	modulargolems:wroughtnaut_ingot	Wroughtnaut Ingot		recipe crafting_shaped×1, modulargolems:golem_part_blasting×1, modulargolems:golem_part_smelting×1 [modulargolems:golem_part_blasting/mowziesmobs_wroughtnaut (+2)]	8: modulargolems:inject_wroughtnaut_assemble_dog_golem_body, modulargolems:inject_wroughtnaut_assemble_dog_golem_legs (+6)
+item	modulargolems:yellow_config_card	Yellow Config Card		recipe crafting_shapeless×1 [modulargolems:yellow_config_card]

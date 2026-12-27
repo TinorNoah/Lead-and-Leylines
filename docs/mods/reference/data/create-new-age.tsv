@@ -1,0 +1,56 @@
+kind	id	name	stats	obtain	used_in
+effect	create_new_age:radiation_poisoning	Radiation Poisoning
+item	create_new_age:advanced_energiser	Advanced Energiser		recipe crafting_shaped×1 [create_new_age:shaped/advanced_energiser]; mined create_new_age:advanced_energiser	1: create_new_age:shaped/reinforced_energiser
+item	create_new_age:advanced_motor	Advanced Motor		recipe crafting_shaped×1 [create_new_age:shaped/advanced_motor]; mined create_new_age:advanced_motor
+item	create_new_age:advanced_motor_extension	Advanced Motor Extension		recipe create:mechanical_crafting×1 [create_new_age:mechanical_crafting/advanced_motor_extension]; mined create_new_age:advanced_motor_extension
+item	create_new_age:advanced_solar_heating_plate	Advanced Solar Heating Plate		recipe crafting_shaped×1 [create_new_age:shaped/advanced_solar_heating_plate]; mined create_new_age:advanced_solar_heating_plate
+item	create_new_age:basic_energiser	Basic Energiser		recipe crafting_shapeless×1 [create_new_age:shapeless/basic_energiser]; mined create_new_age:basic_energiser	1: create_new_age:shaped/advanced_energiser
+item	create_new_age:basic_motor	Basic Motor		recipe crafting_shaped×1 [create_new_age:shaped/basic_motor]; mined create_new_age:basic_motor	1: create_new_age:shaped/basic_motor_extension
+item	create_new_age:basic_motor_extension	Basic Motor Extension		recipe crafting_shaped×1 [create_new_age:shaped/basic_motor_extension]; mined create_new_age:basic_motor_extension
+item	create_new_age:basic_solar_heating_plate	Basic Solar Heating Plate		recipe crafting_shaped×1 [create_new_age:shaped/basic_solar_heating_plate]; mined create_new_age:basic_solar_heating_plate
+item	create_new_age:blank_circuit	Blank Circuit		recipe create:compacting×1 [create_new_age:compacting/blank_circuit]	1: create_new_age:deploying/copper_circuit
+item	create_new_age:carbon_brushes	Carbon Brushes		recipe crafting_shaped×1 [create_new_age:shaped/carbon_brushes]; mined create_new_age:carbon_brushes
+item	create_new_age:copper_circuit	Copper Circuit		recipe create:deploying×1 [create_new_age:deploying/copper_circuit]	2: create_new_age:mechanical_crafting/advanced_motor_extension, create_new_age:shaped/basic_motor_extension
+item	create_new_age:copper_wire	Copper Wire		recipe crafting_shapeless×1, create:cutting×1 [create_new_age:cutting/copper_wire (+1)]	2: create_new_age:deploying/copper_circuit, create_new_age:shaped/copper_wire_block
+item	create_new_age:copper_wire_block	Copper Wire Block		recipe crafting_shaped×1 [create_new_age:shaped/copper_wire_block]; mined create_new_age:copper_wire_block	1: create_new_age:shapeless/copper_wire
+item	create_new_age:corium	Corium		mined create_new_age:corium
+item	create_new_age:electrical_connector	Electrical Connector		recipe crafting_shaped×1 [create_new_age:shaped/electrical_connector]; mined create_new_age:electrical_connector	1: create_new_age:shaped/street_light
+item	create_new_age:fluxuated_magnetite	Fluxuated Magnetite		recipe crafting_shaped×1 [create_new_age:shaped/fluxuated_magnetite]; mined create_new_age:fluxuated_magnetite
+item	create_new_age:generator_coil	Generator Coil		recipe crafting_shaped×1 [create_new_age:shaped/generator_coil]; mined create_new_age:generator_coil
+item	create_new_age:heat_pipe	Heat Pipe		recipe crafting_shaped×2 [create_new_age:shaped/heat_pipe (+1)]; mined create_new_age:heat_pipe	6: create_new_age:shaped/advanced_solar_heating_plate, create_new_age:shaped/basic_solar_heating_plate (+4)
+item	create_new_age:heat_pump	Heat Pump		recipe crafting_shaped×1 [create_new_age:shaped/heat_pump]; mined create_new_age:heat_pump
+item	create_new_age:heater	Heater		recipe crafting_shaped×1 [create_new_age:shaped/heater]; mined create_new_age:heater
+item	create_new_age:incomplete_enchanted_golden_apple	Incomplete Enchanted Golden Apple		recipe create:sequenced_assembly×1 [create_new_age:sequenced_assembly/enchanted_golden_apple]	1: create_new_age:sequenced_assembly/enchanted_golden_apple
+item	create_new_age:incomplete_fuel	Incomplete Fuel		recipe create:sequenced_assembly×1 [create_new_age:sequenced_assembly/nuclear_fuel]	1: create_new_age:sequenced_assembly/nuclear_fuel
+item	create_new_age:incomplete_reactor_casing	Incomplete Reactor Casing		recipe create:sequenced_assembly×1 [create_new_age:sequenced_assembly/reactor_casing]	1: create_new_age:sequenced_assembly/reactor_casing
+item	create_new_age:incomplete_wire	Incomplete Wire		recipe create:sequenced_assembly×1 [create_new_age:sequenced_assembly/overcharged_diamond_wire]	1: create_new_age:sequenced_assembly/overcharged_diamond_wire
+item	create_new_age:lamp_post	Lamp Post		recipe crafting_shaped×1 [create_new_age:shaped/lamp_post]; mined create_new_age:lamp_post
+item	create_new_age:layered_magnet	Layered Magnet		recipe crafting_shaped×1 [create_new_age:shaped/layered_magnet]; mined create_new_age:layered_magnet
+item	create_new_age:magnetite_block	Magnetite Block		mined create_new_age:magnetite_block	2: create_new_age:shaped/basic_motor, create_new_age:shaped/fluxuated_magnetite
+item	create_new_age:netherite_magnet	Netherite Magnet		recipe crafting_shaped×1 [create_new_age:shaped/netherite_magnet]; mined create_new_age:netherite_magnet
+item	create_new_age:nuclear_fuel	Nuclear Fuel		recipe create:sequenced_assembly×1 [create_new_age:sequenced_assembly/nuclear_fuel]	1: create_new_age:mechanical_crafting/reactor_rod
+item	create_new_age:overcharged_diamond	Overcharged Diamond		recipe create_new_age:energising×1 [create_new_age:energising/overcharged_diamond]	6: create_new_age:mechanical_crafting/advanced_motor_extension, create_new_age:mechanical_crafting/reinforced_motor (+4)
+item	create_new_age:overcharged_diamond_wire	Overcharged Diamond Wire		recipe crafting_shapeless×1, create:sequenced_assembly×1 [create_new_age:sequenced_assembly/overcharged_diamond_wire (+1)]	1: create_new_age:shaped/overcharged_diamond_wire_block
+item	create_new_age:overcharged_diamond_wire_block	Overcharged Diamond Wire Block		recipe crafting_shaped×1 [create_new_age:shaped/overcharged_diamond_wire_block]; mined create_new_age:overcharged_diamond_wire_block	1: create_new_age:shapeless/overcharged_diamond_wire
+item	create_new_age:overcharged_gold	Overcharged Gold		recipe create_new_age:energising×1 [create_new_age:energising/overcharged_gold]	4: create_new_age:pressing/overcharged_golden_sheet, create_new_age:shaped/advanced_energiser (+2)
+item	create_new_age:overcharged_golden_sheet	Overcharged Golden Sheet		recipe create:pressing×1, create_new_age:energising×1 [create_new_age:energising/overcharged_golden_sheet (+1)]	1: create_new_age:cutting/overcharged_golden_wire
+item	create_new_age:overcharged_golden_wire	Overcharged Golden Wire		recipe crafting_shapeless×1, create:cutting×1 [create_new_age:cutting/overcharged_golden_wire (+1)]	1: create_new_age:shaped/overcharged_golden_wire_block
+item	create_new_age:overcharged_golden_wire_block	Overcharged Golden Wire Block		recipe crafting_shaped×1 [create_new_age:shaped/overcharged_golden_wire_block]; mined create_new_age:overcharged_golden_wire_block	1: create_new_age:shapeless/overcharged_golden_wire
+item	create_new_age:overcharged_iron	Overcharged Iron		recipe create_new_age:energising×1 [create_new_age:energising/overcharged_iron]	6: create_new_age:pressing/overcharged_iron_sheet, create_new_age:shaped/advanced_motor (+4)
+item	create_new_age:overcharged_iron_sheet	Overcharged Iron Sheet		recipe create:pressing×1, create_new_age:energising×1 [create_new_age:energising/overcharged_iron_sheet (+1)]	2: create_new_age:cutting/overcharged_iron_wire, create_new_age:mechanical_crafting/advanced_motor_extension
+item	create_new_age:overcharged_iron_wire	Overcharged Iron Wire		recipe crafting_shapeless×1, create:cutting×1 [create_new_age:cutting/overcharged_iron_wire (+1)]	1: create_new_age:shaped/overcharged_iron_wire_block
+item	create_new_age:overcharged_iron_wire_block	Overcharged Iron Wire Block		recipe crafting_shaped×1 [create_new_age:shaped/overcharged_iron_wire_block]; mined create_new_age:overcharged_iron_wire_block	1: create_new_age:shapeless/overcharged_iron_wire
+item	create_new_age:radioactive_thorium	Radioactive Thorium		recipe create:crushing×1 [create_new_age:crushing/radioactive_thorium]	1: create_new_age:sequenced_assembly/nuclear_fuel
+item	create_new_age:reactor_casing	Reactor Casing		recipe create:sequenced_assembly×1 [create_new_age:sequenced_assembly/reactor_casing]; mined create_new_age:reactor_casing	4: create_new_age:mechanical_crafting/reactor_rod, create_new_age:shaped/reactor_fuel_acceptor (+2)
+item	create_new_age:reactor_fuel_acceptor	Reactor Fuel Acceptor		recipe crafting_shaped×1 [create_new_age:shaped/reactor_fuel_acceptor]; mined create_new_age:reactor_fuel_acceptor
+item	create_new_age:reactor_glass	Reactor Glass		recipe crafting_shaped×1 [create_new_age:shaped/reactor_glass]; mined create_new_age:reactor_glass	1: create_new_age:mechanical_crafting/reactor_rod
+item	create_new_age:reactor_heat_vent	Reactor Heat Vent		recipe crafting_shapeless×1 [create_new_age:shapeless/reactor_heat_vent]; mined create_new_age:reactor_heat_vent
+item	create_new_age:reactor_rod	Reactor Rod		recipe create:mechanical_crafting×1 [create_new_age:mechanical_crafting/reactor_rod]; mined create_new_age:reactor_rod
+item	create_new_age:redstone_magnet	Redstone Magnet		recipe crafting_shaped×1 [create_new_age:shaped/redstone_magnet]; mined create_new_age:redstone_magnet
+item	create_new_age:reinforced_energiser	Reinforced Energiser		recipe crafting_shaped×1 [create_new_age:shaped/reinforced_energiser]; mined create_new_age:reinforced_energiser
+item	create_new_age:reinforced_motor	Reinforced Motor		recipe create:mechanical_crafting×1 [create_new_age:mechanical_crafting/reinforced_motor]; mined create_new_age:reinforced_motor	1: create_new_age:mechanical_crafting/advanced_motor_extension
+item	create_new_age:solid_corium	Solid Corium		mined create_new_age:solid_corium
+item	create_new_age:stirling_engine	Stirling Engine		recipe crafting_shaped×1 [create_new_age:shaped/stirling_engine]; mined create_new_age:stirling_engine
+item	create_new_age:street_light	Street Light		recipe crafting_shaped×1 [create_new_age:shaped/street_light]; mined create_new_age:street_light
+item	create_new_age:thorium	Thorium		recipe create:mixing×1 [create_new_age:mixing/thorium]; mined create_new_age:thorium_ore	3: create_new_age:crushing/radioactive_thorium, create_new_age:mixing/thorium (+1)
+item	create_new_age:thorium_ore	Thorium Ore		mined create_new_age:thorium_ore

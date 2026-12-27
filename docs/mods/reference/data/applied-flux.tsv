@@ -1,0 +1,45 @@
+kind	id	name	stats	obtain	used_in
+item	appflux:charged_redstone	Charged Redstone Crystal		recipe advanced_ae:reaction×1, ae2:charger×1, crafting_shapeless×1, ufo:stellar_simulation×1 [advanced_ae:chargedredstone (+3)]	6: ae_universal_press:energyprocessorprint, appflux:charged_redstone_block (+4)
+item	appflux:charged_redstone_block	Charged Redstone Crystal Block		recipe crafting_shaped×1 [appflux:charged_redstone_block]; mined appflux:charged_redstone_block	3: appflux:charged_redstone_block_decompress, extendedae:cutter/energy_processor (+1)
+item	appflux:core_16k	16k ME Energy Storage Component		recipe ae2:storage_cell_upgrade×9, crafting_shaped×1 [appflux:16k_core (+9)]	10: appflux:16k_fe_cell, appflux:16k_fe_cell_assemble (+8)
+item	appflux:core_16m	16M ME Energy Storage Component		recipe ae2:storage_cell_upgrade×4, crafting_shaped×1 [appflux:16m_core (+4)]	14: appflux:16m_fe_cell, appflux:16m_fe_cell_assemble (+12)
+item	appflux:core_1k	1k ME Energy Storage Component		recipe ae2:storage_cell_upgrade×13, crafting_shaped×1 [appflux:1k_core (+13)]	6: appflux:1k_fe_cell, appflux:1k_fe_cell_assemble (+4)
+item	appflux:core_1m	1M ME Energy Storage Component		recipe ae2:storage_cell_upgrade×4, crafting_shaped×1 [appflux:1m_core (+4)]	11: appflux:1m_fe_cell, appflux:1m_fe_cell_assemble (+9)
+item	appflux:core_256k	256k ME Energy Storage Component		recipe ae2:storage_cell_upgrade×5, crafting_shaped×1 [appflux:256k_core (+5)]	14: appflux:1m_core, appflux:256k_fe_cell (+12)
+item	appflux:core_256m	256M ME Energy Storage Component		recipe crafting_shaped×1 [appflux:256m_core]	17: appflux:256m_fe_cell, appflux:256m_fe_cell_assemble (+15)
+item	appflux:core_4k	4k ME Energy Storage Component		recipe ae2:storage_cell_upgrade×11, crafting_shaped×1 [appflux:4k_core (+11)]	8: appflux:16k_core, appflux:4k_fe_cell (+6)
+item	appflux:core_4m	4M ME Energy Storage Component		recipe ae2:storage_cell_upgrade×6, crafting_shaped×1 [appflux:4m_core (+6)]	12: appflux:16m_core, appflux:4m_fe_cell (+10)
+item	appflux:core_64k	64k ME Energy Storage Component		recipe ae2:storage_cell_upgrade×7, crafting_shaped×1 [appflux:64k_core (+7)]	12: appflux:256k_core, appflux:64k_fe_cell (+10)
+item	appflux:core_64m	64M ME Energy Storage Component		recipe ae2:storage_cell_upgrade×2, crafting_shaped×1 [appflux:64m_core (+2)]	16: appflux:256m_core, appflux:64m_fe_cell (+14)
+item	appflux:diamond_dust	Diamond Dust			35: alltheores:processing/diamond/from_dust, appflux:16m_core (+33)
+item	appflux:emerald_dust	Emerald Dust			14: appflux:256m_core, appflux:64m_core (+12)
+item	appflux:energy_processor	Energy Processor		recipe ae2:inscriber×1, extendedae:crystal_assembler×1, mekanism_utilities:small_digital_assembler×1, mekmm:pressing×1 (+1) [appflux:inscriber/energy (+4)]	5: appflux:16k_core, appflux:256k_core (+3)
+item	appflux:energy_processor_press	Inscriber Energy Press		recipe ae2:charger×1, ae2:inscriber×1 [appflux:charger/energy_press (+1)]	3: appflux:inscriber/energy_press, appflux:inscriber/energy_print (+1)
+item	appflux:fe_16k_cell	16k ME FE Storage Cell		recipe ae2:storage_cell_upgrade×2, crafting_shaped×1, crafting_shapeless×1 [appflux:16k_fe_cell (+3)]	8: appflux:disassembler/16k_fe_cell, appflux:upgrade/fe_16k_to_16m_cell (+6)
+item	appflux:fe_16k_portable_cell	16k Portable FE Cell		recipe ae2:storage_cell_upgrade×2, crafting_shapeless×1 [appflux:tools/fe_16k_portable_cell (+2)]	3: appflux:disassembler/fe_16k_portable_cell, appflux:upgrade/fe_16k_to_256k_portable_cell (+1)
+item	appflux:fe_16m_cell	16M ME FE Storage Cell		recipe ae2:storage_cell_upgrade×7, crafting_shaped×1, crafting_shapeless×1 [appflux:16m_fe_cell (+8)]	3: appflux:disassembler/16m_fe_cell, appflux:upgrade/fe_16m_to_256m_cell (+1)
+item	appflux:fe_16m_portable_cell	16M ME Portable Cell		recipe ae2:storage_cell_upgrade×1, crafting_shapeless×1 [appflux:tools/fe_16m_portable_cell (+1)]	3: appflux:disassembler/fe_16m_portable_cell, appflux:upgrade/fe_16m_to_256m_portable_cell (+1)
+item	appflux:fe_1k_cell	1k ME FE Storage Cell		recipe crafting_shaped×1, crafting_shapeless×1 [appflux:1k_fe_cell (+1)]	10: appflux:disassembler/1k_fe_cell, appflux:upgrade/fe_1k_to_16k_cell (+8)
+item	appflux:fe_1k_portable_cell	1k Portable FE Cell		recipe crafting_shapeless×1 [appflux:tools/fe_1k_portable_cell]	5: appflux:disassembler/fe_1k_portable_cell, appflux:upgrade/fe_1k_to_16k_portable_cell (+3)
+item	appflux:fe_1m_cell	1M ME FE Storage Cell		recipe ae2:storage_cell_upgrade×5, crafting_shaped×1, crafting_shapeless×1 [appflux:1m_fe_cell (+6)]	5: appflux:disassembler/1m_fe_cell, appflux:upgrade/fe_1m_to_16m_cell (+3)
+item	appflux:fe_1m_portable_cell	1M ME Portable Cell		recipe crafting_shapeless×1 [appflux:tools/fe_1m_portable_cell]	1: appflux:disassembler/fe_1m_portable_cell
+item	appflux:fe_256k_cell	256k ME FE Storage Cell		recipe ae2:storage_cell_upgrade×4, crafting_shaped×1, crafting_shapeless×1 [appflux:256k_fe_cell (+5)]	6: appflux:disassembler/256k_fe_cell, appflux:upgrade/fe_256k_to_16m_cell (+4)
+item	appflux:fe_256k_portable_cell	256k Portable FE Cell		recipe ae2:storage_cell_upgrade×4, crafting_shapeless×1 [appflux:tools/fe_256k_portable_cell (+4)]	1: appflux:disassembler/fe_256k_portable_cell
+item	appflux:fe_256m_cell	256M ME FE Storage Cell		recipe ae2:storage_cell_upgrade×9, crafting_shaped×1, crafting_shapeless×1 [appflux:256m_fe_cell (+10)]	1: appflux:disassembler/256m_fe_cell
+item	appflux:fe_256m_portable_cell	256M ME Portable Cell		recipe ae2:storage_cell_upgrade×3, crafting_shapeless×1 [appflux:tools/fe_256m_portable_cell (+3)]	1: appflux:disassembler/fe_256m_portable_cell
+item	appflux:fe_4k_cell	4k ME FE Storage Cell		recipe ae2:storage_cell_upgrade×1, crafting_shaped×1, crafting_shapeless×1 [appflux:4k_fe_cell (+2)]	9: appflux:disassembler/4k_fe_cell, appflux:upgrade/fe_4k_to_16k_cell (+7)
+item	appflux:fe_4k_portable_cell	4k Portable FE Cell		recipe ae2:storage_cell_upgrade×1, crafting_shapeless×1 [appflux:tools/fe_4k_portable_cell (+1)]	4: appflux:disassembler/fe_4k_portable_cell, appflux:upgrade/fe_4k_to_16k_portable_cell (+2)
+item	appflux:fe_4m_cell	4M ME FE Storage Cell		recipe ae2:storage_cell_upgrade×6, crafting_shaped×1, crafting_shapeless×1 [appflux:4m_fe_cell (+7)]	4: appflux:disassembler/4m_fe_cell, appflux:upgrade/fe_4m_to_16m_cell (+2)
+item	appflux:fe_4m_portable_cell	4M ME Portable Cell		recipe crafting_shapeless×1 [appflux:tools/fe_4m_portable_cell]	4: appflux:disassembler/fe_4m_portable_cell, appflux:upgrade/fe_4m_to_16m_portable_cell (+2)
+item	appflux:fe_64k_cell	64k ME FE Storage Cell		recipe ae2:storage_cell_upgrade×3, crafting_shaped×1, crafting_shapeless×1 [appflux:64k_fe_cell (+4)]	7: appflux:disassembler/64k_fe_cell, appflux:upgrade/fe_64k_to_16m_cell (+5)
+item	appflux:fe_64k_portable_cell	64k Portable FE Cell		recipe ae2:storage_cell_upgrade×3, crafting_shapeless×1 [appflux:tools/fe_64k_portable_cell (+3)]	2: appflux:disassembler/fe_64k_portable_cell, appflux:upgrade/fe_64k_to_256k_portable_cell
+item	appflux:fe_64m_cell	64M ME FE Storage Cell		recipe ae2:storage_cell_upgrade×8, crafting_shaped×1, crafting_shapeless×1 [appflux:64m_fe_cell (+9)]	2: appflux:disassembler/64m_fe_cell, appflux:upgrade/fe_64m_to_256m_cell
+item	appflux:fe_64m_portable_cell	64M ME Portable Cell		recipe ae2:storage_cell_upgrade×2, crafting_shapeless×1 [appflux:tools/fe_64m_portable_cell (+2)]	2: appflux:disassembler/fe_64m_portable_cell, appflux:upgrade/fe_64m_to_256m_portable_cell
+item	appflux:fe_cell_housing	ME FE Cell Housing		recipe crafting_shaped×1 [appflux:fe_housing]	40: appflux:16k_fe_cell_assemble, appflux:16m_fe_cell_assemble (+38)
+item	appflux:flux_accessor	Flux Accessor		recipe crafting_shaped×1, crafting_shapeless×1 [appflux:flux_accessor (+1)]; mined appflux:flux_accessor	2: appflux:induction_card, appflux:part_flux_accessor
+item	appflux:harden_insulating_resin	Harden Insulating Resin		recipe blasting×1, smelting×1, ufo:stellar_simulation×1 [appflux:blasting/harden_resin (+2)]	24: advanced_ae:eaelargeappupgrade, advanced_ae:smallappupgrade (+22)
+item	appflux:induction_card	Induction Card		recipe crafting_shapeless×1 [appflux:induction_card]
+item	appflux:insulating_resin	Insulating Resin		recipe crafting_shapeless×1 [appflux:insulating_resin]	2: appflux:blasting/harden_resin, appflux:smelting/harden_resin
+item	appflux:part_flux_accessor	Flux Accessor		recipe crafting_shapeless×1 [appflux:part_flux_accessor]	1: appflux:flux_accessor_alt
+item	appflux:printed_energy_processor	Printed Energy Circuit		recipe ae2:inscriber×2, ars_unification:press×1, extendedae:circuit_cutter×1, mekmm:stamper×1 (+1) [ae_universal_press:energyprocessorprint (+5)]	5: appflux:inscriber/energy, extendedae:assembler/energy_processor (+3)
+item	appflux:redstone_crystal	Redstone Crystal		recipe advanced_ae:reaction×1, ae2:transform×1, extendedae:crystal_assembler×1, mekanism_utilities:small_digital_reaction_chamber×1 [advanced_ae:redstonecrystal (+3)]	4: advanced_ae:chargedredstone, appflux:1k_core (+2)

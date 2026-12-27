@@ -1,0 +1,32 @@
+kind	id	name	stats	obtain	used_in
+item	rep_ae2_bridge:cable_rep_ae2_bridge	AE2-Replication Bridge		recipe crafting_shapeless×1 [rep_ae2_bridge:cable_rep_ae2_bridge]	1: rep_ae2_bridge:rep_ae2_bridge_from_cable
+item	rep_ae2_bridge:chamber_frame	Chamber Frame		recipe crafting_shaped×2 [rep_ae2_bridge:chamber_frame (+1)]; mined rep_ae2_bridge:chamber_frame
+item	rep_ae2_bridge:earth	Earth
+item	rep_ae2_bridge:ender	Ender
+item	rep_ae2_bridge:fluixing_replica_alloy	Fluixing Replica Alloy		recipe crafting_shapeless×1, rep_ae2_bridge:matter_foundry×1 [rep_ae2_bridge:fluixing_replica_alloy_from_block (+1)]	6: rep_ae2_bridge:chamber_frame, rep_ae2_bridge:chamber_frame_alt (+4)
+item	rep_ae2_bridge:fluixing_replica_alloy_block	Fluixing Replica Alloy Block		recipe crafting_shapeless×1 [rep_ae2_bridge:fluixing_replica_alloy_block]; mined rep_ae2_bridge:fluixing_replica_alloy_block	1: rep_ae2_bridge:fluixing_replica_alloy_from_block
+item	rep_ae2_bridge:living	Living
+item	rep_ae2_bridge:matter_assembler	Matter Assembler		recipe crafting_shaped×2 [rep_ae2_bridge:matter_assembler (+1)]; mined rep_ae2_bridge:matter_assembler	1: rep_ae2_bridge:replication_unit
+item	rep_ae2_bridge:matter_cell_housing	Matter Cell Housing		recipe crafting_shaped×1 [rep_ae2_bridge:matter_cell_housing]	10: rep_ae2_bridge:matter_storage_cell_16k, rep_ae2_bridge:matter_storage_cell_16k_disassembly (+8)
+item	rep_ae2_bridge:matter_foundry	Matter Foundry		recipe crafting_shaped×1 [rep_ae2_bridge:matter_foundry]; mined rep_ae2_bridge:matter_foundry
+item	rep_ae2_bridge:matter_infused_crystal	Matter Infused Crystal		recipe rep_ae2_bridge:matter_foundry×1 [rep_ae2_bridge:matter_foundry_recipes_1]	1: rep_ae2_bridge:replication_unit
+item	rep_ae2_bridge:matter_storage_cell_16k	16k Matter Storage Cell		recipe crafting_shapeless×1 [rep_ae2_bridge:matter_storage_cell_16k]	1: rep_ae2_bridge:matter_storage_cell_16k_disassembly
+item	rep_ae2_bridge:matter_storage_cell_1k	1k Matter Storage Cell		recipe crafting_shapeless×1 [rep_ae2_bridge:matter_storage_cell_1k]	1: rep_ae2_bridge:matter_storage_cell_1k_disassembly
+item	rep_ae2_bridge:matter_storage_cell_256k	256k Matter Storage Cell		recipe crafting_shapeless×1 [rep_ae2_bridge:matter_storage_cell_256k]	1: rep_ae2_bridge:matter_storage_cell_256k_disassembly
+item	rep_ae2_bridge:matter_storage_cell_4k	4k Matter Storage Cell		recipe crafting_shapeless×1 [rep_ae2_bridge:matter_storage_cell_4k]	1: rep_ae2_bridge:matter_storage_cell_4k_disassembly
+item	rep_ae2_bridge:matter_storage_cell_64k	64k Matter Storage Cell		recipe crafting_shapeless×1 [rep_ae2_bridge:matter_storage_cell_64k]	1: rep_ae2_bridge:matter_storage_cell_64k_disassembly
+item	rep_ae2_bridge:matter_storage_cell_creative	Creative Matter Storage Cell
+item	rep_ae2_bridge:mega_matter_cell_housing	MEGA Matter Cell Housing		recipe crafting_shaped×1 [rep_ae2_bridge:mega_matter_cell_housing]	10: rep_ae2_bridge:mega_matter_storage_cell_16m, rep_ae2_bridge:mega_matter_storage_cell_16m_disassembly (+8)
+item	rep_ae2_bridge:mega_matter_storage_cell_16m	16M Matter Storage Cell		recipe crafting_shapeless×1 [rep_ae2_bridge:mega_matter_storage_cell_16m]	1: rep_ae2_bridge:mega_matter_storage_cell_16m_disassembly
+item	rep_ae2_bridge:mega_matter_storage_cell_1m	1M Matter Storage Cell		recipe crafting_shapeless×1 [rep_ae2_bridge:mega_matter_storage_cell_1m]	1: rep_ae2_bridge:mega_matter_storage_cell_1m_disassembly
+item	rep_ae2_bridge:mega_matter_storage_cell_256m	256M Matter Storage Cell		recipe crafting_shapeless×1 [rep_ae2_bridge:mega_matter_storage_cell_256m]	1: rep_ae2_bridge:mega_matter_storage_cell_256m_disassembly
+item	rep_ae2_bridge:mega_matter_storage_cell_4m	4M Matter Storage Cell		recipe crafting_shapeless×1 [rep_ae2_bridge:mega_matter_storage_cell_4m]	1: rep_ae2_bridge:mega_matter_storage_cell_4m_disassembly
+item	rep_ae2_bridge:mega_matter_storage_cell_64m	64M Matter Storage Cell		recipe crafting_shapeless×1 [rep_ae2_bridge:mega_matter_storage_cell_64m]	1: rep_ae2_bridge:mega_matter_storage_cell_64m_disassembly
+item	rep_ae2_bridge:metallic	Metallic
+item	rep_ae2_bridge:nether	Nether
+item	rep_ae2_bridge:organic	Organic
+item	rep_ae2_bridge:precious	Precious
+item	rep_ae2_bridge:quantum	Quantum
+item	rep_ae2_bridge:rep_ae2_bridge	AE2-Replication Bridge		recipe crafting_shaped×2, crafting_shapeless×1 [rep_ae2_bridge:rep_ae2_bridge (+2)]; mined rep_ae2_bridge:rep_ae2_bridge	1: rep_ae2_bridge:cable_rep_ae2_bridge
+item	rep_ae2_bridge:replica_processor	Replica Processor		recipe rep_ae2_bridge:matter_foundry×1 [rep_ae2_bridge:matter_foundry_recipes_3]	3: rep_ae2_bridge:matter_assembler, rep_ae2_bridge:matter_assembler_alt (+1)
+item	rep_ae2_bridge:replication_unit	Replication Unit		recipe crafting_shapeless×1 [rep_ae2_bridge:replication_unit]; mined rep_ae2_bridge:replication_unit

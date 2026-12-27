@@ -1,0 +1,35 @@
+kind	id	name	stats	obtain	used_in
+block	creeperoverhaul:potted_tiny_cactus	Potted Tiny Cactus	hardness 0
+entity	creeperoverhaul:badlands_creeper	Badlands Creeper	monster, health 30, damage 2	spawns in 14 biomes: biomeswevegone:red_rock_peaks, biomeswevegone:red_rock_valley, biomeswevegone:rugged_badlands (+11)	loot creeperoverhaul:entities/badlands_creeper
+entity	creeperoverhaul:bamboo_creeper	Bamboo Creeper	monster, health 20, damage 2	spawns in 16 biomes: ars_elemental:flourishing_forest, biomeswevegone:crag_gardens, biomeswevegone:fragment_jungle (+13)	loot creeperoverhaul:entities/bamboo_creeper
+entity	creeperoverhaul:beach_creeper	Beach Creeper	monster, health 15, damage 2	spawns in 10 biomes: ars_elemental:cascading_forest, biomeswevegone:basalt_barrera, biomeswevegone:dacite_shore (+7)	loot creeperoverhaul:entities/beach_creeper
+entity	creeperoverhaul:birch_creeper	Birch Creeper	monster, health 20, damage 2	spawns in 4 biomes: minecraft:birch_forest, minecraft:old_growth_birch_forest, regions_unexplored:silver_birch_forest (+1)	loot creeperoverhaul:entities/birch_creeper
+entity	creeperoverhaul:cave_creeper	Cave Creeper	monster, health 25, damage 2	spawns in 186 biomes: ars_elemental:cascading_forest, ars_elemental:flashing_forest, ars_elemental:flourishing_forest (+183)	loot creeperoverhaul:entities/cave_creeper
+entity	creeperoverhaul:dark_oak_creeper	Dark Oak Creeper	monster, health 20, damage 2	spawns in 1 biomes: minecraft:dark_forest	loot creeperoverhaul:entities/dark_oak_creeper
+entity	creeperoverhaul:desert_creeper	Desert Creeper	monster, health 20, damage 2	spawns in 14 biomes: biomeswevegone:atacama_outback, biomeswevegone:mojave_desert, biomeswevegone:windswept_desert (+11)	loot creeperoverhaul:entities/desert_creeper
+entity	creeperoverhaul:dripstone_creeper	Dripstone Creeper	monster, health 12, damage 2	spawns in 28 biomes: ars_elemental:vexing_caves, minecraft:dripstone_caves, minecraft:lush_caves (+25)	loot creeperoverhaul:entities/dripstone_creeper
+entity	creeperoverhaul:hills_creeper	Hills Creeper	monster, health 30, damage 2	spawns in 8 biomes: minecraft:windswept_forest, minecraft:windswept_gravelly_hills, minecraft:windswept_hills (+5)	loot creeperoverhaul:entities/hills_creeper
+entity	creeperoverhaul:jungle_creeper	Jungle Creeper	monster, health 20, damage 2	spawns in 16 biomes: ars_elemental:flourishing_forest, biomeswevegone:crag_gardens, biomeswevegone:fragment_jungle (+13)	loot creeperoverhaul:entities/jungle_creeper
+entity	creeperoverhaul:mushroom_creeper	Mushroom Creeper	creature, health 20, damage 2	spawns in 6 biomes: minecraft:mushroom_fields, regions_unexplored:bioshroom_caves, regions_unexplored:blackwood_taiga (+3)	loot creeperoverhaul:entities/mushroom_creeper
+entity	creeperoverhaul:ocean_creeper	Ocean Creeper	monster, health 16, damage 2	spawns in 3 biomes: minecraft:deep_lukewarm_ocean, minecraft:lukewarm_ocean, minecraft:warm_ocean	loot creeperoverhaul:entities/ocean_creeper
+entity	creeperoverhaul:savannah_creeper	Savannah Creeper	monster, health 25, damage 3	spawns in 14 biomes: biomeswevegone:araucaria_savanna, biomeswevegone:baobab_savanna, biomeswevegone:ironwood_gour (+11)	loot creeperoverhaul:entities/savannah_creeper
+entity	creeperoverhaul:snowy_creeper	Snowy Creeper	monster, health 20, damage 4	spawns in 34 biomes: biomeswevegone:eroded_borealis, biomeswevegone:howling_peaks, minecraft:frozen_peaks (+31)	loot creeperoverhaul:entities/snowy_creeper
+entity	creeperoverhaul:spruce_creeper	Spruce Creeper	monster, health 20, damage 2	spawns in 24 biomes: biomeswevegone:frosted_taiga, biomeswevegone:maple_taiga, minecraft:old_growth_pine_taiga (+21)	loot creeperoverhaul:entities/spruce_creeper
+entity	creeperoverhaul:swamp_creeper	Swamp Creeper	monster, health 20, damage 2	spawns in 15 biomes: ars_elemental:cascading_forest, biomeswevegone:bayou, biomeswevegone:cypress_swamplands (+12)	loot creeperoverhaul:entities/swamp_creeper
+item	creeperoverhaul:badlands_creeper_spawn_egg	Badlands Creeper Spawn Egg
+item	creeperoverhaul:bamboo_creeper_spawn_egg	Bamboo Creeper Spawn Egg
+item	creeperoverhaul:beach_creeper_spawn_egg	Beach Creeper Spawn Egg
+item	creeperoverhaul:birch_creeper_spawn_egg	Birch Creeper Spawn Egg
+item	creeperoverhaul:cave_creeper_spawn_egg	Cave Creeper Spawn Egg
+item	creeperoverhaul:dark_oak_creeper_spawn_egg	Dark Oak Creeper Spawn Egg
+item	creeperoverhaul:desert_creeper_spawn_egg	Desert Creeper Spawn Egg
+item	creeperoverhaul:dripstone_creeper_spawn_egg	Dripstone Creeper Spawn Egg
+item	creeperoverhaul:hills_creeper_spawn_egg	Hills Creeper Spawn Egg
+item	creeperoverhaul:jungle_creeper_spawn_egg	Jungle Creeper Spawn Egg
+item	creeperoverhaul:mushroom_creeper_spawn_egg	Mushroom Creeper Spawn Egg
+item	creeperoverhaul:ocean_creeper_spawn_egg	Ocean Creeper Spawn Egg
+item	creeperoverhaul:savannah_creeper_spawn_egg	Savannah Creeper Spawn Egg
+item	creeperoverhaul:snowy_creeper_spawn_egg	Snowy Creeper Spawn Egg
+item	creeperoverhaul:spruce_creeper_spawn_egg	Spruce Creeper Spawn Egg
+item	creeperoverhaul:swamp_creeper_spawn_egg	Swamp Creeper Spawn Egg
+item	creeperoverhaul:tiny_cactus	Tiny Cactus		recipe botanypots:crop×1 [botanypots:creeperoverhaul/crop/tiny_cactus]; mined creeperoverhaul:potted_tiny_cactus, creeperoverhaul:tiny_cactus	1: botanypots:creeperoverhaul/crop/tiny_cactus

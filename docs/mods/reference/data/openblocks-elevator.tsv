@@ -1,0 +1,17 @@
+kind	id	name	stats	obtain	used_in
+item	elevatorid:elevator_black	Black Elevator		recipe crafting_shaped×1, crafting_shapeless×1 [elevatorid:elevator_black (+1)]; mined elevatorid:elevator_black
+item	elevatorid:elevator_blue	Blue Elevator		recipe crafting_shaped×1, crafting_shapeless×1 [elevatorid:elevator_blue (+1)]; mined elevatorid:elevator_blue
+item	elevatorid:elevator_brown	Brown Elevator		recipe crafting_shaped×1, crafting_shapeless×1 [elevatorid:elevator_brown (+1)]; mined elevatorid:elevator_brown
+item	elevatorid:elevator_cyan	Cyan Elevator		recipe crafting_shaped×1, crafting_shapeless×1 [elevatorid:elevator_cyan (+1)]; mined elevatorid:elevator_cyan
+item	elevatorid:elevator_gray	Gray Elevator		recipe crafting_shaped×1, crafting_shapeless×1 [elevatorid:elevator_gray (+1)]; mined elevatorid:elevator_gray
+item	elevatorid:elevator_green	Green Elevator		recipe crafting_shaped×1, crafting_shapeless×1 [elevatorid:elevator_green (+1)]; mined elevatorid:elevator_green
+item	elevatorid:elevator_light_blue	Light Blue Elevator		recipe crafting_shaped×1, crafting_shapeless×1 [elevatorid:elevator_light_blue (+1)]; mined elevatorid:elevator_light_blue
+item	elevatorid:elevator_light_gray	Light Gray Elevator		recipe crafting_shaped×1, crafting_shapeless×1 [elevatorid:elevator_light_gray (+1)]; mined elevatorid:elevator_light_gray
+item	elevatorid:elevator_lime	Lime Elevator		recipe crafting_shaped×1, crafting_shapeless×1 [elevatorid:elevator_lime (+1)]; mined elevatorid:elevator_lime
+item	elevatorid:elevator_magenta	Magenta Elevator		recipe crafting_shaped×1, crafting_shapeless×1 [elevatorid:elevator_magenta (+1)]; mined elevatorid:elevator_magenta
+item	elevatorid:elevator_orange	Orange Elevator		recipe crafting_shaped×1, crafting_shapeless×1 [elevatorid:elevator_orange (+1)]; mined elevatorid:elevator_orange
+item	elevatorid:elevator_pink	Pink Elevator		recipe crafting_shaped×1, crafting_shapeless×1 [elevatorid:elevator_pink (+1)]; mined elevatorid:elevator_pink
+item	elevatorid:elevator_purple	Purple Elevator		recipe crafting_shaped×1, crafting_shapeless×1 [elevatorid:elevator_purple (+1)]; mined elevatorid:elevator_purple
+item	elevatorid:elevator_red	Red Elevator		recipe crafting_shaped×1, crafting_shapeless×1 [elevatorid:elevator_red (+1)]; mined elevatorid:elevator_red
+item	elevatorid:elevator_white	White Elevator		recipe crafting_shaped×1, crafting_shapeless×1 [elevatorid:elevator_white (+1)]; mined elevatorid:elevator_white
+item	elevatorid:elevator_yellow	Yellow Elevator		recipe crafting_shaped×1, crafting_shapeless×1 [elevatorid:elevator_yellow (+1)]; mined elevatorid:elevator_yellow

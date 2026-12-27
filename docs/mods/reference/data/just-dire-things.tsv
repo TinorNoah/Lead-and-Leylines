@@ -1,0 +1,208 @@
+kind	id	name	stats	obtain	used_in
+block	justdirethings:eclipsegateblock	Eclipse Gate	hardness 20
+block	justdirethings:goopatternblock	block.justdirethings.goopatternblock	hardness 2
+block	justdirethings:polymorphic_fluid_block	Polymorphic Fluid	hardness 100	recipe justdirethings:fluiddrop×1 [justdirethings:polymorphic_fluid_block-fluiddrop]
+block	justdirethings:portal_fluid_block	Portal Fluid	hardness 100	recipe justdirethings:goospread×1 [justdirethings:portal_fluid_block-goospread]
+block	justdirethings:refined_t2_fluid_block	Blaze Ember Fuel	hardness 100	recipe justdirethings:goospread×1 [justdirethings:refined_t2_fluid_block-goospread]
+block	justdirethings:refined_t3_fluid_block	Voidflame Fuel	hardness 100	recipe justdirethings:goospread×1 [justdirethings:refined_t3_fluid_block-goospread]
+block	justdirethings:refined_t4_fluid_block	Eclipse Ember Fuel	hardness 100	recipe justdirethings:goospread×1 [justdirethings:refined_t4_fluid_block-goospread]
+block	justdirethings:time_fluid_block	Time Fluid	hardness 100	recipe justdirethings:fluiddrop×1 [justdirethings:time_fluid_block-fluiddrop]
+block	justdirethings:unrefined_t2_fluid_block	Unrefined Blaze Ember Fuel	hardness 100	recipe justdirethings:fluiddrop×1 [justdirethings:unrefined_t2_fluid_block-fluiddrop]
+block	justdirethings:unrefined_t3_fluid_block	Unrefined Voidflame Fuel	hardness 100	recipe justdirethings:fluiddrop×1 [justdirethings:unrefined_t3_fluid_block-fluiddrop]
+block	justdirethings:unrefined_t4_fluid_block	Unrefined Eclipse Ember Fuel	hardness 100	recipe justdirethings:fluiddrop×1 [justdirethings:unrefined_t4_fluid_block-fluiddrop]
+block	justdirethings:unstable_portal_fluid_block	Unstable Portal Fluid	hardness 100	recipe justdirethings:fluiddrop×1 [justdirethings:unstable_portal_fluid_block-fluiddrop]
+block	justdirethings:xp_fluid_block	XP Fluid	hardness 100
+entity	justdirethings:decoy_entity	Decoy Entity	misc, health 20
+entity-other	justdirethings:creature_catcher	Creature Catcher	misc
+entity-other	justdirethings:justdireareaeffectcloud	Area Effect Cloud	misc
+entity-other	justdirethings:justdirearrow	Dire Arrow	misc
+entity-other	justdirethings:paradox_entity	Paradox	misc
+entity-other	justdirethings:portal_entity	DirePortal	misc
+entity-other	justdirethings:portal_projectile	Portal Projectile	misc
+entity-other	justdirethings:time_wand_entity	Time Wand Entity	misc
+item	justdirethings:blazegold_axe	Blazegold Axe	durability 1440, attack_damage +10 mainhand, attack_speed -2.5 mainhand, epicfight_poise:poise_damage +110 mainhand, epicfight_poise:stance_damage +6 mainhand	recipe crafting_shaped×1, smithing_transform×1 [justdirethings:blazegold_axe (+1)]	4: justdirethings:blazegold_axe-leafbreaker, justdirethings:blazegold_axe-smelter (+2)
+item	justdirethings:blazegold_block	Blazegold Block		recipe crafting_shaped×1 [justdirethings:blazegold_ingot_9x9]; mined justdirethings:blazegold_block	1: justdirethings:blazegold_block_9x9
+item	justdirethings:blazegold_boots	Blazegold Boots	durability 325, armor +2 feet, armor_toughness +0 feet, epicfight_poise:poise +8 feet	recipe crafting_shaped×1, smithing_transform×1 [justdirethings:blazegold_boots (+1)]	4: justdirethings:blazegold_boots-groundstomp, justdirethings:blazegold_boots-jumpboost (+2)
+item	justdirethings:blazegold_chestplate	Blazegold Chestplate	durability 400, armor +6 chest, armor_toughness +0 chest, epicfight:stamina -0.75 chest, epicfight_poise:poise +24 chest	recipe crafting_shaped×1, smithing_transform×1 [justdirethings:blazegold_chestplate (+1)]	3: justdirethings:blazegold_chestplate-extinguish, justdirethings:blazegold_chestplate-invulnerability (+1)
+item	justdirethings:blazegold_helmet	Blazegold Helmet	durability 275, armor +2 head, armor_toughness +0 head, epicfight_poise:poise +8 head	recipe crafting_shaped×1, smithing_transform×1 [justdirethings:blazegold_helmet (+1)]	3: justdirethings:blazegold_helmet-mindfog, justdirethings:blazegold_helmet-stupefy (+1)
+item	justdirethings:blazegold_hoe	Blazegold Hoe	durability 1440, attack_damage +1 mainhand, attack_speed -1 mainhand, epicfight_poise:poise_damage +50 mainhand, epicfight_poise:stance_damage +4 mainhand	recipe crafting_shaped×1, smithing_transform×1 [justdirethings:blazegold_hoe (+1)]	2: justdirethings:blazegold_hoe-hammer, justdirethings:celestigem_hoe-templateupgrade
+item	justdirethings:blazegold_ingot	Blazegold Ingot		recipe blasting×1, crafting_shapeless×1, hephaestus:casting_table×1, smelting×1 [hephaestus:smeltery/casting/table/justdirethings_compat/metal/blazegold/ingot_cast (+3)]	52: advanced_ae:eaelargeappupgrade, advanced_ae:smallappupgrade (+50)
+item	justdirethings:blazegold_leggings	Blazegold Leggings	durability 375, armor +5 legs, armor_toughness +0 legs, epicfight:stamina -1.5 legs, epicfight_poise:poise +20 legs	recipe crafting_shaped×1, smithing_transform×1 [justdirethings:blazegold_leggings (+1)]	4: justdirethings:blazegold_leggings-runspeed, justdirethings:blazegold_leggings-swimspeed (+2)
+item	justdirethings:blazegold_pickaxe	Blazegold Pickaxe	durability 1440, attack_damage +4 mainhand, attack_speed -2.8 mainhand, epicfight:stamina -1.5 mainhand, epicfight_poise:poise_damage +150 mainhand, epicfight_poise:stance_damage +8 mainhand	recipe crafting_shaped×1, smithing_transform×1 [justdirethings:blazegold_pickaxe (+1)]	5: justdirethings:blazegold_pickaxe-hammer, justdirethings:blazegold_pickaxe-oreminer (+3)
+item	justdirethings:blazegold_shovel	Blazegold Shovel	durability 1440, attack_damage +4.5 mainhand, attack_speed -3 mainhand, epicfight:stamina -3 mainhand, epicfight_poise:poise_damage +200 mainhand, epicfight_poise:stance_damage +10 mainhand	recipe crafting_shaped×1, smithing_transform×1 [justdirethings:blazegold_shovel (+1)]	5: justdirethings:blazegold_shovel-hammer, justdirethings:blazegold_shovel-lawnmower (+3)
+item	justdirethings:blazegold_sword	Blazegold Sword	durability 1440, attack_damage +6 mainhand, attack_speed -2 mainhand, epicfight_poise:poise_damage +110 mainhand, epicfight_poise:stance_damage +6 mainhand	recipe crafting_shaped×1, smithing_transform×1 [justdirethings:blazegold_sword (+1)]	4: justdirethings:blazegold_sword-cauterizewounds, justdirethings:blazegold_sword-mobscanner (+2)
+item	justdirethings:blazejet_wand	Blazejet Wand	durability 200	recipe crafting_shaped×1 [justdirethings:blazejet_wand]	1: justdirethings:voidshift_wand
+item	justdirethings:blockbreakert1	Simple Block Breaker		recipe crafting_shaped×1, crafting_shapeless×1 [justdirethings:blockbreakert1 (+1)]; mined justdirethings:blockbreakert1	2: justdirethings:blockbreakert1_nbtclear, justdirethings:blockbreakert2
+item	justdirethings:blockbreakert2	Advanced Block Breaker		recipe crafting_shaped×1, crafting_shapeless×1 [justdirethings:blockbreakert2 (+1)]; mined justdirethings:blockbreakert2	1: justdirethings:blockbreakert2_nbtclear
+item	justdirethings:blockplacert1	Simple Block Placer		recipe crafting_shaped×1, crafting_shapeless×1 [justdirethings:blockplacert1 (+1)]; mined justdirethings:blockplacert1	2: justdirethings:blockplacert1_nbtclear, justdirethings:blockplacert2
+item	justdirethings:blockplacert2	Advanced Block Placer		recipe crafting_shaped×1, crafting_shapeless×1 [justdirethings:blockplacert2 (+1)]; mined justdirethings:blockplacert2	1: justdirethings:blockplacert2_nbtclear
+item	justdirethings:blockswappert1	Simple Swapper		recipe crafting_shaped×1, crafting_shapeless×1 [justdirethings:blockswappert1 (+1)]; mined justdirethings:blockswappert1	2: justdirethings:blockswappert1_nbtclear, justdirethings:blockswappert2
+item	justdirethings:blockswappert2	Advanced Swapper		recipe crafting_shaped×1, crafting_shapeless×1 [justdirethings:blockswappert2 (+1)]; mined justdirethings:blockswappert2	1: justdirethings:blockswappert2_nbtclear
+item	justdirethings:bow_blazegold	Blazegold Bow	durability 450	recipe crafting_shaped×1, smithing_transform×1 [justdirethings:bow_blazegold (+1)]	3: justdirethings:bow_blazegold-potionarrow, justdirethings:bow_blazegold-splash (+1)
+item	justdirethings:bow_celestigem	Celestigem Bow	durability 450	recipe crafting_shaped×1, smithing_transform×1 [justdirethings:bow_celestigem (+1)]	5: justdirethings:bow_celestigem-homing, justdirethings:bow_celestigem-lingering (+3)
+item	justdirethings:bow_eclipsealloy	Eclipse Alloy Bow	durability 450	recipe crafting_shaped×1, smithing_transform×1 [justdirethings:bow_eclipsealloy (+1)]	6: justdirethings:bow_eclipsealloy-epicarrow, justdirethings:bow_eclipsealloy-homing (+4)
+item	justdirethings:bow_ferricore	Ferricore Bow	durability 250	recipe crafting_shaped×1 [justdirethings:bow_ferricore]	2: justdirethings:bow_blazegold-templateupgrade, justdirethings:bow_ferricore-potionarrow
+item	justdirethings:celestigem	Celestigem		recipe crafting_shapeless×1 [justdirethings:celestigem_block_9x9]; mined justdirethings:raw_celestigem_ore	37: hephaestus:smeltery/casting/casts/gem_cast, justdirethings:blockbreakert2 (+35)
+item	justdirethings:celestigem_axe	Celestigem Axe	durability 1561	recipe crafting_shaped×1, smithing_transform×1 [justdirethings:celestigem_axe (+1)]	6: justdirethings:celestigem_axe-dropteleport, justdirethings:celestigem_axe-leafbreaker (+4)
+item	justdirethings:celestigem_block	Celestigem Block		recipe crafting_shaped×1 [justdirethings:celestigem_9x9]; mined justdirethings:celestigem_block	2: justdirethings:celestigem_block_9x9, lead_leylines:keystone_5_singularity
+item	justdirethings:celestigem_boots	Celestigem Boots	durability 325	recipe crafting_shaped×1, smithing_transform×1 [justdirethings:celestigem_boots (+1)]	5: justdirethings:celestigem_boots-groundstomp, justdirethings:celestigem_boots-jumpboost (+3)
+item	justdirethings:celestigem_chestplate	Celestigem Chestplate	durability 400	recipe crafting_shaped×1, smithing_transform×1 [justdirethings:celestigem_chestplate (+1)]	4: justdirethings:celestigem_chestplate-elytra, justdirethings:celestigem_chestplate-extinguish (+2)
+item	justdirethings:celestigem_helmet	Celestigem Helmet	durability 275	recipe crafting_shaped×1, smithing_transform×1 [justdirethings:celestigem_helmet (+1)]	5: justdirethings:celestigem_helmet-mindfog, justdirethings:celestigem_helmet-nightvision (+3)
+item	justdirethings:celestigem_hoe	Celestigem Hoe	durability 1561	recipe crafting_shaped×1, smithing_transform×1 [justdirethings:celestigem_hoe (+1)]	3: justdirethings:celestigem_hoe-dropteleport, justdirethings:celestigem_hoe-hammer (+1)
+item	justdirethings:celestigem_leggings	Celestigem Leggings	durability 375	recipe crafting_shaped×1, smithing_transform×1 [justdirethings:celestigem_leggings (+1)]	5: justdirethings:celestigem_leggings-decoy, justdirethings:celestigem_leggings-runspeed (+3)
+item	justdirethings:celestigem_paxel	Celestigem Paxel	durability 1561	recipe justdirethings:paxel×1 [justdirethings:celestigem_paxel]	10: justdirethings:celestigem_paxel-dropteleport, justdirethings:celestigem_paxel-hammer (+8)
+item	justdirethings:celestigem_pickaxe	Celestigem Pickaxe	durability 1561	recipe crafting_shaped×1, smithing_transform×1 [justdirethings:celestigem_pickaxe (+1)]	7: justdirethings:celestigem_paxel, justdirethings:celestigem_pickaxe-dropteleport (+5)
+item	justdirethings:celestigem_shovel	Celestigem Shovel	durability 1561	recipe crafting_shaped×1, smithing_transform×1 [justdirethings:celestigem_shovel (+1)]	7: justdirethings:celestigem_paxel, justdirethings:celestigem_shovel-dropteleport (+5)
+item	justdirethings:celestigem_sword	Celestigem Sword	durability 1561	recipe crafting_shaped×1, smithing_transform×1 [justdirethings:celestigem_sword (+1)]	5: justdirethings:celestigem_sword-cauterizewounds, justdirethings:celestigem_sword-dropteleport (+3)
+item	justdirethings:charcoal	Charcoal Block		recipe crafting_shaped×1 [justdirethings:charcoal_9x9]; mined justdirethings:charcoal	7: alchemistry:dissolver/storage_blocks/charcoal, justdirethings:charcoal_block_9x9 (+5)
+item	justdirethings:clickert1	Simple Clicker		recipe crafting_shaped×1, crafting_shapeless×1 [justdirethings:clickert1 (+1)]; mined justdirethings:clickert1	2: justdirethings:clickert1_nbtclear, justdirethings:clickert2
+item	justdirethings:clickert2	Advanced Clicker		recipe crafting_shaped×1, crafting_shapeless×1 [justdirethings:clickert2 (+1)]; mined justdirethings:clickert2	1: justdirethings:clickert2_nbtclear
+item	justdirethings:coal_t1	Primal Coal		recipe crafting_shapeless×1 [justdirethings:coalblock_t1_9x9]; mined justdirethings:raw_coal_t1_ore	2: justdirethings:coal_t1_9x9, justdirethings:machinesettingscopier
+item	justdirethings:coal_t2	Blaze Ember		recipe crafting_shapeless×1 [justdirethings:coalblock_t2_9x9]; mined justdirethings:raw_coal_t2_ore	2: justdirethings:coal_t2_9x9, justdirethings:unrefined_t2_fluid_block-fluiddrop
+item	justdirethings:coal_t3	Voidflame Coal		recipe crafting_shapeless×1 [justdirethings:coalblock_t3_9x9]; mined justdirethings:raw_coal_t3_ore	2: justdirethings:coal_t3_9x9, justdirethings:unrefined_t3_fluid_block-fluiddrop
+item	justdirethings:coal_t4	Eclipse Ember		recipe crafting_shapeless×1 [justdirethings:coalblock_t4_9x9]; mined justdirethings:raw_coal_t4_ore	2: justdirethings:coal_t4_9x9, justdirethings:unrefined_t4_fluid_block-fluiddrop
+item	justdirethings:coalblock_t1	Primal Coal Block		recipe crafting_shaped×1 [justdirethings:coal_t1_9x9]; mined justdirethings:coalblock_t1	2: justdirethings:coalblock_t1_9x9, justdirethings:raw_coal_t2_ore-goospread
+item	justdirethings:coalblock_t2	Blaze Ember Block		recipe crafting_shaped×1 [justdirethings:coal_t2_9x9]; mined justdirethings:coalblock_t2	2: justdirethings:coalblock_t2_9x9, justdirethings:raw_coal_t3_ore-goospread
+item	justdirethings:coalblock_t3	Voidflame Coal Block		recipe crafting_shaped×1 [justdirethings:coal_t3_9x9]; mined justdirethings:coalblock_t3	2: justdirethings:coalblock_t3_9x9, justdirethings:raw_coal_t4_ore-goospread
+item	justdirethings:coalblock_t4	Eclipse Ember Block		recipe crafting_shaped×1 [justdirethings:coal_t4_9x9]; mined justdirethings:coalblock_t4	1: justdirethings:coalblock_t4_9x9
+item	justdirethings:creaturecatcher	Creature Catcher		recipe crafting_shaped×1 [justdirethings:creaturecatcher]
+item	justdirethings:droppert1	Simple Dropper		recipe crafting_shaped×1, crafting_shapeless×1 [justdirethings:droppert1 (+1)]; mined justdirethings:droppert1	2: justdirethings:droppert1_nbtclear, justdirethings:droppert2
+item	justdirethings:droppert2	Advanced Dropper		recipe crafting_shaped×1, crafting_shapeless×1 [justdirethings:droppert2 (+1)]; mined justdirethings:droppert2	1: justdirethings:droppert2_nbtclear
+item	justdirethings:eclipsealloy_axe	Eclipse Alloy Axe	durability 2561	recipe crafting_shaped×1, smithing_transform×1 [justdirethings:eclipsealloy_axe (+1)]	6: justdirethings:eclipsealloy_axe-dropteleport, justdirethings:eclipsealloy_axe-instabreak (+4)
+item	justdirethings:eclipsealloy_block	Eclipse Alloy Block		recipe crafting_shaped×1 [justdirethings:eclipsealloy_ingot_9x9]; mined justdirethings:eclipsealloy_block	2: justdirethings:eclipsealloy_block_9x9, lead_leylines:gated_jdt_paradox
+item	justdirethings:eclipsealloy_boots	Eclipse Alloy Boots	durability 325	recipe crafting_shaped×1, smithing_transform×1 [justdirethings:eclipsealloy_boots (+1)]	5: justdirethings:eclipsealloy_boots-earthquake, justdirethings:eclipsealloy_boots-groundstomp (+3)
+item	justdirethings:eclipsealloy_chestplate	Eclipse Alloy Chestplate	durability 400	recipe crafting_shaped×1, smithing_transform×1 [justdirethings:eclipsealloy_chestplate (+1)]	7: justdirethings:eclipsealloy_chestplate-deathprotection, justdirethings:eclipsealloy_chestplate-elytra (+5)
+item	justdirethings:eclipsealloy_helmet	Eclipse Alloy Helmet	durability 275	recipe crafting_shaped×1, smithing_transform×1 [justdirethings:eclipsealloy_helmet (+1)]	6: justdirethings:eclipsealloy_helmet-debuffremover, justdirethings:eclipsealloy_helmet-mindfog (+4)
+item	justdirethings:eclipsealloy_hoe	Eclipse Alloy Hoe	durability 2561	recipe crafting_shaped×1, smithing_transform×1 [justdirethings:eclipsealloy_hoe (+1)]	2: justdirethings:eclipsealloy_hoe-dropteleport, justdirethings:eclipsealloy_hoe-hammer
+item	justdirethings:eclipsealloy_ingot	Eclipse Alloy Ingot		recipe blasting×1, crafting_shapeless×1, hephaestus:casting_table×1, smelting×1 [hephaestus:smeltery/casting/table/justdirethings_compat/metal/eclipsealloy/ingot_cast (+3)]	42: advanced_ae:eaelargeappupgrade, advanced_ae:smallappupgrade (+40)
+item	justdirethings:eclipsealloy_leggings	Eclipse Alloy Leggings	durability 375	recipe crafting_shaped×1, smithing_transform×1 [justdirethings:eclipsealloy_leggings (+1)]	5: justdirethings:eclipsealloy_leggings-decoy, justdirethings:eclipsealloy_leggings-phase (+3)
+item	justdirethings:eclipsealloy_paxel	Eclipse Alloy Paxel	durability 2561	recipe justdirethings:paxel×1, smithing_transform×1 [justdirethings:eclipsealloy_paxel (+1)]	10: justdirethings:eclipsealloy_paxel-dropteleport, justdirethings:eclipsealloy_paxel-hammer (+8)
+item	justdirethings:eclipsealloy_pickaxe	Eclipse Alloy Pickaxe	durability 2561	recipe crafting_shaped×1, smithing_transform×1 [justdirethings:eclipsealloy_pickaxe (+1)]	7: justdirethings:eclipsealloy_paxel, justdirethings:eclipsealloy_pickaxe-dropteleport (+5)
+item	justdirethings:eclipsealloy_shovel	Eclipse Alloy Shovel	durability 2561	recipe crafting_shaped×1, smithing_transform×1 [justdirethings:eclipsealloy_shovel (+1)]	7: justdirethings:eclipsealloy_paxel, justdirethings:eclipsealloy_shovel-dropteleport (+5)
+item	justdirethings:eclipsealloy_sword	Eclipse Alloy Sword	durability 2561	recipe crafting_shaped×1, smithing_transform×1 [justdirethings:eclipsealloy_sword (+1)]	4: justdirethings:eclipsealloy_sword-cauterizewounds, justdirethings:eclipsealloy_sword-dropteleport (+2)
+item	justdirethings:eclipsegate_wand	Eclipsegate Wand	durability 200	recipe crafting_shaped×1 [justdirethings:eclipsegate_wand]
+item	justdirethings:energytransmitter	Energy Transmitter		recipe crafting_shaped×1, crafting_shapeless×1 [justdirethings:energytransmitter (+1)]; mined justdirethings:energytransmitter	1: justdirethings:energytransmitter_nbtclear
+item	justdirethings:experienceholder	Experience Holder		recipe crafting_shaped×1, crafting_shapeless×1 [justdirethings:experienceholder (+1)]; mined justdirethings:experienceholder	1: justdirethings:experienceholder_nbtclear
+item	justdirethings:ferricore_axe	Ferricore Axe	durability 500, attack_damage +9.5 mainhand, attack_speed -2.5 mainhand, epicfight_poise:poise_damage +110 mainhand, epicfight_poise:stance_damage +6 mainhand	recipe crafting_shaped×1 [justdirethings:ferricore_axe]	3: justdirethings:blazegold_axe-templateupgrade, justdirethings:ferricore_axe-leafbreaker (+1)
+item	justdirethings:ferricore_block	Ferricore Block		recipe crafting_shaped×1 [justdirethings:ferricore_ingot_9x9]; mined justdirethings:ferricore_block	1: justdirethings:ferricore_block_9x9
+item	justdirethings:ferricore_boots	Ferricore Boots	durability 195, armor +2 feet, armor_toughness +0 feet, epicfight_poise:poise +8 feet	recipe crafting_shaped×1 [justdirethings:ferricore_boots]	3: justdirethings:blazegold_boots-templateupgrade, justdirethings:ferricore_boots-jumpboost (+1)
+item	justdirethings:ferricore_chestplate	Ferricore Chestplate	durability 240, armor +6 chest, armor_toughness +0 chest, epicfight:stamina -0.75 chest, epicfight_poise:poise +24 chest	recipe crafting_shaped×1 [justdirethings:ferricore_chestplate]	2: justdirethings:blazegold_chestplate-templateupgrade, justdirethings:ferricore_chestplate-invulnerability
+item	justdirethings:ferricore_helmet	Ferricore Helmet	durability 165, armor +2 head, armor_toughness +0 head, epicfight_poise:poise +8 head	recipe crafting_shaped×1 [justdirethings:ferricore_helmet]	2: justdirethings:blazegold_helmet-templateupgrade, justdirethings:ferricore_helmet-mindfog
+item	justdirethings:ferricore_hoe	Ferricore Hoe	durability 500, attack_damage +0.5 mainhand, attack_speed -1 mainhand, epicfight_poise:poise_damage +50 mainhand, epicfight_poise:stance_damage +4 mainhand	recipe crafting_shaped×1 [justdirethings:ferricore_hoe]	1: justdirethings:blazegold_hoe-templateupgrade
+item	justdirethings:ferricore_ingot	Ferricore Ingot		recipe blasting×1, crafting_shapeless×1, hephaestus:casting_table×1, smelting×1 [hephaestus:smeltery/casting/table/justdirethings_compat/metal/ferricore/ingot_cast (+3)]	44: advanced_ae:eaelargeappupgrade, advanced_ae:smallappupgrade (+42)
+item	justdirethings:ferricore_leggings	Ferricore Leggings	durability 225, armor +5 legs, armor_toughness +0 legs, epicfight:stamina -1.5 legs, epicfight_poise:poise +20 legs	recipe crafting_shaped×1 [justdirethings:ferricore_leggings]	3: justdirethings:blazegold_leggings-templateupgrade, justdirethings:ferricore_leggings-runspeed (+1)
+item	justdirethings:ferricore_pickaxe	Ferricore Pickaxe	durability 500, attack_damage +3.5 mainhand, attack_speed -2.8 mainhand, epicfight:stamina -1.5 mainhand, epicfight_poise:poise_damage +150 mainhand, epicfight_poise:stance_damage +8 mainhand	recipe crafting_shaped×1 [justdirethings:ferricore_pickaxe]	3: justdirethings:blazegold_pickaxe-templateupgrade, justdirethings:ferricore_pickaxe-oreminer (+1)
+item	justdirethings:ferricore_shovel	Ferricore Shovel	durability 500, attack_damage +4 mainhand, attack_speed -3 mainhand, epicfight:stamina -3 mainhand, epicfight_poise:poise_damage +200 mainhand, epicfight_poise:stance_damage +10 mainhand	recipe crafting_shaped×1 [justdirethings:ferricore_shovel]	3: justdirethings:blazegold_shovel-templateupgrade, justdirethings:ferricore_shovel-lawnmower (+1)
+item	justdirethings:ferricore_sword	Ferricore Sword	durability 500, attack_damage +5.5 mainhand, attack_speed -2 mainhand, epicfight_poise:poise_damage +110 mainhand, epicfight_poise:stance_damage +6 mainhand	recipe crafting_shaped×1 [justdirethings:ferricore_sword]	2: justdirethings:blazegold_sword-templateupgrade, justdirethings:ferricore_sword-mobscanner
+item	justdirethings:ferricore_wrench	Ferricore Wrench		recipe crafting_shaped×1 [justdirethings:ferricore_wrench]
+item	justdirethings:fluid_canister	Fluid Canister		recipe crafting_shaped×1 [justdirethings:fluid_canister]	2: justdirethings:polymorphic_wand, justdirethings:portalgun_v2
+item	justdirethings:fluidcollectort1	Simple Fluid Collector		recipe crafting_shaped×1, crafting_shapeless×1 [justdirethings:fluidcollectort1 (+1)]; mined justdirethings:fluidcollectort1	2: justdirethings:fluidcollectort1_nbtclear, justdirethings:fluidcollectort2
+item	justdirethings:fluidcollectort2	Advanced Fluid Collector		recipe crafting_shaped×1, crafting_shapeless×1 [justdirethings:fluidcollectort2 (+1)]; mined justdirethings:fluidcollectort2	1: justdirethings:fluidcollectort2_nbtclear
+item	justdirethings:fluidplacert1	Simple Fluid Placer		recipe crafting_shaped×1, crafting_shapeless×1 [justdirethings:fluidplacert1 (+1)]; mined justdirethings:fluidplacert1	2: justdirethings:fluidplacert1_nbtclear, justdirethings:fluidplacert2
+item	justdirethings:fluidplacert2	Advanced Fluid Placer		recipe crafting_shaped×1, crafting_shapeless×1 [justdirethings:fluidplacert2 (+1)]; mined justdirethings:fluidplacert2	1: justdirethings:fluidplacert2_nbtclear
+item	justdirethings:fuel_canister	Fuel Canister		recipe crafting_shaped×1 [justdirethings:fuel_canister]
+item	justdirethings:generatorfluidt1	Simple Fuel Generator		recipe crafting_shaped×1, crafting_shapeless×1 [justdirethings:generatorfluidt1 (+1)]; mined justdirethings:generatorfluidt1	1: justdirethings:generatorfluidt1_nbtclear
+item	justdirethings:generatort1	Simple Coal Generator		recipe crafting_shaped×1, crafting_shapeless×1 [justdirethings:generatort1 (+1)]; mined justdirethings:generatort1	1: justdirethings:generatort1_nbtclear
+item	justdirethings:gooblock_tier1	Primogel Goo		recipe crafting_shaped×1 [justdirethings:gooblock_tier1]; mined justdirethings:gooblock_tier1	2: justdirethings:gooblock_tier2, justdirethings:my_book_recipe_shapeless
+item	justdirethings:gooblock_tier2	Blazebloom Goo		recipe crafting_shaped×1 [justdirethings:gooblock_tier2]; mined justdirethings:gooblock_tier2	1: justdirethings:gooblock_tier3
+item	justdirethings:gooblock_tier3	VoidShimmer Goo		recipe crafting_shaped×1 [justdirethings:gooblock_tier3]; mined justdirethings:gooblock_tier3	1: justdirethings:gooblock_tier4
+item	justdirethings:gooblock_tier4	Shadowpulse Goo		recipe crafting_shaped×1 [justdirethings:gooblock_tier4]; mined justdirethings:gooblock_tier4
+item	justdirethings:goosoil_tier1	Primogel Soil
+item	justdirethings:goosoil_tier2	Blazebloom Soil
+item	justdirethings:goosoil_tier3	VoidShimmer Soil
+item	justdirethings:goosoil_tier4	Shadowpulse Soil
+item	justdirethings:inventory_holder	Inventory Holder		recipe crafting_shaped×1, crafting_shapeless×1 [justdirethings:inventory_holder (+1)]; mined justdirethings:inventory_holder	1: justdirethings:inventory_holder_nbtclear
+item	justdirethings:itemcollector	Item Collector		recipe crafting_shaped×1, crafting_shapeless×1 [justdirethings:itemcollector (+1)]; mined justdirethings:itemcollector	1: justdirethings:itemcollector_nbtclear
+item	justdirethings:machinesettingscopier	Machine Settings Copier		recipe crafting_shaped×1 [justdirethings:machinesettingscopier]
+item	justdirethings:paradoxmachine	Paradox Machine		recipe kubejs:shaped×1 [lead_leylines:gated_jdt_paradox]; mined justdirethings:paradoxmachine	1: lead_leylines:ark_singularity_engine
+item	justdirethings:playeraccessor	Player Accessor		recipe crafting_shaped×1, crafting_shapeless×1 [justdirethings:playeraccessor (+1)]; mined justdirethings:playeraccessor	1: justdirethings:playeraccessor_nbtclear
+item	justdirethings:pocket_generator	Pocket Generator		recipe crafting_shaped×1 [justdirethings:pocket_generator]
+item	justdirethings:polymorphic_catalyst	Polymorphic Catalyst		recipe crafting_shapeless×1 [justdirethings:polymorphic_catalyst]	2: justdirethings:polymorphic_fluid_block-fluiddrop, justdirethings:polymorphic_wand
+item	justdirethings:polymorphic_fluid_bucket	Polymorphic Fluid Bucket
+item	justdirethings:polymorphic_wand	Polymorphic Wand	durability 200	recipe crafting_shaped×1 [justdirethings:polymorphic_wand]	1: justdirethings:polymorphic_wand_v2
+item	justdirethings:polymorphic_wand_v2	Advanced Polymorphic Wand		recipe crafting_shaped×1 [justdirethings:polymorphic_wand_v2]
+item	justdirethings:portal_fluid_bucket	Portal Fluid Bucket
+item	justdirethings:portal_fluid_catalyst	Portal Fluid Catalyst		recipe crafting_shaped×1 [justdirethings:portal_fluid_catalyst]	2: justdirethings:portalgun_v2, justdirethings:unstable_portal_fluid_block-fluiddrop
+item	justdirethings:portalgun	Portal Gun		recipe crafting_shaped×1 [justdirethings:portalgun]
+item	justdirethings:portalgun_v2	Advanced Portal Gun		recipe crafting_shaped×1 [justdirethings:portalgun_v2]
+item	justdirethings:potion_canister	Potion Canister		recipe crafting_shaped×1 [justdirethings:potion_canister]
+item	justdirethings:raw_blazegold	Raw Blazegold		mined justdirethings:raw_blazegold_ore	2: justdirethings:blazegold_ingot_blasted, justdirethings:blazegold_ingot_smelted
+item	justdirethings:raw_blazegold_ore	Raw Blazegold Ore		recipe justdirethings:goospread×1 [justdirethings:raw_blazegold_ore-goospread]; mined justdirethings:raw_blazegold_ore
+item	justdirethings:raw_celestigem_ore	Raw Celestigem Ore		recipe justdirethings:goospread×1 [justdirethings:raw_celestigem_ore-goospread]; mined justdirethings:raw_celestigem_ore
+item	justdirethings:raw_coal_t1_ore	Raw Primal Coal		recipe justdirethings:goospread_tag×1, justdirethings:goospread×1 [justdirethings:raw_coal_t1_ore-goospread (+1)]; mined justdirethings:raw_coal_t1_ore
+item	justdirethings:raw_coal_t2_ore	Raw Blaze Ember		recipe justdirethings:goospread×1 [justdirethings:raw_coal_t2_ore-goospread]; mined justdirethings:raw_coal_t2_ore
+item	justdirethings:raw_coal_t3_ore	Raw Voidflame Coal		recipe justdirethings:goospread×1 [justdirethings:raw_coal_t3_ore-goospread]; mined justdirethings:raw_coal_t3_ore
+item	justdirethings:raw_coal_t4_ore	Raw Eclipse Ember		recipe justdirethings:goospread×1 [justdirethings:raw_coal_t4_ore-goospread]; mined justdirethings:raw_coal_t4_ore
+item	justdirethings:raw_eclipsealloy	Raw Eclipse Alloy		mined justdirethings:raw_eclipsealloy_ore	2: justdirethings:eclipsealloy_ingot_blasted, justdirethings:eclipsealloy_ingot_smelted
+item	justdirethings:raw_eclipsealloy_ore	Raw Eclipse Alloy Ore		recipe justdirethings:goospread×1 [justdirethings:raw_eclipsealloy_ore-goospread]; mined justdirethings:raw_eclipsealloy_ore
+item	justdirethings:raw_ferricore	Raw Ferricore		mined justdirethings:raw_ferricore_ore	2: justdirethings:ferricore_ingot_blasted, justdirethings:ferricore_ingot_smelted
+item	justdirethings:raw_ferricore_ore	Raw Ferricore Ore		recipe justdirethings:goospread×1 [justdirethings:raw_ferricore_ore-goospread]; mined justdirethings:raw_ferricore_ore
+item	justdirethings:refined_t2_fluid_bucket	Blaze Ember Fuel Bucket
+item	justdirethings:refined_t3_fluid_bucket	Voidflame Fuel Bucket
+item	justdirethings:refined_t4_fluid_bucket	Eclipse Ember Fuel Bucket
+item	justdirethings:sensort1	Simple Sensor		recipe crafting_shaped×1, crafting_shapeless×1 [justdirethings:sensort1 (+1)]; mined justdirethings:sensort1	2: justdirethings:sensort1_nbtclear, justdirethings:sensort2
+item	justdirethings:sensort2	Advanced Sensor		recipe crafting_shaped×1, crafting_shapeless×1 [justdirethings:sensort2 (+1)]; mined justdirethings:sensort2	1: justdirethings:sensort2_nbtclear
+item	justdirethings:template_blazegold	Template: Blazegold		recipe crafting_shaped×1, crafting_shapeless×1 [justdirethings:template_blazegold (+1)]	11: justdirethings:blazegold_axe-templateupgrade, justdirethings:blazegold_boots-templateupgrade (+9)
+item	justdirethings:template_celestigem	Template: Celestigem		recipe crafting_shaped×1, crafting_shapeless×1 [justdirethings:template_celestigem (+1)]	11: justdirethings:bow_celestigem-templateupgrade, justdirethings:celestigem_axe-templateupgrade (+9)
+item	justdirethings:template_eclipsealloy	Template: Eclipse Alloy		recipe crafting_shaped×1, crafting_shapeless×1 [justdirethings:template_eclipsealloy (+1)]	12: justdirethings:bow_eclipsealloy-templateupgrade, justdirethings:eclipsealloy_axe-templateupgrade (+10)
+item	justdirethings:template_ferricore	Template: Ferricore		recipe crafting_shaped×1, crafting_shapeless×1 [justdirethings:template_ferricore (+1)]	1: justdirethings:template_ferricore-duplicate
+item	justdirethings:time_crystal	Time Crystal		recipe crafting_shapeless×1 [justdirethings:time_crystal_block_9x9]; mined justdirethings:time_crystal_cluster	6: justdirethings:time_crystal_9x9, justdirethings:time_fluid_block-fluiddrop (+4)
+item	justdirethings:time_crystal_block	Time Crystal Block		recipe crafting_shaped×1 [justdirethings:time_crystal_9x9]; mined justdirethings:time_crystal_block	4: justdirethings:budding_time_timeblock, justdirethings:time_crystal_block_9x9 (+2)
+item	justdirethings:time_crystal_budding_block	Budding Time Crystal Block		recipe justdirethings:goospread×2 [justdirethings:budding_time_amethyst (+1)]
+item	justdirethings:time_crystal_cluster	Time Crystal Cluster		mined justdirethings:time_crystal_cluster
+item	justdirethings:time_crystal_cluster_large	Large Time Crystal Cluster		mined justdirethings:time_crystal_cluster_large
+item	justdirethings:time_crystal_cluster_medium	Medium Time Crystal Cluster		mined justdirethings:time_crystal_cluster_medium
+item	justdirethings:time_crystal_cluster_small	Small Time Crystal Cluster		mined justdirethings:time_crystal_cluster_small
+item	justdirethings:time_fluid_bucket	Time Fluid Bucket
+item	justdirethings:time_wand	Time Wand		recipe kubejs:shaped×1 [lead_leylines:gated_jdt_time_wand]
+item	justdirethings:totem_of_death_recall	Totem of Death Recall		recipe crafting_shaped×1 [justdirethings:totem_of_death_recall]
+item	justdirethings:unrefined_t2_fluid_bucket	Unrefined Blaze Ember Fuel Bucket
+item	justdirethings:unrefined_t3_fluid_bucket	Unrefined Voidflame Fuel Bucket
+item	justdirethings:unrefined_t4_fluid_bucket	Unrefined Eclipse Ember Fuel Bucket
+item	justdirethings:unstable_portal_fluid_bucket	Unstable Portal Fluid Bucket
+item	justdirethings:upgrade_blank	Upgrade: Blank		recipe crafting_shaped×1 [justdirethings:upgrade_blank]	47: justdirethings:template_blazegold, justdirethings:template_celestigem (+45)
+item	justdirethings:upgrade_cauterizewounds	Upgrade: Cauterize Wounds		recipe crafting_shaped×1 [justdirethings:upgrade_cauterizewounds]	3: justdirethings:blazegold_sword-cauterizewounds, justdirethings:celestigem_sword-cauterizewounds (+1)
+item	justdirethings:upgrade_deathprotection	Upgrade: Death Protection		recipe crafting_shaped×1 [justdirethings:upgrade_deathprotection]	1: justdirethings:eclipsealloy_chestplate-deathprotection
+item	justdirethings:upgrade_debuffremover	Upgrade: Debuff Remover		recipe crafting_shaped×1 [justdirethings:upgrade_debuffremover]	1: justdirethings:eclipsealloy_helmet-debuffremover
+item	justdirethings:upgrade_decoy	Upgrade: Decoy		recipe crafting_shaped×1 [justdirethings:upgrade_decoy]	2: justdirethings:celestigem_leggings-decoy, justdirethings:eclipsealloy_leggings-decoy
+item	justdirethings:upgrade_dropteleport	Upgrade: Drops Teleport		recipe crafting_shaped×1 [justdirethings:upgrade_dropteleport]	12: justdirethings:celestigem_axe-dropteleport, justdirethings:celestigem_hoe-dropteleport (+10)
+item	justdirethings:upgrade_earthquake	Upgrade: Earthquake		recipe crafting_shaped×1 [justdirethings:upgrade_earthquake]	1: justdirethings:eclipsealloy_boots-earthquake
+item	justdirethings:upgrade_elytra	Upgrade: Elytra		recipe crafting_shapeless×1 [justdirethings:upgrade_elytra]	2: justdirethings:celestigem_chestplate-elytra, justdirethings:eclipsealloy_chestplate-elytra
+item	justdirethings:upgrade_epicarrow	Upgrade: Yondu Arrow		recipe crafting_shaped×1 [justdirethings:upgrade_epicarrow]	1: justdirethings:bow_eclipsealloy-epicarrow
+item	justdirethings:upgrade_extinguish	Upgrade: Extinguish		recipe crafting_shaped×1 [justdirethings:upgrade_extinguish]	3: justdirethings:blazegold_chestplate-extinguish, justdirethings:celestigem_chestplate-extinguish (+1)
+item	justdirethings:upgrade_flight	Upgrade: Flight		recipe crafting_shaped×1 [justdirethings:upgrade_flight]	1: justdirethings:eclipsealloy_chestplate-flight
+item	justdirethings:upgrade_glowing	Upgrade: Mob X-Ray		recipe crafting_shaped×1 [justdirethings:upgrade_glowing]	1: justdirethings:eclipsealloy_sword-glowing
+item	justdirethings:upgrade_groundstomp	Upgrade: Ground Stomp		recipe crafting_shaped×1 [justdirethings:upgrade_groundstomp]	3: justdirethings:blazegold_boots-groundstomp, justdirethings:celestigem_boots-groundstomp (+1)
+item	justdirethings:upgrade_hammer	Upgrade: Hammer		recipe crafting_shaped×1 [justdirethings:upgrade_hammer]	11: justdirethings:blazegold_hoe-hammer, justdirethings:blazegold_pickaxe-hammer (+9)
+item	justdirethings:upgrade_homing	Upgrade: Homing Arrow		recipe crafting_shaped×1 [justdirethings:upgrade_homing]	2: justdirethings:bow_celestigem-homing, justdirethings:bow_eclipsealloy-homing
+item	justdirethings:upgrade_instabreak	Upgrade: Instant Break		recipe crafting_shaped×1 [justdirethings:upgrade_instabreak]	4: justdirethings:eclipsealloy_axe-instabreak, justdirethings:eclipsealloy_paxel-instabreak (+2)
+item	justdirethings:upgrade_invulnerability	Upgrade: Invulnerability		recipe crafting_shaped×1 [justdirethings:upgrade_invulnerability]	4: justdirethings:blazegold_chestplate-invulnerability, justdirethings:celestigem_chestplate-invulnerability (+2)
+item	justdirethings:upgrade_jumpboost	Upgrade: Jump Boost		recipe crafting_shaped×1 [justdirethings:upgrade_jumpboost]	4: justdirethings:blazegold_boots-jumpboost, justdirethings:celestigem_boots-jumpboost (+2)
+item	justdirethings:upgrade_lavaimmunity	Upgrade: Lava Immunity		recipe crafting_shaped×1 [justdirethings:upgrade_lavaimmunity]	1: justdirethings:eclipsealloy_chestplate-lavaimmunity
+item	justdirethings:upgrade_lawnmower	Upgrade: Lawnmower		recipe crafting_shaped×1 [justdirethings:upgrade_lawnmower]	6: justdirethings:blazegold_shovel-lawnmower, justdirethings:celestigem_paxel-lawnmower (+4)
+item	justdirethings:upgrade_leafbreaker	Upgrade: Leafbreaker		recipe crafting_shaped×1 [justdirethings:upgrade_leafbreaker]	6: justdirethings:blazegold_axe-leafbreaker, justdirethings:celestigem_axe-leafbreaker (+4)
+item	justdirethings:upgrade_lingering	Upgrade: Lingering		recipe crafting_shaped×1 [justdirethings:upgrade_lingering]	2: justdirethings:bow_celestigem-lingering, justdirethings:bow_eclipsealloy-lingering
+item	justdirethings:upgrade_mindfog	Upgrade: Mind Fog		recipe crafting_shaped×1 [justdirethings:upgrade_mindfog]	4: justdirethings:blazegold_helmet-mindfog, justdirethings:celestigem_helmet-mindfog (+2)
+item	justdirethings:upgrade_mobscanner	Upgrade: Mob Scanner		recipe crafting_shaped×1 [justdirethings:upgrade_mobscanner]	3: justdirethings:blazegold_sword-mobscanner, justdirethings:celestigem_sword-mobscanner (+1)
+item	justdirethings:upgrade_negatefalldamage	Upgrade: Negate Fall Damage		recipe crafting_shaped×1 [justdirethings:upgrade_negatefalldamage]	2: justdirethings:celestigem_boots-negatefalldamage, justdirethings:eclipsealloy_boots-negatefalldamage
+item	justdirethings:upgrade_nightvision	Upgrade: Night Vision		recipe crafting_shaped×1 [justdirethings:upgrade_nightvision]	2: justdirethings:celestigem_helmet-nightvision, justdirethings:eclipsealloy_helmet-nightvision
+item	justdirethings:upgrade_noai	Upgrade: Mental Obliteration		recipe crafting_shaped×1 [justdirethings:upgrade_noai]	1: justdirethings:eclipsealloy_helmet-noai
+item	justdirethings:upgrade_oreminer	Upgrade: Ore Miner		recipe crafting_shaped×1 [justdirethings:upgrade_oreminer]	6: justdirethings:blazegold_pickaxe-oreminer, justdirethings:celestigem_paxel-oreminer (+4)
+item	justdirethings:upgrade_orescanner	Upgrade: Ore Scanner		recipe crafting_shaped×1 [justdirethings:upgrade_orescanner]	4: justdirethings:blazegold_pickaxe-orescanner, justdirethings:celestigem_paxel-orescanner (+2)
+item	justdirethings:upgrade_orexray	Upgrade: Ore X-Ray		recipe crafting_shaped×1 [justdirethings:upgrade_orexray]	2: justdirethings:eclipsealloy_paxel-orexray, justdirethings:eclipsealloy_pickaxe-orexray
+item	justdirethings:upgrade_phase	Upgrade: Phase		recipe crafting_shaped×1 [justdirethings:upgrade_phase]	2: justdirethings:bow_eclipsealloy-phase, justdirethings:eclipsealloy_leggings-phase
+item	justdirethings:upgrade_potionarrow	Upgrade: Potion Arrow		recipe crafting_shaped×1 [justdirethings:upgrade_potionarrow]	4: justdirethings:bow_blazegold-potionarrow, justdirethings:bow_celestigem-potionarrow (+2)
+item	justdirethings:upgrade_runspeed	Upgrade: Run Speed		recipe crafting_shaped×1 [justdirethings:upgrade_runspeed]	4: justdirethings:blazegold_leggings-runspeed, justdirethings:celestigem_leggings-runspeed (+2)
+item	justdirethings:upgrade_skysweeper	Upgrade: Skysweeper		recipe crafting_shaped×1 [justdirethings:upgrade_skysweeper]	6: justdirethings:blazegold_shovel-skysweeper, justdirethings:celestigem_paxel-skysweeper (+4)
+item	justdirethings:upgrade_smelter	Upgrade: Smelter		recipe crafting_shaped×1 [justdirethings:upgrade_smelter]	11: justdirethings:blazegold_axe-smelter, justdirethings:blazegold_pickaxe-smelter (+9)
+item	justdirethings:upgrade_smoker	Upgrade: Smoker		recipe crafting_shaped×1 [justdirethings:upgrade_smoker]	3: justdirethings:blazegold_sword-smoker, justdirethings:celestigem_sword-smoker (+1)
+item	justdirethings:upgrade_splash	Upgrade: Splash		recipe crafting_shaped×1 [justdirethings:upgrade_splash]	3: justdirethings:bow_blazegold-splash, justdirethings:bow_celestigem-splash (+1)
+item	justdirethings:upgrade_stepheight	Upgrade: Step Assist		recipe crafting_shaped×1 [justdirethings:upgrade_stepheight]	4: justdirethings:blazegold_boots-stepheight, justdirethings:celestigem_boots-stepheight (+2)
+item	justdirethings:upgrade_stupefy	Upgrade: Stupefy		recipe crafting_shaped×1 [justdirethings:upgrade_stupefy]	3: justdirethings:blazegold_helmet-stupefy, justdirethings:celestigem_helmet-stupefy (+1)
+item	justdirethings:upgrade_swimspeed	Upgrade: Swim Speed		recipe crafting_shaped×1 [justdirethings:upgrade_swimspeed]	3: justdirethings:blazegold_leggings-swimspeed, justdirethings:celestigem_leggings-swimspeed (+1)
+item	justdirethings:upgrade_time_protection	Upgrade: Time Protection		recipe crafting_shaped×1 [justdirethings:upgrade_time_protection]	1: justdirethings:eclipsealloy_chestplate-time_protection
+item	justdirethings:upgrade_treefeller	Upgrade: Treefeller		recipe crafting_shaped×1 [justdirethings:upgrade_treefeller]	6: justdirethings:blazegold_axe-treefeller, justdirethings:celestigem_axe-treefeller (+4)
+item	justdirethings:upgrade_walkspeed	Upgrade: Walk Speed		recipe crafting_shaped×1 [justdirethings:upgrade_walkspeed]	4: justdirethings:blazegold_leggings-walkspeed, justdirethings:celestigem_leggings-walkspeed (+2)
+item	justdirethings:upgrade_waterbreathing	Upgrade: Water Breathing		recipe crafting_shaped×1 [justdirethings:upgrade_waterbreathing]	2: justdirethings:celestigem_helmet-waterbreathing, justdirethings:eclipsealloy_helmet-waterbreathing
+item	justdirethings:voidshift_wand	Voidshift Wand	durability 200	recipe crafting_shaped×1 [justdirethings:voidshift_wand]	1: justdirethings:eclipsegate_wand
+item	justdirethings:xp_fluid_bucket	XP Fluid Bucket

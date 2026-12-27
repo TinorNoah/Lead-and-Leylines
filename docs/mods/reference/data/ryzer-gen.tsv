@@ -1,0 +1,127 @@
+kind	id	name	stats	obtain	used_in
+block	ryzergen:drill_pier	Drill Support Pier	hardness 5
+item	ryzergen:advanced_control_board	Advanced Control Board		recipe crafting_shaped×1 [ryzergen:advanced_control_board]	50: mekanism:bin/advanced, mekanism:boiler_valve (+48)
+item	ryzergen:alloy_smelter	Alloy Smelter		recipe crafting_shaped×1 [ryzergen:alloy_smelter]; mined ryzergen:alloy_smelter	1: ryzergen:electric_alloy_smelter
+item	ryzergen:aluminium_ingot	Aluminium Ingot			81: advanced_ae:eaelargeappupgrade, advanced_ae:smallappupgrade (+79)
+item	ryzergen:aluminium_ore	Aluminium Ore			14: alchemistry:dissolver/ores/aluminum, alltheores:crafting/hammer/aluminum/dust_from_ore (+12)
+item	ryzergen:assembler_arm	Assembler Arm		recipe crafting_shaped×1 [ryzergen:assembler_arm]; mined ryzergen:assembler_arm
+item	ryzergen:assembler_controller	Assembler Controller		recipe crafting_shaped×1 [ryzergen:assembler_controller]; mined ryzergen:assembler_controller
+item	ryzergen:assembler_frame	Assembler Frame		recipe crafting_shaped×1 [ryzergen:assembler_frame]; mined ryzergen:assembler_frame
+item	ryzergen:basic_control_board	Basic Control Board		recipe crafting_shaped×1 [ryzergen:basic_control_board]	69: mekanism:bin/basic, mekanism:chemical_infuser (+67)
+item	ryzergen:battery_controller	Battery Controller		recipe crafting_shaped×1 [ryzergen:battery_controller]; mined ryzergen:battery_controller
+item	ryzergen:bred_thorium_blanket	Bred Thorium Blanket			1: ryzergen:electrorefining/bred_thorium_blanket
+item	ryzergen:bred_uranium_blanket	Bred Uranium Blanket			1: ryzergen:electrorefining/bred_uranium_blanket
+item	ryzergen:breeder_core	Breeder Control Core		recipe crafting_shaped×1 [ryzergen:breeder_core]; mined ryzergen:breeder_core
+item	ryzergen:breeder_frame	Breeder Frame		recipe crafting_shaped×1 [ryzergen:breeder_frame]; mined ryzergen:breeder_frame
+item	ryzergen:breeder_fuel	Breeder Fuel		recipe ryzergen:fabricating×1 [ryzergen:fabricating/breeder_fuel]
+item	ryzergen:breeder_shell	Breeder Shell		recipe crafting_shaped×1 [ryzergen:breeder_shell]; mined ryzergen:breeder_shell
+item	ryzergen:busbar_fittings	Busbar Fittings		recipe crafting_shaped×1 [ryzergen:busbar_fittings]	1: ryzergen:cryogenic_fittings
+item	ryzergen:container_frame	Container Frame		recipe crafting_shaped×1 [ryzergen:container_frame]; mined ryzergen:container_frame
+item	ryzergen:control_rod	Control Rod		recipe crafting_shaped×1 [ryzergen:control_rod]
+item	ryzergen:coolant_jacket	Coolant Jacket		recipe crafting_shaped×1 [ryzergen:coolant_jacket]; mined ryzergen:coolant_jacket
+item	ryzergen:coolant_reserve	Coolant Reserve		recipe crafting_shaped×1 [ryzergen:coolant_reserve]; mined ryzergen:coolant_reserve
+item	ryzergen:core_cracker	Core Cracker		recipe crafting_shaped×1 [ryzergen:core_cracker]; mined ryzergen:core_cracker
+item	ryzergen:creative_battery	Creative Battery		mined ryzergen:creative_battery
+item	ryzergen:creative_sodium_tank	Creative Sodium Tank		mined ryzergen:creative_sodium_tank
+item	ryzergen:creative_water_tank	Creative Water Tank		mined ryzergen:creative_water_tank
+item	ryzergen:cryogenic_fittings	Cryogenic Fittings		recipe crafting_shaped×1 [ryzergen:cryogenic_fittings]
+item	ryzergen:deepslate_aluminium_ore	Deepslate Aluminium Ore			14: alchemistry:dissolver/ores/aluminum, alltheores:crafting/hammer/aluminum/dust_from_ore (+12)
+item	ryzergen:deepslate_fluorite_ore	Deepslate Fluorite Ore			9: alltheores:crafting/hammer/fluorite/gem_from_ore, alltheores:processing/fluorite/dust/from_ore (+7)
+item	ryzergen:deepslate_lead_ore	Deepslate Lead Ore			33: alchemistry:dissolver/ores/lead, alltheores:crafting/hammer/lead/dust_from_ore (+31)
+item	ryzergen:deepslate_monazite_ore	Deepslate Monazite Ore		mined ryzergen:deepslate_monazite_ore	2: ars_unification:crush/modern_industrialization/materials/monazite/macerator/ore_to_crushed, modern_industrialization:materials/monazite/macerator/ore_to_crushed
+item	ryzergen:deepslate_salt_ore	Deepslate Salt Ore		mined ryzergen:deepslate_salt_ore	6: alltheores:crafting/hammer/salt/dust_from_ore, alltheores:processing/salt/from_ore (+4)
+item	ryzergen:deepslate_silver_ore	Deepslate Silver Ore			18: alchemistry:dissolver/ores/silver, alltheores:crafting/hammer/silver/dust_from_ore (+16)
+item	ryzergen:deepslate_tungsten_ore	Deepslate Tungsten Ore			14: alchemistry:dissolver/ores/tungsten, ars_unification:crush/modern_industrialization/materials/tungsten/macerator/ore_to_raw (+12)
+item	ryzergen:deepslate_uranium_ore	Deepslate Uranium Ore			30: alchemistry:dissolver/ores/uranium, alltheores:crafting/hammer/uranium/dust_from_ore (+28)
+item	ryzergen:depleted_fuel_core	Depleted Fuel Core			1: ryzergen:cracking/depleted_fuel_core
+item	ryzergen:dosimeter_ring	Dosimeter Ring		recipe crafting_shaped×1 [ryzergen:dosimeter_ring]
+item	ryzergen:drill_frame	Drill Frame		recipe crafting_shaped×1 [ryzergen:drill_frame]; mined ryzergen:drill_frame
+item	ryzergen:drill_head_mk1	Drill Head Mk I		recipe crafting_shaped×1 [ryzergen:drill_head_mk1]	1: ryzergen:drill_head_mk2
+item	ryzergen:drill_head_mk2	Drill Head Mk II		recipe crafting_shaped×1 [ryzergen:drill_head_mk2]	1: ryzergen:drill_head_mk3
+item	ryzergen:drill_head_mk3	Drill Head Mk III		recipe crafting_shaped×1 [ryzergen:drill_head_mk3]
+item	ryzergen:electric_alloy_smelter	Electric Alloy Smelter		recipe crafting_shaped×1 [ryzergen:electric_alloy_smelter]; mined ryzergen:electric_alloy_smelter
+item	ryzergen:electrorefiner	Electrorefiner		recipe crafting_shaped×1 [ryzergen:electrorefiner]; mined ryzergen:electrorefiner
+item	ryzergen:energy_cable	Energy Cable		recipe crafting_shaped×1 [ryzergen:energy_cable]; mined ryzergen:energy_cable
+item	ryzergen:fission_waste	Fission Waste		recipe ryzergen:electrorefining×2, ryzergen:reprocessing×3 [ryzergen:electrorefining/spent_breeder_fuel (+4)]	1: ryzergen:fabricating/uranium_blanket
+item	ryzergen:flow_scanner	Flow Scanner		recipe crafting_shaped×1 [ryzergen:flow_scanner]
+item	ryzergen:fluid_pipe	Fluid Pipe		recipe crafting_shaped×1 [ryzergen:fluid_pipe]; mined ryzergen:fluid_pipe
+item	ryzergen:fluid_tank	Fluid Tank		recipe crafting_shaped×1 [ryzergen:fluid_tank]; mined ryzergen:fluid_tank
+item	ryzergen:fluorite	Fluorite			19: alltheores:crafting/hammer/fluorite/dust_from_gem, ars_unification:crush/oritech/pulverizer/compat/mekanism/dust/fluorite (+17)
+item	ryzergen:fluorite_ore	Fluorite Ore			9: alltheores:crafting/hammer/fluorite/gem_from_ore, alltheores:processing/fluorite/dust/from_ore (+7)
+item	ryzergen:fuel_fabricator	Fuel Fabricator		recipe crafting_shaped×1 [ryzergen:fuel_fabricator]; mined ryzergen:fuel_fabricator
+item	ryzergen:fusion_preview	Fusion Reactor Preview		mined ryzergen:fusion_preview
+item	ryzergen:gas_pipe	Gas Pipe		recipe crafting_shaped×1 [ryzergen:gas_pipe]; mined ryzergen:gas_pipe
+item	ryzergen:geiger_counter	Geiger Counter		recipe crafting_shaped×1 [ryzergen:geiger_counter]
+item	ryzergen:graphite	Graphite			46: advanced_ae:eaelargeappupgrade, advanced_ae:smallappupgrade (+44)
+item	ryzergen:graphite_block	Graphite Block			5: reinhardtshbm:rbmk_control_mod, reinhardtshbm:rbmk_moderator (+3)
+item	ryzergen:home_battery	Modular Battery Rack		recipe crafting_shaped×1 [ryzergen:home_battery]; mined ryzergen:home_battery
+item	ryzergen:intake_pump	Intake Pump		recipe crafting_shaped×1 [ryzergen:intake_pump]; mined ryzergen:intake_pump
+item	ryzergen:irradiated_target_rod	Irradiated Target Rod
+item	ryzergen:item_pipe	Item Pipe		recipe crafting_shaped×1 [ryzergen:item_pipe]; mined ryzergen:item_pipe
+item	ryzergen:lead_acid_module	Lead-Acid Battery Module		recipe crafting_shaped×1 [ryzergen:lead_acid_module]
+item	ryzergen:lead_ingot	Lead Ingot			114: advanced_ae:eaelargeappupgrade, advanced_ae:smallappupgrade (+112)
+item	ryzergen:lead_ore	Lead Ore			33: alchemistry:dissolver/ores/lead, alltheores:crafting/hammer/lead/dust_from_ore (+31)
+item	ryzergen:lfp_battery_rack	LFP Battery Rack		recipe crafting_shaped×1 [ryzergen:lfp_battery_rack]
+item	ryzergen:lithium_dust	Lithium Dust		recipe ryzergen:extracting×1 [ryzergen:extracting/lithium]	28: alchemistry:dissolver/dusts/lithium, celestech:horno_arco/lingote_litio (+26)
+item	ryzergen:lithium_extractor	Lithium Extractor		recipe crafting_shaped×1 [ryzergen:lithium_extractor]; mined ryzergen:lithium_extractor
+item	ryzergen:lithium_target_rod	Lithium Target Rod
+item	ryzergen:mega_drill_controller	Mega Drill Controller		recipe crafting_shaped×1 [ryzergen:mega_drill_controller]; mined ryzergen:mega_drill_controller
+item	ryzergen:mega_drill_preview	Mega Drill Preview		mined ryzergen:mega_drill_preview
+item	ryzergen:monazite_ore	Monazite Ore		mined ryzergen:monazite_ore	2: ars_unification:crush/modern_industrialization/materials/monazite/macerator/ore_to_crushed, modern_industrialization:materials/monazite/macerator/ore_to_crushed
+item	ryzergen:monazite_processor	Monazite Processor		recipe crafting_shaped×1 [ryzergen:monazite_processor]; mined ryzergen:monazite_processor
+item	ryzergen:mox_fuel_rod	MOX Fuel Rod		recipe ryzergen:fabricating×1 [ryzergen:fabricating/mox_fuel_rod]
+item	ryzergen:operators_handbook	Operator's Handbook		recipe crafting_shapeless×1 [ryzergen:operators_handbook]
+item	ryzergen:plutonium_ingot	Plutonium Ingot		recipe crafting_shaped×1 [ryzergen:plutonium_ingot_from_nuggets]	28: advanced_ae:eaelargeappupgrade, advanced_ae:smallappupgrade (+26)
+item	ryzergen:plutonium_nugget	Plutonium Nugget		recipe crafting_shapeless×1, ryzergen:electrorefining×1, ryzergen:reprocessing×2 [ryzergen:electrorefining/bred_uranium_blanket (+3)]	11: ae2:matter_cannon/nuggets/plutonium, alchemistry:dissolver/nuggets/plutonium (+9)
+item	ryzergen:pool_controller	Pool Controller		recipe crafting_shaped×1 [ryzergen:pool_controller]; mined ryzergen:pool_controller
+item	ryzergen:pool_crane	Pool Crane		recipe crafting_shaped×1 [ryzergen:pool_crane]; mined ryzergen:pool_crane
+item	ryzergen:pool_liner	Pool Liner		recipe crafting_shaped×1 [ryzergen:pool_liner]; mined ryzergen:pool_liner
+item	ryzergen:pressure_tank	Pressure Tank		recipe crafting_shaped×1 [ryzergen:pressure_tank]; mined ryzergen:pressure_tank
+item	ryzergen:raw_aluminium	Raw Aluminium			17: alltheores:crafting/hammer/aluminum/dust_from_raw, alltheores:processing/aluminum/clump/from_raw (+15)
+item	ryzergen:raw_lead	Raw Lead			35: alltheores:crafting/hammer/lead/dust_from_raw, alltheores:processing/lead/clump/from_raw (+33)
+item	ryzergen:raw_monazite	Raw Monazite		mined ryzergen:deepslate_monazite_ore, ryzergen:monazite_ore; loot ryzergen:mega_drill/deep_bore_mk3	1: ryzergen:monazite_processing/raw_monazite
+item	ryzergen:raw_silver	Raw Silver			26: alltheores:crafting/hammer/silver/dust_from_raw, alltheores:processing/silver/clump/from_raw (+24)
+item	ryzergen:raw_tungsten	Raw Tungsten			17: ars_unification:crush/modern_industrialization/materials/tungsten/macerator/raw_metal, celestech:triturador/otros_mods/tungsten_raw (+15)
+item	ryzergen:raw_uranium	Raw Uranium			46: alltheores:crafting/hammer/uranium/dust_from_raw, alltheores:processing/uranium/clump/from_raw (+44)
+item	ryzergen:reactor_heart	Reactor Heart		recipe crafting_shaped×1 [ryzergen:reactor_heart]; mined ryzergen:reactor_heart
+item	ryzergen:reactor_machine_unit	Reactor Machine Unit		recipe crafting_shaped×1 [ryzergen:reactor_machine_unit]; mined ryzergen:reactor_machine_unit
+item	ryzergen:reprocessor	Reprocessor		recipe crafting_shaped×1 [ryzergen:reprocessor]; mined ryzergen:reprocessor
+item	ryzergen:salt	Salt		mined ryzergen:deepslate_salt_ore, ryzergen:salt_ore; loot ryzergen:mega_drill/deep_bore_mk1, ryzergen:mega_drill/deep_bore_mk2, ryzergen:mega_drill/deep_bore_mk3	20: alltheores:crafting/salt/block_from_dust, irons_spellbooks:filling/arcane_essence (+18)
+item	ryzergen:salt_ore	Salt Ore		mined ryzergen:salt_ore	6: alltheores:crafting/hammer/salt/dust_from_ore, alltheores:processing/salt/from_ore (+4)
+item	ryzergen:sealed_fuel_core	Sealed Fuel Core		recipe crafting_shaped×1 [ryzergen:sealed_fuel_core]
+item	ryzergen:silicon	Silicon		recipe ryzergen:alloying×1 [ryzergen:silicon_from_alloying]	24: ae_universal_press:siliconprint, appflux:insulating_resin (+22)
+item	ryzergen:silicon_carbide	Silicon Carbide		recipe ryzergen:alloying×1 [ryzergen:silicon_carbide_from_alloying]	3: ryzergen:drill_head_mk2, ryzergen:fabricating/triso_pellets (+1)
+item	ryzergen:silver_fittings	Silver Fittings		recipe crafting_shaped×1 [ryzergen:silver_fittings]	1: ryzergen:busbar_fittings
+item	ryzergen:silver_ingot	Silver Ingot			57: advanced_ae:eaelargeappupgrade, advanced_ae:smallappupgrade (+55)
+item	ryzergen:silver_ore	Silver Ore			18: alchemistry:dissolver/ores/silver, alltheores:crafting/hammer/silver/dust_from_ore (+16)
+item	ryzergen:sodium_ingot	Sodium Ingot		recipe ryzergen:electrorefining×1 [ryzergen:electrorefining/sodium]	15: advanced_ae:eaelargeappupgrade, advanced_ae:smallappupgrade (+13)
+item	ryzergen:speed_module	Speed Module		recipe crafting_shaped×1 [ryzergen:speed_module]
+item	ryzergen:spent_breeder_fuel	Spent Breeder Fuel			1: ryzergen:electrorefining/spent_breeder_fuel
+item	ryzergen:spent_kernels	Spent Kernels		recipe ryzergen:cracking×1 [ryzergen:cracking/depleted_fuel_core]	1: ryzergen:reprocessing/spent_kernels
+item	ryzergen:spent_mox_rod	Spent MOX Rod			1: ryzergen:electrorefining/spent_mox_rod
+item	ryzergen:spent_u233_rod	Spent U-233 Rod			1: ryzergen:reprocessing/spent_u233_rod
+item	ryzergen:spent_uranium_rod	Spent Uranium Rod			1: ryzergen:reprocessing/spent_uranium_rod
+item	ryzergen:station_casing	Station Casing		recipe crafting_shaped×1 [ryzergen:station_casing]; mined ryzergen:station_casing
+item	ryzergen:station_core	Station Control Core		recipe crafting_shaped×1 [ryzergen:station_core]; mined ryzergen:station_core
+item	ryzergen:station_glass	Station Glass		recipe crafting_shaped×1 [ryzergen:station_glass]; mined ryzergen:station_glass
+item	ryzergen:steel_ingot	Steel Ingot			543: advanced_ae:eaelargeappupgrade, advanced_ae:smallappupgrade (+541)
+item	ryzergen:sun_gate_preview	Sun Gate Preview		mined ryzergen:sun_gate_preview
+item	ryzergen:swarm_controller	Swarm Controller
+item	ryzergen:thermal_unit	Thermal Unit		recipe crafting_shaped×1 [ryzergen:thermal_unit]; mined ryzergen:thermal_unit
+item	ryzergen:thorium_blanket	Thorium Blanket		recipe ryzergen:fabricating×1 [ryzergen:fabricating/thorium_blanket]
+item	ryzergen:thorium_ingot	Thorium Ingot		recipe ryzergen:electrorefining×1, ryzergen:monazite_processing×1, ryzergen:reprocessing×1 [ryzergen:electrorefining/bred_thorium_blanket (+2)]	20: advanced_ae:eaelargeappupgrade, advanced_ae:smallappupgrade (+18)
+item	ryzergen:transuranic_metal	Transuranic Metal		recipe ryzergen:electrorefining×2 [ryzergen:electrorefining/spent_breeder_fuel (+1)]	2: ryzergen:breeder_core, ryzergen:fabricating/breeder_fuel
+item	ryzergen:triso_pellets	TRISO Pellets		recipe crafting_shapeless×1, ryzergen:fabricating×1 [ryzergen:fabricating/triso_pellets (+1)]	1: ryzergen:sealed_fuel_core
+item	ryzergen:tungsten_ingot	Tungsten Ingot			89: advanced_ae:eaelargeappupgrade, advanced_ae:smallappupgrade (+87)
+item	ryzergen:tungsten_ore	Tungsten Ore			14: alchemistry:dissolver/ores/tungsten, ars_unification:crush/modern_industrialization/materials/tungsten/macerator/ore_to_raw (+12)
+item	ryzergen:tungsten_tip	Tungsten Tip	durability 160	recipe crafting_shaped×1 [ryzergen:tungsten_tip]
+item	ryzergen:turbine_rotor	Turbine Rotor		recipe crafting_shaped×1 [ryzergen:turbine_rotor]; mined ryzergen:turbine_rotor
+item	ryzergen:u233_fuel_rod	U-233 Fuel Rod		recipe ryzergen:fabricating×1 [ryzergen:fabricating/u233_fuel_rod]
+item	ryzergen:uranium_233_ingot	Uranium-233 Ingot		recipe ryzergen:electrorefining×1 [ryzergen:electrorefining/bred_thorium_blanket]	14: advanced_ae:eaelargeappupgrade, advanced_ae:smallappupgrade (+12)
+item	ryzergen:uranium_blanket	Uranium Blanket		recipe ryzergen:fabricating×1 [ryzergen:fabricating/uranium_blanket]
+item	ryzergen:uranium_fuel_rod	Uranium Fuel Rod		recipe ryzergen:fabricating×1 [ryzergen:fabricating/uranium_fuel_rod]
+item	ryzergen:uranium_ingot	Uranium Ingot			44: advanced_ae:eaelargeappupgrade, advanced_ae:smallappupgrade (+42)
+item	ryzergen:uranium_ore	Uranium Ore			30: alchemistry:dissolver/ores/uranium, alltheores:crafting/hammer/uranium/dust_from_ore (+28)
+item	ryzergen:waste_cask	Waste Cask		recipe crafting_shaped×1 [ryzergen:waste_cask]; mined ryzergen:waste_cask
+item	ryzergen:wrench	Wrench		recipe crafting_shaped×1 [ryzergen:wrench]
+item	ryzergen:yttrium_ingot	Yttrium Ingot		recipe ryzergen:monazite_processing×1 [ryzergen:monazite_processing/raw_monazite]	15: advanced_ae:eaelargeappupgrade, advanced_ae:smallappupgrade (+13)

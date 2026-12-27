@@ -32,7 +32,8 @@ Prefer the `minecraft-modding` skill (research and approval), then `add-mod` (pa
 4. `packwiz refresh`.
 5. Update the decision log in `docs/mods/`. `manifest.md` is generated: run `python3 scripts/mod_inventory.py --write` after step 6.
 6. Edit `docs/installed/catalog.toml` (hand-edited; packwiz does not touch it), then run `python3 scripts/installed_catalog.py` and `--check`. See [docs/installed/MAINTENANCE.md](docs/installed/MAINTENANCE.md).
-7. Commit the new `*.pw.toml`, `index.toml` / `pack.toml`, catalog outputs, and docs. Never commit jars.
+7. Document what the mod does from its code in `docs/mods/reference/`, then run `python3 scripts/mod_reference.py check`. This applies to adds, updates, and removals, dependencies included. See [Mod reference](docs/installed/MAINTENANCE.md#mod-reference).
+8. Commit the new `*.pw.toml`, `index.toml` / `pack.toml`, catalog outputs, and docs. Never commit jars.
 
 ## Test on Prism
 

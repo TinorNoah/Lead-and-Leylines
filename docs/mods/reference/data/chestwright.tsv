@@ -1,0 +1,33 @@
+kind	id	name	stats	obtain	used_in
+item	chestwright:alarm_tile	Alarm Tile		recipe crafting_shapeless×1 [chestwright:alarm_tile]
+item	chestwright:archive_vault	Archive Vault		recipe crafting_shaped×1 [chestwright:archive_vault]; mined chestwright:archive_vault	1: chestwright:astrite_vault
+item	chestwright:astrite_frame	Astrite Frame		recipe crafting_shaped×1 [chestwright:astrite_frame]
+item	chestwright:astrite_ingot	Astrite Ingot		recipe blasting×1, smelting×1 [chestwright:astrite_ingot_from_blasting (+1)]	13: advanced_ae:eaelargeappupgrade, advanced_ae:smallappupgrade (+11)
+item	chestwright:astrite_lock_tile	Astrite Lock Tile		recipe crafting_shapeless×1 [chestwright:astrite_lock_tile]
+item	chestwright:astrite_ore	Astrite Ore		mined chestwright:astrite_ore
+item	chestwright:astrite_vault	Astrite Vault		recipe chestwright:vault_upgrade×1 [chestwright:astrite_vault]; mined chestwright:astrite_vault
+item	chestwright:blank_tile	Blank Tile		recipe crafting_shaped×1 [chestwright:blank_tile]	8: chestwright:alarm_tile, chestwright:export_tile (+6)
+item	chestwright:brass_frame	Brass Frame		recipe crafting_shaped×1 [chestwright:brass_frame]
+item	chestwright:brass_ingot	Brass Ingot			136: advanced_ae:eaelargeappupgrade, advanced_ae:smallappupgrade (+134)
+item	chestwright:brass_key	Brass Key		recipe crafting_shapeless×1 [chestwright:brass_key]
+item	chestwright:brass_pocket_watch	Brass Pocket Watch	durability 256	recipe crafting_shaped×1 [chestwright:brass_pocket_watch]	1: chestwright:ender_pocket_watch
+item	chestwright:chalk_tag	Chalk Tag		recipe crafting_shapeless×1 [chestwright:chalk_tag]
+item	chestwright:copper_linker	Copper Linker		recipe crafting_shaped×1 [chestwright:copper_linker]
+item	chestwright:diamond_frame	Diamond Frame		recipe crafting_shaped×1 [chestwright:diamond_frame]
+item	chestwright:drop_off_chest	Drop-off Chest		recipe crafting_shaped×1 [chestwright:drop_off_chest]; mined chestwright:drop_off_chest
+item	chestwright:drop_off_pad	Drop-off Pad		recipe crafting_shaped×1 [chestwright:drop_off_pad]; mined chestwright:drop_off_pad
+item	chestwright:ender_pocket_watch	Ender Pocket Watch		recipe crafting_shapeless×1 [chestwright:ender_pocket_watch]
+item	chestwright:export_tile	Export Tile		recipe crafting_shapeless×1 [chestwright:export_tile]
+item	chestwright:import_tile	Import Tile		recipe crafting_shapeless×1 [chestwright:import_tile]
+item	chestwright:iron_frame	Iron Frame		recipe crafting_shaped×1 [chestwright:iron_frame]
+item	chestwright:lock_tile	Lock Tile		recipe crafting_shapeless×1 [chestwright:lock_tile]	1: chestwright:astrite_lock_tile
+item	chestwright:lockpick	Lockpick	durability 4	recipe crafting_shaped×1 [chestwright:lockpick]
+item	chestwright:machine_tile	Machine Tile		recipe crafting_shapeless×1 [chestwright:machine_tile]
+item	chestwright:netherite_frame	Netherite Frame		recipe crafting_shaped×1 [chestwright:netherite_frame]
+item	chestwright:raw_astrite	Raw Astrite		mined chestwright:astrite_ore	2: chestwright:astrite_ingot_from_blasting, chestwright:astrite_ingot_from_smelting
+item	chestwright:remote_tile	Remote Tile		recipe crafting_shapeless×1 [chestwright:remote_tile]
+item	chestwright:speed_tile	Speed Tile		recipe crafting_shapeless×1 [chestwright:speed_tile]
+item	chestwright:stock_tile	Stock Tile		recipe crafting_shapeless×1 [chestwright:stock_tile]
+item	chestwright:storage_core	Chestwright Core		recipe crafting_shaped×1 [chestwright:storage_core]; mined chestwright:storage_core
+item	chestwright:tally_board	Tally Board		recipe crafting_shaped×1 [chestwright:tally_board]; mined chestwright:tally_board
+item	chestwright:wright_notebook	Wright's Notebook		recipe crafting_shapeless×1 [chestwright:wright_notebook]

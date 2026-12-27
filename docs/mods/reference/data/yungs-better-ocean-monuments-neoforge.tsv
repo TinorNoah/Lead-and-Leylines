@@ -1,0 +1,2 @@
+kind	id	name	stats	obtain	used_in
+structure	betteroceanmonuments:ocean_monument		yungsapi:yung_jigsaw, surface_structures	betteroceanmonuments:ocean_monument spacing 100/40; 7 biomes: minecraft:deep_cold_ocean, minecraft:deep_frozen_ocean, minecraft:deep_lukewarm_ocean (+4)

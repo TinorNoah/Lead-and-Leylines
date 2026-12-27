@@ -1,0 +1,17 @@
+kind	id	name	stats	obtain	used_in
+block	lrtactical:smith_table	Smithing Table(LRT)
+effect	lrtactical:blinded	Blinded
+effect	lrtactical:deafened	Deafened
+effect	lrtactical:flammable	Flammable
+enchantment	lrtactical:backstab	Backstab	max level 3	on #minecraft:enchantable/sharp_weapon
+entity-other	lrtactical:effect_grenade	entity.lrtactical.effect_grenade	misc
+entity-other	lrtactical:explode_grenade	entity.lrtactical.explode_grenade	misc
+entity-other	lrtactical:smoke_grenade	entity.lrtactical.smoke_grenade	misc
+entity-other	lrtactical:sp_effect_cloud	entity.lrtactical.sp_effect_cloud	misc
+entity-other	lrtactical:sticky_grenade_entity	entity.lrtactical.sticky_grenade_entity	misc
+entity-other	lrtactical:stun_grenade	entity.lrtactical.stun_grenade	misc
+item	lrtactical:consumable	item.lrtactical.consumable		recipe tacz:gun_smith_table_crafting×10 [lrtactical:consumable/ai2 (+9)]
+item	lrtactical:detonator	Detonator
+item	lrtactical:flash_shield	Flash Shield	durability 450, movement_speed -25% mainhand	recipe tacz:gun_smith_table_crafting×1 [lrtactical:flash_shield]
+item	lrtactical:melee	item.lrtactical.melee		recipe tacz:gun_smith_table_crafting×3 [lrtactical:melee/baseball_bat (+2)]
+item	lrtactical:throwable	item.lrtactical.throwable		recipe tacz:gun_smith_table_crafting×5 [lrtactical:throwable/flash_grenade (+4)]

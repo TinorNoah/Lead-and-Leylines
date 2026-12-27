@@ -1,0 +1,66 @@
+kind	id	name	stats	obtain	used_in
+entity-other	simplybows:bee_arrow	entity.simplybows.bee_arrow	misc
+entity-other	simplybows:bee_grace_visual	entity.simplybows.bee_grace_visual	misc
+entity-other	simplybows:bee_hive_visual	entity.simplybows.bee_hive_visual	misc
+entity-other	simplybows:blossom_arrow	entity.simplybows.blossom_arrow	misc
+entity-other	simplybows:bubble_arrow	entity.simplybows.bubble_arrow	misc
+entity-other	simplybows:bubble_bounty_visual	entity.simplybows.bubble_bounty_visual	misc
+entity-other	simplybows:bubble_chaos_wave_visual	entity.simplybows.bubble_chaos_wave_visual	misc
+entity-other	simplybows:bubble_grace_visual	entity.simplybows.bubble_grace_visual	misc
+entity-other	simplybows:bubble_pain_arrow	entity.simplybows.bubble_pain_arrow	misc
+entity-other	simplybows:cosmic_arrow	entity.simplybows.cosmic_arrow	misc
+entity-other	simplybows:cosmic_bounty_visual	entity.simplybows.cosmic_bounty_visual	misc
+entity-other	simplybows:cosmic_orbit_visual	entity.simplybows.cosmic_orbit_visual	misc
+entity-other	simplybows:cosmic_strike_visual	entity.simplybows.cosmic_strike_visual	misc
+entity-other	simplybows:cosmic_tether_visual	entity.simplybows.cosmic_tether_visual	misc
+entity-other	simplybows:earth_arrow	entity.simplybows.earth_arrow	misc
+entity-other	simplybows:earth_spike_visual	entity.simplybows.earth_spike_visual	misc
+entity-other	simplybows:echo_arrow	entity.simplybows.echo_arrow	misc
+entity-other	simplybows:echo_chaos_black_hole_visual	entity.simplybows.echo_chaos_black_hole_visual	misc
+entity-other	simplybows:homing_arrow	entity.simplybows.homing_arrow	misc
+entity-other	simplybows:homing_spectral_arrow	entity.simplybows.homing_spectral_arrow	misc
+entity-other	simplybows:ice_chaos_wall_visual	entity.simplybows.ice_chaos_wall_visual	misc
+entity-other	simplybows:koi_fish_visual	entity.simplybows.koi_fish_visual	misc
+entity-other	simplybows:shoulder_bow	entity.simplybows.shoulder_bow	misc
+entity-other	simplybows:vine_arrow	entity.simplybows.vine_arrow	misc
+entity-other	simplybows:vine_flower_visual	entity.simplybows.vine_flower_visual	misc
+item	simplybows:bee_bow/bee_bow	Buzzkill	durability 1920	loot minecraft:chests/abandoned_mineshaft, minecraft:chests/ancient_city, minecraft:chests/ancient_city_ice_box (+68)
+item	simplybows:bee_bow/bee_bow_inventory	item.simplybows.bee_bow.bee_bow_inventory
+item	simplybows:bee_bow_visual_pull_0	Bee Bow Visual (Pull 0)
+item	simplybows:bee_bow_visual_pull_1	Bee Bow Visual (Pull 1)
+item	simplybows:bee_bow_visual_pull_2	Bee Bow Visual (Pull 2)
+item	simplybows:blossom_bow/blossom_bow	Petalwind	durability 1920	loot minecraft:chests/abandoned_mineshaft, minecraft:chests/ancient_city, minecraft:chests/ancient_city_ice_box (+68)
+item	simplybows:blossom_bow/blossom_bow_inventory	item.simplybows.blossom_bow.blossom_bow_inventory
+item	simplybows:blossom_bow_visual_pull_0	Blossom Bow Visual (Pull 0)
+item	simplybows:blossom_bow_visual_pull_1	Blossom Bow Visual (Pull 1)
+item	simplybows:blossom_bow_visual_pull_2	Blossom Bow Visual (Pull 2)
+item	simplybows:bubble_bow/bubble_bow	Bubbleveil	durability 1920	loot minecraft:chests/abandoned_mineshaft, minecraft:chests/ancient_city, minecraft:chests/ancient_city_ice_box (+68)
+item	simplybows:bubble_bow/bubble_bow_inventory	item.simplybows.bubble_bow.bubble_bow_inventory
+item	simplybows:bubble_bow_visual_pull_0	Bubble Bow Visual (Pull 0)
+item	simplybows:bubble_bow_visual_pull_1	Bubble Bow Visual (Pull 1)
+item	simplybows:bubble_bow_visual_pull_2	Bubble Bow Visual (Pull 2)
+item	simplybows:earth_bow/earth_bow	Tremorstrike	durability 1920	loot minecraft:chests/abandoned_mineshaft, minecraft:chests/ancient_city, minecraft:chests/ancient_city_ice_box (+68)
+item	simplybows:earth_bow/earth_bow_inventory	item.simplybows.earth_bow.earth_bow_inventory
+item	simplybows:earth_bow_visual_pull_0	Earth Bow Visual (Pull 0)
+item	simplybows:earth_bow_visual_pull_1	Earth Bow Visual (Pull 1)
+item	simplybows:earth_bow_visual_pull_2	Earth Bow Visual (Pull 2)
+item	simplybows:echo_bow/echo_bow	Echo	durability 1920	loot minecraft:chests/abandoned_mineshaft, minecraft:chests/ancient_city, minecraft:chests/ancient_city_ice_box (+68)
+item	simplybows:echo_bow/echo_bow_inventory	item.simplybows.echo_bow.echo_bow_inventory
+item	simplybows:echo_bow_visual_pull_0	Echo Bow Visual (Pull 0)
+item	simplybows:echo_bow_visual_pull_1	Echo Bow Visual (Pull 1)
+item	simplybows:echo_bow_visual_pull_2	Echo Bow Visual (Pull 2)
+item	simplybows:ice_bow/ice_bow	Winterfang	durability 1920	loot minecraft:chests/abandoned_mineshaft, minecraft:chests/ancient_city, minecraft:chests/ancient_city_ice_box (+68)
+item	simplybows:ice_bow/ice_bow_inventory	item.simplybows.ice_bow.ice_bow_inventory
+item	simplybows:ice_bow_visual_pull_0	Ice Bow Visual (Pull 0)
+item	simplybows:ice_bow_visual_pull_1	Ice Bow Visual (Pull 1)
+item	simplybows:ice_bow_visual_pull_2	Ice Bow Visual (Pull 2)
+item	simplybows:upgrades/enchanted_bow_string	Enchanted Bow-String		loot minecraft:chests/abandoned_mineshaft, minecraft:chests/ancient_city, minecraft:chests/ancient_city_ice_box (+68)
+item	simplybows:upgrades/reinforced_bow_frame	Reinforced Bow-Frame		loot minecraft:chests/abandoned_mineshaft, minecraft:chests/ancient_city, minecraft:chests/ancient_city_ice_box (+68)
+item	simplybows:upgrades/rune_etching_bounty	Rune Etching: Bounty		loot minecraft:chests/abandoned_mineshaft, minecraft:chests/ancient_city, minecraft:chests/ancient_city_ice_box (+68)
+item	simplybows:upgrades/rune_etching_chaos	Rune Etching: Chaos		loot minecraft:chests/abandoned_mineshaft, minecraft:chests/ancient_city, minecraft:chests/ancient_city_ice_box (+68)
+item	simplybows:upgrades/rune_etching_grace	Rune Etching: Grace		loot minecraft:chests/abandoned_mineshaft, minecraft:chests/ancient_city, minecraft:chests/ancient_city_ice_box (+68)
+item	simplybows:upgrades/rune_etching_pain	Rune Etching: Pain		loot minecraft:chests/abandoned_mineshaft, minecraft:chests/ancient_city, minecraft:chests/ancient_city_ice_box (+68)
+item	simplybows:vine_bow/vine_bow	Everbloom	durability 1920	loot minecraft:chests/abandoned_mineshaft, minecraft:chests/ancient_city, minecraft:chests/ancient_city_ice_box (+68)
+item	simplybows:vine_bow_visual_pull_0	Vine Bow Visual (Pull 0)
+item	simplybows:vine_bow_visual_pull_1	Vine Bow Visual (Pull 1)
+item	simplybows:vine_bow_visual_pull_2	Vine Bow Visual (Pull 2)

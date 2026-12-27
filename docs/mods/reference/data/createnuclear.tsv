@@ -1,0 +1,108 @@
+kind	id	name	stats	obtain	used_in
+biome	createnuclear:irradiated_land	Wasteland	temperature 2	in no dimension	45 spawn rows
+block	createnuclear:enriching_fire	Enriching Fire	hardness 0
+block	createnuclear:nitrogen	Nitrogen	hardness 100	recipe create:mixing×1 [createnuclear:mixing/liquid_nitrogen]
+block	createnuclear:thorium	Thorium	hardness 100	recipe create:mixing×1 [createnuclear:mixing/thorium_fluid]
+block	createnuclear:uranium	Uranium	hardness 100	recipe create:mixing×1 [createnuclear:mixing/uranium_fluid]
+effect	createnuclear:iodine	Iodine
+effect	createnuclear:radiation	Radiation
+entity	createnuclear:irradiated_cat	Irradiated Cat	creature, health 10, damage 3		loot createnuclear:entities/irradiated_cat
+entity	createnuclear:irradiated_chicken	Irradiated Chicken	creature, health 4		loot createnuclear:entities/irradiated_chicken
+entity	createnuclear:irradiated_cow	Irradiated Cow	creature, health 10		loot createnuclear:entities/irradiated_cow
+entity	createnuclear:irradiated_wolf	Irradiated Wolf	creature, health 8, damage 4		loot createnuclear:entities/irradiated_wolf
+entity-other	createnuclear:nuclear_explosion	Nuclear Explosion	misc
+item	createnuclear:autunite	Autunite		recipe stonecutting×1 [createnuclear:autunite_from_stone_types_autunite_stonecutting]; mined createnuclear:autunite
+item	createnuclear:autunite_pillar	Autunite Pillar		recipe stonecutting×1 [createnuclear:autunite_pillar_from_stone_types_autunite_stonecutting]; mined createnuclear:autunite_pillar
+item	createnuclear:biome_irradiation_extractor	Biome Irradiation Extractor		recipe crafting_shaped×1 [createnuclear:crafting/biome_irradiation_extractor]
+item	createnuclear:black_cloth	Black Cloth		recipe crafting_shapeless×1 [createnuclear:shapeless/cloth/black_cloth]	19: createnuclear:shapeless/cloth/blue_cloth, createnuclear:shapeless/cloth/brown_cloth (+17)
+item	createnuclear:blue_cloth	Blue Cloth		recipe crafting_shapeless×1 [createnuclear:shapeless/cloth/blue_cloth]	19: createnuclear:shapeless/cloth/black_cloth, createnuclear:shapeless/cloth/brown_cloth (+17)
+item	createnuclear:brown_cloth	Brown Cloth		recipe crafting_shapeless×1 [createnuclear:shapeless/cloth/brown_cloth]	19: createnuclear:shapeless/cloth/black_cloth, createnuclear:shapeless/cloth/blue_cloth (+17)
+item	createnuclear:cat_irradiated_spawn_egg	Irradiated Cat Spawn Egg
+item	createnuclear:chicken_irradiated_spawn_egg	Irradiated Chicken Spawn Egg
+item	createnuclear:coal_dust	Coal Dust		recipe create:crushing×1 [createnuclear:crushing/coal]	75: ars_unification:press/modern_industrialization/materials/coal/compressor/coal, celestech:polvos/coal_dust_blasting (+73)
+item	createnuclear:cooled_nitrogen_concentrate	Cooled Nitrogen Concentrate		recipe createnuclear:snow_powder×1 [createnuclear:snow_powder/cooled_nitrogen_concentrate]	1: createnuclear:mixing/liquid_nitrogen
+item	createnuclear:cut_autunite	Cut Autunite		recipe crafting_shapeless×1, stonecutting×1 [createnuclear:cut_autunite_from_stone_types_autunite_stonecutting (+1)]; mined createnuclear:cut_autunite	4: create_dragons_plus:sandpaper_polishing/createnuclear/cut_autunite, createnuclear:cut_autunite_slab (+2)
+item	createnuclear:cut_autunite_brick_slab	Cut Autunite Brick Slab		recipe crafting_shaped×1, stonecutting×1 [createnuclear:cut_autunite_brick_slab (+1)]; mined createnuclear:cut_autunite_brick_slab	1: createnuclear:cut_autunite_brick_slab_recycling
+item	createnuclear:cut_autunite_brick_stairs	Cut Autunite Brick Stairs		recipe crafting_shaped×1, stonecutting×1 [createnuclear:cut_autunite_brick_stairs (+1)]; mined createnuclear:cut_autunite_brick_stairs
+item	createnuclear:cut_autunite_brick_wall	Cut Autunite Brick Wall		recipe crafting_shaped×1, stonecutting×1 [createnuclear:cut_autunite_brick_wall (+1)]; mined createnuclear:cut_autunite_brick_wall
+item	createnuclear:cut_autunite_bricks	Cut Autunite Bricks		recipe crafting_shapeless×1, stonecutting×1 [createnuclear:cut_autunite_brick_slab_recycling (+1)]; mined createnuclear:cut_autunite_bricks	3: createnuclear:cut_autunite_brick_slab, createnuclear:cut_autunite_brick_stairs (+1)
+item	createnuclear:cut_autunite_slab	Cut Autunite Slab		recipe crafting_shaped×1, stonecutting×1 [createnuclear:cut_autunite_slab (+1)]; mined createnuclear:cut_autunite_slab	2: create_dragons_plus:sandpaper_polishing/createnuclear/cut_autunite_slab, createnuclear:cut_autunite_slab_recycling
+item	createnuclear:cut_autunite_stairs	Cut Autunite Stairs		recipe crafting_shaped×1, stonecutting×1 [createnuclear:cut_autunite_stairs (+1)]; mined createnuclear:cut_autunite_stairs	1: create_dragons_plus:sandpaper_polishing/createnuclear/cut_autunite_stairs
+item	createnuclear:cut_autunite_wall	Cut Autunite Wall		recipe crafting_shaped×1, stonecutting×1 [createnuclear:cut_autunite_wall (+1)]; mined createnuclear:cut_autunite_wall	1: create_dragons_plus:sandpaper_polishing/createnuclear/cut_autunite_wall
+item	createnuclear:cyan_cloth	Cyan Cloth		recipe crafting_shapeless×1 [createnuclear:shapeless/cloth/cyan_cloth]	19: createnuclear:shapeless/cloth/black_cloth, createnuclear:shapeless/cloth/blue_cloth (+17)
+item	createnuclear:deepslate_lead_ore	Deepslate Lead Ore			33: alchemistry:dissolver/ores/lead, alltheores:crafting/hammer/lead/dust_from_ore (+31)
+item	createnuclear:deepslate_nitrate_ore	Deepslate Nitrate Ore		mined createnuclear:deepslate_nitrate_ore
+item	createnuclear:deepslate_thorium_ore	Deepslate Thorium Ore		mined createnuclear:deepslate_thorium_ore	4: alchemistry:dissolver/ores/thorium, create:crushing/hbm_ore_thorium (+2)
+item	createnuclear:deepslate_uranium_ore	Deepslate Uranium Ore			30: alchemistry:dissolver/ores/uranium, alltheores:crafting/hammer/uranium/dust_from_ore (+28)
+item	createnuclear:default_anti_radiation_boots	Anti Radiation Boots	durability 195, armor +1 feet, armor_toughness +0 feet, createnuclear:generic.irradiated_resistance +0.25 feet, epicfight_poise:poise +4 feet	recipe crafting_shaped×1, smithing_transform×16 [createnuclear:crafting/items/armors/default_anti_radiation_boots (+16)]	16: createnuclear:smithing/default_anti_radiation_boots_black, createnuclear:smithing/default_anti_radiation_boots_blue (+14)
+item	createnuclear:default_anti_radiation_chestplate	Anti Radiation Chestplate	durability 240, armor +4 chest, armor_toughness +0 chest, createnuclear:generic.irradiated_resistance +0.25 chest, epicfight_poise:poise +16 chest	recipe crafting_shaped×1, smithing_transform×16 [createnuclear:crafting/items/armors/default_anti_radiation_chestplate (+16)]	16: createnuclear:smithing/default_anti_radiation_chestplate_black, createnuclear:smithing/default_anti_radiation_chestplate_blue (+14)
+item	createnuclear:default_anti_radiation_helmet	Anti Radiation Helmet	durability 165, armor +2 head, armor_toughness +0 head, createnuclear:generic.irradiated_resistance +0.25 head, epicfight_poise:poise +8 head	recipe crafting_shaped×1, smithing_transform×16 [createnuclear:crafting/items/armors/default_anti_radiation_helmet (+16)]	16: createnuclear:smithing/default_anti_radiation_helmet_black, createnuclear:smithing/default_anti_radiation_helmet_blue (+14)
+item	createnuclear:default_anti_radiation_leggings	Anti Radiation Leggings	durability 225, armor +3 legs, armor_toughness +0 legs, createnuclear:generic.irradiated_resistance +0.25 legs, epicfight_poise:poise +12 legs	recipe crafting_shaped×1, smithing_transform×16 [createnuclear:crafting/items/armors/default_anti_radiation_leggings (+16)]	16: createnuclear:smithing/default_anti_radiation_leggings_black, createnuclear:smithing/default_anti_radiation_leggings_blue (+14)
+item	createnuclear:enriched_soul_soil	Enriched Soul Soil		recipe crafting_shaped×1 [createnuclear:crafting/enriched_soul_soil]; mined createnuclear:enriched_soul_soil, createnuclear:enriching_campfire	2: create_connected:item_application/enriched_catalyst_from_empty, createnuclear:crafting/enriching_campfire
+item	createnuclear:enriched_yellowcake	Enriched Yellowcake		recipe createnuclear:enriched×1 [createnuclear:enriched/enriched_yellowcake]	1: createnuclear:mechanical_crafting/uranium_rod
+item	createnuclear:enriching_campfire	Enriching Campfire		recipe crafting_shaped×1, createnuclear:enriched×1 [createnuclear:crafting/enriching_campfire (+1)]; mined createnuclear:enriching_campfire
+item	createnuclear:graphene	Graphene		recipe create:pressing×1 [createnuclear:pressing/graphene]	1: createnuclear:mechanical_crafting/graphite_rod
+item	createnuclear:graphite_rod	Graphite Rod		recipe create:mechanical_crafting×1 [createnuclear:mechanical_crafting/graphite_rod]	1: createnuclear:crafting/items/armors/default_anti_radiation_chestplate
+item	createnuclear:gray_cloth	Gray Cloth		recipe crafting_shapeless×1 [createnuclear:shapeless/cloth/gray_cloth]	19: createnuclear:shapeless/cloth/black_cloth, createnuclear:shapeless/cloth/blue_cloth (+17)
+item	createnuclear:green_cloth	Green Cloth		recipe crafting_shapeless×1 [createnuclear:shapeless/cloth/green_cloth]	19: createnuclear:shapeless/cloth/black_cloth, createnuclear:shapeless/cloth/blue_cloth (+17)
+item	createnuclear:layered_autunite	Layered Autunite		recipe stonecutting×1 [createnuclear:layered_autunite_from_stone_types_autunite_stonecutting]; mined createnuclear:layered_autunite
+item	createnuclear:lead_block	Lead Block			26: alchemistry:dissolver/storage_blocks/lead, createmetalwork:bigcannons/melting/lead_block_from_alltheores (+24)
+item	createnuclear:lead_ingot	Lead Ingot			114: advanced_ae:eaelargeappupgrade, advanced_ae:smallappupgrade (+112)
+item	createnuclear:lead_nugget	Lead Nugget			21: ae2:matter_cannon/nuggets/lead, alchemistry:dissolver/nuggets/lead (+19)
+item	createnuclear:lead_ore	Lead Ore			33: alchemistry:dissolver/ores/lead, alltheores:crafting/hammer/lead/dust_from_ore (+31)
+item	createnuclear:light_blue_cloth	Light Blue Cloth		recipe crafting_shapeless×1 [createnuclear:shapeless/cloth/light_blue_cloth]	19: createnuclear:shapeless/cloth/black_cloth, createnuclear:shapeless/cloth/blue_cloth (+17)
+item	createnuclear:light_gray_cloth	Light Gray Cloth		recipe crafting_shapeless×1 [createnuclear:shapeless/cloth/light_gray_cloth]	19: createnuclear:shapeless/cloth/black_cloth, createnuclear:shapeless/cloth/blue_cloth (+17)
+item	createnuclear:lime_cloth	Lime Cloth		recipe crafting_shapeless×1 [createnuclear:shapeless/cloth/lime_cloth]	19: createnuclear:shapeless/cloth/black_cloth, createnuclear:shapeless/cloth/blue_cloth (+17)
+item	createnuclear:magenta_cloth	Magenta Cloth		recipe crafting_shapeless×1 [createnuclear:shapeless/cloth/magenta_cloth]	19: createnuclear:shapeless/cloth/black_cloth, createnuclear:shapeless/cloth/blue_cloth (+17)
+item	createnuclear:nitrate	Nitrate		recipe create:splashing×1 [createnuclear:splashing/nitrate_from_limesand]; mined createnuclear:deepslate_nitrate_ore, createnuclear:nitrate_ore	2: createnuclear:blasting/nitrogen_concentrate_for_nitrogen_concentrate, createnuclear:smelting/nitrogen_concentrate_for_nitrogen_concentrate
+item	createnuclear:nitrate_ore	Nitrate Ore		mined createnuclear:nitrate_ore
+item	createnuclear:nitrogen_bucket	Nitrogen Bucket
+item	createnuclear:nitrogen_concentrate	Nitrogen Concentrate		recipe blasting×1, smelting×1 [createnuclear:blasting/nitrogen_concentrate_for_nitrogen_concentrate (+1)]	1: createnuclear:snow_powder/cooled_nitrogen_concentrate
+item	createnuclear:orange_cloth	Orange Cloth		recipe crafting_shapeless×1 [createnuclear:shapeless/cloth/orange_cloth]	19: createnuclear:shapeless/cloth/black_cloth, createnuclear:shapeless/cloth/blue_cloth (+17)
+item	createnuclear:pink_cloth	Pink Cloth		recipe crafting_shapeless×1 [createnuclear:shapeless/cloth/pink_cloth]	19: createnuclear:shapeless/cloth/black_cloth, createnuclear:shapeless/cloth/blue_cloth (+17)
+item	createnuclear:polished_cut_autunite	Polished Cut Autunite		recipe crafting_shapeless×1, create:sandpaper_polishing×1, stonecutting×1 [create_dragons_plus:sandpaper_polishing/createnuclear/cut_autunite (+2)]; mined createnuclear:polished_cut_autunite	3: createnuclear:polished_cut_autunite_slab, createnuclear:polished_cut_autunite_stairs (+1)
+item	createnuclear:polished_cut_autunite_slab	Polished Cut Autunite Slab		recipe crafting_shaped×1, create:sandpaper_polishing×1, stonecutting×1 [create_dragons_plus:sandpaper_polishing/createnuclear/cut_autunite_slab (+2)]; mined createnuclear:polished_cut_autunite_slab	1: createnuclear:polished_cut_autunite_slab_recycling
+item	createnuclear:polished_cut_autunite_stairs	Polished Cut Autunite Stairs		recipe crafting_shaped×1, create:sandpaper_polishing×1, stonecutting×1 [create_dragons_plus:sandpaper_polishing/createnuclear/cut_autunite_stairs (+2)]; mined createnuclear:polished_cut_autunite_stairs
+item	createnuclear:polished_cut_autunite_wall	Polished Cut Autunite Wall		recipe crafting_shaped×1, create:sandpaper_polishing×1, stonecutting×1 [create_dragons_plus:sandpaper_polishing/createnuclear/cut_autunite_wall (+2)]; mined createnuclear:polished_cut_autunite_wall
+item	createnuclear:purple_cloth	Purple Cloth		recipe crafting_shapeless×1 [createnuclear:shapeless/cloth/purple_cloth]	19: createnuclear:shapeless/cloth/black_cloth, createnuclear:shapeless/cloth/blue_cloth (+17)
+item	createnuclear:raw_lead	Raw Lead			35: alltheores:crafting/hammer/lead/dust_from_raw, alltheores:processing/lead/clump/from_raw (+33)
+item	createnuclear:raw_lead_block	Raw Lead Block		recipe crafting_shaped×1 [createnuclear:crafting/raw_lead_block]; mined createnuclear:raw_lead_block	1: createnuclear:crafting/raw_lead_from_decompacting
+item	createnuclear:raw_thorium	Raw Thorium		recipe crafting_shapeless×1 [createnuclear:crafting/raw_thorium_from_decompacting]; mined createnuclear:deepslate_thorium_ore, createnuclear:thorium_ore	5: create:crushing/hbm_raw_thorium, createnuclear:crafting/raw/raw_thorium_block (+3)
+item	createnuclear:raw_thorium_block	Raw Thorium Block		recipe crafting_shaped×1 [createnuclear:crafting/raw/raw_thorium_block]; mined createnuclear:raw_thorium_block	2: createnuclear:crafting/raw_thorium_from_decompacting, createnuclear:crushing/raw_thorium_block
+item	createnuclear:raw_uranium	Raw Uranium			46: alltheores:crafting/hammer/uranium/dust_from_raw, alltheores:processing/uranium/clump/from_raw (+44)
+item	createnuclear:raw_uranium_block	Raw Uranium Block		recipe crafting_shaped×1 [createnuclear:crafting/raw_uranium_block]; mined createnuclear:raw_uranium_block	1: createnuclear:crafting/raw_uranium_from_decompacting
+item	createnuclear:reactor_alarm	Reactor Alarm		recipe create:mechanical_crafting×1 [createnuclear:mechanical_crafting/reactor_alarm]; mined createnuclear:reactor_alarm
+item	createnuclear:reactor_blueprint_item	Reactor Blueprint		recipe crafting_shaped×1, crafting_shapeless×1 [createnuclear:crafting/reactor_blueprint_item (+1)]	1: createnuclear:shapeless/reactor_blueprint_item_clear
+item	createnuclear:reactor_casing	Reactor Casing		recipe create:item_application×1 [createnuclear:item_application/reactor_casing_from_steel_and_brass_casing]; mined createnuclear:reactor_casing	8: createnuclear:deploying/reactor_fluid_input_from_fluid_pipe_and_reactor_casing, createnuclear:deploying/reactor_output_from_shaft_and_reactor_casing (+6)
+item	createnuclear:reactor_controller	Reactor Controller		recipe create:mechanical_crafting×1 [createnuclear:mechanical_crafting/reactor_controller]; mined createnuclear:reactor_controller
+item	createnuclear:reactor_cooler	Reactor Cooler		recipe create:mechanical_crafting×1 [createnuclear:mechanical_crafting/reactor_cooler]; mined createnuclear:reactor_cooler
+item	createnuclear:reactor_core	Reactor Core		recipe create:mechanical_crafting×1 [createnuclear:mechanical_crafting/reactor_core]; mined createnuclear:reactor_core
+item	createnuclear:reactor_fluid_input	Reactor Fluid Input		recipe create:deploying×1 [createnuclear:deploying/reactor_fluid_input_from_fluid_pipe_and_reactor_casing]; mined createnuclear:reactor_fluid_input
+item	createnuclear:reactor_frame	Reactor Frame		recipe create:mechanical_crafting×1 [createnuclear:mechanical_crafting/reactor_frame]; mined createnuclear:reactor_frame
+item	createnuclear:reactor_output	Reactor Output		recipe create:deploying×1 [createnuclear:deploying/reactor_output_from_shaft_and_reactor_casing]; mined createnuclear:reactor_output
+item	createnuclear:reactor_rod_input	Reactor Rod Input		recipe create:deploying×1 [createnuclear:deploying/reactor_rod_input_from_hopper_and_reactor_casing]; mined createnuclear:reactor_rod_input
+item	createnuclear:red_cloth	Red Cloth		recipe crafting_shapeless×1 [createnuclear:shapeless/cloth/red_cloth]	19: createnuclear:shapeless/cloth/black_cloth, createnuclear:shapeless/cloth/blue_cloth (+17)
+item	createnuclear:reinforced_glass	Reinforced Glass		recipe crafting_shaped×1 [createnuclear:crafting/reactor/reinforced_glass]; mined createnuclear:reinforced_glass	207: agritechevolved:cloche_dome, apotheosis:gem_case (+205)
+item	createnuclear:reinforced_glass_bottle	Reinforced Glass Bottle		recipe crafting_shaped×1 [createnuclear:crafting/reinforced_glass_bottle]	1: createnuclear:crafting/biome_irradiation_extractor
+item	createnuclear:small_autunite_brick_slab	Small Autunite Brick Slab		recipe crafting_shaped×1, stonecutting×1 [createnuclear:small_autunite_brick_slab (+1)]; mined createnuclear:small_autunite_brick_slab	1: createnuclear:small_autunite_brick_slab_recycling
+item	createnuclear:small_autunite_brick_stairs	Small Autunite Brick Stairs		recipe crafting_shaped×1, stonecutting×1 [createnuclear:small_autunite_brick_stairs (+1)]; mined createnuclear:small_autunite_brick_stairs
+item	createnuclear:small_autunite_brick_wall	Small Autunite Brick Wall		recipe crafting_shaped×1, stonecutting×1 [createnuclear:small_autunite_brick_wall (+1)]; mined createnuclear:small_autunite_brick_wall
+item	createnuclear:small_autunite_bricks	Small Autunite Bricks		recipe crafting_shapeless×1, stonecutting×1 [createnuclear:small_autunite_brick_slab_recycling (+1)]; mined createnuclear:small_autunite_bricks	3: createnuclear:small_autunite_brick_slab, createnuclear:small_autunite_brick_stairs (+1)
+item	createnuclear:steel_block	Steel Block			40: alloyed:stonecutting/steel_sheet_metal_from_steel_block, createbigcannons:melting/melt_steel_block (+38)
+item	createnuclear:steel_ingot	Steel Ingot			543: advanced_ae:eaelargeappupgrade, advanced_ae:smallappupgrade (+541)
+item	createnuclear:steel_nugget	Steel Nugget			30: alloyed:crafting/steel_ingot_from_compacting, ars_unification:crush/modern_industrialization/materials/steel/macerator/nugget (+28)
+item	createnuclear:thorium_block	Thorium Block		recipe crafting_shaped×1 [createnuclear:crafting/crafting/thorium_block_from_compacting]; mined createnuclear:thorium_block	6: alchemistry:dissolver/storage_blocks/thorium, createnuclear:crafting/crafting/thorium_ingot_from_decompacting (+4)
+item	createnuclear:thorium_bucket	Thorium Bucket
+item	createnuclear:thorium_dust	Thorium Dust		recipe create:crushing×2 [createnuclear:crushing/raw_thorium (+1)]	8: alchemistry:dissolver/dusts/thorium, createnuclear:mixing/thorium_fluid (+6)
+item	createnuclear:thorium_ingot	Thorium Ingot		recipe crafting_shaped×1, crafting_shapeless×2, create:compacting×1 [createnuclear:compacting/thorium_fluid_to_thorium_ingot (+3)]	21: advanced_ae:eaelargeappupgrade, advanced_ae:smallappupgrade (+19)
+item	createnuclear:thorium_nugget	Thorium Nugget		recipe crafting_shapeless×2 [createnuclear:crafting/crafting/thorium_nugget_from_decompacting (+1)]	5: alchemistry:dissolver/nuggets/thorium, createnuclear:crafting/crafting/thorium_ingot_from_compacting (+3)
+item	createnuclear:thorium_ore	Thorium Ore		mined createnuclear:thorium_ore	4: alchemistry:dissolver/ores/thorium, create:crushing/hbm_ore_thorium (+2)
+item	createnuclear:thorium_rod	Thorium Rod		recipe create:mechanical_crafting×1 [createnuclear:mechanical_crafting/thorium_rod]
+item	createnuclear:uranium_bucket	Uranium Bucket			1: createnuclear:mechanical_crafting/reactor_core
+item	createnuclear:uranium_ore	Uranium Ore			30: alchemistry:dissolver/ores/uranium, alltheores:crafting/hammer/uranium/dust_from_ore (+28)
+item	createnuclear:uranium_powder	Uranium Powder			27: alchemistry:dissolver/dusts/uranium, alltheores:smelting/uranium/dust_blasting (+25)
+item	createnuclear:uranium_rod	Uranium Rod		recipe create:mechanical_crafting×1 [createnuclear:mechanical_crafting/uranium_rod]
+item	createnuclear:white_cloth	White Cloth		recipe crafting_shaped×2, crafting_shapeless×1 [createnuclear:crafting/crafting/white_cloth (+2)]	19: createnuclear:shapeless/cloth/black_cloth, createnuclear:shapeless/cloth/blue_cloth (+17)
+item	createnuclear:wolf_irradiated_spawn_egg	Irradiated Wolf Spawn Egg
+item	createnuclear:yellow_cloth	Yellow Cloth		recipe crafting_shapeless×1 [createnuclear:shapeless/cloth/yellow_cloth]	19: createnuclear:shapeless/cloth/black_cloth, createnuclear:shapeless/cloth/blue_cloth (+17)
+item	createnuclear:yellowcake	Yellowcake	nutrition 20, saturation 12	recipe create:compacting×1 [createnuclear:compacting/uranium_fluid_to_yellowcake]	1: createnuclear:enriched/enriched_yellowcake

@@ -1,0 +1,262 @@
+kind	id	name	stats	obtain	used_in
+block	twilightdelight:aurora_candle_cake	Aurora Candle Cake	hardness 0.5
+block	twilightdelight:black_aurora_candle_cake	Black Aurora Candle Cake	hardness 0.5
+block	twilightdelight:black_glacier_candle_cake	Black Glacier Candle Cake	hardness 0.5
+block	twilightdelight:black_phytochemical_candle_cake	Black Phytochemical Candle Cake	hardness 0.5
+block	twilightdelight:black_torchberry_candle_cake	Black Torchberry Candle Cake	hardness 0.5
+block	twilightdelight:blue_aurora_candle_cake	Blue Aurora Candle Cake	hardness 0.5
+block	twilightdelight:blue_glacier_candle_cake	Blue Glacier Candle Cake	hardness 0.5
+block	twilightdelight:blue_phytochemical_candle_cake	Blue Phytochemical Candle Cake	hardness 0.5
+block	twilightdelight:blue_torchberry_candle_cake	Blue Torchberry Candle Cake	hardness 0.5
+block	twilightdelight:brown_aurora_candle_cake	Brown Aurora Candle Cake	hardness 0.5
+block	twilightdelight:brown_glacier_candle_cake	Brown Glacier Candle Cake	hardness 0.5
+block	twilightdelight:brown_phytochemical_candle_cake	Brown Phytochemical Candle Cake	hardness 0.5
+block	twilightdelight:brown_torchberry_candle_cake	Brown Torchberry Candle Cake	hardness 0.5
+block	twilightdelight:cyan_aurora_candle_cake	Cyan Aurora Candle Cake	hardness 0.5
+block	twilightdelight:cyan_glacier_candle_cake	Cyan Glacier Candle Cake	hardness 0.5
+block	twilightdelight:cyan_phytochemical_candle_cake	Cyan Phytochemical Candle Cake	hardness 0.5
+block	twilightdelight:cyan_torchberry_candle_cake	Cyan Torchberry Candle Cake	hardness 0.5
+block	twilightdelight:fiddlehead_clump_upper	Fiddlehead Clump Upper	hardness 0
+block	twilightdelight:glacier_candle_cake	Glacier Candle Cake	hardness 0.5
+block	twilightdelight:gray_aurora_candle_cake	Gray Aurora Candle Cake	hardness 0.5
+block	twilightdelight:gray_glacier_candle_cake	Gray Glacier Candle Cake	hardness 0.5
+block	twilightdelight:gray_phytochemical_candle_cake	Gray Phytochemical Candle Cake	hardness 0.5
+block	twilightdelight:gray_torchberry_candle_cake	Gray Torchberry Candle Cake	hardness 0.5
+block	twilightdelight:green_aurora_candle_cake	Green Aurora Candle Cake	hardness 0.5
+block	twilightdelight:green_glacier_candle_cake	Green Glacier Candle Cake	hardness 0.5
+block	twilightdelight:green_phytochemical_candle_cake	Green Phytochemical Candle Cake	hardness 0.5
+block	twilightdelight:green_torchberry_candle_cake	Green Torchberry Candle Cake	hardness 0.5
+block	twilightdelight:light_blue_aurora_candle_cake	Light Blue Aurora Candle Cake	hardness 0.5
+block	twilightdelight:light_blue_glacier_candle_cake	Light Blue Glacier Candle Cake	hardness 0.5
+block	twilightdelight:light_blue_phytochemical_candle_cake	Light Blue Phytochemical Candle Cake	hardness 0.5
+block	twilightdelight:light_blue_torchberry_candle_cake	Light Blue Torchberry Candle Cake	hardness 0.5
+block	twilightdelight:light_gray_aurora_candle_cake	Light Gray Aurora Candle Cake	hardness 0.5
+block	twilightdelight:light_gray_glacier_candle_cake	Light Gray Glacier Candle Cake	hardness 0.5
+block	twilightdelight:light_gray_phytochemical_candle_cake	Light Gray Phytochemical Candle Cake	hardness 0.5
+block	twilightdelight:light_gray_torchberry_candle_cake	Light Gray Torchberry Candle Cake	hardness 0.5
+block	twilightdelight:lime_aurora_candle_cake	Lime Aurora Candle Cake	hardness 0.5
+block	twilightdelight:lime_glacier_candle_cake	Lime Glacier Candle Cake	hardness 0.5
+block	twilightdelight:lime_phytochemical_candle_cake	Lime Phytochemical Candle Cake	hardness 0.5
+block	twilightdelight:lime_torchberry_candle_cake	Lime Torchberry Candle Cake	hardness 0.5
+block	twilightdelight:magenta_aurora_candle_cake	Magenta Aurora Candle Cake	hardness 0.5
+block	twilightdelight:magenta_glacier_candle_cake	Magenta Glacier Candle Cake	hardness 0.5
+block	twilightdelight:magenta_phytochemical_candle_cake	Magenta Phytochemical Candle Cake	hardness 0.5
+block	twilightdelight:magenta_torchberry_candle_cake	Magenta Torchberry Candle Cake	hardness 0.5
+block	twilightdelight:orange_aurora_candle_cake	Orange Aurora Candle Cake	hardness 0.5
+block	twilightdelight:orange_glacier_candle_cake	Orange Glacier Candle Cake	hardness 0.5
+block	twilightdelight:orange_phytochemical_candle_cake	Orange Phytochemical Candle Cake	hardness 0.5
+block	twilightdelight:orange_torchberry_candle_cake	Orange Torchberry Candle Cake	hardness 0.5
+block	twilightdelight:phytochemical_candle_cake	Phytochemical Candle Cake	hardness 0.5
+block	twilightdelight:pink_aurora_candle_cake	Pink Aurora Candle Cake	hardness 0.5
+block	twilightdelight:pink_glacier_candle_cake	Pink Glacier Candle Cake	hardness 0.5
+block	twilightdelight:pink_phytochemical_candle_cake	Pink Phytochemical Candle Cake	hardness 0.5
+block	twilightdelight:pink_torchberry_candle_cake	Pink Torchberry Candle Cake	hardness 0.5
+block	twilightdelight:purple_aurora_candle_cake	Purple Aurora Candle Cake	hardness 0.5
+block	twilightdelight:purple_glacier_candle_cake	Purple Glacier Candle Cake	hardness 0.5
+block	twilightdelight:purple_phytochemical_candle_cake	Purple Phytochemical Candle Cake	hardness 0.5
+block	twilightdelight:purple_torchberry_candle_cake	Purple Torchberry Candle Cake	hardness 0.5
+block	twilightdelight:red_aurora_candle_cake	Red Aurora Candle Cake	hardness 0.5
+block	twilightdelight:red_glacier_candle_cake	Red Glacier Candle Cake	hardness 0.5
+block	twilightdelight:red_phytochemical_candle_cake	Red Phytochemical Candle Cake	hardness 0.5
+block	twilightdelight:red_torchberry_candle_cake	Red Torchberry Candle Cake	hardness 0.5
+block	twilightdelight:torchberry_candle_cake	Torchberry Candle Cake	hardness 0.5
+block	twilightdelight:white_aurora_candle_cake	White Aurora Candle Cake	hardness 0.5
+block	twilightdelight:white_glacier_candle_cake	White Glacier Candle Cake	hardness 0.5
+block	twilightdelight:white_phytochemical_candle_cake	White Phytochemical Candle Cake	hardness 0.5
+block	twilightdelight:white_torchberry_candle_cake	White Torchberry Candle Cake	hardness 0.5
+block	twilightdelight:yellow_aurora_candle_cake	Yellow Aurora Candle Cake	hardness 0.5
+block	twilightdelight:yellow_glacier_candle_cake	Yellow Glacier Candle Cake	hardness 0.5
+block	twilightdelight:yellow_phytochemical_candle_cake	Yellow Phytochemical Candle Cake	hardness 0.5
+block	twilightdelight:yellow_torchberry_candle_cake	Yellow Torchberry Candle Cake	hardness 0.5
+effect	twilightdelight:aurora_glowing	Aurora Glowing
+effect	twilightdelight:fire_range	Fire Range
+effect	twilightdelight:frozen_range	Frozen Range
+effect	twilightdelight:lich_charge	Lich Charge
+effect	twilightdelight:phantom_blessing	Phantom Blessing
+effect	twilightdelight:poison_range	Poison Range
+effect	twilightdelight:temporal_sadness	Temporal Sadness
+effect	twilightdelight:twilight_aura	Twilight Aura
+entity-other	twilightdelight:fragile_snowflake	Fragile Snowflake	misc
+item	twilightdelight:antler	Antler			5: ars_unification:cut/twilightdelight/cutting/velvet_antler_slice, twilightdelight:antler_bow (+3)
+item	twilightdelight:antler_bow	Antler Bow	durability 1384	recipe crafting_shaped×1 [twilightdelight:antler_bow]
+item	twilightdelight:antler_wine	Antler Wine	nutrition 4, saturation 2	recipe farmersdelight:cooking×1 [twilightdelight:cooking/antler_wine]
+item	twilightdelight:aurora_cake	Aurora Cake		recipe crafting_shaped×1, crafting_shapeless×1 [twilightdelight:neapolitan/aurora_cake (+1)]	2: ars_unification:cut/twilightdelight/neapolitan/aurora_cake_slice, twilightdelight:neapolitan/aurora_cake_slice
+item	twilightdelight:aurora_cake_slice	Aurora Cake Slice	nutrition 1, saturation 0.2	recipe ars_unification:cut×1, farmersdelight:cutting×1 [ars_unification:cut/twilightdelight/neapolitan/aurora_cake_slice (+1)]; mined twilightdelight:aurora_cake	3: ars_unification:crush/oritech/pulverizer/biobasic, not_enough_glyphs:glyph_feed (+1)
+item	twilightdelight:aurora_ice_cream	Aurora Ice Cream	nutrition 6, saturation 4.8	recipe crafting_shapeless×1 [twilightdelight:neapolitan/aurora_ice_cream]	4: ars_unification:crush/oritech/pulverizer/biobasic, not_enough_glyphs:glyph_feed (+2)
+item	twilightdelight:aurora_milkshake	Aurora Milkshake	nutrition 3, saturation 3.6	recipe crafting_shapeless×2 [twilightdelight:neapolitan/aurora_milkshake (+1)]	2: ars_unification:crush/oritech/pulverizer/biobasic, not_enough_glyphs:glyph_feed
+item	twilightdelight:aurora_pie	Aurora Pie		recipe crafting_shaped×2 [twilightdelight:aurora_pie (+1)]	2: ars_unification:cut/twilightdelight/aurora_pie_slice, twilightdelight:aurora_pie_slice
+item	twilightdelight:aurora_pie_slice	Aurora Pie Slice	nutrition 3, saturation 1.8	recipe ars_unification:cut×1, farmersdelight:cutting×1 [ars_unification:cut/twilightdelight/aurora_pie_slice (+1)]; mined twilightdelight:aurora_pie	3: ars_unification:crush/oritech/pulverizer/biobasic, not_enough_glyphs:glyph_feed (+1)
+item	twilightdelight:aurora_snowflake_cheese_sandwich	Aurora Snowflake Cheese Sandwich	nutrition 9, saturation 14.4	recipe crafting_shapeless×1 [twilightdelight:aurora_snowflake_cheese_sandwich]
+item	twilightdelight:aurora_snowflake_crystal_dumplings	Aurora Snowflake Crystal Dumplings	nutrition 8, saturation 12.8	recipe crafting_shapeless×1 [twilightdelight:aurora_snowflake_crystal_dumplings]
+item	twilightdelight:aurora_snowflake_ricecake	Aurora Snowflake Ricecake	nutrition 6, saturation 7.2	recipe crafting_shapeless×1 [twilightdelight:aurora_snowflake_ricecake]
+item	twilightdelight:aurora_snowflake_yogurt	Aurora Snowflake Yogurt	nutrition 4, saturation 2	recipe crafting_shapeless×1 [twilightdelight:aurora_snowflake_yogurt]
+item	twilightdelight:berry_stick	Berry Stick	nutrition 6, saturation 3.6	recipe crafting_shapeless×1 [twilightdelight:berry_stick]
+item	twilightdelight:blackberry_jelly	Blackberry Jelly	nutrition 4, saturation 3.2	recipe farmersdelight:cooking×1 [twilightdelight:cooking/blackberry_jelly]	2: ars_unification:crush/oritech/pulverizer/biobasic, not_enough_glyphs:glyph_feed
+item	twilightdelight:blightberry_jelly	Blightberry Jelly	nutrition 4, saturation 3.2	recipe farmersdelight:cooking×1 [twilightdelight:cooking/blightberry_jelly]	2: ars_unification:crush/oritech/pulverizer/biobasic, not_enough_glyphs:glyph_feed
+item	twilightdelight:blueberry_jelly	Blueberry Jelly	nutrition 4, saturation 3.2	recipe farmersdelight:cooking×1 [twilightdelight:cooking/blueberry_jelly]	2: ars_unification:crush/oritech/pulverizer/biobasic, not_enough_glyphs:glyph_feed
+item	twilightdelight:borer_tear_soup	Borer Tear Soup	nutrition 6, saturation 7.2	recipe crafting_shapeless×1 [twilightdelight:borer_tear_soup]
+item	twilightdelight:bowl_of_chaos_stew	Bowl of Chaos Stew	nutrition 14, saturation 28
+item	twilightdelight:bowl_of_ghastling_mousse_cake	Bowl of Ghastling Mousse Cake	nutrition 10, saturation 16		2: ars_unification:crush/oritech/pulverizer/biobasic, not_enough_glyphs:glyph_feed
+item	twilightdelight:bowl_of_yeti_borscht	Bowl of Yeti Borscht	nutrition 16, saturation 28.8
+item	twilightdelight:canopy_cabinet	Canopy Cabinet		recipe crafting_shaped×1 [twilightdelight:canopy_cabinet]; mined twilightdelight:canopy_cabinet
+item	twilightdelight:chaos_ink_drink	Chaos Ink Drink	nutrition 2, saturation 1.2	recipe farmersdelight:cooking×1 [twilightdelight:cooking/chaos_ink_drink]
+item	twilightdelight:chaos_stew_block	Chaos Stew Block		recipe farmersdelight:cooking×1 [twilightdelight:cooking/chaos_stew_block]; mined twilightdelight:chaos_stew_block
+item	twilightdelight:chocolate_113	Chocolate 113	nutrition 6, saturation 14.4	recipe crafting_shapeless×1 [twilightdelight:chocolate_113]
+item	twilightdelight:chocolate_wafer	Chocolate Wafer	nutrition 9, saturation 10.8	recipe crafting_shaped×1 [twilightdelight:chocolate_wafer]	2: ars_unification:crush/oritech/pulverizer/biobasic, not_enough_glyphs:glyph_feed
+item	twilightdelight:cooked_helmet_crab_claw	Cooked Helmet Crab Claw	nutrition 4, saturation 6.4	recipe campfire_cooking×1, smelting×1, smoking×1 [twilightdelight:cooked_helmet_crab_claw_from_helmet_crab_claw_campfire (+2)]
+item	twilightdelight:cooked_insect	Cooked Insect	nutrition 6, saturation 7.2	recipe campfire_cooking×1, smelting×1, smoking×1 [twilightdelight:cooked_insect_from_raw_insect_campfire (+2)]	1: twilightdelight:cooking/glowing_curry_rice
+item	twilightdelight:cooked_meef_slice	Cooked Meef Slice	nutrition 3, saturation 4.8	recipe ars_unification:cut×2, campfire_cooking×1, farmersdelight:cutting×2, smelting×1 (+1) [ars_unification:cut/twilightdelight/cutting/cooked_meef_slice (+6)]
+item	twilightdelight:cooked_naga_meat	Cooked Naga Meat	nutrition 8, saturation 12.8	recipe campfire_cooking×1, smelting×1, smoking×1 [twilightdelight:cooked_naga_meat_from_raw_naga_meat_campfire (+2)]	2: ars_unification:cut/twilightdelight/cutting/cooked_naga_piece, twilightdelight:cutting/cooked_naga_piece
+item	twilightdelight:cooked_naga_piece	Cooked Naga Piece	nutrition 4, saturation 6.4	recipe ars_unification:cut×1, campfire_cooking×1, farmersdelight:cutting×1, smelting×1 (+1) [ars_unification:cut/twilightdelight/cutting/cooked_naga_piece (+4)]
+item	twilightdelight:cooked_tomahawk_smeak	Cooked Tomahawk Smeak	nutrition 12, saturation 19.2	recipe campfire_cooking×1, smelting×1, smoking×1 [twilightdelight:cooked_tomahawk_smeak_from_raw_tomahawk_smeak_campfire (+2)]	2: ars_unification:cut/twilightdelight/cutting/cooked_meef_slice_from_tomahawk, twilightdelight:cutting/cooked_meef_slice_from_tomahawk
+item	twilightdelight:cooked_tomahawk_smeaxe	Cooked Tomahawk Smeaxe	durability 250, nutrition 12, saturation 19.2, attack_damage +10 mainhand, attack_speed -3 mainhand, epicfight:stamina -3 mainhand, epicfight_poise:poise_damage +200 mainhand, epicfight_poise:stance_damage +10 mainhand	recipe campfire_cooking×1, smelting×1, smoking×1 [twilightdelight:cooked_tomahawk_smeaxe_from_raw_tomahawk_smeaxe_campfire (+2)]
+item	twilightdelight:cooked_venison_rib	Cooked Venison Rib	nutrition 4, saturation 6.4	recipe ars_unification:cut×1, campfire_cooking×1, farmersdelight:cutting×1, smelting×1 (+1) [ars_unification:cut/twilightdelight/cutting/cooked_venison_rib (+4)]
+item	twilightdelight:cooked_yeti_meat	Cooked Yeti Meat	nutrition 8, saturation 12.8	recipe campfire_cooking×1, smelting×1, smoking×1 [twilightdelight:cooked_yeti_meat_from_raw_yeti_meat_campfire (+2)]	2: ars_unification:cut/twilightdelight/cutting/cooked_yeti_meat_slice, twilightdelight:cutting/cooked_yeti_meat_slice
+item	twilightdelight:cooked_yeti_meat_slice	Cooked Yeti Meat Slice	nutrition 3, saturation 4.8	recipe ars_unification:cut×1, campfire_cooking×1, farmersdelight:cutting×1, smelting×1 (+1) [ars_unification:cut/twilightdelight/cutting/cooked_yeti_meat_slice (+4)]
+item	twilightdelight:copper_berry_jelly	Copper Berry Jelly	nutrition 4, saturation 3.2	recipe farmersdelight:cooking×1 [twilightdelight:cooking/copper_berry_jelly]	2: ars_unification:crush/oritech/pulverizer/biobasic, not_enough_glyphs:glyph_feed
+item	twilightdelight:crab_claw_pasta	Crab Claw Pasta	nutrition 12, saturation 19.2	recipe farmersdelight:cooking×1 [twilightdelight:cooking/crab_claw_pasta]
+item	twilightdelight:dark_cabinet	Dark Cabinet		recipe crafting_shaped×1 [twilightdelight:dark_cabinet]; mined twilightdelight:dark_cabinet
+item	twilightdelight:deadbug_stick	Deadbug Stick	nutrition 6, saturation 3.6	recipe crafting_shapeless×1 [twilightdelight:deadbug_stick]
+item	twilightdelight:delicious_in_maze	Delicious In Maze		recipe farmersdelight:cooking×1 [twilightdelight:cooking/delicious_in_maze]; mined twilightdelight:delicious_in_maze
+item	twilightdelight:duskberry_jelly	Duskberry Jelly	nutrition 4, saturation 3.2	recipe farmersdelight:cooking×1 [twilightdelight:cooking/duskberry_jelly]	2: ars_unification:crush/oritech/pulverizer/biobasic, not_enough_glyphs:glyph_feed
+item	twilightdelight:essence_berry_jelly	Essence Berry Jelly	nutrition 4, saturation 3.2	recipe farmersdelight:cooking×1 [twilightdelight:cooking/essence_berry_jelly]	2: ars_unification:crush/oritech/pulverizer/biobasic, not_enough_glyphs:glyph_feed
+item	twilightdelight:experiment_110	Experiment 110	nutrition 12, saturation 7.2	recipe ars_unification:cut×1, farmersdelight:cutting×1 [ars_unification:cut/twilightdelight/cutting/ur_ghast_trophy (+1)]	3: twilightdelight:cooking/regret_soup, twilightdelight:ghast_brain_salad (+1)
+item	twilightdelight:experiment_113	Experiment 113	nutrition 6, saturation 14.4	recipe ars_unification:cut×1, farmersdelight:cutting×1 [ars_unification:cut/twilightdelight/cutting/ur_ghast_trophy (+1)]	8: twilightdelight:chocolate_113, twilightdelight:cooking/thickcut_ghast_fries (+6)
+item	twilightdelight:fiddlehead_clump	Fiddlehead Clump		mined twilightdelight:fiddlehead_clump	2: ars_unification:cut/twilightdelight/cutting/fiddlehead_clump, twilightdelight:cutting/fiddlehead_clump
+item	twilightdelight:fiery_blood_curd	Fiery Blood Curd	nutrition 14, saturation 22.4	recipe farmersdelight:cooking×1 [twilightdelight:cooking/fiery_blood_curd]
+item	twilightdelight:fiery_cooking_pot	Fiery Cooking Pot		recipe crafting_shaped×1 [twilightdelight:fiery_cooking_pot]; mined twilightdelight:fiery_cooking_pot
+item	twilightdelight:fiery_knife	Fiery Knife	durability 1024, attack_damage +4.5 mainhand, attack_speed -2 mainhand, epicfight_poise:poise_damage +75 mainhand, epicfight_poise:stance_damage +6 mainhand	recipe crafting_shaped×1, crafting_shapeless×1 [twilightdelight:fiery_knife (+1)]
+item	twilightdelight:fiery_snakes_block	Fiery Snakes Block		recipe farmersdelight:cooking×1 [twilightdelight:cooking/fiery_snakes_block]; mined twilightdelight:fiery_snakes_block
+item	twilightdelight:fragile_snowflake	Fragile Snowflake		recipe ars_unification:cut×1, farmersdelight:cutting×1 [ars_unification:cut/twilightdelight/cutting/snow_queen_trophy (+1)]	4: twilightdelight:aurora_snowflake_cheese_sandwich, twilightdelight:aurora_snowflake_crystal_dumplings (+2)
+item	twilightdelight:fried_hydra_chop	Fried Hydra Chop	nutrition 12, saturation 19.2	recipe farmersdelight:cooking×1 [twilightdelight:cooking/fried_hydra_chop]
+item	twilightdelight:fried_insect	Fried Insect	nutrition 10, saturation 16	recipe farmersdelight:cooking×1 [twilightdelight:cooking/fried_insect]
+item	twilightdelight:ghast_brain_salad	Ghast Brain Salad	nutrition 6, saturation 7.2	recipe crafting_shapeless×1 [twilightdelight:ghast_brain_salad]
+item	twilightdelight:ghast_burger	Ghast Burger	nutrition 11, saturation 17.6	recipe crafting_shapeless×1 [twilightdelight:ghast_burger]
+item	twilightdelight:ghast_tentacle_salad	Ghast Tentacle Salad	nutrition 6, saturation 7.2	recipe crafting_shapeless×1 [twilightdelight:ghast_tentacle_salad]
+item	twilightdelight:ghastling_mousse_cake	Ghastling Mousse Cake		recipe crafting_shapeless×1 [twilightdelight:ghastling_mousse_cake]; mined twilightdelight:ghastling_mousse_cake
+item	twilightdelight:glacier_apple	Glacier Apple	nutrition 6, saturation 7.2	recipe crafting_shapeless×1 [twilightdelight:glacier_apple]
+item	twilightdelight:glacier_cake	Glacier Cake		recipe crafting_shaped×1, crafting_shapeless×1 [twilightdelight:neapolitan/glacier_cake (+1)]	2: ars_unification:cut/twilightdelight/neapolitan/glacier_cake_slice, twilightdelight:neapolitan/glacier_cake_slice
+item	twilightdelight:glacier_cake_slice	Glacier Cake Slice	nutrition 1, saturation 0.2	recipe ars_unification:cut×1, farmersdelight:cutting×1 [ars_unification:cut/twilightdelight/neapolitan/glacier_cake_slice (+1)]; mined twilightdelight:glacier_cake	3: ars_unification:crush/oritech/pulverizer/biobasic, not_enough_glyphs:glyph_feed (+1)
+item	twilightdelight:glacier_ice_cream	Glacier Ice Cream	nutrition 6, saturation 4.8	recipe crafting_shapeless×1 [twilightdelight:neapolitan/glacier_ice_cream]	4: ars_unification:crush/oritech/pulverizer/biobasic, not_enough_glyphs:glyph_feed (+2)
+item	twilightdelight:glacier_ice_tea	Glacier Ice Tea	nutrition 4, saturation 2	recipe crafting_shapeless×1 [twilightdelight:glacier_ice_tea]
+item	twilightdelight:glacier_milkshake	Glacier Milkshake	nutrition 3, saturation 3.6	recipe crafting_shapeless×2 [twilightdelight:neapolitan/glacier_milkshake (+1)]	2: ars_unification:crush/oritech/pulverizer/biobasic, not_enough_glyphs:glyph_feed
+item	twilightdelight:glacier_popsicle	Glacier Popsicle	nutrition 4, saturation 2.4	recipe crafting_shaped×1 [twilightdelight:glacier_popsicle]	2: ars_unification:crush/oritech/pulverizer/biobasic, not_enough_glyphs:glyph_feed
+item	twilightdelight:glow_113	Glow 113	nutrition 6, saturation 14.4	recipe crafting_shapeless×1 [twilightdelight:glow_113]
+item	twilightdelight:glow_venison_rib_with_pasta	Glow Venison Rib with Pasta	nutrition 12, saturation 19.2	recipe farmersdelight:cooking×1 [twilightdelight:cooking/glow_venison_rib_with_pasta]
+item	twilightdelight:glowing_curry_rice	Glowing Curry Rice	nutrition 12, saturation 19.2	recipe farmersdelight:cooking×1 [twilightdelight:cooking/glowing_curry_rice]
+item	twilightdelight:glowstew	Glowstew	nutrition 7, saturation 9.8	recipe farmersdelight:cooking×1 [twilightdelight:cooking/glowstew]	2: twilightdelight:cooking/glow_venison_rib_with_pasta, twilightdelight:glow_113
+item	twilightdelight:gold_berry_jelly	Gold Berry Jelly	nutrition 4, saturation 3.2	recipe farmersdelight:cooking×1 [twilightdelight:cooking/gold_berry_jelly]	2: ars_unification:crush/oritech/pulverizer/biobasic, not_enough_glyphs:glyph_feed
+item	twilightdelight:grilled_ghast	Grilled Ghast	nutrition 10, saturation 16	recipe farmersdelight:cooking×1 [twilightdelight:cooking/grilled_ghast]
+item	twilightdelight:grilled_tomahawk_smeak	Grilled Tomahawk Smeak	nutrition 14, saturation 22.4	recipe farmersdelight:cooking×1 [twilightdelight:cooking/grilled_tomahawk_smeak]
+item	twilightdelight:helmet_crab_claw	Helmet Crab Claw	durability 250, attack_damage +2.5 mainhand, attack_speed -2 mainhand, epicfight_poise:poise_damage +75 mainhand, epicfight_poise:stance_damage +6 mainhand		6: twilightdelight:cooked_helmet_crab_claw_from_helmet_crab_claw_campfire, twilightdelight:cooked_helmet_crab_claw_from_helmet_crab_claw_smelting (+4)
+item	twilightdelight:honey_113	Honey 113	nutrition 6, saturation 14.4	recipe crafting_shapeless×1 [twilightdelight:honey_113]
+item	twilightdelight:hydra_burger	Hydra Burger	nutrition 18, saturation 28.8	recipe crafting_shapeless×1 [twilightdelight:hydra_burger]
+item	twilightdelight:hydra_piece	Hydra Piece	nutrition 9, saturation 36	recipe ars_unification:cut×1, farmersdelight:cutting×1 [ars_unification:cut/twilightdelight/cutting/hydra_piece (+1)]
+item	twilightdelight:hydra_skewer	Hydra Skewer	nutrition 8, saturation 14.4	recipe crafting_shapeless×1 [twilightdelight:hydra_skewer]
+item	twilightdelight:hydra_stew	Hydra Stew	nutrition 12, saturation 19.2	recipe farmersdelight:cooking×1 [twilightdelight:cooking/hydra_stew]
+item	twilightdelight:hydra_stuffed_potato	Hydra Stuffed Potato	nutrition 8, saturation 9.6	recipe crafting_shapeless×1 [twilightdelight:hydra_stuffed_potato]
+item	twilightdelight:ice_knife	Ice Knife	durability 1561, attack_damage +3.5 mainhand, attack_speed -2 mainhand, epicfight_poise:poise_damage +75 mainhand, epicfight_poise:stance_damage +6 mainhand	recipe twilightdelight:frozen×1 [twilightdelight:frozen/cutting/ice_knife]
+item	twilightdelight:insect_roll	Insect Roll	nutrition 6, saturation 7.2	recipe crafting_shapeless×1 [twilightdelight:insect_roll]
+item	twilightdelight:iron_berry_jelly	Iron Berry Jelly	nutrition 4, saturation 3.2	recipe farmersdelight:cooking×1 [twilightdelight:cooking/iron_berry_jelly]	2: ars_unification:crush/oritech/pulverizer/biobasic, not_enough_glyphs:glyph_feed
+item	twilightdelight:ironwood_knife	Ironwood Knife	durability 512, attack_damage +2.5 mainhand, attack_speed -2 mainhand, epicfight_poise:poise_damage +75 mainhand, epicfight_poise:stance_damage +6 mainhand	recipe crafting_shaped×1 [twilightdelight:ironwood_knife]
+item	twilightdelight:ironwood_leaves	Ironwood Leaves		mined twilightdelight:ironwood_leaves	1: create_shimmer:mixing/shimmer_from_glowing_berries
+item	twilightdelight:ironwood_log	Ironwood Log		mined twilightdelight:ironwood_log
+item	twilightdelight:ironwood_sapling	Ironwood Sapling		mined twilightdelight:ironwood_leaves, twilightdelight:ironwood_sapling	2: ars_unification:crush/oritech/pulverizer/biobasic, create_shimmer:mixing/shimmer_from_glowing_berries
+item	twilightdelight:jack_phantom	Jack Phantom	nutrition 4, saturation 2	recipe farmersdelight:cooking×1 [twilightdelight:cooking/jack_phantom]
+item	twilightdelight:knightmetal_knife	Knightly Knife	durability 512, attack_damage +3.5 mainhand, attack_speed -2 mainhand, epicfight_poise:poise_damage +75 mainhand, epicfight_poise:stance_damage +6 mainhand	recipe crafting_shaped×1 [twilightdelight:knightmetal_knife]
+item	twilightdelight:lily_chicken_block	Lily Chicken Block		recipe farmersdelight:cooking×1 [twilightdelight:cooking/lily_chicken_block]; mined twilightdelight:lily_chicken_block
+item	twilightdelight:liveroot_pork_fried_rice	Liveroot Pork Fried Rice	nutrition 12, saturation 19.2	recipe farmersdelight:cooking×1 [twilightdelight:cooking/liveroot_pork_fried_rice]
+item	twilightdelight:liveroot_venison_noodle_soup	Liveroot Venison Noodle Soup	nutrition 10, saturation 16	recipe farmersdelight:cooking×1 [twilightdelight:cooking/liveroot_venison_noodle_soup]
+item	twilightdelight:magic_cake_scroll	Magic Cake Scroll	nutrition 6, saturation 7.2	recipe crafting_shapeless×1 [twilightdelight:magic_cake_scroll]	2: ars_unification:crush/oritech/pulverizer/biobasic, not_enough_glyphs:glyph_feed
+item	twilightdelight:maloberry_jelly	Maloberry Jelly	nutrition 4, saturation 3.2	recipe farmersdelight:cooking×1 [twilightdelight:cooking/maloberry_jelly]	2: ars_unification:crush/oritech/pulverizer/biobasic, not_enough_glyphs:glyph_feed
+item	twilightdelight:mangrove_cabinet	Mangrove Cabinet		recipe crafting_shaped×1 [twilightdelight:mangrove_cabinet]; mined twilightdelight:mangrove_cabinet
+item	twilightdelight:maze_slime_wafer	Maze Slime Wafer	nutrition 9, saturation 10.8	recipe crafting_shaped×1 [twilightdelight:maze_slime_wafer]	2: ars_unification:crush/oritech/pulverizer/biobasic, not_enough_glyphs:glyph_feed
+item	twilightdelight:maze_stove	Maze Stove		recipe crafting_shaped×1 [twilightdelight:maze_stove]; mined twilightdelight:maze_stove
+item	twilightdelight:meef_wellington_block	Meef Wellington Block		recipe crafting_shaped×1 [twilightdelight:meef_wellington_block]; mined twilightdelight:meef_wellington_block
+item	twilightdelight:meef_wrap	Meef Wrap	nutrition 10, saturation 16	recipe crafting_shapeless×1 [twilightdelight:meef_wrap]
+item	twilightdelight:milky_113	Milky 113	nutrition 6, saturation 14.4	recipe crafting_shapeless×1 [twilightdelight:milky_113]
+item	twilightdelight:mining_cabinet	Mining Cabinet		recipe crafting_shaped×1 [twilightdelight:mining_cabinet]; mined twilightdelight:mining_cabinet
+item	twilightdelight:mushgloom_colony	Mushgloom Colony		mined twilightdelight:mushgloom_colony	2: ars_unification:cut/twilightdelight/cutting/mushgloom_colony, twilightdelight:cutting/mushgloom_colony
+item	twilightdelight:mushgloom_meef_pasta	Mushgloom Meef Pasta	nutrition 12, saturation 19.2	recipe farmersdelight:cooking×1 [twilightdelight:cooking/mushgloom_meef_pasta]
+item	twilightdelight:mushgloom_sauce	Mushgloom Sauce	nutrition 5, saturation 4	recipe farmersdelight:cooking×1 [twilightdelight:cooking/mushgloom_sauce]	6: twilightdelight:cooking/glowing_curry_rice, twilightdelight:cooking/grilled_tomahawk_smeak (+4)
+item	twilightdelight:naga_chip	Naga Chip	nutrition 2, saturation 3.2	recipe ars_unification:cut×1, farmersdelight:cutting×1 [ars_unification:cut/twilightdelight/cutting/naga_scale (+1)]	2: ars_unification:crush/oritech/pulverizer/biobasic, not_enough_glyphs:glyph_feed
+item	twilightdelight:naga_meatball_congee	Naga Meatball Congee	nutrition 12, saturation 19.2	recipe farmersdelight:cooking×1 [twilightdelight:cooking/naga_meatball_congee]
+item	twilightdelight:naga_skewers	Naga Skewers	nutrition 8, saturation 14.4	recipe crafting_shapeless×1 [twilightdelight:naga_skewers]
+item	twilightdelight:naga_stew	Naga Stew	nutrition 12, saturation 19.2	recipe farmersdelight:cooking×1 [twilightdelight:cooking/naga_stew]
+item	twilightdelight:nether_berry_ice_cream	Nether Berry Ice Cream	nutrition 6, saturation 4.8	recipe crafting_shapeless×1 [twilightdelight:neapolitan/nether_berry_ice_cream]	2: ars_unification:crush/oritech/pulverizer/biobasic, not_enough_glyphs:glyph_feed
+item	twilightdelight:omazeo	Omazeo	nutrition 2, saturation 0.8		2: ars_unification:crush/oritech/pulverizer/biobasic, not_enough_glyphs:glyph_feed
+item	twilightdelight:overworld_berry_ice_cream	Overworld Berry Ice Cream	nutrition 6, saturation 4.8	recipe crafting_shapeless×1 [twilightdelight:neapolitan/overworld_berry_ice_cream]	2: ars_unification:crush/oritech/pulverizer/biobasic, not_enough_glyphs:glyph_feed
+item	twilightdelight:phantom_bone	Phantom Bone		recipe ars_unification:cut×1, farmersdelight:cutting×1 [ars_unification:cut/twilightdelight/cutting/knight_phantom_trophy (+1)]	5: twilightdelight:cooking/delicious_in_maze, twilightdelight:cooking/jack_phantom (+3)
+item	twilightdelight:phantom_bone_broth	Phantom Bone Broth	nutrition 8, saturation 12.8	recipe farmersdelight:cooking×1 [twilightdelight:cooking/phantom_bone_broth]
+item	twilightdelight:phantom_energy_bar	Phantom Energy Bar	nutrition 6, saturation 4.8	recipe crafting_shapeless×1 [twilightdelight:phantom_energy_bar]
+item	twilightdelight:phytochemical_cake	Phytochemical Cake		recipe crafting_shaped×1, crafting_shapeless×1 [twilightdelight:neapolitan/phytochemical_cake (+1)]	2: ars_unification:cut/twilightdelight/neapolitan/phytochemical_cake_slice, twilightdelight:neapolitan/phytochemical_cake_slice
+item	twilightdelight:phytochemical_cake_slice	Phytochemical Cake Slice	nutrition 1, saturation 0.2	recipe ars_unification:cut×1, farmersdelight:cutting×1 [ars_unification:cut/twilightdelight/neapolitan/phytochemical_cake_slice (+1)]; mined twilightdelight:phytochemical_cake	3: ars_unification:crush/oritech/pulverizer/biobasic, not_enough_glyphs:glyph_feed (+1)
+item	twilightdelight:phytochemical_ice_cream	Phytochemical Ice Cream	nutrition 6, saturation 4.8	recipe crafting_shapeless×1 [twilightdelight:neapolitan/phytochemical_ice_cream]	4: ars_unification:crush/oritech/pulverizer/biobasic, not_enough_glyphs:glyph_feed (+2)
+item	twilightdelight:phytochemical_juice	Phytochemical Juice	nutrition 4, saturation 2	recipe farmersdelight:cooking×1 [twilightdelight:cooking/phytochemical_juice]
+item	twilightdelight:phytochemical_milkshake	Phytochemical Milkshake	nutrition 3, saturation 3.6	recipe crafting_shapeless×2 [twilightdelight:neapolitan/phytochemical_milkshake (+1)]	2: ars_unification:crush/oritech/pulverizer/biobasic, not_enough_glyphs:glyph_feed
+item	twilightdelight:plate_of_delicious_in_maze	Plate of Delicious In Maze	nutrition 16, saturation 28.8
+item	twilightdelight:plate_of_fiery_snakes	Plate of Fiery Snakes	nutrition 20, saturation 76
+item	twilightdelight:plate_of_lily_chicken	Plate of Lily Chicken	nutrition 16, saturation 28.8
+item	twilightdelight:plate_of_meef_wellington	Plate of Meef Wellington	nutrition 14, saturation 22.4
+item	twilightdelight:plate_of_saucy_grilled_naga	Plate of Saucy Grilled Naga	nutrition 16, saturation 28.8
+item	twilightdelight:rainbow_ice_cream	Rainbow Ice Cream	nutrition 6, saturation 4.8	recipe crafting_shapeless×1 [twilightdelight:rainbow_ice_cream]	2: ars_unification:crush/oritech/pulverizer/biobasic, not_enough_glyphs:glyph_feed
+item	twilightdelight:raspberry_jelly	Raspberry Jelly	nutrition 4, saturation 3.2	recipe farmersdelight:cooking×1 [twilightdelight:cooking/raspberry_jelly]	2: ars_unification:crush/oritech/pulverizer/biobasic, not_enough_glyphs:glyph_feed
+item	twilightdelight:raw_insect	Raw Insect	nutrition 2, saturation 0.8	recipe ars_unification:cut×1, farmersdelight:cutting×1 [ars_unification:cut/twilightdelight/cutting/raw_insect (+1)]	6: twilightdelight:cooked_insect_from_raw_insect_campfire, twilightdelight:cooked_insect_from_raw_insect_smelting (+4)
+item	twilightdelight:raw_meef_slice	Raw Meef Slice	nutrition 1, saturation 1.4	recipe ars_unification:cut×2, farmersdelight:cutting×2 [ars_unification:cut/twilightdelight/cutting/raw_meef_slice (+3)]	3: twilightdelight:cooked_meef_slice_from_raw_meef_slice_campfire, twilightdelight:cooked_meef_slice_from_raw_meef_slice_smelting (+1)
+item	twilightdelight:raw_metal_ice_cream	Raw Metal Ice Cream	nutrition 6, saturation 4.8	recipe crafting_shapeless×1 [twilightdelight:neapolitan/raw_metal_ice_cream]	2: ars_unification:crush/oritech/pulverizer/biobasic, not_enough_glyphs:glyph_feed
+item	twilightdelight:raw_naga_meat	Raw Naga Meat	nutrition 4, saturation 4.8	recipe ars_unification:cut×1, farmersdelight:cutting×1 [ars_unification:cut/twilightdelight/cutting/naga_trophy (+1)]	5: ars_unification:cut/twilightdelight/cutting/raw_naga_piece, twilightdelight:cooked_naga_meat_from_raw_naga_meat_campfire (+3)
+item	twilightdelight:raw_naga_piece	Raw Naga Piece	nutrition 2, saturation 2.4	recipe ars_unification:cut×1, farmersdelight:cutting×1 [ars_unification:cut/twilightdelight/cutting/raw_naga_piece (+1)]	3: twilightdelight:cooked_naga_piece_from_raw_naga_piece_campfire, twilightdelight:cooked_naga_piece_from_raw_naga_piece_smelting (+1)
+item	twilightdelight:raw_tomahawk_smeak	Raw Tomahawk Smeak	nutrition 6, saturation 8.4		7: ars_unification:cut/twilightdelight/cutting/raw_meef_slice_from_tomahawk, twilightdelight:cooked_tomahawk_smeak_from_raw_tomahawk_smeak_campfire (+5)
+item	twilightdelight:raw_tomahawk_smeaxe	Raw Tomahawk Smeaxe	durability 250, nutrition 6, saturation 8.4, attack_damage +10 mainhand, attack_speed -3 mainhand, epicfight:stamina -3 mainhand, epicfight_poise:poise_damage +200 mainhand, epicfight_poise:stance_damage +10 mainhand		3: twilightdelight:cooked_tomahawk_smeaxe_from_raw_tomahawk_smeaxe_campfire, twilightdelight:cooked_tomahawk_smeaxe_from_raw_tomahawk_smeaxe_smelting (+1)
+item	twilightdelight:raw_venison_rib	Raw Venison Rib	nutrition 2, saturation 2.8	recipe ars_unification:cut×1, farmersdelight:cutting×1 [ars_unification:cut/twilightdelight/cutting/raw_venison_rib (+1)]	3: twilightdelight:cooked_venison_rib_from_raw_venison_rib_campfire, twilightdelight:cooked_venison_rib_from_raw_venison_rib_smelting (+1)
+item	twilightdelight:raw_yeti_meat	Raw Yeti Meat	nutrition 4, saturation 4		5: ars_unification:cut/twilightdelight/cutting/raw_yeti_meat_slice, twilightdelight:cooked_yeti_meat_from_raw_yeti_meat_campfire (+3)
+item	twilightdelight:raw_yeti_meat_slice	Raw Yeti Meat Slice	nutrition 1, saturation 1	recipe ars_unification:cut×1, farmersdelight:cutting×1 [ars_unification:cut/twilightdelight/cutting/raw_yeti_meat_slice (+1)]	3: twilightdelight:cooked_yeti_meat_slice_from_raw_yeti_meat_slice_campfire, twilightdelight:cooked_yeti_meat_slice_from_raw_yeti_meat_slice_smelting (+1)
+item	twilightdelight:red_thread_pasta	Red Thread Pasta	nutrition 12, saturation 19.2	recipe farmersdelight:cooking×1 [twilightdelight:cooking/red_thread_pasta]
+item	twilightdelight:redcanp	Redcanp	nutrition 6, saturation 7.2
+item	twilightdelight:refreshing_ice_cream	Refreshing Ice Cream	nutrition 6, saturation 4.8	recipe crafting_shapeless×1 [twilightdelight:refreshing_ice_cream]	2: ars_unification:crush/oritech/pulverizer/biobasic, not_enough_glyphs:glyph_feed
+item	twilightdelight:regret_soup	Regret Soup	nutrition 8, saturation 11.2	recipe farmersdelight:cooking×1 [twilightdelight:cooking/regret_soup]
+item	twilightdelight:saucy_grilled_naga_block	Saucy Grilled Naga Block		recipe crafting_shaped×1 [twilightdelight:saucy_grilled_naga_block]; mined twilightdelight:saucy_grilled_naga_block
+item	twilightdelight:skyberry_jelly	Skyberry Jelly	nutrition 4, saturation 3.2	recipe farmersdelight:cooking×1 [twilightdelight:cooking/skyberry_jelly]	2: ars_unification:crush/oritech/pulverizer/biobasic, not_enough_glyphs:glyph_feed
+item	twilightdelight:slime_wafer	Slime Wafer	nutrition 9, saturation 10.8	recipe crafting_shaped×1 [twilightdelight:slime_wafer]	2: ars_unification:crush/oritech/pulverizer/biobasic, not_enough_glyphs:glyph_feed
+item	twilightdelight:sorting_cabinet	Sorting Cabinet		recipe crafting_shaped×1 [twilightdelight:sorting_cabinet]; mined twilightdelight:sorting_cabinet
+item	twilightdelight:steeleaf_knife	Steeleaf Knife	durability 131, attack_damage +3.5 mainhand, attack_speed -2 mainhand, epicfight_poise:poise_damage +75 mainhand, epicfight_poise:stance_damage +6 mainhand	recipe crafting_shaped×1 [twilightdelight:steeleaf_knife]
+item	twilightdelight:stingberry_jelly	Stingberry Jelly	nutrition 4, saturation 3.2	recipe farmersdelight:cooking×1 [twilightdelight:cooking/stingberry_jelly]	2: ars_unification:crush/oritech/pulverizer/biobasic, not_enough_glyphs:glyph_feed
+item	twilightdelight:stuffed_crab_claw	Stuffed Crab Claw	nutrition 8, saturation 9.6	recipe farmersdelight:cooking×1 [twilightdelight:cooking/stuffed_crab_claw]
+item	twilightdelight:tear_drink	Tear Drink	nutrition 1, saturation 0	recipe farmersdelight:cooking×1 [twilightdelight:cooking/tear_drink]
+item	twilightdelight:teardrop_sword	Teardrop Sword	durability 1536, attack_damage +8 mainhand, attack_speed -2.4 mainhand, epicfight_poise:poise_damage +110 mainhand, epicfight_poise:stance_damage +6 mainhand	recipe smithing_transform×1 [twilightdelight:teardrop_sword]
+item	twilightdelight:thickcut_ghast_fries	Thickcut Ghast Fries	nutrition 10, saturation 16	recipe farmersdelight:cooking×1 [twilightdelight:cooking/thickcut_ghast_fries]
+item	twilightdelight:thorn_rose_tea	Thorn Rose Tea	nutrition 4, saturation 2	recipe farmersdelight:cooking×1 [twilightdelight:cooking/thorn_rose_tea]
+item	twilightdelight:thousand_plant_stew	Thousand Plant Stew	nutrition 10, saturation 12	recipe farmersdelight:cooking×1 [twilightdelight:cooking/thousand_plant_stew]
+item	twilightdelight:time_cabinet	Time Cabinet		recipe crafting_shaped×1 [twilightdelight:time_cabinet]; mined twilightdelight:time_cabinet
+item	twilightdelight:tomato_sauce_113	Tomato Sauce 113	nutrition 6, saturation 14.4	recipe crafting_shapeless×1 [twilightdelight:tomato_sauce_113]
+item	twilightdelight:tomb_of_the_phantom	Tomb of the Phantom	nutrition 10, saturation 16	recipe farmersdelight:cooking×1 [twilightdelight:cooking/tomb_of_the_phantom]
+item	twilightdelight:torchberries_crate	Torchberries Crate		recipe crafting_shaped×1 [twilightdelight:torchberries_crate]; mined twilightdelight:torchberries_crate	1: twilightdelight:torchberries_from_torchberries_crate
+item	twilightdelight:torchberry_cake	Torchberry Cake		recipe crafting_shaped×1, crafting_shapeless×1 [twilightdelight:neapolitan/torchberry_cake (+1)]	2: ars_unification:cut/twilightdelight/neapolitan/torchberry_cake_slice, twilightdelight:neapolitan/torchberry_cake_slice
+item	twilightdelight:torchberry_cake_slice	Torchberry Cake Slice	nutrition 1, saturation 0.2	recipe ars_unification:cut×1, farmersdelight:cutting×1 [ars_unification:cut/twilightdelight/neapolitan/torchberry_cake_slice (+1)]; mined twilightdelight:torchberry_cake	3: ars_unification:crush/oritech/pulverizer/biobasic, not_enough_glyphs:glyph_feed (+1)
+item	twilightdelight:torchberry_cookie	Torchberry Cookie	nutrition 2, saturation 0.8	recipe crafting_shaped×1 [twilightdelight:torchberry_cookie]	2: ars_unification:crush/oritech/pulverizer/biobasic, not_enough_glyphs:glyph_feed
+item	twilightdelight:torchberry_ice_cream	Torchberry Ice Cream	nutrition 6, saturation 4.8	recipe crafting_shapeless×1 [twilightdelight:neapolitan/torchberry_ice_cream]	4: ars_unification:crush/oritech/pulverizer/biobasic, not_enough_glyphs:glyph_feed (+2)
+item	twilightdelight:torchberry_juice	Torchberry Juice	nutrition 4, saturation 2	recipe farmersdelight:cooking×1 [twilightdelight:cooking/torchberry_juice]
+item	twilightdelight:torchberry_milkshake	Torchberry Milkshake	nutrition 3, saturation 3.6	recipe crafting_shapeless×2 [twilightdelight:neapolitan/torchberry_milkshake (+1)]	2: ars_unification:crush/oritech/pulverizer/biobasic, not_enough_glyphs:glyph_feed
+item	twilightdelight:torchberry_pie	Torchberry Pie		recipe crafting_shaped×2 [twilightdelight:torchberry_pie (+1)]	2: ars_unification:cut/twilightdelight/torchberry_pie_slice, twilightdelight:torchberry_pie_slice
+item	twilightdelight:torchberry_pie_slice	Torchberry Pie Slice	nutrition 3, saturation 1.8	recipe ars_unification:cut×1, farmersdelight:cutting×1 [ars_unification:cut/twilightdelight/torchberry_pie_slice (+1)]; mined twilightdelight:torchberry_pie	3: ars_unification:crush/oritech/pulverizer/biobasic, not_enough_glyphs:glyph_feed (+1)
+item	twilightdelight:torchberry_venison_sandwich	Torchberry Venison Sandwich	nutrition 10, saturation 16	recipe crafting_shapeless×1 [twilightdelight:torchberry_venison_sandwich]
+item	twilightdelight:transformation_cabinet	Transformation Cabinet		recipe crafting_shaped×1 [twilightdelight:transformation_cabinet]; mined twilightdelight:transformation_cabinet
+item	twilightdelight:twilight_cake	Twilight Cake		recipe crafting_shaped×1, crafting_shapeless×1 [twilightdelight:twilight_cake (+1)]	2: ars_unification:cut/twilightdelight/twilight_cake_slice, twilightdelight:twilight_cake_slice
+item	twilightdelight:twilight_cake_slice	Twilight Cake Slice	nutrition 2, saturation 1.2	recipe ars_unification:cut×1, farmersdelight:cutting×1 [ars_unification:cut/twilightdelight/twilight_cake_slice (+1)]; mined twilightdelight:twilight_cake	3: ars_unification:crush/oritech/pulverizer/biobasic, not_enough_glyphs:glyph_feed (+1)
+item	twilightdelight:twilight_ice_cream	Twilight Ice Cream	nutrition 6, saturation 4.8	recipe crafting_shapeless×1 [twilightdelight:twilight_ice_cream]	2: ars_unification:crush/oritech/pulverizer/biobasic, not_enough_glyphs:glyph_feed
+item	twilightdelight:twilight_oak_cabinet	Twilight Oak Cabinet		recipe crafting_shaped×1 [twilightdelight:twilight_oak_cabinet]; mined twilightdelight:twilight_oak_cabinet
+item	twilightdelight:twilight_rich_soil	Twilight Rich Soil		mined twilightdelight:twilight_rich_soil, twilightdelight:twilight_rich_soil_farmland
+item	twilightdelight:twilight_rich_soil_farmland	Twilight Rich Soil Farmland
+item	twilightdelight:twilight_salad	Twilight Salad	nutrition 8, saturation 9.6	recipe crafting_shapeless×1 [twilightdelight:twilight_salad]
+item	twilightdelight:twilight_spring	Twilight Spring	nutrition 0, saturation 0	recipe crafting_shapeless×1 [twilightdelight:twilight_spring]
+item	twilightdelight:velvet_antler_slice	Velvet Antler Slice	nutrition 2, saturation 1.2	recipe ars_unification:cut×1, farmersdelight:cutting×1 [ars_unification:cut/twilightdelight/cutting/velvet_antler_slice (+1)]	1: twilightdelight:cooking/velvet_antler_stewed_chicken_soup
+item	twilightdelight:velvet_antler_stewed_chicken_soup	Velvet Antler Stewed Chicken Soup	nutrition 10, saturation 16	recipe farmersdelight:cooking×1 [twilightdelight:cooking/velvet_antler_stewed_chicken_soup]
+item	twilightdelight:witchcraft_bone	Witchcraft Bone		recipe ars_unification:cut×1, farmersdelight:cutting×1 [ars_unification:cut/twilightdelight/cutting/lich_trophy (+1)]	6: twilightdelight:cooking/witchcraft_bone_broth, twilightdelight:scepter_duplicate_fortification (+4)
+item	twilightdelight:witchcraft_bone_broth	Witchcraft Bone Broth	nutrition 8, saturation 11.2	recipe farmersdelight:cooking×1 [twilightdelight:cooking/witchcraft_bone_broth]	1: twilightdelight:cooking/chaos_stew_block
+item	twilightdelight:witchcraft_bone_meal	Witchcraft Bone Meal		recipe crafting_shapeless×1 [twilightdelight:witchcraft_bone_meal]	2: twilightdelight:cooking/chaos_ink_drink, twilightdelight:magic_cake_scroll
+item	twilightdelight:wrought_iron_sword	Wrought Iron Sword	durability 250, attack_damage +7 mainhand, attack_speed -2.4 mainhand, entity_interaction_range +1 mainhand, epicfight_poise:poise_damage +110 mainhand, epicfight_poise:stance_damage +6 mainhand, entity_interaction_range +0 mainhand	recipe crafting_shaped×1 [twilightdelight:wrought_iron_sword]
+item	twilightdelight:yeti_borscht	Yeti Borscht		recipe farmersdelight:cooking×1 [twilightdelight:cooking/yeti_borscht]; mined twilightdelight:yeti_borscht
+item	twilightdelight:yeti_meat_stew	Yeti Meat Stew	nutrition 12, saturation 19.2	recipe farmersdelight:cooking×1 [twilightdelight:cooking/yeti_meat_stew]
+item	twilightdelight:yeti_pemmican	Yeti Pemmican	nutrition 4, saturation 6.4	recipe farmersdelight:cooking×1 [twilightdelight:cooking/yeti_pemmican]
+item	twilightdelight:yeti_shredded_meat_hand_pulled_rice	Yeti Shredded Meat Hand Pulled Rice	nutrition 12, saturation 19.2	recipe farmersdelight:cooking×1 [twilightdelight:cooking/yeti_shredded_meat_hand_pulled_rice]
+item	twilightdelight:yeti_wrap	Yeti Wrap	nutrition 10, saturation 16	recipe crafting_shapeless×1 [twilightdelight:yeti_wrap]

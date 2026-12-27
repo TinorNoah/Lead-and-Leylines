@@ -20,7 +20,6 @@
     "when": "position",
     "dimension": "minecraft:overworld",
     "mod": [
-      "armedskeletons",
       "born_in_chaos_v1",
       "tacz_bandits"
     ],

@@ -1,0 +1,5 @@
+kind	id	name	stats	obtain	used_in
+effect	epicfight_poise:hyper_armor	Hyper Armor
+effect	epicfight_poise:too_heavy_gear	Too Heavy Gear
+item	epicfight_poise:poise_ring	Bull-Goat Ring
+skill	epicfight_poise:light_roll	Light Roll		registry epicfight:skill

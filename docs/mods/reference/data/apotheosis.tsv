@@ -1,0 +1,214 @@
+kind	id	name	stats	obtain	used_in
+affix	apotheosis:armor/attribute/adamantine			data file
+affix	apotheosis:armor/attribute/aquatic			data file
+affix	apotheosis:armor/attribute/blessed			data file
+affix	apotheosis:armor/attribute/elastic			data file
+affix	apotheosis:armor/attribute/fireproof			data file
+affix	apotheosis:armor/attribute/fortunate			data file
+affix	apotheosis:armor/attribute/gravitational			data file
+affix	apotheosis:armor/attribute/ironforged			data file
+affix	apotheosis:armor/attribute/oxygenated			data file
+affix	apotheosis:armor/attribute/spiritual			data file
+affix	apotheosis:armor/attribute/stalwart			data file
+affix	apotheosis:armor/attribute/steel_touched			data file
+affix	apotheosis:armor/attribute/timekeeping			data file
+affix	apotheosis:armor/attribute/unbound			data file
+affix	apotheosis:armor/attribute/windswept			data file
+affix	apotheosis:armor/attribute/winged			data file
+affix	apotheosis:armor/dmg_reduction/blast_forged			data file
+affix	apotheosis:armor/dmg_reduction/blockading			data file
+affix	apotheosis:armor/dmg_reduction/deflective			data file
+affix	apotheosis:armor/dmg_reduction/feathery			data file
+affix	apotheosis:armor/dmg_reduction/grounded			data file
+affix	apotheosis:armor/dmg_reduction/runed			data file
+affix	apotheosis:armor/mob_effect/blinding			data file
+affix	apotheosis:armor/mob_effect/bolstering			data file
+affix	apotheosis:armor/mob_effect/bursting			data file
+affix	apotheosis:armor/mob_effect/nimble			data file
+affix	apotheosis:armor/mob_effect/revitalizing			data file
+affix	apotheosis:boots/ability/steadfast			data file
+affix	apotheosis:boots/ability/surefooted			data file
+affix	apotheosis:boots/ability/unhurried			data file
+affix	apotheosis:breaker/ability/enlightened			data file
+affix	apotheosis:breaker/ability/sandforming			data file
+affix	apotheosis:breaker/ability/stoneforming			data file
+affix	apotheosis:breaker/ability/supermassive			data file
+affix	apotheosis:breaker/attribute/destructive			data file
+affix	apotheosis:breaker/attribute/experienced			data file
+affix	apotheosis:breaker/attribute/lengthy			data file
+affix	apotheosis:breaker/attribute/submerged			data file
+affix	apotheosis:breaker/effect/omnetic			data file
+affix	apotheosis:breaker/effect/radial			data file
+affix	apotheosis:breaker/enchantment/prosperous			data file
+affix	apotheosis:breaker/mob_effect/spelunkers			data file
+affix	apotheosis:breaker/mob_effect/swift			data file
+affix	apotheosis:generic/attribute/lucky			data file
+affix	apotheosis:generic/telepathic			data file
+affix	apotheosis:melee/attribute/berserking			data file
+affix	apotheosis:melee/attribute/forceful			data file
+affix	apotheosis:melee/attribute/giant_slaying			data file
+affix	apotheosis:melee/attribute/glacial			data file
+affix	apotheosis:melee/attribute/graceful			data file
+affix	apotheosis:melee/attribute/infernal			data file
+affix	apotheosis:melee/attribute/intricate			data file
+affix	apotheosis:melee/attribute/lacerating			data file
+affix	apotheosis:melee/attribute/lengthy			data file
+affix	apotheosis:melee/attribute/murderous			data file
+affix	apotheosis:melee/attribute/piercing			data file
+affix	apotheosis:melee/attribute/vampiric			data file
+affix	apotheosis:melee/attribute/violent			data file
+affix	apotheosis:melee/cleaving			data file
+affix	apotheosis:melee/executing			data file
+affix	apotheosis:melee/festive			data file
+affix	apotheosis:melee/mob_effect/bloodletting			data file
+affix	apotheosis:melee/mob_effect/caustic			data file
+affix	apotheosis:melee/mob_effect/elusive			data file
+affix	apotheosis:melee/mob_effect/omniscient			data file
+affix	apotheosis:melee/mob_effect/sophisticated			data file
+affix	apotheosis:melee/mob_effect/weakening			data file
+affix	apotheosis:melee/thunderstruck			data file
+affix	apotheosis:ranged/attribute/agile			data file
+affix	apotheosis:ranged/attribute/elven			data file
+affix	apotheosis:ranged/attribute/streamlined			data file
+affix	apotheosis:ranged/attribute/windswept			data file
+affix	apotheosis:ranged/enchantment/prosperous			data file
+affix	apotheosis:ranged/magical			data file
+affix	apotheosis:ranged/mob_effect/acidic			data file
+affix	apotheosis:ranged/mob_effect/blighted			data file
+affix	apotheosis:ranged/mob_effect/deathbound			data file
+affix	apotheosis:ranged/mob_effect/ensnaring			data file
+affix	apotheosis:ranged/mob_effect/fleeting			data file
+affix	apotheosis:ranged/mob_effect/grievous			data file
+affix	apotheosis:ranged/mob_effect/ivy_laced			data file
+affix	apotheosis:ranged/mob_effect/shulkers			data file
+affix	apotheosis:ranged/spectral			data file
+affix	apotheosis:shears/effect/gardening			data file
+affix	apotheosis:shears/effect/leafforming			data file
+affix	apotheosis:shield/attribute/ironforged			data file
+affix	apotheosis:shield/attribute/stalwart			data file
+affix	apotheosis:shield/attribute/steel_touched			data file
+affix	apotheosis:shield/catalyzing			data file
+affix	apotheosis:shield/mob_effect/devilish			data file
+affix	apotheosis:shield/mob_effect/galvanizing			data file
+affix	apotheosis:shield/mob_effect/reinforcing			data file
+affix	apotheosis:shield/mob_effect/venomous			data file
+affix	apotheosis:shield/mob_effect/withering			data file
+affix	apotheosis:shield/psychic			data file
+affix	apotheosis:shield/retreating			data file
+affix	apotheosis:weapon/attribute/nullifying			data file
+affix	apotheosis:weapon/attribute/runebreaking			data file
+affix	apotheosis:weapon/attribute/shredding			data file
+block	apotheosis:boss_spawner	Caged Invader	hardness -1
+entity-other	apotheosis:tiered_gateway	entity.apotheosis.tiered_gateway	misc
+gateway	apotheosis:endless_invader			data file
+gateway	apotheosis:tiered/ascent			data file
+gateway	apotheosis:tiered/frontier			data file
+gateway	apotheosis:tiered/pinnacle			data file
+gateway	apotheosis:tiered/summit			data file
+gem	apotheosis:core/ballast			data file
+gem	apotheosis:core/brawlers			data file
+gem	apotheosis:core/breach			data file
+gem	apotheosis:core/combatant			data file
+gem	apotheosis:core/guardian			data file
+gem	apotheosis:core/lightning			data file
+gem	apotheosis:core/lunar			data file
+gem	apotheosis:core/samurai			data file
+gem	apotheosis:core/slipstream			data file
+gem	apotheosis:core/solar			data file
+gem	apotheosis:core/splendor			data file
+gem	apotheosis:core/tyrannical			data file
+gem	apotheosis:core/warlord			data file
+gem	apotheosis:overworld/earth			data file
+gem	apotheosis:overworld/royalty			data file
+gem	apotheosis:overworld/verdant_ruin			data file
+gem	apotheosis:the_end/endersurge			data file
+gem	apotheosis:the_end/mageslayer			data file
+gem	apotheosis:the_nether/blood_lord			data file
+gem	apotheosis:the_nether/inferno			data file
+gem	apotheosis:the_nether/molten_breach			data file
+gem	apotheosis:twilight/forest			data file
+gem	apotheosis:twilight/queen			data file
+invader	apotheosis:overworld/bogged			data file
+invader	apotheosis:overworld/bogged_in_wet			data file
+invader	apotheosis:overworld/breeze			data file
+invader	apotheosis:overworld/enderman			data file
+invader	apotheosis:overworld/husk			data file
+invader	apotheosis:overworld/husk_in_dry			data file
+invader	apotheosis:overworld/skeleton			data file
+invader	apotheosis:overworld/stray			data file
+invader	apotheosis:overworld/stray_in_cold			data file
+invader	apotheosis:overworld/vindicator			data file
+invader	apotheosis:overworld/wolf			data file
+invader	apotheosis:overworld/zombie			data file
+invader	apotheosis:the_end/enderman			data file
+invader	apotheosis:the_end/endermite			data file
+invader	apotheosis:the_end/evoker			data file
+invader	apotheosis:the_end/phantom			data file
+invader	apotheosis:the_end/shulker			data file
+invader	apotheosis:the_nether/blaze			data file
+invader	apotheosis:the_nether/piglin			data file
+invader	apotheosis:the_nether/piglin_brute			data file
+invader	apotheosis:the_nether/wither_skeleton			data file
+invader	apotheosis:the_nether/zoglin			data file
+invader	apotheosis:the_nether/zombified_piglin			data file
+invader	apotheosis:twilight/carminite_golem			data file
+invader	apotheosis:twilight/goblin_knight			data file
+invader	apotheosis:twilight/helmet_crab			data file
+invader	apotheosis:twilight/kobold			data file
+invader	apotheosis:twilight/redcap			data file
+invader	apotheosis:twilight/redcap_sapper			data file
+invader	apotheosis:twilight/skeleton			data file
+invader	apotheosis:twilight/skeleton_druid			data file
+item	apotheosis:arcane_sands	Arcane Sands		recipe apotheosis:salvaging×1 [apotheosis:salvaging/affix_item/epic]	7: apotheosis:gateways/tiered/summit, apotheosis:gem_cutting/flawed (+5)
+item	apotheosis:ascent_spawner_upgrade_rune	Wayfarer's Spawner Upgrade Rune		recipe crafting_shaped×1 [apotheosis:ascent_spawner_upgrade_rune]	1: apotheosis:spawner_modifiers/tier/ascent
+item	apotheosis:augmenting_table	Augmenting Table		recipe crafting_shaped×1 [apotheosis:augmenting_table]; mined apotheosis:augmenting_table
+item	apotheosis:boss_summoner	Apothic Invader Summoner
+item	apotheosis:burning_spawner_rune	Rune of Immolation		recipe crafting_shaped×1 [apotheosis:burning_spawner_rune]	2: apotheosis:spawner_modifiers/_inverse/burning, apotheosis:spawner_modifiers/burning
+item	apotheosis:diamond_upgrade_smithing_template	Smithing Template		recipe crafting_shaped×1 [apotheosis:diamond_upgrade_smithing_template]	9: apotheosis:smithing/upgrade_golden_axe_to_diamond_axe, apotheosis:smithing/upgrade_golden_boots_to_diamond_boots (+7)
+item	apotheosis:echoing_spawner_rune	Rune of Echoes		recipe crafting_shaped×1 [apotheosis:echoing_spawner_rune]	2: apotheosis:spawner_modifiers/_inverse/echoing, apotheosis:spawner_modifiers/echoing
+item	apotheosis:ender_gem_case	Gem Case of House Fabergé		recipe apothic_enchanting:keep_nbt_infusion×1 [apotheosis:infusion/ender_gem_case]; mined apotheosis:ender_gem_case
+item	apotheosis:frontier_spawner_upgrade_rune	Frontiersman's Spawner Upgrade Rune		recipe crafting_shaped×1 [apotheosis:frontier_spawner_upgrade_rune]	1: apotheosis:spawner_modifiers/tier/frontier
+item	apotheosis:gem	item.apotheosis.gem		recipe apokinetics:frostwork×5, apokinetics:momentum×6, crafting_shapeless×1 [apokinetics:gem_conveyance (+11)]
+item	apotheosis:gem_case	Gem Case		recipe crafting_shaped×1 [apotheosis:gem_case]; mined apotheosis:gem_case	1: apotheosis:infusion/ender_gem_case
+item	apotheosis:gem_cutting_table	Gem Cutting Table		recipe crafting_shaped×1 [apotheosis:gem_cutting_table]; mined apotheosis:gem_cutting_table	1: apotheosis:gem_case
+item	apotheosis:gem_dust	Gem Dust		recipe apotheosis:salvaging×6 [apotheosis:salvaging/gem/chipped (+5)]	35: apokinetics:apokinetic_shard, apokinetics:apokinetic_shard_crafting (+33)
+item	apotheosis:gem_fused_slate	Gem-Fused Slate		recipe crafting_shaped×1 [apotheosis:gem_fused_slate]	9: apotheosis:diamond_upgrade_smithing_template, apotheosis:gold_upgrade_smithing_template (+7)
+item	apotheosis:god_fused_pearl	God-Fused Pearl		recipe apothic_enchanting:infusion×1 [apotheosis:god_fused_pearl]	1: apotheosis:raven_enchanting_table
+item	apotheosis:godforged_pearl	Godforged Pearl		recipe apotheosis:salvaging×1 [apotheosis:salvaging/affix_item/mythic]	11: apotheosis:augmenting_table, apotheosis:gateways/tiered/pinnacle (+9)
+item	apotheosis:gold_upgrade_smithing_template	Smithing Template		recipe crafting_shaped×1 [apotheosis:gold_upgrade_smithing_template]	9: apotheosis:smithing/upgrade_iron_axe_to_golden_axe, apotheosis:smithing/upgrade_iron_boots_to_golden_boots (+7)
+item	apotheosis:ignore_conditions_spawner_rune	Rune of Defiance		recipe crafting_shaped×1 [apotheosis:ignore_conditions_spawner_rune]	2: apotheosis:spawner_modifiers/_inverse/ignore_conditions, apotheosis:spawner_modifiers/ignore_conditions
+item	apotheosis:ignore_light_spawner_rune	Rune of Perpetual Twilight		recipe crafting_shaped×1 [apotheosis:ignore_light_spawner_rune]	2: apotheosis:spawner_modifiers/_inverse/ignore_light, apotheosis:spawner_modifiers/ignore_light
+item	apotheosis:ignore_players_spawner_rune	Rune of Solitude		recipe crafting_shaped×1 [apotheosis:ignore_players_spawner_rune]	2: apotheosis:spawner_modifiers/_inverse/ignore_players, apotheosis:spawner_modifiers/ignore_players
+item	apotheosis:infused_spawner_rune	Infused Spawner Rune		recipe apothic_enchanting:infusion×1 [apotheosis:infused_spawner_rune]	6: apotheosis:echoing_spawner_rune, apotheosis:ignore_conditions_spawner_rune (+4)
+item	apotheosis:initial_health_spawner_rune	Rune of Debilitation		recipe crafting_shaped×1 [apotheosis:initial_health_spawner_rune]	2: apotheosis:spawner_modifiers/_inverse/initial_health, apotheosis:spawner_modifiers/initial_health
+item	apotheosis:iron_upgrade_smithing_template	Smithing Template		recipe crafting_shaped×1 [apotheosis:iron_upgrade_smithing_template]	9: apotheosis:smithing/upgrade_chainmail_boots_to_iron_boots, apotheosis:smithing/upgrade_chainmail_chestplate_to_iron_chestplate (+7)
+item	apotheosis:luminous_crystal_shard	Luminous Crystal Shard		recipe apotheosis:salvaging×1 [apotheosis:salvaging/affix_item/rare]	8: apotheosis:ascent_spawner_upgrade_rune, apotheosis:diamond_upgrade_smithing_template (+6)
+item	apotheosis:music_disc_flash	Music Disc		loot apotheosis:entity/rare_boss_drops
+item	apotheosis:music_disc_glimmer	Music Disc		loot apotheosis:entity/rare_boss_drops
+item	apotheosis:music_disc_shimmer	Music Disc		loot apotheosis:entity/rare_boss_drops
+item	apotheosis:mysterious_scrap_metal	Mysterious Scrap Metal		recipe apotheosis:salvaging×1 [apotheosis:salvaging/affix_item/common]	6: apotheosis:gem_cutting/chipped, apotheosis:gem_cutting/cracked (+4)
+item	apotheosis:no_ai_spawner_rune	Rune of Stupor		recipe crafting_shaped×1 [apotheosis:no_ai_spawner_rune]	2: apotheosis:spawner_modifiers/_inverse/no_ai, apotheosis:spawner_modifiers/no_ai
+item	apotheosis:pinnacle_spawner_upgrade_rune	Thundering Spawner Upgrade Rune		recipe crafting_shaped×1 [apotheosis:pinnacle_spawner_upgrade_rune]	1: apotheosis:spawner_modifiers/tier/pinnacle
+item	apotheosis:potion_charm	Invalid Potion Charm	durability 1
+item	apotheosis:redstone_control_spawner_rune	Rune of Control		recipe crafting_shaped×1 [apotheosis:redstone_control_spawner_rune]	2: apotheosis:spawner_modifiers/_inverse/redstone_control, apotheosis:spawner_modifiers/redstone_control
+item	apotheosis:reforging_table	Reforging Table		recipe crafting_shaped×1 [apotheosis:reforging_table]; mined apotheosis:reforging_table	5: apotheosis:reforging/common, apotheosis:reforging/epic (+3)
+item	apotheosis:salvaging_table	Salvaging Table		recipe crafting_shaped×1 [apotheosis:salvaging_table]; mined apotheosis:salvaging_table
+item	apotheosis:sigil_of_enhancement	Sigil of Enhancement		recipe crafting_shaped×1 [apotheosis:sigil_of_enhancement]
+item	apotheosis:sigil_of_malice	Sigil of Malice			2: apotheosis:gateways/tiered/pinnacle, apotheosis:summit_spawner_upgrade_rune
+item	apotheosis:sigil_of_rebirth	Sigil of Rebirth		recipe crafting_shaped×1 [apotheosis:sigil_of_rebirth]
+item	apotheosis:sigil_of_socketing	Sigil of Socketing		recipe crafting_shaped×1 [apotheosis:sigil_of_socketing]	2: apotheosis:ascent_spawner_upgrade_rune, apotheosis:sigil_add_sockets
+item	apotheosis:sigil_of_supremacy	Sigil of Supremacy
+item	apotheosis:sigil_of_unnaming	Sigil of Unnaming		recipe crafting_shaped×1 [apotheosis:sigil_of_unnaming]
+item	apotheosis:sigil_of_withdrawal	Sigil of Withdrawal		recipe crafting_shaped×1 [apotheosis:sigil_of_withdrawal]
+item	apotheosis:silent_spawner_rune	Rune of Silence		recipe crafting_shaped×1 [apotheosis:silent_spawner_rune]	2: apotheosis:spawner_modifiers/_inverse/silent, apotheosis:spawner_modifiers/silent
+item	apotheosis:simple_reforging_table	Simple Reforging Table		recipe crafting_shaped×1 [apotheosis:simple_reforging_table]; mined apotheosis:simple_reforging_table	4: apotheosis:reforging/common, apotheosis:reforging/rare (+2)
+item	apotheosis:spawn_range_spawner_rune	Rune of Spawning Range		recipe crafting_shaped×1 [apotheosis:spawn_range_spawner_rune]	2: apotheosis:spawner_modifiers/_inverse/spawn_range, apotheosis:spawner_modifiers/spawn_range
+item	apotheosis:spawner_chain	Spawner Chain		loot apothic_spawners:gameplay/unstable_spawner	1: apotheosis:spawner_rune
+item	apotheosis:spawner_rune	Spawner Rune		recipe crafting_shaped×1 [apotheosis:spawner_rune]	10: apotheosis:ascent_spawner_upgrade_rune, apotheosis:burning_spawner_rune (+8)
+item	apotheosis:summit_spawner_upgrade_rune	Mountaineer's Spawner Upgrade Rune		recipe crafting_shaped×1 [apotheosis:summit_spawner_upgrade_rune]	1: apotheosis:spawner_modifiers/tier/summit
+item	apotheosis:timeworn_fabric	Timeworn Fabric		recipe apotheosis:salvaging×1 [apotheosis:salvaging/affix_item/uncommon]	7: apotheosis:frontier_spawner_upgrade_rune, apotheosis:gem_cutting/chipped (+5)
+item	apotheosis:youthful_spawner_rune	Rune of Youth		recipe crafting_shaped×1 [apotheosis:youthful_spawner_rune]	2: apotheosis:spawner_modifiers/_inverse/youthful, apotheosis:spawner_modifiers/youthful
+structure	apotheosis:tower_leaf		minecraft:jigsaw, surface_structures	apotheosis:towers spacing 52/36; 35 biomes: ars_elemental:cascading_forest, ars_elemental:flourishing_forest, biomeswevegone:bayou (+32)
+structure	apotheosis:tower_main		minecraft:jigsaw, surface_structures	apotheosis:towers spacing 52/36; 109 biomes: ars_elemental:blazing_forest, ars_elemental:cascading_forest, ars_elemental:flashing_forest (+106)
+structure	apotheosis:tower_sand		minecraft:jigsaw, surface_structures	apotheosis:towers spacing 52/36; 40 biomes: biomeswevegone:araucaria_savanna, biomeswevegone:atacama_outback, biomeswevegone:baobab_savanna (+37)
+structure	apotheosis:tower_spruce		minecraft:jigsaw, surface_structures	apotheosis:towers spacing 52/36; 50 biomes: biomeswevegone:eroded_borealis, biomeswevegone:frosted_taiga, biomeswevegone:howling_peaks (+47)

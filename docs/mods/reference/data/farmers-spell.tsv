@@ -1,0 +1,129 @@
+kind	id	name	stats	obtain	used_in
+block	farmers_spell:bad_apple	block.farmers_spell.bad_apple	hardness 0
+block	farmers_spell:fufu	Fufu	hardness 0.2
+block	farmers_spell:ice_egg_bush	Frost Egg Bush	hardness 0
+effect	farmers_spell:claw_break	Crippled Claw
+effect	farmers_spell:cleanse	Cleansed
+effect	farmers_spell:druid_heal	Druidic Mending
+effect	farmers_spell:frost_shield	Frostveil
+effect	farmers_spell:golden_armor	Smoke-Quenched Golden Plate
+effect	farmers_spell:holy_spirit_oil	Sanctified Coating
+effect	farmers_spell:magical_ingredient	Enchanted Ingredient
+effect	farmers_spell:seal_oil	Sealing Grease
+entity	farmers_spell:bad_apple	Wicked Apple	misc, health 100, armor 10
+entity	farmers_spell:foodgeist	Foodgeist	creature, health 20
+entity-other	farmers_spell:butter_projectile	Sanctified Butter	misc
+entity-other	farmers_spell:chaos_slash	entity.farmers_spell.chaos_slash	misc
+entity-other	farmers_spell:pan	Frying Pan	misc
+entity-other	farmers_spell:preserve_circle_aoe	Brining Aura	misc
+item	farmers_spell:affinity_ring_glutton	Gluttonous Bond Ring		recipe crafting_shaped×1 [farmers_spell:affinity_ring_glutton]
+item	farmers_spell:alchemist_pot	Arcane Cooking Pot		recipe crafting_shaped×1 [farmers_spell:alchemist_pot]; mined farmers_spell:alchemist_pot
+item	farmers_spell:amethyst_beetroot	Amethyst Beetroot	nutrition 6, saturation 2.4	recipe botanypots:crop×1, crafting_shapeless×1 [botanypots:farmers_spell/crop/amethyst_beetroot_seeds (+1)]; mined farmers_spell:amethyst_beetroot	9: botanypots:farmers_spell/crop/amethyst_beetroot_seeds, farmers_spell:alchemist_cauldron/amethyst_tequila (+7)
+item	farmers_spell:amethyst_beetroot_crate	Crate of Amethyst Beetroot		recipe crafting_shapeless×1 [farmers_spell:amethyst_beetroot_crate]; mined farmers_spell:amethyst_beetroot_crate	1: farmers_spell:amethyst_beetroot
+item	farmers_spell:amethyst_beetroot_seeds	Amethyst Beetroot Seeds		mined farmers_spell:amethyst_beetroot	3: botanypots:farmers_spell/crop/amethyst_beetroot_seeds, farmers_spell:alchemist_cooking/wsip_butter (+1)
+item	farmers_spell:amethyst_burger	Amethyst Burger	nutrition 20, saturation 32	recipe crafting_shapeless×1 [farmers_spell:amethyst_burger]
+item	farmers_spell:amethyst_mooncake	Amethyst Mooncake	nutrition 10, saturation 16	recipe farmers_spell:alchemist_cooking×1 [farmers_spell:alchemist_cooking/amethyst_mooncake]
+item	farmers_spell:amethyst_sugar	Amethyst Sugar	nutrition 6, saturation 7.2	recipe farmers_spell:alchemist_cooking×1 [farmers_spell:alchemist_cooking/amethyst_sugar]	12: farmers_spell:alchemist_cooking/amethyst_mooncake, farmers_spell:alchemist_cooking/ceric_cross_bun (+10)
+item	farmers_spell:amethyst_tequila	Amethyst Tequila	nutrition 0, saturation 0	recipe create:emptying×1, irons_spellbooks:alchemist_cauldron_brew×1, irons_spellbooks:alchemist_cauldron_empty×1 [farmers_spell:alchemist_cauldron/amethyst_tequila (+2)]	4: farmers_spell:alchemist_cauldron/empty_amethyst_tequila, farmers_spell:alchemist_cauldron/fill_amethyst_tequila (+2)
+item	farmers_spell:arcane_cocoa	Arcane Hot Cocoa	nutrition 0, saturation 0	recipe farmers_spell:alchemist_cooking×1 [farmers_spell:alchemist_cooking/arcane_cocoa]
+item	farmers_spell:blood_tofu	Crimson Tofu	nutrition 6, saturation 7.2	recipe farmers_spell:alchemist_cooking×1 [farmers_spell:alchemist_cooking/blood_tofu]	1: farmers_spell:alchemist_cooking/cinderous_hotpot
+item	farmers_spell:boreal_knife	Boreal Paring Knife	durability 2031, attack_damage +7 mainhand, attack_speed -2 mainhand, epicfight_poise:poise_damage +75 mainhand, epicfight_poise:stance_damage +6 mainhand	recipe crafting_shaped×1 [farmers_spell:boreal_knife]
+item	farmers_spell:bowl_of_glutton_hotchpotch	Bowl of Gluttonous Hodgepodge	nutrition 32, saturation 64		1: farmers_spell:affinity_ring_glutton
+item	farmers_spell:bowl_of_pumpkin_soup	Bowl of Oak-Skin Pumpkin Soup	nutrition 20, saturation 24
+item	farmers_spell:bowl_of_saingezi_chicken	Bowl of Sage Chicken	nutrition 30, saturation 60
+item	farmers_spell:butter_beer	Butter Beer	nutrition 0, saturation 0	recipe farmers_spell:alchemist_cooking×1 [farmers_spell:alchemist_cooking/butterbeer]
+item	farmers_spell:butter_potato	Sacred Cheese Baked Potato	nutrition 16, saturation 25.6	recipe farmers_spell:alchemist_cooking×1 [farmers_spell:alchemist_cooking/butter_potato]
+item	farmers_spell:catacombs_wine	Catacomb Wine	nutrition 0, saturation 0	recipe create:emptying×1, irons_spellbooks:alchemist_cauldron_brew×1, irons_spellbooks:alchemist_cauldron_empty×1 [farmers_spell:alchemist_cauldron/catacombs_wine (+2)]; loot farmers_spell:chests/catacombs_wine_loot	6: farmers_spell:alchemist_cauldron/empty_catacombs_wine, farmers_spell:alchemist_cauldron/fill_catacombs_wine (+4)
+item	farmers_spell:ceric_cross_bun	Shimmer Cross Bun	nutrition 12, saturation 19.2	recipe farmers_spell:alchemist_cooking×1 [farmers_spell:alchemist_cooking/ceric_cross_bun]
+item	farmers_spell:cherry_spoon	Cherrywood Ladle	attack_damage +3 mainhand, attack_speed -3 mainhand, irons_spellbooks:spell_power +10% mainhand, irons_spellbooks:cast_time_reduction +20% mainhand, irons_spellbooks:cooldown_reduction +10% mainhand, epicfight:stamina -3 mainhand, epicfight_poise:poise_damage +200 mainhand	recipe crafting_shaped×1 [farmers_spell:cherry_spoon]
+item	farmers_spell:chiseled_ember_block	Chiseled Ember Block		mined farmers_spell:chiseled_ember_block
+item	farmers_spell:cinderoous_ham	Cinder-Seared Ham	nutrition 24, saturation 36		1: farmers_spell:alchemist_cooking/glutton_hotchpotch
+item	farmers_spell:cinderous_hotpot	Cinder Spicy Hotpot	nutrition 24, saturation 36	recipe farmers_spell:alchemist_cooking×1 [farmers_spell:alchemist_cooking/cinderous_hotpot]
+item	farmers_spell:cinderous_stove	Cinder Hearth		recipe crafting_shaped×1 [farmers_spell:cinderous_stove]; mined farmers_spell:cinderous_stove
+item	farmers_spell:cleric_heart	Cleric's Heart	nutrition 4, saturation 0.8	recipe farmers_spell:alchemist_cooking×1 [farmers_spell:alchemist_cooking/cleric_heart]
+item	farmers_spell:decrepit_scrap	Tattered Scrap		recipe crafting_shapeless×1 [farmers_spell:decrepit_scrap]; loot farmers_spell:entities/citadel_keeper_loot	4: farmers_spell:cinderous_stove, farmers_spell:ember_bars (+2)
+item	farmers_spell:dragon_pizza	Dragon-Skin Blackhole Pizza	nutrition 32, saturation 51.2	recipe farmers_spell:alchemist_cooking×1 [farmers_spell:alchemist_cooking/dragon_pizza]
+item	farmers_spell:dragonskin_aspic	Dragon-Skin Aspic		recipe farmers_spell:alchemist_cooking×1 [farmers_spell:alchemist_cooking/dragonskin_aspic]; mined farmers_spell:dragonskin_aspic
+item	farmers_spell:dragonskin_aspic_slice	Slice of Dragon-Skin Aspic	nutrition 16, saturation 25.6
+item	farmers_spell:echoing_knife	Echo Dagger	durability 2031, attack_damage +7 mainhand, attack_speed -2 mainhand, epicfight_poise:poise_damage +75 mainhand, epicfight_poise:stance_damage +6 mainhand	recipe crafting_shaped×1 [farmers_spell:echoing_knife]
+item	farmers_spell:eden_apple_tart	Golden Eden Apple Tart		recipe crafting_shaped×1 [farmers_spell:eden_apple_tart]; mined farmers_spell:eden_apple_tart	2: ars_unification:cut/farmers_spell/cutting/goodberry_pie_slice, farmers_spell:cutting/goodberry_pie_slice
+item	farmers_spell:eden_apple_tart_slice	Slice of Golden Eden Apple Tart	nutrition 6, saturation 2.4	recipe ars_unification:cut×1, farmersdelight:cutting×1 [ars_unification:cut/farmers_spell/cutting/goodberry_pie_slice (+1)]; mined farmers_spell:eden_apple_tart
+item	farmers_spell:eden_baked_apple	Eden Baked Apple	nutrition 6, saturation 7.2	recipe farmers_spell:alchemist_cooking×1 [farmers_spell:alchemist_cooking/eden_baked_apple]
+item	farmers_spell:ember_bars	Ember Bars		recipe crafting_shaped×1 [farmers_spell:ember_bars]; mined farmers_spell:ember_bars
+item	farmers_spell:ember_block	Ember Block		recipe crafting_shaped×1 [farmers_spell:ember_block]; mined farmers_spell:ember_block	6: create_dragons_plus:sandpaper_polishing/farmers_spell/ember_block, farmers_spell:decrepit_scrap (+4)
+item	farmers_spell:ember_block_slab	Ember Slab		recipe crafting_shaped×1 [farmers_spell:ember_block_slab]; mined farmers_spell:ember_block_slab	1: farmers_spell:glyphed_ember_block
+item	farmers_spell:ember_pillar	Ember Pillar		recipe crafting_shaped×1 [farmers_spell:ember_pillar]; mined farmers_spell:ember_pillar
+item	farmers_spell:energized_candy	Charged Gummy Candy	nutrition 6, saturation 7.2	recipe farmers_spell:alchemist_cooking×1 [farmers_spell:alchemist_cooking/energized_candy]	1: farmers_spell:twilight_blade
+item	farmers_spell:energized_caramel	Charged Caramel	nutrition 4, saturation 4	recipe farmers_spell:alchemist_cooking×1 [farmers_spell:alchemist_cooking/energized_caramel]	4: farmers_spell:alchemist_cooking/energized_candy, farmers_spell:alchemist_cooking/mozhao (+2)
+item	farmers_spell:evasion_milk	Evasion Latte	nutrition 0, saturation 0	recipe farmers_spell:alchemist_cooking×1 [farmers_spell:alchemist_cooking/evasion_milk]
+item	farmers_spell:fired_ice_egg	Pan-Fried Frost Egg	nutrition 4, saturation 2.56	recipe farmers_spell:alchemist_cooking×1 [farmers_spell:alchemist_cooking/fired_ice_egg]	1: farmers_spell:frosted_tamago_sushi
+item	farmers_spell:foodgeist_cheese	Foodgeist Cheese	nutrition 6, saturation 7.2	recipe farmers_spell:alchemist_cooking×1 [farmers_spell:alchemist_cooking/foodgeist_cheese]; loot farmers_spell:gameplay/foodgeist_gift	6: farmers_spell:affinity_ring_glutton, farmers_spell:alchemist_cooking/dragon_pizza (+4)
+item	farmers_spell:foodgeist_ring	Foodgeist Ring		recipe crafting_shapeless×1 [farmers_spell:foodgeist_ring]	1: farmers_spell:affinity_ring_glutton
+item	farmers_spell:foodgeist_seasoning	Foodgeist Spice Vial		loot farmers_spell:gameplay/foodgeist_gift, irons_spellbooks:magic_items/all_focuses	6: farmers_spell:alchemist_cauldron/original_nectar, farmers_spell:alchemist_cooking/foodgeist_cheese (+4)
+item	farmers_spell:foodgeist_spawn_egg	Foodgeist Spawn Egg
+item	farmers_spell:frosted_ice_cream_bucket	Frost Ice Cream Bucket	nutrition 12, saturation 10.1	recipe farmers_spell:alchemist_cooking×1 [farmers_spell:alchemist_cooking/frosted_ice_cream_bucket]	2: farmers_spell:boreal_knife, farmers_spell:icebreaker_bread
+item	farmers_spell:frosted_shaved_ice	Frost Shaved Ice Cup	nutrition 6, saturation 4.32	recipe crafting_shapeless×1 [farmers_spell:frosted_shaved_ice]
+item	farmers_spell:frosted_tamago_sushi	Frosted Tamago Sushi	nutrition 14, saturation 27.4	recipe crafting_shapeless×1 [farmers_spell:frosted_tamago_sushi]
+item	farmers_spell:gilded_divine_sauce	Gilded Divine Sauce	nutrition 0, saturation 0	recipe farmers_spell:alchemist_cooking×1 [farmers_spell:alchemist_cooking/gilded_divine_sauce]	3: farmers_spell:alchemist_cooking/butter_potato, farmers_spell:alchemist_cooking/glided_divine_ice_cream (+1)
+item	farmers_spell:glided_divine_ice_cream	Gilded Divine Ice Cream	nutrition 6, saturation 5.04	recipe farmers_spell:alchemist_cooking×1 [farmers_spell:alchemist_cooking/glided_divine_ice_cream]	1: farmers_spell:holy_milkshake
+item	farmers_spell:glutton_hotchpotch	Gluttonous Hodgepodge		recipe farmers_spell:alchemist_cooking×1 [farmers_spell:alchemist_cooking/glutton_hotchpotch]; mined farmers_spell:glutton_hotchpotch
+item	farmers_spell:glutton_rune	Glutton Rune		recipe crafting_shaped×1 [farmers_spell:glutton_rune]	6: farmers_spell:foodgeist_ring, farmers_spell:gluttony_chef_apron (+4)
+item	farmers_spell:gluttony_chef_apron	Gluttonous Chef Apron	durability 592, armor +8 chest, armor_toughness +0 chest, irons_spellbooks:max_mana +125 chest, farmers_spell:gluttony_spell_power +10% chest, irons_spellbooks:spell_power +5% chest, epicfight:stamina -2.25 chest, epicfight_poise:poise +32 chest	recipe crafting_shapeless×1 [farmers_spell:gluttony_chef_apron]
+item	farmers_spell:gluttony_chef_boots	Gluttonous Chef Boots	durability 481, armor +3 feet, armor_toughness +0 feet, irons_spellbooks:max_mana +125 feet, farmers_spell:gluttony_spell_power +10% feet, irons_spellbooks:spell_power +5% feet, epicfight:stamina -0.75 feet, epicfight_poise:poise +12 feet	recipe crafting_shapeless×1 [farmers_spell:gluttony_chef_boots]
+item	farmers_spell:gluttony_chef_hat	Gluttonous Chef Hat	durability 407, armor +3 head, armor_toughness +0 head, irons_spellbooks:max_mana +125 head, farmers_spell:gluttony_spell_power +10% head, irons_spellbooks:spell_power +5% head, epicfight:stamina -0.75 head, epicfight_poise:poise +12 head	recipe crafting_shapeless×1 [farmers_spell:gluttony_chef_hat]
+item	farmers_spell:gluttony_chef_leggings	Gluttonous Chef Trousers	durability 555, armor +6 legs, armor_toughness +0 legs, irons_spellbooks:max_mana +125 legs, farmers_spell:gluttony_spell_power +10% legs, irons_spellbooks:spell_power +5% legs, epicfight:stamina -2.25 legs, epicfight_poise:poise +24 legs	recipe crafting_shapeless×1 [farmers_spell:gluttony_chef_leggings]
+item	farmers_spell:glyphed_ember_block	Glyphed Ember Block		recipe crafting_shaped×1 [farmers_spell:glyphed_ember_block]; mined farmers_spell:glyphed_ember_block
+item	farmers_spell:goodberry	Goodberry	nutrition 6, saturation 2.4	recipe crafting_shaped×1, crafting_shapeless×1 [farmers_spell:goodberry (+1)]	4: farmers_spell:alchemist_cooking/goodberry_juice, farmers_spell:alchemist_cooking/goodberry_muffin (+2)
+item	farmers_spell:goodberry_crate	Crate of Goodberries		recipe crafting_shapeless×1 [farmers_spell:goodberry_crate]; mined farmers_spell:goodberry_crate	1: farmers_spell:goodberry
+item	farmers_spell:goodberry_juice	Goodberry Juice	nutrition 0, saturation 0	recipe farmers_spell:alchemist_cooking×1 [farmers_spell:alchemist_cooking/goodberry_juice]
+item	farmers_spell:goodberry_muffin	Goodberry Muffin	nutrition 10, saturation 16	recipe farmers_spell:alchemist_cooking×1 [farmers_spell:alchemist_cooking/goodberry_muffin]
+item	farmers_spell:goodberry_pie	Goodberry Pie		recipe crafting_shaped×1 [farmers_spell:goodberry_pie]; mined farmers_spell:goodberry_pie	2: ars_unification:cut/farmers_spell/cutting/eden_apple_tart_slice, farmers_spell:cutting/eden_apple_tart_slice
+item	farmers_spell:goodberry_pie_slice	Slice of Goodberry Pie	nutrition 6, saturation 2.4	recipe ars_unification:cut×1, farmersdelight:cutting×1 [ars_unification:cut/farmers_spell/cutting/eden_apple_tart_slice (+1)]; mined farmers_spell:goodberry_pie
+item	farmers_spell:gospel	Gospel Butterknife	durability 250, attack_damage +3.5 mainhand, attack_speed -2 mainhand, epicfight_poise:poise_damage +75 mainhand, epicfight_poise:stance_damage +6 mainhand	recipe crafting_shapeless×1 [farmers_spell:gospel]
+item	farmers_spell:grow_knife	Harvest Sickle	durability 2031, attack_damage +0 mainhand, attack_speed -1 mainhand, epicfight_poise:poise_damage +50 mainhand, epicfight_poise:stance_damage +4 mainhand	recipe crafting_shaped×1 [farmers_spell:grow_knife]
+item	farmers_spell:hell_knife	Inferno Chef's Blade	durability 2031, attack_damage +7 mainhand, attack_speed -2 mainhand, epicfight_poise:poise_damage +75 mainhand, epicfight_poise:stance_damage +6 mainhand	loot farmers_spell:chests/hell_knife_loot
+item	farmers_spell:hogskin_sausage	Hogskin Sausage	nutrition 20, saturation 30	recipe farmers_spell:alchemist_cooking×1 [farmers_spell:alchemist_cooking/hogskin_sausage]
+item	farmers_spell:hogskin_slice	Sliced Hogskin		recipe ars_unification:cut×1, farmersdelight:cutting×1 [ars_unification:cut/farmers_spell/cutting/hogskin_slice (+1)]	2: farmers_spell:alchemist_cooking/hogskin_sausage, farmers_spell:alchemist_pot
+item	farmers_spell:holy_milkshake	Holy Milkshake	nutrition 6, saturation 4.32	recipe crafting_shapeless×1 [farmers_spell:holy_milkshake]
+item	farmers_spell:ice_venom_wine	Spiderfang Ice Wine	nutrition 0, saturation 0	recipe create:emptying×1, irons_spellbooks:alchemist_cauldron_brew×1, irons_spellbooks:alchemist_cauldron_empty×1 [farmers_spell:alchemist_cauldron/empty_ice_venom_wine (+2)]	3: farmers_spell:alchemist_cauldron/empty_ice_venom_wine, farmers_spell:alchemist_cauldron/fill_ice_venom_wine (+1)
+item	farmers_spell:icebergcream	Iceberg Cream	nutrition 6, saturation 1.2	recipe farmers_spell:alchemist_cooking×1 [farmers_spell:alchemist_cooking/icebergcream]
+item	farmers_spell:icebergcream_sandwich	Icebreaker Cream Sandwich Boat	nutrition 8, saturation 12	mined farmers_spell:icebreaker_bread
+item	farmers_spell:icebreaker_bread	Icebreaker Bread Boat		recipe crafting_shaped×1 [farmers_spell:icebreaker_bread]; mined farmers_spell:icebreaker_bread
+item	farmers_spell:icy_egg	Frost Egg Bush	nutrition 6, saturation 2.4	recipe crafting_shapeless×1 [farmers_spell:icy_egg]; mined farmers_spell:ice_egg_bush; loot farmers_spell:entities/ice_spider_loot, farmers_spell:entities/stray_loot	8: farmers_spell:alchemist_cauldron/ice_venom_wine, farmers_spell:alchemist_cooking/fired_ice_egg (+6)
+item	farmers_spell:icy_egg_crate	Crate of Frost Eggs		recipe crafting_shapeless×1 [farmers_spell:icy_egg_crate]; mined farmers_spell:icy_egg_crate	1: farmers_spell:icy_egg
+item	farmers_spell:ink_beer	Ink Beer	nutrition 0, saturation 0
+item	farmers_spell:iris_fork	Iris Tine Fork	attack_damage +8 mainhand, attack_speed -3 mainhand, irons_spellbooks:spell_power +15% mainhand, irons_spellbooks:cast_time_reduction +15% mainhand, irons_spellbooks:cooldown_reduction +15% mainhand, epicfight:stamina -3 mainhand, epicfight_poise:poise_damage +200 mainhand	recipe crafting_shaped×1 [farmers_spell:iris_fork]
+item	farmers_spell:lasagnowledge	Knowledge Lasagna		recipe farmers_spell:alchemist_cooking×1 [farmers_spell:alchemist_cooking/lasagnowledge]
+item	farmers_spell:mithril_cheese	Mithril Cheese	nutrition 6, saturation 7.2	recipe crafting_shaped×1 [farmers_spell:mithril_cheese]; loot farmers_spell:gameplay/foodgeist_gift	7: ars_unification:cut/farmers_spell/cutting/mithril_scrap, farmers_spell:boreal_knife (+5)
+item	farmers_spell:mithril_knife	Mithril Knife	durability 2031, attack_damage +4.5 mainhand, attack_speed -2 mainhand, epicfight_poise:poise_damage +75 mainhand, epicfight_poise:stance_damage +6 mainhand	recipe crafting_shaped×1 [farmers_spell:mithril_knife]	3: farmers_spell:boreal_knife, farmers_spell:echoing_knife (+1)
+item	farmers_spell:mozhao	Thunderclaw	nutrition 0, saturation 0	recipe farmers_spell:alchemist_cooking×1 [farmers_spell:alchemist_cooking/mozhao]
+item	farmers_spell:original_nectar	Primal Nectar		recipe create:emptying×1, irons_spellbooks:alchemist_cauldron_brew×1, irons_spellbooks:alchemist_cauldron_empty×1 [farmers_spell:alchemist_cauldron/empty_original_nectar (+2)]	3: farmers_spell:alchemist_cauldron/empty_original_nectar, farmers_spell:alchemist_cauldron/fill_original_nectar (+1)
+item	farmers_spell:paofu	Thunder Puff	nutrition 8, saturation 12.8	recipe farmers_spell:alchemist_cooking×1 [farmers_spell:alchemist_cooking/paofu]
+item	farmers_spell:permafrost_popsicle	Permafrost Popsicle	nutrition 0, saturation 0	recipe crafting_shaped×1 [farmers_spell:permafrost_popsicle]
+item	farmers_spell:polished_ember_block	Polished Ember Block		recipe crafting_shaped×1, create:sandpaper_polishing×1 [create_dragons_plus:sandpaper_polishing/farmers_spell/ember_block (+1)]; mined farmers_spell:polished_ember_block
+item	farmers_spell:pumpkin_juice	Pumpkin Juice	nutrition 0, saturation 0	recipe farmers_spell:alchemist_cooking×1 [farmers_spell:alchemist_cooking/pumpkin_juice]
+item	farmers_spell:pumpkin_soup	Oak-Skin Pumpkin Soup		recipe farmers_spell:alchemist_cooking×1 [farmers_spell:alchemist_cooking/pumpkin_soup]; mined farmers_spell:pumpkin_soup
+item	farmers_spell:red_velvet_cake	Red Velvet Cake		recipe crafting_shaped×1 [farmers_spell:red_velvet_cake]; mined farmers_spell:red_velvet_cake	2: ars_unification:cut/farmers_spell/cutting/red_velvet_cake_slice, farmers_spell:cutting/red_velvet_cake_slice
+item	farmers_spell:red_velvet_cake_slice	Slice of Red Velvet Cake	nutrition 2, saturation 0.6	recipe ars_unification:cut×1, farmersdelight:cutting×1 [ars_unification:cut/farmers_spell/cutting/red_velvet_cake_slice (+1)]; mined farmers_spell:red_velvet_cake
+item	farmers_spell:saingezi_chicken	Sage Chicken		recipe farmers_spell:alchemist_cooking×1 [farmers_spell:alchemist_cooking/saingezi_chicken]; mined farmers_spell:saingezi_chicken
+item	farmers_spell:salmon_burger	Boreal Salmon Burger	nutrition 10, saturation 16	recipe crafting_shapeless×1 [farmers_spell:salmon_burger]
+item	farmers_spell:snowy_tart	Snow Tart	nutrition 10, saturation 16	recipe farmers_spell:alchemist_cooking×1 [farmers_spell:alchemist_cooking/snowy_tart]
+item	farmers_spell:thunder_cotton_candy	Thundercloud Cotton Candy	nutrition 6, saturation 6	recipe farmers_spell:alchemist_cooking×1 [farmers_spell:alchemist_cooking/thunder_cotton_candy]
+item	farmers_spell:tiramisu	Tiramisscroll		loot farmers_spell:rewards/tiramisu_book
+item	farmers_spell:twilight_blade	Twilight Slasher	durability 2031, attack_damage +5 mainhand, attack_speed -2.4 mainhand, epicfight_poise:poise_damage +110 mainhand, epicfight_poise:stance_damage +6 mainhand	recipe crafting_shaped×1 [farmers_spell:twilight_blade]
+item	farmers_spell:upgrade_orb_gluttony	Gluttony Upgrade Orb		recipe crafting_shaped×1 [farmers_spell:upgrade_orb_gluttony]
+item	farmers_spell:vex_ginger	Vex Gingerbread		loot farmers_spell:entities/archevoker_loot
+item	farmers_spell:wheat_book	Recipe Tome		recipe farmers_spell:alchemist_cooking×1 [farmers_spell:alchemist_cooking/wheat_book]; loot farmers_spell:chests/wheat_book_loot	3: ars_unification:cut/farmers_spell/cutting/wheat_book, farmers_spell:alchemist_cooking/lasagnowledge (+1)
+item	farmers_spell:wine_beef_stew	Wine-Braised Beef Stew	nutrition 24, saturation 36	recipe farmers_spell:alchemist_cooking×1 [farmers_spell:alchemist_cooking/wine_beef_stew]
+item	farmers_spell:wine_rice	Red Wine Blood Risotto	nutrition 24, saturation 36	recipe farmers_spell:alchemist_cooking×1 [farmers_spell:alchemist_cooking/wine_rice]
+item	farmers_spell:wisewood_cabinet	Wisewood Cabinet		recipe crafting_shaped×1 [farmers_spell:wisewood_cabinet]; mined farmers_spell:wisewood_cabinet
+item	farmers_spell:wsip_butter	Sanctified Butter	nutrition 4, saturation 4.8	recipe farmers_spell:alchemist_cooking×1 [farmers_spell:alchemist_cooking/wsip_butter]	8: farmers_spell:alchemist_cooking/butter_potato, farmers_spell:alchemist_cooking/butterbeer (+6)
+spell	farmers_spell:bad_apple	Wicked Apple		registry irons_spellbooks:spells
+spell	farmers_spell:chaos_slash	Butcher’s Fury Slash		registry irons_spellbooks:spells
+spell	farmers_spell:goodberry	Goodberry		registry irons_spellbooks:spells
+spell	farmers_spell:pan	Frying Pan		registry irons_spellbooks:spells
+spell	farmers_spell:phantom_loot	Ubiquitous		registry irons_spellbooks:spells
+spell	farmers_spell:preserve_circle	Brining Ward		registry irons_spellbooks:spells
+spell	farmers_spell:seal_coat	Seal Coat		registry irons_spellbooks:spells
+spell	farmers_spell:white_case_bloom	White Altar Bloom		registry irons_spellbooks:spells
+spell-school	farmers_spell:gluttony	Gluttony		registry irons_spellbooks:schools

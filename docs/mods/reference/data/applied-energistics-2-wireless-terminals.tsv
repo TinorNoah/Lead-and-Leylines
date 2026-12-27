@@ -1,0 +1,6 @@
+kind	id	name	stats	obtain	used_in
+item	ae2wtlib:magnet_card	Magnet Card		recipe crafting_shaped×1 [ae2wtlib:magnet_card]
+item	ae2wtlib:quantum_bridge_card	Quantum Bridge Card		recipe crafting_shaped×1 [ae2wtlib:quantum_bridge_card]
+item	ae2wtlib:wireless_pattern_access_terminal	Wireless Pattern Access Terminal		recipe crafting_shaped×1 [ae2wtlib:pattern_access/wireless_pattern_access_terminal]	6: advanced_ae:wt_combine_access, ae2wtlib:wireless_universal_terminal/ae (+4)
+item	ae2wtlib:wireless_pattern_encoding_terminal	Wireless Pattern Encoding Terminal		recipe crafting_shaped×1, crafting_shapeless×1 [ae2wtlib:pattern_encoding/upgrade_wireless_pattern_encoding_terminal (+1)]	6: advanced_ae:wt_combine_encoding, ae2wtlib:wireless_universal_terminal/ae (+4)
+item	ae2wtlib:wireless_universal_terminal	Wireless Universal Terminal

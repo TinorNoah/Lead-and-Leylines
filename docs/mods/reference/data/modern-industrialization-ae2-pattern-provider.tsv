@@ -1,0 +1,4 @@
+kind	id	name	stats	obtain	used_in
+item	mi_ae2_pattern_provider:advanced_overclock_module	Advanced Overclock Module		recipe crafting_shaped×1, modern_industrialization:assembler×1 [mi_ae2_pattern_provider:advanced_overclock_module (+1)]	2: mi_ae2_pattern_provider:quantum_overclock_module, mi_ae2_pattern_provider:quantum_overclock_module_asbl
+item	mi_ae2_pattern_provider:guide	ME Pattern Provider Hatch Guide		recipe crafting_shapeless×1 [mi_ae2_pattern_provider:guide]
+item	mi_ae2_pattern_provider:quantum_overclock_module	Quantum Overclock Module		recipe crafting_shaped×1, modern_industrialization:assembler×1 [mi_ae2_pattern_provider:quantum_overclock_module (+1)]

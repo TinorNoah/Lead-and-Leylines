@@ -1,0 +1,2 @@
+kind	id	name	stats	obtain	used_in
+item	charginggadgets:charging_station	Charging Station		recipe crafting_shaped×1 [charginggadgets:charging_station]; mined charginggadgets:charging_station

@@ -1,0 +1,156 @@
+kind	id	name	stats	obtain	used_in
+effect	companions:electroshock	Electroshock
+effect	companions:fire_mark	Fire Mark
+effect	companions:phantom	Phantom
+effect	companions:voodoo	Voodoo
+entity	companions:antlion	Antlion	creature, health 70, damage 7		loot companions:entities/antlion
+entity	companions:broken_dinamo	Broken Dinamo	creature, health 50, damage 5	placed in companions:companions_factory	loot companions:entities/broken_dinamo
+entity	companions:bubble_frog	Bubble Frog	creature, health 20, damage 1		loot companions:entities/bubble_frog
+entity	companions:cloak	Cloak	creature, health 75, damage 8		loot companions:entities/cloak
+entity	companions:cornelius	Cornelius Croak	creature, health 70, damage 5	spawns in 2 biomes: minecraft:mangrove_swamp, minecraft:swamp	loot companions:entities/cornelius
+entity	companions:croissant_dragon	Croissant Dragon	creature, health 80, damage 5		loot companions:entities/croissant_dragon
+entity	companions:dinamo	Dinamo	creature, health 65, damage 5		loot companions:entities/dinamo
+entity	companions:ember_pole	Ember Pole	creature, health 7, damage 5		loot companions:entities/ember_pole
+entity	companions:ender_frog	Ender Frog	creature, health 45, damage 5		loot companions:entities/ender_frog
+entity	companions:firework_toad	Firework Toad	creature, health 10, damage 5		loot companions:entities/firework_toad
+entity	companions:golden_allay	Golden Allay	creature, health 15, damage 5	spawns in 2 biomes: minecraft:mangrove_swamp, minecraft:swamp	loot companions:entities/golden_allay
+entity	companions:hostile_imp	Wild Imp	monster, health 35, damage 5	placed in companions:companions_tent	loot companions:entities/hostile_imp
+entity	companions:hostile_puppet_glove	Magic Glove	creature, health 160, damage 5	placed in companions:companions_babayaga	loot companions:entities/hostile_puppet_glove
+entity	companions:illager_golem	Illager Tesla Golem	monster, health 40, damage 5		loot companions:entities/illager_golem
+entity	companions:living_candle	Living Candle	creature, health 20, damage 5		loot companions:entities/living_candle
+entity	companions:mankh	Mankh	creature, health 85, damage 8.5		loot companions:entities/mankh
+entity	companions:minion	Minion	creature, health 70, damage 5		loot companions:entities/minion
+entity	companions:nether_bullfrog	Nether Bullfrog	creature, health 60, damage 5		loot companions:entities/nether_bullfrog
+entity	companions:puppet	Puppet	creature, health 85, damage 7		loot companions:entities/puppet
+entity	companions:puppet_glove	Puppet Glove	creature, health 35, damage 6.5		loot companions:entities/puppet_glove
+entity	companions:sacred_pontiff	Sacred Pontiff	creature, health 225, damage 7	placed in companions:companions_monkey_temple	loot companions:entities/sacred_pontiff
+entity	companions:shade_bat	Shade Bat	creature, health 70, damage 8
+entity	companions:shade_bat_part	Shade Bat Part	misc, health 11.6667
+entity	companions:shade_maw	Shade Maw	creature, health 100, damage 6		loot companions:entities/shade_maw
+entity	companions:shade_sword	Shade Sword	creature, health 70, damage 8		loot companions:entities/shade_sword
+entity	companions:soul_mage	Soul Mage	creature, health 75, damage 5		loot companions:entities/soul_mage
+entity	companions:teddy	Teddy	creature, health 70, damage 7	placed in companions:companions_teddytower	loot companions:entities/teddy
+entity	companions:wild_antlion	Wild Antlion	monster, health 50, damage 7	spawns in 1 biomes: minecraft:desert	loot companions:entities/wild_antlion
+entity-other	companions:antlion_sand_projectile	entity.companions.antlion_sand_projectile	misc
+entity-other	companions:big_ice_shard_projectile	entity.companions.big_ice_shard_projectile	misc
+entity-other	companions:black_hole_projectile	entity.companions.black_hole_projectile	misc
+entity-other	companions:blood_slash_projectile	entity.companions.blood_slash_projectile	misc
+entity-other	companions:blood_tornado_projectile	entity.companions.blood_tornado_projectile	misc
+entity-other	companions:blue_orb_projectile	entity.companions.blue_orb_projectile	misc
+entity-other	companions:blue_star_explosion	entity.companions.blue_star_explosion	misc
+entity-other	companions:blue_star_explosion_center	entity.companions.blue_star_explosion_center	misc
+entity-other	companions:bonanza_anvil	Anvil	misc
+entity-other	companions:brace_projectile	entity.companions.brace_projectile	misc
+entity-other	companions:cake_cream_trigger_projectile	entity.companions.cake_cream_trigger_projectile	misc
+entity-other	companions:fire_geiser_projectile	entity.companions.fire_geiser_projectile	misc
+entity-other	companions:fire_mark_projectile	entity.companions.fire_mark_projectile	misc
+entity-other	companions:fire_mark_ring_projectile	entity.companions.fire_mark_ring_projectile	misc
+entity-other	companions:fire_ray_beam_entity	entity.companions.fire_ray_beam_entity	misc
+entity-other	companions:fire_ray_piece_projectile	entity.companions.fire_ray_piece_projectile	misc
+entity-other	companions:floor_cake_cream_projectile	entity.companions.floor_cake_cream_projectile	misc
+entity-other	companions:frog_egg_projectile	entity.companions.frog_egg_projectile	misc
+entity-other	companions:frog_heal_projectile	entity.companions.frog_heal_projectile	misc
+entity-other	companions:frog_levitate_projectile	entity.companions.frog_levitate_projectile	misc
+entity-other	companions:generic_trigger_projectile	entity.companions.generic_trigger_projectile	misc
+entity-other	companions:heal_ring_projectile	entity.companions.heal_ring_projectile	misc
+entity-other	companions:holiness_naginata	entity.companions.holiness_naginata	misc
+entity-other	companions:holiness_star	entity.companions.holiness_star	misc
+entity-other	companions:holy_ring_projectile	entity.companions.holy_ring_projectile	misc
+entity-other	companions:laser	entity.companions.laser	misc
+entity-other	companions:laser_ring	entity.companions.laser_ring	misc
+entity-other	companions:magic_ray_circle_projectile	entity.companions.magic_ray_circle_projectile	misc
+entity-other	companions:magic_ray_piece_projectile	entity.companions.magic_ray_piece_projectile	misc
+entity-other	companions:needle_projectile	entity.companions.needle_projectile	misc
+entity-other	companions:pontiff_fire_ring	entity.companions.pontiff_fire_ring	misc
+entity-other	companions:red_star_explosion	entity.companions.red_star_explosion	misc
+entity-other	companions:red_star_explosion_center	entity.companions.red_star_explosion_center	misc
+entity-other	companions:respawn_totem_ring_projectile	entity.companions.respawn_totem_ring_projectile	misc
+entity-other	companions:scroll	entity.companions.scroll	misc
+entity-other	companions:shade_altar_upgrade_halo	entity.companions.shade_altar_upgrade_halo	misc
+entity-other	companions:shade_maw_landing_ring	entity.companions.shade_maw_landing_ring	misc
+entity-other	companions:shade_sword_impact	entity.companions.shade_sword_impact	misc
+entity-other	companions:small_ice_shard_projectile	entity.companions.small_ice_shard_projectile	misc
+entity-other	companions:soul_mage_book	entity.companions.soul_mage_book	misc
+entity-other	companions:stake_projectile	entity.companions.stake_projectile	misc
+entity-other	companions:stone_spike_projectile	entity.companions.stone_spike_projectile	misc
+entity-other	companions:tornado_projectile	entity.companions.tornado_projectile	misc
+item	companions:antlion_fur	Antlion Fur	nutrition 4, saturation 3.2		2: companions:crystallized_blood_sword, companions:needle
+item	companions:big_bread	Big Bread	nutrition 10, saturation 12	recipe crafting_shaped×1 [companions:big_bread]	1: companions:soul_furnace/big_bread_to_croissant_egg
+item	companions:blade_arm	Blade Arm		recipe crafting_shaped×1 [companions:arm_blade]
+item	companions:book_black_hole	Black Hole Magic Book		loot minecraft:chests/abandoned_mineshaft, minecraft:chests/ancient_city, minecraft:chests/ancient_city_ice_box (+68)
+item	companions:book_brace	Brace Magic Book
+item	companions:book_fire_mark	Fire Mark Magic Book
+item	companions:book_heal_ring	Heal Ring Magic Book
+item	companions:book_ice_shard	Ice Shard Magic Book
+item	companions:book_ice_tornado	Ice Tornado Magic Book
+item	companions:book_magic_ray	Magic Ray Magic Book		loot minecraft:chests/abandoned_mineshaft, minecraft:chests/ancient_city, minecraft:chests/ancient_city_ice_box (+68)
+item	companions:book_naginata	Naginata Magic Book		recipe crafting_shaped×1 [companions:book_naginata]
+item	companions:book_stone_spikes	Stone Spikes Magic Book
+item	companions:broken_dinamo_spawn_egg	Broken Dinamo Spawn Egg
+item	companions:cannon_arm	Cannon Arm		recipe crafting_shaped×1 [companions:arm_cannon]
+item	companions:copper_coin	Copper Coin		mined companions:copper_coin; loot minecraft:chests/abandoned_mineshaft, minecraft:chests/ancient_city, minecraft:chests/ancient_city_ice_box (+64)
+item	companions:cornelius_spawn_egg	Cornelius Spawn Egg
+item	companions:croissant_dragon_chocolate_armor	Croissant Dragon Chocolate Armor		recipe crafting_shapeless×1 [companions:croissant_dragon_chocolate_armor]
+item	companions:croissant_dragon_strawberry_armor	Croissant Dragon Strawberry Armor		recipe crafting_shapeless×1 [companions:croissant_dragon_stawberry_armor]
+item	companions:croissant_dragon_vanilla_armor	Croissant Dragon Vanilla Armor		recipe crafting_shapeless×1 [companions:croissant_dragon_vanilla_armor]
+item	companions:croissant_egg_block	Croissant Egg		recipe companions:soul_furnace×1 [companions:soul_furnace/big_bread_to_croissant_egg]; mined companions:croissant_egg_block
+item	companions:crystallized_blood	Crystallized Blood		recipe companions:soul_furnace×1 [companions:soul_furnace/rotten_to_crystallized_blood]	11: companions:crystallized_blood_axe, companions:crystallized_blood_boots (+9)
+item	companions:crystallized_blood_axe	Crystallized Blood Axe	durability 2031, attack_damage +9 mainhand, attack_speed -3 mainhand, epicfight:stamina -3 mainhand, epicfight_poise:poise_damage +200 mainhand, epicfight_poise:stance_damage +10 mainhand	recipe crafting_shapeless×1 [companions:crystallized_blood_axe]
+item	companions:crystallized_blood_boots	Crystallized Blood Boots	durability 520, armor +3 feet, armor_toughness +3.5 feet, knockback_resistance +0.15 feet, epicfight:stamina -0.75 feet, epicfight_poise:poise +12 feet	recipe crafting_shapeless×1 [companions:crystallized_blood_boots]
+item	companions:crystallized_blood_chestplate	Crystallized Blood Chestplate	durability 640, armor +9 chest, armor_toughness +3.5 chest, knockback_resistance +0.15 chest, epicfight:stamina -3 chest, epicfight_poise:poise +36 chest, integrated_superheroes:ability_damage +7% chest	recipe crafting_shapeless×1 [companions:crystallized_blood_chestplate]
+item	companions:crystallized_blood_helmet	Crystallized Blood Helmet	durability 440, armor +4 head, armor_toughness +3.5 head, knockback_resistance +0.15 head, epicfight:stamina -1.5 head, epicfight_poise:poise +15 head, integrated_superheroes:ability_damage +8% head	recipe crafting_shapeless×1 [companions:crystallized_blood_helmet]
+item	companions:crystallized_blood_leggings	Crystallized Blood Leggings	durability 600, armor +7 legs, armor_toughness +3.5 legs, knockback_resistance +0.15 legs, epicfight:stamina -3 legs, epicfight_poise:poise +28 legs, integrated_superheroes:ability_damage +8% legs	recipe crafting_shapeless×1 [companions:crystallized_blood_leggings]
+item	companions:crystallized_blood_scythe	Crystallized Blood Scythe	durability 2031, attack_damage +5 mainhand, attack_speed -2.8 mainhand, epicfight:stamina -1.5 mainhand, epicfight_poise:poise_damage +150 mainhand, epicfight_poise:stance_damage +8 mainhand	recipe crafting_shapeless×1 [companions:crystallized_blood_scythe]
+item	companions:crystallized_blood_sword	Crystallized Blood Sword	durability 2031, attack_damage +7 mainhand, attack_speed -2.4 mainhand, epicfight_poise:poise_damage +110 mainhand, epicfight_poise:stance_damage +6 mainhand	recipe crafting_shapeless×1 [companions:crystallized_blood_sword]
+item	companions:demon_flesh	Demon Flesh	nutrition 10, saturation 12	loot companions:entities/hostile_imp, minecraft:entities/ghast, minecraft:entities/piglin	1: companions:crystallized_blood_axe
+item	companions:empty_puppet_block	Empty Puppet		recipe crafting_shaped×1 [companions:empty_puppet]; mined companions:empty_puppet_block
+item	companions:end_coin	End Coin		mined companions:end_coin; loot minecraft:chests/ancient_end_city, minecraft:chests/end_city_treasure, minecraft:chests/end_house_library
+item	companions:eternal_fire	Eternal Fire
+item	companions:eternal_lighter	Eternal Lighter	durability 256	recipe crafting_shapeless×1 [companions:eternal_lighter]
+item	companions:frog_bonanza_block	Frog Bonanza		recipe crafting_shaped×1 [companions:frog_bonanza]
+item	companions:golden_allay_spawn_egg	Golden Allay Spawn Egg
+item	companions:holy_porcelain_pottery	Holy Porcelain Pottery		recipe crafting_shaped×1 [companions:holy_porcelain_pottery]; mined companions:holy_porcelain_pottery
+item	companions:holy_robe_coat	Holy Robe Coat	durability 672, armor +9 chest, armor_toughness +3.75 chest, knockback_resistance +0.2 chest, epicfight:stamina -3 chest, epicfight_poise:poise +36 chest, integrated_superheroes:ability_damage +7% chest	recipe crafting_shaped×1 [companions:holy_robe_coat]
+item	companions:holy_robe_leggings	Holy Robe Leggings	durability 630, armor +7 legs, armor_toughness +3.75 legs, knockback_resistance +0.2 legs, epicfight:stamina -3 legs, epicfight_poise:poise +28 legs, integrated_superheroes:ability_damage +8% legs	recipe crafting_shaped×1 [companions:holy_robe_leggings]
+item	companions:holy_robe_mask	Holy Mask	durability 462, armor +5 head, armor_toughness +3.75 head, knockback_resistance +0.2 head, epicfight:stamina -2.25 head, epicfight_poise:poise +15 head, integrated_superheroes:ability_damage +22% head	recipe crafting_shaped×1 [companions:holy_robe_mask]
+item	companions:hostile_imp_spawn_egg	Hostile Imp Spawn Egg
+item	companions:hostile_puppet_glove_spawn_egg	Hostile Puppet Glove Spawn Egg
+item	companions:hourglass	Hourglass	durability 12	recipe crafting_shaped×1 [companions:hourglass]
+item	companions:illager_golem_spawn_egg	Illager Golem Spawn Egg
+item	companions:living_candle_spawn_egg	Living Candle Spawn Egg
+item	companions:mage_coat	Mage Coat	durability 560, armor +8 chest, armor_toughness +2.5 chest, knockback_resistance +0.05 chest, epicfight:stamina -2.25 chest, epicfight_poise:poise +32 chest	recipe crafting_shaped×1 [companions:mage_coat]
+item	companions:mage_hat	Mage Hat	durability 385, armor +3 head, armor_toughness +2.5 head, knockback_resistance +0.05 head, epicfight:stamina -0.75 head, epicfight_poise:poise +12 head	recipe crafting_shaped×1 [companions:mage_hat]
+item	companions:mage_leggings	Mage Leggings	durability 525, armor +6 legs, armor_toughness +2.5 legs, knockback_resistance +0.05 legs, epicfight:stamina -2.25 legs, epicfight_poise:poise +24 legs	recipe crafting_shaped×1 [companions:mage_leggings]
+item	companions:mage_staff	Mage Staff		recipe crafting_shaped×1 [companions:mage_staff]
+item	companions:mutant_arm	Mutant Arm		recipe crafting_shaped×1 [companions:arm_mutant]
+item	companions:mutant_flesh	Mutant Flesh	nutrition 5, saturation 3		2: companions:arm_mutant, companions:crystallized_blood_scythe
+item	companions:needle	Needle		recipe crafting_shaped×1 [companions:needle]
+item	companions:nether_coin	Nether Coin		mined companions:nether_coin; loot minecraft:chests/nether_bridge
+item	companions:netherite_chains	Netherite Chains		recipe smithing_transform×1 [companions:smithing_netherite_chain]
+item	companions:netherite_dagger	Netherite Dagger	durability 1300, attack_damage +3 mainhand, attack_speed -2 mainhand, epicfight_poise:poise_damage +50 mainhand, epicfight_poise:stance_damage +4 mainhand	recipe crafting_shaped×1 [companions:netherite_dagger]	1: companions:eternal_lighter
+item	companions:old_cloth	Old Cloth			4: companions:holy_robe_coat, companions:holy_robe_leggings (+2)
+item	companions:plasma_lamp_block	Plasma Lamp		recipe crafting_shaped×1 [companions:tesla_plasma_lamp]; mined companions:plasma_lamp_block
+item	companions:porcelain_pottery	Porcelain Pottery		recipe crafting_shaped×1 [companions:porcelain_pottery]; mined companions:porcelain_pottery	1: companions:holy_porcelain_pottery
+item	companions:recall_platform_block	Recall Platform		recipe crafting_shaped×1 [companions:tesla_recall_platform]; mined companions:recall_platform_block
+item	companions:relic_gold	Relic Gold			4: companions:book_naginata, companions:holy_porcelain_pottery (+2)
+item	companions:respawn_totem_block	Respawn Totem		recipe crafting_shapeless×1 [companions:respawn_totem]
+item	companions:sacred_pontiff_spawn_egg	Sacred Pontiff Spawn Egg
+item	companions:saint_klimt_music_disc	Saint Klimt Music Disc		loot dungeons_arise:chests/mines_treasure_small, dungeons_arise:chests/mining_system/mining_system_barrels, dungeons_arise:chests/mushroom_mines/mushroom_mines_ores (+3)
+item	companions:shade_bat_altar	Shade Bat Altar		recipe crafting_shaped×1 [companions:shade_bat_altar]; mined companions:shade_bat_altar
+item	companions:shade_maw_altar	Shade Maw Altar		recipe crafting_shaped×1 [companions:shade_maw_altar]; mined companions:shade_maw_altar
+item	companions:shade_sword_altar	Shade Sword Altar		recipe crafting_shaped×1 [companions:shade_sword_altar]; mined companions:shade_sword_altar
+item	companions:shadow_bell	Shadow Bell		recipe crafting_shaped×1 [companions:shadow_bell]
+item	companions:soul_furnace_block	Soul Furnace		recipe crafting_shaped×1 [companions:soul_furnace]; mined companions:soul_furnace_block
+item	companions:soul_gem	Soul Gem		recipe companions:soul_furnace×1 [companions:soul_furnace/diamond_to_soul_gem]	2: companions:mage_staff, companions:respawn_totem
+item	companions:teddy_spawn_egg	Teddy Spawn Egg
+item	companions:tesla_coil_block	Tesla Coil		recipe crafting_shaped×1 [companions:tesla_coil]; mined companions:tesla_coil_block	1: companions:tesla_voltaic_relay
+item	companions:voltaic_pillar_block	Voltaic Pillar		recipe crafting_shaped×1 [companions:tesla_voltaic_pillar]; mined companions:voltaic_pillar_block
+item	companions:voltaic_relay_block	Voltaic Relay		recipe crafting_shaped×1 [companions:tesla_voltaic_relay]; mined companions:voltaic_relay_block
+item	companions:whip_arm	Whip Arm		recipe crafting_shapeless×1 [companions:arm_whip]
+item	companions:wild_antlion_spawn_egg	Wild Antlion Spawn Egg
+item	companions:wrench	Wrench	durability 128	recipe crafting_shaped×1 [companions:wrench]
+structure	companions:companions_babayaga		minecraft:jigsaw, surface_structures	companions:companions_babayaga spacing 80/20; 1 biomes: minecraft:swamp
+structure	companions:companions_factory		minecraft:jigsaw, surface_structures	companions:companions_factory spacing 160/20; 1 biomes: minecraft:plains
+structure	companions:companions_monkey_temple		minecraft:jigsaw, surface_structures	companions:companions_monkey_temple spacing 100/40; 1 biomes: minecraft:jungle
+structure	companions:companions_teddytower		minecraft:jigsaw, surface_structures	companions:companions_teddytower spacing 160/60; 1 biomes: minecraft:dark_forest
+structure	companions:companions_tent		minecraft:jigsaw, underground_structures	companions:companions_tent spacing 52/10; 1 biomes: minecraft:nether_wastes

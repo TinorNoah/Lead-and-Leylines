@@ -3,13 +3,19 @@
 	default_quest_shape: "circle"
 	filename: "act1_fallen_metropolis"
 	group: "2000000000000010"
-	icon: { count: 1, id: "armageddon_mod:iron_remote" }
+	icon: { count: 1, id: "kubejs:watch_bell" }
 	id: "2000000000001000"
 	images: [ ]
 	order_index: 0
-	quest_links: [ ]
+	quest_links: [
+		{ id: "2500000000000001", linked_quest: "1000000000000502", x: -2.5d, y: 0.0d }
+		{ id: "2500000000000002", linked_quest: "100000000000050A", x: 0.0d, y: 2.5d }
+		{ id: "2500000000000003", linked_quest: "1000000000000027", x: 6.0d, y: 5.0d }
+	]
 	quests: [
 		{
+			dependencies: ["1000000000000502"]
+			icon: { count: 1, id: "kubejs:lore_datapad_bastion" }
 			id: "2000000000001001"
 			rewards: [
 				{
@@ -40,6 +46,7 @@
 		{
 			dependencies: ["2000000000001001"]
 			id: "2000000000001005"
+			optional: true
 			rewards: [
 				{
 					auto: "disabled"
@@ -57,8 +64,9 @@
 			]
 			tasks: [
 				{
+					count: 8L
 					id: "2000000000001006"
-					item: { count: 8, id: "create:andesite_alloy" }
+					item: { count: 1, id: "create:andesite_alloy" }
 					type: "item"
 				}
 				{
@@ -74,11 +82,12 @@
 					type: "item"
 				}
 			]
-			x: 2.0d
-			y: 0.0d
+			x: 2.5d
+			y: 2.5d
 		}
 		{
-			dependencies: ["2000000000001005"]
+			dependencies: ["2000000000001001"]
+			icon: { count: 1, id: "armageddon_mod:iron_remote" }
 			id: "200000000000100A"
 			rewards: [
 				{
@@ -90,12 +99,13 @@
 			]
 			tasks: [
 				{
+					advancement: "armageddon_mod:iron_remote_advancement"
+					criterion: ""
 					id: "200000000000100B"
-					item: { count: 1, id: "armageddon_mod:iron_remote" }
-					type: "item"
+					type: "advancement"
 				}
 			]
-			x: 4.0d
+			x: 2.5d
 			y: 0.0d
 		}
 		{
@@ -120,7 +130,7 @@
 					auto: "disabled"
 					id: "2000000000001011"
 					type: "xp"
-					xp: 300
+					xp: 150
 				}
 			]
 			shape: "hexagon"
@@ -133,11 +143,11 @@
 					type: "advancement"
 				}
 			]
-			x: 6.0d
+			x: 5.0d
 			y: 0.0d
 		}
 		{
-			dependencies: ["200000000000100D"]
+			dependencies: ["2500000000000080"]
 			id: "2000000000001016"
 			rewards: [
 				{
@@ -151,15 +161,10 @@
 					auto: "disabled"
 					id: "200000000000101A"
 					type: "xp"
-					xp: 350
+					xp: 175
 				}
 			]
 			tasks: [
-				{
-					id: "2000000000001017"
-					item: { count: 1, id: "armageddon_mod:strange_coin" }
-					type: "item"
-				}
 				{
 					advancement: "armageddon_mod:the_gold_keeper"
 					criterion: ""
@@ -167,7 +172,7 @@
 					type: "advancement"
 				}
 			]
-			x: 8.0d
+			x: 12.5d
 			y: 0.0d
 		}
 		{
@@ -188,7 +193,7 @@
 					type: "item"
 				}
 			]
-			x: 10.0d
+			x: 15.0d
 			y: 0.0d
 		}
 		{
@@ -206,7 +211,7 @@
 					auto: "disabled"
 					id: "2000000000001021"
 					type: "xp"
-					xp: 500
+					xp: 200
 				}
 			]
 			shape: "hexagon"
@@ -219,8 +224,160 @@
 					type: "advancement"
 				}
 			]
-			x: 12.0d
+			x: 17.5d
 			y: 0.0d
 		}
+		{
+			dependencies: ["2000000000001001"]
+			icon: { count: 1, id: "kubejs:watch_bell" }
+			id: "2500000000000010"
+			optional: true
+			rewards: [
+				{ auto: "disabled", count: 2, id: "2500000000000011", item: { count: 1, id: "farmersdelight:vegetable_soup" }, type: "item" }
+				{ auto: "disabled", id: "2500000000000012", type: "xp", xp: 30 }
+			]
+			tasks: [
+				{ id: "2500000000000013", advancement: "lead_leylines:watch_bell", criterion: "", type: "advancement" }
+			]
+			x: 0.0d
+			y: -2.5d
+		}
+		{
+			dependencies: ["2000000000001001"]
+			icon: { count: 1, id: "minecraft:campfire" }
+			id: "2500000000000020"
+			optional: true
+			rewards: [
+				{ auto: "disabled", count: 4, id: "2500000000000021", item: { count: 1, id: "minecraft:baked_potato" }, type: "item" }
+				{ auto: "disabled", id: "2500000000000022", type: "xp", xp: 40 }
+			]
+			tasks: [
+				{ id: "2500000000000023", count: 1L, item: { count: 1, id: "minecraft:campfire" }, type: "item" }
+				{ id: "2500000000000024", count: 1L, item: { count: 1, id: "minecraft:barrel" }, type: "item" }
+			]
+			x: 2.5d
+			y: -2.5d
+		}
+		{
+			dependencies: ["200000000000100A"]
+			icon: { count: 1, id: "minecraft:bow" }
+			id: "2500000000000030"
+			optional: true
+			rewards: [
+				{ auto: "disabled", count: 12, id: "2500000000000031", item: { count: 1, id: "minecraft:arrow" }, type: "item" }
+				{ auto: "disabled", id: "2500000000000032", type: "xp", xp: 40 }
+			]
+			tasks: [
+				{ id: "2500000000000033", count: 1L, item: { count: 1, id: "minecraft:bow" }, type: "item" }
+				{ id: "2500000000000034", count: 8L, item: { count: 1, id: "minecraft:arrow" }, type: "item" }
+			]
+			x: 5.0d
+			y: -2.5d
+		}
+		{
+			dependencies: ["200000000000100D", "2500000000000010"]
+			icon: { count: 1, id: "kubejs:watch_spanner" }
+			id: "2500000000000040"
+			optional: true
+			rewards: [
+				{ auto: "disabled", count: 4, id: "2500000000000041", item: { count: 1, id: "minecraft:leather" }, type: "item" }
+				{ auto: "disabled", id: "2500000000000042", type: "xp", xp: 50 }
+			]
+			tasks: [
+				{ id: "2500000000000043", advancement: "lead_leylines:watch_spanner", criterion: "", type: "advancement" }
+			]
+			x: 7.5d
+			y: -2.5d
+		}
+		{
+			dependencies: ["200000000000100D"]
+			icon: { count: 1, id: "modern_industrialization:forge_hammer" }
+			id: "2500000000000050"
+			rewards: [
+				{ auto: "disabled", count: 4, id: "2500000000000051", item: { count: 1, id: "minecraft:iron_ingot" }, type: "item" }
+				{ auto: "disabled", id: "2500000000000052", type: "xp", xp: 75 }
+			]
+			tasks: [
+				{ id: "2500000000000053", count: 1L, item: { count: 1, id: "modern_industrialization:forge_hammer" }, type: "item" }
+			]
+			x: 7.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["2500000000000050", "1000000000000027"]
+			icon: { count: 1, id: "modern_industrialization:bronze_water_pump" }
+			id: "2500000000000060"
+			optional: true
+			rewards: [
+				{ auto: "disabled", count: 8, id: "2500000000000061", item: { count: 1, id: "minecraft:charcoal" }, type: "item" }
+				{ auto: "disabled", id: "2500000000000062", type: "xp", xp: 75 }
+			]
+			tasks: [
+				{ id: "2500000000000063", count: 1L, item: { count: 1, id: "modern_industrialization:bronze_water_pump" }, type: "item" }
+			]
+			x: 8.5d
+			y: 3.5d
+		}
+		{
+			dependencies: ["200000000000100D"]
+			icon: { count: 1, id: "minecraft:lantern" }
+			id: "2500000000000070"
+			optional: true
+			rewards: [
+				{ auto: "disabled", count: 4, id: "2500000000000071", item: { count: 1, id: "minecraft:chain" }, type: "item" }
+				{ auto: "disabled", id: "2500000000000072", type: "xp", xp: 40 }
+			]
+			tasks: [
+				{ id: "2500000000000073", count: 2L, item: { count: 1, id: "minecraft:lantern" }, type: "item" }
+			]
+			x: 5.0d
+			y: 2.5d
+		}
+		{
+			dependencies: ["2500000000000050"]
+			icon: { count: 1, id: "armageddon_mod:strange_coin" }
+			id: "2500000000000080"
+			rewards: [
+				{ auto: "disabled", count: 2, id: "2500000000000081", item: { count: 1, id: "minecraft:golden_carrot" }, type: "item" }
+				{ auto: "disabled", id: "2500000000000082", type: "xp", xp: 60 }
+			]
+			tasks: [
+				{ id: "2000000000001017", advancement: "armageddon_mod:gilded_coin_advancement", criterion: "", type: "advancement" }
+			]
+			x: 10.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["2500000000000040", "2000000000001016"]
+			hide_until_deps_complete: true
+			icon: { count: 1, id: "kubejs:watch_tide" }
+			id: "2500000000000090"
+			optional: true
+			rewards: [
+				{ auto: "disabled", count: 1, id: "2500000000000091", item: { count: 1, id: "minecraft:spyglass" }, type: "item" }
+				{ auto: "disabled", id: "2500000000000092", type: "xp", xp: 80 }
+			]
+			tasks: [
+				{ id: "2500000000000093", advancement: "lead_leylines:watch_tide", criterion: "", type: "advancement" }
+			]
+			x: 12.5d
+			y: -2.5d
+		}
+		{
+			dependencies: ["2000000000001016"]
+			hide_until_deps_complete: true
+			icon: { count: 1, id: "minecraft:clock" }
+			id: "2500000000000100"
+			optional: true
+			rewards: [
+				{ auto: "disabled", count: 1, id: "2500000000000101", item: { count: 1, id: "minecraft:compass" }, type: "item" }
+				{ auto: "disabled", id: "2500000000000102", type: "xp", xp: 50 }
+			]
+			tasks: [
+				{ id: "2500000000000103", count: 1L, item: { count: 1, id: "minecraft:clock" }, type: "item" }
+			]
+			x: 12.5d
+			y: 2.5d
+		}
 	]
-}}
+}

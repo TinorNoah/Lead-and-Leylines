@@ -1,0 +1,6 @@
+kind	id	name	stats	obtain	used_in
+enchantment	bulletarmorenchant:armor_piercing_proof	Armor Piercing Proof	max level 4	on #minecraft:enchantable/armor
+enchantment	bulletarmorenchant:bullet_proof	Bullet Proof	max level 4	on #minecraft:enchantable/armor
+enchantment	bulletarmorenchant:explosive_proof	Explosive Proof	max level 4	on #minecraft:enchantable/armor
+enchantment	bulletarmorenchant:incendiary_proof	Incendiary Proof	max level 4	on #minecraft:enchantable/armor
+enchantment	bulletarmorenchant:juggernaut	Juggernaut	max level 1	on #minecraft:enchantable/armor

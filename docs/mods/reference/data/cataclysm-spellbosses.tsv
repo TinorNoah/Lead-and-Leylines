@@ -1,0 +1,25 @@
+kind	id	name	stats	obtain	used_in
+effect	cataclysm_spellbosses:stun	Flinching
+entity	cataclysm_spellbosses:phantom_harbinger	Reconstituted Harbinger	monster, health 390, damage 9, armor 12
+entity	cataclysm_spellbosses:phantom_ignis	Phantom Ignis	monster, health 450, damage 14, armor 10
+entity	cataclysm_spellbosses:phantom_leviathan	Spirit of the Multidimensional Predator	monster, health 400, damage 15, armor 10
+entity	cataclysm_spellbosses:phantom_maledictus	Cursed Ice Revenant	monster, health 420, damage 13, armor 10
+entity	cataclysm_spellbosses:phantom_scylla	The spirit of the Storm Empress	monster, health 390, damage 18, armor 12
+item	cataclysm_spellbosses:abyssal_ingot	Abyssal Ingot		loot cataclysm_spellbosses:entities/the_leviathan	1: cataclysm_spellbosses:l_health_ring
+item	cataclysm_spellbosses:defense_rune	Defense Rune		recipe crafting_shaped×1 [cataclysm_spellbosses:defense_rune]	1: cataclysm_spellbosses:defense_upgrade_orb
+item	cataclysm_spellbosses:defense_upgrade_orb	Defense Upgrade Orb		recipe crafting_shaped×1 [cataclysm_spellbosses:defense_upgrade_orb]
+item	cataclysm_spellbosses:harbinger_staff	Mechanized Staff	attack_damage +6 mainhand, attack_speed -3 mainhand, irons_spellbooks:lightning_spell_power +15% mainhand, irons_spellbooks:spell_power +15% mainhand, epicfight:stamina -3 mainhand, epicfight_poise:poise_damage +200 mainhand, epicfight_poise:stance_damage +10 mainhand	loot cataclysm_spellbosses:entities/the_harbinger
+item	cataclysm_spellbosses:health_ring	HealthRing		recipe crafting_shaped×1 [cataclysm_spellbosses:health_ring]	1: cataclysm_spellbosses:m_health_ring
+item	cataclysm_spellbosses:i_health_ring	HealthRing		recipe crafting_shaped×1 [cataclysm_spellbosses:i_health_ring]
+item	cataclysm_spellbosses:ignis_staff	Blazing Staff	attack_damage +8 mainhand, attack_speed -2.8 mainhand, irons_spellbooks:fire_spell_power +25% mainhand, irons_spellbooks:max_mana +200 mainhand, epicfight:stamina -1.5 mainhand, epicfight_poise:poise_damage +150 mainhand, epicfight_poise:stance_damage +8 mainhand	loot cataclysm_spellbosses:entities/ignis
+item	cataclysm_spellbosses:l_health_ring	HealthRing		recipe crafting_shaped×1 [cataclysm_spellbosses:l_health_ring]	1: cataclysm_spellbosses:i_health_ring
+item	cataclysm_spellbosses:leviathan_staff	Staff of the Abyss	attack_damage +5 mainhand, attack_speed -2.8 mainhand, irons_spellbooks:eldritch_spell_power +15% mainhand, irons_spellbooks:cast_time_reduction +0.2 mainhand, epicfight:stamina -1.5 mainhand, epicfight_poise:poise_damage +150 mainhand, epicfight_poise:stance_damage +8 mainhand	loot cataclysm_spellbosses:entities/the_leviathan
+item	cataclysm_spellbosses:m_health_ring	HealthRing		recipe crafting_shaped×1 [cataclysm_spellbosses:m_health_ring]	1: cataclysm_spellbosses:l_health_ring
+item	cataclysm_spellbosses:maledictus_staff	Staff of Curses	attack_damage +6 mainhand, attack_speed -2.6 mainhand, irons_spellbooks:ice_spell_power +15% mainhand, irons_spellbooks:cooldown_reduction +20% mainhand, epicfight_poise:poise_damage +110 mainhand, epicfight_poise:stance_damage +6 mainhand	loot cataclysm_spellbosses:entities/maledictus
+item	cataclysm_spellbosses:scylla_staff	Staff of the Water Storm	attack_damage +7 mainhand, attack_speed -2.6 mainhand, irons_spellbooks:lightning_spell_power +25% mainhand, irons_spellbooks:cast_time_reduction +10% mainhand, epicfight_poise:poise_damage +110 mainhand, epicfight_poise:stance_damage +6 mainhand	loot cataclysm_spellbosses:entities/scylla
+spell	cataclysm_spellbosses:flame_stun	Flinching of the Flame God		registry irons_spellbooks:spells
+spell	cataclysm_spellbosses:summon_harbinger	Summon Harbinger		registry irons_spellbooks:spells
+spell	cataclysm_spellbosses:summon_ignis	Descendant of Saturn		registry irons_spellbooks:spells
+spell	cataclysm_spellbosses:summon_leviathan	Scion of Proteus		registry irons_spellbooks:spells
+spell	cataclysm_spellbosses:summon_maledictus	The Mercy of the Dead Ice King		registry irons_spellbooks:spells
+spell	cataclysm_spellbosses:summon_scylla	Descendant of Poseidon		registry irons_spellbooks:spells

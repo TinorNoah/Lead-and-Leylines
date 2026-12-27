@@ -1,0 +1,62 @@
+kind	id	name	stats	obtain	used_in
+block	marvellegacy:tailoring_bench	Tailoring Bench	hardness 2.5
+effect	marvellegacy:bleed_effect	effect.marvellegacy.bleed_effect
+effect	marvellegacy:webbed_effect	effect.marvellegacy.webbed_effect
+entity-other	marvellegacy:blood_effect	entity.marvellegacy.blood_effect	misc
+entity-other	marvellegacy:blood_splatter_effect	entity.marvellegacy.blood_splatter_effect	misc
+entity-other	marvellegacy:web_end	entity.marvellegacy.web_end	misc
+entity-other	marvellegacy:web_impact	entity.marvellegacy.web_impact	misc
+entity-other	marvellegacy:web_net_anchor	entity.marvellegacy.web_net_anchor	misc
+entity-other	marvellegacy:web_net_barrier	entity.marvellegacy.web_net_barrier	misc
+entity-other	marvellegacy:web_shot	entity.marvellegacy.web_shot	misc
+item	marvellegacy:cloth_black	Black Cloth		recipe crafting_shapeless×1 [integrated_superheroes:cloth/black_from_wool]	54: integrated_superheroes:costume/spiderman_bagman_boots, integrated_superheroes:costume/spiderman_bagman_chestplate (+52)
+item	marvellegacy:cloth_blue	Blue Cloth		recipe crafting_shapeless×1 [integrated_superheroes:cloth/blue_from_wool]	8: integrated_superheroes:costume/spiderman_bagman_boots, integrated_superheroes:costume/spiderman_bagman_chestplate (+6)
+item	marvellegacy:cloth_brown	Brown Cloth		recipe crafting_shapeless×1 [integrated_superheroes:cloth/brown_from_wool]
+item	marvellegacy:cloth_cyan	Cyan Cloth		recipe crafting_shapeless×1 [integrated_superheroes:cloth/cyan_from_wool]
+item	marvellegacy:cloth_gray	Gray Cloth		recipe crafting_shapeless×1 [integrated_superheroes:cloth/gray_from_wool]
+item	marvellegacy:cloth_green	Green Cloth		recipe crafting_shapeless×1 [integrated_superheroes:cloth/green_from_wool]
+item	marvellegacy:cloth_light_blue	Light Blue Cloth		recipe crafting_shapeless×1 [integrated_superheroes:cloth/light_blue_from_wool]
+item	marvellegacy:cloth_light_gray	Light Gray Cloth		recipe crafting_shapeless×1 [integrated_superheroes:cloth/light_gray_from_wool]
+item	marvellegacy:cloth_lime	Lime Cloth		recipe crafting_shapeless×1 [integrated_superheroes:cloth/lime_from_wool]
+item	marvellegacy:cloth_magenta	Magenta Cloth		recipe crafting_shapeless×1 [integrated_superheroes:cloth/magenta_from_wool]
+item	marvellegacy:cloth_orange	Orange Cloth		recipe crafting_shapeless×1 [integrated_superheroes:cloth/orange_from_wool]
+item	marvellegacy:cloth_pink	Pink Cloth		recipe crafting_shapeless×1 [integrated_superheroes:cloth/pink_from_wool]
+item	marvellegacy:cloth_purple	Purple Cloth		recipe crafting_shapeless×1 [integrated_superheroes:cloth/purple_from_wool]
+item	marvellegacy:cloth_red	Red Cloth		recipe crafting_shapeless×1 [integrated_superheroes:cloth/red_from_wool]	4: integrated_superheroes:costume/spiderman_classic_boots, integrated_superheroes:costume/spiderman_classic_chestplate (+2)
+item	marvellegacy:cloth_white	White Cloth		recipe crafting_shapeless×1 [integrated_superheroes:cloth/white_from_wool]	1: integrated_superheroes:costume/spiderman_bagman_chestplate
+item	marvellegacy:cloth_yellow	Yellow Cloth		recipe crafting_shapeless×1 [integrated_superheroes:cloth/yellow_from_wool]	3: integrated_superheroes:costume/wolverine_classic_chestplate, integrated_superheroes:costume/wolverine_classic_helmet (+1)
+item	marvellegacy:paper_bag	Paper Bag			1: integrated_superheroes:costume/spiderman_bagman_helmet
+item	marvellegacy:sewing_kit	Sewing Kit	durability 238
+item	marvellegacy:spiderman_bagman_boots	Fantastic Four Boots	epicfight_poise:poise +8 feet, armor +2 feet, armor_toughness +1 feet	recipe crafting_shaped×1 [integrated_superheroes:costume/spiderman_bagman_boots]
+item	marvellegacy:spiderman_bagman_chestplate	Fantastic Four Uniform	epicfight_poise:poise +20 chest, armor +6 chest, armor_toughness +1 chest	recipe crafting_shaped×1 [integrated_superheroes:costume/spiderman_bagman_chestplate]
+item	marvellegacy:spiderman_bagman_helmet	Spider-Man Mask	epicfight_poise:poise +8 head, armor +3 head, armor_toughness +1 head	recipe marvel:suit_upgrading×1 [integrated_superheroes:costume/spiderman_bagman_helmet]	8: integrated_superheroes:costume_variant/marvel/miles_morales_suit_helmet, integrated_superheroes:costume_variant/marvel/spider_gwen_helmet (+6)
+item	marvellegacy:spiderman_bagman_leggings	Fantastic Four Pants	epicfight:stamina -0.75 legs, epicfight_poise:poise +16 legs, armor +5 legs, armor_toughness +1 legs	recipe crafting_shaped×1 [integrated_superheroes:costume/spiderman_bagman_leggings]
+item	marvellegacy:spiderman_classic_boots	Spider-Man Boots	epicfight_poise:poise +8 feet, armor +2 feet, armor_toughness +1 feet	recipe crafting_shaped×1, marvel:suit_variant×1 [integrated_superheroes:costume/spiderman_classic_boots (+1)]
+item	marvellegacy:spiderman_classic_chestplate	Spider-Man Suit	epicfight_poise:poise +20 chest, armor +6 chest, armor_toughness +1 chest	recipe crafting_shaped×1, marvel:suit_variant×1 [integrated_superheroes:costume/spiderman_classic_chestplate (+1)]
+item	marvellegacy:spiderman_classic_helmet	Spider-Man Mask	epicfight_poise:poise +8 head, armor +3 head, armor_toughness +1 head	recipe crafting_shaped×1, marvel:suit_variant×1 [integrated_superheroes:costume/spiderman_classic_helmet (+1)]
+item	marvellegacy:spiderman_classic_leggings	Spider-Man Pants	epicfight:stamina -0.75 legs, epicfight_poise:poise +16 legs, armor +5 legs, armor_toughness +1 legs	recipe crafting_shaped×1, marvel:suit_variant×1 [integrated_superheroes:costume/spiderman_classic_leggings (+1)]
+item	marvellegacy:spiderman_original_boots	Spider-Man Boots	epicfight_poise:poise +8 feet, armor +2 feet, armor_toughness +1 feet	recipe marvel:suit_variant×1 [integrated_superheroes:costume_variant/marvellegacy/spiderman_original_boots]
+item	marvellegacy:spiderman_original_chestplate	Spider-Man Suit	epicfight_poise:poise +20 chest, armor +6 chest, armor_toughness +1 chest	recipe marvel:suit_variant×1 [integrated_superheroes:costume_variant/marvellegacy/spiderman_original_chestplate]
+item	marvellegacy:spiderman_original_helmet	Spider-Man Mask	epicfight_poise:poise +8 head, armor +3 head, armor_toughness +1 head	recipe marvel:suit_variant×1 [integrated_superheroes:costume_variant/marvellegacy/spiderman_original_helmet]
+item	marvellegacy:spiderman_original_leggings	Spider-Man Pants	epicfight:stamina -0.75 legs, epicfight_poise:poise +16 legs, armor +5 legs, armor_toughness +1 legs	recipe marvel:suit_variant×1 [integrated_superheroes:costume_variant/marvellegacy/spiderman_original_leggings]
+item	marvellegacy:spiderman_tasmii_boots	Spider-Man Boots	epicfight_poise:poise +8 feet, armor +2 feet, armor_toughness +1 feet	recipe marvel:suit_variant×1 [integrated_superheroes:costume_variant/marvellegacy/spiderman_tasmii_boots]
+item	marvellegacy:spiderman_tasmii_chestplate	Spider-Man Suit	epicfight_poise:poise +20 chest, armor +6 chest, armor_toughness +1 chest	recipe marvel:suit_variant×1 [integrated_superheroes:costume_variant/marvellegacy/spiderman_tasmii_chestplate]
+item	marvellegacy:spiderman_tasmii_helmet	Spider-Man Mask	epicfight_poise:poise +8 head, armor +3 head, armor_toughness +1 head	recipe marvel:suit_variant×1 [integrated_superheroes:costume_variant/marvellegacy/spiderman_tasmii_helmet]
+item	marvellegacy:spiderman_tasmii_leggings	Spider-Man Pants	epicfight:stamina -0.75 legs, epicfight_poise:poise +16 legs, armor +5 legs, armor_toughness +1 legs	recipe marvel:suit_variant×1 [integrated_superheroes:costume_variant/marvellegacy/spiderman_tasmii_leggings]
+item	marvellegacy:syringe_empty	Syringe		recipe crafting_shaped×1 [marvellegacy:syringe_empty]	26: integrated_superheroes:syringe_absorption_anna_marie, integrated_superheroes:syringe_binary_carol_danvers (+24)
+item	marvellegacy:syringe_spider_powers_peter_parker	Spider-Man Serum		recipe crafting_shapeless×1 [integrated_superheroes:syringe_spider_powers_peter_parker]
+item	marvellegacy:syringe_weapon_x_logan	Wolverine Serum		recipe crafting_shapeless×1 [integrated_superheroes:syringe_weapon_x_logan]
+item	marvellegacy:tailoring_bench_block	Tailoring Bench		mined marvellegacy:tailoring_bench
+item	marvellegacy:vial_empty	Glass Vial		recipe crafting_shaped×1 [marvellegacy:vial_empty]
+item	marvellegacy:vial_water	Vial of Water			1: marvellegacy:vial_web_fluid
+item	marvellegacy:vial_web_fluid	Vial of Web Fluid		recipe crafting_shapeless×1 [marvellegacy:vial_web_fluid]	1: marvellegacy:web_cartridge
+item	marvellegacy:web_cartridge	Web Cartridge		recipe crafting_shaped×1 [marvellegacy:web_cartridge]
+item	marvellegacy:web_shooters	Web Shooters	durability 2500	recipe crafting_shaped×1 [marvellegacy:web_shooters]
+item	marvellegacy:wolverine_classic_boots	Wolverine Boots	epicfight_poise:poise +8 feet, armor +2 feet, armor_toughness +1 feet	recipe crafting_shaped×1, marvel:suit_variant×1 [integrated_superheroes:costume/wolverine_classic_boots (+1)]
+item	marvellegacy:wolverine_classic_chestplate	Wolverine Suit	epicfight_poise:poise +20 chest, armor +6 chest, armor_toughness +1 chest	recipe crafting_shaped×1, marvel:suit_variant×1 [integrated_superheroes:costume/wolverine_classic_chestplate (+1)]
+item	marvellegacy:wolverine_classic_helmet	Wolverine Cowl	epicfight_poise:poise +8 head, armor +3 head, armor_toughness +1 head	recipe crafting_shaped×1, marvel:suit_variant×1 [integrated_superheroes:costume/wolverine_classic_helmet (+1)]
+item	marvellegacy:wolverine_classic_leggings	Wolverine Pants	epicfight:stamina -0.75 legs, epicfight_poise:poise +16 legs, armor +5 legs, armor_toughness +1 legs	recipe crafting_shaped×1, marvel:suit_variant×1 [integrated_superheroes:costume/wolverine_classic_leggings (+1)]
+item	marvellegacy:wolverine_original_boots	Wolverine Boots	epicfight_poise:poise +8 feet, armor +2 feet, armor_toughness +1 feet	recipe marvel:suit_variant×1 [integrated_superheroes:costume_variant/marvellegacy/wolverine_original_boots]
+item	marvellegacy:wolverine_original_chestplate	Wolverine Suit	epicfight_poise:poise +20 chest, armor +6 chest, armor_toughness +1 chest	recipe marvel:suit_variant×1 [integrated_superheroes:costume_variant/marvellegacy/wolverine_original_chestplate]
+item	marvellegacy:wolverine_original_helmet	Wolverine Cowl	epicfight_poise:poise +8 head, armor +3 head, armor_toughness +1 head	recipe marvel:suit_variant×1 [integrated_superheroes:costume_variant/marvellegacy/wolverine_original_helmet]
+item	marvellegacy:wolverine_original_leggings	Wolverine Pants	epicfight:stamina -0.75 legs, epicfight_poise:poise +16 legs, armor +5 legs, armor_toughness +1 legs	recipe marvel:suit_variant×1 [integrated_superheroes:costume_variant/marvellegacy/wolverine_original_leggings]

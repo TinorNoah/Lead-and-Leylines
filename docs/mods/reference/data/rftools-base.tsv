@@ -1,0 +1,18 @@
+kind	id	name	stats	obtain	used_in
+item	rftoolsbase:crafting_card	Crafting Card		recipe crafting_shaped×1 [rftoolsbase:crafting_card]
+item	rftoolsbase:dimensionalshard	Dimensional Shard		recipe crafting_shaped×1 [rftoolsbase:dimensionalshard]; mined rftoolsbase:dimensionalshard_end, rftoolsbase:dimensionalshard_nether (+1)	4: irons_spellbooks:filling/arcane_essence, rftoolsbase:infused_diamond (+2)
+item	rftoolsbase:dimensionalshard_end	Dimensional Shard Ore		mined rftoolsbase:dimensionalshard_end
+item	rftoolsbase:dimensionalshard_nether	Dimensional Shard Ore		mined rftoolsbase:dimensionalshard_nether
+item	rftoolsbase:dimensionalshard_overworld	Dimensional Shard Ore		mined rftoolsbase:dimensionalshard_overworld
+item	rftoolsbase:filter_module	Filter Module		recipe crafting_shaped×1 [rftoolsbase:filter_module]
+item	rftoolsbase:information_screen	Information Screen		recipe crafting_shaped×1 [rftoolsbase:information_screen]; mined rftoolsbase:information_screen
+item	rftoolsbase:infused_diamond	Infused Diamond		recipe crafting_shaped×1 [rftoolsbase:infused_diamond]
+item	rftoolsbase:infused_enderpearl	Infused Enderpearl		recipe crafting_shaped×1 [rftoolsbase:infused_enderpearl]
+item	rftoolsbase:machine_base	Machine Base		recipe crafting_shaped×1 [rftoolsbase:machine_base]	1: rftoolsbase:information_screen
+item	rftoolsbase:machine_frame	Machine Frame		recipe crafting_shaped×1 [rftoolsbase:machine_frame]	5: rftoolsbase:machine_infuser, xnet:controller (+3)
+item	rftoolsbase:machine_infuser	Machine Infuser		recipe crafting_shaped×1 [rftoolsbase:machine_infuser]; mined rftoolsbase:machine_infuser
+item	rftoolsbase:manual	Technology Guide		recipe crafting_shaped×1 [rftoolsbase:manual]
+item	rftoolsbase:smartwrench	Smart Wrench		recipe crafting_shaped×1 [rftoolsbase:smartwrench]
+item	rftoolsbase:smartwrench_select	Smart Wrench (Select)
+item	rftoolsbase:tablet	Tablet (empty)		recipe crafting_shaped×1 [rftoolsbase:tablet]
+item	rftoolsbase:tablet_filled	Tablet (filled)

@@ -1,0 +1,103 @@
+kind	id	name	stats	obtain	used_in
+block	createdieselgenerators:andesite_girder_encased_shaft	Andesite Girder Encased Shaft	hardness 3
+block	createdieselgenerators:biodiesel	Biodiesel	hardness 100	recipe create:mixing×1 [createdieselgenerators:mixing/biodiesel]
+block	createdieselgenerators:black_cement	Black Cement	hardness 100	recipe create:mixing×1 [createdieselgenerators:mixing/black_concrete]
+block	createdieselgenerators:black_concrete_encased_fluid_pipe	Black Concrete Encased Fluid Pipe	hardness 0
+block	createdieselgenerators:blue_cement	Blue Cement	hardness 100	recipe create:mixing×1 [createdieselgenerators:mixing/blue_concrete]
+block	createdieselgenerators:blue_concrete_encased_fluid_pipe	Blue Concrete Encased Fluid Pipe	hardness 0
+block	createdieselgenerators:brown_cement	Brown Cement	hardness 100	recipe create:mixing×1 [createdieselgenerators:mixing/brown_concrete]
+block	createdieselgenerators:brown_concrete_encased_fluid_pipe	Brown Concrete Encased Fluid Pipe	hardness 0
+block	createdieselgenerators:crude_oil	Crude Oil	hardness 100
+block	createdieselgenerators:cyan_cement	Cyan Cement	hardness 100	recipe create:mixing×1 [createdieselgenerators:mixing/cyan_concrete]
+block	createdieselgenerators:cyan_concrete_encased_fluid_pipe	Cyan Concrete Encased Fluid Pipe	hardness 0
+block	createdieselgenerators:diesel	Diesel	hardness 100	recipe createdieselgenerators:distillation×2 [createdieselgenerators:distillation/crude_oil (+1)]
+block	createdieselgenerators:distillation_tank	Distillation Tank	hardness 3
+block	createdieselgenerators:ethanol	Ethanol	hardness 100	recipe createdieselgenerators:basin_fermenting×2, createdieselgenerators:bulk_fermenting×1 [createdieselgenerators:basin_fermenting/fermentable (+2)]
+block	createdieselgenerators:gasoline	Gasoline	hardness 100	recipe createdieselgenerators:distillation×2 [createdieselgenerators:distillation/crude_oil (+1)]
+block	createdieselgenerators:gray_cement	Gray Cement	hardness 100	recipe create:mixing×1 [createdieselgenerators:mixing/gray_concrete]
+block	createdieselgenerators:gray_concrete_encased_fluid_pipe	Gray Concrete Encased Fluid Pipe	hardness 0
+block	createdieselgenerators:green_cement	Green Cement	hardness 100	recipe create:mixing×1 [createdieselgenerators:mixing/green_concrete]
+block	createdieselgenerators:green_concrete_encased_fluid_pipe	Green Concrete Encased Fluid Pipe	hardness 0
+block	createdieselgenerators:light_blue_cement	Light Blue Cement	hardness 100	recipe create:mixing×1 [createdieselgenerators:mixing/light_blue_concrete]
+block	createdieselgenerators:light_blue_concrete_encased_fluid_pipe	Light Blue Concrete Encased Fluid Pipe	hardness 0
+block	createdieselgenerators:light_gray_cement	Light Gray Cement	hardness 100	recipe create:mixing×1 [createdieselgenerators:mixing/light_gray_concrete]
+block	createdieselgenerators:light_gray_concrete_encased_fluid_pipe	Light Gray Concrete Encased Fluid Pipe	hardness 0
+block	createdieselgenerators:lime_cement	Lime Cement	hardness 100	recipe create:mixing×1 [createdieselgenerators:mixing/lime_concrete]
+block	createdieselgenerators:lime_concrete_encased_fluid_pipe	Lime Concrete Encased Fluid Pipe	hardness 0
+block	createdieselgenerators:magenta_cement	Magenta Cement	hardness 100	recipe create:mixing×1 [createdieselgenerators:mixing/magenta_concrete]
+block	createdieselgenerators:magenta_concrete_encased_fluid_pipe	Magenta Concrete Encased Fluid Pipe	hardness 0
+block	createdieselgenerators:orange_cement	Orange Cement	hardness 100	recipe create:mixing×1 [createdieselgenerators:mixing/orange_concrete]
+block	createdieselgenerators:orange_concrete_encased_fluid_pipe	Orange Concrete Encased Fluid Pipe	hardness 0
+block	createdieselgenerators:pink_cement	Pink Cement	hardness 100	recipe create:mixing×1 [createdieselgenerators:mixing/pink_concrete]
+block	createdieselgenerators:pink_concrete_encased_fluid_pipe	Pink Concrete Encased Fluid Pipe	hardness 0
+block	createdieselgenerators:plant_oil	Plant Oil	hardness 100	recipe create:compacting×1 [createdieselgenerators:compacting/plant_oil]
+block	createdieselgenerators:powered_engine_shaft	Powered Engine Shaft	hardness 1.5
+block	createdieselgenerators:pumpjack_bearing_b	Pumpjack Bearing B	hardness 3
+block	createdieselgenerators:purple_cement	Purple Cement	hardness 100	recipe create:mixing×1 [createdieselgenerators:mixing/purple_concrete]
+block	createdieselgenerators:purple_concrete_encased_fluid_pipe	Purple Concrete Encased Fluid Pipe	hardness 0
+block	createdieselgenerators:red_cement	Red Cement	hardness 100	recipe create:mixing×1 [createdieselgenerators:mixing/red_concrete]
+block	createdieselgenerators:red_concrete_encased_fluid_pipe	Red Concrete Encased Fluid Pipe	hardness 0
+block	createdieselgenerators:white_cement	White Cement	hardness 100	recipe create:mixing×1 [createdieselgenerators:mixing/white_concrete]
+block	createdieselgenerators:white_concrete_encased_fluid_pipe	White Concrete Encased Fluid Pipe	hardness 0
+block	createdieselgenerators:yellow_cement	Yellow Cement	hardness 100	recipe create:mixing×1 [createdieselgenerators:mixing/yellow_concrete]
+block	createdieselgenerators:yellow_concrete_encased_fluid_pipe	Yellow Concrete Encased Fluid Pipe	hardness 0
+entity-other	createdieselgenerators:chemical_sprayer_projectile	Chemical Sprayer Projectile	misc
+item	createdieselgenerators:andesite_girder	Andesite Girder		recipe crafting_shaped×1 [createdieselgenerators:crafting/andesite_girder]; mined createdieselgenerators:andesite_girder, createdieselgenerators:andesite_girder_encased_shaft
+item	createdieselgenerators:asphalt_block	Asphalt Block		recipe crafting_shaped×1, create:mixing×1 [createdieselgenerators:crafting/asphalt_block (+1)]; mined createdieselgenerators:asphalt_block	4: createdieselgenerators:crafting/asphalt_slab, createdieselgenerators:crafting/asphalt_stairs (+2)
+item	createdieselgenerators:asphalt_slab	Asphalt Slab		recipe crafting_shaped×1, stonecutting×1 [createdieselgenerators:crafting/asphalt_slab (+1)]; mined createdieselgenerators:asphalt_slab
+item	createdieselgenerators:asphalt_stairs	Asphalt Stairs		recipe crafting_shaped×1, stonecutting×1 [createdieselgenerators:crafting/asphalt_stairs (+1)]; mined createdieselgenerators:asphalt_stairs
+item	createdieselgenerators:basin_lid	Basin Lid		recipe crafting_shaped×1 [createdieselgenerators:crafting/basin_lid]; mined createdieselgenerators:basin_lid
+item	createdieselgenerators:biodiesel_bucket	Biodiesel Bucket
+item	createdieselgenerators:black_cement_bucket	Black Cement Bucket
+item	createdieselgenerators:blue_cement_bucket	Blue Cement Bucket
+item	createdieselgenerators:brown_cement_bucket	Brown Cement Bucket
+item	createdieselgenerators:bulk_fermenter	Bulk Fermenter		recipe crafting_shaped×1 [createdieselgenerators:crafting/bulk_fermenter]; mined createdieselgenerators:bulk_fermenter
+item	createdieselgenerators:burner	Burner		recipe crafting_shaped×1 [createdieselgenerators:crafting/burner]; mined createdieselgenerators:burner
+item	createdieselgenerators:canister	Canister		recipe crafting_shaped×1 [createdieselgenerators:crafting/canister]; mined createdieselgenerators:canister
+item	createdieselgenerators:chemical_sprayer	Chemical Sprayer		recipe create:mechanical_crafting×1 [createdieselgenerators:mechanical_crafting/chemical_sprayer]	2: createdieselgenerators:crafting/chemical_turret, createdieselgenerators:deploying/chemical_sprayer_lighter
+item	createdieselgenerators:chemical_sprayer_lighter	Chemical Sprayer With Lighter		recipe create:deploying×1 [createdieselgenerators:deploying/chemical_sprayer_lighter]	1: createdieselgenerators:crafting/chemical_turret_lighter
+item	createdieselgenerators:chemical_turret	Chemical Turret		recipe crafting_shaped×2 [createdieselgenerators:crafting/chemical_turret (+1)]; mined createdieselgenerators:chemical_turret
+item	createdieselgenerators:chip_wood_beam	Chip Wood Beam		recipe crafting_shaped×1 [createdieselgenerators:crafting/chip_wood_beam]; mined createdieselgenerators:chip_wood_beam	2: createdieselgenerators:crushing/wood_chip_logs, createdieselgenerators:crushing/wood_chip_stairs
+item	createdieselgenerators:chip_wood_block	Chip Wood Block		recipe crafting_shaped×1 [createdieselgenerators:crafting/chip_wood_block]; mined createdieselgenerators:chip_wood_block	5: createdieselgenerators:crafting/chip_wood_beam, createdieselgenerators:crafting/chip_wood_slab (+3)
+item	createdieselgenerators:chip_wood_slab	Chip Wood Slab		recipe crafting_shaped×1 [createdieselgenerators:crafting/chip_wood_slab]; mined createdieselgenerators:chip_wood_slab	1: createdieselgenerators:crushing/wood_chip_slabs
+item	createdieselgenerators:chip_wood_stairs	Chip Wood Stairs		recipe crafting_shaped×1 [createdieselgenerators:crafting/chip_wood_stairs]; mined createdieselgenerators:chip_wood_stairs	2: createdieselgenerators:crushing/wood_chip_chip_wood_stairs, createdieselgenerators:crushing/wood_chip_stairs
+item	createdieselgenerators:crude_oil_bucket	Crude Oil Bucket			1: createdieselgenerators:crafting/asphalt_block
+item	createdieselgenerators:cyan_cement_bucket	Cyan Cement Bucket
+item	createdieselgenerators:diesel_bucket	Diesel Bucket
+item	createdieselgenerators:diesel_engine	Diesel Engine		recipe crafting_shaped×1 [createdieselgenerators:crafting/diesel_engine]; mined createdieselgenerators:diesel_engine	1: createdieselgenerators:crafting/large_diesel_engine
+item	createdieselgenerators:distillation_controller	Distillation Controller		recipe crafting_shaped×1 [createdieselgenerators:crafting/distillation_controller]; mined createdieselgenerators:distillation_tank
+item	createdieselgenerators:engine_piston	Engine Piston		recipe crafting_shaped×1 [createdieselgenerators:crafting/engine_piston]	1: createdieselgenerators:crafting/diesel_engine
+item	createdieselgenerators:engine_silencer	Engine Silencer		recipe crafting_shaped×1 [createdieselgenerators:crafting/engine_silencer]
+item	createdieselgenerators:engine_turbocharger	Engine Turbocharger		recipe crafting_shaped×1 [createdieselgenerators:crafting/engine_turbocharger]
+item	createdieselgenerators:entity_filter	Entity Filter		recipe crafting_shaped×1 [createdieselgenerators:crafting/entity_filter]
+item	createdieselgenerators:ethanol_bucket	Ethanol Bucket
+item	createdieselgenerators:gasoline_bucket	Gasoline Bucket
+item	createdieselgenerators:gray_cement_bucket	Gray Cement Bucket
+item	createdieselgenerators:green_cement_bucket	Green Cement Bucket
+item	createdieselgenerators:hammer	Hammer	durability 128, attack_damage +8 mainhand, attack_speed -3.1 mainhand, epicfight:stamina -3 mainhand, epicfight_poise:poise_damage +200 mainhand, epicfight_poise:stance_damage +10 mainhand	recipe crafting_shaped×1 [createdieselgenerators:crafting/hammer]
+item	createdieselgenerators:huge_diesel_engine	Huge Diesel Engine		recipe crafting_shaped×1 [createdieselgenerators:crafting/huge_diesel_engine]; mined createdieselgenerators:huge_diesel_engine
+item	createdieselgenerators:kelp_handle	Kelp Handle		recipe crafting_shaped×1 [createdieselgenerators:crafting/kelp_handle]	1: createdieselgenerators:mechanical_crafting/chemical_sprayer
+item	createdieselgenerators:large_diesel_engine	Modular Diesel Engine		recipe crafting_shaped×1 [createdieselgenerators:crafting/large_diesel_engine]; mined createdieselgenerators:large_diesel_engine
+item	createdieselgenerators:light_blue_cement_bucket	Light Blue Cement Bucket
+item	createdieselgenerators:light_gray_cement_bucket	Light Gray Cement Bucket
+item	createdieselgenerators:lighter	Lighter		recipe crafting_shaped×1 [createdieselgenerators:crafting/lighter]	1: createdieselgenerators:deploying/chemical_sprayer_lighter
+item	createdieselgenerators:lime_cement_bucket	Lime Cement Bucket
+item	createdieselgenerators:magenta_cement_bucket	Magenta Cement Bucket
+item	createdieselgenerators:mold	Mold		recipe create:cutting×4 [createdieselgenerators:cutting/bar_mold (+3)]
+item	createdieselgenerators:oil_barrel	Oil Barrel		recipe crafting_shaped×1 [createdieselgenerators:crafting/oil_barrel]; mined createdieselgenerators:oil_barrel
+item	createdieselgenerators:oil_scanner	Oil Scanner		recipe crafting_shaped×1 [createdieselgenerators:crafting/oil_scanner]
+item	createdieselgenerators:orange_cement_bucket	Orange Cement Bucket
+item	createdieselgenerators:pink_cement_bucket	Pink Cement Bucket
+item	createdieselgenerators:plant_oil_bucket	Plant Oil Bucket
+item	createdieselgenerators:pumpjack_bearing	Pumpjack Bearing		recipe crafting_shaped×1 [createdieselgenerators:crafting/pumpjack_bearing]; mined createdieselgenerators:pumpjack_bearing, createdieselgenerators:pumpjack_bearing_b
+item	createdieselgenerators:pumpjack_crank	Pumpjack Crank		recipe create:mechanical_crafting×1 [createdieselgenerators:mechanical_crafting/pumpjack_crank]; mined createdieselgenerators:pumpjack_crank
+item	createdieselgenerators:pumpjack_head	Pumpjack Head		recipe crafting_shaped×1 [createdieselgenerators:crafting/pumpjack_head]; mined createdieselgenerators:pumpjack_head
+item	createdieselgenerators:pumpjack_hole	Pumpjack Hole		recipe crafting_shaped×1 [createdieselgenerators:crafting/pumpjack_hole]; mined createdieselgenerators:pumpjack_hole
+item	createdieselgenerators:purple_cement_bucket	Purple Cement Bucket
+item	createdieselgenerators:red_cement_bucket	Red Cement Bucket
+item	createdieselgenerators:sheet_metal_panel	Sheet Metal Panel		recipe createdieselgenerators:compression_molding×1 [createdieselgenerators:compression_molding/sheet_metal_panel]; mined createdieselgenerators:sheet_metal_panel
+item	createdieselgenerators:track_layers_bag	Track Layer's Bag		recipe crafting_shaped×1 [createdieselgenerators:crafting/track_layers_bag]
+item	createdieselgenerators:white_cement_bucket	White Cement Bucket
+item	createdieselgenerators:wire_cutters	Wire Cutters	durability 32	recipe crafting_shaped×1 [createdieselgenerators:crafting/wire_cutters]
+item	createdieselgenerators:wood_chip	Wood Chip		recipe create:crushing×22, create:cutting×1 [createdieselgenerators:crushing/wood_chip_barrels (+22)]	10: createdieselgenerators:compression_molding/bowl, createdieselgenerators:compression_molding/stick (+8)
+item	createdieselgenerators:yellow_cement_bucket	Yellow Cement Bucket

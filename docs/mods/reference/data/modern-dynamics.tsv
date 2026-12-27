@@ -1,0 +1,15 @@
+kind	id	name	stats	obtain	used_in
+item	moderndynamics:attractor	Attractor		recipe crafting_shaped×1 [moderndynamics:attractor]
+item	moderndynamics:debug_tool	Debug Tool
+item	moderndynamics:ev_cable	EV EU Cable		recipe crafting_shapeless×1 [moderndynamics:cable/ev_from_mi]; mined moderndynamics:ev_cable	1: moderndynamics:cable/ev_to_mi
+item	moderndynamics:extractor	Extractor		recipe crafting_shaped×1 [moderndynamics:extractor]
+item	moderndynamics:filter	Filter		recipe crafting_shaped×1 [moderndynamics:filter]
+item	moderndynamics:fluid_pipe	Fluid Pipe		recipe crafting_shaped×1 [moderndynamics:fluid_pipe]; mined moderndynamics:fluid_pipe	1: moderndynamics:machine_extender
+item	moderndynamics:hv_cable	HV EU Cable		recipe crafting_shapeless×1 [moderndynamics:cable/hv_from_mi]; mined moderndynamics:hv_cable	1: moderndynamics:cable/hv_to_mi
+item	moderndynamics:inhibitor	Inhibitor		recipe crafting_shaped×1 [moderndynamics:inhibitor]
+item	moderndynamics:item_pipe	Item Pipe		recipe crafting_shaped×1 [moderndynamics:item_pipe]; mined moderndynamics:item_pipe	1: moderndynamics:machine_extender
+item	moderndynamics:lv_cable	LV EU Cable		recipe crafting_shapeless×1 [moderndynamics:cable/lv_from_mi]; mined moderndynamics:lv_cable	1: moderndynamics:cable/lv_to_mi
+item	moderndynamics:machine_extender	Machine Extender		recipe crafting_shaped×1 [moderndynamics:machine_extender]; mined moderndynamics:machine_extender
+item	moderndynamics:mv_cable	MV EU Cable		recipe crafting_shapeless×1 [moderndynamics:cable/mv_from_mi]; mined moderndynamics:mv_cable	1: moderndynamics:cable/mv_to_mi
+item	moderndynamics:superconductor_cable	Superconductor EU Cable		recipe crafting_shapeless×1 [moderndynamics:cable/superconductor_from_mi]; mined moderndynamics:superconductor_cable	1: moderndynamics:cable/superconductor_to_mi
+item	moderndynamics:wrench	Wrench		recipe crafting_shaped×1 [moderndynamics:wrench]

@@ -1,0 +1,58 @@
+kind	id	name	stats	obtain	used_in
+block	createmetalwork:molten_aeternium_block	Molten Aeternium	hardness 100
+block	createmetalwork:molten_aethersent_block	Molten Aethersent	hardness 100
+block	createmetalwork:molten_amaramber_block	Molten Amaramber	hardness 100
+block	createmetalwork:molten_ancient_scrap_block	Molten Ancient Scrap	hardness 100
+block	createmetalwork:molten_andesite_alloy_block	Molten Andesite Alloy	hardness 100
+block	createmetalwork:molten_andesite_block	Molten Andesite	hardness 100
+block	createmetalwork:molten_cincinnasite_block	Molten Cincinnasite	hardness 100
+block	createmetalwork:molten_deepsilver_block	Molten Deepsilver	hardness 100
+block	createmetalwork:molten_golem_steel_block	Molten Golem Steel	hardness 100
+block	createmetalwork:molten_lithium_block	Molten Lithium	hardness 100
+block	createmetalwork:molten_magnetic_alloy_block	Molten Magnetic Alloy	hardness 100
+block	createmetalwork:molten_terminite_block	Molten Terminite	hardness 100
+block	createmetalwork:molten_thallasium_block	Molten Thallasium	hardness 100
+block	createmetalwork:molten_thermal_springstone_block	Molten Thermal Springstone	hardness 100
+block	createmetalwork:molten_tungsten_block	Molten Tungsten	hardness 100
+block	createmetalwork:molten_unrealium_block	Molten Unrealium	hardness 100
+item	createmetalwork:aethersent_dust	Aethersent Dust		recipe ars_nouveau:crush×1, crafting_shapeless×1, create:crushing×1, create:splashing×1 (+1) [ars_unification:crush/createmetalwork/mekanism/crushing/aethersent_dust_from_ingot (+4)]	7: createmetalwork:blasting/aethersent_ingot_from_dust_from_eternal_starlight, createmetalwork:mixing/melting/molten_aethersent_from_dust (+5)
+item	createmetalwork:amaramber_dust	Amaramber Dust		recipe ars_nouveau:crush×1, crafting_shapeless×1, create:crushing×1, create:splashing×1 (+1) [ars_unification:crush/createmetalwork/mekanism/crushing/amaramber_dust_from_ingot (+4)]	7: createmetalwork:blasting/amaramber_ingot_from_dust_from_eternal_starlight, createmetalwork:mixing/melting/molten_amaramber_from_dust (+5)
+item	createmetalwork:ancient_scrap_dust	Ancient Scrap Dust		recipe create:crushing×1, create:splashing×1 [createmetalwork:crushing/ancient_scrap_dust_from_crushed (+1)]	6: createmetalwork:mixing/alloying/molten_netherite_from_molten_gold_and_dust_from_alltheores, createmetalwork:mixing/melting/molten_ancient_scrap_from_dust (+4)
+item	createmetalwork:andesite_dust	Andesite Dust		recipe create:crushing×1, create:splashing×1 [createmetalwork:crushing/andesite_dust_from_crushed (+1)]	1: createmetalwork:mixing/melting/molten_andesite_from_dust
+item	createmetalwork:cincinnasite_dust	Cincinnasite Dust		recipe ars_nouveau:crush×1, crafting_shapeless×1, create:crushing×1, create:splashing×1 (+1) [ars_unification:crush/createmetalwork/mekanism/crushing/cincinnasite_dust_from_ingot (+4)]	5: createmetalwork:mixing/melting/molten_cincinnasite_from_dust, createmetalwork:tfmg/industrial_blasting/cincinnasite_from_dust (+3)
+item	createmetalwork:crushed_ancient_scrap	Crushed Ancient Scrap		recipe create:crushing×2 [createmetalwork:crushing/crushed_ancient_scrap_from_ancient_debris (+1)]	5: createmetalwork:crushing/ancient_scrap_dust_from_crushed, createmetalwork:milling/dirty_ancient_scrap_dust (+3)
+item	createmetalwork:crushed_andesite	Crushed Andesite		recipe create:crushing×1 [createmetalwork:crushing/crushed_andesite_from_andesite]	3: createmetalwork:crushing/andesite_dust_from_crushed, createmetalwork:milling/dirty_andesite_dust (+1)
+item	createmetalwork:crushed_raw_aethersent	Crushed Raw Aethersent		recipe create:crushing×1 [createmetalwork:crushing/crushed_raw_aethersent_from_raw]	7: createmetalwork:compacting/aethersent_ingot_from_crushed_from_eternal_starlight, createmetalwork:crushing/aethersent_dust_from_crushed (+5)
+item	createmetalwork:crushed_raw_amaramber	Crushed Raw Amaramber		recipe create:crushing×1 [createmetalwork:crushing/crushed_raw_amaramber_from_raw]	7: createmetalwork:compacting/amaramber_ingot_from_crushed_from_eternal_starlight, createmetalwork:crushing/amaramber_dust_from_crushed (+5)
+item	createmetalwork:crushed_raw_cincinnasite	Crushed Raw Cincinnasite		recipe create:crushing×2 [createmetalwork:crushing/crushed_raw_cincinnasite_from_cincinnasite_ore (+1)]	5: createmetalwork:crushing/cincinnasite_dust_from_crushed, createmetalwork:eternal_starlight/alloy/cincinnasite_from_crushed_raw_materials_from_betternether (+3)
+item	createmetalwork:crushed_raw_deepsilver	Crushed Raw Deepsilver		recipe create:crushing×1 [createmetalwork:crushing/crushed_raw_deepsilver_from_raw]	7: createmetalwork:compacting/deepsilver_ingot_from_crushed_from_eternal_starlight, createmetalwork:crushing/deepsilver_dust_from_crushed (+5)
+item	createmetalwork:crushed_raw_iridium	Crushed Raw Iridium		recipe create:crushing×1 [createmetalwork:crushing/crushed_raw_iridium_from_raw]	7: createmetalwork:compacting/iridium_ingot_from_crushed_from_alltheores, createmetalwork:crushing/iridium_dust_from_crushed_from_alltheores (+5)
+item	createmetalwork:crushed_raw_thallasium	Crushed Raw Thallasium		recipe create:crushing×1 [createmetalwork:crushing/crushed_raw_thallasium_from_raw]	6: createmetalwork:crushing/thallasium_dust_from_crushed, createmetalwork:eternal_starlight/alloy/thallasium_from_crushed_raw_materials_from_betterend (+4)
+item	createmetalwork:deepsilver_dust	Deepsilver Dust		recipe ars_nouveau:crush×1, crafting_shapeless×1, create:crushing×1, create:splashing×1 (+1) [ars_unification:crush/createmetalwork/mekanism/crushing/deepsilver_dust_from_ingot (+4)]	7: createmetalwork:blasting/deepsilver_ingot_from_dust_from_eternal_starlight, createmetalwork:mixing/melting/molten_deepsilver_from_dust (+5)
+item	createmetalwork:dirty_aethersent_dust	Dirty Aethersent Dust		recipe create:milling×1 [createmetalwork:milling/dirty_aethersent_dust]	6: createmetalwork:splashing/aethersent_dust_from_dirty, createmetalwork:tfmg/arc_furnace/aethersent (+4)
+item	createmetalwork:dirty_amaramber_dust	Dirty Amaramber Dust		recipe create:milling×1 [createmetalwork:milling/dirty_amaramber_dust]	6: createmetalwork:splashing/amaramber_dust_from_dirty, createmetalwork:tfmg/arc_furnace/amaramber (+4)
+item	createmetalwork:dirty_ancient_scrap_dust	Dirty Ancient Scrap Dust		recipe create:milling×1 [createmetalwork:milling/dirty_ancient_scrap_dust]	6: createmetalwork:splashing/ancient_scrap_dust_from_dirty, createmetalwork:tfmg/arc_furnace/ancient_scrap (+4)
+item	createmetalwork:dirty_andesite_dust	Dirty Andesite Dust		recipe create:milling×1 [createmetalwork:milling/dirty_andesite_dust]	1: createmetalwork:splashing/andesite_dust_from_dirty
+item	createmetalwork:dirty_cincinnasite_dust	Dirty Cincinnasite Dust		recipe create:milling×1 [createmetalwork:milling/dirty_cincinnasite_dust]	6: createmetalwork:splashing/cincinnasite_dust_from_dirty, createmetalwork:tfmg/arc_furnace/cincinnasite (+4)
+item	createmetalwork:dirty_deepsilver_dust	Dirty Deepsilver Dust		recipe create:milling×1 [createmetalwork:milling/dirty_deepsilver_dust]	6: createmetalwork:splashing/deepsilver_dust_from_dirty, createmetalwork:tfmg/arc_furnace/deepsilver (+4)
+item	createmetalwork:dirty_lithium_dust	Dirty Lithium Dust		recipe create:milling×1 [createmetalwork:milling/dirty_lithium_dust]	7: createmetalwork:splashing/lithium_dust_from_dirty_from_mekanism, createmetalwork:tfmg/arc_furnace/lithium (+5)
+item	createmetalwork:dirty_thallasium_dust	Dirty Thallasium Dust		recipe create:milling×1 [createmetalwork:milling/dirty_thallasium_dust]	6: createmetalwork:splashing/thallasium_dust_from_dirty, createmetalwork:tfmg/arc_furnace/thallasium (+4)
+item	createmetalwork:dirty_tungsten_dust	Dirty Tungsten Dust			6: createmetalwork:splashing/tungsten_dust_from_dirty, createmetalwork:tfmg/arc_furnace/tungsten (+4)
+item	createmetalwork:molten_aeternium_bucket	Molten Aeternium Bucket
+item	createmetalwork:molten_aethersent_bucket	Molten Aethersent Bucket
+item	createmetalwork:molten_amaramber_bucket	Molten Amaramber Bucket
+item	createmetalwork:molten_ancient_scrap_bucket	Molten Ancient Scrap Bucket
+item	createmetalwork:molten_andesite_alloy_bucket	Molten Andesite Alloy Bucket
+item	createmetalwork:molten_andesite_bucket	Molten Andesite Bucket
+item	createmetalwork:molten_cincinnasite_bucket	Molten Cincinnasite Bucket
+item	createmetalwork:molten_deepsilver_bucket	Molten Deepsilver Bucket
+item	createmetalwork:molten_golem_steel_bucket	Molten Golem Steel Bucket
+item	createmetalwork:molten_lithium_bucket	Molten Lithium Bucket
+item	createmetalwork:molten_magnetic_alloy_bucket	Molten Magnetic Alloy Bucket
+item	createmetalwork:molten_terminite_bucket	Molten Terminite Bucket
+item	createmetalwork:molten_thallasium_bucket	Molten Thallasium Bucket
+item	createmetalwork:molten_thermal_springstone_bucket	Molten Thermal Springstone Bucket
+item	createmetalwork:molten_tungsten_bucket	Molten Tungsten Bucket
+item	createmetalwork:molten_unrealium_bucket	Molten Unrealium Bucket
+item	createmetalwork:thallasium_dust	Thallasium Dust		recipe ars_nouveau:crush×1, crafting_shapeless×1, create:crushing×1, create:splashing×1 (+1) [ars_unification:crush/createmetalwork/mekanism/crushing/thallasium_dust_from_ingot (+4)]	5: createmetalwork:mixing/melting/molten_thallasium_from_dust, createmetalwork:tfmg/industrial_blasting/thallasium_from_dust (+3)
+item	createmetalwork:tungsten_dust	Tungsten Dust			24: alchemistry:dissolver/dusts/tungsten, celestech:triturador/otros_mods/tungsten_ore (+22)

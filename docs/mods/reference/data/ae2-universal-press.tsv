@@ -1,0 +1,2 @@
+kind	id	name	stats	obtain	used_in
+item	ae_universal_press:universal_inscriber_press	Universal Inscriber Press		recipe ae2:inscriber×1, crafting_shaped×1 [ae_universal_press:universal_press_mega (+1)]	10: ae_universal_press:accumulationprocessorprint, ae_universal_press:calculationprocessorprint (+8)

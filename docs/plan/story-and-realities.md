@@ -1,76 +1,78 @@
-# Story, Collided Realities, Hub & Live Collisions
+# Fractured Realities
 
-> Narrative tone: *Gate* meets *Demon Lord 2077* and *The Witcher* — modern tactical steel, cyberpunk mega-industry, ancient alchemy, cursed realms, and high fantasy mashed violently together, escalating toward an orbital **Leyline Confluence**.
+*Writer’s guide · Spoilers through the Leyline Confluence*
 
----
+At 03:15 the bell at Bastion Zero rings three times. The nearest stretch of water is a puddle under half a boat. Maren, who has spent the last fortnight keeping a whole settlement fed, runs out of the kitchen in her stockings.
 
-## 1. The Fracture & Narrative Arc
+Three bells mean **hold the boat**. Somebody is still coming.
 
-A runaway leyline convergence tore open multiple parallel realities and slammed fragments of all of them onto one unstable anchor world (**Bastion Zero**). Nothing matches its neighbors: pre-war concrete highways and shattered towers sit a mile from medieval citadels, draconic mountain ranges, and chromatic subterranean veins.
+## What happened
 
-Instead of handing players the entire story upfront, progression unfolds in **three escalating acts**:
+The leylines of several worlds crossed. A city, pieces of other coastlines and people in the middle of ordinary errands came through. Survivors built a research station around a stone that keeps the things hunting them outside. They call it the Anchor. Every camp has a different theory about it. The player arrives with as much authority on the subject as the last person through the door.
 
-1. **Act I — *The Repair* (Tiers 0–5)**: Survivors at **Bastion Zero** attempt to stabilize the fractured world by conquering its six elemental realities, forging **6 Reality Keystones**, and assembling the `kubejs:leyline_anchor_core` to seal **The Convergence Breach**.
-2. **The Twist — Anchor Collapse**: Rather than mending reality, the six Keystones overload the Rift Anchor. **Bringer of Doom** erupts from the breach, shattering the Anchor (`kubejs:shattered_anchor_fragment`), triggering **Armageddon Hardmode**, and revealing **Act II** + the **Starlight Frontier**.
-3. **Act II — *Dominion* (Tiers 6–7, Hidden until Twist)**: You cannot patch a broken planet; you have to rule every law holding it together first. Players purge **Armageddon Hardmode Keepers** and **Eternal Starlight**, forge **12 Fracture Seals**, bind `kubejs:dormant_sovereigns_crown`, and awaken `kubejs:sovereigns_crown` inside **The Gauntlet of Rupture**.
-4. **Act III — *The Chronos-Singularity Ark* (Tiers 8–9, Hidden until Act II Clear)**: With the Crown pinning the atmosphere stable, **Reinhardt's HBM** rockets finally clear orbit. Humanity and its allies harvest **11 planetary bodies**, tame **Singulo's rotating black hole**, compile **4 Ark Subsystems** into `kubejs:reality_recompiler_core`, survive **Zero-Point Purge**, and compile a brand-new stable universe (**Omniversal Core**).
+Keep two questions separate. How do we get home? Who gets left behind when we go? The first drives the work on the Anchor. By the time the crew can answer it they have to live with the second.
 
----
+## First watch · The Night Ferry
 
-## 2. The Collided Realities
+The [settlement](../bastion-zero-hub.md) carries the scene. The [quest book](../../pack/config/ftbquests/quests/lang/en_us.snbt) carries the instructions. Players who chase the signal get a second account of the same fights. A player who skips a conversation can still finish the campaign.
 
-| Reality | Tier Band | Visual / Gameplay Identity | Core Mods Anchoring This Reality |
-|---|---|---|---|
-| **0–1. Terra-Prime (*Bastion Zero*)** | Tiers 0–1 | Ruined city blocks, overgrown suburbs, medieval outposts, gunpowder workshops, early steam & brass smelters | `Lost Cities` (`rarecities` / `lostcities:lostcity`), `Towns & Towers`, `Medieval Buildings`, `When Dungeons Arise`, `Create`, `Modern Industrialization`, `TaCZ`, `Born in Chaos`, `Armed Skeletons`, `Armageddon` (Iron Colossus / Goblin Lord) |
-| **2. The Verdant Veil** | Tier 2 | Eternal twilight canopies, draconic peaks, flooded northern trenches, primal source conduits | `Twilight Forest` + `Twilight Endgame`, `Ice & Fire CE`, `Aquamirae`, `Ars Nouveau` + addons, `Mowzie's Mobs`, `Alex's Mobs`, `Armageddon` (Arion) |
-| **3. The Scorched Crucible** | Tier 3 | Brimstone oceans, subterranean crude oil, blood altars, eldritch spellbooks, forbidden rituals | `BetterNether`, `Incendium`, `Neo Vitae` (Blood Magic), `Iron's Spells 'n Spellbooks`, `Forbidden & Arcanus`, `MI Oil Age`, `PneumaticCraft`, `Bosses of Mass Destruction`, `Armageddon` (Eldorath → Zoranth) |
-| **4. The Chromatic Abyss** | Tier 4 | Living sculk deeps, solid pigment geodes, qliphoth containment tears, early AE2/RS digital networks | `Deeper and Darker` (`The Otherside`), `Spectrum` (`Deeper Down` / `The Conservatory`), `Qliphoth Awakening`, `Applied Energistics 2`, `Refined Storage`, `Industrial Foregoing`, `Vic's Point Blank`, `Armageddon` (Zoranth → Elvenite Paladin) |
-| **5. The Astral Shatter** | Tier 5 | Shattered End voids, high-energy nuclear reactors, orbital artillery, heavy military vehicles | `BetterEnd: New Dawn`, `Nullscape`, `Unusual End`, `Mekanism`, `Oritech`, `Superb Warfare`, `SKY ACES`, `TaCZ` heavy arms, `L_Ender's Cataclysm`, `Armageddon` (Vaedric → Bringer of Doom) |
-| **6. The Starlight Frontier** | Tiers 6–7 | Alien starlit wilderness unlocked only after Act I fails; Hardmode calamities, godforged affixes, antimatter | `Eternal Starlight`, `Armageddon Hardmode` (`The Calamities`, `Sanghor`, `Zoranth Zenith`, `Nyxaris`), `Apotheosis` (`Summit`/`Pinnacle`), `Mekanism Generators`, `Alchemistry` |
-| **7. The Orbital Frontier & Void** | Tiers 8–9 | Off-world rocketry across 11 bodies, black-hole harvesting, stellar arrays, matter replication, time paradox | `Reinhardt's HBM` (11 space dimensions), `Singulo`, `CelesTech`, `MI Quantum`, `Replication`, `Just Dire Things` (`Paradox`), `AdvancedAE` |
-| **Fracture Shards** *(Cross-Reality)* | Ongoing (Tiers 1–9) | Scattered superhero & anime reality anomalies arriving mid-campaign via **Live Reality Collisions** | `Marvel Superheroes` (live now), plus future **Collision #1 / #2 / #3** Ben 10 & anime power waves |
+### Intake
 
----
+Vance gives every arrival three blanks in a ledger. The last asks what you were doing before you got here. Let the single boot by the door establish how little warning people had. Take the Tome in Getting Started. Sign the watch sheet in Act I and read Vance’s water-stained datapad. His dates keep changing. The time of the bell never does.
 
-## 3. Bastion Zero Hub
+Face the Anchor. The booth on the left has a brass bell plate. One pull brings three knocks back up the cable. **Vance** already has the right page open. **Maren** remembers a man in a wedding suit who once had to swim after a departing boat. **Pell** followed the cable to an iron fist under the floor. She can show you the damage it did to her pliers.
 
-Bastion Zero is both the mechanical spawn safe-zone and the thematic heart of the campaign (full NPC build script in [`docs/bastion-zero-hub.md`](../bastion-zero-hub.md)):
+Follow the gold line west. Read the timetable by the broken bow. Between one kitchen tile and the next there used to be a drain. Maren was standing on one side of it and Tomas was on the other. He was halfway through a joke.
 
-- **Mixed Reality Terrain (`pack/config/lostcities/common.toml`)**:
-  - Overworld uses `"minecraft:overworld=rarecities"` so isolated ruined city districts generate organically alongside `Towns and Towers` and `Medieval Buildings`.
-  - `"lostcities:lostcity=default"` provides a dense ruined-metropolis dimension locked behind **The Iron Colossus** (`armageddon_mod:the_iron_keeper`).
-- **Hub Protection & Pacing (`pack/config/incontrol/spawn.json`)**:
-  - Hostile natural spawns denied within `96` blocks of Overworld world spawn; `bastion_zero.js` keeps every hostile mob out of the base itself.
-  - `iceandfire:ice_dragon` and `iceandfire:lightning_dragon` buffered beyond `1,500` blocks of spawn.
-  - Early-zone (`<800` blocks) `armedskeletons`, `born_in_chaos_v1`, and `tacz_bandits` reduced by `50%`.
-  - Nether hostile cap fixed at `45` per player to keep co-op excursions playable.
-- **The people there** know only that worlds are colliding. This page is the designers' view and holds the answers; nothing on it may be said in dialogue, item text, or broadcasts. See the writing rules in [`docs/bastion-zero-hub.md`](../bastion-zero-hub.md).
+### First trip out
 
----
+Make a dry place to return to. Oren’s fire and barrel give the next wet arrival somewhere to leave their things. Kael’s lesson with a bow is about moving your feet. Set a bed, mine copper, put aside redstone and zinc, and make brass before the Nether. Pell’s spare parts order is optional. The remote itself needs five andesite alloy and one brass ingot.
 
-## 4. Progressive Revelation & Live Reality Collisions
+Take the road south at least a hundred blocks beyond the gate. Leave room to dodge. The purple flower above the trees belongs to the **Iron Colossus**. The first time the player sees it, the flower gives away the target. Read the maintenance slip afterwards. People fleeing smoke used it to find a way out.
 
-To sell the feeling that **new realities are still crashing into Bastion Zero over time**, three live collision events are wired in [`pack/kubejs/server_scripts/dimension_locks_and_collisions.js`](../../pack/kubejs/server_scripts/dimension_locks_and_collisions.js) and [`pack/config/ftbquests/quests/chapters/powers_fracture_shards.snbt`](../../pack/config/ftbquests/quests/chapters/powers_fracture_shards.snbt):
+### First return
 
-| Event | Trigger | Advancement ID | Quest Hook ID (`powers_fracture_shards`) | Broadcast & Role |
-|---|---|---|---|---|
-| **Collision #1: Nether Breach** | Defeat **Eldorath** (`armageddon_mod:overworld_conqueror`) | `lead_leylines:collision_1_nether` | `200000000000117B` (hidden until `200000000000103B`) | A one-line unexplained omen in chat; future **Tier 3–4 magic/cursed anime power wave** hook |
-| **Collision #2: Orbital Impact** | Slay **Ender Dragon** (`minecraft:end/kill_dragon`) | `lead_leylines:collision_2_orbital` | `200000000000117E` (hidden until `200000000000107E`) | A one-line unexplained omen in chat; future **Ben 10 / Omnitrix & alien DNA wave** hook |
-| **Collision #3: Anchor Failure** | Complete Act I (`lead_leylines:act1_anchor_failed`) | `lead_leylines:act1_anchor_failed` | `2000000000001181` (hidden until `200000000000109C`) | Unleashes Armageddon Hardmode, reveals Act II chapters, and opens future **Tier 6–7 apex anime power wave** hook |
+Iron works again. Vance keeps opening the gate just to hear the hinge. Oren has saved a sliver that came out of a boy’s hand by itself. **Lyra** has found the word she translated as *guard* in a children’s song. **Kael** wonders what a giant would have to stand in front of to keep it still for so long.
 
----
+Save three Colossal Iron Ingots and keep the relic. At the orange flags, touch the spanner plate. Pell’s boiler is picking up a woman selling tickets. Five fares paid. One passenger carried. Maren can tell you who they were by the noises they made.
 
-## 5. Collectible Lore System
+Pick up a Modern Industrialization Forge Hammer before placing it. Pell flattens the clapper, revealing a round stamp. Use one Colossal Iron Ingot and four gold ingots for a Strange Coin. The bell wire draws the coin uphill. A pair of lanterns for the road and a water pump for Pell’s boiler can wait.
 
-Eight custom right-clickable lore items (`pack/kubejs/startup_scripts/fractured_realities_items.js`) deliver in-world backstory both as quest rewards (`lore_and_relics`) and rare exploration drops in vanilla/structure chests (via NeoForge `neoforge:add_table` global loot modifiers in [`pack/global_packs/required_data/lead-leylines-fractured-realities/data/lead_leylines/loot_modifiers/`](../../pack/global_packs/required_data/lead-leylines-fractured-realities/data/lead_leylines/loot_modifiers)):
+### Second trip out
 
-| Item ID | Written by | What it is really about (the item only hints at it) | Chest Loot Pool (Chance) |
-|---|---|---|---|
-| `kubejs:lore_datapad_bastion` | Commander Vance — Log #01 | Day 14 since the Fracture; Iron Colossus jamming smelters & TaCZ armory | `overworld_lore` (`14%` across dungeons, mineshafts, outposts, ruined portals) |
-| `kubejs:lore_datapad_keepers` | Warden Kael — Briefing #02 | Keepers are emergency tectonic/dimensional pins holding the crust together | `overworld_lore` (`14%`), `verdant_lore` (`16%`) |
-| `kubejs:lore_tablet_verdant` | Archivist Lyra — Tablet #03 | Twilight's Ruler at the Final Castle guards the oldest leyline root; dragons on frozen ridges | `verdant_lore` (`16%` across mansions, stronghold libraries, jungle temples) |
-| `kubejs:lore_tablet_crucible` | Inscription #04 | Beneath Eldorath's seal lies brimstone, oil, fire-wyrms, and blood/arcane metallurgy | `crucible_lore` (`16%` across nether bridges, bastions) |
-| `kubejs:lore_datapad_chromatic` | Dr. Aris Solis — Report #05 | White light splitting into Spectrum pigments, Otherside sculk, and Qliphoth anomalies | `chromatic_lore` (`20%` across ancient cities & ice boxes) |
-| `kubejs:lore_datapad_failure` | Emergency Log #06 | Why the Six Keystones overloaded the Anchor; why Dominion is the only path to an Ark | `crucible_lore` (`16%`), `chromatic_lore` (`20%`) |
-| `kubejs:lore_tablet_dominion` | Codex #07 | Binding all Twelve Keepers into Twelve Fracture Seals to awaken Sovereign's Crown | `end_lore` (`18%` in `end_city_treasure`) |
-| `kubejs:lore_datapad_ark` | Project Chronos #08 | Launching HBM rockets past the Crown-stabilized sky to harvest moons & Singulo's black hole | `end_lore` (`18%` in `end_city_treasure`) |
+The player using the coin needs the Iron victory. Take the same road, clear the smaller goblins and leave yourself an exit. The **Goblin Lord** keeps a purse of punched coins. The mint wanted to count gold. He was counting households that made it across. An unpunched coin meant somebody still needed fetching.
+
+Gold equipment works and the Keeper condition for Apotheosis Frontier is met. Save the relic. Vance has drawn six more lines in the ledger and left them blank.
+
+### Hold the boat
+
+Return west to the teal flags. The tide plate fogs over. Five large handprints and a small one come through. Go inside and give Maren a minute. When you move your thumb, the little hand moves too.
+
+That is the first answer. Something on the other side can see you right now. Leave the passengers’ location open. **Solis** has caught a tide in a dish. **Ilse** needs someone to check her routes. Maren wants a second clock so she can time the bread without moving the hands of the first one.
+
+The next job is steel. Two saved ingots and the returned Iron relic go into the Emerald Totem with the other materials. Arion guards the road at dusk.
+
+## Off the Chart
+
+These are optional survey assignments in Lore Codex. The listed milestones open the quests. Each destination keeps its own entrance and research requirements. A survey pays supplies and XP. No survey feeds a required Keeper quest.
+
+| After | Field question | What the player brings back |
+|---|---|---|
+| Goblin Lord | Is Ilse’s second giant the one Kael saw? Can two doors share an address? | A timed entry to the Crystal Colossus Lair and a personal landing in the Last Millennium. Bring the crew through the same entrance. |
+| First Nether visit | Is the ferryman on the Styx the one Maren remembers? | A passage through the Gate of Hades into Kryzenth’s Underworld, then a separate eight-socket crossing to the Abyss. |
+| Zoranth | What happens when a lamp goes out in the Depths? What is under Titan’s ice? | Light for the Depths. From Titan, save Water-Ice Bedrock for the ocean study. Ocean samples help pay for a Hadal Trench dive back on Earth. |
+| Ender Dragon | Can Ilse see both shores from above? | A view from the Theoretical Sciences station. Its capsule can return home long before a heavy HBM rocket can hold a course. |
+
+The Lair and Underworld use dimension tasks. Visit again with the assignment open if necessary. The other seven use native advancements. The Crystal Colossus cannot stand in for the Iron Keeper.
+
+## The rest of the crossing
+
+**Act I · The Repair.** Arion opens the Twilight Forest. After Eldorath, every flame leans the same way. Enter the Nether for the fire hearts and follow the blood trail into Neo Vitae. Zoranth opens the Otherside and Deeper Down. The Elvenite Paladin admits the crew to the End. After the Dragon the sky looks back. Vaedric and the machinery of the End supply the final work on six Keystones.
+
+**The breach.** For four seconds the repair works. Maren sees the rest of the kitchen. Every other shore tries to land at the same place. The Anchor breaks, the Bringer emerges and the crew must stay for its second form. When the fight is done, let the people who built the machine wonder what the Keepers had been holding back.
+
+**Act II · Dominion.** The Calamities guard Eternal Starlight. Sanghor guards the Conservatory. Zenith and Nyxaris complete the set of twelve Seals. Seven go into a Crown and five travel on to the Ark. Lyra lays the Crown flat on Ilse’s map. Its weight holds a coastline in place. After the Gauntlet, Ilse reaches for a pen.
+
+**Act III · The Ark.** With a steady course, the crew can use HBM orbit and ten worlds beyond it. Singulo, CelesTech and the industrial lines supply four Ark systems. Pell starts with the width of a stretcher. Maren packs a jar of sourdough. When the Recompiler starts and the Zero-Point Purge closes in, three bells sound. Vance holds the doors open.
+
+**The Confluence.** The Omniversal Core gives the survivors a stable world together. Let Tomas finish his joke off the page. End on Maren’s laugh and the other half of the loaf.

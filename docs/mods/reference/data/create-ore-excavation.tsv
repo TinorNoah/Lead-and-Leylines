@@ -1,0 +1,15 @@
+kind	id	name	stats	obtain	used_in
+block	createoreexcavation:io_block	Multiblock IO	hardness 10
+block	createoreexcavation:kinetic_input	Multiblock Rotational Input	hardness 10
+block	createoreexcavation:multiblock	Multiblock	hardness 10
+item	createoreexcavation:diamond_drill	Diamond Drill		recipe crafting_shaped×1 [createoreexcavation:diamond_drill]	1: minecraft:netherite_drill_smithing
+item	createoreexcavation:drill	Iron Drill		recipe crafting_shaped×1 [createoreexcavation:drill]	1: createoreexcavation:diamond_drill
+item	createoreexcavation:drilling_machine	Drilling Machine		recipe create:mechanical_crafting×1 [createoreexcavation:drilling_machine]; mined createoreexcavation:drilling_machine
+item	createoreexcavation:extractor	Fluid Well Extractor		recipe create:mechanical_crafting×1 [createoreexcavation:extractor]; mined createoreexcavation:extractor
+item	createoreexcavation:netherite_drill	Netherite Drill		recipe smithing_transform×1 [minecraft:netherite_drill_smithing]	2: createoreexcavation:drilling/hardened_diamond, createoreexcavation:drilling/netherite
+item	createoreexcavation:raw_diamond	Raw Diamond		recipe createoreexcavation:drilling×2 [createoreexcavation:drilling/diamond (+1)]	3: createoreexcavation:cutting/diamond_cutting, createoreexcavation:ore_vein_type/diamond (+1)
+item	createoreexcavation:raw_emerald	Raw Emerald		recipe createoreexcavation:drilling×1 [createoreexcavation:drilling/emerald]	2: createoreexcavation:cutting/emerald_cutting, createoreexcavation:ore_vein_type/emerald
+item	createoreexcavation:raw_redstone	Raw Redstone		recipe createoreexcavation:drilling×1 [createoreexcavation:drilling/redstone]	3: createoreexcavation:crushing/redstone_crushing, createoreexcavation:milling/redstone_milling (+1)
+item	createoreexcavation:sample_drill	Sample Drill		recipe create:mechanical_crafting×1 [createoreexcavation:sample_drill]; mined createoreexcavation:sample_drill
+item	createoreexcavation:vein_atlas	Ore Vein Atlas		recipe crafting_shaped×1 [createoreexcavation:vein_atlas]
+item	createoreexcavation:vein_finder	Ore Vein Finder		recipe crafting_shaped×1 [createoreexcavation:vein_finder]

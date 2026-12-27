@@ -1,0 +1,51 @@
+kind	id	name	stats	obtain	used_in
+item	terrain_slabs:basalt_slab	Basalt Slab		recipe crafting_shaped×1 [terrain_slabs:basalt_slab]; mined terrain_slabs:basalt_slab
+item	terrain_slabs:black_terracotta_slab	Black Terracotta Slab		recipe crafting_shaped×1 [terrain_slabs:black_terracotta_slab]; mined terrain_slabs:black_terracotta_slab
+item	terrain_slabs:blue_ice_slab	Blue Ice Slab		recipe crafting_shaped×1 [terrain_slabs:blue_ice_slab]; mined terrain_slabs:blue_ice_slab
+item	terrain_slabs:brown_terracotta_slab	Brown Terracotta Slab		recipe crafting_shaped×1 [terrain_slabs:brown_terracotta_slab]; mined terrain_slabs:brown_terracotta_slab
+item	terrain_slabs:calcite_slab	Calcite Slab		recipe crafting_shaped×1 [terrain_slabs:calcite_slab]; mined terrain_slabs:calcite_slab
+item	terrain_slabs:clay_slab	Clay Slab		recipe crafting_shaped×1 [terrain_slabs:clay_slab]; mined terrain_slabs:clay_slab
+item	terrain_slabs:coarse_slab	Coarse Dirt Slab		recipe crafting_shaped×1 [terrain_slabs:coarse_slab]; mined terrain_slabs:coarse_slab
+item	terrain_slabs:crimson_nylium_slab	Crimson Nylium Slab		recipe crafting_shaped×1 [terrain_slabs:crimson_nylium_slab]; mined terrain_slabs:crimson_nylium_slab
+item	terrain_slabs:cyan_terracotta_slab	Cyan Terracotta Slab		recipe crafting_shaped×1 [terrain_slabs:cyan_terracotta_slab]; mined terrain_slabs:cyan_terracotta_slab
+item	terrain_slabs:deepslate_slab	Deepslate Slab		recipe crafting_shaped×1 [terrain_slabs:deepslate_slab]; mined terrain_slabs:deepslate_slab
+item	terrain_slabs:dirt_slab	Dirt Slab		recipe crafting_shaped×1 [terrain_slabs:dirt_slab]; mined terrain_slabs:dirt_slab
+item	terrain_slabs:endstone_slab	End Stone Slab		recipe crafting_shaped×1 [terrain_slabs:endstone_slab]; mined terrain_slabs:endstone_slab
+item	terrain_slabs:grass_slab	Grass Slab		recipe crafting_shaped×1 [terrain_slabs:grass_slab]; mined terrain_slabs:grass_slab
+item	terrain_slabs:gravel_slab	Gravel Slab		recipe crafting_shaped×1 [terrain_slabs:gravel_slab]; mined terrain_slabs:gravel_slab
+item	terrain_slabs:ice_slab	Ice Slab		recipe crafting_shaped×1 [terrain_slabs:ice_slab]; mined terrain_slabs:ice_slab
+item	terrain_slabs:light_blue_terracotta_slab	Light Blue Terracotta Slab		recipe crafting_shaped×1 [terrain_slabs:light_blue_terracotta_slab]; mined terrain_slabs:light_blue_terracotta_slab
+item	terrain_slabs:light_gray_terracotta_slab	Light Gray Terracotta Slab		recipe crafting_shaped×1 [terrain_slabs:light_gray_terracotta_slab]; mined terrain_slabs:light_gray_terracotta_slab
+item	terrain_slabs:moss_slab	Moss Slab		recipe crafting_shaped×1 [terrain_slabs:moss_slab]; mined terrain_slabs:moss_slab
+item	terrain_slabs:mud_slab	Mud Slab		recipe crafting_shaped×1 [terrain_slabs:mud_slab]; mined terrain_slabs:mud_slab
+item	terrain_slabs:mycelium_slab	Mycelium Slab		recipe crafting_shaped×1 [terrain_slabs:mycelium_slab]; mined terrain_slabs:mycelium_slab
+item	terrain_slabs:netherrack_slab	Netherrack Slab		recipe crafting_shaped×1 [terrain_slabs:netherrack_slab]; mined terrain_slabs:netherrack_slab
+item	terrain_slabs:orange_terracotta_slab	Orange Terracotta Slab		recipe crafting_shaped×1 [terrain_slabs:orange_terracotta_slab]; mined terrain_slabs:orange_terracotta_slab
+item	terrain_slabs:packed_ice_slab	Packed Ice Slab		recipe crafting_shaped×1 [terrain_slabs:packed_ice_slab]; mined terrain_slabs:packed_ice_slab
+item	terrain_slabs:packed_mud_slab	Packed Mud Slab		recipe crafting_shaped×1 [terrain_slabs:packed_mud_slab]; mined terrain_slabs:packed_mud_slab
+item	terrain_slabs:path_slab	Dirt Path Slab		recipe crafting_shaped×1 [terrain_slabs:path_slab]; mined terrain_slabs:path_slab
+item	terrain_slabs:podzol_slab	Podzol Slab		recipe crafting_shaped×1 [terrain_slabs:podzol_slab]; mined terrain_slabs:podzol_slab
+item	terrain_slabs:red_sand_slab	Red Sand Slab		recipe crafting_shaped×1 [terrain_slabs:red_sand_slab]; mined terrain_slabs:red_sand_slab
+item	terrain_slabs:red_terracotta_slab	Red Terracotta Slab		recipe crafting_shaped×1 [terrain_slabs:red_terracotta_slab]; mined terrain_slabs:red_terracotta_slab
+item	terrain_slabs:rooted_dirt_slab	Rooted Dirt Slab		recipe crafting_shaped×1 [terrain_slabs:rooted_dirt_slab]; mined terrain_slabs:rooted_dirt_slab
+item	terrain_slabs:sand_slab	Sand Slab		recipe crafting_shaped×1 [terrain_slabs:sand_slab]; mined terrain_slabs:sand_slab
+item	terrain_slabs:smooth_basalt_slab	Smooth Basalt Slab		recipe crafting_shaped×1 [terrain_slabs:smooth_basalt_slab]; mined terrain_slabs:smooth_basalt_slab
+item	terrain_slabs:snow_slab	Snow Slab		recipe crafting_shaped×1 [terrain_slabs:snow_slab]; mined terrain_slabs:snow_slab
+item	terrain_slabs:soul_sand_slab	Soul Sand Slab		recipe crafting_shaped×1 [terrain_slabs:soul_sand_slab]; mined terrain_slabs:soul_sand_slab
+item	terrain_slabs:soul_soil_slab	Soul Soil Slab		recipe crafting_shaped×1 [terrain_slabs:soul_soil_slab]; mined terrain_slabs:soul_soil_slab
+item	terrain_slabs:terracotta_slab	Terracotta Slab		recipe crafting_shaped×1 [terrain_slabs:terracotta_slab]; mined terrain_slabs:terracotta_slab
+item	terrain_slabs:terrain_andesite_slab	Terrain Andesite Slab
+item	terrain_slabs:terrain_blackstone_slab	Terrain Blackstone Slab		mined terrain_slabs:terrain_blackstone_slab
+item	terrain_slabs:terrain_cobbled_deepslate_slab	Terrain Cobbled Deepslate Slab
+item	terrain_slabs:terrain_cobblestone_slab	Cobblestone Slab
+item	terrain_slabs:terrain_diorite_slab	Terrain Diorite Slab
+item	terrain_slabs:terrain_granite_slab	Terrain Granite Slab
+item	terrain_slabs:terrain_mossy_cobblestone_slab	Mossy Cobblestone Slab
+item	terrain_slabs:terrain_prismarine_slab	Terrain Prismarine Slab		mined terrain_slabs:terrain_prismarine_slab
+item	terrain_slabs:terrain_red_sandstone_slab	Terrain Red Sandstone Slab
+item	terrain_slabs:terrain_sandstone_slab	Terrain Sandstone Slab
+item	terrain_slabs:terrain_stone_slab	Terrain Stone Slab
+item	terrain_slabs:terrain_tuff_slab	Terrain Tuff Slab
+item	terrain_slabs:warped_nylium_slab	Warped Nylium Slab		recipe crafting_shaped×1 [terrain_slabs:warped_nylium_slab]; mined terrain_slabs:warped_nylium_slab
+item	terrain_slabs:white_terracotta_slab	White Terracotta Slab		recipe crafting_shaped×1 [terrain_slabs:white_terracotta_slab]; mined terrain_slabs:white_terracotta_slab
+item	terrain_slabs:yellow_terracotta_slab	Yellow Terracotta Slab		recipe crafting_shaped×1 [terrain_slabs:yellow_terracotta_slab]; mined terrain_slabs:yellow_terracotta_slab

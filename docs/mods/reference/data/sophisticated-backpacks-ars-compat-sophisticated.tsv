@@ -1,0 +1,10 @@
+kind	id	name	stats	obtain	used_in
+item	arssophisticatedcompat:agronomic_sourcelink_upgrade	Agronomic Sourcelink Upgrade		recipe crafting_shapeless×1 [arssophisticatedcompat:agronomic_sourcelink_upgrade]
+item	arssophisticatedcompat:alchemical_sourcelink_upgrade	Alchemical Sourcelink Upgrade		recipe crafting_shapeless×1 [arssophisticatedcompat:alchemical_sourcelink_upgrade]
+item	arssophisticatedcompat:enchanters_upgrade	Enchanter's Upgrade		recipe crafting_shapeless×1 [arssophisticatedcompat:enchanters_upgrade]
+item	arssophisticatedcompat:magic_backpack_upgrade_template	Magic Backpack Upgrade Template		recipe crafting_shaped×1 [arssophisticatedcompat:magic_backpack_upgrade_template]	8: arssophisticatedcompat:agronomic_sourcelink_upgrade, arssophisticatedcompat:alchemical_sourcelink_upgrade (+6)
+item	arssophisticatedcompat:mycelial_sourcelink_upgrade	Mycelial Sourcelink Upgrade		recipe crafting_shapeless×1 [arssophisticatedcompat:mycelial_sourcelink_upgrade]
+item	arssophisticatedcompat:potion_jar_upgrade	Potion Jar Upgrade		recipe crafting_shapeless×1 [arssophisticatedcompat:potion_jar_upgrade]
+item	arssophisticatedcompat:source_storage_upgrade	Source Storage Upgrade		recipe crafting_shaped×1 [arssophisticatedcompat:source_storage_upgrade]
+item	arssophisticatedcompat:vitalic_sourcelink_upgrade	Vitalic Sourcelink Upgrade		recipe crafting_shapeless×1 [arssophisticatedcompat:vitalic_sourcelink_upgrade]
+item	arssophisticatedcompat:volcanic_sourcelink_upgrade	Volcanic Sourcelink Upgrade		recipe crafting_shapeless×1 [arssophisticatedcompat:volcanic_sourcelink_upgrade]

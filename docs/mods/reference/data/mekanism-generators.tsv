@@ -1,0 +1,43 @@
+kind	id	name	stats	obtain	used_in
+block	mekanismgenerators:bioethanol	Bioethanol	hardness 100
+block	mekanismgenerators:deuterium	Liquid Deuterium	hardness 100	recipe mekanism:rotary×1, mekanism:separating×1, ufo:stellar_simulation×1 [mekanismgenerators:rotary/deuterium (+2)]
+block	mekanismgenerators:fusion_fuel	Liquid D-T Fuel	hardness 100	recipe mekanism:chemical_infusing×1, mekanism:rotary×1, ufo:stellar_simulation×1 [mekanismgenerators:chemical_infusing/fusion_fuel (+2)]
+block	mekanismgenerators:tritium	Liquid Tritium	hardness 100	recipe mekanism:activating×1, mekanism:rotary×1, mekanismelements:radiation_irradiating×1, ufo:stellar_simulation×1 [mekanismelements:radiation_irradiating/tritium (+3)]
+chemical	mekanismgenerators:deuterium	Deuterium		registry mekanism:chemical
+chemical	mekanismgenerators:fusion_fuel	D-T Fuel		registry mekanism:chemical
+chemical	mekanismgenerators:tritium	Tritium		registry mekanism:chemical
+item	mekanismgenerators:advanced_solar_generator	Advanced Solar Generator		recipe crafting_shaped×1 [mekanismgenerators:generator/advanced_solar]; mined mekanismgenerators:advanced_solar_generator	2: mekanismgenerators:module_solar_recharging_unit, mekmm:large_solar_neutron_activator
+item	mekanismgenerators:bio_generator	Bio-Generator		recipe crafting_shaped×1 [mekanismgenerators:generator/bio]; mined mekanismgenerators:bio_generator
+item	mekanismgenerators:bioethanol_bucket	Bioethanol Bucket
+item	mekanismgenerators:control_rod_assembly	Control Rod Assembly		recipe crafting_shaped×1 [mekanismgenerators:fission_reactor/control_rod_assembly]; mined mekanismgenerators:control_rod_assembly	1: mekanism_utilities:small_digital_assembler/compact_fission_reactor
+item	mekanismgenerators:deuterium_bucket	Liquid Deuterium Bucket
+item	mekanismgenerators:electromagnetic_coil	Electromagnetic Coil		recipe crafting_shaped×1 [mekanismgenerators:electromagnetic_coil]; mined mekanismgenerators:electromagnetic_coil	1: mekanism_utilities:small_digital_assembler/compact_industrial_turbine
+item	mekanismgenerators:fission_fuel_assembly	Fission Fuel Assembly		recipe create:mechanical_crafting×1 [mekanismgenerators:fission_reactor/fuel_assembly]; mined mekanismgenerators:fission_fuel_assembly	2: mekanism_utilities:small_digital_assembler/compact_fission_reactor, mekanismgenerators:fission_reactor/control_rod_assembly
+item	mekanismgenerators:fission_reactor_casing	Fission Reactor Casing		recipe crafting_shaped×1 [mekanismgenerators:fission_reactor/casing]; mined mekanismgenerators:fission_reactor_casing	3: mekanism_utilities:small_digital_assembler/compact_fission_reactor, mekanismgenerators:fission_reactor/logic_adapter (+1)
+item	mekanismgenerators:fission_reactor_logic_adapter	Fission Reactor Logic Adapter		recipe crafting_shaped×1 [mekanismgenerators:fission_reactor/logic_adapter]; mined mekanismgenerators:fission_reactor_logic_adapter	1: mekanism_utilities:small_digital_assembler/compact_fission_reactor
+item	mekanismgenerators:fission_reactor_port	Fission Reactor Port		recipe crafting_shaped×1 [mekanismgenerators:fission_reactor/port]; mined mekanismgenerators:fission_reactor_port	1: mekanism_utilities:small_digital_assembler/compact_fission_reactor
+item	mekanismgenerators:fusion_fuel_bucket	Liquid D-T Fuel Bucket
+item	mekanismgenerators:fusion_reactor_controller	Fusion Reactor Controller		recipe crafting_shaped×1 [mekanismgenerators:reactor/controller]; mined mekanismgenerators:fusion_reactor_controller	1: mekanism_utilities:small_digital_assembler/compact_fusion_reactor
+item	mekanismgenerators:fusion_reactor_frame	Fusion Reactor Frame		recipe crafting_shaped×1 [mekanismgenerators:reactor/frame]; mined mekanismgenerators:fusion_reactor_frame	4: mekanism_utilities:small_digital_assembler/compact_fusion_reactor, mekanismgenerators:reactor/controller (+2)
+item	mekanismgenerators:fusion_reactor_logic_adapter	Fusion Reactor Logic Adapter		recipe crafting_shaped×1 [mekanismgenerators:reactor/logic_adapter]; mined mekanismgenerators:fusion_reactor_logic_adapter
+item	mekanismgenerators:fusion_reactor_port	Fusion Reactor Port		recipe crafting_shaped×1 [mekanismgenerators:reactor/port]; mined mekanismgenerators:fusion_reactor_port	1: mekanism_utilities:small_digital_assembler/compact_fusion_reactor
+item	mekanismgenerators:gas_burning_generator	Gas-Burning Generator		recipe crafting_shaped×1 [mekanismgenerators:generator/gas_burning]; mined mekanismgenerators:gas_burning_generator
+item	mekanismgenerators:heat_generator	Heat Generator		recipe crafting_shaped×1 [mekanismgenerators:generator/heat]; mined mekanismgenerators:heat_generator	1: mekanismgenerators:module_geothermal_generator_unit
+item	mekanismgenerators:hohlraum	Hohlraum		recipe mekanism:metallurgic_infusing×1 [mekanismgenerators:hohlraum]
+item	mekanismgenerators:laser_focus_matrix	Laser Focus Matrix		recipe crafting_shaped×1 [mekanismgenerators:laser_focus_matrix]; mined mekanismgenerators:laser_focus_matrix	2: mekanism_extras:lead_coated_laser_focus_matrix, mekanism_utilities:small_digital_assembler/compact_fusion_reactor
+item	mekanismgenerators:module_geothermal_generator_unit	Geothermal Generator Unit		recipe crafting_shaped×1 [mekanismgenerators:module_geothermal_generator_unit]
+item	mekanismgenerators:module_solar_recharging_unit	Solar Recharging Unit		recipe crafting_shaped×1 [mekanismgenerators:module_solar_recharging_unit]
+item	mekanismgenerators:reactor_glass	Reactor Glass		recipe crafting_shaped×1 [mekanismgenerators:reactor/glass]; mined mekanismgenerators:reactor_glass	5: megacells:cells/standard/radioactive_chemical_cell, mekanism_utilities:small_digital_assembler/compact_fission_reactor (+3)
+item	mekanismgenerators:rotational_complex	Rotational Complex		recipe crafting_shaped×1 [mekanismgenerators:rotational_complex]; mined mekanismgenerators:rotational_complex
+item	mekanismgenerators:saturating_condenser	Saturating Condenser		recipe crafting_shaped×1 [mekanismgenerators:saturating_condenser]; mined mekanismgenerators:saturating_condenser	1: mekanism_utilities:small_digital_assembler/compact_industrial_turbine
+item	mekanismgenerators:solar_generator	Solar Generator		recipe crafting_shaped×1 [mekanismgenerators:generator/solar]; mined mekanismgenerators:solar_generator	1: mekanismgenerators:generator/advanced_solar
+item	mekanismgenerators:solar_panel	Solar Panel		recipe crafting_shaped×1 [mekanismgenerators:solar_panel]	1: mekanismgenerators:generator/solar
+item	mekanismgenerators:tritium_bucket	Liquid Tritium Bucket
+item	mekanismgenerators:turbine_blade	Turbine Blade		recipe crafting_shaped×1 [mekanismgenerators:turbine/blade]
+item	mekanismgenerators:turbine_casing	Turbine Casing		recipe crafting_shaped×1 [mekanismgenerators:turbine/casing]; mined mekanismgenerators:turbine_casing	3: mekanism_utilities:small_digital_assembler/compact_industrial_turbine, mekanismgenerators:turbine/valve (+1)
+item	mekanismgenerators:turbine_rotor	Turbine Rotor		recipe crafting_shaped×1 [mekanismgenerators:turbine/rotor]; mined mekanismgenerators:turbine_rotor
+item	mekanismgenerators:turbine_valve	Turbine Valve		recipe crafting_shaped×1 [mekanismgenerators:turbine/valve]; mined mekanismgenerators:turbine_valve
+item	mekanismgenerators:turbine_vent	Turbine Vent		recipe crafting_shaped×1 [mekanismgenerators:turbine/vent]; mined mekanismgenerators:turbine_vent
+item	mekanismgenerators:wind_generator	Wind Generator		recipe create:mechanical_crafting×1 [mekanismgenerators:generator/wind]; mined mekanismgenerators:wind_generator	1: mekmm:large_wind_generator
+module	mekanismgenerators:geothermal_generator_unit	Geothermal Generator Unit		registry mekanism:module
+module	mekanismgenerators:solar_recharging_unit	Solar Recharging Unit		registry mekanism:module

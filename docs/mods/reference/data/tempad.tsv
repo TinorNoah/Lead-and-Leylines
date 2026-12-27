@@ -1,0 +1,24 @@
+kind	id	name	stats	obtain	used_in
+block	tempad:workstation_child	Workstation Child	hardness 3
+entity-other	tempad:timedoor	Timedoor	misc
+item	tempad:card_wallet	Card Wallet		recipe crafting_shaped×1 [tempad:card_wallet]
+item	tempad:chronomark	Chronomark		recipe crafting_shaped×1, crafting_shapeless×1 [tempad:chronomark (+1)]; mined tempad:chronomark	1: tempad:chronomark_clean
+item	tempad:chronometer	Chronometer		recipe crafting_shaped×1 [tempad:chronometer]
+item	tempad:chronon_battery	Chronon Battery		recipe crafting_shaped×1 [tempad:chronon_battery]	3: tempad:chronometer, tempad:metronome (+1)
+item	tempad:chronon_cell	Chronon Cell		recipe crafting_shaped×1 [tempad:chronon_cell]	4: lead_leylines:gated_tempad, tempad:chronon_battery (+2)
+item	tempad:chronon_generator	Chronon Generator		recipe crafting_shaped×1 [tempad:chronon_generator]
+item	tempad:creative_chronometer	Creative Chronometer
+item	tempad:knowledge_projector	Knowledge Projector		recipe crafting_shaped×1 [tempad:knowledge_projector]	1: tempad:knowledge_repository_upgrade
+item	tempad:knowledge_repository_upgrade	Knowledge Repository Upgrade		recipe crafting_shaped×1 [tempad:knowledge_repository_upgrade]
+item	tempad:location_broadcaster	Location Broadcaster		recipe crafting_shaped×1 [tempad:location_broadcaster]	1: tempad:player_teleport_upgrade
+item	tempad:location_card	Location Card		recipe crafting_shapeless×3 [tempad:card_cheap (+2)]	2: tempad:card_wallet, tempad:location_card_clean
+item	tempad:metronome	Metronome		recipe crafting_shaped×1 [tempad:metronome]; mined tempad:metronome
+item	tempad:new_location_upgrade	New Location Upgrade		recipe crafting_shaped×1 [tempad:new_location_upgrade]
+item	tempad:player_teleport_upgrade	Player Teleport Upgrade		recipe crafting_shaped×1 [tempad:player_teleport_upgrade]
+item	tempad:screening_device	Screening Device		recipe crafting_shaped×1 [tempad:screening_device]
+item	tempad:tempad	Tempad		recipe kubejs:shaped×1 [lead_leylines:gated_tempad]
+item	tempad:time_steel	Time Steel		recipe crafting_shaped×1, create:mixing×1 [tempad:time_steel_create (+1)]	8: tempad:card_expensive, tempad:chronomark (+6)
+item	tempad:time_twister	Time Twister		recipe crafting_shaped×1 [tempad:time_twister]
+item	tempad:timedoor_marker	Timedoor Marker		recipe crafting_shaped×1, crafting_shapeless×1 [tempad:timedoor_marker (+1)]; mined tempad:timedoor_marker	1: tempad:timedoor_marker_clean
+item	tempad:timedoor_projector	Timedoor Projector		recipe crafting_shaped×1 [tempad:timedoor_projector]; mined tempad:timedoor_projector
+item	tempad:workstation	Workstation		recipe crafting_shaped×1 [tempad:workstation]; mined tempad:workstation

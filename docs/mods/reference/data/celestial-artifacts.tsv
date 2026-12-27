@@ -1,0 +1,109 @@
+kind	id	name	stats	obtain	used_in
+effect	celestial_artifacts:enfeebled_laceration	Enfeebled Laceration
+item	celestial_artifacts:abyss_core	Abyss Core		recipe crafting_shaped×1 [celestial_artifacts:abyss_core]
+item	celestial_artifacts:abyss_will_badge	Abyss Will Badge		recipe crafting_shaped×1 [celestial_artifacts:abyss_will_badge]
+item	celestial_artifacts:amethyst_reinforce_plate	Amethyst Reinforce Plate		recipe crafting_shaped×1 [celestial_artifacts:amethyst_reinforce_plate]
+item	celestial_artifacts:amethyst_ring	Amethyst Ring		recipe crafting_shaped×1 [celestial_artifacts:amethyst_ring]
+item	celestial_artifacts:angel_desire	Angel Desire		recipe crafting_shaped×1 [celestial_artifacts:angel_desire]
+item	celestial_artifacts:angel_heart	Angel Heart		recipe crafting_shaped×1 [celestial_artifacts:angel_heart]
+item	celestial_artifacts:angel_pearl	Angel Pearl		recipe crafting_shaped×1 [celestial_artifacts:angel_pearl]
+item	celestial_artifacts:backtrack_mirror	Backtrack Mirror		recipe crafting_shaped×1 [celestial_artifacts:backtrack_mirror]
+item	celestial_artifacts:bearing_stamen	Bearing Stamen		recipe crafting_shaped×1 [celestial_artifacts:bearing_stamen]
+item	celestial_artifacts:catastrophe_scroll	Catastrophe Scroll
+item	celestial_artifacts:chaotic_etching	Chaotic Etching			4: celestial_artifacts:corrupt_badge, celestial_artifacts:cursed_protector (+2)
+item	celestial_artifacts:chaotic_pendant	Chaotic Pendant		recipe crafting_shaped×1 [celestial_artifacts:chaotic_pendant]
+item	celestial_artifacts:charming_bracelet	Charming Bracelet
+item	celestial_artifacts:copper_reinforce_plate	Copper Reinforce Plate		recipe crafting_shaped×1 [celestial_artifacts:copper_reinforce_plate]
+item	celestial_artifacts:corrupt_badge	Corrupt Badge		recipe crafting_shaped×1 [celestial_artifacts:corrupt_badge]
+item	celestial_artifacts:cross_necklace	Cross Necklace		loot celestial_artifacts:chests/village_plains_house	2: celestial_artifacts:holy_necklace, celestial_artifacts:prayer_crown
+item	celestial_artifacts:cursed_protector	Cursed Protector		recipe crafting_shaped×1 [celestial_artifacts:cursed_protector]
+item	celestial_artifacts:cursed_talisman	Cursed Talisman		recipe crafting_shaped×1 [celestial_artifacts:cursed_talisman]
+item	celestial_artifacts:cursed_totem	Cursed Totem		recipe crafting_shaped×1 [celestial_artifacts:cursed_totem]
+item	celestial_artifacts:deer_inscribed_amulet	Deer Inscribed Amulet		recipe crafting_shaped×1 [celestial_artifacts:deer_inscribed_amulet]
+item	celestial_artifacts:deers_mercy_amulet	Deers Mercy Amulet		recipe crafting_shaped×1 [celestial_artifacts:deers_mercy_amulet]	1: celestial_artifacts:deer_inscribed_amulet
+item	celestial_artifacts:demon_curse	Demon Curse
+item	celestial_artifacts:demon_heart	Demon Heart		loot celestial_artifacts:chests/ancient_city
+item	celestial_artifacts:desire_etching	Desire Etching			4: celestial_artifacts:angel_pearl, celestial_artifacts:holy_sword (+2)
+item	celestial_artifacts:destroyer_badge	Destroyer Badge		recipe crafting_shaped×1 [celestial_artifacts:destroyer_badge]
+item	celestial_artifacts:diamond_ring	Diamond Ring		recipe crafting_shaped×1 [celestial_artifacts:diamond_ring]	2: celestial_artifacts:freeze_ring, celestial_artifacts:netherite_ring
+item	celestial_artifacts:earth_axe	Earth Axe	durability 12456, block_interaction_range +4 mainhand, entity_interaction_range +4 mainhand	recipe smithing_transform×1 [celestial_artifacts:earth_axe]
+item	celestial_artifacts:earth_hoe	Earth Hoe	durability 12456, block_interaction_range +4 mainhand, entity_interaction_range +4 mainhand	recipe smithing_transform×1 [celestial_artifacts:earth_hoe]
+item	celestial_artifacts:earth_pickaxe	Earth Pickaxe	durability 12456, block_interaction_range +4 mainhand, entity_interaction_range +4 mainhand	recipe smithing_transform×1 [celestial_artifacts:earth_pickaxe]
+item	celestial_artifacts:earth_shovel	Earth Shovel	durability 12456, block_interaction_range +4 mainhand, entity_interaction_range +4 mainhand	recipe smithing_transform×1 [celestial_artifacts:earth_shovel]
+item	celestial_artifacts:emerald_bracelet	Emerald Bracelet		recipe crafting_shaped×1 [celestial_artifacts:emerald_bracelet]
+item	celestial_artifacts:emerald_necklace	Emerald Necklace		recipe crafting_shaped×1 [celestial_artifacts:emerald_necklace]
+item	celestial_artifacts:emerald_ring	Emerald Ring		recipe crafting_shaped×1 [celestial_artifacts:emerald_ring]	1: celestial_artifacts:ring_of_life
+item	celestial_artifacts:end_etching	End Etching			4: celestial_artifacts:abyss_will_badge, celestial_artifacts:angel_heart (+2)
+item	celestial_artifacts:ender_jump_scepter	Ender Jump Scepter		recipe crafting_shaped×1 [celestial_artifacts:ender_jump_scepter]
+item	celestial_artifacts:ender_protector	Ender Protector		recipe crafting_shaped×1 [celestial_artifacts:ender_protector]
+item	celestial_artifacts:evil_eye	Evil Eye		recipe crafting_shaped×1 [celestial_artifacts:evil_eye]
+item	celestial_artifacts:fang_necklace	Fang Necklace		loot celestial_artifacts:chests/abandoned_mineshaft
+item	celestial_artifacts:flame_arrow_bag	Flame Arrow Bag		recipe crafting_shaped×1 [celestial_artifacts:flame_arrow_bag]
+item	celestial_artifacts:flight_ring	Flight Ring		recipe crafting_shaped×1 [celestial_artifacts:flight_ring]
+item	celestial_artifacts:forest_cloak	Forest Cloak		recipe crafting_shaped×1 [celestial_artifacts:forest_cloak]
+item	celestial_artifacts:freeze_ring	Freeze Ring		recipe crafting_shaped×1 [celestial_artifacts:freeze_ring]
+item	celestial_artifacts:gaia_totem	Gaia Totem		recipe crafting_shaped×1 [celestial_artifacts:gaia_totem]
+item	celestial_artifacts:gallop_necklace	Gallop Necklace		recipe crafting_shaped×1 [celestial_artifacts:gallop_necklace]
+item	celestial_artifacts:gluttony_badge	Gluttony Badge		recipe crafting_shaped×1 [celestial_artifacts:gluttony_badge]
+item	celestial_artifacts:gold_ring	Gold Ring		recipe crafting_shaped×1 [celestial_artifacts:gold_ring]	2: celestial_artifacts:amethyst_ring, celestial_artifacts:flight_ring
+item	celestial_artifacts:greedy_heart	Greedy Heart		recipe crafting_shaped×1 [celestial_artifacts:greedy_heart]
+item	celestial_artifacts:guardian_eye	Guardian Eye
+item	celestial_artifacts:heart_of_revenge	Heart Of Revenge		loot celestial_artifacts:chests/bastion_treasure
+item	celestial_artifacts:heirloom_necklace	Heirloom Necklace
+item	celestial_artifacts:hidden_bracelet	Hidden Bracelet		recipe crafting_shaped×1 [celestial_artifacts:hidden_bracelet]
+item	celestial_artifacts:holy_necklace	Holy Necklace		recipe crafting_shaped×1 [celestial_artifacts:holy_necklace]
+item	celestial_artifacts:holy_sword	Holy Sword		recipe crafting_shaped×1 [celestial_artifacts:holy_sword]
+item	celestial_artifacts:holy_talisman	Holy Talisman		recipe crafting_shaped×1 [celestial_artifacts:holy_talisman]
+item	celestial_artifacts:iron_scabbard	Iron Scabbard		recipe crafting_shaped×1 [celestial_artifacts:iron_scabbard]	2: celestial_artifacts:titan_scabbard, celestial_artifacts:twisted_scabbard
+item	celestial_artifacts:knight_shelter	Knight Shelter		recipe crafting_shaped×1 [celestial_artifacts:knight_shelter]
+item	celestial_artifacts:leech_scabbard	Leech Scabbard		loot celestial_artifacts:chests/underwater_ruin_big
+item	celestial_artifacts:life_bracelet	Life Bracelet		recipe crafting_shaped×1 [celestial_artifacts:life_bracelet]
+item	celestial_artifacts:life_etching	Life Etching			7: celestial_artifacts:bearing_stamen, celestial_artifacts:cursed_totem (+5)
+item	celestial_artifacts:lock_of_abyss	Lock Of Abyss		recipe crafting_shaped×1 [celestial_artifacts:lock_of_abyss]
+item	celestial_artifacts:magic_arrow_bag	Magic Arrow Bag		recipe crafting_shaped×1 [celestial_artifacts:magic_arrow_bag]	1: celestial_artifacts:flame_arrow_bag
+item	celestial_artifacts:magic_horseshoe	Magic Horseshoe		loot celestial_artifacts:chests/fishing_treasure
+item	celestial_artifacts:nebula_cube	Nebula Cube			25: celestial_artifacts:abyss_core, celestial_artifacts:abyss_will_badge (+23)
+item	celestial_artifacts:nether_fire	Nether Fire		recipe crafting_shaped×1 [celestial_artifacts:nether_fire]
+item	celestial_artifacts:netherite_ring	Netherite Ring		recipe smithing_transform×1 [celestial_artifacts:netherite_ring]	1: celestial_artifacts:nether_fire
+item	celestial_artifacts:nihility_etching	Nihility Etching			4: celestial_artifacts:abyss_will_badge, celestial_artifacts:scarlet_bracelet (+2)
+item	celestial_artifacts:nostalgic_butterfly_ring	Nostalgic Butterfly Ring		recipe crafting_shaped×1 [celestial_artifacts:nostalgic_butterfly_ring]
+item	celestial_artifacts:origin_etching	Origin Etching			4: celestial_artifacts:angel_pearl, celestial_artifacts:cursed_talisman (+2)
+item	celestial_artifacts:potions_bag	Potions Bag		recipe crafting_shaped×1 [celestial_artifacts:potions_bag]
+item	celestial_artifacts:prayer_crown	Prayer Crown		recipe crafting_shaped×1 [celestial_artifacts:prayer_crown]
+item	celestial_artifacts:precious_bracelet	Precious Bracelet		recipe crafting_shaped×1 [celestial_artifacts:precious_bracelet]
+item	celestial_artifacts:precious_necklace	Precious Necklace		recipe crafting_shaped×1 [celestial_artifacts:precious_necklace]
+item	celestial_artifacts:purified_powder	Purified Powder		recipe crafting_shapeless×1 [celestial_artifacts:purified_powder]
+item	celestial_artifacts:red_heart_necklace	Red Heart Necklace		loot celestial_artifacts:chests/village_plains_house
+item	celestial_artifacts:red_ruby_bracelet	Red Ruby Bracelet		loot celestial_artifacts:chests/nether_bridge	1: celestial_artifacts:scarlet_bracelet
+item	celestial_artifacts:repent_mirror	Repent Mirror		recipe crafting_shaped×1 [celestial_artifacts:repent_mirror]
+item	celestial_artifacts:ring_of_life	Ring Of Life		recipe crafting_shaped×1 [celestial_artifacts:ring_of_life]
+item	celestial_artifacts:sacrificial_object	Sacrificial Object		recipe crafting_shaped×1 [celestial_artifacts:sacrificial_object]
+item	celestial_artifacts:sakura_hairpin	Sakura Hairpin		recipe crafting_shaped×1 [celestial_artifacts:sakura_hairpin]
+item	celestial_artifacts:sands_talisman	Sands Talisman		loot celestial_artifacts:chests/desert_pyramid
+item	celestial_artifacts:scarlet_bracelet	Scarlet Bracelet		recipe crafting_shaped×1 [celestial_artifacts:scarlet_bracelet]
+item	celestial_artifacts:sea_god_crown	Sea God Crown		recipe crafting_shaped×1 [celestial_artifacts:sea_god_crown]
+item	celestial_artifacts:sea_god_scroll	Sea God Scroll		recipe crafting_shaped×1 [celestial_artifacts:sea_god_scroll]
+item	celestial_artifacts:shadow_pendant	Shadow Pendant		recipe crafting_shaped×1 [celestial_artifacts:shadow_pendant]
+item	celestial_artifacts:skywalker_scroll	Skywalker Scroll		recipe crafting_shaped×1 [celestial_artifacts:skywalker_scroll]
+item	celestial_artifacts:solar_magnet	Solar Magnet		recipe crafting_shaped×1 [celestial_artifacts:solar_magnet]
+item	celestial_artifacts:soul_box	Soul Box		recipe crafting_shaped×1 [celestial_artifacts:soul_box]
+item	celestial_artifacts:spirit_arrow_bag	Spirit Arrow Bag		loot celestial_artifacts:chests/jungle_temple
+item	celestial_artifacts:spirit_bracelet	Spirit Bracelet		loot celestial_artifacts:chests/jungle_temple
+item	celestial_artifacts:spirit_crown	Spirit Crown		loot celestial_artifacts:chests/jungle_temple
+item	celestial_artifacts:spirit_necklace	Spirit Necklace		loot celestial_artifacts:chests/jungle_temple
+item	celestial_artifacts:star_necklace	Star Necklace		recipe crafting_shaped×1 [celestial_artifacts:star_necklace]
+item	celestial_artifacts:the_end_dust	The End Dust			12: celestial_artifacts:abyss_core, celestial_artifacts:abyss_will_badge (+10)
+item	celestial_artifacts:thunder_ring	Thunder Ring		loot celestial_artifacts:chests/underwater_ruin_big
+item	celestial_artifacts:titan_scabbard	Titan Scabbard		recipe crafting_shaped×1 [celestial_artifacts:titan_scabbard]
+item	celestial_artifacts:traveler_scroll	Traveler Scroll		loot celestial_artifacts:chests/end_city_treasure
+item	celestial_artifacts:treasure_hunter_necklace	Treasure Hunter Necklace		recipe crafting_shaped×1 [celestial_artifacts:treasure_hunter_necklace]
+item	celestial_artifacts:truth_etching	Truth Etching			4: celestial_artifacts:cursed_protector, celestial_artifacts:hidden_bracelet (+2)
+item	celestial_artifacts:twisted_brain	Twisted Brain
+item	celestial_artifacts:twisted_heart	Twisted Heart
+item	celestial_artifacts:twisted_scabbard	Twisted Scabbard		recipe crafting_shaped×1 [celestial_artifacts:twisted_scabbard]
+item	celestial_artifacts:twisted_scroll	Twisted Scroll		recipe crafting_shaped×1 [celestial_artifacts:twisted_scroll]
+item	celestial_artifacts:undead_charm	Undead Charm		recipe crafting_shaped×1 [celestial_artifacts:undead_charm]
+item	celestial_artifacts:unlucky_potato	Unlucky Potato	nutrition 3, saturation 1.8
+item	celestial_artifacts:unowned_pendant	Unowned Pendant		loot celestial_artifacts:chests/ancient_city	5: celestial_artifacts:chaotic_pendant, celestial_artifacts:cursed_talisman (+3)
+item	celestial_artifacts:war_dead_badge	War Dead Badge		recipe crafting_shaped×1 [celestial_artifacts:war_dead_badge]
+item	celestial_artifacts:yellow_duck	Yellow Duck		recipe crafting_shaped×1 [celestial_artifacts:yellow_duck]

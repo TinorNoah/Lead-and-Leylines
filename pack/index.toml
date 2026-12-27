@@ -17,6 +17,22 @@ file = "config/apotheosis/apothic_enchanting.cfg"
 hash = "5c5ecc830a1aa834fce992f5001c390afd194d65796b94789d48970542f77192"
 
 [[files]]
+file = "config/armageddon_mod_config.toml"
+hash = "8be1f09a580ada1c7f08027a4905ba9e70ad0587b65af867531a12d497edd185"
+
+[[files]]
+file = "config/armageddon_mod_keeper_config.toml"
+hash = "34b5d1827fd20d5b5047102064c600c360bb786ad4609a4df42025f4643eb551"
+
+[[files]]
+file = "config/armedpiglins-common.toml"
+hash = "24a73800bc4577a1bb6c7f68d77a56fbf3d46b01e3cb423973303ec64aad5e11"
+
+[[files]]
+file = "config/armedskeletons-common.toml"
+hash = "dafa2eef2e7258571a784d8d38dc0734cc6289fe33f11f9ece569c7e170a132b"
+
+[[files]]
 file = "config/ars_nouveau-common.toml"
 hash = "b1a7e267eac38e5dab7a225798f854333eb45a405e1caee6e895af1cc51b006f"
 
@@ -31,6 +47,10 @@ hash = "da72cfb6d973948564bd4ce3c4ece839fb2f980b8895ee6253fbec9cac6749ec"
 [[files]]
 file = "config/betterend/generator.json"
 hash = "4c8b6ef9fdb359ec5d4de1cea2b31860674155ebb7b93ed245f80a5c06ec7d1e"
+
+[[files]]
+file = "config/buffmobs.toml"
+hash = "eb6027d68891f5abea98a12b897815fb416a06045cb7e59ea4ca4fe517cbf829"
 
 [[files]]
 file = "config/c2me.toml"
@@ -50,11 +70,15 @@ hash = "9546eb44f19c45758cd2bcbb66eca5c1f75819d19506bbe599b9e54b41ac8f32"
 
 [[files]]
 file = "config/chunksending.json"
-hash = "bd6d15b8e778eb337e6dc5680b44c90a8ba473a26011eecf50a88b7b3c2bf9df"
+hash = "f5951e721959906260a0bd7f8bc4aab893c84f0ea2e15e459752c22bc7619c5c"
 
 [[files]]
 file = "config/colourfuleverywhere-client.toml"
 hash = "87c57febe01b64e0e7a7a7e16073b397d7a12c41f61cae6639677ac39a97e0ac"
+
+[[files]]
+file = "config/connectivity.json"
+hash = "e292704d7c316630b66d0f1f02dd49d2a5c0d4598908df1f54b879a1a4e9dcd5"
 
 [[files]]
 file = "config/create-client.toml"
@@ -77,6 +101,18 @@ file = "config/defaultoptions/extra/config/sodium-options.json"
 hash = "7bf4d7931ea1cabea5ed9025c6ec31d41f867c0bbe611aee62d3772dcfdd9194"
 
 [[files]]
+file = "config/defaultoptions/extra/config/xaero/minimap/profiles/default.cfg"
+hash = "169d0130b89edf97699cf91a4854165db818a55508fd1d1e40aa0eacb30a35e6"
+
+[[files]]
+file = "config/defaultoptions/extra/config/xaero/minimap/profiles/info_display_config/default.cfg.txt"
+hash = "5c521fa6d7f278fffb40559b8ae3b319726f4c3b7275d4503db9a52b9278858d"
+
+[[files]]
+file = "config/defaultoptions/extra/config/xaerohud.txt"
+hash = "8d13c5f398016036aa4fdefb366ef3926d89f96ca104155bc9f6e5a7ec682ecd"
+
+[[files]]
 file = "config/defaultoptions/keybindings.txt"
 hash = "16bf36a88a70844baebe0d492fd93c009e0b762abbe1c2721e74585b6cc84827"
 
@@ -87,6 +123,10 @@ hash = "9e2f38e4fcd52d15de7c588bf6217329812ad87d7841fd2f6c701a59ec3b75a8"
 [[files]]
 file = "config/dungeonconfig/dungeonconfig.json5"
 hash = "f178d47479da346d9e091a2678c54c3ab776f1bc1590f5631434ba4261fb3702"
+
+[[files]]
+file = "config/efprogressivediff-common.toml"
+hash = "4f5b8df1cab68c9daacfde02507cee1e13f3b27d48e176f880a80569afa213bd"
 
 [[files]]
 file = "config/entity_model_features.json"
@@ -170,15 +210,15 @@ hash = "30a7ee193355cb2cbbd225c093b6c2aefc89334621428a50f0ce97d571693615"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/act1_astral_shatter.snbt"
-hash = "3903ac275077111ab8fe5833ba02d21bdba12b347bf16505d4b46164b84ff14d"
+hash = "80fe43ca5c5a0503ce9cfaf012cf9a2bb5e2f3fc314dd750ad6f11a183ed0750"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/act1_chromatic_abyss.snbt"
-hash = "9ae3da0f6bbe68bf7835e93dbc56053f0bbcacc91e254b224fc12bd802c20d22"
+hash = "568d962da3eea4a4e8c920477bbea340785206005108b15a0d4843efb56581f6"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/act1_fallen_metropolis.snbt"
-hash = "290aeab5f87a1db0f922af0e94a00941fcc470fbaf46daa666f911986090e6b0"
+hash = "4cf71fe5580063a0813ba712a9a6527d419ab59d0dd4a75e12106e2fefb2d7fc"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/act1_scorched_crucible.snbt"
@@ -186,7 +226,7 @@ hash = "dc09bcdf63b78f87ca06a0a481b588a1904c1eb4f8ac343e81c7f6f478195321"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/act1_verdant_veil.snbt"
-hash = "ad73c689faed7b61aedf67463f8adc3df2b258b6b71c46738cac75d53d2250c7"
+hash = "6cfb2ab07c5a8ae3865ec9ee99680afe1eb74ae462cb74d6c3054f8a4bf41193"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/act2_crown_of_dominion.snbt"
@@ -213,12 +253,16 @@ file = "config/ftbquests/quests/chapters/electric_age.snbt"
 hash = "332886a4c6d05bbd58516745fc6e9b1bb91c3f127b7bdc383e4dbb69d9a1c4c7"
 
 [[files]]
+file = "config/ftbquests/quests/chapters/field_surveys.snbt"
+hash = "8cbdaac939a1beff458833f60bb181f45ca14fe18c9ef719ba7f209fd7c1583c"
+
+[[files]]
 file = "config/ftbquests/quests/chapters/getting_started.snbt"
-hash = "96abec37793dd3d7a94a6a665cc01239a645b083a7a3ddf472504e9e120b044b"
+hash = "8fbaaa6835f69fce6c00a7f1feeebc19a511c4d5526b9224ce1dc5db106c05d9"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/lore_and_relics.snbt"
-hash = "a0a49695c2c69b80ffec73bbc79f7d0e1c349a86d11c0274991d641f580b79f3"
+hash = "d203ebdd854e3e1ad55a526e61f39f24cdabeefd8b2ecb9c7e76ef80b43ef4b0"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/magic_arcane_schools.snbt"
@@ -258,7 +302,7 @@ hash = "106b78e48c07840b9d2c00d26115c4f0c5649135b97fac67a4a39b633dae0589"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
-hash = "c77759b86003253a084871f4879ff9739fd7e76d66d932b89a9a4577d6222abf"
+hash = "dc1617b1e284888bff710a710a53d940e8f92b656d6630eec25b2c7ee3b07337"
 
 [[files]]
 file = "config/ftbquests/quests/reward_tables/ae2_parts.snbt"
@@ -289,6 +333,10 @@ file = "config/global_packs.toml"
 hash = "5adca6a68efe3f3d6627160b138689823be1acd5d7e5e1f6213667d5962ae8e0"
 
 [[files]]
+file = "config/graveless-server.toml"
+hash = "7a8aea11a357b99c4239fa12aba027708bd3c64a90418814f42785601ff14c9c"
+
+[[files]]
 file = "config/grimsoul-common.toml"
 hash = "5183ed4d84a607c8b49a4332458e7378f2e6a219552bcc8d6853d88c868b7d45"
 
@@ -306,7 +354,7 @@ hash = "8995d03ecbedd6f871c7d046bea13a33b548d35365766909dec878ea67cddb50"
 
 [[files]]
 file = "config/incontrol/spawn.json"
-hash = "534b659afb28ba4b0ea06243b3366adb4703248201e6c983f3bfaf088e68f082"
+hash = "14737196f5254223fa0ebf7564838c4a6b2a360daab58be9735ebeb79eb2d029"
 
 [[files]]
 file = "config/inventoryessentials-common.toml"
@@ -325,6 +373,10 @@ file = "config/justenoughthreads-client.toml"
 hash = "69b3badf2b126314c2f447568ba19c754a87e64af0b49838f32a1d70d52b59a1"
 
 [[files]]
+file = "config/kryzenth-common.toml"
+hash = "e4711a26a30c3006220a1224ddfd0c462d0d8e5fc3af8a242ef6a52908fa59a9"
+
+[[files]]
 file = "config/leaky.json"
 hash = "0f765e9e44ed34e7339ec33a1a15dd0c0e4a95255a9e62013330780890cbb76f"
 
@@ -339,6 +391,10 @@ hash = "6948181c1188369d14e99bbc00d03fc3522680293a76dd6da1ebc4b1f41cfb75"
 [[files]]
 file = "config/obscuria/aquamirae-early.json"
 hash = "95a6ce1a5c2bfdfc3c2842a171b34ddbbd69536c54521edce3086db3b4b4134c"
+
+[[files]]
+file = "config/pillagerguns-common.toml"
+hash = "47c801e340e8f14e4bdd769baba68cf4d159a128901d446bbd39ecdee8f5d119"
 
 [[files]]
 file = "config/ryzergen-common.toml"
@@ -357,6 +413,10 @@ file = "config/tacz-common.toml"
 hash = "8284f6a7319d7586378bf232fb59f5d8fac8679f994c65f21d5c8121be9aebfa"
 
 [[files]]
+file = "config/tacz_bandits-common.toml"
+hash = "7a2185976dc74ac0d99ecd30c2f7f7104c3ff8405c1eae24899261e41d3a7900"
+
+[[files]]
 file = "config/tacz_tactical_breaching-common.toml"
 hash = "8d0fa4163ee5a82cfba22d7c58938aca8b7f06fcd567fe5c8883973b82f7024d"
 
@@ -370,7 +430,7 @@ hash = "76695c5d1f91e4fcb91af7be698599cfae4cdcc821686e853b397ebc08d9e6ec"
 
 [[files]]
 file = "config/theoreticalsciences-common.toml"
-hash = "e9e9ec9d72ca66ea6257dffb7405bc3f3a95b13a923f2b7412016bf43439180c"
+hash = "be516667de75e5744e2f0948dcb4cbacbdc1699f53d5322add9fa26425c97405"
 
 [[files]]
 file = "config/tooltipoverhaul/custom_frames.json"
@@ -3463,35 +3523,35 @@ hash = "5fd4b3e6f5c9c89d9e250b5cad0d30e71f66bed945221ea2934c65163c76e735"
 
 [[files]]
 file = "global_packs/required_data/lead-leylines-fractured-realities/data/easy_npc/preset/humanoid/commander_vance.npc.snbt"
-hash = "fff6fcc8fa1e9b86beb173b166e6bf02d99eef965f1c7dd7e876f26a1c426e37"
+hash = "5fc6264c05ab413c7e08a475e31ddbf4c5549027cc1271a5a9ae33ed55f405af"
 
 [[files]]
 file = "global_packs/required_data/lead-leylines-fractured-realities/data/easy_npc/preset/humanoid/dr_aris_solis.npc.snbt"
-hash = "80211e58c971f3f9fdbae2e8832c7c25799ef9f6009b8542dab9783e2c16d10f"
+hash = "94ac9e6241ce0a1e4f71cc152f15f13c246a20c720cdbc49dce80fd4a1975588"
 
 [[files]]
 file = "global_packs/required_data/lead-leylines-fractured-realities/data/easy_npc/preset/humanoid/maren_tull.npc.snbt"
-hash = "b9e1ca90ac06de61662c80180d15d7adc418c58bc1b9d8561f0f0efea64418dd"
+hash = "fd7ad14bb3deb51f26b6b3c6fccc241f2a025beb3c952506b4aac8ef6a3a1619"
 
 [[files]]
 file = "global_packs/required_data/lead-leylines-fractured-realities/data/easy_npc/preset/humanoid/oren_vash.npc.snbt"
-hash = "05c07eb90b9281fd8cc488794f62733ec77021848f1c68f1645d8aad4e6e9697"
+hash = "84f55fb36c0fadc4bb98911edf7d3b4dfb92b511f4850811f2b91d023dfdd228"
 
 [[files]]
 file = "global_packs/required_data/lead-leylines-fractured-realities/data/easy_npc/preset/humanoid/warden_kael.npc.snbt"
-hash = "e18b989b9022a1f8e0ddc021d04e6fa26d6b31affd6e41be12338c928aee1b73"
+hash = "5e52afe96e8f4017bec9388331c3c9cedaf7b14604b1cb0918218397af6c2a4f"
 
 [[files]]
 file = "global_packs/required_data/lead-leylines-fractured-realities/data/easy_npc/preset/humanoid_slim/archivist_lyra.npc.snbt"
-hash = "5e3d300811ae89f73d3045974d0d91dcb4e012293031d6bae945f286432af8c7"
+hash = "7e08b771c7a3e73f0e7d07c85a4c1d25819e428db350dd316e1bdfeaed7d0f5c"
 
 [[files]]
 file = "global_packs/required_data/lead-leylines-fractured-realities/data/easy_npc/preset/humanoid_slim/ilse_varn.npc.snbt"
-hash = "31a1ab7e2f3e57cc7cdddbf087102197e821584975f7411fc560da84a89e9233"
+hash = "baac11cc20099c30942e8697f36db84fdd629ef911a8d3f6f1edad2512d3a3c5"
 
 [[files]]
 file = "global_packs/required_data/lead-leylines-fractured-realities/data/easy_npc/preset/humanoid_slim/pell.npc.snbt"
-hash = "be0d404a7bf017c625070dca92f1e5ce0c166ba83323e267df54f3567f15493c"
+hash = "dc6489388377963a244c79f04c55f40ab32f39d9c37e63a11c97ec476603fbab"
 
 [[files]]
 file = "global_packs/required_data/lead-leylines-fractured-realities/data/lead_leylines/advancement/act1_anchor_failed.json"
@@ -3511,6 +3571,18 @@ hash = "ce7f460680e1a929c9aeff7a00dc69e5052e0c2bf26e80913111486c9b436009"
 
 [[files]]
 file = "global_packs/required_data/lead-leylines-fractured-realities/data/lead_leylines/advancement/collision_2_orbital.json"
+hash = "ce7f460680e1a929c9aeff7a00dc69e5052e0c2bf26e80913111486c9b436009"
+
+[[files]]
+file = "global_packs/required_data/lead-leylines-fractured-realities/data/lead_leylines/advancement/watch_bell.json"
+hash = "ce7f460680e1a929c9aeff7a00dc69e5052e0c2bf26e80913111486c9b436009"
+
+[[files]]
+file = "global_packs/required_data/lead-leylines-fractured-realities/data/lead_leylines/advancement/watch_spanner.json"
+hash = "ce7f460680e1a929c9aeff7a00dc69e5052e0c2bf26e80913111486c9b436009"
+
+[[files]]
+file = "global_packs/required_data/lead-leylines-fractured-realities/data/lead_leylines/advancement/watch_tide.json"
 hash = "ce7f460680e1a929c9aeff7a00dc69e5052e0c2bf26e80913111486c9b436009"
 
 [[files]]
@@ -3571,19 +3643,19 @@ hash = "0f1f15c188db715aa016b0908cfed4588a4019ce281682ec35e6a40beca527de"
 
 [[files]]
 file = "global_packs/required_data/lead-leylines-fractured-realities/data/lead_leylines/recipe/convergence_breach_pearl.json"
-hash = "aadf9bffe5ff7b15883d0937993fc001f61556a596dddd38d008075efb6df7be"
+hash = "24a5ac4ab2823ac0016573573e7570f83ba2cbf4bdf00a4c008fefcc97af327f"
 
 [[files]]
 file = "global_packs/required_data/lead-leylines-fractured-realities/data/lead_leylines/recipe/gauntlet_of_rupture_pearl.json"
-hash = "aef0a68e9bffac5abe2f13b4af6004f94e11f24a6b658eabb8deae717ff8972b"
+hash = "c19628ebc257b7c12ee73aa04938c478b1bab98cc32789539f9c86124868d3ee"
 
 [[files]]
 file = "global_packs/required_data/lead-leylines-fractured-realities/data/lead_leylines/recipe/zero_point_purge_pearl.json"
-hash = "ab9a1a3908613e8b2244569d3e931955d9d53575faf8cf6bd22664dac963b970"
+hash = "4e7c3b67546f11e7602f763ca0d9f3096eb72c8ff99187793756599f2c3bd00e"
 
 [[files]]
 file = "global_packs/required_data/lead-leylines-fractured-realities/data/lead_leylines/structure/bastion_zero.nbt"
-hash = "fac99ebc6c1da5409b9df9533c827b0831373674fdc980a58701ac83ab50cf8a"
+hash = "8a57a65e5413d7191025ed15b9cebc3853a78a32e087d1aff739a5451ab62130"
 
 [[files]]
 file = "global_packs/required_data/lead-leylines-fractured-realities/data/neoforge/loot_modifiers/global_loot_modifiers.json"
@@ -4618,6 +4690,90 @@ file = "global_packs/required_data/lead-leylines-starting-kit/pack.mcmeta"
 hash = "7e91b00603758c884e49a544b3d8a5be16d5d9d3dde7a2ea265de3cdd33699f9"
 
 [[files]]
+file = "global_packs/required_data/lead-leylines-theoretical-sciences/data/theoreticalsciences/worldgen/placed_feature/anomaly_vault_overworld.json"
+hash = "ee466ca5963505a29c9909b22be23c6e33ad744740811cfd4e4d04f122bdfe0f"
+
+[[files]]
+file = "global_packs/required_data/lead-leylines-theoretical-sciences/data/theoreticalsciences/worldgen/placed_feature/bsl4_field_station.json"
+hash = "16ef49ca013c6a492945ddcb0e3fce279cec9d7952f7193d4d71739e23cfc15c"
+
+[[files]]
+file = "global_packs/required_data/lead-leylines-theoretical-sciences/data/theoreticalsciences/worldgen/placed_feature/buried_tell.json"
+hash = "a3e1d774424608c936cdc325c9b2abc9aba6d58279e9a54ba435c077465aeb5c"
+
+[[files]]
+file = "global_packs/required_data/lead-leylines-theoretical-sciences/data/theoreticalsciences/worldgen/placed_feature/dig_site.json"
+hash = "2b28cfb874ab564e786d66f6a55945d017dd51aff2afef4473298cfe6097d184"
+
+[[files]]
+file = "global_packs/required_data/lead-leylines-theoretical-sciences/data/theoreticalsciences/worldgen/placed_feature/greenhouse_ruin.json"
+hash = "ceac2f42eb07562efbbf6edf50d0d647ac8c0ec1b94b276ff379ffd9da6e3c85"
+
+[[files]]
+file = "global_packs/required_data/lead-leylines-theoretical-sciences/data/theoreticalsciences/worldgen/placed_feature/library_ruin.json"
+hash = "05c88a8bd5edd99c1ed1f98b0fcd56c7feece88024c1bd4fef84f123bc7decca"
+
+[[files]]
+file = "global_packs/required_data/lead-leylines-theoretical-sciences/data/theoreticalsciences/worldgen/placed_feature/observatory_ruin.json"
+hash = "bb8fb510757cbbefcfc20e23a8d11fdff8a287a704815c8690addde6192b8543"
+
+[[files]]
+file = "global_packs/required_data/lead-leylines-theoretical-sciences/data/theoreticalsciences/worldgen/structure_set/abandoned_observatory.json"
+hash = "50af0abf3d584358a1db66064483d6df888d5b58c70b3484d2ca17decb64f82d"
+
+[[files]]
+file = "global_packs/required_data/lead-leylines-theoretical-sciences/data/theoreticalsciences/worldgen/structure_set/abandoned_refinery.json"
+hash = "378ef12a5c302a81e8d915d2fc58650491fd1bb9072fb27f5066dd149f677705"
+
+[[files]]
+file = "global_packs/required_data/lead-leylines-theoretical-sciences/data/theoreticalsciences/worldgen/structure_set/crashed_satellite.json"
+hash = "533c9108e1c979ae1ba82e85c37e853c59861b45f7ce5b6868e96f6177b259d1"
+
+[[files]]
+file = "global_packs/required_data/lead-leylines-theoretical-sciences/data/theoreticalsciences/worldgen/structure_set/cryolab.json"
+hash = "52e741890b9d3f4701b1aff24a486d1233c9eb031c3523cde177ef6ffbf89b6d"
+
+[[files]]
+file = "global_packs/required_data/lead-leylines-theoretical-sciences/data/theoreticalsciences/worldgen/structure_set/deep_borehole.json"
+hash = "44c2fb39dae5b24dcb8450550bb1bebaf1a0111e6f0f3849ce0539edd16f0202"
+
+[[files]]
+file = "global_packs/required_data/lead-leylines-theoretical-sciences/data/theoreticalsciences/worldgen/structure_set/derelict_station.json"
+hash = "6ef0cf3c689248cdbf16493f3e477772e0a94b8be410580a2406eef576cdbeff"
+
+[[files]]
+file = "global_packs/required_data/lead-leylines-theoretical-sciences/data/theoreticalsciences/worldgen/structure_set/fallout_shelter.json"
+hash = "fc8a339162e8cdd072ad5fcab7c9101ccbe86cb711c4e684a94b4dae7a21cc81"
+
+[[files]]
+file = "global_packs/required_data/lead-leylines-theoretical-sciences/data/theoreticalsciences/worldgen/structure_set/lander_wreck.json"
+hash = "3e0a8c2b2e8d89a33e3aea3b6e7497b4baecad097a0240ff6556167388817630"
+
+[[files]]
+file = "global_packs/required_data/lead-leylines-theoretical-sciences/data/theoreticalsciences/worldgen/structure_set/magnetic_anomaly_site.json"
+hash = "4b1bdce5b8e9dd1e9f7a86248381370f029c2f0d3ed2fe92c13ccf1ee0ca88d1"
+
+[[files]]
+file = "global_packs/required_data/lead-leylines-theoretical-sciences/data/theoreticalsciences/worldgen/structure_set/meteorite_crater.json"
+hash = "26e3ac1d83ff1a71db13674f110af55f12b6fb0f8624772342f87c9ced5b5bdd"
+
+[[files]]
+file = "global_packs/required_data/lead-leylines-theoretical-sciences/data/theoreticalsciences/worldgen/structure_set/oklo_reactor_ruin.json"
+hash = "77dc67f7120e8be4db8b1a18524e333d16cd9725d4409591a41546961b1bc675"
+
+[[files]]
+file = "global_packs/required_data/lead-leylines-theoretical-sciences/data/theoreticalsciences/worldgen/structure_set/pulsar_beacon.json"
+hash = "20fd27edc9bd5f01b82a6f3d7994b2b960a0247259549d5dfd464de20db01341"
+
+[[files]]
+file = "global_packs/required_data/lead-leylines-theoretical-sciences/data/theoreticalsciences/worldgen/structure_set/survey_benchmark.json"
+hash = "bce087fc96757ab27f97e5ac501934e9fda18091c991cfd841a62f6b7d622951"
+
+[[files]]
+file = "global_packs/required_data/lead-leylines-theoretical-sciences/pack.mcmeta"
+hash = "529574a6dc0d761c0c7b9ecb2979f02b428781a20de084116990b06566bc233d"
+
+[[files]]
 file = "global_packs/required_resources/lead-leylines-armageddon-models/assets/armageddon_mod/animations/arion__tyrant_of_the_emerald_wrath.animation.json"
 hash = "628b0b5480c21d427e5d3daed05379bcf54ad3b96e116683cd540d4cab60d30b"
 
@@ -5042,6 +5198,18 @@ file = "kubejs/assets/kubejs/textures/block/specimen_tank.png.mcmeta"
 hash = "0a7d35605159254889c8cee17b71e0fd4bbe23f3388287e1a743f4bb4fbe1f23"
 
 [[files]]
+file = "kubejs/assets/kubejs/textures/block/watch_bell.png"
+hash = "6975b4b4319c2a027adad26da4f4b18dea9b320c5626293ba92e8e3330494dd5"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/block/watch_spanner.png"
+hash = "7c8dcd69991d2bdb89b6fe0734634782b5cae508ddcb74bb0a7d54d21f0a2e62"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/block/watch_tide.png"
+hash = "daff3731212a7b319cbf554fa8124b9227f088364b11c67f197d76069e0ddef1"
+
+[[files]]
 file = "kubejs/assets/kubejs/textures/entity/archivist_lyra.png"
 hash = "bf12e29d163e94c59a58432f190d97b85a5ab23187e3312529239216ff7110f3"
 
@@ -5222,12 +5390,16 @@ file = "kubejs/assets/kubejs/textures/item/sovereigns_crown.png"
 hash = "cbbb93dffca7f4a42eed4e20f07dd4cc27879950a4cde8431bd2fa884b7a923a"
 
 [[files]]
+file = "kubejs/client_scripts/hide_apokinetics_prompt.js"
+hash = "61216ff79896893b856fce03033f4f052fc3d9b93c968f714c9808a08cc32524"
+
+[[files]]
 file = "kubejs/server_scripts/armageddon_gear_tags.js"
 hash = "372c3ff841f521ad094b4753724cba76e79a377c0f8823723ba719f1688f0299"
 
 [[files]]
 file = "kubejs/server_scripts/bastion_zero.js"
-hash = "f3ed830c46b830e42e0473b406be411456d16591f98e5012ab2f3bde1ac378a2"
+hash = "99ff22ab226377e90dd78ccd79046f5dc04d60f572213f7d6ff6ba54c613f1bb"
 
 [[files]]
 file = "kubejs/server_scripts/deployable_airbase.js"
@@ -5235,7 +5407,7 @@ hash = "21aff0db60d6a68f96b05d506ef4c39ddff2cd75372842fef2c6c8b22b21cdd4"
 
 [[files]]
 file = "kubejs/server_scripts/dimension_locks_and_collisions.js"
-hash = "6fb1e4fc9859474a2caf810600556498b8cd4f70fe72ce7093300801ad95952c"
+hash = "409b3606edee6347bab59ae40f65e815d789817c70da3c7a7c09e405de771f66"
 
 [[files]]
 file = "kubejs/server_scripts/first_join_guides.js"
@@ -5243,7 +5415,7 @@ hash = "7848d15e52cf8021abb70faa14537c4e7621c2aec883a86a9fcf21f133bf7b75"
 
 [[files]]
 file = "kubejs/server_scripts/fractured_realities_recipes.js"
-hash = "c1f996ba45f26d4022f4afa99eb8604b46e0ba7c68fc4e6b2df21eabb228a802"
+hash = "722583a2bfde2f15fe64cb9a0964b0031d69459997260ed0e4b158543db0a49d"
 
 [[files]]
 file = "kubejs/server_scripts/tag_fixes.js"
@@ -5251,7 +5423,7 @@ hash = "e5486bae2231a52a3e676720cd10bdd81ef8d15f8fb7ada9e3ca93c3161cbb61"
 
 [[files]]
 file = "kubejs/startup_scripts/bastion_zero_blocks.js"
-hash = "e52ec23f9f4559551e69e4288d15f05045d1cfd2033468cf35ff7acd1ba23d92"
+hash = "e2e050ac94a0255ab2896f0fef18a729f9e624e9af8ed80a05c540039ed2fdf9"
 
 [[files]]
 file = "kubejs/startup_scripts/deployable_airbase.js"
@@ -5259,7 +5431,7 @@ hash = "44c8c97377d8bd089bdeca4ecec529c2cc81d1dd8719a6e2702885f07dc2fc37"
 
 [[files]]
 file = "kubejs/startup_scripts/fractured_realities_items.js"
-hash = "9d1e35de083a112f49ea058e6867e5979c4c87aa6391edb560bf50c6fc3dddde"
+hash = "1c67b3a81c739728e6b4365740458603271e300cebd7aa57a964257a87e322c0"
 
 [[files]]
 file = "mods/aaa-particles.pw.toml"
@@ -8813,4 +8985,4 @@ metafile = true
 
 [[files]]
 file = "user_jvm_args.txt"
-hash = "f98c25eb6f85572d8ce3c342e8fd1992d364dfd63023fe1669faaccacb6446ae"
+hash = "3f42032f4a3f03352aa5a9dff350a4646ad3a98758f84cd3c348b799c66e24ef"

@@ -50,7 +50,7 @@
         Label:"seven",
         Name:"Ilse Varn",
         Priority:-1,
-        Texts:[{Text:"Seven sorts of ground, seven sorts of sky. We think. They drift in towards one another, a little closer each week. And you see the gap here in the middle? They all bend around it. None of them has touched it yet."}],
+        Texts:[{Text:"Seven samples I could fit on the table. I’ve a drawer full of others. They drift in towards one another, a little closer each week. And you see the gap here in the middle? They all bend around it. None of them has touched it yet."}],
         Buttons:[
           {Label:"b0",Name:"What's in the gap?",Actions:[{Type:"OPEN_NAMED_DIALOG",Cmd:"gap"}]},
           {Label:"b1",Name:"Go back",Actions:[{Type:"OPEN_NAMED_DIALOG",Cmd:"start"}]}
@@ -93,6 +93,27 @@
         Texts:[{Text:"Vance's. Be gentle about it. Some of the lights still come on at dusk. There's no power, and I've looked. I think it's simply used to doing it."}],
         Buttons:[
           {Label:"b0",Name:"Go back",Actions:[{Type:"OPEN_NAMED_DIALOG",Cmd:"start"}]}
+        ]
+      },
+      {
+        Label:"watch8",
+        Name:"Ilse Varn",
+        Priority:8,
+        Conditions:[{Type:"ADVANCEMENT",Name:"armageddon_mod:the_gold_keeper"}],
+        Texts:[{Text:"I need someone who can tell me where a door comes out. Last week I had three routes that ended in the same kitchen. Now one of them goes straight down."}],
+        Buttons:[
+          {Label:"b0",Name:"Which one should I try?",Actions:[{Type:"OPEN_NAMED_DIALOG",Cmd:"watch8_more"}]},
+          {Label:"b1",Name:"Something else.",Actions:[{Type:"OPEN_NAMED_DIALOG",Cmd:"start"}]}
+        ]
+      },
+      {
+        Label:"watch8_more",
+        Name:"Ilse Varn",
+        Priority:-1,
+        Texts:[{Text:"Take your pick from the survey sheets. I’d start with the giant made of crystal. Pack for a fight and get everybody to the door before you turn the key."}],
+        Buttons:[
+          {Label:"b0",Name:"Go back",Actions:[{Type:"OPEN_NAMED_DIALOG",Cmd:"watch8"}]},
+          {Label:"b1",Name:"Leave",Actions:[{Type:"CLOSE_DIALOG"}]}
         ]
       },
       {

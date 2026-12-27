@@ -96,6 +96,48 @@
         ]
       },
       {
+        Label:"watch5",
+        Name:"Warden Kael",
+        Priority:5,
+        Conditions:[{Type:"ADVANCEMENT",Name:"armageddon_mod:the_iron_keeper"}],
+        Texts:[{Text:"That flower on its head. Did you see it? You could see it over a crowd. You could follow it in a fire."}],
+        Buttons:[
+          {Label:"b0",Name:"You think it saved people?",Actions:[{Type:"OPEN_NAMED_DIALOG",Cmd:"watch5_more"}]},
+          {Label:"b1",Name:"Something else.",Actions:[{Type:"OPEN_NAMED_DIALOG",Cmd:"start"}]}
+        ]
+      },
+      {
+        Label:"watch5_more",
+        Name:"Warden Kael",
+        Priority:-1,
+        Texts:[{Text:"I think if you want a thing to stop walking, you ought to find out what was following it."}],
+        Buttons:[
+          {Label:"b0",Name:"Go back",Actions:[{Type:"OPEN_NAMED_DIALOG",Cmd:"watch5"}]},
+          {Label:"b1",Name:"Leave",Actions:[{Type:"CLOSE_DIALOG"}]}
+        ]
+      },
+      {
+        Label:"watch8",
+        Name:"Warden Kael",
+        Priority:8,
+        Conditions:[{Type:"ADVANCEMENT",Name:"armageddon_mod:the_gold_keeper"}],
+        Texts:[{Text:"His purse had a hole in it. Every coin in it had a hole too, except one."}],
+        Buttons:[
+          {Label:"b0",Name:"What did you do with it?",Actions:[{Type:"OPEN_NAMED_DIALOG",Cmd:"watch8_more"}]},
+          {Label:"b1",Name:"Something else.",Actions:[{Type:"OPEN_NAMED_DIALOG",Cmd:"start"}]}
+        ]
+      },
+      {
+        Label:"watch8_more",
+        Name:"Warden Kael",
+        Priority:-1,
+        Texts:[{Text:"Left it on the counter. The woman who runs the kitchen saw it and put her coat on."}],
+        Buttons:[
+          {Label:"b0",Name:"Go back",Actions:[{Type:"OPEN_NAMED_DIALOG",Cmd:"watch8"}]},
+          {Label:"b1",Name:"Leave",Actions:[{Type:"CLOSE_DIALOG"}]}
+        ]
+      },
+      {
         Label:"c1",
         Name:"Warden Kael",
         Priority:10,

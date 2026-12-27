@@ -1,0 +1,38 @@
+kind	id	name	stats	obtain	used_in
+block	mutantmonsters:mutant_skeleton_wall_skull	Mutant Skeleton Skull	hardness 1
+effect	mutantmonsters:chemical_x	Chemical X
+entity	mutantmonsters:creeper_minion	Creeper Minion	misc, health 4		loot mutantmonsters:entities/creeper_minion
+entity	mutantmonsters:endersoul_clone	Endersoul Clone	monster, health 1, damage 1		loot mutantmonsters:entities/endersoul_clone
+entity	mutantmonsters:mutant_creeper	Mutant Creeper	monster, health 120, damage 5	spawns in 289 biomes: ars_elemental:blazing_forest, ars_elemental:cascading_forest, ars_elemental:flashing_forest (+286)	loot mutantmonsters:entities/mutant_creeper
+entity	mutantmonsters:mutant_enderman	Mutant Enderman	monster, health 200, damage 7	spawns in 339 biomes: ars_elemental:blazing_forest, ars_elemental:cascading_forest, ars_elemental:flashing_forest (+336)	loot mutantmonsters:entities/mutant_enderman
+entity	mutantmonsters:mutant_skeleton	Mutant Skeleton	monster, health 150, damage 3	spawns in 295 biomes: ars_elemental:blazing_forest, ars_elemental:cascading_forest, ars_elemental:flashing_forest (+292)	loot mutantmonsters:entities/mutant_skeleton
+entity	mutantmonsters:mutant_snow_golem	Mutant Snow Golem	misc, health 80		loot mutantmonsters:entities/mutant_snow_golem
+entity	mutantmonsters:mutant_zombie	Mutant Zombie	monster, health 150, damage 12	spawns in 288 biomes: ars_elemental:blazing_forest, ars_elemental:cascading_forest, ars_elemental:flashing_forest (+285)	loot mutantmonsters:entities/mutant_zombie
+entity	mutantmonsters:spider_pig	Spider Pig	creature, health 40, damage 3		loot mutantmonsters:entities/spider_pig
+entity-other	mutantmonsters:body_part	Body Part	misc
+entity-other	mutantmonsters:creeper_minion_egg	Creeper Minion Egg	misc
+entity-other	mutantmonsters:endersoul_fragment	Endersoul Fragment	misc
+entity-other	mutantmonsters:mutant_arrow	Mutant Arrow	misc
+entity-other	mutantmonsters:skull_spirit	Skull Spirit	misc
+entity-other	mutantmonsters:throwable_block	Throwable Block	misc
+item	mutantmonsters:creeper_minion_spawn_egg	Creeper Minion Spawn Egg
+item	mutantmonsters:creeper_minion_tracker	Creeper Minion Tracker		recipe crafting_shaped×1 [mutantmonsters:creeper_minion_tracker]
+item	mutantmonsters:creeper_shard	Creeper Shard	durability 16, attack_damage +2 mainhand, attack_speed -2.5 mainhand, epicfight_poise:poise_damage +110 mainhand, epicfight_poise:stance_damage +6 mainhand		1: mutantmonsters:creeper_minion_tracker
+item	mutantmonsters:endersoul_hand	Endersoul Hand	durability 240, attack_damage +5 mainhand, attack_speed -2.4 mainhand, epicfight_poise:poise_damage +110 mainhand, epicfight_poise:stance_damage +6 mainhand
+item	mutantmonsters:hulk_hammer	Hulk Hammer	durability 64, attack_damage +8 mainhand, attack_speed -2.9 mainhand, epicfight:stamina -3 mainhand, epicfight_poise:poise_damage +200 mainhand, epicfight_poise:stance_damage +10 mainhand	loot mutantmonsters:entities/mutant_zombie
+item	mutantmonsters:mutant_creeper_spawn_egg	Mutant Creeper Spawn Egg
+item	mutantmonsters:mutant_enderman_spawn_egg	Mutant Enderman Spawn Egg
+item	mutantmonsters:mutant_skeleton_arms	Mutant Skeleton Arms		recipe crafting_shaped×1 [mutantmonsters:mutant_skeleton_arms]	1: mutantmonsters:mutant_skeleton_chestplate
+item	mutantmonsters:mutant_skeleton_boots	Mutant Skeleton Boots	durability 195, armor +2 feet, armor_toughness +0 feet, epicfight_poise:poise +8 feet	recipe crafting_shaped×1 [mutantmonsters:mutant_skeleton_boots]
+item	mutantmonsters:mutant_skeleton_chestplate	Mutant Skeleton Chestplate	durability 240, armor +6 chest, armor_toughness +0 chest, epicfight:stamina -0.75 chest, epicfight_poise:poise +24 chest	recipe crafting_shaped×1 [mutantmonsters:mutant_skeleton_chestplate]
+item	mutantmonsters:mutant_skeleton_leggings	Mutant Skeleton Leggings	durability 225, armor +5 legs, armor_toughness +0 legs, epicfight:stamina -1.5 legs, epicfight_poise:poise +20 legs	recipe crafting_shaped×1 [mutantmonsters:mutant_skeleton_leggings]
+item	mutantmonsters:mutant_skeleton_limb	Mutant Skeleton Limb		loot mutantmonsters:entities/mutant_skeleton/limb	3: mutantmonsters:mutant_skeleton_arms, mutantmonsters:mutant_skeleton_boots (+1)
+item	mutantmonsters:mutant_skeleton_pelvis	Mutant Skeleton Pelvis		loot mutantmonsters:entities/mutant_skeleton/pelvis	1: mutantmonsters:mutant_skeleton_leggings
+item	mutantmonsters:mutant_skeleton_rib	Mutant Skeleton Rib		loot mutantmonsters:entities/mutant_skeleton/rib	1: mutantmonsters:mutant_skeleton_rib_cage
+item	mutantmonsters:mutant_skeleton_rib_cage	Mutant Skeleton Rib Cage		recipe crafting_shaped×1 [mutantmonsters:mutant_skeleton_rib_cage]	1: mutantmonsters:mutant_skeleton_chestplate
+item	mutantmonsters:mutant_skeleton_shoulder_pad	Mutant Skeleton Shoulder Pad		loot mutantmonsters:entities/mutant_skeleton/shoulder_pad	1: mutantmonsters:mutant_skeleton_arms
+item	mutantmonsters:mutant_skeleton_skull	Mutant Skeleton Skull	durability 165, armor +2 head, armor_toughness +0 head, epicfight_poise:poise +8 head	mined mutantmonsters:mutant_skeleton_skull; loot mutantmonsters:entities/mutant_skeleton/skull
+item	mutantmonsters:mutant_skeleton_spawn_egg	Mutant Skeleton Spawn Egg
+item	mutantmonsters:mutant_snow_golem_spawn_egg	Mutant Snow Golem Spawn Egg
+item	mutantmonsters:mutant_zombie_spawn_egg	Mutant Zombie Spawn Egg
+item	mutantmonsters:spider_pig_spawn_egg	Spider Pig Spawn Egg

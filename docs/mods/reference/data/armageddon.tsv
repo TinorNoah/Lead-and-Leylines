@@ -1,0 +1,560 @@
+kind	id	name	stats	obtain	used_in
+effect	armageddon_mod:amaterasu	Amaterasu
+effect	armageddon_mod:bleeding	Bleeding
+effect	armageddon_mod:chaos_state	Chaos State
+effect	armageddon_mod:cosmic_sickness	Cosmic Sickness
+effect	armageddon_mod:golden_apple_sickness	Golden Apple Sickness
+effect	armageddon_mod:hemorrhage	Hemorrhage
+effect	armageddon_mod:resilient	Resilient
+effect	armageddon_mod:resonance	Resonance
+effect	armageddon_mod:solar_sear	Solar Sear
+effect	armageddon_mod:stun	Stun
+effect	armageddon_mod:sunburn	Sunburn
+effect	armageddon_mod:void_flame	Void Flame
+entity	armageddon_mod:abyssal_ball_ballball	Prismatic Ball, Ball, Ball	monster, health 4, damage 3
+entity	armageddon_mod:ancient_allay	Ancient Allay	monster, health 25, damage 8
+entity	armageddon_mod:angry_enderman	Angry Enderman	monster, health 55, damage 20, armor 1
+entity	armageddon_mod:arion_tyrant_of_the_emerald_wrath_soldat	Arion, Tyrant of the Emerald Wrath	monster, health 350, damage 6, armor 11
+entity	armageddon_mod:arion_tyrantofthe_emerald_wrath_ravager	Arion, Tyrant of the Emerald Wrath	monster, health 300, damage 4, armor 10
+entity	armageddon_mod:blood_orb	Blood Orb	monster, health 13, damage 3
+entity	armageddon_mod:bloody_slash_entity	Bloody Slash	monster, health 4, damage 3
+entity	armageddon_mod:bringer_of_doom	Bringer Of Doom	monster, health 814, damage 66, armor 14
+entity	armageddon_mod:bringer_of_doom_p_2	Bringer Of Doom	monster, health 781, damage 70, armor 10
+entity	armageddon_mod:eldoraththe_ancient_builder	Eldorath the Ancient Builder	monster, health 575, damage 10, armor 12.5
+entity	armageddon_mod:elvenite_hammer_projectile	Elvenite Hammer	monster, health 4, damage 3
+entity	armageddon_mod:fire_ball	Fire Ball	monster, health 4, damage 3
+entity	armageddon_mod:little_mage_goblin	Little Mage Goblin	monster, health 15, damage 7, armor 4
+entity	armageddon_mod:little_sword_goblin	Little Sword Goblin	monster, health 16, damage 5, armor 4
+entity	armageddon_mod:nyxaris_the_veil_of_oblivion	Nyxaris, the Veil of Oblivion	monster, health 1000, damage 100, armor 25
+entity	armageddon_mod:passive_blood_slash	Bloody Slash	monster, health 4, damage 3
+entity	armageddon_mod:passive_sunbeam	Sunbeam	monster, health 10, damage 3
+entity	armageddon_mod:prismatic_ball_ball_ball	Prismatic Ball, Ball, Ball	monster, health 4, damage 3
+entity	armageddon_mod:rift	Rift	monster, health 20, damage 3
+entity	armageddon_mod:sanghor_lord_of_blood	Sanghor, Lord Of Blood	monster, health 400, damage 70, armor 20
+entity	armageddon_mod:sanghor_lord_of_bloodp_2	Sanghor, Lord Of Blood	monster, health 400, damage 70, armor 20
+entity	armageddon_mod:shadowed_spear	Shadowed Spear	monster, damage 3
+entity	armageddon_mod:star_bullet	Star	monster, health 4, damage 3
+entity	armageddon_mod:sunbeam_1	Sunbeam	monster, health 10, damage 3
+entity	armageddon_mod:the_chaos	The Chaos, Second Calamity	monster, health 700, damage 55, armor 5
+entity	armageddon_mod:the_discord	The Discord, Fourth Calamity	monster, health 900, damage 70, armor 15
+entity	armageddon_mod:the_discord_illusion	The Discord Illusion	monster, health 120, damage 70, armor 8
+entity	armageddon_mod:the_elvenite_paladin	The Elvenite Paladin	monster, health 900, damage 34, armor 16
+entity	armageddon_mod:the_famine	The Famine, First Calamity	monster, health 875, damage 65, armor 15
+entity	armageddon_mod:the_gobelin_lord	The Goblin Lord	monster, health 380, damage 5, armor 9
+entity	armageddon_mod:the_iron_colossus	The Iron Colossus	monster, health 300, damage 6, armor 7
+entity	armageddon_mod:vaedricthe_fallen_wanderer	Vaedric, the Fallen Wanderer	monster, health 1000, damage 47, armor 18
+entity	armageddon_mod:witheredarrow	Withered Arrow	monster, health 20, damage 3
+entity	armageddon_mod:zoranth_newborn_of_the_zenith	Zoranth, Newborn of the Zenith	monster, health 1000, damage 85, armor 23
+entity	armageddon_mod:zoranththe_forgotten_one	Zoranth, the Forgotten One	monster, health 975, damage 28, armor 16
+entity-other	armageddon_mod:bloody_throwing_dagger_projectile	entity.armageddon_mod.bloody_throwing_dagger_projectile	misc
+entity-other	armageddon_mod:bo_d_meteor	entity.armageddon_mod.bo_d_meteor	misc
+entity-other	armageddon_mod:chaos_meteorite_projectile	entity.armageddon_mod.chaos_meteorite_projectile	misc
+entity-other	armageddon_mod:chaos_projectile	entity.armageddon_mod.chaos_projectile	misc
+entity-other	armageddon_mod:chaos_slash	entity.armageddon_mod.chaos_slash	misc
+entity-other	armageddon_mod:diamond_throwing_dagger_projectile	entity.armageddon_mod.diamond_throwing_dagger_projectile	misc
+entity-other	armageddon_mod:echo_of_discord_projectile	entity.armageddon_mod.echo_of_discord_projectile	misc
+entity-other	armageddon_mod:elvenite_throwing_dagger_projectile	entity.armageddon_mod.elvenite_throwing_dagger_projectile	misc
+entity-other	armageddon_mod:famine_bullet	entity.armageddon_mod.famine_bullet	misc
+entity-other	armageddon_mod:fire_spark	entity.armageddon_mod.fire_spark	misc
+entity-other	armageddon_mod:gilded_nugget_projectile	entity.armageddon_mod.gilded_nugget_projectile	misc
+entity-other	armageddon_mod:golden_throwing_dagger_projectile	entity.armageddon_mod.golden_throwing_dagger_projectile	misc
+entity-other	armageddon_mod:grass_blade	entity.armageddon_mod.grass_blade	misc
+entity-other	armageddon_mod:grassy_sword_blade_projectile	entity.armageddon_mod.grassy_sword_blade_projectile	misc
+entity-other	armageddon_mod:harmful_schulk_projectile	entity.armageddon_mod.harmful_schulk_projectile	misc
+entity-other	armageddon_mod:helionite_throwing_dagger_projectile	entity.armageddon_mod.helionite_throwing_dagger_projectile	misc
+entity-other	armageddon_mod:iced_bolt	entity.armageddon_mod.iced_bolt	misc
+entity-other	armageddon_mod:iron_colossus_iron_block	entity.armageddon_mod.iron_colossus_iron_block	misc
+entity-other	armageddon_mod:iron_throwing_dagger_projectile	entity.armageddon_mod.iron_throwing_dagger_projectile	misc
+entity-other	armageddon_mod:netherite_throwing_dagger_projectile	entity.armageddon_mod.netherite_throwing_dagger_projectile	misc
+entity-other	armageddon_mod:passive_iron_colossus_iron_block	entity.armageddon_mod.passive_iron_colossus_iron_block	misc
+entity-other	armageddon_mod:schulk_projectile	entity.armageddon_mod.schulk_projectile	misc
+entity-other	armageddon_mod:spear_of_doom	entity.armageddon_mod.spear_of_doom	misc
+entity-other	armageddon_mod:spear_of_longinus_projectile	entity.armageddon_mod.spear_of_longinus_projectile	misc
+entity-other	armageddon_mod:spear_of_the_end	entity.armageddon_mod.spear_of_the_end	misc
+entity-other	armageddon_mod:stone_throwig_dagger_projectile	entity.armageddon_mod.stone_throwig_dagger_projectile	misc
+entity-other	armageddon_mod:the_teleportation_dagger_projectile	entity.armageddon_mod.the_teleportation_dagger_projectile	misc
+entity-other	armageddon_mod:vaedric_sword_projectile	entity.armageddon_mod.vaedric_sword_projectile	misc
+entity-other	armageddon_mod:voiderite_throwing_dagger_projectile	entity.armageddon_mod.voiderite_throwing_dagger_projectile	misc
+entity-other	armageddon_mod:wooden_boomerang_preojectile	entity.armageddon_mod.wooden_boomerang_preojectile	misc
+entity-other	armageddon_mod:wooden_throwing_dagger_projectile	entity.armageddon_mod.wooden_throwing_dagger_projectile	misc
+item	armageddon_mod:absorbtion_stone	Absorption Stone	durability 5	recipe crafting_shaped×1 [armageddon_mod:abosrption_stone_recipe]
+item	armageddon_mod:abyssal_charm	Abyssal Charm		recipe crafting_shaped×1 [armageddon_mod:abyssal_charm_recipe]
+item	armageddon_mod:allays_wing	Allays Wing		loot armageddon_mod:illagers_executioner_loot_table	1: armageddon_mod:vexs_wing_recipe
+item	armageddon_mod:anathema_gauntlet	Anathema Gauntlet		recipe crafting_shaped×1 [armageddon_mod:anathema_gautlet_recipe]
+item	armageddon_mod:ancient_allay_spawn_egg	Ancient Allay Spawn Egg
+item	armageddon_mod:ancient_blueprint	Ancient Blueprint		loot armageddon_mod:chests/armageddon_end_city
+item	armageddon_mod:ancient_builders_charm	Ancient Builder's Charm			1: armageddon_mod:spelunker_talisman_recipe
+item	armageddon_mod:ancient_prism	Ancient Prism			9: armageddon_mod:charm_of_the_sea_recipe, armageddon_mod:cloak_of_the_abyss_recipe (+7)
+item	armageddon_mod:anhk_aegis	Ankh Aegis		recipe crafting_shaped×1 [armageddon_mod:ankh_aegis_recipe]	1: armageddon_mod:thorned_requital_recipe
+item	armageddon_mod:ankh_tablet	Ankh Tablet		recipe crafting_shaped×1 [armageddon_mod:ankh_tablet_recpe]	1: armageddon_mod:ankh_aegis_recipe
+item	armageddon_mod:antique_melted_iron_sword	Antique Melted Iron Sword	durability 356, attack_damage +5 mainhand, attack_speed -2.4 mainhand, epicfight_poise:poise_damage +110 mainhand, epicfight_poise:stance_damage +6 mainhand
+item	armageddon_mod:antique_pendant	Antique Pendant		recipe crafting_shaped×1 [armageddon_mod:antique_pendant_recipe]	1: armageddon_mod:pendantof_convergence_recipe
+item	armageddon_mod:apprentice_builder_armor_boots	Apprentice Builder's Boots	durability 130, armor +3 feet, armor_toughness +1 feet, epicfight:stamina -0.75 feet, epicfight_poise:poise +12 feet	recipe crafting_shaped×1 [armageddon_mod:apprenticebuilderbootsrecipe]	1: armageddon_mod:expert_builder_boots_recipe
+item	armageddon_mod:apprentice_builder_armor_chestplate	Apprentice Builder's Chestplate	durability 160, armor +5 chest, armor_toughness +1 chest, epicfight_poise:poise +20 chest	recipe crafting_shaped×1 [armageddon_mod:apprenticebuilderheadbandrecipe]	1: armageddon_mod:expert_builder_chestplate_recipe
+item	armageddon_mod:apprentice_builder_armor_helmet	Apprentice Builder's Headband	durability 110, armor +3 head, armor_toughness +1 head, epicfight:stamina -0.75 head, epicfight_poise:poise +12 head	recipe crafting_shaped×1 [armageddon_mod:apprenticebuilderleggingsrecipe]	1: armageddon_mod:expert_builder_crown_recipe
+item	armageddon_mod:apprentice_builder_armor_leggings	Apprentice Builder's Leggings	durability 150, armor +4 legs, armor_toughness +1 legs, epicfight:stamina -0.75 legs, epicfight_poise:poise +16 legs	recipe crafting_shaped×1 [armageddon_mod:apprenticebuilderchestplaterecipe]	1: armageddon_mod:expert_builder_leggings_recipe
+item	armageddon_mod:aqua_tide	Aqua Tide	durability 1654, attack_damage +6 mainhand, attack_speed -2.4 mainhand, epicfight_poise:poise_damage +110 mainhand, epicfight_poise:stance_damage +6 mainhand		1: armageddon_mod:true_aqua_tide_recipe
+item	armageddon_mod:arion_heart	Arion's Heart			1: armageddon_mod:the_heart_recipe
+item	armageddon_mod:arion_helmet_helmet	Arion's Helmet	durability 363, armor +3 head, armor_toughness +1 head, knockback_resistance +0.1 head, epicfight:stamina -0.75 head, epicfight_poise:poise +12 head
+item	armageddon_mod:arion_lore_scroll	Lore Scroll
+item	armageddon_mod:arion_relic	Arion, Tyrant of the Emerald Wrath Relic			2: lead_leylines:cross_builder_stone, lead_leylines:fracture_seal_emerald
+item	armageddon_mod:arion_treasurebag	Arion, Tyrant of the Emerald Wrath Treasure Bag
+item	armageddon_mod:arion_tyrantofthe_emerald_wrath_ravager_spawn_egg	Arion, Tyrant of the Emerald Wrath Spawn Egg
+item	armageddon_mod:bee_stinger	Bee Stinger			2: armageddon_mod:necrotic_shell_recipe, armageddon_mod:poisonous_hand_recipe
+item	armageddon_mod:blindfold	Blindfold			1: armageddon_mod:eye_of_darkness_recipe
+item	armageddon_mod:blood_flask	Blood Flask		recipe crafting_shaped×1 [armageddon_mod:blood_flask_recipe]
+item	armageddon_mod:blood_orb_spawn_egg	Blood Orb Spawn Egg
+item	armageddon_mod:bloody_armor_boots	Bloody Boots	durability 1430, armor +8 feet, armor_toughness +7 feet, knockback_resistance +0.1 feet, epicfight:stamina -2.25 feet, epicfight_poise:poise +15 feet, integrated_superheroes:ability_damage +50% feet	recipe crafting_shaped×1 [armageddon_mod:bloody_boots_recipe]
+item	armageddon_mod:bloody_armor_chestplate	Bloody Chestplate	durability 1760, armor +13 chest, armor_toughness +7 chest, knockback_resistance +0.1 chest, epicfight:stamina -3.75 chest, epicfight_poise:poise +40 chest, integrated_superheroes:ability_damage +40% chest	recipe crafting_shaped×1 [armageddon_mod:bloody_chestplate_recipe]
+item	armageddon_mod:bloody_armor_helmet	Bloody Helmet	durability 1210, armor +9 head, armor_toughness +7 head, knockback_resistance +0.1 head, epicfight:stamina -2.25 head, epicfight_poise:poise +15 head, integrated_superheroes:ability_damage +50% head	recipe crafting_shaped×1 [armageddon_mod:bloody_helmet_recipe]
+item	armageddon_mod:bloody_armor_leggings	Bloody Leggings	durability 1650, armor +12 legs, armor_toughness +7 legs, knockback_resistance +0.1 legs, epicfight:stamina -3.75 legs, epicfight_poise:poise +30 legs, integrated_superheroes:ability_damage +50% legs	recipe crafting_shaped×1 [armageddon_mod:bloody_leggings_recipe]
+item	armageddon_mod:bloody_axe	Bloody Axe	durability 5478, attack_damage +16 mainhand, attack_speed -3.1 mainhand, epicfight:stamina -3 mainhand, epicfight_poise:poise_damage +200 mainhand, epicfight_poise:stance_damage +10 mainhand	recipe crafting_shaped×1 [armageddon_mod:bloody_axe_recipe]	1: armageddon_mod:bloody_paxel_recipe_2
+item	armageddon_mod:bloody_block	Bloody Block		recipe crafting_shaped×1 [armageddon_mod:bloody_block_recipe]; mined armageddon_mod:bloody_block	2: armageddon_mod:bloody_ingot_recipe_2, armageddon_mod:infinite_sigil_of_calamity_recipe
+item	armageddon_mod:bloody_bricks	Bloody Bricks		recipe crafting_shaped×2, stonecutting×1 [armageddon_mod:bloody_bricks_recipe (+2)]; mined armageddon_mod:bloody_bricks	7: armageddon_mod:bloody_brick_slab_recipe, armageddon_mod:bloody_brick_stairs_recipe (+5)
+item	armageddon_mod:bloody_bricks_slab	Bloody Brick Slabs		recipe crafting_shaped×1 [armageddon_mod:bloody_brick_slab_recipe]; mined armageddon_mod:bloody_bricks_slab	3: armageddon_mod:chiseled_bloody_brick_recipe, armageddon_mod:mossy_bloody_bricks_slab_recipe (+1)
+item	armageddon_mod:bloody_bricks_stairs	Bloody Brick Stairs		recipe crafting_shaped×1 [armageddon_mod:bloody_brick_stairs_recipe]; mined armageddon_mod:bloody_bricks_stairs	2: armageddon_mod:mossy_bloody_bricks_stairs_recipe, armageddon_mod:mossy_bloody_bricks_stairs_recipe_2
+item	armageddon_mod:bloody_bricks_wall	Bloody Brick Wall		recipe crafting_shaped×1 [armageddon_mod:bloody_bricks_wall_recipe]; mined armageddon_mod:bloody_bricks_wall	2: armageddon_mod:mossy_bloody_bricks_wall_recipe, armageddon_mod:mossy_bloody_bricks_wall_recipe_2
+item	armageddon_mod:bloody_hoe	Bloody Hoe	durability 5478, attack_damage +4.5 mainhand, attack_speed +0 mainhand, epicfight_poise:poise_damage +50 mainhand, epicfight_poise:stance_damage +4 mainhand	recipe crafting_shaped×1 [armageddon_mod:bloody_hoe_recipe]
+item	armageddon_mod:bloody_ingot	Bloody Ingot		recipe blasting×1, crafting_shaped×1, crafting_shapeless×1, smelting×1 [armageddon_mod:bloody_ingot_recipe_2 (+3)]	27: armageddon_mod:bloody_axe_recipe, armageddon_mod:bloody_block_recipe (+25)
+item	armageddon_mod:bloody_nugget	Bloody Nugget		recipe crafting_shapeless×1 [armageddon_mod:bloody_nugget_recipe]	1: armageddon_mod:bloody_ingot_recipe_3
+item	armageddon_mod:bloody_ore	Deepslate Bloody Ore
+item	armageddon_mod:bloody_paxel	Bloody Paxel	durability 5478, attack_damage +16 mainhand, attack_speed -3.1 mainhand, epicfight:stamina -4.5 mainhand, epicfight_poise:poise_damage +300 mainhand, epicfight_poise:stance_damage +15 mainhand	recipe crafting_shaped×1 [armageddon_mod:bloody_paxel_recipe_2]
+item	armageddon_mod:bloody_pickaxe	Bloody Pickaxe	durability 5478, attack_damage +9 mainhand, attack_speed -2.8 mainhand, epicfight:stamina -1.5 mainhand, epicfight_poise:poise_damage +150 mainhand, epicfight_poise:stance_damage +8 mainhand	recipe crafting_shaped×1 [armageddon_mod:bloody_pickaxe_recipe]	1: armageddon_mod:bloody_paxel_recipe_2
+item	armageddon_mod:bloody_scythe	Bloody Scythe	durability 5478, attack_damage +16 mainhand, attack_speed -3 mainhand, epicfight:stamina -3 mainhand, epicfight_poise:poise_damage +200 mainhand, epicfight_poise:stance_damage +10 mainhand	recipe crafting_shaped×1 [armageddon_mod:bloody_scythe_recipe]	1: armageddon_mod:scarlet_guillotine_recipe
+item	armageddon_mod:bloody_shovel	Bloody Shovel	durability 5478, attack_damage +10.5 mainhand, attack_speed -2.4 mainhand, epicfight_poise:poise_damage +110 mainhand, epicfight_poise:stance_damage +6 mainhand	recipe crafting_shaped×1 [armageddon_mod:bloody_paxel_recipe]	1: armageddon_mod:bloody_paxel_recipe_2
+item	armageddon_mod:bloody_sword	Bloody Sword	durability 5478, attack_damage +14 mainhand, attack_speed -2.4 mainhand, epicfight_poise:poise_damage +110 mainhand, epicfight_poise:stance_damage +6 mainhand	recipe crafting_shaped×1 [armageddon_mod:bloody_recipe_sword]	1: armageddon_mod:the_vampiric_blade_recipe
+item	armageddon_mod:bloody_throwing_dagger	Bloody Throwing Dagger	durability 748, attack_damage +12 mainhand, attack_speed -2.4 mainhand, epicfight_poise:poise_damage +50 mainhand, epicfight_poise:stance_damage +4 mainhand	recipe crafting_shaped×1 [armageddon_mod:bloody_throwing_dagger_recipe]
+item	armageddon_mod:bone_effigy	Bone Effigy		recipe crafting_shaped×1 [armageddon_mod:bone_effigy_recipe]	1: armageddon_mod:withered_bone_effigy_recipe
+item	armageddon_mod:brain_of_discord	Brain Of Discord		recipe crafting_shaped×1 [armageddon_mod:brain_of_discord_recipe]
+item	armageddon_mod:bringer_of_doom_lore_scroll	Lore Scroll
+item	armageddon_mod:bringer_of_doom_relic	Bringer Of Doom Relic			1: lead_leylines:fracture_seal_doom
+item	armageddon_mod:bringer_of_doom_spawn_egg	Bringer Of Doom Spawn Egg
+item	armageddon_mod:broken_sword_of_the_element_schulk	Broken Sword of the Elements	durability 2154, attack_damage +7 mainhand, attack_speed -2.4 mainhand, epicfight_poise:poise_damage +110 mainhand, epicfight_poise:stance_damage +6 mainhand
+item	armageddon_mod:broken_sword_of_the_elements_fire	Broken Sword of the Elements	durability 2154, attack_damage +7 mainhand, attack_speed -2.4 mainhand, epicfight_poise:poise_damage +110 mainhand, epicfight_poise:stance_damage +6 mainhand
+item	armageddon_mod:broken_sword_of_the_elements_grass	Broken Sword of the Elements	durability 2154, attack_damage +7 mainhand, attack_speed -2.4 mainhand, epicfight_poise:poise_damage +110 mainhand, epicfight_poise:stance_damage +6 mainhand
+item	armageddon_mod:broken_sword_of_the_elements_ice	Broken Sword of the Elements	durability 2154, attack_damage +7 mainhand, attack_speed -2.4 mainhand, epicfight_poise:poise_damage +110 mainhand, epicfight_poise:stance_damage +6 mainhand
+item	armageddon_mod:broken_sword_of_the_elements_lightning	Broken Sword of the Elements	durability 2154, attack_damage +7 mainhand, attack_speed -2.4 mainhand, epicfight_poise:poise_damage +110 mainhand, epicfight_poise:stance_damage +6 mainhand
+item	armageddon_mod:broken_sword_ofthe_elements	Broken Sword of the Elements	durability 2154, attack_damage +6 mainhand, attack_speed -2.4 mainhand, epicfight_poise:poise_damage +110 mainhand, epicfight_poise:stance_damage +6 mainhand	recipe crafting_shaped×1, smithing_transform×1 [armageddon_mod:broken_sword_of_the_elementsrecipe (+1)]	1: armageddon_mod:sword_of_the_elements_recipe
+item	armageddon_mod:builder_stone	Builder Stone	durability 5	recipe kubejs:shaped×1 [lead_leylines:cross_builder_stone]	1: armageddon_mod:infinite_builder_stone_recipe
+item	armageddon_mod:burst_ball	Burst Ball		recipe crafting_shaped×1 [armageddon_mod:burst_ball_recipe]	1: armageddon_mod:elvenite_burstballrecipe
+item	armageddon_mod:calamitous_armor_boots	Calamitous Boots	durability 1118, armor +7 feet, armor_toughness +6 feet, knockback_resistance +0.1 feet, epicfight:stamina -2.25 feet, epicfight_poise:poise +15 feet, integrated_superheroes:ability_damage +50% feet	recipe smithing_transform×1 [armageddon_mod:calamitous_boots_recipe]
+item	armageddon_mod:calamitous_armor_chestplate	Calamitous Chestplate	durability 1376, armor +11 chest, armor_toughness +6 chest, knockback_resistance +0.1 chest, epicfight:stamina -3.75 chest, epicfight_poise:poise +40 chest, integrated_superheroes:ability_damage +25% chest	recipe smithing_transform×1 [armageddon_mod:calamitous_chestplate_recipe]
+item	armageddon_mod:calamitous_armor_helmet	Calamitous Helmet	durability 946, armor +7 head, armor_toughness +6 head, knockback_resistance +0.1 head, epicfight:stamina -2.25 head, epicfight_poise:poise +15 head, integrated_superheroes:ability_damage +50% head	recipe smithing_transform×1 [armageddon_mod:calamitous_helmet_recipe]
+item	armageddon_mod:calamitous_armor_leggings	Calamitous Leggings	durability 1290, armor +10 legs, armor_toughness +6 legs, knockback_resistance +0.1 legs, epicfight:stamina -3.75 legs, epicfight_poise:poise +30 legs, integrated_superheroes:ability_damage +35% legs	recipe smithing_transform×1 [armageddon_mod:calamitous_leggings_recipe]
+item	armageddon_mod:calamitous_core	Calamitous Core		recipe crafting_shaped×1 [armageddon_mod:calamitous_core_recipe]	32: armageddon_mod:anathema_gautlet_recipe, armageddon_mod:ankh_aegis_recipe (+30)
+item	armageddon_mod:calamitous_smithing_template	Smithing Template		recipe crafting_shaped×1 [armageddon_mod:calamitous_smithing_template_recipe]	4: armageddon_mod:calamitous_boots_recipe, armageddon_mod:calamitous_chestplate_recipe (+2)
+item	armageddon_mod:chaoss_wing	The Chaos's Wing		recipe crafting_shaped×1 [armageddon_mod:the_chaoss_wing_recipe]
+item	armageddon_mod:charm_of_the_sea	Charm Of The Sea		recipe crafting_shaped×1 [armageddon_mod:charm_of_the_sea_recipe]	1: armageddon_mod:abyssal_charm_recipe
+item	armageddon_mod:chiseled_bloody_bricks	Chiseled Bloody Bricks		recipe crafting_shaped×1, stonecutting×1 [armageddon_mod:chiseled_bloody_brick_recipe (+1)]; mined armageddon_mod:chiseled_bloody_bricks	2: armageddon_mod:bloody_bricks_recipe_2, armageddon_mod:bloody_bricks_recipe_3
+item	armageddon_mod:chiseled_elvenite_bricks	Chiseled Elvenite Bricks		recipe crafting_shaped×1, stonecutting×1 [armageddon_mod:chiseled_elenite_bricksrecipe_2 (+1)]; mined armageddon_mod:chiseled_elvenite_bricks	2: armageddon_mod:elvenite_bricks_recipe_3, armageddon_mod:elvenite_brics_recipe_2
+item	armageddon_mod:chiseled_helionite_bricks	Chiseled Helionite Bricks		recipe crafting_shaped×1, stonecutting×1 [armageddon_mod:chiseled_helionite_brick_recipe (+1)]; mined armageddon_mod:chiseled_helionite_bricks	2: armageddon_mod:helionite_bricks_recipe_3, armageddon_mod:helionite_bricksrecipe_2
+item	armageddon_mod:chiseled_voiderite_bricks	Chiseled Voiderite Bricks		recipe crafting_shaped×1, stonecutting×1 [armageddon_mod:chieseled_voiderite_bricks_recipe_2 (+1)]; mined armageddon_mod:chiseled_voiderite_bricks	2: armageddon_mod:voiderite_bricks_recipe_2, armageddon_mod:voiderite_bricks_recipe_5
+item	armageddon_mod:cinder_hand	Cinder Hand		recipe crafting_shaped×1 [armageddon_mod:cinder_hand_recipe]	1: armageddon_mod:anathema_gautlet_recipe
+item	armageddon_mod:cleaver_of_the_starved	Cleaver Of The Starved	durability 2145, attack_damage +12 mainhand, attack_speed -2.6 mainhand, epicfight_poise:poise_damage +110 mainhand, epicfight_poise:stance_damage +6 mainhand	recipe crafting_shaped×1 [armageddon_mod:cleaver_of_the_starved_recipe]
+item	armageddon_mod:cloak_of_the_abyss	Cloak Of The Abyss		recipe crafting_shaped×1 [armageddon_mod:cloak_of_the_abyss_recipe]
+item	armageddon_mod:cocoon_of_blood	Cocoon Of Blood	durability 5	recipe crafting_shaped×1 [armageddon_mod:cocoonof_blood_recipe]	1: armageddon_mod:infinite_cocoon_of_blood_recipe
+item	armageddon_mod:colossal_iron_ingot	Colossal Iron Ingot		loot armageddon_mod:gameplay/iron_colossus_treasure_bag	22: armageddon_mod:burst_ball_recipe, armageddon_mod:colossal_iron_ingots_to_normal (+20)
+item	armageddon_mod:colossal_shield	Colossal Shield		recipe crafting_shaped×1 [armageddon_mod:colossal_shield_recipe]	3: armageddon_mod:colossal_ward_recipe, armageddon_mod:rose_shield_recipe (+1)
+item	armageddon_mod:colossal_ward	Colossal Ward		recipe crafting_shaped×1 [armageddon_mod:colossal_ward_recipe]	1: armageddon_mod:voidcall_ward_recipe
+item	armageddon_mod:contract_ofthe_cosmos	Contract Of The Cosmos		recipe crafting_shaped×1 [armageddon_mod:contract_of_the_cosmos_recipe]
+item	armageddon_mod:cosmos_shard	Cosmos Shard		recipe crafting_shaped×1 [armageddon_mod:cosmos_shard_recipe]	5: armageddon_mod:contract_of_the_cosmos_recipe, armageddon_mod:gravity_normaliser_recipe (+3)
+item	armageddon_mod:cracked_bloody_bricks	Cracked Bloody Bricks		recipe smelting×1 [armageddon_mod:cracked_bloody_bricks_recipe_2]; mined armageddon_mod:cracked_bloody_bricks
+item	armageddon_mod:cracked_elvenite_bricks	Cracked Elvenite Bricks		recipe smelting×1 [armageddon_mod:cracked_elevenite_bricks_recipe]; mined armageddon_mod:cracked_elvenite_bricks
+item	armageddon_mod:cracked_helionite_bricks	Cracked Helionite Bricks		recipe smelting×1 [armageddon_mod:cracked_helionite_bricks_recipe_2]; mined armageddon_mod:cracked_helionite_bricks
+item	armageddon_mod:cracked_voiderite_bricks	Cracked Voiderite Bricks		recipe smelting×1 [armageddon_mod:cracked_voiderite_bricks_recipe_2]; mined armageddon_mod:cracked_voiderite_bricks
+item	armageddon_mod:creative_obliterator	Creative Obliterator	attack_damage +1e+04 mainhand, attack_speed -3 mainhand, epicfight:stamina -3 mainhand, epicfight_poise:poise_damage +200 mainhand, epicfight_poise:stance_damage +10 mainhand
+item	armageddon_mod:crimson_shard	Crimson Shard		recipe crafting_shaped×1 [armageddon_mod:crimson_shard_recipe]
+item	armageddon_mod:diamond_pike	Diamond Pike	durability 1256, attack_damage +7 mainhand, attack_speed -2.9 mainhand, epicfight:stamina -3 mainhand, epicfight_poise:poise_damage +200 mainhand, epicfight_poise:stance_damage +10 mainhand	recipe crafting_shaped×1 [armageddon_mod:diamond_pike_recipe]	1: armageddon_mod:hellforged_bident_recipe
+item	armageddon_mod:diamond_throwing_dagger	Diamond Throwing Dagger	durability 251, attack_damage +4 mainhand, attack_speed -2.4 mainhand, epicfight_poise:poise_damage +50 mainhand, epicfight_poise:stance_damage +4 mainhand	recipe crafting_shaped×1 [armageddon_mod:diamond_throwing_dagger_recipe]	1: armageddon_mod:netherite_throwing_daggerecipe
+item	armageddon_mod:doom_powder	Doom Powder			13: armageddon_mod:abosrption_stone_recipe, armageddon_mod:ankh_tablet_recpe (+11)
+item	armageddon_mod:dragonborn_empyreans	Dragonborn Empyreans		recipe crafting_shaped×1 [armageddon_mod:the_dragonborn_empyreans_recipe]	1: armageddon_mod:the_zenith_walkers_recipe
+item	armageddon_mod:dragons_fang	Dragon's Fang	durability 3825, attack_damage +12.5 mainhand, attack_speed -2.7 mainhand, epicfight:stamina -1.5 mainhand, epicfight_poise:poise_damage +150 mainhand, epicfight_poise:stance_damage +8 mainhand
+item	armageddon_mod:dying_star	Dying Star		recipe crafting_shaped×1 [armageddon_mod:dying_start_recipe]	2: armageddon_mod:cosmos_shard_recipe, armageddon_mod:yugure_recipe
+item	armageddon_mod:echo_of_discord	Echo Of Discord	durability 10000, attack_damage +12 mainhand, attack_speed -2.4 mainhand, epicfight_poise:poise_damage +110 mainhand, epicfight_poise:stance_damage +6 mainhand	recipe crafting_shaped×1 [armageddon_mod:echo_of_discord_recipe]	1: armageddon_mod:the_shadowstep_daggerecipe
+item	armageddon_mod:echoing_scrap	Echoing Scrap		recipe crafting_shaped×1 [armageddon_mod:echoingscraprecipe]	2: armageddon_mod:souls_repellent_recipe, armageddon_mod:the_warden_slayer_recipe
+item	armageddon_mod:eclipsium_alloy	Eclipsium Alloy		recipe crafting_shaped×1 [armageddon_mod:eclipsium_alloy_recipe]	6: armageddon_mod:cosmos_shard_recipe, armageddon_mod:eclipsium_edge_recipe (+4)
+item	armageddon_mod:eclipsium_edge	Eclipsium Edge	durability 6845, attack_damage +14.5 mainhand, attack_speed -2.9 mainhand, epicfight:stamina -3 mainhand, epicfight_poise:poise_damage +200 mainhand, epicfight_poise:stance_damage +10 mainhand	recipe crafting_shaped×1 [armageddon_mod:eclipsium_edge_recipe]
+item	armageddon_mod:eclipsium_reaper	Eclipsium Reaper	durability 6845, attack_damage +15.5 mainhand, attack_speed -3.1 mainhand, epicfight:stamina -3 mainhand, epicfight_poise:poise_damage +200 mainhand, epicfight_poise:stance_damage +10 mainhand	recipe crafting_shaped×1 [armageddon_mod:eclipsium_reaper_recipe]
+item	armageddon_mod:elder_guardian_lore_scroll	Lore Scroll
+item	armageddon_mod:elder_guardian_treasurebag	Elder Guardian Treasure Bag
+item	armageddon_mod:eldorath_lore_scroll	Lore Scroll
+item	armageddon_mod:eldorath_relic	Eldorath the Ancient Builder Relic			3: lead_leylines:cross_fiery_wither_skull, lead_leylines:fracture_seal_diamond (+1)
+item	armageddon_mod:eldorath_treasure_bag	Eldorath the Ancient Builder Treasure Bag
+item	armageddon_mod:eldoraththe_ancient_builder_spawn_egg	Eldorath the Ancient Builder Spawn Egg
+item	armageddon_mod:elvenite_armor_boots	Elvenite Boots	durability 585, armor +5 feet, armor_toughness +3.5 feet, knockback_resistance +0.1 feet, epicfight:stamina -2.25 feet, epicfight_poise:poise +15 feet, integrated_superheroes:ability_damage +22% feet	recipe crafting_shaped×1 [armageddon_mod:elevnite_boots_recipe]	1: armageddon_mod:calamitous_boots_recipe
+item	armageddon_mod:elvenite_armor_chestplate	Elvenite Chestplate	durability 720, armor +9 chest, armor_toughness +3.5 chest, knockback_resistance +0.1 chest, epicfight:stamina -3 chest, epicfight_poise:poise +36 chest, integrated_superheroes:ability_damage +7% chest	recipe crafting_shaped×1 [armageddon_mod:elvenite_chestplate_recipe]	1: armageddon_mod:calamitous_chestplate_recipe
+item	armageddon_mod:elvenite_armor_helmet	Elvenite Helmet	durability 495, armor +5 head, armor_toughness +3.5 head, knockback_resistance +0.1 head, epicfight:stamina -2.25 head, epicfight_poise:poise +15 head, integrated_superheroes:ability_damage +22% head	recipe crafting_shaped×1 [armageddon_mod:elvenite_helmet_recipe]	1: armageddon_mod:calamitous_helmet_recipe
+item	armageddon_mod:elvenite_armor_leggings	Elvenite Leggings	durability 675, armor +8 legs, armor_toughness +3.5 legs, knockback_resistance +0.1 legs, epicfight:stamina -3.75 legs, epicfight_poise:poise +30 legs, integrated_superheroes:ability_damage +20% legs	recipe crafting_shaped×1 [armageddon_mod:elvenite_leggings_recipe]	1: armageddon_mod:calamitous_leggings_recipe
+item	armageddon_mod:elvenite_axe	Elvenite Axe	durability 3214, attack_damage +12 mainhand, attack_speed -3.1 mainhand, epicfight:stamina -3 mainhand, epicfight_poise:poise_damage +200 mainhand, epicfight_poise:stance_damage +10 mainhand	recipe crafting_shaped×1 [armageddon_mod:elvenite_axe_recipe]	1: armageddon_mod:elvenite_paxel_recipe
+item	armageddon_mod:elvenite_bell	Elvenite Bell			1: armageddon_mod:elvenite_burstballrecipe
+item	armageddon_mod:elvenite_block	Elvenite Block		recipe crafting_shaped×1 [armageddon_mod:elveniteblockrecipe]; mined armageddon_mod:elvenite_block	3: armageddon_mod:elvenite_ingot_recipe_1, armageddon_mod:infinite_fiery_wither_skull_recipe (+1)
+item	armageddon_mod:elvenite_bricks	Elvenite Bricks		recipe crafting_shaped×2, stonecutting×1 [armageddon_mod:elvenite_bricks_recipe (+2)]; mined armageddon_mod:elvenite_bricks	7: armageddon_mod:chiseled_elenite_bricksrecipe_2, armageddon_mod:cracked_elevenite_bricks_recipe (+5)
+item	armageddon_mod:elvenite_bricks_slab	Elvenite Brick Slabs		recipe crafting_shaped×1 [armageddon_mod:elvenite_brick_slab_recipe]; mined armageddon_mod:elvenite_bricks_slab	3: armageddon_mod:chiseled_elvenite_bricks_recipe, armageddon_mod:mossy_elvenite_bricks_slab_recipe (+1)
+item	armageddon_mod:elvenite_bricks_stairs	Elvenite Brick Stairs		recipe crafting_shaped×1 [armageddon_mod:elvenite_bricks_stairs_recipe]; mined armageddon_mod:elvenite_bricks_stairs	2: armageddon_mod:mossy_elvenite_bricks_stair_recipe, armageddon_mod:mossy_elvenite_bricks_stair_recipe_2
+item	armageddon_mod:elvenite_bricks_wall	Elvenite Brick Wall		recipe crafting_shaped×1 [armageddon_mod:elvenite_bricks_wall_recipe]; mined armageddon_mod:elvenite_bricks_wall	2: armageddon_mod:mossy_elvenite_bricks_wall_recipe, armageddon_mod:mossy_elvenite_bricks_wall_recipe_2
+item	armageddon_mod:elvenite_burst_ball	Elvenite Burst Ball		recipe smithing_transform×1 [armageddon_mod:elvenite_burstballrecipe]
+item	armageddon_mod:elvenite_halo_helmet	Elvenite Halo	durability 462, armor +5 head, armor_toughness +3.5 head, knockback_resistance +0.1 head, epicfight:stamina -2.25 head, epicfight_poise:poise +15 head, integrated_superheroes:ability_damage +22% head
+item	armageddon_mod:elvenite_hoe	Elvenite Hoe	durability 3214, attack_damage +1 mainhand, attack_speed +0 mainhand, epicfight_poise:poise_damage +50 mainhand, epicfight_poise:stance_damage +4 mainhand	recipe crafting_shaped×1 [armageddon_mod:elvenite_hoe_recipe]
+item	armageddon_mod:elvenite_ingot	Elvenite Ingot		recipe blasting×2, crafting_shaped×1, crafting_shapeless×1, smelting×2 [armageddon_mod:elvenite_ingot_recipe_1 (+5)]	24: armageddon_mod:ankh_aegis_recipe, armageddon_mod:antique_pendant_recipe (+22)
+item	armageddon_mod:elvenite_nugget	Elvenite Nugget		recipe crafting_shapeless×1 [armageddon_mod:elvenite_nugget_recipe]	1: armageddon_mod:elvenite_ingot_recipe_2
+item	armageddon_mod:elvenite_ore	Deepslate Elvenite Ore			2: armageddon_mod:elvenite_ore_blasting_2, armageddon_mod:elvenite_ore_smeelting_2
+item	armageddon_mod:elvenite_paladin_lore_scroll	Lore Scroll
+item	armageddon_mod:elvenite_paladin_relic	Elvenite Paladin Relic			3: lead_leylines:cross_wanderers_fallen_shard, lead_leylines:fracture_seal_elvenite (+1)
+item	armageddon_mod:elvenite_paladin_treasure_bag	Elvenite Paladin Treasure Bag
+item	armageddon_mod:elvenite_paxel	Elvenite Paxel	durability 3214, attack_damage +12 mainhand, attack_speed -3.1 mainhand, epicfight:stamina -4.5 mainhand, epicfight_poise:poise_damage +300 mainhand, epicfight_poise:stance_damage +15 mainhand	recipe crafting_shaped×1 [armageddon_mod:elvenite_paxel_recipe]
+item	armageddon_mod:elvenite_pickaxe	Elvenite Pickaxe	durability 3214, attack_damage +5 mainhand, attack_speed -2.8 mainhand, epicfight:stamina -1.5 mainhand, epicfight_poise:poise_damage +150 mainhand, epicfight_poise:stance_damage +8 mainhand	recipe crafting_shaped×1 [armageddon_mod:elvenite_pickaxe_recipe]	1: armageddon_mod:elvenite_paxel_recipe
+item	armageddon_mod:elvenite_scythe	Elvenite Scythe	durability 3214, attack_damage +12 mainhand, attack_speed -3 mainhand, epicfight:stamina -3 mainhand, epicfight_poise:poise_damage +200 mainhand, epicfight_poise:stance_damage +10 mainhand	recipe crafting_shaped×1 [armageddon_mod:elvenite_scythe_recipe]
+item	armageddon_mod:elvenite_shovel	Elvenite Shovel	durability 3214, attack_damage +6.5 mainhand, attack_speed -2.4 mainhand, epicfight_poise:poise_damage +110 mainhand, epicfight_poise:stance_damage +6 mainhand	recipe crafting_shaped×1 [armageddon_mod:elvenite_shovel_recipe]	1: armageddon_mod:elvenite_paxel_recipe
+item	armageddon_mod:elvenite_sword	Elvenite Sword	durability 3214, attack_damage +10 mainhand, attack_speed -2.4 mainhand, epicfight_poise:poise_damage +110 mainhand, epicfight_poise:stance_damage +6 mainhand	recipe crafting_shaped×1 [armageddon_mod:elvenite_sword_recipe]
+item	armageddon_mod:elvenite_throwing_dagger	Elvenite Throwing Dagger	durability 481, attack_damage +8 mainhand, attack_speed -2.4 mainhand, epicfight_poise:poise_damage +50 mainhand, epicfight_poise:stance_damage +4 mainhand	recipe crafting_shaped×1 [armageddon_mod:elvenite_throwing_dagger_recipe]
+item	armageddon_mod:emerald_pike	Emerald Pike	durability 350, attack_damage +6 mainhand, attack_speed -2.9 mainhand, epicfight:stamina -3 mainhand, epicfight_poise:poise_damage +200 mainhand, epicfight_poise:stance_damage +10 mainhand	recipe crafting_shaped×1 [armageddon_mod:emerald_pike_recipe]
+item	armageddon_mod:emerald_totem	Emerald Totem	durability 5	recipe kubejs:shaped×1 [lead_leylines:cross_emerald_totem]	1: armageddon_mod:infinite_emerald_totem_recipe
+item	armageddon_mod:ender_dragon_bone	Ender Dragon Bone			12: armageddon_mod:anathema_gautlet_recipe, armageddon_mod:eclipsium_edge_recipe (+10)
+item	armageddon_mod:ender_dragon_lore_scroll	Lore Scroll
+item	armageddon_mod:ender_dragon_relic	Ender Dragon Relic
+item	armageddon_mod:ender_dragon_treasurebag	Ender Dragon Treasure Bag
+item	armageddon_mod:endermen_totem	Endermen Totem
+item	armageddon_mod:evokers_pendant	Evoker's Pendant		loot armageddon_mod:evokers_pendant_loot_table
+item	armageddon_mod:expert_builder_armor_boots	Expert Builder's Boots	durability 169, armor +4 feet, armor_toughness +2 feet, knockback_resistance +0.1 feet, epicfight:stamina -1.5 feet, epicfight_poise:poise +15 feet, integrated_superheroes:ability_damage +8% feet	recipe smithing_transform×1 [armageddon_mod:expert_builder_boots_recipe]
+item	armageddon_mod:expert_builder_armor_chestplate	Expert Builder's Chestplate	durability 208, armor +6 chest, armor_toughness +2 chest, knockback_resistance +0.1 chest, epicfight:stamina -0.75 chest, epicfight_poise:poise +24 chest	recipe smithing_transform×1 [armageddon_mod:expert_builder_chestplate_recipe]
+item	armageddon_mod:expert_builder_armor_helmet	Expert Builder's Crown	durability 143, armor +4 head, armor_toughness +2 head, knockback_resistance +0.1 head, epicfight:stamina -1.5 head, epicfight_poise:poise +15 head, integrated_superheroes:ability_damage +8% head	recipe smithing_transform×1 [armageddon_mod:expert_builder_crown_recipe]
+item	armageddon_mod:expert_builder_armor_leggings	Expert Builder's Leggings	durability 195, armor +5 legs, armor_toughness +2 legs, knockback_resistance +0.1 legs, epicfight:stamina -1.5 legs, epicfight_poise:poise +20 legs	recipe smithing_transform×1 [armageddon_mod:expert_builder_leggings_recipe]
+item	armageddon_mod:eye_of_darkness	Eye of The Darkness		recipe smithing_transform×1 [armageddon_mod:eye_of_darkness_recipe]	1: armageddon_mod:ankh_tablet_recpe
+item	armageddon_mod:famines_treat	Famine's Treat		recipe crafting_shaped×1 [armageddon_mod:famines_treat_recipe]
+item	armageddon_mod:fiery_wither_skull	Fiery Wither Skull	durability 5	recipe kubejs:shaped×1 [lead_leylines:cross_fiery_wither_skull]	1: armageddon_mod:infinite_fiery_wither_skull_recipe
+item	armageddon_mod:fire_spark_item	Fire Spark Item Projectile
+item	armageddon_mod:fisher_hat	Fisher's Hat			1: armageddon_mod:vagabonds_hood_recipe
+item	armageddon_mod:fork_of_lamentations	Fork of Lamentations	durability 5952, attack_damage +16.5 mainhand, attack_speed -3.3 mainhand, epicfight:stamina -4.5 mainhand, epicfight_poise:poise_damage +300 mainhand, epicfight_poise:stance_damage +15 mainhand	recipe crafting_shaped×1 [armageddon_mod:fork_of_lamentation_recipe]	1: armageddon_mod:spear_of_longinus_recipe
+item	armageddon_mod:fossilized_claw	Fossilized Claw		recipe crafting_shaped×1 [armageddon_mod:fossilized_claw_recipe]	1: armageddon_mod:spelunker_talisman_recipe
+item	armageddon_mod:frog_leg	Frog Leg			1: armageddon_mod:the_dragonborn_empyreans_recipe
+item	armageddon_mod:frosted_stick	Frosted Stick	durability 100	recipe crafting_shaped×1 [armageddon_mod:frosted_stickrecipe]
+item	armageddon_mod:gemwoven_fragment	Gemwoven Fragment		recipe crafting_shaped×1 [armageddon_mod:gemwoven_fragment_recipe]	7: armageddon_mod:gemwoven_fragment_to_emerald, armageddon_mod:radiant_sanctifier_recipe (+5)
+item	armageddon_mod:gilded_armor_boots	Gilded Boots	durability 234, armor +2 feet, armor_toughness +0.2 feet, epicfight_poise:poise +8 feet	recipe smithing_transform×1 [armageddon_mod:gilded_bootsrecipe]
+item	armageddon_mod:gilded_armor_chestplate	Gilded Chestplate	durability 288, armor +6 chest, armor_toughness +0.2 chest, epicfight:stamina -0.75 chest, epicfight_poise:poise +24 chest	recipe smithing_transform×1 [armageddon_mod:gilded_chestplaterecipe]
+item	armageddon_mod:gilded_armor_helmet	Gilded Helmet	durability 198, armor +2 head, armor_toughness +0.2 head, epicfight_poise:poise +8 head	recipe smithing_transform×1 [armageddon_mod:gilded_helmetrecipe]
+item	armageddon_mod:gilded_armor_leggings	Gilded Leggings	durability 270, armor +5 legs, armor_toughness +0.2 legs, epicfight:stamina -1.5 legs, epicfight_poise:poise +20 legs	recipe smithing_transform×1 [armageddon_mod:gilded_leggingsrecipe]
+item	armageddon_mod:gilded_axe	Gilded Axe	durability 320, attack_damage +8 mainhand, attack_speed -3.1 mainhand, epicfight:stamina -3 mainhand, epicfight_poise:poise_damage +200 mainhand, epicfight_poise:stance_damage +10 mainhand	recipe smithing_transform×1 [armageddon_mod:gilded_axerecipe]	1: armageddon_mod:gilded_paxel_recipe
+item	armageddon_mod:gilded_goblins_mace	Gilded Goblin's Mace	durability 567, attack_damage +7.5 mainhand, attack_speed -3 mainhand, epicfight:stamina -3 mainhand, epicfight_poise:poise_damage +200 mainhand, epicfight_poise:stance_damage +10 mainhand
+item	armageddon_mod:gilded_hoe	Gilded Hoe	durability 320, attack_damage +0 mainhand, attack_speed -1 mainhand, epicfight_poise:poise_damage +50 mainhand, epicfight_poise:stance_damage +4 mainhand	recipe smithing_transform×1 [armageddon_mod:gilded_hoerecipe]
+item	armageddon_mod:gilded_ingot_smithing_template	Smithing Template		recipe crafting_shaped×1 [armageddon_mod:gilded_ingot_smithing_template_recipe_duplication]	11: armageddon_mod:gilded_axerecipe, armageddon_mod:gilded_bootsrecipe (+9)
+item	armageddon_mod:gilded_nugget	Gilded Nugget		recipe crafting_shaped×1 [armageddon_mod:gilded_nuggetrecipe]	3: armageddon_mod:gilded_ingot_smithing_template_recipe_duplication, armageddon_mod:gilded_plate_recipe (+1)
+item	armageddon_mod:gilded_paxel	Gilded Paxel	durability 320, attack_damage +8 mainhand, attack_speed -3.1 mainhand, epicfight:stamina -4.5 mainhand, epicfight_poise:poise_damage +300 mainhand, epicfight_poise:stance_damage +15 mainhand	recipe crafting_shaped×1 [armageddon_mod:gilded_paxel_recipe]
+item	armageddon_mod:gilded_pickaxe	Gilded Pickaxe	durability 320, attack_damage +3.5 mainhand, attack_speed -2.8 mainhand, epicfight:stamina -1.5 mainhand, epicfight_poise:poise_damage +150 mainhand, epicfight_poise:stance_damage +8 mainhand	recipe smithing_transform×1 [armageddon_mod:gilded_pickaxerecipe]	1: armageddon_mod:gilded_paxel_recipe
+item	armageddon_mod:gilded_pike	Gilded Pike	durability 320, attack_damage +6 mainhand, attack_speed -2.9 mainhand, epicfight:stamina -3 mainhand, epicfight_poise:poise_damage +200 mainhand, epicfight_poise:stance_damage +10 mainhand	recipe smithing_transform×1 [armageddon_mod:gilded_pike_recipe]
+item	armageddon_mod:gilded_plate	Gilded Plate		recipe crafting_shaped×1 [armageddon_mod:gilded_plate_recipe]	17: armageddon_mod:gilded_axerecipe, armageddon_mod:gilded_bootsrecipe (+15)
+item	armageddon_mod:gilded_shackles	Gilded Shackles		recipe crafting_shaped×1 [armageddon_mod:gildedshacklesrecipe]	1: armageddon_mod:netherbound_shackles_recipe
+item	armageddon_mod:gilded_shovel	Gilded Shovel	durability 320, attack_damage +4 mainhand, attack_speed -3 mainhand, epicfight:stamina -3 mainhand, epicfight_poise:poise_damage +200 mainhand, epicfight_poise:stance_damage +10 mainhand	recipe smithing_transform×1 [armageddon_mod:gilded_shovelrecipe]	1: armageddon_mod:gilded_paxel_recipe
+item	armageddon_mod:gilded_sword	Gilded Sword	durability 320, attack_damage +5.5 mainhand, attack_speed -2.4 mainhand, epicfight_poise:poise_damage +110 mainhand, epicfight_poise:stance_damage +6 mainhand	recipe smithing_transform×1 [armageddon_mod:gilded_swordrecipe]
+item	armageddon_mod:glowbug_lantern	Glowbug Lantern		recipe crafting_shaped×1 [armageddon_mod:glowbuglantern_recipe]
+item	armageddon_mod:gobelin_lord_lore_scroll	Lore Scroll
+item	armageddon_mod:goblin_lord_relic	Goblin Lord Relic			2: lead_leylines:fracture_seal_gold, lead_leylines:keystone_1_bastion
+item	armageddon_mod:goblin_lord_treasure_bagg	Goblin Lord Treasure Bag
+item	armageddon_mod:golden_pike	Golden Pike	durability 250, attack_damage +3.5 mainhand, attack_speed -2.9 mainhand, epicfight:stamina -3 mainhand, epicfight_poise:poise_damage +200 mainhand, epicfight_poise:stance_damage +10 mainhand	recipe crafting_shaped×1 [armageddon_mod:golden_pike_recipe]	1: armageddon_mod:gilded_pike_recipe
+item	armageddon_mod:golden_spoon	Golden Spoon		recipe crafting_shaped×1 [armageddon_mod:golden_spoon_recipe]	1: armageddon_mod:spoon_of_the_last_repast_recipe
+item	armageddon_mod:golden_throwing_dagger	Golden Throwing Dagger	attack_damage +1 mainhand, attack_speed -2.4 mainhand, epicfight_poise:poise_damage +50 mainhand, epicfight_poise:stance_damage +4 mainhand	recipe crafting_shaped×1 [armageddon_mod:golden_throwing_dagger_recipe]
+item	armageddon_mod:gravity_normalizer	Gravity Normalizer		recipe crafting_shaped×1 [armageddon_mod:gravity_normaliser_recipe]
+item	armageddon_mod:great_idol_of_the_divine_retribution	Greater Idol Of The Divine Retribution
+item	armageddon_mod:guardians_crystal	Guardian's Crystal			1: armageddon_mod:protectors_core_recipe
+item	armageddon_mod:hand_of_the_storms	Hand Of The Storms		recipe crafting_shaped×1 [armageddon_mod:hand_of_the_storms_recipe]	1: armageddon_mod:anathema_gautlet_recipe
+item	armageddon_mod:hand_of_the_weaks	Hand of the Weaks		recipe crafting_shaped×1 [armageddon_mod:hand_of_the_weaks_recipe]
+item	armageddon_mod:heart_of_the_abyss	Heart Of The Abyss		recipe crafting_shaped×1 [armageddon_mod:heart_of_the_abyss_recipe]	5: armageddon_mod:abyssal_blade_recipe, armageddon_mod:abyssal_charm_recipe (+3)
+item	armageddon_mod:heart_of_the_automaton	Heart Of The Automaton			1: armageddon_mod:the_heart_recipe
+item	armageddon_mod:heart_of_the_beloved	Heart Of The Beloved
+item	armageddon_mod:heart_of_the_non_beloved	Heart Of The Non-Beloved
+item	armageddon_mod:helionite_armor_boots	Helionite Boots	durability 1560, armor +9 feet, armor_toughness +15 feet, knockback_resistance +0.1 feet, epicfight:stamina -2.25 feet, epicfight_poise:poise +15 feet, integrated_superheroes:ability_damage +50% feet	recipe smithing_transform×1 [armageddon_mod:helionite_boots_recipe]
+item	armageddon_mod:helionite_armor_chestplate	Helionite Chestplate	durability 1920, armor +15 chest, armor_toughness +15 chest, knockback_resistance +0.1 chest, epicfight:stamina -3.75 chest, epicfight_poise:poise +40 chest, integrated_superheroes:ability_damage +50% chest	recipe smithing_transform×1 [armageddon_mod:helionite_chesplate_recipe]
+item	armageddon_mod:helionite_armor_helmet	Helionite Helmet	durability 1320, armor +11 head, armor_toughness +15 head, knockback_resistance +0.1 head, epicfight:stamina -2.25 head, epicfight_poise:poise +15 head, integrated_superheroes:ability_damage +50% head	recipe smithing_transform×2 [armageddon_mod:helionite_helmet_recipe (+1)]
+item	armageddon_mod:helionite_armor_leggings	Helionite Leggings	durability 1800, armor +14 legs, armor_toughness +15 legs, knockback_resistance +0.1 legs, epicfight:stamina -3.75 legs, epicfight_poise:poise +30 legs, integrated_superheroes:ability_damage +50% legs	recipe smithing_transform×1 [armageddon_mod:helionite_leggings_recipe]
+item	armageddon_mod:helionite_axe	Helionite Axe	durability 6845, attack_damage +18 mainhand, attack_speed -3.1 mainhand, epicfight:stamina -3 mainhand, epicfight_poise:poise_damage +200 mainhand, epicfight_poise:stance_damage +10 mainhand	recipe smithing_transform×1 [armageddon_mod:helionite_axe_recipe]	1: armageddon_mod:helionite_paxel_recipe
+item	armageddon_mod:helionite_block	Helionite Block		recipe crafting_shaped×1 [armageddon_mod:helionite_block_recipe]; mined armageddon_mod:helionite_block	2: armageddon_mod:helionite_ingot_recipe, armageddon_mod:solar_obelisk_recipe
+item	armageddon_mod:helionite_bricks	Helionite Bricks		recipe crafting_shaped×2, stonecutting×1 [armageddon_mod:helionite_bricks_recipe (+2)]; mined armageddon_mod:helionite_bricks	7: armageddon_mod:chiseled_helionite_bricks_recipe_2, armageddon_mod:cracked_helionite_bricks_recipe_2 (+5)
+item	armageddon_mod:helionite_bricks_slab	Helionite Brick Slabs		recipe crafting_shaped×1 [armageddon_mod:helionite_brick_slab_recipe]; mined armageddon_mod:helionite_bricks_slab	3: armageddon_mod:chiseled_helionite_brick_recipe, armageddon_mod:mossy_helionie_bricks_slab_recipe (+1)
+item	armageddon_mod:helionite_bricks_stairs	Helionite Brick Stairs		recipe crafting_shaped×1 [armageddon_mod:helionite_brick_stairs_recipe]; mined armageddon_mod:helionite_bricks_stairs	2: armageddon_mod:mossy_helionite_bricks_stairs_recipe, armageddon_mod:mossy_helionite_bricks_stairs_recipe_2
+item	armageddon_mod:helionite_bricks_wall	Helionite Brick Wall		recipe crafting_shaped×1 [armageddon_mod:helionite_bricks_wall_recipe]; mined armageddon_mod:helionite_bricks_wall	2: armageddon_mod:mossy_helionite_bricks_wall_recipe, armageddon_mod:mossy_helionite_bricks_wall_recipe_2
+item	armageddon_mod:helionite_hoe	Helionite Hoe	durability 6845, attack_damage +5.5 mainhand, attack_speed +0 mainhand, epicfight_poise:poise_damage +50 mainhand, epicfight_poise:stance_damage +4 mainhand	recipe smithing_transform×1 [armageddon_mod:helionite_hoe_recipe]
+item	armageddon_mod:helionite_ingot	Helionite Ingot		recipe crafting_shaped×1, crafting_shapeless×1 [armageddon_mod:helionite_ingot_recipe (+1)]	24: armageddon_mod:corrupted_tear_recipe, armageddon_mod:helionite_axe_recipe (+22)
+item	armageddon_mod:helionite_nugget	Helionite Nugget		recipe crafting_shapeless×1 [armageddon_mod:helionite_nugget_recipe]	1: armageddon_mod:helionite_ingot_recipe_3
+item	armageddon_mod:helionite_paxel	Helionite Paxel	durability 6845, attack_damage +18 mainhand, attack_speed -3.1 mainhand, epicfight:stamina -4.5 mainhand, epicfight_poise:poise_damage +300 mainhand, epicfight_poise:stance_damage +15 mainhand	recipe crafting_shaped×1 [armageddon_mod:helionite_paxel_recipe]
+item	armageddon_mod:helionite_pickaxe	Helionite Pickaxe	durability 6845, attack_damage +11 mainhand, attack_speed -2.8 mainhand, epicfight:stamina -1.5 mainhand, epicfight_poise:poise_damage +150 mainhand, epicfight_poise:stance_damage +8 mainhand	recipe smithing_transform×1 [armageddon_mod:helionite_pickaxe_recipe]	1: armageddon_mod:helionite_paxel_recipe
+item	armageddon_mod:helionite_scythe	Helionite Scythe	durability 6845, attack_damage +18 mainhand, attack_speed -3 mainhand, epicfight:stamina -3 mainhand, epicfight_poise:poise_damage +200 mainhand, epicfight_poise:stance_damage +10 mainhand
+item	armageddon_mod:helionite_shovel	Helionite Shovel	durability 6845, attack_damage +12.5 mainhand, attack_speed -2.4 mainhand, epicfight_poise:poise_damage +110 mainhand, epicfight_poise:stance_damage +6 mainhand	recipe smithing_transform×1 [armageddon_mod:helionite_shovel_recipe]	1: armageddon_mod:helionite_paxel_recipe
+item	armageddon_mod:helionite_smithing_template	Smithing Template			11: armageddon_mod:helionite_axe_recipe, armageddon_mod:helionite_boots_recipe (+9)
+item	armageddon_mod:helionite_sword	Helionite Sword	durability 6845, attack_damage +16 mainhand, attack_speed -2.4 mainhand, epicfight_poise:poise_damage +110 mainhand, epicfight_poise:stance_damage +6 mainhand	recipe smithing_transform×1 [armageddon_mod:helionite_sword_recipe]	1: armageddon_mod:true_helionite_sword_recipe
+item	armageddon_mod:helionite_throwing_dagger	Helionite Throwing Dagger	durability 819, attack_damage +12 mainhand, attack_speed -2.4 mainhand, epicfight_poise:poise_damage +50 mainhand, epicfight_poise:stance_damage +4 mainhand	recipe crafting_shaped×1 [armageddon_mod:helionite_throwing_dagger_recipe]
+item	armageddon_mod:hellforged_bident	Hellforged Bident	durability 3412, attack_damage +10.5 mainhand, attack_speed -2.6 mainhand, epicfight_poise:poise_damage +110 mainhand, epicfight_poise:stance_damage +6 mainhand	recipe smithing_transform×1 [armageddon_mod:hellforged_bident_recipe]	1: armageddon_mod:sanguir_recipe
+item	armageddon_mod:hemalith_catalyst	Hemalith Catalyst		recipe crafting_shaped×1 [armageddon_mod:hemalith_catalyst_recipe]	11: armageddon_mod:blood_flask_recipe, armageddon_mod:cosmos_shard_recipe (+9)
+item	armageddon_mod:hemorrhage_charm	Hemorrhage Charm
+item	armageddon_mod:hollow_axe	Hollow Axe	durability 3848, attack_damage +11 mainhand, attack_speed -3.1 mainhand, epicfight:stamina -3 mainhand, epicfight_poise:poise_damage +200 mainhand, epicfight_poise:stance_damage +10 mainhand	recipe crafting_shaped×1 [armageddon_mod:hollow_axe_recipe]
+item	armageddon_mod:hollow_pickaxe	Hollow Pickaxe	durability 3848, attack_damage +6 mainhand, attack_speed -2.8 mainhand, epicfight:stamina -1.5 mainhand, epicfight_poise:poise_damage +150 mainhand, epicfight_poise:stance_damage +8 mainhand	recipe crafting_shaped×1 [armageddon_mod:hollow_pickaxe_recipe]
+item	armageddon_mod:hollow_shovel	Hollow Shovel	durability 3848, attack_damage +9 mainhand, attack_speed -3 mainhand, epicfight:stamina -3 mainhand, epicfight_poise:poise_damage +200 mainhand, epicfight_poise:stance_damage +10 mainhand	recipe crafting_shaped×1 [armageddon_mod:hollow_shovel_recipe]
+item	armageddon_mod:hunter_cloak	Hunter's Cloak			1: armageddon_mod:vagabonds_hood_recipe
+item	armageddon_mod:idol_of_the_divine_retribution	Idol Of The Divine Retribution
+item	armageddon_mod:illagers_executioner	Illagers's Executioner	durability 684, attack_damage +5 mainhand, attack_speed -2.8 mainhand, epicfight:stamina -1.5 mainhand, epicfight_poise:poise_damage +150 mainhand, epicfight_poise:stance_damage +8 mainhand	loot armageddon_mod:illagers_executioner_loot_table
+item	armageddon_mod:incendarius	Incendarius	durability 4125, attack_damage +15 mainhand, attack_speed -3.2 mainhand, epicfight:stamina -4.5 mainhand, epicfight_poise:poise_damage +300 mainhand, epicfight_poise:stance_damage +15 mainhand	recipe crafting_shaped×1 [armageddon_mod:incendarius_recipe]
+item	armageddon_mod:indomita_furia	Indomita Furia	durability 8542, attack_damage +21 mainhand, attack_speed -2.8 mainhand, epicfight:stamina -1.5 mainhand, epicfight_poise:poise_damage +150 mainhand, epicfight_poise:stance_damage +8 mainhand	recipe crafting_shaped×1 [armageddon_mod:indomita_furia_recipe]
+item	armageddon_mod:infinite_builder_stone	Infinite Builder Stone		recipe crafting_shaped×1 [armageddon_mod:infinite_builder_stone_recipe]
+item	armageddon_mod:infinite_cocoon_of_blood	Infinite Cocoon Of Blood		recipe crafting_shaped×1 [armageddon_mod:infinite_cocoon_of_blood_recipe]
+item	armageddon_mod:infinite_corrupted_tear	Infinite Corrupted Tear		recipe crafting_shaped×1 [armageddon_mod:infinite_corrupted_tear_recipe]
+item	armageddon_mod:infinite_emerald_totem	Infinite Emerald Totem		recipe crafting_shaped×1 [armageddon_mod:infinite_emerald_totem_recipe]
+item	armageddon_mod:infinite_fiery_wither_skull	Infinite Fiery Wither Skull		recipe crafting_shaped×1 [armageddon_mod:infinite_fiery_wither_skull_recipe]
+item	armageddon_mod:infinite_iron_remote	Infinite Iron Remote		recipe crafting_shaped×1 [armageddon_mod:infinite_iron_remote_recipe]
+item	armageddon_mod:infinite_sigil_of_calamity	Infinite Sigil Of Calamity		recipe crafting_shaped×1 [armageddon_mod:infinite_sigil_of_calamity_recipe]
+item	armageddon_mod:infinite_strange_coin	Infinite Strange Coin		recipe crafting_shaped×1 [armageddon_mod:infinite_strange_coin_recipe]
+item	armageddon_mod:infinite_the_key_of_doom	Infinite Key Of Doom		recipe crafting_shaped×1 [armageddon_mod:infinite_key_of_doom_recipe]
+item	armageddon_mod:infinite_the_sun_emblem	Infinite Sun Emblem		recipe crafting_shaped×1 [armageddon_mod:infinite_sun_emblem_recipe]
+item	armageddon_mod:infinite_titan_insigna	Infinite Titan's Insigna		recipe crafting_shaped×1 [armageddon_mod:infinite_titans_insigna_recipe]
+item	armageddon_mod:infinite_wanderers_fallen_shard	Infinite Wanderer's Fallen Shard		recipe crafting_shaped×1 [armageddon_mod:infinite_wanderers_fallen_shard_recipe]
+item	armageddon_mod:iron_colossus_arm	Eternal Steel Hammer	durability 250, attack_damage +5 mainhand, attack_speed -3.1 mainhand, epicfight:stamina -3 mainhand, epicfight_poise:poise_damage +200 mainhand, epicfight_poise:stance_damage +10 mainhand	loot armageddon_mod:gameplay/iron_colossus_treasure_bag
+item	armageddon_mod:iron_colossus_lore_scroll	Lore Scroll
+item	armageddon_mod:iron_colossus_relic	Iron Colossus Relic			3: lead_leylines:cross_emerald_totem, lead_leylines:fracture_seal_iron (+1)
+item	armageddon_mod:iron_colossus_treasure_bag	Iron Colossus Treasure Bag
+item	armageddon_mod:iron_pike	Iron Pike	durability 250, attack_damage +5.5 mainhand, attack_speed -2.9 mainhand, epicfight:stamina -3 mainhand, epicfight_poise:poise_damage +200 mainhand, epicfight_poise:stance_damage +10 mainhand	recipe crafting_shaped×1 [armageddon_mod:iron_pike_recipe]
+item	armageddon_mod:iron_remote	Iron Remote	durability 5	recipe kubejs:shaped×1 [lead_leylines:cross_iron_remote]	1: armageddon_mod:infinite_iron_remote_recipe
+item	armageddon_mod:iron_ring	Iron Ring			3: armageddon_mod:protectors_core_recipe, armageddon_mod:rose_ring_recipe (+1)
+item	armageddon_mod:iron_throwing_dagger	Iron Throwing Dagger	durability 123, attack_damage +3 mainhand, attack_speed -2.4 mainhand, epicfight_poise:poise_damage +50 mainhand, epicfight_poise:stance_damage +4 mainhand	recipe crafting_shaped×1 [armageddon_mod:ion_throwing_dagger_recipe]	1: armageddon_mod:echo_of_discord_recipe
+item	armageddon_mod:khyros_tear	Khyros's Goldened Tear			24: armageddon_mod:accesory_template_recipe_ducplication, armageddon_mod:anathema_gautlet_recipe (+22)
+item	armageddon_mod:lament_of_khyros	Lament Of Khyros	durability 5213, attack_damage +14.5 mainhand, attack_speed -3.3 mainhand, epicfight:stamina -4.5 mainhand, epicfight_poise:poise_damage +300 mainhand, epicfight_poise:stance_damage +15 mainhand	recipe crafting_shaped×1 [armageddon_mod:lament_of_khyros_recipe]	1: armageddon_mod:fork_of_lamentation_recipe
+item	armageddon_mod:lance_of_the_veil	Lance Of The Veil	durability 7541, attack_damage +24 mainhand, attack_speed -3.1 mainhand, epicfight:stamina -3 mainhand, epicfight_poise:poise_damage +200 mainhand, epicfight_poise:stance_damage +10 mainhand
+item	armageddon_mod:leather_bracer	Leather Bracer		recipe crafting_shaped×1 [armageddon_mod:leather_bracer_recipe]
+item	armageddon_mod:life_necklace	Life Necklace		recipe crafting_shaped×1 [armageddon_mod:life_necklace_recipe]
+item	armageddon_mod:little_mage_goblin_spawn_egg	Little Mage Goblin Spawn Egg
+item	armageddon_mod:little_sword_goblin_spawn_egg	Little Sword Goblin Spawn Egg
+item	armageddon_mod:lucky_beetle	Lucky Beetle		loot armageddon_mod:lucky_beetle_loot_table	1: armageddon_mod:olympian_strides_recipe
+item	armageddon_mod:marrow_club	Marrow Club	durability 157, attack_damage +8 mainhand, attack_speed -3.3 mainhand, epicfight:stamina -4.5 mainhand, epicfight_poise:poise_damage +300 mainhand, epicfight_poise:stance_damage +15 mainhand	recipe crafting_shaped×1 [armageddon_mod:marrow_club_recipe]
+item	armageddon_mod:moon_charm	Moon Charm		recipe crafting_shaped×1 [armageddon_mod:moon_charm_recipe]	1: armageddon_mod:the_eclypse_recipe
+item	armageddon_mod:mossy_bloody_bricks	Mossy Bloody Bricks		recipe crafting_shaped×2 [armageddon_mod:mossy_bloody_brick_recipe_2 (+1)]; mined armageddon_mod:mossy_bloody_bricks
+item	armageddon_mod:mossy_bloody_bricks_slab	Mossy Bloody Brick Slab		recipe crafting_shaped×2 [armageddon_mod:mossy_bloody_bricks_slab_recipe (+1)]; mined armageddon_mod:mossy_bloody_bricks_slab
+item	armageddon_mod:mossy_bloody_stairs	Mossy Bloody Brick Stairs		recipe crafting_shaped×2 [armageddon_mod:mossy_bloody_bricks_stairs_recipe (+1)]; mined armageddon_mod:mossy_bloody_stairs
+item	armageddon_mod:mossy_bloody_wall_bricks	Mossy Bloody Brick Wall		recipe crafting_shaped×2 [armageddon_mod:mossy_bloody_bricks_wall_recipe (+1)]; mined armageddon_mod:mossy_bloody_wall_bricks
+item	armageddon_mod:mossy_elvenite_bricks	Mossy Elvenite Bricks		recipe crafting_shaped×2 [armageddon_mod:mossy_elvenite_bricks_recipe (+1)]; mined armageddon_mod:mossy_elvenite_bricks
+item	armageddon_mod:mossy_elvenite_bricks_slab	Mossy Elvenite Brick Slab		recipe crafting_shaped×2 [armageddon_mod:mossy_elvenite_bricks_slab_recipe (+1)]; mined armageddon_mod:mossy_elvenite_bricks_slab
+item	armageddon_mod:mossy_elvenite_bricks_stair	Mossy Elvenite Brick Stair		recipe crafting_shaped×2 [armageddon_mod:mossy_elvenite_bricks_stair_recipe (+1)]; mined armageddon_mod:mossy_elvenite_bricks_stair
+item	armageddon_mod:mossy_elvenite_bricks_wall	Mossy Elvenite Brick Wall		recipe crafting_shaped×2 [armageddon_mod:mossy_elvenite_bricks_wall_recipe (+1)]; mined armageddon_mod:mossy_elvenite_bricks_wall
+item	armageddon_mod:mossy_helionite_bricks	Mossy Helionite Bricks		recipe crafting_shaped×2 [armageddon_mod:mossy_heliniote_brick_recipe_2 (+1)]; mined armageddon_mod:mossy_helionite_bricks
+item	armageddon_mod:mossy_helionite_bricks_slab	Mossy Helionite Brick Slab		recipe crafting_shaped×2 [armageddon_mod:mossy_helionie_bricks_slab_recipe (+1)]; mined armageddon_mod:mossy_helionite_bricks_slab
+item	armageddon_mod:mossy_helionite_stairs	Mossy Helionite Brick Stairs		recipe crafting_shaped×2 [armageddon_mod:mossy_helionite_bricks_stairs_recipe (+1)]; mined armageddon_mod:mossy_helionite_stairs
+item	armageddon_mod:mossy_helionite_wall_bricks	Mossy Helionite Brick Wall		recipe crafting_shaped×2 [armageddon_mod:mossy_helionite_bricks_wall_recipe (+1)]; mined armageddon_mod:mossy_helionite_wall_bricks
+item	armageddon_mod:mossy_voiderite_bricks	Mossy Voiderite Bricks		recipe crafting_shaped×2 [armageddon_mod:mossy_voiderite_bricks_recipe (+1)]; mined armageddon_mod:mossy_voiderite_bricks
+item	armageddon_mod:mossy_voiderite_bricks_slab	Mossy Voiderite Brick Slab		recipe crafting_shaped×2 [armageddon_mod:mossy_voiderite_bricks_slab_recipe (+1)]; mined armageddon_mod:mossy_voiderite_bricks_slab
+item	armageddon_mod:mossy_voiderite_stairs	Mossy Voiderite Brick Stairs		recipe crafting_shaped×2 [armageddon_mod:mossy_voiderite_bricks_stairs_recipe (+1)]; mined armageddon_mod:mossy_voiderite_stairs
+item	armageddon_mod:mossy_voiderite_wall_bricks	Mossy Voiderite Brick Wall		recipe crafting_shaped×2 [armageddon_mod:mossy_voiderite_bricks_wall_recipe (+1)]; mined armageddon_mod:mossy_voiderite_wall_bricks
+item	armageddon_mod:necrotoxic_shell	Necrotoxic Shell		recipe smithing_transform×1 [armageddon_mod:necrotic_shell_recipe]	1: armageddon_mod:ankh_tablet_recpe
+item	armageddon_mod:neptunes_gifted_boots	Neptune's Gifted Boots		loot armageddon_mod:water_walking_boot_loot_table	1: armageddon_mod:the_zenith_walkers_recipe
+item	armageddon_mod:netherbound_shackles	Netherbound Shackles		recipe crafting_shaped×1 [armageddon_mod:netherbound_shackles_recipe]	1: armageddon_mod:seal_of_cataclysm_recipe
+item	armageddon_mod:netherite_lostsword	Netherite Lostsword	durability 2452, attack_damage +11 mainhand, attack_speed -2.6 mainhand, epicfight_poise:poise_damage +110 mainhand, epicfight_poise:stance_damage +6 mainhand	recipe crafting_shaped×1 [armageddon_mod:netherite_lostsword_recipe]
+item	armageddon_mod:netherite_throwing_dagger	Netherite Throwing Dagger	durability 346, attack_damage +5 mainhand, attack_speed -2.4 mainhand, epicfight_poise:poise_damage +50 mainhand, epicfight_poise:stance_damage +4 mainhand	recipe smithing_transform×1 [armageddon_mod:netherite_throwing_daggerecipe]
+item	armageddon_mod:novice_builder_armor_boots	Novice Builder's Boots	durability 65, armor +1 feet, armor_toughness +0 feet, epicfight_poise:poise +4 feet	recipe crafting_shaped×1 [armageddon_mod:novicebuilderbootsrecipe]	1: armageddon_mod:apprenticebuilderbootsrecipe
+item	armageddon_mod:novice_builder_armor_chestplate	Novice Builder's Chestplate	durability 80, armor +3 chest, armor_toughness +0 chest, epicfight_poise:poise +12 chest	recipe crafting_shaped×1 [armageddon_mod:novicebuilderchestplaterecipe]	1: armageddon_mod:apprenticebuilderheadbandrecipe
+item	armageddon_mod:novice_builder_armor_helmet	Novice Builder's Cap	durability 55, armor +1 head, armor_toughness +0 head, epicfight_poise:poise +4 head	recipe crafting_shaped×1 [armageddon_mod:novicebuilderhelmetrecipe]	1: armageddon_mod:apprenticebuilderleggingsrecipe
+item	armageddon_mod:novice_builder_armor_leggings	Novice Builder's Leggings	durability 75, armor +2 legs, armor_toughness +0 legs, epicfight_poise:poise +8 legs	recipe crafting_shaped×1 [armageddon_mod:novicebuilderleggingsrecipe]	1: armageddon_mod:apprenticebuilderchestplaterecipe
+item	armageddon_mod:nyxaris_lore_scroll	Lore Scroll
+item	armageddon_mod:nyxaris_the_veil_of_oblivion_relic	Nyxaris, the Veil of Oblivion Relic			2: lead_leylines:ark_apex_genome, lead_leylines:fracture_seal_oblivion
+item	armageddon_mod:nyxaris_the_veil_of_oblivion_spawn_egg	Nyxaris, the Veil of Oblivion  Spawn Egg
+item	armageddon_mod:nyxaris_the_veil_of_oblivion_treasure_bag	Nyxaris, the Veil of Oblivion Treasure Bag
+item	armageddon_mod:obsidian_skull	Zenithian's Skull			1: armageddon_mod:thorned_requital_recipe
+item	armageddon_mod:olympian_strides	Olympian Strides		recipe crafting_shaped×1 [armageddon_mod:olympian_strides_recipe]	1: armageddon_mod:the_dragonborn_empyreans_recipe
+item	armageddon_mod:pegasus_boots	Pegasus Boots		loot armageddon_mod:chests/armageddon_pegasus_boots	1: armageddon_mod:olympian_strides_recipe
+item	armageddon_mod:pendant_of_convergence	Pendant Of Convergence		recipe crafting_shaped×1 [armageddon_mod:pendantof_convergence_recipe]
+item	armageddon_mod:piglins_battleaxe	Piglin's Battleaxe	durability 1200, attack_damage +9 mainhand, attack_speed -3.1 mainhand, epicfight:stamina -3 mainhand, epicfight_poise:poise_damage +200 mainhand, epicfight_poise:stance_damage +10 mainhand	loot armageddon_mod:piglins_emblem_loot_table
+item	armageddon_mod:piglins_emblem	Piglin's Emblem		loot armageddon_mod:piglins_emblem_loot_table
+item	armageddon_mod:pocket_compass	Pocket Compass		recipe crafting_shaped×1 [armageddon_mod:pocket_compass_recipe]	1: armageddon_mod:spelunker_talisman_recipe
+item	armageddon_mod:pocket_sun	Pocket Sun			1: armageddon_mod:the_eclypse_recipe
+item	armageddon_mod:poisonous_hand	Poisonous Hand		recipe crafting_shaped×1 [armageddon_mod:poisonous_hand_recipe]	1: armageddon_mod:anathema_gautlet_recipe
+item	armageddon_mod:primalis	Primalis	durability 5524, attack_damage +12 mainhand, attack_speed -2.9 mainhand, epicfight:stamina -3 mainhand, epicfight_poise:poise_damage +200 mainhand, epicfight_poise:stance_damage +10 mainhand	recipe crafting_shaped×1 [armageddon_mod:primalis_recipe]
+item	armageddon_mod:primitive_pike	Primitive Pike	durability 125, attack_damage +4.5 mainhand, attack_speed -2.9 mainhand, epicfight:stamina -3 mainhand, epicfight_poise:poise_damage +200 mainhand, epicfight_poise:stance_damage +10 mainhand	recipe crafting_shaped×1 [armageddon_mod:primitive_pike_recipe]
+item	armageddon_mod:prism_of_realms	Prism Of Realms		recipe crafting_shaped×1 [armageddon_mod:prism_of_realm_recipe]
+item	armageddon_mod:prismatic_axe	Prismatic Axe	durability 2145, attack_damage +10 mainhand, attack_speed -3.1 mainhand, epicfight:stamina -3 mainhand, epicfight_poise:poise_damage +200 mainhand, epicfight_poise:stance_damage +10 mainhand	recipe crafting_shaped×1 [armageddon_mod:prismatic_axe_recipe]
+item	armageddon_mod:prismatic_hoe	Prismatic Hoe	durability 2145, attack_damage +0.5 mainhand, attack_speed -1 mainhand, epicfight_poise:poise_damage +50 mainhand, epicfight_poise:stance_damage +4 mainhand	recipe crafting_shaped×1 [armageddon_mod:prismaticoe_recipe]
+item	armageddon_mod:prismatic_pickaxe	Prismatic Pickaxe	durability 2145, attack_damage +4.5 mainhand, attack_speed -2.8 mainhand, epicfight:stamina -1.5 mainhand, epicfight_poise:poise_damage +150 mainhand, epicfight_poise:stance_damage +8 mainhand	recipe crafting_shaped×1 [armageddon_mod:prismatic_pickaxe_recipe]
+item	armageddon_mod:prismatic_shovel	Prismatic Shovel	durability 2145, attack_damage +5 mainhand, attack_speed -1 mainhand, epicfight_poise:poise_damage +50 mainhand, epicfight_poise:stance_damage +4 mainhand	recipe crafting_shaped×1 [armageddon_mod:prismatic_shovel_recipe]
+item	armageddon_mod:prismatic_sword	Prismatic Sword	durability 2145, attack_damage +6 mainhand, attack_speed -2.4 mainhand, epicfight_poise:poise_damage +110 mainhand, epicfight_poise:stance_damage +6 mainhand	recipe crafting_shaped×1 [armageddon_mod:prismatic_sword_recipe]	1: armageddon_mod:the_prismatic_blade_recipe
+item	armageddon_mod:protectors_core	Protector's Core		recipe smithing_transform×1 [armageddon_mod:protectors_core_recipe]	1: armageddon_mod:ankh_tablet_recpe
+item	armageddon_mod:radiant_sanctifier	Radiant Sanctifier	durability 845, attack_damage +6 mainhand, attack_speed -2.4 mainhand, epicfight_poise:poise_damage +110 mainhand, epicfight_poise:stance_damage +6 mainhand	recipe crafting_shaped×1 [armageddon_mod:radiant_sanctifier_recipe]	1: armageddon_mod:the_holy_sword_recipe
+item	armageddon_mod:ravager_horn	Ravager Horn
+item	armageddon_mod:raw_bloody_ore	Raw Bloody Ore		mined armageddon_mod:bloody_ore	2: armageddon_mod:bloody_ore_blasting, armageddon_mod:bloody_ore_smelting
+item	armageddon_mod:raw_elvenite	Raw Elvenite		mined armageddon_mod:elvenite_ore	10: armageddon_mod:bsotefireuncraftingrecipe, armageddon_mod:elvenite_ore_blasting (+8)
+item	armageddon_mod:raw_voiderite	Raw Voiderite		mined armageddon_mod:voiderite_ore	2: armageddon_mod:voiderite_ingot_recipe_1, armageddon_mod:voiderite_ingot_recipe_2
+item	armageddon_mod:rift_anchor	Rift Anchor	durability 32	recipe crafting_shaped×1 [armageddon_mod:rift_anchor_recipe]
+item	armageddon_mod:ring_of_bravery	Ring Of Bravery		recipe crafting_shaped×1 [armageddon_mod:ring_of_bravery_recipe]	1: armageddon_mod:ring_of_the_conqueror_recipe
+item	armageddon_mod:ring_of_the_conqueror	Ring Of The Conqueror		recipe crafting_shaped×1 [armageddon_mod:ring_of_the_conqueror_recipe]
+item	armageddon_mod:rose_ring	Rose Ring		recipe smithing_transform×1 [armageddon_mod:rose_ring_recipe]	1: armageddon_mod:rose_shield_recipe
+item	armageddon_mod:rose_shield	Rose Shield		recipe smithing_transform×1 [armageddon_mod:rose_shield_recipe]	1: armageddon_mod:thorned_requital_recipe
+item	armageddon_mod:rustyswordofthelegendaryhero	Rusty Sword of the Legendary Hero	durability 50, attack_damage +3 mainhand, attack_speed -2.4 mainhand, epicfight_poise:poise_damage +110 mainhand, epicfight_poise:stance_damage +6 mainhand		13: armageddon_mod:incendarius_recipe, armageddon_mod:primalis_recipe (+11)
+item	armageddon_mod:sandstep_anklet	Sandstep Anklet		recipe crafting_shaped×1 [armageddon_mod:sandstep_anklet_recipe]
+item	armageddon_mod:sanghor_lord_of_blood_lore_scroll	Lore Scroll
+item	armageddon_mod:sanghor_lord_of_blood_spawn_egg	Sanghor, Lord Of Blood Spawn Egg
+item	armageddon_mod:sanghor_lord_of_blood_treasure_bag	Sanghor Lord of Blood Treasure Bag
+item	armageddon_mod:sanghor_lord_of_the_blood_relic	Sanghor, Lord of the Blood Relic			2: lead_leylines:ark_apex_genome, lead_leylines:fracture_seal_blood
+item	armageddon_mod:sanguine_vow	Sanguine Vow		recipe crafting_shaped×1 [armageddon_mod:sanguine_vow_recipe]
+item	armageddon_mod:sanguir	Sanguir	durability 3412, attack_damage +16 mainhand, attack_speed -2.6 mainhand, epicfight_poise:poise_damage +110 mainhand, epicfight_poise:stance_damage +6 mainhand	recipe crafting_shaped×1 [armageddon_mod:sanguir_recipe]
+item	armageddon_mod:scalding_silence	Scalding Silence	durability 6454, attack_damage +19 mainhand, attack_speed -3.3 mainhand, epicfight:stamina -4.5 mainhand, epicfight_poise:poise_damage +300 mainhand, epicfight_poise:stance_damage +15 mainhand	recipe crafting_shaped×1 [armageddon_mod:scalding_silence_recipe]
+item	armageddon_mod:scorching_staff	Scorching Staff	durability 145, attack_damage +7 mainhand, attack_speed -3 mainhand, epicfight:stamina -3 mainhand, epicfight_poise:poise_damage +200 mainhand, epicfight_poise:stance_damage +10 mainhand
+item	armageddon_mod:sculk_eye_gem	Schulk Eye Gem			1: armageddon_mod:eye_of_darkness_recipe
+item	armageddon_mod:scytheofthe_withered_shadow	Scythe of the Withered Shadow	durability 4512, attack_damage +11 mainhand, attack_speed -3 mainhand, epicfight:stamina -3 mainhand, epicfight_poise:poise_damage +200 mainhand, epicfight_poise:stance_damage +10 mainhand
+item	armageddon_mod:seal_of_cataclysm	Seal Of Cataclysm		recipe crafting_shaped×1 [armageddon_mod:seal_of_cataclysm_recipe]	2: lead_leylines:dormant_sovereigns_crown_ritual, lead_leylines:gated_jdt_time_wand
+item	armageddon_mod:sealed_bottle	Sealed Bottle
+item	armageddon_mod:shadow_fragment	Shadow Fragment			5: armageddon_mod:infinite_sun_emblem_recipe, armageddon_mod:shadowed_ingot_recipe (+3)
+item	armageddon_mod:shadowed_ingot	Shadowed Ingot		recipe crafting_shaped×1 [armageddon_mod:shadowed_ingot_recipe]	2: armageddon_mod:infinite_corrupted_tear_recipe, lead_leylines:fracture_seal_oblivion
+item	armageddon_mod:shield_of_the_devourers	Shield Of The Devourers		recipe crafting_shaped×1 [armageddon_mod:shield_of_the_devourers_recipe]
+item	armageddon_mod:shield_of_the_resilients	Shield Of The Resilients		recipe crafting_shaped×1 [armageddon_mod:shield_of_the_resilients_recipe]	1: armageddon_mod:shield_of_the_devourers_recipe
+item	armageddon_mod:shivering_shard	Shivering Shard	durability 874, attack_damage +5.5 mainhand, attack_speed -2.2 mainhand, epicfight_poise:poise_damage +75 mainhand, epicfight_poise:stance_damage +6 mainhand	recipe crafting_shaped×1 [armageddon_mod:shivering_shard_recipe]
+item	armageddon_mod:sigil_of_calamity	Sigil Of Calamity	durability 5		1: armageddon_mod:infinite_sigil_of_calamity_recipe
+item	armageddon_mod:skyfang_tempest	The Skyfang Tempest	durability 4556, attack_damage +13 mainhand, attack_speed -2.9 mainhand, epicfight:stamina -3 mainhand, epicfight_poise:poise_damage +200 mainhand, epicfight_poise:stance_damage +10 mainhand	recipe crafting_shaped×1 [armageddon_mod:skyfang_tempest_recipe]
+item	armageddon_mod:sleepy_emerald_totem	Sleepy Emerald Totem	durability 1
+item	armageddon_mod:solar_obelisk	Solar Obelisk		recipe crafting_shaped×1 [armageddon_mod:solar_obelisk_recipe]
+item	armageddon_mod:souls_repellent	Souls Repellent		recipe crafting_shaped×1 [armageddon_mod:souls_repellent_recipe]
+item	armageddon_mod:sparkling_stick	Sparkling Stick	durability 35	recipe campfire_cooking×1 [armageddon_mod:sparkling_stick_recipe]	1: armageddon_mod:frosted_stickrecipe
+item	armageddon_mod:spear_of_longinus	Spear of Longinus	durability 7845, attack_damage +18 mainhand, attack_speed -3.3 mainhand, epicfight:stamina -4.5 mainhand, epicfight_poise:poise_damage +300 mainhand, epicfight_poise:stance_damage +15 mainhand	recipe crafting_shaped×1 [armageddon_mod:spear_of_longinus_recipe]
+item	armageddon_mod:spelunker_talisman	Spelunker Talisman		recipe crafting_shaped×1 [armageddon_mod:spelunker_talisman_recipe]
+item	armageddon_mod:spiky_ring	Spiky Ring		recipe crafting_shaped×1 [armageddon_mod:spiky_ring_recipe]
+item	armageddon_mod:spirit_of_despair	Spirit of Despair			7: armageddon_mod:brain_of_discord_recipe, armageddon_mod:echo_of_discord_recipe (+5)
+item	armageddon_mod:spiritof_chaos	Spirit of Chaos			8: armageddon_mod:blood_flask_recipe, armageddon_mod:the_annihilation_recipe (+6)
+item	armageddon_mod:spiritof_dread	Spirit of Dread			11: armageddon_mod:abyssal_blade_recipe, armageddon_mod:cleaver_of_the_starved_recipe (+9)
+item	armageddon_mod:splintered_bone	Splintered Bone
+item	armageddon_mod:spoon_of_the_last_repast	Spoon of the Last Repast		recipe crafting_shaped×1 [armageddon_mod:spoon_of_the_last_repast_recipe]
+item	armageddon_mod:staff_of_the_abyss	Staff Of The Abyss	durability 145, attack_damage +7 mainhand, attack_speed -3 mainhand, epicfight:stamina -3 mainhand, epicfight_poise:poise_damage +200 mainhand, epicfight_poise:stance_damage +10 mainhand	recipe crafting_shaped×1 [armageddon_mod:staff_of_the_abyss_recipe]
+item	armageddon_mod:staff_of_the_cosmos	Staff Of The Cosmos	durability 942, attack_damage +14 mainhand, attack_speed -3 mainhand, epicfight:stamina -3 mainhand, epicfight_poise:poise_damage +200 mainhand, epicfight_poise:stance_damage +10 mainhand	recipe crafting_shaped×1 [armageddon_mod:staff_of_the_cosmos_recipe]
+item	armageddon_mod:star_necklace	Star Necklace		recipe crafting_shaped×1 [armageddon_mod:star_necklace_recipe]
+item	armageddon_mod:stone_pike	Stone Pike	durability 150, attack_damage +4.5 mainhand, attack_speed -2.9 mainhand, epicfight:stamina -3 mainhand, epicfight_poise:poise_damage +200 mainhand, epicfight_poise:stance_damage +10 mainhand	recipe crafting_shaped×1 [armageddon_mod:stone_pike_recipe]
+item	armageddon_mod:stone_throwing_dagger	Stone Throwing Dagger	durability 64, attack_damage +2 mainhand, attack_speed -2.4 mainhand, epicfight_poise:poise_damage +50 mainhand, epicfight_poise:stance_damage +4 mainhand	recipe crafting_shaped×1 [armageddon_mod:stone_throwing_dagger_recipe]
+item	armageddon_mod:strange_alloy	Golden Alloy	durability 1
+item	armageddon_mod:strange_coin	Strange Coin	durability 5	recipe crafting_shaped×1 [armageddon_mod:strange_coin_recipe]	1: armageddon_mod:infinite_strange_coin_recipe
+item	armageddon_mod:sword_of_the_element_schulk	Sword of the Elements	durability 3521, attack_damage +13 mainhand, attack_speed -2.8 mainhand, epicfight:stamina -1.5 mainhand, epicfight_poise:poise_damage +150 mainhand, epicfight_poise:stance_damage +8 mainhand
+item	armageddon_mod:sword_of_the_elements_fire	Sword of the Elements	durability 35, attack_damage +13 mainhand, attack_speed -2.8 mainhand, epicfight:stamina -1.5 mainhand, epicfight_poise:poise_damage +150 mainhand, epicfight_poise:stance_damage +8 mainhand
+item	armageddon_mod:sword_of_the_elements_ice	Sword of the Elements	durability 3521, attack_damage +13 mainhand, attack_speed -2.8 mainhand, epicfight:stamina -1.5 mainhand, epicfight_poise:poise_damage +150 mainhand, epicfight_poise:stance_damage +8 mainhand
+item	armageddon_mod:sword_of_the_elements_lightning	Sword of the Elements	durability 3521, attack_damage +13 mainhand, attack_speed -2.8 mainhand, epicfight:stamina -1.5 mainhand, epicfight_poise:poise_damage +150 mainhand, epicfight_poise:stance_damage +8 mainhand
+item	armageddon_mod:sword_ofthe_elements_grass	Sword of the Elements	durability 3521, attack_damage +13 mainhand, attack_speed -2.8 mainhand, epicfight:stamina -1.5 mainhand, epicfight_poise:poise_damage +150 mainhand, epicfight_poise:stance_damage +8 mainhand
+item	armageddon_mod:swordofthe_elements	Sword of the Elements	durability 3521, attack_damage +13 mainhand, attack_speed -2.8 mainhand, epicfight:stamina -1.5 mainhand, epicfight_poise:poise_damage +150 mainhand, epicfight_poise:stance_damage +8 mainhand	recipe crafting_shaped×1, smithing_transform×1 [armageddon_mod:sword_of_the_elements_fire_recipe (+1)]	1: armageddon_mod:ultimate_sword_of_the_elements_recipe
+item	armageddon_mod:temporary_oak_plank	Oak Plank
+item	armageddon_mod:thalassar	Thalassar	durability 5145, attack_damage +15.5 mainhand, attack_speed -2.8 mainhand, epicfight:stamina -1.5 mainhand, epicfight_poise:poise_damage +150 mainhand, epicfight_poise:stance_damage +8 mainhand	recipe crafting_shaped×1 [armageddon_mod:abyssal_blade_recipe]
+item	armageddon_mod:the_annihilation	The Annihilation	durability 6318, attack_damage +17 mainhand, attack_speed -3 mainhand, epicfight:stamina -3 mainhand, epicfight_poise:poise_damage +200 mainhand, epicfight_poise:stance_damage +10 mainhand	recipe crafting_shaped×1 [armageddon_mod:the_annihilation_recipe]
+item	armageddon_mod:the_armageddon_encyclopedia	The Armageddon Encyclopedia
+item	armageddon_mod:the_armageddon_war_lore_scroll	Lore Scroll		recipe crafting_shaped×1 [armageddon_mod:the_armageddon_war_lore_scroll_recipe]
+item	armageddon_mod:the_bringer_of_doom_treasure_bag	The Bringer Of Doom Treasure Bag
+item	armageddon_mod:the_calamities_relic_1	The Calamities Relic			1: lead_leylines:fracture_seal_calamity
+item	armageddon_mod:the_calamities_treasure_bag	The Calamities Treasure Bag
+item	armageddon_mod:the_chaos_lore_scroll	Lore Scroll
+item	armageddon_mod:the_chaos_saber	The Chaos Saber	durability 5421, attack_damage +14 mainhand, attack_speed -2.7 mainhand, epicfight:stamina -1.5 mainhand, epicfight_poise:poise_damage +150 mainhand, epicfight_poise:stance_damage +8 mainhand	recipe crafting_shaped×1 [armageddon_mod:thechaossaberrecipe]	1: armageddon_mod:the_annihilation_recipe
+item	armageddon_mod:the_chaos_spawn_egg	The Chaos, Second Calamity Spawn Egg
+item	armageddon_mod:the_chaosphere_blade	The Chaosphere Blade	durability 4126, attack_damage +16.5 mainhand, attack_speed -3 mainhand, epicfight:stamina -3 mainhand, epicfight_poise:poise_damage +200 mainhand, epicfight_poise:stance_damage +10 mainhand	recipe crafting_shaped×1 [armageddon_mod:the_chaosphere_blade_recipe]
+item	armageddon_mod:the_corrupted_tear	The Corrupted Tear	durability 5	recipe crafting_shaped×1 [armageddon_mod:corrupted_tear_recipe]	2: armageddon_mod:infinite_corrupted_tear_recipe, lead_leylines:gauntlet_of_rupture_pearl
+item	armageddon_mod:the_discord_illusion_spawn_egg	The Discord Illusion Spawn Egg
+item	armageddon_mod:the_discord_lore_scroll	Lore Scroll
+item	armageddon_mod:the_discord_spawn_egg	The Discord, Fourth Calamity Spawn Egg
+item	armageddon_mod:the_doom_caller_bell	The Doomcaller Bell	durability 84, attack_damage +4 mainhand, attack_speed -3 mainhand, epicfight:stamina -3 mainhand, epicfight_poise:poise_damage +200 mainhand, epicfight_poise:stance_damage +10 mainhand	recipe crafting_shaped×1 [armageddon_mod:the_doomcaller_bell_recipe]
+item	armageddon_mod:the_duskfire_blade	The Duskfire Blade	durability 6845, attack_damage +19 mainhand, attack_speed -3 mainhand, epicfight:stamina -3 mainhand, epicfight_poise:poise_damage +200 mainhand, epicfight_poise:stance_damage +10 mainhand	recipe crafting_shaped×1 [armageddon_mod:the_dusk_fire_blade_recipe]
+item	armageddon_mod:the_eclypse	The Eclypse		recipe crafting_shaped×1 [armageddon_mod:the_eclypse_recipe]
+item	armageddon_mod:the_elvenite_paladin_spawn_egg	The Elvenite Paladin Spawn Egg
+item	armageddon_mod:the_emerald_wrath	The Emerald Wrath	durability 2694, attack_damage +6 mainhand, attack_speed -2.8 mainhand, epicfight:stamina -1.5 mainhand, epicfight_poise:poise_damage +150 mainhand, epicfight_poise:stance_damage +8 mainhand		1: armageddon_mod:the_chaosphere_blade_recipe
+item	armageddon_mod:the_excidium	The Excidium	durability 6142, attack_damage +15 mainhand, attack_speed -3 mainhand, epicfight:stamina -3 mainhand, epicfight_poise:poise_damage +200 mainhand, epicfight_poise:stance_damage +10 mainhand
+item	armageddon_mod:the_exsanguination	The Exsanguination	durability 5478, attack_damage +17 mainhand, attack_speed -2.7 mainhand, epicfight:stamina -1.5 mainhand, epicfight_poise:poise_damage +150 mainhand, epicfight_poise:stance_damage +8 mainhand	recipe crafting_shaped×1 [armageddon_mod:the_exsanguination_recipe]
+item	armageddon_mod:the_eye_of_the_sun	The Eye Of The Sun	durability 6845, attack_damage +21 mainhand, attack_speed -3 mainhand, epicfight:stamina -3 mainhand, epicfight_poise:poise_damage +200 mainhand, epicfight_poise:stance_damage +10 mainhand
+item	armageddon_mod:the_famine_lore_scroll	Lore Scroll
+item	armageddon_mod:the_famine_spawn_egg	The Famine, First Calamity Spawn Egg
+item	armageddon_mod:the_gale_piercer	The Gale Piercer	durability 874, attack_damage +6 mainhand, attack_speed -2.4 mainhand, epicfight_poise:poise_damage +110 mainhand, epicfight_poise:stance_damage +6 mainhand	recipe crafting_shaped×1 [armageddon_mod:the_gale_piercer_recipe]	1: armageddon_mod:skyfang_tempest_recipe
+item	armageddon_mod:the_gobelin_lord_spawn_egg	The Goblin Lord Spawn Egg
+item	armageddon_mod:the_heart	The Heart		recipe crafting_shaped×1 [armageddon_mod:the_heart_recipe]
+item	armageddon_mod:the_holy_sword	The Holy Sword	durability 4125, attack_damage +13.5 mainhand, attack_speed -3 mainhand, epicfight_poise:poise_damage +110 mainhand, epicfight_poise:stance_damage +6 mainhand	recipe crafting_shaped×1 [armageddon_mod:the_holy_sword_recipe]
+item	armageddon_mod:the_hungery_axe	The Hungry Axe	durability 4108, attack_damage +11 mainhand, attack_speed -3.1 mainhand, epicfight:stamina -3 mainhand, epicfight_poise:poise_damage +200 mainhand, epicfight_poise:stance_damage +10 mainhand	recipe crafting_shaped×1 [armageddon_mod:the_hungery_axe_recipe]
+item	armageddon_mod:the_hungery_pickaxe	The Hungry Pickaxe	durability 4108, attack_damage +6 mainhand, attack_speed -2.8 mainhand, epicfight:stamina -1.5 mainhand, epicfight_poise:poise_damage +150 mainhand, epicfight_poise:stance_damage +8 mainhand	recipe crafting_shaped×1 [armageddon_mod:the_hungery_pickaxe_recipe]
+item	armageddon_mod:the_hungery_shovel	The Hungry Shovel	durability 4108, attack_damage +9 mainhand, attack_speed -3 mainhand, epicfight:stamina -3 mainhand, epicfight_poise:poise_damage +200 mainhand, epicfight_poise:stance_damage +10 mainhand	recipe crafting_shaped×1 [armageddon_mod:the_hungery_shovel_recipe]
+item	armageddon_mod:the_iron_colossus_spawn_egg	The Iron Colossus Spawn Egg
+item	armageddon_mod:the_keepers_lore_scroll	Lore Scroll		recipe crafting_shaped×1 [armageddon_mod:the_keepers_lore_scroll_recipe]
+item	armageddon_mod:the_key_of_doom	The Key Of Doom	durability 5	recipe kubejs:shaped×1 [lead_leylines:cross_key_of_doom]	2: armageddon_mod:infinite_key_of_doom_recipe, lead_leylines:convergence_breach_pearl
+item	armageddon_mod:the_lost_voidblade	The Lost Voidblade	durability 5168, attack_damage +15 mainhand, attack_speed -2.8 mainhand, epicfight:stamina -1.5 mainhand, epicfight_poise:poise_damage +150 mainhand, epicfight_poise:stance_damage +8 mainhand
+item	armageddon_mod:the_north_star	The North Star	durability 4125, attack_damage +13 mainhand, attack_speed -2.8 mainhand, epicfight:stamina -1.5 mainhand, epicfight_poise:poise_damage +150 mainhand, epicfight_poise:stance_damage +8 mainhand	recipe crafting_shaped×1 [armageddon_mod:the_north_star_recipe]
+item	armageddon_mod:the_oathbreaker_of_chaos	The Oathbreaker of Chaos	durability 4387, attack_damage +17.5 mainhand, attack_speed -3.2 mainhand, epicfight:stamina -4.5 mainhand, epicfight_poise:poise_damage +300 mainhand, epicfight_poise:stance_damage +15 mainhand	recipe crafting_shaped×1 [armageddon_mod:the_oathbreaker_of_chaos_recipe]
+item	armageddon_mod:the_prismatic_blade	The Prismatic Blade	durability 4145, attack_damage +12 mainhand, attack_speed -2.8 mainhand, epicfight:stamina -1.5 mainhand, epicfight_poise:poise_damage +150 mainhand, epicfight_poise:stance_damage +8 mainhand	recipe crafting_shaped×1 [armageddon_mod:the_prismatic_blade_recipe]	1: armageddon_mod:abyssal_blade_recipe
+item	armageddon_mod:the_rift_piercer	The Rift Piercer	durability 3278, attack_damage +15 mainhand, attack_speed -2.6 mainhand, epicfight_poise:poise_damage +110 mainhand, epicfight_poise:stance_damage +6 mainhand	recipe crafting_shaped×1 [armageddon_mod:the_rift_piercer_recipe]
+item	armageddon_mod:the_scarlet_guillotine	The Scarlet Guillotine	durability 5478, attack_damage +18.5 mainhand, attack_speed -3 mainhand, epicfight:stamina -3 mainhand, epicfight_poise:poise_damage +200 mainhand, epicfight_poise:stance_damage +10 mainhand	recipe crafting_shaped×1 [armageddon_mod:scarlet_guillotine_recipe]
+item	armageddon_mod:the_scorchfang	The Scorchfang	durability 845, attack_damage +7 mainhand, attack_speed -2.8 mainhand, epicfight:stamina -1.5 mainhand, epicfight_poise:poise_damage +150 mainhand, epicfight_poise:stance_damage +8 mainhand	recipe crafting_shaped×1 [armageddon_mod:the_scorchfang_recipe]
+item	armageddon_mod:the_specters_judgement	The Specter's Judgement	durability 5714, attack_damage +14 mainhand, attack_speed -3 mainhand, epicfight:stamina -3 mainhand, epicfight_poise:poise_damage +200 mainhand, epicfight_poise:stance_damage +10 mainhand	recipe crafting_shaped×1 [armageddon_mod:thespectersjudgementrecipe]
+item	armageddon_mod:the_stick	The Stick	durability 165, attack_damage +3 mainhand, attack_speed -2.2 mainhand, epicfight_poise:poise_damage +75 mainhand, epicfight_poise:stance_damage +6 mainhand	loot armageddon_mod:chests/armageddon_pegasus_boots
+item	armageddon_mod:the_sun_emblem	The Sun Emblem	durability 5	recipe crafting_shaped×1 [armageddon_mod:sun_emblem_recipe_2]	1: armageddon_mod:infinite_sun_emblem_recipe
+item	armageddon_mod:the_sword_of_the_starved	Sword Of The Hollow Maw	durability 4518, attack_damage +17 mainhand, attack_speed -3.1 mainhand, epicfight:stamina -3 mainhand, epicfight_poise:poise_damage +200 mainhand, epicfight_poise:stance_damage +10 mainhand	recipe crafting_shaped×1 [armageddon_mod:theswordofthehollowmowrecipe]
+item	armageddon_mod:the_teleportation_dagger	The Shadowstep Dagger	durability 10000, attack_damage +10 mainhand, attack_speed -2.4 mainhand, epicfight_poise:poise_damage +50 mainhand, epicfight_poise:stance_damage +4 mainhand	recipe crafting_shaped×1 [armageddon_mod:the_shadowstep_daggerecipe]
+item	armageddon_mod:the_titans_oath	The Titan's Oath	durability 3217, attack_damage +12 mainhand, attack_speed -3.2 mainhand, epicfight:stamina -4.5 mainhand, epicfight_poise:poise_damage +300 mainhand, epicfight_poise:stance_damage +15 mainhand		1: armageddon_mod:the_oathbreaker_of_chaos_recipe
+item	armageddon_mod:the_vampiric_blade	The Vampiric Blade	durability 5624, attack_damage +17 mainhand, attack_speed -2.9 mainhand, epicfight:stamina -3 mainhand, epicfight_poise:poise_damage +200 mainhand, epicfight_poise:stance_damage +10 mainhand	recipe crafting_shaped×1 [armageddon_mod:the_vampiric_blade_recipe]
+item	armageddon_mod:the_voidfang_saber	The Voidfang Saber	durability 5421, attack_damage +13.5 mainhand, attack_speed -2.7 mainhand, epicfight:stamina -1.5 mainhand, epicfight_poise:poise_damage +150 mainhand, epicfight_poise:stance_damage +8 mainhand	recipe crafting_shaped×1 [armageddon_mod:thevoidfangsabertrecipe]	1: armageddon_mod:the_annihilation_recipe
+item	armageddon_mod:the_warden_slayer	The Warden Slayer	durability 5368, attack_damage +20 mainhand, attack_speed -3.1 mainhand, epicfight:stamina -3 mainhand, epicfight_poise:poise_damage +200 mainhand, epicfight_poise:stance_damage +10 mainhand	recipe crafting_shaped×1 [armageddon_mod:the_warden_slayer_recipe]
+item	armageddon_mod:the_whisper_of_poison	The Whisper of Poison	durability 845, attack_damage +5.5 mainhand, attack_speed -2.2 mainhand, epicfight_poise:poise_damage +75 mainhand, epicfight_poise:stance_damage +6 mainhand	recipe crafting_shaped×1 [armageddon_mod:the_whisper_of_poison_recipe]
+item	armageddon_mod:the_wilting_virescence	The Wilting Virescence	durability 4747, attack_damage +10 mainhand, attack_speed -2.5 mainhand, epicfight_poise:poise_damage +110 mainhand, epicfight_poise:stance_damage +6 mainhand	recipe crafting_shaped×1 [armageddon_mod:the_wilting_virescence_recipe]
+item	armageddon_mod:the_world_breaker_axe	The Worldbreaker Axe	durability 4215, attack_damage +11 mainhand, attack_speed -3.1 mainhand, epicfight:stamina -3 mainhand, epicfight_poise:poise_damage +200 mainhand, epicfight_poise:stance_damage +10 mainhand	recipe smithing_transform×1 [armageddon_mod:theworldbreakeraxerecipe]	1: armageddon_mod:world_flare_axe_recipe
+item	armageddon_mod:the_world_flare_axe	The Worldflare Axe	durability 6845, attack_damage +19 mainhand, attack_speed -3.1 mainhand, epicfight:stamina -3 mainhand, epicfight_poise:poise_damage +200 mainhand, epicfight_poise:stance_damage +10 mainhand	recipe smithing_transform×1 [armageddon_mod:world_flare_axe_recipe]
+item	armageddon_mod:the_worldshaper_axe	The Worldshaper Axe	durability 2654, attack_damage +10 mainhand, attack_speed -3.1 mainhand, epicfight:stamina -3 mainhand, epicfight_poise:poise_damage +200 mainhand, epicfight_poise:stance_damage +10 mainhand		1: armageddon_mod:theworldbreakeraxerecipe
+item	armageddon_mod:the_zenith_walkers	The Zenith Walkers		recipe crafting_shaped×1 [armageddon_mod:the_zenith_walkers_recipe]
+item	armageddon_mod:thorned_requital	Thorned Requital		recipe crafting_shaped×1 [armageddon_mod:thorned_requital_recipe]
+item	armageddon_mod:tinkerer_workshop	Tinkerer's Workshop  (WIP)		mined armageddon_mod:tinkerer_workshop
+item	armageddon_mod:tinkerers_accesory_template	Tinkerer's Accesory Template		recipe crafting_shaped×1 [armageddon_mod:accesory_template_recipe_ducplication]; loot armageddon_mod:chests/armageddon_end_city	8: armageddon_mod:accesory_template_recipe_ducplication, armageddon_mod:elvenite_burstballrecipe (+6)
+item	armageddon_mod:titan_insigna	Titan's Insigna	durability 5	recipe kubejs:shaped×1 [lead_leylines:cross_titan_insigna]	1: armageddon_mod:infinite_titans_insigna_recipe
+item	armageddon_mod:trapped_souls	Trapped Souls			2: armageddon_mod:echoingscraprecipe, armageddon_mod:the_warden_slayer_recipe
+item	armageddon_mod:true_aqua_tide	The Guardian's Torrent	durability 3308, attack_damage +13 mainhand, attack_speed -3 mainhand, epicfight:stamina -3 mainhand, epicfight_poise:poise_damage +200 mainhand, epicfight_poise:stance_damage +10 mainhand	recipe crafting_shaped×1 [armageddon_mod:true_aqua_tide_recipe]
+item	armageddon_mod:true_helionite_sword	The Zenith	durability 6845, attack_damage +19 mainhand, attack_speed -2.8 mainhand, epicfight_poise:poise_damage +110 mainhand, epicfight_poise:stance_damage +6 mainhand	recipe crafting_shaped×1 [armageddon_mod:true_helionite_sword_recipe]	1: armageddon_mod:the_dusk_fire_blade_recipe
+item	armageddon_mod:ultimate_sword_of_the_element_schulk	Ultimate Sword of the Elements	durability 6745, attack_damage +17 mainhand, attack_speed -3 mainhand, epicfight:stamina -3 mainhand, epicfight_poise:poise_damage +200 mainhand, epicfight_poise:stance_damage +10 mainhand
+item	armageddon_mod:ultimate_sword_of_the_elements	Ultimate Sword of the Elements	durability 6745, attack_damage +17 mainhand, attack_speed -3 mainhand, epicfight:stamina -3 mainhand, epicfight_poise:poise_damage +200 mainhand, epicfight_poise:stance_damage +10 mainhand	recipe crafting_shaped×1, smithing_transform×1 [armageddon_mod:ultimate_sword_of_the_elements_recipe (+1)]
+item	armageddon_mod:ultimate_sword_of_the_elements_fire	Ultimate Sword of the Elements	durability 6745, attack_damage +17 mainhand, attack_speed -3 mainhand, epicfight:stamina -3 mainhand, epicfight_poise:poise_damage +200 mainhand, epicfight_poise:stance_damage +10 mainhand
+item	armageddon_mod:ultimate_sword_of_the_elements_grass	Ultimate Sword of the Elements	durability 6745, attack_damage +17 mainhand, attack_speed -3 mainhand, epicfight:stamina -3 mainhand, epicfight_poise:poise_damage +200 mainhand, epicfight_poise:stance_damage +10 mainhand
+item	armageddon_mod:ultimate_sword_of_the_elements_ice	Ultimate Sword of the Elements	durability 6745, attack_damage +17 mainhand, attack_speed -3 mainhand, epicfight:stamina -3 mainhand, epicfight_poise:poise_damage +200 mainhand, epicfight_poise:stance_damage +10 mainhand
+item	armageddon_mod:ultimate_sword_of_the_elements_lightning	Ultimate Sword of the Elements	durability 6745, attack_damage +17 mainhand, attack_speed -3 mainhand, epicfight:stamina -3 mainhand, epicfight_poise:poise_damage +200 mainhand, epicfight_poise:stance_damage +10 mainhand
+item	armageddon_mod:umbral_sun	Umbral Sun		recipe crafting_shaped×1 [armageddon_mod:umbral_sun_recipe]	2: armageddon_mod:cosmos_shard_recipe, armageddon_mod:the_dusk_fire_blade_recipe
+item	armageddon_mod:unstable_axe	Unstable Axe	durability 2458, attack_damage +11 mainhand, attack_speed -3.1 mainhand, epicfight:stamina -3 mainhand, epicfight_poise:poise_damage +200 mainhand, epicfight_poise:stance_damage +10 mainhand	recipe crafting_shaped×1 [armageddon_mod:unstable_axe_recipe]
+item	armageddon_mod:unstable_pickaxe	Unstable Pickaxe	durability 2458, attack_damage +5 mainhand, attack_speed -2.8 mainhand, epicfight:stamina -1.5 mainhand, epicfight_poise:poise_damage +150 mainhand, epicfight_poise:stance_damage +8 mainhand	recipe crafting_shaped×1 [armageddon_mod:unstablepickaxerecipe]
+item	armageddon_mod:unstable_shovel	Unstable Shovel	durability 2458, attack_damage +5.5 mainhand, attack_speed -3 mainhand, epicfight:stamina -3 mainhand, epicfight_poise:poise_damage +200 mainhand, epicfight_poise:stance_damage +10 mainhand	recipe crafting_shaped×1 [armageddon_mod:unstable_shovel_recipe]
+item	armageddon_mod:vaedric_lore_scroll	Lore Scroll
+item	armageddon_mod:vaedric_the_fallen_wanderer_relic	Vaedric, the Fallen Wanderer Relic			3: lead_leylines:cross_key_of_doom, lead_leylines:fracture_seal_voiderite (+1)
+item	armageddon_mod:vaedric_treasure_bag	Vaedric, the Fallen Wanderer Treasure Bag
+item	armageddon_mod:vaedricthe_fallen_wanderer_spawn_egg	Vaedric, the Fallen Wanderer Spawn Egg
+item	armageddon_mod:vagabonds_hood	Vagabond's Hood		recipe smithing_transform×1 [armageddon_mod:vagabonds_hood_recipe]	1: armageddon_mod:ankh_tablet_recpe
+item	armageddon_mod:vampiric_talisman	Vampiric Talisman
+item	armageddon_mod:venerated_locket	Venerated Locket		recipe crafting_shaped×1 [armageddon_mod:venerated_locket_recipe]
+item	armageddon_mod:vexs_wing	Vex's Wing		recipe crafting_shaped×1 [armageddon_mod:vexs_wing_recipe]	1: armageddon_mod:the_chaoss_wing_recipe
+item	armageddon_mod:vitalis_pearl	Vitalis Pearl		recipe crafting_shaped×1 [armageddon_mod:vitalis_pearl_recipe]	7: armageddon_mod:primalis_recipe, armageddon_mod:prism_of_realm_recipe (+5)
+item	armageddon_mod:void_fragment	Void Fragment	durability 1
+item	armageddon_mod:void_rose	Void Rose		mined armageddon_mod:void_rose
+item	armageddon_mod:voidcall_ward	Voidcall Ward		recipe crafting_shaped×1 [armageddon_mod:voidcall_ward_recipe]	1: armageddon_mod:ankh_aegis_recipe
+item	armageddon_mod:voiderite	Voiderite Ingot		recipe blasting×1, crafting_shaped×1, crafting_shapeless×1, smelting×1 [armageddon_mod:voiderite_ingot_recipe_1 (+3)]	20: armageddon_mod:dying_start_recipe, armageddon_mod:eclipsium_alloy_recipe (+18)
+item	armageddon_mod:voiderite_armor_boots	Voiderite Boots	durability 741, armor +7 feet, armor_toughness +5.5 feet, knockback_resistance +0.1 feet, epicfight:stamina -2.25 feet, epicfight_poise:poise +15 feet, integrated_superheroes:ability_damage +50% feet	recipe crafting_shaped×1 [armageddon_mod:voiderite_boots_recipe]
+item	armageddon_mod:voiderite_armor_chestplate	Voiderite Chestplate	durability 912, armor +11 chest, armor_toughness +5.5 chest, knockback_resistance +0.1 chest, epicfight:stamina -3.75 chest, epicfight_poise:poise +40 chest, integrated_superheroes:ability_damage +25% chest	recipe crafting_shaped×1 [armageddon_mod:voiderite_chestaplte_recipe]
+item	armageddon_mod:voiderite_armor_helmet	Voiderite Helmet	durability 627, armor +7 head, armor_toughness +5.5 head, knockback_resistance +0.1 head, epicfight:stamina -2.25 head, epicfight_poise:poise +15 head, integrated_superheroes:ability_damage +50% head	recipe crafting_shaped×1 [armageddon_mod:voiderite_helmet_recipe]
+item	armageddon_mod:voiderite_armor_leggings	Voiderite Leggings	durability 855, armor +10 legs, armor_toughness +5.5 legs, knockback_resistance +0.1 legs, epicfight:stamina -3.75 legs, epicfight_poise:poise +30 legs, integrated_superheroes:ability_damage +35% legs	recipe crafting_shaped×1 [armageddon_mod:voiderite_leggings_recipe]
+item	armageddon_mod:voiderite_axe	Voiderite Axe	durability 4256, attack_damage +14 mainhand, attack_speed -3.1 mainhand, epicfight:stamina -3 mainhand, epicfight_poise:poise_damage +200 mainhand, epicfight_poise:stance_damage +10 mainhand	recipe crafting_shaped×1 [armageddon_mod:voiderite_axe_recipe]	1: armageddon_mod:voiderite_paxel_recipe
+item	armageddon_mod:voiderite_block	Voiderite Block		recipe crafting_shaped×1 [armageddon_mod:voiderite_block_recipe]; mined armageddon_mod:voiderite_block	2: armageddon_mod:infinite_titans_insigna_recipe, armageddon_mod:voiderite_ingot_recipe_3
+item	armageddon_mod:voiderite_bricks	Voiderite Bricks		recipe crafting_shaped×2, stonecutting×1 [armageddon_mod:voiderite_bricks_recipe (+2)]; mined armageddon_mod:voiderite_bricks	7: armageddon_mod:chieseled_voiderite_bricks_recipe_2, armageddon_mod:cracked_voiderite_bricks_recipe_2 (+5)
+item	armageddon_mod:voiderite_bricks_slab	Voiderite Brick Slabs		recipe crafting_shaped×1 [armageddon_mod:voiderite_brick_slab_recipe]; mined armageddon_mod:voiderite_bricks_slab	3: armageddon_mod:chiseled_voiderite_bricks_recipe, armageddon_mod:mossy_voiderite_bricks_slab_recipe (+1)
+item	armageddon_mod:voiderite_bricks_stairs	Voiderite Brick Stairs		recipe crafting_shaped×1 [armageddon_mod:voiderite_bricks_stairs_recipe]; mined armageddon_mod:voiderite_bricks_stairs	2: armageddon_mod:mossy_voiderite_bricks_stairs_recipe, armageddon_mod:mossy_voiderite_bricks_stairs_recipe_2
+item	armageddon_mod:voiderite_bricks_wall	Voiderite Brick Wall		recipe crafting_shaped×1 [armageddon_mod:voiderite_bricks_wall_recipe]; mined armageddon_mod:voiderite_bricks_wall	2: armageddon_mod:mossy_voiderite_bricks_wall_recipe, armageddon_mod:mossy_voiderite_bricks_wall_recipe_2
+item	armageddon_mod:voiderite_hoe	Voiderite Hoe	durability 4256, attack_damage +2.5 mainhand, attack_speed +0 mainhand, epicfight_poise:poise_damage +50 mainhand, epicfight_poise:stance_damage +4 mainhand	recipe crafting_shaped×1 [armageddon_mod:voiderite_hoe_recipe]
+item	armageddon_mod:voiderite_nugget	Voiderite Nugget		recipe crafting_shapeless×1 [armageddon_mod:voiderite_nugget_recipe]	2: armageddon_mod:voiderite_ingot_recipe_4, armageddon_mod:yugure_recipe
+item	armageddon_mod:voiderite_ore	Voiderite Ore
+item	armageddon_mod:voiderite_paxel	Voiderite Paxel	durability 4256, attack_damage +14 mainhand, attack_speed -3.1 mainhand, epicfight:stamina -4.5 mainhand, epicfight_poise:poise_damage +300 mainhand, epicfight_poise:stance_damage +15 mainhand	recipe crafting_shaped×1 [armageddon_mod:voiderite_paxel_recipe]
+item	armageddon_mod:voiderite_pickaxe	Voiderite Pickaxe	durability 4256, attack_damage +7 mainhand, attack_speed -2.8 mainhand, epicfight:stamina -1.5 mainhand, epicfight_poise:poise_damage +150 mainhand, epicfight_poise:stance_damage +8 mainhand	recipe crafting_shaped×1 [armageddon_mod:voiderite_pickaxe_recipe]	1: armageddon_mod:voiderite_paxel_recipe
+item	armageddon_mod:voiderite_scythe	Voiderite Scythe	durability 4256, attack_damage +14 mainhand, attack_speed -3 mainhand, epicfight:stamina -3 mainhand, epicfight_poise:poise_damage +200 mainhand, epicfight_poise:stance_damage +10 mainhand	recipe crafting_shaped×1 [armageddon_mod:voiderite_scythe_recipe]
+item	armageddon_mod:voiderite_shovel	Voiderite Shovel	durability 4256, attack_damage +8.5 mainhand, attack_speed -2.4 mainhand, epicfight_poise:poise_damage +110 mainhand, epicfight_poise:stance_damage +6 mainhand	recipe crafting_shaped×1 [armageddon_mod:voiderite_shovel_recipe]	1: armageddon_mod:voiderite_paxel_recipe
+item	armageddon_mod:voiderite_sword	Voiderite Sword	durability 4256, attack_damage +12 mainhand, attack_speed -2.4 mainhand, epicfight_poise:poise_damage +110 mainhand, epicfight_poise:stance_damage +6 mainhand	recipe crafting_shaped×1 [armageddon_mod:voiderite_sword_recipe]
+item	armageddon_mod:voiderite_throwing_dagger	Voiderite Throwing Dagger	durability 612, attack_damage +10 mainhand, attack_speed -2.4 mainhand, epicfight_poise:poise_damage +50 mainhand, epicfight_poise:stance_damage +4 mainhand	recipe crafting_shaped×1 [armageddon_mod:voiderite_throwing_dagger_recipe]
+item	armageddon_mod:vulcans_forged_striders	Vulcan's Forged Striders		loot armageddon_mod:vulcans_forged_striders_loot_table	1: armageddon_mod:the_zenith_walkers_recipe
+item	armageddon_mod:wanderers_fallen_shard	Wanderer's Fallen Shard	durability 5	recipe kubejs:shaped×1 [lead_leylines:cross_wanderers_fallen_shard]	1: armageddon_mod:infinite_wanderers_fallen_shard_recipe
+item	armageddon_mod:warden_lore_scroll	Lore Scroll
+item	armageddon_mod:warden_relics	Warden Relic
+item	armageddon_mod:warden_treasure_bag	Warden Treasure Bag
+item	armageddon_mod:wither_lore_swroll	Lore Scroll
+item	armageddon_mod:wither_relic	Wither Relic
+item	armageddon_mod:wither_skull_no	Wither Skull ?	durability 1
+item	armageddon_mod:wither_spine	Wither's Spine			1: armageddon_mod:necrotic_shell_recipe
+item	armageddon_mod:withered_bone_effigy	Withered Bone Effigy		recipe crafting_shaped×1 [armageddon_mod:withered_bone_effigy_recipe]
+item	armageddon_mod:withered_spineblade	Withered Spineblade	durability 4657, attack_damage +11 mainhand, attack_speed -2.6 mainhand, epicfight_poise:poise_damage +110 mainhand, epicfight_poise:stance_damage +6 mainhand	recipe crafting_shaped×1 [armageddon_mod:withered_spineblade_recipe]
+item	armageddon_mod:withered_splintered_bone	Withered Splintered Bone			2: armageddon_mod:withered_bone_effigy_recipe, armageddon_mod:withered_spineblade_recipe
+item	armageddon_mod:woe_splitter	Woe Splitter	durability 3512, attack_damage +13 mainhand, attack_speed -2.8 mainhand, epicfight:stamina -1.5 mainhand, epicfight_poise:poise_damage +150 mainhand, epicfight_poise:stance_damage +8 mainhand	recipe crafting_shaped×1 [armageddon_mod:woe_splitter_recipe]
+item	armageddon_mod:wooden_boomerang	Wooden Boomerang	durability 60, attack_damage +2 mainhand, attack_speed -2.4 mainhand, epicfight_poise:poise_damage +110 mainhand, epicfight_poise:stance_damage +6 mainhand
+item	armageddon_mod:wooden_throwing_dagger	Wooden Throwing Dagger	attack_damage +1 mainhand, attack_speed -2.4 mainhand, epicfight_poise:poise_damage +50 mainhand, epicfight_poise:stance_damage +4 mainhand	recipe crafting_shaped×1 [armageddon_mod:wooden_throwing_dagger_recipe]
+item	armageddon_mod:yugure	Yūgure	durability 5452, attack_damage +14.5 mainhand, attack_speed -2.2 mainhand, epicfight_poise:poise_damage +75 mainhand, epicfight_poise:stance_damage +6 mainhand	recipe crafting_shaped×1 [armageddon_mod:yugure_recipe]
+item	armageddon_mod:zoranth_lore_scroll	Lore Scroll
+item	armageddon_mod:zoranth_newborn_of_the_zenith_lore_scroll	Lore Scroll
+item	armageddon_mod:zoranth_newborn_of_the_zenith_relic	Zoranth, Newborn of the Zenith Relic			1: lead_leylines:fracture_seal_zenith
+item	armageddon_mod:zoranth_newborn_of_the_zenith_spawn_egg	Zoranth, Newborn of the Zenith Spawn Egg
+item	armageddon_mod:zoranth_newborn_of_the_zenith_treasure_bag	Zoranth, Newborn of the Zenith Treasure Bag
+item	armageddon_mod:zoranth_relic	Zoranth, the Forgotten One Relic			3: lead_leylines:cross_titan_insigna, lead_leylines:fracture_seal_netherite (+1)
+item	armageddon_mod:zoranth_treasure_bag	Zoranth, the Forgotten One Treasure Bag
+item	armageddon_mod:zoranths_hand	Zoranth's Hand			1: armageddon_mod:anathema_gautlet_recipe
+item	armageddon_mod:zoranths_helmet_helmet	Zoranth's Helmet	durability 440, armor +5 head, armor_toughness +2 head, knockback_resistance +0.1 head, epicfight:stamina -2.25 head, epicfight_poise:poise +15 head, integrated_superheroes:ability_damage +22% head		1: armageddon_mod:helionite_helmet_recipe_2
+item	armageddon_mod:zoranththe_forgotten_one_spawn_egg	Zoranth, the Forgotten One Spawn Egg

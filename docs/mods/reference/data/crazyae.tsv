@@ -1,0 +1,118 @@
+kind	id	name	stats	obtain	used_in
+item	crazyae:1024x_crafting_accelerator	1024x  Crafting Co-Processing Unit		recipe crafting_shaped×1 [crazyae:1024x_crafting_accelerator]; mined crazyae:1024x_crafting_accelerator	2: crazyae:4096x_crafting_accelerator, crazyae:quantum_cpu
+item	crazyae:1048576x_crafting_accelerator	1048576x  Crafting Co-Processing Unit		recipe crafting_shaped×1 [crazyae:1048576x_crafting_accelerator]; mined crazyae:1048576x_crafting_accelerator	1: crazyae:4194304x_crafting_accelerator
+item	crazyae:128gb_crafting_storage	128GB  Crafting Storage		recipe crafting_shapeless×1 [crazyae:128gb_crafting_storage]; mined crazyae:128gb_crafting_storage
+item	crazyae:16384x_crafting_accelerator	16384x  Crafting Co-Processing Unit		recipe crafting_shaped×1 [crazyae:16384x_crafting_accelerator]; mined crazyae:16384x_crafting_accelerator	2: crazyae:262144x_crafting_accelerator, crazyae:65536x_crafting_accelerator
+item	crazyae:16mb_crafting_storage	16MB  Crafting Storage		recipe crafting_shapeless×1 [crazyae:16mb_crafting_storage]; mined crazyae:16mb_crafting_storage	1: crazyae:quantum_cpu
+item	crazyae:16x_crafting_accelerator	16x  Crafting Co-Processing Unit		recipe crafting_shaped×1 [crazyae:16x_crafting_accelerator]; mined crazyae:16x_crafting_accelerator	2: crazyae:64x_crafting_accelerator, crazyae:perfect_interface_from_perfect_interface
+item	crazyae:1gb_crafting_storage	1GB  Crafting Storage		recipe crafting_shapeless×1 [crazyae:1gb_crafting_storage]; mined crazyae:1gb_crafting_storage
+item	crazyae:1mb_crafting_storage	1MB  Crafting Storage		recipe crafting_shapeless×1 [crazyae:1mb_crafting_storage]; mined crazyae:1mb_crafting_storage
+item	crazyae:256mb_crafting_storage	256MB  Crafting Storage		recipe crafting_shapeless×1 [crazyae:256mb_crafting_storage]; mined crazyae:256mb_crafting_storage
+item	crazyae:256x_crafting_accelerator	256x  Crafting Co-Processing Unit		recipe crafting_shaped×1 [crazyae:256x_crafting_accelerator]; mined crazyae:256x_crafting_accelerator	1: crazyae:1024x_crafting_accelerator
+item	crazyae:262144x_crafting_accelerator	262144x  Crafting Co-Processing Unit		recipe crafting_shaped×1 [crazyae:262144x_crafting_accelerator]; mined crazyae:262144x_crafting_accelerator	2: crazyae:1048576x_crafting_accelerator, crazyae:4194304x_crafting_accelerator
+item	crazyae:2gb_crafting_storage	2GB  Crafting Storage		recipe crafting_shapeless×1 [crazyae:2gb_crafting_storage]; mined crazyae:2gb_crafting_storage
+item	crazyae:32gb_crafting_storage	32GB  Crafting Storage		recipe crafting_shapeless×1 [crazyae:32gb_crafting_storage]; mined crazyae:32gb_crafting_storage
+item	crazyae:4096x_crafting_accelerator	4096x  Crafting Co-Processing Unit		recipe crafting_shaped×1 [crazyae:4096x_crafting_accelerator]; mined crazyae:4096x_crafting_accelerator	1: crazyae:16384x_crafting_accelerator
+item	crazyae:4194304x_crafting_accelerator	4194304x  Crafting Co-Processing Unit		recipe crafting_shaped×1 [crazyae:4194304x_crafting_accelerator]; mined crazyae:4194304x_crafting_accelerator
+item	crazyae:4mb_crafting_storage	4MB  Crafting Storage		recipe crafting_shapeless×1 [crazyae:4mb_crafting_storage]; mined crazyae:4mb_crafting_storage
+item	crazyae:4x_crafting_accelerator	4x  Crafting Co-Processing Unit		recipe crafting_shaped×1 [crazyae:4x_crafting_accelerator]; mined crazyae:4x_crafting_accelerator	4: crazyae:16x_crafting_accelerator, crazyae:crafting_units_combiner (+2)
+item	crazyae:64mb_crafting_storage	64MB  Crafting Storage		recipe crafting_shapeless×1 [crazyae:64mb_crafting_storage]; mined crazyae:64mb_crafting_storage
+item	crazyae:64x_crafting_accelerator	64x  Crafting Co-Processing Unit		recipe crafting_shaped×1 [crazyae:64x_crafting_accelerator]; mined crazyae:64x_crafting_accelerator	1: crazyae:256x_crafting_accelerator
+item	crazyae:65536x_crafting_accelerator	65536x  Crafting Co-Processing Unit		recipe crafting_shaped×1 [crazyae:65536x_crafting_accelerator]; mined crazyae:65536x_crafting_accelerator	2: crazyae:1048576x_crafting_accelerator, crazyae:262144x_crafting_accelerator
+item	crazyae:8gb_crafting_storage	8GB  Crafting Storage		recipe crafting_shapeless×1 [crazyae:8gb_crafting_storage]; mined crazyae:8gb_crafting_storage
+item	crazyae:advanced_energy_cell	Advanced Energy Cell		recipe crafting_shaped×1 [crazyae:advanced_energy_cell]; mined crazyae:advanced_energy_cell	1: crazyae:perfect_energy_cell
+item	crazyae:advanced_solar_panel	ME Advanced Solar Panel		recipe crafting_shaped×1 [crazyae:advanced_solar_panel]; mined crazyae:advanced_solar_panel	1: crazyae:perfect_solar_panel
+item	crazyae:advanced_speed_card	Advanced Speed Card		recipe crafting_shaped×1 [crazyae:advanced_speed_card]
+item	crazyae:basic_solar_panel	ME Basic Solar Panel		recipe crafting_shaped×1 [crazyae:basic_solar_panel]; mined crazyae:basic_solar_panel	1: crazyae:improved_solar_panel
+item	crazyae:cable_patterns_interface	ME Patterns Interface		recipe crafting_shaped×1 [crazyae:cable_patterns_interface]	1: crazyae:patterns_interface_from_patterns_iface_from_part
+item	crazyae:cable_perfect_interface	ME Perfect Interface		recipe crafting_shaped×1 [crazyae:cable_perfect_interface]	1: crazyae:perfect_interface
+item	crazyae:colorizer	Gui Colorizer		recipe crafting_shaped×1 [crazyae:colorizer]
+item	crazyae:crafting_units_combiner	ME Crafting Units Combiner		recipe crafting_shaped×1 [crazyae:crafting_units_combiner]; mined crazyae:crafting_units_combiner
+item	crazyae:creative_crafting_accelerator	Creative  Crafting Co-Processing Unit		mined crazyae:creative_crafting_accelerator
+item	crazyae:creative_crafting_storage	Creative  Crafting Storage		mined crazyae:creative_crafting_storage
+item	crazyae:fluid_cell_128gb	128GB  ME Fluid Storage Cell		recipe crafting_shapeless×1 [crazyae:fluid_cell_128gb]
+item	crazyae:fluid_cell_16mb	16MB  ME Fluid Storage Cell		recipe crafting_shapeless×1 [crazyae:fluid_cell_16mb]
+item	crazyae:fluid_cell_1gb	1GB  ME Fluid Storage Cell		recipe crafting_shapeless×1 [crazyae:fluid_cell_1gb]
+item	crazyae:fluid_cell_1mb	1MB  ME Fluid Storage Cell		recipe crafting_shapeless×1 [crazyae:fluid_cell_1mb]
+item	crazyae:fluid_cell_256mb	256MB  ME Fluid Storage Cell		recipe crafting_shapeless×1 [crazyae:fluid_cell_256mb]
+item	crazyae:fluid_cell_2gb	2GB  ME Fluid Storage Cell		recipe crafting_shapeless×1 [crazyae:fluid_cell_2gb]
+item	crazyae:fluid_cell_32gb	32GB  ME Fluid Storage Cell		recipe crafting_shapeless×1 [crazyae:fluid_cell_32gb]
+item	crazyae:fluid_cell_4mb	4MB  ME Fluid Storage Cell		recipe crafting_shapeless×1 [crazyae:fluid_cell_4mb]
+item	crazyae:fluid_cell_64mb	64MB  ME Fluid Storage Cell		recipe crafting_shapeless×1 [crazyae:fluid_cell_64mb]
+item	crazyae:fluid_cell_8gb	8GB  ME Fluid Storage Cell		recipe crafting_shapeless×1 [crazyae:fluid_cell_8gb]
+item	crazyae:fluid_portable_cell_128gb	128GB  Portable Fluid Cell		recipe crafting_shapeless×1 [crazyae:fluid_portable_cell_128gb]
+item	crazyae:fluid_portable_cell_16mb	16MB  Portable Fluid Cell		recipe crafting_shapeless×1 [crazyae:fluid_portable_cell_16mb]
+item	crazyae:fluid_portable_cell_1gb	1GB  Portable Fluid Cell		recipe crafting_shapeless×1 [crazyae:fluid_portable_cell_1gb]
+item	crazyae:fluid_portable_cell_1mb	1MB  Portable Fluid Cell		recipe crafting_shapeless×1 [crazyae:fluid_portable_cell_1mb]
+item	crazyae:fluid_portable_cell_256mb	256MB  Portable Fluid Cell		recipe crafting_shapeless×1 [crazyae:fluid_portable_cell_256mb]
+item	crazyae:fluid_portable_cell_2gb	2GB  Portable Fluid Cell		recipe crafting_shapeless×1 [crazyae:fluid_portable_cell_2gb]
+item	crazyae:fluid_portable_cell_32gb	32GB  Portable Fluid Cell		recipe crafting_shapeless×1 [crazyae:fluid_portable_cell_32gb]
+item	crazyae:fluid_portable_cell_4mb	4MB  Portable Fluid Cell		recipe crafting_shapeless×1 [crazyae:fluid_portable_cell_4mb]
+item	crazyae:fluid_portable_cell_64mb	64MB  Portable Fluid Cell		recipe crafting_shapeless×1 [crazyae:fluid_portable_cell_64mb]
+item	crazyae:fluid_portable_cell_8gb	8GB  Portable Fluid Cell		recipe crafting_shapeless×1 [crazyae:fluid_portable_cell_8gb]
+item	crazyae:fluid_storage_cell_component_128gb	128GB  ME Fluid Storage Component		recipe crafting_shaped×1 [crazyae:fluid_storage_cell_component_128gb]	2: crazyae:fluid_cell_128gb, crazyae:fluid_portable_cell_128gb
+item	crazyae:fluid_storage_cell_component_16mb	16MB  ME Fluid Storage Component		recipe crafting_shaped×1 [crazyae:fluid_storage_cell_component_16mb]	3: crazyae:fluid_cell_16mb, crazyae:fluid_portable_cell_16mb (+1)
+item	crazyae:fluid_storage_cell_component_1gb	1GB  ME Fluid Storage Component		recipe crafting_shaped×1 [crazyae:fluid_storage_cell_component_1gb]	3: crazyae:fluid_cell_1gb, crazyae:fluid_portable_cell_1gb (+1)
+item	crazyae:fluid_storage_cell_component_1mb	1MB  ME Fluid Storage Component		recipe crafting_shaped×1 [crazyae:fluid_storage_cell_component_1mb]	3: crazyae:fluid_cell_1mb, crazyae:fluid_portable_cell_1mb (+1)
+item	crazyae:fluid_storage_cell_component_256mb	256MB  ME Fluid Storage Component		recipe crafting_shaped×1 [crazyae:fluid_storage_cell_component_256mb]	3: crazyae:fluid_cell_256mb, crazyae:fluid_portable_cell_256mb (+1)
+item	crazyae:fluid_storage_cell_component_2gb	2GB  ME Fluid Storage Component		recipe crafting_shaped×1 [crazyae:fluid_storage_cell_component_2gb]	3: crazyae:fluid_cell_2gb, crazyae:fluid_portable_cell_2gb (+1)
+item	crazyae:fluid_storage_cell_component_32gb	32GB  ME Fluid Storage Component		recipe crafting_shaped×1 [crazyae:fluid_storage_cell_component_32gb]	3: crazyae:fluid_cell_32gb, crazyae:fluid_portable_cell_32gb (+1)
+item	crazyae:fluid_storage_cell_component_4mb	4MB  ME Fluid Storage Component		recipe crafting_shaped×1 [crazyae:fluid_storage_cell_component_4mb]	3: crazyae:fluid_cell_4mb, crazyae:fluid_portable_cell_4mb (+1)
+item	crazyae:fluid_storage_cell_component_64mb	64MB  ME Fluid Storage Component		recipe crafting_shaped×1 [crazyae:fluid_storage_cell_component_64mb]	3: crazyae:fluid_cell_64mb, crazyae:fluid_portable_cell_64mb (+1)
+item	crazyae:fluid_storage_cell_component_8gb	8GB  ME Fluid Storage Component		recipe crafting_shaped×1 [crazyae:fluid_storage_cell_component_8gb]	3: crazyae:fluid_cell_8gb, crazyae:fluid_portable_cell_8gb (+1)
+item	crazyae:fluixilized_block	Fluixilized Block		recipe crafting_shaped×2 [crazyae:fluixilized_block (+1)]; mined crazyae:fluixilized_block	7: crazyae:advanced_solar_panel, crazyae:fluixilized_crystal (+5)
+item	crazyae:fluixilized_crystal	Fluixilized Crystal		recipe crafting_shaped×1 [crazyae:fluixilized_crystal]	2: crazyae:colorizer, crazyae:fluixilized_block
+item	crazyae:improved_condenser	Improved Condenser		recipe crafting_shaped×1 [crazyae:improved_condenser]; mined crazyae:improved_condenser
+item	crazyae:improved_crank	Improved Wooden Crank		recipe crafting_shaped×1 [crazyae:improved_crank]; mined crazyae:improved_crank
+item	crazyae:improved_crystal_charger	ME Improved Crystal Charger		recipe crafting_shaped×1 [crazyae:improved_crystal_charger]; mined crazyae:improved_crystal_charger
+item	crazyae:improved_drive	ME Improved Drive		recipe crafting_shaped×1 [crazyae:improved_drive]; mined crazyae:improved_drive
+item	crazyae:improved_energy_cell	Improved Energy Cell		recipe crafting_shaped×1 [crazyae:improved_energy_cell]; mined crazyae:improved_energy_cell	1: crazyae:advanced_energy_cell
+item	crazyae:improved_export_bus	ME Improved Export Bus		recipe crafting_shaped×1 [crazyae:improved_export_bus]	1: crazyae:trashcan_items
+item	crazyae:improved_import_bus	ME Improved Import Bus		recipe crafting_shaped×1 [crazyae:improved_import_bus]
+item	crazyae:improved_io_port	ME Improved IO Port		recipe crafting_shaped×1 [crazyae:improved_io_port]; mined crazyae:improved_io_port
+item	crazyae:improved_mac	Improved Molecular Assembler		recipe crafting_shaped×1 [crazyae:improved_mac]; mined crazyae:improved_mac	1: crazyae:quantum_cpu
+item	crazyae:improved_solar_panel	ME Improved Solar Panel		recipe crafting_shaped×1 [crazyae:improved_solar_panel]; mined crazyae:improved_solar_panel	1: crazyae:advanced_solar_panel
+item	crazyae:improved_speed_card	Improved Speed Card		recipe crafting_shaped×1 [crazyae:improved_speed_card]	6: crazyae:advanced_speed_card, crazyae:crafting_units_combiner (+4)
+item	crazyae:item_cell_128gb	128GB  ME Storage Cell		recipe crafting_shapeless×1 [crazyae:item_cell_128gb]
+item	crazyae:item_cell_16mb	16MB  ME Storage Cell		recipe crafting_shapeless×1 [crazyae:item_cell_16mb]
+item	crazyae:item_cell_1gb	1GB  ME Storage Cell		recipe crafting_shapeless×1 [crazyae:item_cell_1gb]
+item	crazyae:item_cell_1mb	1MB  ME Storage Cell		recipe crafting_shapeless×1 [crazyae:item_cell_1mb]
+item	crazyae:item_cell_256mb	256MB  ME Storage Cell		recipe crafting_shapeless×1 [crazyae:item_cell_256mb]
+item	crazyae:item_cell_2gb	2GB  ME Storage Cell		recipe crafting_shapeless×1 [crazyae:item_cell_2gb]
+item	crazyae:item_cell_32gb	3GB  ME Storage Cell		recipe crafting_shapeless×1 [crazyae:item_cell_32gb]
+item	crazyae:item_cell_4mb	4MB  ME Storage Cell		recipe crafting_shapeless×1 [crazyae:item_cell_4mb]
+item	crazyae:item_cell_64mb	64MB  ME Storage Cell		recipe crafting_shapeless×1 [crazyae:item_cell_64mb]
+item	crazyae:item_cell_8gb	8GB  ME Storage Cell		recipe crafting_shapeless×1 [crazyae:item_cell_8gb]
+item	crazyae:patterns_interface	ME Patterns Interface		recipe crafting_shaped×2 [crazyae:patterns_interface (+1)]; mined crazyae:patterns_interface	1: crazyae:cable_patterns_interface
+item	crazyae:perfect_energy_cell	Perfect Energy Cell		recipe crafting_shaped×1 [crazyae:perfect_energy_cell]; mined crazyae:perfect_energy_cell	1: crazyae:quantum_energy_cell
+item	crazyae:perfect_interface	ME Perfect Interface		recipe crafting_shaped×2 [crazyae:perfect_interface (+1)]; mined crazyae:perfect_interface	1: crazyae:cable_perfect_interface
+item	crazyae:perfect_solar_panel	ME Perfect Solar Panel		recipe crafting_shaped×1 [crazyae:perfect_solar_panel]; mined crazyae:perfect_solar_panel	1: crazyae:quantum_solar_panel
+item	crazyae:portable_cell_128gb	128GB  Portable Item Cell		recipe crafting_shapeless×1 [crazyae:portable_cell_128gb]
+item	crazyae:portable_cell_16mb	16MB  Portable Item Cell		recipe crafting_shapeless×1 [crazyae:portable_cell_16mb]
+item	crazyae:portable_cell_1gb	1GB  Portable Item Cell		recipe crafting_shapeless×1 [crazyae:portable_cell_1gb]
+item	crazyae:portable_cell_1mb	1MB  Portable Item Cell		recipe crafting_shapeless×1 [crazyae:portable_cell_1mb]
+item	crazyae:portable_cell_256mb	256MB  Portable Item Cell		recipe crafting_shapeless×1 [crazyae:portable_cell_256mb]
+item	crazyae:portable_cell_2gb	2GB  Portable Item Cell		recipe crafting_shapeless×1 [crazyae:portable_cell_2gb]
+item	crazyae:portable_cell_32gb	32GB  Portable Item Cell		recipe crafting_shapeless×1 [crazyae:portable_cell_32gb]
+item	crazyae:portable_cell_4mb	4MB  Portable Item Cell		recipe crafting_shapeless×1 [crazyae:portable_cell_4mb]
+item	crazyae:portable_cell_64mb	64MB  Portable Item Cell		recipe crafting_shapeless×1 [crazyae:portable_cell_64mb]
+item	crazyae:portable_cell_8gb	8GB  Portable Item Cell		recipe crafting_shapeless×1 [crazyae:portable_cell_8gb]
+item	crazyae:quantum_cpu	ME Quantum CPU		recipe crafting_shaped×1 [crazyae:quantum_cpu]; mined crazyae:quantum_cpu
+item	crazyae:quantum_energy_cell	Quantum Energy Cell		recipe crafting_shaped×1 [crazyae:quantum_energy_cell]; mined crazyae:quantum_energy_cell
+item	crazyae:quantum_processor	Quantum Processor		recipe ae2:inscriber×1 [crazyae:quantum_processor]	36: crazyae:1024x_crafting_accelerator, crazyae:1048576x_crafting_accelerator (+34)
+item	crazyae:quantum_solar_panel	ME Quantum Solar Panel		recipe crafting_shaped×1 [crazyae:quantum_solar_panel]; mined crazyae:quantum_solar_panel
+item	crazyae:stacks_card	Stacks Card		recipe crafting_shaped×1 [crazyae:stacks_card]	1: crazyae:perfect_interface_from_perfect_interface
+item	crazyae:storage_cell_component_128gb	128GB  ME Storage Component		recipe crafting_shaped×1 [crazyae:storage_cell_component_128gb]	3: crazyae:128gb_crafting_storage, crazyae:item_cell_128gb (+1)
+item	crazyae:storage_cell_component_16mb	16MB  ME Storage Component		recipe crafting_shaped×1 [crazyae:storage_cell_component_16mb]	4: crazyae:16mb_crafting_storage, crazyae:item_cell_16mb (+2)
+item	crazyae:storage_cell_component_1gb	1GB  ME Storage Component		recipe crafting_shaped×1 [crazyae:storage_cell_component_1gb]	4: crazyae:1gb_crafting_storage, crazyae:item_cell_1gb (+2)
+item	crazyae:storage_cell_component_1mb	1MB  ME Storage Component		recipe crafting_shaped×1 [crazyae:storage_cell_component_1mb]	5: crazyae:1mb_crafting_storage, crazyae:advanced_speed_card (+3)
+item	crazyae:storage_cell_component_256mb	256MB  ME Storage Component		recipe crafting_shaped×1 [crazyae:storage_cell_component_256mb]	4: crazyae:256mb_crafting_storage, crazyae:item_cell_256mb (+2)
+item	crazyae:storage_cell_component_2gb	2GB  ME Storage Component		recipe crafting_shaped×1 [crazyae:storage_cell_component_2gb]	4: crazyae:2gb_crafting_storage, crazyae:item_cell_2gb (+2)
+item	crazyae:storage_cell_component_32gb	32GB  ME Storage Component		recipe crafting_shaped×1 [crazyae:storage_cell_component_32gb]	4: crazyae:32gb_crafting_storage, crazyae:item_cell_32gb (+2)
+item	crazyae:storage_cell_component_4mb	4MB  ME Storage Component		recipe crafting_shaped×1 [crazyae:storage_cell_component_4mb]	4: crazyae:4mb_crafting_storage, crazyae:item_cell_4mb (+2)
+item	crazyae:storage_cell_component_64mb	64MB  ME Storage Component		recipe crafting_shaped×1 [crazyae:storage_cell_component_64mb]	4: crazyae:64mb_crafting_storage, crazyae:item_cell_64mb (+2)
+item	crazyae:storage_cell_component_8gb	8GB  ME Storage Component		recipe crafting_shaped×1 [crazyae:storage_cell_component_8gb]	4: crazyae:8gb_crafting_storage, crazyae:item_cell_8gb (+2)
+item	crazyae:throughput_conversion_monitor	ME Throughput Conversion Monitor		recipe crafting_shapeless×1 [crazyae:throughput_conversion_monitor]
+item	crazyae:throughput_storage_monitor	ME Throughput Storage Monitor		recipe crafting_shapeless×1 [crazyae:throughput_storage_monitor]
+item	crazyae:trashcan_fluids	Fluid Trash Can		recipe crafting_shapeless×1 [crazyae:trashcan_fluids]; mined crazyae:trashcan_fluids
+item	crazyae:trashcan_items	Item Trash Can		recipe crafting_shaped×1 [crazyae:trashcan_items]; mined crazyae:trashcan_items	1: crazyae:trashcan_fluids

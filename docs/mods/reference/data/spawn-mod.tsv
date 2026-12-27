@@ -1,0 +1,316 @@
+kind	id	name	stats	obtain	used_in
+biome	spawn:ant_gardens	Ant Gardens	temperature 0.8	in excessive_utilities:quantum_quarry, minecraft:overworld	84 spawn rows
+biome	spawn:cold_island	Cold Island	temperature 0.8	in excessive_utilities:quantum_quarry, minecraft:overworld	65 spawn rows
+biome	spawn:deep_warm_ocean	Deep Warm Ocean	temperature 0.5	in excessive_utilities:quantum_quarry, minecraft:overworld	89 spawn rows
+biome	spawn:dodo_island	Dodo Island	temperature 0.8	in excessive_utilities:quantum_quarry, minecraft:overworld	65 spawn rows
+biome	spawn:rocky_shore	Rocky Shore	temperature 0.8	in excessive_utilities:quantum_quarry, minecraft:overworld	82 spawn rows
+biome	spawn:sandy_island	Sandy Island	temperature 0.8	in excessive_utilities:quantum_quarry, minecraft:overworld	68 spawn rows
+biome	spawn:seagrass_meadow	Seagrass Meadow	temperature 0.5	in excessive_utilities:quantum_quarry, minecraft:overworld	91 spawn rows
+biome	spawn:tide_pool	Tide Pool	temperature 0.8	in excessive_utilities:quantum_quarry, minecraft:overworld	67 spawn rows
+biome	spawn:tropical_island	Tropical Island	temperature 0.8	in excessive_utilities:quantum_quarry, minecraft:overworld	67 spawn rows
+biome	spawn:volcanic_island	Volcanic Island	temperature 0.8	in excessive_utilities:quantum_quarry, minecraft:overworld	66 spawn rows
+block	spawn:date_sapling	Date Sapling	hardness 0
+block	spawn:date_wall_hanging_sign	Date Hanging Sign	hardness 1
+block	spawn:date_wall_sign	Date Sign	hardness 1
+block	spawn:dead_heart_coral_wall_fan	block.spawn.dead_heart_coral_wall_fan	hardness 0
+block	spawn:dead_reed_coral_wall_fan	block.spawn.dead_reed_coral_wall_fan	hardness 0
+block	spawn:dead_spike_coral_wall_fan	block.spawn.dead_spike_coral_wall_fan	hardness 0
+block	spawn:dead_thorn_coral_wall_fan	block.spawn.dead_thorn_coral_wall_fan	hardness 0
+block	spawn:dead_wax_coral_wall_fan	block.spawn.dead_wax_coral_wall_fan	hardness 0
+block	spawn:heart_coral_wall_fan	block.spawn.heart_coral_wall_fan	hardness 0
+block	spawn:potted_date_sapling	Potted Date Sapling	hardness 0
+block	spawn:potted_sweet_berry_bush	Potted Sweet Berries	hardness 1.5
+block	spawn:reed_coral_wall_fan	block.spawn.reed_coral_wall_fan	hardness 0
+block	spawn:rotten_wall_hanging_sign	Rotten Hanging Sign	hardness 1
+block	spawn:rotten_wall_sign	Rotten Sign	hardness 1
+block	spawn:spike_coral_wall_fan	block.spawn.spike_coral_wall_fan	hardness 0
+block	spawn:sunflower_plant	block.spawn.sunflower_plant	hardness 0
+block	spawn:thorn_coral_wall_fan	block.spawn.thorn_coral_wall_fan	hardness 0
+block	spawn:trimmed_seagrass	Trimmed Seagrass	hardness 0
+block	spawn:wax_coral_wall_fan	block.spawn.wax_coral_wall_fan	hardness 0
+entity	spawn:angler_fish	Angler Fish	water_ambient, health 16, damage 10		loot spawn:entities/angler_fish
+entity	spawn:ant	Ant	creature, health 10, damage 3	placed in spawn:ant_mount/ant_mount_bottom, spawn:ant_mount/ant_mount_bottom_2, spawn:ant_mount/ant_mount_top (+1)
+entity	spawn:barbed	Barbed	monster, health 20, damage 2	spawns in 6 biomes: minecraft:deep_lukewarm_ocean, minecraft:lukewarm_ocean, minecraft:warm_ocean (+3)	loot spawn:entities/barbed
+entity	spawn:barracuda	Barracuda	water_creature, health 16, damage 8	spawns in 2 biomes: minecraft:deep_lukewarm_ocean, spawn:deep_warm_ocean
+entity	spawn:blenny	Blenny	water_ambient, health 3		loot spawn:entities/blenny
+entity	spawn:bluefish	Bluefish	water_ambient, health 5, damage 1	spawns in 3 biomes: minecraft:cold_ocean, minecraft:deep_ocean, minecraft:ocean	loot spawn:entities/bluefish
+entity	spawn:booby	Booby	creature, health 10, damage 2		loot spawn:entities/booby
+entity	spawn:clam	Clam	spawn_water_decoration, health 10, armor 5
+entity	spawn:coastal_crab	Coastal Crab	water_creature, health 8, armor 8	spawns in 8 biomes: minecraft:beach, minecraft:cold_ocean, minecraft:frozen_ocean (+5)
+entity	spawn:dodo	Dodo	creature, health 10		loot spawn:entities/dodo
+entity	spawn:firekeeper	Firekeeper	monster, health 60, damage 8, armor 5		loot spawn:entities/firekeeper
+entity	spawn:flukeshroom	Flukeshroom	spawn_flukeshrooms, health 30	spawns in 1 biomes: minecraft:mushroom_fields	loot spawn:entities/flukeshroom
+entity	spawn:hamster	Hamster	creature, health 6, damage 1	spawns in 3 biomes: minecraft:meadow, minecraft:plains, minecraft:sunflower_plains
+entity	spawn:herring	Herring	water_ambient, health 2	spawns in 5 biomes: minecraft:deep_lukewarm_ocean, minecraft:deep_ocean, minecraft:lukewarm_ocean (+2)	loot spawn:entities/herring
+entity	spawn:iguana	Iguana	creature, health 16, damage 4
+entity	spawn:marine_iguana	Marine Iguana	creature, health 16, damage 4
+entity	spawn:octopus	Octopus	water_creature, health 20	spawns in 14 biomes: biomeswevegone:dead_sea, biomeswevegone:lush_stacks, minecraft:cold_ocean (+11)
+entity	spawn:pilot_fish	Pilot Fish	water_ambient, health 4		loot spawn:entities/pilot_fish
+entity	spawn:sea_cow	Sea Cow	water_creature, health 30	spawns in 1 biomes: spawn:seagrass_meadow	loot spawn:entities/sea_cow
+entity	spawn:seahorse	Seahorse	water_ambient, health 4	spawns in 2 biomes: minecraft:warm_ocean, spawn:seagrass_meadow
+entity	spawn:seal	Seal	creature, health 16, damage 3	spawns in 1 biomes: minecraft:frozen_ocean
+entity	spawn:snail	Snail	creature, health 12	spawns in 57 biomes: ars_elemental:blazing_forest, ars_elemental:cascading_forest, ars_elemental:flashing_forest (+54)
+entity	spawn:spider_crab	Spider Crab	monster, health 16, damage 2	spawns in 4 biomes: minecraft:cold_ocean, minecraft:frozen_ocean, spawn:cold_island (+1)	loot spawn:entities/spider_crab
+entity	spawn:stickbug	Stickbug	creature, health 4		loot spawn:entities/stickbug
+entity	spawn:stranded	Stranded	misc, health 80, damage 15		loot spawn:entities/stranded
+entity	spawn:sunfish	Sunfish	water_creature, health 6	spawns in 3 biomes: minecraft:cold_ocean, minecraft:deep_lukewarm_ocean, minecraft:lukewarm_ocean
+entity	spawn:tuna	Tuna	water_creature, health 15, damage 3	spawns in 1 biomes: minecraft:deep_ocean	loot spawn:entities/tuna
+entity	spawn:tuna_egg	Tuna Egg	misc, health 10
+entity-other	spawn:barb	Barb	misc
+entity-other	spawn:bird_egg	Egg	misc
+entity-other	spawn:boat	Boat	misc
+entity-other	spawn:chest_boat	Boat with Chest	misc
+entity-other	spawn:crab_bubble	Bubble	misc
+entity-other	spawn:frozen_crab_bubble	Frozen Bubble	misc
+entity-other	spawn:melon_seed	Melon Seed	misc
+entity-other	spawn:sneezed_salt	Sneezed Salt	misc
+item	spawn:algal_reefstone	Algal Reefstone		recipe crafting_shapeless×1 [spawn:algal_reefstone]; mined spawn:algal_reefstone	6: spawn:algal_reefstone_slab, spawn:algal_reefstone_slab_from_algal_reefstone_stonecutting (+4)
+item	spawn:algal_reefstone_slab	Algal Reefstone Slab		recipe crafting_shaped×1, stonecutting×1 [spawn:algal_reefstone_slab (+1)]; mined spawn:algal_reefstone_slab
+item	spawn:algal_reefstone_stairs	Algal Reefstone Stairs		recipe crafting_shaped×1, stonecutting×1 [spawn:algal_reefstone_stairs (+1)]; mined spawn:algal_reefstone_stairs
+item	spawn:algal_reefstone_wall	Algal Reefstone Wall		recipe crafting_shaped×1, stonecutting×1 [spawn:algal_reefstone_wall (+1)]; mined spawn:algal_reefstone_wall
+item	spawn:algal_sand	Algal Sand		mined spawn:algal_sand
+item	spawn:angler_fish	Angler Fish	nutrition 2, saturation 0.4	loot dungeons_arise:chests/illager_corsair/illager_corsair_supply, dungeons_arise:chests/illager_galley/illager_galley_supply, dungeons_arise:chests/monastery/monastery_barrels (+6)
+item	spawn:angler_fish_bucket	Bucket of Angler Fish
+item	spawn:angler_fish_spawn_egg	Angler Fish Spawn Egg
+item	spawn:ant_farm	Ant Farm		recipe crafting_shaped×1 [spawn:ant_farm]; mined spawn:ant_farm
+item	spawn:ant_mound	Ant Mound
+item	spawn:ant_pupa	Ant Pupa		loot spawn:archaeology/ant_mount_epic, spawn:archaeology/ant_mount_rare, spawn:chests/ant_mount_rare	1: spawn:ant_farm
+item	spawn:ant_spawn_egg	Ant Spawn Egg
+item	spawn:anthill	Anthill		mined spawn:anthill
+item	spawn:baby_flukeshroom_bucket	Bucket of Baby Flukeshroom
+item	spawn:baby_sea_cow_bucket	Bucket of Baby Sea Cow
+item	spawn:baby_seal_bucket	Bucket of Baby Seal
+item	spawn:baby_sunfish_bucket	Bucket of Baby Sunfish
+item	spawn:barbed_spawn_egg	Barbed Spawn Egg
+item	spawn:barnacle	Barnacle		mined spawn:barnacle; loot spawn:archaeology/coastal_crab_sand, spawn:archaeology/item_in_a_bottle_beach, spawn:entities/stranded
+item	spawn:barnacle_cluster	Barnacle Cluster		mined spawn:barnacle_cluster
+item	spawn:barracuda_spawn_egg	Barracuda Spawn Egg
+item	spawn:big_sea_pickle	Big Sea Pickle		recipe crafting_shaped×1 [spawn:big_sea_pickle]; mined spawn:big_sea_pickle; loot spawn:archaeology/sea_cow_common	1: spawn:sea_pickle_from_big_sea_pickle
+item	spawn:big_snail_shell	Big Snail Shell		recipe crafting_shaped×1 [spawn:big_snail_shell]; mined spawn:big_snail_shell	1: spawn:snail_shell_from_big_snail_shell
+item	spawn:blasted_sand	Blasted Sand		mined spawn:blasted_sand	2: spawn:blasted_sandstone, spawn:tnt_from_blasted_sand
+item	spawn:blasted_sandstone	Blasted Sandstone		recipe crafting_shaped×1 [spawn:blasted_sandstone]; mined spawn:blasted_sandstone	11: spawn:blasted_sandstone_slab, spawn:blasted_sandstone_slab_from_blasted_sandstone_stonecutting (+9)
+item	spawn:blasted_sandstone_slab	Blasted Sandstone Slab		recipe crafting_shaped×1, stonecutting×1 [spawn:blasted_sandstone_slab (+1)]; mined spawn:blasted_sandstone_slab	1: spawn:chiseled_blasted_sandstone
+item	spawn:blasted_sandstone_stairs	Blasted Sandstone Stairs		recipe crafting_shaped×1, stonecutting×1 [spawn:blasted_sandstone_stairs (+1)]; mined spawn:blasted_sandstone_stairs
+item	spawn:blasted_sandstone_wall	Blasted Sandstone Wall		recipe crafting_shaped×1, stonecutting×1 [spawn:blasted_sandstone_wall (+1)]; mined spawn:blasted_sandstone_wall
+item	spawn:blenny_bucket	Bucket of Blenny
+item	spawn:blenny_spawn_egg	Blenny Spawn Egg
+item	spawn:blue_footed_boots	Blue Footed Boots	durability 325, neoforge:swim_speed +0.1 feet, step_height +0.5 feet, armor +2 feet, epicfight_poise:poise +8 feet	recipe crafting_shaped×1 [spawn:blue_footed_boots]
+item	spawn:bluefish	Bluefish	nutrition 3, saturation 1.2	loot spawn:entities/bluefish	5: ars_unification:cut/spawn/cutting/bluefish, spawn:cooked_bluefish (+3)
+item	spawn:bluefish_bucket	Bucket of Bluefish
+item	spawn:bluefish_roll	Bluefish Roll	nutrition 7, saturation 8.4	recipe crafting_shapeless×1 [spawn:bluefish_roll]
+item	spawn:bluefish_slice	Bluefish Slice	nutrition 1, saturation 0.2	recipe ars_unification:cut×1, farmersdelight:cutting×1 [ars_unification:cut/spawn/cutting/bluefish (+1)]	4: spawn:bluefish_roll, spawn:cooked_bluefish_slice (+2)
+item	spawn:bluefish_spawn_egg	Bluefish Spawn Egg
+item	spawn:booby_egg	Booby Egg			60: arsdelight:cooking/source_berry_cupcake, biomeswevegone:blooming_oddion (+58)
+item	spawn:booby_egg_shard	Booby Egg Shard		loot spawn:entities/booby_egg	2: spawn:blue_dye_from_booby_egg_shard, spawn:blue_footed_boots
+item	spawn:booby_spawn_egg	Booby Spawn Egg
+item	spawn:broad_grass	Broad Grass		mined spawn:broad_grass
+item	spawn:canned_herring	Canned Herring	durability 8, nutrition 3, saturation 1.8	recipe crafting_shaped×1 [spawn:canned_herring]
+item	spawn:captured_octopus	Captured Octopus		loot spawn:archaeology/item_in_a_bottle_beach
+item	spawn:casting_net	Casting Net		recipe crafting_shaped×1 [spawn:casting_net]
+item	spawn:chiseled_blasted_sandstone	Chiseled Blasted Sandstone		recipe crafting_shaped×1, stonecutting×1 [spawn:chiseled_blasted_sandstone (+1)]; mined spawn:chiseled_blasted_sandstone	2: spawn:blasted_sandstone_slab, spawn:blasted_sandstone_stairs
+item	spawn:clam	Clam			4: spawn:cooked_clam, spawn:cooked_clam_from_campfire_cooking (+2)
+item	spawn:clam_case_purple	Purple Clam Case		recipe crafting_shaped×1 [spawn:clam_case_purple]; mined spawn:clam_case_purple
+item	spawn:clam_case_red	Red Clam Case		recipe crafting_shaped×1 [spawn:clam_case_red]; mined spawn:clam_case_red
+item	spawn:clam_case_white	White Clam Case		recipe crafting_shaped×1 [spawn:clam_case_white]; mined spawn:clam_case_white
+item	spawn:clam_case_yellow	Yellow Clam Case		recipe crafting_shaped×1 [spawn:clam_case_yellow]; mined spawn:clam_case_yellow
+item	spawn:clam_chowder	Clam Chowder	nutrition 8, saturation 12.8	recipe crafting_shapeless×1, farmersdelight:cooking×1 [spawn:clam_chowder_fd (+1)]	2: ars_unification:crush/oritech/pulverizer/biobasic, not_enough_glyphs:glyph_feed
+item	spawn:clam_spawn_egg	Clam Spawn Egg
+item	spawn:coastal_crab_bucket	Bucket of Coastal Crab			1: spawn:cooking/crab_boil_block
+item	spawn:coastal_crab_claw	Coastal Crab Claw		loot spawn:archaeology/coastal_crab_sand
+item	spawn:coastal_crab_spawn_egg	Coastal Crab Spawn Egg
+item	spawn:cooked_bluefish	Cooked Bluefish	nutrition 6, saturation 9.6	recipe campfire_cooking×1, smelting×1, smoking×1 [spawn:cooked_bluefish (+2)]	2: ars_unification:cut/spawn/cutting/cooked_bluefish, spawn:cutting/cooked_bluefish
+item	spawn:cooked_bluefish_slice	Cooked Bluefish Slice	nutrition 3, saturation 3	recipe ars_unification:cut×1, campfire_cooking×1, farmersdelight:cutting×1, smelting×1 (+1) [ars_unification:cut/spawn/cutting/cooked_bluefish (+4)]
+item	spawn:cooked_clam	Cooked Clam	nutrition 3, saturation 3	recipe campfire_cooking×1, smelting×1, smoking×1 [spawn:cooked_clam (+2)]	3: spawn:clam_chowder_fd, spawn:cooking/clam_chowder (+1)
+item	spawn:cooked_dodo	Cooked Dodo	nutrition 20, saturation 56	recipe campfire_cooking×1, smelting×1, smoking×1 [spawn:cooked_dodo (+2)]
+item	spawn:cooked_herring	Cooked Herring	nutrition 4, saturation 4	recipe campfire_cooking×1, smelting×1, smoking×1 [spawn:cooked_herring (+2)]; loot dungeons_arise:chests/illager_corsair/illager_corsair_supply, dungeons_arise:chests/illager_galley/illager_galley_supply, dungeons_arise:chests/monastery/monastery_barrels (+5)	2: ars_unification:cut/spawn/cutting/cooked_herring, spawn:cutting/cooked_herring
+item	spawn:cooked_herring_slice	Cooked Herring Slice	nutrition 2, saturation 1.2	recipe ars_unification:cut×1, campfire_cooking×1, farmersdelight:cutting×1, smelting×1 (+1) [ars_unification:cut/spawn/cutting/cooked_herring (+4)]	1: spawn:canned_herring
+item	spawn:cooked_tuna_chunk	Cooked Tuna Chunk	nutrition 6, saturation 9.6	recipe campfire_cooking×1, smelting×1, smoking×1 [spawn:cooked_tuna_chunk (+2)]; loot dungeons_arise:chests/illager_corsair/illager_corsair_supply, dungeons_arise:chests/illager_galley/illager_galley_supply, dungeons_arise:chests/monastery/monastery_barrels (+5)	3: ars_unification:cut/spawn/cutting/cooked_tuna_chunk, spawn:cutting/cooked_tuna_chunk (+1)
+item	spawn:cooked_tuna_slice	Cooked Tuna Slice	nutrition 4, saturation 4	recipe ars_unification:cut×1, campfire_cooking×1, farmersdelight:cutting×1, smelting×1 (+1) [ars_unification:cut/spawn/cutting/cooked_tuna_chunk (+4)]
+item	spawn:crab_boil	Bowl of Crab Boil	nutrition 7, saturation 9.8		2: ars_unification:crush/oritech/pulverizer/biobasic, not_enough_glyphs:glyph_feed
+item	spawn:crab_boil_block	Crab Boil		recipe farmersdelight:cooking×1 [spawn:cooking/crab_boil_block]; mined spawn:crab_boil_block
+item	spawn:cracked_rotten_planks	Cracked Rotten Planks		recipe farmersdelight:cutting×1 [spawn:cutting/rotten_planks]; mined spawn:cracked_rotten_planks
+item	spawn:crown_pottery_sherd	Crown Pottery Sherd		loot alshanex_familiars:chests/origin_island/sub_tables/brush, spawn:archaeology/ant_mount_epic
+item	spawn:cut_blasted_sandstone	Cut Blasted Sandstone		recipe crafting_shaped×1, stonecutting×1 [spawn:cut_blasted_sandstone (+1)]; mined spawn:cut_blasted_sandstone	3: spawn:blasted_sandstone_stairs, spawn:cut_blasted_sandstone_slab (+1)
+item	spawn:cut_blasted_sandstone_slab	Cut Blasted Sandstone Slab		recipe crafting_shaped×1, stonecutting×2 [spawn:cut_blasted_sandstone_slab (+2)]; mined spawn:cut_blasted_sandstone_slab
+item	spawn:dangling_date_leaves	Dangling Date Leaves		mined spawn:dangling_date_leaves	1: create_shimmer:mixing/shimmer_from_glowing_berries
+item	spawn:date_bunch	Date Bunch		mined spawn:date_bunch
+item	spawn:date_button	Date Button		recipe crafting_shapeless×1, create:cutting×1 [create:cutting/runtime_generated/compat/spawn/date_planks_to_date_button (+1)]; mined spawn:date_button	1: spawn:salvaging/date_furniture
+item	spawn:date_chest_raft	Date Raft with Chest		recipe crafting_shapeless×1 [spawn:date_chest_raft]	2: ars_unification:cut/spawn/salvaging/date_chest_raft, spawn:salvaging/date_chest_raft
+item	spawn:date_cookie	Date Cookie	nutrition 2, saturation 1.2	recipe crafting_shaped×1 [spawn:date_cookie]
+item	spawn:date_door	Date Door		recipe crafting_shaped×1, create:cutting×1 [create:cutting/runtime_generated/compat/spawn/date_planks_to_date_door (+1)]; mined spawn:date_door	2: ars_unification:cut/spawn/salvaging/date_furniture, spawn:salvaging/date_furniture
+item	spawn:date_fence	Date Fence		recipe crafting_shaped×1, create:cutting×1 [create:cutting/runtime_generated/compat/spawn/date_planks_to_date_fence (+1)]; mined spawn:date_fence	5: alchemistry:dissolver/fences/wooden, ars_unification:cut/mekanism/sawing/fences (+3)
+item	spawn:date_fence_gate	Date Fence Gate		recipe crafting_shaped×1, create:cutting×1 [create:cutting/runtime_generated/compat/spawn/date_planks_to_date_fence_gate (+1)]; mined spawn:date_fence_gate	4: alchemistry:dissolver/fence_gates/wooden, ars_unification:cut/spawn/salvaging/date_furniture (+2)
+item	spawn:date_hanging_sign	Date Hanging Sign		recipe crafting_shaped×1 [spawn:date_hanging_sign]; mined spawn:date_hanging_sign	2: ars_unification:cut/spawn/salvaging/date_furniture, spawn:salvaging/date_furniture
+item	spawn:date_leaves	Date Leaves		mined spawn:date_leaves	1: create_shimmer:mixing/shimmer_from_glowing_berries
+item	spawn:date_log	Date Log		mined spawn:date_log	3: ars_unification:cut/spawn/cutting/date_log, create:cutting/runtime_generated/compat/spawn/date_log_to_stripped_date_log (+1)
+item	spawn:date_planks	Date Planks		recipe ars_unification:cut×1, crafting_shapeless×1, create:cutting×1, farmersdelight:cutting×1 [ars_unification:cut/spawn/salvaging/date_furniture (+3)]; mined spawn:date_planks	19: create:cutting/runtime_generated/compat/spawn/date_planks_to_date_button, create:cutting/runtime_generated/compat/spawn/date_planks_to_date_door (+17)
+item	spawn:date_pressure_plate	Date Pressure Plate		recipe crafting_shaped×1, create:cutting×1 [create:cutting/runtime_generated/compat/spawn/date_planks_to_date_pressure_plate (+1)]; mined spawn:date_pressure_plate	2: ars_unification:cut/spawn/salvaging/date_furniture, spawn:salvaging/date_furniture
+item	spawn:date_raft	Date Raft		recipe ars_unification:cut×1, crafting_shaped×1, farmersdelight:cutting×1 [ars_unification:cut/spawn/salvaging/date_chest_raft (+2)]	3: ars_unification:cut/spawn/salvaging/date_furniture, spawn:date_chest_raft (+1)
+item	spawn:date_seed	Date Seed		recipe crafting_shapeless×1 [spawn:date_seed]; mined spawn:date_sapling, spawn:potted_date_sapling	2: ars_unification:crush/oritech/pulverizer/biobasic, create_shimmer:mixing/shimmer_from_glowing_berries
+item	spawn:date_sign	Date Sign		recipe crafting_shaped×1, create:cutting×1 [create:cutting/runtime_generated/compat/spawn/date_planks_to_date_sign (+1)]; mined spawn:date_sign	1: spawn:salvaging/date_furniture
+item	spawn:date_slab	Date Slab		recipe crafting_shaped×1, create:cutting×1 [create:cutting/runtime_generated/compat/spawn/date_planks_to_date_slab (+1)]; mined spawn:date_slab
+item	spawn:date_stairs	Date Stairs		recipe crafting_shaped×1, create:cutting×1 [create:cutting/runtime_generated/compat/spawn/date_planks_to_date_stairs (+1)]; mined spawn:date_stairs
+item	spawn:date_trapdoor	Date Trapdoor		recipe crafting_shaped×1, create:cutting×1 [create:cutting/runtime_generated/compat/spawn/date_planks_to_date_trapdoor (+1)]; mined spawn:date_trapdoor	2: ars_unification:cut/spawn/salvaging/date_furniture, spawn:salvaging/date_furniture
+item	spawn:dates	Dates	nutrition 3, saturation 2.4	mined spawn:date_bunch; loot spawn:archaeology/item_in_a_bottle_beach, spawn:archaeology/item_in_a_bottle_ocean	2: spawn:date_cookie, spawn:date_seed
+item	spawn:dead_heart_coral	Dead Heart Coral		mined spawn:dead_heart_coral
+item	spawn:dead_heart_coral_block	Dead Heart Coral Block		mined spawn:dead_heart_coral_block, spawn:heart_coral_block
+item	spawn:dead_heart_coral_fan	Dead Heart Coral Fan		mined spawn:dead_heart_coral_fan
+item	spawn:dead_reed_coral	Dead Reed Coral		mined spawn:dead_reed_coral
+item	spawn:dead_reed_coral_block	Dead Reed Coral Block		mined spawn:dead_reed_coral_block, spawn:reed_coral_block
+item	spawn:dead_reed_coral_fan	Dead Reed Coral Fan		mined spawn:dead_reed_coral_fan
+item	spawn:dead_sea_star	Dead Sea Star		mined spawn:dead_sea_star; loot spawn:entities/stranded	1: spawn:bone_meal_from_dead_sea_star
+item	spawn:dead_sea_urchin	Dead Sea Urchin		mined spawn:dead_sea_urchin; loot spawn:entities/barbed	1: spawn:bone_meal_from_dead_sea_urchin
+item	spawn:dead_spike_coral	Dead Spike Coral		mined spawn:dead_spike_coral
+item	spawn:dead_spike_coral_block	Dead Spike Coral Block		mined spawn:dead_spike_coral_block, spawn:spike_coral_block
+item	spawn:dead_spike_coral_fan	Dead Spike Coral Fan		mined spawn:dead_spike_coral_fan
+item	spawn:dead_thorn_coral	Dead Thorn Coral		mined spawn:dead_thorn_coral
+item	spawn:dead_thorn_coral_block	Dead Thorn Coral Block		mined spawn:dead_thorn_coral_block, spawn:thorn_coral_block
+item	spawn:dead_thorn_coral_fan	Dead Thorn Coral Fan		mined spawn:dead_thorn_coral_fan
+item	spawn:dead_wax_coral	Dead Wax Coral		mined spawn:dead_wax_coral
+item	spawn:dead_wax_coral_block	Dead Wax Coral Block		mined spawn:dead_wax_coral_block, spawn:wax_coral_block
+item	spawn:dead_wax_coral_fan	Dead Wax Coral Fan		mined spawn:dead_wax_coral_fan
+item	spawn:dodo	Raw Dodo	nutrition 3, saturation 2.4	loot spawn:entities/dodo	3: spawn:cooked_dodo, spawn:cooked_dodo_from_campfire_cooking (+1)
+item	spawn:dodo_spawn_egg	Dodo Spawn Egg
+item	spawn:dodo_translator	Dodo Translator
+item	spawn:dried_hamster	Dried Hamster		mined spawn:dried_hamster
+item	spawn:escargot	Escargot	nutrition 4, saturation 6.4	recipe crafting_shaped×1 [spawn:escargot]
+item	spawn:fall_dragon_reeds	Fall Dragon Reeds		mined spawn:fall_dragon_reeds
+item	spawn:fallen_leaves	Fallen Leaves		mined spawn:fallen_leaves; loot spawn:archaeology/ant_mount_common
+item	spawn:firekeeper_spawn_egg	Firekeeper Spawn Egg
+item	spawn:flukeshroom_spawn_egg	Flukeshroom Spawn Egg
+item	spawn:fly_bottle	Bottle of Flies
+item	spawn:ghostly_mucus_block	Ghostly Mucus Block		recipe crafting_shaped×1 [spawn:ghostly_mucus_block]; mined spawn:ghostly_mucus_block
+item	spawn:hamster_spawn_egg	Hamster Spawn Egg
+item	spawn:hamster_wheel	Hamster Wheel		recipe crafting_shaped×1 [spawn:hamster_wheel]; mined spawn:hamster_wheel
+item	spawn:hazy_algae_block	Hazy Algae Block		mined spawn:hazy_algae_block
+item	spawn:heart_coral	Heart Coral		mined spawn:heart_coral
+item	spawn:heart_coral_block	Heart Coral Block		mined spawn:heart_coral_block
+item	spawn:heart_coral_fan	Heart Coral Fan		mined spawn:heart_coral_fan
+item	spawn:heart_of_the_sun	Heart of the Sun
+item	spawn:heliostone	Heliostone		mined spawn:heliostone	6: spawn:heliostone_slab, spawn:heliostone_slab_stonecutting (+4)
+item	spawn:heliostone_slab	Heliostone Slab		recipe crafting_shaped×1, stonecutting×1 [spawn:heliostone_slab (+1)]; mined spawn:heliostone_slab
+item	spawn:heliostone_stairs	Heliostone Stairs		recipe crafting_shaped×1, stonecutting×1 [spawn:heliostone_stairs (+1)]; mined spawn:heliostone_stairs
+item	spawn:heliostone_wall	Heliostone Wall		recipe crafting_shaped×1, stonecutting×1 [spawn:heliostone_wall (+1)]; mined spawn:heliostone_wall
+item	spawn:herring	Herring	nutrition 2, saturation 0.8	loot dungeons_arise:chests/illager_corsair/illager_corsair_supply, dungeons_arise:chests/illager_galley/illager_galley_supply, dungeons_arise:chests/monastery/monastery_barrels (+6)	5: ars_unification:cut/spawn/cutting/herring, spawn:cooked_herring (+3)
+item	spawn:herring_bucket	Bucket of Herring
+item	spawn:herring_roll	Herring Roll	nutrition 8, saturation 11.2	recipe crafting_shapeless×1 [spawn:herring_roll]
+item	spawn:herring_slice	Herring Slice	nutrition 1, saturation 0.2	recipe ars_unification:cut×1, farmersdelight:cutting×1 [ars_unification:cut/spawn/cutting/herring (+1)]	4: spawn:cooked_herring_slice, spawn:cooked_herring_slice_from_campfire_cooking (+2)
+item	spawn:herring_spawn_egg	Herring Spawn Egg
+item	spawn:iguana_egg	Iguana Egg		mined spawn:iguana_egg	60: arsdelight:cooking/source_berry_cupcake, biomeswevegone:blooming_oddion (+58)
+item	spawn:iguana_spawn_egg	Iguana Spawn Egg
+item	spawn:item_in_a_bottle	Item In a Bottle
+item	spawn:magmatic_splatter	Magmatic Splatter		mined spawn:magmatic_splatter
+item	spawn:marine_iguana_egg	Marine Iguana Egg		mined spawn:marine_iguana_egg	60: arsdelight:cooking/source_berry_cupcake, biomeswevegone:blooming_oddion (+58)
+item	spawn:marine_iguana_spawn_egg	Marine Iguana Spawn Egg
+item	spawn:moonstone	Moonstone		mined spawn:moonstone
+item	spawn:moray_crevice	Moray Crevice		mined spawn:moray_crevice
+item	spawn:mucus	Mucus		recipe crafting_shapeless×1 [spawn:mucus]; mined spawn:mucus	3: spawn:escargot, spawn:mucus_block (+1)
+item	spawn:mucus_block	Mucus Block		recipe crafting_shaped×1 [spawn:mucus_block]; mined spawn:mucus_block	2: spawn:ghostly_mucus_block, spawn:mucus
+item	spawn:music_disc_barbaric	Music Disc		loot dungeons_arise:chests/mines_treasure_small, dungeons_arise:chests/mining_system/mining_system_barrels, dungeons_arise:chests/mushroom_mines/mushroom_mines_ores (+3)	6: ars_technica:blank_disc, eternal_starlight:ether_conversion/music_disc (+4)
+item	spawn:music_disc_dally	Music Disc		loot dungeons_arise:chests/mines_treasure_small, dungeons_arise:chests/mining_system/mining_system_barrels, dungeons_arise:chests/mushroom_mines/mushroom_mines_ores (+4)	6: ars_technica:blank_disc, eternal_starlight:ether_conversion/music_disc (+4)
+item	spawn:music_disc_jammed	Music Disc		loot dungeons_arise:chests/mines_treasure_small, dungeons_arise:chests/mining_system/mining_system_barrels, dungeons_arise:chests/mushroom_mines/mushroom_mines_ores (+3)	6: ars_technica:blank_disc, eternal_starlight:ether_conversion/music_disc (+4)
+item	spawn:music_disc_rain	Music Disc		loot dungeons_arise:chests/mines_treasure_small, dungeons_arise:chests/mining_system/mining_system_barrels, dungeons_arise:chests/mushroom_mines/mushroom_mines_ores (+4)	6: ars_technica:blank_disc, eternal_starlight:ether_conversion/music_disc (+4)
+item	spawn:music_disc_rot	Music Disc		loot dungeons_arise:chests/mines_treasure_small, dungeons_arise:chests/mining_system/mining_system_barrels, dungeons_arise:chests/mushroom_mines/mushroom_mines_ores (+4)	6: ars_technica:blank_disc, eternal_starlight:ether_conversion/music_disc (+4)
+item	spawn:music_disc_water_horse	Music Disc		loot dungeons_arise:chests/mines_treasure_small, dungeons_arise:chests/mining_system/mining_system_barrels, dungeons_arise:chests/mushroom_mines/mushroom_mines_ores (+3)	6: ars_technica:blank_disc, eternal_starlight:ether_conversion/music_disc (+4)
+item	spawn:octoduct	Octoduct		recipe crafting_shaped×1 [spawn:octoduct]; mined spawn:octoduct
+item	spawn:octopus_spawn_egg	Octopus Spawn Egg
+item	spawn:pigment_shifter	Pigment Shifter		recipe crafting_shaped×1 [spawn:pigment_shifter]; mined spawn:pigment_shifter
+item	spawn:pilot_fish_bucket	Bucket of Pilot Fish
+item	spawn:pilot_fish_spawn_egg	Pilot Fish Spawn Egg
+item	spawn:potted_sweet_berries	Potted Sweet Berries		recipe crafting_shapeless×1 [spawn:potted_sweet_berries]
+item	spawn:red_algae	Red Algae		recipe crafting_shapeless×1 [spawn:red_algae_from_red_algae_block]; mined spawn:red_algae	1: spawn:red_algae_block
+item	spawn:red_algae_block	Red Algae Block		recipe crafting_shaped×1 [spawn:red_algae_block]; mined spawn:red_algae_block	3: spawn:algal_reefstone, spawn:red_algae_carpet (+1)
+item	spawn:red_algae_carpet	Red Algae Carpet		recipe crafting_shaped×1 [spawn:red_algae_carpet]; mined spawn:red_algae_carpet
+item	spawn:reed_coral	Reed Coral		mined spawn:reed_coral
+item	spawn:reed_coral_block	Reed Coral Block		mined spawn:reed_coral_block
+item	spawn:reed_coral_fan	Reed Coral Fan		mined spawn:reed_coral_fan
+item	spawn:reefstone	Reefstone		mined spawn:barnacle_cluster, spawn:reefstone	12: spawn:algal_reefstone, spawn:reefstone_slab (+10)
+item	spawn:reefstone_slab	Reefstone Slab		recipe crafting_shaped×1, stonecutting×1 [spawn:reefstone_slab (+1)]; mined spawn:reefstone_slab
+item	spawn:reefstone_stairs	Reefstone Stairs		recipe crafting_shaped×1, stonecutting×1 [spawn:reefstone_stairs (+1)]; mined spawn:reefstone_stairs
+item	spawn:reefstone_tile_slab	Reefstone Tile Slab		recipe crafting_shaped×1, stonecutting×2 [spawn:reefstone_tile_slab (+2)]; mined spawn:reefstone_tile_slab
+item	spawn:reefstone_tile_stairs	Reefstone Tile Stairs		recipe crafting_shaped×1, stonecutting×2 [spawn:reefstone_tile_stairs (+2)]; mined spawn:reefstone_tile_stairs
+item	spawn:reefstone_tile_wall	Reefstone Tile Wall		recipe crafting_shaped×1, stonecutting×2 [spawn:reefstone_tile_wall (+2)]; mined spawn:reefstone_tile_wall
+item	spawn:reefstone_tiles	Reefstone Tiles		recipe crafting_shaped×1, stonecutting×1 [spawn:reefstone_tiles (+1)]; mined spawn:reefstone_tiles	6: spawn:reefstone_tile_slab, spawn:reefstone_tile_slab_from_reefstone_tiles_stonecutting (+4)
+item	spawn:reefstone_wall	Reefstone Wall		recipe crafting_shaped×1, stonecutting×1 [spawn:reefstone_wall (+1)]; mined spawn:reefstone_wall
+item	spawn:roasted_sunflower_seeds	Roasted Sunflower Seeds	nutrition 3, saturation 1.2	recipe campfire_cooking×1, smelting×1, smoking×1 [spawn:roasted_sunflower_seeds (+2)]
+item	spawn:rotten_boat	Rotten Boat		recipe ars_unification:cut×1, crafting_shaped×1, farmersdelight:cutting×1 [ars_unification:cut/spawn/salvaging/rotten_chest_boat (+2)]	3: ars_unification:cut/spawn/salvaging/rotten_furniture, spawn:rotten_chest_boat (+1)
+item	spawn:rotten_button	Rotten Button		recipe crafting_shapeless×1, create:cutting×1 [create:cutting/runtime_generated/compat/spawn/rotten_planks_to_rotten_button (+1)]; mined spawn:rotten_button	1: spawn:salvaging/rotten_furniture
+item	spawn:rotten_chest_boat	Rotten Boat with Chest		recipe crafting_shapeless×1 [spawn:rotten_chest_boat]	2: ars_unification:cut/spawn/salvaging/rotten_chest_boat, spawn:salvaging/rotten_chest_boat
+item	spawn:rotten_door	Rotten Door		recipe crafting_shaped×1, create:cutting×1 [create:cutting/runtime_generated/compat/spawn/rotten_planks_to_rotten_door (+1)]; mined spawn:rotten_door	2: ars_unification:cut/spawn/salvaging/rotten_furniture, spawn:salvaging/rotten_furniture
+item	spawn:rotten_fence	Rotten Fence		recipe crafting_shaped×1, create:cutting×1 [create:cutting/runtime_generated/compat/spawn/rotten_planks_to_rotten_fence (+1)]; mined spawn:rotten_fence	5: alchemistry:dissolver/fences/wooden, ars_unification:cut/mekanism/sawing/fences (+3)
+item	spawn:rotten_fence_gate	Rotten Fence Gate		recipe crafting_shaped×1, create:cutting×1 [create:cutting/runtime_generated/compat/spawn/rotten_planks_to_rotten_fence_gate (+1)]; mined spawn:rotten_fence_gate	4: alchemistry:dissolver/fence_gates/wooden, ars_unification:cut/spawn/salvaging/rotten_furniture (+2)
+item	spawn:rotten_hanging_sign	Rotten Hanging Sign		recipe crafting_shaped×1 [spawn:rotten_hanging_sign]; mined spawn:rotten_hanging_sign	2: ars_unification:cut/spawn/salvaging/rotten_furniture, spawn:salvaging/rotten_furniture
+item	spawn:rotten_log	Rotten Log		mined spawn:rotten_log	4: ars_unification:cut/spawn/cutting/rotten_log, create:cutting/runtime_generated/compat/spawn/rotten_log_to_stripped_rotten_log (+2)
+item	spawn:rotten_log_anthill	Rotten Log Anthill		mined spawn:rotten_log_anthill
+item	spawn:rotten_planks	Rotten Planks		recipe ars_unification:cut×1, crafting_shapeless×1, create:cutting×3, farmersdelight:cutting×1 [ars_unification:cut/spawn/salvaging/rotten_furniture (+5)]; mined spawn:rotten_planks	20: create:cutting/runtime_generated/compat/spawn/rotten_planks_to_rotten_button, create:cutting/runtime_generated/compat/spawn/rotten_planks_to_rotten_door (+18)
+item	spawn:rotten_pressure_plate	Rotten Pressure Plate		recipe crafting_shaped×1, create:cutting×1 [create:cutting/runtime_generated/compat/spawn/rotten_planks_to_rotten_pressure_plate (+1)]; mined spawn:rotten_pressure_plate	2: ars_unification:cut/spawn/salvaging/rotten_furniture, spawn:salvaging/rotten_furniture
+item	spawn:rotten_sign	Rotten Sign		recipe crafting_shaped×1, create:cutting×1 [create:cutting/runtime_generated/compat/spawn/rotten_planks_to_rotten_sign (+1)]; mined spawn:rotten_sign	1: spawn:salvaging/rotten_furniture
+item	spawn:rotten_slab	Rotten Slab		recipe crafting_shaped×1, create:cutting×1 [create:cutting/runtime_generated/compat/spawn/rotten_planks_to_rotten_slab (+1)]; mined spawn:rotten_slab
+item	spawn:rotten_stairs	Rotten Stairs		recipe crafting_shaped×1, create:cutting×1 [create:cutting/runtime_generated/compat/spawn/rotten_planks_to_rotten_stairs (+1)]; mined spawn:rotten_stairs
+item	spawn:rotten_trapdoor	Rotten Trapdoor		recipe crafting_shaped×1, create:cutting×1 [create:cutting/runtime_generated/compat/spawn/rotten_planks_to_rotten_trapdoor (+1)]; mined spawn:rotten_trapdoor	2: ars_unification:cut/spawn/salvaging/rotten_furniture, spawn:salvaging/rotten_furniture
+item	spawn:rotten_wood	Rotten Wood		recipe crafting_shaped×1 [spawn:rotten_wood]; mined spawn:rotten_wood	3: ars_unification:cut/spawn/cutting/rotten_wood, create:cutting/runtime_generated/compat/spawn/rotten_wood_to_stripped_rotten_wood (+1)
+item	spawn:school_pottery_sherd	School Pottery Sherd		loot alshanex_familiars:chests/origin_island/sub_tables/brush, spawn:archaeology/sea_cow_rare
+item	spawn:sea_bunny	Sea Bunny		mined spawn:sea_bunny
+item	spawn:sea_cow_spawn_egg	Sea Cow Spawn Egg
+item	spawn:sea_star	Sea Star		mined spawn:sea_star
+item	spawn:sea_urchin	Sea Urchin		mined spawn:sea_urchin
+item	spawn:seahorse_bucket	Bucket of Seahorse
+item	spawn:seahorse_spawn_egg	Seahorse Spawn Egg
+item	spawn:seal_spawn_egg	Seal Spawn Egg
+item	spawn:shell_fragments	Shell Fragments		recipe crafting_shapeless×1 [spawn:shell_fragments]; loot spawn:archaeology/coastal_crab_sand, spawn:archaeology/item_in_a_bottle_beach, spawn:archaeology/sea_cow_common	7: spawn:bone_meal_from_shell_fragments, spawn:casting_net (+5)
+item	spawn:shell_pottery_sherd	Shell Pottery Sherd		loot alshanex_familiars:chests/origin_island/sub_tables/brush, spawn:archaeology/sea_cow_rare
+item	spawn:short_windswept_grass	Short Windswept Grass		mined spawn:short_windswept_grass, spawn:tall_windswept_grass
+item	spawn:smooth_blasted_sandstone	Smooth Blasted Sandstone		recipe smelting×1 [spawn:smooth_blasted_sandstone]; mined spawn:smooth_blasted_sandstone	4: spawn:smooth_blasted_sandstone_slab, spawn:smooth_blasted_sandstone_slab_from_smooth_blasted_sandstone_stonecutting (+2)
+item	spawn:smooth_blasted_sandstone_slab	Smooth Blasted Sandstone Slab		recipe crafting_shaped×1, stonecutting×1 [spawn:smooth_blasted_sandstone_slab (+1)]; mined spawn:smooth_blasted_sandstone_slab
+item	spawn:smooth_blasted_sandstone_stairs	Smooth Blasted Sandstone Stairs		recipe crafting_shaped×1, stonecutting×1 [spawn:smooth_blasted_sandstone_stairs (+1)]; mined spawn:smooth_blasted_sandstone_stairs
+item	spawn:snail_eggs	Snail Eggs		mined spawn:snail_eggs
+item	spawn:snail_shell	Snail Shell		recipe crafting_shapeless×1 [spawn:snail_shell_from_big_snail_shell]; mined spawn:potted_sweet_berry_bush, spawn:snail_shell	5: spawn:big_snail_shell, spawn:bone_meal_from_snail_shell (+3)
+item	spawn:snail_shell_tile_slab	Snail Shell Tile Slab		recipe crafting_shaped×1, stonecutting×1 [spawn:snail_shell_tile_slab (+1)]; mined spawn:snail_shell_tile_slab
+item	spawn:snail_shell_tile_stairs	Snail Shell Tile Stairs		recipe crafting_shaped×1, stonecutting×1 [spawn:snail_shell_tile_stairs (+1)]; mined spawn:snail_shell_tile_stairs
+item	spawn:snail_shell_tiles	Snail Shell Tiles		recipe crafting_shaped×1 [spawn:snail_shell_tiles]; mined spawn:snail_shell_tiles	4: spawn:snail_shell_tile_slab, spawn:snail_shell_tile_slab_stonecutting (+2)
+item	spawn:snail_spawn_egg	Snail Spawn Egg
+item	spawn:spade_pottery_sherd	Spade Pottery Sherd		loot alshanex_familiars:chests/origin_island/sub_tables/brush, spawn:archaeology/ant_mount_epic
+item	spawn:spawn	Spawn
+item	spawn:spawn_eggs	Spawn Eggs
+item	spawn:spider_crab_spawn_egg	Spider Crab Spawn Egg
+item	spawn:spike_coral	Spike Coral		mined spawn:spike_coral
+item	spawn:spike_coral_block	Spike Coral Block		mined spawn:spike_coral_block
+item	spawn:spike_coral_fan	Spike Coral Fan		mined spawn:spike_coral_fan
+item	spawn:spring_dragon_reeds	Spring Dragon Reeds		mined spawn:spring_dragon_reeds
+item	spawn:steamed_clams	Steamed Clams	nutrition 11, saturation 17.6	recipe crafting_shapeless×1 [spawn:steamed_clams]
+item	spawn:stickbug_spawn_egg	Stickbug Spawn Egg
+item	spawn:stranded_spawn_egg	Stranded Spawn Egg
+item	spawn:stripped_date_log	Stripped Date Log		recipe ars_unification:cut×1, create:cutting×1, farmersdelight:cutting×1 [ars_unification:cut/spawn/cutting/date_log (+2)]; mined spawn:stripped_date_log	2: create:cutting/runtime_generated/compat/spawn/stripped_date_log_to_date_planks, spawn:date_hanging_sign
+item	spawn:stripped_rotten_log	Stripped Rotten Log		recipe ars_unification:cut×1, create:cutting×1, farmersdelight:cutting×1 [ars_unification:cut/spawn/cutting/rotten_log (+2)]; mined spawn:stripped_rotten_log	3: create:cutting/runtime_generated/compat/spawn/stripped_rotten_log_to_rotten_planks, spawn:rotten_hanging_sign (+1)
+item	spawn:stripped_rotten_wood	Stripped Rotten Wood		recipe ars_unification:cut×1, crafting_shaped×1, create:cutting×1, farmersdelight:cutting×1 [ars_unification:cut/spawn/cutting/rotten_wood (+3)]; mined spawn:stripped_rotten_wood	1: create:cutting/runtime_generated/compat/spawn/stripped_rotten_wood_to_rotten_planks
+item	spawn:summer_dragon_reeds	Summer Dragon Reeds		mined spawn:summer_dragon_reeds
+item	spawn:sunfish_spawn_egg	Sunfish Spawn Egg
+item	spawn:sunflower	Sunflower		mined spawn:sunflower	3: ars_unification:crush/mekanism/crushing/biofuel/tall_flowers, create_shimmer:mixing/shimmer_from_glowing_berries (+1)
+item	spawn:sunflower_seeds	Sunflower Seeds		recipe crafting_shapeless×1 [spawn:sunflower_seeds_from_vanilla_sunflower]; mined spawn:sunflower_plant; loot spawn:archaeology/item_in_a_bottle_beach, spawn:archaeology/item_in_a_bottle_ocean	3: spawn:roasted_sunflower_seeds, spawn:roasted_sunflower_seeds_from_campfire_cooking (+1)
+item	spawn:sunstone	Sunstone		mined spawn:sunstone; loot spawn:entities/firekeeper
+item	spawn:suspicious_stick	Suspicious Stick		loot spawn:archaeology/item_in_a_bottle_ocean	481: ae2:network/blocks/crank, ae2:tools/certus_quartz_axe (+479)
+item	spawn:tall_windswept_grass	Tall Windswept Grass
+item	spawn:thorn_coral	Thorn Coral		mined spawn:thorn_coral
+item	spawn:thorn_coral_block	Thorn Coral Block		mined spawn:thorn_coral_block
+item	spawn:thorn_coral_fan	Thorn Coral Fan		mined spawn:thorn_coral_fan
+item	spawn:tropical_wildflowers	Tropical Wildflowers		mined spawn:tropical_wildflowers	2: create_shimmer:mixing/shimmer_from_glowing_berries, spawn:red_dye_from_tropical_wildflowers
+item	spawn:tuna_chunk	Tuna Chunk	nutrition 3, saturation 1.2	loot dungeons_arise:chests/illager_corsair/illager_corsair_supply, dungeons_arise:chests/illager_galley/illager_galley_supply, dungeons_arise:chests/monastery/monastery_barrels (+6)	5: ars_unification:cut/spawn/cutting/tuna_chunk, spawn:cooked_tuna_chunk (+3)
+item	spawn:tuna_egg_bucket	Bucket of Tuna Egg
+item	spawn:tuna_roll	Tuna Roll	nutrition 5, saturation 6	recipe crafting_shapeless×1 [spawn:tuna_roll]
+item	spawn:tuna_sandwich	Tuna Sandwich	nutrition 8, saturation 16	recipe crafting_shapeless×1 [spawn:tuna_sandwich_fd]
+item	spawn:tuna_slice	Tuna Slice	nutrition 2, saturation 0.8	recipe ars_unification:cut×1, farmersdelight:cutting×1 [ars_unification:cut/spawn/cutting/tuna_chunk (+1)]	4: spawn:cooked_tuna_slice, spawn:cooked_tuna_slice_from_campfire_cooking (+2)
+item	spawn:tuna_spawn_egg	Tuna Spawn Egg
+item	spawn:unstable_heliostone	Unstable Heliostone		mined spawn:unstable_heliostone
+item	spawn:wax_coral	Wax Coral		mined spawn:wax_coral
+item	spawn:wax_coral_block	Wax Coral Block		mined spawn:wax_coral_block
+item	spawn:wax_coral_fan	Wax Coral Fan		mined spawn:wax_coral_fan
+item	spawn:winter_dragon_reeds	Winter Dragon Reeds		mined spawn:winter_dragon_reeds
+item	spawn:zombified_flower	Zombified Flower		mined spawn:zombified_flower	1: spawn:rotten_flesh_from_zombified_flower
+structure	spawn:ant_mount		minecraft:jigsaw, surface_structures	spawn:ant_mount spacing 32/16; 1 biomes: spawn:ant_gardens
+structure	spawn:cold_island		spawn:cold_island, surface_structures	spawn:cold_island spacing 30/10; 1 biomes: minecraft:deep_cold_ocean
+structure	spawn:dodo_island		spawn:dodo_island, surface_structures	spawn:dodo_island spacing ?/?; 4 biomes: minecraft:deep_cold_ocean, minecraft:deep_lukewarm_ocean, minecraft:deep_ocean (+1)
+structure	spawn:octopolis		minecraft:jigsaw, surface_structures	spawn:octopolis spacing 48/16; 4 biomes: minecraft:deep_ocean, minecraft:lukewarm_ocean, minecraft:ocean (+1)
+structure	spawn:sandy_island		spawn:sandy_island, surface_structures	spawn:sandy_island spacing 30/10; 1 biomes: minecraft:deep_lukewarm_ocean
+structure	spawn:tide_pool		spawn:tide_pool, surface_structures	spawn:tide_pool spacing 40/20; 1 biomes: minecraft:deep_cold_ocean
+structure	spawn:tropical_island		spawn:tropical_island, surface_structures	spawn:tropical_island spacing 30/10; 3 biomes: minecraft:warm_ocean, spawn:deep_warm_ocean, terralith:deep_warm_ocean
+structure	spawn:volcanic_island		spawn:volcanic_island, surface_structures	spawn:volcanic_island spacing 40/20; 3 biomes: minecraft:warm_ocean, spawn:deep_warm_ocean, terralith:deep_warm_ocean

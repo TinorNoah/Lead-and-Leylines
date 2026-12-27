@@ -1,0 +1,28 @@
+kind	id	name	stats	obtain	used_in
+item	replication:chip_storage	Chip Storage		recipe crafting_shaped×1 [replication:chip_storage]; mined replication:chip_storage
+item	replication:creative_matter_tank	Creative Matter Tank
+item	replication:creative_memory_chip	Creative Memory Chip
+item	replication:deepslate_replica_ore	Deepslate Replica Ore		mined replication:deepslate_replica_ore
+item	replication:disintegrator	Disintegrator		recipe crafting_shaped×1 [replication:disintegrator]; mined replication:disintegrator	1: replicatemekanism:crafting/collapser/collapser_recipe
+item	replication:identification_chamber	Identification Chamber		recipe crafting_shaped×1 [replication:identification_chamber]; mined replication:identification_chamber	1: replicatemekanism:crafting/forensic_chamber_recipe
+item	replication:matter_blueprint	Matter Blueprint		recipe crafting_shaped×1 [replication:matter_blueprint]
+item	replication:matter_network_pipe	Matter Network Pipe		recipe crafting_shaped×1 [replication:matter_network_pipe]; mined replication:matter_network_pipe
+item	replication:matter_tank	Matter Tank		recipe crafting_shaped×1 [replication:matter_tank]	1: replication:disintegrator
+item	replication:memory_chip	Memory Chip		recipe crafting_shaped×1 [replication:memory_chip]
+item	replication:raw_replica	Raw Replica		recipe crafting_shapeless×1 [replication:raw_replica]; mined replication:deepslate_replica_ore	5: hephaestus:smeltery/melting/replication_compat/metal/replica/raw, replicatemekanism:enriching/dust/replica_dust_from_raw_recipe (+3)
+item	replication:raw_replica_block	Raw Replica Block		recipe crafting_shapeless×1 [replication:raw_replica_block]; mined replication:raw_replica_block	2: hephaestus:smeltery/melting/replication_compat/metal/replica/raw_block, replication:raw_replica
+item	replication:replica_block	Replica Block		recipe crafting_shapeless×1, hephaestus:casting_basin×1 [hephaestus:smeltery/casting/basin/replication_compat/metal/replica/block_cast (+1)]; mined replication:replica_block	4: hephaestus:smeltery/melting/replication_compat/metal/replica/block, rep_ae2_bridge:rep_ae2_bridge (+2)
+item	replication:replica_ingot	Replica Ingot		recipe blasting×1, crafting_shapeless×1, hephaestus:casting_table×1, smelting×1 [hephaestus:smeltery/casting/table/replication_compat/metal/replica/ingot_cast (+3)]	31: advanced_ae:eaelargeappupgrade, advanced_ae:smallappupgrade (+29)
+item	replication:replication_terminal	Replication Terminal		recipe crafting_shaped×1 [replication:replication_terminal]; mined replication:replication_terminal
+item	replication:replicator	Replicator		recipe kubejs:shaped×1 [lead_leylines:gated_replication_replicator]; mined replication:replicator	4: lead_leylines:ark_apex_genome, lead_leylines:postgame_mi_replicator (+2)
+item	replication:replicator_enclosure	Replicator Enclosure		recipe crafting_shaped×1 [replication:replicator_enclosure]	1: lead_leylines:gated_replication_replicator
+item	replication:replicator_motor	Replicator Motor		recipe crafting_shaped×1 [replication:matter_blueprint]	1: replication:matter_values/replication/items/replicator_motor
+matter	replication:earth			registry replication:matter_types
+matter	replication:empty			registry replication:matter_types
+matter	replication:ender			registry replication:matter_types
+matter	replication:living			registry replication:matter_types
+matter	replication:metallic			registry replication:matter_types
+matter	replication:nether			registry replication:matter_types
+matter	replication:organic			registry replication:matter_types
+matter	replication:precious			registry replication:matter_types
+matter	replication:quantum			registry replication:matter_types

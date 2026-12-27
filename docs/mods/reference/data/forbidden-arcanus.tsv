@@ -1,0 +1,300 @@
+kind	id	name	stats	obtain	used_in
+block	forbidden_arcanus:aurealic_obsidian_wall_skull	Aurealic Obsidian Skull	hardness 1
+block	forbidden_arcanus:black_hole	block.forbidden_arcanus.black_hole	hardness 2
+block	forbidden_arcanus:clibano_center	block.forbidden_arcanus.clibano_center	hardness 4.5
+block	forbidden_arcanus:clibano_corner	block.forbidden_arcanus.clibano_corner	hardness 4.5
+block	forbidden_arcanus:clibano_main_part	block.forbidden_arcanus.clibano_main_part	hardness 4.5
+block	forbidden_arcanus:clibano_side_horizontal	block.forbidden_arcanus.clibano_side_horizontal	hardness 4.5
+block	forbidden_arcanus:clibano_side_vertical	block.forbidden_arcanus.clibano_side_vertical	hardness 4.5
+block	forbidden_arcanus:cracked_obsidian_wall_skull	Cracked Obsidian Skull	hardness 1
+block	forbidden_arcanus:eternal_obsidian_wall_skull	Eternal Obsidian Skull	hardness 1
+block	forbidden_arcanus:fading_obsidian_wall_skull	Fading Obsidian Skull	hardness 1
+block	forbidden_arcanus:fragmented_obsidian_wall_skull	Fragmented Obsidian Skull	hardness 1
+block	forbidden_arcanus:obsidian_wall_skull	Obsidian Skull	hardness 1
+block	forbidden_arcanus:potted_aurum_sapling	block.forbidden_arcanus.potted_aurum_sapling	hardness 0
+block	forbidden_arcanus:potted_fungyss	block.forbidden_arcanus.potted_fungyss	hardness 0
+block	forbidden_arcanus:potted_growing_edelwood	block.forbidden_arcanus.potted_growing_edelwood	hardness 0
+block	forbidden_arcanus:potted_yellow_orchid	block.forbidden_arcanus.potted_yellow_orchid	hardness 0
+block	forbidden_arcanus:upwind	block.forbidden_arcanus.upwind	hardness 0
+block	forbidden_arcanus:whirlwind	block.forbidden_arcanus.whirlwind	hardness 0
+effect	forbidden_arcanus:spectral_vision	effect.forbidden_arcanus.spectral_vision
+enchantment	forbidden_arcanus:soul_looting	Soul Looting	max level 3	on #minecraft:enchantable/sword
+entity	forbidden_arcanus:corrupt_lost_soul	Corrupt Lost Soul	creature, health 14, damage 2		loot forbidden_arcanus:entities/corrupt_lost_soul
+entity	forbidden_arcanus:dark_trader	Dark Trader	creature, health 14, damage 2
+entity	forbidden_arcanus:enchanted_lost_soul	Enchanted Lost Soul	creature, health 14, damage 2		loot forbidden_arcanus:entities/enchanted_lost_soul
+entity	forbidden_arcanus:lost_soul	Lost Soul	creature, health 14, damage 2	spawns in 295 biomes: ars_elemental:blazing_forest, ars_elemental:cascading_forest, ars_elemental:flashing_forest (+292)	loot forbidden_arcanus:entities/lost_soul
+entity-other	forbidden_arcanus:aureal_bottle	entity.forbidden_arcanus.aureal_bottle	misc
+entity-other	forbidden_arcanus:aureal_missile	entity.forbidden_arcanus.aureal_missile	misc
+entity-other	forbidden_arcanus:boat	entity.forbidden_arcanus.boat	misc
+entity-other	forbidden_arcanus:boom_arrow	entity.forbidden_arcanus.boom_arrow	misc
+entity-other	forbidden_arcanus:chest_boat	entity.forbidden_arcanus.chest_boat	misc
+entity-other	forbidden_arcanus:crimson_lightning_bolt	entity.forbidden_arcanus.crimson_lightning_bolt	misc
+entity-other	forbidden_arcanus:draco_arcanus_arrow	entity.forbidden_arcanus.draco_arcanus_arrow	misc
+entity-other	forbidden_arcanus:energy_ball	entity.forbidden_arcanus.energy_ball	misc
+item	forbidden_arcanus:apply_modifier_smithing_template	Smithing Template		recipe crafting_shaped×1 [forbidden_arcanus:apply_modifier_smithing_template]	6: forbidden_arcanus:smithing/apply_aquatic_modifier, forbidden_arcanus:smithing/apply_demolishing_modifier (+4)
+item	forbidden_arcanus:aquatic_dragon_scale	Aquatic Dragon Scale		recipe crafting_shapeless×1 [forbidden_arcanus:aquatic_dragon_scale]
+item	forbidden_arcanus:arcane_bone_meal	Arcane Bone Meal		recipe crafting_shaped×1 [forbidden_arcanus:arcane_bone_meal]
+item	forbidden_arcanus:arcane_crystal	Arcane Crystal		recipe blasting×1, crafting_shapeless×1, forbidden_arcanus:clibano_combustion×1, smelting×1 [forbidden_arcanus:arcane_crystal_from_arcane_crystal_block (+3)]; mined forbidden_arcanus:arcane_crystal_ore, forbidden_arcanus:deepslate_arcane_crystal_ore	6: forbidden_arcanus:arcane_crystal_block_from_arcane_crystal, forbidden_arcanus:blasting/arcane_crystal_dust_from_blasting (+4)
+item	forbidden_arcanus:arcane_crystal_block	Arcane Crystal Block		recipe crafting_shaped×1 [forbidden_arcanus:arcane_crystal_block_from_arcane_crystal]; mined forbidden_arcanus:arcane_crystal_block	1: forbidden_arcanus:arcane_crystal_from_arcane_crystal_block
+item	forbidden_arcanus:arcane_crystal_dust	Arcane Crystal Dust		recipe blasting×1, crafting_shaped×1, forbidden_arcanus:clibano_combustion×1, smelting×1 [forbidden_arcanus:arcane_crystal_dust (+3)]	8: forbidden_arcanus:aquatic_dragon_scale, forbidden_arcanus:arcane_bone_meal (+6)
+item	forbidden_arcanus:arcane_crystal_dust_speck	Arcane Crystal Dust Speck			1: forbidden_arcanus:arcane_crystal_dust
+item	forbidden_arcanus:arcane_crystal_obelisk	Arcane Crystal Obelisk		mined forbidden_arcanus:arcane_crystal_obelisk
+item	forbidden_arcanus:arcane_crystal_ore	Arcane Crystal Ore		mined forbidden_arcanus:arcane_crystal_ore
+item	forbidden_arcanus:arcane_dragon_egg	Arcane Dragon Egg		recipe crafting_shaped×1 [forbidden_arcanus:arcane_dragon_egg]; mined forbidden_arcanus:arcane_dragon_egg
+item	forbidden_arcanus:arcane_edelwood_door	Arcane Edelwood Door		recipe crafting_shaped×1 [forbidden_arcanus:arcane_edelwood_door]; mined forbidden_arcanus:arcane_edelwood_door
+item	forbidden_arcanus:arcane_edelwood_planks	Arcane Edelwood Planks		recipe crafting_shaped×1 [forbidden_arcanus:arcane_edelwood_planks]; mined forbidden_arcanus:arcane_edelwood_planks	2: forbidden_arcanus:arcane_edelwood_door, forbidden_arcanus:arcane_edelwood_trapdoor
+item	forbidden_arcanus:arcane_edelwood_trapdoor	Arcane Edelwood Trapdoor		recipe crafting_shaped×1 [forbidden_arcanus:arcane_edelwood_trapdoor]; mined forbidden_arcanus:arcane_edelwood_trapdoor
+item	forbidden_arcanus:arcane_polished_darkstone	Arcane Polished Darkstone		recipe crafting_shaped×1 [forbidden_arcanus:arcane_polished_darkstone]; mined forbidden_arcanus:arcane_polished_darkstone	4: forbidden_arcanus:arcane_polished_darkstone_pillar, forbidden_arcanus:arcane_polished_darkstone_slab (+2)
+item	forbidden_arcanus:arcane_polished_darkstone_pillar	Arcane Polished Darkstone Pillar		recipe crafting_shaped×1 [forbidden_arcanus:arcane_polished_darkstone_pillar]; mined forbidden_arcanus:arcane_polished_darkstone_pillar	1: forbidden_arcanus:darkstone_pedestal
+item	forbidden_arcanus:arcane_polished_darkstone_slab	Arcane Polished Darkstone Slab		recipe crafting_shaped×1 [forbidden_arcanus:arcane_polished_darkstone_slab]; mined forbidden_arcanus:arcane_polished_darkstone_slab	2: forbidden_arcanus:chiseled_arcane_polished_darkstone, forbidden_arcanus:darkstone_pedestal
+item	forbidden_arcanus:arcane_polished_darkstone_stairs	Arcane Polished Darkstone Stairs		recipe crafting_shaped×1 [forbidden_arcanus:arcane_polished_darkstone_stairs]; mined forbidden_arcanus:arcane_polished_darkstone_stairs
+item	forbidden_arcanus:arcane_polished_darkstone_wall	Arcane Polished Darkstone Wall		recipe crafting_shaped×1 [forbidden_arcanus:arcane_polished_darkstone_wall]; mined forbidden_arcanus:arcane_polished_darkstone_wall
+item	forbidden_arcanus:artisan_relic	Artisan Relic		loot forbidden_arcanus:chests/additions/artisan_relic_addition	1: forbidden_arcanus:clibano_combustion/obsidiansteel_ingot_from_clibano_combustion
+item	forbidden_arcanus:aureal_bottle	Aureal Bottle		recipe crafting_shaped×1 [forbidden_arcanus:aureal_bottle]; loot forbidden_arcanus:chests/additions/aureal_bottle_addition, forbidden_arcanus:chests/additions/simple_dungeon_additions
+item	forbidden_arcanus:aureal_tank	Aureal Tank
+item	forbidden_arcanus:aureal_wardstone	Aureal Wardstone
+item	forbidden_arcanus:aurealic_obsidian_skull	Aurealic Obsidian Skull
+item	forbidden_arcanus:aurum_boat	Aurum Boat		recipe crafting_shaped×1 [forbidden_arcanus:aurum_boat]	1: forbidden_arcanus:aurum_chest_boat
+item	forbidden_arcanus:aurum_button	Aurum Button		recipe crafting_shapeless×1, create:cutting×1 [create:cutting/runtime_generated/compat/forbidden_arcanus/aurum_planks_to_aurum_button (+1)]; mined forbidden_arcanus:aurum_button
+item	forbidden_arcanus:aurum_chest_boat	Aurum Chest Boat		recipe crafting_shapeless×1 [forbidden_arcanus:aurum_chest_boat]
+item	forbidden_arcanus:aurum_door	Aurum Door		recipe crafting_shaped×1, create:cutting×1 [create:cutting/runtime_generated/compat/forbidden_arcanus/aurum_planks_to_aurum_door (+1)]; mined forbidden_arcanus:aurum_door
+item	forbidden_arcanus:aurum_fence	Aurum Fence		recipe crafting_shaped×1, create:cutting×1 [create:cutting/runtime_generated/compat/forbidden_arcanus/aurum_planks_to_aurum_fence (+1)]; mined forbidden_arcanus:aurum_fence	4: alchemistry:dissolver/fences/wooden, ars_unification:cut/mekanism/sawing/fences (+2)
+item	forbidden_arcanus:aurum_fence_gate	Aurum Fence Gate		recipe crafting_shaped×1, create:cutting×1 [create:cutting/runtime_generated/compat/forbidden_arcanus/aurum_planks_to_aurum_fence_gate (+1)]; mined forbidden_arcanus:aurum_fence_gate	2: alchemistry:dissolver/fence_gates/wooden, createdieselgenerators:crushing/wood_chip_fence_gates
+item	forbidden_arcanus:aurum_leaves	Aurum Leaves		mined forbidden_arcanus:aurum_leaves; loot botanytrees:tree_drops/forbidden_arcanus/aurum	1: create_shimmer:mixing/shimmer_from_glowing_berries
+item	forbidden_arcanus:aurum_log	Aurum Log		recipe agritechevolved:tree×1 [agritechevolved:planter/tree/forbidden_arcanus/aurum_sapling]; mined forbidden_arcanus:aurum_log; loot botanytrees:tree_drops/forbidden_arcanus/aurum	2: create:cutting/runtime_generated/compat/forbidden_arcanus/aurum_log_to_stripped_aurum_log, forbidden_arcanus:aurum_wood
+item	forbidden_arcanus:aurum_planks	Aurum Planks		recipe crafting_shapeless×1, create:cutting×2 [create:cutting/runtime_generated/compat/forbidden_arcanus/stripped_aurum_log_to_aurum_planks (+2)]; mined forbidden_arcanus:aurum_planks	17: create:cutting/runtime_generated/compat/forbidden_arcanus/aurum_planks_to_aurum_button, create:cutting/runtime_generated/compat/forbidden_arcanus/aurum_planks_to_aurum_door (+15)
+item	forbidden_arcanus:aurum_pressure_plate	Aurum Pressure Plate		recipe crafting_shaped×1, create:cutting×1 [create:cutting/runtime_generated/compat/forbidden_arcanus/aurum_planks_to_aurum_pressure_plate (+1)]; mined forbidden_arcanus:aurum_pressure_plate
+item	forbidden_arcanus:aurum_sapling	Aurum Sapling		recipe agritechevolved:tree×1 [agritechevolved:planter/tree/forbidden_arcanus/aurum_sapling]; mined forbidden_arcanus:aurum_leaves, forbidden_arcanus:aurum_sapling (+2); loot botanytrees:tree_drops/forbidden_arcanus/aurum	4: agritechevolved:planter/tree/forbidden_arcanus/aurum_sapling, ars_unification:crush/oritech/pulverizer/biobasic (+2)
+item	forbidden_arcanus:aurum_slab	Aurum Slab		recipe crafting_shaped×1, create:cutting×1 [create:cutting/runtime_generated/compat/forbidden_arcanus/aurum_planks_to_aurum_slab (+1)]; mined forbidden_arcanus:aurum_slab
+item	forbidden_arcanus:aurum_stairs	Aurum Stairs		recipe crafting_shaped×1, create:cutting×1 [create:cutting/runtime_generated/compat/forbidden_arcanus/aurum_planks_to_aurum_stairs (+1)]; mined forbidden_arcanus:aurum_stairs
+item	forbidden_arcanus:aurum_trapdoor	Aurum Trapdoor		recipe crafting_shaped×1, create:cutting×1 [create:cutting/runtime_generated/compat/forbidden_arcanus/aurum_planks_to_aurum_trapdoor (+1)]; mined forbidden_arcanus:aurum_trapdoor
+item	forbidden_arcanus:aurum_wood	Aurum Wood		recipe crafting_shaped×1 [forbidden_arcanus:aurum_wood]; mined forbidden_arcanus:aurum_wood	1: create:cutting/runtime_generated/compat/forbidden_arcanus/aurum_wood_to_stripped_aurum_wood
+item	forbidden_arcanus:bat_soup	Bat Soup	nutrition 7, saturation 9.8	recipe crafting_shapeless×1 [forbidden_arcanus:bat_soup]
+item	forbidden_arcanus:bat_wing	Bat Wing	nutrition 3, saturation 1.2	loot forbidden_arcanus:entities/additions/bat_wing_addition	1: forbidden_arcanus:bat_soup
+item	forbidden_arcanus:black_quantum_catcher	Black Quantum Catcher		recipe crafting_shaped×1 [forbidden_arcanus:black_quantum_catcher]
+item	forbidden_arcanus:blacksmith_gavel_head	Blacksmith Gavel Head		recipe crafting_shaped×1 [forbidden_arcanus:blacksmith_gavel_head]	5: forbidden_arcanus:diamond_blacksmith_gavel, forbidden_arcanus:golden_blacksmith_gavel (+3)
+item	forbidden_arcanus:blood_test_tube	Test Tube
+item	forbidden_arcanus:blue_quantum_catcher	Blue Quantum Catcher		recipe crafting_shaped×1 [forbidden_arcanus:blue_quantum_catcher]
+item	forbidden_arcanus:boom_arrow	Boom Arrow		recipe crafting_shaped×1 [forbidden_arcanus:boom_arrow]; loot dungeons_arise:chests/abandoned_temple/abandoned_temple_map, dungeons_arise:chests/abandoned_temple/abandoned_temple_top, dungeons_arise:chests/mushroom_house/mushroom_house_treasure (+3)
+item	forbidden_arcanus:boss_catcher	Boss Catcher
+item	forbidden_arcanus:brown_quantum_catcher	Brown Quantum Catcher		recipe crafting_shaped×1 [forbidden_arcanus:brown_quantum_catcher]
+item	forbidden_arcanus:carved_edelwood_log	Carved Edelwood Log		recipe agritechevolved:tree×1 [agritechevolved:planter/tree/forbidden_arcanus/growing_edelwood]; mined forbidden_arcanus:carved_edelwood_log
+item	forbidden_arcanus:chiseled_arcane_polished_darkstone	Chiseled Arcane Polished Darkstone		recipe crafting_shaped×1 [forbidden_arcanus:chiseled_arcane_polished_darkstone]; mined forbidden_arcanus:chiseled_arcane_polished_darkstone
+item	forbidden_arcanus:chiseled_polished_darkstone	Chiseled Polished Darkstone		recipe crafting_shaped×1 [forbidden_arcanus:chiseled_polished_darkstone]; mined forbidden_arcanus:chiseled_polished_darkstone	1: forbidden_arcanus:gilded_chiseled_polished_darkstone
+item	forbidden_arcanus:clibano_core	Clibano Core		recipe crafting_shaped×1 [forbidden_arcanus:clibano_core]; mined forbidden_arcanus:clibano_core
+item	forbidden_arcanus:cooked_tentacle	Cooked Tentacle	nutrition 5, saturation 6	recipe smelting×1 [forbidden_arcanus:smelting/cooked_tentacle]
+item	forbidden_arcanus:corrupt_soul	Corrupt Soul		loot forbidden_arcanus:entities/corrupt_lost_soul
+item	forbidden_arcanus:corrupted_arcane_crystal	Corrupted Arcane Crystal		recipe crafting_shapeless×1 [forbidden_arcanus:corrupted_arcane_crystal_from_corrupted_arcane_crystal_block]	2: forbidden_arcanus:corrupted_arcane_crystal_block_from_corrupted_arcane_crystal, hephaestus:smeltery/casting/casts/gem_cast
+item	forbidden_arcanus:corrupted_arcane_crystal_block	Corrupted Arcane Crystal Block		recipe crafting_shaped×1 [forbidden_arcanus:corrupted_arcane_crystal_block_from_corrupted_arcane_crystal]; mined forbidden_arcanus:corrupted_arcane_crystal_block	1: forbidden_arcanus:corrupted_arcane_crystal_from_corrupted_arcane_crystal_block
+item	forbidden_arcanus:corrupted_arcane_crystal_obelisk	Corrupted Arcane Crystal Obelisk		mined forbidden_arcanus:corrupted_arcane_crystal_obelisk
+item	forbidden_arcanus:corrupti_dust	Corrupti Dust		recipe crafting_shapeless×1 [forbidden_arcanus:corrupti_dust]	1: irons_spellbooks:filling/arcane_essence
+item	forbidden_arcanus:cracked_obsidian_skull	Cracked Obsidian Skull		recipe crafting_shapeless×1 [forbidden_arcanus:cracked_obsidian_skull]; mined forbidden_arcanus:cracked_obsidian_skull, forbidden_arcanus:cracked_obsidian_wall_skull	1: forbidden_arcanus:obsidian_skull_from_cracked_obsidian_skull
+item	forbidden_arcanus:cracked_polished_darkstone_bricks	Cracked Polished Darkstone Bricks		recipe smelting×1 [forbidden_arcanus:cracked_polished_darkstone_bricks]; mined forbidden_arcanus:cracked_polished_darkstone_bricks
+item	forbidden_arcanus:crescent_moon	Crescent Moon
+item	forbidden_arcanus:crimson_stone	Crimson Stone		loot forbidden_arcanus:chests/additions/crimson_stone_addition
+item	forbidden_arcanus:cut_soulless_sandstone	Cut Soulless Sandstone		recipe stonecutting×1 [forbidden_arcanus:cut_soulless_sandstone_from_soulless_sandstone_stonecutting]; mined forbidden_arcanus:cut_soulless_sandstone	2: forbidden_arcanus:cut_soulless_sandstone_slab, forbidden_arcanus:cut_soulless_sandstone_slab_from_cut_soulless_sandstone_stonecutting
+item	forbidden_arcanus:cut_soulless_sandstone_slab	Cut Soulless Sandstone Slab		recipe crafting_shaped×1, stonecutting×2 [forbidden_arcanus:cut_soulless_sandstone_slab (+2)]; mined forbidden_arcanus:cut_soulless_sandstone_slab
+item	forbidden_arcanus:cyan_quantum_catcher	Cyan Quantum Catcher		recipe crafting_shaped×1 [forbidden_arcanus:cyan_quantum_catcher]
+item	forbidden_arcanus:dark_matter	Dark Matter		recipe smelting×1 [forbidden_arcanus:smelting/dark_matter]
+item	forbidden_arcanus:dark_nether_star	Dark Nether Star		recipe crafting_shaped×1 [forbidden_arcanus:dark_nether_star]
+item	forbidden_arcanus:darkstone	Darkstone		mined forbidden_arcanus:darkstone	8: create_dragons_plus:sandpaper_polishing/forbidden_arcanus/darkstone, forbidden_arcanus:apply_modifier_smithing_template (+6)
+item	forbidden_arcanus:darkstone_pedestal	Darkstone Pedestal		recipe crafting_shaped×1 [forbidden_arcanus:darkstone_pedestal]; mined forbidden_arcanus:darkstone_pedestal
+item	forbidden_arcanus:darkstone_slab	Darkstone Slab		recipe crafting_shaped×1 [forbidden_arcanus:darkstone_slab]; mined forbidden_arcanus:darkstone_slab	1: create_dragons_plus:sandpaper_polishing/forbidden_arcanus/darkstone_slab
+item	forbidden_arcanus:darkstone_stairs	Darkstone Stairs		recipe crafting_shaped×1 [forbidden_arcanus:darkstone_stairs]; mined forbidden_arcanus:darkstone_stairs	1: create_dragons_plus:sandpaper_polishing/forbidden_arcanus/darkstone_stairs
+item	forbidden_arcanus:darkstone_wall	Darkstone Wall		recipe crafting_shaped×1 [forbidden_arcanus:darkstone_wall]; mined forbidden_arcanus:darkstone_wall	1: create_dragons_plus:sandpaper_polishing/forbidden_arcanus/darkstone_wall
+item	forbidden_arcanus:deepslate_arcane_crystal_ore	Deepslate Arcane Crystal Ore		mined forbidden_arcanus:deepslate_arcane_crystal_ore
+item	forbidden_arcanus:deorum_block	Deorum Block		recipe crafting_shaped×1 [forbidden_arcanus:deorum_block_from_deorum_ingot]; mined forbidden_arcanus:deorum_block	1: forbidden_arcanus:deorum_ingot_from_deorum_block
+item	forbidden_arcanus:deorum_chain	Deorum Chain		recipe crafting_shaped×1 [forbidden_arcanus:deorum_chain]; mined forbidden_arcanus:deorum_chain
+item	forbidden_arcanus:deorum_door	Deorum Door		recipe crafting_shaped×1 [forbidden_arcanus:deorum_door]; mined forbidden_arcanus:deorum_door
+item	forbidden_arcanus:deorum_glass	Deorum Glass		recipe crafting_shaped×1 [forbidden_arcanus:deorum_glass]; mined forbidden_arcanus:deorum_glass	322: agritechevolved:cloche_dome, apotheosis:gem_case (+320)
+item	forbidden_arcanus:deorum_glass_pane	Deorum Glass Pane		recipe crafting_shaped×1 [forbidden_arcanus:deorum_glass_pane]; mined forbidden_arcanus:deorum_glass_pane	232: create:framed_glass_pane_from_glass_panes_colorless_stonecutting, create:horizontal_framed_glass_pane_from_glass_panes_colorless_stonecutting (+230)
+item	forbidden_arcanus:deorum_ingot	Deorum Ingot		recipe crafting_shaped×2, crafting_shapeless×1 [forbidden_arcanus:deorum_ingot (+2)]	24: advanced_ae:eaelargeappupgrade, advanced_ae:smallappupgrade (+22)
+item	forbidden_arcanus:deorum_lantern	Deorum Lantern		recipe crafting_shaped×1 [forbidden_arcanus:deorum_lantern]; mined forbidden_arcanus:deorum_lantern
+item	forbidden_arcanus:deorum_nugget	Deorum Nugget		recipe crafting_shapeless×1 [forbidden_arcanus:deorum_nugget_from_deorum_ingot]	7: eternal_starlight:chain_of_souls, forbidden_arcanus:deorum_chain (+5)
+item	forbidden_arcanus:deorum_soul_lantern	Deorum Soul Lantern		recipe crafting_shaped×1 [forbidden_arcanus:deorum_soul_lantern]; mined forbidden_arcanus:deorum_soul_lantern
+item	forbidden_arcanus:deorum_trapdoor	Deorum Trapdoor		recipe crafting_shaped×1 [forbidden_arcanus:deorum_trapdoor]; mined forbidden_arcanus:deorum_trapdoor
+item	forbidden_arcanus:desk	block.forbidden_arcanus.desk
+item	forbidden_arcanus:diamond_blacksmith_gavel	Diamond Blacksmith Gavel	durability 1561	recipe crafting_shaped×1 [forbidden_arcanus:diamond_blacksmith_gavel]	1: forbidden_arcanus:smithing/netherite_blacksmith_gavel
+item	forbidden_arcanus:divine_pact	Divine Pact
+item	forbidden_arcanus:draco_arcanus_arrow	Draco Arcanus Arrow		recipe crafting_shaped×1 [forbidden_arcanus:draco_arcanus_arrow]; loot dungeons_arise:chests/abandoned_temple/abandoned_temple_map, dungeons_arise:chests/abandoned_temple/abandoned_temple_top, dungeons_arise:chests/mushroom_house/mushroom_house_treasure (+3)
+item	forbidden_arcanus:draco_arcanus_axe	Draco Arcanus Axe	durability 2661
+item	forbidden_arcanus:draco_arcanus_boots	Draco Arcanus Boots	durability 520, armor +6 feet, armor_toughness +2 feet, epicfight:stamina -2.25 feet, epicfight_poise:poise +15 feet, forbidden_arcanus:generic.aureal_regeneration +1 feet, integrated_superheroes:ability_damage +45% feet
+item	forbidden_arcanus:draco_arcanus_chestplate	Draco Arcanus Chestplate	durability 640, armor +10 chest, armor_toughness +2 chest, epicfight:stamina -3.75 chest, epicfight_poise:poise +40 chest, forbidden_arcanus:generic.aureal_regeneration +2 chest, integrated_superheroes:ability_damage +20% chest
+item	forbidden_arcanus:draco_arcanus_helmet	Draco Arcanus Helmet	durability 440, armor +6 head, armor_toughness +2 head, epicfight:stamina -2.25 head, epicfight_poise:poise +15 head, forbidden_arcanus:generic.aureal_regeneration +1 head, integrated_superheroes:ability_damage +45% head
+item	forbidden_arcanus:draco_arcanus_hoe	Draco Arcanus Hoe	durability 2661
+item	forbidden_arcanus:draco_arcanus_leggings	Draco Arcanus Leggings	durability 600, armor +8 legs, armor_toughness +2 legs, epicfight:stamina -3.75 legs, epicfight_poise:poise +30 legs, forbidden_arcanus:generic.aureal_regeneration +1 legs, integrated_superheroes:ability_damage +20% legs
+item	forbidden_arcanus:draco_arcanus_pickaxe	Draco Arcanus Pickaxe	durability 2661
+item	forbidden_arcanus:draco_arcanus_scepter	Draco Arcanus Scepter
+item	forbidden_arcanus:draco_arcanus_shovel	Draco Arcanus Shovel	durability 2661
+item	forbidden_arcanus:draco_arcanus_staff	Draco Arcanus Staff
+item	forbidden_arcanus:draco_arcanus_sword	Draco Arcanus Sword	durability 2661
+item	forbidden_arcanus:dragon_scale	Dragon Scale		loot forbidden_arcanus:chests/additions/dragon_scale_addition, forbidden_arcanus:entities/additions/dragon_scale_addition	3: forbidden_arcanus:aquatic_dragon_scale, forbidden_arcanus:golden_dragon_scale (+1)
+item	forbidden_arcanus:edelwood_boat	Edelwood Boat		recipe crafting_shaped×1 [forbidden_arcanus:edelwood_boat]	1: forbidden_arcanus:edelwood_chest_boat
+item	forbidden_arcanus:edelwood_branch	Edelwood Branch		mined forbidden_arcanus:edelwood_branch
+item	forbidden_arcanus:edelwood_bucket	Edelwood Bucket		recipe crafting_shaped×1 [forbidden_arcanus:edelwood_bucket]
+item	forbidden_arcanus:edelwood_button	Edelwood Button		recipe crafting_shapeless×1, create:cutting×1 [create:cutting/runtime_generated/compat/forbidden_arcanus/edelwood_planks_to_edelwood_button (+1)]; mined forbidden_arcanus:edelwood_button
+item	forbidden_arcanus:edelwood_chest_boat	Edelwood Chest Boat		recipe crafting_shapeless×1 [forbidden_arcanus:edelwood_chest_boat]
+item	forbidden_arcanus:edelwood_door	Edelwood Door		recipe crafting_shaped×1, create:cutting×1 [create:cutting/runtime_generated/compat/forbidden_arcanus/edelwood_planks_to_edelwood_door (+1)]; mined forbidden_arcanus:edelwood_door
+item	forbidden_arcanus:edelwood_fence	Edelwood Fence		recipe crafting_shaped×1, create:cutting×1 [create:cutting/runtime_generated/compat/forbidden_arcanus/edelwood_planks_to_edelwood_fence (+1)]; mined forbidden_arcanus:edelwood_fence	4: alchemistry:dissolver/fences/wooden, ars_unification:cut/mekanism/sawing/fences (+2)
+item	forbidden_arcanus:edelwood_fence_gate	Edelwood Fence Gate		recipe crafting_shaped×1, create:cutting×1 [create:cutting/runtime_generated/compat/forbidden_arcanus/edelwood_planks_to_edelwood_fence_gate (+1)]; mined forbidden_arcanus:edelwood_fence_gate	2: alchemistry:dissolver/fence_gates/wooden, createdieselgenerators:crushing/wood_chip_fence_gates
+item	forbidden_arcanus:edelwood_ladder	Edelwood Ladder		recipe crafting_shaped×1 [forbidden_arcanus:edelwood_ladder]; mined forbidden_arcanus:edelwood_ladder
+item	forbidden_arcanus:edelwood_lava_bucket	Edelwood Lava Bucket			1: botanypots:forbidden_arcanus/soil/edelwood_lava_bucket
+item	forbidden_arcanus:edelwood_log	Edelwood Log		recipe agritechevolved:tree×1 [agritechevolved:planter/tree/forbidden_arcanus/growing_edelwood]; mined forbidden_arcanus:edelwood_log	1: forbidden_arcanus:smelting/dark_matter
+item	forbidden_arcanus:edelwood_milk_bucket	Edelwood Milk Bucket
+item	forbidden_arcanus:edelwood_oil	Edelwood Oil			1: forbidden_arcanus:black_dye
+item	forbidden_arcanus:edelwood_planks	Edelwood Planks		recipe crafting_shapeless×1, create:cutting×1 [create:cutting/runtime_generated/compat/create/tag_runtime_generated/compat/forbidden_arcanus/edelwood_to_edelwood_planks (+1)]; mined forbidden_arcanus:edelwood_planks	21: create:cutting/runtime_generated/compat/forbidden_arcanus/edelwood_planks_to_edelwood_button, create:cutting/runtime_generated/compat/forbidden_arcanus/edelwood_planks_to_edelwood_door (+19)
+item	forbidden_arcanus:edelwood_powder_snow_bucket	item.forbidden_arcanus.edelwood_powder_snow_bucket
+item	forbidden_arcanus:edelwood_pressure_plate	Edelwood Pressure Plate		recipe crafting_shaped×1, create:cutting×1 [create:cutting/runtime_generated/compat/forbidden_arcanus/edelwood_planks_to_edelwood_pressure_plate (+1)]; mined forbidden_arcanus:edelwood_pressure_plate
+item	forbidden_arcanus:edelwood_slab	Edelwood Slab		recipe crafting_shaped×1, create:cutting×1 [create:cutting/runtime_generated/compat/forbidden_arcanus/edelwood_planks_to_edelwood_slab (+1)]; mined forbidden_arcanus:edelwood_slab
+item	forbidden_arcanus:edelwood_stairs	Edelwood Stairs		recipe crafting_shaped×1, create:cutting×1 [create:cutting/runtime_generated/compat/forbidden_arcanus/edelwood_planks_to_edelwood_stairs (+1)]; mined forbidden_arcanus:edelwood_stairs
+item	forbidden_arcanus:edelwood_stick	Edelwood Stick		mined forbidden_arcanus:edelwood_branch	1: forbidden_arcanus:magic_wand
+item	forbidden_arcanus:edelwood_trapdoor	Edelwood Trapdoor		recipe crafting_shaped×1, create:cutting×1 [create:cutting/runtime_generated/compat/forbidden_arcanus/edelwood_planks_to_edelwood_trapdoor (+1)]; mined forbidden_arcanus:edelwood_trapdoor
+item	forbidden_arcanus:edelwood_water_bucket	Edelwood Water Bucket			1: botanypots:forbidden_arcanus/soil/edelwood_water_bucket
+item	forbidden_arcanus:elementarium	Elementarium		loot forbidden_arcanus:chests/additions/elementarium_addition
+item	forbidden_arcanus:enchanted_soul	Enchanted Soul		loot forbidden_arcanus:entities/enchanted_lost_soul
+item	forbidden_arcanus:ender_pearl_fragment	Ender Pearl Fragment		recipe crafting_shapeless×1 [forbidden_arcanus:ender_pearl_fragment]; loot forbidden_arcanus:entities/additions/ender_pearl_fragment_addition	2: forbidden_arcanus:corrupti_dust, minecraft:ender_pearl
+item	forbidden_arcanus:essence_utrem_jar	Utrem Jar		mined forbidden_arcanus:essence_utrem_jar
+item	forbidden_arcanus:eternal_obsidian_skull	Eternal Obsidian Skull
+item	forbidden_arcanus:eternal_stella	Eternal Stella			5: forbidden_arcanus:smithing/apply_eternal_modifier, lead_leylines:ark_biosphere_archive (+3)
+item	forbidden_arcanus:fading_obsidian_skull	Fading Obsidian Skull		mined forbidden_arcanus:fading_obsidian_skull, forbidden_arcanus:fading_obsidian_wall_skull	1: forbidden_arcanus:fragmented_obsidian_skull
+item	forbidden_arcanus:ferrognetic_mixture	Ferrognetic Mixture			1: forbidden_arcanus:smithing/apply_magnetized_modifier
+item	forbidden_arcanus:forbiddenomicon	block.forbidden_arcanus.forbiddenomicon
+item	forbidden_arcanus:fragmented_obsidian_skull	Fragmented Obsidian Skull		recipe crafting_shapeless×1 [forbidden_arcanus:fragmented_obsidian_skull]; mined forbidden_arcanus:fragmented_obsidian_skull, forbidden_arcanus:fragmented_obsidian_wall_skull	1: forbidden_arcanus:cracked_obsidian_skull
+item	forbidden_arcanus:fungyss	Fungyss		mined forbidden_arcanus:fungyss, forbidden_arcanus:fungyss_block (+1); loot botanypots:botanypots/forbidden_arcanus/crop/fungyss, spectrum:chests/city_below/seed_vault_treasure	46: ars_unification:crush/mekanism/crushing/biofuel/mushrooms, biomeswevegone:foragers_table (+44)
+item	forbidden_arcanus:fungyss_block	Fungyss Block		mined forbidden_arcanus:fungyss_block; loot botanypots:botanypots/forbidden_arcanus/crop/fungyss
+item	forbidden_arcanus:fungyss_button	Fungyss Button		recipe crafting_shapeless×1, create:cutting×1 [create:cutting/runtime_generated/compat/forbidden_arcanus/fungyss_planks_to_fungyss_button (+1)]; mined forbidden_arcanus:fungyss_button
+item	forbidden_arcanus:fungyss_door	Fungyss Door		recipe crafting_shaped×1, create:cutting×1 [create:cutting/runtime_generated/compat/forbidden_arcanus/fungyss_planks_to_fungyss_door (+1)]; mined forbidden_arcanus:fungyss_door
+item	forbidden_arcanus:fungyss_fence	Fungyss Fence		recipe crafting_shaped×1, create:cutting×1 [create:cutting/runtime_generated/compat/forbidden_arcanus/fungyss_planks_to_fungyss_fence (+1)]; mined forbidden_arcanus:fungyss_fence	4: alchemistry:dissolver/fences/wooden, ars_unification:cut/mekanism/sawing/fences (+2)
+item	forbidden_arcanus:fungyss_fence_gate	Fungyss Fence Gate		recipe crafting_shaped×1, create:cutting×1 [create:cutting/runtime_generated/compat/forbidden_arcanus/fungyss_planks_to_fungyss_fence_gate (+1)]; mined forbidden_arcanus:fungyss_fence_gate	2: alchemistry:dissolver/fence_gates/wooden, createdieselgenerators:crushing/wood_chip_fence_gates
+item	forbidden_arcanus:fungyss_hyphae	Fungyss Hyphae		recipe crafting_shaped×1 [forbidden_arcanus:fungyss_hyphae]; mined forbidden_arcanus:fungyss_hyphae
+item	forbidden_arcanus:fungyss_planks	Fungyss Planks		recipe crafting_shapeless×1, create:cutting×1 [create:cutting/runtime_generated/compat/create/tag_runtime_generated/compat/forbidden_arcanus/fungyss_to_fungyss_planks (+1)]; mined forbidden_arcanus:fungyss_planks	16: create:cutting/runtime_generated/compat/forbidden_arcanus/fungyss_planks_to_fungyss_button, create:cutting/runtime_generated/compat/forbidden_arcanus/fungyss_planks_to_fungyss_door (+14)
+item	forbidden_arcanus:fungyss_pressure_plate	Fungyss Pressure Plate		recipe crafting_shaped×1, create:cutting×1 [create:cutting/runtime_generated/compat/forbidden_arcanus/fungyss_planks_to_fungyss_pressure_plate (+1)]; mined forbidden_arcanus:fungyss_pressure_plate
+item	forbidden_arcanus:fungyss_slab	Fungyss Slab		recipe crafting_shaped×1, create:cutting×1 [create:cutting/runtime_generated/compat/forbidden_arcanus/fungyss_planks_to_fungyss_slab (+1)]; mined forbidden_arcanus:fungyss_slab
+item	forbidden_arcanus:fungyss_stairs	Fungyss Stairs		recipe crafting_shaped×1, create:cutting×1 [create:cutting/runtime_generated/compat/forbidden_arcanus/fungyss_planks_to_fungyss_stairs (+1)]; mined forbidden_arcanus:fungyss_stairs
+item	forbidden_arcanus:fungyss_stem	Fungyss Stem		mined forbidden_arcanus:fungyss_stem; loot botanypots:botanypots/forbidden_arcanus/crop/fungyss	1: forbidden_arcanus:fungyss_hyphae
+item	forbidden_arcanus:fungyss_trapdoor	Fungyss Trapdoor		recipe crafting_shaped×1, create:cutting×1 [create:cutting/runtime_generated/compat/forbidden_arcanus/fungyss_planks_to_fungyss_trapdoor (+1)]; mined forbidden_arcanus:fungyss_trapdoor
+item	forbidden_arcanus:gilded_chiseled_polished_darkstone	Gilded Chiseled Polished Darkstone		recipe crafting_shapeless×1 [forbidden_arcanus:gilded_chiseled_polished_darkstone]; mined forbidden_arcanus:gilded_chiseled_polished_darkstone
+item	forbidden_arcanus:golden_blacksmith_gavel	Golden Blacksmith Gavel	durability 32	recipe crafting_shaped×1 [forbidden_arcanus:golden_blacksmith_gavel]
+item	forbidden_arcanus:golden_dragon_scale	Golden Dragon Scale		recipe crafting_shaped×1 [forbidden_arcanus:golden_dragon_scale]	1: forbidden_arcanus:arcane_dragon_egg
+item	forbidden_arcanus:gray_quantum_catcher	Gray Quantum Catcher		recipe crafting_shaped×1 [forbidden_arcanus:gray_quantum_catcher]
+item	forbidden_arcanus:green_quantum_catcher	Green Quantum Catcher		recipe crafting_shaped×1 [forbidden_arcanus:green_quantum_catcher]
+item	forbidden_arcanus:growing_edelwood	Growing Edelwood		mined forbidden_arcanus:growing_edelwood, forbidden_arcanus:potted_growing_edelwood	3: agritechevolved:planter/tree/forbidden_arcanus/growing_edelwood, ars_unification:crush/oritech/pulverizer/biobasic (+1)
+item	forbidden_arcanus:hephaestus_forge_tier_1	Hephaestus Forge		mined forbidden_arcanus:hephaestus_forge_tier_1
+item	forbidden_arcanus:hephaestus_forge_tier_2	Hephaestus Forge		mined forbidden_arcanus:hephaestus_forge_tier_2
+item	forbidden_arcanus:hephaestus_forge_tier_3	Hephaestus Forge		mined forbidden_arcanus:hephaestus_forge_tier_3
+item	forbidden_arcanus:hephaestus_forge_tier_4	Hephaestus Forge		mined forbidden_arcanus:hephaestus_forge_tier_4
+item	forbidden_arcanus:hephaestus_forge_tier_5	Hephaestus Forge		mined forbidden_arcanus:hephaestus_forge_tier_5
+item	forbidden_arcanus:iron_blacksmith_gavel	Iron Blacksmith Gavel	durability 250	recipe crafting_shaped×1 [forbidden_arcanus:iron_blacksmith_gavel]
+item	forbidden_arcanus:light_blue_quantum_catcher	Light Blue Quantum Catcher		recipe crafting_shaped×1 [forbidden_arcanus:light_blue_quantum_catcher]
+item	forbidden_arcanus:light_gray_quantum_catcher	Light Gray Quantum Catcher		recipe crafting_shaped×1 [forbidden_arcanus:light_gray_quantum_catcher]
+item	forbidden_arcanus:lime_quantum_catcher	Lime Quantum Catcher		recipe crafting_shaped×1 [forbidden_arcanus:lime_quantum_catcher]
+item	forbidden_arcanus:magenta_quantum_catcher	Magenta Quantum Catcher		recipe crafting_shaped×1 [forbidden_arcanus:magenta_quantum_catcher]
+item	forbidden_arcanus:magic_wand	Magic Wand		recipe crafting_shaped×1 [forbidden_arcanus:magic_wand]
+item	forbidden_arcanus:magical_farmland	Magical Farmland			1: botanypots:forbidden_arcanus/soil/magical_farmland
+item	forbidden_arcanus:magnetized_darkstone_pedestal	Magnetized Darkstone Pedestal		mined forbidden_arcanus:magnetized_darkstone_pedestal
+item	forbidden_arcanus:maledictus_pact	Maledictus Pact		loot forbidden_arcanus:chests/additions/maledictus_pact_addition
+item	forbidden_arcanus:mortar	Mortar
+item	forbidden_arcanus:mortem_boots	Mortem Boots	armor +1 feet, armor_toughness +1 feet, epicfight_poise:poise +4 feet
+item	forbidden_arcanus:mortem_chestplate	Mortem Chestplate	armor +5 chest, armor_toughness +1 chest, epicfight_poise:poise +20 chest
+item	forbidden_arcanus:mortem_helmet	Mortem Helmet	armor +1 head, armor_toughness +1 head, epicfight_poise:poise +4 head
+item	forbidden_arcanus:mortem_leggings	Mortem Leggings	armor +4 legs, armor_toughness +1 legs, epicfight:stamina -0.75 legs, epicfight_poise:poise +16 legs
+item	forbidden_arcanus:mundabitur_dust	Mundabitur Dust		recipe crafting_shapeless×1 [forbidden_arcanus:mundabitur_dust]	5: forbidden_arcanus:deorum_ingot, forbidden_arcanus:quantum_core (+3)
+item	forbidden_arcanus:netherite_blacksmith_gavel	Netherite Blacksmith Gavel	durability 2031	recipe smithing_transform×1 [forbidden_arcanus:smithing/netherite_blacksmith_gavel]
+item	forbidden_arcanus:nuggety_aurum_leaves	Nuggety Aurum Leaves		mined forbidden_arcanus:nuggety_aurum_leaves	1: create_shimmer:mixing/shimmer_from_glowing_berries
+item	forbidden_arcanus:obsidian_skull	Obsidian Skull		recipe crafting_shaped×1, crafting_shapeless×1 [forbidden_arcanus:obsidian_skull (+1)]; mined forbidden_arcanus:obsidian_skull, forbidden_arcanus:obsidian_wall_skull
+item	forbidden_arcanus:obsidiansteel_block	Obsidiansteel Block		recipe crafting_shaped×1 [forbidden_arcanus:obsidiansteel_block_from_obsidiansteel_ingot]; mined forbidden_arcanus:obsidiansteel_block	1: forbidden_arcanus:obsidiansteel_ingot_from_obsidiansteel_block
+item	forbidden_arcanus:obsidiansteel_ingot	Obsidiansteel Ingot		recipe crafting_shapeless×1, forbidden_arcanus:clibano_combustion×1 [forbidden_arcanus:clibano_combustion/obsidiansteel_ingot_from_clibano_combustion (+1)]	20: advanced_ae:eaelargeappupgrade, advanced_ae:smallappupgrade (+18)
+item	forbidden_arcanus:omega_arcoin	item.forbidden_arcanus.omega_arcoin
+item	forbidden_arcanus:orange_quantum_catcher	Orange Quantum Catcher		recipe crafting_shaped×1 [forbidden_arcanus:orange_quantum_catcher]
+item	forbidden_arcanus:pink_quantum_catcher	Pink Quantum Catcher		recipe crafting_shaped×1 [forbidden_arcanus:pink_quantum_catcher]
+item	forbidden_arcanus:polished_darkstone	Polished Darkstone		recipe crafting_shaped×1, create:sandpaper_polishing×1 [create_dragons_plus:sandpaper_polishing/forbidden_arcanus/darkstone (+1)]; mined forbidden_arcanus:polished_darkstone	9: forbidden_arcanus:arcane_polished_darkstone, forbidden_arcanus:darkstone_pedestal (+7)
+item	forbidden_arcanus:polished_darkstone_brick_slab	Polished Darkstone Brick Slab		recipe crafting_shaped×1 [forbidden_arcanus:polished_darkstone_brick_slab]; mined forbidden_arcanus:polished_darkstone_brick_slab
+item	forbidden_arcanus:polished_darkstone_brick_stairs	Polished Darkstone Brick Stairs		recipe crafting_shaped×1 [forbidden_arcanus:polished_darkstone_brick_stairs]; mined forbidden_arcanus:polished_darkstone_brick_stairs
+item	forbidden_arcanus:polished_darkstone_brick_wall	Polished Darkstone Brick Wall		recipe crafting_shaped×1 [forbidden_arcanus:polished_darkstone_brick_wall]; mined forbidden_arcanus:polished_darkstone_brick_wall
+item	forbidden_arcanus:polished_darkstone_bricks	Polished Darkstone Bricks		recipe crafting_shaped×1 [forbidden_arcanus:polished_darkstone_bricks]; mined forbidden_arcanus:polished_darkstone_bricks	5: forbidden_arcanus:cracked_polished_darkstone_bricks, forbidden_arcanus:polished_darkstone_brick_slab (+3)
+item	forbidden_arcanus:polished_darkstone_button	Polished Darkstone Button		recipe crafting_shapeless×1 [forbidden_arcanus:polished_darkstone_button]; mined forbidden_arcanus:polished_darkstone_button
+item	forbidden_arcanus:polished_darkstone_pressure_plate	Polished Darkstone Pressure Plate		recipe crafting_shaped×1 [forbidden_arcanus:polished_darkstone_pressure_plate]; mined forbidden_arcanus:polished_darkstone_pressure_plate
+item	forbidden_arcanus:polished_darkstone_slab	Polished Darkstone Slab		recipe crafting_shaped×1, create:sandpaper_polishing×1 [create_dragons_plus:sandpaper_polishing/forbidden_arcanus/darkstone_slab (+1)]; mined forbidden_arcanus:polished_darkstone_slab	1: forbidden_arcanus:chiseled_polished_darkstone
+item	forbidden_arcanus:polished_darkstone_stairs	Polished Darkstone Stairs		recipe crafting_shaped×1, create:sandpaper_polishing×1 [create_dragons_plus:sandpaper_polishing/forbidden_arcanus/darkstone_stairs (+1)]; mined forbidden_arcanus:polished_darkstone_stairs
+item	forbidden_arcanus:polished_darkstone_wall	Polished Darkstone Wall		recipe crafting_shaped×1, create:sandpaper_polishing×1 [create_dragons_plus:sandpaper_polishing/forbidden_arcanus/darkstone_wall (+1)]; mined forbidden_arcanus:polished_darkstone_wall
+item	forbidden_arcanus:polished_soulless_sandstone	Polished Soulless Sandstone		recipe crafting_shaped×1, create:sandpaper_polishing×1, stonecutting×1 [create_dragons_plus:sandpaper_polishing/forbidden_arcanus/soulless_sandstone (+2)]; mined forbidden_arcanus:polished_soulless_sandstone	4: forbidden_arcanus:polished_soulless_sandstone_slab, forbidden_arcanus:polished_soulless_sandstone_slab_from_polished_soulless_sandstone_stonecutting (+2)
+item	forbidden_arcanus:polished_soulless_sandstone_slab	Polished Soulless Sandstone Slab		recipe crafting_shaped×1, create:sandpaper_polishing×1, stonecutting×2 [create_dragons_plus:sandpaper_polishing/forbidden_arcanus/soulless_sandstone_slab (+3)]; mined forbidden_arcanus:polished_soulless_sandstone_slab
+item	forbidden_arcanus:polished_soulless_sandstone_stairs	Polished Soulless Sandstone Stairs		recipe crafting_shaped×1, create:sandpaper_polishing×1, stonecutting×2 [create_dragons_plus:sandpaper_polishing/forbidden_arcanus/soulless_sandstone_stairs (+3)]; mined forbidden_arcanus:polished_soulless_sandstone_stairs
+item	forbidden_arcanus:purple_quantum_catcher	Purple Quantum Catcher		recipe crafting_shaped×1 [forbidden_arcanus:purple_quantum_catcher]
+item	forbidden_arcanus:quantum_catcher	Quantum Catcher			16: forbidden_arcanus:black_quantum_catcher, forbidden_arcanus:blue_quantum_catcher (+14)
+item	forbidden_arcanus:quantum_core	Quantum Core		recipe crafting_shapeless×1 [forbidden_arcanus:quantum_core]; mined forbidden_arcanus:quantum_core
+item	forbidden_arcanus:quantum_injector	Quantum Injector		mined forbidden_arcanus:quantum_injector
+item	forbidden_arcanus:red_quantum_catcher	Red Quantum Catcher		recipe crafting_shaped×1 [forbidden_arcanus:red_quantum_catcher]
+item	forbidden_arcanus:reinforced_deorum_axe	item.forbidden_arcanus.reinforced_deorum_axe	durability 2561
+item	forbidden_arcanus:reinforced_deorum_blacksmith_gavel	Reinforced Deorum Blacksmith Gavel	durability 2561
+item	forbidden_arcanus:reinforced_deorum_hoe	item.forbidden_arcanus.reinforced_deorum_hoe	durability 2561
+item	forbidden_arcanus:reinforced_deorum_pickaxe	item.forbidden_arcanus.reinforced_deorum_pickaxe	durability 2561
+item	forbidden_arcanus:reinforced_deorum_shovel	item.forbidden_arcanus.reinforced_deorum_shovel	durability 2561
+item	forbidden_arcanus:reinforced_deorum_sword	item.forbidden_arcanus.reinforced_deorum_sword	durability 2561
+item	forbidden_arcanus:research_desk	block.forbidden_arcanus.research_desk
+item	forbidden_arcanus:rune	Rune		recipe blasting×1, crafting_shapeless×1, forbidden_arcanus:clibano_combustion×1, smelting×1 [forbidden_arcanus:blasting/rune_from_blasting (+3)]; mined forbidden_arcanus:runic_darkstone, forbidden_arcanus:runic_deepslate (+1)	4: forbidden_arcanus:quantum_core, forbidden_arcanus:rune_block_from_rune (+2)
+item	forbidden_arcanus:rune_block	Rune Block		recipe crafting_shaped×1 [forbidden_arcanus:rune_block_from_rune]; mined forbidden_arcanus:rune_block	1: forbidden_arcanus:rune_from_rune_block
+item	forbidden_arcanus:runic_darkstone	Runic Darkstone		mined forbidden_arcanus:runic_darkstone
+item	forbidden_arcanus:runic_deepslate	Runic Deepslate		mined forbidden_arcanus:runic_deepslate
+item	forbidden_arcanus:runic_glass	Runic Glass		recipe crafting_shaped×1 [forbidden_arcanus:runic_glass]; mined forbidden_arcanus:runic_glass	322: agritechevolved:cloche_dome, apotheosis:gem_case (+320)
+item	forbidden_arcanus:runic_glass_pane	Runic Glass Pane		recipe crafting_shaped×1 [forbidden_arcanus:runic_glass_pane]; mined forbidden_arcanus:runic_glass_pane	232: create:framed_glass_pane_from_glass_panes_colorless_stonecutting, create:horizontal_framed_glass_pane_from_glass_panes_colorless_stonecutting (+230)
+item	forbidden_arcanus:runic_stone	Runic Stone		mined forbidden_arcanus:runic_stone
+item	forbidden_arcanus:sea_prism	Sea Prism			1: forbidden_arcanus:smithing/apply_aquatic_modifier
+item	forbidden_arcanus:silver_dragon_scale	Silver Dragon Scale		recipe crafting_shaped×1 [forbidden_arcanus:silver_dragon_scale]
+item	forbidden_arcanus:smelter_prism	Smelter Prism	durability 200		1: forbidden_arcanus:smithing/apply_fiery_modifier
+item	forbidden_arcanus:soul	Soul		loot forbidden_arcanus:entities/lost_soul
+item	forbidden_arcanus:soul_binding_crystal	Soul Binding Crystal			1: forbidden_arcanus:smithing/apply_soulbound_modifier
+item	forbidden_arcanus:soul_crimson_stone	Soul Crimson Stone
+item	forbidden_arcanus:soul_extractor	Soul Extractor	durability 128	recipe crafting_shaped×1 [forbidden_arcanus:soul_extractor]
+item	forbidden_arcanus:soulless_sand	Soulless Sand		mined forbidden_arcanus:soulless_sand	1: forbidden_arcanus:soulless_sandstone
+item	forbidden_arcanus:soulless_sandstone	Soulless Sandstone		recipe crafting_shaped×1 [forbidden_arcanus:soulless_sandstone]; mined forbidden_arcanus:soulless_sandstone	13: create_dragons_plus:sandpaper_polishing/forbidden_arcanus/soulless_sandstone, forbidden_arcanus:cut_soulless_sandstone_from_soulless_sandstone_stonecutting (+11)
+item	forbidden_arcanus:soulless_sandstone_slab	Soulless Sandstone Slab		recipe crafting_shaped×1, stonecutting×1 [forbidden_arcanus:soulless_sandstone_slab (+1)]; mined forbidden_arcanus:soulless_sandstone_slab	1: create_dragons_plus:sandpaper_polishing/forbidden_arcanus/soulless_sandstone_slab
+item	forbidden_arcanus:soulless_sandstone_stairs	Soulless Sandstone Stairs		recipe crafting_shaped×1, stonecutting×1 [forbidden_arcanus:soulless_sandstone_stairs (+1)]; mined forbidden_arcanus:soulless_sandstone_stairs	1: create_dragons_plus:sandpaper_polishing/forbidden_arcanus/soulless_sandstone_stairs
+item	forbidden_arcanus:soulless_sandstone_wall	Soulless Sandstone Wall		recipe crafting_shaped×1, stonecutting×1 [forbidden_arcanus:soulless_sandstone_wall (+1)]; mined forbidden_arcanus:soulless_sandstone_wall
+item	forbidden_arcanus:spawner_scrap	Spawner Scrap		mined forbidden_arcanus:additions/spawner_scrap_addition
+item	forbidden_arcanus:spectral_eye_amulet	Spectral Eye Amulet		recipe crafting_shaped×1 [forbidden_arcanus:spectral_eye_amulet]
+item	forbidden_arcanus:splash_aureal_bottle	Splash Aureal Bottle		loot forbidden_arcanus:chests/additions/simple_dungeon_additions
+item	forbidden_arcanus:stella_arcanum	Stella Arcanum		mined forbidden_arcanus:stella_arcanum
+item	forbidden_arcanus:stellarite_block	Stellarite Block		recipe crafting_shaped×1 [forbidden_arcanus:stellarite_block_from_stellarite_piece]; mined forbidden_arcanus:stellarite_block	1: forbidden_arcanus:stellarite_piece_from_stellarite_block
+item	forbidden_arcanus:stellarite_piece	Stellarite Piece		recipe crafting_shapeless×1 [forbidden_arcanus:stellarite_piece_from_stellarite_block]; mined forbidden_arcanus:stella_arcanum	1: forbidden_arcanus:stellarite_block_from_stellarite_piece
+item	forbidden_arcanus:stone_blacksmith_gavel	Stone Blacksmith Gavel	durability 131	recipe crafting_shaped×1 [forbidden_arcanus:stone_blacksmith_gavel]
+item	forbidden_arcanus:stripped_aurum_log	Stripped Aurum Log		recipe create:cutting×1 [create:cutting/runtime_generated/compat/forbidden_arcanus/aurum_log_to_stripped_aurum_log]; mined forbidden_arcanus:stripped_aurum_log	2: create:cutting/runtime_generated/compat/forbidden_arcanus/stripped_aurum_log_to_aurum_planks, forbidden_arcanus:stripped_aurum_wood
+item	forbidden_arcanus:stripped_aurum_wood	Stripped Aurum Wood		recipe crafting_shaped×1, create:cutting×1 [create:cutting/runtime_generated/compat/forbidden_arcanus/aurum_wood_to_stripped_aurum_wood (+1)]; mined forbidden_arcanus:stripped_aurum_wood	1: create:cutting/runtime_generated/compat/forbidden_arcanus/stripped_aurum_wood_to_aurum_planks
+item	forbidden_arcanus:tentacle	Tentacle	nutrition 2, saturation 0.4	loot forbidden_arcanus:entities/additions/tentacle_addition	1: forbidden_arcanus:smelting/cooked_tentacle
+item	forbidden_arcanus:terrastomp_prism	Terrastomp Prism			1: forbidden_arcanus:smithing/apply_demolishing_modifier
+item	forbidden_arcanus:test_tube	Test Tube		recipe crafting_shapeless×1 [forbidden_arcanus:test_tube]
+item	forbidden_arcanus:tiled_polished_darkstone_bricks	Tiled Polished Darkstone Bricks		recipe stonecutting×3 [forbidden_arcanus:tiled_polished_darkstone_bricks_from_darkstone_stonecutting (+2)]; mined forbidden_arcanus:tiled_polished_darkstone_bricks
+item	forbidden_arcanus:tyr_boots	Tyr Boots	durability 546, armor +7 feet, armor_toughness +3 feet, knockback_resistance +0.1 feet, epicfight:stamina -2.25 feet, epicfight_poise:poise +15 feet, forbidden_arcanus:generic.aureal_regeneration +2 feet, integrated_superheroes:ability_damage +50% feet
+item	forbidden_arcanus:tyr_chestplate	Tyr Chestplate	durability 672, armor +12 chest, armor_toughness +3 chest, knockback_resistance +0.1 chest, epicfight:stamina -3.75 chest, epicfight_poise:poise +40 chest, forbidden_arcanus:generic.aureal_regeneration +4 chest, integrated_superheroes:ability_damage +30% chest
+item	forbidden_arcanus:tyr_helmet	Tyr Helmet	durability 462, armor +8 head, armor_toughness +3 head, knockback_resistance +0.1 head, epicfight:stamina -2.25 head, epicfight_poise:poise +15 head, forbidden_arcanus:generic.aureal_regeneration +2 head, integrated_superheroes:ability_damage +50% head
+item	forbidden_arcanus:tyr_leggings	Tyr Leggings	durability 630, armor +10 legs, armor_toughness +3 legs, knockback_resistance +0.1 legs, epicfight:stamina -3.75 legs, epicfight_poise:poise +30 legs, forbidden_arcanus:generic.aureal_regeneration +2 legs, integrated_superheroes:ability_damage +35% legs
+item	forbidden_arcanus:utrem_jar	Utrem Jar		recipe crafting_shaped×1 [forbidden_arcanus:utrem_jar]; mined forbidden_arcanus:utrem_jar	1: forbidden_arcanus:soul_extractor
+item	forbidden_arcanus:wax	Wax		recipe crafting_shapeless×1 [forbidden_arcanus:wax]
+item	forbidden_arcanus:whirlwind_prism	Whirlwind Prism
+item	forbidden_arcanus:white_quantum_catcher	White Quantum Catcher		recipe crafting_shaped×1 [forbidden_arcanus:white_quantum_catcher]
+item	forbidden_arcanus:wooden_blacksmith_gavel	Wooden Blacksmith Gavel	durability 59	recipe crafting_shaped×1 [forbidden_arcanus:wooden_blacksmith_gavel]
+item	forbidden_arcanus:xpetrified_orb	Xpetrified Orb
+item	forbidden_arcanus:yellow_orchid	Yellow Orchid		recipe agritechevolved:crop×1, botanypots:crop×1 [agritechevolved:planter/crop/forbidden_arcanus/yellow_orchid (+1)]; mined forbidden_arcanus:potted_yellow_orchid, forbidden_arcanus:yellow_orchid	4: agritechevolved:planter/crop/forbidden_arcanus/yellow_orchid, ars_unification:crush/mekanism/crushing/biofuel/small_flowers (+2)
+item	forbidden_arcanus:yellow_quantum_catcher	Yellow Quantum Catcher		recipe crafting_shaped×1 [forbidden_arcanus:yellow_quantum_catcher]
+ritual	forbidden_arcanus:boss_catcher			registry forbidden_arcanus:hephaestus_forge/ritual
+ritual	forbidden_arcanus:draco_arcanus_boots			registry forbidden_arcanus:hephaestus_forge/ritual
+ritual	forbidden_arcanus:draco_arcanus_chestplate			registry forbidden_arcanus:hephaestus_forge/ritual
+ritual	forbidden_arcanus:draco_arcanus_helmet			registry forbidden_arcanus:hephaestus_forge/ritual
+ritual	forbidden_arcanus:draco_arcanus_leggings			registry forbidden_arcanus:hephaestus_forge/ritual
+ritual	forbidden_arcanus:eternal_stella			registry forbidden_arcanus:hephaestus_forge/ritual
+ritual	forbidden_arcanus:ferrognetic_mixture			registry forbidden_arcanus:hephaestus_forge/ritual
+ritual	forbidden_arcanus:quantum_catcher			registry forbidden_arcanus:hephaestus_forge/ritual
+ritual	forbidden_arcanus:quantum_injector			registry forbidden_arcanus:hephaestus_forge/ritual
+ritual	forbidden_arcanus:sea_prism			registry forbidden_arcanus:hephaestus_forge/ritual
+ritual	forbidden_arcanus:smelter_prism			registry forbidden_arcanus:hephaestus_forge/ritual
+ritual	forbidden_arcanus:soul_binding_crystal			registry forbidden_arcanus:hephaestus_forge/ritual
+ritual	forbidden_arcanus:terrastomp_prism			registry forbidden_arcanus:hephaestus_forge/ritual
+ritual	forbidden_arcanus:tyr_boots			registry forbidden_arcanus:hephaestus_forge/ritual
+ritual	forbidden_arcanus:tyr_chestplate			registry forbidden_arcanus:hephaestus_forge/ritual
+ritual	forbidden_arcanus:tyr_helmet			registry forbidden_arcanus:hephaestus_forge/ritual
+ritual	forbidden_arcanus:tyr_leggings			registry forbidden_arcanus:hephaestus_forge/ritual
+ritual	forbidden_arcanus:upgrade_tier_2			registry forbidden_arcanus:hephaestus_forge/ritual
+ritual	forbidden_arcanus:upgrade_tier_3			registry forbidden_arcanus:hephaestus_forge/ritual
+ritual	forbidden_arcanus:upgrade_tier_4			registry forbidden_arcanus:hephaestus_forge/ritual
+ritual	forbidden_arcanus:upgrade_tier_5			registry forbidden_arcanus:hephaestus_forge/ritual
+ritual	forbidden_arcanus:whirlwind_prism			registry forbidden_arcanus:hephaestus_forge/ritual

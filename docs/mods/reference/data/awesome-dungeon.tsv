@@ -1,0 +1,10 @@
+kind	id	name	stats	obtain	used_in
+structure	awesomedungeon:abandoned_oak_palace		awesomedungeon:awesome_structure, surface_structures	awesomedungeon:abandoned_oak_palace spacing 50/25; 1 biomes: minecraft:sunflower_plains
+structure	awesomedungeon:better_default_jungle_temple		awesomedungeon:awesome_structure, surface_structures	awesomedungeon:better_default_jungle_temple spacing 50/25; 1 biomes: minecraft:bamboo_jungle
+structure	awesomedungeon:desert_temple_husk		awesomedungeon:awesome_structure, surface_structures	awesomedungeon:desert_temple_husk spacing 50/25; 1 biomes: minecraft:desert
+structure	awesomedungeon:jungle_giant_tree		awesomedungeon:awesome_structure, surface_structures	awesomedungeon:jungle_giant_tree spacing 50/25; 1 biomes: minecraft:jungle
+structure	awesomedungeon:mushroom_abandonned		awesomedungeon:awesome_structure, surface_structures	awesomedungeon:mushroom_abandonned spacing 50/25; 1 biomes: minecraft:plains
+structure	awesomedungeon:swamp_big_temple		awesomedungeon:awesome_structure, surface_structures	awesomedungeon:swamp_big_temple spacing 50/25; 1 biomes: minecraft:swamp
+structure	awesomedungeon:the_usine		awesomedungeon:awesome_structure, surface_structures	awesomedungeon:the_usine spacing 50/25; 1 biomes: minecraft:river
+structure	awesomedungeon:the_ztower		awesomedungeon:awesome_structure, surface_structures	awesomedungeon:the_ztower spacing 50/25; 1 biomes: minecraft:dark_forest
+structure	awesomedungeon:witch_castle		awesomedungeon:awesome_structure, surface_structures	awesomedungeon:witch_castle spacing 50/25; 1 biomes: minecraft:taiga

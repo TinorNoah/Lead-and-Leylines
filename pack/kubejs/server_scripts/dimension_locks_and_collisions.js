@@ -61,14 +61,16 @@ for (const dimId of HBM_SPACE_DIMS) {
   }
 }
 
+function earned(player, advId) {
+  const holder = player.server.getAdvancements().get(ResourceLocation.parse(advId))
+  return holder && player.getAdvancements().getOrStartProgress(holder).isDone()
+}
+
 function hasUnlockedGate(player, advId) {
   const server = player.server
   if (!server) return false
 
-  const holder = server.getAdvancements().get(ResourceLocation.parse(advId))
-  if (holder && player.getAdvancements().getOrStartProgress(holder).isDone()) {
-    return true
-  }
+  if (earned(player, advId)) return true
 
   // Team / world sync fallback so FTB Teams / co-op squads progress cleanly together
   const gates = server.persistentData.getCompound('ll_unlocked_gates')
@@ -148,7 +150,8 @@ const WATCHED_ADVANCEMENTS = [
   'lead_leylines:act3_omniversal_victory',
 ]
 
-for (const advId of WATCHED_ADVANCEMENTS) {
+// Rhino shares a for-of binding between delayed handlers. Bind each ID in its own call.
+WATCHED_ADVANCEMENTS.forEach(advId => {
   PlayerEvents.advancement(advId, event => {
     const { player, server } = event
     recordGateUnlock(server, advId)
@@ -161,18 +164,22 @@ for (const advId of WATCHED_ADVANCEMENTS) {
       }
     }
 
-    if (advId === 'armageddon_mod:overworld_conqueror') {
+    if (advId === 'armageddon_mod:the_iron_keeper') {
+      if (server.persistentData.getBoolean('ll_first_watch')) player.tell(Text.gold('Pell · The contact closed! Come try the spanner plate at the workshop.'))
+    } else if (advId === 'armageddon_mod:the_gold_keeper') {
+      if (server.persistentData.getBoolean('ll_first_watch')) player.tell(Text.aqua('Maren · There’s a sound under the boards. Come down to the tide gauge by the Commons.'))
+    } else if (advId === 'armageddon_mod:overworld_conqueror') {
       grantCustomAdvancement(player, 'lead_leylines:collision_1_nether')
       server.tell(Text.gray('Every flame you can see leans the same way, and then stands up straight again. Somewhere behind you, something has stopped moving.').italic())
     } else if (advId === 'lead_leylines:act1_anchor_failed') {
-      server.tell(Text.red('A sound like a held breath let go. The ground has somewhere to be.').italic())
+      server.tell(Text.red('For four seconds the ferry lands. Then the Anchor splits. Stay clear of the breach.').italic())
     } else if (advId === 'lead_leylines:act2_sovereigns_crown') {
-      server.tell(Text.gold('The sky holds still. It seems to be waiting for you to speak first.').italic())
+      server.tell(Text.gold('Ilse draws the coastline in ink. The sky holds steady above the launch pad.').italic())
     } else if (advId === 'lead_leylines:act3_omniversal_victory') {
       server.tell(Text.white('Somebody, a long way off, is finishing a joke.').italic())
     }
   })
-}
+})
 
 PlayerEvents.loggedIn(event => {
   const { player } = event
@@ -196,23 +203,64 @@ const ITEM_ADVANCEMENT_MAP = {
   'kubejs:omniversal_core': 'lead_leylines:act3_omniversal_victory',
 }
 
-for (const [itemId, advId] of Object.entries(ITEM_ADVANCEMENT_MAP)) {
+Object.keys(ITEM_ADVANCEMENT_MAP).forEach(itemId => {
+  const advId = ITEM_ADVANCEMENT_MAP[itemId]
   PlayerEvents.inventoryChanged(itemId, event => {
     grantCustomAdvancement(event.player, advId)
   })
+})
+
+// Personal clues never write to the shared travel ledger.
+const WATCH = {
+  bell: {
+    sound: 'minecraft:block.bell.use',
+    line: 'One pull. Three knocks come back up the cable. Vance writes down the time. He had the page open already.',
+  },
+  spanner: {
+    gate: 'armageddon_mod:the_iron_keeper',
+    hint: 'Pell has tied the contact open with string. Come back after the Iron Colossus.',
+    sound: 'minecraft:block.copper_bulb.turn_on',
+    line: 'The contact snaps shut. A woman calls fares through the static. Six to cross. Five paid. One carried.',
+  },
+  tide: {
+    gate: 'armageddon_mod:the_gold_keeper',
+    hint: 'The needle catches on the edge of a coin. Come back after the Goblin Lord.',
+    sound: 'minecraft:entity.boat.paddle_water',
+    line: 'Six wet prints rise on the board. Five big hands and a little one. Maren kneels to put her palm against it. “All right, love. We’ll hold the boat.”',
+  },
 }
+
+function readWatch(player, glyph) {
+  const station = WATCH[glyph]
+  if (station.gate && !earned(player, station.gate)) {
+    player.setStatusMessage(Text.gold(station.hint))
+    return
+  }
+  const holder = player.server.getAdvancements().get(ResourceLocation.parse('lead_leylines:watch_' + glyph))
+  if (holder) player.getAdvancements().award(holder, 'trigger')
+  player.tell(Text.aqua(station.line))
+  player.playNotifySound(station.sound, 'players', 0.8, 1.0)
+}
+
+Object.keys(WATCH).forEach(glyph => {
+  BlockEvents.rightClicked('kubejs:watch_' + glyph, event => {
+    if (event.level.isClientSide() || String(event.hand) !== 'MAIN_HAND' || !event.item.isEmpty()) return
+    readWatch(event.player, glyph)
+    event.cancel()
+  })
+})
 
 // 3. Collectible Lore Item Reader
 const LORE_TEXTS = {
   'kubejs:lore_datapad_bastion': [
     '§b[Vance, fourteenth day]',
     '§7I keep starting this with the date, and I keep crossing it out. Forty-one of us tonight. A man arrived with half a piano. We asked him what happened to the rest and he said, "She is still playing it."',
-    '§7I have given everybody a job. It does not matter what the job is.',
+    '§7At 03:15 the ferry bell rang under the floor. Maren made me carry a bucket down to the gallery. Salt water, she said, tasting the tip of her finger. Then she asked me how many times it rang.',
   ],
   'kubejs:lore_datapad_keepers': [
     '§b[Kael, scratched on the back of a ration card]',
     '§7Twelve. I have found where twelve of them stand. They do not hunt and they do not wander. I drew the places on one sheet for Ilse and she went very quiet, and then she joined them up.',
-    '§7I have asked her not to show it to anybody yet.',
+    '§7Found an allium in the crease of an iron hand. There was a child’s mitten underneath it. I put the flower back.',
   ],
   'kubejs:lore_tablet_verdant': [
     '§a[A stone tablet. The hand is old, but somebody has pressed a fresh leaf into it.]',
@@ -241,12 +289,19 @@ const LORE_TEXTS = {
   ],
 }
 
-for (const [itemId, lines] of Object.entries(LORE_TEXTS)) {
+Object.keys(LORE_TEXTS).forEach(itemId => {
+  const lines = LORE_TEXTS[itemId]
   ItemEvents.rightClicked(itemId, event => {
     const { player, level } = event
     if (level.isClientSide()) return
     for (const line of lines) player.tell(line)
+    // The radio also works where spawn protection blocks non-operators from using the plaques.
+    if (itemId === 'kubejs:lore_datapad_bastion' && (player.isShiftKeyDown() || !player.server.persistentData.getBoolean('ll_first_watch'))) {
+      for (const glyph of Object.keys(WATCH)) {
+        if (!WATCH[glyph].gate || earned(player, WATCH[glyph].gate)) readWatch(player, glyph)
+      }
+    }
     player.playNotifySound('minecraft:item.book.page_turn', 'players', 0.8, 1.0)
     player.addItemCooldown(event.item.item, 20)
   })
-}
+})

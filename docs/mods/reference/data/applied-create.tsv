@@ -1,0 +1,39 @@
+kind	id	name	stats	obtain	used_in
+item	appliedcreate:advanced_stress_circuit_board	Brass Stress Circuit Board		recipe ae2:inscriber×1, extendedae:circuit_cutter×1 [appliedcreate:circuit_cutter/advanced_stress_circuit_board (+1)]	3: appliedcreate:crystal_assembler/advanced_stress_processor, appliedcreate:inscriber/advanced_stress_processor (+1)
+item	appliedcreate:advanced_stress_processor	Brass Stress Processor		recipe ae2:inscriber×1, extendedae:crystal_assembler×1, mekmm:pressing×1 [appliedcreate:crystal_assembler/advanced_stress_processor (+2)]	5: appliedcreate:stress_storage_component_16m, appliedcreate:stress_storage_component_1m (+3)
+item	appliedcreate:andesite_pattern_provider	Andesite Pattern Provider		recipe crafting_shapeless×1, create:mechanical_crafting×1 [appliedcreate:andesite_pattern_provider (+1)]; mined appliedcreate:andesite_pattern_provider	1: appliedcreate:andesite_pattern_provider_part
+item	appliedcreate:andesite_pattern_provider_part	Andesite Pattern Provider		recipe crafting_shapeless×1 [appliedcreate:andesite_pattern_provider_part]	1: appliedcreate:andesite_pattern_provider_from_part
+item	appliedcreate:andesite_stress_cell_housing	Andesite Stress Cell Housing		recipe crafting_shaped×1 [appliedcreate:andesite_stress_cell_housing]	5: appliedcreate:stress_storage_cell_16k, appliedcreate:stress_storage_cell_1k (+3)
+item	appliedcreate:brass_pattern_provider	Brass Pattern Provider		recipe crafting_shapeless×1, create:mechanical_crafting×1 [appliedcreate:brass_pattern_provider (+1)]; mined appliedcreate:brass_pattern_provider	2: appliedcreate:brass_pattern_provider_part, appliedcreate:brass_pattern_provider_upgrade
+item	appliedcreate:brass_pattern_provider_part	Brass Pattern Provider		recipe crafting_shapeless×1 [appliedcreate:brass_pattern_provider_part]	1: appliedcreate:brass_pattern_provider_from_part
+item	appliedcreate:brass_pattern_provider_upgrade	Brass Pattern Provider Upgrade		recipe crafting_shapeless×1 [appliedcreate:brass_pattern_provider_upgrade]
+item	appliedcreate:brass_stress_cell_housing	Brass Stress Cell Housing		recipe crafting_shaped×1 [appliedcreate:brass_stress_cell_housing]	5: appliedcreate:stress_storage_cell_16m, appliedcreate:stress_storage_cell_1m (+3)
+item	appliedcreate:creative_stress_cell	Creative Stress Cell
+item	appliedcreate:kinetic_energy_acceptor	Kinetic Energy Acceptor		recipe create:mechanical_crafting×1 [appliedcreate:kinetic_energy_acceptor]; mined appliedcreate:kinetic_energy_acceptor
+item	appliedcreate:me_blueprint_cannon	ME Blueprint Cannon		mined appliedcreate:me_blueprint_cannon
+item	appliedcreate:me_gearbox	ME Gearbox		recipe create:mechanical_crafting×1 [appliedcreate:me_gearbox]; mined appliedcreate:me_gearbox
+item	appliedcreate:spatial_assembler	Spatial Assembler		mined appliedcreate:spatial_assembler
+item	appliedcreate:stress_circuit_board	Andesite Stress Circuit Board		recipe ae2:inscriber×1, ars_nouveau:crush×1, extendedae:circuit_cutter×1 [appliedcreate:circuit_cutter/stress_circuit_board (+2)]	3: appliedcreate:crystal_assembler/stress_processor, appliedcreate:inscriber/stress_processor (+1)
+item	appliedcreate:stress_p2p_tunnel	Stress P2P Tunnel
+item	appliedcreate:stress_processor	Andesite Stress Processor		recipe ae2:inscriber×1, extendedae:crystal_assembler×1, mekmm:pressing×1 [appliedcreate:crystal_assembler/stress_processor (+2)]	5: appliedcreate:stress_storage_component_16k, appliedcreate:stress_storage_component_1k (+3)
+item	appliedcreate:stress_storage_cell_16k	16k Stress Storage Cell		recipe crafting_shapeless×1 [appliedcreate:stress_storage_cell_16k]
+item	appliedcreate:stress_storage_cell_16m	16M Stress Storage Cell		recipe crafting_shapeless×1 [appliedcreate:stress_storage_cell_16m]
+item	appliedcreate:stress_storage_cell_1k	1k Stress Storage Cell		recipe crafting_shapeless×1 [appliedcreate:stress_storage_cell_1k]
+item	appliedcreate:stress_storage_cell_1m	1M Stress Storage Cell		recipe crafting_shapeless×1 [appliedcreate:stress_storage_cell_1m]
+item	appliedcreate:stress_storage_cell_256k	256k Stress Storage Cell		recipe crafting_shapeless×1 [appliedcreate:stress_storage_cell_256k]
+item	appliedcreate:stress_storage_cell_256m	256M Stress Storage Cell		recipe crafting_shapeless×1 [appliedcreate:stress_storage_cell_256m]
+item	appliedcreate:stress_storage_cell_4k	4k Stress Storage Cell		recipe crafting_shapeless×1 [appliedcreate:stress_storage_cell_4k]
+item	appliedcreate:stress_storage_cell_4m	4M Stress Storage Cell		recipe crafting_shapeless×1 [appliedcreate:stress_storage_cell_4m]
+item	appliedcreate:stress_storage_cell_64k	64k Stress Storage Cell		recipe crafting_shapeless×1 [appliedcreate:stress_storage_cell_64k]
+item	appliedcreate:stress_storage_cell_64m	64M Stress Storage Cell		recipe crafting_shapeless×1 [appliedcreate:stress_storage_cell_64m]
+item	appliedcreate:stress_storage_component_16k	16k Stress Storage Assembly		recipe crafting_shaped×1 [appliedcreate:stress_storage_component_16k]	2: appliedcreate:stress_storage_cell_16k, appliedcreate:stress_storage_component_64k
+item	appliedcreate:stress_storage_component_16m	16M Stress Storage Assembly		recipe crafting_shaped×1 [appliedcreate:stress_storage_component_16m]	2: appliedcreate:stress_storage_cell_16m, appliedcreate:stress_storage_component_64m
+item	appliedcreate:stress_storage_component_1k	1k Stress Storage Assembly		recipe crafting_shaped×1 [appliedcreate:stress_storage_component_1k]	2: appliedcreate:stress_storage_cell_1k, appliedcreate:stress_storage_component_4k
+item	appliedcreate:stress_storage_component_1m	1M Stress Storage Assembly		recipe crafting_shaped×1 [appliedcreate:stress_storage_component_1m]	2: appliedcreate:stress_storage_cell_1m, appliedcreate:stress_storage_component_4m
+item	appliedcreate:stress_storage_component_256k	256k Stress Storage Assembly		recipe crafting_shaped×1 [appliedcreate:stress_storage_component_256k]	2: appliedcreate:stress_storage_cell_256k, appliedcreate:stress_storage_component_1m
+item	appliedcreate:stress_storage_component_256m	256M Stress Storage Assembly		recipe crafting_shaped×1 [appliedcreate:stress_storage_component_256m]	1: appliedcreate:stress_storage_cell_256m
+item	appliedcreate:stress_storage_component_4k	4k Stress Storage Assembly		recipe crafting_shaped×1 [appliedcreate:stress_storage_component_4k]	2: appliedcreate:stress_storage_cell_4k, appliedcreate:stress_storage_component_16k
+item	appliedcreate:stress_storage_component_4m	4M Stress Storage Assembly		recipe crafting_shaped×1 [appliedcreate:stress_storage_component_4m]	2: appliedcreate:stress_storage_cell_4m, appliedcreate:stress_storage_component_16m
+item	appliedcreate:stress_storage_component_64k	64k Stress Storage Assembly		recipe crafting_shaped×1 [appliedcreate:stress_storage_component_64k]	2: appliedcreate:stress_storage_cell_64k, appliedcreate:stress_storage_component_256k
+item	appliedcreate:stress_storage_component_64m	64M Stress Storage Assembly		recipe crafting_shaped×1 [appliedcreate:stress_storage_component_64m]	2: appliedcreate:stress_storage_cell_64m, appliedcreate:stress_storage_component_256m
+item	appliedcreate:whichball_skin_doll	Whichball Skin Doll		recipe crafting_shaped×1 [appliedcreate:whichball_skin_doll]	1: appliedcreate:circuit_cutter/whichball_skin_doll_to_golden_carrot

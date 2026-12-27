@@ -1,0 +1,687 @@
+kind	id	name	stats	obtain	used_in
+biome	neovitae:dungeon_void		temperature 1	in neovitae:dungeon	45 spawn rows
+block	neovitae:alchemy_array	Alchemy Array	hardness 1
+block	neovitae:animated_spiritus_block	Animated Spiritus Essence	hardness 100
+block	neovitae:blood_light	Blood Light	hardness 0
+block	neovitae:essentia_vitae_block	Essentia Vitae	hardness 100
+block	neovitae:liquified_experience_block	Liquified Experience	hardness 100
+block	neovitae:phantom_bridge	Phantom Bridge	hardness -1
+block	neovitae:spectral_block	Spectral Block	hardness 0
+dimension	neovitae:dungeon	The Demon Realm	NoiseBasedChunkGenerator (2f2e0364)     preset     = none     noise      = neovitae:dungeon_void     features   = apotheosis(6), netherite_tweaks_luna(8)	1 biomes
+effect	neovitae:anima_severance	Anima Severance
+effect	neovitae:blessed_sacrifice	Blessed Sacrifice
+effect	neovitae:bounce	Bounce
+effect	neovitae:firefuse	Fire Fuse
+effect	neovitae:flight	Flight
+effect	neovitae:gravity	Gravity
+effect	neovitae:grounded	Grounded
+effect	neovitae:hard_cloak	Hard Cloak
+effect	neovitae:heavy_heart	Heavy Heart
+effect	neovitae:obsidian_cloak	Obsidian Cloak
+effect	neovitae:passivity	Passivity
+effect	neovitae:plantleech	Plant Leech
+effect	neovitae:sacrificiallamb	Sacrificial Lamb
+effect	neovitae:soft_fall	Soft Fall
+effect	neovitae:soulfray	Soul Fray
+effect	neovitae:soulsnare	Soul Snare
+effect	neovitae:spectral_sight	Spectral Sight
+effect	neovitae:suspended	Suspended
+entity	neovitae:blood_light	Blood Light	misc	placed in neovitae:four_way_corridor_loot, neovitae:mini_dungeon/portal_nether, neovitae:ritual/edge_of_the_hidden_realm (+6)
+entity	neovitae:daemonium_animaris	Daemonium Animaris	monster, health 30, damage 7, armor 2	placed in neovitae:standard/big_library_1, neovitae:standard/challenge_tower_1, neovitae:standard/challenge_tower_2 (+2)	loot neovitae:entities/daemonium_animaris
+entity	neovitae:daemonium_corrodis	Daemonium Corrodis	monster, health 100, damage 8, armor 15	placed in neovitae:standard/challenge_tower_1, neovitae:standard/challenge_tower_2, neovitae:standard/mine_built_shaft_1 (+3)	loot neovitae:entities/daemonium_corrodis
+entity	neovitae:daemonium_cruoris	Daemonium Cruoris	monster, health 30, damage 5, armor 4	placed in neovitae:mini_dungeon/armoury, neovitae:mini_dungeon/crypt, neovitae:spiral_staircase (+20)	loot neovitae:entities/daemonium_cruoris
+entity	neovitae:daemonium_doloris	Daemonium Doloris	monster, health 200, damage 10, armor 8	placed in neovitae:standard/challenge_tower_2, neovitae:standard/mine_entrance	loot neovitae:entities/daemonium_doloris
+entity	neovitae:daemonium_fervidis	Daemonium Fervidis	monster, health 150, damage 12, armor 10	placed in neovitae:spiral_staircase, neovitae:standard/destroyed_portal	loot neovitae:entities/daemonium_fervidis
+entity	neovitae:daemonium_glaciaris	Daemonium Glaciaris	monster, health 250, damage 10, armor 8	placed in neovitae:standard/big_library_1, neovitae:standard/small_smithy	loot neovitae:entities/daemonium_glaciaris
+entity	neovitae:daemonium_ignis	Daemonium Ignis	monster, health 60, damage 6, armor 7	placed in neovitae:mini_dungeon/farm, neovitae:mini_dungeon/portal_nether, neovitae:standard/small_smithy	loot neovitae:entities/daemonium_ignis
+entity	neovitae:daemonium_pestis	Daemonium Pestis	monster, health 30, damage 6, armor 2	placed in neovitae:standard/destroyed_portal, neovitae:standard/mine_downward_tunnel_1, neovitae:standard/mine_downward_tunnel_2 (+4)	loot neovitae:entities/daemonium_pestis
+entity	neovitae:daemonium_rancoris	Daemonium Rancoris	monster, health 45, damage 6, armor 4	placed in neovitae:mini_dungeon/library, neovitae:mini_dungeon/portal_nether, neovitae:spiral_staircase (+13)	loot neovitae:entities/daemonium_rancoris
+entity	neovitae:daemonium_voraxis	Daemonium Voraxis	monster, health 60, damage 8, armor 6	placed in neovitae:standard/challenge_tower_2, neovitae:standard/four_way_corridor_loot, neovitae:standard/small_library	loot neovitae:entities/daemonium_voraxis
+entity	neovitae:necromancy_summon	Undead Servant	creature, health 30, damage 5, armor 2
+entity	neovitae:necromancy_summon_husk	Desiccated Servant	creature, health 35, damage 5, armor 2
+entity	neovitae:necromancy_summon_skeleton	Skeletal Servant	creature, health 25, damage 2
+entity	neovitae:necromancy_summon_stray	Frozen Servant	creature, health 25, damage 2
+entity	neovitae:slime_vitae	Slime of Vitae	monster, health 20, damage 2	placed in neovitae:standard/antechamber, neovitae:standard/default_deadend, neovitae:standard/mine_built_shaft_1 (+4)
+entity-other	neovitae:blood_shield	Sanguine Ward	misc
+entity-other	neovitae:meteor	entity.neovitae.meteor	misc
+entity-other	neovitae:potion_flask	entity.neovitae.potion_flask	misc
+entity-other	neovitae:shaped_charge	entity.neovitae.shaped_charge	misc
+entity-other	neovitae:throwing_dagger	Throwing Dagger	misc
+entity-other	neovitae:throwing_dagger_syringe	Syringe Throwing Dagger	misc
+item	neovitae:activation_crystal_awakened	Awakened Activation Crystal		recipe neovitae:ara_vitae_recipe×1 [neovitae:ara_vitae/awakened_activation_crystal]	1: neovitae:hellfire_forge/divinus_activation_crystal
+item	neovitae:activation_crystal_creative	Creative Activation Crystal
+item	neovitae:activation_crystal_divinus	Divinus Activation Crystal		recipe neovitae:hellfire_forge×1 [neovitae:hellfire_forge/divinus_activation_crystal]
+item	neovitae:activation_crystal_weak	Weak Activation Crystal		recipe neovitae:ara_vitae_recipe×1 [neovitae:ara_vitae/weak_activation_crystal]	1: neovitae:ara_vitae/awakened_activation_crystal
+item	neovitae:advanced_cutting_fluid	Advanced Cutting Fluid	durability 4096	recipe neovitae:alchemytable×2 [neovitae:alchemytable/advance_cutting_fluid_sigil (+1)]; loot neovitae:chests/mines/decent_loot, neovitae:chests/mines/food_loot, neovitae:chests/mines/mine_key_loot (+1)	1: neovitae:hellfire_forge/deus_cutting_fluid
+item	neovitae:air_ritual_stone	Air Ritual Stone
+item	neovitae:air_scribe_tool	Inscription Tool: Air		recipe neovitae:ara_vitae_recipe×1 [neovitae:ara_vitae/air_tool]	1: neovitae:ritual_diviner
+item	neovitae:alchemy_flask	Alchemy Flask	durability 8	recipe crafting_shapeless×1, neovitae:ara_vitae_recipe×1 [neovitae:ara_vitae/alchemy_flask (+1)]	1: neovitae:rinse_alchemy_flask
+item	neovitae:alchemy_flask_lingering	Lingering Alchemy Flask	durability 8	recipe crafting_shapeless×1, neovitae:flask_item_transform×1 [neovitae:flask/flask_lingering (+1)]	1: neovitae:rinse_alchemy_flask_lingering
+item	neovitae:alchemy_flask_throwable	Throwable Alchemy Flask	durability 8	recipe crafting_shapeless×1, neovitae:flask_item_transform×1 [neovitae:flask/flask_splash (+1)]	1: neovitae:rinse_alchemy_flask_throwable
+item	neovitae:alternator	Dungeon Alternator		recipe neovitae:hellfire_forge×1 [neovitae:hellfire_forge/alternator]
+item	neovitae:amethyst_dust	Amethyst Dust		recipe neovitae:athanor×2 [neovitae:athanor/cutting_fluids/dusts_from_gravel_amethyst (+1)]	3: irons_spellbooks:filling/arcane_essence, neovitae:materials/blasting_amethyst_dust (+1)
+item	neovitae:amethyst_fragment	Amethyst Fragment		recipe neovitae:athanor×1 [neovitae:athanor/cutting_fluids/fragments_from_amethyst_cluster_amethyst]	2: neovitae:alchemytable/corrupted_amethyst, neovitae:athanor/resonator/gravels_amethyst
+item	neovitae:amethyst_gravel	Amethyst Gravel		recipe neovitae:alchemytable×1, neovitae:athanor×1 [neovitae:alchemytable/corrupted_amethyst (+1)]	1: neovitae:athanor/cutting_fluids/dusts_from_gravel_amethyst
+item	neovitae:amethyst_throwing_dagger	Amethyst Throwing Dagger		recipe neovitae:hellfire_forge×1 [neovitae:hellfire_forge/throwing_dagger_amethyst]	2: neovitae:athanor_potion/lingering_flask/tipped_throwing_dagger, neovitae:hellfire_forge/throwing_dagger_syringe
+item	neovitae:animated_spiritus	Animated Spiritus
+item	neovitae:animated_spiritus_bucket	Bucket of Animated Spiritus
+item	neovitae:animus_mote	Animus Mote		loot neovitae:chests/standard_dungeon/decent_loot, neovitae:chests/standard_dungeon/great_loot, neovitae:entities/daemonium_animaris	3: neovitae:athanor/resonator/spirit_accumulator, neovitae:hellfire_forge/demonite_trim_ingot (+1)
+item	neovitae:ara_vitae	Ara Vitae		recipe crafting_shaped×1 [neovitae:ara_vitae]; mined neovitae:ara_vitae	1: neovitae:ara_vitae/vitae_link
+item	neovitae:arcane_scribe_tool	Arcane Scribe Tool	durability 20	recipe neovitae:alchemytable×1 [neovitae:alchemytable/arcane_scribe_tool]
+item	neovitae:array_bounce	Bounce Array
+item	neovitae:array_collection	Collection Array
+item	neovitae:array_day	Sunrise Array
+item	neovitae:array_deflection	Deflection Array
+item	neovitae:array_elevator	Teleposition Array
+item	neovitae:array_ender_sever	Ender Sever Array
+item	neovitae:array_endless_fountain	Endless Fountain Array
+item	neovitae:array_freeze	Freeze Array
+item	neovitae:array_furnace	Furnace Array
+item	neovitae:array_growth	Growth Array
+item	neovitae:array_imprisonment	Array of Imprisonment
+item	neovitae:array_light	Light Array
+item	neovitae:array_liquified_experience	Array of Liquified Experience
+item	neovitae:array_loyal_friends	Array of Loyal Friends
+item	neovitae:array_miner	Miner Array
+item	neovitae:array_movement	Movement Array
+item	neovitae:array_night	Moonrise Array
+item	neovitae:array_rain	Tempest Array
+item	neovitae:array_repulsion	Repulsion Array
+item	neovitae:array_signal	Signal Array
+item	neovitae:array_spike	Spike Array
+item	neovitae:array_spirit_siphon	Spirit Siphon Array
+item	neovitae:array_trigger	Trigger Array
+item	neovitae:array_undertow	Undertow Array
+item	neovitae:array_updraft	Updraft Array
+item	neovitae:array_vortex	Vortex Array
+item	neovitae:athanor	Athanor		recipe crafting_shaped×1 [neovitae:athanor_block]; mined neovitae:athanor
+item	neovitae:aug_shaped_charge	Augmented Shaped Charge		recipe neovitae:hellfire_forge×6 [neovitae:hellfire_forge/aug_shaped_charge (+5)]	5: neovitae:hellfire_forge/aug_shaped_charge_fortune_1_l, neovitae:hellfire_forge/aug_shaped_charge_fortune_2_l (+3)
+item	neovitae:average_lengthening_catalyst	Average Lengthening Catalyst		recipe neovitae:alchemytable×1 [neovitae:alchemytable/average_lengthening]	24: neovitae:flask/length_average_bounce, neovitae:flask/length_average_fire_resist (+22)
+item	neovitae:average_power_catalyst	Average Power Catalyst		recipe neovitae:alchemytable×1 [neovitae:alchemytable/average_power]	16: neovitae:flask/potency_average_flight, neovitae:flask/potency_average_gravity (+14)
+item	neovitae:base_spiritus_soul_invictus	Spiritus Invictus Essence
+item	neovitae:base_spiritus_soul_nihilum	Spiritus Nihilum Essence
+item	neovitae:base_spiritus_soul_raw	Spiritus Essence
+item	neovitae:base_spiritus_soul_ruina	Spiritus Ruina Essence
+item	neovitae:base_spiritus_soul_vindicta	Spiritus Vindicta Essence
+item	neovitae:basic_cutting_fluid	Basic Cutting Fluid	durability 64	recipe neovitae:alchemytable×2 [neovitae:alchemytable/basic_cutting_fluid (+1)]
+item	neovitae:blight_marrow	Blight Marrow		loot neovitae:entities/daemonium_corrodis	1: neovitae:hellfire_forge/blight_whetstone
+item	neovitae:blight_whetstone	Blight Whetstone		recipe neovitae:hellfire_forge×1 [neovitae:hellfire_forge/blight_whetstone]
+item	neovitae:blood_battery	Blood Battery		mined neovitae:blood_battery
+item	neovitae:blood_lantern	Blood Lantern		recipe neovitae:ara_vitae_recipe×1 [neovitae:ara_vitae/blood_lantern]; mined neovitae:blood_lantern	1: neovitae:hellfire_forge/demon_lantern
+item	neovitae:blood_orb_apprentice	Discipulus Orb of Vitae		recipe neovitae:ara_vitae_recipe×1 [neovitae:ara_vitae/apprentice_blood_orb]	2: lead_leylines:cross_fiery_wither_skull, neovitae:athanor/reverter/reversion/apprentice_blood_orb
+item	neovitae:blood_orb_archmage	Dominus Orb of Vitae		recipe neovitae:ara_vitae_recipe×1 [neovitae:ara_vitae/archmage_blood_orb]	2: lead_leylines:ark_biosphere_archive, lead_leylines:fracture_seal_netherite
+item	neovitae:blood_orb_magician	Veneficus Orb of Vitae		recipe neovitae:ara_vitae_recipe×1 [neovitae:ara_vitae/magician_blood_orb]	1: neovitae:athanor/reverter/reversion/magician_blood_orb
+item	neovitae:blood_orb_master	Magus Orb of Vitae		recipe neovitae:ara_vitae_recipe×1 [neovitae:ara_vitae/master_blood_orb]	2: lead_leylines:keystone_3_crucible, neovitae:athanor/reverter/reversion/master_blood_orb
+item	neovitae:blood_orb_transcendent	Divinus Orb of Vitae		recipe neovitae:ara_vitae_recipe×1 [neovitae:ara_vitae/transcendent_blood_orb]
+item	neovitae:blood_orb_weak	Novicius Orb of Vitae		recipe neovitae:ara_vitae_recipe×1 [neovitae:ara_vitae/weak_blood_orb]	2: neovitae:athanor/reverter/reversion/weak_blood_orb, neovitae:imperfect_ritual_stone
+item	neovitae:blood_pearl	Blood Pearl		recipe neovitae:ara_vitae_recipe×1 [neovitae:ara_vitae/blood_pearl]	4: neovitae:alchemytable/reagent_teleposition, neovitae:array/imprisonment (+2)
+item	neovitae:blood_stained_glass	Blood Stained Glass		recipe smelting×1 [neovitae:smelting/blood_stained_glass]; mined neovitae:blood_stained_glass	1: neovitae:blood_stained_glass_pane
+item	neovitae:blood_stained_glass_pane	Blood Stained Glass Pane		recipe crafting_shaped×1 [neovitae:blood_stained_glass_pane]; mined neovitae:blood_stained_glass_pane
+item	neovitae:blood_sweat_and_tears	Music Disc		recipe neovitae:ara_vitae_recipe×1 [neovitae:ara_vitae/blood_sweat_and_tears_music]
+item	neovitae:blood_tank	Blood Tank		recipe neovitae:fluid_tiered×1, neovitae:hellfire_forge×1 [neovitae:blood_tank_upgrade (+1)]; mined neovitae:blood_tank	2: neovitae:athanor/resonator/spirit_accumulator, neovitae:blood_tank_upgrade
+item	neovitae:bloodstone	Polished Bloodstone		recipe crafting_shaped×1 [neovitae:bloodstone]; mined neovitae:bloodstone	3: neovitae:blood_tank_upgrade, neovitae:hellfire_forge/blood_tank (+1)
+item	neovitae:bloodstone_brick	Bloodstone Brick		recipe crafting_shaped×1 [neovitae:bloodstone_brick]; mined neovitae:bloodstone_brick
+item	neovitae:boss_key	Boss Key
+item	neovitae:bottled_spite	Bottled Spite	nutrition 0, saturation 0	recipe neovitae:hellfire_forge×1 [neovitae:hellfire_forge/bottled_spite]
+item	neovitae:bow_power_anointment	Iron Tip		recipe neovitae:alchemytable×1 [neovitae:alchemytable/bow_power_anointment]	4: neovitae:alchemytable/bow_power_anointment_2, neovitae:alchemytable/bow_power_anointment_3 (+2)
+item	neovitae:bow_power_anointment_2	Iron Tip II		recipe neovitae:alchemytable×1 [neovitae:alchemytable/bow_power_anointment_2]; loot neovitae:chests/mines/ore_loot
+item	neovitae:bow_power_anointment_3	Iron Tip III		recipe neovitae:alchemytable×1 [neovitae:alchemytable/bow_power_anointment_3]; loot neovitae:chests/mines/decent_loot, neovitae:chests/mines/mine_key_loot, neovitae:chests/mines/smithy_loot
+item	neovitae:bow_power_anointment_l	Iron Tip L		recipe neovitae:alchemytable×1 [neovitae:alchemytable/bow_power_anointment_l]
+item	neovitae:bow_power_anointment_strong	Iron Tip II
+item	neovitae:bow_power_anointment_xl	Iron Tip XL		recipe neovitae:alchemytable×1 [neovitae:alchemytable/bow_power_anointment_xl]; loot neovitae:chests/mines/decent_loot, neovitae:chests/mines/mine_key_loot
+item	neovitae:bow_velocity_anointment	Archer's Polish		recipe neovitae:alchemytable×1 [neovitae:alchemytable/bow_velocity_anointment]	4: neovitae:alchemytable/bow_velocity_anointment_2, neovitae:alchemytable/bow_velocity_anointment_3 (+2)
+item	neovitae:bow_velocity_anointment_2	Archer's Polish II		recipe neovitae:alchemytable×1 [neovitae:alchemytable/bow_velocity_anointment_2]; loot neovitae:chests/mines/ore_loot
+item	neovitae:bow_velocity_anointment_3	Archer's Polish III		recipe neovitae:alchemytable×1 [neovitae:alchemytable/bow_velocity_anointment_3]; loot neovitae:chests/mines/smithy_loot
+item	neovitae:bow_velocity_anointment_l	Archer's Polish L		recipe neovitae:alchemytable×1 [neovitae:alchemytable/bow_velocity_anointment_l]
+item	neovitae:bow_velocity_anointment_xl	Archer's Polish XL		recipe neovitae:alchemytable×1 [neovitae:alchemytable/bow_velocity_anointment_xl]
+item	neovitae:cinder_heart_fragment	Cinder Heart Fragment		loot neovitae:entities/daemonium_ignis	1: neovitae:hellfire_forge/sigil_damned
+item	neovitae:coal_dust	Coal Dust		recipe crafting_shapeless×1, neovitae:alchemytable×1, neovitae:athanor×2 [neovitae:alchemytable/dust_coal (+3)]	77: ars_unification:press/modern_industrialization/materials/coal/compressor/coal, celestech:polvos/coal_dust_blasting (+75)
+item	neovitae:combinational_catalyst	Combinational Catalyst		recipe neovitae:alchemytable×1 [neovitae:alchemytable/combinational]	3: neovitae:flask/gravity, neovitae:flask/gravity_to_heart (+1)
+item	neovitae:component_frame_parts	Frame Parts		recipe neovitae:alchemytable×1 [neovitae:alchemytable/component_frame_parts]
+item	neovitae:copper_dust	Copper Dust			44: alchemistry:dissolver/dusts/copper, alltheores:crafting/brass/alloy_blending_from_dust (+42)
+item	neovitae:copper_fragment	Copper Fragment		recipe neovitae:athanor×2 [neovitae:athanor/cutting_fluids/fragments_from_ore_copper (+1)]	2: neovitae:alchemytable/corrupted_copper, neovitae:athanor/resonator/gravels_copper
+item	neovitae:copper_gravel	Copper Gravel		recipe neovitae:alchemytable×1, neovitae:athanor×1 [neovitae:alchemytable/corrupted_copper (+1)]	1: neovitae:athanor/cutting_fluids/dusts_from_gravel_copper
+item	neovitae:corrupted_dust	Corrupted Dust		recipe crafting_shapeless×1 [neovitae:corrupted_dust_from_tiny]; loot neovitae:chests/mines/decent_loot, neovitae:chests/mines/mine_key_loot	12: neovitae:alchemytable/corrupted_amethyst, neovitae:alchemytable/corrupted_copper (+10)
+item	neovitae:corrupted_tiny_dust	Tiny Corrupted Dust		recipe crafting_shapeless×1, neovitae:athanor×11 [neovitae:athanor/resonator/gravels_amethyst (+11)]	2: neovitae:corrupted_dust_from_tiny, neovitae:hellfire_forge/simple_key
+item	neovitae:crystal_cluster	Crystal Cluster		recipe neovitae:hellfire_forge×1 [neovitae:hellfire_forge/crystal_cluster]; mined neovitae:crystal_cluster	2: neovitae:ara_vitae/transcendent_blood_orb, neovitae:crystal_cluster_brick
+item	neovitae:crystal_cluster_brick	Crystal Cluster Brick		recipe crafting_shaped×1 [neovitae:crystal_cluster_brick]; mined neovitae:crystal_cluster_brick
+item	neovitae:crystallarium_maleficum	Crystallarium Maleficum		recipe neovitae:hellfire_forge×1 [neovitae:hellfire_forge/crystallarium_maleficum]; mined neovitae:crystallarium_maleficum
+item	neovitae:cycling_catalyst	Cycling Catalyst		recipe neovitae:alchemytable×1 [neovitae:alchemytable/cycling_catalyst]	1: neovitae:flask/cycle_basic
+item	neovitae:daemonium_animaris_spawn_egg	Daemonium Animaris Spawn Egg
+item	neovitae:daemonium_corrodis_spawn_egg	Daemonium Corrodis Spawn Egg
+item	neovitae:daemonium_cruoris_spawn_egg	Daemonium Cruoris Spawn Egg
+item	neovitae:daemonium_doloris_spawn_egg	Daemonium Doloris Spawn Egg
+item	neovitae:daemonium_fervidis_spawn_egg	Daemonium Fervidis Spawn Egg
+item	neovitae:daemonium_glaciaris_spawn_egg	Daemonium Glaciaris Spawn Egg
+item	neovitae:daemonium_ignis_spawn_egg	Daemonium Ignis Spawn Egg
+item	neovitae:daemonium_pestis_spawn_egg	Daemonium Pestis Spawn Egg
+item	neovitae:daemonium_rancoris_spawn_egg	Daemonium Rancoris Spawn Egg
+item	neovitae:daemonium_voraxis_spawn_egg	Daemonium Voraxis Spawn Egg
+item	neovitae:deforester_charge	Deforester Charge		recipe neovitae:hellfire_forge×6 [neovitae:hellfire_forge/deforester_charge (+5)]	5: neovitae:hellfire_forge/deforester_charge_fortune_1, neovitae:hellfire_forge/deforester_charge_fortune_2 (+3)
+item	neovitae:demon_lantern	Demon Lantern		recipe neovitae:hellfire_forge×1 [neovitae:hellfire_forge/demon_lantern]; mined neovitae:demon_lantern
+item	neovitae:demonite_fragment	Demonite Fragment		recipe neovitae:athanor×2 [neovitae:athanor/cutting_fluids/fragments_from_raw_demonite (+1)]	3: neovitae:alchemytable/corrupted_demonite, neovitae:athanor/resonator/gravels_demonite (+1)
+item	neovitae:demonite_gravel	Demonite Gravel		recipe neovitae:alchemytable×1, neovitae:athanor×2 [neovitae:alchemytable/corrupted_demonite (+2)]	1: neovitae:athanor/cutting_fluids/dustshellforged
+item	neovitae:demonite_trim_ingot	Hellforged Trim Ingot		recipe neovitae:hellfire_forge×1 [neovitae:hellfire_forge/demonite_trim_ingot]
+item	neovitae:deus_cutting_fluid	Deus Cutting Fluid		recipe neovitae:hellfire_forge×1 [neovitae:hellfire_forge/deus_cutting_fluid]
+item	neovitae:deus_hydration_cell	Deus Hydration Cell		recipe neovitae:hellfire_forge×1 [neovitae:hellfire_forge/deus_hydration_cell]
+item	neovitae:deus_resonator	Deus Resonator		recipe neovitae:hellfire_forge×1 [neovitae:hellfire_forge/deus_resonator]
+item	neovitae:deus_reverter	Deus Reverter		recipe neovitae:hellfire_forge×1 [neovitae:hellfire_forge/deus_reverter]
+item	neovitae:deus_ritual_stone	Deus Ritual Stone
+item	neovitae:deus_scribe_tool	Inscription Tool: Deus		recipe neovitae:ara_vitae_recipe×1 [neovitae:ara_vitae/deus_tool]	1: neovitae:ritual_diviner_deus
+item	neovitae:deus_shard	Deus Shard		recipe neovitae:athanor×1 [neovitae:athanor/orb/deus_shard]	1: neovitae:alchemytable/unbounded_flight_tome
+item	neovitae:diamond_dust	Diamond Dust			35: alltheores:processing/diamond/from_dust, appflux:16m_core (+33)
+item	neovitae:diamond_fragment	Diamond Fragment		recipe neovitae:athanor×1 [neovitae:athanor/cutting_fluids/fragments_from_ore_diamond]	2: neovitae:alchemytable/corrupted_diamond, neovitae:athanor/resonator/gravels_diamond
+item	neovitae:diamond_gravel	Diamond Gravel		recipe neovitae:alchemytable×1, neovitae:athanor×1 [neovitae:alchemytable/corrupted_diamond (+1)]	1: neovitae:athanor/cutting_fluids/dusts_from_gravel_diamond
+item	neovitae:dungeon_brick1	Dungeon Brick		recipe crafting_shaped×1, stonecutting×1 [neovitae:dungeon/dungeon_brick1 (+1)]	26: neovitae:dungeon/dungeon_brick2_stonecutting, neovitae:dungeon/dungeon_brick3_stonecutting (+24)
+item	neovitae:dungeon_brick1_c	Ruina Dungeon Brick		recipe crafting_shaped×1, stonecutting×1 [neovitae:dungeon/dungeon_brick1_c (+1)]	26: neovitae:dungeon/dungeon_brick2_c_stonecutting, neovitae:dungeon/dungeon_brick3_c_stonecutting (+24)
+item	neovitae:dungeon_brick1_d	Nihilum Dungeon Brick		recipe crafting_shaped×1, stonecutting×1 [neovitae:dungeon/dungeon_brick1_d (+1)]	26: neovitae:dungeon/dungeon_brick2_d_stonecutting, neovitae:dungeon/dungeon_brick3_d_stonecutting (+24)
+item	neovitae:dungeon_brick1_st	Invictus Dungeon Brick		recipe crafting_shaped×1, stonecutting×1 [neovitae:dungeon/dungeon_brick1_st (+1)]	26: neovitae:dungeon/dungeon_brick2_st_stonecutting, neovitae:dungeon/dungeon_brick3_st_stonecutting (+24)
+item	neovitae:dungeon_brick1_v	Vindicta Dungeon Brick		recipe crafting_shaped×1, stonecutting×1 [neovitae:dungeon/dungeon_brick1_v (+1)]	26: neovitae:dungeon/dungeon_brick2_v_stonecutting, neovitae:dungeon/dungeon_brick3_v_stonecutting (+24)
+item	neovitae:dungeon_brick2	Dungeon Brick 2		recipe stonecutting×1 [neovitae:dungeon/dungeon_brick2_stonecutting]	23: neovitae:dungeon/dungeon_brick1_stonecutting, neovitae:dungeon/dungeon_brick3_stonecutting (+21)
+item	neovitae:dungeon_brick2_c	Ruina Dungeon Brick 2		recipe stonecutting×1 [neovitae:dungeon/dungeon_brick2_c_stonecutting]	23: neovitae:dungeon/dungeon_brick1_c_stonecutting, neovitae:dungeon/dungeon_brick3_c_stonecutting (+21)
+item	neovitae:dungeon_brick2_d	Nihilum Dungeon Brick 2		recipe stonecutting×1 [neovitae:dungeon/dungeon_brick2_d_stonecutting]	23: neovitae:dungeon/dungeon_brick1_d_stonecutting, neovitae:dungeon/dungeon_brick3_d_stonecutting (+21)
+item	neovitae:dungeon_brick2_st	Invictus Dungeon Brick 2		recipe stonecutting×1 [neovitae:dungeon/dungeon_brick2_st_stonecutting]	23: neovitae:dungeon/dungeon_brick1_st_stonecutting, neovitae:dungeon/dungeon_brick3_st_stonecutting (+21)
+item	neovitae:dungeon_brick2_v	Vindicta Dungeon Brick 2		recipe stonecutting×1 [neovitae:dungeon/dungeon_brick2_v_stonecutting]	23: neovitae:dungeon/dungeon_brick1_v_stonecutting, neovitae:dungeon/dungeon_brick3_v_stonecutting (+21)
+item	neovitae:dungeon_brick3	Dungeon Brick 3		recipe stonecutting×1 [neovitae:dungeon/dungeon_brick3_stonecutting]	23: neovitae:dungeon/dungeon_brick1_stonecutting, neovitae:dungeon/dungeon_brick2_stonecutting (+21)
+item	neovitae:dungeon_brick3_c	Ruina Dungeon Brick 3		recipe stonecutting×1 [neovitae:dungeon/dungeon_brick3_c_stonecutting]	23: neovitae:dungeon/dungeon_brick1_c_stonecutting, neovitae:dungeon/dungeon_brick2_c_stonecutting (+21)
+item	neovitae:dungeon_brick3_d	Nihilum Dungeon Brick 3		recipe stonecutting×1 [neovitae:dungeon/dungeon_brick3_d_stonecutting]	23: neovitae:dungeon/dungeon_brick1_d_stonecutting, neovitae:dungeon/dungeon_brick2_d_stonecutting (+21)
+item	neovitae:dungeon_brick3_st	Invictus Dungeon Brick 3		recipe stonecutting×1 [neovitae:dungeon/dungeon_brick3_st_stonecutting]	23: neovitae:dungeon/dungeon_brick1_st_stonecutting, neovitae:dungeon/dungeon_brick2_st_stonecutting (+21)
+item	neovitae:dungeon_brick3_v	Vindicta Dungeon Brick 3		recipe stonecutting×1 [neovitae:dungeon/dungeon_brick3_v_stonecutting]	23: neovitae:dungeon/dungeon_brick1_v_stonecutting, neovitae:dungeon/dungeon_brick2_v_stonecutting (+21)
+item	neovitae:dungeon_brick_assorted	Assorted Dungeon Brick
+item	neovitae:dungeon_brick_gate	Dungeon Brick Gate		recipe stonecutting×1 [neovitae:dungeon/dungeon_brick_gate_stonecutting]
+item	neovitae:dungeon_brick_gate_c	Ruina Dungeon Brick Gate		recipe stonecutting×1 [neovitae:dungeon/dungeon_brick_gate_c_stonecutting]
+item	neovitae:dungeon_brick_gate_d	Nihilum Dungeon Brick Gate		recipe stonecutting×1 [neovitae:dungeon/dungeon_brick_gate_d_stonecutting]
+item	neovitae:dungeon_brick_gate_st	Invictus Dungeon Brick Gate		recipe stonecutting×1 [neovitae:dungeon/dungeon_brick_gate_st_stonecutting]
+item	neovitae:dungeon_brick_gate_v	Vindicta Dungeon Brick Gate		recipe stonecutting×1 [neovitae:dungeon/dungeon_brick_gate_v_stonecutting]
+item	neovitae:dungeon_brick_slab	Dungeon Brick Slab		recipe crafting_shaped×1, stonecutting×1 [neovitae:dungeon/dungeon_brick_slab (+1)]
+item	neovitae:dungeon_brick_slab_c	Ruina Dungeon Brick Slab		recipe crafting_shaped×1, stonecutting×1 [neovitae:dungeon/dungeon_brick_slab_c (+1)]
+item	neovitae:dungeon_brick_slab_d	Nihilum Dungeon Brick Slab		recipe crafting_shaped×1, stonecutting×1 [neovitae:dungeon/dungeon_brick_slab_d (+1)]
+item	neovitae:dungeon_brick_slab_st	Invictus Dungeon Brick Slab		recipe crafting_shaped×1, stonecutting×1 [neovitae:dungeon/dungeon_brick_slab_st (+1)]
+item	neovitae:dungeon_brick_slab_v	Vindicta Dungeon Brick Slab		recipe crafting_shaped×1, stonecutting×1 [neovitae:dungeon/dungeon_brick_slab_v (+1)]
+item	neovitae:dungeon_brick_stairs	Dungeon Brick Stairs		recipe crafting_shaped×1, stonecutting×1 [neovitae:dungeon/dungeon_brick_stairs (+1)]
+item	neovitae:dungeon_brick_stairs_c	Ruina Dungeon Brick Stairs		recipe crafting_shaped×1, stonecutting×1 [neovitae:dungeon/dungeon_brick_stairs_c (+1)]
+item	neovitae:dungeon_brick_stairs_d	Nihilum Dungeon Brick Stairs		recipe crafting_shaped×1, stonecutting×1 [neovitae:dungeon/dungeon_brick_stairs_d (+1)]
+item	neovitae:dungeon_brick_stairs_st	Invictus Dungeon Brick Stairs		recipe crafting_shaped×1, stonecutting×1 [neovitae:dungeon/dungeon_brick_stairs_st (+1)]
+item	neovitae:dungeon_brick_stairs_v	Vindicta Dungeon Brick Stairs		recipe crafting_shaped×1, stonecutting×1 [neovitae:dungeon/dungeon_brick_stairs_v (+1)]
+item	neovitae:dungeon_brick_wall	Dungeon Brick Wall		recipe crafting_shaped×1, stonecutting×1 [neovitae:dungeon/dungeon_brick_wall (+1)]
+item	neovitae:dungeon_brick_wall_c	Ruina Dungeon Brick Wall		recipe crafting_shaped×1, stonecutting×1 [neovitae:dungeon/dungeon_brick_wall_c (+1)]
+item	neovitae:dungeon_brick_wall_d	Nihilum Dungeon Brick Wall		recipe crafting_shaped×1, stonecutting×1 [neovitae:dungeon/dungeon_brick_wall_d (+1)]
+item	neovitae:dungeon_brick_wall_st	Invictus Dungeon Brick Wall		recipe crafting_shaped×1, stonecutting×1 [neovitae:dungeon/dungeon_brick_wall_st (+1)]
+item	neovitae:dungeon_brick_wall_v	Vindicta Dungeon Brick Wall		recipe crafting_shaped×1, stonecutting×1 [neovitae:dungeon/dungeon_brick_wall_v (+1)]
+item	neovitae:dungeon_controller	Dungeon Controller
+item	neovitae:dungeon_eye	Dungeon Eye		recipe crafting_shaped×1 [neovitae:dungeon/dungeon_eye]
+item	neovitae:dungeon_eye_c	Ruina Dungeon Eye		recipe crafting_shaped×1 [neovitae:dungeon/dungeon_eye_c]
+item	neovitae:dungeon_eye_d	Nihilum Dungeon Eye		recipe crafting_shaped×1 [neovitae:dungeon/dungeon_eye_d]
+item	neovitae:dungeon_eye_st	Invictus Dungeon Eye		recipe crafting_shaped×1 [neovitae:dungeon/dungeon_eye_st]
+item	neovitae:dungeon_eye_v	Vindicta Dungeon Eye		recipe crafting_shaped×1 [neovitae:dungeon/dungeon_eye_v]
+item	neovitae:dungeon_metal	Dungeon Metal		recipe stonecutting×1 [neovitae:dungeon/dungeon_metal_stonecutting]	5: neovitae:dungeon/dungeon_metal_c_stonecutting, neovitae:dungeon/dungeon_metal_d_stonecutting (+3)
+item	neovitae:dungeon_metal_c	Ruina Dungeon Metal		recipe stonecutting×1 [neovitae:dungeon/dungeon_metal_c_stonecutting]	5: neovitae:dungeon/dungeon_metal_d_stonecutting, neovitae:dungeon/dungeon_metal_st_stonecutting (+3)
+item	neovitae:dungeon_metal_d	Nihilum Dungeon Metal		recipe stonecutting×1 [neovitae:dungeon/dungeon_metal_d_stonecutting]	5: neovitae:dungeon/dungeon_metal_c_stonecutting, neovitae:dungeon/dungeon_metal_st_stonecutting (+3)
+item	neovitae:dungeon_metal_st	Invictus Dungeon Metal		recipe stonecutting×1 [neovitae:dungeon/dungeon_metal_st_stonecutting]	5: neovitae:dungeon/dungeon_metal_c_stonecutting, neovitae:dungeon/dungeon_metal_d_stonecutting (+3)
+item	neovitae:dungeon_metal_v	Vindicta Dungeon Metal		recipe stonecutting×1 [neovitae:dungeon/dungeon_metal_v_stonecutting]	5: neovitae:dungeon/dungeon_metal_c_stonecutting, neovitae:dungeon/dungeon_metal_d_stonecutting (+3)
+item	neovitae:dungeon_ore	Demonite Ore		mined neovitae:dungeon_ore; loot neovitae:chests/mines/smithy_loot
+item	neovitae:dungeon_pillar_cap	Dungeon Pillar Cap		recipe stonecutting×1 [neovitae:dungeon/dungeon_pillar_cap_stonecutting]	23: neovitae:dungeon/dungeon_brick1_stonecutting, neovitae:dungeon/dungeon_brick2_stonecutting (+21)
+item	neovitae:dungeon_pillar_cap_c	Ruina Dungeon Pillar Cap		recipe stonecutting×1 [neovitae:dungeon/dungeon_pillar_cap_c_stonecutting]	23: neovitae:dungeon/dungeon_brick1_c_stonecutting, neovitae:dungeon/dungeon_brick2_c_stonecutting (+21)
+item	neovitae:dungeon_pillar_cap_d	Nihilum Dungeon Pillar Cap		recipe stonecutting×1 [neovitae:dungeon/dungeon_pillar_cap_d_stonecutting]	23: neovitae:dungeon/dungeon_brick1_d_stonecutting, neovitae:dungeon/dungeon_brick2_d_stonecutting (+21)
+item	neovitae:dungeon_pillar_cap_st	Invictus Dungeon Pillar Cap		recipe stonecutting×1 [neovitae:dungeon/dungeon_pillar_cap_st_stonecutting]	23: neovitae:dungeon/dungeon_brick1_st_stonecutting, neovitae:dungeon/dungeon_brick2_st_stonecutting (+21)
+item	neovitae:dungeon_pillar_cap_v	Vindicta Dungeon Pillar Cap		recipe stonecutting×1 [neovitae:dungeon/dungeon_pillar_cap_v_stonecutting]	23: neovitae:dungeon/dungeon_brick1_v_stonecutting, neovitae:dungeon/dungeon_brick2_v_stonecutting (+21)
+item	neovitae:dungeon_pillar_center	Dungeon Pillar		recipe stonecutting×1 [neovitae:dungeon/dungeon_pillar_center_stonecutting]	23: neovitae:dungeon/dungeon_brick1_stonecutting, neovitae:dungeon/dungeon_brick2_stonecutting (+21)
+item	neovitae:dungeon_pillar_center_c	Ruina Dungeon Pillar		recipe stonecutting×1 [neovitae:dungeon/dungeon_pillar_center_c_stonecutting]	23: neovitae:dungeon/dungeon_brick1_c_stonecutting, neovitae:dungeon/dungeon_brick2_c_stonecutting (+21)
+item	neovitae:dungeon_pillar_center_d	Nihilum Dungeon Pillar		recipe stonecutting×1 [neovitae:dungeon/dungeon_pillar_center_d_stonecutting]	23: neovitae:dungeon/dungeon_brick1_d_stonecutting, neovitae:dungeon/dungeon_brick2_d_stonecutting (+21)
+item	neovitae:dungeon_pillar_center_st	Invictus Dungeon Pillar		recipe stonecutting×1 [neovitae:dungeon/dungeon_pillar_center_st_stonecutting]	23: neovitae:dungeon/dungeon_brick1_st_stonecutting, neovitae:dungeon/dungeon_brick2_st_stonecutting (+21)
+item	neovitae:dungeon_pillar_center_v	Vindicta Dungeon Pillar		recipe stonecutting×1 [neovitae:dungeon/dungeon_pillar_center_v_stonecutting]	23: neovitae:dungeon/dungeon_brick1_v_stonecutting, neovitae:dungeon/dungeon_brick2_v_stonecutting (+21)
+item	neovitae:dungeon_pillar_special	Special Dungeon Pillar		recipe stonecutting×1 [neovitae:dungeon/dungeon_pillar_special_stonecutting]	23: neovitae:dungeon/dungeon_brick1_stonecutting, neovitae:dungeon/dungeon_brick2_stonecutting (+21)
+item	neovitae:dungeon_pillar_special_c	Ruina Special Dungeon Pillar		recipe stonecutting×1 [neovitae:dungeon/dungeon_pillar_special_c_stonecutting]	23: neovitae:dungeon/dungeon_brick1_c_stonecutting, neovitae:dungeon/dungeon_brick2_c_stonecutting (+21)
+item	neovitae:dungeon_pillar_special_d	Nihilum Special Dungeon Pillar		recipe stonecutting×1 [neovitae:dungeon/dungeon_pillar_special_d_stonecutting]	23: neovitae:dungeon/dungeon_brick1_d_stonecutting, neovitae:dungeon/dungeon_brick2_d_stonecutting (+21)
+item	neovitae:dungeon_pillar_special_st	Invictus Special Dungeon Pillar		recipe stonecutting×1 [neovitae:dungeon/dungeon_pillar_special_st_stonecutting]	23: neovitae:dungeon/dungeon_brick1_st_stonecutting, neovitae:dungeon/dungeon_brick2_st_stonecutting (+21)
+item	neovitae:dungeon_pillar_special_v	Vindicta Special Dungeon Pillar		recipe stonecutting×1 [neovitae:dungeon/dungeon_pillar_special_v_stonecutting]	23: neovitae:dungeon/dungeon_brick1_v_stonecutting, neovitae:dungeon/dungeon_brick2_v_stonecutting (+21)
+item	neovitae:dungeon_polished	Polished Dungeon Stone		recipe stonecutting×1 [neovitae:dungeon/dungeon_polished_stonecutting]	26: neovitae:dungeon/dungeon_brick1_stonecutting, neovitae:dungeon/dungeon_brick2_stonecutting (+24)
+item	neovitae:dungeon_polished_c	Ruina Polished Dungeon Stone		recipe stonecutting×1 [neovitae:dungeon/dungeon_polished_c_stonecutting]	26: neovitae:dungeon/dungeon_brick1_c_stonecutting, neovitae:dungeon/dungeon_brick2_c_stonecutting (+24)
+item	neovitae:dungeon_polished_d	Nihilum Polished Dungeon Stone		recipe stonecutting×1 [neovitae:dungeon/dungeon_polished_d_stonecutting]	26: neovitae:dungeon/dungeon_brick1_d_stonecutting, neovitae:dungeon/dungeon_brick2_d_stonecutting (+24)
+item	neovitae:dungeon_polished_gate	Polished Dungeon Stone Gate		recipe stonecutting×1 [neovitae:dungeon/dungeon_polished_gate_stonecutting]
+item	neovitae:dungeon_polished_gate_c	Ruina Polished Dungeon Stone Gate		recipe stonecutting×1 [neovitae:dungeon/dungeon_polished_gate_c_stonecutting]
+item	neovitae:dungeon_polished_gate_d	Nihilum Polished Dungeon Stone Gate		recipe stonecutting×1 [neovitae:dungeon/dungeon_polished_gate_d_stonecutting]
+item	neovitae:dungeon_polished_gate_st	Invictus Polished Dungeon Stone Gate		recipe stonecutting×1 [neovitae:dungeon/dungeon_polished_gate_st_stonecutting]
+item	neovitae:dungeon_polished_gate_v	Vindicta Polished Dungeon Stone Gate		recipe stonecutting×1 [neovitae:dungeon/dungeon_polished_gate_v_stonecutting]
+item	neovitae:dungeon_polished_slab	Polished Dungeon Stone Slab		recipe crafting_shaped×1, stonecutting×1 [neovitae:dungeon/dungeon_polished_slab (+1)]
+item	neovitae:dungeon_polished_slab_c	Ruina Polished Dungeon Stone Slab		recipe crafting_shaped×1, stonecutting×1 [neovitae:dungeon/dungeon_polished_slab_c (+1)]
+item	neovitae:dungeon_polished_slab_d	Nihilum Polished Dungeon Stone Slab		recipe crafting_shaped×1, stonecutting×1 [neovitae:dungeon/dungeon_polished_slab_d (+1)]
+item	neovitae:dungeon_polished_slab_st	Invictus Polished Dungeon Stone Slab		recipe crafting_shaped×1, stonecutting×1 [neovitae:dungeon/dungeon_polished_slab_st (+1)]
+item	neovitae:dungeon_polished_slab_v	Vindicta Polished Dungeon Stone Slab		recipe crafting_shaped×1, stonecutting×1 [neovitae:dungeon/dungeon_polished_slab_v (+1)]
+item	neovitae:dungeon_polished_st	Invictus Polished Dungeon Stone		recipe stonecutting×1 [neovitae:dungeon/dungeon_polished_st_stonecutting]	26: neovitae:dungeon/dungeon_brick1_st_stonecutting, neovitae:dungeon/dungeon_brick2_st_stonecutting (+24)
+item	neovitae:dungeon_polished_stairs	Polished Dungeon Stone Stairs		recipe crafting_shaped×1, stonecutting×1 [neovitae:dungeon/dungeon_polished_stairs (+1)]
+item	neovitae:dungeon_polished_stairs_c	Ruina Polished Dungeon Stone Stairs		recipe crafting_shaped×1, stonecutting×1 [neovitae:dungeon/dungeon_polished_stairs_c (+1)]
+item	neovitae:dungeon_polished_stairs_d	Nihilum Polished Dungeon Stone Stairs		recipe crafting_shaped×1, stonecutting×1 [neovitae:dungeon/dungeon_polished_stairs_d (+1)]
+item	neovitae:dungeon_polished_stairs_st	Invictus Polished Dungeon Stone Stairs		recipe crafting_shaped×1, stonecutting×1 [neovitae:dungeon/dungeon_polished_stairs_st (+1)]
+item	neovitae:dungeon_polished_stairs_v	Vindicta Polished Dungeon Stone Stairs		recipe crafting_shaped×1, stonecutting×1 [neovitae:dungeon/dungeon_polished_stairs_v (+1)]
+item	neovitae:dungeon_polished_v	Vindicta Polished Dungeon Stone		recipe stonecutting×1 [neovitae:dungeon/dungeon_polished_v_stonecutting]	26: neovitae:dungeon/dungeon_brick1_v_stonecutting, neovitae:dungeon/dungeon_brick2_v_stonecutting (+24)
+item	neovitae:dungeon_polished_wall	Polished Dungeon Stone Wall		recipe crafting_shaped×1, stonecutting×1 [neovitae:dungeon/dungeon_polished_wall (+1)]
+item	neovitae:dungeon_polished_wall_c	Ruina Polished Dungeon Stone Wall		recipe crafting_shaped×1, stonecutting×1 [neovitae:dungeon/dungeon_polished_wall_c (+1)]
+item	neovitae:dungeon_polished_wall_d	Nihilum Polished Dungeon Stone Wall		recipe crafting_shaped×1, stonecutting×1 [neovitae:dungeon/dungeon_polished_wall_d (+1)]
+item	neovitae:dungeon_polished_wall_st	Invictus Polished Dungeon Stone Wall		recipe crafting_shaped×1, stonecutting×1 [neovitae:dungeon/dungeon_polished_wall_st (+1)]
+item	neovitae:dungeon_polished_wall_v	Vindicta Polished Dungeon Stone Wall		recipe crafting_shaped×1, stonecutting×1 [neovitae:dungeon/dungeon_polished_wall_v (+1)]
+item	neovitae:dungeon_seal	Dungeon Seal
+item	neovitae:dungeon_seal_inaccessible	Spent Dungeon Seal
+item	neovitae:dungeon_smallbrick	Small Dungeon Brick		recipe stonecutting×1 [neovitae:dungeon/dungeon_smallbrick_stonecutting]	23: neovitae:dungeon/dungeon_brick1_stonecutting, neovitae:dungeon/dungeon_brick2_stonecutting (+21)
+item	neovitae:dungeon_smallbrick_c	Ruina Small Dungeon Brick		recipe stonecutting×1 [neovitae:dungeon/dungeon_smallbrick_c_stonecutting]	23: neovitae:dungeon/dungeon_brick1_c_stonecutting, neovitae:dungeon/dungeon_brick2_c_stonecutting (+21)
+item	neovitae:dungeon_smallbrick_d	Nihilum Small Dungeon Brick		recipe stonecutting×1 [neovitae:dungeon/dungeon_smallbrick_d_stonecutting]	23: neovitae:dungeon/dungeon_brick1_d_stonecutting, neovitae:dungeon/dungeon_brick2_d_stonecutting (+21)
+item	neovitae:dungeon_smallbrick_st	Invictus Small Dungeon Brick		recipe stonecutting×1 [neovitae:dungeon/dungeon_smallbrick_st_stonecutting]	23: neovitae:dungeon/dungeon_brick1_st_stonecutting, neovitae:dungeon/dungeon_brick2_st_stonecutting (+21)
+item	neovitae:dungeon_smallbrick_v	Vindicta Small Dungeon Brick		recipe stonecutting×1 [neovitae:dungeon/dungeon_smallbrick_v_stonecutting]	23: neovitae:dungeon/dungeon_brick1_v_stonecutting, neovitae:dungeon/dungeon_brick2_v_stonecutting (+21)
+item	neovitae:dungeon_stone	Dungeon Stone		recipe crafting_shapeless×1, neovitae:athanor×1, neovitae:hellfire_forge×1, stonecutting×1 [neovitae:athanor/resonator/dungeon/dungeon_stone (+3)]	30: neovitae:dungeon/dungeon_brick1, neovitae:dungeon/dungeon_brick1_stonecutting (+28)
+item	neovitae:dungeon_stone_c	Ruina Dungeon Stone		recipe crafting_shapeless×1, neovitae:athanor×1, neovitae:hellfire_forge×1, stonecutting×1 [neovitae:athanor/resonator/dungeon/dungeon_stone_c (+3)]	29: neovitae:dungeon/dungeon_brick1_c, neovitae:dungeon/dungeon_brick1_c_stonecutting (+27)
+item	neovitae:dungeon_stone_d	Nihilum Dungeon Stone		recipe crafting_shapeless×1, neovitae:athanor×1, neovitae:hellfire_forge×1, stonecutting×1 [neovitae:athanor/resonator/dungeon/dungeon_stone_d (+3)]	29: neovitae:dungeon/dungeon_brick1_d, neovitae:dungeon/dungeon_brick1_d_stonecutting (+27)
+item	neovitae:dungeon_stone_slab	Dungeon Stone Slab		recipe crafting_shaped×1, stonecutting×1 [neovitae:dungeon/dungeon_stone_slab (+1)]
+item	neovitae:dungeon_stone_slab_c	Ruina Dungeon Stone Slab		recipe crafting_shaped×1, stonecutting×1 [neovitae:dungeon/dungeon_stone_slab_c (+1)]
+item	neovitae:dungeon_stone_slab_d	Nihilum Dungeon Stone Slab		recipe crafting_shaped×1, stonecutting×1 [neovitae:dungeon/dungeon_stone_slab_d (+1)]
+item	neovitae:dungeon_stone_slab_st	Invictus Dungeon Stone Slab		recipe crafting_shaped×1, stonecutting×1 [neovitae:dungeon/dungeon_stone_slab_st (+1)]
+item	neovitae:dungeon_stone_slab_v	Vindicta Dungeon Stone Slab		recipe crafting_shaped×1, stonecutting×1 [neovitae:dungeon/dungeon_stone_slab_v (+1)]
+item	neovitae:dungeon_stone_st	Invictus Dungeon Stone		recipe crafting_shapeless×1, neovitae:athanor×1, neovitae:hellfire_forge×1, stonecutting×1 [neovitae:athanor/resonator/dungeon/dungeon_stone_st (+3)]	29: neovitae:dungeon/dungeon_brick1_st, neovitae:dungeon/dungeon_brick1_st_stonecutting (+27)
+item	neovitae:dungeon_stone_stairs	Dungeon Stone Stairs		recipe crafting_shaped×1, stonecutting×1 [neovitae:dungeon/dungeon_stone_stairs (+1)]
+item	neovitae:dungeon_stone_stairs_c	Ruina Dungeon Stone Stairs		recipe crafting_shaped×1, stonecutting×1 [neovitae:dungeon/dungeon_stone_stairs_c (+1)]
+item	neovitae:dungeon_stone_stairs_d	Nihilum Dungeon Stone Stairs		recipe crafting_shaped×1, stonecutting×1 [neovitae:dungeon/dungeon_stone_stairs_d (+1)]
+item	neovitae:dungeon_stone_stairs_st	Invictus Dungeon Stone Stairs		recipe crafting_shaped×1, stonecutting×1 [neovitae:dungeon/dungeon_stone_stairs_st (+1)]
+item	neovitae:dungeon_stone_stairs_v	Vindicta Dungeon Stone Stairs		recipe crafting_shaped×1, stonecutting×1 [neovitae:dungeon/dungeon_stone_stairs_v (+1)]
+item	neovitae:dungeon_stone_v	Vindicta Dungeon Stone		recipe crafting_shapeless×1, neovitae:athanor×1, neovitae:hellfire_forge×1, stonecutting×1 [neovitae:athanor/resonator/dungeon/dungeon_stone_v (+3)]	29: neovitae:dungeon/dungeon_brick1_v, neovitae:dungeon/dungeon_brick1_v_stonecutting (+27)
+item	neovitae:dungeon_stone_wall	Dungeon Stone Wall		recipe crafting_shaped×1, stonecutting×1 [neovitae:dungeon/dungeon_stone_wall (+1)]
+item	neovitae:dungeon_stone_wall_c	Ruina Dungeon Stone Wall		recipe crafting_shaped×1, stonecutting×1 [neovitae:dungeon/dungeon_stone_wall_c (+1)]
+item	neovitae:dungeon_stone_wall_d	Nihilum Dungeon Stone Wall		recipe crafting_shaped×1, stonecutting×1 [neovitae:dungeon/dungeon_stone_wall_d (+1)]
+item	neovitae:dungeon_stone_wall_st	Invictus Dungeon Stone Wall		recipe crafting_shaped×1, stonecutting×1 [neovitae:dungeon/dungeon_stone_wall_st (+1)]
+item	neovitae:dungeon_stone_wall_v	Vindicta Dungeon Stone Wall		recipe crafting_shaped×1, stonecutting×1 [neovitae:dungeon/dungeon_stone_wall_v (+1)]
+item	neovitae:dungeon_tester	Dungeon Tester
+item	neovitae:dungeon_tile	Dungeon Tile		recipe stonecutting×1 [neovitae:dungeon/dungeon_tile_stonecutting]	25: neovitae:dungeon/dungeon_brick1_stonecutting, neovitae:dungeon/dungeon_brick2_stonecutting (+23)
+item	neovitae:dungeon_tile_c	Ruina Dungeon Tile		recipe stonecutting×1 [neovitae:dungeon/dungeon_tile_c_stonecutting]	25: neovitae:dungeon/dungeon_brick1_c_stonecutting, neovitae:dungeon/dungeon_brick2_c_stonecutting (+23)
+item	neovitae:dungeon_tile_d	Nihilum Dungeon Tile		recipe stonecutting×1 [neovitae:dungeon/dungeon_tile_d_stonecutting]	25: neovitae:dungeon/dungeon_brick1_d_stonecutting, neovitae:dungeon/dungeon_brick2_d_stonecutting (+23)
+item	neovitae:dungeon_tile_slab	Dungeon Tile Slab		recipe crafting_shaped×1, stonecutting×1 [neovitae:dungeon/dungeon_tile_slab (+1)]
+item	neovitae:dungeon_tile_slab_c	Ruina Dungeon Tile Slab		recipe crafting_shaped×1, stonecutting×1 [neovitae:dungeon/dungeon_tile_slab_c (+1)]
+item	neovitae:dungeon_tile_slab_d	Nihilum Dungeon Tile Slab		recipe crafting_shaped×1, stonecutting×1 [neovitae:dungeon/dungeon_tile_slab_d (+1)]
+item	neovitae:dungeon_tile_slab_st	Invictus Dungeon Tile Slab		recipe crafting_shaped×1, stonecutting×1 [neovitae:dungeon/dungeon_tile_slab_st (+1)]
+item	neovitae:dungeon_tile_slab_v	Vindicta Dungeon Tile Slab		recipe crafting_shaped×1, stonecutting×1 [neovitae:dungeon/dungeon_tile_slab_v (+1)]
+item	neovitae:dungeon_tile_st	Invictus Dungeon Tile		recipe stonecutting×1 [neovitae:dungeon/dungeon_tile_st_stonecutting]	25: neovitae:dungeon/dungeon_brick1_st_stonecutting, neovitae:dungeon/dungeon_brick2_st_stonecutting (+23)
+item	neovitae:dungeon_tile_v	Vindicta Dungeon Tile		recipe stonecutting×1 [neovitae:dungeon/dungeon_tile_v_stonecutting]	25: neovitae:dungeon/dungeon_brick1_v_stonecutting, neovitae:dungeon/dungeon_brick2_v_stonecutting (+23)
+item	neovitae:dungeon_tile_wall	Dungeon Tile Wall		recipe crafting_shaped×1, stonecutting×1 [neovitae:dungeon/dungeon_tile_wall (+1)]
+item	neovitae:dungeon_tile_wall_c	Ruina Dungeon Tile Wall		recipe crafting_shaped×1, stonecutting×1 [neovitae:dungeon/dungeon_tile_wall_c (+1)]
+item	neovitae:dungeon_tile_wall_d	Nihilum Dungeon Tile Wall		recipe crafting_shaped×1, stonecutting×1 [neovitae:dungeon/dungeon_tile_wall_d (+1)]
+item	neovitae:dungeon_tile_wall_st	Invictus Dungeon Tile Wall		recipe crafting_shaped×1, stonecutting×1 [neovitae:dungeon/dungeon_tile_wall_st (+1)]
+item	neovitae:dungeon_tile_wall_v	Vindicta Dungeon Tile Wall		recipe crafting_shaped×1, stonecutting×1 [neovitae:dungeon/dungeon_tile_wall_v (+1)]
+item	neovitae:dungeon_tilespecial	Special Dungeon Tile		recipe stonecutting×1 [neovitae:dungeon/dungeon_tilespecial_stonecutting]	23: neovitae:dungeon/dungeon_brick1_stonecutting, neovitae:dungeon/dungeon_brick2_stonecutting (+21)
+item	neovitae:dungeon_tilespecial_c	Ruina Special Dungeon Tile		recipe stonecutting×1 [neovitae:dungeon/dungeon_tilespecial_c_stonecutting]	23: neovitae:dungeon/dungeon_brick1_c_stonecutting, neovitae:dungeon/dungeon_brick2_c_stonecutting (+21)
+item	neovitae:dungeon_tilespecial_d	Nihilum Special Dungeon Tile		recipe stonecutting×1 [neovitae:dungeon/dungeon_tilespecial_d_stonecutting]	23: neovitae:dungeon/dungeon_brick1_d_stonecutting, neovitae:dungeon/dungeon_brick2_d_stonecutting (+21)
+item	neovitae:dungeon_tilespecial_st	Invictus Special Dungeon Tile		recipe stonecutting×1 [neovitae:dungeon/dungeon_tilespecial_st_stonecutting]	23: neovitae:dungeon/dungeon_brick1_st_stonecutting, neovitae:dungeon/dungeon_brick2_st_stonecutting (+21)
+item	neovitae:dungeon_tilespecial_v	Vindicta Special Dungeon Tile		recipe stonecutting×1 [neovitae:dungeon/dungeon_tilespecial_v_stonecutting]	23: neovitae:dungeon/dungeon_brick1_v_stonecutting, neovitae:dungeon/dungeon_brick2_v_stonecutting (+21)
+item	neovitae:earth_ritual_stone	Earth Ritual Stone
+item	neovitae:earth_scribe_tool	Inscription Tool: Earth		recipe neovitae:ara_vitae_recipe×1 [neovitae:ara_vitae/earth_tool]	1: neovitae:ritual_diviner
+item	neovitae:ectoplasmic_residue	Ectoplasmic Residue		loot neovitae:entities/daemonium_doloris, neovitae:entities/daemonium_rancoris	1: neovitae:hellfire_forge/bottled_spite
+item	neovitae:emerald_dust	Emerald Dust			14: appflux:256m_core, appflux:64m_core (+12)
+item	neovitae:emerald_fragment	Emerald Fragment		recipe neovitae:athanor×1 [neovitae:athanor/cutting_fluids/fragments_from_ore_emerald]	2: neovitae:alchemytable/corrupted_emerald, neovitae:athanor/resonator/gravels_emerald
+item	neovitae:emerald_gravel	Emerald Gravel		recipe neovitae:alchemytable×1, neovitae:athanor×1 [neovitae:alchemytable/corrupted_emerald (+1)]	1: neovitae:athanor/cutting_fluids/dusts_from_gravel_emerald
+item	neovitae:enhanced_teleposer_focus	Enhanced Teleposer Focus		recipe neovitae:ara_vitae_recipe×1 [neovitae:ara_vitae/enhanced_teleposer_focus]	1: neovitae:reinforced_teleposer_focus
+item	neovitae:essentia_vitae_bucket	Bucket of Essentia Vitae		recipe neovitae:ara_vitae_recipe×1 [neovitae:ara_vitae/bucket_life]	1: neovitae:bloodstone
+item	neovitae:ethereal_mimic	Ethereal Mimic		recipe neovitae:hellfire_forge×1 [neovitae:hellfire_forge/ethereal_mimic]; mined neovitae:ethereal_mimic
+item	neovitae:experience_tome	Tome of Peritia		recipe crafting_shaped×1 [neovitae:experience_tome]
+item	neovitae:fire_ritual_stone	Fire Ritual Stone
+item	neovitae:fire_scribe_tool	Inscription Tool: Fire		recipe neovitae:ara_vitae_recipe×1 [neovitae:ara_vitae/fire_tool]	1: neovitae:ritual_diviner
+item	neovitae:fortune_anointment	Fortuna Extract		recipe neovitae:alchemytable×1 [neovitae:alchemytable/fortune_anointment]	4: neovitae:alchemytable/fortune_anointment_2, neovitae:alchemytable/fortune_anointment_3 (+2)
+item	neovitae:fortune_anointment_2	Fortuna Extract II		recipe neovitae:alchemytable×1 [neovitae:alchemytable/fortune_anointment_2]	4: neovitae:hellfire_forge/aug_shaped_charge_fortune_2_l, neovitae:hellfire_forge/deforester_charge_fortune_2 (+2)
+item	neovitae:fortune_anointment_3	Fortuna Extract III		recipe neovitae:alchemytable×1 [neovitae:alchemytable/fortune_anointment_3]; loot neovitae:chests/mines/decent_loot, neovitae:chests/mines/mine_key_loot
+item	neovitae:fortune_anointment_l	Fortuna Extract L		recipe neovitae:alchemytable×1 [neovitae:alchemytable/fortune_anointment_l]	1: neovitae:hellfire_forge/aug_shaped_charge_fortune_1_l
+item	neovitae:fortune_anointment_xl	Fortuna Extract XL		recipe neovitae:alchemytable×1 [neovitae:alchemytable/fortune_anointment_xl]; loot neovitae:chests/mines/decent_loot, neovitae:chests/mines/mine_key_loot
+item	neovitae:frozen_marrow_shard	Frozen Marrow Shard		loot neovitae:entities/daemonium_doloris, neovitae:entities/daemonium_glaciaris
+item	neovitae:fungal_charge	Fungal Charge		recipe neovitae:hellfire_forge×6 [neovitae:hellfire_forge/fungal_charge (+5)]	5: neovitae:hellfire_forge/fungal_charge_fortune_1, neovitae:hellfire_forge/fungal_charge_fortune_2 (+3)
+item	neovitae:furnacecell_primitive	Primitive Fuel Cell	durability 128	recipe crafting_shaped×1 [neovitae:furnacecell_primitive]
+item	neovitae:gold_dust	Gold Dust			36: alchemistry:dissolver/dusts/gold, alltheores:crafting/electrum/alloy_blending_from_dust (+34)
+item	neovitae:gold_fragment	Gold Fragment		recipe neovitae:athanor×2 [neovitae:athanor/cutting_fluids/fragments_from_ore_gold (+1)]	2: neovitae:alchemytable/corrupted_gold, neovitae:athanor/resonator/gravels_gold
+item	neovitae:gold_gravel	Gold Gravel		recipe neovitae:alchemytable×1, neovitae:athanor×1 [neovitae:alchemytable/corrupted_gold (+1)]	1: neovitae:athanor/cutting_fluids/dusts_from_gravel_gold
+item	neovitae:gore_clotted_fang	Gore-Clotted Fang		loot neovitae:entities/daemonium_cruoris, neovitae:entities/daemonium_fervidis	2: neovitae:ara_vitae/revenant_plate_infusion, neovitae:hellfire_forge/vitae_morsel
+item	neovitae:guide_book	Scriptura Vitae		recipe crafting_shaped×1 [neovitae:guide_book]
+item	neovitae:hellfire_forge	Hellfire Forge		recipe crafting_shaped×1 [neovitae:hellfire_forge]; mined neovitae:hellfire_forge	1: neovitae:hellfire_forge/crystallarium_maleficum
+item	neovitae:hellforged_block	Hellforged Block		recipe crafting_shaped×1, hephaestus:casting_basin×1 [hephaestus:smeltery/casting/basin/neovitae_compat/metal/hellforged/block_cast (+1)]; mined neovitae:hellforged_block	10: hephaestus:smeltery/melting/neovitae_compat/metal/hellforged/block, neovitae:alchemytable/deus_sanguinis_tome (+8)
+item	neovitae:hellforged_dust	Hellforged Dust		recipe neovitae:athanor×2 [neovitae:athanor/cutting_fluids/dusts_from_ingot_hellforged (+1)]; loot neovitae:chests/mines/ore_loot, neovitae:chests/mines/smithy_loot	31: hephaestus:smeltery/melting/neovitae_compat/metal/hellforged/dust, irons_spellbooks:filling/arcane_essence (+29)
+item	neovitae:hellforged_parts	Hellforged Parts		recipe neovitae:athanor×9 [neovitae:athanor/reverter/reversion/acceleration (+8)]; loot neovitae:chests/foreman/treasure, neovitae:chests/mines/decent_loot, neovitae:chests/mines/food_loot (+3)	11: neovitae:revenant_plating, neovitae:rune_2_acceleration (+9)
+item	neovitae:hellforged_resonator	Hellforged Resonator	durability 1024	recipe neovitae:hellfire_forge×1 [neovitae:hellfire_forge/hellforged_resonator]; loot neovitae:chests/mines/decent_loot, neovitae:chests/mines/mine_key_loot, neovitae:chests/mines/smithy_loot	1: neovitae:hellfire_forge/deus_resonator
+item	neovitae:hellforged_sanguine_casing	Hellforged Sanguine Casing		recipe crafting_shaped×1 [neovitae:hellforged_sanguine_casing]; mined neovitae:hellforged_sanguine_casing
+item	neovitae:hidden_knowledge_anointment	Miner's Secrets		recipe neovitae:alchemytable×1 [neovitae:alchemytable/hidden_knowledge_anointment]	4: neovitae:alchemytable/hidden_knowledge_anointment_2, neovitae:alchemytable/hidden_knowledge_anointment_3 (+2)
+item	neovitae:hidden_knowledge_anointment_2	Miner's Secrets II		recipe neovitae:alchemytable×1 [neovitae:alchemytable/hidden_knowledge_anointment_2]
+item	neovitae:hidden_knowledge_anointment_3	Miner's Secrets III		recipe neovitae:alchemytable×1 [neovitae:alchemytable/hidden_knowledge_anointment_3]; loot neovitae:chests/mines/decent_loot, neovitae:chests/mines/mine_key_loot
+item	neovitae:hidden_knowledge_anointment_l	Miner's Secrets L		recipe neovitae:alchemytable×1 [neovitae:alchemytable/hidden_knowledge_anointment_l]
+item	neovitae:hidden_knowledge_anointment_xl	Miner's Secrets XL		recipe neovitae:alchemytable×1 [neovitae:alchemytable/hidden_knowledge_anointment_xl]; loot neovitae:chests/mines/decent_loot, neovitae:chests/mines/mine_key_loot
+item	neovitae:hollow_gut	Hollow Gut		loot neovitae:entities/daemonium_voraxis	2: neovitae:downgrade/hollow_hunger, neovitae:hellfire_forge/bottled_spite
+item	neovitae:holy_water_anointment	Holy Water		recipe neovitae:alchemytable×1 [neovitae:alchemytable/holy_water_anointment]	4: neovitae:alchemytable/holy_water_anointment_2, neovitae:alchemytable/holy_water_anointment_3 (+2)
+item	neovitae:holy_water_anointment_2	Holy Water II		recipe neovitae:alchemytable×1 [neovitae:alchemytable/holy_water_anointment_2]; loot neovitae:chests/mines/ore_loot
+item	neovitae:holy_water_anointment_3	Holy Water III		recipe neovitae:alchemytable×1 [neovitae:alchemytable/holy_water_anointment_3]; loot neovitae:chests/mines/decent_loot, neovitae:chests/mines/mine_key_loot, neovitae:chests/mines/smithy_loot
+item	neovitae:holy_water_anointment_l	Holy Water L		recipe neovitae:alchemytable×1 [neovitae:alchemytable/holy_water_anointment_l]
+item	neovitae:holy_water_anointment_xl	Holy Water XL		recipe neovitae:alchemytable×1 [neovitae:alchemytable/holy_water_anointment_xl]; loot neovitae:chests/mines/decent_loot, neovitae:chests/mines/mine_key_loot
+item	neovitae:imperfect_ritual_stone	Imperfect Ritual Stone		recipe crafting_shaped×1 [neovitae:imperfect_ritual_stone]; mined neovitae:imperfect_ritual_stone
+item	neovitae:incense_altar	Incense Altar		recipe crafting_shaped×1 [neovitae:incense_altar]; mined neovitae:incense_altar
+item	neovitae:ingot_hellforged	Hellforged Ingot		recipe blasting×3, crafting_shapeless×2, hephaestus:casting_table×1, smelting×3 [hephaestus:smeltery/casting/table/neovitae_compat/metal/hellforged/ingot_cast (+8)]; loot neovitae:chests/foreman/treasure, neovitae:chests/mines/ore_loot, neovitae:chests/standard_dungeon/great_loot	21: advanced_ae:eaelargeappupgrade, advanced_ae:smallappupgrade (+19)
+item	neovitae:input_routing_node	Input Routing Node		recipe crafting_shapeless×1, neovitae:hellfire_forge×1 [neovitae:hellfire_forge/input_routing_node (+1)]; mined neovitae:input_routing_node	2: neovitae:alchemytable/omni_routing_node, neovitae:output_routing_node_from_input
+item	neovitae:intermediate_cutting_fluid	Intermediate Cutting Fluid	durability 512	recipe neovitae:alchemytable×2 [neovitae:alchemytable/intermediate_cutting_fluid (+1)]; loot neovitae:chests/mines/smithy_loot
+item	neovitae:inversion_pillar	Inversion Pillar		mined neovitae:inversion_pillar
+item	neovitae:inversion_pillar_cap	Inversion Pillar Cap		mined neovitae:inversion_pillar_cap
+item	neovitae:inverted_master_ritual_stone	Inverted Master Ritual Stone		mined neovitae:inverted_master_ritual_stone
+item	neovitae:iron_dust	Iron Dust			56: alchemistry:dissolver/dusts/iron, alltheores:crafting/invar/alloy_blending_from_dust (+54)
+item	neovitae:iron_fragment	Iron Fragment		recipe neovitae:athanor×2 [neovitae:athanor/cutting_fluids/fragments_from_ore_iron (+1)]	2: neovitae:alchemytable/corrupted_iron, neovitae:athanor/resonator/gravels_iron
+item	neovitae:iron_gravel	Iron Gravel		recipe neovitae:alchemytable×1, neovitae:athanor×1 [neovitae:alchemytable/corrupted_iron (+1)]	1: neovitae:athanor/cutting_fluids/dusts_from_gravel_iron
+item	neovitae:lapis_dust	Lapis Lazuli Dust			30: ars_unification:crush/modern_industrialization/vanilla_recipes/macerator/blue_dye1, ars_unification:press/modern_industrialization/materials/lapis/compressor/lapis (+28)
+item	neovitae:lapis_fragment	Lapis Lazuli Fragment		recipe neovitae:athanor×1 [neovitae:athanor/cutting_fluids/fragments_from_ore_lapis]	2: neovitae:alchemytable/corrupted_lapis, neovitae:athanor/resonator/gravels_lapis
+item	neovitae:lapis_gravel	Lapis Lazuli Gravel		recipe neovitae:alchemytable×1, neovitae:athanor×1 [neovitae:alchemytable/corrupted_lapis (+1)]	1: neovitae:athanor/cutting_fluids/dusts_from_gravel_lapis
+item	neovitae:lava_crystal	Lava Crystal		recipe crafting_shaped×1 [neovitae:lava_crystal]	1: neovitae:ara_vitae/weak_activation_crystal
+item	neovitae:lex_vitae	Lex Vitae	durability 2031	recipe neovitae:hellfire_forge×1 [neovitae:hellfire_forge/lex_vitae]
+item	neovitae:liquified_experience_bucket	Liquified Experience Bucket
+item	neovitae:looting_anointment	Plunderer's Glint		recipe neovitae:alchemytable×1 [neovitae:alchemytable/looting_anointment]	4: neovitae:alchemytable/looting_anointment_2, neovitae:alchemytable/looting_anointment_3 (+2)
+item	neovitae:looting_anointment_2	Plunderer's Glint II		recipe neovitae:alchemytable×1 [neovitae:alchemytable/looting_anointment_2]; loot neovitae:chests/mines/ore_loot
+item	neovitae:looting_anointment_3	Plunderer's Glint III		recipe neovitae:alchemytable×1 [neovitae:alchemytable/looting_anointment_3]; loot neovitae:chests/mines/decent_loot, neovitae:chests/mines/mine_key_loot, neovitae:chests/mines/smithy_loot
+item	neovitae:looting_anointment_l	Plunderer's Glint L		recipe neovitae:alchemytable×1 [neovitae:alchemytable/looting_anointment_l]
+item	neovitae:looting_anointment_xl	Plunderer's Glint XL		recipe neovitae:alchemytable×1 [neovitae:alchemytable/looting_anointment_xl]; loot neovitae:chests/mines/decent_loot, neovitae:chests/mines/mine_key_loot
+item	neovitae:master_core	Routing Stack Upgrade		recipe neovitae:hellfire_forge×1 [neovitae:hellfire_forge/master_node_upgrade]
+item	neovitae:master_core_speed	Routing Speed Upgrade		recipe neovitae:hellfire_forge×1 [neovitae:hellfire_forge/master_node_upgrade_speed]
+item	neovitae:master_ritual_stone	Master Ritual Stone		recipe crafting_shaped×1 [neovitae:ritual_stone_master]; mined neovitae:master_ritual_stone
+item	neovitae:master_routing_node	Master Routing Node		recipe neovitae:hellfire_forge×1 [neovitae:hellfire_forge/master_routing_node]; mined neovitae:master_routing_node
+item	neovitae:melee_anointment	Honing Oil		recipe neovitae:alchemytable×1 [neovitae:alchemytable/melee_damage_anointment]	4: neovitae:alchemytable/melee_damage_anointment_2, neovitae:alchemytable/melee_damage_anointment_3 (+2)
+item	neovitae:melee_anointment_2	Honing Oil II		recipe neovitae:alchemytable×1 [neovitae:alchemytable/melee_damage_anointment_2]; loot neovitae:chests/mines/ore_loot
+item	neovitae:melee_anointment_3	Honing Oil III		recipe neovitae:alchemytable×1 [neovitae:alchemytable/melee_damage_anointment_3]; loot neovitae:chests/mines/decent_loot, neovitae:chests/mines/mine_key_loot, neovitae:chests/mines/smithy_loot
+item	neovitae:melee_anointment_l	Honing Oil L		recipe neovitae:alchemytable×1 [neovitae:alchemytable/melee_damage_anointment_l]
+item	neovitae:melee_anointment_xl	Honing Oil XL		recipe neovitae:alchemytable×1 [neovitae:alchemytable/melee_damage_anointment_xl]; loot neovitae:chests/mines/decent_loot, neovitae:chests/mines/mine_key_loot
+item	neovitae:mimic	Mimic		mined neovitae:mimic
+item	neovitae:mine_entrance_key	Mine Entrance Key		recipe neovitae:hellfire_forge×1 [neovitae:hellfire_forge/mine_entrance_key]; loot neovitae:chests/standard_dungeon/decent_loot, neovitae:chests/standard_dungeon/great_loot, neovitae:chests/standard_dungeon/poor_loot
+item	neovitae:mine_key	Mine Dungeon Key		loot neovitae:chests/mines/mine_key_loot, neovitae:chests/standard_dungeon/mines_key
+item	neovitae:mundane_lengthening_catalyst	Mundane Lengthening Catalyst		recipe neovitae:alchemytable×1 [neovitae:alchemytable/mundane_lengthening]	24: neovitae:flask/length_bounce, neovitae:flask/length_fire_resist (+22)
+item	neovitae:mundane_power_catalyst	Mundane Power Catalyst		recipe neovitae:alchemytable×1 [neovitae:alchemytable/mundane_power]	16: neovitae:flask/potency_flight, neovitae:flask/potency_gravity (+14)
+item	neovitae:netherite_scrap_dust	Ancient Debris Dust		recipe neovitae:athanor×1 [neovitae:athanor/cutting_fluids/dusts_from_gravel_netherite_scrap]	5: celestech:polvos/netherite_scrap_dust_blasting, celestech:polvos/netherite_scrap_dust_smelting (+3)
+item	neovitae:netherite_scrap_fragment	Ancient Debris Fragment		recipe neovitae:athanor×1 [neovitae:athanor/cutting_fluids/fragments_from_ancient_debris_netherite_scrap]	2: neovitae:alchemytable/corrupted_netherite_scrap, neovitae:athanor/resonator/gravels_netherite_scrap
+item	neovitae:netherite_scrap_gravel	Ancient Debris Gravel		recipe neovitae:alchemytable×1, neovitae:athanor×1 [neovitae:alchemytable/corrupted_netherite_scrap (+1)]	1: neovitae:athanor/cutting_fluids/dusts_from_gravel_netherite_scrap
+item	neovitae:node_router	Node Router		recipe neovitae:hellfire_forge×1 [neovitae:hellfire_forge/node_router]
+item	neovitae:obsidian_brick_path	Obsidian Brick Path		recipe crafting_shapeless×1 [neovitae:path/path_obsidian_brick]	1: neovitae:path/path_obsidian_tile
+item	neovitae:obsidian_tile_path	Obsidian Tile Path		recipe crafting_shapeless×1 [neovitae:path/path_obsidian_tile]
+item	neovitae:omni_routing_node	Omni Routing Node		recipe neovitae:alchemytable×1 [neovitae:alchemytable/omni_routing_node]; mined neovitae:omni_routing_node
+item	neovitae:orb_filling_link	Orb Vitae Link		recipe crafting_shapeless×1 [neovitae:orb_filling_link]; mined neovitae:orb_filling_link
+item	neovitae:output_routing_node	Output Routing Node		recipe crafting_shapeless×1 [neovitae:output_routing_node_from_input]; mined neovitae:output_routing_node	2: neovitae:alchemytable/omni_routing_node, neovitae:input_routing_node_from_output
+item	neovitae:permafrost_core	Permafrost Core		loot neovitae:entities/daemonium_glaciaris	2: neovitae:hellfire_forge/sigil_damned, neovitae:hellfire_forge/spiritus_gem_grand
+item	neovitae:plant_oil	Plant Oil		recipe neovitae:alchemytable×4 [neovitae:alchemytable/plantoil_from_beets (+3)]	4: neovitae:alchemytable/basic_cutting_fluid, neovitae:alchemytable/basic_cutting_fluid_sigil (+2)
+item	neovitae:primitive_crystalline_resonator	Reinforced Resonator	durability 256	recipe neovitae:hellfire_forge×1 [neovitae:hellfire_forge/primitive_resonator]; loot neovitae:chests/mines/smithy_loot
+item	neovitae:primitive_hydration_cell	Primitive Hydration Cell	durability 128	recipe crafting_shaped×1 [neovitae:primitive_hydration_cell]	1: neovitae:hellfire_forge/deus_hydration_cell
+item	neovitae:prismatic_demonite	Prismatic Demonite Ore
+item	neovitae:prismatic_spiritus_gem	Prismatic Spiritus Gem		recipe neovitae:athanor×1 [neovitae:athanor/orb/prismatic_spiritus_gem]	9: neovitae:alchemytable/deus_sanguinis_tome, neovitae:alchemytable/unbounded_flight_tome (+7)
+item	neovitae:quartz_dust	Nether Quartz Dust		recipe neovitae:alchemytable×1, neovitae:athanor×2 [neovitae:alchemytable/dust_quartz (+2)]	21: ars_unification:press/modern_industrialization/materials/quartz/compressor/quartz, celestech:polvos/quartz_dust_blasting (+19)
+item	neovitae:quartz_fragment	Nether Quartz Fragment		recipe neovitae:athanor×1 [neovitae:athanor/cutting_fluids/fragments_from_ore_quartz]	2: neovitae:alchemytable/corrupted_quartz, neovitae:athanor/resonator/gravels_quartz
+item	neovitae:quartz_gravel	Nether Quartz Gravel		recipe neovitae:alchemytable×1, neovitae:athanor×1 [neovitae:alchemytable/corrupted_quartz (+1)]	1: neovitae:athanor/cutting_fluids/dusts_from_gravel_quartz
+item	neovitae:quick_draw_anointment	Dexterity Alkahest		recipe neovitae:alchemytable×1 [neovitae:alchemytable/quick_draw_anointment]	4: neovitae:alchemytable/quick_draw_anointment_2, neovitae:alchemytable/quick_draw_anointment_3 (+2)
+item	neovitae:quick_draw_anointment_2	Dexterity Alkahest II		recipe neovitae:alchemytable×1 [neovitae:alchemytable/quick_draw_anointment_2]; loot neovitae:chests/mines/ore_loot
+item	neovitae:quick_draw_anointment_3	Dexterity Alkahest III		recipe neovitae:alchemytable×1 [neovitae:alchemytable/quick_draw_anointment_3]; loot neovitae:chests/mines/decent_loot, neovitae:chests/mines/mine_key_loot, neovitae:chests/mines/smithy_loot
+item	neovitae:quick_draw_anointment_l	Dexterity Alkahest L		recipe neovitae:alchemytable×1 [neovitae:alchemytable/quick_draw_anointment_l]
+item	neovitae:quick_draw_anointment_xl	Dexterity Alkahest XL		recipe neovitae:alchemytable×1 [neovitae:alchemytable/quick_draw_anointment_xl]; loot neovitae:chests/mines/decent_loot, neovitae:chests/mines/mine_key_loot
+item	neovitae:raw_crystal_shard	Spiritus Crystal			6: neovitae:athanor/resonator/dungeon/dungeon_stone, neovitae:athanor/resonator/spirit_accumulator (+4)
+item	neovitae:raw_demonite	Raw Demonite		recipe crafting_shapeless×1 [neovitae:raw_demonite_from_block]; mined neovitae:dungeon_ore; loot neovitae:chests/mines/ore_loot, neovitae:chests/standard_dungeon/decent_loot, neovitae:chests/standard_dungeon/great_loot (+5)	6: hephaestus:smeltery/melting/neovitae_compat/metal/hellforged/raw, neovitae:athanor/cutting_fluids/fragments_from_raw_demonite (+4)
+item	neovitae:raw_demonite_block	Raw Demonite Block		recipe crafting_shaped×1 [neovitae:raw_demonite_block]; mined neovitae:raw_demonite_block	2: hephaestus:smeltery/melting/neovitae_compat/metal/hellforged/raw_block, neovitae:raw_demonite_from_block
+item	neovitae:raw_spiritus	Raw Spiritus
+item	neovitae:raw_spiritus_catalyst	Raw Crystal Catalyst		recipe neovitae:hellfire_forge×1 [neovitae:hellfire_forge/raw_catalyst]
+item	neovitae:raw_spiritus_crystal	Raw Crystal Cluster		recipe neovitae:hellfire_forge×1 [neovitae:hellfire_forge/raw_spiritus_crystal]; mined neovitae:raw_spiritus_crystal
+item	neovitae:reagent_air	Reagent Air		recipe neovitae:alchemytable×1 [neovitae:alchemytable/reagent_air]	1: neovitae:array/air_sigil
+item	neovitae:reagent_binding	Reagent Binding		recipe neovitae:alchemytable×1 [neovitae:alchemytable/reagent_binding]; loot neovitae:chests/standard_dungeon/strong_alchemy	6: neovitae:array/elytra_tome, neovitae:array/sentient_boots (+4)
+item	neovitae:reagent_blood_light	Reagent Blood Light		recipe neovitae:alchemytable×1 [neovitae:alchemytable/reagent_blood_light]	1: neovitae:array/blood_light_sigil
+item	neovitae:reagent_fast_miner	Reagent Fast Miner		recipe neovitae:alchemytable×2 [neovitae:alchemytable/reagent_fast_miner (+1)]	1: neovitae:array/fast_miner_sigil
+item	neovitae:reagent_frost	Reagent Frost		recipe neovitae:alchemytable×1 [neovitae:alchemytable/reagent_frost]	1: neovitae:array/frost_sigil
+item	neovitae:reagent_growth	Reagent Growth		recipe neovitae:alchemytable×1 [neovitae:alchemytable/reagent_growth]	1: neovitae:array/green_grove_sigil
+item	neovitae:reagent_holding	Reagent Holding		recipe neovitae:alchemytable×1 [neovitae:alchemytable/reagent_holding]	1: neovitae:array/holding_sigil
+item	neovitae:reagent_lava	Reagent Lava		recipe neovitae:alchemytable×1 [neovitae:alchemytable/reagent_lava]; loot neovitae:chests/standard_dungeon/strong_alchemy	1: neovitae:array/lava_sigil
+item	neovitae:reagent_magnetism	Reagent Magnetism		recipe neovitae:alchemytable×1 [neovitae:alchemytable/reagent_magnetism]	1: neovitae:array/magnetism_sigil
+item	neovitae:reagent_phantom_bridge	Reagent Phantom Bridge		recipe neovitae:alchemytable×1 [neovitae:alchemytable/reagent_phantom_bridge]	1: neovitae:array/phantom_bridge_sigil
+item	neovitae:reagent_sight	Reagent Sight		recipe neovitae:alchemytable×1 [neovitae:alchemytable/reagent_sight]	1: neovitae:array/seer_sigil
+item	neovitae:reagent_suppression	Reagent Suppression		recipe neovitae:alchemytable×1 [neovitae:alchemytable/reagent_suppression]	1: neovitae:array/suppression_sigil
+item	neovitae:reagent_teleposition	Reagent Teleposition		recipe neovitae:alchemytable×1 [neovitae:alchemytable/reagent_teleposition]	1: neovitae:array/teleposition_sigil
+item	neovitae:reagent_void	Reagent Void		recipe neovitae:alchemytable×1 [neovitae:alchemytable/reagent_void]	1: neovitae:array/void_sigil
+item	neovitae:reagent_water	Reagent Water		recipe neovitae:alchemytable×1 [neovitae:alchemytable/reagent_water]; loot neovitae:chests/standard_dungeon/strong_alchemy	1: neovitae:array/water_sigil
+item	neovitae:reinforced_teleposer_focus	Reinforced Teleposer Focus		recipe crafting_shapeless×1 [neovitae:reinforced_teleposer_focus]
+item	neovitae:resonator	Crystal Resonator	durability 64	recipe neovitae:hellfire_forge×1 [neovitae:hellfire_forge/resonator]
+item	neovitae:revenant_plate	Revenant Plate		recipe neovitae:ara_vitae_recipe×1 [neovitae:ara_vitae/revenant_plate_infusion]; loot neovitae:entities/daemonium_fervidis	2: neovitae:revenant_plate_block, neovitae:revenant_plating
+item	neovitae:revenant_plate_block	Revenant Plate Block		recipe crafting_shaped×1 [neovitae:revenant_plate_block]; mined neovitae:revenant_plate_block	1: neovitae:revenant_plating_block
+item	neovitae:revenant_plating	Revenant Plating		recipe crafting_shaped×1 [neovitae:revenant_plating]	2: neovitae:athanor/orb/deus_shard, neovitae:revenant_plating_block
+item	neovitae:revenant_plating_block	Revenant Plating Block		recipe crafting_shaped×1 [neovitae:revenant_plating_block]; mined neovitae:revenant_plating_block
+item	neovitae:ritual_anchor	Ritual Anchor		recipe crafting_shaped×1 [neovitae:ritual_anchor]; mined neovitae:ritual_anchor
+item	neovitae:ritual_designer	Ritual Designer
+item	neovitae:ritual_diviner	Ritual Diviner		recipe crafting_shaped×1 [neovitae:ritual_diviner]	1: neovitae:ritual_diviner_tenebrae
+item	neovitae:ritual_diviner_deus	Ritual Diviner [Deus]		recipe crafting_shaped×1 [neovitae:ritual_diviner_deus]
+item	neovitae:ritual_diviner_tenebrae	Ritual Diviner [Tenebrae]		recipe crafting_shaped×1 [neovitae:ritual_diviner_tenebrae]	1: neovitae:ritual_diviner_deus
+item	neovitae:ritual_ledger	Ritual Ledger		recipe crafting_shaped×1 [neovitae:ritual_ledger]
+item	neovitae:ritual_reader	Ritual Configurator		recipe crafting_shaped×1 [neovitae:ritual_reader]
+item	neovitae:ritual_stone	Ritual Stone		recipe crafting_shaped×1 [neovitae:ritual_stone_blank]; mined neovitae:air_ritual_stone, neovitae:deus_ritual_stone (+5)	3: neovitae:ritual_anchor, neovitae:ritual_ledger (+1)
+item	neovitae:routing_conduit	Routing Conduit		recipe neovitae:hellfire_forge×1 [neovitae:hellfire_forge/routing_conduit]; mined neovitae:routing_conduit	2: neovitae:hellfire_forge/input_routing_node, neovitae:hellfire_forge/master_routing_node
+item	neovitae:rune_2_acceleration	Reinforced Acceleration Rune		recipe crafting_shaped×1 [neovitae:rune_2_acceleration]; mined neovitae:rune_2_acceleration	1: neovitae:athanor/reverter/reversion/acceleration
+item	neovitae:rune_2_capacity	Reinforced Capacity Rune		recipe crafting_shaped×1 [neovitae:rune_2_capacity]; mined neovitae:rune_2_capacity	1: neovitae:athanor/reverter/reversion/capacity
+item	neovitae:rune_2_capacity_augmented	Reinforced Augmented Capacity Rune		recipe crafting_shaped×1 [neovitae:rune_2_capacity_augmented]; mined neovitae:rune_2_capacity_augmented	1: neovitae:athanor/reverter/reversion/aug_capacity
+item	neovitae:rune_2_charging	Reinforced Charging Rune		recipe crafting_shaped×1 [neovitae:rune_2_charging]; mined neovitae:rune_2_charging	1: neovitae:athanor/reverter/reversion/charging
+item	neovitae:rune_2_dislocation	Reinforced Displacement Rune		recipe crafting_shaped×1 [neovitae:rune_2_dislocation]; mined neovitae:rune_2_dislocation	1: neovitae:athanor/reverter/reversion/displacement
+item	neovitae:rune_2_efficiency	Reinforced Rune of Efficiency		recipe crafting_shaped×1 [neovitae:rune_2_efficiency]; mined neovitae:rune_2_efficiency	1: neovitae:athanor/reverter/reversion/efficiency
+item	neovitae:rune_2_orb	Reinforced Rune of the Orb		recipe crafting_shaped×1 [neovitae:rune_2_orb]; mined neovitae:rune_2_orb	1: neovitae:athanor/reverter/reversion/orb_rune
+item	neovitae:rune_2_sacrifice	Reinforced Rune of Sacrifice		recipe crafting_shaped×1 [neovitae:rune_2_sacrifice]; mined neovitae:rune_2_sacrifice	2: bmaddon:blood_generator, neovitae:athanor/reverter/reversion/sac
+item	neovitae:rune_2_sacrifice_self	Reinforced Rune of Self Sacrifice		recipe crafting_shaped×1 [neovitae:rune_2_sacrifice_self]; mined neovitae:rune_2_sacrifice_self	2: bmaddon:blood_generator, neovitae:athanor/reverter/reversion/self_sac
+item	neovitae:rune_2_speed	Reinforced Speed Rune		recipe crafting_shaped×1 [neovitae:rune_2_speed]; mined neovitae:rune_2_speed	1: neovitae:athanor/reverter/reversion/speed
+item	neovitae:rune_acceleration	Acceleration Rune		recipe crafting_shaped×1, neovitae:athanor×1 [neovitae:athanor/reverter/reversion/acceleration (+1)]; mined neovitae:rune_acceleration	1: neovitae:rune_2_acceleration
+item	neovitae:rune_blank	Blank Rune		recipe crafting_shaped×1 [neovitae:rune_blank]; mined neovitae:rune_blank	8: neovitae:rune_capacity, neovitae:rune_charging (+6)
+item	neovitae:rune_capacity	Capacity Rune		recipe crafting_shaped×1, neovitae:athanor×1 [neovitae:athanor/reverter/reversion/capacity (+1)]; mined neovitae:rune_capacity	3: bmaddon:ara_vitae/blood_altar_tier_card_2, neovitae:rune_2_capacity (+1)
+item	neovitae:rune_capacity_augmented	Augmented Capacity Rune		recipe crafting_shaped×1, neovitae:athanor×1 [neovitae:athanor/reverter/reversion/aug_capacity (+1)]; mined neovitae:rune_capacity_augmented	1: neovitae:rune_2_capacity_augmented
+item	neovitae:rune_charging	Charging Rune		recipe crafting_shaped×1, neovitae:athanor×1 [neovitae:athanor/reverter/reversion/charging (+1)]; mined neovitae:rune_charging	1: neovitae:rune_2_charging
+item	neovitae:rune_dislocation	Displacement Rune		recipe crafting_shaped×1, neovitae:athanor×1 [neovitae:athanor/reverter/reversion/displacement (+1)]; mined neovitae:rune_dislocation	1: neovitae:rune_2_dislocation
+item	neovitae:rune_efficiency	Rune of Efficiency		recipe crafting_shaped×1, neovitae:athanor×1 [neovitae:athanor/reverter/reversion/efficiency (+1)]; mined neovitae:rune_efficiency	1: neovitae:rune_2_efficiency
+item	neovitae:rune_orb	Rune of the Orb		recipe crafting_shaped×1, neovitae:athanor×1 [neovitae:athanor/reverter/reversion/orb_rune (+1)]; mined neovitae:rune_orb	1: neovitae:rune_2_orb
+item	neovitae:rune_sacrifice	Rune of Sacrifice		recipe crafting_shaped×1, neovitae:athanor×1 [neovitae:athanor/reverter/reversion/sac (+1)]; mined neovitae:rune_sacrifice	1: neovitae:rune_2_sacrifice
+item	neovitae:rune_sacrifice_self	Rune of Self Sacrifice		recipe crafting_shaped×1, neovitae:athanor×1 [neovitae:athanor/reverter/reversion/self_sac (+1)]; mined neovitae:rune_sacrifice_self	1: neovitae:rune_2_sacrifice_self
+item	neovitae:rune_speed	Speed Rune		recipe crafting_shaped×1, neovitae:athanor×1 [neovitae:athanor/reverter/reversion/speed (+1)]; mined neovitae:rune_speed	2: neovitae:rune_2_speed, neovitae:rune_acceleration
+item	neovitae:saltpeter	Saltpeter		recipe neovitae:alchemytable×1 [neovitae:alchemytable/saltpeter]	5: eternal_starlight:saltpeter_matchbox, irons_spellbooks:filling/arcane_essence (+3)
+item	neovitae:sands_of_vitae	Sands of Vitae		recipe neovitae:ara_vitae_recipe×1 [neovitae:ara_vitae/sands_of_vitae]; mined neovitae:sands_of_vitae	1: neovitae:smelting/blood_stained_glass
+item	neovitae:sanguine_casing	Sanguine Casing		recipe crafting_shaped×1 [neovitae:sanguine_casing]; mined neovitae:sanguine_casing	3: neovitae:hellforged_sanguine_casing, neovitae:sanguine_crafter (+1)
+item	neovitae:sanguine_crafter	Sanguine Crafter		recipe crafting_shaped×1 [neovitae:sanguine_crafter]; mined neovitae:sanguine_crafter
+item	neovitae:sanguine_deus_block	Sanguine Deus Block		recipe neovitae:athanor×1 [neovitae:athanor/orb/sanguine_deus_block]; mined neovitae:sanguine_deus_block
+item	neovitae:sanguine_reverter	Sanguine Reverter	durability 32	recipe neovitae:hellfire_forge×1 [neovitae:hellfire_forge/sanguine_reverter]	1: neovitae:hellfire_forge/deus_reverter
+item	neovitae:sentient_axe	Sentient Axe	durability 520, attack_damage +10 mainhand, attack_speed -3.1 mainhand, epicfight:stamina -3 mainhand, epicfight_poise:poise_damage +200 mainhand, epicfight_poise:stance_damage +10 mainhand	recipe neovitae:hellfire_forge_transform×1 [neovitae:hellfire_forge/sentient_axe]
+item	neovitae:sentient_boots	Sentient Boots	durability 429, armor +2 feet, armor_toughness +0 feet, epicfight_poise:poise +8 feet	recipe neovitae:array×1 [neovitae:array/sentient_boots]
+item	neovitae:sentient_helmet	Sentient Helmet	durability 363, armor +2 head, armor_toughness +0 head, epicfight_poise:poise +8 head	recipe neovitae:array×1 [neovitae:array/sentient_helmet]
+item	neovitae:sentient_leggings	Sentient Leggings	durability 495, armor +5 legs, armor_toughness +0 legs, epicfight:stamina -1.5 legs, epicfight_poise:poise +20 legs	recipe neovitae:array×1 [neovitae:array/sentient_leggings]
+item	neovitae:sentient_pickaxe	Sentient Pickaxe	durability 520, attack_damage +3 mainhand, attack_speed -2.8 mainhand, epicfight:stamina -1.5 mainhand, epicfight_poise:poise_damage +150 mainhand, epicfight_poise:stance_damage +8 mainhand	recipe neovitae:hellfire_forge_transform×1 [neovitae:hellfire_forge/sentient_pickaxe]
+item	neovitae:sentient_plate	Sentient Plate	durability 528, armor +6 chest, armor_toughness +0 chest, epicfight:stamina -0.75 chest, epicfight_poise:poise +24 chest	recipe neovitae:array×1 [neovitae:array/sentient_plate]
+item	neovitae:sentient_scythe	Sentient Scythe	durability 520, attack_damage +7 mainhand, attack_speed -2.6 mainhand, epicfight_poise:poise_damage +110 mainhand, epicfight_poise:stance_damage +6 mainhand	recipe neovitae:hellfire_forge_transform×1 [neovitae:hellfire_forge/sentient_scythe]
+item	neovitae:sentient_shovel	Sentient Shovel	durability 520, attack_damage +3.5 mainhand, attack_speed -3 mainhand, epicfight:stamina -3 mainhand, epicfight_poise:poise_damage +200 mainhand, epicfight_poise:stance_damage +10 mainhand	recipe neovitae:hellfire_forge_transform×1 [neovitae:hellfire_forge/sentient_shovel]
+item	neovitae:sentient_sword	Sentient Sword	durability 520, attack_damage +8 mainhand, attack_speed -2.4 mainhand, epicfight_poise:poise_damage +110 mainhand, epicfight_poise:stance_damage +6 mainhand	recipe neovitae:hellfire_forge_transform×1 [neovitae:hellfire_forge/sentient_sword]	1: neovitae:hellfire_forge/lex_vitae
+item	neovitae:shaped_charge	Shaped Charge		recipe neovitae:hellfire_forge×5 [neovitae:hellfire_forge/shaped_charge (+4)]	4: neovitae:hellfire_forge/shaped_charge_fortune_1, neovitae:hellfire_forge/shaped_charge_silk_touch (+2)
+item	neovitae:sigil_air	Air Sigil		recipe neovitae:array×1 [neovitae:array/air_sigil]
+item	neovitae:sigil_blood_light	Sigil of the Blood Lamp		recipe neovitae:array×1 [neovitae:array/blood_light_sigil]
+item	neovitae:sigil_bound_treasures	Sigil of Bound Treasures		recipe neovitae:array×1 [neovitae:array/bound_treasures_sigil]
+item	neovitae:sigil_damned	Sigil of the Damned		recipe neovitae:hellfire_forge×1 [neovitae:hellfire_forge/sigil_damned]
+item	neovitae:sigil_divination	Divination Sigil		recipe neovitae:array×1 [neovitae:array/divination_sigil]	1: neovitae:alchemytable/reagent_sight
+item	neovitae:sigil_fast_miner	Sigil of the Fast Miner		recipe neovitae:array×1 [neovitae:array/fast_miner_sigil]
+item	neovitae:sigil_frost	Sigil of the Frost Walker		recipe neovitae:array×1 [neovitae:array/frost_sigil]
+item	neovitae:sigil_green_grove	Sigil of the Green Grove		recipe neovitae:array×1 [neovitae:array/green_grove_sigil]
+item	neovitae:sigil_holding	Sigil of Holding		recipe neovitae:array×1 [neovitae:array/holding_sigil]
+item	neovitae:sigil_lava	Lava Sigil		recipe neovitae:array×1 [neovitae:array/lava_sigil]	2: neovitae:alchemytable/sigil_lava_bucket, neovitae:alchemytable/sulfur_from_sigil
+item	neovitae:sigil_magnetism	Sigil of Magnetism		recipe neovitae:array×1 [neovitae:array/magnetism_sigil]
+item	neovitae:sigil_necromancy	Sigil of Necromancy		recipe neovitae:athanor×1 [neovitae:athanor/resonator/sigil_necromancy]
+item	neovitae:sigil_phantom_bridge	Sigil of the Phantom Bridge		recipe neovitae:array×1 [neovitae:array/phantom_bridge_sigil]
+item	neovitae:sigil_seer	Seer's Sigil		recipe neovitae:array×1 [neovitae:array/seer_sigil]
+item	neovitae:sigil_suppression	Sigil of Suppression		recipe neovitae:array×1 [neovitae:array/suppression_sigil]
+item	neovitae:sigil_teleposition	Sigil of Teleposition		recipe neovitae:array×1 [neovitae:array/teleposition_sigil]
+item	neovitae:sigil_void	Void Sigil		recipe neovitae:array×1 [neovitae:array/void_sigil]	1: neovitae:alchemytable/reagent_suppression
+item	neovitae:sigil_water	Water Sigil		recipe neovitae:array×1 [neovitae:array/water_sigil]	6: neovitae:alchemytable/advance_cutting_fluid_sigil, neovitae:alchemytable/basic_cutting_fluid_sigil (+4)
+item	neovitae:silk_touch_anointment	Soft Grip		recipe neovitae:alchemytable×1 [neovitae:alchemytable/silk_touch_anointment]	2: neovitae:alchemytable/silk_touch_anointment_l, neovitae:alchemytable/silk_touch_anointment_xl
+item	neovitae:silk_touch_anointment_l	Soft Grip L		recipe neovitae:alchemytable×1 [neovitae:alchemytable/silk_touch_anointment_l]	1: neovitae:hellfire_forge/aug_shaped_charge_silk_touch_l
+item	neovitae:silk_touch_anointment_xl	Soft Grip XL		recipe neovitae:alchemytable×1 [neovitae:alchemytable/silk_touch_anointment_xl]; loot neovitae:chests/mines/decent_loot, neovitae:chests/mines/mine_key_loot
+item	neovitae:simple_catalyst	Simple Catalyst		recipe neovitae:alchemytable×1 [neovitae:alchemytable/simple_catalyst]	24: neovitae:alchemytable/combinational, neovitae:alchemytable/cycling_catalyst (+22)
+item	neovitae:simple_key	Simple Dungeon Key		recipe neovitae:hellfire_forge×1 [neovitae:hellfire_forge/simple_key]; loot neovitae:chests/simple_dungeon/entrance_chest	1: neovitae:hellfire_forge/mine_entrance_key
+item	neovitae:slime_vitae_spawn_egg	Slime of Vitae Spawn Egg
+item	neovitae:smelting_anointment	Slow-burning Oil		recipe neovitae:alchemytable×1 [neovitae:alchemytable/smelting_anointment]	2: neovitae:alchemytable/smelting_anointment_l, neovitae:alchemytable/smelting_anointment_xl
+item	neovitae:smelting_anointment_l	Slow-burning Oil L		recipe neovitae:alchemytable×1 [neovitae:alchemytable/smelting_anointment_l]; loot neovitae:chests/mines/ore_loot	1: neovitae:hellfire_forge/aug_shaped_charge_smelting_l
+item	neovitae:smelting_anointment_xl	Slow-burning Oil XL		recipe neovitae:alchemytable×1 [neovitae:alchemytable/smelting_anointment_xl]; loot neovitae:chests/mines/decent_loot, neovitae:chests/mines/mine_key_loot, neovitae:chests/mines/smithy_loot
+item	neovitae:spatial_rift	block.neovitae.spatial_rift
+item	neovitae:spike_trap	Spike Trap		recipe crafting_shaped×1 [neovitae:dungeon/spike_trap]; mined neovitae:spike_trap
+item	neovitae:spikes	Spikes		recipe neovitae:ara_vitae_recipe×1 [neovitae:ara_vitae/spikes]	1: neovitae:dungeon/spike_trap
+item	neovitae:spira_infernalis	Spiritus Conduit		recipe neovitae:hellfire_forge×1 [neovitae:hellfire_forge/spira_infernalis]; mined neovitae:spira_infernalis
+item	neovitae:spirit_accumulator	Spirit Accumulator		recipe neovitae:athanor×1 [neovitae:athanor/resonator/spirit_accumulator]; mined neovitae:spirit_accumulator
+item	neovitae:spirit_cache	Spirit Cache		mined neovitae:spirit_cache
+item	neovitae:spiritus_drain_anointment	Spiritus Drain Anointment
+item	neovitae:spiritus_gauge	Spiritus Aura Gauge		recipe neovitae:hellfire_forge×1 [neovitae:hellfire_forge/spiritus_gauge]
+item	neovitae:spiritus_gem_common	Common Spiritus Gem		recipe neovitae:hellfire_forge×1 [neovitae:hellfire_forge/spiritus_gem_common]	2: neovitae:athanor/resonator/spirit_accumulator, neovitae:hellfire_forge/spiritus_gem_greater
+item	neovitae:spiritus_gem_grand	Grand Spiritus Gem		recipe neovitae:hellfire_forge×1 [neovitae:hellfire_forge/spiritus_gem_grand]
+item	neovitae:spiritus_gem_greater	Greater Spiritus Gem		recipe neovitae:hellfire_forge×1 [neovitae:hellfire_forge/spiritus_gem_greater]	3: neovitae:hellfire_forge/lex_vitae, neovitae:hellfire_forge/sigil_damned (+1)
+item	neovitae:spiritus_gem_lesser	Lesser Spiritus Gem		recipe neovitae:hellfire_forge×1 [neovitae:hellfire_forge/spiritus_gem_lesser]	2: neovitae:alchemytable/omni_routing_node, neovitae:hellfire_forge/spiritus_gem_common
+item	neovitae:spiritus_gem_petty	Petty Spiritus Gem		recipe neovitae:hellfire_forge×1 [neovitae:hellfire_forge/spiritus_gem_petty]	7: neovitae:flask/spiritus_snare, neovitae:hellfire_forge/sentient_axe (+5)
+item	neovitae:spiritus_invictus_catalyst	Spiritus Invictus Catalyst		recipe neovitae:hellfire_forge×1 [neovitae:hellfire_forge/steadfast_catalyst]
+item	neovitae:spiritus_invictus_crystal	Spiritus Invictus Crystal Cluster		recipe neovitae:hellfire_forge×1 [neovitae:hellfire_forge/steadfast_spiritus_crystal]; mined neovitae:spiritus_invictus_crystal
+item	neovitae:spiritus_invictus_shard	Spiritus Invictus Crystal			2: neovitae:athanor/resonator/dungeon/dungeon_stone_st, neovitae:hellfire_forge/steadfast_spiritus_crystal
+item	neovitae:spiritus_nihilum_catalyst	Spiritus Nihilum Catalyst		recipe neovitae:hellfire_forge×1 [neovitae:hellfire_forge/destructive_catalyst]
+item	neovitae:spiritus_nihilum_crystal	Spiritus Nihilum Crystal Cluster		recipe neovitae:hellfire_forge×1 [neovitae:hellfire_forge/destructive_spiritus_crystal]; mined neovitae:spiritus_nihilum_crystal
+item	neovitae:spiritus_nihilum_shard	Spiritus Nihilum Crystal			2: neovitae:athanor/resonator/dungeon/dungeon_stone_d, neovitae:hellfire_forge/destructive_spiritus_crystal
+item	neovitae:spiritus_ruina_catalyst	Spiritus Ruina Catalyst		recipe neovitae:hellfire_forge×1 [neovitae:hellfire_forge/corrosive_catalyst]	1: neovitae:hellfire_forge/blight_whetstone
+item	neovitae:spiritus_ruina_crystal	Spiritus Ruina Crystal Cluster		recipe neovitae:hellfire_forge×1 [neovitae:hellfire_forge/corrosive_spiritus_crystal]; mined neovitae:spiritus_ruina_crystal
+item	neovitae:spiritus_ruina_shard	Spiritus Ruina Crystal			2: neovitae:athanor/resonator/dungeon/dungeon_stone_c, neovitae:hellfire_forge/corrosive_spiritus_crystal
+item	neovitae:spiritus_vindicta_catalyst	Spiritus Vindicta Catalyst		recipe neovitae:hellfire_forge×1 [neovitae:hellfire_forge/vengeful_catalyst]
+item	neovitae:spiritus_vindicta_crystal	Spiritus Vindicta Crystal Cluster		recipe neovitae:hellfire_forge×1 [neovitae:hellfire_forge/vengeful_spiritus_crystal]; mined neovitae:spiritus_vindicta_crystal
+item	neovitae:spiritus_vindicta_shard	Spiritus Vindicta Crystal			2: neovitae:athanor/resonator/dungeon/dungeon_stone_v, neovitae:hellfire_forge/vengeful_spiritus_crystal
+item	neovitae:standard_filling_agent	Standard Filling Agent		recipe neovitae:alchemytable×1 [neovitae:alchemytable/standard_filling]	1: neovitae:flask/fill_standard
+item	neovitae:standard_key	Standard Dungeon Key		loot neovitae:chests/foreman/treasure, neovitae:chests/mines/decent_loot, neovitae:chests/mines/food_loot (+11)
+item	neovitae:stone_brick_path	Stone Brick Path		recipe crafting_shapeless×1 [neovitae:path/path_stone_brick]	2: neovitae:path/path_stone_tile, neovitae:path/path_worn_stone_brick
+item	neovitae:stone_tile_path	Stone Tile Path		recipe crafting_shapeless×1 [neovitae:path/path_stone_tile]
+item	neovitae:strengthened_catalyst	Strengthened Catalyst		recipe neovitae:alchemytable×1 [neovitae:alchemytable/strengthened_catalyst]	3: neovitae:alchemytable/average_lengthening, neovitae:alchemytable/average_power (+1)
+item	neovitae:strong_tau	Strong Tau		mined neovitae:strong_tau; loot neovitae:chests/mines/decent_loot, neovitae:chests/mines/food_loot, neovitae:chests/mines/mine_key_loot (+22)	21: neovitae:alchemytable/average_power, neovitae:alchemytable/bow_power_anointment_2 (+19)
+item	neovitae:sulfur	Sulfur			59: atomicadditions:palladium, irons_spellbooks:filling/arcane_essence (+57)
+item	neovitae:swift_sanguine_casing	Swift Sanguine Casing		recipe crafting_shaped×1 [neovitae:swift_sanguine_casing]; mined neovitae:swift_sanguine_casing
+item	neovitae:tabula_aetherea	Tabula Aetherea		recipe neovitae:ara_vitae_recipe×1 [neovitae:ara_vitae/tabula_aetherea]	13: bmaddon:cells/life_essence_cell_component_1024m, bmaddon:cells/life_essence_cell_component_128m (+11)
+item	neovitae:tabula_ampoule	Tabula Ampoule			1: bmaddon:blood_generator
+item	neovitae:tabula_animata	Tabula Animata		recipe neovitae:ara_vitae_recipe×1 [neovitae:ara_vitae/tabula_animata]	20: bmaddon:cells/life_essence_cell_component_1m, bmaddon:cells/life_essence_cell_component_4m (+18)
+item	neovitae:tabula_rasa	Tabula Rasa		recipe neovitae:ara_vitae_recipe×1 [neovitae:ara_vitae/tabula_rasa]	13: neovitae:alchemytable/component_frame_parts, neovitae:alchemytable/tabula_vial (+11)
+item	neovitae:tabula_robur	Tabula Robur		recipe neovitae:ara_vitae_recipe×1 [neovitae:ara_vitae/tabula_robur]	16: neovitae:ara_vitae/tabula_animata, neovitae:array/air_sigil (+14)
+item	neovitae:tabula_spiritus	Tabula Spiritus		recipe neovitae:ara_vitae_recipe×1 [neovitae:ara_vitae/tabula_spiritus]	16: bmaddon:cells/life_essence_cell_component_16m, bmaddon:cells/life_essence_cell_component_64m (+14)
+item	neovitae:tabula_vial	Tabula Vial		recipe neovitae:alchemytable×1 [neovitae:alchemytable/tabula_vial]	12: neovitae:alchemytable/bow_power_anointment, neovitae:alchemytable/bow_velocity_anointment (+10)
+item	neovitae:tabula_vitae	Tabula Vitae		recipe crafting_shaped×1 [neovitae:tabula_vitae]; mined neovitae:tabula_vitae
+item	neovitae:tainted_flesh	Tainted Flesh	nutrition 4, saturation 0.8	loot neovitae:entities/daemonium_corrodis, neovitae:entities/daemonium_cruoris, neovitae:entities/daemonium_doloris (+5)	1: neovitae:hellfire_forge/vitae_morsel
+item	neovitae:tau_oil	Tau Oil		recipe neovitae:alchemytable×1 [neovitae:alchemytable/tau_oil]; loot neovitae:chests/mines/food_loot, neovitae:chests/simple_dungeon/bastion, neovitae:chests/simple_dungeon/crypt (+1)	34: neovitae:alchemytable/advance_cutting_fluid_sigil, neovitae:alchemytable/advanced_cutting_fluid (+32)
+item	neovitae:teleposer	Teleposer		recipe crafting_shaped×1 [neovitae:teleposer]; mined neovitae:teleposer	2: neovitae:alchemytable/reagent_suppression, neovitae:alchemytable/reagent_teleposition
+item	neovitae:teleposer_focus	Teleposer Focus		recipe neovitae:ara_vitae_recipe×1 [neovitae:ara_vitae/teleposer_focus]	2: neovitae:ara_vitae/enhanced_teleposer_focus, neovitae:teleposer
+item	neovitae:tenebrae_ritual_stone	Tenebrae Ritual Stone
+item	neovitae:tenebrae_scribe_tool	Inscription Tool: Tenebrae		recipe neovitae:ara_vitae_recipe×1 [neovitae:ara_vitae/tenebrae_tool]	1: neovitae:ritual_diviner_tenebrae
+item	neovitae:throwing_dagger	Throwing Dagger		recipe neovitae:alchemytable×1 [neovitae:alchemytable/throwing_dagger]
+item	neovitae:throwing_dagger_syringe	Syringe Throwing Dagger		recipe neovitae:hellfire_forge×1 [neovitae:hellfire_forge/throwing_dagger_syringe]
+item	neovitae:tipped_throwing_dagger	Tipped Throwing Dagger		recipe neovitae:athanor_potion×1 [neovitae:athanor_potion/lingering_flask/tipped_throwing_dagger]
+item	neovitae:training_bracelet	Sentient Training Bracelet		recipe neovitae:array×1 [neovitae:array/sentient_trainer]
+item	neovitae:upgrade_tome	Upgrade Tome		recipe neovitae:alchemytable×4, neovitae:array×1 [neovitae:alchemytable/brilliance_tome (+4)]; loot neovitae:chests/foreman/treasure, neovitae:chests/mines/decent_loot, neovitae:chests/mines/ore_loot (+1)
+item	neovitae:vas_maleficum	Spiritus Crucible		recipe neovitae:hellfire_forge×1 [neovitae:hellfire_forge/vas_maleficum]; mined neovitae:vas_maleficum
+item	neovitae:veinmine_charge	Veinmine Charge		recipe neovitae:hellfire_forge×6 [neovitae:hellfire_forge/veinmine_charge (+5)]	5: neovitae:hellfire_forge/veinmine_charge_fortune_1, neovitae:hellfire_forge/veinmine_charge_fortune_2 (+3)
+item	neovitae:venomgland_sac	Venomgland Sac		loot neovitae:entities/daemonium_pestis	2: neovitae:downgrade/poisoned_blood, neovitae:hellfire_forge/bottled_spite
+item	neovitae:vitae_link	Vitae Link		recipe neovitae:ara_vitae_recipe×1 [neovitae:ara_vitae/vitae_link]; mined neovitae:vitae_link	1: neovitae:orb_filling_link
+item	neovitae:vitae_morsel	Vitae Morsel	nutrition 8, saturation 12.8	recipe neovitae:hellfire_forge×1 [neovitae:hellfire_forge/vitae_morsel]
+item	neovitae:voiding_anointment	Voiding Essence		recipe neovitae:alchemytable×1 [neovitae:alchemytable/voiding_anointment]	3: neovitae:alchemytable/voiding_anointment_l, neovitae:alchemytable/voiding_anointment_xl (+1)
+item	neovitae:voiding_anointment_l	Voiding Essence L		recipe neovitae:alchemytable×1 [neovitae:alchemytable/voiding_anointment_l]
+item	neovitae:voiding_anointment_xl	Voiding Essence XL		recipe neovitae:alchemytable×1 [neovitae:alchemytable/voiding_anointment_xl]
+item	neovitae:water_ritual_stone	Water Ritual Stone
+item	neovitae:water_scribe_tool	Inscription Tool: Water		recipe neovitae:ara_vitae_recipe×1 [neovitae:ara_vitae/water_tool]	1: neovitae:ritual_diviner
+item	neovitae:weak_blood_shard	Weak Blood Shard		recipe neovitae:athanor×2 [neovitae:athanor/hydration/weakbloodshard_tau (+1)]	8: bmaddon:blood_altar_pattern, neovitae:ara_vitae/master_blood_orb (+6)
+item	neovitae:weak_filling_agent	Weak Filling Agent		recipe neovitae:alchemytable×1 [neovitae:alchemytable/weak_filling]	2: neovitae:alchemytable/standard_filling, neovitae:flask/fill_weak
+item	neovitae:weak_tau	Weak Tau		mined neovitae:weak_tau; loot neovitae:chests/mines/food_loot, neovitae:chests/simple_dungeon/bastion, neovitae:chests/simple_dungeon/crypt (+16)	3: neovitae:alchemytable/average_lengthening, neovitae:alchemytable/mundane_lengthening (+1)
+item	neovitae:weapon_repair_anointment	Mending Balm		recipe neovitae:alchemytable×1 [neovitae:alchemytable/weapon_repair_anointment]	4: neovitae:alchemytable/weapon_repair_anointment_2, neovitae:alchemytable/weapon_repair_anointment_3 (+2)
+item	neovitae:weapon_repair_anointment_2	Mending Balm II		recipe neovitae:alchemytable×1 [neovitae:alchemytable/weapon_repair_anointment_2]
+item	neovitae:weapon_repair_anointment_3	Mending Balm III		recipe neovitae:alchemytable×1 [neovitae:alchemytable/weapon_repair_anointment_3]
+item	neovitae:weapon_repair_anointment_l	Mending Balm L		recipe neovitae:alchemytable×1 [neovitae:alchemytable/weapon_repair_anointment_l]
+item	neovitae:weapon_repair_anointment_xl	Mending Balm XL		recipe neovitae:alchemytable×1 [neovitae:alchemytable/weapon_repair_anointment_xl]
+item	neovitae:wood_brick_path	Wood Brick Path		recipe crafting_shapeless×1 [neovitae:path/path_wood_brick]	1: neovitae:path/path_wood_tile
+item	neovitae:wood_tile_path	Wood Tile Path		recipe crafting_shapeless×1 [neovitae:path/path_wood_tile]
+item	neovitae:worn_stone_brick_path	Worn Stone Brick Path		recipe crafting_shapeless×1 [neovitae:path/path_worn_stone_brick]	1: neovitae:path/path_worn_stone_tile
+item	neovitae:worn_stone_tile_path	Worn Stone Tile Path		recipe crafting_shapeless×1 [neovitae:path/path_worn_stone_tile]
+ritual	neovitae:armour_evolve	Ritual of Sentient Evolution		registry neovitae:ritual
+ritual	neovitae:butchering	Ritual of Butchering		registry neovitae:ritual
+ritual	neovitae:celerity	Ritual of Celerity		registry neovitae:ritual
+ritual	neovitae:condor	Soaring Skies		registry neovitae:ritual
+ritual	neovitae:containment	Ritual of Containment		registry neovitae:ritual
+ritual	neovitae:crystallum_fractura	Crystallum Fractura		registry neovitae:ritual
+ritual	neovitae:deus_armour_evolve	Deus Sentient Evolution		registry neovitae:ritual
+ritual	neovitae:deus_celerity	Deus Celerity		registry neovitae:ritual
+ritual	neovitae:deus_crystallum_fractura	Deus Crystallum Fractura		registry neovitae:ritual
+ritual	neovitae:deus_enchanted_vitae	Deus Ritual of Enchanted Vitae		registry neovitae:ritual
+ritual	neovitae:deus_felling	Deus Fallen Trees		registry neovitae:ritual
+ritual	neovitae:deus_green_grove	Deus Overgrowth		registry neovitae:ritual
+ritual	neovitae:deus_magnetism	Deus Endless Quarry		registry neovitae:ritual
+ritual	neovitae:deus_meteor	Deus Meteo		registry neovitae:ritual
+ritual	neovitae:deus_placer	Deus Mason		registry neovitae:ritual
+ritual	neovitae:deus_torment_nexus	Deus Torment Nexus		registry neovitae:ritual
+ritual	neovitae:deus_well_of_suffering	Deus Well of Suffering		registry neovitae:ritual
+ritual	neovitae:downgrade	Sentient Extraction		registry neovitae:ritual
+ritual	neovitae:enchanted_vitae	Ritual of Enchanted Vitae		registry neovitae:ritual
+ritual	neovitae:expulsion	Ritual of Expulsion		registry neovitae:ritual
+ritual	neovitae:feathered_knife	Ritual of the Willing Sacrifice		registry neovitae:ritual
+ritual	neovitae:felling	Ritual of Fallen Trees		registry neovitae:ritual
+ritual	neovitae:forsaken_soul	The Ritual of Lost Souls		registry neovitae:ritual
+ritual	neovitae:full_stomach	Ritual of the Satiated Stomach		registry neovitae:ritual
+ritual	neovitae:green_grove	Ritual of Overgrowth		registry neovitae:ritual
+ritual	neovitae:grounding	The Sinner's Burden		registry neovitae:ritual
+ritual	neovitae:harvest	Ritual of Harvest		registry neovitae:ritual
+ritual	neovitae:hellforging	Ritual of Hellforging		registry neovitae:ritual
+ritual	neovitae:lava	Serenade of the Nether		registry neovitae:ritual
+ritual	neovitae:magnetism	The Endless Quarry		registry neovitae:ritual
+ritual	neovitae:meteor	Ritual of Meteo		registry neovitae:ritual
+ritual	neovitae:penance	Ritual of Sentient Penance		registry neovitae:ritual
+ritual	neovitae:phantom_bridge	Ritual of the Phantom Bridge		registry neovitae:ritual
+ritual	neovitae:placer	Ritual of the Mason		registry neovitae:ritual
+ritual	neovitae:pump	Hymn of Siphoning		registry neovitae:ritual
+ritual	neovitae:regeneration	Ritual of Regeneration		registry neovitae:ritual
+ritual	neovitae:shepherd	Ritual of the Shepherd		registry neovitae:ritual
+ritual	neovitae:simple_dungeon	Breaching the Edge of Demon Realm		registry neovitae:ritual
+ritual	neovitae:speed	Ritual of Speed		registry neovitae:ritual
+ritual	neovitae:sphere	Dawn of the New Moon		registry neovitae:ritual
+ritual	neovitae:standard_dungeon	Highway to Hell		registry neovitae:ritual
+ritual	neovitae:suppression	Dome of Suppression		registry neovitae:ritual
+ritual	neovitae:torment_nexus	The Torment Nexus		registry neovitae:ritual
+ritual	neovitae:upgrade_remove	Tabula Rasa		registry neovitae:ritual
+ritual	neovitae:water	Ritual of the Full Spring		registry neovitae:ritual
+ritual	neovitae:well_of_suffering	Well of Suffering		registry neovitae:ritual
+ritual	neovitae:yawning_void	All Consuming Void		registry neovitae:ritual
+ritual	neovitae:zephyr	The Gathering		registry neovitae:ritual
+sentient-upgrade	neovitae:aquatic_agility	Aquatic Agility		registry neovitae:sentient_upgrades
+sentient-upgrade	neovitae:arrow_protect	Pin Cushion		registry neovitae:sentient_upgrades
+sentient-upgrade	neovitae:battle_hungry	Battle Hungry		registry neovitae:sentient_upgrades
+sentient-upgrade	neovitae:crippled_arm	Crippled Arm		registry neovitae:sentient_upgrades
+sentient-upgrade	neovitae:curios_socket	Curios Sockets		registry neovitae:sentient_upgrades
+sentient-upgrade	neovitae:deus_sanguinis	Deus Sanguinis		registry neovitae:sentient_upgrades
+sentient-upgrade	neovitae:dig_slowdown	Leadened Pick		registry neovitae:sentient_upgrades
+sentient-upgrade	neovitae:digging	Dwarven Might		registry neovitae:sentient_upgrades
+sentient-upgrade	neovitae:elytra	Elytra		registry neovitae:sentient_upgrades
+sentient-upgrade	neovitae:exp/aquatic_agility			registry neovitae:sentient_upgrades
+sentient-upgrade	neovitae:exp/arrow_protect			registry neovitae:sentient_upgrades
+sentient-upgrade	neovitae:exp/digging			registry neovitae:sentient_upgrades
+sentient-upgrade	neovitae:exp/experienced			registry neovitae:sentient_upgrades
+sentient-upgrade	neovitae:exp/fall_protect			registry neovitae:sentient_upgrades
+sentient-upgrade	neovitae:exp/fire_resist			registry neovitae:sentient_upgrades
+sentient-upgrade	neovitae:exp/gills			registry neovitae:sentient_upgrades
+sentient-upgrade	neovitae:exp/health			registry neovitae:sentient_upgrades
+sentient-upgrade	neovitae:exp/jump			registry neovitae:sentient_upgrades
+sentient-upgrade	neovitae:exp/knockback_resist			registry neovitae:sentient_upgrades
+sentient-upgrade	neovitae:exp/lava_strider			registry neovitae:sentient_upgrades
+sentient-upgrade	neovitae:exp/melee_damage			registry neovitae:sentient_upgrades
+sentient-upgrade	neovitae:exp/physical_protect			registry neovitae:sentient_upgrades
+sentient-upgrade	neovitae:exp/poison_resist			registry neovitae:sentient_upgrades
+sentient-upgrade	neovitae:exp/repair			registry neovitae:sentient_upgrades
+sentient-upgrade	neovitae:exp/self_sacrifice			registry neovitae:sentient_upgrades
+sentient-upgrade	neovitae:exp/speed			registry neovitae:sentient_upgrades
+sentient-upgrade	neovitae:exp/sprint_attack			registry neovitae:sentient_upgrades
+sentient-upgrade	neovitae:experienced	Experienced		registry neovitae:sentient_upgrades
+sentient-upgrade	neovitae:fall_protect	Soft Fall		registry neovitae:sentient_upgrades
+sentient-upgrade	neovitae:fire_resist	Gift of Ignis		registry neovitae:sentient_upgrades
+sentient-upgrade	neovitae:gilded	Gilded		registry neovitae:sentient_upgrades
+sentient-upgrade	neovitae:gills	Gills		registry neovitae:sentient_upgrades
+sentient-upgrade	neovitae:health	Healthy		registry neovitae:sentient_upgrades
+sentient-upgrade	neovitae:hollow_hunger	Hollow Hunger		registry neovitae:sentient_upgrades
+sentient-upgrade	neovitae:jump	Strong Legs		registry neovitae:sentient_upgrades
+sentient-upgrade	neovitae:knockback_resist	Body Builder		registry neovitae:sentient_upgrades
+sentient-upgrade	neovitae:lava_strider	Lava Strider		registry neovitae:sentient_upgrades
+sentient-upgrade	neovitae:luck	Skilled		registry neovitae:sentient_upgrades
+sentient-upgrade	neovitae:melee_damage	Fierce Strike		registry neovitae:sentient_upgrades
+sentient-upgrade	neovitae:melee_decrease	Dulled Blade		registry neovitae:sentient_upgrades
+sentient-upgrade	neovitae:netherite_protect	Brilliance		registry neovitae:sentient_upgrades
+sentient-upgrade	neovitae:physical_protect	Tough		registry neovitae:sentient_upgrades
+sentient-upgrade	neovitae:poison_resist	Poison Resistance		registry neovitae:sentient_upgrades
+sentient-upgrade	neovitae:poisoned_blood	Poisoned Blood		registry neovitae:sentient_upgrades
+sentient-upgrade	neovitae:quenched	Quenched		registry neovitae:sentient_upgrades
+sentient-upgrade	neovitae:repair	Repair		registry neovitae:sentient_upgrades
+sentient-upgrade	neovitae:self_sacrifice	Tough Palms		registry neovitae:sentient_upgrades
+sentient-upgrade	neovitae:slow_heal	Diseased		registry neovitae:sentient_upgrades
+sentient-upgrade	neovitae:speed	Quick Feet		registry neovitae:sentient_upgrades
+sentient-upgrade	neovitae:speed_decrease	Limp Leg		registry neovitae:sentient_upgrades
+sentient-upgrade	neovitae:sprint_attack	Charging Strike		registry neovitae:sentient_upgrades
+sentient-upgrade	neovitae:storm_trooper	Storm Trooper		registry neovitae:sentient_upgrades
+sentient-upgrade	neovitae:swim_decrease	Concrete Shoes		registry neovitae:sentient_upgrades
+sentient-upgrade	neovitae:unbounded_flight	Unbounded Flight		registry neovitae:sentient_upgrades

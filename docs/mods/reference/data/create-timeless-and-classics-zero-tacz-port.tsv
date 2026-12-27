@@ -1,0 +1,105 @@
+kind	id	name	stats	obtain	used_in
+item	tacz_c:annealed_brass_cylinder	Annealed Brass Cylinder		recipe blasting×1 [tacz_c:brass_annealing]	23: tacz_c:base_12g_cutting, tacz_c:booster_charge_40mm_cutting (+21)
+item	tacz_c:booster_charge_40mm	Unprepared 40mm Grenade Booster Charge		recipe create:cutting×1, create:sequenced_assembly×1 [tacz_c:booster_charge_40mm_cutting (+1)]	1: tacz_c:grenade_booster_charge_40mm
+item	tacz_c:brass_cup	Brass Cup		recipe create:cutting×1 [tacz_c:brass_cup_cutting]
+item	tacz_c:brass_cylinder	Brass Cylinder		recipe create:cutting×1 [tacz_c:brass_cylinder_cutting]	1: tacz_c:brass_annealing
+item	tacz_c:bullet	Small Cartridge Bullet		recipe crafting_shaped×1, create:deploying×1 [tacz_c:bullet_deploying (+1)]	11: tacz_c:bullet_22wmr_cap, tacz_c:bullet_3006_cap (+9)
+item	tacz_c:bullet_core	Small Bullet Core		recipe create:cutting×1 [tacz_c:bullet_core_cutting]	2: tacz_c:bullet_deploying, tacz_c:bullet_recipe
+item	tacz_c:case_12g	Unprepared 12 Gauge Base		recipe create:cutting×1 [tacz_c:base_12g_cutting]	1: tacz_c:bullet_12g
+item	tacz_c:case_22wmr	Unprepared .22 Winchester Magnum Bullet Casing		recipe create:cutting×1, create:sequenced_assembly×1 [tacz_c:bullet_22wmr (+1)]	1: tacz_c:bullet_22wmr
+item	tacz_c:case_3006	Unprepared .30-06 Springfield Bullet Casing		recipe create:cutting×1, create:sequenced_assembly×1 [tacz_c:bullet_3006 (+1)]	1: tacz_c:bullet_3006
+item	tacz_c:case_308	Unprepared .308 Winchester Bullet Casing		recipe create:cutting×1, create:sequenced_assembly×1 [tacz_c:bullet_308 (+1)]	1: tacz_c:bullet_308
+item	tacz_c:case_338	Unprepared .338 Lapua Bullet Casing		recipe create:cutting×1, create:sequenced_assembly×1 [tacz_c:bullet_338 (+1)]	1: tacz_c:bullet_338
+item	tacz_c:case_357mag	Unprepared .357 Magnum Bullet Casing		recipe create:cutting×1, create:sequenced_assembly×1 [tacz_c:bullet_357mag (+1)]	1: tacz_c:bullet_357mag
+item	tacz_c:case_4570	Unprepared 45-70 Bullet Casing		recipe create:cutting×1, create:sequenced_assembly×1 [tacz_c:bullet_4570 (+1)]	1: tacz_c:bullet_4570
+item	tacz_c:case_45acp	Unprepared .45 ACP Bullet Casing		recipe create:cutting×1, create:sequenced_assembly×1 [tacz_c:bullet_45acp (+1)]	1: tacz_c:bullet_45acp
+item	tacz_c:case_4630	Unprepared 4.6mm AP Bullet Casing		recipe create:cutting×1, create:sequenced_assembly×1 [tacz_c:bullet_4630 (+1)]	1: tacz_c:bullet_4630
+item	tacz_c:case_500mag	Unprepared .500 Magnum Bullet Casing		recipe create:cutting×1, create:sequenced_assembly×1 [tacz_c:bullet_500mag (+1)]	1: tacz_c:bullet_500mag
+item	tacz_c:case_50ae	Unprepared .50 AE Bullet Casing		recipe create:cutting×1, create:sequenced_assembly×1 [tacz_c:bullet_50ae (+1)]	1: tacz_c:bullet_50ae
+item	tacz_c:case_50bmg	Unprepared .50 BMG Bullet Casing		recipe create:sequenced_assembly×2 [tacz_c:bullet_50bmg (+1)]	1: tacz_c:bullet_50bmg
+item	tacz_c:case_54539	Unprepared 5.45x39mm Bullet Casing		recipe create:cutting×1, create:sequenced_assembly×1 [tacz_c:bullet_54539 (+1)]	1: tacz_c:bullet_54539
+item	tacz_c:case_55645	Unprepared 5.56x45mm Bullet Casing		recipe create:cutting×1, create:sequenced_assembly×1 [tacz_c:bullet_55645 (+1)]	1: tacz_c:bullet_55645
+item	tacz_c:case_5728	Unprepared 5.7x28mm AP Bullet Casing		recipe create:cutting×1, create:sequenced_assembly×1 [tacz_c:bullet_5728 (+1)]	1: tacz_c:bullet_5728
+item	tacz_c:case_5842	Unprepared 5.8mm DBP87 Bullet Casing		recipe create:cutting×1, create:sequenced_assembly×1 [tacz_c:bullet_5842 (+1)]	1: tacz_c:bullet_5842
+item	tacz_c:case_6851fury	Unprepared 6.8x51mm Fury Bullet Casing		recipe create:cutting×1, create:sequenced_assembly×1 [tacz_c:bullet_6851fury (+1)]	1: tacz_c:bullet_6851fury
+item	tacz_c:case_76225	Unprepared 7.62x25mm Tokarev Bullet Casing		recipe create:cutting×1, create:sequenced_assembly×1 [tacz_c:bullet_76225 (+1)]	1: tacz_c:bullet_76225
+item	tacz_c:case_76239	Unprepared 7.62x39mm Bullet Casing		recipe create:cutting×1, create:sequenced_assembly×1 [tacz_c:bullet_76239 (+1)]	1: tacz_c:bullet_76239
+item	tacz_c:case_76254	Unprepared 7.62x54mm Bullet Casing		recipe create:cutting×1, create:sequenced_assembly×1 [tacz_c:bullet_76254 (+1)]	1: tacz_c:bullet_76254
+item	tacz_c:case_792x57	Unprepared 8mm Mauser Bullet Casing		recipe create:cutting×1, create:sequenced_assembly×1 [tacz_c:bullet_792x57 (+1)]	1: tacz_c:bullet_792x57
+item	tacz_c:case_9mm	Unprepared 9mm Bullet Casing		recipe create:cutting×1, create:sequenced_assembly×1 [tacz_c:bullet_9mm (+1)]	1: tacz_c:bullet_9mm
+item	tacz_c:casefull_12g	Prepared 12 Gauge Bullet Casing		recipe create:sequenced_assembly×1 [tacz_c:bullet_12g]	1: tacz_c:bullet_12g_cap
+item	tacz_c:casefull_22wmr	Prepared .22 Winchester Magnum Bullet Casing		recipe create:sequenced_assembly×1 [tacz_c:bullet_22wmr]	1: tacz_c:bullet_22wmr_cap
+item	tacz_c:casefull_3006	Prepared .30-06 Springfield Bullet Casing		recipe create:sequenced_assembly×1 [tacz_c:bullet_3006]	1: tacz_c:bullet_3006_cap
+item	tacz_c:casefull_308	Prepared .308 Winchester Bullet Casing		recipe create:sequenced_assembly×1 [tacz_c:bullet_308]	1: tacz_c:bullet_308_cap
+item	tacz_c:casefull_338	Prepared .338 Lapua Bullet Casing		recipe create:sequenced_assembly×1 [tacz_c:bullet_338]	1: tacz_c:bullet_338_cap
+item	tacz_c:casefull_357mag	Prepared .357 Magnum Bullet Casing		recipe create:sequenced_assembly×1 [tacz_c:bullet_357mag]	1: tacz_c:bullet_357mag_cap
+item	tacz_c:casefull_4570	Prepared 45-70 Bullet Casing		recipe create:sequenced_assembly×1 [tacz_c:bullet_4570]	1: tacz_c:bullet_4570_cap
+item	tacz_c:casefull_45acp	Prepared .45 ACP Bullet Casing		recipe create:sequenced_assembly×1 [tacz_c:bullet_45acp]	1: tacz_c:bullet_45acp_cap
+item	tacz_c:casefull_4630	Prepared 4.6mm AP Bullet Casing		recipe create:sequenced_assembly×1 [tacz_c:bullet_4630]	1: tacz_c:bullet_4630_cap
+item	tacz_c:casefull_500mag	Prepared .500 Magnum Bullet Casing		recipe create:sequenced_assembly×1 [tacz_c:bullet_500mag]	1: tacz_c:bullet_500mag_cap
+item	tacz_c:casefull_50ae	Prepared .50 AE Bullet Casing		recipe create:sequenced_assembly×1 [tacz_c:bullet_50ae]	1: tacz_c:bullet_50ae_cap
+item	tacz_c:casefull_50bmg	Prepared .50 BMG Bullet Casing		recipe create:sequenced_assembly×1 [tacz_c:bullet_50bmg]	1: tacz_c:bullet_50bmg_cap
+item	tacz_c:casefull_54539	Prepared 5.45x39mm Bullet Casing		recipe create:sequenced_assembly×1 [tacz_c:bullet_54539]	1: tacz_c:bullet_54539_cap
+item	tacz_c:casefull_55645	Prepared 5.56x45mm Bullet Casing		recipe create:sequenced_assembly×1 [tacz_c:bullet_55645]	1: tacz_c:bullet_55645_cap
+item	tacz_c:casefull_5728	Prepared 5.7x28mm AP Bullet Casing		recipe create:sequenced_assembly×1 [tacz_c:bullet_5728]	1: tacz_c:bullet_5728_cap
+item	tacz_c:casefull_5842	Prepared 5.8mm DBP87 Bullet Casing		recipe create:sequenced_assembly×1 [tacz_c:bullet_5842]	1: tacz_c:bullet_5842_cap
+item	tacz_c:casefull_6851fury	Prepared 6.8x51mm Fury Bullet Casing		recipe create:sequenced_assembly×1 [tacz_c:bullet_6851fury]	1: tacz_c:bullet_6851fury_cap
+item	tacz_c:casefull_76225	Prepared 7.62x25mm Tokarev Bullet Casing		recipe create:sequenced_assembly×1 [tacz_c:bullet_76225]	1: tacz_c:bullet_76225_cap
+item	tacz_c:casefull_76239	Prepared 7.62x39mm Bullet Casing		recipe create:sequenced_assembly×1 [tacz_c:bullet_76239]	1: tacz_c:bullet_76239_cap
+item	tacz_c:casefull_76254	Prepared 7.62x54mm Bullet Casing		recipe create:sequenced_assembly×1 [tacz_c:bullet_76254]	1: tacz_c:bullet_76254_cap
+item	tacz_c:casefull_792x57	Prepared 8mm Mauser Bullet Casing		recipe create:sequenced_assembly×1 [tacz_c:bullet_792x57]	1: tacz_c:bullet_792x57_cap
+item	tacz_c:casefull_9mm	Prepared 9mm Bullet Casing		recipe create:sequenced_assembly×1 [tacz_c:bullet_9mm]	1: tacz_c:bullet_9mm_cap
+item	tacz_c:copper_cup	Copper Cup		recipe create:cutting×1 [tacz_c:copper_cup_cutting]
+item	tacz_c:empty_primer_cups	Empty Cartridge Primer Cups		recipe create:cutting×1 [tacz_c:primer_cutting]	1: tacz_c:primer_recipe
+item	tacz_c:explosive_charge_40mm	40mm Grenade Explosive Charge		recipe create:mechanical_crafting×1 [tacz_c:grenade_explosive_charge_40mm]	1: tacz_c:grenade_booster_charge_40mm
+item	tacz_c:fuse_40mm	40mm Grenade Fuse		recipe create:mechanical_crafting×1 [tacz_c:grenade_fuse_40mm]	1: tacz_c:grenade_40mm_assembly
+item	tacz_c:fuseless_40mm	Fuseless 40mm Grenade		recipe create:sequenced_assembly×1 [tacz_c:grenade_booster_charge_40mm]	1: tacz_c:grenade_40mm_assembly
+item	tacz_c:gunpowder_cake	Gunpowder Cake		recipe create:mixing×1 [tacz_c:gunpowder_cake_mix]	1: tacz_c:gunpowder_cake_drying
+item	tacz_c:gunpowder_cake_dry	Dry Gunpowder Cake		recipe smoking×1 [tacz_c:gunpowder_cake_drying]	2: tacz_c:gunpowder_cylinder_compact, tacz_c:gunpowder_pellet_press
+item	tacz_c:gunpowder_charge	Gunpowder Charge		recipe crafting_shapeless×1, create:pressing×1 [tacz_c:gunpowder_charge_recipe (+1)]	6: tacz_c:bullet_338, tacz_c:bullet_50bmg (+4)
+item	tacz_c:gunpowder_cylinder	Gunpowder Cylinder		recipe create:compacting×1 [tacz_c:gunpowder_cylinder_compact]	3: tacz_c:grenade_explosive_charge_40mm, tacz_c:rpg_booster_charge_recipe (+1)
+item	tacz_c:gunpowder_grains	Gunpowder Grains		recipe crafting_shapeless×1 [tacz_c:gunpowder_grains_recipe]	14: tacz_c:bullet_22wmr, tacz_c:bullet_357mag (+12)
+item	tacz_c:gunpowder_pellets	Gunpowder Pellets		recipe crafting_shapeless×2 [tacz_c:gunpowder_pellets_recipe (+1)]	16: tacz_c:bullet_12g, tacz_c:bullet_3006 (+14)
+item	tacz_c:large_bullet	Large Cartridge Bullet		recipe crafting_shaped×1, create:sequenced_assembly×1 [tacz_c:large_bullet_deploying (+1)]	13: tacz_c:bullet_3006_cap, tacz_c:bullet_308_cap (+11)
+item	tacz_c:large_bullet_core	Large Bullet Core		recipe create:cutting×1 [tacz_c:large_bullet_core_cutting]	2: tacz_c:large_bullet_deploying, tacz_c:large_bullet_recipe
+item	tacz_c:pellets	Metal Pellets		recipe create:mechanical_crafting×1 [tacz_c:pellets_recipe_mechanical]	1: tacz_c:bullet_12g
+item	tacz_c:primer	Cartridge Primer		recipe create:sequenced_assembly×1 [tacz_c:primer_recipe]	25: tacz_c:bullet_12g, tacz_c:bullet_22wmr (+23)
+item	tacz_c:primer_anvils	Cartridge Primer Anvils		recipe create:cutting×1 [tacz_c:primer_anvil_cutting]	1: tacz_c:primer_recipe
+item	tacz_c:primer_mix	Primer Mix		recipe crafting_shapeless×1 [tacz_c:primer_mix_recipe]	1: tacz_c:primer_recipe
+item	tacz_c:red_paper	Red Paper		recipe create:mixing×1 [tacz_c:red_paper_mix]	2: tacz_c:shell_case_cutting, tacz_c:tnt_recipe
+item	tacz_c:rpg_booster_charge	RPG-7 Rocket Booster Charge		recipe create:mechanical_crafting×1 [tacz_c:rpg_booster_charge_recipe]	1: tacz_c:rpg_rocket_assembly
+item	tacz_c:rpg_sustainer_motor	RPG-7 Rocket Sustainer Motor		recipe create:mechanical_crafting×1 [tacz_c:rpg_sustainer_motor_recipe]	1: tacz_c:rpg_rocket_assembly
+item	tacz_c:rpg_warhead	RPG-7 Rocket Warhead		recipe create:mechanical_crafting×1 [tacz_c:rpg_warhead_recipe]	1: tacz_c:rpg_rocket_assembly
+item	tacz_c:shell_case	12 Gauge Shell Tube		recipe create:cutting×1 [tacz_c:shell_case_cutting]	1: tacz_c:bullet_12g
+item	tacz_c:thin_brass_sheet	Thin Brass Sheet		recipe create:cutting×1 [tacz_c:thin_brass_sheet_cutting]	3: tacz_c:brass_cup_cutting, tacz_c:primer_anvil_cutting (+1)
+item	tacz_c:thin_copper_sheet	Thin Copper Sheet		recipe create:cutting×1 [tacz_c:thin_copper_sheet_cutting]	1: tacz_c:copper_cup_cutting
+item	tacz_c:unfinished_12g	Uncrimped 12 Gauge Bullet		recipe create:sequenced_assembly×1 [tacz_c:bullet_12g_cap]	1: tacz_c:bullet_12g_cap
+item	tacz_c:unfinished_22wmr	Unfinished .22 Winchester Magnum Bullet		recipe create:sequenced_assembly×1 [tacz_c:bullet_22wmr_cap]	1: tacz_c:bullet_22wmr_cap
+item	tacz_c:unfinished_3006	Unfinished .30-06 Springfield Bullet		recipe create:sequenced_assembly×1 [tacz_c:bullet_3006_cap]	1: tacz_c:bullet_3006_cap
+item	tacz_c:unfinished_308	Unfinished .308 Winchester Bullet		recipe create:sequenced_assembly×1 [tacz_c:bullet_308_cap]	1: tacz_c:bullet_308_cap
+item	tacz_c:unfinished_338	Unfinished .338 Lapua Bullet		recipe create:sequenced_assembly×1 [tacz_c:bullet_338_cap]	1: tacz_c:bullet_338_cap
+item	tacz_c:unfinished_357mag	Unfinished .357 Magnum Bullet		recipe create:sequenced_assembly×1 [tacz_c:bullet_357mag_cap]	1: tacz_c:bullet_357mag_cap
+item	tacz_c:unfinished_40mm	Unfinished 40mm Grenade		recipe create:sequenced_assembly×1 [tacz_c:grenade_40mm_assembly]	1: tacz_c:grenade_40mm_assembly
+item	tacz_c:unfinished_4570	Unfinished 45-70 Bullet Casing		recipe create:sequenced_assembly×1 [tacz_c:bullet_4570_cap]	1: tacz_c:bullet_4570_cap
+item	tacz_c:unfinished_45acp	Unfinished .45 ACP Bullet		recipe create:sequenced_assembly×1 [tacz_c:bullet_45acp_cap]	1: tacz_c:bullet_45acp_cap
+item	tacz_c:unfinished_4630	Unfinished 4.6mm AP Bullet Casing		recipe create:sequenced_assembly×1 [tacz_c:bullet_4630_cap]	1: tacz_c:bullet_4630_cap
+item	tacz_c:unfinished_500mag	Unfinished .500 Magnum Bullet		recipe create:sequenced_assembly×1 [tacz_c:bullet_500mag_cap]	1: tacz_c:bullet_500mag_cap
+item	tacz_c:unfinished_50ae	Unfinished .50 AE Bullet		recipe create:sequenced_assembly×1 [tacz_c:bullet_50ae_cap]	1: tacz_c:bullet_50ae_cap
+item	tacz_c:unfinished_50bmg	Unfinished .50 BMG Bullet		recipe create:sequenced_assembly×1 [tacz_c:bullet_50bmg_cap]	1: tacz_c:bullet_50bmg_cap
+item	tacz_c:unfinished_54539	Unfinished 5.45x39mm Bullet		recipe create:sequenced_assembly×1 [tacz_c:bullet_54539_cap]	1: tacz_c:bullet_54539_cap
+item	tacz_c:unfinished_55645	Unfinished 5.56x45mm Bullet		recipe create:sequenced_assembly×1 [tacz_c:bullet_55645_cap]	1: tacz_c:bullet_55645_cap
+item	tacz_c:unfinished_5728	Unfinished 5.7x28mm AP Bullet Casing		recipe create:sequenced_assembly×1 [tacz_c:bullet_5728_cap]	1: tacz_c:bullet_5728_cap
+item	tacz_c:unfinished_5842	Unfinished 5.8mm DBP87 Bullet		recipe create:sequenced_assembly×1 [tacz_c:bullet_5842_cap]	1: tacz_c:bullet_5842_cap
+item	tacz_c:unfinished_6851fury	Unfinished 6.8x51mm Fury Bullet		recipe create:sequenced_assembly×1 [tacz_c:bullet_6851fury_cap]	1: tacz_c:bullet_6851fury_cap
+item	tacz_c:unfinished_76225	Unfinished 7.62x25mm Tokarev Bullet		recipe create:sequenced_assembly×1 [tacz_c:bullet_76225_cap]	1: tacz_c:bullet_76225_cap
+item	tacz_c:unfinished_76239	Unfinished 7.62x39mm Bullet		recipe create:sequenced_assembly×1 [tacz_c:bullet_76239_cap]	1: tacz_c:bullet_76239_cap
+item	tacz_c:unfinished_76254	Unfinished 7.62x54mm Bullet		recipe create:sequenced_assembly×1 [tacz_c:bullet_76254_cap]	1: tacz_c:bullet_76254_cap
+item	tacz_c:unfinished_792x57	Unfinished 8mm Mauser Bullet		recipe create:sequenced_assembly×1 [tacz_c:bullet_792x57_cap]	1: tacz_c:bullet_792x57_cap
+item	tacz_c:unfinished_9mm	Unfinished 9mm Bullet		recipe create:sequenced_assembly×1 [tacz_c:bullet_9mm_cap]	1: tacz_c:bullet_9mm_cap
+item	tacz_c:unfinished_case_50bmg	Unfinished .50 BMG Bullet Casing		recipe create:sequenced_assembly×1 [tacz_c:case_50bmg_cutting]	1: tacz_c:case_50bmg_cutting
+item	tacz_c:unfinished_casefull_12g	Unfinished 12 Gauge Bullet Casing		recipe create:sequenced_assembly×1 [tacz_c:bullet_12g]	1: tacz_c:bullet_12g
+item	tacz_c:unfinished_large_bullet	Unfinished Large Cartridge Bullet		recipe create:sequenced_assembly×1 [tacz_c:large_bullet_deploying]	1: tacz_c:large_bullet_deploying
+item	tacz_c:unfinished_primers	Unfinished Cartridge Primers Cups		recipe create:sequenced_assembly×1 [tacz_c:primer_recipe]	1: tacz_c:primer_recipe
+item	tacz_c:unfinished_rpg_rocket	Unfinished RPG-7 Rocket		recipe create:sequenced_assembly×1 [tacz_c:rpg_rocket_assembly]	1: tacz_c:rpg_rocket_assembly
+item	tacz_c:unfinished_wad	Unfinished 12 Gauge Shell Wad		recipe create:sequenced_assembly×1 [tacz_c:wad_12g]	1: tacz_c:wad_12g
+item	tacz_c:wad	12 Gauge Shell Wad		recipe create:sequenced_assembly×1 [tacz_c:wad_12g]	1: tacz_c:bullet_12g

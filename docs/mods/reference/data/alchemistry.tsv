@@ -1,0 +1,15 @@
+kind	id	name	stats	obtain	used_in
+item	alchemistry:atomizer	Atomizer		recipe crafting_shaped×1 [alchemistry:atomizer]; mined alchemistry:atomizer
+item	alchemistry:combiner	Combiner		recipe kubejs:shaped×1 [lead_leylines:gated_alchemistry_combiner]; mined alchemistry:combiner
+item	alchemistry:compactor	Compactor		recipe crafting_shaped×1 [alchemistry:compactor]; mined alchemistry:compactor
+item	alchemistry:dissolver	Dissolver		recipe kubejs:shaped×1 [lead_leylines:gated_alchemistry_dissolver]; mined alchemistry:dissolver
+item	alchemistry:fission_chamber_controller	Fission Chamber Controller		recipe crafting_shaped×1 [alchemistry:fission_chamber_controller]; mined alchemistry:fission_chamber_controller
+item	alchemistry:fission_core	Fission Core		recipe crafting_shaped×1 [alchemistry:fission_core]; mined alchemistry:fission_core
+item	alchemistry:fusion_chamber_controller	Fusion Chamber Controller		recipe crafting_shaped×1 [alchemistry:fusion_chamber_controller]; mined alchemistry:fusion_chamber_controller
+item	alchemistry:fusion_core	Fusion Core		recipe crafting_shaped×1 [alchemistry:fusion_core]; mined alchemistry:fusion_core
+item	alchemistry:liquifier	Liquifier		recipe crafting_shaped×1 [alchemistry:liquifier]; mined alchemistry:liquifier
+item	alchemistry:reactor_casing	Reactor Casing		recipe crafting_shaped×1 [alchemistry:reactor_casing]; mined alchemistry:reactor_casing	5: alchemistry:fission_chamber_controller, alchemistry:fusion_chamber_controller (+3)
+item	alchemistry:reactor_energy	Reactor Energy		recipe crafting_shaped×1 [alchemistry:reactor_energy]; mined alchemistry:reactor_energy
+item	alchemistry:reactor_glass	Reactor Glass		recipe alchemistry:combiner×1 [alchemistry:combiner/reactor_glass]; mined alchemistry:reactor_glass
+item	alchemistry:reactor_input	Reactor Input		recipe crafting_shaped×1 [alchemistry:reactor_input]; mined alchemistry:reactor_input
+item	alchemistry:reactor_output	Reactor Output		recipe crafting_shaped×1 [alchemistry:reactor_output]; mined alchemistry:reactor_output

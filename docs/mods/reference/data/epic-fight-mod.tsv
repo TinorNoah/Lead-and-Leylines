@@ -1,0 +1,91 @@
+kind	id	name	stats	obtain	used_in
+block	epicfight:fracture_block	block.epicfight.fracture_block	hardness 0
+effect	epicfight:instability	Instability
+effect	epicfight:stun_immunity	Stun Immunity
+entity	epicfight:dodge_left	entity.epicfight.dodge_left	misc, health 20
+entity	epicfight:wither_ghost	Wither Ghost	monster, health 20, damage 2
+entity	epicfight:wither_skeleton_minion	Wither's Minion	monster, health 20, damage 2
+entity-other	epicfight:area_effect_breath	Dragon Breath	misc
+entity-other	epicfight:death_harvest_orb	entity.epicfight.death_harvest_orb	misc
+entity-other	epicfight:dropped_nether_star	entity.epicfight.dropped_nether_star	misc
+item	epicfight:bokken	Bokken	durability 89, attack_speed -2.4 mainhand, epicfight_poise:poise_damage +110 mainhand, epicfight_poise:stance_damage +6 mainhand, attack_damage +2 mainhand		1: twilightmortisbows:diamond_bokken
+item	epicfight:diamond_dagger	Diamond Dagger	durability 1561, epicfight_poise:poise_damage +90 mainhand, epicfight_poise:stance_damage +5 mainhand, attack_damage +6 mainhand, attack_speed -2.7 mainhand, epicfight:offhand_attack_speed -2.7 offhand	recipe crafting_shaped×1 [epicfight:diamond_dagger]	1: minecraft:netherite_dagger_smithing
+item	epicfight:diamond_greatsword	Diamond Greatsword	durability 1561, epicfight:stamina -3 mainhand, epicfight_poise:poise_damage +200 mainhand, epicfight_poise:stance_damage +10 mainhand, attack_damage +10.5 mainhand, attack_speed -3 mainhand	recipe crafting_shaped×1 [epicfight:diamond_greatsword]	1: minecraft:netherite_greatsword_smithing
+item	epicfight:diamond_longsword	Diamond Longsword	durability 1561, attack_damage +7 mainhand, attack_speed -2.8 mainhand, epicfight_poise:poise_damage +110 mainhand, epicfight_poise:stance_damage +6 mainhand	recipe crafting_shaped×1 [epicfight:diamond_longsword]	1: minecraft:netherite_longsword_smithing
+item	epicfight:diamond_spear	Diamond Spear	durability 1561, attack_damage +6 mainhand, epicfight:stamina -1.5 mainhand, epicfight_poise:poise_damage +150 mainhand, epicfight_poise:stance_damage +8 mainhand, attack_speed -2.7 mainhand	recipe crafting_shaped×1 [epicfight:diamond_spear]	1: minecraft:netherite_spear_smithing
+item	epicfight:diamond_tachi	Diamond Tachi	durability 1561, attack_damage +7 mainhand, attack_speed -2.8 mainhand, epicfight_poise:poise_damage +110 mainhand, epicfight_poise:stance_damage +6 mainhand	recipe crafting_shaped×1 [epicfight:diamond_tachi]	1: minecraft:netherite_tachi_smithing
+item	epicfight:glove	Glove	durability 1625, attack_damage +2 mainhand, attack_speed +0 mainhand, epicfight_poise:poise_damage +50 mainhand, epicfight_poise:stance_damage +4 mainhand	recipe crafting_shaped×1 [epicfight:glove]
+item	epicfight:golden_dagger	Golden Dagger	durability 32, epicfight_poise:poise_damage +90 mainhand, epicfight_poise:stance_damage +5 mainhand, attack_damage +6 mainhand, attack_speed -2.7 mainhand, epicfight:offhand_attack_speed -2.7 offhand	recipe crafting_shaped×1 [epicfight:golden_dagger]
+item	epicfight:golden_greatsword	Golden Greatsword	durability 32, epicfight:stamina -3 mainhand, epicfight_poise:poise_damage +200 mainhand, epicfight_poise:stance_damage +10 mainhand, attack_damage +10 mainhand, attack_speed -3 mainhand	recipe crafting_shaped×1 [epicfight:golden_greatsword]
+item	epicfight:golden_longsword	Golden Longsword	durability 32, attack_damage +4 mainhand, attack_speed -2.8 mainhand, epicfight_poise:poise_damage +110 mainhand, epicfight_poise:stance_damage +6 mainhand	recipe crafting_shaped×1 [epicfight:golden_longsword]
+item	epicfight:golden_spear	Golden Spear	durability 32, attack_damage +3 mainhand, epicfight:stamina -1.5 mainhand, epicfight_poise:poise_damage +150 mainhand, epicfight_poise:stance_damage +8 mainhand, attack_speed -2.7 mainhand	recipe crafting_shaped×1 [epicfight:golden_spear]
+item	epicfight:golden_tachi	Golden Tachi	durability 32, attack_damage +4 mainhand, attack_speed -2.8 mainhand, epicfight_poise:poise_damage +110 mainhand, epicfight_poise:stance_damage +6 mainhand	recipe crafting_shaped×1 [epicfight:golden_tachi]
+item	epicfight:iron_dagger	Iron Dagger	durability 250, epicfight_poise:poise_damage +90 mainhand, epicfight_poise:stance_damage +5 mainhand, attack_damage +6 mainhand, attack_speed -2.7 mainhand, epicfight:offhand_attack_speed -2.7 offhand	recipe crafting_shaped×1 [epicfight:iron_dagger]
+item	epicfight:iron_greatsword	Iron Greatsword	durability 250, epicfight:stamina -3 mainhand, epicfight_poise:poise_damage +200 mainhand, epicfight_poise:stance_damage +10 mainhand, attack_damage +9.5 mainhand, attack_speed -3 mainhand	recipe crafting_shaped×1 [epicfight:iron_greatsword]
+item	epicfight:iron_longsword	Iron Longsword	durability 250, attack_damage +6 mainhand, attack_speed -2.8 mainhand, epicfight_poise:poise_damage +110 mainhand, epicfight_poise:stance_damage +6 mainhand	recipe crafting_shaped×1 [epicfight:iron_longsword]
+item	epicfight:iron_spear	Iron Spear	durability 250, attack_damage +5 mainhand, epicfight:stamina -1.5 mainhand, epicfight_poise:poise_damage +150 mainhand, epicfight_poise:stance_damage +8 mainhand, attack_speed -2.7 mainhand	recipe crafting_shaped×1 [epicfight:iron_spear]
+item	epicfight:iron_tachi	Iron Tachi	durability 250, attack_damage +6 mainhand, attack_speed -2.8 mainhand, epicfight_poise:poise_damage +110 mainhand, epicfight_poise:stance_damage +6 mainhand	recipe crafting_shaped×1 [epicfight:iron_tachi]
+item	epicfight:netherite_dagger	Netherite Dagger	durability 2031, epicfight_poise:poise_damage +90 mainhand, epicfight_poise:stance_damage +5 mainhand, attack_damage +6 mainhand, attack_speed -2.7 mainhand, epicfight:offhand_attack_speed -2.7 offhand	recipe smithing_transform×1 [minecraft:netherite_dagger_smithing]
+item	epicfight:netherite_greatsword	Netherite Greatsword	durability 2031, epicfight:stamina -3 mainhand, epicfight_poise:poise_damage +200 mainhand, epicfight_poise:stance_damage +10 mainhand, attack_damage +11 mainhand, attack_speed -3 mainhand	recipe smithing_transform×1 [minecraft:netherite_greatsword_smithing]
+item	epicfight:netherite_longsword	Netherite Longsword	durability 2031, attack_damage +8 mainhand, attack_speed -2.8 mainhand, epicfight_poise:poise_damage +110 mainhand, epicfight_poise:stance_damage +6 mainhand	recipe smithing_transform×1 [minecraft:netherite_longsword_smithing]
+item	epicfight:netherite_spear	Netherite Spear	durability 2031, attack_damage +7 mainhand, epicfight:stamina -1.5 mainhand, epicfight_poise:poise_damage +150 mainhand, epicfight_poise:stance_damage +8 mainhand, attack_speed -2.7 mainhand	recipe smithing_transform×1 [minecraft:netherite_spear_smithing]
+item	epicfight:netherite_tachi	Netherite Tachi	durability 2031, attack_damage +8 mainhand, attack_speed -2.8 mainhand, epicfight_poise:poise_damage +110 mainhand, epicfight_poise:stance_damage +6 mainhand	recipe smithing_transform×1 [minecraft:netherite_tachi_smithing]
+item	epicfight:skillbook	Skill Book		loot minecraft:chests/abandoned_mineshaft, minecraft:chests/bastion_other, minecraft:chests/desert_pyramid (+7)
+item	epicfight:stone_dagger	Stone Dagger	durability 131, epicfight_poise:poise_damage +90 mainhand, epicfight_poise:stance_damage +5 mainhand, attack_damage +6 mainhand, attack_speed -2.7 mainhand, epicfight:offhand_attack_speed -2.7 offhand	recipe crafting_shaped×1 [epicfight:stone_dagger]
+item	epicfight:stone_greatsword	Stone Greatsword	durability 131, epicfight:stamina -3 mainhand, epicfight_poise:poise_damage +200 mainhand, epicfight_poise:stance_damage +10 mainhand, attack_damage +9 mainhand, attack_speed -3 mainhand	recipe crafting_shaped×1 [epicfight:stone_greatsword]
+item	epicfight:stone_longsword	Stone Longsword	durability 131, attack_damage +5 mainhand, attack_speed -2.8 mainhand, epicfight_poise:poise_damage +110 mainhand, epicfight_poise:stance_damage +6 mainhand	recipe crafting_shaped×1 [epicfight:stone_longsword]
+item	epicfight:stone_spear	Stone Spear	durability 131, attack_damage +4 mainhand, epicfight:stamina -1.5 mainhand, epicfight_poise:poise_damage +150 mainhand, epicfight_poise:stance_damage +8 mainhand, attack_speed -2.7 mainhand	recipe crafting_shaped×1 [epicfight:stone_spear]
+item	epicfight:stone_tachi	Stone Tachi	durability 131, attack_damage +5 mainhand, attack_speed -2.8 mainhand, epicfight_poise:poise_damage +110 mainhand, epicfight_poise:stance_damage +6 mainhand	recipe crafting_shaped×1 [epicfight:stone_tachi]
+item	epicfight:stray_hat	Stray Hat	armor +1 head, armor_toughness +0 head, epicfight_poise:poise +4 head
+item	epicfight:stray_pants	Stray Pants	armor +2 legs, armor_toughness +0 legs, epicfight_poise:poise +8 legs
+item	epicfight:stray_robe	Stray Robe	armor +3 chest, armor_toughness +0 chest, epicfight_poise:poise +12 chest
+item	epicfight:uchigatana	Uchigatana	durability 1625, attack_damage +6 mainhand, attack_speed -2 mainhand, epicfight_poise:poise_damage +75 mainhand, epicfight_poise:stance_damage +6 mainhand	loot minecraft:chests/desert_pyramid, minecraft:chests/jungle_temple	1: wom:satsujin
+item	epicfight:uchigatana_sheath	item.epicfight.uchigatana_sheath
+item	epicfight:wooden_dagger	Wooden Dagger	durability 59, epicfight_poise:poise_damage +90 mainhand, epicfight_poise:stance_damage +5 mainhand, attack_damage +6 mainhand, attack_speed -2.7 mainhand, epicfight:offhand_attack_speed -2.7 offhand	recipe crafting_shaped×1 [epicfight:wooden_dagger]
+item	epicfight:wooden_greatsword	Wooden Greatsword	durability 59, epicfight:stamina -3 mainhand, epicfight_poise:poise_damage +200 mainhand, epicfight_poise:stance_damage +10 mainhand, attack_damage +8.5 mainhand, attack_speed -3 mainhand	recipe crafting_shaped×1 [epicfight:wooden_greatsword]
+item	epicfight:wooden_longsword	Wooden Longsword	durability 59, attack_damage +4 mainhand, attack_speed -2.8 mainhand, epicfight_poise:poise_damage +110 mainhand, epicfight_poise:stance_damage +6 mainhand	recipe crafting_shaped×1 [epicfight:wooden_longsword]
+item	epicfight:wooden_spear	Wooden Spear	durability 59, attack_damage +3 mainhand, epicfight:stamina -1.5 mainhand, epicfight_poise:poise_damage +150 mainhand, epicfight_poise:stance_damage +8 mainhand, attack_speed -2.7 mainhand	recipe crafting_shaped×1 [epicfight:wooden_spear]
+item	epicfight:wooden_tachi	Wooden Tachi	durability 59, attack_damage +4 mainhand, attack_speed -2.8 mainhand, epicfight_poise:poise_damage +110 mainhand, epicfight_poise:stance_damage +6 mainhand	recipe crafting_shaped×1 [epicfight:wooden_tachi]
+skill	epicfight:adaptive_skin	Adaptive Skin		registry epicfight:skill
+skill	epicfight:adrenaline_fiend	Adrenaline Fiend		registry epicfight:skill
+skill	epicfight:battojutsu	Battojutsu		registry epicfight:skill
+skill	epicfight:battojutsu_passive			registry epicfight:skill
+skill	epicfight:berserker	Berserker		registry epicfight:skill
+skill	epicfight:blade_rush	Blade Rush		registry epicfight:skill
+skill	epicfight:bonebreaker	Bonebreaker		registry epicfight:skill
+skill	epicfight:catharsis	Catharsis		registry epicfight:skill
+skill	epicfight:combo_attacks			registry epicfight:skill
+skill	epicfight:dancing_edge	Dancing Edge		registry epicfight:skill
+skill	epicfight:death_harvest	Death Harvest		registry epicfight:skill
+skill	epicfight:demolition_leap	Demolition Leap		registry epicfight:skill
+skill	epicfight:emergency_escape	Emergency Escape		registry epicfight:skill
+skill	epicfight:empty			registry epicfight:skill
+skill	epicfight:endurance	Endurance		registry epicfight:skill
+skill	epicfight:everlasting_allegiance	Everlasting Allegiance		registry epicfight:skill
+skill	epicfight:eviscerate	Eviscerate		registry epicfight:skill
+skill	epicfight:forbidden_strength	Forbidden Strength		registry epicfight:skill
+skill	epicfight:grasping_spire	Grasping Spire		registry epicfight:skill
+skill	epicfight:guard	Guard		registry epicfight:skill
+skill	epicfight:heartpiercer	Heartpiercer		registry epicfight:skill
+skill	epicfight:hypervitality	Hyper Vitality		registry epicfight:skill
+skill	epicfight:impact_guard	Impact Guard		registry epicfight:skill
+skill	epicfight:knockdown_wakeup			registry epicfight:skill
+skill	epicfight:liechtenauer	Liechtenauer		registry epicfight:skill
+skill	epicfight:meteor_slam	Meteor Slam		registry epicfight:skill
+skill	epicfight:parrying	Parrying		registry epicfight:skill
+skill	epicfight:phantom_ascent	Phantom Ascent		registry epicfight:skill
+skill	epicfight:relentless_combo	Relentless Combo		registry epicfight:skill
+skill	epicfight:revelation	Revelation		registry epicfight:skill
+skill	epicfight:roll	Roll		registry epicfight:skill
+skill	epicfight:rushing_tempo	Rushing Tempo		registry epicfight:skill
+skill	epicfight:sharp_stab	Sharp Stab		registry epicfight:skill
+skill	epicfight:stamina_pillager	Stamina Pillager		registry epicfight:skill
+skill	epicfight:steel_whirlwind	Steel Whirlwind		registry epicfight:skill
+skill	epicfight:step	Step		registry epicfight:skill
+skill	epicfight:sweeping_edge	Sweeping Edge		registry epicfight:skill
+skill	epicfight:swordmaster	Swordmaster		registry epicfight:skill
+skill	epicfight:technician	Technician		registry epicfight:skill
+skill	epicfight:the_guillotine	The Guillotine		registry epicfight:skill
+skill	epicfight:tsunami	Tsunami		registry epicfight:skill
+skill	epicfight:vengeance	Vengeance		registry epicfight:skill
+skill	epicfight:wrathful_lighting	Wrathful Lightning		registry epicfight:skill

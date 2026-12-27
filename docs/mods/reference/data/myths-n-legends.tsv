@@ -1,0 +1,195 @@
+kind	id	name	stats	obtain	used_in
+biome	mythsandlegends:umbral_wasteland	Umbral Wasteland	temperature 0.7	in no dimension	48 spawn rows
+block	mythsandlegends:potted_abyss_bush	block.mythsandlegends.potted_abyss_bush	hardness 0
+block	mythsandlegends:potted_marigold	block.mythsandlegends.potted_marigold	hardness 0
+block	mythsandlegends:potted_mourning_thorns	block.mythsandlegends.potted_mourning_thorns	hardness 0
+effect	mythsandlegends:petrified	Petrified
+effect	mythsandlegends:spirit_suppression	Spirit Suppression
+entity	mythsandlegends:abaddon	Abaddon	monster, health 45, damage 6.5, armor 3.5	spawns in 3 biomes: minecraft:crimson_forest, minecraft:warped_forest, regions_unexplored:infernal_holt	loot mythsandlegends:entities/abaddon
+entity	mythsandlegends:alp	Alp	monster, health 10, damage 2	spawns in 15 biomes: ars_elemental:cascading_forest, biomeswevegone:bayou, biomeswevegone:cypress_swamplands (+12)
+entity	mythsandlegends:amarok	Amarok	monster, health 100, damage 8, armor 4	spawns in 34 biomes: biomeswevegone:eroded_borealis, biomeswevegone:howling_peaks, minecraft:frozen_peaks (+31)	loot mythsandlegends:entities/amarok
+entity	mythsandlegends:black_charro	The Black Charro	monster, health 370, damage 5, armor 4		loot mythsandlegends:entities/black_charro
+entity	mythsandlegends:chronicler	The Chronicler	misc, health 20
+entity	mythsandlegends:cogling	Cogling	monster, health 5, damage 1.5, armor 0.5
+entity	mythsandlegends:cogwork_construct	Cogwork Construct	monster, health 280, damage 8, armor 6
+entity	mythsandlegends:condemned	Condemned Soul	monster, health 12, damage 2	spawns in 2 biomes: minecraft:soul_sand_valley, mythsandlegends:umbral_wasteland	loot mythsandlegends:entities/condemned
+entity	mythsandlegends:draugr	Draugr	monster, health 35, damage 4, armor 3	spawns in 34 biomes: biomeswevegone:eroded_borealis, biomeswevegone:howling_peaks, minecraft:frozen_peaks (+31)
+entity	mythsandlegends:eidolon	Eidolon	monster, health 45, damage 6.5	spawns in 2 biomes: minecraft:soul_sand_valley, mythsandlegends:umbral_wasteland
+entity	mythsandlegends:gargoyle	Gargoyle	monster, health 60, damage 6	spawns in 34 biomes: ars_elemental:flashing_forest, biomeswevegone:canadian_shield, biomeswevegone:crag_gardens (+31)	loot mythsandlegends:entities/gargoyle
+entity	mythsandlegends:gearbound_headsman	Gearbound Headsman	monster, health 45, damage 6.5, armor 2
+entity	mythsandlegends:imp	Imp	monster, health 5, damage 3	spawns in 1 biomes: minecraft:basalt_deltas
+entity	mythsandlegends:imp_clone	Imp Clone	monster, health 2.5, damage 1.5		loot mythsandlegends:entities/imp_clone
+entity	mythsandlegends:jiangshi	Jiangshi	monster, health 25, damage 4, armor 2		loot mythsandlegends:entities/jiangshi
+entity	mythsandlegends:karakondjul	Karakondjul	monster, health 50, damage 5.5, armor 5	spawns in 34 biomes: biomeswevegone:eroded_borealis, biomeswevegone:howling_peaks, minecraft:frozen_peaks (+31)	loot mythsandlegends:entities/karakondjul
+entity	mythsandlegends:lampad	Lampad	monster, health 30, damage 6, armor 2	spawns in 3 biomes: minecraft:crimson_forest, minecraft:warped_forest, regions_unexplored:infernal_holt	loot mythsandlegends:entities/lampad
+entity	mythsandlegends:omecuaime	Omecuaime	monster, health 125, damage 12, armor 4	spawns in 15 biomes: ars_elemental:cascading_forest, biomeswevegone:bayou, biomeswevegone:cypress_swamplands (+12)
+entity	mythsandlegends:possessed_armor	Possessed Armor Knight	monster, health 30, damage 2, armor 8	placed in mythsandlegends:ancient_vestiges/ancient_vestiges_center, mythsandlegends:ancient_vestiges/ancient_vestiges_left, mythsandlegends:ancient_vestiges/ancient_vestiges_right	loot mythsandlegends:entities/possessed_armor
+entity	mythsandlegends:possessed_armor_archer	Possessed Armor Archer	monster, health 25, damage 2, armor 4	placed in mythsandlegends:ancient_vestiges/ancient_vestiges_center, mythsandlegends:ancient_vestiges/ancient_vestiges_right, mythsandlegends:old_camp/old_camp	loot mythsandlegends:entities/possessed_armor_archer
+entity	mythsandlegends:possessed_armor_inquisitor	Possessed Armor Inquisitor	monster, health 120, damage 8, armor 12	placed in mythsandlegends:old_camp/mobs/possessed_armor_inquisitor	loot mythsandlegends:entities/possessed_armor_inquisitor
+entity	mythsandlegends:possessed_armor_lancer	Possessed Armor Lancer	monster, health 60, damage 6, armor 10	placed in mythsandlegends:ancient_vestiges/ancient_vestiges_center, mythsandlegends:ancient_vestiges/ancient_vestiges_left	loot mythsandlegends:entities/possessed_armor_lancer
+entity	mythsandlegends:scorched_sentinel	Scorched Sentinel	monster, health 35, damage 6	placed in mythsandlegends:scorched_nest/mobs/scorched_sentinel	loot mythsandlegends:entities/scorched_sentinel
+entity	mythsandlegends:shade_jelly	Shade Jelly	creature, health 10	spawns in 2 biomes: minecraft:deep_dark, mythsandlegends:umbral_wasteland
+entity	mythsandlegends:warborn_aegis	Warborn Aegis	monster, health 400, damage 8, armor 12
+entity-other	mythsandlegends:cursed_lightning	entity.mythsandlegends.cursed_lightning	misc
+entity-other	mythsandlegends:effect_screen_shake	entity.mythsandlegends.effect_screen_shake	misc
+entity-other	mythsandlegends:falling_block	entity.mythsandlegends.falling_block	misc
+entity-other	mythsandlegends:frost_spike	Frost Spike	misc
+entity-other	mythsandlegends:hell_light	entity.mythsandlegends.hell_light	misc
+entity-other	mythsandlegends:infernal_thorn	entity.mythsandlegends.infernal_thorn	misc
+entity-other	mythsandlegends:molten_ball	Molten Rock	misc
+entity-other	mythsandlegends:shadow_horse	Shadow Horse	misc
+entity-other	mythsandlegends:thrown_block	entity.mythsandlegends.thrown_block	misc
+entity-other	mythsandlegends:umbral_hand	Umbral Hand	misc
+entity-other	mythsandlegends:umbral_orb	Umbral Orb	misc
+item	mythsandlegends:abaddon_spawn_egg	Abaddon Spawn Egg
+item	mythsandlegends:abyss_bush	Abyss Bush		mined mythsandlegends:abyss_bush, mythsandlegends:potted_abyss_bush
+item	mythsandlegends:abyss_stares_back	Abyss Icon
+item	mythsandlegends:alp_spawn_egg	Alp Spawn Egg
+item	mythsandlegends:altar_of_the_dead	Altar of the Dead		recipe crafting_shaped×1 [mythsandlegends:altar_of_the_dead]; mined mythsandlegends:altar_of_the_dead
+item	mythsandlegends:amarok_essence	Amarok Essence		loot mythsandlegends:entities/amarok	1: mythsandlegends:necklace_of_torngarsuk
+item	mythsandlegends:amarok_spawn_egg	Amarok Spawn Egg
+item	mythsandlegends:ancient_copper_coin	Ancient Copper Coin		loot mythsandlegends:entities/jiangshi	1: mythsandlegends:copper_coin_sword
+item	mythsandlegends:antique_emblem	Antique Emblem		recipe crafting_shaped×1 [mythsandlegends:antique_emblem]
+item	mythsandlegends:around_the_world	Around the World Icon
+item	mythsandlegends:black_charro_spawn_egg	Black Charro Spawn Egg
+item	mythsandlegends:blood_moon	Blood Moon Icon
+item	mythsandlegends:bloodstone_brick	Bloodstone Bricks		mined mythsandlegends:bloodstone_brick
+item	mythsandlegends:bloodstone_brick_slab	Bloodstone Bricks Slab		mined mythsandlegends:bloodstone_brick_slab
+item	mythsandlegends:bloodstone_brick_stairs	Bloodstone Bricks Stairs		mined mythsandlegends:bloodstone_brick_stairs
+item	mythsandlegends:bloodstone_brick_wall	Bloodstone Bricks Wall		mined mythsandlegends:bloodstone_brick_wall
+item	mythsandlegends:bound_soul_block	Block of Bound Soul		recipe crafting_shaped×1 [mythsandlegends:bound_soul_block]; mined mythsandlegends:bound_soul_block	1: mythsandlegends:bound_soul_ingot
+item	mythsandlegends:bound_soul_ingot	Bound Soul Ingot		recipe blasting×1, crafting_shapeless×1 [mythsandlegends:bound_soul_ingot (+1)]	12: mythsandlegends:antique_emblem, mythsandlegends:bound_soul_block (+10)
+item	mythsandlegends:bound_soul_slab	Bound Soul Slab		mined mythsandlegends:bound_soul_slab
+item	mythsandlegends:bound_soul_stairs	Bound Soul Stairs		mined mythsandlegends:bound_soul_stairs
+item	mythsandlegends:brass_bars	Brass Bars		mined mythsandlegends:brass_bars
+item	mythsandlegends:brass_block	Block of Brass		recipe crafting_shaped×1 [mythsandlegends:brass_block]; mined mythsandlegends:brass_block	1: mythsandlegends:brass_ingot
+item	mythsandlegends:brass_chute	Brass Chute		mined mythsandlegends:brass_chute
+item	mythsandlegends:brass_grate	Brass Grate		mined mythsandlegends:brass_grate
+item	mythsandlegends:brass_ingot	item.mythsandlegends.brass_ingot		recipe crafting_shapeless×1 [mythsandlegends:brass_ingot]	1: mythsandlegends:brass_block
+item	mythsandlegends:brass_slab	Brass Slab		mined mythsandlegends:brass_slab
+item	mythsandlegends:brass_stairs	Brass Stairs		mined mythsandlegends:brass_stairs
+item	mythsandlegends:brass_trapdoor	block.mythsandlegends.brass_trapdoor		mined mythsandlegends:brass_trapdoor
+item	mythsandlegends:brass_wall	Brass Wall		mined mythsandlegends:brass_wall
+item	mythsandlegends:candle_wall_sconce	Candle Wall Sconce		recipe crafting_shaped×1 [mythsandlegends:candle_wall_sconce]; mined mythsandlegends:candle_wall_sconce
+item	mythsandlegends:cast_shroom	Sticky Shroom		mined mythsandlegends:cast_shroom
+item	mythsandlegends:chiseled_forsaken_stone	Chiseled Forsaken Stone		recipe crafting_shaped×1, stonecutting×1 [minecraft:chiseled_forsaken_stone_from_forsaken_stone_stonecutting (+1)]; mined mythsandlegends:chiseled_forsaken_stone
+item	mythsandlegends:chiseled_umbral_sandstone	Chiseled Umbral Sandstone		recipe crafting_shaped×1, stonecutting×1 [minecraft:chiseled_umbral_sandstone_from_umbral_sandstone_stonecutting (+1)]; mined mythsandlegends:chiseled_umbral_sandstone
+item	mythsandlegends:chronicler_spawn_egg	Chronicler Spawn Egg
+item	mythsandlegends:cogcore	Cogcore
+item	mythsandlegends:cogling_spawn_egg	Coglin Spawn Egg
+item	mythsandlegends:cogwork_construct_spawn_egg	Cogwork Construct Spawn Egg
+item	mythsandlegends:condemned_spawn_egg	Condemned Soul Spawn Egg
+item	mythsandlegends:copper_coin_sword	Copper Coin Sword	durability 190, attack_damage +4.5 mainhand, attack_speed -3 mainhand, entity_interaction_range +1 mainhand, epicfight_poise:poise_damage +110 mainhand, epicfight_poise:stance_damage +6 mainhand, entity_interaction_range +0 mainhand	recipe crafting_shaped×1 [mythsandlegends:copper_coin_sword]
+item	mythsandlegends:core_of_abaddon	Core of Abaddon		loot mythsandlegends:entities/abaddon	1: mythsandlegends:molten_fist
+item	mythsandlegends:cursed_core	Cursed Core		recipe crafting_shapeless×1 [mythsandlegends:cursed_core]; mined mythsandlegends:ancient_vestiges_chest; loot mythsandlegends:entities/possessed_armor, mythsandlegends:entities/possessed_armor_archer, mythsandlegends:entities/possessed_armor_inquisitor (+1)	10: mythsandlegends:antique_emblem, mythsandlegends:cursed_core_block (+8)
+item	mythsandlegends:cursed_core_block	Cursed Core Block		recipe crafting_shaped×1 [mythsandlegends:cursed_core_block]; mined mythsandlegends:cursed_core_block	1: mythsandlegends:cursed_core
+item	mythsandlegends:cut_brass	Cut Brass		mined mythsandlegends:cut_brass
+item	mythsandlegends:cut_brass_stairs	block.mythsandlegends.cut_brass_stairs		mined mythsandlegends:cut_brass_stairs
+item	mythsandlegends:cut_umbral_sandstone	Cut Umbral Sandstone		recipe stonecutting×1 [minecraft:cut_umbral_sandstone_from_umbral_sandstone_stonecutting]; mined mythsandlegends:cut_umbral_sandstone	1: minecraft:cut_umbral_sandstone_slab_from_cut_umbral_sandstone_stonecutting
+item	mythsandlegends:cut_umbral_sandstone_slab	Cut Umbral Sandstone Slab		recipe stonecutting×1 [minecraft:cut_umbral_sandstone_slab_from_cut_umbral_sandstone_stonecutting]; mined mythsandlegends:cut_umbral_sandstone_slab
+item	mythsandlegends:draugr_spawn_egg	Draugr Spawn Egg
+item	mythsandlegends:eidolon_spawn_egg	Eidolon Spawn Egg
+item	mythsandlegends:ethereal_flame	Ethereal Flame		recipe blasting×1 [mythsandlegends:ethereal_flame_from_blasting]; mined mythsandlegends:scorched_chest, mythsandlegends:sepulcrum_ignitum_chest; loot mythsandlegends:entities/lampad	3: mythsandlegends:higa_amulet, mythsandlegends:soulbinder_amulet (+1)
+item	mythsandlegends:fire_heart	Fire Heart		loot mythsandlegends:entities/imp_clone
+item	mythsandlegends:forsaken_stone	Forsaken Stone		mined mythsandlegends:forsaken_stone	5: minecraft:chiseled_forsaken_stone_from_forsaken_stone_stonecutting, minecraft:forsaken_stone_brick_from_forsaken_stone_stonecutting (+3)
+item	mythsandlegends:forsaken_stone_brick	Forsaken Stone Brick		recipe stonecutting×1 [minecraft:forsaken_stone_brick_from_forsaken_stone_stonecutting]; mined mythsandlegends:forsaken_stone_brick	5: minecraft:forsaken_stone_brick_slab_from_forsaken_stone_brick_stonecutting, minecraft:forsaken_stone_brick_stairs_from_forsaken_stone_brick_stonecutting (+3)
+item	mythsandlegends:forsaken_stone_brick_slab	Forsaken Stone Brick Slab		recipe crafting_shaped×1, stonecutting×2 [minecraft:forsaken_stone_brick_slab_from_forsaken_stone_brick_stonecutting (+2)]; mined mythsandlegends:forsaken_stone_brick_slab	1: mythsandlegends:chiseled_forsaken_stone
+item	mythsandlegends:forsaken_stone_brick_stairs	Forsaken Stone Brick Stairs		recipe stonecutting×2 [minecraft:forsaken_stone_brick_stairs_from_forsaken_stone_brick_stonecutting (+1)]; mined mythsandlegends:forsaken_stone_brick_stairs
+item	mythsandlegends:forsaken_stone_brick_wall	Forsaken Stone Brick Wall		recipe crafting_shaped×1, stonecutting×2 [minecraft:forsaken_stone_brick_wall_from_forsaken_stone_brick_stonecutting (+2)]; mined mythsandlegends:forsaken_stone_brick_wall
+item	mythsandlegends:gargoyle_arm	Gargoyle Arm		loot mythsandlegends:entities/gargoyle
+item	mythsandlegends:gargoyle_axe	Gargoyle Axe	durability 250, attack_damage +9.5 mainhand, attack_speed -3 mainhand, epicfight:stamina -3 mainhand, epicfight_poise:poise_damage +200 mainhand, epicfight_poise:stance_damage +10 mainhand	recipe crafting_shaped×1 [mythsandlegends:gargoyle_axe]
+item	mythsandlegends:gargoyle_effigy	Gargoyle Effigy
+item	mythsandlegends:gargoyle_fragment	Gargoyle Fragment		loot mythsandlegends:entities/gargoyle	2: mythsandlegends:gargoyle_axe, mythsandlegends:stony_shield
+item	mythsandlegends:gargoyle_head	Gargoyle Head		loot mythsandlegends:entities/gargoyle
+item	mythsandlegends:gargoyle_leg	Gargoyle Leg		loot mythsandlegends:entities/gargoyle
+item	mythsandlegends:gargoyle_shard	Gargoyle Shard		loot mythsandlegends:entities/gargoyle	2: mythsandlegends:gargoyle_axe, mythsandlegends:stony_shield
+item	mythsandlegends:gargoyle_spawn_egg	Gargoyle Spawn Egg
+item	mythsandlegends:gargoyle_torso	Gargoyle Torso		loot mythsandlegends:entities/gargoyle
+item	mythsandlegends:gargoyle_wing	Gargoyle Wing		loot mythsandlegends:entities/gargoyle
+item	mythsandlegends:gearbound_headsman_spawn_egg	Gearbound Headsman Spawn Egg
+item	mythsandlegends:glacial_binding	Glacial Binding		loot mythsandlegends:entities/amarok	5: mythsandlegends:nightfrost_axe, mythsandlegends:nightfrost_dagger (+3)
+item	mythsandlegends:higa_amulet	Higa Amulet		recipe crafting_shaped×1 [mythsandlegends:higa_amulet]
+item	mythsandlegends:imp_spawn_egg	Imp Spawn Egg
+item	mythsandlegends:infernum_block	Block of Infernum		recipe crafting_shaped×1 [mythsandlegends:infernum_block]; mined mythsandlegends:infernum_block	1: mythsandlegends:infernum_ingot
+item	mythsandlegends:infernum_ingot	Infernum Ingot		recipe crafting_shapeless×1 [mythsandlegends:infernum_ingot]; mined mythsandlegends:sepulcrum_ignitum_chest	7: mythsandlegends:infernum_block, mythsandlegends:infernum_upgrade_smithing_template (+5)
+item	mythsandlegends:infernum_upgrade_smithing_template	Smithing Template		recipe crafting_shaped×1 [mythsandlegends:infernum_upgrade_smithing_template]; mined mythsandlegends:sepulcrum_ignitum_chest	6: mythsandlegends:infernum_upgrade_smithing_template, mythsandlegends:infernum_warplate_boots (+4)
+item	mythsandlegends:infernum_warplate_boots	Infernum Warplate Boots	durability 481, armor +4 feet, armor_toughness +3 feet, knockback_resistance +0.17 feet, epicfight:stamina -1.5 feet, epicfight_poise:poise +15 feet, integrated_superheroes:ability_damage +8% feet	recipe smithing_transform×1 [mythsandlegends:infernum_warplate_boots]
+item	mythsandlegends:infernum_warplate_chestplate	Infernum Warplate Chestplate	durability 592, armor +9 chest, armor_toughness +3 chest, knockback_resistance +0.17 chest, epicfight:stamina -3 chest, epicfight_poise:poise +36 chest, integrated_superheroes:ability_damage +7% chest	recipe smithing_transform×1 [mythsandlegends:infernum_warplate_chestplate]
+item	mythsandlegends:infernum_warplate_helmet	Infernum Warplate Helmet	durability 407, armor +4 head, armor_toughness +3 head, knockback_resistance +0.17 head, epicfight:stamina -1.5 head, epicfight_poise:poise +15 head, integrated_superheroes:ability_damage +8% head	recipe smithing_transform×1 [mythsandlegends:infernum_warplate_helmet]
+item	mythsandlegends:infernum_warplate_leggings	Infernum Warplate Leggings	durability 555, armor +7 legs, armor_toughness +3 legs, knockback_resistance +0.17 legs, epicfight:stamina -3 legs, epicfight_poise:poise +28 legs, integrated_superheroes:ability_damage +8% legs	recipe smithing_transform×1 [mythsandlegends:infernum_warplate_leggings]
+item	mythsandlegends:ironshade_boots	Ironshade Boots	durability 234, armor +3 feet, armor_toughness +2 feet, knockback_resistance +0.1 feet, epicfight:stamina -0.75 feet, epicfight_poise:poise +12 feet	recipe crafting_shaped×1 [mythsandlegends:ironshade_boots]
+item	mythsandlegends:ironshade_chestplate	Ironshade Chestplate	durability 288, armor +7 chest, armor_toughness +2 chest, knockback_resistance +0.1 chest, epicfight:stamina -1.5 chest, epicfight_poise:poise +28 chest	recipe crafting_shaped×1 [mythsandlegends:ironshade_chestplate]
+item	mythsandlegends:ironshade_helmet	Ironshade Helmet	durability 198, armor +3 head, armor_toughness +2 head, knockback_resistance +0.1 head, epicfight:stamina -0.75 head, epicfight_poise:poise +12 head	recipe crafting_shaped×1 [mythsandlegends:ironshade_helmet]
+item	mythsandlegends:ironshade_leggings	Ironshade Leggings	durability 270, armor +6 legs, armor_toughness +2 legs, knockback_resistance +0.1 legs, epicfight:stamina -2.25 legs, epicfight_poise:poise +24 legs	recipe crafting_shaped×1 [mythsandlegends:ironshade_leggings]
+item	mythsandlegends:jiangshi_spawn_egg	Jiangshi Spawn Egg
+item	mythsandlegends:karakondjul_horn	Karakondjul's Horn Icon
+item	mythsandlegends:karakondjul_pelt	Karakondjul Pelt		recipe crafting_shapeless×1 [mythsandlegends:karakondjul_pelt]; loot mythsandlegends:entities/karakondjul	5: mythsandlegends:karakondjul_pelt_block, mythsandlegends:winter_stalker_boots (+3)
+item	mythsandlegends:karakondjul_pelt_block	Karakondjul Pelt Block		recipe crafting_shaped×1 [mythsandlegends:karakondjul_pelt_block]; mined mythsandlegends:karakondjul_pelt_block	1: mythsandlegends:karakondjul_pelt
+item	mythsandlegends:karakondjul_pelt_carpet	Karakondjul Pelt Carpet		mined mythsandlegends:karakondjul_pelt_carpet
+item	mythsandlegends:karakondjul_spawn_egg	Karakondjul Spawn Egg
+item	mythsandlegends:lampad_spawn_egg	Lampad Spawn Egg
+item	mythsandlegends:lantern_of_hecate	Lantern of Hecate		mined mythsandlegends:lantern_of_hecate; loot mythsandlegends:entities/lampad
+item	mythsandlegends:maledictum_shield	Maledictum Shield	durability 1000, epicfight:stamina -4 mainhand, epicfight:stamina -4 offhand, epicfight_poise:poise +30 mainhand, epicfight_poise:poise +30 offhand	recipe smithing_transform×1 [mythsandlegends:maledictum_shield]
+item	mythsandlegends:marigold	Marigold		mined mythsandlegends:marigold, mythsandlegends:potted_marigold; loot mythsandlegends:entities/condemned	2: minecraft:orange_dye_from_marigold, mythsandlegends:altar_of_the_dead
+item	mythsandlegends:molten_fist	Molten Fist	durability 250, attack_damage +5 mainhand, attack_speed -2.4 mainhand, epicfight_poise:poise_damage +110 mainhand, epicfight_poise:stance_damage +6 mainhand	recipe crafting_shaped×1 [mythsandlegends:molten_fist]
+item	mythsandlegends:mourning_thorns	Mourning Thorns		mined mythsandlegends:mourning_thorns, mythsandlegends:potted_mourning_thorns
+item	mythsandlegends:music_disc_bloody_remnants	Music Disc		mined mythsandlegends:ancient_vestiges_chest; loot dungeons_arise:chests/mines_treasure_small, dungeons_arise:chests/mining_system/mining_system_barrels, dungeons_arise:chests/mushroom_mines/mushroom_mines_ores (+3)	6: ars_technica:blank_disc, eternal_starlight:ether_conversion/music_disc (+4)
+item	mythsandlegends:music_disc_cursed_rider	Music Disc		loot dungeons_arise:chests/mines_treasure_small, dungeons_arise:chests/mining_system/mining_system_barrels, dungeons_arise:chests/mushroom_mines/mushroom_mines_ores (+4)	6: ars_technica:blank_disc, eternal_starlight:ether_conversion/music_disc (+4)
+item	mythsandlegends:music_disc_dormant_sentinel	Music Disc		loot dungeons_arise:chests/mines_treasure_small, dungeons_arise:chests/mining_system/mining_system_barrels, dungeons_arise:chests/mushroom_mines/mushroom_mines_ores (+3)	6: ars_technica:blank_disc, eternal_starlight:ether_conversion/music_disc (+4)
+item	mythsandlegends:necklace_of_torngarsuk	Necklace of Torngarsuk		recipe crafting_shaped×1 [mythsandlegends:necklace_of_torngarsuk]
+item	mythsandlegends:nightfrost_axe	Nightfrost Axe	durability 190, attack_damage +7 mainhand, attack_speed -3 mainhand, epicfight:stamina -3 mainhand, epicfight_poise:poise_damage +200 mainhand, epicfight_poise:stance_damage +10 mainhand	recipe crafting_shaped×1 [mythsandlegends:nightfrost_axe]
+item	mythsandlegends:nightfrost_dagger	Nightfrost Dagger	durability 190, attack_damage +3.5 mainhand, attack_speed -1.5 mainhand, entity_interaction_range -0.25 mainhand, epicfight_poise:poise_damage +50 mainhand, epicfight_poise:stance_damage +4 mainhand, entity_interaction_range +0 mainhand	recipe crafting_shaped×1 [mythsandlegends:nightfrost_dagger]
+item	mythsandlegends:nightfrost_hoe	Nightfrost Hoe	durability 190, attack_damage +0 mainhand, attack_speed -1.5 mainhand, epicfight_poise:poise_damage +50 mainhand, epicfight_poise:stance_damage +4 mainhand	recipe crafting_shaped×1 [mythsandlegends:nightfrost_hoe]
+item	mythsandlegends:nightfrost_pickaxe	Nightfrost Pickaxe	durability 190, attack_damage +2.5 mainhand, attack_speed -2.7 mainhand, epicfight:stamina -1.5 mainhand, epicfight_poise:poise_damage +150 mainhand, epicfight_poise:stance_damage +8 mainhand	recipe crafting_shaped×1 [mythsandlegends:nightfrost_pickaxe]
+item	mythsandlegends:nightfrost_shovel	Nightfrost Shovel	durability 190, attack_damage +3 mainhand, attack_speed -3 mainhand, epicfight:stamina -3 mainhand, epicfight_poise:poise_damage +200 mainhand, epicfight_poise:stance_damage +10 mainhand	recipe crafting_shaped×1 [mythsandlegends:nightfrost_shovel]
+item	mythsandlegends:noctifer_tenebris	Noctifer Tenebris	durability 1561, attack_damage +7 mainhand, attack_speed -2.4 mainhand, epicfight_poise:poise_damage +110 mainhand, epicfight_poise:stance_damage +6 mainhand	recipe crafting_shaped×1 [mythsandlegends:noctifer_tenebris]
+item	mythsandlegends:omecuaime_spawn_egg	Omecuaime Spawn Egg
+item	mythsandlegends:pointed_bloodstone	Pointed Bloodstone		mined mythsandlegends:pointed_bloodstone
+item	mythsandlegends:polished_bloodstone	Polished Bloodstone		mined mythsandlegends:polished_bloodstone
+item	mythsandlegends:polished_bloodstone_slab	Polished Bloodstone Slab		mined mythsandlegends:polished_bloodstone_slab
+item	mythsandlegends:polished_bloodstone_stairs	Polished Bloodstone Stairs		mined mythsandlegends:polished_bloodstone_stairs
+item	mythsandlegends:possessed_armor_archer_spawn_egg	Possessed Armor Archer Spawn Egg
+item	mythsandlegends:possessed_armor_fragment	Possessed Armor Fragment		mined mythsandlegends:ancient_vestiges_chest; loot mythsandlegends:entities/possessed_armor, mythsandlegends:entities/possessed_armor_archer, mythsandlegends:entities/possessed_armor_inquisitor (+1)	1: mythsandlegends:bound_soul_ingot_from_blasting
+item	mythsandlegends:possessed_armor_inquisitor_spawn_egg	Possessed Armor Inquisitor Spawn Egg
+item	mythsandlegends:possessed_armor_lancer_spawn_egg	Possessed Armor Lancer Spawn Egg
+item	mythsandlegends:possessed_armor_spawn_egg	Possessed Armor Spawn Egg
+item	mythsandlegends:refined_tenebrite	Refined Tenebrite		recipe crafting_shaped×1 [mythsandlegends:refined_tenebrite]	2: mythsandlegends:higa_amulet, mythsandlegends:noctifer_tenebris
+item	mythsandlegends:research_notes	Research Notes
+item	mythsandlegends:ritual_flame	Ritual Flame
+item	mythsandlegends:scorched_bone	Scorched Bone		recipe crafting_shapeless×1 [mythsandlegends:scorched_bone]; mined mythsandlegends:scorched_chest; loot mythsandlegends:entities/scorched_sentinel	2: mythsandlegends:molten_fist, mythsandlegends:scorched_bone_block
+item	mythsandlegends:scorched_bone_block	Scorched Bone Block		recipe crafting_shaped×1 [mythsandlegends:scorched_bone_block]; mined mythsandlegends:scorched_bone_block	1: mythsandlegends:scorched_bone
+item	mythsandlegends:scorched_sentinel_spawn_egg	Scorched Sentinel Spawn Egg
+item	mythsandlegends:scorched_skin	Scorched Skin		mined mythsandlegends:scorched_chest; loot mythsandlegends:entities/scorched_sentinel	1: mythsandlegends:molten_fist
+item	mythsandlegends:shade_jelly_spawn_egg	Shade Jelly Spawn Egg
+item	mythsandlegends:smooth_umbral_sandstone	Smooth Umbral Sandstone		recipe stonecutting×1 [minecraft:smooth_umbral_sandstone_from_umbral_sandstone_stonecutting]; mined mythsandlegends:smooth_umbral_sandstone	2: minecraft:smooth_umbral_sandstone_slab_from_smooth_umbral_sandstone_stonecutting, minecraft:smooth_umbral_sandstone_stairs_from_smooth_umbral_sandstone_stonecutting
+item	mythsandlegends:smooth_umbral_sandstone_slab	Smooth Umbral Sandstone Slab		recipe stonecutting×1 [minecraft:smooth_umbral_sandstone_slab_from_smooth_umbral_sandstone_stonecutting]; mined mythsandlegends:smooth_umbral_sandstone_slab
+item	mythsandlegends:smooth_umbral_sandstone_stairs	Smooth Umbral Sandstone Stairs		recipe stonecutting×1 [minecraft:smooth_umbral_sandstone_stairs_from_smooth_umbral_sandstone_stonecutting]; mined mythsandlegends:smooth_umbral_sandstone_stairs
+item	mythsandlegends:soulbinder_amulet	Soulbinder Amulet		recipe crafting_shaped×1 [mythsandlegends:soulbinder_amulet]
+item	mythsandlegends:soulpiercer_boots	Soulpiercer Boots	durability 195, armor +2 feet, armor_toughness +2 feet, knockback_resistance +0.05 feet, epicfight_poise:poise +8 feet	recipe crafting_shaped×1 [mythsandlegends:soulpiercer_boots]
+item	mythsandlegends:soulpiercer_chestplate	Soulpiercer Chestplate	durability 240, armor +5 chest, armor_toughness +2 chest, knockback_resistance +0.05 chest, epicfight_poise:poise +20 chest	recipe crafting_shaped×1 [mythsandlegends:soulpiercer_chestplate]
+item	mythsandlegends:soulpiercer_helmet	Soulpiercer Helmet	durability 165, armor +2 head, armor_toughness +2 head, knockback_resistance +0.05 head, epicfight_poise:poise +8 head	recipe crafting_shaped×1 [mythsandlegends:soulpiercer_helmet]
+item	mythsandlegends:soulpiercer_leggings	Soulpiercer Leggings	durability 225, armor +4 legs, armor_toughness +2 legs, knockback_resistance +0.05 legs, epicfight:stamina -0.75 legs, epicfight_poise:poise +16 legs	recipe crafting_shaped×1 [mythsandlegends:soulpiercer_leggings]
+item	mythsandlegends:spirit_suppressing_bell	Spirit-Suppressing Bell		recipe crafting_shaped×1 [mythsandlegends:spirit_suppressing_bell]
+item	mythsandlegends:steam_vent	Steam Vent		mined mythsandlegends:steam_vent
+item	mythsandlegends:stone_sanctum_table	Stone Sanctum Table		recipe crafting_shaped×1 [mythsandlegends:stone_sanctum_table]; mined mythsandlegends:stone_sanctum_table
+item	mythsandlegends:stony_shield	Stony Shield	durability 672, epicfight:stamina -4 mainhand, epicfight:stamina -4 offhand, epicfight_poise:poise +30 mainhand, epicfight_poise:poise +30 offhand	recipe crafting_shaped×1 [mythsandlegends:stony_shield]	1: mythsandlegends:maledictum_shield
+item	mythsandlegends:svarogs_ring	Svarog's Ring		mined mythsandlegends:scorched_chest, mythsandlegends:sepulcrum_ignitum_chest
+item	mythsandlegends:tainted_bell	Tainted Bell			1: mythsandlegends:spirit_suppressing_bell
+item	mythsandlegends:tenebrite_shard	Tenebrite Shard		loot mythsandlegends:entities/black_charro	2: mythsandlegends:noctifer_tenebris, mythsandlegends:refined_tenebrite
+item	mythsandlegends:tombstone	Tombstone		mined mythsandlegends:tombstone
+item	mythsandlegends:umbral_sand	Umbral Sand		mined mythsandlegends:umbral_sand	1: mythsandlegends:umbral_sandstone
+item	mythsandlegends:umbral_sandstone	Umbral Sandstone		recipe crafting_shaped×1 [mythsandlegends:umbral_sandstone]; mined mythsandlegends:umbral_sandstone	8: minecraft:chiseled_umbral_sandstone_from_umbral_sandstone_stonecutting, minecraft:cut_umbral_sandstone_from_umbral_sandstone_stonecutting (+6)
+item	mythsandlegends:umbral_sandstone_slab	Umbral Sandstone Slab		recipe crafting_shaped×1, stonecutting×1 [minecraft:umbral_sandstone_slab_from_umbral_sandstone_stonecutting (+1)]; mined mythsandlegends:umbral_sandstone_slab	1: mythsandlegends:chiseled_umbral_sandstone
+item	mythsandlegends:umbral_sandstone_stairs	Umbral Sandstone Stairs		recipe stonecutting×1 [minecraft:umbral_sandstone_stairs_from_umbral_sandstone_stonecutting]; mined mythsandlegends:umbral_sandstone_stairs
+item	mythsandlegends:umbral_sandstone_wall	Umbral Sandstone Wall		recipe crafting_shaped×1, stonecutting×1 [minecraft:umbral_sandstone_wall_from_umbral_sandstone_stonecutting (+1)]; mined mythsandlegends:umbral_sandstone_wall
+item	mythsandlegends:warborn_aegis_spawn_egg	Warborn Aegis Spawn Egg
+item	mythsandlegends:winter_stalker_boots	Winter Stalker boots	durability 195, armor +2 feet, armor_toughness +2 feet, epicfight_poise:poise +8 feet	recipe crafting_shaped×1 [mythsandlegends:winter_stalker_boots]
+item	mythsandlegends:winter_stalker_chestplate	Winter Stalker Chestplate	durability 240, armor +5 chest, armor_toughness +2 chest, epicfight_poise:poise +20 chest	recipe crafting_shaped×1 [mythsandlegends:winter_stalker_chestplate]
+item	mythsandlegends:winter_stalker_helmet	Winter Stalker Helmet	durability 165, armor +2 head, armor_toughness +2 head, epicfight_poise:poise +8 head	recipe crafting_shaped×1 [mythsandlegends:winter_stalker_helmet]
+item	mythsandlegends:winter_stalker_leggings	Winter Stalker Leggings	durability 225, armor +4 legs, armor_toughness +2 legs, epicfight:stamina -0.75 legs, epicfight_poise:poise +16 legs	recipe crafting_shaped×1 [mythsandlegends:winter_stalker_leggings]
+item	mythsandlegends:wooden_barricade	Wooden Barricade		recipe crafting_shaped×1 [mythsandlegends:wooden_barricade]; mined mythsandlegends:wooden_barricade
+structure	mythsandlegends:ancient_vestiges		minecraft:jigsaw, surface_structures	mythsandlegends:ancient_vestiges spacing 128/100; 26 biomes: biomeswevegone:allium_shrubland, biomeswevegone:amaranth_grassland, biomeswevegone:coconino_meadow (+23)
+structure	mythsandlegends:chronicler_house		minecraft:jigsaw, surface_structures	mythsandlegends:chronicler_house spacing ?/?; 297 biomes: ars_elemental:blazing_forest, ars_elemental:cascading_forest, ars_elemental:flashing_forest (+294)
+structure	mythsandlegends:mausoleum		minecraft:jigsaw, surface_structures	mythsandlegends:mausoleum spacing 128/100; 27 biomes: biomeswevegone:atacama_outback, biomeswevegone:mojave_desert, biomeswevegone:red_rock_peaks (+24)
+structure	mythsandlegends:old_camp		minecraft:jigsaw, surface_structures	mythsandlegends:old_camp spacing 128/100; 12 biomes: minecraft:flower_forest, minecraft:meadow, regions_unexplored:mauve_hills (+9)
+structure	mythsandlegends:scorched_nest		minecraft:jigsaw, lakes	mythsandlegends:scorched_nest spacing 54/8; 1 biomes: minecraft:basalt_deltas

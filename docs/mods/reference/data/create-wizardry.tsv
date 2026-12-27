@@ -1,0 +1,22 @@
+kind	id	name	stats	obtain	used_in
+block	create_wizardry:arcane_essence_cluster	Arcane Essence Cluster	hardness 0.3
+block	create_wizardry:blood_fluid_block	block.create_wizardry.blood_fluid_block	hardness 100
+block	create_wizardry:encased_arcane_pipe	Encased Arcane Pipe	hardness 0.5
+block	create_wizardry:glass_arcane_pipe	Glass Arcane Pipe	hardness 0.5
+effect	create_wizardry:mana_depletion	Depletion
+effect	create_wizardry:siphon_lock	Siphon Lock
+item	create_wizardry:arcane_block	Arcane Block		recipe crafting_shaped×1 [create_wizardry:arcane_block]; mined create_wizardry:arcane_block	1: create_wizardry:arcane_ingot_from_arcane_block
+item	create_wizardry:arcane_casing	Arcane Casing		recipe crafting_shapeless×1, create:deploying×1, create:item_application×1 [create_wizardry:arcane_casing (+2)]; mined create_wizardry:arcane_casing	1: create_wizardry:mana_siphon
+item	create_wizardry:arcane_pipe	Arcane Pipe		recipe crafting_shaped×2, crafting_shapeless×1, create:deploying×1, create:item_application×1 [create_wizardry:arcane_pipe (+4)]; mined create_wizardry:arcane_pipe, create_wizardry:encased_arcane_pipe (+1)	2: create_wizardry:arcane_pump, create_wizardry:smart_arcane_pipe
+item	create_wizardry:arcane_pump	Arcane Pump		recipe crafting_shapeless×2, create:deploying×1, create:item_application×1 [create_wizardry:arcane_pump (+3)]; mined create_wizardry:arcane_pump	1: create_wizardry:mana_siphon
+item	create_wizardry:blaze_caster	Blaze Caster		recipe create:sequenced_assembly×1 [create_wizardry:sequenced_assembly/blaze_caster]; mined create_wizardry:blaze_caster
+item	create_wizardry:blood_bucket	Bucket o' Blood		recipe create:filling×1 [create_wizardry:filling/blood_bucket]	2: create_wizardry:emptying/blood_bucket, industrialforegoingextra:shaped/big_dissolution_chamber
+item	create_wizardry:casters_scone	Caster's Scone		recipe crafting_shaped×1 [create_wizardry:casters_scone]
+item	create_wizardry:channeler	Channeler		recipe create:mechanical_crafting×1 [create_wizardry:channeler]; mined create_wizardry:channeler
+item	create_wizardry:crushed_mithril	Crushed Raw Mithril		recipe create:crushing×3 [irons_spellbooks:crushing/deepslate_mithril_ore (+2)]	3: create_wizardry:splashing/crushed_mithril, minecraft:mithril_scrap_from_blasting_crushed_mithril (+1)
+item	create_wizardry:incomplete_blaze_caster	Incomplete Blaze Caster		recipe create:sequenced_assembly×1 [create_wizardry:sequenced_assembly/blaze_caster]	1: create_wizardry:sequenced_assembly/blaze_caster
+item	create_wizardry:lightning_bucket	Bucket o' Liquid Lightning			1: industrialforegoingextra:shaped/big_dissolution_chamber
+item	create_wizardry:mana_bucket	Bucket of Mana			1: industrialforegoingextra:shaped/big_dissolution_chamber
+item	create_wizardry:mana_siphon	Mana Siphon		recipe create:mechanical_crafting×1 [create_wizardry:mana_siphon]; mined create_wizardry:mana_siphon
+item	create_wizardry:mithril_nugget	Mithril Nugget		recipe create:splashing×1 [create_wizardry:splashing/crushed_mithril]	16: eternal_starlight:chain_of_souls, hephaestus:smeltery/casting/casts/nugget_cast (+14)
+item	create_wizardry:smart_arcane_pipe	Smart Arcane Pipe		recipe crafting_shaped×1, create:deploying×1, create:item_application×1 [create_wizardry:deploying/smart_arcane_pipe (+2)]; mined create_wizardry:smart_arcane_pipe

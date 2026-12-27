@@ -1,0 +1,946 @@
+kind	id	name	stats	obtain	used_in
+biome	betterend:amber_land	Amber Land	temperature 0.5	in excessive_utilities:quantum_quarry_end, minecraft:the_end	55 spawn rows
+biome	betterend:blossoming_spires	Blossoming Spires	temperature 0.5	in excessive_utilities:quantum_quarry_end, minecraft:the_end	53 spawn rows
+biome	betterend:chorus_forest	Chorus Forest	temperature 0.5	in excessive_utilities:quantum_quarry_end, minecraft:the_end	55 spawn rows
+biome	betterend:crystal_mountains	Crystal Mountains	temperature 0.5	in excessive_utilities:quantum_quarry_end, minecraft:the_end	52 spawn rows
+biome	betterend:dragon_graveyards	Dragon Graveyards	temperature 0.5	in excessive_utilities:quantum_quarry_end, minecraft:the_end	52 spawn rows
+biome	betterend:dry_shrubland	Dry Shrubland	temperature 0.5	in excessive_utilities:quantum_quarry_end, minecraft:the_end	54 spawn rows
+biome	betterend:dust_wastelands	Dust Wastelands	temperature 0.5	in excessive_utilities:quantum_quarry_end, minecraft:the_end	52 spawn rows
+biome	betterend:empty_aurora_cave	Empty Aurora Cave	temperature 0.5	in no dimension	46 spawn rows
+biome	betterend:empty_end_cave	Empty End Cave	temperature 0.5	in no dimension	46 spawn rows
+biome	betterend:empty_smaragdant_cave	Empty Smaragdant Cave	temperature 0.5	in no dimension	46 spawn rows
+biome	betterend:flower_islets	Flower Islets	temperature 0.5	in excessive_utilities:quantum_quarry_end, minecraft:the_end	52 spawn rows
+biome	betterend:foggy_mushroomland	Foggy Mushroomland	temperature 0.5	in excessive_utilities:quantum_quarry_end, minecraft:the_end	58 spawn rows
+biome	betterend:glowing_grasslands	Glowing Grasslands	temperature 0.5	in excessive_utilities:quantum_quarry_end, minecraft:the_end	54 spawn rows
+biome	betterend:ice_starfield	Ice Starfield	temperature 0	in excessive_utilities:quantum_quarry_end, minecraft:the_end	53 spawn rows
+biome	betterend:jade_cave	Jade Cave	temperature 0.5	in no dimension	46 spawn rows
+biome	betterend:lantern_woods	Lantern Woods	temperature 0.5	in excessive_utilities:quantum_quarry_end, minecraft:the_end	54 spawn rows
+biome	betterend:lush_aurora_cave	Lush Aurora Cave	temperature 0.5	in no dimension	46 spawn rows
+biome	betterend:lush_smaragdant_cave	Lush Smaragdant Cave	temperature 0.5	in no dimension	46 spawn rows
+biome	betterend:megalake	Megalake	temperature 0.5	in excessive_utilities:quantum_quarry_end, minecraft:the_end	56 spawn rows
+biome	betterend:megalake_grove	Megalake Grove	temperature 0.5	in excessive_utilities:quantum_quarry_end, minecraft:the_end	56 spawn rows
+biome	betterend:neon_oasis	Neon Oasis	temperature 0.5	in excessive_utilities:quantum_quarry_end, minecraft:the_end	54 spawn rows
+biome	betterend:painted_mountains	Painted Mountains	temperature 0.5	in excessive_utilities:quantum_quarry_end, minecraft:the_end	52 spawn rows
+biome	betterend:shadow_forest	Shadow Forest	temperature 0.5	in excessive_utilities:quantum_quarry_end, minecraft:the_end	56 spawn rows
+biome	betterend:sulphur_springs	Sulfur Springs	temperature 0.5	in excessive_utilities:quantum_quarry_end, minecraft:the_end	54 spawn rows
+biome	betterend:umbra_valley	Umbra Valley	temperature 0.5	in excessive_utilities:quantum_quarry_end, minecraft:the_end	49 spawn rows
+biome	betterend:umbrella_jungle	Umbrella Jungle	temperature 0.5	in excessive_utilities:quantum_quarry_end, minecraft:the_end	54 spawn rows
+biome	betterend:waterfall_ponds	Waterfall Ponds	temperature 0.5	in excessive_utilities:quantum_quarry_end, minecraft:the_end	52 spawn rows
+block	betterend:blue_vine	Blue Vine	hardness 0
+block	betterend:dragon_tree_wall_hanging_sign	Hanging Dragon Tree Sign	hardness 1
+block	betterend:dragon_tree_wall_sign	Dragon Tree Sign	hardness 1
+block	betterend:end_lily	End Lily	hardness 0
+block	betterend:end_lotus_flower	Endlotus Flower	hardness 0
+block	betterend:end_lotus_leaf	Endlotus Leaf	hardness 0
+block	betterend:end_lotus_wall_hanging_sign	Hanging End Lotus Sign	hardness 1
+block	betterend:end_lotus_wall_sign	Endlotus Sign	hardness 1
+block	betterend:end_portal_block	End Portal	hardness 3.6e+06
+block	betterend:glowing_pillar_roots	Glowing Pillar Roots	hardness 0
+block	betterend:helix_tree_wall_hanging_sign	Hanging Helix Tree Sign	hardness 1
+block	betterend:helix_tree_wall_sign	Helix Tree Sign	hardness 1
+block	betterend:hydralux	Hydralux	hardness 0
+block	betterend:jellyshroom_wall_hanging_sign	Hanging Jellyshroom Sign	hardness 1
+block	betterend:jellyshroom_wall_sign	Jellyshroom Sign	hardness 1
+block	betterend:lacugrove_wall_hanging_sign	Hanging Lacugrove Sign	hardness 1
+block	betterend:lacugrove_wall_sign	Lacugrove Sign	hardness 1
+block	betterend:lanceleaf	Lanceleaf	hardness 0
+block	betterend:large_amaranita_mushroom	Large Amaranita Mushroom	hardness 0
+block	betterend:lucernia_jellyshroom_wall_hanging_sign	Hanging Jelly-Lucernia Sign	hardness 1
+block	betterend:lucernia_wall_hanging_sign	Hanging Lucernia Sign	hardness 1
+block	betterend:lucernia_wall_sign	Lucernia Sign	hardness 1
+block	betterend:lumecorn	Lumecorn	hardness 0.5
+block	betterend:mossy_glowshroom_wall_hanging_sign	Hanging Mossy Glowshroom Sign	hardness 1
+block	betterend:mossy_glowshroom_wall_sign	Mossy Glowshroom Sign	hardness 1
+block	betterend:pythadendron_wall_hanging_sign	Hanging Pythadendron Sign	hardness 1
+block	betterend:pythadendron_wall_sign	Pythadendron Sign	hardness 1
+block	betterend:tenanea_wall_hanging_sign	Hanging Tenanea Sign	hardness 1
+block	betterend:tenanea_wall_sign	Tenanea Sign	hardness 1
+block	betterend:umbrella_tree_wall_hanging_sign	Hanging Umbrella Tree Sign	hardness 1
+block	betterend:umbrella_tree_wall_sign	Umbrella Tree Sign	hardness 1
+block	betterend:vent_bubble_column	Vent Bubble Column	hardness 0
+effect	betterend:end_veil	End Veil
+enchantment	betterend:end_veil	End Veil	max level 1	on #minecraft:enchantable/head_armor
+enchantment	betterend:resonance	Resonance	max level 2	on #wover:tools/hammers
+entity	betterend:cubozoa	Cubozoa	water_ambient, health 2	spawns in 4 biomes: betterend:foggy_mushroomland, betterend:megalake, betterend:megalake_grove (+1)	loot betterend:entities/cubozoa
+entity	betterend:dragonfly	Dragonfly	ambient, health 8	spawns in 3 biomes: betterend:foggy_mushroomland, betterend:megalake, betterend:megalake_grove	loot betterend:entities/dragonfly
+entity	betterend:end_fish	End Fish	water_ambient, health 2	spawns in 4 biomes: betterend:foggy_mushroomland, betterend:megalake, betterend:megalake_grove (+1)	loot betterend:entities/end_fish
+entity	betterend:end_slime	End Slime	monster, health 1, damage 1	spawns in 5 biomes: betterend:amber_land, betterend:chorus_forest, betterend:foggy_mushroomland (+2)	loot betterend:entities/end_slime
+entity	betterend:shadow_walker	Shadow Walker	monster, health 20, damage 4.5, armor 2	spawns in 1 biomes: betterend:shadow_forest	loot betterend:entities/shadow_walker
+entity	betterend:silk_moth	Silk Moth	ambient, health 2	spawns in 1 biomes: betterend:blossoming_spires	loot betterend:entities/silk_moth
+item	betterend:aeridium	Aeridium		mined betterend:aeridium
+item	betterend:aeternium_anvil	Aeternium Anvil		recipe smithing_transform×1 [betterend:terminite_anvil_updrade]
+item	betterend:aeternium_axe	Aeternium Axe	durability 2196, attack_damage +9.5 mainhand, attack_speed -3 mainhand, epicfight:stamina -3 mainhand, epicfight_poise:poise_damage +200 mainhand, epicfight_poise:stance_damage +10 mainhand	recipe smithing_transform×1 [betterend:aeternium_axe]
+item	betterend:aeternium_axe_head	Aeternium Axe Head		recipe bclib:smithing×1 [betterend:aeternium_axe_head]	1: betterend:aeternium_axe
+item	betterend:aeternium_block	Aeternium Block		recipe crafting_shaped×1 [betterend:aeternium_block]; mined betterend:aeternium_block	1: betterend:aeternium_block_to_ingot
+item	betterend:aeternium_boots	Aeternium Boots	durability 520, armor +4 feet, armor_toughness +3.5 feet, knockback_resistance +0.2 feet, epicfight:stamina -1.5 feet, epicfight_poise:poise +15 feet, integrated_superheroes:ability_damage +8% feet	recipe smithing_transform×1 [betterend:aeternium_boots]
+item	betterend:aeternium_chestplate	Aeternium Chestplate	durability 640, armor +9 chest, armor_toughness +3.5 chest, knockback_resistance +0.2 chest, epicfight:stamina -3 chest, epicfight_poise:poise +36 chest, integrated_superheroes:ability_damage +7% chest	recipe smithing_transform×1 [betterend:aeternium_chestplate]
+item	betterend:aeternium_forged_plate	Aeternium Forged Plate		recipe bclib:smithing×1 [betterend:aeternium_forged_plate]	4: betterend:aeternium_boots, betterend:aeternium_chestplate (+2)
+item	betterend:aeternium_hammer	Aeternium Smith Hammer	durability 2196, attack_damage +10.5 mainhand, attack_speed -3 mainhand, attack_knockback +0.3 mainhand, epicfight:stamina -3 mainhand, epicfight_poise:poise_damage +200 mainhand, epicfight_poise:stance_damage +10 mainhand	recipe smithing_transform×1 [betterend:aeternium_hammer]
+item	betterend:aeternium_hammer_head	Aeternium Hammer Head		recipe bclib:smithing×1 [betterend:aeternium_hammer_head]	1: betterend:aeternium_hammer
+item	betterend:aeternium_helmet	Aeternium Helmet	durability 440, armor +4 head, armor_toughness +3.5 head, knockback_resistance +0.2 head, epicfight:stamina -1.5 head, epicfight_poise:poise +15 head, integrated_superheroes:ability_damage +8% head	recipe smithing_transform×1 [betterend:aeternium_helmet]
+item	betterend:aeternium_hoe	Aeternium Hoe	durability 2196, attack_damage +1.5 mainhand, attack_speed +0 mainhand, epicfight_poise:poise_damage +50 mainhand, epicfight_poise:stance_damage +4 mainhand	recipe smithing_transform×1 [betterend:aeternium_hoe]
+item	betterend:aeternium_hoe_head	Aeternium Hoe Head		recipe bclib:smithing×1 [betterend:aeternium_hoe_head]	1: betterend:aeternium_hoe
+item	betterend:aeternium_ingot	Aeternium Ingot		recipe bclib:alloying×1, crafting_shapeless×1, create:compacting×1, eternal_starlight:alloy×1 (+1) [betterend:aeternium_block_to_ingot (+4)]; loot betterend:chests/biome, betterend:chests/chorus_forest, betterend:chests/common (+5)	16: betterend:aeternium_axe_head, betterend:aeternium_block (+14)
+item	betterend:aeternium_knife	Aeternium Knife	durability 2196, attack_damage +5 mainhand, attack_speed -2 mainhand, epicfight_poise:poise_damage +75 mainhand, epicfight_poise:stance_damage +6 mainhand	recipe crafting_shaped×1 [betterend:compat/farmersdelight/aeternium_knife]
+item	betterend:aeternium_leggings	Aeternium Leggings	durability 600, armor +7 legs, armor_toughness +3.5 legs, knockback_resistance +0.2 legs, epicfight:stamina -3 legs, epicfight_poise:poise +28 legs, integrated_superheroes:ability_damage +8% legs	recipe smithing_transform×1 [betterend:aeternium_leggings]
+item	betterend:aeternium_pickaxe	Aeternium Pickaxe	durability 2196, attack_damage +5.5 mainhand, attack_speed -2.8 mainhand, epicfight:stamina -1.5 mainhand, epicfight_poise:poise_damage +150 mainhand, epicfight_poise:stance_damage +8 mainhand	recipe smithing_transform×1 [betterend:aeternium_pickaxe]
+item	betterend:aeternium_pickaxe_head	Aeternium Pickaxe Head		recipe bclib:smithing×1 [betterend:aeternium_pickaxe_head]	1: betterend:aeternium_pickaxe
+item	betterend:aeternium_shovel	Aeternium Shovel	durability 2196, attack_damage +6 mainhand, attack_speed -3 mainhand, epicfight:stamina -3 mainhand, epicfight_poise:poise_damage +200 mainhand, epicfight_poise:stance_damage +10 mainhand	recipe smithing_transform×1 [betterend:aeternium_shovel]
+item	betterend:aeternium_shovel_head	Aeternium Shovel Head		recipe bclib:smithing×1 [betterend:aeternium_shovel_head]	1: betterend:aeternium_shovel
+item	betterend:aeternium_sword	Aeternium Sword	durability 2196, attack_damage +7.5 mainhand, attack_speed -2.4 mainhand, epicfight_poise:poise_damage +110 mainhand, epicfight_poise:stance_damage +6 mainhand	recipe smithing_transform×1 [betterend:aeternium_sword]
+item	betterend:aeternium_sword_blade	Aeternium Sword Blade		recipe bclib:smithing×1 [betterend:aeternium_sword_blade]	1: betterend:aeternium_sword
+item	betterend:aeternium_sword_handle	Aeternium Sword Handle		recipe smithing_transform×1 [betterend:aeternium_sword_handle]	1: betterend:aeternium_sword
+item	betterend:aeternium_upgrade_smithing_template	Smithing Template		recipe crafting_shaped×1 [betterend:copy_aeternium_upgrade]; loot betterend:chests/end_village_template_loot	3: betterend:armored_elytra, betterend:copy_aeternium_upgrade (+1)
+item	betterend:amaranita_cap	Amaranita Cap		mined betterend:amaranita_cap
+item	betterend:amaranita_fur	Amaranita Fur		mined betterend:amaranita_fur
+item	betterend:amaranita_hymenophore	Amaranita Hymenophore		mined betterend:amaranita_hymenophore	1: betterend:small_amaranita_mushroom
+item	betterend:amaranita_hyphae	Amaranita Hyphae		mined betterend:amaranita_hyphae
+item	betterend:amaranita_lantern	Amaranita Lantern		mined betterend:amaranita_lantern
+item	betterend:amaranita_stem	Amaranita Stem		mined betterend:amaranita_stem
+item	betterend:amber_block	Amber Block		recipe crafting_shaped×1 [betterend:amber_block]; mined betterend:amber_block	2: betterend:amber_gem_block, betterend:respawn_obelisk
+item	betterend:amber_gem	Amber Gem		recipe crafting_shaped×1, crafting_shapeless×1 [betterend:amber_gem (+1)]; loot betterend:chests/biome, betterend:chests/chorus_forest, betterend:chests/common (+4)	9: betterend:amber_block, betterend:crystalite_boots (+7)
+item	betterend:amber_grass	Amber Grass		mined betterend:amber_grass
+item	betterend:amber_moss	Amber Moss		mined betterend:amber_moss
+item	betterend:amber_moss_path	Amber Moss Path		mined betterend:amber_moss_path
+item	betterend:amber_ore	Amber Ore		mined betterend:amber_ore
+item	betterend:amber_root_raw	Raw Amber Root	nutrition 2, saturation 3.2	mined betterend:amber_root_seed	1: betterend:sugar_from_root
+item	betterend:amber_root_seed	Amber Root Seed		mined betterend:amber_root_seed
+item	betterend:ancient_emerald_ice	Ancient Emerald Ice		recipe crafting_shaped×1 [betterend:ancient_emerald_ice]; mined betterend:ancient_emerald_ice	1: betterend:frost_walker_book
+item	betterend:andesite_lantern	Andesite Lantern		recipe crafting_shaped×1 [betterend:andesite_lantern]; mined betterend:andesite_lantern
+item	betterend:andesite_pedestal	Andesite Pedestal		recipe crafting_shaped×1 [betterend:andesite_pedestal]; mined betterend:andesite_pedestal
+item	betterend:aurant_polypore	Aurant Polypore		mined betterend:aurant_polypore
+item	betterend:aurora_crystal	Aurora Crystal		recipe crafting_shaped×1 [betterend:aurora_block]; mined betterend:aurora_crystal; loot betterend:chests/biome, betterend:chests/chorus_forest, betterend:chests/common (+4)	1: betterend:respawn_obelisk
+item	betterend:azure_jadestone	Azure Jadestone		mined betterend:azure_jadestone	17: betterend:azure_jadestone_brick_slab_stonecutting, betterend:azure_jadestone_brick_stair_stonecutting (+15)
+item	betterend:azure_jadestone_bricks	Azure Jadestone Bricks		recipe crafting_shaped×1, stonecutting×1 [betterend:azure_jadestone_bricks (+1)]; mined betterend:azure_jadestone_bricks	8: betterend:azure_jadestone_brick_slabs_from_azure_jadestone_brick_stonecutting, betterend:azure_jadestone_brick_stair_from_azure_jadestone_brick_stonecutting (+6)
+item	betterend:azure_jadestone_bricks_slab	Azure Jadestone Brick Slab		recipe crafting_shaped×1, stonecutting×2 [betterend:azure_jadestone_brick_slab_stonecutting (+2)]; mined betterend:azure_jadestone_bricks_slab	1: betterend:azure_jadestone_lantern
+item	betterend:azure_jadestone_bricks_stairs	Azure Jadestone Brick Stairs		recipe crafting_shaped×1, stonecutting×2 [betterend:azure_jadestone_brick_stair_from_azure_jadestone_brick_stonecutting (+2)]; mined betterend:azure_jadestone_bricks_stairs
+item	betterend:azure_jadestone_bricks_wall	Azure Jadestone Brick Wall		recipe crafting_shaped×1, stonecutting×2 [betterend:azure_jadestone_brick_wall_from_azure_jadestone_brick_stonecutting (+2)]; mined betterend:azure_jadestone_bricks_wall
+item	betterend:azure_jadestone_button	Azure Jadestone Button		recipe crafting_shapeless×1 [betterend:azure_jadestone_button]; mined betterend:azure_jadestone_button
+item	betterend:azure_jadestone_flower_pot	Azure Jadestone Flower Pot		recipe crafting_shaped×1 [betterend:azure_jadestone_flower_pot]; mined betterend:azure_jadestone_flower_pot
+item	betterend:azure_jadestone_furnace	Azure Jadestone Furnace		recipe crafting_shaped×1 [betterend:azure_jadestone_furnace]
+item	betterend:azure_jadestone_lantern	Azure Jadestone Lantern		recipe crafting_shaped×1 [betterend:azure_jadestone_lantern]; mined betterend:azure_jadestone_lantern
+item	betterend:azure_jadestone_pedestal	Azure Jadestone Pedestal		recipe crafting_shaped×1 [betterend:azure_jadestone_pedestal]; mined betterend:azure_jadestone_pedestal
+item	betterend:azure_jadestone_pillar	Azure Jadestone Pillar		recipe crafting_shaped×1, stonecutting×1 [betterend:azure_jadestone_pillar (+1)]; mined betterend:azure_jadestone_pillar	1: betterend:azure_jadestone_pedestal
+item	betterend:azure_jadestone_plate	Azure Jadestone Pressure Plate		recipe crafting_shaped×1 [betterend:azure_jadestone_pressure_plate]; mined betterend:azure_jadestone_plate
+item	betterend:azure_jadestone_polished	Azure Jadestone Polished		recipe crafting_shaped×1, stonecutting×1 [betterend:azure_jadestone_polished (+1)]; mined betterend:azure_jadestone_polished	1: betterend:azure_jadestone_tiles
+item	betterend:azure_jadestone_slab	Azure Jadestone Slab		recipe crafting_shaped×1, stonecutting×1 [betterend:azure_jadestone_slab (+1)]; mined betterend:azure_jadestone_slab	3: betterend:azure_jadestone_lantern, betterend:azure_jadestone_pedestal (+1)
+item	betterend:azure_jadestone_stairs	Azure Jadestone Stairs		recipe crafting_shaped×1, stonecutting×1 [betterend:azure_jadestone_stairs (+1)]; mined betterend:azure_jadestone_stairs
+item	betterend:azure_jadestone_tiles	Azure Jadestone Tiles		recipe crafting_shaped×1, stonecutting×1 [betterend:azure_jadestone_tiles (+1)]; mined betterend:azure_jadestone_tiles
+item	betterend:azure_jadestone_wall	Azure Jadestone Wall		recipe crafting_shaped×1, stonecutting×1 [betterend:azure_jadestone_wall (+1)]; mined betterend:azure_jadestone_wall
+item	betterend:blackstone_lantern	Blackstone Lantern		recipe crafting_shaped×1 [betterend:blackstone_lantern]; mined betterend:blackstone_lantern
+item	betterend:blooming_cooksonia	Blooming Cooksonia		mined betterend:blooming_cooksonia
+item	betterend:blossom_berry	Blossom Berry	nutrition 4, saturation 2.4	mined betterend:blossom_berry_seed	3: betterend:blossom_berry_jelly, betterend:blossom_berry_jelly_potion (+1)
+item	betterend:blossom_berry_jelly	Blossom Berry Jelly	nutrition 8, saturation 11.2	recipe crafting_shapeless×2 [betterend:blossom_berry_jelly (+1)]; loot betterend:chests/end_village_loot, betterend:chests/end_village_template_loot
+item	betterend:blossom_berry_seed	Blossom Berry Seed		mined betterend:blossom_berry_seed
+item	betterend:blue_vine_fur	Blue Vine Fur		mined betterend:blue_vine_fur
+item	betterend:blue_vine_lantern	Blue Vine Lantern		mined betterend:blue_vine_lantern
+item	betterend:blue_vine_seed	Blue Vine Seed		mined betterend:blue_vine_fur, betterend:blue_vine_seed; loot betterend:chests/biome, betterend:chests/foggy_mushroomland	3: ars_unification:cut/fcbe/blue_vine_seed, betterend:blue_vine_seed_dye (+1)
+item	betterend:bolux_mushroom	Bolux Mushroom		mined betterend:bolux_mushroom; loot betterend:chests/biome, betterend:chests/lantern_woods	3: betterend:bolux_mushroom_campfire, betterend:bolux_mushroom_smelting (+1)
+item	betterend:bolux_mushroom_cooked	Cooked Bolux Mushroom	nutrition 6, saturation 7.2	recipe campfire_cooking×2, smelting×1 [betterend:bolux_mushroom_campfire (+2)]
+item	betterend:brimstone	Brimstone		mined betterend:brimstone
+item	betterend:bubble_coral	Bubble Coral		mined betterend:bubble_coral
+item	betterend:bucket_cubozoa	Bucket of Cubozoa
+item	betterend:bucket_end_fish	Bucket of End Fish
+item	betterend:budding_smaragdant_crystal	Budding Smaragdant Crystal		mined betterend:budding_smaragdant_crystal
+item	betterend:bulb_moss	Bulb Moss		mined betterend:bulb_moss
+item	betterend:bulb_vine	Bulb Vine
+item	betterend:bulb_vine_seed	Bulb Vine Seed		mined betterend:bulb_vine, betterend:bulb_vine_seed
+item	betterend:bushy_grass	Bushy Grass		mined betterend:bushy_grass	3: ars_unification:cut/fcbe/bushy_grass, betterend:byshy_grass_dye (+1)
+item	betterend:cave_bush	Cave Bush		mined betterend:cave_bush	1: create_shimmer:mixing/shimmer_from_glowing_berries
+item	betterend:cave_grass	Cave Grass		mined betterend:cave_grass
+item	betterend:cave_moss	Cave Moss		mined betterend:cave_moss
+item	betterend:cave_moss_path	Cave Moss Path		mined betterend:cave_moss_path
+item	betterend:cave_pumpkin	Cave Pumpkin		mined betterend:cave_pumpkin	2: betterend:cave_pumpkin_pie, betterend:cave_pumpkin_seeds
+item	betterend:cave_pumpkin_pie	Cave Pumpkin Pie	nutrition 8, saturation 4.8	recipe crafting_shaped×1 [betterend:cave_pumpkin_pie]
+item	betterend:cave_pumpkin_seed	Cave Pumpkin Seed		recipe crafting_shapeless×1 [betterend:cave_pumpkin_seeds]; mined betterend:cave_pumpkin_seed
+item	betterend:charcoal_block	Charcoal Block		recipe crafting_shaped×1 [betterend:charcoal_block]; mined betterend:charcoal_block	1: betterend:charcoal_from_block
+item	betterend:charnia_cyan	Cyan Charnia		mined betterend:charnia_cyan; loot betterend:gameplay/fishing/junk	3: ars_unification:cut/fcbe/charnia_cyan, betterend:charnia_cyan_dye (+1)
+item	betterend:charnia_green	Green Charnia		mined betterend:charnia_green; loot betterend:gameplay/fishing/junk	3: ars_unification:cut/fcbe/charnia_green, betterend:charnia_green_dye (+1)
+item	betterend:charnia_light_blue	Light Blue Charnia		mined betterend:charnia_light_blue; loot betterend:gameplay/fishing/junk	3: ars_unification:cut/fcbe/charnia_light_blue, betterend:charnia_light_blue_dye (+1)
+item	betterend:charnia_orange	Orange Charnia		mined betterend:charnia_orange; loot betterend:gameplay/fishing/junk	3: ars_unification:cut/fcbe/charnia_orange, betterend:charnia_orange_dye (+1)
+item	betterend:charnia_purple	Purple Charnia		mined betterend:charnia_purple; loot betterend:gameplay/fishing/junk	3: ars_unification:cut/fcbe/charnia_purple, betterend:charnia_purple_dye (+1)
+item	betterend:charnia_red	Red Charnia		mined betterend:charnia_red; loot betterend:gameplay/fishing/junk	3: ars_unification:cut/fcbe/charnia_red, betterend:charnia_red_dye (+1)
+item	betterend:chorus_grass	Chorus Grass		mined betterend:chorus_grass
+item	betterend:chorus_mushroom_cooked	Cooked Chorus Mushroom	nutrition 6, saturation 7.2	recipe campfire_cooking×2, smelting×1 [betterend:chorus_mushroom_campfire (+2)]
+item	betterend:chorus_mushroom_raw	Raw Chorus Mushroom	nutrition 3, saturation 3	mined betterend:chorus_mushroom_seed	3: betterend:chorus_mushroom_campfire, betterend:chorus_mushroom_smelting (+1)
+item	betterend:chorus_mushroom_seed	Chorus Mushroom Seed		mined betterend:chorus_mushroom_seed; loot betterend:chests/biome, betterend:chests/chorus_forest
+item	betterend:chorus_nylium	Chorus Nylium		mined betterend:chorus_nylium
+item	betterend:chorus_nylium_path	Chorus Nylium Path		mined betterend:chorus_nylium_path
+item	betterend:clawfern	Clawfern		mined betterend:clawfern
+item	betterend:creeping_moss	Creeping Moss		mined betterend:creeping_moss	3: ars_unification:cut/fcbe/creeping_moss, betterend:creeping_moss_dye (+1)
+item	betterend:crystal_grass	Crystal Grass		mined betterend:crystal_grass
+item	betterend:crystal_moss	Crystal Moss		mined betterend:crystal_moss
+item	betterend:crystal_moss_cover	Crystal Moss Cover
+item	betterend:crystal_moss_path	Crystal Moss Path		mined betterend:crystal_moss_path
+item	betterend:crystal_shards	Aurora Crystal Shards		mined betterend:aurora_crystal; loot betterend:gameplay/fishing/junk	25: betterend:andesite_lantern, betterend:aurora_block (+23)
+item	betterend:crystalite_boots	Crystalite Boots	durability 494, armor +2.4 feet, armor_toughness +0.96 feet, epicfight:stamina -0.3 feet, epicfight_poise:poise +9.6 feet	recipe betterend:infusion×1 [betterend:crystalite_boots]
+item	betterend:crystalite_chestplate	Crystalite Chestplate	durability 608, armor +6.4 chest, armor_toughness +0.96 chest, epicfight:stamina -1.05 chest, epicfight_poise:poise +25.6 chest	recipe betterend:infusion×1 [betterend:crystalite_chestplate]
+item	betterend:crystalite_helmet	Crystalite Helmet	durability 418, armor +2.4 head, armor_toughness +0.96 head, betterend:generic.blindness_resistance +1 head, epicfight:stamina -0.3 head, epicfight_poise:poise +9.6 head	recipe betterend:infusion×1 [betterend:crystalite_helmet]
+item	betterend:crystalite_leggings	Crystalite Leggings	durability 570, armor +4.8 legs, armor_toughness +0.96 legs, max_health +4 legs, epicfight:stamina -1.35 legs, epicfight_poise:poise +19.2 legs	recipe betterend:infusion×1 [betterend:crystalite_leggings]
+item	betterend:crystalline_sulphur	Sulfur		mined betterend:sulphur_crystal	1: betterend:sulphur_gunpowder
+item	betterend:cyan_moss	Cyan Moss		mined betterend:cyan_moss
+item	betterend:dense_emerald_ice	Dense Emerald Ice		recipe crafting_shaped×1 [betterend:dense_emerald_ice]; mined betterend:dense_emerald_ice	1: betterend:ancient_emerald_ice
+item	betterend:dense_snow	Dense Snow		recipe crafting_shaped×1 [betterend:dense_snow]; mined betterend:dense_snow	1: betterend:dense_snow_to_snowballs
+item	betterend:dense_vine	Dense Vine		mined betterend:dense_vine
+item	betterend:diamond_hammer	Diamond Smith Hammer	durability 1561, attack_damage +8.5 mainhand, attack_speed -3.1 mainhand, attack_knockback +0.2 mainhand, epicfight:stamina -3 mainhand, epicfight_poise:poise_damage +200 mainhand, epicfight_poise:stance_damage +10 mainhand	recipe crafting_shaped×1 [betterend:diamond_hammer]	1: betterend:netherite_hammer
+item	betterend:diorite_lantern	Diorite Lantern		recipe crafting_shaped×1 [betterend:diorite_lantern]; mined betterend:diorite_lantern
+item	betterend:diorite_pedestal	Diorite Pedestal		recipe crafting_shaped×1 [betterend:diorite_pedestal]; mined betterend:diorite_pedestal
+item	betterend:dragon_bone_block	Dragon Bone Block		recipe crafting_shaped×1 [betterend:dragon_bone_block]; mined betterend:dragon_bone_block, betterend:mossy_dragon_bone	2: betterend:dragon_bone_slab, betterend:dragon_bone_stairs
+item	betterend:dragon_bone_slab	Dragon Bone Slab		recipe crafting_shaped×1 [betterend:dragon_bone_slab]; mined betterend:dragon_bone_slab
+item	betterend:dragon_bone_stairs	Dragon Bone Stairs		recipe crafting_shaped×1 [betterend:dragon_bone_stairs]; mined betterend:dragon_bone_stairs
+item	betterend:dragon_tree_bar_stool	Dragon Tree Bar Stool		recipe crafting_shaped×1 [betterend:dragon_tree_bar_stool]; mined betterend:dragon_tree_bar_stool
+item	betterend:dragon_tree_bark	Dragon Tree Wood		recipe crafting_shaped×1 [betterend:dragon_tree_bark]; mined betterend:dragon_tree_bark	4: ars_unification:cut/fcbe/dragon_tree_bark, betterend:dragon_tree_log (+2)
+item	betterend:dragon_tree_barrel	Dragon Tree Barrel		recipe crafting_shaped×1 [betterend:dragon_tree_barrel]; mined betterend:dragon_tree_barrel	21: create:crafting/kinetics/fluid_tank, create:crafting/kinetics/item_vault (+19)
+item	betterend:dragon_tree_boat	Dragon Tree Boat		recipe crafting_shaped×1 [betterend:dragon_tree_boat]	1: betterend:dragon_tree_chest_boat
+item	betterend:dragon_tree_bookshelf	Dragon Tree Bookshelf		recipe crafting_shaped×1 [betterend:dragon_tree_bookshelf]; mined betterend:dragon_tree_bookshelf	12: akashictome:tome, apothic_enchanting:beeshelf (+10)
+item	betterend:dragon_tree_button	Dragon Tree Button		recipe crafting_shapeless×1, create:cutting×1 [betterend:dragon_tree_button (+1)]; mined betterend:dragon_tree_button
+item	betterend:dragon_tree_cabinet	Dragon Tree Cabinet		recipe crafting_shaped×1 [betterend:compat/farmersdelight/dragon_tree_cabinet]; mined betterend:dragon_tree_cabinet
+item	betterend:dragon_tree_chair	Dragon Tree Chair		recipe crafting_shaped×1 [betterend:dragon_tree_chair]; mined betterend:dragon_tree_chair
+item	betterend:dragon_tree_chest	Dragon Tree Chest		recipe crafting_shaped×1 [betterend:dragon_tree_chest]; mined betterend:dragon_tree_chest	188: ae2:network/blocks/cell_workbench, ae2:tools/network_tool (+186)
+item	betterend:dragon_tree_chest_boat	Dragon Tree Chest Boat		recipe crafting_shapeless×1 [betterend:dragon_tree_chest_boat]
+item	betterend:dragon_tree_chiseled_bookshelf	Dragon Tree Chiseled Bookshelf		recipe crafting_shaped×1 [betterend:dragon_tree_chiseled_bookshelf]; mined betterend:dragon_tree_chiseled_bookshelf
+item	betterend:dragon_tree_composter	Dragon Tree Composter		recipe crafting_shaped×1 [betterend:dragon_tree_composter]; mined betterend:dragon_tree_composter
+item	betterend:dragon_tree_crafting_table	Dragon Tree Crafting Table		recipe crafting_shaped×1 [betterend:dragon_tree_crafting_table]; mined betterend:dragon_tree_crafting_table
+item	betterend:dragon_tree_door	Dragon Tree Door		recipe crafting_shaped×1, create:cutting×1 [betterend:dragon_tree_door (+1)]	2: ars_unification:cut/fcbe/dragon_tree_door, fcbe:dragon_tree_door
+item	betterend:dragon_tree_fence	Dragon Tree Fence		recipe crafting_shaped×1, create:cutting×1 [betterend:dragon_tree_fence (+1)]; mined betterend:dragon_tree_fence	5: alchemistry:dissolver/fences/wooden, ars_unification:cut/mekanism/sawing/fences (+3)
+item	betterend:dragon_tree_gate	Dragon Tree Gate		recipe crafting_shaped×1 [betterend:dragon_tree_gate]; mined betterend:dragon_tree_gate
+item	betterend:dragon_tree_hanging_sign	Hanging Dragon Tree Sign		recipe crafting_shaped×1 [betterend:dragon_tree_hanging_sign]	2: ars_unification:cut/fcbe/dragon_tree_hanging_sign, fcbe:dragon_tree_hanging_sign
+item	betterend:dragon_tree_ladder	Dragon Tree Ladder		recipe crafting_shaped×1 [betterend:dragon_tree_ladder]; mined betterend:dragon_tree_ladder
+item	betterend:dragon_tree_leaves	Dragon Tree Leaves		mined betterend:dragon_tree_leaves	1: create_shimmer:mixing/shimmer_from_glowing_berries
+item	betterend:dragon_tree_log	Dragon Tree Log		recipe crafting_shaped×1 [betterend:dragon_tree_log]; mined betterend:dragon_tree_log	4: ars_unification:cut/fcbe/dragon_tree_log, betterend:dragon_tree_bark (+2)
+item	betterend:dragon_tree_planks	Dragon Tree Planks		recipe ars_unification:cut×4, crafting_shapeless×1, create:cutting×1, farmersdelight:cutting×4 [ars_unification:cut/fcbe/dragon_tree_door (+9)]; mined betterend:dragon_tree_planks; loot betterend:chests/biome, betterend:chests/shadow_forest	24: betterend:dragon_tree_barrel, betterend:dragon_tree_boat (+22)
+item	betterend:dragon_tree_plate	Dragon Tree Pressure Plate		recipe crafting_shaped×1 [betterend:dragon_tree_plate]; mined betterend:dragon_tree_plate
+item	betterend:dragon_tree_sapling	Dragon Tree Sapling		mined betterend:dragon_tree_leaves, betterend:dragon_tree_sapling; loot betterend:chests/biome, betterend:chests/shadow_forest	2: ars_unification:crush/oritech/pulverizer/biobasic, create_shimmer:mixing/shimmer_from_glowing_berries
+item	betterend:dragon_tree_sign	Dragon Tree Sign		recipe crafting_shaped×1, create:cutting×1 [betterend:dragon_tree_sign (+1)]; mined betterend:dragon_tree_sign	2: ars_unification:cut/fcbe/dragon_tree_sign, fcbe:dragon_tree_sign
+item	betterend:dragon_tree_slab	Dragon Tree Slab		recipe crafting_shaped×1, create:cutting×1 [betterend:dragon_tree_slab (+1)]; mined betterend:dragon_tree_slab	7: betterend:compat/farmersdelight/dragon_tree_cabinet, betterend:dragon_tree_bar_stool (+5)
+item	betterend:dragon_tree_stairs	Dragon Tree Stairs		recipe crafting_shaped×1, create:cutting×1 [betterend:dragon_tree_stairs (+1)]; mined betterend:dragon_tree_stairs
+item	betterend:dragon_tree_stripped_bark	Stripped Dragon Tree Wood		recipe ars_unification:cut×1, crafting_shaped×1, farmersdelight:cutting×1 [ars_unification:cut/fcbe/dragon_tree_bark (+2)]; mined betterend:dragon_tree_stripped_bark	10: alloyed:item_application/bronze_casing_from_wood, alloyed:item_application/steel_casing_from_wood (+8)
+item	betterend:dragon_tree_stripped_log	Stripped Dragon Tree Log		recipe ars_unification:cut×1, crafting_shaped×1, farmersdelight:cutting×1 [ars_unification:cut/fcbe/dragon_tree_log (+2)]; mined betterend:dragon_tree_stripped_log	11: alloyed:item_application/bronze_casing_from_log, alloyed:item_application/steel_casing_from_log (+9)
+item	betterend:dragon_tree_taburet	Dragon Tree Stool		recipe crafting_shaped×1 [betterend:dragon_tree_taburet]; mined betterend:dragon_tree_taburet
+item	betterend:dragon_tree_trapdoor	Dragon Tree Trapdoor		recipe crafting_shaped×1, create:cutting×1 [betterend:dragon_tree_trapdoor (+1)]; mined betterend:dragon_tree_trapdoor	3: ars_unification:cut/fcbe/dragon_tree_trapdoor, betterend:compat/farmersdelight/dragon_tree_cabinet (+1)
+item	betterend:dragon_tree_wall	Dragon Tree Wall		recipe crafting_shaped×1 [betterend:dragon_tree_wall]; mined betterend:dragon_tree_wall
+item	betterend:elytra_armored	Armored Elytra	durability 900, armor +7.83 chest, armor_toughness +3.04 chest, knockback_resistance +0.5 chest, epicfight:stamina -2.12 chest, epicfight_poise:poise +31.3 chest	recipe smithing_transform×1 [betterend:armored_elytra]
+item	betterend:elytra_crystalite	Crystalite Elytra	durability 650, armor +6.67 chest, armor_toughness +0.96 chest, knockback_resistance +0.5 chest, epicfight:stamina -1.25 chest, epicfight_poise:poise +26.7 chest	recipe betterend:infusion×1 [betterend:crystalite_elytra]
+item	betterend:emerald_ice	Emerald Ice		mined betterend:emerald_ice	1: betterend:dense_emerald_ice
+item	betterend:enchanted_membrane	Enchanted Membrane		recipe betterend:infusion×1 [betterend:enchanted_membrane]	1: betterend:crystalite_elytra
+item	betterend:enchanted_petal	Enchanted Petal		recipe betterend:infusion×1 [betterend:enchanted_petal]	39: betterend:aqua_affinity_book, betterend:bane_of_arthropods_book (+37)
+item	betterend:end_fish_cooked	Cooked End Fish	nutrition 6, saturation 9.6	recipe campfire_cooking×2, smelting×1 [betterend:end_fish_campfire (+2)]; loot dungeons_arise:chests/illager_corsair/illager_corsair_supply, dungeons_arise:chests/illager_galley/illager_galley_supply, dungeons_arise:chests/monastery/monastery_barrels (+5)
+item	betterend:end_fish_raw	End Fish	nutrition 2, saturation 0.4	loot betterend:entities/end_fish, betterend:gameplay/fishing/fish, dungeons_arise:chests/illager_corsair/illager_corsair_supply (+7)	3: betterend:end_fish_campfire, betterend:end_fish_smelting (+1)
+item	betterend:end_lily_leaf	End Lily Leaf		loot betterend:gameplay/fishing/junk	1: betterend:end_lily_leaf_dried_smelting
+item	betterend:end_lily_leaf_dried	End Lily Leaf Dried		recipe smelting×1 [betterend:end_lily_leaf_dried_smelting]	1: betterend:paper
+item	betterend:end_lily_seed	End Lily Seed		mined betterend:end_lily_seed	1: betterend:depth_strider_book
+item	betterend:end_lotus_bar_stool	End Lotus Bar Stool		recipe crafting_shaped×1 [betterend:end_lotus_bar_stool]; mined betterend:end_lotus_bar_stool
+item	betterend:end_lotus_bark	Endlotus Wood		recipe crafting_shaped×1 [betterend:end_lotus_bark]; mined betterend:end_lotus_bark	4: ars_unification:cut/fcbe/end_lotus_bark, betterend:end_lotus_log (+2)
+item	betterend:end_lotus_barrel	Endlotus Barrel		recipe crafting_shaped×1 [betterend:end_lotus_barrel]; mined betterend:end_lotus_barrel	21: create:crafting/kinetics/fluid_tank, create:crafting/kinetics/item_vault (+19)
+item	betterend:end_lotus_bookshelf	Endlotus Bookshelf		recipe crafting_shaped×1 [betterend:end_lotus_bookshelf]; mined betterend:end_lotus_bookshelf	12: akashictome:tome, apothic_enchanting:beeshelf (+10)
+item	betterend:end_lotus_button	Endlotus Button		recipe crafting_shapeless×1, create:cutting×1 [betterend:end_lotus_button (+1)]; mined betterend:end_lotus_button
+item	betterend:end_lotus_cabinet	End Lotus Cabinet		recipe crafting_shaped×1 [betterend:compat/farmersdelight/end_lotus_cabinet]; mined betterend:end_lotus_cabinet
+item	betterend:end_lotus_chair	End Lotus Chair		recipe crafting_shaped×1 [betterend:end_lotus_chair]; mined betterend:end_lotus_chair
+item	betterend:end_lotus_chest	Endlotus Chest		recipe crafting_shaped×1 [betterend:end_lotus_chest]; mined betterend:end_lotus_chest	188: ae2:network/blocks/cell_workbench, ae2:tools/network_tool (+186)
+item	betterend:end_lotus_chest_raft	Endlotus Chest Raft		recipe crafting_shapeless×1 [betterend:end_lotus_chest_raft]
+item	betterend:end_lotus_chiseled_bookshelf	Endlotus Chiseled Bookshelf		recipe crafting_shaped×1 [betterend:end_lotus_chiseled_bookshelf]; mined betterend:end_lotus_chiseled_bookshelf
+item	betterend:end_lotus_composter	Endlotus Composter		recipe crafting_shaped×1 [betterend:end_lotus_composter]; mined betterend:end_lotus_composter
+item	betterend:end_lotus_crafting_table	Endlotus Crafting Table		recipe crafting_shaped×1 [betterend:end_lotus_crafting_table]; mined betterend:end_lotus_crafting_table
+item	betterend:end_lotus_door	Endlotus Door		recipe crafting_shaped×1, create:cutting×1 [betterend:end_lotus_door (+1)]	2: ars_unification:cut/fcbe/end_lotus_door, fcbe:end_lotus_door
+item	betterend:end_lotus_fence	Endlotus Fence		recipe crafting_shaped×1, create:cutting×1 [betterend:end_lotus_fence (+1)]; mined betterend:end_lotus_fence	5: alchemistry:dissolver/fences/wooden, ars_unification:cut/mekanism/sawing/fences (+3)
+item	betterend:end_lotus_gate	Endlotus Gate		recipe crafting_shaped×1 [betterend:end_lotus_gate]; mined betterend:end_lotus_gate
+item	betterend:end_lotus_hanging_sign	Hanging End Lotus Sign		recipe crafting_shaped×1 [betterend:end_lotus_hanging_sign]	2: ars_unification:cut/fcbe/end_lotus_hanging_sign, fcbe:end_lotus_hanging_sign
+item	betterend:end_lotus_ladder	Endlotus Ladder		recipe crafting_shaped×1 [betterend:end_lotus_ladder]; mined betterend:end_lotus_ladder
+item	betterend:end_lotus_log	Endlotus Log		recipe crafting_shaped×2 [betterend:end_lotus_log (+1)]; mined betterend:end_lotus_log	4: ars_unification:cut/fcbe/end_lotus_log, betterend:end_lotus_bark (+2)
+item	betterend:end_lotus_planks	Endlotus Planks		recipe ars_unification:cut×4, crafting_shapeless×1, create:cutting×1, farmersdelight:cutting×4 [ars_unification:cut/fcbe/end_lotus_door (+9)]; mined betterend:end_lotus_planks	24: betterend:end_lotus_barrel, betterend:end_lotus_bookshelf (+22)
+item	betterend:end_lotus_plate	Endlotus Pressure Plate		recipe crafting_shaped×1 [betterend:end_lotus_plate]; mined betterend:end_lotus_plate
+item	betterend:end_lotus_raft	Endlotus Raft		recipe crafting_shaped×1 [betterend:end_lotus_raft]	1: betterend:end_lotus_chest_raft
+item	betterend:end_lotus_seed	Endlotus Seed		mined betterend:end_lotus_seed
+item	betterend:end_lotus_sign	Endlotus Sign		recipe crafting_shaped×1, create:cutting×1 [betterend:end_lotus_sign (+1)]; mined betterend:end_lotus_sign	2: ars_unification:cut/fcbe/end_lotus_sign, fcbe:end_lotus_sign
+item	betterend:end_lotus_slab	Endlotus Slab		recipe crafting_shaped×1, create:cutting×1 [betterend:end_lotus_slab (+1)]; mined betterend:end_lotus_slab	7: betterend:compat/farmersdelight/end_lotus_cabinet, betterend:end_lotus_bar_stool (+5)
+item	betterend:end_lotus_stairs	Endlotus Stairs		recipe crafting_shaped×1, create:cutting×1 [betterend:end_lotus_stairs (+1)]; mined betterend:end_lotus_stairs
+item	betterend:end_lotus_stem	Endlotus Stem		mined betterend:end_lotus_stem	1: betterend:lotus_block
+item	betterend:end_lotus_stripped_bark	Stripped Endlotus Wood		recipe ars_unification:cut×1, crafting_shaped×1, farmersdelight:cutting×1 [ars_unification:cut/fcbe/end_lotus_bark (+2)]; mined betterend:end_lotus_stripped_bark	10: alloyed:item_application/bronze_casing_from_wood, alloyed:item_application/steel_casing_from_wood (+8)
+item	betterend:end_lotus_stripped_log	Stripped Endlotus Log		recipe ars_unification:cut×1, crafting_shaped×1, farmersdelight:cutting×1 [ars_unification:cut/fcbe/end_lotus_log (+2)]; mined betterend:end_lotus_stripped_log	11: alloyed:item_application/bronze_casing_from_log, alloyed:item_application/steel_casing_from_log (+9)
+item	betterend:end_lotus_taburet	End Lotus Stool		recipe crafting_shaped×1 [betterend:end_lotus_taburet]; mined betterend:end_lotus_taburet
+item	betterend:end_lotus_trapdoor	Endlotus Trapdoor		recipe crafting_shaped×1, create:cutting×1 [betterend:end_lotus_trapdoor (+1)]; mined betterend:end_lotus_trapdoor	3: ars_unification:cut/fcbe/end_lotus_trapdoor, betterend:compat/farmersdelight/end_lotus_cabinet (+1)
+item	betterend:end_lotus_wall	End Lotus Wall		recipe crafting_shaped×1 [betterend:end_lotus_wall]; mined betterend:end_lotus_wall
+item	betterend:end_moss	End Moss		mined betterend:end_moss
+item	betterend:end_moss_path	End Moss Path		mined betterend:end_moss_path
+item	betterend:end_mycelium	End Mycelium		mined betterend:end_mycelium
+item	betterend:end_mycelium_path	End Mycelium Path		mined betterend:end_mycelium_path
+item	betterend:end_stone_brick_cracked	Cracked End Stone Bricks		recipe smelting×1 [betterend:end_stone_brick_cracked_smelting]; mined betterend:end_stone_brick_cracked	5: betterend:end_stone_brick_cracked_slab, betterend:end_stone_brick_cracked_stairs (+3)
+item	betterend:end_stone_brick_cracked_slab	Cracked End Stone Brick Slab		recipe crafting_shaped×1, stonecutting×1 [betterend:end_stone_brick_cracked_slab (+1)]; mined betterend:end_stone_brick_cracked_slab
+item	betterend:end_stone_brick_cracked_stairs	Cracked End Stone Brick Stairs		recipe crafting_shaped×1, stonecutting×1 [betterend:end_stone_brick_cracked_stairs (+1)]; mined betterend:end_stone_brick_cracked_stairs
+item	betterend:end_stone_brick_cracked_wall	Cracked End Stone Brick Wall		recipe crafting_shaped×1, stonecutting×1 [betterend:end_stone_brick_cracked_wall (+1)]; mined betterend:end_stone_brick_cracked_wall
+item	betterend:end_stone_brick_weathered	Weathered End Stone Bricks		recipe crafting_shapeless×2 [betterend:end_stone_brick_weathered_from_moss (+1)]; mined betterend:end_stone_brick_weathered	5: betterend:end_stone_brick_weathered_slab, betterend:end_stone_brick_weathered_stairs (+3)
+item	betterend:end_stone_brick_weathered_slab	Weathered End Stone Brick Slab		recipe crafting_shaped×1, stonecutting×1 [betterend:end_stone_brick_weathered_slab (+1)]; mined betterend:end_stone_brick_weathered_slab
+item	betterend:end_stone_brick_weathered_stairs	Weathered End Stone Brick Stairs		recipe crafting_shaped×1, stonecutting×1 [betterend:end_stone_brick_weathered_stairs (+1)]; mined betterend:end_stone_brick_weathered_stairs
+item	betterend:end_stone_brick_weathered_wall	Weathered End Stone Brick Wall		recipe crafting_shaped×1, stonecutting×1 [betterend:end_stone_brick_weathered_wall (+1)]; mined betterend:end_stone_brick_weathered_wall
+item	betterend:end_stone_furnace	End Stone Furnace		recipe crafting_shaped×1 [betterend:end_stone_furnace]
+item	betterend:end_stone_lantern	End Stone Lantern		recipe crafting_shaped×1 [betterend:end_stone_lantern]; mined betterend:end_stone_lantern
+item	betterend:end_stone_slab	End Stone Slab		mined betterend:end_stone_slab
+item	betterend:end_stone_smelter	End Stone Smelter		recipe crafting_shaped×1 [betterend:end_stone_smelter]
+item	betterend:end_stone_stairs	End Stone Stairs		mined betterend:end_stone_stairs
+item	betterend:end_stone_stalactite	End Stone Stalactite		mined betterend:end_stone_stalactite
+item	betterend:end_stone_stalactite_cavemoss	Cave Moss Endstone Stalactite		mined betterend:end_stone_stalactite_cavemoss
+item	betterend:end_stone_wall	End Stone Wall		mined betterend:end_stone_wall
+item	betterend:ender_block	Ender Block		recipe crafting_shaped×1 [betterend:ender_perl_to_block]; mined betterend:ender_block	1: betterend:ender_block_to_perl
+item	betterend:ender_dust	Ender Dust		recipe bclib:smithing×2, create:splashing×2 [betterend:ender_pearl_to_dust (+3)]	20: advanced_ae:shatteredsingularity, ae2:network/wireless_booster (+18)
+item	betterend:ender_ore	Ender Ore		mined betterend:ender_ore
+item	betterend:ender_shard	Ender Shard		mined betterend:ender_ore; loot betterend:chests/biome, betterend:chests/chorus_forest, betterend:chests/common (+4)	2: betterend:ender_shard_to_dust, betterend:eternal_crystal
+item	betterend:endstone_dust	End Stone Dust		mined betterend:endstone_dust	1: betterend:end_glass_smelting
+item	betterend:endstone_flower_pot	End Stone Flower Pot		recipe crafting_shaped×1 [betterend:endstone_flower_pot]; mined betterend:endstone_flower_pot
+item	betterend:eternal_crystal	Eternal Crystal		recipe betterend:infusion×1 [betterend:eternal_crystal]; loot betterend:chests/end_village_bonus_loot	5: betterend:infinity_book, betterend:resonance_2_book (+3)
+item	betterend:eternal_pedestal	Eternal Pedestal		mined betterend:eternal_pedestal
+item	betterend:filalux	Filalux		mined betterend:filalux	1: betterend:filalux_lantern
+item	betterend:filalux_lantern	Filalux Lantern		recipe crafting_shaped×1 [betterend:filalux_lantern]; mined betterend:filalux_lantern
+item	betterend:filalux_wings	Filalux Wings		mined betterend:filalux_wings
+item	betterend:flamaea	Flamaea		mined betterend:flamaea
+item	betterend:flammalix	Flammalix		mined betterend:flammalix
+item	betterend:flavolite	Flavolite		mined betterend:flavolite	17: betterend:flavolite_brick_slab_stonecutting, betterend:flavolite_brick_stair_stonecutting (+15)
+item	betterend:flavolite_bricks	Flavolite Bricks		recipe crafting_shaped×1, stonecutting×1 [betterend:flavolite_bricks (+1)]; mined betterend:flavolite_bricks	8: betterend:flavolite_brick_slabs_from_flavolite_brick_stonecutting, betterend:flavolite_brick_stair_from_flavolite_brick_stonecutting (+6)
+item	betterend:flavolite_bricks_slab	Flavolite Brick Slab		recipe crafting_shaped×1, stonecutting×2 [betterend:flavolite_brick_slab_stonecutting (+2)]; mined betterend:flavolite_bricks_slab	1: betterend:flavolite_lantern
+item	betterend:flavolite_bricks_stairs	Flavolite Brick Stairs		recipe crafting_shaped×1, stonecutting×2 [betterend:flavolite_brick_stair_from_flavolite_brick_stonecutting (+2)]; mined betterend:flavolite_bricks_stairs
+item	betterend:flavolite_bricks_wall	Flavolite Brick Wall		recipe crafting_shaped×1, stonecutting×2 [betterend:flavolite_brick_wall_from_flavolite_brick_stonecutting (+2)]; mined betterend:flavolite_bricks_wall
+item	betterend:flavolite_button	Flavolite Button		recipe crafting_shapeless×1 [betterend:flavolite_button]; mined betterend:flavolite_button
+item	betterend:flavolite_flower_pot	Flavolite Flower Pot		recipe crafting_shaped×1 [betterend:flavolite_flower_pot]; mined betterend:flavolite_flower_pot
+item	betterend:flavolite_furnace	Flavolite Furnace		recipe crafting_shaped×1 [betterend:flavolite_furnace]
+item	betterend:flavolite_lantern	Flavolite Lantern		recipe crafting_shaped×1 [betterend:flavolite_lantern]; mined betterend:flavolite_lantern
+item	betterend:flavolite_pedestal	Flavolite Pedestal		recipe crafting_shaped×1 [betterend:flavolite_pedestal]; mined betterend:flavolite_pedestal
+item	betterend:flavolite_pillar	Flavolite Pillar		recipe crafting_shaped×1, stonecutting×1 [betterend:flavolite_pillar (+1)]; mined betterend:flavolite_pillar	1: betterend:flavolite_pedestal
+item	betterend:flavolite_plate	Flavolite Pressure Plate		recipe crafting_shaped×1 [betterend:flavolite_pressure_plate]; mined betterend:flavolite_plate
+item	betterend:flavolite_polished	Polished Flavolite		recipe crafting_shaped×1, stonecutting×1 [betterend:flavolite_polished (+1)]; mined betterend:flavolite_polished	2: betterend:flavolite_tiles, betterend:runed_flavolite
+item	betterend:flavolite_runed	Runed Flavolite		recipe betterend:infusion×1 [betterend:runed_flavolite]; mined betterend:flavolite_runed; loot betterend:chests/biome, betterend:chests/chorus_forest, betterend:chests/common (+4)
+item	betterend:flavolite_runed_eternal	Eternal Runed Flavolite		mined betterend:flavolite_runed_eternal; loot betterend:chests/end_village_bonus_loot
+item	betterend:flavolite_slab	Flavolite Slab		recipe crafting_shaped×1, stonecutting×1 [betterend:flavolite_slab (+1)]; mined betterend:flavolite_slab	3: betterend:flavolite_lantern, betterend:flavolite_pedestal (+1)
+item	betterend:flavolite_stairs	Flavolite Stairs		recipe crafting_shaped×1, stonecutting×1 [betterend:flavolite_stairs (+1)]; mined betterend:flavolite_stairs
+item	betterend:flavolite_tiles	Flavolite Tiles		recipe crafting_shaped×1, stonecutting×1 [betterend:flavolite_tiles (+1)]; mined betterend:flavolite_tiles
+item	betterend:flavolite_wall	Flavolite Wall		recipe crafting_shaped×1, stonecutting×1 [betterend:flavolite_wall (+1)]; mined betterend:flavolite_wall
+item	betterend:fracturn	Fracturn		mined betterend:fracturn
+item	betterend:gelatine	Gelatine		loot betterend:entities/cubozoa, betterend:gameplay/fishing/junk	6: betterend:blossom_berry_jelly, betterend:blossom_berry_jelly_potion (+4)
+item	betterend:globulagus	Globulagus		mined betterend:globulagus
+item	betterend:glowing_bulb	Glowing Bulb		mined betterend:bulb_vine	3: betterend:iron_bulb_lantern, betterend:terminite_bulb_lantern (+1)
+item	betterend:glowing_pillar_leaves	Glowing Pillar Leaves		mined betterend:glowing_pillar_leaves
+item	betterend:glowing_pillar_luminophor	Glowing Pillar Luminophor		mined betterend:glowing_pillar_luminophor
+item	betterend:glowing_pillar_seed	Glowing Pillar Seed		mined betterend:glowing_pillar_leaves, betterend:glowing_pillar_seed
+item	betterend:gold_chandelier	Gold Chandelier		recipe crafting_shaped×1 [betterend:gold_chandelier]; mined betterend:gold_chandelier
+item	betterend:golden_hammer	Golden Smith Hammer	durability 32, attack_damage +4.5 mainhand, attack_speed -3.4 mainhand, attack_knockback +0.3 mainhand, epicfight:stamina -4.5 mainhand, epicfight_poise:poise_damage +300 mainhand, epicfight_poise:stance_damage +15 mainhand	recipe crafting_shaped×1 [betterend:golden_hammer]
+item	betterend:granite_lantern	Granite Lantern		recipe crafting_shaped×1 [betterend:granite_lantern]; mined betterend:granite_lantern
+item	betterend:granite_pedestal	Granite Pedestal		recipe crafting_shaped×1 [betterend:granite_pedestal]; mined betterend:granite_pedestal
+item	betterend:handle_attachment_smithing_template	Smithing Template		recipe crafting_shaped×1 [betterend:copy_handle_attachment]; loot betterend:chests/biome, betterend:chests/chorus_forest, betterend:chests/end_village_template_loot	11: betterend:copy_handle_attachment, betterend:terminite_axe (+9)
+item	betterend:helix_tree_bar_stool	Helix Tree Bar Stool		recipe crafting_shaped×1 [betterend:helix_tree_bar_stool]; mined betterend:helix_tree_bar_stool
+item	betterend:helix_tree_bark	Helix Tree Wood		recipe crafting_shaped×1 [betterend:helix_tree_bark]; mined betterend:helix_tree_bark	4: ars_unification:cut/fcbe/helix_tree_bark, betterend:helix_tree_log (+2)
+item	betterend:helix_tree_barrel	Helix Tree Barrel		recipe crafting_shaped×1 [betterend:helix_tree_barrel]; mined betterend:helix_tree_barrel	21: create:crafting/kinetics/fluid_tank, create:crafting/kinetics/item_vault (+19)
+item	betterend:helix_tree_boat	Helix Tree Boat		recipe crafting_shaped×1 [betterend:helix_tree_boat]	1: betterend:helix_tree_chest_boat
+item	betterend:helix_tree_bookshelf	Helix Tree Bookshelf		recipe crafting_shaped×1 [betterend:helix_tree_bookshelf]; mined betterend:helix_tree_bookshelf	12: akashictome:tome, apothic_enchanting:beeshelf (+10)
+item	betterend:helix_tree_button	Helix Tree Button		recipe crafting_shapeless×1, create:cutting×1 [betterend:helix_tree_button (+1)]; mined betterend:helix_tree_button
+item	betterend:helix_tree_cabinet	Helix Tree Cabinet		recipe crafting_shaped×1 [betterend:compat/farmersdelight/helix_tree_cabinet]; mined betterend:helix_tree_cabinet
+item	betterend:helix_tree_chair	Helix Tree Chair		recipe crafting_shaped×1 [betterend:helix_tree_chair]; mined betterend:helix_tree_chair
+item	betterend:helix_tree_chest	Helix Tree Chest		recipe crafting_shaped×1 [betterend:helix_tree_chest]; mined betterend:helix_tree_chest	188: ae2:network/blocks/cell_workbench, ae2:tools/network_tool (+186)
+item	betterend:helix_tree_chest_boat	Helix Tree Chest Boat		recipe crafting_shapeless×1 [betterend:helix_tree_chest_boat]
+item	betterend:helix_tree_chiseled_bookshelf	Helix Tree Chiseled Bookshelf		recipe crafting_shaped×1 [betterend:helix_tree_chiseled_bookshelf]; mined betterend:helix_tree_chiseled_bookshelf
+item	betterend:helix_tree_composter	Helix Tree Composter		recipe crafting_shaped×1 [betterend:helix_tree_composter]; mined betterend:helix_tree_composter
+item	betterend:helix_tree_crafting_table	Helix Tree Crafting Table		recipe crafting_shaped×1 [betterend:helix_tree_crafting_table]; mined betterend:helix_tree_crafting_table
+item	betterend:helix_tree_door	Helix Tree Door		recipe crafting_shaped×1, create:cutting×1 [betterend:helix_tree_door (+1)]	2: ars_unification:cut/fcbe/helix_tree_door, fcbe:helix_tree_door
+item	betterend:helix_tree_fence	Helix Tree Fence		recipe crafting_shaped×1, create:cutting×1 [betterend:helix_tree_fence (+1)]; mined betterend:helix_tree_fence	5: alchemistry:dissolver/fences/wooden, ars_unification:cut/mekanism/sawing/fences (+3)
+item	betterend:helix_tree_gate	Helix Tree Gate		recipe crafting_shaped×1 [betterend:helix_tree_gate]; mined betterend:helix_tree_gate
+item	betterend:helix_tree_hanging_sign	Hanging Helix Tree Sign		recipe crafting_shaped×1 [betterend:helix_tree_hanging_sign]	2: ars_unification:cut/fcbe/helix_tree_hanging_sign, fcbe:helix_tree_hanging_sign
+item	betterend:helix_tree_ladder	Helix Tree Ladder		recipe crafting_shaped×1 [betterend:helix_tree_ladder]; mined betterend:helix_tree_ladder
+item	betterend:helix_tree_leaves	Helix Tree Leaves		mined betterend:helix_tree_leaves	1: create_shimmer:mixing/shimmer_from_glowing_berries
+item	betterend:helix_tree_log	Helix Tree Log		recipe crafting_shaped×1 [betterend:helix_tree_log]; mined betterend:helix_tree_log	4: ars_unification:cut/fcbe/helix_tree_log, betterend:helix_tree_bark (+2)
+item	betterend:helix_tree_planks	Helix Tree Planks		recipe ars_unification:cut×4, crafting_shapeless×1, create:cutting×1, farmersdelight:cutting×4 [ars_unification:cut/fcbe/helix_tree_door (+9)]; mined betterend:helix_tree_planks	24: betterend:helix_tree_barrel, betterend:helix_tree_boat (+22)
+item	betterend:helix_tree_plate	Helix Tree Pressure Plate		recipe crafting_shaped×1 [betterend:helix_tree_plate]; mined betterend:helix_tree_plate
+item	betterend:helix_tree_sapling	Helix Tree Sapling		mined betterend:helix_tree_sapling	2: ars_unification:crush/oritech/pulverizer/biobasic, create_shimmer:mixing/shimmer_from_glowing_berries
+item	betterend:helix_tree_sign	Helix Tree Sign		recipe crafting_shaped×1, create:cutting×1 [betterend:helix_tree_sign (+1)]; mined betterend:helix_tree_sign	2: ars_unification:cut/fcbe/helix_tree_sign, fcbe:helix_tree_sign
+item	betterend:helix_tree_slab	Helix Tree Slab		recipe crafting_shaped×1, create:cutting×1 [betterend:helix_tree_slab (+1)]; mined betterend:helix_tree_slab	7: betterend:compat/farmersdelight/helix_tree_cabinet, betterend:helix_tree_bar_stool (+5)
+item	betterend:helix_tree_stairs	Helix Tree Stairs		recipe crafting_shaped×1, create:cutting×1 [betterend:helix_tree_stairs (+1)]; mined betterend:helix_tree_stairs
+item	betterend:helix_tree_stripped_bark	Stripped Helix Tree Wood		recipe ars_unification:cut×1, crafting_shaped×1, farmersdelight:cutting×1 [ars_unification:cut/fcbe/helix_tree_bark (+2)]; mined betterend:helix_tree_stripped_bark	10: alloyed:item_application/bronze_casing_from_wood, alloyed:item_application/steel_casing_from_wood (+8)
+item	betterend:helix_tree_stripped_log	Stripped Helix Tree Log		recipe ars_unification:cut×1, crafting_shaped×1, farmersdelight:cutting×1 [ars_unification:cut/fcbe/helix_tree_log (+2)]; mined betterend:helix_tree_stripped_log	11: alloyed:item_application/bronze_casing_from_log, alloyed:item_application/steel_casing_from_log (+9)
+item	betterend:helix_tree_taburet	Helix Tree Stool		recipe crafting_shaped×1 [betterend:helix_tree_taburet]; mined betterend:helix_tree_taburet
+item	betterend:helix_tree_trapdoor	Helix Tree Trapdoor		recipe crafting_shaped×1, create:cutting×1 [betterend:helix_tree_trapdoor (+1)]; mined betterend:helix_tree_trapdoor	3: ars_unification:cut/fcbe/helix_tree_trapdoor, betterend:compat/farmersdelight/helix_tree_cabinet (+1)
+item	betterend:helix_tree_wall	Helix Tree Wall		recipe crafting_shaped×1 [betterend:helix_tree_wall]; mined betterend:helix_tree_wall
+item	betterend:hydralux_petal	Hydralux Petal		loot betterend:gameplay/fishing/junk	3: betterend:enchanted_petal, betterend:petal_block (+1)
+item	betterend:hydralux_petal_block	Hydralux Petal Block		recipe crafting_shaped×1 [betterend:petal_block]; mined betterend:hydralux_petal_block	16: betterend:hydralux_petal_block_black, betterend:hydralux_petal_block_blue (+14)
+item	betterend:hydralux_petal_block_black	Black Petal Block		recipe crafting_shaped×1 [betterend:hydralux_petal_block_black]; mined betterend:hydralux_petal_block_black
+item	betterend:hydralux_petal_block_blue	Blue Petal Block		recipe crafting_shaped×1 [betterend:hydralux_petal_block_blue]; mined betterend:hydralux_petal_block_blue
+item	betterend:hydralux_petal_block_brown	Brown Petal Block		recipe crafting_shaped×1 [betterend:hydralux_petal_block_brown]; mined betterend:hydralux_petal_block_brown
+item	betterend:hydralux_petal_block_cyan	Cyan Petal Block		recipe crafting_shaped×1 [betterend:hydralux_petal_block_cyan]; mined betterend:hydralux_petal_block_cyan
+item	betterend:hydralux_petal_block_gray	Gray Petal Block		recipe crafting_shaped×1 [betterend:hydralux_petal_block_gray]; mined betterend:hydralux_petal_block_gray
+item	betterend:hydralux_petal_block_green	Green Petal Block		recipe crafting_shaped×1 [betterend:hydralux_petal_block_green]; mined betterend:hydralux_petal_block_green
+item	betterend:hydralux_petal_block_light_blue	Light Blue Petal Block		recipe crafting_shaped×1 [betterend:hydralux_petal_block_light_blue]; mined betterend:hydralux_petal_block_light_blue
+item	betterend:hydralux_petal_block_light_gray	Light Gray Petal Block		recipe crafting_shaped×1 [betterend:hydralux_petal_block_light_gray]; mined betterend:hydralux_petal_block_light_gray
+item	betterend:hydralux_petal_block_lime	Lime Petal Block		recipe crafting_shaped×1 [betterend:hydralux_petal_block_lime]; mined betterend:hydralux_petal_block_lime
+item	betterend:hydralux_petal_block_magenta	Magenta Petal Block		recipe crafting_shaped×1 [betterend:hydralux_petal_block_magenta]; mined betterend:hydralux_petal_block_magenta
+item	betterend:hydralux_petal_block_orange	Orange Petal Block		recipe crafting_shaped×1 [betterend:hydralux_petal_block_orange]; mined betterend:hydralux_petal_block_orange
+item	betterend:hydralux_petal_block_pink	Pink Petal Block		recipe crafting_shaped×1 [betterend:hydralux_petal_block_pink]; mined betterend:hydralux_petal_block_pink
+item	betterend:hydralux_petal_block_purple	Purple Petal Block		recipe crafting_shaped×1 [betterend:hydralux_petal_block_purple]; mined betterend:hydralux_petal_block_purple
+item	betterend:hydralux_petal_block_red	Red Petal Block		recipe crafting_shaped×1 [betterend:hydralux_petal_block_red]; mined betterend:hydralux_petal_block_red
+item	betterend:hydralux_petal_block_white	White Petal Block		recipe crafting_shaped×1 [betterend:hydralux_petal_block_white]; mined betterend:hydralux_petal_block_white
+item	betterend:hydralux_petal_block_yellow	Yellow Petal Block		recipe crafting_shaped×1 [betterend:hydralux_petal_block_yellow]; mined betterend:hydralux_petal_block_yellow
+item	betterend:hydralux_sapling	Hydralux Sapling		mined betterend:hydralux_sapling	2: ars_unification:crush/oritech/pulverizer/biobasic, create_shimmer:mixing/shimmer_from_glowing_berries
+item	betterend:hydrothermal_vent	Hydrothermal Vent		mined betterend:hydrothermal_vent
+item	betterend:inflexia	Inflexia		mined betterend:inflexia
+item	betterend:infusion_pedestal	Infusion Pedestal		recipe crafting_shaped×1 [betterend:infusion_pedestal]; mined betterend:infusion_pedestal
+item	betterend:iron_bulb_lantern	Iron Bulb Lantern		recipe crafting_shaped×1 [betterend:iron_bulb_lantern]; mined betterend:iron_bulb_lantern	16: betterend:iron_bulb_lantern_black, betterend:iron_bulb_lantern_blue (+14)
+item	betterend:iron_bulb_lantern_black	Black Iron Bulb Lantern		recipe crafting_shapeless×1 [betterend:iron_bulb_lantern_black]; mined betterend:iron_bulb_lantern_black
+item	betterend:iron_bulb_lantern_blue	Blue Iron Bulb Lantern		recipe crafting_shapeless×1 [betterend:iron_bulb_lantern_blue]; mined betterend:iron_bulb_lantern_blue
+item	betterend:iron_bulb_lantern_brown	Brown Iron Bulb Lantern		recipe crafting_shapeless×1 [betterend:iron_bulb_lantern_brown]; mined betterend:iron_bulb_lantern_brown
+item	betterend:iron_bulb_lantern_cyan	Cyan Iron Bulb Lantern		recipe crafting_shapeless×1 [betterend:iron_bulb_lantern_cyan]; mined betterend:iron_bulb_lantern_cyan
+item	betterend:iron_bulb_lantern_gray	Gray Iron Bulb Lantern		recipe crafting_shapeless×1 [betterend:iron_bulb_lantern_gray]; mined betterend:iron_bulb_lantern_gray
+item	betterend:iron_bulb_lantern_green	Green Iron Bulb Lantern		recipe crafting_shapeless×1 [betterend:iron_bulb_lantern_green]; mined betterend:iron_bulb_lantern_green
+item	betterend:iron_bulb_lantern_light_blue	Light Blue Iron Bulb Lantern		recipe crafting_shapeless×1 [betterend:iron_bulb_lantern_light_blue]; mined betterend:iron_bulb_lantern_light_blue
+item	betterend:iron_bulb_lantern_light_gray	Light Gray Iron Bulb Lantern		recipe crafting_shapeless×1 [betterend:iron_bulb_lantern_light_gray]; mined betterend:iron_bulb_lantern_light_gray
+item	betterend:iron_bulb_lantern_lime	Lime Iron Bulb Lantern		recipe crafting_shapeless×1 [betterend:iron_bulb_lantern_lime]; mined betterend:iron_bulb_lantern_lime
+item	betterend:iron_bulb_lantern_magenta	Magenta Iron Bulb Lantern		recipe crafting_shapeless×1 [betterend:iron_bulb_lantern_magenta]; mined betterend:iron_bulb_lantern_magenta
+item	betterend:iron_bulb_lantern_orange	Orange Iron Bulb Lantern		recipe crafting_shapeless×1 [betterend:iron_bulb_lantern_orange]; mined betterend:iron_bulb_lantern_orange
+item	betterend:iron_bulb_lantern_pink	Pink Iron Bulb Lantern		recipe crafting_shapeless×1 [betterend:iron_bulb_lantern_pink]; mined betterend:iron_bulb_lantern_pink
+item	betterend:iron_bulb_lantern_purple	Purple Iron Bulb Lantern		recipe crafting_shapeless×1 [betterend:iron_bulb_lantern_purple]; mined betterend:iron_bulb_lantern_purple
+item	betterend:iron_bulb_lantern_red	Red Iron Bulb Lantern		recipe crafting_shapeless×1 [betterend:iron_bulb_lantern_red]; mined betterend:iron_bulb_lantern_red
+item	betterend:iron_bulb_lantern_white	White Iron Bulb Lantern		recipe crafting_shapeless×1 [betterend:iron_bulb_lantern_white]; mined betterend:iron_bulb_lantern_white
+item	betterend:iron_bulb_lantern_yellow	Yellow Iron Bulb Lantern		recipe crafting_shapeless×1 [betterend:iron_bulb_lantern_yellow]; mined betterend:iron_bulb_lantern_yellow
+item	betterend:iron_chandelier	Iron Chandelier		recipe crafting_shaped×1 [betterend:iron_chandelier]; mined betterend:iron_chandelier
+item	betterend:iron_hammer	Iron Smith Hammer	durability 250, attack_damage +7 mainhand, attack_speed -3.2 mainhand, attack_knockback +0.2 mainhand, epicfight:stamina -4.5 mainhand, epicfight_poise:poise_damage +300 mainhand, epicfight_poise:stance_damage +15 mainhand	recipe crafting_shaped×1 [betterend:iron_hammer]
+item	betterend:jellyshroom_bar_stool	Jellyshroom Bar Stool		recipe crafting_shaped×1 [betterend:jellyshroom_bar_stool]; mined betterend:jellyshroom_bar_stool
+item	betterend:jellyshroom_bark	Jellyshroom Wood		recipe crafting_shaped×1 [betterend:jellyshroom_bark]; mined betterend:jellyshroom_bark	4: ars_unification:cut/fcbe/jellyshroom_bark, betterend:jellyshroom_log (+2)
+item	betterend:jellyshroom_barrel	Jellyshroom Barrel		recipe crafting_shaped×1 [betterend:jellyshroom_barrel]; mined betterend:jellyshroom_barrel	21: create:crafting/kinetics/fluid_tank, create:crafting/kinetics/item_vault (+19)
+item	betterend:jellyshroom_boat	Jellyshroom Boat		recipe crafting_shaped×1 [betterend:jellyshroom_boat]	1: betterend:jellyshroom_chest_boat
+item	betterend:jellyshroom_bookshelf	Jellyshroom Bookshelf		recipe crafting_shaped×1 [betterend:jellyshroom_bookshelf]; mined betterend:jellyshroom_bookshelf	12: akashictome:tome, apothic_enchanting:beeshelf (+10)
+item	betterend:jellyshroom_button	Jellyshroom Button		recipe crafting_shapeless×1, create:cutting×1 [betterend:jellyshroom_button (+1)]; mined betterend:jellyshroom_button
+item	betterend:jellyshroom_cabinet	Jellyshroom Cabinet		recipe crafting_shaped×1 [betterend:compat/farmersdelight/jellyshroom_cabinet]; mined betterend:jellyshroom_cabinet
+item	betterend:jellyshroom_cap_purple	Purple Jellyshroom Cap			1: betterend:slime_ball_smelting
+item	betterend:jellyshroom_chair	Jellyshroom Chair		recipe crafting_shaped×1 [betterend:jellyshroom_chair]; mined betterend:jellyshroom_chair
+item	betterend:jellyshroom_chest	Jellyshroom Chest		recipe crafting_shaped×1 [betterend:jellyshroom_chest]; mined betterend:jellyshroom_chest	188: ae2:network/blocks/cell_workbench, ae2:tools/network_tool (+186)
+item	betterend:jellyshroom_chest_boat	Jellyshroom Chest Boat		recipe crafting_shapeless×1 [betterend:jellyshroom_chest_boat]
+item	betterend:jellyshroom_chiseled_bookshelf	Jellyshroom Chiseled Bookshelf		recipe crafting_shaped×1 [betterend:jellyshroom_chiseled_bookshelf]; mined betterend:jellyshroom_chiseled_bookshelf
+item	betterend:jellyshroom_composter	Jellyshroom Composter		recipe crafting_shaped×1 [betterend:jellyshroom_composter]; mined betterend:jellyshroom_composter
+item	betterend:jellyshroom_crafting_table	Jellyshroom Crafting Table		recipe crafting_shaped×1 [betterend:jellyshroom_crafting_table]; mined betterend:jellyshroom_crafting_table
+item	betterend:jellyshroom_door	Jellyshroom Door		recipe crafting_shaped×1, create:cutting×1 [betterend:jellyshroom_door (+1)]	2: ars_unification:cut/fcbe/jellyshroom_door, fcbe:jellyshroom_door
+item	betterend:jellyshroom_fence	Jellyshroom Fence		recipe crafting_shaped×1, create:cutting×1 [betterend:jellyshroom_fence (+1)]; mined betterend:jellyshroom_fence	5: alchemistry:dissolver/fences/wooden, ars_unification:cut/mekanism/sawing/fences (+3)
+item	betterend:jellyshroom_gate	Jellyshroom Gate		recipe crafting_shaped×1 [betterend:jellyshroom_gate]; mined betterend:jellyshroom_gate
+item	betterend:jellyshroom_hanging_sign	Hanging Jellyshroom Sign		recipe crafting_shaped×1 [betterend:jellyshroom_hanging_sign]	2: ars_unification:cut/fcbe/jellyshroom_hanging_sign, fcbe:jellyshroom_hanging_sign
+item	betterend:jellyshroom_ladder	Jellyshroom Ladder		recipe crafting_shaped×1 [betterend:jellyshroom_ladder]; mined betterend:jellyshroom_ladder
+item	betterend:jellyshroom_log	Jellyshroom Log		recipe crafting_shaped×1 [betterend:jellyshroom_log]; mined betterend:jellyshroom_log	5: ars_unification:cut/fcbe/jellyshroom_log, betterend:jellyshroom_bark (+3)
+item	betterend:jellyshroom_planks	Jellyshroom Planks		recipe ars_unification:cut×4, crafting_shapeless×1, create:cutting×1, farmersdelight:cutting×4 [ars_unification:cut/fcbe/jellyshroom_door (+9)]; mined betterend:jellyshroom_planks	24: betterend:jellyshroom_barrel, betterend:jellyshroom_boat (+22)
+item	betterend:jellyshroom_plate	Jellyshroom Pressure Plate		recipe crafting_shaped×1 [betterend:jellyshroom_plate]; mined betterend:jellyshroom_plate
+item	betterend:jellyshroom_sign	Jellyshroom Sign		recipe crafting_shaped×1, create:cutting×1 [betterend:jellyshroom_sign (+1)]; mined betterend:jellyshroom_sign	2: ars_unification:cut/fcbe/jellyshroom_sign, fcbe:jellyshroom_sign
+item	betterend:jellyshroom_slab	Jellyshroom Slab		recipe crafting_shaped×1, create:cutting×1 [betterend:jellyshroom_slab (+1)]; mined betterend:jellyshroom_slab	7: betterend:compat/farmersdelight/jellyshroom_cabinet, betterend:jellyshroom_bar_stool (+5)
+item	betterend:jellyshroom_stairs	Jellyshroom Stairs		recipe crafting_shaped×1, create:cutting×1 [betterend:jellyshroom_stairs (+1)]; mined betterend:jellyshroom_stairs
+item	betterend:jellyshroom_stripped_bark	Stripped Jellyshroom Wood		recipe ars_unification:cut×1, crafting_shaped×1, farmersdelight:cutting×1 [ars_unification:cut/fcbe/jellyshroom_bark (+2)]; mined betterend:jellyshroom_stripped_bark	10: alloyed:item_application/bronze_casing_from_wood, alloyed:item_application/steel_casing_from_wood (+8)
+item	betterend:jellyshroom_stripped_log	Stripped Jellyshroom Log		recipe ars_unification:cut×1, crafting_shaped×1, farmersdelight:cutting×1 [ars_unification:cut/fcbe/jellyshroom_log (+2)]; mined betterend:jellyshroom_stripped_log	11: alloyed:item_application/bronze_casing_from_log, alloyed:item_application/steel_casing_from_log (+9)
+item	betterend:jellyshroom_taburet	Jellyshroom Stool		recipe crafting_shaped×1 [betterend:jellyshroom_taburet]; mined betterend:jellyshroom_taburet
+item	betterend:jellyshroom_trapdoor	Jellyshroom Trapdoor		recipe crafting_shaped×1, create:cutting×1 [betterend:jellyshroom_trapdoor (+1)]; mined betterend:jellyshroom_trapdoor	3: ars_unification:cut/fcbe/jellyshroom_trapdoor, betterend:compat/farmersdelight/jellyshroom_cabinet (+1)
+item	betterend:jellyshroom_wall	Jellyshroom Wall		recipe crafting_shaped×1 [betterend:jellyshroom_wall]; mined betterend:jellyshroom_wall
+item	betterend:jungle_fern	Jungle Fern		mined betterend:jungle_fern
+item	betterend:jungle_grass	Jungle Grass		mined betterend:jungle_grass
+item	betterend:jungle_moss	Jungle Moss		mined betterend:jungle_moss
+item	betterend:jungle_moss_path	Jungle Moss Path		mined betterend:jungle_moss_path
+item	betterend:jungle_vine	Jungle Vine		mined betterend:jungle_vine
+item	betterend:lacugrove_bar_stool	Lacugrove Bar Stool		recipe crafting_shaped×1 [betterend:lacugrove_bar_stool]; mined betterend:lacugrove_bar_stool
+item	betterend:lacugrove_bark	Lacugrove Wood		recipe crafting_shaped×1 [betterend:lacugrove_bark]; mined betterend:lacugrove_bark	4: ars_unification:cut/fcbe/lacugrove_bark, betterend:lacugrove_log (+2)
+item	betterend:lacugrove_barrel	Lacugrove Barrel		recipe crafting_shaped×1 [betterend:lacugrove_barrel]; mined betterend:lacugrove_barrel	21: create:crafting/kinetics/fluid_tank, create:crafting/kinetics/item_vault (+19)
+item	betterend:lacugrove_boat	Lacugrove Boat		recipe crafting_shaped×1 [betterend:lacugrove_boat]	1: betterend:lacugrove_chest_boat
+item	betterend:lacugrove_bookshelf	Lacugrove Bookshelf		recipe crafting_shaped×1 [betterend:lacugrove_bookshelf]; mined betterend:lacugrove_bookshelf	12: akashictome:tome, apothic_enchanting:beeshelf (+10)
+item	betterend:lacugrove_button	Lacugrove Button		recipe crafting_shapeless×1, create:cutting×1 [betterend:lacugrove_button (+1)]; mined betterend:lacugrove_button
+item	betterend:lacugrove_cabinet	Lacugrove Cabinet		recipe crafting_shaped×1 [betterend:compat/farmersdelight/lacugrove_cabinet]; mined betterend:lacugrove_cabinet
+item	betterend:lacugrove_chair	Lacugrove Chair		recipe crafting_shaped×1 [betterend:lacugrove_chair]; mined betterend:lacugrove_chair
+item	betterend:lacugrove_chest	Lacugrove Chest		recipe crafting_shaped×1 [betterend:lacugrove_chest]; mined betterend:lacugrove_chest	188: ae2:network/blocks/cell_workbench, ae2:tools/network_tool (+186)
+item	betterend:lacugrove_chest_boat	Lacugrove Chest Boat		recipe crafting_shapeless×1 [betterend:lacugrove_chest_boat]
+item	betterend:lacugrove_chiseled_bookshelf	Lacugrove Chiseled Bookshelf		recipe crafting_shaped×1 [betterend:lacugrove_chiseled_bookshelf]; mined betterend:lacugrove_chiseled_bookshelf
+item	betterend:lacugrove_composter	Lacugrove Composter		recipe crafting_shaped×1 [betterend:lacugrove_composter]; mined betterend:lacugrove_composter
+item	betterend:lacugrove_crafting_table	Lacugrove Crafting Table		recipe crafting_shaped×1 [betterend:lacugrove_crafting_table]; mined betterend:lacugrove_crafting_table
+item	betterend:lacugrove_door	Lacugrove Door		recipe crafting_shaped×1, create:cutting×1 [betterend:lacugrove_door (+1)]	2: ars_unification:cut/fcbe/lacugrove_door, fcbe:lacugrove_door
+item	betterend:lacugrove_fence	Lacugrove Fence		recipe crafting_shaped×1, create:cutting×1 [betterend:lacugrove_fence (+1)]; mined betterend:lacugrove_fence	5: alchemistry:dissolver/fences/wooden, ars_unification:cut/mekanism/sawing/fences (+3)
+item	betterend:lacugrove_gate	Lacugrove Gate		recipe crafting_shaped×1 [betterend:lacugrove_gate]; mined betterend:lacugrove_gate
+item	betterend:lacugrove_hanging_sign	Hanging Lacugrove Sign		recipe crafting_shaped×1 [betterend:lacugrove_hanging_sign]	2: ars_unification:cut/fcbe/lacugrove_hanging_sign, fcbe:lacugrove_hanging_sign
+item	betterend:lacugrove_ladder	Lacugrove Ladder		recipe crafting_shaped×1 [betterend:lacugrove_ladder]; mined betterend:lacugrove_ladder
+item	betterend:lacugrove_leaves	Lacugrove Leaves		mined betterend:lacugrove_leaves	1: create_shimmer:mixing/shimmer_from_glowing_berries
+item	betterend:lacugrove_log	Lacugrove Log		recipe crafting_shaped×1 [betterend:lacugrove_log]; mined betterend:lacugrove_log	4: ars_unification:cut/fcbe/lacugrove_log, betterend:lacugrove_bark (+2)
+item	betterend:lacugrove_planks	Lacugrove Planks		recipe ars_unification:cut×4, crafting_shapeless×1, create:cutting×1, farmersdelight:cutting×4 [ars_unification:cut/fcbe/lacugrove_door (+9)]; mined betterend:lacugrove_planks	24: betterend:lacugrove_barrel, betterend:lacugrove_boat (+22)
+item	betterend:lacugrove_plate	Lacugrove Pressure Plate		recipe crafting_shaped×1 [betterend:lacugrove_plate]; mined betterend:lacugrove_plate
+item	betterend:lacugrove_sapling	Lacugrove Sapling		mined betterend:lacugrove_leaves, betterend:lacugrove_sapling	2: ars_unification:crush/oritech/pulverizer/biobasic, create_shimmer:mixing/shimmer_from_glowing_berries
+item	betterend:lacugrove_sign	Lacugrove Sign		recipe crafting_shaped×1, create:cutting×1 [betterend:lacugrove_sign (+1)]; mined betterend:lacugrove_sign	2: ars_unification:cut/fcbe/lacugrove_sign, fcbe:lacugrove_sign
+item	betterend:lacugrove_slab	Lacugrove Slab		recipe crafting_shaped×1, create:cutting×1 [betterend:lacugrove_slab (+1)]; mined betterend:lacugrove_slab	7: betterend:compat/farmersdelight/lacugrove_cabinet, betterend:lacugrove_bar_stool (+5)
+item	betterend:lacugrove_stairs	Lacugrove Stairs		recipe crafting_shaped×1, create:cutting×1 [betterend:lacugrove_stairs (+1)]; mined betterend:lacugrove_stairs
+item	betterend:lacugrove_stripped_bark	Stripped Lacugrove Wood		recipe ars_unification:cut×1, crafting_shaped×1, farmersdelight:cutting×1 [ars_unification:cut/fcbe/lacugrove_bark (+2)]; mined betterend:lacugrove_stripped_bark	10: alloyed:item_application/bronze_casing_from_wood, alloyed:item_application/steel_casing_from_wood (+8)
+item	betterend:lacugrove_stripped_log	Stripped Lacugrove Log		recipe ars_unification:cut×1, crafting_shaped×1, farmersdelight:cutting×1 [ars_unification:cut/fcbe/lacugrove_log (+2)]; mined betterend:lacugrove_stripped_log	11: alloyed:item_application/bronze_casing_from_log, alloyed:item_application/steel_casing_from_log (+9)
+item	betterend:lacugrove_taburet	Lacugrove Stool		recipe crafting_shaped×1 [betterend:lacugrove_taburet]; mined betterend:lacugrove_taburet
+item	betterend:lacugrove_trapdoor	Lacugrove Trapdoor		recipe crafting_shaped×1, create:cutting×1 [betterend:lacugrove_trapdoor (+1)]; mined betterend:lacugrove_trapdoor	3: ars_unification:cut/fcbe/lacugrove_trapdoor, betterend:compat/farmersdelight/lacugrove_cabinet (+1)
+item	betterend:lacugrove_wall	Lacugrove Wall		recipe crafting_shaped×1 [betterend:lacugrove_wall]; mined betterend:lacugrove_wall
+item	betterend:lamellarium	Lamellarium		mined betterend:lamellarium
+item	betterend:lanceleaf_seed	Lanceleaf Seed		mined betterend:lanceleaf_seed
+item	betterend:leather_handle_attachment_smithing_template	Smithing Template		recipe crafting_shaped×1 [betterend:copy_leather_handle_attachment]; loot betterend:chests/end_village_bonus_loot, betterend:chests/end_village_template_loot	6: betterend:aeternium_axe, betterend:aeternium_hammer (+4)
+item	betterend:leather_stripe	Leather Stripe		recipe crafting_shapeless×1 [betterend:leather_to_stripes]	2: betterend:leather_wrapped_stick, betterend:stripes_to_leather
+item	betterend:leather_wrapped_stick	Leather Wrapped Stick		recipe crafting_shapeless×1 [betterend:leather_wrapped_stick]; loot betterend:chests/end_village_loot, betterend:chests/end_village_template_loot	6: betterend:aeternium_axe, betterend:aeternium_hammer (+4)
+item	betterend:lucernia_bar_stool	Lucernia Bar Stool		recipe crafting_shaped×1 [betterend:lucernia_bar_stool]; mined betterend:lucernia_bar_stool
+item	betterend:lucernia_bark	Lucernia Wood		recipe crafting_shaped×1 [betterend:lucernia_bark]; mined betterend:lucernia_bark	4: ars_unification:cut/fcbe/lucernia_bark, betterend:lucernia_log (+2)
+item	betterend:lucernia_barrel	Lucernia Barrel		recipe crafting_shaped×1 [betterend:lucernia_barrel]; mined betterend:lucernia_barrel	21: create:crafting/kinetics/fluid_tank, create:crafting/kinetics/item_vault (+19)
+item	betterend:lucernia_boat	Lucernia Boat		recipe crafting_shaped×1 [betterend:lucernia_boat]	1: betterend:lucernia_chest_boat
+item	betterend:lucernia_bookshelf	Lucernia Bookshelf		recipe crafting_shaped×1 [betterend:lucernia_bookshelf]; mined betterend:lucernia_bookshelf	12: akashictome:tome, apothic_enchanting:beeshelf (+10)
+item	betterend:lucernia_button	Lucernia Button		recipe crafting_shapeless×1, create:cutting×1 [betterend:lucernia_button (+1)]; mined betterend:lucernia_button
+item	betterend:lucernia_cabinet	Lucernia Cabinet		recipe crafting_shaped×1 [betterend:compat/farmersdelight/lucernia_cabinet]; mined betterend:lucernia_cabinet
+item	betterend:lucernia_chair	Lucernia Chair		recipe crafting_shaped×1 [betterend:lucernia_chair]; mined betterend:lucernia_chair
+item	betterend:lucernia_chest	Lucernia Chest		recipe crafting_shaped×1 [betterend:lucernia_chest]; mined betterend:lucernia_chest	188: ae2:network/blocks/cell_workbench, ae2:tools/network_tool (+186)
+item	betterend:lucernia_chest_boat	Lucernia Chest Boat		recipe crafting_shapeless×1 [betterend:lucernia_chest_boat]
+item	betterend:lucernia_chiseled_bookshelf	Lucernia Chiseled Bookshelf		recipe crafting_shaped×1 [betterend:lucernia_chiseled_bookshelf]; mined betterend:lucernia_chiseled_bookshelf
+item	betterend:lucernia_composter	Lucernia Composter		recipe crafting_shaped×1 [betterend:lucernia_composter]; mined betterend:lucernia_composter
+item	betterend:lucernia_crafting_table	Lucernia Crafting Table		recipe crafting_shaped×1 [betterend:lucernia_crafting_table]; mined betterend:lucernia_crafting_table
+item	betterend:lucernia_door	Lucernia Door		recipe crafting_shaped×1, create:cutting×1 [betterend:lucernia_door (+1)]	2: ars_unification:cut/fcbe/lucernia_door, fcbe:lucernia_door
+item	betterend:lucernia_fence	Lucernia Fence		recipe crafting_shaped×1, create:cutting×1 [betterend:lucernia_fence (+1)]; mined betterend:lucernia_fence	5: alchemistry:dissolver/fences/wooden, ars_unification:cut/mekanism/sawing/fences (+3)
+item	betterend:lucernia_gate	Lucernia Gate		recipe crafting_shaped×1 [betterend:lucernia_gate]; mined betterend:lucernia_gate
+item	betterend:lucernia_hanging_sign	Hanging Lucernia Sign		recipe crafting_shaped×1 [betterend:lucernia_hanging_sign]	2: ars_unification:cut/fcbe/lucernia_hanging_sign, fcbe:lucernia_hanging_sign
+item	betterend:lucernia_jellyshroom_hanging_sign	Hanging Jelly-Lucernia Sign		recipe crafting_shaped×1 [betterend:lucernia_jellyshroom_hanging_sign]
+item	betterend:lucernia_ladder	Lucernia Ladder		recipe crafting_shaped×1 [betterend:lucernia_ladder]; mined betterend:lucernia_ladder
+item	betterend:lucernia_leaves	Lucernia Leaves		mined betterend:lucernia_leaves	1: create_shimmer:mixing/shimmer_from_glowing_berries
+item	betterend:lucernia_log	Lucernia Log		recipe crafting_shaped×1 [betterend:lucernia_log]; mined betterend:lucernia_log	4: ars_unification:cut/fcbe/lucernia_log, betterend:lucernia_bark (+2)
+item	betterend:lucernia_outer_leaves	Lucernia Outer Leaves		mined betterend:lucernia_outer_leaves
+item	betterend:lucernia_planks	Lucernia Planks		recipe ars_unification:cut×4, crafting_shapeless×1, create:cutting×1, farmersdelight:cutting×4 [ars_unification:cut/fcbe/lucernia_door (+9)]; mined betterend:lucernia_planks; loot betterend:chests/biome, betterend:chests/lantern_woods	24: betterend:lucernia_barrel, betterend:lucernia_boat (+22)
+item	betterend:lucernia_plate	Lucernia Pressure Plate		recipe crafting_shaped×1 [betterend:lucernia_plate]; mined betterend:lucernia_plate
+item	betterend:lucernia_sapling	Lucernia Sapling		mined betterend:lucernia_leaves, betterend:lucernia_outer_leaves (+1); loot betterend:chests/biome, betterend:chests/lantern_woods	2: ars_unification:crush/oritech/pulverizer/biobasic, create_shimmer:mixing/shimmer_from_glowing_berries
+item	betterend:lucernia_sign	Lucernia Sign		recipe crafting_shaped×1, create:cutting×1 [betterend:lucernia_sign (+1)]; mined betterend:lucernia_sign	2: ars_unification:cut/fcbe/lucernia_sign, fcbe:lucernia_sign
+item	betterend:lucernia_slab	Lucernia Slab		recipe crafting_shaped×1, create:cutting×1 [betterend:lucernia_slab (+1)]; mined betterend:lucernia_slab	7: betterend:compat/farmersdelight/lucernia_cabinet, betterend:lucernia_bar_stool (+5)
+item	betterend:lucernia_stairs	Lucernia Stairs		recipe crafting_shaped×1, create:cutting×1 [betterend:lucernia_stairs (+1)]; mined betterend:lucernia_stairs
+item	betterend:lucernia_stripped_bark	Stripped Lucernia Wood		recipe ars_unification:cut×1, crafting_shaped×1, farmersdelight:cutting×1 [ars_unification:cut/fcbe/lucernia_bark (+2)]; mined betterend:lucernia_stripped_bark	10: alloyed:item_application/bronze_casing_from_wood, alloyed:item_application/steel_casing_from_wood (+8)
+item	betterend:lucernia_stripped_log	Stripped Lucernia Log		recipe ars_unification:cut×1, crafting_shaped×1, farmersdelight:cutting×1 [ars_unification:cut/fcbe/lucernia_log (+2)]; mined betterend:lucernia_stripped_log	12: alloyed:item_application/bronze_casing_from_log, alloyed:item_application/steel_casing_from_log (+10)
+item	betterend:lucernia_taburet	Lucernia Stool		recipe crafting_shaped×1 [betterend:lucernia_taburet]; mined betterend:lucernia_taburet
+item	betterend:lucernia_trapdoor	Lucernia Trapdoor		recipe crafting_shaped×1, create:cutting×1 [betterend:lucernia_trapdoor (+1)]; mined betterend:lucernia_trapdoor	3: ars_unification:cut/fcbe/lucernia_trapdoor, betterend:compat/farmersdelight/lucernia_cabinet (+1)
+item	betterend:lucernia_wall	Lucernia Wall		recipe crafting_shaped×1 [betterend:lucernia_wall]; mined betterend:lucernia_wall
+item	betterend:lumecorn_rod	Lumecorn Rod			4: betterend:gold_chandelier, betterend:iron_chandelier (+2)
+item	betterend:lumecorn_seed	Lumecorn Seed		mined betterend:lumecorn_seed
+item	betterend:lutebus	Lutebus		mined betterend:lutebus
+item	betterend:magnula	Magnula		mined betterend:magnula
+item	betterend:menger_sponge	Menger Sponge		recipe smelting×1 [betterend:menger_sponge_smelting]; mined betterend:menger_sponge; loot betterend:gameplay/fishing/treasure
+item	betterend:menger_sponge_wet	Wet Menger Sponge		mined betterend:menger_sponge_wet	1: betterend:menger_sponge_smelting
+item	betterend:missing_tile	Missing Tile		recipe crafting_shaped×1 [betterend:missing_tile]; mined betterend:missing_tile
+item	betterend:mossy_dragon_bone	Mossy Dragon Bone		mined betterend:mossy_dragon_bone
+item	betterend:mossy_glowshroom_bar_stool	Mossy Glowshroom Bar Stool		recipe crafting_shaped×1 [betterend:mossy_glowshroom_bar_stool]; mined betterend:mossy_glowshroom_bar_stool
+item	betterend:mossy_glowshroom_bark	Mossy Glowshroom Wood		recipe crafting_shaped×1 [betterend:mossy_glowshroom_bark]; mined betterend:mossy_glowshroom_bark	4: ars_unification:cut/fcbe/mossy_glowshroom_bark, betterend:mossy_glowshroom_log (+2)
+item	betterend:mossy_glowshroom_barrel	Mossy Glowshroom Barrel		recipe crafting_shaped×1 [betterend:mossy_glowshroom_barrel]; mined betterend:mossy_glowshroom_barrel	21: create:crafting/kinetics/fluid_tank, create:crafting/kinetics/item_vault (+19)
+item	betterend:mossy_glowshroom_boat	Mossy Glowshroom Boat		recipe crafting_shaped×1 [betterend:mossy_glowshroom_boat]	1: betterend:mossy_glowshroom_chest_boat
+item	betterend:mossy_glowshroom_bookshelf	Mossy Glowshroom Bookshelf		recipe crafting_shaped×1 [betterend:mossy_glowshroom_bookshelf]; mined betterend:mossy_glowshroom_bookshelf	12: akashictome:tome, apothic_enchanting:beeshelf (+10)
+item	betterend:mossy_glowshroom_button	Mossy Glowshroom Button		recipe crafting_shapeless×1, create:cutting×1 [betterend:mossy_glowshroom_button (+1)]; mined betterend:mossy_glowshroom_button
+item	betterend:mossy_glowshroom_cabinet	Mossy Glowshroom Cabinet		recipe crafting_shaped×1 [betterend:compat/farmersdelight/mossy_glowshroom_cabinet]; mined betterend:mossy_glowshroom_cabinet
+item	betterend:mossy_glowshroom_cap	Mossy Glowshroom Cap		mined betterend:mossy_glowshroom_cap
+item	betterend:mossy_glowshroom_chair	Mossy Glowshroom Chair		recipe crafting_shaped×1 [betterend:mossy_glowshroom_chair]; mined betterend:mossy_glowshroom_chair
+item	betterend:mossy_glowshroom_chest	Mossy Glowshroom Chest		recipe crafting_shaped×1 [betterend:mossy_glowshroom_chest]; mined betterend:mossy_glowshroom_chest	188: ae2:network/blocks/cell_workbench, ae2:tools/network_tool (+186)
+item	betterend:mossy_glowshroom_chest_boat	Mossy Glowshroom Chest Boat		recipe crafting_shapeless×1 [betterend:mossy_glowshroom_chest_boat]
+item	betterend:mossy_glowshroom_chiseled_bookshelf	Mossy Glowshroom Chiseled Bookshelf		recipe crafting_shaped×1 [betterend:mossy_glowshroom_chiseled_bookshelf]; mined betterend:mossy_glowshroom_chiseled_bookshelf
+item	betterend:mossy_glowshroom_composter	Mossy Glowshroom Composter		recipe crafting_shaped×1 [betterend:mossy_glowshroom_composter]; mined betterend:mossy_glowshroom_composter
+item	betterend:mossy_glowshroom_crafting_table	Mossy Glowshroom Crafting Table		recipe crafting_shaped×1 [betterend:mossy_glowshroom_crafting_table]; mined betterend:mossy_glowshroom_crafting_table
+item	betterend:mossy_glowshroom_door	Mossy Glowshroom Door		recipe crafting_shaped×1, create:cutting×1 [betterend:mossy_glowshroom_door (+1)]	2: ars_unification:cut/fcbe/mossy_glowshroom_door, fcbe:mossy_glowshroom_door
+item	betterend:mossy_glowshroom_fence	Mossy Glowshroom Fence		recipe crafting_shaped×1, create:cutting×1 [betterend:mossy_glowshroom_fence (+1)]; mined betterend:mossy_glowshroom_fence	5: alchemistry:dissolver/fences/wooden, ars_unification:cut/mekanism/sawing/fences (+3)
+item	betterend:mossy_glowshroom_fur	Mossy Glowshroom Fur		mined betterend:mossy_glowshroom_fur
+item	betterend:mossy_glowshroom_gate	Mossy Glowshroom Gate		recipe crafting_shaped×1 [betterend:mossy_glowshroom_gate]; mined betterend:mossy_glowshroom_gate
+item	betterend:mossy_glowshroom_hanging_sign	Hanging Mossy Glowshroom Sign		recipe crafting_shaped×1 [betterend:mossy_glowshroom_hanging_sign]	2: ars_unification:cut/fcbe/mossy_glowshroom_hanging_sign, fcbe:mossy_glowshroom_hanging_sign
+item	betterend:mossy_glowshroom_hymenophore	Mossy Glowshroom Hymenophore		mined betterend:mossy_glowshroom_hymenophore
+item	betterend:mossy_glowshroom_ladder	Mossy Glowshroom Ladder		recipe crafting_shaped×1 [betterend:mossy_glowshroom_ladder]; mined betterend:mossy_glowshroom_ladder
+item	betterend:mossy_glowshroom_log	Mossy Glowshroom Log		recipe crafting_shaped×1 [betterend:mossy_glowshroom_log]; mined betterend:mossy_glowshroom_log	4: ars_unification:cut/fcbe/mossy_glowshroom_log, betterend:mossy_glowshroom_bark (+2)
+item	betterend:mossy_glowshroom_planks	Mossy Glowshroom Planks		recipe ars_unification:cut×4, crafting_shapeless×1, create:cutting×1, farmersdelight:cutting×4 [ars_unification:cut/fcbe/mossy_glowshroom_door (+9)]; mined betterend:mossy_glowshroom_planks; loot betterend:chests/biome, betterend:chests/foggy_mushroomland	24: betterend:mossy_glowshroom_barrel, betterend:mossy_glowshroom_boat (+22)
+item	betterend:mossy_glowshroom_plate	Mossy Glowshroom Pressure Plate		recipe crafting_shaped×1 [betterend:mossy_glowshroom_plate]; mined betterend:mossy_glowshroom_plate
+item	betterend:mossy_glowshroom_sapling	Mossy Glowshroom Sapling		mined betterend:mossy_glowshroom_fur, betterend:mossy_glowshroom_sapling; loot betterend:chests/biome, betterend:chests/foggy_mushroomland	2: ars_unification:crush/oritech/pulverizer/biobasic, create_shimmer:mixing/shimmer_from_glowing_berries
+item	betterend:mossy_glowshroom_sign	Mossy Glowshroom Sign		recipe crafting_shaped×1, create:cutting×1 [betterend:mossy_glowshroom_sign (+1)]; mined betterend:mossy_glowshroom_sign	2: ars_unification:cut/fcbe/mossy_glowshroom_sign, fcbe:mossy_glowshroom_sign
+item	betterend:mossy_glowshroom_slab	Mossy Glowshroom Slab		recipe crafting_shaped×1, create:cutting×1 [betterend:mossy_glowshroom_slab (+1)]; mined betterend:mossy_glowshroom_slab	7: betterend:compat/farmersdelight/mossy_glowshroom_cabinet, betterend:mossy_glowshroom_bar_stool (+5)
+item	betterend:mossy_glowshroom_stairs	Mossy Glowshroom Stairs		recipe crafting_shaped×1, create:cutting×1 [betterend:mossy_glowshroom_stairs (+1)]; mined betterend:mossy_glowshroom_stairs
+item	betterend:mossy_glowshroom_stripped_bark	Stripped Mossy Glowshroom Wood		recipe ars_unification:cut×1, crafting_shaped×1, farmersdelight:cutting×1 [ars_unification:cut/fcbe/mossy_glowshroom_bark (+2)]; mined betterend:mossy_glowshroom_stripped_bark	10: alloyed:item_application/bronze_casing_from_wood, alloyed:item_application/steel_casing_from_wood (+8)
+item	betterend:mossy_glowshroom_stripped_log	Stripped Mossy Glowshroom Log		recipe ars_unification:cut×1, crafting_shaped×1, farmersdelight:cutting×1 [ars_unification:cut/fcbe/mossy_glowshroom_log (+2)]; mined betterend:mossy_glowshroom_stripped_log	11: alloyed:item_application/bronze_casing_from_log, alloyed:item_application/steel_casing_from_log (+9)
+item	betterend:mossy_glowshroom_taburet	Mossy Glowshroom Stool		recipe crafting_shaped×1 [betterend:mossy_glowshroom_taburet]; mined betterend:mossy_glowshroom_taburet
+item	betterend:mossy_glowshroom_trapdoor	Mossy Glowshroom Trapdoor		recipe crafting_shaped×1, create:cutting×1 [betterend:mossy_glowshroom_trapdoor (+1)]; mined betterend:mossy_glowshroom_trapdoor	3: ars_unification:cut/fcbe/mossy_glowshroom_trapdoor, betterend:compat/farmersdelight/mossy_glowshroom_cabinet (+1)
+item	betterend:mossy_glowshroom_wall	Mossy Glowshroom Wall		recipe crafting_shaped×1 [betterend:mossy_glowshroom_wall]; mined betterend:mossy_glowshroom_wall
+item	betterend:mossy_obsidian	Mossy Obsidian		mined betterend:mossy_obsidian
+item	betterend:murkweed	Murkweed		mined betterend:murkweed
+item	betterend:music_disc_ender_hollow	Music Disc		loot betterend:chests/biome, betterend:chests/chorus_forest, betterend:chests/common (+10)	6: ars_technica:blank_disc, eternal_starlight:ether_conversion/music_disc (+4)
+item	betterend:music_disc_endseeker	Music Disc		loot betterend:chests/biome, betterend:chests/chorus_forest, betterend:chests/common (+10)	6: ars_technica:blank_disc, eternal_starlight:ether_conversion/music_disc (+4)
+item	betterend:music_disc_eo_dracona	Music Disc		loot betterend:chests/biome, betterend:chests/chorus_forest, betterend:chests/common (+10)	6: ars_technica:blank_disc, eternal_starlight:ether_conversion/music_disc (+4)
+item	betterend:music_disc_grasping_at_stars	Music Disc		loot betterend:chests/biome, betterend:chests/chorus_forest, betterend:chests/common (+10)	6: ars_technica:blank_disc, eternal_starlight:ether_conversion/music_disc (+4)
+item	betterend:music_disc_moonlit_undercurrents	Music Disc		loot betterend:chests/biome, betterend:chests/chorus_forest, betterend:chests/common (+10)	6: ars_technica:blank_disc, eternal_starlight:ether_conversion/music_disc (+4)
+item	betterend:music_disc_strange_and_alien	Music Disc		loot betterend:chests/biome, betterend:chests/chorus_forest, betterend:chests/common (+10)	6: ars_technica:blank_disc, eternal_starlight:ether_conversion/music_disc (+4)
+item	betterend:needlegrass	Needlegrass		mined betterend:needlegrass	1: betterend:needlegrass_stick
+item	betterend:neon_cactus	Neon Cactus		mined betterend:neon_cactus	1: betterend:neon_cactus_block
+item	betterend:neon_cactus_block	Neon Cactus Block		recipe crafting_shaped×1 [betterend:neon_cactus_block]; mined betterend:neon_cactus_block	2: betterend:neon_cactus_block_slab, betterend:neon_cactus_block_stairs
+item	betterend:neon_cactus_slab	Neon Cactus Slab		recipe crafting_shaped×1 [betterend:neon_cactus_block_slab]; mined betterend:neon_cactus_slab
+item	betterend:neon_cactus_stairs	Neon Cactus Stairs		recipe crafting_shaped×1 [betterend:neon_cactus_block_stairs]; mined betterend:neon_cactus_stairs
+item	betterend:netherite_hammer	Netherite Smith Hammer	durability 2031, attack_damage +9 mainhand, attack_speed -3 mainhand, attack_knockback +0.2 mainhand, epicfight:stamina -3 mainhand, epicfight_poise:poise_damage +200 mainhand, epicfight_poise:stance_damage +10 mainhand	recipe smithing_transform×1 [betterend:netherite_hammer]
+item	betterend:netherite_upgrade_smithing_template	Smithing Template		recipe crafting_shaped×1 [betterend:copy_netherite_upgrade]; loot betterend:chests/end_village_template_loot	2: betterend:copy_netherite_upgrade, betterend:netherite_hammer
+item	betterend:orango	Orango		mined betterend:orango
+item	betterend:pallidium_full	Pallidium (Full Cover)		mined betterend:pallidium_full
+item	betterend:pallidium_heavy	Pallidium (Heavy Cover)		mined betterend:pallidium_heavy
+item	betterend:pallidium_thin	Pallidium (Thin Cover)		mined betterend:pallidium_thin
+item	betterend:pallidium_tiny	Pallidium (Tiny Cover)		mined betterend:pallidium_tiny
+item	betterend:pink_moss	Pink Moss		mined betterend:pink_moss
+item	betterend:pink_moss_path	Pink Moss Path		mined betterend:pink_moss_path
+item	betterend:plate_upgrade_smithing_template	Smithing Template		recipe crafting_shaped×1 [betterend:copy_plate_upgrade]; loot betterend:chests/end_village_bonus_loot, betterend:chests/end_village_loot, betterend:chests/end_village_template_loot	5: betterend:aeternium_boots, betterend:aeternium_chestplate (+3)
+item	betterend:pond_anemone	Pond Anemone		mined betterend:pond_anemone
+item	betterend:purple_polypore	Purple Polypore		mined betterend:purple_polypore	3: ars_unification:cut/fcbe/purple_polypore, betterend:purple_polypore_dye (+1)
+item	betterend:purpur_lantern	Purpur Lantern		recipe crafting_shaped×1 [betterend:purpur_lantern]; mined betterend:purpur_lantern
+item	betterend:purpur_pedestal	Purpur Pedestal		recipe crafting_shaped×1 [betterend:purpur_pedestal]; mined betterend:purpur_pedestal
+item	betterend:pythadendron_bar_stool	Pythadendron Bar Stool		recipe crafting_shaped×1 [betterend:pythadendron_bar_stool]; mined betterend:pythadendron_bar_stool
+item	betterend:pythadendron_bark	Pythadendron Wood		recipe crafting_shaped×1 [betterend:pythadendron_bark]; mined betterend:pythadendron_bark	4: ars_unification:cut/fcbe/pythadendron_bark, betterend:pythadendron_log (+2)
+item	betterend:pythadendron_barrel	Pythadendron Barrel		recipe crafting_shaped×1 [betterend:pythadendron_barrel]; mined betterend:pythadendron_barrel	21: create:crafting/kinetics/fluid_tank, create:crafting/kinetics/item_vault (+19)
+item	betterend:pythadendron_boat	Pythadendron Boat		recipe crafting_shaped×1 [betterend:pythadendron_boat]	1: betterend:pythadendron_chest_boat
+item	betterend:pythadendron_bookshelf	Pythadendron Bookshelf		recipe crafting_shaped×1 [betterend:pythadendron_bookshelf]; mined betterend:pythadendron_bookshelf	12: akashictome:tome, apothic_enchanting:beeshelf (+10)
+item	betterend:pythadendron_button	Pythadendron Button		recipe crafting_shapeless×1, create:cutting×1 [betterend:pythadendron_button (+1)]; mined betterend:pythadendron_button
+item	betterend:pythadendron_cabinet	Pythadendron Cabinet		recipe crafting_shaped×1 [betterend:compat/farmersdelight/pythadendron_cabinet]; mined betterend:pythadendron_cabinet
+item	betterend:pythadendron_chair	Pythadendron Chair		recipe crafting_shaped×1 [betterend:pythadendron_chair]; mined betterend:pythadendron_chair
+item	betterend:pythadendron_chest	Pythadendron Chest		recipe crafting_shaped×1 [betterend:pythadendron_chest]; mined betterend:pythadendron_chest	188: ae2:network/blocks/cell_workbench, ae2:tools/network_tool (+186)
+item	betterend:pythadendron_chest_boat	Pythadendron Chest Boat		recipe crafting_shapeless×1 [betterend:pythadendron_chest_boat]
+item	betterend:pythadendron_chiseled_bookshelf	Pythadendron Chiseled Bookshelf		recipe crafting_shaped×1 [betterend:pythadendron_chiseled_bookshelf]; mined betterend:pythadendron_chiseled_bookshelf
+item	betterend:pythadendron_composter	Pythadendron Composter		recipe crafting_shaped×1 [betterend:pythadendron_composter]; mined betterend:pythadendron_composter
+item	betterend:pythadendron_crafting_table	Pythadendron Crafting Table		recipe crafting_shaped×1 [betterend:pythadendron_crafting_table]; mined betterend:pythadendron_crafting_table
+item	betterend:pythadendron_door	Pythadendron Door		recipe crafting_shaped×1, create:cutting×1 [betterend:pythadendron_door (+1)]	2: ars_unification:cut/fcbe/pythadendron_door, fcbe:pythadendron_door
+item	betterend:pythadendron_fence	Pythadendron Fence		recipe crafting_shaped×1, create:cutting×1 [betterend:pythadendron_fence (+1)]; mined betterend:pythadendron_fence	5: alchemistry:dissolver/fences/wooden, ars_unification:cut/mekanism/sawing/fences (+3)
+item	betterend:pythadendron_gate	Pythadendron Gate		recipe crafting_shaped×1 [betterend:pythadendron_gate]; mined betterend:pythadendron_gate
+item	betterend:pythadendron_hanging_sign	Hanging Pythadendron Sign		recipe crafting_shaped×1 [betterend:pythadendron_hanging_sign]	2: ars_unification:cut/fcbe/pythadendron_hanging_sign, fcbe:pythadendron_hanging_sign
+item	betterend:pythadendron_ladder	Pythadendron Ladder		recipe crafting_shaped×1 [betterend:pythadendron_ladder]; mined betterend:pythadendron_ladder
+item	betterend:pythadendron_leaves	Pythadendron Leaves		mined betterend:pythadendron_leaves	1: create_shimmer:mixing/shimmer_from_glowing_berries
+item	betterend:pythadendron_log	Pythadendron Log		recipe crafting_shaped×1 [betterend:pythadendron_log]; mined betterend:pythadendron_log	4: ars_unification:cut/fcbe/pythadendron_log, betterend:pythadendron_bark (+2)
+item	betterend:pythadendron_planks	Pythadendron Planks		recipe ars_unification:cut×4, crafting_shapeless×1, create:cutting×1, farmersdelight:cutting×4 [ars_unification:cut/fcbe/pythadendron_door (+9)]; mined betterend:pythadendron_planks; loot betterend:chests/biome, betterend:chests/chorus_forest	24: betterend:pythadendron_barrel, betterend:pythadendron_boat (+22)
+item	betterend:pythadendron_plate	Pythadendron Pressure Plate		recipe crafting_shaped×1 [betterend:pythadendron_plate]; mined betterend:pythadendron_plate
+item	betterend:pythadendron_sapling	Pythadendron Sapling		mined betterend:pythadendron_leaves, betterend:pythadendron_sapling; loot betterend:chests/biome, betterend:chests/chorus_forest	2: ars_unification:crush/oritech/pulverizer/biobasic, create_shimmer:mixing/shimmer_from_glowing_berries
+item	betterend:pythadendron_sign	Pythadendron Sign		recipe crafting_shaped×1, create:cutting×1 [betterend:pythadendron_sign (+1)]; mined betterend:pythadendron_sign	2: ars_unification:cut/fcbe/pythadendron_sign, fcbe:pythadendron_sign
+item	betterend:pythadendron_slab	Pythadendron Slab		recipe crafting_shaped×1, create:cutting×1 [betterend:pythadendron_slab (+1)]; mined betterend:pythadendron_slab	7: betterend:compat/farmersdelight/pythadendron_cabinet, betterend:pythadendron_bar_stool (+5)
+item	betterend:pythadendron_stairs	Pythadendron Stairs		recipe crafting_shaped×1, create:cutting×1 [betterend:pythadendron_stairs (+1)]; mined betterend:pythadendron_stairs
+item	betterend:pythadendron_stripped_bark	Stripped Pythadendron Wood		recipe ars_unification:cut×1, crafting_shaped×1, farmersdelight:cutting×1 [ars_unification:cut/fcbe/pythadendron_bark (+2)]; mined betterend:pythadendron_stripped_bark	10: alloyed:item_application/bronze_casing_from_wood, alloyed:item_application/steel_casing_from_wood (+8)
+item	betterend:pythadendron_stripped_log	Stripped Pythadendron Log		recipe ars_unification:cut×1, crafting_shaped×1, farmersdelight:cutting×1 [ars_unification:cut/fcbe/pythadendron_log (+2)]; mined betterend:pythadendron_stripped_log	11: alloyed:item_application/bronze_casing_from_log, alloyed:item_application/steel_casing_from_log (+9)
+item	betterend:pythadendron_taburet	Pythadendron Stool		recipe crafting_shaped×1 [betterend:pythadendron_taburet]; mined betterend:pythadendron_taburet
+item	betterend:pythadendron_trapdoor	Pythadendron Trapdoor		recipe crafting_shaped×1, create:cutting×1 [betterend:pythadendron_trapdoor (+1)]; mined betterend:pythadendron_trapdoor	3: ars_unification:cut/fcbe/pythadendron_trapdoor, betterend:compat/farmersdelight/pythadendron_cabinet (+1)
+item	betterend:pythadendron_wall	Pythadendron Wall		recipe crafting_shaped×1 [betterend:pythadendron_wall]; mined betterend:pythadendron_wall
+item	betterend:quartz_lantern	Quartz Lantern		recipe crafting_shaped×1 [betterend:quartz_lantern]; mined betterend:quartz_lantern
+item	betterend:quartz_pedestal	Quartz Pedestal		recipe crafting_shaped×1 [betterend:quartz_pedestal]; mined betterend:quartz_pedestal
+item	betterend:raw_amber	Raw Amber		mined betterend:amber_ore	1: betterend:amber_gem
+item	betterend:respawn_obelisk	Respawn Obelisk		recipe crafting_shaped×1 [betterend:respawn_obelisk]; mined betterend:respawn_obelisk
+item	betterend:rubinea	Rubinea		mined betterend:rubinea
+item	betterend:ruscus	Ruscus		mined betterend:ruscus
+item	betterend:rutiscus	Rutiscus		mined betterend:rutiscus
+item	betterend:rutiscus_path	Rutiscus Path		mined betterend:rutiscus_path
+item	betterend:salteago	Salteago		mined betterend:salteago
+item	betterend:sandy_jadestone	Sandy Jadestone		mined betterend:sandy_jadestone	17: betterend:sandy_jadestone_brick_slab_stonecutting, betterend:sandy_jadestone_brick_stair_stonecutting (+15)
+item	betterend:sandy_jadestone_bricks	Sandy Jadestone Bricks		recipe crafting_shaped×1, stonecutting×1 [betterend:sandy_jadestone_bricks (+1)]; mined betterend:sandy_jadestone_bricks	8: betterend:sandy_jadestone_brick_slabs_from_sandy_jadestone_brick_stonecutting, betterend:sandy_jadestone_brick_stair_from_sandy_jadestone_brick_stonecutting (+6)
+item	betterend:sandy_jadestone_bricks_slab	Sandy Jadestone Brick Slab		recipe crafting_shaped×1, stonecutting×2 [betterend:sandy_jadestone_brick_slab_stonecutting (+2)]; mined betterend:sandy_jadestone_bricks_slab	1: betterend:sandy_jadestone_lantern
+item	betterend:sandy_jadestone_bricks_stairs	Sandy Jadestone Brick Stairs		recipe crafting_shaped×1, stonecutting×2 [betterend:sandy_jadestone_brick_stair_from_sandy_jadestone_brick_stonecutting (+2)]; mined betterend:sandy_jadestone_bricks_stairs
+item	betterend:sandy_jadestone_bricks_wall	Sandy Jadestone Brick Wall		recipe crafting_shaped×1, stonecutting×2 [betterend:sandy_jadestone_brick_wall_from_sandy_jadestone_brick_stonecutting (+2)]; mined betterend:sandy_jadestone_bricks_wall
+item	betterend:sandy_jadestone_button	Sandy Jadestone Button		recipe crafting_shapeless×1 [betterend:sandy_jadestone_button]; mined betterend:sandy_jadestone_button
+item	betterend:sandy_jadestone_flower_pot	Sandy Jadestone Flower Pot		recipe crafting_shaped×1 [betterend:sandy_jadestone_flower_pot]; mined betterend:sandy_jadestone_flower_pot
+item	betterend:sandy_jadestone_furnace	Sandy Jadestone Furnace		recipe crafting_shaped×1 [betterend:sandy_jadestone_furnace]
+item	betterend:sandy_jadestone_lantern	Sandy Jadestone Lantern		recipe crafting_shaped×1 [betterend:sandy_jadestone_lantern]; mined betterend:sandy_jadestone_lantern
+item	betterend:sandy_jadestone_pedestal	Sandy Jadestone Pedestal		recipe crafting_shaped×1 [betterend:sandy_jadestone_pedestal]; mined betterend:sandy_jadestone_pedestal
+item	betterend:sandy_jadestone_pillar	Sandy Jadestone Pillar		recipe crafting_shaped×1, stonecutting×1 [betterend:sandy_jadestone_pillar (+1)]; mined betterend:sandy_jadestone_pillar	1: betterend:sandy_jadestone_pedestal
+item	betterend:sandy_jadestone_plate	Sandy Jadestone Pressure Plate		recipe crafting_shaped×1 [betterend:sandy_jadestone_pressure_plate]; mined betterend:sandy_jadestone_plate
+item	betterend:sandy_jadestone_polished	Sandy Jadestone Polished		recipe crafting_shaped×1, stonecutting×1 [betterend:sandy_jadestone_polished (+1)]; mined betterend:sandy_jadestone_polished	1: betterend:sandy_jadestone_tiles
+item	betterend:sandy_jadestone_slab	Sandy Jadestone Slab		recipe crafting_shaped×1, stonecutting×1 [betterend:sandy_jadestone_slab (+1)]; mined betterend:sandy_jadestone_slab	3: betterend:sandy_jadestone_lantern, betterend:sandy_jadestone_pedestal (+1)
+item	betterend:sandy_jadestone_stairs	Sandy Jadestone Stairs		recipe crafting_shaped×1, stonecutting×1 [betterend:sandy_jadestone_stairs (+1)]; mined betterend:sandy_jadestone_stairs
+item	betterend:sandy_jadestone_tiles	Sandy Jadestone Tiles		recipe crafting_shaped×1, stonecutting×1 [betterend:sandy_jadestone_tiles (+1)]; mined betterend:sandy_jadestone_tiles
+item	betterend:sandy_jadestone_wall	Sandy Jadestone Wall		recipe crafting_shaped×1, stonecutting×1 [betterend:sandy_jadestone_wall (+1)]; mined betterend:sandy_jadestone_wall
+item	betterend:sangnum	Sangnum		mined betterend:sangnum
+item	betterend:sangnum_path	Sangnum Path		mined betterend:sangnum_path
+item	betterend:shadow_berry	Shadow Berry Seeds		recipe crafting_shapeless×1 [betterend:shadow_berry_seeds]; mined betterend:shadow_berry; loot betterend:chests/biome, betterend:chests/shadow_forest
+item	betterend:shadow_berry_cooked	Shadow Berry Cooked	nutrition 6, saturation 8.4	recipe campfire_cooking×2, smelting×1 [betterend:end_berry_campfire (+2)]; loot betterend:chests/end_village_loot, betterend:chests/end_village_template_loot	2: betterend:shadow_berry_jelly, betterend:shadow_berry_jelly_potion
+item	betterend:shadow_berry_jelly	Shadow Berry Jelly	nutrition 6, saturation 9.6	recipe crafting_shapeless×2 [betterend:shadow_berry_jelly (+1)]
+item	betterend:shadow_berry_raw	Shadow Berry	nutrition 4, saturation 4	mined betterend:shadow_berry; loot betterend:chests/biome, betterend:chests/shadow_forest	5: betterend:cave_pumpkin_pie, betterend:end_berry_campfire (+3)
+item	betterend:shadow_grass	Shadow Grass		mined betterend:shadow_grass
+item	betterend:shadow_grass_path	Shadow Grass Path		mined betterend:shadow_grass_path
+item	betterend:shadow_plant	Shadow Plant		mined betterend:shadow_plant	3: ars_unification:cut/fcbe/shadow_plant, betterend:shadow_plant_dye (+1)
+item	betterend:silk_fiber	Silk Fiber		loot betterend:entities/silk_moth	1: betterend:fiber_string
+item	betterend:silk_moth_hive	Silk Moth Hive		recipe crafting_shaped×1 [betterend:silk_moth_hive]; mined betterend:silk_moth_hive
+item	betterend:silk_moth_matrix	Silk Moth Matrix			1: betterend:silk_moth_hive
+item	betterend:silk_moth_nest	Silk Moth Nest		mined betterend:silk_moth_nest
+item	betterend:small_amaranita_mushroom	Small Amaranita Mushroom		recipe crafting_shapeless×1 [betterend:small_amaranita_mushroom]; mined betterend:amaranita_fur, betterend:small_amaranita_mushroom
+item	betterend:small_jellyshroom	Small Jellyshroom		mined betterend:small_jellyshroom; loot betterend:chests/biome, betterend:chests/umbrella_jungle
+item	betterend:smaragdant_crystal	Smaragdant Crystal		recipe crafting_shaped×1 [betterend:smaragdant_crystal]; mined betterend:smaragdant_crystal	6: ars_unification:cut/fcbe/smaragdant_crystal, betterend:smaragdant_crystal_bricks (+4)
+item	betterend:smaragdant_crystal_bricks	Smaragdant Bricks		recipe crafting_shaped×1 [betterend:smaragdant_crystal_bricks]; mined betterend:smaragdant_crystal_bricks	4: betterend:smaragdant_crystal_bricks_slab, betterend:smaragdant_crystal_bricks_stairs (+2)
+item	betterend:smaragdant_crystal_bricks_slab	Smaragdant Brick Slab		recipe crafting_shaped×1 [betterend:smaragdant_crystal_bricks_slab]; mined betterend:smaragdant_crystal_bricks_slab
+item	betterend:smaragdant_crystal_bricks_stairs	Smaragdant Brick Stairs		recipe crafting_shaped×1 [betterend:smaragdant_crystal_bricks_stairs]; mined betterend:smaragdant_crystal_bricks_stairs
+item	betterend:smaragdant_crystal_bricks_wall	Smaragdant Brick Wall		recipe crafting_shaped×1 [betterend:smaragdant_crystal_bricks_wall]; mined betterend:smaragdant_crystal_bricks_wall
+item	betterend:smaragdant_crystal_pedestal	Smaragdant Pedestal		recipe crafting_shaped×1 [betterend:smaragdant_crystal_pedestal]; mined betterend:smaragdant_crystal_pedestal
+item	betterend:smaragdant_crystal_pillar	Smaragdant Pillar		recipe crafting_shaped×1 [betterend:smaragdant_crystal_pillar]; mined betterend:smaragdant_crystal_pillar	1: betterend:smaragdant_crystal_pedestal
+item	betterend:smaragdant_crystal_polished	Polished Smaragdant		recipe crafting_shaped×1 [betterend:smaragdant_crystal_polished]; mined betterend:smaragdant_crystal_polished	1: betterend:smaragdant_crystal_tiles
+item	betterend:smaragdant_crystal_shard	Smaragdant Crystal Shard		recipe ars_unification:cut×1, farmersdelight:cutting×1 [ars_unification:cut/fcbe/smaragdant_crystal (+1)]; mined betterend:smaragdant_crystal_shard	2: betterend:smaragdant_crystal, betterend:tined_glass_from_smaragdant
+item	betterend:smaragdant_crystal_slab	Smaragdant Slab		recipe crafting_shaped×1 [betterend:smaragdant_crystal_slab]; mined betterend:smaragdant_crystal_slab	2: betterend:smaragdant_crystal_pedestal, betterend:smaragdant_crystal_pillar
+item	betterend:smaragdant_crystal_stairs	Smaragdant Stairs		recipe crafting_shaped×1 [betterend:smaragdant_crystal_stairs]; mined betterend:smaragdant_crystal_stairs
+item	betterend:smaragdant_crystal_tiles	Smaragdant Tiles		recipe crafting_shaped×1 [betterend:smaragdant_crystal_tiles]; mined betterend:smaragdant_crystal_tiles
+item	betterend:smaragdant_crystal_wall	Smaragdant Wall		recipe crafting_shaped×1 [betterend:smaragdant_crystal_wall]; mined betterend:smaragdant_crystal_wall
+item	betterend:spawn_egg_cubozoa	Cubozoa Spawn Egg
+item	betterend:spawn_egg_dragonfly	Dragonfly Spawn Egg
+item	betterend:spawn_egg_end_fish	End Fish Spawn Egg
+item	betterend:spawn_egg_end_slime	End Slime Spawn Egg
+item	betterend:spawn_egg_shadow_walker	Shadow Walker Spawn Egg
+item	betterend:spawn_egg_silk_moth	Silk Moth Spawn Egg
+item	betterend:sulphur_crystal	Sulfur Crystal		mined betterend:sulphur_crystal
+item	betterend:sulphuric_rock	Sulphuric Rock		mined betterend:sulphuric_rock	17: betterend:sulphuric_rock_brick_slab_stonecutting, betterend:sulphuric_rock_brick_stair_stonecutting (+15)
+item	betterend:sulphuric_rock_bricks	Sulphuric Rock Bricks		recipe crafting_shaped×1, stonecutting×1 [betterend:sulphuric_rock_bricks (+1)]; mined betterend:sulphuric_rock_bricks	8: betterend:sulphuric_rock_brick_slabs_from_sulphuric_rock_brick_stonecutting, betterend:sulphuric_rock_brick_stair_from_sulphuric_rock_brick_stonecutting (+6)
+item	betterend:sulphuric_rock_bricks_slab	Sulphuric Rock Brick Slab		recipe crafting_shaped×1, stonecutting×2 [betterend:sulphuric_rock_brick_slab_stonecutting (+2)]; mined betterend:sulphuric_rock_bricks_slab	1: betterend:sulphuric_rock_lantern
+item	betterend:sulphuric_rock_bricks_stairs	Sulphuric Rock Brick Stairs		recipe crafting_shaped×1, stonecutting×2 [betterend:sulphuric_rock_brick_stair_from_sulphuric_rock_brick_stonecutting (+2)]; mined betterend:sulphuric_rock_bricks_stairs
+item	betterend:sulphuric_rock_bricks_wall	Sulphuric Rock Brick Wall		recipe crafting_shaped×1, stonecutting×2 [betterend:sulphuric_rock_brick_wall_from_sulphuric_rock_brick_stonecutting (+2)]; mined betterend:sulphuric_rock_bricks_wall
+item	betterend:sulphuric_rock_button	Sulphuric Rock Button		recipe crafting_shapeless×1 [betterend:sulphuric_rock_button]; mined betterend:sulphuric_rock_button
+item	betterend:sulphuric_rock_flower_pot	Sulphuric Rock Flower Pot		recipe crafting_shaped×1 [betterend:sulphuric_rock_flower_pot]; mined betterend:sulphuric_rock_flower_pot
+item	betterend:sulphuric_rock_furnace	Sulphuric Rock Furnace		recipe crafting_shaped×1 [betterend:sulphuric_rock_furnace]
+item	betterend:sulphuric_rock_lantern	Sulphuric Rock Lantern		recipe crafting_shaped×1 [betterend:sulphuric_rock_lantern]; mined betterend:sulphuric_rock_lantern
+item	betterend:sulphuric_rock_pedestal	Sulphuric Rock Pedestal		recipe crafting_shaped×1 [betterend:sulphuric_rock_pedestal]; mined betterend:sulphuric_rock_pedestal
+item	betterend:sulphuric_rock_pillar	Sulphuric Rock Pillar		recipe crafting_shaped×1, stonecutting×1 [betterend:sulphuric_rock_pillar (+1)]; mined betterend:sulphuric_rock_pillar	1: betterend:sulphuric_rock_pedestal
+item	betterend:sulphuric_rock_plate	Sulphuric Rock Pressure Plate		recipe crafting_shaped×1 [betterend:sulphuric_rock_pressure_plate]; mined betterend:sulphuric_rock_plate
+item	betterend:sulphuric_rock_polished	Sulphuric Rock Polished		recipe crafting_shaped×1, stonecutting×1 [betterend:sulphuric_rock_polished (+1)]; mined betterend:sulphuric_rock_polished	1: betterend:sulphuric_rock_tiles
+item	betterend:sulphuric_rock_slab	Sulphuric Rock Slab		recipe crafting_shaped×1, stonecutting×1 [betterend:sulphuric_rock_slab (+1)]; mined betterend:sulphuric_rock_slab	3: betterend:sulphuric_rock_lantern, betterend:sulphuric_rock_pedestal (+1)
+item	betterend:sulphuric_rock_stairs	Sulphuric Rock Stairs		recipe crafting_shaped×1, stonecutting×1 [betterend:sulphuric_rock_stairs (+1)]; mined betterend:sulphuric_rock_stairs
+item	betterend:sulphuric_rock_tiles	Sulphuric Rock Tiles		recipe crafting_shaped×1, stonecutting×1 [betterend:sulphuric_rock_tiles (+1)]; mined betterend:sulphuric_rock_tiles
+item	betterend:sulphuric_rock_wall	Sulphuric Rock Wall		recipe crafting_shaped×1, stonecutting×1 [betterend:sulphuric_rock_wall (+1)]; mined betterend:sulphuric_rock_wall
+item	betterend:sweet_berry_jelly	Sweet Berry Jelly	nutrition 8, saturation 11.2	recipe crafting_shapeless×2 [betterend:sweet_berry_jelly (+1)]
+item	betterend:tail_moss	Tail Moss		mined betterend:tail_moss	3: ars_unification:cut/fcbe/tail_moss, betterend:tail_moss_dye (+1)
+item	betterend:tenanea_bar_stool	Tenanea Bar Stool		recipe crafting_shaped×1 [betterend:tenanea_bar_stool]; mined betterend:tenanea_bar_stool
+item	betterend:tenanea_bark	Tenanea Wood		recipe crafting_shaped×1 [betterend:tenanea_bark]; mined betterend:tenanea_bark	4: ars_unification:cut/fcbe/tenanea_bark, betterend:tenanea_log (+2)
+item	betterend:tenanea_barrel	Tenanea Barrel		recipe crafting_shaped×1 [betterend:tenanea_barrel]; mined betterend:tenanea_barrel	21: create:crafting/kinetics/fluid_tank, create:crafting/kinetics/item_vault (+19)
+item	betterend:tenanea_boat	Tenanea Boat		recipe crafting_shaped×1 [betterend:tenanea_boat]	1: betterend:tenanea_chest_boat
+item	betterend:tenanea_bookshelf	Tenanea Bookshelf		recipe crafting_shaped×1 [betterend:tenanea_bookshelf]; mined betterend:tenanea_bookshelf	12: akashictome:tome, apothic_enchanting:beeshelf (+10)
+item	betterend:tenanea_button	Tenanea Button		recipe crafting_shapeless×1, create:cutting×1 [betterend:tenanea_button (+1)]; mined betterend:tenanea_button
+item	betterend:tenanea_cabinet	Tenanea Cabinet		recipe crafting_shaped×1 [betterend:compat/farmersdelight/tenanea_cabinet]; mined betterend:tenanea_cabinet
+item	betterend:tenanea_chair	Tenanea Chair		recipe crafting_shaped×1 [betterend:tenanea_chair]; mined betterend:tenanea_chair
+item	betterend:tenanea_chest	Tenanea Chest		recipe crafting_shaped×1 [betterend:tenanea_chest]; mined betterend:tenanea_chest	188: ae2:network/blocks/cell_workbench, ae2:tools/network_tool (+186)
+item	betterend:tenanea_chest_boat	Tenanea Chest Boat		recipe crafting_shapeless×1 [betterend:tenanea_chest_boat]
+item	betterend:tenanea_chiseled_bookshelf	Tenanea Chiseled Bookshelf		recipe crafting_shaped×1 [betterend:tenanea_chiseled_bookshelf]; mined betterend:tenanea_chiseled_bookshelf
+item	betterend:tenanea_composter	Tenanea Composter		recipe crafting_shaped×1 [betterend:tenanea_composter]; mined betterend:tenanea_composter
+item	betterend:tenanea_crafting_table	Tenanea Crafting Table		recipe crafting_shaped×1 [betterend:tenanea_crafting_table]; mined betterend:tenanea_crafting_table
+item	betterend:tenanea_door	Tenanea Door		recipe crafting_shaped×1, create:cutting×1 [betterend:tenanea_door (+1)]	2: ars_unification:cut/fcbe/tenanea_door, fcbe:tenanea_door
+item	betterend:tenanea_fence	Tenanea Fence		recipe crafting_shaped×1, create:cutting×1 [betterend:tenanea_fence (+1)]; mined betterend:tenanea_fence	5: alchemistry:dissolver/fences/wooden, ars_unification:cut/mekanism/sawing/fences (+3)
+item	betterend:tenanea_flowers	Tenanea Flowers		mined betterend:tenanea_flowers
+item	betterend:tenanea_gate	Tenanea Gate		recipe crafting_shaped×1 [betterend:tenanea_gate]; mined betterend:tenanea_gate
+item	betterend:tenanea_hanging_sign	Hanging Tenanea Sign		recipe crafting_shaped×1 [betterend:tenanea_hanging_sign]	2: ars_unification:cut/fcbe/tenanea_hanging_sign, fcbe:tenanea_hanging_sign
+item	betterend:tenanea_ladder	Tenanea Ladder		recipe crafting_shaped×1 [betterend:tenanea_ladder]; mined betterend:tenanea_ladder
+item	betterend:tenanea_leaves	Tenanea Leaves		mined betterend:tenanea_leaves	2: betterend:silk_moth_hive, create_shimmer:mixing/shimmer_from_glowing_berries
+item	betterend:tenanea_log	Tenanea Log		recipe crafting_shaped×1 [betterend:tenanea_log]; mined betterend:tenanea_log	4: ars_unification:cut/fcbe/tenanea_log, betterend:tenanea_bark (+2)
+item	betterend:tenanea_outer_leaves	Tenanea Outer Leaves		mined betterend:tenanea_outer_leaves
+item	betterend:tenanea_planks	Tenanea Planks		recipe ars_unification:cut×4, crafting_shapeless×1, create:cutting×1, farmersdelight:cutting×4 [ars_unification:cut/fcbe/tenanea_door (+9)]; mined betterend:tenanea_planks	25: betterend:silk_moth_hive, betterend:tenanea_barrel (+23)
+item	betterend:tenanea_plate	Tenanea Pressure Plate		recipe crafting_shaped×1 [betterend:tenanea_plate]; mined betterend:tenanea_plate
+item	betterend:tenanea_sapling	Tenanea Sapling		mined betterend:tenanea_leaves, betterend:tenanea_outer_leaves (+1)	2: ars_unification:crush/oritech/pulverizer/biobasic, create_shimmer:mixing/shimmer_from_glowing_berries
+item	betterend:tenanea_sign	Tenanea Sign		recipe crafting_shaped×1, create:cutting×1 [betterend:tenanea_sign (+1)]; mined betterend:tenanea_sign	2: ars_unification:cut/fcbe/tenanea_sign, fcbe:tenanea_sign
+item	betterend:tenanea_slab	Tenanea Slab		recipe crafting_shaped×1, create:cutting×1 [betterend:tenanea_slab (+1)]; mined betterend:tenanea_slab	7: betterend:compat/farmersdelight/tenanea_cabinet, betterend:tenanea_bar_stool (+5)
+item	betterend:tenanea_stairs	Tenanea Stairs		recipe crafting_shaped×1, create:cutting×1 [betterend:tenanea_stairs (+1)]; mined betterend:tenanea_stairs
+item	betterend:tenanea_stripped_bark	Stripped Tenanea Wood		recipe ars_unification:cut×1, crafting_shaped×1, farmersdelight:cutting×1 [ars_unification:cut/fcbe/tenanea_bark (+2)]; mined betterend:tenanea_stripped_bark	10: alloyed:item_application/bronze_casing_from_wood, alloyed:item_application/steel_casing_from_wood (+8)
+item	betterend:tenanea_stripped_log	Stripped Tenanea Log		recipe ars_unification:cut×1, crafting_shaped×1, farmersdelight:cutting×1 [ars_unification:cut/fcbe/tenanea_log (+2)]; mined betterend:tenanea_stripped_log	11: alloyed:item_application/bronze_casing_from_log, alloyed:item_application/steel_casing_from_log (+9)
+item	betterend:tenanea_taburet	Tenanea Stool		recipe crafting_shaped×1 [betterend:tenanea_taburet]; mined betterend:tenanea_taburet
+item	betterend:tenanea_trapdoor	Tenanea Trapdoor		recipe crafting_shaped×1, create:cutting×1 [betterend:tenanea_trapdoor (+1)]; mined betterend:tenanea_trapdoor	3: ars_unification:cut/fcbe/tenanea_trapdoor, betterend:compat/farmersdelight/tenanea_cabinet (+1)
+item	betterend:tenanea_wall	Tenanea Wall		recipe crafting_shaped×1 [betterend:tenanea_wall]; mined betterend:tenanea_wall
+item	betterend:terminite_anvil	Terminite Anvil		recipe crafting_shaped×1, smithing_transform×1 [betterend:terminite_anvil (+1)]	1: betterend:terminite_anvil_updrade
+item	betterend:terminite_axe	Terminite Axe	durability 1230, attack_damage +9 mainhand, attack_speed -3 mainhand, epicfight:stamina -3 mainhand, epicfight_poise:poise_damage +200 mainhand, epicfight_poise:stance_damage +10 mainhand	recipe smithing_transform×1 [betterend:terminite_axe]	2: betterend:terminite_axe_nugget_blasting, betterend:terminite_axe_nugget_smelting
+item	betterend:terminite_axe_head	Terminite Axe Head		recipe bclib:smithing×1 [betterend:terminite_axe_head]	1: betterend:terminite_axe
+item	betterend:terminite_bars	Terminite Bars		recipe crafting_shaped×1 [betterend:terminite_bars]
+item	betterend:terminite_block	Terminite Block		recipe crafting_shaped×1 [betterend:terminite_block]; mined betterend:terminite_block	6: betterend:terminite_anvil, betterend:terminite_hammer (+4)
+item	betterend:terminite_boots	Terminite Boots	durability 429, armor +3 feet, armor_toughness +1 feet, knockback_resistance +0.05 feet, epicfight:stamina -0.75 feet, epicfight_poise:poise +12 feet	recipe crafting_shaped×1 [betterend:terminite_boots]	4: betterend:aeternium_boots, betterend:crystalite_boots (+2)
+item	betterend:terminite_bulb_lantern	Terminite Bulb Lantern		recipe crafting_shaped×1 [betterend:terminite_bulb_lantern]; mined betterend:terminite_bulb_lantern	16: betterend:terminite_bulb_lantern_black, betterend:terminite_bulb_lantern_blue (+14)
+item	betterend:terminite_bulb_lantern_black	Black Terminite Bulb Lantern		recipe crafting_shapeless×1 [betterend:terminite_bulb_lantern_black]; mined betterend:terminite_bulb_lantern_black
+item	betterend:terminite_bulb_lantern_blue	Blue Terminite Bulb Lantern		recipe crafting_shapeless×1 [betterend:terminite_bulb_lantern_blue]; mined betterend:terminite_bulb_lantern_blue
+item	betterend:terminite_bulb_lantern_brown	Brown Terminite Bulb Lantern		recipe crafting_shapeless×1 [betterend:terminite_bulb_lantern_brown]; mined betterend:terminite_bulb_lantern_brown
+item	betterend:terminite_bulb_lantern_cyan	Cyan Terminite Bulb Lantern		recipe crafting_shapeless×1 [betterend:terminite_bulb_lantern_cyan]; mined betterend:terminite_bulb_lantern_cyan
+item	betterend:terminite_bulb_lantern_gray	Gray Terminite Bulb Lantern		recipe crafting_shapeless×1 [betterend:terminite_bulb_lantern_gray]; mined betterend:terminite_bulb_lantern_gray
+item	betterend:terminite_bulb_lantern_green	Green Terminite Bulb Lantern		recipe crafting_shapeless×1 [betterend:terminite_bulb_lantern_green]; mined betterend:terminite_bulb_lantern_green
+item	betterend:terminite_bulb_lantern_light_blue	Light Blue Terminite Bulb Lantern		recipe crafting_shapeless×1 [betterend:terminite_bulb_lantern_light_blue]; mined betterend:terminite_bulb_lantern_light_blue
+item	betterend:terminite_bulb_lantern_light_gray	Light Gray Terminite Bulb Lantern		recipe crafting_shapeless×1 [betterend:terminite_bulb_lantern_light_gray]; mined betterend:terminite_bulb_lantern_light_gray
+item	betterend:terminite_bulb_lantern_lime	Lime Terminite Bulb Lantern		recipe crafting_shapeless×1 [betterend:terminite_bulb_lantern_lime]; mined betterend:terminite_bulb_lantern_lime
+item	betterend:terminite_bulb_lantern_magenta	Magenta Terminite Bulb Lantern		recipe crafting_shapeless×1 [betterend:terminite_bulb_lantern_magenta]; mined betterend:terminite_bulb_lantern_magenta
+item	betterend:terminite_bulb_lantern_orange	Orange Terminite Bulb Lantern		recipe crafting_shapeless×1 [betterend:terminite_bulb_lantern_orange]; mined betterend:terminite_bulb_lantern_orange
+item	betterend:terminite_bulb_lantern_pink	Pink Terminite Bulb Lantern		recipe crafting_shapeless×1 [betterend:terminite_bulb_lantern_pink]; mined betterend:terminite_bulb_lantern_pink
+item	betterend:terminite_bulb_lantern_purple	Purple Terminite Bulb Lantern		recipe crafting_shapeless×1 [betterend:terminite_bulb_lantern_purple]; mined betterend:terminite_bulb_lantern_purple
+item	betterend:terminite_bulb_lantern_red	Red Terminite Bulb Lantern		recipe crafting_shapeless×1 [betterend:terminite_bulb_lantern_red]; mined betterend:terminite_bulb_lantern_red
+item	betterend:terminite_bulb_lantern_white	White Terminite Bulb Lantern		recipe crafting_shapeless×1 [betterend:terminite_bulb_lantern_white]; mined betterend:terminite_bulb_lantern_white
+item	betterend:terminite_bulb_lantern_yellow	Yellow Terminite Bulb Lantern		recipe crafting_shapeless×1 [betterend:terminite_bulb_lantern_yellow]; mined betterend:terminite_bulb_lantern_yellow
+item	betterend:terminite_chain	Terminite Chain		recipe crafting_shaped×1 [betterend:terminite_chain]; mined betterend:terminite_chain	2: betterend:terminite_bulb_lantern, oritech:crafting/hanginglight
+item	betterend:terminite_chandelier	Terminite Chandelier		recipe crafting_shaped×1 [betterend:terminite_chandelier]; mined betterend:terminite_chandelier
+item	betterend:terminite_chestplate	Terminite Chestplate	durability 528, armor +7 chest, armor_toughness +1 chest, knockback_resistance +0.05 chest, epicfight:stamina -1.5 chest, epicfight_poise:poise +28 chest	recipe crafting_shaped×1 [betterend:terminite_chestplate]	4: betterend:aeternium_chestplate, betterend:crystalite_chestplate (+2)
+item	betterend:terminite_door	Terminite Door		recipe crafting_shaped×1 [betterend:terminite_door]
+item	betterend:terminite_forged_plate	Terminite Forged Plate		recipe bclib:smithing×1 [betterend:terminite_forged_plate]; loot betterend:gameplay/fishing/treasure	4: betterend:terminite_boots, betterend:terminite_chestplate (+2)
+item	betterend:terminite_hammer	Terminite Smith Hammer	durability 1230, attack_damage +8 mainhand, attack_speed -3.2 mainhand, attack_knockback +0.3 mainhand, epicfight:stamina -4.5 mainhand, epicfight_poise:poise_damage +300 mainhand, epicfight_poise:stance_damage +15 mainhand	recipe smithing_transform×1 [betterend:terminite_hammer]	2: betterend:terminite_hammer_nugget_blasting, betterend:terminite_hammer_nugget_smelting
+item	betterend:terminite_helmet	Terminite Helmet	durability 363, armor +3 head, armor_toughness +1 head, knockback_resistance +0.05 head, epicfight:stamina -0.75 head, epicfight_poise:poise +12 head	recipe crafting_shaped×1 [betterend:terminite_helmet]	4: betterend:aeternium_helmet, betterend:crystalite_helmet (+2)
+item	betterend:terminite_hoe	Terminite Hoe	durability 1230, attack_damage +0 mainhand, attack_speed +0 mainhand, epicfight_poise:poise_damage +50 mainhand, epicfight_poise:stance_damage +4 mainhand	recipe smithing_transform×1 [betterend:terminite_hoe]	2: betterend:terminite_hoe_nugget_blasting, betterend:terminite_hoe_nugget_smelting
+item	betterend:terminite_hoe_head	Terminite Hoe Head		recipe bclib:smithing×1 [betterend:terminite_hoe_head]	1: betterend:terminite_hoe
+item	betterend:terminite_ingot	Terminite Ingot		recipe bclib:alloying×2, crafting_shaped×1, crafting_shapeless×1, create:compacting×1 (+1) [betterend:terminite_ingot (+5)]; loot betterend:chests/biome, betterend:chests/chorus_forest, betterend:chests/common (+4)	24: betterend:aeternium_ingot, betterend:aeternium_sword_handle (+22)
+item	betterend:terminite_knife	Terminite Knife	durability 1230, attack_damage +3.5 mainhand, attack_speed -2 mainhand, epicfight_poise:poise_damage +75 mainhand, epicfight_poise:stance_damage +6 mainhand	recipe crafting_shaped×1 [betterend:compat/farmersdelight/terminite_knife]
+item	betterend:terminite_leggings	Terminite Leggings	durability 495, armor +6 legs, armor_toughness +1 legs, knockback_resistance +0.05 legs, epicfight:stamina -2.25 legs, epicfight_poise:poise +24 legs	recipe crafting_shaped×1 [betterend:terminite_leggings]	4: betterend:aeternium_leggings, betterend:crystalite_leggings (+2)
+item	betterend:terminite_nugget	Terminite Nugget		recipe blasting×9, crafting_shapeless×1, smelting×9 [betterend:terminite_axe_nugget_blasting (+18)]	2: betterend:terminite_chain, betterend:terminite_ingot_from_nuggets
+item	betterend:terminite_pickaxe	Terminite Pickaxe	durability 1230, attack_damage +4 mainhand, attack_speed -2.8 mainhand, epicfight:stamina -1.5 mainhand, epicfight_poise:poise_damage +150 mainhand, epicfight_poise:stance_damage +8 mainhand	recipe smithing_transform×1 [betterend:terminite_pickaxe]	2: betterend:terminite_pickaxe_nugget_blasting, betterend:terminite_pickaxe_nugget_smelting
+item	betterend:terminite_pickaxe_head	Terminite Pickaxe Head		recipe bclib:smithing×1 [betterend:terminite_pickaxe_head]	1: betterend:terminite_pickaxe
+item	betterend:terminite_plate	Terminite Pressure Plate		recipe crafting_shaped×1 [betterend:terminite_pressure_plate]; mined betterend:terminite_plate
+item	betterend:terminite_shovel	Terminite Shovel	durability 1230, attack_damage +4.5 mainhand, attack_speed -3 mainhand, epicfight:stamina -3 mainhand, epicfight_poise:poise_damage +200 mainhand, epicfight_poise:stance_damage +10 mainhand	recipe smithing_transform×1 [betterend:terminite_shovel]
+item	betterend:terminite_shovel_head	Terminite Shovel Head		recipe bclib:smithing×1 [betterend:terminite_shovel_head]	1: betterend:terminite_shovel
+item	betterend:terminite_slab	Terminite Slab		recipe crafting_shaped×1 [betterend:terminite_slab]; mined betterend:terminite_slab
+item	betterend:terminite_stairs	Terminite Stairs		recipe crafting_shaped×1 [betterend:terminite_stairs]; mined betterend:terminite_stairs
+item	betterend:terminite_sword	Terminite Sword	durability 1230, attack_damage +6 mainhand, attack_speed -2.4 mainhand, epicfight_poise:poise_damage +110 mainhand, epicfight_poise:stance_damage +6 mainhand	recipe smithing_transform×1 [betterend:terminite_sword]	2: betterend:terminite_sword_nugget_blasting, betterend:terminite_sword_nugget_smelting
+item	betterend:terminite_sword_blade	Terminite Sword Blade		recipe bclib:smithing×1 [betterend:terminite_sword_blade]; loot betterend:gameplay/fishing/treasure	1: betterend:terminite_sword
+item	betterend:terminite_sword_handle	Terminite Sword Handle		recipe smithing_transform×1 [betterend:terminite_sword_handle]	1: betterend:terminite_sword
+item	betterend:terminite_tile	Terminite Tile		recipe crafting_shaped×1 [betterend:terminite_tile]; mined betterend:terminite_tile	3: betterend:terminite_anvil, betterend:terminite_slab (+1)
+item	betterend:terminite_trapdoor	Terminite Trapdoor		recipe crafting_shaped×1 [betterend:terminite_trapdoor]; mined betterend:terminite_trapdoor
+item	betterend:terminite_upgrade_smithing_template	Smithing Template		recipe crafting_shaped×1 [betterend:copy_terminite_upgrade]; loot betterend:chests/end_village_template_loot	4: betterend:aeternium_sword_handle, betterend:copy_terminite_upgrade (+2)
+item	betterend:thallasium_anvil	Thallasium Anvil		recipe crafting_shaped×1 [betterend:thallasium_anvil]	1: betterend:thallasium_anvil_updrade
+item	betterend:thallasium_axe	Thallasium Axe	durability 320, attack_damage +7.5 mainhand, attack_speed -3 mainhand, epicfight:stamina -3 mainhand, epicfight_poise:poise_damage +200 mainhand, epicfight_poise:stance_damage +10 mainhand	recipe smithing_transform×1 [betterend:thallasium_axe]; loot betterend:chests/biome, betterend:chests/chorus_forest, betterend:chests/common (+4)	2: betterend:thallasium_axe_nugget_blasting, betterend:thallasium_axe_nugget_smelting
+item	betterend:thallasium_axe_head	Thallasium Axe Head		recipe bclib:smithing×1 [betterend:thallasium_axe_head]	1: betterend:thallasium_axe
+item	betterend:thallasium_bars	Thallasium Bars		recipe crafting_shaped×1 [betterend:thallasium_bars]
+item	betterend:thallasium_block	Thallasium Block		recipe crafting_shaped×1 [betterend:thallasium_block]; mined betterend:thallasium_block	6: betterend:thallasium_anvil, betterend:thallasium_hammer (+4)
+item	betterend:thallasium_boots	Thallasium Boots	durability 195, armor +1 feet, armor_toughness +0 feet, epicfight_poise:poise +4 feet	recipe crafting_shaped×1 [betterend:thallasium_boots]	2: betterend:thallasium_boots_nugget_blasting, betterend:thallasium_boots_nugget_smelting
+item	betterend:thallasium_bulb_lantern	Thallasium Bulb Lantern		recipe crafting_shaped×1 [betterend:thallasium_bulb_lantern]; mined betterend:thallasium_bulb_lantern	16: betterend:thallasium_bulb_lantern_black, betterend:thallasium_bulb_lantern_blue (+14)
+item	betterend:thallasium_bulb_lantern_black	Black Thallasium Bulb Lantern		recipe crafting_shapeless×1 [betterend:thallasium_bulb_lantern_black]; mined betterend:thallasium_bulb_lantern_black
+item	betterend:thallasium_bulb_lantern_blue	Blue Thallasium Bulb Lantern		recipe crafting_shapeless×1 [betterend:thallasium_bulb_lantern_blue]; mined betterend:thallasium_bulb_lantern_blue
+item	betterend:thallasium_bulb_lantern_brown	Brown Thallasium Bulb Lantern		recipe crafting_shapeless×1 [betterend:thallasium_bulb_lantern_brown]; mined betterend:thallasium_bulb_lantern_brown
+item	betterend:thallasium_bulb_lantern_cyan	Cyan Thallasium Bulb Lantern		recipe crafting_shapeless×1 [betterend:thallasium_bulb_lantern_cyan]; mined betterend:thallasium_bulb_lantern_cyan
+item	betterend:thallasium_bulb_lantern_gray	Gray Thallasium Bulb Lantern		recipe crafting_shapeless×1 [betterend:thallasium_bulb_lantern_gray]; mined betterend:thallasium_bulb_lantern_gray
+item	betterend:thallasium_bulb_lantern_green	Green Thallasium Bulb Lantern		recipe crafting_shapeless×1 [betterend:thallasium_bulb_lantern_green]; mined betterend:thallasium_bulb_lantern_green
+item	betterend:thallasium_bulb_lantern_light_blue	Light Blue Thallasium Bulb Lantern		recipe crafting_shapeless×1 [betterend:thallasium_bulb_lantern_light_blue]; mined betterend:thallasium_bulb_lantern_light_blue
+item	betterend:thallasium_bulb_lantern_light_gray	Light Gray Thallasium Bulb Lantern		recipe crafting_shapeless×1 [betterend:thallasium_bulb_lantern_light_gray]; mined betterend:thallasium_bulb_lantern_light_gray
+item	betterend:thallasium_bulb_lantern_lime	Lime Thallasium Bulb Lantern		recipe crafting_shapeless×1 [betterend:thallasium_bulb_lantern_lime]; mined betterend:thallasium_bulb_lantern_lime
+item	betterend:thallasium_bulb_lantern_magenta	Magenta Thallasium Bulb Lantern		recipe crafting_shapeless×1 [betterend:thallasium_bulb_lantern_magenta]; mined betterend:thallasium_bulb_lantern_magenta
+item	betterend:thallasium_bulb_lantern_orange	Orange Thallasium Bulb Lantern		recipe crafting_shapeless×1 [betterend:thallasium_bulb_lantern_orange]; mined betterend:thallasium_bulb_lantern_orange
+item	betterend:thallasium_bulb_lantern_pink	Pink Thallasium Bulb Lantern		recipe crafting_shapeless×1 [betterend:thallasium_bulb_lantern_pink]; mined betterend:thallasium_bulb_lantern_pink
+item	betterend:thallasium_bulb_lantern_purple	Purple Thallasium Bulb Lantern		recipe crafting_shapeless×1 [betterend:thallasium_bulb_lantern_purple]; mined betterend:thallasium_bulb_lantern_purple
+item	betterend:thallasium_bulb_lantern_red	Red Thallasium Bulb Lantern		recipe crafting_shapeless×1 [betterend:thallasium_bulb_lantern_red]; mined betterend:thallasium_bulb_lantern_red
+item	betterend:thallasium_bulb_lantern_white	White Thallasium Bulb Lantern		recipe crafting_shapeless×1 [betterend:thallasium_bulb_lantern_white]; mined betterend:thallasium_bulb_lantern_white
+item	betterend:thallasium_bulb_lantern_yellow	Yellow Thallasium Bulb Lantern		recipe crafting_shapeless×1 [betterend:thallasium_bulb_lantern_yellow]; mined betterend:thallasium_bulb_lantern_yellow
+item	betterend:thallasium_chain	Thallasium Chain		recipe crafting_shaped×1 [betterend:thallasium_chain]; mined betterend:thallasium_chain	2: betterend:thallasium_bulb_lantern, oritech:crafting/hanginglight
+item	betterend:thallasium_chandelier	Thallasium Chandelier		recipe crafting_shaped×1 [betterend:thallasium_chandelier]; mined betterend:thallasium_chandelier
+item	betterend:thallasium_chestplate	Thallasium Chestplate	durability 240, armor +5 chest, armor_toughness +0 chest, epicfight_poise:poise +20 chest	recipe crafting_shaped×1 [betterend:thallasium_chestplate]	2: betterend:thallasium_chestplate_nugget_blasting, betterend:thallasium_chestplate_nugget_smelting
+item	betterend:thallasium_door	Thallasium Door		recipe crafting_shaped×1 [betterend:thallasium_door]
+item	betterend:thallasium_forged_plate	Thallasium Forged Plate		recipe bclib:smithing×1 [betterend:thallasium_forged_plate]	4: betterend:thallasium_boots, betterend:thallasium_chestplate (+2)
+item	betterend:thallasium_hammer	Thallasium Hammer	durability 320, attack_damage +6.5 mainhand, attack_speed -3.2 mainhand, attack_knockback +0.3 mainhand, epicfight:stamina -4.5 mainhand, epicfight_poise:poise_damage +300 mainhand, epicfight_poise:stance_damage +15 mainhand	recipe smithing_transform×1 [betterend:thallasium_hammer]	2: betterend:thallasium_hammer_nugget_blasting, betterend:thallasium_hammer_nugget_smelting
+item	betterend:thallasium_helmet	Thallasium Helmet	durability 165, armor +2 head, armor_toughness +0 head, epicfight_poise:poise +8 head	recipe crafting_shaped×1 [betterend:thallasium_helmet]	2: betterend:thallasium_helmet_nugget_blasting, betterend:thallasium_helmet_nugget_smelting
+item	betterend:thallasium_hoe	Thallasium Hoe	durability 320, attack_damage -1.5 mainhand, attack_speed +0 mainhand, epicfight_poise:poise_damage +50 mainhand, epicfight_poise:stance_damage +4 mainhand	recipe smithing_transform×1 [betterend:thallasium_hoe]; loot betterend:chests/biome, betterend:chests/chorus_forest, betterend:chests/common (+4)	2: betterend:thallasium_hoe_nugget_blasting, betterend:thallasium_hoe_nugget_smelting
+item	betterend:thallasium_hoe_head	Thallasium Hoe Head		recipe bclib:smithing×1 [betterend:thallasium_hoe_head]	1: betterend:thallasium_hoe
+item	betterend:thallasium_ingot	Thallasium Ingot		recipe bclib:alloying×1, blasting×2, crafting_shaped×1, crafting_shapeless×1 (+3) [betterend:thallasium_ingot_alloy (+9)]; loot betterend:chests/biome, betterend:chests/chorus_forest, betterend:chests/common (+4)	27: ars_unification:crush/createmetalwork/mekanism/crushing/thallasium_dust_from_ingot, betterend:compat/farmersdelight/thallasium_knife (+25)
+item	betterend:thallasium_knife	Thallasium Knife	durability 320, attack_damage +2 mainhand, attack_speed -2 mainhand, epicfight_poise:poise_damage +75 mainhand, epicfight_poise:stance_damage +6 mainhand	recipe crafting_shaped×1 [betterend:compat/farmersdelight/thallasium_knife]
+item	betterend:thallasium_leggings	Thallasium Leggings	durability 225, armor +4 legs, armor_toughness +0 legs, epicfight:stamina -0.75 legs, epicfight_poise:poise +16 legs	recipe crafting_shaped×1 [betterend:thallasium_leggings]	2: betterend:thallasium_leggings_nugget_blasting, betterend:thallasium_leggings_nugget_smelting
+item	betterend:thallasium_nugget	Thallasium Nugget		recipe blasting×9, crafting_shapeless×1, create:splashing×1, smelting×9 [betterend:thallasium_axe_nugget_blasting (+19)]	2: betterend:thallasium_chain, betterend:thallasium_ingot_from_nuggets
+item	betterend:thallasium_ore	Thallasium Ore		mined betterend:thallasium_ore	2: betterend:thallasium_ingot_furnace_ore_blasting, betterend:thallasium_ingot_furnace_ore_smelting
+item	betterend:thallasium_pickaxe	Thallasium Pickaxe	durability 320, attack_damage +2.5 mainhand, attack_speed -2.8 mainhand, epicfight:stamina -1.5 mainhand, epicfight_poise:poise_damage +150 mainhand, epicfight_poise:stance_damage +8 mainhand	recipe smithing_transform×1 [betterend:thallasium_pickaxe]; loot betterend:chests/biome, betterend:chests/chorus_forest, betterend:chests/common (+4)	2: betterend:thallasium_pickaxe_nugget_blasting, betterend:thallasium_pickaxe_nugget_smelting
+item	betterend:thallasium_pickaxe_head	Thallasium Pickaxe Head		recipe bclib:smithing×1 [betterend:thallasium_pickaxe_head]	1: betterend:thallasium_pickaxe
+item	betterend:thallasium_plate	Thallasium Pressure Plate		recipe crafting_shaped×1 [betterend:thallasium_pressure_plate]; mined betterend:thallasium_plate
+item	betterend:thallasium_raw	Raw Thallasium		mined betterend:thallasium_ore; loot betterend:chests/biome, betterend:chests/chorus_forest, betterend:chests/common (+4)	7: betterend:thallasium_ingot_furnace_raw_blasting, betterend:thallasium_ingot_furnace_raw_smelting (+5)
+item	betterend:thallasium_shovel	Thallasium Shovel	durability 320, attack_damage +3 mainhand, attack_speed -3 mainhand, epicfight:stamina -3 mainhand, epicfight_poise:poise_damage +200 mainhand, epicfight_poise:stance_damage +10 mainhand	recipe smithing_transform×1 [betterend:thallasium_shovel]; loot betterend:chests/biome, betterend:chests/chorus_forest, betterend:chests/common (+4)
+item	betterend:thallasium_shovel_head	Thallasium Shovel Head		recipe bclib:smithing×1 [betterend:thallasium_shovel_head]; loot betterend:chests/end_village_loot, betterend:chests/end_village_template_loot	1: betterend:thallasium_shovel
+item	betterend:thallasium_slab	Thallasium Slab		recipe crafting_shaped×1 [betterend:thallasium_slab]; mined betterend:thallasium_slab
+item	betterend:thallasium_stairs	Thallasium Stairs		recipe crafting_shaped×1 [betterend:thallasium_stairs]; mined betterend:thallasium_stairs
+item	betterend:thallasium_sword	Thallasium Sword	durability 320, attack_damage +4.5 mainhand, attack_speed -2.4 mainhand, epicfight_poise:poise_damage +110 mainhand, epicfight_poise:stance_damage +6 mainhand	recipe smithing_transform×1 [betterend:thallasium_sword]; loot betterend:chests/biome, betterend:chests/chorus_forest, betterend:chests/common (+4)	2: betterend:thallasium_sword_nugget_blasting, betterend:thallasium_sword_nugget_smelting
+item	betterend:thallasium_sword_blade	Thallasium Sword Blade		recipe bclib:smithing×1 [betterend:thallasium_sword_blade]	1: betterend:thallasium_sword
+item	betterend:thallasium_sword_handle	Thallasium Sword Handle		recipe smithing_transform×1 [betterend:thallasium_sword_handle]	1: betterend:thallasium_sword
+item	betterend:thallasium_tile	Thallasium Tile		recipe crafting_shaped×1 [betterend:thallasium_tile]; mined betterend:thallasium_tile	3: betterend:thallasium_anvil, betterend:thallasium_slab (+1)
+item	betterend:thallasium_trapdoor	Thallasium Trapdoor		recipe crafting_shaped×1 [betterend:thallasium_trapdoor]; mined betterend:thallasium_trapdoor
+item	betterend:thallasium_upgrade_smithing_template	Smithing Template		recipe crafting_shaped×1 [betterend:copy_thallasium_upgrade]; loot betterend:chests/end_village_template_loot	2: betterend:copy_thallasium_upgrade, betterend:thallasium_sword_handle
+item	betterend:tool_assembly_smithing_template	Smithing Template		recipe crafting_shaped×1 [betterend:copy_tool_assembly]; loot betterend:chests/end_village_template_loot	4: betterend:aeternium_sword, betterend:copy_tool_assembly (+2)
+item	betterend:tube_worm	Tube Worm		mined betterend:tube_worm
+item	betterend:twisted_moss	Twisted Moss		mined betterend:twisted_moss	3: ars_unification:cut/fcbe/twisted_moss, betterend:twisted_moss_dye (+1)
+item	betterend:twisted_umbrella_moss	Twisted Umbrella Moss		mined betterend:twisted_umbrella_moss	3: ars_unification:cut/fcbe/twisted_umbrella_moss, betterend:twisted_umbrella_moss_dye (+1)
+item	betterend:twisted_umbrella_moss_tall	Tall Twisted Umbrella Moss		mined betterend:twisted_umbrella_moss_tall	1: betterend:twisted_umbrella_moss_dye_tall
+item	betterend:twisted_vine	Twisted Vine		mined betterend:twisted_vine
+item	betterend:umbralith	Umbralith		mined betterend:pallidium_full, betterend:pallidium_heavy (+3)	17: betterend:umbralith_brick_slab_stonecutting, betterend:umbralith_brick_stair_stonecutting (+15)
+item	betterend:umbralith_bricks	Umbralith Bricks		recipe crafting_shaped×1, stonecutting×1 [betterend:umbralith_bricks (+1)]; mined betterend:umbralith_bricks	8: betterend:umbralith_brick_slabs_from_umbralith_brick_stonecutting, betterend:umbralith_brick_stair_from_umbralith_brick_stonecutting (+6)
+item	betterend:umbralith_bricks_slab	Umbralith Bricks Slab		recipe crafting_shaped×1, stonecutting×2 [betterend:umbralith_brick_slab_stonecutting (+2)]; mined betterend:umbralith_bricks_slab	1: betterend:umbralith_lantern
+item	betterend:umbralith_bricks_stairs	Umbralith Bricks Stairs		recipe crafting_shaped×1, stonecutting×2 [betterend:umbralith_brick_stair_from_umbralith_brick_stonecutting (+2)]; mined betterend:umbralith_bricks_stairs
+item	betterend:umbralith_bricks_wall	Umbralith Bricks Wall		recipe crafting_shaped×1, stonecutting×2 [betterend:umbralith_brick_wall_from_umbralith_brick_stonecutting (+2)]; mined betterend:umbralith_bricks_wall
+item	betterend:umbralith_button	Umbralith Button		recipe crafting_shapeless×1 [betterend:umbralith_button]; mined betterend:umbralith_button
+item	betterend:umbralith_flower_pot	Umbralith Flower Pot		recipe crafting_shaped×1 [betterend:umbralith_flower_pot]; mined betterend:umbralith_flower_pot
+item	betterend:umbralith_furnace	Umbralith Furnace		recipe crafting_shaped×1 [betterend:umbralith_furnace]
+item	betterend:umbralith_lantern	Umbralith Lantern		recipe crafting_shaped×1 [betterend:umbralith_lantern]; mined betterend:umbralith_lantern
+item	betterend:umbralith_pedestal	Umbralith Pedestal		recipe crafting_shaped×1 [betterend:umbralith_pedestal]; mined betterend:umbralith_pedestal
+item	betterend:umbralith_pillar	Umbralith Pillar		recipe crafting_shaped×1, stonecutting×1 [betterend:umbralith_pillar (+1)]; mined betterend:umbralith_pillar	1: betterend:umbralith_pedestal
+item	betterend:umbralith_plate	Umbralith Pressure Plate		recipe crafting_shaped×1 [betterend:umbralith_pressure_plate]; mined betterend:umbralith_plate
+item	betterend:umbralith_polished	Umbralith Polished		recipe crafting_shaped×1, stonecutting×1 [betterend:umbralith_polished (+1)]; mined betterend:umbralith_polished	1: betterend:umbralith_tiles
+item	betterend:umbralith_slab	Umbralith Slab		recipe crafting_shaped×1, stonecutting×1 [betterend:umbralith_slab (+1)]; mined betterend:umbralith_slab	3: betterend:umbralith_lantern, betterend:umbralith_pedestal (+1)
+item	betterend:umbralith_stairs	Umbralith Stairs		recipe crafting_shaped×1, stonecutting×1 [betterend:umbralith_stairs (+1)]; mined betterend:umbralith_stairs
+item	betterend:umbralith_tiles	Umbralith Tiles		recipe crafting_shaped×1, stonecutting×1 [betterend:umbralith_tiles (+1)]; mined betterend:umbralith_tiles
+item	betterend:umbralith_wall	Umbralith Wall		recipe crafting_shaped×1, stonecutting×1 [betterend:umbralith_wall (+1)]; mined betterend:umbralith_wall
+item	betterend:umbrella_cluster_juice	Umbrella Cluster Juice	nutrition 5, saturation 7
+item	betterend:umbrella_moss	Umbrella Moss		mined betterend:umbrella_moss	3: ars_unification:cut/fcbe/umbrella_moss, betterend:umbrella_moss_dye (+1)
+item	betterend:umbrella_moss_tall	Tall Umbrella Moss		mined betterend:umbrella_moss_tall	1: betterend:umbrella_moss_tall_dye
+item	betterend:umbrella_tree_bar_stool	Umbrella Tree Bar Stool		recipe crafting_shaped×1 [betterend:umbrella_tree_bar_stool]; mined betterend:umbrella_tree_bar_stool
+item	betterend:umbrella_tree_bark	Umbrella Tree Wood		recipe crafting_shaped×1 [betterend:umbrella_tree_bark]; mined betterend:umbrella_tree_bark	4: ars_unification:cut/fcbe/umbrella_tree_bark, betterend:umbrella_tree_log (+2)
+item	betterend:umbrella_tree_barrel	Umbrella Tree Barrel		recipe crafting_shaped×1 [betterend:umbrella_tree_barrel]; mined betterend:umbrella_tree_barrel	21: create:crafting/kinetics/fluid_tank, create:crafting/kinetics/item_vault (+19)
+item	betterend:umbrella_tree_boat	Umbrella Tree Boat		recipe crafting_shaped×1 [betterend:umbrella_tree_boat]	1: betterend:umbrella_tree_chest_boat
+item	betterend:umbrella_tree_bookshelf	Umbrella Tree Bookshelf		recipe crafting_shaped×1 [betterend:umbrella_tree_bookshelf]; mined betterend:umbrella_tree_bookshelf	12: akashictome:tome, apothic_enchanting:beeshelf (+10)
+item	betterend:umbrella_tree_button	Umbrella Tree Button		recipe crafting_shapeless×1, create:cutting×1 [betterend:umbrella_tree_button (+1)]; mined betterend:umbrella_tree_button
+item	betterend:umbrella_tree_cabinet	Umbrella Tree Cabinet		recipe crafting_shaped×1 [betterend:compat/farmersdelight/umbrella_tree_cabinet]; mined betterend:umbrella_tree_cabinet
+item	betterend:umbrella_tree_chair	Umbrella Tree Chair		recipe crafting_shaped×1 [betterend:umbrella_tree_chair]; mined betterend:umbrella_tree_chair
+item	betterend:umbrella_tree_chest	Umbrella Tree Chest		recipe crafting_shaped×1 [betterend:umbrella_tree_chest]; mined betterend:umbrella_tree_chest	188: ae2:network/blocks/cell_workbench, ae2:tools/network_tool (+186)
+item	betterend:umbrella_tree_chest_boat	Umbrella Tree Chest Boat		recipe crafting_shapeless×1 [betterend:umbrella_tree_chest_boat]
+item	betterend:umbrella_tree_chiseled_bookshelf	Umbrella Tree Chiseled Bookshelf		recipe crafting_shaped×1 [betterend:umbrella_tree_chiseled_bookshelf]; mined betterend:umbrella_tree_chiseled_bookshelf
+item	betterend:umbrella_tree_cluster	Umbrella Tree Cluster		mined betterend:umbrella_tree_cluster
+item	betterend:umbrella_tree_cluster_empty	Empty Umbrella Tree Cluster		mined betterend:umbrella_tree_cluster_empty
+item	betterend:umbrella_tree_composter	Umbrella Tree Composter		recipe crafting_shaped×1 [betterend:umbrella_tree_composter]; mined betterend:umbrella_tree_composter
+item	betterend:umbrella_tree_crafting_table	Umbrella Tree Crafting Table		recipe crafting_shaped×1 [betterend:umbrella_tree_crafting_table]; mined betterend:umbrella_tree_crafting_table
+item	betterend:umbrella_tree_door	Umbrella Tree Door		recipe crafting_shaped×1, create:cutting×1 [betterend:umbrella_tree_door (+1)]	2: ars_unification:cut/fcbe/umbrella_tree_door, fcbe:umbrella_tree_door
+item	betterend:umbrella_tree_fence	Umbrella Tree Fence		recipe crafting_shaped×1, create:cutting×1 [betterend:umbrella_tree_fence (+1)]; mined betterend:umbrella_tree_fence	5: alchemistry:dissolver/fences/wooden, ars_unification:cut/mekanism/sawing/fences (+3)
+item	betterend:umbrella_tree_gate	Umbrella Tree Gate		recipe crafting_shaped×1 [betterend:umbrella_tree_gate]; mined betterend:umbrella_tree_gate
+item	betterend:umbrella_tree_hanging_sign	Hanging Umbrella Tree Sign		recipe crafting_shaped×1 [betterend:umbrella_tree_hanging_sign]	2: ars_unification:cut/fcbe/umbrella_tree_hanging_sign, fcbe:umbrella_tree_hanging_sign
+item	betterend:umbrella_tree_ladder	Umbrella Tree Ladder		recipe crafting_shaped×1 [betterend:umbrella_tree_ladder]; mined betterend:umbrella_tree_ladder
+item	betterend:umbrella_tree_log	Umbrella Tree Log		recipe crafting_shaped×1 [betterend:umbrella_tree_log]; mined betterend:umbrella_tree_log	4: ars_unification:cut/fcbe/umbrella_tree_log, betterend:umbrella_tree_bark (+2)
+item	betterend:umbrella_tree_membrane	Umbrella Tree Membrane			1: create_shimmer:mixing/shimmer_from_glowing_berries
+item	betterend:umbrella_tree_planks	Umbrella Tree Planks		recipe ars_unification:cut×4, crafting_shapeless×1, create:cutting×1, farmersdelight:cutting×4 [ars_unification:cut/fcbe/umbrella_tree_door (+9)]; mined betterend:umbrella_tree_planks; loot betterend:chests/biome, betterend:chests/umbrella_jungle	24: betterend:umbrella_tree_barrel, betterend:umbrella_tree_boat (+22)
+item	betterend:umbrella_tree_plate	Umbrella Tree Pressure Plate		recipe crafting_shaped×1 [betterend:umbrella_tree_plate]; mined betterend:umbrella_tree_plate
+item	betterend:umbrella_tree_sapling	Umbrella Tree Sapling		mined betterend:umbrella_tree_sapling; loot betterend:chests/biome, betterend:chests/umbrella_jungle	2: ars_unification:crush/oritech/pulverizer/biobasic, create_shimmer:mixing/shimmer_from_glowing_berries
+item	betterend:umbrella_tree_sign	Umbrella Tree Sign		recipe crafting_shaped×1, create:cutting×1 [betterend:umbrella_tree_sign (+1)]; mined betterend:umbrella_tree_sign	2: ars_unification:cut/fcbe/umbrella_tree_sign, fcbe:umbrella_tree_sign
+item	betterend:umbrella_tree_slab	Umbrella Tree Slab		recipe crafting_shaped×1, create:cutting×1 [betterend:umbrella_tree_slab (+1)]; mined betterend:umbrella_tree_slab	7: betterend:compat/farmersdelight/umbrella_tree_cabinet, betterend:umbrella_tree_bar_stool (+5)
+item	betterend:umbrella_tree_stairs	Umbrella Tree Stairs		recipe crafting_shaped×1, create:cutting×1 [betterend:umbrella_tree_stairs (+1)]; mined betterend:umbrella_tree_stairs
+item	betterend:umbrella_tree_stripped_bark	Stripped Umbrella Tree Wood		recipe ars_unification:cut×1, crafting_shaped×1, farmersdelight:cutting×1 [ars_unification:cut/fcbe/umbrella_tree_bark (+2)]; mined betterend:umbrella_tree_stripped_bark	10: alloyed:item_application/bronze_casing_from_wood, alloyed:item_application/steel_casing_from_wood (+8)
+item	betterend:umbrella_tree_stripped_log	Stripped Umbrella Tree Log		recipe ars_unification:cut×1, crafting_shaped×1, farmersdelight:cutting×1 [ars_unification:cut/fcbe/umbrella_tree_log (+2)]; mined betterend:umbrella_tree_stripped_log	11: alloyed:item_application/bronze_casing_from_log, alloyed:item_application/steel_casing_from_log (+9)
+item	betterend:umbrella_tree_taburet	Umbrella Tree Stool		recipe crafting_shaped×1 [betterend:umbrella_tree_taburet]; mined betterend:umbrella_tree_taburet
+item	betterend:umbrella_tree_trapdoor	Umbrella Tree Trapdoor		recipe crafting_shaped×1, create:cutting×1 [betterend:umbrella_tree_trapdoor (+1)]; mined betterend:umbrella_tree_trapdoor	3: ars_unification:cut/fcbe/umbrella_tree_trapdoor, betterend:compat/farmersdelight/umbrella_tree_cabinet (+1)
+item	betterend:umbrella_tree_wall	Umbrella Tree Wall		recipe crafting_shaped×1 [betterend:umbrella_tree_wall]; mined betterend:umbrella_tree_wall
+item	betterend:vaiolush_fern	Vaiolush Fern		mined betterend:vaiolush_fern
+item	betterend:violecite	Violecite		mined betterend:violecite	18: betterend:missing_tile, betterend:violecite_brick_slab_stonecutting (+16)
+item	betterend:violecite_bricks	Violecite Bricks		recipe crafting_shaped×1, stonecutting×1 [betterend:violecite_bricks (+1)]; mined betterend:violecite_bricks	9: betterend:missing_tile, betterend:violecite_brick_slabs_from_violecite_brick_stonecutting (+7)
+item	betterend:violecite_bricks_slab	Violecite Brick Slab		recipe crafting_shaped×1, stonecutting×2 [betterend:violecite_brick_slab_stonecutting (+2)]; mined betterend:violecite_bricks_slab	1: betterend:violecite_lantern
+item	betterend:violecite_bricks_stairs	Violecite Brick Stairs		recipe crafting_shaped×1, stonecutting×2 [betterend:violecite_brick_stair_from_violecite_brick_stonecutting (+2)]; mined betterend:violecite_bricks_stairs
+item	betterend:violecite_bricks_wall	Violecite Brick Wall		recipe crafting_shaped×1, stonecutting×2 [betterend:violecite_brick_wall_from_violecite_brick_stonecutting (+2)]; mined betterend:violecite_bricks_wall
+item	betterend:violecite_button	Violecite Button		recipe crafting_shapeless×1 [betterend:violecite_button]; mined betterend:violecite_button
+item	betterend:violecite_flower_pot	Violecite Flower Pot		recipe crafting_shaped×1 [betterend:violecite_flower_pot]; mined betterend:violecite_flower_pot
+item	betterend:violecite_furnace	Violecite Furnace		recipe crafting_shaped×1 [betterend:violecite_furnace]
+item	betterend:violecite_lantern	Violecite Lantern		recipe crafting_shaped×1 [betterend:violecite_lantern]; mined betterend:violecite_lantern
+item	betterend:violecite_pedestal	Violecite Pedestal		recipe crafting_shaped×1 [betterend:violecite_pedestal]; mined betterend:violecite_pedestal
+item	betterend:violecite_pillar	Violecite Pillar		recipe crafting_shaped×1, stonecutting×1 [betterend:violecite_pillar (+1)]; mined betterend:violecite_pillar	1: betterend:violecite_pedestal
+item	betterend:violecite_plate	Violecite Pressure Plate		recipe crafting_shaped×1 [betterend:violecite_pressure_plate]; mined betterend:violecite_plate
+item	betterend:violecite_polished	Polished Violecite		recipe crafting_shaped×1, stonecutting×1 [betterend:violecite_polished (+1)]; mined betterend:violecite_polished	1: betterend:violecite_tiles
+item	betterend:violecite_slab	Violecite Slab		recipe crafting_shaped×1, stonecutting×1 [betterend:violecite_slab (+1)]; mined betterend:violecite_slab	3: betterend:violecite_lantern, betterend:violecite_pedestal (+1)
+item	betterend:violecite_stairs	Violecite Stairs		recipe crafting_shaped×1, stonecutting×1 [betterend:violecite_stairs (+1)]; mined betterend:violecite_stairs
+item	betterend:violecite_tiles	Violecite Tiles		recipe crafting_shaped×1, stonecutting×1 [betterend:violecite_tiles (+1)]; mined betterend:violecite_tiles	1: betterend:missing_tile
+item	betterend:violecite_wall	Violecite Wall		recipe crafting_shaped×1, stonecutting×1 [betterend:violecite_wall (+1)]; mined betterend:violecite_wall
+item	betterend:virid_jadestone	Virid Jadestone		mined betterend:virid_jadestone	17: betterend:virid_jadestone_brick_slab_stonecutting, betterend:virid_jadestone_brick_stair_stonecutting (+15)
+item	betterend:virid_jadestone_bricks	Virid Jadestone Bricks		recipe crafting_shaped×1, stonecutting×1 [betterend:virid_jadestone_bricks (+1)]; mined betterend:virid_jadestone_bricks	8: betterend:virid_jadestone_brick_slabs_from_virid_jadestone_brick_stonecutting, betterend:virid_jadestone_brick_stair_from_virid_jadestone_brick_stonecutting (+6)
+item	betterend:virid_jadestone_bricks_slab	Virid Jadestone Brick Slab		recipe crafting_shaped×1, stonecutting×2 [betterend:virid_jadestone_brick_slab_stonecutting (+2)]; mined betterend:virid_jadestone_bricks_slab	1: betterend:virid_jadestone_lantern
+item	betterend:virid_jadestone_bricks_stairs	Virid Jadestone Brick Stairs		recipe crafting_shaped×1, stonecutting×2 [betterend:virid_jadestone_brick_stair_from_virid_jadestone_brick_stonecutting (+2)]; mined betterend:virid_jadestone_bricks_stairs
+item	betterend:virid_jadestone_bricks_wall	Virid Jadestone Brick Wall		recipe crafting_shaped×1, stonecutting×2 [betterend:virid_jadestone_brick_wall_from_virid_jadestone_brick_stonecutting (+2)]; mined betterend:virid_jadestone_bricks_wall
+item	betterend:virid_jadestone_button	Virid Jadestone Button		recipe crafting_shapeless×1 [betterend:virid_jadestone_button]; mined betterend:virid_jadestone_button
+item	betterend:virid_jadestone_flower_pot	Virid Jadestone Flower Pot		recipe crafting_shaped×1 [betterend:virid_jadestone_flower_pot]; mined betterend:virid_jadestone_flower_pot
+item	betterend:virid_jadestone_furnace	Virid Jadestone Furnace		recipe crafting_shaped×1 [betterend:virid_jadestone_furnace]
+item	betterend:virid_jadestone_lantern	Virid Jadestone Lantern		recipe crafting_shaped×1 [betterend:virid_jadestone_lantern]; mined betterend:virid_jadestone_lantern
+item	betterend:virid_jadestone_pedestal	Virid Jadestone Pedestal		recipe crafting_shaped×1 [betterend:virid_jadestone_pedestal]; mined betterend:virid_jadestone_pedestal
+item	betterend:virid_jadestone_pillar	Virid Jadestone Pillar		recipe crafting_shaped×1, stonecutting×1 [betterend:virid_jadestone_pillar (+1)]; mined betterend:virid_jadestone_pillar	1: betterend:virid_jadestone_pedestal
+item	betterend:virid_jadestone_plate	Virid Jadestone Pressure Plate		recipe crafting_shaped×1 [betterend:virid_jadestone_pressure_plate]; mined betterend:virid_jadestone_plate
+item	betterend:virid_jadestone_polished	Virid Jadestone Polished		recipe crafting_shaped×1, stonecutting×1 [betterend:virid_jadestone_polished (+1)]; mined betterend:virid_jadestone_polished	1: betterend:virid_jadestone_tiles
+item	betterend:virid_jadestone_slab	Virid Jadestone Slab		recipe crafting_shaped×1, stonecutting×1 [betterend:virid_jadestone_slab (+1)]; mined betterend:virid_jadestone_slab	3: betterend:virid_jadestone_lantern, betterend:virid_jadestone_pedestal (+1)
+item	betterend:virid_jadestone_stairs	Virid Jadestone Stairs		recipe crafting_shaped×1, stonecutting×1 [betterend:virid_jadestone_stairs (+1)]; mined betterend:virid_jadestone_stairs
+item	betterend:virid_jadestone_tiles	Virid Jadestone Tiles		recipe crafting_shaped×1, stonecutting×1 [betterend:virid_jadestone_tiles (+1)]; mined betterend:virid_jadestone_tiles
+item	betterend:virid_jadestone_wall	Virid Jadestone Wall		recipe crafting_shaped×1, stonecutting×1 [betterend:virid_jadestone_wall (+1)]; mined betterend:virid_jadestone_wall
+structure	betterend:blossoming_spires_house		minecraft:jigsaw, top_layer_modification	betterend:blossoming_spires_house spacing 48/16; 1 biomes: betterend:blossoming_spires
+structure	betterend:blossoming_spires_ruins		minecraft:jigsaw, surface_structures	betterend:blossoming_spires_ruins spacing 10/4; 1 biomes: betterend:blossoming_spires
+structure	betterend:chorus_forest_fallen_tree		minecraft:jigsaw, surface_structures	betterend:chorus_forest_fallen_tree spacing 22/10; 1 biomes: betterend:chorus_forest
+structure	betterend:chorus_forest_ruins		minecraft:jigsaw, surface_structures	betterend:chorus_forest_ruins spacing 16/8; 1 biomes: betterend:chorus_forest
+structure	betterend:chorus_forest_stump		minecraft:jigsaw, surface_structures	betterend:chorus_forest_stump spacing 24/12; 1 biomes: betterend:chorus_forest
+structure	betterend:crashed_ship		minecraft:jigsaw, surface_structures	betterend:crashed_ship spacing 48/24; 30 biomes: betterend:amber_land, betterend:blossoming_spires, betterend:chorus_forest (+27)
+structure	betterend:end_bridge		betterend:end_bridge, surface_structures	betterend:end_bridge spacing 12/4; 3 biomes: betterend:flower_islets, betterend:waterfall_ponds, minecraft:small_end_islands
+structure	betterend:end_lake		betterend:end_lake, lakes	betterend:end_lake spacing 12/2; 2 biomes: betterend:foggy_mushroomland, betterend:umbrella_jungle
+structure	betterend:end_lake_normal		betterend:end_lake_normal, lakes	betterend:end_lake_normal spacing 10/4; 1 biomes: betterend:lantern_woods
+structure	betterend:end_lake_rare		betterend:end_lake_rare, lakes	betterend:end_lake_rare spacing 12/4; 4 biomes: betterend:amber_land, betterend:chorus_forest, betterend:glowing_grasslands (+1)
+structure	betterend:end_village		minecraft:jigsaw, surface_structures	betterend:end_village spacing 68/16; 2 biomes: betterend:dust_wastelands, betterend:glowing_grasslands
+structure	betterend:eternal_portal		betterend:eternal_portal, raw_generation	betterend:eternal_portal spacing 80/24; 13 biomes: betterend:chorus_forest, betterend:dragon_graveyards, betterend:dry_shrubland (+10)
+structure	betterend:foggy_mushroomland_fallen_tree		minecraft:jigsaw, surface_structures	betterend:foggy_mushroomland_fallen_tree spacing 24/12; 1 biomes: betterend:foggy_mushroomland
+structure	betterend:foggy_mushroomland_library		minecraft:jigsaw, surface_structures	betterend:foggy_mushroomland_library spacing 32/16; 1 biomes: betterend:foggy_mushroomland
+structure	betterend:foggy_mushroomland_ruins		minecraft:jigsaw, surface_structures	betterend:foggy_mushroomland_ruins spacing 18/8; 1 biomes: betterend:foggy_mushroomland
+structure	betterend:foggy_mushroomland_stump		minecraft:jigsaw, surface_structures	betterend:foggy_mushroomland_stump spacing 24/12; 1 biomes: betterend:foggy_mushroomland
+structure	betterend:foggy_mushroomland_tree_house		minecraft:jigsaw, surface_structures	betterend:foggy_mushroomland_tree_house spacing 32/16; 1 biomes: betterend:foggy_mushroomland
+structure	betterend:giant_ice_star		betterend:giant_ice_star, surface_structures	betterend:giant_ice_star spacing 32/16; 1 biomes: betterend:ice_starfield
+structure	betterend:giant_mossy_glowshroom		betterend:giant_mossy_glowshroom, surface_structures	betterend:giant_mossy_glowshroom spacing 32/16; 1 biomes: betterend:foggy_mushroomland
+structure	betterend:lantern_woods_cabin		minecraft:jigsaw, surface_structures	betterend:lantern_woods_cabin spacing 32/16; 1 biomes: betterend:lantern_woods
+structure	betterend:lantern_woods_light_1		minecraft:jigsaw, surface_structures	betterend:lantern_woods_light_1 spacing 32/16; 1 biomes: betterend:lantern_woods
+structure	betterend:lantern_woods_log		minecraft:jigsaw, surface_structures	betterend:lantern_woods_log spacing 24/12; 1 biomes: betterend:lantern_woods
+structure	betterend:lantern_woods_ruins		minecraft:jigsaw, surface_structures	betterend:lantern_woods_ruins spacing 24/12; 1 biomes: betterend:lantern_woods
+structure	betterend:lantern_woods_stump		minecraft:jigsaw, surface_structures	betterend:lantern_woods_stump spacing 18/8; 1 biomes: betterend:lantern_woods
+structure	betterend:megalake		betterend:megalake, lakes	betterend:megalake spacing 8/2; 1 biomes: betterend:megalake
+structure	betterend:megalake_small		betterend:megalake_small, lakes	betterend:megalake spacing 8/2; 1 biomes: betterend:megalake_grove
+structure	betterend:mountain		betterend:mountain, raw_generation	betterend:mountain spacing 6/4; 1 biomes: betterend:crystal_mountains
+structure	betterend:painted_mountain		betterend:painted_mountain, raw_generation	betterend:mountain spacing 6/4; 1 biomes: betterend:painted_mountains
+structure	betterend:shadow_forest_fallen_log		minecraft:jigsaw, surface_structures	betterend:shadow_forest_fallen_log spacing 28/14; 1 biomes: betterend:shadow_forest
+structure	betterend:shadow_forest_ruins		minecraft:jigsaw, surface_structures	betterend:shadow_forest_ruins spacing 14/6; 1 biomes: betterend:shadow_forest
+structure	betterend:shadow_forest_small_mansion		minecraft:jigsaw, surface_structures	betterend:shadow_forest_small_mansion spacing 40/20; 1 biomes: betterend:shadow_forest
+structure	betterend:shadow_forest_stump		minecraft:jigsaw, surface_structures	betterend:shadow_forest_stump spacing 28/14; 1 biomes: betterend:shadow_forest
+structure	betterend:small_island		betterend:small_island, raw_generation	betterend:small_island spacing 10/4; 2 biomes: betterend:flower_islets, betterend:waterfall_ponds
+structure	betterend:sulphuric_cave		betterend:sulphuric_cave, raw_generation	betterend:sulphuric_cave spacing 18/8; 1 biomes: betterend:sulphur_springs
+structure	betterend:umbrella_jungle_house_1		minecraft:jigsaw, surface_structures	betterend:umbrella_jungle_house_1 spacing 32/16; 1 biomes: betterend:umbrella_jungle
+structure	betterend:umbrella_jungle_house_2		minecraft:jigsaw, surface_structures	betterend:umbrella_jungle_house_2 spacing 32/16; 1 biomes: betterend:umbrella_jungle
+structure	betterend:umbrella_jungle_jellyshroom_cluster		minecraft:jigsaw, surface_structures	betterend:umbrella_jungle_jellyshroom_cluster spacing 32/16; 1 biomes: betterend:umbrella_jungle
+structure	betterend:umbrella_jungle_ruins		minecraft:jigsaw, surface_structures	betterend:umbrella_jungle_ruins spacing 14/6; 1 biomes: betterend:umbrella_jungle

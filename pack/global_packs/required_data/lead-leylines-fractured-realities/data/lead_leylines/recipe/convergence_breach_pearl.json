@@ -2,9 +2,9 @@
   "type": "gateways:gate_recipe",
   "group": "gateways",
   "pattern": [
-    "ACA",
-    "DKD",
-    "ACA"
+    " C ",
+    "DAK",
+    " C "
   ],
   "key": {
     "A": { "item": "kubejs:leyline_anchor_core" },

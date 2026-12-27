@@ -1,0 +1,28 @@
+kind	id	name	stats	obtain	used_in
+chemical	replicatemekanism:earth_matter			registry mekanism:chemical
+chemical	replicatemekanism:ender_matter			registry mekanism:chemical
+chemical	replicatemekanism:living_matter			registry mekanism:chemical
+chemical	replicatemekanism:metallic_matter			registry mekanism:chemical
+chemical	replicatemekanism:nether_matter			registry mekanism:chemical
+chemical	replicatemekanism:organic_matter			registry mekanism:chemical
+chemical	replicatemekanism:precious_matter			registry mekanism:chemical
+chemical	replicatemekanism:quantum_matter			registry mekanism:chemical
+chemical	replicatemekanism:replica	Replica		registry mekanism:chemical
+item	replicatemekanism:collapser	Reality Collapser		recipe crafting_shaped×1 [replicatemekanism:crafting/collapser/collapser_recipe]; mined replicatemekanism:collapser	1: replicatemekanism:crafting/collapser/basic_collapser_recipe
+item	replicatemekanism:collapser_advanced	Advanced Reality Collapser		recipe crafting_shaped×1 [replicatemekanism:crafting/collapser/advanced_collapser_recipe]; mined replicatemekanism:collapser_advanced	1: replicatemekanism:crafting/collapser/elite_collapser_recipe
+item	replicatemekanism:collapser_basic	Basic Reality Collapser		recipe crafting_shaped×1 [replicatemekanism:crafting/collapser/basic_collapser_recipe]; mined replicatemekanism:collapser_basic	1: replicatemekanism:crafting/collapser/advanced_collapser_recipe
+item	replicatemekanism:collapser_elite	Elite Reality Collapser		recipe crafting_shaped×1 [replicatemekanism:crafting/collapser/elite_collapser_recipe]; mined replicatemekanism:collapser_elite	1: replicatemekanism:crafting/collapser/ultimate_collapser_recipe
+item	replicatemekanism:collapser_ultimate	Ultimate Reality Collapser		recipe crafting_shaped×1 [replicatemekanism:crafting/collapser/ultimate_collapser_recipe]; mined replicatemekanism:collapser_ultimate
+item	replicatemekanism:enriched_replica	Enriched Replica		recipe mekanism:enriching×1 [replicatemekanism:enriching/enriched/enriched_replica_recipe]	1: replicatemekanism:chemical_conversion/replica_from_enriched
+item	replicatemekanism:forensic_chamber	Forensic Chamber		recipe crafting_shaped×1 [replicatemekanism:crafting/forensic_chamber_recipe]; mined replicatemekanism:forensic_chamber
+item	replicatemekanism:imaginator	Imaginator		recipe crafting_shaped×1 [replicatemekanism:crafting/imaginator/imaginator_recipe]; mined replicatemekanism:imaginator	1: replicatemekanism:crafting/imaginator/basic_imaginator_recipe
+item	replicatemekanism:imaginator_advanced	Advanced Imaginator		recipe crafting_shaped×1 [replicatemekanism:crafting/imaginator/advanced_imaginator_recipe]; mined replicatemekanism:imaginator_advanced	1: replicatemekanism:crafting/imaginator/elite_imaginator_recipe
+item	replicatemekanism:imaginator_basic	Basic Imaginator		recipe crafting_shaped×1 [replicatemekanism:crafting/imaginator/basic_imaginator_recipe]; mined replicatemekanism:imaginator_basic	1: replicatemekanism:crafting/imaginator/advanced_imaginator_recipe
+item	replicatemekanism:imaginator_elite	Elite Imaginator		recipe crafting_shaped×1 [replicatemekanism:crafting/imaginator/elite_imaginator_recipe]; mined replicatemekanism:imaginator_elite	1: replicatemekanism:crafting/imaginator/ultimate_imaginator_recipe
+item	replicatemekanism:imaginator_ultimate	Ultimate Imaginator		recipe crafting_shaped×1 [replicatemekanism:crafting/imaginator/ultimate_imaginator_recipe]; mined replicatemekanism:imaginator_ultimate
+item	replicatemekanism:replica_alloy	Replica Alloy		recipe mekanism:metallurgic_infusing×1 [replicatemekanism:metallurgic_infusing/replica_alloy]	6: replicatemekanism:crafting/collapser/collapser_recipe, replicatemekanism:crafting/forensic_chamber_recipe (+4)
+item	replicatemekanism:replica_control_circuit	Replica Control Circuit		recipe crafting_shaped×1 [replicatemekanism:crafting/replica_control_circuit_recipe]	4: replicatemekanism:crafting/collapser/collapser_recipe, replicatemekanism:crafting/forensic_chamber_recipe (+2)
+item	replicatemekanism:replica_dust	Replica Dust		recipe ars_nouveau:crush×1, mekanism:crushing×1, mekanism:enriching×1 [ars_unification:crush/replicatemekanism/crushing/dust/replica_dust_from_ingot_recipe (+2)]	2: replicatemekanism:chemical_conversion/replica_from_dust, replicatemekanism:enriching/enriched/enriched_replica_recipe
+item	replicatemekanism:replica_incomplete_control_circuit	Replica Incomplete Control Circuit		recipe mekanism:metallurgic_infusing×1 [replicatemekanism:metallurgic_infusing/replica_incomplete_control_circuit]	1: replicatemekanism:crafting/replica_control_circuit_recipe
+item	replicatemekanism:replica_tier_installer	Replica Tier Installer		recipe crafting_shaped×1 [replicatemekanism:crafting/replica_tier_installer_recipe]
+item	replicatemekanism:replica_upgrade	Replica Upgrade		recipe crafting_shaped×1 [replicatemekanism:crafting/replica_upgrade_recipe]

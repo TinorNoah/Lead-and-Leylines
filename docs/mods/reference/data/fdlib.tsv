@@ -1,0 +1,4 @@
+kind	id	name	stats	obtain	used_in
+block	fdlib:test	block.fdlib.test	hardness 1.5
+entity	fdlib:client_camera	entity.fdlib.client_camera	misc, health 20
+item	fdlib:test_multiblock	block.fdlib.test_multiblock

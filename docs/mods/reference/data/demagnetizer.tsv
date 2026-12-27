@@ -1,0 +1,2 @@
+kind	id	name	stats	obtain	used_in
+item	demagnetizer:demagnetizer	Demagnetizer		recipe crafting_shaped×1 [demagnetizer:demagnetizer]; mined demagnetizer:demagnetizer

@@ -1,0 +1,10 @@
+kind	id	name	stats	obtain	used_in
+block	buildinggadgets2:render_block	Render Block (DO NOT USE)	hardness 20
+item	buildinggadgets2:gadget_building	Building Gadget	durability 500000	recipe crafting_shaped×1 [buildinggadgets2:gadget_building]
+item	buildinggadgets2:gadget_copy_paste	Copy Paste Gadget	durability 1e+06	recipe crafting_shaped×1 [buildinggadgets2:gadget_copy_paste]
+item	buildinggadgets2:gadget_cut_paste	Cut Paste Gadget	durability 5e+06	recipe crafting_shaped×1 [buildinggadgets2:gadget_cut_paste]
+item	buildinggadgets2:gadget_destruction	Destruction Gadget	durability 2e+06	recipe crafting_shaped×1 [buildinggadgets2:gadget_destruction]
+item	buildinggadgets2:gadget_exchanging	Exchanging Gadget	durability 500000	recipe crafting_shaped×1 [buildinggadgets2:gadget_exchanging]
+item	buildinggadgets2:redprint	Redprint
+item	buildinggadgets2:template	Template
+item	buildinggadgets2:template_manager	Template Manager		recipe crafting_shaped×1 [buildinggadgets2:template_manager]; mined buildinggadgets2:template_manager

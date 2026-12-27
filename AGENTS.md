@@ -25,6 +25,7 @@ From `pack/`:
 From the repo root:
 
 - After every mod add or remove: hand-edit `docs/installed/catalog.toml` (see `docs/installed/MAINTENANCE.md`), then `python3 scripts/installed_catalog.py` and `--check`. `docs/mods/manifest.md` is generated: `python3 scripts/mod_inventory.py --write` and `--check`, never by hand.
+- After every mod add, remove, or update, and every override change: update `docs/mods/reference/` from the actual jar code in the same change, then `python3 scripts/mod_reference.py check`. Procedure: `docs/installed/MAINTENANCE.md` ("Mod reference"). To look something up, start at `docs/mods/reference/README.md` or `python3 scripts/mod_reference.py show <id>`.
 - After a mod or config change: `python scripts/smoke_test.py` (`--skip-bench` boot-only, `--keep` keeps logs) before `test-server`. After a big content add, also boot a client.
 - Local Prism sync: `python scripts/update_prism.py` (setup in CONTRIBUTING.md). Fully quit the game first after removing a `both` worldgen or fluid mod.
 

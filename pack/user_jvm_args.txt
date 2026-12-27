@@ -4,8 +4,7 @@
 # No -Xms/-Xmx here: heap stays computed in server/run.sh (container minus 2G
 # headroom) and in the launcher Memory tab, so a heap line must never silently
 # override it.
-# Kept from this pack: 5x login/read timeout (prevents "Timed Out" kicks
-# during registry sync on join).
+# Kept from this pack: raised read timeout (see the last flag).
 # Prism: scripts/update_prism.py copies these flags into instance.cfg.
 # Dedicated NeoForge: server/run.sh is @this file plus @unix_args.txt.
 # Other launchers: paste the same flags into that instance's Java arguments.
@@ -18,6 +17,6 @@
 -XX:+ParallelRefProcEnabled
 -XX:+DisableExplicitGC
 -XX:+AlwaysPreTouch
-# Login/read timeout: 5× the 30s NeoForge default (prevents "Timed Out" kicks during registry sync on join).
--Dfml.loginTimeout=150
--Dfml.readTimeout=150
+# Read timeout in seconds (NeoForge default 30). Connectivity overrides it with disconnectTimeout in
+# config/connectivity.json, which is the value that counts; this is the fallback if that mixin fails.
+-Dneoforge.readTimeout=300

@@ -1,0 +1,45 @@
+kind	id	name	stats	obtain	used_in
+block	illagerinvasion:magic_fire	Magic Fire	hardness 0
+entity	illagerinvasion:alchemist	Alchemist	monster, health 24, damage 2	placed in illagerinvasion:mobs/alchemist	loot illagerinvasion:entities/alchemist
+entity	illagerinvasion:archivist	Archivist	monster, health 24, damage 2	placed in illagerinvasion:mobs/archivist	loot illagerinvasion:entities/archivist
+entity	illagerinvasion:basher	Basher	monster, health 32, damage 3	structure spawns illagerinvasion:illager_fort; placed in illagerinvasion:mobs/basher	loot illagerinvasion:entities/basher
+entity	illagerinvasion:firecaller	Firecaller	monster, health 32, damage 2	placed in illagerinvasion:mobs/firecaller	loot illagerinvasion:entities/firecaller
+entity	illagerinvasion:inquisitor	Inquisitor	monster, health 80, damage 10	placed in illagerinvasion:mobs/inquisitor	loot illagerinvasion:entities/inquisitor
+entity	illagerinvasion:invoker	Invoker	monster, health 250, damage 8		loot illagerinvasion:entities/invoker
+entity	illagerinvasion:marauder	Marauder	monster, health 24, damage 2	structure spawns illagerinvasion:illager_fort; placed in illagerinvasion:mobs/marauder	loot illagerinvasion:entities/marauder
+entity	illagerinvasion:necromancer	Necromancer	monster, health 32, damage 2	placed in illagerinvasion:mobs/necromancer	loot illagerinvasion:entities/necromancer
+entity	illagerinvasion:provoker	Provoker	monster, health 24, damage 2	structure spawns illagerinvasion:illager_fort; placed in illagerinvasion:mobs/provoker	loot illagerinvasion:entities/provoker
+entity	illagerinvasion:sorcerer	Sorcerer	monster, health 32, damage 2	placed in illagerinvasion:mobs/sorcerer	loot illagerinvasion:entities/sorcerer
+entity	illagerinvasion:surrendered	Surrendered	monster, health 14, damage 5		loot illagerinvasion:entities/surrendered
+entity-other	illagerinvasion:flying_magma	entity.illagerinvasion.flying_magma	misc
+entity-other	illagerinvasion:hatchet	entity.illagerinvasion.hatchet	misc
+entity-other	illagerinvasion:invoker_fangs	entity.illagerinvasion.invoker_fangs	misc
+entity-other	illagerinvasion:skull_bolt	entity.illagerinvasion.skull_bolt	misc
+item	illagerinvasion:alchemist_spawn_egg	Alchemist Spawn Egg
+item	illagerinvasion:archivist_spawn_egg	Archivist Spawn Egg
+item	illagerinvasion:basher_spawn_egg	Basher Spawn Egg
+item	illagerinvasion:firecaller_spawn_egg	Firecaller Spawn Egg
+item	illagerinvasion:hallowed_gem	Hallowed Gem		recipe crafting_shaped×1 [illagerinvasion:hallowed_gem]	1: illagerinvasion:horn_of_sight
+item	illagerinvasion:horn_of_sight	Horn of Sight		recipe crafting_shaped×1 [illagerinvasion:horn_of_sight]
+item	illagerinvasion:illusionary_dust	Illusionary Dust		loot illagerinvasion:chests/illusioner_tower_stairs, illagerinvasion:entities/inject/illusioner	1: illagerinvasion:hallowed_gem
+item	illagerinvasion:illusioner_spawn_egg	Illusioner Spawn Egg
+item	illagerinvasion:imbuing_table	Imbuing Table		recipe crafting_shaped×1 [illagerinvasion:imbuing_table]; mined illagerinvasion:imbuing_table
+item	illagerinvasion:inquisitor_spawn_egg	Inquisitor Spawn Egg
+item	illagerinvasion:invoker_spawn_egg	Invoker Spawn Egg
+item	illagerinvasion:lost_candle	Lost Candle		loot illagerinvasion:chests/labyrinth_map
+item	illagerinvasion:magical_fire_charge	Magical Fire Charge
+item	illagerinvasion:marauder_spawn_egg	Marauder Spawn Egg
+item	illagerinvasion:necromancer_spawn_egg	Necromancer Spawn Egg
+item	illagerinvasion:platinum_chunk	Platinum Chunk		loot illagerinvasion:entities/inject/pillager, illagerinvasion:entities/inject/ravager, illagerinvasion:entities/inquisitor	1: illagerinvasion:platinum_sheet
+item	illagerinvasion:platinum_infused_hatchet	Platinum Infused Hatchet	durability 327, attack_damage +6 mainhand, attack_speed -1.9 mainhand, epicfight_poise:poise_damage +50 mainhand, epicfight_poise:stance_damage +4 mainhand
+item	illagerinvasion:platinum_sheet	Platinum Sheet		recipe crafting_shapeless×1 [illagerinvasion:platinum_sheet]
+item	illagerinvasion:primal_essence	Primal Essence		loot illagerinvasion:entities/invoker	1: illagerinvasion:imbuing_table
+item	illagerinvasion:provoker_spawn_egg	Provoker Spawn Egg
+item	illagerinvasion:sorcerer_spawn_egg	Sorcerer Spawn Egg
+item	illagerinvasion:surrendered_spawn_egg	Surrendered Spawn Egg
+item	illagerinvasion:unusual_dust	Unusual Dust		loot illagerinvasion:chests/sorcerer_hut, illagerinvasion:entities/sorcerer	1: illagerinvasion:hallowed_gem
+structure	illagerinvasion:firecaller_hut		minecraft:jigsaw, surface_structures	illagerinvasion:firecaller_hut spacing 84/56; 14 biomes: biomeswevegone:red_rock_peaks, biomeswevegone:red_rock_valley, biomeswevegone:rugged_badlands (+11)
+structure	illagerinvasion:illager_fort		minecraft:jigsaw, surface_structures	illagerinvasion:illager_fort spacing 84/56; 25 biomes: biomeswevegone:frosted_taiga, biomeswevegone:maple_taiga, minecraft:old_growth_pine_taiga (+22)
+structure	illagerinvasion:illusioner_tower		minecraft:jigsaw, surface_structures	illagerinvasion:illusioner_tower spacing 84/56; 5 biomes: minecraft:dark_forest, minecraft:old_growth_pine_taiga, minecraft:old_growth_spruce_taiga (+2)
+structure	illagerinvasion:labyrinth		illagerinvasion:labyrinth, surface_structures	illagerinvasion:labyrinth spacing 96/52; 109 biomes: ars_elemental:blazing_forest, ars_elemental:cascading_forest, ars_elemental:flashing_forest (+106)
+structure	illagerinvasion:sorcerer_hut		minecraft:jigsaw, surface_structures	illagerinvasion:sorcerer_hut spacing 36/28; 1 biomes: minecraft:dark_forest

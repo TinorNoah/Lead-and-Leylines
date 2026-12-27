@@ -1,0 +1,623 @@
+kind	id	name	stats	obtain	used_in
+block	tfmg:blast_furnace_reinforcement_wall	Blast Furnace Reinforcement Wall	hardness 3
+block	tfmg:blue_fire	block.tfmg.blue_fire	hardness 0
+block	tfmg:concrete_encased_cable_tube	Concrete Encased Cable Tube	hardness 3
+block	tfmg:concrete_encased_electric_post	Concrete Encased Electric Post	hardness 3
+block	tfmg:concrete_encased_industrial_pipe	Concrete Encased Industrial Pipe	hardness 3
+block	tfmg:cooling_fluid	Cooling Fluid	hardness 100	recipe create:mixing×1 [tfmg:mixing/cooling_fluid]
+block	tfmg:copycat_cable_base	Copycat Cable Base	hardness 3
+block	tfmg:creosote	Creosote	hardness 100	recipe tfmg:coking×2 [tfmg:coking/charcoal (+1)]
+block	tfmg:crude_oil	Crude Oil	hardness 100
+block	tfmg:diesel	Diesel	hardness 100	recipe tfmg:distillation×6 [tfmg:distillation/crude_oil (+5)]
+block	tfmg:encased_aluminum_pipe	Encased Aluminum Pipe	hardness 3
+block	tfmg:encased_brass_pipe	Encased Brass Pipe	hardness 3
+block	tfmg:encased_cast_iron_pipe	Encased Cast Iron Pipe	hardness 3
+block	tfmg:encased_diode	Encased Diode	hardness 3
+block	tfmg:encased_plastic_pipe	Encased Plastic Pipe	hardness 3
+block	tfmg:encased_potentiometer	Encased Potentiometer	hardness 3
+block	tfmg:encased_steel_pipe	Encased Steel Pipe	hardness 3
+block	tfmg:gasoline	Gasoline	hardness 100	recipe tfmg:distillation×3 [tfmg:distillation/crude_oil (+2)]
+block	tfmg:glass_aluminum_pipe	Glass Aluminum Pipe	hardness 3
+block	tfmg:glass_brass_pipe	Glass Brass Pipe	hardness 3
+block	tfmg:glass_cast_iron_pipe	Glass Cast Iron Pipe	hardness 3
+block	tfmg:glass_plastic_pipe	Glass Plastic Pipe	hardness 3
+block	tfmg:glass_steel_pipe	Glass Steel Pipe	hardness 3
+block	tfmg:green_fire	block.tfmg.green_fire	hardness 0
+block	tfmg:heavy_oil	Heavy Oil	hardness 100	recipe tfmg:distillation×6 [tfmg:distillation/crude_oil (+5)]
+block	tfmg:kerosene	Kerosene	hardness 100	recipe tfmg:distillation×4 [tfmg:distillation/crude_oil (+3)]
+block	tfmg:large_transformer	Large Transformer	hardness 3
+block	tfmg:liquid_asphalt	Liquid Asphalt	hardness 100	recipe create:mixing×1 [tfmg:mixing/liquid_asphalt]
+block	tfmg:liquid_concrete	Liquid Concrete	hardness 100	recipe create:mixing×1, tfmg:vat_machine_recipe×1 [tfmg:mixing/liquid_concrete (+1)]
+block	tfmg:liquid_silicon	Liquid Silicon	hardness 100	recipe create:mixing×5, createbigcannons:melting×3, tfmg:industrial_blasting×1, tfmg:vat_machine_recipe×3 [createmetalwork:bigcannons/melting/silicon_block_from_tfmg (+11)]
+block	tfmg:lithium_fire	block.tfmg.lithium_fire	hardness 0
+block	tfmg:lubrication_oil	Lubrication Oil	hardness 100	recipe tfmg:distillation×3 [tfmg:distillation/heavy_oil (+2)]
+block	tfmg:molten_plastic	Molten Plastic	hardness 100	recipe tfmg:vat_machine_recipe×2 [tfmg:vat_machine_recipe/plastic_from_ethylene (+1)]
+block	tfmg:molten_slag	Molten Slag	hardness 100	recipe tfmg:industrial_blasting×43, tfmg:vat_machine_recipe×107 [createmetalwork:tfmg/arc_furnace/aethersent (+149)]
+block	tfmg:molten_steel	Molten Steel	hardness 100	recipe tfmg:vat_machine_recipe×1 [tfmg:vat_machine_recipe/arc_furnace_steel]
+block	tfmg:napalm	Napalm	hardness 100	recipe create:mixing×1 [tfmg:mixing/napalm]
+block	tfmg:naphtha	Naphtha	hardness 100	recipe tfmg:distillation×2 [tfmg:distillation/crude_oil (+1)]
+block	tfmg:reinforced_fireproof_bricks	Reinforced Fireproof Bricks	hardness 2
+block	tfmg:rusted_blast_furnace_reinforcement_wall	Rusted Blast Furnace Reinforcement Wall	hardness 3
+block	tfmg:sulfuric_acid	Sulfuric Acid	hardness 100	recipe create:mixing×1, tfmg:vat_machine_recipe×1 [mekanism_tfmg_compat:chemical/mek_sulfuric_acid2tfmg_sulfuric_acid (+1)]
+effect	tfmg:hellfire	Hellfire
+entity-other	tfmg:blue_spark	Blue Spark	misc
+entity-other	tfmg:copper_grenade	Copper Grenade	misc
+entity-other	tfmg:dry_ice_flake	Dry Ice Flake	misc
+entity-other	tfmg:green_spark	Green Spark	misc
+entity-other	tfmg:lithium_spark	Lithium Spark	misc
+entity-other	tfmg:napalm_bomb_entity	Napalm Bomb Entity	misc
+entity-other	tfmg:napalm_potato	Napalm Potato	misc
+entity-other	tfmg:pipe_bomb	Pipe Bomb	misc
+entity-other	tfmg:spark	Spark	misc
+entity-other	tfmg:thermite_grenade	Thermite Grenade	misc
+entity-other	tfmg:zinc_grenade	Zinc Grenade	misc
+item	tfmg:accumulator	Accumulator		recipe crafting_shaped×2 [tfmg:crafting/materials/accumulator (+1)]; mined tfmg:accumulator	1: mekanism:teleportation_core
+item	tfmg:advanced_potato_cannon	Advanced Potato Cannon	durability 500	recipe create:mechanical_crafting×1 [tfmg:mechanical_crafting/advanced_potato_cannon]
+item	tfmg:air_bucket	Air Tank		recipe create:filling×1 [tfmg:filling/air_tank]
+item	tfmg:air_intake	Air Intake		recipe crafting_shaped×1 [tfmg:crafting/materials/air_intake]; mined tfmg:air_intake
+item	tfmg:aluminum_axe	Aluminum Axe	durability 220, attack_damage +8 mainhand, attack_speed -3.2 mainhand, epicfight:stamina -4.5 mainhand, epicfight_poise:poise_damage +300 mainhand, epicfight_poise:stance_damage +15 mainhand	recipe crafting_shaped×1 [tfmg:crafting/materials/aluminum_axe]
+item	tfmg:aluminum_bars	Aluminum Bars		recipe stonecutting×1 [tfmg:aluminum_bars_from_ingots_aluminum_stonecutting]; mined tfmg:aluminum_bars	2: tfmg:crafting/materials/centrifuge, tfmg:mechanical_crafting/flamethrower
+item	tfmg:aluminum_block	Block of Aluminum			6: alchemistry:dissolver/storage_blocks/aluminum, chemlib:aluminum_block_to_ingot (+4)
+item	tfmg:aluminum_cable_hub	Aluminum Cable Hub		recipe crafting_shaped×1 [tfmg:crafting/materials/aluminum_cable_hub]; mined tfmg:aluminum_cable_hub
+item	tfmg:aluminum_cogwheel	Aluminum Cogwheel		recipe crafting_shapeless×1 [tfmg:crafting/materials/aluminum_cogwheel]; mined tfmg:aluminum_cogwheel	1: tfmg:crafting/materials/transmission
+item	tfmg:aluminum_door	Aluminum Door		recipe crafting_shaped×1 [tfmg:crafting/materials/aluminum_door]; mined tfmg:aluminum_door
+item	tfmg:aluminum_fluid_tank	Aluminum Fluid Tank		recipe crafting_shaped×1 [tfmg:crafting/materials/aluminum_fluid_tank]; mined tfmg:aluminum_fluid_tank
+item	tfmg:aluminum_fluid_valve	Aluminum Fluid Valve		recipe crafting_shapeless×1 [tfmg:crafting/materials/aluminum_fluid_valve]; mined tfmg:aluminum_fluid_valve
+item	tfmg:aluminum_flywheel	Aluminum Flywheel		recipe crafting_shaped×1 [tfmg:crafting/materials/aluminum_flywheel]; mined tfmg:aluminum_flywheel
+item	tfmg:aluminum_frame	Aluminum Frame		recipe crafting_shaped×1 [tfmg:crafting/materials/aluminum_frame]; mined tfmg:aluminum_frame
+item	tfmg:aluminum_hoe	Aluminum Hoe	durability 220, attack_damage +3 mainhand, attack_speed +1 mainhand, epicfight_poise:poise_damage +50 mainhand, epicfight_poise:stance_damage +4 mainhand	recipe crafting_shaped×1 [tfmg:crafting/materials/aluminum_hoe]
+item	tfmg:aluminum_ingot	Aluminum Ingot			81: advanced_ae:eaelargeappupgrade, advanced_ae:smallappupgrade (+79)
+item	tfmg:aluminum_ladder	Aluminum Ladder		recipe stonecutting×1 [tfmg:aluminum_ladder_from_ingots_aluminum_stonecutting]; mined tfmg:aluminum_ladder
+item	tfmg:aluminum_lamp	Aluminum Lamp		recipe crafting_shaped×1 [tfmg:crafting/materials/aluminum_lamp]; mined tfmg:aluminum_lamp
+item	tfmg:aluminum_mechanical_pump	Aluminum Mechanical Pump		recipe crafting_shapeless×1 [tfmg:crafting/materials/aluminum_mechanical_pump]; mined tfmg:aluminum_mechanical_pump
+item	tfmg:aluminum_nugget	Aluminum Nugget			13: ae2:matter_cannon/nuggets/aluminum, alchemistry:dissolver/nuggets/aluminum (+11)
+item	tfmg:aluminum_pickaxe	Aluminum Pickaxe	durability 220, attack_damage +3 mainhand, attack_speed +1 mainhand, epicfight_poise:poise_damage +50 mainhand, epicfight_poise:stance_damage +4 mainhand	recipe crafting_shaped×1 [tfmg:crafting/materials/aluminum_pickaxe]
+item	tfmg:aluminum_pipe	Aluminum Pipe		recipe crafting_shaped×2 [tfmg:crafting/materials/aluminum_pipe (+1)]; mined tfmg:aluminum_pipe, tfmg:encased_aluminum_pipe (+1)	6: tfmg:crafting/materials/aluminum_fluid_valve, tfmg:crafting/materials/aluminum_mechanical_pump (+4)
+item	tfmg:aluminum_scaffolding	Aluminum Scaffolding		recipe stonecutting×1 [tfmg:aluminum_scaffolding_from_ingots_aluminum_stonecutting]; mined tfmg:aluminum_scaffolding
+item	tfmg:aluminum_sheet	Aluminum Sheet			64: alchemistry:dissolver/plates/aluminum, ars_unification:crush/modern_industrialization/materials/aluminum/macerator/plate (+62)
+item	tfmg:aluminum_shovel	Aluminum Shovel	durability 220, attack_damage +3 mainhand, attack_speed +1 mainhand, epicfight_poise:poise_damage +50 mainhand, epicfight_poise:stance_damage +4 mainhand	recipe crafting_shaped×1 [tfmg:crafting/materials/aluminum_shovel]
+item	tfmg:aluminum_smart_fluid_pipe	Aluminum Smart Fluid Pipe		recipe crafting_shaped×1 [tfmg:crafting/materials/aluminum_smart_fluid_pipe]; mined tfmg:aluminum_smart_fluid_pipe
+item	tfmg:aluminum_spool	Aluminum Spool		recipe crafting_shaped×1 [tfmg:aluminum_spool]
+item	tfmg:aluminum_sword	Aluminum Sword	durability 220, attack_damage +4 mainhand, attack_speed -2.4 mainhand, epicfight_poise:poise_damage +110 mainhand, epicfight_poise:stance_damage +6 mainhand	recipe crafting_shaped×1 [tfmg:crafting/materials/aluminum_sword]
+item	tfmg:aluminum_truss	Aluminum Truss		recipe crafting_shaped×1 [tfmg:crafting/materials/aluminum_truss]; mined tfmg:aluminum_truss
+item	tfmg:aluminum_wire	Aluminum Wire		recipe stonecutting×1 [tfmg:aluminum_wire_from_ingots_aluminum_stonecutting]	1: tfmg:aluminum_spool
+item	tfmg:asphalt	Asphalt		mined tfmg:asphalt	3: tfmg:asphalt_slab_from_asphalt_stonecutting, tfmg:asphalt_stairs_from_asphalt_stonecutting (+1)
+item	tfmg:asphalt_mixture	Asphalt Mixture		recipe create:mixing×2 [tfmg:mixing/asphalt_mixture (+1)]	1: tfmg:mixing/liquid_asphalt
+item	tfmg:asphalt_slab	Asphalt Slab		recipe stonecutting×1 [tfmg:asphalt_slab_from_asphalt_stonecutting]; mined tfmg:asphalt_slab
+item	tfmg:asphalt_stairs	Asphalt Stairs		recipe stonecutting×1 [tfmg:asphalt_stairs_from_asphalt_stonecutting]; mined tfmg:asphalt_stairs
+item	tfmg:asphalt_wall	Asphalt Wall		recipe stonecutting×1 [tfmg:asphalt_wall_from_asphalt_stonecutting]; mined tfmg:asphalt_wall
+item	tfmg:bauxite	Bauxite		recipe stonecutting×1 [tfmg:bauxite_from_stone_types_bauxite_stonecutting]; mined tfmg:bauxite	1: create:crushing/bauxite
+item	tfmg:bauxite_pillar	Bauxite Pillar		recipe stonecutting×1 [tfmg:bauxite_pillar_from_stone_types_bauxite_stonecutting]; mined tfmg:bauxite_pillar
+item	tfmg:bauxite_powder	Bauxite Powder		recipe create:crushing×1 [create:crushing/bauxite]	1: tfmg:vat_machine_recipe/aluminum
+item	tfmg:bitumen	Bitumen		recipe create:compacting×1 [tfmg:compacting/bitumen]	2: tfmg:mixing/asphalt_mixture, tfmg:mixing/asphalt_mixture_from_slag
+item	tfmg:black_concrete	Black Concrete		recipe crafting_shaped×1 [tfmg:crafting/materials/black_concrete]; mined tfmg:black_concrete	3: tfmg:black_concrete_slab_from_black_concrete_stonecutting, tfmg:black_concrete_stairs_from_black_concrete_stonecutting (+1)
+item	tfmg:black_concrete_slab	Black Concrete Slab		recipe stonecutting×1 [tfmg:black_concrete_slab_from_black_concrete_stonecutting]; mined tfmg:black_concrete_slab
+item	tfmg:black_concrete_stairs	Black Concrete Stairs		recipe stonecutting×1 [tfmg:black_concrete_stairs_from_black_concrete_stonecutting]; mined tfmg:black_concrete_stairs
+item	tfmg:black_concrete_wall	Black Concrete Wall		recipe stonecutting×1 [tfmg:black_concrete_wall_from_black_concrete_stonecutting]; mined tfmg:black_concrete_wall
+item	tfmg:black_multimeter	Black Multimeter		recipe crafting_shapeless×1 [tfmg:crafting/materials/black_multimeter]
+item	tfmg:black_rebar_concrete	Black Rebar Concrete		recipe crafting_shaped×1 [tfmg:crafting/materials/black_rebar_concrete]; mined tfmg:black_rebar_concrete	3: tfmg:black_rebar_concrete_slab_from_black_rebar_concrete_stonecutting, tfmg:black_rebar_concrete_stairs_from_black_rebar_concrete_stonecutting (+1)
+item	tfmg:black_rebar_concrete_slab	Black Rebar Concrete Slab		recipe stonecutting×1 [tfmg:black_rebar_concrete_slab_from_black_rebar_concrete_stonecutting]; mined tfmg:black_rebar_concrete_slab
+item	tfmg:black_rebar_concrete_stairs	Black Rebar Concrete Stairs		recipe stonecutting×1 [tfmg:black_rebar_concrete_stairs_from_black_rebar_concrete_stonecutting]; mined tfmg:black_rebar_concrete_stairs
+item	tfmg:black_rebar_concrete_wall	Black Rebar Concrete Wall		recipe stonecutting×1 [tfmg:black_rebar_concrete_wall_from_black_rebar_concrete_stonecutting]; mined tfmg:black_rebar_concrete_wall
+item	tfmg:blast_furnace_hatch	Blast Furnace Hatch		recipe crafting_shaped×1 [tfmg:crafting/materials/blast_furnace_hatch]; mined tfmg:blast_furnace_hatch
+item	tfmg:blast_furnace_output	Blast Furnace Output		recipe crafting_shaped×1 [tfmg:crafting/materials/blast_furnace_output]; mined tfmg:blast_furnace_output
+item	tfmg:blast_furnace_reinforcement	Blast Furnace Reinforcement		recipe crafting_shaped×1 [tfmg:crafting/materials/blast_furnace_reinforcement]; mined tfmg:blast_furnace_reinforcement, tfmg:blast_furnace_reinforcement_wall	1: tfmg:crafting/materials/rusted_blast_furnace_reinforcement
+item	tfmg:blast_stove	Blast Stove		recipe crafting_shaped×1 [tfmg:crafting/materials/blast_stove]; mined tfmg:blast_stove
+item	tfmg:blue_caution_block	Blue Caution Block		recipe stonecutting×1 [tfmg:blue_caution_block_from_ingots_aluminum_stonecutting]; mined tfmg:blue_caution_block
+item	tfmg:blue_concrete	Blue Concrete		recipe crafting_shaped×1 [tfmg:crafting/materials/blue_concrete]; mined tfmg:blue_concrete	3: tfmg:blue_concrete_slab_from_blue_concrete_stonecutting, tfmg:blue_concrete_stairs_from_blue_concrete_stonecutting (+1)
+item	tfmg:blue_concrete_slab	Blue Concrete Slab		recipe stonecutting×1 [tfmg:blue_concrete_slab_from_blue_concrete_stonecutting]; mined tfmg:blue_concrete_slab
+item	tfmg:blue_concrete_stairs	Blue Concrete Stairs		recipe stonecutting×1 [tfmg:blue_concrete_stairs_from_blue_concrete_stonecutting]; mined tfmg:blue_concrete_stairs
+item	tfmg:blue_concrete_wall	Blue Concrete Wall		recipe stonecutting×1 [tfmg:blue_concrete_wall_from_blue_concrete_stonecutting]; mined tfmg:blue_concrete_wall
+item	tfmg:blue_multimeter	Blue Multimeter		recipe crafting_shapeless×1 [tfmg:crafting/materials/blue_multimeter]
+item	tfmg:blue_rebar_concrete	Blue Rebar Concrete		recipe crafting_shaped×1 [tfmg:crafting/materials/blue_rebar_concrete]; mined tfmg:blue_rebar_concrete	3: tfmg:blue_rebar_concrete_slab_from_blue_rebar_concrete_stonecutting, tfmg:blue_rebar_concrete_stairs_from_blue_rebar_concrete_stonecutting (+1)
+item	tfmg:blue_rebar_concrete_slab	Blue Rebar Concrete Slab		recipe stonecutting×1 [tfmg:blue_rebar_concrete_slab_from_blue_rebar_concrete_stonecutting]; mined tfmg:blue_rebar_concrete_slab
+item	tfmg:blue_rebar_concrete_stairs	Blue Rebar Concrete Stairs		recipe stonecutting×1 [tfmg:blue_rebar_concrete_stairs_from_blue_rebar_concrete_stonecutting]; mined tfmg:blue_rebar_concrete_stairs
+item	tfmg:blue_rebar_concrete_wall	Blue Rebar Concrete Wall		recipe stonecutting×1 [tfmg:blue_rebar_concrete_wall_from_blue_rebar_concrete_stonecutting]; mined tfmg:blue_rebar_concrete_wall
+item	tfmg:brass_cable_hub	Brass Cable Hub		recipe crafting_shaped×1 [tfmg:crafting/materials/brass_cable_hub]; mined tfmg:brass_cable_hub
+item	tfmg:brass_fluid_valve	Brass Fluid Valve		recipe crafting_shapeless×1 [tfmg:crafting/materials/brass_fluid_valve]; mined tfmg:brass_fluid_valve
+item	tfmg:brass_frame	Brass Frame		recipe crafting_shaped×1 [tfmg:crafting/materials/brass_frame]; mined tfmg:brass_frame
+item	tfmg:brass_mechanical_pump	Brass Mechanical Pump		recipe crafting_shapeless×1 [tfmg:crafting/materials/brass_mechanical_pump]; mined tfmg:brass_mechanical_pump
+item	tfmg:brass_pipe	Brass Pipe		recipe crafting_shaped×2 [tfmg:crafting/materials/brass_pipe (+1)]; mined tfmg:brass_pipe, tfmg:encased_brass_pipe (+1)	5: tfmg:crafting/materials/brass_fluid_valve, tfmg:crafting/materials/brass_mechanical_pump (+3)
+item	tfmg:brass_smart_fluid_pipe	Brass Smart Fluid Pipe		recipe crafting_shaped×1 [tfmg:crafting/materials/brass_smart_fluid_pipe]; mined tfmg:brass_smart_fluid_pipe
+item	tfmg:brass_truss	Brass Truss		recipe crafting_shaped×1 [tfmg:crafting/materials/brass_truss]; mined tfmg:brass_truss
+item	tfmg:brick_smokestack	Brick Smokestack		recipe crafting_shaped×1 [tfmg:crafting/materials/brick_smokestack]; mined tfmg:brick_smokestack
+item	tfmg:brown_caution_block	Brown Caution Block		recipe stonecutting×1 [tfmg:brown_caution_block_from_ingots_aluminum_stonecutting]; mined tfmg:brown_caution_block
+item	tfmg:brown_concrete	Brown Concrete		recipe crafting_shaped×1 [tfmg:crafting/materials/brown_concrete]; mined tfmg:brown_concrete	3: tfmg:brown_concrete_slab_from_brown_concrete_stonecutting, tfmg:brown_concrete_stairs_from_brown_concrete_stonecutting (+1)
+item	tfmg:brown_concrete_slab	Brown Concrete Slab		recipe stonecutting×1 [tfmg:brown_concrete_slab_from_brown_concrete_stonecutting]; mined tfmg:brown_concrete_slab
+item	tfmg:brown_concrete_stairs	Brown Concrete Stairs		recipe stonecutting×1 [tfmg:brown_concrete_stairs_from_brown_concrete_stonecutting]; mined tfmg:brown_concrete_stairs
+item	tfmg:brown_concrete_wall	Brown Concrete Wall		recipe stonecutting×1 [tfmg:brown_concrete_wall_from_brown_concrete_stonecutting]; mined tfmg:brown_concrete_wall
+item	tfmg:brown_multimeter	Brown Multimeter		recipe crafting_shapeless×1 [tfmg:crafting/materials/brown_multimeter]
+item	tfmg:brown_rebar_concrete	Brown Rebar Concrete		recipe crafting_shaped×1 [tfmg:crafting/materials/brown_rebar_concrete]; mined tfmg:brown_rebar_concrete	3: tfmg:brown_rebar_concrete_slab_from_brown_rebar_concrete_stonecutting, tfmg:brown_rebar_concrete_stairs_from_brown_rebar_concrete_stonecutting (+1)
+item	tfmg:brown_rebar_concrete_slab	Brown Rebar Concrete Slab		recipe stonecutting×1 [tfmg:brown_rebar_concrete_slab_from_brown_rebar_concrete_stonecutting]; mined tfmg:brown_rebar_concrete_slab
+item	tfmg:brown_rebar_concrete_stairs	Brown Rebar Concrete Stairs		recipe stonecutting×1 [tfmg:brown_rebar_concrete_stairs_from_brown_rebar_concrete_stonecutting]; mined tfmg:brown_rebar_concrete_stairs
+item	tfmg:brown_rebar_concrete_wall	Brown Rebar Concrete Wall		recipe stonecutting×1 [tfmg:brown_rebar_concrete_wall_from_brown_rebar_concrete_stonecutting]; mined tfmg:brown_rebar_concrete_wall
+item	tfmg:butane_bucket	Butane Tank
+item	tfmg:cable_connector	Cable Insulator		recipe crafting_shaped×1 [tfmg:crafting/materials/cable_connector]; mined tfmg:cable_connector	1: tfmg:crafting/materials/large_switch
+item	tfmg:cable_tube	Cable Tube		recipe crafting_shaped×1 [tfmg:crafting/materials/cable_tube]; mined tfmg:cable_tube, tfmg:concrete_encased_cable_tube
+item	tfmg:capacitor_item	Capacitor		recipe create:sequenced_assembly×2 [tfmg:sequenced_assembly/capacitor (+1)]	5: tfmg:crafting/materials/electric_pump, tfmg:crafting/materials/polarizer (+3)
+item	tfmg:carbon_dioxide_bucket	Carbon Dioxide Tank		recipe create:filling×1 [tfmg:filling/carbon_dioxide_tank]	1: tfmg:crafting/materials/fire_extinguisher
+item	tfmg:cast_iron_bars	Cast Iron Bars		recipe stonecutting×1 [tfmg:cast_iron_bars_from_ingots_cast_iron_stonecutting]; mined tfmg:cast_iron_bars	1: tfmg:crafting/materials/gas_lamp
+item	tfmg:cast_iron_block	Block of Cast Iron		recipe crafting_shaped×1 [tfmg:crafting/materials/cast_iron_block_from_compacting]; mined tfmg:cast_iron_block	4: createbigcannons:melting/melt_cast_iron_block, createmetalwork:mixing/melting/molten_cast_iron_from_block_from_createbigcannons (+2)
+item	tfmg:cast_iron_chemical_vat	Cast Iron Chemical Vat		recipe crafting_shaped×1 [tfmg:crafting/materials/cast_iron_chemical_vat]; mined tfmg:cast_iron_chemical_vat
+item	tfmg:cast_iron_fluid_tank	Cast Iron Fluid Tank		recipe crafting_shaped×1 [tfmg:crafting/materials/cast_iron_fluid_tank]; mined tfmg:cast_iron_fluid_tank	3: tfmg:crafting/materials/blast_furnace_hatch, tfmg:crafting/materials/blast_stove (+1)
+item	tfmg:cast_iron_fluid_valve	Cast Iron Fluid Valve		recipe crafting_shapeless×1 [tfmg:crafting/materials/cast_iron_fluid_valve]; mined tfmg:cast_iron_fluid_valve
+item	tfmg:cast_iron_flywheel	Cast Iron Flywheel		recipe crafting_shaped×1 [tfmg:crafting/materials/cast_iron_flywheel]; mined tfmg:cast_iron_flywheel
+item	tfmg:cast_iron_frame	Cast Iron Frame		recipe crafting_shaped×1 [tfmg:crafting/materials/cast_iron_frame]; mined tfmg:cast_iron_frame
+item	tfmg:cast_iron_ingot	Cast Iron Ingot		recipe crafting_shaped×1, crafting_shapeless×1, create:compacting×1 [tfmg:compacting/cast_iron (+2)]	47: advanced_ae:eaelargeappupgrade, advanced_ae:smallappupgrade (+45)
+item	tfmg:cast_iron_ladder	Cast Iron Ladder		recipe stonecutting×1 [tfmg:cast_iron_ladder_from_ingots_cast_iron_stonecutting]; mined tfmg:cast_iron_ladder
+item	tfmg:cast_iron_mechanical_pump	Cast Iron Mechanical Pump		recipe crafting_shapeless×1 [tfmg:crafting/materials/cast_iron_mechanical_pump]; mined tfmg:cast_iron_mechanical_pump
+item	tfmg:cast_iron_nugget	Cast Iron Nugget		recipe crafting_shapeless×1 [tfmg:crafting/materials/cast_iron_nugget_from_decompacting]	9: cbc_at:munition/autocannon/apdsfs_item, cbc_at:munition/heavy_autocannon_munition/ha_apdsfs_item (+7)
+item	tfmg:cast_iron_pipe	Cast Iron Pipe		recipe crafting_shaped×2 [tfmg:crafting/materials/cast_iron_pipe (+1)]; mined tfmg:cast_iron_pipe, tfmg:encased_cast_iron_pipe (+1)	10: tfmg:crafting/materials/air_intake, tfmg:crafting/materials/blast_furnace_hatch (+8)
+item	tfmg:cast_iron_sheet	Cast Iron Sheet		recipe create:pressing×1 [tfmg:pressing/cast_iron_ingot]	10: hephaestus:smeltery/casting/casts/plate_cast, reinhardtshbm:coil_copper_torus (+8)
+item	tfmg:cast_iron_smart_fluid_pipe	Cast Iron Smart Fluid Pipe		recipe crafting_shaped×1 [tfmg:crafting/materials/cast_iron_smart_fluid_pipe]; mined tfmg:cast_iron_smart_fluid_pipe
+item	tfmg:cast_iron_truss	Cast Iron Truss		recipe crafting_shaped×1 [tfmg:crafting/materials/cast_iron_truss]; mined tfmg:cast_iron_truss
+item	tfmg:casting_basin	Casting Basin		recipe crafting_shaped×1 [tfmg:crafting/materials/casting_basin]; mined tfmg:casting_basin
+item	tfmg:cement	Cement		recipe create:mixing×1 [tfmg:mixing/cement]; mined tfmg:cement	2: tfmg:mixing/concrete_mixture, tfmg:mixing/concrete_mixture_from_slag
+item	tfmg:centrifuge	Centrifuge		recipe crafting_shaped×1 [tfmg:crafting/materials/centrifuge]	2: createmetalwork:tfmg/centrifuge/slag_recovery, tfmg:vat_machine_recipe/neon
+item	tfmg:cinder_block	Cinder Block		recipe crafting_shaped×1 [tfmg:crafting/materials/cinder_block]; mined tfmg:cinder_block
+item	tfmg:cinderblock	Cinderblock		recipe stonecutting×1, tfmg:casting×1 [tfmg:casting/cinderblock (+1)]	1: tfmg:crafting/materials/cinder_block
+item	tfmg:cinderflour_block	Cinderflour Block		recipe crafting_shaped×1 [tfmg:crafting/materials/cinderflour_block]; mined tfmg:cinderflour_block
+item	tfmg:cinderflourblock	Cinderflourblock		recipe create:compacting×1 [tfmg:compacting/cinderflourblock]	1: tfmg:crafting/materials/cinderflour_block
+item	tfmg:circuit_board	Circuit Board		recipe create:sequenced_assembly×1 [tfmg:sequenced_assembly/unfinished_circuit_board]	9: mekanism:teleportation_core, tfmg:crafting/materials/electric_pump (+7)
+item	tfmg:circular_light	Circular Lamp		recipe crafting_shaped×1 [tfmg:crafting/materials/circular_light]; mined tfmg:circular_light
+item	tfmg:coal_coke	Coal Coke		recipe crafting_shapeless×1, tfmg:coking×1 [tfmg:coking/coal (+1)]	2: create:crushing/coal_coke, tfmg:crafting/materials/coal_coke_block
+item	tfmg:coal_coke_block	Block of Coal Coke		recipe crafting_shapeless×1 [tfmg:crafting/materials/coal_coke_block]; mined tfmg:coal_coke_block	2: tfmg:crafting/materials/coal_coke, tfmg:graphite_electrode_from_storage_blocks_coal_coke_stonecutting
+item	tfmg:coal_coke_dust	Coal Coke Dust		recipe create:crushing×1, tfmg:vat_machine_recipe×203 [create:crushing/coal_coke (+203)]	207: createmetalwork:tfmg/arc_furnace/aethersent, createmetalwork:tfmg/arc_furnace/aethersent_from_raw (+205)
+item	tfmg:coated_circuit_board	Coated Circuit Board		recipe create:deploying×1 [tfmg:deploying/coated_circuit_board]	1: tfmg:vat_machine_recipe/etched_circuit_board
+item	tfmg:coke_oven	Coke Oven		recipe crafting_shaped×1 [tfmg:crafting/materials/coke_oven]; mined tfmg:coke_oven
+item	tfmg:compressor	Compressor		recipe crafting_shaped×1 [tfmg:crafting/materials/compressor]; mined tfmg:compressor	1: tfmg:crafting/materials/freezer
+item	tfmg:concrete	Concrete		mined tfmg:concrete	31: reinhardtshbm:assembly_machine/cmb_brick, reinhardtshbm:assembly_machine/launch_pad (+29)
+item	tfmg:concrete_hose	Concrete Hose		recipe crafting_shaped×1 [tfmg:crafting/materials/concrete_hose]; mined tfmg:concrete_hose
+item	tfmg:concrete_mixture	Concrete Mixture		recipe create:mixing×2 [tfmg:mixing/concrete_mixture (+1)]	1: tfmg:mixing/liquid_concrete
+item	tfmg:concrete_slab	Concrete Slab		recipe stonecutting×1 [tfmg:concrete_slab_from_concrete_stonecutting]; mined tfmg:concrete_slab
+item	tfmg:concrete_smokestack	Concrete Smokestack		recipe crafting_shaped×1 [tfmg:crafting/materials/concrete_smokestack]; mined tfmg:concrete_smokestack
+item	tfmg:concrete_stairs	Concrete Stairs		recipe stonecutting×1 [tfmg:concrete_stairs_from_concrete_stonecutting]; mined tfmg:concrete_stairs
+item	tfmg:concrete_wall	Concrete Wall		recipe stonecutting×1 [tfmg:concrete_wall_from_concrete_stonecutting]; mined tfmg:concrete_wall
+item	tfmg:constantan_block	Block of Constantan			4: createmetalwork:bigcannons/melting/constantan_block_from_alltheores, createmetalwork:mixing/melting/molten_constantan_from_block_from_alltheores (+2)
+item	tfmg:constantan_frame	Constantan Frame		recipe crafting_shaped×1 [tfmg:crafting/materials/constantan_frame]; mined tfmg:constantan_frame
+item	tfmg:constantan_ingot	Constantan Ingot			26: advanced_ae:eaelargeappupgrade, advanced_ae:smallappupgrade (+24)
+item	tfmg:constantan_ladder	Constantan Ladder		recipe stonecutting×1 [tfmg:constantan_ladder_from_ingots_constantan_stonecutting]; mined tfmg:constantan_ladder
+item	tfmg:constantan_nugget	Constantan Nugget			8: createmetalwork:bigcannons/melting/constantan_nugget_from_alltheores, createmetalwork:mixing/melting/molten_constantan_from_nugget_from_alltheores (+6)
+item	tfmg:constantan_spool	Constantan Spool		recipe crafting_shaped×1 [tfmg:constantan_spool]	2: tfmg:sequenced_assembly/potentiometer, tfmg:winding/resistor
+item	tfmg:constantan_truss	Constantan Truss		recipe crafting_shaped×1 [tfmg:crafting/materials/constantan_truss]; mined tfmg:constantan_truss
+item	tfmg:constantan_wire	Constantan Wire		recipe stonecutting×1 [tfmg:constantan_wire_from_ingots_constantan_stonecutting]	2: tfmg:constantan_spool, tfmg:crafting/materials/light_bulb
+item	tfmg:cooling_fluid_bottle	Cooling Fluid Bottle		recipe crafting_shaped×1 [tfmg:crafting/materials/cooling_fluid_bottle]
+item	tfmg:cooling_fluid_bucket	Cooling Fluid Bucket
+item	tfmg:copper_cable_hub	Copper Cable Hub		recipe crafting_shaped×1 [tfmg:crafting/materials/copper_cable_hub]; mined tfmg:copper_cable_hub
+item	tfmg:copper_electrode	Copper Electrode		recipe stonecutting×1 [tfmg:copper_electrode_from_storage_blocks_copper_stonecutting]
+item	tfmg:copper_frame	Copper Frame		recipe crafting_shaped×1 [tfmg:crafting/materials/copper_frame]; mined tfmg:copper_frame
+item	tfmg:copper_grenade	Copper Grenade		recipe crafting_shaped×1 [tfmg:crafting/materials/copper_grenade]
+item	tfmg:copper_spool	Copper Spool		recipe crafting_shaped×1 [tfmg:copper_spool]	4: tfmg:sequenced_assembly/generator, tfmg:sequenced_assembly/motor (+2)
+item	tfmg:copper_sulfate	Copper Sulfate		recipe create:mixing×1 [tfmg:mixing/copper_sulfate]	1: create:crushing/copper_sulfate
+item	tfmg:copper_truss	Copper Truss		recipe crafting_shaped×1 [tfmg:crafting/materials/copper_truss]; mined tfmg:copper_truss
+item	tfmg:copper_wire	Copper Wire			47: createaddition:crafting/copper_spool, reinhardtshbm:arc_welder/wire_dense_copper (+45)
+item	tfmg:copycat_cable_block	Copycat Cable Block		recipe crafting_shaped×1 [tfmg:crafting/materials/copycat_cable_block]; mined tfmg:copycat_cable_block
+item	tfmg:crankshaft	Crankshaft		recipe crafting_shaped×1 [tfmg:crafting/materials/crankshaft]
+item	tfmg:creative_generator	Creative Generator		mined tfmg:creative_generator
+item	tfmg:creosote_bucket	Creosote Bucket
+item	tfmg:crude_oil_bucket	Crude Oil Bucket
+item	tfmg:crushed_raw_lithium	Crushed Raw Lithium		recipe create:crushing×4 [create:crushing/deepslate_lithium_ore (+3)]	9: createmetalwork:compacting/lithium_ingot_from_crushed_from_tfmg, createmetalwork:crushing/lithium_dust_from_crushed_from_mekanism (+7)
+item	tfmg:cut_bauxite	Cut Bauxite		recipe crafting_shapeless×1, stonecutting×1 [tfmg:cut_bauxite_from_stone_types_bauxite_stonecutting (+1)]; mined tfmg:cut_bauxite	4: create_dragons_plus:sandpaper_polishing/tfmg/cut_bauxite, tfmg:cut_bauxite_slab (+2)
+item	tfmg:cut_bauxite_brick_slab	Cut Bauxite Brick Slab		recipe crafting_shaped×1, stonecutting×1 [tfmg:cut_bauxite_brick_slab (+1)]; mined tfmg:cut_bauxite_brick_slab	1: tfmg:cut_bauxite_brick_slab_recycling
+item	tfmg:cut_bauxite_brick_stairs	Cut Bauxite Brick Stairs		recipe crafting_shaped×1, stonecutting×1 [tfmg:cut_bauxite_brick_stairs (+1)]; mined tfmg:cut_bauxite_brick_stairs
+item	tfmg:cut_bauxite_brick_wall	Cut Bauxite Brick Wall		recipe crafting_shaped×1, stonecutting×1 [tfmg:cut_bauxite_brick_wall (+1)]; mined tfmg:cut_bauxite_brick_wall
+item	tfmg:cut_bauxite_bricks	Cut Bauxite Bricks		recipe crafting_shapeless×1, stonecutting×1 [tfmg:cut_bauxite_brick_slab_recycling (+1)]; mined tfmg:cut_bauxite_bricks	3: tfmg:cut_bauxite_brick_slab, tfmg:cut_bauxite_brick_stairs (+1)
+item	tfmg:cut_bauxite_slab	Cut Bauxite Slab		recipe crafting_shaped×1, stonecutting×1 [tfmg:cut_bauxite_slab (+1)]; mined tfmg:cut_bauxite_slab	2: create_dragons_plus:sandpaper_polishing/tfmg/cut_bauxite_slab, tfmg:cut_bauxite_slab_recycling
+item	tfmg:cut_bauxite_stairs	Cut Bauxite Stairs		recipe crafting_shaped×1, stonecutting×1 [tfmg:cut_bauxite_stairs (+1)]; mined tfmg:cut_bauxite_stairs	1: create_dragons_plus:sandpaper_polishing/tfmg/cut_bauxite_stairs
+item	tfmg:cut_bauxite_wall	Cut Bauxite Wall		recipe crafting_shaped×1, stonecutting×1 [tfmg:cut_bauxite_wall (+1)]; mined tfmg:cut_bauxite_wall	1: create_dragons_plus:sandpaper_polishing/tfmg/cut_bauxite_wall
+item	tfmg:cut_galena	Cut Galena		recipe crafting_shapeless×1, stonecutting×1 [tfmg:cut_galena_from_stone_types_galena_stonecutting (+1)]; mined tfmg:cut_galena	4: create_dragons_plus:sandpaper_polishing/tfmg/cut_galena, tfmg:cut_galena_slab (+2)
+item	tfmg:cut_galena_brick_slab	Cut Galena Brick Slab		recipe crafting_shaped×1, stonecutting×1 [tfmg:cut_galena_brick_slab (+1)]; mined tfmg:cut_galena_brick_slab	1: tfmg:cut_galena_brick_slab_recycling
+item	tfmg:cut_galena_brick_stairs	Cut Galena Brick Stairs		recipe crafting_shaped×1, stonecutting×1 [tfmg:cut_galena_brick_stairs (+1)]; mined tfmg:cut_galena_brick_stairs
+item	tfmg:cut_galena_brick_wall	Cut Galena Brick Wall		recipe crafting_shaped×1, stonecutting×1 [tfmg:cut_galena_brick_wall (+1)]; mined tfmg:cut_galena_brick_wall
+item	tfmg:cut_galena_bricks	Cut Galena Bricks		recipe crafting_shapeless×1, stonecutting×1 [tfmg:cut_galena_brick_slab_recycling (+1)]; mined tfmg:cut_galena_bricks	3: tfmg:cut_galena_brick_slab, tfmg:cut_galena_brick_stairs (+1)
+item	tfmg:cut_galena_slab	Cut Galena Slab		recipe crafting_shaped×1, stonecutting×1 [tfmg:cut_galena_slab (+1)]; mined tfmg:cut_galena_slab	2: create_dragons_plus:sandpaper_polishing/tfmg/cut_galena_slab, tfmg:cut_galena_slab_recycling
+item	tfmg:cut_galena_stairs	Cut Galena Stairs		recipe crafting_shaped×1, stonecutting×1 [tfmg:cut_galena_stairs (+1)]; mined tfmg:cut_galena_stairs	1: create_dragons_plus:sandpaper_polishing/tfmg/cut_galena_stairs
+item	tfmg:cut_galena_wall	Cut Galena Wall		recipe crafting_shaped×1, stonecutting×1 [tfmg:cut_galena_wall (+1)]; mined tfmg:cut_galena_wall	1: create_dragons_plus:sandpaper_polishing/tfmg/cut_galena_wall
+item	tfmg:cyan_caution_block	Cyan Caution Block		recipe stonecutting×1 [tfmg:cyan_caution_block_from_ingots_aluminum_stonecutting]; mined tfmg:cyan_caution_block
+item	tfmg:cyan_concrete	Cyan Concrete		recipe crafting_shaped×1 [tfmg:crafting/materials/cyan_concrete]; mined tfmg:cyan_concrete	3: tfmg:cyan_concrete_slab_from_cyan_concrete_stonecutting, tfmg:cyan_concrete_stairs_from_cyan_concrete_stonecutting (+1)
+item	tfmg:cyan_concrete_slab	Cyan Concrete Slab		recipe stonecutting×1 [tfmg:cyan_concrete_slab_from_cyan_concrete_stonecutting]; mined tfmg:cyan_concrete_slab
+item	tfmg:cyan_concrete_stairs	Cyan Concrete Stairs		recipe stonecutting×1 [tfmg:cyan_concrete_stairs_from_cyan_concrete_stonecutting]; mined tfmg:cyan_concrete_stairs
+item	tfmg:cyan_concrete_wall	Cyan Concrete Wall		recipe stonecutting×1 [tfmg:cyan_concrete_wall_from_cyan_concrete_stonecutting]; mined tfmg:cyan_concrete_wall
+item	tfmg:cyan_multimeter	Cyan Multimeter		recipe crafting_shapeless×1 [tfmg:crafting/materials/cyan_multimeter]
+item	tfmg:cyan_rebar_concrete	Cyan Rebar Concrete		recipe crafting_shaped×1 [tfmg:crafting/materials/cyan_rebar_concrete]; mined tfmg:cyan_rebar_concrete	3: tfmg:cyan_rebar_concrete_slab_from_cyan_rebar_concrete_stonecutting, tfmg:cyan_rebar_concrete_stairs_from_cyan_rebar_concrete_stonecutting (+1)
+item	tfmg:cyan_rebar_concrete_slab	Cyan Rebar Concrete Slab		recipe stonecutting×1 [tfmg:cyan_rebar_concrete_slab_from_cyan_rebar_concrete_stonecutting]; mined tfmg:cyan_rebar_concrete_slab
+item	tfmg:cyan_rebar_concrete_stairs	Cyan Rebar Concrete Stairs		recipe stonecutting×1 [tfmg:cyan_rebar_concrete_stairs_from_cyan_rebar_concrete_stonecutting]; mined tfmg:cyan_rebar_concrete_stairs
+item	tfmg:cyan_rebar_concrete_wall	Cyan Rebar Concrete Wall		recipe stonecutting×1 [tfmg:cyan_rebar_concrete_wall_from_cyan_rebar_concrete_stonecutting]; mined tfmg:cyan_rebar_concrete_wall
+item	tfmg:debug_cinderblock	Debug Cinderblock
+item	tfmg:deepslate_lead_ore	Deepslate Lead Ore			33: alchemistry:dissolver/ores/lead, alltheores:crafting/hammer/lead/dust_from_ore (+31)
+item	tfmg:deepslate_lithium_ore	Deepslate Lithium Ore		mined tfmg:deepslate_lithium_ore	8: alchemistry:dissolver/ores/lithium, celestech:triturador/polvo_litio_de_mena (+6)
+item	tfmg:deepslate_nickel_ore	Deepslate Nickel Ore			20: alchemistry:dissolver/ores/nickel, alltheores:crafting/hammer/nickel/dust_from_ore (+18)
+item	tfmg:diagonal_cable_block	Diagonal Cable Block		recipe crafting_shaped×1 [tfmg:crafting/materials/diagonal_cable_block]; mined tfmg:diagonal_cable_block
+item	tfmg:diesel_bucket	Diesel Bucket
+item	tfmg:diesel_engine_cylinder	Diesel Engine Cylinder		recipe crafting_shaped×1 [tfmg:engine_cylinder]	1: tfmg:engine_cylinder_spark_plug
+item	tfmg:electric_diode	Diode		recipe crafting_shaped×1 [tfmg:crafting/materials/electric_diode]; mined tfmg:electric_diode
+item	tfmg:electric_measurement_block	Electric Measurement Block		recipe crafting_shaped×1 [tfmg:crafting/materials/electric_measurement_block]; mined tfmg:electric_measurement_block
+item	tfmg:electric_motor	Electric Motor		recipe create:sequenced_assembly×1 [tfmg:sequenced_assembly/motor]; mined tfmg:electric_motor
+item	tfmg:electric_post	Electric Post		recipe crafting_shaped×1, create:sequenced_assembly×1 [tfmg:crafting/materials/electric_post (+1)]; mined tfmg:concrete_encased_electric_post, tfmg:electric_post	2: tfmg:crafting/materials/electrical_switch, tfmg:crafting/materials/large_switch
+item	tfmg:electric_pump	Electric Pump		recipe crafting_shaped×1 [tfmg:crafting/materials/electric_pump]; mined tfmg:electric_pump
+item	tfmg:electrical_switch	Electric Switch		recipe crafting_shaped×1 [tfmg:crafting/materials/electrical_switch]; mined tfmg:electrical_switch
+item	tfmg:electricians_wrench	Configuration Wrench		recipe crafting_shaped×1 [tfmg:crafting/materials/electricians_wrench]
+item	tfmg:electrode_holder	Electrode Holder		recipe crafting_shaped×1 [tfmg:crafting/materials/electrode_holder]; mined tfmg:electrode_holder
+item	tfmg:electromagnetic_coil	Electromagnetic Coil		recipe tfmg:winding×1 [tfmg:winding/electromagnetic_coil]	4: tfmg:crafting/materials/electric_pump, tfmg:crafting/materials/freezer (+2)
+item	tfmg:empty_circuit_board	Empty Circuit Board		recipe crafting_shaped×1 [tfmg:crafting/materials/empty_circuit_board]	1: tfmg:deploying/coated_circuit_board
+item	tfmg:empty_spool	Empty Spool		recipe stonecutting×1 [tfmg:empty_spool_from_hardened_planks_stonecutting]	3: tfmg:aluminum_spool, tfmg:constantan_spool (+1)
+item	tfmg:engine_controller	Engine Controller		recipe create:mechanical_crafting×1 [tfmg:mechanical_crafting/engine_controller]; mined tfmg:engine_controller
+item	tfmg:engine_cylinder	Engine Cylinder		recipe crafting_shaped×2 [tfmg:engine_cylinder_gas (+1)]	1: tfmg:engine_cylinder_gas
+item	tfmg:engine_gearbox	Engine Gearbox		recipe crafting_shaped×1 [tfmg:crafting/materials/engine_gearbox]; mined tfmg:engine_gearbox
+item	tfmg:etched_circuit_board	Etched Circuit Board		recipe tfmg:vat_machine_recipe×1 [tfmg:vat_machine_recipe/etched_circuit_board]	1: tfmg:sequenced_assembly/unfinished_circuit_board
+item	tfmg:ethylene_bucket	Ethylene Tank		recipe create:filling×1 [tfmg:filling/ethylene_tank]
+item	tfmg:exhaust	Exhaust		recipe crafting_shaped×1 [tfmg:crafting/materials/exhaust]; mined tfmg:exhaust
+item	tfmg:factory_floor	Factory Floor		recipe stonecutting×1 [tfmg:factory_floor_from_ingots_aluminum_stonecutting]; mined tfmg:factory_floor
+item	tfmg:fire_extinguisher	Fire Extinguisher		recipe crafting_shaped×1, create:filling×1 [tfmg:crafting/materials/fire_extinguisher (+1)]	1: tfmg:filling/filled_fire_extinguisher
+item	tfmg:firebox	Firebox		recipe crafting_shaped×1 [tfmg:crafting/materials/firebox]; mined tfmg:firebox
+item	tfmg:fireclay	Fireclay		recipe crafting_shaped×1 [tfmg:crafting/materials/fireclay]
+item	tfmg:fireclay_ball	Fireclay Ball		mined tfmg:fireclay	2: tfmg:crafting/materials/fireclay, tfmg:smelting/fireproof_brick
+item	tfmg:fireproof_brick	Fireproof Brick		recipe smelting×1 [tfmg:smelting/fireproof_brick]	2: tfmg:crafting/materials/casting_basin, tfmg:crafting/materials/fireproof_bricks
+item	tfmg:fireproof_brick_reinforcement	Fireproof Brick Reinforcement		recipe crafting_shaped×1 [tfmg:crafting/materials/fireproof_brick_reinforcement]; mined tfmg:fireproof_brick_reinforcement
+item	tfmg:fireproof_bricks	Fireproof Bricks		recipe crafting_shaped×1 [tfmg:crafting/materials/fireproof_bricks]; mined tfmg:fireproof_bricks, tfmg:reinforced_fireproof_bricks	7: tfmg:crafting/materials/blast_furnace_hatch, tfmg:crafting/materials/blast_furnace_output (+5)
+item	tfmg:fireproof_chemical_vat	Fireproof Chemical Vat		recipe crafting_shaped×1 [tfmg:crafting/materials/fireproof_chemical_vat]; mined tfmg:fireproof_chemical_vat
+item	tfmg:flamethrower	Flamethrower		recipe create:mechanical_crafting×1 [tfmg:mechanical_crafting/flamethrower]
+item	tfmg:flarestack	Flarestack		recipe crafting_shaped×1 [tfmg:crafting/materials/flarestack]; mined tfmg:flarestack
+item	tfmg:fossilstone	Fossilstone		mined tfmg:fossilstone
+item	tfmg:freezer	Freezer		recipe crafting_shaped×1 [tfmg:crafting/materials/freezer]; mined tfmg:freezer
+item	tfmg:furnace_gas_bucket	Furnace Gas Tank		recipe create:filling×1 [tfmg:filling/furnace_gas_tank]
+item	tfmg:galena	Galena		recipe stonecutting×1 [tfmg:galena_from_stone_types_galena_stonecutting]; mined tfmg:galena	1: create:crushing/galena
+item	tfmg:galena_pillar	Galena Pillar		recipe stonecutting×1 [tfmg:galena_pillar_from_stone_types_galena_stonecutting]; mined tfmg:galena_pillar
+item	tfmg:gas_lamp	Gas Lamp		recipe crafting_shaped×1 [tfmg:crafting/materials/gas_lamp]; mined tfmg:gas_lamp
+item	tfmg:gasoline_bucket	Gasoline Bucket
+item	tfmg:generator	Generator		recipe create:sequenced_assembly×1 [tfmg:sequenced_assembly/generator]; mined tfmg:generator
+item	tfmg:glass_cable_insulator	Glass Cable Insulator		recipe crafting_shaped×1 [tfmg:crafting/materials/glass_cable_insulator]; mined tfmg:glass_cable_insulator
+item	tfmg:glass_insulator_segment	Glass Insulator Segment		recipe crafting_shaped×1 [tfmg:crafting/materials/glass_insulator_segment]	1: tfmg:crafting/materials/glass_cable_insulator
+item	tfmg:golden_turbo	Golden Turbo
+item	tfmg:graphite_electrode	Graphite Electrode		recipe stonecutting×1 [tfmg:graphite_electrode_from_storage_blocks_coal_coke_stonecutting]	45: createmetalwork:tfmg/arc_furnace/aethersent, createmetalwork:tfmg/arc_furnace/aethersent_from_raw (+43)
+item	tfmg:gray_caution_block	Gray Caution Block		recipe stonecutting×1 [tfmg:gray_caution_block_from_ingots_aluminum_stonecutting]; mined tfmg:gray_caution_block
+item	tfmg:gray_concrete	Gray Concrete		recipe crafting_shaped×1 [tfmg:crafting/materials/gray_concrete]; mined tfmg:gray_concrete	3: tfmg:gray_concrete_slab_from_gray_concrete_stonecutting, tfmg:gray_concrete_stairs_from_gray_concrete_stonecutting (+1)
+item	tfmg:gray_concrete_slab	Gray Concrete Slab		recipe stonecutting×1 [tfmg:gray_concrete_slab_from_gray_concrete_stonecutting]; mined tfmg:gray_concrete_slab
+item	tfmg:gray_concrete_stairs	Gray Concrete Stairs		recipe stonecutting×1 [tfmg:gray_concrete_stairs_from_gray_concrete_stonecutting]; mined tfmg:gray_concrete_stairs
+item	tfmg:gray_concrete_wall	Gray Concrete Wall		recipe stonecutting×1 [tfmg:gray_concrete_wall_from_gray_concrete_stonecutting]; mined tfmg:gray_concrete_wall
+item	tfmg:gray_multimeter	Gray Multimeter		recipe crafting_shapeless×1 [tfmg:crafting/materials/gray_multimeter]
+item	tfmg:gray_rebar_concrete	Gray Rebar Concrete		recipe crafting_shaped×1 [tfmg:crafting/materials/gray_rebar_concrete]; mined tfmg:gray_rebar_concrete	3: tfmg:gray_rebar_concrete_slab_from_gray_rebar_concrete_stonecutting, tfmg:gray_rebar_concrete_stairs_from_gray_rebar_concrete_stonecutting (+1)
+item	tfmg:gray_rebar_concrete_slab	Gray Rebar Concrete Slab		recipe stonecutting×1 [tfmg:gray_rebar_concrete_slab_from_gray_rebar_concrete_stonecutting]; mined tfmg:gray_rebar_concrete_slab
+item	tfmg:gray_rebar_concrete_stairs	Gray Rebar Concrete Stairs		recipe stonecutting×1 [tfmg:gray_rebar_concrete_stairs_from_gray_rebar_concrete_stonecutting]; mined tfmg:gray_rebar_concrete_stairs
+item	tfmg:gray_rebar_concrete_wall	Gray Rebar Concrete Wall		recipe stonecutting×1 [tfmg:gray_rebar_concrete_wall_from_gray_rebar_concrete_stonecutting]; mined tfmg:gray_rebar_concrete_wall
+item	tfmg:green_caution_block	Green Caution Block		recipe stonecutting×1 [tfmg:green_caution_block_from_ingots_aluminum_stonecutting]; mined tfmg:green_caution_block
+item	tfmg:green_concrete	Green Concrete		recipe crafting_shaped×1 [tfmg:crafting/materials/green_concrete]; mined tfmg:green_concrete	3: tfmg:green_concrete_slab_from_green_concrete_stonecutting, tfmg:green_concrete_stairs_from_green_concrete_stonecutting (+1)
+item	tfmg:green_concrete_slab	Green Concrete Slab		recipe stonecutting×1 [tfmg:green_concrete_slab_from_green_concrete_stonecutting]; mined tfmg:green_concrete_slab
+item	tfmg:green_concrete_stairs	Green Concrete Stairs		recipe stonecutting×1 [tfmg:green_concrete_stairs_from_green_concrete_stonecutting]; mined tfmg:green_concrete_stairs
+item	tfmg:green_concrete_wall	Green Concrete Wall		recipe stonecutting×1 [tfmg:green_concrete_wall_from_green_concrete_stonecutting]; mined tfmg:green_concrete_wall
+item	tfmg:green_multimeter	Green Multimeter		recipe crafting_shapeless×1 [tfmg:crafting/materials/green_multimeter]
+item	tfmg:green_rebar_concrete	Green Rebar Concrete		recipe crafting_shaped×1 [tfmg:crafting/materials/green_rebar_concrete]; mined tfmg:green_rebar_concrete	3: tfmg:green_rebar_concrete_slab_from_green_rebar_concrete_stonecutting, tfmg:green_rebar_concrete_stairs_from_green_rebar_concrete_stonecutting (+1)
+item	tfmg:green_rebar_concrete_slab	Green Rebar Concrete Slab		recipe stonecutting×1 [tfmg:green_rebar_concrete_slab_from_green_rebar_concrete_stonecutting]; mined tfmg:green_rebar_concrete_slab
+item	tfmg:green_rebar_concrete_stairs	Green Rebar Concrete Stairs		recipe stonecutting×1 [tfmg:green_rebar_concrete_stairs_from_green_rebar_concrete_stonecutting]; mined tfmg:green_rebar_concrete_stairs
+item	tfmg:green_rebar_concrete_wall	Green Rebar Concrete Wall		recipe stonecutting×1 [tfmg:green_rebar_concrete_wall_from_green_rebar_concrete_stonecutting]; mined tfmg:green_rebar_concrete_wall
+item	tfmg:hardened_planks	Hardened Planks		recipe create:filling×1 [tfmg:filling/hardened_planks]; mined tfmg:hardened_planks	2: tfmg:empty_spool_from_hardened_planks_stonecutting, tfmg:item_application/steel_casing
+item	tfmg:heavy_cable_hub	Heavy Cable Hub		recipe crafting_shaped×1 [tfmg:crafting/materials/heavy_cable_hub]; mined tfmg:heavy_cable_hub	1: mekanismgenerators:generator/gas_burning
+item	tfmg:heavy_casing_door	Heavy Casing Door		recipe crafting_shapeless×1 [tfmg:crafting/materials/heavy_casing_door]; mined tfmg:heavy_casing_door
+item	tfmg:heavy_casing_encased_aluminum_cogwheel	Heavy Casing Encased Aluminum Cogwheel
+item	tfmg:heavy_casing_encased_large_aluminum_cogwheel	Heavy Casing Encased Large Aluminum Cogwheel
+item	tfmg:heavy_casing_encased_large_steel_cogwheel	Heavy Casing Encased Large Steel Cogwheel
+item	tfmg:heavy_casing_encased_shaft	Heavy Casing Encased Shaft
+item	tfmg:heavy_casing_encased_steel_cogwheel	Heavy Casing Encased Steel Cogwheel
+item	tfmg:heavy_machinery_casing	Heavy Machinery Casing		recipe create:item_application×1 [tfmg:item_application/heavy_machinery_casing]; mined tfmg:heavy_machinery_casing	25: tfmg:crafting/materials/compressor, tfmg:crafting/materials/concrete_hose (+23)
+item	tfmg:heavy_oil_bucket	Heavy Oil Bucket
+item	tfmg:heavy_plate	Heavy Plate			499: alloyed:crafting/steel_catwalk, alloyed:crafting/steel_mesh_fence (+497)
+item	tfmg:heavy_plated_door	Heavy Plated Door		recipe crafting_shaped×1 [tfmg:crafting/materials/heavy_plated_door]; mined tfmg:heavy_plated_door
+item	tfmg:hot_air_bucket	Hot Air Tank		recipe create:filling×1 [tfmg:filling/hot_air_tank]
+item	tfmg:hydrogen_bucket	Hydrogen Tank		recipe create:filling×1 [tfmg:filling/hydrogen_tank]
+item	tfmg:industrial_aluminum_casing	Aluminum Casing		recipe create:item_application×1 [tfmg:item_application/aluminum_casing]; mined tfmg:industrial_aluminum_casing	5: mekanism:teleportation_core, tfmg:crafting/materials/accumulator (+3)
+item	tfmg:industrial_mixer	Industrial Mixer		recipe crafting_shaped×1 [tfmg:crafting/materials/industrial_mixer]; mined tfmg:industrial_mixer
+item	tfmg:industrial_pipe	Industrial Pipe		recipe stonecutting×1 [tfmg:industrial_pipe_from_ingots_steel_stonecutting]; mined tfmg:concrete_encased_industrial_pipe, tfmg:industrial_pipe	6: tfmg:crafting/materials/brick_smokestack, tfmg:crafting/materials/concrete_smokestack (+4)
+item	tfmg:kerosene_bucket	Kerosene Bucket
+item	tfmg:laminated_magnetic_alloy_block	Laminated Magnetic Alloy Block		recipe crafting_shaped×1 [tfmg:crafting/materials/laminated_magnetic_alloy_block]; mined tfmg:laminated_magnetic_alloy_block	1: tfmg:winding/large_coil
+item	tfmg:large_aluminum_cogwheel	Large Aluminum Cogwheel		recipe crafting_shapeless×1 [tfmg:crafting/materials/large_aluminum_cogwheel]; mined tfmg:large_aluminum_cogwheel
+item	tfmg:large_coil	Large Coil		recipe tfmg:winding×1 [tfmg:winding/large_coil]; mined tfmg:large_coil
+item	tfmg:large_engine	Large Engine		recipe create:mechanical_crafting×1 [tfmg:mechanical_crafting/large_engine]; mined tfmg:large_engine
+item	tfmg:large_pumpjack_hammer_connector	Large Pumpjack Hammer Connector		recipe crafting_shaped×1 [tfmg:crafting/materials/large_pumpjack_hammer_connector]; mined tfmg:large_pumpjack_hammer_connector
+item	tfmg:large_pumpjack_hammer_head	Large Pumpjack Hammer Head		recipe crafting_shaped×1 [tfmg:crafting/materials/large_pumpjack_hammer_head]; mined tfmg:large_pumpjack_hammer_head
+item	tfmg:large_pumpjack_hammer_part	Large Pumpjack Hammer Part		recipe stonecutting×1 [tfmg:large_pumpjack_hammer_part_from_storage_blocks_steel_stonecutting]; mined tfmg:large_pumpjack_hammer_part	1: tfmg:crafting/materials/large_pumpjack_hammer_connector
+item	tfmg:large_steel_cogwheel	Large Steel Cogwheel		recipe crafting_shapeless×1 [tfmg:crafting/materials/large_steel_cogwheel]; mined tfmg:large_steel_cogwheel	2: tfmg:crafting/materials/industrial_mixer, tfmg:sequenced_assembly/steel_mechanism
+item	tfmg:large_switch	Large Switch		recipe crafting_shaped×1 [tfmg:crafting/materials/large_switch]; mined tfmg:large_switch
+item	tfmg:layered_bauxite	Layered Bauxite		recipe stonecutting×1 [tfmg:layered_bauxite_from_stone_types_bauxite_stonecutting]; mined tfmg:layered_bauxite
+item	tfmg:layered_galena	Layered Galena		recipe stonecutting×1 [tfmg:layered_galena_from_stone_types_galena_stonecutting]; mined tfmg:layered_galena
+item	tfmg:lead_axe	Lead Axe	durability 32, attack_damage +6.5 mainhand, attack_speed -3.2 mainhand, epicfight:stamina -4.5 mainhand, epicfight_poise:poise_damage +300 mainhand, epicfight_poise:stance_damage +15 mainhand	recipe crafting_shaped×1 [tfmg:crafting/materials/lead_axe]
+item	tfmg:lead_bars	Lead Bars		recipe stonecutting×1 [tfmg:lead_bars_from_ingots_lead_stonecutting]; mined tfmg:lead_bars
+item	tfmg:lead_block	Block of Lead			26: alchemistry:dissolver/storage_blocks/lead, createmetalwork:bigcannons/melting/lead_block_from_alltheores (+24)
+item	tfmg:lead_flywheel	Lead Flywheel		recipe crafting_shaped×1 [tfmg:crafting/materials/lead_flywheel]; mined tfmg:lead_flywheel
+item	tfmg:lead_frame	Lead Frame		recipe crafting_shaped×1 [tfmg:crafting/materials/lead_frame]; mined tfmg:lead_frame
+item	tfmg:lead_hoe	Lead Hoe	durability 32, attack_damage +1.5 mainhand, attack_speed +1 mainhand, epicfight_poise:poise_damage +50 mainhand, epicfight_poise:stance_damage +4 mainhand	recipe crafting_shaped×1 [tfmg:crafting/materials/lead_hoe]
+item	tfmg:lead_ingot	Lead Ingot			114: advanced_ae:eaelargeappupgrade, advanced_ae:smallappupgrade (+112)
+item	tfmg:lead_ladder	Leadder		recipe stonecutting×1 [tfmg:lead_ladder_from_ingots_lead_stonecutting]; mined tfmg:lead_ladder
+item	tfmg:lead_nugget	Lead Nugget			21: ae2:matter_cannon/nuggets/lead, alchemistry:dissolver/nuggets/lead (+19)
+item	tfmg:lead_ore	Lead Ore			33: alchemistry:dissolver/ores/lead, alltheores:crafting/hammer/lead/dust_from_ore (+31)
+item	tfmg:lead_pickaxe	Lead Pickaxe	durability 32, attack_damage +1.5 mainhand, attack_speed +1 mainhand, epicfight_poise:poise_damage +50 mainhand, epicfight_poise:stance_damage +4 mainhand	recipe crafting_shaped×1 [tfmg:crafting/materials/lead_pickaxe]
+item	tfmg:lead_sheet	Lead Sheet			66: alchemistry:dissolver/plates/lead, ars_unification:crush/modern_industrialization/materials/lead/macerator/plate (+64)
+item	tfmg:lead_shovel	Lead Shovel	durability 32, attack_damage +1.5 mainhand, attack_speed +1 mainhand, epicfight_poise:poise_damage +50 mainhand, epicfight_poise:stance_damage +4 mainhand	recipe crafting_shaped×1 [tfmg:crafting/materials/lead_shovel]
+item	tfmg:lead_sword	Lead Sword	durability 32, attack_damage +2.5 mainhand, attack_speed -2.4 mainhand, epicfight_poise:poise_damage +110 mainhand, epicfight_poise:stance_damage +6 mainhand	recipe crafting_shaped×1 [tfmg:crafting/materials/lead_sword]
+item	tfmg:lead_truss	Lead Truss		recipe crafting_shaped×1 [tfmg:crafting/materials/lead_truss]; mined tfmg:lead_truss
+item	tfmg:light_blue_caution_block	Light Blue Caution Block		recipe stonecutting×1 [tfmg:light_blue_caution_block_from_ingots_aluminum_stonecutting]; mined tfmg:light_blue_caution_block
+item	tfmg:light_blue_concrete	Light Blue Concrete		recipe crafting_shaped×1 [tfmg:crafting/materials/light_blue_concrete]; mined tfmg:light_blue_concrete	3: tfmg:light_blue_concrete_slab_from_light_blue_concrete_stonecutting, tfmg:light_blue_concrete_stairs_from_light_blue_concrete_stonecutting (+1)
+item	tfmg:light_blue_concrete_slab	Light Blue Concrete Slab		recipe stonecutting×1 [tfmg:light_blue_concrete_slab_from_light_blue_concrete_stonecutting]; mined tfmg:light_blue_concrete_slab
+item	tfmg:light_blue_concrete_stairs	Light Blue Concrete Stairs		recipe stonecutting×1 [tfmg:light_blue_concrete_stairs_from_light_blue_concrete_stonecutting]; mined tfmg:light_blue_concrete_stairs
+item	tfmg:light_blue_concrete_wall	Light Blue Concrete Wall		recipe stonecutting×1 [tfmg:light_blue_concrete_wall_from_light_blue_concrete_stonecutting]; mined tfmg:light_blue_concrete_wall
+item	tfmg:light_blue_multimeter	Light Blue Multimeter		recipe crafting_shapeless×1 [tfmg:crafting/materials/light_blue_multimeter]
+item	tfmg:light_blue_rebar_concrete	Light Blue Rebar Concrete		recipe crafting_shaped×1 [tfmg:crafting/materials/light_blue_rebar_concrete]; mined tfmg:light_blue_rebar_concrete	3: tfmg:light_blue_rebar_concrete_slab_from_light_blue_rebar_concrete_stonecutting, tfmg:light_blue_rebar_concrete_stairs_from_light_blue_rebar_concrete_stonecutting (+1)
+item	tfmg:light_blue_rebar_concrete_slab	Light Blue Rebar Concrete Slab		recipe stonecutting×1 [tfmg:light_blue_rebar_concrete_slab_from_light_blue_rebar_concrete_stonecutting]; mined tfmg:light_blue_rebar_concrete_slab
+item	tfmg:light_blue_rebar_concrete_stairs	Light Blue Rebar Concrete Stairs		recipe stonecutting×1 [tfmg:light_blue_rebar_concrete_stairs_from_light_blue_rebar_concrete_stonecutting]; mined tfmg:light_blue_rebar_concrete_stairs
+item	tfmg:light_blue_rebar_concrete_wall	Light Blue Rebar Concrete Wall		recipe stonecutting×1 [tfmg:light_blue_rebar_concrete_wall_from_light_blue_rebar_concrete_stonecutting]; mined tfmg:light_blue_rebar_concrete_wall
+item	tfmg:light_bulb	Light Bulb		recipe crafting_shaped×1 [tfmg:crafting/materials/light_bulb]; mined tfmg:light_bulb	4: tfmg:crafting/materials/aluminum_lamp, tfmg:crafting/materials/circular_light (+2)
+item	tfmg:light_gray_caution_block	Light Gray Caution Block		recipe stonecutting×1 [tfmg:light_gray_caution_block_from_ingots_aluminum_stonecutting]; mined tfmg:light_gray_caution_block
+item	tfmg:light_gray_concrete	Light Gray Concrete		recipe crafting_shaped×1 [tfmg:crafting/materials/light_gray_concrete]; mined tfmg:light_gray_concrete	3: tfmg:light_gray_concrete_slab_from_light_gray_concrete_stonecutting, tfmg:light_gray_concrete_stairs_from_light_gray_concrete_stonecutting (+1)
+item	tfmg:light_gray_concrete_slab	Light Gray Concrete Slab		recipe stonecutting×1 [tfmg:light_gray_concrete_slab_from_light_gray_concrete_stonecutting]; mined tfmg:light_gray_concrete_slab
+item	tfmg:light_gray_concrete_stairs	Light Gray Concrete Stairs		recipe stonecutting×1 [tfmg:light_gray_concrete_stairs_from_light_gray_concrete_stonecutting]; mined tfmg:light_gray_concrete_stairs
+item	tfmg:light_gray_concrete_wall	Light Gray Concrete Wall		recipe stonecutting×1 [tfmg:light_gray_concrete_wall_from_light_gray_concrete_stonecutting]; mined tfmg:light_gray_concrete_wall
+item	tfmg:light_gray_multimeter	Light Gray Multimeter		recipe crafting_shapeless×1 [tfmg:crafting/materials/light_gray_multimeter]
+item	tfmg:light_gray_rebar_concrete	Light Gray Rebar Concrete		recipe crafting_shaped×1 [tfmg:crafting/materials/light_gray_rebar_concrete]; mined tfmg:light_gray_rebar_concrete	3: tfmg:light_gray_rebar_concrete_slab_from_light_gray_rebar_concrete_stonecutting, tfmg:light_gray_rebar_concrete_stairs_from_light_gray_rebar_concrete_stonecutting (+1)
+item	tfmg:light_gray_rebar_concrete_slab	Light Gray Rebar Concrete Slab		recipe stonecutting×1 [tfmg:light_gray_rebar_concrete_slab_from_light_gray_rebar_concrete_stonecutting]; mined tfmg:light_gray_rebar_concrete_slab
+item	tfmg:light_gray_rebar_concrete_stairs	Light Gray Rebar Concrete Stairs		recipe stonecutting×1 [tfmg:light_gray_rebar_concrete_stairs_from_light_gray_rebar_concrete_stonecutting]; mined tfmg:light_gray_rebar_concrete_stairs
+item	tfmg:light_gray_rebar_concrete_wall	Light Gray Rebar Concrete Wall		recipe stonecutting×1 [tfmg:light_gray_rebar_concrete_wall_from_light_gray_rebar_concrete_stonecutting]; mined tfmg:light_gray_rebar_concrete_wall
+item	tfmg:lignite	Lignite		mined tfmg:lignite	1: create:crushing/lignite
+item	tfmg:lime_caution_block	Lime Caution Block		recipe stonecutting×1 [tfmg:lime_caution_block_from_ingots_aluminum_stonecutting]; mined tfmg:lime_caution_block
+item	tfmg:lime_concrete	Lime Concrete		recipe crafting_shaped×1 [tfmg:crafting/materials/lime_concrete]; mined tfmg:lime_concrete	3: tfmg:lime_concrete_slab_from_lime_concrete_stonecutting, tfmg:lime_concrete_stairs_from_lime_concrete_stonecutting (+1)
+item	tfmg:lime_concrete_slab	Lime Concrete Slab		recipe stonecutting×1 [tfmg:lime_concrete_slab_from_lime_concrete_stonecutting]; mined tfmg:lime_concrete_slab
+item	tfmg:lime_concrete_stairs	Lime Concrete Stairs		recipe stonecutting×1 [tfmg:lime_concrete_stairs_from_lime_concrete_stonecutting]; mined tfmg:lime_concrete_stairs
+item	tfmg:lime_concrete_wall	Lime Concrete Wall		recipe stonecutting×1 [tfmg:lime_concrete_wall_from_lime_concrete_stonecutting]; mined tfmg:lime_concrete_wall
+item	tfmg:lime_multimeter	Lime Multimeter		recipe crafting_shapeless×1 [tfmg:crafting/materials/lime_multimeter]
+item	tfmg:lime_rebar_concrete	Lime Rebar Concrete		recipe crafting_shaped×1 [tfmg:crafting/materials/lime_rebar_concrete]; mined tfmg:lime_rebar_concrete	3: tfmg:lime_rebar_concrete_slab_from_lime_rebar_concrete_stonecutting, tfmg:lime_rebar_concrete_stairs_from_lime_rebar_concrete_stonecutting (+1)
+item	tfmg:lime_rebar_concrete_slab	Lime Rebar Concrete Slab		recipe stonecutting×1 [tfmg:lime_rebar_concrete_slab_from_lime_rebar_concrete_stonecutting]; mined tfmg:lime_rebar_concrete_slab
+item	tfmg:lime_rebar_concrete_stairs	Lime Rebar Concrete Stairs		recipe stonecutting×1 [tfmg:lime_rebar_concrete_stairs_from_lime_rebar_concrete_stonecutting]; mined tfmg:lime_rebar_concrete_stairs
+item	tfmg:lime_rebar_concrete_wall	Lime Rebar Concrete Wall		recipe stonecutting×1 [tfmg:lime_rebar_concrete_wall_from_lime_rebar_concrete_stonecutting]; mined tfmg:lime_rebar_concrete_wall
+item	tfmg:limesand	Limesand		recipe create:crushing×1 [create:crushing/limestone]	3: createnuclear:splashing/nitrate_from_limesand, tfmg:mixing/cement (+1)
+item	tfmg:liquid_asphalt_bucket	Liquid Asphalt Bucket
+item	tfmg:liquid_concrete_bucket	Liquid Concrete Bucket			1: tfmg:crafting/materials/cinder_block
+item	tfmg:liquid_silicon_bucket	Liquid Silicon Bucket
+item	tfmg:lit_lithium_blade	Lithium Blade	durability 1000, attack_damage +6 mainhand, attack_speed -2.4 mainhand, epicfight_poise:poise_damage +110 mainhand, epicfight_poise:stance_damage +6 mainhand
+item	tfmg:lithium_blade	Lithium Blade	durability 1000, attack_damage +5 mainhand, attack_speed -2.4 mainhand, epicfight_poise:poise_damage +110 mainhand, epicfight_poise:stance_damage +6 mainhand	recipe crafting_shaped×1 [tfmg:crafting/materials/lithium_blade]
+item	tfmg:lithium_block	Block of Lithium		recipe crafting_shaped×1 [tfmg:crafting/materials/lithium_block_from_compacting]; mined tfmg:lithium_block	8: alchemistry:dissolver/storage_blocks/lithium, createmetalwork:bigcannons/melting/lithium_block (+6)
+item	tfmg:lithium_charge	Lithium Charge		recipe crafting_shaped×1 [tfmg:crafting/materials/lithium_charge]
+item	tfmg:lithium_ingot	Lithium Ingot		recipe blasting×6, crafting_shaped×1, crafting_shapeless×1, create:compacting×2 (+3) [createmetalwork:blasting/lithium_ingot_from_dust_from_tfmg (+20)]	55: advanced_ae:eaelargeappupgrade, advanced_ae:smallappupgrade (+53)
+item	tfmg:lithium_nugget	Lithium Nugget		recipe crafting_shapeless×1, create:splashing×1 [createmetalwork:splashing/crushed_raw_lithium_from_tfmg (+1)]	7: ae2:matter_cannon/nuggets/lithium, alchemistry:dissolver/nuggets/lithium (+5)
+item	tfmg:lithium_ore	Lithium Ore		mined tfmg:lithium_ore	8: alchemistry:dissolver/ores/lithium, celestech:triturador/polvo_litio_de_mena (+6)
+item	tfmg:lithium_torch	Lithium Torch		recipe crafting_shaped×1 [tfmg:crafting/materials/lithium_torch]; mined tfmg:lithium_torch
+item	tfmg:lpg_bucket	Lpg Tank		recipe create:filling×1 [tfmg:filling/lpg_tank]	1: tfmg:crafting/materials/freezer
+item	tfmg:lubrication_oil_bucket	Lubrication Oil Bucket
+item	tfmg:machine_input	Machine Input		recipe crafting_shaped×1 [tfmg:crafting/materials/machine_input]; mined tfmg:machine_input
+item	tfmg:magenta_caution_block	Magenta Caution Block		recipe stonecutting×1 [tfmg:magenta_caution_block_from_ingots_aluminum_stonecutting]; mined tfmg:magenta_caution_block
+item	tfmg:magenta_concrete	Magenta Concrete		recipe crafting_shaped×1 [tfmg:crafting/materials/magenta_concrete]; mined tfmg:magenta_concrete	3: tfmg:magenta_concrete_slab_from_magenta_concrete_stonecutting, tfmg:magenta_concrete_stairs_from_magenta_concrete_stonecutting (+1)
+item	tfmg:magenta_concrete_slab	Magenta Concrete Slab		recipe stonecutting×1 [tfmg:magenta_concrete_slab_from_magenta_concrete_stonecutting]; mined tfmg:magenta_concrete_slab
+item	tfmg:magenta_concrete_stairs	Magenta Concrete Stairs		recipe stonecutting×1 [tfmg:magenta_concrete_stairs_from_magenta_concrete_stonecutting]; mined tfmg:magenta_concrete_stairs
+item	tfmg:magenta_concrete_wall	Magenta Concrete Wall		recipe stonecutting×1 [tfmg:magenta_concrete_wall_from_magenta_concrete_stonecutting]; mined tfmg:magenta_concrete_wall
+item	tfmg:magenta_multimeter	Magenta Multimeter		recipe crafting_shapeless×1 [tfmg:crafting/materials/magenta_multimeter]
+item	tfmg:magenta_rebar_concrete	Magenta Rebar Concrete		recipe crafting_shaped×1 [tfmg:crafting/materials/magenta_rebar_concrete]; mined tfmg:magenta_rebar_concrete	3: tfmg:magenta_rebar_concrete_slab_from_magenta_rebar_concrete_stonecutting, tfmg:magenta_rebar_concrete_stairs_from_magenta_rebar_concrete_stonecutting (+1)
+item	tfmg:magenta_rebar_concrete_slab	Magenta Rebar Concrete Slab		recipe stonecutting×1 [tfmg:magenta_rebar_concrete_slab_from_magenta_rebar_concrete_stonecutting]; mined tfmg:magenta_rebar_concrete_slab
+item	tfmg:magenta_rebar_concrete_stairs	Magenta Rebar Concrete Stairs		recipe stonecutting×1 [tfmg:magenta_rebar_concrete_stairs_from_magenta_rebar_concrete_stonecutting]; mined tfmg:magenta_rebar_concrete_stairs
+item	tfmg:magenta_rebar_concrete_wall	Magenta Rebar Concrete Wall		recipe stonecutting×1 [tfmg:magenta_rebar_concrete_wall_from_magenta_rebar_concrete_stonecutting]; mined tfmg:magenta_rebar_concrete_wall
+item	tfmg:magnet	Magnet		recipe tfmg:polarizing×1 [tfmg:polarizing/magnet]	5: tfmg:crafting/materials/electric_pump, tfmg:crafting/materials/voltmeter (+3)
+item	tfmg:magnetic_alloy_ingot	Magnetic Alloy Ingot		recipe create:compacting×1, create:mixing×1, eternal_starlight:alloy×1, tfmg:casting×1 [createmetalwork:compacting/magnetic_alloy_ingot_from_molten_from_tfmg (+3)]	5: createmetalwork:bigcannons/melting/magnetic_alloy_ingot, createmetalwork:mixing/melting/molten_magnetic_alloy_from_ingot (+3)
+item	tfmg:magnetic_alloy_sheet	Magnetic Alloy Sheet		recipe create:pressing×1 [tfmg:pressing/magnetic_alloy_ingot]	2: tfmg:crafting/materials/laminated_magnetic_alloy_block, tfmg:crafting/materials/transformer
+item	tfmg:metal_smokestack	Metal Smokestack		recipe crafting_shaped×1 [tfmg:crafting/materials/metal_smokestack]; mined tfmg:metal_smokestack
+item	tfmg:mixer_blade	Mixer Blade		recipe crafting_shaped×1 [tfmg:crafting/materials/mixer_blade]
+item	tfmg:modern_light	Light Panel		recipe crafting_shaped×1 [tfmg:crafting/materials/modern_light]; mined tfmg:modern_light
+item	tfmg:molten_plastic_bucket	Molten Plastic Bucket
+item	tfmg:molten_slag_bucket	Molten Slag Bucket
+item	tfmg:molten_steel_bucket	Molten Steel Bucket
+item	tfmg:multimeter	Multimeter		recipe crafting_shaped×1 [tfmg:crafting/materials/multimeter]	16: tfmg:crafting/materials/black_multimeter, tfmg:crafting/materials/blue_multimeter (+14)
+item	tfmg:n_semiconductor	N-Semiconductor		recipe create:mixing×1, create:sequenced_assembly×1 [tfmg:mixing/n_semiconductor (+1)]	2: tfmg:crafting/materials/electric_diode, tfmg:sequenced_assembly/transistor
+item	tfmg:napalm_bomb	Napalm Bomb		recipe crafting_shaped×1 [tfmg:crafting/materials/napalm_bomb]; mined tfmg:napalm_bomb
+item	tfmg:napalm_bucket	Napalm Bucket			1: tfmg:crafting/materials/napalm_bomb
+item	tfmg:napalm_potato	Napalm Potato		recipe create:filling×1 [tfmg:filling/napalm_potato]
+item	tfmg:naphtha_bucket	Naphtha Bucket
+item	tfmg:neon_bucket	Neon Tank		recipe create:filling×1 [tfmg:filling/neon_tank]	1: tfmg:crafting/materials/neon_tube
+item	tfmg:neon_tube	Neon Tube		recipe crafting_shaped×1 [tfmg:crafting/materials/neon_tube]; mined tfmg:neon_tube
+item	tfmg:nickel_bars	Nickel Bars		recipe stonecutting×1 [tfmg:nickel_bars_from_ingots_nickel_stonecutting]; mined tfmg:nickel_bars
+item	tfmg:nickel_block	Block of Nickel			8: alchemistry:dissolver/storage_blocks/nickel, createmetalwork:bigcannons/melting/nickel_block_from_alltheores (+6)
+item	tfmg:nickel_flywheel	Nickel Flywheel		recipe crafting_shaped×1 [tfmg:crafting/materials/nickel_flywheel]; mined tfmg:nickel_flywheel
+item	tfmg:nickel_frame	Nickel Frame		recipe crafting_shaped×1 [tfmg:crafting/materials/nickel_frame]; mined tfmg:nickel_frame
+item	tfmg:nickel_ingot	Nickel Ingot			87: advanced_ae:eaelargeappupgrade, advanced_ae:smallappupgrade (+85)
+item	tfmg:nickel_ladder	Nickel Ladder		recipe stonecutting×1 [tfmg:nickel_ladder_from_ingots_nickel_stonecutting]; mined tfmg:nickel_ladder
+item	tfmg:nickel_nugget	Nickel Nugget			19: ae2:matter_cannon/nuggets/nickel, alchemistry:dissolver/nuggets/nickel (+17)
+item	tfmg:nickel_ore	Nickel Ore			20: alchemistry:dissolver/ores/nickel, alltheores:crafting/hammer/nickel/dust_from_ore (+18)
+item	tfmg:nickel_sheet	Nickel Sheet			44: alchemistry:dissolver/plates/nickel, ars_unification:crush/modern_industrialization/materials/nickel/macerator/plate (+42)
+item	tfmg:nickel_truss	Nickel Truss		recipe crafting_shaped×1 [tfmg:crafting/materials/nickel_truss]; mined tfmg:nickel_truss	1: tfmg:crafting/materials/copycat_cable_block
+item	tfmg:nitrate_dust	Nitrate Dust		recipe create:crushing×1 [create:crushing/dirt]	5: eternal_starlight:saltpeter_matchbox, irons_spellbooks:filling/arcane_essence (+3)
+item	tfmg:oil_can	Oil Can		recipe crafting_shaped×1 [tfmg:crafting/materials/oil_can]
+item	tfmg:oil_deposit	Oil Deposit		mined tfmg:oil_deposit
+item	tfmg:oil_hammer	Oil Hammer		recipe crafting_shaped×1 [tfmg:crafting/materials/oil_hammer]
+item	tfmg:orange_caution_block	Orange Caution Block		recipe stonecutting×1 [tfmg:orange_caution_block_from_ingots_aluminum_stonecutting]; mined tfmg:orange_caution_block
+item	tfmg:orange_concrete	Orange Concrete		recipe crafting_shaped×1 [tfmg:crafting/materials/orange_concrete]; mined tfmg:orange_concrete	3: tfmg:orange_concrete_slab_from_orange_concrete_stonecutting, tfmg:orange_concrete_stairs_from_orange_concrete_stonecutting (+1)
+item	tfmg:orange_concrete_slab	Orange Concrete Slab		recipe stonecutting×1 [tfmg:orange_concrete_slab_from_orange_concrete_stonecutting]; mined tfmg:orange_concrete_slab
+item	tfmg:orange_concrete_stairs	Orange Concrete Stairs		recipe stonecutting×1 [tfmg:orange_concrete_stairs_from_orange_concrete_stonecutting]; mined tfmg:orange_concrete_stairs
+item	tfmg:orange_concrete_wall	Orange Concrete Wall		recipe stonecutting×1 [tfmg:orange_concrete_wall_from_orange_concrete_stonecutting]; mined tfmg:orange_concrete_wall
+item	tfmg:orange_multimeter	Orange Multimeter		recipe crafting_shapeless×1 [tfmg:crafting/materials/orange_multimeter]
+item	tfmg:orange_rebar_concrete	Orange Rebar Concrete		recipe crafting_shaped×1 [tfmg:crafting/materials/orange_rebar_concrete]; mined tfmg:orange_rebar_concrete	3: tfmg:orange_rebar_concrete_slab_from_orange_rebar_concrete_stonecutting, tfmg:orange_rebar_concrete_stairs_from_orange_rebar_concrete_stonecutting (+1)
+item	tfmg:orange_rebar_concrete_slab	Orange Rebar Concrete Slab		recipe stonecutting×1 [tfmg:orange_rebar_concrete_slab_from_orange_rebar_concrete_stonecutting]; mined tfmg:orange_rebar_concrete_slab
+item	tfmg:orange_rebar_concrete_stairs	Orange Rebar Concrete Stairs		recipe stonecutting×1 [tfmg:orange_rebar_concrete_stairs_from_orange_rebar_concrete_stonecutting]; mined tfmg:orange_rebar_concrete_stairs
+item	tfmg:orange_rebar_concrete_wall	Orange Rebar Concrete Wall		recipe stonecutting×1 [tfmg:orange_rebar_concrete_wall_from_orange_rebar_concrete_stonecutting]; mined tfmg:orange_rebar_concrete_wall
+item	tfmg:p_semiconductor	P-Semiconductor		recipe create:mixing×1, create:sequenced_assembly×1 [tfmg:mixing/p_semiconductor (+1)]	2: tfmg:crafting/materials/electric_diode, tfmg:sequenced_assembly/transistor
+item	tfmg:pink_caution_block	Pink Caution Block		recipe stonecutting×1 [tfmg:pink_caution_block_from_ingots_aluminum_stonecutting]; mined tfmg:pink_caution_block
+item	tfmg:pink_concrete	Pink Concrete		recipe crafting_shaped×1 [tfmg:crafting/materials/pink_concrete]; mined tfmg:pink_concrete	3: tfmg:pink_concrete_slab_from_pink_concrete_stonecutting, tfmg:pink_concrete_stairs_from_pink_concrete_stonecutting (+1)
+item	tfmg:pink_concrete_slab	Pink Concrete Slab		recipe stonecutting×1 [tfmg:pink_concrete_slab_from_pink_concrete_stonecutting]; mined tfmg:pink_concrete_slab
+item	tfmg:pink_concrete_stairs	Pink Concrete Stairs		recipe stonecutting×1 [tfmg:pink_concrete_stairs_from_pink_concrete_stonecutting]; mined tfmg:pink_concrete_stairs
+item	tfmg:pink_concrete_wall	Pink Concrete Wall		recipe stonecutting×1 [tfmg:pink_concrete_wall_from_pink_concrete_stonecutting]; mined tfmg:pink_concrete_wall
+item	tfmg:pink_multimeter	Pink Multimeter		recipe crafting_shapeless×1 [tfmg:crafting/materials/pink_multimeter]
+item	tfmg:pink_rebar_concrete	Pink Rebar Concrete		recipe crafting_shaped×1 [tfmg:crafting/materials/pink_rebar_concrete]; mined tfmg:pink_rebar_concrete	3: tfmg:pink_rebar_concrete_slab_from_pink_rebar_concrete_stonecutting, tfmg:pink_rebar_concrete_stairs_from_pink_rebar_concrete_stonecutting (+1)
+item	tfmg:pink_rebar_concrete_slab	Pink Rebar Concrete Slab		recipe stonecutting×1 [tfmg:pink_rebar_concrete_slab_from_pink_rebar_concrete_stonecutting]; mined tfmg:pink_rebar_concrete_slab
+item	tfmg:pink_rebar_concrete_stairs	Pink Rebar Concrete Stairs		recipe stonecutting×1 [tfmg:pink_rebar_concrete_stairs_from_pink_rebar_concrete_stonecutting]; mined tfmg:pink_rebar_concrete_stairs
+item	tfmg:pink_rebar_concrete_wall	Pink Rebar Concrete Wall		recipe stonecutting×1 [tfmg:pink_rebar_concrete_wall_from_pink_rebar_concrete_stonecutting]; mined tfmg:pink_rebar_concrete_wall
+item	tfmg:pipe_bomb	Pipe Bomb		recipe crafting_shapeless×1 [tfmg:crafting/materials/pipe_bomb]
+item	tfmg:plastic_block	Block of Plastic		recipe crafting_shapeless×1 [tfmg:crafting/materials/plastic_block]; mined tfmg:plastic_block	3: mekanism:antiprotonic_nucleosynthesizer, oritech:plastic_blockblockinv (+1)
+item	tfmg:plastic_fluid_valve	Plastic Fluid Valve		recipe crafting_shapeless×1 [tfmg:crafting/materials/plastic_fluid_valve]; mined tfmg:plastic_fluid_valve
+item	tfmg:plastic_mechanical_pump	Plastic Mechanical Pump		recipe crafting_shapeless×1 [tfmg:crafting/materials/plastic_mechanical_pump]; mined tfmg:plastic_mechanical_pump
+item	tfmg:plastic_pipe	Plastic Pipe		recipe crafting_shaped×2 [tfmg:crafting/materials/plastic_pipe (+1)]; mined tfmg:encased_plastic_pipe, tfmg:glass_plastic_pipe (+1)	3: tfmg:crafting/materials/plastic_fluid_valve, tfmg:crafting/materials/plastic_mechanical_pump (+1)
+item	tfmg:plastic_sheet	Plastic Sheet		recipe crafting_shapeless×1, tfmg:casting×1 [tfmg:casting/plastic_sheet (+1)]	129: advanced_ae:eaelargeappupgrade, advanced_ae:smallappupgrade (+127)
+item	tfmg:plastic_smart_fluid_pipe	Plastic Smart Fluid Pipe		recipe crafting_shaped×1 [tfmg:crafting/materials/plastic_smart_fluid_pipe]; mined tfmg:plastic_smart_fluid_pipe
+item	tfmg:polarizer	Polarizer		recipe crafting_shaped×1 [tfmg:crafting/materials/polarizer]; mined tfmg:polarizer
+item	tfmg:polished_cut_bauxite	Polished Cut Bauxite		recipe crafting_shapeless×1, create:sandpaper_polishing×1, stonecutting×1 [create_dragons_plus:sandpaper_polishing/tfmg/cut_bauxite (+2)]; mined tfmg:polished_cut_bauxite	3: tfmg:polished_cut_bauxite_slab, tfmg:polished_cut_bauxite_stairs (+1)
+item	tfmg:polished_cut_bauxite_slab	Polished Cut Bauxite Slab		recipe crafting_shaped×1, create:sandpaper_polishing×1, stonecutting×1 [create_dragons_plus:sandpaper_polishing/tfmg/cut_bauxite_slab (+2)]; mined tfmg:polished_cut_bauxite_slab	1: tfmg:polished_cut_bauxite_slab_recycling
+item	tfmg:polished_cut_bauxite_stairs	Polished Cut Bauxite Stairs		recipe crafting_shaped×1, create:sandpaper_polishing×1, stonecutting×1 [create_dragons_plus:sandpaper_polishing/tfmg/cut_bauxite_stairs (+2)]; mined tfmg:polished_cut_bauxite_stairs
+item	tfmg:polished_cut_bauxite_wall	Polished Cut Bauxite Wall		recipe crafting_shaped×1, create:sandpaper_polishing×1, stonecutting×1 [create_dragons_plus:sandpaper_polishing/tfmg/cut_bauxite_wall (+2)]; mined tfmg:polished_cut_bauxite_wall
+item	tfmg:polished_cut_galena	Polished Cut Galena		recipe crafting_shapeless×1, create:sandpaper_polishing×1, stonecutting×1 [create_dragons_plus:sandpaper_polishing/tfmg/cut_galena (+2)]; mined tfmg:polished_cut_galena	3: tfmg:polished_cut_galena_slab, tfmg:polished_cut_galena_stairs (+1)
+item	tfmg:polished_cut_galena_slab	Polished Cut Galena Slab		recipe crafting_shaped×1, create:sandpaper_polishing×1, stonecutting×1 [create_dragons_plus:sandpaper_polishing/tfmg/cut_galena_slab (+2)]; mined tfmg:polished_cut_galena_slab	1: tfmg:polished_cut_galena_slab_recycling
+item	tfmg:polished_cut_galena_stairs	Polished Cut Galena Stairs		recipe crafting_shaped×1, create:sandpaper_polishing×1, stonecutting×1 [create_dragons_plus:sandpaper_polishing/tfmg/cut_galena_stairs (+2)]; mined tfmg:polished_cut_galena_stairs
+item	tfmg:polished_cut_galena_wall	Polished Cut Galena Wall		recipe crafting_shaped×1, create:sandpaper_polishing×1, stonecutting×1 [create_dragons_plus:sandpaper_polishing/tfmg/cut_galena_wall (+2)]; mined tfmg:polished_cut_galena_wall
+item	tfmg:potentiometer	Potentiometer		recipe create:sequenced_assembly×1 [tfmg:sequenced_assembly/potentiometer]; mined tfmg:potentiometer
+item	tfmg:propane_bucket	Propane Tank
+item	tfmg:propylene_bucket	Propylene Tank		recipe create:filling×1 [tfmg:filling/propylene_tank]
+item	tfmg:pumpjack_base	Pumpjack Base		recipe crafting_shaped×1 [tfmg:crafting/materials/pumpjack_base]; mined tfmg:pumpjack_base
+item	tfmg:pumpjack_crank	Pumpjack Crank		recipe crafting_shaped×1 [tfmg:crafting/materials/pumpjack_crank]; mined tfmg:pumpjack_crank
+item	tfmg:pumpjack_hammer	Pumpjack Hammer Holder		recipe crafting_shaped×1 [tfmg:crafting/materials/pumpjack_hammer]; mined tfmg:pumpjack_hammer
+item	tfmg:pumpjack_hammer_connector	Pumpjack Hammer Connector		recipe crafting_shaped×1 [tfmg:crafting/materials/pumpjack_hammer_connector]; mined tfmg:pumpjack_hammer_connector
+item	tfmg:pumpjack_hammer_head	Pumpjack Hammer Head		recipe crafting_shaped×1 [tfmg:crafting/materials/pumpjack_hammer_head]; mined tfmg:pumpjack_hammer_head
+item	tfmg:pumpjack_hammer_part	Pumpjack Hammer Part		recipe stonecutting×1 [tfmg:pumpjack_hammer_part_from_storage_blocks_steel_stonecutting]; mined tfmg:pumpjack_hammer_part	1: tfmg:crafting/materials/pumpjack_hammer_connector
+item	tfmg:purple_caution_block	Purple Caution Block		recipe stonecutting×1 [tfmg:purple_caution_block_from_ingots_aluminum_stonecutting]; mined tfmg:purple_caution_block
+item	tfmg:purple_concrete	Purple Concrete		recipe crafting_shaped×1 [tfmg:crafting/materials/purple_concrete]; mined tfmg:purple_concrete	3: tfmg:purple_concrete_slab_from_purple_concrete_stonecutting, tfmg:purple_concrete_stairs_from_purple_concrete_stonecutting (+1)
+item	tfmg:purple_concrete_slab	Purple Concrete Slab		recipe stonecutting×1 [tfmg:purple_concrete_slab_from_purple_concrete_stonecutting]; mined tfmg:purple_concrete_slab
+item	tfmg:purple_concrete_stairs	Purple Concrete Stairs		recipe stonecutting×1 [tfmg:purple_concrete_stairs_from_purple_concrete_stonecutting]; mined tfmg:purple_concrete_stairs
+item	tfmg:purple_concrete_wall	Purple Concrete Wall		recipe stonecutting×1 [tfmg:purple_concrete_wall_from_purple_concrete_stonecutting]; mined tfmg:purple_concrete_wall
+item	tfmg:purple_multimeter	Purple Multimeter		recipe crafting_shapeless×1 [tfmg:crafting/materials/purple_multimeter]
+item	tfmg:purple_rebar_concrete	Purple Rebar Concrete		recipe crafting_shaped×1 [tfmg:crafting/materials/purple_rebar_concrete]; mined tfmg:purple_rebar_concrete	3: tfmg:purple_rebar_concrete_slab_from_purple_rebar_concrete_stonecutting, tfmg:purple_rebar_concrete_stairs_from_purple_rebar_concrete_stonecutting (+1)
+item	tfmg:purple_rebar_concrete_slab	Purple Rebar Concrete Slab		recipe stonecutting×1 [tfmg:purple_rebar_concrete_slab_from_purple_rebar_concrete_stonecutting]; mined tfmg:purple_rebar_concrete_slab
+item	tfmg:purple_rebar_concrete_stairs	Purple Rebar Concrete Stairs		recipe stonecutting×1 [tfmg:purple_rebar_concrete_stairs_from_purple_rebar_concrete_stonecutting]; mined tfmg:purple_rebar_concrete_stairs
+item	tfmg:purple_rebar_concrete_wall	Purple Rebar Concrete Wall		recipe stonecutting×1 [tfmg:purple_rebar_concrete_wall_from_purple_rebar_concrete_stonecutting]; mined tfmg:purple_rebar_concrete_wall
+item	tfmg:quad_potato_cannon	Quad Potato Cannon	durability 100	recipe create:mechanical_crafting×1 [tfmg:mechanical_crafting/quad_potato_cannon]
+item	tfmg:radial_engine	Radial Engine		recipe crafting_shaped×1 [tfmg:crafting/materials/radial_engine]; mined tfmg:radial_engine
+item	tfmg:raw_lead	Raw Lead			35: alltheores:crafting/hammer/lead/dust_from_raw, alltheores:processing/lead/clump/from_raw (+33)
+item	tfmg:raw_lead_block	Block of Raw Lead			14: alltheores:processing/lead/clump/from_raw_block, alltheores:processing/lead/shard/from_raw_block (+12)
+item	tfmg:raw_lithium	Raw Lithium		recipe crafting_shapeless×1 [tfmg:crafting/materials/raw_lithium]; mined tfmg:deepslate_lithium_ore, tfmg:lithium_ore	14: celestech:fundicion/lingote_litio, celestech:triturador/polvo_litio (+12)
+item	tfmg:raw_lithium_block	Block of Raw Lithium		recipe crafting_shaped×1 [tfmg:crafting/materials/raw_lithium_block]; mined tfmg:raw_lithium_block	2: create:crushing/raw_lithium_block, tfmg:crafting/materials/raw_lithium
+item	tfmg:raw_nickel	Raw Nickel			26: alltheores:crafting/hammer/nickel/dust_from_raw, alltheores:processing/nickel/clump/from_raw (+24)
+item	tfmg:raw_nickel_block	Block of Raw Nickel			10: alltheores:processing/nickel/clump/from_raw_block, alltheores:processing/nickel/dust/from_raw_block (+8)
+item	tfmg:rebar	Rebar			44: ars_unification:crush/modern_industrialization/materials/steel/macerator/rod, ars_unification:press/modern_industrialization/materials/steel/compressor/ring (+42)
+item	tfmg:rebar_block	Rebar Block		recipe crafting_shaped×1 [tfmg:crafting/materials/rebar_block]; mined tfmg:rebar_block
+item	tfmg:rebar_concrete	Rebar Concrete		mined tfmg:rebar_concrete	29: reinhardtshbm:assembly_machine/cmb_brick, reinhardtshbm:assembly_machine/launch_pad (+27)
+item	tfmg:rebar_concrete_slab	Rebar Concrete Slab		recipe stonecutting×1 [tfmg:rebar_concrete_slab_from_rebar_concrete_stonecutting]; mined tfmg:rebar_concrete_slab
+item	tfmg:rebar_concrete_stairs	Rebar Concrete Stairs		recipe stonecutting×1 [tfmg:rebar_concrete_stairs_from_rebar_concrete_stonecutting]; mined tfmg:rebar_concrete_stairs
+item	tfmg:rebar_concrete_wall	Rebar Concrete Wall		recipe stonecutting×1 [tfmg:rebar_concrete_wall_from_rebar_concrete_stonecutting]; mined tfmg:rebar_concrete_wall
+item	tfmg:rebar_floor	Rebar Floor		recipe crafting_shaped×1 [tfmg:crafting/materials/rebar_floor]; mined tfmg:rebar_floor
+item	tfmg:rebar_pile	Rebar Pile		recipe crafting_shaped×1 [tfmg:crafting/materials/rebar_pile]; mined tfmg:rebar_pile	1: tfmg:crafting/materials/rebar
+item	tfmg:rebar_pillar	Rebar Pillar		recipe crafting_shaped×1 [tfmg:crafting/materials/rebar_pillar]; mined tfmg:rebar_pillar
+item	tfmg:rebar_stairs	Rebar Stairs		recipe crafting_shaped×1 [tfmg:crafting/materials/rebar_stairs]; mined tfmg:rebar_stairs
+item	tfmg:rebar_wall	Rebar Wall		recipe crafting_shaped×1 [tfmg:crafting/materials/rebar_wall]; mined tfmg:rebar_wall
+item	tfmg:red_caution_block	Red Caution Block		recipe stonecutting×1 [tfmg:red_caution_block_from_ingots_aluminum_stonecutting]; mined tfmg:red_caution_block
+item	tfmg:red_concrete	Red Concrete		recipe crafting_shaped×1 [tfmg:crafting/materials/red_concrete]; mined tfmg:red_concrete	3: tfmg:red_concrete_slab_from_red_concrete_stonecutting, tfmg:red_concrete_stairs_from_red_concrete_stonecutting (+1)
+item	tfmg:red_concrete_slab	Red Concrete Slab		recipe stonecutting×1 [tfmg:red_concrete_slab_from_red_concrete_stonecutting]; mined tfmg:red_concrete_slab
+item	tfmg:red_concrete_stairs	Red Concrete Stairs		recipe stonecutting×1 [tfmg:red_concrete_stairs_from_red_concrete_stonecutting]; mined tfmg:red_concrete_stairs
+item	tfmg:red_concrete_wall	Red Concrete Wall		recipe stonecutting×1 [tfmg:red_concrete_wall_from_red_concrete_stonecutting]; mined tfmg:red_concrete_wall
+item	tfmg:red_multimeter	Red Multimeter		recipe crafting_shapeless×1 [tfmg:crafting/materials/red_multimeter]
+item	tfmg:red_rebar_concrete	Red Rebar Concrete		recipe crafting_shaped×1 [tfmg:crafting/materials/red_rebar_concrete]; mined tfmg:red_rebar_concrete	3: tfmg:red_rebar_concrete_slab_from_red_rebar_concrete_stonecutting, tfmg:red_rebar_concrete_stairs_from_red_rebar_concrete_stonecutting (+1)
+item	tfmg:red_rebar_concrete_slab	Red Rebar Concrete Slab		recipe stonecutting×1 [tfmg:red_rebar_concrete_slab_from_red_rebar_concrete_stonecutting]; mined tfmg:red_rebar_concrete_slab
+item	tfmg:red_rebar_concrete_stairs	Red Rebar Concrete Stairs		recipe stonecutting×1 [tfmg:red_rebar_concrete_stairs_from_red_rebar_concrete_stonecutting]; mined tfmg:red_rebar_concrete_stairs
+item	tfmg:red_rebar_concrete_wall	Red Rebar Concrete Wall		recipe stonecutting×1 [tfmg:red_rebar_concrete_wall_from_red_rebar_concrete_stonecutting]; mined tfmg:red_rebar_concrete_wall
+item	tfmg:regular_engine	Regular Engine		recipe crafting_shaped×1 [tfmg:crafting/materials/regular_engine]; mined tfmg:regular_engine
+item	tfmg:resistor	Resistor		recipe tfmg:winding×1 [tfmg:winding/resistor]; mined tfmg:resistor	2: tfmg:crafting/materials/polarizer, tfmg:sequenced_assembly/unfinished_circuit_board
+item	tfmg:rotor	Rotor		recipe create:mechanical_crafting×1 [tfmg:mechanical_crafting/rotor]; mined tfmg:rotor
+item	tfmg:rubber_sheet	Rubber Sheet		recipe tfmg:vat_machine_recipe×1 [tfmg:vat_machine_recipe/rubber]	118: advanced_ae:eaelargeappupgrade, advanced_ae:smallappupgrade (+116)
+item	tfmg:rusted_blast_furnace_reinforcement	Rusted Blast Furnace Reinforcement		recipe crafting_shapeless×1 [tfmg:crafting/materials/rusted_blast_furnace_reinforcement]; mined tfmg:rusted_blast_furnace_reinforcement, tfmg:rusted_blast_furnace_reinforcement_wall
+item	tfmg:screw	Screws		recipe stonecutting×1 [tfmg:screw_from_ingots_steel_stonecutting]	3: tfmg:crafting/materials/engine_gearbox, tfmg:crafting/materials/industrial_mixer (+1)
+item	tfmg:screwdriver	Screwdriver	durability 256	recipe crafting_shaped×2 [tfmg:crafting/materials/screwdriver (+1)]	3: tfmg:sequenced_assembly/generator, tfmg:sequenced_assembly/motor (+1)
+item	tfmg:segmented_display	Segmented Display		recipe crafting_shaped×1 [tfmg:crafting/materials/segmented_display]; mined tfmg:segmented_display
+item	tfmg:silicon_ingot	Silicon Ingot		recipe create:compacting×1, create:sequenced_assembly×1, tfmg:casting×1 [createmetalwork:compacting/silicon_ingot_from_molten_from_tfmg (+2)]	31: advanced_ae:eaelargeappupgrade, advanced_ae:smallappupgrade (+29)
+item	tfmg:simple_engine_cylinder	Simple Engine Cylinder		recipe crafting_shaped×1 [tfmg:engine_cylinder_cheap]
+item	tfmg:simple_large_engine	Simple Large Engine		recipe create:mechanical_crafting×1 [tfmg:mechanical_crafting/simple_large_engine]; mined tfmg:simple_large_engine
+item	tfmg:slag	Slag		recipe create:crushing×1 [create:crushing/slag_block]	3: tfmg:mixing/asphalt_mixture_from_slag, tfmg:mixing/concrete_mixture_from_slag (+1)
+item	tfmg:slag_block	Block of Slag		recipe tfmg:casting×1 [tfmg:casting/slag_block]; mined tfmg:slag_block	1: create:crushing/slag_block
+item	tfmg:slag_bricks	Slag Bricks		recipe stonecutting×1 [tfmg:slag_bricks_from_slag_stonecutting]; mined tfmg:slag_bricks
+item	tfmg:small_bauxite_brick_slab	Small Bauxite Brick Slab		recipe crafting_shaped×1, stonecutting×1 [tfmg:small_bauxite_brick_slab (+1)]; mined tfmg:small_bauxite_brick_slab	1: tfmg:small_bauxite_brick_slab_recycling
+item	tfmg:small_bauxite_brick_stairs	Small Bauxite Brick Stairs		recipe crafting_shaped×1, stonecutting×1 [tfmg:small_bauxite_brick_stairs (+1)]; mined tfmg:small_bauxite_brick_stairs
+item	tfmg:small_bauxite_brick_wall	Small Bauxite Brick Wall		recipe crafting_shaped×1, stonecutting×1 [tfmg:small_bauxite_brick_wall (+1)]; mined tfmg:small_bauxite_brick_wall
+item	tfmg:small_bauxite_bricks	Small Bauxite Bricks		recipe crafting_shapeless×1, stonecutting×1 [tfmg:small_bauxite_brick_slab_recycling (+1)]; mined tfmg:small_bauxite_bricks	3: tfmg:small_bauxite_brick_slab, tfmg:small_bauxite_brick_stairs (+1)
+item	tfmg:small_galena_brick_slab	Small Galena Brick Slab		recipe crafting_shaped×1, stonecutting×1 [tfmg:small_galena_brick_slab (+1)]; mined tfmg:small_galena_brick_slab	1: tfmg:small_galena_brick_slab_recycling
+item	tfmg:small_galena_brick_stairs	Small Galena Brick Stairs		recipe crafting_shaped×1, stonecutting×1 [tfmg:small_galena_brick_stairs (+1)]; mined tfmg:small_galena_brick_stairs
+item	tfmg:small_galena_brick_wall	Small Galena Brick Wall		recipe crafting_shaped×1, stonecutting×1 [tfmg:small_galena_brick_wall (+1)]; mined tfmg:small_galena_brick_wall
+item	tfmg:small_galena_bricks	Small Galena Bricks		recipe crafting_shapeless×1, stonecutting×1 [tfmg:small_galena_brick_slab_recycling (+1)]; mined tfmg:small_galena_bricks	3: tfmg:small_galena_brick_slab, tfmg:small_galena_brick_stairs (+1)
+item	tfmg:spark_plug	Spark Plug		recipe create:mechanical_crafting×1 [tfmg:mechanical_crafting/spark_plug]	3: tfmg:crafting/materials/lithium_blade, tfmg:engine_cylinder_spark_plug (+1)
+item	tfmg:stator	Stator		recipe create:mechanical_crafting×1 [tfmg:mechanical_crafting/stator]; mined tfmg:stator
+item	tfmg:steel_axe	Steel Axe	durability 1000, attack_damage +9 mainhand, attack_speed -3.2 mainhand, epicfight:stamina -4.5 mainhand, epicfight_poise:poise_damage +300 mainhand, epicfight_poise:stance_damage +15 mainhand
+item	tfmg:steel_bars	Steel Bars		recipe stonecutting×1 [tfmg:steel_bars_from_ingots_steel_stonecutting]; mined tfmg:steel_bars	1: tfmg:crafting/materials/turbo
+item	tfmg:steel_block	Block of Steel			40: alloyed:stonecutting/steel_sheet_metal_from_steel_block, createbigcannons:melting/melt_steel_block (+38)
+item	tfmg:steel_cable_hub	Steel Cable Hub		recipe crafting_shaped×1 [tfmg:crafting/materials/steel_cable_hub]; mined tfmg:steel_cable_hub	1: tfmg:crafting/materials/large_switch
+item	tfmg:steel_casing	Steel Casing		recipe create:item_application×1, create:sequenced_assembly×3 [tfmg:item_application/steel_casing (+3)]; mined tfmg:steel_casing	8: mekanism:steel_casing, tfmg:crafting/materials/engine_gearbox (+6)
+item	tfmg:steel_casing_cable_hub	Steel Casing Cable Hub		recipe crafting_shaped×1 [tfmg:crafting/materials/steel_casing_cable_hub]; mined tfmg:steel_casing_cable_hub
+item	tfmg:steel_chemical_vat	Steel Chemical Vat		recipe crafting_shaped×1 [tfmg:crafting/materials/steel_chemical_vat]; mined tfmg:steel_chemical_vat	1: tfmg:crafting/materials/fireproof_chemical_vat
+item	tfmg:steel_cogwheel	Steel Cogwheel		recipe crafting_shapeless×1, create:sequenced_assembly×2 [tfmg:crafting/materials/steel_cogwheel (+2)]; mined tfmg:steel_cogwheel	4: tfmg:crafting/materials/electricians_wrench, tfmg:crafting/materials/steel_gearbox (+2)
+item	tfmg:steel_distillation_controller	Steel Distillation Controller		recipe crafting_shaped×1 [tfmg:crafting/materials/steel_distillation_controller]; mined tfmg:steel_distillation_controller
+item	tfmg:steel_distillation_output	Steel Distillation Output		recipe crafting_shaped×1 [tfmg:crafting/materials/steel_distillation_output]; mined tfmg:steel_distillation_output
+item	tfmg:steel_door	Steel Door		recipe crafting_shapeless×1 [tfmg:crafting/materials/steel_door]; mined tfmg:steel_door
+item	tfmg:steel_encased_aluminum_cogwheel	Steel Encased Aluminum Cogwheel
+item	tfmg:steel_encased_large_aluminum_cogwheel	Steel Encased Large Aluminum Cogwheel
+item	tfmg:steel_encased_large_steel_cogwheel	Steel Encased Large Steel Cogwheel
+item	tfmg:steel_encased_shaft	Steel Encased Shaft
+item	tfmg:steel_encased_steel_cogwheel	Steel Encased Steel Cogwheel
+item	tfmg:steel_fluid_tank	Steel Fluid Tank		recipe crafting_shaped×1 [tfmg:crafting/materials/steel_fluid_tank]; mined tfmg:steel_fluid_tank	8: tfmg:crafting/materials/compressor, tfmg:crafting/materials/firebox (+6)
+item	tfmg:steel_fluid_valve	Steel Fluid Valve		recipe crafting_shapeless×1 [tfmg:crafting/materials/steel_fluid_valve]; mined tfmg:steel_fluid_valve
+item	tfmg:steel_flywheel	Steel Flywheel		recipe crafting_shaped×1 [tfmg:crafting/materials/steel_flywheel]; mined tfmg:steel_flywheel
+item	tfmg:steel_frame	Steel Frame		recipe crafting_shaped×1 [tfmg:crafting/materials/steel_frame]; mined tfmg:steel_frame
+item	tfmg:steel_gearbox	Steel Gearbox		recipe crafting_shaped×1 [tfmg:crafting/materials/steel_gearbox]; mined tfmg:steel_gearbox
+item	tfmg:steel_hoe	Steel Hoe	durability 1000, attack_damage +4 mainhand, attack_speed +1 mainhand, epicfight_poise:poise_damage +50 mainhand, epicfight_poise:stance_damage +4 mainhand
+item	tfmg:steel_ingot	Steel Ingot			543: advanced_ae:eaelargeappupgrade, advanced_ae:smallappupgrade (+541)
+item	tfmg:steel_ladder	Steel Ladder		recipe stonecutting×1 [tfmg:steel_ladder_from_ingots_steel_stonecutting]; mined tfmg:steel_ladder
+item	tfmg:steel_mechanical_pump	Steel Mechanical Pump		recipe crafting_shapeless×1 [tfmg:crafting/materials/steel_mechanical_pump]; mined tfmg:steel_mechanical_pump	1: tfmg:crafting/materials/electric_pump
+item	tfmg:steel_mechanism	Steel Mechanism		recipe create:sequenced_assembly×1 [tfmg:sequenced_assembly/steel_mechanism]	17: tfmg:crafting/materials/engine_gearbox, tfmg:crafting/materials/industrial_mixer (+15)
+item	tfmg:steel_nugget	Steel Nugget			30: alloyed:crafting/steel_ingot_from_compacting, ars_unification:crush/modern_industrialization/materials/steel/macerator/nugget (+28)
+item	tfmg:steel_pickaxe	Steel Pickaxe	durability 1000, attack_damage +4 mainhand, attack_speed +1 mainhand, epicfight_poise:poise_damage +50 mainhand, epicfight_poise:stance_damage +4 mainhand
+item	tfmg:steel_pipe	Steel Pipe		recipe crafting_shaped×2 [tfmg:crafting/materials/steel_pipe (+1)]; mined tfmg:encased_steel_pipe, tfmg:glass_steel_pipe (+1)	11: mekanismgenerators:fission_reactor/fuel_assembly, tfmg:crafting/materials/concrete_hose (+9)
+item	tfmg:steel_scaffolding	Steel Scaffolding		recipe stonecutting×1 [tfmg:steel_scaffolding_from_ingots_steel_stonecutting]; mined tfmg:steel_scaffolding
+item	tfmg:steel_shovel	Steel Shovel	durability 1000, attack_damage +4 mainhand, attack_speed +1 mainhand, epicfight_poise:poise_damage +50 mainhand, epicfight_poise:stance_damage +4 mainhand
+item	tfmg:steel_smart_fluid_pipe	Steel Smart Fluid Pipe		recipe crafting_shaped×1 [tfmg:crafting/materials/steel_smart_fluid_pipe]; mined tfmg:steel_smart_fluid_pipe
+item	tfmg:steel_sword	Steel Sword	durability 1000, attack_damage +5 mainhand, attack_speed -2.4 mainhand, epicfight_poise:poise_damage +110 mainhand, epicfight_poise:stance_damage +6 mainhand		1: tfmg:crafting/materials/lithium_blade
+item	tfmg:steel_trapdoor	Steel Trapdoor		recipe crafting_shaped×1 [tfmg:crafting/materials/steel_trapdoor]; mined tfmg:steel_trapdoor
+item	tfmg:steel_truss	Steel Truss		recipe crafting_shaped×1 [tfmg:crafting/materials/steel_truss]; mined tfmg:steel_truss	1: tfmg:crafting/materials/pumpjack_hammer
+item	tfmg:steel_vertical_gearbox	Steel Vertical Gearbox
+item	tfmg:sulfur	Sulfur		mined tfmg:sulfur	2: create:crushing/sulfur, tfmg:crushing/sulfur
+item	tfmg:sulfur_dust	Sulfur Dust			59: atomicadditions:palladium, irons_spellbooks:filling/arcane_essence (+57)
+item	tfmg:sulfuric_acid_bucket	Sulfuric Acid Bucket			1: tfmg:crafting/materials/accumulator
+item	tfmg:surface_scanner	Surface Scanner		recipe crafting_shaped×1 [tfmg:crafting/materials/surface_scanner]; mined tfmg:surface_scanner
+item	tfmg:synthetic_leather	Synthetic Leather		recipe create:pressing×1 [tfmg:pressing/synthetic_leather]	169: ars_nouveau:enchanters_gauntlet, ars_nouveau:mundane_belt (+167)
+item	tfmg:synthetic_string	Synthetic String		recipe stonecutting×1 [tfmg:synthetic_string_from_ingots_rubber_stonecutting]	158: apothic_enchanting:cobweb, block_factorys_bosses:net (+156)
+item	tfmg:thermite_grenade	Thermite Grenade		recipe crafting_shaped×1 [tfmg:crafting/materials/thermite_grenade]	2: tfmg:crafting/materials/copper_grenade, tfmg:crafting/materials/zinc_grenade
+item	tfmg:thermite_powder	Thermite Powder		recipe create:mixing×1 [tfmg:mixing/thermite]	1: tfmg:crafting/materials/thermite_grenade
+item	tfmg:traffic_light	Traffic Light		recipe crafting_shaped×1 [tfmg:crafting/materials/traffic_light]; mined tfmg:traffic_light
+item	tfmg:transformer	Transformer		recipe crafting_shaped×1 [tfmg:crafting/materials/transformer]; mined tfmg:transformer
+item	tfmg:transistor_item	Transistor		recipe create:sequenced_assembly×1 [tfmg:sequenced_assembly/transistor]	2: tfmg:crafting/materials/voltage_observer, tfmg:sequenced_assembly/unfinished_circuit_board
+item	tfmg:transmission	Transmission		recipe crafting_shaped×1 [tfmg:crafting/materials/transmission]
+item	tfmg:turbine_blade	Turbine Blade		recipe crafting_shaped×1 [tfmg:turbine_blade]
+item	tfmg:turbine_engine	Turbine Engine		recipe crafting_shaped×1 [tfmg:crafting/materials/turbine_engine]; mined tfmg:turbine_engine
+item	tfmg:turbo	Turbo		recipe crafting_shaped×1 [tfmg:crafting/materials/turbo]
+item	tfmg:unfinished_capacitor	Unfinished Capacitor		recipe create:sequenced_assembly×1 [tfmg:sequenced_assembly/capacitor]	1: tfmg:sequenced_assembly/capacitor
+item	tfmg:unfinished_circuit_board	Unfinished Circuit Board		recipe create:sequenced_assembly×1 [tfmg:sequenced_assembly/unfinished_circuit_board]	1: tfmg:sequenced_assembly/unfinished_circuit_board
+item	tfmg:unfinished_electric_motor	Unfinished Electric Motor		recipe create:sequenced_assembly×1 [tfmg:sequenced_assembly/motor]	1: tfmg:sequenced_assembly/motor
+item	tfmg:unfinished_electromagnetic_coil	Unfinished Electromagnetic Coil		recipe crafting_shaped×1 [tfmg:crafting/materials/unfinished_electromagnetic_coil]	1: tfmg:winding/electromagnetic_coil
+item	tfmg:unfinished_generator	Unfinished Generator		recipe create:sequenced_assembly×1 [tfmg:sequenced_assembly/generator]	1: tfmg:sequenced_assembly/generator
+item	tfmg:unfinished_insulator	Unfinished Insulator		recipe smelting×1 [tfmg:smelting/unfinished_insulator]	1: tfmg:crafting/materials/cable_connector
+item	tfmg:unfinished_potentiometer	Unfinished Potentiometer		recipe create:sequenced_assembly×1 [tfmg:sequenced_assembly/potentiometer]	1: tfmg:sequenced_assembly/potentiometer
+item	tfmg:unfinished_resistor	Unfinished Resistor		recipe crafting_shaped×2 [tfmg:crafting/materials/unfinished_resistor (+1)]	1: tfmg:winding/resistor
+item	tfmg:unfinished_steel_mechanism	Unfinished Steel Mechanism		recipe create:sequenced_assembly×1 [tfmg:sequenced_assembly/steel_mechanism]	1: tfmg:sequenced_assembly/steel_mechanism
+item	tfmg:unfinished_transistor	Unfinished Transistor		recipe create:sequenced_assembly×1 [tfmg:sequenced_assembly/transistor]	1: tfmg:sequenced_assembly/transistor
+item	tfmg:unfired_insulator	Unfired Insulator		recipe stonecutting×1 [tfmg:unfired_insulator_from_clay_stonecutting]	1: tfmg:smelting/unfinished_insulator
+item	tfmg:unprocessed_heavy_plate	Unprocessed Heavy Plate		recipe create:sequenced_assembly×1 [tfmg:sequenced_assembly/heavy_plate]	1: tfmg:sequenced_assembly/heavy_plate
+item	tfmg:voltage_observer	Voltage Observer		recipe crafting_shaped×1 [tfmg:crafting/materials/voltage_observer]; mined tfmg:voltage_observer
+item	tfmg:voltmeter	Electric Gauge		recipe crafting_shaped×1 [tfmg:crafting/materials/voltmeter]; mined tfmg:voltmeter	4: tfmg:crafting/materials/electric_measurement_block, tfmg:crafting/materials/multimeter (+2)
+item	tfmg:white_caution_block	White Caution Block		recipe stonecutting×1 [tfmg:white_caution_block_from_ingots_aluminum_stonecutting]; mined tfmg:white_caution_block
+item	tfmg:white_concrete	White Concrete		recipe crafting_shaped×1 [tfmg:crafting/materials/white_concrete]; mined tfmg:white_concrete	3: tfmg:white_concrete_slab_from_white_concrete_stonecutting, tfmg:white_concrete_stairs_from_white_concrete_stonecutting (+1)
+item	tfmg:white_concrete_slab	White Concrete Slab		recipe stonecutting×1 [tfmg:white_concrete_slab_from_white_concrete_stonecutting]; mined tfmg:white_concrete_slab
+item	tfmg:white_concrete_stairs	White Concrete Stairs		recipe stonecutting×1 [tfmg:white_concrete_stairs_from_white_concrete_stonecutting]; mined tfmg:white_concrete_stairs
+item	tfmg:white_concrete_wall	White Concrete Wall		recipe stonecutting×1 [tfmg:white_concrete_wall_from_white_concrete_stonecutting]; mined tfmg:white_concrete_wall
+item	tfmg:white_multimeter	White Multimeter		recipe crafting_shapeless×1 [tfmg:crafting/materials/white_multimeter]
+item	tfmg:white_rebar_concrete	White Rebar Concrete		recipe crafting_shaped×1 [tfmg:crafting/materials/white_rebar_concrete]; mined tfmg:white_rebar_concrete	3: tfmg:white_rebar_concrete_slab_from_white_rebar_concrete_stonecutting, tfmg:white_rebar_concrete_stairs_from_white_rebar_concrete_stonecutting (+1)
+item	tfmg:white_rebar_concrete_slab	White Rebar Concrete Slab		recipe stonecutting×1 [tfmg:white_rebar_concrete_slab_from_white_rebar_concrete_stonecutting]; mined tfmg:white_rebar_concrete_slab
+item	tfmg:white_rebar_concrete_stairs	White Rebar Concrete Stairs		recipe stonecutting×1 [tfmg:white_rebar_concrete_stairs_from_white_rebar_concrete_stonecutting]; mined tfmg:white_rebar_concrete_stairs
+item	tfmg:white_rebar_concrete_wall	White Rebar Concrete Wall		recipe stonecutting×1 [tfmg:white_rebar_concrete_wall_from_white_rebar_concrete_stonecutting]; mined tfmg:white_rebar_concrete_wall
+item	tfmg:winding_machine	Winding Machine		recipe crafting_shaped×1 [tfmg:crafting/materials/winding_machine]; mined tfmg:winding_machine
+item	tfmg:yellow_caution_block	Yellow Caution Block		recipe stonecutting×1 [tfmg:yellow_caution_block_from_ingots_aluminum_stonecutting]; mined tfmg:yellow_caution_block
+item	tfmg:yellow_concrete	Yellow Concrete		recipe crafting_shaped×1 [tfmg:crafting/materials/yellow_concrete]; mined tfmg:yellow_concrete	3: tfmg:yellow_concrete_slab_from_yellow_concrete_stonecutting, tfmg:yellow_concrete_stairs_from_yellow_concrete_stonecutting (+1)
+item	tfmg:yellow_concrete_slab	Yellow Concrete Slab		recipe stonecutting×1 [tfmg:yellow_concrete_slab_from_yellow_concrete_stonecutting]; mined tfmg:yellow_concrete_slab
+item	tfmg:yellow_concrete_stairs	Yellow Concrete Stairs		recipe stonecutting×1 [tfmg:yellow_concrete_stairs_from_yellow_concrete_stonecutting]; mined tfmg:yellow_concrete_stairs
+item	tfmg:yellow_concrete_wall	Yellow Concrete Wall		recipe stonecutting×1 [tfmg:yellow_concrete_wall_from_yellow_concrete_stonecutting]; mined tfmg:yellow_concrete_wall
+item	tfmg:yellow_multimeter	Yellow Multimeter		recipe crafting_shapeless×1 [tfmg:crafting/materials/yellow_multimeter]
+item	tfmg:yellow_rebar_concrete	Yellow Rebar Concrete		recipe crafting_shaped×1 [tfmg:crafting/materials/yellow_rebar_concrete]; mined tfmg:yellow_rebar_concrete	3: tfmg:yellow_rebar_concrete_slab_from_yellow_rebar_concrete_stonecutting, tfmg:yellow_rebar_concrete_stairs_from_yellow_rebar_concrete_stonecutting (+1)
+item	tfmg:yellow_rebar_concrete_slab	Yellow Rebar Concrete Slab		recipe stonecutting×1 [tfmg:yellow_rebar_concrete_slab_from_yellow_rebar_concrete_stonecutting]; mined tfmg:yellow_rebar_concrete_slab
+item	tfmg:yellow_rebar_concrete_stairs	Yellow Rebar Concrete Stairs		recipe stonecutting×1 [tfmg:yellow_rebar_concrete_stairs_from_yellow_rebar_concrete_stonecutting]; mined tfmg:yellow_rebar_concrete_stairs
+item	tfmg:yellow_rebar_concrete_wall	Yellow Rebar Concrete Wall		recipe stonecutting×1 [tfmg:yellow_rebar_concrete_wall_from_yellow_rebar_concrete_stonecutting]; mined tfmg:yellow_rebar_concrete_wall
+item	tfmg:zinc_electrode	Zinc Electrode		recipe stonecutting×1 [tfmg:zinc_electrode_from_storage_blocks_zinc_stonecutting]
+item	tfmg:zinc_frame	Zinc Frame		recipe crafting_shaped×1 [tfmg:crafting/materials/zinc_frame]; mined tfmg:zinc_frame
+item	tfmg:zinc_grenade	Zinc Grenade		recipe crafting_shaped×1 [tfmg:crafting/materials/zinc_grenade]
+item	tfmg:zinc_truss	Zinc Truss		recipe crafting_shaped×1 [tfmg:crafting/materials/zinc_truss]; mined tfmg:zinc_truss
