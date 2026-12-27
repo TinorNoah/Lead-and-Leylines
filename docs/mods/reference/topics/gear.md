@@ -2,7 +2,7 @@
 
 # Items and gear
 
-335 rows from the "Items and gear" tables. The page has the details.
+336 rows from the "Items and gear" tables. The page has the details.
 
 | Name | ID | Page |
 |---|---|---|
@@ -233,9 +233,9 @@
 | Shock Pendant | `artifacts:shock_pendant` | [Artifacts](../entries/artifacts.md) |
 | Sigil Of Calamity | `armageddon_mod:sigil_of_calamity` | [Armageddon](../entries/armageddon.md) |
 | Singularity | `modern_industrialization:singularity` | [Modern Industrialization](../entries/modern-industrialization.md) |
-| Smithing Template | `armageddon_mod:helionite_smithing_template` | [Armageddon](../entries/armageddon.md) |
-| Smithing Template | `armageddon_mod:gilded_ingot_smithing_template` | [Armageddon](../entries/armageddon.md) |
 | Smithing Template | `armageddon_mod:calamitous_smithing_template` | [Armageddon](../entries/armageddon.md) |
+| Smithing Template | `armageddon_mod:gilded_ingot_smithing_template` | [Armageddon](../entries/armageddon.md) |
+| Smithing Template | `armageddon_mod:helionite_smithing_template` | [Armageddon](../entries/armageddon.md) |
 | Snorkel | `artifacts:snorkel` | [Artifacts](../entries/artifacts.md) |
 | Snowshoes | `artifacts:snowshoes` | [Artifacts](../entries/artifacts.md) |
 | Solar Obelisk | `armageddon_mod:solar_obelisk` | [Armageddon](../entries/armageddon.md) |
@@ -329,6 +329,7 @@
 | Vulcan's Forged Striders | `armageddon_mod:vulcans_forged_striders` | [Armageddon](../entries/armageddon.md) |
 | Wanderer's Fallen Shard | `armageddon_mod:wanderers_fallen_shard` | [Armageddon](../entries/armageddon.md) |
 | Warp Drive | `artifacts:warp_drive` | [Artifacts](../entries/artifacts.md) |
+| Watch stations | `kubejs:{watch_bell,watch_spanner,watch_tide}` | [KubeJS scripts](../pack/kubejs-scripts.md) |
 | Wax | `modern_industrialization:wax` | [Modern Industrialization](../entries/modern-industrialization.md) |
 | Whoopee Cushion | `artifacts:whoopee_cushion` | [Artifacts](../entries/artifacts.md) |
 | Withered Bone Effigy | `armageddon_mod:withered_bone_effigy` | [Armageddon](../entries/armageddon.md) |

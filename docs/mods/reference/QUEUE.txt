@@ -234,7 +234,6 @@ mods/bad-wither-no-cookie-reloaded.pw.toml
 mods/better-modlist-neoforge.pw.toml
 mods/borderless.pw.toml
 mods/client-tweaks.pw.toml
-mods/collective.pw.toml
 mods/colorful-hearts.pw.toml
 mods/colourful-everywhere.pw.toml
 mods/controlling.pw.toml
@@ -255,7 +254,6 @@ mods/neoauth.pw.toml
 mods/no-chat-reports.pw.toml
 mods/resourcepackcached.pw.toml
 mods/searchables.pw.toml
-mods/simple-menu.pw.toml
 mods/sound-physics-remastered.pw.toml
 mods/sound.pw.toml
 resourcepacks/ambience-sounds-pack.pw.toml
@@ -711,3 +709,7 @@ pointblank/cyberpunk-2077-guns-for-vics-point-blank.pw.toml
 pointblank/point-blank-official-extension-half-life-pack.pw.toml
 pointblank/point-blank-official-gun-gale-pack.pw.toml
 pointblank/point-blank-official-point-blank-extended-edition.pw.toml
+mods/konkrete.pw.toml
+mods/melody.pw.toml
+mods/fancymenu.pw.toml
+mods/drippy-loading-screen.pw.toml

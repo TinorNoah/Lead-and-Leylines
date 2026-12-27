@@ -27,8 +27,21 @@ Overworld and Nether spawn rules (`incontrol/spawn.json`). Distances are from wo
 |---|---|---|---|
 | All hostile mobs | `minecraft:overworld` | Within 96 blocks | No natural spawns |
 | Ice and lightning dragons | `iceandfire:{ice_dragon,lightning_dragon}` | Within 1,500 blocks | Not allowed to exist (see above) |
-| Armed Skeletons, Born in Chaos, TaCZ Bandits | `armedskeletons`, `born_in_chaos_v1`, `tacz_bandits` (whole mods) | Within 800 blocks | Half as many |
+| Born in Chaos, TaCZ Bandits | `born_in_chaos_v1`, `tacz_bandits` (whole mods) | Within 800 blocks | Half as many |
 | All hostile mobs | `minecraft:the_nether` | Everywhere | Stop at 45 per player |
+
+Early fights and danger:
+
+| Mod | File | Effect |
+|---|---|---|
+| Armed skeletons, pillagers, piglins | `armedskeletons-common.toml`, `pillagerguns-common.toml`, `armedpiglins-common.toml` | 15% of skeletons carry a pistol, 35% of pillagers a pistol or SMG, 50% of piglins a rifle or shotgun. They never drop the gun |
+| TaCZ Bandits | `tacz_bandits-common.toml` | Do not break glass on purpose and do not drop their weapon |
+| BuffMobs | `buffmobs.toml` | The Iron Colossus and Goblin Lord cannot drink Combat Draft |
+| Epic Fight Progressive Difficulty | `efprogressivediff-common.toml` | Difficulty rises by 0.00028 per step, and not at all while AFK |
+| Graveless | `graveless-server.toml` | Near your ghost (20 blocks) you are hidden from mobs for up to 10 seconds, then 3 more at most after you take your gear |
+| Kryzenth | `kryzenth-common.toml` | 2 meteors per shower night, small craters, no diamond, emerald, or netherite in them |
+| Theoretical Sciences | `theoreticalsciences-common.toml` | A containment failure does not destroy blocks |
+| Armageddon | `armageddon_mod_keeper_config.toml` | Hardmode starts at `armageddon_mod:bringer_of_doom_p_2`, not the Ender Dragon |
 
 [Ice and Fire](../entries/iceandfire-ce.md) runs on its defaults apart from one key: dead dragon skeletons no longer generate. Useful defaults: a full-grown dragon has 500 health and 17 base attack, wild and tamed dragons break blocks, a hydra has 250 health, and the Dread Queen 750. Large sites start 1,000 blocks out.
 
@@ -58,7 +71,9 @@ Overworld and Nether spawn rules (`incontrol/spawn.json`). Distances are from wo
 
 - First-join guide books are off in about ten mods (`give...OnFirstJoin`, `spawnBook`, and similar keys). The Welcome quest's [Akashic Tome](../entries/akashic-tome.md) replaces them.
 - Celestial Artifacts' starting items are off (`giveItemsOnStart`).
-- Main menu: the pack's own background. Aquamirae's and Ice and Fire's themed menus are off.
+- `armageddon_mod_config.toml` rewrites eight Keeper lore scrolls; see [Armageddon](../entries/armageddon.md).
+- **Menus** (`fancymenu/`): FancyMenu draws the pack's title, world-loading, joining, and message screens, and Drippy Loading Screen the start-up screen (`game_start.txt`). The title art shows Bastion Zero at dusk with something huge at the wall. Aquamirae's and Ice and Fire's themed menus are off.
+- The title-screen buttons of Create, Supplementaries, Colourful Everywhere, Dungeon Config, and Check Engine are hidden (`create-client.toml`, `supplementaries-client.toml`, `colourfuleverywhere-client.toml`, `dungeonconfig/dungeonconfig.json5`, `checkengine-pack.properties`). Their settings are still in the Mods list.
 
 ## Technical behaviour
 
@@ -77,7 +92,7 @@ Inventory sorting and the shader keys are unbound. The minimap sits in the top r
 
 **Default video settings**: render distance 12, simulation distance 8, 120 fps limit, VSync on, shaders off.
 
-**Connection**: login, disconnect, and read timeouts are 300 seconds (`connectivity.json`, and `-Dneoforge.readTimeout=300` in `user_jvm_args.txt`), because a first join to this pack is slow. Packet size limits are off. `connectivity.json`, the minimap files, and part of `user_jvm_args.txt` and `chunksending.json` are local changes that are not committed yet.
+**Connection**: login, disconnect, and read timeouts are 300 seconds (`connectivity.json`, and `-Dneoforge.readTimeout=300` in `user_jvm_args.txt`), because a first join to this pack is slow. Packet size limits are off.
 
 **No effect on play**: `c2me.toml` (every key is "default"), `ferritecore-mixin.toml`, `badoptimizations.txt`, `modernfix-mixins.properties`, `alltheleaks.json`, `leaky.json`, `ftbqopt.snbt`, `justenoughthreads-client.toml`, `fml.toml`, `entity_model_features.json`, `wover/` and `bclib/` client files. They tune performance, memory reports, logging, and setup screens. `tooltipoverhaul/custom_frames.json` only draws item tooltip frames.
 

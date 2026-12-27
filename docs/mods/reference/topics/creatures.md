@@ -2,7 +2,7 @@
 
 # Creatures and NPCs
 
-81 rows from the "Creatures and NPCs" tables. The page has the details.
+93 rows from the "Creatures and NPCs" tables. The page has the details.
 
 | Name | ID | Page |
 |---|---|---|
@@ -13,38 +13,47 @@
 | Ancient Allay | `armageddon_mod:ancient_allay` | [Armageddon](../entries/armageddon.md) |
 | Angry Enderman | `armageddon_mod:angry_enderman` | [Armageddon](../entries/armageddon.md) |
 | Archivist Lyra | `easy_npc:preset/humanoid_slim/archivist_lyra` | [Datapacks and forced resource packs](../pack/datapacks.md) |
-| Armed Skeletons, Born in Chaos, TaCZ Bandits | `armedskeletons`, `born_in_chaos_v1`, `tacz_bandits` (whole mods) | [Configs](../pack/configs.md) |
+| Armageddon | `armageddon_mod_keeper_config.toml` | [Configs](../pack/configs.md) |
+| Armed skeletons, pillagers, piglins | `armedskeletons-common.toml`, `pillagerguns-common.toml`, `armedpiglins-common.toml` | [Configs](../pack/configs.md) |
+| Bell rung | `lead_leylines:watch_bell` | [Datapacks and forced resource packs](../pack/datapacks.md) |
 | Blaze | `minecraft:blaze` | [Datapacks and forced resource packs](../pack/datapacks.md) |
 | Blood Orb | `armageddon_mod:blood_orb` | [Armageddon](../entries/armageddon.md) |
 | Bogged | `minecraft:bogged` | [Artifacts](../entries/artifacts.md) |
+| Born in Chaos, TaCZ Bandits | `born_in_chaos_v1`, `tacz_bandits` (whole mods) | [Configs](../pack/configs.md) |
+| BuffMobs | `buffmobs.toml` | [Configs](../pack/configs.md) |
 | Cat | `easy_npc:cat` | [Easy NPC: Core](../entries/easy-npc-core.md) |
 | Chicken | `easy_npc:chicken` | [Easy NPC: Core](../entries/easy-npc-core.md) |
 | Commander Vance | `easy_npc:preset/humanoid/commander_vance` | [Datapacks and forced resource packs](../pack/datapacks.md) |
-| Creeper | `minecraft:creeper` | [Datapacks and forced resource packs](../pack/datapacks.md) |
 | Creeper | `easy_npc:creeper` | [Easy NPC: Core](../entries/easy-npc-core.md) |
+| Creeper | `minecraft:creeper` | [Datapacks and forced resource packs](../pack/datapacks.md) |
 | Doppler | `easy_npc:doppler` | [Easy NPC: Core](../entries/easy-npc-core.md) |
 | Dr. Aris Solis | `easy_npc:preset/humanoid/dr_aris_solis` | [Datapacks and forced resource packs](../pack/datapacks.md) |
 | Drowned | `minecraft:drowned` | [Artifacts](../entries/artifacts.md) |
 | Eldorath dead | `lead_leylines:collision_1_nether` | [Datapacks and forced resource packs](../pack/datapacks.md) |
 | Ender Dragon | `minecraft:ender_dragon` | [Datapacks and forced resource packs](../pack/datapacks.md) |
 | Ender Dragon dead | `lead_leylines:collision_2_orbital` | [Datapacks and forced resource packs](../pack/datapacks.md) |
-| Enderman | `minecraft:enderman` | [Datapacks and forced resource packs](../pack/datapacks.md) |
 | Enderman | `minecraft:enderman` | [HazentouveLib](../entries/hazentouvelib.md) |
+| Enderman | `minecraft:enderman` | [Datapacks and forced resource packs](../pack/datapacks.md) |
 | Enderman | `easy_npc:enderman` | [Easy NPC: Core](../entries/easy-npc-core.md) |
 | Epic Fight bodies (22) | `easy_npc:epic_fight_{cave_spider,creeper,drowned,enderman,evoker,humanoid,humanoid_slim,husk,iron_golem,piglin,piglin_brute,pillager,skeleton,spider,stray,vex,vindicator,witch,wither_skeleton,zombie,zombie_villager,zombified_piglin}_raw` | [Easy NPC: Core](../entries/easy-npc-core.md) |
+| Epic Fight Progressive Difficulty | `efprogressivediff-common.toml` | [Configs](../pack/configs.md) |
 | Evoker, Illusioner, Pillager, Vindicator | `easy_npc:{evoker,illusioner,pillager,vindicator}` | [Easy NPC: Core](../entries/easy-npc-core.md) |
 | Fairy | `easy_npc:fairy` | [Easy NPC: Core](../entries/easy-npc-core.md) |
 | Fox | `easy_npc:fox` | [Easy NPC: Core](../entries/easy-npc-core.md) |
 | Ghast | `easy_npc:ghast` | [Easy NPC: Core](../entries/easy-npc-core.md) |
-| Ghast | `minecraft:ghast` | [Artifacts](../entries/artifacts.md) |
 | Ghast | `minecraft:ghast` | [Datapacks and forced resource packs](../pack/datapacks.md) |
+| Ghast | `minecraft:ghast` | [Artifacts](../entries/artifacts.md) |
+| Goblin Lord dead | `armageddon_mod:the_gold_keeper` | [Datapacks and forced resource packs](../pack/datapacks.md) |
+| Graveless | `graveless-server.toml` | [Configs](../pack/configs.md) |
 | Horse, Skeleton Horse, Zombie Horse | `easy_npc:{horse,skeleton_horse,zombie_horse}` | [Easy NPC: Core](../entries/easy-npc-core.md) |
 | Humanoid | `easy_npc:humanoid` | [Easy NPC: Core](../entries/easy-npc-core.md) |
 | Husk | `minecraft:husk` | [Artifacts](../entries/artifacts.md) |
 | Ice and lightning dragons | `iceandfire:{ice_dragon,lightning_dragon}` | [Configs](../pack/configs.md) |
 | Ilse Varn | `easy_npc:preset/humanoid_slim/ilse_varn` | [Datapacks and forced resource packs](../pack/datapacks.md) |
 | Industrialist | `modern_industrialization:industrialist` | [Modern Industrialization](../entries/modern-industrialization.md) |
+| Iron Colossus dead | `armageddon_mod:the_iron_keeper` | [Datapacks and forced resource packs](../pack/datapacks.md) |
 | Iron Golem | `easy_npc:iron_golem` | [Easy NPC: Core](../entries/easy-npc-core.md) |
+| Kryzenth | `kryzenth-common.toml` | [Configs](../pack/configs.md) |
 | Little Sword Goblin, Little Mage Goblin | `armageddon_mod:{little_sword_goblin,little_mage_goblin}` | [Armageddon](../entries/armageddon.md) |
 | Magma cube | `minecraft:magma_cube` | [Datapacks and forced resource packs](../pack/datapacks.md) |
 | Maren Tull | `easy_npc:preset/humanoid/maren_tull` | [Datapacks and forced resource packs](../pack/datapacks.md) |
@@ -65,16 +74,19 @@
 | Rift | `armageddon_mod:rift` | [Armageddon](../entries/armageddon.md) |
 | Servant of Ender | `hazennstuff:servant_of_ender` | [HazentouveLib](../entries/hazentouvelib.md) |
 | Shulker | `minecraft:shulker` | [Datapacks and forced resource packs](../pack/datapacks.md) |
-| Skeleton | `minecraft:skeleton` | [Artifacts](../entries/artifacts.md) |
 | Skeleton | `minecraft:skeleton` | [Datapacks and forced resource packs](../pack/datapacks.md) |
+| Skeleton | `minecraft:skeleton` | [Artifacts](../entries/artifacts.md) |
 | Skeleton, Stray, Bogged, Wither Skeleton | `easy_npc:{skeleton,stray,bogged,wither_skeleton}` | [Easy NPC: Core](../entries/easy-npc-core.md) |
 | Slime | `easy_npc:slime` | [Easy NPC: Core](../entries/easy-npc-core.md) |
 | Slim Humanoid | `easy_npc:humanoid_slim` | [Easy NPC: Core](../entries/easy-npc-core.md) |
 | Sovereign's Crown | `lead_leylines:act2_sovereigns_crown` | [Datapacks and forced resource packs](../pack/datapacks.md) |
 | Spider, Cave Spider | `easy_npc:{spider,cave_spider}` | [Easy NPC: Core](../entries/easy-npc-core.md) |
 | Stray | `minecraft:stray` | [Artifacts](../entries/artifacts.md) |
+| TaCZ Bandits | `tacz_bandits-common.toml` | [Configs](../pack/configs.md) |
 | The Discord Illusion | `armageddon_mod:the_discord_illusion` | [Armageddon](../entries/armageddon.md) |
+| Theoretical Sciences | `theoreticalsciences-common.toml` | [Configs](../pack/configs.md) |
 | The Recluse | `hazennstuff:the_recluse` | [HazentouveLib](../entries/hazentouvelib.md) |
+| Tide gauge read | `lead_leylines:watch_tide` | [Datapacks and forced resource packs](../pack/datapacks.md) |
 | Vex | `easy_npc:vex` | [Easy NPC: Core](../entries/easy-npc-core.md) |
 | Villager | `easy_npc:villager` | [Easy NPC: Core](../entries/easy-npc-core.md) |
 | Wandering Trader | `easy_npc:wandering_trader` | [Easy NPC: Core](../entries/easy-npc-core.md) |

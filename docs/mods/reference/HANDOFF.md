@@ -4,7 +4,7 @@ You are taking over a job another agent started. This file tells you everything 
 
 ## The job
 
-Document every installed mod in this Minecraft modpack, in detail, **from its real code**. Write one page for each of the 713 entries in [QUEUE.txt](QUEUE.txt). That is the whole job: no story, no pitch, no pack changes.
+Document every installed mod in this Minecraft modpack, in detail, **from its real code**. Write one page for each of the 715 entries in [QUEUE.txt](QUEUE.txt). That is the whole job: no story, no pitch, no pack changes.
 
 "In detail" means a reader can answer any question about the mod in this pack without opening the jar: what everything is, what it does, how to get it, what it costs, and what it connects to.
 
@@ -56,6 +56,8 @@ It reserves the next free entry and prints its paths. Use one name for your whol
 | `.cache/mod-reference/runtime/*.json` | Final data from the running pack. Large files: query them with `jq` or Python, never print them whole |
 | `.cache/mod-reference/server-config/` | Config values this pack really runs with |
 | `rg -l '<mod id>' pack/kubejs pack/global_packs pack/config` | The pack's own overrides, gear tiers, and quests. Always run it: the fact sheet's list is not complete |
+
+The last four queue entries (Konkrete, Melody, FancyMenu, Drippy Loading Screen) were added later and have no fact sheet or source folder yet. Find their jars in the Prism instance's `mods` folder after the owner has synced it. If they are not there, leave the entry `partial`, say so in `gaps`, and tell the owner.
 
 If there is no `src/<slug>/` folder, the entry has no code: a datapack, resource pack, shader, gun pack, or data-only mod. Read its files with `unzip -l "<jar>"` and `unzip -p "<jar>" <file>`, using the jar path in the fact sheet. If one method failed to decompile, use `/opt/homebrew/opt/openjdk@21/bin/javap -c -p -cp "<jar>" <class>`.
 
@@ -120,7 +122,7 @@ Details: [scripts](pack/kubejs-scripts.md), [datapacks](pack/datapacks.md), [con
 
 - **Boss order is the pack's spine.** Armageddon's Keepers unlock gear tiers in this order: Iron, Gold, Emerald, Diamond, Netherite, Elvenite, Voiderite, Calamitous, Bloody, Helionite, Shadow. Locked gear does not work. Many other mods' items are tagged into these tiers, so check an item's `forge:*_tools` and `forge:*_armor` tags.
 - **Dimensions are locked** until certain bosses die, whichever way you travel. The Twilight Forest opens after Arion, the Nether after Eldorath, the End after the Elvenite Paladin, and Starlight after the Calamities. The full list is in the scripts page.
-- **Hardmode** starts when the Ender Dragon dies: most mobs get 2.5 times health, and monsters deal 2 times damage. Other mods' bosses are included.
+- **Hardmode** starts when the second form of the Bringer of Doom dies: most mobs get 2.5 times health, and monsters deal 2 times damage. Other mods' bosses are included.
 - **Structures are about a quarter as common** as their mods say, because spacing is doubled.
 - The pack replaces many recipes. Trust `show <id>`, not the jar's recipe files.
 - **Bastion Zero** is the spawn hub. No hostile mob can exist within 56 blocks of its centre, and wild ones do not spawn within 128. Eight characters there only talk.

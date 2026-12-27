@@ -9,11 +9,11 @@ gaps = []
 
 # Armageddon
 
-The pack's progression spine. Twelve Keepers each lock one tier of blocks, tools, and armor. Beating them in order opens the next tier, and killing the Ender Dragon turns on Hardmode.
+The pack's progression spine. Twelve Keepers each lock one tier of blocks, tools, and armor. Beating them in order opens the next tier, and killing the Bringer of Doom's second form turns on Hardmode.
 
 ## In this pack
 
-Build `Armageddon-for-NeoForge-1.21.1-v3.3.0d-Polished.jar`, both sides, needs GeckoLib. Config is all defaults: progression, Nether lock, enchantment lock, and block locks are on.
+Build `Armageddon-for-NeoForge-1.21.1-v3.3.0d-Polished.jar`, both sides, needs GeckoLib. Progression, Nether lock, enchantment lock, and block locks are on, as by default. The pack changes two things: which boss starts Hardmode (`armageddon_mod_keeper_config.toml`) and the text of eight lore scrolls (`armageddon_mod_config.toml`).
 
 - The [pack scripts](../pack/kubejs-scripts.md) replace seven summon recipes with cross-mod ones, add dimension locks, and put other mods' gear into the tier tags. [Armageddon Tooltips](armageddon-tooltips.md) shows the tier on items.
 - `leylines_patches` lets machines (fake players) use locked tools. A real player still cannot.
@@ -53,7 +53,7 @@ Health and damage are base values from the running pack. Extra players within 12
 
 The three Calamities share one fight, about 2,475 health in all. **There is no Third Calamity.** The numbering jumps from second to fourth and nothing in the mod explains it. Khyros, the villain of all the text, has no body, fight, or dimension.
 
-**Hardmode** starts when the Ender Dragon dies and lasts for the whole world. Every mob that spawns or loads after that gets 2.5 times its health, and monsters deal 2 times damage. The change is per mob and permanent. Armageddon's bosses, the Wither, the Dragon, and the Warden are exempt; **other mods' bosses are not**.
+**Hardmode** starts when the Bringer of Doom's second form (`armageddon_mod:bringer_of_doom_p_2`) dies, however it was summoned. The mod's default is the Ender Dragon. It lasts for the whole world. Every mob that spawns or loads after that gets 2.5 times its health, and monsters deal 2 times damage. The change is per mob and permanent. Armageddon's bosses, the Wither, the Dragon, and the Warden are exempt; **other mods' bosses are not**.
 
 What each Keeper opens:
 
@@ -90,28 +90,28 @@ Technical entities: sunbeams `armageddon_mod:{sunbeam_1,passive_sunbeam}`, blood
 
 ## Lore and guidance
 
-Each boss drops a scroll. Hold Shift to read it. Two more are crafted. The guide book `armageddon_mod:the_armageddon_encyclopedia` is only a display item; the real book is a Patchouli book in the pack's Akashic Tome.
+Each boss drops a scroll. Hold Shift to read it. The pack replaces the text of the first eight Keepers' scrolls with eyewitness accounts; the rest are the mod's own. Two more are crafted. The guide book `armageddon_mod:the_armageddon_encyclopedia` is only a display item; the real book is a Patchouli book in the pack's Akashic Tome.
 
 | Scroll | ID | What it tells |
 |---|---|---|
 | The Armageddon War | `armageddon_mod:the_armageddon_war_lore_scroll` | **Khyros tried to merge the three realms into one domain of ruin.** The old clans beat him; nobody knows how. He fled to a dark dimension of his own, where he watches and whispers, and turned fallen warriors into guardians |
 | The Keepers | `armageddon_mod:the_keepers_lore_scroll` | Keepers are not alive but bound, knowingly or not, by Khyros. Defeat breaks their chains and frees them |
-| Iron Colossus | `armageddon_mod:iron_colossus_lore_scroll` | A golem made to protect. A flower grows on its head. It failed in the war |
-| Goblin Lord | `armageddon_mod:gobelin_lord_lore_scroll` | A coward, one of the last of his clan, who crowned himself |
-| Arion | `armageddon_mod:arion_lore_scroll` | An ordinary Illager who rose by killing Ancient Builders |
-| Eldorath | `armageddon_mod:eldorath_lore_scroll` | The Builders hid in the Nether and End and became Piglins and Endermen. He escaped that |
-| Zoranth | `armageddon_mod:zoranth_lore_scroll` | A rescuer sent into the Nether. The portal closed behind him, probably on purpose |
-| Elvenite Paladin | `armageddon_mod:elvenite_paladin_lore_scroll` | An automaton still guarding a village that is long gone |
-| Vaedric | `armageddon_mod:vaedric_lore_scroll` | A hero who fought the Dragon and Khyros, was thrown into the Void, and came back half Enderman |
+| Iron Colossus | `armageddon_mod:iron_colossus_lore_scroll` | A maintenance slip: the left hand is stuck, so passengers climb the right arm. The flower on its head shows people which way to run. *(Mod's own text: A golem made to protect. A flower grows on its head. It failed in the war)* |
+| Goblin Lord | `armageddon_mod:gobelin_lord_lore_scroll` | He gave a holed coin to each household that took the ferry. A full coin meant someone was still to fetch. *(Mod's own text: A coward, one of the last of his clan, who crowned himself)* |
+| Arion | `armageddon_mod:arion_lore_scroll` | He took a surrender at dusk and ordered the forest cleared before dawn. Dawn never came. *(Mod's own text: An ordinary Illager who rose by killing Ancient Builders)* |
+| Eldorath | `armageddon_mod:eldorath_lore_scroll` | He put his mason's mark under a stone. A child on the far side had learned to read his name. *(Mod's own text: The Builders hid in the Nether and End and became Piglins and Endermen. He escaped that)* |
+| Zoranth | `armageddon_mod:zoranth_lore_scroll` | People trapped behind a door began to change. He scratched their names on it, low enough for those who could not stand. *(Mod's own text: A rescuer sent into the Nether. The portal closed behind him, probably on purpose)* |
+| Elvenite Paladin | `armageddon_mod:elvenite_paladin_lore_scroll` | Told to admit every citizen on a census. Someone keeps adding the names of the dead in a small hand. *(Mod's own text: An automaton still guarding a village that is long gone)* |
+| Vaedric | `armageddon_mod:vaedric_lore_scroll` | He threw his sword at the dragon and missed, then fell for a hundred years and caught it. *(Mod's own text: A hero who fought the Dragon and Khyros, was thrown into the Void, and came back half Enderman)* |
 | Ender Dragon | `armageddon_mod:ender_dragon_lore_scroll` | Khyros's war hound, exiled. Her death is a release |
-| Bringer of Doom | `armageddon_mod:bringer_of_doom_lore_scroll` | Announces Khyros's awakening and **three** Calamities. Its true loyalty is unknown |
+| Bringer of Doom | `armageddon_mod:bringer_of_doom_lore_scroll` | Six lights on the bank, each a different harbour. Every boat steered for the one it knew. *(Mod's own text: Announces Khyros's awakening and three Calamities. Its true loyalty is unknown)* |
 | The Famine, The Chaos, The Discord | `armageddon_mod:{the_famine_lore_scroll,the_chaos_lore_scroll,the_discord_lore_scroll}` | Pieces of Khyros. Chaos obeys nobody, not even him |
 | Sanghor | `armageddon_mod:sanghor_lord_of_blood_lore_scroll` | Older than Khyros. A mage who sold part of his freedom, and mourns it |
 | Zenith Zoranth | `armageddon_mod:zoranth_newborn_of_the_zenith_lore_scroll` | After you beat him he begged Khyros for power, and lost himself. Defeat finally frees him |
 | Nyxaris | `armageddon_mod:nyxaris_lore_scroll` | A legendary hero who chose to serve Khyros out of admiration. A trace of him is left |
 | Wither, Warden, Elder Guardian | `armageddon_mod:{wither_lore_swroll,warden_lore_scroll,elder_guardian_lore_scroll}` | Weapons and guards the Builders made; the first two went wrong |
 
-Spoken lines set up a meeting that never comes. When the Dragon dies, an unnamed voice says "Our paths will soon cross, and I shall await you." Nyxaris dies saying that the End approaches and "Fate has already chosen."
+Spoken lines set up a meeting that never comes. When Hardmode starts, an unnamed voice says "Our paths will soon cross, and I shall await you." Nyxaris dies saying that the End approaches and "Fate has already chosen."
 
 ## Resources, machines and logistics
 

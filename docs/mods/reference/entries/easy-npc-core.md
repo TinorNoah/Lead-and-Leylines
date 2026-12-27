@@ -36,7 +36,7 @@ Presets are in `pack/global_packs/required_data/lead-leylines-fractured-realitie
 What they do today:
 
 - Right-click opens a page with buttons that lead to more pages. All have their own texture, `kubejs:textures/entity/<name>.png`. They turn to look at players and never walk.
-- The first page depends on that player's advancements, by priority: `lead_leylines:collision_1_nether` 10, `lead_leylines:collision_2_orbital` 20, `lead_leylines:act1_anchor_failed` 30, `lead_leylines:act2_sovereigns_crown` 40. The highest one wins, so older conversations cannot be reopened. Maren and Oren have no page for priority 20.
+- The first page depends on that player's advancements, by priority: the first-watch pages (`lead_leylines:watch_bell` 2, `armageddon_mod:the_iron_keeper` 5, `armageddon_mod:the_gold_keeper` 8, `lead_leylines:watch_tide` 9), `lead_leylines:collision_1_nether` 10, `lead_leylines:collision_2_orbital` 20, `lead_leylines:act1_anchor_failed` 30, `lead_leylines:act2_sovereigns_crown` 40. The highest one wins, so older conversations cannot be reopened. Maren and Oren have no page for priority 20.
 - Buttons only open pages or close the dialog. There are no trades, item checks, commands, sounds, or remembered choices.
 - They have fixed UUIDs (`ba5710e0-0000-4000-8000-000000000001` to `...008`). Running the function again removes and replaces them. A script can also target them by UUID.
 - Players and monsters cannot hurt them. An op's `/kill` can.

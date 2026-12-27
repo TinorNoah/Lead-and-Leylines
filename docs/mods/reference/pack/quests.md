@@ -9,24 +9,21 @@ gaps = []
 
 # Quests
 
-The FTB Quests book in `pack/config/ftbquests/`: 230 quests in 21 chapters. This page lists what each quest asks for. What the items, bosses, and gates do is on the mod pages, the [scripts page](kubejs-scripts.md), and the [datapacks page](datapacks.md).
+The FTB Quests book in `pack/config/ftbquests/`: 249 quests in 22 chapters. This page lists what each quest asks for. What the items, bosses, and gates do is on the mod pages, the [scripts page](kubejs-scripts.md), and the [datapacks page](datapacks.md).
 
 ## In this pack
 
-- The groups are Bastion Zero, three story acts, Science & Industry, Arcane & Forbidden, Arsenal, Fracture Powers, and the Lore Codex.
+- The groups are Bastion Zero, three story acts, the Off the Chart surveys, Science & Industry, Arcane & Forbidden, Arsenal, Fracture Powers, and the Lore Codex.
 - Quests do not take the items they ask for, and rewards are claimed by hand (`data.snbt`).
 - **Quests guide; they do not gate.** Dimension locks, recipes, and gear tiers come from the scripts and Armageddon. A player can skip the book.
+- Finale quests list the full pearl recipe. "The Convergence Breach" also asks for the Bringer of Doom kill, and its text says that the second form starts Hardmode.
 - Every item and advancement named in a task exists in the game's registries.
 
 ### Problems found
 
-1. **The story line first stops in chapter 4, at "The Elvenite Keeper".** In survival the Paladin cannot be summoned before entering the End, and the End opens only after the Paladin dies ([Armageddon](../entries/armageddon.md), problem 1).
-2. **It stops again at "Polonium & Black Holes".** It asks for `oritech:black_hole_block`, which cannot be obtained ([scripts page](kubejs-scripts.md)). That quest and 25 after it, including the whole of Acts II and III, cannot be completed.
-3. **Keystone II is placed one chapter early.** The quest sits in chapter 2, but the recipe needs a Fire Dragon Heart. Fire dragons only live in the Nether, which opens in chapter 3. Nothing is blocked, since Eldorath does not depend on it, but a player will be stuck on that quest for a while.
-4. **The Bringer of Doom has no quest.** Chapter 5 asks for the Key of Doom only as a part of the finale pearl. Seal VIII then needs `armageddon_mod:bringer_of_doom_relic`, so the player must work out alone that the key summons a boss.
-5. **The finale quests do not say that four cores are needed.** See the scripts page.
-6. The three story quests in the Fracture Powers chapter complete on story events, but nothing in their text says what to do.
-7. Quest text says the Empowered Eye of Fracture activates the End portal. The item does nothing.
+1. **The story line first stops in chapter 4, at "The Last Name on the List".** In survival the Paladin cannot be summoned before entering the End, and the End opens only after the Paladin dies ([Armageddon](../entries/armageddon.md), problem 1).
+2. **It stops again at "A Furnace Without a Chimney".** It asks for `oritech:black_hole_block`, which cannot be obtained ([scripts page](kubejs-scripts.md)). That quest and 28 after it, including the whole of Acts II and III, cannot be completed.
+3. Story quests in the Fracture Powers chapter complete on story events, and their text does not say what to do.
 
 ## Lore and guidance
 
@@ -46,117 +43,144 @@ The eight story logs are given by story quests and also have their own chapter:
 | Nether & End Relics (optional) | `armageddon_mod:zoranth_relic`, `armageddon_mod:elvenite_paladin_relic`, `armageddon_mod:vaedric_the_fallen_wanderer_relic`, `armageddon_mod:bringer_of_doom_relic` |
 | Hardmode Dominion Relics (optional) | `armageddon_mod:the_calamities_relic_1`, `armageddon_mod:sanghor_lord_of_the_blood_relic`, `armageddon_mod:zoranth_newborn_of_the_zenith_relic`, `armageddon_mod:nyxaris_the_veil_of_oblivion_relic` |
 
-### Act I, chapter 1: Fallen Metropolis
+### Act I, chapter 1: The Night Ferry
+
+The optional quests are small base errands and three stations to read: a bell, a spanner plate, and a tide gauge.
 
 | Quest | Asks for |
 |---|---|
-| You Are Here | `checkmark` |
-| Brass & Kinetic Salvage | `create:andesite_alloy`, `item_tag(c:ingots/brass)` ×4 |
-| Forge the Iron Remote | `armageddon_mod:iron_remote` |
-| The Iron Keeper | advancement `armageddon_mod:the_iron_keeper` |
-| The Gold Keeper | `armageddon_mod:strange_coin`, advancement `armageddon_mod:the_gold_keeper` |
-| The Emerald Totem | `armageddon_mod:emerald_totem` |
-| Arion, Emerald Keeper | advancement `armageddon_mod:the_emerald_keeper` |
+| Three Bells | `checkmark` |
+| The Parts Drawer (optional) | `create:andesite_alloy` ×8, `item_tag(c:ingots/brass)` ×4 |
+| The Dead Line | advancement `armageddon_mod:iron_remote_advancement` |
+| The Flower on Its Head | advancement `armageddon_mod:the_iron_keeper` |
+| The Weight of a Fare | advancement `armageddon_mod:the_gold_keeper` |
+| The Green Seal | `armageddon_mod:emerald_totem` |
+| A Road at Dusk | advancement `armageddon_mod:the_emerald_keeper` |
+| Ring Once (optional) | advancement `lead_leylines:watch_bell` |
+| A Fire for the Late Boat (optional) | `minecraft:campfire`, `minecraft:barrel` |
+| Room to Sidestep (optional) | `minecraft:bow`, `minecraft:arrow` ×8 |
+| The Second Voice (optional) | advancement `lead_leylines:watch_spanner` |
+| A Tongue for the Bell | `modern_industrialization:forge_hammer` |
+| Keep the Pipes Warm (optional) | `modern_industrialization:bronze_water_pump` |
+| Lights in Pairs (optional) | `minecraft:lantern` ×2 |
+| The Coin Without a Hole | advancement `armageddon_mod:gilded_coin_advancement` |
+| Hold the Boat (optional) | advancement `lead_leylines:watch_tide` |
+| A Clock for the Kitchen (optional) | `minecraft:clock` |
 
 ### Act I, chapter 2: The Verdant Veil
 
 | Quest | Asks for |
 |---|---|
-| Into the Verdant Veil | enter `twilightforest:twilight_forest` |
-| Twilight Lich | `twilightforest:lich_trophy` |
-| Ruler of the Land | `twilight_endgame:ruler_trophy` |
-| Frozen & Storm Wyrms | `iceandfire:ice_dragon_heart`, `iceandfire:lightning_dragon_heart` |
-| Keystone II: Verdant Crown | `kubejs:keystone_verdant_crown` |
-| Craft the Builder Stone | `armageddon_mod:builder_stone` |
-| Eldorath, Overworld Conqueror | advancement `armageddon_mod:overworld_conqueror` |
+| Flowers on the Water | enter `twilightforest:twilight_forest` |
+| A Tower in the Trees | `twilightforest:lich_trophy` |
+| The Last Hour of Evening | `twilight_endgame:ruler_trophy` |
+| Cold Front | `iceandfire:ice_dragon_heart`, `iceandfire:lightning_dragon_heart` |
+| The Verdant Crown | `kubejs:keystone_verdant_crown` |
+| A Mason’s Mark | `armageddon_mod:builder_stone` |
+| The Man Beside the Door | advancement `armageddon_mod:overworld_conqueror` |
 
 ### Act I, chapter 3: The Scorched Crucible
 
 | Quest | Asks for |
 |---|---|
-| The Scorched Crucible | enter `minecraft:the_nether` |
-| Nether Gauntlet | `bosses_of_mass_destruction:blazing_eye` |
-| Blood & Arcanus | `neovitae:blood_orb_apprentice`, `forbidden_arcanus:mundabitur_dust` |
-| Fiery Wither Skull | `armageddon_mod:fiery_wither_skull` |
-| Zoranth, Netherite Keeper | advancement `armageddon_mod:the_netherite_keeper` |
-| Keystone III: Crucible Seal | `kubejs:keystone_crucible_seal` |
+| Ash on the Sill | enter `minecraft:the_nether` |
+| An Eye in the Furnace | `bosses_of_mass_destruction:blazing_eye` |
+| A Drop on the Scale | `neovitae:blood_orb_apprentice`, `forbidden_arcanus:mundabitur_dust` |
+| A Skull Still Warm | `armageddon_mod:fiery_wither_skull` |
+| The Last Patrol | advancement `armageddon_mod:the_netherite_keeper` |
+| The Crucible Seal | `kubejs:keystone_crucible_seal` |
 
 ### Act I, chapter 4: The Chromatic Abyss
 
 | Quest | Asks for |
 |---|---|
-| Spectrum: Deeper Down | enter `spectrum:deeper_down` |
-| The Otherside | enter `deeperdarker:otherside` |
-| Digital Storage Gate | `ae2:controller` |
-| Sci-Fi Firearms (optional) | `pointblank:printer` |
-| Qliphoth Awakening | `fdbosses:fire_and_ice_core`, `fdbosses:justice_core` |
-| Titan's Insignia | `armageddon_mod:titan_insigna` |
-| The Elvenite Keeper | advancement `armageddon_mod:the_elvenite_keeper` |
-| Keystones I & IV | `kubejs:keystone_bastion_core`, `kubejs:keystone_chromatic_prism` |
-| Empowered Eye of Fracture | `kubejs:empowered_eye_of_fracture` |
+| A Colour With Weight | enter `spectrum:deeper_down` |
+| Under the Listening Floor | enter `deeperdarker:otherside` |
+| A Place for Everything | `ae2:controller` |
+| The Pattern Library (optional) | `pointblank:printer` |
+| Trial by Contradiction | `fdbosses:fire_and_ice_core`, `fdbosses:justice_core` |
+| The Badge on the Door | `armageddon_mod:titan_insigna` |
+| The Last Name on the List | advancement `armageddon_mod:the_elvenite_keeper` |
+| The First and Fourth Sockets | `kubejs:keystone_bastion_core`, `kubejs:keystone_chromatic_prism` |
+| A Lens for Ilse | `kubejs:empowered_eye_of_fracture` |
 
 ### Act I, chapter 5: The Astral Shatter
 
 | Quest | Asks for |
 |---|---|
-| The Astral Shatter | enter `minecraft:the_end`, advancement `minecraft:end/kill_dragon` |
-| Obsidilith & End Alloys | `bosses_of_mass_destruction:obsidian_heart`, `betterend:aeternium_ingot` |
-| Polonium & Black Holes | `mekanism:pellet_polonium`, `oritech:black_hole_block`, `cataclysm:ignitium_ingot` |
-| Vaedric, Voiderite Keeper | `armageddon_mod:wanderers_fallen_shard`, advancement `armageddon_mod:the_voiderite_keeper` |
-| Keystones V & VI | `kubejs:keystone_singularity_heart`, `kubejs:keystone_apex_catalyst` |
-| The Leyline Anchor Core | `kubejs:leyline_anchor_core`, `armageddon_mod:the_key_of_doom` |
-| [ACT I CLIMAX] The Convergence Breach | `kubejs:shattered_anchor_fragment`, advancement `lead_leylines:act1_anchor_failed` |
+| A Light on the Far Bank | enter `minecraft:the_end`, advancement `minecraft:end/kill_dragon` |
+| An Island That Rings | `bosses_of_mass_destruction:obsidian_heart`, `betterend:aeternium_ingot` |
+| A Furnace Without a Chimney | `mekanism:pellet_polonium`, `oritech:black_hole_block`, `cataclysm:ignitium_ingot` |
+| What Falls Forever | `armageddon_mod:wanderers_fallen_shard`, advancement `armageddon_mod:the_voiderite_keeper` |
+| The Last Two Sockets | `kubejs:keystone_singularity_heart`, `kubejs:keystone_apex_catalyst` |
+| A Dry Run | `kubejs:leyline_anchor_core`, `armageddon_mod:the_key_of_doom` |
+| The Convergence Breach | `kubejs:shattered_anchor_fragment`, advancement `lead_leylines:act1_anchor_failed`, advancement `armageddon_mod:bringer_od_doom_advancement` |
 
-### Act II, chapter 6: Hardmode & Starlight
-
-| Quest | Asks for |
-|---|---|
-| The Hardmode Reckoning | `armageddon_mod:sigil_of_calamity`, advancement `armageddon_mod:the_cataclysm_keeper` |
-| The Starlight Frontier | enter `eternal_starlight:starlight`, `eternal_starlight:aethersent_ingot` |
-| Fracture Seals I-III | `kubejs:fracture_seal_iron`, `kubejs:fracture_seal_gold`, `kubejs:fracture_seal_emerald` |
-| Fracture Seals IV-VI | `kubejs:fracture_seal_diamond`, `kubejs:fracture_seal_netherite`, `kubejs:fracture_seal_elvenite` |
-
-### Act II, chapter 7: Blood, Zenith & The Crown
+### Act II, chapter 6: What Held Us Up
 
 | Quest | Asks for |
 |---|---|
-| Sanghor, Lord of Blood | `armageddon_mod:cocoon_of_blood`, advancement `armageddon_mod:the_blood_keeper` |
-| Zoranth, Newborn of Zenith | `armageddon_mod:the_sun_emblem`, advancement `armageddon_mod:the_sun_keeper` |
-| Black Holes & Starlight Cores | `singulo:awakening_echo_core`, `celestech:nebula_core` |
-| Nyxaris, Veil of Oblivion | `armageddon_mod:the_corrupted_tear`, advancement `armageddon_mod:the_shadow_keeper` |
-| Fracture Seals VII-XII | `kubejs:fracture_seal_voiderite`, `kubejs:fracture_seal_doom`, `kubejs:fracture_seal_calamity`, `kubejs:fracture_seal_blood`, `kubejs:fracture_seal_zenith`, `kubejs:fracture_seal_oblivion` |
-| Dormant Sovereign's Crown | `kubejs:dormant_sovereigns_crown` |
-| [ACT II CLIMAX] Gauntlet of Rupture | `kubejs:sovereigns_crown`, advancement `lead_leylines:act2_sovereigns_crown` |
+| Four Seconds | `armageddon_mod:sigil_of_calamity`, advancement `armageddon_mod:the_cataclysm_keeper` |
+| Light That Stays | enter `eternal_starlight:starlight`, `eternal_starlight:aethersent_ingot` |
+| Three Posts to Fill | `kubejs:fracture_seal_iron`, `kubejs:fracture_seal_gold`, `kubejs:fracture_seal_emerald` |
+| Where the Fault Runs | `kubejs:fracture_seal_diamond`, `kubejs:fracture_seal_netherite`, `kubejs:fracture_seal_elvenite` |
 
-### Act III, chapter 8: The Orbital Frontier
+### Act II, chapter 7: The Crown of Dominion
 
 | Quest | Asks for |
 |---|---|
-| Orbital Launch Corridor | `reinhardtshbm:launch_pad_rocket`, enter `reinhardtshbm:orbit` |
-| Off-World Metallurgy | `reinhardtshbm:block_desh`, `reinhardtshbm:block_schrabidium` |
-| Antimatter & Quantum Hulls | `mekanism:pellet_antimatter`, `modern_industrialization:quantum_machine_hull`, `replication:replicator`, `justdirethings:paradoxmachine` |
-| Singularity Containment | `singulo:awakening_ergosphere_core`, `singulo:artificial_star_core` |
-| Ark Hull & Singularity Engine | `kubejs:ark_hull_grid`, `kubejs:ark_singularity_engine` |
-| Biosphere Archive & Apex Genome | `kubejs:ark_biosphere_archive`, `kubejs:ark_apex_genome` |
+| Under Glass | `armageddon_mod:cocoon_of_blood`, advancement `armageddon_mod:the_blood_keeper` |
+| Zoranth at Noon | `armageddon_mod:the_sun_emblem`, advancement `armageddon_mod:the_sun_keeper` |
+| Echo Sounding | `singulo:awakening_echo_core`, `celestech:nebula_core` |
+| The Last Watchman | `armageddon_mod:the_corrupted_tear`, advancement `armageddon_mod:the_shadow_keeper` |
+| A Full Circuit | `kubejs:fracture_seal_voiderite`, `kubejs:fracture_seal_doom`, `kubejs:fracture_seal_calamity`, `kubejs:fracture_seal_blood`, `kubejs:fracture_seal_zenith`, `kubejs:fracture_seal_oblivion` |
+| A Crown Nobody Wears | `kubejs:dormant_sovereigns_crown` |
+| The Gauntlet of Rupture | `kubejs:sovereigns_crown`, advancement `lead_leylines:act2_sovereigns_crown` |
+
+### Act III, chapter 8: The Long Crossing
+
+| Quest | Asks for |
+|---|---|
+| Clear for Launch | `reinhardtshbm:launch_pad_rocket`, enter `reinhardtshbm:orbit` |
+| Ballast | `reinhardtshbm:block_desh`, `reinhardtshbm:block_schrabidium` |
+| The Spare Parts Problem | `mekanism:pellet_antimatter`, `modern_industrialization:quantum_machine_hull`, `replication:replicator`, `justdirethings:paradoxmachine` |
+| Light in a Bottle | `singulo:awakening_ergosphere_core`, `singulo:artificial_star_core` |
+| A Hull and a Heart | `kubejs:ark_hull_grid`, `kubejs:ark_singularity_engine` |
+| A Place for the Orchard | `kubejs:ark_biosphere_archive`, `kubejs:ark_apex_genome` |
 
 ### Act III, chapter 9: Zero-Point Purge
 
 | Quest | Asks for |
 |---|---|
-| Reality Recompiler Core | `kubejs:reality_recompiler_core` |
-| [TRUE FINALE] Zero-Point Purge | `kubejs:omniversal_core`, advancement `lead_leylines:act3_omniversal_victory` |
-| Post-Game: Omniversal Mastery (optional) | `modern_industrialization:replicator` |
+| The Passenger List | `kubejs:reality_recompiler_core` |
+| Last Boat Out | `kubejs:omniversal_core`, advancement `lead_leylines:act3_omniversal_victory` |
+| Breakfast on the Other Side (optional) | `modern_industrialization:replicator` |
+
+### Off the Chart (field surveys)
+
+Nine optional trips to places the story does not visit. Each has a short note from Ilse or Solis and says how to get in.
+
+| Quest | Asks for |
+|---|---|
+| A Minute on the Ground (optional) | enter `patakos_bosses:colossus_lair` |
+| An Address in the Dark (optional) | advancement `excessive_utilities:guide/tlm` |
+| The Ferryman’s Reach (optional) | enter `kryzenth:underworld` |
+| The Eighth Bearing (optional) | advancement `kryzenth:enter_abyss` |
+| The Cost of a Shadow (optional) | advancement `excessive_utilities:guide/depths` |
+| Weather in Orange (optional) | advancement `theoreticalsciences:titan_arrival` |
+| A Sounding Through Ice (optional) | advancement `theoreticalsciences:ocean_arrival` |
+| The Other End of the Line (optional) | advancement `theoreticalsciences:hadal_arrival` |
+| A Table by the Window (optional) | advancement `theoreticalsciences:orbit_arrival` |
 
 ### Fracture Powers
 
 | Quest | Asks for |
 |---|---|
-| Terra-Prime Hero Salvage | `marvel:suit_table` |
-| Vibranium & Adamantium | `marvel:vibranium_ingot`, `marvel:adamantium_ingot` |
+| A Suit on the Clothesline | `marvel:suit_table` |
+| The Weight of a Sleeve | `marvel:vibranium_ingot`, `marvel:adamantium_ingot` |
 | Every Lamp at Once (optional) | advancement `lead_leylines:collision_1_nether` |
 | Not a Star (optional) | advancement `lead_leylines:collision_2_orbital` |
 | The Ground Has Somewhere to Be (optional) | advancement `lead_leylines:act1_anchor_failed` |
-
 
 ## Technical behaviour
 
@@ -164,16 +188,16 @@ The eight story logs are given by story quests and also have their own chapter:
 
 | Quest | Asks for |
 |---|---|
-| Welcome | `checkmark` |
-| Your Backpack | `sophisticatedbackpacks:iron_backpack` |
-| Copper Pickaxe | `iceandfire:copper_pickaxe` |
-| A Safe Place to Sleep | `item_tag(minecraft:beds)` |
-| Mine Iron, Redstone and Zinc | `item_tag(c:ingots/iron)` ×16, `minecraft:redstone` ×9, `item_tag(c:raw_materials/zinc)` ×4 |
-| Parts for the Remote | `create:andesite_alloy` ×5, `item_tag(c:ingots/brass)`, `minecraft:redstone_block` |
-| The Iron Remote | `armageddon_mod:iron_remote` |
+| The Last Ordinary Thing | `checkmark` |
+| Maren’s Bread Run | `sophisticatedbackpacks:iron_backpack` |
+| A Pick That Bites | `iceandfire:copper_pickaxe` |
+| A Light in the Window | `item_tag(minecraft:beds)` |
+| Wire, Teeth and a Weight | `item_tag(c:ingots/iron)` ×16, `minecraft:redstone` ×9, `item_tag(c:raw_materials/zinc)` ×4 |
+| The Brass Contact | `create:andesite_alloy` ×5, `item_tag(c:ingots/brass)`, `minecraft:redstone_block` |
+| Take the Signal Outside | advancement `armageddon_mod:iron_remote_advancement` |
 | What Is Locked (optional) | `checkmark` |
 | Keys Worth Knowing (optional) | `checkmark` |
-| Staying Alive (optional) | `checkmark` |
+| The Walk Back (optional) | `checkmark` |
 | Two Old Heirlooms (optional) | `checkmark` |
 | Lost Your Tome? (optional) | 10 levels |
 
@@ -382,7 +406,7 @@ Rewards are mostly random rolls from these tables (`reward_tables/`), plus exper
 | `mi_materials` | `modern_industrialization:bronze_ingot`, `modern_industrialization:steel_ingot`, `modern_industrialization:tin_ingot`, `modern_industrialization:battery_alloy_ingot`, `modern_industrialization:copper_wire`, `modern_industrialization:tin_cable`, `modern_industrialization:bronze_plate`, `modern_industrialization:steel_plate`, `modern_industrialization:rubber_sheet`, `modern_industrialization:coke`, `modern_industrialization:bronze_curved_plate`, `modern_industrialization:steel_rod`, `modern_industrialization:copper_plate`, `modern_industrialization:fire_clay_brick`, `modern_industrialization:fluid_pipe`, `modern_industrialization:item_pipe`, `modern_industrialization:analog_circuit`, `modern_industrialization:motor` |
 | `useful_utilities` | `waystones:warp_dust`, `waystones:warp_scroll`, `waystones:return_scroll`, `packingtape:tape`, `fluxnetworks:flux_dust`, `fluxnetworks:flux_core`, `toolbelt:pouch`, `belts:belt`, `belts:chute`, `mob_grinding_utils:mob_swab`, `mob_grinding_utils:solid_xp_baby`, `animal_pen:animal_cage`, `crystalix:clear_crystalix_glass`, `glassential:glass_ethereal`, `tempad:location_card`, `little_big_redstone:redstone_bit`, `minecraft:ender_pearl`, `minecraft:experience_bottle` |
 
-Fixed gifts: `akashictome:tome` (Welcome), `celestial_artifacts:heirloom_necklace` and `celestial_artifacts:catastrophe_scroll` (Two Old Heirlooms; the scroll is a curse that cannot be taken off), and small food, coal, and torch gifts in Getting Started.
+Fixed gifts: `akashictome:tome` (The Last Ordinary Thing), `celestial_artifacts:heirloom_necklace` and `celestial_artifacts:catastrophe_scroll` (Two Old Heirlooms; the scroll is a curse that cannot be taken off), and small food, coal, and torch gifts in Getting Started.
 
 ## Needs a runtime test
 
@@ -392,4 +416,4 @@ Fixed gifts: `akashictome:tome` (Welcome), `celestial_artifacts:heirloom_necklac
 ## Evidence
 
 - All chapters, reward tables, and `lang/en_us.snbt` were parsed by script. The tables above are generated from the files; the problems come from comparing them with the recipes and locks.
-- Task items were checked against the game's item list and advancements. The blocked chain was found by walking quest dependencies.
+- Task items were checked against the game's item list and advancements. The blocked chains were found by walking quest dependencies.
