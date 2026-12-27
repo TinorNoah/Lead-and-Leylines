@@ -1,53 +1,52 @@
 {
 	chapter.1000000000000501.title: "Getting Started"
 	chapter.1000000000000501.chapter_subtitle: "Your first hour, up to the first boss"
-	quest.1000000000000502.title: "Welcome"
-	quest.1000000000000502.quest_subtitle: "One tome, every guide"
+	quest.1000000000000502.title: "The Last Ordinary Thing"
+	quest.1000000000000502.quest_subtitle: "Intake · Claim your Akashic Tome"
 	quest.1000000000000502.quest_desc: [
-		"Several realities crashed into one world here, and twelve Keepers hold it shut. Beat them in order to open better gear and new dimensions. Your first target is the Iron Colossus."
-		"Claim the Akashic Tome. It already holds the guides that mods would normally drop in your inventory. Right-click it to pick a book, and left-click the air to turn that book back into the tome."
-		"Found or crafted another guide? Put it next to the tome in a crafting grid to add it."
+		"Vance pushes a ledger across the desk. Name. Place of birth. Last ordinary thing you remember. Someone has written “putting on my other shoe” in the third column. A single boot dries by the door."
+		"Check the box and claim your Akashic Tome. Right-click to pick a guide. Left-click the air to put it away. Craft the tome alongside a new guide to add it."
+		"Follow Getting Started for tools and supplies. Open The Night Ferry in Act I for your first watch. You can work on both at once."
 	]
-	quest.1000000000000506.title: "Your Backpack"
-	quest.1000000000000506.quest_subtitle: "Already in your inventory"
+	quest.1000000000000506.title: "Maren’s Bread Run"
+	quest.1000000000000506.quest_subtitle: "Find the Iron Backpack you arrived with"
 	quest.1000000000000506.quest_desc: [
-		"You start with an Iron Backpack. Press B to open it, or place it on the ground like a chest."
-		"Upgrades fit in the slots on its side. A pickup upgrade sends what you mine straight into it."
+		"Maren cuts a loaf in two and wraps both halves. “One for the walk back. You’ll eat it on the way out.”"
+		"Take the backpack out of your equipment slot if the task misses it. Press B to open it, or set it down as a chest. Keep quest materials in your own inventory until they register."
 	]
-	quest.1000000000000507.title: "Copper Pickaxe"
-	quest.1000000000000507.quest_subtitle: "The tool that skips the lock"
+	quest.1000000000000507.title: "A Pick That Bites"
+	quest.1000000000000507.quest_subtitle: "Craft the Ice and Fire Copper Pickaxe"
 	quest.1000000000000507.quest_desc: [
-		"Iron tools and iron armor do not work until the Iron Colossus falls. You can still mine iron ore with a stone pickaxe, but an iron pickaxe will not break a single block."
-		"Make this one from three copper ingots and two sticks. It mines redstone and zinc, which you need next. Copper swords and copper armor work too."
+		"The head of Pell’s iron pick has a mirror finish. She spent all morning swinging it at the same stone."
+		"Mine copper with stone and smelt it. Use three copper ingots and two sticks for the pick shown here. It cuts redstone and zinc. Iron ore is fair game, but iron tools and armour are useless until the Iron Colossus falls."
 	]
 	task.1000000000000518.title: "Any Bed"
-	quest.1000000000000508.title: "A Safe Place to Sleep"
-	quest.1000000000000508.quest_subtitle: "Set your spawn"
+	quest.1000000000000508.title: "A Light in the Window"
+	quest.1000000000000508.quest_subtitle: "Carry a bed of any colour"
 	quest.1000000000000508.quest_desc: [
-		"Place a bed somewhere closed in and lit, then sleep in it. Type /sethome there, and /home brings you back."
-		"A sleeping bag from Comforts passes the night without moving your spawn point."
+		"Ilse draws a square on your map. She leaves the roof off until you have slept there."
+		"Claim credit while the bed is in your inventory. Set it under cover and sleep to move your respawn point. Use /sethome there and /home to return. A sleeping bag lets you pass the night without moving your bed spawn."
 	]
 	task.100000000000051B.title: "Any Iron Ingot"
 	task.100000000000051D.title: "Any Raw Zinc"
-	quest.1000000000000509.title: "Mine Iron, Redstone and Zinc"
-	quest.1000000000000509.quest_subtitle: "Hold Tab to take a whole vein"
+	quest.1000000000000509.title: "Wire, Teeth and a Weight"
+	quest.1000000000000509.quest_subtitle: "16 iron ingots, 9 redstone dust, 4 raw zinc"
 	quest.1000000000000509.quest_desc: [
-		"Iron ingots go into machines, so gather them now even though iron tools are locked. Zinc goes into brass."
-		"Hold Tab while you mine to break the whole vein at once. Press R over any item in JEI to see how it is made, and U to see what it is used for."
+		"Smelt the iron, set the redstone aside and leave the zinc raw. Pell needs dust for the brass. Save copper for the mix and two more ingots for the contacts."
+		"Hold Tab while mining to take a vein. In JEI press R for a recipe and U to see what a material can make."
 	]
 	task.1000000000000521.title: "Any Brass Ingot"
-	quest.100000000000050A.title: "Parts for the Remote"
-	quest.100000000000050A.quest_subtitle: "Andesite alloy and one brass ingot"
+	quest.100000000000050A.title: "The Brass Contact"
+	quest.100000000000050A.quest_subtitle: "Five andesite alloy, a brass ingot and a redstone block"
 	quest.100000000000050A.quest_desc: [
-		"Make andesite alloy from andesite and iron nuggets in a crafting grid."
-		"The Nether is sealed, so make brass by hand. Craft an ore hammer and crush raw copper and raw zinc into dust. Blend three copper dust with one zinc dust, then smelt the result. The Create chapter covers this in more detail."
+		"Make Create Andesite Alloy with andesite and iron or zinc nuggets. Compress nine redstone dust into a block."
+		"Before the Nether opens, crush raw copper and raw zinc with an ore hammer. Mix three copper dust with one zinc dust and smelt the brass dust. Check the task before using the parts."
 	]
-	quest.100000000000050B.title: "The Iron Remote"
-	quest.100000000000050B.quest_subtitle: "Your first boss summon"
+	quest.100000000000050B.title: "Take the Signal Outside"
+	quest.100000000000050B.quest_subtitle: "Craft the Iron Remote"
 	quest.100000000000050B.quest_desc: [
-		"Craft the Iron Remote from five andesite alloy, a brass ingot, two copper ingots, and a block of redstone."
-		"Do not use it yet. Eat well, wear copper armor, carry a shield and spare food, and pick open ground away from your base. Then use the remote to call the Iron Colossus."
-		"Beating it unlocks iron gear and firearms. The story continues in Act I, Chapter 1."
+		"Put brass between two andesite alloy in the top row. Two copper ingots flank the redstone block in the middle. Fill the bottom row with alloy."
+		"Keep the remote in your pack until you’re clear of camp. Walk at least 100 blocks beyond the south gate. The Night Ferry in Act I covers the fight and what to do with the salvage."
 	]
 	quest.100000000000050C.title: "What Is Locked"
 	quest.100000000000050C.quest_subtitle: "Check here before you waste materials"
@@ -63,11 +62,11 @@
 		"The key left of 1 switches between mining and battle mode. In battle mode, C dodges and T locks on to a target."
 		"G opens your trinket slots. You can change any key in Controls, which has a search box."
 	]
-	quest.100000000000050E.title: "Staying Alive"
-	quest.100000000000050E.quest_subtitle: "Food and graves"
+	quest.100000000000050E.title: "The Walk Back"
+	quest.100000000000050E.quest_subtitle: "Food variety and Spirit Ward"
 	quest.100000000000050E.quest_desc: [
-		"Every new food you try counts. Reach 5, 10, 15, 20, and 25 different foods for two extra hearts each time."
-		"If you die, a ghost keeps your items where you fell. Follow the Spirit Compass and right-click the ghost to get everything back."
+		"Five new foods earn two permanent hearts. The same goes for ten, fifteen, twenty and twenty-five. Pack a meal you haven’t tried."
+		"If you die, follow the Spirit Compass to your ghost. Within 20 blocks, Spirit Ward gives you up to ten seconds of cover. Right-click to recover your gear and move. At most three seconds of cover remain once you claim it."
 	]
 	quest.100000000000050F.title: "Two Old Heirlooms"
 	quest.100000000000050F.quest_subtitle: "One of them is a trap"
@@ -559,310 +558,426 @@
 	reward_table.2000000000000950.title: "Fracture Mastery Cache"
 	reward_table.2000000000002400.title: "Create Parts"
 	reward_table.2000000000002440.title: "AE2 Parts"
-	chapter.2000000000001000.title: "Ch 1: Fallen Metropolis"
-	chapter.2000000000001000.chapter_subtitle: "Tiers 0-1: Bastion Zero, Iron, Gold \\& Emerald"
-	quest.2000000000001001.title: "You Are Here"
-	quest.2000000000001001.quest_subtitle: "Wherever that is"
+	chapter.2000000000001000.title: "1 · The Night Ferry"
+	chapter.2000000000001000.chapter_subtitle: "Bastion Zero · Iron, gold and a passenger count"
+	quest.2000000000001001.title: "Three Bells"
+	quest.2000000000001001.quest_subtitle: "Sign on with Vance at Intake"
 	quest.2000000000001001.quest_desc: [
-		"The last ordinary thing you remember is a doorway. Then this: a bright hall, a stranger with a clipboard, and through the window a hill that you would swear was further to the left a minute ago."
-		"Talk to the people here. They come from as many worlds as they have accents, and they are all trying to work out the same thing you are. Nothing hostile crosses the wall, so catch your breath. Then take the datapad and go and have a look outside."
+		"At a quarter past three the night watch heard a ferry bell. A woman at the back of the hall stood up so fast she tipped her chair. By the time Vance reached the gate, Maren was outside in her stocking feet."
+		"“I worked that landing thirty years,” she told him. “Three means somebody’s running. You hold the boat.”"
+		"Accept the watch and read Vance’s datapad with a right-click. Start with the bell booth left of the Intake desk. The gold path outside runs west to the Commons and east to Pell’s workshop. South leads out."
+		"The middle row takes you to the Keepers. The station visits and supply jobs are optional. On older maps without the landing, read the datapad again after each Keeper for the recordings."
 	]
 	task.2000000000001007.title: "Any Brass Ingot"
-	quest.2000000000001005.title: "Brass \\& Kinetic Salvage"
-	quest.2000000000001005.quest_subtitle: "Create + Steam prep"
+	quest.2000000000001005.title: "The Parts Drawer"
+	quest.2000000000001005.quest_subtitle: "Optional · Eight andesite alloy and four brass ingots"
 	quest.2000000000001005.quest_desc: [
-		"Armageddon's Keepers pin denser metals into inert slag. Use Create's Andesite Alloy and Brass alongside Modern Industrialization's Steam Age to break the first seal."
-		"The Nether is still sealed, so make brass from dust: the Create chapter shows how."
+		"Pell has labelled one drawer “In case it happens twice.” There’s a second label underneath in a different hand. “It has.”"
+		"Keep a spare batch of alloy and brass together in your inventory for the workshop. Any brass ingot counts. The Iron Remote needs just five alloy and one brass. Go ahead with it if supplies are tight."
 	]
-	quest.200000000000100A.title: "Forge the Iron Remote"
-	quest.200000000000100A.quest_subtitle: "Cross-mod summoner"
+	quest.200000000000100A.title: "The Dead Line"
+	quest.200000000000100A.quest_subtitle: "Craft an Iron Remote in Getting Started"
 	quest.200000000000100A.quest_desc: [
-		"Craft Armageddon's Iron Remote using Create Andesite, Brass, and Copper. Summon The Iron Colossus on open ground away from Bastion Zero."
+		"The bell wire ends in a lump of iron under the floor. When Pell touches a battery to it, the iron draws a fist so tight the seam disappears. The same thing is happening to every iron tool in camp."
+		"Use the remote recipe in Getting Started. Its own advancement records the build, even if you already used the remote. Bring copper armour, a bow, spare food and blocks for cover."
 	]
-	quest.200000000000100D.title: "The Iron Keeper"
-	quest.200000000000100D.quest_subtitle: "Unlocks Iron \\& TaCZ Firearms"
+	quest.200000000000100D.title: "The Flower on Its Head"
+	quest.200000000000100D.quest_subtitle: "First Keeper · Defeat the Iron Colossus"
 	quest.200000000000100D.quest_desc: [
-		"Defeat The Iron Colossus! Breaking the Iron Seal unlocks Iron gear, TaCZ firearms, and Marvel's Suit Table."
+		"Kael saw a purple flower moving above the tree line. He followed until the thing underneath it stood up."
+		"Go at least 100 blocks beyond the south gate to a flat, dry clearing. Right-click the ground at your feet with the remote. Keep room to move sideways when the Colossus throws iron. Stay clear of your builds."
+		"Open its treasure bag. Reserve one Colossal Iron Ingot for the Strange Coin and two more for the Emerald Totem. Keep the relic. You can use iron gear now. Read Kael’s datapad and check on Pell."
 	]
-	quest.2000000000001016.title: "The Gold Keeper"
-	quest.2000000000001016.quest_subtitle: "Strange Coin -> Goblin Lord"
+	quest.2000000000001016.title: "The Weight of a Fare"
+	quest.2000000000001016.quest_subtitle: "Second Keeper · Defeat the Goblin Lord"
 	quest.2000000000001016.quest_desc: [
-		"Craft a Strange Coin and defeat The Goblin Lord to unlock Gold, Ars Nouveau Novice spellcraft, and Apotheosis Frontier tier."
+		"Gold filings settle into a row of little circles on the bench. Maren sets a cup over the last one. “Babies ride free,” she says."
+		"The summoner needs personal credit for the Iron Colossus. Use the Strange Coin on open ground beyond the ward. Keep moving and clear the smaller goblins before they surround you. Save the Goblin Lord Relic."
+		"Gold gear now works. The Keeper condition for Apotheosis Frontier is satisfied. Its other requirements still apply. Return to Maren, then see Ilse’s optional surveys under Off the Chart."
 	]
-	quest.200000000000101B.title: "The Emerald Totem"
-	quest.200000000000101B.quest_subtitle: "Ars Source + MI Steel"
+	quest.200000000000101B.title: "The Green Seal"
+	quest.200000000000101B.quest_subtitle: "Make the Emerald Totem"
 	quest.200000000000101B.quest_desc: [
-		"Combine MI Steel Plates, Ars Nouveau Source Gems, Colossal Iron, and the Iron Colossus Relic (kept) to craft the Emerald Totem."
+		"Ilse’s chart has a new margin. A strip of forest has appeared between two pencil lines that used to touch. The last light of day falls across it from both sides."
+		"Follow Steam Age to steel. Set four steel plates around a Source Gem, two Colossal Iron Ingots, a Totem of Undying and the Iron Colossus Relic. JEI shows the layout. The relic comes back."
 	]
-	quest.200000000000101E.title: "Arion, Emerald Keeper"
-	quest.200000000000101E.quest_subtitle: "Unlocks Emerald \\& The Verdant Veil"
+	quest.200000000000101E.title: "A Road at Dusk"
+	quest.200000000000101E.quest_subtitle: "Defeat Arion to open the Twilight Forest"
 	quest.200000000000101E.quest_desc: [
-		"Slay Arion, Tyrant of the Emerald Wrath! His defeat unlocks Emerald gear and shatters the portal seal to The Twilight Forest."
+		"Kael ties a strip of white cloth around the last tree on our side. “If you find another one of those in there, have a look at the knot.”"
+		"After earning the Gold Keeper advancement, use the Emerald Totem well outside camp. Defeat Arion and keep the relic for the Builder Stone. Take a diamond and flowers to the forest crossing."
 	]
-	chapter.2000000000001022.title: "Ch 2: The Verdant Veil"
-	chapter.2000000000001022.chapter_subtitle: "Tier 2: Twilight Forest, Dragons \\& Eldorath"
-	quest.2000000000001023.title: "Into the Verdant Veil"
-	quest.2000000000001023.quest_subtitle: "Enter The Twilight Forest"
+	quest.2500000000000010.title: "Ring Once"
+	quest.2500000000000010.quest_subtitle: "Optional · The bell at Intake"
+	quest.2500000000000010.quest_desc: [
+		"Face the Anchor from spawn. Look left for the little ticket booth. Right-click the brass bell plaque with an empty main hand. Listen for an answer."
+		"There is a timetable on a lectern beside the broken boat, west of the gold path. The last page is in Maren’s hand. If spawn protection blocks a plaque, sneak and right-click the air with Vance’s datapad. Older worlds play the recordings whenever you read it."
+	]
+	quest.2500000000000020.title: "A Fire for the Late Boat"
+	quest.2500000000000020.quest_subtitle: "Optional · Make a campfire and a barrel"
+	quest.2500000000000020.quest_desc: [
+		"“They come in wet through,” Oren says. “Put their things near the fire. Let them decide when to tell us.”"
+		"Carry a campfire and a barrel together. Set them beside your shelter outside the walls. Store a spare pick, food and torches before you go down for copper. You keep both blocks."
+	]
+	quest.2500000000000030.title: "Room to Sidestep"
+	quest.2500000000000030.quest_subtitle: "Optional · Bring a bow and eight arrows"
+	quest.2500000000000030.quest_desc: [
+		"At the east wall Kael has put a target just past the fire. He gives you one shot standing still. For the next one he kicks your heel."
+		"Carry the bow and arrows together. Practise drawing while moving sideways. Take your fight beyond the south gate. Leave enough open ground to circle back when you lose sight of the road."
+	]
+	quest.2500000000000040.title: "The Second Voice"
+	quest.2500000000000040.quest_subtitle: "Optional · Workshop spanner after Iron"
+	quest.2500000000000040.quest_desc: [
+		"The moment the iron lets go, Pell takes her hand off the switch. The machine on the chain keeps ticking."
+		"After earning the Iron Keeper advancement, take the gold path east to the orange pennants. Right-click the spanner plaque at the open workshop front with an empty main hand. If the plaque is missing or protected, sneak and use Vance’s datapad in the air."
+	]
+	quest.2500000000000050.title: "A Tongue for the Bell"
+	quest.2500000000000050.quest_subtitle: "Modern Industrialization · Forge Hammer"
+	quest.2500000000000050.quest_desc: [
+		"Pell lays the broken clapper on a square of cloth. “I could cast a new one. But if I hammer this one flat, we might get a look at what’s stamped on it.”"
+		"Make a Forge Hammer with three heavy weighted pressure plates across the top, one iron ingot in the centre and three along the bottom. Pick it up before placing it. A hammer you already own counts."
+		"The stamp shows a round coin with a hole in it. There’s a matching impression on the iron you brought back."
+	]
+	quest.2500000000000060.title: "Keep the Pipes Warm"
+	quest.2500000000000060.quest_subtitle: "Optional · A steam loop that runs through the night"
+	quest.2500000000000060.quest_desc: [
+		"Pell has spent three nights feeding the boiler by hand. She’s written KEEP AWAKE on the wall and drawn an eye on each eyelid."
+		"Follow Steam Age to the Bronze Boiler. Hold a Bronze Water Pump, then face its water output toward the boiler and send steam back to the pump. Prime the boiler with water before lighting it."
+	]
+	quest.2500000000000070.title: "Lights in Pairs"
+	quest.2500000000000070.quest_subtitle: "Optional · Carry two lanterns"
+	quest.2500000000000070.quest_desc: [
+		"“One light looks like a house,” says Ilse. “Two, far enough apart, look like a way through.”"
+		"Surround a torch with iron nuggets for each lantern. Use the pair at the far end of the road, where you’ll see them on the way back from the fight."
+	]
+	quest.2500000000000080.title: "The Coin Without a Hole"
+	quest.2500000000000080.quest_subtitle: "Make a Strange Coin"
+	quest.2500000000000080.quest_desc: [
+		"The punch comes down on the clapper. A disc drops onto the bench. It rolls uphill until it touches the wire."
+		"Put one Colossal Iron Ingot in the centre and place ordinary gold ingots directly above, below, left and right. Gold is usable in recipes before the Goblin Lord falls. The Coin’s advancement records it as soon as you take it."
+	]
+	quest.2500000000000090.title: "Hold the Boat"
+	quest.2500000000000090.quest_subtitle: "Optional · The tide gauge after Gold"
+	quest.2500000000000090.quest_desc: [
+		"You find Maren beside the broken bow, one sleeve rolled up. Every few seconds she wipes a patch of brass dry. Every few seconds it clouds over again."
+		"After earning the Gold Keeper advancement, follow the gold line west to the teal pennants. Right-click the wave plaque outside the Commons with an empty main hand. For a missing or protected plaque, sneak and use Vance’s datapad in the air. Speak to Maren inside."
+	]
+	quest.2500000000000100.title: "A Clock for the Kitchen"
+	quest.2500000000000100.quest_subtitle: "Optional · Make a clock after Gold"
+	quest.2500000000000100.quest_desc: [
+		"The kitchen clock has been stopped at 03:15 since the crossing. You ask Maren if she’d like you to fix it. “Good heavens, no. That’s the timetable. I need another one for the bread.”"
+		"Craft a clock with four gold ingots around redstone dust. Keep it for journeys underground. Ilse has put a compass aside for you."
+	]
+	chapter.2000000000001022.title: "2 · The Verdant Veil"
+	chapter.2000000000001022.chapter_subtitle: "Twilight Forest · The first crossing"
+	quest.2000000000001023.title: "Flowers on the Water"
+	quest.2000000000001023.quest_subtitle: "Enter the Twilight Forest after Arion"
 	quest.2000000000001023.quest_desc: [
-		"Build a standard Twilight Forest portal and step inside. The Emerald Seal has fallen, granting access to Twilight dungeons and Spellbooks of Twilight."
+		"Ilse trails a finger across the pool. When she lifts it, a ring of ripples spreads across a second sky."
+		"Dig a two by two pool one block deep, fill it with water, surround the rim with flowers and throw in a diamond. Stand back from the lightning. Mark the return pool."
 	]
-	quest.2000000000001027.title: "Twilight Lich"
-	quest.2000000000001027.quest_subtitle: "Required for Builder Stone"
+	quest.2000000000001027.title: "A Tower in the Trees"
+	quest.2000000000001027.quest_subtitle: "Bring back a Twilight Lich Trophy"
 	quest.2000000000001027.quest_desc: [
-		"Progress through the Naga to slay the Twilight Lich. His trophy is an essential catalyst for Eldorath's Builder Stone."
+		"The stairs circle the trunk like the winding of a clock. At the top, three figures turn to watch you climb."
+		"Hunt the Naga first. In the Lich Tower, strike the projectiles back to break the shields. Keep the trophy in your inventory until this registers, then use it in the Builder Stone."
 	]
-	quest.200000000000102B.title: "Ruler of the Land"
-	quest.200000000000102B.quest_subtitle: "Twilight Endgame Trophy"
+	quest.200000000000102B.title: "The Last Hour of Evening"
+	quest.200000000000102B.quest_subtitle: "Claim the Ruler Trophy"
 	quest.200000000000102B.quest_desc: [
-		"Conquer the Hydra, Ur-Ghast, Snow Queen, and climb to the Final Castle plateau to defeat the Ruler of the Land."
+		"Lyra found a date in the castle ledger. It fills eleven pages. She has spent the afternoon checking the translation of “today”."
+		"Follow Twilight’s local progression through the swamp, dark forest and glacier to reach the Final Castle. Defeat the Ruler from Twilight Endgame. Save the trophy for the Verdant Crown."
 	]
-	quest.200000000000102F.title: "Frozen \\& Storm Wyrms"
-	quest.200000000000102F.quest_subtitle: "Ice \\& Lightning Dragon Hearts"
+	quest.200000000000102F.title: "Cold Front"
+	quest.200000000000102F.quest_subtitle: "Recover ice and lightning dragon hearts"
 	quest.200000000000102F.quest_desc: [
-		"Hunt Ice Dragons in frozen peaks (>1,500 blocks from Bastion Zero) and Lightning Dragons on storm ridges. Fire Dragons await in The Nether."
+		"From the wall the mountains seem close enough to touch. Ilse unrolls a second sheet of paper. Then a third."
+		"Search beyond the 1,500-block buffer around world spawn. Take both hearts and keep spare dragonbone. Fire dragons live in the Nether, so finish Eldorath before hunting those."
 	]
-	quest.2000000000001034.title: "Keystone II: Verdant Crown"
-	quest.2000000000001034.quest_subtitle: "2/6 Anchor Keystones"
+	quest.2000000000001034.title: "The Verdant Crown"
+	quest.2000000000001034.quest_subtitle: "Keystone II · Return here after entering the Nether"
 	quest.2000000000001034.quest_desc: [
-		"Fuse all three Dragon Hearts, the Twilight Ruler Trophy, Ars Wilden Tribute, Aquamirae Abyssal Amethyst, and Mowzie's Wrought Axe into Keystone II."
+		"The leaf in Lyra’s tablet bends towards the fire. For the first time since you brought it home, it casts a shadow."
+		"Use two fire dragon hearts, one ice heart, one lightning heart, the Ruler Trophy, Wilden Tribute, Abyssal Amethyst and a Wrought Axe. Check JEI before you leave the frontier. Keystone numbers mark sockets, not crafting order."
 	]
-	quest.2000000000001038.title: "Craft the Builder Stone"
-	quest.2000000000001038.quest_subtitle: "Twilight + Ars + MI + Dragonbone"
+	quest.2000000000001038.title: "A Mason’s Mark"
+	quest.2000000000001038.quest_subtitle: "Make the Builder Stone"
 	quest.2000000000001038.quest_desc: [
-		"Combine the Twilight Lich Trophy, Ars Source Gem Block, MI Steel Machine Casing, Create Precision Mechanism, Ice \\& Fire Dragonbone, and Arion's Relic (kept)."
+		"Under the Lich’s crown is a maker’s mark. Pell has seen it before, on the iron inside the bell."
+		"Use two dragonbones, the Lich Trophy, two Source Gem Blocks, two MI Steel Machine Casings, a Create Precision Mechanism and Arion’s Relic. The relic survives. You can leave the Verdant Crown until later."
 	]
-	quest.200000000000103B.title: "Eldorath, Overworld Conqueror"
-	quest.200000000000103B.quest_subtitle: "Unlocks Diamond, Nether \\& Collision #1"
+	quest.200000000000103B.title: "The Man Beside the Door"
+	quest.200000000000103B.quest_subtitle: "Defeat Eldorath in the Overworld"
 	quest.200000000000103B.quest_desc: [
-		"Defeat Eldorath the Ancient Builder! This breaks the Nether Seal, unlocks Diamond gear, and triggers Reality Collision #1."
+		"All the smoke in the Commons flattens against one wall. Someone has drawn a door there in charcoal. Maren takes the pans down before they can fall."
+		"Use the Builder Stone and defeat Eldorath. Diamond gear, the Nether and the Neo Vitae dungeon open. Back at Bastion Zero, ask Vance what happened to the lights."
 	]
-	chapter.200000000000103F.title: "Ch 3: The Scorched Crucible"
-	chapter.200000000000103F.chapter_subtitle: "Tier 3: The Nether, Fire Dragons, Oil \\& Blood"
-	quest.2000000000001040.title: "The Scorched Crucible"
-	quest.2000000000001040.quest_subtitle: "Enter The Nether"
+	chapter.200000000000103F.title: "3 · The Scorched Crucible"
+	chapter.200000000000103F.chapter_subtitle: "Nether · Heat, blood and the missing hearts"
+	quest.2000000000001040.title: "Ash on the Sill"
+	quest.2000000000001040.quest_subtitle: "Enter the Nether"
 	quest.2000000000001040.quest_desc: [
-		"With Eldorath defeated, step through into the Amplified Nether. Beware: Ice \\& Fire Fire Dragons and TaCZ Armed Piglins roam these volcanic depths."
+		"The door opens onto a shoreline of molten rock. In the ash, a line of prints goes all the way to the edge."
+		"Light an obsidian portal and shelter the return side. Hunt two fire dragons for the missing hearts. The optional Gate of Hades survey starts here. Its Underworld is a separate crossing."
 	]
-	quest.2000000000001044.title: "Nether Gauntlet"
-	quest.2000000000001044.quest_subtitle: "BOMD Blazing Eye"
+	quest.2000000000001044.title: "An Eye in the Furnace"
+	quest.2000000000001044.quest_subtitle: "Recover a Blazing Eye"
 	quest.2000000000001044.quest_desc: [
-		"Locate and defeat the Nether Gauntlet from Bosses of Mass Destruction to claim a Blazing Eye."
+		"The rock flexes. A line you took for a crack opens down the length of a knuckle."
+		"Find the Nether Gauntlet from Bosses of Mass Destruction. Aim for the exposed eye. Save one Blazing Eye for the Fiery Wither Skull and another for the Crucible Seal."
 	]
-	quest.2000000000001048.title: "Blood \\& Arcanus"
-	quest.2000000000001048.quest_subtitle: "Neo Vitae + Forbidden \\& Arcanus"
+	quest.2000000000001048.title: "A Drop on the Scale"
+	quest.2000000000001048.quest_subtitle: "Apprentice Blood Orb and Mundabitur Dust"
 	quest.2000000000001048.quest_desc: [
-		"Build a Neo Vitae Blood Altar up to an Apprentice Blood Orb and gather Forbidden \\& Arcanus Mundabitur Dust for Hephaestus rituals."
+		"Solis wrote “one drop” in the margin. The next hand added “whose?”"
+		"Build a Neo Vitae Blood Altar and progress to the Apprentice Blood Orb. Prepare two orbs and two Mundabitur Dust for the skull. The orbs come back when you craft it."
 	]
-	quest.200000000000104D.title: "Fiery Wither Skull"
-	quest.200000000000104D.quest_subtitle: "Cross-mod Netherite Summoner"
+	quest.200000000000104D.title: "A Skull Still Warm"
+	quest.200000000000104D.quest_subtitle: "Make the Fiery Wither Skull"
 	quest.200000000000104D.quest_desc: [
-		"Bind a Blazing Eye, Blood Orb, Mundabitur Dust, Twilight Fiery Ingot, and Eldorath's Relic (kept) to summon Zoranth, the Forgotten One."
+		"The oldest stone at the crossing is worn smooth on the far side. Somebody spent a long time trying to get back."
+		"Set a Wither Skeleton Skull between Eldorath’s Relic and a Twilight Fiery Ingot. You also need the Blazing Eye, two Mundabitur Dust, two Apprentice Blood Orbs and a Nether Brick."
 	]
-	quest.2000000000001050.title: "Zoranth, Netherite Keeper"
-	quest.2000000000001050.quest_subtitle: "Unlocks Netherite, Deeper Down \\& Otherside"
+	quest.2000000000001050.title: "The Last Patrol"
+	quest.2000000000001050.quest_subtitle: "Defeat Zoranth in the Nether"
 	quest.2000000000001050.quest_desc: [
-		"Defeat Zoranth, the Forgotten One! Netherite gear unlocks alongside Spectrum's Deeper Down and Deeper \\& Darker's Otherside."
+		"Kael reads the names on the lintel. He stops at the last and runs his thumb over it a second time."
+		"Use the Fiery Wither Skull and defeat Zoranth. Keep the relic. Netherite gear, Spectrum’s Deeper Down and the Otherside are now within reach."
 	]
-	quest.2000000000001054.title: "Keystone III: Crucible Seal"
-	quest.2000000000001054.quest_subtitle: "3/6 Anchor Keystones"
+	quest.2000000000001054.title: "The Crucible Seal"
+	quest.2000000000001054.quest_subtitle: "Keystone III · The hot socket"
 	quest.2000000000001054.quest_desc: [
-		"Combine Zoranth's Relic (kept), a Blazing Eye, Mundabitur Dust, Neo Vitae Master Blood Orb, and Iron's Spells Legendary Ink \\& Cinder Essence."
+		"The seal stays hot all the way home. At the foot of the Anchor a single pane of glass steams over."
+		"Use two copies of Zoranth’s Relic, a Blazing Eye, two Mundabitur Dust, a Master Blood Orb, two Legendary Ink and Cinder Essence. Both relics and the orb return."
 	]
-	chapter.2000000000001058.title: "Ch 4: The Chromatic Abyss"
-	chapter.2000000000001058.chapter_subtitle: "Tier 4: Spectrum, Otherside, Qliphoth \\& Digital Storage"
-	quest.2000000000001059.title: "Spectrum: Deeper Down"
-	quest.2000000000001059.quest_subtitle: "Enter spectrum:deeper_down"
+	chapter.2000000000001058.title: "4 · The Chromatic Abyss"
+	chapter.2000000000001058.chapter_subtitle: "Two descents · A door in the dark"
+	quest.2000000000001059.title: "A Colour With Weight"
+	quest.2000000000001059.quest_subtitle: "Enter Spectrum’s Deeper Down"
 	quest.2000000000001059.quest_desc: [
-		"Awaken Spectrum's amethyst/citrine/topaz pedestal progression and descend into Deeper Down for Shimmerstone, Onyx, and Midnight Aberrations."
+		"Solis wraps a chip of blue in cloth and hands it over. It weighs as much as a brick."
+		"Follow the pigment discoveries in Spectrum’s guide to reach Deeper Down. Keep Shimmerstone and Onyx for the insignia and a Midnight Aberration for the prism."
 	]
-	quest.200000000000105D.title: "The Otherside"
-	quest.200000000000105D.quest_subtitle: "Slay Warden -> deeperdarker:otherside"
+	quest.200000000000105D.title: "Under the Listening Floor"
+	quest.200000000000105D.quest_subtitle: "Cross into the Otherside"
 	quest.200000000000105D.quest_desc: [
-		"Conquer Luki's Ancient Cities, slay The Warden for a Heart of the Deep, and open the portal to Deeper and Darker's Otherside."
+		"Kael put his ear to the gallery wall and heard his own boots on the stairs. He was barefoot."
+		"In an Ancient City, defeat a Warden and take the Heart of the Deep to the reinforced deepslate frame. Bring wool to quiet your approach. Save Reinforced Echo Shards for the return trip."
 	]
-	quest.2000000000001061.title: "Digital Storage Gate"
-	quest.2000000000001061.quest_subtitle: "AE2 ME Controller"
+	quest.2000000000001061.title: "A Place for Everything"
+	quest.2000000000001061.quest_subtitle: "Build the AE2 ME Controller"
 	quest.2000000000001061.quest_desc: [
-		"The AE2 ME Controller requires MI Electronic Circuits, Reinforced Echo Shards, and Elvenite."
+		"The inventory says we have one blue stone. Both bins are full."
+		"After the Paladin, pair two Elvenite Ingots with two MI Electronic Circuits, a Reinforced Echo Shard and four Smooth Sky Stone Blocks. See Applied Energistics for channels and processors."
 	]
-	quest.2000000000001065.title: "Sci-Fi Firearms"
-	quest.2000000000001065.quest_subtitle: "Voltex Nanites -> Point Blank"
+	quest.2000000000001065.title: "The Pattern Library"
+	quest.2000000000001065.quest_subtitle: "Build a Point Blank Gun Printer"
 	quest.2000000000001065.quest_desc: [
-		"Combine MI Electronic Circuits, Voltex Carbon Composite, IF Plastic, and a TaCZ Gunsmith Table to unlock Vic's Point Blank Gun Printer."
+		"Vance has a drawer full of firing pins. No two fit the same rifle."
+		"Combine plastic, gunmetal, Carbon Composite and an MI Electronic Circuit around a TaCZ Gun Smith Table. Make a spare printer for the Bastion Core."
 	]
-	quest.2000000000001069.title: "Qliphoth Awakening"
-	quest.2000000000001069.quest_subtitle: "Malkuth, Chesed, Geburah"
+	quest.2000000000001069.title: "Trial by Contradiction"
+	quest.2000000000001069.quest_subtitle: "Collect both Qliphoth cores"
 	quest.2000000000001069.quest_desc: [
-		"Hunt down the Qliphoth Awakening bosses to secure a Fire and Ice Core and Justice Core."
+		"One half of the casting is rimed with frost. The other has burned through two pairs of tongs."
+		"Recover a Fire and Ice Core and a Justice Core from Qliphoth Awakening. Stock several Fire and Ice Cores. You’ll spend two on the insignia and four more on the prism."
 	]
-	quest.200000000000106E.title: "Titan's Insignia"
-	quest.200000000000106E.quest_subtitle: "Summon The Elvenite Paladin"
+	quest.200000000000106E.title: "The Badge on the Door"
+	quest.200000000000106E.quest_subtitle: "Craft Titan’s Insignia"
 	quest.200000000000106E.quest_desc: [
-		"Craft Titan's Insignia from Reinforced Echo Shards, MI Electronic Circuits, Qliphoth Fire \\& Ice Core, Spectrum Shimmerstone/Onyx, and Zoranth's Relic (kept)."
+		"The seal on the door matches the badge on the guard’s chest. The guard has worn it so long that metal has grown around the pin."
+		"Combine the cores with two Reinforced Echo Shards, two Shimmerstone Gems, Onyx, an MI Electronic Circuit and Zoranth’s Relic. The relic comes back."
 	]
-	quest.2000000000001071.title: "The Elvenite Keeper"
-	quest.2000000000001071.quest_subtitle: "Unlocks Elvenite \\& The End"
+	quest.2000000000001071.title: "The Last Name on the List"
+	quest.2000000000001071.quest_subtitle: "Defeat the Elvenite Paladin"
 	quest.2000000000001071.quest_desc: [
-		"Defeat The Elvenite Paladin! Unlocks Elvenite gear and grants passage to The End once you craft Empowered Eyes of Fracture."
+		"The Paladin reads an empty square of air at shoulder height. Lyra mouths the words. A roll call."
+		"Use Titan’s Insignia to call the Paladin. Victory opens the End and lets you use Elvenite equipment. Keep the relic for the Chromatic Prism and the Wanderer’s Fallen Shard."
 	]
-	quest.2000000000001075.title: "Keystones I \\& IV"
-	quest.2000000000001075.quest_subtitle: "Bastion Core + Chromatic Prism"
+	quest.2000000000001075.title: "The First and Fourth Sockets"
+	quest.2000000000001075.quest_subtitle: "Bastion Core and Chromatic Prism"
 	quest.2000000000001075.quest_desc: [
-		"With Point Blank unlocked and Qliphoth + Spectrum conquered, craft both Keystone I: Bastion Core and Keystone IV: Chromatic Prism."
+		"The first socket fits the pitch of the workshop whistle. The fourth takes a note too low to hear. You feel it in your jaw."
+		"The Bastion Core needs a Gun Printer, a Gun Smith Table, a steel casing, two Precision Mechanisms and relics from Iron, Gold and Eldorath. The Chromatic Prism draws on Spectrum, Qliphoth, the Paladin and a Void Lily. Keep both for the Anchor."
 	]
-	quest.200000000000107A.title: "Empowered Eye of Fracture"
-	quest.200000000000107A.quest_subtitle: "Open the End Portal"
+	quest.200000000000107A.title: "A Lens for Ilse"
+	quest.200000000000107A.quest_subtitle: "Craft an Empowered Eye of Fracture"
 	quest.200000000000107A.quest_desc: [
-		"Infuse Ender Eyes with Onyx, Reinforced Echo Shards, Elvenite, and Electronic Circuits to activate the Stronghold End Portal."
+		"Through the lens Ilse sees the landing from overhead. Every board is there. The boat is missing."
+		"Craft the survey lens from Eyes of Ender, Onyx, reinforced echo, Elvenite and an Electronic Circuit. Take ordinary Eyes of Ender to locate the stronghold and fill the empty portal frames. The Paladin’s defeat permits travel."
 	]
-	chapter.200000000000107D.title: "Ch 5: The Astral Shatter"
-	chapter.200000000000107D.chapter_subtitle: "Tier 5 Climax: The End, Vaedric \\& The Anchor"
-	quest.200000000000107E.title: "The Astral Shatter"
-	quest.200000000000107E.quest_subtitle: "Enter The End"
+	chapter.200000000000107D.title: "5 · The Astral Shatter"
+	chapter.200000000000107D.chapter_subtitle: "The End · Six sockets and a single test"
+	quest.200000000000107E.title: "A Light on the Far Bank"
+	quest.200000000000107E.quest_subtitle: "Enter the End and defeat the dragon"
 	quest.200000000000107E.quest_desc: [
-		"Step into Nullscape \\& BetterEnd's shattered End islands. Defeating the Ender Dragon triggers Reality Collision #2."
+		"Above the island a point of light blinks three times. Back home every hand in the kitchen has gone still."
+		"Break the healing crystals and bring down the Ender Dragon. Check on Pell when you return. Solis also has an orbital survey in Off the Chart."
 	]
-	quest.2000000000001083.title: "Obsidilith \\& End Alloys"
-	quest.2000000000001083.quest_subtitle: "BOMD + BetterEnd Aeternium"
+	quest.2000000000001083.title: "An Island That Rings"
+	quest.2000000000001083.quest_subtitle: "Recover an Obsidian Heart and Aeternium"
 	quest.2000000000001083.quest_desc: [
-		"Defeat BOMD's Obsidilith for an Obsidian Heart and refine BetterEnd Aeternium Ingots."
+		"The first blow comes back through the soles of your boots."
+		"Find the Obsidilith on the outer islands. Save two Obsidian Hearts and two BetterEnd Aeternium Ingots for the Fallen Shard. Set aside more for the final assemblies."
 	]
-	quest.2000000000001088.title: "Polonium \\& Black Holes"
-	quest.2000000000001088.quest_subtitle: "Mekanism + Oritech + Cataclysm"
+	quest.2000000000001088.title: "A Furnace Without a Chimney"
+	quest.2000000000001088.quest_subtitle: "Polonium, a Black Hole Block and Ignitium"
 	quest.2000000000001088.quest_desc: [
-		"Push Mekanism to Polonium Pellets, Oritech to Energite \\& Black Hole Blocks, and raid Cataclysm for Ignitium and Cursium."
+		"Pell sends a drawing with three signatures at the bottom. Vance has written “outside” across the top twice."
+		"Process nuclear waste into Mekanism Polonium Pellets. Build an Oritech Black Hole Block and recover Ignitium from Cataclysm. Stock Cursium and Energite as well."
 	]
-	quest.200000000000108E.title: "Vaedric, Voiderite Keeper"
-	quest.200000000000108E.quest_subtitle: "Wanderer's Fallen Shard"
+	quest.200000000000108E.title: "What Falls Forever"
+	quest.200000000000108E.quest_subtitle: "Defeat Vaedric in the End"
 	quest.200000000000108E.quest_desc: [
-		"Craft Wanderer's Fallen Shard and slay Vaedric, the Fallen Wanderer in The End to unlock Voiderite."
+		"Ilse has drawn his fall as a straight line. She asks for another sheet. Then she turns the first one over."
+		"Use the Paladin’s Relic, Aeternium, Elvenite, Energite, Obsidian Hearts and an Ultimate Control Circuit for the Wanderer’s Fallen Shard. Summon Vaedric and keep his relic."
 	]
-	quest.2000000000001093.title: "Keystones V \\& VI"
-	quest.2000000000001093.quest_subtitle: "All 6 Keystones Complete"
+	quest.2000000000001093.title: "The Last Two Sockets"
+	quest.2000000000001093.quest_subtitle: "Singularity Heart and Apex Catalyst"
 	quest.2000000000001093.quest_desc: [
-		"Forge Keystone V: Singularity Heart and Keystone VI: Apex Catalyst (using Cataclysm, Marvel Vibranium/Adamantium, and Vaedric's Relic)."
+		"Pell touches the fifth stone to the bench and every loose screw slides towards it. She clamps the sixth in a vice."
+		"Pair AE2 quantum entanglement with Oritech and Mekanism for Keystone V. Combine Vaedric’s relic, a heart, Cataclysm metals and hero alloys for VI. Check the first four before binding them."
 	]
-	quest.2000000000001098.title: "The Leyline Anchor Core"
-	quest.2000000000001098.quest_subtitle: "Ready to repair the Fracture?"
+	quest.2000000000001098.title: "A Dry Run"
+	quest.2000000000001098.quest_subtitle: "Build the Leyline Anchor Core and Key of Doom"
 	quest.2000000000001098.quest_desc: [
-		"Combine all Six Reality Keystones with MI Digital Circuits and Aeternium into the Leyline Anchor Core, then forge The Key of Doom."
+		"The lights come up one by one. Maren sets six bowls on the counter. Vance asks if she’d like him to wait. She shakes her head."
+		"Bind all six Keystones around Aeternium with two MI Digital Circuits. Use the core to craft the Key of Doom. The core returns. Keep both in your inventory until the tasks register."
 	]
-	quest.200000000000109C.title: "[ACT I CLIMAX] The Convergence Breach"
-	quest.200000000000109C.quest_subtitle: "Squad Recommended — Ignite the Anchor"
+	quest.200000000000109C.title: "The Convergence Breach"
+	quest.200000000000109C.quest_subtitle: "Clear the gateway and finish the Bringer of Doom"
 	quest.200000000000109C.quest_desc: [
-		"Craft the Convergence Breach Gate Pearl from the Leyline Anchor Core + Key of Doom and activate it in a clear arena!"
-		"WARNING: Repairing the Anchor does not go as planned..."
+		"“If it comes alongside,” says Maren, “mind the gap between the boards. It’s wider than it looks.”"
+		"Craft the Convergence Breach Gate Pearl with the core, one Key of Doom, two Nether Stars and an ender pearl. Use it in a wide arena far from the ward. Stay close through all four waves."
+		"Take the Shattered Anchor Fragment. Hold the arena for the Bringer’s second form after the first falls. Defeat it to finish the chapter and start world-wide Hardmode."
 	]
-	chapter.20000000000010A2.title: "Ch 6: Hardmode \\& Starlight"
-	chapter.20000000000010A2.chapter_subtitle: "Act II Revealed — The Calamities \\& First Six Seals"
-	quest.20000000000010A3.title: "The Hardmode Reckoning"
-	quest.20000000000010A3.quest_subtitle: "Sigil of Calamity"
+	chapter.20000000000010A2.title: "6 · What Held Us Up"
+	chapter.20000000000010A2.chapter_subtitle: "Dominion · The Calamities and Eternal Starlight"
+	quest.20000000000010A3.title: "Four Seconds"
+	quest.20000000000010A3.quest_subtitle: "Defeat the Calamities"
 	quest.20000000000010A3.quest_desc: [
-		"The Anchor shattered instead of healing the world. Armageddon Hardmode is loose — we cannot mend a dying core, so we must dominate it long enough to build an Ark."
-		"Craft the Sigil of Calamity and break The Calamities (Famine, Chaos, Discord)."
+		"For four seconds Maren could see the other half of the kitchen. She reached across the drain. The bowl cut her palm as the Anchor split."
+		"The six stones pulled every shore towards the same landing. We need time to get the people out. Craft the Sigil of Calamity and defeat Famine, Chaos and Discord."
 	]
-	quest.20000000000010A9.title: "The Starlight Frontier"
-	quest.20000000000010A9.quest_subtitle: "Enter eternal_starlight:starlight"
+	quest.20000000000010A9.title: "Light That Stays"
+	quest.20000000000010A9.quest_subtitle: "Visit Eternal Starlight and refine Aethersent"
 	quest.20000000000010A9.quest_desc: [
-		"Slaying The Calamities tore open Eternal Starlight. Step into the astral realm and harvest Aethersent Ingots."
+		"It takes a whole night for the survey ink to dry. By morning the star above Ilse’s first mark is still there."
+		"Cross into Eternal Starlight after the Calamities. Refine an Aethersent Ingot and reserve enough for a block when you build the archive."
 	]
-	quest.20000000000010AE.title: "Fracture Seals I-III"
-	quest.20000000000010AE.quest_subtitle: "Iron, Gold, Emerald"
+	quest.20000000000010AE.title: "Three Posts to Fill"
+	quest.20000000000010AE.quest_subtitle: "Bind the Iron, Gold and Emerald Seals"
 	quest.20000000000010AE.quest_desc: [
-		"Begin forging the Twelve Fracture Seals using Overworld/Twilight relics (kept as catalysts) and high-tier materials."
+		"Kael lays his first map over the fractures. Where a Keeper used to stand there is a clean break."
+		"Use each relic as a reusable die. The first three Seals need Create mechanisms, brass, four Wrought Axes, four Ruler Trophies and Wilden Tribute. Store each finished Seal."
 	]
-	quest.20000000000010B4.title: "Fracture Seals IV-VI"
-	quest.20000000000010B4.quest_subtitle: "Diamond, Netherite, Elvenite"
+	quest.20000000000010B4.title: "Where the Fault Runs"
+	quest.20000000000010B4.quest_subtitle: "Bind Diamond, Netherite and Elvenite"
 	quest.20000000000010B4.quest_desc: [
-		"Bind Dragonsteel, Archmage Blood Orbs, Spectrum Bedrock Dust, and Iron's Eldritch Manuscripts into Seals IV-VI."
+		"The fault turns exactly where Kael’s pencil did. He asks Lyra to check his work."
+		"Use all three kinds of Dragonsteel, two Archmage Blood Orbs, Bedrock Dust and Eldritch Manuscripts. Keep all six Seals until the second set is ready."
 	]
-	chapter.20000000000010BA.title: "Ch 7: Blood, Zenith \\& The Crown"
-	chapter.20000000000010BA.chapter_subtitle: "Tier 7 Climax — Sanghor, Zoranth Zenith, Nyxaris"
-	quest.20000000000010BB.title: "Sanghor, Lord of Blood"
-	quest.20000000000010BB.quest_subtitle: "Unlocks Bloody Tier \\& Conservatory"
+	chapter.20000000000010BA.title: "7 · The Crown of Dominion"
+	chapter.20000000000010BA.chapter_subtitle: "The remaining Seals and the Gauntlet"
+	quest.20000000000010BB.title: "Under Glass"
+	quest.20000000000010BB.quest_subtitle: "Defeat Sanghor"
 	quest.20000000000010BB.quest_desc: [
-		"Craft the Cocoon of Blood and defeat Sanghor, Lord of Blood to unlock Spectrum's Conservatory."
+		"Solis slides a sample under the lens. The blood has grown roots."
+		"Use the Cocoon of Blood. Defeat Sanghor’s final form to open the Conservatory. Save his relic and Bloody Ingots."
 	]
-	quest.20000000000010C0.title: "Zoranth, Newborn of Zenith"
-	quest.20000000000010C0.quest_subtitle: "The Sun Emblem"
+	quest.20000000000010C0.title: "Zoranth at Noon"
+	quest.20000000000010C0.quest_subtitle: "Defeat the Sun Keeper"
 	quest.20000000000010C0.quest_desc: [
-		"Craft The Sun Emblem and defeat the Sun Keeper to unlock Helionite."
+		"Zoranth has scratched his own name below the others. The stone is hot enough to blister."
+		"Use the Sun Emblem and defeat Zoranth, Newborn of the Zenith. Reserve his relic and Helionite for the eleventh Seal."
 	]
-	quest.20000000000010C5.title: "Black Holes \\& Starlight Cores"
-	quest.20000000000010C5.quest_subtitle: "Singulo + CelesTech"
+	quest.20000000000010C5.title: "Echo Sounding"
+	quest.20000000000010C5.quest_subtitle: "Awakening Echo Core and Nebula Core"
 	quest.20000000000010C5.quest_desc: [
-		"Hunt Singulo's Androids/Echo Sentinel for an Awakening Echo Core and build CelesTech's Nebula Core."
+		"The recording makes its way around the table. Everyone hears a different voice in the same two seconds."
+		"Fight Singulo’s Echo Sentinel for the Awakening Echo Core. Begin CelesTech’s Nebula Core line for launch hardware."
 	]
-	quest.20000000000010CA.title: "Nyxaris, Veil of Oblivion"
-	quest.20000000000010CA.quest_subtitle: "The Shadow Keeper"
+	quest.20000000000010CA.title: "The Last Watchman"
+	quest.20000000000010CA.quest_subtitle: "Defeat Nyxaris"
 	quest.20000000000010CA.quest_desc: [
-		"Craft The Corrupted Tear and defeat Nyxaris, the final Hardmode Keeper."
+		"Kael takes his blanket off the wall for the first time since you arrived. He wants to be there when the last post falls."
+		"Make the Corrupted Tear. Defeat Nyxaris and preserve the relic for both the last Seal and the Ark."
 	]
-	quest.20000000000010CF.title: "Fracture Seals VII-XII"
-	quest.20000000000010CF.quest_subtitle: "Complete all 12 Dominion Seals"
+	quest.20000000000010CF.title: "A Full Circuit"
+	quest.20000000000010CF.quest_subtitle: "Bind Seals VII through XII"
 	quest.20000000000010CF.quest_desc: [
-		"Forge the remaining six Fracture Seals (Voiderite, Doom, Calamity, Blood, Zenith, Oblivion)."
+		"Twelve gaps in the map. Twelve shapes on the table. When Kael puts down the last one the paper lies flat."
+		"Finish Voiderite, Doom, Calamity, Blood, Zenith and Oblivion. Record all twelve Seals before building the Crown. Five will travel in the Ark."
 	]
-	quest.20000000000010D8.title: "Dormant Sovereign's Crown"
-	quest.20000000000010D8.quest_subtitle: "Bind the Seals"
+	quest.20000000000010D8.title: "A Crown Nobody Wears"
+	quest.20000000000010D8.quest_subtitle: "Make the Dormant Sovereign’s Crown"
 	quest.20000000000010D8.quest_desc: [
-		"Bind the Fracture Seals with Forbidden \\& Arcanus's Eternal Stella and Seal of Cataclysm into the Dormant Sovereign's Crown."
+		"Lyra puts the band flat on the table and pins the corners of the map beneath it. “That’s how they held a coastline.”"
+		"Combine Iron, Netherite, Elvenite, Calamity, Blood, Zenith and Oblivion with an Eternal Stella and the Seal of Cataclysm. Reserve the other five for the Ark."
 	]
-	quest.20000000000010DB.title: "[ACT II CLIMAX] Gauntlet of Rupture"
-	quest.20000000000010DB.quest_subtitle: "Squad Recommended — Awaken the Crown"
+	quest.20000000000010DB.title: "The Gauntlet of Rupture"
+	quest.20000000000010DB.quest_subtitle: "Awaken the Crown in four waves"
 	quest.20000000000010DB.quest_desc: [
-		"Craft the Gauntlet of Rupture Gate Pearl and survive the 4-wave Dominion Trial!"
-		"Victory awakens The Sovereign's Crown and opens the Orbital Launch Corridor (Act III: The Ark)!"
+		"The first quiet morning in months. Ilse sharpens a pencil, considers it and reaches for a pen."
+		"Use the dormant Crown, a Stella, two Corrupted Tears and an ender pearl for the Gauntlet. Survive its four waves and collect the awakened Crown. HBM launches can now hold a course."
 	]
-	chapter.20000000000010E1.title: "Ch 8: The Orbital Frontier"
-	chapter.20000000000010E1.chapter_subtitle: "Act III Revealed — HBM Space, Black Holes \\& Ark Subsystems"
-	quest.20000000000010E2.title: "Orbital Launch Corridor"
-	quest.20000000000010E2.quest_subtitle: "HBM Rocketry \\& Orbit"
+	chapter.20000000000010E1.title: "8 · The Long Crossing"
+	chapter.20000000000010E1.chapter_subtitle: "The Ark · Orbit, ten worlds and four systems"
+	quest.20000000000010E2.title: "Clear for Launch"
+	quest.20000000000010E2.quest_subtitle: "Reach HBM orbit"
 	quest.20000000000010E2.quest_desc: [
-		"With The Sovereign's Crown stabilizing Bastion Zero's sky, craft HBM's Rocket Launch Pad \\& Rocket Assembly and launch into Orbit!"
+		"At the bottom of the flight plan Vance has written a new question. How many seats can we fit?"
+		"Use the Crown to build the HBM Rocket Launch Pad and Rocket Assembly. Enter HBM orbit. The Theoretical Sciences station is a separate destination."
 	]
-	quest.20000000000010E7.title: "Off-World Metallurgy"
-	quest.20000000000010E7.quest_subtitle: "Desh \\& Schrabidium"
+	quest.20000000000010E7.title: "Ballast"
+	quest.20000000000010E7.quest_subtitle: "Bring home Desh and Schrabidium blocks"
 	quest.20000000000010E7.quest_desc: [
-		"Mine and refine Reinhardt's HBM planetary alloys (Desh \\& Schrabidium) across Mun/Duna/Eve expeditions."
+		"Pell used to swear by weight. Now she straps the scales down."
+		"Follow HBM’s planetary resource chains and compress both metals into blocks for the hull. The Crown covers orbit and ten off-world destinations."
 	]
-	quest.20000000000010EC.title: "Antimatter \\& Quantum Hulls"
-	quest.20000000000010EC.quest_subtitle: "Mekanism SPS + MI Quantum + Replication"
+	quest.20000000000010EC.title: "The Spare Parts Problem"
+	quest.20000000000010EC.quest_subtitle: "Antimatter, quantum hulls and replication"
 	quest.20000000000010EC.quest_desc: [
-		"Scale up Mekanism's SPS for Antimatter Pellets, MI's Quantum Machine Hulls \\& Singularities, Replication, and Just Dire Things' Paradox Machine."
+		"“If it breaks out there,” Pell asks, “who’s running down the shop?”"
+		"Produce Antimatter Pellets and MI Quantum Machine Hulls. Use the Crown to assemble the Replication Replicator and the Paradox Machine."
 	]
-	quest.20000000000010F3.title: "Singularity Containment"
-	quest.20000000000010F3.quest_subtitle: "Singulo Artificial Star \\& Ergosphere"
+	quest.20000000000010F3.title: "Light in a Bottle"
+	quest.20000000000010F3.quest_subtitle: "Contain the singularity"
 	quest.20000000000010F3.quest_desc: [
-		"Defeat Singulo's Ergosphere Leviathan and complete your Rotating Black Hole to obtain the Awakened Ergosphere Core and Artificial Star Core."
+		"Every shadow on the deck points at the same small box."
+		"Defeat Singulo’s Ergosphere Leviathan. Complete the Rotating Black Hole, then secure an Awakening Ergosphere Core and an Artificial Star Core."
 	]
-	quest.20000000000010F8.title: "Ark Hull \\& Singularity Engine"
-	quest.20000000000010F8.quest_subtitle: "Subsystems 1 \\& 2"
+	quest.20000000000010F8.title: "A Hull and a Heart"
+	quest.20000000000010F8.quest_subtitle: "Build the Hull Grid and Singularity Engine"
 	quest.20000000000010F8.quest_desc: [
-		"Compile the Ark's Hull \\& Defense Grid and Dual-Singularity Engine."
+		"The first measurements on Pell’s plan are the width of the kitchen door and the turning circle of Oren’s stretcher."
+		"Build another Bastion Core for the hull. The Gold Seal travels in the hull, the Doom Seal in the engine. Bring both systems to the assembly bench."
 	]
-	quest.20000000000010FC.title: "Biosphere Archive \\& Apex Genome"
-	quest.20000000000010FC.quest_subtitle: "Subsystems 3 \\& 4"
+	quest.20000000000010FC.title: "A Place for the Orchard"
+	quest.20000000000010FC.quest_subtitle: "Build the Biosphere Archive and Apex Genome"
 	quest.20000000000010FC.quest_desc: [
-		"Compile the Leyline Biosphere Archive and Sovereign's Apex Genome."
+		"Maren has packed a jar of sourdough starter in the seed vault. Somebody keeps letting the air out of the lid."
+		"Bind Emerald, Diamond and Voiderite into the archive. Use Replication, the Crown, Keeper relics and the hero alloys for the genome."
 	]
-	chapter.2000000000001100.title: "Ch 9: Zero-Point Purge"
-	chapter.2000000000001100.chapter_subtitle: "True Finale \\& Post-Game Omniversal Mastery"
-	quest.2000000000001101.title: "Reality Recompiler Core"
-	quest.2000000000001101.quest_subtitle: "All 4 Ark Subsystems Combined"
+	chapter.2000000000001100.title: "9 · Zero-Point Purge"
+	chapter.2000000000001100.chapter_subtitle: "A new Confluence"
+	quest.2000000000001101.title: "The Passenger List"
+	quest.2000000000001101.quest_subtitle: "Assemble the Reality Recompiler Core"
 	quest.2000000000001101.quest_desc: [
-		"Bind all four Ark Subsystems with Antimatter, MI Quantum Circuits, Singulo's Artificial Star Core, and The Sovereign's Crown (kept)."
+		"The line for place of birth has been crossed off the ledger. The new column asks who to wake when you arrive."
+		"Combine all four Ark systems with two Antimatter Pellets, an Artificial Star Core, an MI Quantum Circuit and the Crown. The Crown comes back."
 	]
-	quest.2000000000001104.title: "[TRUE FINALE] Zero-Point Purge"
-	quest.2000000000001104.quest_subtitle: "Squad Recommended — Compile the New Confluence"
+	quest.2000000000001104.title: "Last Boat Out"
+	quest.2000000000001104.quest_subtitle: "Survive the Zero-Point Purge"
 	quest.2000000000001104.quest_desc: [
-		"Craft the Zero-Point Purge Gate Pearl and face the dying universe's immune system: Singulo Androids, Zoranth Zenith \\& Sanghor, and the Dual Boss Finale (Ergosphere Leviathan + Nyxaris)!"
-		"Victory grants the Omniversal Core and stabilizes the Confluence forever."
+		"Three bells. Vance holds the doors. This time the people at the back of the line can see all the way through."
+		"Craft the pearl with the Recompiler, two Artificial Star Cores, one Antimatter Pellet and an ender pearl. Face the androids and returning Keepers. Finish the Leviathan and Nyxaris together in the final wave. Collect the Omniversal Core."
 	]
-	quest.2000000000001109.title: "Post-Game: Omniversal Mastery"
-	quest.2000000000001109.quest_subtitle: "MI Replicator \\& Crown Cloning"
+	quest.2000000000001109.title: "Breakfast on the Other Side"
+	quest.2000000000001109.quest_subtitle: "Build the Modern Industrialization Replicator"
 	quest.2000000000001109.quest_desc: [
-		"Use your Omniversal Core (kept as catalyst!) to craft the Modern Industrialization Replicator, or duplicate Sovereign's Crowns for your whole team!"
+		"The joke was terrible. Maren laughs until she has to sit down. Tomas passes her the other half of the loaf."
+		"Use the Omniversal Core as a reusable catalyst for the MI Replicator. Surround the Sovereign’s Crown with gold blocks to make another for a teammate."
 	]
 	chapter.200000000000110D.title: "Create"
 	chapter.200000000000110D.chapter_subtitle: "Rotation, brass, and package logistics"
@@ -1148,102 +1263,103 @@
 	]
 	chapter.2000000000001120.title: "Nuclear, Singularity \\& Space"
 	chapter.2000000000001120.chapter_subtitle: "Mekanism, Oritech, Voltex, Ryzer, Alchemistry, HBM \\& Singulo"
-	quest.2000000000001121.title: "Voltex \\& Ryzer Gen"
-	quest.2000000000001121.quest_subtitle: "Tier 4 Nanites \\& Compact Fission"
+	quest.2000000000001121.title: "A Second Power Supply"
+	quest.2000000000001121.quest_subtitle: "Voltex and Ryzer Gen"
 	quest.2000000000001121.quest_desc: [
-		"Voltex Carbon Composite unlocks Point Blank guns, while Ryzer Gen provides compact modular fission before Mekanism and HBM."
+		"Bring Pell a Carbon Composite Ingot and a Reactor Heart. Save the composite for the Gun Printer. Check the reactor’s cooling and power connections before adding fuel."
 	]
-	quest.2000000000001126.title: "Mekanism \\& Oritech"
-	quest.2000000000001126.quest_subtitle: "Shared Forge Energy Ecosystem"
+	quest.2000000000001126.title: "The Heavy Bench"
+	quest.2000000000001126.quest_subtitle: "Mekanism and Oritech"
 	quest.2000000000001126.quest_desc: [
-		"Both Mekanism (Fission -> Polonium -> Antimatter) and Oritech (Particle Accelerator -> Black Hole) run on shared FE alongside MI's EU converter."
+		"Start with a Steel Casing and an Energite Ingot. These lines can share FE. Leave room for two long projects, a fission plant for Polonium and a particle accelerator for the Black Hole Block."
 	]
-	quest.200000000000112B.title: "Alchemistry"
-	quest.200000000000112B.quest_subtitle: "Tier 5 Matter Transmutation"
+	quest.200000000000112B.title: "What the Furnace Leaves"
+	quest.200000000000112B.quest_subtitle: "Optional · Alchemistry"
 	quest.200000000000112B.quest_desc: [
-		"Dissolve bulk compounds into raw elements — note that Armageddon-gated metals and gems cannot be synthesized cheaply via Combiners."
+		"Build a Dissolver and a Combiner. Start with a material you can spare and check both recipes in JEI. The Combiner cannot make the precious gems and metals the Keepers guard."
 	]
-	quest.2000000000001130.title: "Singulo \\& CelesTech"
-	quest.2000000000001130.quest_subtitle: "Black Holes, Androids \\& Star-Harvesting"
+	quest.2000000000001130.title: "A Weight Without a Hook"
+	quest.2000000000001130.quest_subtitle: "Singulo and CelesTech"
 	quest.2000000000001130.quest_desc: [
-		"Conquer Singulo's rotating black holes and shoot down stars with CelesTech for Nebula Cores \\& Quasar Crowns."
+		"Collect a Degenerate Nucleus and a Quasar Crown. Trace the two recipes back separately in JEI. The Crown belongs on the stellar line. The nucleus comes from the singularity work."
 	]
 	chapter.2000000000001135.title: "Arcane \\& Forbidden Arts"
 	chapter.2000000000001135.chapter_subtitle: "Ars Nouveau, Iron's Spells, Spectrum, Neo Vitae, F\\&A \\& Apotheosis"
-	quest.2000000000001136.title: "Ars Nouveau \\& Addons"
-	quest.2000000000001136.quest_subtitle: "Source Magic \\& Spellcrafting"
+	quest.2000000000001136.title: "A Gem in the Press"
+	quest.2000000000001136.quest_subtitle: "Ars Nouveau · Source Gem and Archmage Spell Book"
 	quest.2000000000001136.quest_desc: [
-		"Unlocked after the Gold Keeper: progress from Source Gems (needed for Emerald Totem \\& Builder Stone) to an Archmage Spell Book and Create/AE2 Source automation."
+		"Keep a Source Gem for the Emerald Totem and two full blocks of gems for the Builder Stone. This longer study ends with an Archmage Spell Book. You can come back to it after the forest."
 	]
-	quest.200000000000113B.title: "Iron's Spells \\& Sub-Schools"
-	quest.200000000000113B.quest_subtitle: "Twilight, Aquamirae \\& Eldritch"
+	quest.200000000000113B.title: "Ink That Survives the Crossing"
+	quest.200000000000113B.quest_subtitle: "Iron’s Spells · Arcane Essence and Eldritch Manuscript"
 	quest.200000000000113B.quest_desc: [
-		"Collect Arcane Essence and progress through Twilight, Aquamirae (Mana Sub Zero), and Ancient Cities to craft an Eldritch Manuscript."
+		"Start with Arcane Essence. Search Ancient Cities for the Eldritch Manuscript and keep any extra copies for later work."
 	]
-	quest.2000000000001140.title: "Neo Vitae (Blood Magic)"
-	quest.2000000000001140.quest_subtitle: "Blood Altars \\& Demon Dungeon"
+	quest.2000000000001140.title: "Whose Blood?"
+	quest.2000000000001140.quest_subtitle: "Neo Vitae · Apprentice and Archmage Blood Orbs"
 	quest.2000000000001140.quest_desc: [
-		"Build your Blood Altar in Tier 3 (Nether) up to an Archmage Blood Orb — mandatory for Fiery Wither Skulls, Keystone III, and Seal V."
+		"Build a Blood Altar and work up the orb ranks. The Fiery Wither Skull takes two Apprentice orbs. The Crucible Seal uses a Master orb. Both recipes return the orbs. Keep going to Archmage for this study."
 	]
-	quest.2000000000001145.title: "Forbidden \\& Arcanus"
-	quest.2000000000001145.quest_subtitle: "Hephaestus Forge \\& Eternal Stella"
+	quest.2000000000001145.title: "The Smith’s Star"
+	quest.2000000000001145.quest_subtitle: "Forbidden and Arcanus · Hephaestus Forge"
 	quest.2000000000001145.quest_desc: [
-		"Master Aureal and Mundabitur Dust to forge the Eternal Stella — required to bind the Dormant Sovereign's Crown and Ark Biosphere."
+		"Put aside Mundabitur Dust before using the forge. You need two for the Fiery Wither Skull and two for the Crucible Seal. Collect an Eternal Stella for the second half of this study."
 	]
-	quest.200000000000114A.title: "Spectrum: Hidden Colors"
-	quest.200000000000114A.quest_subtitle: "Deeper Down \\& The Conservatory"
+	quest.200000000000114A.title: "The Colour Below"
+	quest.200000000000114A.quest_subtitle: "Spectrum · Shimmerstone Gem and Bedrock Dust"
 	quest.200000000000114A.quest_desc: [
-		"Unlock Spectrum in Tier 4 to harvest Shimmerstone, Onyx, Midnight Aberrations, and Bedrock Dust."
+		"Keep a Shimmerstone Gem and follow the pigment discoveries in your guide. Once Zoranth falls you can enter Deeper Down. Save enough Bedrock Dust to press into a block later."
 	]
-	quest.200000000000114F.title: "Apotheosis \\& Fallen Gems"
-	quest.200000000000114F.quest_subtitle: "World Tiers \\& Godforged Pearls"
+	quest.200000000000114F.title: "A Pearl Among the Ashes"
+	quest.200000000000114F.quest_subtitle: "Apotheosis · Godforged Pearl"
 	quest.200000000000114F.quest_desc: [
-		"Raise your Apotheosis World Tier alongside Keepers to farm Mythic affixes, socket gems into swords/guns/spellbooks, and craft Godforged Pearls."
+		"The Goblin Lord supplies one condition for Frontier. Check the remaining goals in Advancements. Follow the world tiers and save a Godforged Pearl when you reach the higher rarities."
 	]
 	chapter.2000000000001153.title: "Arsenal \\& Boss Bounty Board"
 	chapter.2000000000001153.chapter_subtitle: "Firearms, Jets, Cataclysm, Mowzie, Aquamirae \\& BOMD"
-	quest.2000000000001154.title: "Tier 1-3: TaCZ Firearms"
-	quest.2000000000001154.quest_subtitle: "Modern Ballistic Arsenal"
+	quest.2000000000001154.title: "Kael’s Range"
+	quest.2000000000001154.quest_subtitle: "TaCZ · Make a Gun Smith Table"
 	quest.2000000000001154.quest_desc: [
-		"Unlocked after The Iron Colossus: build the TaCZ Gunsmith Table and equip Curios Ammo Boxes alongside Epic Fight first-person aiming."
+		"Kael draws a chalk line across the boards. “Muzzle stays on that side. You and I stay on this one.”"
+		"Set up a Gun Smith Table. Check which magazine and ammunition your first weapon takes before you leave the bench. Keep the table for the Gun Printer."
 	]
-	quest.2000000000001158.title: "Tier 4: Vic's Point Blank"
-	quest.2000000000001158.quest_subtitle: "Cyberpunk, Half-Life \\& Gun Gale"
+	quest.2000000000001158.title: "A Pattern for Every Barrel"
+	quest.2000000000001158.quest_subtitle: "Point Blank · Build a Gun Printer"
 	quest.2000000000001158.quest_desc: [
-		"Upgrade your armory with Voltex Carbon Composite + MI Electronic Circuits to craft the Point Blank Printer (also required for Keystone I!)."
+		"Set the Gun Smith Table between two Carbon Composite Ingots. Put an MI Electronic Circuit between two sheets of Plastic above it and three Gunmetal Ingots below. The Bastion Core will need both a printer and another Gun Smith Table."
 	]
-	quest.200000000000115C.title: "Tier 5: Heavy Warfare \\& SKY ACES"
-	quest.200000000000115C.quest_subtitle: "Vehicles \\& Deployable Airbase"
+	quest.200000000000115C.title: "An Airfield of Your Own"
+	quest.200000000000115C.quest_subtitle: "Superb Warfare and SKY ACES"
 	quest.200000000000115C.quest_desc: [
-		"Unlock Superb Warfare's Vehicle Assembling Table and craft SKY ACES' Deployable Military Airbase (right-click on flat Overworld land)."
+		"Make a Vehicle Assembling Table and a Deployable Military Airbase. Get credit for both before using the airbase. Choose a large, level stretch of empty Overworld terrain well away from buildings."
 	]
-	quest.2000000000001161.title: "Overworld \\& Ocean Bounties"
-	quest.2000000000001161.quest_subtitle: "Mowzie's Mobs + Aquamirae"
+	quest.2000000000001161.title: "Two Names on the Board"
+	quest.2000000000001161.quest_subtitle: "Mowzie’s Mobs and Aquamirae"
 	quest.2000000000001161.quest_desc: [
-		"Hunt the Ferrous Wroughtnaut for his Wrought Axe and brave Aquamirae's Ice Maze for Captain Cornelia's Abyssal Amethyst."
+		"Recover a Wrought Axe from the Ferrous Wroughtnaut. Find Captain Cornelia in the Ice Maze for an Abyssal Amethyst. The Verdant Crown takes one of each."
 	]
-	quest.2000000000001166.title: "L_Ender's Cataclysm"
-	quest.2000000000001166.quest_subtitle: "Ignitium \\& Cursium Mastery"
+	quest.2000000000001166.title: "The Last Two Metals"
+	quest.2000000000001166.quest_subtitle: "Cataclysm · Ignitium and Cursium"
 	quest.2000000000001166.quest_desc: [
-		"Conquer Ignis, Leviathan, Ender Guardian, Maledictus, and Harbinger! Ignitium \\& Cursium feed the Key of Doom, Keystone VI, and Ark Apex Genome."
+		"Hunt Ignis for Ignitium and Maledictus for Cursium. Reserve enough for the Key of Doom and the sixth Keystone before you spend either metal on equipment."
 	]
-	quest.200000000000116B.title: "Tri-Dragonsteel Forging"
-	quest.200000000000116B.quest_subtitle: "Fire, Ice \\& Lightning Dragonsteel"
+	quest.200000000000116B.title: "Three Kinds of Fire"
+	quest.200000000000116B.quest_subtitle: "Ice and Fire · Dragonsteel"
 	quest.200000000000116B.quest_desc: [
-		"Tame or harvest all three Ice \\& Fire Dragon forges to smelt Fire, Ice, and Lightning Dragonsteel — required for Fracture Seals IV \\& V!"
+		"Bring one Fire, Ice and Lightning Dragonsteel Ingot to the bench. Each needs its own forge and a dragon of the matching kind. The fire hunt takes you across the Nether."
 	]
 	chapter.2000000000001171.title: "Fracture Powers"
-	chapter.2000000000001171.chapter_subtitle: "Marvel Superheroes + Hidden Live Reality Collisions"
-	quest.2000000000001172.title: "Terra-Prime Hero Salvage"
-	quest.2000000000001172.quest_subtitle: "Marvel Suit Table (Tier 1)"
+	chapter.2000000000001171.chapter_subtitle: "Equipment from the city and reports from the watch"
+	quest.2000000000001172.title: "A Suit on the Clothesline"
+	quest.2000000000001172.quest_subtitle: "Marvel · Suit Table"
 	quest.2000000000001172.quest_desc: [
-		"Dr. Aris Solis stabilized salvaged hero tech from Terra-Prime's ruins. Craft the Suit Table using Colossal Iron, MI Steel Casings, and Source Gems."
-		"All Marvel suits respect Armageddon's armor tier tags — upgrade Keepers to equip stronger suits!"
+		"Pell finds a sleeve that will hold the whole boiler off the ground. She makes you promise to put it back before breakfast."
+		"Save the three Colossal Iron Ingots needed for the coin and totem first. The Suit Table needs three more, two Source Gems, a Smithing Table, two brass ingots and an MI Steel Machine Casing. Check equipment restrictions before building a suit."
 	]
-	quest.2000000000001176.title: "Vibranium \\& Adamantium"
-	quest.2000000000001176.quest_subtitle: "Late-Game Hero Metallurgy"
+	quest.2000000000001176.title: "The Weight of a Sleeve"
+	quest.2000000000001176.quest_subtitle: "Vibranium and Adamantium"
 	quest.2000000000001176.quest_desc: [
-		"Refine Vibranium and Adamantium to craft endgame Marvel suits — mandatory inputs for Keystone VI, Fracture Seal XII, and the Ark Apex Genome."
+		"Keep both ingots in your inventory for inspection. The sixth Keystone uses two Vibranium Ingots and one Adamantium Ingot. Mark a drawer for the surplus."
 	]
 	quest.200000000000117B.title: "Every Lamp at Once"
 	quest.200000000000117B.quest_subtitle: "Something noticed"
@@ -1310,11 +1426,76 @@
 	quest.20000000000011A4.title: "Nether \\& End Relics"
 	quest.20000000000011A4.quest_subtitle: "Zoranth, Elvenite, Vaedric, Doom"
 	quest.20000000000011A4.quest_desc: [
-		"Collect all four Prologue Finale Keeper Relics."
+		"Keep the four relics from Zoranth through the Bringer of Doom. Bring them together for Lyra’s display."
 	]
 	quest.20000000000011AB.title: "Hardmode Dominion Relics"
 	quest.20000000000011AB.quest_subtitle: "Calamities, Sanghor, Zenith, Nyxaris"
 	quest.20000000000011AB.quest_desc: [
 		"Complete the Relic Museum with all four Hardmode Keeper Relics."
+	]
+	chapter.2600000000000000.title: "Off the Chart"
+	chapter.2600000000000000.chapter_subtitle: "Optional surveys for Ilse and Solis after the Goblin Lord"
+	quest.2600000000000010.title: "A Minute on the Ground"
+	quest.2600000000000010.quest_subtitle: "Patako’s Bosses · Crystal Colossus Lair"
+	quest.2600000000000010.quest_desc: [
+		"“I filed this under Iron last week. I owe you an apology. A second giant, and this one bends the light.” — Ilse"
+		"Collect the four key pieces from the Wheat Knight, Hollow Sentinel, Frost Wendigo and Terracotta Bandit. At the Key Altar, repair the Master Key, then supply the materials for the Colossus Key."
+		"Gather everyone at the Portal Pedestal before using the key. You have one minute to enter. Flight fails in the lair. Pick cover for the beam as soon as you land."
+	]
+	quest.2600000000000020.title: "An Address in the Dark"
+	quest.2600000000000020.quest_subtitle: "Excessive Utilities · The Last Millennium"
+	quest.2600000000000020.quest_desc: [
+		"“I put two doors a mile apart and came out beside the same nail. Then I had Kael put a door down. We had to eat lunch separately.” — Ilse"
+		"Craft a Portal to the Last Millennium with a clock, four Quartzburnt and four Carved Eminence Stone. Set it down and use it empty-handed."
+		"Each builder has a separate landing. Share one entrance to meet your crew. Beyond the platform lies open void. Mark the return portal and build a rail before you extend the floor."
+	]
+	quest.2600000000000030.title: "The Ferryman’s Reach"
+	quest.2600000000000030.quest_subtitle: "Kryzenth · Underworld"
+	quest.2600000000000030.quest_desc: [
+		"“Maren asked me to draw the ferry landing. She wanted to see whether she knew the man who ran it. I wish I’d asked her that before I went.” — Ilse"
+		"Find the Gate of Hades, a round blackstone arena over the Nether lava sea. Cerberus gets faster as each head falls. Take his heart for the seventh altar and enter the gate that opens after the fight."
+		"Mark the way back through the gate. Stay clear of the Styx and give Charon room to swing his oar."
+	]
+	quest.2600000000000040.title: "The Eighth Bearing"
+	quest.2600000000000040.quest_subtitle: "Kryzenth · The Abyss"
+	quest.2600000000000040.quest_desc: [
+		"“I counted seven sockets from the air. If you ever find yourself paying an airship pilot by the hour, insist she lands.” — Ilse"
+		"Find an Ancient Abyss Portal in the Colossus Desert. Match the Abyssal, Ice, Leviathan, Crimson Dragon, Dreadnought and Anubis hearts to the first six Heart Altars. Cerberus takes the seventh. The Sanguivore atop a Vampire Tower in a Dark Forest carries the Vampiric Heart for the eighth."
+		"Step through when all eight are lit. Mark the arrival portal before crossing the islands. It leads back."
+	]
+	quest.2600000000000050.title: "The Cost of a Shadow"
+	quest.2600000000000050.quest_subtitle: "Excessive Utilities · The Depths"
+	quest.2600000000000050.quest_desc: [
+		"“Lamp three went out. Five seconds later the man holding it doubled over. I’ve sent down a second crate of lamps and withdrawn my request for a repeat.” — Solis"
+		"Prepare four Quadruple Compressed Cobblestone and a Warden’s Wake before making the four Unstable Ingots for a Portal to the Depths. Regular Unstable Ingots explode after ten seconds or if you close the crafting table."
+		"Use the portal empty-handed. Keep the route lit to light level 4 or higher. The portal in your arrival room takes you back."
+	]
+	quest.2600000000000060.title: "Weather in Orange"
+	quest.2600000000000060.quest_subtitle: "Theoretical Sciences · Titan"
+	quest.2600000000000060.quest_desc: [
+		"“I have the first weather report from the far shore. The observer underlined rain twice. The sample ate the seal on its bottle.” — Solis"
+		"Open the Quantum Codex in your Akashic Tome and research Titan. Pack a charged Oxygen Rebreather and wear a full Heated Pressure Suit. Coat the lining against methane rain."
+		"Use a Cryogenic Lander under open Overworld sky. Save sixteen blocks of Water-Ice Bedrock for the next study. Use the lander again on Titan under open sky to fly home."
+	]
+	quest.2600000000000070.title: "A Sounding Through Ice"
+	quest.2600000000000070.quest_subtitle: "Theoretical Sciences · Titan Ocean"
+	quest.2600000000000070.quest_desc: [
+		"“The cable ran out through my gloves so fast it took the stitching with it. Then the weight came off. A whole sea, right there under our boots.” — Ilse"
+		"Research Titan’s Hidden Ocean after Ecology, using the Water-Ice Bedrock and a Stable Ecosystem. Stand on the Subsurface Seal at the bottom of Titan and use a Cryobot. Carry light and leave oxygen for the climb."
+		"Look for Plume Ice above the vents. Use the Cryobot again to ride the tether back up, then the lander to go home."
+	]
+	quest.2600000000000080.title: "The Other End of the Line"
+	quest.2600000000000080.quest_subtitle: "Theoretical Sciences · Hadal Trench"
+	quest.2600000000000080.quest_desc: [
+		"“I laid the trace from Titan over the one from our deep ocean. Each has a sharp little jump at the end. Ilse says that’s where I took the pencil out of her hand.” — Solis"
+		"After Hydrology and Titan’s Hidden Ocean, research Oceanography. The eight Prismarine Shards from the previous survey cover part of the cost."
+		"Wear a full Pressure Suit. Bring light and night vision. Dive underwater in a deep ocean below Y 40 and use the Bathyscaphe. Keep it with you to surface again from the trench."
+	]
+	quest.2600000000000090.title: "A Table by the Window"
+	quest.2600000000000090.quest_subtitle: "Theoretical Sciences · Orbital Station"
+	quest.2600000000000090.quest_desc: [
+		"“Solis has given me twelve minutes at the window. I spent the first eleven looking for our roof. You can see the whole coastline from here.” — Ilse"
+		"Follow Orbital Mechanics in the Quantum Codex. Put four Station Modules in orbit. Use a Fuelled Crew Capsule under open Overworld sky within 32 blocks of a formed Theoretical Sciences Rocket Assembly."
+		"Stay inside unless suited for vacuum. Use the Transfer Console empty-handed and select Home for the return flight. HBM rockets follow a separate route."
 	]
 }

@@ -1,0 +1,4 @@
+[pillager_guns]
+	spawnChance = 35
+	guns = ["tacz:glock_17", "tacz:ump45"]
+	dropChance = 0

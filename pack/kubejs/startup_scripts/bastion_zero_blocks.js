@@ -44,6 +44,7 @@ StartupEvents.registry('block', event => {
   front('console_static', 'bastion_plating', 5)
   front('server_rack', 'bastion_vent', 4)
   front('sample_drawers', 'bastion_crate')
+  for (const id of ['watch_bell', 'watch_spanner', 'watch_tide']) front(id, 'bastion_plating_riveted', 8)
   front('notice_board', 'bastion_panel')
   front('chalkboard', 'bastion_panel')
   faces('specimen_tank', 'specimen_tank', 'bastion_plating_riveted', 'bastion_plating_riveted', 10)

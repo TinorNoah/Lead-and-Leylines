@@ -87,6 +87,69 @@
         ]
       },
       {
+        Label:"watch2",
+        Name:"Maren Tull",
+        Priority:2,
+        Conditions:[{Type:"ADVANCEMENT",Name:"lead_leylines:watch_bell"}],
+        Texts:[{Text:"So you heard it too. First week I was cooking down on the quay, I let a boat leave on three bells. Made a man swim after it in his wedding suit."}],
+        Buttons:[
+          {Label:"b0",Name:"Did he catch it?",Actions:[{Type:"OPEN_NAMED_DIALOG",Cmd:"watch2_more"}]},
+          {Label:"b1",Name:"Something else.",Actions:[{Type:"OPEN_NAMED_DIALOG",Cmd:"start"}]}
+        ]
+      },
+      {
+        Label:"watch2_more",
+        Name:"Maren Tull",
+        Priority:-1,
+        Texts:[{Text:"Oh, he caught it. Came back thirty years later for his daughter’s wedding. Took his shoes off before he came in."}],
+        Buttons:[
+          {Label:"b0",Name:"Go back",Actions:[{Type:"OPEN_NAMED_DIALOG",Cmd:"watch2"}]},
+          {Label:"b1",Name:"Leave",Actions:[{Type:"CLOSE_DIALOG"}]}
+        ]
+      },
+      {
+        Label:"watch5",
+        Name:"Maren Tull",
+        Priority:5,
+        Conditions:[{Type:"ADVANCEMENT",Name:"armageddon_mod:the_iron_keeper"}],
+        Texts:[{Text:"Five paid, one carried. That was my last run. I could pick those six out of a crowd with my eyes shut."}],
+        Buttons:[
+          {Label:"b0",Name:"How?",Actions:[{Type:"OPEN_NAMED_DIALOG",Cmd:"watch5_more"}]},
+          {Label:"b1",Name:"Something else.",Actions:[{Type:"OPEN_NAMED_DIALOG",Cmd:"start"}]}
+        ]
+      },
+      {
+        Label:"watch5_more",
+        Name:"Maren Tull",
+        Priority:-1,
+        Texts:[{Text:"One had a cough. Two were arguing about a goat. One was singing to the baby. And old Noll would whistle through his teeth whenever she missed a note."}],
+        Buttons:[
+          {Label:"b0",Name:"Go back",Actions:[{Type:"OPEN_NAMED_DIALOG",Cmd:"watch5"}]},
+          {Label:"b1",Name:"Leave",Actions:[{Type:"CLOSE_DIALOG"}]}
+        ]
+      },
+      {
+        Label:"watch9",
+        Name:"Maren Tull",
+        Priority:9,
+        Conditions:[{Type:"ADVANCEMENT",Name:"lead_leylines:watch_tide"}],
+        Texts:[{Text:"Your hand there a minute, please. Just on the brass. I want to see if the little one copies you."}],
+        Buttons:[
+          {Label:"b0",Name:"I’ll wait.",Actions:[{Type:"OPEN_NAMED_DIALOG",Cmd:"watch9_more"}]},
+          {Label:"b1",Name:"Something else.",Actions:[{Type:"OPEN_NAMED_DIALOG",Cmd:"start"}]}
+        ]
+      },
+      {
+        Label:"watch9_more",
+        Name:"Maren Tull",
+        Priority:-1,
+        Texts:[{Text:"See? You moved your thumb and she moved hers. Oh, you clever girl. You’ve learnt a new thing since yesterday."}],
+        Buttons:[
+          {Label:"b0",Name:"Go back",Actions:[{Type:"OPEN_NAMED_DIALOG",Cmd:"watch9"}]},
+          {Label:"b1",Name:"Leave",Actions:[{Type:"CLOSE_DIALOG"}]}
+        ]
+      },
+      {
         Label:"c1",
         Name:"Maren Tull",
         Priority:10,

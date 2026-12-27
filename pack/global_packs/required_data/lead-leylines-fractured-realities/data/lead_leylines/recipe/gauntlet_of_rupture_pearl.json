@@ -2,9 +2,9 @@
   "type": "gateways:gate_recipe",
   "group": "gateways",
   "pattern": [
-    "DCD",
-    "TKT",
-    "DCD"
+    " C ",
+    "TDK",
+    " C "
   ],
   "key": {
     "D": { "item": "kubejs:dormant_sovereigns_crown" },

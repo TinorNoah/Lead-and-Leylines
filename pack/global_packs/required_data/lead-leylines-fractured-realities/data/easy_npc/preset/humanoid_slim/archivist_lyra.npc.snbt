@@ -96,6 +96,27 @@
         ]
       },
       {
+        Label:"watch5",
+        Name:"Archivist Lyra",
+        Priority:5,
+        Conditions:[{Type:"ADVANCEMENT",Name:"armageddon_mod:the_iron_keeper"}],
+        Texts:[{Text:"There’s a word I translated as guard. It occurs in the children’s songs too. I thought that was odd."}],
+        Buttons:[
+          {Label:"b0",Name:"What does it mean there?",Actions:[{Type:"OPEN_NAMED_DIALOG",Cmd:"watch5_more"}]},
+          {Label:"b1",Name:"Something else.",Actions:[{Type:"OPEN_NAMED_DIALOG",Cmd:"start"}]}
+        ]
+      },
+      {
+        Label:"watch5_more",
+        Name:"Archivist Lyra",
+        Priority:-1,
+        Texts:[{Text:"The person at the back of a line of children on a walk. The one who counts."}],
+        Buttons:[
+          {Label:"b0",Name:"Go back",Actions:[{Type:"OPEN_NAMED_DIALOG",Cmd:"watch5"}]},
+          {Label:"b1",Name:"Leave",Actions:[{Type:"CLOSE_DIALOG"}]}
+        ]
+      },
+      {
         Label:"c1",
         Name:"Archivist Lyra",
         Priority:10,

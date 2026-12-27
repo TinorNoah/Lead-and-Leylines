@@ -82,7 +82,7 @@ export const CURATED_MOD_DESCRIPTIONS: Record<string, string> = {
   "construction-sticks.pw.toml":
     "Extend walls, bridge across canyons, and mirror symmetrical base wings in seconds using upgradeable builder wands.",
   "easy-npc.pw.toml":
-    "Populates Bastion Zero with voiced-style dialogue liaisons, quest givers, and custom faction traders.",
+    "Gives the eight residents of Bastion Zero branching conversations that change as you investigate the ferry and face the Keepers.",
   "forbidden-arcanus.pw.toml":
     "Tap dark Aureal energy with Hephaestus Forge rituals to bind indestructible Eternal Stellas and forbidden relics.",
   "hephaestus-forge.pw.toml":
