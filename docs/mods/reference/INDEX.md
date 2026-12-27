@@ -2,10 +2,10 @@
 
 # Every entry
 
-709 packwiz entries and 4 pages for the pack's own additions; 19 pages written. How to use them: [README.md](README.md).
+711 packwiz entries and 4 pages for the pack's own additions; 19 pages written. How to use them: [README.md](README.md).
 
-- Entries by folder: mods 678, resourcepacks 17, tacz 6, pointblank 4, shaderpacks 3, datapacks 1
-- Entries by side: both 593, client 116
+- Entries by folder: mods 680, resourcepacks 17, tacz 6, pointblank 4, shaderpacks 3, datapacks 1
+- Entries by side: both 593, client 118
 - Named IDs in `data/`: item 54,283, block 2,698, entity 1,395, entity-other 1,291, structure 833, spell 822, affix 730, effect 679, gem 538, biome 485, gun 484, research 459, enchantment 344, attachment 329, skill 269, invader 238, chemical 210, golem-modifier 98, ammo 91, ritual 70, jewelry-material 62, gateway 58, sentient-upgrade 54, dimension 51, gem-power 49, perk 43, spell-school 41, potato-projectile 35, module 34, travellers-modifier 24, profession 23, suit-preset 21, antidote 21, logic-part 19, ability-set 16, jewelry-pattern 16, pastel-upgrade 14, matter 9, special-day 8
 
 
@@ -56,4 +56,4 @@
 | [Configs](pack/configs.md) | pack | verified | What the shipped files in `pack/config/` change in play. |
 | [Datapacks and forced resource packs](pack/datapacks.md) | pack | verified | The pack's own data and assets under `pack/global_packs/`. |
 | [KubeJS scripts](pack/kubejs-scripts.md) | pack | verified | The pack's own scripts under `pack/kubejs/`: the story items, the recipe gates between mods, the dimension locks, and the Bastion Zero hub with its ward. |
-| [Quests](pack/quests.md) | pack | verified | The FTB Quests book in `pack/config/ftbquests/`: 230 quests in 21 chapters. |
+| [Quests](pack/quests.md) | pack | verified | The FTB Quests book in `pack/config/ftbquests/`: 249 quests in 22 chapters. |

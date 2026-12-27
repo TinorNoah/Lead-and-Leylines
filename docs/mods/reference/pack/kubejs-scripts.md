@@ -18,10 +18,10 @@ The pack's own scripts under `pack/kubejs/`: the story items, the recipe gates b
 | `startup_scripts/fractured_realities_items.js` | Registers 37 story items |
 | `startup_scripts/deployable_airbase.js`, `server_scripts/deployable_airbase.js` | The one-use airbase item |
 | `server_scripts/fractured_realities_recipes.js` | Gated recipes, boss summons, keystones, seals, Ark parts |
-| `server_scripts/dimension_locks_and_collisions.js` | Dimension locks, server announcements, Apotheosis tiers, lore reader |
+| `server_scripts/dimension_locks_and_collisions.js` | Dimension locks, server announcements, Apotheosis tiers, watch stations, lore reader |
 | `server_scripts/armageddon_gear_tags.js` | Puts other mods' gear into [Armageddon](../entries/armageddon.md) tier tags |
 | `server_scripts/bastion_zero.js` | Places the hub once on a new world, moves spawn there, and keeps hostile mobs out |
-| `startup_scripts/bastion_zero_blocks.js` | Registers 43 building blocks for the hub |
+| `startup_scripts/bastion_zero_blocks.js` | Registers 46 blocks for the hub |
 | `server_scripts/first_join_guides.js` | Takes back three guide books that mods hand out on login |
 | `server_scripts/tag_fixes.js` | Removes five broken tag entries; hides Iron's Spells blood fluid from recipe viewers to stop a Mekanism creative-menu crash |
 | `client_scripts/hide_apokinetics_prompt.js` | Removes the Apokinetics donation message |
@@ -29,11 +29,9 @@ The pack's own scripts under `pack/kubejs/`: the story items, the recipe gates b
 ### Problems found
 
 1. **Keystone V has no normal way to be crafted.** It needs the item `oritech:black_hole_block`. No recipe, loot table, or trade gives it. Oritech places the block after a particle accelerator collision (`AcceleratorControllerBlockEntity`), but the block copies the End portal's properties: it cannot be mined and has no drop. No other installed mod's code was found that gives the item. Keystone V is needed for the Leyline Anchor Core, and the Ark engine needs the same item, so Act I and Act III both stop here. The Act I Astral Shatter quest asks for the item too.
-2. **The Dormant Crown can skip three Keepers.** The script adds `lead_leylines:dormant_crown_stage_1_temp` and then tries to remove it, but both recipes are in the final data. Seals 1 to 9 alone make the crown, without Sanghor, Zenith Zoranth, or Nyxaris.
-3. **Each finale needs four copies of its main item.** The pearl patterns use four Anchor Cores and two Keys of Doom, four Dormant Crowns, or four Recompiler Cores. None is returned, and all stack to 1. No quest text mentions this. Four Recompiler Cores mean, among much else, eight Paradox Machines.
-4. **The Empowered Eye of Fracture does nothing.** Its tooltip says it opens End portals. Nothing in the scripts, recipes, or `leylines_patches` uses it.
-5. **Gates open for the whole server.** The comment says team sync, but `ll_unlocked_gates` is one list per world: one player's kill opens the dimension for everybody.
-6. The Hephaestus Forge is named on the crown and in the lore, but the crown is made in a normal crafting table.
+2. **The Empowered Eye of Fracture has no use.** Its tooltip and quest call it a survey lens and tell players to use ordinary Eyes of Ender. Nothing in the scripts, recipes, or `leylines_patches` uses it.
+3. **Gates open for the whole server.** The comment says team sync, but `ll_unlocked_gates` is one list per world: one player's kill opens the dimension for everybody.
+4. The Hephaestus Forge is named on the crown and in the lore, but the crown is made in a normal crafting table.
 
 ## Dimensions, biomes and structures
 
@@ -53,9 +51,9 @@ Locks cancel `EntityTravelToDimensionEvent`, so they catch portals, waystones, T
 
 These scripts do not lock the other modded dimensions, such as `kryzenth:*`, `patakos_bosses:colossus_lair`, `infinity_gauntlet:*`, `theoreticalsciences:*`, and `excessive_utilities:*`. Some mods add their own gate; see their pages.
 
-**Spawn hub.** On the first start of a new world, `bastion_zero.js` finds the nearest Big Lost City landmark within 100 chunks of the origin (or uses the default spawn), and compares terrain heights around it. It picks level, dry ground clear of other structures, places `lead_leylines:bastion_zero`, extends its foundations, and builds steps from the south gate. Spawn is set in the arrival hall with `spawnRadius` 0, and the position is saved in `ll_bastion_zero`. Existing worlds are never changed.
+**Spawn hub.** On the first start of a new world, `bastion_zero.js` finds the nearest Big Lost City landmark within 100 chunks of the origin (or uses the default spawn), and compares terrain heights around it. It picks level, dry ground clear of other structures, places `lead_leylines:bastion_zero`, extends its foundations, and builds steps from the south gate. Spawn is set in the arrival hall with `spawnRadius` 0, and the position is saved in `ll_bastion_zero`. The script checks that the watch bell and the open skylight over the spawn point exist before it goes on. New arrivals are turned to face the hall. Existing worlds are never changed.
 
-**The ward.** Within 56 blocks of the hub's centre, measured as a square, no hostile mob can appear, not even from an egg or a summon. Any that walks in turns to smoke within half a second, and neutral mobs calm down. Out to 128 blocks, wild hostile spawns are cancelled, but spawners, eggs, and summoned bosses still work. So no boss can be fought inside the base.
+**The ward.** Within 56 blocks of the hub's centre, measured as a square, no hostile mob can appear, not even from an egg or a summon. Any that walks in turns to smoke within half a second, and neutral mobs calm down. Out to 128 blocks, wild hostile spawns are cancelled, but spawners, eggs, and summoned bosses still work. So no boss can be fought inside the base. Within 128 blocks, right-clicking a block with one of eight Keeper summon items or a Gate Pearl is cancelled with a warning, so nothing is wasted. The Cocoon of Blood, Sun Emblem, Corrupted Tear and Sigil of Calamity are not on that list.
 
 **Lock messages** no longer name the boss that opens a dimension. A player learns it only from the quest book.
 
@@ -65,9 +63,9 @@ Three finales are [Gateways](../entries/gateways-to-eternity.md) opened with a c
 
 | Name | ID | Waves | Pearl recipe | Reward |
 |---|---|---|---|---|
-| Convergence Breach | `lead_leylines:convergence_breach` | 6 pillagers and 4 vindicators; 4 Bonescallers and 3 Dark Vortexes; 4 androids; Bringer of Doom (+50% health, +25% damage) | 4 Anchor Cores, 2 Keys of Doom, 2 nether stars, ender pearl | Shattered Anchor Fragment; opens Act II |
-| Gauntlet of Rupture | `lead_leylines:gauntlet_of_rupture` | 4 Malkuth warriors; Famine, Chaos and Discord; Echo Sentinel; Nyxaris (+75% health) | 4 Dormant Crowns, 2 Corrupted Tears, 2 Eternal Stellas, ender pearl | Sovereign's Crown; opens Act III |
-| Zero-Point Purge | `lead_leylines:zero_point_purge` | 4 androids and 3 combat drones; Zenith Zoranth and Sanghor; Ergosphere Leviathan and Nyxaris (+100% health) | 4 Recompiler Cores, 2 Artificial Star Cores, 2 antimatter pellets, ender pearl | Omniversal Core; ends the story |
+| Convergence Breach | `lead_leylines:convergence_breach` | 6 pillagers and 4 vindicators; 4 Bonescallers and 3 Dark Vortexes; 4 androids; Bringer of Doom (+50% health, +25% damage) | Anchor Core, Key of Doom, 2 nether stars, ender pearl | Shattered Anchor Fragment; opens Act II |
+| Gauntlet of Rupture | `lead_leylines:gauntlet_of_rupture` | 4 Malkuth warriors; Famine, Chaos and Discord; Echo Sentinel; Nyxaris (+75% health) | Dormant Crown, 2 Corrupted Tears, Eternal Stella, ender pearl | Sovereign's Crown; opens Act III |
+| Zero-Point Purge | `lead_leylines:zero_point_purge` | 4 androids and 3 combat drones; Zenith Zoranth and Sanghor; Ergosphere Leviathan and Nyxaris (+100% health) | Recompiler Core, 2 Artificial Star Cores, antimatter pellet, ender pearl | Omniversal Core; ends the story |
 
 Server announcements ("collisions"): opening the Nether gives `lead_leylines:collision_1_nether`, and killing the Ender Dragon gives `lead_leylines:collision_2_orbital`. They print a message and an advancement. They change nothing in the world.
 
@@ -93,16 +91,16 @@ Boss-summon items. Relics marked "kept" stay in the grid.
 | Name | ID | How to get it | Use |
 |---|---|---|---|
 | Keystone I: Bastion Core | `kubejs:keystone_bastion_core` | Colossus, Goblin Lord and Eldorath relics (kept), gun smith table, Point Blank printer | Anchor Core; Ark hull |
-| Keystone II: Verdant Crown | `kubejs:keystone_verdant_crown` | Three dragon hearts, 2 Ruler Trophies, Wilden Tribute, Abyssal Amethyst, Wrought Axe | Anchor Core |
+| Keystone II: Verdant Crown | `kubejs:keystone_verdant_crown` | Three dragon hearts, Ruler Trophy, Wilden Tribute, Abyssal Amethyst, Wrought Axe | Anchor Core |
 | Keystone III: Crucible Seal | `kubejs:keystone_crucible_seal` | Zoranth relic (kept), Blazing Eye, master blood orb (kept), legendary ink, cinder essence | Anchor Core |
 | Keystone IV: Chromatic Prism | `kubejs:keystone_chromatic_prism` | Paladin relic (kept), 4 Fire and Ice Cores, Justice Core, Midnight Aberration, Void Lily | Anchor Core |
 | Keystone V: Singularity Heart | `kubejs:keystone_singularity_heart` | Black hole block (see problem 1), polonium, entangled singularity | Anchor Core |
 | Keystone VI: Apex Catalyst | `kubejs:keystone_apex_catalyst` | Vaedric relic (kept), ignitium, cursium, vibranium, adamantium, Obsidian Heart | Anchor Core |
 | Leyline Anchor Core | `kubejs:leyline_anchor_core` | All six keystones, aeternium, 2 digital circuits | Key of Doom; Breach pearl |
 | Shattered Anchor Fragment | `kubejs:shattered_anchor_fragment` | Convergence Breach only | Holding it opens Act II |
-| Empowered Eye of Fracture | `kubejs:empowered_eye_of_fracture` | Crafted, two at a time | None (problem 4) |
+| Empowered Eye of Fracture | `kubejs:empowered_eye_of_fracture` | Crafted, two at a time | None (problem 2) |
 | Twelve Fracture Seals | `kubejs:fracture_seal_*` | One Keeper relic (kept) around costly items from two or three mods | Dormant Crown and Ark parts |
-| Dormant Sovereign's Crown | `kubejs:dormant_sovereigns_crown` | Seals 1, 5, 6, 9, 10, 11, 12, Eternal Stella, Seal of Cataclysm; or seals 1 to 9 (problem 2) | Gauntlet pearl |
+| Dormant Sovereign's Crown | `kubejs:dormant_sovereigns_crown` | Seals 1, 5, 6, 9, 10, 11, 12, Eternal Stella, Seal of Cataclysm | Gauntlet pearl |
 | Sovereign's Crown | `kubejs:sovereigns_crown` | Gauntlet of Rupture; then copied with 8 gold blocks | Opens HBM space; kept in Act III recipes |
 | Ark hull, engine, archive, genome | `kubejs:ark_*` | Hull uses seal 2, engine 8, archive 3, 4 and 7. Genome uses the crown, Nyxaris and Sanghor relics (all kept) and a Replicator | Recompiler Core |
 | Reality Recompiler Core | `kubejs:reality_recompiler_core` | Four Ark parts, 2 antimatter, Artificial Star Core, quantum circuit, crown (kept) | Purge pearl |
@@ -124,7 +122,7 @@ Other gated recipes. The script removes the original and adds a dearer one:
 | Infinity drives | `infinitystorage:{empty_infinity_drive,infinity_storage_drive}` | Bloody ingots, polonium; helionite, antimatter |
 | Paradox Machine, Replicator | `justdirethings:paradoxmachine`, `replication:replicator` | Sovereign's Crown (kept) |
 | Rocket pad and rocket assembly | `reinhardtshbm:{launch_pad_rocket,machine_rocket_assembly}` | Sovereign's Crown (kept), Nebula Cores |
-| MI replicator | `modern_industrialization:replicator` | 4 Omniversal Cores (kept) |
+| MI replicator | `modern_industrialization:replicator` | Omniversal Core (kept) |
 
 Hub blocks have no recipe in the scripts, so they are creative only, or mined from the base with a pickaxe:
 
@@ -133,6 +131,7 @@ Hub blocks have no recipe in the scripts, so they are creative only, or mined fr
 | Hull, masonry, and floors | `kubejs:bastion_*` | Plating, panels, bricks, tiles, lights, crates, girders, stairs, slabs, a wall |
 | Instruments | `kubejs:{console_wave,console_map,console_static,server_rack,sample_drawers,notice_board,chalkboard,specimen_tank,holo_table,desk_papers}` | Decoration; some glow. They do nothing |
 | Floor emblem | `kubejs:{emblem_tl,emblem_tr,emblem_bl,emblem_br}` | Decoration |
+| Watch stations | `kubejs:{watch_bell,watch_spanner,watch_tide}` | Right-click with an empty hand to hear a clue (see [Lore and guidance](#lore-and-guidance)) |
 | The Anchor | `kubejs:{anchor_shard,anchor_shard_dim,rift_scar}` | Decoration, glowing |
 
 ## Lore and guidance
@@ -150,6 +149,16 @@ Eight readable items, right-click to print the text. An Overworld chest from the
 | Thumb-Worn Tablet | `kubejs:lore_tablet_dominion` | End cities | The crown was made to be held out to whoever came next |
 | Bundle of Workshop Notes | `kubejs:lore_datapad_ark` | End cities | Pell started the Ark with very wide doors |
 
+**Watch stations.** Each prints one line and gives that player an advancement that opens new dialogue and quests. They never unlock dimensions.
+
+| Name | ID | Works after | Clue |
+|---|---|---|---|
+| Bell | `lead_leylines:watch_bell` | Always | One pull, and three knocks come back up the cable |
+| Spanner plate | `lead_leylines:watch_spanner` | Iron Colossus | A woman calls ferry fares: six to cross, five paid, one carried |
+| Tide gauge | `lead_leylines:watch_tide` | Goblin Lord | Six wet handprints, one of them a child's |
+
+Reading the Water-Stained Datapad while sneaking plays every station the player has earned. In worlds made before the stations existed, a normal read does it too.
+
 ## Integrations
 
 - [Armageddon](../entries/armageddon.md) advancements drive every lock. [Apotheosis](../entries/apotheosis.md) tiers follow them.
@@ -159,7 +168,6 @@ Eight readable items, right-click to print the text. An Overworld chest from the
 ## Needs a runtime test
 
 - Whether any tool or machine can pick up Oritech's black hole.
-- Whether the nine-seal crown recipe shows and works in the crafting table.
 - Whether Armageddon's own Nether and End rules also have to be met after these locks open.
 - What happens to a player who logs in or respawns inside a locked dimension.
 

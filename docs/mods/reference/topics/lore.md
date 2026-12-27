@@ -2,108 +2,130 @@
 
 # Lore and guidance
 
-101 rows from the "Lore and guidance" tables. The page has the details.
+123 rows from the "Lore and guidance" tables. The page has the details.
 
 | Name | ID | Page |
 |---|---|---|
-| [ACT I CLIMAX] The Convergence Breach | `kubejs:shattered_anchor_fragment`, advancement `lead_leylines:act1_anchor_failed` | [Quests](../pack/quests.md) |
-| [ACT II CLIMAX] Gauntlet of Rupture | `kubejs:sovereigns_crown`, advancement `lead_leylines:act2_sovereigns_crown` | [Quests](../pack/quests.md) |
-| Antimatter & Quantum Hulls | `mekanism:pellet_antimatter`, `modern_industrialization:quantum_machine_hull`, `replication:replicator`, `justdirethings:paradoxmachine` | [Quests](../pack/quests.md) |
+| A Clock for the Kitchen (optional) | `minecraft:clock` | [Quests](../pack/quests.md) |
+| A Colour With Weight | enter `spectrum:deeper_down` | [Quests](../pack/quests.md) |
+| A Crown Nobody Wears | `kubejs:dormant_sovereigns_crown` | [Quests](../pack/quests.md) |
+| A Drop on the Scale | `neovitae:blood_orb_apprentice`, `forbidden_arcanus:mundabitur_dust` | [Quests](../pack/quests.md) |
+| A Dry Run | `kubejs:leyline_anchor_core`, `armageddon_mod:the_key_of_doom` | [Quests](../pack/quests.md) |
+| A Fire for the Late Boat (optional) | `minecraft:campfire`, `minecraft:barrel` | [Quests](../pack/quests.md) |
+| A Full Circuit | `kubejs:fracture_seal_voiderite`, `kubejs:fracture_seal_doom`, `kubejs:fracture_seal_calamity`, `kubejs:fracture_seal_blood`, `kubejs:fracture_seal_zenith`, `kubejs:fracture_seal_oblivion` | [Quests](../pack/quests.md) |
+| A Furnace Without a Chimney | `mekanism:pellet_polonium`, `oritech:black_hole_block`, `cataclysm:ignitium_ingot` | [Quests](../pack/quests.md) |
+| A Hull and a Heart | `kubejs:ark_hull_grid`, `kubejs:ark_singularity_engine` | [Quests](../pack/quests.md) |
+| A Lens for Ilse | `kubejs:empowered_eye_of_fracture` | [Quests](../pack/quests.md) |
+| A Light on the Far Bank | enter `minecraft:the_end`, advancement `minecraft:end/kill_dragon` | [Quests](../pack/quests.md) |
+| A Mason’s Mark | `armageddon_mod:builder_stone` | [Quests](../pack/quests.md) |
+| A Minute on the Ground (optional) | enter `patakos_bosses:colossus_lair` | [Quests](../pack/quests.md) |
+| An Address in the Dark (optional) | advancement `excessive_utilities:guide/tlm` | [Quests](../pack/quests.md) |
+| An Eye in the Furnace | `bosses_of_mass_destruction:blazing_eye` | [Quests](../pack/quests.md) |
+| An Island That Rings | `bosses_of_mass_destruction:obsidian_heart`, `betterend:aeternium_ingot` | [Quests](../pack/quests.md) |
+| A Place for Everything | `ae2:controller` | [Quests](../pack/quests.md) |
+| A Place for the Orchard | `kubejs:ark_biosphere_archive`, `kubejs:ark_apex_genome` | [Quests](../pack/quests.md) |
 | Arion | `armageddon_mod:arion_lore_scroll` | [Armageddon](../entries/armageddon.md) |
-| Arion, Emerald Keeper | advancement `armageddon_mod:the_emerald_keeper` | [Quests](../pack/quests.md) |
-| Ark Hull & Singularity Engine | `kubejs:ark_hull_grid`, `kubejs:ark_singularity_engine` | [Quests](../pack/quests.md) |
-| Biosphere Archive & Apex Genome | `kubejs:ark_biosphere_archive`, `kubejs:ark_apex_genome` | [Quests](../pack/quests.md) |
-| Black Holes & Starlight Cores | `singulo:awakening_echo_core`, `celestech:nebula_core` | [Quests](../pack/quests.md) |
-| Blood & Arcanus | `neovitae:blood_orb_apprentice`, `forbidden_arcanus:mundabitur_dust` | [Quests](../pack/quests.md) |
-| Brass & Kinetic Salvage | `create:andesite_alloy`, `item_tag(c:ingots/brass)` ×4 | [Quests](../pack/quests.md) |
+| A Road at Dusk | advancement `armageddon_mod:the_emerald_keeper` | [Quests](../pack/quests.md) |
+| Ash on the Sill | enter `minecraft:the_nether` | [Quests](../pack/quests.md) |
+| A Skull Still Warm | `armageddon_mod:fiery_wither_skull` | [Quests](../pack/quests.md) |
+| A Sounding Through Ice (optional) | advancement `theoreticalsciences:ocean_arrival` | [Quests](../pack/quests.md) |
+| A Suit on the Clothesline | `marvel:suit_table` | [Quests](../pack/quests.md) |
+| A Table by the Window (optional) | advancement `theoreticalsciences:orbit_arrival` | [Quests](../pack/quests.md) |
+| A Tongue for the Bell | `modern_industrialization:forge_hammer` | [Quests](../pack/quests.md) |
+| A Tower in the Trees | `twilightforest:lich_trophy` | [Quests](../pack/quests.md) |
+| Ballast | `reinhardtshbm:block_desh`, `reinhardtshbm:block_schrabidium` | [Quests](../pack/quests.md) |
+| Bell | `lead_leylines:watch_bell` | [KubeJS scripts](../pack/kubejs-scripts.md) |
+| Breakfast on the Other Side (optional) | `modern_industrialization:replicator` | [Quests](../pack/quests.md) |
 | Bringer of Doom | `armageddon_mod:bringer_of_doom_lore_scroll` | [Armageddon](../entries/armageddon.md) |
-| Bundle of Workshop Notes | `kubejs:lore_datapad_ark` | [KubeJS scripts](../pack/kubejs-scripts.md) |
 | Bundle of Workshop Notes | `kubejs:lore_datapad_ark` | [Quests](../pack/quests.md) |
+| Bundle of Workshop Notes | `kubejs:lore_datapad_ark` | [KubeJS scripts](../pack/kubejs-scripts.md) |
 | Chromatic | `lead_leylines:chests/chromatic_lore` | [Datapacks and forced resource packs](../pack/datapacks.md) |
-| Craft the Builder Stone | `armageddon_mod:builder_stone` | [Quests](../pack/quests.md) |
+| Clear for Launch | `reinhardtshbm:launch_pad_rocket`, enter `reinhardtshbm:orbit` | [Quests](../pack/quests.md) |
+| Cold Front | `iceandfire:ice_dragon_heart`, `iceandfire:lightning_dragon_heart` | [Quests](../pack/quests.md) |
 | Crucible | `lead_leylines:chests/crucible_lore` | [Datapacks and forced resource packs](../pack/datapacks.md) |
-| Datapad, Handled Too Often | `kubejs:lore_datapad_failure` | [KubeJS scripts](../pack/kubejs-scripts.md) |
 | Datapad, Handled Too Often | `kubejs:lore_datapad_failure` | [Quests](../pack/quests.md) |
+| Datapad, Handled Too Often | `kubejs:lore_datapad_failure` | [KubeJS scripts](../pack/kubejs-scripts.md) |
 | Datapad in a Ration Tin | `kubejs:lore_datapad_keepers` | [Quests](../pack/quests.md) |
 | Datapad in a Ration Tin | `kubejs:lore_datapad_keepers` | [KubeJS scripts](../pack/kubejs-scripts.md) |
 | Datapad with a Cracked Lens | `kubejs:lore_datapad_chromatic` | [Quests](../pack/quests.md) |
 | Datapad with a Cracked Lens | `kubejs:lore_datapad_chromatic` | [KubeJS scripts](../pack/kubejs-scripts.md) |
-| Digital Storage Gate | `ae2:controller` | [Quests](../pack/quests.md) |
-| Dormant Sovereign's Crown | `kubejs:dormant_sovereigns_crown` | [Quests](../pack/quests.md) |
+| Echo Sounding | `singulo:awakening_echo_core`, `celestech:nebula_core` | [Quests](../pack/quests.md) |
 | Eldorath | `armageddon_mod:eldorath_lore_scroll` | [Armageddon](../entries/armageddon.md) |
-| Eldorath, Overworld Conqueror | advancement `armageddon_mod:overworld_conqueror` | [Quests](../pack/quests.md) |
 | Elvenite Paladin | `armageddon_mod:elvenite_paladin_lore_scroll` | [Armageddon](../entries/armageddon.md) |
-| Empowered Eye of Fracture | `kubejs:empowered_eye_of_fracture` | [Quests](../pack/quests.md) |
 | End | `lead_leylines:chests/end_lore` | [Datapacks and forced resource packs](../pack/datapacks.md) |
 | Ender Dragon | `armageddon_mod:ender_dragon_lore_scroll` | [Armageddon](../entries/armageddon.md) |
 | Every Lamp at Once (optional) | advancement `lead_leylines:collision_1_nether` | [Quests](../pack/quests.md) |
-| Fiery Wither Skull | `armageddon_mod:fiery_wither_skull` | [Quests](../pack/quests.md) |
-| Forge the Iron Remote | `armageddon_mod:iron_remote` | [Quests](../pack/quests.md) |
-| Fracture Seals I-III | `kubejs:fracture_seal_iron`, `kubejs:fracture_seal_gold`, `kubejs:fracture_seal_emerald` | [Quests](../pack/quests.md) |
-| Fracture Seals IV-VI | `kubejs:fracture_seal_diamond`, `kubejs:fracture_seal_netherite`, `kubejs:fracture_seal_elvenite` | [Quests](../pack/quests.md) |
-| Fracture Seals VII-XII | `kubejs:fracture_seal_voiderite`, `kubejs:fracture_seal_doom`, `kubejs:fracture_seal_calamity`, `kubejs:fracture_seal_blood`, `kubejs:fracture_seal_zenith`, `kubejs:fracture_seal_oblivion` | [Quests](../pack/quests.md) |
-| Frozen & Storm Wyrms | `iceandfire:ice_dragon_heart`, `iceandfire:lightning_dragon_heart` | [Quests](../pack/quests.md) |
+| Flowers on the Water | enter `twilightforest:twilight_forest` | [Quests](../pack/quests.md) |
+| Four Seconds | `armageddon_mod:sigil_of_calamity`, advancement `armageddon_mod:the_cataclysm_keeper` | [Quests](../pack/quests.md) |
 | Goblin Lord | `armageddon_mod:gobelin_lord_lore_scroll` | [Armageddon](../entries/armageddon.md) |
 | Hardmode Dominion Relics (optional) | `armageddon_mod:the_calamities_relic_1`, `armageddon_mod:sanghor_lord_of_the_blood_relic`, `armageddon_mod:zoranth_newborn_of_the_zenith_relic`, `armageddon_mod:nyxaris_the_veil_of_oblivion_relic` | [Quests](../pack/quests.md) |
-| Into the Verdant Veil | enter `twilightforest:twilight_forest` | [Quests](../pack/quests.md) |
+| Hold the Boat (optional) | advancement `lead_leylines:watch_tide` | [Quests](../pack/quests.md) |
 | Iron Colossus | `armageddon_mod:iron_colossus_lore_scroll` | [Armageddon](../entries/armageddon.md) |
-| Keystone III: Crucible Seal | `kubejs:keystone_crucible_seal` | [Quests](../pack/quests.md) |
-| Keystone II: Verdant Crown | `kubejs:keystone_verdant_crown` | [Quests](../pack/quests.md) |
-| Keystones I & IV | `kubejs:keystone_bastion_core`, `kubejs:keystone_chromatic_prism` | [Quests](../pack/quests.md) |
-| Keystones V & VI | `kubejs:keystone_singularity_heart`, `kubejs:keystone_apex_catalyst` | [Quests](../pack/quests.md) |
+| Keep the Pipes Warm (optional) | `modern_industrialization:bronze_water_pump` | [Quests](../pack/quests.md) |
+| Last Boat Out | `kubejs:omniversal_core`, advancement `lead_leylines:act3_omniversal_victory` | [Quests](../pack/quests.md) |
+| Light in a Bottle | `singulo:awakening_ergosphere_core`, `singulo:artificial_star_core` | [Quests](../pack/quests.md) |
+| Lights in Pairs (optional) | `minecraft:lantern` ×2 | [Quests](../pack/quests.md) |
+| Light That Stays | enter `eternal_starlight:starlight`, `eternal_starlight:aethersent_ingot` | [Quests](../pack/quests.md) |
 | Nether & End Relics (optional) | `armageddon_mod:zoranth_relic`, `armageddon_mod:elvenite_paladin_relic`, `armageddon_mod:vaedric_the_fallen_wanderer_relic`, `armageddon_mod:bringer_of_doom_relic` | [Quests](../pack/quests.md) |
-| Nether Gauntlet | `bosses_of_mass_destruction:blazing_eye` | [Quests](../pack/quests.md) |
 | Not a Star (optional) | advancement `lead_leylines:collision_2_orbital` | [Quests](../pack/quests.md) |
 | Nyxaris | `armageddon_mod:nyxaris_lore_scroll` | [Armageddon](../entries/armageddon.md) |
-| Nyxaris, Veil of Oblivion | `armageddon_mod:the_corrupted_tear`, advancement `armageddon_mod:the_shadow_keeper` | [Quests](../pack/quests.md) |
-| Obsidilith & End Alloys | `bosses_of_mass_destruction:obsidian_heart`, `betterend:aeternium_ingot` | [Quests](../pack/quests.md) |
-| Off-World Metallurgy | `reinhardtshbm:block_desh`, `reinhardtshbm:block_schrabidium` | [Quests](../pack/quests.md) |
-| Orbital Launch Corridor | `reinhardtshbm:launch_pad_rocket`, enter `reinhardtshbm:orbit` | [Quests](../pack/quests.md) |
 | Overworld | `lead_leylines:chests/overworld_lore` | [Datapacks and forced resource packs](../pack/datapacks.md) |
 | Overworld Keeper Relics (optional) | `armageddon_mod:iron_colossus_relic`, `armageddon_mod:goblin_lord_relic`, `armageddon_mod:arion_relic`, `armageddon_mod:eldorath_relic` | [Quests](../pack/quests.md) |
-| Polonium & Black Holes | `mekanism:pellet_polonium`, `oritech:black_hole_block`, `cataclysm:ignitium_ingot` | [Quests](../pack/quests.md) |
-| Post-Game: Omniversal Mastery (optional) | `modern_industrialization:replicator` | [Quests](../pack/quests.md) |
-| Qliphoth Awakening | `fdbosses:fire_and_ice_core`, `fdbosses:justice_core` | [Quests](../pack/quests.md) |
-| Reality Recompiler Core | `kubejs:reality_recompiler_core` | [Quests](../pack/quests.md) |
-| Ruler of the Land | `twilight_endgame:ruler_trophy` | [Quests](../pack/quests.md) |
+| Ring Once (optional) | advancement `lead_leylines:watch_bell` | [Quests](../pack/quests.md) |
+| Room to Sidestep (optional) | `minecraft:bow`, `minecraft:arrow` ×8 | [Quests](../pack/quests.md) |
 | Sanghor | `armageddon_mod:sanghor_lord_of_blood_lore_scroll` | [Armageddon](../entries/armageddon.md) |
-| Sanghor, Lord of Blood | `armageddon_mod:cocoon_of_blood`, advancement `armageddon_mod:the_blood_keeper` | [Quests](../pack/quests.md) |
-| Sci-Fi Firearms (optional) | `pointblank:printer` | [Quests](../pack/quests.md) |
-| Singularity Containment | `singulo:awakening_ergosphere_core`, `singulo:artificial_star_core` | [Quests](../pack/quests.md) |
-| Spectrum: Deeper Down | enter `spectrum:deeper_down` | [Quests](../pack/quests.md) |
+| Spanner plate | `lead_leylines:watch_spanner` | [KubeJS scripts](../pack/kubejs-scripts.md) |
 | Tablet with a Pressed Leaf | `kubejs:lore_tablet_verdant` | [Quests](../pack/quests.md) |
 | Tablet with a Pressed Leaf | `kubejs:lore_tablet_verdant` | [KubeJS scripts](../pack/kubejs-scripts.md) |
-| Terra-Prime Hero Salvage | `marvel:suit_table` | [Quests](../pack/quests.md) |
 | The Armageddon War | `armageddon_mod:the_armageddon_war_lore_scroll` | [Armageddon](../entries/armageddon.md) |
-| The Astral Shatter | enter `minecraft:the_end`, advancement `minecraft:end/kill_dragon` | [Quests](../pack/quests.md) |
-| The Elvenite Keeper | advancement `armageddon_mod:the_elvenite_keeper` | [Quests](../pack/quests.md) |
-| The Emerald Totem | `armageddon_mod:emerald_totem` | [Quests](../pack/quests.md) |
+| The Badge on the Door | `armageddon_mod:titan_insigna` | [Quests](../pack/quests.md) |
+| The Coin Without a Hole | advancement `armageddon_mod:gilded_coin_advancement` | [Quests](../pack/quests.md) |
+| The Convergence Breach | `kubejs:shattered_anchor_fragment`, advancement `lead_leylines:act1_anchor_failed`, advancement `armageddon_mod:bringer_od_doom_advancement` | [Quests](../pack/quests.md) |
+| The Cost of a Shadow (optional) | advancement `excessive_utilities:guide/depths` | [Quests](../pack/quests.md) |
+| The Crucible Seal | `kubejs:keystone_crucible_seal` | [Quests](../pack/quests.md) |
+| The Dead Line | advancement `armageddon_mod:iron_remote_advancement` | [Quests](../pack/quests.md) |
+| The Eighth Bearing (optional) | advancement `kryzenth:enter_abyss` | [Quests](../pack/quests.md) |
 | The Famine, The Chaos, The Discord | `armageddon_mod:{the_famine_lore_scroll,the_chaos_lore_scroll,the_discord_lore_scroll}` | [Armageddon](../entries/armageddon.md) |
-| The Gold Keeper | `armageddon_mod:strange_coin`, advancement `armageddon_mod:the_gold_keeper` | [Quests](../pack/quests.md) |
+| The Ferryman’s Reach (optional) | enter `kryzenth:underworld` | [Quests](../pack/quests.md) |
+| The First and Fourth Sockets | `kubejs:keystone_bastion_core`, `kubejs:keystone_chromatic_prism` | [Quests](../pack/quests.md) |
+| The Flower on Its Head | advancement `armageddon_mod:the_iron_keeper` | [Quests](../pack/quests.md) |
+| The Gauntlet of Rupture | `kubejs:sovereigns_crown`, advancement `lead_leylines:act2_sovereigns_crown` | [Quests](../pack/quests.md) |
+| The Green Seal | `armageddon_mod:emerald_totem` | [Quests](../pack/quests.md) |
 | The Ground Has Somewhere to Be (optional) | advancement `lead_leylines:act1_anchor_failed` | [Quests](../pack/quests.md) |
-| The Hardmode Reckoning | `armageddon_mod:sigil_of_calamity`, advancement `armageddon_mod:the_cataclysm_keeper` | [Quests](../pack/quests.md) |
-| The Iron Keeper | advancement `armageddon_mod:the_iron_keeper` | [Quests](../pack/quests.md) |
 | The Keepers | `armageddon_mod:the_keepers_lore_scroll` | [Armageddon](../entries/armageddon.md) |
-| The Leyline Anchor Core | `kubejs:leyline_anchor_core`, `armageddon_mod:the_key_of_doom` | [Quests](../pack/quests.md) |
-| The Otherside | enter `deeperdarker:otherside` | [Quests](../pack/quests.md) |
-| The Scorched Crucible | enter `minecraft:the_nether` | [Quests](../pack/quests.md) |
-| The Starlight Frontier | enter `eternal_starlight:starlight`, `eternal_starlight:aethersent_ingot` | [Quests](../pack/quests.md) |
-| Thumb-Worn Tablet | `kubejs:lore_tablet_dominion` | [KubeJS scripts](../pack/kubejs-scripts.md) |
+| The Last Hour of Evening | `twilight_endgame:ruler_trophy` | [Quests](../pack/quests.md) |
+| The Last Name on the List | advancement `armageddon_mod:the_elvenite_keeper` | [Quests](../pack/quests.md) |
+| The Last Patrol | advancement `armageddon_mod:the_netherite_keeper` | [Quests](../pack/quests.md) |
+| The Last Two Sockets | `kubejs:keystone_singularity_heart`, `kubejs:keystone_apex_catalyst` | [Quests](../pack/quests.md) |
+| The Last Watchman | `armageddon_mod:the_corrupted_tear`, advancement `armageddon_mod:the_shadow_keeper` | [Quests](../pack/quests.md) |
+| The Man Beside the Door | advancement `armageddon_mod:overworld_conqueror` | [Quests](../pack/quests.md) |
+| The Other End of the Line (optional) | advancement `theoreticalsciences:hadal_arrival` | [Quests](../pack/quests.md) |
+| The Parts Drawer (optional) | `create:andesite_alloy` ×8, `item_tag(c:ingots/brass)` ×4 | [Quests](../pack/quests.md) |
+| The Passenger List | `kubejs:reality_recompiler_core` | [Quests](../pack/quests.md) |
+| The Pattern Library (optional) | `pointblank:printer` | [Quests](../pack/quests.md) |
+| The Second Voice (optional) | advancement `lead_leylines:watch_spanner` | [Quests](../pack/quests.md) |
+| The Spare Parts Problem | `mekanism:pellet_antimatter`, `modern_industrialization:quantum_machine_hull`, `replication:replicator`, `justdirethings:paradoxmachine` | [Quests](../pack/quests.md) |
+| The Verdant Crown | `kubejs:keystone_verdant_crown` | [Quests](../pack/quests.md) |
+| The Weight of a Fare | advancement `armageddon_mod:the_gold_keeper` | [Quests](../pack/quests.md) |
+| The Weight of a Sleeve | `marvel:vibranium_ingot`, `marvel:adamantium_ingot` | [Quests](../pack/quests.md) |
+| Three Bells | `checkmark` | [Quests](../pack/quests.md) |
+| Three Posts to Fill | `kubejs:fracture_seal_iron`, `kubejs:fracture_seal_gold`, `kubejs:fracture_seal_emerald` | [Quests](../pack/quests.md) |
 | Thumb-Worn Tablet | `kubejs:lore_tablet_dominion` | [Quests](../pack/quests.md) |
-| Titan's Insignia | `armageddon_mod:titan_insigna` | [Quests](../pack/quests.md) |
-| [TRUE FINALE] Zero-Point Purge | `kubejs:omniversal_core`, advancement `lead_leylines:act3_omniversal_victory` | [Quests](../pack/quests.md) |
-| Twilight Lich | `twilightforest:lich_trophy` | [Quests](../pack/quests.md) |
+| Thumb-Worn Tablet | `kubejs:lore_tablet_dominion` | [KubeJS scripts](../pack/kubejs-scripts.md) |
+| Tide gauge | `lead_leylines:watch_tide` | [KubeJS scripts](../pack/kubejs-scripts.md) |
+| Trial by Contradiction | `fdbosses:fire_and_ice_core`, `fdbosses:justice_core` | [Quests](../pack/quests.md) |
+| Under Glass | `armageddon_mod:cocoon_of_blood`, advancement `armageddon_mod:the_blood_keeper` | [Quests](../pack/quests.md) |
+| Under the Listening Floor | enter `deeperdarker:otherside` | [Quests](../pack/quests.md) |
 | Vaedric | `armageddon_mod:vaedric_lore_scroll` | [Armageddon](../entries/armageddon.md) |
-| Vaedric, Voiderite Keeper | `armageddon_mod:wanderers_fallen_shard`, advancement `armageddon_mod:the_voiderite_keeper` | [Quests](../pack/quests.md) |
 | Verdant | `lead_leylines:chests/verdant_lore` | [Datapacks and forced resource packs](../pack/datapacks.md) |
-| Vibranium & Adamantium | `marvel:vibranium_ingot`, `marvel:adamantium_ingot` | [Quests](../pack/quests.md) |
 | Warm Tablet | `kubejs:lore_tablet_crucible` | [Quests](../pack/quests.md) |
 | Warm Tablet | `kubejs:lore_tablet_crucible` | [KubeJS scripts](../pack/kubejs-scripts.md) |
-| Water-Stained Datapad | `kubejs:lore_datapad_bastion` | [KubeJS scripts](../pack/kubejs-scripts.md) |
 | Water-Stained Datapad | `kubejs:lore_datapad_bastion` | [Quests](../pack/quests.md) |
+| Water-Stained Datapad | `kubejs:lore_datapad_bastion` | [KubeJS scripts](../pack/kubejs-scripts.md) |
+| Weather in Orange (optional) | advancement `theoreticalsciences:titan_arrival` | [Quests](../pack/quests.md) |
+| What Falls Forever | `armageddon_mod:wanderers_fallen_shard`, advancement `armageddon_mod:the_voiderite_keeper` | [Quests](../pack/quests.md) |
+| Where the Fault Runs | `kubejs:fracture_seal_diamond`, `kubejs:fracture_seal_netherite`, `kubejs:fracture_seal_elvenite` | [Quests](../pack/quests.md) |
 | Wither, Warden, Elder Guardian | `armageddon_mod:{wither_lore_swroll,warden_lore_scroll,elder_guardian_lore_scroll}` | [Armageddon](../entries/armageddon.md) |
-| You Are Here | `checkmark` | [Quests](../pack/quests.md) |
 | Zenith Zoranth | `armageddon_mod:zoranth_newborn_of_the_zenith_lore_scroll` | [Armageddon](../entries/armageddon.md) |
 | Zoranth | `armageddon_mod:zoranth_lore_scroll` | [Armageddon](../entries/armageddon.md) |
-| Zoranth, Netherite Keeper | advancement `armageddon_mod:the_netherite_keeper` | [Quests](../pack/quests.md) |
-| Zoranth, Newborn of Zenith | `armageddon_mod:the_sun_emblem`, advancement `armageddon_mod:the_sun_keeper` | [Quests](../pack/quests.md) |
+| Zoranth at Noon | `armageddon_mod:the_sun_emblem`, advancement `armageddon_mod:the_sun_keeper` | [Quests](../pack/quests.md) |

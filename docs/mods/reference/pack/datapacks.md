@@ -33,6 +33,7 @@ The pack's own data and assets under `pack/global_packs/`. [Global Packs](../ent
 | Folder in `required_resources/` | Effect |
 |---|---|
 | `lead-leylines-armageddon-models` | Replacement models and animations for Arion and Zoranth |
+| `lead-leylines-menu` | Art for the title, loading, and pause screens, and steel buttons in every menu. [Configs](configs.md) has the layouts |
 | `lead-leylines-guidebook-fixes` | Repairs 7 broken guidebook pages in five mods |
 | `lead-leylines-item-atlas-fixes` | Adds missing item textures for Simply Swords, MmmMmmMmmMmm, and Superb Warfare |
 
@@ -60,6 +61,10 @@ Eight characters stand in Bastion Zero. They cannot be killed or moved. Each one
 
 | Stage | ID | Who has new pages |
 |---|---|---|
+| Bell rung | `lead_leylines:watch_bell` | Vance, Maren Tull, Pell. Three knocks, and Maren remembers holding boats for them |
+| Iron Colossus dead | `armageddon_mod:the_iron_keeper` | Vance, Lyra, Kael, Maren Tull, Oren Vash, Pell. Its flower may have been a sign for people to follow |
+| Goblin Lord dead | `armageddon_mod:the_gold_keeper` | Vance, Kael, Solis, Ilse Varn, Pell. The coin with no hole, and Ilse's survey sheets |
+| Tide gauge read | `lead_leylines:watch_tide` | Maren Tull. The smallest hand has learned to copy yours |
 | Eldorath dead | `lead_leylines:collision_1_nether` | All eight. Everyone noticed the same moment |
 | Ender Dragon dead | `lead_leylines:collision_2_orbital` | All but Maren Tull and Oren Vash. A light blinks in the sky; Solis decodes it as his own intake form |
 | Anchor failed | `lead_leylines:act1_anchor_failed` | All eight. Grief, and doubt about what they were fixing |
@@ -114,7 +119,7 @@ Apotheosis world tiers normally need gear and a kill. The pack adds a Keeper to 
 | Summit | `apotheosis:progression/summit` | Rare or better | Wither | Elvenite Paladin |
 | Pinnacle | `apotheosis:progression/pinnacle` | Epic or better | Ender Dragon | The Anchor's failure |
 
-The five story advancements (`lead_leylines:act1_anchor_failed`, `lead_leylines:act2_sovereigns_crown`, `lead_leylines:act3_omniversal_victory`, `lead_leylines:collision_1_nether`, `lead_leylines:collision_2_orbital`) have no display and can only be granted by a gateway, command, or script.
+The three watch advancements (`lead_leylines:watch_bell`, `lead_leylines:watch_spanner`, `lead_leylines:watch_tide`) come from the hub's stations. The five story advancements (`lead_leylines:act1_anchor_failed`, `lead_leylines:act2_sovereigns_crown`, `lead_leylines:act3_omniversal_victory`, `lead_leylines:collision_1_nether`, `lead_leylines:collision_2_orbital`) have no display and can only be granted by a gateway, command, or script. The watch ones work the same way.
 
 ## Resources, machines and logistics
 
