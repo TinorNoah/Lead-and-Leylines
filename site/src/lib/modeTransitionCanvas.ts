@@ -96,7 +96,7 @@ export function playCanvasModeTransition(
       vx: (((i * 37) % 10) - 5) * 14,
       vy: (((i * 53) % 10) - 5) * 14,
       size: 4 + (i % 4) * 2.5,
-      hue: i % 3 === 0 ? "#D4A537" : i % 3 === 1 ? "#A685FF" : "#4FE3C1",
+      hue: i % 3 === 0 ? "#D4A537" : i % 3 === 1 ? "#D3FFF0" : "#4FE3C1",
       angle: (i * 0.45) % (Math.PI * 2),
     };
   });
@@ -127,7 +127,7 @@ export function playCanvasModeTransition(
           ctx.save();
           ctx.beginPath();
           ctx.arc(originX, originY, radius, 0, Math.PI * 2);
-          ctx.strokeStyle = "#A685FF";
+          ctx.strokeStyle = "#A8F5E4";
           ctx.lineWidth = Math.max(2, 10 * (1 - p * 0.6));
           ctx.shadowColor = "#4FE3C1";
           ctx.shadowBlur = 18;
@@ -135,7 +135,7 @@ export function playCanvasModeTransition(
           ctx.stroke();
 
           ctx.font = '600 11px "SGA-Subset", monospace';
-          ctx.fillStyle = "#ECE8FF";
+          ctx.fillStyle = "#FFD27A";
           ctx.textAlign = "center";
           ctx.textBaseline = "middle";
           const runeCount = 16;
@@ -230,23 +230,4 @@ export function playCanvasModeTransition(
     activeAnim?.pause();
     ctx.clearRect(0, 0, width, height);
   };
-}
-
-/** Compatibility wrapper used by /motion-lab and /design-lab previews. */
-export function playModeSwitchAnimation(
-  stageEl: HTMLElement,
-  to: DualityMode,
-  options: {
-    reducedMotion?: boolean;
-    onMidpoint?: () => void;
-    onComplete?: () => void;
-  } = {},
-): () => void {
-  const canvas = stageEl.querySelector<HTMLCanvasElement>("[data-mt-canvas]");
-  if (!canvas) {
-    options.onMidpoint?.();
-    options.onComplete?.();
-    return () => {};
-  }
-  return playCanvasModeTransition(canvas, to, options);
 }

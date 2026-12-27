@@ -12,8 +12,10 @@ function loadFloatingUi() {
   return floatingUiPromise;
 }
 
-import type { HoverTriggerKind } from "@/components/cards/types";
+import { ModIcon } from "@/components/ModIcon";
 import type { EnrichedMod } from "@/lib/types";
+
+type HoverTriggerKind = "hover" | "focus" | "touch";
 
 export type TooltipAnchor = {
   mod: EnrichedMod;
@@ -21,14 +23,8 @@ export type TooltipAnchor = {
   kind: HoverTriggerKind;
 };
 
-const SIDE_RARITY_COLOR: Record<string, string> = {
-  both: "#55ff55",
-  client: "#55ffff",
-  server: "#ffaa00",
-};
-
-const SIDE_DETAIL_LABEL: Record<string, string> = {
-  both: "Client + Server",
+const SIDE_TEXT: Record<string, string> = {
+  both: "Goes on client and server",
   client: "Client only",
   server: "Server only",
 };
@@ -195,8 +191,11 @@ export function MinecraftTooltip({
   if (!anchor || typeof document === "undefined") return null;
 
   const { mod } = anchor;
-  const rarityColor = SIDE_RARITY_COLOR[mod.side] ?? "#55ff55";
-  const counts = getCounts?.(mod.file) ?? { upstream: 0, downstream: 0 };
+  const { upstream, downstream } = getCounts?.(mod.file) ?? { upstream: 0, downstream: 0 };
+  const links = [
+    upstream ? `needs ${upstream} ${upstream === 1 ? "mod" : "mods"}` : "",
+    downstream ? `needed by ${downstream}` : "",
+  ].filter(Boolean);
 
   return createPortal(
     <div
@@ -207,41 +206,16 @@ export function MinecraftTooltip({
         top: coords ? `${coords.y}px` : "-9999px",
         opacity: coords ? 1 : 0,
       }}
-      className="mc-tooltip pointer-events-none fixed z-[75] w-[272px] max-w-[calc(100vw-24px)] rounded-[2px] px-3 py-2.5 text-left transition-opacity duration-100"
+      className="tip tip-mod"
     >
-      <div
-        className="font-mono text-sm font-semibold leading-snug tracking-tight"
-        style={{ color: rarityColor }}
-      >
-        {mod.name}
-      </div>
-
-      <dl className="mt-2 space-y-1 border-t border-white/15 pt-1.5 font-mono text-xs opacity-90">
-        <div className="flex items-center justify-between gap-2">
-          <dt className="opacity-70">Loader side</dt>
-          <dd>{SIDE_DETAIL_LABEL[mod.side] ?? mod.side}</dd>
-        </div>
-        <div className="flex items-center justify-between gap-2">
-          <dt className="opacity-70">Group</dt>
-          <dd className="truncate">{mod.group}</dd>
-        </div>
-        <div className="flex items-center justify-between gap-2">
-          <dt className="opacity-70">Dependencies</dt>
-          <dd>
-            {counts.upstream} req · {counts.downstream} dep
-          </dd>
-        </div>
-        <div className="flex items-center justify-between gap-2">
-          <dt className="opacity-70">Source</dt>
-          <dd className="capitalize">{mod.source}</dd>
-        </div>
-      </dl>
-
-      <div className="mt-2 border-t border-white/15 pt-1.5 font-mono text-xs">
-        <span className="block truncate opacity-90">{mod.filename}</span>
-        <span className="mc-tooltip-accent">
-          {anchor.kind === "touch" ? "Tap card to open details" : "Click or press Enter to inspect"}
-        </span>
+      <span className="slot">
+        <ModIcon name={mod.name} iconUrl={mod.iconUrl} category={mod.category} size={40} decorative />
+      </span>
+      <div>
+        <b>{mod.name}</b>
+        <p>{SIDE_TEXT[mod.side] ?? mod.side}</p>
+        {links.length ? <p className="tip-links">{links.join(", ")}</p> : null}
+        <p className="tip-from">{mod.category_title}</p>
       </div>
     </div>,
     document.body,

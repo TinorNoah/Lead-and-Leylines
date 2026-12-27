@@ -150,16 +150,16 @@ StartupEvents.registry('item', event => {
 
   // --- Collectible Lore Items ---
   const loreItems = [
-    ['lore_datapad_bastion', 'Lore Datapad #01: Bastion Zero', 'Right-click to read Commander Vance\'s arrival log.'],
-    ['lore_datapad_keepers', 'Lore Datapad #02: The Twelve Seals', 'Right-click to read Warden Kael\'s Keeper briefing.'],
-    ['lore_tablet_verdant', 'Leyline Tablet #03: The Verdant Veil', 'Right-click to read Archivist Lyra\'s Twilight notes.'],
-    ['lore_tablet_crucible', 'Leyline Tablet #04: The Scorched Crucible', 'Right-click to read the Infernal Forge inscription.'],
-    ['lore_datapad_chromatic', 'Lore Datapad #05: The Chromatic Bleed', 'Right-click to read Dr. Aris Solis\'s Otherside report.'],
-    ['lore_datapad_failure', 'Emergency Log #06: Anchor Collapse', 'Right-click to read the Act II revelation transcript.'],
-    ['lore_tablet_dominion', 'Leyline Tablet #07: Crown of Dominion', 'Right-click to read the Twelve Fracture Seals codex.'],
-    ['lore_datapad_ark', 'Project Chronos #08: Orbital Ark', 'Right-click to read the Act III Ark blueprint log.'],
+    ['lore_datapad_bastion', 'Water-Stained Datapad', 'The battery is dead. It works anyway.'],
+    ['lore_datapad_keepers', 'Datapad in a Ration Tin', 'Somebody wanted this kept dry.'],
+    ['lore_tablet_verdant', 'Tablet with a Pressed Leaf', 'The leaf is still green.'],
+    ['lore_tablet_crucible', 'Warm Tablet', 'It has been warm for a very long time.'],
+    ['lore_datapad_chromatic', 'Datapad with a Cracked Lens', 'It hums if you hold it near the ground.'],
+    ['lore_datapad_failure', 'Datapad, Handled Too Often', 'The screen is worn in one place.'],
+    ['lore_tablet_dominion', 'Thumb-Worn Tablet', 'Lighter than it ought to be.'],
+    ['lore_datapad_ark', 'Bundle of Workshop Notes', 'Smells of coffee and solder.'],
   ]
   for (const [id, name, desc] of loreItems) {
-    registerItem(id, name, 'uncommon', true, 1, [Text.aqua(desc)])
+    registerItem(id, name, 'uncommon', true, 1, [Text.gray(desc).italic(), Text.darkGray('Right-click to read')])
   }
 })

@@ -1,48 +1,24 @@
 "use client";
 
 import dynamic from "next/dynamic";
-import { Command as CommandIcon, LayoutGrid, List, Rows3, Search, Shuffle, SlidersHorizontal, X } from "lucide-react";
+import { useSearchParams } from "next/navigation";
+import { Search, SlidersHorizontal, X } from "lucide-react";
 import { useCallback, useEffect, useMemo, useRef, useState, useSyncExternalStore } from "react";
+import { flushSync } from "react-dom";
 
-import { EnchantedText } from "@/components/EnchantedText";
-import { FeaturedShowcaseRow } from "@/components/FeaturedShowcaseRow";
 import { FilterSidebar } from "@/components/FilterSidebar";
-import { LeylineGraphHero } from "@/components/LeylineGraphHero";
 import { MinecraftTooltip, useMinecraftTooltip } from "@/components/MinecraftTooltip";
-import type { CardDensity } from "@/components/ModCard";
 import type { ModConnections } from "@/components/ModDetailDrawer";
-import {
-  VirtualizedModGrid,
-  type DensityScrollAnchor,
-  type GroupedSection,
-} from "@/components/VirtualizedModGrid";
-import { Button } from "@/components/ui/button";
-import { Input } from "@/components/ui/input";
-import { getModeContent } from "@/content/modes";
+import { CategorySky } from "@/components/mods/CategorySky";
+import { Islet } from "@/components/mods/Islet";
+import { VirtualizedModGrid, type GroupedSection } from "@/components/VirtualizedModGrid";
 import { triggerEasterEgg } from "@/lib/easterEggs";
-import { buildModCardMetaMap, FEATURED_PILLAR_FILES } from "@/lib/modMeta";
-import {
-  useIsApplePlatform,
-  useMediaQuery,
-  useModePreference,
-  useReducedMotionPreference,
-} from "@/lib/preferences";
+import { parseDependencyEdges } from "@/lib/dependencies";
+import { buildModCardMetaMap, treeOf } from "@/lib/modMeta";
+import { useMediaQuery, useModePreference } from "@/lib/preferences";
 import { buildSearchIndex, queryMods, type SortMode } from "@/lib/search";
+import { categoryLinks } from "@/lib/skyLayout";
 import type { CategorySummary, EnrichedMod } from "@/lib/types";
-import { cn } from "@/lib/utils";
-
-const CategoryCarousel = dynamic(
-  () => import("@/components/CategoryCarousel").then((m) => m.CategoryCarousel),
-  {
-    ssr: false,
-    loading: () => (
-      <section className="mode-card mt-4 overflow-hidden border border-rule bg-surface/85" aria-hidden="true">
-        <div className="h-[45px] border-b border-rule" />
-        <div className="h-[214px] sm:h-[228px]" />
-      </section>
-    ),
-  },
-);
 
 const ModDetailDrawer = dynamic(
   () => import("@/components/ModDetailDrawer").then((m) => m.ModDetailDrawer),
@@ -69,13 +45,13 @@ const ReleaseTimeline = dynamic(
   { ssr: false },
 );
 
-const EasterEggOverlay = dynamic(
-  () => import("@/components/EasterEggOverlay").then((m) => m.EasterEggOverlay),
-  { ssr: false },
+const LinksView = dynamic(
+  () => import("@/components/mods/LinksView").then((m) => m.LinksView),
+  { ssr: false, loading: () => <div className="lv" /> },
 );
 
-const PullAModWidget = dynamic(
-  () => import("@/components/PullAModWidget").then((m) => m.PullAModWidget),
+const EasterEggOverlay = dynamic(
+  () => import("@/components/EasterEggOverlay").then((m) => m.EasterEggOverlay),
   { ssr: false },
 );
 
@@ -87,6 +63,7 @@ export type InitialQueryParams = {
   view?: string | null;
   sort?: string | null;
   mod?: string | null;
+  from?: string | null;
 };
 
 type Props = {
@@ -98,7 +75,7 @@ type Props = {
   initialQueryParams?: InitialQueryParams;
 };
 
-type ViewMode = "cards" | "list" | "grouped";
+type ViewMode = "cards" | "list" | "grouped" | "map";
 
 const URL_SYNC_DEBOUNCE_MS = 150;
 
@@ -111,10 +88,18 @@ function parseList(value: string | null): string[] {
 }
 
 function parseViewOrNull(value: string | null): ViewMode | null {
-  if (value === "list" || value === "grouped" || value === "cards") {
+  if (value === "list" || value === "grouped" || value === "cards" || value === "map") {
     return value;
   }
   return null;
+}
+
+function countTags(mods: EnrichedMod[]): Array<[string, number]> {
+  const counts = new Map<string, number>();
+  for (const mod of mods) {
+    for (const tag of mod.manual_tags) counts.set(tag, (counts.get(tag) ?? 0) + 1);
+  }
+  return [...counts].sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0]));
 }
 
 function subscribeViewPref(callback: () => void): () => void {
@@ -138,34 +123,6 @@ function getServerViewPrefSnapshot(): ViewMode | null {
   return null;
 }
 
-function parseDensityOrNull(value: string | null): CardDensity | null {
-  if (value === "compact" || value === "comfortable") {
-    return value;
-  }
-  return null;
-}
-
-function subscribeDensityPref(callback: () => void): () => void {
-  window.addEventListener("storage", callback);
-  window.addEventListener("ll-density-change", callback);
-  return () => {
-    window.removeEventListener("storage", callback);
-    window.removeEventListener("ll-density-change", callback);
-  };
-}
-
-function getDensityPrefSnapshot(): CardDensity | null {
-  try {
-    return parseDensityOrNull(localStorage.getItem("ll-density"));
-  } catch {
-    return null;
-  }
-}
-
-function getServerDensityPrefSnapshot(): CardDensity | null {
-  return null;
-}
-
 function parseSort(value: string | null): SortMode {
   if (value === "name" || value === "category" || value === "side" || value === "featured") {
     return value;
@@ -181,6 +138,8 @@ function buildNextUrl(fields: {
   view: ViewMode;
   sort: SortMode;
   selectedModFile: string;
+  /** The mod whose tree the Links view shows. */
+  from: string;
 }): string {
   const params = new URLSearchParams();
   const trimmed = fields.query.trim();
@@ -190,6 +149,7 @@ function buildNextUrl(fields: {
   if (fields.selectedTags.length > 0) params.set("tags", fields.selectedTags.join(","));
   if (fields.view !== "cards") params.set("view", fields.view);
   if (fields.sort !== "featured") params.set("sort", fields.sort);
+  if (fields.from && fields.view === "map") params.set("from", fields.from);
   if (fields.selectedModFile) params.set("mod", fields.selectedModFile);
 
   const qs = params.toString();
@@ -220,13 +180,6 @@ export function CatalogBrowser({
   );
   const view: ViewMode = explicitView ?? savedView ?? "cards";
 
-  const savedDensity = useSyncExternalStore(
-    subscribeDensityPref,
-    getDensityPrefSnapshot,
-    getServerDensityPrefSnapshot,
-  );
-  const density: CardDensity = savedDensity ?? "comfortable";
-
   const [sort, setSort] = useState<SortMode>(() => parseSort(initialQueryParams?.sort ?? null));
   const [selectedModFile, setSelectedModFile] = useState(
     () => initialQueryParams?.mod ?? "",
@@ -237,7 +190,6 @@ export function CatalogBrowser({
     return match ? [match] : [];
   });
 
-  const [tagQuery, setTagQuery] = useState("");
   const [mobileFiltersOpen, setMobileFiltersOpen] = useState(false);
   const [paletteMounted, setPaletteMounted] = useState(false);
   const [paletteOpen, setPaletteOpen] = useState(false);
@@ -251,13 +203,6 @@ export function CatalogBrowser({
   } | null>(null);
   const [drawerReturnFocusEl, setDrawerReturnFocusEl] = useState<HTMLElement | null>(null);
 
-  const scrollAnchorRef = useRef<DensityScrollAnchor | null>(null);
-
-  const openCommandPalette = useCallback(() => {
-    setPaletteMounted(true);
-    setPaletteOpen(true);
-  }, []);
-
   const openTimeline = useCallback(() => {
     setTimelineMounted(true);
     setTimelineOpen(true);
@@ -270,86 +215,137 @@ export function CatalogBrowser({
   }, [openTimeline]);
 
   const searchRef = useRef<HTMLInputElement>(null);
-  const toolbarRef = useRef<HTMLDivElement>(null);
-
+  const toolsRef = useRef<HTMLDivElement>(null);
+  const resultsRef = useRef<HTMLElement>(null);
+  const filtersButtonRef = useRef<HTMLButtonElement>(null);
+  /** The address this page last wrote or read, so a change made by a link or Back stands out. */
+  const lastUrl = useRef("");
+  /** Search has scrolled off the top, so offer a way back to it. */
+  const [searchGone, setSearchGone] = useState(false);
+  useEffect(() => {
+    const observer = new IntersectionObserver(([entry]) =>
+      setSearchGone(!entry!.isIntersecting && entry!.boundingClientRect.top < 0),
+    );
+    observer.observe(toolsRef.current!);
+    return () => observer.disconnect();
+  }, []);
+  const filterKey = JSON.stringify([query, selectedCategory, selectedSide, selectedTags, sort]);
+  const settledKey = useRef(filterKey);
+  // A tree is picked for one search; the next search starts from its own best match.
+  const [tree, setTree] = useState({ from: initialQueryParams?.from ?? "", focus: "", key: filterKey });
   const [mode] = useModePreference();
-  const [, , reducedMotion] = useReducedMotionPreference();
-  const isApple = useIsApplePlatform();
-  const copy = getModeContent(mode).modsPage;
+
   const isFinePointer = useMediaQuery("(hover: hover) and (pointer: fine)", false);
-  const interactiveMotion = !reducedMotion;
-  const { tooltipAnchor, scheduleTooltip, hideTooltip } = useMinecraftTooltip(
-    isFinePointer && interactiveMotion,
-  );
-  const prefetchedDrawerRef = useRef(false);
-  const handleCardHoverStart = useCallback(
-    (mod: EnrichedMod, el: HTMLElement | null, kind?: import("@/components/cards/types").HoverTriggerKind) => {
-      if (!prefetchedDrawerRef.current) {
-        prefetchedDrawerRef.current = true;
-        void import("@/components/ModDetailDrawer");
-        void import("@/lib/anime");
-      }
-      scheduleTooltip(mod, el, kind);
-    },
-    [scheduleTooltip],
-  );
+  const { tooltipAnchor, scheduleTooltip, hideTooltip } = useMinecraftTooltip(isFinePointer);
+  const prefetchSheet = useCallback(() => void import("@/components/ModDetailDrawer"), []);
 
   const modByFile = useMemo(() => new Map(mods.map((m) => [m.file, m])), [mods]);
-  const [pullOpen, setPullOpen] = useState(false);
   const cardMetaMap = useMemo(() => buildModCardMetaMap(mods), [mods]);
-  const downstreamMap = useMemo(() => {
-    const map = new Map<string, string[]>();
-    for (const [id, m] of cardMetaMap.entries()) {
-      map.set(id, [...m.dependents]);
-    }
-    return map;
-  }, [cardMetaMap]);
+  const from = tree.key === filterKey && cardMetaMap.get(tree.from)?.dependents.length ? tree.from : "";
   const downstreamCountMap = useMemo(() => {
     const counts = new Map<string, number>();
     for (const [id, m] of cardMetaMap.entries()) {
-      counts.set(id, m.dependentCount);
+      counts.set(id, m.dependents.length);
     }
     return counts;
   }, [cardMetaMap]);
-  const totalEdgesCount = useMemo(() => {
-    let total = 0;
-    for (const m of cardMetaMap.values()) total += m.dependencyCount;
-    return total;
-  }, [cardMetaMap]);
+  const categoryTotals = useMemo(() => {
+    const totals = new Map<string, number>();
+    for (const mod of mods) totals.set(mod.category, (totals.get(mod.category) ?? 0) + 1);
+    return totals;
+  }, [mods]);
+  const islands = useMemo(
+    () => categories.map(({ slug }) => ({ slug, count: categoryTotals.get(slug) ?? 0 })),
+    [categories, categoryTotals],
+  );
+  const skyLinks = useMemo(
+    () => categoryLinks(parseDependencyEdges(mods), (file) => modByFile.get(file)?.category),
+    [mods, modByFile],
+  );
+  const linkData = useMemo(() => ({ mods: modByFile, links: cardMetaMap }), [modByFile, cardMetaMap]);
   const searchIndex = useMemo(
     () => buildSearchIndex(mods, downstreamCountMap),
     [mods, downstreamCountMap],
   );
 
-  // Sync state when navigating Back/Forward in browser history.
+  // New filters while far down the page: go back up to the first result.
   useEffect(() => {
-    function onPopState() {
-      const params = new URLSearchParams(window.location.search);
-      const nextModFile = params.get("mod") ?? "";
-      setQuery(params.get("q") ?? "");
-      setSelectedCategory(params.get("category") ?? "");
-      setSelectedSide(params.get("side") ?? "");
-      setSelectedTags(parseList(params.get("tags")));
-      setExplicitView(parseViewOrNull(params.get("view")));
-      setSort(parseSort(params.get("sort")));
-      setSelectedModFile(nextModFile);
-      if (!nextModFile) {
-        setDrawerTrail([]);
-        setDrawerOriginRect(null);
-      } else {
-        const match = modByFile.get(nextModFile);
-        if (match) {
-          setDrawerTrail((prev) =>
-            prev.some((m) => m.file === nextModFile)
-              ? prev.slice(0, prev.findIndex((m) => m.file === nextModFile) + 1)
-              : [match],
-          );
-        }
-      }
+    if (filterKey === settledKey.current) return;
+    settledKey.current = filterKey;
+    const results = resultsRef.current;
+    if (results && results.getBoundingClientRect().top < parseFloat(getComputedStyle(results).scrollMarginTop) - 1) {
+      results.scrollIntoView({ behavior: "instant" });
     }
-    window.addEventListener("popstate", onPopState);
-    return () => window.removeEventListener("popstate", onPopState);
+  }, [filterKey]);
+
+  const readUrl = useCallback(() => {
+    lastUrl.current = `${window.location.pathname}${window.location.search}`;
+    const params = new URLSearchParams(window.location.search);
+    const next = {
+      q: params.get("q") ?? "",
+      category: params.get("category") ?? "",
+      side: params.get("side") ?? "",
+      tags: parseList(params.get("tags")),
+      sort: parseSort(params.get("sort")),
+      mod: params.get("mod") ?? "",
+    };
+    settledKey.current = JSON.stringify([next.q, next.category, next.side, next.tags, next.sort]);
+    const from = params.get("from") ?? "";
+    setTree((prev) => ({ from, focus: prev.from === from && prev.key === settledKey.current ? prev.focus : "", key: settledKey.current }));
+    setQuery(next.q);
+    setSelectedCategory(next.category);
+    setSelectedSide(next.side);
+    setSelectedTags(next.tags);
+    setExplicitView(parseViewOrNull(params.get("view")));
+    setSort(next.sort);
+    setSelectedModFile(next.mod);
+    const match = modByFile.get(next.mod);
+    if (!match) {
+      setDrawerTrail([]);
+      setDrawerOriginRect(null);
+    } else {
+      setDrawerTrail((prev) => {
+        const at = prev.findIndex((m) => m.file === next.mod);
+        return at >= 0 ? prev.slice(0, at + 1) : [match];
+      });
+    }
   }, [modByFile]);
+
+  // The address can change without us: Back and Forward, or a link to /mods while already here.
+  const searchString = useSearchParams().toString();
+  useEffect(() => {
+    if (`${window.location.pathname}${window.location.search}` !== lastUrl.current) readUrl();
+  }, [searchString, readUrl]);
+  useEffect(() => {
+    window.addEventListener("popstate", readUrl);
+    return () => window.removeEventListener("popstate", readUrl);
+  }, [readUrl]);
+
+  const writeUrl = useCallback(
+    (modFile: string, how: "pushState" | "replaceState", nextFrom = from) => {
+      const nextUrl = buildNextUrl({
+        query,
+        selectedCategory,
+        selectedSide,
+        selectedTags,
+        view,
+        sort,
+        selectedModFile: modFile,
+        from: nextFrom,
+      });
+      if (`${window.location.pathname}${window.location.search}` === nextUrl) return;
+      lastUrl.current = nextUrl;
+      // Marks the entry a sheet was opened on, so closing it can go back instead of leaving a dead step.
+      const sheet = how === "pushState" ? Boolean(modFile) : Boolean(window.history.state?.sheet);
+      window.history[how]({ sheet }, "", nextUrl);
+    },
+    [query, selectedCategory, selectedSide, selectedTags, view, sort, from],
+  );
+
+  const goToSearch = useCallback(() => {
+    toolsRef.current?.scrollIntoView({ behavior: "instant" });
+    searchRef.current?.focus({ preventScroll: true });
+  }, []);
 
   // Keyboard shortcuts: Cmd/Ctrl+K toggles command palette; '/' focuses inline search.
   useEffect(() => {
@@ -370,32 +366,19 @@ export function CatalogBrowser({
             target.isContentEditable);
         if (!isTyping) {
           event.preventDefault();
-          searchRef.current?.focus();
+          goToSearch();
         }
       }
     }
     window.addEventListener("keydown", onKeyDown);
     return () => window.removeEventListener("keydown", onKeyDown);
-  }, []);
+  }, [goToSearch]);
 
-  // Debounced URL sync for search/filters via replaceState (preserves ?mod=).
+  // Keep the address in step with the filters, a moment after typing stops.
   useEffect(() => {
-    const handle = window.setTimeout(() => {
-      const nextUrl = buildNextUrl({
-        query,
-        selectedCategory,
-        selectedSide,
-        selectedTags,
-        view,
-        sort,
-        selectedModFile,
-      });
-      if (`${window.location.pathname}${window.location.search}` !== nextUrl) {
-        window.history.replaceState(null, "", nextUrl);
-      }
-    }, URL_SYNC_DEBOUNCE_MS);
+    const handle = window.setTimeout(() => writeUrl(selectedModFile, "replaceState"), URL_SYNC_DEBOUNCE_MS);
     return () => window.clearTimeout(handle);
-  }, [query, selectedCategory, selectedSide, selectedTags, view, sort, selectedModFile]);
+  }, [writeUrl, selectedModFile]);
 
   const queryResult = useMemo(
     () =>
@@ -411,15 +394,11 @@ export function CatalogBrowser({
 
   const filtered = queryResult.mods;
 
+  const allTagCounts = useMemo(() => countTags(mods), [mods]);
   const tagCounts = useMemo(() => {
-    const counts = new Map<string, number>();
-    for (const mod of mods) {
-      for (const tag of mod.manual_tags) {
-        counts.set(tag, (counts.get(tag) || 0) + 1);
-      }
-    }
-    return [...counts.entries()].sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0]));
-  }, [mods]);
+    const live = new Map(countTags(filtered));
+    return allTagCounts.map(([tag]): [string, number] => [tag, live.get(tag) ?? 0]);
+  }, [allTagCounts, filtered]);
 
   const grouped: GroupedSection[] = useMemo(() => {
     if (view !== "grouped") return [];
@@ -472,36 +451,21 @@ export function CatalogBrowser({
     (file: string) => {
       const meta = cardMetaMap.get(file);
       return {
-        upstream: meta?.dependencyCount ?? 0,
-        downstream: meta?.dependentCount ?? 0,
+        upstream: meta?.dependsOn.length ?? 0,
+        downstream: meta?.dependents.length ?? 0,
       };
     },
     [cardMetaMap],
   );
+
+  // A row can vanish from under the pointer without the pointer ever leaving it.
+  useEffect(() => hideTooltip(), [filtered, hideTooltip]);
 
   const toggleTag = useCallback((tag: string) => {
     setSelectedTags((prev) =>
       prev.includes(tag) ? prev.filter((item) => item !== tag) : [...prev, tag],
     );
   }, []);
-
-  const pushModUrl = useCallback(
-    (modFile: string) => {
-      const nextUrl = buildNextUrl({
-        query,
-        selectedCategory,
-        selectedSide,
-        selectedTags,
-        view,
-        sort,
-        selectedModFile: modFile,
-      });
-      if (`${window.location.pathname}${window.location.search}` !== nextUrl) {
-        window.history.pushState(null, "", nextUrl);
-      }
-    },
-    [query, selectedCategory, selectedSide, selectedTags, view, sort],
-  );
 
   const openMod = useCallback(
     (
@@ -532,28 +496,20 @@ export function CatalogBrowser({
           : null,
       );
       setSelectedModFile(mod.file);
-      pushModUrl(mod.file);
+      // One history entry for the whole sheet: Back closes it, however many mods were looked at.
+      if (!inDrawer) {
+        writeUrl("", "replaceState");
+        writeUrl(mod.file, "pushState");
+      }
     },
-    [hideTooltip, pushModUrl],
+    [hideTooltip, writeUrl],
   );
 
   const closeDrawer = useCallback(() => {
     setSelectedModFile("");
     setDrawerOriginRect(null);
     setDrawerTrail([]);
-    const nextUrl = buildNextUrl({
-      query,
-      selectedCategory,
-      selectedSide,
-      selectedTags,
-      view,
-      sort,
-      selectedModFile: "",
-    });
-    if (`${window.location.pathname}${window.location.search}` !== nextUrl) {
-      window.history.replaceState(null, "", nextUrl);
-    }
-  }, [query, selectedCategory, selectedSide, selectedTags, view, sort]);
+  }, []);
 
   const handleViewChange = useCallback(
     (next: ViewMode) => {
@@ -569,67 +525,62 @@ export function CatalogBrowser({
     [hideTooltip],
   );
 
-  const handleDensityChange = useCallback(
-    (next: CardDensity) => {
-      hideTooltip();
-      if (next !== density) {
-        const toolbarBottom = toolbarRef.current?.getBoundingClientRect().bottom ?? 0;
-        const cards = Array.from(
-          document.querySelectorAll<HTMLElement>("[data-mod-file]"),
-        );
-        const anchorCard = cards.find((el) => {
-          const r = el.getBoundingClientRect();
-          return r.bottom > toolbarBottom + 4;
-        });
-        if (anchorCard?.dataset.modFile) {
-          scrollAnchorRef.current = {
-            file: anchorCard.dataset.modFile,
-            topOffset: anchorCard.getBoundingClientRect().top,
-          };
-        }
-      }
-      try {
-        localStorage.setItem("ll-density", next);
-        window.dispatchEvent(new Event("ll-density-change"));
-      } catch {
-        // Ignore storage errors.
-      }
-    },
-    [density, hideTooltip],
-  );
-
   const resetFilters = useCallback(() => {
     setQuery("");
-    setTagQuery("");
     setSelectedCategory("");
     setSelectedSide("");
     setSelectedTags([]);
   }, []);
 
-  const activeCategoryTitle = useMemo(
-    () => categories.find((c) => c.slug === selectedCategory)?.title ?? selectedCategory,
-    [categories, selectedCategory],
-  );
+  /** From an open mod to its place on a tree: its own, or the one of the biggest mod it needs. */
+  const showLinks = (mod: EnrichedMod) => {
+    const main = treeOf(mod, modByFile, cardMetaMap)!.file;
+    closeDrawer();
+    resetFilters();
+    // Not a choice of view to remember, just a link followed.
+    setExplicitView("map");
+    setTree({ from: main, focus: main === mod.file ? "" : mod.file, key: JSON.stringify(["", "", "", [], sort]) });
+    window.setTimeout(() => {
+      resultsRef.current?.scrollIntoView({ behavior: "instant" });
+      resultsRef.current?.focus({ preventScroll: true });
+    });
+  };
 
-  const validCategorySlugs = useMemo(
-    () => new Set(categories.map((c) => c.slug)),
-    [categories],
-  );
+  /** For buttons that take themselves off the page: the keyboard goes on from the results. */
+  const thenResults = (clear: () => void) => {
+    clear();
+    resultsRef.current?.focus({ preventScroll: true });
+  };
 
-  const hasSearchQuery = query.trim().length > 0;
-  const activeFilterCount =
-    (selectedCategory ? 1 : 0) +
-    (selectedSide ? 1 : 0) +
-    selectedTags.length +
-    (hasSearchQuery ? 1 : 0);
-  const showFeaturedRail = activeFilterCount === 0 && view === "cards";
-  const gridMods = useMemo(
+  /** Fly to a category's island, or back up to all of them with an empty slug. */
+  const landOn = useCallback((slug: string) => {
+    flushSync(() => {
+      setSelectedCategory(slug);
+      if (slug) setQuery("");
+    });
+    window.scrollTo({ top: 0, behavior: "instant" });
+    if (slug) resultsRef.current?.focus({ preventScroll: true });
+  }, []);
+
+  const mainMods = useMemo(
     () =>
-      showFeaturedRail
-        ? filtered.filter((m) => !FEATURED_PILLAR_FILES.has(m.file))
-        : filtered,
-    [filtered, showFeaturedRail],
+      mods
+        .filter((mod) => mod.category === selectedCategory)
+        .sort((a, b) => (downstreamCountMap.get(b.file) ?? 0) - (downstreamCountMap.get(a.file) ?? 0))
+        .slice(0, 9),
+    [mods, selectedCategory, downstreamCountMap],
   );
+
+  const activeCategory = categories.find((c) => c.slug === selectedCategory);
+  const hasSearchQuery = query.trim().length > 0;
+  const chips = [
+    ...(activeCategory ? [{ label: activeCategory.title, clear: () => setSelectedCategory("") }] : []),
+    ...(selectedSide
+      ? [{ label: selectedSide === "both" ? "Client and server" : `${selectedSide === "client" ? "Client" : "Server"} only`, clear: () => setSelectedSide("") }]
+      : []),
+    ...selectedTags.map((tag) => ({ label: tag, clear: () => toggleTag(tag) })),
+    ...(hasSearchQuery ? [{ label: `“${query.trim()}”`, clear: () => setQuery("") }] : []),
+  ];
 
   const filterProps = {
     selectedSide,
@@ -637,540 +588,305 @@ export function CatalogBrowser({
     selectedTags,
     tagCounts,
     tagVocabulary,
-    tagQuery,
-    onTagQueryChange: setTagQuery,
     onSide: setSelectedSide,
     onToggleTag: toggleTag,
-    onClearTags: () => setSelectedTags([]),
+  };
+
+  const filtersOn = selectedTags.length + (selectedSide ? 1 : 0);
+  const digUpRandom = () => {
+    const mod = filtered[Math.floor(Math.random() * filtered.length)];
+    if (mod) openMod(mod);
+  };
+
+  const step = (delta: 1 | -1) => {
+    const next = selectedIndex >= 0 ? filtered[selectedIndex + delta] : undefined;
+    if (!next) return undefined;
+    return () => {
+      setDrawerTrail([next]);
+      setDrawerOriginRect(null);
+      setSelectedModFile(next.file);
+    };
   };
 
   return (
-      <div className="mx-auto w-full max-w-[1440px] px-4 pb-16 sm:px-6 lg:px-8">
-        <LeylineGraphHero
-          mods={mods}
-          modCount={mods.length}
-          edgeCount={totalEdgesCount}
-          categoryCount={categories.length}
-          onSelectMod={(mod) => openMod(mod, null)}
-          onJumpToIndex={() =>
-            toolbarRef.current?.scrollIntoView({
-              behavior: reducedMotion ? "auto" : "smooth",
-            })
-          }
-        />
+    <div className="mods">
+      <CategorySky
+        categories={categories}
+        totals={categoryTotals}
+        counts={queryResult.categoryCounts}
+        total={mods.length}
+        links={skyLinks}
+        selected={activeCategory?.slug ?? ""}
+        mainMods={mainMods}
+        covered={Boolean(selectedMod)}
+        onPick={landOn}
+        onOpenMod={openMod}
+        onHoverMod={(mod, el) => (mod ? scheduleTooltip(mod, el) : hideTooltip())}
+      />
 
-        <CategoryCarousel
-          categories={categories}
-          categoryCounts={queryResult.categoryCounts}
-          mods={mods}
-          downstream={downstreamMap}
-          totalModCount={mods.length}
-          selectedCategory={selectedCategory}
-          onSelectCategory={setSelectedCategory}
-        />
-
-        {/* Sticky single-row toolbar at >= 1024px */}
-        <div
-          ref={toolbarRef}
-          className="sticky top-0 z-20 -mx-4 mt-4 border-b border-rule bg-background/95 px-4 py-3 backdrop-blur-sm sm:-mx-6 sm:px-6 lg:-mx-8 lg:px-8"
-        >
-          <div className="flex flex-col gap-2 lg:flex-row lg:flex-nowrap lg:items-center lg:gap-2">
-            <form
-              className="relative min-w-0 flex-1"
-              onSubmit={(event) => {
-                event.preventDefault();
-                searchRef.current?.blur();
-              }}
-            >
-              <Search className="pointer-events-none absolute left-3 top-1/2 h-4 w-4 -translate-y-1/2 text-muted" />
-              <Input
+      <div className="mods-floor">
+        <div ref={toolsRef} className="mods-tools">
+          <form
+            role="search"
+            className="mods-search"
+            onSubmit={(event) => {
+              event.preventDefault();
+              searchRef.current?.blur();
+            }}
+          >
+            <i className="printer" data-busy={hasSearchQuery || undefined} aria-hidden />
+            <label>
+              <Search aria-hidden />
+              <input
                 ref={searchRef}
+                type="search"
                 value={query}
                 onChange={(event) => {
-                  const next = event.target.value;
-                  setQuery(next);
-                  if (next.trim().toLowerCase() === "/leyline") {
-                    triggerEasterEgg("reality-collision");
-                  }
+                  setQuery(event.target.value);
+                  if (event.target.value.trim().toLowerCase() === "/leyline") triggerEasterEgg("reality-collision");
                 }}
-                placeholder={copy.searchPlaceholder}
-                className="mode-control h-9 pl-9 pr-14 text-[13px] xl:h-10 xl:text-[14px]"
+                placeholder="Search mods"
+                aria-label="Search mods by name, tag or description"
                 autoComplete="off"
                 spellCheck={false}
               />
-              <div className="absolute right-2.5 top-1/2 flex -translate-y-1/2 items-center gap-1.5">
-                {query ? (
-                  <button
-                    type="button"
-                    aria-label="Clear search"
-                    onClick={() => {
-                      setQuery("");
-                      searchRef.current?.focus();
-                    }}
-                    className="rounded-sm p-1 text-muted hover:bg-surface-alt hover:text-foreground"
-                  >
-                    <X className="h-3.5 w-3.5" />
-                  </button>
-                ) : (
-                  <kbd className="hidden rounded-sm border border-rule bg-surface px-1.5 py-0.5 font-mono text-xs text-muted sm:inline">
-                    /
-                  </kbd>
-                )}
-              </div>
-            </form>
-
-            <div className="flex flex-wrap items-center justify-between gap-1.5 lg:flex-nowrap lg:justify-end">
-              {/* Desktop side filter pills */}
-              <div
-                role="group"
-                aria-label="Filter by mod side"
-                className="mode-control hidden shrink-0 items-center border border-rule bg-surface p-0.5 md:flex"
+              <kbd>/</kbd>
+            </label>
+            {query ? (
+              <button
+                type="button"
+                className="search-clear"
+                aria-label="Clear search"
+                onClick={() => {
+                  setQuery("");
+                  searchRef.current?.focus();
+                }}
               >
-                {(
-                  [
-                    ["", "All", queryResult.sideCounts.all],
-                    ["both", "Both", queryResult.sideCounts.both],
-                    ["client", "Client", queryResult.sideCounts.client],
-                    ["server", "Server", queryResult.sideCounts.server],
-                  ] as const
-                ).map(([value, label, count]) => {
-                  const active = selectedSide === value;
-                  const numericCount = count ?? 0;
-                  if (value !== "" && numericCount === 0 && !active) {
-                    return null;
-                  }
-                  return (
-                    <button
-                      key={label}
-                      type="button"
-                      aria-pressed={active}
-                      onClick={() => setSelectedSide(value)}
-                      className={cn(
-                        "mode-control inline-flex cursor-pointer items-center gap-1 px-2 py-1 text-[13px] font-medium transition-colors",
-                        active
-                          ? "bg-accent text-accent-contrast"
-                          : "text-muted hover:text-foreground",
-                      )}
-                    >
-                      <span>{label}</span>
-                      <span
-                        className={cn(
-                          "hidden font-mono text-xs tabular-nums xl:inline",
-                          active ? "opacity-90" : "opacity-85",
-                        )}
-                      >
-                        {numericCount}
-                      </span>
-                    </button>
-                  );
-                })}
+                <X aria-hidden />
+              </button>
+            ) : null}
+          </form>
+
+          <div role="group" aria-label="How to show the mods" className="tool-views">
+            {(
+              [
+                ["cards", "Cards"],
+                ["list", "List"],
+                ["grouped", "By category"],
+                ["map", "Links"],
+              ] as const
+            ).map(([key, label]) => (
+              <button key={key} type="button" aria-pressed={view === key} onClick={() => handleViewChange(key)}>
+                {label}
+              </button>
+            ))}
+          </div>
+        </div>
+
+        <aside aria-label="Filters" className="mods-aside">
+          <FilterSidebar {...filterProps} />
+        </aside>
+
+        <section ref={resultsRef} id="links" tabIndex={-1} aria-label="Mods" className="mods-main">
+          <div className="mods-status">
+            <span className="drums" aria-hidden>
+              {String(filtered.length)
+                .padStart(3, "0")
+                .split("")
+                .map((digit, i) => (
+                  <i key={i} style={{ "--d": Number(digit) } as React.CSSProperties} />
+                ))}
+            </span>
+            <p aria-live="polite">
+              <span className="count">{filtered.length === mods.length ? `All ${mods.length}` : filtered.length}</span>{" "}
+              {filtered.length === mods.length ? "mods" : `of ${mods.length} mods`}
+            </p>
+            {chips.length ? (
+              <div className="mods-chips">
+                {chips.map((chip) => (
+                  <button key={chip.label} type="button" className="tag" aria-label={`Remove filter ${chip.label}`} onClick={() => thenResults(chip.clear)}>
+                    {chip.label} <X aria-hidden />
+                  </button>
+                ))}
+                {chips.length > 1 ? (
+                  <button type="button" className="text-link" onClick={() => thenResults(resetFilters)}>
+                    Clear all
+                  </button>
+                ) : null}
               </div>
-
-              <div className="flex flex-wrap items-center gap-1.5 lg:flex-nowrap">
-                <label className="sr-only" htmlFor="sort-select">
-                  Sort mods
-                </label>
-                <select
-                  id="sort-select"
-                  value={hasSearchQuery ? "__best_match" : sort}
-                  onChange={(event) => {
-                    const nextVal = event.target.value;
-                    if (nextVal !== "__best_match") {
-                      setSort(nextVal as SortMode);
-                    }
-                  }}
-                  className="mode-control h-8 shrink-0 border border-rule bg-surface px-2 text-[13px] font-medium text-foreground outline-none focus:border-accent"
-                >
-                  {hasSearchQuery ? (
-                    <option value="__best_match">Sort: Best match</option>
-                  ) : null}
-                  <option value="featured">Sort: Featured</option>
-                  <option value="name">Sort: Name A–Z</option>
-                  <option value="category">Sort: Category</option>
-                  <option value="side">Sort: Side</option>
-                </select>
-
-                <Button
-                  type="button"
-                  variant="outline"
-                  size="sm"
-                  onClick={openCommandPalette}
-                  title={`Open command palette (${isApple ? "⌘K" : "Ctrl K"})`}
-                  className="hidden h-8 shrink-0 gap-1 px-2 font-mono text-xs [@media(hover:hover)]:inline-flex"
-                >
-                  {isApple ? (
-                    <>
-                      <CommandIcon className="h-3.5 w-3.5 text-accent-text" />
-                      <span>K</span>
-                    </>
-                  ) : (
-                    <span>Ctrl K</span>
-                  )}
-                </Button>
-
-                <Button
-                  type="button"
-                  variant="outline"
-                  size="sm"
-                  className="text-[13px] lg:hidden"
-                  onClick={() => setMobileFiltersOpen(true)}
-                >
-                  <SlidersHorizontal className="h-3.5 w-3.5" />
-                  <span>Filters</span>
-                  {activeFilterCount > 0 ? (
-                    <span className="mode-badge bg-accent px-1.5 py-0.2 font-mono text-xs text-accent-contrast">
-                      {activeFilterCount}
-                    </span>
-                  ) : null}
-                </Button>
-
-                <div
-                  role="group"
-                  aria-label="View mode"
-                  className="mode-control flex shrink-0 border border-rule bg-surface p-0.5"
-                >
-                  {(
-                    [
-                      ["cards", LayoutGrid, "Cards"],
-                      ["list", List, "List"],
-                      ["grouped", Rows3, "Grouped"],
-                    ] as const
-                  ).map(([viewKey, Icon, label]) => {
-                    const active = view === viewKey;
-                    return (
-                      <button
-                        key={viewKey}
-                        type="button"
-                        title={label}
-                        aria-label={label}
-                        aria-pressed={active}
-                        onClick={() => handleViewChange(viewKey)}
-                        className={cn(
-                          "mode-control inline-flex cursor-pointer items-center gap-1.5 px-2 py-1 text-[13px] font-medium transition-colors",
-                          active
-                            ? "bg-accent text-accent-contrast"
-                            : "text-muted hover:text-foreground",
-                        )}
-                      >
-                        <Icon className="h-3.5 w-3.5" />
-                        <span className="hidden xl:inline">{label}</span>
-                      </button>
-                    );
-                  })}
-                </div>
-
-                {/* Card density toggle */}
-                <div
-                  role="group"
-                  aria-label="Card density"
-                  className="mode-control flex shrink-0 border border-rule bg-surface p-0.5"
-                >
-                  {(
-                    [
-                      ["comfortable", "Comfy", "Comfortable"],
-                      ["compact", "Compact", "Compact"],
-                    ] as const
-                  ).map(([densityKey, shortLabel, fullLabel]) => {
-                    const active = density === densityKey;
-                    return (
-                      <button
-                        key={densityKey}
-                        type="button"
-                        aria-label={`${fullLabel} density`}
-                        aria-pressed={active}
-                        onClick={() => handleDensityChange(densityKey)}
-                        className={cn(
-                          "mode-control inline-flex cursor-pointer items-center px-2 py-1 text-[13px] font-medium transition-colors",
-                          active
-                            ? "bg-accent text-accent-contrast"
-                            : "text-muted hover:text-foreground",
-                        )}
-                      >
-                        <span className="xl:hidden">{shortLabel}</span>
-                        <span className="hidden xl:inline">{fullLabel}</span>
-                      </button>
-                    );
-                  })}
-                </div>
-              </div>
+            ) : null}
+            <div className="mods-status-end">
+              <button ref={filtersButtonRef} type="button" className="tool-btn lg:hidden" onClick={() => setMobileFiltersOpen(true)}>
+                <SlidersHorizontal aria-hidden />
+                Filters{filtersOn ? ` (${filtersOn})` : ""}
+              </button>
+              {view === "cards" || view === "list" ? (
+                <span className="mods-sort">
+                  <select
+                    aria-label="Sort mods"
+                    value={hasSearchQuery ? "" : sort}
+                    onChange={(event) => setSort(event.target.value as SortMode)}
+                    disabled={hasSearchQuery}
+                    className="field"
+                  >
+                    {hasSearchQuery ? <option value="">Best match first</option> : null}
+                    <option value="featured">Main mods first</option>
+                    <option value="name">Name, A to Z</option>
+                    <option value="category">Category</option>
+                    <option value="side">Where it runs</option>
+                  </select>
+                </span>
+              ) : null}
+              <button type="button" className="mods-random" aria-label="Dig up a random mod" onClick={digUpRandom} disabled={filtered.length === 0}>
+                <i aria-hidden />
+                <span>Dig up a random mod</span>
+              </button>
             </div>
           </div>
 
-          {/* Result count & active-filter chips */}
-          <div className="mt-2.5 flex flex-wrap items-center gap-1.5 text-xs">
-            <span
-              aria-live="polite"
-              className="inline-flex items-center gap-1 rounded-sm border border-rule bg-surface px-2.5 py-0.5 font-mono text-xs font-medium tabular-nums text-foreground"
-            >
-              {showFeaturedRail ? `${gridMods.length} below · ${filtered.length - gridMods.length} featured` : `${filtered.length}/${mods.length}`}
-              {!showFeaturedRail ? <span className="text-muted">mods</span> : null}
-            </span>
-
-            <button
-              type="button"
-              aria-pressed={pullOpen}
-              onClick={() => setPullOpen((prev) => !prev)}
-              className={cn(
-                "mode-control ml-auto inline-flex cursor-pointer items-center gap-1.5 border px-2.5 py-0.5 font-mono text-xs transition-colors",
-                pullOpen
-                  ? "border-accent bg-accent-soft text-accent-text"
-                  : "border-rule bg-surface text-muted hover:border-accent-border hover:text-accent-text",
-              )}
-            >
-              <Shuffle className="h-3 w-3" aria-hidden="true" />
-              <span>{mode === "lead" ? "Pull-a-Mod" : "Draw Random"}</span>
-            </button>
-
-            {selectedCategory ? (
-              <button
-                type="button"
-                aria-label={`Clear category filter ${activeCategoryTitle}`}
-                onClick={() => setSelectedCategory("")}
-                className="inline-flex items-center gap-1 rounded-sm border border-accent-border bg-accent-soft px-2 py-0.5 text-[13px] font-medium text-accent-text transition-colors hover:bg-accent/20"
-              >
-                <span>
-                  Category:{" "}
-                  <EnchantedText text={activeCategoryTitle} triggerOnChange duration={380} />
-                </span>
-                <X className="h-3.5 w-3.5" />
-              </button>
-            ) : null}
-
-            {selectedSide ? (
-              <button
-                type="button"
-                aria-label={`Clear side filter ${selectedSide}`}
-                onClick={() => setSelectedSide("")}
-                className="inline-flex items-center gap-1 rounded-sm border border-accent-border bg-accent-soft px-2 py-0.5 text-[13px] font-medium capitalize text-accent-text transition-colors hover:bg-accent/20"
-              >
-                <span>Side: {selectedSide}</span>
-                <X className="h-3.5 w-3.5" />
-              </button>
-            ) : null}
-
-            {selectedTags.map((tag) => (
-              <button
-                key={`chip-tag-${tag}`}
-                type="button"
-                aria-label={`Remove tag filter ${tag}`}
-                onClick={() => toggleTag(tag)}
-                className="inline-flex items-center gap-1 rounded-sm border border-accent-border bg-accent-soft px-2 py-0.5 text-[13px] font-medium text-accent-text transition-colors hover:bg-accent/20"
-              >
-                <span>{tag}</span>
-                <X className="h-3.5 w-3.5" />
-              </button>
-            ))}
-
-            {hasSearchQuery ? (
-              <button
-                type="button"
-                aria-label={`Clear search filter ${query.trim()}`}
-                onClick={() => setQuery("")}
-                className="inline-flex items-center gap-1 rounded-sm border border-rule bg-surface px-2 py-0.5 text-[13px] text-foreground transition-colors hover:border-rule-strong"
-              >
-                <span>&ldquo;{query.trim()}&rdquo;</span>
-                <X className="h-3.5 w-3.5" />
-              </button>
-            ) : null}
-
-            {activeFilterCount > 1 ? (
-              <button
-                type="button"
-                onClick={resetFilters}
-                className="ml-1 rounded-sm px-2 py-0.5 text-[13px] font-medium text-muted transition-colors hover:bg-surface-alt hover:text-foreground"
-              >
-                Clear all
-              </button>
-            ) : null}
-          </div>
-        </div>
-
-        {/* Main layout */}
-        <div className="mt-5 grid grid-cols-[minmax(0,1fr)] gap-6 lg:grid-cols-[232px_minmax(0,1fr)] xl:grid-cols-[256px_minmax(0,1fr)]">
-          <div className="hidden lg:block">
-            <FilterSidebar {...filterProps} />
-          </div>
-
-          <section aria-label="Filtered mods" className="min-w-0 space-y-4">
-            <h2 className="sr-only">Mod Catalog</h2>
-            {showFeaturedRail ? (
-              <FeaturedShowcaseRow
-                mode={mode}
-                mods={mods}
-                cardMetaMap={cardMetaMap}
-                selectedFile={selectedModFile}
-                onOpen={openMod}
-                onTagClick={toggleTag}
-                onHoverStart={handleCardHoverStart}
-                onHoverEnd={hideTooltip}
-              />
-            ) : null}
-            {pullOpen ? (
-              <PullAModWidget
-                mods={mods}
-                cardMetaMap={cardMetaMap}
-                compact
-                onSelectMod={(mod) => openMod(mod)}
-              />
-            ) : null}
-            {filtered.length === 0 ? (
-              <div className="mode-card relative border border-dashed border-rule-strong bg-surface p-10 text-center">
-                <p className="font-mono text-xs uppercase tracking-wider text-accent-text">
-                  {mode === "lead" ? "STATUS // 0 MATCHES" : "No Stars Aligned"}
-                </p>
-                <p className="mode-display mt-2 text-2xl text-foreground">{copy.emptyTitle}</p>
-                <p className="mx-auto mt-1.5 max-w-md text-sm text-muted">
-                  {copy.emptyBody}
-                </p>
-                <Button variant="outline" size="sm" className="mt-5" onClick={resetFilters}>
-                  {copy.emptyReset}
-                </Button>
+          {filtered.length === 0 ? (
+            <div className="mods-none">
+              <Islet slug="void" />
+              <div>
+                <h2 className="mode-display">Nothing down here</h2>
+                <p>No mod matches all of that. Try fewer words, or clear the filters.</p>
+                <button type="button" className="isl-btn" onClick={() => thenResults(resetFilters)}>
+                  Show every mod
+                </button>
               </div>
-            ) : view === "cards" ? (
-              <VirtualizedModGrid
-                view="cards"
-                density={density}
-                mods={gridMods}
-                grouped={[]}
-                cardMetaMap={cardMetaMap}
-                selectedFile={selectedModFile}
-                tiltEnabled={isFinePointer && interactiveMotion}
-                validCategorySlugs={validCategorySlugs}
-                scrollAnchorRef={scrollAnchorRef}
-                onOpen={openMod}
-                onTagClick={toggleTag}
-                onSelectCategory={setSelectedCategory}
-                onHoverStart={handleCardHoverStart}
-                onHoverEnd={hideTooltip}
-              />
-            ) : view === "list" ? (
-              <ModList
-                mods={filtered}
-                cardMetaMap={cardMetaMap}
-                selectedFile={selectedModFile}
-                onOpen={openMod}
-                onTagClick={toggleTag}
-                onHoverStart={handleCardHoverStart}
-                onHoverEnd={hideTooltip}
-              />
-            ) : (
-              <VirtualizedModGrid
-                view="grouped"
-                density={density}
-                mods={filtered}
-                grouped={grouped}
-                cardMetaMap={cardMetaMap}
-                selectedFile={selectedModFile}
-                tiltEnabled={isFinePointer && interactiveMotion}
-                validCategorySlugs={validCategorySlugs}
-                scrollAnchorRef={scrollAnchorRef}
-                onOpen={openMod}
-                onTagClick={toggleTag}
-                onSelectCategory={setSelectedCategory}
-                onHoverStart={handleCardHoverStart}
-                onHoverEnd={hideTooltip}
-              />
-            )}
-          </section>
-        </div>
-
-        <MinecraftTooltip anchor={tooltipAnchor} getCounts={getTooltipCounts} />
-
-        {selectedMod ? (
-          <ModDetailDrawer
-            mod={selectedMod}
-            meta={cardMetaMap.get(selectedMod.file) ?? null}
-            open
-            originRect={drawerOriginRect}
-            returnFocusEl={drawerReturnFocusEl}
-            breadcrumb={drawerTrail}
-            onBreadcrumbClick={(crumb, idx) => {
-              setDrawerTrail((prev) => prev.slice(0, idx + 1));
-              setSelectedModFile(crumb.file);
-              pushModUrl(crumb.file);
-            }}
-            onOpenChange={(open) => {
-              if (!open) {
-                closeDrawer();
-              }
-            }}
-            tagVocabulary={tagVocabulary}
-            connections={selectedModConnections}
-            onSelectMod={(rel) => openMod(rel, null, null, true)}
-            onTagClick={(tag) => {
-              toggleTag(tag);
-              closeDrawer();
-            }}
-            onCategoryClick={(slug) => {
-              setSelectedCategory(slug);
-              closeDrawer();
-            }}
-            onPrev={
-              selectedIndex > 0
-                ? () => {
-                    const prevMod = filtered[selectedIndex - 1]!;
-                    setDrawerTrail([prevMod]);
-                    setSelectedModFile(prevMod.file);
-                    pushModUrl(prevMod.file);
-                  }
-                : undefined
-            }
-            onNext={
-              selectedIndex >= 0 && selectedIndex < filtered.length - 1
-                ? () => {
-                    const nextMod = filtered[selectedIndex + 1]!;
-                    setDrawerTrail([nextMod]);
-                    setSelectedModFile(nextMod.file);
-                    pushModUrl(nextMod.file);
-                  }
-                : undefined
-            }
-            positionLabel={
-              selectedIndex >= 0 ? `${selectedIndex + 1} / ${filtered.length}` : undefined
-            }
-          />
-        ) : null}
-
-        {mobileFiltersOpen ? (
-          <MobileFilterSheet
-            open
-            onOpenChange={setMobileFiltersOpen}
-            resultCount={filtered.length}
-            onReset={resetFilters}
-            {...filterProps}
-          />
-        ) : null}
-
-        {paletteMounted ? (
-          <CommandPalette
-            open={paletteOpen}
-            onOpenChange={setPaletteOpen}
-            searchIndex={searchIndex}
-            categories={categories}
-            categoryCounts={queryResult.categoryCounts}
-            tagCounts={tagCounts}
-            tagVocabulary={tagVocabulary}
-            onSelectMod={(mod) => openMod(mod, null)}
-            onSelectCategory={setSelectedCategory}
-            onToggleTag={toggleTag}
-            onChangeView={handleViewChange}
-            onChangeSide={setSelectedSide}
-            onResetFilters={resetFilters}
-            onOpenTimeline={openTimeline}
-            onTriggerEasterEgg={(kind) => triggerEasterEgg(kind)}
-          />
-        ) : null}
-
-        {timelineMounted ? (
-          <ReleaseTimeline
-            open={timelineOpen}
-            onOpenChange={setTimelineOpen}
-            modsByFile={modByFile}
-            onSelectMod={(mod, triggerEl) => openMod(mod, null, triggerEl)}
-          />
-        ) : null}
-
-        <EasterEggOverlay />
+            </div>
+          ) : view === "map" ? (
+            <LinksView
+              {...linkData}
+              mode={mode}
+              found={filtered}
+              from={from}
+              focus={from && tree.focus}
+              onFrom={(file, step) => {
+                if (step) writeUrl("", "replaceState");
+                writeUrl("", step ? "pushState" : "replaceState", file);
+                setTree({ from: file, focus: "", key: filterKey });
+              }}
+              onOpen={openMod}
+              onShowCards={() => thenResults(() => handleViewChange("cards"))}
+            />
+          ) : view === "list" ? (
+            <ModList
+              mods={filtered}
+              cardMetaMap={cardMetaMap}
+              selectedFile={selectedModFile}
+              onOpen={openMod}
+              onHoverStart={(mod, el) => {
+                prefetchSheet();
+                scheduleTooltip(mod, el);
+              }}
+              onHoverEnd={hideTooltip}
+            />
+          ) : (
+            <VirtualizedModGrid
+              key={view}
+              mods={filtered}
+              grouped={view === "grouped" ? grouped : undefined}
+              hideCategory={Boolean(activeCategory)}
+              cardMetaMap={cardMetaMap}
+              selectedFile={selectedModFile}
+              onOpen={openMod}
+              onSelectCategory={landOn}
+              onHoverStart={prefetchSheet}
+            />
+          )}
+        </section>
       </div>
+
+      {searchGone && !selectedMod ? (
+        <button
+          type="button"
+          className="mods-back"
+          onClick={goToSearch}
+        >
+          Back to search{chips.length ? ` (${chips.length} on)` : ""}
+        </button>
+      ) : null}
+
+      <MinecraftTooltip anchor={tooltipAnchor} getCounts={getTooltipCounts} />
+
+      {selectedMod ? (
+        <ModDetailDrawer
+          mod={selectedMod}
+          meta={cardMetaMap.get(selectedMod.file) ?? null}
+          originRect={drawerOriginRect}
+          returnFocusEl={drawerReturnFocusEl}
+          breadcrumb={drawerTrail}
+          onBreadcrumbClick={(crumb, idx) => {
+            setDrawerTrail((prev) => prev.slice(0, idx + 1));
+            setSelectedModFile(crumb.file);
+          }}
+          onClose={() => {
+            closeDrawer();
+            if (window.history.state?.sheet) window.history.back();
+            else writeUrl("", "replaceState");
+          }}
+          tagVocabulary={tagVocabulary}
+          connections={selectedModConnections}
+          data={linkData}
+          islands={islands}
+          onSelectMod={(rel) => openMod(rel, null, null, true)}
+          onShowLinks={() => showLinks(selectedMod)}
+          onTagClick={(tag) => {
+            if (!selectedTags.includes(tag)) toggleTag(tag);
+            closeDrawer();
+          }}
+          onCategoryClick={(slug) => {
+            closeDrawer();
+            landOn(slug);
+          }}
+          onPrev={step(-1)}
+          onNext={step(1)}
+          positionLabel={selectedIndex >= 0 ? `${selectedIndex + 1} of ${filtered.length}` : undefined}
+        />
+      ) : null}
+
+      {mobileFiltersOpen ? (
+        <MobileFilterSheet
+          open
+          onOpenChange={setMobileFiltersOpen}
+          resultCount={filtered.length}
+          onReset={resetFilters}
+          returnFocusRef={filtersButtonRef}
+          {...filterProps}
+        />
+      ) : null}
+
+      {paletteMounted ? (
+        <CommandPalette
+          open={paletteOpen}
+          onOpenChange={setPaletteOpen}
+          searchIndex={searchIndex}
+          categories={categories}
+          categoryCounts={queryResult.categoryCounts}
+          tagCounts={allTagCounts}
+          tagVocabulary={tagVocabulary}
+          onSelectMod={(mod, opener) => openMod(mod, null, opener)}
+          onSelectCategory={landOn}
+          onToggleTag={toggleTag}
+          onChangeView={handleViewChange}
+          onChangeSide={setSelectedSide}
+          onResetFilters={resetFilters}
+          onOpenTimeline={openTimeline}
+          onTriggerEasterEgg={(kind) => triggerEasterEgg(kind)}
+        />
+      ) : null}
+
+      {timelineMounted ? (
+        <ReleaseTimeline
+          open={timelineOpen}
+          onOpenChange={setTimelineOpen}
+          modsByFile={modByFile}
+          onSelectMod={(mod, triggerEl) => openMod(mod, null, triggerEl)}
+        />
+      ) : null}
+
+      <EasterEggOverlay />
+    </div>
   );
 }

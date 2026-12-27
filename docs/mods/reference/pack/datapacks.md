@@ -16,12 +16,12 @@ The pack's own data and assets under `pack/global_packs/`. [Global Packs](../ent
 | Folder in `required_data/` | Effect in play |
 |---|---|
 | `darkloot` | Replaces the drops of 22 vanilla mobs (table below) |
-| `lead-leylines-fractured-realities` | Finales, lore loot, four characters, hub builder, Apotheosis tier gates |
+| `lead-leylines-fractured-realities` | Finales, lore loot, eight characters, the Bastion Zero structure, Apotheosis tier gates |
 | `lead-leylines-big-lost-city` | City buildings on all plains biomes, more often than the mod's default |
 | `lead-leylines-large-climate` | Temperature and humidity zones about four times wider, like Large Biomes |
 | `lead-leylines-nether-fire-dragons` | Ice and Fire fire dragon roosts and caves only in the Nether |
 | `lead-leylines-nether-pixies` | Pixie villages only in the Nether |
-| `lead-leylines-theoretical-sciences` | That mod's ruins generate half as often (local change, not committed) |
+| `lead-leylines-theoretical-sciences` | That mod's ruins generate half as often |
 | `lead-leylines-ru-in-structure` | Drops a placement filter from 8 Regions Unexplored features that froze world pregeneration |
 | `lead-leylines-no-vanilla-stone` | Removes andesite, diorite, and granite blobs from Overworld biomes |
 | `lead-leylines-compat-recipes` | 710 cutting, milling, and crushing recipes, plus the airbase recipe |
@@ -45,14 +45,27 @@ Things worth knowing before balancing around this data:
 
 ## Creatures and NPCs
 
-The four characters stand in the hub. They cannot be killed or moved. Each one only talks: they give no quests, take no items, and trade nothing. Their lines change when the player has the advancement shown.
+Eight characters stand in Bastion Zero. They cannot be killed or moved. Each one talks through branching pages with buttons. They give no quests, take no items, and trade nothing. The first page changes when that player earns a story advancement; the newest one wins, so older conversations cannot be reopened. None of them explains the plot: they report odd things and disagree.
 
-| Name | ID | Says at the start | Line changes on |
+| Name | ID | Who they are | Threads a player can follow |
 |---|---|---|---|
-| Commander Vance | `easy_npc:preset/humanoid/commander_vance` | The city block came from Terra-Prime; break the Iron Colossus, then repair the Anchor | Act II, Act III |
-| Archivist Lyra | `easy_npc:preset/humanoid_slim/archivist_lyra` | Seven leylines collided here; asks for datapads and tablets, but cannot take them | Act II, Act III |
-| Warden Kael | `easy_npc:preset/humanoid/warden_kael` | Twelve Keepers lock the rifts. Names only the first eight, in order | Act II, Act III |
-| Dr. Aris Solis | `easy_npc:preset/humanoid/dr_aris_solis` | Worlds are still colliding; start with the Marvel suit table | Eldorath's defeat, the Ender Dragon's defeat, Act III |
+| Commander Vance | `easy_npc:preset/humanoid/commander_vance` | A policeman whose building landed a mile away, half of it. Greets newcomers | Things outside keep moving, but not near the Anchor. He signed off the repair and blames himself when it fails |
+| Archivist Lyra | `easy_npc:preset/humanoid_slim/archivist_lyra` | Keeps what fell out of seven worlds | Seven languages share the same mistakes. A children's rhyme whose last line nobody remembers. A line in old ink that says "one" |
+| Warden Kael | `easy_npc:preset/humanoid/warden_kael` | A tracker who sleeps outdoors | The Keepers stand at posts like guards. They look relieved when they die. They were not facing outward |
+| Dr. Aris Solis | `easy_npc:preset/humanoid/dr_aris_solis` | A scientist who loves problems | Every arrival takes eleven seconds, and the stopwatch still runs. Sample zero turns the chairs. The Anchor may have been holding the worlds apart |
+| Ilse Varn | `easy_npc:preset/humanoid_slim/ilse_varn` | An airship mapmaker | Seven worlds drift toward a gap in the middle. With the folds out, their rivers join, as if they were once one sheet |
+| Maren Tull | `easy_npc:preset/humanoid/maren_tull` | The cook. Kept a harbour kitchen for 30 years | Always lays one extra place. Her Tomas is "in the other half of the room" |
+| Oren Vash | `easy_npc:preset/humanoid/oren_vash` | The doctor, from a desert | Twins who let go for a moment, which was 25 years for one of them. Shadows that act on their own |
+| Pell | `easy_npc:preset/humanoid_slim/pell` | The young mechanic | Gerald, a warm boiler from two worlds, turns to face the player and clicks in time with the new light in the sky |
+
+| Stage | ID | Who has new pages |
+|---|---|---|
+| Eldorath dead | `lead_leylines:collision_1_nether` | All eight. Everyone noticed the same moment |
+| Ender Dragon dead | `lead_leylines:collision_2_orbital` | All but Maren Tull and Oren Vash. A light blinks in the sky; Solis decodes it as his own intake form |
+| Anchor failed | `lead_leylines:act1_anchor_failed` | All eight. Grief, and doubt about what they were fixing |
+| Sovereign's Crown | `lead_leylines:act2_sovereigns_crown` | All eight. Things settle: the stopwatch stops, Gerald is warm again, mobs step aside for the player |
+
+There are no pages for the end of Act III.
 
 Drops replaced by `darkloot` that change play:
 
@@ -84,7 +97,7 @@ The other ten tables cover farm animals, spiders, slimes, hoglins, striders, and
 | Pixie villages | `#iceandfire:structure_gen/pixie_village` | Nether only |
 | Kryzenth Abyss | `kryzenth:abyss` | Repairs the monster light rule, which was in an old format |
 | Lost Caves | `yungscavebiomes:lost_caves` | Replaces a biome file that is not valid JSON in the jar |
-| Bastion Zero, first version | `lead_leylines:bastion_zero/build` | A 45-block octagon of vanilla blocks: forward operating base, cracked observatory, containment wing, and an anchor of floating glass |
+| Bastion Zero | `lead_leylines:bastion_zero` | Saved structure, 101 by 101 blocks, placed once at spawn by [the scripts](kubejs-scripts.md). Arrival hall, archive tower, map hall, laboratory, commons, infirmary, workshop, and a listening gallery under the Anchor. Uses blocks from Create, Create Deco, Supplementaries, and Handcrafted. `lead_leylines:bastion_zero/populate` places the people, signs, and floating map |
 
 ## Bosses, raids and events
 
@@ -133,10 +146,6 @@ The check is on vanilla loot table names. A structure mod that uses its own tabl
 
 The starting kit gives `sophisticatedbackpacks:iron_backpack` and a message pointing to the quest book.
 
-### Merged on main, not in this checkout
-
-Read from `origin/main` (`ba44a88b`): the hub is now a saved structure (`structure/bastion_zero.nbt`) filled by `bastion_zero/populate`. The four characters have longer dialogue, and four more exist: Ilse Varn, Maren Tull, Oren Vash, and Pell. Their full dialogue is in `data/easy_npc/preset/` on that branch and is not summarised here.
-
 ## Integrations
 
 - [Gateways](../entries/gateways-to-eternity.md), [Easy NPC](../entries/easy-npc-core.md), [Apotheosis](../entries/apotheosis.md), [Big Lost City](../entries/big-lost-city.md), [Ice and Fire](../entries/iceandfire-ce.md), [Theoretical Sciences](../entries/theoretical-sciences.md), [Terralith](../entries/terralith.md).
@@ -144,6 +153,7 @@ Read from `origin/main` (`ba44a88b`): the hub is now a saved structure (`structu
 
 ## Needs a runtime test
 
+- Whether every dialogue button works and later pages appear for each player on time.
 - Whether loot modifiers from other mods still add to the 22 replaced mob tables in play.
 - Whether natural andesite is hard to find for a new Create player.
 - Real distance between city buildings. The grid is 48 chunks, but there are 13 separate grids.
@@ -151,5 +161,6 @@ Read from `origin/main` (`ba44a88b`): the hub is now a saved structure (`structu
 ## Evidence
 
 - Every file in both folders was listed by a script; originals were read from the pinned jars and compared (Big Lost City, Theoretical Sciences, Apotheosis, Kryzenth, Tempad, YUNG's Cave Biomes).
+- Characters: all pages, buttons, and advancement conditions in the eight files under `data/easy_npc/preset/`, and `function/bastion_zero/populate.mcfunction`.
 - Final spacing: runtime `structure_sets.json` (`big_lost_city:tallskyscraper` 48/24, `theoreticalsciences:cryolab` 80/28).
 - Climate: `minecraft:worldgen/noise/temperature` starts at octave -12, `vegetation` at -11, read as the Large Biomes scale.

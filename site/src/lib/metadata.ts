@@ -1,6 +1,8 @@
 import { promises as fs } from "node:fs";
 import path from "node:path";
 
+import storedIcons from "@/data/mod-icons.json";
+
 import { curseforgeRequestBodies, modrinthRequestUrls } from "./chunks";
 import { siteConfig } from "./env";
 import type { CatalogMod, EnrichedMod, ModMetadata } from "./types";
@@ -213,15 +215,19 @@ export async function resolveModMetadata(
   return next.entries;
 }
 
+const stored = new Set(storedIcons);
+
 export function enrichMod(
   mod: CatalogMod,
   metaMap: Record<string, ModMetadata>,
 ): EnrichedMod {
   const key = mod.project_id != null ? cacheKey(mod.source, mod.project_id) : "";
   const meta = key ? metaMap[key] : undefined;
+  const slug = mod.file.replace(/\.pw\.toml$/, "");
   return {
     ...mod,
-    iconUrl: meta?.iconUrl ?? null,
+    // Our own copy (scripts/fetch-icons.ts). A mod newer than this build still gets its logo from the store.
+    iconUrl: stored.has(slug) ? `/icons/${slug}.webp` : (meta?.iconUrl ?? null),
     summary: meta?.summary ?? null,
     storeUrl: meta?.url ?? fallbackUrl(mod),
   };

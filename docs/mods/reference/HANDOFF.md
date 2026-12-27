@@ -10,7 +10,7 @@ Document every installed mod in this Minecraft modpack, in detail, **from its re
 
 ## What you must not do
 
-- **Do not commit, push, stash, reset, or switch branches.** This checkout holds the owner's unsaved work. This overrides the usual branch-and-PR rule in AGENTS.md. Your page on disk is the deliverable.
+- **Do not commit, push, stash, reset, or switch branches.** This checkout may hold the owner's unsaved work. This overrides the usual branch-and-PR rule in AGENTS.md. Your page on disk is the deliverable.
 - Do not edit anything under `pack/`, `docs/story/`, or `docs/plan/`. If you find a bug in the pack, write it down (step 5) and leave it.
 - Do not write or plan story, quests, or dialogue.
 - Do not edit another agent's page, `QUEUE.txt`, or generated files: `INDEX.md`, `topics/`, `data/`, `coverage.json`.
@@ -123,7 +123,7 @@ Details: [scripts](pack/kubejs-scripts.md), [datapacks](pack/datapacks.md), [con
 - **Hardmode** starts when the Ender Dragon dies: most mobs get 2.5 times health, and monsters deal 2 times damage. Other mods' bosses are included.
 - **Structures are about a quarter as common** as their mods say, because spacing is doubled.
 - The pack replaces many recipes. Trust `show <id>`, not the jar's recipe files.
-- `main` has a newer spawn hub that this checkout lacks. Read it with `git show origin/main:<path>`, and label it "merged on main, not in this checkout".
+- **Bastion Zero** is the spawn hub. No hostile mob can exist within 56 blocks of its centre, and wild ones do not spawn within 128. Eight characters there only talk.
 
 ## Stopping and handing over
 

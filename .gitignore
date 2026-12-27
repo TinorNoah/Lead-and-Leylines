@@ -49,6 +49,5 @@ Desktop.ini
 # Cursor hook runtime (machine-specific transcript index)
 .cursor/hooks/state/
 
-# Local agent checkouts and private story drafts (this repo is public)
-.claude/worktrees/
+# Private story drafts (this repo is public)
 /docs/story/

@@ -1,15 +1,5 @@
 {
-  PresetMetadata:{
-    author:"Lead and Leylines",
-    category:"Bastion Zero",
-    created:1L,
-    modified:1L,
-    description:"",
-    entityTypeId:"easy_npc:humanoid_slim",
-    name:"Archivist Lyra",
-    variantType:"MAGE_01",
-    version:"1.0.0"
-  },
+  PresetMetadata:{author:"Lead and Leylines",category:"Bastion Zero",created:1L,modified:1L,description:"",entityTypeId:"easy_npc:humanoid_slim",name:"Archivist Lyra",variantType:"ALEX",version:"2.0.0"},
   data:{
     id:"easy_npc:humanoid_slim",
     EasyNPCVersion:3,
@@ -17,34 +7,174 @@
     CustomNameVisible:1b,
     Invulnerable:1b,
     PersistenceRequired:1b,
-    Rotation:[90.0f,0.0f],
-    VariantType:"MAGE_01",
-    SkinData:{Type:"DEFAULT"},
-    HandItems:[{id:"minecraft:book",count:1},{}],
+    Rotation:[0.0f,0.0f],
+    VariantType:"ALEX",
+    SkinData:{Type:"RESOURCE_LOCATION",Texture:"kubejs:textures/entity/archivist_lyra.png"},
+    HandItems:[{id:"minecraft:writable_book",count:1},{}],
     HandDropChances:[0.0f,0.0f],
     Attributes:[{Name:"minecraft:generic.knockback_resistance",Base:1.0d}],
     ObjectiveData:{ObjectiveDataSet:[{Type:"LOOK_AT_PLAYER"},{Type:"LOOK_AT_RESET"}]},
     ActionData:{ActionEventSet:{ON_INTERACTION:[{Type:"OPEN_DEFAULT_DIALOG"}]}},
-    DialogData:{
-      Type:"STANDARD",
-      DialogDataSet:[{
-        Label:"act1",
+    DialogData:{Type:"STANDARD",DialogDataSet:[
+      {
+        Label:"start",
         Name:"Archivist Lyra",
         Priority:0,
-        Texts:[{Text:"Notice how medieval keeps and chromatic crystals sit a mile from ruined highways? Seven leylines collided here. Bring me any Lore Datapads or Leyline Tablets you recover—and once Arion falls, look to the Twilight Forest and the Scorched Crucible."}]
-      },{
-        Label:"act2",
+        Texts:[{Text:"Mind the third stair, it belongs to a different staircase. You're new. Good. Before anyone tells you what to think: what was the first thing you noticed when you arrived? Don't tell me. Write it down, and don't let anyone correct it."}],
+        Buttons:[
+          {Label:"b0",Name:"What is this place?",Actions:[{Type:"OPEN_NAMED_DIALOG",Cmd:"place"}]},
+          {Label:"b1",Name:"What do you think happened?",Actions:[{Type:"OPEN_NAMED_DIALOG",Cmd:"think"}]},
+          {Label:"b2",Name:"What are you reading?",Actions:[{Type:"OPEN_NAMED_DIALOG",Cmd:"reading"}]}
+        ]
+      },
+      {
+        Label:"place",
         Name:"Archivist Lyra",
-        Priority:15,
-        Conditions:[{Type:"ADVANCEMENT",Name:"lead_leylines:act1_anchor_failed"}],
-        Texts:[{Text:"We misread the Anchor's glyphs. Twelve Keepers aren't just seals—they are the world's only scaffolding. Take the Twelve Seals to Forbidden & Arcanus's Hephaestus Forge and claim the Sovereign's Crown."}]
-      },{
-        Label:"act3",
+        Priority:-1,
+        Texts:[{Text:"Everything that fell out of a pocket. Seven worlds, and what survives is shopping lists, one opera, and a great many letters that begin 'I know we said we wouldn't write.' I keep all of it. I don't know yet which part is the important part."}],
+        Buttons:[
+          {Label:"b0",Name:"Can you read them all?",Actions:[{Type:"OPEN_NAMED_DIALOG",Cmd:"read"}]},
+          {Label:"b1",Name:"Go back",Actions:[{Type:"OPEN_NAMED_DIALOG",Cmd:"start"}]}
+        ]
+      },
+      {
+        Label:"read",
+        Name:"Archivist Lyra",
+        Priority:-1,
+        Texts:[{Text:"That's what bothers me. Seven peoples who never met, and I learned the last language in an afternoon. The words are different. The mistakes are the same."}],
+        Buttons:[
+          {Label:"b0",Name:"What does that mean?",Actions:[{Type:"OPEN_NAMED_DIALOG",Cmd:"mean"}]},
+          {Label:"b1",Name:"Go back",Actions:[{Type:"OPEN_NAMED_DIALOG",Cmd:"place"}]}
+        ]
+      },
+      {
+        Label:"mean",
+        Name:"Archivist Lyra",
+        Priority:-1,
+        Texts:[{Text:"I had an answer ready, and I liked it far too much. So I've put it in a drawer until it stops being pretty. Come and ask me again when you've seen more."}],
+        Buttons:[
+          {Label:"b0",Name:"Go back",Actions:[{Type:"OPEN_NAMED_DIALOG",Cmd:"start"}]}
+        ]
+      },
+      {
+        Label:"think",
+        Name:"Archivist Lyra",
+        Priority:-1,
+        Texts:[{Text:"Solis will tell you two things struck each other. Perhaps. But when two things collide, there's wreckage. Go and look at the seams. The grass is growing straight across them."}],
+        Buttons:[
+          {Label:"b0",Name:"So it wasn't a collision?",Actions:[{Type:"OPEN_NAMED_DIALOG",Cmd:"wasnt"}]},
+          {Label:"b1",Name:"Go back",Actions:[{Type:"OPEN_NAMED_DIALOG",Cmd:"start"}]}
+        ]
+      },
+      {
+        Label:"wasnt",
+        Name:"Archivist Lyra",
+        Priority:-1,
+        Texts:[{Text:"I didn't say so. I said look at the grass. Please don't make me into someone who knows things. I'm someone who has noticed one thing, and hasn't slept."}],
+        Buttons:[
+          {Label:"b0",Name:"Go back",Actions:[{Type:"OPEN_NAMED_DIALOG",Cmd:"start"}]}
+        ]
+      },
+      {
+        Label:"reading",
+        Name:"Archivist Lyra",
+        Priority:-1,
+        Texts:[{Text:"A children's rhyme. Kael's people have it, and so do Pell's. A house with too many rooms. They skip rope to it. Neither of them can remember the last line. Both of them stop at the same word."}],
+        Buttons:[
+          {Label:"b0",Name:"Which word?",Actions:[{Type:"OPEN_NAMED_DIALOG",Cmd:"word"}]},
+          {Label:"b1",Name:"Go back",Actions:[{Type:"OPEN_NAMED_DIALOG",Cmd:"start"}]}
+        ]
+      },
+      {
+        Label:"word",
+        Name:"Archivist Lyra",
+        Priority:-1,
+        Texts:[{Text:"'Knock.'"}],
+        Buttons:[
+          {Label:"b0",Name:"...",Actions:[{Type:"OPEN_NAMED_DIALOG",Cmd:"start"}]},
+          {Label:"b1",Name:"Leave",Actions:[{Type:"CLOSE_DIALOG"}]}
+        ]
+      },
+      {
+        Label:"c1",
+        Name:"Archivist Lyra",
+        Priority:10,
+        Conditions:[{Type:"ADVANCEMENT",Name:"lead_leylines:collision_1_nether"}],
+        Texts:[{Text:"Something you did has been written down already. Not by me. There's a new line in a book I closed last night, in the old hand, and the ink is centuries dry. It only says: 'one'."}],
+        Buttons:[
+          {Label:"b0",Name:"One what?",Actions:[{Type:"OPEN_NAMED_DIALOG",Cmd:"c1b"}]},
+          {Label:"b1",Name:"Let's talk about something else.",Actions:[{Type:"OPEN_NAMED_DIALOG",Cmd:"start"}]}
+        ]
+      },
+      {
+        Label:"c1b",
+        Name:"Archivist Lyra",
+        Priority:-1,
+        Texts:[{Text:"If it said 'one of twelve' or 'one more', I could be properly frightened. It's the tidiness I can't stand. Whoever wrote that expected to be keeping count."}],
+        Buttons:[
+          {Label:"b0",Name:"Leave",Actions:[{Type:"CLOSE_DIALOG"}]}
+        ]
+      },
+      {
+        Label:"c2",
         Name:"Archivist Lyra",
         Priority:20,
+        Conditions:[{Type:"ADVANCEMENT",Name:"lead_leylines:collision_2_orbital"}],
+        Texts:[{Text:"I've been thinking of all this as a library after an earthquake. Tonight I wondered whether it's a library after closing time. Do you see the difference? In one of those, nobody's coming back."}],
+        Buttons:[
+          {Label:"b0",Name:"I see it.",Actions:[{Type:"OPEN_NAMED_DIALOG",Cmd:"c2b"}]},
+          {Label:"b1",Name:"Let's talk about something else.",Actions:[{Type:"OPEN_NAMED_DIALOG",Cmd:"start"}]}
+        ]
+      },
+      {
+        Label:"c2b",
+        Name:"Archivist Lyra",
+        Priority:-1,
+        Texts:[{Text:"I left a lamp on. I'm not sure whether that was for them or for me."}],
+        Buttons:[
+          {Label:"b0",Name:"Leave",Actions:[{Type:"CLOSE_DIALOG"}]}
+        ]
+      },
+      {
+        Label:"a1",
+        Name:"Archivist Lyra",
+        Priority:30,
+        Conditions:[{Type:"ADVANCEMENT",Name:"lead_leylines:act1_anchor_failed"}],
+        Texts:[{Text:"I opened the drawer. My pretty answer. I ought to have shown it to someone. It was wrong, but it was wrong in a useful direction, and we might have had an hour's warning."}],
+        Buttons:[
+          {Label:"b0",Name:"Tell me now.",Actions:[{Type:"OPEN_NAMED_DIALOG",Cmd:"a1b"}]},
+          {Label:"b1",Name:"Let's talk about something else.",Actions:[{Type:"OPEN_NAMED_DIALOG",Cmd:"start"}]}
+        ]
+      },
+      {
+        Label:"a1b",
+        Name:"Archivist Lyra",
+        Priority:-1,
+        Texts:[{Text:"We found something holding a door, and we took it for something broken. That's all I have. I'm still not certain which side of the door we're on."}],
+        Buttons:[
+          {Label:"b0",Name:"Leave",Actions:[{Type:"CLOSE_DIALOG"}]}
+        ]
+      },
+      {
+        Label:"a2",
+        Name:"Archivist Lyra",
+        Priority:40,
         Conditions:[{Type:"ADVANCEMENT",Name:"lead_leylines:act2_sovereigns_crown"}],
-        Texts:[{Text:"If this world cannot be saved, we preserve its soul. Compile Ars Nouveau, Iron's Spells, Spectrum, Eternal Starlight, and Twilight into the Leyline Biosphere Archive."}]
-      }]
-    }
+        Texts:[{Text:"I remember the last line of the rhyme. So does Kael. So does Pell. We all woke up with it on the same morning, and not one of us will say it first."}],
+        Buttons:[
+          {Label:"b0",Name:"Say it.",Actions:[{Type:"OPEN_NAMED_DIALOG",Cmd:"a2b"}]},
+          {Label:"b1",Name:"Let's talk about something else.",Actions:[{Type:"OPEN_NAMED_DIALOG",Cmd:"start"}]}
+        ]
+      },
+      {
+        Label:"a2b",
+        Name:"Archivist Lyra",
+        Priority:-1,
+        Texts:[{Text:"'Knock, and it's only me.' It isn't frightening at all, is it? I don't know why I cried."}],
+        Buttons:[
+          {Label:"b0",Name:"Leave",Actions:[{Type:"CLOSE_DIALOG"}]}
+        ]
+      }
+    ]}
   }
 }

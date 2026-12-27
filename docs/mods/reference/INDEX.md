@@ -55,5 +55,5 @@
 |---|---|---|---|
 | [Configs](pack/configs.md) | pack | verified | What the shipped files in `pack/config/` change in play. |
 | [Datapacks and forced resource packs](pack/datapacks.md) | pack | verified | The pack's own data and assets under `pack/global_packs/`. |
-| [KubeJS scripts](pack/kubejs-scripts.md) | pack | verified | The pack's own scripts under `pack/kubejs/`: the story items, the recipe gates between mods, the dimension locks, and the first build of the spawn hub. |
+| [KubeJS scripts](pack/kubejs-scripts.md) | pack | verified | The pack's own scripts under `pack/kubejs/`: the story items, the recipe gates between mods, the dimension locks, and the Bastion Zero hub with its ward. |
 | [Quests](pack/quests.md) | pack | verified | The FTB Quests book in `pack/config/ftbquests/`: 230 quests in 21 chapters. |

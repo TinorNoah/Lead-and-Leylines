@@ -7,7 +7,7 @@
 | Name | ID | Page |
 |---|---|---|
 | Antimony Ore | `modern_industrialization:antimony_ore`, `modern_industrialization:deepslate_antimony_ore` | [Modern Industrialization](../entries/modern-industrialization.md) |
-| Bastion Zero, first version | `lead_leylines:bastion_zero/build` | [Datapacks and forced resource packs](../pack/datapacks.md) |
+| Bastion Zero | `lead_leylines:bastion_zero` | [Datapacks and forced resource packs](../pack/datapacks.md) |
 | Bauxite Ore | `modern_industrialization:bauxite_ore`, `modern_industrialization:deepslate_bauxite_ore` | [Modern Industrialization](../entries/modern-industrialization.md) |
 | Big Lost City, 13 buildings | `big_lost_city:*` | [Datapacks and forced resource packs](../pack/datapacks.md) |
 | Biome regions | `terrablender.toml`: sizes 6 | [Configs](../pack/configs.md) |

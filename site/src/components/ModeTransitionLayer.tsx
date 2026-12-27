@@ -3,7 +3,6 @@
 import { useEffect, useRef, useState } from "react";
 
 import type { ModeTransitionDetail } from "@/lib/modeTransition";
-import type { DualityMode } from "@/lib/preferences";
 import { cn } from "@/lib/utils";
 
 const SGA_RING_CHARS = "ABCDEFGHIJKLMNOP";
@@ -21,32 +20,10 @@ const VT_MOTES = Array.from({ length: 36 }, (_, i) => {
     x: round1(Math.max(4, Math.min(96, gx * 100 + jitterX))),
     y: round1(Math.max(4, Math.min(96, gy * 100 + jitterY))),
     size: round1(0.7 + (i % 3) * 0.35),
-    color: i % 3 === 0 ? "#D4A537" : i % 3 === 1 ? "#A685FF" : "#4FE3C1",
+    color: i % 3 === 0 ? "#D4A537" : i % 3 === 1 ? "#D3FFF0" : "#4FE3C1",
     diamond: i % 2 === 1,
   };
 });
-
-/**
- * Single `<canvas>` stage used both for contained previews in `/design-lab` & `/motion-lab`
- * and fallback full-viewport overlay effects when View Transitions API is unavailable.
- */
-export function ModeTransitionStageVisual({
-  contained = false,
-}: {
-  targetMode?: DualityMode;
-  contained?: boolean;
-}) {
-  return (
-    <canvas
-      data-mt-canvas=""
-      aria-hidden="true"
-      className={cn(
-        "pointer-events-none absolute inset-0 h-full w-full",
-        contained ? "rounded-[inherit]" : "",
-      )}
-    />
-  );
-}
 
 export function ModeTransitionLayer() {
   const canvasRef = useRef<HTMLCanvasElement>(null);
@@ -151,7 +128,7 @@ export function ModeTransitionLayer() {
             cy="160"
             r="142"
             fill="none"
-            stroke="#A685FF"
+            stroke="#A8F5E4"
             strokeWidth="5"
             strokeOpacity="0.9"
           />
@@ -174,7 +151,7 @@ export function ModeTransitionLayer() {
                 key={i}
                 x={gx}
                 y={gy}
-                fill="#ECE8FF"
+                fill="#FFD27A"
                 fontSize="11"
                 fontFamily='"SGA-Subset", monospace'
                 textAnchor="middle"
@@ -221,31 +198,15 @@ export function ModeTransitionLayer() {
         data-vt-layer="shutter-top"
         aria-hidden="true"
         style={{ display: "none" }}
-        className="pointer-events-none fixed inset-x-0 top-0 z-[95] h-1/2 border-b-2 border-[#D4A537] bg-[#161A1F] shadow-[0_8px_28px_rgba(0,0,0,0.55)]"
-      >
-        <div
-          className="absolute inset-x-0 bottom-0 h-3.5 opacity-95"
-          style={{
-            backgroundImage:
-              "repeating-linear-gradient(-45deg, #D4A537 0 12px, #121518 12px 24px)",
-          }}
-        />
-      </div>
+        className="mode-shutter top-0"
+      />
 
       <div
         data-vt-layer="shutter-bot"
         aria-hidden="true"
         style={{ display: "none" }}
-        className="pointer-events-none fixed inset-x-0 bottom-0 z-[95] h-1/2 border-t-2 border-[#D4A537] bg-[#161A1F] shadow-[0_-8px_28px_rgba(0,0,0,0.55)]"
-      >
-        <div
-          className="absolute inset-x-0 top-0 h-3.5 opacity-95"
-          style={{
-            backgroundImage:
-              "repeating-linear-gradient(-45deg, #D4A537 0 12px, #121518 12px 24px)",
-          }}
-        />
-      </div>
+        className="mode-shutter bottom-0"
+      />
 
       <svg
         data-vt-layer="seam-flash"

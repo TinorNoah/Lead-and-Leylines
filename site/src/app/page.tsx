@@ -19,7 +19,7 @@ export default async function HomePage({ searchParams }: PageProps) {
   const availableMedia = detectAvailableMediaSlots();
 
   // Preserve legacy root bookmarks (?category=, ?q=, ?mod=, etc.) by forwarding cleanly to /mods.
-  const queryKeys = ["q", "category", "side", "tags", "view", "sort", "mod"];
+  const queryKeys = ["q", "category", "side", "tags", "view", "sort", "mod", "from"];
   const forwardParams = new URLSearchParams();
   let hasFilterParams = false;
   for (const key of queryKeys) {
@@ -43,8 +43,6 @@ export default async function HomePage({ searchParams }: PageProps) {
         Skip to main content
       </a>
       <SiteHeader
-        pack={snapshot.pack}
-        modCount={snapshot.mods.length}
         official={snapshot.channels.official}
         prerelease={snapshot.channels.prerelease}
       />
@@ -57,12 +55,7 @@ export default async function HomePage({ searchParams }: PageProps) {
           availableMedia={availableMedia}
         />
       </main>
-      <SiteFooter
-        pack={snapshot.pack}
-        modCount={snapshot.mods.length}
-        releaseTag={snapshot.releaseTag}
-        source={snapshot.source}
-      />
+      <SiteFooter pack={snapshot.pack} />
     </div>
   );
 }

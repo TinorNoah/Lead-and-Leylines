@@ -9,7 +9,7 @@ gaps = []
 
 # Easy NPC: Core
 
-A toolkit for placing scripted characters. An Easy NPC is a mob body with its vanilla AI removed, plus data the pack author fills in: name, skin, pose, dialog with buttons, trades, actions, conditions, goals, faction, boss bar. It adds nothing to the world on its own: no natural spawns, no structures, no recipes, no loot. In this pack it runs the four story characters at Bastion Zero, and most of what it can do is unused.
+A toolkit for placing scripted characters. An Easy NPC is a mob body with its vanilla AI removed, plus data the pack author fills in: name, skin, pose, dialog with buttons, trades, actions, conditions, goals, faction, boss bar. It adds nothing to the world on its own: no natural spawns, no structures, no recipes, no loot. In this pack it runs the eight story characters at Bastion Zero, and most of what it can do is unused.
 
 ## In this pack
 
@@ -18,25 +18,31 @@ A toolkit for placing scripted characters. An Easy NPC is a mob body with its va
 - All 76 items are creative or command only. Final pack data has no recipe, loot table, or trade for any of them.
 - No quest gives or asks for anything from this mod. No KubeJS script calls it directly.
 
-### The four Bastion Zero characters
+### The eight Bastion Zero characters
 
-Presets are in `pack/global_packs/required_data/lead-leylines-fractured-realities/data/easy_npc/preset/`. The function `lead_leylines:bastion_zero/build` places them. `pack/kubejs/server_scripts/big_lost_city_spawn.js` runs that function once at the hub of a new world, and an op can run it by hand in an old one.
+Presets are in `pack/global_packs/required_data/lead-leylines-fractured-realities/data/easy_npc/preset/`. The function `lead_leylines:bastion_zero/populate` places them. `pack/kubejs/server_scripts/bastion_zero.js` runs it once when a new world is made.
 
-| Character | Body and look | Holds | Place at the hub | Talks about |
-|---|---|---|---|---|
-| Commander Vance (gold name) | humanoid, own texture `kubejs:textures/entity/commander_vance.png` | spyglass | 15 blocks west | the city torn out of Terra-Prime, guns, Create, Modern Industrialization, the Anchor, the Ark launch |
-| Archivist Lyra | slim humanoid, skin MAGE_01 | book | 15 blocks east | seven leylines, magic mods, the Keepers as the world's scaffolding, the Biosphere Archive |
-| Warden Kael | humanoid, skin KNIGHT_02 | iron sword | on the steps, 3 blocks south | the Twelve Keepers and their order, Hardmode bosses, the Zero-Point Purge |
-| Dr. Aris Solis (aqua name) | humanoid, skin PROFESSOR_01 | amethyst shard | 15 blocks north | Fracture Shards, superhero powers, the two collisions, the Apex Genome |
+| Character | Body | Place at the hub |
+|---|---|---|
+| Commander Vance | humanoid | Arrival hall, south |
+| Archivist Lyra | slim | Archive, north-west |
+| Warden Kael | humanoid | Camp by the east wall |
+| Dr. Aris Solis | humanoid | Laboratory, north-east |
+| Ilse Varn | slim | Map hall, north |
+| Maren Tull | humanoid | Commons, south-west |
+| Oren Vash | humanoid | Infirmary tent, south-west |
+| Pell | slim | Workshop, south-east |
 
 What they do today:
 
-- Right-click opens one dialog page with one text. They turn to look at players and never walk.
-- The page depends on that player's advancements. Vance, Lyra, and Kael: act 1 text by default, act 2 after `lead_leylines:act1_anchor_failed`, act 3 after `lead_leylines:act2_sovereigns_crown`. Solis: default, then `lead_leylines:collision_1_nether`, then `lead_leylines:collision_2_orbital`, then `lead_leylines:act2_sovereigns_crown`. The furthest one wins, so an older page cannot be reopened.
-- They have no buttons, trades, item checks, commands, sounds, or memory. Lyra asks players to bring Lore Datapads and Leyline Tablets, but nothing happens if they do.
-- Kael says twelve Keepers but his text names eight.
-- They have fixed UUIDs (`ba5710e0-0000-4000-8000-000000000001` to `...004`). Importing the preset again updates the same character instead of making a copy. A script can also target them by UUID.
+- Right-click opens a page with buttons that lead to more pages. All have their own texture, `kubejs:textures/entity/<name>.png`. They turn to look at players and never walk.
+- The first page depends on that player's advancements, by priority: `lead_leylines:collision_1_nether` 10, `lead_leylines:collision_2_orbital` 20, `lead_leylines:act1_anchor_failed` 30, `lead_leylines:act2_sovereigns_crown` 40. The highest one wins, so older conversations cannot be reopened. Maren and Oren have no page for priority 20.
+- Buttons only open pages or close the dialog. There are no trades, item checks, commands, sounds, or remembered choices.
+- They have fixed UUIDs (`ba5710e0-0000-4000-8000-000000000001` to `...008`). Running the function again removes and replaces them. A script can also target them by UUID.
 - Players and monsters cannot hurt them. An op's `/kill` can.
+
+What each one says is on the [datapacks page](../pack/datapacks.md).
+
 
 ## Creatures and NPCs
 
@@ -215,7 +221,7 @@ There are no vehicles.
 
 ## Lore and guidance
 
-- **Bastion Zero dialog** is the pack's main in-game story voice. The full text is in [the hub notes](../../../bastion-zero-hub.md). Short version: a city block from Terra-Prime crashed into a medieval world where seven leylines meet. The Anchor meant to repair it blows open instead. The Twelve Keepers turn out to be the only thing holding the world together, so the survivors build an Ark to save what they can.
+- **Bastion Zero dialog** is the pack's main in-game story voice. The eight people know only that worlds are running into each other. They report odd details and disagree about the cause. Summaries are on the [datapacks page](../pack/datapacks.md); the writing rules are in [the hub notes](../../../bastion-zero-hub.md).
 - **Faction quarrel lines.** If a player hits a member of their own faction near a guard of that faction, the players in the fight get one of four jokes, such as "%s stays out of it. Nobody wants to do that paperwork." The faction name fills the gap. At most one every 10 seconds.
 - **Spawn egg tooltips.** Each has a one-line character sketch. The zombie villager "can be cured - or just given a quest". Players will not see these without creative mode.
 
@@ -280,6 +286,6 @@ There are no vehicles.
 
 - Jar `easy_npc-neoforge-1.21.1-7.24.0.jar`, SHA-1 matches the packwiz file.
 - Code: spawner, preset, combat, targeting, action, condition, dialog, trading, faction, projectile, shoulder, owner restore, progression, and command security classes; all mixins.
-- Data: 25 default presets, tags, Epic Fight mob patches, and the pack's four presets and `bastion_zero/build.mcfunction`.
+- Data: 25 default presets, tags, Epic Fight mob patches, and the pack's eight presets and `bastion_zero/populate.mcfunction`.
 - Config: `spawner_type.cfg`, `security.cfg`, `npc_base.cfg`, `dialog_options.cfg`, `storage.cfg`, and `render_entity_type_support.cfg` as generated on the pack server.
 - Runtime data: IDs, stats, and the absence of recipes, loot, and trades.

@@ -25,7 +25,7 @@ The FTB Quests book in `pack/config/ftbquests/`: 230 quests in 21 chapters. This
 3. **Keystone II is placed one chapter early.** The quest sits in chapter 2, but the recipe needs a Fire Dragon Heart. Fire dragons only live in the Nether, which opens in chapter 3. Nothing is blocked, since Eldorath does not depend on it, but a player will be stuck on that quest for a while.
 4. **The Bringer of Doom has no quest.** Chapter 5 asks for the Key of Doom only as a part of the finale pearl. Seal VIII then needs `armageddon_mod:bringer_of_doom_relic`, so the player must work out alone that the key summons a boss.
 5. **The finale quests do not say that four cores are needed.** See the scripts page.
-6. Three "Collision" quests tell players that anime, Omnitrix, and Tensura power modules are "ready for future" use. No such content exists.
+6. The three story quests in the Fracture Powers chapter complete on story events, but nothing in their text says what to do.
 7. Quest text says the Empowered Eye of Fracture activates the End portal. The item does nothing.
 
 ## Lore and guidance
@@ -34,14 +34,14 @@ The eight story logs are given by story quests and also have their own chapter:
 
 | Quest | Asks for |
 |---|---|
-| Datapad #01: Bastion Zero | `kubejs:lore_datapad_bastion` |
-| Datapad #02: The Twelve Seals | `kubejs:lore_datapad_keepers` |
-| Tablet #03: The Verdant Veil | `kubejs:lore_tablet_verdant` |
-| Tablet #04: Scorched Crucible | `kubejs:lore_tablet_crucible` |
-| Datapad #05: Chromatic Bleed | `kubejs:lore_datapad_chromatic` |
-| Emergency Log #06: Collapse | `kubejs:lore_datapad_failure` |
-| Tablet #07: Crown of Dominion | `kubejs:lore_tablet_dominion` |
-| Project Chronos #08: The Ark | `kubejs:lore_datapad_ark` |
+| Water-Stained Datapad | `kubejs:lore_datapad_bastion` |
+| Datapad in a Ration Tin | `kubejs:lore_datapad_keepers` |
+| Tablet with a Pressed Leaf | `kubejs:lore_tablet_verdant` |
+| Warm Tablet | `kubejs:lore_tablet_crucible` |
+| Datapad with a Cracked Lens | `kubejs:lore_datapad_chromatic` |
+| Datapad, Handled Too Often | `kubejs:lore_datapad_failure` |
+| Thumb-Worn Tablet | `kubejs:lore_tablet_dominion` |
+| Bundle of Workshop Notes | `kubejs:lore_datapad_ark` |
 | Overworld Keeper Relics (optional) | `armageddon_mod:iron_colossus_relic`, `armageddon_mod:goblin_lord_relic`, `armageddon_mod:arion_relic`, `armageddon_mod:eldorath_relic` |
 | Nether & End Relics (optional) | `armageddon_mod:zoranth_relic`, `armageddon_mod:elvenite_paladin_relic`, `armageddon_mod:vaedric_the_fallen_wanderer_relic`, `armageddon_mod:bringer_of_doom_relic` |
 | Hardmode Dominion Relics (optional) | `armageddon_mod:the_calamities_relic_1`, `armageddon_mod:sanghor_lord_of_the_blood_relic`, `armageddon_mod:zoranth_newborn_of_the_zenith_relic`, `armageddon_mod:nyxaris_the_veil_of_oblivion_relic` |
@@ -50,7 +50,7 @@ The eight story logs are given by story quests and also have their own chapter:
 
 | Quest | Asks for |
 |---|---|
-| Arrival at Bastion Zero | `checkmark` |
+| You Are Here | `checkmark` |
 | Brass & Kinetic Salvage | `create:andesite_alloy`, `item_tag(c:ingots/brass)` ×4 |
 | Forge the Iron Remote | `armageddon_mod:iron_remote` |
 | The Iron Keeper | advancement `armageddon_mod:the_iron_keeper` |
@@ -153,9 +153,9 @@ The eight story logs are given by story quests and also have their own chapter:
 |---|---|
 | Terra-Prime Hero Salvage | `marvel:suit_table` |
 | Vibranium & Adamantium | `marvel:vibranium_ingot`, `marvel:adamantium_ingot` |
-| [COLLISION #1] Foreign Arcane Resonance (optional) | advancement `lead_leylines:collision_1_nether` |
-| [COLLISION #2] Orbital Signal Detected (optional) | advancement `lead_leylines:collision_2_orbital` |
-| [COLLISION #3] Spiritual Surge (optional) | advancement `lead_leylines:act1_anchor_failed` |
+| Every Lamp at Once (optional) | advancement `lead_leylines:collision_1_nether` |
+| Not a Star (optional) | advancement `lead_leylines:collision_2_orbital` |
+| The Ground Has Somewhere to Be (optional) | advancement `lead_leylines:act1_anchor_failed` |
 
 
 ## Technical behaviour

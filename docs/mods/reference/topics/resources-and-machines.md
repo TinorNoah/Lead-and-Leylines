@@ -102,8 +102,8 @@
 | Mixer | `modern_industrialization:{bronze,steel,electric}_mixer` | [Modern Industrialization](../entries/modern-industrialization.md) |
 | MV cables | `modern_industrialization:{cupronickel,electrum}_cable` | [Modern Industrialization](../entries/modern-industrialization.md) |
 | Nuclear hatches | `modern_industrialization:nuclear_{item,fluid}_hatch` | [Modern Industrialization](../entries/modern-industrialization.md) |
-| Nuclear Reactor | `modern_industrialization:nuclear_reactor` | [Modern Industrialization](../entries/modern-industrialization.md) |
 | Nuclear Reactor | (see power table) `modern_industrialization:nuclear_reactor` | [Modern Industrialization](../entries/modern-industrialization.md) |
+| Nuclear Reactor | `modern_industrialization:nuclear_reactor` | [Modern Industrialization](../entries/modern-industrialization.md) |
 | Oil Drilling Rig | `modern_industrialization:oil_drilling_rig` | [Modern Industrialization](../entries/modern-industrialization.md) |
 | Oritech through Create | `lead_leylines:oritech_create/*` | [Datapacks and forced resource packs](../pack/datapacks.md) |
 | Overdrive Module | `modern_industrialization:overdrive_module` | [Modern Industrialization](../entries/modern-industrialization.md) |

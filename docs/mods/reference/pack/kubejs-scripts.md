@@ -9,7 +9,7 @@ gaps = []
 
 # KubeJS scripts
 
-The pack's own scripts under `pack/kubejs/`: the story items, the recipe gates between mods, the dimension locks, and the first build of the spawn hub. Every player meets the dimension locks and boss-summon recipes.
+The pack's own scripts under `pack/kubejs/`: the story items, the recipe gates between mods, the dimension locks, and the Bastion Zero hub with its ward. Every player meets the dimension locks and boss-summon recipes.
 
 ## In this pack
 
@@ -20,10 +20,11 @@ The pack's own scripts under `pack/kubejs/`: the story items, the recipe gates b
 | `server_scripts/fractured_realities_recipes.js` | Gated recipes, boss summons, keystones, seals, Ark parts |
 | `server_scripts/dimension_locks_and_collisions.js` | Dimension locks, server announcements, Apotheosis tiers, lore reader |
 | `server_scripts/armageddon_gear_tags.js` | Puts other mods' gear into [Armageddon](../entries/armageddon.md) tier tags |
-| `server_scripts/big_lost_city_spawn.js` | Builds the hub once on a new world and moves spawn there |
+| `server_scripts/bastion_zero.js` | Places the hub once on a new world, moves spawn there, and keeps hostile mobs out |
+| `startup_scripts/bastion_zero_blocks.js` | Registers 43 building blocks for the hub |
 | `server_scripts/first_join_guides.js` | Takes back three guide books that mods hand out on login |
 | `server_scripts/tag_fixes.js` | Removes five broken tag entries; hides Iron's Spells blood fluid from recipe viewers to stop a Mekanism creative-menu crash |
-| `client_scripts/hide_apokinetics_prompt.js` | Removes the Apokinetics donation message (local change, not committed) |
+| `client_scripts/hide_apokinetics_prompt.js` | Removes the Apokinetics donation message |
 
 ### Problems found
 
@@ -52,7 +53,11 @@ Locks cancel `EntityTravelToDimensionEvent`, so they catch portals, waystones, T
 
 These scripts do not lock the other modded dimensions, such as `kryzenth:*`, `patakos_bosses:colossus_lair`, `infinity_gauntlet:*`, `theoreticalsciences:*`, and `excessive_utilities:*`. Some mods add their own gate; see their pages.
 
-**Spawn hub in this checkout.** On a new world the script finds the nearest Big Lost City landmark, tries the four sides, picks the flattest, runs `lead_leylines:bastion_zero/build`, sets spawn, and sets `spawnRadius` to 0. It runs once per save and never on an existing one.
+**Spawn hub.** On the first start of a new world, `bastion_zero.js` finds the nearest Big Lost City landmark within 100 chunks of the origin (or uses the default spawn), and compares terrain heights around it. It picks level, dry ground clear of other structures, places `lead_leylines:bastion_zero`, extends its foundations, and builds steps from the south gate. Spawn is set in the arrival hall with `spawnRadius` 0, and the position is saved in `ll_bastion_zero`. Existing worlds are never changed.
+
+**The ward.** Within 56 blocks of the hub's centre, measured as a square, no hostile mob can appear, not even from an egg or a summon. Any that walks in turns to smoke within half a second, and neutral mobs calm down. Out to 128 blocks, wild hostile spawns are cancelled, but spawners, eggs, and summoned bosses still work. So no boss can be fought inside the base.
+
+**Lock messages** no longer name the boss that opens a dimension. A player learns it only from the quest book.
 
 ## Bosses, raids and events
 
@@ -121,29 +126,29 @@ Other gated recipes. The script removes the original and adds a dearer one:
 | Rocket pad and rocket assembly | `reinhardtshbm:{launch_pad_rocket,machine_rocket_assembly}` | Sovereign's Crown (kept), Nebula Cores |
 | MI replicator | `modern_industrialization:replicator` | 4 Omniversal Cores (kept) |
 
+Hub blocks have no recipe in the scripts, so they are creative only, or mined from the base with a pickaxe:
+
+| Name | ID | Use |
+|---|---|---|
+| Hull, masonry, and floors | `kubejs:bastion_*` | Plating, panels, bricks, tiles, lights, crates, girders, stairs, slabs, a wall |
+| Instruments | `kubejs:{console_wave,console_map,console_static,server_rack,sample_drawers,notice_board,chalkboard,specimen_tank,holo_table,desk_papers}` | Decoration; some glow. They do nothing |
+| Floor emblem | `kubejs:{emblem_tl,emblem_tr,emblem_bl,emblem_br}` | Decoration |
+| The Anchor | `kubejs:{anchor_shard,anchor_shard_dim,rift_scar}` | Decoration, glowing |
+
 ## Lore and guidance
 
 Eight readable items, right-click to print the text. An Overworld chest from the list has a 14% chance of one. The other tables set their own chance; see [datapacks](datapacks.md).
 
 | Name | ID | Found in | Says |
 |---|---|---|---|
-| Bastion Zero | `kubejs:lore_datapad_bastion` | Dungeons, mineshafts, outposts, ruined portals | Vance: a city block landed in a strange forest |
-| The Twelve Seals | `kubejs:lore_datapad_keepers` | Same, and mansions, stronghold libraries, jungle temples | Kael: the Keepers hold the planet together |
-| The Verdant Veil | `kubejs:lore_tablet_verdant` | Mansions, stronghold libraries, jungle temples | Lyra: the Twilight Ruler guards the oldest leyline root |
-| The Scorched Crucible | `kubejs:lore_tablet_crucible` | Nether fortresses and bastions | What lies under Eldorath's seal |
-| The Chromatic Bleed | `kubejs:lore_datapad_chromatic` | Ancient cities | Solis: reality is wearing thin |
-| Anchor Collapse | `kubejs:lore_datapad_failure` | Ancient cities, Nether | The Anchor fails. It can be found before the event, so it spoils it |
-| Crown of Dominion | `kubejs:lore_tablet_dominion` | End cities | How to bind the Twelve |
-| Orbital Ark | `kubejs:lore_datapad_ark` | End cities | The Ark plan |
-
-### Merged on main, not in this checkout
-
-Read from `origin/main` (`ba44a88b`):
-
-- `bastion_zero.js` replaces `big_lost_city_spawn.js`. It places a 101-block-wide structure, joins it to the terrain, and starts players in an arrival hall. The position is saved in `ll_bastion_zero`.
-- **The ward:** within 56 blocks of the centre, hostile mobs cannot spawn or enter and are removed as smoke, and neutral mobs calm down. Out to 128 blocks, wild hostile spawns are cancelled. Mobs from eggs, spawners, and commands still appear there.
-- `bastion_zero_blocks.js` adds 43 building blocks (`kubejs:bastion_*`, consoles, `kubejs:anchor_shard`, `kubejs:rift_scar`). They have no recipe in the scripts.
-- Lock messages, announcements, and all eight lore texts are rewritten as short, indirect lines. The locks themselves are the same.
+| Water-Stained Datapad | `kubejs:lore_datapad_bastion` | Dungeons, mineshafts, outposts, ruined portals | A diary, day fourteen |
+| Datapad in a Ration Tin | `kubejs:lore_datapad_keepers` | Same, and mansions, stronghold libraries, jungle temples | Notes on twelve places |
+| Tablet with a Pressed Leaf | `kubejs:lore_tablet_verdant` | Mansions, stronghold libraries, jungle temples | The last hour of evening |
+| Warm Tablet | `kubejs:lore_tablet_crucible` | Nether fortresses and bastions | He built the door to keep the fire in, then sat on our side of it |
+| Datapad with a Cracked Lens | `kubejs:lore_datapad_chromatic` | Ancient cities | Solis dropped a light shard, and someone put it back |
+| Datapad, Handled Too Often | `kubejs:lore_datapad_failure` | Ancient cities, Nether | It worked for four seconds; then everyone tried to go home by the same door. Can be found before the event |
+| Thumb-Worn Tablet | `kubejs:lore_tablet_dominion` | End cities | The crown was made to be held out to whoever came next |
+| Bundle of Workshop Notes | `kubejs:lore_datapad_ark` | End cities | Pell started the Ark with very wide doors |
 
 ## Integrations
 

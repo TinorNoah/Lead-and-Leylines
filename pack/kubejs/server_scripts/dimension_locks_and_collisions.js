@@ -8,35 +8,35 @@ const ResourceLocation = Java.loadClass('net.minecraft.resources.ResourceLocatio
 const DIMENSION_LOCKS = {
   'twilightforest:twilight_forest': {
     adv: 'armageddon_mod:the_emerald_keeper',
-    msg: 'The Emerald Seal binds the Verdant Veil. Defeat Arion, Tyrant of the Emerald Wrath.',
+    msg: 'The water shows a forest that isn\'t here. Something green and furious is still holding it shut.',
   },
   'minecraft:the_nether': {
     adv: 'armageddon_mod:overworld_conqueror',
-    msg: 'The Scorched Crucible is locked. Defeat Eldorath the Ancient Builder (Overworld Conqueror).',
+    msg: 'Heat, and then nothing. Whoever built this lock is still standing beside it.',
   },
   'neovitae:dungeon': {
     adv: 'armageddon_mod:overworld_conqueror',
-    msg: 'The Blood Dungeon requires the Nether Seal to be broken (Defeat Eldorath).',
+    msg: 'The door has a pulse. It isn\'t yours yet.',
   },
   'spectrum:deeper_down': {
     adv: 'armageddon_mod:the_netherite_keeper',
-    msg: 'The Chromatic Abyss is veiled. Defeat Zoranth, the Forgotten One.',
+    msg: 'The colours stop at the edge. Someone has been forgotten here, and they are in the way.',
   },
   'deeperdarker:otherside': {
     adv: 'armageddon_mod:the_netherite_keeper',
-    msg: 'The Otherside trembles behind the Netherite Seal. Defeat Zoranth, the Forgotten One.',
+    msg: 'Something on the far side leans on the door when you do. It isn\'t time.',
   },
   'minecraft:the_end': {
     adv: 'armageddon_mod:the_elvenite_keeper',
-    msg: 'The Astral Shatter is locked. Defeat The Elvenite Paladin.',
+    msg: 'The dark looks back, politely, and waits. Someone sworn to this door has not let you by.',
   },
   'eternal_starlight:starlight': {
     adv: 'armageddon_mod:the_cataclysm_keeper',
-    msg: 'The Starlight Frontier opens only after Act I fails and The Calamities fall.',
+    msg: 'You can see the stars from here. They do not know you yet.',
   },
   'spectrum:the_conservatory': {
     adv: 'armageddon_mod:the_blood_keeper',
-    msg: 'The Conservatory is sealed by blood. Defeat Sanghor, Lord of Blood.',
+    msg: 'The glass is warm, and it is red all the way through. Not while its owner lives.',
   },
 }
 
@@ -57,7 +57,7 @@ const HBM_SPACE_DIMS = [
 for (const dimId of HBM_SPACE_DIMS) {
   DIMENSION_LOCKS[dimId] = {
     adv: 'lead_leylines:act2_sovereigns_crown',
-    msg: 'The Orbital Corridor is closed. Awaken The Sovereign\'s Crown (Complete Act II: Dominion).',
+    msg: 'The sky will not hold still long enough to climb.',
   }
 }
 
@@ -163,13 +163,13 @@ for (const advId of WATCHED_ADVANCEMENTS) {
 
     if (advId === 'armageddon_mod:overworld_conqueror') {
       grantCustomAdvancement(player, 'lead_leylines:collision_1_nether')
-      server.tell(Text.gold('[FRACTURE ALERT] ').append(Text.red('Collision #1 detected! The Nether Seal has broken and foreign resonant energies are bleeding into Bastion Zero.')))
+      server.tell(Text.gray('Every flame you can see leans the same way, and then stands up straight again. Somewhere behind you, something has stopped moving.').italic())
     } else if (advId === 'lead_leylines:act1_anchor_failed') {
-      server.tell(Text.darkRed('[CRITICAL ALERT] ').append(Text.red('The Rift Anchor overloaded and shattered! Armageddon Hardmode unleashed — Act II: Dominion is now unlocked.')))
+      server.tell(Text.red('A sound like a held breath let go. The ground has somewhere to be.').italic())
     } else if (advId === 'lead_leylines:act2_sovereigns_crown') {
-      server.tell(Text.lightPurple('[DOMINION] ').append(Text.aqua('The Sovereign\'s Crown has awakened! Orbital Launch Corridor stabilized — Act III: The Chronos-Singularity Ark is now unlocked.')))
+      server.tell(Text.gold('The sky holds still. It seems to be waiting for you to speak first.').italic())
     } else if (advId === 'lead_leylines:act3_omniversal_victory') {
-      server.tell(Text.gold('[CONFLUENCE COMPLETE] ').append(Text.green('Zero-Point Purge defeated! The New Confluence is compiled — Post-Game Omniversal recipes unlocked.')))
+      server.tell(Text.white('Somebody, a long way off, is finishing a joke.').italic())
     }
   })
 }
@@ -186,7 +186,7 @@ PlayerEvents.loggedIn(event => {
 PlayerEvents.advancement('minecraft:end/kill_dragon', event => {
   const { player, server } = event
   grantCustomAdvancement(player, 'lead_leylines:collision_2_orbital')
-  server.tell(Text.aqua('[FRACTURE ALERT] ').append(Text.yellow('Collision #2 detected! An unidentified orbital signal just crashed through the Astral Shatter.')))
+  server.tell(Text.gray('One of the stars blinks. A moment later, it blinks again, exactly as long.').italic())
 })
 
 // Sync Gateway / item milestones when players pick up or hold Finale drops
@@ -205,36 +205,39 @@ for (const [itemId, advId] of Object.entries(ITEM_ADVANCEMENT_MAP)) {
 // 3. Collectible Lore Item Reader
 const LORE_TEXTS = {
   'kubejs:lore_datapad_bastion': [
-    '§b[COMMANDER VANCE — LOG #01: BASTION ZERO]',
-    '§7Day 14 since the sky tore open. Our city block landed smack inside an unfamiliar forest, with medieval walls a mile west. Keep the TaCZ armory locked until the Iron Colossus stops jamming our smelters.',
+    '§b[Vance, fourteenth day]',
+    '§7I keep starting this with the date, and I keep crossing it out. Forty-one of us tonight. A man arrived with half a piano. We asked him what happened to the rest and he said, "She is still playing it."',
+    '§7I have given everybody a job. It does not matter what the job is.',
   ],
   'kubejs:lore_datapad_keepers': [
-    '§b[WARDEN KAEL — BRIEFING #02: THE TWELVE SEALS]',
-    '§7The Keepers are not monsters—they are emergency pins holding the planet\'s crust together. Break them in order, or the elements themselves refuse to bond.',
+    '§b[Kael, scratched on the back of a ration card]',
+    '§7Twelve. I have found where twelve of them stand. They do not hunt and they do not wander. I drew the places on one sheet for Ilse and she went very quiet, and then she joined them up.',
+    '§7I have asked her not to show it to anybody yet.',
   ],
   'kubejs:lore_tablet_verdant': [
-    '§a[ARCHIVIST LYRA — TABLET #03: THE VERDANT VEIL]',
-    '§7The Twilight canopy does not obey our sun. Its Ruler at the Final Castle guards the oldest leyline root, while dragons roost on the frozen ridges beyond.',
+    '§a[A stone tablet. The hand is old, but somebody has pressed a fresh leaf into it.]',
+    '§7It is always the last hour of evening here. We asked the trees when morning would come. They said that we had asked them that yesterday, and that they were sorry.',
   ],
   'kubejs:lore_tablet_crucible': [
-    '§6[INSCRIPTION #04: THE SCORCHED CRUCIBLE]',
-    '§7Beneath Eldorath\'s seal lies an ocean of brimstone, crude oil, and fire-wyrms. Blood altars and arcane steel forge what surface fire cannot.',
+    '§6[A tablet, still warm]',
+    '§7He built the door to keep the fire in. Then he sat down on our side of it, so that we would not think he had done it to be cruel.',
   ],
   'kubejs:lore_datapad_chromatic': [
-    '§d[DR. ARIS SOLIS — REPORT #05: CHROMATIC BLEED]',
-    '§7White light split into solid matter deep underground. Between Spectrum\'s pigments, the Otherside\'s sculk, and Qliphoth\'s anomalies, reality is wearing thin.',
+    '§d[Solis, recording 5]',
+    '§7Down here the light comes apart, and you can pick up the pieces. I dropped a blue one. I heard it land. Then I heard somebody, very carefully, put it back where I had found it.',
+    '§7I said thank you. I am a scientist, but I was raised properly.',
   ],
   'kubejs:lore_datapad_failure': [
-    '§c[EMERGENCY LOG #06: ANCHOR COLLAPSE]',
-    '§7The Six Keystones weren\'t enough to mend the Anchor—they overloaded it. Hardmode breaches are pouring out. If we cannot heal this world, we must dominate it long enough to build an Ark.',
+    '§c[Unsigned. The handwriting changes twice.]',
+    '§7It worked. That is what I need somebody to understand. For about four seconds it worked, and I could smell my own kitchen. Then every one of us, all at once, tried to go home by the same door.',
   ],
   'kubejs:lore_tablet_dominion': [
-    '§5[CODEX #07: CROWN OF DOMINION]',
-    '§7Bind all Twelve Keepers into Twelve Fracture Seals inside the Hephaestus Forge. Only the Sovereign\'s Crown can hold the sky steady for an orbital launch.',
+    '§5[A tablet. The last line has been worn smooth by thumbs.]',
+    '§7It was never made to be worn. It was made to be held out, to whoever came next, by somebody who was very tired.',
   ],
   'kubejs:lore_datapad_ark': [
-    '§b[PROJECT CHRONOS #08: ORBITAL ARK]',
-    '§7With the Crown holding the Fracture at bay, HBM\'s launch pads can finally pierce the stratosphere. Harvest the moons, tame Singulo\'s black hole, and compile a new Confluence.',
+    '§b[Pell, spare paper, coffee ring]',
+    '§7Everyone keeps asking me how big it has to be. I said, how many are coming? And nobody would answer me. So I have started with the doors. I am making the doors really wide.',
   ],
 }
 

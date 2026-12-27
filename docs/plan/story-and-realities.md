@@ -40,15 +40,11 @@ Bastion Zero is both the mechanical spawn safe-zone and the thematic heart of th
   - Overworld uses `"minecraft:overworld=rarecities"` so isolated ruined city districts generate organically alongside `Towns and Towers` and `Medieval Buildings`.
   - `"lostcities:lostcity=default"` provides a dense ruined-metropolis dimension locked behind **The Iron Colossus** (`armageddon_mod:the_iron_keeper`).
 - **Hub Protection & Pacing (`pack/config/incontrol/spawn.json`)**:
-  - Hostile natural spawns denied within `96` blocks of Overworld world spawn.
+  - Hostile natural spawns denied within `96` blocks of Overworld world spawn; `bastion_zero.js` keeps every hostile mob out of the base itself.
   - `iceandfire:ice_dragon` and `iceandfire:lightning_dragon` buffered beyond `1,500` blocks of spawn.
   - Early-zone (`<800` blocks) `armedskeletons`, `born_in_chaos_v1`, and `tacz_bandits` reduced by `50%`.
   - Nether hostile cap fixed at `45` per player to keep co-op excursions playable.
-- **Four Hub Liaisons (`Easy NPC` bundle)**:
-  - **Commander Vance** (Military & Industry — Armory bunker)
-  - **Archivist Lyra** (Magic & Lore — Cracked observatory)
-  - **Warden Kael** (Bosses & Keepers — Shattered Rift Anchor steps)
-  - **Dr. Aris Solis** (Powers & Anomalies — Containment lab, tracks Live Collisions)
+- **The people there** know only that worlds are colliding. This page is the designers' view and holds the answers; nothing on it may be said in dialogue, item text, or broadcasts. See the writing rules in [`docs/bastion-zero-hub.md`](../bastion-zero-hub.md).
 
 ---
 
@@ -58,8 +54,8 @@ To sell the feeling that **new realities are still crashing into Bastion Zero ov
 
 | Event | Trigger | Advancement ID | Quest Hook ID (`powers_fracture_shards`) | Broadcast & Role |
 |---|---|---|---|---|
-| **Collision #1: Nether Breach** | Defeat **Eldorath** (`armageddon_mod:overworld_conqueror`) | `lead_leylines:collision_1_nether` | `200000000000117B` (hidden until `200000000000103B`) | Announces foreign resonant energies bleeding into Bastion Zero; future **Tier 3–4 magic/cursed anime power wave** hook |
-| **Collision #2: Orbital Impact** | Slay **Ender Dragon** (`minecraft:end/kill_dragon`) | `lead_leylines:collision_2_orbital` | `200000000000117E` (hidden until `200000000000107E`) | Announces an unidentified orbital signal crashing through the Astral Shatter; future **Ben 10 / Omnitrix & alien DNA wave** hook |
+| **Collision #1: Nether Breach** | Defeat **Eldorath** (`armageddon_mod:overworld_conqueror`) | `lead_leylines:collision_1_nether` | `200000000000117B` (hidden until `200000000000103B`) | A one-line unexplained omen in chat; future **Tier 3–4 magic/cursed anime power wave** hook |
+| **Collision #2: Orbital Impact** | Slay **Ender Dragon** (`minecraft:end/kill_dragon`) | `lead_leylines:collision_2_orbital` | `200000000000117E` (hidden until `200000000000107E`) | A one-line unexplained omen in chat; future **Ben 10 / Omnitrix & alien DNA wave** hook |
 | **Collision #3: Anchor Failure** | Complete Act I (`lead_leylines:act1_anchor_failed`) | `lead_leylines:act1_anchor_failed` | `2000000000001181` (hidden until `200000000000109C`) | Unleashes Armageddon Hardmode, reveals Act II chapters, and opens future **Tier 6–7 apex anime power wave** hook |
 
 ---
@@ -68,7 +64,7 @@ To sell the feeling that **new realities are still crashing into Bastion Zero ov
 
 Eight custom right-clickable lore items (`pack/kubejs/startup_scripts/fractured_realities_items.js`) deliver in-world backstory both as quest rewards (`lore_and_relics`) and rare exploration drops in vanilla/structure chests (via NeoForge `neoforge:add_table` global loot modifiers in [`pack/global_packs/required_data/lead-leylines-fractured-realities/data/lead_leylines/loot_modifiers/`](../../pack/global_packs/required_data/lead-leylines-fractured-realities/data/lead_leylines/loot_modifiers)):
 
-| Item ID | Author / Title | Lore Content | Chest Loot Pool (Chance) |
+| Item ID | Written by | What it is really about (the item only hints at it) | Chest Loot Pool (Chance) |
 |---|---|---|---|
 | `kubejs:lore_datapad_bastion` | Commander Vance — Log #01 | Day 14 since the Fracture; Iron Colossus jamming smelters & TaCZ armory | `overworld_lore` (`14%` across dungeons, mineshafts, outposts, ruined portals) |
 | `kubejs:lore_datapad_keepers` | Warden Kael — Briefing #02 | Keepers are emergency tectonic/dimensional pins holding the crust together | `overworld_lore` (`14%`), `verdant_lore` (`16%`) |

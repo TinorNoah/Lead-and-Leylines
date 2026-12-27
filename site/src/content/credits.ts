@@ -13,8 +13,14 @@ export const PACK_CREDITS = [
   },
   {
     role: "Pack License & Distribution",
-    name: "MIT Pack Definition + 623 Open/CurseForge/Modrinth Mods",
+    name: "MIT Pack Definition + 700+ Open/CurseForge/Modrinth Mods",
     detail: "Packwiz manifests, configs, and scripts are MIT-licensed; mod jars remain property of their respective authors.",
     link: "https://github.com/TinorNoah/Lead-and-Leylines/blob/main/LICENSE",
+  },
+  {
+    role: "Site Artwork",
+    name: "Drawn for this page",
+    detail: "The island, realm models and Keeper portraits are our own drawings, not screenshots. In-game bosses and places look different.",
+    link: "https://github.com/TinorNoah/Lead-and-Leylines",
   },
 ];

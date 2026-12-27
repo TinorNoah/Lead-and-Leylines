@@ -2,13 +2,14 @@
 
 # Creatures and NPCs
 
-73 rows from the "Creatures and NPCs" tables. The page has the details.
+81 rows from the "Creatures and NPCs" tables. The page has the details.
 
 | Name | ID | Page |
 |---|---|---|
 | Allay | `easy_npc:allay` | [Easy NPC: Core](../entries/easy-npc-core.md) |
 | All hostile mobs | `minecraft:the_nether` | [Configs](../pack/configs.md) |
 | All hostile mobs | `minecraft:overworld` | [Configs](../pack/configs.md) |
+| Anchor failed | `lead_leylines:act1_anchor_failed` | [Datapacks and forced resource packs](../pack/datapacks.md) |
 | Ancient Allay | `armageddon_mod:ancient_allay` | [Armageddon](../entries/armageddon.md) |
 | Angry Enderman | `armageddon_mod:angry_enderman` | [Armageddon](../entries/armageddon.md) |
 | Archivist Lyra | `easy_npc:preset/humanoid_slim/archivist_lyra` | [Datapacks and forced resource packs](../pack/datapacks.md) |
@@ -24,30 +25,36 @@
 | Doppler | `easy_npc:doppler` | [Easy NPC: Core](../entries/easy-npc-core.md) |
 | Dr. Aris Solis | `easy_npc:preset/humanoid/dr_aris_solis` | [Datapacks and forced resource packs](../pack/datapacks.md) |
 | Drowned | `minecraft:drowned` | [Artifacts](../entries/artifacts.md) |
+| Eldorath dead | `lead_leylines:collision_1_nether` | [Datapacks and forced resource packs](../pack/datapacks.md) |
 | Ender Dragon | `minecraft:ender_dragon` | [Datapacks and forced resource packs](../pack/datapacks.md) |
-| Enderman | `minecraft:enderman` | [HazentouveLib](../entries/hazentouvelib.md) |
+| Ender Dragon dead | `lead_leylines:collision_2_orbital` | [Datapacks and forced resource packs](../pack/datapacks.md) |
 | Enderman | `minecraft:enderman` | [Datapacks and forced resource packs](../pack/datapacks.md) |
+| Enderman | `minecraft:enderman` | [HazentouveLib](../entries/hazentouvelib.md) |
 | Enderman | `easy_npc:enderman` | [Easy NPC: Core](../entries/easy-npc-core.md) |
 | Epic Fight bodies (22) | `easy_npc:epic_fight_{cave_spider,creeper,drowned,enderman,evoker,humanoid,humanoid_slim,husk,iron_golem,piglin,piglin_brute,pillager,skeleton,spider,stray,vex,vindicator,witch,wither_skeleton,zombie,zombie_villager,zombified_piglin}_raw` | [Easy NPC: Core](../entries/easy-npc-core.md) |
 | Evoker, Illusioner, Pillager, Vindicator | `easy_npc:{evoker,illusioner,pillager,vindicator}` | [Easy NPC: Core](../entries/easy-npc-core.md) |
 | Fairy | `easy_npc:fairy` | [Easy NPC: Core](../entries/easy-npc-core.md) |
 | Fox | `easy_npc:fox` | [Easy NPC: Core](../entries/easy-npc-core.md) |
-| Ghast | `minecraft:ghast` | [Artifacts](../entries/artifacts.md) |
 | Ghast | `easy_npc:ghast` | [Easy NPC: Core](../entries/easy-npc-core.md) |
+| Ghast | `minecraft:ghast` | [Artifacts](../entries/artifacts.md) |
 | Ghast | `minecraft:ghast` | [Datapacks and forced resource packs](../pack/datapacks.md) |
 | Horse, Skeleton Horse, Zombie Horse | `easy_npc:{horse,skeleton_horse,zombie_horse}` | [Easy NPC: Core](../entries/easy-npc-core.md) |
 | Humanoid | `easy_npc:humanoid` | [Easy NPC: Core](../entries/easy-npc-core.md) |
 | Husk | `minecraft:husk` | [Artifacts](../entries/artifacts.md) |
 | Ice and lightning dragons | `iceandfire:{ice_dragon,lightning_dragon}` | [Configs](../pack/configs.md) |
+| Ilse Varn | `easy_npc:preset/humanoid_slim/ilse_varn` | [Datapacks and forced resource packs](../pack/datapacks.md) |
 | Industrialist | `modern_industrialization:industrialist` | [Modern Industrialization](../entries/modern-industrialization.md) |
 | Iron Golem | `easy_npc:iron_golem` | [Easy NPC: Core](../entries/easy-npc-core.md) |
 | Little Sword Goblin, Little Mage Goblin | `armageddon_mod:{little_sword_goblin,little_mage_goblin}` | [Armageddon](../entries/armageddon.md) |
 | Magma cube | `minecraft:magma_cube` | [Datapacks and forced resource packs](../pack/datapacks.md) |
+| Maren Tull | `easy_npc:preset/humanoid/maren_tull` | [Datapacks and forced resource packs](../pack/datapacks.md) |
 | Mimic | `artifacts:mimic` | [Artifacts](../entries/artifacts.md) |
 | NPC Bullet | `easy_npc:npc_bullet` | [Easy NPC: Core](../entries/easy-npc-core.md) |
 | NPC Item Projectile | `easy_npc:npc_item_projectile` | [Easy NPC: Core](../entries/easy-npc-core.md) |
 | Orc | `easy_npc:orc` | [Easy NPC: Core](../entries/easy-npc-core.md) |
 | Orc Warrior | `easy_npc:orc_warrior` | [Easy NPC: Core](../entries/easy-npc-core.md) |
+| Oren Vash | `easy_npc:preset/humanoid/oren_vash` | [Datapacks and forced resource packs](../pack/datapacks.md) |
+| Pell | `easy_npc:preset/humanoid_slim/pell` | [Datapacks and forced resource packs](../pack/datapacks.md) |
 | Phantom | `minecraft:phantom` | [Datapacks and forced resource packs](../pack/datapacks.md) |
 | Pig | `easy_npc:pig` | [Easy NPC: Core](../entries/easy-npc-core.md) |
 | Piglin | `minecraft:piglin` | [Datapacks and forced resource packs](../pack/datapacks.md) |
@@ -63,6 +70,7 @@
 | Skeleton, Stray, Bogged, Wither Skeleton | `easy_npc:{skeleton,stray,bogged,wither_skeleton}` | [Easy NPC: Core](../entries/easy-npc-core.md) |
 | Slime | `easy_npc:slime` | [Easy NPC: Core](../entries/easy-npc-core.md) |
 | Slim Humanoid | `easy_npc:humanoid_slim` | [Easy NPC: Core](../entries/easy-npc-core.md) |
+| Sovereign's Crown | `lead_leylines:act2_sovereigns_crown` | [Datapacks and forced resource packs](../pack/datapacks.md) |
 | Spider, Cave Spider | `easy_npc:{spider,cave_spider}` | [Easy NPC: Core](../entries/easy-npc-core.md) |
 | Stray | `minecraft:stray` | [Artifacts](../entries/artifacts.md) |
 | The Discord Illusion | `armageddon_mod:the_discord_illusion` | [Armageddon](../entries/armageddon.md) |
@@ -75,7 +83,7 @@
 | Wither | `minecraft:wither` | [Datapacks and forced resource packs](../pack/datapacks.md) |
 | Wither Skeleton | `minecraft:wither_skeleton` | [Artifacts](../entries/artifacts.md) |
 | Wolf | `easy_npc:wolf` | [Easy NPC: Core](../entries/easy-npc-core.md) |
-| Zombie | `minecraft:zombie` | [Artifacts](../entries/artifacts.md) |
 | Zombie | `minecraft:zombie` | [Datapacks and forced resource packs](../pack/datapacks.md) |
+| Zombie | `minecraft:zombie` | [Artifacts](../entries/artifacts.md) |
 | Zombie, Husk, Drowned | `easy_npc:{zombie,husk,drowned}` | [Easy NPC: Core](../entries/easy-npc-core.md) |
 | Zombie Villager | `easy_npc:zombie_villager` | [Easy NPC: Core](../entries/easy-npc-core.md) |

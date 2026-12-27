@@ -2,16 +2,10 @@ import type { Metadata } from "next";
 import localFont from "next/font/local";
 import { cookies } from "next/headers";
 
-import { AmbientBackdrop } from "@/components/AmbientBackdrop";
-import { CardSvgSprite } from "@/components/CardSvgSprite";
 import { ModeHeadSync } from "@/components/ModeHeadSync";
 import { ModeTransitionLayer } from "@/components/ModeTransitionLayer";
-import { SiteTooltipLayer } from "@/components/SiteTooltipLayer";
-import {
-  LEAD_FONT_CSS,
-  LEYLINE_FONT_CSS,
-  ModeFontPrefetcher,
-} from "@/lib/fontLoader";
+import { ModeFontPrefetcher } from "@/lib/fontLoader";
+import { fontUrl, LEAD_FONT_CSS, LEYLINE_FONT_CSS } from "@/lib/fonts";
 import { PreferencesProvider, type DualityMode, type SiteTheme } from "@/lib/preferences";
 
 import "./globals.css";
@@ -38,27 +32,27 @@ const SITE_URL = process.env.NEXT_PUBLIC_SITE_URL || "https://leadandlines.brain
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
   title: {
-    default: "Lead & Leylines · NeoForge 1.21.1 Campaign Modpack",
+    default: "Lead & Leylines · Minecraft modpack",
     template: "%s · Lead & Leylines",
   },
   description:
-    "Two doctrines collide across twenty fractured realms: rotary gearwork & firearms meet arcane spellcraft in a 10-tier NeoForge 1.21.1 campaign.",
+    "A Minecraft modpack with two sides: machines and guns on one, magic on the other. More than 700 mods and 20 realms.",
   icons: {
     icon: [{ url: "/favicon-lead.svg", type: "image/svg+xml" }],
     apple: [{ url: "/favicon-lead.svg", type: "image/svg+xml" }],
   },
   openGraph: {
     type: "website",
-    title: "Lead & Leylines · NeoForge 1.21.1 Modpack",
+    title: "Lead & Leylines · Minecraft modpack",
     description:
-      "623 mods forged into one 10-tier campaign: progression roadmap, install guide, release diffs, and full searchable mod index.",
+      "Turn the island over, see what is on each side, and browse more than 700 mods.",
     siteName: "Lead & Leylines",
   },
   twitter: {
     card: "summary_large_image",
-    title: "Lead & Leylines · NeoForge 1.21.1 Modpack",
+    title: "Lead & Leylines · Minecraft modpack",
     description:
-      "Explore the Lead & Leylines two-identity campaign, install requirements, progression tiers, and full mod index.",
+      "Turn the island over, see what is on each side, and browse more than 700 mods.",
   },
 };
 
@@ -83,9 +77,9 @@ export default async function RootLayout({ children }: LayoutProps<"/">) {
       style={
         {
           "--font-lead-display":
-            '"Barlow Condensed", "Barlow Condensed Fallback", ui-sans-serif, system-ui, sans-serif',
+            "Jersey, var(--font-plex-sans), system-ui",
           "--font-ley-display":
-            '"Cormorant Garamond", "Cormorant Garamond Fallback", Georgia, serif',
+            "Jacquard, var(--font-plex-sans), system-ui",
         } as React.CSSProperties
       }
       className={`${plexSans.variable} ${plexMono.variable} h-full antialiased`}
@@ -96,11 +90,7 @@ export default async function RootLayout({ children }: LayoutProps<"/">) {
           as="font"
           type="font/woff2"
           crossOrigin="anonymous"
-          href={
-            initialMode === "leyline"
-              ? "/fonts/cormorant-garamond-latin.woff2"
-              : "/fonts/barlow-condensed-700-latin.woff2"
-          }
+          href={fontUrl(initialMode)}
         />
         <link rel="preconnect" href="https://media.forgecdn.net" crossOrigin="anonymous" />
         <link rel="preconnect" href="https://cdn.modrinth.com" crossOrigin="anonymous" />
@@ -109,12 +99,9 @@ export default async function RootLayout({ children }: LayoutProps<"/">) {
       </head>
       <body className="flex min-h-full flex-col font-sans">
         <PreferencesProvider initialMode={initialMode} initialTheme={initialTheme}>
-          <CardSvgSprite />
-          <AmbientBackdrop />
           <ModeHeadSync />
           <ModeFontPrefetcher initialMode={initialMode} />
           <ModeTransitionLayer />
-          <SiteTooltipLayer />
           {children}
         </PreferencesProvider>
       </body>

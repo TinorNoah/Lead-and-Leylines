@@ -14,7 +14,7 @@ export const CURATED_MOD_DESCRIPTIONS: Record<string, string> = {
   "epic-fight-mod.pw.toml":
     "Transforms Minecraft melee into weighty, combo-driven souls-like combat with timed dodges and weapon arts.",
   "jei.pw.toml":
-    "Look up every crafting recipe, alloy line, boss drop, and fluid reaction across 623 mods in one keystroke.",
+    "Look up every crafting recipe, alloy line, boss drop, and fluid reaction across 700+ mods in one keystroke.",
   "mekanism.pw.toml":
     "Multiply ore yields 5x through pressurized gases, fusion and fission reactors, jetpacks, and MekaSuit armor.",
   "sodium.pw.toml":
@@ -29,8 +29,6 @@ export const CURATED_MOD_DESCRIPTIONS: Record<string, string> = {
     "Collect rare ink, hunt spell scrolls, and unleash dramatic multi-school spells cleanly alongside melee.",
   "farmers-delight.pw.toml":
     "Prep hearty soups, roasts, and cutting-board feasts that reward cooking variety with sustained expedition buffs.",
-  "ftb-library-forge.pw.toml":
-    "Shared UI foundation powering the pack's 20-chapter FTB Quests campaign, Teams, and Ultimine mining.",
   "curios.pw.toml":
     "Unlocks dedicated accessory slots on your character for rings, charms, spellbooks, goggles, and portable batteries.",
   "modern-industrialization.pw.toml":
@@ -41,8 +39,6 @@ export const CURATED_MOD_DESCRIPTIONS: Record<string, string> = {
     "Turns the calendar through 24 solar terms with falling autumn leaves, winter snowpacks, and seasonal crop cycles.",
   "industrial-foregoing.pw.toml":
     "Deploy clean electric machines for laser ore drills, automated mob farms, pink slime processing, and plastic tech.",
-  "refined-storage.pw.toml":
-    "Streamlined digital storage grids, wireless transmitters, and pattern crafters built for fast mid-game organization.",
   "spawn-mod.pw.toml":
     "Populates oceans, caves, and dodo islands with atmospheric creatures and hand-crafted coastal encounters.",
   "yungs-api-neoforge.pw.toml":
@@ -65,8 +61,6 @@ export const CURATED_MOD_DESCRIPTIONS: Record<string, string> = {
     "Extends Overworld biome woods and stones into stairs, slabs, and architectural trim for cohesive base builds.",
   "born-in-chaos.pw.toml":
     "Adds escalating nocturnal stalkers, cursed pumpkin juggernauts, and nightmare loot once dusk settles over Bastion Zero.",
-  "oh-the-biomes-weve-gone.pw.toml":
-    "Paints the Overworld, Nether, and End with dozens of dramatic forests, canyons, and mushroom expanses to chart.",
   "oritech.pw.toml":
     "Construct sleek animated multiblock refineries, laser extractors, particle accelerators, and drone logistics on Forge Energy.",
   "spectrum.pw.toml":
@@ -81,8 +75,6 @@ export const CURATED_MOD_DESCRIPTIONS: Record<string, string> = {
     "Shared enchantment and attribute helper linking Botany Pots with Fallen Gems and tooltip descriptions.",
   "alchemistry.pw.toml":
     "Break any item down to raw elements in Dissolvers and recombine custom compounds on your high-tech bench.",
-  "armageddon.pw.toml":
-    "Defines the pack's 10-tier Keeper gauntlet—each slain boss unlocks stronger gear tiers and sealed dimensions.",
   "artifacts.pw.toml":
     "Hunt elusive mimic chests for game-changing Curios relics like bunny slippers, scarf buffs, and crystal hearts.",
   "chipped.pw.toml":
@@ -123,10 +115,8 @@ export const CURATED_MOD_DESCRIPTIONS: Record<string, string> = {
     "Conquer monumental Cataclysm citadels—the Netherite Monstrosity, Harbinger, and Ignis—for Tier 5–9 relics.",
   "superb-warfare.pw.toml":
     "Build heavy artillery cannons, armored vehicles, and anti-material rifles to turn the tide against late-game swarms.",
-  "sky-aces.pw.toml":
+  "fighter-jets-overhaul.pw.toml":
     "Assemble supersonic fighter jets, carrier airbases, and warships to dominate fractured skies and oceans.",
-  "reinhardts-hbm-nuclear-tech.pw.toml":
-    "Launch multi-stage rockets from Earth across eleven planetary bodies to mine alien alloys in Act III.",
   "singulo.pw.toml":
     "Harvest rotating black-hole ergospheres and command autonomous android fabricators at the edge of the campaign.",
   "marvel-superheroes.pw.toml":

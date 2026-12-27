@@ -1,5 +1,6 @@
 import assert from "node:assert/strict";
 import { createHmac } from "node:crypto";
+import { existsSync, readFileSync } from "node:fs";
 
 import {
   CURSEFORGE_CHUNK_SIZE,
@@ -10,38 +11,24 @@ import {
   toCurseForgeModIds,
 } from "../src/lib/chunks.ts";
 import { CURATED_MOD_DESCRIPTIONS } from "../src/content/modDescriptions.ts";
-import { HOME_MODE_CONTENT } from "../src/content/homeModes.ts";
-import { MODE_CONTENT } from "../src/content/modes.ts";
-import {
-  CAMPAIGN_METRICS,
-  FAQ_ITEMS,
-  LAUNCHER_GUIDES,
-  PILLARS,
-  PROGRESSION_STAGES,
-} from "../src/content/packStory.ts";
-import {
-  CHANGELOG_ENTRIES,
-  DOCTRINE_QUIZ,
-  FRACTURED_REALMS,
-  KEEPER_BESTIARY,
-} from "../src/content/packWorld.ts";
+import { ISLAND_REALMS, ISLAND_SHOTS, ISLAND_SYSTEMS } from "../src/content/island.ts";
+import modLinks from "../src/data/mod-links.json";
+import { FAQ_ITEMS } from "../src/content/packStory.ts";
 import { HERO_MEDIA_SLOTS, PILLAR_MEDIA_SLOTS } from "../src/lib/mediaSlots.ts";
 import {
-  buildArcaneFormula,
   buildModCardMetaMap,
   FEATURED_PILLAR_FILES,
   parseModVersion,
-  toRoman,
 } from "../src/lib/modMeta.ts";
-import { RUNESTONE_TEMPLATES, SLAB_CLIP_PATHS } from "../src/data/runestone-templates.ts";
-import { MOD_META_BY_FILE, MOD_META_TOTAL } from "../src/data/mod-meta.ts";
-import { getCategoryTheme, getGraphNodeHex } from "../src/lib/categoryThemes.ts";
-import { computeLeylineGraph, getDependencyChain, parseDependencyEdges } from "../src/lib/dependencies.ts";
+import { parseDependencyEdges } from "../src/lib/dependencies.ts";
+import { cardArt, fitCards } from "../src/lib/cardArt.ts";
 import { displayName } from "../src/lib/format.ts";
+import { planTree } from "../src/lib/linkTree.ts";
 import { missingFetchableMods } from "../src/lib/metadata.ts";
 import { isPackReleaseTag, pickReleaseChannels } from "../src/lib/release.ts";
 import { computeRangeDiff, diffModCatalogs, type ReleaseHistoryEntry } from "../src/lib/releaseDiff.ts";
 import { buildSearchIndex, queryMods } from "../src/lib/search.ts";
+import { categoryLinks, clashes, layOutSky, SKY_PHONE, SKY_WIDE } from "../src/lib/skyLayout.ts";
 import { scrambleFrame, toSgaRunes } from "../src/lib/sga.ts";
 import {
   enrichSnapshotIfMissingMetadata,
@@ -196,7 +183,7 @@ function testReleaseCacheBehavior() {
 function testSearchIndex() {
   const mods: EnrichedMod[] = [
     {
-      file: "ae2.pw.toml",
+      file: "applied-energistics-2.pw.toml",
       name: "Applied Energistics 2",
       filename: "appliedenergistics2-19.2.0.jar",
       side: "both",
@@ -255,7 +242,7 @@ function testSearchIndex() {
   ];
 
   const downstreamCounts = new Map<string, number>([
-    ["ae2.pw.toml", 8],
+    ["applied-energistics-2.pw.toml", 8],
     ["create.pw.toml", 15],
   ]);
   const index = buildSearchIndex(mods, downstreamCounts);
@@ -319,58 +306,27 @@ function testSgaScramble() {
   assert.equal(scrambleFrame("Lead & Leylines", 0, 1, "leyline")[5], "&");
 }
 
-function testCategoryThemes() {
-  assert.equal(getCategoryTheme("nether").preset, "nether-embers");
-  assert.equal(getCategoryTheme("end").preset, "end-particles");
-  assert.equal(getCategoryTheme("magic").preset, "magic-runes");
-  assert.equal(getCategoryTheme("weapons").preset, "weapons-casings");
-  assert.equal(getCategoryTheme("create").preset, "create-cogs");
-  assert.equal(getCategoryTheme("", "lead").preset, "archive-motes");
-  assert.equal(getCategoryTheme("", "leyline").preset, "archive-motes");
-
-  const hexLuminance = (hex: string) => {
-    const r = Number.parseInt(hex.slice(1, 3), 16) / 255;
-    const g = Number.parseInt(hex.slice(3, 5), 16) / 255;
-    const b = Number.parseInt(hex.slice(5, 7), 16) / 255;
-    return (Math.max(r, g, b) + Math.min(r, g, b)) / 2;
-  };
-
-  for (const slug of ["stability", "biomes", "magic", "weapons", "create", "mekanism", ""]) {
-    const darkHex = getGraphNodeHex(slug, "lead", "dark");
-    const lightHex = getGraphNodeHex(slug, "leyline", "light");
-    assert.match(darkHex, /^#[0-9a-f]{6}$/);
-    assert.match(lightHex, /^#[0-9a-f]{6}$/);
-    const darkL = hexLuminance(darkHex);
-    const lightL = hexLuminance(lightHex);
-    assert.ok(darkL >= 0.54 && darkL <= 0.74, `unexpected dark lightness ${darkL} for ${slug}`);
-    assert.ok(lightL >= 0.28 && lightL <= 0.5, `unexpected light lightness ${lightL} for ${slug}`);
-  }
-
-  // Distinct subtitles per mode across all 30 categories and zero mode-copy leakage.
-  const leadSubs = MODE_CONTENT.lead.categorySubtitles;
-  const leySubs = MODE_CONTENT.leyline.categorySubtitles;
-  assert.equal(Object.keys(leadSubs).length, 31);
-  assert.equal(Object.keys(leySubs).length, 31);
-  for (const slug of Object.keys(leadSubs)) {
-    assert.notEqual(leadSubs[slug], leySubs[slug], `subtitle must differ for ${slug}`);
-    assert.ok(!/leyline|grimoire/i.test(leadSubs[slug]!), `leaked leyline copy in Lead subtitle: ${leadSubs[slug]}`);
-    assert.ok(!/brass|ordnance|blueprint/i.test(leySubs[slug]!), `leaked lead copy in Leyline subtitle: ${leySubs[slug]}`);
-  }
-  assert.notEqual(MODE_CONTENT.lead.modsPage.drawerConnectionsTitle, MODE_CONTENT.leyline.modsPage.drawerConnectionsTitle);
-  assert.ok(!/leyline/i.test(MODE_CONTENT.lead.modsPage.drawerConnectionsTitle));
-
+function testDescriptions() {
   // Verify >= 40 curated player-facing descriptions & complete pack story sections.
   assert.ok(Object.keys(CURATED_MOD_DESCRIPTIONS).length >= 50);
-  assert.equal(CAMPAIGN_METRICS.chapters, 20);
-  assert.equal(CAMPAIGN_METRICS.quests, 177);
-  assert.equal(PILLARS.length, 6);
-  assert.equal(PROGRESSION_STAGES.length, 4);
+  for (const file of Object.keys(CURATED_MOD_DESCRIPTIONS)) assert.ok(existsSync(`../pack/mods/${file}`), `${file} is described but not in the pack`);
+}
+
+function testIslets() {
+  const slugs = JSON.parse(readFileSync("../docs/installed/catalog.json", "utf8")).categories.map((c: { slug: string }) => c.slug);
+  for (const slug of [...slugs, "all", "void"]) {
+    for (const time of ["day", "night"]) {
+      for (const file of [`${slug}.webp`, `${slug}-turn.webp`]) {
+        assert.ok(existsSync(`public/islets/${time}/${file}`), `no island picture ${time}/${file}: see scripts/render-islets.mjs`);
+      }
+    }
+  }
 }
 
 function testDependencyGraph() {
   const mods: EnrichedMod[] = [
     {
-      file: "ae2.pw.toml",
+      file: "applied-energistics-2.pw.toml",
       name: "Applied Energistics 2",
       filename: "ae2.jar",
       side: "both",
@@ -429,88 +385,44 @@ function testDependencyGraph() {
   ];
 
   const edges = parseDependencyEdges(mods);
-  assert.ok(edges.some((e) => e.source === "applied-flux.pw.toml" && e.target === "ae2.pw.toml"));
-  assert.ok(edges.some((e) => e.source === "applied-flux.pw.toml" && e.target === "glodium.pw.toml" && e.kind === "library"));
+  assert.ok(edges.some((e) => e.source === "applied-flux.pw.toml" && e.target === "applied-energistics-2.pw.toml"));
+  assert.ok(edges.some((e) => e.target === "glodium.pw.toml"));
+  assert.deepEqual(parseDependencyEdges([mods[1]!]), [], "links only join mods in the given list");
 
-  const graph = computeLeylineGraph(mods);
-  assert.equal(graph.nodes.length, 3);
-  assert.ok(graph.boundingRadius > 0);
-  assert.ok(graph.topHubIds.length > 0 && graph.topHubIds.length <= 14);
-  for (const node of graph.nodes) {
-    assert.ok(Number.isFinite(node.x) && Number.isFinite(node.y) && Number.isFinite(node.z));
-    assert.ok(node.downstreamCount >= 0);
+  // Every link must point at a mod that is still in the pack.
+  for (const [file, targets] of Object.entries(modLinks as Record<string, string[]>)) {
+    for (const f of [file, ...targets]) assert.ok(existsSync(`../pack/mods/${f}`), `${f} is not in the pack: rerun scripts/site_mod_links.py`);
   }
-  const ae2Node = graph.nodes.find((n) => n.id === "ae2.pw.toml");
-  assert.equal(ae2Node?.downstreamCount, 1);
-  const chain = getDependencyChain("applied-flux.pw.toml", graph, 2);
-  assert.ok(chain.nodeIds.has("ae2.pw.toml"));
-  assert.ok(chain.nodeIds.has("glodium.pw.toml"));
+}
 
-  // Regression: "AE2 addons" in Kotlin blurb must NOT create AE2 -> Kotlin edge,
-  // and generic category groups like "Client" must not make "Client Tweaks" a flagship hub.
-  const regressionMods: EnrichedMod[] = [
-    mods[0]!,
-    {
-      file: "kotlin.pw.toml",
-      name: "Kotlin for Forge",
-      filename: "kotlin.jar",
-      side: "both",
-      folder: "mods",
-      kind: "mod",
-      source: "curseforge",
-      project_id: 4,
-      blurb: "Kotlin runtime. AE2 addons and Fzzy Config need it.",
-      tags: ["library"],
-      manual_tags: ["library"],
-      category: "libraries",
-      category_title: "Libraries",
-      group: "Shared libraries",
-      iconUrl: null,
-      summary: null,
-      storeUrl: null,
-    },
-    {
-      file: "clienttweaks.pw.toml",
-      name: "Client Tweaks",
-      filename: "ct.jar",
-      side: "client",
-      folder: "mods",
-      kind: "mod",
-      source: "curseforge",
-      project_id: 5,
-      blurb: "Helpful client tweaks.",
-      tags: ["client"],
-      manual_tags: ["client"],
-      category: "client",
-      category_title: "Client",
-      group: "Client",
-      iconUrl: null,
-      summary: null,
-      storeUrl: null,
-    },
-    {
-      file: "mouse-tweaks.pw.toml",
-      name: "Mouse Tweaks",
-      filename: "mt.jar",
-      side: "client",
-      folder: "mods",
-      kind: "mod",
-      source: "curseforge",
-      project_id: 6,
-      blurb: "Wheel item scrolling.",
-      tags: ["client"],
-      manual_tags: ["client"],
-      category: "client",
-      category_title: "Client",
-      group: "Client",
-      iconUrl: null,
-      summary: null,
-      storeUrl: null,
-    },
-  ];
-  const regEdges = parseDependencyEdges(regressionMods);
-  assert.ok(!regEdges.some((e) => e.source === "ae2.pw.toml" && e.target === "kotlin.pw.toml"));
-  assert.ok(!regEdges.some((e) => e.source === "mouse-tweaks.pw.toml" && e.target === "clienttweaks.pw.toml"));
+/** Every link tree in the pack: each mod that needs the root hangs on it once or is counted, and nothing covers anything else. */
+function testLinkTree() {
+  const { mods } = JSON.parse(readFileSync("../docs/installed/catalog.json", "utf8")) as { mods: EnrichedMod[] };
+  const links = buildModCardMetaMap(mods);
+  for (const [root, { dependents }] of links) {
+    if (!dependents.length) continue;
+    const hot = new Set([dependents.at(-1)!]);
+    for (const mode of ["lead", "leyline"] as const) {
+      for (const per of [1, 2, 3, 4]) {
+        for (const cap of [3, 7, 9, 11, 14, Infinity]) {
+          const at = `${root} ${mode} per ${per} cap ${cap}`;
+          const { arms, slots, top } = planTree(root, links, { mode, per, cap, hot, rank: () => 0, tight: cap < 12, tag: (pod) => 26 + ((pod.file?.length ?? 0) % 4) * 22 });
+          const files = slots.flatMap((s) => s.pod.file ?? []);
+          assert.equal(new Set(files).size, files.length, `${at}: a mod twice`);
+          assert.equal(files.length + slots.reduce((n, s) => n + (s.pod.more ?? 0), 0), dependents.length, `${at}: mods left out`);
+          assert.ok(files.includes(dependents.at(-1)!), `${at}: the wanted mod is hidden`);
+          const boxes = slots.map((s) => {
+            const y = arms[s.arm]!.y + s.hy + s.rope;
+            return { x: s.hx, top: y, bottom: y + s.reach + s.tag, id: s.pod.id };
+          });
+          for (const [i, a] of boxes.entries()) {
+            assert.ok(a.bottom <= 0 && a.top >= top - 1, `${at}: ${a.id} is off the tree`);
+            for (const b of boxes.slice(0, i)) assert.ok(Math.abs(a.x - b.x) >= 112 || a.top >= b.bottom || b.top >= a.bottom, `${at}: ${a.id} covers ${b.id}`);
+          }
+        }
+      }
+    }
+  }
 }
 
 function testReleaseDiff() {
@@ -571,7 +483,7 @@ async function testSnapshotReEnrichment() {
     categories: [],
     mods: [
       {
-        file: "ae2.pw.toml",
+        file: "applied-energistics-2.pw.toml",
         name: "Applied Energistics 2",
         filename: "ae2.jar",
         side: "both",
@@ -597,7 +509,11 @@ async function testSnapshotReEnrichment() {
 
   try {
     const healed = await enrichSnapshotIfMissingMetadata(staleSnapshot, { persist: false });
-    assert.equal(healed.mods[0]?.iconUrl, "https://media.forgecdn.net/avatars/ae2.png");
+    // Our own copy comes first; a mod we have no copy of uses the store's.
+    assert.equal(healed.mods[0]?.iconUrl, "/icons/applied-energistics-2.webp");
+    const unknown = { ...staleSnapshot, mods: [{ ...staleSnapshot.mods[0]!, file: "not-in-this-build.pw.toml" }] };
+    const remote = await enrichSnapshotIfMissingMetadata(unknown, { persist: false });
+    assert.equal(remote.mods[0]?.iconUrl, "https://media.forgecdn.net/avatars/ae2.png");
     assert.equal(healed.mods[0]?.summary, "ME storage.");
   } finally {
     resetMetaStateForTests();
@@ -627,38 +543,34 @@ function testDisplayName() {
   assert.equal(displayName("Pam's HarvestCraft 2 - Crops"), "Pam's HarvestCraft 2 - Crops");
 }
 
-function testPass2ContentAndSlots() {
-  for (const key of ["lead", "leyline"] as const) {
-    const m = MODE_CONTENT[key];
-    const h = HOME_MODE_CONTENT[key];
-    assert.ok(m.header.navModsSub.length > 0);
-    assert.ok(m.header.navInstallSub.length > 0);
-    assert.ok(m.header.navReleasesSub.length > 0);
-    assert.ok(h.hero.primarySub.length > 0);
-    assert.ok(h.hero.secondarySub.length > 0);
-    assert.ok(h.hero.serverSub.length > 0);
-    assert.ok(h.hero.discordSub.length > 0);
-    assert.ok(m.modsPage.graphAriaKind.length > 0);
+async function testIslandContent() {
+  const { diorama } = await import("../src/island/realms.js");
+  assert.equal(new Set(ISLAND_REALMS.map((r) => r.id)).size, ISLAND_REALMS.length);
+  const models = new Set(ISLAND_REALMS.map((r) => JSON.stringify(diorama(r.id))));
+  assert.equal(models.size, ISLAND_REALMS.length, "a realm fell back to another realm's model");
+  for (const realm of ISLAND_REALMS) {
+    if (realm.keeper) assert.ok(existsSync(`public/art/keepers/${realm.keeper}.png`), realm.keeper);
   }
+  // Spoilers come last, so hiding them never shifts the numbering of the rest.
+  assert.ok(ISLAND_REALMS.slice(ISLAND_REALMS.findIndex((r) => r.spoiler)).every((r) => r.spoiler));
 
+  // Every mod the page names must still be in the pack.
+  for (const file of ISLAND_SYSTEMS.flatMap((s) => s.modFiles)) {
+    assert.ok(existsSync(`../pack/mods/${file}`), `${file} is not in the pack`);
+  }
+  for (const id of ["hero", "map", "ring", "depot", "end", ...ISLAND_SYSTEMS.map((s) => s.id)]) {
+    assert.ok(ISLAND_SHOTS[id], `no camera for ${id}`);
+  }
+}
+
+function testPass2ContentAndSlots() {
   for (const slot of [...Object.values(HERO_MEDIA_SLOTS), ...Object.values(PILLAR_MEDIA_SLOTS)]) {
     assert.ok(slot.startsWith("/screens/") && slot.endsWith(".webp"));
   }
 
-  for (const pillar of PILLARS) {
-    assert.ok(!pillar.leadSummary.includes("[TODO"));
-    assert.ok(!pillar.leylineSummary.includes("[TODO"));
-  }
-  for (const guide of LAUNCHER_GUIDES) {
-    assert.ok(!guide.badge.includes("[TODO"));
-    for (const s of guide.steps) {
-      assert.ok(!s.includes("[TODO"));
-    }
-  }
   for (const faq of FAQ_ITEMS) {
     assert.ok(!faq.a.includes("[TODO"));
   }
-  assert.ok(CAMPAIGN_METRICS.tiers === 10 && PROGRESSION_STAGES.length === 4);
 }
 
 function testPass3And4MetadataAndWorld() {
@@ -666,150 +578,62 @@ function testPass3And4MetadataAndWorld() {
   assert.equal(parseModVersion("Mekanism-1.21.1-10.7.19.85.jar"), "10.7.19.85");
   assert.equal(parseModVersion("efct-1.0.7.jar"), "1.0.7");
   assert.equal(parseModVersion("reinhardtshbm-R26112201.jar"), "R26112201");
-  assert.equal(toRoman(1), "I");
-  assert.equal(toRoman(14), "XIV");
-  assert.equal(toRoman(623), "DCXXIII");
   assert.equal(FEATURED_PILLAR_FILES.size, 8);
-  assert.equal(MOD_META_TOTAL, 623);
-
-  // Verify every library in MOD_META_BY_FILE maps to the Lore school and every index is unique.
-  const seenIdx = new Set<number>();
-  for (const [file, entry] of Object.entries(MOD_META_BY_FILE)) {
-    assert.ok(!seenIdx.has(entry.index), `Duplicate index ${entry.index} on ${file}`);
-    seenIdx.add(entry.index);
-    if (entry.role === "library") {
-      assert.equal(entry.school, "Lore", `Library ${file} must map to Lore`);
-    }
-  }
-
-  const sampleMods: EnrichedMod[] = [
-    {
-      file: "create.pw.toml",
-      name: "Create",
-      filename: "create-1.21.1-6.0.10.jar",
-      side: "both",
-      folder: "mods",
-      kind: "mod",
-      source: "curseforge",
-      project_id: 328085,
-      blurb: "Kinetic contraptions.",
-      tags: ["core", "tech", "create"],
-      manual_tags: ["core", "tech", "create"],
-      category: "create",
-      category_title: "Create",
-      group: "Create",
-      iconUrl: null,
-      summary: null,
-      storeUrl: null,
-    },
-    {
-      file: "create-better-fps.pw.toml",
-      name: "Create Better FPS",
-      filename: "createbetterfps-1.21.1-1.1.5.jar",
-      side: "client",
-      folder: "mods",
-      kind: "mod",
-      source: "curseforge",
-      project_id: 999,
-      blurb: "Optimizer.",
-      tags: ["client-qol"],
-      manual_tags: ["client-qol"],
-      category: "create",
-      category_title: "Create",
-      group: "Create",
-      iconUrl: null,
-      summary: null,
-      storeUrl: null,
-    },
-  ];
-  const graph = computeLeylineGraph(sampleMods);
-  const metaMap = buildModCardMetaMap(sampleMods, graph);
-  const createMeta = metaMap.get("create.pw.toml");
-  const fpsMeta = metaMap.get("create-better-fps.pw.toml");
-  assert.ok(createMeta?.isFeaturedPillar);
-  assert.equal(createMeta?.role, "core");
-  assert.equal(createMeta?.housing, "tech");
-  assert.equal(createMeta?.school, "Craft");
-  assert.equal(createMeta?.version, "6.0.10");
-  assert.equal(fpsMeta?.role, "client");
-  assert.equal(fpsMeta?.housing, "client");
-
-  assert.equal(FRACTURED_REALMS.length, 21);
-  assert.ok(KEEPER_BESTIARY.length >= 10);
-  assert.equal(DOCTRINE_QUIZ.length, 3);
-  assert.equal(CHANGELOG_ENTRIES.length, 5);
+  for (const file of FEATURED_PILLAR_FILES) assert.ok(existsSync(`../pack/mods/${file}`), `${file} is not in the pack`);
 }
 
-function testPass6FormulaAndRunestoneV2() {
-  // Formula footer never shows school as a fake dependency
-  assert.equal(buildArcaneFormula([], []).short, "Standalone");
-  assert.equal(buildArcaneFormula([], ["Addon A"]).short, "Foundation · 1 addon");
-  assert.equal(
-    buildArcaneFormula([], ["A", "B", "C"]).short,
-    "Foundation · 3 addons",
-  );
-  assert.equal(
-    buildArcaneFormula(["Create", "GeckoLib"], []).short,
-    "Requires Create +1",
-  );
-  assert.equal(
-    buildArcaneFormula(["Mekanism", "Curios"], ["A", "B", "C", "D"]).short,
-    "Mekanism +1 · 4 addons",
-  );
-
-  // Runestone v2: 24 templates (4 per school x 6), 4 chipped-corner clip paths, zero orthogonal 90-degree routing
-  assert.equal(RUNESTONE_TEMPLATES.length, 24);
-  assert.equal(SLAB_CLIP_PATHS.length, 4);
-
-  const bySchool = new Map<string, number>();
-  for (const tpl of RUNESTONE_TEMPLATES) {
-    bySchool.set(tpl.school, (bySchool.get(tpl.school) ?? 0) + 1);
-    assert.ok(tpl.inPorts.length === 4 && tpl.outPorts.length === 4);
-    const edges = new Set([...tpl.inPorts, ...tpl.outPorts].map((p) => p.edge));
-    assert.ok(edges.size >= 3, `${tpl.id} must place ports across perimeter edges`);
-
-    for (const d of [tpl.staticDecorD, ...tpl.flowGrooves.map((g) => g.d)]) {
-      assert.ok(!/\b[HV]\b/.test(d), `Orthogonal H/V command not allowed in Leylines: ${tpl.id}`);
-      const pts: Array<[number, number]> = [];
-      for (const m of d.matchAll(/([ML])\s*(-?\d+(?:\.\d+)?)\s+(-?\d+(?:\.\d+)?)/g)) {
-        pts.push([Number(m[2]), Number(m[3])]);
-      }
-      for (let i = 2; i < pts.length; i += 1) {
-        const dx1 = pts[i - 1]![0] - pts[i - 2]![0];
-        const dy1 = pts[i - 1]![1] - pts[i - 2]![1];
-        const dx2 = pts[i]![0] - pts[i - 1]![0];
-        const dy2 = pts[i]![1] - pts[i - 1]![1];
-        const len1 = Math.hypot(dx1, dy1);
-        const len2 = Math.hypot(dx2, dy2);
-        if (len1 > 1 && len2 > 1) {
-          const dot = (dx1 * dx2 + dy1 * dy2) / (len1 * len2);
-          assert.ok(
-            Math.abs(dot) > 0.05,
-            `Orthogonal 90-deg turn detected in ${tpl.id}: ${d}`,
-          );
-        }
-      }
+function testSky() {
+  const { categories, mods } = JSON.parse(readFileSync("../docs/installed/catalog.json", "utf8")) as {
+    categories: Array<{ slug: string }>;
+    mods: Array<{ category: string }>;
+  };
+  const counts = categories.map((c) => mods.filter((m) => m.category === c.slug).length);
+  for (const field of [SKY_WIDE, SKY_PHONE]) {
+    // One category more or less must still fit, since the catalog changes without a site release.
+    for (const some of [counts, counts.slice(1), [...counts, 12]]) {
+      const spots = layOutSky(some, field);
+      assert.equal(clashes(spots), 0, "islands cover each other");
+      assert.deepEqual(layOutSky(some, field), spots);
+      for (const s of spots) assert.ok(s.x > 0 && s.x < field.w && s.y > 0 && s.y < field.h && s.size > 60);
     }
   }
-  assert.equal(bySchool.size, 6);
-  for (const count of bySchool.values()) {
-    assert.equal(count, 4);
+  const home: Record<string, string> = { a: "x", b: "y", c: "y", d: "x" };
+  const pairs = categoryLinks([{ source: "a", target: "b" }, { source: "c", target: "d" }, { source: "a", target: "d" }], (f) => home[f]);
+  assert.deepEqual(pairs, [["x", "y", 2]]);
+}
+
+function testCards() {
+  const { mods } = JSON.parse(readFileSync("../docs/installed/catalog.json", "utf8")) as { mods: Array<{ file: string; category: string }> };
+  const seen = new Set(mods.flatMap((mod) => {
+    const { machine, stone } = cardArt(mod);
+    return [machine, `${machine}-on`, stone, `${stone}-on`, `${stone}-s`, `${stone}-s-on`];
+  }));
+  for (const name of seen) assert.ok(existsSync(`public/props/${name}.webp`), `${name} was never drawn`);
+  for (const width of [296, 336, 366, 520, 700, 950, 1110, 1376]) {
+    const lead = fitCards("lead", width);
+    assert.ok(lead.cols * 74 * lead.unit <= width + 0.01, `machines overflow at ${width}`);
+    const ley = fitCards("leyline", width);
+    assert.ok(ley.cols * (ley.slim ? 34 : 44) * ley.unit <= width, `stones overflow at ${width}`);
   }
 }
 
 testChunks();
+testCards();
 testWebhook();
 testPackReleaseTags();
 testPickReleaseChannels();
 testReleaseCacheBehavior();
 testSearchIndex();
 testSgaScramble();
-testCategoryThemes();
+testDescriptions();
+testIslets();
 testDependencyGraph();
+testLinkTree();
 testReleaseDiff();
 testDisplayName();
+await testIslandContent();
 testPass2ContentAndSlots();
 testPass3And4MetadataAndWorld();
-testPass6FormulaAndRunestoneV2();
+testSky();
 await testSnapshotReEnrichment();
 console.log("unit tests passed");

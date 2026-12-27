@@ -4,54 +4,17 @@ import dynamic from "next/dynamic";
 import { useRouter } from "next/navigation";
 import { useEffect, useMemo, useState } from "react";
 
-import { ClosingSceneSection } from "@/components/home/ClosingSceneSection";
 import { FaqCreditsSection } from "@/components/home/FaqCreditsSection";
-import { GettingStartedSection } from "@/components/home/GettingStartedSection";
-import { HeroSection } from "@/components/home/HeroSection";
-import { PillarsSection } from "@/components/home/PillarsSection";
-import { ProgressionSection } from "@/components/home/ProgressionSection";
-import { SectionOrnament } from "@/components/home/SectionOrnament";
-import { SectionProgressRail } from "@/components/home/SectionProgressRail";
-import { TwoPathsSection } from "@/components/home/TwoPathsSection";
-import { WhatsNewSection } from "@/components/home/WhatsNewSection";
-import { getHomeModeContent } from "@/content/homeModes";
-import { MODE_CONTENT, getModeContent } from "@/content/modes";
+import { IslandHome } from "@/components/home/IslandHome";
+import { openReleaseTimeline } from "@/lib/easterEggs";
 import type { AvailableMediaMap } from "@/lib/mediaSlots";
-import { switchModeWithTransition } from "@/lib/modeTransition";
-import { useModePreference, useReducedMotionPreference } from "@/lib/preferences";
+import { useModePreference } from "@/lib/preferences";
 import type { EnrichedMod, PackInfo, ReleaseInfo } from "@/lib/types";
-import { cn } from "@/lib/utils";
 
-const ExploreModsSection = dynamic(
-  () => import("@/components/home/ExploreModsSection").then((m) => m.ExploreModsSection),
-  {
-    ssr: false,
-    loading: () => <div id="explore-mods" className="cv-section min-h-[540px]" aria-hidden="true" />,
-  },
-);
-
-const DoctrineQuizSection = dynamic(
-  () => import("@/components/home/DoctrineQuizSection").then((m) => m.DoctrineQuizSection),
-  { ssr: false, loading: () => <div className="cv-section min-h-[380px]" aria-hidden="true" /> },
-);
-
-const RealmMapSection = dynamic(
-  () => import("@/components/home/RealmMapSection").then((m) => m.RealmMapSection),
-  { ssr: false, loading: () => <div className="cv-section min-h-[420px]" aria-hidden="true" /> },
-);
-
-const KeeperBestiarySection = dynamic(
-  () => import("@/components/home/KeeperBestiarySection").then((m) => m.KeeperBestiarySection),
-  { ssr: false, loading: () => <div className="cv-section min-h-[420px]" aria-hidden="true" /> },
-);
-
-const PullAModWidget = dynamic(
-  () => import("@/components/PullAModWidget").then((m) => m.PullAModWidget),
-  {
-    ssr: false,
-    loading: () => <div className="min-h-[260px]" aria-hidden="true" />,
-  },
-);
+const LinksBand = dynamic(() => import("@/components/home/LinksBand").then((m) => m.LinksBand), {
+  ssr: false,
+  loading: () => <section id="explore-mods" className="lb" aria-hidden="true" />,
+});
 
 const ScreenshotGallerySection = dynamic(
   () =>
@@ -79,15 +42,11 @@ type Props = {
 
 export function HomeShowcase({ pack, mods, official, prerelease, availableMedia }: Props) {
   const router = useRouter();
-  const [mode, setMode] = useModePreference();
-  const [, , reducedMotion] = useReducedMotionPreference();
+  const [mode] = useModePreference();
   const [timelineMounted, setTimelineMounted] = useState(false);
   const [timelineOpen, setTimelineOpen] = useState(false);
-  const [showSpoilers, setShowSpoilers] = useState(false);
-
-  const copy = getModeContent(mode);
-  const homeCopy = getHomeModeContent(mode);
   const modsByFile = useMemo(() => new Map(mods.map((m) => [m.file, m])), [mods]);
+  const release = [official, prerelease].find((r) => r?.version === pack.version) ?? null;
 
   useEffect(() => {
     const handler = () => {
@@ -99,121 +58,50 @@ export function HomeShowcase({ pack, mods, official, prerelease, availableMedia 
   }, []);
 
   return (
-    <div
-      className={cn(
-        "mx-auto flex w-full max-w-[1440px] flex-col py-8",
-        mode === "lead"
-          ? "gap-10 px-4 sm:gap-12 sm:px-6 lg:px-8 lg:pr-14 min-[1560px]:pr-8"
-          : "gap-12 px-5 sm:gap-16 sm:px-8 lg:px-14 lg:pr-16 min-[1560px]:pr-14",
-      )}
-    >
-      <SectionProgressRail mode={mode} />
-        <HeroSection
-          mode={mode}
-          copy={homeCopy.hero}
-          pack={pack}
-          modCount={mods.length}
-          availableMedia={availableMedia}
-          reducedMotion={reducedMotion}
-        />
+    <>
+      <IslandHome pack={pack} mods={mods} modsByFile={modsByFile} releaseUrl={release?.url} />
+      <div className="isl-after">
+        <LinksBand mode={mode} mods={mods} modsByFile={modsByFile} />
+        <div className="mx-auto flex w-full max-w-[1320px] flex-col gap-24 px-5 py-20 sm:px-8 sm:gap-32 sm:py-28">
+          <section aria-labelledby="release-heading">
+            <h2 id="release-heading" className="mode-display text-5xl text-foreground sm:text-6xl">
+              Version {pack.version} is out
+            </h2>
+            <p className="mt-4 flex flex-wrap gap-x-7 gap-y-3 text-lg">
+              <button
+                type="button"
+                onClick={openReleaseTimeline}
+                className="cursor-pointer font-medium underline underline-offset-4 hover:text-accent-text"
+              >
+                See what changed
+              </button>
+              {release ? (
+                <a
+                  href={release.url}
+                  target="_blank"
+                  rel="noreferrer"
+                  className="font-medium underline underline-offset-4 hover:text-accent-text"
+                >
+                  Full notes on GitHub
+                </a>
+              ) : null}
+            </p>
+          </section>
 
-        <SectionOrnament mode={mode} code="01" />
-
-        <TwoPathsSection
-          mode={mode}
-          copy={homeCopy.twoPaths}
-          setMode={setMode}
-          reducedMotion={reducedMotion}
-          modsByFile={modsByFile}
-          leadFeaturedFiles={MODE_CONTENT.lead.modsPage.featuredModFiles}
-          leylineFeaturedFiles={MODE_CONTENT.leyline.modsPage.featuredModFiles}
-          availableMedia={availableMedia}
-        />
-
-        <SectionOrnament mode={mode} code="02" />
-
-        <PillarsSection
-          mode={mode}
-          copy={homeCopy.pillars}
-          modsByFile={modsByFile}
-          availableMedia={availableMedia}
-          reducedMotion={reducedMotion}
-        />
-
-        <SectionOrnament mode={mode} code="03" />
-
-        <ProgressionSection
-          mode={mode}
-          copy={homeCopy.progression}
-          showSpoilers={showSpoilers}
-          onToggleSpoilers={() => setShowSpoilers((prev) => !prev)}
-        />
-
-        <DoctrineQuizSection
-          mode={mode}
-          modsByFile={modsByFile}
-          onApplyDoctrine={(recMode) =>
-            switchModeWithTransition(recMode, setMode, null, reducedMotion)
-          }
-        />
-
-        <RealmMapSection
-          mode={mode}
-          showSpoilers={showSpoilers}
-          onToggleSpoilers={() => setShowSpoilers((prev) => !prev)}
-        />
-
-        <KeeperBestiarySection
-          mode={mode}
-          showSpoilers={showSpoilers}
-          onToggleSpoilers={() => setShowSpoilers((prev) => !prev)}
-        />
-
-        <ScreenshotGallerySection mode={mode} availableMedia={availableMedia} />
-
-        <SectionOrnament mode={mode} code="04" />
-
-        <GettingStartedSection mode={mode} copy={homeCopy.gettingStarted} pack={pack} />
-
-        <SectionOrnament mode={mode} code="05" />
-
-        <WhatsNewSection
-          mode={mode}
-          copy={homeCopy.whatsNew}
-          official={official}
-          prerelease={prerelease}
-        />
-
-        <SectionOrnament mode={mode} code="06" />
-
-        <ExploreModsSection
-          mode={mode}
-          copy={homeCopy.explore}
-          modsPageCopy={copy.modsPage}
-          mods={mods}
-          modCount={mods.length}
-        />
-
-        <PullAModWidget mods={mods} modeOverride={mode} />
-
-        <SectionOrnament mode={mode} code="07" />
-
-        <FaqCreditsSection mode={mode} copy={homeCopy.faq} />
-
-        <ClosingSceneSection mode={mode} pack={pack} modCount={mods.length} />
+          <ScreenshotGallerySection mode={mode} availableMedia={availableMedia} />
+          <FaqCreditsSection />
+        </div>
 
         {timelineMounted ? (
           <ReleaseTimeline
             open={timelineOpen}
             onOpenChange={setTimelineOpen}
             modsByFile={modsByFile}
-            onSelectMod={(mod) => {
-              router.push(`/mods?mod=${encodeURIComponent(mod.file)}`);
-            }}
+            onSelectMod={(mod) => router.push(`/mods?mod=${encodeURIComponent(mod.file)}`)}
           />
         ) : null}
-
         <EasterEggOverlay />
       </div>
+    </>
   );
 }

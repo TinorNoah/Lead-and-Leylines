@@ -1,23 +1,25 @@
 "use client";
 
-import { TagChip } from "@/components/TagChip";
-import { Input } from "@/components/ui/input";
-import { ToggleGroup, ToggleGroupItem } from "@/components/ui/toggle-group";
-import { cn } from "@/lib/utils";
+import { useId, useState } from "react";
 
-type Props = {
+import { useModePreference } from "@/lib/preferences";
+
+const SIDES = [
+  ["", "Every mod", "all"],
+  ["both", "Client and server", "both"],
+  ["client", "Client only", "client"],
+  ["server", "Server only", "server"],
+] as const;
+
+export type FilterProps = {
   selectedSide: string;
-  sideCounts?: Record<string, number>;
+  sideCounts: Record<string, number>;
   selectedTags: string[];
+  /** Every tag in a steady order, with how many mods are left if it is switched on. */
   tagCounts: Array<[string, number]>;
   tagVocabulary: Record<string, string>;
-  tagQuery: string;
-  onTagQueryChange: (value: string) => void;
   onSide: (side: string) => void;
   onToggleTag: (tag: string) => void;
-  onClearTags: () => void;
-  className?: string;
-  showSideFilter?: boolean;
 };
 
 export function FilterSidebar({
@@ -26,91 +28,78 @@ export function FilterSidebar({
   selectedTags,
   tagCounts,
   tagVocabulary,
-  tagQuery,
-  onTagQueryChange,
   onSide,
   onToggleTag,
-  onClearTags,
-  className,
-  showSideFilter = false,
-}: Props) {
-  const normalizedTagQuery = tagQuery.trim().toLowerCase();
-  const filteredTags = normalizedTagQuery
-    ? tagCounts.filter(([tag]) => tag.toLowerCase().includes(normalizedTagQuery))
-    : tagCounts;
+  sheet = false,
+}: FilterProps & { sheet?: boolean }) {
+  const id = useId();
+  const [mode] = useModePreference();
+  const [tagQuery, setTagQuery] = useState("");
+  const [showAll, setShowAll] = useState(false);
+  const needle = tagQuery.trim().toLowerCase();
+  const matching = tagCounts.filter(([tag]) => tag.toLowerCase().includes(needle));
+  // The Lead panel beside the machines is tall enough to scroll through them all.
+  const short = mode === "leyline" ? 10 : sheet ? 12 : Infinity;
+  const all = Boolean(needle) || showAll;
+  const visible = all ? matching : matching.filter(([tag], i) => i < short || selectedTags.includes(tag));
+  const sides = SIDES.filter(([value, , key]) => value !== "server" || sideCounts[key] || selectedSide === value);
 
   return (
-    <aside
-      aria-label="Tag filters"
-      className={cn(
-        "flex h-fit flex-col gap-5 rounded-sm border border-rule bg-surface p-4 lg:sticky lg:top-24 lg:max-h-[calc(100vh-7rem)] lg:overflow-y-auto lg:overscroll-contain lg:[scrollbar-width:thin]",
-        className,
-      )}
-    >
-      {showSideFilter ? (
-        <div>
-          <h2 className="mb-2 text-xs font-semibold text-foreground">Side</h2>
-          <ToggleGroup
-            type="single"
-            value={selectedSide || "any"}
-            onValueChange={(value) => {
-              if (!value || value === "any") {
-                onSide("");
-                return;
-              }
-              const count = sideCounts?.[value] ?? 0;
-              if (count > 0) onSide(value);
-            }}
-            className="flex flex-wrap gap-1 rounded-sm border border-rule bg-background p-1"
-          >
-            {(["any", "both", "client", "server"] as const).map((side) => {
-              const count = sideCounts?.[side === "any" ? "all" : side];
-              const isSelected = (selectedSide || "any") === side;
-              if (side !== "any" && sideCounts !== undefined && count === 0 && !isSelected) {
-                return null;
-              }
-              return (
-                <ToggleGroupItem key={side} value={side} className="text-[13px] capitalize">
-                  {side === "any" ? "All" : side}
-                </ToggleGroupItem>
-              );
-            })}
-          </ToggleGroup>
-        </div>
-      ) : null}
+    <div className="filters" data-all={(showAll && short < Infinity) || undefined}>
+      <div
+        role="radiogroup"
+        aria-labelledby={`${id}-side`}
+        className="filter-where"
+        style={{ "--at": sides.findIndex(([value]) => value === selectedSide) } as React.CSSProperties}
+      >
+        <h2 id={`${id}-side`}>Where it runs</h2>
+        <i className="lever" aria-hidden />
+        {sides.map(([value, label, key]) => (
+          <label key={key} className="filter-side">
+            <input type="radio" name={`${id}-side`} checked={selectedSide === value} onChange={() => onSide(value)} />
+            <i className="socket" aria-hidden />
+            <span>{label}</span>
+            <span className="filter-count">{sideCounts[key] ?? 0}</span>
+          </label>
+        ))}
+      </div>
 
-      <div>
-        <div className="mb-2 flex items-center justify-between">
-          <h2 className="text-xs font-semibold uppercase tracking-wide text-foreground">Tags</h2>
-          {selectedTags.length > 0 ? (
-            <button
-              type="button"
-              className="text-xs font-medium text-muted hover:text-foreground hover:underline"
-              onClick={onClearTags}
-            >
-              Clear ({selectedTags.length})
-            </button>
-          ) : null}
-        </div>
-        <Input
+      <div role="group" aria-labelledby={`${id}-tags`} className="filter-tagset">
+        <h2 id={`${id}-tags`}>Tags</h2>
+        <input
+          type="search"
           value={tagQuery}
-          onChange={(event) => onTagQueryChange(event.target.value)}
-          placeholder="Filter tags…"
-          className="mb-2.5 h-8 text-[13px]"
+          onChange={(event) => setTagQuery(event.target.value)}
+          placeholder="Find a tag"
+          aria-label="Find a tag"
+          className="field"
         />
-        <div className="flex max-h-[min(56vh,30rem)] flex-wrap content-start gap-1.5 overflow-y-auto overscroll-contain pr-1 [scrollbar-width:thin]">
-          {filteredTags.map(([tag, count]) => (
-            <TagChip
-              key={tag}
-              tag={tag}
-              count={count}
-              active={selectedTags.includes(tag)}
-              title={tagVocabulary[tag]}
-              onClick={() => onToggleTag(tag)}
-            />
-          ))}
+        {!needle && matching.length > short ? (
+          <button type="button" className="tool-btn" aria-expanded={showAll} onClick={() => setShowAll(!showAll)}>
+            {showAll ? "Show fewer" : `Show all ${matching.length}`}
+          </button>
+        ) : null}
+        <div className="filter-tags">
+          {visible.map(([tag, count]) => {
+            const on = selectedTags.includes(tag);
+            return (
+              <button
+                key={tag}
+                type="button"
+                aria-pressed={on}
+                disabled={!on && count === 0}
+                title={tagVocabulary[tag]}
+                onClick={() => onToggleTag(tag)}
+                className="tag"
+              >
+                <i aria-hidden />
+                <span>{tag}</span> <span className="filter-count">{count}</span>
+              </button>
+            );
+          })}
+          {visible.length === 0 ? <p>No tag matches.</p> : null}
         </div>
       </div>
-    </aside>
+    </div>
   );
 }

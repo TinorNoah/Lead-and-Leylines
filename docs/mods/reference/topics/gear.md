@@ -2,7 +2,7 @@
 
 # Items and gear
 
-331 rows from the "Items and gear" tables. The page has the details.
+335 rows from the "Items and gear" tables. The page has the details.
 
 | Name | ID | Page |
 |---|---|---|
@@ -95,6 +95,7 @@
 | Fisher's Hat | `armageddon_mod:fisher_hat` | [Armageddon](../entries/armageddon.md) |
 | Flame Pendant | `artifacts:flame_pendant` | [Artifacts](../entries/artifacts.md) |
 | Flippers | `artifacts:flippers` | [Artifacts](../entries/artifacts.md) |
+| Floor emblem | `kubejs:{emblem_tl,emblem_tr,emblem_bl,emblem_br}` | [KubeJS scripts](../pack/kubejs-scripts.md) |
 | Fork of Lamentations | `armageddon_mod:fork_of_lamentations` | [Armageddon](../entries/armageddon.md) |
 | Fossilized Claw | `armageddon_mod:fossilized_claw` | [Armageddon](../entries/armageddon.md) |
 | `fracture_mastery_cache` | `minecraft:ender_pearl`, `minecraft:blaze_rod`, `minecraft:experience_bottle`, `ae2:engineering_processor`, `fluxnetworks:flux_core`, `apotheosis:gem_dust`, `mekanism:alloy_atomic`, `farmersdelight:ratatouille` | [Quests](../pack/quests.md) |
@@ -122,6 +123,7 @@
 | Hellforged Bident | `armageddon_mod:hellforged_bident` | [Armageddon](../entries/armageddon.md) |
 | Hemorrhage Charm | `armageddon_mod:hemorrhage_charm` | [Armageddon](../entries/armageddon.md) |
 | Hollow, Unstable, Hungry tools | `armageddon_mod:hollow_{axe,pickaxe,shovel}`, `armageddon_mod:unstable_{axe,pickaxe,shovel}`, `armageddon_mod:the_hungery_{axe,pickaxe,shovel}` | [Armageddon](../entries/armageddon.md) |
+| Hull, masonry, and floors | `kubejs:bastion_*` | [KubeJS scripts](../pack/kubejs-scripts.md) |
 | Hunter's Cloak | `armageddon_mod:hunter_cloak` | [Armageddon](../entries/armageddon.md) |
 | Idol Of The Divine Retribution | `armageddon_mod:idol_of_the_divine_retribution` | [Armageddon](../entries/armageddon.md) |
 | Illagers's Executioner | `armageddon_mod:illagers_executioner` | [Armageddon](../entries/armageddon.md) |
@@ -130,6 +132,7 @@
 | Industrial TNT | `modern_industrialization:industrial_tnt` | [Modern Industrialization](../entries/modern-industrialization.md) |
 | Infinity and dimension cards | `aeinfinitybooster:{infinity_card,dimension_card}` | [KubeJS scripts](../pack/kubejs-scripts.md) |
 | Infinity drives | `infinitystorage:{empty_infinity_drive,infinity_storage_drive}` | [KubeJS scripts](../pack/kubejs-scripts.md) |
+| Instruments | `kubejs:{console_wave,console_map,console_static,server_rack,sample_drawers,notice_board,chalkboard,specimen_tank,holo_table,desk_papers}` | [KubeJS scripts](../pack/kubejs-scripts.md) |
 | Iridium Alloy Ingot | `modern_industrialization:mixed_ingot_iridium` | [Modern Industrialization](../entries/modern-industrialization.md) |
 | Iron Remote | `armageddon_mod:iron_remote` | [Armageddon](../entries/armageddon.md) |
 | Iron Ring | `armageddon_mod:iron_ring` | [Armageddon](../entries/armageddon.md) |
@@ -231,8 +234,8 @@
 | Sigil Of Calamity | `armageddon_mod:sigil_of_calamity` | [Armageddon](../entries/armageddon.md) |
 | Singularity | `modern_industrialization:singularity` | [Modern Industrialization](../entries/modern-industrialization.md) |
 | Smithing Template | `armageddon_mod:helionite_smithing_template` | [Armageddon](../entries/armageddon.md) |
-| Smithing Template | `armageddon_mod:calamitous_smithing_template` | [Armageddon](../entries/armageddon.md) |
 | Smithing Template | `armageddon_mod:gilded_ingot_smithing_template` | [Armageddon](../entries/armageddon.md) |
+| Smithing Template | `armageddon_mod:calamitous_smithing_template` | [Armageddon](../entries/armageddon.md) |
 | Snorkel | `artifacts:snorkel` | [Artifacts](../entries/artifacts.md) |
 | Snowshoes | `artifacts:snowshoes` | [Artifacts](../entries/artifacts.md) |
 | Solar Obelisk | `armageddon_mod:solar_obelisk` | [Armageddon](../entries/armageddon.md) |
@@ -261,6 +264,7 @@
 | Sword Of The Hollow Maw | `armageddon_mod:the_sword_of_the_starved` | [Armageddon](../entries/armageddon.md) |
 | Tempad | `tempad:tempad` | [KubeJS scripts](../pack/kubejs-scripts.md) |
 | Thalassar | `armageddon_mod:thalassar` | [Armageddon](../entries/armageddon.md) |
+| The Anchor | `kubejs:{anchor_shard,anchor_shard_dim,rift_scar}` | [KubeJS scripts](../pack/kubejs-scripts.md) |
 | The Annihilation | `armageddon_mod:the_annihilation` | [Armageddon](../entries/armageddon.md) |
 | The Armageddon Encyclopedia | `armageddon_mod:the_armageddon_encyclopedia` | [Armageddon](../entries/armageddon.md) |
 | The Chaosphere Blade | `armageddon_mod:the_chaosphere_blade` | [Armageddon](../entries/armageddon.md) |

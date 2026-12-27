@@ -3,324 +3,211 @@
 import { useWindowVirtualizer } from "@tanstack/react-virtual";
 import { useEffect, useLayoutEffect, useMemo, useRef, useState } from "react";
 
-import type { HoverTriggerKind } from "@/components/cards/types";
-import { EnchantedText } from "@/components/EnchantedText";
-import { ModCard, type CardDensity } from "@/components/ModCard";
-import { loadAnime } from "@/lib/anime";
-import { buildModCardMetaMap, type ModCardMeta } from "@/lib/modMeta";
-import { useModePreference, useReducedMotionPreference, type DualityMode } from "@/lib/preferences";
+import { CategoryIntro } from "@/components/mods/CategoryIntro";
+import { Islet } from "@/components/mods/Islet";
+import { ModCard, type OpenMod } from "@/components/ModCard";
+import { usePageOffset } from "@/components/ModList";
+import { fitCards } from "@/lib/cardArt";
+import type { ModCardMeta } from "@/lib/modMeta";
+import { useModePreference, type DualityMode } from "@/lib/preferences";
 import type { CategorySummary, EnrichedMod } from "@/lib/types";
 
 export type GroupedSection = {
   category: CategorySummary;
-  groups: Array<{
-    name: string;
-    mods: EnrichedMod[];
-  }>;
-};
-
-export type DensityScrollAnchor = {
-  file: string;
-  topOffset: number;
+  groups: Array<{ name: string; mods: EnrichedMod[] }>;
 };
 
 type Props = {
-  view: "cards" | "grouped";
-  density: CardDensity;
   mods: EnrichedMod[];
-  grouped: GroupedSection[];
-  cardMetaMap?: Map<string, ModCardMeta>;
-  modeOverride?: DualityMode;
+  /** When given, cards are split under category and group headings instead of one run. */
+  grouped?: GroupedSection[];
+  /** The page already shows the one category as its heading. */
+  hideCategory?: boolean;
+  cardMetaMap: Map<string, ModCardMeta>;
   selectedFile?: string;
-  tiltEnabled?: boolean;
-  validCategorySlugs: Set<string>;
-  scrollAnchorRef?: React.MutableRefObject<DensityScrollAnchor | null>;
-  onOpen: (mod: EnrichedMod, originRect?: DOMRect | null, triggerEl?: HTMLElement | null) => void;
-  onTagClick: (tag: string) => void;
+  onOpen: OpenMod;
   onSelectCategory: (slug: string) => void;
-  onHoverStart: (mod: EnrichedMod, el: HTMLElement | null, kind?: HoverTriggerKind) => void;
-  onHoverEnd: () => void;
+  onHoverStart: () => void;
 };
 
-type VirtualRowItem =
-  | { kind: "category-header"; key: string; category: CategorySummary }
-  | { kind: "group-header"; key: string; name: string; count: number }
-  | { kind: "card-row"; key: string; items: EnrichedMod[] };
+type Row =
+  | { kind: "category"; key: string; category: CategorySummary }
+  | { kind: "group"; key: string; name: string; count: number }
+  | { kind: "cards"; key: string; items: EnrichedMod[] };
 
-function packUniformRows(
-  mods: EnrichedMod[],
-  cols: number,
-  density: CardDensity,
-  keyPrefix: string,
-): VirtualRowItem[] {
-  const out: VirtualRowItem[] = [];
+/** Heights in blocks. Rows are measured once drawn; this only has to be close. */
+const ROW = { lead: 52.4, leyline: 89, slim: 91 };
+
+/** What each side needs besides its cards, fetched ahead so the first switch does not open on bare text. */
+const LEAD = "wall rail console printer strip key key-on gate handle switch panel housing label push rack beam gear".split(" ");
+const LEYLINE = "stars book button button-on socket socket-on gem channel pip".split(" ");
+const OTHER_SIDE = { lead: LEYLINE, leyline: LEAD };
+const preload = (names: Iterable<string>) => {
+  for (const name of names) new Image().src = `/props/${name}.webp`;
+};
+
+function cardRows(mods: EnrichedMod[], cols: number, prefix: string): Row[] {
+  const rows: Row[] = [];
   for (let i = 0; i < mods.length; i += cols) {
-    const slice = mods.slice(i, i + cols);
-    out.push({
-      kind: "card-row",
-      key: `${keyPrefix}-${slice[0]?.file ?? i}-${cols}-${density}`,
-      items: slice,
-    });
+    rows.push({ kind: "cards", key: `${prefix}-${cols}-${mods[i]!.file}`, items: mods.slice(i, i + cols) });
   }
-  return out;
-}
-
-function getColsForWidth(width: number): number {
-  if (width >= 1440) return 4;
-  if (width >= 900) return 3;
-  if (width >= 600) return 2;
-  return 1;
-}
-
-function renderCategoryIntro(
-  intro: string,
-  validSlugs: Set<string>,
-  onSelectCategory: (slug: string) => void,
-) {
-  const parts = intro.split(/(\[[^\]]+\]\([^)]+\))/g);
-  return parts.map((part, index) => {
-    const match = /^\[([^\]]+)\]\(([^)]+)\)$/.exec(part);
-    if (!match) return <span key={index}>{part}</span>;
-    const label = match[1]!;
-    const targetSlug = match[2]!.replace(/\.md$/i, "");
-    if (!validSlugs.has(targetSlug)) {
-      return <span key={index}>{label}</span>;
-    }
-    return (
-      <button
-        key={index}
-        type="button"
-        onClick={() => onSelectCategory(targetSlug)}
-        className="text-antwerp underline decoration-antwerp/40 underline-offset-2 hover:decoration-antwerp"
-      >
-        {label}
-      </button>
-    );
-  });
+  return rows;
 }
 
 export function VirtualizedModGrid({
-  view,
-  density,
   mods,
   grouped,
+  hideCategory = false,
   cardMetaMap,
-  modeOverride,
   selectedFile,
-  validCategorySlugs,
-  scrollAnchorRef,
   onOpen,
-  onTagClick,
   onSelectCategory,
   onHoverStart,
-  onHoverEnd,
 }: Props) {
-  const listRef = useRef<HTMLDivElement>(null);
-  const prevFilterSigRef = useRef<string | null>(null);
-  const [cols, setCols] = useState<number>(3);
-  const [scrollMargin, setScrollMargin] = useState<number>(0);
-  const [siteMode] = useModePreference();
-  const [, , reducedMotion] = useReducedMotionPreference();
-  const activeMode = modeOverride ?? siteMode;
-
-  const fallbackMetaMap = useMemo(
-    () => (cardMetaMap ? null : buildModCardMetaMap(mods)),
-    [cardMetaMap, mods],
-  );
-  const resolvedMetaMap = cardMetaMap ?? fallbackMetaMap!;
+  const ref = useRef<HTMLDivElement>(null);
+  const [mode] = useModePreference();
+  const [width, setWidth] = useState(1110);
+  const [warm, setWarm] = useState<DualityMode>();
+  const { cols, unit, slim } = fitCards(mode, width);
+  const scrollMargin = usePageOffset(ref);
 
   useLayoutEffect(() => {
-    const el = listRef.current;
+    const el = ref.current;
     if (!el) return;
-
-    const updateMetrics = () => {
-      setCols(getColsForWidth(window.innerWidth));
-      setScrollMargin(el.offsetTop);
-    };
-
-    updateMetrics();
-    window.addEventListener("resize", updateMetrics, { passive: true });
-    return () => {
-      window.removeEventListener("resize", updateMetrics);
-    };
+    const measure = () => setWidth(el.clientWidth);
+    measure();
+    const observer = new ResizeObserver(measure);
+    observer.observe(el);
+    return () => observer.disconnect();
   }, []);
 
-  const rows: VirtualRowItem[] = useMemo(() => {
-    if (view === "cards") {
-      return packUniformRows(mods, cols, density, "cards");
-    }
+  // The lit pictures come after everything else has had its turn on the line, and only where there is a pointer to light them.
+  useEffect(() => {
+    const timer = window.setTimeout(() => {
+      preload(OTHER_SIDE[mode]);
+      if (window.matchMedia("(hover: hover)").matches) setWarm(mode);
+    }, 1500);
+    // Reaching for the switch: fetch the other side's pictures of the cards on screen.
+    const onReach = (event: Event) => {
+      if (!(event.target as Element | null)?.closest?.('[aria-label="Switch side"]')) return;
+      const name = mode === "lead" ? (window.innerWidth < 546 ? "--slim" : "--stone") : "--machine";
+      const cards = [...(ref.current?.querySelectorAll<HTMLElement>(".mod-card") ?? [])];
+      preload(new Set(cards.map((card) => card.style.getPropertyValue(name).slice(11, -6))));
+    };
+    const reaches = ["pointerover", "pointerdown", "focusin"];
+    for (const type of reaches) document.addEventListener(type, onReach);
+    return () => {
+      window.clearTimeout(timer);
+      for (const type of reaches) document.removeEventListener(type, onReach);
+    };
+  }, [mode]);
 
-    const out: VirtualRowItem[] = [];
-    for (const section of grouped) {
-      out.push({
-        kind: "category-header",
-        key: `cat-${section.category.slug}`,
-        category: section.category,
-      });
-      for (const group of section.groups) {
-        out.push({
-          kind: "group-header",
-          key: `grp-${section.category.slug}-${group.name}`,
-          name: group.name,
-          count: group.mods.length,
-        });
-        out.push(
-          ...packUniformRows(
-            group.mods,
-            cols,
-            density,
-            `grp-row-${section.category.slug}-${group.name}`,
-          ),
-        );
-      }
-    }
-    return out;
-  }, [view, mods, grouped, cols, density]);
-
-  const cardRowEstimate =
-    density === "compact"
-      ? activeMode === "leyline"
-        ? 124
-        : 186
-      : activeMode === "leyline"
-        ? 382
-        : 224;
+  const rows = useMemo(() => {
+    if (!grouped) return cardRows(mods, cols, "all");
+    return grouped.flatMap(({ category, groups }): Row[] => [
+      ...(hideCategory ? [] : [{ kind: "category" as const, key: category.slug, category }]),
+      ...groups.flatMap((group): Row[] => [
+        { kind: "group", key: `${category.slug}/${group.name}`, name: group.name, count: group.mods.length },
+        ...cardRows(group.mods, cols, `${category.slug}/${group.name}`),
+      ]),
+    ]);
+  }, [mods, grouped, hideCategory, cols]);
 
   const virtualizer = useWindowVirtualizer({
     count: rows.length,
     estimateSize: (index) => {
-      const item = rows[index];
-      if (!item) return cardRowEstimate;
-      if (item.kind === "category-header") return 88;
-      if (item.kind === "group-header") return 42;
-      return cardRowEstimate;
+      const { kind } = rows[index]!;
+      return kind === "category" ? 170 : kind === "group" ? 60 : unit * ROW[slim ? "slim" : mode];
     },
-    overscan: 4,
+    // Other side or other size, other heights: a new key has the row measured afresh.
+    getItemKey: (index) => `${mode}-${unit}-${rows[index]!.key}`,
+    overscan: 2,
     scrollMargin,
   });
 
-  // Preserve the user's visible scroll anchor when switching Comfortable <-> Compact.
+  // Other side or other size: the same mods stay in view.
+  const topFile = useRef<string>(undefined);
+  const latest = useRef({ rows, scrollMargin });
   useLayoutEffect(() => {
-    virtualizer.measure();
-
-    const anchor = scrollAnchorRef?.current;
-    if (!anchor) return;
-    scrollAnchorRef.current = null;
-
-    const targetRowIdx = rows.findIndex(
-      (r) => r.kind === "card-row" && r.items.some((m) => m.file === anchor.file),
-    );
-    if (targetRowIdx < 0) return;
-
-    virtualizer.scrollToIndex(targetRowIdx, { align: "start" });
-
-    const raf = requestAnimationFrame(() => {
-      const targetEl = Array.from(
-        document.querySelectorAll<HTMLElement>("[data-mod-file]"),
-      ).find((el) => el.dataset.modFile === anchor.file);
-      if (targetEl) {
-        const delta = targetEl.getBoundingClientRect().top - anchor.topOffset;
-        if (Math.abs(delta) > 1) {
-          window.scrollBy({ top: delta, behavior: "instant" });
-        }
-      }
-    });
-    return () => cancelAnimationFrame(raf);
-  }, [density, rows, scrollAnchorRef, virtualizer]);
-
-  const filterSig = `${view}:${density}:${mods.length}:${mods[0]?.file ?? ""}:${mods[mods.length - 1]?.file ?? ""}`;
-
+    latest.current = { rows, scrollMargin };
+  });
+  useLayoutEffect(() => {
+    const el = ref.current!;
+    const top = el.getBoundingClientRect().top + window.scrollY;
+    const file = topFile.current;
+    if (!file || window.scrollY < top) return;
+    const index = latest.current.rows.findIndex((row) => row.kind === "cards" && row.items.some((mod) => mod.file === file));
+    if (index < 0) return;
+    el.style.height = `${virtualizer.getTotalSize()}px`;
+    const start = virtualizer.getOffsetForIndex(index, "start");
+    const item = virtualizer.measurementsCache[index];
+    if (start && item) window.scrollTo({ top: top + item.start - latest.current.scrollMargin - 80, behavior: "instant" });
+  }, [virtualizer, mode, unit, cols]);
   useEffect(() => {
-    const prevSig = prevFilterSigRef.current;
-    prevFilterSigRef.current = filterSig;
-    if (prevSig === null || prevSig === filterSig || reducedMotion || mods.length === 0) return;
-    const container = listRef.current;
-    if (!container) return;
-    const targets = Array.from(container.querySelectorAll<HTMLElement>("[data-mod-file]")).slice(0, 12);
-    if (targets.length === 0) return;
-
-    let cancelled = false;
-    let activeAnim: { pause: () => void } | null = null;
-    void loadAnime().then(({ animate, stagger }) => {
-      if (cancelled || !container.isConnected) return;
-      activeAnim = animate(targets, {
-        opacity: [0.55, 1],
-        translateY: [10, 0],
-        duration: 210,
-        delay: stagger(12, { from: "center" }),
-        ease: "outQuad",
-      });
-    });
-    return () => {
-      cancelled = true;
-      activeAnim?.pause();
-    };
-  }, [filterSig, mods.length, reducedMotion]);
-
-  const virtualItems = virtualizer.getVirtualItems();
+    const line = window.scrollY + 90;
+    const item = virtualizer.getVirtualItems().find(({ index, end }) => rows[index]?.kind === "cards" && end > line);
+    const row = item && rows[item.index];
+    topFile.current = row?.kind === "cards" ? row.items[0]!.file : undefined;
+  });
 
   return (
-    <div ref={listRef} className="relative min-h-[75vh] w-full">
-      <div
-        style={{
-          height: `${virtualizer.getTotalSize()}px`,
-          width: "100%",
-          position: "relative",
-        }}
-      >
-        {virtualItems.map((virtualRow) => {
-          const row = rows[virtualRow.index];
-          if (!row) return null;
-
-          return (
-            <div
-              key={row.key}
-              data-index={virtualRow.index}
-              ref={virtualizer.measureElement}
-              style={{
-                position: "absolute",
-                top: 0,
-                left: 0,
-                width: "100%",
-                transform: `translateY(${virtualRow.start - virtualizer.options.scrollMargin}px)`,
-              }}
-            >
-              {row.kind === "category-header" ? (
-                <div className="border-b border-rule pb-2.5 pt-6 first:pt-1">
-                  <h2 className="font-display text-[22px] font-medium text-foreground">
-                    <EnchantedText text={row.category.title} triggerOnMount duration={480} />
-                  </h2>
-                  <p className="mt-1 text-[15px] text-muted">
-                    {renderCategoryIntro(row.category.intro, validCategorySlugs, onSelectCategory)}
+    <div
+      ref={ref}
+      className="mod-grid"
+      data-slim={slim || undefined}
+      data-warm={warm === mode || undefined}
+      style={{ height: virtualizer.getTotalSize(), "--u": `${unit}px` } as React.CSSProperties}
+      onPointerMove={(event) => {
+        // Stones lean towards the pointer.
+        const card = event.pointerType === "mouse" && (event.target as Element).closest<HTMLElement>(".mod-card");
+        if (!card) return;
+        const box = card.parentElement!.getBoundingClientRect();
+        card.style.setProperty("--ry", `${((event.clientX - box.left - card.offsetLeft) / card.offsetWidth - 0.5) * 20}deg`);
+        card.style.setProperty("--rx", `${(0.5 - (event.clientY - box.top) / box.height) * 12}deg`);
+      }}
+    >
+      {virtualizer.getVirtualItems().map((item) => {
+        const row = rows[item.index];
+        if (!row) return null;
+        return (
+          <div
+            key={item.key}
+            data-index={item.index}
+            ref={virtualizer.measureElement}
+            className="mod-grid-row"
+            style={{ transform: `translateY(${item.start - scrollMargin}px)` }}
+          >
+            {row.kind === "category" ? (
+              <div className="shelf-head">
+                <Islet slug={row.category.slug} />
+                <div>
+                  <h2 className="mode-display">{row.category.title}</h2>
+                  <p>
+                    <CategoryIntro text={row.category.intro} onSelect={onSelectCategory} />
                   </p>
                 </div>
-              ) : row.kind === "group-header" ? (
-                <div className="flex items-baseline justify-between pb-2 pt-4">
-                  <h3 className="text-sm font-semibold text-foreground">{row.name}</h3>
-                  <span className="font-mono text-xs text-muted">{row.count}</span>
-                </div>
-              ) : (
-                <div className="grid grid-cols-1 gap-4 pb-4 min-[600px]:grid-cols-2 min-[900px]:grid-cols-3 min-[1440px]:grid-cols-4">
-                  {row.items.map((mod) => (
-                    <ModCard
-                      key={mod.file}
-                      mod={mod}
-                      meta={resolvedMetaMap.get(mod.file)}
-                      modeOverride={modeOverride}
-                      density={density}
-                      selected={selectedFile === mod.file}
-                      onOpen={onOpen}
-                      onTagClick={onTagClick}
-                      onHoverStart={onHoverStart}
-                      onHoverEnd={onHoverEnd}
-                    />
-                  ))}
-                </div>
-              )}
-            </div>
-          );
-        })}
-      </div>
+              </div>
+            ) : row.kind === "group" ? (
+              <h3 className="shelf-group">
+                {row.name} <span>{row.count}</span>
+              </h3>
+            ) : (
+              <div className="mod-row" style={{ "--cols": cols } as React.CSSProperties}>
+                {row.items.map((mod) => (
+                  <ModCard
+                    key={mod.file}
+                    mod={mod}
+                    meta={cardMetaMap.get(mod.file)}
+                    selected={selectedFile === mod.file}
+                    onOpen={onOpen}
+                    onHoverStart={onHoverStart}
+                  />
+                ))}
+              </div>
+            )}
+          </div>
+        );
+      })}
     </div>
   );
 }

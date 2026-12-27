@@ -5,6 +5,8 @@ import nextTs from "eslint-config-next/typescript";
 const eslintConfig = defineConfig([
   ...nextVitals,
   ...nextTs,
+  // The voxel engine is plain JS written with short expression statements.
+  { files: ["src/island/*.js"], rules: { "@typescript-eslint/no-unused-expressions": "off" } },
   // Override default ignores of eslint-config-next.
   globalIgnores([
     // Default ignores of eslint-config-next:

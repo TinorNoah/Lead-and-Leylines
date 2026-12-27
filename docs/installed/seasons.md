@@ -1,6 +1,6 @@
 # Seasons
 
-The season clock. Serene Seasons is not installed. This stub only satisfies mods that ask for its API.
+The season clock.
 
 Each mod is listed once. Decision notes stay in [`docs/mods/`](../mods/manifest.md).
 

@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T02:10:56.888Z",
+  "generatedAt": "2026-12-25T07:08:29.074Z",
   "entries": [
     {
       "tag": "v0.1.7",
@@ -2652,6 +2652,1082 @@
         }
       ],
       "removed": []
+    },
+    {
+      "tag": "v0.3.1",
+      "version": "0.3.1",
+      "date": "2026-12-06",
+      "url": "https://github.com/TinorNoah/Lead-and-Leylines/releases/tag/v0.3.1",
+      "modCount": 660,
+      "added": [
+        {
+          "file": "aaron.pw.toml",
+          "name": "Aaron",
+          "category": "automation",
+          "category_title": "Automation",
+          "side": "both"
+        },
+        {
+          "file": "ae2addonlib.pw.toml",
+          "name": "AE2AddonLib",
+          "category": "applied-energistics",
+          "category_title": "Applied Energistics",
+          "side": "both"
+        },
+        {
+          "file": "apothic-cataclysm.pw.toml",
+          "name": "Apothic Cataclysm",
+          "category": "bosses",
+          "category_title": "Bosses",
+          "side": "both"
+        },
+        {
+          "file": "apothic-category-compat.pw.toml",
+          "name": "Apothic Category Compat",
+          "category": "magic",
+          "category_title": "Magic",
+          "side": "both"
+        },
+        {
+          "file": "applied-create.pw.toml",
+          "name": "Applied Create",
+          "category": "applied-energistics",
+          "category_title": "Applied Energistics",
+          "side": "both"
+        },
+        {
+          "file": "applied-enhancements.pw.toml",
+          "name": "Applied Enhancements",
+          "category": "applied-energistics",
+          "category_title": "Applied Energistics",
+          "side": "both"
+        },
+        {
+          "file": "applied-singulo.pw.toml",
+          "name": "Applied Singulo",
+          "category": "automation",
+          "category_title": "Automation",
+          "side": "both"
+        },
+        {
+          "file": "aquamirae-nouveau.pw.toml",
+          "name": "Aquamirae & Nouveau",
+          "category": "magic",
+          "category_title": "Magic",
+          "side": "both"
+        },
+        {
+          "file": "arcanemag.pw.toml",
+          "name": "ArcaneMag - TaCZ × Iron's Spells Addon",
+          "category": "weapons",
+          "category_title": "Weapons",
+          "side": "both"
+        },
+        {
+          "file": "ars-conflux.pw.toml",
+          "name": "Ars Conflux",
+          "category": "magic",
+          "category_title": "Magic",
+          "side": "both"
+        },
+        {
+          "file": "bmaddon.pw.toml",
+          "name": "BloodMagic AE2 Addition(and NeoVitae)",
+          "category": "applied-energistics",
+          "category_title": "Applied Energistics",
+          "side": "both"
+        },
+        {
+          "file": "bomd-nouveau.pw.toml",
+          "name": "BOMD & Nouveau",
+          "category": "magic",
+          "category_title": "Magic",
+          "side": "both"
+        },
+        {
+          "file": "cataclysm-nouveau.pw.toml",
+          "name": "Cataclysm & Nouveau",
+          "category": "magic",
+          "category_title": "Magic",
+          "side": "both"
+        },
+        {
+          "file": "cataclysm-epicfight-stun-compat.pw.toml",
+          "name": "Cataclysm epicfight stun compat",
+          "category": "combat",
+          "category_title": "Combat",
+          "side": "both"
+        },
+        {
+          "file": "cataclysm-of-chaos.pw.toml",
+          "name": "Cataclysm of Chaos",
+          "category": "bosses",
+          "category_title": "Bosses",
+          "side": "both"
+        },
+        {
+          "file": "cataclysm-spellbosses.pw.toml",
+          "name": "Cataclysm: SpellBosses",
+          "category": "bosses",
+          "category_title": "Bosses",
+          "side": "both"
+        },
+        {
+          "file": "cataclysms-rise.pw.toml",
+          "name": "Cataclysm's Rise",
+          "category": "bosses",
+          "category_title": "Bosses",
+          "side": "both"
+        },
+        {
+          "file": "celestial-artifacts.pw.toml",
+          "name": "Celestial Artifacts",
+          "category": "magic",
+          "category_title": "Magic",
+          "side": "both"
+        },
+        {
+          "file": "celestial-core.pw.toml",
+          "name": "Celestial Core",
+          "category": "magic",
+          "category_title": "Magic",
+          "side": "both"
+        },
+        {
+          "file": "celestial-enchantments.pw.toml",
+          "name": "Celestial Enchantments",
+          "category": "magic",
+          "category_title": "Magic",
+          "side": "both"
+        },
+        {
+          "file": "crazyae.pw.toml",
+          "name": "Crazy AE",
+          "category": "applied-energistics",
+          "category_title": "Applied Energistics",
+          "side": "both"
+        },
+        {
+          "file": "create-mek-heat.pw.toml",
+          "name": "Create Mek Heat",
+          "category": "mekanism",
+          "category_title": "Mekanism",
+          "side": "both"
+        },
+        {
+          "file": "deeper-additional-structures.pw.toml",
+          "name": "Deeper Additional Structures",
+          "category": "exploration",
+          "category_title": "Exploration",
+          "side": "both"
+        },
+        {
+          "file": "epicfight-global-stun.pw.toml",
+          "name": "epicfight global stun",
+          "category": "combat",
+          "category_title": "Combat",
+          "side": "both"
+        },
+        {
+          "file": "eternal-hunts-cataclysm-mowzies-mobs-born-in-chaos.pw.toml",
+          "name": "Eternal Hunts [Cataclysm & Mowzie's Mobs & Born in Chaos]",
+          "category": "bosses",
+          "category_title": "Bosses",
+          "side": "both"
+        },
+        {
+          "file": "excessive-utilities.pw.toml",
+          "name": "Excessive Utilities",
+          "category": "automation",
+          "category_title": "Automation",
+          "side": "both"
+        },
+        {
+          "file": "forever-production-monitor.pw.toml",
+          "name": "Forever Production Monitor",
+          "category": "applied-energistics",
+          "category_title": "Applied Energistics",
+          "side": "both"
+        },
+        {
+          "file": "hazen-n-stuff.pw.toml",
+          "name": "Hazen 'N Stuff",
+          "category": "magic",
+          "category_title": "Magic",
+          "side": "both"
+        },
+        {
+          "file": "industrial-foregoing-additional.pw.toml",
+          "name": "Industrial Foregoing: Additional",
+          "category": "automation",
+          "category_title": "Automation",
+          "side": "both"
+        },
+        {
+          "file": "iskanderts-library.pw.toml",
+          "name": "Iskandert's Library",
+          "category": "storage",
+          "category_title": "Storage",
+          "side": "both"
+        },
+        {
+          "file": "kaelos-gems-apotheosis-addon.pw.toml",
+          "name": "Kaelo's Gems — Apotheosis Addon",
+          "category": "magic",
+          "category_title": "Magic",
+          "side": "both"
+        },
+        {
+          "file": "mana-unifier-ars-irons-spells.pw.toml",
+          "name": "Mana Unifier (Ars & Iron's Spells)",
+          "category": "magic",
+          "category_title": "Magic",
+          "side": "both"
+        },
+        {
+          "file": "mek-energistics.pw.toml",
+          "name": "Mek Energistics",
+          "category": "applied-energistics",
+          "category_title": "Applied Energistics",
+          "side": "both"
+        },
+        {
+          "file": "mekajade-upgrades-fixed.pw.toml",
+          "name": "MekaJade Upgrades Fixed",
+          "category": "mekanism",
+          "category_title": "Mekanism",
+          "side": "both"
+        },
+        {
+          "file": "mekanism-additions.pw.toml",
+          "name": "Mekanism Additions",
+          "category": "mekanism",
+          "category_title": "Mekanism",
+          "side": "both"
+        },
+        {
+          "file": "mekanism-addon-library.pw.toml",
+          "name": "Mekanism Addon Library",
+          "category": "mekanism",
+          "category_title": "Mekanism",
+          "side": "both"
+        },
+        {
+          "file": "mekanism-robit-workforce.pw.toml",
+          "name": "Mekanism Robit Workforce",
+          "category": "mekanism",
+          "category_title": "Mekanism",
+          "side": "both"
+        },
+        {
+          "file": "mekanism-the-factory-must-grow-compatibility.pw.toml",
+          "name": "Mekanism The Factory Must Grow Compatibility",
+          "category": "mekanism",
+          "category_title": "Mekanism",
+          "side": "both"
+        },
+        {
+          "file": "mekanism-atomic-additions.pw.toml",
+          "name": "Mekanism: Atomic Additions",
+          "category": "mekanism",
+          "category_title": "Mekanism",
+          "side": "both"
+        },
+        {
+          "file": "morethermalevaporation.pw.toml",
+          "name": "Mekanism: More Thermal Evaporation",
+          "category": "mekanism",
+          "category_title": "Mekanism",
+          "side": "both"
+        },
+        {
+          "file": "mekanism-utilities.pw.toml",
+          "name": "Mekanism:Utilities",
+          "category": "mekanism",
+          "category_title": "Mekanism",
+          "side": "both"
+        },
+        {
+          "file": "modern-industrialization-ae2-pattern-provider.pw.toml",
+          "name": "Modern Industrialization AE2 Pattern Provider",
+          "category": "applied-energistics",
+          "category_title": "Applied Energistics",
+          "side": "both"
+        },
+        {
+          "file": "modern-industrialization-extended-integrations.pw.toml",
+          "name": "Modern Industrialization Extended Integrations",
+          "category": "automation",
+          "category_title": "Automation",
+          "side": "both"
+        },
+        {
+          "file": "mowzie-nouveau.pw.toml",
+          "name": "Mowzie & Nouveau",
+          "category": "magic",
+          "category_title": "Magic",
+          "side": "both"
+        },
+        {
+          "file": "mowzies-cataclysm.pw.toml",
+          "name": "Mowzie's Cataclysm",
+          "category": "bosses",
+          "category_title": "Bosses",
+          "side": "both"
+        },
+        {
+          "file": "mythic-upgrades.pw.toml",
+          "name": "Mythic Upgrades",
+          "category": "biomes",
+          "category_title": "Biomes",
+          "side": "both"
+        },
+        {
+          "file": "omnisequence-transfinite.pw.toml",
+          "name": "OmniSequence: Transfinite",
+          "category": "applied-energistics",
+          "category_title": "Applied Energistics",
+          "side": "both"
+        },
+        {
+          "file": "prometheus.pw.toml",
+          "name": "Prometheus",
+          "category": "magic",
+          "category_title": "Magic",
+          "side": "both"
+        },
+        {
+          "file": "raishxcore.pw.toml",
+          "name": "RaishxCore",
+          "category": "applied-energistics",
+          "category_title": "Applied Energistics",
+          "side": "both"
+        },
+        {
+          "file": "replicatemekanism.pw.toml",
+          "name": "ReplicateMekanism",
+          "category": "mekanism",
+          "category_title": "Mekanism",
+          "side": "both"
+        },
+        {
+          "file": "replication-ae2-bridge.pw.toml",
+          "name": "Replication AE2 Bridge",
+          "category": "storage",
+          "category_title": "Storage",
+          "side": "both"
+        },
+        {
+          "file": "simple-updates-checker.pw.toml",
+          "name": "Simple Updates Checker",
+          "category": "applied-energistics",
+          "category_title": "Applied Energistics",
+          "side": "both"
+        },
+        {
+          "file": "simply-swords-cataclysm.pw.toml",
+          "name": "Simply Swords: Cataclysm",
+          "category": "weapons",
+          "category_title": "Weapons",
+          "side": "both"
+        },
+        {
+          "file": "singulo-arsenal.pw.toml",
+          "name": "Singulo Arsenal",
+          "category": "automation",
+          "category_title": "Automation",
+          "side": "both"
+        },
+        {
+          "file": "soul-fire-d.pw.toml",
+          "name": "Soul fire'd",
+          "category": "magic",
+          "category_title": "Magic",
+          "side": "both"
+        },
+        {
+          "file": "tacz-bullet-proof-enchant.pw.toml",
+          "name": "TACZ Bullet Proof Enchant",
+          "category": "weapons",
+          "category_title": "Weapons",
+          "side": "both"
+        },
+        {
+          "file": "tijons-epic-arsenal-tacz.pw.toml",
+          "name": "Tijōn's Epic Arsenal [TACZ + EF]",
+          "category": "weapons",
+          "category_title": "Weapons",
+          "side": "both"
+        },
+        {
+          "file": "ufo-future.pw.toml",
+          "name": "UFO FUTURE",
+          "category": "applied-energistics",
+          "category_title": "Applied Energistics",
+          "side": "both"
+        },
+        {
+          "file": "xnet-gases.pw.toml",
+          "name": "XNet Gases",
+          "category": "transport",
+          "category_title": "Transport",
+          "side": "both"
+        },
+        {
+          "file": "hyrule-terrors.pw.toml",
+          "name": "Zelda: Hyrule Terrors",
+          "category": "mobs",
+          "category_title": "Mobs",
+          "side": "both"
+        }
+      ],
+      "removed": [
+        {
+          "file": "lc2h.pw.toml",
+          "name": "[LC²H] | Lost Cities: Multithreaded",
+          "category": "structures",
+          "category_title": "Structures",
+          "side": "both"
+        },
+        {
+          "file": "quantified-api.pw.toml",
+          "name": "[QAPI] | Quantified API",
+          "category": "structures",
+          "category_title": "Structures",
+          "side": "both"
+        },
+        {
+          "file": "cable-tiers.pw.toml",
+          "name": "Cable Tiers",
+          "category": "applied-energistics",
+          "category_title": "Applied Energistics",
+          "side": "both"
+        },
+        {
+          "file": "epic-fight-tacz-first-person-compat.pw.toml",
+          "name": "Epic Fight × TacZ First-Person Compat",
+          "category": "weapons",
+          "category_title": "Weapons",
+          "side": "client"
+        },
+        {
+          "file": "extra-disks.pw.toml",
+          "name": "Extra Disks",
+          "category": "applied-energistics",
+          "category_title": "Applied Energistics",
+          "side": "both"
+        },
+        {
+          "file": "extrastorage.pw.toml",
+          "name": "ExtraStorage",
+          "category": "refined-storage",
+          "category_title": "Refined Storage",
+          "side": "both"
+        },
+        {
+          "file": "framedblocks.pw.toml",
+          "name": "FramedBlocks",
+          "category": "building",
+          "category_title": "Building",
+          "side": "both"
+        },
+        {
+          "file": "interdimensional-wireless-transmitter.pw.toml",
+          "name": "Interdimensional Wireless Transmitter",
+          "category": "refined-storage",
+          "category_title": "Refined Storage",
+          "side": "both"
+        },
+        {
+          "file": "macaws-doors.pw.toml",
+          "name": "Macaw's Doors",
+          "category": "building",
+          "category_title": "Building",
+          "side": "both"
+        },
+        {
+          "file": "macaws-fences-and-walls.pw.toml",
+          "name": "Macaw's Fences and Walls",
+          "category": "building",
+          "category_title": "Building",
+          "side": "both"
+        },
+        {
+          "file": "macaws-furniture.pw.toml",
+          "name": "Macaw's Furniture",
+          "category": "building",
+          "category_title": "Building",
+          "side": "both"
+        },
+        {
+          "file": "macaws-lights-and-lamps.pw.toml",
+          "name": "Macaw's Lights and Lamps",
+          "category": "building",
+          "category_title": "Building",
+          "side": "both"
+        },
+        {
+          "file": "macaws-paths-and-pavings.pw.toml",
+          "name": "Macaw's Paths and Pavings",
+          "category": "building",
+          "category_title": "Building",
+          "side": "both"
+        },
+        {
+          "file": "macaws-stairs.pw.toml",
+          "name": "Macaw's Stairs",
+          "category": "building",
+          "category_title": "Building",
+          "side": "both"
+        },
+        {
+          "file": "macaws-windows.pw.toml",
+          "name": "Macaw's Windows",
+          "category": "building",
+          "category_title": "Building",
+          "side": "both"
+        },
+        {
+          "file": "mekajadeupgrades.pw.toml",
+          "name": "MekaJadeUpgrades (Mekanism addon)",
+          "category": "mekanism",
+          "category_title": "Mekanism",
+          "side": "both"
+        },
+        {
+          "file": "refined-storage.pw.toml",
+          "name": "Refined Storage",
+          "category": "refined-storage",
+          "category_title": "Refined Storage",
+          "side": "both"
+        },
+        {
+          "file": "refined-storage-curios-integration.pw.toml",
+          "name": "Refined Storage - Curios Integration",
+          "category": "refined-storage",
+          "category_title": "Refined Storage",
+          "side": "both"
+        },
+        {
+          "file": "refined-storage-jei-integration.pw.toml",
+          "name": "Refined Storage - JEI Integration",
+          "category": "refined-storage",
+          "category_title": "Refined Storage",
+          "side": "client"
+        },
+        {
+          "file": "refined-storage-mekanism-integration.pw.toml",
+          "name": "Refined Storage - Mekanism Integration",
+          "category": "refined-storage",
+          "category_title": "Refined Storage",
+          "side": "both"
+        },
+        {
+          "file": "refined-storage-quartz-arsenal.pw.toml",
+          "name": "Refined Storage - Quartz Arsenal",
+          "category": "refined-storage",
+          "category_title": "Refined Storage",
+          "side": "both"
+        },
+        {
+          "file": "sophisticated-backpacks-rs-bridge-quick-deposit.pw.toml",
+          "name": "Sophisticated Backpacks RS Bridge | Quick Deposit into Refined Storage Networks",
+          "category": "storage",
+          "category_title": "Storage",
+          "side": "both"
+        },
+        {
+          "file": "the-lost-cities.pw.toml",
+          "name": "The Lost Cities",
+          "category": "structures",
+          "category_title": "Structures",
+          "side": "both"
+        }
+      ]
+    },
+    {
+      "tag": "v0.3.2",
+      "version": "0.3.2",
+      "date": "2026-12-06",
+      "url": "https://github.com/TinorNoah/Lead-and-Leylines/releases/tag/v0.3.2",
+      "modCount": 660,
+      "added": [],
+      "removed": []
+    },
+    {
+      "tag": "v0.3.3",
+      "version": "0.3.3",
+      "date": "2026-12-06",
+      "url": "https://github.com/TinorNoah/Lead-and-Leylines/releases/tag/v0.3.3",
+      "modCount": 660,
+      "added": [],
+      "removed": []
+    },
+    {
+      "tag": "v0.3.4",
+      "version": "0.3.4",
+      "date": "2026-12-06",
+      "url": "https://github.com/TinorNoah/Lead-and-Leylines/releases/tag/v0.3.4",
+      "modCount": 661,
+      "added": [
+        {
+          "file": "big-lost-city.pw.toml",
+          "name": "Big Lost City - Apocalyptic Structures!",
+          "category": "structures",
+          "category_title": "Structures",
+          "side": "both"
+        }
+      ],
+      "removed": []
+    },
+    {
+      "tag": "v0.3.5",
+      "version": "0.3.5",
+      "date": "2026-12-06",
+      "url": "https://github.com/TinorNoah/Lead-and-Leylines/releases/tag/v0.3.5",
+      "modCount": 666,
+      "added": [
+        {
+          "file": "ambience-sounds-pack.pw.toml",
+          "name": "AmbientSound6 Sounds Pack",
+          "category": "client",
+          "category_title": "Client",
+          "side": "client"
+        },
+        {
+          "file": "create-sophisticated-backpacks.pw.toml",
+          "name": "Create Style Sophisticated Backpacks",
+          "category": "storage",
+          "category_title": "Storage",
+          "side": "client"
+        },
+        {
+          "file": "simply-bows.pw.toml",
+          "name": "Simply Bows",
+          "category": "weapons",
+          "category_title": "Weapons",
+          "side": "both"
+        },
+        {
+          "file": "simply-entity-equipment.pw.toml",
+          "name": "Simply Entity Equipment",
+          "category": "weapons",
+          "category_title": "Weapons",
+          "side": "both"
+        },
+        {
+          "file": "true-dovah.pw.toml",
+          "name": "True Dovah",
+          "category": "mobs",
+          "category_title": "Mobs",
+          "side": "client"
+        }
+      ],
+      "removed": []
+    },
+    {
+      "tag": "v0.3.6",
+      "version": "0.3.6",
+      "date": "2026-12-06",
+      "url": "https://github.com/TinorNoah/Lead-and-Leylines/releases/tag/v0.3.6",
+      "modCount": 666,
+      "added": [],
+      "removed": []
+    },
+    {
+      "tag": "v0.3.7",
+      "version": "0.3.7",
+      "date": "2026-12-23",
+      "url": "https://github.com/TinorNoah/Lead-and-Leylines/releases/tag/v0.3.7",
+      "modCount": 697,
+      "added": [
+        {
+          "file": "tacz-classics-reborn.pw.toml",
+          "name": "[TACZ] classics reborn",
+          "category": "weapons",
+          "category_title": "Weapons",
+          "side": "both"
+        },
+        {
+          "file": "tacz-destiny-gun-pack.pw.toml",
+          "name": "[TaCZ] Destiny Gun Pack for Minecraft",
+          "category": "weapons",
+          "category_title": "Weapons",
+          "side": "both"
+        },
+        {
+          "file": "tacz-weapons-and-tactics.pw.toml",
+          "name": "[TaCZ] Weapons and Tactics",
+          "category": "weapons",
+          "category_title": "Weapons",
+          "side": "both"
+        },
+        {
+          "file": "all-of-v.pw.toml",
+          "name": "All of V",
+          "category": "gameplay",
+          "category_title": "Gameplay",
+          "side": "both"
+        },
+        {
+          "file": "anthology.pw.toml",
+          "name": "Anthology: Time & Space API",
+          "category": "combat",
+          "category_title": "Combat",
+          "side": "both"
+        },
+        {
+          "file": "biolith.pw.toml",
+          "name": "Biolith",
+          "category": "biomes",
+          "category_title": "Biomes",
+          "side": "both"
+        },
+        {
+          "file": "chestwright.pw.toml",
+          "name": "Chestwright",
+          "category": "storage",
+          "category_title": "Storage",
+          "side": "both"
+        },
+        {
+          "file": "compat-epic-fight-ice-and-fire.pw.toml",
+          "name": "Compat Ice and Fire/Community Edition + Epic Fight + Weapons of Miracles",
+          "category": "combat",
+          "category_title": "Combat",
+          "side": "both"
+        },
+        {
+          "file": "create-tfmg-x-sbw.pw.toml",
+          "name": "Create TFMG x SBW",
+          "category": "weapons",
+          "category_title": "Weapons",
+          "side": "both"
+        },
+        {
+          "file": "create-cola-factory-flavor-workshop.pw.toml",
+          "name": "Create: Cola Factory - Flavor Workshop",
+          "category": "create",
+          "category_title": "Create",
+          "side": "both"
+        },
+        {
+          "file": "destiny-x-tacz.pw.toml",
+          "name": "Destiny X TaCZ",
+          "category": "weapons",
+          "category_title": "Weapons",
+          "side": "both"
+        },
+        {
+          "file": "golem-magicka.pw.toml",
+          "name": "Golem Magicka",
+          "category": "mobs",
+          "category_title": "Mobs",
+          "side": "both"
+        },
+        {
+          "file": "infinity-gauntlet-core.pw.toml",
+          "name": "Infinity Gauntlet Core",
+          "category": "combat",
+          "category_title": "Combat",
+          "side": "both"
+        },
+        {
+          "file": "integrated-superheroes.pw.toml",
+          "name": "Integrated Superheroes",
+          "category": "combat",
+          "category_title": "Combat",
+          "side": "both"
+        },
+        {
+          "file": "key-atlas.pw.toml",
+          "name": "Key Atlas",
+          "category": "client",
+          "category_title": "Client",
+          "side": "client"
+        },
+        {
+          "file": "kryzenth.pw.toml",
+          "name": "Kryzenth: Myths & Meteors",
+          "category": "mobs",
+          "category_title": "Mobs",
+          "side": "both"
+        },
+        {
+          "file": "l2library.pw.toml",
+          "name": "L2 Library",
+          "category": "mobs",
+          "category_title": "Mobs",
+          "side": "both"
+        },
+        {
+          "file": "let-me-sleep.pw.toml",
+          "name": "Let Me Sleep",
+          "category": "gameplay",
+          "category_title": "Gameplay",
+          "side": "both"
+        },
+        {
+          "file": "locked-in-slots.pw.toml",
+          "name": "Locked In Slots",
+          "category": "client",
+          "category_title": "Client",
+          "side": "client"
+        },
+        {
+          "file": "marvel-legacy.pw.toml",
+          "name": "Marvel Legacy",
+          "category": "combat",
+          "category_title": "Combat",
+          "side": "both"
+        },
+        {
+          "file": "modulargolems.pw.toml",
+          "name": "Modular Golems",
+          "category": "mobs",
+          "category_title": "Mobs",
+          "side": "both"
+        },
+        {
+          "file": "nexuslib.pw.toml",
+          "name": "NexusLib",
+          "category": "biomes",
+          "category_title": "Biomes",
+          "side": "both"
+        },
+        {
+          "file": "open-together.pw.toml",
+          "name": "Open Together",
+          "category": "gameplay",
+          "category_title": "Gameplay",
+          "side": "both"
+        },
+        {
+          "file": "patakos-bosses.pw.toml",
+          "name": "Patako's Bosses",
+          "category": "bosses",
+          "category_title": "Bosses",
+          "side": "both"
+        },
+        {
+          "file": "patakos-enchantments.pw.toml",
+          "name": "Patako's Enchantments",
+          "category": "bosses",
+          "category_title": "Bosses",
+          "side": "both"
+        },
+        {
+          "file": "patakos-legendary.pw.toml",
+          "name": "Patako's Legendary",
+          "category": "bosses",
+          "category_title": "Bosses",
+          "side": "both"
+        },
+        {
+          "file": "patakos-material.pw.toml",
+          "name": "Patako's Material",
+          "category": "bosses",
+          "category_title": "Bosses",
+          "side": "both"
+        },
+        {
+          "file": "sea-life.pw.toml",
+          "name": "Sea Life",
+          "category": "mobs",
+          "category_title": "Mobs",
+          "side": "both"
+        },
+        {
+          "file": "spark.pw.toml",
+          "name": "spark",
+          "category": "performance",
+          "category_title": "Performance",
+          "side": "both"
+        },
+        {
+          "file": "subterrous.pw.toml",
+          "name": "Subterrous",
+          "category": "biomes",
+          "category_title": "Biomes",
+          "side": "both"
+        },
+        {
+          "file": "the-rcp.pw.toml",
+          "name": "The Rename Compat Project",
+          "category": "client",
+          "category_title": "Client",
+          "side": "client"
+        },
+        {
+          "file": "theoretical-sciences.pw.toml",
+          "name": "Theoretical Sciences",
+          "category": "automation",
+          "category_title": "Automation",
+          "side": "both"
+        },
+        {
+          "file": "titam-library.pw.toml",
+          "name": "Titam Library",
+          "category": "resources",
+          "category_title": "Resources",
+          "side": "both"
+        },
+        {
+          "file": "village-standing.pw.toml",
+          "name": "Village Standing",
+          "category": "gameplay",
+          "category_title": "Gameplay",
+          "side": "both"
+        },
+        {
+          "file": "worldledger.pw.toml",
+          "name": "WorldLedger",
+          "category": "info",
+          "category_title": "Recipes and overlays",
+          "side": "both"
+        }
+      ],
+      "removed": [
+        {
+          "file": "tacz-runtime-compat.pw.toml",
+          "name": "[TaCZ] Runtime Compat",
+          "category": "weapons",
+          "category_title": "Weapons",
+          "side": "both"
+        },
+        {
+          "file": "applied-construction-sticks.pw.toml",
+          "name": "Applied Construction Sticks",
+          "category": "applied-energistics",
+          "category_title": "Applied Energistics",
+          "side": "both"
+        },
+        {
+          "file": "duplicationless.pw.toml",
+          "name": "Duplicationless",
+          "category": "performance",
+          "category_title": "Performance",
+          "side": "both"
+        },
+        {
+          "file": "fluidium.pw.toml",
+          "name": "Fluidium",
+          "category": "performance",
+          "category_title": "Performance",
+          "side": "both"
+        }
+      ]
+    },
+    {
+      "tag": "v0.3.8",
+      "version": "0.3.8",
+      "date": "2026-12-24",
+      "url": "https://github.com/TinorNoah/Lead-and-Leylines/releases/tag/v0.3.8",
+      "modCount": 697,
+      "added": [],
+      "removed": []
+    },
+    {
+      "tag": "v0.3.9",
+      "version": "0.3.9",
+      "date": "2026-12-25",
+      "url": "https://github.com/TinorNoah/Lead-and-Leylines/releases/tag/v0.3.9",
+      "modCount": 706,
+      "added": [
+        {
+          "file": "apex-arcana-irons-spells-n-spellbooks-addon.pw.toml",
+          "name": "Apex Arcana — Iron's Spells 'n Spellbooks Addon",
+          "category": "magic",
+          "category_title": "Magic",
+          "side": "both"
+        },
+        {
+          "file": "arcane-kinetics.pw.toml",
+          "name": "Arcane Kinetics",
+          "category": "magic",
+          "category_title": "Magic",
+          "side": "both"
+        },
+        {
+          "file": "ars-arcane-matrix.pw.toml",
+          "name": "Ars Arcane Matrix",
+          "category": "magic",
+          "category_title": "Magic",
+          "side": "both"
+        },
+        {
+          "file": "eclipse-arcana-irons-spells-addon.pw.toml",
+          "name": "Eclipse Arcana - Iron's Spells Addon",
+          "category": "magic",
+          "category_title": "Magic",
+          "side": "both"
+        },
+        {
+          "file": "hpslib.pw.toml",
+          "name": "HPSlib",
+          "category": "info",
+          "category_title": "Recipes and overlays",
+          "side": "both"
+        },
+        {
+          "file": "immersive-gateways.pw.toml",
+          "name": "Immersive Gateways",
+          "category": "transport",
+          "category_title": "Transport",
+          "side": "both"
+        },
+        {
+          "file": "jei-structures.pw.toml",
+          "name": "JEI Structures(EMI/JEI)",
+          "category": "info",
+          "category_title": "Recipes and overlays",
+          "side": "both"
+        },
+        {
+          "file": "jei-plus-plus.pw.toml",
+          "name": "JEI++(JEI Plus)",
+          "category": "info",
+          "category_title": "Recipes and overlays",
+          "side": "client"
+        },
+        {
+          "file": "more-gateways.pw.toml",
+          "name": "More Gateways",
+          "category": "bosses",
+          "category_title": "Bosses",
+          "side": "both"
+        },
+        {
+          "file": "resonant-arcana.pw.toml",
+          "name": "Resonant Arcana - Iron's Spells & Spellbooks Addon",
+          "category": "magic",
+          "category_title": "Magic",
+          "side": "both"
+        },
+        {
+          "file": "twilight-arcana.pw.toml",
+          "name": "Twilight Arcana - Twilight Forest x Iron's Spells",
+          "category": "magic",
+          "category_title": "Magic",
+          "side": "both"
+        }
+      ],
+      "removed": [
+        {
+          "file": "all-of-v.pw.toml",
+          "name": "All of V",
+          "category": "gameplay",
+          "category_title": "Gameplay",
+          "side": "both"
+        },
+        {
+          "file": "create-spellworks-irons-spells-n-spellbooks.pw.toml",
+          "name": "Iron's Spells 'N Spellbooks: Create Additions",
+          "category": "magic",
+          "category_title": "Magic",
+          "side": "both"
+        }
+      ]
     }
   ]
 }

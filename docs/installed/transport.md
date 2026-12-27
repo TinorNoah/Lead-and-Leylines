@@ -1,6 +1,6 @@
 # Transport
 
-Fast travel, item pipes, and routers. Create trains are in [Create](create.md). Gun and spell compat that only teaches a projectile to hit a moving contraption has no place here.
+Fast travel, item pipes, and routers. Create trains are in [Create](create.md).
 
 Each mod is listed once. Decision notes stay in [`docs/mods/`](../mods/manifest.md).
 
