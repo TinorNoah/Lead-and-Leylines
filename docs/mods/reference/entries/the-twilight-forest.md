@@ -83,12 +83,12 @@ Required dependencies: none. Uses bundled `s.tf-asm-4.8.3345` (`TFCoreMod.java`,
 | Minoshroom | `twilightforest:minoshroom` | 120 HP, 2 dmg | Labyrinth | Drops Diamond Minotaur Axe, Meef Stroganoff, Trophy. |
 | Twilight Lich | `twilightforest:lich` | 100 HP, 3 dmg | Lich Tower | Drops Scepters, `lich_trophy` (used in `builder_stone`). |
 | Knight Phantom | `twilightforest:knight_phantom` | 35 HP, 1 dmg (group) | Goblin Knight Stronghold | Drops Phantom armor & Knightmetal. |
-| Questing Ram | `twilightforest:quest_ram` | 70 HP | Quest Grove | Wool quest grants Crumble Horn & rewards. |
 
 ## Creatures and NPCs
 
 | Group | IDs | Notes |
 | --- | --- | --- |
+| Questing Ram | `twilightforest:quest_ram` | 70 HP. Found in the Quest Grove. The wool quest grants the Crumble Horn and other rewards. |
 | Mobs & wildlife (1) | `twilightforest:{adherent,armored_giant,bighorn_sheep,blockchain_goblin,boar,carminite_broodling,carminite_ghastguard,carminite_ghastling,carminite_golem,death_tome,deer,dwarf_rabbit,fire_beetle,giant_miner}` | Full per-mob stats in `the-twilight-forest.tsv`. |
 | Mobs & wildlife (2) | `twilightforest:{harbinger_cube,hedge_spider,helmet_crab,hostile_wolf,ice_crystal,king_spider,kobold,lich_minion,lower_goblin_knight,loyal_zombie,maze_slime,minotaur,mist_wolf,mosquito_swarm}` | Full per-mob stats in `the-twilight-forest.tsv`. |
 | Mobs & wildlife (3) | `twilightforest:{penguin,pinch_beetle,plateau_boss,raven,redcap,redcap_sapper,rising_zombie,roving_cube,skeleton_druid,slime_beetle,snow_guardian,squirrel,stable_ice_core,swarm_spider}` | Full per-mob stats in `the-twilight-forest.tsv`. |

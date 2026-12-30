@@ -5597,6 +5597,30 @@
   "bundled": [],
   "overrides": {}
  },
+ "mods/drippy-loading-screen.pw.toml": {
+  "page": "entries/drippy-loading-screen.md",
+  "status": "verified",
+  "kind": "client",
+  "evidence": [
+   "code",
+   "config"
+  ],
+  "gaps": [],
+  "checked": "2026-12-30",
+  "name": "Drippy Loading Screen",
+  "build": "drippyloadingscreen_neoforge_3.2.1_MC_1.21.1.jar",
+  "side": "client",
+  "hash": "sha1:4f1c245300e6c267fc0f6876d6a7c523fbece091",
+  "mod_ids": [
+   "drippyloadingscreen"
+  ],
+  "depends": [
+   "fancymenu",
+   "konkrete"
+  ],
+  "bundled": [],
+  "overrides": {}
+ },
  "mods/dungeon-now-loading-1-21-1-port.pw.toml": {
   "page": "entries/dungeon-now-loading-1-21-1-port.md",
   "status": "verified",
@@ -6790,6 +6814,45 @@
   "depends": [],
   "bundled": [],
   "overrides": {}
+ },
+ "mods/fancymenu.pw.toml": {
+  "page": "entries/fancymenu.md",
+  "status": "verified",
+  "kind": "client",
+  "evidence": [
+   "code",
+   "config"
+  ],
+  "gaps": [],
+  "checked": "2026-12-30",
+  "name": "FancyMenu",
+  "build": "fancymenu_neoforge_3.11.2_MC_1.21.1.jar",
+  "side": "client",
+  "hash": "sha1:9433f75ff1e4f78d92167c449e814a3435aa11eb",
+  "mod_ids": [
+   "fancymenu"
+  ],
+  "depends": [
+   "konkrete",
+   "melody"
+  ],
+  "bundled": [],
+  "overrides": {
+   "config/fancymenu/assets/lead_leylines/fade.png": "8a6a5a55ef0bb3ce",
+   "config/fancymenu/assets/lead_leylines/logo.png": "0719b0605fe29166",
+   "config/fancymenu/assets/lead_leylines/progress_fill.png": "255af8cd2c68c65a",
+   "config/fancymenu/assets/lead_leylines/progress_frame.png": "c92e01645fab5889",
+   "config/fancymenu/assets/lead_leylines/start.png": "7ee95968b00c80be",
+   "config/fancymenu/customizablemenus.txt": "628594f2f6a9ad41",
+   "config/fancymenu/customization/game_start.txt": "86f49eb670a3072f",
+   "config/fancymenu/customization/level_loading.txt": "b14a7c9f68bdce48",
+   "config/fancymenu/customization/menus.txt": "3baad3f48f2c1caa",
+   "config/fancymenu/customization/message.txt": "c3cc5074ff5a4406",
+   "config/fancymenu/customization/progress.txt": "39737e448f8b7801",
+   "config/fancymenu/customization/receiving_level.txt": "10fd5841e5b7105f",
+   "config/fancymenu/customization/title_screen.txt": "3ea167d99eb9c0b7",
+   "config/fancymenu/options.txt": "3e869a949501c7d7"
+  }
  },
  "mods/farmers-delight.pw.toml": {
   "page": "entries/farmers-delight.md",
@@ -9334,6 +9397,26 @@
   "bundled": [],
   "overrides": {}
  },
+ "mods/konkrete.pw.toml": {
+  "page": "entries/konkrete.md",
+  "status": "verified",
+  "kind": "library",
+  "evidence": [
+   "code"
+  ],
+  "gaps": [],
+  "checked": "2026-12-30",
+  "name": "Konkrete",
+  "build": "konkrete_neoforge_1.9.9_MC_1.21.jar",
+  "side": "client",
+  "hash": "sha1:97771eb287d5ac7fe667d1df9493d5e54c8ca1fa",
+  "mod_ids": [
+   "konkrete"
+  ],
+  "depends": [],
+  "bundled": [],
+  "overrides": {}
+ },
  "mods/kotlin-for-forge.pw.toml": {
   "page": "entries/kotlin-for-forge.md",
   "status": "verified",
@@ -10922,6 +11005,26 @@
   "depends": [
    "modularrouters"
   ],
+  "bundled": [],
+  "overrides": {}
+ },
+ "mods/melody.pw.toml": {
+  "page": "entries/melody.md",
+  "status": "verified",
+  "kind": "library",
+  "evidence": [
+   "code"
+  ],
+  "gaps": [],
+  "checked": "2026-12-30",
+  "name": "Melody",
+  "build": "melody_neoforge_1.0.10_MC_1.21.jar",
+  "side": "client",
+  "hash": "sha1:e83052a92c4ca0016bcfe7f0207273983dc84698",
+  "mod_ids": [
+   "melody"
+  ],
+  "depends": [],
   "bundled": [],
   "overrides": {}
  },

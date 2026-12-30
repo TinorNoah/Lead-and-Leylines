@@ -1,25 +1,29 @@
 +++
 path = "mods/konkrete.pw.toml"
 kind = "library"
-status = "partial"
-evidence = []
+status = "verified"
+evidence = ["code"]
 checked = 2026-12-30
-gaps = ["Local jar `konkrete_neoforge_1.9.9_MC_1.21.jar` is not present in `.cache/mod-files/` or the local Prism instance; run `python scripts/update_prism.py` and re-check `META-INF/neoforge.mods.toml`, mixins, and code."]
+gaps = []
 +++
 
 # Konkrete
 
-Konkrete (`konkrete_neoforge_1.9.9_MC_1.21.jar`, `client` sides) is a client-side library dependency declared in the pack manifest (used by FancyMenu/Melody/Drippy Loading Screen). Documentation is `partial` because the jar is missing from local caches.
+Konkrete supplies shared client utilities for [FancyMenu](fancymenu.md) and [Drippy Loading Screen](drippy-loading-screen.md).
 
 ## In this pack
 
 - **Build:** `konkrete_neoforge_1.9.9_MC_1.21.jar` (`sha1:97771eb287d5ac7fe667d1df9493d5e54c8ca1fa`, CurseForge `410295` / file `5453385`, `side = "client"`, `pack/mods/konkrete.pw.toml`).
-- **Missing local archive:** No jar found in `.cache/mod-files/` or local Prism instance during this pass.
+
+## Technical behaviour
+
+Client initialization sets up sound handling, updates the volume and runs queued post-initialization tasks. The client mixins expose screen, widget, mouse and language internals and hook the NeoForge game renderer.
 
 ## Needs a runtime test
 
-- Sync the pack with `python scripts/update_prism.py` so `konkrete_neoforge_1.9.9_MC_1.21.jar` can be downloaded and inspected from its real jar metadata and mixins.
+Open and close customized menus and check for input or rendering errors after a resource reload.
 
 ## Evidence
 
-- `pack/mods/konkrete.pw.toml` (`konkrete_neoforge_1.9.9_MC_1.21.jar`, sha1 `97771eb287d5ac7fe667d1df9493d5e54c8ca1fa`, CurseForge `410295` / file `5453385`, `side = "client"`).
+- `META-INF/neoforge.mods.toml` from the hash-matched client archive.
+- `Konkrete`, `konkrete.mixins.json` and `konkrete.neoforge.mixins.json`.

@@ -366,6 +366,35 @@ def scan_archive(archive: Path, build: str, digest: str) -> dict[str, Any]:
     return out
 
 
+def write_search_tags() -> None:
+    """Keep the site's combat filters reproducible without shipping the runtime dump."""
+    groups = {}
+    for registry, tags in {
+        "entity": ["c:bosses", "twilightforest:bosses", "dungeonnowloading:bosses",
+                   "armageddon_mod:bosses", "kryzenth:abyss_bosses", "resonant_arcana:bosses",
+                   "block_factorys_bosses:bf_boss"],
+        "item": ["minecraft:swords", "c:weapons", "c:tools/melee_weapon", "c:tools/ranged_weapon",
+                 "c:tools/spear", "c:tools/tridents", "c:tools/mace", "simplymore:weapon_types/all",
+                 "minecraft:enchantable/weapon"],
+    }.items():
+        dump = load_dump("tags_" + registry)
+        matches: dict[str, str] = {}
+        for tag in tags:
+            for rid in dump.get(tag, []):
+                if not rid.startswith("minecraft:"):
+                    matches.setdefault(rid, "#" + tag)
+        groups[registry] = matches
+    for rid, cls in load_dump("classes")["item"].items():
+        if rid.startswith("minecraft:"):
+            continue
+        if cls.endswith(".GunItem") or (".superbwarfare.item.gun." in cls and
+                rid not in {"superbwarfare:repair_tool", "superbwarfare:empty_gun"}):
+            groups["item"][rid] = "Gun class"
+        elif cls.endswith(("SwordItem", "BowItem", "CrossbowItem", "TridentItem", "DaggerItem", "SpearItem")):
+            groups["item"].setdefault(rid, cls.split(".")[-1])
+    (REF / "data/search-tags.json").write_text(json.dumps(groups, indent=2, sort_keys=True) + "\n", "utf-8")
+
+
 def build_data(only: list[str]) -> int:
     live = live_entries()
     items, blocks, entities = load_dump("items"), load_dump("blocks"), load_dump("entities")
@@ -535,6 +564,7 @@ def build_data(only: list[str]) -> int:
 
     out_dir = REF / "data"
     out_dir.mkdir(parents=True, exist_ok=True)
+    write_search_tags()
     total = 0
     for path in [*live, *PACK_PAGES]:
         if only and path not in only:

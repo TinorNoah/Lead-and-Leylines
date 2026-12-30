@@ -57,7 +57,7 @@ It reserves the next free entry and prints its paths. Use one name for your whol
 | `.cache/mod-reference/server-config/` | Config values this pack really runs with |
 | `rg -l '<mod id>' pack/kubejs pack/global_packs pack/config` | The pack's own overrides, gear tiers, and quests. Always run it: the fact sheet's list is not complete |
 
-The last four queue entries (Konkrete, Melody, FancyMenu, Drippy Loading Screen) were added later and have no fact sheet or source folder yet. Find their jars in the Prism instance's `mods` folder after the owner has synced it. If they are not there, leave the entry `partial`, say so in `gaps`, and tell the owner.
+Konkrete, Melody, FancyMenu and Drippy Loading Screen were checked directly against the pinned archives. Use their entry pages for code evidence and remaining client tests.
 
 If there is no `src/<slug>/` folder, the entry has no code: a datapack, resource pack, shader, gun pack, or data-only mod. Read its files with `unzip -l "<jar>"` and `unzip -p "<jar>" <file>`, using the jar path in the fact sheet. If one method failed to decompile, use `/opt/homebrew/opt/openjdk@21/bin/javap -c -p -cp "<jar>" <class>`.
 

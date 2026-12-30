@@ -3,7 +3,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 
 import { Islet } from "@/components/mods/Islet";
-import { anchor, kindLabel, referenceUrl, topics } from "@/lib/reference";
+import { anchor, collections, kindLabel, referenceUrl, topics } from "@/lib/reference";
 import { searchReference } from "@/lib/reference.server";
 import { FilterSelect, SearchBox } from "./Controls";
 import { EntryIcon } from "./EntryIcon";
@@ -29,8 +29,11 @@ export default async function ReferencePage({ searchParams }: PageProps<"/refere
   const results = searchReference(params);
   const { q, topic, kind, kinds, total, page, pages, mod, modTitle, guides, records, recordCount } = results;
   const ids = results.view === "ids";
-  const filters = { q, kind, topic, view: ids ? "ids" : "", mod };
-  const base = referenceUrl({ ...filters, page: page > 1 ? page : undefined, limit: results.limit });
+  const filters = { q: results.term, kind, topic, view: ids ? "ids" : params.get("view") ?? "", mod };
+  const searchFilters = results.implicit ? { q, mod } : { ...filters, q };
+  const label = collections.find(([key]) => key === kind)?.[1];
+  const noun = ids ? label ?? "Records" : "Guides";
+  const base = referenceUrl({ ...searchFilters, page: page > 1 ? page : undefined, limit: results.limit });
   const filtered = q || topic || kind || mod;
   const count = total.toLocaleString("en");
   const options = ids ? kinds.map(k => [k, kindLabel(k)]) : topics.map(([title]) => [anchor(title), title]);
@@ -47,13 +50,13 @@ export default async function ReferencePage({ searchParams }: PageProps<"/refere
             <Islet slug="automation" />
           </div>
           <h1 className="mode-display">Mod reference</h1>
-          <p>Look up a recipe, find a boss or check what changed in this pack.</p>
-          <SearchBox filters={filters} />
-          <div className="ref-examples">
-            Try
-            {["Steam boiler", "AE2", "create:precision_mechanism"].map(example =>
-              <Link key={example} href={referenceUrl({ q: example })} scroll={false}>{example}</Link>)}
-          </div>
+          <p>Try “all dimensions”, “Twilight Forest bosses” or an item ID.</p>
+          <SearchBox filters={searchFilters} />
+          <nav className="ref-examples" aria-label="Browse collections">
+            {collections.slice(0, 7).map(([key, name]) =>
+              <Link key={key} href={referenceUrl({ kind: key, mod })} scroll={false}
+                aria-current={ids && kind === key ? "page" : undefined}>{name}</Link>)}
+          </nav>
         </div>
       </div>
       <div className="ref-wrap ref-grid">
@@ -69,32 +72,37 @@ export default async function ReferencePage({ searchParams }: PageProps<"/refere
         </aside>
         <section className="ref-results" id="results" aria-label="Reference results">
           <nav className="ref-tabs" aria-label="Search in">
-            <Link href={referenceUrl({ q, mod })} scroll={false} aria-current={!ids ? "page" : undefined}>
+            <Link href={referenceUrl({ q, mod, view: "guides" })} scroll={false} aria-current={!ids ? "page" : undefined}>
               <BookOpen size={20} aria-hidden />Guides
             </Link>
-            <Link href={referenceUrl({ q, mod, view: "ids" })} scroll={false} aria-current={ids ? "page" : undefined}>
+            <Link href={referenceUrl({ q: results.term, mod, view: "ids" })} scroll={false} aria-current={ids ? "page" : undefined}>
               <Boxes size={20} aria-hidden />Items &amp; IDs
             </Link>
             <a className="ref-agents" href="/llms.txt"><CodeXml size={18} aria-hidden />For agents</a>
           </nav>
           <div className="ref-toolbar">
-            <p role="status">{count} {ids ? total === 1 ? "record" : "records" : total === 1 ? "guide" : "guides"}
+            <p role="status">{count} {total === 1 ? (ids ? label ? kind : "record" : "guide") : noun.toLowerCase()}
               {mod && <> in <strong>{modTitle ?? mod}</strong></>}
-              {filtered && <Link href={referenceUrl({ view: filters.view })} scroll={false}>Clear all <X size={14} aria-hidden /></Link>}
+              {filtered && <Link href={referenceUrl({ view: ids ? "ids" : "" })} scroll={false}>Clear all <X size={14} aria-hidden /></Link>}
             </p>
             <div className="ref-mobile">
               <FilterSelect filters={filters} name={rail} label={all} options={options} />
             </div>
             {!ids && <FilterSelect filters={filters} name="kind" label="All kinds" options={kinds.map(k => [k])} />}
           </div>
+          {ids && kind === "boss" && <p className="ref-note">Tagged bosses and living encounters listed in boss guides. Separate phases may have their own IDs.</p>}
+          {ids && kind === "weapon" && <p className="ref-note">Gun packs and weapon tags include some tools that accept weapon enchantments.</p>}
           {records.map((row, index) => (
             <Link className="ref-row ref-record" key={index} href={row.url} prefetch={false}>
               <EntryIcon {...row} />
               <div>
-                <span className="ref-meta">{row.title} · {kindLabel(row.kind)}</span>
-                <h3><Highlight text={row.name || row.id} query={q} /></h3>
-                {row.name && <code><Highlight text={row.id} query={q} /></code>}
-                {row.obtain && <p>{row.obtain}</p>}
+                <span className="ref-meta">{row.title} · {kindLabel(row.kind)}{row.basis && <> · {row.basis}</>}</span>
+                <h3><Highlight text={row.label} query={results.term} /></h3>
+                <code><Highlight text={row.id} query={results.term} /></code>
+                {row.encounter ? <p>{row.encounter}</p> : <>
+                  {row.stats && <p>{row.stats}</p>}
+                  {row.obtain && <p>{row.obtain}</p>}
+                </>}
               </div>
               <ChevronRight aria-hidden />
             </Link>
@@ -129,9 +137,9 @@ export default async function ReferencePage({ searchParams }: PageProps<"/refere
             </div>
           )}
           <nav className="ref-pages" aria-label="Result pages">
-            {page > 1 && <Link href={referenceUrl({ ...filters, limit: results.limit, page: page - 1 }) + "#results"}><ChevronLeft />Previous</Link>}
+            {page > 1 && <Link href={referenceUrl({ ...searchFilters, limit: results.limit, page: page - 1 }) + "#results"}><ChevronLeft />Previous</Link>}
             {pages > 1 && page <= pages && <span>Page {page} of {pages.toLocaleString("en")}</span>}
-            {page < pages && <Link href={referenceUrl({ ...filters, limit: results.limit, page: page + 1 }) + "#results"}>Next<ChevronRight /></Link>}
+            {page < pages && <Link href={referenceUrl({ ...searchFilters, limit: results.limit, page: page + 1 }) + "#results"}>Next<ChevronRight /></Link>}
           </nav>
           <div className="ref-foot">
             <span>Reference for pack {results.version}</span>
