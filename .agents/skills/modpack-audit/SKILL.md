@@ -12,7 +12,6 @@ Compare one area, write a report, change nothing else.
 1. You need a **reference pack** and **one area** from the table below. Ask if either is missing.
 2. Read what is already known, and do not repeat it:
    - [docs/audit/](../../../docs/audit/): current audit, five-pack research, and the optimization plan.
-   - `docs/audit_atm-10_phase1.md` to `phase5.md`: all five areas against ATM-10, at pack 0.1.24. Historical.
    - [docs/mods/rules.md](../../../docs/mods/rules.md): deliberate choices. A difference listed there is not a gap.
 3. Clone outside the repo: `git clone --depth 1 <url> ../_reference_<name>`. If the folder exists, check its remote and update it.
 4. Get the reference's real mod list. Many packs, ATM-10 included, commit only configs, and a committed config does not prove the mod is installed. Take the list from the published CurseForge or Modrinth manifest, or state that it is unknown.

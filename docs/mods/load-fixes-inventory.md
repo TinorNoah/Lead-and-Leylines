@@ -83,8 +83,6 @@ As of 2026-10-05 it reports **0 of 63 recipes and 0 of 120 loot tables** look un
 
 Expected yield is low. These overrides were correct 8 days after being written and the mods have not been updated since. The script narrows the field to only what a boot can settle; it cannot tell whether an item now *registers*, only whether the jar contains the file.
 
-Full write-up: [phase2-followups.md](phase2-followups.md).
-
 ### ATM-10 bugs that do not apply here
 
 Checked and dismissed, so nobody ports them on a hunch:

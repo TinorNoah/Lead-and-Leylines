@@ -38,7 +38,7 @@ packwiz-cache/
 __pycache__/
 *.pyc
 
-# Node (join-test bot only; never pack code)
+# Node
 node_modules/
 
 # OS
@@ -51,3 +51,7 @@ Desktop.ini
 
 # Private story drafts (this repo is public)
 /docs/story/
+
+# Local agent tool state / worktrees
+.claude/worktrees/
+.codex/
