@@ -72,12 +72,13 @@ export function HeaderEmblemButton() {
 const NAV = [
   { href: "/", label: "Home" },
   { href: "/mods", label: "Mods" },
+  { href: "/reference", label: "Reference" },
   { href: "/#getting-started", label: "Install" },
 ];
 
 function useNavItems() {
   const pathname = usePathname();
-  return NAV.map((item) => ({ ...item, active: pathname === item.href }));
+  return NAV.map((item) => ({ ...item, active: pathname === item.href || pathname.startsWith(`${item.href}/`) }));
 }
 
 export function HeaderPrimaryNav() {
@@ -254,7 +255,7 @@ export function ThemeToggle({
           )}
         >
           {navOpen ? <X className="h-3.5 w-3.5" aria-hidden="true" /> : <Menu className="h-3.5 w-3.5" aria-hidden="true" />}
-          <span>Menu</span>
+          <span className="max-[364px]:sr-only">Menu</span>
         </button>
 
         {navOpen ? (

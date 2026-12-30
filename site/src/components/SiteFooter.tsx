@@ -29,6 +29,12 @@ export function SiteFooter({ pack }: { pack: PackInfo }) {
             <Link href="/mods">Mods</Link>
           </li>
           <li>
+            <Link href="/reference">Reference</Link>
+          </li>
+          <li>
+            <a href="/llms.txt">Agent guide</a>
+          </li>
+          <li>
             <button type="button" onClick={openReleaseTimeline} className="cursor-pointer py-1.5">
               Changelog
             </button>

@@ -1,6 +1,14 @@
-# Lead and Leylines — installed-mod browser
+# Lead and Leylines mod browser and reference
 
 Browse, search, and filter every mod currently in the pack. The site reads [`docs/installed/catalog.json`](../docs/installed/catalog.json) from the newest published GitHub release or pre-release and caches both the catalog and store metadata locally so requests stay sub-millisecond until a new pre-release lands.
+
+## Mod reference
+
+Open [the reference](http://localhost:3000/reference) to search guides, jump to a section, or look up an item by name or ID. Press `/` to focus search. The Mods command palette and mod details also link to the reference.
+
+The reference is a snapshot of the checkout. The live Mods catalog follows releases independently. The site shows a warning when the selected build differs and omits links for missing guides. A partial guide keeps its evidence gaps. An empty source field does not establish that an item is unobtainable.
+
+`bun run dev`, `bun run test`, `bun run build` and the Docker build regenerate the ignored `seed/reference.json` from [the reference sources](../docs/mods/reference/README.md) and the installed catalog. Restart the dev server after editing those files. Rebuild and redeploy the site to publish changes. Release webhooks only refresh the live catalog. Search runs locally on the server and returns one page of matches at a time.
 
 ## Local development
 
@@ -38,7 +46,7 @@ docker run --rm -p 3000:3000 -v ll-mod-data:/data --env-file site/.env ll-mod-br
 cd site && docker compose up --build
 ```
 
-The root [`.dockerignore`](../.dockerignore) is an allowlist: only `site/` and `docs/installed/catalog.json` enter the build context.
+The root [`.dockerignore`](../.dockerignore) allows the site, the installed catalog and the reference inputs (`entries/`, `pack/`, `data/` and `coverage.json`). The runner uses the generated index and needs no access to the checkout.
 
 ## Dokploy
 
@@ -90,6 +98,14 @@ Without the webhook, the site checks GitHub Releases in the background on `CACHE
 
 | Route | Purpose |
 |---|---|
+| `GET /llms.txt` | Agent discovery and example queries |
+| `GET /api/reference?q=steam+boiler` | Ranked guides, section snippets, links and exact ID matches |
+| `GET /api/reference?view=ids&mod=create&kind=item` | Named records with stats, sources and uses |
+| `GET /api/reference/create` | Page metadata, evidence, gaps and sections in JSON |
+| `GET /api/reference/create?section=in-this-pack&format=md` | One section in Markdown. Omit `section` for the whole page |
+| `GET /api/reference/create?id=create:precision_mechanism` | Exact ID records from one guide |
 | `GET /api/mods` | Pre-serialized catalog JSON with `ETag` / `304` support |
 | `GET /api/health` | Liveness / readiness + active `releaseTag` |
 | `POST /api/revalidate` | GitHub `release` webhook |
+
+Search accepts `q` (up to 160 characters), `page` (one-based), `limit` (1–50), `mod` (guide slug), `kind` and, for guides, `topic`. The response lists valid kinds and topics. Use the result’s `api` link for retrieval and `url` for a human-readable citation. Source paths are relative to `docs/mods/reference/`.

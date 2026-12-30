@@ -5,6 +5,15 @@ docs/*
 !docs/installed/
 docs/installed/*
 !docs/installed/catalog.json
+!docs/mods/
+docs/mods/*
+!docs/mods/reference/
+docs/mods/reference/*
+!docs/mods/reference/entries/
+!docs/mods/reference/pack/
+!docs/mods/reference/data/
+!docs/mods/reference/coverage.json
+site/.data/
 site/node_modules/
 site/.next/
 site/.env

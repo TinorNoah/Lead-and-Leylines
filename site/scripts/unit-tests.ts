@@ -1,6 +1,6 @@
 import assert from "node:assert/strict";
 import { createHmac } from "node:crypto";
-import { existsSync, readFileSync } from "node:fs";
+import { existsSync, readFileSync, readdirSync } from "node:fs";
 
 import {
   CURSEFORGE_CHUNK_SIZE,
@@ -35,6 +35,9 @@ import {
   shouldRefreshCatalogForRelease,
 } from "../src/lib/source.ts";
 import type { EnrichedMod, ReleaseCacheSnapshot } from "../src/lib/types.ts";
+import { reference, searchReference } from "../src/lib/reference.server.ts";
+import { renderSection } from "../src/lib/referenceMarkdown.ts";
+import { GET as readGuide } from "../src/app/api/reference/[slug]/route.ts";
 import { extractReleaseTag, verifyGitHubSignature } from "../src/lib/webhook.ts";
 
 function testChunks() {
@@ -617,6 +620,45 @@ function testCards() {
   }
 }
 
+async function testReference() {
+  const { pages, bySlug } = reference();
+  const count = ["entries", "pack"].reduce((n, folder) =>
+    n + readdirSync(`../docs/mods/reference/${folder}`).filter(file => file.endsWith(".md")).length, 0);
+  assert.equal(bySlug.size, count);
+  const search = (query: string) => searchReference(new URLSearchParams(query));
+  assert.equal(search("q=AE2").guides[0].slug, "applied-energistics-2");
+  assert.equal(search("q=create:precision_mechanism").guides[0].slug, "create");
+  assert.equal(search("q=precision+mechanism").records[0].id, "create:precision_mechanism");
+  assert.ok(search("q=steam+boiler&topic=resources-machines-and-logistics").guides
+    .some(g => g.slug === "modern-industrialization" && g.url.endsWith("#resources-machines-and-logistics")));
+  assert.equal(search("kind=pack").total, pages.filter(p => p.meta.kind === "pack").length);
+  assert.equal(search("view=ids").total, pages.reduce((n, p) => n + p.records.length, 0));
+  const scoped = "view=ids&mod=create&kind=item&limit=1";
+  assert.notEqual(search(scoped).records[0].id, search(scoped + "&page=2").records[0].id);
+  assert.equal(search("q=unfindable-nonexistent-123").total, 0);
+
+  const get = (slug: string, query: string) => readGuide(new Request("http://localhost/?" + query),
+    { params: Promise.resolve({ slug }) });
+  const detail = await (await get("create", "id=create:precision_mechanism")).json();
+  assert.match(detail.records[0].obtain, /sequenced_assembly/);
+  const section = await (await get("create", "section=in-this-pack&format=md")).text();
+  assert.match(section, /^# Create\n\n## In this pack/);
+  assert.doesNotMatch(section, /## Evidence/);
+  assert.equal((await get("../", "")).status, 404);
+  assert.equal((await get("create", "section=unknown")).status, 404);
+  assert.equal((await get("create", "id=unknown")).status, 404);
+  assert.doesNotMatch(renderSection('<script>alert(1)</script> [link](javascript:alert(1))', "alert"), /<script|href=/);
+  for (const { sections } of pages) {
+    for (const { body } of sections) {
+      const html = renderSection(body);
+      for (const [, slug] of html.matchAll(/href="\/reference\/([\w-]+)/g)) {
+        assert.ok(bySlug.has(slug), `Unknown linked guide ${slug}`);
+      }
+    }
+  }
+}
+
+await testReference();
 testChunks();
 testCards();
 testWebhook();

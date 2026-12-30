@@ -2,8 +2,10 @@
 
 import * as Dialog from "@radix-ui/react-dialog";
 import { Command } from "cmdk";
+import { useRouter } from "next/navigation";
 import {
   ArrowLeftRight,
+  BookOpen,
   Eraser,
   Hash,
   History,
@@ -71,6 +73,7 @@ export function CommandPalette({
   onOpenTimeline,
   onTriggerEasterEgg,
 }: Props) {
+  const router = useRouter();
   const [search, setSearch] = useState("");
   const openerRef = useRef<HTMLElement | null>(null);
   const [theme, setTheme] = useThemePreference();
@@ -323,6 +326,14 @@ export function CommandPalette({
                   ))}
                 </Command.Group>
               ) : null}
+
+              <Command.Item
+                value="reference"
+                onSelect={() => closeAndRun(() => router.push(`/reference?q=${encodeURIComponent(trimmed)}`))}
+              >
+                <BookOpen aria-hidden />
+                <span>{trimmed ? `Search the reference for “${trimmed}”` : "Open the mod reference"}</span>
+              </Command.Item>
 
               {categoryResults.length > 0 ? (
                 <Command.Group heading="Categories">

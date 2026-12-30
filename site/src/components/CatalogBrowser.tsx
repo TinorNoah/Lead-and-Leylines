@@ -1,6 +1,7 @@
 "use client";
 
 import dynamic from "next/dynamic";
+import Link from "next/link";
 import { useSearchParams } from "next/navigation";
 import { Search, SlidersHorizontal, X } from "lucide-react";
 import { useCallback, useEffect, useMemo, useRef, useState, useSyncExternalStore } from "react";
@@ -68,6 +69,7 @@ export type InitialQueryParams = {
 
 type Props = {
   mods: EnrichedMod[];
+  missingGuides: string[];
   categories: CategorySummary[];
   tagVocabulary: Record<string, string>;
   releaseTag?: string;
@@ -158,6 +160,7 @@ function buildNextUrl(fields: {
 
 export function CatalogBrowser({
   mods,
+  missingGuides,
   categories,
   tagVocabulary,
   initialQueryParams,
@@ -753,6 +756,11 @@ export function CatalogBrowser({
                 <button type="button" className="isl-btn" onClick={() => thenResults(resetFilters)}>
                   Show every mod
                 </button>
+                {hasSearchQuery && (
+                  <Link className="text-link ml-5" href={`/reference?q=${encodeURIComponent(query.trim())}`}>
+                    Search the reference
+                  </Link>
+                )}
               </div>
             </div>
           ) : view === "map" ? (
@@ -813,6 +821,7 @@ export function CatalogBrowser({
       {selectedMod ? (
         <ModDetailDrawer
           mod={selectedMod}
+          hasGuide={!missingGuides.includes(selectedMod.file)}
           meta={cardMetaMap.get(selectedMod.file) ?? null}
           originRect={drawerOriginRect}
           returnFocusEl={drawerReturnFocusEl}
