@@ -1,0 +1,107 @@
++++
+path = "mods/neovitae.pw.toml"
+kind = "content"
+status = "verified"
+evidence = ["code", "data", "config", "runtime-data"]
+checked = 2026-12-28
+gaps = []
++++
+
+# Neo Vitae
+
+Neo Vitae (`neovitae`, `neovitae-1.21.1-1.1.61.jar`, `both` sides) is a NeoForge 1.21.1 Blood Magic successor featuring Blood Altars, LP networks, runes/slates, sigils, alchemy arrays, rituals (48), living/hellforged/sentient armor upgrades (54), Daemonium mobs, and the Demon Dungeon dimension (`neovitae:dungeon`). It registers 686 TSV IDs: 1 biome, 7 special blocks, 1 dimension, 18 mob effects, 16 living entities, 6 projectile/helper entities, 48 rituals, 54 sentient upgrades, and 535 items/blocks.
+
+Required dependencies: `geckolib`, `modonomicon`. Includes 238 Modonomicon guide files (`data/neovitae/modonomicon/books/guide/`).
+
+## In this pack
+
+- **Dimension lock (`pack/kubejs/server_scripts/dimension_locks_and_collisions.js:17-20`):** Locks `neovitae:dungeon` behind `armageddon_mod:overworld_conqueror`.
+- **Progression recipes (`pack/kubejs/server_scripts/fractured_realities_recipes.js`):**
+  - Lines `296,298`: Requires `neovitae:blood_orb_apprentice` (kept via `.keepIngredient`) in `lead_leylines:cross_fiery_wither_skull`.
+  - Lines `404,408`: Requires `neovitae:blood_orb_master` (kept via `.keepIngredient`).
+  - Line `490`: Uses `neovitae:blood_orb_archmage` in `kubejs:fracture_seal_netherite`.
+  - Line `558`: Uses `neovitae:blood_orb_archmage` in endgame crafting.
+- **Quests:** `pack/config/ftbquests/quests/chapters/act1_scorched_crucible.snbt:89` (`blood_orb_apprentice`); `magic_arcane_schools.snbt:97,102` (`blood_orb_apprentice`, `blood_orb_archmage`).
+- **Key server config (`.cache/mod-reference/server-config/neovitae-server.toml`):**
+  - `self_sacrifice_conversion = 100`, `default_upgrade_points = 100`, `evolution_upgrade_points = 300`.
+  - **Chunk loading:** `sanguine_crafter.chunk_loading = true`, `chunk_loading_owner_online_only = true`, `chunk_loading_max_per_player = 10` (`max_parallel = 16`, `ev_per_craft = 20`).
+  - **Lanterns & summons:** `lanterns.spawn_suppression = true`, `demon_lantern.upkeep_per_second = 20`, `sigil_of_necromancy.max_summons_per_player = 10`, `ritual_anchor.range = 64`.
+  - **Spiritus & Sentient:** `max_raw/ruina/nihilum/vindicta/invictus = 100.0`, `spawner_capture_cost = 200.0`, `sentient_tools.spiritus_soft_cap = 4000.0` / `max = 32000.0`, `overcharge_bonus = 0.5`, `overcharge_drain = true`.
+  - **Torment Nexus & Hellforged:** `ev_per_kill = 75`, `max_ev_per_operation = 8000`, `max_loot_rolls_per_spawner = 5`, `hellforged.upgrade_points = 100`, `damage_multiplier = 1.3`, `drain_multiplier = 0.75`, `netherite_floor = true`, `fire_resistant = true`.
+- **Empty `obtain` items (77 in TSV):** 26 `array_*` alchemy array items (drawn/created in-world with Arcane Ashes), 11 `*_spawn_egg` items, 7 dungeon/creative blocks (`dungeon_brick_assorted`, `dungeon_controller`, `dungeon_seal`, `dungeon_seal_inaccessible`, `dungeon_tester`, `boss_key`, `spatial_rift`), 6 colored `*_ritual_stone` blocks (painted by Ritual Diviner), 6 metal/gem dusts (`copper`, `diamond`, `emerald`, `gold`, `iron`, `lapis`), 5 `base_spiritus_soul_*`, and 16 others (`activation_crystal_creative`, `animated_spiritus`, `animated_spiritus_bucket`, `bow_power_anointment_strong`, `liquified_experience_bucket`, `prismatic_demonite`, `raw_crystal_shard`, `raw_spiritus`, `ritual_designer`, `spiritus_drain_anointment`, 4 `spiritus_*_shard`, `sulfur`, `tabula_ampoule`).
+
+### Problems found
+
+- **Misplaced Global Loot Modifier registry file:** `GlobalLootModifiers.java` registers `neovitae:smelting` and `neovitae:voiding` serializer codecs, and the modifier JSONs live at `data/neovitae/loot_modifiers/{smelting,voiding}.json`, but the index file is placed at `data/neovitae/global_loot_modifiers.json` instead of `data/neoforge/loot_modifiers/global_loot_modifiers.json`. NeoForge never loads `data/neovitae/global_loot_modifiers.json`, so both GLMs are inactive.
+- **Placeholder update URL:** `neoforge.mods.toml` lists `https://change.me.example.invalid/updates.json`.
+- **Built-in chunk loading:** `sanguine_crafter.chunk_loading = true` allows up to 10 forced chunks per online player.
+- **No Armageddon gear locks:** Sentient, Living, and Hellforged gear are not tagged into Armageddon tier locks.
+
+## Technical behaviour
+
+- **Mixins (`neovitae.mixins.json`, `JAVA_21`):** 10 common mixins (`BaseSpawnerMixin`, `BlockItemMixin`, `LevelMixin`, `LivingEntityInvoker`, `LivingEntityMixin`, `MenuTypeAccessor`, `PlayerMixin`, `ServerPlayerMixin`, `SignalGetterMixin`, `TrialSpawnerMixin`) and 1 client mixin (`client.MinecraftMixin`).
+- **Apotheosis compatibility:** `ApotheosisCompat` detects Apotheosis at runtime so ritual kills inherit the ritual owner's Apotheosis World Tier. The jar also ships `data/apotheosis/data_maps/item/loot_category_overrides.json` mapping `neovitae:lex_vitae` → `apotheosis:melee_weapon`.
+- **Vanilla trim material:** Ships `data/minecraft/trim_material/demonite.json` (`neovitae:demonite_trim_ingot`, `#3FC4CC`).
+
+## Dimensions, biomes and structures
+
+| Group | IDs | Notes |
+| --- | --- | --- |
+| Dimension | `neovitae:dungeon` | Demon Dungeon dimension (locked behind `armageddon_mod:overworld_conqueror`). |
+| Biome | `neovitae:dungeon_void` | Void biome hosting the Demon Dungeon. |
+
+## Creatures and NPCs
+
+| Group | IDs | Notes |
+| --- | --- | --- |
+| Living entities | `neovitae:{blood_light,daemonium_animaris,daemonium_corrodis,daemonium_cruoris,daemonium_doloris,daemonium_fervidis,daemonium_glaciaris,daemonium_ignis,daemonium_pestis,daemonium_rancoris,daemonium_voraxis,necromancy_summon,necromancy_summon_husk,necromancy_summon_skeleton,necromancy_summon_stray,slime_vitae}` | 16 entities: 10 `daemonium_*` demon variants (`animaris`, `corrodis`, `cruoris`, `doloris`, `fervidis`, `glaciaris`, `ignis`, `pestis`, `rancoris`, `voraxis`), 4 necromancy summons (`necromancy_summon*`), `blood_light`, and `slime_vitae`. |
+| Projectiles & helpers (`entity-other`) | `neovitae:{blood_shield,meteor,potion_flask,shaped_charge,throwing_dagger,throwing_dagger_syringe}` | `blood_shield`, `meteor`, `potion_flask`, `shaped_charge`, `throwing_dagger`, `throwing_dagger_syringe`. |
+
+## Abilities and progression
+
+| Group | IDs | Notes |
+| --- | --- | --- |
+| Mob effects | `neovitae:{anima_severance,blessed_sacrifice,bounce,firefuse,flight,gravity,grounded,hard_cloak,heavy_heart,obsidian_cloak,passivity,plantleech,sacrificiallamb,soft_fall,soulfray,soulsnare,spectral_sight,suspended}` | 18 status effects (sacrifice buffs, cloaks, gravity/grounded, soulfray, passivity, plantleech, etc.). |
+| Rituals | `neovitae:{armour_evolve,butchering,celerity,condor,containment,crystallum_fractura,deus_armour_evolve,deus_celerity,deus_crystallum_fractura,deus_enchanted_vitae,deus_felling,deus_green_grove,deus_magnetism,deus_meteor,deus_placer,deus_torment_nexus,deus_well_of_suffering,downgrade,enchanted_vitae,expulsion,feathered_knife,felling,forsaken_soul,full_stomach,green_grove,grounding,harvest,hellforging,lava,magnetism,meteor,penance,phantom_bridge,placer,pump,regeneration,shepherd,simple_dungeon,speed,sphere,standard_dungeon,suppression,torment_nexus,upgrade_remove,water,well_of_suffering,yawning_void,zephyr}` | 48 rituals (standard and `deus_*` variants); full costs in `neovitae.tsv`. |
+| Sentient upgrades (1) | `neovitae:{aquatic_agility,arrow_protect,battle_hungry,crippled_arm,curios_socket,deus_sanguinis,dig_slowdown,digging,elytra,exp/aquatic_agility,exp/arrow_protect,exp/digging,exp/experienced,exp/fall_protect,exp/fire_resist,exp/gills,exp/health,exp/jump,exp/knockback_resist,exp/lava_strider,exp/melee_damage,exp/physical_protect,exp/poison_resist,exp/repair,exp/self_sacrifice,exp/speed,exp/sprint_attack,experienced,fall_protect,fire_resist,gilded,gills,health,hollow_hunger,jump,knockback_resist,lava_strider,luck,melee_damage,melee_decrease,netherite_protect,physical_protect,poison_resist,poisoned_blood,quenched,repair,self_sacrifice,slow_heal,speed,speed_decrease}` | 54 living armor/sentient upgrade definitions (including `exp/*` variants). |
+| Sentient upgrades (2) | `neovitae:{sprint_attack,storm_trooper,swim_decrease,unbounded_flight}` | 54 living armor/sentient upgrade definitions (including `exp/*` variants). |
+
+## Items and gear
+
+| Group | IDs | Notes |
+| --- | --- | --- |
+| Special blocks | `neovitae:{alchemy_array,animated_spiritus_block,blood_light,essentia_vitae_block,liquified_experience_block,phantom_bridge,spectral_block}` | 7 fluid/spectral/array/bridge/light blocks. |
+| Alchemy arrays | `neovitae:{array_bounce,array_collection,array_day,array_deflection,array_elevator,array_ender_sever,array_endless_fountain,array_freeze,array_furnace,array_growth,array_imprisonment,array_light,array_liquified_experience,array_loyal_friends,array_miner,array_movement,array_night,array_rain,array_repulsion,array_signal,array_spike,array_spirit_siphon,array_trigger,array_undertow,array_updraft,array_vortex}` | 26 items; full stats in `neovitae.tsv`. |
+| Altar, armor, tools, dungeon & misc (1) | `neovitae:{advanced_cutting_fluid,air_scribe_tool,alternator,amethyst_dust,amethyst_fragment,amethyst_gravel,amethyst_throwing_dagger,animus_mote,ara_vitae,arcane_scribe_tool,athanor,aug_shaped_charge,average_lengthening_catalyst,average_power_catalyst,basic_cutting_fluid,blight_marrow,blight_whetstone,blood_battery,blood_lantern,blood_pearl,blood_stained_glass,blood_stained_glass_pane,blood_sweat_and_tears,blood_tank,bloodstone,bloodstone_brick,boss_key,bottled_spite,cinder_heart_fragment,coal_dust,combinational_catalyst,component_frame_parts,copper_dust,copper_fragment,copper_gravel,corrupted_dust,corrupted_tiny_dust,crystal_cluster,crystal_cluster_brick,crystallarium_maleficum,cycling_catalyst,deforester_charge,demon_lantern,deus_cutting_fluid,deus_hydration_cell,deus_resonator,deus_reverter,deus_scribe_tool,deus_shard,diamond_dust}` | 313 items; full stats in `neovitae.tsv`. |
+| Altar, armor, tools, dungeon & misc (2) | `neovitae:{diamond_fragment,diamond_gravel,dungeon_brick1,dungeon_brick1_c,dungeon_brick1_d,dungeon_brick1_st,dungeon_brick1_v,dungeon_brick2,dungeon_brick2_c,dungeon_brick2_d,dungeon_brick2_st,dungeon_brick2_v,dungeon_brick3,dungeon_brick3_c,dungeon_brick3_d,dungeon_brick3_st,dungeon_brick3_v,dungeon_brick_assorted,dungeon_brick_gate,dungeon_brick_gate_c,dungeon_brick_gate_d,dungeon_brick_gate_st,dungeon_brick_gate_v,dungeon_brick_slab,dungeon_brick_slab_c,dungeon_brick_slab_d,dungeon_brick_slab_st,dungeon_brick_slab_v,dungeon_brick_stairs,dungeon_brick_stairs_c,dungeon_brick_stairs_d,dungeon_brick_stairs_st,dungeon_brick_stairs_v,dungeon_brick_wall,dungeon_brick_wall_c,dungeon_brick_wall_d,dungeon_brick_wall_st,dungeon_brick_wall_v,dungeon_controller,dungeon_eye,dungeon_eye_c,dungeon_eye_d,dungeon_eye_st,dungeon_eye_v,dungeon_metal,dungeon_metal_c,dungeon_metal_d,dungeon_metal_st,dungeon_metal_v,dungeon_ore}` | 313 items; full stats in `neovitae.tsv`. |
+| Altar, armor, tools, dungeon & misc (3) | `neovitae:{dungeon_pillar_cap,dungeon_pillar_cap_c,dungeon_pillar_cap_d,dungeon_pillar_cap_st,dungeon_pillar_cap_v,dungeon_pillar_center,dungeon_pillar_center_c,dungeon_pillar_center_d,dungeon_pillar_center_st,dungeon_pillar_center_v,dungeon_pillar_special,dungeon_pillar_special_c,dungeon_pillar_special_d,dungeon_pillar_special_st,dungeon_pillar_special_v,dungeon_polished,dungeon_polished_c,dungeon_polished_d,dungeon_polished_gate,dungeon_polished_gate_c,dungeon_polished_gate_d,dungeon_polished_gate_st,dungeon_polished_gate_v,dungeon_polished_slab,dungeon_polished_slab_c,dungeon_polished_slab_d,dungeon_polished_slab_st,dungeon_polished_slab_v,dungeon_polished_st,dungeon_polished_stairs,dungeon_polished_stairs_c,dungeon_polished_stairs_d,dungeon_polished_stairs_st,dungeon_polished_stairs_v,dungeon_polished_v,dungeon_polished_wall,dungeon_polished_wall_c,dungeon_polished_wall_d,dungeon_polished_wall_st,dungeon_polished_wall_v,dungeon_seal,dungeon_seal_inaccessible,dungeon_smallbrick,dungeon_smallbrick_c,dungeon_smallbrick_d,dungeon_smallbrick_st,dungeon_smallbrick_v,dungeon_stone,dungeon_stone_c,dungeon_stone_d}` | 313 items; full stats in `neovitae.tsv`. |
+| Altar, armor, tools, dungeon & misc (4) | `neovitae:{dungeon_stone_slab,dungeon_stone_slab_c,dungeon_stone_slab_d,dungeon_stone_slab_st,dungeon_stone_slab_v,dungeon_stone_st,dungeon_stone_stairs,dungeon_stone_stairs_c,dungeon_stone_stairs_d,dungeon_stone_stairs_st,dungeon_stone_stairs_v,dungeon_stone_v,dungeon_stone_wall,dungeon_stone_wall_c,dungeon_stone_wall_d,dungeon_stone_wall_st,dungeon_stone_wall_v,dungeon_tester,dungeon_tile,dungeon_tile_c,dungeon_tile_d,dungeon_tile_slab,dungeon_tile_slab_c,dungeon_tile_slab_d,dungeon_tile_slab_st,dungeon_tile_slab_v,dungeon_tile_st,dungeon_tile_v,dungeon_tile_wall,dungeon_tile_wall_c,dungeon_tile_wall_d,dungeon_tile_wall_st,dungeon_tile_wall_v,dungeon_tilespecial,dungeon_tilespecial_c,dungeon_tilespecial_d,dungeon_tilespecial_st,dungeon_tilespecial_v,earth_scribe_tool,ectoplasmic_residue,emerald_dust,emerald_fragment,emerald_gravel,enhanced_teleposer_focus,essentia_vitae_bucket,ethereal_mimic,experience_tome,fire_scribe_tool,frozen_marrow_shard,fungal_charge}` | 313 items; full stats in `neovitae.tsv`. |
+| Altar, armor, tools, dungeon & misc (5) | `neovitae:{furnacecell_primitive,gold_dust,gold_fragment,gold_gravel,gore_clotted_fang,guide_book,hellfire_forge,hellforged_block,hellforged_dust,hellforged_parts,hellforged_resonator,hellforged_sanguine_casing,hollow_gut,incense_altar,ingot_hellforged,input_routing_node,intermediate_cutting_fluid,inversion_pillar,inversion_pillar_cap,iron_dust,iron_fragment,iron_gravel,lapis_dust,lapis_fragment,lapis_gravel,lava_crystal,lex_vitae,liquified_experience_bucket,master_core,master_core_speed,master_routing_node,mimic,mine_entrance_key,mine_key,mundane_lengthening_catalyst,mundane_power_catalyst,netherite_scrap_dust,netherite_scrap_fragment,netherite_scrap_gravel,node_router,obsidian_brick_path,obsidian_tile_path,omni_routing_node,orb_filling_link,output_routing_node,permafrost_core,plant_oil,primitive_crystalline_resonator,primitive_hydration_cell,quartz_dust}` | 313 items; full stats in `neovitae.tsv`. |
+| Altar, armor, tools, dungeon & misc (6) | `neovitae:{quartz_fragment,quartz_gravel,raw_crystal_shard,reinforced_teleposer_focus,resonator,revenant_plate,revenant_plate_block,revenant_plating,revenant_plating_block,routing_conduit,saltpeter,sands_of_vitae,sanguine_casing,sanguine_crafter,sanguine_deus_block,sanguine_reverter,shaped_charge,simple_catalyst,simple_key,spatial_rift,spike_trap,spikes,spira_infernalis,spirit_accumulator,spirit_cache,standard_filling_agent,standard_key,stone_brick_path,stone_tile_path,strengthened_catalyst,strong_tau,sulfur,swift_sanguine_casing,tabula_aetherea,tabula_ampoule,tabula_animata,tabula_rasa,tabula_robur,tabula_vial,tabula_vitae,tainted_flesh,tau_oil,teleposer,teleposer_focus,tenebrae_scribe_tool,throwing_dagger,throwing_dagger_syringe,tipped_throwing_dagger,training_bracelet,upgrade_tome}` | 313 items; full stats in `neovitae.tsv`. |
+| Altar, armor, tools, dungeon & misc (7) | `neovitae:{vas_maleficum,veinmine_charge,venomgland_sac,vitae_link,vitae_morsel,water_scribe_tool,weak_blood_shard,weak_filling_agent,weak_tau,wood_brick_path,wood_tile_path,worn_stone_brick_path,worn_stone_tile_path}` | 313 items; full stats in `neovitae.tsv`. |
+| Anointments & flasks (1) | `neovitae:{alchemy_flask,alchemy_flask_lingering,alchemy_flask_throwable,bow_power_anointment,bow_power_anointment_2,bow_power_anointment_3,bow_power_anointment_l,bow_power_anointment_strong,bow_power_anointment_xl,bow_velocity_anointment,bow_velocity_anointment_2,bow_velocity_anointment_3,bow_velocity_anointment_l,bow_velocity_anointment_xl,fortune_anointment,fortune_anointment_2,fortune_anointment_3,fortune_anointment_l,fortune_anointment_xl,hidden_knowledge_anointment,hidden_knowledge_anointment_2,hidden_knowledge_anointment_3,hidden_knowledge_anointment_l,hidden_knowledge_anointment_xl,holy_water_anointment,holy_water_anointment_2,holy_water_anointment_3,holy_water_anointment_l,holy_water_anointment_xl,looting_anointment,looting_anointment_2,looting_anointment_3,looting_anointment_l,looting_anointment_xl,melee_anointment,melee_anointment_2,melee_anointment_3,melee_anointment_l,melee_anointment_xl,quick_draw_anointment,quick_draw_anointment_2,quick_draw_anointment_3,quick_draw_anointment_l,quick_draw_anointment_xl,silk_touch_anointment,silk_touch_anointment_l,silk_touch_anointment_xl,smelting_anointment,smelting_anointment_l,smelting_anointment_xl}` | 58 items; full stats in `neovitae.tsv`. |
+| Anointments & flasks (2) | `neovitae:{voiding_anointment,voiding_anointment_l,voiding_anointment_xl,weapon_repair_anointment,weapon_repair_anointment_2,weapon_repair_anointment_3,weapon_repair_anointment_l,weapon_repair_anointment_xl}` | 58 items; full stats in `neovitae.tsv`. |
+| Blood orbs & activation crystals | `neovitae:{activation_crystal_awakened,activation_crystal_creative,activation_crystal_divinus,activation_crystal_weak,blood_orb_apprentice,blood_orb_archmage,blood_orb_magician,blood_orb_master,blood_orb_transcendent,blood_orb_weak}` | 10 items; full stats in `neovitae.tsv`. |
+| Ritual blocks & tools | `neovitae:{air_ritual_stone,deus_ritual_stone,earth_ritual_stone,fire_ritual_stone,imperfect_ritual_stone,inverted_master_ritual_stone,master_ritual_stone,ritual_anchor,ritual_designer,ritual_diviner,ritual_diviner_deus,ritual_diviner_tenebrae,ritual_ledger,ritual_reader,ritual_stone,tenebrae_ritual_stone,water_ritual_stone}` | 17 items; full stats in `neovitae.tsv`. |
+| Runes & slates | `neovitae:{rune_2_acceleration,rune_2_capacity,rune_2_capacity_augmented,rune_2_charging,rune_2_dislocation,rune_2_efficiency,rune_2_orb,rune_2_sacrifice,rune_2_sacrifice_self,rune_2_speed,rune_acceleration,rune_blank,rune_capacity,rune_capacity_augmented,rune_charging,rune_dislocation,rune_efficiency,rune_orb,rune_sacrifice,rune_sacrifice_self,rune_speed}` | 21 items; full stats in `neovitae.tsv`. |
+| Sigils & reagents | `neovitae:{reagent_air,reagent_binding,reagent_blood_light,reagent_fast_miner,reagent_frost,reagent_growth,reagent_holding,reagent_lava,reagent_magnetism,reagent_phantom_bridge,reagent_sight,reagent_suppression,reagent_teleposition,reagent_void,reagent_water,sigil_air,sigil_blood_light,sigil_bound_treasures,sigil_damned,sigil_divination,sigil_fast_miner,sigil_frost,sigil_green_grove,sigil_holding,sigil_lava,sigil_magnetism,sigil_necromancy,sigil_phantom_bridge,sigil_seer,sigil_suppression,sigil_teleposition,sigil_void,sigil_water}` | 33 items; full stats in `neovitae.tsv`. |
+| Spawn eggs | `neovitae:{daemonium_animaris_spawn_egg,daemonium_corrodis_spawn_egg,daemonium_cruoris_spawn_egg,daemonium_doloris_spawn_egg,daemonium_fervidis_spawn_egg,daemonium_glaciaris_spawn_egg,daemonium_ignis_spawn_egg,daemonium_pestis_spawn_egg,daemonium_rancoris_spawn_egg,daemonium_voraxis_spawn_egg,slime_vitae_spawn_egg}` | 11 items; full stats in `neovitae.tsv`. |
+| Spiritus, Demonite & Sentient gear | `neovitae:{animated_spiritus,animated_spiritus_bucket,base_spiritus_soul_invictus,base_spiritus_soul_nihilum,base_spiritus_soul_raw,base_spiritus_soul_ruina,base_spiritus_soul_vindicta,demonite_fragment,demonite_gravel,demonite_trim_ingot,prismatic_demonite,prismatic_spiritus_gem,raw_demonite,raw_demonite_block,raw_spiritus,raw_spiritus_catalyst,raw_spiritus_crystal,sentient_axe,sentient_boots,sentient_helmet,sentient_leggings,sentient_pickaxe,sentient_plate,sentient_scythe,sentient_shovel,sentient_sword,spiritus_drain_anointment,spiritus_gauge,spiritus_gem_common,spiritus_gem_grand,spiritus_gem_greater,spiritus_gem_lesser,spiritus_gem_petty,spiritus_invictus_catalyst,spiritus_invictus_crystal,spiritus_invictus_shard,spiritus_nihilum_catalyst,spiritus_nihilum_crystal,spiritus_nihilum_shard,spiritus_ruina_catalyst,spiritus_ruina_crystal,spiritus_ruina_shard,spiritus_vindicta_catalyst,spiritus_vindicta_crystal,spiritus_vindicta_shard,tabula_spiritus}` | 46 items; full stats in `neovitae.tsv`. |
+
+## Integrations
+
+- **Required dependencies:** [geckolib](geckolib.md), [modonomicon](modonomicon.md).
+- **Runtime compat:** [apotheosis](apotheosis.md) (`ApotheosisCompat` world-tier inheritance + `neovitae:lex_vitae` loot category override).
+
+## Needs a runtime test
+
+- Confirm whether `neovitae:smelting` and `neovitae:voiding` GLMs fail to fire as expected due to the misplaced `data/neovitae/global_loot_modifiers.json`.
+- Confirm whether `sanguine_crafter` chunk-loading limits (`10` per online player) need tuning for server TPS.
+
+## Evidence
+
+- Decompiled sources under `.cache/mod-reference/src/neovitae/main/`: `GlobalLootModifiers.java:33-124`, `ApotheosisCompat.java`.
+- Jar metadata & data: `neovitae-1.21.1-1.1.61.jar` (`neovitae.mixins.json`, `data/neovitae/global_loot_modifiers.json`, `data/apotheosis/data_maps/item/loot_category_overrides.json`, `data/minecraft/trim_material/demonite.json`).
+- Pack files: `pack/kubejs/server_scripts/dimension_locks_and_collisions.js:17-20`, `pack/kubejs/server_scripts/fractured_realities_recipes.js:296,298,404,408,490,558`, `pack/config/ftbquests/quests/chapters/act1_scorched_crucible.snbt:89`, `magic_arcane_schools.snbt:97,102`.
+- Configs: `.cache/mod-reference/server-config/neovitae-server.toml`.
+- Runtime data: `docs/mods/reference/data/neovitae.tsv` (686 rows).

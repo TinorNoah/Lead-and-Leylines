@@ -2,8 +2,26 @@
 
 # Companions, mounts and golems
 
-0 rows from the "Companions, mounts and golems" tables. The page has the details.
+19 rows from the "Companions, mounts and golems" tables. The page has the details.
 
 | Name | ID | Page |
 |---|---|---|
-
+| Bound Script: Flarecannon | `ars_elemental:firenando_familiar` | [Ars Elemental](../entries/ars-elemental.md) |
+| Bound Script: Flashjack | `ars_elemental:flashjack_familiar` | [Ars Elemental](../entries/ars-elemental.md) |
+| Bound Script: Siren | `ars_elemental:siren_familiar` | [Ars Elemental](../entries/ars-elemental.md) |
+| Bound Script: Wraith | `ars_elemental:wraith_familiar` | [Ars Elemental](../entries/ars-elemental.md) |
+| Familiar Bed | `familiarslib:pet_bed` | [FamiliarsLib](../entries/familiarslib.md) |
+| Familiar Egg | `familiarslib:familiar_egg` | [FamiliarsLib](../entries/familiarslib.md) |
+| Familiar House | `familiarslib:familiar_storage` | [FamiliarsLib](../entries/familiarslib.md) |
+| Modern Remnant | `cataclysm:modern_remnant` | [L_Ender's Cataclysm](../entries/lendercataclysm.md) |
+| Netherite Ministrosity | `cataclysm:netherite_ministrosity` | [L_Ender's Cataclysm](../entries/lendercataclysm.md) |
+| Summoned Bee | `ars_elemental:summon_bee` | [Ars Elemental](../entries/ars-elemental.md) |
+| Summoned Camel | `ars_elemental:summon_camel` | [Ars Elemental](../entries/ars-elemental.md) |
+| Summoned Direwolf | `ars_elemental:summon_direwolf` | [Ars Elemental](../entries/ars-elemental.md) |
+| Summoned Dolphin | `ars_elemental:summon_dolphin` | [Ars Elemental](../entries/ars-elemental.md) |
+| Summoned Revenant | `ars_elemental:summon_wskeleton` | [Ars Elemental](../entries/ars-elemental.md) |
+| Summoned Skeletal Steed | `ars_elemental:summon_skelehorse` | [Ars Elemental](../entries/ars-elemental.md) |
+| Summoned Slime | `ars_elemental:summon_slime` | [Ars Elemental](../entries/ars-elemental.md) |
+| Summoned Strider | `ars_elemental:summon_strider` | [Ars Elemental](../entries/ars-elemental.md) |
+| Summoned Vhex | `ars_elemental:summon_vhex` | [Ars Elemental](../entries/ars-elemental.md) |
+| The Baby Leviathan | `cataclysm:the_baby_leviathan` | [L_Ender's Cataclysm](../entries/lendercataclysm.md) |

@@ -2,7 +2,7 @@
 
 # Lore and guidance
 
-123 rows from the "Lore and guidance" tables. The page has the details.
+139 rows from the "Lore and guidance" tables. The page has the details.
 
 | Name | ID | Page |
 |---|---|---|
@@ -35,6 +35,7 @@
 | A Tower in the Trees | `twilightforest:lich_trophy` | [Quests](../pack/quests.md) |
 | Ballast | `reinhardtshbm:block_desh`, `reinhardtshbm:block_schrabidium` | [Quests](../pack/quests.md) |
 | Bell | `lead_leylines:watch_bell` | [KubeJS scripts](../pack/kubejs-scripts.md) |
+| Blue book model item | `modonomicon:modonomicon_blue` | [Modonomicon](../entries/modonomicon.md) |
 | Breakfast on the Other Side (optional) | `modern_industrialization:replicator` | [Quests](../pack/quests.md) |
 | Bringer of Doom | `armageddon_mod:bringer_of_doom_lore_scroll` | [Armageddon](../entries/armageddon.md) |
 | Bundle of Workshop Notes | `kubejs:lore_datapad_ark` | [Quests](../pack/quests.md) |
@@ -49,32 +50,45 @@
 | Datapad in a Ration Tin | `kubejs:lore_datapad_keepers` | [KubeJS scripts](../pack/kubejs-scripts.md) |
 | Datapad with a Cracked Lens | `kubejs:lore_datapad_chromatic` | [Quests](../pack/quests.md) |
 | Datapad with a Cracked Lens | `kubejs:lore_datapad_chromatic` | [KubeJS scripts](../pack/kubejs-scripts.md) |
+| Dynamic Tank | `mekanism_ponders:creating_dynamic_tank` | [Mekanism: Ponders](../entries/mekanism-ponders.md) |
 | Echo Sounding | `singulo:awakening_echo_core`, `celestech:nebula_core` | [Quests](../pack/quests.md) |
 | Eldorath | `armageddon_mod:eldorath_lore_scroll` | [Armageddon](../entries/armageddon.md) |
 | Elvenite Paladin | `armageddon_mod:elvenite_paladin_lore_scroll` | [Armageddon](../entries/armageddon.md) |
 | End | `lead_leylines:chests/end_lore` | [Datapacks and forced resource packs](../pack/datapacks.md) |
 | Ender Dragon | `armageddon_mod:ender_dragon_lore_scroll` | [Armageddon](../entries/armageddon.md) |
 | Every Lamp at Once (optional) | advancement `lead_leylines:collision_1_nether` | [Quests](../pack/quests.md) |
+| Familiar Compendium | `familiarslib:familiar_compendium` | [FamiliarsLib](../entries/familiarslib.md) |
+| Fission Reactor (4 scenes) | `mekanism_ponders:{creating,configuring,cooling,running}_fission_reactor` | [Mekanism: Ponders](../entries/mekanism-ponders.md) |
 | Flowers on the Water | enter `twilightforest:twilight_forest` | [Quests](../pack/quests.md) |
 | Four Seconds | `armageddon_mod:sigil_of_calamity`, advancement `armageddon_mod:the_cataclysm_keeper` | [Quests](../pack/quests.md) |
+| Fusion Reactor (4 scenes) | `mekanism_ponders:{constructing,configuring,fueling,starting}_fusion_reactor` | [Mekanism: Ponders](../entries/mekanism-ponders.md) |
 | Goblin Lord | `armageddon_mod:gobelin_lord_lore_scroll` | [Armageddon](../entries/armageddon.md) |
+| Green book model item | `modonomicon:modonomicon_green` | [Modonomicon](../entries/modonomicon.md) |
+| Guide Book | `patchouli:guide_book` | [Patchouli](../entries/patchouli.md) |
 | Hardmode Dominion Relics (optional) | `armageddon_mod:the_calamities_relic_1`, `armageddon_mod:sanghor_lord_of_the_blood_relic`, `armageddon_mod:zoranth_newborn_of_the_zenith_relic`, `armageddon_mod:nyxaris_the_veil_of_oblivion_relic` | [Quests](../pack/quests.md) |
 | Hold the Boat (optional) | advancement `lead_leylines:watch_tide` | [Quests](../pack/quests.md) |
+| Induction Matrix | `mekanism_ponders:creating_induction_matrix` | [Mekanism: Ponders](../entries/mekanism-ponders.md) |
+| Industrial Turbine (2 scenes) | `mekanism_ponders:{creating,running}_industrial_turbine` | [Mekanism: Ponders](../entries/mekanism-ponders.md) |
 | Iron Colossus | `armageddon_mod:iron_colossus_lore_scroll` | [Armageddon](../entries/armageddon.md) |
 | Keep the Pipes Warm (optional) | `modern_industrialization:bronze_water_pump` | [Quests](../pack/quests.md) |
 | Last Boat Out | `kubejs:omniversal_core`, advancement `lead_leylines:act3_omniversal_victory` | [Quests](../pack/quests.md) |
+| Leaflet model item | `modonomicon:leaflet` | [Modonomicon](../entries/modonomicon.md) |
 | Light in a Bottle | `singulo:awakening_ergosphere_core`, `singulo:artificial_star_core` | [Quests](../pack/quests.md) |
 | Lights in Pairs (optional) | `minecraft:lantern` ×2 | [Quests](../pack/quests.md) |
 | Light That Stays | enter `eternal_starlight:starlight`, `eternal_starlight:aethersent_ingot` | [Quests](../pack/quests.md) |
+| Modonomicon | `modonomicon:modonomicon` | [Modonomicon](../entries/modonomicon.md) |
 | Nether & End Relics (optional) | `armageddon_mod:zoranth_relic`, `armageddon_mod:elvenite_paladin_relic`, `armageddon_mod:vaedric_the_fallen_wanderer_relic`, `armageddon_mod:bringer_of_doom_relic` | [Quests](../pack/quests.md) |
 | Not a Star (optional) | advancement `lead_leylines:collision_2_orbital` | [Quests](../pack/quests.md) |
 | Nyxaris | `armageddon_mod:nyxaris_lore_scroll` | [Armageddon](../entries/armageddon.md) |
 | Overworld | `lead_leylines:chests/overworld_lore` | [Datapacks and forced resource packs](../pack/datapacks.md) |
 | Overworld Keeper Relics (optional) | `armageddon_mod:iron_colossus_relic`, `armageddon_mod:goblin_lord_relic`, `armageddon_mod:arion_relic`, `armageddon_mod:eldorath_relic` | [Quests](../pack/quests.md) |
+| Purple book model item | `modonomicon:modonomicon_purple` | [Modonomicon](../entries/modonomicon.md) |
+| Red book model item | `modonomicon:modonomicon_red` | [Modonomicon](../entries/modonomicon.md) |
 | Ring Once (optional) | advancement `lead_leylines:watch_bell` | [Quests](../pack/quests.md) |
 | Room to Sidestep (optional) | `minecraft:bow`, `minecraft:arrow` ×8 | [Quests](../pack/quests.md) |
 | Sanghor | `armageddon_mod:sanghor_lord_of_blood_lore_scroll` | [Armageddon](../entries/armageddon.md) |
 | Spanner plate | `lead_leylines:watch_spanner` | [KubeJS scripts](../pack/kubejs-scripts.md) |
+| Supercritical Phase Shifter (SPS) | `mekanism_ponders:creating_sps` | [Mekanism: Ponders](../entries/mekanism-ponders.md) |
 | Tablet with a Pressed Leaf | `kubejs:lore_tablet_verdant` | [Quests](../pack/quests.md) |
 | Tablet with a Pressed Leaf | `kubejs:lore_tablet_verdant` | [KubeJS scripts](../pack/kubejs-scripts.md) |
 | The Armageddon War | `armageddon_mod:the_armageddon_war_lore_scroll` | [Armageddon](../entries/armageddon.md) |
@@ -103,6 +117,8 @@
 | The Parts Drawer (optional) | `create:andesite_alloy` ×8, `item_tag(c:ingots/brass)` ×4 | [Quests](../pack/quests.md) |
 | The Passenger List | `kubejs:reality_recompiler_core` | [Quests](../pack/quests.md) |
 | The Pattern Library (optional) | `pointblank:printer` | [Quests](../pack/quests.md) |
+| Thermal Evaporation Plant | `mekanism_ponders:creating_thermal_evaporation_plant` | [Mekanism: Ponders](../entries/mekanism-ponders.md) |
+| Thermoelectric Boiler | `mekanism_ponders:creating_thermoelectric_boiler` | [Mekanism: Ponders](../entries/mekanism-ponders.md) |
 | The Second Voice (optional) | advancement `lead_leylines:watch_spanner` | [Quests](../pack/quests.md) |
 | The Spare Parts Problem | `mekanism:pellet_antimatter`, `modern_industrialization:quantum_machine_hull`, `replication:replicator`, `justdirethings:paradoxmachine` | [Quests](../pack/quests.md) |
 | The Verdant Crown | `kubejs:keystone_verdant_crown` | [Quests](../pack/quests.md) |
@@ -110,18 +126,18 @@
 | The Weight of a Sleeve | `marvel:vibranium_ingot`, `marvel:adamantium_ingot` | [Quests](../pack/quests.md) |
 | Three Bells | `checkmark` | [Quests](../pack/quests.md) |
 | Three Posts to Fill | `kubejs:fracture_seal_iron`, `kubejs:fracture_seal_gold`, `kubejs:fracture_seal_emerald` | [Quests](../pack/quests.md) |
-| Thumb-Worn Tablet | `kubejs:lore_tablet_dominion` | [Quests](../pack/quests.md) |
 | Thumb-Worn Tablet | `kubejs:lore_tablet_dominion` | [KubeJS scripts](../pack/kubejs-scripts.md) |
+| Thumb-Worn Tablet | `kubejs:lore_tablet_dominion` | [Quests](../pack/quests.md) |
 | Tide gauge | `lead_leylines:watch_tide` | [KubeJS scripts](../pack/kubejs-scripts.md) |
 | Trial by Contradiction | `fdbosses:fire_and_ice_core`, `fdbosses:justice_core` | [Quests](../pack/quests.md) |
 | Under Glass | `armageddon_mod:cocoon_of_blood`, advancement `armageddon_mod:the_blood_keeper` | [Quests](../pack/quests.md) |
 | Under the Listening Floor | enter `deeperdarker:otherside` | [Quests](../pack/quests.md) |
 | Vaedric | `armageddon_mod:vaedric_lore_scroll` | [Armageddon](../entries/armageddon.md) |
 | Verdant | `lead_leylines:chests/verdant_lore` | [Datapacks and forced resource packs](../pack/datapacks.md) |
-| Warm Tablet | `kubejs:lore_tablet_crucible` | [Quests](../pack/quests.md) |
 | Warm Tablet | `kubejs:lore_tablet_crucible` | [KubeJS scripts](../pack/kubejs-scripts.md) |
-| Water-Stained Datapad | `kubejs:lore_datapad_bastion` | [Quests](../pack/quests.md) |
+| Warm Tablet | `kubejs:lore_tablet_crucible` | [Quests](../pack/quests.md) |
 | Water-Stained Datapad | `kubejs:lore_datapad_bastion` | [KubeJS scripts](../pack/kubejs-scripts.md) |
+| Water-Stained Datapad | `kubejs:lore_datapad_bastion` | [Quests](../pack/quests.md) |
 | Weather in Orange (optional) | advancement `theoreticalsciences:titan_arrival` | [Quests](../pack/quests.md) |
 | What Falls Forever | `armageddon_mod:wanderers_fallen_shard`, advancement `armageddon_mod:the_voiderite_keeper` | [Quests](../pack/quests.md) |
 | Where the Fault Runs | `kubejs:fracture_seal_diamond`, `kubejs:fracture_seal_netherite`, `kubejs:fracture_seal_elvenite` | [Quests](../pack/quests.md) |

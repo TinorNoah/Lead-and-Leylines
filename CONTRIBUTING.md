@@ -1,5 +1,7 @@
 # Contributing
 
+New computer? Start with [docs/NEW_PC.md](docs/NEW_PC.md).
+
 ## Install packwiz
 
 Follow current docs: https://packwiz.infra.link/tutorials/creating/getting-started/

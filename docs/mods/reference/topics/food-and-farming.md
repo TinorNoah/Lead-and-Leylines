@@ -2,10 +2,3196 @@
 
 # Food and farming
 
-3 rows from the "Food and farming" tables. The page has the details.
+3189 rows from the "Food and farming" tables. The page has the details.
 
 | Name | ID | Page |
 |---|---|---|
+| Acacia Planter | `agritechevolved:basic_acacia_planter` | [Agritech: Evolved (ATE)](../entries/agritech-evolved.md) |
+| Acorn | `pamhc2trees:acornitem` | [Pam's HarvestCraft 2 - Trees](../entries/pams-harvestcraft-2-trees.md) |
+| Acorn Fruit | `pamhc2trees:pamacorn` | [Pam's HarvestCraft 2 - Trees](../entries/pams-harvestcraft-2-trees.md) |
+| Acorn Sapling | `pamhc2trees:acorn_sapling` | [Pam's HarvestCraft 2 - Trees](../entries/pams-harvestcraft-2-trees.md) |
+| Activated Bastion Jam | `arsdelight:activated_bastion_jam` | [Ars Nouveau's Flavors & Delight](../entries/ars-nouveaus-flavors-delight.md) |
+| Activated Mendosteen Jam | `arsdelight:activated_mendosteen_jam` | [Ars Nouveau's Flavors & Delight](../entries/ars-nouveaus-flavors-delight.md) |
+| Advanced Planter | `agritechevolved:advanced_planter` | [Agritech: Evolved (ATE)](../entries/agritech-evolved.md) |
+| Adzuki Beans | `neapolitan:adzuki_beans` | [Neapolitan](../entries/neapolitan.md) |
+| Adzuki Bun | `neapolitan:adzuki_bun` | [Neapolitan](../entries/neapolitan.md) |
+| Adzuki Cake | `neapolitan:adzuki_cake` | [Neapolitan](../entries/neapolitan.md) |
+| Adzuki Cake with Black Candle | `neapolitan:black_adzuki_candle_cake` | [Neapolitan](../entries/neapolitan.md) |
+| Adzuki Cake with Blue Candle | `neapolitan:blue_adzuki_candle_cake` | [Neapolitan](../entries/neapolitan.md) |
+| Adzuki Cake with Brown Candle | `neapolitan:brown_adzuki_candle_cake` | [Neapolitan](../entries/neapolitan.md) |
+| Adzuki Cake with Candle | `neapolitan:adzuki_candle_cake` | [Neapolitan](../entries/neapolitan.md) |
+| Adzuki Cake with Cyan Candle | `neapolitan:cyan_adzuki_candle_cake` | [Neapolitan](../entries/neapolitan.md) |
+| Adzuki Cake with Gray Candle | `neapolitan:gray_adzuki_candle_cake` | [Neapolitan](../entries/neapolitan.md) |
+| Adzuki Cake with Green Candle | `neapolitan:green_adzuki_candle_cake` | [Neapolitan](../entries/neapolitan.md) |
+| Adzuki Cake with Light Blue Candle | `neapolitan:light_blue_adzuki_candle_cake` | [Neapolitan](../entries/neapolitan.md) |
+| Adzuki Cake with Light Gray Candle | `neapolitan:light_gray_adzuki_candle_cake` | [Neapolitan](../entries/neapolitan.md) |
+| Adzuki Cake with Lime Candle | `neapolitan:lime_adzuki_candle_cake` | [Neapolitan](../entries/neapolitan.md) |
+| Adzuki Cake with Magenta Candle | `neapolitan:magenta_adzuki_candle_cake` | [Neapolitan](../entries/neapolitan.md) |
+| Adzuki Cake with Orange Candle | `neapolitan:orange_adzuki_candle_cake` | [Neapolitan](../entries/neapolitan.md) |
+| Adzuki Cake with Pink Candle | `neapolitan:pink_adzuki_candle_cake` | [Neapolitan](../entries/neapolitan.md) |
+| Adzuki Cake with Purple Candle | `neapolitan:purple_adzuki_candle_cake` | [Neapolitan](../entries/neapolitan.md) |
+| Adzuki Cake with Red Candle | `neapolitan:red_adzuki_candle_cake` | [Neapolitan](../entries/neapolitan.md) |
+| Adzuki Cake with White Candle | `neapolitan:white_adzuki_candle_cake` | [Neapolitan](../entries/neapolitan.md) |
+| Adzuki Cake with Yellow Candle | `neapolitan:yellow_adzuki_candle_cake` | [Neapolitan](../entries/neapolitan.md) |
+| Adzuki Curry | `neapolitan:adzuki_curry` | [Neapolitan](../entries/neapolitan.md) |
+| Adzuki Ice Cream | `neapolitan:adzuki_ice_cream` | [Neapolitan](../entries/neapolitan.md) |
+| Adzuki Ice Cream Block | `neapolitan:adzuki_ice_cream_block` | [Neapolitan](../entries/neapolitan.md) |
+| Adzuki Milkshake | `neapolitan:adzuki_milkshake` | [Neapolitan](../entries/neapolitan.md) |
+| Adzuki Milkshake Cauldron | `neapolitan:adzuki_milkshake_cauldron` | [Neapolitan](../entries/neapolitan.md) |
+| Adzuki Soil | `neapolitan:adzuki_soil` | [Neapolitan](../entries/neapolitan.md) |
+| Adzuki Sprouts | `neapolitan:adzuki_sprouts` | [Neapolitan](../entries/neapolitan.md) |
+| Adzuki Stew | `neapolitan:adzuki_stew` | [Neapolitan](../entries/neapolitan.md) |
+| Aebleskivers | `pamhc2foodextended:aebleskiversitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Agave | `pamhc2crops:agaveitem` | [Pam's HarvestCraft 2 - Crops](../entries/pams-harvestcraft-2-crops.md) |
+| Agave Crop | `pamhc2crops:pamagavecrop` | [Pam's HarvestCraft 2 - Crops](../entries/pams-harvestcraft-2-crops.md) |
+| Agave Seed | `pamhc2crops:agaveseeditem` | [Pam's HarvestCraft 2 - Crops](../entries/pams-harvestcraft-2-crops.md) |
+| Agility | `neapolitan:agility` | [Neapolitan](../entries/neapolitan.md) |
+| Alfalfa | `pamhc2crops:alfalfaitem` | [Pam's HarvestCraft 2 - Crops](../entries/pams-harvestcraft-2-crops.md) |
+| Alfalfa Crop | `pamhc2crops:pamalfalfacrop` | [Pam's HarvestCraft 2 - Crops](../entries/pams-harvestcraft-2-crops.md) |
+| Alfalfa Seed | `pamhc2crops:alfalfaseeditem` | [Pam's HarvestCraft 2 - Crops](../entries/pams-harvestcraft-2-crops.md) |
+| Almond | `pamhc2trees:almonditem` | [Pam's HarvestCraft 2 - Trees](../entries/pams-harvestcraft-2-trees.md) |
+| Almond Butter | `pamhc2foodextended:almondbutteritem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Almond Fruit | `pamhc2trees:pamalmond` | [Pam's HarvestCraft 2 - Trees](../entries/pams-harvestcraft-2-trees.md) |
+| Almond Sapling | `pamhc2trees:almond_sapling` | [Pam's HarvestCraft 2 - Trees](../entries/pams-harvestcraft-2-trees.md) |
+| Aloe | `pamhc2crops:aloeitem` | [Pam's HarvestCraft 2 - Crops](../entries/pams-harvestcraft-2-crops.md) |
+| Aloe Crop | `pamhc2crops:pamaloecrop` | [Pam's HarvestCraft 2 - Crops](../entries/pams-harvestcraft-2-crops.md) |
+| Aloe Seed | `pamhc2crops:aloeseeditem` | [Pam's HarvestCraft 2 - Crops](../entries/pams-harvestcraft-2-crops.md) |
+| Amaranth | `pamhc2crops:amaranthitem` | [Pam's HarvestCraft 2 - Crops](../entries/pams-harvestcraft-2-crops.md) |
+| Amaranth Crop | `pamhc2crops:pamamaranthcrop` | [Pam's HarvestCraft 2 - Crops](../entries/pams-harvestcraft-2-crops.md) |
+| Amaranth Seed | `pamhc2crops:amaranthseeditem` | [Pam's HarvestCraft 2 - Crops](../entries/pams-harvestcraft-2-crops.md) |
+| Amethyst Beetroot (block) | `farmers_spell:amethyst_beetroot` | [Farmer's Spell 'n Spell Book](../entries/farmers-spell.md) |
+| Amethyst Beetroot Seeds | `farmers_spell:amethyst_beetroot_seeds` | [Farmer's Spell 'n Spell Book](../entries/farmers-spell.md) |
+| Amethyst Burger | `farmers_spell:amethyst_burger` | [Farmer's Spell 'n Spell Book](../entries/farmers-spell.md) |
+| Amethyst Mooncake | `farmers_spell:amethyst_mooncake` | [Farmer's Spell 'n Spell Book](../entries/farmers-spell.md) |
+| Amethyst Sugar | `farmers_spell:amethyst_sugar` | [Farmer's Spell 'n Spell Book](../entries/farmers-spell.md) |
+| Amethyst Tequila | `farmers_spell:amethyst_tequila` | [Farmer's Spell 'n Spell Book](../entries/farmers-spell.md) |
+| Anchovy | `sealife:anchovy` | [Sea Life](../entries/sea-life.md) |
+| Anchovy Pepperoni Pizza | `pamhc2foodextended:anchovypepperonipizzaitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Anchovy Spawn Egg | `sealife:anchovy_spawn_egg` | [Sea Life](../entries/sea-life.md) |
+| Angelfish | `sealife:angelfish` | [Sea Life](../entries/sea-life.md) |
+| Angelfish Spawn Egg | `sealife:angelfish_spawn_egg` | [Sea Life](../entries/sea-life.md) |
+| Anglerfish | `sealife:anglerfish` | [Sea Life](../entries/sea-life.md) |
+| Anglerfish Spawn Egg | `sealife:anglerfish_spawn_egg` | [Sea Life](../entries/sea-life.md) |
+| Antler | `twilightdelight:antler` | [Twilight's Flavors & Delight](../entries/twilights-flavors-delight.md) |
+| Antler Bow | `twilightdelight:antler_bow` | [Twilight's Flavors & Delight](../entries/twilights-flavors-delight.md) |
+| Antler Wine | `twilightdelight:antler_wine` | [Twilight's Flavors & Delight](../entries/twilights-flavors-delight.md) |
+| Apple Cider | `pamhc2foodextended:applecideritem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Apple Donut | `pamhc2foodcore:appledonutitem` | [Pam's HarvestCraft 2 - Food Core](../entries/pams-harvestcraft-2-food-core.md) |
+| Apple Fritter | `pamhc2foodextended:applefritteritem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Apple Fruit | `pamhc2trees:pamapple` | [Pam's HarvestCraft 2 - Trees](../entries/pams-harvestcraft-2-trees.md) |
+| Apple Jelly | `pamhc2foodcore:applejellyitem` | [Pam's HarvestCraft 2 - Food Core](../entries/pams-harvestcraft-2-food-core.md) |
+| Apple Jelly Sandwich | `pamhc2foodextended:applejellysandwichitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Apple Jelly Toast | `pamhc2foodcore:applejellytoastitem` | [Pam's HarvestCraft 2 - Food Core](../entries/pams-harvestcraft-2-food-core.md) |
+| Apple Juice | `pamhc2foodcore:applejuiceitem` | [Pam's HarvestCraft 2 - Food Core](../entries/pams-harvestcraft-2-food-core.md) |
+| Apple Muffin | `pamhc2foodcore:applemuffinitem` | [Pam's HarvestCraft 2 - Food Core](../entries/pams-harvestcraft-2-food-core.md) |
+| Apple Pie | `pamhc2foodcore:applepieitem` | [Pam's HarvestCraft 2 - Food Core](../entries/pams-harvestcraft-2-food-core.md) |
+| Apple Popsicle | `pamhc2foodcore:applepopsicleitem` | [Pam's HarvestCraft 2 - Food Core](../entries/pams-harvestcraft-2-food-core.md) |
+| Apple Sapling | `pamhc2trees:apple_sapling` | [Pam's HarvestCraft 2 - Trees](../entries/pams-harvestcraft-2-trees.md) |
+| Applesauce | `pamhc2foodcore:applesauceitem` | [Pam's HarvestCraft 2 - Food Core](../entries/pams-harvestcraft-2-food-core.md) |
+| Apple Smoothie | `pamhc2foodcore:applesmoothieitem` | [Pam's HarvestCraft 2 - Food Core](../entries/pams-harvestcraft-2-food-core.md) |
+| Apple Snow | `pamhc2foodextended:applesnowitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Apple Yogurt | `pamhc2foodcore:appleyogurtitem` | [Pam's HarvestCraft 2 - Food Core](../entries/pams-harvestcraft-2-food-core.md) |
+| Apricot | `pamhc2trees:apricotitem` | [Pam's HarvestCraft 2 - Trees](../entries/pams-harvestcraft-2-trees.md) |
+| Apricot Fruit | `pamhc2trees:pamapricot` | [Pam's HarvestCraft 2 - Trees](../entries/pams-harvestcraft-2-trees.md) |
+| Apricot Glazed Pork | `pamhc2foodextended:apricotglazedporkitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Apricot Jelly | `pamhc2foodextended:apricotjellyitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Apricot Jelly Sandwich | `pamhc2foodextended:apricotjellysandwichitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Apricot Jelly Toast | `pamhc2foodextended:apricotjellytoastitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Apricot Juice | `pamhc2foodextended:apricotjuiceitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Apricot Pie | `pamhc2foodextended:apricotpieitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Apricot Sapling | `pamhc2trees:apricot_sapling` | [Pam's HarvestCraft 2 - Trees](../entries/pams-harvestcraft-2-trees.md) |
+| Apricot Smoothie | `pamhc2foodextended:apricotsmoothieitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Apricot Yogurt | `pamhc2foodextended:apricotyogurtitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Arcane Hot Cocoa | `farmers_spell:arcane_cocoa` | [Farmer's Spell 'n Spell Book](../entries/farmers-spell.md) |
+| Arch Sauce | `arsdelight:arch_sauce` | [Ars Nouveau's Flavors & Delight](../entries/ars-nouveaus-flavors-delight.md) |
+| Arch Soup | `arsdelight:arch_soup` | [Ars Nouveau's Flavors & Delight](../entries/ars-nouveaus-flavors-delight.md) |
+| Archwood Cabinet | `arsdelight:archwood_cabinet` | [Ars Nouveau's Flavors & Delight](../entries/ars-nouveaus-flavors-delight.md) |
+| Arid Garden | `pamhc2crops:aridgarden` | [Pam's HarvestCraft 2 - Crops](../entries/pams-harvestcraft-2-crops.md) |
+| Arrowroot | `pamhc2crops:arrowrootitem` | [Pam's HarvestCraft 2 - Crops](../entries/pams-harvestcraft-2-crops.md) |
+| Arrowroot Crop | `pamhc2crops:pamarrowrootcrop` | [Pam's HarvestCraft 2 - Crops](../entries/pams-harvestcraft-2-crops.md) |
+| Arrowroot Seed | `pamhc2crops:arrowrootseeditem` | [Pam's HarvestCraft 2 - Crops](../entries/pams-harvestcraft-2-crops.md) |
+| Artichoke | `pamhc2crops:artichokeitem` | [Pam's HarvestCraft 2 - Crops](../entries/pams-harvestcraft-2-crops.md) |
+| Artichoke Crop | `pamhc2crops:pamartichokecrop` | [Pam's HarvestCraft 2 - Crops](../entries/pams-harvestcraft-2-crops.md) |
+| Artichoke Seed | `pamhc2crops:artichokeseeditem` | [Pam's HarvestCraft 2 - Crops](../entries/pams-harvestcraft-2-crops.md) |
+| Artificial Sweetener | `create_cola_factory:artificial_sweetener` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Asparagus | `pamhc2crops:asparagusitem` | [Pam's HarvestCraft 2 - Crops](../entries/pams-harvestcraft-2-crops.md) |
+| Asparagus Crop | `pamhc2crops:pamasparaguscrop` | [Pam's HarvestCraft 2 - Crops](../entries/pams-harvestcraft-2-crops.md) |
+| Asparagus Quiche | `pamhc2foodextended:asparagusquicheitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Asparagus Seed | `pamhc2crops:asparagusseeditem` | [Pam's HarvestCraft 2 - Crops](../entries/pams-harvestcraft-2-crops.md) |
+| Aurora Cake | `twilightdelight:aurora_cake` | [Twilight's Flavors & Delight](../entries/twilights-flavors-delight.md) |
+| Aurora Cake Slice | `twilightdelight:aurora_cake_slice` | [Twilight's Flavors & Delight](../entries/twilights-flavors-delight.md) |
+| Aurora Candle Cake | `twilightdelight:aurora_candle_cake` | [Twilight's Flavors & Delight](../entries/twilights-flavors-delight.md) |
+| Aurora Glowing | `twilightdelight:aurora_glowing` | [Twilight's Flavors & Delight](../entries/twilights-flavors-delight.md) |
+| Aurora Ice Cream | `twilightdelight:aurora_ice_cream` | [Twilight's Flavors & Delight](../entries/twilights-flavors-delight.md) |
+| Aurora Milkshake | `twilightdelight:aurora_milkshake` | [Twilight's Flavors & Delight](../entries/twilights-flavors-delight.md) |
+| Aurora Pie | `twilightdelight:aurora_pie` | [Twilight's Flavors & Delight](../entries/twilights-flavors-delight.md) |
+| Aurora Pie Slice | `twilightdelight:aurora_pie_slice` | [Twilight's Flavors & Delight](../entries/twilights-flavors-delight.md) |
+| Aurora Snowflake Cheese Sandwich | `twilightdelight:aurora_snowflake_cheese_sandwich` | [Twilight's Flavors & Delight](../entries/twilights-flavors-delight.md) |
+| Aurora Snowflake Crystal Dumplings | `twilightdelight:aurora_snowflake_crystal_dumplings` | [Twilight's Flavors & Delight](../entries/twilights-flavors-delight.md) |
+| Aurora Snowflake Ricecake | `twilightdelight:aurora_snowflake_ricecake` | [Twilight's Flavors & Delight](../entries/twilights-flavors-delight.md) |
+| Aurora Snowflake Yogurt | `twilightdelight:aurora_snowflake_yogurt` | [Twilight's Flavors & Delight](../entries/twilights-flavors-delight.md) |
+| Avocado | `pamhc2trees:avocadoitem` | [Pam's HarvestCraft 2 - Trees](../entries/pams-harvestcraft-2-trees.md) |
+| Avocado Burrito | `pamhc2foodextended:avocadoburritoitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Avocado Fruit | `pamhc2trees:pamavocado` | [Pam's HarvestCraft 2 - Trees](../entries/pams-harvestcraft-2-trees.md) |
+| Avocado Sapling | `pamhc2trees:avocado_sapling` | [Pam's HarvestCraft 2 - Trees](../entries/pams-harvestcraft-2-trees.md) |
+| Avocado Toast | `pamhc2foodextended:avocadotoastitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Axo Extract | `create_cola_factory:axo_extract` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Babaganoush | `pamhc2foodextended:babaganoushitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Bacon and Eggs | `pamhc2foodcore:baconandeggsitem` | [Pam's HarvestCraft 2 - Food Core](../entries/pams-harvestcraft-2-food-core.md) |
+| Bacon Cheeseburger | `pamhc2foodcore:baconcheeseburgeritem` | [Pam's HarvestCraft 2 - Food Core](../entries/pams-harvestcraft-2-food-core.md) |
+| Bacon Mushroom Burger | `pamhc2foodextended:baconmushroomburgeritem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Bacon Pancakes | `pamhc2foodextended:baconpancakesitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Bacon Wrapped Chili | `pamhc2foodextended:baconwrappedchiliitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Bacon Wrapped Dates | `pamhc2foodextended:baconwrappeddatesitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Bacon-wrapped Sausage on a Stick | `mynethersdelight:bacon-wrapped_sausage_on_a_stick` | [My Nether's Delight](../entries/my-nethers-delight.md) |
+| Bag of Corn Kernel | `corn_delight:corn_kernel_bag` | [Corn Delight[Forge]](../entries/corn-delight.md) |
+| Baked Alaska | `pamhc2foodextended:bakedalaskaitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Baked Arrowroot | `pamhc2crops:bakedarrowrootitem` | [Pam's HarvestCraft 2 - Crops](../entries/pams-harvestcraft-2-crops.md) |
+| Baked Beans | `pamhc2foodextended:bakedbeansitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Baked Cactus | `pamhc2foodextended:bakedcactusitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Baked Cassava | `pamhc2crops:bakedcassavaitem` | [Pam's HarvestCraft 2 - Crops](../entries/pams-harvestcraft-2-crops.md) |
+| Baked Ham | `pamhc2foodextended:bakedhamitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Baked Jicama | `pamhc2crops:bakedjicamaitem` | [Pam's HarvestCraft 2 - Crops](../entries/pams-harvestcraft-2-crops.md) |
+| Baked Parsnip | `pamhc2crops:bakedparsnipitem` | [Pam's HarvestCraft 2 - Crops](../entries/pams-harvestcraft-2-crops.md) |
+| Baked Rutabaga | `pamhc2crops:bakedrutabagaitem` | [Pam's HarvestCraft 2 - Crops](../entries/pams-harvestcraft-2-crops.md) |
+| Baked Sunchoke | `pamhc2crops:bakedsunchokeitem` | [Pam's HarvestCraft 2 - Crops](../entries/pams-harvestcraft-2-crops.md) |
+| Baked Sweet Potato | `pamhc2crops:bakedsweetpotatoitem` | [Pam's HarvestCraft 2 - Crops](../entries/pams-harvestcraft-2-crops.md) |
+| Baked Taro | `pamhc2crops:bakedtaroitem` | [Pam's HarvestCraft 2 - Crops](../entries/pams-harvestcraft-2-crops.md) |
+| Baked Turnip | `pamhc2crops:bakedturnipitem` | [Pam's HarvestCraft 2 - Crops](../entries/pams-harvestcraft-2-crops.md) |
+| Baked Vegetable Medly | `pamhc2foodcore:bakedvegetablemedlyitem` | [Pam's HarvestCraft 2 - Food Core](../entries/pams-harvestcraft-2-food-core.md) |
+| Baked Water Chestnut | `pamhc2crops:bakedwaterchestnutitem` | [Pam's HarvestCraft 2 - Crops](../entries/pams-harvestcraft-2-crops.md) |
+| Bakeware | `pamhc2foodcore:bakewareitem` | [Pam's HarvestCraft 2 - Food Core](../entries/pams-harvestcraft-2-food-core.md) |
+| Baklava | `pamhc2foodextended:baklavaitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Bamboo Planter | `agritechevolved:basic_bamboo_planter` | [Agritech: Evolved (ATE)](../entries/agritech-evolved.md) |
+| Bamboo Steamed Rice | `pamhc2foodextended:bamboosteamedriceitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Banana | `neapolitan:banana` | [Neapolitan](../entries/neapolitan.md) |
+| Banana | `pamhc2trees:bananaitem` | [Pam's HarvestCraft 2 - Trees](../entries/pams-harvestcraft-2-trees.md) |
+| Banana Bread | `neapolitan:banana_bread` | [Neapolitan](../entries/neapolitan.md) |
+| Banana Bunch | `neapolitan:banana_bunch` | [Neapolitan](../entries/neapolitan.md) |
+| Banana Bundle | `neapolitan:banana_bundle` | [Neapolitan](../entries/neapolitan.md) |
+| Banana Cake | `neapolitan:banana_cake` | [Neapolitan](../entries/neapolitan.md) |
+| Banana Cake with Black Candle | `neapolitan:black_banana_candle_cake` | [Neapolitan](../entries/neapolitan.md) |
+| Banana Cake with Blue Candle | `neapolitan:blue_banana_candle_cake` | [Neapolitan](../entries/neapolitan.md) |
+| Banana Cake with Brown Candle | `neapolitan:brown_banana_candle_cake` | [Neapolitan](../entries/neapolitan.md) |
+| Banana Cake with Candle | `neapolitan:banana_candle_cake` | [Neapolitan](../entries/neapolitan.md) |
+| Banana Cake with Cyan Candle | `neapolitan:cyan_banana_candle_cake` | [Neapolitan](../entries/neapolitan.md) |
+| Banana Cake with Gray Candle | `neapolitan:gray_banana_candle_cake` | [Neapolitan](../entries/neapolitan.md) |
+| Banana Cake with Green Candle | `neapolitan:green_banana_candle_cake` | [Neapolitan](../entries/neapolitan.md) |
+| Banana Cake with Light Blue Candle | `neapolitan:light_blue_banana_candle_cake` | [Neapolitan](../entries/neapolitan.md) |
+| Banana Cake with Light Gray Candle | `neapolitan:light_gray_banana_candle_cake` | [Neapolitan](../entries/neapolitan.md) |
+| Banana Cake with Lime Candle | `neapolitan:lime_banana_candle_cake` | [Neapolitan](../entries/neapolitan.md) |
+| Banana Cake with Magenta Candle | `neapolitan:magenta_banana_candle_cake` | [Neapolitan](../entries/neapolitan.md) |
+| Banana Cake with Orange Candle | `neapolitan:orange_banana_candle_cake` | [Neapolitan](../entries/neapolitan.md) |
+| Banana Cake with Pink Candle | `neapolitan:pink_banana_candle_cake` | [Neapolitan](../entries/neapolitan.md) |
+| Banana Cake with Purple Candle | `neapolitan:purple_banana_candle_cake` | [Neapolitan](../entries/neapolitan.md) |
+| Banana Cake with Red Candle | `neapolitan:red_banana_candle_cake` | [Neapolitan](../entries/neapolitan.md) |
+| Banana Cake with White Candle | `neapolitan:white_banana_candle_cake` | [Neapolitan](../entries/neapolitan.md) |
+| Banana Cake with Yellow Candle | `neapolitan:yellow_banana_candle_cake` | [Neapolitan](../entries/neapolitan.md) |
+| Banana Frond | `neapolitan:banana_frond` | [Neapolitan](../entries/neapolitan.md) |
+| Banana Fruit | `pamhc2trees:pambanana` | [Pam's HarvestCraft 2 - Trees](../entries/pams-harvestcraft-2-trees.md) |
+| Banana Ice Cream | `neapolitan:banana_ice_cream` | [Neapolitan](../entries/neapolitan.md) |
+| Banana Ice Cream Block | `neapolitan:banana_ice_cream_block` | [Neapolitan](../entries/neapolitan.md) |
+| Banana Jelly | `pamhc2foodextended:bananajellyitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Banana Jelly Sandwich | `pamhc2foodextended:bananajellysandwichitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Banana Jelly Toast | `pamhc2foodextended:bananajellytoastitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Banana Juice | `pamhc2foodextended:bananajuiceitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Banana Milkshake | `neapolitan:banana_milkshake` | [Neapolitan](../entries/neapolitan.md) |
+| Banana Milkshake Cauldron | `neapolitan:banana_milkshake_cauldron` | [Neapolitan](../entries/neapolitan.md) |
+| Banana Nut Bread | `pamhc2foodextended:banananutbreaditem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Banana Pie | `pamhc2foodextended:bananapieitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Bananarrow | `neapolitan:bananarrow` | [Neapolitan](../entries/neapolitan.md) |
+| Banana Sapling | `pamhc2trees:banana_sapling` | [Pam's HarvestCraft 2 - Trees](../entries/pams-harvestcraft-2-trees.md) |
+| Banana Smoothie | `pamhc2foodextended:bananasmoothieitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Banana Split | `pamhc2foodextended:bananasplititem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Banana Stalk | `neapolitan:banana_stalk` | [Neapolitan](../entries/neapolitan.md) |
+| Banana Yogurt | `pamhc2foodextended:bananayogurtitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Bangers and Mash | `pamhc2foodextended:bangersandmashitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Banner Pattern | `neapolitan:chimpanzee_banner_pattern` | [Neapolitan](../entries/neapolitan.md) |
+| Banshee Cookie | `jadensnetherexpansiondelight:banshee_cookie` | [Jaden's Nether Expansion Delight](../entries/jadens-nether-expansion-delight.md) |
+| Banshee Powder Ice Cream | `jadensnetherexpansiondelight:banshee_powder_ice_cream` | [Jaden's Nether Expansion Delight](../entries/jadens-nether-expansion-delight.md) |
+| Barbeque Sauce | `barbequesdelight:barbeque_sauce` | [Barbeque's Delight [Forge/NeoForge]](../entries/barbeques-delight.md) |
+| Barley | `pamhc2crops:barleyitem` | [Pam's HarvestCraft 2 - Crops](../entries/pams-harvestcraft-2-crops.md) |
+| Barley Crop | `pamhc2crops:pambarleycrop` | [Pam's HarvestCraft 2 - Crops](../entries/pams-harvestcraft-2-crops.md) |
+| Barley Seed | `pamhc2crops:barleyseeditem` | [Pam's HarvestCraft 2 - Crops](../entries/pams-harvestcraft-2-crops.md) |
+| Barrel Cactus | `pamhc2crops:barrelcactusitem` | [Pam's HarvestCraft 2 - Crops](../entries/pams-harvestcraft-2-crops.md) |
+| Barrel Cactus Crop | `pamhc2crops:pambarrelcactuscrop` | [Pam's HarvestCraft 2 - Crops](../entries/pams-harvestcraft-2-crops.md) |
+| Barrel Cactus Seed | `pamhc2crops:barrelcactusseeditem` | [Pam's HarvestCraft 2 - Crops](../entries/pams-harvestcraft-2-crops.md) |
+| Basic Cheeseburger | `pamhc2foodcore:basiccheeseburgeritem` | [Pam's HarvestCraft 2 - Food Core](../entries/pams-harvestcraft-2-food-core.md) |
+| Basic Chicken Sandwich | `pamhc2foodcore:basicchickensandwichitem` | [Pam's HarvestCraft 2 - Food Core](../entries/pams-harvestcraft-2-food-core.md) |
+| Basic Fish Sandwich | `pamhc2foodcore:basicfishsandwichitem` | [Pam's HarvestCraft 2 - Food Core](../entries/pams-harvestcraft-2-food-core.md) |
+| Basic Hamburger | `pamhc2foodcore:basichamburgeritem` | [Pam's HarvestCraft 2 - Food Core](../entries/pams-harvestcraft-2-food-core.md) |
+| Basic Mutton Sandwich | `pamhc2foodcore:basicmuttonsandwichitem` | [Pam's HarvestCraft 2 - Food Core](../entries/pams-harvestcraft-2-food-core.md) |
+| Basic Pork Sandwich | `pamhc2foodcore:basicporksandwichitem` | [Pam's HarvestCraft 2 - Food Core](../entries/pams-harvestcraft-2-food-core.md) |
+| Basic Rabbit Sandwich | `pamhc2foodcore:basicrabbitsandwichitem` | [Pam's HarvestCraft 2 - Food Core](../entries/pams-harvestcraft-2-food-core.md) |
+| Basic Veggie Burger | `pamhc2foodcore:basicveggieburgeritem` | [Pam's HarvestCraft 2 - Food Core](../entries/pams-harvestcraft-2-food-core.md) |
+| Basket of Mint | `neapolitan:mint_basket` | [Neapolitan](../entries/neapolitan.md) |
+| Basket of Strawberries | `neapolitan:strawberry_basket` | [Neapolitan](../entries/neapolitan.md) |
+| Basket of White Strawberries | `neapolitan:white_strawberry_basket` | [Neapolitan](../entries/neapolitan.md) |
+| Bass | `sealife:bass` | [Sea Life](../entries/sea-life.md) |
+| Bass Spawn Egg | `sealife:bass_spawn_egg` | [Sea Life](../entries/sea-life.md) |
+| Bastion Crate | `arsdelight:bastion_crate` | [Ars Nouveau's Flavors & Delight](../entries/ars-nouveaus-flavors-delight.md) |
+| Bastion Hornbeer | `arsdelight:bastion_hornbeer` | [Ars Nouveau's Flavors & Delight](../entries/ars-nouveaus-flavors-delight.md) |
+| Bastion Jelly | `arsdelight:bastion_jelly` | [Ars Nouveau's Flavors & Delight](../entries/ars-nouveaus-flavors-delight.md) |
+| Bastion Pie | `arsdelight:bastion_pie` | [Ars Nouveau's Flavors & Delight](../entries/ars-nouveaus-flavors-delight.md) |
+| Bastion Pie Slice | `arsdelight:bastion_pie_slice` | [Ars Nouveau's Flavors & Delight](../entries/ars-nouveaus-flavors-delight.md) |
+| Bastion Pork | `arsdelight:bastion_pork` | [Ars Nouveau's Flavors & Delight](../entries/ars-nouveaus-flavors-delight.md) |
+| Bastion Tea | `arsdelight:bastion_tea` | [Ars Nouveau's Flavors & Delight](../entries/ars-nouveaus-flavors-delight.md) |
+| Battenberg | `pamhc2foodextended:battenbergitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Batter | `pamhc2foodcore:batteritem` | [Pam's HarvestCraft 2 - Food Core](../entries/pams-harvestcraft-2-food-core.md) |
+| Battered Sausage | `pamhc2foodextended:batteredsausageitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| BBQ Chicken Biscuit | `pamhc2foodextended:bbqchickenbiscuititem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| BBQ Chicken Pizza | `pamhc2foodextended:bbqchickenpizzaitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| BBQ Jackfruit | `pamhc2foodextended:bbqjackfruititem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| BBQ Potato Chips | `pamhc2foodextended:bbqpotatochipsitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| BBQ Sauce | `pamhc2foodextended:bbqsauceitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Bean | `pamhc2crops:beanitem` | [Pam's HarvestCraft 2 - Crops](../entries/pams-harvestcraft-2-crops.md) |
+| Bean Burrito | `pamhc2foodextended:beanburritoitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Bean Corn Meal | `pamhc2foodextended:beancornmealitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Bean Crop | `pamhc2crops:pambeancrop` | [Pam's HarvestCraft 2 - Crops](../entries/pams-harvestcraft-2-crops.md) |
+| Beans and Rice | `pamhc2foodextended:beansandriceitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Bean Seed | `pamhc2crops:beanseeditem` | [Pam's HarvestCraft 2 - Crops](../entries/pams-harvestcraft-2-crops.md) |
+| Beans on Toast | `pamhc2foodextended:beansontoastitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Beanstalk | `neapolitan:beanstalk` | [Neapolitan](../entries/neapolitan.md) |
+| Beanstalk Thorns | `neapolitan:beanstalk_thorns` | [Neapolitan](../entries/neapolitan.md) |
+| Beef Jerky | `pamhc2foodcore:beefjerkyitem` | [Pam's HarvestCraft 2 - Food Core](../entries/pams-harvestcraft-2-food-core.md) |
+| Beef Noodle Soup | `pamhc2foodcore:beefnoodlesoupitem` | [Pam's HarvestCraft 2 - Food Core](../entries/pams-harvestcraft-2-food-core.md) |
+| Beef Pot Pie | `pamhc2foodcore:beefpotpieitem` | [Pam's HarvestCraft 2 - Food Core](../entries/pams-harvestcraft-2-food-core.md) |
+| Beef Wellington | `pamhc2foodextended:beefwellingtonitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Beet Burger | `pamhc2foodextended:beetburgeritem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Bellpepper | `pamhc2crops:bellpepperitem` | [Pam's HarvestCraft 2 - Crops](../entries/pams-harvestcraft-2-crops.md) |
+| Bellpepper Crop | `pamhc2crops:pambellpeppercrop` | [Pam's HarvestCraft 2 - Crops](../entries/pams-harvestcraft-2-crops.md) |
+| Bellpepper Seed | `pamhc2crops:bellpepperseeditem` | [Pam's HarvestCraft 2 - Crops](../entries/pams-harvestcraft-2-crops.md) |
+| Bento Box | `pamhc2foodextended:bentoboxitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Berry Meringue Nest | `pamhc2foodextended:berrymeringuenestitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Berry Stick | `twilightdelight:berry_stick` | [Twilight's Flavors & Delight](../entries/twilights-flavors-delight.md) |
+| Berry Vinaigrette Salad | `pamhc2foodextended:berryvinaigrettesaladitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Berserking | `neapolitan:berserking` | [Neapolitan](../entries/neapolitan.md) |
+| Bibimbap | `barbequesdelight:bibimbap` | [Barbeque's Delight [Forge/NeoForge]](../entries/barbeques-delight.md) |
+| Bibimpbap | `pamhc2foodextended:bibimbapitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Biomass | `agritechevolved:biomass` | [Agritech: Evolved (ATE)](../entries/agritech-evolved.md) |
+| Biomass Burner | `agritechevolved:biomass_burner` | [Agritech: Evolved (ATE)](../entries/agritech-evolved.md) |
+| Birch Planter | `agritechevolved:basic_birch_planter` | [Agritech: Evolved (ATE)](../entries/agritech-evolved.md) |
+| Biscuit | `pamhc2foodextended:biscuititem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Biscuits and Gravy | `pamhc2foodextended:biscuitsandgravyitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Black Aurora Candle Cake | `twilightdelight:black_aurora_candle_cake` | [Twilight's Flavors & Delight](../entries/twilights-flavors-delight.md) |
+| Blackberry | `pamhc2crops:blackberryitem` | [Pam's HarvestCraft 2 - Crops](../entries/pams-harvestcraft-2-crops.md) |
+| Blackberry Cobbler | `pamhc2foodextended:blackberrycobbleritem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Blackberry Crop | `pamhc2crops:pamblackberrycrop` | [Pam's HarvestCraft 2 - Crops](../entries/pams-harvestcraft-2-crops.md) |
+| Blackberry Jelly | `pamhc2foodextended:blackberryjellyitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Blackberry Jelly | `twilightdelight:blackberry_jelly` | [Twilight's Flavors & Delight](../entries/twilights-flavors-delight.md) |
+| Blackberry Jelly Sandwich | `pamhc2foodextended:blackberryjellysandwichitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Blackberry Jelly Toast | `pamhc2foodextended:blackberryjellytoastitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Blackberry Juice | `pamhc2foodextended:blackberryjuiceitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Blackberry Pie | `pamhc2foodextended:blackberrypieitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Blackberry Seed | `pamhc2crops:blackberryseeditem` | [Pam's HarvestCraft 2 - Crops](../entries/pams-harvestcraft-2-crops.md) |
+| Blackberry Smoothie | `pamhc2foodextended:blackberrysmoothieitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Blackberry Yogurt | `pamhc2foodextended:blackberryyogurtitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Black Glacier Candle Cake | `twilightdelight:black_glacier_candle_cake` | [Twilight's Flavors & Delight](../entries/twilights-flavors-delight.md) |
+| Black Pepper | `pamhc2foodextended:blackpepperitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Black Phytochemical Candle Cake | `twilightdelight:black_phytochemical_candle_cake` | [Twilight's Flavors & Delight](../entries/twilights-flavors-delight.md) |
+| Blackstone Brick Cabinet | `mynethersdelight:blackstone_bricks_cabinet` | [My Nether's Delight](../entries/my-nethers-delight.md) |
+| Black Terracotta Planter | `agritechevolved:black_terracotta_planter` | [Agritech: Evolved (ATE)](../entries/agritech-evolved.md) |
+| Black Torchberry Candle Cake | `twilightdelight:black_torchberry_candle_cake` | [Twilight's Flavors & Delight](../entries/twilights-flavors-delight.md) |
+| Blast Resistance | `arsdelight:blast_resistance` | [Ars Nouveau's Flavors & Delight](../entries/ars-nouveaus-flavors-delight.md) |
+| Blazier | `mynethersdelight:blazier` | [My Nether's Delight](../entries/my-nethers-delight.md) |
+| Blazier | `mynethersdelight:blazier_block` | [My Nether's Delight](../entries/my-nethers-delight.md) |
+| Blazing Bark | `arsdelight:blazing_bark` | [Ars Nouveau's Flavors & Delight](../entries/ars-nouveaus-flavors-delight.md) |
+| Bleeding Tartar | `mynethersdelight:bleeding_tartar` | [My Nether's Delight](../entries/my-nethers-delight.md) |
+| Blightberry Jelly | `twilightdelight:blightberry_jelly` | [Twilight's Flavors & Delight](../entries/twilights-flavors-delight.md) |
+| Block of Powdery Cannon | `mynethersdelight:powdery_block` | [My Nether's Delight](../entries/my-nethers-delight.md) |
+| Block of Stripped Powdery Cannon | `mynethersdelight:stripped_powdery_block` | [My Nether's Delight](../entries/my-nethers-delight.md) |
+| BLT | `pamhc2foodextended:bltitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Blue Aurora Candle Cake | `twilightdelight:blue_aurora_candle_cake` | [Twilight's Flavors & Delight](../entries/twilights-flavors-delight.md) |
+| Blueberry | `pamhc2crops:blueberryitem` | [Pam's HarvestCraft 2 - Crops](../entries/pams-harvestcraft-2-crops.md) |
+| Blueberry Crop | `pamhc2crops:pamblueberrycrop` | [Pam's HarvestCraft 2 - Crops](../entries/pams-harvestcraft-2-crops.md) |
+| Blueberry Extract | `create_cola_factory:blueberry_extract` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Blueberry Jelly | `pamhc2foodextended:blueberryjellyitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Blueberry Jelly | `twilightdelight:blueberry_jelly` | [Twilight's Flavors & Delight](../entries/twilights-flavors-delight.md) |
+| Blueberry Jelly Sandwich | `pamhc2foodextended:blueberryjellysandwichitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Blueberry Jelly Toast | `pamhc2foodextended:blueberryjellytoastitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Blueberry Juice | `pamhc2foodextended:blueberryjuiceitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Blueberry Pie | `pamhc2foodextended:blueberrypieitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Blueberry Seed | `pamhc2crops:blueberryseeditem` | [Pam's HarvestCraft 2 - Crops](../entries/pams-harvestcraft-2-crops.md) |
+| Blueberry Smoothie | `pamhc2foodextended:blueberrysmoothieitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Blueberry Yogurt | `pamhc2foodextended:blueberryyogurtitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Blue Glacier Candle Cake | `twilightdelight:blue_glacier_candle_cake` | [Twilight's Flavors & Delight](../entries/twilights-flavors-delight.md) |
+| Blue Phytochemical Candle Cake | `twilightdelight:blue_phytochemical_candle_cake` | [Twilight's Flavors & Delight](../entries/twilights-flavors-delight.md) |
+| Blue Scale Fungus Roll | `jadensnetherexpansiondelight:blue_scale_fungus_roll` | [Jaden's Nether Expansion Delight](../entries/jadens-nether-expansion-delight.md) |
+| Blue Tang | `sealife:blue_tang` | [Sea Life](../entries/sea-life.md) |
+| Blue Tang Spawn Egg | `sealife:blue_tang_spawn_egg` | [Sea Life](../entries/sea-life.md) |
+| Blue Tenderloin Steak | `mynethersdelight:blue_tenderloin_steak` | [My Nether's Delight](../entries/my-nethers-delight.md) |
+| Blue Terracotta Planter | `agritechevolved:blue_terracotta_planter` | [Agritech: Evolved (ATE)](../entries/agritech-evolved.md) |
+| Blue Torchberry Candle Cake | `twilightdelight:blue_torchberry_candle_cake` | [Twilight's Flavors & Delight](../entries/twilights-flavors-delight.md) |
+| Boiled Corn | `corn_delight:boiled_corn` | [Corn Delight[Forge]](../entries/corn-delight.md) |
+| Boiled Egg | `pamhc2foodcore:boiledeggitem` | [Pam's HarvestCraft 2 - Food Core](../entries/pams-harvestcraft-2-food-core.md) |
+| Boiled Egg | `mynethersdelight:boiled_egg` | [My Nether's Delight](../entries/my-nethers-delight.md) |
+| Bok Choy | `pamhc2crops:bokchoyitem` | [Pam's HarvestCraft 2 - Crops](../entries/pams-harvestcraft-2-crops.md) |
+| Bok Choy Crop | `pamhc2crops:pambokchoycrop` | [Pam's HarvestCraft 2 - Crops](../entries/pams-harvestcraft-2-crops.md) |
+| Bok Choy Seed | `pamhc2crops:bokchoyseeditem` | [Pam's HarvestCraft 2 - Crops](../entries/pams-harvestcraft-2-crops.md) |
+| Bologna | `pamhc2foodextended:bolognaitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Bologna Sandwich | `pamhc2foodextended:bolognasandwichitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Bombegranate Crate | `arsdelight:bombegrante_crate` | [Ars Nouveau's Flavors & Delight](../entries/ars-nouveaus-flavors-delight.md) |
+| Bombegranate Hornbeer | `arsdelight:bombegrante_hornbeer` | [Ars Nouveau's Flavors & Delight](../entries/ars-nouveaus-flavors-delight.md) |
+| Bombegranate Jelly | `arsdelight:bombegrante_jelly` | [Ars Nouveau's Flavors & Delight](../entries/ars-nouveaus-flavors-delight.md) |
+| Bombegranate Pie | `arsdelight:bombegrante_pie` | [Ars Nouveau's Flavors & Delight](../entries/ars-nouveaus-flavors-delight.md) |
+| Bombegranate Pie Slice | `arsdelight:bombegrante_pie_slice` | [Ars Nouveau's Flavors & Delight](../entries/ars-nouveaus-flavors-delight.md) |
+| Bombegranate Steak | `arsdelight:bombegrante_steak` | [Ars Nouveau's Flavors & Delight](../entries/ars-nouveaus-flavors-delight.md) |
+| Bombegranate Tea | `arsdelight:bombegrante_tea` | [Ars Nouveau's Flavors & Delight](../entries/ars-nouveaus-flavors-delight.md) |
+| Boreal Salmon Burger | `farmers_spell:salmon_burger` | [Farmer's Spell 'n Spell Book](../entries/farmers-spell.md) |
+| Borer Tear Soup | `twilightdelight:borer_tear_soup` | [Twilight's Flavors & Delight](../entries/twilights-flavors-delight.md) |
+| Bottle Crate | `create_cola_factory:drink_crate` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Bowfin | `sealife:bowfin` | [Sea Life](../entries/sea-life.md) |
+| Bowfin Spawn Egg | `sealife:bowfin_spawn_egg` | [Sea Life](../entries/sea-life.md) |
+| Bowl of Chaos Stew | `twilightdelight:bowl_of_chaos_stew` | [Twilight's Flavors & Delight](../entries/twilights-flavors-delight.md) |
+| Bowl of Ghastling Mousse Cake | `twilightdelight:bowl_of_ghastling_mousse_cake` | [Twilight's Flavors & Delight](../entries/twilights-flavors-delight.md) |
+| Bowl of Gluttonous Hodgepodge | `farmers_spell:bowl_of_glutton_hotchpotch` | [Farmer's Spell 'n Spell Book](../entries/farmers-spell.md) |
+| Bowl of Honey Glazed Chimera | `arsdelight:bowl_of_honey_glazed_chimera` | [Ars Nouveau's Flavors & Delight](../entries/ars-nouveaus-flavors-delight.md) |
+| Bowl of Oak-Skin Pumpkin Soup | `farmers_spell:bowl_of_pumpkin_soup` | [Farmer's Spell 'n Spell Book](../entries/farmers-spell.md) |
+| Bowl of Sage Chicken | `farmers_spell:bowl_of_saingezi_chicken` | [Farmer's Spell 'n Spell Book](../entries/farmers-spell.md) |
+| Bowl of Wilden Salad | `arsdelight:bowl_of_wilden_salad` | [Ars Nouveau's Flavors & Delight](../entries/ars-nouveaus-flavors-delight.md) |
+| Bowl of Yeti Borscht | `twilightdelight:bowl_of_yeti_borscht` | [Twilight's Flavors & Delight](../entries/twilights-flavors-delight.md) |
+| Braised Onions | `pamhc2foodextended:braisedonionsitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Bratwurst | `pamhc2foodextended:bratwurstitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Breaded Pork Chop | `pamhc2foodextended:breadedporkchopitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Breadfruit | `pamhc2trees:breadfruititem` | [Pam's HarvestCraft 2 - Trees](../entries/pams-harvestcraft-2-trees.md) |
+| Breadfruit Fruit | `pamhc2trees:pambreadfruit` | [Pam's HarvestCraft 2 - Trees](../entries/pams-harvestcraft-2-trees.md) |
+| Breadfruit Jelly | `pamhc2foodextended:breadfruitjellyitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Breadfruit Jelly Sandwich | `pamhc2foodextended:breadfruitjellysandwichitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Breadfruit Jelly Toast | `pamhc2foodextended:breadfruitjellytoastitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Breadfruit Juice | `pamhc2foodextended:breadfruitjuiceitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Breadfruit Pie | `pamhc2foodextended:breadfruitpieitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Breadfruit Sapling | `pamhc2trees:breadfruit_sapling` | [Pam's HarvestCraft 2 - Trees](../entries/pams-harvestcraft-2-trees.md) |
+| Breadfruit Smoothie | `pamhc2foodextended:breadfruitsmoothieitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Breadfruit Yogurt | `pamhc2foodextended:breadfruityogurtitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Bread Loaf | `mynethersdelight:bread_loaf_block` | [My Nether's Delight](../entries/my-nethers-delight.md) |
+| Bread Loaf | `mynethersdelight:bread_loaf` | [My Nether's Delight](../entries/my-nethers-delight.md) |
+| Breakfast Burrito | `pamhc2foodextended:breakfastburritoitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Breakfast Sampler | `mynethersdelight:breakfast_sampler` | [My Nether's Delight](../entries/my-nethers-delight.md) |
+| Brioche Bun | `pamhc2foodextended:briochebunitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Broccoli | `pamhc2crops:broccoliitem` | [Pam's HarvestCraft 2 - Crops](../entries/pams-harvestcraft-2-crops.md) |
+| Broccoli and Dip | `pamhc2foodextended:broccolindipitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Broccoli Crop | `pamhc2crops:pambroccolicrop` | [Pam's HarvestCraft 2 - Crops](../entries/pams-harvestcraft-2-crops.md) |
+| Broccoli Mac | `pamhc2foodextended:broccolimacitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Broccoli Seed | `pamhc2crops:broccoliseeditem` | [Pam's HarvestCraft 2 - Crops](../entries/pams-harvestcraft-2-crops.md) |
+| Brown Aurora Candle Cake | `twilightdelight:brown_aurora_candle_cake` | [Twilight's Flavors & Delight](../entries/twilights-flavors-delight.md) |
+| Brown Glacier Candle Cake | `twilightdelight:brown_glacier_candle_cake` | [Twilight's Flavors & Delight](../entries/twilights-flavors-delight.md) |
+| Brownie | `pamhc2foodextended:brownieitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Brown Phytochemical Candle Cake | `twilightdelight:brown_phytochemical_candle_cake` | [Twilight's Flavors & Delight](../entries/twilights-flavors-delight.md) |
+| Brown Terracotta Planter | `agritechevolved:brown_terracotta_planter` | [Agritech: Evolved (ATE)](../entries/agritech-evolved.md) |
+| Brown Torchberry Candle Cake | `twilightdelight:brown_torchberry_candle_cake` | [Twilight's Flavors & Delight](../entries/twilights-flavors-delight.md) |
+| Brusselsprout | `pamhc2crops:brusselsproutitem` | [Pam's HarvestCraft 2 - Crops](../entries/pams-harvestcraft-2-crops.md) |
+| Brusselsprout Crop | `pamhc2crops:pambrusselsproutcrop` | [Pam's HarvestCraft 2 - Crops](../entries/pams-harvestcraft-2-crops.md) |
+| Brusselsprout Seed | `pamhc2crops:brusselsproutseeditem` | [Pam's HarvestCraft 2 - Crops](../entries/pams-harvestcraft-2-crops.md) |
+| Bucket of Anchovy | `sealife:anchovy_bucket` | [Sea Life](../entries/sea-life.md) |
+| Bucket of Angelfish | `sealife:angelfish_bucket` | [Sea Life](../entries/sea-life.md) |
+| Bucket of Anglerfish | `sealife:anglerfish_bucket` | [Sea Life](../entries/sea-life.md) |
+| Bucket of Bass | `sealife:bass_bucket` | [Sea Life](../entries/sea-life.md) |
+| Bucket of Blue Tang | `sealife:blue_tang_bucket` | [Sea Life](../entries/sea-life.md) |
+| Bucket of Bowfin | `sealife:bowfin_bucket` | [Sea Life](../entries/sea-life.md) |
+| Bucket of Butterflyfish | `sealife:butterflyfish_bucket` | [Sea Life](../entries/sea-life.md) |
+| Bucket of Carp | `sealife:carp_bucket` | [Sea Life](../entries/sea-life.md) |
+| Bucket of Catfish | `sealife:catfish_bucket` | [Sea Life](../entries/sea-life.md) |
+| Bucket of Chub | `sealife:chub_bucket` | [Sea Life](../entries/sea-life.md) |
+| Bucket of Damselfish | `sealife:damselfish_bucket` | [Sea Life](../entries/sea-life.md) |
+| Bucket of Electric Ray | `sealife:electric_ray_bucket` | [Sea Life](../entries/sea-life.md) |
+| Bucket of Goldfish | `sealife:goldfish_bucket` | [Sea Life](../entries/sea-life.md) |
+| Bucket of Koi | `sealife:koi_bucket` | [Sea Life](../entries/sea-life.md) |
+| Bucket of Lamprey | `sealife:lamprey_bucket` | [Sea Life](../entries/sea-life.md) |
+| Bucket of Lungfish | `sealife:lungfish_bucket` | [Sea Life](../entries/sea-life.md) |
+| Bucket of Manta Ray | `sealife:manta_ray_bucket` | [Sea Life](../entries/sea-life.md) |
+| Bucket of Minnow | `sealife:minnow_bucket` | [Sea Life](../entries/sea-life.md) |
+| Bucket of Neon Tetra | `sealife:neon_tetra_bucket` | [Sea Life](../entries/sea-life.md) |
+| Bucket of Northern Pike | `sealife:northern_pike_bucket` | [Sea Life](../entries/sea-life.md) |
+| Bucket of Perch | `sealife:perch_bucket` | [Sea Life](../entries/sea-life.md) |
+| Bucket of Pickerel | `sealife:pickerel_bucket` | [Sea Life](../entries/sea-life.md) |
+| Bucket of Piranha | `sealife:piranha_bucket` | [Sea Life](../entries/sea-life.md) |
+| Bucket of Pupfish | `sealife:pupfish_bucket` | [Sea Life](../entries/sea-life.md) |
+| Bucket of Sardine | `sealife:sardine_bucket` | [Sea Life](../entries/sea-life.md) |
+| Bucket of Siamese Fighting Fish | `sealife:siamese_fighting_fish_bucket` | [Sea Life](../entries/sea-life.md) |
+| Bucket of Silver-Stripe Blaasop | `sealife:silver_stripe_blaasop_bucket` | [Sea Life](../entries/sea-life.md) |
+| Bucket of Stingray | `sealife:stingray_bucket` | [Sea Life](../entries/sea-life.md) |
+| Bucket of Trout | `sealife:trout_bucket` | [Sea Life](../entries/sea-life.md) |
+| Bucket of Tuna | `sealife:tuna_bucket` | [Sea Life](../entries/sea-life.md) |
+| Bucket of Walleye | `sealife:walleye_bucket` | [Sea Life](../entries/sea-life.md) |
+| Bucket of Whitemargin Stargazer | `sealife:whitemargin_stargazer_bucket` | [Sea Life](../entries/sea-life.md) |
+| Buffalo Sauce | `barbequesdelight:buffalo_sauce` | [Barbeque's Delight [Forge/NeoForge]](../entries/barbeques-delight.md) |
+| Bulgogi | `pamhc2foodextended:bulgogiitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Bullet Pepper | `mynethersdelight:bullet_pepper` | [My Nether's Delight](../entries/my-nethers-delight.md) |
+| Bullet Pepper Crate | `mynethersdelight:bullet_pepper_crate` | [My Nether's Delight](../entries/my-nethers-delight.md) |
+| Burnt Roll | `mynethersdelight:burnt_roll` | [My Nether's Delight](../entries/my-nethers-delight.md) |
+| Burnt Skewer | `barbequesdelight:burnt_skewer` | [Barbeque's Delight [Forge/NeoForge]](../entries/barbeques-delight.md) |
+| Butter | `pamhc2foodcore:butteritem` | [Pam's HarvestCraft 2 - Food Core](../entries/pams-harvestcraft-2-food-core.md) |
+| Butter Beer | `farmers_spell:butter_beer` | [Farmer's Spell 'n Spell Book](../entries/farmers-spell.md) |
+| Buttered Baked Potato | `pamhc2foodcore:butteredbakedpotatoitem` | [Pam's HarvestCraft 2 - Food Core](../entries/pams-harvestcraft-2-food-core.md) |
+| Butterflyfish | `sealife:butterflyfish` | [Sea Life](../entries/sea-life.md) |
+| Butterflyfish Spawn Egg | `sealife:butterflyfish_spawn_egg` | [Sea Life](../entries/sea-life.md) |
+| Butter Tart | `pamhc2foodextended:buttertartitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Cabbage | `pamhc2crops:cabbageitem` | [Pam's HarvestCraft 2 - Crops](../entries/pams-harvestcraft-2-crops.md) |
+| Cabbage Crop | `pamhc2crops:pamcabbagecrop` | [Pam's HarvestCraft 2 - Crops](../entries/pams-harvestcraft-2-crops.md) |
+| Cabbage Seed | `pamhc2crops:cabbageseeditem` | [Pam's HarvestCraft 2 - Crops](../entries/pams-harvestcraft-2-crops.md) |
+| Cactusfruit | `pamhc2crops:cactusfruititem` | [Pam's HarvestCraft 2 - Crops](../entries/pams-harvestcraft-2-crops.md) |
+| Cactusfruit Crop | `pamhc2crops:pamcactusfruitcrop` | [Pam's HarvestCraft 2 - Crops](../entries/pams-harvestcraft-2-crops.md) |
+| Cactus Fruit Jelly | `pamhc2foodextended:cactusfruitjellyitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Cactus Fruit Jelly Sandwich | `pamhc2foodextended:cactusfruitjellysandwichitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Cactus Fruit Jelly Toast | `pamhc2foodextended:cactusfruitjellytoastitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Cactus Fruit Juice | `pamhc2foodextended:cactusfruitjuiceitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Cactus Fruit Pie | `pamhc2foodextended:cactusfruitpieitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Cactusfruit Seed | `pamhc2crops:cactusfruitseeditem` | [Pam's HarvestCraft 2 - Crops](../entries/pams-harvestcraft-2-crops.md) |
+| Cactus Fruit Smoothie | `pamhc2foodextended:cactusfruitsmoothieitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Cactus Fruit Yogurt | `pamhc2foodextended:cactusfruityogurtitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Cactus Soup | `pamhc2foodextended:cactussoupitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Calabash | `pamhc2crops:calabashitem` | [Pam's HarvestCraft 2 - Crops](../entries/pams-harvestcraft-2-crops.md) |
+| Calabash Crop | `pamhc2crops:pamcalabashcrop` | [Pam's HarvestCraft 2 - Crops](../entries/pams-harvestcraft-2-crops.md) |
+| Calabash Seed | `pamhc2crops:calabashseeditem` | [Pam's HarvestCraft 2 - Crops](../entries/pams-harvestcraft-2-crops.md) |
+| California Roll | `pamhc2foodextended:californiarollitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Can | `create_cola_factory:can` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Candied Ginger | `pamhc2foodextended:candiedgingeritem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Candied Lemon | `pamhc2foodextended:candiedlemonitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Candied Pecans | `pamhc2foodextended:candiedpecansitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Candied Sweet Potatoes | `pamhc2foodextended:candiedsweetpotatoesitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Candied Walnuts | `pamhc2foodextended:candiedwalnutsitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Candleberry | `pamhc2crops:candleberryitem` | [Pam's HarvestCraft 2 - Crops](../entries/pams-harvestcraft-2-crops.md) |
+| Candleberry Crop | `pamhc2crops:pamcandleberrycrop` | [Pam's HarvestCraft 2 - Crops](../entries/pams-harvestcraft-2-crops.md) |
+| Candleberry Jelly | `pamhc2foodextended:candleberryjellyitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Candleberry Jelly Sandwich | `pamhc2foodextended:candleberryjellysandwichitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Candleberry Jelly Toast | `pamhc2foodextended:candleberryjellytoastitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Candleberry Juice | `pamhc2foodextended:candleberryjuiceitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Candleberry Pie | `pamhc2foodextended:candleberrypieitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Candleberry Seed | `pamhc2crops:candleberryseeditem` | [Pam's HarvestCraft 2 - Crops](../entries/pams-harvestcraft-2-crops.md) |
+| Candleberry Smoothie | `pamhc2foodextended:candleberrysmoothieitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Candleberry Yogurt | `pamhc2foodextended:candleberryyogurtitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Candlenut | `pamhc2trees:candlenutitem` | [Pam's HarvestCraft 2 - Trees](../entries/pams-harvestcraft-2-trees.md) |
+| Candlenut Fruit | `pamhc2trees:pamcandlenut` | [Pam's HarvestCraft 2 - Trees](../entries/pams-harvestcraft-2-trees.md) |
+| Candlenut Sapling | `pamhc2trees:candlenut_sapling` | [Pam's HarvestCraft 2 - Trees](../entries/pams-harvestcraft-2-trees.md) |
+| Candy Corn | `pamhc2foodextended:candycornitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Canola | `pamhc2crops:canolaitem` | [Pam's HarvestCraft 2 - Crops](../entries/pams-harvestcraft-2-crops.md) |
+| Canola Crop | `pamhc2crops:pamcanolacrop` | [Pam's HarvestCraft 2 - Crops](../entries/pams-harvestcraft-2-crops.md) |
+| Canola Seed | `pamhc2crops:canolaseeditem` | [Pam's HarvestCraft 2 - Crops](../entries/pams-harvestcraft-2-crops.md) |
+| Canopy Cabinet | `twilightdelight:canopy_cabinet` | [Twilight's Flavors & Delight](../entries/twilights-flavors-delight.md) |
+| Cantaloupe | `pamhc2crops:cantaloupeitem` | [Pam's HarvestCraft 2 - Crops](../entries/pams-harvestcraft-2-crops.md) |
+| Cantaloupe Crop | `pamhc2crops:pamcantaloupecrop` | [Pam's HarvestCraft 2 - Crops](../entries/pams-harvestcraft-2-crops.md) |
+| Cantaloupe Jelly | `pamhc2foodextended:cantaloupejellyitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Cantaloupe Jelly Sandwich | `pamhc2foodextended:cantaloupejellysandwichitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Cantaloupe Jelly Toast | `pamhc2foodextended:cantaloupejellytoastitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Cantaloupe Juice | `pamhc2foodextended:cantaloupejuiceitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Cantaloupe Pie | `pamhc2foodextended:cantaloupepieitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Cantaloupe Seed | `pamhc2crops:cantaloupeseeditem` | [Pam's HarvestCraft 2 - Crops](../entries/pams-harvestcraft-2-crops.md) |
+| Cantaloupe Smoothie | `pamhc2foodextended:cantaloupesmoothieitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Cantaloupe Yogurt | `pamhc2foodextended:cantaloupeyogurtitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Cantonese Greens | `pamhc2foodextended:cantonesegreensitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Cantonese Noodles | `pamhc2foodextended:cantonesenoodlesitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Capacitor Tier 1 | `agritechevolved:capacitor_tier1` | [Agritech: Evolved (ATE)](../entries/agritech-evolved.md) |
+| Capacitor Tier 2 | `agritechevolved:capacitor_tier2` | [Agritech: Evolved (ATE)](../entries/agritech-evolved.md) |
+| Capacitor Tier 3 | `agritechevolved:capacitor_tier3` | [Agritech: Evolved (ATE)](../entries/agritech-evolved.md) |
+| Caprese Salad | `pamhc2foodextended:capresesaladitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Caramel | `pamhc2foodcore:caramelitem` | [Pam's HarvestCraft 2 - Food Core](../entries/pams-harvestcraft-2-food-core.md) |
+| Caramel Apple | `pamhc2foodcore:caramelappleitem` | [Pam's HarvestCraft 2 - Food Core](../entries/pams-harvestcraft-2-food-core.md) |
+| Caramel Donut | `pamhc2foodcore:carameldonutitem` | [Pam's HarvestCraft 2 - Food Core](../entries/pams-harvestcraft-2-food-core.md) |
+| Caramel Ice Cream | `pamhc2foodcore:caramelicecreamitem` | [Pam's HarvestCraft 2 - Food Core](../entries/pams-harvestcraft-2-food-core.md) |
+| Caramel Muffin | `pamhc2foodcore:caramelmuffinitem` | [Pam's HarvestCraft 2 - Food Core](../entries/pams-harvestcraft-2-food-core.md) |
+| Caramel Pie | `pamhc2foodcore:caramelpieitem` | [Pam's HarvestCraft 2 - Food Core](../entries/pams-harvestcraft-2-food-core.md) |
+| Caramel Popcorn | `corn_delight:caramel_popcorn` | [Corn Delight[Forge]](../entries/corn-delight.md) |
+| Caramel Yogurt | `pamhc2foodcore:caramelyogurtitem` | [Pam's HarvestCraft 2 - Food Core](../entries/pams-harvestcraft-2-food-core.md) |
+| Carbon Dioxide | `create_cola_factory:carbon_dioxide` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Carp | `sealife:carp` | [Sea Life](../entries/sea-life.md) |
+| Carp Spawn Egg | `sealife:carp_spawn_egg` | [Sea Life](../entries/sea-life.md) |
+| Carrot Bread | `pamhc2foodcore:carrotbreaditem` | [Pam's HarvestCraft 2 - Food Core](../entries/pams-harvestcraft-2-food-core.md) |
+| Carrot Cake | `pamhc2foodcore:carrotcakeitem` | [Pam's HarvestCraft 2 - Food Core](../entries/pams-harvestcraft-2-food-core.md) |
+| Carrot Donut | `pamhc2foodcore:carrotdonutitem` | [Pam's HarvestCraft 2 - Food Core](../entries/pams-harvestcraft-2-food-core.md) |
+| Carrot Juice | `pamhc2foodcore:carrotjuiceitem` | [Pam's HarvestCraft 2 - Food Core](../entries/pams-harvestcraft-2-food-core.md) |
+| Carrot Juice | `pamhc2foodextended:carrotjuiceitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Carrot Muffin | `pamhc2foodcore:carrotmuffinitem` | [Pam's HarvestCraft 2 - Food Core](../entries/pams-harvestcraft-2-food-core.md) |
+| Carrot Pie | `pamhc2foodcore:carrotpieitem` | [Pam's HarvestCraft 2 - Food Core](../entries/pams-harvestcraft-2-food-core.md) |
+| Carrot Soup | `pamhc2foodcore:carrotsoupitem` | [Pam's HarvestCraft 2 - Food Core](../entries/pams-harvestcraft-2-food-core.md) |
+| Carved Banana Stalk | `neapolitan:carved_banana_stalk` | [Neapolitan](../entries/neapolitan.md) |
+| Cascading Bark | `arsdelight:cascading_bark` | [Ars Nouveau's Flavors & Delight](../entries/ars-nouveaus-flavors-delight.md) |
+| Cashew | `pamhc2trees:cashewitem` | [Pam's HarvestCraft 2 - Trees](../entries/pams-harvestcraft-2-trees.md) |
+| Cashew Butter | `pamhc2foodextended:cashewbutteritem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Cashew Chicken | `pamhc2foodextended:cashewchickenitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Cashew Fruit | `pamhc2trees:pamcashew` | [Pam's HarvestCraft 2 - Trees](../entries/pams-harvestcraft-2-trees.md) |
+| Cashew Sapling | `pamhc2trees:cashew_sapling` | [Pam's HarvestCraft 2 - Trees](../entries/pams-harvestcraft-2-trees.md) |
+| Cassava | `pamhc2crops:cassavaitem` | [Pam's HarvestCraft 2 - Crops](../entries/pams-harvestcraft-2-crops.md) |
+| Cassava Crop | `pamhc2crops:pamcassavacrop` | [Pam's HarvestCraft 2 - Crops](../entries/pams-harvestcraft-2-crops.md) |
+| Cassava Seed | `pamhc2crops:cassavaseeditem` | [Pam's HarvestCraft 2 - Crops](../entries/pams-harvestcraft-2-crops.md) |
+| Catacomb Wine | `farmers_spell:catacombs_wine` | [Farmer's Spell 'n Spell Book](../entries/farmers-spell.md) |
+| Catfish | `sealife:catfish` | [Sea Life](../entries/sea-life.md) |
+| Catfish Spawn Egg | `sealife:catfish_spawn_egg` | [Sea Life](../entries/sea-life.md) |
+| Cattail | `pamhc2crops:cattailitem` | [Pam's HarvestCraft 2 - Crops](../entries/pams-harvestcraft-2-crops.md) |
+| Cattail Crop | `pamhc2crops:pamcattailcrop` | [Pam's HarvestCraft 2 - Crops](../entries/pams-harvestcraft-2-crops.md) |
+| Cattail Seed | `pamhc2crops:cattailseeditem` | [Pam's HarvestCraft 2 - Crops](../entries/pams-harvestcraft-2-crops.md) |
+| Cauliflower | `pamhc2crops:caulifloweritem` | [Pam's HarvestCraft 2 - Crops](../entries/pams-harvestcraft-2-crops.md) |
+| Cauliflower Crop | `pamhc2crops:pamcauliflowercrop` | [Pam's HarvestCraft 2 - Crops](../entries/pams-harvestcraft-2-crops.md) |
+| Cauliflower Seed | `pamhc2crops:cauliflowerseeditem` | [Pam's HarvestCraft 2 - Crops](../entries/pams-harvestcraft-2-crops.md) |
+| Caustic Pungency | `mynethersdelight:b_pungent` | [My Nether's Delight](../entries/my-nethers-delight.md) |
+| Ceasar Salad | `pamhc2foodextended:ceasarsaladitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Celery | `pamhc2crops:celeryitem` | [Pam's HarvestCraft 2 - Crops](../entries/pams-harvestcraft-2-crops.md) |
+| Celery and Peanut Butter | `pamhc2foodextended:celeryandpeanutbutteritem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Celery Crop | `pamhc2crops:pamcelerycrop` | [Pam's HarvestCraft 2 - Crops](../entries/pams-harvestcraft-2-crops.md) |
+| Celery Seed | `pamhc2crops:celeryseeditem` | [Pam's HarvestCraft 2 - Crops](../entries/pams-harvestcraft-2-crops.md) |
+| Cerebrage Rolls | `jadensnetherexpansiondelight:cerebrage_rolls` | [Jaden's Nether Expansion Delight](../entries/jadens-nether-expansion-delight.md) |
+| Ceviche | `pamhc2foodextended:cevicheitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Chai Tea | `pamhc2foodextended:chaiteaitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Chaos Ink Drink | `twilightdelight:chaos_ink_drink` | [Twilight's Flavors & Delight](../entries/twilights-flavors-delight.md) |
+| Chaos Stew Block | `twilightdelight:chaos_stew_block` | [Twilight's Flavors & Delight](../entries/twilights-flavors-delight.md) |
+| Charged Caramel | `farmers_spell:energized_caramel` | [Farmer's Spell 'n Spell Book](../entries/farmers-spell.md) |
+| Charged Gummy Candy | `farmers_spell:energized_candy` | [Farmer's Spell 'n Spell Book](../entries/farmers-spell.md) |
+| Charsiu | `pamhc2foodextended:charsiuitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Cheddar and Sour Cream Potato Chips | `pamhc2foodextended:cheddarandsourcreampotatochipsitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Cheese | `pamhc2foodcore:cheeseitem` | [Pam's HarvestCraft 2 - Food Core](../entries/pams-harvestcraft-2-food-core.md) |
+| Cheese Cake | `pamhc2foodcore:cheesecakeitem` | [Pam's HarvestCraft 2 - Food Core](../entries/pams-harvestcraft-2-food-core.md) |
+| Cheese Danish | `pamhc2foodextended:cheesedanishitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Cheese on Toast | `pamhc2foodextended:cheeseontoastitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Cheese Steak | `pamhc2foodextended:cheesesteakitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Cheesy Taco Tortilla Chips | `pamhc2foodextended:cheesytacotortillachipsitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Cheeze Puffs | `pamhc2foodextended:cheezepuffsitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Cherry | `pamhc2trees:cherryitem` | [Pam's HarvestCraft 2 - Trees](../entries/pams-harvestcraft-2-trees.md) |
+| Cherry Coconut Chocolate Bar | `pamhc2foodextended:cherrycoconutchocolatebaritem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Cherry Extract | `create_cola_factory:cherry_extract` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Cherry Fruit | `pamhc2trees:pamcherry` | [Pam's HarvestCraft 2 - Trees](../entries/pams-harvestcraft-2-trees.md) |
+| Cherry Ice Cream | `pamhc2foodextended:cherryicecreamitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Cherry Jelly | `pamhc2foodextended:cherryjellyitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Cherry Jelly Sandwich | `pamhc2foodextended:cherryjellysandwichitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Cherry Jelly Toast | `pamhc2foodextended:cherryjellytoastitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Cherry Juice | `pamhc2foodextended:cherryjuiceitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Cherry Pie | `pamhc2foodextended:cherrypieitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Cherry Planter | `agritechevolved:basic_cherry_planter` | [Agritech: Evolved (ATE)](../entries/agritech-evolved.md) |
+| Cherry Sapling | `pamhc2trees:cherry_sapling` | [Pam's HarvestCraft 2 - Trees](../entries/pams-harvestcraft-2-trees.md) |
+| Cherry Smoothie | `pamhc2foodextended:cherrysmoothieitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Cherry Soda | `pamhc2foodextended:cherrysodaitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Cherry Vanilla Extract | `create_cola_factory:cherry_vanilla_extract` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Cherry Yogurt | `pamhc2foodextended:cherryyogurtitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Chesnut Butter | `pamhc2foodextended:chestnutbutteritem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Chestnut | `pamhc2trees:chestnutitem` | [Pam's HarvestCraft 2 - Trees](../entries/pams-harvestcraft-2-trees.md) |
+| Chestnut Fruit | `pamhc2trees:pamchestnut` | [Pam's HarvestCraft 2 - Trees](../entries/pams-harvestcraft-2-trees.md) |
+| Chestnut Sapling | `pamhc2trees:chestnut_sapling` | [Pam's HarvestCraft 2 - Trees](../entries/pams-harvestcraft-2-trees.md) |
+| Chia | `pamhc2crops:chiaitem` | [Pam's HarvestCraft 2 - Crops](../entries/pams-harvestcraft-2-crops.md) |
+| Chia Crop | `pamhc2crops:pamchiacrop` | [Pam's HarvestCraft 2 - Crops](../entries/pams-harvestcraft-2-crops.md) |
+| Chia Seed | `pamhc2crops:chiaseeditem` | [Pam's HarvestCraft 2 - Crops](../entries/pams-harvestcraft-2-crops.md) |
+| Chicken Alfredo | `pamhc2foodextended:chickenalfredoitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Chicken and Waffles | `pamhc2foodextended:chickenandwafflesitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Chicken Biscuit | `pamhc2foodextended:chickenbiscuititem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Chicken Celery Casserole | `pamhc2foodextended:chickencelerycasseroleitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Chicken Chowmein | `pamhc2foodextended:chickenchowmeinitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Chicken Cordonbleu | `pamhc2foodextended:chickencordonbleuitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Chicken Curry | `pamhc2foodextended:chickencurryitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Chicken Dinner | `pamhc2foodcore:chickendinneritem` | [Pam's HarvestCraft 2 - Food Core](../entries/pams-harvestcraft-2-food-core.md) |
+| Chicken Gumbo | `pamhc2foodextended:chickengumboitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Chicken Jerky | `pamhc2foodcore:chickenjerkyitem` | [Pam's HarvestCraft 2 - Food Core](../entries/pams-harvestcraft-2-food-core.md) |
+| Chicken Katsu | `pamhc2foodextended:chickenkatsuitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Chicken Noodle Soup | `pamhc2foodextended:chickennoodlesoupitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Chicken Noodle Soup | `pamhc2foodcore:chickennoodlesoupitem` | [Pam's HarvestCraft 2 - Food Core](../entries/pams-harvestcraft-2-food-core.md) |
+| Chicken Nugget | `pamhc2foodcore:chickennuggetitem` | [Pam's HarvestCraft 2 - Food Core](../entries/pams-harvestcraft-2-food-core.md) |
+| Chicken Paramsan | `pamhc2foodextended:chickenparmasanitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Chicken Pot Pie | `pamhc2foodcore:chickenpotpieitem` | [Pam's HarvestCraft 2 - Food Core](../entries/pams-harvestcraft-2-food-core.md) |
+| Chicken Roost | `create_integrated_farming:chicken_roost` | [Create: Integrated Farming](../entries/create-integrated-farming.md) |
+| Chicken Tenders | `pamhc2foodextended:chickentendersitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Chicken Tenders Meal | `pamhc2foodextended:chickentendersmealitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Chickpea | `pamhc2crops:chickpeaitem` | [Pam's HarvestCraft 2 - Crops](../entries/pams-harvestcraft-2-crops.md) |
+| Chickpea Crop | `pamhc2crops:pamchickpeacrop` | [Pam's HarvestCraft 2 - Crops](../entries/pams-harvestcraft-2-crops.md) |
+| Chickpea Seed | `pamhc2crops:chickpeaseeditem` | [Pam's HarvestCraft 2 - Crops](../entries/pams-harvestcraft-2-crops.md) |
+| Chikoroll | `pamhc2foodextended:chikorollitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Chili | `pamhc2foodextended:chiliitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Chili Chocolate | `pamhc2foodextended:chilichocolateitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Chilidog | `mynethersdelight:chilidog` | [My Nether's Delight](../entries/my-nethers-delight.md) |
+| Chili Dog | `pamhc2foodextended:chilidogitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Chilipepper | `pamhc2crops:chilipepperitem` | [Pam's HarvestCraft 2 - Crops](../entries/pams-harvestcraft-2-crops.md) |
+| Chilipepper Crop | `pamhc2crops:pamchilipeppercrop` | [Pam's HarvestCraft 2 - Crops](../entries/pams-harvestcraft-2-crops.md) |
+| Chilipepper Seed | `pamhc2crops:chilipepperseeditem` | [Pam's HarvestCraft 2 - Crops](../entries/pams-harvestcraft-2-crops.md) |
+| Chili Poppers | `pamhc2foodextended:chilipoppersitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Chili Powder | `barbequesdelight:chili_powder` | [Barbeque's Delight [Forge/NeoForge]](../entries/barbeques-delight.md) |
+| Chimera Horn | `arsdelight:chimera_horn` | [Ars Nouveau's Flavors & Delight](../entries/ars-nouveaus-flavors-delight.md) |
+| Chimera Meat | `arsdelight:chimera_meat` | [Ars Nouveau's Flavors & Delight](../entries/ars-nouveaus-flavors-delight.md) |
+| Chimera Meat Slice | `arsdelight:chimera_meat_slice` | [Ars Nouveau's Flavors & Delight](../entries/ars-nouveaus-flavors-delight.md) |
+| Chimera Skewer | `arsdelight:chimera_skewer` | [Ars Nouveau's Flavors & Delight](../entries/ars-nouveaus-flavors-delight.md) |
+| Chimichanga | `pamhc2foodextended:chimichangaitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Chimpanzee Head | `neapolitan:chimpanzee_wall_head` | [Neapolitan](../entries/neapolitan.md) |
+| Chimpanzee Head | `neapolitan:chimpanzee_head` | [Neapolitan](../entries/neapolitan.md) |
+| Chimpanzee Spawn Egg | `neapolitan:chimpanzee_spawn_egg` | [Neapolitan](../entries/neapolitan.md) |
+| Chips and Dip | `pamhc2foodextended:chipsanddipitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Chips and Salsa | `pamhc2foodextended:chipsandsalsaitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Chiseled Chocolate Bricks | `neapolitan:chiseled_chocolate_bricks` | [Neapolitan](../entries/neapolitan.md) |
+| Chocolate 113 | `twilightdelight:chocolate_113` | [Twilight's Flavors & Delight](../entries/twilights-flavors-delight.md) |
+| Chocolate Bacon | `pamhc2foodcore:chocolatebaconitem` | [Pam's HarvestCraft 2 - Food Core](../entries/pams-harvestcraft-2-food-core.md) |
+| Chocolate Bar | `pamhc2foodcore:chocolatebaritem` | [Pam's HarvestCraft 2 - Food Core](../entries/pams-harvestcraft-2-food-core.md) |
+| Chocolate Bar | `neapolitan:chocolate_bar` | [Neapolitan](../entries/neapolitan.md) |
+| Chocolate Block | `neapolitan:chocolate_block` | [Neapolitan](../entries/neapolitan.md) |
+| Chocolate Bricks | `neapolitan:chocolate_bricks` | [Neapolitan](../entries/neapolitan.md) |
+| Chocolate Brick Slab | `neapolitan:chocolate_brick_slab` | [Neapolitan](../entries/neapolitan.md) |
+| Chocolate Brick Stairs | `neapolitan:chocolate_brick_stairs` | [Neapolitan](../entries/neapolitan.md) |
+| Chocolate Brick Wall | `neapolitan:chocolate_brick_wall` | [Neapolitan](../entries/neapolitan.md) |
+| Chocolate Cake | `pamhc2foodcore:chocolatecakeitem` | [Pam's HarvestCraft 2 - Food Core](../entries/pams-harvestcraft-2-food-core.md) |
+| Chocolate Cake | `neapolitan:chocolate_cake` | [Neapolitan](../entries/neapolitan.md) |
+| Chocolate Cake with Black Candle | `neapolitan:black_chocolate_candle_cake` | [Neapolitan](../entries/neapolitan.md) |
+| Chocolate Cake with Blue Candle | `neapolitan:blue_chocolate_candle_cake` | [Neapolitan](../entries/neapolitan.md) |
+| Chocolate Cake with Brown Candle | `neapolitan:brown_chocolate_candle_cake` | [Neapolitan](../entries/neapolitan.md) |
+| Chocolate Cake with Candle | `neapolitan:chocolate_candle_cake` | [Neapolitan](../entries/neapolitan.md) |
+| Chocolate Cake with Cyan Candle | `neapolitan:cyan_chocolate_candle_cake` | [Neapolitan](../entries/neapolitan.md) |
+| Chocolate Cake with Gray Candle | `neapolitan:gray_chocolate_candle_cake` | [Neapolitan](../entries/neapolitan.md) |
+| Chocolate Cake with Green Candle | `neapolitan:green_chocolate_candle_cake` | [Neapolitan](../entries/neapolitan.md) |
+| Chocolate Cake with Light Blue Candle | `neapolitan:light_blue_chocolate_candle_cake` | [Neapolitan](../entries/neapolitan.md) |
+| Chocolate Cake with Light Gray Candle | `neapolitan:light_gray_chocolate_candle_cake` | [Neapolitan](../entries/neapolitan.md) |
+| Chocolate Cake with Lime Candle | `neapolitan:lime_chocolate_candle_cake` | [Neapolitan](../entries/neapolitan.md) |
+| Chocolate Cake with Magenta Candle | `neapolitan:magenta_chocolate_candle_cake` | [Neapolitan](../entries/neapolitan.md) |
+| Chocolate Cake with Orange Candle | `neapolitan:orange_chocolate_candle_cake` | [Neapolitan](../entries/neapolitan.md) |
+| Chocolate Cake with Pink Candle | `neapolitan:pink_chocolate_candle_cake` | [Neapolitan](../entries/neapolitan.md) |
+| Chocolate Cake with Purple Candle | `neapolitan:purple_chocolate_candle_cake` | [Neapolitan](../entries/neapolitan.md) |
+| Chocolate Cake with Red Candle | `neapolitan:red_chocolate_candle_cake` | [Neapolitan](../entries/neapolitan.md) |
+| Chocolate Cake with White Candle | `neapolitan:white_chocolate_candle_cake` | [Neapolitan](../entries/neapolitan.md) |
+| Chocolate Cake with Yellow Candle | `neapolitan:yellow_chocolate_candle_cake` | [Neapolitan](../entries/neapolitan.md) |
+| Chocolate Caramel Fudge | `pamhc2foodcore:chocolatecaramelfudgeitem` | [Pam's HarvestCraft 2 - Food Core](../entries/pams-harvestcraft-2-food-core.md) |
+| Chocolate Cherry | `pamhc2foodextended:chocolatecherryitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Chocolate Chip Pancakes | `pamhc2foodextended:chocolatechippancakesitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Chocolate Coconut Bar | `pamhc2foodextended:chocolatecoconutbaritem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Chocolate Donut | `pamhc2foodcore:chocolatedonutitem` | [Pam's HarvestCraft 2 - Food Core](../entries/pams-harvestcraft-2-food-core.md) |
+| Chocolate Ice Cream | `pamhc2foodcore:chocolateicecreamitem` | [Pam's HarvestCraft 2 - Food Core](../entries/pams-harvestcraft-2-food-core.md) |
+| Chocolate Ice Cream | `neapolitan:chocolate_ice_cream` | [Neapolitan](../entries/neapolitan.md) |
+| Chocolate Ice Cream Block | `neapolitan:chocolate_ice_cream_block` | [Neapolitan](../entries/neapolitan.md) |
+| Chocolate Milk | `pamhc2foodcore:chocolatemilkitem` | [Pam's HarvestCraft 2 - Food Core](../entries/pams-harvestcraft-2-food-core.md) |
+| Chocolate Milk | `pamhc2foodextended:chocolatemilkshakeitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Chocolate Milk | `pamhc2foodextended:chocolatemilkitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Chocolate Milkshake | `neapolitan:chocolate_milkshake` | [Neapolitan](../entries/neapolitan.md) |
+| Chocolate Milkshake Cauldron | `neapolitan:chocolate_milkshake_cauldron` | [Neapolitan](../entries/neapolitan.md) |
+| Chocolate Muffin | `pamhc2foodcore:chocolatemuffinitem` | [Pam's HarvestCraft 2 - Food Core](../entries/pams-harvestcraft-2-food-core.md) |
+| Chocolate Orange | `pamhc2foodextended:chocolateorangeitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Chocolate Orange Biscuit | `pamhc2foodextended:chocolateorangebiscuititem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Chocolate Peanut Bar | `pamhc2foodextended:chocolatepeanutbaritem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Chocolate Pie | `pamhc2foodcore:chocolatepieitem` | [Pam's HarvestCraft 2 - Food Core](../entries/pams-harvestcraft-2-food-core.md) |
+| Chocolate Roll | `pamhc2foodcore:chocolaterollitem` | [Pam's HarvestCraft 2 - Food Core](../entries/pams-harvestcraft-2-food-core.md) |
+| Chocolate Spider Eye | `neapolitan:chocolate_spider_eye` | [Neapolitan](../entries/neapolitan.md) |
+| Chocolate Sprinkles Cake | `pamhc2foodextended:chocolatesprinklecakeitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Chocolate Strawberries | `neapolitan:chocolate_strawberries` | [Neapolitan](../entries/neapolitan.md) |
+| Chocolate Strawberry | `pamhc2foodextended:chocolatestrawberryitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Chocolate Tiles | `neapolitan:chocolate_tiles` | [Neapolitan](../entries/neapolitan.md) |
+| Chocolate Tile Slab | `neapolitan:chocolate_tile_slab` | [Neapolitan](../entries/neapolitan.md) |
+| Chocolate Tile Stairs | `neapolitan:chocolate_tile_stairs` | [Neapolitan](../entries/neapolitan.md) |
+| Chocolate Tile Wall | `neapolitan:chocolate_tile_wall` | [Neapolitan](../entries/neapolitan.md) |
+| Chocolate Wafer | `twilightdelight:chocolate_wafer` | [Twilight's Flavors & Delight](../entries/twilights-flavors-delight.md) |
+| Chocolate Yogurt | `pamhc2foodcore:chocolateyogurtitem` | [Pam's HarvestCraft 2 - Food Core](../entries/pams-harvestcraft-2-food-core.md) |
+| Choco Voxels | `pamhc2foodextended:chocovoxelsitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Chorizo | `pamhc2foodextended:chorizoitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Chorus Donut | `pamhc2foodcore:chorusdonutitem` | [Pam's HarvestCraft 2 - Food Core](../entries/pams-harvestcraft-2-food-core.md) |
+| Chorus Jelly | `pamhc2foodcore:chorusjellyitem` | [Pam's HarvestCraft 2 - Food Core](../entries/pams-harvestcraft-2-food-core.md) |
+| Chorus Jelly Toast | `pamhc2foodcore:chorusjellytoastitem` | [Pam's HarvestCraft 2 - Food Core](../entries/pams-harvestcraft-2-food-core.md) |
+| Chorus Juice | `pamhc2foodcore:chorusjuiceitem` | [Pam's HarvestCraft 2 - Food Core](../entries/pams-harvestcraft-2-food-core.md) |
+| Chorus Muffin | `pamhc2foodcore:chorusmuffinitem` | [Pam's HarvestCraft 2 - Food Core](../entries/pams-harvestcraft-2-food-core.md) |
+| Chorus Pie | `pamhc2foodcore:choruspieitem` | [Pam's HarvestCraft 2 - Food Core](../entries/pams-harvestcraft-2-food-core.md) |
+| Chorus Popsicle | `pamhc2foodcore:choruspopsicleitem` | [Pam's HarvestCraft 2 - Food Core](../entries/pams-harvestcraft-2-food-core.md) |
+| Chorus Smoothie | `pamhc2foodcore:chorussmoothieitem` | [Pam's HarvestCraft 2 - Food Core](../entries/pams-harvestcraft-2-food-core.md) |
+| Chorus Yogurt | `pamhc2foodcore:chorusyogurtitem` | [Pam's HarvestCraft 2 - Food Core](../entries/pams-harvestcraft-2-food-core.md) |
+| Chub | `sealife:chub` | [Sea Life](../entries/sea-life.md) |
+| Chub Spawn Egg | `sealife:chub_spawn_egg` | [Sea Life](../entries/sea-life.md) |
+| Cinder-Seared Ham | `farmers_spell:cinderoous_ham` | [Farmer's Spell 'n Spell Book](../entries/farmers-spell.md) |
+| Cinder Spicy Hotpot | `farmers_spell:cinderous_hotpot` | [Farmer's Spell 'n Spell Book](../entries/farmers-spell.md) |
+| Cinnamon | `pamhc2trees:cinnamonitem` | [Pam's HarvestCraft 2 - Trees](../entries/pams-harvestcraft-2-trees.md) |
+| Cinnamon Apple Oatmeal | `pamhc2foodextended:cinnamonappleoatmealitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Cinnamon Bread | `pamhc2foodextended:cinnamonbreaditem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Cinnamon Extract | `create_cola_factory:cinnamon_extract` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Cinnamon Fruit Log | `pamhc2trees:pamcinnamon` | [Pam's HarvestCraft 2 - Trees](../entries/pams-harvestcraft-2-trees.md) |
+| Cinnamon Roll | `pamhc2foodextended:cinnamonrollitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Cinnamon Sapling | `pamhc2trees:cinnamon_sapling` | [Pam's HarvestCraft 2 - Trees](../entries/pams-harvestcraft-2-trees.md) |
+| Cinnamon Sugar Donut | `pamhc2foodextended:cinnamonsugardonutitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Cinnamon Toast | `pamhc2foodextended:cinnamontoastitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Citrus Salad | `pamhc2foodextended:citrussaladitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Classic Corn Dog | `corn_delight:classic_corn_dog` | [Corn Delight[Forge]](../entries/corn-delight.md) |
+| Cleric's Heart | `farmers_spell:cleric_heart` | [Farmer's Spell 'n Spell Book](../entries/farmers-spell.md) |
+| Cloche Dome | `agritechevolved:cloche_dome` | [Agritech: Evolved (ATE)](../entries/agritech-evolved.md) |
+| Cloudberry | `pamhc2crops:cloudberryitem` | [Pam's HarvestCraft 2 - Crops](../entries/pams-harvestcraft-2-crops.md) |
+| Cloudberry Crop | `pamhc2crops:pamcloudberrycrop` | [Pam's HarvestCraft 2 - Crops](../entries/pams-harvestcraft-2-crops.md) |
+| Cloudberry Seed | `pamhc2crops:cloudberryseeditem` | [Pam's HarvestCraft 2 - Crops](../entries/pams-harvestcraft-2-crops.md) |
+| Cob Pipe | `corn_delight:cob_pipe` | [Corn Delight[Forge]](../entries/corn-delight.md) |
+| Cocoa Powder | `pamhc2foodcore:cocoapowderitem` | [Pam's HarvestCraft 2 - Food Core](../entries/pams-harvestcraft-2-food-core.md) |
+| Coconut | `pamhc2trees:coconutitem` | [Pam's HarvestCraft 2 - Trees](../entries/pams-harvestcraft-2-trees.md) |
+| Coconut Fruit | `pamhc2trees:pamcoconut` | [Pam's HarvestCraft 2 - Trees](../entries/pams-harvestcraft-2-trees.md) |
+| Coconut Sapling | `pamhc2trees:coconut_sapling` | [Pam's HarvestCraft 2 - Trees](../entries/pams-harvestcraft-2-trees.md) |
+| Coffeebean | `pamhc2crops:coffeebeanitem` | [Pam's HarvestCraft 2 - Crops](../entries/pams-harvestcraft-2-crops.md) |
+| Coffeebean Crop | `pamhc2crops:pamcoffeebeancrop` | [Pam's HarvestCraft 2 - Crops](../entries/pams-harvestcraft-2-crops.md) |
+| Coffeebean Seed | `pamhc2crops:coffeebeanseeditem` | [Pam's HarvestCraft 2 - Crops](../entries/pams-harvestcraft-2-crops.md) |
+| Coffee con Leche | `pamhc2foodextended:coffeeconlecheitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Coffee Extract | `create_cola_factory:coffee_extract` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Cola Soda | `pamhc2foodextended:colasodaitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Cold Striderloaf | `mynethersdelight:cold_striderloaf_block` | [My Nether's Delight](../entries/my-nethers-delight.md) |
+| Cold Striderloaf | `mynethersdelight:cold_striderloaf` | [My Nether's Delight](../entries/my-nethers-delight.md) |
+| Coleslaw | `pamhc2foodextended:coleslawitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Coleslaw Burger | `pamhc2foodextended:coleslawburgeritem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Compacted Biomass | `agritechevolved:compacted_biomass` | [Agritech: Evolved (ATE)](../entries/agritech-evolved.md) |
+| Compacted Biomass Block | `agritechevolved:compacted_biomass_block` | [Agritech: Evolved (ATE)](../entries/agritech-evolved.md) |
+| Composter | `agritechevolved:composter` | [Agritech: Evolved (ATE)](../entries/agritech-evolved.md) |
+| Cooked Ground Beef | `pamhc2foodcore:cookedgroundbeefitem` | [Pam's HarvestCraft 2 - Food Core](../entries/pams-harvestcraft-2-food-core.md) |
+| Cooked Ground Chicken | `pamhc2foodcore:cookedgroundchickenitem` | [Pam's HarvestCraft 2 - Food Core](../entries/pams-harvestcraft-2-food-core.md) |
+| Cooked Ground Fish | `pamhc2foodcore:cookedgroundfishitem` | [Pam's HarvestCraft 2 - Food Core](../entries/pams-harvestcraft-2-food-core.md) |
+| Cooked Ground Mutton | `pamhc2foodcore:cookedgroundmuttonitem` | [Pam's HarvestCraft 2 - Food Core](../entries/pams-harvestcraft-2-food-core.md) |
+| Cooked Ground Pork | `pamhc2foodcore:cookedgroundporkitem` | [Pam's HarvestCraft 2 - Food Core](../entries/pams-harvestcraft-2-food-core.md) |
+| Cooked Ground Rabbit | `pamhc2foodcore:cookedgroundrabbititem` | [Pam's HarvestCraft 2 - Food Core](../entries/pams-harvestcraft-2-food-core.md) |
+| Cooked Helmet Crab Claw | `twilightdelight:cooked_helmet_crab_claw` | [Twilight's Flavors & Delight](../entries/twilights-flavors-delight.md) |
+| Cooked Hogham Slice | `jadensnetherexpansiondelight:cooked_hogham_slice` | [Jaden's Nether Expansion Delight](../entries/jadens-nether-expansion-delight.md) |
+| Cooked Insect | `twilightdelight:cooked_insect` | [Twilight's Flavors & Delight](../entries/twilights-flavors-delight.md) |
+| Cooked Loin | `mynethersdelight:cooked_loin` | [My Nether's Delight](../entries/my-nethers-delight.md) |
+| Cooked Meef Slice | `twilightdelight:cooked_meef_slice` | [Twilight's Flavors & Delight](../entries/twilights-flavors-delight.md) |
+| Cooked Mint Chops | `neapolitan:cooked_mint_chops` | [Neapolitan](../entries/neapolitan.md) |
+| Cooked Naga Meat | `twilightdelight:cooked_naga_meat` | [Twilight's Flavors & Delight](../entries/twilights-flavors-delight.md) |
+| Cooked Naga Piece | `twilightdelight:cooked_naga_piece` | [Twilight's Flavors & Delight](../entries/twilights-flavors-delight.md) |
+| Cooked Tofabbit | `pamhc2foodextended:cookedtofabbititem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Cooked Tofacon | `pamhc2foodextended:cookedtofaconitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Cooked Tofeak | `pamhc2foodextended:cookedtofeakitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Cooked Toficken | `pamhc2foodextended:cookedtofickenitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Cooked Tofish | `pamhc2foodextended:cookedtofishitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Cooked Tofutton | `pamhc2foodextended:cookedtofuttonitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Cooked Tomahawk Smeak | `twilightdelight:cooked_tomahawk_smeak` | [Twilight's Flavors & Delight](../entries/twilights-flavors-delight.md) |
+| Cooked Tomahawk Smeaxe | `twilightdelight:cooked_tomahawk_smeaxe` | [Twilight's Flavors & Delight](../entries/twilights-flavors-delight.md) |
+| Cooked Venison Rib | `twilightdelight:cooked_venison_rib` | [Twilight's Flavors & Delight](../entries/twilights-flavors-delight.md) |
+| Cooked Wraithing Flesh | `jadensnetherexpansiondelight:cooked_wraithing_flesh` | [Jaden's Nether Expansion Delight](../entries/jadens-nether-expansion-delight.md) |
+| Cooked Wraithing Flesh Slice | `jadensnetherexpansiondelight:cooked_wraithing_flesh_slice` | [Jaden's Nether Expansion Delight](../entries/jadens-nether-expansion-delight.md) |
+| Cooked Yeti Meat | `twilightdelight:cooked_yeti_meat` | [Twilight's Flavors & Delight](../entries/twilights-flavors-delight.md) |
+| Cooked Yeti Meat Slice | `twilightdelight:cooked_yeti_meat_slice` | [Twilight's Flavors & Delight](../entries/twilights-flavors-delight.md) |
+| Cookies and Milk | `pamhc2foodcore:cookiesandmilkitem` | [Pam's HarvestCraft 2 - Food Core](../entries/pams-harvestcraft-2-food-core.md) |
+| Cooking Oil | `pamhc2foodcore:cookingoilitem` | [Pam's HarvestCraft 2 - Food Core](../entries/pams-harvestcraft-2-food-core.md) |
+| Cookout Meal | `pamhc2foodextended:cookoutmealitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Copper Berry Jelly | `twilightdelight:copper_berry_jelly` | [Twilight's Flavors & Delight](../entries/twilights-flavors-delight.md) |
+| Corn | `pamhc2crops:cornitem` | [Pam's HarvestCraft 2 - Crops](../entries/pams-harvestcraft-2-crops.md) |
+| Cornbread | `pamhc2foodextended:cornbreaditem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Cornbread | `corn_delight:cornbread` | [Corn Delight[Forge]](../entries/corn-delight.md) |
+| Cornbread Batter | `corn_delight:cornbread_batter` | [Corn Delight[Forge]](../entries/corn-delight.md) |
+| Cornbread Stuffing | `corn_delight:cornbread_stuffing` | [Corn Delight[Forge]](../entries/corn-delight.md) |
+| Corn Chips | `pamhc2foodextended:cornchipsitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Corncob | `corn_delight:corncob` | [Corn Delight[Forge]](../entries/corn-delight.md) |
+| Corn Crate | `corn_delight:corn_crate` | [Corn Delight[Forge]](../entries/corn-delight.md) |
+| Corn Crop | `corn_delight:corn_crop` | [Corn Delight[Forge]](../entries/corn-delight.md) |
+| Corn Crop | `pamhc2crops:pamcorncrop` | [Pam's HarvestCraft 2 - Crops](../entries/pams-harvestcraft-2-crops.md) |
+| Corn Dog | `pamhc2foodextended:corndogitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Corn Dog | `corn_delight:corn_dog` | [Corn Delight[Forge]](../entries/corn-delight.md) |
+| Corned Beef | `pamhc2foodextended:cornedbeefitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Corned Beef and Cabbage | `pamhc2foodextended:cornedbeefandcabbageitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Corned Beef Breakfast | `pamhc2foodextended:cornedbeefbreakfastitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Corned Beef Hash | `pamhc2foodextended:cornedbeefhashitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Cornflakes | `pamhc2foodextended:cornflakesitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Cornish Pastry | `pamhc2foodextended:cornishpastyitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Corn Kernel | `corn_delight:corn_seeds` | [Corn Delight[Forge]](../entries/corn-delight.md) |
+| Cornmeal | `pamhc2foodextended:cornmealitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Corn on the Cob | `pamhc2foodextended:cornonthecobitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Corn Popsicle | `corn_delight:corn_popsicle` | [Corn Delight[Forge]](../entries/corn-delight.md) |
+| Corn Seed | `pamhc2crops:cornseeditem` | [Pam's HarvestCraft 2 - Crops](../entries/pams-harvestcraft-2-crops.md) |
+| Corn Soup | `corn_delight:corn_soup` | [Corn Delight[Forge]](../entries/corn-delight.md) |
+| Cottage Pie | `pamhc2foodextended:cottagepieitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Cotton | `pamhc2crops:cottonitem` | [Pam's HarvestCraft 2 - Crops](../entries/pams-harvestcraft-2-crops.md) |
+| Cotton Candy | `pamhc2foodcore:cottoncandyitem` | [Pam's HarvestCraft 2 - Food Core](../entries/pams-harvestcraft-2-food-core.md) |
+| Cotton Candy Extract | `create_cola_factory:cotton_candy_extract` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Cotton Crop | `pamhc2crops:pamcottoncrop` | [Pam's HarvestCraft 2 - Crops](../entries/pams-harvestcraft-2-crops.md) |
+| Cotton Seed | `pamhc2crops:cottonseeditem` | [Pam's HarvestCraft 2 - Crops](../entries/pams-harvestcraft-2-crops.md) |
+| Couscous | `pamhc2foodextended:couscousitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Crab Claw Pasta | `twilightdelight:crab_claw_pasta` | [Twilight's Flavors & Delight](../entries/twilights-flavors-delight.md) |
+| Cracker | `pamhc2foodcore:crackeritem` | [Pam's HarvestCraft 2 - Food Core](../entries/pams-harvestcraft-2-food-core.md) |
+| Crackers and Cheese | `pamhc2foodextended:crackersandcheeseitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Crackers and Cheese | `pamhc2foodcore:crackersandcheeseitem` | [Pam's HarvestCraft 2 - Food Core](../entries/pams-harvestcraft-2-food-core.md) |
+| Cracklins | `pamhc2foodextended:cracklinsitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Cranberry | `pamhc2crops:cranberryitem` | [Pam's HarvestCraft 2 - Crops](../entries/pams-harvestcraft-2-crops.md) |
+| Cranberry Crop | `pamhc2crops:pamcranberrycrop` | [Pam's HarvestCraft 2 - Crops](../entries/pams-harvestcraft-2-crops.md) |
+| Cranberry Jelly | `pamhc2foodextended:cranberryjellyitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Cranberry Jelly Sandwich | `pamhc2foodextended:cranberryjellysandwichitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Cranberry Jelly Toast | `pamhc2foodextended:cranberryjellytoastitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Cranberry Juice | `pamhc2foodextended:cranberryjuiceitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Cranberry Pie | `pamhc2foodextended:cranberrypieitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Cranberry Sauce | `pamhc2foodextended:cranberrysauceitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Cranberry Seed | `pamhc2crops:cranberryseeditem` | [Pam's HarvestCraft 2 - Crops](../entries/pams-harvestcraft-2-crops.md) |
+| Cranberry Smoothie | `pamhc2foodextended:cranberrysmoothieitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Cranberry Yogurt | `pamhc2foodextended:cranberryyogurtitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Crate of Adzuki Beans | `neapolitan:adzuki_crate` | [Neapolitan](../entries/neapolitan.md) |
+| Crate of Amethyst Beetroot | `farmers_spell:amethyst_beetroot_crate` | [Farmer's Spell 'n Spell Book](../entries/farmers-spell.md) |
+| Crate of Bananas | `neapolitan:banana_crate` | [Neapolitan](../entries/neapolitan.md) |
+| Crate of Frost Eggs | `farmers_spell:icy_egg_crate` | [Farmer's Spell 'n Spell Book](../entries/farmers-spell.md) |
+| Crate of Goodberries | `farmers_spell:goodberry_crate` | [Farmer's Spell 'n Spell Book](../entries/farmers-spell.md) |
+| Crate of Roasted Adzuki Beans | `neapolitan:roasted_adzuki_crate` | [Neapolitan](../entries/neapolitan.md) |
+| Cream | `pamhc2foodcore:creamitem` | [Pam's HarvestCraft 2 - Food Core](../entries/pams-harvestcraft-2-food-core.md) |
+| Creamed Broccoli Soup | `pamhc2foodextended:creamedbroccolisoupitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Creamed Corn | `pamhc2foodextended:creamedcornitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Creamed Corn | `corn_delight:creamed_corn` | [Corn Delight[Forge]](../entries/corn-delight.md) |
+| Cream of Avocado Soup | `pamhc2foodextended:creamofavocadosoupitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Cream of Chicken | `pamhc2foodextended:creamofchickenitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Cream of Mushroom | `pamhc2foodextended:creamofmushroomitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Creamy Corn Drink | `corn_delight:creamy_corn_drink` | [Corn Delight[Forge]](../entries/corn-delight.md) |
+| Creamy Vanilla Extract | `create_cola_factory:creamy_vanilla_extract` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Crimson Fungus Colony | `mynethersdelight:crimson_fungus_colony` | [My Nether's Delight](../entries/my-nethers-delight.md) |
+| Crimson Planter | `agritechevolved:basic_crimson_planter` | [Agritech: Evolved (ATE)](../entries/agritech-evolved.md) |
+| Crimson Stroganoff | `mynethersdelight:crimson_stroganoff` | [My Nether's Delight](../entries/my-nethers-delight.md) |
+| Crimson Tofu | `farmers_spell:blood_tofu` | [Farmer's Spell 'n Spell Book](../entries/farmers-spell.md) |
+| Crisp Rice Puff Bars | `pamhc2foodextended:crispyricepuffbarsitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Crispy Rice Puff Cereal | `pamhc2foodextended:crispyricepuffcerealitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Croissant | `pamhc2foodextended:croissantitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Crude Biomass | `agritechevolved:crude_biomass` | [Agritech: Evolved (ATE)](../entries/agritech-evolved.md) |
+| Cucumber | `pamhc2crops:cucumberitem` | [Pam's HarvestCraft 2 - Crops](../entries/pams-harvestcraft-2-crops.md) |
+| Cucumber Crop | `pamhc2crops:pamcucumbercrop` | [Pam's HarvestCraft 2 - Crops](../entries/pams-harvestcraft-2-crops.md) |
+| Cucumber Sandwich | `pamhc2foodextended:cucumbersandwichitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Cucumber Seed | `pamhc2crops:cucumberseeditem` | [Pam's HarvestCraft 2 - Crops](../entries/pams-harvestcraft-2-crops.md) |
+| Cumin Powder | `barbequesdelight:cumin_powder` | [Barbeque's Delight [Forge/NeoForge]](../entries/barbeques-delight.md) |
+| Curry | `pamhc2foodextended:curryitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Curry Powder | `pamhc2foodextended:currypowderitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Curse of Poaching | `mynethersdelight:poaching` | [My Nether's Delight](../entries/my-nethers-delight.md) |
+| Custard | `pamhc2foodextended:custarditem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Cutting Board | `pamhc2foodcore:cuttingboarditem` | [Pam's HarvestCraft 2 - Food Core](../entries/pams-harvestcraft-2-food-core.md) |
+| Cyan Aurora Candle Cake | `twilightdelight:cyan_aurora_candle_cake` | [Twilight's Flavors & Delight](../entries/twilights-flavors-delight.md) |
+| Cyan Glacier Candle Cake | `twilightdelight:cyan_glacier_candle_cake` | [Twilight's Flavors & Delight](../entries/twilights-flavors-delight.md) |
+| Cyan Phytochemical Candle Cake | `twilightdelight:cyan_phytochemical_candle_cake` | [Twilight's Flavors & Delight](../entries/twilights-flavors-delight.md) |
+| Cyan Terracotta Planter | `agritechevolved:cyan_terracotta_planter` | [Agritech: Evolved (ATE)](../entries/agritech-evolved.md) |
+| Cyan Torchberry Candle Cake | `twilightdelight:cyan_torchberry_candle_cake` | [Twilight's Flavors & Delight](../entries/twilights-flavors-delight.md) |
+| Damper | `pamhc2foodextended:damperitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Damselfish | `sealife:damselfish` | [Sea Life](../entries/sea-life.md) |
+| Damselfish Spawn Egg | `sealife:damselfish_spawn_egg` | [Sea Life](../entries/sea-life.md) |
+| Dandelion Tea | `pamhc2foodextended:dandelionteaitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Dango | `pamhc2foodextended:dangoitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Dark Cabinet | `twilightdelight:dark_cabinet` | [Twilight's Flavors & Delight](../entries/twilights-flavors-delight.md) |
+| Dark Oak Planter | `agritechevolved:basic_dark_oak_planter` | [Agritech: Evolved (ATE)](../entries/agritech-evolved.md) |
+| Date | `pamhc2trees:dateitem` | [Pam's HarvestCraft 2 - Trees](../entries/pams-harvestcraft-2-trees.md) |
+| Date Fruit | `pamhc2trees:pamdate` | [Pam's HarvestCraft 2 - Trees](../entries/pams-harvestcraft-2-trees.md) |
+| Date Jelly | `pamhc2foodextended:datejellyitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Date Jelly Sandwich | `pamhc2foodextended:datejellysandwichitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Date Jelly Toast | `pamhc2foodextended:datejellytoastitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Date Juice | `pamhc2foodextended:datejuiceitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Date Pie | `pamhc2foodextended:datepieitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Date Sapling | `pamhc2trees:date_sapling` | [Pam's HarvestCraft 2 - Trees](../entries/pams-harvestcraft-2-trees.md) |
+| Date Smoothie | `pamhc2foodextended:datesmoothieitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Date Yogurt | `pamhc2foodextended:dateyogurtitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Deadbug Stick | `twilightdelight:deadbug_stick` | [Twilight's Flavors & Delight](../entries/twilights-flavors-delight.md) |
+| Delicious In Maze | `twilightdelight:delicious_in_maze` | [Twilight's Flavors & Delight](../entries/twilights-flavors-delight.md) |
+| Delighted Meal | `pamhc2foodextended:delightedmealitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Deluxe Cheeseburger | `pamhc2foodextended:deluxecheeseburgeritem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Deluxe Chicken Curry | `pamhc2foodextended:deluxechickencurryitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Deluxe Nachoes | `pamhc2foodextended:deluxenachoesitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Deviled Egg | `mynethersdelight:deviled_egg` | [My Nether's Delight](../entries/my-nethers-delight.md) |
+| Deviled Egg | `pamhc2foodextended:deviledeggitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Dhal | `pamhc2foodextended:dhalitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Dimsum | `pamhc2foodextended:dimsumitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Dough | `pamhc2foodcore:doughitem` | [Pam's HarvestCraft 2 - Food Core](../entries/pams-harvestcraft-2-food-core.md) |
+| Dragon Extract | `create_cola_factory:dragon_extract` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Dragonfruit | `pamhc2trees:dragonfruititem` | [Pam's HarvestCraft 2 - Trees](../entries/pams-harvestcraft-2-trees.md) |
+| Dragonfruit Fruit | `pamhc2trees:pamdragonfruit` | [Pam's HarvestCraft 2 - Trees](../entries/pams-harvestcraft-2-trees.md) |
+| Dragonfruit Jelly | `pamhc2foodextended:dragonfruitjellyitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Dragonfruit Jelly Sandwich | `pamhc2foodextended:dragonfruitjellysandwichitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Dragonfruit Jelly Toast | `pamhc2foodextended:dragonfruitjellytoastitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Dragonfruit Juice | `pamhc2foodextended:dragonfruitjuiceitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Dragonfruit Pie | `pamhc2foodextended:dragonfruitpieitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Dragonfruit Sapling | `pamhc2trees:dragonfruit_sapling` | [Pam's HarvestCraft 2 - Trees](../entries/pams-harvestcraft-2-trees.md) |
+| Dragonfruit Smoothie | `pamhc2foodextended:dragonfruitsmoothieitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Dragonfruit Yogurt | `pamhc2foodextended:dragonfruityogurtitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Dragon-Skin Aspic | `farmers_spell:dragonskin_aspic` | [Farmer's Spell 'n Spell Book](../entries/farmers-spell.md) |
+| Dragon-Skin Blackhole Pizza | `farmers_spell:dragon_pizza` | [Farmer's Spell 'n Spell Book](../entries/farmers-spell.md) |
+| Dried Banana | `neapolitan:dried_banana` | [Neapolitan](../entries/neapolitan.md) |
+| Dried Ghast with Milk | `mynethersdelight:dried_ghast_with_milk` | [My Nether's Delight](../entries/my-nethers-delight.md) |
+| Dried Soup | `pamhc2foodextended:driedsoupitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Dried Vanilla Pod Block | `neapolitan:dried_vanilla_pod_block` | [Neapolitan](../entries/neapolitan.md) |
+| Dried Vanilla Pods | `neapolitan:dried_vanilla_pods` | [Neapolitan](../entries/neapolitan.md) |
+| Durian | `pamhc2trees:durianitem` | [Pam's HarvestCraft 2 - Trees](../entries/pams-harvestcraft-2-trees.md) |
+| Durian Fruit | `pamhc2trees:pamdurian` | [Pam's HarvestCraft 2 - Trees](../entries/pams-harvestcraft-2-trees.md) |
+| Durian Jelly | `pamhc2foodextended:durianjellyitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Durian Jelly Sandwich | `pamhc2foodextended:durianjellysandwichitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Durian Jelly Toast | `pamhc2foodextended:durianjellytoastitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Durian Juice | `pamhc2foodextended:durianjuiceitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Durian Pie | `pamhc2foodextended:durianpieitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Durian Sapling | `pamhc2trees:durian_sapling` | [Pam's HarvestCraft 2 - Trees](../entries/pams-harvestcraft-2-trees.md) |
+| Durian Smoothie | `pamhc2foodextended:duriansmoothieitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Durian Yogurt | `pamhc2foodextended:durianyogurtitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Duskberry Jelly | `twilightdelight:duskberry_jelly` | [Twilight's Flavors & Delight](../entries/twilights-flavors-delight.md) |
+| Earl Grey Tea | `pamhc2foodextended:earlgreyteaitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Ecto Ingot | `jadensnetherexpansiondelight:ecto_ingot` | [Jaden's Nether Expansion Delight](../entries/jadens-nether-expansion-delight.md) |
+| Ecto Knife | `jadensnetherexpansiondelight:ecto_knife` | [Jaden's Nether Expansion Delight](../entries/jadens-nether-expansion-delight.md) |
+| Eden Baked Apple | `farmers_spell:eden_baked_apple` | [Farmer's Spell 'n Spell Book](../entries/farmers-spell.md) |
+| Edible Root | `pamhc2foodextended:ediblerootitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Eggnog | `pamhc2foodextended:eggnogitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Eggplant | `pamhc2crops:eggplantitem` | [Pam's HarvestCraft 2 - Crops](../entries/pams-harvestcraft-2-crops.md) |
+| Eggplant Crop | `pamhc2crops:pameggplantcrop` | [Pam's HarvestCraft 2 - Crops](../entries/pams-harvestcraft-2-crops.md) |
+| Eggplant Parm | `pamhc2foodextended:eggplantparmitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Eggplant Seed | `pamhc2crops:eggplantseeditem` | [Pam's HarvestCraft 2 - Crops](../entries/pams-harvestcraft-2-crops.md) |
+| Eggroll | `pamhc2foodextended:eggrollitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Egg Salad | `pamhc2foodextended:eggsaladitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Eggs Benedict | `pamhc2foodextended:eggsbenedictitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Egg Soup | `mynethersdelight:egg_soup` | [My Nether's Delight](../entries/my-nethers-delight.md) |
+| Egg Tart | `pamhc2foodextended:eggtartitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Elderberry | `pamhc2crops:elderberryitem` | [Pam's HarvestCraft 2 - Crops](../entries/pams-harvestcraft-2-crops.md) |
+| Elderberry Crop | `pamhc2crops:pamelderberrycrop` | [Pam's HarvestCraft 2 - Crops](../entries/pams-harvestcraft-2-crops.md) |
+| Elderberry Jelly | `pamhc2foodextended:elderberryjellyitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Elderberry Jelly Sandwich | `pamhc2foodextended:elderberryjellysandwichitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Elderberry Jelly Toast | `pamhc2foodextended:elderberryjellytoastitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Elderberry Juice | `pamhc2foodextended:elderberryjuiceitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Elderberry Pie | `pamhc2foodextended:elderberrypieitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Elderberry Seed | `pamhc2crops:elderberryseeditem` | [Pam's HarvestCraft 2 - Crops](../entries/pams-harvestcraft-2-crops.md) |
+| Elderberry Smoothie | `pamhc2foodextended:elderberrysmoothieitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Elderberry Yogurt | `pamhc2foodextended:elderberryyogurtitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Electric Ray | `sealife:electric_ray` | [Sea Life](../entries/sea-life.md) |
+| Electric Ray Spawn Egg | `sealife:electric_ray_spawn_egg` | [Sea Life](../entries/sea-life.md) |
+| Empty Can | `sealife:empty_can` | [Sea Life](../entries/sea-life.md) |
+| Enchanted Golden Egg | `mynethersdelight:enchanted_golden_egg` | [My Nether's Delight](../entries/my-nethers-delight.md) |
+| Enchanter's Knife | `arsdelight:enchanters_knife` | [Ars Nouveau's Flavors & Delight](../entries/ars-nouveaus-flavors-delight.md) |
+| Enchilada | `pamhc2foodextended:enchiladaitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Energy Drink | `pamhc2foodextended:energydrinkitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| entity.mynethersdelight.strider_rock | `mynethersdelight:strider_rock` | [My Nether's Delight](../entries/my-nethers-delight.md) |
+| Epic Bacon | `pamhc2foodcore:epicbaconitem` | [Pam's HarvestCraft 2 - Food Core](../entries/pams-harvestcraft-2-food-core.md) |
+| Epic BLT | `pamhc2foodextended:epicbltitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Essence Berry Jelly | `twilightdelight:essence_berry_jelly` | [Twilight's Flavors & Delight](../entries/twilights-flavors-delight.md) |
 | Eternal Steak | `artifacts:eternal_steak` | [Artifacts](../entries/artifacts.md) |
+| Etonmess | `pamhc2foodextended:etonmessitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Evasion Latte | `farmers_spell:evasion_milk` | [Farmer's Spell 'n Spell Book](../entries/farmers-spell.md) |
 | Everlasting Beef | `artifacts:everlasting_beef` | [Artifacts](../entries/artifacts.md) |
+| Exotic Mango Extract | `create_cola_factory:exotic_mango_extract` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Experiment 110 | `twilightdelight:experiment_110` | [Twilight's Flavors & Delight](../entries/twilights-flavors-delight.md) |
+| Experiment 113 | `twilightdelight:experiment_113` | [Twilight's Flavors & Delight](../entries/twilights-flavors-delight.md) |
+| Expresso | `pamhc2foodextended:espressoitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Fairy Bread | `pamhc2foodextended:fairybreaditem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Fajita Burrito | `pamhc2foodextended:fajitaburritoitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Fertilizer Spreader | `agritechevolved:fertilizer_spreader` | [Agritech: Evolved (ATE)](../entries/agritech-evolved.md) |
+| Festival Bread | `pamhc2foodextended:festivalbreaditem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Fiddlehead Clump | `twilightdelight:fiddlehead_clump` | [Twilight's Flavors & Delight](../entries/twilights-flavors-delight.md) |
+| Fiddlehead Clump Upper | `twilightdelight:fiddlehead_clump_upper` | [Twilight's Flavors & Delight](../entries/twilights-flavors-delight.md) |
+| Fiery Blood Curd | `twilightdelight:fiery_blood_curd` | [Twilight's Flavors & Delight](../entries/twilights-flavors-delight.md) |
+| Fiery Cooking Pot | `twilightdelight:fiery_cooking_pot` | [Twilight's Flavors & Delight](../entries/twilights-flavors-delight.md) |
+| Fiery Knife | `twilightdelight:fiery_knife` | [Twilight's Flavors & Delight](../entries/twilights-flavors-delight.md) |
+| Fiery Snakes Block | `twilightdelight:fiery_snakes_block` | [Twilight's Flavors & Delight](../entries/twilights-flavors-delight.md) |
+| Fiesta Corn Salad | `pamhc2foodextended:fiestacornsaladitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Fig | `pamhc2trees:figitem` | [Pam's HarvestCraft 2 - Trees](../entries/pams-harvestcraft-2-trees.md) |
+| Fig Bar | `pamhc2foodextended:figbaritem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Fig Fruit | `pamhc2trees:pamfig` | [Pam's HarvestCraft 2 - Trees](../entries/pams-harvestcraft-2-trees.md) |
+| Fig Jelly | `pamhc2foodextended:figjellyitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Fig Jelly Sandwich | `pamhc2foodextended:figjellysandwichitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Fig Jelly Toast | `pamhc2foodextended:figjellytoastitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Fig Juice | `pamhc2foodextended:figjuiceitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Fig Pie | `pamhc2foodextended:figpieitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Fig Sapling | `pamhc2trees:fig_sapling` | [Pam's HarvestCraft 2 - Trees](../entries/pams-harvestcraft-2-trees.md) |
+| Fig Smoothie | `pamhc2foodextended:figsmoothieitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Fig Yogurt | `pamhc2foodextended:figyogurtitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Fire Range | `twilightdelight:fire_range` | [Twilight's Flavors & Delight](../entries/twilights-flavors-delight.md) |
+| Firm Tofu | `pamhc2foodextended:firmtofuitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Fish and Chips | `pamhc2foodcore:fishandchipsitem` | [Pam's HarvestCraft 2 - Food Core](../entries/pams-harvestcraft-2-food-core.md) |
+| Fish Bones | `sealife:fish_bones` | [Sea Life](../entries/sea-life.md) |
+| Fish Cakes | `pamhc2foodextended:fishcakesitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Fish Dinner | `pamhc2foodextended:fishdinneritem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Fish Fingers | `sealife:fish_fingers` | [Sea Life](../entries/sea-life.md) |
+| Fish Fingers and Custard | `pamhc2foodextended:fishfingersandcustarditem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Fish Fossil | `sealife:fish_fossil` | [Sea Life](../entries/sea-life.md) |
+| Fishing Net | `create_integrated_farming:fishing_net` | [Create: Integrated Farming](../entries/create-integrated-farming.md) |
+| Fish Jerky | `pamhc2foodcore:fishjerkyitem` | [Pam's HarvestCraft 2 - Food Core](../entries/pams-harvestcraft-2-food-core.md) |
+| Fish Lettuce Wrap | `pamhc2foodextended:fishlettucewrapitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Fish Noodle Soup | `pamhc2foodcore:fishnoodlesoupitem` | [Pam's HarvestCraft 2 - Food Core](../entries/pams-harvestcraft-2-food-core.md) |
+| Fish Pot Pie | `pamhc2foodcore:fishpotpieitem` | [Pam's HarvestCraft 2 - Food Core](../entries/pams-harvestcraft-2-food-core.md) |
+| Fish Stew | `sealife:fish_stew` | [Sea Life](../entries/sea-life.md) |
+| Fish Sticks | `pamhc2foodcore:fishsticksitem` | [Pam's HarvestCraft 2 - Food Core](../entries/pams-harvestcraft-2-food-core.md) |
+| Fish Taco | `pamhc2foodextended:fishtacoitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Fish Trap | `sealife:fish_trap` | [Sea Life](../entries/sea-life.md) |
+| Five Spice | `pamhc2foodextended:fivespiceitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Flashing Bark | `arsdelight:flashing_bark` | [Ars Nouveau's Flavors & Delight](../entries/ars-nouveaus-flavors-delight.md) |
+| Flashpine | `ars_elemental:flashpine_pod` | [Ars Elemental](../entries/ars-elemental.md) |
+| Flashpine Crate | `arsdelight:flashpine_crate` | [Ars Nouveau's Flavors & Delight](../entries/ars-nouveaus-flavors-delight.md) |
+| Flashpine Hornbeer | `arsdelight:flashpine_hornbeer` | [Ars Nouveau's Flavors & Delight](../entries/ars-nouveaus-flavors-delight.md) |
+| Flashpine Jelly | `arsdelight:flashpine_jelly` | [Ars Nouveau's Flavors & Delight](../entries/ars-nouveaus-flavors-delight.md) |
+| Flashpine Pie | `arsdelight:flashpine_pie` | [Ars Nouveau's Flavors & Delight](../entries/ars-nouveaus-flavors-delight.md) |
+| Flashpine Pie Slice | `arsdelight:flashpine_pie_slice` | [Ars Nouveau's Flavors & Delight](../entries/ars-nouveaus-flavors-delight.md) |
+| Flashpine Tea | `arsdelight:flashpine_tea` | [Ars Nouveau's Flavors & Delight](../entries/ars-nouveaus-flavors-delight.md) |
+| Flat Vex Cola | `create_cola_factory:flat_coca_cola` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Flat Vex Cola Axo | `create_cola_factory:flat_axo_cola` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Flat Vex Cola Axo Bucket | `create_cola_factory:flat_axo_cola_bucket` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Flat Vex Cola Blueberry | `create_cola_factory:flat_blueberry_cola` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Flat Vex Cola Blueberry Bucket | `create_cola_factory:flat_blueberry_cola_bucket` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Flat Vex Cola Bucket | `create_cola_factory:flat_coca_cola_bucket` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Flat Vex Cola Cherry | `create_cola_factory:flat_cherry_cola` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Flat Vex Cola Cherry Bucket | `create_cola_factory:flat_cherry_cola_bucket` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Flat Vex Cola Cherry Vanilla | `create_cola_factory:flat_cherry_vanilla_cola` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Flat Vex Cola Cherry Vanilla Bucket | `create_cola_factory:flat_cherry_vanilla_cola_bucket` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Flat Vex Cola Cherry Vanilla Zero | `create_cola_factory:flat_cherry_vanilla_cola_zero` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Flat Vex Cola Cherry Vanilla Zero Bucket | `create_cola_factory:flat_cherry_vanilla_cola_zero_bucket` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Flat Vex Cola Cherry Zero | `create_cola_factory:flat_cherry_cola_zero` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Flat Vex Cola Cherry Zero Bucket | `create_cola_factory:flat_cherry_cola_zero_bucket` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Flat Vex Cola Cinnamon | `create_cola_factory:flat_cinnamon_cola` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Flat Vex Cola Cinnamon Bucket | `create_cola_factory:flat_cinnamon_cola_bucket` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Flat Vex Cola Cinnamon Zero | `create_cola_factory:flat_cinnamon_cola_zero` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Flat Vex Cola Cinnamon Zero Bucket | `create_cola_factory:flat_cinnamon_cola_zero_bucket` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Flat Vex Cola Coffee | `create_cola_factory:flat_coffee_cola` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Flat Vex Cola Coffee Bucket | `create_cola_factory:flat_coffee_cola_bucket` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Flat Vex Cola Coffee Zero | `create_cola_factory:flat_coffee_cola_zero` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Flat Vex Cola Coffee Zero Bucket | `create_cola_factory:flat_coffee_cola_zero_bucket` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Flat Vex Cola Cotton Candy | `create_cola_factory:flat_cotton_candy_cola` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Flat Vex Cola Cotton Candy Bucket | `create_cola_factory:flat_cotton_candy_cola_bucket` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Flat Vex Cola Creamy Vanilla | `create_cola_factory:flat_creamy_vanilla_cola` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Flat Vex Cola Creamy Vanilla Bucket | `create_cola_factory:flat_creamy_vanilla_cola_bucket` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Flat Vex Cola Creamy Vanilla Zero | `create_cola_factory:flat_creamy_vanilla_cola_zero` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Flat Vex Cola Creamy Vanilla Zero Bucket | `create_cola_factory:flat_creamy_vanilla_cola_zero_bucket` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Flat Vex Cola Dragon | `create_cola_factory:flat_dragon_cola` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Flat Vex Cola Dragon Bucket | `create_cola_factory:flat_dragon_cola_bucket` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Flat Vex Cola Exotic Mango | `create_cola_factory:flat_exotic_mango_cola` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Flat Vex Cola Exotic Mango Bucket | `create_cola_factory:flat_exotic_mango_cola_bucket` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Flat Vex Cola Exotic Mango Zero | `create_cola_factory:flat_exotic_mango_cola_zero` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Flat Vex Cola Exotic Mango Zero Bucket | `create_cola_factory:flat_exotic_mango_cola_zero_bucket` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Flat Vex Cola Georgia Peach | `create_cola_factory:flat_georgia_peach_cola` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Flat Vex Cola Georgia Peach Bucket | `create_cola_factory:flat_georgia_peach_cola_bucket` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Flat Vex Cola Georgia Peach Zero | `create_cola_factory:flat_georgia_peach_cola_zero` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Flat Vex Cola Georgia Peach Zero Bucket | `create_cola_factory:flat_georgia_peach_cola_zero_bucket` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Flat Vex Cola Inca Kola | `create_cola_factory:flat_inca_cola` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Flat Vex Cola Inca Kola Bucket | `create_cola_factory:flat_inca_cola_bucket` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Flat Vex Cola Inca Kola Zero | `create_cola_factory:flat_inca_cola_zero` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Flat Vex Cola Inca Kola Zero Bucket | `create_cola_factory:flat_inca_cola_zero_bucket` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Flat Vex Cola Lemon | `create_cola_factory:flat_lemon_cola` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Flat Vex Cola Lemon Bucket | `create_cola_factory:flat_lemon_cola_bucket` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Flat Vex Cola Lemon Zero | `create_cola_factory:flat_lemon_cola_zero` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Flat Vex Cola Lemon Zero Bucket | `create_cola_factory:flat_lemon_cola_zero_bucket` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Flat Vex Cola Lime | `create_cola_factory:flat_lime_cola` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Flat Vex Cola Lime Bucket | `create_cola_factory:flat_lime_cola_bucket` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Flat Vex Cola Lime Zero | `create_cola_factory:flat_lime_cola_zero` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Flat Vex Cola Lime Zero Bucket | `create_cola_factory:flat_lime_cola_zero_bucket` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Flat Vex Cola Orange Cream | `create_cola_factory:flat_orange_cream_cola` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Flat Vex Cola Orange Cream Bucket | `create_cola_factory:flat_orange_cream_cola_bucket` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Flat Vex Cola Orange Cream Zero | `create_cola_factory:flat_orange_cream_cola_zero` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Flat Vex Cola Orange Cream Zero Bucket | `create_cola_factory:flat_orange_cream_cola_zero_bucket` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Flat Vex Cola Orange Vanilla | `create_cola_factory:flat_orange_vanilla_cola` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Flat Vex Cola Orange Vanilla Bucket | `create_cola_factory:flat_orange_vanilla_cola_bucket` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Flat Vex Cola Orange Vanilla Zero | `create_cola_factory:flat_orange_vanilla_cola_zero` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Flat Vex Cola Orange Vanilla Zero Bucket | `create_cola_factory:flat_orange_vanilla_cola_zero_bucket` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Flat Vex Cola Oreo | `create_cola_factory:flat_oreo_cola` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Flat Vex Cola Oreo Bucket | `create_cola_factory:flat_oreo_cola_bucket` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Flat Vex Cola Oreo Zero | `create_cola_factory:flat_oreo_cola_zero` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Flat Vex Cola Oreo Zero Bucket | `create_cola_factory:flat_oreo_cola_zero_bucket` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Flat Vex Cola Pineapple | `create_cola_factory:flat_pineapple_cola` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Flat Vex Cola Pineapple Bucket | `create_cola_factory:flat_pineapple_cola_bucket` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Flat Vex Cola Ramen | `create_cola_factory:flat_ramen_cola` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Flat Vex Cola Ramen Bucket | `create_cola_factory:flat_ramen_cola_bucket` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Flat Vex Cola Raspberry | `create_cola_factory:flat_raspberry_cola` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Flat Vex Cola Raspberry Bucket | `create_cola_factory:flat_raspberry_cola_bucket` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Flat Vex Cola Raspberry Zero | `create_cola_factory:flat_raspberry_cola_zero` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Flat Vex Cola Raspberry Zero Bucket | `create_cola_factory:flat_raspberry_cola_zero_bucket` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Flat Vex Cola Spiced | `create_cola_factory:flat_spiced_cola` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Flat Vex Cola Spiced Bucket | `create_cola_factory:flat_spiced_cola_bucket` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Flat Vex Cola Spiced Zero | `create_cola_factory:flat_spiced_cola_zero` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Flat Vex Cola Spiced Zero Bucket | `create_cola_factory:flat_spiced_cola_zero_bucket` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Flat Vex Cola Strawberry | `create_cola_factory:flat_strawberry_cola` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Flat Vex Cola Strawberry Bucket | `create_cola_factory:flat_strawberry_cola_bucket` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Flat Vex Cola Strawberry Zero | `create_cola_factory:flat_strawberry_cola_zero` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Flat Vex Cola Strawberry Zero Bucket | `create_cola_factory:flat_strawberry_cola_zero_bucket` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Flat Vex Cola Vanilla | `create_cola_factory:flat_vanilla_cola` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Flat Vex Cola Vanilla Bucket | `create_cola_factory:flat_vanilla_cola_bucket` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Flat Vex Cola Vanilla Zero | `create_cola_factory:flat_vanilla_cola_zero` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Flat Vex Cola Vanilla Zero Bucket | `create_cola_factory:flat_vanilla_cola_zero_bucket` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Flat Vex Cola Watermelon | `create_cola_factory:flat_watermelon_cola` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Flat Vex Cola Watermelon Bucket | `create_cola_factory:flat_watermelon_cola_bucket` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Flat Vex Cola Winsome | `create_cola_factory:flat_winsome_cola` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Flat Vex Cola Winsome Bucket | `create_cola_factory:flat_winsome_cola_bucket` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Flat Vex Cola Zero | `create_cola_factory:flat_coca_cola_zero` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Flat Vex Cola Zero Bucket | `create_cola_factory:flat_coca_cola_zero_bucket` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Flax | `pamhc2crops:flaxitem` | [Pam's HarvestCraft 2 - Crops](../entries/pams-harvestcraft-2-crops.md) |
+| Flax Crop | `pamhc2crops:pamflaxcrop` | [Pam's HarvestCraft 2 - Crops](../entries/pams-harvestcraft-2-crops.md) |
+| Flax Seed | `pamhc2crops:flaxseeditem` | [Pam's HarvestCraft 2 - Crops](../entries/pams-harvestcraft-2-crops.md) |
+| Flour | `pamhc2foodcore:flouritem` | [Pam's HarvestCraft 2 - Food Core](../entries/pams-harvestcraft-2-food-core.md) |
+| Flourishing | `arsdelight:flourishing` | [Ars Nouveau's Flavors & Delight](../entries/ars-nouveaus-flavors-delight.md) |
+| Flourishing Bark | `arsdelight:flourishing_bark` | [Ars Nouveau's Flavors & Delight](../entries/ars-nouveaus-flavors-delight.md) |
+| Food Book | `solcarrot:food_book` | [Spice of Life: Carrot Edition](../entries/spice-of-life-carrot-edition.md) |
+| Foodgeist Cheese | `farmers_spell:foodgeist_cheese` | [Farmer's Spell 'n Spell Book](../entries/farmers-spell.md) |
+| Footlong | `pamhc2foodextended:footlongitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Fortune Cookie | `pamhc2foodextended:fortunecookieitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Fragile Snowflake | `twilightdelight:fragile_snowflake` | [Twilight's Flavors & Delight](../entries/twilights-flavors-delight.md) |
+| Freezing Spell | `arsdelight:freezing_spell` | [Ars Nouveau's Flavors & Delight](../entries/ars-nouveaus-flavors-delight.md) |
+| French Toast | `pamhc2foodextended:frenchtoastitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Fresh Milk | `pamhc2foodcore:freshmilkitem` | [Pam's HarvestCraft 2 - Food Core](../entries/pams-harvestcraft-2-food-core.md) |
+| Fresh Water | `pamhc2foodcore:freshwateritem` | [Pam's HarvestCraft 2 - Food Core](../entries/pams-harvestcraft-2-food-core.md) |
+| Fried Bologna Sandwich | `pamhc2foodextended:friedbolognasandwichitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Fried Chicken | `pamhc2foodcore:friedchickenitem` | [Pam's HarvestCraft 2 - Food Core](../entries/pams-harvestcraft-2-food-core.md) |
+| Fried Egg | `pamhc2foodcore:friedeggitem` | [Pam's HarvestCraft 2 - Food Core](../entries/pams-harvestcraft-2-food-core.md) |
+| Fried Feast | `pamhc2foodextended:friedfeastitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Fried Green Tomatoes | `pamhc2foodextended:friedgreentomatoesitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Fried Hoglin Chop | `mynethersdelight:fried_hoglin_chop` | [My Nether's Delight](../entries/my-nethers-delight.md) |
+| Fried Hydra Chop | `twilightdelight:fried_hydra_chop` | [Twilight's Flavors & Delight](../entries/twilights-flavors-delight.md) |
+| Fried Insect | `twilightdelight:fried_insect` | [Twilight's Flavors & Delight](../entries/twilights-flavors-delight.md) |
+| Fried Onions | `pamhc2foodextended:friedonionsitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Fried Pecan Okra | `pamhc2foodextended:friedpecanokraitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Fried Rice | `pamhc2foodextended:friedriceitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Fries | `pamhc2foodcore:friesitem` | [Pam's HarvestCraft 2 - Food Core](../entries/pams-harvestcraft-2-food-core.md) |
+| Fries Ghasta | `mynethersdelight:fries_ghasta` | [My Nether's Delight](../entries/my-nethers-delight.md) |
+| Frond Thatch | `neapolitan:frond_thatch` | [Neapolitan](../entries/neapolitan.md) |
+| Frond Thatch Slab | `neapolitan:frond_thatch_slab` | [Neapolitan](../entries/neapolitan.md) |
+| Frond Thatch Stairs | `neapolitan:frond_thatch_stairs` | [Neapolitan](../entries/neapolitan.md) |
+| Frostaya Crate | `arsdelight:frostaya_crate` | [Ars Nouveau's Flavors & Delight](../entries/ars-nouveaus-flavors-delight.md) |
+| Frostaya Hornbeer | `arsdelight:frostaya_hornbeer` | [Ars Nouveau's Flavors & Delight](../entries/ars-nouveaus-flavors-delight.md) |
+| Frostaya Jelly | `arsdelight:frostaya_jelly` | [Ars Nouveau's Flavors & Delight](../entries/ars-nouveaus-flavors-delight.md) |
+| Frostaya Mutton | `arsdelight:frostaya_mutton` | [Ars Nouveau's Flavors & Delight](../entries/ars-nouveaus-flavors-delight.md) |
+| Frostaya Pie | `arsdelight:frostaya_pie` | [Ars Nouveau's Flavors & Delight](../entries/ars-nouveaus-flavors-delight.md) |
+| Frostaya Pie Slice | `arsdelight:frostaya_pie_slice` | [Ars Nouveau's Flavors & Delight](../entries/ars-nouveaus-flavors-delight.md) |
+| Frostaya Tea | `arsdelight:frostaya_tea` | [Ars Nouveau's Flavors & Delight](../entries/ars-nouveaus-flavors-delight.md) |
+| Frosted Donut | `pamhc2foodextended:frosteddonutitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Frosted Tamago Sushi | `farmers_spell:frosted_tamago_sushi` | [Farmer's Spell 'n Spell Book](../entries/farmers-spell.md) |
+| Frost Egg | `farmers_spell:icy_egg` | [Farmer's Spell 'n Spell Book](../entries/farmers-spell.md) |
+| Frost Egg Bush | `farmers_spell:ice_egg_bush` | [Farmer's Spell 'n Spell Book](../entries/farmers-spell.md) |
+| Frost Garden | `pamhc2crops:frostgarden` | [Pam's HarvestCraft 2 - Crops](../entries/pams-harvestcraft-2-crops.md) |
+| Frost Ice Cream Bucket | `farmers_spell:frosted_ice_cream_bucket` | [Farmer's Spell 'n Spell Book](../entries/farmers-spell.md) |
+| Frost Shaved Ice Cup | `farmers_spell:frosted_shaved_ice` | [Farmer's Spell 'n Spell Book](../entries/farmers-spell.md) |
+| Frozen Range | `twilightdelight:frozen_range` | [Twilight's Flavors & Delight](../entries/twilights-flavors-delight.md) |
+| Fruitcake | `pamhc2foodextended:fruitcakeitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Fruit Cream Festival Bread | `pamhc2foodextended:fruitcreamfestivalbreaditem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Fruit Punch | `pamhc2foodcore:fruitpunchitem` | [Pam's HarvestCraft 2 - Food Core](../entries/pams-harvestcraft-2-food-core.md) |
+| Fruit Salad | `pamhc2foodcore:fruitsaladitem` | [Pam's HarvestCraft 2 - Food Core](../entries/pams-harvestcraft-2-food-core.md) |
+| Fudgesicle | `pamhc2foodcore:fudgesicleitem` | [Pam's HarvestCraft 2 - Food Core](../entries/pams-harvestcraft-2-food-core.md) |
+| Full Vex Cola Axo Can | `create_cola_factory:full_axo_cola_can` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Full Vex Cola Axo Glass Bottle | `create_cola_factory:full_axo_cola_glass_bottle` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Full Vex Cola Blueberry Can | `create_cola_factory:full_blueberry_cola_can` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Full Vex Cola Blueberry Glass Bottle | `create_cola_factory:full_blueberry_cola_glass_bottle` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Full Vex Cola Can | `create_cola_factory:full_coca_cola_can` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Full Vex Cola Cherry Can | `create_cola_factory:full_cherry_cola_can` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Full Vex Cola Cherry Glass Bottle | `create_cola_factory:full_cherry_cola_glass_bottle` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Full Vex Cola Cherry Vanilla Can | `create_cola_factory:full_cherry_vanilla_cola_can` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Full Vex Cola Cherry Vanilla Glass Bottle | `create_cola_factory:full_cherry_vanilla_cola_glass_bottle` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Full Vex Cola Cherry Vanilla Zero Can | `create_cola_factory:full_cherry_vanilla_cola_zero_can` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Full Vex Cola Cherry Vanilla Zero Glass Bottle | `create_cola_factory:full_cherry_vanilla_cola_zero_glass_bottle` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Full Vex Cola Cherry Zero Can | `create_cola_factory:full_cherry_cola_zero_can` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Full Vex Cola Cherry Zero Glass Bottle | `create_cola_factory:full_cherry_cola_zero_glass_bottle` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Full Vex Cola Cinnamon Can | `create_cola_factory:full_cinnamon_cola_can` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Full Vex Cola Cinnamon Glass Bottle | `create_cola_factory:full_cinnamon_cola_glass_bottle` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Full Vex Cola Cinnamon Zero Can | `create_cola_factory:full_cinnamon_cola_zero_can` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Full Vex Cola Cinnamon Zero Glass Bottle | `create_cola_factory:full_cinnamon_cola_zero_glass_bottle` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Full Vex Cola Coffee Can | `create_cola_factory:full_coffee_cola_can` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Full Vex Cola Coffee Glass Bottle | `create_cola_factory:full_coffee_cola_glass_bottle` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Full Vex Cola Coffee Zero Can | `create_cola_factory:full_coffee_cola_zero_can` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Full Vex Cola Coffee Zero Glass Bottle | `create_cola_factory:full_coffee_cola_zero_glass_bottle` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Full Vex Cola Cotton Candy Can | `create_cola_factory:full_cotton_candy_cola_can` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Full Vex Cola Cotton Candy Glass Bottle | `create_cola_factory:full_cotton_candy_cola_glass_bottle` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Full Vex Cola Creamy Vanilla Can | `create_cola_factory:full_creamy_vanilla_cola_can` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Full Vex Cola Creamy Vanilla Glass Bottle | `create_cola_factory:full_creamy_vanilla_cola_glass_bottle` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Full Vex Cola Creamy Vanilla Zero Can | `create_cola_factory:full_creamy_vanilla_cola_zero_can` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Full Vex Cola Creamy Vanilla Zero Can (Holiday Black) | `create_cola_factory:full_creamy_vanilla_cola_zero_black_can` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Full Vex Cola Creamy Vanilla Zero Glass Bottle | `create_cola_factory:full_creamy_vanilla_cola_zero_glass_bottle` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Full Vex Cola Creamy Vanilla Zero Glass Bottle (Holiday Black) | `create_cola_factory:full_creamy_vanilla_cola_zero_black_glass_bottle` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Full Vex Cola Dragon Can | `create_cola_factory:full_dragon_cola_can` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Full Vex Cola Dragon Glass Bottle | `create_cola_factory:full_dragon_cola_glass_bottle` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Full Vex Cola Exotic Mango Can | `create_cola_factory:full_exotic_mango_cola_can` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Full Vex Cola Exotic Mango Glass Bottle | `create_cola_factory:full_exotic_mango_cola_glass_bottle` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Full Vex Cola Exotic Mango Zero Can | `create_cola_factory:full_exotic_mango_cola_zero_can` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Full Vex Cola Exotic Mango Zero Glass Bottle | `create_cola_factory:full_exotic_mango_cola_zero_glass_bottle` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Full Vex Cola Georgia Peach Can | `create_cola_factory:full_georgia_peach_cola_can` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Full Vex Cola Georgia Peach Glass Bottle | `create_cola_factory:full_georgia_peach_cola_glass_bottle` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Full Vex Cola Georgia Peach Zero Can | `create_cola_factory:full_georgia_peach_cola_zero_can` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Full Vex Cola Georgia Peach Zero Glass Bottle | `create_cola_factory:full_georgia_peach_cola_zero_glass_bottle` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Full Vex Cola Glass Bottle | `create_cola_factory:full_coca_cola_glass_bottle` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Full Vex Cola Inca Kola Can | `create_cola_factory:full_inca_cola_can` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Full Vex Cola Inca Kola Glass Bottle | `create_cola_factory:full_inca_cola_glass_bottle` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Full Vex Cola Inca Kola Zero Can | `create_cola_factory:full_inca_cola_zero_can` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Full Vex Cola Inca Kola Zero Glass Bottle | `create_cola_factory:full_inca_cola_zero_glass_bottle` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Full Vex Cola Lemon Can | `create_cola_factory:full_lemon_cola_can` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Full Vex Cola Lemon Glass Bottle | `create_cola_factory:full_lemon_cola_glass_bottle` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Full Vex Cola Lemon Zero Can | `create_cola_factory:full_lemon_cola_zero_can` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Full Vex Cola Lemon Zero Glass Bottle | `create_cola_factory:full_lemon_cola_zero_glass_bottle` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Full Vex Cola Lime Can | `create_cola_factory:full_lime_cola_can` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Full Vex Cola Lime Glass Bottle | `create_cola_factory:full_lime_cola_glass_bottle` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Full Vex Cola Lime Zero Can | `create_cola_factory:full_lime_cola_zero_can` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Full Vex Cola Lime Zero Glass Bottle | `create_cola_factory:full_lime_cola_zero_glass_bottle` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Full Vex Cola Orange Cream Can | `create_cola_factory:full_orange_cream_cola_can` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Full Vex Cola Orange Cream Glass Bottle | `create_cola_factory:full_orange_cream_cola_glass_bottle` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Full Vex Cola Orange Cream Zero Can | `create_cola_factory:full_orange_cream_cola_zero_can` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Full Vex Cola Orange Cream Zero Glass Bottle | `create_cola_factory:full_orange_cream_cola_zero_glass_bottle` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Full Vex Cola Orange Vanilla Can | `create_cola_factory:full_orange_vanilla_cola_can` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Full Vex Cola Orange Vanilla Glass Bottle | `create_cola_factory:full_orange_vanilla_cola_glass_bottle` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Full Vex Cola Orange Vanilla Zero Can | `create_cola_factory:full_orange_vanilla_cola_zero_can` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Full Vex Cola Orange Vanilla Zero Glass Bottle | `create_cola_factory:full_orange_vanilla_cola_zero_glass_bottle` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Full Vex Cola Oreo Can | `create_cola_factory:full_oreo_cola_can` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Full Vex Cola Oreo Glass Bottle | `create_cola_factory:full_oreo_cola_glass_bottle` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Full Vex Cola Oreo Zero Can | `create_cola_factory:full_oreo_cola_zero_can` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Full Vex Cola Oreo Zero Glass Bottle | `create_cola_factory:full_oreo_cola_zero_glass_bottle` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Full Vex Cola Pineapple Can | `create_cola_factory:full_pineapple_cola_can` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Full Vex Cola Pineapple Glass Bottle | `create_cola_factory:full_pineapple_cola_glass_bottle` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Full Vex Cola Ramen Can | `create_cola_factory:full_ramen_cola_can` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Full Vex Cola Ramen Glass Bottle | `create_cola_factory:full_ramen_cola_glass_bottle` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Full Vex Cola Raspberry Can | `create_cola_factory:full_raspberry_cola_can` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Full Vex Cola Raspberry Glass Bottle | `create_cola_factory:full_raspberry_cola_glass_bottle` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Full Vex Cola Raspberry Zero Can | `create_cola_factory:full_raspberry_cola_zero_can` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Full Vex Cola Raspberry Zero Glass Bottle | `create_cola_factory:full_raspberry_cola_zero_glass_bottle` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Full Vex Cola Spiced Can | `create_cola_factory:full_spiced_cola_can` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Full Vex Cola Spiced Glass Bottle | `create_cola_factory:full_spiced_cola_glass_bottle` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Full Vex Cola Spiced Zero Can | `create_cola_factory:full_spiced_cola_zero_can` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Full Vex Cola Spiced Zero Glass Bottle | `create_cola_factory:full_spiced_cola_zero_glass_bottle` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Full Vex Cola Strawberry Can | `create_cola_factory:full_strawberry_cola_can` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Full Vex Cola Strawberry Glass Bottle | `create_cola_factory:full_strawberry_cola_glass_bottle` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Full Vex Cola Strawberry Zero Can | `create_cola_factory:full_strawberry_cola_zero_can` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Full Vex Cola Strawberry Zero Glass Bottle | `create_cola_factory:full_strawberry_cola_zero_glass_bottle` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Full Vex Cola Vanilla Can | `create_cola_factory:full_vanilla_cola_can` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Full Vex Cola Vanilla Glass Bottle | `create_cola_factory:full_vanilla_cola_glass_bottle` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Full Vex Cola Vanilla Zero Can | `create_cola_factory:full_vanilla_cola_zero_can` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Full Vex Cola Vanilla Zero Glass Bottle | `create_cola_factory:full_vanilla_cola_zero_glass_bottle` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Full Vex Cola Watermelon Can | `create_cola_factory:full_watermelon_cola_can` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Full Vex Cola Watermelon Glass Bottle | `create_cola_factory:full_watermelon_cola_glass_bottle` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Full Vex Cola Winsome Can | `create_cola_factory:full_winsome_cola_can` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Full Vex Cola Winsome Glass Bottle | `create_cola_factory:full_winsome_cola_glass_bottle` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Full Vex Cola Zero Can | `create_cola_factory:full_coca_cola_zero_can` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Full Vex Cola Zero Glass Bottle | `create_cola_factory:full_coca_cola_zero_glass_bottle` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Futomaki | `pamhc2foodextended:futomakiitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Garamasala | `pamhc2foodextended:garammasalaitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Garden Soup | `pamhc2foodextended:gardensoupitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Garlic | `pamhc2crops:garlicitem` | [Pam's HarvestCraft 2 - Crops](../entries/pams-harvestcraft-2-crops.md) |
+| Garlic Bread | `pamhc2foodextended:garlicbreaditem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Garlic Chicken | `pamhc2foodextended:garlicchickenitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Garlic Crop | `pamhc2crops:pamgarliccrop` | [Pam's HarvestCraft 2 - Crops](../entries/pams-harvestcraft-2-crops.md) |
+| Garlic Mashed Potatoes | `pamhc2foodextended:garlicmashedpotatoesitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Garlic Seed | `pamhc2crops:garlicseeditem` | [Pam's HarvestCraft 2 - Crops](../entries/pams-harvestcraft-2-crops.md) |
+| Garlic Steak | `pamhc2foodextended:garlicsteakitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| General Tso's Chicken | `pamhc2foodextended:generaltsochickenitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Georgia Peach Extract | `create_cola_factory:georgia_peach_extract` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Ghasmati | `mynethersdelight:ghasmati` | [My Nether's Delight](../entries/my-nethers-delight.md) |
+| Ghasta | `mynethersdelight:ghasta` | [My Nether's Delight](../entries/my-nethers-delight.md) |
+| Ghasta With Cream | `mynethersdelight:ghasta_with_cream_block` | [My Nether's Delight](../entries/my-nethers-delight.md) |
+| Ghasta With Cream | `mynethersdelight:ghasta_with_cream` | [My Nether's Delight](../entries/my-nethers-delight.md) |
+| Ghast Brain Salad | `twilightdelight:ghast_brain_salad` | [Twilight's Flavors & Delight](../entries/twilights-flavors-delight.md) |
+| Ghast Burger | `twilightdelight:ghast_burger` | [Twilight's Flavors & Delight](../entries/twilights-flavors-delight.md) |
+| Ghast Dough | `mynethersdelight:ghast_dough` | [My Nether's Delight](../entries/my-nethers-delight.md) |
+| Ghastling Mousse Cake | `twilightdelight:ghastling_mousse_cake` | [Twilight's Flavors & Delight](../entries/twilights-flavors-delight.md) |
+| Ghast Salad | `mynethersdelight:ghast_salad` | [My Nether's Delight](../entries/my-nethers-delight.md) |
+| Ghast Sourdough | `mynethersdelight:ghast_sourdough` | [My Nether's Delight](../entries/my-nethers-delight.md) |
+| Ghast Tentacle Salad | `twilightdelight:ghast_tentacle_salad` | [Twilight's Flavors & Delight](../entries/twilights-flavors-delight.md) |
+| Gherkin | `pamhc2foodextended:gherkinitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Giant Takoyaki | `mynethersdelight:giant_takoyaki` | [My Nether's Delight](../entries/my-nethers-delight.md) |
+| Gilded Divine Ice Cream | `farmers_spell:glided_divine_ice_cream` | [Farmer's Spell 'n Spell Book](../entries/farmers-spell.md) |
+| Gilded Divine Sauce | `farmers_spell:gilded_divine_sauce` | [Farmer's Spell 'n Spell Book](../entries/farmers-spell.md) |
+| Ginger | `pamhc2crops:gingeritem` | [Pam's HarvestCraft 2 - Crops](../entries/pams-harvestcraft-2-crops.md) |
+| Ginger Chicken | `pamhc2foodextended:gingerchickenitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Ginger Crop | `pamhc2crops:pamgingercrop` | [Pam's HarvestCraft 2 - Crops](../entries/pams-harvestcraft-2-crops.md) |
+| Ginger Rhubarb | `pamhc2foodextended:gingeredrhubarbtartitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Ginger Seed | `pamhc2crops:gingerseeditem` | [Pam's HarvestCraft 2 - Crops](../entries/pams-harvestcraft-2-crops.md) |
+| Ginger Snaps | `pamhc2foodextended:gingersnapsitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Ginger Soda | `pamhc2foodextended:gingersodaitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Glacier Apple | `twilightdelight:glacier_apple` | [Twilight's Flavors & Delight](../entries/twilights-flavors-delight.md) |
+| Glacier Cake | `twilightdelight:glacier_cake` | [Twilight's Flavors & Delight](../entries/twilights-flavors-delight.md) |
+| Glacier Cake Slice | `twilightdelight:glacier_cake_slice` | [Twilight's Flavors & Delight](../entries/twilights-flavors-delight.md) |
+| Glacier Candle Cake | `twilightdelight:glacier_candle_cake` | [Twilight's Flavors & Delight](../entries/twilights-flavors-delight.md) |
+| Glacier Ice Cream | `twilightdelight:glacier_ice_cream` | [Twilight's Flavors & Delight](../entries/twilights-flavors-delight.md) |
+| Glacier Ice Tea | `twilightdelight:glacier_ice_tea` | [Twilight's Flavors & Delight](../entries/twilights-flavors-delight.md) |
+| Glacier Milkshake | `twilightdelight:glacier_milkshake` | [Twilight's Flavors & Delight](../entries/twilights-flavors-delight.md) |
+| Glacier Popsicle | `twilightdelight:glacier_popsicle` | [Twilight's Flavors & Delight](../entries/twilights-flavors-delight.md) |
+| Glazed Carrots | `pamhc2foodcore:glazedcarrotsitem` | [Pam's HarvestCraft 2 - Food Core](../entries/pams-harvestcraft-2-food-core.md) |
+| Glow 113 | `twilightdelight:glow_113` | [Twilight's Flavors & Delight](../entries/twilights-flavors-delight.md) |
+| Glow Berry Donut | `pamhc2foodcore:glowberrydonutitem` | [Pam's HarvestCraft 2 - Food Core](../entries/pams-harvestcraft-2-food-core.md) |
+| Glow Berry Jelly | `pamhc2foodcore:glowberryjellyitem` | [Pam's HarvestCraft 2 - Food Core](../entries/pams-harvestcraft-2-food-core.md) |
+| Glow Berry Jelly Toast | `pamhc2foodcore:glowberryjellytoastitem` | [Pam's HarvestCraft 2 - Food Core](../entries/pams-harvestcraft-2-food-core.md) |
+| Glow Berry Juice | `pamhc2foodcore:glowberryjuiceitem` | [Pam's HarvestCraft 2 - Food Core](../entries/pams-harvestcraft-2-food-core.md) |
+| Glow Berry Muffin | `pamhc2foodcore:glowberrymuffinitem` | [Pam's HarvestCraft 2 - Food Core](../entries/pams-harvestcraft-2-food-core.md) |
+| Glow Berry Pie | `pamhc2foodcore:glowberrypieitem` | [Pam's HarvestCraft 2 - Food Core](../entries/pams-harvestcraft-2-food-core.md) |
+| Glow Berry Popsicle | `pamhc2foodcore:glowberrypopsicleitem` | [Pam's HarvestCraft 2 - Food Core](../entries/pams-harvestcraft-2-food-core.md) |
+| Glow Berry Smoothie | `pamhc2foodcore:glowberrysmoothieitem` | [Pam's HarvestCraft 2 - Food Core](../entries/pams-harvestcraft-2-food-core.md) |
+| Glow Berry Yogurt | `pamhc2foodcore:glowberryyogurtitem` | [Pam's HarvestCraft 2 - Food Core](../entries/pams-harvestcraft-2-food-core.md) |
+| Glowcheese Roll | `jadensnetherexpansiondelight:glowcheese_roll` | [Jaden's Nether Expansion Delight](../entries/jadens-nether-expansion-delight.md) |
+| Glowcheese Sandwich | `jadensnetherexpansiondelight:glowcheese_sandwich` | [Jaden's Nether Expansion Delight](../entries/jadens-nether-expansion-delight.md) |
+| Glowcheese Slice | `jadensnetherexpansiondelight:glowcheese_slice` | [Jaden's Nether Expansion Delight](../entries/jadens-nether-expansion-delight.md) |
+| Glowing Curry Rice | `twilightdelight:glowing_curry_rice` | [Twilight's Flavors & Delight](../entries/twilights-flavors-delight.md) |
+| Glowstew | `twilightdelight:glowstew` | [Twilight's Flavors & Delight](../entries/twilights-flavors-delight.md) |
+| Glow Venison Rib with Pasta | `twilightdelight:glow_venison_rib_with_pasta` | [Twilight's Flavors & Delight](../entries/twilights-flavors-delight.md) |
+| Gluttonous Hodgepodge | `farmers_spell:glutton_hotchpotch` | [Farmer's Spell 'n Spell Book](../entries/farmers-spell.md) |
+| Gold Berry Jelly | `twilightdelight:gold_berry_jelly` | [Twilight's Flavors & Delight](../entries/twilights-flavors-delight.md) |
+| Golden Eden Apple Tart | `farmers_spell:eden_apple_tart` | [Farmer's Spell 'n Spell Book](../entries/farmers-spell.md) |
+| Golden Egg | `mynethersdelight:golden_egg` | [My Nether's Delight](../entries/my-nethers-delight.md) |
+| Golden Trophy | `mynethersdelight:golden_trophy` | [My Nether's Delight](../entries/my-nethers-delight.md) |
+| Goldfish | `sealife:goldfish` | [Sea Life](../entries/sea-life.md) |
+| Goldfish Spawn Egg | `sealife:goldfish_spawn_egg` | [Sea Life](../entries/sea-life.md) |
+| Goodberry Juice | `farmers_spell:goodberry_juice` | [Farmer's Spell 'n Spell Book](../entries/farmers-spell.md) |
+| Goodberry Muffin | `farmers_spell:goodberry_muffin` | [Farmer's Spell 'n Spell Book](../entries/farmers-spell.md) |
+| Goodberry Pie | `farmers_spell:goodberry_pie` | [Farmer's Spell 'n Spell Book](../entries/farmers-spell.md) |
+| Gooseberry | `pamhc2trees:gooseberryitem` | [Pam's HarvestCraft 2 - Trees](../entries/pams-harvestcraft-2-trees.md) |
+| Gooseberry Fruit | `pamhc2trees:pamgooseberry` | [Pam's HarvestCraft 2 - Trees](../entries/pams-harvestcraft-2-trees.md) |
+| Gooseberry Jelly | `pamhc2foodextended:gooseberryjellyitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Gooseberry Jelly Sandwich | `pamhc2foodextended:gooseberryjellysandwichitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Gooseberry Jelly Toast | `pamhc2foodextended:gooseberryjellytoastitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Gooseberry Juice | `pamhc2foodextended:gooseberryjuiceitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Gooseberry Pie | `pamhc2foodextended:gooseberrypieitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Gooseberry Sapling | `pamhc2trees:gooseberry_sapling` | [Pam's HarvestCraft 2 - Trees](../entries/pams-harvestcraft-2-trees.md) |
+| Gooseberry Smoothie | `pamhc2foodextended:gooseberrysmoothieitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Gooseberry Yogurt | `pamhc2foodextended:gooseberryyogurtitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Gourmet Beef Burger | `pamhc2foodextended:gourmetbeefburgeritem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Gourmet Beef Patty | `pamhc2foodextended:gourmetbeefpattyitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Gourmet Mutton Burger | `pamhc2foodextended:gourmetmuttonburgeritem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Gourmet Mutton Patty | `pamhc2foodextended:gourmetmuttonpattyitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Gourmet Pork Burger | `pamhc2foodextended:gourmetporkburgeritem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Gourmet Pork Patty | `pamhc2foodextended:gourmetporkpattyitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Grandma's Macaroni Casserole | `pamhc2foodextended:grandmasmacaronicasseroleitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Grape | `pamhc2crops:grapeitem` | [Pam's HarvestCraft 2 - Crops](../entries/pams-harvestcraft-2-crops.md) |
+| Grape Crop | `pamhc2crops:pamgrapecrop` | [Pam's HarvestCraft 2 - Crops](../entries/pams-harvestcraft-2-crops.md) |
+| Grapefruit | `pamhc2trees:grapefruititem` | [Pam's HarvestCraft 2 - Trees](../entries/pams-harvestcraft-2-trees.md) |
+| Grapefruit Fruit | `pamhc2trees:pamgrapefruit` | [Pam's HarvestCraft 2 - Trees](../entries/pams-harvestcraft-2-trees.md) |
+| Grapefruit Jelly | `pamhc2foodextended:grapefruitjellyitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Grapefruit Jelly Sandwich | `pamhc2foodextended:grapefruitjellysandwichitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Grapefruit Jelly Toast | `pamhc2foodextended:grapefruitjellytoastitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Grapefruit Juice | `pamhc2foodextended:grapefruitjuiceitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Grapefruit Pie | `pamhc2foodextended:grapefruitpieitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Grapefruit Sapling | `pamhc2trees:grapefruit_sapling` | [Pam's HarvestCraft 2 - Trees](../entries/pams-harvestcraft-2-trees.md) |
+| Grapefruit Smoothie | `pamhc2foodextended:grapefruitsmoothieitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Grapefruit Soda | `pamhc2foodextended:grapefruitsodaitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Grapefruit Yogurt | `pamhc2foodextended:grapefruityogurtitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Grape Jelly | `pamhc2foodextended:grapejellyitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Grape Jelly Sandwich | `pamhc2foodextended:grapejellysandwichitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Grape Jelly Toast | `pamhc2foodextended:grapejellytoastitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Grape Juice | `pamhc2foodextended:grapejuiceitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Grape Pie | `pamhc2foodextended:grapepieitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Grape Seed | `pamhc2crops:grapeseeditem` | [Pam's HarvestCraft 2 - Crops](../entries/pams-harvestcraft-2-crops.md) |
+| Grape Smoothie | `pamhc2foodextended:grapesmoothieitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Grape Soda | `pamhc2foodextended:grapesodaitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Grape Yogurt | `pamhc2foodextended:grapeyogurtitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Gravy | `pamhc2foodextended:gravyitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Gray Aurora Candle Cake | `twilightdelight:gray_aurora_candle_cake` | [Twilight's Flavors & Delight](../entries/twilights-flavors-delight.md) |
+| Gray Glacier Candle Cake | `twilightdelight:gray_glacier_candle_cake` | [Twilight's Flavors & Delight](../entries/twilights-flavors-delight.md) |
+| Gray Phytochemical Candle Cake | `twilightdelight:gray_phytochemical_candle_cake` | [Twilight's Flavors & Delight](../entries/twilights-flavors-delight.md) |
+| Gray Terracotta Planter | `agritechevolved:gray_terracotta_planter` | [Agritech: Evolved (ATE)](../entries/agritech-evolved.md) |
+| Gray Torchberry Candle Cake | `twilightdelight:gray_torchberry_candle_cake` | [Twilight's Flavors & Delight](../entries/twilights-flavors-delight.md) |
+| Green Aurora Candle Cake | `twilightdelight:green_aurora_candle_cake` | [Twilight's Flavors & Delight](../entries/twilights-flavors-delight.md) |
+| Green Bean Casserole | `pamhc2foodextended:greenbeancasseroleitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Green Eggs and Ham | `pamhc2foodextended:greeneggsandhamitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Green Glacier Candle Cake | `twilightdelight:green_glacier_candle_cake` | [Twilight's Flavors & Delight](../entries/twilights-flavors-delight.md) |
+| Green Grape | `pamhc2crops:greengrapeitem` | [Pam's HarvestCraft 2 - Crops](../entries/pams-harvestcraft-2-crops.md) |
+| Greengrape Crop | `pamhc2crops:pamgreengrapecrop` | [Pam's HarvestCraft 2 - Crops](../entries/pams-harvestcraft-2-crops.md) |
+| Green Grape Jelly | `pamhc2foodextended:greengrapejellyitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Green Grape Jelly Sandwich | `pamhc2foodextended:greengrapejellysandwichitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Green Grape Jelly Toast | `pamhc2foodextended:greengrapejellytoastitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Green Grape Juice | `pamhc2foodextended:greengrapejuiceitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Green Grape Pie | `pamhc2foodextended:greengrapepieitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Green Grape Seed | `pamhc2crops:greengrapeseeditem` | [Pam's HarvestCraft 2 - Crops](../entries/pams-harvestcraft-2-crops.md) |
+| Green Grape Smoothie | `pamhc2foodextended:greengrapesmoothieitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Green Grape Yogurt | `pamhc2foodextended:greengrapeyogurtitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Green Phytochemical Candle Cake | `twilightdelight:green_phytochemical_candle_cake` | [Twilight's Flavors & Delight](../entries/twilights-flavors-delight.md) |
+| Green Tea | `pamhc2foodextended:greenteaitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Green Terracotta Planter | `agritechevolved:green_terracotta_planter` | [Agritech: Evolved (ATE)](../entries/agritech-evolved.md) |
+| Green Torchberry Candle Cake | `twilightdelight:green_torchberry_candle_cake` | [Twilight's Flavors & Delight](../entries/twilights-flavors-delight.md) |
+| Grill | `barbequesdelight:grill` | [Barbeque's Delight [Forge/NeoForge]](../entries/barbeques-delight.md) |
+| Grilled Beef Skewer | `pamhc2foodcore:grilledbeefskeweritem` | [Pam's HarvestCraft 2 - Food Core](../entries/pams-harvestcraft-2-food-core.md) |
+| Grilled Beef Skewer | `barbequesdelight:grilled_beef_skewer` | [Barbeque's Delight [Forge/NeoForge]](../entries/barbeques-delight.md) |
+| Grilled Cheese | `pamhc2foodcore:grilledcheeseitem` | [Pam's HarvestCraft 2 - Food Core](../entries/pams-harvestcraft-2-food-core.md) |
+| Grilled Cheese and Ham | `pamhc2foodcore:grilledcheeseandhamitem` | [Pam's HarvestCraft 2 - Food Core](../entries/pams-harvestcraft-2-food-core.md) |
+| Grilled Cheese Vegemite Toast | `pamhc2foodextended:grilledcheesevegemitetoastitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Grilled Chicken Skewer | `pamhc2foodcore:grilledchickenskeweritem` | [Pam's HarvestCraft 2 - Food Core](../entries/pams-harvestcraft-2-food-core.md) |
+| Grilled Chicken Skewer | `barbequesdelight:grilled_chicken_skewer` | [Barbeque's Delight [Forge/NeoForge]](../entries/barbeques-delight.md) |
+| Grilled Chimera Meat | `arsdelight:grilled_chimera_meat` | [Ars Nouveau's Flavors & Delight](../entries/ars-nouveaus-flavors-delight.md) |
+| Grilled Chimera Meat Slice | `arsdelight:grilled_chimera_meat_slice` | [Ars Nouveau's Flavors & Delight](../entries/ars-nouveaus-flavors-delight.md) |
+| Grilled Chimera Skewer | `arsdelight:grilled_chimera_skewer` | [Ars Nouveau's Flavors & Delight](../entries/ars-nouveaus-flavors-delight.md) |
+| Grilled Cod Skewer | `barbequesdelight:grilled_cod_skewer` | [Barbeque's Delight [Forge/NeoForge]](../entries/barbeques-delight.md) |
+| Grilled Corn | `corn_delight:grilled_corn` | [Corn Delight[Forge]](../entries/corn-delight.md) |
+| Grilled Fish Skewer | `pamhc2foodcore:grilledfishskeweritem` | [Pam's HarvestCraft 2 - Food Core](../entries/pams-harvestcraft-2-food-core.md) |
+| Grilled Ghast | `twilightdelight:grilled_ghast` | [Twilight's Flavors & Delight](../entries/twilights-flavors-delight.md) |
+| Grilled Lamb Skewer | `barbequesdelight:grilled_lamb_skewer` | [Barbeque's Delight [Forge/NeoForge]](../entries/barbeques-delight.md) |
+| Grilled Mushroom Skewer | `barbequesdelight:grilled_mushroom_skewer` | [Barbeque's Delight [Forge/NeoForge]](../entries/barbeques-delight.md) |
+| Grilled Mutton Skewer | `pamhc2foodcore:grilledmuttonskeweritem` | [Pam's HarvestCraft 2 - Food Core](../entries/pams-harvestcraft-2-food-core.md) |
+| Grilled Pork Sausage Skewer | `barbequesdelight:grilled_pork_sausage_skewer` | [Barbeque's Delight [Forge/NeoForge]](../entries/barbeques-delight.md) |
+| Grilled Pork Skewer | `pamhc2foodcore:grilledporkskeweritem` | [Pam's HarvestCraft 2 - Food Core](../entries/pams-harvestcraft-2-food-core.md) |
+| Grilled Potato Skewer | `barbequesdelight:grilled_potato_skewer` | [Barbeque's Delight [Forge/NeoForge]](../entries/barbeques-delight.md) |
+| Grilled Rabbit Skewer | `barbequesdelight:grilled_rabbit_skewer` | [Barbeque's Delight [Forge/NeoForge]](../entries/barbeques-delight.md) |
+| Grilled Rabbit Skewer | `pamhc2foodcore:grilledrabbitskeweritem` | [Pam's HarvestCraft 2 - Food Core](../entries/pams-harvestcraft-2-food-core.md) |
+| Grilled Salmon Skewer | `barbequesdelight:grilled_salmon_skewer` | [Barbeque's Delight [Forge/NeoForge]](../entries/barbeques-delight.md) |
+| Grilled Skewers | `pamhc2foodextended:grilledskewersitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Grilled Tomahawk Smeak | `twilightdelight:grilled_tomahawk_smeak` | [Twilight's Flavors & Delight](../entries/twilights-flavors-delight.md) |
+| Grilled Vegetable Skewer | `barbequesdelight:grilled_vegetable_skewer` | [Barbeque's Delight [Forge/NeoForge]](../entries/barbeques-delight.md) |
+| Grilled Veggie Skewer | `pamhc2foodcore:grilledveggieskeweritem` | [Pam's HarvestCraft 2 - Food Core](../entries/pams-harvestcraft-2-food-core.md) |
+| Grilled Wilden Meat | `arsdelight:grilled_wilden_meat` | [Ars Nouveau's Flavors & Delight](../entries/ars-nouveaus-flavors-delight.md) |
+| Grilled Wilden Meat Slice | `arsdelight:grilled_wilden_meat_slice` | [Ars Nouveau's Flavors & Delight](../entries/ars-nouveaus-flavors-delight.md) |
+| Grilled Wilden Skewer | `arsdelight:grilled_wilden_skewer` | [Ars Nouveau's Flavors & Delight](../entries/ars-nouveaus-flavors-delight.md) |
+| Grinder | `pamhc2foodcore:grinderitem` | [Pam's HarvestCraft 2 - Food Core](../entries/pams-harvestcraft-2-food-core.md) |
+| Grits | `pamhc2foodextended:gritsitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Groiled Cheese Sandwich | `pamhc2foodextended:groiledcheesesandwichitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Ground Beef | `pamhc2foodcore:groundbeefitem` | [Pam's HarvestCraft 2 - Food Core](../entries/pams-harvestcraft-2-food-core.md) |
+| Ground Chicken | `pamhc2foodcore:groundchickenitem` | [Pam's HarvestCraft 2 - Food Core](../entries/pams-harvestcraft-2-food-core.md) |
+| Ground Cinnamon | `pamhc2foodextended:groundcinnamonitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Ground Fish | `pamhc2foodcore:groundfishitem` | [Pam's HarvestCraft 2 - Food Core](../entries/pams-harvestcraft-2-food-core.md) |
+| Ground Mutton | `pamhc2foodcore:groundmuttonitem` | [Pam's HarvestCraft 2 - Food Core](../entries/pams-harvestcraft-2-food-core.md) |
+| Ground Nutmeg | `pamhc2foodextended:groundnutmegitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Ground Pork | `pamhc2foodcore:groundporkitem` | [Pam's HarvestCraft 2 - Food Core](../entries/pams-harvestcraft-2-food-core.md) |
+| Ground Rabbit | `pamhc2foodcore:groundrabbititem` | [Pam's HarvestCraft 2 - Food Core](../entries/pams-harvestcraft-2-food-core.md) |
+| Guacamole | `pamhc2foodextended:guacamoleitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Guarana | `pamhc2crops:guaranaitem` | [Pam's HarvestCraft 2 - Crops](../entries/pams-harvestcraft-2-crops.md) |
+| Guarana Crop | `pamhc2crops:pamguaranacrop` | [Pam's HarvestCraft 2 - Crops](../entries/pams-harvestcraft-2-crops.md) |
+| Guarana Seed | `pamhc2crops:guaranaseeditem` | [Pam's HarvestCraft 2 - Crops](../entries/pams-harvestcraft-2-crops.md) |
+| Guava | `pamhc2trees:guavaitem` | [Pam's HarvestCraft 2 - Trees](../entries/pams-harvestcraft-2-trees.md) |
+| Guava Fruit | `pamhc2trees:pamguava` | [Pam's HarvestCraft 2 - Trees](../entries/pams-harvestcraft-2-trees.md) |
+| Guava Jelly | `pamhc2foodextended:guavajellyitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Guava Jelly Sandwich | `pamhc2foodextended:guavajellysandwichitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Guava Jelly Toast | `pamhc2foodextended:guavajellytoastitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Guava Juice | `pamhc2foodextended:guavajuiceitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Guava Pie | `pamhc2foodextended:guavapieitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Guava Sapling | `pamhc2trees:guava_sapling` | [Pam's HarvestCraft 2 - Trees](../entries/pams-harvestcraft-2-trees.md) |
+| Guava Smoothie | `pamhc2foodextended:guavasmoothieitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Guava Yogurt | `pamhc2foodextended:guavayogurtitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Guiso | `pamhc2foodextended:guisoitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Gummy Creepers | `pamhc2foodcore:gummycreepersitem` | [Pam's HarvestCraft 2 - Food Core](../entries/pams-harvestcraft-2-food-core.md) |
+| Gyudon | `pamhc2foodextended:gyudonitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Haggis | `pamhc2foodextended:haggisitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Half Full Vex Cola Axo Can | `create_cola_factory:half_full_axo_cola_can` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Half Full Vex Cola Axo Glass Bottle | `create_cola_factory:half_full_axo_cola_glass_bottle` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Half Full Vex Cola Blueberry Can | `create_cola_factory:half_full_blueberry_cola_can` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Half Full Vex Cola Blueberry Glass Bottle | `create_cola_factory:half_full_blueberry_cola_glass_bottle` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Half Full Vex Cola Can | `create_cola_factory:half_full_coca_cola_can` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Half Full Vex Cola Cherry Can | `create_cola_factory:half_full_cherry_cola_can` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Half Full Vex Cola Cherry Glass Bottle | `create_cola_factory:half_full_cherry_cola_glass_bottle` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Half Full Vex Cola Cherry Vanilla Can | `create_cola_factory:half_full_cherry_vanilla_cola_can` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Half Full Vex Cola Cherry Vanilla Glass Bottle | `create_cola_factory:half_full_cherry_vanilla_cola_glass_bottle` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Half Full Vex Cola Cherry Vanilla Zero Can | `create_cola_factory:half_full_cherry_vanilla_cola_zero_can` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Half Full Vex Cola Cherry Vanilla Zero Glass Bottle | `create_cola_factory:half_full_cherry_vanilla_cola_zero_glass_bottle` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Half Full Vex Cola Cherry Zero Can | `create_cola_factory:half_full_cherry_cola_zero_can` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Half Full Vex Cola Cherry Zero Glass Bottle | `create_cola_factory:half_full_cherry_cola_zero_glass_bottle` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Half Full Vex Cola Cinnamon Can | `create_cola_factory:half_full_cinnamon_cola_can` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Half Full Vex Cola Cinnamon Glass Bottle | `create_cola_factory:half_full_cinnamon_cola_glass_bottle` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Half Full Vex Cola Cinnamon Zero Can | `create_cola_factory:half_full_cinnamon_cola_zero_can` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Half Full Vex Cola Cinnamon Zero Glass Bottle | `create_cola_factory:half_full_cinnamon_cola_zero_glass_bottle` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Half Full Vex Cola Coffee Can | `create_cola_factory:half_full_coffee_cola_can` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Half Full Vex Cola Coffee Glass Bottle | `create_cola_factory:half_full_coffee_cola_glass_bottle` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Half Full Vex Cola Coffee Zero Can | `create_cola_factory:half_full_coffee_cola_zero_can` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Half Full Vex Cola Coffee Zero Glass Bottle | `create_cola_factory:half_full_coffee_cola_zero_glass_bottle` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Half Full Vex Cola Cotton Candy Can | `create_cola_factory:half_full_cotton_candy_cola_can` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Half Full Vex Cola Cotton Candy Glass Bottle | `create_cola_factory:half_full_cotton_candy_cola_glass_bottle` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Half Full Vex Cola Creamy Vanilla Can | `create_cola_factory:half_full_creamy_vanilla_cola_can` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Half Full Vex Cola Creamy Vanilla Glass Bottle | `create_cola_factory:half_full_creamy_vanilla_cola_glass_bottle` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Half Full Vex Cola Creamy Vanilla Zero Can | `create_cola_factory:half_full_creamy_vanilla_cola_zero_can` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Half Full Vex Cola Creamy Vanilla Zero Can (Holiday Black) | `create_cola_factory:half_full_creamy_vanilla_cola_zero_black_can` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Half Full Vex Cola Creamy Vanilla Zero Glass Bottle | `create_cola_factory:half_full_creamy_vanilla_cola_zero_glass_bottle` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Half Full Vex Cola Creamy Vanilla Zero Glass Bottle (Holiday Black) | `create_cola_factory:half_full_creamy_vanilla_cola_zero_black_glass_bottle` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Half Full Vex Cola Dragon Can | `create_cola_factory:half_full_dragon_cola_can` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Half Full Vex Cola Dragon Glass Bottle | `create_cola_factory:half_full_dragon_cola_glass_bottle` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Half Full Vex Cola Exotic Mango Can | `create_cola_factory:half_full_exotic_mango_cola_can` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Half Full Vex Cola Exotic Mango Glass Bottle | `create_cola_factory:half_full_exotic_mango_cola_glass_bottle` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Half Full Vex Cola Exotic Mango Zero Can | `create_cola_factory:half_full_exotic_mango_cola_zero_can` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Half Full Vex Cola Exotic Mango Zero Glass Bottle | `create_cola_factory:half_full_exotic_mango_cola_zero_glass_bottle` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Half Full Vex Cola Georgia Peach Can | `create_cola_factory:half_full_georgia_peach_cola_can` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Half Full Vex Cola Georgia Peach Glass Bottle | `create_cola_factory:half_full_georgia_peach_cola_glass_bottle` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Half Full Vex Cola Georgia Peach Zero Can | `create_cola_factory:half_full_georgia_peach_cola_zero_can` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Half Full Vex Cola Georgia Peach Zero Glass Bottle | `create_cola_factory:half_full_georgia_peach_cola_zero_glass_bottle` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Half Full Vex Cola Glass Bottle | `create_cola_factory:half_full_coca_cola_glass_bottle` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Half Full Vex Cola Inca Kola Can | `create_cola_factory:half_full_inca_cola_can` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Half Full Vex Cola Inca Kola Glass Bottle | `create_cola_factory:half_full_inca_cola_glass_bottle` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Half Full Vex Cola Inca Kola Zero Can | `create_cola_factory:half_full_inca_cola_zero_can` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Half Full Vex Cola Inca Kola Zero Glass Bottle | `create_cola_factory:half_full_inca_cola_zero_glass_bottle` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Half Full Vex Cola Lemon Can | `create_cola_factory:half_full_lemon_cola_can` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Half Full Vex Cola Lemon Glass Bottle | `create_cola_factory:half_full_lemon_cola_glass_bottle` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Half Full Vex Cola Lemon Zero Can | `create_cola_factory:half_full_lemon_cola_zero_can` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Half Full Vex Cola Lemon Zero Glass Bottle | `create_cola_factory:half_full_lemon_cola_zero_glass_bottle` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Half Full Vex Cola Lime Can | `create_cola_factory:half_full_lime_cola_can` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Half Full Vex Cola Lime Glass Bottle | `create_cola_factory:half_full_lime_cola_glass_bottle` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Half Full Vex Cola Lime Zero Can | `create_cola_factory:half_full_lime_cola_zero_can` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Half Full Vex Cola Lime Zero Glass Bottle | `create_cola_factory:half_full_lime_cola_zero_glass_bottle` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Half Full Vex Cola Orange Cream Can | `create_cola_factory:half_full_orange_cream_cola_can` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Half Full Vex Cola Orange Cream Glass Bottle | `create_cola_factory:half_full_orange_cream_cola_glass_bottle` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Half Full Vex Cola Orange Cream Zero Can | `create_cola_factory:half_full_orange_cream_cola_zero_can` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Half Full Vex Cola Orange Cream Zero Glass Bottle | `create_cola_factory:half_full_orange_cream_cola_zero_glass_bottle` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Half Full Vex Cola Orange Vanilla Can | `create_cola_factory:half_full_orange_vanilla_cola_can` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Half Full Vex Cola Orange Vanilla Glass Bottle | `create_cola_factory:half_full_orange_vanilla_cola_glass_bottle` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Half Full Vex Cola Orange Vanilla Zero Can | `create_cola_factory:half_full_orange_vanilla_cola_zero_can` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Half Full Vex Cola Orange Vanilla Zero Glass Bottle | `create_cola_factory:half_full_orange_vanilla_cola_zero_glass_bottle` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Half Full Vex Cola Oreo Can | `create_cola_factory:half_full_oreo_cola_can` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Half Full Vex Cola Oreo Glass Bottle | `create_cola_factory:half_full_oreo_cola_glass_bottle` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Half Full Vex Cola Oreo Zero Can | `create_cola_factory:half_full_oreo_cola_zero_can` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Half Full Vex Cola Oreo Zero Glass Bottle | `create_cola_factory:half_full_oreo_cola_zero_glass_bottle` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Half Full Vex Cola Pineapple Can | `create_cola_factory:half_full_pineapple_cola_can` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Half Full Vex Cola Pineapple Glass Bottle | `create_cola_factory:half_full_pineapple_cola_glass_bottle` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Half Full Vex Cola Ramen Can | `create_cola_factory:half_full_ramen_cola_can` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Half Full Vex Cola Ramen Glass Bottle | `create_cola_factory:half_full_ramen_cola_glass_bottle` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Half Full Vex Cola Raspberry Can | `create_cola_factory:half_full_raspberry_cola_can` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Half Full Vex Cola Raspberry Glass Bottle | `create_cola_factory:half_full_raspberry_cola_glass_bottle` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Half Full Vex Cola Raspberry Zero Can | `create_cola_factory:half_full_raspberry_cola_zero_can` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Half Full Vex Cola Raspberry Zero Glass Bottle | `create_cola_factory:half_full_raspberry_cola_zero_glass_bottle` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Half Full Vex Cola Spiced Can | `create_cola_factory:half_full_spiced_cola_can` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Half Full Vex Cola Spiced Glass Bottle | `create_cola_factory:half_full_spiced_cola_glass_bottle` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Half Full Vex Cola Spiced Zero Can | `create_cola_factory:half_full_spiced_cola_zero_can` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Half Full Vex Cola Spiced Zero Glass Bottle | `create_cola_factory:half_full_spiced_cola_zero_glass_bottle` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Half Full Vex Cola Strawberry Can | `create_cola_factory:half_full_strawberry_cola_can` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Half Full Vex Cola Strawberry Glass Bottle | `create_cola_factory:half_full_strawberry_cola_glass_bottle` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Half Full Vex Cola Strawberry Zero Can | `create_cola_factory:half_full_strawberry_cola_zero_can` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Half Full Vex Cola Strawberry Zero Glass Bottle | `create_cola_factory:half_full_strawberry_cola_zero_glass_bottle` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Half Full Vex Cola Vanilla Can | `create_cola_factory:half_full_vanilla_cola_can` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Half Full Vex Cola Vanilla Glass Bottle | `create_cola_factory:half_full_vanilla_cola_glass_bottle` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Half Full Vex Cola Vanilla Zero Can | `create_cola_factory:half_full_vanilla_cola_zero_can` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Half Full Vex Cola Vanilla Zero Glass Bottle | `create_cola_factory:half_full_vanilla_cola_zero_glass_bottle` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Half Full Vex Cola Watermelon Can | `create_cola_factory:half_full_watermelon_cola_can` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Half Full Vex Cola Watermelon Glass Bottle | `create_cola_factory:half_full_watermelon_cola_glass_bottle` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Half Full Vex Cola Winsome Can | `create_cola_factory:half_full_winsome_cola_can` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Half Full Vex Cola Winsome Glass Bottle | `create_cola_factory:half_full_winsome_cola_glass_bottle` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Half Full Vex Cola Zero Can | `create_cola_factory:half_full_coca_cola_zero_can` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Half Full Vex Cola Zero Glass Bottle | `create_cola_factory:half_full_coca_cola_zero_glass_bottle` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Ham and Cheese Sandwich | `pamhc2foodextended:hamandcheesesandwichitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Ham and Pinapple Pizza | `pamhc2foodextended:hamandpineapplepizzaitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Ham Sweet Pickle Sandwich | `pamhc2foodextended:hamsweetpicklesandwichitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Harmony | `neapolitan:harmony` | [Neapolitan](../entries/neapolitan.md) |
+| Hash | `pamhc2foodextended:hashitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Hatchery | `sealife:hatchery` | [Sea Life](../entries/sea-life.md) |
+| Hazelnut | `pamhc2trees:hazelnutitem` | [Pam's HarvestCraft 2 - Trees](../entries/pams-harvestcraft-2-trees.md) |
+| Hazelnut Butter | `pamhc2foodextended:hazelnutbutteritem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Hazelnut Chocolate | `pamhc2foodextended:hazelnutchocolateitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Hazelnut Fruit | `pamhc2trees:pamhazelnut` | [Pam's HarvestCraft 2 - Trees](../entries/pams-harvestcraft-2-trees.md) |
+| Hazelnut Sapling | `pamhc2trees:hazelnut_sapling` | [Pam's HarvestCraft 2 - Trees](../entries/pams-harvestcraft-2-trees.md) |
+| Hazenut Coffee | `pamhc2foodextended:hazelnutcoffeeitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Hearty Breakfast | `pamhc2foodextended:heartybreakfastitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Helmet Crab Claw | `twilightdelight:helmet_crab_claw` | [Twilight's Flavors & Delight](../entries/twilights-flavors-delight.md) |
+| Herb Butter Parsnips | `pamhc2foodextended:herbbutterparsnipsitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Herb Cheese Ball | `pamhc2foodextended:herbcheeseballitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Hogham Slice | `jadensnetherexpansiondelight:hogham_slice` | [Jaden's Nether Expansion Delight](../entries/jadens-nether-expansion-delight.md) |
+| Hogham Stew | `jadensnetherexpansiondelight:hogham_stew` | [Jaden's Nether Expansion Delight](../entries/jadens-nether-expansion-delight.md) |
+| Hoglin Hide | `mynethersdelight:hoglin_hide` | [My Nether's Delight](../entries/my-nethers-delight.md) |
+| Hoglin Loin | `mynethersdelight:hoglin_loin` | [My Nether's Delight](../entries/my-nethers-delight.md) |
+| Hoglin Sausage | `mynethersdelight:hoglin_sausage` | [My Nether's Delight](../entries/my-nethers-delight.md) |
+| Hoglin Trophy | `mynethersdelight:hoglin_trophy` | [My Nether's Delight](../entries/my-nethers-delight.md) |
+| Hogskin Sausage | `farmers_spell:hogskin_sausage` | [Farmer's Spell 'n Spell Book](../entries/farmers-spell.md) |
+| Hoisin Sauce | `pamhc2foodextended:hoisinsauceitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Holiday Cake | `pamhc2foodextended:holidaycakeitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Holy Milkshake | `farmers_spell:holy_milkshake` | [Farmer's Spell 'n Spell Book](../entries/farmers-spell.md) |
+| Homestyle Lunch | `pamhc2foodextended:homestylelunchitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Honey 113 | `twilightdelight:honey_113` | [Twilight's Flavors & Delight](../entries/twilights-flavors-delight.md) |
+| Honey Bun | `pamhc2foodextended:honeybunitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Honeycomb Chocolate Bar | `pamhc2foodextended:honeycombchocolatebaritem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Honey Glazed Carrots | `pamhc2foodextended:honeyglazedcarrotsitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Honey Glazed Chimera | `arsdelight:honey_glazed_chimera` | [Ars Nouveau's Flavors & Delight](../entries/ars-nouveaus-flavors-delight.md) |
+| Honey Glazed Donut | `pamhc2foodcore:honeyglazeddonutitem` | [Pam's HarvestCraft 2 - Food Core](../entries/pams-harvestcraft-2-food-core.md) |
+| Honey Glazed Ham | `pamhc2foodextended:honeyglazedhamitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Honey Glazed Hogham | `jadensnetherexpansiondelight:honey_glazed_hogham` | [Jaden's Nether Expansion Delight](../entries/jadens-nether-expansion-delight.md) |
+| Honey Glazed Hogham Block | `jadensnetherexpansiondelight:honey_glazed_hogham_block` | [Jaden's Nether Expansion Delight](../entries/jadens-nether-expansion-delight.md) |
+| Honey Lemon Lamb | `pamhc2foodextended:honeylemonlambitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Honey Muffin | `pamhc2foodcore:honeymuffinitem` | [Pam's HarvestCraft 2 - Food Core](../entries/pams-harvestcraft-2-food-core.md) |
+| Honey Mustard Sauce | `barbequesdelight:honey_mustard_sauce` | [Barbeque's Delight [Forge/NeoForge]](../entries/barbeques-delight.md) |
+| Honey Pie | `pamhc2foodcore:honeypieitem` | [Pam's HarvestCraft 2 - Food Core](../entries/pams-harvestcraft-2-food-core.md) |
+| Honey Sanwhich | `pamhc2foodextended:honeysandwichitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Honey Soy Ribs | `pamhc2foodextended:honeysoyribsitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Horn Roll | `arsdelight:horn_roll` | [Ars Nouveau's Flavors & Delight](../entries/ars-nouveaus-flavors-delight.md) |
+| Hot and Sour Soup | `pamhc2foodextended:hotandsoursoupitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Hot Chocolate | `pamhc2foodcore:hotchocolateitem` | [Pam's HarvestCraft 2 - Food Core](../entries/pams-harvestcraft-2-food-core.md) |
+| Hot Coffee | `pamhc2crops:hotcoffeeitem` | [Pam's HarvestCraft 2 - Crops](../entries/pams-harvestcraft-2-crops.md) |
+| Hot Cream | `mynethersdelight:hot_cream` | [My Nether's Delight](../entries/my-nethers-delight.md) |
+| Hot Cream Cone | `mynethersdelight:hot_cream_cone` | [My Nether's Delight](../entries/my-nethers-delight.md) |
+| Hotdish Casserole | `pamhc2foodextended:hotdishcasseroleitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Hot Dog | `pamhc2foodcore:hotdogitem` | [Pam's HarvestCraft 2 - Food Core](../entries/pams-harvestcraft-2-food-core.md) |
+| Hotdog | `mynethersdelight:hotdog` | [My Nether's Delight](../entries/my-nethers-delight.md) |
+| Hotdog with Mixed Salad | `mynethersdelight:hotdog_with_mixed_salad` | [My Nether's Delight](../entries/my-nethers-delight.md) |
+| Hotdog with Nether Salad | `mynethersdelight:hotdog_with_nether_salad` | [My Nether's Delight](../entries/my-nethers-delight.md) |
+| Hot Nettle Tea | `pamhc2crops:hotnettleteaitem` | [Pam's HarvestCraft 2 - Crops](../entries/pams-harvestcraft-2-crops.md) |
+| Hot Sauce | `pamhc2foodextended:hotsauceitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Hot Tea | `pamhc2crops:hotteaitem` | [Pam's HarvestCraft 2 - Crops](../entries/pams-harvestcraft-2-crops.md) |
+| Hot Wings | `mynethersdelight:hot_wings` | [My Nether's Delight](../entries/my-nethers-delight.md) |
+| Hot Wings | `pamhc2foodextended:hotwingsitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Hot Wings Bucket | `mynethersdelight:hot_wings_bucket` | [My Nether's Delight](../entries/my-nethers-delight.md) |
+| Huckleberry | `pamhc2crops:huckleberryitem` | [Pam's HarvestCraft 2 - Crops](../entries/pams-harvestcraft-2-crops.md) |
+| Huckleberry Crop | `pamhc2crops:pamhuckleberrycrop` | [Pam's HarvestCraft 2 - Crops](../entries/pams-harvestcraft-2-crops.md) |
+| Huckleberry Jelly | `pamhc2foodextended:huckleberryjellyitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Huckleberry Jelly Sandwich | `pamhc2foodextended:huckleberryjellysandwichitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Huckleberry Jelly Toast | `pamhc2foodextended:huckleberryjellytoastitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Huckleberry Juice | `pamhc2foodextended:huckleberryjuiceitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Huckleberry Pie | `pamhc2foodextended:huckleberrypieitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Huckleberry Seed | `pamhc2crops:huckleberryseeditem` | [Pam's HarvestCraft 2 - Crops](../entries/pams-harvestcraft-2-crops.md) |
+| Huckleberry Smoothie | `pamhc2foodextended:huckleberrysmoothieitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Huckleberry Yogurt | `pamhc2foodextended:huckleberryyogurtitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Hummus | `pamhc2foodextended:hummusitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Hush Puppies | `pamhc2foodextended:hushpuppiesitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Hydra Burger | `twilightdelight:hydra_burger` | [Twilight's Flavors & Delight](../entries/twilights-flavors-delight.md) |
+| Hydra Piece | `twilightdelight:hydra_piece` | [Twilight's Flavors & Delight](../entries/twilights-flavors-delight.md) |
+| Hydra Skewer | `twilightdelight:hydra_skewer` | [Twilight's Flavors & Delight](../entries/twilights-flavors-delight.md) |
+| Hydra Stew | `twilightdelight:hydra_stew` | [Twilight's Flavors & Delight](../entries/twilights-flavors-delight.md) |
+| Hydra Stuffed Potato | `twilightdelight:hydra_stuffed_potato` | [Twilight's Flavors & Delight](../entries/twilights-flavors-delight.md) |
+| Iceberg Cream | `farmers_spell:icebergcream` | [Farmer's Spell 'n Spell Book](../entries/farmers-spell.md) |
+| Icebreaker Bread Boat | `farmers_spell:icebreaker_bread` | [Farmer's Spell 'n Spell Book](../entries/farmers-spell.md) |
+| Icebreaker Cream Sandwich Boat | `farmers_spell:icebergcream_sandwich` | [Farmer's Spell 'n Spell Book](../entries/farmers-spell.md) |
+| Ice Cream | `pamhc2foodcore:icecreamitem` | [Pam's HarvestCraft 2 - Food Core](../entries/pams-harvestcraft-2-food-core.md) |
+| Ice Cubes | `neapolitan:ice_cubes` | [Neapolitan](../entries/neapolitan.md) |
+| Ice Knife | `twilightdelight:ice_knife` | [Twilight's Flavors & Delight](../entries/twilights-flavors-delight.md) |
+| Imagawayaki | `pamhc2foodextended:imagawayakiitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Imitation Crab Sticks | `pamhc2foodextended:imitationcrabsticksitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Inca Extract | `create_cola_factory:inca_extract` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Infused Farmland | `agritechevolved:infused_farmland` | [Agritech: Evolved (ATE)](../entries/agritech-evolved.md) |
+| Ingredients Basin | `barbequesdelight:basin` | [Barbeque's Delight [Forge/NeoForge]](../entries/barbeques-delight.md) |
+| Ink Beer | `farmers_spell:ink_beer` | [Farmer's Spell 'n Spell Book](../entries/farmers-spell.md) |
+| Insect Roll | `twilightdelight:insect_roll` | [Twilight's Flavors & Delight](../entries/twilights-flavors-delight.md) |
+| Invigorating Pungency | `mynethersdelight:g_pungent` | [My Nether's Delight](../entries/my-nethers-delight.md) |
 | Iridium Alloy Ingot | `modern_industrialization:mixed_ingot_iridium` | [Modern Industrialization](../entries/modern-industrialization.md) |
+| Iron Berry Jelly | `twilightdelight:iron_berry_jelly` | [Twilight's Flavors & Delight](../entries/twilights-flavors-delight.md) |
+| Ironwood Knife | `twilightdelight:ironwood_knife` | [Twilight's Flavors & Delight](../entries/twilights-flavors-delight.md) |
+| Ironwood Leaves | `twilightdelight:ironwood_leaves` | [Twilight's Flavors & Delight](../entries/twilights-flavors-delight.md) |
+| Ironwood Log | `twilightdelight:ironwood_log` | [Twilight's Flavors & Delight](../entries/twilights-flavors-delight.md) |
+| Ironwood Sapling | `twilightdelight:ironwood_sapling` | [Twilight's Flavors & Delight](../entries/twilights-flavors-delight.md) |
+| item.pamhc2trees.maplesyrupitem | `pamhc2trees:maplesyrupitem` | [Pam's HarvestCraft 2 - Trees](../entries/pams-harvestcraft-2-trees.md) |
+| Jackfruit | `pamhc2trees:jackfruititem` | [Pam's HarvestCraft 2 - Trees](../entries/pams-harvestcraft-2-trees.md) |
+| Jackfruit Fruit | `pamhc2trees:pamjackfruit` | [Pam's HarvestCraft 2 - Trees](../entries/pams-harvestcraft-2-trees.md) |
+| Jackfruit Jelly | `pamhc2foodextended:jackfruitjellyitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Jackfruit Jelly Sandwich | `pamhc2foodextended:jackfruitjellysandwichitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Jackfruit Jelly Toast | `pamhc2foodextended:jackfruitjellytoastitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Jackfruit Juice | `pamhc2foodextended:jackfruitjuiceitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Jackfruit Pie | `pamhc2foodextended:jackfruitpieitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Jackfruit Sapling | `pamhc2trees:jackfruit_sapling` | [Pam's HarvestCraft 2 - Trees](../entries/pams-harvestcraft-2-trees.md) |
+| Jackfruit Smoothie | `pamhc2foodextended:jackfruitsmoothieitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Jackfruit Yogurt | `pamhc2foodextended:jackfruityogurtitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Jack Phantom | `twilightdelight:jack_phantom` | [Twilight's Flavors & Delight](../entries/twilights-flavors-delight.md) |
+| Jalapeno Burger | `pamhc2foodextended:jalapenoburgeritem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Jambalaya | `pamhc2foodextended:jambalayaitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Jelly Beans | `pamhc2foodcore:jellybeansitem` | [Pam's HarvestCraft 2 - Food Core](../entries/pams-harvestcraft-2-food-core.md) |
+| Jelly Roll | `pamhc2foodextended:jellyrollitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Jicama | `pamhc2crops:jicamaitem` | [Pam's HarvestCraft 2 - Crops](../entries/pams-harvestcraft-2-crops.md) |
+| Jicama Crop | `pamhc2crops:pamjicamacrop` | [Pam's HarvestCraft 2 - Crops](../entries/pams-harvestcraft-2-crops.md) |
+| Jicama Seed | `pamhc2crops:jicamaseeditem` | [Pam's HarvestCraft 2 - Crops](../entries/pams-harvestcraft-2-crops.md) |
+| Juicer | `pamhc2foodcore:juiceritem` | [Pam's HarvestCraft 2 - Food Core](../entries/pams-harvestcraft-2-food-core.md) |
+| Jungle Planter | `agritechevolved:basic_jungle_planter` | [Agritech: Evolved (ATE)](../entries/agritech-evolved.md) |
+| Juniperberry | `pamhc2crops:juniperberryitem` | [Pam's HarvestCraft 2 - Crops](../entries/pams-harvestcraft-2-crops.md) |
+| Juniperberry Crop | `pamhc2crops:pamjuniperberrycrop` | [Pam's HarvestCraft 2 - Crops](../entries/pams-harvestcraft-2-crops.md) |
+| Juniperberry Jelly | `pamhc2foodextended:juniperberryjellyitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Juniperberry Jelly Sandwich | `pamhc2foodextended:juniperberryjellysandwichitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Juniperberry Jelly Toast | `pamhc2foodextended:juniperberryjellytoastitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Juniperberry Juice | `pamhc2foodextended:juniperberryjuiceitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Juniperberry Pie | `pamhc2foodextended:juniperberrypieitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Juniperberry Seed | `pamhc2crops:juniperberryseeditem` | [Pam's HarvestCraft 2 - Crops](../entries/pams-harvestcraft-2-crops.md) |
+| Juniperberry Smoothie | `pamhc2foodextended:juniperberrysmoothieitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Juniperberry Yogurt | `pamhc2foodextended:juniperberryyogurtitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Jute | `pamhc2crops:juteitem` | [Pam's HarvestCraft 2 - Crops](../entries/pams-harvestcraft-2-crops.md) |
+| Jute Crop | `pamhc2crops:pamjutecrop` | [Pam's HarvestCraft 2 - Crops](../entries/pams-harvestcraft-2-crops.md) |
+| Jute Seed | `pamhc2crops:juteseeditem` | [Pam's HarvestCraft 2 - Crops](../entries/pams-harvestcraft-2-crops.md) |
+| Kale | `pamhc2crops:kaleitem` | [Pam's HarvestCraft 2 - Crops](../entries/pams-harvestcraft-2-crops.md) |
+| Kale Chips | `pamhc2foodextended:kalechipsitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Kale Crop | `pamhc2crops:pamkalecrop` | [Pam's HarvestCraft 2 - Crops](../entries/pams-harvestcraft-2-crops.md) |
+| Kale Seed | `pamhc2crops:kaleseeditem` | [Pam's HarvestCraft 2 - Crops](../entries/pams-harvestcraft-2-crops.md) |
+| Kebab Sandwich | `barbequesdelight:kebab_sandwich` | [Barbeque's Delight [Forge/NeoForge]](../entries/barbeques-delight.md) |
+| Kebab Wrap | `barbequesdelight:kebab_wrap` | [Barbeque's Delight [Forge/NeoForge]](../entries/barbeques-delight.md) |
+| Kenaf | `pamhc2crops:kenafitem` | [Pam's HarvestCraft 2 - Crops](../entries/pams-harvestcraft-2-crops.md) |
+| Kenaf Crop | `pamhc2crops:pamkenafcrop` | [Pam's HarvestCraft 2 - Crops](../entries/pams-harvestcraft-2-crops.md) |
+| Kenaf Seed | `pamhc2crops:kenafseeditem` | [Pam's HarvestCraft 2 - Crops](../entries/pams-harvestcraft-2-crops.md) |
+| Ketchup | `pamhc2foodextended:ketchupitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Key Lime Pie | `pamhc2foodextended:keylimepieitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Kimchi | `pamhc2foodextended:kimchiitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Kiwi | `pamhc2crops:kiwiitem` | [Pam's HarvestCraft 2 - Crops](../entries/pams-harvestcraft-2-crops.md) |
+| Kiwi Crop | `pamhc2crops:pamkiwicrop` | [Pam's HarvestCraft 2 - Crops](../entries/pams-harvestcraft-2-crops.md) |
+| Kiwi Jelly | `pamhc2foodextended:kiwijellyitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Kiwi Jelly Sandwich | `pamhc2foodextended:kiwijellysandwichitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Kiwi Jelly Toast | `pamhc2foodextended:kiwijellytoastitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Kiwi Juice | `pamhc2foodextended:kiwijuiceitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Kiwi Pie | `pamhc2foodextended:kiwipieitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Kiwi Seed | `pamhc2crops:kiwiseeditem` | [Pam's HarvestCraft 2 - Crops](../entries/pams-harvestcraft-2-crops.md) |
+| Kiwi Smoothie | `pamhc2foodextended:kiwismoothieitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Kiwi Yogurt | `pamhc2foodextended:kiwiyogurtitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Knightly Knife | `twilightdelight:knightmetal_knife` | [Twilight's Flavors & Delight](../entries/twilights-flavors-delight.md) |
+| Kohlrabi | `pamhc2crops:kohlrabiitem` | [Pam's HarvestCraft 2 - Crops](../entries/pams-harvestcraft-2-crops.md) |
+| Kohlrabi Crop | `pamhc2crops:pamkohlrabicrop` | [Pam's HarvestCraft 2 - Crops](../entries/pams-harvestcraft-2-crops.md) |
+| Kohlrabi Seed | `pamhc2crops:kohlrabiseeditem` | [Pam's HarvestCraft 2 - Crops](../entries/pams-harvestcraft-2-crops.md) |
+| Kohl und Pinkel | `pamhc2foodextended:kohlundpinkelitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Koi | `sealife:koi` | [Sea Life](../entries/sea-life.md) |
+| Koi Spawn Egg | `sealife:koi_spawn_egg` | [Sea Life](../entries/sea-life.md) |
+| Korean Dinner | `pamhc2foodextended:koreandinneritem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Kungpao Chicken | `pamhc2foodextended:kungpaochickenitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Lamb Barley Soup | `pamhc2foodextended:lambbarleysoupitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Lamb Kebab | `pamhc2foodextended:lambkebabitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Lamb with Mint Sauce | `pamhc2foodextended:lambwithmintsauceitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Lamington | `pamhc2foodextended:lamingtonitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Lamprey | `sealife:lamprey` | [Sea Life](../entries/sea-life.md) |
+| Lamprey Spawn Egg | `sealife:lamprey_spawn_egg` | [Sea Life](../entries/sea-life.md) |
+| Lasagna | `pamhc2foodextended:lasagnaitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Lavender Shortbread | `pamhc2foodextended:lavendershortbreaditem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Leafy Chicken Sandwich | `pamhc2foodextended:leafychickensandwichitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Leafy Fish Sandwich | `pamhc2foodextended:leafyfishsandwichitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Leek | `pamhc2crops:leekitem` | [Pam's HarvestCraft 2 - Crops](../entries/pams-harvestcraft-2-crops.md) |
+| Leek Bacon Soup | `pamhc2foodextended:leekbaconsoupitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Leek Crop | `pamhc2crops:pamleekcrop` | [Pam's HarvestCraft 2 - Crops](../entries/pams-harvestcraft-2-crops.md) |
+| Leek Seed | `pamhc2crops:leekseeditem` | [Pam's HarvestCraft 2 - Crops](../entries/pams-harvestcraft-2-crops.md) |
+| Lemon | `pamhc2trees:lemonitem` | [Pam's HarvestCraft 2 - Trees](../entries/pams-harvestcraft-2-trees.md) |
+| Lemonaide | `pamhc2foodextended:lemonaideitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Lemon Chicken | `pamhc2foodextended:lemonchickenitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Lemon Drizzle Cake | `pamhc2foodextended:lemondrizzlecakeitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Lemon Extract | `create_cola_factory:lemon_extract` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Lemon Fruit | `pamhc2trees:pamlemon` | [Pam's HarvestCraft 2 - Trees](../entries/pams-harvestcraft-2-trees.md) |
+| Lemon Jelly | `pamhc2foodextended:lemonjellyitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Lemon Jelly Sandwich | `pamhc2foodextended:lemonjellysandwichitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Lemon Jelly Toast | `pamhc2foodextended:lemonjellytoastitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Lemon Juice | `pamhc2foodextended:lemonjuiceitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Lemon Lime Soda | `pamhc2foodextended:lemonlimesodaitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Lemon Meringue | `pamhc2foodextended:lemonmeringueitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Lemon Pie | `pamhc2foodextended:lemonpieitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Lemon Sapling | `pamhc2trees:lemon_sapling` | [Pam's HarvestCraft 2 - Trees](../entries/pams-harvestcraft-2-trees.md) |
+| Lemon Smoothie | `pamhc2foodextended:lemonsmoothieitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Lemon Yogurt | `pamhc2foodextended:lemonyogurtitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Lentil | `pamhc2crops:lentilitem` | [Pam's HarvestCraft 2 - Crops](../entries/pams-harvestcraft-2-crops.md) |
+| Lentil Crop | `pamhc2crops:pamlentilcrop` | [Pam's HarvestCraft 2 - Crops](../entries/pams-harvestcraft-2-crops.md) |
+| Lentil Seed | `pamhc2crops:lentilseeditem` | [Pam's HarvestCraft 2 - Crops](../entries/pams-harvestcraft-2-crops.md) |
+| Leteos Compost | `mynethersdelight:letios_compost` | [My Nether's Delight](../entries/my-nethers-delight.md) |
+| Lettuce | `pamhc2crops:lettuceitem` | [Pam's HarvestCraft 2 - Crops](../entries/pams-harvestcraft-2-crops.md) |
+| Lettuce Crop | `pamhc2crops:pamlettucecrop` | [Pam's HarvestCraft 2 - Crops](../entries/pams-harvestcraft-2-crops.md) |
+| Lettuce Seed | `pamhc2crops:lettuceseeditem` | [Pam's HarvestCraft 2 - Crops](../entries/pams-harvestcraft-2-crops.md) |
+| Lich Charge | `twilightdelight:lich_charge` | [Twilight's Flavors & Delight](../entries/twilights-flavors-delight.md) |
+| Light Blue Aurora Candle Cake | `twilightdelight:light_blue_aurora_candle_cake` | [Twilight's Flavors & Delight](../entries/twilights-flavors-delight.md) |
+| Light Blue Glacier Candle Cake | `twilightdelight:light_blue_glacier_candle_cake` | [Twilight's Flavors & Delight](../entries/twilights-flavors-delight.md) |
+| Light Blue Phytochemical Candle Cake | `twilightdelight:light_blue_phytochemical_candle_cake` | [Twilight's Flavors & Delight](../entries/twilights-flavors-delight.md) |
+| Light Blue Terracotta Planter | `agritechevolved:light_blue_terracotta_planter` | [Agritech: Evolved (ATE)](../entries/agritech-evolved.md) |
+| Light Blue Torchberry Candle Cake | `twilightdelight:light_blue_torchberry_candle_cake` | [Twilight's Flavors & Delight](../entries/twilights-flavors-delight.md) |
+| Light Gray Aurora Candle Cake | `twilightdelight:light_gray_aurora_candle_cake` | [Twilight's Flavors & Delight](../entries/twilights-flavors-delight.md) |
+| Light Gray Glacier Candle Cake | `twilightdelight:light_gray_glacier_candle_cake` | [Twilight's Flavors & Delight](../entries/twilights-flavors-delight.md) |
+| Light Gray Phytochemical Candle Cake | `twilightdelight:light_gray_phytochemical_candle_cake` | [Twilight's Flavors & Delight](../entries/twilights-flavors-delight.md) |
+| Light Gray Terracotta Planter | `agritechevolved:light_gray_terracotta_planter` | [Agritech: Evolved (ATE)](../entries/agritech-evolved.md) |
+| Light Gray Torchberry Candle Cake | `twilightdelight:light_gray_torchberry_candle_cake` | [Twilight's Flavors & Delight](../entries/twilights-flavors-delight.md) |
+| Lightning Curse | `arsdelight:lightning_curse` | [Ars Nouveau's Flavors & Delight](../entries/ars-nouveaus-flavors-delight.md) |
+| Lightspores Cheesecake | `jadensnetherexpansiondelight:lightspores_cheesecake` | [Jaden's Nether Expansion Delight](../entries/jadens-nether-expansion-delight.md) |
+| Lightspores Cheesecake Slice | `jadensnetherexpansiondelight:lightspores_cheesecake_slice` | [Jaden's Nether Expansion Delight](../entries/jadens-nether-expansion-delight.md) |
+| Lightspores Juice | `jadensnetherexpansiondelight:lightspores_juice` | [Jaden's Nether Expansion Delight](../entries/jadens-nether-expansion-delight.md) |
+| Lightspores Popsicle | `jadensnetherexpansiondelight:lightspores_popsicle` | [Jaden's Nether Expansion Delight](../entries/jadens-nether-expansion-delight.md) |
+| Lily Chicken Block | `twilightdelight:lily_chicken_block` | [Twilight's Flavors & Delight](../entries/twilights-flavors-delight.md) |
+| Lime | `pamhc2trees:limeitem` | [Pam's HarvestCraft 2 - Trees](../entries/pams-harvestcraft-2-trees.md) |
+| Lime Aurora Candle Cake | `twilightdelight:lime_aurora_candle_cake` | [Twilight's Flavors & Delight](../entries/twilights-flavors-delight.md) |
+| Lime Extract | `create_cola_factory:lime_extract` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Lime Fruit | `pamhc2trees:pamlime` | [Pam's HarvestCraft 2 - Trees](../entries/pams-harvestcraft-2-trees.md) |
+| Lime Glacier Candle Cake | `twilightdelight:lime_glacier_candle_cake` | [Twilight's Flavors & Delight](../entries/twilights-flavors-delight.md) |
+| Lime Jelly | `pamhc2foodextended:limejellyitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Lime Jelly Sandwich | `pamhc2foodextended:limejellysandwichitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Lime Jelly Toast | `pamhc2foodextended:limejellytoastitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Lime Juice | `pamhc2foodextended:limejuiceitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Lime Phytochemical Candle Cake | `twilightdelight:lime_phytochemical_candle_cake` | [Twilight's Flavors & Delight](../entries/twilights-flavors-delight.md) |
+| Lime Pie | `pamhc2foodextended:limepieitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Lime Sapling | `pamhc2trees:lime_sapling` | [Pam's HarvestCraft 2 - Trees](../entries/pams-harvestcraft-2-trees.md) |
+| Lime Smoothie | `pamhc2foodextended:limesmoothieitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Lime Terracotta Planter | `agritechevolved:lime_terracotta_planter` | [Agritech: Evolved (ATE)](../entries/agritech-evolved.md) |
+| Lime Torchberry Candle Cake | `twilightdelight:lime_torchberry_candle_cake` | [Twilight's Flavors & Delight](../entries/twilights-flavors-delight.md) |
+| Lime Yogurt | `pamhc2foodextended:limeyogurtitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Liver and Onions | `pamhc2foodextended:liverandonionsitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Liveroot Pork Fried Rice | `twilightdelight:liveroot_pork_fried_rice` | [Twilight's Flavors & Delight](../entries/twilights-flavors-delight.md) |
+| Liveroot Venison Noodle Soup | `twilightdelight:liveroot_venison_noodle_soup` | [Twilight's Flavors & Delight](../entries/twilights-flavors-delight.md) |
+| Loaded Baked Potato | `pamhc2foodextended:loadedbakedpotatoitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Lotus | `pamhc2crops:lotusitem` | [Pam's HarvestCraft 2 - Crops](../entries/pams-harvestcraft-2-crops.md) |
+| Lotus Crop | `pamhc2crops:pamlotuscrop` | [Pam's HarvestCraft 2 - Crops](../entries/pams-harvestcraft-2-crops.md) |
+| Lotus Seed | `pamhc2crops:lotusseeditem` | [Pam's HarvestCraft 2 - Crops](../entries/pams-harvestcraft-2-crops.md) |
+| Lox Bagel Sandwich | `pamhc2foodextended:loxbagelsandwichitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Lungfish | `sealife:lungfish` | [Sea Life](../entries/sea-life.md) |
+| Lungfish Spawn Egg | `sealife:lungfish_spawn_egg` | [Sea Life](../entries/sea-life.md) |
+| Lychee | `pamhc2trees:lycheeitem` | [Pam's HarvestCraft 2 - Trees](../entries/pams-harvestcraft-2-trees.md) |
+| Lychee Fruit | `pamhc2trees:pamlychee` | [Pam's HarvestCraft 2 - Trees](../entries/pams-harvestcraft-2-trees.md) |
+| Lychee Jelly | `pamhc2foodextended:lycheejellyitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Lychee Jelly Sandwich | `pamhc2foodextended:lycheejellysandwichitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Lychee Jelly Toast | `pamhc2foodextended:lycheejellytoastitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Lychee Juice | `pamhc2foodextended:lycheejuiceitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Lychee Pie | `pamhc2foodextended:lycheepieitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Lychee Sapling | `pamhc2trees:lychee_sapling` | [Pam's HarvestCraft 2 - Trees](../entries/pams-harvestcraft-2-trees.md) |
+| Lychee Smoothie | `pamhc2foodextended:lycheesmoothieitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Lychee Yogurt | `pamhc2foodextended:lycheeyogurtitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Mac n Cheese | `pamhc2foodcore:macncheeseitem` | [Pam's HarvestCraft 2 - Food Core](../entries/pams-harvestcraft-2-food-core.md) |
+| Magenta Aurora Candle Cake | `twilightdelight:magenta_aurora_candle_cake` | [Twilight's Flavors & Delight](../entries/twilights-flavors-delight.md) |
+| Magenta Glacier Candle Cake | `twilightdelight:magenta_glacier_candle_cake` | [Twilight's Flavors & Delight](../entries/twilights-flavors-delight.md) |
+| Magenta Phytochemical Candle Cake | `twilightdelight:magenta_phytochemical_candle_cake` | [Twilight's Flavors & Delight](../entries/twilights-flavors-delight.md) |
+| Magenta Terracotta Planter | `agritechevolved:magenta_terracotta_planter` | [Agritech: Evolved (ATE)](../entries/agritech-evolved.md) |
+| Magenta Torchberry Candle Cake | `twilightdelight:magenta_torchberry_candle_cake` | [Twilight's Flavors & Delight](../entries/twilights-flavors-delight.md) |
+| Magic Beans | `neapolitan:magic_beans` | [Neapolitan](../entries/neapolitan.md) |
+| Magic Cake Scroll | `twilightdelight:magic_cake_scroll` | [Twilight's Flavors & Delight](../entries/twilights-flavors-delight.md) |
+| Magma Cake | `mynethersdelight:magma_cake_block` | [My Nether's Delight](../entries/my-nethers-delight.md) |
+| Magma Cake Slice | `mynethersdelight:magma_cake_slice` | [My Nether's Delight](../entries/my-nethers-delight.md) |
+| Maize | `corn_delight:corn` | [Corn Delight[Forge]](../entries/corn-delight.md) |
+| Maloberry Jelly | `twilightdelight:maloberry_jelly` | [Twilight's Flavors & Delight](../entries/twilights-flavors-delight.md) |
+| Mango | `pamhc2trees:mangoitem` | [Pam's HarvestCraft 2 - Trees](../entries/pams-harvestcraft-2-trees.md) |
+| Mango Chutney | `pamhc2foodextended:mangochutneyitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Mango Fruit | `pamhc2trees:pammango` | [Pam's HarvestCraft 2 - Trees](../entries/pams-harvestcraft-2-trees.md) |
+| Mango Jelly | `pamhc2foodextended:mangojellyitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Mango Jelly Sandwich | `pamhc2foodextended:mangojellysandwichitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Mango Jelly Toast | `pamhc2foodextended:mangojellytoastitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Mango Juice | `pamhc2foodextended:mangojuiceitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Mango Pie | `pamhc2foodextended:mangopieitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Mango Sapling | `pamhc2trees:mango_sapling` | [Pam's HarvestCraft 2 - Trees](../entries/pams-harvestcraft-2-trees.md) |
+| Mango Smoothie | `pamhc2foodextended:mangosmoothieitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Mango Yogurt | `pamhc2foodextended:mangoyogurtitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Mangrove Cabinet | `twilightdelight:mangrove_cabinet` | [Twilight's Flavors & Delight](../entries/twilights-flavors-delight.md) |
+| Mangrove Planter | `agritechevolved:basic_mangrove_planter` | [Agritech: Evolved (ATE)](../entries/agritech-evolved.md) |
+| Manjuu | `pamhc2foodextended:manjuuitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Manta Ray | `sealife:manta_ray` | [Sea Life](../entries/sea-life.md) |
+| Manta Ray Spawn Egg | `sealife:manta_ray_spawn_egg` | [Sea Life](../entries/sea-life.md) |
+| Maple Candied Bacon | `pamhc2foodextended:maplecandiedbaconitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Maple Fruit Log | `pamhc2trees:pammaple` | [Pam's HarvestCraft 2 - Trees](../entries/pams-harvestcraft-2-trees.md) |
+| Maple Oatmeal | `pamhc2foodextended:mapleoatmealitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Maple Sapling | `pamhc2trees:maple_sapling` | [Pam's HarvestCraft 2 - Trees](../entries/pams-harvestcraft-2-trees.md) |
+| Maple Sausage | `pamhc2foodextended:maplesausageitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Maple Syrup Pancakes | `pamhc2foodextended:maplesyruppancakesitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Maple Syrup Waffles | `pamhc2foodextended:maplesyrupwafflesitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Marshmellows | `pamhc2foodcore:marshmellowsitem` | [Pam's HarvestCraft 2 - Food Core](../entries/pams-harvestcraft-2-food-core.md) |
+| Marzipan | `pamhc2foodextended:marzipanitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Mashed Potatoes | `pamhc2foodcore:mashedpotatoesitem` | [Pam's HarvestCraft 2 - Food Core](../entries/pams-harvestcraft-2-food-core.md) |
+| Mashed Potatoes Chicken Biscuit | `pamhc2foodextended:mashedpotatoeschickenbiscuititem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Mashed Sweet Potatoes | `pamhc2foodextended:mashedsweetpotatoesitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Mayonnaise | `pamhc2foodcore:mayonaiseitem` | [Pam's HarvestCraft 2 - Food Core](../entries/pams-harvestcraft-2-food-core.md) |
+| Maze Slime Wafer | `twilightdelight:maze_slime_wafer` | [Twilight's Flavors & Delight](../entries/twilights-flavors-delight.md) |
+| Maze Stove | `twilightdelight:maze_stove` | [Twilight's Flavors & Delight](../entries/twilights-flavors-delight.md) |
+| McPam | `pamhc2foodextended:mcpamitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Meat Feast Pizza | `pamhc2foodextended:meatfeastpizzaitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Meatloaf | `pamhc2foodcore:meatloafitem` | [Pam's HarvestCraft 2 - Food Core](../entries/pams-harvestcraft-2-food-core.md) |
+| Meatloaf Sandwich | `pamhc2foodextended:meatloafsandwichitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Meat Pie | `pamhc2foodextended:meatpieitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Meaty Stirfry | `pamhc2foodextended:meatystirfryitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Meef Wellington Block | `twilightdelight:meef_wellington_block` | [Twilight's Flavors & Delight](../entries/twilights-flavors-delight.md) |
+| Meef Wrap | `twilightdelight:meef_wrap` | [Twilight's Flavors & Delight](../entries/twilights-flavors-delight.md) |
+| Meesua | `pamhc2foodextended:meesuaitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Melon Donut | `pamhc2foodcore:melondonutitem` | [Pam's HarvestCraft 2 - Food Core](../entries/pams-harvestcraft-2-food-core.md) |
+| Melon Jelly | `pamhc2foodcore:melonjellyitem` | [Pam's HarvestCraft 2 - Food Core](../entries/pams-harvestcraft-2-food-core.md) |
+| Melon Jelly Sandwich | `pamhc2foodextended:melonjellysandwichitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Melon Jelly Toast | `pamhc2foodcore:melonjellytoastitem` | [Pam's HarvestCraft 2 - Food Core](../entries/pams-harvestcraft-2-food-core.md) |
+| Melon Juice | `pamhc2foodcore:melonjuiceitem` | [Pam's HarvestCraft 2 - Food Core](../entries/pams-harvestcraft-2-food-core.md) |
+| Melon Muffin | `pamhc2foodcore:melonmuffinitem` | [Pam's HarvestCraft 2 - Food Core](../entries/pams-harvestcraft-2-food-core.md) |
+| Melon Pie | `pamhc2foodcore:melonpieitem` | [Pam's HarvestCraft 2 - Food Core](../entries/pams-harvestcraft-2-food-core.md) |
+| Melon Popsicle | `pamhc2foodcore:melonpopsicleitem` | [Pam's HarvestCraft 2 - Food Core](../entries/pams-harvestcraft-2-food-core.md) |
+| Melon Smoothie | `pamhc2foodcore:melonsmoothieitem` | [Pam's HarvestCraft 2 - Food Core](../entries/pams-harvestcraft-2-food-core.md) |
+| Melon Yogurt | `pamhc2foodcore:melonyogurtitem` | [Pam's HarvestCraft 2 - Food Core](../entries/pams-harvestcraft-2-food-core.md) |
+| Mendosteen Chicken | `arsdelight:mendosteen_chicken` | [Ars Nouveau's Flavors & Delight](../entries/ars-nouveaus-flavors-delight.md) |
+| Mendosteen Crate | `arsdelight:mendosteen_crate` | [Ars Nouveau's Flavors & Delight](../entries/ars-nouveaus-flavors-delight.md) |
+| Mendosteen Hornbeer | `arsdelight:mendosteen_hornbeer` | [Ars Nouveau's Flavors & Delight](../entries/ars-nouveaus-flavors-delight.md) |
+| Mendosteen Jelly | `arsdelight:mendosteen_jelly` | [Ars Nouveau's Flavors & Delight](../entries/ars-nouveaus-flavors-delight.md) |
+| Mendosteen Pie | `arsdelight:mendosteen_pie` | [Ars Nouveau's Flavors & Delight](../entries/ars-nouveaus-flavors-delight.md) |
+| Mendosteen Pie Slice | `arsdelight:mendosteen_pie_slice` | [Ars Nouveau's Flavors & Delight](../entries/ars-nouveaus-flavors-delight.md) |
+| Mendosteen Tea | `arsdelight:mendosteen_tea` | [Ars Nouveau's Flavors & Delight](../entries/ars-nouveaus-flavors-delight.md) |
+| Meringue | `pamhc2foodextended:meringueitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Meringue Bombe | `pamhc2foodextended:meringuebombeitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Meringue Brownie | `pamhc2foodextended:meringuebrownieitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Meringue Cookie | `pamhc2foodextended:meringuecookieitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Meringue Roulade | `pamhc2foodextended:meringuerouladeitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Merveilleux | `pamhc2foodextended:merveilleuxitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Mettbrotchen | `pamhc2foodextended:mettbrotchenitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Milk Bottle | `neapolitan:milk_bottle` | [Neapolitan](../entries/neapolitan.md) |
+| Milk Cauldron | `neapolitan:milk_cauldron` | [Neapolitan](../entries/neapolitan.md) |
+| Milky 113 | `twilightdelight:milky_113` | [Twilight's Flavors & Delight](../entries/twilights-flavors-delight.md) |
+| Millet | `pamhc2crops:milletitem` | [Pam's HarvestCraft 2 - Crops](../entries/pams-harvestcraft-2-crops.md) |
+| Millet Crop | `pamhc2crops:pammilletcrop` | [Pam's HarvestCraft 2 - Crops](../entries/pams-harvestcraft-2-crops.md) |
+| Millet Seed | `pamhc2crops:milletseeditem` | [Pam's HarvestCraft 2 - Crops](../entries/pams-harvestcraft-2-crops.md) |
+| Minced Strider | `mynethersdelight:minced_strider` | [My Nether's Delight](../entries/my-nethers-delight.md) |
+| Mince Pie | `pamhc2foodextended:mincepieitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Mini Fridge | `create_cola_factory:mini_fridge` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Mining Cabinet | `twilightdelight:mining_cabinet` | [Twilight's Flavors & Delight](../entries/twilights-flavors-delight.md) |
+| Minnow | `sealife:minnow` | [Sea Life](../entries/sea-life.md) |
+| Minnow Spawn Egg | `sealife:minnow_spawn_egg` | [Sea Life](../entries/sea-life.md) |
+| Mint | `neapolitan:mint` | [Neapolitan](../entries/neapolitan.md) |
+| Mint Cake | `neapolitan:mint_cake` | [Neapolitan](../entries/neapolitan.md) |
+| Mint Cake with Black Candle | `neapolitan:black_mint_candle_cake` | [Neapolitan](../entries/neapolitan.md) |
+| Mint Cake with Blue Candle | `neapolitan:blue_mint_candle_cake` | [Neapolitan](../entries/neapolitan.md) |
+| Mint Cake with Brown Candle | `neapolitan:brown_mint_candle_cake` | [Neapolitan](../entries/neapolitan.md) |
+| Mint Cake with Candle | `neapolitan:mint_candle_cake` | [Neapolitan](../entries/neapolitan.md) |
+| Mint Cake with Cyan Candle | `neapolitan:cyan_mint_candle_cake` | [Neapolitan](../entries/neapolitan.md) |
+| Mint Cake with Gray Candle | `neapolitan:gray_mint_candle_cake` | [Neapolitan](../entries/neapolitan.md) |
+| Mint Cake with Green Candle | `neapolitan:green_mint_candle_cake` | [Neapolitan](../entries/neapolitan.md) |
+| Mint Cake with Light Blue Candle | `neapolitan:light_blue_mint_candle_cake` | [Neapolitan](../entries/neapolitan.md) |
+| Mint Cake with Light Gray Candle | `neapolitan:light_gray_mint_candle_cake` | [Neapolitan](../entries/neapolitan.md) |
+| Mint Cake with Lime Candle | `neapolitan:lime_mint_candle_cake` | [Neapolitan](../entries/neapolitan.md) |
+| Mint Cake with Magenta Candle | `neapolitan:magenta_mint_candle_cake` | [Neapolitan](../entries/neapolitan.md) |
+| Mint Cake with Orange Candle | `neapolitan:orange_mint_candle_cake` | [Neapolitan](../entries/neapolitan.md) |
+| Mint Cake with Pink Candle | `neapolitan:pink_mint_candle_cake` | [Neapolitan](../entries/neapolitan.md) |
+| Mint Cake with Purple Candle | `neapolitan:purple_mint_candle_cake` | [Neapolitan](../entries/neapolitan.md) |
+| Mint Cake with Red Candle | `neapolitan:red_mint_candle_cake` | [Neapolitan](../entries/neapolitan.md) |
+| Mint Cake with White Candle | `neapolitan:white_mint_candle_cake` | [Neapolitan](../entries/neapolitan.md) |
+| Mint Cake with Yellow Candle | `neapolitan:yellow_mint_candle_cake` | [Neapolitan](../entries/neapolitan.md) |
+| Mint Candies | `neapolitan:mint_candies` | [Neapolitan](../entries/neapolitan.md) |
+| Mint Chocolate | `neapolitan:mint_chocolate` | [Neapolitan](../entries/neapolitan.md) |
+| Mint Chocolate Chip Ice Cream | `pamhc2foodextended:mintchocolatechipicecreamitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Mint Ice Cream | `neapolitan:mint_ice_cream` | [Neapolitan](../entries/neapolitan.md) |
+| Mint Ice Cream Block | `neapolitan:mint_ice_cream_block` | [Neapolitan](../entries/neapolitan.md) |
+| Mint Leaves | `neapolitan:mint_leaves` | [Neapolitan](../entries/neapolitan.md) |
+| Mint Milkshake | `neapolitan:mint_milkshake` | [Neapolitan](../entries/neapolitan.md) |
+| Mint Milkshake Cauldron | `neapolitan:mint_milkshake_cauldron` | [Neapolitan](../entries/neapolitan.md) |
+| Mint Sprout | `neapolitan:mint_sprout` | [Neapolitan](../entries/neapolitan.md) |
+| Miso | `pamhc2foodextended:misosoupitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Miso Paste | `pamhc2foodextended:misopasteitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Mithril Cheese | `farmers_spell:mithril_cheese` | [Farmer's Spell 'n Spell Book](../entries/farmers-spell.md) |
+| Mixed Flower Salad | `pamhc2foodextended:mixedflowerssaladitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Mixed Salad | `pamhc2foodextended:mixedsaladitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Mixing Bowl | `pamhc2foodcore:mixingbowlitem` | [Pam's HarvestCraft 2 - Food Core](../entries/pams-harvestcraft-2-food-core.md) |
+| Mocha Ice Cream | `pamhc2foodextended:mochaicecreamitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Mochi | `pamhc2foodextended:mochiitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Mochi | `pamhc2foodextended:mochidessertitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Mochi Cake | `pamhc2foodextended:mochicakeitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Molasses Chicken | `pamhc2foodextended:molasseschickenitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Mozzerella Sticks | `pamhc2foodextended:mozzerellasticksitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Mulberry | `pamhc2crops:mulberryitem` | [Pam's HarvestCraft 2 - Crops](../entries/pams-harvestcraft-2-crops.md) |
+| Mulberry Crop | `pamhc2crops:pammulberrycrop` | [Pam's HarvestCraft 2 - Crops](../entries/pams-harvestcraft-2-crops.md) |
+| Mulberry Jelly | `pamhc2foodextended:mulberryjellyitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Mulberry Jelly Sandwich | `pamhc2foodextended:mulberryjellysandwichitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Mulberry Jelly Toast | `pamhc2foodextended:mulberryjellytoastitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Mulberry Juice | `pamhc2foodextended:mulberryjuiceitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Mulberry Pie | `pamhc2foodextended:mulberrypieitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Mulberry Seed | `pamhc2crops:mulberryseeditem` | [Pam's HarvestCraft 2 - Crops](../entries/pams-harvestcraft-2-crops.md) |
+| Mulberry Smoothie | `pamhc2foodextended:mulberrysmoothieitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Mulberry Yogurt | `pamhc2foodextended:mulberryyogurtitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Mulch | `agritechevolved:mulch` | [Agritech: Evolved (ATE)](../entries/agritech-evolved.md) |
+| Museli | `pamhc2foodextended:museliitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Mushgloom Colony | `twilightdelight:mushgloom_colony` | [Twilight's Flavors & Delight](../entries/twilights-flavors-delight.md) |
+| Mushgloom Meef Pasta | `twilightdelight:mushgloom_meef_pasta` | [Twilight's Flavors & Delight](../entries/twilights-flavors-delight.md) |
+| Mushgloom Sauce | `twilightdelight:mushgloom_sauce` | [Twilight's Flavors & Delight](../entries/twilights-flavors-delight.md) |
+| Mushroom Ketchup | `pamhc2foodextended:mushroomketchupitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Mushroom Ketchup Omelet | `pamhc2foodextended:mushroomketchupomeletitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Mushroom Lasagna | `pamhc2foodextended:mushroomlasagnaitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Mushroom Oil | `pamhc2foodextended:mushroomoilitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Mushroom Risotto | `pamhc2foodextended:mushroomrisottoitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Mushroom Steak | `pamhc2foodextended:mushroomsteakitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Music Disc | `neapolitan:music_disc_hullabaloo` | [Neapolitan](../entries/neapolitan.md) |
+| Mustard | `pamhc2foodextended:mustarditem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Mustard Seeds | `pamhc2crops:mustardseedsitem` | [Pam's HarvestCraft 2 - Crops](../entries/pams-harvestcraft-2-crops.md) |
+| Mustard Seeds Crop | `pamhc2crops:pammustardseedscrop` | [Pam's HarvestCraft 2 - Crops](../entries/pams-harvestcraft-2-crops.md) |
+| Mustard Seeds Seed | `pamhc2crops:mustardseedsseeditem` | [Pam's HarvestCraft 2 - Crops](../entries/pams-harvestcraft-2-crops.md) |
+| Musubi | `pamhc2foodextended:musubiitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Mutton Jerky | `pamhc2foodcore:muttonjerkyitem` | [Pam's HarvestCraft 2 - Food Core](../entries/pams-harvestcraft-2-food-core.md) |
+| Mutton Noodle Soup | `pamhc2foodcore:muttonnoodlesoupitem` | [Pam's HarvestCraft 2 - Food Core](../entries/pams-harvestcraft-2-food-core.md) |
+| Mutton Pot Pie | `pamhc2foodcore:muttonpotpieitem` | [Pam's HarvestCraft 2 - Food Core](../entries/pams-harvestcraft-2-food-core.md) |
+| Naan | `pamhc2foodextended:naanitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Nachoes | `pamhc2foodextended:nachoesitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Nachos | `corn_delight:nachos_bowl` | [Corn Delight[Forge]](../entries/corn-delight.md) |
+| Nachos (feast) | `corn_delight:nachos_block` | [Corn Delight[Forge]](../entries/corn-delight.md) |
+| Naga Chip | `twilightdelight:naga_chip` | [Twilight's Flavors & Delight](../entries/twilights-flavors-delight.md) |
+| Naga Meatball Congee | `twilightdelight:naga_meatball_congee` | [Twilight's Flavors & Delight](../entries/twilights-flavors-delight.md) |
+| Naga Skewers | `twilightdelight:naga_skewers` | [Twilight's Flavors & Delight](../entries/twilights-flavors-delight.md) |
+| Naga Stew | `twilightdelight:naga_stew` | [Twilight's Flavors & Delight](../entries/twilights-flavors-delight.md) |
+| Neapolitan Ice Cream | `neapolitan:neapolitan_ice_cream` | [Neapolitan](../entries/neapolitan.md) |
+| Neon Tetra | `sealife:neon_tetra` | [Sea Life](../entries/sea-life.md) |
+| Neon Tetra Spawn Egg | `sealife:neon_tetra_spawn_egg` | [Sea Life](../entries/sea-life.md) |
+| Neopolitan Ice Cream | `pamhc2foodextended:neapolitanicecreamitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Nether Berry Ice Cream | `twilightdelight:nether_berry_ice_cream` | [Twilight's Flavors & Delight](../entries/twilights-flavors-delight.md) |
+| Nether Brick Cabinet | `mynethersdelight:nether_bricks_cabinet` | [My Nether's Delight](../entries/my-nethers-delight.md) |
+| Nether Burger | `mynethersdelight:nether_burger` | [My Nether's Delight](../entries/my-nethers-delight.md) |
+| Nether Dog Food | `jadensnetherexpansiondelight:nether_dog_food` | [Jaden's Nether Expansion Delight](../entries/jadens-nether-expansion-delight.md) |
+| Nether Hamburger | `jadensnetherexpansiondelight:nether_hamburger` | [Jaden's Nether Expansion Delight](../entries/jadens-nether-expansion-delight.md) |
+| Nether Stove | `mynethersdelight:nether_bricks_soul_stove` | [My Nether's Delight](../entries/my-nethers-delight.md) |
+| Nether Stove | `mynethersdelight:nether_stove` | [My Nether's Delight](../entries/my-nethers-delight.md) |
+| Nether Stove | `mynethersdelight:nether_bricks_stove` | [My Nether's Delight](../entries/my-nethers-delight.md) |
+| Nettles | `pamhc2crops:nettlesitem` | [Pam's HarvestCraft 2 - Crops](../entries/pams-harvestcraft-2-crops.md) |
+| Nettles Crop | `pamhc2crops:pamnettlescrop` | [Pam's HarvestCraft 2 - Crops](../entries/pams-harvestcraft-2-crops.md) |
+| Nettles Seed | `pamhc2crops:nettlesseeditem` | [Pam's HarvestCraft 2 - Crops](../entries/pams-harvestcraft-2-crops.md) |
+| Neutralized Bombegranate Jam | `arsdelight:neutralized_bombegrante_jam` | [Ars Nouveau's Flavors & Delight](../entries/ars-nouveaus-flavors-delight.md) |
+| Neutralized Flashpine Jam | `arsdelight:neutralized_flashpine_jam` | [Ars Nouveau's Flavors & Delight](../entries/ars-nouveaus-flavors-delight.md) |
+| Neutralized Frostaya Jam | `arsdelight:neutralized_frostaya_jam` | [Ars Nouveau's Flavors & Delight](../entries/ars-nouveaus-flavors-delight.md) |
+| Nightspores Cheesecake | `jadensnetherexpansiondelight:nightspores_cheesecake` | [Jaden's Nether Expansion Delight](../entries/jadens-nether-expansion-delight.md) |
+| Nightspores Cheesecake Slice | `jadensnetherexpansiondelight:nightspores_cheesecake_slice` | [Jaden's Nether Expansion Delight](../entries/jadens-nether-expansion-delight.md) |
+| Nightspores Juice | `jadensnetherexpansiondelight:nightspores_juice` | [Jaden's Nether Expansion Delight](../entries/jadens-nether-expansion-delight.md) |
+| Nightspores Popsicle | `jadensnetherexpansiondelight:nightspores_popsicle` | [Jaden's Nether Expansion Delight](../entries/jadens-nether-expansion-delight.md) |
+| Noodle Soup | `pamhc2foodcore:noodlesoupitem` | [Pam's HarvestCraft 2 - Food Core](../entries/pams-harvestcraft-2-food-core.md) |
+| Nopales | `pamhc2crops:nopalesitem` | [Pam's HarvestCraft 2 - Crops](../entries/pams-harvestcraft-2-crops.md) |
+| Nopales Crop | `pamhc2crops:pamnopalescrop` | [Pam's HarvestCraft 2 - Crops](../entries/pams-harvestcraft-2-crops.md) |
+| Nopales Salad | `pamhc2foodextended:nopalessaladitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Nopales Seed | `pamhc2crops:nopalesseeditem` | [Pam's HarvestCraft 2 - Crops](../entries/pams-harvestcraft-2-crops.md) |
+| Northern Pike | `sealife:northern_pike` | [Sea Life](../entries/sea-life.md) |
+| Northern Pike Spawn Egg | `sealife:northern_pike_spawn_egg` | [Sea Life](../entries/sea-life.md) |
+| Nutmeg | `pamhc2trees:nutmegitem` | [Pam's HarvestCraft 2 - Trees](../entries/pams-harvestcraft-2-trees.md) |
+| Nutmeg Fruit | `pamhc2trees:pamnutmeg` | [Pam's HarvestCraft 2 - Trees](../entries/pams-harvestcraft-2-trees.md) |
+| Nutmeg Sapling | `pamhc2trees:nutmeg_sapling` | [Pam's HarvestCraft 2 - Trees](../entries/pams-harvestcraft-2-trees.md) |
+| Nut Topped Ice Cream | `pamhc2foodextended:nuttoppedicecreamitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Oak Planter | `agritechevolved:basic_planter` | [Agritech: Evolved (ATE)](../entries/agritech-evolved.md) |
+| Oak-Skin Pumpkin Soup | `farmers_spell:pumpkin_soup` | [Farmer's Spell 'n Spell Book](../entries/farmers-spell.md) |
+| Oatmeal Raison Cookies | `pamhc2foodextended:oatmealraisincookiesitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Oats | `pamhc2crops:oatsitem` | [Pam's HarvestCraft 2 - Crops](../entries/pams-harvestcraft-2-crops.md) |
+| Oats Crop | `pamhc2crops:pamoatscrop` | [Pam's HarvestCraft 2 - Crops](../entries/pams-harvestcraft-2-crops.md) |
+| Oats Seed | `pamhc2crops:oatsseeditem` | [Pam's HarvestCraft 2 - Crops](../entries/pams-harvestcraft-2-crops.md) |
+| Ochre Cookie | `jadensnetherexpansiondelight:ochre_cookie` | [Jaden's Nether Expansion Delight](../entries/jadens-nether-expansion-delight.md) |
+| Ochre Sauce | `jadensnetherexpansiondelight:ochre_sauce` | [Jaden's Nether Expansion Delight](../entries/jadens-nether-expansion-delight.md) |
+| Okra | `pamhc2crops:okraitem` | [Pam's HarvestCraft 2 - Crops](../entries/pams-harvestcraft-2-crops.md) |
+| Okra Chips | `pamhc2foodextended:okrachipsitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Okra Creole | `pamhc2foodextended:okracreoleitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Okra Crop | `pamhc2crops:pamokracrop` | [Pam's HarvestCraft 2 - Crops](../entries/pams-harvestcraft-2-crops.md) |
+| Okra Seed | `pamhc2crops:okraseeditem` | [Pam's HarvestCraft 2 - Crops](../entries/pams-harvestcraft-2-crops.md) |
+| Old Boot | `sealife:old_boot` | [Sea Life](../entries/sea-life.md) |
+| Old World Veggie Soup | `pamhc2foodextended:oldworldveggiesoupitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Olive | `pamhc2trees:oliveitem` | [Pam's HarvestCraft 2 - Trees](../entries/pams-harvestcraft-2-trees.md) |
+| Olive Fruit | `pamhc2trees:pamolive` | [Pam's HarvestCraft 2 - Trees](../entries/pams-harvestcraft-2-trees.md) |
+| Olive Sapling | `pamhc2trees:olive_sapling` | [Pam's HarvestCraft 2 - Trees](../entries/pams-harvestcraft-2-trees.md) |
+| Omazeo | `twilightdelight:omazeo` | [Twilight's Flavors & Delight](../entries/twilights-flavors-delight.md) |
+| Omelet | `pamhc2foodextended:omeletitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Omurice | `pamhc2foodextended:omuriceitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Onigiri | `pamhc2foodextended:onigiriitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Onion | `pamhc2crops:onionitem` | [Pam's HarvestCraft 2 - Crops](../entries/pams-harvestcraft-2-crops.md) |
+| Onion Crop | `pamhc2crops:pamonioncrop` | [Pam's HarvestCraft 2 - Crops](../entries/pams-harvestcraft-2-crops.md) |
+| Onion Hamburger | `pamhc2foodextended:onionhamburgeritem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Onion Rings | `pamhc2foodextended:onionringsitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Onion Seed | `pamhc2crops:onionseeditem` | [Pam's HarvestCraft 2 - Crops](../entries/pams-harvestcraft-2-crops.md) |
+| Orange | `pamhc2trees:orangeitem` | [Pam's HarvestCraft 2 - Trees](../entries/pams-harvestcraft-2-trees.md) |
+| Orange Aurora Candle Cake | `twilightdelight:orange_aurora_candle_cake` | [Twilight's Flavors & Delight](../entries/twilights-flavors-delight.md) |
+| Orange Chicken | `pamhc2foodextended:orangechickenitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Orange Cream Extract | `create_cola_factory:orange_cream_extract` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Orange Fruit | `pamhc2trees:pamorange` | [Pam's HarvestCraft 2 - Trees](../entries/pams-harvestcraft-2-trees.md) |
+| Orange Ginger Beef | `pamhc2foodextended:orangegingerbeefitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Orange Glacier Candle Cake | `twilightdelight:orange_glacier_candle_cake` | [Twilight's Flavors & Delight](../entries/twilights-flavors-delight.md) |
+| Orange Jelly | `pamhc2foodextended:orangejellyitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Orange Jelly Sandwich | `pamhc2foodextended:orangejellysandwichitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Orange Jelly Toast | `pamhc2foodextended:orangejellytoastitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Orange Juice | `pamhc2foodextended:orangejuiceitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Orange Phytochemical Candle Cake | `twilightdelight:orange_phytochemical_candle_cake` | [Twilight's Flavors & Delight](../entries/twilights-flavors-delight.md) |
+| Orange Pie | `pamhc2foodextended:orangepieitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Orange Sapling | `pamhc2trees:orange_sapling` | [Pam's HarvestCraft 2 - Trees](../entries/pams-harvestcraft-2-trees.md) |
+| Orange Smoothie | `pamhc2foodextended:orangesmoothieitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Orange Soda | `pamhc2foodextended:orangesodaitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Orange Terracotta Planter | `agritechevolved:orange_terracotta_planter` | [Agritech: Evolved (ATE)](../entries/agritech-evolved.md) |
+| Orange Torchberry Candle Cake | `twilightdelight:orange_torchberry_candle_cake` | [Twilight's Flavors & Delight](../entries/twilights-flavors-delight.md) |
+| Orange Vanilla Extract | `create_cola_factory:orange_vanilla_extract` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Orange Yogurt | `pamhc2foodextended:orangeyogurtitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Oreo Extract | `create_cola_factory:oreo_extract` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Oven Roasted Cauliflower | `pamhc2foodextended:ovenroastedcaulifloweritem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Overworld Berry Ice Cream | `twilightdelight:overworld_berry_ice_cream` | [Twilight's Flavors & Delight](../entries/twilights-flavors-delight.md) |
+| Oyster Sauce | `pamhc2foodextended:oystersauceitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| P8 Juice | `pamhc2foodcore:p8juiceitem` | [Pam's HarvestCraft 2 - Food Core](../entries/pams-harvestcraft-2-food-core.md) |
+| Pad Thai | `pamhc2foodextended:padthaiitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Pam Bits Box | `pamhc2foodextended:pambitsboxitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Pancakes | `pamhc2foodextended:pancakesitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Paneer | `pamhc2foodextended:paneeritem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Paneer Tikka Masala | `pamhc2foodextended:paneertikkamasalaitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Pan-Fried Frost Egg | `farmers_spell:fired_ice_egg` | [Farmer's Spell 'n Spell Book](../entries/farmers-spell.md) |
+| Papaya | `pamhc2trees:papayaitem` | [Pam's HarvestCraft 2 - Trees](../entries/pams-harvestcraft-2-trees.md) |
+| Papaya Fruit | `pamhc2trees:pampapaya` | [Pam's HarvestCraft 2 - Trees](../entries/pams-harvestcraft-2-trees.md) |
+| Papaya Jelly | `pamhc2foodextended:papayajellyitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Papaya Jelly Sandwich | `pamhc2foodextended:papayajellysandwichitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Papaya Jelly Toast | `pamhc2foodextended:papayajellytoastitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Papaya Juice | `pamhc2foodextended:papayajuiceitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Papaya Pie | `pamhc2foodextended:papayapieitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Papaya Sapling | `pamhc2trees:papaya_sapling` | [Pam's HarvestCraft 2 - Trees](../entries/pams-harvestcraft-2-trees.md) |
+| Papaya Smoothie | `pamhc2foodextended:papayasmoothieitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Papaya Yogurt | `pamhc2foodextended:papayayogurtitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Paperbark Fruit Log | `pamhc2trees:pampaperbark` | [Pam's HarvestCraft 2 - Trees](../entries/pams-harvestcraft-2-trees.md) |
+| Paperbark Sapling | `pamhc2trees:paperbark_sapling` | [Pam's HarvestCraft 2 - Trees](../entries/pams-harvestcraft-2-trees.md) |
+| Papyrus | `pamhc2crops:papyrusitem` | [Pam's HarvestCraft 2 - Crops](../entries/pams-harvestcraft-2-crops.md) |
+| Papyrus Crop | `pamhc2crops:pampapyruscrop` | [Pam's HarvestCraft 2 - Crops](../entries/pams-harvestcraft-2-crops.md) |
+| Papyrus Seed | `pamhc2crops:papyrusseeditem` | [Pam's HarvestCraft 2 - Crops](../entries/pams-harvestcraft-2-crops.md) |
+| Paradise Burger | `pamhc2foodextended:paradiseburgeritem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Parsnip | `pamhc2crops:parsnipitem` | [Pam's HarvestCraft 2 - Crops](../entries/pams-harvestcraft-2-crops.md) |
+| Parsnip Crop | `pamhc2crops:pamparsnipcrop` | [Pam's HarvestCraft 2 - Crops](../entries/pams-harvestcraft-2-crops.md) |
+| Parsnip Seed | `pamhc2crops:parsnipseeditem` | [Pam's HarvestCraft 2 - Crops](../entries/pams-harvestcraft-2-crops.md) |
+| Passionfruit | `pamhc2trees:passionfruititem` | [Pam's HarvestCraft 2 - Trees](../entries/pams-harvestcraft-2-trees.md) |
+| Passionfruit Fruit | `pamhc2trees:pampassionfruit` | [Pam's HarvestCraft 2 - Trees](../entries/pams-harvestcraft-2-trees.md) |
+| Passionfruit Sapling | `pamhc2trees:passionfruit_sapling` | [Pam's HarvestCraft 2 - Trees](../entries/pams-harvestcraft-2-trees.md) |
+| Passonfruit Jelly | `pamhc2foodextended:passionfruitjellyitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Passonfruit Jelly Sandwich | `pamhc2foodextended:passionfruitjellysandwichitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Passonfruit Jelly Toast | `pamhc2foodextended:passionfruitjellytoastitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Passonfruit Juice | `pamhc2foodextended:passionfruitjuiceitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Passonfruit Pie | `pamhc2foodextended:passionfruitpieitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Passonfruit Smoothie | `pamhc2foodextended:passionfruitsmoothieitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Passonfruit Yogurt | `pamhc2foodextended:passionfruityogurtitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Pasta | `pamhc2foodcore:pastaitem` | [Pam's HarvestCraft 2 - Food Core](../entries/pams-harvestcraft-2-food-core.md) |
+| Pasta Gardenia | `pamhc2foodextended:pastagardeniaitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Pasta with Cooked Hogham | `jadensnetherexpansiondelight:pasta_with_cooked_hogham` | [Jaden's Nether Expansion Delight](../entries/jadens-nether-expansion-delight.md) |
+| Pavlova | `pamhc2foodextended:pavlovaitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Pawpaw | `pamhc2trees:pawpawitem` | [Pam's HarvestCraft 2 - Trees](../entries/pams-harvestcraft-2-trees.md) |
+| Pawpaw Fruit | `pamhc2trees:pampawpaw` | [Pam's HarvestCraft 2 - Trees](../entries/pams-harvestcraft-2-trees.md) |
+| Pawpaw Jelly | `pamhc2foodextended:pawpawjellyitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Pawpaw Jelly Sandwich | `pamhc2foodextended:pawpawjellysandwichitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Pawpaw Jelly Toast | `pamhc2foodextended:pawpawjellytoastitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Pawpaw Juice | `pamhc2foodextended:pawpawjuiceitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Pawpaw Pie | `pamhc2foodextended:pawpawpieitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Pawpaw Sapling | `pamhc2trees:pawpaw_sapling` | [Pam's HarvestCraft 2 - Trees](../entries/pams-harvestcraft-2-trees.md) |
+| Pawpaw Smoothie | `pamhc2foodextended:pawpawsmoothieitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Pawpaw Yogurt | `pamhc2foodextended:pawpawyogurtitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Peach | `pamhc2trees:peachitem` | [Pam's HarvestCraft 2 - Trees](../entries/pams-harvestcraft-2-trees.md) |
+| Peach Cobbler | `pamhc2foodextended:peachcobbleritem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Peaches and Cream Oatmeal | `pamhc2foodextended:peachesandcreamoatmealitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Peach Fruit | `pamhc2trees:pampeach` | [Pam's HarvestCraft 2 - Trees](../entries/pams-harvestcraft-2-trees.md) |
+| Peach Jelly | `pamhc2foodextended:peachjellyitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Peach Jelly Sandwich | `pamhc2foodextended:peachjellysandwichitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Peach Jelly Toast | `pamhc2foodextended:peachjellytoastitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Peach Juice | `pamhc2foodextended:peachjuiceitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Peach Pie | `pamhc2foodextended:peachpieitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Peach Sapling | `pamhc2trees:peach_sapling` | [Pam's HarvestCraft 2 - Trees](../entries/pams-harvestcraft-2-trees.md) |
+| Peach Smoothie | `pamhc2foodextended:peachsmoothieitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Peach Yogurt | `pamhc2foodextended:peachyogurtitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Peanut | `pamhc2crops:peanutitem` | [Pam's HarvestCraft 2 - Crops](../entries/pams-harvestcraft-2-crops.md) |
+| Peanut Butter | `pamhc2foodextended:peanutbutteritem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Peanut Butter and Banana Sandwich | `pamhc2foodextended:peanutbutterbananasandwichitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Peanut Butter and Pancakes | `pamhc2foodextended:peanutbutterbananapancakesitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Peanut Butter Chocolate Bar | `pamhc2foodextended:peanutchocolatebaritem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Peanut Butter Cookies | `pamhc2foodextended:peanutbuttercookiesitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Peanut Butter Cup | `pamhc2foodextended:peanutbuttercupitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Peanut Crop | `pamhc2crops:pampeanutcrop` | [Pam's HarvestCraft 2 - Crops](../entries/pams-harvestcraft-2-crops.md) |
+| Peanut Seed | `pamhc2crops:peanutseeditem` | [Pam's HarvestCraft 2 - Crops](../entries/pams-harvestcraft-2-crops.md) |
+| Pear | `pamhc2trees:pearitem` | [Pam's HarvestCraft 2 - Trees](../entries/pams-harvestcraft-2-trees.md) |
+| Pear Fruit | `pamhc2trees:pampear` | [Pam's HarvestCraft 2 - Trees](../entries/pams-harvestcraft-2-trees.md) |
+| Pear Jelly | `pamhc2foodextended:pearjellyitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Pear Jelly Sandwich | `pamhc2foodextended:pearjellysandwichitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Pear Jelly Toast | `pamhc2foodextended:pearjellytoastitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Pear Juice | `pamhc2foodextended:pearjuiceitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Pearlescent Cookie | `jadensnetherexpansiondelight:pearlescent_cookie` | [Jaden's Nether Expansion Delight](../entries/jadens-nether-expansion-delight.md) |
+| Pearlescent Sauce | `jadensnetherexpansiondelight:pearlescent_sauce` | [Jaden's Nether Expansion Delight](../entries/jadens-nether-expansion-delight.md) |
+| Pear Pie | `pamhc2foodextended:pearpieitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Pear Sapling | `pamhc2trees:pear_sapling` | [Pam's HarvestCraft 2 - Trees](../entries/pams-harvestcraft-2-trees.md) |
+| Pear Smoothie | `pamhc2foodextended:pearsmoothieitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Pear Yogurt | `pamhc2foodextended:pearyogurtitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Peas | `pamhc2crops:peasitem` | [Pam's HarvestCraft 2 - Crops](../entries/pams-harvestcraft-2-crops.md) |
+| Peas and Celery | `pamhc2foodextended:peasandceleryitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Peas and Ham Soup | `pamhc2foodextended:peaandhamsoupitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Peas Crop | `pamhc2crops:pampeascrop` | [Pam's HarvestCraft 2 - Crops](../entries/pams-harvestcraft-2-crops.md) |
+| Peas Seed | `pamhc2crops:peasseeditem` | [Pam's HarvestCraft 2 - Crops](../entries/pams-harvestcraft-2-crops.md) |
+| Pecan | `pamhc2trees:pecanitem` | [Pam's HarvestCraft 2 - Trees](../entries/pams-harvestcraft-2-trees.md) |
+| Pecan Butter | `pamhc2foodextended:pecanbutteritem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Pecan Fruit | `pamhc2trees:pampecan` | [Pam's HarvestCraft 2 - Trees](../entries/pams-harvestcraft-2-trees.md) |
+| Pecan Pie | `pamhc2foodextended:pecanpieitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Pecan Sapling | `pamhc2trees:pecan_sapling` | [Pam's HarvestCraft 2 - Trees](../entries/pams-harvestcraft-2-trees.md) |
+| Pemmican | `pamhc2foodextended:pemmicanitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Peppercorn | `pamhc2trees:peppercornitem` | [Pam's HarvestCraft 2 - Trees](../entries/pams-harvestcraft-2-trees.md) |
+| Peppercorn Fruit | `pamhc2trees:pampeppercorn` | [Pam's HarvestCraft 2 - Trees](../entries/pams-harvestcraft-2-trees.md) |
+| Peppercorn Sapling | `pamhc2trees:peppercorn_sapling` | [Pam's HarvestCraft 2 - Trees](../entries/pams-harvestcraft-2-trees.md) |
+| Peppermint | `pamhc2foodextended:peppermintitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Pepperoni | `pamhc2foodextended:pepperoniitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Pepperoni Pizza | `pamhc2foodextended:pepperonipizzaitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Pepper Powder | `barbequesdelight:pepper_powder` | [Barbeque's Delight [Forge/NeoForge]](../entries/barbeques-delight.md) |
+| Pepper Powder | `mynethersdelight:pepper_powder` | [My Nether's Delight](../entries/my-nethers-delight.md) |
+| Pepper Stir Fry | `pamhc2foodextended:pepperstirfryitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Perch | `sealife:perch` | [Sea Life](../entries/sea-life.md) |
+| Perch Spawn Egg | `sealife:perch_spawn_egg` | [Sea Life](../entries/sea-life.md) |
+| Permafrost Popsicle | `farmers_spell:permafrost_popsicle` | [Farmer's Spell 'n Spell Book](../entries/farmers-spell.md) |
+| Persimmon | `pamhc2trees:persimmonitem` | [Pam's HarvestCraft 2 - Trees](../entries/pams-harvestcraft-2-trees.md) |
+| Persimmon Fruit | `pamhc2trees:pampersimmon` | [Pam's HarvestCraft 2 - Trees](../entries/pams-harvestcraft-2-trees.md) |
+| Persimmon Jelly | `pamhc2foodextended:persimmonjellyitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Persimmon Jelly Sandwich | `pamhc2foodextended:persimmonjellysandwichitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Persimmon Jelly Toast | `pamhc2foodextended:persimmonjellytoastitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Persimmon Juice | `pamhc2foodextended:persimmonjuiceitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Persimmon Pie | `pamhc2foodextended:persimmonpieitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Persimmon Sapling | `pamhc2trees:persimmon_sapling` | [Pam's HarvestCraft 2 - Trees](../entries/pams-harvestcraft-2-trees.md) |
+| Persimmon Smoothie | `pamhc2foodextended:persimmonsmoothieitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Persimmon Yogurt | `pamhc2foodextended:persimmonyogurtitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Phantom Blessing | `twilightdelight:phantom_blessing` | [Twilight's Flavors & Delight](../entries/twilights-flavors-delight.md) |
+| Phantom Bone | `twilightdelight:phantom_bone` | [Twilight's Flavors & Delight](../entries/twilights-flavors-delight.md) |
+| Phantom Bone Broth | `twilightdelight:phantom_bone_broth` | [Twilight's Flavors & Delight](../entries/twilights-flavors-delight.md) |
+| Phantom Energy Bar | `twilightdelight:phantom_energy_bar` | [Twilight's Flavors & Delight](../entries/twilights-flavors-delight.md) |
+| Pho | `pamhc2foodextended:phoitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Phytochemical Cake | `twilightdelight:phytochemical_cake` | [Twilight's Flavors & Delight](../entries/twilights-flavors-delight.md) |
+| Phytochemical Cake Slice | `twilightdelight:phytochemical_cake_slice` | [Twilight's Flavors & Delight](../entries/twilights-flavors-delight.md) |
+| Phytochemical Candle Cake | `twilightdelight:phytochemical_candle_cake` | [Twilight's Flavors & Delight](../entries/twilights-flavors-delight.md) |
+| Phytochemical Ice Cream | `twilightdelight:phytochemical_ice_cream` | [Twilight's Flavors & Delight](../entries/twilights-flavors-delight.md) |
+| Phytochemical Juice | `twilightdelight:phytochemical_juice` | [Twilight's Flavors & Delight](../entries/twilights-flavors-delight.md) |
+| Phytochemical Milkshake | `twilightdelight:phytochemical_milkshake` | [Twilight's Flavors & Delight](../entries/twilights-flavors-delight.md) |
+| Pickerel | `sealife:pickerel` | [Sea Life](../entries/sea-life.md) |
+| Pickerel Spawn Egg | `sealife:pickerel_spawn_egg` | [Sea Life](../entries/sea-life.md) |
+| Pickled Beets | `pamhc2foodcore:pickledbeetsitem` | [Pam's HarvestCraft 2 - Food Core](../entries/pams-harvestcraft-2-food-core.md) |
+| Pickled Onions | `pamhc2foodextended:pickledonionsitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Pickles | `pamhc2foodextended:picklesitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Pina Colada | `pamhc2foodextended:pinacoladaitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Pineapple | `pamhc2crops:pineappleitem` | [Pam's HarvestCraft 2 - Crops](../entries/pams-harvestcraft-2-crops.md) |
+| Pineapple Crop | `pamhc2crops:pampineapplecrop` | [Pam's HarvestCraft 2 - Crops](../entries/pams-harvestcraft-2-crops.md) |
+| Pineapple Extract | `create_cola_factory:pineapple_extract` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Pineapple Ham | `pamhc2foodextended:pineapplehamitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Pineapple Jelly | `pamhc2foodextended:pineapplejellyitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Pineapple Jelly Sandwich | `pamhc2foodextended:pineapplejellysandwichitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Pineapple Jelly Toast | `pamhc2foodextended:pineapplejellytoastitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Pineapple Juice | `pamhc2foodextended:pineapplejuiceitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Pineapple Pie | `pamhc2foodextended:pineapplepieitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Pineapple Seed | `pamhc2crops:pineappleseeditem` | [Pam's HarvestCraft 2 - Crops](../entries/pams-harvestcraft-2-crops.md) |
+| Pineapple Smoothie | `pamhc2foodextended:pineapplesmoothieitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Pineapple Upside-down Cake | `pamhc2foodextended:pineappleupsidedowncakeitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Pineapple Yogurt | `pamhc2foodextended:pineappleyogurtitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Pinenut Fruit | `pamhc2trees:pampinenut` | [Pam's HarvestCraft 2 - Trees](../entries/pams-harvestcraft-2-trees.md) |
+| Pinenuts | `pamhc2trees:pinenutitem` | [Pam's HarvestCraft 2 - Trees](../entries/pams-harvestcraft-2-trees.md) |
+| Pinenut Sapling | `pamhc2trees:pinenut_sapling` | [Pam's HarvestCraft 2 - Trees](../entries/pams-harvestcraft-2-trees.md) |
+| Pink Aurora Candle Cake | `twilightdelight:pink_aurora_candle_cake` | [Twilight's Flavors & Delight](../entries/twilights-flavors-delight.md) |
+| Pinkel | `pamhc2foodextended:pinkelitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Pink Glacier Candle Cake | `twilightdelight:pink_glacier_candle_cake` | [Twilight's Flavors & Delight](../entries/twilights-flavors-delight.md) |
+| Pink Phytochemical Candle Cake | `twilightdelight:pink_phytochemical_candle_cake` | [Twilight's Flavors & Delight](../entries/twilights-flavors-delight.md) |
+| Pink Terracotta Planter | `agritechevolved:pink_terracotta_planter` | [Agritech: Evolved (ATE)](../entries/agritech-evolved.md) |
+| Pink Torchberry Candle Cake | `twilightdelight:pink_torchberry_candle_cake` | [Twilight's Flavors & Delight](../entries/twilights-flavors-delight.md) |
+| Piranha | `sealife:piranha` | [Sea Life](../entries/sea-life.md) |
+| Piranha Spawn Egg | `sealife:piranha_spawn_egg` | [Sea Life](../entries/sea-life.md) |
+| Pirate Treasure | `sealife:pirate_treasure` | [Sea Life](../entries/sea-life.md) |
+| Pistachio | `pamhc2trees:pistachioitem` | [Pam's HarvestCraft 2 - Trees](../entries/pams-harvestcraft-2-trees.md) |
+| Pistachio Butter | `pamhc2foodextended:pistachiobutteritem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Pistachio Fruit | `pamhc2trees:pampistachio` | [Pam's HarvestCraft 2 - Trees](../entries/pams-harvestcraft-2-trees.md) |
+| Pistachio Sapling | `pamhc2trees:pistachio_sapling` | [Pam's HarvestCraft 2 - Trees](../entries/pams-harvestcraft-2-trees.md) |
+| Pitepalt | `pamhc2foodextended:pitepaltitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Pizza Slice | `pamhc2foodextended:pizzasliceitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Pizza Soup | `pamhc2foodextended:pizzasoupitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Plain Donut | `pamhc2foodcore:plaindonutitem` | [Pam's HarvestCraft 2 - Food Core](../entries/pams-harvestcraft-2-food-core.md) |
+| Plantain Spider Spawn Egg | `neapolitan:plantain_spider_spawn_egg` | [Neapolitan](../entries/neapolitan.md) |
+| Plate of Cold Striderloaf | `mynethersdelight:plate_of_cold_striderloaf` | [My Nether's Delight](../entries/my-nethers-delight.md) |
+| Plate of Delicious In Maze | `twilightdelight:plate_of_delicious_in_maze` | [Twilight's Flavors & Delight](../entries/twilights-flavors-delight.md) |
+| Plate of Fiery Snakes | `twilightdelight:plate_of_fiery_snakes` | [Twilight's Flavors & Delight](../entries/twilights-flavors-delight.md) |
+| Plate of Ghasta with Cream | `mynethersdelight:plate_of_ghasta_with_cream` | [My Nether's Delight](../entries/my-nethers-delight.md) |
+| Plate of Lily Chicken | `twilightdelight:plate_of_lily_chicken` | [Twilight's Flavors & Delight](../entries/twilights-flavors-delight.md) |
+| Plate of Meef Wellington | `twilightdelight:plate_of_meef_wellington` | [Twilight's Flavors & Delight](../entries/twilights-flavors-delight.md) |
+| Plate of Saucy Grilled Naga | `twilightdelight:plate_of_saucy_grilled_naga` | [Twilight's Flavors & Delight](../entries/twilights-flavors-delight.md) |
+| Plate of Striderloaf | `mynethersdelight:plate_of_striderloaf` | [My Nether's Delight](../entries/my-nethers-delight.md) |
+| Plate of Stuffed Hoglin | `mynethersdelight:plate_of_stuffed_hoglin` | [My Nether's Delight](../entries/my-nethers-delight.md) |
+| Plate of Stuffed Hoglin Ham | `mynethersdelight:plate_of_stuffed_hoglin_ham` | [My Nether's Delight](../entries/my-nethers-delight.md) |
+| Plate of Stuffed Hoglin Snout | `mynethersdelight:plate_of_stuffed_hoglin_snout` | [My Nether's Delight](../entries/my-nethers-delight.md) |
+| Ploughman's Lunch | `pamhc2foodextended:ploughmanslunchitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Plum | `pamhc2trees:plumitem` | [Pam's HarvestCraft 2 - Trees](../entries/pams-harvestcraft-2-trees.md) |
+| Plum Fruit | `pamhc2trees:pamplum` | [Pam's HarvestCraft 2 - Trees](../entries/pams-harvestcraft-2-trees.md) |
+| Plum Jelly | `pamhc2foodextended:plumjellyitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Plum Jelly Sandwich | `pamhc2foodextended:plumjellysandwichitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Plum Jelly Toast | `pamhc2foodextended:plumjellytoastitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Plum Juice | `pamhc2foodextended:plumjuiceitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Plum Pie | `pamhc2foodextended:plumpieitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Plum Sapling | `pamhc2trees:plum_sapling` | [Pam's HarvestCraft 2 - Trees](../entries/pams-harvestcraft-2-trees.md) |
+| Plum Smoothie | `pamhc2foodextended:plumsmoothieitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Plum Yogurt | `pamhc2foodextended:plumyogurtitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Poached Pear | `pamhc2foodextended:poachedpearitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Poison Range | `twilightdelight:poison_range` | [Twilight's Flavors & Delight](../entries/twilights-flavors-delight.md) |
+| Poke Bowl | `pamhc2foodextended:pokebowlitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Pomegranate | `pamhc2trees:pomegranateitem` | [Pam's HarvestCraft 2 - Trees](../entries/pams-harvestcraft-2-trees.md) |
+| Pomegranate Fruit | `pamhc2trees:pampomegranate` | [Pam's HarvestCraft 2 - Trees](../entries/pams-harvestcraft-2-trees.md) |
+| Pomegranate Jelly | `pamhc2foodextended:pomegranatejellyitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Pomegranate Jelly Sandwich | `pamhc2foodextended:pomegranatejellysandwichitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Pomegranate Jelly Toast | `pamhc2foodextended:pomegranatejellytoastitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Pomegranate Juice | `pamhc2foodextended:pomegranatejuiceitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Pomegranate Pie | `pamhc2foodextended:pomegranatepieitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Pomegranate Sapling | `pamhc2trees:pomegranate_sapling` | [Pam's HarvestCraft 2 - Trees](../entries/pams-harvestcraft-2-trees.md) |
+| Pomegranate Smoothie | `pamhc2foodextended:pomegranatesmoothieitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Pomegranate Yogurt | `pamhc2foodextended:pomegranateyogurtitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Popcorn | `pamhc2foodextended:popcornitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Popcorn | `corn_delight:popcorn` | [Corn Delight[Forge]](../entries/corn-delight.md) |
+| Popcorn Bucket | `corn_delight:popcorn_box` | [Corn Delight[Forge]](../entries/corn-delight.md) |
+| Pork Jerky | `pamhc2foodcore:porkjerkyitem` | [Pam's HarvestCraft 2 - Food Core](../entries/pams-harvestcraft-2-food-core.md) |
+| Pork Lettuce Wrap | `pamhc2foodextended:porklettucewrapitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Pork Lo Mein | `pamhc2foodextended:porklomeinitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Pork Noodle Soup | `pamhc2foodcore:porknoodlesoupitem` | [Pam's HarvestCraft 2 - Food Core](../entries/pams-harvestcraft-2-food-core.md) |
+| Pork Pot Pie | `pamhc2foodcore:porkpotpieitem` | [Pam's HarvestCraft 2 - Food Core](../entries/pams-harvestcraft-2-food-core.md) |
+| Porkrinds | `pamhc2foodextended:porkrindsitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Pot | `pamhc2foodcore:potitem` | [Pam's HarvestCraft 2 - Food Core](../entries/pams-harvestcraft-2-food-core.md) |
+| Potato and Cheese Pirogi | `pamhc2foodextended:potatoandcheesepirogiitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Potato and Leek Soup | `pamhc2foodextended:potatoandleeksoupitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Potato Cakes | `pamhc2foodextended:potatocakesitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Potato Chips | `pamhc2foodcore:potatochipsitem` | [Pam's HarvestCraft 2 - Food Core](../entries/pams-harvestcraft-2-food-core.md) |
+| Potatoes O'Brien | `pamhc2foodextended:potatoesobrienitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Potato Salad | `pamhc2foodextended:potatosaladitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Potato Skins | `pamhc2foodextended:potatoskinsitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Potato Soup | `pamhc2foodcore:potatosoupitem` | [Pam's HarvestCraft 2 - Food Core](../entries/pams-harvestcraft-2-food-core.md) |
+| Pot Roast | `pamhc2foodcore:potroastitem` | [Pam's HarvestCraft 2 - Food Core](../entries/pams-harvestcraft-2-food-core.md) |
+| Pot Stickers | `pamhc2foodextended:potstickersitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Potted Banana Frond | `neapolitan:potted_banana_frond` | [Neapolitan](../entries/neapolitan.md) |
+| Potted Bullet Pepper | `mynethersdelight:potted_bullet_pepper` | [My Nether's Delight](../entries/my-nethers-delight.md) |
+| Potted Mint | `neapolitan:potted_mint` | [Neapolitan](../entries/neapolitan.md) |
+| Potted Powdery Cannon | `mynethersdelight:potted_powdery_cannon` | [My Nether's Delight](../entries/my-nethers-delight.md) |
+| Potted Vanilla Vine | `neapolitan:potted_vanilla_vine` | [Neapolitan](../entries/neapolitan.md) |
+| Poutine | `pamhc2foodextended:poutineitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Powdered Donut | `pamhc2foodcore:powdereddonutitem` | [Pam's HarvestCraft 2 - Food Core](../entries/pams-harvestcraft-2-food-core.md) |
+| Powdered Donut | `pamhc2foodextended:powdereddonutitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Powdery Button | `mynethersdelight:powdery_button` | [My Nether's Delight](../entries/my-nethers-delight.md) |
+| Powdery Cabinet | `mynethersdelight:powdery_cabinet` | [My Nether's Delight](../entries/my-nethers-delight.md) |
+| Powdery Cane | `mynethersdelight:powdery_cane` | [My Nether's Delight](../entries/my-nethers-delight.md) |
+| Powdery Cannon | `mynethersdelight:powder_cannon` | [My Nether's Delight](../entries/my-nethers-delight.md) |
+| Powdery Cannon | `mynethersdelight:powdery_cannon` | [My Nether's Delight](../entries/my-nethers-delight.md) |
+| Powdery Chubby Sapling | `mynethersdelight:powdery_chubby_sapling` | [My Nether's Delight](../entries/my-nethers-delight.md) |
+| Powdery Door | `mynethersdelight:powdery_door` | [My Nether's Delight](../entries/my-nethers-delight.md) |
+| Powdery Fence | `mynethersdelight:powdery_fence` | [My Nether's Delight](../entries/my-nethers-delight.md) |
+| Powdery Fence Gate | `mynethersdelight:powdery_fence_gate` | [My Nether's Delight](../entries/my-nethers-delight.md) |
+| Powdery Hanging Sign | `mynethersdelight:powdery_wall_hanging_sign` | [My Nether's Delight](../entries/my-nethers-delight.md) |
+| Powdery Hanging Sign | `mynethersdelight:powdery_hanging_sign` | [My Nether's Delight](../entries/my-nethers-delight.md) |
+| Powdery Mosaic | `mynethersdelight:powdery_mosaic` | [My Nether's Delight](../entries/my-nethers-delight.md) |
+| Powdery Mosaic Slab | `mynethersdelight:powdery_mosaic_slab` | [My Nether's Delight](../entries/my-nethers-delight.md) |
+| Powdery Mosaic Stairs | `mynethersdelight:powdery_mosaic_stairs` | [My Nether's Delight](../entries/my-nethers-delight.md) |
+| Powdery Planks | `mynethersdelight:powdery_planks` | [My Nether's Delight](../entries/my-nethers-delight.md) |
+| Powdery Pressure Plate | `mynethersdelight:powdery_pressure_plate` | [My Nether's Delight](../entries/my-nethers-delight.md) |
+| Powdery Sign | `mynethersdelight:powdery_wall_sign` | [My Nether's Delight](../entries/my-nethers-delight.md) |
+| Powdery Sign | `mynethersdelight:powdery_sign` | [My Nether's Delight](../entries/my-nethers-delight.md) |
+| Powdery Slab | `mynethersdelight:powdery_slab` | [My Nether's Delight](../entries/my-nethers-delight.md) |
+| Powdery Stairs | `mynethersdelight:powdery_stairs` | [My Nether's Delight](../entries/my-nethers-delight.md) |
+| Powdery Torch | `mynethersdelight:wall_powdery_torch` | [My Nether's Delight](../entries/my-nethers-delight.md) |
+| Powdery Torch | `mynethersdelight:powdery_torch` | [My Nether's Delight](../entries/my-nethers-delight.md) |
+| Powdery Trapdoor | `mynethersdelight:powdery_trapdoor` | [My Nether's Delight](../entries/my-nethers-delight.md) |
+| Pralines | `pamhc2foodextended:pralinesitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Pumpkin Bread | `pamhc2foodcore:pumpkinbreaditem` | [Pam's HarvestCraft 2 - Food Core](../entries/pams-harvestcraft-2-food-core.md) |
+| Pumpkin Cheese Cake | `pamhc2foodcore:pumpkincheesecakeitem` | [Pam's HarvestCraft 2 - Food Core](../entries/pams-harvestcraft-2-food-core.md) |
+| Pumpkin Donut | `pamhc2foodcore:pumpkindonutitem` | [Pam's HarvestCraft 2 - Food Core](../entries/pams-harvestcraft-2-food-core.md) |
+| Pumpkin Juice | `farmers_spell:pumpkin_juice` | [Farmer's Spell 'n Spell Book](../entries/farmers-spell.md) |
+| Pumpkin Muffin | `pamhc2foodcore:pumpkinmuffinitem` | [Pam's HarvestCraft 2 - Food Core](../entries/pams-harvestcraft-2-food-core.md) |
+| Pumpkin Oat Scones | `pamhc2foodextended:pumpkinoatsconesitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Pumpkin Soup | `pamhc2foodcore:pumpkinsoupitem` | [Pam's HarvestCraft 2 - Food Core](../entries/pams-harvestcraft-2-food-core.md) |
+| Pumpkin Spice Latte | `pamhc2foodextended:pumpkinspicelatteitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Pumpkin Yogurt | `pamhc2foodcore:pumpkinyogurtitem` | [Pam's HarvestCraft 2 - Food Core](../entries/pams-harvestcraft-2-food-core.md) |
+| Pupfish | `sealife:pupfish` | [Sea Life](../entries/sea-life.md) |
+| Pupfish Spawn Egg | `sealife:pupfish_spawn_egg` | [Sea Life](../entries/sea-life.md) |
+| Purple Aurora Candle Cake | `twilightdelight:purple_aurora_candle_cake` | [Twilight's Flavors & Delight](../entries/twilights-flavors-delight.md) |
+| Purple Glacier Candle Cake | `twilightdelight:purple_glacier_candle_cake` | [Twilight's Flavors & Delight](../entries/twilights-flavors-delight.md) |
+| Purple Phytochemical Candle Cake | `twilightdelight:purple_phytochemical_candle_cake` | [Twilight's Flavors & Delight](../entries/twilights-flavors-delight.md) |
+| Purple Terracotta Planter | `agritechevolved:purple_terracotta_planter` | [Agritech: Evolved (ATE)](../entries/agritech-evolved.md) |
+| Purple Torchberry Candle Cake | `twilightdelight:purple_torchberry_candle_cake` | [Twilight's Flavors & Delight](../entries/twilights-flavors-delight.md) |
+| Quesadilla | `pamhc2foodextended:quesadillaitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Quinoa | `pamhc2crops:quinoaitem` | [Pam's HarvestCraft 2 - Crops](../entries/pams-harvestcraft-2-crops.md) |
+| Quinoa Crop | `pamhc2crops:pamquinoacrop` | [Pam's HarvestCraft 2 - Crops](../entries/pams-harvestcraft-2-crops.md) |
+| Quinoa Seed | `pamhc2crops:quinoaseeditem` | [Pam's HarvestCraft 2 - Crops](../entries/pams-harvestcraft-2-crops.md) |
+| Rabbit Jerky | `pamhc2foodcore:rabbitjerkyitem` | [Pam's HarvestCraft 2 - Food Core](../entries/pams-harvestcraft-2-food-core.md) |
+| Rabbit Noodle Soup | `pamhc2foodcore:rabbitnoodlesoupitem` | [Pam's HarvestCraft 2 - Food Core](../entries/pams-harvestcraft-2-food-core.md) |
+| Rabbit Pot Pie | `pamhc2foodcore:rabbitpotpieitem` | [Pam's HarvestCraft 2 - Food Core](../entries/pams-harvestcraft-2-food-core.md) |
+| Radish | `pamhc2crops:radishitem` | [Pam's HarvestCraft 2 - Crops](../entries/pams-harvestcraft-2-crops.md) |
+| Radish Crop | `pamhc2crops:pamradishcrop` | [Pam's HarvestCraft 2 - Crops](../entries/pams-harvestcraft-2-crops.md) |
+| Radish Seed | `pamhc2crops:radishseeditem` | [Pam's HarvestCraft 2 - Crops](../entries/pams-harvestcraft-2-crops.md) |
+| Rainbow Curry | `pamhc2foodextended:rainbowcurryitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Rainbow Ice Cream | `twilightdelight:rainbow_ice_cream` | [Twilight's Flavors & Delight](../entries/twilights-flavors-delight.md) |
+| Raisins | `pamhc2foodextended:raisinsitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Rambutan | `pamhc2trees:rambutanitem` | [Pam's HarvestCraft 2 - Trees](../entries/pams-harvestcraft-2-trees.md) |
+| Rambutan Fruit | `pamhc2trees:pamrambutan` | [Pam's HarvestCraft 2 - Trees](../entries/pams-harvestcraft-2-trees.md) |
+| Rambutan Jelly | `pamhc2foodextended:rambutanjellyitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Rambutan Jelly Sandwich | `pamhc2foodextended:rambutanjellysandwichitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Rambutan Jelly Toast | `pamhc2foodextended:rambutanjellytoastitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Rambutan Juice | `pamhc2foodextended:rambutanjuiceitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Rambutan Pie | `pamhc2foodextended:rambutanpieitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Rambutan Sapling | `pamhc2trees:rambutan_sapling` | [Pam's HarvestCraft 2 - Trees](../entries/pams-harvestcraft-2-trees.md) |
+| Rambutan Smoothie | `pamhc2foodextended:rambutansmoothieitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Rambutan Yogurt | `pamhc2foodextended:rambutanyogurtitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Ramen | `pamhc2foodextended:ramenitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Ramen Extract | `create_cola_factory:ramen_extract` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Ranch Fried Chicken | `pamhc2foodextended:ranchfriedchickenitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Range Upgrade MK1 | `agritechevolved:rm_mk1` | [Agritech: Evolved (ATE)](../entries/agritech-evolved.md) |
+| Range Upgrade MK2 | `agritechevolved:rm_mk2` | [Agritech: Evolved (ATE)](../entries/agritech-evolved.md) |
+| Range Upgrade MK3 | `agritechevolved:rm_mk3` | [Agritech: Evolved (ATE)](../entries/agritech-evolved.md) |
+| Raspberry | `pamhc2crops:raspberryitem` | [Pam's HarvestCraft 2 - Crops](../entries/pams-harvestcraft-2-crops.md) |
+| Raspberry Crop | `pamhc2crops:pamraspberrycrop` | [Pam's HarvestCraft 2 - Crops](../entries/pams-harvestcraft-2-crops.md) |
+| Raspberry Extract | `create_cola_factory:raspberry_extract` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Raspberry Jelly | `twilightdelight:raspberry_jelly` | [Twilight's Flavors & Delight](../entries/twilights-flavors-delight.md) |
+| Raspberry Jelly | `pamhc2foodextended:raspberryjellyitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Raspberry Jelly Sandwich | `pamhc2foodextended:raspberryjellysandwichitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Raspberry Jelly Toast | `pamhc2foodextended:raspberryjellytoastitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Raspberry Juice | `pamhc2foodextended:raspberryjuiceitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Raspberry Pie | `pamhc2foodextended:raspberrypieitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Raspberry Seed | `pamhc2crops:raspberryseeditem` | [Pam's HarvestCraft 2 - Crops](../entries/pams-harvestcraft-2-crops.md) |
+| Raspberry Smoothie | `pamhc2foodextended:raspberrysmoothieitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Raspberry Trifle | `pamhc2foodextended:raspberrytrifleitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Raspberry Yogurt | `pamhc2foodextended:raspberryyogurtitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Raw Beef Skewer | `barbequesdelight:raw_beef_skewer` | [Barbeque's Delight [Forge/NeoForge]](../entries/barbeques-delight.md) |
+| Raw Chicken Skewer | `barbequesdelight:raw_chicken_skewer` | [Barbeque's Delight [Forge/NeoForge]](../entries/barbeques-delight.md) |
+| Raw Cod Skewer | `barbequesdelight:raw_cod_skewer` | [Barbeque's Delight [Forge/NeoForge]](../entries/barbeques-delight.md) |
+| Raw Insect | `twilightdelight:raw_insect` | [Twilight's Flavors & Delight](../entries/twilights-flavors-delight.md) |
+| Raw Lamb Skewer | `barbequesdelight:raw_lamb_skewer` | [Barbeque's Delight [Forge/NeoForge]](../entries/barbeques-delight.md) |
+| Raw Meef Slice | `twilightdelight:raw_meef_slice` | [Twilight's Flavors & Delight](../entries/twilights-flavors-delight.md) |
+| Raw Metal Ice Cream | `twilightdelight:raw_metal_ice_cream` | [Twilight's Flavors & Delight](../entries/twilights-flavors-delight.md) |
+| Raw Mint Chops | `neapolitan:mint_chops` | [Neapolitan](../entries/neapolitan.md) |
+| Raw Mushroom Skewer | `barbequesdelight:raw_mushroom_skewer` | [Barbeque's Delight [Forge/NeoForge]](../entries/barbeques-delight.md) |
+| Raw Naga Meat | `twilightdelight:raw_naga_meat` | [Twilight's Flavors & Delight](../entries/twilights-flavors-delight.md) |
+| Raw Naga Piece | `twilightdelight:raw_naga_piece` | [Twilight's Flavors & Delight](../entries/twilights-flavors-delight.md) |
+| Raw Pork Sausage Skewer | `barbequesdelight:raw_pork_sausage_skewer` | [Barbeque's Delight [Forge/NeoForge]](../entries/barbeques-delight.md) |
+| Raw Potato Skewer | `barbequesdelight:raw_potato_skewer` | [Barbeque's Delight [Forge/NeoForge]](../entries/barbeques-delight.md) |
+| Raw Rabbit Skewer | `barbequesdelight:raw_rabbit_skewer` | [Barbeque's Delight [Forge/NeoForge]](../entries/barbeques-delight.md) |
+| Raw Salmon Skewer | `barbequesdelight:raw_salmon_skewer` | [Barbeque's Delight [Forge/NeoForge]](../entries/barbeques-delight.md) |
+| Raw Stuffed Hoglin | `mynethersdelight:raw_stuffed_hoglin` | [My Nether's Delight](../entries/my-nethers-delight.md) |
+| Raw Tofabbit | `pamhc2foodextended:rawtofabbititem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Raw Tofacon | `pamhc2foodextended:rawtofaconitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Raw Tofeak | `pamhc2foodextended:rawtofeakitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Raw Toficken | `pamhc2foodextended:rawtofickenitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Raw Tofish | `pamhc2foodextended:rawtofishitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Raw Tofutton | `pamhc2foodextended:rawtofuttonitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Raw Tomahawk Smeak | `twilightdelight:raw_tomahawk_smeak` | [Twilight's Flavors & Delight](../entries/twilights-flavors-delight.md) |
+| Raw Tomahawk Smeaxe | `twilightdelight:raw_tomahawk_smeaxe` | [Twilight's Flavors & Delight](../entries/twilights-flavors-delight.md) |
+| Raw Tortilla | `corn_delight:tortilla_raw` | [Corn Delight[Forge]](../entries/corn-delight.md) |
+| Raw Vegetable Skewer | `barbequesdelight:raw_vegetable_skewer` | [Barbeque's Delight [Forge/NeoForge]](../entries/barbeques-delight.md) |
+| Raw Venison Rib | `twilightdelight:raw_venison_rib` | [Twilight's Flavors & Delight](../entries/twilights-flavors-delight.md) |
+| Raw Yeti Meat | `twilightdelight:raw_yeti_meat` | [Twilight's Flavors & Delight](../entries/twilights-flavors-delight.md) |
+| Raw Yeti Meat Slice | `twilightdelight:raw_yeti_meat_slice` | [Twilight's Flavors & Delight](../entries/twilights-flavors-delight.md) |
+| Red Aurora Candle Cake | `twilightdelight:red_aurora_candle_cake` | [Twilight's Flavors & Delight](../entries/twilights-flavors-delight.md) |
+| Redcanp | `twilightdelight:redcanp` | [Twilight's Flavors & Delight](../entries/twilights-flavors-delight.md) |
+| Red Glacier Candle Cake | `twilightdelight:red_glacier_candle_cake` | [Twilight's Flavors & Delight](../entries/twilights-flavors-delight.md) |
+| Red Loin on a Stick | `mynethersdelight:red_loin_on_a_stick` | [My Nether's Delight](../entries/my-nethers-delight.md) |
+| Red Nether Brick Cabinet | `mynethersdelight:red_nether_bricks_cabinet` | [My Nether's Delight](../entries/my-nethers-delight.md) |
+| Red Phytochemical Candle Cake | `twilightdelight:red_phytochemical_candle_cake` | [Twilight's Flavors & Delight](../entries/twilights-flavors-delight.md) |
+| Red Scale Fungus Roll | `jadensnetherexpansiondelight:red_scale_fungus_roll` | [Jaden's Nether Expansion Delight](../entries/jadens-nether-expansion-delight.md) |
+| Red Terracotta Planter | `agritechevolved:red_terracotta_planter` | [Agritech: Evolved (ATE)](../entries/agritech-evolved.md) |
+| Red Thread Pasta | `twilightdelight:red_thread_pasta` | [Twilight's Flavors & Delight](../entries/twilights-flavors-delight.md) |
+| Red Torchberry Candle Cake | `twilightdelight:red_torchberry_candle_cake` | [Twilight's Flavors & Delight](../entries/twilights-flavors-delight.md) |
+| Red Velvet Cake | `farmers_spell:red_velvet_cake` | [Farmer's Spell 'n Spell Book](../entries/farmers-spell.md) |
+| Red Velvet Cupcake | `pamhc2foodextended:redvelvetcupcakeitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Red Wine Blood Risotto | `farmers_spell:wine_rice` | [Farmer's Spell 'n Spell Book](../entries/farmers-spell.md) |
+| Reflection Pottery Sherd | `neapolitan:reflection_pottery_sherd` | [Neapolitan](../entries/neapolitan.md) |
+| Refreshing Ice Cream | `twilightdelight:refreshing_ice_cream` | [Twilight's Flavors & Delight](../entries/twilights-flavors-delight.md) |
+| Refried Beans | `pamhc2foodextended:refriedbeansitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Regret Soup | `twilightdelight:regret_soup` | [Twilight's Flavors & Delight](../entries/twilights-flavors-delight.md) |
+| Relish | `pamhc2foodextended:relishitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Resurgent Soil | `mynethersdelight:resurgent_soil` | [My Nether's Delight](../entries/my-nethers-delight.md) |
+| Resurgent Soil Farmland | `mynethersdelight:resurgent_soil_farmland` | [My Nether's Delight](../entries/my-nethers-delight.md) |
+| Rhubarb | `pamhc2crops:rhubarbitem` | [Pam's HarvestCraft 2 - Crops](../entries/pams-harvestcraft-2-crops.md) |
+| Rhubarb Crop | `pamhc2crops:pamrhubarbcrop` | [Pam's HarvestCraft 2 - Crops](../entries/pams-harvestcraft-2-crops.md) |
+| Rhubarb Seed | `pamhc2crops:rhubarbseeditem` | [Pam's HarvestCraft 2 - Crops](../entries/pams-harvestcraft-2-crops.md) |
+| Rice | `pamhc2crops:riceitem` | [Pam's HarvestCraft 2 - Crops](../entries/pams-harvestcraft-2-crops.md) |
+| Rice Cake | `pamhc2foodextended:ricecakeitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Rice Crop | `pamhc2crops:pamricecrop` | [Pam's HarvestCraft 2 - Crops](../entries/pams-harvestcraft-2-crops.md) |
+| Rice Pudding | `pamhc2foodextended:ricepuddingitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Rice Seed | `pamhc2crops:riceseeditem` | [Pam's HarvestCraft 2 - Crops](../entries/pams-harvestcraft-2-crops.md) |
+| Rive Mud Cake | `pamhc2foodextended:rivermudcakeitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Roast Chicken | `pamhc2foodextended:roastchickenitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Roast Ear | `mynethersdelight:roast_ear` | [My Nether's Delight](../entries/my-nethers-delight.md) |
+| Roasted Acorn | `pamhc2trees:roastedacornitem` | [Pam's HarvestCraft 2 - Trees](../entries/pams-harvestcraft-2-trees.md) |
+| Roasted Adzuki Beans | `neapolitan:roasted_adzuki_beans` | [Neapolitan](../entries/neapolitan.md) |
+| Roasted Almond | `pamhc2trees:roastedalmonditem` | [Pam's HarvestCraft 2 - Trees](../entries/pams-harvestcraft-2-trees.md) |
+| Roasted Cashew | `pamhc2trees:roastedcashewitem` | [Pam's HarvestCraft 2 - Trees](../entries/pams-harvestcraft-2-trees.md) |
+| Roasted Chestnut | `pamhc2trees:roastedchestnutitem` | [Pam's HarvestCraft 2 - Trees](../entries/pams-harvestcraft-2-trees.md) |
+| Roasted Garlic | `pamhc2crops:roastedgarlicitem` | [Pam's HarvestCraft 2 - Crops](../entries/pams-harvestcraft-2-crops.md) |
+| Roasted Hazelnut | `pamhc2trees:roastedhazelnutitem` | [Pam's HarvestCraft 2 - Trees](../entries/pams-harvestcraft-2-trees.md) |
+| Roasted Kohlrabi | `pamhc2crops:roastedkohlrabiitem` | [Pam's HarvestCraft 2 - Crops](../entries/pams-harvestcraft-2-crops.md) |
+| Roasted Leek | `pamhc2crops:roastedleekitem` | [Pam's HarvestCraft 2 - Crops](../entries/pams-harvestcraft-2-crops.md) |
+| Roasted Mushroom | `pamhc2crops:roastedmushroomitem` | [Pam's HarvestCraft 2 - Crops](../entries/pams-harvestcraft-2-crops.md) |
+| Roasted Onion | `pamhc2crops:roastedonionitem` | [Pam's HarvestCraft 2 - Crops](../entries/pams-harvestcraft-2-crops.md) |
+| Roasted Peanut | `pamhc2crops:roastedpeanutitem` | [Pam's HarvestCraft 2 - Crops](../entries/pams-harvestcraft-2-crops.md) |
+| Roasted Pecan | `pamhc2trees:roastedpecanitem` | [Pam's HarvestCraft 2 - Trees](../entries/pams-harvestcraft-2-trees.md) |
+| Roasted Pinenuts | `pamhc2trees:roastedpinenutitem` | [Pam's HarvestCraft 2 - Trees](../entries/pams-harvestcraft-2-trees.md) |
+| Roasted Pistachio | `pamhc2trees:roastedpistachioitem` | [Pam's HarvestCraft 2 - Trees](../entries/pams-harvestcraft-2-trees.md) |
+| Roasted Radish | `pamhc2crops:roastedradishitem` | [Pam's HarvestCraft 2 - Crops](../entries/pams-harvestcraft-2-crops.md) |
+| Roasted Rhubarb | `pamhc2crops:roastedrhubarbitem` | [Pam's HarvestCraft 2 - Crops](../entries/pams-harvestcraft-2-crops.md) |
+| Roasted Root Veggie Medley | `pamhc2foodextended:roastedrootveggiemedleyitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Roasted Sausage | `mynethersdelight:roasted_sausage` | [My Nether's Delight](../entries/my-nethers-delight.md) |
+| Roasted Scallion | `pamhc2crops:roastedscallionitem` | [Pam's HarvestCraft 2 - Crops](../entries/pams-harvestcraft-2-crops.md) |
+| Roasted Sunflower Seeds | `pamhc2foodcore:roastedsunflowerseedsitem` | [Pam's HarvestCraft 2 - Food Core](../entries/pams-harvestcraft-2-food-core.md) |
+| Roasted Walnut | `pamhc2trees:roastedwalnutitem` | [Pam's HarvestCraft 2 - Trees](../entries/pams-harvestcraft-2-trees.md) |
+| Roast Potatoes | `pamhc2foodextended:roastpotatoesitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Rock Soup | `mynethersdelight:rock_soup` | [My Nether's Delight](../entries/my-nethers-delight.md) |
+| Roller | `pamhc2foodcore:rolleritem` | [Pam's HarvestCraft 2 - Food Core](../entries/pams-harvestcraft-2-food-core.md) |
+| Roost | `create_integrated_farming:roost` | [Create: Integrated Farming](../entries/create-integrated-farming.md) |
+| Rootbeer Float | `pamhc2foodextended:rootbeerfloatitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Rootbeer Soda | `pamhc2foodextended:rootbeersodaitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Rose Petal Tea | `pamhc2foodextended:rosepetalteaitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Roux | `pamhc2foodextended:rouxitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Rutabaga | `pamhc2crops:rutabagaitem` | [Pam's HarvestCraft 2 - Crops](../entries/pams-harvestcraft-2-crops.md) |
+| Rutabaga Crop | `pamhc2crops:pamrutabagacrop` | [Pam's HarvestCraft 2 - Crops](../entries/pams-harvestcraft-2-crops.md) |
+| Rutabaga Seed | `pamhc2crops:rutabagaseeditem` | [Pam's HarvestCraft 2 - Crops](../entries/pams-harvestcraft-2-crops.md) |
+| Rye | `pamhc2crops:ryeitem` | [Pam's HarvestCraft 2 - Crops](../entries/pams-harvestcraft-2-crops.md) |
+| Rye Crop | `pamhc2crops:pamryecrop` | [Pam's HarvestCraft 2 - Crops](../entries/pams-harvestcraft-2-crops.md) |
+| Rye Seed | `pamhc2crops:ryeseeditem` | [Pam's HarvestCraft 2 - Crops](../entries/pams-harvestcraft-2-crops.md) |
+| Sacred Cheese Baked Potato | `farmers_spell:butter_potato` | [Farmer's Spell 'n Spell Book](../entries/farmers-spell.md) |
+| Sage Chicken | `farmers_spell:saingezi_chicken` | [Farmer's Spell 'n Spell Book](../entries/farmers-spell.md) |
+| Salad Dressing | `pamhc2foodextended:saladdressingitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Salisbury Steak | `pamhc2foodextended:salisburysteakitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Salsa | `pamhc2foodextended:salsaitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Salt | `pamhc2foodcore:saltitem` | [Pam's HarvestCraft 2 - Food Core](../entries/pams-harvestcraft-2-food-core.md) |
+| Salt and Pepper | `pamhc2foodextended:saltandpepperitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Salted Caramel | `pamhc2foodextended:saltedcaramelitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Sanctified Butter | `farmers_spell:wsip_butter` | [Farmer's Spell 'n Spell Book](../entries/farmers-spell.md) |
+| Sardine | `sealife:sardine` | [Sea Life](../entries/sea-life.md) |
+| Sardine Spawn Egg | `sealife:sardine_spawn_egg` | [Sea Life](../entries/sea-life.md) |
+| Sashimi | `sealife:sashimi` | [Sea Life](../entries/sea-life.md) |
+| Sauced Lamb Kebabs | `pamhc2foodextended:saucedlambkebabitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Saucepan | `pamhc2foodcore:saucepanitem` | [Pam's HarvestCraft 2 - Food Core](../entries/pams-harvestcraft-2-food-core.md) |
+| Saucy Grilled Naga Block | `twilightdelight:saucy_grilled_naga_block` | [Twilight's Flavors & Delight](../entries/twilights-flavors-delight.md) |
+| Sauerbraten | `pamhc2foodextended:sauerbratenitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Sausage | `pamhc2foodextended:sausageitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Sausage and Potatoes | `mynethersdelight:sausage_and_potatoes` | [My Nether's Delight](../entries/my-nethers-delight.md) |
+| Sausage Bean Melt | `pamhc2foodextended:sausagebeanmeltitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Sausage in Bread | `pamhc2foodextended:sausageinbreaditem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Sausage Roll | `pamhc2foodextended:sausagerollitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Scallion | `pamhc2crops:scallionitem` | [Pam's HarvestCraft 2 - Crops](../entries/pams-harvestcraft-2-crops.md) |
+| Scallion Baked Potato | `pamhc2foodextended:scallionbakedpotatoitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Scallion Crop | `pamhc2crops:pamscallioncrop` | [Pam's HarvestCraft 2 - Crops](../entries/pams-harvestcraft-2-crops.md) |
+| Scallion Seed | `pamhc2crops:scallionseeditem` | [Pam's HarvestCraft 2 - Crops](../entries/pams-harvestcraft-2-crops.md) |
+| Schnitzel | `pamhc2foodextended:schnitzelitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Scotch Eggs | `mynethersdelight:scotch_eggs` | [My Nether's Delight](../entries/my-nethers-delight.md) |
+| Scrambled Egg | `pamhc2foodcore:scrambledeggitem` | [Pam's HarvestCraft 2 - Food Core](../entries/pams-harvestcraft-2-food-core.md) |
+| Scream Pottery Sherd | `neapolitan:scream_pottery_sherd` | [Neapolitan](../entries/neapolitan.md) |
+| Seed Soup | `pamhc2foodextended:seedsoupitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Sesame Ball | `pamhc2foodextended:sesameballitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Sesame Oil | `pamhc2foodextended:sesameoilitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Sesame Seeds | `pamhc2crops:sesameseedsitem` | [Pam's HarvestCraft 2 - Crops](../entries/pams-harvestcraft-2-crops.md) |
+| Sesame Seeds Crop | `pamhc2crops:pamsesameseedscrop` | [Pam's HarvestCraft 2 - Crops](../entries/pams-harvestcraft-2-crops.md) |
+| Sesame Seeds Seed | `pamhc2crops:sesameseedsseeditem` | [Pam's HarvestCraft 2 - Crops](../entries/pams-harvestcraft-2-crops.md) |
+| Sesame Snaps | `pamhc2foodextended:sesamesnapsitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Shaded Garden | `pamhc2crops:shadedgarden` | [Pam's HarvestCraft 2 - Crops](../entries/pams-harvestcraft-2-crops.md) |
+| Shepard's Pie | `pamhc2foodextended:shepardspieitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Shimmer Cross Bun | `farmers_spell:ceric_cross_bun` | [Farmer's Spell 'n Spell Book](../entries/farmers-spell.md) |
+| Siamese Fighting Fish | `sealife:siamese_fighting_fish` | [Sea Life](../entries/sea-life.md) |
+| Siamese Fighting Fish Spawn Egg | `sealife:siamese_fighting_fish_spawn_egg` | [Sea Life](../entries/sea-life.md) |
+| Silken Tofu | `pamhc2foodextended:silkentofuitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Silo | `agritechevolved:silo` | [Agritech: Evolved (ATE)](../entries/agritech-evolved.md) |
+| Silver-Stripe Blaasop | `sealife:silver_stripe_blaasop` | [Sea Life](../entries/sea-life.md) |
+| Silver-Stripe Blaasop Spawn Egg | `sealife:silver_stripe_blaasop_spawn_egg` | [Sea Life](../entries/sea-life.md) |
+| Sisal | `pamhc2crops:sisalitem` | [Pam's HarvestCraft 2 - Crops](../entries/pams-harvestcraft-2-crops.md) |
+| Sisal Crop | `pamhc2crops:pamsisalcrop` | [Pam's HarvestCraft 2 - Crops](../entries/pams-harvestcraft-2-crops.md) |
+| Sisal Seed | `pamhc2crops:sisalseeditem` | [Pam's HarvestCraft 2 - Crops](../entries/pams-harvestcraft-2-crops.md) |
+| Sizzling Pudding | `mynethersdelight:sizzling_pudding` | [My Nether's Delight](../entries/my-nethers-delight.md) |
+| Skillet | `pamhc2foodcore:skilletitem` | [Pam's HarvestCraft 2 - Food Core](../entries/pams-harvestcraft-2-food-core.md) |
+| Skoglin Trophy | `mynethersdelight:skoglin_trophy` | [My Nether's Delight](../entries/my-nethers-delight.md) |
+| Skyberry Jelly | `twilightdelight:skyberry_jelly` | [Twilight's Flavors & Delight](../entries/twilights-flavors-delight.md) |
+| Slawdog | `pamhc2foodextended:slawdogitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Slice of Dragon-Skin Aspic | `farmers_spell:dragonskin_aspic_slice` | [Farmer's Spell 'n Spell Book](../entries/farmers-spell.md) |
+| Slice of Golden Eden Apple Tart | `farmers_spell:eden_apple_tart_slice` | [Farmer's Spell 'n Spell Book](../entries/farmers-spell.md) |
+| Slice of Goodberry Pie | `farmers_spell:goodberry_pie_slice` | [Farmer's Spell 'n Spell Book](../entries/farmers-spell.md) |
+| Slice of Red Velvet Cake | `farmers_spell:red_velvet_cake_slice` | [Farmer's Spell 'n Spell Book](../entries/farmers-spell.md) |
+| Slices of Bread | `mynethersdelight:slices_of_bread` | [My Nether's Delight](../entries/my-nethers-delight.md) |
+| Slime Wafer | `twilightdelight:slime_wafer` | [Twilight's Flavors & Delight](../entries/twilights-flavors-delight.md) |
+| Slipping | `neapolitan:slipping` | [Neapolitan](../entries/neapolitan.md) |
+| Smelt Glowcheese | `jadensnetherexpansiondelight:smelt_glowcheese` | [Jaden's Nether Expansion Delight](../entries/jadens-nether-expansion-delight.md) |
+| Smithing Template | `neapolitan:primal_armor_trim_smithing_template` | [Neapolitan](../entries/neapolitan.md) |
+| Smores | `pamhc2foodcore:smoresitem` | [Pam's HarvestCraft 2 - Food Core](../entries/pams-harvestcraft-2-food-core.md) |
+| Snack Pottery Sherd | `neapolitan:snack_pottery_sherd` | [Neapolitan](../entries/neapolitan.md) |
+| Snow Tart | `farmers_spell:snowy_tart` | [Farmer's Spell 'n Spell Book](../entries/farmers-spell.md) |
+| Soft Pretzel | `pamhc2foodcore:softpretzelitem` | [Pam's HarvestCraft 2 - Food Core](../entries/pams-harvestcraft-2-food-core.md) |
+| Soggy Garden | `pamhc2crops:soggygarden` | [Pam's HarvestCraft 2 - Crops](../entries/pams-harvestcraft-2-crops.md) |
+| Sorbet | `pamhc2foodextended:sorbetitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Sorghum | `pamhc2crops:sorghumitem` | [Pam's HarvestCraft 2 - Crops](../entries/pams-harvestcraft-2-crops.md) |
+| Sorghum Crop | `pamhc2crops:pamsorghumcrop` | [Pam's HarvestCraft 2 - Crops](../entries/pams-harvestcraft-2-crops.md) |
+| Sorghum Seed | `pamhc2crops:sorghumseeditem` | [Pam's HarvestCraft 2 - Crops](../entries/pams-harvestcraft-2-crops.md) |
+| Sorting Cabinet | `twilightdelight:sorting_cabinet` | [Twilight's Flavors & Delight](../entries/twilights-flavors-delight.md) |
+| Source Berry Cookie | `arsdelight:source_berry_cookie` | [Ars Nouveau's Flavors & Delight](../entries/ars-nouveaus-flavors-delight.md) |
+| Source Berry Crate | `arsdelight:source_berry_crate` | [Ars Nouveau's Flavors & Delight](../entries/ars-nouveaus-flavors-delight.md) |
+| Source Berry Cupcake | `arsdelight:source_berry_cupcake` | [Ars Nouveau's Flavors & Delight](../entries/ars-nouveaus-flavors-delight.md) |
+| Source Berry Hornbeer | `arsdelight:source_berry_hornbeer` | [Ars Nouveau's Flavors & Delight](../entries/ars-nouveaus-flavors-delight.md) |
+| Source Berry Jam | `arsdelight:source_berry_jam` | [Ars Nouveau's Flavors & Delight](../entries/ars-nouveaus-flavors-delight.md) |
+| Source Berry Jelly | `arsdelight:source_berry_jelly` | [Ars Nouveau's Flavors & Delight](../entries/ars-nouveaus-flavors-delight.md) |
+| Source Berry Pie Slice | `arsdelight:source_berry_pie_slice` | [Ars Nouveau's Flavors & Delight](../entries/ars-nouveaus-flavors-delight.md) |
+| Source Berry Tea | `arsdelight:source_berry_tea` | [Ars Nouveau's Flavors & Delight](../entries/ars-nouveaus-flavors-delight.md) |
+| Sour Cream and Onion Potato Chips | `pamhc2foodextended:sourcreamandonionpotatochipsitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Soursop | `pamhc2trees:soursopitem` | [Pam's HarvestCraft 2 - Trees](../entries/pams-harvestcraft-2-trees.md) |
+| Soursop Fruit | `pamhc2trees:pamsoursop` | [Pam's HarvestCraft 2 - Trees](../entries/pams-harvestcraft-2-trees.md) |
+| Soursop Jelly | `pamhc2foodextended:soursopjellyitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Soursop Jelly Sandwich | `pamhc2foodextended:soursopjellysandwichitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Soursop Jelly Toast | `pamhc2foodextended:soursopjellytoastitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Soursop Juice | `pamhc2foodextended:soursopjuiceitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Soursop Pie | `pamhc2foodextended:soursoppieitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Soursop Sapling | `pamhc2trees:soursop_sapling` | [Pam's HarvestCraft 2 - Trees](../entries/pams-harvestcraft-2-trees.md) |
+| Soursop Smoothie | `pamhc2foodextended:soursopsmoothieitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Soursop Yogurt | `pamhc2foodextended:soursopyogurtitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Southern Style Breakfast | `pamhc2foodextended:southernstylebreakfastitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Soybean | `pamhc2crops:soybeanitem` | [Pam's HarvestCraft 2 - Crops](../entries/pams-harvestcraft-2-crops.md) |
+| Soybean Crop | `pamhc2crops:pamsoybeancrop` | [Pam's HarvestCraft 2 - Crops](../entries/pams-harvestcraft-2-crops.md) |
+| Soybean Seed | `pamhc2crops:soybeanseeditem` | [Pam's HarvestCraft 2 - Crops](../entries/pams-harvestcraft-2-crops.md) |
+| Soy Milk | `pamhc2foodextended:soymilkitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Soy Sauce | `pamhc2foodextended:soysauceitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Spagetti | `pamhc2foodextended:spagettiitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Spagetti and Meatballs | `pamhc2foodextended:spagettiandmeatballsitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Spagetti Dinner | `pamhc2foodextended:spaghettidinneritem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Speed Upgrade MK1 | `agritechevolved:sm_mk1` | [Agritech: Evolved (ATE)](../entries/agritech-evolved.md) |
+| Speed Upgrade MK2 | `agritechevolved:sm_mk2` | [Agritech: Evolved (ATE)](../entries/agritech-evolved.md) |
+| Speed Upgrade MK3 | `agritechevolved:sm_mk3` | [Agritech: Evolved (ATE)](../entries/agritech-evolved.md) |
+| Spicebun | `pamhc2foodextended:spicebunitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Spiced Extract | `create_cola_factory:spiced_extract` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Spiceleaf | `pamhc2crops:spiceleafitem` | [Pam's HarvestCraft 2 - Crops](../entries/pams-harvestcraft-2-crops.md) |
+| Spiceleaf Crop | `pamhc2crops:pamspiceleafcrop` | [Pam's HarvestCraft 2 - Crops](../entries/pams-harvestcraft-2-crops.md) |
+| Spiceleaf Seed | `pamhc2crops:spiceleafseeditem` | [Pam's HarvestCraft 2 - Crops](../entries/pams-harvestcraft-2-crops.md) |
+| Spicy Cotton | `mynethersdelight:spicy_cotton` | [My Nether's Delight](../entries/my-nethers-delight.md) |
+| Spicy Curry | `mynethersdelight:spicy_curry` | [My Nether's Delight](../entries/my-nethers-delight.md) |
+| Spicy Greens | `pamhc2foodextended:spicygreensitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Spicy Hoglin Stew | `mynethersdelight:spicy_hoglin_stew` | [My Nether's Delight](../entries/my-nethers-delight.md) |
+| Spicy Mustard Pork | `pamhc2foodextended:spicymustardporkitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Spicy Noodle Soup | `mynethersdelight:spicy_noodle_soup` | [My Nether's Delight](../entries/my-nethers-delight.md) |
+| Spicy Skewer | `mynethersdelight:spicy_skewer` | [My Nether's Delight](../entries/my-nethers-delight.md) |
+| Spiderfang Ice Wine | `farmers_spell:ice_venom_wine` | [Farmer's Spell 'n Spell Book](../entries/farmers-spell.md) |
+| Spider Pottery Sherd | `neapolitan:spider_pottery_sherd` | [Neapolitan](../entries/neapolitan.md) |
+| Spiderweb Fruit | `pamhc2trees:pamspiderweb` | [Pam's HarvestCraft 2 - Trees](../entries/pams-harvestcraft-2-trees.md) |
+| Spiderweb Sapling | `pamhc2trees:spiderweb_sapling` | [Pam's HarvestCraft 2 - Trees](../entries/pams-harvestcraft-2-trees.md) |
+| Spinach | `pamhc2crops:spinachitem` | [Pam's HarvestCraft 2 - Crops](../entries/pams-harvestcraft-2-crops.md) |
+| Spinach Crop | `pamhc2crops:pamspinachcrop` | [Pam's HarvestCraft 2 - Crops](../entries/pams-harvestcraft-2-crops.md) |
+| Spinach Pie | `pamhc2foodextended:spinachpieitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Spinach Seed | `pamhc2crops:spinachseeditem` | [Pam's HarvestCraft 2 - Crops](../entries/pams-harvestcraft-2-crops.md) |
+| Split Pea Soup | `pamhc2foodextended:splitpeasoupitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Spores Salad | `jadensnetherexpansiondelight:spores_salad` | [Jaden's Nether Expansion Delight](../entries/jadens-nether-expansion-delight.md) |
+| Springfield Cashew Chicken | `pamhc2foodextended:springfieldcashewchickenitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Spring Roll | `pamhc2foodextended:springrollitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Spring Salad | `pamhc2foodextended:springsaladitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Sprinkles Cupcake | `pamhc2foodextended:sprinklescupcakeitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Sprinkles Donut | `pamhc2foodcore:sprinklesdonutitem` | [Pam's HarvestCraft 2 - Food Core](../entries/pams-harvestcraft-2-food-core.md) |
+| Spruce Planter | `agritechevolved:basic_spruce_planter` | [Agritech: Evolved (ATE)](../entries/agritech-evolved.md) |
+| Starfruit | `pamhc2trees:starfruititem` | [Pam's HarvestCraft 2 - Trees](../entries/pams-harvestcraft-2-trees.md) |
+| Starfruit Fruit | `pamhc2trees:pamstarfruit` | [Pam's HarvestCraft 2 - Trees](../entries/pams-harvestcraft-2-trees.md) |
+| Starfruit Jelly | `pamhc2foodextended:starfruitjellyitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Starfruit Jelly Sandwich | `pamhc2foodextended:starfruitjellysandwichitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Starfruit Jelly Toast | `pamhc2foodextended:starfruitjellytoastitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Starfruit Juice | `pamhc2foodextended:starfruitjuiceitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Starfruit Pie | `pamhc2foodextended:starfruitpieitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Starfruit Sapling | `pamhc2trees:starfruit_sapling` | [Pam's HarvestCraft 2 - Trees](../entries/pams-harvestcraft-2-trees.md) |
+| Starfruit Smoothie | `pamhc2foodextended:starfruitsmoothieitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Starfruit Yogurt | `pamhc2foodextended:starfruityogurtitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Steak and Chips | `pamhc2foodextended:steakandchipsitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Steak Fajita | `pamhc2foodextended:steakfajitaitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Steak Tartare | `pamhc2foodextended:steaktartareitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Steeleaf Knife | `twilightdelight:steeleaf_knife` | [Twilight's Flavors & Delight](../entries/twilights-flavors-delight.md) |
+| Stew | `pamhc2foodcore:stewitem` | [Pam's HarvestCraft 2 - Food Core](../entries/pams-harvestcraft-2-food-core.md) |
+| Stingberry Jelly | `twilightdelight:stingberry_jelly` | [Twilight's Flavors & Delight](../entries/twilights-flavors-delight.md) |
+| Stingray | `sealife:stingray` | [Sea Life](../entries/sea-life.md) |
+| Stingray Spawn Egg | `sealife:stingray_spawn_egg` | [Sea Life](../entries/sea-life.md) |
+| Stock | `pamhc2foodcore:stockitem` | [Pam's HarvestCraft 2 - Food Core](../entries/pams-harvestcraft-2-food-core.md) |
+| Strawberries | `neapolitan:strawberries` | [Neapolitan](../entries/neapolitan.md) |
+| Strawberry | `pamhc2crops:strawberryitem` | [Pam's HarvestCraft 2 - Crops](../entries/pams-harvestcraft-2-crops.md) |
+| Strawberry Banana Smoothie | `neapolitan:strawberry_banana_smoothie` | [Neapolitan](../entries/neapolitan.md) |
+| Strawberry Bean Bonbons | `neapolitan:strawberry_bean_bonbons` | [Neapolitan](../entries/neapolitan.md) |
+| Strawberry Bush | `neapolitan:strawberry_bush` | [Neapolitan](../entries/neapolitan.md) |
+| Strawberry Cake | `neapolitan:strawberry_cake` | [Neapolitan](../entries/neapolitan.md) |
+| Strawberry Cake with Black Candle | `neapolitan:black_strawberry_candle_cake` | [Neapolitan](../entries/neapolitan.md) |
+| Strawberry Cake with Blue Candle | `neapolitan:blue_strawberry_candle_cake` | [Neapolitan](../entries/neapolitan.md) |
+| Strawberry Cake with Brown Candle | `neapolitan:brown_strawberry_candle_cake` | [Neapolitan](../entries/neapolitan.md) |
+| Strawberry Cake with Candle | `neapolitan:strawberry_candle_cake` | [Neapolitan](../entries/neapolitan.md) |
+| Strawberry Cake with Cyan Candle | `neapolitan:cyan_strawberry_candle_cake` | [Neapolitan](../entries/neapolitan.md) |
+| Strawberry Cake with Gray Candle | `neapolitan:gray_strawberry_candle_cake` | [Neapolitan](../entries/neapolitan.md) |
+| Strawberry Cake with Green Candle | `neapolitan:green_strawberry_candle_cake` | [Neapolitan](../entries/neapolitan.md) |
+| Strawberry Cake with Light Blue Candle | `neapolitan:light_blue_strawberry_candle_cake` | [Neapolitan](../entries/neapolitan.md) |
+| Strawberry Cake with Light Gray Candle | `neapolitan:light_gray_strawberry_candle_cake` | [Neapolitan](../entries/neapolitan.md) |
+| Strawberry Cake with Lime Candle | `neapolitan:lime_strawberry_candle_cake` | [Neapolitan](../entries/neapolitan.md) |
+| Strawberry Cake with Magenta Candle | `neapolitan:magenta_strawberry_candle_cake` | [Neapolitan](../entries/neapolitan.md) |
+| Strawberry Cake with Orange Candle | `neapolitan:orange_strawberry_candle_cake` | [Neapolitan](../entries/neapolitan.md) |
+| Strawberry Cake with Pink Candle | `neapolitan:pink_strawberry_candle_cake` | [Neapolitan](../entries/neapolitan.md) |
+| Strawberry Cake with Purple Candle | `neapolitan:purple_strawberry_candle_cake` | [Neapolitan](../entries/neapolitan.md) |
+| Strawberry Cake with Red Candle | `neapolitan:red_strawberry_candle_cake` | [Neapolitan](../entries/neapolitan.md) |
+| Strawberry Cake with White Candle | `neapolitan:white_strawberry_candle_cake` | [Neapolitan](../entries/neapolitan.md) |
+| Strawberry Cake with Yellow Candle | `neapolitan:yellow_strawberry_candle_cake` | [Neapolitan](../entries/neapolitan.md) |
+| Strawberry Crop | `pamhc2crops:pamstrawberrycrop` | [Pam's HarvestCraft 2 - Crops](../entries/pams-harvestcraft-2-crops.md) |
+| Strawberry Extract | `create_cola_factory:strawberry_extract` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Strawberry Ice Cream | `neapolitan:strawberry_ice_cream` | [Neapolitan](../entries/neapolitan.md) |
+| Strawberry Ice Cream Block | `neapolitan:strawberry_ice_cream_block` | [Neapolitan](../entries/neapolitan.md) |
+| Strawberry Jelly | `pamhc2foodextended:strawberryjellyitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Strawberry Jelly Sandwich | `pamhc2foodextended:strawberryjellysandwichitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Strawberry Jelly Toast | `pamhc2foodextended:strawberryjellytoastitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Strawberry Juice | `pamhc2foodextended:strawberryjuiceitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Strawberry Milkshake | `neapolitan:strawberry_milkshake` | [Neapolitan](../entries/neapolitan.md) |
+| Strawberry Milkshake Cauldron | `neapolitan:strawberry_milkshake_cauldron` | [Neapolitan](../entries/neapolitan.md) |
+| Strawberry Pie | `pamhc2foodextended:strawberrypieitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Strawberry Pips | `neapolitan:strawberry_pips` | [Neapolitan](../entries/neapolitan.md) |
+| Strawberry Rhubarb | `pamhc2foodextended:strawberryrhubarbpieitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Strawberry Scones | `neapolitan:strawberry_scones` | [Neapolitan](../entries/neapolitan.md) |
+| Strawberry Seed | `pamhc2crops:strawberryseeditem` | [Pam's HarvestCraft 2 - Crops](../entries/pams-harvestcraft-2-crops.md) |
+| Strawberry Smoothie | `pamhc2foodextended:strawberrysmoothieitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Strawberry Soda | `pamhc2foodextended:strawberrysodaitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Strawberry Souffle | `pamhc2foodextended:strawberrysouffleitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Strawberry Yogurt | `pamhc2foodextended:strawberryyogurtitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Strider Egg | `mynethersdelight:strider_egg` | [My Nether's Delight](../entries/my-nethers-delight.md) |
+| Striderloaf | `mynethersdelight:striderloaf` | [My Nether's Delight](../entries/my-nethers-delight.md) |
+| Striderloaf | `mynethersdelight:striderloaf_block` | [My Nether's Delight](../entries/my-nethers-delight.md) |
+| Strider Rock | `mynethersdelight:strider_rock` | [My Nether's Delight](../entries/my-nethers-delight.md) |
+| Strider Slice | `mynethersdelight:strider_slice` | [My Nether's Delight](../entries/my-nethers-delight.md) |
+| Strider Stew | `mynethersdelight:strider_stew` | [My Nether's Delight](../entries/my-nethers-delight.md) |
+| Strider with Grilled Fungus | `mynethersdelight:strider_with_grilled_fungus` | [My Nether's Delight](../entries/my-nethers-delight.md) |
+| Stuffed Chili Peppers | `pamhc2foodextended:stuffedchilipeppersitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Stuffed Crab Claw | `twilightdelight:stuffed_crab_claw` | [Twilight's Flavors & Delight](../entries/twilights-flavors-delight.md) |
+| Stuffed Eggplant | `pamhc2foodextended:stuffedeggplantitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Stuffed Hoglin | `mynethersdelight:stuffed_hoglin` | [My Nether's Delight](../entries/my-nethers-delight.md) |
+| Stuffed Hoglin | `mynethersdelight:roast_stuffed_hoglin` | [My Nether's Delight](../entries/my-nethers-delight.md) |
+| Stuffed Mushroom | `pamhc2foodextended:stuffedmushroomitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Stuffed Pepper | `mynethersdelight:stuffed_pepper` | [My Nether's Delight](../entries/my-nethers-delight.md) |
+| Stuffed Pepper | `pamhc2foodextended:stuffedpepperitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Stuffing | `pamhc2foodextended:stuffingitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Suadero | `pamhc2foodextended:suaderoitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Succotash | `pamhc2foodextended:succotashitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Sugar Cookie | `pamhc2foodextended:sugarcookieitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Sugar Crash | `neapolitan:sugar_crash` | [Neapolitan](../entries/neapolitan.md) |
+| Sugar Rush | `neapolitan:sugar_rush` | [Neapolitan](../entries/neapolitan.md) |
+| Summer Squash with Radish | `pamhc2foodextended:summersquashwithradishitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Sunchoke | `pamhc2crops:sunchokeitem` | [Pam's HarvestCraft 2 - Crops](../entries/pams-harvestcraft-2-crops.md) |
+| Sunchoke Crop | `pamhc2crops:pamsunchokecrop` | [Pam's HarvestCraft 2 - Crops](../entries/pams-harvestcraft-2-crops.md) |
+| Sunchoke Seed | `pamhc2crops:sunchokeseeditem` | [Pam's HarvestCraft 2 - Crops](../entries/pams-harvestcraft-2-crops.md) |
+| Sunday High Tea | `pamhc2foodextended:sundayhighteaitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Sunday Roast | `pamhc2foodextended:sundayroastitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Sunflower Broccoli Salad | `pamhc2foodextended:sunflowerbroccolisaladitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Sunflower Seeds | `pamhc2foodcore:sunflowerseedsitem` | [Pam's HarvestCraft 2 - Food Core](../entries/pams-harvestcraft-2-food-core.md) |
+| Sunflower Seeds Butter | `pamhc2foodextended:sunflowerseedsbutteritem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Sunflower Wheat Rolls | `pamhc2foodextended:sunflowerwheatrollsitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Supreme Pizza | `pamhc2foodextended:supremepizzaitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Surf and Turf | `pamhc2foodextended:surfandturfitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Sushi | `pamhc2foodextended:sushiitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Swedish Meatballs | `pamhc2foodextended:swedishmeatballsitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Sweet and Sour Chicken | `pamhc2foodextended:sweetandsourchickenitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Sweet and Sour Meatballs | `pamhc2foodextended:sweetandsourmeatballsitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Sweet and Sour Sauce | `pamhc2foodextended:sweetandsoursauceitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Sweet Berry Donut | `pamhc2foodcore:sweetberrydonutitem` | [Pam's HarvestCraft 2 - Food Core](../entries/pams-harvestcraft-2-food-core.md) |
+| Sweet Berry Jelly | `pamhc2foodcore:sweetberryjellyitem` | [Pam's HarvestCraft 2 - Food Core](../entries/pams-harvestcraft-2-food-core.md) |
+| Sweet Berry Jelly Sandwich | `pamhc2foodextended:sweetberryjellysandwichitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Sweet Berry Jelly Toast | `pamhc2foodcore:sweetberryjellytoastitem` | [Pam's HarvestCraft 2 - Food Core](../entries/pams-harvestcraft-2-food-core.md) |
+| Sweet Berry Juice | `pamhc2foodcore:sweetberryjuiceitem` | [Pam's HarvestCraft 2 - Food Core](../entries/pams-harvestcraft-2-food-core.md) |
+| Sweet Berry Muffin | `pamhc2foodcore:sweetberrymuffinitem` | [Pam's HarvestCraft 2 - Food Core](../entries/pams-harvestcraft-2-food-core.md) |
+| Sweet Berry Pie | `pamhc2foodcore:sweetberrypieitem` | [Pam's HarvestCraft 2 - Food Core](../entries/pams-harvestcraft-2-food-core.md) |
+| Sweet Berry Popsicle | `pamhc2foodcore:sweetberrypopsicleitem` | [Pam's HarvestCraft 2 - Food Core](../entries/pams-harvestcraft-2-food-core.md) |
+| Sweet Berry Smoothie | `pamhc2foodcore:sweetberrysmoothieitem` | [Pam's HarvestCraft 2 - Food Core](../entries/pams-harvestcraft-2-food-core.md) |
+| Sweet Berry Yogurt | `pamhc2foodcore:sweetberryyogurtitem` | [Pam's HarvestCraft 2 - Food Core](../entries/pams-harvestcraft-2-food-core.md) |
+| Sweet Pickle | `pamhc2foodextended:sweetpickleitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Sweet Potato | `pamhc2crops:sweetpotatoitem` | [Pam's HarvestCraft 2 - Crops](../entries/pams-harvestcraft-2-crops.md) |
+| Sweet Potato Crop | `pamhc2crops:pamsweetpotatocrop` | [Pam's HarvestCraft 2 - Crops](../entries/pams-harvestcraft-2-crops.md) |
+| Sweet Potato Pie | `pamhc2foodextended:sweetpotatopieitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Sweet Potato Seed | `pamhc2crops:sweetpotatoseeditem` | [Pam's HarvestCraft 2 - Crops](../entries/pams-harvestcraft-2-crops.md) |
+| Sweet Potato Souffle | `pamhc2foodextended:sweetpotatosouffleitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Sweet Tea | `pamhc2foodextended:sweetteaitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Synchronized Shield | `arsdelight:synchronized_shield` | [Ars Nouveau's Flavors & Delight](../entries/ars-nouveaus-flavors-delight.md) |
+| Szechuan Eggplant | `pamhc2foodextended:szechuaneggplantitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Taco | `corn_delight:taco` | [Corn Delight[Forge]](../entries/corn-delight.md) |
+| Taco | `pamhc2foodextended:tacoitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Taiyaki | `pamhc2foodextended:taiyakiitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Tamarind | `pamhc2trees:tamarinditem` | [Pam's HarvestCraft 2 - Trees](../entries/pams-harvestcraft-2-trees.md) |
+| Tamarind Fruit | `pamhc2trees:pamtamarind` | [Pam's HarvestCraft 2 - Trees](../entries/pams-harvestcraft-2-trees.md) |
+| Tamarind Jelly | `pamhc2foodextended:tamarindjellyitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Tamarind Jelly Sandwich | `pamhc2foodextended:tamarindjellysandwichitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Tamarind Jelly Toast | `pamhc2foodextended:tamarindjellytoastitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Tamarind Juice | `pamhc2foodextended:tamarindjuiceitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Tamarind Pie | `pamhc2foodextended:tamarindpieitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Tamarind Sapling | `pamhc2trees:tamarind_sapling` | [Pam's HarvestCraft 2 - Trees](../entries/pams-harvestcraft-2-trees.md) |
+| Tamarind Smoothie | `pamhc2foodextended:tamarindsmoothieitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Tamarind Yogurt | `pamhc2foodextended:tamarindyogurtitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Taro | `pamhc2crops:taroitem` | [Pam's HarvestCraft 2 - Crops](../entries/pams-harvestcraft-2-crops.md) |
+| Taro Crop | `pamhc2crops:pamtarocrop` | [Pam's HarvestCraft 2 - Crops](../entries/pams-harvestcraft-2-crops.md) |
+| Taro Seed | `pamhc2crops:taroseeditem` | [Pam's HarvestCraft 2 - Crops](../entries/pams-harvestcraft-2-crops.md) |
+| Tatertots | `pamhc2foodextended:tatertotsitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Tealeaf | `pamhc2crops:tealeafitem` | [Pam's HarvestCraft 2 - Crops](../entries/pams-harvestcraft-2-crops.md) |
+| Tealeaf Crop | `pamhc2crops:pamtealeafcrop` | [Pam's HarvestCraft 2 - Crops](../entries/pams-harvestcraft-2-crops.md) |
+| Tealeaf Seed | `pamhc2crops:tealeafseeditem` | [Pam's HarvestCraft 2 - Crops](../entries/pams-harvestcraft-2-crops.md) |
+| Tear Drink | `twilightdelight:tear_drink` | [Twilight's Flavors & Delight](../entries/twilights-flavors-delight.md) |
+| Teardrop Sword | `twilightdelight:teardrop_sword` | [Twilight's Flavors & Delight](../entries/twilights-flavors-delight.md) |
+| Tear Popsicle | `mynethersdelight:tear_popsicle` | [My Nether's Delight](../entries/my-nethers-delight.md) |
+| Temporal Sadness | `twilightdelight:temporal_sadness` | [Twilight's Flavors & Delight](../entries/twilights-flavors-delight.md) |
+| Teriyaki Chicken | `pamhc2foodextended:teriyakichickenitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Terracotta Planter | `agritechevolved:terracotta_planter` | [Agritech: Evolved (ATE)](../entries/agritech-evolved.md) |
+| Theatre Box | `pamhc2foodextended:theatreboxitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Thickcut Ghast Fries | `twilightdelight:thickcut_ghast_fries` | [Twilight's Flavors & Delight](../entries/twilights-flavors-delight.md) |
+| Thorn Rose Tea | `twilightdelight:thorn_rose_tea` | [Twilight's Flavors & Delight](../entries/twilights-flavors-delight.md) |
+| Thousand Plant Stew | `twilightdelight:thousand_plant_stew` | [Twilight's Flavors & Delight](../entries/twilights-flavors-delight.md) |
+| Three Bean Salad | `pamhc2foodextended:threebeansaladitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Thunderclaw | `farmers_spell:mozhao` | [Farmer's Spell 'n Spell Book](../entries/farmers-spell.md) |
+| Thundercloud Cotton Candy | `farmers_spell:thunder_cotton_candy` | [Farmer's Spell 'n Spell Book](../entries/farmers-spell.md) |
+| Thunder Puff | `farmers_spell:paofu` | [Farmer's Spell 'n Spell Book](../entries/farmers-spell.md) |
+| Time Cabinet | `twilightdelight:time_cabinet` | [Twilight's Flavors & Delight](../entries/twilights-flavors-delight.md) |
+| Timpano | `pamhc2foodextended:timpanoitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Timtam | `pamhc2foodextended:timtamitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Tiropita | `pamhc2foodextended:tiropitaitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Toad in the Hole | `pamhc2foodextended:toadintheholeitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Toast | `pamhc2foodcore:toastitem` | [Pam's HarvestCraft 2 - Food Core](../entries/pams-harvestcraft-2-food-core.md) |
+| Toasted Western | `pamhc2foodextended:toastedwesternitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Toasts | `mynethersdelight:toasts` | [My Nether's Delight](../entries/my-nethers-delight.md) |
+| Toast Sandwich | `pamhc2foodextended:toastsandwichitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Tomatillo | `pamhc2crops:tomatilloitem` | [Pam's HarvestCraft 2 - Crops](../entries/pams-harvestcraft-2-crops.md) |
+| Tomatillo Crop | `pamhc2crops:pamtomatillocrop` | [Pam's HarvestCraft 2 - Crops](../entries/pams-harvestcraft-2-crops.md) |
+| Tomatillo Seed | `pamhc2crops:tomatilloseeditem` | [Pam's HarvestCraft 2 - Crops](../entries/pams-harvestcraft-2-crops.md) |
+| Tomato | `pamhc2crops:tomatoitem` | [Pam's HarvestCraft 2 - Crops](../entries/pams-harvestcraft-2-crops.md) |
+| Tomato Crop | `pamhc2crops:pamtomatocrop` | [Pam's HarvestCraft 2 - Crops](../entries/pams-harvestcraft-2-crops.md) |
+| Tomato Herb Chicken | `pamhc2foodextended:tomatoherbchickenitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Tomato Sauce 113 | `twilightdelight:tomato_sauce_113` | [Twilight's Flavors & Delight](../entries/twilights-flavors-delight.md) |
+| Tomato Seed | `pamhc2crops:tomatoseeditem` | [Pam's HarvestCraft 2 - Crops](../entries/pams-harvestcraft-2-crops.md) |
+| Tomato Soup | `pamhc2foodextended:tomatosoupitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Tomb of the Phantom | `twilightdelight:tomb_of_the_phantom` | [Twilight's Flavors & Delight](../entries/twilights-flavors-delight.md) |
+| Torchberries Crate | `twilightdelight:torchberries_crate` | [Twilight's Flavors & Delight](../entries/twilights-flavors-delight.md) |
+| Torchberry Cake | `twilightdelight:torchberry_cake` | [Twilight's Flavors & Delight](../entries/twilights-flavors-delight.md) |
+| Torchberry Cake Slice | `twilightdelight:torchberry_cake_slice` | [Twilight's Flavors & Delight](../entries/twilights-flavors-delight.md) |
+| Torchberry Candle Cake | `twilightdelight:torchberry_candle_cake` | [Twilight's Flavors & Delight](../entries/twilights-flavors-delight.md) |
+| Torchberry Cookie | `twilightdelight:torchberry_cookie` | [Twilight's Flavors & Delight](../entries/twilights-flavors-delight.md) |
+| Torchberry Ice Cream | `twilightdelight:torchberry_ice_cream` | [Twilight's Flavors & Delight](../entries/twilights-flavors-delight.md) |
+| Torchberry Juice | `twilightdelight:torchberry_juice` | [Twilight's Flavors & Delight](../entries/twilights-flavors-delight.md) |
+| Torchberry Milkshake | `twilightdelight:torchberry_milkshake` | [Twilight's Flavors & Delight](../entries/twilights-flavors-delight.md) |
+| Torchberry Pie | `twilightdelight:torchberry_pie` | [Twilight's Flavors & Delight](../entries/twilights-flavors-delight.md) |
+| Torchberry Pie Slice | `twilightdelight:torchberry_pie_slice` | [Twilight's Flavors & Delight](../entries/twilights-flavors-delight.md) |
+| Torchberry Venison Sandwich | `twilightdelight:torchberry_venison_sandwich` | [Twilight's Flavors & Delight](../entries/twilights-flavors-delight.md) |
+| Torilla Chips | `pamhc2foodextended:tortillachipsitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Tortilla | `pamhc2foodextended:tortillaitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Tortilla | `corn_delight:tortilla` | [Corn Delight[Forge]](../entries/corn-delight.md) |
+| Tortilla Chip | `corn_delight:tortilla_chip` | [Corn Delight[Forge]](../entries/corn-delight.md) |
+| Trail Mix | `pamhc2foodcore:trailmixitem` | [Pam's HarvestCraft 2 - Food Core](../entries/pams-harvestcraft-2-food-core.md) |
+| Transformation Cabinet | `twilightdelight:transformation_cabinet` | [Twilight's Flavors & Delight](../entries/twilights-flavors-delight.md) |
+| Tray | `barbequesdelight:tray` | [Barbeque's Delight [Forge/NeoForge]](../entries/barbeques-delight.md) |
+| Tropical Garden | `pamhc2crops:tropicalgarden` | [Pam's HarvestCraft 2 - Crops](../entries/pams-harvestcraft-2-crops.md) |
+| Trout | `sealife:trout` | [Sea Life](../entries/sea-life.md) |
+| Trout Spawn Egg | `sealife:trout_spawn_egg` | [Sea Life](../entries/sea-life.md) |
+| Truffle | `pamhc2crops:truffleitem` | [Pam's HarvestCraft 2 - Crops](../entries/pams-harvestcraft-2-crops.md) |
+| Truffle Crop | `pamhc2crops:pamtrufflecrop` | [Pam's HarvestCraft 2 - Crops](../entries/pams-harvestcraft-2-crops.md) |
+| Truffle Seed | `pamhc2crops:truffleseeditem` | [Pam's HarvestCraft 2 - Crops](../entries/pams-harvestcraft-2-crops.md) |
+| Tuna | `sealife:tuna` | [Sea Life](../entries/sea-life.md) |
+| Tuna Spawn Egg | `sealife:tuna_spawn_egg` | [Sea Life](../entries/sea-life.md) |
+| Turkish Delight | `pamhc2foodextended:turkishdelightitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Turnip | `pamhc2crops:turnipitem` | [Pam's HarvestCraft 2 - Crops](../entries/pams-harvestcraft-2-crops.md) |
+| Turnip Crop | `pamhc2crops:pamturnipcrop` | [Pam's HarvestCraft 2 - Crops](../entries/pams-harvestcraft-2-crops.md) |
+| Turnip Seed | `pamhc2crops:turnipseeditem` | [Pam's HarvestCraft 2 - Crops](../entries/pams-harvestcraft-2-crops.md) |
+| Twilight Aura | `twilightdelight:twilight_aura` | [Twilight's Flavors & Delight](../entries/twilights-flavors-delight.md) |
+| Twilight Cake | `twilightdelight:twilight_cake` | [Twilight's Flavors & Delight](../entries/twilights-flavors-delight.md) |
+| Twilight Cake Slice | `twilightdelight:twilight_cake_slice` | [Twilight's Flavors & Delight](../entries/twilights-flavors-delight.md) |
+| Twilight Ice Cream | `twilightdelight:twilight_ice_cream` | [Twilight's Flavors & Delight](../entries/twilights-flavors-delight.md) |
+| Twilight Oak Cabinet | `twilightdelight:twilight_oak_cabinet` | [Twilight's Flavors & Delight](../entries/twilights-flavors-delight.md) |
+| Twilight Rich Soil | `twilightdelight:twilight_rich_soil` | [Twilight's Flavors & Delight](../entries/twilights-flavors-delight.md) |
+| Twilight Rich Soil Farmland | `twilightdelight:twilight_rich_soil_farmland` | [Twilight's Flavors & Delight](../entries/twilights-flavors-delight.md) |
+| Twilight Salad | `twilightdelight:twilight_salad` | [Twilight's Flavors & Delight](../entries/twilights-flavors-delight.md) |
+| Twilight Spring | `twilightdelight:twilight_spring` | [Twilight's Flavors & Delight](../entries/twilights-flavors-delight.md) |
+| Twisted Ghasta | `mynethersdelight:twisted_ghasta` | [My Nether's Delight](../entries/my-nethers-delight.md) |
+| Unstable Cocktail | `arsdelight:unstable_cocktail` | [Ars Nouveau's Flavors & Delight](../entries/ars-nouveaus-flavors-delight.md) |
+| Vacuum Harvester | `create_integrated_farming:vacuum_harvester` | [Create: Integrated Farming](../entries/create-integrated-farming.md) |
+| Vanilla | `pamhc2foodextended:vanillaitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Vanillabean | `pamhc2trees:vanillabeanitem` | [Pam's HarvestCraft 2 - Trees](../entries/pams-harvestcraft-2-trees.md) |
+| Vanillabean Fruit | `pamhc2trees:pamvanillabean` | [Pam's HarvestCraft 2 - Trees](../entries/pams-harvestcraft-2-trees.md) |
+| Vanillabean Sapling | `pamhc2trees:vanillabean_sapling` | [Pam's HarvestCraft 2 - Trees](../entries/pams-harvestcraft-2-trees.md) |
+| Vanilla Cake | `neapolitan:vanilla_cake` | [Neapolitan](../entries/neapolitan.md) |
+| Vanilla Cake with Black Candle | `neapolitan:black_vanilla_candle_cake` | [Neapolitan](../entries/neapolitan.md) |
+| Vanilla Cake with Blue Candle | `neapolitan:blue_vanilla_candle_cake` | [Neapolitan](../entries/neapolitan.md) |
+| Vanilla Cake with Brown Candle | `neapolitan:brown_vanilla_candle_cake` | [Neapolitan](../entries/neapolitan.md) |
+| Vanilla Cake with Candle | `neapolitan:vanilla_candle_cake` | [Neapolitan](../entries/neapolitan.md) |
+| Vanilla Cake with Cyan Candle | `neapolitan:cyan_vanilla_candle_cake` | [Neapolitan](../entries/neapolitan.md) |
+| Vanilla Cake with Gray Candle | `neapolitan:gray_vanilla_candle_cake` | [Neapolitan](../entries/neapolitan.md) |
+| Vanilla Cake with Green Candle | `neapolitan:green_vanilla_candle_cake` | [Neapolitan](../entries/neapolitan.md) |
+| Vanilla Cake with Light Blue Candle | `neapolitan:light_blue_vanilla_candle_cake` | [Neapolitan](../entries/neapolitan.md) |
+| Vanilla Cake with Light Gray Candle | `neapolitan:light_gray_vanilla_candle_cake` | [Neapolitan](../entries/neapolitan.md) |
+| Vanilla Cake with Lime Candle | `neapolitan:lime_vanilla_candle_cake` | [Neapolitan](../entries/neapolitan.md) |
+| Vanilla Cake with Magenta Candle | `neapolitan:magenta_vanilla_candle_cake` | [Neapolitan](../entries/neapolitan.md) |
+| Vanilla Cake with Orange Candle | `neapolitan:orange_vanilla_candle_cake` | [Neapolitan](../entries/neapolitan.md) |
+| Vanilla Cake with Pink Candle | `neapolitan:pink_vanilla_candle_cake` | [Neapolitan](../entries/neapolitan.md) |
+| Vanilla Cake with Purple Candle | `neapolitan:purple_vanilla_candle_cake` | [Neapolitan](../entries/neapolitan.md) |
+| Vanilla Cake with Red Candle | `neapolitan:red_vanilla_candle_cake` | [Neapolitan](../entries/neapolitan.md) |
+| Vanilla Cake with White Candle | `neapolitan:white_vanilla_candle_cake` | [Neapolitan](../entries/neapolitan.md) |
+| Vanilla Cake with Yellow Candle | `neapolitan:yellow_vanilla_candle_cake` | [Neapolitan](../entries/neapolitan.md) |
+| Vanilla Chocolate Fingers | `neapolitan:vanilla_chocolate_fingers` | [Neapolitan](../entries/neapolitan.md) |
+| Vanilla Conchas Bread | `pamhc2foodextended:vanillaconchasbreaditem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Vanilla Extract | `create_cola_factory:vanilla_extract` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Vanilla Fudge | `neapolitan:vanilla_fudge` | [Neapolitan](../entries/neapolitan.md) |
+| Vanilla Ice Cream | `pamhc2foodextended:vanillaicecreamitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Vanilla Ice Cream | `neapolitan:vanilla_ice_cream` | [Neapolitan](../entries/neapolitan.md) |
+| Vanilla Ice Cream Block | `neapolitan:vanilla_ice_cream_block` | [Neapolitan](../entries/neapolitan.md) |
+| Vanilla Milkshake | `neapolitan:vanilla_milkshake` | [Neapolitan](../entries/neapolitan.md) |
+| Vanilla Milkshake Cauldron | `neapolitan:vanilla_milkshake_cauldron` | [Neapolitan](../entries/neapolitan.md) |
+| Vanilla Pod Block | `neapolitan:vanilla_pod_block` | [Neapolitan](../entries/neapolitan.md) |
+| Vanilla Pods | `neapolitan:vanilla_pods` | [Neapolitan](../entries/neapolitan.md) |
+| Vanilla Pudding | `neapolitan:vanilla_pudding` | [Neapolitan](../entries/neapolitan.md) |
+| Vanilla Scent | `neapolitan:vanilla_scent` | [Neapolitan](../entries/neapolitan.md) |
+| Vanilla Vine | `neapolitan:vanilla_vine` | [Neapolitan](../entries/neapolitan.md) |
+| Vanilla Vine | `neapolitan:vanilla_vine_plant` | [Neapolitan](../entries/neapolitan.md) |
+| Vegemite | `pamhc2foodextended:vegemiteitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Vegemite on Toast | `pamhc2foodextended:vegemiteontoastitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Vegetable Noodle Soup | `pamhc2foodcore:vegetablenoodlesoupitem` | [Pam's HarvestCraft 2 - Food Core](../entries/pams-harvestcraft-2-food-core.md) |
+| Vegetable Soup | `pamhc2foodextended:vegetablesoupitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Vegetarian Lettuce Wrap | `pamhc2foodextended:vegetarianlettucewrapitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Veggie Pot Pie | `pamhc2foodcore:veggiepotpieitem` | [Pam's HarvestCraft 2 - Food Core](../entries/pams-harvestcraft-2-food-core.md) |
+| Veggie Stirfry | `pamhc2foodextended:veggiestirfryitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Veggie Strips | `pamhc2foodextended:veggiestripsitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Velvet Antler Slice | `twilightdelight:velvet_antler_slice` | [Twilight's Flavors & Delight](../entries/twilights-flavors-delight.md) |
+| Velvet Antler Stewed Chicken Soup | `twilightdelight:velvet_antler_stewed_chicken_soup` | [Twilight's Flavors & Delight](../entries/twilights-flavors-delight.md) |
+| Verdant Cookie | `jadensnetherexpansiondelight:verdant_cookie` | [Jaden's Nether Expansion Delight](../entries/jadens-nether-expansion-delight.md) |
+| Verdant Sauce | `jadensnetherexpansiondelight:verdant_sauce` | [Jaden's Nether Expansion Delight](../entries/jadens-nether-expansion-delight.md) |
+| Vex Cola | `create_cola_factory:coca_cola` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Vex Cola Axo | `create_cola_factory:axo_cola` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Vex Cola Axo Bucket | `create_cola_factory:axo_cola_bucket` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Vex Cola Axo Can | `create_cola_factory:empty_axo_cola_can` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Vex Cola Axo Glass Bottle | `create_cola_factory:empty_axo_cola_glass_bottle` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Vex Cola Axo Label | `create_cola_factory:axo_cola_label` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Vex Cola Axo Syrup | `create_cola_factory:axo_cola_syrup` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Vex Cola Axo Syrup Bucket | `create_cola_factory:axo_cola_syrup_bucket` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Vex Cola Blueberry | `create_cola_factory:blueberry_cola` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Vex Cola Blueberry Bucket | `create_cola_factory:blueberry_cola_bucket` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Vex Cola Blueberry Can | `create_cola_factory:empty_blueberry_cola_can` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Vex Cola Blueberry Glass Bottle | `create_cola_factory:empty_blueberry_cola_glass_bottle` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Vex Cola Blueberry Label | `create_cola_factory:blueberry_cola_label` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Vex Cola Blueberry Syrup | `create_cola_factory:blueberry_cola_syrup` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Vex Cola Blueberry Syrup Bucket | `create_cola_factory:blueberry_cola_syrup_bucket` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Vex Cola Bucket | `create_cola_factory:coca_cola_bucket` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Vex Cola Can | `create_cola_factory:empty_coca_cola_can` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Vex Cola Cherry | `create_cola_factory:cherry_cola` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Vex Cola Cherry Bucket | `create_cola_factory:cherry_cola_bucket` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Vex Cola Cherry Can | `create_cola_factory:empty_cherry_cola_can` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Vex Cola Cherry Glass Bottle | `create_cola_factory:empty_cherry_cola_glass_bottle` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Vex Cola Cherry Label | `create_cola_factory:cherry_cola_label` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Vex Cola Cherry Syrup | `create_cola_factory:cherry_cola_syrup` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Vex Cola Cherry Syrup Bucket | `create_cola_factory:cherry_cola_syrup_bucket` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Vex Cola Cherry Vanilla | `create_cola_factory:cherry_vanilla_cola` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Vex Cola Cherry Vanilla Bucket | `create_cola_factory:cherry_vanilla_cola_bucket` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Vex Cola Cherry Vanilla Can | `create_cola_factory:empty_cherry_vanilla_cola_can` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Vex Cola Cherry Vanilla Glass Bottle | `create_cola_factory:empty_cherry_vanilla_cola_glass_bottle` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Vex Cola Cherry Vanilla Label | `create_cola_factory:cherry_vanilla_cola_label` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Vex Cola Cherry Vanilla Syrup | `create_cola_factory:cherry_vanilla_cola_syrup` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Vex Cola Cherry Vanilla Syrup Bucket | `create_cola_factory:cherry_vanilla_cola_syrup_bucket` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Vex Cola Cherry Vanilla Zero | `create_cola_factory:cherry_vanilla_cola_zero` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Vex Cola Cherry Vanilla Zero Bucket | `create_cola_factory:cherry_vanilla_cola_zero_bucket` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Vex Cola Cherry Vanilla Zero Can | `create_cola_factory:empty_cherry_vanilla_cola_zero_can` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Vex Cola Cherry Vanilla Zero Glass Bottle | `create_cola_factory:empty_cherry_vanilla_cola_zero_glass_bottle` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Vex Cola Cherry Vanilla Zero Label | `create_cola_factory:cherry_vanilla_cola_zero_label` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Vex Cola Cherry Vanilla Zero Syrup | `create_cola_factory:cherry_vanilla_cola_zero_syrup` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Vex Cola Cherry Vanilla Zero Syrup Bucket | `create_cola_factory:cherry_vanilla_cola_zero_syrup_bucket` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Vex Cola Cherry Zero | `create_cola_factory:cherry_cola_zero` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Vex Cola Cherry Zero Bucket | `create_cola_factory:cherry_cola_zero_bucket` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Vex Cola Cherry Zero Can | `create_cola_factory:empty_cherry_cola_zero_can` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Vex Cola Cherry Zero Glass Bottle | `create_cola_factory:empty_cherry_cola_zero_glass_bottle` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Vex Cola Cherry Zero Label | `create_cola_factory:cherry_cola_zero_label` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Vex Cola Cherry Zero Syrup | `create_cola_factory:cherry_cola_zero_syrup` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Vex Cola Cherry Zero Syrup Bucket | `create_cola_factory:cherry_cola_zero_syrup_bucket` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Vex Cola Cinnamon | `create_cola_factory:cinnamon_cola` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Vex Cola Cinnamon Bucket | `create_cola_factory:cinnamon_cola_bucket` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Vex Cola Cinnamon Can | `create_cola_factory:empty_cinnamon_cola_can` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Vex Cola Cinnamon Glass Bottle | `create_cola_factory:empty_cinnamon_cola_glass_bottle` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Vex Cola Cinnamon Label | `create_cola_factory:cinnamon_cola_label` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Vex Cola Cinnamon Syrup | `create_cola_factory:cinnamon_cola_syrup` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Vex Cola Cinnamon Syrup Bucket | `create_cola_factory:cinnamon_cola_syrup_bucket` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Vex Cola Cinnamon Zero | `create_cola_factory:cinnamon_cola_zero` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Vex Cola Cinnamon Zero Bucket | `create_cola_factory:cinnamon_cola_zero_bucket` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Vex Cola Cinnamon Zero Can | `create_cola_factory:empty_cinnamon_cola_zero_can` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Vex Cola Cinnamon Zero Glass Bottle | `create_cola_factory:empty_cinnamon_cola_zero_glass_bottle` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Vex Cola Cinnamon Zero Label | `create_cola_factory:cinnamon_cola_zero_label` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Vex Cola Cinnamon Zero Syrup | `create_cola_factory:cinnamon_cola_zero_syrup` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Vex Cola Cinnamon Zero Syrup Bucket | `create_cola_factory:cinnamon_cola_zero_syrup_bucket` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Vex Cola Coffee | `create_cola_factory:coffee_cola` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Vex Cola Coffee Bucket | `create_cola_factory:coffee_cola_bucket` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Vex Cola Coffee Can | `create_cola_factory:empty_coffee_cola_can` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Vex Cola Coffee Glass Bottle | `create_cola_factory:empty_coffee_cola_glass_bottle` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Vex Cola Coffee Label | `create_cola_factory:coffee_cola_label` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Vex Cola Coffee Syrup | `create_cola_factory:coffee_cola_syrup` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Vex Cola Coffee Syrup Bucket | `create_cola_factory:coffee_cola_syrup_bucket` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Vex Cola Coffee Zero | `create_cola_factory:coffee_cola_zero` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Vex Cola Coffee Zero Bucket | `create_cola_factory:coffee_cola_zero_bucket` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Vex Cola Coffee Zero Can | `create_cola_factory:empty_coffee_cola_zero_can` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Vex Cola Coffee Zero Glass Bottle | `create_cola_factory:empty_coffee_cola_zero_glass_bottle` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Vex Cola Coffee Zero Label | `create_cola_factory:coffee_cola_zero_label` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Vex Cola Coffee Zero Syrup | `create_cola_factory:coffee_cola_zero_syrup` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Vex Cola Coffee Zero Syrup Bucket | `create_cola_factory:coffee_cola_zero_syrup_bucket` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Vex Cola Cotton Candy | `create_cola_factory:cotton_candy_cola` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Vex Cola Cotton Candy Bucket | `create_cola_factory:cotton_candy_cola_bucket` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Vex Cola Cotton Candy Can | `create_cola_factory:empty_cotton_candy_cola_can` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Vex Cola Cotton Candy Glass Bottle | `create_cola_factory:empty_cotton_candy_cola_glass_bottle` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Vex Cola Cotton Candy Label | `create_cola_factory:cotton_candy_cola_label` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Vex Cola Cotton Candy Syrup | `create_cola_factory:cotton_candy_cola_syrup` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Vex Cola Cotton Candy Syrup Bucket | `create_cola_factory:cotton_candy_cola_syrup_bucket` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Vex Cola Crate | `create_cola_factory:coca_cola_crate` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Vex Cola Creamy Vanilla | `create_cola_factory:creamy_vanilla_cola` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Vex Cola Creamy Vanilla Bucket | `create_cola_factory:creamy_vanilla_cola_bucket` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Vex Cola Creamy Vanilla Can | `create_cola_factory:empty_creamy_vanilla_cola_can` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Vex Cola Creamy Vanilla Glass Bottle | `create_cola_factory:empty_creamy_vanilla_cola_glass_bottle` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Vex Cola Creamy Vanilla Label | `create_cola_factory:creamy_vanilla_cola_label` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Vex Cola Creamy Vanilla Syrup | `create_cola_factory:creamy_vanilla_cola_syrup` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Vex Cola Creamy Vanilla Syrup Bucket | `create_cola_factory:creamy_vanilla_cola_syrup_bucket` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Vex Cola Creamy Vanilla Zero | `create_cola_factory:creamy_vanilla_cola_zero` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Vex Cola Creamy Vanilla Zero Bucket | `create_cola_factory:creamy_vanilla_cola_zero_bucket` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Vex Cola Creamy Vanilla Zero Can | `create_cola_factory:empty_creamy_vanilla_cola_zero_can` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Vex Cola Creamy Vanilla Zero Can (Holiday Black) | `create_cola_factory:empty_creamy_vanilla_cola_zero_black_can` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Vex Cola Creamy Vanilla Zero Glass Bottle | `create_cola_factory:empty_creamy_vanilla_cola_zero_glass_bottle` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Vex Cola Creamy Vanilla Zero Glass Bottle (Holiday Black) | `create_cola_factory:empty_creamy_vanilla_cola_zero_black_glass_bottle` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Vex Cola Creamy Vanilla Zero Label | `create_cola_factory:creamy_vanilla_cola_zero_label` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Vex Cola Creamy Vanilla Zero Label (Holiday Black) | `create_cola_factory:creamy_vanilla_cola_zero_black_label` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Vex Cola Creamy Vanilla Zero Syrup | `create_cola_factory:creamy_vanilla_cola_zero_syrup` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Vex Cola Creamy Vanilla Zero Syrup Bucket | `create_cola_factory:creamy_vanilla_cola_zero_syrup_bucket` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Vex Cola Dragon | `create_cola_factory:dragon_cola` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Vex Cola Dragon Bucket | `create_cola_factory:dragon_cola_bucket` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Vex Cola Dragon Can | `create_cola_factory:empty_dragon_cola_can` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Vex Cola Dragon Glass Bottle | `create_cola_factory:empty_dragon_cola_glass_bottle` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Vex Cola Dragon Label | `create_cola_factory:dragon_cola_label` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Vex Cola Dragon Syrup | `create_cola_factory:dragon_cola_syrup` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Vex Cola Dragon Syrup Bucket | `create_cola_factory:dragon_cola_syrup_bucket` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Vex Cola Exotic Mango | `create_cola_factory:exotic_mango_cola` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Vex Cola Exotic Mango Bucket | `create_cola_factory:exotic_mango_cola_bucket` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Vex Cola Exotic Mango Can | `create_cola_factory:empty_exotic_mango_cola_can` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Vex Cola Exotic Mango Glass Bottle | `create_cola_factory:empty_exotic_mango_cola_glass_bottle` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Vex Cola Exotic Mango Label | `create_cola_factory:exotic_mango_cola_label` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Vex Cola Exotic Mango Syrup | `create_cola_factory:exotic_mango_cola_syrup` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Vex Cola Exotic Mango Syrup Bucket | `create_cola_factory:exotic_mango_cola_syrup_bucket` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Vex Cola Exotic Mango Zero | `create_cola_factory:exotic_mango_cola_zero` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Vex Cola Exotic Mango Zero Bucket | `create_cola_factory:exotic_mango_cola_zero_bucket` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Vex Cola Exotic Mango Zero Can | `create_cola_factory:empty_exotic_mango_cola_zero_can` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Vex Cola Exotic Mango Zero Glass Bottle | `create_cola_factory:empty_exotic_mango_cola_zero_glass_bottle` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Vex Cola Exotic Mango Zero Label | `create_cola_factory:exotic_mango_cola_zero_label` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Vex Cola Exotic Mango Zero Syrup | `create_cola_factory:exotic_mango_cola_zero_syrup` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Vex Cola Exotic Mango Zero Syrup Bucket | `create_cola_factory:exotic_mango_cola_zero_syrup_bucket` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Vex Cola Georgia Peach | `create_cola_factory:georgia_peach_cola` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Vex Cola Georgia Peach Bucket | `create_cola_factory:georgia_peach_cola_bucket` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Vex Cola Georgia Peach Can | `create_cola_factory:empty_georgia_peach_cola_can` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Vex Cola Georgia Peach Glass Bottle | `create_cola_factory:empty_georgia_peach_cola_glass_bottle` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Vex Cola Georgia Peach Label | `create_cola_factory:georgia_peach_cola_label` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Vex Cola Georgia Peach Syrup | `create_cola_factory:georgia_peach_cola_syrup` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Vex Cola Georgia Peach Syrup Bucket | `create_cola_factory:georgia_peach_cola_syrup_bucket` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Vex Cola Georgia Peach Zero | `create_cola_factory:georgia_peach_cola_zero` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Vex Cola Georgia Peach Zero Bucket | `create_cola_factory:georgia_peach_cola_zero_bucket` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Vex Cola Georgia Peach Zero Can | `create_cola_factory:empty_georgia_peach_cola_zero_can` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Vex Cola Georgia Peach Zero Glass Bottle | `create_cola_factory:empty_georgia_peach_cola_zero_glass_bottle` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Vex Cola Georgia Peach Zero Label | `create_cola_factory:georgia_peach_cola_zero_label` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Vex Cola Georgia Peach Zero Syrup | `create_cola_factory:georgia_peach_cola_zero_syrup` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Vex Cola Georgia Peach Zero Syrup Bucket | `create_cola_factory:georgia_peach_cola_zero_syrup_bucket` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Vex Cola Glass Bottle | `create_cola_factory:empty_coca_cola_glass_bottle` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Vex Cola Inca Kola | `create_cola_factory:inca_cola` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Vex Cola Inca Kola Bucket | `create_cola_factory:inca_cola_bucket` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Vex Cola Inca Kola Can | `create_cola_factory:empty_inca_cola_can` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Vex Cola Inca Kola Glass Bottle | `create_cola_factory:empty_inca_cola_glass_bottle` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Vex Cola Inca Kola Label | `create_cola_factory:inca_cola_label` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Vex Cola Inca Kola Syrup | `create_cola_factory:inca_cola_syrup` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Vex Cola Inca Kola Syrup Bucket | `create_cola_factory:inca_cola_syrup_bucket` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Vex Cola Inca Kola Zero | `create_cola_factory:inca_cola_zero` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Vex Cola Inca Kola Zero Bucket | `create_cola_factory:inca_cola_zero_bucket` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Vex Cola Inca Kola Zero Can | `create_cola_factory:empty_inca_cola_zero_can` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Vex Cola Inca Kola Zero Glass Bottle | `create_cola_factory:empty_inca_cola_zero_glass_bottle` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Vex Cola Inca Kola Zero Label | `create_cola_factory:inca_cola_zero_label` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Vex Cola Inca Kola Zero Syrup | `create_cola_factory:inca_cola_zero_syrup` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Vex Cola Inca Kola Zero Syrup Bucket | `create_cola_factory:inca_cola_zero_syrup_bucket` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Vex Cola Label | `create_cola_factory:coca_cola_label` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Vex Cola Lemon | `create_cola_factory:lemon_cola` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Vex Cola Lemon Bucket | `create_cola_factory:lemon_cola_bucket` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Vex Cola Lemon Can | `create_cola_factory:empty_lemon_cola_can` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Vex Cola Lemon Glass Bottle | `create_cola_factory:empty_lemon_cola_glass_bottle` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Vex Cola Lemon Label | `create_cola_factory:lemon_cola_label` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Vex Cola Lemon Syrup | `create_cola_factory:lemon_cola_syrup` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Vex Cola Lemon Syrup Bucket | `create_cola_factory:lemon_cola_syrup_bucket` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Vex Cola Lemon Zero | `create_cola_factory:lemon_cola_zero` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Vex Cola Lemon Zero Bucket | `create_cola_factory:lemon_cola_zero_bucket` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Vex Cola Lemon Zero Can | `create_cola_factory:empty_lemon_cola_zero_can` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Vex Cola Lemon Zero Glass Bottle | `create_cola_factory:empty_lemon_cola_zero_glass_bottle` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Vex Cola Lemon Zero Label | `create_cola_factory:lemon_cola_zero_label` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Vex Cola Lemon Zero Syrup | `create_cola_factory:lemon_cola_zero_syrup` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Vex Cola Lemon Zero Syrup Bucket | `create_cola_factory:lemon_cola_zero_syrup_bucket` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Vex Cola Lime | `create_cola_factory:lime_cola` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Vex Cola Lime Bucket | `create_cola_factory:lime_cola_bucket` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Vex Cola Lime Can | `create_cola_factory:empty_lime_cola_can` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Vex Cola Lime Glass Bottle | `create_cola_factory:empty_lime_cola_glass_bottle` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Vex Cola Lime Label | `create_cola_factory:lime_cola_label` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Vex Cola Lime Syrup | `create_cola_factory:lime_cola_syrup` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Vex Cola Lime Syrup Bucket | `create_cola_factory:lime_cola_syrup_bucket` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Vex Cola Lime Zero | `create_cola_factory:lime_cola_zero` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Vex Cola Lime Zero Bucket | `create_cola_factory:lime_cola_zero_bucket` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Vex Cola Lime Zero Can | `create_cola_factory:empty_lime_cola_zero_can` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Vex Cola Lime Zero Glass Bottle | `create_cola_factory:empty_lime_cola_zero_glass_bottle` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Vex Cola Lime Zero Label | `create_cola_factory:lime_cola_zero_label` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Vex Cola Lime Zero Syrup | `create_cola_factory:lime_cola_zero_syrup` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Vex Cola Lime Zero Syrup Bucket | `create_cola_factory:lime_cola_zero_syrup_bucket` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Vex Cola Orange Cream | `create_cola_factory:orange_cream_cola` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Vex Cola Orange Cream Bucket | `create_cola_factory:orange_cream_cola_bucket` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Vex Cola Orange Cream Can | `create_cola_factory:empty_orange_cream_cola_can` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Vex Cola Orange Cream Glass Bottle | `create_cola_factory:empty_orange_cream_cola_glass_bottle` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Vex Cola Orange Cream Label | `create_cola_factory:orange_cream_cola_label` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Vex Cola Orange Cream Syrup | `create_cola_factory:orange_cream_cola_syrup` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Vex Cola Orange Cream Syrup Bucket | `create_cola_factory:orange_cream_cola_syrup_bucket` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Vex Cola Orange Cream Zero | `create_cola_factory:orange_cream_cola_zero` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Vex Cola Orange Cream Zero Bucket | `create_cola_factory:orange_cream_cola_zero_bucket` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Vex Cola Orange Cream Zero Can | `create_cola_factory:empty_orange_cream_cola_zero_can` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Vex Cola Orange Cream Zero Glass Bottle | `create_cola_factory:empty_orange_cream_cola_zero_glass_bottle` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Vex Cola Orange Cream Zero Label | `create_cola_factory:orange_cream_cola_zero_label` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Vex Cola Orange Cream Zero Syrup | `create_cola_factory:orange_cream_cola_zero_syrup` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Vex Cola Orange Cream Zero Syrup Bucket | `create_cola_factory:orange_cream_cola_zero_syrup_bucket` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Vex Cola Orange Vanilla | `create_cola_factory:orange_vanilla_cola` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Vex Cola Orange Vanilla Bucket | `create_cola_factory:orange_vanilla_cola_bucket` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Vex Cola Orange Vanilla Can | `create_cola_factory:empty_orange_vanilla_cola_can` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Vex Cola Orange Vanilla Glass Bottle | `create_cola_factory:empty_orange_vanilla_cola_glass_bottle` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Vex Cola Orange Vanilla Label | `create_cola_factory:orange_vanilla_cola_label` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Vex Cola Orange Vanilla Syrup | `create_cola_factory:orange_vanilla_cola_syrup` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Vex Cola Orange Vanilla Syrup Bucket | `create_cola_factory:orange_vanilla_cola_syrup_bucket` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Vex Cola Orange Vanilla Zero | `create_cola_factory:orange_vanilla_cola_zero` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Vex Cola Orange Vanilla Zero Bucket | `create_cola_factory:orange_vanilla_cola_zero_bucket` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Vex Cola Orange Vanilla Zero Can | `create_cola_factory:empty_orange_vanilla_cola_zero_can` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Vex Cola Orange Vanilla Zero Glass Bottle | `create_cola_factory:empty_orange_vanilla_cola_zero_glass_bottle` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Vex Cola Orange Vanilla Zero Label | `create_cola_factory:orange_vanilla_cola_zero_label` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Vex Cola Orange Vanilla Zero Syrup | `create_cola_factory:orange_vanilla_cola_zero_syrup` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Vex Cola Orange Vanilla Zero Syrup Bucket | `create_cola_factory:orange_vanilla_cola_zero_syrup_bucket` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Vex Cola Oreo | `create_cola_factory:oreo_cola` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Vex Cola Oreo Bucket | `create_cola_factory:oreo_cola_bucket` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Vex Cola Oreo Can | `create_cola_factory:empty_oreo_cola_can` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Vex Cola Oreo Glass Bottle | `create_cola_factory:empty_oreo_cola_glass_bottle` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Vex Cola Oreo Label | `create_cola_factory:oreo_cola_label` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Vex Cola Oreo Syrup | `create_cola_factory:oreo_cola_syrup` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Vex Cola Oreo Syrup Bucket | `create_cola_factory:oreo_cola_syrup_bucket` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Vex Cola Oreo Zero | `create_cola_factory:oreo_cola_zero` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Vex Cola Oreo Zero Bucket | `create_cola_factory:oreo_cola_zero_bucket` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Vex Cola Oreo Zero Can | `create_cola_factory:empty_oreo_cola_zero_can` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Vex Cola Oreo Zero Glass Bottle | `create_cola_factory:empty_oreo_cola_zero_glass_bottle` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Vex Cola Oreo Zero Label | `create_cola_factory:oreo_cola_zero_label` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Vex Cola Oreo Zero Syrup | `create_cola_factory:oreo_cola_zero_syrup` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Vex Cola Oreo Zero Syrup Bucket | `create_cola_factory:oreo_cola_zero_syrup_bucket` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Vex Cola Pineapple | `create_cola_factory:pineapple_cola` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Vex Cola Pineapple Bucket | `create_cola_factory:pineapple_cola_bucket` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Vex Cola Pineapple Can | `create_cola_factory:empty_pineapple_cola_can` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Vex Cola Pineapple Glass Bottle | `create_cola_factory:empty_pineapple_cola_glass_bottle` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Vex Cola Pineapple Label | `create_cola_factory:pineapple_cola_label` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Vex Cola Pineapple Syrup | `create_cola_factory:pineapple_cola_syrup` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Vex Cola Pineapple Syrup Bucket | `create_cola_factory:pineapple_cola_syrup_bucket` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Vex Cola Ramen | `create_cola_factory:ramen_cola` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Vex Cola Ramen Bucket | `create_cola_factory:ramen_cola_bucket` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Vex Cola Ramen Can | `create_cola_factory:empty_ramen_cola_can` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Vex Cola Ramen Glass Bottle | `create_cola_factory:empty_ramen_cola_glass_bottle` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Vex Cola Ramen Label | `create_cola_factory:ramen_cola_label` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Vex Cola Ramen Syrup | `create_cola_factory:ramen_cola_syrup` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Vex Cola Ramen Syrup Bucket | `create_cola_factory:ramen_cola_syrup_bucket` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Vex Cola Raspberry | `create_cola_factory:raspberry_cola` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Vex Cola Raspberry Bucket | `create_cola_factory:raspberry_cola_bucket` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Vex Cola Raspberry Can | `create_cola_factory:empty_raspberry_cola_can` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Vex Cola Raspberry Glass Bottle | `create_cola_factory:empty_raspberry_cola_glass_bottle` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Vex Cola Raspberry Label | `create_cola_factory:raspberry_cola_label` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Vex Cola Raspberry Syrup | `create_cola_factory:raspberry_cola_syrup` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Vex Cola Raspberry Syrup Bucket | `create_cola_factory:raspberry_cola_syrup_bucket` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Vex Cola Raspberry Zero | `create_cola_factory:raspberry_cola_zero` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Vex Cola Raspberry Zero Bucket | `create_cola_factory:raspberry_cola_zero_bucket` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Vex Cola Raspberry Zero Can | `create_cola_factory:empty_raspberry_cola_zero_can` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Vex Cola Raspberry Zero Glass Bottle | `create_cola_factory:empty_raspberry_cola_zero_glass_bottle` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Vex Cola Raspberry Zero Label | `create_cola_factory:raspberry_cola_zero_label` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Vex Cola Raspberry Zero Syrup | `create_cola_factory:raspberry_cola_zero_syrup` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Vex Cola Raspberry Zero Syrup Bucket | `create_cola_factory:raspberry_cola_zero_syrup_bucket` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Vex Cola Spiced | `create_cola_factory:spiced_cola` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Vex Cola Spiced Bucket | `create_cola_factory:spiced_cola_bucket` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Vex Cola Spiced Can | `create_cola_factory:empty_spiced_cola_can` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Vex Cola Spiced Glass Bottle | `create_cola_factory:empty_spiced_cola_glass_bottle` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Vex Cola Spiced Label | `create_cola_factory:spiced_cola_label` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Vex Cola Spiced Syrup | `create_cola_factory:spiced_cola_syrup` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Vex Cola Spiced Syrup Bucket | `create_cola_factory:spiced_cola_syrup_bucket` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Vex Cola Spiced Zero | `create_cola_factory:spiced_cola_zero` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Vex Cola Spiced Zero Bucket | `create_cola_factory:spiced_cola_zero_bucket` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Vex Cola Spiced Zero Can | `create_cola_factory:empty_spiced_cola_zero_can` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Vex Cola Spiced Zero Glass Bottle | `create_cola_factory:empty_spiced_cola_zero_glass_bottle` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Vex Cola Spiced Zero Label | `create_cola_factory:spiced_cola_zero_label` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Vex Cola Spiced Zero Syrup | `create_cola_factory:spiced_cola_zero_syrup` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Vex Cola Spiced Zero Syrup Bucket | `create_cola_factory:spiced_cola_zero_syrup_bucket` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Vex Cola Strawberry | `create_cola_factory:strawberry_cola` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Vex Cola Strawberry Bucket | `create_cola_factory:strawberry_cola_bucket` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Vex Cola Strawberry Can | `create_cola_factory:empty_strawberry_cola_can` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Vex Cola Strawberry Glass Bottle | `create_cola_factory:empty_strawberry_cola_glass_bottle` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Vex Cola Strawberry Label | `create_cola_factory:strawberry_cola_label` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Vex Cola Strawberry Syrup | `create_cola_factory:strawberry_cola_syrup` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Vex Cola Strawberry Syrup Bucket | `create_cola_factory:strawberry_cola_syrup_bucket` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Vex Cola Strawberry Zero | `create_cola_factory:strawberry_cola_zero` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Vex Cola Strawberry Zero Bucket | `create_cola_factory:strawberry_cola_zero_bucket` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Vex Cola Strawberry Zero Can | `create_cola_factory:empty_strawberry_cola_zero_can` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Vex Cola Strawberry Zero Glass Bottle | `create_cola_factory:empty_strawberry_cola_zero_glass_bottle` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Vex Cola Strawberry Zero Label | `create_cola_factory:strawberry_cola_zero_label` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Vex Cola Strawberry Zero Syrup | `create_cola_factory:strawberry_cola_zero_syrup` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Vex Cola Strawberry Zero Syrup Bucket | `create_cola_factory:strawberry_cola_zero_syrup_bucket` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Vex Cola Syrup | `create_cola_factory:coca_cola_syrup` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Vex Cola Syrup Bucket | `create_cola_factory:coca_cola_syrup_bucket` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Vex Cola Vanilla | `create_cola_factory:vanilla_cola` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Vex Cola Vanilla Bucket | `create_cola_factory:vanilla_cola_bucket` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Vex Cola Vanilla Can | `create_cola_factory:empty_vanilla_cola_can` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Vex Cola Vanilla Glass Bottle | `create_cola_factory:empty_vanilla_cola_glass_bottle` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Vex Cola Vanilla Label | `create_cola_factory:vanilla_cola_label` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Vex Cola Vanilla Syrup | `create_cola_factory:vanilla_cola_syrup` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Vex Cola Vanilla Syrup Bucket | `create_cola_factory:vanilla_cola_syrup_bucket` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Vex Cola Vanilla Zero | `create_cola_factory:vanilla_cola_zero` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Vex Cola Vanilla Zero Bucket | `create_cola_factory:vanilla_cola_zero_bucket` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Vex Cola Vanilla Zero Can | `create_cola_factory:empty_vanilla_cola_zero_can` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Vex Cola Vanilla Zero Glass Bottle | `create_cola_factory:empty_vanilla_cola_zero_glass_bottle` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Vex Cola Vanilla Zero Label | `create_cola_factory:vanilla_cola_zero_label` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Vex Cola Vanilla Zero Syrup | `create_cola_factory:vanilla_cola_zero_syrup` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Vex Cola Vanilla Zero Syrup Bucket | `create_cola_factory:vanilla_cola_zero_syrup_bucket` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Vex Cola Watermelon | `create_cola_factory:watermelon_cola` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Vex Cola Watermelon Bucket | `create_cola_factory:watermelon_cola_bucket` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Vex Cola Watermelon Can | `create_cola_factory:empty_watermelon_cola_can` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Vex Cola Watermelon Glass Bottle | `create_cola_factory:empty_watermelon_cola_glass_bottle` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Vex Cola Watermelon Label | `create_cola_factory:watermelon_cola_label` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Vex Cola Watermelon Syrup | `create_cola_factory:watermelon_cola_syrup` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Vex Cola Watermelon Syrup Bucket | `create_cola_factory:watermelon_cola_syrup_bucket` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Vex Cola Winsome | `create_cola_factory:winsome_cola` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Vex Cola Winsome Bucket | `create_cola_factory:winsome_cola_bucket` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Vex Cola Winsome Can | `create_cola_factory:empty_winsome_cola_can` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Vex Cola Winsome Glass Bottle | `create_cola_factory:empty_winsome_cola_glass_bottle` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Vex Cola Winsome Label | `create_cola_factory:winsome_cola_label` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Vex Cola Winsome Syrup | `create_cola_factory:winsome_cola_syrup` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Vex Cola Winsome Syrup Bucket | `create_cola_factory:winsome_cola_syrup_bucket` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Vex Cola Zero | `create_cola_factory:coca_cola_zero` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Vex Cola Zero Bucket | `create_cola_factory:coca_cola_zero_bucket` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Vex Cola Zero Can | `create_cola_factory:empty_coca_cola_zero_can` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Vex Cola Zero Glass Bottle | `create_cola_factory:empty_coca_cola_zero_glass_bottle` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Vex Cola Zero Label | `create_cola_factory:coca_cola_zero_label` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Vex Cola Zero Syrup | `create_cola_factory:coca_cola_syrup_zero` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Vex Cola Zero Syrup Bucket | `create_cola_factory:coca_cola_syrup_zero_bucket` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Vex Gingerbread | `farmers_spell:vex_ginger` | [Farmer's Spell 'n Spell Book](../entries/farmers-spell.md) |
+| Vexing Bark | `arsdelight:vexing_bark` | [Ars Nouveau's Flavors & Delight](../entries/ars-nouveaus-flavors-delight.md) |
+| Vindaloo | `pamhc2foodextended:vindalooitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Vinegar | `pamhc2foodcore:vinegaritem` | [Pam's HarvestCraft 2 - Food Core](../entries/pams-harvestcraft-2-food-core.md) |
+| Waffles | `pamhc2foodextended:wafflesitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Walleye | `sealife:walleye` | [Sea Life](../entries/sea-life.md) |
+| Walleye Spawn Egg | `sealife:walleye_spawn_egg` | [Sea Life](../entries/sea-life.md) |
+| Walnut | `pamhc2trees:walnutitem` | [Pam's HarvestCraft 2 - Trees](../entries/pams-harvestcraft-2-trees.md) |
+| Walnut Butter | `pamhc2foodextended:walnutbutteritem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Walnut Fruit | `pamhc2trees:pamwalnut` | [Pam's HarvestCraft 2 - Trees](../entries/pams-harvestcraft-2-trees.md) |
+| Walnut Raisin Bread | `pamhc2foodextended:walnutraisinbreaditem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Walnut Sapling | `pamhc2trees:walnut_sapling` | [Pam's HarvestCraft 2 - Trees](../entries/pams-harvestcraft-2-trees.md) |
+| Warped Fungus Colony | `mynethersdelight:warped_fungus_colony` | [My Nether's Delight](../entries/my-nethers-delight.md) |
+| Warped Planter | `agritechevolved:basic_warped_planter` | [Agritech: Evolved (ATE)](../entries/agritech-evolved.md) |
+| Waterchestnut | `pamhc2crops:waterchestnutitem` | [Pam's HarvestCraft 2 - Crops](../entries/pams-harvestcraft-2-crops.md) |
+| Waterchestnut Crop | `pamhc2crops:pamwaterchestnutcrop` | [Pam's HarvestCraft 2 - Crops](../entries/pams-harvestcraft-2-crops.md) |
+| Waterchestnut Seed | `pamhc2crops:waterchestnutseeditem` | [Pam's HarvestCraft 2 - Crops](../entries/pams-harvestcraft-2-crops.md) |
+| Watermelon Extract | `create_cola_factory:watermelon_extract` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Waxed Hoglin Trophy | `mynethersdelight:waxed_hoglin_trophy` | [My Nether's Delight](../entries/my-nethers-delight.md) |
+| Weekend Picnic | `pamhc2foodextended:weekendpicnicitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| White Aurora Candle Cake | `twilightdelight:white_aurora_candle_cake` | [Twilight's Flavors & Delight](../entries/twilights-flavors-delight.md) |
+| White Glacier Candle Cake | `twilightdelight:white_glacier_candle_cake` | [Twilight's Flavors & Delight](../entries/twilights-flavors-delight.md) |
+| Whitemargin Stargazer | `sealife:whitemargin_stargazer` | [Sea Life](../entries/sea-life.md) |
+| Whitemargin Stargazer Spawn Egg | `sealife:whitemargin_stargazer_spawn_egg` | [Sea Life](../entries/sea-life.md) |
+| White Mushroom | `pamhc2crops:whitemushroomitem` | [Pam's HarvestCraft 2 - Crops](../entries/pams-harvestcraft-2-crops.md) |
+| White Mushroom Crop | `pamhc2crops:pamwhitemushroomcrop` | [Pam's HarvestCraft 2 - Crops](../entries/pams-harvestcraft-2-crops.md) |
+| White Mushroom Seed | `pamhc2crops:whitemushroomseeditem` | [Pam's HarvestCraft 2 - Crops](../entries/pams-harvestcraft-2-crops.md) |
+| White Phytochemical Candle Cake | `twilightdelight:white_phytochemical_candle_cake` | [Twilight's Flavors & Delight](../entries/twilights-flavors-delight.md) |
+| White Strawberries | `neapolitan:white_strawberries` | [Neapolitan](../entries/neapolitan.md) |
+| White Terracotta Planter | `agritechevolved:white_terracotta_planter` | [Agritech: Evolved (ATE)](../entries/agritech-evolved.md) |
+| White Torchberry Candle Cake | `twilightdelight:white_torchberry_candle_cake` | [Twilight's Flavors & Delight](../entries/twilights-flavors-delight.md) |
+| Wild Corn | `corn_delight:wild_corn` | [Corn Delight[Forge]](../entries/corn-delight.md) |
+| Wilden | `arsdelight:wilden` | [Ars Nouveau's Flavors & Delight](../entries/ars-nouveaus-flavors-delight.md) |
+| Wilden Horn Powder | `arsdelight:wilden_horn_powder` | [Ars Nouveau's Flavors & Delight](../entries/ars-nouveaus-flavors-delight.md) |
+| Wilden Meat | `arsdelight:wilden_meat` | [Ars Nouveau's Flavors & Delight](../entries/ars-nouveaus-flavors-delight.md) |
+| Wilden Meat Slice | `arsdelight:wilden_meat_slice` | [Ars Nouveau's Flavors & Delight](../entries/ars-nouveaus-flavors-delight.md) |
+| Wilden Salad | `arsdelight:wilden_salad` | [Ars Nouveau's Flavors & Delight](../entries/ars-nouveaus-flavors-delight.md) |
+| Wilden Sauce | `arsdelight:wilden_sauce` | [Ars Nouveau's Flavors & Delight](../entries/ars-nouveaus-flavors-delight.md) |
+| Wilden Skewer | `arsdelight:wilden_skewer` | [Ars Nouveau's Flavors & Delight](../entries/ars-nouveaus-flavors-delight.md) |
+| Wilden Spike Powder | `arsdelight:wilden_spike_powder` | [Ars Nouveau's Flavors & Delight](../entries/ars-nouveaus-flavors-delight.md) |
+| Wilden Stew | `arsdelight:wilden_stew` | [Ars Nouveau's Flavors & Delight](../entries/ars-nouveaus-flavors-delight.md) |
+| Windy Garden | `pamhc2crops:windygarden` | [Pam's HarvestCraft 2 - Crops](../entries/pams-harvestcraft-2-crops.md) |
+| Wine-Braised Beef Stew | `farmers_spell:wine_beef_stew` | [Farmer's Spell 'n Spell Book](../entries/farmers-spell.md) |
+| Winsome Extract | `create_cola_factory:winsome_extract` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Winter Squash | `pamhc2crops:wintersquashitem` | [Pam's HarvestCraft 2 - Crops](../entries/pams-harvestcraft-2-crops.md) |
+| Winter Squash Crop | `pamhc2crops:pamwintersquashcrop` | [Pam's HarvestCraft 2 - Crops](../entries/pams-harvestcraft-2-crops.md) |
+| Winter Squash Seed | `pamhc2crops:wintersquashseeditem` | [Pam's HarvestCraft 2 - Crops](../entries/pams-harvestcraft-2-crops.md) |
+| Wisp Custard | `jadensnetherexpansiondelight:wisp_custard` | [Jaden's Nether Expansion Delight](../entries/jadens-nether-expansion-delight.md) |
+| Wisp Dumplings | `jadensnetherexpansiondelight:wisp_dumplings` | [Jaden's Nether Expansion Delight](../entries/jadens-nether-expansion-delight.md) |
+| Wisp Pie | `jadensnetherexpansiondelight:wisp_pie` | [Jaden's Nether Expansion Delight](../entries/jadens-nether-expansion-delight.md) |
+| Wisp Pie Slice | `jadensnetherexpansiondelight:wisp_pie_slice` | [Jaden's Nether Expansion Delight](../entries/jadens-nether-expansion-delight.md) |
+| Witchcraft Bone | `twilightdelight:witchcraft_bone` | [Twilight's Flavors & Delight](../entries/twilights-flavors-delight.md) |
+| Witchcraft Bone Broth | `twilightdelight:witchcraft_bone_broth` | [Twilight's Flavors & Delight](../entries/twilights-flavors-delight.md) |
+| Witchcraft Bone Meal | `twilightdelight:witchcraft_bone_meal` | [Twilight's Flavors & Delight](../entries/twilights-flavors-delight.md) |
+| Wolfberry | `pamhc2crops:wolfberryitem` | [Pam's HarvestCraft 2 - Crops](../entries/pams-harvestcraft-2-crops.md) |
+| Wolfberry Crop | `pamhc2crops:pamwolfberrycrop` | [Pam's HarvestCraft 2 - Crops](../entries/pams-harvestcraft-2-crops.md) |
+| Wolfberry Seed | `pamhc2crops:wolfberryseeditem` | [Pam's HarvestCraft 2 - Crops](../entries/pams-harvestcraft-2-crops.md) |
+| Wonton Soup | `pamhc2foodextended:wontonsoupitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Wraithing Flesh Slice | `jadensnetherexpansiondelight:wraithing_flesh_slice` | [Jaden's Nether Expansion Delight](../entries/jadens-nether-expansion-delight.md) |
+| Wraithing Flesh Stew | `jadensnetherexpansiondelight:wraithing_flesh_stew` | [Jaden's Nether Expansion Delight](../entries/jadens-nether-expansion-delight.md) |
+| Wrapped Wither Rose | `jadensnetherexpansiondelight:wrapped_wither_rose` | [Jaden's Nether Expansion Delight](../entries/jadens-nether-expansion-delight.md) |
+| Wrought Iron Sword | `twilightdelight:wrought_iron_sword` | [Twilight's Flavors & Delight](../entries/twilights-flavors-delight.md) |
+| Yellow Aurora Candle Cake | `twilightdelight:yellow_aurora_candle_cake` | [Twilight's Flavors & Delight](../entries/twilights-flavors-delight.md) |
+| Yellow Glacier Candle Cake | `twilightdelight:yellow_glacier_candle_cake` | [Twilight's Flavors & Delight](../entries/twilights-flavors-delight.md) |
+| Yellow Phytochemical Candle Cake | `twilightdelight:yellow_phytochemical_candle_cake` | [Twilight's Flavors & Delight](../entries/twilights-flavors-delight.md) |
+| Yellow Terracotta Planter | `agritechevolved:yellow_terracotta_planter` | [Agritech: Evolved (ATE)](../entries/agritech-evolved.md) |
+| Yellow Torchberry Candle Cake | `twilightdelight:yellow_torchberry_candle_cake` | [Twilight's Flavors & Delight](../entries/twilights-flavors-delight.md) |
+| Yeti Borscht | `twilightdelight:yeti_borscht` | [Twilight's Flavors & Delight](../entries/twilights-flavors-delight.md) |
+| Yeti Meat Stew | `twilightdelight:yeti_meat_stew` | [Twilight's Flavors & Delight](../entries/twilights-flavors-delight.md) |
+| Yeti Pemmican | `twilightdelight:yeti_pemmican` | [Twilight's Flavors & Delight](../entries/twilights-flavors-delight.md) |
+| Yeti Shredded Meat Hand Pulled Rice | `twilightdelight:yeti_shredded_meat_hand_pulled_rice` | [Twilight's Flavors & Delight](../entries/twilights-flavors-delight.md) |
+| Yeti Wrap | `twilightdelight:yeti_wrap` | [Twilight's Flavors & Delight](../entries/twilights-flavors-delight.md) |
+| Yield Upgrade MK1 | `agritechevolved:ym_mk1` | [Agritech: Evolved (ATE)](../entries/agritech-evolved.md) |
+| Yield Upgrade MK2 | `agritechevolved:ym_mk2` | [Agritech: Evolved (ATE)](../entries/agritech-evolved.md) |
+| Yield Upgrade MK3 | `agritechevolved:ym_mk3` | [Agritech: Evolved (ATE)](../entries/agritech-evolved.md) |
+| Yogurt | `pamhc2foodcore:yogurtitem` | [Pam's HarvestCraft 2 - Food Core](../entries/pams-harvestcraft-2-food-core.md) |
+| Yorkshire Pudding | `pamhc2foodextended:yorkshirepuddingitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Yucca | `pamhc2crops:yuccaitem` | [Pam's HarvestCraft 2 - Crops](../entries/pams-harvestcraft-2-crops.md) |
+| Yucca Crop | `pamhc2crops:pamyuccacrop` | [Pam's HarvestCraft 2 - Crops](../entries/pams-harvestcraft-2-crops.md) |
+| Yucca Seed | `pamhc2crops:yuccaseeditem` | [Pam's HarvestCraft 2 - Crops](../entries/pams-harvestcraft-2-crops.md) |
+| Zeppole | `pamhc2foodextended:zeppoleitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Zesty Zucchini | `pamhc2foodextended:zestyzucchiniitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Zoglin Trophy | `mynethersdelight:zoglin_trophy` | [My Nether's Delight](../entries/my-nethers-delight.md) |
+| Zucchini | `pamhc2crops:zucchiniitem` | [Pam's HarvestCraft 2 - Crops](../entries/pams-harvestcraft-2-crops.md) |
+| Zucchini Bake | `pamhc2foodextended:zucchinibakeitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Zucchini Crop | `pamhc2crops:pamzucchinicrop` | [Pam's HarvestCraft 2 - Crops](../entries/pams-harvestcraft-2-crops.md) |
+| Zucchini Fries | `pamhc2foodextended:zucchinifriesitem` | [Pam's HarvestCraft 2 - Food Extended](../entries/pams-harvestcraft-2-food-extended.md) |
+| Zucchini Seed | `pamhc2crops:zucchiniseeditem` | [Pam's HarvestCraft 2 - Crops](../entries/pams-harvestcraft-2-crops.md) |

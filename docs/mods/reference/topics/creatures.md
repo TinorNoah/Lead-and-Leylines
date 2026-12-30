@@ -2,100 +2,883 @@
 
 # Creatures and NPCs
 
-93 rows from the "Creatures and NPCs" tables. The page has the details.
+876 rows from the "Creatures and NPCs" tables. The page has the details.
 
 | Name | ID | Page |
 |---|---|---|
+| — | `tf_dnv:butcher_trader` | [Twilight Forest - Dungeons & Villages](../entries/twilight-forest-dungeons-villages.md) |
+| — | `tf_dnv:mycologist_trader` | [Twilight Forest - Dungeons & Villages](../entries/twilight-forest-dungeons-villages.md) |
+| — | `tf_dnv:lumber_trader` | [Twilight Forest - Dungeons & Villages](../entries/twilight-forest-dungeons-villages.md) |
+| — | `tf_dnv:alchemy_trader` | [Twilight Forest - Dungeons & Villages](../entries/twilight-forest-dungeons-villages.md) |
+| — | `tf_dnv:farmer_trader` | [Twilight Forest - Dungeons & Villages](../entries/twilight-forest-dungeons-villages.md) |
+| 3D Area Effect Cloud | `gunsmithlib:area_effect_cloud_3d` | [GunsmithLib](../entries/gunsmith-lib.md) |
+| Abaddon | `mythsandlegends:abaddon` | [myths-n-legends](../entries/myths-n-legends.md) |
+| Abyssal Anglerfish | `kryzenth:abyssal_angler` | [kryzenth](../entries/kryzenth.md) |
+| Abyssal Bat | `kryzenth:abyssal_bat` | [kryzenth](../entries/kryzenth.md) |
+| Abyssal Crawler | `kryzenth:abyssal_crawler` | [kryzenth](../entries/kryzenth.md) |
+| Abyssal Scyphoid | `aquamirae:abyssal_scyphoid` | [Aquamirae](../entries/aquamirae.md) |
+| Abyssal Servant | `kryzenth:abyssal_servant` | [kryzenth](../entries/kryzenth.md) |
+| Advanced Druid | `twilight_spellbooks:advanced_druid` | [Spellbooks Of Twilight: Iron's Spells x The Twilight Forest Addon](../entries/spellbooks-of-twilight-irons-spells-x-the-twilight.md) |
+| Advanced Loyal Zombie | `twilight_spellbooks:advanced_loyal_zombie` | [Spellbooks Of Twilight: Iron's Spells x The Twilight Forest Addon](../entries/spellbooks-of-twilight-irons-spells-x-the-twilight.md) |
+| Aka Oni | `kryzenth:aka_oni` | [kryzenth](../entries/kryzenth.md) |
+| Alchemist | `illagerinvasion:alchemist` | [illager-invasion](../entries/illager-invasion.md) |
 | Allay | `easy_npc:allay` | [Easy NPC: Core](../entries/easy-npc-core.md) |
-| All hostile mobs | `minecraft:the_nether` | [Configs](../pack/configs.md) |
 | All hostile mobs | `minecraft:overworld` | [Configs](../pack/configs.md) |
+| All hostile mobs | `minecraft:the_nether` | [Configs](../pack/configs.md) |
+| Alp | `mythsandlegends:alp` | [myths-n-legends](../entries/myths-n-legends.md) |
+| Amethyst Crab | `cataclysm:amethyst_crab` | [L_Ender's Cataclysm](../entries/lendercataclysm.md) |
+| Ammit | `kryzenth:ammit` | [kryzenth](../entries/kryzenth.md) |
+| Amphithere | `iceandfire:amphithere` | [iceandfire-ce](../entries/iceandfire-ce.md) |
 | Anchor failed | `lead_leylines:act1_anchor_failed` | [Datapacks and forced resource packs](../pack/datapacks.md) |
+| Anchovy | `sealife:anchovy` | [Sea Life](../entries/sea-life.md) |
 | Ancient Allay | `armageddon_mod:ancient_allay` | [Armageddon](../entries/armageddon.md) |
+| Ancient Knight | `kryzenth:ancient_knight` | [kryzenth](../entries/kryzenth.md) |
+| Ancient Pearl | `endermanoverhaul:ancient_pearl` | [Enderman Overhaul](../entries/enderman-overhaul.md) |
+| Angelfish | `sealife:angelfish` | [Sea Life](../entries/sea-life.md) |
+| Anger Pot | `deeperdarker:anger_pot` | [deeperdarker](../entries/deeperdarker.md) |
+| Angler Fish | `spawn:angler_fish` | [spawn-mod](../entries/spawn-mod.md) |
+| Angler Fish | `deeperdarker:angler_fish` | [deeperdarker](../entries/deeperdarker.md) |
+| Anglerfish | `aquamirae:anglerfish` | [Aquamirae](../entries/aquamirae.md) |
+| Anglerfish | `sealife:anglerfish` | [Sea Life](../entries/sea-life.md) |
 | Angry Enderman | `armageddon_mod:angry_enderman` | [Armageddon](../entries/armageddon.md) |
+| Ant | `spawn:ant` | [spawn-mod](../entries/spawn-mod.md) |
+| Antidote | `netherexp:antidote` | [jadens-nether-expansion](../entries/jadens-nether-expansion.md) |
+| Ao Oni | `kryzenth:ao_oni` | [kryzenth](../entries/kryzenth.md) |
+| Apparition | `netherexp:apparition` | [jadens-nether-expansion](../entries/jadens-nether-expansion.md) |
+| Aptrgangr | `cataclysm:aptrgangr` | [L_Ender's Cataclysm](../entries/lendercataclysm.md) |
+| Aquatic | `crittersandcompanions:{dumbo_octopus,koi_fish,otter,sea_bunny}` | [critters-and-companions](../entries/critters-and-companions.md) |
+| Arcane transformation entities (`entity-other`) | `ars_technica:{arcane_compact_entity,arcane_fusion_entity,arcane_hammer_entity,arcane_pack_entity,arcane_polish_entity,arcane_press_entity,arcane_whirl_entity,item_projectile_entity}` | [Ars Technica](../entries/ars-technica.md) |
+| Archivist | `illagerinvasion:archivist` | [illager-invasion](../entries/illager-invasion.md) |
 | Archivist Lyra | `easy_npc:preset/humanoid_slim/archivist_lyra` | [Datapacks and forced resource packs](../pack/datapacks.md) |
+| Arena helper entities | `fdbosses:{chesed_electric_sphere,chesed_ray_reflector,chesed_vertical_ray_attack,geburah_bell,judgement_bird,malkuth_cannon,malkuth_chain}` | [Qliphoth Awakening](../entries/qliphoth-awakening.md) |
 | Armageddon | `armageddon_mod_keeper_config.toml` | [Configs](../pack/configs.md) |
 | Armed skeletons, pillagers, piglins | `armedskeletons-common.toml`, `pillagerguns-common.toml`, `armedpiglins-common.toml` | [Configs](../pack/configs.md) |
+| Arrows & VFX entities (`entity-other`) | `simplybows:{bee_arrow,bee_grace_visual,bee_hive_visual,blossom_arrow,bubble_arrow,bubble_bounty_visual,bubble_chaos_wave_visual,bubble_grace_visual,bubble_pain_arrow,cosmic_arrow,cosmic_bounty_visual,cosmic_orbit_visual,cosmic_strike_visual,cosmic_tether_visual,earth_arrow,earth_spike_visual,echo_arrow,echo_chaos_black_hole_visual,homing_arrow,homing_spectral_arrow,ice_chaos_wall_visual,koi_fish_visual,shoulder_bow,vine_arrow,vine_flower_visual}` | [Simply Bows](../entries/simply-bows.md) |
+| Ashlord Guard | `block_factorys_bosses:dragon_guard_sword` | [Bosses' Rise](../entries/bossesrise.md) |
+| Attack / hazard entities | `fdbosses:{backtrack_entity,block_projectile,chesed_falling_block,chesed_fire_trail,chesed_kinetic_field,chesed_mini_ray,chesed_one_shot_vertical_ray_attack,divine_gear,earth_shatter,flying_block,flying_sword,geburah_casting_circle_chain_trap,geburah_casting_circle_judgement_bird,geburah_casting_circle_ray,geburah_casting_circle_sin_crystal,geburah_chain_trap,geburah_chain_trap_summon_projectile,geburah_earthquake,geburah_judgement_ball,geburah_opening_floor,geburah_sin_crystal,justice_hammer,malkuth_boulder,malkuth_cannon_projectile,malkuth_crush,malkuth_earthquake,malkuth_fireball,malkuth_fist_chain,malkuth_floor,malkuth_giant_sword_slash,malkuth_platform,malkuth_player_fireball,malkuth_repair_crystal,malkuth_repair_entity,malkuth_slash,netzach_aerial_gear,netzach_clock_pendulum,netzach_gear_crush,netzach_rolling_gear,radial_earthquake,sector_attack}` | [Qliphoth Awakening](../entries/qliphoth-awakening.md) |
+| Aurochs | `kryzenth:aurochs` | [kryzenth](../entries/kryzenth.md) |
+| Aurora Missile | `twilight_spellbooks:aurora_missile` | [Spellbooks Of Twilight: Iron's Spells x The Twilight Forest Addon](../entries/spellbooks-of-twilight-irons-spells-x-the-twilight.md) |
+| Axolotl Pet Enderman | `endermanoverhaul:axolotl_pet_enderman` | [Enderman Overhaul](../entries/enderman-overhaul.md) |
+| Baby Bogged | `mekanismadditions:baby_bogged` | [Mekanism: Additions](../entries/mekanism-additions.md) |
+| Baby Creeper | `mekanismadditions:baby_creeper` | [Mekanism: Additions](../entries/mekanism-additions.md) |
+| Baby Enderman | `mekanismadditions:baby_enderman` | [Mekanism: Additions](../entries/mekanism-additions.md) |
+| Baby Skeleton | `mekanismadditions:baby_skeleton` | [Mekanism: Additions](../entries/mekanism-additions.md) |
+| Baby Skeleton | `born_in_chaos_v1:baby_skeleton` | [born-in-chaos](../entries/born-in-chaos.md) |
+| Baby Skeleton | `born_in_chaos_v1:baby_skeleton_minion` | [born-in-chaos](../entries/born-in-chaos.md) |
+| Baby Spider | `born_in_chaos_v1:baby_spider_controlled` | [born-in-chaos](../entries/born-in-chaos.md) |
+| Baby Spider | `born_in_chaos_v1:baby_spider` | [born-in-chaos](../entries/born-in-chaos.md) |
+| Baby Stray | `mekanismadditions:baby_stray` | [Mekanism: Additions](../entries/mekanism-additions.md) |
+| Baby Wither Skeleton | `mekanismadditions:baby_wither_skeleton` | [Mekanism: Additions](../entries/mekanism-additions.md) |
+| Backpack Korok | `hyrule_terrors:korok_backpack` | [hyrule-terrors](../entries/hyrule-terrors.md) |
+| Badlands Creeper | `creeperoverhaul:badlands_creeper` | [Creeper Overhaul](../entries/creeper-overhaul.md) |
+| Badlands Enderman | `endermanoverhaul:badlands_enderman` | [Enderman Overhaul](../entries/enderman-overhaul.md) |
+| Bai Hu | `kryzenth:baihu_spirit` | [kryzenth](../entries/kryzenth.md) |
+| Bakeneko | `kryzenth:bakeneko_spirit` | [kryzenth](../entries/kryzenth.md) |
+| Baku | `kryzenth:baku` | [kryzenth](../entries/kryzenth.md) |
+| Balloon (entity) | `mekanismadditions:balloon` | [Mekanism: Additions](../entries/mekanism-additions.md) |
+| Bamboo Creeper | `creeperoverhaul:bamboo_creeper` | [Creeper Overhaul](../entries/creeper-overhaul.md) |
+| Banana Peel | `neapolitan:banana_peel` | [Neapolitan](../entries/neapolitan.md) |
+| Bananarrow | `neapolitan:bananarrow` | [Neapolitan](../entries/neapolitan.md) |
+| Banshee | `netherexp:banshee` | [jadens-nether-expansion](../entries/jadens-nether-expansion.md) |
+| Barbed | `spawn:barbed` | [spawn-mod](../entries/spawn-mod.md) |
+| Barracuda | `spawn:barracuda` | [spawn-mod](../entries/spawn-mod.md) |
+| Barrel Zombie | `born_in_chaos_v1:barrel_zombie` | [born-in-chaos](../entries/born-in-chaos.md) |
+| Basher | `illagerinvasion:basher` | [illager-invasion](../entries/illager-invasion.md) |
+| Bass | `sealife:bass` | [Sea Life](../entries/sea-life.md) |
+| Beach Creeper | `creeperoverhaul:beach_creeper` | [Creeper Overhaul](../entries/creeper-overhaul.md) |
 | Bell rung | `lead_leylines:watch_bell` | [Datapacks and forced resource packs](../pack/datapacks.md) |
+| Birch Creeper | `creeperoverhaul:birch_creeper` | [Creeper Overhaul](../entries/creeper-overhaul.md) |
 | Blaze | `minecraft:blaze` | [Datapacks and forced resource packs](../pack/datapacks.md) |
+| Blenny | `spawn:blenny` | [spawn-mod](../entries/spawn-mod.md) |
+| Blindsight | `infernalexp:blindsight` | [infernal-expansion-redux](../entries/infernal-expansion-redux.md) |
+| Blood Moon Werewolf | `kryzenth:blood_moon_werewolf` | [kryzenth](../entries/kryzenth.md) |
 | Blood Orb | `armageddon_mod:blood_orb` | [Armageddon](../entries/armageddon.md) |
+| Bloodwing | `kryzenth:bloodwing` | [kryzenth](../entries/kryzenth.md) |
+| Bloody Gadfly | `born_in_chaos_v1:bloody_gadfly` | [born-in-chaos](../entries/born-in-chaos.md) |
+| Blue Chuchu | `hyrule_terrors:chuchu` | [hyrule-terrors](../entries/hyrule-terrors.md) |
+| Bluefish | `spawn:bluefish` | [spawn-mod](../entries/spawn-mod.md) |
+| Blue Tang | `sealife:blue_tang` | [Sea Life](../entries/sea-life.md) |
+| Bluff | `mowziesmobs:bluff` | [Mowzie's Mobs](../entries/mowzies-mobs.md) |
+| Bluk | `unusualend:bluk` | [unusual-end](../entries/unusual-end.md) |
+| Boarwarf professions | `eternal_starlight:{blacksmith,chef,druid,dyer,silversmith}` | [eternal-starlight](../entries/eternal-starlight.md) |
 | Bogged | `minecraft:bogged` | [Artifacts](../entries/artifacts.md) |
+| Bokoblin | `hyrule_terrors:bokoblin` | [hyrule-terrors](../entries/hyrule-terrors.md) |
+| Bolok | `unusualend:bolok` | [unusual-end](../entries/unusual-end.md) |
+| Bone Imp | `born_in_chaos_v1:bone_imp` | [born-in-chaos](../entries/born-in-chaos.md) |
+| Bone Imp | `born_in_chaos_v1:bone_imp_minion` | [born-in-chaos](../entries/born-in-chaos.md) |
+| Bonescaller | `born_in_chaos_v1:bonescaller_not_despawn` | [born-in-chaos](../entries/born-in-chaos.md) |
+| Bonescaller | `born_in_chaos_v1:bonescaller` | [born-in-chaos](../entries/born-in-chaos.md) |
+| Bone Scorpion | `kryzenth:bone_scorpion` | [kryzenth](../entries/kryzenth.md) |
+| Bone Spitter | `kryzenth:bone_spitter` | [kryzenth](../entries/kryzenth.md) |
+| Booby | `spawn:booby` | [spawn-mod](../entries/spawn-mod.md) |
 | Born in Chaos, TaCZ Bandits | `born_in_chaos_v1`, `tacz_bandits` (whole mods) | [Configs](../pack/configs.md) |
+| Boss | `companions:sacred_pontiff` | [companions-mod](../entries/companions-mod.md) |
+| Boss attacks and hazards | `cataclysm:{abyss_blast,abyss_blast_portal,abyss_mark,abyss_mine,abyss_orb,abyss_portal,accretion,ancient_desert_stele,ashen_breath,axe_blade,bolt_strike,cm_falling_block,cursed_sandstorm,death_laser_beam,dimensional_rift,earthquake,ender_guardian_bullet,flame_jet,flame_strike,flare_bomb,ignis_abyss_fireball,ignis_fireball,laser_beam,lava_bomb,lightning_area_effect,lightning_spear,lightning_storm,mini_abyss_blast,octo_ink,phantom_arrow,phantom_halberd,portal_abyss_blast,sandstorm,sandstorm_projectile,scylla_ceraunus,storm_serpent,the_leviathan_tongue,void_howitzer,void_rune,void_scatter_arrow,void_vortex,wall_watcher,water_spear,wave,wither_homing_missile,wither_howitzer,wither_missile,wither_smoke_effect}` | [L_Ender's Cataclysm](../entries/lendercataclysm.md) |
+| Boss spawners (3) | `fdbosses:{chesed,geburah,malkuth}_boss_spawner` | [Qliphoth Awakening](../entries/qliphoth-awakening.md) |
+| Bowfin | `sealife:bowfin` | [Sea Life](../entries/sea-life.md) |
+| Brave | `archaion:brave` | [archaion](../entries/archaion.md) |
+| Brick Projectile | `supplementaries:brick_projectile` | [Supplementaries](../entries/supplementaries.md) |
+| Bubble Pearl | `endermanoverhaul:bubble_pearl` | [Enderman Overhaul](../entries/enderman-overhaul.md) |
 | BuffMobs | `buffmobs.toml` | [Configs](../pack/configs.md) |
+| Bullkin | `just_in_nether:bullkin` | [just-in-nether](../entries/just-in-nether.md) |
+| Bullkin Brute | `just_in_nether:bullkin_brute` | [just-in-nether](../entries/just-in-nether.md) |
+| Bullkindar | `just_in_nether:bullkindar` | [just-in-nether](../entries/just-in-nether.md) |
+| Butterflyfish | `sealife:butterflyfish` | [Sea Life](../entries/sea-life.md) |
+| Cannonball | `supplementaries:cannonball` | [Supplementaries](../entries/supplementaries.md) |
+| Cannon Boat | `supplementaries:cannon_boat` | [Supplementaries](../entries/supplementaries.md) |
+| Carcass | `netherexp:carcass` | [jadens-nether-expansion](../entries/jadens-nether-expansion.md) |
+| Carminite Pull | `twilight_spellbooks:carminite_pull` | [Spellbooks Of Twilight: Iron's Spells x The Twilight Forest Addon](../entries/spellbooks-of-twilight-irons-spells-x-the-twilight.md) |
+| Carnivorous Firefly Swarm | `kryzenth:carnivorous_firefly_swarm` | [kryzenth](../entries/kryzenth.md) |
+| Carp | `sealife:carp` | [Sea Life](../entries/sea-life.md) |
 | Cat | `easy_npc:cat` | [Easy NPC: Core](../entries/easy-npc-core.md) |
+| Catfish | `sealife:catfish` | [Sea Life](../entries/sea-life.md) |
+| Caucasian Eagle | `kryzenth:caucasian_eagle` | [kryzenth](../entries/kryzenth.md) |
+| Cave Creeper | `creeperoverhaul:cave_creeper` | [Creeper Overhaul](../entries/creeper-overhaul.md) |
+| Cave Enderman | `endermanoverhaul:cave_enderman` | [Enderman Overhaul](../entries/enderman-overhaul.md) |
+| Chair | `bclib:chair` | [BCLib: New Dawn](../entries/bclib-neoforge.md) |
+| Chesed Monolith | `fdbosses:chesed_monolith` | [Qliphoth Awakening](../entries/qliphoth-awakening.md) |
 | Chicken | `easy_npc:chicken` | [Easy NPC: Core](../entries/easy-npc-core.md) |
+| Chimpanzee | `neapolitan:chimpanzee` | [Neapolitan](../entries/neapolitan.md) |
+| Chiwen | `kryzenth:chiwen` | [kryzenth](../entries/kryzenth.md) |
+| Chub | `sealife:chub` | [Sea Life](../entries/sea-life.md) |
+| Cindaria | `cataclysm:cindaria` | [L_Ender's Cataclysm](../entries/lendercataclysm.md) |
+| Cinematic Kraken | `block_factorys_bosses:cinematic_kraken` | [Bosses' Rise](../entries/bossesrise.md) |
+| Clam | `spawn:clam` | [spawn-mod](../entries/spawn-mod.md) |
+| Clawdian | `cataclysm:clawdian` | [L_Ender's Cataclysm](../entries/lendercataclysm.md) |
+| Coastal Crab | `spawn:coastal_crab` | [spawn-mod](../entries/spawn-mod.md) |
+| Cockatrice | `iceandfire:cockatrice` | [iceandfire-ce](../entries/iceandfire-ce.md) |
+| Cogling | `mythsandlegends:cogling` | [myths-n-legends](../entries/myths-n-legends.md) |
+| Combat mobs | `wom:{evil_skeleton,hollow,lupus_rex,lycanth,saulomonk}` | [Weapons of Miracles - epic fight](../entries/weapons-of-miracles-epicfight.md) |
 | Commander Vance | `easy_npc:preset/humanoid/commander_vance` | [Datapacks and forced resource packs](../pack/datapacks.md) |
-| Creeper | `easy_npc:creeper` | [Easy NPC: Core](../entries/easy-npc-core.md) |
+| Companion entity | `mekanism:robit` | [mekanism](../entries/mekanism.md) |
+| Companions & summons | `companions:{antlion,bubble_frog,cloak,croissant_dragon,dinamo,ember_pole,ender_frog,firework_toad,living_candle,mankh,minion,nether_bullfrog,puppet,puppet_glove,shade_bat,shade_bat_part,shade_maw,shade_sword,soul_mage}` | [companions-mod](../entries/companions-mod.md) |
+| Condemned Soul | `mythsandlegends:condemned` | [myths-n-legends](../entries/myths-n-legends.md) |
+| Condensed Lightning | `fdbosses:chesed_crystal` | [Qliphoth Awakening](../entries/qliphoth-awakening.md) |
+| Controlled Baby Skeleton | `born_in_chaos_v1:controlled_baby_skeleton` | [born-in-chaos](../entries/born-in-chaos.md) |
+| Controlled Baby Skeleton | `born_in_chaos_v1:controlled_spiritual_assistant` | [born-in-chaos](../entries/born-in-chaos.md) |
+| Coral Enderman | `endermanoverhaul:coral_enderman` | [Enderman Overhaul](../entries/enderman-overhaul.md) |
+| Coral Golem | `cataclysm:coral_golem` | [L_Ender's Cataclysm](../entries/lendercataclysm.md) |
+| Coralssus | `cataclysm:coralssus` | [L_Ender's Cataclysm](../entries/lendercataclysm.md) |
+| Corpor | `eternalnether:corpor` | [eternal-nether](../entries/eternal-nether.md) |
+| Corpse Fish | `born_in_chaos_v1:corpse_fish` | [born-in-chaos](../entries/born-in-chaos.md) |
+| Corpse Fly | `born_in_chaos_v1:corpse_fly` | [born-in-chaos](../entries/born-in-chaos.md) |
+| Corpse Maggot | `born_in_chaos_v1:maggot` | [born-in-chaos](../entries/born-in-chaos.md) |
+| Corrupted Pearl | `endermanoverhaul:corrupted_pearl` | [Enderman Overhaul](../entries/enderman-overhaul.md) |
+| Create potato cannon entries (`potato-projectile`) | `farmersdelight:{cabbage,fd_pie,fd_pie_slice,onion,pumpkin_slice,rotten_tomato,tomato}` | [Farmer's Delight](../entries/farmers-delight.md) |
 | Creeper | `minecraft:creeper` | [Datapacks and forced resource packs](../pack/datapacks.md) |
+| Creeper | `easy_npc:creeper` | [Easy NPC: Core](../entries/easy-npc-core.md) |
+| Creeper Minion | `mutantmonsters:creeper_minion` | [mutant-monsters](../entries/mutant-monsters.md) |
+| Crimson Forest Enderman | `endermanoverhaul:crimson_forest_enderman` | [Enderman Overhaul](../entries/enderman-overhaul.md) |
+| Crimson Pearl | `endermanoverhaul:crimson_pearl` | [Enderman Overhaul](../entries/enderman-overhaul.md) |
+| Crossbow Pirate | `block_factorys_bosses:crossbow_pirate` | [Bosses' Rise](../entries/bossesrise.md) |
+| Crow | `simplymore:crow` | [Simply More](../entries/simply-more.md) |
+| Crystal Golem | `kryzenth:crystal_golem` | [kryzenth](../entries/kryzenth.md) |
+| Crystal Guardian | `patakos_bosses:crystal_guardian` | [patakos-bosses](../entries/patakos-bosses.md) |
+| Cubozoa | `betterend:cubozoa` | [betterend-neoforge](../entries/betterend-neoforge.md) |
+| Damselfish | `sealife:damselfish` | [Sea Life](../entries/sea-life.md) |
+| Dark Oak Creeper | `creeperoverhaul:dark_oak_creeper` | [Creeper Overhaul](../entries/creeper-overhaul.md) |
+| Dark Oak Enderman | `endermanoverhaul:dark_oak_enderman` | [Enderman Overhaul](../entries/enderman-overhaul.md) |
+| Dark Vortex | `born_in_chaos_v1:dark_vortex` | [born-in-chaos](../entries/born-in-chaos.md) |
+| Death Worm | `iceandfire:deathworm` | [iceandfire-ce](../entries/iceandfire-ce.md) |
+| Decaying Zombie | `born_in_chaos_v1:decaying_zombie` | [born-in-chaos](../entries/born-in-chaos.md) |
+| Decaying Zombie | `born_in_chaos_v1:decaying_zombie_not_despawn` | [born-in-chaos](../entries/born-in-chaos.md) |
+| Decorative / structure entities | `block_factorys_bosses:{anchor,big_cage_skelly,cage,cage_skelly,cannonball,crate_pile,frozen_skeleton,kraken_cannon}` | [Bosses' Rise](../entries/bossesrise.md) |
+| Decrepit Skeleton | `born_in_chaos_v1:decrepit_skeleton` | [born-in-chaos](../entries/born-in-chaos.md) |
+| Deepling | `cataclysm:deepling` | [L_Ender's Cataclysm](../entries/lendercataclysm.md) |
+| Deepling Angler | `cataclysm:deepling_angler` | [L_Ender's Cataclysm](../entries/lendercataclysm.md) |
+| Deepling Brute | `cataclysm:deepling_brute` | [L_Ender's Cataclysm](../entries/lendercataclysm.md) |
+| Deepling Priest | `cataclysm:deepling_priest` | [L_Ender's Cataclysm](../entries/lendercataclysm.md) |
+| Deepling Warlock | `cataclysm:deepling_warlock` | [L_Ender's Cataclysm](../entries/lendercataclysm.md) |
+| Deepslate Sentinel | `archaion:deepslate_sentinel` | [archaion](../entries/archaion.md) |
+| Deep Weaver | `kryzenth:deep_weaver` | [kryzenth](../entries/kryzenth.md) |
+| Desert Creeper | `creeperoverhaul:desert_creeper` | [Creeper Overhaul](../entries/creeper-overhaul.md) |
+| Desert Enderman | `endermanoverhaul:desert_enderman` | [Enderman Overhaul](../entries/enderman-overhaul.md) |
+| Diamond Termite | `born_in_chaos_v1:diamond_termite` | [born-in-chaos](../entries/born-in-chaos.md) |
+| Dodo | `spawn:dodo` | [spawn-mod](../entries/spawn-mod.md) |
+| Dog Golem | `modulargolems:dog_golem` | [modulargolems](../entries/modulargolems.md) |
+| Domain & spell entities (`entity-other`) | `grandsigil:{arena,arsenal,blade,bolt,caldera,coffin,crimson_threads,dimension_cut,five_elements_mountain,full_bloom,garuda,gashadokuro,gate,gaze,geode_heart,grip,ice_age,phoenix,reckoning,sigil,stilled_world,storm_wings,sun,thunder_dragon,tree,worldspine}` | [Apex Arcana — Iron's Spells 'n Spellbooks Addon](../entries/apex-arcana-irons-spells-n-spellbooks-addon.md) |
+| Door Knight | `born_in_chaos_v1:door_knight` | [born-in-chaos](../entries/born-in-chaos.md) |
+| Door Knight | `born_in_chaos_v1:door_knight_not_despawn` | [born-in-chaos](../entries/born-in-chaos.md) |
 | Doppler | `easy_npc:doppler` | [Easy NPC: Core](../entries/easy-npc-core.md) |
+| Dragling | `unusualend:dragling` | [unusual-end](../entries/unusual-end.md) |
+| Dragon Egg | `iceandfire:dragon_egg` | [iceandfire-ce](../entries/iceandfire-ce.md) |
+| Dragonfly | `betterend:dragonfly` | [betterend-neoforge](../entries/betterend-neoforge.md) |
+| Dragon Skull | `iceandfire:dragon_skull` | [iceandfire-ce](../entries/iceandfire-ce.md) |
 | Dr. Aris Solis | `easy_npc:preset/humanoid/dr_aris_solis` | [Datapacks and forced resource packs](../pack/datapacks.md) |
+| Draugr | `cataclysm:draugr` | [L_Ender's Cataclysm](../entries/lendercataclysm.md) |
+| Draugr | `mythsandlegends:draugr` | [myths-n-legends](../entries/myths-n-legends.md) |
+| Dread Beast | `iceandfire:dread_beast` | [iceandfire-ce](../entries/iceandfire-ce.md) |
+| Dread Ghoul | `iceandfire:dread_ghoul` | [iceandfire-ce](../entries/iceandfire-ce.md) |
+| Dread Hound | `born_in_chaos_v1:dread_hound_not_despawn` | [born-in-chaos](../entries/born-in-chaos.md) |
+| Dread Hound | `born_in_chaos_v1:dread_hound` | [born-in-chaos](../entries/born-in-chaos.md) |
+| Dread Knight | `iceandfire:dread_knight` | [iceandfire-ce](../entries/iceandfire-ce.md) |
+| Dread Knight Horse | `iceandfire:dread_horse` | [iceandfire-ce](../entries/iceandfire-ce.md) |
+| Dread Scuttler | `iceandfire:dread_scuttler` | [iceandfire-ce](../entries/iceandfire-ce.md) |
+| Dread Thrall | `iceandfire:dread_thrall` | [iceandfire-ce](../entries/iceandfire-ce.md) |
+| Dripstone Creeper | `creeperoverhaul:dripstone_creeper` | [Creeper Overhaul](../entries/creeper-overhaul.md) |
 | Drowned | `minecraft:drowned` | [Artifacts](../entries/artifacts.md) |
+| Drowned Host | `cataclysm:drowned_host` | [L_Ender's Cataclysm](../entries/lendercataclysm.md) |
+| Dullkin | `just_in_nether:dullkin` | [just-in-nether](../entries/just-in-nether.md) |
+| Dunemaw Tadpole | `kryzenth:dunemaw_tadpole` | [kryzenth](../entries/kryzenth.md) |
+| Ecto Slab | `netherexp:ecto_slab` | [jadens-nether-expansion](../entries/jadens-nether-expansion.md) |
+| Eel | `aquamirae:eel` | [Aquamirae](../entries/aquamirae.md) |
+| Eidolon | `mythsandlegends:eidolon` | [myths-n-legends](../entries/myths-n-legends.md) |
 | Eldorath dead | `lead_leylines:collision_1_nether` | [Datapacks and forced resource packs](../pack/datapacks.md) |
+| Electric Keese | `hyrule_terrors:electric_keese` | [hyrule-terrors](../entries/hyrule-terrors.md) |
+| Electric Ray | `sealife:electric_ray` | [Sea Life](../entries/sea-life.md) |
+| Elite Draugr | `cataclysm:elite_draugr` | [L_Ender's Cataclysm](../entries/lendercataclysm.md) |
+| Elite Harpy | `olympusmythology:elite_harpy` | [olympus-mythology](../entries/olympus-mythology.md) |
+| Elokosa Howler | `mowziesmobs:elokosa_howler` | [Mowzie's Mobs](../entries/mowzies-mobs.md) |
+| End Enderman | `endermanoverhaul:end_enderman` | [Enderman Overhaul](../entries/enderman-overhaul.md) |
+| Enderblob | `unusualend:ender_blob` | [unusual-end](../entries/unusual-end.md) |
+| Enderbulb | `unusualend:enderbulb` | [unusual-end](../entries/unusual-end.md) |
+| Ender Bullet | `endermanoverhaul:ender_bullet` | [Enderman Overhaul](../entries/enderman-overhaul.md) |
 | Ender Dragon | `minecraft:ender_dragon` | [Datapacks and forced resource packs](../pack/datapacks.md) |
 | Ender Dragon dead | `lead_leylines:collision_2_orbital` | [Datapacks and forced resource packs](../pack/datapacks.md) |
-| Enderman | `minecraft:enderman` | [HazentouveLib](../entries/hazentouvelib.md) |
+| Ender Golem | `cataclysm:ender_golem` | [L_Ender's Cataclysm](../entries/lendercataclysm.md) |
 | Enderman | `minecraft:enderman` | [Datapacks and forced resource packs](../pack/datapacks.md) |
 | Enderman | `easy_npc:enderman` | [Easy NPC: Core](../entries/easy-npc-core.md) |
+| Enderman | `minecraft:enderman` | [HazentouveLib](../entries/hazentouvelib.md) |
+| Endermaptera | `cataclysm:endermaptera` | [L_Ender's Cataclysm](../entries/lendercataclysm.md) |
+| Endersoul Clone | `mutantmonsters:endersoul_clone` | [mutant-monsters](../entries/mutant-monsters.md) |
+| End Fish | `betterend:end_fish` | [betterend-neoforge](../entries/betterend-neoforge.md) |
+| End Islands Enderman | `endermanoverhaul:end_islands_enderman` | [Enderman Overhaul](../entries/enderman-overhaul.md) |
+| End Slime | `betterend:end_slime` | [betterend-neoforge](../entries/betterend-neoforge.md) |
+| Entities | `superbwarfare:{dps_generator,senpai,steel_coil,target}` | [[SBW] Superb Warfare](../entries/superb-warfare.md) |
+| Entities | `create:{carriage_contraption,crafting_blueprint,package,seat,stationary_contraption,super_glue}` | [create](../entries/create.md) |
+| Entities | `celestech:{combat_drone,stellar_alien}` | [celestech](../entries/celestech.md) |
+| Entities | `infinity_gauntlet:{entitty_meditate,moon_rock,soulspawner,test_entity_infinity_stone_mind,test_entity_infinity_stone_power,test_entity_infinity_stone_reality,test_entity_infinity_stone_soul,test_entity_infinity_stone_space,test_entity_infinity_stone_time,timestructure}` | [Infinity Gauntlet Core](../entries/infinity-gauntlet-core.md) |
+| Entities | `singulo:{axe_android,bit_android,blade_android,cargo_drone,containment_hauler,echo_sentinel,ergosphere_leviathan,foundry_overseer,gravity_remnant,gunner_android,horizon_warden,hull_repairer,katana_android,last_archivist,medic_android,nine_tails,saber_android,security_drone,shift_android,spark_android,whip_android}` | [singulo](../entries/singulo.md) |
+| Entities | `tacz_bandits:bandit` | [TACZ Bandits](../entries/tacz-bandits.md) |
+| Entities (1) | `reinhardtshbm:{entity_bot_prime_body,entity_bot_prime_head,entity_cyber_crab,entity_depthsquid,entity_elder_one,entity_fucc_a_ducc,entity_glyphid,entity_glyphid_behemoth,entity_glyphid_blaster,entity_glyphid_bombardier,entity_glyphid_brawler,entity_glyphid_brenda,entity_glyphid_digger,entity_glyphid_nuclear,entity_glyphid_scout,entity_hunter_chopper,entity_meme_ufo,entity_micro_ufo,entity_mob_flesh_creeper,entity_mob_gold_creeper,entity_mob_mask_man,entity_mob_nuclear_creeper,entity_mob_phosgene_creeper}` | [reinhardts-hbm-neoforgeport](../entries/reinhardts-hbm-neoforgeport.md) |
+| Entities (1) | `theoreticalsciences:{alpha_omega,annihilator,antihydrogen_wisp,axiom_sentinel,binary_serpent,black_swan,boltzmann_brain,brane_strider,brine_jelly,catalyst_sprite,cherub,choir_seraph,cloud_ray,cryolava_slug,destabilised_husk,dreaming_colony,dweller,euclids_automaton,fission_husk,fourier_wisp,fractal_wyrm,geodynamo_wraith,graviton_wisp}` | [theoretical-sciences](../entries/theoretical-sciences.md) |
+| Entities (2) | `reinhardtshbm:{entity_mob_tainted_creeper,entity_mob_volatile_creeper,entity_moon_cow,entity_ntm_bfa,entity_ntm_fbi,entity_ntm_fbi_drone,entity_ntm_ghost,entity_ntm_radiation_blaze,entity_ntm_test_dummy,entity_ntm_undead_soldier,entity_parasite_maggot,entity_pigeon,entity_plastic_bag,entity_scrapfish,entity_scutterfish,entity_scuttlecrab,entity_siftereel,entity_taint_crab,entity_taintcrawler,entity_tankbot,entity_tesla_crab,entity_ufo,entity_war_behemoth}` | [reinhardts-hbm-neoforgeport](../entries/reinhardts-hbm-neoforgeport.md) |
+| Entities (2) | `theoreticalsciences:{hadal_anglerfish,halo_lamb,hawking_imp,hilbert_bellhop,hypercube_drifter,ice_eel,karman_wraith,law_wraith,lens_phantom,macrophage,magma_crawler,mammoth,meganeura,methane_skater,mirror_microbe,moduli_crawler,nanite_swarm,nebuloid,ordinal_hound,ouroboros,paradox_echo,paradox_shade,photon_moth}` | [theoretical-sciences](../entries/theoretical-sciences.md) |
+| Entities (3) | `theoreticalsciences:{planck_mite,plume_elemental,polymerase,positronium_skitterer,pulsar_wisp,random_walker,red_cell,rust_mite,siphonophore,storm_elemental,t_cell,tessellate,tholin_drifter,threshold_warden,tidal_horror,tidal_stretcher,tumour_hydra,vacuum_drifter,vent_crab,vent_grazer,virtual_pair,void_wraith}` | [theoretical-sciences](../entries/theoretical-sciences.md) |
+| Entities & summons | `simplyswords:{battlestandard,battlestandarddark,caelestis_dreadglare,caelestis_hollow,caelestis_riftling,creeper_head,falling_sniffer,goat_stampede,riftmane_charger,simplyaxolotlentity,simplybeeentity,skeleton_minion,soulstalker_stride,watcher_bat,wolf_minion}` | [Simply Swords [Fabric & Forge]](../entries/simply-swords.md) |
+| Entity | `molecularmanipulator:twin_singularity_observation_ring_effects` | [omnisequence-transfinite](../entries/omnisequence-transfinite.md) |
+| Entity | `biomeswevegone:wreath` | [Oh The Biomes We've Gone](../entries/oh-the-biomes-weve-gone.md) |
+| Entity | `biomeswevegone:man_o_war` | [Oh The Biomes We've Gone](../entries/oh-the-biomes-weve-gone.md) |
+| Entity | `biomeswevegone:oddion` | [Oh The Biomes We've Gone](../entries/oh-the-biomes-weve-gone.md) |
+| Entity | `biomeswevegone:pumpkin_warden` | [Oh The Biomes We've Gone](../entries/oh-the-biomes-weve-gone.md) |
+| Entity | `justdirethings:decoy_entity` | [just-dire-things](../entries/just-dire-things.md) |
+| Entity | `regions_unexplored:ashen` | [Regions Unexplored](../entries/regions-unexplored.md) |
+| entity.arcane_mag.ink_thunder_strike | `arcane_mag:ink_thunder_strike` | [ArcaneMag](../entries/arcanemag.md) |
+| entity.arcane_mag.lizhi_yan | `arcane_mag:lizhi_yan` | [ArcaneMag](../entries/arcanemag.md) |
+| entity.arcane_mag.lizhi_yan_blast_visual | `arcane_mag:lizhi_yan_blast_visual` | [ArcaneMag](../entries/arcanemag.md) |
+| entity.gunsmithlib.magic_laser | `gunsmithlib:magic_laser` | [GunsmithLib](../entries/gunsmith-lib.md) |
+| entity.gunsmithlib.rangefinder_marker | `gunsmithlib:rangefinder_marker` | [GunsmithLib](../entries/gunsmith-lib.md) |
+| entity.knightlib.great_chalice_starset_ring | `knightlib:great_chalice_starset_ring` | [Knight Lib](../entries/knight-lib.md) |
+| entity.kryzenth.falling_star | `kryzenth:falling_star` | [kryzenth](../entries/kryzenth.md) |
+| entity.lrtactical.effect_grenade | `lrtactical:effect_grenade` | [LesRaisins Tactical Equipments](../entries/lr-tactical-1-21-1.md) |
+| entity.lrtactical.explode_grenade | `lrtactical:explode_grenade` | [LesRaisins Tactical Equipments](../entries/lr-tactical-1-21-1.md) |
+| entity.lrtactical.smoke_grenade | `lrtactical:smoke_grenade` | [LesRaisins Tactical Equipments](../entries/lr-tactical-1-21-1.md) |
+| entity.lrtactical.sp_effect_cloud | `lrtactical:sp_effect_cloud` | [LesRaisins Tactical Equipments](../entries/lr-tactical-1-21-1.md) |
+| entity.lrtactical.sticky_grenade_entity | `lrtactical:sticky_grenade_entity` | [LesRaisins Tactical Equipments](../entries/lr-tactical-1-21-1.md) |
+| entity.lrtactical.stun_grenade | `lrtactical:stun_grenade` | [LesRaisins Tactical Equipments](../entries/lr-tactical-1-21-1.md) |
+| entity.simplymore.aura_of_corruption | `simplymore:aura_of_corruption` | [Simply More](../entries/simply-more.md) |
+| entity.simplymore.aura_of_purity | `simplymore:aura_of_purity` | [Simply More](../entries/simply-more.md) |
+| entity.simplymore.blizzard | `simplymore:blizzard` | [Simply More](../entries/simply-more.md) |
+| entity.simplymore.cannonball | `simplymore:cannonball` | [Simply More](../entries/simply-more.md) |
+| entity.simplymore.dug_block | `simplymore:dug_block` | [Simply More](../entries/simply-more.md) |
+| entity.simplymore.earthquake | `simplymore:earthquake` | [Simply More](../entries/simply-more.md) |
+| entity.simplymore.eruption | `simplymore:eruption` | [Simply More](../entries/simply-more.md) |
+| entity.simplymore.ghost_falling_block | `simplymore:ghost_falling_block` | [Simply More](../entries/simply-more.md) |
+| entity.simplymore.great_slither_fang | `simplymore:great_slither_fang` | [Simply More](../entries/simply-more.md) |
+| entity.simplymore.icewall | `simplymore:icewall` | [Simply More](../entries/simply-more.md) |
+| entity.simplymore.jetstream | `simplymore:jetstream` | [Simply More](../entries/simply-more.md) |
+| entity.simplymore.lava | `simplymore:lava` | [Simply More](../entries/simply-more.md) |
+| entity.simplymore.lightbeam | `simplymore:lightbeam` | [Simply More](../entries/simply-more.md) |
+| entity.simplymore.lightning_point | `simplymore:lightning_point` | [Simply More](../entries/simply-more.md) |
+| entity.simplymore.light_orb | `simplymore:light_orb` | [Simply More](../entries/simply-more.md) |
+| entity.simplymore.rift | `simplymore:rift` | [Simply More](../entries/simply-more.md) |
+| entity.simplymore.soul_fragment | `simplymore:soul_fragment` | [Simply More](../entries/simply-more.md) |
+| entity.simplymore.statue | `simplymore:statue` | [Simply More](../entries/simply-more.md) |
+| entity.simplymore.volcanic_vent | `simplymore:volcanic_vent` | [Simply More](../entries/simply-more.md) |
+| entity.stevescarts.cake | `stevescarts:cake` | [StevesCarts2](../entries/creeperhost-presents-steves-carts.md) |
+| entity.supplementaries.bomb | `supplementaries:bomb` | [Supplementaries](../entries/supplementaries.md) |
+| entity.supplementaries.falling_sack | `supplementaries:falling_sack` | [Supplementaries](../entries/supplementaries.md) |
+| entity.supplementaries.pearl_marker | `supplementaries:pearl_marker` | [Supplementaries](../entries/supplementaries.md) |
+| entity.tacz_tactical_breaching.dropped_magazine | `tacz_tactical_breaching:dropped_magazine` | [TaCZ Tactical Breaching](../entries/tacz-tactical-breaching.md) |
+| entity.tacz_tactical_breaching.flashbang_grenade | `tacz_tactical_breaching:flashbang_grenade` | [TaCZ Tactical Breaching](../entries/tacz-tactical-breaching.md) |
+| entity.tacz_tactical_breaching.frag_grenade | `tacz_tactical_breaching:frag_grenade` | [TaCZ Tactical Breaching](../entries/tacz-tactical-breaching.md) |
+| entity.tacz_tactical_breaching.shell_casing | `tacz_tactical_breaching:shell_casing` | [TaCZ Tactical Breaching](../entries/tacz-tactical-breaching.md) |
+| entity.twilight_spellbooks.summoned_death_tome | `twilight_spellbooks:summoned_death_tome` | [Spellbooks Of Twilight: Iron's Spells x The Twilight Forest Addon](../entries/spellbooks-of-twilight-irons-spells-x-the-twilight.md) |
+| entity.twilight_spellbooks.summoned_minotaur | `twilight_spellbooks:summoned_minotaur` | [Spellbooks Of Twilight: Iron's Spells x The Twilight Forest Addon](../entries/spellbooks-of-twilight-irons-spells-x-the-twilight.md) |
 | Epic Fight bodies (22) | `easy_npc:epic_fight_{cave_spider,creeper,drowned,enderman,evoker,humanoid,humanoid_slim,husk,iron_golem,piglin,piglin_brute,pillager,skeleton,spider,stray,vex,vindicator,witch,wither_skeleton,zombie,zombie_villager,zombified_piglin}_raw` | [Easy NPC: Core](../entries/easy-npc-core.md) |
 | Epic Fight Progressive Difficulty | `efprogressivediff-common.toml` | [Configs](../pack/configs.md) |
+| Erythmite | `subterrous:erythmite` | [subterrous](../entries/subterrous.md) |
 | Evoker, Illusioner, Pillager, Vindicator | `easy_npc:{evoker,illusioner,pillager,vindicator}` | [Easy NPC: Core](../entries/easy-npc-core.md) |
+| Exanimated Fireball | `twilight_spellbooks:exanimated_fireball` | [Spellbooks Of Twilight: Iron's Spells x The Twilight Forest Addon](../entries/spellbooks-of-twilight-irons-spells-x-the-twilight.md) |
+| Exanimated Ray | `twilight_spellbooks:exanimated_ray` | [Spellbooks Of Twilight: Iron's Spells x The Twilight Forest Addon](../entries/spellbooks-of-twilight-irons-spells-x-the-twilight.md) |
+| Exanimated Trident | `twilight_spellbooks:exanimated_trident` | [Spellbooks Of Twilight: Iron's Spells x The Twilight Forest Addon](../entries/spellbooks-of-twilight-irons-spells-x-the-twilight.md) |
+| Explosion (`entity-other`) | `createnuclear:nuclear_explosion` | [createnuclear](../entries/createnuclear.md) |
+| Extended Ice Bomb | `twilight_spellbooks:extended_ice_bomb` | [Spellbooks Of Twilight: Iron's Spells x The Twilight Forest Addon](../entries/spellbooks-of-twilight-irons-spells-x-the-twilight.md) |
+| Extended Nature Bolt | `twilight_spellbooks:extended_nature_bolt` | [Spellbooks Of Twilight: Iron's Spells x The Twilight Forest Addon](../entries/spellbooks-of-twilight-irons-spells-x-the-twilight.md) |
+| Eye projectiles (3) | `fdbosses:{eye_of_chesed,eye_of_geburah,eye_of_malkuth}` | [Qliphoth Awakening](../entries/qliphoth-awakening.md) |
+| Fairy | `hyrule_terrors:fairy` | [hyrule-terrors](../entries/hyrule-terrors.md) |
 | Fairy | `easy_npc:fairy` | [Easy NPC: Core](../entries/easy-npc-core.md) |
+| Fallen Chaos Knight | `born_in_chaos_v1:fallen_chaos_knight` | [born-in-chaos](../entries/born-in-chaos.md) |
+| Fallen Samurai | `kryzenth:fallen_samurai` | [kryzenth](../entries/kryzenth.md) |
+| Falling Ash | `supplementaries:falling_ash` | [Supplementaries](../entries/supplementaries.md) |
+| Falling Block | `blueprint:falling_block` | [Blueprint](../entries/blueprint.md) |
+| Falling Urn | `supplementaries:falling_urn` | [Supplementaries](../entries/supplementaries.md) |
+| Familiars | `alshanex_familiars:{archmage_pet,cleric_pet,dragon_warrior_pet,druid_pet,frostling_pet,hunter_pet,illusionist_pet,mage_pet,necromancer_pet,plague_pet,scorcher_pet,summoner_pet}` | [alshanexs-familiars](../entries/alshanexs-familiars.md) |
+| Familiars (entity) | `ars_nouveau:{familiar_amethyst_golem,familiar_bookwyrm,familiar_drygmy,familiar_starbuncle,familiar_whirlisprig,familiar_wixie}` | [Ars Nouveau](../entries/ars-nouveau.md) |
+| Fear Pot | `deeperdarker:fear_pot` | [deeperdarker](../entries/deeperdarker.md) |
+| Felsteed | `born_in_chaos_v1:felsteed` | [born-in-chaos](../entries/born-in-chaos.md) |
+| Felsteed | `born_in_chaos_v1:riding_lords_felsteed` | [born-in-chaos](../entries/born-in-chaos.md) |
+| Felsteed | `born_in_chaos_v1:riding_felsteed` | [born-in-chaos](../entries/born-in-chaos.md) |
+| Fenghuang | `kryzenth:fenghuang_spirit` | [kryzenth](../entries/kryzenth.md) |
+| Fenrir | `kryzenth:fenrir` | [kryzenth](../entries/kryzenth.md) |
+| Finir | `kryzenth:finir` | [kryzenth](../entries/kryzenth.md) |
+| Firecaller | `illagerinvasion:firecaller` | [illager-invasion](../entries/illager-invasion.md) |
+| Firefly | `betternether:firefly` | [betternether-neoforge](../entries/betternether-neoforge.md) |
+| Firekeeper | `spawn:firekeeper` | [spawn-mod](../entries/spawn-mod.md) |
+| Fire Keese | `hyrule_terrors:fire_keese` | [hyrule-terrors](../entries/hyrule-terrors.md) |
+| Firelight | `born_in_chaos_v1:firelight_not_despawn` | [born-in-chaos](../entries/born-in-chaos.md) |
+| Firelight | `born_in_chaos_v1:firelight` | [born-in-chaos](../entries/born-in-chaos.md) |
+| Fūjin | `kryzenth:fujin_spirit` | [kryzenth](../entries/kryzenth.md) |
+| Flaming Ashlord Guard | `block_factorys_bosses:flaming_skeleton_guard_sword` | [Bosses' Rise](../entries/bossesrise.md) |
+| Flaming Ashlord Shooter | `block_factorys_bosses:flaming_skeleton_guard_fireball` | [Bosses' Rise](../entries/bossesrise.md) |
+| Flampyr | `unusualend:ender_firefly` | [unusual-end](../entries/unusual-end.md) |
+| Flarecannon | `ars_elemental:firenando_entity` | [Ars Elemental](../entries/ars-elemental.md) |
+| Flashing Weald Walker | `ars_elemental:flashing_weald_walker` | [Ars Elemental](../entries/ars-elemental.md) |
+| Flashjack | `ars_elemental:flashjack_entity` | [Ars Elemental](../entries/ars-elemental.md) |
+| Flesh Horror | `kryzenth:flesh_horror` | [kryzenth](../entries/kryzenth.md) |
+| Flesh Leech | `kryzenth:flesh_leech` | [kryzenth](../entries/kryzenth.md) |
+| Flower Fields Enderman | `endermanoverhaul:flower_fields_enderman` | [Enderman Overhaul](../entries/enderman-overhaul.md) |
+| Flukeshroom | `spawn:flukeshroom` | [spawn-mod](../entries/spawn-mod.md) |
+| Flying Pig | `betternether:flying_pig` | [betternether-neoforge](../entries/betternether-neoforge.md) |
+| Foliaath | `mowziesmobs:foliaath` | [Mowzie's Mobs](../entries/mowzies-mobs.md) |
+| Foodgeist | `farmers_spell:foodgeist` | [Farmer's Spell 'n Spell Book](../entries/farmers-spell.md) |
 | Fox | `easy_npc:fox` | [Easy NPC: Core](../entries/easy-npc-core.md) |
+| Fulminara | `kryzenth:storm_jaguar` | [kryzenth](../entries/kryzenth.md) |
+| Gargoyle | `mythsandlegends:gargoyle` | [myths-n-legends](../entries/myths-n-legends.md) |
+| Gashadokuro | `kryzenth:gashadokuro_spirit` | [kryzenth](../entries/kryzenth.md) |
+| Gearbound Headsman | `mythsandlegends:gearbound_headsman` | [myths-n-legends](../entries/myths-n-legends.md) |
+| Gelid | `variantsandventures:gelid` | [Variants&Ventures](../entries/variants-and-ventures.md) |
 | Ghast | `easy_npc:ghast` | [Easy NPC: Core](../entries/easy-npc-core.md) |
 | Ghast | `minecraft:ghast` | [Datapacks and forced resource packs](../pack/datapacks.md) |
 | Ghast | `minecraft:ghast` | [Artifacts](../entries/artifacts.md) |
+| Ghost | `iceandfire:ghost` | [iceandfire-ce](../entries/iceandfire-ce.md) |
+| Ghost Tentacle | `block_factorys_bosses:ghost_tentacle` | [Bosses' Rise](../entries/bossesrise.md) |
+| Giant Hermit Crab | `kryzenth:giant_hermit_crab` | [kryzenth](../entries/kryzenth.md) |
+| Gloompurge Mark | `arcane_mag:gloompurge_mark` | [ArcaneMag](../entries/arcanemag.md) |
+| Glowsilk Moth | `infernalexp:glowsilk_moth` | [infernal-expansion-redux](../entries/infernal-expansion-redux.md) |
+| Glowsquito | `infernalexp:glowsquito` | [infernal-expansion-redux](../entries/infernal-expansion-redux.md) |
+| Glub | `unusualend:glub` | [unusual-end](../entries/unusual-end.md) |
+| Glutton Fish | `born_in_chaos_v1:glutton_fish` | [born-in-chaos](../entries/born-in-chaos.md) |
 | Goblin Lord dead | `armageddon_mod:the_gold_keeper` | [Datapacks and forced resource packs](../pack/datapacks.md) |
+| Golden Moth | `aquamirae:golden_moth` | [Aquamirae](../entries/aquamirae.md) |
+| Goldfish | `sealife:goldfish` | [Sea Life](../entries/sea-life.md) |
 | Graveless | `graveless-server.toml` | [Configs](../pack/configs.md) |
+| Grimoray | `archaion:grimoray` | [archaion](../entries/archaion.md) |
+| Grottol | `mowziesmobs:grottol` | [Mowzie's Mobs](../entries/mowzies-mobs.md) |
+| Hammerhead Pet Enderman | `endermanoverhaul:hammerhead_pet_enderman` | [Enderman Overhaul](../entries/enderman-overhaul.md) |
+| Hamster | `spawn:hamster` | [spawn-mod](../entries/spawn-mod.md) |
+| Harpy | `olympusmythology:harpy` | [olympus-mythology](../entries/olympus-mythology.md) |
+| Hati | `kryzenth:hati` | [kryzenth](../entries/kryzenth.md) |
+| Hat Stand | `supplementaries:hat_stand` | [Supplementaries](../entries/supplementaries.md) |
+| Haunter | `archaion:haunter` | [archaion](../entries/archaion.md) |
+| Heart Korok | `hyrule_terrors:korok_heart` | [hyrule-terrors](../entries/hyrule-terrors.md) |
+| Helper & ambient entities | `alshanex_familiars:{decoy,frozen_entity,memory_fragment,soul_entity,summoned_shadow}` | [alshanexs-familiars](../entries/alshanexs-familiars.md) |
+| Helper entities | `wom:{ender_hand,targeting_helper}` | [Weapons of Miracles - epic fight](../entries/weapons-of-miracles-epicfight.md) |
+| Helper entities (`entity-other`) | `epicfight:{area_effect_breath,death_harvest_orb,dropped_nether_star}` | [Epic Fight](../entries/epic-fight-mod.md) |
+| Helper entities (`entity-other`) | `anthology:{time_dilation_field,turning_slab}` | [Anthology: Time & Space API](../entries/anthology.md) |
+| Helper (`entity-other`) | `ae2:tiny_tnt_primed` | [applied-energistics-2](../entries/applied-energistics-2.md) |
+| Helper (`entity-other`) | `mekanism:flame` | [mekanism](../entries/mekanism.md) |
+| Helper (`entity-other`) | `extended_industrialization:nano_saber_sweep` | [extended-industrialization](../entries/extended-industrialization.md) |
+| Helper (`entity-other`) | `industrial_core:plasma_wave` | [voltex](../entries/voltex.md) |
+| Helper (`entity-other`) | `tempad:timedoor` | [tempad](../entries/tempad.md) |
+| Helper (`entity-other`) | `oritech:portal_entity` | [oritech](../entries/oritech.md) |
+| Helper (`entity-other`) | `molecularmanipulator:singularity_assembly` | [omnisequence-transfinite](../entries/omnisequence-transfinite.md) |
+| Helpers (`entity-other`) | `excessive_utilities:{flat_transfer_node,magical_boomerang}` | [excessive-utilities](../entries/excessive-utilities.md) |
+| Helpers (`entity-other`) | `create:{contraption,gantry_contraption,potato_projectile}` | [create](../entries/create.md) |
+| Helpers & projectiles (`entity-other`) | `justdirethings:{creature_catcher,justdireareaeffectcloud,justdirearrow,paradox_entity,portal_entity,portal_projectile,time_wand_entity}` | [just-dire-things](../entries/just-dire-things.md) |
+| Herring | `spawn:herring` | [spawn-mod](../entries/spawn-mod.md) |
+| Hestu | `hyrule_terrors:hestu` | [hyrule-terrors](../entries/hyrule-terrors.md) |
+| Hexlicht | `ars_elemental:wraith_entity` | [Ars Elemental](../entries/ars-elemental.md) |
+| Hills Creeper | `creeperoverhaul:hills_creeper` | [Creeper Overhaul](../entries/creeper-overhaul.md) |
+| Hippocampus | `iceandfire:hippocampus` | [iceandfire-ce](../entries/iceandfire-ce.md) |
+| Hippocamtus | `cataclysm:hippocamtus` | [L_Ender's Cataclysm](../entries/lendercataclysm.md) |
+| Hippogryph | `iceandfire:hippogryph` | [iceandfire-ce](../entries/iceandfire-ce.md) |
+| Hooded Merchant | `kryzenth:hooded_merchant` | [kryzenth](../entries/kryzenth.md) |
 | Horse, Skeleton Horse, Zombie Horse | `easy_npc:{horse,skeleton_horse,zombie_horse}` | [Easy NPC: Core](../entries/easy-npc-core.md) |
 | Humanoid | `easy_npc:humanoid` | [Easy NPC: Core](../entries/easy-npc-core.md) |
+| Humanoid Golem | `modulargolems:humanoid_golem` | [modulargolems](../entries/modulargolems.md) |
 | Husk | `minecraft:husk` | [Artifacts](../entries/artifacts.md) |
+| Hydra Fireball | `twilight_spellbooks:hydra_fireball` | [Spellbooks Of Twilight: Iron's Spells x The Twilight Forest Addon](../entries/spellbooks-of-twilight-irons-spells-x-the-twilight.md) |
+| Hydra Fire Field | `twilight_spellbooks:hydra_fire_field` | [Spellbooks Of Twilight: Iron's Spells x The Twilight Forest Addon](../entries/spellbooks-of-twilight-irons-spells-x-the-twilight.md) |
+| Hydra Soul | `twilight_spellbooks:hydra_soul` | [Spellbooks Of Twilight: Iron's Spells x The Twilight Forest Addon](../entries/spellbooks-of-twilight-irons-spells-x-the-twilight.md) |
+| Hydrogen Jellyfish | `betternether:hydrogen_jellyfish` | [betternether-neoforge](../entries/betternether-neoforge.md) |
 | Ice and lightning dragons | `iceandfire:{ice_dragon,lightning_dragon}` | [Configs](../pack/configs.md) |
+| Ice Arrow | `twilight_spellbooks:ice_arrow` | [Spellbooks Of Twilight: Iron's Spells x The Twilight Forest Addon](../entries/spellbooks-of-twilight-irons-spells-x-the-twilight.md) |
+| Ice Chunk | `twilight_spellbooks:ice_chunk` | [Spellbooks Of Twilight: Iron's Spells x The Twilight Forest Addon](../entries/spellbooks-of-twilight-irons-spells-x-the-twilight.md) |
+| Ice Keese | `hyrule_terrors:ice_keese` | [hyrule-terrors](../entries/hyrule-terrors.md) |
+| Ice Spikes Enderman | `endermanoverhaul:ice_spikes_enderman` | [Enderman Overhaul](../entries/enderman-overhaul.md) |
+| Icy Pearl | `endermanoverhaul:icy_pearl` | [Enderman Overhaul](../entries/enderman-overhaul.md) |
+| Ignited Berserker | `cataclysm:ignited_berserker` | [L_Ender's Cataclysm](../entries/lendercataclysm.md) |
+| Ignited Revenant | `cataclysm:ignited_revenant` | [L_Ender's Cataclysm](../entries/lendercataclysm.md) |
+| Iguana | `spawn:iguana` | [spawn-mod](../entries/spawn-mod.md) |
 | Ilse Varn | `easy_npc:preset/humanoid_slim/ilse_varn` | [Datapacks and forced resource packs](../pack/datapacks.md) |
+| Imp | `mythsandlegends:imp` | [myths-n-legends](../entries/myths-n-legends.md) |
+| Imp Clone | `mythsandlegends:imp_clone` | [myths-n-legends](../entries/myths-n-legends.md) |
 | Industrialist | `modern_industrialization:industrialist` | [Modern Industrialization](../entries/modern-industrialization.md) |
+| Infernal Spirit | `born_in_chaos_v1:infernal_spirit` | [born-in-chaos](../entries/born-in-chaos.md) |
+| Inquisitor | `illagerinvasion:inquisitor` | [illager-invasion](../entries/illager-invasion.md) |
+| Insects & ambient | `crittersandcompanions:{dragonfly,jumping_spider,ladybug,leaf_insect,roly_poly,snail,stag_beetle,stick_bug,weevil}` | [critters-and-companions](../entries/critters-and-companions.md) |
+| intoxicatind bomb projectile | `born_in_chaos_v1:intoxicatind_bomb_projectile` | [born-in-chaos](../entries/born-in-chaos.md) |
 | Iron Colossus dead | `armageddon_mod:the_iron_keeper` | [Datapacks and forced resource packs](../pack/datapacks.md) |
 | Iron Golem | `easy_npc:iron_golem` | [Easy NPC: Core](../entries/easy-npc-core.md) |
+| Irradiated mobs | `createnuclear:{irradiated_cat,irradiated_chicken,irradiated_cow,irradiated_wolf}` | [createnuclear](../entries/createnuclear.md) |
+| Jackal | `kryzenth:jackal` | [kryzenth](../entries/kryzenth.md) |
+| Jade Mantis | `kryzenth:jade_mantis` | [kryzenth](../entries/kryzenth.md) |
+| Jade Turtle | `kryzenth:jade_turtle` | [kryzenth](../entries/kryzenth.md) |
+| Jet Eruption | `twilight_spellbooks:jet_eruption` | [Spellbooks Of Twilight: Iron's Spells x The Twilight Forest Addon](../entries/spellbooks-of-twilight-irons-spells-x-the-twilight.md) |
+| Jiangshi | `mythsandlegends:jiangshi` | [myths-n-legends](../entries/myths-n-legends.md) |
+| Jungle Creeper | `creeperoverhaul:jungle_creeper` | [Creeper Overhaul](../entries/creeper-overhaul.md) |
+| Jungle Skeleton | `betternether:jungle_skeleton` | [betternether-neoforge](../entries/betternether-neoforge.md) |
+| Jungle Tarantula | `kryzenth:jungle_tarantula` | [kryzenth](../entries/kryzenth.md) |
+| Kamaitachi | `kryzenth:kamaitachi_spirit` | [kryzenth](../entries/kryzenth.md) |
+| Kamaitachi | `kryzenth:kamaitachi` | [kryzenth](../entries/kryzenth.md) |
+| Kappa | `kryzenth:kappa` | [kryzenth](../entries/kryzenth.md) |
+| Kappa | `kryzenth:kappa_spirit` | [kryzenth](../entries/kryzenth.md) |
+| Karakondjul | `mythsandlegends:karakondjul` | [myths-n-legends](../entries/myths-n-legends.md) |
+| Karasu-Tengu | `kryzenth:karasu_tengu` | [kryzenth](../entries/kryzenth.md) |
+| Kasa-obake | `kryzenth:kasa_obake` | [kryzenth](../entries/kryzenth.md) |
+| Keese | `hyrule_terrors:keese` | [hyrule-terrors](../entries/hyrule-terrors.md) |
+| Kitsune | `kryzenth:kitsune_spirit` | [kryzenth](../entries/kryzenth.md) |
+| Kitsune Illusion | `kryzenth:kitsune_illusion` | [kryzenth](../entries/kryzenth.md) |
+| Kobolediator | `cataclysm:kobolediator` | [L_Ender's Cataclysm](../entries/lendercataclysm.md) |
+| Koboleton | `cataclysm:koboleton` | [L_Ender's Cataclysm](../entries/lendercataclysm.md) |
+| Koi | `sealife:koi` | [Sea Life](../entries/sea-life.md) |
+| Komainu | `kryzenth:komainu_spirit` | [kryzenth](../entries/kryzenth.md) |
+| Kraken Tentacle | `block_factorys_bosses:kraken_tentacle` | [Bosses' Rise](../entries/bossesrise.md) |
+| Krampus Henchman | `born_in_chaos_v1:krampus_henchman` | [born-in-chaos](../entries/born-in-chaos.md) |
 | Kryzenth | `kryzenth-common.toml` | [Configs](../pack/configs.md) |
+| Kuro Oni | `kryzenth:kuro_oni` | [kryzenth](../entries/kryzenth.md) |
+| Lampad | `mythsandlegends:lampad` | [myths-n-legends](../entries/myths-n-legends.md) |
+| Lamprey | `sealife:lamprey` | [Sea Life](../entries/sea-life.md) |
+| Land mammals & bird | `crittersandcompanions:{ferret,red_panda,shima_enaga}` | [critters-and-companions](../entries/critters-and-companions.md) |
+| Lantern | `mowziesmobs:lantern` | [Mowzie's Mobs](../entries/mowzies-mobs.md) |
+| Leshy | `kryzenth:leshy` | [kryzenth](../entries/kryzenth.md) |
+| Lionfish | `cataclysm:lionfish` | [L_Ender's Cataclysm](../entries/lendercataclysm.md) |
+| Lirial | `kryzenth:lirial` | [kryzenth](../entries/kryzenth.md) |
 | Little Sword Goblin, Little Mage Goblin | `armageddon_mod:{little_sword_goblin,little_mage_goblin}` | [Armageddon](../entries/armageddon.md) |
+| Living entities | `hazennstuff:{aegis,aptos,bishop_of_deceit,cinderous_furnace,dryad,electromancer,nameless_one,necromancer,piglin_pyromancer,pyromus,servant_of_ender,summon_keeper,terraprisma,the_inferno,the_recluse,void_wanderer}` | [Hazen 'N Stuff](../entries/hazen-n-stuff.md) |
+| Living entities | `resonant_arcana:{kraken_grasp_visual,kraken_spell_visual,tactical_construct}` | [Resonant Arcana - Iron's Spells & Spellbooks Addon](../entries/resonant-arcana.md) |
+| Living entities | `epicfight:{dodge_left,wither_ghost,wither_skeleton_minion}` | [Epic Fight](../entries/epic-fight-mod.md) |
+| Living entities | `forbidden_arcanus:{corrupt_lost_soul,dark_trader,enchanted_lost_soul,lost_soul}` | [Forbidden and Arcanus](../entries/forbidden-arcanus.md) |
+| Living entities | `neovitae:{blood_light,daemonium_animaris,daemonium_corrodis,daemonium_cruoris,daemonium_doloris,daemonium_fervidis,daemonium_glaciaris,daemonium_ignis,daemonium_pestis,daemonium_rancoris,daemonium_voraxis,necromancy_summon,necromancy_summon_husk,necromancy_summon_skeleton,necromancy_summon_stray,slime_vitae}` | [Neo Vitae](../entries/neovitae.md) |
+| Living entities | `spectrum:{crawfish,egg_laying_wooly_pig,eraser,glow_phantom_frame,kindling,koi,living_marker,lizard,marrow,monstrosity,phantom_frame,preservation_turret,splinterspawn}` | [Spectrum](../entries/spectrum.md) |
+| Living entities & bosses | `dungeonnowloading:{ballista_golem,broken_garhold,chaos_spawner,copper_creep,fairkeeper_boros,fairkeeper_boros_part,fairkeeper_ouros,fairkeeper_ouros_part,fairkeeper_serpent_caller,garhold,hollow,repulsor,scuttle,sealed_chaos,spawner_carrier,whimper}` | [Dungeon Now Loading Tricky Trials Port](../entries/dungeon-now-loading-1-21-1-port.md) |
+| Living entity | `integrated_superheroes:swarm_squirrel` | [Integrated Superheroes](../entries/integrated-superheroes.md) |
+| Lizalfos | `hyrule_terrors:lizalfos` | [hyrule-terrors](../entries/hyrule-terrors.md) |
+| Logistics Node | `logisticsnetworks:logistics_node` | [Logistics Networks](../entries/logistics-network.md) |
+| Lumen Manta | `kryzenth:lumen_manta` | [kryzenth](../entries/kryzenth.md) |
+| Lunareth | `kryzenth:lunareth` | [kryzenth](../entries/kryzenth.md) |
+| Lungfish | `sealife:lungfish` | [Sea Life](../entries/sea-life.md) |
 | Magma cube | `minecraft:magma_cube` | [Datapacks and forced resource packs](../pack/datapacks.md) |
+| Malkuth Warrior (Fire) | `fdbosses:fire_malkuth_warrior` | [Qliphoth Awakening](../entries/qliphoth-awakening.md) |
+| Malkuth Warrior (Ice) | `fdbosses:ice_malkuth_warrior` | [Qliphoth Awakening](../entries/qliphoth-awakening.md) |
+| Mannequin | `teallib:mannequin` | [Teal Lib](../entries/teallib.md) |
+| Manta Ray | `sealife:manta_ray` | [Sea Life](../entries/sea-life.md) |
+| Maple Korok | `hyrule_terrors:korok_maple` | [hyrule-terrors](../entries/hyrule-terrors.md) |
+| Marauder | `illagerinvasion:marauder` | [illager-invasion](../entries/illager-invasion.md) |
 | Maren Tull | `easy_npc:preset/humanoid/maren_tull` | [Datapacks and forced resource packs](../pack/datapacks.md) |
+| Marine Iguana | `spawn:marine_iguana` | [spawn-mod](../entries/spawn-mod.md) |
+| Maw | `aquamirae:maw` | [Aquamirae](../entries/aquamirae.md) |
+| Metal Golem | `modulargolems:metal_golem` | [modulargolems](../entries/modulargolems.md) |
+| Miasmer | `subterrous:miasmer` | [subterrous](../entries/subterrous.md) |
+| Miasmor | `kryzenth:green_blaze` | [kryzenth](../entries/kryzenth.md) |
 | Mimic | `artifacts:mimic` | [Artifacts](../entries/artifacts.md) |
+| Minecart with Dispenser | `supplementaries:dispenser_minecart` | [Supplementaries](../entries/supplementaries.md) |
+| Minnow | `sealife:minnow` | [Sea Life](../entries/sea-life.md) |
+| Misc entity | `regions_unexplored:boat` | [Regions Unexplored](../entries/regions-unexplored.md) |
+| Misc entity | `regions_unexplored:chest_boat` | [Regions Unexplored](../entries/regions-unexplored.md) |
+| Misc entity | `biomeswevegone:chest_boat` | [Oh The Biomes We've Gone](../entries/oh-the-biomes-weve-gone.md) |
+| Misc entity | `biomeswevegone:boat` | [Oh The Biomes We've Gone](../entries/oh-the-biomes-weve-gone.md) |
+| Misc entity (1) | `eternal_hunts:dungeon_eye` | [Eternal Hunts [Cataclysm & Mowzie's Mobs & Born in Chaos]](../entries/eternal-hunts-cataclysm-mowzies-mobs-born-in-chaos.md) |
+| Misc entity (1) | `yungscavebiomes:icicle` | [YUNG's Cave Biomes (Forge/NeoForge)](../entries/yungs-cave-biomes.md) |
+| Misc entity (2) | `handcrafted:seat` | [Handcrafted](../entries/handcrafted.md) |
+| Misc entity (2) | `handcrafted:fancy_painting` | [Handcrafted](../entries/handcrafted.md) |
+| Misc entity (3) | `amendments:falling_lantern` | [Amendments](../entries/amendments.md) |
+| Misc entity (3) | `amendments:medium_dragon_fireball` | [Amendments](../entries/amendments.md) |
+| Misc entity (3) | `amendments:medium_fireball` | [Amendments](../entries/amendments.md) |
+| missionary charge | `born_in_chaos_v1:missionary_charge` | [born-in-chaos](../entries/born-in-chaos.md) |
+| Mist Stalker | `kryzenth:mist_stalker` | [kryzenth](../entries/kryzenth.md) |
+| Mob (1) | `oritechthings:amethyst_fish` | [Oritech Things](../entries/oritech-things.md) |
+| Mobs & fauna (1) | `eternal_starlight:{aethersent_golem,aurora_deer,boarwarf,coniceras,creteor,crystallized_moth,ectostone,ent,freeze,frozen_tube,gleech,grimstone_golem,lonestar_skeleton,luminaris}` | [eternal-starlight](../entries/eternal-starlight.md) |
+| Mobs & fauna (2) | `eternal_starlight:{luminofish,nightfall_spider,ratlin,rookfish,seeker,shadow_snail,shimmer_lacewing,starfire_bird,stranghoul,tangled,tangled_husk,tangled_skull,thirst_walker,tiny_creteor}` | [eternal-starlight](../entries/eternal-starlight.md) |
+| Mobs & fauna (3) | `eternal_starlight:{twilight_gaze,yeti,zombified_ratlin}` | [eternal-starlight](../entries/eternal-starlight.md) |
+| Mobs & wildlife (1) | `twilightforest:{adherent,armored_giant,bighorn_sheep,blockchain_goblin,boar,carminite_broodling,carminite_ghastguard,carminite_ghastling,carminite_golem,death_tome,deer,dwarf_rabbit,fire_beetle,giant_miner}` | [the-twilight-forest](../entries/the-twilight-forest.md) |
+| Mobs & wildlife (2) | `twilightforest:{harbinger_cube,hedge_spider,helmet_crab,hostile_wolf,ice_crystal,king_spider,kobold,lich_minion,lower_goblin_knight,loyal_zombie,maze_slime,minotaur,mist_wolf,mosquito_swarm}` | [the-twilight-forest](../entries/the-twilight-forest.md) |
+| Mobs & wildlife (3) | `twilightforest:{penguin,pinch_beetle,plateau_boss,raven,redcap,redcap_sapper,rising_zombie,roving_cube,skeleton_druid,slime_beetle,snow_guardian,squirrel,stable_ice_core,swarm_spider}` | [the-twilight-forest](../entries/the-twilight-forest.md) |
+| Mobs & wildlife (4) | `twilightforest:{tiny_bird,towerwood_borer,troll,unstable_ice_core,upper_goblin_knight,winter_wolf,wraith,yeti}` | [the-twilight-forest](../entries/the-twilight-forest.md) |
+| Mochiusa | `kryzenth:mochiusa` | [kryzenth](../entries/kryzenth.md) |
+| Mochiusa Devourer | `kryzenth:mochiusa_devourer` | [kryzenth](../entries/kryzenth.md) |
+| Modular Cart | `stevescarts:modular_cart` | [StevesCarts2](../entries/creeperhost-presents-steves-carts.md) |
+| Monster (2) | `yungscavebiomes:ice_cube` | [YUNG's Cave Biomes (Forge/NeoForge)](../entries/yungs-cave-biomes.md) |
+| Monster (2) | `yungscavebiomes:sand_snapper` | [YUNG's Cave Biomes (Forge/NeoForge)](../entries/yungs-cave-biomes.md) |
+| monstrous easter egg projectile | `born_in_chaos_v1:monstrous_easter_egg_projectile` | [born-in-chaos](../entries/born-in-chaos.md) |
+| Mosquito Swarm | `twilight_spellbooks:mosquito_swarm` | [Spellbooks Of Twilight: Iron's Spells x The Twilight Forest Addon](../entries/spellbooks-of-twilight-irons-spells-x-the-twilight.md) |
+| Moss Boar | `kryzenth:moss_boar` | [kryzenth](../entries/kryzenth.md) |
+| Mr. Pumpkin | `born_in_chaos_v1:mr_pumpkin` | [born-in-chaos](../entries/born-in-chaos.md) |
+| Mr. Pumpkin | `born_in_chaos_v1:mr_pumpkin_controlled` | [born-in-chaos](../entries/born-in-chaos.md) |
+| Mrs Pumpkin | `born_in_chaos_v1:mrs_pumpkin` | [born-in-chaos](../entries/born-in-chaos.md) |
+| Mummy | `kryzenth:mummy` | [kryzenth](../entries/kryzenth.md) |
+| Murk | `variantsandventures:murk` | [Variants&Ventures](../entries/variants-and-ventures.md) |
+| Mushroom Creeper | `creeperoverhaul:mushroom_creeper` | [Creeper Overhaul](../entries/creeper-overhaul.md) |
+| Mushroom Fields Enderman | `endermanoverhaul:mushroom_fields_enderman` | [Enderman Overhaul](../entries/enderman-overhaul.md) |
+| Mutant Snow Golem | `mutantmonsters:mutant_snow_golem` | [mutant-monsters](../entries/mutant-monsters.md) |
+| Naga | `betternether:naga` | [betternether-neoforge](../entries/betternether-neoforge.md) |
+| Naga | `mowziesmobs:naga` | [Mowzie's Mobs](../entries/mowzies-mobs.md) |
+| Naga Projectile | `betternether:naga_projectile` | [betternether-neoforge](../entries/betternether-neoforge.md) |
+| Navi | `hyrule_terrors:navi` | [hyrule-terrors](../entries/hyrule-terrors.md) |
+| Necromancer | `illagerinvasion:necromancer` | [illager-invasion](../entries/illager-invasion.md) |
+| Neon Tetra | `sealife:neon_tetra` | [Sea Life](../entries/sea-life.md) |
+| Nether Trader | `nethervillagertrader:nether_trader` | [Nether Villager Trader](../entries/nether-villager-trader.md) |
+| Nether Wastes Enderman | `endermanoverhaul:nether_wastes_enderman` | [Enderman Overhaul](../entries/enderman-overhaul.md) |
+| Non-boss entities | `marvel:{hydra_agent,iron_man_mark_38,iron_man_sentry,iron_man_suit_part}` | [Marvel Superheroes](../entries/marvel-superheroes.md) |
+| Non-boss entities | `eclipse_arcana:{atomic_adept,atomic_mount,card_mount,cardsharp,chrono_mount,clockwright,court_card,covenant_mage,croupier,crystal_mount,crystal_turret,deckling,dream_copy,dream_decoy,dream_mount,dream_peddler,driftwool,fissionling,gemcutter,gloomray,hourwarden,isotope_broker,lunar_mount,matron_shade,matron_soul,moonblade,moonstag,night_terror,nightmare_weaver,pendulum_anchor,prism_sentinel,prismback_crab,reef_serpent,reliquarian,resonator,severed_spirit,soul_mount,soul_reaper,spell_turret,star_chartist,the_eclipse_hart,the_geode_heart,the_opposite,the_ossuary_matron,the_somnambulist,the_tidecaller,the_unlit_sovereign,tickshell,tide_warden,tidemonger,town_worker,void_archivist,void_mount,void_stalker,water_mount,wraithhound}` | [Eclipse Arcana - Iron's Spells Addon](../entries/eclipse-arcana-irons-spells-addon.md) |
+| Northern Pike | `sealife:northern_pike` | [Sea Life](../entries/sea-life.md) |
 | NPC Bullet | `easy_npc:npc_bullet` | [Easy NPC: Core](../entries/easy-npc-core.md) |
 | NPC Item Projectile | `easy_npc:npc_item_projectile` | [Easy NPC: Core](../entries/easy-npc-core.md) |
+| Nue | `kryzenth:nue_spirit` | [kryzenth](../entries/kryzenth.md) |
+| Obsidian TNT (entity) | `mekanismadditions:obsidian_tnt` | [Mekanism: Additions](../entries/mekanism-additions.md) |
+| Ocean Creeper | `creeperoverhaul:ocean_creeper` | [Creeper Overhaul](../entries/creeper-overhaul.md) |
+| Octopus | `spawn:octopus` | [spawn-mod](../entries/spawn-mod.md) |
 | Orc | `easy_npc:orc` | [Easy NPC: Core](../entries/easy-npc-core.md) |
 | Orc Warrior | `easy_npc:orc_warrior` | [Easy NPC: Core](../entries/easy-npc-core.md) |
+| Ore Lizard | `kryzenth:ore_lizard` | [kryzenth](../entries/kryzenth.md) |
 | Oren Vash | `easy_npc:preset/humanoid/oren_vash` | [Datapacks and forced resource packs](../pack/datapacks.md) |
+| Other living entities | `ars_nouveau:nook` | [Ars Nouveau](../entries/ars-nouveau.md) |
+| Other living entities | `irons_spellbooks:{catacombs_zombie,cursed_armor_stand,firefly_swarm,frozen_humanoid,ice_spider,root,scapegoat,sculk_tentacle,spectral_hammer,spectral_steed,summoned_claymore,summoned_polar_bear,summoned_rapier,summoned_skeleton,summoned_sword,summoned_vex,summoned_zombie,wisp}` | [Iron's Spells 'n Spellbooks](../entries/irons-spells-n-spellbooks.md) |
+| Pale Bear | `kryzenth:pale_bear` | [kryzenth](../entries/kryzenth.md) |
 | Pell | `easy_npc:preset/humanoid_slim/pell` | [Datapacks and forced resource packs](../pack/datapacks.md) |
+| Perch | `sealife:perch` | [Sea Life](../entries/sea-life.md) |
+| Pet Enderman | `endermanoverhaul:pet_enderman` | [Enderman Overhaul](../entries/enderman-overhaul.md) |
 | Phantom | `minecraft:phantom` | [Datapacks and forced resource packs](../pack/datapacks.md) |
+| Phantom Bomb | `born_in_chaos_v1:phantom_bomb_entity` | [born-in-chaos](../entries/born-in-chaos.md) |
+| phantom bomb projectile | `born_in_chaos_v1:phantom_bomb_projectile` | [born-in-chaos](../entries/born-in-chaos.md) |
+| Phantom Creeper | `born_in_chaos_v1:phantom_creeper_copy` | [born-in-chaos](../entries/born-in-chaos.md) |
+| Phantom Creeper | `born_in_chaos_v1:phantom_creeper` | [born-in-chaos](../entries/born-in-chaos.md) |
+| Pickerel | `sealife:pickerel` | [Sea Life](../entries/sea-life.md) |
 | Pig | `easy_npc:pig` | [Easy NPC: Core](../entries/easy-npc-core.md) |
+| Pigñata | `supplementaries:pignata` | [Supplementaries](../entries/supplementaries.md) |
 | Piglin | `minecraft:piglin` | [Datapacks and forced resource packs](../pack/datapacks.md) |
 | Piglin Brute | `minecraft:piglin_brute` | [Artifacts](../entries/artifacts.md) |
+| Piglin Hunter | `eternalnether:piglin_hunter` | [eternal-nether](../entries/eternal-nether.md) |
 | Piglin, Piglin Brute, Zombified Piglin | `easy_npc:{piglin,piglin_brute,zombified_piglin}` | [Easy NPC: Core](../entries/easy-npc-core.md) |
+| Piglin Prisoner | `eternalnether:piglin_prisoner` | [eternal-nether](../entries/eternal-nether.md) |
 | Piglin, Zombified Piglin | `minecraft:{piglin,zombified_piglin}` | [Artifacts](../entries/artifacts.md) |
+| Pigmar | `just_in_nether:pigmar` | [just-in-nether](../entries/just-in-nether.md) |
+| Pile Of Bones | `block_factorys_bosses:pile_of_bones` | [Bosses' Rise](../entries/bossesrise.md) |
+| Pilot Fish | `spawn:pilot_fish` | [spawn-mod](../entries/spawn-mod.md) |
+| Piranha | `sealife:piranha` | [Sea Life](../entries/sea-life.md) |
+| Pirate Captain | `block_factorys_bosses:pirate_captain` | [Bosses' Rise](../entries/bossesrise.md) |
+| Pirate Rook | `block_factorys_bosses:pirate_rook` | [Bosses' Rise](../entries/bossesrise.md) |
+| Pixie | `iceandfire:pixie` | [iceandfire-ce](../entries/iceandfire-ce.md) |
+| Plantain Spider | `neapolitan:plantain_spider` | [Neapolitan](../entries/neapolitan.md) |
+| Player / item projectiles | `cataclysm:{amethyst_cluster_projectile,blazing_bone,brontes,eye_of_dungeon,lionfish_spike,player_ceraunus,poison_dart,screen_shake,sky_color,spark,tidal_hook,tidal_tentacle,urchin_spike,void_shard}` | [L_Ender's Cataclysm](../entries/lendercataclysm.md) |
+| Player-summoned Umvuthana | `mowziesmobs:{umvuthana_follower_player,umvuthana_crane_player}` | [Mowzie's Mobs](../entries/mowzies-mobs.md) |
+| Plunderer | `supplementaries:plunderer` | [Supplementaries](../entries/supplementaries.md) |
+| Possessed Armor Archer | `mythsandlegends:possessed_armor_archer` | [myths-n-legends](../entries/myths-n-legends.md) |
+| Possessed Armor Knight | `mythsandlegends:possessed_armor` | [myths-n-legends](../entries/myths-n-legends.md) |
+| Possessed Armor Lancer | `mythsandlegends:possessed_armor_lancer` | [myths-n-legends](../entries/myths-n-legends.md) |
+| Potato projectile | `hazennstuff:corn_beef` | [Hazen 'N Stuff](../entries/hazen-n-stuff.md) |
+| Projectiles | `aquamirae:{abyssal_shard,maze_rose,terrible_chakram}` | [Aquamirae](../entries/aquamirae.md) |
+| Projectiles & attacks | `archaion:{echo_star,grimoray_spell,lod_falling_block,lod_intercept_blast,lod_slam,thrown_echo_mace,thrown_impact_pearl}` | [archaion](../entries/archaion.md) |
+| Projectiles & attacks | `hyrule_terrors:{ancient_arrow,earthwake_wave,guardian_laser,hinox_boulder,kohga_iron_boulder,kohga_spiky_boulder,sword_beam,wind_slash}` | [hyrule-terrors](../entries/hyrule-terrors.md) |
+| Projectiles & boats | `spawn:{barb,bird_egg,boat,chest_boat,crab_bubble,frozen_crab_bubble,melon_seed,sneezed_salt}` | [spawn-mod](../entries/spawn-mod.md) |
+| Projectiles & contraptions (`entity-other`) | `createbigcannons:{ap_autocannon,ap_shell,ap_shot,bag_of_grapeshot,cannon_carriage,drop_mortar_shell,flak_autocannon,flak_burst,fluid_blob_burst,fluid_shell,gas_cloud,grapeshot_burst,he_shell,machine_gun_bullet,mortar_stone,pitch_contraption,primed_propellant,shot,shrapnel_burst,shrapnel_shell,smoke_emitter,smoke_shell,traffic_cone}` | [create-big-cannons](../entries/create-big-cannons.md) |
+| Projectiles & displays (`entity-other`) | `tacz:{bullet,target_minecart}` | [[TaCZ] Timeless and Classics Zero Guns](../entries/timeless-and-classics-zero.md) |
+| Projectiles & effects | `block_factorys_bosses:{big_cage,big_rift_projectile,blazing_fire_ball,fire_area,glacial_shove,ice_spike,ice_spike_cluster,ice_spike_pr,knight_mark,kraken_trident,poison_area,poison_spit_pr,rift,rift_projectile,sand_column,soul_shockwave,sword_wave,thrown_crate}` | [Bosses' Rise](../entries/bossesrise.md) |
+| Projectiles & entities (`entity-other`) | `pointblank:{at4_rocket,grenade,grenade20mm,grenade40mm,hl_rebar,javelin_rocket,smaw_rocket}` | [Vic's Point Blank](../entries/vics-point-blank.md) |
+| Projectiles & fx | `mythsandlegends:{cursed_lightning,effect_screen_shake,falling_block,frost_spike,hell_light,infernal_thorn,molten_ball,shadow_horse,thrown_block,umbral_hand,umbral_orb}` | [myths-n-legends](../entries/myths-n-legends.md) |
+| Projectiles & FX | `singulo:{android_crescent,android_laser,black_hole_bomb,charge_black_hole,drop_pod,gravity_debris,horizon_bolt,infalling_block,micro_black_hole_entity,nine_tails_orb,portable_printer,warden_singularity}` | [singulo](../entries/singulo.md) |
+| Projectiles & FX | `theoreticalsciences:{alpha_omega_genesis,containment_rupture,hyperobject}` | [theoretical-sciences](../entries/theoretical-sciences.md) |
+| Projectiles & FX | `celestech:{drone_bolt}` | [celestech](../entries/celestech.md) |
+| Projectiles & fx | `illagerinvasion:{flying_magma,hatchet,invoker_fangs,skull_bolt}` | [illager-invasion](../entries/illager-invasion.md) |
+| Projectiles & fx | `olympusmythology:{absorbed_soul,harpy_projectile,poseidon_trident,spear_of_ares,summoning_spears}` | [olympus-mythology](../entries/olympus-mythology.md) |
+| Projectiles & fx (1) | `eternal_starlight:{aethersent_arrow,aethersent_meteor,aetherstrike_rocket,air_sac_arrow,amaramber_arrow,ashen_snowball,ball_lightning,boat,bouncy_star,candlash,chain_of_souls,chest_boat,coldsnap,crystal_cluster}` | [eternal-starlight](../entries/eternal-starlight.md) |
+| Projectiles & fx (1) | `iceandfire:{amphithere_arrow,chain_tie,cockatrice_egg,deathworm_egg,dragon_arrow,dread_lich_skull,fire_dragon_charge,ghost_sword,hippogryph_egg,hydra_arrow,hydra_breath,ice_dragon_charge}` | [iceandfire-ce](../entries/iceandfire-ce.md) |
+| Projectiles & fx (1) | `kryzenth:{abyssal_rift,boitata_spirit,bone_shard,celestial_rift,celestial_serpent,celestial_storm,copper_hawk,crescent_slash,crystal_shard,dunemaw_tongue,eclipse_orb,flesh_lash,frost_bolt,green_fireball}` | [kryzenth](../entries/kryzenth.md) |
+| Projectiles & FX (1) | `reinhardtshbm:{entity_antimatter_flash,entity_artillery_shell,entity_black_hole,entity_bobmazon,entity_bomber,entity_bomblet,entity_boss_projectile,entity_boxcar,entity_burning_foeq,entity_chekhov_bullet,entity_chopper_mine,entity_cluster_submunition,entity_cog,entity_combat_pod,entity_conveyor_item,entity_conveyor_package,entity_death_blast,entity_death_ray_bolt,entity_delivery_drone,entity_depress}` | [reinhardts-hbm-neoforgeport](../entries/reinhardts-hbm-neoforgeport.md) |
+| Projectiles & fx (1) | `twilightforest:{chain_block,charm_effect,cube_of_annihilation,falling_ice,hydra_mortar,ice_arrow,ice_snowball,lich_bolt,lich_bomb,magic_painting,moonworm_shot,nature_bolt,protection_box,seeker_arrow}` | [the-twilight-forest](../entries/the-twilight-forest.md) |
+| Projectiles & fx (2) | `iceandfire:{lightning_dragon_charge,pixie_charge,sea_serpent_arrow,sea_serpent_bubbles,stymphalian_arrow,stymphalian_feather,tide_trident}` | [iceandfire-ce](../entries/iceandfire-ce.md) |
+| Projectiles & FX (2) | `reinhardtshbm:{entity_digamma_spear,entity_disperser_canister,entity_emp,entity_falling_bomb,entity_fire_lingering,entity_fireworks,entity_himars,entity_item_buoyant,entity_item_waste,entity_jeremy_shell,entity_lambda_rocket,entity_legacy_bullet,entity_legacy_grenade,entity_meteor,entity_mine_rubble,entity_miner_lander,entity_mist,entity_nuke_torex,entity_orbital_laser,entity_pile_debris}` | [reinhardts-hbm-neoforgeport](../entries/reinhardts-hbm-neoforgeport.md) |
+| Projectiles & fx (2) | `kryzenth:{guardian_chakram,hammer_meteor,holy_smite,holy_zone,ice_boulder,ice_spike,kitsune_foxfire,kujira_shot,light_arrow,meteor,nidhoggr_vortex,oni_fireball,ore_arrow,pale_boat}` | [kryzenth](../entries/kryzenth.md) |
+| Projectiles & fx (2) | `eternal_starlight:{energized_flame,energy_boomerang,energy_spark,eye_of_seeking,falling_block,frozen_bomb,gatekeeper_fireball,glacite_arrow,gleech_egg,golem_laser_beam,lunar_monstrosity_breath,lunar_spore,lunar_thorn,magic_stone}` | [eternal-starlight](../entries/eternal-starlight.md) |
+| Projectiles & fx (2) | `twilightforest:{slider,slime_blob,thrown_block,thrown_ice,thrown_wep,tome_bolt,wand_bolt}` | [the-twilight-forest](../entries/the-twilight-forest.md) |
+| Projectiles & fx (3) | `eternal_starlight:{malarite_arrow,malarite_spear,orbital_planet,painting,permafrost_cloud,permafrost_spit,poisonous_cloud,pungency_fruit_spear,shattered_blade,shining_star,shot_seeds,solar_strike,sonar_bomb,soulit_spectator}` | [eternal-starlight](../entries/eternal-starlight.md) |
+| Projectiles & fx (3) | `kryzenth:{pale_chest_boat,quetzal_feather,rime_spike,spat_bone,spectral_whale,stalactite_shard,star_blade,star_bolt,steam_bullet,steam_cannonball,steam_hook,storm_strike,styx_boat,sylvarok_roots}` | [kryzenth](../entries/kryzenth.md) |
+| Projectiles & FX (3) | `reinhardtshbm:{entity_rbmk_debris,entity_request_drone,entity_rideable_rocket,entity_rideable_rocket_dummy,entity_rubber_boat,entity_sawblade,entity_shrapnel,entity_soyuz,entity_soyuz_capsule,entity_timed_explosive,entity_tom,entity_tom_cloud,entity_universal_grenade,entity_vortex,entity_zirnox_debris,glyphid_acid_bomb,glyphid_acid_spray,glyphid_waypoint,launcher_missile}` | [reinhardts-hbm-neoforgeport](../entries/reinhardts-hbm-neoforgeport.md) |
+| Projectiles & fx (4) | `kryzenth:{tesla_arc,tidal_spectral_arrow,tidal_tipped_arrow,underworld_bolt,venom_spit,void_collapse,web_shot,yokai_slash,zhulong_flame,zhulong_wrath}` | [kryzenth](../entries/kryzenth.md) |
+| Projectiles & fx (4) | `eternal_starlight:{spiral_arrow,starfire,tear_bomb,tear_bomb_minecart,tentacle_spike,thioquartz_arrow,thioquartz_shard,voracious_arrow,wilted_petal}` | [eternal-starlight](../entries/eternal-starlight.md) |
+| Projectiles & FX (`entity-other`) | `tfmg:{blue_spark,copper_grenade,dry_ice_flake,green_spark,lithium_spark,napalm_bomb_entity,napalm_potato,pipe_bomb,spark,thermite_grenade,zinc_grenade}` | [create-industry](../entries/create-industry.md) |
+| Projectiles & FX (`entity-other`) | `alshanex_familiars:{chorus_flower_entity,dragon_circle,dragon_egg_entity,end_stone_entity,hiken,purpur_bricks_entity,purpur_pilar_entity,visual_portal}` | [alshanexs-familiars](../entries/alshanexs-familiars.md) |
+| Projectiles & FX (`entity-other`) | `companions:{antlion_sand_projectile,big_ice_shard_projectile,black_hole_projectile,blood_slash_projectile,blood_tornado_projectile,blue_orb_projectile,blue_star_explosion,blue_star_explosion_center,bonanza_anvil,brace_projectile,cake_cream_trigger_projectile,fire_geiser_projectile,fire_mark_projectile,fire_mark_ring_projectile,fire_ray_beam_entity,fire_ray_piece_projectile,floor_cake_cream_projectile,frog_egg_projectile,frog_heal_projectile,frog_levitate_projectile,generic_trigger_projectile,heal_ring_projectile,holiness_naginata,holiness_star,holy_ring_projectile,laser,laser_ring,magic_ray_circle_projectile,magic_ray_piece_projectile,needle_projectile,pontiff_fire_ring,red_star_explosion,red_star_explosion_center,respawn_totem_ring_projectile,scroll,shade_altar_upgrade_halo,shade_maw_landing_ring,shade_sword_impact,small_ice_shard_projectile,soul_mage_book,stake_projectile,stone_spike_projectile,tornado_projectile}` | [companions-mod](../entries/companions-mod.md) |
+| Projectiles & helpers (`entity-other`) | `ars_nouveau:{an_lightning,archwood_boat,arcing_spell_proj,bubble,cinder,enchanted_falling_block,enchanted_head_block,enchanted_mage_block,enchanters_hook,fangs,flying_item,follow_proj,homing_spell_proj,ice_shard,linger,orbit,ritual,scryer_camera,spell_arrow,spell_proj,spike,wall}` | [Ars Nouveau](../entries/ars-nouveau.md) |
+| Projectiles & helpers (`entity-other`) | `neovitae:{blood_shield,meteor,potion_flask,shaped_charge,throwing_dagger,throwing_dagger_syringe}` | [Neo Vitae](../entries/neovitae.md) |
+| Projectiles & helpers (`entity-other`) | `marvel:{flame,mjolnir,repulsor,stormbreaker,tesseract_charge,veronica_repair_module_mark_1,veronica_repair_module_mark_2,veronica_satellite,vibranium_shield,wasp_sting,web_shot}` | [Marvel Superheroes](../entries/marvel-superheroes.md) |
+| Projectiles & helpers (`entity-other`) | `forbidden_arcanus:{aureal_bottle,aureal_missile,boat,boom_arrow,chest_boat,crimson_lightning_bolt,draco_arcanus_arrow,energy_ball}` | [Forbidden and Arcanus](../entries/forbidden-arcanus.md) |
+| Projectiles & helpers (`entity-other`) | `hazennstuff:{bone_bolt,club,cosmic_bolt,death_sentence,diamond,endraconic_breath,endraconic_meteor,energy_burst,evercomet,fiery_dagger_magic_projectile,flesh_chunk,flesh_mound,flesh_piece,heart,horn_shell,hydrobullet,ice_arrow,ice_chunk_a,ice_chunk_b,ice_chunk_c,ice_cloud,ichor_stream,lifesteal_knife,lightning_strike,nights_edge_after_slash,ningu_demonbane_petalblade,ningu_demonbane_petalblade_shuriken,razorblade_typhoon,scorching_blade,shadow_dagger,shadow_reaver,shooting_star,soul_flame_bolt,soul_seeker,spade,spectral_axe,spider_lily,syringe,terraprisma_projectile,thorn_chakram,trident_jetstream,water_bolt}` | [Hazen 'N Stuff](../entries/hazen-n-stuff.md) |
+| Projectiles & helpers (`entity-other`) | `eclipse_arcana:{atomic_core,card_guard,card_spread,card_trick,conjured_weapon,flood_water,leviathan,scrying_shard,slot_machine,spell_projectile,spell_visual,stuck_card,surfboard,tide_serpent,water_splash,water_whip}` | [Eclipse Arcana - Iron's Spells Addon](../entries/eclipse-arcana-irons-spells-addon.md) |
+| Projectiles & helpers (`entity-other`) | `spectrum:{bedrock_fishing_bobber,bident,bident_mirror_image,block_flooder_projectile,draconic_twinsword,dragon_talon,fireproof_item,float_block,glass_arrow,ink_projectile,item_projectile,kindling_cough,lagoon_fishing_bobber,light_mine,light_shard,light_spear,mining_projectile,molten_fishing_bobber,parametric_mining_device,seat,shooting_star}` | [Spectrum](../entries/spectrum.md) |
+| Projectiles & helpers (`entity-other`) | `irons_spellbooks:{acid_orb,arcane_shackle,arrow_volley,ball_lightning,black_hole,blizzard_aoe,blood_needle,blood_slash,chain_lightning,comet,cone_of_cold,creeper_head,dead_king_soul,devour_jaw,dragon_breath,dragon_breath_pool,earthquake_aoe,echoing_arrow,echoing_strike,echoing_sword,eldritch_blast,electrocute,ender_chain,fang_swirl,fiery_dagger,fire_arrow,fire_breath,fire_eruption,fire_field,fireball,firebolt,frost_field,guiding_bolt,gust,healing_aoe,ice_block_projectile,ice_spike,ice_tomb,icicle,lightning_lance,lightning_strike,magic_arrow,magic_missile,magma_ball,ominous_fire_orb,poison_arrow,poison_breath,poison_cloud,poison_splash,portal,ray_of_frost,shield,small_fireball,small_magic_arrow,snowball,spear,stomp_aoe,sunbeam,target_area,thrown_item,thunderstep_orb,undead_rift,visual_falling_block,wall_of_fire,wither_skull}` | [Iron's Spells 'n Spellbooks](../entries/irons-spells-n-spellbooks.md) |
+| Projectiles & helpers (`entity-other`) | `integrated_superheroes:{fantastic_seat,kinetic_charge,marvel_portal,pruned_chunk,suit_missile}` | [Integrated Superheroes](../entries/integrated-superheroes.md) |
+| Projectiles & helpers (`entity-other`) | `resonant_arcana:{dragon_flame_spell_visual,god_avatar,helvar_sword_spell_visual,holy_sword,ice_spell_visual,rift_spell_visual,sand_spell_visual,spell_centrepiece,spell_item}` | [Resonant Arcana - Iron's Spells & Spellbooks Addon](../entries/resonant-arcana.md) |
+| Projectiles & misc (`entity-other`) | `farmersdelight:{rotten_tomato}` | [Farmer's Delight](../entries/farmers-delight.md) |
+| Projectiles & misc (`entity-other`) | `dungeonnowloading:{ballista_arrow,borus_arrow,chaos_spawner_projectile,flame_projectile,great_experience_bottle,seeping_soul,special_item_entity,vertex_arrow_projectile,vertex_domain_projectile,vertex_orb_projectile,vertex_pillar_projectile}` | [Dungeon Now Loading Tricky Trials Port](../entries/dungeon-now-loading-1-21-1-port.md) |
+| Projectiles & nuke (`entity-other`) | `industrialforegoing:{infinity_nuke,launcher_projectile_entity,trident_entity}` | [industrial-foregoing](../entries/industrial-foregoing.md) |
+| Projectiles & parts | `mutantmonsters:{body_part,creeper_minion_egg,endersoul_fragment,mutant_arrow,skull_spirit,throwable_block}` | [mutant-monsters](../entries/mutant-monsters.md) |
+| Projectiles & VFX (`entity-other`) | `wom:{antitheus_darkness,enderblast,napoleon_bullet}` | [Weapons of Miracles - epic fight](../entries/weapons-of-miracles-epicfight.md) |
+| Provoker | `illagerinvasion:provoker` | [illager-invasion](../entries/illager-invasion.md) |
+| Pumpkin Bomb | `born_in_chaos_v1:pumpkin_bomb` | [born-in-chaos](../entries/born-in-chaos.md) |
+| Pumpkin Bruiser | `born_in_chaos_v1:pumpkin_bruiser` | [born-in-chaos](../entries/born-in-chaos.md) |
+| Pumpkin Dunce | `born_in_chaos_v1:pumpkin_dunce` | [born-in-chaos](../entries/born-in-chaos.md) |
+| Pumpkinhead | `born_in_chaos_v1:pumpkinhead` | [born-in-chaos](../entries/born-in-chaos.md) |
+| pumpkin pistol 2 projectile | `born_in_chaos_v1:pumpkin_pistol_2_projectile` | [born-in-chaos](../entries/born-in-chaos.md) |
+| pumpkin pistol projectile | `born_in_chaos_v1:pumpkin_pistol_projectile` | [born-in-chaos](../entries/born-in-chaos.md) |
+| Pumpkin Spirit | `born_in_chaos_v1:pumpkin_spirit` | [born-in-chaos](../entries/born-in-chaos.md) |
+| pumpkin staff 2 projectile | `born_in_chaos_v1:pumpkin_staff_2_projectile` | [born-in-chaos](../entries/born-in-chaos.md) |
+| pumpkin staff projectile | `born_in_chaos_v1:pumpkin_staff_projectile` | [born-in-chaos](../entries/born-in-chaos.md) |
+| Pupfish | `sealife:pupfish` | [Sea Life](../entries/sea-life.md) |
+| Qilin | `kryzenth:qilin_spirit` | [kryzenth](../entries/kryzenth.md) |
+| Raijin | `kryzenth:raijin_spirit` | [kryzenth](../entries/kryzenth.md) |
+| Raiju | `kryzenth:raiju_spirit` | [kryzenth](../entries/kryzenth.md) |
 | Raw bodies (32) | `easy_npc:{allay,bogged,cat,chicken,creeper,drowned,enderman,evoker,fox,ghast,horse,husk,illusioner,iron_golem,pig,piglin,piglin_brute,pillager,skeleton,slime,spider,stray,vex,villager,vindicator,wandering_trader,witch,wither_skeleton,wolf,zombie,zombie_villager,zombified_piglin}_raw` | [Easy NPC: Core](../entries/easy-npc-core.md) |
+| Red Chuchu | `hyrule_terrors:chuchu_red` | [hyrule-terrors](../entries/hyrule-terrors.md) |
+| Red Merchant | `supplementaries:red_merchant` | [Supplementaries](../entries/supplementaries.md) |
+| Reflection | `kryzenth:mirage_clone` | [kryzenth](../entries/kryzenth.md) |
+| Resonance Crystal | `kryzenth:resonance_crystal` | [kryzenth](../entries/kryzenth.md) |
+| Restless Spirit | `born_in_chaos_v1:restless_spirit` | [born-in-chaos](../entries/born-in-chaos.md) |
 | Rift | `armageddon_mod:rift` | [Armageddon](../entries/armageddon.md) |
+| Rimestalker | `kryzenth:rimestalker` | [kryzenth](../entries/kryzenth.md) |
+| Rogue Air Mage | `ars_elemental:air_mage` | [Ars Elemental](../entries/ars-elemental.md) |
+| Rogue Earth Mage | `ars_elemental:earth_mage` | [Ars Elemental](../entries/ars-elemental.md) |
+| Rogue Fire Mage | `ars_elemental:fire_mage` | [Ars Elemental](../entries/ars-elemental.md) |
+| Rogue Water Mage | `ars_elemental:water_mage` | [Ars Elemental](../entries/ars-elemental.md) |
+| Rope Arrow | `supplementaries:rope_arrow` | [Supplementaries](../entries/supplementaries.md) |
+| rotten easter egg projectile | `born_in_chaos_v1:rotten_easter_egg_projectile` | [born-in-chaos](../entries/born-in-chaos.md) |
+| Royal Draugr | `cataclysm:royal_draugr` | [L_Ender's Cataclysm](../entries/lendercataclysm.md) |
+| Ruin Sentinel | `kryzenth:ruin_sentinel` | [kryzenth](../entries/kryzenth.md) |
+| Ruler Of The Land | `twilight_endgame:ruler_of_the_land` | [twilight-endgame](../entries/twilight-endgame.md) |
+| Ryujin | `kryzenth:ryujin_spirit` | [kryzenth](../entries/kryzenth.md) |
+| Salt Armadillo | `kryzenth:salt_armadillo` | [kryzenth](../entries/kryzenth.md) |
+| Salt Crystal Lizard | `kryzenth:crystal_lizard` | [kryzenth](../entries/kryzenth.md) |
+| Sardine | `sealife:sardine` | [Sea Life](../entries/sea-life.md) |
+| Savanna Enderman | `endermanoverhaul:savanna_enderman` | [Enderman Overhaul](../entries/enderman-overhaul.md) |
+| Savannah Creeper | `creeperoverhaul:savannah_creeper` | [Creeper Overhaul](../entries/creeper-overhaul.md) |
+| Scarab | `endermanoverhaul:scarab` | [Enderman Overhaul](../entries/enderman-overhaul.md) |
+| Scarab | `kryzenth:scarab` | [kryzenth](../entries/kryzenth.md) |
+| Scarlet Persecutor | `born_in_chaos_v1:scarlet_persecutor` | [born-in-chaos](../entries/born-in-chaos.md) |
+| Scorched Sentinel | `mythsandlegends:scorched_sentinel` | [myths-n-legends](../entries/myths-n-legends.md) |
+| Scribe | `iceandfire:scribe` | [iceandfire-ce](../entries/iceandfire-ce.md) |
+| Sculk Centipede | `deeperdarker:sculk_centipede` | [deeperdarker](../entries/deeperdarker.md) |
+| Sculk Leech | `deeperdarker:sculk_leech` | [deeperdarker](../entries/deeperdarker.md) |
+| Sculk Snapper | `deeperdarker:sculk_snapper` | [deeperdarker](../entries/deeperdarker.md) |
+| Scuttler | `aquamirae:scuttler` | [Aquamirae](../entries/aquamirae.md) |
+| Sea Cow | `spawn:sea_cow` | [spawn-mod](../entries/spawn-mod.md) |
+| Seahorse | `spawn:seahorse` | [spawn-mod](../entries/spawn-mod.md) |
+| Seal | `spawn:seal` | [spawn-mod](../entries/spawn-mod.md) |
+| Seared Spirit | `born_in_chaos_v1:seared_spirit` | [born-in-chaos](../entries/born-in-chaos.md) |
+| Seared Spirit | `born_in_chaos_v1:seared_spirit_not_despawn` | [born-in-chaos](../entries/born-in-chaos.md) |
+| Sea Serpent | `iceandfire:sea_serpent` | [iceandfire-ce](../entries/iceandfire-ce.md) |
+| Seat | `tf_dnv:seat` | [Twilight Forest - Dungeons & Villages](../entries/twilight-forest-dungeons-villages.md) |
+| Senor Pumpkin | `born_in_chaos_v1:senor_pumpkin` | [born-in-chaos](../entries/born-in-chaos.md) |
+| Sentinel Crystal | `kryzenth:arena_ward` | [kryzenth](../entries/kryzenth.md) |
 | Servant of Ender | `hazennstuff:servant_of_ender` | [HazentouveLib](../entries/hazentouvelib.md) |
+| Shade Jelly | `mythsandlegends:shade_jelly` | [myths-n-legends](../entries/myths-n-legends.md) |
+| Shadow Walker | `betterend:shadow_walker` | [betterend-neoforge](../entries/betterend-neoforge.md) |
+| Shark | `kryzenth:mystic_shark` | [kryzenth](../entries/kryzenth.md) |
+| Shattered | `deeperdarker:shattered` | [deeperdarker](../entries/deeperdarker.md) |
+| Shellback | `aquamirae:shellback` | [Aquamirae](../entries/aquamirae.md) |
+| Shirogami | `kryzenth:shirogami` | [kryzenth](../entries/kryzenth.md) |
 | Shulker | `minecraft:shulker` | [Datapacks and forced resource packs](../pack/datapacks.md) |
+| Siamese Fighting Fish | `sealife:siamese_fighting_fish` | [Sea Life](../entries/sea-life.md) |
+| Siamese Skeleton | `born_in_chaos_v1:siamese_skeletonsleft` | [born-in-chaos](../entries/born-in-chaos.md) |
+| Siamese Skeleton | `born_in_chaos_v1:siamese_skeletonsright` | [born-in-chaos](../entries/born-in-chaos.md) |
+| Siamese Skeletons | `born_in_chaos_v1:siamese_skeletons` | [born-in-chaos](../entries/born-in-chaos.md) |
+| Silk Moth | `betterend:silk_moth` | [betterend-neoforge](../entries/betterend-neoforge.md) |
+| Silver-Stripe Blaasop | `sealife:silver_stripe_blaasop` | [Sea Life](../entries/sea-life.md) |
+| Siren | `iceandfire:siren` | [iceandfire-ce](../entries/iceandfire-ce.md) |
+| Siren | `ars_elemental:siren_entity` | [Ars Elemental](../entries/ars-elemental.md) |
+| Sir Pumpkinhead | `born_in_chaos_v1:sir_pumpkinhead_without_horse` | [born-in-chaos](../entries/born-in-chaos.md) |
+| Sir The Headless | `born_in_chaos_v1:sir_the_headless` | [born-in-chaos](../entries/born-in-chaos.md) |
 | Skeleton | `minecraft:skeleton` | [Datapacks and forced resource packs](../pack/datapacks.md) |
 | Skeleton | `minecraft:skeleton` | [Artifacts](../entries/artifacts.md) |
+| Skeleton Demoman | `born_in_chaos_v1:skeleton_demoman` | [born-in-chaos](../entries/born-in-chaos.md) |
 | Skeleton, Stray, Bogged, Wither Skeleton | `easy_npc:{skeleton,stray,bogged,wither_skeleton}` | [Easy NPC: Core](../entries/easy-npc-core.md) |
+| Skeleton Thrasher | `born_in_chaos_v1:skeleton_thrasher_not_despawn` | [born-in-chaos](../entries/born-in-chaos.md) |
+| Skeleton Thrasher | `born_in_chaos_v1:skeleton_thrasher` | [born-in-chaos](../entries/born-in-chaos.md) |
+| Sköll | `kryzenth:skoll` | [kryzenth](../entries/kryzenth.md) |
+| Skull | `iceandfire:mob_skull` | [iceandfire-ce](../entries/iceandfire-ce.md) |
+| Skull | `betternether:skull` | [betternether-neoforge](../entries/betternether-neoforge.md) |
+| Skyfin | `kryzenth:skyfin` | [kryzenth](../entries/kryzenth.md) |
+| Sky Whale | `kryzenth:sky_whale` | [kryzenth](../entries/kryzenth.md) |
+| Slated | `archaion:slated` | [archaion](../entries/archaion.md) |
 | Slime | `easy_npc:slime` | [Easy NPC: Core](../entries/easy-npc-core.md) |
+| Slimeball Projectile | `supplementaries:slimeball_projectile` | [Supplementaries](../entries/supplementaries.md) |
 | Slim Humanoid | `easy_npc:humanoid_slim` | [Easy NPC: Core](../entries/easy-npc-core.md) |
+| Slingshot Projectile | `supplementaries:slingshot_projectile` | [Supplementaries](../entries/supplementaries.md) |
+| Sludge | `deeperdarker:sludge` | [deeperdarker](../entries/deeperdarker.md) |
+| Small Enderbulb | `unusualend:small_enderbulb` | [unusual-end](../entries/unusual-end.md) |
+| Snail | `spawn:snail` | [spawn-mod](../entries/spawn-mod.md) |
+| Snow Queen Soul | `twilight_spellbooks:snow_queen_soul` | [Spellbooks Of Twilight: Iron's Spells x The Twilight Forest Addon](../entries/spellbooks-of-twilight-irons-spells-x-the-twilight.md) |
+| Snowy Creeper | `creeperoverhaul:snowy_creeper` | [Creeper Overhaul](../entries/creeper-overhaul.md) |
+| Snowy Enderman | `endermanoverhaul:snowy_enderman` | [Enderman Overhaul](../entries/enderman-overhaul.md) |
+| Sorcerer | `illagerinvasion:sorcerer` | [illager-invasion](../entries/illager-invasion.md) |
+| Sorrow Pot | `deeperdarker:sorrow_pot` | [deeperdarker](../entries/deeperdarker.md) |
+| Soul Orb | `arcane_mag:soul_orb` | [ArcaneMag](../entries/arcanemag.md) |
+| Soul Pearl | `endermanoverhaul:soul_pearl` | [Enderman Overhaul](../entries/enderman-overhaul.md) |
+| Soulsand Valley Enderman | `endermanoverhaul:soulsand_valley_enderman` | [Enderman Overhaul](../entries/enderman-overhaul.md) |
+| Soul Skeleton | `block_factorys_bosses:soul_skeleton` | [Bosses' Rise](../entries/bossesrise.md) |
 | Sovereign's Crown | `lead_leylines:act2_sovereigns_crown` | [Datapacks and forced resource packs](../pack/datapacks.md) |
+| Sparkslime | `subterrous:sparkslime` | [subterrous](../entries/subterrous.md) |
 | Spider, Cave Spider | `easy_npc:{spider,cave_spider}` | [Easy NPC: Core](../entries/easy-npc-core.md) |
+| Spider Crab | `spawn:spider_crab` | [spawn-mod](../entries/spawn-mod.md) |
+| Spider Pig | `mutantmonsters:spider_pig` | [mutant-monsters](../entries/mutant-monsters.md) |
+| Spiders Mother | `born_in_chaos_v1:mother_spider` | [born-in-chaos](../entries/born-in-chaos.md) |
+| Spinefish | `aquamirae:spinefish` | [Aquamirae](../entries/aquamirae.md) |
+| Spirit | `endermanoverhaul:spirit` | [Enderman Overhaul](../entries/enderman-overhaul.md) |
+| Spirit Guide | `born_in_chaos_v1:spirit_guide` | [born-in-chaos](../entries/born-in-chaos.md) |
+| Spirit Guide Assistant | `born_in_chaos_v1:spirit_guide_assistant` | [born-in-chaos](../entries/born-in-chaos.md) |
+| Spirit of Chaos | `born_in_chaos_v1:spiritof_chaos` | [born-in-chaos](../entries/born-in-chaos.md) |
+| spiritual easter egg projectile | `born_in_chaos_v1:spiritual_easter_egg_projectile` | [born-in-chaos](../entries/born-in-chaos.md) |
+| Spruce Creeper | `creeperoverhaul:spruce_creeper` | [Creeper Overhaul](../entries/creeper-overhaul.md) |
+| Spunkler | `unusualend:spunkler` | [unusual-end](../entries/unusual-end.md) |
+| staffof blindness projectile | `born_in_chaos_v1:staffof_blindness_projectile` | [born-in-chaos](../entries/born-in-chaos.md) |
+| staffof magic arrows 2 projectile | `born_in_chaos_v1:staffof_magic_arrows_2_projectile` | [born-in-chaos](../entries/born-in-chaos.md) |
+| staffof magic arrows projectile | `born_in_chaos_v1:staffof_magic_arrows_projectile` | [born-in-chaos](../entries/born-in-chaos.md) |
+| Stalmoblin | `hyrule_terrors:stalmoblin` | [hyrule-terrors](../entries/hyrule-terrors.md) |
+| Stampede | `netherexp:stampede` | [jadens-nether-expansion](../entries/jadens-nether-expansion.md) |
+| Steam Glider | `kryzenth:steam_glider` | [kryzenth](../entries/kryzenth.md) |
+| Stickbug | `spawn:stickbug` | [spawn-mod](../entries/spawn-mod.md) |
+| Sticky Note | `little_big_redstone:sticky_note` | [Little Big Redstone](../entries/little-big-redstone.md) |
+| stimulating bombprojectile | `born_in_chaos_v1:stimulating_bombprojectile` | [born-in-chaos](../entries/born-in-chaos.md) |
+| Stingray | `sealife:stingray` | [Sea Life](../entries/sea-life.md) |
+| Stone Statue | `iceandfire:stone_statue` | [iceandfire-ce](../entries/iceandfire-ce.md) |
+| Stranded | `spawn:stranded` | [spawn-mod](../entries/spawn-mod.md) |
 | Stray | `minecraft:stray` | [Artifacts](../entries/artifacts.md) |
+| Structure Updater | `unusualend:block_updater` | [unusual-end](../entries/unusual-end.md) |
+| Stymphalian Bird | `iceandfire:stymphalian_bird` | [iceandfire-ce](../entries/iceandfire-ce.md) |
+| Summoned Carminite Golem | `twilight_spellbooks:summoned_carminite_golem` | [Spellbooks Of Twilight: Iron's Spells x The Twilight Forest Addon](../entries/spellbooks-of-twilight-irons-spells-x-the-twilight.md) |
+| Summoned phantom boss (5) | `cataclysm_spellbosses:phantom_maledictus` | [Cataclysm: SpellBosses](../entries/cataclysm-spellbosses.md) |
+| Summoned phantom boss (5) | `cataclysm_spellbosses:phantom_harbinger` | [Cataclysm: SpellBosses](../entries/cataclysm-spellbosses.md) |
+| Summoned phantom boss (5) | `cataclysm_spellbosses:phantom_scylla` | [Cataclysm: SpellBosses](../entries/cataclysm-spellbosses.md) |
+| Summoned phantom boss (5) | `cataclysm_spellbosses:phantom_leviathan` | [Cataclysm: SpellBosses](../entries/cataclysm-spellbosses.md) |
+| Summoned phantom boss (5) | `cataclysm_spellbosses:phantom_ignis` | [Cataclysm: SpellBosses](../entries/cataclysm-spellbosses.md) |
+| Summoned Winter Wolf | `twilight_spellbooks:summoned_winter_wolf` | [Spellbooks Of Twilight: Iron's Spells x The Twilight Forest Addon](../entries/spellbooks-of-twilight-irons-spells-x-the-twilight.md) |
+| Summoner Pearl | `endermanoverhaul:summoner_pearl` | [Enderman Overhaul](../entries/enderman-overhaul.md) |
+| Sunfish | `spawn:sunfish` | [spawn-mod](../entries/spawn-mod.md) |
+| Supreme Bonescaller | `born_in_chaos_v1:supreme_bonescaller` | [born-in-chaos](../entries/born-in-chaos.md) |
+| Supreme Bonescaller | `born_in_chaos_v1:supreme_bonescaller_stage_2` | [born-in-chaos](../entries/born-in-chaos.md) |
+| Supreme Bonescaller | `born_in_chaos_v1:supreme_bonescaller_not_despawn` | [born-in-chaos](../entries/born-in-chaos.md) |
+| Surrendered | `illagerinvasion:surrendered` | [illager-invasion](../entries/illager-invasion.md) |
+| Swamp Creeper | `creeperoverhaul:swamp_creeper` | [Creeper Overhaul](../entries/creeper-overhaul.md) |
+| Swamp Enderman | `endermanoverhaul:swamp_enderman` | [Enderman Overhaul](../entries/enderman-overhaul.md) |
+| Swarmer | `born_in_chaos_v1:swarmer` | [born-in-chaos](../entries/born-in-chaos.md) |
+| Symbiocto | `cataclysm:symbiocto` | [L_Ender's Cataclysm](../entries/lendercataclysm.md) |
 | TaCZ Bandits | `tacz_bandits-common.toml` | [Configs](../pack/configs.md) |
+| Tall Korok | `hyrule_terrors:korok_tall` | [hyrule-terrors](../entries/hyrule-terrors.md) |
+| Tamed Dragling | `unusualend:summoned_dragling` | [unusual-end](../entries/unusual-end.md) |
+| Tanuki | `kryzenth:tanuki_spirit` | [kryzenth](../entries/kryzenth.md) |
+| Target Dummy | `dummmmmmy:target_dummy` | [MmmMmmMmmMmm (Target Dummy)](../entries/mmmmmmmmmmmm.md) |
+| Technical / attack entities | `mowziesmobs:{axe_attack,block_swapper,block_swapper_tunneling,boulder_platform,boulder_platform_crumbling,boulder_projectile,camera_shake,dart,earth_spike,falling_block,fissure,fissure_piece,frozen_controller,ice_ball,ice_breath,pillar,pillar_piece,pillar_sculptor,poison_ball,rock_sling,solar_beam,sunstrike,super_nova}` | [Mowzie's Mobs](../entries/mowzies-mobs.md) |
+| Tengu | `kryzenth:tengu_spirit` | [kryzenth](../entries/kryzenth.md) |
+| The Chronicler | `mythsandlegends:chronicler` | [myths-n-legends](../entries/myths-n-legends.md) |
 | The Discord Illusion | `armageddon_mod:the_discord_illusion` | [Armageddon](../entries/armageddon.md) |
 | Theoretical Sciences | `theoreticalsciences-common.toml` | [Configs](../pack/configs.md) |
+| The Prowler | `cataclysm:the_prowler` | [L_Ender's Cataclysm](../entries/lendercataclysm.md) |
 | The Recluse | `hazennstuff:the_recluse` | [HazentouveLib](../entries/hazentouvelib.md) |
+| The Watcher | `cataclysm:the_watcher` | [L_Ender's Cataclysm](../entries/lendercataclysm.md) |
+| Thicket | `variantsandventures:thicket` | [Variants&Ventures](../entries/variants-and-ventures.md) |
+| Thornshell Crab | `born_in_chaos_v1:thornshell_crab` | [born-in-chaos](../entries/born-in-chaos.md) |
+| Thrown Coral weapons | `cataclysm:{coral_spear,coral_bardiche}` | [L_Ender's Cataclysm](../entries/lendercataclysm.md) |
+| Thunder Stream is working | `arcane_mag:thunder_stream` | [ArcaneMag](../entries/arcanemag.md) |
 | Tide gauge read | `lead_leylines:watch_tide` | [Datapacks and forced resource packs](../pack/datapacks.md) |
+| Tortured Soul | `aquamirae:tortured_soul` | [Aquamirae](../entries/aquamirae.md) |
+| Troll | `iceandfire:troll` | [iceandfire-ce](../entries/iceandfire-ce.md) |
+| Trout | `sealife:trout` | [Sea Life](../entries/sea-life.md) |
+| Tuna | `sealife:tuna` | [Sea Life](../entries/sea-life.md) |
+| Tuna | `spawn:tuna` | [spawn-mod](../entries/spawn-mod.md) |
+| Tuna Egg | `spawn:tuna_egg` | [spawn-mod](../entries/spawn-mod.md) |
+| Turret entities | `tacz_turrets:{sentry_turret,turret}` | [TACZ Turrets](../entries/tacz-turrets.md) |
+| Twilight Bolt | `twilight_spellbooks:twilight_bolt` | [Spellbooks Of Twilight: Iron's Spells x The Twilight Forest Addon](../entries/spellbooks-of-twilight-irons-spells-x-the-twilight.md) |
+| Twilight Lich Soul | `twilight_spellbooks:lich_soul` | [Spellbooks Of Twilight: Iron's Spells x The Twilight Forest Addon](../entries/spellbooks-of-twilight-irons-spells-x-the-twilight.md) |
+| Twilight Trader | `tf_dnv:twilight_trader` | [Twilight Forest - Dungeons & Villages](../entries/twilight-forest-dungeons-villages.md) |
+| Umvuthana / Raptor / Crane | `mowziesmobs:{umvuthana,umvuthana_raptor,umvuthana_crane,umvuthana_follower_raptor}` | [Mowzie's Mobs](../entries/mowzies-mobs.md) |
+| Undead Enderling | `unusualend:undead_enderling` | [unusual-end](../entries/unusual-end.md) |
+| Uraeus Cobra | `kryzenth:uraeus_cobra` | [kryzenth](../entries/kryzenth.md) |
+| Urchinkin | `cataclysm:urchinkin` | [L_Ender's Cataclysm](../entries/lendercataclysm.md) |
+| Ur-Ghast Soul | `twilight_spellbooks:urghast_soul` | [Spellbooks Of Twilight: Iron's Spells x The Twilight Forest Addon](../entries/spellbooks-of-twilight-irons-spells-x-the-twilight.md) |
+| Ushi-oni | `kryzenth:ushi_oni_spirit` | [kryzenth](../entries/kryzenth.md) |
+| Utility camera entity (1) | `fdlib:client_camera` | [FDLib](../entries/fdlib.md) |
+| Utility & summon entities | `ars_nouveau:{alakarkinos,ally_vex,amethyst_golem,animated_block,animated_head,bookwyrm,drygmy,dummy,familiar_amethyst_golem,familiar_bookwyrm,familiar_drygmy,familiar_starbuncle,familiar_whirlisprig,familiar_wixie,gift_starby,lily,starbuncle,summon_horse,summon_skeleton,summon_wolf,whirlisprig,wixie}` | [Ars Nouveau](../entries/ars-nouveau.md) |
+| Vampire Pillager | `kryzenth:vampire_pillager` | [kryzenth](../entries/kryzenth.md) |
+| Vampire Vindicator | `kryzenth:vampire_vindicator` | [kryzenth](../entries/kryzenth.md) |
+| Vehicles, turrets & ordnance (`entity-other`) | `superbwarfare:{a_10a,ac_130h,agm_65,ah_6,air_sheep,annihilator,bl_132,blu_43,bmp_2,bor_57,bradley,c4,cannon_shell,catapult_shuttle,claymore,drone,edd,fh_77bw,fim_92_missile,flare_decoy,grapeshot,gun_grenade,hand_grenade,happiest_ghast,hpj_11,igla_9k38_missile,j_16,javelin_missile,ju_87,kh_39,kirov,kv_16,laser_tower,lav_150,lav_25,lav_ad,m18_smoke_grenade,m_1a_2,medical_kit,medium_rocket,melon_bomb,mi_28,mk_42,mk_82,mk_84,mle_1934,mortar,mortar_shell,plz_05,prism_tank,prismatic_bolt,projectile,ptkm_1r,ptkm_projectile,rgo_grenade,rpg_rocket_standard,rpg_rocket_tbg,ru_3m14_missile,ru_9m100_missile,ru_9m336_missile,sc_250,sc_50,small_cannon_shell,small_rocket,smoke_decoy,sodayo_pick_up,sodayo_pick_up_hmg,sodayo_pick_up_rocket,sodayo_pick_up_tow,speedboat,super_star_projectile,swarm_drone,t_90a,taser_bullet,tiny_speedboat,tm_62,tom_6,tow,truck,turret_wreck,type_63,vehicle_assembling_table,waveforce_tower,wheel_chair,white_phosphorus_projectile,wire_guide_missile,yx_100,ztz_99a}` | [[SBW] Superb Warfare](../entries/superb-warfare.md) |
+| Verdant | `variantsandventures:verdant` | [Variants&Ventures](../entries/variants-and-ventures.md) |
+| Vessel | `netherexp:vessel` | [jadens-nether-expansion](../entries/jadens-nether-expansion.md) |
 | Vex | `easy_npc:vex` | [Easy NPC: Core](../entries/easy-npc-core.md) |
+| VFX entities (`entity-other`) | `er_animations:{beam,slash,spike,surge,vfx}` | [Epic Fight:BK's Armaments](../entries/epic-fight-bks-armaments.md) |
+| VFX entities (`entity-other`) | `bks_weapon_arts:{beam,spike,surge,vfx}` | [Epic Fight:BK's Weapon Skills](../entries/epic-fight-bks-weapon-skills.md) |
+| VFX & projectile entities (`entity-other`) | `simplyswords:{atmospheric_visual,blood_plague_spread_visual,blood_stain_visual,bloodwake_blade_visual,bramble_root_visual,brimstone_claymore_visual,caelestis_breach_visual,caelestis_tentacle,chain_lightning_visual,dancing_blade_visual,dawnquiver_arrow,dawnquiver_bow_visual,dawnquiver_impact_visual,death_knell_visual,devourer_mass_visual,devourer_reprisal_visual,devourer_tendril_visual,dragon_maw_breath_cloud,dragon_maw_head_visual,dragon_wing_buffet_visual,dreadwhisper_visual,emberlash_smoulder_visual,faultline_spike_visual,flame_seed_visual,frostfall_entity,frostfall_ice_spike_visual,furnace_chain_visual,gloampiercer_clone_visual,gloampiercer_spear,icewhisper_comet_visual,implicit_status_visual,ionbound_stormscale_visual,lightning_phenomenon_visual,livyatan_entity,livyatan_wave_visual,magiblade_warden_head_visual,magispear_falling_spear_visual,magispear_firmament_visual,molten_rupture_visual,revival_candle_visual,riftmane_rift_visual,runic_entity,runic_slash_projectile,shadowsting_afterimage_visual,soul_pyre_visual,soul_pyre_wisp,soulkeeper_lantern_visual,soulrender_mark_visual,soulstalker_cleave,soulstalker_tentacle_visual,spear_entity,stars_edge_constellation_visual,stormscale_rod_visual,thrown_sword,twisted_blade_crescendo_visual,verdant_trail_visual,waxweaver_wax_visual,whisperwind_slash_visual,wraithmaw_cutlass}` | [Simply Swords [Fabric & Forge]](../entries/simply-swords.md) |
 | Villager | `easy_npc:villager` | [Easy NPC: Core](../entries/easy-npc-core.md) |
+| Villager profession | `biomeswevegone:forager` | [Oh The Biomes We've Gone](../entries/oh-the-biomes-weve-gone.md) |
+| Villager profession | `ae2:fluix_researcher` | [applied-energistics-2](../entries/applied-energistics-2.md) |
+| Visual & web entities (`entity-other`) | `marvellegacy:{blood_effect,blood_splatter_effect,web_end,web_impact,web_net_anchor,web_net_barrier,web_shot}` | [Marvel Legacy](../entries/marvel-legacy.md) |
+| Void Crack | `unusualend:void_crack` | [unusual-end](../entries/unusual-end.md) |
+| Void Explosive | `unusualend:void_bomb` | [unusual-end](../entries/unusual-end.md) |
+| Void Ray | `kryzenth:void_ray` | [kryzenth](../entries/kryzenth.md) |
+| Voline | `infernalexp:voline` | [infernal-expansion-redux](../entries/infernal-expansion-redux.md) |
+| Voltstag | `kryzenth:voltstag` | [kryzenth](../entries/kryzenth.md) |
+| Wadjet | `cataclysm:wadjet` | [L_Ender's Cataclysm](../entries/lendercataclysm.md) |
+| Walleye | `sealife:walleye` | [Sea Life](../entries/sea-life.md) |
 | Wandering Trader | `easy_npc:wandering_trader` | [Easy NPC: Core](../entries/easy-npc-core.md) |
 | Warden Kael | `easy_npc:preset/humanoid/warden_kael` | [Datapacks and forced resource packs](../pack/datapacks.md) |
+| Warpbeetle | `infernalexp:warpbeetle` | [infernal-expansion-redux](../entries/infernal-expansion-redux.md) |
+| Warped Balloon | `unusualend:warped_balloon` | [unusual-end](../entries/unusual-end.md) |
+| Warped Enderman | `eternalnether:warped_enderman` | [eternal-nether](../entries/eternal-nether.md) |
+| Warped Forest Enderman | `endermanoverhaul:warped_forest_enderman` | [Enderman Overhaul](../entries/enderman-overhaul.md) |
+| Warped Pearl | `endermanoverhaul:warped_pearl` | [Enderman Overhaul](../entries/enderman-overhaul.md) |
+| Watching Eye | `kryzenth:abyssal_watcher` | [kryzenth](../entries/kryzenth.md) |
+| Weald Walkers | `ars_nouveau:{blazing_weald_walker,cascading_weald_walker,flourishing_weald_walker,vexing_weald_walker}` | [Ars Nouveau](../entries/ars-nouveau.md) |
+| Wendigo | `kryzenth:wendigo` | [kryzenth](../entries/kryzenth.md) |
+| Wex | `eternalnether:wex` | [eternal-nether](../entries/eternal-nether.md) |
+| White Chuchu | `hyrule_terrors:chuchu_white` | [hyrule-terrors](../entries/hyrule-terrors.md) |
+| Whitemargin Stargazer | `sealife:whitemargin_stargazer` | [Sea Life](../entries/sea-life.md) |
+| Wicked Apple | `farmers_spell:bad_apple` | [Farmer's Spell 'n Spell Book](../entries/farmers-spell.md) |
+| Wight | `archaion:wight` | [archaion](../entries/archaion.md) |
+| Wilden mobs | `ars_nouveau:{wilden_boss,wilden_guardian,wilden_hunter,wilden_stalker}` | [Ars Nouveau](../entries/ars-nouveau.md) |
+| Wild / structure mobs | `companions:{broken_dinamo,cornelius,golden_allay,hostile_imp,hostile_puppet_glove,illager_golem,teddy,wild_antlion}` | [companions-mod](../entries/companions-mod.md) |
+| Windswept Hills Enderman | `endermanoverhaul:windswept_hills_enderman` | [Enderman Overhaul](../entries/enderman-overhaul.md) |
+| Wisp | `netherexp:wisp` | [jadens-nether-expansion](../entries/jadens-nether-expansion.md) |
 | Witch | `easy_npc:witch` | [Easy NPC: Core](../entries/easy-npc-core.md) |
 | Wither | `minecraft:wither` | [Datapacks and forced resource packs](../pack/datapacks.md) |
+| Withered Skeleton Horse | `eternalnether:wither_skeleton_horse` | [eternal-nether](../entries/eternal-nether.md) |
+| Wither Knight | `block_factorys_bosses:soul_knight_wither_skeleton` | [Bosses' Rise](../entries/bossesrise.md) |
 | Wither Skeleton | `minecraft:wither_skeleton` | [Artifacts](../entries/artifacts.md) |
+| Wither Skeleton Knight | `eternalnether:wither_skeleton_knight` | [eternal-nether](../entries/eternal-nether.md) |
+| Wizards & faction mobs | `irons_spellbooks:{apothecarist,archevoker,cryomancer,cultist,debug_wizard,magehunter_vindicator,necromancer,priest,pyromancer}` | [Iron's Spells 'n Spellbooks](../entries/irons-spells-n-spellbooks.md) |
 | Wolf | `easy_npc:wolf` | [Easy NPC: Core](../entries/easy-npc-core.md) |
-| Zombie | `minecraft:zombie` | [Datapacks and forced resource packs](../pack/datapacks.md) |
+| Wraither | `eternalnether:wraither` | [eternal-nether](../entries/eternal-nether.md) |
+| Yatagarasu | `kryzenth:yatagarasu_spirit` | [kryzenth](../entries/kryzenth.md) |
+| Yellow Chuchu | `hyrule_terrors:chuchu_yellow` | [hyrule-terrors](../entries/hyrule-terrors.md) |
+| Yin-Yang Spirit | `kryzenth:yin_yang_spirit` | [kryzenth](../entries/kryzenth.md) |
+| Yuki-onna | `kryzenth:yuki_onna_spirit` | [kryzenth](../entries/kryzenth.md) |
+| Zhulong Spirit | `kryzenth:zhulong_spirit` | [kryzenth](../entries/kryzenth.md) |
 | Zombie | `minecraft:zombie` | [Artifacts](../entries/artifacts.md) |
+| Zombie | `minecraft:zombie` | [Datapacks and forced resource packs](../pack/datapacks.md) |
+| Zombie Bruiser | `born_in_chaos_v1:zombie_bruiser` | [born-in-chaos](../entries/born-in-chaos.md) |
+| Zombie Clown | `born_in_chaos_v1:zombie_clown_not_despawn` | [born-in-chaos](../entries/born-in-chaos.md) |
+| Zombie Clown | `born_in_chaos_v1:zombie_clown` | [born-in-chaos](../entries/born-in-chaos.md) |
+| Zombie Fisherman | `born_in_chaos_v1:zombie_fisherman` | [born-in-chaos](../entries/born-in-chaos.md) |
 | Zombie, Husk, Drowned | `easy_npc:{zombie,husk,drowned}` | [Easy NPC: Core](../entries/easy-npc-core.md) |
+| Zombie Lumberjack | `born_in_chaos_v1:zombie_lumberjack` | [born-in-chaos](../entries/born-in-chaos.md) |
 | Zombie Villager | `easy_npc:zombie_villager` | [Easy NPC: Core](../entries/easy-npc-core.md) |
+| Zombified Bullkin | `just_in_nether:zombified_bullkin` | [just-in-nether](../entries/just-in-nether.md) |
+| Zombified Dullkin | `just_in_nether:zombified_dullkin` | [just-in-nether](../entries/just-in-nether.md) |

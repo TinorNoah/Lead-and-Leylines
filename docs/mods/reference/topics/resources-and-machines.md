@@ -2,154 +2,4778 @@
 
 # Resources, machines and logistics
 
-147 rows from the "Resources, machines and logistics" tables. The page has the details.
+4771 rows from the "Resources, machines and logistics" tables. The page has the details.
 
 | Name | ID | Page |
 |---|---|---|
+| — | `createaddition:chocolate_cake` | [Create Crafts & Additions](../entries/createaddition.md) |
+| — | `createaddition:honey_cake` | [Create Crafts & Additions](../entries/createaddition.md) |
+| 1,2-Dichloroethane | `mekanism_utilities:1.2-dichloroethane` | [Mekanism:Utilities](../entries/mekanism-utilities.md) |
+| 12 Gauge Shell Tube | `tacz_c:shell_case` | [Timeless and Classics Zero: Creatified](../entries/create-timeless-and-classics-zero-tacz-port.md) |
+| 12 Gauge Shell Wad | `tacz_c:wad` | [Timeless and Classics Zero: Creatified](../entries/create-timeless-and-classics-zero-tacz-port.md) |
+| 16k Matter Storage Cell | `rep_ae2_bridge:matter_storage_cell_16k` | [Replication AE2 Bridge](../entries/replication-ae2-bridge.md) |
+| 16k ME Source Storage Cell | `arseng:source_storage_cell_16k` | [Ars Énergistique](../entries/ars-energistique.md) |
+| 16k Portable Source Cell | `arseng:portable_source_cell_16k` | [Ars Énergistique](../entries/ars-energistique.md) |
+| 16M Matter Storage Cell | `rep_ae2_bridge:mega_matter_storage_cell_16m` | [Replication AE2 Bridge](../entries/replication-ae2-bridge.md) |
+| 1k Matter Storage Cell | `rep_ae2_bridge:matter_storage_cell_1k` | [Replication AE2 Bridge](../entries/replication-ae2-bridge.md) |
+| 1k ME Source Storage Cell | `arseng:source_storage_cell_1k` | [Ars Énergistique](../entries/ars-energistique.md) |
+| 1k Portable Source Cell | `arseng:portable_source_cell_1k` | [Ars Énergistique](../entries/ars-energistique.md) |
+| 1M Matter Storage Cell | `rep_ae2_bridge:mega_matter_storage_cell_1m` | [Replication AE2 Bridge](../entries/replication-ae2-bridge.md) |
+| 256k Matter Storage Cell | `rep_ae2_bridge:matter_storage_cell_256k` | [Replication AE2 Bridge](../entries/replication-ae2-bridge.md) |
+| 256k ME Source Storage Cell | `arseng:source_storage_cell_256k` | [Ars Énergistique](../entries/ars-energistique.md) |
+| 256k Portable Source Cell | `arseng:portable_source_cell_256k` | [Ars Énergistique](../entries/ars-energistique.md) |
+| 256M Matter Storage Cell | `rep_ae2_bridge:mega_matter_storage_cell_256m` | [Replication AE2 Bridge](../entries/replication-ae2-bridge.md) |
+| 40mm Grenade Explosive Charge | `tacz_c:explosive_charge_40mm` | [Timeless and Classics Zero: Creatified](../entries/create-timeless-and-classics-zero-tacz-port.md) |
+| 40mm Grenade Fuse | `tacz_c:fuse_40mm` | [Timeless and Classics Zero: Creatified](../entries/create-timeless-and-classics-zero-tacz-port.md) |
+| 4k Matter Storage Cell | `rep_ae2_bridge:matter_storage_cell_4k` | [Replication AE2 Bridge](../entries/replication-ae2-bridge.md) |
+| 4k ME Source Storage Cell | `arseng:source_storage_cell_4k` | [Ars Énergistique](../entries/ars-energistique.md) |
+| 4k Portable Source Cell | `arseng:portable_source_cell_4k` | [Ars Énergistique](../entries/ars-energistique.md) |
+| 4M Matter Storage Cell | `rep_ae2_bridge:mega_matter_storage_cell_4m` | [Replication AE2 Bridge](../entries/replication-ae2-bridge.md) |
+| 64k Matter Storage Cell | `rep_ae2_bridge:matter_storage_cell_64k` | [Replication AE2 Bridge](../entries/replication-ae2-bridge.md) |
+| 64k ME Source Storage Cell | `arseng:source_storage_cell_64k` | [Ars Énergistique](../entries/ars-energistique.md) |
+| 64k Portable Source Cell | `arseng:portable_source_cell_64k` | [Ars Énergistique](../entries/ars-energistique.md) |
+| 64M Matter Storage Cell | `rep_ae2_bridge:mega_matter_storage_cell_64m` | [Replication AE2 Bridge](../entries/replication-ae2-bridge.md) |
+| 6-way Gearbox | `create_connected:six_way_gearbox` | [Create: Connected](../entries/create-connected.md) |
+| Absolute Bin | `mekanism_extras:absolute_bin` | [Mekanism Extras](../entries/mekanism-extras.md) |
+| Absolute Centrifuging Factory | `mekanism_extras:absolute_centrifuging_factory` | [Mekanism Extras](../entries/mekanism-extras.md) |
+| Absolute Chemical Tank | `mekanism_extras:absolute_chemical_tank` | [Mekanism Extras](../entries/mekanism-extras.md) |
+| Absolute Combining Factory | `mekanism_extras:absolute_combining_factory` | [Mekanism Extras](../entries/mekanism-extras.md) |
+| Absolute Compressing Factory | `mekanism_extras:absolute_compressing_factory` | [Mekanism Extras](../entries/mekanism-extras.md) |
+| Absolute Control Circuit | `mekanism_extras:absolute_control_circuit` | [Mekanism Extras](../entries/mekanism-extras.md) |
+| Absolute Crushing Factory | `mekanism_extras:absolute_crushing_factory` | [Mekanism Extras](../entries/mekanism-extras.md) |
+| Absolute Crystallizing Factory | `mekanism_extras:absolute_crystallizing_factory` | [Mekanism Extras](../entries/mekanism-extras.md) |
+| Absolute Dissolving Factory | `mekanism_extras:absolute_dissolving_factory` | [Mekanism Extras](../entries/mekanism-extras.md) |
+| Absolute Energy Cube | `mekanism_extras:absolute_energy_cube` | [Mekanism Extras](../entries/mekanism-extras.md) |
+| Absolute Enriching Factory | `mekanism_extras:absolute_enriching_factory` | [Mekanism Extras](../entries/mekanism-extras.md) |
+| Absolute Fluid Tank | `mekanism_extras:absolute_fluid_tank` | [Mekanism Extras](../entries/mekanism-extras.md) |
+| Absolute Induction Cell | `mekanism_extras:absolute_induction_cell` | [Mekanism Extras](../entries/mekanism-extras.md) |
+| Absolute Induction Provider | `mekanism_extras:absolute_induction_provider` | [Mekanism Extras](../entries/mekanism-extras.md) |
+| Absolute Infusing Factory | `mekanism_extras:absolute_infusing_factory` | [Mekanism Extras](../entries/mekanism-extras.md) |
+| Absolute Injecting Factory | `mekanism_extras:absolute_injecting_factory` | [Mekanism Extras](../entries/mekanism-extras.md) |
+| Absolute Lathe Factory | `mekanism_extras:absolute_lathing_factory` | [Mekanism Extras](../entries/mekanism-extras.md) |
+| Absolute Liquifying Factory | `mekanism_extras:absolute_liquifying_factory` | [Mekanism Extras](../entries/mekanism-extras.md) |
+| Absolute Logistical Transporter | `mekanism_extras:absolute_logistical_transporter` | [Mekanism Extras](../entries/mekanism-extras.md) |
+| Absolute Mechanical Pipe | `mekanism_extras:absolute_mechanical_pipe` | [Mekanism Extras](../entries/mekanism-extras.md) |
+| Absolute Oxidizing Factory | `mekanism_extras:absolute_oxidizing_factory` | [Mekanism Extras](../entries/mekanism-extras.md) |
+| Absolute Painting Factory | `mekanism_extras:absolute_painting_factory` | [Mekanism Extras](../entries/mekanism-extras.md) |
+| Absolute Pigment Extracting Factory | `mekanism_extras:absolute_pigment_extracting_factory` | [Mekanism Extras](../entries/mekanism-extras.md) |
+| Absolute Planting Factory | `mekanism_extras:absolute_planting_factory` | [Mekanism Extras](../entries/mekanism-extras.md) |
+| Absolute Pressing Factory | `mekanism_extras:absolute_pressing_factory` | [Mekanism Extras](../entries/mekanism-extras.md) |
+| Absolute Pressurised Reacting Factory | `mekanism_extras:absolute_pressurised_reacting_factory` | [Mekanism Extras](../entries/mekanism-extras.md) |
+| Absolute Pressurized Tube | `mekanism_extras:absolute_pressurized_tube` | [Mekanism Extras](../entries/mekanism-extras.md) |
+| Absolute Purifying Factory | `mekanism_extras:absolute_purifying_factory` | [Mekanism Extras](../entries/mekanism-extras.md) |
+| Absolute Radioactive Waste Barrel | `mekanism_extras:absolute_radioactive_waste_barrel` | [Mekanism Extras](../entries/mekanism-extras.md) |
+| Absolute Recycling Factory | `mekanism_extras:absolute_recycling_factory` | [Mekanism Extras](../entries/mekanism-extras.md) |
+| Absolute Replicating Factory | `mekanism_extras:absolute_replicating_factory` | [Mekanism Extras](../entries/mekanism-extras.md) |
+| Absolute Rolling Mill Factory | `mekanism_extras:absolute_rolling_mill_factory` | [Mekanism Extras](../entries/mekanism-extras.md) |
+| Absolute Sawing Factory | `mekanism_extras:absolute_sawing_factory` | [Mekanism Extras](../entries/mekanism-extras.md) |
+| Absolute Smelting Factory | `mekanism_utilities:absolute_smelting_factory` | [Mekanism:Utilities](../entries/mekanism-utilities.md) |
+| Absolute Smelting Factory | `mekanism_extras:absolute_smelting_factory` | [Mekanism Extras](../entries/mekanism-extras.md) |
+| Absolute Stamping Factory | `mekanism_extras:absolute_stamping_factory` | [Mekanism Extras](../entries/mekanism-extras.md) |
+| Absolute Thermodynamic Conductor | `mekanism_extras:absolute_thermodynamic_conductor` | [Mekanism Extras](../entries/mekanism-extras.md) |
+| Absolute Tier Installer | `mekanism_extras:absolute_tier_installer` | [Mekanism Extras](../entries/mekanism-extras.md) |
+| Absolute Universal Cable | `mekanism_extras:absolute_universal_cable` | [Mekanism Extras](../entries/mekanism-extras.md) |
+| Absolute Washing Factory | `mekanism_extras:absolute_washing_factory` | [Mekanism Extras](../entries/mekanism-extras.md) |
+| Absorption Hopper | `mob_grinding_utils:absorption_hopper` | [Mob Grinding Utils](../entries/mob-grinding-utils.md) |
+| Acacia Cogwheel | `createcasing:acacia_cogwheel` | [Create Encased](../entries/create-encased.md) |
+| Acacia Drawer (1x1) | `functionalstorage:acacia_1` | [Functional Storage](../entries/functional-storage.md) |
+| Acacia Drawer (1x2) | `functionalstorage:acacia_2` | [Functional Storage](../entries/functional-storage.md) |
+| Acacia Drawer (2x2) | `functionalstorage:acacia_4` | [Functional Storage](../entries/functional-storage.md) |
+| Acacia Large Cogwheel | `createcasing:acacia_large_cogwheel` | [Create Encased](../entries/create-encased.md) |
+| Acacia Shaft | `createcasing:acacia_shaft` | [Create Encased](../entries/create-encased.md) |
+| Acacia Storage Connector | `sophisticatedstorage:acacia_storage_connector` | [Sophisticated Storage](../entries/sophisticated-storage.md) |
+| Acceleration Prism Lens | `ars_elemental:acceleration_prism_lens` | [Ars Elemental](../entries/ars-elemental.md) |
+| Accumulator | `createaddition:modular_accumulator` | [Create Crafts & Additions](../entries/createaddition.md) |
+| Acetic Acid | `chemlib:acetic_acid` | [ChemLib](../entries/chemlib.md) |
+| Acetic Acid Bucket | `chemlib:acetic_acid_bucket` | [ChemLib](../entries/chemlib.md) |
+| Acetylene | `chemlib:acetylene` | [ChemLib](../entries/chemlib.md) |
+| Acetylene | `mekanism_utilities:acetylene` | [Mekanism:Utilities](../entries/mekanism-utilities.md) |
+| Acetylene Gas Bucket | `chemlib:acetylene_bucket` | [ChemLib](../entries/chemlib.md) |
+| Acetylsalicylic Acid | `chemlib:acetylsalicylic_acid` | [ChemLib](../entries/chemlib.md) |
+| Acetylsalicylic Acid Dust | `chemlib:acetylsalicylic_acid_dust` | [ChemLib](../entries/chemlib.md) |
 | Acids and solutions | `modern_industrialization:{sulfuric_acid,hydrochloric_acid,sodium_hydroxide,chromium_hydrochloric_solution,manganese_sulfuric_solution,platinum_sulfuric_solution,purified_platinum_sulfuric_solution}` | [Modern Industrialization](../entries/modern-industrialization.md) |
+| Actinium | `chemlib:actinium` | [ChemLib](../entries/chemlib.md) |
+| Actinium Block | `chemlib:actinium_metal_block` | [ChemLib](../entries/chemlib.md) |
+| Actinium Dust | `chemlib:actinium_dust` | [ChemLib](../entries/chemlib.md) |
+| Actinium Ingot | `chemlib:actinium_ingot` | [ChemLib](../entries/chemlib.md) |
+| Actinium Nugget | `chemlib:actinium_nugget` | [ChemLib](../entries/chemlib.md) |
+| Actinium Plate | `chemlib:actinium_plate` | [ChemLib](../entries/chemlib.md) |
+| Activator Module | `modularrouters:activator_module` | [Modular Routers](../entries/modular-routers.md) |
+| Adipamide | `mekanism_utilities:adipamide` | [Mekanism:Utilities](../entries/mekanism-utilities.md) |
+| Adipic Acid | `mekanism_utilities:adipic_acid` | [Mekanism:Utilities](../entries/mekanism-utilities.md) |
+| Adiponitrile | `mekanism_utilities:adiponitrile` | [Mekanism:Utilities](../entries/mekanism-utilities.md) |
+| Advanced Alchemy Upgrade | `sophisticatedbackpacks:advanced_alchemy_upgrade` | [Sophisticated Backpacks](../entries/sophisticated-backpacks.md) |
+| Advanced Alchemy Upgrade | `sophisticatedstorage:advanced_alchemy_upgrade` | [Sophisticated Storage](../entries/sophisticated-storage.md) |
+| Advanced Blue Connector | `xnet:advanced_connector_blue` | [XNet](../entries/xnet.md) |
+| Advanced Celestial Catalyst | `celestial_enchantments:advanced_celestial_catalyst` | [Celestial Enchantments](../entries/celestial-enchantments.md) |
+| Advanced Centrifuging Factory | `mekmm:advanced_centrifuging_factory` | [Mekanism:More Machine](../entries/mekanism-more-machine.md) |
+| Advanced Compacting Upgrade | `sophisticatedbackpacks:advanced_compacting_upgrade` | [Sophisticated Backpacks](../entries/sophisticated-backpacks.md) |
+| Advanced Compacting Upgrade | `sophisticatedstorage:advanced_compacting_upgrade` | [Sophisticated Storage](../entries/sophisticated-storage.md) |
+| Advanced Connector | `xnet:advanced_connector` | [XNet](../entries/xnet.md) |
+| Advanced Control System | `stevescarts:module_advanced_control_system` | [StevesCarts2](../entries/creeperhost-presents-steves-carts.md) |
+| Advanced Crafter | `stevescarts:module_advanced_crafter` | [StevesCarts2](../entries/creeperhost-presents-steves-carts.md) |
+| Advanced Crystallizing Factory | `mekmm:advanced_crystallizing_factory` | [Mekanism:More Machine](../entries/mekanism-more-machine.md) |
+| Advanced Deposit Upgrade | `sophisticatedbackpacks:advanced_deposit_upgrade` | [Sophisticated Backpacks](../entries/sophisticated-backpacks.md) |
+| Advanced Detector Rail | `stevescarts:blockadvdetector` | [StevesCarts2](../entries/creeperhost-presents-steves-carts.md) |
+| Advanced Dissolving Factory | `mekmm:advanced_dissolving_factory` | [Mekanism:More Machine](../entries/mekanism-more-machine.md) |
+| Advanced Electric Pump | `mekanism_extras:advanced_electric_pump` | [Mekanism Extras](../entries/mekanism-extras.md) |
+| Advanced Feeding upgrade | `sophisticatedbackpacks:advanced_feeding_upgrade` | [Sophisticated Backpacks](../entries/sophisticated-backpacks.md) |
+| Advanced Feeding upgrade | `sophisticatedstorage:advanced_feeding_upgrade` | [Sophisticated Storage](../entries/sophisticated-storage.md) |
+| Advanced Filter Upgrade | `sophisticatedbackpacks:advanced_filter_upgrade` | [Sophisticated Backpacks](../entries/sophisticated-backpacks.md) |
+| Advanced Filter Upgrade | `sophisticatedstorage:advanced_filter_upgrade` | [Sophisticated Storage](../entries/sophisticated-storage.md) |
+| Advanced Green Connector | `xnet:advanced_connector_green` | [XNet](../entries/xnet.md) |
+| Advanced Hopper Upgrade | `sophisticatedstorage:advanced_hopper_upgrade` | [Sophisticated Storage](../entries/sophisticated-storage.md) |
+| Advanced Imaginator | `replicatemekanism:imaginator_advanced` | [ReplicateMekanism](../entries/replicatemekanism.md) |
+| Advanced Imbuement Chamber | `ars_arcane_matrix:advanced_imbuement_chamber` | [Ars Arcane Matrix](../entries/ars-arcane-matrix.md) |
+| Advanced Jukebox Upgrade | `sophisticatedstorage:advanced_jukebox_upgrade` | [Sophisticated Storage](../entries/sophisticated-storage.md) |
+| Advanced Jukebox Upgrade | `sophisticatedbackpacks:advanced_jukebox_upgrade` | [Sophisticated Backpacks](../entries/sophisticated-backpacks.md) |
+| Advanced Lathe Factory | `mekmm:advanced_lathing_factory` | [Mekanism:More Machine](../entries/mekanism-more-machine.md) |
+| Advanced Liquifying Factory | `mekmm:advanced_liquifying_factory` | [Mekanism:More Machine](../entries/mekanism-more-machine.md) |
+| Advanced Magnet Upgrade | `sophisticatedstorage:advanced_magnet_upgrade` | [Sophisticated Storage](../entries/sophisticated-storage.md) |
+| Advanced Magnet Upgrade | `sophisticatedbackpacks:advanced_magnet_upgrade` | [Sophisticated Backpacks](../entries/sophisticated-backpacks.md) |
+| Advanced Max Chemical Tank | `mekmm:advanced_max_chemical_tank` | [Mekanism:More Machine](../entries/mekanism-more-machine.md) |
+| Advanced Mid Chemical Tank | `mekmm:advanced_mid_chemical_tank` | [Mekanism:More Machine](../entries/mekanism-more-machine.md) |
+| Advanced Mob Catcher Upgrade | `sophisticatedbackpacks:advanced_mob_catcher_upgrade` | [Sophisticated Backpacks](../entries/sophisticated-backpacks.md) |
+| Advanced Oxidizing Factory | `mekmm:advanced_oxidizing_factory` | [Mekanism:More Machine](../entries/mekanism-more-machine.md) |
+| Advanced Painting Factory | `mekmm:advanced_painting_factory` | [Mekanism:More Machine](../entries/mekanism-more-machine.md) |
+| Advanced PCB | `stevescarts:component_advanced_pcb` | [StevesCarts2](../entries/creeperhost-presents-steves-carts.md) |
+| Advanced Pickup Upgrade | `sophisticatedbackpacks:advanced_pickup_upgrade` | [Sophisticated Backpacks](../entries/sophisticated-backpacks.md) |
+| Advanced Pickup Upgrade | `sophisticatedstorage:advanced_pickup_upgrade` | [Sophisticated Storage](../entries/sophisticated-storage.md) |
+| Advanced Pigment Extracting Factory | `mekmm:advanced_pigment_extracting_factory` | [Mekanism:More Machine](../entries/mekanism-more-machine.md) |
+| Advanced Planting Factory | `mekmm:advanced_planting_factory` | [Mekanism:More Machine](../entries/mekanism-more-machine.md) |
+| Advanced Pressing Factory | `mekmm:advanced_pressing_factory` | [Mekanism:More Machine](../entries/mekanism-more-machine.md) |
+| Advanced Pressurised Reacting Factory | `mekmm:advanced_pressurised_reacting_factory` | [Mekanism:More Machine](../entries/mekanism-more-machine.md) |
+| Advanced Pump Upgrade | `sophisticatedbackpacks:advanced_pump_upgrade` | [Sophisticated Backpacks](../entries/sophisticated-backpacks.md) |
+| Advanced Pump Upgrade | `sophisticatedstorage:advanced_pump_upgrade` | [Sophisticated Storage](../entries/sophisticated-storage.md) |
+| Advanced Reality Collapser | `replicatemekanism:collapser_advanced` | [ReplicateMekanism](../entries/replicatemekanism.md) |
+| Advanced Recycling Factory | `mekmm:advanced_recycling_factory` | [Mekanism:More Machine](../entries/mekanism-more-machine.md) |
+| Advanced Red Connector | `xnet:advanced_connector_red` | [XNet](../entries/xnet.md) |
+| Advanced Refill Upgrade | `sophisticatedbackpacks:advanced_refill_upgrade` | [Sophisticated Backpacks](../entries/sophisticated-backpacks.md) |
+| Advanced Replicating Factory | `mekmm:advanced_replicating_factory` | [Mekanism:More Machine](../entries/mekanism-more-machine.md) |
+| Advanced Restock Upgrade | `sophisticatedbackpacks:advanced_restock_upgrade` | [Sophisticated Backpacks](../entries/sophisticated-backpacks.md) |
+| Advanced Rolling Mill Factory | `mekmm:advanced_rolling_mill_factory` | [Mekanism:More Machine](../entries/mekanism-more-machine.md) |
+| Advanced Routing Connector (NOT) | `xnet:advanced_connector_routing` | [XNet](../entries/xnet.md) |
+| Advanced Shooter | `stevescarts:module_advanced_shooter` | [StevesCarts2](../entries/creeperhost-presents-steves-carts.md) |
+| Advanced Smelter | `stevescarts:module_advanced_smelter` | [StevesCarts2](../entries/creeperhost-presents-steves-carts.md) |
+| Advanced Smelting Factory | `mekanism_utilities:advanced_smelting_factory` | [Mekanism:Utilities](../entries/mekanism-utilities.md) |
+| Advanced Solar Panel | `stevescarts:component_advanced_solar_panel` | [StevesCarts2](../entries/creeperhost-presents-steves-carts.md) |
+| Advanced Spell Prism | `ars_elemental:advanced_prism` | [Ars Elemental](../entries/ars-elemental.md) |
+| Advanced Stamping Factory | `mekmm:advanced_stamping_factory` | [Mekanism:More Machine](../entries/mekanism-more-machine.md) |
+| Advanced Storage Lectern | `ars_arcane_matrix:advanced_storage_lectern` | [Ars Arcane Matrix](../entries/ars-arcane-matrix.md) |
+| Advanced Tank | `stevescarts:module_advanced_sctank` | [StevesCarts2](../entries/creeperhost-presents-steves-carts.md) |
+| Advanced Thermal Engine | `stevescarts:module_advanced_thermal_engine` | [StevesCarts2](../entries/creeperhost-presents-steves-carts.md) |
+| Advanced Thermal Evaporation Block | `morethermalevaporation:advanced_thermal_evaporation_block` | [Mekanism: More Thermal Evaporation](../entries/morethermalevaporation.md) |
+| Advanced Thermal Evaporation Compact | `morethermalevaporation:advanced_thermal_evaporation_compact` | [Mekanism: More Thermal Evaporation](../entries/morethermalevaporation.md) |
+| Advanced Thermal Evaporation Controller | `morethermalevaporation:advanced_thermal_evaporation_controller` | [Mekanism: More Thermal Evaporation](../entries/morethermalevaporation.md) |
+| Advanced Thermal Evaporation Valve | `morethermalevaporation:advanced_thermal_evaporation_valve` | [Mekanism: More Thermal Evaporation](../entries/morethermalevaporation.md) |
+| Advanced Tool Swapper Upgrade | `sophisticatedbackpacks:advanced_tool_swapper_upgrade` | [Sophisticated Backpacks](../entries/sophisticated-backpacks.md) |
+| Advanced Void Upgrade | `sophisticatedstorage:advanced_void_upgrade` | [Sophisticated Storage](../entries/sophisticated-storage.md) |
+| Advanced Void Upgrade | `sophisticatedbackpacks:advanced_void_upgrade` | [Sophisticated Backpacks](../entries/sophisticated-backpacks.md) |
+| Advanced Washing Factory | `mekmm:advanced_washing_factory` | [Mekanism:More Machine](../entries/mekanism-more-machine.md) |
+| Advanced Yellow Connector | `xnet:advanced_connector_yellow` | [XNet](../entries/xnet.md) |
+| AE2-Replication Bridge | `rep_ae2_bridge:cable_rep_ae2_bridge` | [Replication AE2 Bridge](../entries/replication-ae2-bridge.md) |
+| AE2-Replication Bridge | `rep_ae2_bridge:rep_ae2_bridge` | [Replication AE2 Bridge](../entries/replication-ae2-bridge.md) |
+| Aethersent Dust | `createmetalwork:aethersent_dust` | [Create: Metalwork](../entries/create-metalwork.md) |
+| Affix Augmentor | `create_enchantment_industry:affix_augmentor` | [Create: Enchantment Industry](../entries/create-enchantment-industry.md) |
+| Agronomic Sourcelink Upgrade | `arssophisticatedstoragecompat:agronomic_sourcelink_upgrade` | [Sophisticated Storage: Ars Compat](../entries/sophisticated-storage-ars-compat-sophisticated.md) |
+| Agronomic Sourcelink Upgrade | `arssophisticatedcompat:agronomic_sourcelink_upgrade` | [Sophisticated Backpacks: Ars Compat](../entries/sophisticated-backpacks-ars-compat-sophisticated.md) |
 | Airbase | `f22raptor:deployable_airbase` | [Datapacks and forced resource packs](../pack/datapacks.md) |
+| Air Infused Turret | `ars_elemental:air_turret` | [Ars Elemental](../entries/ars-elemental.md) |
+| Alarm Tile | `chestwright:alarm_tile` | [Chestwright](../entries/chestwright.md) |
+| Alchemical Sourcelink Upgrade | `arssophisticatedstoragecompat:alchemical_sourcelink_upgrade` | [Sophisticated Storage: Ars Compat](../entries/sophisticated-storage-ars-compat-sophisticated.md) |
+| Alchemical Sourcelink Upgrade | `arssophisticatedcompat:alchemical_sourcelink_upgrade` | [Sophisticated Backpacks: Ars Compat](../entries/sophisticated-backpacks-ars-compat-sophisticated.md) |
+| Alchemy Nozzle | `smartstock:alchemy_nozzle` | [Smartstock](../entries/smartstock.md) |
+| Alchemy Upgrade | `sophisticatedbackpacks:alchemy_upgrade` | [Sophisticated Backpacks](../entries/sophisticated-backpacks.md) |
+| Alchemy Upgrade | `sophisticatedstorage:alchemy_upgrade` | [Sophisticated Storage](../entries/sophisticated-storage.md) |
+| Altar of Amethyst | `cataclysm:altar_of_amethyst` | [L_Ender's Cataclysm](../entries/lendercataclysm.md) |
+| Alternator | `createaddition:alternator` | [Create Crafts & Additions](../entries/createaddition.md) |
 | Aluminum | `modern_industrialization:aluminum_drill` | [Modern Industrialization](../entries/modern-industrialization.md) |
+| Aluminum | `chemlib:aluminum` | [ChemLib](../entries/chemlib.md) |
+| Aluminum Block | `chemlib:aluminum_metal_block` | [ChemLib](../entries/chemlib.md) |
+| Aluminum Block | `alltheores:aluminum_block` | [ATO - All the Ores](../entries/ato.md) |
+| Aluminum Clump | `alltheores:aluminum_clump` | [ATO - All the Ores](../entries/ato.md) |
+| Aluminum Crystal | `alltheores:aluminum_crystal` | [ATO - All the Ores](../entries/ato.md) |
+| Aluminum Dust | `alltheores:aluminum_dust` | [ATO - All the Ores](../entries/ato.md) |
+| Aluminum Dust | `chemlib:aluminum_dust` | [ChemLib](../entries/chemlib.md) |
+| Aluminum Gear | `alltheores:aluminum_gear` | [ATO - All the Ores](../entries/ato.md) |
+| Aluminum Hydroxide | `chemlib:aluminum_hydroxide` | [ChemLib](../entries/chemlib.md) |
+| Aluminum Hydroxide Dust | `chemlib:aluminum_hydroxide_dust` | [ChemLib](../entries/chemlib.md) |
+| Aluminum Ingot | `chemlib:aluminum_ingot` | [ChemLib](../entries/chemlib.md) |
+| Aluminum Ingot | `alltheores:aluminum_ingot` | [ATO - All the Ores](../entries/ato.md) |
+| Aluminum Nitrate | `chemlib:aluminum_nitrate` | [ChemLib](../entries/chemlib.md) |
+| Aluminum Nitrate Dust | `chemlib:aluminum_nitrate_dust` | [ChemLib](../entries/chemlib.md) |
+| Aluminum Nugget | `chemlib:aluminum_nugget` | [ChemLib](../entries/chemlib.md) |
+| Aluminum Nugget | `alltheores:aluminum_nugget` | [ATO - All the Ores](../entries/ato.md) |
+| Aluminum Ore | `alltheores:aluminum_ore` | [ATO - All the Ores](../entries/ato.md) |
+| Aluminum Oxide | `chemlib:aluminum_oxide` | [ChemLib](../entries/chemlib.md) |
+| Aluminum Oxide Dust | `chemlib:aluminum_oxide_dust` | [ChemLib](../entries/chemlib.md) |
+| Aluminum Plate | `chemlib:aluminum_plate` | [ChemLib](../entries/chemlib.md) |
+| Aluminum Plate | `alltheores:aluminum_plate` | [ATO - All the Ores](../entries/ato.md) |
+| Aluminum Rod | `alltheores:aluminum_rod` | [ATO - All the Ores](../entries/ato.md) |
+| Aluminum Shard | `alltheores:aluminum_shard` | [ATO - All the Ores](../entries/ato.md) |
+| Amaramber Dust | `createmetalwork:amaramber_dust` | [Create: Metalwork](../entries/create-metalwork.md) |
+| Ambient Gas Collector | `mekmm:ambient_gas_collector` | [Mekanism:More Machine](../entries/mekanism-more-machine.md) |
+| Americium | `chemlib:americium` | [ChemLib](../entries/chemlib.md) |
+| Amethyst | `mekanism_utilities:amethyst` | [Mekanism:Utilities](../entries/mekanism-utilities.md) |
+| Amethyst Clump | `mekanism_utilities:amethyst_clump` | [Mekanism:Utilities](../entries/mekanism-utilities.md) |
+| Amethyst Crystal | `mekanism_utilities:amethyst_crystal` | [Mekanism:Utilities](../entries/mekanism-utilities.md) |
+| Amethyst Dust | `mekanism_utilities:amethyst_dust` | [Mekanism:Utilities](../entries/mekanism-utilities.md) |
+| Amethyst Ore | `mekanism_utilities:amethyst_ore` | [Mekanism:Utilities](../entries/mekanism-utilities.md) |
+| Amethyst Shard | `mekanism_utilities:amethyst_shard` | [Mekanism:Utilities](../entries/mekanism-utilities.md) |
+| Amide | `chemlib:amide` | [ChemLib](../entries/chemlib.md) |
+| Amide Dust | `chemlib:amide_dust` | [ChemLib](../entries/chemlib.md) |
+| Ammo Assembly Assembler | `appliedtacz:tacz_assembler_ammo` | [AppliedTaCZ](../entries/applied-tacz.md) |
+| Ammonia | `chemlib:ammonia` | [ChemLib](../entries/chemlib.md) |
+| Ammonia Gas Bucket | `chemlib:ammonia_bucket` | [ChemLib](../entries/chemlib.md) |
+| Ammonium | `chemlib:ammonium` | [ChemLib](../entries/chemlib.md) |
+| Ammonium Chloride | `chemlib:ammonium_chloride` | [ChemLib](../entries/chemlib.md) |
+| Ammonium Chloride Dust | `chemlib:ammonium_chloride_dust` | [ChemLib](../entries/chemlib.md) |
+| Ammonium Gas Bucket | `chemlib:ammonium_bucket` | [ChemLib](../entries/chemlib.md) |
+| Ammo Reload Upgrade | `militarybackpack:ammo_reload_upgrade` | [Sophisticated Tactical Backpacks](../entries/sophisticated-tactical-backpacks.md) |
+| Amount Filter | `logisticsnetworks:amount_filter` | [Logistics Networks](../entries/logistics-network.md) |
+| AMR Casing | `atomicadditions:casing` | [Mekanism: Atomic Additions](../entries/mekanism-atomic-additions.md) |
+| AMR Port | `atomicadditions:casing_port` | [Mekanism: Atomic Additions](../entries/mekanism-atomic-additions.md) |
+| Anchor Tree Crafting Table | `visualworkbench:betternether/anchor_tree_crafting_table` | [Visual Workbench](../entries/visual-workbench.md) |
+| Ancient Debris Dust | `ars_arcane_matrix:ancient_debris_dust` | [Ars Arcane Matrix](../entries/ars-arcane-matrix.md) |
+| Ancient Grove Catalyst | `ars_arcane_matrix:ancient_grove_catalyst` | [Ars Arcane Matrix](../entries/ars-arcane-matrix.md) |
 | Ancient Prism | `armageddon_mod:ancient_prism` | [Armageddon](../entries/armageddon.md) |
+| Ancient Scrap Dust | `createmetalwork:ancient_scrap_dust` | [Create: Metalwork](../entries/create-metalwork.md) |
+| Andesite alloy (1) | `mekanism_tfmg_compat:andesite_alloy` | [Mekanism The Factory Must Grow Compatibility](../entries/mekanism-the-factory-must-grow-compatibility.md) |
+| Andesite Alloy Sheet | `createcasing:andesite_sheet` | [Create Encased](../entries/create-encased.md) |
+| Andesite Automatic Clutch | `createcasing:andesite_automatic_clutch` | [Create Encased](../entries/create-encased.md) |
+| Andesite Cogwheel | `createcasing:andesite_cogwheel` | [Create Encased](../entries/create-encased.md) |
+| Andesite Configurable Gearbox | `createcasing:andesite_configurable_gearbox` | [Create Encased](../entries/create-encased.md) |
+| Andesite Dust | `createmetalwork:andesite_dust` | [Create: Metalwork](../entries/create-metalwork.md) |
+| Andesite Encased Acacia Cogwheel | `createcasing:andesite_encased_acacia_cogwheel` | [Create Encased](../entries/create-encased.md) |
+| Andesite Encased Acacia Large Cogwheel | `createcasing:andesite_encased_acacia_large_cogwheel` | [Create Encased](../entries/create-encased.md) |
+| Andesite Encased Acacia Shaft | `createcasing:andesite_encased_acacia_shaft` | [Create Encased](../entries/create-encased.md) |
+| Andesite Encased Andesite Cogwheel | `createcasing:andesite_encased_andesite_cogwheel` | [Create Encased](../entries/create-encased.md) |
+| Andesite Encased Andesite Fluid Pipe | `createcasing:andesite_encased_andesite_fluid_pipe` | [Create Encased](../entries/create-encased.md) |
+| Andesite Encased Andesite Large Cogwheel | `createcasing:andesite_encased_andesite_large_cogwheel` | [Create Encased](../entries/create-encased.md) |
+| Andesite Encased Bamboo Cogwheel | `createcasing:andesite_encased_bamboo_cogwheel` | [Create Encased](../entries/create-encased.md) |
+| Andesite Encased Bamboo Large Cogwheel | `createcasing:andesite_encased_bamboo_large_cogwheel` | [Create Encased](../entries/create-encased.md) |
+| Andesite Encased Bamboo Shaft | `createcasing:andesite_encased_bamboo_shaft` | [Create Encased](../entries/create-encased.md) |
+| Andesite Encased Birch Cogwheel | `createcasing:andesite_encased_birch_cogwheel` | [Create Encased](../entries/create-encased.md) |
+| Andesite Encased Birch Large Cogwheel | `createcasing:andesite_encased_birch_large_cogwheel` | [Create Encased](../entries/create-encased.md) |
+| Andesite Encased Birch Shaft | `createcasing:andesite_encased_birch_shaft` | [Create Encased](../entries/create-encased.md) |
+| Andesite Encased Brass Cogwheel | `createcasing:andesite_encased_brass_cogwheel` | [Create Encased](../entries/create-encased.md) |
+| Andesite Encased Brass Fluid Pipe | `createcasing:andesite_encased_brass_fluid_pipe` | [Create Encased](../entries/create-encased.md) |
+| Andesite Encased Brass Large Cogwheel | `createcasing:andesite_encased_brass_large_cogwheel` | [Create Encased](../entries/create-encased.md) |
+| Andesite Encased Brass Shaft | `createcasing:andesite_encased_brass_shaft` | [Create Encased](../entries/create-encased.md) |
+| Andesite Encased Cherry Cogwheel | `createcasing:andesite_encased_cherry_cogwheel` | [Create Encased](../entries/create-encased.md) |
+| Andesite Encased Cherry Large Cogwheel | `createcasing:andesite_encased_cherry_large_cogwheel` | [Create Encased](../entries/create-encased.md) |
+| Andesite Encased Cherry Shaft | `createcasing:andesite_encased_cherry_shaft` | [Create Encased](../entries/create-encased.md) |
+| Andesite Encased Copper Cogwheel | `createcasing:andesite_encased_copper_cogwheel` | [Create Encased](../entries/create-encased.md) |
+| Andesite Encased Copper Large Cogwheel | `createcasing:andesite_encased_copper_large_cogwheel` | [Create Encased](../entries/create-encased.md) |
+| Andesite Encased Copper Shaft | `createcasing:andesite_encased_copper_shaft` | [Create Encased](../entries/create-encased.md) |
+| Andesite Encased Crimson Cogwheel | `createcasing:andesite_encased_crimson_cogwheel` | [Create Encased](../entries/create-encased.md) |
+| Andesite Encased Crimson Large Cogwheel | `createcasing:andesite_encased_crimson_large_cogwheel` | [Create Encased](../entries/create-encased.md) |
+| Andesite Encased Crimson Shaft | `createcasing:andesite_encased_crimson_shaft` | [Create Encased](../entries/create-encased.md) |
+| Andesite Encased Cross Connector | `create_connected:andesite_encased_cross_connector` | [Create: Connected](../entries/create-connected.md) |
+| Andesite Encased Dark Oak Cogwheel | `createcasing:andesite_encased_dark_oak_cogwheel` | [Create Encased](../entries/create-encased.md) |
+| Andesite Encased Dark Oak Large Cogwheel | `createcasing:andesite_encased_dark_oak_large_cogwheel` | [Create Encased](../entries/create-encased.md) |
+| Andesite Encased Dark Oak Shaft | `createcasing:andesite_encased_dark_oak_shaft` | [Create Encased](../entries/create-encased.md) |
+| Andesite Encased Fluid Pipe | `createcasing:andesite_encased_fluid_pipe` | [Create Encased](../entries/create-encased.md) |
+| Andesite Encased Glass Shaft | `createcasing:andesite_encased_glass_shaft` | [Create Encased](../entries/create-encased.md) |
+| Andesite Encased Jungle Cogwheel | `createcasing:andesite_encased_jungle_cogwheel` | [Create Encased](../entries/create-encased.md) |
+| Andesite Encased Jungle Large Cogwheel | `createcasing:andesite_encased_jungle_large_cogwheel` | [Create Encased](../entries/create-encased.md) |
+| Andesite Encased Jungle Shaft | `createcasing:andesite_encased_jungle_shaft` | [Create Encased](../entries/create-encased.md) |
+| Andesite Encased Mangrove Cogwheel | `createcasing:andesite_encased_mangrove_cogwheel` | [Create Encased](../entries/create-encased.md) |
+| Andesite Encased Mangrove Large Cogwheel | `createcasing:andesite_encased_mangrove_large_cogwheel` | [Create Encased](../entries/create-encased.md) |
+| Andesite Encased Mangrove Shaft | `createcasing:andesite_encased_mangrove_shaft` | [Create Encased](../entries/create-encased.md) |
+| Andesite Encased MLDEG Shaft | `createcasing:andesite_encased_mldeg_shaft` | [Create Encased](../entries/create-encased.md) |
+| Andesite Encased Oak Cogwheel | `createcasing:andesite_encased_oak_cogwheel` | [Create Encased](../entries/create-encased.md) |
+| Andesite Encased Oak Large Cogwheel | `createcasing:andesite_encased_oak_large_cogwheel` | [Create Encased](../entries/create-encased.md) |
+| Andesite Encased Oak Shaft | `createcasing:andesite_encased_oak_shaft` | [Create Encased](../entries/create-encased.md) |
+| Andesite Encased Spruce Shaft | `createcasing:andesite_encased_spruce_shaft` | [Create Encased](../entries/create-encased.md) |
+| Andesite Encased Warped Cogwheel | `createcasing:andesite_encased_warped_cogwheel` | [Create Encased](../entries/create-encased.md) |
+| Andesite Encased Warped Large Cogwheel | `createcasing:andesite_encased_warped_large_cogwheel` | [Create Encased](../entries/create-encased.md) |
+| Andesite Encased Warped Shaft | `createcasing:andesite_encased_warped_shaft` | [Create Encased](../entries/create-encased.md) |
+| Andesite Encased Zinc Cogwheel | `createcasing:andesite_encased_zinc_cogwheel` | [Create Encased](../entries/create-encased.md) |
+| Andesite Encased Zinc Fluid Pipe | `createcasing:andesite_encased_zinc_fluid_pipe` | [Create Encased](../entries/create-encased.md) |
+| Andesite Encased Zinc Large Cogwheel | `createcasing:andesite_encased_zinc_large_cogwheel` | [Create Encased](../entries/create-encased.md) |
+| Andesite Encased Zinc Shaft | `createcasing:andesite_encased_zinc_shaft` | [Create Encased](../entries/create-encased.md) |
+| Andesite Fluid Pipe | `createcasing:andesite_fluid_pipe` | [Create Encased](../entries/create-encased.md) |
+| Andesite Fluid Tank | `createcasing:andesite_fluid_tank` | [Create Encased](../entries/create-encased.md) |
+| Andesite Fluid Valve | `createcasing:andesite_fluid_valve` | [Create Encased](../entries/create-encased.md) |
+| Andesite Girder | `createdieselgenerators:andesite_girder` | [Create: Diesel Generators](../entries/create-diesel-generators.md) |
+| Andesite Girder Encased Shaft | `createdieselgenerators:andesite_girder_encased_shaft` | [Create: Diesel Generators](../entries/create-diesel-generators.md) |
+| Andesite Glass Fluid Pipe | `createcasing:andesite_glass_fluid_pipe` | [Create Encased](../entries/create-encased.md) |
+| Andesite Hose Pulley | `createcasing:andesite_hose_pulley` | [Create Encased](../entries/create-encased.md) |
+| Andesite Item Drain | `createcasing:andesite_item_drain` | [Create Encased](../entries/create-encased.md) |
+| Andesite Large Cogwheel | `createcasing:andesite_large_cogwheel` | [Create Encased](../entries/create-encased.md) |
+| Andesite Mechanical Pump | `createcasing:andesite_mechanical_pump` | [Create Encased](../entries/create-encased.md) |
+| Andesite Portable Fluid Interface | `createcasing:andesite_portable_fluid_interface` | [Create Encased](../entries/create-encased.md) |
+| Andesite Smart Fluid Pipe | `createcasing:andesite_smart_fluid_pipe` | [Create Encased](../entries/create-encased.md) |
+| Andesite Spout | `createcasing:andesite_spout` | [Create Encased](../entries/create-encased.md) |
+| Andesite Steam Engine | `createcasing:andesite_steam_engine` | [Create Encased](../entries/create-encased.md) |
+| Andesite Steam Whistle | `createcasing:andesite_steam_whistle` | [Create Encased](../entries/create-encased.md) |
+| Andesite Valve Handle | `createcasing:andesite_valve_handle` | [Create Encased](../entries/create-encased.md) |
+| Annealed Brass Cylinder | `tacz_c:annealed_brass_cylinder` | [Timeless and Classics Zero: Creatified](../entries/create-timeless-and-classics-zero-tacz-port.md) |
+| Antenna | `xnet:antenna` | [XNet](../entries/xnet.md) |
+| Antenna Base | `xnet:antenna_base` | [XNet](../entries/xnet.md) |
+| Antenna Dish | `xnet:antenna_dish` | [XNet](../entries/xnet.md) |
+| Antimony | `chemlib:antimony` | [ChemLib](../entries/chemlib.md) |
+| Antimony Dust | `chemlib:antimony_dust` | [ChemLib](../entries/chemlib.md) |
+| Antimony Trioxide | `chemlib:antimony_trioxide` | [ChemLib](../entries/chemlib.md) |
+| Antimony Trioxide Dust | `chemlib:antimony_trioxide_dust` | [ChemLib](../entries/chemlib.md) |
+| Antimony Trisulfide | `chemlib:antimony_trisulfide` | [ChemLib](../entries/chemlib.md) |
+| Antimony Trisulfide Dust | `chemlib:antimony_trisulfide_dust` | [ChemLib](../entries/chemlib.md) |
+| Anvil Upgrade | `sophisticatedbackpacks:anvil_upgrade` | [Sophisticated Backpacks](../entries/sophisticated-backpacks.md) |
+| Apotheotic Affix Template | `create_enchantment_industry:apotheotic_affix_template` | [Create: Enchantment Industry](../entries/create-enchantment-industry.md) |
+| Apotheotic Essence | `create_enchantment_industry:apotheotic_essence` | [Create: Enchantment Industry](../entries/create-enchantment-industry.md) |
+| Apotheotic Essence Bucket | `create_enchantment_industry:apotheotic_essence_bucket` | [Create: Enchantment Industry](../entries/create-enchantment-industry.md) |
+| Aqua Dye | `mekanism_utilities:aqua_dye` | [Mekanism:Utilities](../entries/mekanism-utilities.md) |
+| Arcane Amplifier | `ars_arcane_matrix:arcane_amplifier` | [Ars Arcane Matrix](../entries/ars-arcane-matrix.md) |
+| Arcane Auto Caster | `create_spellbook:arcane_reactor` | [Arcane Kinetics](../entries/arcane-kinetics.md) |
+| Arcane Block | `create_wizardry:arcane_block` | [Create: Wizardry](../entries/create-wizardry.md) |
+| Arcane Casing | `create_wizardry:arcane_casing` | [Create: Wizardry](../entries/create-wizardry.md) |
+| Arcane Casing | `create_spellbook:arcane_casing` | [Arcane Kinetics](../entries/arcane-kinetics.md) |
+| Arcane Cooking Pot | `farmers_spell:alchemist_pot` | [Farmer's Spell 'n Spell Book](../entries/farmers-spell.md) |
+| Arcane Crank | `create_spellbook:arcane_crank` | [Arcane Kinetics](../entries/arcane-kinetics.md) |
+| Arcane Crusher Core | `ars_arcane_matrix:arcane_crusher_core` | [Ars Arcane Matrix](../entries/ars-arcane-matrix.md) |
+| Arcane Essence Cluster | `create_wizardry:arcane_essence_cluster` | [Create: Wizardry](../entries/create-wizardry.md) |
+| Arcane Fluid Controller | `ars_arcane_matrix:arcane_fluid_reservoir` | [Ars Arcane Matrix](../entries/ars-arcane-matrix.md) |
+| Arcane Fluid Reservoir | `ars_arcane_matrix:arcane_fluid_tank` | [Ars Arcane Matrix](../entries/ars-arcane-matrix.md) |
+| Arcane Fuel | `create_spellbook:arcane_fuel` | [Arcane Kinetics](../entries/arcane-kinetics.md) |
+| Arcane Hunting Grounds | `ars_arcane_matrix:drygmy_arena` | [Ars Arcane Matrix](../entries/ars-arcane-matrix.md) |
+| Arcane Imbuement Core | `ars_arcane_matrix:arcane_imbuement_core` | [Ars Arcane Matrix](../entries/ars-arcane-matrix.md) |
+| Arcane Matrix Core | `ars_arcane_matrix:matrix_core` | [Ars Arcane Matrix](../entries/ars-arcane-matrix.md) |
+| Arcane Mine Core | `ars_arcane_matrix:arcane_mine_core` | [Ars Arcane Matrix](../entries/ars-arcane-matrix.md) |
+| Arcane Pipe | `create_wizardry:arcane_pipe` | [Create: Wizardry](../entries/create-wizardry.md) |
+| Arcane Processor Core | `ars_arcane_matrix:arcane_processor_core` | [Ars Arcane Matrix](../entries/ars-arcane-matrix.md) |
+| Arcane Pump | `create_wizardry:arcane_pump` | [Create: Wizardry](../entries/create-wizardry.md) |
+| Arcane Reaction Vessel | `ars_arcane_matrix:arcane_reaction_vessel` | [Ars Arcane Matrix](../entries/ars-arcane-matrix.md) |
+| Arcane Reinforced Glass | `create_spellbook:arcane_reinforced_glass` | [Arcane Kinetics](../entries/arcane-kinetics.md) |
+| Arcane Reservoir Capacity Upgrade | `ars_arcane_matrix:fluid_capacity_upgrade` | [Ars Arcane Matrix](../entries/ars-arcane-matrix.md) |
+| Arcane Reservoir Range Upgrade | `ars_arcane_matrix:fluid_range_upgrade` | [Ars Arcane Matrix](../entries/ars-arcane-matrix.md) |
+| Arcane Reservoir Speed Upgrade | `ars_arcane_matrix:fluid_speed_upgrade` | [Ars Arcane Matrix](../entries/ars-arcane-matrix.md) |
+| Arcane Smelter Core | `ars_arcane_matrix:arcane_smelter_core` | [Ars Arcane Matrix](../entries/ars-arcane-matrix.md) |
+| Arcane Source Jar | `ars_arcane_matrix:arcane_source_jar` | [Ars Arcane Matrix](../entries/ars-arcane-matrix.md) |
+| Arcane Spell Emitter | `create_spellbook:arcane_casting_arm` | [Arcane Kinetics](../entries/arcane-kinetics.md) |
+| Arcane Structural Frame | `ars_arcane_matrix:arcane_structural_frame` | [Ars Arcane Matrix](../entries/ars-arcane-matrix.md) |
+| Arcane Vacuum Hopper | `ars_arcane_matrix:arcane_vacuum_hopper` | [Ars Arcane Matrix](../entries/ars-arcane-matrix.md) |
+| Archive Vault | `chestwright:archive_vault` | [Chestwright](../entries/chestwright.md) |
+| Archwood Chain | `ars_additions:archwood_chain` | [Ars Additions](../entries/ars-additions.md) |
+| Archwood Lantern | `ars_additions:archwood_lantern` | [Ars Additions](../entries/ars-additions.md) |
+| Archwood Magelight Lantern | `ars_additions:archwood_magelight_lantern` | [Ars Additions](../entries/ars-additions.md) |
+| Arc Prism Lens | `ars_elemental:arc_prism_lens` | [Ars Elemental](../entries/ars-elemental.md) |
+| Argon | `chemlib:argon` | [ChemLib](../entries/chemlib.md) |
+| Argon Gas Bucket | `chemlib:argon_bucket` | [ChemLib](../entries/chemlib.md) |
+| Argon Lamp | `chemlib:argon_lamp_block` | [ChemLib](../entries/chemlib.md) |
+| Armory Cabinet | `functionalstorage:armory_cabinet` | [Functional Storage](../entries/functional-storage.md) |
+| Arsenic | `chemlib:arsenic` | [ChemLib](../entries/chemlib.md) |
+| Arsenic Dust | `chemlib:arsenic_dust` | [ChemLib](../entries/chemlib.md) |
+| Arsenic Sulfide | `chemlib:arsenic_sulfide` | [ChemLib](../entries/chemlib.md) |
 | Ars Nouveau source hatches | `modern_industrialization:*_source_input_hatch` | [Modern Industrialization](../entries/modern-industrialization.md) |
+| Ars Source Upgrade | `logisticsnetworks:ars_source_upgrade` | [Logistics Networks](../entries/logistics-network.md) |
+| Artificial Bedrock | `mekanism_utilities:artificial_bedrock` | [Mekanism:Utilities](../entries/mekanism-utilities.md) |
+| Artificial Star | `mekanism_utilities:artificial_star` | [Mekanism:Utilities](../entries/mekanism-utilities.md) |
+| Aspen Crafting Table | `visualworkbench:biomeswevegone/aspen_crafting_table` | [Visual Workbench](../entries/visual-workbench.md) |
+| Asphalt Block | `createdieselgenerators:asphalt_block` | [Create: Diesel Generators](../entries/create-diesel-generators.md) |
+| Asphalt Slab | `createdieselgenerators:asphalt_slab` | [Create: Diesel Generators](../entries/create-diesel-generators.md) |
+| Asphalt Stairs | `createdieselgenerators:asphalt_stairs` | [Create: Diesel Generators](../entries/create-diesel-generators.md) |
 | Assembler | `modern_industrialization:assembler` | [Modern Industrialization](../entries/modern-industrialization.md) |
+| Astatine | `chemlib:astatine` | [ChemLib](../entries/chemlib.md) |
+| Astatine Dust | `chemlib:astatine_dust` | [ChemLib](../entries/chemlib.md) |
+| Astral Ether | `mekanism_utilities:astral_ether` | [Mekanism:Utilities](../entries/mekanism-utilities.md) |
+| Astrite Frame | `chestwright:astrite_frame` | [Chestwright](../entries/chestwright.md) |
+| Astrite Ingot | `chestwright:astrite_ingot` | [Chestwright](../entries/chestwright.md) |
+| Astrite Lock Tile | `chestwright:astrite_lock_tile` | [Chestwright](../entries/chestwright.md) |
+| Astrite Ore | `chestwright:astrite_ore` | [Chestwright](../entries/chestwright.md) |
+| Astrite Vault | `chestwright:astrite_vault` | [Chestwright](../entries/chestwright.md) |
+| Atomizer | `alchemistry:atomizer` | [Alchemistry](../entries/alchemistry.md) |
+| Attachment Assembler | `appliedtacz:tacz_assembler_attachment` | [AppliedTaCZ](../entries/applied-tacz.md) |
+| Attractor | `moderndynamics:attractor` | [Modern Dynamics](../entries/modern-dynamics.md) |
+| Augment Control Circuit | `mekanism_utilities:augment_control_circuit` | [Mekanism:Utilities](../entries/mekanism-utilities.md) |
+| Augment Core | `modularrouters:augment_core` | [Modular Routers](../entries/modular-routers.md) |
+| Augment Universal Storage | `mekanism_utilities:augment_universal_storage` | [Mekanism:Utilities](../entries/mekanism-utilities.md) |
+| Augment Universal Storage Tier Installer | `mekanism_utilities:augment_universal_storage_tier_installer` | [Mekanism:Utilities](../entries/mekanism-utilities.md) |
+| Auto-blasting Upgrade | `sophisticatedstorage:auto_blasting_upgrade` | [Sophisticated Storage](../entries/sophisticated-storage.md) |
+| Auto-blasting Upgrade | `sophisticatedbackpacks:auto_blasting_upgrade` | [Sophisticated Backpacks](../entries/sophisticated-backpacks.md) |
+| Auto Farmer | `smartstock:crop_farmer` | [Smartstock](../entries/smartstock.md) |
+| Auto-smelting Upgrade | `sophisticatedstorage:auto_smelting_upgrade` | [Sophisticated Storage](../entries/sophisticated-storage.md) |
+| Auto-smelting Upgrade | `sophisticatedbackpacks:auto_smelting_upgrade` | [Sophisticated Backpacks](../entries/sophisticated-backpacks.md) |
+| Auto-smoking Upgrade | `sophisticatedbackpacks:auto_smoking_upgrade` | [Sophisticated Backpacks](../entries/sophisticated-backpacks.md) |
+| Auto-smoking Upgrade | `sophisticatedstorage:auto_smoking_upgrade` | [Sophisticated Storage](../entries/sophisticated-storage.md) |
+| Axe Bit | `hephaestus_tools:small_axe_head` | [Hephaestus Tools](../entries/hephaestus-tools.md) |
+| Axe Bit Cast | `hephaestus_tools:small_axe_head_cast` | [Hephaestus Tools](../entries/hephaestus-tools.md) |
+| Backpack | `sophisticatedbackpacks:backpack` | [Sophisticated Backpacks](../entries/sophisticated-backpacks.md) |
+| Baked Cake Base | `createaddition:cake_base_baked` | [Create Crafts & Additions](../entries/createaddition.md) |
+| Bamboo Cogwheel | `createcasing:bamboo_cogwheel` | [Create Encased](../entries/create-encased.md) |
+| Bamboo Large Cogwheel | `createcasing:bamboo_large_cogwheel` | [Create Encased](../entries/create-encased.md) |
+| Bamboo Shaft | `createcasing:bamboo_shaft` | [Create Encased](../entries/create-encased.md) |
+| Bamboo Storage Connector | `sophisticatedstorage:bamboo_storage_connector` | [Sophisticated Storage](../entries/sophisticated-storage.md) |
+| Baobab Crafting Table | `visualworkbench:biomeswevegone/baobab_crafting_table` | [Visual Workbench](../entries/visual-workbench.md) |
+| Barbed Wire | `createaddition:barbed_wire` | [Create Crafts & Additions](../entries/createaddition.md) |
+| Barium | `chemlib:barium` | [ChemLib](../entries/chemlib.md) |
+| Barium Block | `chemlib:barium_metal_block` | [ChemLib](../entries/chemlib.md) |
+| Barium Carbonate | `chemlib:barium_carbonate` | [ChemLib](../entries/chemlib.md) |
+| Barium Carbonate Dust | `chemlib:barium_carbonate_dust` | [ChemLib](../entries/chemlib.md) |
+| Barium Chloride | `chemlib:barium_chloride` | [ChemLib](../entries/chemlib.md) |
+| Barium Chloride Dust | `chemlib:barium_chloride_dust` | [ChemLib](../entries/chemlib.md) |
+| Barium Dust | `chemlib:barium_dust` | [ChemLib](../entries/chemlib.md) |
+| Barium Hydroxide | `chemlib:barium_hydroxide` | [ChemLib](../entries/chemlib.md) |
+| Barium Hydroxide Dust | `chemlib:barium_hydroxide_dust` | [ChemLib](../entries/chemlib.md) |
+| Barium Ingot | `chemlib:barium_ingot` | [ChemLib](../entries/chemlib.md) |
+| Barium Nitrate | `chemlib:barium_nitrate` | [ChemLib](../entries/chemlib.md) |
+| Barium Nitrate Dust | `chemlib:barium_nitrate_dust` | [ChemLib](../entries/chemlib.md) |
+| Barium Nugget | `chemlib:barium_nugget` | [ChemLib](../entries/chemlib.md) |
+| Barium Oxide | `chemlib:barium_oxide` | [ChemLib](../entries/chemlib.md) |
+| Barium Oxide Dust | `chemlib:barium_oxide_dust` | [ChemLib](../entries/chemlib.md) |
+| Barium Plate | `chemlib:barium_plate` | [ChemLib](../entries/chemlib.md) |
+| Barium Sulfate | `chemlib:barium_sulfate` | [ChemLib](../entries/chemlib.md) |
+| Barium Sulfide | `chemlib:barium_sulfide` | [ChemLib](../entries/chemlib.md) |
+| Barium Sulfide Dust | `chemlib:barium_sulfide_dust` | [ChemLib](../entries/chemlib.md) |
+| Barrel | `sophisticatedstorage:barrel` | [Sophisticated Storage](../entries/sophisticated-storage.md) |
 | Barrels | `modern_industrialization:{iron,bronze,steel,aluminum,stainless_steel,titanium}_barrel` | [Modern Industrialization](../entries/modern-industrialization.md) |
 | Basic, Advanced, Turbo, Highly Advanced, Quantum Upgrade | `modern_industrialization:{basic,advanced,turbo,highly_advanced,quantum}_upgrade` | [Modern Industrialization](../entries/modern-industrialization.md) |
+| Basic Celestial Catalyst | `celestial_enchantments:basic_celestial_catalyst` | [Celestial Enchantments](../entries/celestial-enchantments.md) |
+| Basic Centrifuging Factory | `mekmm:basic_centrifuging_factory` | [Mekanism:More Machine](../entries/mekanism-more-machine.md) |
+| Basic Crystallizing Factory | `mekmm:basic_crystallizing_factory` | [Mekanism:More Machine](../entries/mekanism-more-machine.md) |
+| Basic Dissolving Factory | `mekmm:basic_dissolving_factory` | [Mekanism:More Machine](../entries/mekanism-more-machine.md) |
+| Basic Drill | `stevescarts:module_basic_drill` | [StevesCarts2](../entries/creeperhost-presents-steves-carts.md) |
+| Basic Farmer | `stevescarts:module_basic_farmer` | [StevesCarts2](../entries/creeperhost-presents-steves-carts.md) |
+| Basic Imaginator | `replicatemekanism:imaginator_basic` | [ReplicateMekanism](../entries/replicatemekanism.md) |
+| Basic Lathe Factory | `mekmm:basic_lathing_factory` | [Mekanism:More Machine](../entries/mekanism-more-machine.md) |
+| Basic Liquifying Factory | `mekmm:basic_liquifying_factory` | [Mekanism:More Machine](../entries/mekanism-more-machine.md) |
+| Basic Max Chemical Tank | `mekmm:basic_max_chemical_tank` | [Mekanism:More Machine](../entries/mekanism-more-machine.md) |
+| Basic Mid Chemical Tank | `mekmm:basic_mid_chemical_tank` | [Mekanism:More Machine](../entries/mekanism-more-machine.md) |
+| Basic Oxidizing Factory | `mekmm:basic_oxidizing_factory` | [Mekanism:More Machine](../entries/mekanism-more-machine.md) |
+| Basic Painting Factory | `mekmm:basic_painting_factory` | [Mekanism:More Machine](../entries/mekanism-more-machine.md) |
+| Basic Pigment Extracting Factory | `mekmm:basic_pigment_extracting_factory` | [Mekanism:More Machine](../entries/mekanism-more-machine.md) |
+| Basic Planting Factory | `mekmm:basic_planting_factory` | [Mekanism:More Machine](../entries/mekanism-more-machine.md) |
+| Basic Pressing Factory | `mekmm:basic_pressing_factory` | [Mekanism:More Machine](../entries/mekanism-more-machine.md) |
+| Basic Pressurised Reacting Factory | `mekmm:basic_pressurised_reacting_factory` | [Mekanism:More Machine](../entries/mekanism-more-machine.md) |
+| Basic Reality Collapser | `replicatemekanism:collapser_basic` | [ReplicateMekanism](../entries/replicatemekanism.md) |
+| Basic Recycling Factory | `mekmm:basic_recycling_factory` | [Mekanism:More Machine](../entries/mekanism-more-machine.md) |
+| Basic Replicating Factory | `mekmm:basic_replicating_factory` | [Mekanism:More Machine](../entries/mekanism-more-machine.md) |
+| Basic Rolling Mill Factory | `mekmm:basic_rolling_mill_factory` | [Mekanism:More Machine](../entries/mekanism-more-machine.md) |
+| Basic Smelting Factory | `mekanism_utilities:basic_smelting_factory` | [Mekanism:Utilities](../entries/mekanism-utilities.md) |
+| Basic Solar Engine | `stevescarts:module_basic_solar_engine` | [StevesCarts2](../entries/creeperhost-presents-steves-carts.md) |
+| Basic Stamping Factory | `mekmm:basic_stamping_factory` | [Mekanism:More Machine](../entries/mekanism-more-machine.md) |
+| Basic Thermal Evaporation Block | `morethermalevaporation:basic_thermal_evaporation_block` | [Mekanism: More Thermal Evaporation](../entries/morethermalevaporation.md) |
+| Basic Thermal Evaporation Compact | `morethermalevaporation:basic_thermal_evaporation_compact` | [Mekanism: More Thermal Evaporation](../entries/morethermalevaporation.md) |
+| Basic Thermal Evaporation Controller | `morethermalevaporation:basic_thermal_evaporation_controller` | [Mekanism: More Thermal Evaporation](../entries/morethermalevaporation.md) |
+| Basic Thermal Evaporation Valve | `morethermalevaporation:basic_thermal_evaporation_valve` | [Mekanism: More Thermal Evaporation](../entries/morethermalevaporation.md) |
+| Basic Tier Upgrade | `sophisticatedstorage:basic_tier_upgrade` | [Sophisticated Storage](../entries/sophisticated-storage.md) |
+| Basic to Copper Tier Upgrade | `sophisticatedstorage:basic_to_copper_tier_upgrade` | [Sophisticated Storage](../entries/sophisticated-storage.md) |
+| Basic to Diamond Tier Upgrade | `sophisticatedstorage:basic_to_diamond_tier_upgrade` | [Sophisticated Storage](../entries/sophisticated-storage.md) |
+| Basic to Gold Tier Upgrade | `sophisticatedstorage:basic_to_gold_tier_upgrade` | [Sophisticated Storage](../entries/sophisticated-storage.md) |
+| Basic to Iron Tier Upgrade | `sophisticatedstorage:basic_to_iron_tier_upgrade` | [Sophisticated Storage](../entries/sophisticated-storage.md) |
+| Basic to Netherite Tier Upgrade | `sophisticatedstorage:basic_to_netherite_tier_upgrade` | [Sophisticated Storage](../entries/sophisticated-storage.md) |
+| Basic Washing Factory | `mekmm:basic_washing_factory` | [Mekanism:More Machine](../entries/mekanism-more-machine.md) |
+| Basic Wood Cutter | `stevescarts:module_basic_wood_cutter` | [StevesCarts2](../entries/creeperhost-presents-steves-carts.md) |
+| Basin Lid | `createdieselgenerators:basin_lid` | [Create: Diesel Generators](../entries/create-diesel-generators.md) |
+| Basket | `stevescarts:component_basket` | [StevesCarts2](../entries/creeperhost-presents-steves-carts.md) |
 | Batteries | `modern_industrialization:{redstone,silicon,sodium,cadmium,plutonium}_battery` | [Modern Industrialization](../entries/modern-industrialization.md) |
+| Battery Upgrade | `sophisticatedbackpacks:battery_upgrade` | [Sophisticated Backpacks](../entries/sophisticated-backpacks.md) |
+| Benzene | `mekanism_utilities:benzene` | [Mekanism:Utilities](../entries/mekanism-utilities.md) |
+| Berkelium | `chemlib:berkelium` | [ChemLib](../entries/chemlib.md) |
+| Beryl | `chemlib:beryl` | [ChemLib](../entries/chemlib.md) |
+| Beryl Dust | `chemlib:beryl_dust` | [ChemLib](../entries/chemlib.md) |
+| Beryllium | `chemlib:beryllium` | [ChemLib](../entries/chemlib.md) |
+| Beryllium Block | `chemlib:beryllium_metal_block` | [ChemLib](../entries/chemlib.md) |
+| Beryllium Carbonate | `chemlib:beryllium_carbonate` | [ChemLib](../entries/chemlib.md) |
+| Beryllium Carbonate Dust | `chemlib:beryllium_carbonate_dust` | [ChemLib](../entries/chemlib.md) |
+| Beryllium Chloride | `chemlib:beryllium_chloride` | [ChemLib](../entries/chemlib.md) |
+| Beryllium Chloride Dust | `chemlib:beryllium_chloride_dust` | [ChemLib](../entries/chemlib.md) |
+| Beryllium Dust | `chemlib:beryllium_dust` | [ChemLib](../entries/chemlib.md) |
+| Beryllium Hydroxide | `chemlib:beryllium_hydroxide` | [ChemLib](../entries/chemlib.md) |
+| Beryllium Hydroxide Dust | `chemlib:beryllium_hydroxide_dust` | [ChemLib](../entries/chemlib.md) |
+| Beryllium Ingot | `chemlib:beryllium_ingot` | [ChemLib](../entries/chemlib.md) |
+| Beryllium Nitrate | `chemlib:beryllium_nitrate` | [ChemLib](../entries/chemlib.md) |
+| Beryllium Nitrate Dust | `chemlib:beryllium_nitrate_dust` | [ChemLib](../entries/chemlib.md) |
+| Beryllium Nugget | `chemlib:beryllium_nugget` | [ChemLib](../entries/chemlib.md) |
+| Beryllium Oxide | `chemlib:beryllium_oxide` | [ChemLib](../entries/chemlib.md) |
+| Beryllium Oxide Dust | `chemlib:beryllium_oxide_dust` | [ChemLib](../entries/chemlib.md) |
+| Beryllium Plate | `chemlib:beryllium_plate` | [ChemLib](../entries/chemlib.md) |
+| Beryllium Sulfate | `chemlib:beryllium_sulfate` | [ChemLib](../entries/chemlib.md) |
+| Beryllium Sulfate Dust | `chemlib:beryllium_sulfate_dust` | [ChemLib](../entries/chemlib.md) |
+| Beta Carotene | `chemlib:beta_carotene` | [ChemLib](../entries/chemlib.md) |
+| Beta Carotene Dust | `chemlib:beta_carotene_dust` | [ChemLib](../entries/chemlib.md) |
+| Big Filter | `logisticsnetworks:big_filter` | [Logistics Networks](../entries/logistics-network.md) |
+| Biodiesel | `createdieselgenerators:biodiesel` | [Create: Diesel Generators](../entries/create-diesel-generators.md) |
+| Biodiesel Bucket | `createdieselgenerators:biodiesel_bucket` | [Create: Diesel Generators](../entries/create-diesel-generators.md) |
+| Bioethanol | `createaddition:bioethanol` | [Create Crafts & Additions](../entries/createaddition.md) |
+| Biomass | `createaddition:biomass` | [Create Crafts & Additions](../entries/createaddition.md) |
+| Biomass Pallet | `createaddition:biomass_pellet_block` | [Create Crafts & Additions](../entries/createaddition.md) |
+| Biomass Pellet | `createaddition:biomass_pellet` | [Create Crafts & Additions](../entries/createaddition.md) |
+| Birch Cogwheel | `createcasing:birch_cogwheel` | [Create Encased](../entries/create-encased.md) |
+| Birch Drawer (1x1) | `functionalstorage:birch_1` | [Functional Storage](../entries/functional-storage.md) |
+| Birch Drawer (1x2) | `functionalstorage:birch_2` | [Functional Storage](../entries/functional-storage.md) |
+| Birch Drawer (2x2) | `functionalstorage:birch_4` | [Functional Storage](../entries/functional-storage.md) |
+| Birch Large Cogwheel | `createcasing:birch_large_cogwheel` | [Create Encased](../entries/create-encased.md) |
+| Birch Log | `stevescarts:component_birch_log` | [StevesCarts2](../entries/creeperhost-presents-steves-carts.md) |
+| Birch Shaft | `createcasing:birch_shaft` | [Create Encased](../entries/create-encased.md) |
+| Birch Storage Connector | `sophisticatedstorage:birch_storage_connector` | [Sophisticated Storage](../entries/sophisticated-storage.md) |
+| Birch Twig | `stevescarts:component_birch_twig` | [StevesCarts2](../entries/creeperhost-presents-steves-carts.md) |
+| Bismuth | `chemlib:bismuth` | [ChemLib](../entries/chemlib.md) |
+| Bismuth Block | `chemlib:bismuth_metal_block` | [ChemLib](../entries/chemlib.md) |
+| Bismuth Dust | `chemlib:bismuth_dust` | [ChemLib](../entries/chemlib.md) |
+| Bismuth Ingot | `chemlib:bismuth_ingot` | [ChemLib](../entries/chemlib.md) |
+| Bismuth Nugget | `chemlib:bismuth_nugget` | [ChemLib](../entries/chemlib.md) |
+| Bismuth Plate | `chemlib:bismuth_plate` | [ChemLib](../entries/chemlib.md) |
+| Black Cement | `createdieselgenerators:black_cement` | [Create: Diesel Generators](../entries/create-diesel-generators.md) |
+| Black Cement Bucket | `createdieselgenerators:black_cement_bucket` | [Create: Diesel Generators](../entries/create-diesel-generators.md) |
+| Black Concrete Encased Fluid Pipe | `createdieselgenerators:black_concrete_encased_fluid_pipe` | [Create: Diesel Generators](../entries/create-diesel-generators.md) |
+| Black Dye | `create_dragons_plus:black_dye` | [Create: Dragons Plus](../entries/create-dragons-plus.md) |
+| Black Dye Bucket | `create_dragons_plus:black_dye_bucket` | [Create: Dragons Plus](../entries/create-dragons-plus.md) |
+| Black Elevator | `elevatorid:elevator_black` | [ElevatorMod](../entries/openblocks-elevator.md) |
+| Black Fan Dyeing Catalyst | `create_connected:black_fan_dyeing_catalyst` | [Create: Connected](../entries/create-connected.md) |
+| Black Hole Energy Core | `create_spellbook:black_hole_energy_core` | [Arcane Kinetics](../entries/arcane-kinetics.md) |
+| Black Hole QIO Drive | `mekanism_extras:qio_drive_black_hole` | [Mekanism Extras](../entries/mekanism-extras.md) |
+| Black Hole Reaction Core | `create_spellbook:black_hole_reaction_core` | [Arcane Kinetics](../entries/arcane-kinetics.md) |
+| Black Hole Reaction Shaft | `create_spellbook:black_hole_reaction_shaft` | [Arcane Kinetics](../entries/arcane-kinetics.md) |
+| Blade Arm | `stevescarts:component_blade_arm` | [StevesCarts2](../entries/creeperhost-presents-steves-carts.md) |
 | Blades and rotors | `modern_industrialization:*_{blade,rotor}`, `modern_industrialization:invar_rotary_blade` | [Modern Industrialization](../entries/modern-industrialization.md) |
+| Blank Cast | `hephaestus:blank_cast` | [Hephaestus Forge](../entries/hephaestus-forge.md) |
+| Blank Module | `modularrouters:blank_module` | [Modular Routers](../entries/modular-routers.md) |
+| Blank Tile | `chestwright:blank_tile` | [Chestwright](../entries/chestwright.md) |
+| Blank Upgrade | `modularrouters:blank_upgrade` | [Modular Routers](../entries/modular-routers.md) |
+| Blank Upgrade | `stevescarts:component_blank_upgrade` | [StevesCarts2](../entries/creeperhost-presents-steves-carts.md) |
+| Blasting Upgrade | `sophisticatedbackpacks:blasting_upgrade` | [Sophisticated Backpacks](../entries/sophisticated-backpacks.md) |
+| Blasting Upgrade | `sophisticatedstorage:blasting_upgrade` | [Sophisticated Storage](../entries/sophisticated-storage.md) |
+| Blast Upgrade | `modularrouters:blast_upgrade` | [Modular Routers](../entries/modular-routers.md) |
+| Blaze Burner with Straw | `createaddition:liquid_blaze_burner` | [Create Crafts & Additions](../entries/createaddition.md) |
+| Blaze Caster | `create_wizardry:blaze_caster` | [Create: Wizardry](../entries/create-wizardry.md) |
+| Blaze Composer | `create_enchantment_industry:blaze_composer` | [Create: Enchantment Industry](../entries/create-enchantment-industry.md) |
+| Blaze Core | `create_blaze_burner_fuels:blaze_core` | [Create: Blaze Burner Fuels](../entries/create-blaze-burner-fuels.md) |
+| Blaze Enchanter | `create_enchantment_industry:blaze_enchanter` | [Create: Enchantment Industry](../entries/create-enchantment-industry.md) |
+| Blaze Forger | `create_enchantment_industry:blaze_forger` | [Create: Enchantment Industry](../entries/create-enchantment-industry.md) |
+| Blaze's Enchanting Handbook | `create_enchantment_industry:blazes_enchanting_handbook` | [Create: Enchantment Industry](../entries/create-enchantment-industry.md) |
+| Blaze Uncrafter | `create_shimmer:blaze_uncrafter` | [Create: Shimmer](../entries/create-shimmer.md) |
+| Blazing Rocks | `create_blaze_burner_fuels:blazing_rocks` | [Create: Blaze Burner Fuels](../entries/create-blaze-burner-fuels.md) |
+| block.belts.conveyor_model | `belts:conveyor_model` | [Simple Belts](../entries/simple-conveyor-belts.md) |
+| `block.create_aquatic_ambitions.fake_active_conduit` | `create_aquatic_ambitions:fake_active_conduit` | [Create: Aquatic Ambitions](../entries/create-aquatic-ambitions.md) |
+| block.mob_grinding_utils.fluid_xp | `mob_grinding_utils:fluid_xp` | [Mob Grinding Utils](../entries/mob-grinding-utils.md) |
+| Block of Cobalt | `hephaestus:cobalt_block` | [Hephaestus Forge](../entries/hephaestus-forge.md) |
+| Block of Raw Cobalt | `hephaestus:raw_cobalt_block` | [Hephaestus Forge](../entries/hephaestus-forge.md) |
+| Block of Raw Soulite | `grimstorage:raw_soulite_block` | [Grim Storage Industries](../entries/grim-storage-industries.md) |
+| Block of Shimmer | `create_shimmer:shimmer_block` | [Create: Shimmer](../entries/create-shimmer.md) |
+| Block of Soulite | `grimstorage:soulite_block` | [Grim Storage Industries](../entries/grim-storage-industries.md) |
+| Block of Steel | `hephaestus:steel_block` | [Hephaestus Forge](../entries/hephaestus-forge.md) |
+| Block of Super Experience | `create_enchantment_industry:super_experience_block` | [Create: Enchantment Industry](../entries/create-enchantment-industry.md) |
+| Blood Fluid Block | `create_wizardry:blood_fluid_block` | [Create: Wizardry](../entries/create-wizardry.md) |
 | Bloody metal | `armageddon_mod:{bloody_ore,raw_bloody_ore,bloody_ingot,bloody_nugget,bloody_block}` | [Armageddon](../entries/armageddon.md) |
+| Blue Cement | `createdieselgenerators:blue_cement` | [Create: Diesel Generators](../entries/create-diesel-generators.md) |
+| Blue Cement Bucket | `createdieselgenerators:blue_cement_bucket` | [Create: Diesel Generators](../entries/create-diesel-generators.md) |
+| Blue Concrete Encased Fluid Pipe | `createdieselgenerators:blue_concrete_encased_fluid_pipe` | [Create: Diesel Generators](../entries/create-diesel-generators.md) |
+| Blue Connector | `xnet:connector_blue` | [XNet](../entries/xnet.md) |
+| Blue Dye | `create_dragons_plus:blue_dye` | [Create: Dragons Plus](../entries/create-dragons-plus.md) |
+| Blue Dye Bucket | `create_dragons_plus:blue_dye_bucket` | [Create: Dragons Plus](../entries/create-dragons-plus.md) |
+| Blue Elevator | `elevatorid:elevator_blue` | [ElevatorMod](../entries/openblocks-elevator.md) |
+| Blue Enchanted Crafting Table | `visualworkbench:biomeswevegone/blue_enchanted_crafting_table` | [Visual Workbench](../entries/visual-workbench.md) |
+| Blue Fan Dyeing Catalyst | `create_connected:blue_fan_dyeing_catalyst` | [Create: Connected](../entries/create-connected.md) |
+| Blue Network Cable | `xnet:netcable_blue` | [XNet](../entries/xnet.md) |
+| Blue Pigment | `stevescarts:component_blue_pigment` | [StevesCarts2](../entries/creeperhost-presents-steves-carts.md) |
+| Bohrium | `chemlib:bohrium` | [ChemLib](../entries/chemlib.md) |
+| Boron | `chemlib:boron` | [ChemLib](../entries/chemlib.md) |
+| Boron Dust | `chemlib:boron_dust` | [ChemLib](../entries/chemlib.md) |
+| Boss summoning altars | `cataclysm:{altar_of_fire,altar_of_abyss,altar_of_void,cursed_tombstone,boss_respawner}` | [L_Ender's Cataclysm](../entries/lendercataclysm.md) |
+| Brake | `create_connected:brake` | [Create: Connected](../entries/create-connected.md) |
+| Brake Handle | `stevescarts:module_brake_handle` | [StevesCarts2](../entries/creeperhost-presents-steves-carts.md) |
+| Brass Adjustable Chain Gearshift | `createcasing:brass_adjustable_chain_gearshift` | [Create Encased](../entries/create-encased.md) |
+| Brass Affix Template | `create_enchantment_industry:brass_affix_template` | [Create: Enchantment Industry](../entries/create-enchantment-industry.md) |
+| Brass Automatic Clutch | `createcasing:brass_automatic_clutch` | [Create Encased](../entries/create-encased.md) |
+| Brass Block | `alltheores:brass_block` | [ATO - All the Ores](../entries/ato.md) |
+| Brass Bookshelf | `create_enchantment_industry:brass_bookshelf` | [Create: Enchantment Industry](../entries/create-enchantment-industry.md) |
+| Brass Chain Conveyor | `createcasing:brass_chain_conveyor` | [Create Encased](../entries/create-encased.md) |
+| Brass Chute | `create_connected:brass_chute` | [Create: Connected](../entries/create-connected.md) |
+| Brass Clutch | `createcasing:brass_clutch` | [Create Encased](../entries/create-encased.md) |
+| Brass Cogwheel | `createcasing:brass_cogwheel` | [Create Encased](../entries/create-encased.md) |
+| Brass Configurable Gearbox | `createcasing:brass_configurable_gearbox` | [Create Encased](../entries/create-encased.md) |
+| Brass Cup | `tacz_c:brass_cup` | [Timeless and Classics Zero: Creatified](../entries/create-timeless-and-classics-zero-tacz-port.md) |
+| Brass Cylinder | `tacz_c:brass_cylinder` | [Timeless and Classics Zero: Creatified](../entries/create-timeless-and-classics-zero-tacz-port.md) |
+| Brass Deployer | `createcasing:brass_deployer` | [Create Encased](../entries/create-encased.md) |
+| Brass Depot | `createcasing:brass_depot` | [Create Encased](../entries/create-encased.md) |
+| Brass Dust | `alltheores:brass_dust` | [ATO - All the Ores](../entries/ato.md) |
+| Brass Encased Acacia Cogwheel | `createcasing:brass_encased_acacia_cogwheel` | [Create Encased](../entries/create-encased.md) |
+| Brass Encased Acacia Large Cogwheel | `createcasing:brass_encased_acacia_large_cogwheel` | [Create Encased](../entries/create-encased.md) |
+| Brass Encased Acacia Shaft | `createcasing:brass_encased_acacia_shaft` | [Create Encased](../entries/create-encased.md) |
+| Brass Encased Andesite Cogwheel | `createcasing:brass_encased_andesite_cogwheel` | [Create Encased](../entries/create-encased.md) |
+| Brass Encased Andesite Fluid Pipe | `createcasing:brass_encased_andesite_fluid_pipe` | [Create Encased](../entries/create-encased.md) |
+| Brass Encased Andesite Large Cogwheel | `createcasing:brass_encased_andesite_large_cogwheel` | [Create Encased](../entries/create-encased.md) |
+| Brass Encased Bamboo Cogwheel | `createcasing:brass_encased_bamboo_cogwheel` | [Create Encased](../entries/create-encased.md) |
+| Brass Encased Bamboo Large Cogwheel | `createcasing:brass_encased_bamboo_large_cogwheel` | [Create Encased](../entries/create-encased.md) |
+| Brass Encased Bamboo Shaft | `createcasing:brass_encased_bamboo_shaft` | [Create Encased](../entries/create-encased.md) |
+| Brass Encased Birch Cogwheel | `createcasing:brass_encased_birch_cogwheel` | [Create Encased](../entries/create-encased.md) |
+| Brass Encased Birch Large Cogwheel | `createcasing:brass_encased_birch_large_cogwheel` | [Create Encased](../entries/create-encased.md) |
+| Brass Encased Birch Shaft | `createcasing:brass_encased_birch_shaft` | [Create Encased](../entries/create-encased.md) |
+| Brass Encased Brass Cogwheel | `createcasing:brass_encased_brass_cogwheel` | [Create Encased](../entries/create-encased.md) |
+| Brass Encased Brass Fluid Pipe | `createcasing:brass_encased_brass_fluid_pipe` | [Create Encased](../entries/create-encased.md) |
+| Brass Encased Brass Large Cogwheel | `createcasing:brass_encased_brass_large_cogwheel` | [Create Encased](../entries/create-encased.md) |
+| Brass Encased Brass Shaft | `createcasing:brass_encased_brass_shaft` | [Create Encased](../entries/create-encased.md) |
+| Brass Encased Chain Drive | `createcasing:brass_encased_chain_drive` | [Create Encased](../entries/create-encased.md) |
+| Brass Encased Cherry Cogwheel | `createcasing:brass_encased_cherry_cogwheel` | [Create Encased](../entries/create-encased.md) |
+| Brass Encased Cherry Large Cogwheel | `createcasing:brass_encased_cherry_large_cogwheel` | [Create Encased](../entries/create-encased.md) |
+| Brass Encased Cherry Shaft | `createcasing:brass_encased_cherry_shaft` | [Create Encased](../entries/create-encased.md) |
+| Brass Encased Copper Cogwheel | `createcasing:brass_encased_copper_cogwheel` | [Create Encased](../entries/create-encased.md) |
+| Brass Encased Copper Large Cogwheel | `createcasing:brass_encased_copper_large_cogwheel` | [Create Encased](../entries/create-encased.md) |
+| Brass Encased Copper Shaft | `createcasing:brass_encased_copper_shaft` | [Create Encased](../entries/create-encased.md) |
+| Brass Encased Crimson Cogwheel | `createcasing:brass_encased_crimson_cogwheel` | [Create Encased](../entries/create-encased.md) |
+| Brass Encased Crimson Large Cogwheel | `createcasing:brass_encased_crimson_large_cogwheel` | [Create Encased](../entries/create-encased.md) |
+| Brass Encased Crimson Shaft | `createcasing:brass_encased_crimson_shaft` | [Create Encased](../entries/create-encased.md) |
+| Brass Encased Cross Connector | `create_connected:brass_encased_cross_connector` | [Create: Connected](../entries/create-connected.md) |
+| Brass Encased Dark Oak Cogwheel | `createcasing:brass_encased_dark_oak_cogwheel` | [Create Encased](../entries/create-encased.md) |
+| Brass Encased Dark Oak Large Cogwheel | `createcasing:brass_encased_dark_oak_large_cogwheel` | [Create Encased](../entries/create-encased.md) |
+| Brass Encased Dark Oak Shaft | `createcasing:brass_encased_dark_oak_shaft` | [Create Encased](../entries/create-encased.md) |
+| Brass Encased Fan | `createcasing:brass_encased_fan` | [Create Encased](../entries/create-encased.md) |
+| Brass Encased Fluid Pipe | `createcasing:brass_encased_fluid_pipe` | [Create Encased](../entries/create-encased.md) |
+| Brass Encased Glass Shaft | `createcasing:brass_encased_glass_shaft` | [Create Encased](../entries/create-encased.md) |
+| Brass Encased Jungle Cogwheel | `createcasing:brass_encased_jungle_cogwheel` | [Create Encased](../entries/create-encased.md) |
+| Brass Encased Jungle Large Cogwheel | `createcasing:brass_encased_jungle_large_cogwheel` | [Create Encased](../entries/create-encased.md) |
+| Brass Encased Jungle Shaft | `createcasing:brass_encased_jungle_shaft` | [Create Encased](../entries/create-encased.md) |
+| Brass Encased Mangrove Cogwheel | `createcasing:brass_encased_mangrove_cogwheel` | [Create Encased](../entries/create-encased.md) |
+| Brass Encased Mangrove Large Cogwheel | `createcasing:brass_encased_mangrove_large_cogwheel` | [Create Encased](../entries/create-encased.md) |
+| Brass Encased Mangrove Shaft | `createcasing:brass_encased_mangrove_shaft` | [Create Encased](../entries/create-encased.md) |
+| Brass Encased MLDEG Shaft | `createcasing:brass_encased_mldeg_shaft` | [Create Encased](../entries/create-encased.md) |
+| Brass Encased Oak Cogwheel | `createcasing:brass_encased_oak_cogwheel` | [Create Encased](../entries/create-encased.md) |
+| Brass Encased Oak Large Cogwheel | `createcasing:brass_encased_oak_large_cogwheel` | [Create Encased](../entries/create-encased.md) |
+| Brass Encased Oak Shaft | `createcasing:brass_encased_oak_shaft` | [Create Encased](../entries/create-encased.md) |
+| Brass Encased Spruce Shaft | `createcasing:brass_encased_spruce_shaft` | [Create Encased](../entries/create-encased.md) |
+| Brass Encased Warped Cogwheel | `createcasing:brass_encased_warped_cogwheel` | [Create Encased](../entries/create-encased.md) |
+| Brass Encased Warped Large Cogwheel | `createcasing:brass_encased_warped_large_cogwheel` | [Create Encased](../entries/create-encased.md) |
+| Brass Encased Warped Shaft | `createcasing:brass_encased_warped_shaft` | [Create Encased](../entries/create-encased.md) |
+| Brass Encased Zinc Cogwheel | `createcasing:brass_encased_zinc_cogwheel` | [Create Encased](../entries/create-encased.md) |
+| Brass Encased Zinc Fluid Pipe | `createcasing:brass_encased_zinc_fluid_pipe` | [Create Encased](../entries/create-encased.md) |
+| Brass Encased Zinc Large Cogwheel | `createcasing:brass_encased_zinc_large_cogwheel` | [Create Encased](../entries/create-encased.md) |
+| Brass Encased Zinc Shaft | `createcasing:brass_encased_zinc_shaft` | [Create Encased](../entries/create-encased.md) |
+| Brass Fluid Pipe | `createcasing:brass_fluid_pipe` | [Create Encased](../entries/create-encased.md) |
+| Brass Fluid Tank | `createcasing:brass_fluid_tank` | [Create Encased](../entries/create-encased.md) |
+| Brass Fluid Valve | `createcasing:brass_fluid_valve` | [Create Encased](../entries/create-encased.md) |
+| Brass Frame | `chestwright:brass_frame` | [Chestwright](../entries/chestwright.md) |
+| Brass Gear | `alltheores:brass_gear` | [ATO - All the Ores](../entries/ato.md) |
+| Brass Gearbox | `create_connected:brass_gearbox` | [Create: Connected](../entries/create-connected.md) |
+| Brass Gearbox | `createcasing:brass_gearbox` | [Create Encased](../entries/create-encased.md) |
+| Brass Gearshift | `createcasing:brass_gearshift` | [Create Encased](../entries/create-encased.md) |
+| Brass Glass Fluid Pipe | `createcasing:brass_glass_fluid_pipe` | [Create Encased](../entries/create-encased.md) |
+| Brass Hose Pulley | `createcasing:brass_hose_pulley` | [Create Encased](../entries/create-encased.md) |
+| Brass Ingot | `chestwright:brass_ingot` | [Chestwright](../entries/chestwright.md) |
+| Brass Ingot | `alltheores:brass_ingot` | [ATO - All the Ores](../entries/ato.md) |
+| Brass Item Drain | `createcasing:brass_item_drain` | [Create Encased](../entries/create-encased.md) |
+| Brass Key | `chestwright:brass_key` | [Chestwright](../entries/chestwright.md) |
+| Brass Large Cogwheel | `createcasing:brass_large_cogwheel` | [Create Encased](../entries/create-encased.md) |
+| Brass Mechanical Drill | `createcasing:brass_mechanical_drill` | [Create Encased](../entries/create-encased.md) |
+| Brass Mechanical Harvester | `createcasing:brass_mechanical_harvester` | [Create Encased](../entries/create-encased.md) |
+| Brass Mechanical Plough | `createcasing:brass_mechanical_plough` | [Create Encased](../entries/create-encased.md) |
+| Brass Mechanical Pump | `createcasing:brass_mechanical_pump` | [Create Encased](../entries/create-encased.md) |
+| Brass Mechanical Roller | `createcasing:brass_mechanical_roller` | [Create Encased](../entries/create-encased.md) |
+| Brass Mechanical Saw | `createcasing:brass_mechanical_saw` | [Create Encased](../entries/create-encased.md) |
+| Brass Mixer | `createcasing:brass_mixer` | [Create Encased](../entries/create-encased.md) |
+| Brass Nugget | `alltheores:brass_nugget` | [ATO - All the Ores](../entries/ato.md) |
+| Brass Plate | `alltheores:brass_plate` | [ATO - All the Ores](../entries/ato.md) |
+| Brass Pocket Watch | `chestwright:brass_pocket_watch` | [Chestwright](../entries/chestwright.md) |
+| Brass Portable Fluid Interface | `createcasing:brass_portable_fluid_interface` | [Create Encased](../entries/create-encased.md) |
+| Brass Portable Storage Interface | `createcasing:brass_portable_storage_interface` | [Create Encased](../entries/create-encased.md) |
+| Brass Press | `createcasing:brass_press` | [Create Encased](../entries/create-encased.md) |
+| Brass Rod | `createaddition:brass_rod` | [Create Crafts & Additions](../entries/createaddition.md) |
+| Brass Rod | `alltheores:brass_rod` | [ATO - All the Ores](../entries/ato.md) |
+| Brass Shaft | `createcasing:brass_shaft` | [Create Encased](../entries/create-encased.md) |
+| Brass Smart Fluid Pipe | `createcasing:brass_smart_fluid_pipe` | [Create Encased](../entries/create-encased.md) |
+| Brass Spout | `createcasing:brass_spout` | [Create Encased](../entries/create-encased.md) |
+| Brass Steam Engine | `createcasing:brass_steam_engine` | [Create Encased](../entries/create-encased.md) |
+| Brass Steam Whistle | `createcasing:brass_steam_whistle` | [Create Encased](../entries/create-encased.md) |
+| Brass Valve Handle | `createcasing:brass_valve_handle` | [Create Encased](../entries/create-encased.md) |
+| Brass Vertical Gearbox | `createcasing:vertical_brass_gearbox` | [Create Encased](../entries/create-encased.md) |
+| Breaker Module | `modularrouters:breaker_module` | [Modular Routers](../entries/modular-routers.md) |
 | Bricks | `modern_industrialization:fire_clay_brick`, `modern_industrialization:fire_clay_bricks`, `modern_industrialization:bronze_plated_bricks` | [Modern Industrialization](../entries/modern-industrialization.md) |
+| Bridge Builder | `stevescarts:module_bridge_builder` | [StevesCarts2](../entries/creeperhost-presents-steves-carts.md) |
+| Broad Axe Head | `hephaestus_tools:broad_axe_head` | [Hephaestus Tools](../entries/hephaestus-tools.md) |
+| Broad Axe Head Cast | `hephaestus_tools:broad_axe_head_cast` | [Hephaestus Tools](../entries/hephaestus-tools.md) |
+| Bromine | `chemlib:bromine` | [ChemLib](../entries/chemlib.md) |
+| Bromine Bucket | `chemlib:bromine_bucket` | [ChemLib](../entries/chemlib.md) |
 | Bronze | `modern_industrialization:bronze_drill` | [Modern Industrialization](../entries/modern-industrialization.md) |
+| Bronze Block | `alltheores:bronze_block` | [ATO - All the Ores](../entries/ato.md) |
+| Bronze Dust | `alltheores:bronze_dust` | [ATO - All the Ores](../entries/ato.md) |
+| Bronze Gear | `alltheores:bronze_gear` | [ATO - All the Ores](../entries/ato.md) |
+| Bronze Ingot | `alltheores:bronze_ingot` | [ATO - All the Ores](../entries/ato.md) |
+| Bronze Nugget | `alltheores:bronze_nugget` | [ATO - All the Ores](../entries/ato.md) |
+| Bronze Plate | `alltheores:bronze_plate` | [ATO - All the Ores](../entries/ato.md) |
+| Bronze Rod | `alltheores:bronze_rod` | [ATO - All the Ores](../entries/ato.md) |
 | Bronze, Steel Boiler | `modern_industrialization:{bronze,steel}_boiler` | [Modern Industrialization](../entries/modern-industrialization.md) |
+| Brown Cement | `createdieselgenerators:brown_cement` | [Create: Diesel Generators](../entries/create-diesel-generators.md) |
+| Brown Cement Bucket | `createdieselgenerators:brown_cement_bucket` | [Create: Diesel Generators](../entries/create-diesel-generators.md) |
+| Brown Concrete Encased Fluid Pipe | `createdieselgenerators:brown_concrete_encased_fluid_pipe` | [Create: Diesel Generators](../entries/create-diesel-generators.md) |
+| Brown Dye | `create_dragons_plus:brown_dye` | [Create: Dragons Plus](../entries/create-dragons-plus.md) |
+| Brown Dye Bucket | `create_dragons_plus:brown_dye_bucket` | [Create: Dragons Plus](../entries/create-dragons-plus.md) |
+| Brown Elevator | `elevatorid:elevator_brown` | [ElevatorMod](../entries/openblocks-elevator.md) |
+| Brown Fan Dyeing Catalyst | `create_connected:brown_fan_dyeing_catalyst` | [Create: Connected](../entries/create-connected.md) |
+| Bubble Current Elevator | `ars_elemental:water_upstream` | [Ars Elemental](../entries/ars-elemental.md) |
+| Bucket o' Blood | `create_wizardry:blood_bucket` | [Create: Wizardry](../entries/create-wizardry.md) |
+| Bucket o' Enchanting | `create_enchantment_industry:experience_bucket` | [Create: Enchantment Industry](../entries/create-enchantment-industry.md) |
+| Bucket of Biofuel | `createaddition:bioethanol_bucket` | [Create Crafts & Additions](../entries/createaddition.md) |
+| Bucket of Experience | `sophisticatedcore:xp_bucket` | [Sophisticated Core](../entries/sophisticated-core.md) |
+| Bucket of Mana | `create_wizardry:mana_bucket` | [Create: Wizardry](../entries/create-wizardry.md) |
+| Bucket of Molten Aluminum | `alltheores:molten_aluminum_bucket` | [ATO - All the Ores](../entries/ato.md) |
+| Bucket of Molten Brass | `alltheores:molten_brass_bucket` | [ATO - All the Ores](../entries/ato.md) |
+| Bucket of Molten Bronze | `alltheores:molten_bronze_bucket` | [ATO - All the Ores](../entries/ato.md) |
+| Bucket of Molten Constantan | `alltheores:molten_constantan_bucket` | [ATO - All the Ores](../entries/ato.md) |
+| Bucket of Molten Copper | `alltheores:molten_copper_bucket` | [ATO - All the Ores](../entries/ato.md) |
+| Bucket of Molten Electrum | `alltheores:molten_electrum_bucket` | [ATO - All the Ores](../entries/ato.md) |
+| Bucket of Molten Enderium | `alltheores:molten_enderium_bucket` | [ATO - All the Ores](../entries/ato.md) |
+| Bucket of Molten Gold | `alltheores:molten_gold_bucket` | [ATO - All the Ores](../entries/ato.md) |
+| Bucket of Molten Invar | `alltheores:molten_invar_bucket` | [ATO - All the Ores](../entries/ato.md) |
+| Bucket of Molten Iridium | `alltheores:molten_iridium_bucket` | [ATO - All the Ores](../entries/ato.md) |
+| Bucket of Molten Iron | `alltheores:molten_iron_bucket` | [ATO - All the Ores](../entries/ato.md) |
+| Bucket of Molten Lead | `alltheores:molten_lead_bucket` | [ATO - All the Ores](../entries/ato.md) |
+| Bucket of Molten Lumium | `alltheores:molten_lumium_bucket` | [ATO - All the Ores](../entries/ato.md) |
+| Bucket of Molten Netherite | `alltheores:molten_netherite_bucket` | [ATO - All the Ores](../entries/ato.md) |
+| Bucket of Molten Nickel | `alltheores:molten_nickel_bucket` | [ATO - All the Ores](../entries/ato.md) |
+| Bucket of Molten Osmium | `alltheores:molten_osmium_bucket` | [ATO - All the Ores](../entries/ato.md) |
+| Bucket of Molten Platinum | `alltheores:molten_platinum_bucket` | [ATO - All the Ores](../entries/ato.md) |
+| Bucket of Molten Signalum | `alltheores:molten_signalum_bucket` | [ATO - All the Ores](../entries/ato.md) |
+| Bucket of Molten Silver | `alltheores:molten_silver_bucket` | [ATO - All the Ores](../entries/ato.md) |
+| Bucket of Molten Steel | `alltheores:molten_steel_bucket` | [ATO - All the Ores](../entries/ato.md) |
+| Bucket of Molten Tin | `alltheores:molten_tin_bucket` | [ATO - All the Ores](../entries/ato.md) |
+| Bucket of Molten Uranium | `alltheores:molten_uranium_bucket` | [ATO - All the Ores](../entries/ato.md) |
+| Bucket of Molten Zinc | `alltheores:molten_zinc_bucket` | [ATO - All the Ores](../entries/ato.md) |
+| Bucket of Seed Oil | `createaddition:seed_oil_bucket` | [Create Crafts & Additions](../entries/createaddition.md) |
+| Bucket o' Liquid Lightning | `create_wizardry:lightning_bucket` | [Create: Wizardry](../entries/create-wizardry.md) |
 | Buckets | `modern_industrialization:*_bucket` | [Modern Industrialization](../entries/modern-industrialization.md) |
+| Bulk Fermenter | `createdieselgenerators:bulk_fermenter` | [Create: Diesel Generators](../entries/create-diesel-generators.md) |
+| Bulk Item Filter | `modularrouters:bulk_item_filter` | [Modular Routers](../entries/modular-routers.md) |
+| Burner | `createdieselgenerators:burner` | [Create: Diesel Generators](../entries/create-diesel-generators.md) |
+| Burning Easter Egg | `stevescarts:component_burning_easter_egg` | [StevesCarts2](../entries/creeperhost-presents-steves-carts.md) |
+| Butane | `chemlib:butane` | [ChemLib](../entries/chemlib.md) |
+| Butane Gas Bucket | `chemlib:butane_bucket` | [ChemLib](../entries/chemlib.md) |
+| Cadmium | `chemlib:cadmium` | [ChemLib](../entries/chemlib.md) |
+| Cadmium Block | `chemlib:cadmium_metal_block` | [ChemLib](../entries/chemlib.md) |
+| Cadmium Carbonate | `chemlib:cadmium_carbonate` | [ChemLib](../entries/chemlib.md) |
+| Cadmium Carbonate Dust | `chemlib:cadmium_carbonate_dust` | [ChemLib](../entries/chemlib.md) |
 | Cadmium Control Rod | `modern_industrialization:cadmium_control_rod` | [Modern Industrialization](../entries/modern-industrialization.md) |
+| Cadmium Dust | `chemlib:cadmium_dust` | [ChemLib](../entries/chemlib.md) |
+| Cadmium Hydroxide | `chemlib:cadmium_hydroxide` | [ChemLib](../entries/chemlib.md) |
+| Cadmium Hydroxide Dust | `chemlib:cadmium_hydroxide_dust` | [ChemLib](../entries/chemlib.md) |
+| Cadmium Ingot | `chemlib:cadmium_ingot` | [ChemLib](../entries/chemlib.md) |
+| Cadmium Nitrate | `chemlib:cadmium_nitrate` | [ChemLib](../entries/chemlib.md) |
+| Cadmium Nitrate Dust | `chemlib:cadmium_nitrate_dust` | [ChemLib](../entries/chemlib.md) |
+| Cadmium Nugget | `chemlib:cadmium_nugget` | [ChemLib](../entries/chemlib.md) |
+| Cadmium Plate | `chemlib:cadmium_plate` | [ChemLib](../entries/chemlib.md) |
+| Cadmium Sulfate | `chemlib:cadmium_sulfate` | [ChemLib](../entries/chemlib.md) |
+| Cadmium Sulfate Dust | `chemlib:cadmium_sulfate_dust` | [ChemLib](../entries/chemlib.md) |
+| Cadmium Sulfide | `chemlib:cadmium_sulfide` | [ChemLib](../entries/chemlib.md) |
+| Cadmium Sulfide Dust | `chemlib:cadmium_sulfide_dust` | [ChemLib](../entries/chemlib.md) |
+| Caffeine | `chemlib:caffeine` | [ChemLib](../entries/chemlib.md) |
+| Caffeine Dust | `chemlib:caffeine_dust` | [ChemLib](../entries/chemlib.md) |
+| Cage | `stevescarts:module_cage` | [StevesCarts2](../entries/creeperhost-presents-steves-carts.md) |
+| Cake Base | `createaddition:cake_base` | [Create Crafts & Additions](../entries/createaddition.md) |
+| Cake Base o' Enchanting | `create_enchantment_industry:experience_cake_base` | [Create: Enchantment Industry](../entries/create-enchantment-industry.md) |
+| Cake o' Enchanting | `create_enchantment_industry:experience_cake` | [Create: Enchantment Industry](../entries/create-enchantment-industry.md) |
+| Cake Server | `stevescarts:module_cake_server` | [StevesCarts2](../entries/creeperhost-presents-steves-carts.md) |
+| Cake Slice o' Enchanting | `create_enchantment_industry:experience_cake_slice` | [Create: Enchantment Industry](../entries/create-enchantment-industry.md) |
 | Calamitous Core | `armageddon_mod:calamitous_core` | [Armageddon](../entries/armageddon.md) |
+| Calcium | `chemlib:calcium` | [ChemLib](../entries/chemlib.md) |
+| Calcium Block | `chemlib:calcium_metal_block` | [ChemLib](../entries/chemlib.md) |
+| Calcium Carbide Dust | `mekanism_utilities:calcium_carbide_dust` | [Mekanism:Utilities](../entries/mekanism-utilities.md) |
+| Calcium Carbonate | `chemlib:calcium_carbonate` | [ChemLib](../entries/chemlib.md) |
+| Calcium Carbonate Dust | `chemlib:calcium_carbonate_dust` | [ChemLib](../entries/chemlib.md) |
+| Calcium Chloride | `chemlib:calcium_chloride` | [ChemLib](../entries/chemlib.md) |
+| Calcium Chloride Dust | `chemlib:calcium_chloride_dust` | [ChemLib](../entries/chemlib.md) |
+| Calcium Dust | `chemlib:calcium_dust` | [ChemLib](../entries/chemlib.md) |
+| Calcium Hydroxide | `chemlib:calcium_hydroxide` | [ChemLib](../entries/chemlib.md) |
+| Calcium Hydroxide Dust | `chemlib:calcium_hydroxide_dust` | [ChemLib](../entries/chemlib.md) |
+| Calcium Hydroxide Dust | `mekanism_utilities:calcium_hydroxide_dust` | [Mekanism:Utilities](../entries/mekanism-utilities.md) |
+| Calcium Ingot | `chemlib:calcium_ingot` | [ChemLib](../entries/chemlib.md) |
+| Calcium Nitrate | `chemlib:calcium_nitrate` | [ChemLib](../entries/chemlib.md) |
+| Calcium Nitrate Dust | `chemlib:calcium_nitrate_dust` | [ChemLib](../entries/chemlib.md) |
+| Calcium Nugget | `chemlib:calcium_nugget` | [ChemLib](../entries/chemlib.md) |
+| Calcium Oxide | `chemlib:calcium_oxide` | [ChemLib](../entries/chemlib.md) |
+| Calcium Oxide Dust | `chemlib:calcium_oxide_dust` | [ChemLib](../entries/chemlib.md) |
+| Calcium Plate | `chemlib:calcium_plate` | [ChemLib](../entries/chemlib.md) |
+| Calcium Rich Powder | `create_aquatic_ambitions:calcium_rich_powder` | [Create: Aquatic Ambitions](../entries/create-aquatic-ambitions.md) |
+| Calcium Sulfate | `chemlib:calcium_sulfate` | [ChemLib](../entries/chemlib.md) |
+| Calcium Sulfate Dust | `chemlib:calcium_sulfate_dust` | [ChemLib](../entries/chemlib.md) |
+| Calcium Sulfide | `chemlib:calcium_sulfide` | [ChemLib](../entries/chemlib.md) |
+| Californium | `chemlib:californium` | [ChemLib](../entries/chemlib.md) |
+| Camouflage Upgrade | `modularrouters:camouflage_upgrade` | [Modular Routers](../entries/modular-routers.md) |
+| Canister | `createdieselgenerators:canister` | [Create: Diesel Generators](../entries/create-diesel-generators.md) |
+| Capacitor | `createaddition:capacitor` | [Create Crafts & Additions](../entries/createaddition.md) |
+| Carbon | `chemlib:carbon` | [ChemLib](../entries/chemlib.md) |
+| Carbonate | `chemlib:carbonate` | [ChemLib](../entries/chemlib.md) |
+| Carbonate Dust | `chemlib:carbonate_dust` | [ChemLib](../entries/chemlib.md) |
+| Carbon Dioxide | `chemlib:carbon_dioxide` | [ChemLib](../entries/chemlib.md) |
+| Carbon Dioxide Gas Bucket | `chemlib:carbon_dioxide_bucket` | [ChemLib](../entries/chemlib.md) |
+| Carbon Disulfide | `chemlib:carbon_disulfide` | [ChemLib](../entries/chemlib.md) |
+| Carbon Disulfide Bucket | `chemlib:carbon_disulfide_bucket` | [ChemLib](../entries/chemlib.md) |
+| Carbon Dust | `chemlib:carbon_dust` | [ChemLib](../entries/chemlib.md) |
 | Carbon Large Plate | `modern_industrialization:carbon_large_plate` | [Modern Industrialization](../entries/modern-industrialization.md) |
+| Carbon Monoxide | `mekanism_utilities:carbon_monoxide` | [Mekanism:Utilities](../entries/mekanism-utilities.md) |
+| Carbon Monoxide | `chemlib:carbon_monoxide` | [ChemLib](../entries/chemlib.md) |
+| Carbon Monoxide Gas Bucket | `chemlib:carbon_monoxide_bucket` | [ChemLib](../entries/chemlib.md) |
+| Cargo Manager | `stevescarts:blockcargomanager` | [StevesCarts2](../entries/creeperhost-presents-steves-carts.md) |
+| Carminite | `twilight_spellbooks:carminite` | [Spellbooks Of Twilight: Iron's Spells x The Twilight Forest Addon](../entries/spellbooks-of-twilight-irons-spells-x-the-twilight.md) |
+| Carminite Solution | `create_shimmer:carminite_solution` | [Create: Shimmer](../entries/create-shimmer.md) |
+| Carminite Solution Bucket | `create_shimmer:carminite_solution_bucket` | [Create: Shimmer](../entries/create-shimmer.md) |
+| Cart Assembler | `stevescarts:blockcartassembler` | [StevesCarts2](../entries/creeperhost-presents-steves-carts.md) |
+| Cartridge Primer | `tacz_c:primer` | [Timeless and Classics Zero: Creatified](../entries/create-timeless-and-classics-zero-tacz-port.md) |
+| Cartridge Primer Anvils | `tacz_c:primer_anvils` | [Timeless and Classics Zero: Creatified](../entries/create-timeless-and-classics-zero-tacz-port.md) |
+| Caster's Scone | `create_wizardry:casters_scone` | [Create: Wizardry](../entries/create-wizardry.md) |
+| Casting Crystal | `ars_arcane_matrix:casting_crystal` | [Ars Arcane Matrix](../entries/ars-arcane-matrix.md) |
+| Casting Machine Upgrade Component | `ars_arcane_matrix:casting_machine_upgrade_component` | [Ars Arcane Matrix](../entries/ars-arcane-matrix.md) |
+| Castle Door | `create_shimmer:castle_door` | [Create: Shimmer](../entries/create-shimmer.md) |
+| Celestial Enchanting Table | `celestial_enchantments:celestial_enchanting_table` | [Celestial Enchantments](../entries/celestial-enchantments.md) |
+| Cellulose | `chemlib:cellulose` | [ChemLib](../entries/chemlib.md) |
+| Cellulose Dust | `chemlib:cellulose_dust` | [ChemLib](../entries/chemlib.md) |
+| Centennial Trophy | `lootr:trophy` | [Lootr](../entries/lootr.md) |
+| Centrifugal Clutch | `create_connected:centrifugal_clutch` | [Create: Connected](../entries/create-connected.md) |
 | Centrifuge | `modern_industrialization:centrifuge` | [Modern Industrialization](../entries/modern-industrialization.md) |
+| Cerium | `chemlib:cerium` | [ChemLib](../entries/chemlib.md) |
+| Cerium Block | `chemlib:cerium_metal_block` | [ChemLib](../entries/chemlib.md) |
+| Cerium Dust | `chemlib:cerium_dust` | [ChemLib](../entries/chemlib.md) |
+| Cerium Ingot | `chemlib:cerium_ingot` | [ChemLib](../entries/chemlib.md) |
+| Cerium Nugget | `chemlib:cerium_nugget` | [ChemLib](../entries/chemlib.md) |
+| Cerium Plate | `chemlib:cerium_plate` | [ChemLib](../entries/chemlib.md) |
+| Certus Quartz Clump | `mekanism_utilities:certus_quartz_clump` | [Mekanism:Utilities](../entries/mekanism-utilities.md) |
+| Certus Quartz Crystal | `mekanism_utilities:certus_quartz_crystal` | [Mekanism:Utilities](../entries/mekanism-utilities.md) |
+| Certus Quartz Ore | `mekanism_utilities:certus_quartz_ore` | [Mekanism:Utilities](../entries/mekanism-utilities.md) |
+| Certus Quartz Shard | `mekanism_utilities:certus_quartz_shard` | [Mekanism:Utilities](../entries/mekanism-utilities.md) |
+| Cesium | `chemlib:cesium` | [ChemLib](../entries/chemlib.md) |
+| Cesium Block | `chemlib:cesium_metal_block` | [ChemLib](../entries/chemlib.md) |
+| Cesium Carbonate | `chemlib:cesium_carbonate` | [ChemLib](../entries/chemlib.md) |
+| Cesium Carbonate Dust | `chemlib:cesium_carbonate_dust` | [ChemLib](../entries/chemlib.md) |
+| Cesium Chloride | `chemlib:cesium_chloride` | [ChemLib](../entries/chemlib.md) |
+| Cesium Chloride Dust | `chemlib:cesium_chloride_dust` | [ChemLib](../entries/chemlib.md) |
+| Cesium Dust | `chemlib:cesium_dust` | [ChemLib](../entries/chemlib.md) |
+| Cesium Hydroxide | `chemlib:cesium_hydroxide` | [ChemLib](../entries/chemlib.md) |
+| Cesium Hydroxide Dust | `chemlib:cesium_hydroxide_dust` | [ChemLib](../entries/chemlib.md) |
+| Cesium Ingot | `chemlib:cesium_ingot` | [ChemLib](../entries/chemlib.md) |
+| Cesium Nitrate | `chemlib:cesium_nitrate` | [ChemLib](../entries/chemlib.md) |
+| Cesium Nitrate Dust | `chemlib:cesium_nitrate_dust` | [ChemLib](../entries/chemlib.md) |
+| Cesium Nugget | `chemlib:cesium_nugget` | [ChemLib](../entries/chemlib.md) |
+| Cesium Plate | `chemlib:cesium_plate` | [ChemLib](../entries/chemlib.md) |
+| Cesium Sulfate | `chemlib:cesium_sulfate` | [ChemLib](../entries/chemlib.md) |
+| Cesium Sulfate Dust | `chemlib:cesium_sulfate_dust` | [ChemLib](../entries/chemlib.md) |
+| Chaining Prism Lens | `ars_elemental:chaining_prism_lens` | [Ars Elemental](../entries/ars-elemental.md) |
+| Chalk Tag | `chestwright:chalk_tag` | [Chestwright](../entries/chestwright.md) |
+| Chamber Frame | `rep_ae2_bridge:chamber_frame` | [Replication AE2 Bridge](../entries/replication-ae2-bridge.md) |
+| Channeler | `create_wizardry:channeler` | [Create: Wizardry](../entries/create-wizardry.md) |
+| Charcoal Briquettes | `create_blaze_burner_fuels:charcoal_briquettes` | [Create: Blaze Burner Fuels](../entries/create-blaze-burner-fuels.md) |
+| Charged Kinetic Battery | `create_connected:charged_kinetic_battery` | [Create: Connected](../entries/create-connected.md) |
+| Charm of Shimmer Base | `create_shimmer:charm_of_shimmer_base` | [Create: Shimmer](../entries/create-shimmer.md) |
+| Charm of Shimmer I | `create_shimmer:charm_of_shimmer_1` | [Create: Shimmer](../entries/create-shimmer.md) |
+| Charm of Shimmer II | `create_shimmer:charm_of_shimmer_2` | [Create: Shimmer](../entries/create-shimmer.md) |
+| Chemical Cutter | `mekanism_utilities:chemical_cutter` | [Mekanism:Utilities](../entries/mekanism-utilities.md) |
+| Chemical Module Mk1 | `mekanisticrouters:chemical_module_mk1` | [Mekanistic Routers](../entries/mekanistic-routers.md) |
+| Chemical Module Mk2 | `mekanisticrouters:chemical_module_mk2` | [Mekanistic Routers](../entries/mekanistic-routers.md) |
+| Chemical Ratio Splitter | `mekanism_utilities:chemical_ratio_splitter` | [Mekanism:Utilities](../entries/mekanism-utilities.md) |
 | Chemical Reactor | `modern_industrialization:chemical_reactor` | [Modern Industrialization](../entries/modern-industrialization.md) |
+| Chemical Refill Module | `mekanisticrouters:chemical_refill_module` | [Mekanistic Routers](../entries/mekanistic-routers.md) |
+| Chemical Replicator | `mekmm:chemical_replicator` | [Mekanism:More Machine](../entries/mekanism-more-machine.md) |
+| Chemical Sprayer | `createdieselgenerators:chemical_sprayer` | [Create: Diesel Generators](../entries/create-diesel-generators.md) |
+| Chemical Sprayer Projectile | `createdieselgenerators:chemical_sprayer_projectile` | [Create: Diesel Generators](../entries/create-diesel-generators.md) |
+| Chemical Sprayer With Lighter | `createdieselgenerators:chemical_sprayer_lighter` | [Create: Diesel Generators](../entries/create-diesel-generators.md) |
+| Chemical Transfer Upgrade | `mekanisticrouters:chemical_upgrade` | [Mekanistic Routers](../entries/mekanistic-routers.md) |
+| Chemical Turret | `createdieselgenerators:chemical_turret` | [Create: Diesel Generators](../entries/create-diesel-generators.md) |
+| Cherry Cogwheel | `createcasing:cherry_cogwheel` | [Create Encased](../entries/create-encased.md) |
+| Cherry Drawer (1x1) | `functionalstorage:cherry_1` | [Functional Storage](../entries/functional-storage.md) |
+| Cherry Drawer (1x2) | `functionalstorage:cherry_2` | [Functional Storage](../entries/functional-storage.md) |
+| Cherry Drawer (2x2) | `functionalstorage:cherry_4` | [Functional Storage](../entries/functional-storage.md) |
+| Cherry Large Cogwheel | `createcasing:cherry_large_cogwheel` | [Create Encased](../entries/create-encased.md) |
+| Cherry Shaft | `createcasing:cherry_shaft` | [Create Encased](../entries/create-encased.md) |
+| Cherry Storage Connector | `sophisticatedstorage:cherry_storage_connector` | [Sophisticated Storage](../entries/sophisticated-storage.md) |
+| Chest | `sophisticatedstorage:chest` | [Sophisticated Storage](../entries/sophisticated-storage.md) |
+| Chest Link | `grimstorage:chest_link` | [Grim Storage Industries](../entries/grim-storage-industries.md) |
+| Chest Lock | `stevescarts:component_chest_lock` | [StevesCarts2](../entries/creeperhost-presents-steves-carts.md) |
+| Chest Pane | `stevescarts:component_chest_pane` | [StevesCarts2](../entries/creeperhost-presents-steves-carts.md) |
+| Chestwright Core | `chestwright:storage_core` | [Chestwright](../entries/chestwright.md) |
+| Chipped: Alchemy Bench Upgrade | `sophisticatedbackpacks:chipped/alchemy_bench_upgrade` | [Sophisticated Backpacks](../entries/sophisticated-backpacks.md) |
+| Chipped: Alchemy Bench Upgrade | `sophisticatedstorage:chipped/alchemy_bench_upgrade` | [Sophisticated Storage](../entries/sophisticated-storage.md) |
+| Chipped: Botanist's Workbench Upgrade | `sophisticatedbackpacks:chipped/botanist_workbench_upgrade` | [Sophisticated Backpacks](../entries/sophisticated-backpacks.md) |
+| Chipped: Botanist's Workbench Upgrade | `sophisticatedstorage:chipped/botanist_workbench_upgrade` | [Sophisticated Storage](../entries/sophisticated-storage.md) |
+| Chipped: Carpenters Workbench Upgrade | `sophisticatedstorage:chipped/carpenters_table_upgrade` | [Sophisticated Storage](../entries/sophisticated-storage.md) |
+| Chipped: Carpenters Workbench Upgrade | `sophisticatedbackpacks:chipped/carpenters_table_upgrade` | [Sophisticated Backpacks](../entries/sophisticated-backpacks.md) |
+| Chipped: Glassblower Upgrade | `sophisticatedbackpacks:chipped/glassblower_upgrade` | [Sophisticated Backpacks](../entries/sophisticated-backpacks.md) |
+| Chipped: Glassblower Upgrade | `sophisticatedstorage:chipped/glassblower_upgrade` | [Sophisticated Storage](../entries/sophisticated-storage.md) |
+| Chipped: Loom Table Upgrade | `sophisticatedbackpacks:chipped/loom_table_upgrade` | [Sophisticated Backpacks](../entries/sophisticated-backpacks.md) |
+| Chipped: Loom Table Upgrade | `sophisticatedstorage:chipped/loom_table_upgrade` | [Sophisticated Storage](../entries/sophisticated-storage.md) |
+| Chipped: Mason Table Upgrade | `sophisticatedbackpacks:chipped/mason_table_upgrade` | [Sophisticated Backpacks](../entries/sophisticated-backpacks.md) |
+| Chipped: Mason Table Upgrade | `sophisticatedstorage:chipped/mason_table_upgrade` | [Sophisticated Storage](../entries/sophisticated-storage.md) |
+| Chipped: Tinkering Table Upgrade | `sophisticatedstorage:chipped/tinkering_table_upgrade` | [Sophisticated Storage](../entries/sophisticated-storage.md) |
+| Chipped: Tinkering Table Upgrade | `sophisticatedbackpacks:chipped/tinkering_table_upgrade` | [Sophisticated Backpacks](../entries/sophisticated-backpacks.md) |
+| Chip Wood Beam | `createdieselgenerators:chip_wood_beam` | [Create: Diesel Generators](../entries/create-diesel-generators.md) |
+| Chip Wood Block | `createdieselgenerators:chip_wood_block` | [Create: Diesel Generators](../entries/create-diesel-generators.md) |
+| Chip Wood Slab | `createdieselgenerators:chip_wood_slab` | [Create: Diesel Generators](../entries/create-diesel-generators.md) |
+| Chip Wood Stairs | `createdieselgenerators:chip_wood_stairs` | [Create: Diesel Generators](../entries/create-diesel-generators.md) |
+| Chitin | `chemlib:chitin` | [ChemLib](../entries/chemlib.md) |
+| Chitin Dust | `chemlib:chitin_dust` | [ChemLib](../entries/chemlib.md) |
+| Chlorine | `chemlib:chlorine` | [ChemLib](../entries/chemlib.md) |
+| Chlorine Gas Bucket | `chemlib:chlorine_bucket` | [ChemLib](../entries/chemlib.md) |
+| Chloroethylene | `mekanism_utilities:chloroethylene` | [Mekanism:Utilities](../entries/mekanism-utilities.md) |
+| Chocolate Cake | `createaddition:chocolate_cake` | [Create Crafts & Additions](../entries/createaddition.md) |
+| Chocolate Easter Egg | `stevescarts:component_chocolate_easter_egg` | [StevesCarts2](../entries/creeperhost-presents-steves-carts.md) |
+| Chorium Ingot | `createcasing:chorium_ingot` | [Create Encased](../entries/create-encased.md) |
+| Chorium Sheet | `createcasing:chorium_sheet` | [Create Encased](../entries/create-encased.md) |
+| Chromium | `chemlib:chromium` | [ChemLib](../entries/chemlib.md) |
+| Chromium Block | `chemlib:chromium_metal_block` | [ChemLib](../entries/chemlib.md) |
+| Chromium Dust | `chemlib:chromium_dust` | [ChemLib](../entries/chemlib.md) |
+| Chromium Ingot | `chemlib:chromium_ingot` | [ChemLib](../entries/chemlib.md) |
+| Chromium Nugget | `chemlib:chromium_nugget` | [ChemLib](../entries/chemlib.md) |
+| Chromium Oxide | `chemlib:chromium_oxide` | [ChemLib](../entries/chemlib.md) |
+| Chromium Oxide Dust | `chemlib:chromium_oxide_dust` | [ChemLib](../entries/chemlib.md) |
+| Chromium Plate | `chemlib:chromium_plate` | [ChemLib](../entries/chemlib.md) |
 | Chronon and enderic laser hatches | `modern_industrialization:chronon_input_hatch`, `modern_industrialization:enderic_laser_hatch` | [Modern Industrialization](../entries/modern-industrialization.md) |
+| Chunk Loader | `stevescarts:module_chunk_loader` | [StevesCarts2](../entries/creeperhost-presents-steves-carts.md) |
+| Cika Crafting Table | `visualworkbench:biomeswevegone/cika_crafting_table` | [Visual Workbench](../entries/visual-workbench.md) |
+| Cincinnasite Dust | `createmetalwork:cincinnasite_dust` | [Create: Metalwork](../entries/create-metalwork.md) |
+| Cinder Hearth | `farmers_spell:cinderous_stove` | [Farmer's Spell 'n Spell Book](../entries/farmers-spell.md) |
+| Cinnabar | `alltheores:cinnabar` | [ATO - All the Ores](../entries/ato.md) |
+| Cinnabar Block | `alltheores:cinnabar_block` | [ATO - All the Ores](../entries/ato.md) |
+| Cinnabar Dust | `alltheores:cinnabar_dust` | [ATO - All the Ores](../entries/ato.md) |
+| Cinnabar Ore | `alltheores:cinnabar_ore` | [ATO - All the Ores](../entries/ato.md) |
+| Clamp Band | `hephaestus_tools:tool_binding` | [Hephaestus Tools](../entries/hephaestus-tools.md) |
+| Clamp Band Cast | `hephaestus_tools:tool_binding_cast` | [Hephaestus Tools](../entries/hephaestus-tools.md) |
+| Classic Blaze Enchanter | `create_enchantment_industry:classic_blaze_enchanter` | [Create: Enchantment Industry](../entries/create-enchantment-industry.md) |
+| Clean Aluminum Slurry | `alltheores:clean_aluminum` | [ATO - All the Ores](../entries/ato.md) |
+| Clean Amethyst Slurry | `mekanism_utilities:clean_amethyst_slurry` | [Mekanism:Utilities](../entries/mekanism-utilities.md) |
+| Clean Certus Quartz Slurry | `mekanism_utilities:clean_certus_quartz_slurry` | [Mekanism:Utilities](../entries/mekanism-utilities.md) |
+| Clean Coal Slurry | `mekanism_utilities:clean_coal_slurry` | [Mekanism:Utilities](../entries/mekanism-utilities.md) |
+| Clean Copper Slurry | `alltheores:clean_copper` | [ATO - All the Ores](../entries/ato.md) |
+| Clean Diamond Slurry | `mekanism_utilities:clean_diamond_slurry` | [Mekanism:Utilities](../entries/mekanism-utilities.md) |
+| Clean Emerald Slurry | `mekanism_utilities:clean_emerald_slurry` | [Mekanism:Utilities](../entries/mekanism-utilities.md) |
+| Clean Entro Slurry | `mekanism_utilities:clean_entro_slurry` | [Mekanism:Utilities](../entries/mekanism-utilities.md) |
+| Clean Fluorite Slurry | `mekanism_utilities:clean_fluorite_slurry` | [Mekanism:Utilities](../entries/mekanism-utilities.md) |
+| Clean Gold Slurry | `alltheores:clean_gold` | [ATO - All the Ores](../entries/ato.md) |
+| Cleaning Core | `stevescarts:component_cleaning_core` | [StevesCarts2](../entries/creeperhost-presents-steves-carts.md) |
+| Cleaning Fan | `stevescarts:component_cleaning_fan` | [StevesCarts2](../entries/creeperhost-presents-steves-carts.md) |
+| Cleaning Machine | `stevescarts:module_cleaning_machine` | [StevesCarts2](../entries/creeperhost-presents-steves-carts.md) |
+| Cleaning Tube | `stevescarts:component_cleaning_tube` | [StevesCarts2](../entries/creeperhost-presents-steves-carts.md) |
+| Clean Iridium Slurry | `alltheores:clean_iridium` | [ATO - All the Ores](../entries/ato.md) |
+| Clean Iron Slurry | `alltheores:clean_iron` | [ATO - All the Ores](../entries/ato.md) |
+| Clean Lapis Lazuli Slurry | `mekanism_utilities:clean_lapis_lazuli_slurry` | [Mekanism:Utilities](../entries/mekanism-utilities.md) |
+| Clean Lead Slurry | `alltheores:clean_lead` | [ATO - All the Ores](../entries/ato.md) |
+| Clean Naquadah Slurry | `mekanism_extras:clean_naquadah` | [Mekanism Extras](../entries/mekanism-extras.md) |
+| Clean Netherite Slurry | `mekanism_utilities:clean_netherite_slurry` | [Mekanism:Utilities](../entries/mekanism-utilities.md) |
+| Clean Nickel Slurry | `alltheores:clean_nickel` | [ATO - All the Ores](../entries/ato.md) |
+| Clean Osmium Slurry | `alltheores:clean_osmium` | [ATO - All the Ores](../entries/ato.md) |
+| Clean Overload Slurry | `mekanism_utilities:clean_overload_slurry` | [Mekanism:Utilities](../entries/mekanism-utilities.md) |
+| Clean Platinum Slurry | `alltheores:clean_platinum` | [ATO - All the Ores](../entries/ato.md) |
+| Clean Quartz Slurry | `mekanism_utilities:clean_quartz_slurry` | [Mekanism:Utilities](../entries/mekanism-utilities.md) |
+| Clean Redstone Slurry | `mekanism_utilities:clean_redstone_slurry` | [Mekanism:Utilities](../entries/mekanism-utilities.md) |
+| Clean Silicon Slurry | `mekanism_utilities:clean_silicon_slurry` | [Mekanism:Utilities](../entries/mekanism-utilities.md) |
+| Clean Silver Slurry | `alltheores:clean_silver` | [ATO - All the Ores](../entries/ato.md) |
+| Clean Silver Slurry | `mekmm:clean_silver` | [Mekanism:More Machine](../entries/mekanism-more-machine.md) |
+| Clean Tin Slurry | `alltheores:clean_tin` | [ATO - All the Ores](../entries/ato.md) |
+| Clean Uranium Slurry | `alltheores:clean_uranium` | [ATO - All the Ores](../entries/ato.md) |
+| Clean Zinc Slurry | `alltheores:clean_zinc` | [ATO - All the Ores](../entries/ato.md) |
+| Clear Glass | `hephaestus:clear_glass` | [Hephaestus Forge](../entries/hephaestus-forge.md) |
+| Clear Stained Glass | `hephaestus:clear_stained_glass` | [Hephaestus Forge](../entries/hephaestus-forge.md) |
+| CNC Lathe | `mekmm:cnc_lathe` | [Mekanism:More Machine](../entries/mekanism-more-machine.md) |
+| CNC Rolling Mill | `mekmm:cnc_rolling_mill` | [Mekanism:More Machine](../entries/mekanism-more-machine.md) |
+| CNC Stamper | `mekmm:cnc_stamper` | [Mekanism:More Machine](../entries/mekanism-more-machine.md) |
+| Coal Briquettes | `create_blaze_burner_fuels:coal_briquettes` | [Create: Blaze Burner Fuels](../entries/create-blaze-burner-fuels.md) |
+| Coal Clump | `mekanism_utilities:coal_clump` | [Mekanism:Utilities](../entries/mekanism-utilities.md) |
+| Coal Coke | `create_blaze_burner_fuels:coal_coke` | [Create: Blaze Burner Fuels](../entries/create-blaze-burner-fuels.md) |
+| Coal Crystal | `mekanism_utilities:coal_crystal` | [Mekanism:Utilities](../entries/mekanism-utilities.md) |
+| Coal Engine | `stevescarts:module_coal_engine` | [StevesCarts2](../entries/creeperhost-presents-steves-carts.md) |
+| Coal Shard | `mekanism_utilities:coal_shard` | [Mekanism:Utilities](../entries/mekanism-utilities.md) |
+| Cobalt | `chemlib:cobalt` | [ChemLib](../entries/chemlib.md) |
+| Cobalt Aluminate | `chemlib:cobalt_aluminate` | [ChemLib](../entries/chemlib.md) |
+| Cobalt Aluminate Dust | `chemlib:cobalt_aluminate_dust` | [ChemLib](../entries/chemlib.md) |
+| Cobalt Block | `chemlib:cobalt_metal_block` | [ChemLib](../entries/chemlib.md) |
+| Cobalt Carbonate | `chemlib:cobalt_carbonate` | [ChemLib](../entries/chemlib.md) |
+| Cobalt Carbonate Dust | `chemlib:cobalt_carbonate_dust` | [ChemLib](../entries/chemlib.md) |
+| Cobalt Dust | `chemlib:cobalt_dust` | [ChemLib](../entries/chemlib.md) |
+| Cobalt Ingot | `chemlib:cobalt_ingot` | [ChemLib](../entries/chemlib.md) |
+| Cobalt Ingot | `hephaestus:cobalt_ingot` | [Hephaestus Forge](../entries/hephaestus-forge.md) |
+| Cobalt Nitrate | `chemlib:cobalt_nitrate` | [ChemLib](../entries/chemlib.md) |
+| Cobalt Nitrate Dust | `chemlib:cobalt_nitrate_dust` | [ChemLib](../entries/chemlib.md) |
+| Cobalt Nugget | `hephaestus:cobalt_nugget` | [Hephaestus Forge](../entries/hephaestus-forge.md) |
+| Cobalt Nugget | `chemlib:cobalt_nugget` | [ChemLib](../entries/chemlib.md) |
+| Cobalt Plate | `chemlib:cobalt_plate` | [ChemLib](../entries/chemlib.md) |
+| Cobalt Powder | `hephaestus:cobalt_powder` | [Hephaestus Forge](../entries/hephaestus-forge.md) |
+| Cobalt Sulfate | `chemlib:cobalt_sulfate` | [ChemLib](../entries/chemlib.md) |
+| Cobalt Sulfate Dust | `chemlib:cobalt_sulfate_dust` | [ChemLib](../entries/chemlib.md) |
+| Cobblestone Supplier | `mekanism_utilities:cobblestone_supplier` | [Mekanism:Utilities](../entries/mekanism-utilities.md) |
 | Coils | `modern_industrialization:{cupronickel,kanthal,superconductor}_coil` | [Modern Industrialization](../entries/modern-industrialization.md) |
+| Coin Cast | `hephaestus:coin_cast` | [Hephaestus Forge](../entries/hephaestus-forge.md) |
 | Coke Oven | `modern_industrialization:coke_oven` | [Modern Industrialization](../entries/modern-industrialization.md) |
+| Collapse QIO Drive | `mekanism_extras:qio_drive_collapse` | [Mekanism Extras](../entries/mekanism-extras.md) |
+| Collector Upgrade | `functionalstorage:collector_upgrade` | [Functional Storage](../entries/functional-storage.md) |
 | Colossal Iron Ingot | `armageddon_mod:colossal_iron_ingot` | [Armageddon](../entries/armageddon.md) |
+| Combiner | `alchemistry:combiner` | [Alchemistry](../entries/alchemistry.md) |
+| Comet Control Circuit | `mekanism_utilities:comet_control_circuit` | [Mekanism:Utilities](../entries/mekanism-utilities.md) |
+| Compact Boiler | `mekanism_utilities:compact_boiler` | [Mekanism:Utilities](../entries/mekanism-utilities.md) |
+| Compact Fission Reactor | `mekanism_utilities:compact_fission_reactor` | [Mekanism:Utilities](../entries/mekanism-utilities.md) |
+| Compact Fusion Reactor | `mekanism_utilities:compact_fusion_reactor` | [Mekanism:Utilities](../entries/mekanism-utilities.md) |
+| Compact Industrial Turbine | `mekanism_utilities:compact_industrial_turbine` | [Mekanism:Utilities](../entries/mekanism-utilities.md) |
+| Compacting Drawer | `functionalstorage:compacting_drawer` | [Functional Storage](../entries/functional-storage.md) |
+| Compacting Upgrade | `sophisticatedstorage:compacting_upgrade` | [Sophisticated Storage](../entries/sophisticated-storage.md) |
+| Compacting Upgrade | `sophisticatedbackpacks:compacting_upgrade` | [Sophisticated Backpacks](../entries/sophisticated-backpacks.md) |
+| Compact Naquadah Reactor | `mekanism_utilities:compact_naquadah_reactor` | [Mekanism:Utilities](../entries/mekanism-utilities.md) |
+| Compactor | `alchemistry:compactor` | [Alchemistry](../entries/alchemistry.md) |
+| Compact Solar Engine | `stevescarts:module_compact_solar_engine` | [StevesCarts2](../entries/creeperhost-presents-steves-carts.md) |
+| Compact Supercritical Phase Shifter | `mekanism_utilities:compact_supercritical_phase_shifter` | [Mekanism:Utilities](../entries/mekanism-utilities.md) |
+| Compact Thermal Evaporation Plant | `mekanism_utilities:compact_thermal_evaporation_plant` | [Mekanism:Utilities](../entries/mekanism-utilities.md) |
+| Composite Alloy | `mekanism_utilities:composite_alloy` | [Mekanism:Utilities](../entries/mekanism-utilities.md) |
+| Compost | `create_blaze_burner_fuels:compost` | [Create: Blaze Burner Fuels](../entries/create-blaze-burner-fuels.md) |
+| Compression Upgrade | `sophisticatedstorage:compression_upgrade` | [Sophisticated Storage](../entries/sophisticated-storage.md) |
 | Compressor | `modern_industrialization:{bronze,steel,electric}_compressor` | [Modern Industrialization](../entries/modern-industrialization.md) |
+| Computer | `logisticsnetworks:computer` | [Logistics Networks](../entries/logistics-network.md) |
+| Condensed Summoning Core | `ars_arcane_matrix:condensed_summoning_catalyst` | [Ars Arcane Matrix](../entries/ars-arcane-matrix.md) |
+| Conduit Cage | `create_aquatic_ambitions:mechanical_conduit` | [Create: Aquatic Ambitions](../entries/create-aquatic-ambitions.md) |
 | Configurable Chest, Configurable Tank | `modern_industrialization:configurable_{chest,tank}` | [Modern Industrialization](../entries/modern-industrialization.md) |
+| Configuration Tool | `functionalstorage:configuration_tool` | [Functional Storage](../entries/functional-storage.md) |
+| Connector | `mekmm:connector` | [Mekanism:More Machine](../entries/mekanism-more-machine.md) |
+| Connector | `xnet:connector` | [XNet](../entries/xnet.md) |
+| Connector Upgrade Kit | `xnet:connector_upgrade` | [XNet](../entries/xnet.md) |
+| Constantan Block | `alltheores:constantan_block` | [ATO - All the Ores](../entries/ato.md) |
+| Constantan Dust | `alltheores:constantan_dust` | [ATO - All the Ores](../entries/ato.md) |
+| Constantan Gear | `alltheores:constantan_gear` | [ATO - All the Ores](../entries/ato.md) |
+| Constantan Ingot | `alltheores:constantan_ingot` | [ATO - All the Ores](../entries/ato.md) |
+| Constantan Nugget | `alltheores:constantan_nugget` | [ATO - All the Ores](../entries/ato.md) |
+| Constantan Plate | `alltheores:constantan_plate` | [ATO - All the Ores](../entries/ato.md) |
+| Constantan Rod | `alltheores:constantan_rod` | [ATO - All the Ores](../entries/ato.md) |
+| Control Chip | `create_connected:control_chip` | [Create: Connected](../entries/create-connected.md) |
+| Controller | `xnet:controller` | [XNet](../entries/xnet.md) |
+| Controller Access Point | `functionalstorage:controller_extension` | [Functional Storage](../entries/functional-storage.md) |
+| Convergent Alloy | `mekanism_utilities:convergent_alloy` | [Mekanism:Utilities](../entries/mekanism-utilities.md) |
+| Conveyor Belt | `belts:belt` | [Simple Belts](../entries/simple-conveyor-belts.md) |
+| Conveyor Item Chute | `belts:chute` | [Simple Belts](../entries/simple-conveyor-belts.md) |
+| Conveyor Support | `belts:conveyor_support` | [Simple Belts](../entries/simple-conveyor-belts.md) |
+| Coolant Exchanger | `create_mek_heat:coolant_exchanger` | [Create Mek Heat](../entries/create-mek-heat.md) |
+| Coolant Port | `create_mek_heat:coolant_port` | [Create Mek Heat](../entries/create-mek-heat.md) |
+| Copernicium | `chemlib:copernicium` | [ChemLib](../entries/chemlib.md) |
+| Copper | `atomicadditions:copper` | [Mekanism: Atomic Additions](../entries/mekanism-atomic-additions.md) |
 | Copper | `modern_industrialization:copper_drill` | [Modern Industrialization](../entries/modern-industrialization.md) |
+| Copper | `chemlib:copper` | [ChemLib](../entries/chemlib.md) |
+| Copper Adjustable Chain Gearshift | `createcasing:copper_adjustable_chain_gearshift` | [Create Encased](../entries/create-encased.md) |
+| Copper Automatic Clutch | `createcasing:copper_automatic_clutch` | [Create Encased](../entries/create-encased.md) |
+| Copper Backpack | `sophisticatedbackpacks:copper_backpack` | [Sophisticated Backpacks](../entries/sophisticated-backpacks.md) |
+| Copper Barrel | `sophisticatedstorage:copper_barrel` | [Sophisticated Storage](../entries/sophisticated-storage.md) |
+| Copper Carbonate | `chemlib:copper_carbonate` | [ChemLib](../entries/chemlib.md) |
+| Copper Carbonate Dust | `chemlib:copper_carbonate_dust` | [ChemLib](../entries/chemlib.md) |
+| Copper Chain Conveyor | `createcasing:copper_chain_conveyor` | [Create Encased](../entries/create-encased.md) |
+| Copper Chemical Cell (256 B) | `grimstorage:chemical_cell_copper` | [Grim Storage Industries](../entries/grim-storage-industries.md) |
+| Copper Chest | `sophisticatedstorage:copper_chest` | [Sophisticated Storage](../entries/sophisticated-storage.md) |
+| Copper Chloride | `chemlib:copper_chloride` | [ChemLib](../entries/chemlib.md) |
+| Copper Clump | `alltheores:copper_clump` | [ATO - All the Ores](../entries/ato.md) |
+| Copper Clutch | `createcasing:copper_clutch` | [Create Encased](../entries/create-encased.md) |
+| Copper Cogwheel | `createcasing:copper_cogwheel` | [Create Encased](../entries/create-encased.md) |
+| Copper Configurable Gearbox | `createcasing:copper_configurable_gearbox` | [Create Encased](../entries/create-encased.md) |
+| Copper Crystal | `alltheores:copper_crystal` | [ATO - All the Ores](../entries/ato.md) |
+| Copper Cup | `tacz_c:copper_cup` | [Timeless and Classics Zero: Creatified](../entries/create-timeless-and-classics-zero-tacz-port.md) |
+| Copper Deployer | `createcasing:copper_deployer` | [Create Encased](../entries/create-encased.md) |
+| Copper Depot | `createcasing:copper_depot` | [Create Encased](../entries/create-encased.md) |
+| Copper Dust | `chemlib:copper_dust` | [ChemLib](../entries/chemlib.md) |
+| Copper Dust | `ars_arcane_matrix:copper_dust` | [Ars Arcane Matrix](../entries/ars-arcane-matrix.md) |
+| Copper Dust | `alltheores:copper_dust` | [ATO - All the Ores](../entries/ato.md) |
+| Copper Encased Acacia Cogwheel | `createcasing:copper_encased_acacia_cogwheel` | [Create Encased](../entries/create-encased.md) |
+| Copper Encased Acacia Large Cogwheel | `createcasing:copper_encased_acacia_large_cogwheel` | [Create Encased](../entries/create-encased.md) |
+| Copper Encased Acacia Shaft | `createcasing:copper_encased_acacia_shaft` | [Create Encased](../entries/create-encased.md) |
+| Copper Encased Andesite Cogwheel | `createcasing:copper_encased_andesite_cogwheel` | [Create Encased](../entries/create-encased.md) |
+| Copper Encased Andesite Fluid Pipe | `createcasing:copper_encased_andesite_fluid_pipe` | [Create Encased](../entries/create-encased.md) |
+| Copper Encased Andesite Large Cogwheel | `createcasing:copper_encased_andesite_large_cogwheel` | [Create Encased](../entries/create-encased.md) |
+| Copper Encased Bamboo Cogwheel | `createcasing:copper_encased_bamboo_cogwheel` | [Create Encased](../entries/create-encased.md) |
+| Copper Encased Bamboo Large Cogwheel | `createcasing:copper_encased_bamboo_large_cogwheel` | [Create Encased](../entries/create-encased.md) |
+| Copper Encased Bamboo Shaft | `createcasing:copper_encased_bamboo_shaft` | [Create Encased](../entries/create-encased.md) |
+| Copper Encased Birch Cogwheel | `createcasing:copper_encased_birch_cogwheel` | [Create Encased](../entries/create-encased.md) |
+| Copper Encased Birch Large Cogwheel | `createcasing:copper_encased_birch_large_cogwheel` | [Create Encased](../entries/create-encased.md) |
+| Copper Encased Birch Shaft | `createcasing:copper_encased_birch_shaft` | [Create Encased](../entries/create-encased.md) |
+| Copper Encased Brass Cogwheel | `createcasing:copper_encased_brass_cogwheel` | [Create Encased](../entries/create-encased.md) |
+| Copper Encased Brass Fluid Pipe | `createcasing:copper_encased_brass_fluid_pipe` | [Create Encased](../entries/create-encased.md) |
+| Copper Encased Brass Large Cogwheel | `createcasing:copper_encased_brass_large_cogwheel` | [Create Encased](../entries/create-encased.md) |
+| Copper Encased Brass Shaft | `createcasing:copper_encased_brass_shaft` | [Create Encased](../entries/create-encased.md) |
+| Copper Encased Chain Drive | `createcasing:copper_encased_chain_drive` | [Create Encased](../entries/create-encased.md) |
+| Copper Encased Cherry Cogwheel | `createcasing:copper_encased_cherry_cogwheel` | [Create Encased](../entries/create-encased.md) |
+| Copper Encased Cherry Large Cogwheel | `createcasing:copper_encased_cherry_large_cogwheel` | [Create Encased](../entries/create-encased.md) |
+| Copper Encased Cherry Shaft | `createcasing:copper_encased_cherry_shaft` | [Create Encased](../entries/create-encased.md) |
+| Copper Encased Cogwheel | `createcasing:copper_encased_cogwheel` | [Create Encased](../entries/create-encased.md) |
+| Copper Encased Copper Cogwheel | `createcasing:copper_encased_copper_cogwheel` | [Create Encased](../entries/create-encased.md) |
+| Copper Encased Copper Large Cogwheel | `createcasing:copper_encased_copper_large_cogwheel` | [Create Encased](../entries/create-encased.md) |
+| Copper Encased Copper Shaft | `createcasing:copper_encased_copper_shaft` | [Create Encased](../entries/create-encased.md) |
+| Copper Encased Crimson Cogwheel | `createcasing:copper_encased_crimson_cogwheel` | [Create Encased](../entries/create-encased.md) |
+| Copper Encased Crimson Large Cogwheel | `createcasing:copper_encased_crimson_large_cogwheel` | [Create Encased](../entries/create-encased.md) |
+| Copper Encased Crimson Shaft | `createcasing:copper_encased_crimson_shaft` | [Create Encased](../entries/create-encased.md) |
+| Copper Encased Dark Oak Cogwheel | `createcasing:copper_encased_dark_oak_cogwheel` | [Create Encased](../entries/create-encased.md) |
+| Copper Encased Dark Oak Large Cogwheel | `createcasing:copper_encased_dark_oak_large_cogwheel` | [Create Encased](../entries/create-encased.md) |
+| Copper Encased Dark Oak Shaft | `createcasing:copper_encased_dark_oak_shaft` | [Create Encased](../entries/create-encased.md) |
+| Copper Encased Fan | `createcasing:copper_encased_fan` | [Create Encased](../entries/create-encased.md) |
+| Copper Encased Glass Shaft | `createcasing:copper_encased_glass_shaft` | [Create Encased](../entries/create-encased.md) |
+| Copper Encased Jungle Cogwheel | `createcasing:copper_encased_jungle_cogwheel` | [Create Encased](../entries/create-encased.md) |
+| Copper Encased Jungle Large Cogwheel | `createcasing:copper_encased_jungle_large_cogwheel` | [Create Encased](../entries/create-encased.md) |
+| Copper Encased Jungle Shaft | `createcasing:copper_encased_jungle_shaft` | [Create Encased](../entries/create-encased.md) |
+| Copper Encased Large Cogwheel | `createcasing:copper_encased_large_cogwheel` | [Create Encased](../entries/create-encased.md) |
+| Copper Encased Mangrove Cogwheel | `createcasing:copper_encased_mangrove_cogwheel` | [Create Encased](../entries/create-encased.md) |
+| Copper Encased Mangrove Large Cogwheel | `createcasing:copper_encased_mangrove_large_cogwheel` | [Create Encased](../entries/create-encased.md) |
+| Copper Encased Mangrove Shaft | `createcasing:copper_encased_mangrove_shaft` | [Create Encased](../entries/create-encased.md) |
+| Copper Encased MLDEG Shaft | `createcasing:copper_encased_mldeg_shaft` | [Create Encased](../entries/create-encased.md) |
+| Copper Encased Oak Cogwheel | `createcasing:copper_encased_oak_cogwheel` | [Create Encased](../entries/create-encased.md) |
+| Copper Encased Oak Large Cogwheel | `createcasing:copper_encased_oak_large_cogwheel` | [Create Encased](../entries/create-encased.md) |
+| Copper Encased Oak Shaft | `createcasing:copper_encased_oak_shaft` | [Create Encased](../entries/create-encased.md) |
+| Copper Encased Shaft | `createcasing:copper_encased_shaft` | [Create Encased](../entries/create-encased.md) |
+| Copper Encased Spruce Shaft | `createcasing:copper_encased_spruce_shaft` | [Create Encased](../entries/create-encased.md) |
+| Copper Encased Warped Cogwheel | `createcasing:copper_encased_warped_cogwheel` | [Create Encased](../entries/create-encased.md) |
+| Copper Encased Warped Large Cogwheel | `createcasing:copper_encased_warped_large_cogwheel` | [Create Encased](../entries/create-encased.md) |
+| Copper Encased Warped Shaft | `createcasing:copper_encased_warped_shaft` | [Create Encased](../entries/create-encased.md) |
+| Copper Encased Zinc Cogwheel | `createcasing:copper_encased_zinc_cogwheel` | [Create Encased](../entries/create-encased.md) |
+| Copper Encased Zinc Fluid Pipe | `createcasing:copper_encased_zinc_fluid_pipe` | [Create Encased](../entries/create-encased.md) |
+| Copper Encased Zinc Large Cogwheel | `createcasing:copper_encased_zinc_large_cogwheel` | [Create Encased](../entries/create-encased.md) |
+| Copper Encased Zinc Shaft | `createcasing:copper_encased_zinc_shaft` | [Create Encased](../entries/create-encased.md) |
+| Copper Energy Cell (16M FE) | `grimstorage:energy_cell_copper` | [Grim Storage Industries](../entries/grim-storage-industries.md) |
+| Copper Experience Cell (100k XP) | `grimstorage:experience_cell_copper` | [Grim Storage Industries](../entries/grim-storage-industries.md) |
+| Copper Fluid Cell (256 B) | `grimstorage:fluid_cell_copper` | [Grim Storage Industries](../entries/grim-storage-industries.md) |
+| Copper Gear | `alltheores:copper_gear` | [ATO - All the Ores](../entries/ato.md) |
+| Copper Gearbox | `createcasing:copper_gearbox` | [Create Encased](../entries/create-encased.md) |
+| Copper Gearshift | `createcasing:copper_gearshift` | [Create Encased](../entries/create-encased.md) |
+| Copper Ii Hydroxide | `chemlib:copper_ii_hydroxide` | [ChemLib](../entries/chemlib.md) |
+| Copper Ii Hydroxide Dust | `chemlib:copper_ii_hydroxide_dust` | [ChemLib](../entries/chemlib.md) |
+| Copper Ii Sulfate | `chemlib:copper_ii_sulfate` | [ChemLib](../entries/chemlib.md) |
+| Copper Ii Sulfate Dust | `chemlib:copper_ii_sulfate_dust` | [ChemLib](../entries/chemlib.md) |
+| Copper I Oxide | `chemlib:copper_i_oxide` | [ChemLib](../entries/chemlib.md) |
+| Copper I Oxide Dust | `chemlib:copper_i_oxide_dust` | [ChemLib](../entries/chemlib.md) |
+| Copper I Sulfide | `chemlib:copper_i_sulfide` | [ChemLib](../entries/chemlib.md) |
+| Copper I Sulfide Dust | `chemlib:copper_i_sulfide_dust` | [ChemLib](../entries/chemlib.md) |
+| Copper Large Cogwheel | `createcasing:copper_large_cogwheel` | [Create Encased](../entries/create-encased.md) |
+| Copper Linker | `chestwright:copper_linker` | [Chestwright](../entries/chestwright.md) |
+| Copper Mechanical Drill | `createcasing:copper_mechanical_drill` | [Create Encased](../entries/create-encased.md) |
+| Copper Mechanical Harvester | `createcasing:copper_mechanical_harvester` | [Create Encased](../entries/create-encased.md) |
+| Copper Mechanical Plough | `createcasing:copper_mechanical_plough` | [Create Encased](../entries/create-encased.md) |
+| Copper Mechanical Roller | `createcasing:copper_mechanical_roller` | [Create Encased](../entries/create-encased.md) |
+| Copper Mechanical Saw | `createcasing:copper_mechanical_saw` | [Create Encased](../entries/create-encased.md) |
+| Copper Mixer | `createcasing:copper_mixer` | [Create Encased](../entries/create-encased.md) |
+| Copper Nitrate | `chemlib:copper_nitrate` | [ChemLib](../entries/chemlib.md) |
+| Copper Nitrate Dust | `chemlib:copper_nitrate_dust` | [ChemLib](../entries/chemlib.md) |
+| Copper Nugget | `alltheores:copper_nugget` | [ATO - All the Ores](../entries/ato.md) |
+| Copper Plate | `chemlib:copper_plate` | [ChemLib](../entries/chemlib.md) |
+| Copper Plate | `alltheores:copper_plate` | [ATO - All the Ores](../entries/ato.md) |
+| Copper Portable Storage Interface | `createcasing:copper_portable_storage_interface` | [Create Encased](../entries/create-encased.md) |
+| Copper Press | `createcasing:copper_press` | [Create Encased](../entries/create-encased.md) |
+| Copper Rod | `createaddition:copper_rod` | [Create Crafts & Additions](../entries/createaddition.md) |
+| Copper Rod | `alltheores:copper_rod` | [ATO - All the Ores](../entries/ato.md) |
+| Copper Shaft | `createcasing:copper_shaft` | [Create Encased](../entries/create-encased.md) |
+| Copper Shard | `alltheores:copper_shard` | [ATO - All the Ores](../entries/ato.md) |
+| Copper Shulker Box | `sophisticatedstorage:copper_shulker_box` | [Sophisticated Storage](../entries/sophisticated-storage.md) |
+| Copper Source Cell (10k) | `grimstorage:source_cell_copper` | [Grim Storage Industries](../entries/grim-storage-industries.md) |
+| Copper Spool | `createaddition:copper_spool` | [Create Crafts & Additions](../entries/createaddition.md) |
+| Copper Spool with Festive Lights | `createaddition:festive_spool` | [Create Crafts & Additions](../entries/createaddition.md) |
+| Copper Storage Cell (4k) | `grimstorage:storage_cell_4k` | [Grim Storage Industries](../entries/grim-storage-industries.md) |
+| Copper Tank | `sophisticatedstorage:copper_tank` | [Sophisticated Storage](../entries/sophisticated-storage.md) |
+| Copper to Diamond Tier Upgrade | `sophisticatedstorage:copper_to_diamond_tier_upgrade` | [Sophisticated Storage](../entries/sophisticated-storage.md) |
+| Copper to Gold Tier Upgrade | `sophisticatedstorage:copper_to_gold_tier_upgrade` | [Sophisticated Storage](../entries/sophisticated-storage.md) |
+| Copper to Iron Tier Upgrade | `sophisticatedstorage:copper_to_iron_tier_upgrade` | [Sophisticated Storage](../entries/sophisticated-storage.md) |
+| Copper to Netherite Tier Upgrade | `sophisticatedstorage:copper_to_netherite_tier_upgrade` | [Sophisticated Storage](../entries/sophisticated-storage.md) |
+| Copper Upgrade | `functionalstorage:copper_upgrade` | [Functional Storage](../entries/functional-storage.md) |
+| Copper Vertical Gearbox | `createcasing:vertical_copper_gearbox` | [Create Encased](../entries/create-encased.md) |
+| Copper Wire | `createaddition:copper_wire` | [Create Crafts & Additions](../entries/createaddition.md) |
+| Copycat Beam | `create_connected:copycat_beam` | [Create: Connected](../entries/create-connected.md) |
+| Copycat Block | `create_connected:copycat_block` | [Create: Connected](../entries/create-connected.md) |
+| Copycat Board | `create_connected:copycat_board` | [Create: Connected](../entries/create-connected.md) |
+| Copycat Box | `create_connected:copycat_box` | [Create: Connected](../entries/create-connected.md) |
+| Copycat Catwalk | `create_connected:copycat_catwalk` | [Create: Connected](../entries/create-connected.md) |
+| Copycat Fence | `create_connected:copycat_fence` | [Create: Connected](../entries/create-connected.md) |
+| Copycat Fence Gate | `create_connected:copycat_fence_gate` | [Create: Connected](../entries/create-connected.md) |
+| Copycat Slab | `create_connected:copycat_slab` | [Create: Connected](../entries/create-connected.md) |
+| Copycat Stairs | `create_connected:copycat_stairs` | [Create: Connected](../entries/create-connected.md) |
+| Copycat Vertical Step | `create_connected:copycat_vertical_step` | [Create: Connected](../entries/create-connected.md) |
+| Copycat Wall | `create_connected:copycat_wall` | [Create: Connected](../entries/create-connected.md) |
+| Cosmic Bin | `mekanism_extras:cosmic_bin` | [Mekanism Extras](../entries/mekanism-extras.md) |
+| Cosmic Centrifuging Factory | `mekanism_extras:cosmic_centrifuging_factory` | [Mekanism Extras](../entries/mekanism-extras.md) |
+| Cosmic Chemical Tank | `mekanism_extras:cosmic_chemical_tank` | [Mekanism Extras](../entries/mekanism-extras.md) |
+| Cosmic Combining Factory | `mekanism_extras:cosmic_combining_factory` | [Mekanism Extras](../entries/mekanism-extras.md) |
+| Cosmic Compressing Factory | `mekanism_extras:cosmic_compressing_factory` | [Mekanism Extras](../entries/mekanism-extras.md) |
+| Cosmic Control Circuit | `mekanism_extras:cosmic_control_circuit` | [Mekanism Extras](../entries/mekanism-extras.md) |
+| Cosmic Crushing Factory | `mekanism_extras:cosmic_crushing_factory` | [Mekanism Extras](../entries/mekanism-extras.md) |
+| Cosmic Crystallizing Factory | `mekanism_extras:cosmic_crystallizing_factory` | [Mekanism Extras](../entries/mekanism-extras.md) |
+| Cosmic Dissolving Factory | `mekanism_extras:cosmic_dissolving_factory` | [Mekanism Extras](../entries/mekanism-extras.md) |
+| Cosmic Energy Cube | `mekanism_extras:cosmic_energy_cube` | [Mekanism Extras](../entries/mekanism-extras.md) |
+| Cosmic Enriching Factory | `mekanism_extras:cosmic_enriching_factory` | [Mekanism Extras](../entries/mekanism-extras.md) |
+| Cosmic Fluid Tank | `mekanism_extras:cosmic_fluid_tank` | [Mekanism Extras](../entries/mekanism-extras.md) |
+| Cosmic Induction Cell | `mekanism_extras:cosmic_induction_cell` | [Mekanism Extras](../entries/mekanism-extras.md) |
+| Cosmic Induction Provider | `mekanism_extras:cosmic_induction_provider` | [Mekanism Extras](../entries/mekanism-extras.md) |
+| Cosmic Infusing Factory | `mekanism_extras:cosmic_infusing_factory` | [Mekanism Extras](../entries/mekanism-extras.md) |
+| Cosmic Injecting Factory | `mekanism_extras:cosmic_injecting_factory` | [Mekanism Extras](../entries/mekanism-extras.md) |
+| Cosmic Lathe Factory | `mekanism_extras:cosmic_lathing_factory` | [Mekanism Extras](../entries/mekanism-extras.md) |
+| Cosmic Liquifying Factory | `mekanism_extras:cosmic_liquifying_factory` | [Mekanism Extras](../entries/mekanism-extras.md) |
+| Cosmic Logistical Transporter | `mekanism_extras:cosmic_logistical_transporter` | [Mekanism Extras](../entries/mekanism-extras.md) |
+| Cosmic Mechanical Pipe | `mekanism_extras:cosmic_mechanical_pipe` | [Mekanism Extras](../entries/mekanism-extras.md) |
+| Cosmic Oxidizing Factory | `mekanism_extras:cosmic_oxidizing_factory` | [Mekanism Extras](../entries/mekanism-extras.md) |
+| Cosmic Painting Factory | `mekanism_extras:cosmic_painting_factory` | [Mekanism Extras](../entries/mekanism-extras.md) |
+| Cosmic Pigment Extracting Factory | `mekanism_extras:cosmic_pigment_extracting_factory` | [Mekanism Extras](../entries/mekanism-extras.md) |
+| Cosmic Planting Factory | `mekanism_extras:cosmic_planting_factory` | [Mekanism Extras](../entries/mekanism-extras.md) |
+| Cosmic Pressing Factory | `mekanism_extras:cosmic_pressing_factory` | [Mekanism Extras](../entries/mekanism-extras.md) |
+| Cosmic Pressurised Reacting Factory | `mekanism_extras:cosmic_pressurised_reacting_factory` | [Mekanism Extras](../entries/mekanism-extras.md) |
+| Cosmic Pressurized Tube | `mekanism_extras:cosmic_pressurized_tube` | [Mekanism Extras](../entries/mekanism-extras.md) |
+| Cosmic Purifying Factory | `mekanism_extras:cosmic_purifying_factory` | [Mekanism Extras](../entries/mekanism-extras.md) |
+| Cosmic Radioactive Waste Barrel | `mekanism_extras:cosmic_radioactive_waste_barrel` | [Mekanism Extras](../entries/mekanism-extras.md) |
+| Cosmic Recycling Factory | `mekanism_extras:cosmic_recycling_factory` | [Mekanism Extras](../entries/mekanism-extras.md) |
+| Cosmic Replicating Factory | `mekanism_extras:cosmic_replicating_factory` | [Mekanism Extras](../entries/mekanism-extras.md) |
+| Cosmic Rolling Mill Factory | `mekanism_extras:cosmic_rolling_mill_factory` | [Mekanism Extras](../entries/mekanism-extras.md) |
+| Cosmic Sawing Factory | `mekanism_extras:cosmic_sawing_factory` | [Mekanism Extras](../entries/mekanism-extras.md) |
+| Cosmic Smelting Factory | `mekanism_extras:cosmic_smelting_factory` | [Mekanism Extras](../entries/mekanism-extras.md) |
+| Cosmic Smelting Factory | `mekanism_utilities:cosmic_smelting_factory` | [Mekanism:Utilities](../entries/mekanism-utilities.md) |
+| Cosmic Stamping Factory | `mekanism_extras:cosmic_stamping_factory` | [Mekanism Extras](../entries/mekanism-extras.md) |
+| Cosmic Thermodynamic Conductor | `mekanism_extras:cosmic_thermodynamic_conductor` | [Mekanism Extras](../entries/mekanism-extras.md) |
+| Cosmic Tier Installer | `mekanism_extras:cosmic_tier_installer` | [Mekanism Extras](../entries/mekanism-extras.md) |
+| Cosmic Universal Cable | `mekanism_extras:cosmic_universal_cable` | [Mekanism Extras](../entries/mekanism-extras.md) |
+| Cosmic Washing Factory | `mekanism_extras:cosmic_washing_factory` | [Mekanism Extras](../entries/mekanism-extras.md) |
 | Cosmos Shard | `armageddon_mod:cosmos_shard` | [Armageddon](../entries/armageddon.md) |
 | Cracked fuels | `modern_industrialization:steam_cracked_*` | [Modern Industrialization](../entries/modern-industrialization.md) |
+| Cracked Polished Sourcestone | `ars_additions:cracked_polished_sourcestone` | [Ars Additions](../entries/ars-additions.md) |
+| Cracked Polished Sourcestone: Large Bricks | `ars_additions:cracked_polished_sourcestone_large_bricks` | [Ars Additions](../entries/ars-additions.md) |
+| Cracked Polished Sourcestone: Small Bricks | `ars_additions:cracked_polished_sourcestone_small_bricks` | [Ars Additions](../entries/ars-additions.md) |
+| Cracked Polished Sourcestone Wall | `ars_additions:cracked_polished_sourcestone_wall` | [Ars Additions](../entries/ars-additions.md) |
+| Cracked Seared Bricks | `hephaestus:seared_cracked_bricks` | [Hephaestus Forge](../entries/hephaestus-forge.md) |
+| Cracked Seared Brick Slab | `hephaestus:seared_cracked_bricks_slab` | [Hephaestus Forge](../entries/hephaestus-forge.md) |
+| Cracked Seared Brick Stairs | `hephaestus:seared_cracked_bricks_stairs` | [Hephaestus Forge](../entries/hephaestus-forge.md) |
+| Cracked Seared Brick Wall | `hephaestus:seared_cracked_bricks_wall` | [Hephaestus Forge](../entries/hephaestus-forge.md) |
+| Cracked Sourcestone | `ars_additions:cracked_sourcestone` | [Ars Additions](../entries/ars-additions.md) |
+| Cracked Sourcestone: Large Bricks | `ars_additions:cracked_sourcestone_large_bricks` | [Ars Additions](../entries/ars-additions.md) |
+| Cracked Sourcestone: Small Bricks | `ars_additions:cracked_sourcestone_small_bricks` | [Ars Additions](../entries/ars-additions.md) |
+| Cracked Sourcestone Wall | `ars_additions:cracked_sourcestone_wall` | [Ars Additions](../entries/ars-additions.md) |
+| Crafter | `stevescarts:module_crafter` | [StevesCarts2](../entries/creeperhost-presents-steves-carts.md) |
+| Crafting Card | `rftoolsbase:crafting_card` | [RFTools Base](../entries/rftools-base.md) |
+| Crafting Table | `visualworkbench:minecraft/crafting_table` | [Visual Workbench](../entries/visual-workbench.md) |
+| Crafting Upgrade | `sophisticatedbackpacks:crafting_upgrade` | [Sophisticated Backpacks](../entries/sophisticated-backpacks.md) |
+| Crafting Upgrade | `sophisticatedstorage:crafting_upgrade` | [Sophisticated Storage](../entries/sophisticated-storage.md) |
+| Crank Wheel | `create_connected:crank_wheel` | [Create: Connected](../entries/create-connected.md) |
 | Create stress hatches | `modern_industrialization:*_stress_input_hatch` | [Modern Industrialization](../entries/modern-industrialization.md) |
+| Creative Adjustable Chain Gearshift | `createcasing:creative_adjustable_chain_gearshift` | [Create Encased](../entries/create-encased.md) |
+| Creative Automatic Clutch | `createcasing:creative_automatic_clutch` | [Create Encased](../entries/create-encased.md) |
+| Creative Bookshelf | `create_enchantment_industry:creative_bookshelf` | [Create: Enchantment Industry](../entries/create-enchantment-industry.md) |
+| Creative Casing | `createcasing:creative_casing` | [Create Encased](../entries/create-encased.md) |
+| Creative Chain Conveyor | `createcasing:creative_chain_conveyor` | [Create Encased](../entries/create-encased.md) |
+| Creative Clutch | `createcasing:creative_clutch` | [Create Encased](../entries/create-encased.md) |
+| Creative Cogwheel | `createcasing:creative_cogwheel` | [Create Encased](../entries/create-encased.md) |
+| Creative Configurable Gearbox | `createcasing:creative_configurable_gearbox` | [Create Encased](../entries/create-encased.md) |
+| Creative Deployer | `createcasing:creative_deployer` | [Create Encased](../entries/create-encased.md) |
+| Creative Depot | `createcasing:creative_depot` | [Create Encased](../entries/create-encased.md) |
+| Creative Encased Acacia Cogwheel | `createcasing:creative_encased_acacia_cogwheel` | [Create Encased](../entries/create-encased.md) |
+| Creative Encased Acacia Large Cogwheel | `createcasing:creative_encased_acacia_large_cogwheel` | [Create Encased](../entries/create-encased.md) |
+| Creative Encased Acacia Shaft | `createcasing:creative_encased_acacia_shaft` | [Create Encased](../entries/create-encased.md) |
+| Creative Encased Andesite Cogwheel | `createcasing:creative_encased_andesite_cogwheel` | [Create Encased](../entries/create-encased.md) |
+| Creative Encased Andesite Fluid Pipe | `createcasing:creative_encased_andesite_fluid_pipe` | [Create Encased](../entries/create-encased.md) |
+| Creative Encased Andesite Large Cogwheel | `createcasing:creative_encased_andesite_large_cogwheel` | [Create Encased](../entries/create-encased.md) |
+| Creative Encased Bamboo Cogwheel | `createcasing:creative_encased_bamboo_cogwheel` | [Create Encased](../entries/create-encased.md) |
+| Creative Encased Bamboo Large Cogwheel | `createcasing:creative_encased_bamboo_large_cogwheel` | [Create Encased](../entries/create-encased.md) |
+| Creative Encased Bamboo Shaft | `createcasing:creative_encased_bamboo_shaft` | [Create Encased](../entries/create-encased.md) |
+| Creative Encased Birch Cogwheel | `createcasing:creative_encased_birch_cogwheel` | [Create Encased](../entries/create-encased.md) |
+| Creative Encased Birch Large Cogwheel | `createcasing:creative_encased_birch_large_cogwheel` | [Create Encased](../entries/create-encased.md) |
+| Creative Encased Birch Shaft | `createcasing:creative_encased_birch_shaft` | [Create Encased](../entries/create-encased.md) |
+| Creative Encased Brass Cogwheel | `createcasing:creative_encased_brass_cogwheel` | [Create Encased](../entries/create-encased.md) |
+| Creative Encased Brass Fluid Pipe | `createcasing:creative_encased_brass_fluid_pipe` | [Create Encased](../entries/create-encased.md) |
+| Creative Encased Brass Large Cogwheel | `createcasing:creative_encased_brass_large_cogwheel` | [Create Encased](../entries/create-encased.md) |
+| Creative Encased Brass Shaft | `createcasing:creative_encased_brass_shaft` | [Create Encased](../entries/create-encased.md) |
+| Creative Encased Chain Drive | `createcasing:creative_encased_chain_drive` | [Create Encased](../entries/create-encased.md) |
+| Creative Encased Cherry Cogwheel | `createcasing:creative_encased_cherry_cogwheel` | [Create Encased](../entries/create-encased.md) |
+| Creative Encased Cherry Large Cogwheel | `createcasing:creative_encased_cherry_large_cogwheel` | [Create Encased](../entries/create-encased.md) |
+| Creative Encased Cherry Shaft | `createcasing:creative_encased_cherry_shaft` | [Create Encased](../entries/create-encased.md) |
+| Creative Encased Cogwheel | `createcasing:creative_encased_cogwheel` | [Create Encased](../entries/create-encased.md) |
+| Creative Encased Copper Cogwheel | `createcasing:creative_encased_copper_cogwheel` | [Create Encased](../entries/create-encased.md) |
+| Creative Encased Copper Large Cogwheel | `createcasing:creative_encased_copper_large_cogwheel` | [Create Encased](../entries/create-encased.md) |
+| Creative Encased Copper Shaft | `createcasing:creative_encased_copper_shaft` | [Create Encased](../entries/create-encased.md) |
+| Creative Encased Crimson Cogwheel | `createcasing:creative_encased_crimson_cogwheel` | [Create Encased](../entries/create-encased.md) |
+| Creative Encased Crimson Large Cogwheel | `createcasing:creative_encased_crimson_large_cogwheel` | [Create Encased](../entries/create-encased.md) |
+| Creative Encased Crimson Shaft | `createcasing:creative_encased_crimson_shaft` | [Create Encased](../entries/create-encased.md) |
+| Creative Encased Dark Oak Cogwheel | `createcasing:creative_encased_dark_oak_cogwheel` | [Create Encased](../entries/create-encased.md) |
+| Creative Encased Dark Oak Large Cogwheel | `createcasing:creative_encased_dark_oak_large_cogwheel` | [Create Encased](../entries/create-encased.md) |
+| Creative Encased Dark Oak Shaft | `createcasing:creative_encased_dark_oak_shaft` | [Create Encased](../entries/create-encased.md) |
+| Creative Encased Fan | `createcasing:creative_encased_fan` | [Create Encased](../entries/create-encased.md) |
+| Creative Encased Fluid Pipe | `createcasing:creative_encased_fluid_pipe` | [Create Encased](../entries/create-encased.md) |
+| Creative Encased Glass Shaft | `createcasing:creative_encased_glass_shaft` | [Create Encased](../entries/create-encased.md) |
+| Creative Encased Jungle Cogwheel | `createcasing:creative_encased_jungle_cogwheel` | [Create Encased](../entries/create-encased.md) |
+| Creative Encased Jungle Large Cogwheel | `createcasing:creative_encased_jungle_large_cogwheel` | [Create Encased](../entries/create-encased.md) |
+| Creative Encased Jungle Shaft | `createcasing:creative_encased_jungle_shaft` | [Create Encased](../entries/create-encased.md) |
+| Creative Encased Large Cogwheel | `createcasing:creative_encased_large_cogwheel` | [Create Encased](../entries/create-encased.md) |
+| Creative Encased Mangrove Cogwheel | `createcasing:creative_encased_mangrove_cogwheel` | [Create Encased](../entries/create-encased.md) |
+| Creative Encased Mangrove Large Cogwheel | `createcasing:creative_encased_mangrove_large_cogwheel` | [Create Encased](../entries/create-encased.md) |
+| Creative Encased Mangrove Shaft | `createcasing:creative_encased_mangrove_shaft` | [Create Encased](../entries/create-encased.md) |
+| Creative Encased MLDEG Shaft | `createcasing:creative_encased_mldeg_shaft` | [Create Encased](../entries/create-encased.md) |
+| Creative Encased Oak Cogwheel | `createcasing:creative_encased_oak_cogwheel` | [Create Encased](../entries/create-encased.md) |
+| Creative Encased Oak Large Cogwheel | `createcasing:creative_encased_oak_large_cogwheel` | [Create Encased](../entries/create-encased.md) |
+| Creative Encased Oak Shaft | `createcasing:creative_encased_oak_shaft` | [Create Encased](../entries/create-encased.md) |
+| Creative Encased Shaft | `createcasing:creative_encased_shaft` | [Create Encased](../entries/create-encased.md) |
+| Creative Encased Spruce Shaft | `createcasing:creative_encased_spruce_shaft` | [Create Encased](../entries/create-encased.md) |
+| Creative Encased Warped Cogwheel | `createcasing:creative_encased_warped_cogwheel` | [Create Encased](../entries/create-encased.md) |
+| Creative Encased Warped Large Cogwheel | `createcasing:creative_encased_warped_large_cogwheel` | [Create Encased](../entries/create-encased.md) |
+| Creative Encased Warped Shaft | `createcasing:creative_encased_warped_shaft` | [Create Encased](../entries/create-encased.md) |
+| Creative Encased Zinc Cogwheel | `createcasing:creative_encased_zinc_cogwheel` | [Create Encased](../entries/create-encased.md) |
+| Creative Encased Zinc Fluid Pipe | `createcasing:creative_encased_zinc_fluid_pipe` | [Create Encased](../entries/create-encased.md) |
+| Creative Encased Zinc Large Cogwheel | `createcasing:creative_encased_zinc_large_cogwheel` | [Create Encased](../entries/create-encased.md) |
+| Creative Encased Zinc Shaft | `createcasing:creative_encased_zinc_shaft` | [Create Encased](../entries/create-encased.md) |
+| Creative Energy Battery (infinite FE) | `grimstorage:creative_energy_battery` | [Grim Storage Industries](../entries/grim-storage-industries.md) |
+| Creative Engine | `stevescarts:module_creative_engine` | [StevesCarts2](../entries/creeperhost-presents-steves-carts.md) |
+| Creative Fluid Vessel | `create_connected:creative_fluid_vessel` | [Create: Connected](../entries/create-connected.md) |
+| Creative Gearbox | `createcasing:creative_gearbox` | [Create Encased](../entries/create-encased.md) |
+| Creative Gearshift | `createcasing:creative_gearshift` | [Create Encased](../entries/create-encased.md) |
+| Creative Generator | `createaddition:creative_energy` | [Create Crafts & Additions](../entries/createaddition.md) |
+| Creative Hull | `stevescarts:module_creative_hull` | [StevesCarts2](../entries/creeperhost-presents-steves-carts.md) |
+| Creative Matter Storage Cell | `rep_ae2_bridge:matter_storage_cell_creative` | [Replication AE2 Bridge](../entries/replication-ae2-bridge.md) |
+| Creative Mechanical Drill | `createcasing:creative_mechanical_drill` | [Create Encased](../entries/create-encased.md) |
+| Creative Mechanical Harvester | `createcasing:creative_mechanical_harvester` | [Create Encased](../entries/create-encased.md) |
+| Creative Mechanical Plough | `createcasing:creative_mechanical_plough` | [Create Encased](../entries/create-encased.md) |
+| Creative Mechanical Roller | `createcasing:creative_mechanical_roller` | [Create Encased](../entries/create-encased.md) |
+| Creative Mechanical Saw | `createcasing:creative_mechanical_saw` | [Create Encased](../entries/create-encased.md) |
+| Creative Mixer | `createcasing:creative_mixer` | [Create Encased](../entries/create-encased.md) |
+| Creative Module | `modularrouters:creative_module` | [Modular Routers](../entries/modular-routers.md) |
+| Creative Portable Storage Interface | `createcasing:creative_portable_storage_interface` | [Create Encased](../entries/create-encased.md) |
+| Creative Press | `createcasing:creative_press` | [Create Encased](../entries/create-encased.md) |
 | Creative Storage Unit | `modern_industrialization:creative_storage_unit` | [Modern Industrialization](../entries/modern-industrialization.md) |
 | Creative Tank, Creative Barrel | `modern_industrialization:creative_{tank,barrel}` | [Modern Industrialization](../entries/modern-industrialization.md) |
+| Creative Thermal Evaporation Block | `morethermalevaporation:creative_thermal_evaporation_block` | [Mekanism: More Thermal Evaporation](../entries/morethermalevaporation.md) |
+| Creative Thermal Evaporation Compact | `morethermalevaporation:creative_thermal_evaporation_compact` | [Mekanism: More Thermal Evaporation](../entries/morethermalevaporation.md) |
+| Creative Thermal Evaporation Controller | `morethermalevaporation:creative_thermal_evaporation_controller` | [Mekanism: More Thermal Evaporation](../entries/morethermalevaporation.md) |
+| Creative Thermal Evaporation Valve | `morethermalevaporation:creative_thermal_evaporation_valve` | [Mekanism: More Thermal Evaporation](../entries/morethermalevaporation.md) |
+| Creative Upgrade | `mekanism_extras:upgrade_creative` | [Mekanism Extras](../entries/mekanism-extras.md) |
+| Creative Vending Upgrade | `functionalstorage:creative_vending_upgrade` | [Functional Storage](../entries/functional-storage.md) |
+| Creative Vertical Gearbox | `createcasing:vertical_creative_gearbox` | [Create Encased](../entries/create-encased.md) |
+| Creative Wireless Ammo Box | `applied_ammo_box:creative_ammo_box` | [Applied Ammo Box](../entries/tacz-applied-ammo-box.md) |
+| Crimson Cogwheel | `createcasing:crimson_cogwheel` | [Create Encased](../entries/create-encased.md) |
+| Crimson Crafting Table | `visualworkbench:betternether/crimson_crafting_table` | [Visual Workbench](../entries/visual-workbench.md) |
+| Crimson Drawer (1x1) | `functionalstorage:crimson_1` | [Functional Storage](../entries/functional-storage.md) |
+| Crimson Drawer (1x2) | `functionalstorage:crimson_2` | [Functional Storage](../entries/functional-storage.md) |
+| Crimson Drawer (2x2) | `functionalstorage:crimson_4` | [Functional Storage](../entries/functional-storage.md) |
+| Crimson Large Cogwheel | `createcasing:crimson_large_cogwheel` | [Create Encased](../entries/create-encased.md) |
+| Crimson Shaft | `createcasing:crimson_shaft` | [Create Encased](../entries/create-encased.md) |
+| Crimson Storage Connector | `sophisticatedstorage:crimson_storage_connector` | [Sophisticated Storage](../entries/sophisticated-storage.md) |
+| Crop: Nether Wart | `stevescarts:module_crop_nether_wart` | [StevesCarts2](../entries/creeperhost-presents-steves-carts.md) |
+| Cross Connector | `create_connected:cross_connector` | [Create: Connected](../entries/create-connected.md) |
+| Crude Oil | `createdieselgenerators:crude_oil` | [Create: Diesel Generators](../entries/create-diesel-generators.md) |
+| Crude Oil Bucket | `createdieselgenerators:crude_oil_bucket` | [Create: Diesel Generators](../entries/create-diesel-generators.md) |
 | Crude oils | `modern_industrialization:{crude_oil,shale_oil,sulfuric_crude_oil}` | [Modern Industrialization](../entries/modern-industrialization.md) |
+| Crushed Ancient Scrap | `createmetalwork:crushed_ancient_scrap` | [Create: Metalwork](../entries/create-metalwork.md) |
+| Crushed Andesite | `createmetalwork:crushed_andesite` | [Create: Metalwork](../entries/create-metalwork.md) |
 | Crushed dusts | `modern_industrialization:*_crushed_dust` | [Modern Industrialization](../entries/modern-industrialization.md) |
+| Crushed Raw Aethersent | `createmetalwork:crushed_raw_aethersent` | [Create: Metalwork](../entries/create-metalwork.md) |
+| Crushed Raw Amaramber | `createmetalwork:crushed_raw_amaramber` | [Create: Metalwork](../entries/create-metalwork.md) |
+| Crushed Raw Cincinnasite | `createmetalwork:crushed_raw_cincinnasite` | [Create: Metalwork](../entries/create-metalwork.md) |
+| Crushed Raw Deepsilver | `createmetalwork:crushed_raw_deepsilver` | [Create: Metalwork](../entries/create-metalwork.md) |
+| Crushed Raw Iridium | `createmetalwork:crushed_raw_iridium` | [Create: Metalwork](../entries/create-metalwork.md) |
+| Crushed Raw Mithril | `create_wizardry:crushed_mithril` | [Create: Wizardry](../entries/create-wizardry.md) |
+| Crushed Raw Thallasium | `createmetalwork:crushed_raw_thallasium` | [Create: Metalwork](../entries/create-metalwork.md) |
+| Crushing Wheel | `createenchantablemachinery:enchantable_crushing_wheel` | [Create: Enchantable Machinery](../entries/create-enchantable-machinery.md) |
+| Crushing Wheel Controller | `createenchantablemachinery:enchantable_crushing_wheel_controller` | [Create: Enchantable Machinery](../entries/create-enchantable-machinery.md) |
 | Crushing wheels | `create_ru_compat:crushing/*` | [Datapacks and forced resource packs](../pack/datapacks.md) |
+| Crystal Affix Template | `create_enchantment_industry:crystal_affix_template` | [Create: Enchantment Industry](../entries/create-enchantment-industry.md) |
+| Crystal Essence | `create_enchantment_industry:crystal_essence` | [Create: Enchantment Industry](../entries/create-enchantment-industry.md) |
+| Crystal Essence Bucket | `create_enchantment_industry:crystal_essence_bucket` | [Create: Enchantment Industry](../entries/create-enchantment-industry.md) |
+| Cucurbitacin | `chemlib:cucurbitacin` | [ChemLib](../entries/chemlib.md) |
+| Cucurbitacin Dust | `chemlib:cucurbitacin_dust` | [ChemLib](../entries/chemlib.md) |
+| Curium | `chemlib:curium` | [ChemLib](../entries/chemlib.md) |
 | Cutting board, wood and plants | `{fcru,fcbwg,fcbe,fcbn,fctf}:*` | [Datapacks and forced resource packs](../pack/datapacks.md) |
 | Cutting Machine | `modern_industrialization:{bronze,steel,electric}_cutting_machine` | [Modern Industrialization](../entries/modern-industrialization.md) |
+| Cyan Cement | `createdieselgenerators:cyan_cement` | [Create: Diesel Generators](../entries/create-diesel-generators.md) |
+| Cyan Cement Bucket | `createdieselgenerators:cyan_cement_bucket` | [Create: Diesel Generators](../entries/create-diesel-generators.md) |
+| Cyan Concrete Encased Fluid Pipe | `createdieselgenerators:cyan_concrete_encased_fluid_pipe` | [Create: Diesel Generators](../entries/create-diesel-generators.md) |
+| Cyan Dye | `create_dragons_plus:cyan_dye` | [Create: Dragons Plus](../entries/create-dragons-plus.md) |
+| Cyan Dye Bucket | `create_dragons_plus:cyan_dye_bucket` | [Create: Dragons Plus](../entries/create-dragons-plus.md) |
+| Cyan Elevator | `elevatorid:elevator_cyan` | [ElevatorMod](../entries/openblocks-elevator.md) |
+| Cyan Fan Dyeing Catalyst | `create_connected:cyan_fan_dyeing_catalyst` | [Create: Connected](../entries/create-connected.md) |
+| Cyclohexane | `mekanism_utilities:cyclohexane` | [Mekanism:Utilities](../entries/mekanism-utilities.md) |
+| Cypress Crafting Table | `visualworkbench:biomeswevegone/cypress_crafting_table` | [Visual Workbench](../entries/visual-workbench.md) |
+| Dark Gloomwood Crafting Table | `visualworkbench:betternether/gloomwood_dark_crafting_table` | [Visual Workbench](../entries/visual-workbench.md) |
+| Dark Oak Cogwheel | `createcasing:dark_oak_cogwheel` | [Create Encased](../entries/create-encased.md) |
+| Dark Oak Drawer (1x1) | `functionalstorage:dark_oak_1` | [Functional Storage](../entries/functional-storage.md) |
+| Dark Oak Drawer (1x2) | `functionalstorage:dark_oak_2` | [Functional Storage](../entries/functional-storage.md) |
+| Dark Oak Drawer (2x2) | `functionalstorage:dark_oak_4` | [Functional Storage](../entries/functional-storage.md) |
+| Dark Oak Large Cogwheel | `createcasing:dark_oak_large_cogwheel` | [Create Encased](../entries/create-encased.md) |
+| Dark Oak Shaft | `createcasing:dark_oak_shaft` | [Create Encased](../entries/create-encased.md) |
+| Dark Oak Storage Connector | `sophisticatedstorage:dark_oak_storage_connector` | [Sophisticated Storage](../entries/sophisticated-storage.md) |
+| Dark Red Dye | `mekanism_utilities:dark_red_dye` | [Mekanism:Utilities](../entries/mekanism-utilities.md) |
+| Darmstadtium | `chemlib:darmstadtium` | [ChemLib](../entries/chemlib.md) |
+| Dashboard | `create_connected:dashboard` | [Create: Connected](../entries/create-connected.md) |
+| Debug Tool | `sophisticatedstorage:debug_tool` | [Sophisticated Storage](../entries/sophisticated-storage.md) |
+| Debug Tool | `moderndynamics:debug_tool` | [Modern Dynamics](../entries/modern-dynamics.md) |
+| Deceleration Prism Lens | `ars_elemental:deceleration_prism_lens` | [Ars Elemental](../entries/ars-elemental.md) |
+| Decorated Loot Pot | `lootr:decorated_pot` | [Lootr](../entries/lootr.md) |
+| Decoration Table | `sophisticatedstorage:decoration_table` | [Sophisticated Storage](../entries/sophisticated-storage.md) |
+| Deep Depositor Relay | `ars_elemental:earth_relay` | [Ars Elemental](../entries/ars-elemental.md) |
+| Deepsilver Dust | `createmetalwork:deepsilver_dust` | [Create: Metalwork](../entries/create-metalwork.md) |
+| Deepslate Aluminum Ore | `alltheores:deepslate_aluminum_ore` | [ATO - All the Ores](../entries/ato.md) |
+| Deepslate Cinnabar Ore | `alltheores:deepslate_cinnabar_ore` | [ATO - All the Ores](../entries/ato.md) |
+| Deepslate Fluorite Ore | `alltheores:deepslate_fluorite_ore` | [ATO - All the Ores](../entries/ato.md) |
+| Deepslate Iridium Ore | `alltheores:deepslate_iridium_ore` | [ATO - All the Ores](../entries/ato.md) |
+| Deepslate Lead Ore | `alltheores:deepslate_lead_ore` | [ATO - All the Ores](../entries/ato.md) |
+| Deepslate Nickel Ore | `alltheores:deepslate_nickel_ore` | [ATO - All the Ores](../entries/ato.md) |
+| Deepslate Osmium Ore | `alltheores:deepslate_osmium_ore` | [ATO - All the Ores](../entries/ato.md) |
+| Deepslate Peridot Ore | `alltheores:deepslate_peridot_ore` | [ATO - All the Ores](../entries/ato.md) |
+| Deepslate Platinum Ore | `alltheores:deepslate_platinum_ore` | [ATO - All the Ores](../entries/ato.md) |
+| Deepslate Ruby Ore | `alltheores:deepslate_ruby_ore` | [ATO - All the Ores](../entries/ato.md) |
+| Deepslate Salt Ore | `alltheores:deepslate_salt_ore` | [ATO - All the Ores](../entries/ato.md) |
+| Deepslate Sapphire Ore | `alltheores:deepslate_sapphire_ore` | [ATO - All the Ores](../entries/ato.md) |
+| Deepslate Silver Ore | `alltheores:deepslate_silver_ore` | [ATO - All the Ores](../entries/ato.md) |
+| Deepslate Soulite Ore | `grimstorage:deepslate_soulite_ore` | [Grim Storage Industries](../entries/grim-storage-industries.md) |
+| Deepslate Sulfur Ore | `alltheores:deepslate_sulfur_ore` | [ATO - All the Ores](../entries/ato.md) |
+| Deepslate Tin Ore | `alltheores:deepslate_tin_ore` | [ATO - All the Ores](../entries/ato.md) |
+| Deepslate Uranium Ore | `alltheores:deepslate_uranium_ore` | [ATO - All the Ores](../entries/ato.md) |
+| Deepslate Zinc Ore | `alltheores:deepslate_zinc_ore` | [ATO - All the Ores](../entries/ato.md) |
+| Delightful Dirt | `mob_grinding_utils:delightful_dirt` | [Mob Grinding Utils](../entries/mob-grinding-utils.md) |
+| Demagnetizer | `demagnetizer:demagnetizer` | [Demagnetizer](../entries/demagnetizer.md) |
 | Depleted rods | `modern_industrialization:*_fuel_rod_depleted` | [Modern Industrialization](../entries/modern-industrialization.md) |
+| Deposit Upgrade | `sophisticatedbackpacks:deposit_upgrade` | [Sophisticated Backpacks](../entries/sophisticated-backpacks.md) |
+| Desert Camouflage | `militarybackpack:sand_camouflage` | [Sophisticated Tactical Backpacks](../entries/sophisticated-tactical-backpacks.md) |
+| Detector Module | `modularrouters:detector_module` | [Modular Routers](../entries/modular-routers.md) |
+| Diammonium Phosphate | `chemlib:diammonium_phosphate` | [ChemLib](../entries/chemlib.md) |
+| Diammonium Phosphate Dust | `chemlib:diammonium_phosphate_dust` | [ChemLib](../entries/chemlib.md) |
+| Diamond Backpack | `sophisticatedbackpacks:diamond_backpack` | [Sophisticated Backpacks](../entries/sophisticated-backpacks.md) |
+| Diamond Barrel | `sophisticatedstorage:diamond_barrel` | [Sophisticated Storage](../entries/sophisticated-storage.md) |
+| Diamond Chemical Cell (65,536 B) | `grimstorage:chemical_cell_diamond` | [Grim Storage Industries](../entries/grim-storage-industries.md) |
+| Diamond Chest | `sophisticatedstorage:diamond_chest` | [Sophisticated Storage](../entries/sophisticated-storage.md) |
+| Diamond Clump | `mekanism_utilities:diamond_clump` | [Mekanism:Utilities](../entries/mekanism-utilities.md) |
+| Diamond Coin | `libraryferret:diamond_coins_jtl` | [Library Ferret](../entries/library-ferret.md) |
+| Diamond Crystal | `mekanism_utilities:diamond_crystal` | [Mekanism:Utilities](../entries/mekanism-utilities.md) |
+| Diamond Drill | `createoreexcavation:diamond_drill` | [Create Ore Excavation](../entries/create-ore-excavation.md) |
+| Diamond Dust | `alltheores:diamond_dust` | [ATO - All the Ores](../entries/ato.md) |
+| Diamond Energy Cell (4B FE) | `grimstorage:energy_cell_diamond` | [Grim Storage Industries](../entries/grim-storage-industries.md) |
+| Diamond Experience Cell (50M XP) | `grimstorage:experience_cell_diamond` | [Grim Storage Industries](../entries/grim-storage-industries.md) |
+| Diamond Fluid Cell (65,536 B) | `grimstorage:fluid_cell_diamond` | [Grim Storage Industries](../entries/grim-storage-industries.md) |
+| Diamond Frame | `chestwright:diamond_frame` | [Chestwright](../entries/chestwright.md) |
+| Diamond Gear | `alltheores:diamond_gear` | [ATO - All the Ores](../entries/ato.md) |
+| Diamond Grit | `createaddition:diamond_grit` | [Create Crafts & Additions](../entries/createaddition.md) |
+| Diamond Grit Sand Paper | `createaddition:diamond_grit_sandpaper` | [Create Crafts & Additions](../entries/createaddition.md) |
+| Diamond Plate | `alltheores:diamond_plate` | [ATO - All the Ores](../entries/ato.md) |
+| Diamond Rod | `alltheores:diamond_rod` | [ATO - All the Ores](../entries/ato.md) |
+| Diamond Shard | `mekanism_utilities:diamond_shard` | [Mekanism:Utilities](../entries/mekanism-utilities.md) |
+| Diamond Shulker Box | `sophisticatedstorage:diamond_shulker_box` | [Sophisticated Storage](../entries/sophisticated-storage.md) |
+| Diamond Source Cell (1M) | `grimstorage:source_cell_diamond` | [Grim Storage Industries](../entries/grim-storage-industries.md) |
+| Diamond Storage Cell (1M) | `grimstorage:storage_cell_1m` | [Grim Storage Industries](../entries/grim-storage-industries.md) |
+| Diamond Tank | `sophisticatedstorage:diamond_tank` | [Sophisticated Storage](../entries/sophisticated-storage.md) |
+| Diamond to Netherite Tier Upgrade | `sophisticatedstorage:diamond_to_netherite_tier_upgrade` | [Sophisticated Storage](../entries/sophisticated-storage.md) |
+| Diamond Upgrade | `functionalstorage:diamond_upgrade` | [Functional Storage](../entries/functional-storage.md) |
+| Diamond Upgrade | `logisticsnetworks:diamond_upgrade` | [Logistics Networks](../entries/logistics-network.md) |
+| Diesel | `createdieselgenerators:diesel` | [Create: Diesel Generators](../entries/create-diesel-generators.md) |
+| Diesel Bucket | `createdieselgenerators:diesel_bucket` | [Create: Diesel Generators](../entries/create-diesel-generators.md) |
+| Diesel Engine | `createdieselgenerators:diesel_engine` | [Create: Diesel Generators](../entries/create-diesel-generators.md) |
 | Diesel Generators | `modern_industrialization:{lv,mv,hv}_diesel_generator` | [Modern Industrialization](../entries/modern-industrialization.md) |
+| Digital Adapter | `createaddition:digital_adapter` | [Create Crafts & Additions](../entries/createaddition.md) |
+| Digital Control Circuit | `mekanism_utilities:digital_control_circuit` | [Mekanism:Utilities](../entries/mekanism-utilities.md) |
+| Digital Universal Storage | `mekanism_utilities:digital_universal_storage` | [Mekanism:Utilities](../entries/mekanism-utilities.md) |
+| Digital Universal Storage Tier Installer | `mekanism_utilities:digital_universal_storage_tier_installer` | [Mekanism:Utilities](../entries/mekanism-utilities.md) |
+| Dimensional Anchor | `ars_arcane_matrix:dimension_anchor` | [Ars Arcane Matrix](../entries/ars-arcane-matrix.md) |
+| Dimensional Chest | `dimstorage:dimensional_chest` | [DimStorage](../entries/dimstorage.md) |
+| Dimensional Core | `dimstorage:dim_core` | [DimStorage](../entries/dimstorage.md) |
+| Dimensional Shard | `rftoolsbase:dimensionalshard` | [RFTools Base](../entries/rftools-base.md) |
+| Dimensional Shard Ore | `rftoolsbase:dimensionalshard_end` | [RFTools Base](../entries/rftools-base.md) |
+| Dimensional Shard Ore | `rftoolsbase:dimensionalshard_overworld` | [RFTools Base](../entries/rftools-base.md) |
+| Dimensional Shard Ore | `rftoolsbase:dimensionalshard_nether` | [RFTools Base](../entries/rftools-base.md) |
+| Dimensional Tablet | `dimstorage:dimensional_tablet` | [DimStorage](../entries/dimstorage.md) |
+| Dimensional Tank | `dimstorage:dimensional_tank` | [DimStorage](../entries/dimstorage.md) |
+| Dimensional Upgrade | `logisticsnetworks:dimensional_upgrade` | [Logistics Networks](../entries/logistics-network.md) |
+| Dimensional Wall | `dimstorage:dim_wall` | [DimStorage](../entries/dimstorage.md) |
+| Dirty Aethersent Dust | `createmetalwork:dirty_aethersent_dust` | [Create: Metalwork](../entries/create-metalwork.md) |
+| Dirty Aluminum Dust | `alltheores:dirty_aluminum_dust` | [ATO - All the Ores](../entries/ato.md) |
+| Dirty Aluminum Slurry | `alltheores:dirty_aluminum` | [ATO - All the Ores](../entries/ato.md) |
+| Dirty Amaramber Dust | `createmetalwork:dirty_amaramber_dust` | [Create: Metalwork](../entries/create-metalwork.md) |
+| Dirty Amethyst Slurry | `mekanism_utilities:dirty_amethyst_slurry` | [Mekanism:Utilities](../entries/mekanism-utilities.md) |
+| Dirty Ancient Scrap Dust | `createmetalwork:dirty_ancient_scrap_dust` | [Create: Metalwork](../entries/create-metalwork.md) |
+| Dirty Andesite Dust | `createmetalwork:dirty_andesite_dust` | [Create: Metalwork](../entries/create-metalwork.md) |
+| Dirty Certus Quartz Slurry | `mekanism_utilities:dirty_certus_quartz_slurry` | [Mekanism:Utilities](../entries/mekanism-utilities.md) |
+| Dirty Cincinnasite Dust | `createmetalwork:dirty_cincinnasite_dust` | [Create: Metalwork](../entries/create-metalwork.md) |
+| Dirty Coal Slurry | `mekanism_utilities:dirty_coal_slurry` | [Mekanism:Utilities](../entries/mekanism-utilities.md) |
+| Dirty Copper Dust | `alltheores:dirty_copper_dust` | [ATO - All the Ores](../entries/ato.md) |
+| Dirty Copper Slurry | `alltheores:dirty_copper` | [ATO - All the Ores](../entries/ato.md) |
+| Dirty Deepsilver Dust | `createmetalwork:dirty_deepsilver_dust` | [Create: Metalwork](../entries/create-metalwork.md) |
+| Dirty Diamond Slurry | `mekanism_utilities:dirty_diamond_slurry` | [Mekanism:Utilities](../entries/mekanism-utilities.md) |
+| Dirty Emerald Slurry | `mekanism_utilities:dirty_emerald_slurry` | [Mekanism:Utilities](../entries/mekanism-utilities.md) |
+| Dirty Entro Slurry | `mekanism_utilities:dirty_entro_slurry` | [Mekanism:Utilities](../entries/mekanism-utilities.md) |
+| Dirty Fluorite Slurry | `mekanism_utilities:dirty_fluorite_slurry` | [Mekanism:Utilities](../entries/mekanism-utilities.md) |
+| Dirty Gold Dust | `alltheores:dirty_gold_dust` | [ATO - All the Ores](../entries/ato.md) |
+| Dirty Gold Slurry | `alltheores:dirty_gold` | [ATO - All the Ores](../entries/ato.md) |
+| Dirty Iridium Dust | `alltheores:dirty_iridium_dust` | [ATO - All the Ores](../entries/ato.md) |
+| Dirty Iridium Slurry | `alltheores:dirty_iridium` | [ATO - All the Ores](../entries/ato.md) |
+| Dirty Iron Dust | `alltheores:dirty_iron_dust` | [ATO - All the Ores](../entries/ato.md) |
+| Dirty Iron Slurry | `alltheores:dirty_iron` | [ATO - All the Ores](../entries/ato.md) |
+| Dirty Lapis Lazuli Slurry | `mekanism_utilities:dirty_lapis_lazuli_slurry` | [Mekanism:Utilities](../entries/mekanism-utilities.md) |
+| Dirty Lead Dust | `alltheores:dirty_lead_dust` | [ATO - All the Ores](../entries/ato.md) |
+| Dirty Lead Slurry | `alltheores:dirty_lead` | [ATO - All the Ores](../entries/ato.md) |
+| Dirty Lithium Dust | `createmetalwork:dirty_lithium_dust` | [Create: Metalwork](../entries/create-metalwork.md) |
+| Dirty Naquadah Dust | `mekanism_extras:dirty_dust_naquadah` | [Mekanism Extras](../entries/mekanism-extras.md) |
+| Dirty Naquadah Slurry | `mekanism_extras:dirty_naquadah` | [Mekanism Extras](../entries/mekanism-extras.md) |
+| Dirty Netherite Slurry | `mekanism_utilities:dirty_netherite_slurry` | [Mekanism:Utilities](../entries/mekanism-utilities.md) |
+| Dirty Nickel Dust | `alltheores:dirty_nickel_dust` | [ATO - All the Ores](../entries/ato.md) |
+| Dirty Nickel Slurry | `alltheores:dirty_nickel` | [ATO - All the Ores](../entries/ato.md) |
+| Dirty Osmium Dust | `alltheores:dirty_osmium_dust` | [ATO - All the Ores](../entries/ato.md) |
+| Dirty Osmium Slurry | `alltheores:dirty_osmium` | [ATO - All the Ores](../entries/ato.md) |
+| Dirty Overload Slurry | `mekanism_utilities:dirty_overload_slurry` | [Mekanism:Utilities](../entries/mekanism-utilities.md) |
+| Dirty Platinum Dust | `alltheores:dirty_platinum_dust` | [ATO - All the Ores](../entries/ato.md) |
+| Dirty Platinum Slurry | `alltheores:dirty_platinum` | [ATO - All the Ores](../entries/ato.md) |
+| Dirty Quartz Slurry | `mekanism_utilities:dirty_quartz_slurry` | [Mekanism:Utilities](../entries/mekanism-utilities.md) |
+| Dirty Redstone Slurry | `mekanism_utilities:dirty_redstone_slurry` | [Mekanism:Utilities](../entries/mekanism-utilities.md) |
+| Dirty Silicon Slurry | `mekanism_utilities:dirty_silicon_slurry` | [Mekanism:Utilities](../entries/mekanism-utilities.md) |
+| Dirty Silver Dust | `alltheores:dirty_silver_dust` | [ATO - All the Ores](../entries/ato.md) |
+| Dirty Silver Slurry | `mekmm:dirty_silver` | [Mekanism:More Machine](../entries/mekanism-more-machine.md) |
+| Dirty Silver Slurry | `alltheores:dirty_silver` | [ATO - All the Ores](../entries/ato.md) |
+| Dirty Thallasium Dust | `createmetalwork:dirty_thallasium_dust` | [Create: Metalwork](../entries/create-metalwork.md) |
+| Dirty Tin Dust | `alltheores:dirty_tin_dust` | [ATO - All the Ores](../entries/ato.md) |
+| Dirty Tin Slurry | `alltheores:dirty_tin` | [ATO - All the Ores](../entries/ato.md) |
+| Dirty Tungsten Dust | `createmetalwork:dirty_tungsten_dust` | [Create: Metalwork](../entries/create-metalwork.md) |
+| Dirty Uranium Dust | `alltheores:dirty_uranium_dust` | [ATO - All the Ores](../entries/ato.md) |
+| Dirty Uranium Slurry | `alltheores:dirty_uranium` | [ATO - All the Ores](../entries/ato.md) |
+| Dirty Zinc Dust | `alltheores:dirty_zinc_dust` | [ATO - All the Ores](../entries/ato.md) |
+| Dirty Zinc Slurry | `alltheores:dirty_zinc` | [ATO - All the Ores](../entries/ato.md) |
+| Dissolver | `alchemistry:dissolver` | [Alchemistry](../entries/alchemistry.md) |
+| Distillation Controller | `createdieselgenerators:distillation_controller` | [Create: Diesel Generators](../entries/create-diesel-generators.md) |
+| Distillation Tank | `createdieselgenerators:distillation_tank` | [Create: Diesel Generators](../entries/create-diesel-generators.md) |
 | Distillation Tower | `modern_industrialization:distillation_tower` | [Modern Industrialization](../entries/modern-industrialization.md) |
 | Distillery | `modern_industrialization:distillery` | [Modern Industrialization](../entries/modern-industrialization.md) |
+| Distributor Module | `modularrouters:distributor_module` | [Modular Routers](../entries/modular-routers.md) |
+| Divine Shield | `stevescarts:module_divine_shield` | [StevesCarts2](../entries/creeperhost-presents-steves-carts.md) |
 | Doom Powder | `armageddon_mod:doom_powder` | [Armageddon](../entries/armageddon.md) |
 | Double and quad rods | `modern_industrialization:*_fuel_rod_{double,quad}` | [Modern Industrialization](../entries/modern-industrialization.md) |
 | Double ingots | `modern_industrialization:*_double_ingot` | [Modern Industrialization](../entries/modern-industrialization.md) |
+| Dragon's Breath | `create_dragons_plus:dragon_breath` | [Create: Dragons Plus](../entries/create-dragons-plus.md) |
+| Dragon's Breath Bucket | `create_dragons_plus:dragon_breath_bucket` | [Create: Dragons Plus](../entries/create-dragons-plus.md) |
+| Dragon's Breath Cauldron | `create_dragons_plus:dragon_breath_cauldron` | [Create: Dragons Plus](../entries/create-dragons-plus.md) |
+| Dragon Tree Crafting Table | `visualworkbench:betterend/dragon_tree_crafting_table` | [Visual Workbench](../entries/visual-workbench.md) |
+| Dreadful Dirt | `mob_grinding_utils:dreadful_dirt` | [Mob Grinding Utils](../entries/mob-grinding-utils.md) |
+| Drilling Machine | `createoreexcavation:drilling_machine` | [Create Ore Excavation](../entries/create-ore-excavation.md) |
+| Drill Intelligence | `stevescarts:module_drill_intelligence` | [StevesCarts2](../entries/creeperhost-presents-steves-carts.md) |
+| Dripping Upgrade | `functionalstorage:dripping_upgrade` | [Functional Storage](../entries/functional-storage.md) |
+| Drop-off Chest | `chestwright:drop_off_chest` | [Chestwright](../entries/chestwright.md) |
+| Drop-off Pad | `chestwright:drop_off_pad` | [Chestwright](../entries/chestwright.md) |
+| Dropper Module | `modularrouters:dropper_module` | [Modular Routers](../entries/modular-routers.md) |
+| Dry Gunpowder Cake | `tacz_c:gunpowder_cake_dry` | [Timeless and Classics Zero: Creatified](../entries/create-timeless-and-classics-zero-tacz-port.md) |
+| Dubnium | `chemlib:dubnium` | [ChemLib](../entries/chemlib.md) |
+| Dung Brick | `create_blaze_burner_fuels:dung_brick` | [Create: Blaze Burner Fuels](../entries/create-blaze-burner-fuels.md) |
+| Dungeon locks / hazards | `cataclysm:{door_of_seal,emp,obsidian_explosion_trap_bricks,purpur_void_rune_trap_block,end_stone_teleport_trap_bricks,sandstone_falling_trap,sandstone_ignite_trap,sandstone_poison_dart_trap,pointed_icicle,goddess_statue,dungeon_block}` | [L_Ender's Cataclysm](../entries/lendercataclysm.md) |
+| Durability Filter | `logisticsnetworks:durability_filter` | [Logistics Networks](../entries/logistics-network.md) |
 | Dusts and tiny dusts | `modern_industrialization:*_dust`, `modern_industrialization:*_tiny_dust` | [Modern Industrialization](../entries/modern-industrialization.md) |
 | Dying Star | `armageddon_mod:dying_star` | [Armageddon](../entries/armageddon.md) |
+| Dynamic Pane | `stevescarts:component_dynamic_pane` | [StevesCarts2](../entries/creeperhost-presents-steves-carts.md) |
+| Dynamite | `stevescarts:component_dynamite` | [StevesCarts2](../entries/creeperhost-presents-steves-carts.md) |
+| Dynamite Carrier | `stevescarts:module_dynamite_carrier` | [StevesCarts2](../entries/creeperhost-presents-steves-carts.md) |
+| Dysprosium | `chemlib:dysprosium` | [ChemLib](../entries/chemlib.md) |
+| Dysprosium Block | `chemlib:dysprosium_metal_block` | [ChemLib](../entries/chemlib.md) |
+| Dysprosium Dust | `chemlib:dysprosium_dust` | [ChemLib](../entries/chemlib.md) |
+| Dysprosium Ingot | `chemlib:dysprosium_ingot` | [ChemLib](../entries/chemlib.md) |
+| Dysprosium Nugget | `chemlib:dysprosium_nugget` | [ChemLib](../entries/chemlib.md) |
+| Dysprosium Plate | `chemlib:dysprosium_plate` | [ChemLib](../entries/chemlib.md) |
+| Earth | `rep_ae2_bridge:earth` | [Replication AE2 Bridge](../entries/replication-ae2-bridge.md) |
+| Earth Infused Turret | `ars_elemental:earth_turret` | [Ars Elemental](../entries/ars-elemental.md) |
+| Earth Matter | `replicatemekanism:earth_matter` | [ReplicateMekanism](../entries/replicatemekanism.md) |
+| Ebony Crafting Table | `visualworkbench:biomeswevegone/ebony_crafting_table` | [Visual Workbench](../entries/visual-workbench.md) |
 | Echoing Scrap | `armageddon_mod:echoing_scrap` | [Armageddon](../entries/armageddon.md) |
+| Echo Soulite Alloy | `grimstorage:echo_soulite_alloy` | [Grim Storage Industries](../entries/grim-storage-industries.md) |
+| Echo Soulite Ore | `grimstorage:echo_soulite_ore` | [Grim Storage Industries](../entries/grim-storage-industries.md) |
+| Echo Soulite Shard | `grimstorage:echo_soulite_shard` | [Grim Storage Industries](../entries/grim-storage-industries.md) |
 | Eclipsium Alloy | `armageddon_mod:eclipsium_alloy` | [Armageddon](../entries/armageddon.md) |
+| Einsteinium | `chemlib:einsteinium` | [ChemLib](../entries/chemlib.md) |
+| Elastic Alloy | `mekanism_utilities:elastic_alloy` | [Mekanism:Utilities](../entries/mekanism-utilities.md) |
 | Electric Blast Furnace | `modern_industrialization:electric_blast_furnace` | [Modern Industrialization](../entries/modern-industrialization.md) |
+| Electric Motor | `createaddition:electric_motor` | [Create Crafts & Additions](../entries/createaddition.md) |
+| Electric Pump | `createaddition:electric_pump` | [Create Crafts & Additions](../entries/createaddition.md) |
 | Electrolyzer | `modern_industrialization:electrolyzer` | [Modern Industrialization](../entries/modern-industrialization.md) |
+| Electrum Block | `alltheores:electrum_block` | [ATO - All the Ores](../entries/ato.md) |
+| Electrum Block | `createaddition:electrum_block` | [Create Crafts & Additions](../entries/createaddition.md) |
+| Electrum Dust | `alltheores:electrum_dust` | [ATO - All the Ores](../entries/ato.md) |
+| Electrum Gear | `alltheores:electrum_gear` | [ATO - All the Ores](../entries/ato.md) |
+| Electrum Ingot | `createaddition:electrum_ingot` | [Create Crafts & Additions](../entries/createaddition.md) |
+| Electrum Ingot | `alltheores:electrum_ingot` | [ATO - All the Ores](../entries/ato.md) |
+| Electrum Nugget | `alltheores:electrum_nugget` | [ATO - All the Ores](../entries/ato.md) |
+| Electrum Nugget | `createaddition:electrum_nugget` | [Create Crafts & Additions](../entries/createaddition.md) |
+| Electrum Plate | `alltheores:electrum_plate` | [ATO - All the Ores](../entries/ato.md) |
+| Electrum Rod | `createaddition:electrum_rod` | [Create Crafts & Additions](../entries/createaddition.md) |
+| Electrum Rod | `alltheores:electrum_rod` | [ATO - All the Ores](../entries/ato.md) |
+| Electrum Sheet | `createaddition:electrum_sheet` | [Create Crafts & Additions](../entries/createaddition.md) |
+| Electrum Spool | `createaddition:electrum_spool` | [Create Crafts & Additions](../entries/createaddition.md) |
+| Electrum Wire | `createaddition:electrum_wire` | [Create Crafts & Additions](../entries/createaddition.md) |
+| Elite Centrifuging Factory | `mekmm:elite_centrifuging_factory` | [Mekanism:More Machine](../entries/mekanism-more-machine.md) |
+| Elite Crystallizing Factory | `mekmm:elite_crystallizing_factory` | [Mekanism:More Machine](../entries/mekanism-more-machine.md) |
+| Elite Dissolving Factory | `mekmm:elite_dissolving_factory` | [Mekanism:More Machine](../entries/mekanism-more-machine.md) |
+| Elite Imaginator | `replicatemekanism:imaginator_elite` | [ReplicateMekanism](../entries/replicatemekanism.md) |
+| Elite Lathe Factory | `mekmm:elite_lathing_factory` | [Mekanism:More Machine](../entries/mekanism-more-machine.md) |
+| Elite Liquifying Factory | `mekmm:elite_liquifying_factory` | [Mekanism:More Machine](../entries/mekanism-more-machine.md) |
+| Elite Max Chemical Tank | `mekmm:elite_max_chemical_tank` | [Mekanism:More Machine](../entries/mekanism-more-machine.md) |
+| Elite Mid Chemical Tank | `mekmm:elite_mid_chemical_tank` | [Mekanism:More Machine](../entries/mekanism-more-machine.md) |
+| Elite Oxidizing Factory | `mekmm:elite_oxidizing_factory` | [Mekanism:More Machine](../entries/mekanism-more-machine.md) |
+| Elite Painting Factory | `mekmm:elite_painting_factory` | [Mekanism:More Machine](../entries/mekanism-more-machine.md) |
+| Elite Pigment Extracting Factory | `mekmm:elite_pigment_extracting_factory` | [Mekanism:More Machine](../entries/mekanism-more-machine.md) |
+| Elite Planting Factory | `mekmm:elite_planting_factory` | [Mekanism:More Machine](../entries/mekanism-more-machine.md) |
+| Elite Pressing Factory | `mekmm:elite_pressing_factory` | [Mekanism:More Machine](../entries/mekanism-more-machine.md) |
+| Elite Pressurised Reacting Factory | `mekmm:elite_pressurised_reacting_factory` | [Mekanism:More Machine](../entries/mekanism-more-machine.md) |
+| Elite Reality Collapser | `replicatemekanism:collapser_elite` | [ReplicateMekanism](../entries/replicatemekanism.md) |
+| Elite Recycling Factory | `mekmm:elite_recycling_factory` | [Mekanism:More Machine](../entries/mekanism-more-machine.md) |
+| Elite Replicating Factory | `mekmm:elite_replicating_factory` | [Mekanism:More Machine](../entries/mekanism-more-machine.md) |
+| Elite Rolling Mill Factory | `mekmm:elite_rolling_mill_factory` | [Mekanism:More Machine](../entries/mekanism-more-machine.md) |
+| Elite Smelting Factory | `mekanism_utilities:elite_smelting_factory` | [Mekanism:Utilities](../entries/mekanism-utilities.md) |
+| Elite Stamping Factory | `mekmm:elite_stamping_factory` | [Mekanism:More Machine](../entries/mekanism-more-machine.md) |
+| Elite Thermal Evaporation Block | `morethermalevaporation:elite_thermal_evaporation_block` | [Mekanism: More Thermal Evaporation](../entries/morethermalevaporation.md) |
+| Elite Thermal Evaporation Compact | `morethermalevaporation:elite_thermal_evaporation_compact` | [Mekanism: More Thermal Evaporation](../entries/morethermalevaporation.md) |
+| Elite Thermal Evaporation Controller | `morethermalevaporation:elite_thermal_evaporation_controller` | [Mekanism: More Thermal Evaporation](../entries/morethermalevaporation.md) |
+| Elite Thermal Evaporation Valve | `morethermalevaporation:elite_thermal_evaporation_valve` | [Mekanism: More Thermal Evaporation](../entries/morethermalevaporation.md) |
+| Elite Washing Factory | `mekmm:elite_washing_factory` | [Mekanism:More Machine](../entries/mekanism-more-machine.md) |
 | Elvenite | `armageddon_mod:{elvenite_ore,raw_elvenite,elvenite_ingot,elvenite_nugget,elvenite_block}` | [Armageddon](../entries/armageddon.md) |
+| Emerald Clump | `mekanism_utilities:emerald_clump` | [Mekanism:Utilities](../entries/mekanism-utilities.md) |
+| Emerald Coin | `libraryferret:emerald_coins_jtl` | [Library Ferret](../entries/library-ferret.md) |
+| Emerald Crystal | `mekanism_utilities:emerald_crystal` | [Mekanism:Utilities](../entries/mekanism-utilities.md) |
+| Emerald Shard | `mekanism_utilities:emerald_shard` | [Mekanism:Utilities](../entries/mekanism-utilities.md) |
+| Empty Cartridge Primer Cups | `tacz_c:empty_primer_cups` | [Timeless and Classics Zero: Creatified](../entries/create-timeless-and-classics-zero-tacz-port.md) |
+| Empty Disk | `stevescarts:component_empty_disk` | [StevesCarts2](../entries/creeperhost-presents-steves-carts.md) |
+| Empty Fan Catalyst | `create_connected:empty_fan_catalyst` | [Create: Connected](../entries/create-connected.md) |
+| Empty Spool | `createaddition:spool` | [Create Crafts & Additions](../entries/createaddition.md) |
+| Encased Arcane Pipe | `create_wizardry:encased_arcane_pipe` | [Create: Wizardry](../entries/create-wizardry.md) |
+| Encased Chain Cogwheel | `create_connected:encased_chain_cogwheel` | [Create: Connected](../entries/create-connected.md) |
+| Encased Fan | `createenchantablemachinery:enchantable_encased_fan` | [Create: Enchantable Machinery](../entries/create-enchantable-machinery.md) |
+| Enchanted Archwood Charcoal | `ars_arcane_matrix:enchanted_archwood_charcoal` | [Ars Arcane Matrix](../entries/ars-arcane-matrix.md) |
+| Enchanted Archwood Charcoal Block | `ars_arcane_matrix:enchanted_archwood_charcoal_block` | [Ars Arcane Matrix](../entries/ars-arcane-matrix.md) |
+| Enchanted Crystal | `ars_arcane_matrix:enchanted_crystal` | [Ars Arcane Matrix](../entries/ars-arcane-matrix.md) |
+| Enchanted Depot | `create_spellbook:arcane_depot` | [Arcane Kinetics](../entries/arcane-kinetics.md) |
+| Enchanted Machine Upgrade Component | `ars_arcane_matrix:enchanted_machine_upgrade_component` | [Ars Arcane Matrix](../entries/ars-arcane-matrix.md) |
+| Enchanter | `stevescarts:module_enchanter` | [StevesCarts2](../entries/creeperhost-presents-steves-carts.md) |
+| Enchanter's Upgrade | `arssophisticatedcompat:enchanters_upgrade` | [Sophisticated Backpacks: Ars Compat](../entries/sophisticated-backpacks-ars-compat-sophisticated.md) |
+| Enchanter's Upgrade | `arssophisticatedstoragecompat:enchanters_upgrade` | [Sophisticated Storage: Ars Compat](../entries/sophisticated-storage-ars-compat-sophisticated.md) |
+| Enchanting Template | `create_enchantment_industry:enchanting_template` | [Create: Enchantment Industry](../entries/create-enchantment-industry.md) |
+| End Aluminum Ore | `alltheores:end_aluminum_ore` | [ATO - All the Ores](../entries/ato.md) |
+| End Cinnabar Ore | `alltheores:end_cinnabar_ore` | [ATO - All the Ores](../entries/ato.md) |
+| Ender | `rep_ae2_bridge:ender` | [Replication AE2 Bridge](../entries/replication-ae2-bridge.md) |
+| Ender Dragon Death Muffler | `mob_grinding_utils:dragon_muffler` | [Mob Grinding Utils](../entries/mob-grinding-utils.md) |
+| Ender Drawer | `functionalstorage:ender_drawer` | [Functional Storage](../entries/functional-storage.md) |
+| Ender Inhibitor Active | `mob_grinding_utils:ender_inhibitor_on` | [Mob Grinding Utils](../entries/mob-grinding-utils.md) |
+| Ender Inhibitor Inactive | `mob_grinding_utils:ender_inhibitor_off` | [Mob Grinding Utils](../entries/mob-grinding-utils.md) |
+| Enderium Block | `alltheores:enderium_block` | [ATO - All the Ores](../entries/ato.md) |
+| Enderium Dust | `alltheores:enderium_dust` | [ATO - All the Ores](../entries/ato.md) |
+| Enderium Gear | `alltheores:enderium_gear` | [ATO - All the Ores](../entries/ato.md) |
+| Enderium Ingot | `alltheores:enderium_ingot` | [ATO - All the Ores](../entries/ato.md) |
+| Enderium Nugget | `alltheores:enderium_nugget` | [ATO - All the Ores](../entries/ato.md) |
+| Enderium Plate | `alltheores:enderium_plate` | [ATO - All the Ores](../entries/ato.md) |
+| Enderium Rod | `alltheores:enderium_rod` | [ATO - All the Ores](../entries/ato.md) |
+| Ender Linker | `sophisticatedcore:ender_linker` | [Sophisticated Core](../entries/sophisticated-core.md) |
+| Ender Matter | `replicatemekanism:ender_matter` | [ReplicateMekanism](../entries/replicatemekanism.md) |
+| Ender Pocket Watch | `chestwright:ender_pocket_watch` | [Chestwright](../entries/chestwright.md) |
+| Ender Source Jar | `ars_additions:ender_source_jar` | [Ars Additions](../entries/ars-additions.md) |
+| Ender Woven Bag | `create_enchantment_industry:ender_woven_bag` | [Create: Enchantment Industry](../entries/create-enchantment-industry.md) |
+| End Fluorite Ore | `alltheores:end_fluorite_ore` | [ATO - All the Ores](../entries/ato.md) |
+| End Iridium Ore | `alltheores:end_iridium_ore` | [ATO - All the Ores](../entries/ato.md) |
+| End Lead Ore | `alltheores:end_lead_ore` | [ATO - All the Ores](../entries/ato.md) |
+| Endlotus Crafting Table | `visualworkbench:betterend/end_lotus_crafting_table` | [Visual Workbench](../entries/visual-workbench.md) |
+| End Naquadah Ore | `mekanism_extras:end_naquadah_ore` | [Mekanism Extras](../entries/mekanism-extras.md) |
+| End, Nether, Chorus, Stone decor | `cataclysm:{chorus_*,frosted_stone_*,obsidian_bricks,obsidian_brick_*,obsidian_pillar,obsidian_fence,polished_obsidian,polished_obsidian_*,chiseled_obsidian_bricks,purpur_tiles,purpur_tile_*,purpur_wall,chiseled_purpur_block,polished_end_stone,polished_end_stone_*,end_stone_pillar,chiseled_end_stone_bricks,stone_tiles,stone_tile_*,stone_pillar,chiseled_stone_brick_pillar,prismarine_brick_*,quartz_brick_wall,blackstone_pillar,polished_sandstone,void_crystal,void_infused_end_stone_bricks,void_lantern_block,void_purpur_tiles,void_stone}` | [L_Ender's Cataclysm](../entries/lendercataclysm.md) |
+| End Nickel Ore | `alltheores:end_nickel_ore` | [ATO - All the Ores](../entries/ato.md) |
+| End Osmium Ore | `alltheores:end_osmium_ore` | [ATO - All the Ores](../entries/ato.md) |
+| End Peridot Ore | `alltheores:end_peridot_ore` | [ATO - All the Ores](../entries/ato.md) |
+| End Platinum Ore | `alltheores:end_platinum_ore` | [ATO - All the Ores](../entries/ato.md) |
+| End Ruby Ore | `alltheores:end_ruby_ore` | [ATO - All the Ores](../entries/ato.md) |
+| End Salt Ore | `alltheores:end_salt_ore` | [ATO - All the Ores](../entries/ato.md) |
+| End Sapphire Ore | `alltheores:end_sapphire_ore` | [ATO - All the Ores](../entries/ato.md) |
+| End Silver Ore | `alltheores:end_silver_ore` | [ATO - All the Ores](../entries/ato.md) |
+| End Sulfur Ore | `alltheores:end_sulfur_ore` | [ATO - All the Ores](../entries/ato.md) |
+| End Tin Ore | `alltheores:end_tin_ore` | [ATO - All the Ores](../entries/ato.md) |
+| End Uranium Ore | `alltheores:end_uranium_ore` | [ATO - All the Ores](../entries/ato.md) |
+| End Zinc Ore | `alltheores:end_zinc_ore` | [ATO - All the Ores](../entries/ato.md) |
+| Energy Distributor Module | `modularrouters:energy_distributor_module` | [Modular Routers](../entries/modular-routers.md) |
 | Energy hatches | `modern_industrialization:{lv,mv,hv,ev,superconductor}_energy_{input,output}_hatch` | [Modern Industrialization](../entries/modern-industrialization.md) |
+| Energy Output Module | `modularrouters:energy_output_module` | [Modular Routers](../entries/modular-routers.md) |
+| Energy Provider | `createappliedkinetics:energy_provider` | [Create: Applied Kinetics](../entries/create-applied-kinetics.md) |
+| Energy Trash Can | `trashcans:energy_trash_can` | [Trash Cans](../entries/trash-cans.md) |
+| Energy Upgrade | `modularrouters:energy_upgrade` | [Modular Routers](../entries/modular-routers.md) |
+| Engine Piston | `createdieselgenerators:engine_piston` | [Create: Diesel Generators](../entries/create-diesel-generators.md) |
+| Engine Silencer | `createdieselgenerators:engine_silencer` | [Create: Diesel Generators](../entries/create-diesel-generators.md) |
+| Engine Turbocharger | `createdieselgenerators:engine_turbocharger` | [Create: Diesel Generators](../entries/create-diesel-generators.md) |
+| Enhanced Galgadorian Block | `stevescarts:enhanced_galgadorian_metal` | [StevesCarts2](../entries/creeperhost-presents-steves-carts.md) |
+| Enhanced Galgadorian Metal | `stevescarts:component_enhanced_galgadorian_metal` | [StevesCarts2](../entries/creeperhost-presents-steves-carts.md) |
+| Enriched Amethyst | `mekanism_utilities:enriched_amethyst` | [Mekanism:Utilities](../entries/mekanism-utilities.md) |
+| Enriched Glowstone | `mekanism_utilities:enriched_glowstone` | [Mekanism:Utilities](../entries/mekanism-utilities.md) |
+| Enriched Lapis Lazuli | `mekanism_utilities:enriched_lapis_lazuli` | [Mekanism:Utilities](../entries/mekanism-utilities.md) |
+| Enriched Lead | `mekanism_extras:enriched_lead` | [Mekanism Extras](../entries/mekanism-extras.md) |
+| Enriched Machine Upgrade Component | `ars_arcane_matrix:enriched_machine_upgrade_component` | [Ars Arcane Matrix](../entries/ars-arcane-matrix.md) |
+| Enriched Mineral Crystal | `ars_arcane_matrix:enriched_mineral_crystal` | [Ars Arcane Matrix](../entries/ars-arcane-matrix.md) |
+| Enriched Osmium | `mekanism_extras:enriched_osmium` | [Mekanism Extras](../entries/mekanism-extras.md) |
+| Enriched Radiance | `mekanism_extras:enriched_radiance` | [Mekanism Extras](../entries/mekanism-extras.md) |
+| Enriched Replica | `replicatemekanism:enriched_replica` | [ReplicateMekanism](../entries/replicatemekanism.md) |
+| Enriched Shining | `mekanism_extras:enriched_shining` | [Mekanism Extras](../entries/mekanism-extras.md) |
+| Enriched Spectrum | `mekanism_extras:enriched_spectrum` | [Mekanism Extras](../entries/mekanism-extras.md) |
+| Enriched Thermonuclear | `mekanism_extras:enriched_thermonuclear` | [Mekanism Extras](../entries/mekanism-extras.md) |
+| Enriched Xp | `mekanism_utilities:enriched_xp` | [Mekanism:Utilities](../entries/mekanism-utilities.md) |
+| Entity Analyzer | `stevescarts:component_entity_analyzer` | [StevesCarts2](../entries/creeperhost-presents-steves-carts.md) |
+| Entity Conveyor | `mob_grinding_utils:entity_conveyor` | [Mob Grinding Utils](../entries/mob-grinding-utils.md) |
+| `entity.create_blaze_burner_fuels.dung_brick_projectile` | `create_blaze_burner_fuels:dung_brick_projectile` | [Create: Blaze Burner Fuels](../entries/create-blaze-burner-fuels.md) |
+| Entity Detector: Animal | `stevescarts:module_entity_detector_animal` | [StevesCarts2](../entries/creeperhost-presents-steves-carts.md) |
+| Entity Detector: Bat | `stevescarts:module_entity_detector_bat` | [StevesCarts2](../entries/creeperhost-presents-steves-carts.md) |
+| Entity Detector: Monster | `stevescarts:module_entity_detector_monster` | [StevesCarts2](../entries/creeperhost-presents-steves-carts.md) |
+| Entity Detector: Player | `stevescarts:module_entity_detector_player` | [StevesCarts2](../entries/creeperhost-presents-steves-carts.md) |
+| Entity Detector: Villager | `stevescarts:module_entity_detector_villager` | [StevesCarts2](../entries/creeperhost-presents-steves-carts.md) |
+| Entity Filter | `createdieselgenerators:entity_filter` | [Create: Diesel Generators](../entries/create-diesel-generators.md) |
+| Entity Scanner | `stevescarts:component_entity_scanner` | [StevesCarts2](../entries/creeperhost-presents-steves-carts.md) |
+| entity.sophisticatedbackpacks.everlasting_backpack_item | `sophisticatedbackpacks:everlasting_backpack_item` | [Sophisticated Backpacks](../entries/sophisticated-backpacks.md) |
+| Entity Spawner | `mob_grinding_utils:entity_spawner` | [Mob Grinding Utils](../entries/mob-grinding-utils.md) |
+| Entity Spawner Height Upgrade | `mob_grinding_utils:spawner_upgrade_height` | [Mob Grinding Utils](../entries/mob-grinding-utils.md) |
+| Entity Spawner Width Upgrade | `mob_grinding_utils:spawner_upgrade_width` | [Mob Grinding Utils](../entries/mob-grinding-utils.md) |
+| Entro Clump | `mekanism_utilities:entro_clump` | [Mekanism:Utilities](../entries/mekanism-utilities.md) |
+| Entro Crystal | `mekanism_utilities:entro_crystal` | [Mekanism:Utilities](../entries/mekanism-utilities.md) |
+| Entro Ore | `mekanism_utilities:entro_ore` | [Mekanism:Utilities](../entries/mekanism-utilities.md) |
+| Entro Shard | `mekanism_utilities:entro_shard` | [Mekanism:Utilities](../entries/mekanism-utilities.md) |
+| Epinephrine | `chemlib:epinephrine` | [ChemLib](../entries/chemlib.md) |
+| Epinephrine Bucket | `chemlib:epinephrine_bucket` | [ChemLib](../entries/chemlib.md) |
+| Erbium | `chemlib:erbium` | [ChemLib](../entries/chemlib.md) |
+| Erbium Block | `chemlib:erbium_metal_block` | [ChemLib](../entries/chemlib.md) |
+| Erbium Dust | `chemlib:erbium_dust` | [ChemLib](../entries/chemlib.md) |
+| Erbium Ingot | `chemlib:erbium_ingot` | [ChemLib](../entries/chemlib.md) |
+| Erbium Nugget | `chemlib:erbium_nugget` | [ChemLib](../entries/chemlib.md) |
+| Erbium Plate | `chemlib:erbium_plate` | [ChemLib](../entries/chemlib.md) |
+| Ethane | `chemlib:ethane` | [ChemLib](../entries/chemlib.md) |
+| Ethane Gas Bucket | `chemlib:ethane_bucket` | [ChemLib](../entries/chemlib.md) |
+| Ethanol | `chemlib:ethanol` | [ChemLib](../entries/chemlib.md) |
+| Ethanol | `createdieselgenerators:ethanol` | [Create: Diesel Generators](../entries/create-diesel-generators.md) |
+| Ethanol Bucket | `createdieselgenerators:ethanol_bucket` | [Create: Diesel Generators](../entries/create-diesel-generators.md) |
+| Ethanol Bucket | `chemlib:ethanol_bucket` | [ChemLib](../entries/chemlib.md) |
+| Ethylene | `chemlib:ethylene` | [ChemLib](../entries/chemlib.md) |
+| Ethylene Gas Bucket | `chemlib:ethylene_bucket` | [ChemLib](../entries/chemlib.md) |
 | EU P2P Tunnel | `modern_industrialization:energy_p2p_tunnel` | [Modern Industrialization](../entries/modern-industrialization.md) |
+| Europium | `chemlib:europium` | [ChemLib](../entries/chemlib.md) |
+| Europium Block | `chemlib:europium_metal_block` | [ChemLib](../entries/chemlib.md) |
+| Europium Dust | `chemlib:europium_dust` | [ChemLib](../entries/chemlib.md) |
+| Europium Ingot | `chemlib:europium_ingot` | [ChemLib](../entries/chemlib.md) |
+| Europium Nugget | `chemlib:europium_nugget` | [ChemLib](../entries/chemlib.md) |
+| Europium Plate | `chemlib:europium_plate` | [ChemLib](../entries/chemlib.md) |
 | EV cables | `modern_industrialization:{annealed_copper,platinum}_cable` | [Modern Industrialization](../entries/modern-industrialization.md) |
+| Everlasting Upgrade | `sophisticatedbackpacks:everlasting_upgrade` | [Sophisticated Backpacks](../entries/sophisticated-backpacks.md) |
+| EV EU Cable | `moderndynamics:ev_cable` | [Modern Dynamics](../entries/modern-dynamics.md) |
+| Experience Bank | `stevescarts:module_experience_bank` | [StevesCarts2](../entries/creeperhost-presents-steves-carts.md) |
+| Experience Hatch | `create_enchantment_industry:experience_hatch` | [Create: Enchantment Industry](../entries/create-enchantment-industry.md) |
+| Experience Lantern | `create_enchantment_industry:experience_lantern` | [Create: Enchantment Industry](../entries/create-enchantment-industry.md) |
+| Experience Pump Upgrade | `sophisticatedbackpacks:xp_pump_upgrade` | [Sophisticated Backpacks](../entries/sophisticated-backpacks.md) |
+| Experience Pump Upgrade | `sophisticatedstorage:xp_pump_upgrade` | [Sophisticated Storage](../entries/sophisticated-storage.md) |
+| Explosive Easter Egg | `stevescarts:component_explosive_easter_egg` | [StevesCarts2](../entries/creeperhost-presents-steves-carts.md) |
+| Export Bus | `grimstorage:export_bus` | [Grim Storage Industries](../entries/grim-storage-industries.md) |
+| Export Tile | `chestwright:export_tile` | [Chestwright](../entries/chestwright.md) |
+| Extended Ammo Assembly Assembler | `appliedtacz:extended_tacz_assembler_ammo` | [AppliedTaCZ](../entries/applied-tacz.md) |
+| Extended Attachment Assembler | `appliedtacz:extended_tacz_assembler_attachment` | [AppliedTaCZ](../entries/applied-tacz.md) |
+| Extended Gun Smith Assembler | `appliedtacz:extended_tacz_assembler_gun` | [AppliedTaCZ](../entries/applied-tacz.md) |
+| External Distributor | `stevescarts:blockdistributor` | [StevesCarts2](../entries/creeperhost-presents-steves-carts.md) |
+| Extractor | `moderndynamics:extractor` | [Modern Dynamics](../entries/modern-dynamics.md) |
+| Extreme Melter | `stevescarts:module_extreme_melter` | [StevesCarts2](../entries/creeperhost-presents-steves-carts.md) |
+| Extruder Module Mk1 | `modularrouters:extruder_module_1` | [Modular Routers](../entries/modular-routers.md) |
+| Extruder Module Mk2 | `modularrouters:extruder_module_2` | [Modular Routers](../entries/modular-routers.md) |
+| Eye of Galgador | `stevescarts:component_eye_of_galgador` | [StevesCarts2](../entries/creeperhost-presents-steves-carts.md) |
+| Facade | `xnet:facade` | [XNet](../entries/xnet.md) |
+| Fan Blasting Catalyst | `create_connected:fan_blasting_catalyst` | [Create: Connected](../entries/create-connected.md) |
+| Fan Chocolate Coating Catalyst | `create_connected:fan_chocolate_coating_catalyst` | [Create: Connected](../entries/create-connected.md) |
+| Fancy Seared Bricks | `hephaestus:seared_fancy_bricks` | [Hephaestus Forge](../entries/hephaestus-forge.md) |
+| Fancy Seared Brick Slab | `hephaestus:seared_fancy_bricks_slab` | [Hephaestus Forge](../entries/hephaestus-forge.md) |
+| Fancy Seared Brick Stairs | `hephaestus:seared_fancy_bricks_stairs` | [Hephaestus Forge](../entries/hephaestus-forge.md) |
+| Fancy Seared Brick Wall | `hephaestus:seared_fancy_bricks_wall` | [Hephaestus Forge](../entries/hephaestus-forge.md) |
+| Fan Ending Catalyst with Dragon Head | `create_connected:fan_ending_catalyst_dragon_head` | [Create: Connected](../entries/create-connected.md) |
+| Fan Ending Catalyst with Dragon's Breath | `create_connected:fan_ending_catalyst_dragons_breath` | [Create: Connected](../entries/create-connected.md) |
+| Fan Enriched Catalyst | `create_connected:fan_enriched_catalyst` | [Create: Connected](../entries/create-connected.md) |
+| Fan Exploding Catalyst | `create_connected:fan_exploding_catalyst` | [Create: Connected](../entries/create-connected.md) |
+| Fan Freezing Catalyst | `create_connected:fan_freezing_catalyst` | [Create: Connected](../entries/create-connected.md) |
+| Fan Glooming Catalyst | `create_connected:fan_glooming_catalyst` | [Create: Connected](../entries/create-connected.md) |
+| Fan Haunting Catalyst | `create_connected:fan_haunting_catalyst` | [Create: Connected](../entries/create-connected.md) |
+| Fan Honey Coating Catalyst | `create_connected:fan_honey_coating_catalyst` | [Create: Connected](../entries/create-connected.md) |
+| Fan Purifying Catalyst | `create_connected:fan_purifying_catalyst` | [Create: Connected](../entries/create-connected.md) |
+| Fan Resonance Catalyst | `create_connected:fan_resonance_catalyst` | [Create: Connected](../entries/create-connected.md) |
+| Fan Sanding Catalyst | `create_connected:fan_sanding_catalyst` | [Create: Connected](../entries/create-connected.md) |
+| Fan Sculking Catalyst | `create_connected:fan_sculking_catalyst` | [Create: Connected](../entries/create-connected.md) |
+| Fan Seething Catalyst | `create_connected:fan_seething_catalyst` | [Create: Connected](../entries/create-connected.md) |
+| Fan Smoking Catalyst | `create_connected:fan_smoking_catalyst` | [Create: Connected](../entries/create-connected.md) |
+| Fan Soul Stripping Catalyst | `create_connected:fan_soul_stripping_catalyst` | [Create: Connected](../entries/create-connected.md) |
+| Fan Transmutation Catalyst | `create_connected:fan_transmutation_catalyst` | [Create: Connected](../entries/create-connected.md) |
+| Fan Washing Catalyst | `create_connected:fan_splashing_catalyst` | [Create: Connected](../entries/create-connected.md) |
+| Fan Withering Catalyst | `create_connected:fan_withering_catalyst` | [Create: Connected](../entries/create-connected.md) |
 | Farm route | `modern_industrialization:{plant_oil,sugar_solution}` | [Modern Industrialization](../entries/modern-industrialization.md) |
+| Fast Pickup Augment | `modularrouters:fast_pickup_augment` | [Modular Routers](../entries/modular-routers.md) |
+| Feeding upgrade | `sophisticatedstorage:feeding_upgrade` | [Sophisticated Storage](../entries/sophisticated-storage.md) |
+| Feeding Upgrade | `sophisticatedbackpacks:feeding_upgrade` | [Sophisticated Backpacks](../entries/sophisticated-backpacks.md) |
+| Fermium | `chemlib:fermium` | [ChemLib](../entries/chemlib.md) |
+| Fertilizer | `stevescarts:module_fertilizer` | [StevesCarts2](../entries/creeperhost-presents-steves-carts.md) |
+| Fiery | `twilight_spellbooks:fiery` | [Spellbooks Of Twilight: Iron's Spells x The Twilight Forest Addon](../entries/spellbooks-of-twilight-irons-spells-x-the-twilight.md) |
+| Fiery Charcoal | `create_blaze_burner_fuels:fiery_charcoal` | [Create: Blaze Burner Fuels](../entries/create-blaze-burner-fuels.md) |
+| Fiery Coal | `create_blaze_burner_fuels:fiery_coal` | [Create: Blaze Burner Fuels](../entries/create-blaze-burner-fuels.md) |
+| Fiery Collector Relay | `ars_elemental:fire_relay` | [Ars Elemental](../entries/ars-elemental.md) |
+| Fiery Tear | `create_shimmer:fiery_tear` | [Create: Shimmer](../entries/create-shimmer.md) |
+| Fiery Tear Bucket | `create_shimmer:fiery_tear_bucket` | [Create: Shimmer](../entries/create-shimmer.md) |
+| Filter | `logisticsnetworks:small_filter` | [Logistics Networks](../entries/logistics-network.md) |
+| Filter | `moderndynamics:filter` | [Modern Dynamics](../entries/modern-dynamics.md) |
+| Filter Module | `rftoolsbase:filter_module` | [RFTools Base](../entries/rftools-base.md) |
+| Filter Round Robin Augment | `modularrouters:filter_round_robin_augment` | [Modular Routers](../entries/modular-routers.md) |
+| Filter Upgrade | `sophisticatedbackpacks:filter_upgrade` | [Sophisticated Backpacks](../entries/sophisticated-backpacks.md) |
+| Filter Upgrade | `sophisticatedstorage:filter_upgrade` | [Sophisticated Storage](../entries/sophisticated-storage.md) |
+| Fir Crafting Table | `visualworkbench:biomeswevegone/fir_crafting_table` | [Visual Workbench](../entries/visual-workbench.md) |
+| Fire Infused Turret | `ars_elemental:fire_turret` | [Ars Elemental](../entries/ars-elemental.md) |
+| Firework display | `stevescarts:module_firework_display` | [StevesCarts2](../entries/creeperhost-presents-steves-carts.md) |
+| Firework Reactor | `create_spellbook:firework_reactor` | [Arcane Kinetics](../entries/arcane-kinetics.md) |
+| Fission Chamber Controller | `alchemistry:fission_chamber_controller` | [Alchemistry](../entries/alchemistry.md) |
+| Fission Core | `alchemistry:fission_core` | [Alchemistry](../entries/alchemistry.md) |
+| Flashing Archwood Leaves | `ars_elemental:yellow_archwood_leaves` | [Ars Elemental](../entries/ars-elemental.md) |
+| Flashing Archwood Log | `ars_elemental:yellow_archwood_log` | [Ars Elemental](../entries/ars-elemental.md) |
+| Flashing Archwood Sapling | `ars_elemental:yellow_archwood_sapling` | [Ars Elemental](../entries/ars-elemental.md) |
+| Flashing Archwood Wood | `ars_elemental:yellow_archwood` | [Ars Elemental](../entries/ars-elemental.md) |
+| Flerovium | `chemlib:flerovium` | [ChemLib](../entries/chemlib.md) |
+| Fletching Table | `visualworkbench:minecraft/fletching_table` | [Visual Workbench](../entries/visual-workbench.md) |
+| Flinger Module | `modularrouters:flinger_module` | [Modular Routers](../entries/modular-routers.md) |
+| Florus Crafting Table | `visualworkbench:biomeswevegone/florus_crafting_table` | [Visual Workbench](../entries/visual-workbench.md) |
+| Flow Splitter Relay | `ars_elemental:water_relay` | [Ars Elemental](../entries/ars-elemental.md) |
+| Fluid/chemical bridging (6) | `mekanism_tfmg_compat:chemical/{mek_ethen2tfmg_ethen,tfmg_ethen2mek_ethen,mek_hydrogen2tfmg_hydrogen,tfmg_hydrogen2mek_hydrogen,mek_sulfuric_acid2tfmg_sulfuric_acid,tfmg_sulfuric_acid2mek_sulfuric_acid}` | [Mekanism The Factory Must Grow Compatibility](../entries/mekanism-the-factory-must-grow-compatibility.md) |
+| Fluid Drawer (1x1) | `functionalstorage:fluid_1` | [Functional Storage](../entries/functional-storage.md) |
+| Fluid Drawer (1x2) | `functionalstorage:fluid_2` | [Functional Storage](../entries/functional-storage.md) |
+| Fluid Drawer (2x2) | `functionalstorage:fluid_4` | [Functional Storage](../entries/functional-storage.md) |
+| Fluid Hatch | `create_dragons_plus:fluid_hatch` | [Create: Dragons Plus](../entries/create-dragons-plus.md) |
 | Fluid hatches | `modern_industrialization:{bronze,steel,advanced,turbo,highly_advanced}_fluid_{input,output}_hatch` | [Modern Industrialization](../entries/modern-industrialization.md) |
+| Fluid Module Mk1 | `modularrouters:fluid_module` | [Modular Routers](../entries/modular-routers.md) |
+| Fluid Module Mk2 | `modularrouters:fluid_module_2` | [Modular Routers](../entries/modular-routers.md) |
 | Fluid Pipe | `modern_industrialization:fluid_pipe`, `modern_industrialization:*_fluid_pipe` | [Modern Industrialization](../entries/modern-industrialization.md) |
+| Fluid Pipe | `moderndynamics:fluid_pipe` | [Modern Dynamics](../entries/modern-dynamics.md) |
+| Fluid Ratio Splitter | `mekanism_utilities:fluid_ratio_splitter` | [Mekanism:Utilities](../entries/mekanism-utilities.md) |
+| Fluid Replicator | `mekmm:fluid_replicator` | [Mekanism:More Machine](../entries/mekanism-more-machine.md) |
+| Fluid Transfer Upgrade | `modularrouters:fluid_upgrade` | [Modular Routers](../entries/modular-routers.md) |
+| Fluid Trash Can | `trashcans:liquid_trash_can` | [Trash Cans](../entries/trash-cans.md) |
+| Fluid Vessel | `create_connected:fluid_vessel` | [Create: Connected](../entries/create-connected.md) |
+| Fluid Well Extractor | `createoreexcavation:extractor` | [Create Ore Excavation](../entries/create-ore-excavation.md) |
+| Fluixing Replica Alloy | `rep_ae2_bridge:fluixing_replica_alloy` | [Replication AE2 Bridge](../entries/replication-ae2-bridge.md) |
+| Fluixing Replica Alloy Block | `rep_ae2_bridge:fluixing_replica_alloy_block` | [Replication AE2 Bridge](../entries/replication-ae2-bridge.md) |
+| Fluorinated Naquadah Uranium Fuel | `mekanism_extras:fluorinated_naquadah_uranium_fuel` | [Mekanism Extras](../entries/mekanism-extras.md) |
+| Fluorine | `chemlib:fluorine` | [ChemLib](../entries/chemlib.md) |
+| Fluorine Gas Bucket | `chemlib:fluorine_bucket` | [ChemLib](../entries/chemlib.md) |
+| Fluorite | `alltheores:fluorite` | [ATO - All the Ores](../entries/ato.md) |
+| Fluorite Block | `alltheores:fluorite_block` | [ATO - All the Ores](../entries/ato.md) |
+| Fluorite Clump | `mekanism_utilities:fluorite_clump` | [Mekanism:Utilities](../entries/mekanism-utilities.md) |
+| Fluorite Crystal | `mekanism_utilities:fluorite_crystal` | [Mekanism:Utilities](../entries/mekanism-utilities.md) |
+| Fluorite Dust | `alltheores:fluorite_dust` | [ATO - All the Ores](../entries/ato.md) |
+| Fluorite Ore | `alltheores:fluorite_ore` | [ATO - All the Ores](../entries/ato.md) |
+| Fluorite Shard | `mekanism_utilities:fluorite_shard` | [Mekanism:Utilities](../entries/mekanism-utilities.md) |
+| Focusing Basin | `create_spellbook:focusing_basin` | [Arcane Kinetics](../entries/arcane-kinetics.md) |
+| Forensic Chamber | `replicatemekanism:forensic_chamber` | [ReplicateMekanism](../entries/replicatemekanism.md) |
+| Forge Brick | `hephaestus:forge_brick` | [Hephaestus Forge](../entries/hephaestus-forge.md) |
 | Forge Hammer | `modern_industrialization:forge_hammer` | [Modern Industrialization](../entries/modern-industrialization.md) |
+| Forge Patch | `hephaestus_tools:tough_binding` | [Hephaestus Tools](../entries/hephaestus-tools.md) |
+| Forge Patch Cast | `hephaestus_tools:tough_binding_cast` | [Hephaestus Tools](../entries/hephaestus-tools.md) |
+| Forge Slab | `hephaestus_tools:large_plate` | [Hephaestus Tools](../entries/hephaestus-tools.md) |
+| Forge Slab Cast | `hephaestus_tools:large_plate_cast` | [Hephaestus Tools](../entries/hephaestus-tools.md) |
+| Forge Table | `hephaestus_tools:arsenal_table` | [Hephaestus Tools](../entries/hephaestus-tools.md) |
+| Formless Essence | `ars_arcane_matrix:formless_essence` | [Ars Arcane Matrix](../entries/ars-arcane-matrix.md) |
+| Framed Compacting Drawer | `functionalstorage:compacting_framed_drawer` | [Functional Storage](../entries/functional-storage.md) |
+| Framed Controller Access Point | `functionalstorage:framed_controller_extension` | [Functional Storage](../entries/functional-storage.md) |
+| Framed Drawer (1x1) | `functionalstorage:framed_1` | [Functional Storage](../entries/functional-storage.md) |
+| Framed Drawer (1x2) | `functionalstorage:framed_2` | [Functional Storage](../entries/functional-storage.md) |
+| Framed Drawer (2x2) | `functionalstorage:framed_4` | [Functional Storage](../entries/functional-storage.md) |
+| Framed Fluid Drawer (1x1) | `functionalstorage:framed_fluid_1` | [Functional Storage](../entries/functional-storage.md) |
+| Framed Fluid Drawer (1x2) | `functionalstorage:framed_fluid_2` | [Functional Storage](../entries/functional-storage.md) |
+| Framed Fluid Drawer (2x2) | `functionalstorage:framed_fluid_4` | [Functional Storage](../entries/functional-storage.md) |
+| Framed Simple Compacting Drawer | `functionalstorage:framed_simple_compacting_drawer` | [Functional Storage](../entries/functional-storage.md) |
+| Framed Storage Controller | `functionalstorage:framed_storage_controller` | [Functional Storage](../entries/functional-storage.md) |
+| Francium | `chemlib:francium` | [ChemLib](../entries/chemlib.md) |
+| Francium Block | `chemlib:francium_metal_block` | [ChemLib](../entries/chemlib.md) |
+| Francium Dust | `chemlib:francium_dust` | [ChemLib](../entries/chemlib.md) |
+| Francium Ingot | `chemlib:francium_ingot` | [ChemLib](../entries/chemlib.md) |
+| Francium Nugget | `chemlib:francium_nugget` | [ChemLib](../entries/chemlib.md) |
+| Francium Plate | `chemlib:francium_plate` | [ChemLib](../entries/chemlib.md) |
+| Freewheel Clutch | `create_connected:freewheel_clutch` | [Create: Connected](../entries/create-connected.md) |
+| Freezer | `stevescarts:module_freezer` | [StevesCarts2](../entries/creeperhost-presents-steves-carts.md) |
+| Front Chest | `stevescarts:module_front_chest` | [StevesCarts2](../entries/creeperhost-presents-steves-carts.md) |
+| Front Tank | `stevescarts:module_front_sctank` | [StevesCarts2](../entries/creeperhost-presents-steves-carts.md) |
 | Fuels | `modern_industrialization:{light_fuel,heavy_fuel,naphtha,diesel,boosted_diesel,biodiesel,raw_biodiesel,creosote,raw_synthetic_oil,synthetic_oil}` | [Modern Industrialization](../entries/modern-industrialization.md) |
 | Furnace | `modern_industrialization:{bronze,steel,electric}_furnace` | [Modern Industrialization](../entries/modern-industrialization.md) |
+| Fuse | `stevescarts:component_fuse` | [StevesCarts2](../entries/creeperhost-presents-steves-carts.md) |
+| Fuseless 40mm Grenade | `tacz_c:fuseless_40mm` | [Timeless and Classics Zero: Creatified](../entries/create-timeless-and-classics-zero-tacz-port.md) |
+| Fusion Chamber Controller | `alchemistry:fusion_chamber_controller` | [Alchemistry](../entries/alchemistry.md) |
+| Fusion Core | `alchemistry:fusion_core` | [Alchemistry](../entries/alchemistry.md) |
 | Fusion fluids | `modern_industrialization:{deuterium,tritium,helium_3,helium_plasma}` | [Modern Industrialization](../entries/modern-industrialization.md) |
 | Fusion Reactor | `modern_industrialization:fusion_reactor`, `modern_industrialization:fusion_chamber` | [Modern Industrialization](../entries/modern-industrialization.md) |
+| Gadolinium | `chemlib:gadolinium` | [ChemLib](../entries/chemlib.md) |
+| Gadolinium Block | `chemlib:gadolinium_metal_block` | [ChemLib](../entries/chemlib.md) |
+| Gadolinium Dust | `chemlib:gadolinium_dust` | [ChemLib](../entries/chemlib.md) |
+| Gadolinium Ingot | `chemlib:gadolinium_ingot` | [ChemLib](../entries/chemlib.md) |
+| Gadolinium Nugget | `chemlib:gadolinium_nugget` | [ChemLib](../entries/chemlib.md) |
+| Gadolinium Plate | `chemlib:gadolinium_plate` | [ChemLib](../entries/chemlib.md) |
+| Galgadorian Block | `stevescarts:galgadorian_metal` | [StevesCarts2](../entries/creeperhost-presents-steves-carts.md) |
+| Galgadorian Drill | `stevescarts:module_galgadorian_drill` | [StevesCarts2](../entries/creeperhost-presents-steves-carts.md) |
+| Galgadorian Farmer | `stevescarts:module_galgadorian_farmer` | [StevesCarts2](../entries/creeperhost-presents-steves-carts.md) |
+| Galgadorian Hull | `stevescarts:module_galgadorian_hull` | [StevesCarts2](../entries/creeperhost-presents-steves-carts.md) |
+| Galgadorian Metal | `stevescarts:component_galgadorian_metal` | [StevesCarts2](../entries/creeperhost-presents-steves-carts.md) |
+| Galgadorian Saw Blade | `stevescarts:component_galgadorian_saw_blade` | [StevesCarts2](../entries/creeperhost-presents-steves-carts.md) |
+| Galgadorian Wheels | `stevescarts:component_galgadorian_wheels` | [StevesCarts2](../entries/creeperhost-presents-steves-carts.md) |
+| Galgadorian Wood Cutter | `stevescarts:module_galgadorian_wood_cutter` | [StevesCarts2](../entries/creeperhost-presents-steves-carts.md) |
+| Gallium | `chemlib:gallium` | [ChemLib](../entries/chemlib.md) |
+| Gallium Block | `chemlib:gallium_metal_block` | [ChemLib](../entries/chemlib.md) |
+| Gallium Dust | `chemlib:gallium_dust` | [ChemLib](../entries/chemlib.md) |
+| Gallium Ingot | `chemlib:gallium_ingot` | [ChemLib](../entries/chemlib.md) |
+| Gallium Nugget | `chemlib:gallium_nugget` | [ChemLib](../entries/chemlib.md) |
+| Gallium Plate | `chemlib:gallium_plate` | [ChemLib](../entries/chemlib.md) |
+| Gamma QIO Drive | `mekanism_extras:qio_drive_gamma` | [Mekanism Extras](../entries/mekanism-extras.md) |
 | Gases | `modern_industrialization:{hydrogen,oxygen,nitrogen,argon,chlorine,helium,liquid_air}` | [Modern Industrialization](../entries/modern-industrialization.md) |
+| Gasoline | `createdieselgenerators:gasoline` | [Create: Diesel Generators](../entries/create-diesel-generators.md) |
+| Gasoline Bucket | `createdieselgenerators:gasoline_bucket` | [Create: Diesel Generators](../entries/create-diesel-generators.md) |
+| Gateway | `immersive_gateways:gateway` | [Immersive Gateways](../entries/immersive-gateways.md) |
+| Gear Cast | `hephaestus:gear_cast` | [Hephaestus Forge](../entries/hephaestus-forge.md) |
+| Gem Cast | `hephaestus:gem_cast` | [Hephaestus Forge](../entries/hephaestus-forge.md) |
+| Gem Cutter | `create_enchantment_industry:gem_cutter` | [Create: Enchantment Industry](../entries/create-enchantment-industry.md) |
 | Gemwoven Fragment | `armageddon_mod:gemwoven_fragment` | [Armageddon](../entries/armageddon.md) |
+| Germanium | `atomicadditions:germanium` | [Mekanism: Atomic Additions](../entries/mekanism-atomic-additions.md) |
+| Germanium | `chemlib:germanium` | [ChemLib](../entries/chemlib.md) |
+| Germanium Dust | `chemlib:germanium_dust` | [ChemLib](../entries/chemlib.md) |
 | Gilded Nugget, Gilded Plate | `armageddon_mod:{gilded_nugget,gilded_plate}` | [Armageddon](../entries/armageddon.md) |
+| Glass Arcane Pipe | `create_wizardry:glass_arcane_pipe` | [Create: Wizardry](../entries/create-wizardry.md) |
+| Glass o'Magic | `stevescarts:component_glass_o_magic` | [StevesCarts2](../entries/creeperhost-presents-steves-carts.md) |
+| Glass Shaft | `createcasing:glass_shaft` | [Create Encased](../entries/create-encased.md) |
+| Glistering Easter Egg | `stevescarts:component_glistering_easter_egg` | [StevesCarts2](../entries/creeperhost-presents-steves-carts.md) |
+| Gloomwood Crafting Table | `visualworkbench:betternether/gloomwood_crafting_table` | [Visual Workbench](../entries/visual-workbench.md) |
+| Glowstone | `mekanism_utilities:glowstone` | [Mekanism:Utilities](../entries/mekanism-utilities.md) |
+| GM Chicken Feed Cursed | `mob_grinding_utils:gm_chicken_feed_cursed` | [Mob Grinding Utils](../entries/mob-grinding-utils.md) |
 | Gold | `modern_industrialization:gold_drill` | [Modern Industrialization](../entries/modern-industrialization.md) |
+| Gold | `chemlib:gold` | [ChemLib](../entries/chemlib.md) |
+| Gold Backpack | `sophisticatedbackpacks:gold_backpack` | [Sophisticated Backpacks](../entries/sophisticated-backpacks.md) |
+| Gold Barrel | `sophisticatedstorage:gold_barrel` | [Sophisticated Storage](../entries/sophisticated-storage.md) |
+| Gold Chemical Cell (4,096 B) | `grimstorage:chemical_cell_gold` | [Grim Storage Industries](../entries/grim-storage-industries.md) |
+| Gold Chest | `sophisticatedstorage:gold_chest` | [Sophisticated Storage](../entries/sophisticated-storage.md) |
+| Gold Clump | `alltheores:gold_clump` | [ATO - All the Ores](../entries/ato.md) |
+| Gold Coin | `libraryferret:gold_coins_jtl` | [Library Ferret](../entries/library-ferret.md) |
+| Gold Crystal | `alltheores:gold_crystal` | [ATO - All the Ores](../entries/ato.md) |
+| Gold Dust | `ars_arcane_matrix:gold_dust` | [Ars Arcane Matrix](../entries/ars-arcane-matrix.md) |
+| Gold Dust | `alltheores:gold_dust` | [ATO - All the Ores](../entries/ato.md) |
+| Gold Dust | `chemlib:gold_dust` | [ChemLib](../entries/chemlib.md) |
+| Golden Chain | `ars_additions:golden_chain` | [Ars Additions](../entries/ars-additions.md) |
+| Gold Energy Cell (256M FE) | `grimstorage:energy_cell_gold` | [Grim Storage Industries](../entries/grim-storage-industries.md) |
+| Golden Lantern | `ars_additions:golden_lantern` | [Ars Additions](../entries/ars-additions.md) |
+| Golden Magelight Lantern | `ars_additions:golden_magelight_lantern` | [Ars Additions](../entries/ars-additions.md) |
+| Golden Redstone | `mekanism_utilities:golden_redstone` | [Mekanism:Utilities](../entries/mekanism-utilities.md) |
+| Gold Experience Cell (2M XP) | `grimstorage:experience_cell_gold` | [Grim Storage Industries](../entries/grim-storage-industries.md) |
+| Gold Fluid Cell (4,096 B) | `grimstorage:fluid_cell_gold` | [Grim Storage Industries](../entries/grim-storage-industries.md) |
+| Gold Gear | `alltheores:gold_gear` | [ATO - All the Ores](../entries/ato.md) |
+| Gold Plate | `alltheores:gold_plate` | [ATO - All the Ores](../entries/ato.md) |
+| Gold Plate | `chemlib:gold_plate` | [ChemLib](../entries/chemlib.md) |
+| Gold Rod | `alltheores:gold_rod` | [ATO - All the Ores](../entries/ato.md) |
+| Gold Rod | `createaddition:gold_rod` | [Create Crafts & Additions](../entries/createaddition.md) |
+| Gold Shard | `alltheores:gold_shard` | [ATO - All the Ores](../entries/ato.md) |
+| Gold Shulker Box | `sophisticatedstorage:gold_shulker_box` | [Sophisticated Storage](../entries/sophisticated-storage.md) |
+| Gold Source Cell (100k) | `grimstorage:source_cell_gold` | [Grim Storage Industries](../entries/grim-storage-industries.md) |
+| Gold Spool | `createaddition:gold_spool` | [Create Crafts & Additions](../entries/createaddition.md) |
+| Gold Storage Cell (64k) | `grimstorage:storage_cell_64k` | [Grim Storage Industries](../entries/grim-storage-industries.md) |
+| Gold Tank | `sophisticatedstorage:gold_tank` | [Sophisticated Storage](../entries/sophisticated-storage.md) |
+| Gold to Diamond Tier Upgrade | `sophisticatedstorage:gold_to_diamond_tier_upgrade` | [Sophisticated Storage](../entries/sophisticated-storage.md) |
+| Gold to Netherite Tier Upgrade | `sophisticatedstorage:gold_to_netherite_tier_upgrade` | [Sophisticated Storage](../entries/sophisticated-storage.md) |
+| Gold Upgrade | `logisticsnetworks:gold_upgrade` | [Logistics Networks](../entries/logistics-network.md) |
+| Gold Upgrade | `functionalstorage:gold_upgrade` | [Functional Storage](../entries/functional-storage.md) |
+| Gold Wire | `createaddition:gold_wire` | [Create Crafts & Additions](../entries/createaddition.md) |
+| Graphical Interface | `stevescarts:component_graphical_interface` | [StevesCarts2](../entries/creeperhost-presents-steves-carts.md) |
+| Graphite | `chemlib:graphite` | [ChemLib](../entries/chemlib.md) |
+| Graphite Dust | `chemlib:graphite_dust` | [ChemLib](../entries/chemlib.md) |
+| Gravel | `lootr:suspicious_gravel` | [Lootr](../entries/lootr.md) |
+| Gravel Camouflage | `militarybackpack:gravel_camouflage` | [Sophisticated Tactical Backpacks](../entries/sophisticated-tactical-backpacks.md) |
+| Gray Cement | `createdieselgenerators:gray_cement` | [Create: Diesel Generators](../entries/create-diesel-generators.md) |
+| Gray Cement Bucket | `createdieselgenerators:gray_cement_bucket` | [Create: Diesel Generators](../entries/create-diesel-generators.md) |
+| Gray Concrete Encased Fluid Pipe | `createdieselgenerators:gray_concrete_encased_fluid_pipe` | [Create: Diesel Generators](../entries/create-diesel-generators.md) |
+| Gray Dye | `create_dragons_plus:gray_dye` | [Create: Dragons Plus](../entries/create-dragons-plus.md) |
+| Gray Dye Bucket | `create_dragons_plus:gray_dye_bucket` | [Create: Dragons Plus](../entries/create-dragons-plus.md) |
+| Gray Elevator | `elevatorid:elevator_gray` | [ElevatorMod](../entries/openblocks-elevator.md) |
+| Gray Fan Dyeing Catalyst | `create_connected:gray_fan_dyeing_catalyst` | [Create: Connected](../entries/create-connected.md) |
+| Great Edge Cast | `hephaestus_tools:large_blade_cast` | [Hephaestus Tools](../entries/hephaestus-tools.md) |
+| Great Haft | `hephaestus_tools:tough_handle` | [Hephaestus Tools](../entries/hephaestus-tools.md) |
+| Great Haft Cast | `hephaestus_tools:tough_handle_cast` | [Hephaestus Tools](../entries/hephaestus-tools.md) |
+| Green Cement | `createdieselgenerators:green_cement` | [Create: Diesel Generators](../entries/create-diesel-generators.md) |
+| Green Cement Bucket | `createdieselgenerators:green_cement_bucket` | [Create: Diesel Generators](../entries/create-diesel-generators.md) |
+| Green Concrete Encased Fluid Pipe | `createdieselgenerators:green_concrete_encased_fluid_pipe` | [Create: Diesel Generators](../entries/create-diesel-generators.md) |
+| Green Connector | `xnet:connector_green` | [XNet](../entries/xnet.md) |
+| Green Dye | `create_dragons_plus:green_dye` | [Create: Dragons Plus](../entries/create-dragons-plus.md) |
+| Green Dye Bucket | `create_dragons_plus:green_dye_bucket` | [Create: Dragons Plus](../entries/create-dragons-plus.md) |
+| Green Elevator | `elevatorid:elevator_green` | [ElevatorMod](../entries/openblocks-elevator.md) |
+| Green Enchanted Crafting Table | `visualworkbench:biomeswevegone/green_enchanted_crafting_table` | [Visual Workbench](../entries/visual-workbench.md) |
+| Green Fan Dyeing Catalyst | `create_connected:green_fan_dyeing_catalyst` | [Create: Connected](../entries/create-connected.md) |
+| Green House | `mekanism_utilities:green_house` | [Mekanism:Utilities](../entries/mekanism-utilities.md) |
+| Green Network Cable | `xnet:netcable_green` | [XNet](../entries/xnet.md) |
+| Green Pigment | `stevescarts:component_green_pigment` | [StevesCarts2](../entries/creeperhost-presents-steves-carts.md) |
+| Green Wrapping Paper | `stevescarts:component_green_wrapping_paper` | [StevesCarts2](../entries/creeperhost-presents-steves-carts.md) |
+| Grid Expansion Repository | `ars_arcane_matrix:grid_expansion_warehouse` | [Ars Arcane Matrix](../entries/ars-arcane-matrix.md) |
+| Grim Storage Guide | `grimstorage:guide_book` | [Grim Storage Industries](../entries/grim-storage-industries.md) |
+| Grindstone Drain | `create_enchantment_industry:grindstone_drain` | [Create: Enchantment Industry](../entries/create-enchantment-industry.md) |
+| Gunpowder Cake | `tacz_c:gunpowder_cake` | [Timeless and Classics Zero: Creatified](../entries/create-timeless-and-classics-zero-tacz-port.md) |
+| Gunpowder Charge | `tacz_c:gunpowder_charge` | [Timeless and Classics Zero: Creatified](../entries/create-timeless-and-classics-zero-tacz-port.md) |
+| Gunpowder Cylinder | `tacz_c:gunpowder_cylinder` | [Timeless and Classics Zero: Creatified](../entries/create-timeless-and-classics-zero-tacz-port.md) |
+| Gunpowder Grains | `tacz_c:gunpowder_grains` | [Timeless and Classics Zero: Creatified](../entries/create-timeless-and-classics-zero-tacz-port.md) |
+| Gunpowder Pellets | `tacz_c:gunpowder_pellets` | [Timeless and Classics Zero: Creatified](../entries/create-timeless-and-classics-zero-tacz-port.md) |
+| Gun Smith Assembler | `appliedtacz:tacz_assembler_gun` | [AppliedTaCZ](../entries/applied-tacz.md) |
+| Hafnium | `chemlib:hafnium` | [ChemLib](../entries/chemlib.md) |
+| Hafnium Block | `chemlib:hafnium_metal_block` | [ChemLib](../entries/chemlib.md) |
+| Hafnium Dust | `chemlib:hafnium_dust` | [ChemLib](../entries/chemlib.md) |
+| Hafnium Ingot | `chemlib:hafnium_ingot` | [ChemLib](../entries/chemlib.md) |
+| Hafnium Nugget | `chemlib:hafnium_nugget` | [ChemLib](../entries/chemlib.md) |
+| Hafnium Plate | `chemlib:hafnium_plate` | [ChemLib](../entries/chemlib.md) |
+| Haft | `hephaestus_tools:tool_handle` | [Hephaestus Tools](../entries/hephaestus-tools.md) |
+| Haft Cast | `hephaestus_tools:tool_handle_cast` | [Hephaestus Tools](../entries/hephaestus-tools.md) |
+| Half Sound | `iska_lib:half_sound` | [Iskandert's Library](../entries/iskanderts-library.md) |
+| Hammer | `createdieselgenerators:hammer` | [Create: Diesel Generators](../entries/create-diesel-generators.md) |
+| Han Purple | `chemlib:han_purple` | [ChemLib](../entries/chemlib.md) |
+| Hardened Drill | `stevescarts:module_hardened_drill` | [StevesCarts2](../entries/creeperhost-presents-steves-carts.md) |
+| Hardened Mesh | `stevescarts:component_hardened_mesh` | [StevesCarts2](../entries/creeperhost-presents-steves-carts.md) |
+| Hardened Saw Blade | `stevescarts:component_hardened_saw_blade` | [StevesCarts2](../entries/creeperhost-presents-steves-carts.md) |
+| Hardened Wood Cutter | `stevescarts:module_hardened_wood_cutter` | [StevesCarts2](../entries/creeperhost-presents-steves-carts.md) |
+| Hassium | `chemlib:hassium` | [ChemLib](../entries/chemlib.md) |
 | Heart Of The Abyss | `armageddon_mod:heart_of_the_abyss` | [Armageddon](../entries/armageddon.md) |
 | Heat Exchanger | `modern_industrialization:heat_exchanger` | [Modern Industrialization](../entries/modern-industrialization.md) |
+| Height Controller | `stevescarts:module_height_controller` | [StevesCarts2](../entries/creeperhost-presents-steves-carts.md) |
 | Helionite | `armageddon_mod:{helionite_ingot,helionite_nugget,helionite_block}` | [Armageddon](../entries/armageddon.md) |
+| Helium | `chemlib:helium` | [ChemLib](../entries/chemlib.md) |
+| Helium Gas Bucket | `chemlib:helium_bucket` | [ChemLib](../entries/chemlib.md) |
+| Helium Lamp | `chemlib:helium_lamp_block` | [ChemLib](../entries/chemlib.md) |
+| Helix Tree Crafting Table | `visualworkbench:betterend/helix_tree_crafting_table` | [Visual Workbench](../entries/visual-workbench.md) |
 | Hemalith Catalyst | `armageddon_mod:hemalith_catalyst` | [Armageddon](../entries/armageddon.md) |
 | HE MOX Fuel Rod | `modern_industrialization:he_mox_fuel_rod` | [Modern Industrialization](../entries/modern-industrialization.md) |
 | HE Uranium Fuel Rod | `modern_industrialization:he_uranium_fuel_rod` | [Modern Industrialization](../entries/modern-industrialization.md) |
+| Hexamethylene Diamine | `mekanism_utilities:hexamethylene_diamine` | [Mekanism:Utilities](../entries/mekanism-utilities.md) |
+| Hexane | `chemlib:hexane` | [ChemLib](../entries/chemlib.md) |
+| Hexane Bucket | `chemlib:hexane_bucket` | [ChemLib](../entries/chemlib.md) |
+| Hexlicht Altar | `ars_elemental:wraith_altar` | [Ars Elemental](../entries/ars-elemental.md) |
 | High Pressure Large Steam Boilers | `modern_industrialization:high_pressure_large_steam_boiler`, `modern_industrialization:high_pressure_advanced_large_steam_boiler` | [Modern Industrialization](../entries/modern-industrialization.md) |
+| High Range Card | `grimstorage:wireless_range_high` | [Grim Storage Industries](../entries/grim-storage-industries.md) |
+| Holly Crafting Table | `visualworkbench:biomeswevegone/holly_crafting_table` | [Visual Workbench](../entries/visual-workbench.md) |
+| Holmium | `chemlib:holmium` | [ChemLib](../entries/chemlib.md) |
+| Holmium Block | `chemlib:holmium_metal_block` | [ChemLib](../entries/chemlib.md) |
+| Holmium Dust | `chemlib:holmium_dust` | [ChemLib](../entries/chemlib.md) |
+| Holmium Ingot | `chemlib:holmium_ingot` | [ChemLib](../entries/chemlib.md) |
+| Holmium Nugget | `chemlib:holmium_nugget` | [ChemLib](../entries/chemlib.md) |
+| Holmium Plate | `chemlib:holmium_plate` | [ChemLib](../entries/chemlib.md) |
+| Homing Prism Lens | `ars_elemental:homing_prism_lens` | [Ars Elemental](../entries/ars-elemental.md) |
+| Honey Cake | `createaddition:honey_cake` | [Create Crafts & Additions](../entries/createaddition.md) |
+| Hopper Upgrade | `sophisticatedstorage:hopper_upgrade` | [Sophisticated Storage](../entries/sophisticated-storage.md) |
 | Hot ingots | `modern_industrialization:*_hot_ingot` | [Modern Industrialization](../entries/modern-industrialization.md) |
+| Huge Chest Pane | `stevescarts:component_huge_chest_pane` | [StevesCarts2](../entries/creeperhost-presents-steves-carts.md) |
+| Huge Diesel Engine | `createdieselgenerators:huge_diesel_engine` | [Create: Diesel Generators](../entries/create-diesel-generators.md) |
+| Huge Dynamic Pane | `stevescarts:component_huge_dynamic_pane` | [StevesCarts2](../entries/creeperhost-presents-steves-carts.md) |
+| Huge Iron Pane | `stevescarts:component_huge_iron_pane` | [StevesCarts2](../entries/creeperhost-presents-steves-carts.md) |
+| Huge Tank Pane | `stevescarts:component_huge_sctank_pane` | [StevesCarts2](../entries/creeperhost-presents-steves-carts.md) |
 | HV cables | `modern_industrialization:{aluminum,kanthal}_cable` | [Modern Industrialization](../entries/modern-industrialization.md) |
+| HV EU Cable | `moderndynamics:hv_cable` | [Modern Dynamics](../entries/modern-dynamics.md) |
+| Hydrator | `stevescarts:module_hydrator` | [StevesCarts2](../entries/creeperhost-presents-steves-carts.md) |
+| Hydraulic Engineer | `dynamicvillage:hydraulic_engineer` | [Create: Dynamic Village](../entries/dynamic-village.md) |
+| Hydrochloric Acid | `chemlib:hydrochloric_acid` | [ChemLib](../entries/chemlib.md) |
+| Hydrochloric Acid Bucket | `chemlib:hydrochloric_acid_bucket` | [ChemLib](../entries/chemlib.md) |
+| Hydrogen | `chemlib:hydrogen` | [ChemLib](../entries/chemlib.md) |
+| Hydrogen Chloride-Oxigen Mixed Gas | `mekanism_utilities:hydrogen_chloride-oxigen_mixed_gas` | [Mekanism:Utilities](../entries/mekanism-utilities.md) |
+| Hydrogen Gas Bucket | `chemlib:hydrogen_bucket` | [ChemLib](../entries/chemlib.md) |
+| Hydrogen Sulfide | `chemlib:hydrogen_sulfide` | [ChemLib](../entries/chemlib.md) |
+| Hydrogen Sulfide Gas Bucket | `chemlib:hydrogen_sulfide_bucket` | [ChemLib](../entries/chemlib.md) |
+| Hydroxide | `chemlib:hydroxide` | [ChemLib](../entries/chemlib.md) |
+| Hydroxide Dust | `chemlib:hydroxide_dust` | [ChemLib](../entries/chemlib.md) |
+| Hydroxylapatite | `chemlib:hydroxylapatite` | [ChemLib](../entries/chemlib.md) |
+| Ice Maker | `mekanism_utilities:ice_maker` | [Mekanism:Utilities](../entries/mekanism-utilities.md) |
+| Imaginator | `replicatemekanism:imaginator` | [ReplicateMekanism](../entries/replicatemekanism.md) |
 | Implosion Compressor | `modern_industrialization:implosion_compressor` | [Modern Industrialization](../entries/modern-industrialization.md) |
+| Import Bus | `grimstorage:import_bus` | [Grim Storage Industries](../entries/grim-storage-industries.md) |
+| Import Tile | `chestwright:import_tile` | [Chestwright](../entries/chestwright.md) |
+| Inactive Blaze Core | `create_blaze_burner_fuels:inactive_blaze_core` | [Create: Blaze Burner Fuels](../entries/create-blaze-burner-fuels.md) |
+| Inception Upgrade | `sophisticatedbackpacks:inception_upgrade` | [Sophisticated Backpacks](../entries/sophisticated-backpacks.md) |
+| Incinerator | `stevescarts:module_incinerator` | [StevesCarts2](../entries/creeperhost-presents-steves-carts.md) |
+| Incomplete Apotheotic Affix Template | `create_enchantment_industry:incomplete_apotheotic_affix_template` | [Create: Enchantment Industry](../entries/create-enchantment-industry.md) |
+| Incomplete Blaze Caster | `create_wizardry:incomplete_blaze_caster` | [Create: Wizardry](../entries/create-wizardry.md) |
+| Incomplete Brass Affix Template | `create_enchantment_industry:incomplete_brass_affix_template` | [Create: Enchantment Industry](../entries/create-enchantment-industry.md) |
+| Incomplete Brass Bookshelf | `create_enchantment_industry:incomplete_brass_bookshelf` | [Create: Enchantment Industry](../entries/create-enchantment-industry.md) |
+| Incomplete Calculation Processor | `createappliedkinetics:incomplete_calculation_processor` | [Create: Applied Kinetics](../entries/create-applied-kinetics.md) |
+| Incomplete Calculation Processor Press | `createappliedkinetics:incomplete_calculation_processor_press` | [Create: Applied Kinetics](../entries/create-applied-kinetics.md) |
+| Incomplete Control Chip | `create_connected:incomplete_control_chip` | [Create: Connected](../entries/create-connected.md) |
+| Incomplete Crystal Affix Template | `create_enchantment_industry:incomplete_crystal_affix_template` | [Create: Enchantment Industry](../entries/create-enchantment-industry.md) |
+| Incomplete Engineering Processor | `createappliedkinetics:incomplete_engineering_processor` | [Create: Applied Kinetics](../entries/create-applied-kinetics.md) |
+| Incomplete Engineering Processor Press | `createappliedkinetics:incomplete_engineering_processor_press` | [Create: Applied Kinetics](../entries/create-applied-kinetics.md) |
+| Incomplete Logic Processor | `createappliedkinetics:incomplete_logic_processor` | [Create: Applied Kinetics](../entries/create-applied-kinetics.md) |
+| Incomplete Logic Processor Press | `createappliedkinetics:incomplete_logic_processor_press` | [Create: Applied Kinetics](../entries/create-applied-kinetics.md) |
+| Incomplete Printed Calculation Circuit | `createappliedkinetics:incomplete_printed_calculation_circuit` | [Create: Applied Kinetics](../entries/create-applied-kinetics.md) |
+| Incomplete Printed Engineering Circuit | `createappliedkinetics:incomplete_printed_engineering_circuit` | [Create: Applied Kinetics](../entries/create-applied-kinetics.md) |
+| Incomplete Printed Logic Circuit | `createappliedkinetics:incomplete_printed_logic_circuit` | [Create: Applied Kinetics](../entries/create-applied-kinetics.md) |
+| Incomplete Silicon Press | `createappliedkinetics:incomplete_silicon_press` | [Create: Applied Kinetics](../entries/create-applied-kinetics.md) |
+| Incomplete Silicon Print | `createappliedkinetics:incomplete_silicon_print` | [Create: Applied Kinetics](../entries/create-applied-kinetics.md) |
+| Indium | `chemlib:indium` | [ChemLib](../entries/chemlib.md) |
+| Indium Block | `chemlib:indium_metal_block` | [ChemLib](../entries/chemlib.md) |
+| Indium Dust | `chemlib:indium_dust` | [ChemLib](../entries/chemlib.md) |
+| Indium Ingot | `chemlib:indium_ingot` | [ChemLib](../entries/chemlib.md) |
+| Indium Nugget | `chemlib:indium_nugget` | [ChemLib](../entries/chemlib.md) |
+| Indium Plate | `chemlib:indium_plate` | [ChemLib](../entries/chemlib.md) |
+| Industrial Iron Adjustable Chain Gearshift | `createcasing:industrial_iron_adjustable_chain_gearshift` | [Create Encased](../entries/create-encased.md) |
+| Industrial Iron Automatic Clutch | `createcasing:industrial_iron_automatic_clutch` | [Create Encased](../entries/create-encased.md) |
+| Industrial Iron Chain Conveyor | `createcasing:industrial_iron_chain_conveyor` | [Create Encased](../entries/create-encased.md) |
+| Industrial Iron Clutch | `createcasing:industrial_iron_clutch` | [Create Encased](../entries/create-encased.md) |
+| Industrial Iron Configurable Gearbox | `createcasing:industrial_iron_configurable_gearbox` | [Create Encased](../entries/create-encased.md) |
+| Industrial Iron Deployer | `createcasing:industrial_iron_deployer` | [Create Encased](../entries/create-encased.md) |
+| Industrial Iron Depot | `createcasing:industrial_iron_depot` | [Create Encased](../entries/create-encased.md) |
+| Industrial Iron Encased Acacia Cogwheel | `createcasing:industrial_iron_encased_acacia_cogwheel` | [Create Encased](../entries/create-encased.md) |
+| Industrial Iron Encased Acacia Large Cogwheel | `createcasing:industrial_iron_encased_acacia_large_cogwheel` | [Create Encased](../entries/create-encased.md) |
+| Industrial Iron Encased Acacia Shaft | `createcasing:industrial_iron_encased_acacia_shaft` | [Create Encased](../entries/create-encased.md) |
+| Industrial Iron Encased Andesite Cogwheel | `createcasing:industrial_iron_encased_andesite_cogwheel` | [Create Encased](../entries/create-encased.md) |
+| Industrial Iron Encased Andesite Fluid Pipe | `createcasing:industrial_iron_encased_andesite_fluid_pipe` | [Create Encased](../entries/create-encased.md) |
+| Industrial Iron Encased Andesite Large Cogwheel | `createcasing:industrial_iron_encased_andesite_large_cogwheel` | [Create Encased](../entries/create-encased.md) |
+| Industrial Iron Encased Bamboo Cogwheel | `createcasing:industrial_iron_encased_bamboo_cogwheel` | [Create Encased](../entries/create-encased.md) |
+| Industrial Iron Encased Bamboo Large Cogwheel | `createcasing:industrial_iron_encased_bamboo_large_cogwheel` | [Create Encased](../entries/create-encased.md) |
+| Industrial Iron Encased Bamboo Shaft | `createcasing:industrial_iron_encased_bamboo_shaft` | [Create Encased](../entries/create-encased.md) |
+| Industrial Iron Encased Birch Cogwheel | `createcasing:industrial_iron_encased_birch_cogwheel` | [Create Encased](../entries/create-encased.md) |
+| Industrial Iron Encased Birch Large Cogwheel | `createcasing:industrial_iron_encased_birch_large_cogwheel` | [Create Encased](../entries/create-encased.md) |
+| Industrial Iron Encased Birch Shaft | `createcasing:industrial_iron_encased_birch_shaft` | [Create Encased](../entries/create-encased.md) |
+| Industrial Iron Encased Brass Cogwheel | `createcasing:industrial_iron_encased_brass_cogwheel` | [Create Encased](../entries/create-encased.md) |
+| Industrial Iron Encased Brass Fluid Pipe | `createcasing:industrial_iron_encased_brass_fluid_pipe` | [Create Encased](../entries/create-encased.md) |
+| Industrial Iron Encased Brass Large Cogwheel | `createcasing:industrial_iron_encased_brass_large_cogwheel` | [Create Encased](../entries/create-encased.md) |
+| Industrial Iron Encased Brass Shaft | `createcasing:industrial_iron_encased_brass_shaft` | [Create Encased](../entries/create-encased.md) |
+| Industrial Iron Encased Chain Drive | `createcasing:industrial_iron_encased_chain_drive` | [Create Encased](../entries/create-encased.md) |
+| Industrial Iron Encased Cherry Cogwheel | `createcasing:industrial_iron_encased_cherry_cogwheel` | [Create Encased](../entries/create-encased.md) |
+| Industrial Iron Encased Cherry Large Cogwheel | `createcasing:industrial_iron_encased_cherry_large_cogwheel` | [Create Encased](../entries/create-encased.md) |
+| Industrial Iron Encased Cherry Shaft | `createcasing:industrial_iron_encased_cherry_shaft` | [Create Encased](../entries/create-encased.md) |
+| Industrial Iron Encased Cogwheel | `createcasing:industrial_iron_encased_cogwheel` | [Create Encased](../entries/create-encased.md) |
+| Industrial Iron Encased Copper Cogwheel | `createcasing:industrial_iron_encased_copper_cogwheel` | [Create Encased](../entries/create-encased.md) |
+| Industrial Iron Encased Copper Large Cogwheel | `createcasing:industrial_iron_encased_copper_large_cogwheel` | [Create Encased](../entries/create-encased.md) |
+| Industrial Iron Encased Copper Shaft | `createcasing:industrial_iron_encased_copper_shaft` | [Create Encased](../entries/create-encased.md) |
+| Industrial Iron Encased Crimson Cogwheel | `createcasing:industrial_iron_encased_crimson_cogwheel` | [Create Encased](../entries/create-encased.md) |
+| Industrial Iron Encased Crimson Large Cogwheel | `createcasing:industrial_iron_encased_crimson_large_cogwheel` | [Create Encased](../entries/create-encased.md) |
+| Industrial Iron Encased Crimson Shaft | `createcasing:industrial_iron_encased_crimson_shaft` | [Create Encased](../entries/create-encased.md) |
+| Industrial Iron Encased Dark Oak Cogwheel | `createcasing:industrial_iron_encased_dark_oak_cogwheel` | [Create Encased](../entries/create-encased.md) |
+| Industrial Iron Encased Dark Oak Large Cogwheel | `createcasing:industrial_iron_encased_dark_oak_large_cogwheel` | [Create Encased](../entries/create-encased.md) |
+| Industrial Iron Encased Dark Oak Shaft | `createcasing:industrial_iron_encased_dark_oak_shaft` | [Create Encased](../entries/create-encased.md) |
+| Industrial Iron Encased Fan | `createcasing:industrial_iron_encased_fan` | [Create Encased](../entries/create-encased.md) |
+| Industrial Iron Encased Fluid Pipe | `createcasing:industrial_iron_encased_fluid_pipe` | [Create Encased](../entries/create-encased.md) |
+| Industrial Iron Encased Glass Shaft | `createcasing:industrial_iron_encased_glass_shaft` | [Create Encased](../entries/create-encased.md) |
+| Industrial Iron Encased Jungle Cogwheel | `createcasing:industrial_iron_encased_jungle_cogwheel` | [Create Encased](../entries/create-encased.md) |
+| Industrial Iron Encased Jungle Large Cogwheel | `createcasing:industrial_iron_encased_jungle_large_cogwheel` | [Create Encased](../entries/create-encased.md) |
+| Industrial Iron Encased Jungle Shaft | `createcasing:industrial_iron_encased_jungle_shaft` | [Create Encased](../entries/create-encased.md) |
+| Industrial Iron Encased Large Cogwheel | `createcasing:industrial_iron_encased_large_cogwheel` | [Create Encased](../entries/create-encased.md) |
+| Industrial Iron Encased Mangrove Cogwheel | `createcasing:industrial_iron_encased_mangrove_cogwheel` | [Create Encased](../entries/create-encased.md) |
+| Industrial Iron Encased Mangrove Large Cogwheel | `createcasing:industrial_iron_encased_mangrove_large_cogwheel` | [Create Encased](../entries/create-encased.md) |
+| Industrial Iron Encased Mangrove Shaft | `createcasing:industrial_iron_encased_mangrove_shaft` | [Create Encased](../entries/create-encased.md) |
+| Industrial Iron Encased MLDEG Shaft | `createcasing:industrial_iron_encased_mldeg_shaft` | [Create Encased](../entries/create-encased.md) |
+| Industrial Iron Encased Oak Cogwheel | `createcasing:industrial_iron_encased_oak_cogwheel` | [Create Encased](../entries/create-encased.md) |
+| Industrial Iron Encased Oak Large Cogwheel | `createcasing:industrial_iron_encased_oak_large_cogwheel` | [Create Encased](../entries/create-encased.md) |
+| Industrial Iron Encased Oak Shaft | `createcasing:industrial_iron_encased_oak_shaft` | [Create Encased](../entries/create-encased.md) |
+| Industrial Iron Encased Shaft | `createcasing:industrial_iron_encased_shaft` | [Create Encased](../entries/create-encased.md) |
+| Industrial Iron Encased Spruce Shaft | `createcasing:industrial_iron_encased_spruce_shaft` | [Create Encased](../entries/create-encased.md) |
+| Industrial Iron Encased Warped Cogwheel | `createcasing:industrial_iron_encased_warped_cogwheel` | [Create Encased](../entries/create-encased.md) |
+| Industrial Iron Encased Warped Large Cogwheel | `createcasing:industrial_iron_encased_warped_large_cogwheel` | [Create Encased](../entries/create-encased.md) |
+| Industrial Iron Encased Warped Shaft | `createcasing:industrial_iron_encased_warped_shaft` | [Create Encased](../entries/create-encased.md) |
+| Industrial Iron Encased Zinc Cogwheel | `createcasing:industrial_iron_encased_zinc_cogwheel` | [Create Encased](../entries/create-encased.md) |
+| Industrial Iron Encased Zinc Fluid Pipe | `createcasing:industrial_iron_encased_zinc_fluid_pipe` | [Create Encased](../entries/create-encased.md) |
+| Industrial Iron Encased Zinc Large Cogwheel | `createcasing:industrial_iron_encased_zinc_large_cogwheel` | [Create Encased](../entries/create-encased.md) |
+| Industrial Iron Encased Zinc Shaft | `createcasing:industrial_iron_encased_zinc_shaft` | [Create Encased](../entries/create-encased.md) |
+| Industrial Iron Gearbox | `createcasing:industrial_iron_gearbox` | [Create Encased](../entries/create-encased.md) |
+| Industrial Iron Gearshift | `createcasing:industrial_iron_gearshift` | [Create Encased](../entries/create-encased.md) |
+| Industrial Iron Mechanical Drill | `createcasing:industrial_iron_mechanical_drill` | [Create Encased](../entries/create-encased.md) |
+| Industrial Iron Mechanical Harvester | `createcasing:industrial_iron_mechanical_harvester` | [Create Encased](../entries/create-encased.md) |
+| Industrial Iron Mechanical Plough | `createcasing:industrial_iron_mechanical_plough` | [Create Encased](../entries/create-encased.md) |
+| Industrial Iron Mechanical Roller | `createcasing:industrial_iron_mechanical_roller` | [Create Encased](../entries/create-encased.md) |
+| Industrial Iron Mechanical Saw | `createcasing:industrial_iron_mechanical_saw` | [Create Encased](../entries/create-encased.md) |
+| Industrial Iron Mixer | `createcasing:industrial_iron_mixer` | [Create Encased](../entries/create-encased.md) |
+| Industrial Iron Portable Storage Interface | `createcasing:industrial_iron_portable_storage_interface` | [Create Encased](../entries/create-encased.md) |
+| Industrial Iron Press | `createcasing:industrial_iron_press` | [Create Encased](../entries/create-encased.md) |
+| Industrial Iron Sheet | `createcasing:industrial_iron_sheet` | [Create Encased](../entries/create-encased.md) |
+| Industrial Iron Vertical Gearbox | `createcasing:vertical_industrial_iron_gearbox` | [Create Encased](../entries/create-encased.md) |
+| Infinite Bin | `mekanism_extras:infinite_bin` | [Mekanism Extras](../entries/mekanism-extras.md) |
+| Infinite Centrifuging Factory | `mekanism_extras:infinite_centrifuging_factory` | [Mekanism Extras](../entries/mekanism-extras.md) |
+| Infinite Chemical Tank | `mekanism_extras:infinite_chemical_tank` | [Mekanism Extras](../entries/mekanism-extras.md) |
+| Infinite Combining Factory | `mekanism_extras:infinite_combining_factory` | [Mekanism Extras](../entries/mekanism-extras.md) |
+| Infinite Compressing Factory | `mekanism_extras:infinite_compressing_factory` | [Mekanism Extras](../entries/mekanism-extras.md) |
+| Infinite Control Circuit | `mekanism_extras:infinite_control_circuit` | [Mekanism Extras](../entries/mekanism-extras.md) |
+| Infinite Crushing Factory | `mekanism_extras:infinite_crushing_factory` | [Mekanism Extras](../entries/mekanism-extras.md) |
+| Infinite Crystallizing Factory | `mekanism_extras:infinite_crystallizing_factory` | [Mekanism Extras](../entries/mekanism-extras.md) |
+| Infinite Dissolving Factory | `mekanism_extras:infinite_dissolving_factory` | [Mekanism Extras](../entries/mekanism-extras.md) |
+| Infinite Energy Cube | `mekanism_extras:infinite_energy_cube` | [Mekanism Extras](../entries/mekanism-extras.md) |
+| Infinite Enriching Factory | `mekanism_extras:infinite_enriching_factory` | [Mekanism Extras](../entries/mekanism-extras.md) |
+| Infinite Fluid Tank | `mekanism_extras:infinite_fluid_tank` | [Mekanism Extras](../entries/mekanism-extras.md) |
+| Infinite Induction Cell | `mekanism_extras:infinite_induction_cell` | [Mekanism Extras](../entries/mekanism-extras.md) |
+| Infinite Induction Provider | `mekanism_extras:infinite_induction_provider` | [Mekanism Extras](../entries/mekanism-extras.md) |
+| Infinite Infusing Factory | `mekanism_extras:infinite_infusing_factory` | [Mekanism Extras](../entries/mekanism-extras.md) |
+| Infinite Injecting Factory | `mekanism_extras:infinite_injecting_factory` | [Mekanism Extras](../entries/mekanism-extras.md) |
+| Infinite Lathe Factory | `mekanism_extras:infinite_lathing_factory` | [Mekanism Extras](../entries/mekanism-extras.md) |
+| Infinite Liquifying Factory | `mekanism_extras:infinite_liquifying_factory` | [Mekanism Extras](../entries/mekanism-extras.md) |
+| Infinite Logistical Transporter | `mekanism_extras:infinite_logistical_transporter` | [Mekanism Extras](../entries/mekanism-extras.md) |
+| Infinite Mechanical Pipe | `mekanism_extras:infinite_mechanical_pipe` | [Mekanism Extras](../entries/mekanism-extras.md) |
+| Infinite Oxidizing Factory | `mekanism_extras:infinite_oxidizing_factory` | [Mekanism Extras](../entries/mekanism-extras.md) |
+| Infinite Painting Factory | `mekanism_extras:infinite_painting_factory` | [Mekanism Extras](../entries/mekanism-extras.md) |
+| Infinite Pigment Extracting Factory | `mekanism_extras:infinite_pigment_extracting_factory` | [Mekanism Extras](../entries/mekanism-extras.md) |
+| Infinite Planting Factory | `mekanism_extras:infinite_planting_factory` | [Mekanism Extras](../entries/mekanism-extras.md) |
+| Infinite Pressing Factory | `mekanism_extras:infinite_pressing_factory` | [Mekanism Extras](../entries/mekanism-extras.md) |
+| Infinite Pressurised Reacting Factory | `mekanism_extras:infinite_pressurised_reacting_factory` | [Mekanism Extras](../entries/mekanism-extras.md) |
+| Infinite Pressurized Tube | `mekanism_extras:infinite_pressurized_tube` | [Mekanism Extras](../entries/mekanism-extras.md) |
+| Infinite Purifying Factory | `mekanism_extras:infinite_purifying_factory` | [Mekanism Extras](../entries/mekanism-extras.md) |
+| Infinite Radioactive Waste Barrel | `mekanism_extras:infinite_radioactive_waste_barrel` | [Mekanism Extras](../entries/mekanism-extras.md) |
+| Infinite Range Card | `grimstorage:wireless_range_infinite` | [Grim Storage Industries](../entries/grim-storage-industries.md) |
+| Infinite Recycling Factory | `mekanism_extras:infinite_recycling_factory` | [Mekanism Extras](../entries/mekanism-extras.md) |
+| Infinite Replicating Factory | `mekanism_extras:infinite_replicating_factory` | [Mekanism Extras](../entries/mekanism-extras.md) |
+| Infinite Rolling Mill Factory | `mekanism_extras:infinite_rolling_mill_factory` | [Mekanism Extras](../entries/mekanism-extras.md) |
+| Infinite Sawing Factory | `mekanism_extras:infinite_sawing_factory` | [Mekanism Extras](../entries/mekanism-extras.md) |
+| Infinite Smelting Factory | `mekanism_extras:infinite_smelting_factory` | [Mekanism Extras](../entries/mekanism-extras.md) |
+| Infinite Smelting Factory | `mekanism_utilities:infinite_smelting_factory` | [Mekanism:Utilities](../entries/mekanism-utilities.md) |
+| Infinite Stamping Factory | `mekanism_extras:infinite_stamping_factory` | [Mekanism Extras](../entries/mekanism-extras.md) |
+| Infinite Thermodynamic Conductor | `mekanism_extras:infinite_thermodynamic_conductor` | [Mekanism Extras](../entries/mekanism-extras.md) |
+| Infinite Tier Installer | `mekanism_extras:infinite_tier_installer` | [Mekanism Extras](../entries/mekanism-extras.md) |
+| Infinite Universal Cable | `mekanism_extras:infinite_universal_cable` | [Mekanism Extras](../entries/mekanism-extras.md) |
+| Infinite Washing Factory | `mekanism_extras:infinite_washing_factory` | [Mekanism Extras](../entries/mekanism-extras.md) |
+| Infinity Upgrade (Admin) | `sophisticatedbackpacks:infinity_upgrade` | [Sophisticated Backpacks](../entries/sophisticated-backpacks.md) |
+| Infinity Upgrade (Admin) | `sophisticatedstorage:infinity_upgrade` | [Sophisticated Storage](../entries/sophisticated-storage.md) |
+| Information Provider | `stevescarts:module_information_provider` | [StevesCarts2](../entries/creeperhost-presents-steves-carts.md) |
+| Information Screen | `rftoolsbase:information_screen` | [RFTools Base](../entries/rftools-base.md) |
+| Infused Diamond | `rftoolsbase:infused_diamond` | [RFTools Base](../entries/rftools-base.md) |
+| Infused Dragon's Breath | `create_enchantment_industry:infused_dragon_breath` | [Create: Enchantment Industry](../entries/create-enchantment-industry.md) |
+| Infused Dragon's Breath Bucket | `create_enchantment_industry:infused_dragon_breath_bucket` | [Create: Enchantment Industry](../entries/create-enchantment-industry.md) |
+| Infused Enderpearl | `rftoolsbase:infused_enderpearl` | [RFTools Base](../entries/rftools-base.md) |
+| Infused Soulite | `grimstorage:infused_soulite` | [Grim Storage Industries](../entries/grim-storage-industries.md) |
+| Infuser | `create_enchantment_industry:infuser` | [Create: Enchantment Industry](../entries/create-enchantment-industry.md) |
+| Ingot Cast | `hephaestus:ingot_cast` | [Hephaestus Forge](../entries/hephaestus-forge.md) |
 | Ingots, nuggets, blocks | `modern_industrialization:*_ingot`, `modern_industrialization:*_nugget`, `modern_industrialization:*_block` | [Modern Industrialization](../entries/modern-industrialization.md) |
+| Inhibitor | `moderndynamics:inhibitor` | [Modern Dynamics](../entries/modern-dynamics.md) |
+| Inspection Filter | `modularrouters:inspection_filter` | [Modular Routers](../entries/modular-routers.md) |
+| Integrated Source Relay | `ars_arcane_matrix:integrated_source_relay` | [Ars Arcane Matrix](../entries/ars-arcane-matrix.md) |
+| Internal Storage | `stevescarts:module_internal_storage` | [StevesCarts2](../entries/creeperhost-presents-steves-carts.md) |
+| Internal Tank | `stevescarts:module_internal_sctank` | [StevesCarts2](../entries/creeperhost-presents-steves-carts.md) |
+| Invar Block | `alltheores:invar_block` | [ATO - All the Ores](../entries/ato.md) |
+| Invar Dust | `alltheores:invar_dust` | [ATO - All the Ores](../entries/ato.md) |
+| Invar Gear | `alltheores:invar_gear` | [ATO - All the Ores](../entries/ato.md) |
+| Invar Ingot | `alltheores:invar_ingot` | [ATO - All the Ores](../entries/ato.md) |
 | Invar Large Plate | `modern_industrialization:invar_large_plate` | [Modern Industrialization](../entries/modern-industrialization.md) |
+| Invar Nugget | `alltheores:invar_nugget` | [ATO - All the Ores](../entries/ato.md) |
+| Invar Plate | `alltheores:invar_plate` | [ATO - All the Ores](../entries/ato.md) |
+| Invar Rod | `alltheores:invar_rod` | [ATO - All the Ores](../entries/ato.md) |
+| Inventory Access Port | `create_connected:inventory_access_port` | [Create: Connected](../entries/create-connected.md) |
+| Inventory Bridge | `create_connected:inventory_bridge` | [Create: Connected](../entries/create-connected.md) |
+| Inverted Clutch | `create_connected:inverted_clutch` | [Create: Connected](../entries/create-connected.md) |
+| Inverted Gearshift | `create_connected:inverted_gearshift` | [Create: Connected](../entries/create-connected.md) |
+| Invisibility Core | `stevescarts:module_invisibility_core` | [StevesCarts2](../entries/creeperhost-presents-steves-carts.md) |
+| Iodine | `chemlib:iodine` | [ChemLib](../entries/chemlib.md) |
+| Iodine Dust | `chemlib:iodine_dust` | [ChemLib](../entries/chemlib.md) |
+| Ionic Membrane Upgrade | `mekanism_extras:upgrade_ionic_membrane` | [Mekanism Extras](../entries/mekanism-extras.md) |
+| Iridium | `mekanism_utilities:iridium` | [Mekanism:Utilities](../entries/mekanism-utilities.md) |
+| Iridium | `chemlib:iridium` | [ChemLib](../entries/chemlib.md) |
+| Iridium Block | `chemlib:iridium_metal_block` | [ChemLib](../entries/chemlib.md) |
+| Iridium Block | `alltheores:iridium_block` | [ATO - All the Ores](../entries/ato.md) |
+| Iridium Clump | `alltheores:iridium_clump` | [ATO - All the Ores](../entries/ato.md) |
+| Iridium Crystal | `alltheores:iridium_crystal` | [ATO - All the Ores](../entries/ato.md) |
+| Iridium Dust | `mekanism_utilities:iridium_dust` | [Mekanism:Utilities](../entries/mekanism-utilities.md) |
+| Iridium Dust | `alltheores:iridium_dust` | [ATO - All the Ores](../entries/ato.md) |
+| Iridium Dust | `chemlib:iridium_dust` | [ChemLib](../entries/chemlib.md) |
+| Iridium Gear | `alltheores:iridium_gear` | [ATO - All the Ores](../entries/ato.md) |
+| Iridium Ingot | `alltheores:iridium_ingot` | [ATO - All the Ores](../entries/ato.md) |
+| Iridium Ingot | `chemlib:iridium_ingot` | [ChemLib](../entries/chemlib.md) |
+| Iridium Ingot | `mekanism_utilities:iridium_ingot` | [Mekanism:Utilities](../entries/mekanism-utilities.md) |
+| Iridium Nugget | `chemlib:iridium_nugget` | [ChemLib](../entries/chemlib.md) |
+| Iridium Nugget | `alltheores:iridium_nugget` | [ATO - All the Ores](../entries/ato.md) |
+| Iridium Ore | `alltheores:iridium_ore` | [ATO - All the Ores](../entries/ato.md) |
+| Iridium Plate | `alltheores:iridium_plate` | [ATO - All the Ores](../entries/ato.md) |
+| Iridium Plate | `chemlib:iridium_plate` | [ChemLib](../entries/chemlib.md) |
+| Iridium Rod | `alltheores:iridium_rod` | [ATO - All the Ores](../entries/ato.md) |
+| Iridium Shard | `alltheores:iridium_shard` | [ATO - All the Ores](../entries/ato.md) |
+| Iron | `chemlib:iron` | [ChemLib](../entries/chemlib.md) |
+| Iron Backpack | `sophisticatedbackpacks:iron_backpack` | [Sophisticated Backpacks](../entries/sophisticated-backpacks.md) |
+| Iron Barrel | `sophisticatedstorage:iron_barrel` | [Sophisticated Storage](../entries/sophisticated-storage.md) |
+| Iron Blade | `stevescarts:component_iron_blade` | [StevesCarts2](../entries/creeperhost-presents-steves-carts.md) |
+| Iron Carbonate | `chemlib:iron_carbonate` | [ChemLib](../entries/chemlib.md) |
+| Iron Carbonate Dust | `chemlib:iron_carbonate_dust` | [ChemLib](../entries/chemlib.md) |
+| Iron Chest | `sophisticatedstorage:iron_chest` | [Sophisticated Storage](../entries/sophisticated-storage.md) |
+| Iron Clump | `alltheores:iron_clump` | [ATO - All the Ores](../entries/ato.md) |
+| Iron Coin | `libraryferret:iron_coins_jtl` | [Library Ferret](../entries/library-ferret.md) |
+| Iron Crystal | `alltheores:iron_crystal` | [ATO - All the Ores](../entries/ato.md) |
+| Iron Disulfide | `chemlib:iron_disulfide` | [ChemLib](../entries/chemlib.md) |
+| Iron Disulfide Dust | `chemlib:iron_disulfide_dust` | [ChemLib](../entries/chemlib.md) |
+| Iron Downgrade | `functionalstorage:iron_downgrade` | [Functional Storage](../entries/functional-storage.md) |
+| Iron Drill | `createoreexcavation:drill` | [Create Ore Excavation](../entries/create-ore-excavation.md) |
+| Iron Drill | `stevescarts:module_iron_drill` | [StevesCarts2](../entries/creeperhost-presents-steves-carts.md) |
+| Iron Dust | `ars_arcane_matrix:iron_dust` | [Ars Arcane Matrix](../entries/ars-arcane-matrix.md) |
+| Iron Dust | `alltheores:iron_dust` | [ATO - All the Ores](../entries/ato.md) |
+| Iron Dust | `chemlib:iron_dust` | [ChemLib](../entries/chemlib.md) |
+| Iron Frame | `chestwright:iron_frame` | [Chestwright](../entries/chestwright.md) |
+| Iron Gear | `alltheores:iron_gear` | [ATO - All the Ores](../entries/ato.md) |
+| Iron Iii Nitrate | `chemlib:iron_iii_nitrate` | [ChemLib](../entries/chemlib.md) |
+| Iron Iii Nitrate Dust | `chemlib:iron_iii_nitrate_dust` | [ChemLib](../entries/chemlib.md) |
+| Iron Ii Oxide | `chemlib:iron_ii_oxide` | [ChemLib](../entries/chemlib.md) |
+| Iron Ii Oxide Dust | `chemlib:iron_ii_oxide_dust` | [ChemLib](../entries/chemlib.md) |
+| Iron Ii Sulfate | `chemlib:iron_ii_sulfate` | [ChemLib](../entries/chemlib.md) |
+| Iron Ii Sulfate Dust | `chemlib:iron_ii_sulfate_dust` | [ChemLib](../entries/chemlib.md) |
+| Iron Oxide | `chemlib:iron_oxide` | [ChemLib](../entries/chemlib.md) |
+| Iron Oxide Dust | `chemlib:iron_oxide_dust` | [ChemLib](../entries/chemlib.md) |
+| Iron Pane | `stevescarts:component_iron_pane` | [StevesCarts2](../entries/creeperhost-presents-steves-carts.md) |
+| Iron Plate | `alltheores:iron_plate` | [ATO - All the Ores](../entries/ato.md) |
+| Iron Plate | `chemlib:iron_plate` | [ChemLib](../entries/chemlib.md) |
+| Iron Rod | `alltheores:iron_rod` | [ATO - All the Ores](../entries/ato.md) |
+| Iron Rod | `createaddition:iron_rod` | [Create Crafts & Additions](../entries/createaddition.md) |
+| Iron Shard | `alltheores:iron_shard` | [ATO - All the Ores](../entries/ato.md) |
+| Iron Shulker Box | `sophisticatedstorage:iron_shulker_box` | [Sophisticated Storage](../entries/sophisticated-storage.md) |
+| Iron Spikes | `mob_grinding_utils:spikes` | [Mob Grinding Utils](../entries/mob-grinding-utils.md) |
+| Iron Tank | `sophisticatedstorage:iron_tank` | [Sophisticated Storage](../entries/sophisticated-storage.md) |
+| Iron to Diamond Tier Upgrade | `sophisticatedstorage:iron_to_diamond_tier_upgrade` | [Sophisticated Storage](../entries/sophisticated-storage.md) |
+| Iron to Gold Tier Upgrade | `sophisticatedstorage:iron_to_gold_tier_upgrade` | [Sophisticated Storage](../entries/sophisticated-storage.md) |
+| Iron to Netherite Tier Upgrade | `sophisticatedstorage:iron_to_netherite_tier_upgrade` | [Sophisticated Storage](../entries/sophisticated-storage.md) |
+| Iron Upgrade | `logisticsnetworks:iron_upgrade` | [Logistics Networks](../entries/logistics-network.md) |
+| Iron Wheels | `stevescarts:component_iron_wheels` | [StevesCarts2](../entries/creeperhost-presents-steves-carts.md) |
+| Iron Wire | `createaddition:iron_wire` | [Create Crafts & Additions](../entries/createaddition.md) |
+| Ironwood | `twilight_spellbooks:ironwood` | [Spellbooks Of Twilight: Iron's Spells x The Twilight Forest Addon](../entries/spellbooks-of-twilight-irons-spells-x-the-twilight.md) |
+| Ironwood Crafting Table | `visualworkbench:biomeswevegone/ironwood_crafting_table` | [Visual Workbench](../entries/visual-workbench.md) |
+| item.applied_ammo_box.tab_icon | `applied_ammo_box:tab_icon` | [Applied Ammo Box](../entries/tacz-applied-ammo-box.md) |
+| Item Display | `smartstock:item_display` | [Smartstock](../entries/smartstock.md) |
+| Item Frame with Loot | `lootr:item_frame` | [Lootr](../entries/lootr.md) |
 | Item hatches | `modern_industrialization:{bronze,steel,advanced,turbo,highly_advanced}_item_{input,output}_hatch` | [Modern Industrialization](../entries/modern-industrialization.md) |
 | Item Pipe | `modern_industrialization:item_pipe`, `modern_industrialization:*_item_pipe` | [Modern Industrialization](../entries/modern-industrialization.md) |
+| Item Pipe | `moderndynamics:item_pipe` | [Modern Dynamics](../entries/modern-dynamics.md) |
+| Item Ratio Splitter | `mekanism_utilities:item_ratio_splitter` | [Mekanism:Utilities](../entries/mekanism-utilities.md) |
+| Item Silo | `create_connected:item_silo` | [Create: Connected](../entries/create-connected.md) |
+| item.sophisticatedstorage.inaccessible_slot | `sophisticatedstorage:inaccessible_slot` | [Sophisticated Storage](../entries/sophisticated-storage.md) |
+| Item Trash Can | `trashcans:item_trash_can` | [Trash Cans](../entries/trash-cans.md) |
+| Jacaranda Crafting Table | `visualworkbench:biomeswevegone/jacaranda_crafting_table` | [Visual Workbench](../entries/visual-workbench.md) |
+| Jellyshroom Crafting Table | `visualworkbench:betterend/jellyshroom_crafting_table` | [Visual Workbench](../entries/visual-workbench.md) |
+| Jukebox Upgrade | `sophisticatedbackpacks:jukebox_upgrade` | [Sophisticated Backpacks](../entries/sophisticated-backpacks.md) |
+| Jukebox Upgrade | `sophisticatedstorage:jukebox_upgrade` | [Sophisticated Storage](../entries/sophisticated-storage.md) |
+| Jumbo Tank | `mob_grinding_utils:jumbo_tank` | [Mob Grinding Utils](../entries/mob-grinding-utils.md) |
+| Junction Rail | `stevescarts:blockjunction` | [StevesCarts2](../entries/creeperhost-presents-steves-carts.md) |
+| Jungle Camouflage | `militarybackpack:jungle_camouflage` | [Sophisticated Tactical Backpacks](../entries/sophisticated-tactical-backpacks.md) |
+| Jungle Cogwheel | `createcasing:jungle_cogwheel` | [Create Encased](../entries/create-encased.md) |
+| Jungle Drawer (1x1) | `functionalstorage:jungle_1` | [Functional Storage](../entries/functional-storage.md) |
+| Jungle Drawer (1x2) | `functionalstorage:jungle_2` | [Functional Storage](../entries/functional-storage.md) |
+| Jungle Drawer (2x2) | `functionalstorage:jungle_4` | [Functional Storage](../entries/functional-storage.md) |
+| Jungle Large Cogwheel | `createcasing:jungle_large_cogwheel` | [Create Encased](../entries/create-encased.md) |
+| Jungle Log | `stevescarts:component_jungle_log` | [StevesCarts2](../entries/creeperhost-presents-steves-carts.md) |
+| Jungle Shaft | `createcasing:jungle_shaft` | [Create Encased](../entries/create-encased.md) |
+| Jungle Storage Connector | `sophisticatedstorage:jungle_storage_connector` | [Sophisticated Storage](../entries/sophisticated-storage.md) |
+| Jungle Twig | `stevescarts:component_jungle_twig` | [StevesCarts2](../entries/creeperhost-presents-steves-carts.md) |
+| KA Oil | `mekanism_utilities:ka_oil` | [Mekanism:Utilities](../entries/mekanism-utilities.md) |
+| Kaolinite | `chemlib:kaolinite` | [ChemLib](../entries/chemlib.md) |
+| Kelp Handle | `createdieselgenerators:kelp_handle` | [Create: Diesel Generators](../entries/create-diesel-generators.md) |
+| Keratin | `chemlib:keratin` | [ChemLib](../entries/chemlib.md) |
+| Keratin Dust | `chemlib:keratin_dust` | [ChemLib](../entries/chemlib.md) |
 | Khyros's Goldened Tear, Ender Dragon Bone | `armageddon_mod:{khyros_tear,ender_dragon_bone}` | [Armageddon](../entries/armageddon.md) |
+| Kindling Sticks | `create_blaze_burner_fuels:kindling_sticks` | [Create: Blaze Burner Fuels](../entries/create-blaze-burner-fuels.md) |
+| Kinetic Battery | `create_connected:kinetic_battery` | [Create: Connected](../entries/create-connected.md) |
+| Kinetic Bridge | `create_connected:kinetic_bridge_destination` | [Create: Connected](../entries/create-connected.md) |
+| Kinetic Bridge | `create_connected:kinetic_bridge` | [Create: Connected](../entries/create-connected.md) |
+| Knightmetal | `twilight_spellbooks:knightmetal` | [Spellbooks Of Twilight: Iron's Spells x The Twilight Forest Addon](../entries/spellbooks-of-twilight-irons-spells-x-the-twilight.md) |
+| Krypton | `chemlib:krypton` | [ChemLib](../entries/chemlib.md) |
+| Krypton Gas Bucket | `chemlib:krypton_bucket` | [ChemLib](../entries/chemlib.md) |
+| Krypton Lamp | `chemlib:krypton_lamp_block` | [ChemLib](../entries/chemlib.md) |
+| Lacugrove Crafting Table | `visualworkbench:betterend/lacugrove_crafting_table` | [Visual Workbench](../entries/visual-workbench.md) |
+| Lanthanum | `chemlib:lanthanum` | [ChemLib](../entries/chemlib.md) |
+| Lanthanum Block | `chemlib:lanthanum_metal_block` | [ChemLib](../entries/chemlib.md) |
+| Lanthanum Dust | `chemlib:lanthanum_dust` | [ChemLib](../entries/chemlib.md) |
+| Lanthanum Ingot | `chemlib:lanthanum_ingot` | [ChemLib](../entries/chemlib.md) |
+| Lanthanum Nugget | `chemlib:lanthanum_nugget` | [ChemLib](../entries/chemlib.md) |
+| Lanthanum Plate | `chemlib:lanthanum_plate` | [ChemLib](../entries/chemlib.md) |
+| Lapis Lazuli Clump | `mekanism_utilities:lapis_lazuli_clump` | [Mekanism:Utilities](../entries/mekanism-utilities.md) |
+| Lapis Lazuli Crystal | `mekanism_utilities:lapis_lazuli_crystal` | [Mekanism:Utilities](../entries/mekanism-utilities.md) |
+| Lapis Lazuli Shard | `mekanism_utilities:lapis_lazuli_shard` | [Mekanism:Utilities](../entries/mekanism-utilities.md) |
+| Large Antiprotonic Nucleosynthesizer | `mekmm:large_antiprotonic_nucleosynthesizer` | [Mekanism:More Machine](../entries/mekanism-more-machine.md) |
+| Large Bullet Core | `tacz_c:large_bullet_core` | [Timeless and Classics Zero: Creatified](../entries/create-timeless-and-classics-zero-tacz-port.md) |
+| Large Cartridge Bullet | `tacz_c:large_bullet` | [Timeless and Classics Zero: Creatified](../entries/create-timeless-and-classics-zero-tacz-port.md) |
+| Large Chest Pane | `stevescarts:component_large_chest_pane` | [StevesCarts2](../entries/creeperhost-presents-steves-carts.md) |
+| Large C. Infuser | `mekmm:large_chemical_infuser` | [Mekanism:More Machine](../entries/mekanism-more-machine.md) |
+| Large Connector | `createaddition:large_connector` | [Create Crafts & Additions](../entries/createaddition.md) |
+| Large Crank Wheel | `create_connected:large_crank_wheel` | [Create: Connected](../entries/create-connected.md) |
 | Large Diesel Generator | `modern_industrialization:large_diesel_generator` | [Modern Industrialization](../entries/modern-industrialization.md) |
+| Large Dynamic Pane | `stevescarts:component_large_dynamic_pane` | [StevesCarts2](../entries/creeperhost-presents-steves-carts.md) |
+| Large Electrolytic Separator | `mekmm:large_electrolytic_separator` | [Mekanism:More Machine](../entries/mekanism-more-machine.md) |
+| Large Gas-Burning Generator | `mekmm:large_gas_burning_generator` | [Mekanism:More Machine](../entries/mekanism-more-machine.md) |
+| Large Heat Generator | `mekmm:large_heat_generator` | [Mekanism:More Machine](../entries/mekanism-more-machine.md) |
+| Large Iron Pane | `stevescarts:component_large_iron_pane` | [StevesCarts2](../entries/creeperhost-presents-steves-carts.md) |
+| Large Lump of Galgador | `stevescarts:component_large_lump_of_galgador` | [StevesCarts2](../entries/creeperhost-presents-steves-carts.md) |
+| Large Pigment Mixer | `mekmm:large_pigment_mixer` | [Mekanism:More Machine](../entries/mekanism-more-machine.md) |
+| Large Railer | `stevescarts:module_large_railer` | [StevesCarts2](../entries/creeperhost-presents-steves-carts.md) |
+| Large Rotary Condensentrator | `mekmm:large_rotary_condensentrator` | [Mekanism:More Machine](../entries/mekanism-more-machine.md) |
+| Large Solar Neutron Activator | `mekmm:large_solar_neutron_activator` | [Mekanism:More Machine](../entries/mekanism-more-machine.md) |
 | Large Steam Boilers | `modern_industrialization:large_steam_boiler`, `modern_industrialization:advanced_large_steam_boiler` | [Modern Industrialization](../entries/modern-industrialization.md) |
 | Large Steam Turbine | `modern_industrialization:large_steam_turbine` | [Modern Industrialization](../entries/modern-industrialization.md) |
 | Large Tank | `modern_industrialization:large_tank`, `modern_industrialization:large_tank_hatch` | [Modern Industrialization](../entries/modern-industrialization.md) |
+| Large Tank Pane | `stevescarts:component_large_sctank_pane` | [StevesCarts2](../entries/creeperhost-presents-steves-carts.md) |
+| Large Wind Generator | `mekmm:large_wind_generator` | [Mekanism:More Machine](../entries/mekanism-more-machine.md) |
+| Lawn Mower | `stevescarts:module_lawn_mower` | [StevesCarts2](../entries/creeperhost-presents-steves-carts.md) |
+| Lawrencium | `chemlib:lawrencium` | [ChemLib](../entries/chemlib.md) |
+| Lazer Compress Nucleo Synthesizer | `mekanism_utilities:lazer_compress_nucleo_synthesizer` | [Mekanism:Utilities](../entries/mekanism-utilities.md) |
+| Lead | `chemlib:lead` | [ChemLib](../entries/chemlib.md) |
+| Lead | `mekanism_extras:lead` | [Mekanism Extras](../entries/mekanism-extras.md) |
+| Lead Block | `alltheores:lead_block` | [ATO - All the Ores](../entries/ato.md) |
+| Lead Block | `chemlib:lead_metal_block` | [ChemLib](../entries/chemlib.md) |
+| Lead Carbonate | `chemlib:lead_carbonate` | [ChemLib](../entries/chemlib.md) |
+| Lead Carbonate Dust | `chemlib:lead_carbonate_dust` | [ChemLib](../entries/chemlib.md) |
+| Lead Clump | `alltheores:lead_clump` | [ATO - All the Ores](../entries/ato.md) |
+| Lead Coated Laser Focus Matrix | `mekanism_extras:lead_coated_laser_focus_matrix` | [Mekanism Extras](../entries/mekanism-extras.md) |
+| Lead Crystal | `alltheores:lead_crystal` | [ATO - All the Ores](../entries/ato.md) |
+| Lead Dust | `chemlib:lead_dust` | [ChemLib](../entries/chemlib.md) |
+| Lead Dust | `alltheores:lead_dust` | [ATO - All the Ores](../entries/ato.md) |
+| Lead Gear | `alltheores:lead_gear` | [ATO - All the Ores](../entries/ato.md) |
+| Lead Ingot | `chemlib:lead_ingot` | [ChemLib](../entries/chemlib.md) |
+| Lead Ingot | `alltheores:lead_ingot` | [ATO - All the Ores](../entries/ato.md) |
+| Lead Iodide | `chemlib:lead_iodide` | [ChemLib](../entries/chemlib.md) |
+| Lead Nitrate | `chemlib:lead_nitrate` | [ChemLib](../entries/chemlib.md) |
+| Lead Nitrate Dust | `chemlib:lead_nitrate_dust` | [ChemLib](../entries/chemlib.md) |
+| Lead Nugget | `chemlib:lead_nugget` | [ChemLib](../entries/chemlib.md) |
+| Lead Nugget | `alltheores:lead_nugget` | [ATO - All the Ores](../entries/ato.md) |
+| Lead Ore | `alltheores:lead_ore` | [ATO - All the Ores](../entries/ato.md) |
+| Lead ore combining (2) | `mekanism_tfmg_compat:lead_{from_raw,deepslate_from_raw}` | [Mekanism The Factory Must Grow Compatibility](../entries/mekanism-the-factory-must-grow-compatibility.md) |
+| Lead Oxide | `chemlib:lead_oxide` | [ChemLib](../entries/chemlib.md) |
+| Lead Oxide Dust | `chemlib:lead_oxide_dust` | [ChemLib](../entries/chemlib.md) |
+| Lead Plate | `alltheores:lead_plate` | [ATO - All the Ores](../entries/ato.md) |
+| Lead Plate | `chemlib:lead_plate` | [ChemLib](../entries/chemlib.md) |
+| Lead Rod | `alltheores:lead_rod` | [ATO - All the Ores](../entries/ato.md) |
+| Lead Shard | `alltheores:lead_shard` | [ATO - All the Ores](../entries/ato.md) |
+| Lead Sulfate | `chemlib:lead_sulfate` | [ChemLib](../entries/chemlib.md) |
+| Lead Sulfate Dust | `chemlib:lead_sulfate_dust` | [ChemLib](../entries/chemlib.md) |
+| Lead Sulfide | `chemlib:lead_sulfide` | [ChemLib](../entries/chemlib.md) |
+| Lead Sulfide Dust | `chemlib:lead_sulfide_dust` | [ChemLib](../entries/chemlib.md) |
+| Legendary Celestial Catalyst | `celestial_enchantments:legendary_celestial_catalyst` | [Celestial Enchantments](../entries/celestial-enchantments.md) |
 | LE MOX Fuel Rod | `modern_industrialization:le_mox_fuel_rod` | [Modern Industrialization](../entries/modern-industrialization.md) |
 | LE Uranium Fuel Rod | `modern_industrialization:le_uranium_fuel_rod` | [Modern Industrialization](../entries/modern-industrialization.md) |
+| Light Blue Cement | `createdieselgenerators:light_blue_cement` | [Create: Diesel Generators](../entries/create-diesel-generators.md) |
+| Light Blue Cement Bucket | `createdieselgenerators:light_blue_cement_bucket` | [Create: Diesel Generators](../entries/create-diesel-generators.md) |
+| Light Blue Concrete Encased Fluid Pipe | `createdieselgenerators:light_blue_concrete_encased_fluid_pipe` | [Create: Diesel Generators](../entries/create-diesel-generators.md) |
+| Light Blue Dye | `create_dragons_plus:light_blue_dye` | [Create: Dragons Plus](../entries/create-dragons-plus.md) |
+| Light Blue Dye Bucket | `create_dragons_plus:light_blue_dye_bucket` | [Create: Dragons Plus](../entries/create-dragons-plus.md) |
+| Light Blue Elevator | `elevatorid:elevator_light_blue` | [ElevatorMod](../entries/openblocks-elevator.md) |
+| Light Blue Fan Dyeing Catalyst | `create_connected:light_blue_fan_dyeing_catalyst` | [Create: Connected](../entries/create-connected.md) |
+| Lighter | `createdieselgenerators:lighter` | [Create: Diesel Generators](../entries/create-diesel-generators.md) |
+| Light Gray Cement | `createdieselgenerators:light_gray_cement` | [Create: Diesel Generators](../entries/create-diesel-generators.md) |
+| Light Gray Cement Bucket | `createdieselgenerators:light_gray_cement_bucket` | [Create: Diesel Generators](../entries/create-diesel-generators.md) |
+| Light Gray Concrete Encased Fluid Pipe | `createdieselgenerators:light_gray_concrete_encased_fluid_pipe` | [Create: Diesel Generators](../entries/create-diesel-generators.md) |
+| Light Gray Dye | `create_dragons_plus:light_gray_dye` | [Create: Dragons Plus](../entries/create-dragons-plus.md) |
+| Light Gray Dye Bucket | `create_dragons_plus:light_gray_dye_bucket` | [Create: Dragons Plus](../entries/create-dragons-plus.md) |
+| Light Gray Elevator | `elevatorid:elevator_light_gray` | [ElevatorMod](../entries/openblocks-elevator.md) |
+| Light Gray Fan Dyeing Catalyst | `create_connected:light_gray_fan_dyeing_catalyst` | [Create: Connected](../entries/create-connected.md) |
+| Lime Cement | `createdieselgenerators:lime_cement` | [Create: Diesel Generators](../entries/create-diesel-generators.md) |
+| Lime Cement Bucket | `createdieselgenerators:lime_cement_bucket` | [Create: Diesel Generators](../entries/create-diesel-generators.md) |
+| Lime Concrete Encased Fluid Pipe | `createdieselgenerators:lime_concrete_encased_fluid_pipe` | [Create: Diesel Generators](../entries/create-diesel-generators.md) |
+| Lime Dye | `create_dragons_plus:lime_dye` | [Create: Dragons Plus](../entries/create-dragons-plus.md) |
+| Lime Dye Bucket | `create_dragons_plus:lime_dye_bucket` | [Create: Dragons Plus](../entries/create-dragons-plus.md) |
+| Lime Elevator | `elevatorid:elevator_lime` | [ElevatorMod](../entries/openblocks-elevator.md) |
+| Lime Fan Dyeing Catalyst | `create_connected:lime_fan_dyeing_catalyst` | [Create: Connected](../entries/create-connected.md) |
+| Limited Barrel I | `sophisticatedstorage:limited_barrel_1` | [Sophisticated Storage](../entries/sophisticated-storage.md) |
+| Limited Barrel II | `sophisticatedstorage:limited_barrel_2` | [Sophisticated Storage](../entries/sophisticated-storage.md) |
+| Limited Barrel III | `sophisticatedstorage:limited_barrel_3` | [Sophisticated Storage](../entries/sophisticated-storage.md) |
+| Limited Barrel IV | `sophisticatedstorage:limited_barrel_4` | [Sophisticated Storage](../entries/sophisticated-storage.md) |
+| Limited Copper Barrel I | `sophisticatedstorage:limited_copper_barrel_1` | [Sophisticated Storage](../entries/sophisticated-storage.md) |
+| Limited Copper Barrel II | `sophisticatedstorage:limited_copper_barrel_2` | [Sophisticated Storage](../entries/sophisticated-storage.md) |
+| Limited Copper Barrel III | `sophisticatedstorage:limited_copper_barrel_3` | [Sophisticated Storage](../entries/sophisticated-storage.md) |
+| Limited Copper Barrel IV | `sophisticatedstorage:limited_copper_barrel_4` | [Sophisticated Storage](../entries/sophisticated-storage.md) |
+| Limited Diamond Barrel I | `sophisticatedstorage:limited_diamond_barrel_1` | [Sophisticated Storage](../entries/sophisticated-storage.md) |
+| Limited Diamond Barrel II | `sophisticatedstorage:limited_diamond_barrel_2` | [Sophisticated Storage](../entries/sophisticated-storage.md) |
+| Limited Diamond Barrel III | `sophisticatedstorage:limited_diamond_barrel_3` | [Sophisticated Storage](../entries/sophisticated-storage.md) |
+| Limited Diamond Barrel IV | `sophisticatedstorage:limited_diamond_barrel_4` | [Sophisticated Storage](../entries/sophisticated-storage.md) |
+| Limited Gold Barrel I | `sophisticatedstorage:limited_gold_barrel_1` | [Sophisticated Storage](../entries/sophisticated-storage.md) |
+| Limited Gold Barrel II | `sophisticatedstorage:limited_gold_barrel_2` | [Sophisticated Storage](../entries/sophisticated-storage.md) |
+| Limited Gold Barrel III | `sophisticatedstorage:limited_gold_barrel_3` | [Sophisticated Storage](../entries/sophisticated-storage.md) |
+| Limited Gold Barrel IV | `sophisticatedstorage:limited_gold_barrel_4` | [Sophisticated Storage](../entries/sophisticated-storage.md) |
+| Limited Iron Barrel I | `sophisticatedstorage:limited_iron_barrel_1` | [Sophisticated Storage](../entries/sophisticated-storage.md) |
+| Limited Iron Barrel II | `sophisticatedstorage:limited_iron_barrel_2` | [Sophisticated Storage](../entries/sophisticated-storage.md) |
+| Limited Iron Barrel III | `sophisticatedstorage:limited_iron_barrel_3` | [Sophisticated Storage](../entries/sophisticated-storage.md) |
+| Limited Iron Barrel IV | `sophisticatedstorage:limited_iron_barrel_4` | [Sophisticated Storage](../entries/sophisticated-storage.md) |
+| Limited Netherite Barrel I | `sophisticatedstorage:limited_netherite_barrel_1` | [Sophisticated Storage](../entries/sophisticated-storage.md) |
+| Limited Netherite Barrel II | `sophisticatedstorage:limited_netherite_barrel_2` | [Sophisticated Storage](../entries/sophisticated-storage.md) |
+| Limited Netherite Barrel III | `sophisticatedstorage:limited_netherite_barrel_3` | [Sophisticated Storage](../entries/sophisticated-storage.md) |
+| Limited Netherite Barrel IV | `sophisticatedstorage:limited_netherite_barrel_4` | [Sophisticated Storage](../entries/sophisticated-storage.md) |
+| Linked Acacia Button | `create_connected:linked_acacia_button` | [Create: Connected](../entries/create-connected.md) |
+| Linked Analog Lever | `create_connected:linked_analog_lever` | [Create: Connected](../entries/create-connected.md) |
+| Linked Bamboo Button | `create_connected:linked_bamboo_button` | [Create: Connected](../entries/create-connected.md) |
+| Linked Birch Button | `create_connected:linked_birch_button` | [Create: Connected](../entries/create-connected.md) |
+| Linked Cherry Button | `create_connected:linked_cherry_button` | [Create: Connected](../entries/create-connected.md) |
+| Linked Crimson Button | `create_connected:linked_crimson_button` | [Create: Connected](../entries/create-connected.md) |
+| Linked Dark Oak Button | `create_connected:linked_dark_oak_button` | [Create: Connected](../entries/create-connected.md) |
+| Linked Jungle Button | `create_connected:linked_jungle_button` | [Create: Connected](../entries/create-connected.md) |
+| Linked Lever | `create_connected:linked_lever` | [Create: Connected](../entries/create-connected.md) |
+| Linked Mangrove Button | `create_connected:linked_mangrove_button` | [Create: Connected](../entries/create-connected.md) |
+| Linked Oak Button | `create_connected:linked_oak_button` | [Create: Connected](../entries/create-connected.md) |
+| Linked Polished Blackstone Button | `create_connected:linked_polished_blackstone_button` | [Create: Connected](../entries/create-connected.md) |
+| Linked Spruce Button | `create_connected:linked_spruce_button` | [Create: Connected](../entries/create-connected.md) |
+| Linked Stone Button | `create_connected:linked_stone_button` | [Create: Connected](../entries/create-connected.md) |
+| Linked Transmitter | `create_connected:linked_transmitter` | [Create: Connected](../entries/create-connected.md) |
+| Linked Warped Button | `create_connected:linked_warped_button` | [Create: Connected](../entries/create-connected.md) |
+| Linking Tool | `functionalstorage:linking_tool` | [Functional Storage](../entries/functional-storage.md) |
+| Linking Tool | `smartstock:linking_tool` | [Smartstock](../entries/smartstock.md) |
+| Liquid Cleaner | `stevescarts:module_liquid_cleaner` | [StevesCarts2](../entries/creeperhost-presents-steves-carts.md) |
+| Liquid Cleaning Core | `stevescarts:component_liquid_cleaning_core` | [StevesCarts2](../entries/creeperhost-presents-steves-carts.md) |
+| Liquid Cleaning Tube | `stevescarts:component_liquid_cleaning_tube` | [StevesCarts2](../entries/creeperhost-presents-steves-carts.md) |
+| Liquid Divine Soul | `create_spellbook:liquid_divine_soul` | [Arcane Kinetics](../entries/arcane-kinetics.md) |
+| Liquid Experience | `create_enchantment_industry:experience` | [Create: Enchantment Industry](../entries/create-enchantment-industry.md) |
+| Liquid fluorinated Naquadah Uranium Fuel Bucket | `mekanism_extras:fluorinated_naquadah_uranium_fuel_bucket` | [Mekanism Extras](../entries/mekanism-extras.md) |
+| Liquid Manager | `stevescarts:blockliquidmanager` | [StevesCarts2](../entries/creeperhost-presents-steves-carts.md) |
+| Liquid Meat | `hephaestus:molten_meat_block` | [Hephaestus Forge](../entries/hephaestus-forge.md) |
+| Liquid Meat Bucket | `hephaestus:molten_meat_bucket` | [Hephaestus Forge](../entries/hephaestus-forge.md) |
+| Liquid Naquadah Hexafluoride Bucket | `mekanism_extras:naquadah_hexafluoride_bucket` | [Mekanism Extras](../entries/mekanism-extras.md) |
+| Liquid Polonium-208 Bucket | `mekanism_extras:polonium-208_bucket` | [Mekanism Extras](../entries/mekanism-extras.md) |
+| Liquid Polonium Containing Solution Bucket | `mekanism_extras:polonium_containing_solution_bucket` | [Mekanism Extras](../entries/mekanism-extras.md) |
+| Liquid Rich Naquadah Fuel Bucket | `mekanism_extras:rich_naquadah_fuel_bucket` | [Mekanism Extras](../entries/mekanism-extras.md) |
+| Liquid Rich Uranium Fuel Bucket | `mekanism_extras:rich_uranium_fuel_bucket` | [Mekanism Extras](../entries/mekanism-extras.md) |
+| Liquid Sensors | `stevescarts:module_liquid_sensors` | [StevesCarts2](../entries/creeperhost-presents-steves-carts.md) |
+| Liquified Source | `sauce:source_fluid_block` | [Ars Elemancy](../entries/ars-elemancy.md) |
+| Liquifier | `alchemistry:liquifier` | [Alchemistry](../entries/alchemistry.md) |
+| Lithium | `chemlib:lithium` | [ChemLib](../entries/chemlib.md) |
+| Lithium Block | `chemlib:lithium_metal_block` | [ChemLib](../entries/chemlib.md) |
+| Lithium Carbonate | `chemlib:lithium_carbonate` | [ChemLib](../entries/chemlib.md) |
+| Lithium Carbonate Dust | `chemlib:lithium_carbonate_dust` | [ChemLib](../entries/chemlib.md) |
+| Lithium Chloride | `chemlib:lithium_chloride` | [ChemLib](../entries/chemlib.md) |
+| Lithium Chloride Dust | `chemlib:lithium_chloride_dust` | [ChemLib](../entries/chemlib.md) |
+| Lithium Dust | `chemlib:lithium_dust` | [ChemLib](../entries/chemlib.md) |
+| Lithium Hydroxide | `chemlib:lithium_hydroxide` | [ChemLib](../entries/chemlib.md) |
+| Lithium Hydroxide Dust | `chemlib:lithium_hydroxide_dust` | [ChemLib](../entries/chemlib.md) |
+| Lithium Ingot | `chemlib:lithium_ingot` | [ChemLib](../entries/chemlib.md) |
+| Lithium Nitrate | `chemlib:lithium_nitrate` | [ChemLib](../entries/chemlib.md) |
+| Lithium Nitrate Dust | `chemlib:lithium_nitrate_dust` | [ChemLib](../entries/chemlib.md) |
+| Lithium Nugget | `chemlib:lithium_nugget` | [ChemLib](../entries/chemlib.md) |
+| Lithium Oxide | `chemlib:lithium_oxide` | [ChemLib](../entries/chemlib.md) |
+| Lithium Oxide Dust | `chemlib:lithium_oxide_dust` | [ChemLib](../entries/chemlib.md) |
+| Lithium Plate | `chemlib:lithium_plate` | [ChemLib](../entries/chemlib.md) |
+| Lithium processing (10) | `mekanism_tfmg_compat:lithium/lithium_{ore,deepslate_ore}_{smelting,blasting,enriching}`, `lithium_raw_ore_enriching`, `lithium_ingot_{smelting,blasting,crushing}` | [Mekanism The Factory Must Grow Compatibility](../entries/mekanism-the-factory-must-grow-compatibility.md) |
+| Lithium Sulfate | `chemlib:lithium_sulfate` | [ChemLib](../entries/chemlib.md) |
+| Lithium Sulfate Dust | `chemlib:lithium_sulfate_dust` | [ChemLib](../entries/chemlib.md) |
+| Livermorium | `chemlib:livermorium` | [ChemLib](../entries/chemlib.md) |
+| Living | `rep_ae2_bridge:living` | [Replication AE2 Bridge](../entries/replication-ae2-bridge.md) |
+| Living Matter | `replicatemekanism:living_matter` | [ReplicateMekanism](../entries/replicatemekanism.md) |
+| Lockpick | `chestwright:lockpick` | [Chestwright](../entries/chestwright.md) |
+| Lock Tile | `chestwright:lock_tile` | [Chestwright](../entries/chestwright.md) |
+| Logistics Node | `logisticsnetworks:logistics_node` | [Logistics Networks](../entries/logistics-network.md) |
+| Logistics Server | `logisticsnetworks:server_rack` | [Logistics Networks](../entries/logistics-network.md) |
+| Loot Barrel | `lootr:lootr_barrel` | [Lootr](../entries/lootr.md) |
+| Loot Chest | `lootr:lootr_trapped_chest` | [Lootr](../entries/lootr.md) |
+| Loot Chest | `lootr:lootr_chest` | [Lootr](../entries/lootr.md) |
+| Loot Chest | `lootr:lootr_inventory` | [Lootr](../entries/lootr.md) |
+| Loot Shulker | `lootr:lootr_shulker` | [Lootr](../entries/lootr.md) |
+| LostMyself | `mekmm:author_doll` | [Mekanism:More Machine](../entries/mekanism-more-machine.md) |
+| Low Range Card | `grimstorage:wireless_range_low` | [Grim Storage Industries](../entries/grim-storage-industries.md) |
+| Lucernia Crafting Table | `visualworkbench:betterend/lucernia_crafting_table` | [Visual Workbench](../entries/visual-workbench.md) |
+| Lumium Block | `alltheores:lumium_block` | [ATO - All the Ores](../entries/ato.md) |
+| Lumium Dust | `alltheores:lumium_dust` | [ATO - All the Ores](../entries/ato.md) |
+| Lumium Gear | `alltheores:lumium_gear` | [ATO - All the Ores](../entries/ato.md) |
+| Lumium Ingot | `alltheores:lumium_ingot` | [ATO - All the Ores](../entries/ato.md) |
+| Lumium Nugget | `alltheores:lumium_nugget` | [ATO - All the Ores](../entries/ato.md) |
+| Lumium Plate | `alltheores:lumium_plate` | [ATO - All the Ores](../entries/ato.md) |
+| Lumium Rod | `alltheores:lumium_rod` | [ATO - All the Ores](../entries/ato.md) |
+| Lump of Galgador | `stevescarts:component_lump_of_galgador` | [StevesCarts2](../entries/creeperhost-presents-steves-carts.md) |
+| Lutetium | `chemlib:lutetium` | [ChemLib](../entries/chemlib.md) |
+| Lutetium Block | `chemlib:lutetium_metal_block` | [ChemLib](../entries/chemlib.md) |
+| Lutetium Dust | `chemlib:lutetium_dust` | [ChemLib](../entries/chemlib.md) |
+| Lutetium Ingot | `chemlib:lutetium_ingot` | [ChemLib](../entries/chemlib.md) |
+| Lutetium Nugget | `chemlib:lutetium_nugget` | [ChemLib](../entries/chemlib.md) |
+| Lutetium Plate | `chemlib:lutetium_plate` | [ChemLib](../entries/chemlib.md) |
 | LV cables | `modern_industrialization:{tin,copper,silver}_cable` | [Modern Industrialization](../entries/modern-industrialization.md) |
+| LV EU Cable | `moderndynamics:lv_cable` | [Modern Dynamics](../entries/modern-dynamics.md) |
 | Macerator | `modern_industrialization:{bronze,steel,electric}_macerator` | [Modern Industrialization](../entries/modern-industrialization.md) |
+| Machine Base | `rftoolsbase:machine_base` | [RFTools Base](../entries/rftools-base.md) |
+| Machine Bus | `grimstorage:machine_bus` | [Grim Storage Industries](../entries/grim-storage-industries.md) |
+| Machine Extender | `moderndynamics:machine_extender` | [Modern Dynamics](../entries/modern-dynamics.md) |
+| Machine Frame | `rftoolsbase:machine_frame` | [RFTools Base](../entries/rftools-base.md) |
+| Machine Infuser | `rftoolsbase:machine_infuser` | [RFTools Base](../entries/rftools-base.md) |
+| Machine Tile | `chestwright:machine_tile` | [Chestwright](../entries/chestwright.md) |
+| Magebloom Carpet | `ars_additions:magebloom_carpet` | [Ars Additions](../entries/ars-additions.md) |
+| Magelight Lantern | `ars_additions:magelight_lantern` | [Ars Additions](../entries/ars-additions.md) |
+| Magenta Cement | `createdieselgenerators:magenta_cement` | [Create: Diesel Generators](../entries/create-diesel-generators.md) |
+| Magenta Cement Bucket | `createdieselgenerators:magenta_cement_bucket` | [Create: Diesel Generators](../entries/create-diesel-generators.md) |
+| Magenta Concrete Encased Fluid Pipe | `createdieselgenerators:magenta_concrete_encased_fluid_pipe` | [Create: Diesel Generators](../entries/create-diesel-generators.md) |
+| Magenta Dye | `create_dragons_plus:magenta_dye` | [Create: Dragons Plus](../entries/create-dragons-plus.md) |
+| Magenta Dye Bucket | `create_dragons_plus:magenta_dye_bucket` | [Create: Dragons Plus](../entries/create-dragons-plus.md) |
+| Magenta Elevator | `elevatorid:elevator_magenta` | [ElevatorMod](../entries/openblocks-elevator.md) |
+| Magenta Fan Dyeing Catalyst | `create_connected:magenta_fan_dyeing_catalyst` | [Create: Connected](../entries/create-connected.md) |
+| Magic Backpack Upgrade Template | `arssophisticatedcompat:magic_backpack_upgrade_template` | [Sophisticated Backpacks: Ars Compat](../entries/sophisticated-backpacks-ars-compat-sophisticated.md) |
+| Magic Soil | `create_shimmer:magic_soil` | [Create: Shimmer](../entries/create-shimmer.md) |
+| Magic Storage Upgrade Template | `arssophisticatedstoragecompat:magic_storage_upgrade_template` | [Sophisticated Storage: Ars Compat](../entries/sophisticated-storage-ars-compat-sophisticated.md) |
+| Magmatic Current Elevator | `ars_elemental:magma_upstream` | [Ars Elemental](../entries/ars-elemental.md) |
+| Magnesium | `chemlib:magnesium` | [ChemLib](../entries/chemlib.md) |
+| Magnesium Block | `chemlib:magnesium_metal_block` | [ChemLib](../entries/chemlib.md) |
+| Magnesium Carbonate | `chemlib:magnesium_carbonate` | [ChemLib](../entries/chemlib.md) |
+| Magnesium Carbonate Dust | `chemlib:magnesium_carbonate_dust` | [ChemLib](../entries/chemlib.md) |
+| Magnesium Chloride | `chemlib:magnesium_chloride` | [ChemLib](../entries/chemlib.md) |
+| Magnesium Chloride Dust | `chemlib:magnesium_chloride_dust` | [ChemLib](../entries/chemlib.md) |
+| Magnesium Dust | `chemlib:magnesium_dust` | [ChemLib](../entries/chemlib.md) |
+| Magnesium Hydroxide | `chemlib:magnesium_hydroxide` | [ChemLib](../entries/chemlib.md) |
+| Magnesium Hydroxide Dust | `chemlib:magnesium_hydroxide_dust` | [ChemLib](../entries/chemlib.md) |
+| Magnesium Ingot | `chemlib:magnesium_ingot` | [ChemLib](../entries/chemlib.md) |
+| Magnesium Nitrate | `chemlib:magnesium_nitrate` | [ChemLib](../entries/chemlib.md) |
+| Magnesium Nitrate Dust | `chemlib:magnesium_nitrate_dust` | [ChemLib](../entries/chemlib.md) |
+| Magnesium Nugget | `chemlib:magnesium_nugget` | [ChemLib](../entries/chemlib.md) |
+| Magnesium Oxide | `chemlib:magnesium_oxide` | [ChemLib](../entries/chemlib.md) |
+| Magnesium Oxide Dust | `chemlib:magnesium_oxide_dust` | [ChemLib](../entries/chemlib.md) |
+| Magnesium Plate | `chemlib:magnesium_plate` | [ChemLib](../entries/chemlib.md) |
+| Magnesium Sulfate | `chemlib:magnesium_sulfate` | [ChemLib](../entries/chemlib.md) |
+| Magnet Upgrade | `sophisticatedbackpacks:magnet_upgrade` | [Sophisticated Backpacks](../entries/sophisticated-backpacks.md) |
+| Magnet Upgrade | `sophisticatedstorage:magnet_upgrade` | [Sophisticated Storage](../entries/sophisticated-storage.md) |
+| Mahogany Crafting Table | `visualworkbench:biomeswevegone/mahogany_crafting_table` | [Visual Workbench](../entries/visual-workbench.md) |
+| Makeshift Trapdoor | `create_blaze_burner_fuels:stick_trapdoor` | [Create: Blaze Burner Fuels](../entries/create-blaze-burner-fuels.md) |
+| Mana Siphon | `create_wizardry:mana_siphon` | [Create: Wizardry](../entries/create-wizardry.md) |
+| Manganese | `chemlib:manganese` | [ChemLib](../entries/chemlib.md) |
+| Manganese Block | `chemlib:manganese_metal_block` | [ChemLib](../entries/chemlib.md) |
+| Manganese Carbonate | `chemlib:manganese_carbonate` | [ChemLib](../entries/chemlib.md) |
+| Manganese Carbonate Dust | `chemlib:manganese_carbonate_dust` | [ChemLib](../entries/chemlib.md) |
+| Manganese Dust | `chemlib:manganese_dust` | [ChemLib](../entries/chemlib.md) |
+| Manganese Hydroxide | `chemlib:manganese_hydroxide` | [ChemLib](../entries/chemlib.md) |
+| Manganese Hydroxide Dust | `chemlib:manganese_hydroxide_dust` | [ChemLib](../entries/chemlib.md) |
+| Manganese Ingot | `chemlib:manganese_ingot` | [ChemLib](../entries/chemlib.md) |
+| Manganese Nitrate | `chemlib:manganese_nitrate` | [ChemLib](../entries/chemlib.md) |
+| Manganese Nitrate Dust | `chemlib:manganese_nitrate_dust` | [ChemLib](../entries/chemlib.md) |
+| Manganese Nugget | `chemlib:manganese_nugget` | [ChemLib](../entries/chemlib.md) |
+| Manganese Oxide | `chemlib:manganese_oxide` | [ChemLib](../entries/chemlib.md) |
+| Manganese Oxide Dust | `chemlib:manganese_oxide_dust` | [ChemLib](../entries/chemlib.md) |
+| Manganese Plate | `chemlib:manganese_plate` | [ChemLib](../entries/chemlib.md) |
+| Manganese Sulfate | `chemlib:manganese_sulfate` | [ChemLib](../entries/chemlib.md) |
+| Manganese Sulfate Dust | `chemlib:manganese_sulfate_dust` | [ChemLib](../entries/chemlib.md) |
+| Mangrove Cogwheel | `createcasing:mangrove_cogwheel` | [Create Encased](../entries/create-encased.md) |
+| Mangrove Drawer (1x1) | `functionalstorage:mangrove_1` | [Functional Storage](../entries/functional-storage.md) |
+| Mangrove Drawer (1x2) | `functionalstorage:mangrove_2` | [Functional Storage](../entries/functional-storage.md) |
+| Mangrove Drawer (2x2) | `functionalstorage:mangrove_4` | [Functional Storage](../entries/functional-storage.md) |
+| Mangrove Large Cogwheel | `createcasing:mangrove_large_cogwheel` | [Create Encased](../entries/create-encased.md) |
+| Mangrove Shaft | `createcasing:mangrove_shaft` | [Create Encased](../entries/create-encased.md) |
+| Mangrove Storage Connector | `sophisticatedstorage:mangrove_storage_connector` | [Sophisticated Storage](../entries/sophisticated-storage.md) |
+| Manipulation Infused Turret | `ars_elemental:manipulation_turret` | [Ars Elemental](../entries/ars-elemental.md) |
+| Maple Crafting Table | `visualworkbench:biomeswevegone/maple_crafting_table` | [Visual Workbench](../entries/visual-workbench.md) |
+| Matrix Source Reservoir Core | `ars_arcane_matrix:super_source_jar_core` | [Ars Arcane Matrix](../entries/ars-arcane-matrix.md) |
+| Matter Assembler | `rep_ae2_bridge:matter_assembler` | [Replication AE2 Bridge](../entries/replication-ae2-bridge.md) |
+| Matter Cell Housing | `rep_ae2_bridge:matter_cell_housing` | [Replication AE2 Bridge](../entries/replication-ae2-bridge.md) |
+| Matter Foundry | `rep_ae2_bridge:matter_foundry` | [Replication AE2 Bridge](../entries/replication-ae2-bridge.md) |
+| Matter Infused Crystal | `rep_ae2_bridge:matter_infused_crystal` | [Replication AE2 Bridge](../entries/replication-ae2-bridge.md) |
+| Maul | `hephaestus_tools:hammer_head` | [Hephaestus Tools](../entries/hephaestus-tools.md) |
+| Maul Cast | `hephaestus_tools:hammer_head_cast` | [Hephaestus Tools](../entries/hephaestus-tools.md) |
+| Max Storage Upgrade | `functionalstorage:max_storage_upgrade` | [Functional Storage](../entries/functional-storage.md) |
+| ME Ammo Workbench | `appliedtacz:ammo_workbench` | [AppliedTaCZ](../entries/applied-tacz.md) |
+| ME Attachment Workbench | `appliedtacz:attachment_workbench` | [AppliedTaCZ](../entries/applied-tacz.md) |
+| ME Bridge | `smartstock:me_bridge` | [Smartstock](../entries/smartstock.md) |
+| Mechanical Drill | `createenchantablemachinery:enchantable_mechanical_drill` | [Create: Enchantable Machinery](../entries/create-enchantable-machinery.md) |
+| Mechanical Engineer | `dynamicvillage:mechanical_engineer` | [Create: Dynamic Village](../entries/dynamic-village.md) |
+| Mechanical Fusion Anvil | `cataclysm:mechanical_fusion_anvil` | [L_Ender's Cataclysm](../entries/lendercataclysm.md) |
+| Mechanical Grindstone | `create_enchantment_industry:mechanical_grindstone` | [Create: Enchantment Industry](../entries/create-enchantment-industry.md) |
+| Mechanical Harvester | `createenchantablemachinery:enchantable_mechanical_harvester` | [Create: Enchantable Machinery](../entries/create-enchantable-machinery.md) |
+| Mechanical Mixer | `createenchantablemachinery:enchantable_mechanical_mixer` | [Create: Enchantable Machinery](../entries/create-enchantable-machinery.md) |
+| Mechanical Pig | `stevescarts:module_mechanical_pig` | [StevesCarts2](../entries/creeperhost-presents-steves-carts.md) |
+| Mechanical Plough | `createenchantablemachinery:enchantable_mechanical_plough` | [Create: Enchantable Machinery](../entries/create-enchantable-machinery.md) |
+| Mechanical Press | `createenchantablemachinery:enchantable_mechanical_press` | [Create: Enchantable Machinery](../entries/create-enchantable-machinery.md) |
+| Mechanical Roller | `createenchantablemachinery:enchantable_mechanical_roller` | [Create: Enchantable Machinery](../entries/create-enchantable-machinery.md) |
+| Mechanical Saw | `createenchantablemachinery:enchantable_mechanical_saw` | [Create: Enchantable Machinery](../entries/create-enchantable-machinery.md) |
+| Medium Filter | `logisticsnetworks:medium_filter` | [Logistics Networks](../entries/logistics-network.md) |
+| Medium Range Card | `grimstorage:wireless_range_medium` | [Grim Storage Industries](../entries/grim-storage-industries.md) |
+| MEGA Matter Cell Housing | `rep_ae2_bridge:mega_matter_cell_housing` | [Replication AE2 Bridge](../entries/replication-ae2-bridge.md) |
+| ME Gun Smith Table | `appliedtacz:gun_smith_table` | [AppliedTaCZ](../entries/applied-tacz.md) |
 | ME hatches | `modern_industrialization:me_*_hatch` | [Modern Industrialization](../entries/modern-industrialization.md) |
+| Me Infinity Rainbow Cell | `mekanism_utilities:me_infinity_rainbow_cell` | [Mekanism:Utilities](../entries/mekanism-utilities.md) |
+| Meitnerium | `chemlib:meitnerium` | [ChemLib](../entries/chemlib.md) |
 | Mekanism chemical hatches | `modern_industrialization:*_chemical_{input,output}_hatch` | [Modern Industrialization](../entries/modern-industrialization.md) |
+| Mekanism Chemical Upgrade | `logisticsnetworks:mekanism_chemical_upgrade` | [Logistics Networks](../entries/logistics-network.md) |
+| Melter | `stevescarts:module_melter` | [StevesCarts2](../entries/creeperhost-presents-steves-carts.md) |
+| Mendelevium | `chemlib:mendelevium` | [ChemLib](../entries/chemlib.md) |
+| ME Proxy | `createappliedkinetics:me_proxy` | [Create: Applied Kinetics](../entries/create-applied-kinetics.md) |
+| Mercury | `chemlib:mercury` | [ChemLib](../entries/chemlib.md) |
+| Mercury Bucket | `chemlib:mercury_bucket` | [ChemLib](../entries/chemlib.md) |
+| Mercury Sulfide | `chemlib:mercury_sulfide` | [ChemLib](../entries/chemlib.md) |
+| Mercury Sulfide Dust | `chemlib:mercury_sulfide_dust` | [ChemLib](../entries/chemlib.md) |
+| ME Source Cell Housing | `arseng:source_cell_housing` | [Ars Énergistique](../entries/ars-energistique.md) |
+| ME Source Converter (block) | `arseng:source_acceptor` | [Ars Énergistique](../entries/ars-energistique.md) |
+| ME Source Converter (part) | `arseng:cable_source_acceptor` | [Ars Énergistique](../entries/ars-energistique.md) |
+| ME Source Jar | `arseng:me_source_jar` | [Ars Énergistique](../entries/ars-energistique.md) |
+| ME Source P2P Tunnel | `arseng:source_p2p_tunnel` | [Ars Énergistique](../entries/ars-energistique.md) |
+| ME Spell P2P Tunnel | `arseng:spell_p2p_tunnel` | [Ars Énergistique](../entries/ars-energistique.md) |
+| ME TaCZ Pattern Encoding Terminal | `appliedtacz:tacz_pattern_encoding_terminal` | [AppliedTaCZ](../entries/applied-tacz.md) |
+| Metallic | `rep_ae2_bridge:metallic` | [Replication AE2 Bridge](../entries/replication-ae2-bridge.md) |
+| Metallic Matter | `replicatemekanism:metallic_matter` | [ReplicateMekanism](../entries/replicatemekanism.md) |
+| Metal Pellets | `tacz_c:pellets` | [Timeless and Classics Zero: Creatified](../entries/create-timeless-and-classics-zero-tacz-port.md) |
+| Meteor Collector | `mekanism_utilities:meteor_collector` | [Mekanism:Utilities](../entries/mekanism-utilities.md) |
+| Methane | `chemlib:methane` | [ChemLib](../entries/chemlib.md) |
+| Methane Gas Bucket | `chemlib:methane_bucket` | [ChemLib](../entries/chemlib.md) |
+| Methanol | `mekanism_utilities:methanol` | [Mekanism:Utilities](../entries/mekanism-utilities.md) |
 | ME Wire | `modern_industrialization:me_wire`, `modern_industrialization:*_me_wire` | [Modern Industrialization](../entries/modern-industrialization.md) |
+| Milker | `stevescarts:module_milker` | [StevesCarts2](../entries/creeperhost-presents-steves-carts.md) |
 | Millstone | `create:milling/*` | [Datapacks and forced resource packs](../pack/datapacks.md) |
+| Millstone | `createenchantablemachinery:enchantable_millstone` | [Create: Enchantable Machinery](../entries/create-enchantable-machinery.md) |
+| Mimic Augment | `modularrouters:mimic_augment` | [Modular Routers](../entries/modular-routers.md) |
+| Minecart with Loot Chest | `lootr:lootr_minecart` | [Lootr](../entries/lootr.md) |
+| Miner | `dynamicvillage:miner` | [Create: Dynamic Village](../entries/dynamic-village.md) |
+| Mithril Nugget | `create_wizardry:mithril_nugget` | [Create: Wizardry](../entries/create-wizardry.md) |
 | Mixer | `modern_industrialization:{bronze,steel,electric}_mixer` | [Modern Industrialization](../entries/modern-industrialization.md) |
+| MLDEG Shaft | `createcasing:mldeg_shaft` | [Create Encased](../entries/create-encased.md) |
+| Mob Catcher Upgrade | `sophisticatedbackpacks:mob_catcher_upgrade` | [Sophisticated Backpacks](../entries/sophisticated-backpacks.md) |
+| Mob Fan | `mob_grinding_utils:fan` | [Mob Grinding Utils](../entries/mob-grinding-utils.md) |
+| Mob Fan Distance Upgrade | `mob_grinding_utils:fan_upgrade_speed` | [Mob Grinding Utils](../entries/mob-grinding-utils.md) |
+| Mob Fan Height Upgrade | `mob_grinding_utils:fan_upgrade_height` | [Mob Grinding Utils](../entries/mob-grinding-utils.md) |
+| Mob Fan Width Upgrade | `mob_grinding_utils:fan_upgrade_width` | [Mob Grinding Utils](../entries/mob-grinding-utils.md) |
+| Mob Masher | `mob_grinding_utils:saw` | [Mob Grinding Utils](../entries/mob-grinding-utils.md) |
+| Mob Masher Upgrade Arthropods | `mob_grinding_utils:saw_upgrade_arthropod` | [Mob Grinding Utils](../entries/mob-grinding-utils.md) |
+| Mob Masher Upgrade Beheading | `mob_grinding_utils:saw_upgrade_beheading` | [Mob Grinding Utils](../entries/mob-grinding-utils.md) |
+| Mob Masher Upgrade Fire | `mob_grinding_utils:saw_upgrade_fire` | [Mob Grinding Utils](../entries/mob-grinding-utils.md) |
+| Mob Masher Upgrade Looting | `mob_grinding_utils:saw_upgrade_looting` | [Mob Grinding Utils](../entries/mob-grinding-utils.md) |
+| Mob Masher Upgrade Sharpness | `mob_grinding_utils:saw_upgrade_sharpness` | [Mob Grinding Utils](../entries/mob-grinding-utils.md) |
+| Mob Masher Upgrade Smite | `mob_grinding_utils:saw_upgrade_smite` | [Mob Grinding Utils](../entries/mob-grinding-utils.md) |
+| Mod Filter | `logisticsnetworks:mod_filter` | [Logistics Networks](../entries/logistics-network.md) |
+| Mod Filter | `modularrouters:mod_filter` | [Modular Routers](../entries/modular-routers.md) |
+| Modular Cart | `stevescarts:modularcart` | [StevesCarts2](../entries/creeperhost-presents-steves-carts.md) |
+| Modular Diesel Engine | `createdieselgenerators:large_diesel_engine` | [Create: Diesel Generators](../entries/create-diesel-generators.md) |
+| Modular Router | `modularrouters:modular_router` | [Modular Routers](../entries/modular-routers.md) |
+| Module Toggler | `stevescarts:blockactivator` | [StevesCarts2](../entries/creeperhost-presents-steves-carts.md) |
+| Mold | `createdieselgenerators:mold` | [Create: Diesel Generators](../entries/create-diesel-generators.md) |
+| Molten Adamant | `hephaestus:molten_adamant_block` | [Hephaestus Forge](../entries/hephaestus-forge.md) |
+| Molten Adamant Bucket | `hephaestus:molten_adamant_bucket` | [Hephaestus Forge](../entries/hephaestus-forge.md) |
+| Molten Aeternium | `createmetalwork:molten_aeternium_block` | [Create: Metalwork](../entries/create-metalwork.md) |
+| Molten Aeternium Bucket | `createmetalwork:molten_aeternium_bucket` | [Create: Metalwork](../entries/create-metalwork.md) |
+| Molten Aethersent | `createmetalwork:molten_aethersent_block` | [Create: Metalwork](../entries/create-metalwork.md) |
+| Molten Aethersent Bucket | `createmetalwork:molten_aethersent_bucket` | [Create: Metalwork](../entries/create-metalwork.md) |
+| Molten Aluminum | `hephaestus:molten_aluminum_block` | [Hephaestus Forge](../entries/hephaestus-forge.md) |
+| Molten Aluminum | `alltheores:molten_aluminum` | [ATO - All the Ores](../entries/ato.md) |
+| Molten Aluminum Bucket | `hephaestus:molten_aluminum_bucket` | [Hephaestus Forge](../entries/hephaestus-forge.md) |
+| Molten Amaramber | `createmetalwork:molten_amaramber_block` | [Create: Metalwork](../entries/create-metalwork.md) |
+| Molten Amaramber Bucket | `createmetalwork:molten_amaramber_bucket` | [Create: Metalwork](../entries/create-metalwork.md) |
+| Molten Amethyst | `hephaestus:molten_amethyst_block` | [Hephaestus Forge](../entries/hephaestus-forge.md) |
+| Molten Amethyst Bucket | `hephaestus:molten_amethyst_bucket` | [Hephaestus Forge](../entries/hephaestus-forge.md) |
+| Molten Ancient Debris | `hephaestus:molten_ancient_debris_block` | [Hephaestus Forge](../entries/hephaestus-forge.md) |
+| Molten Ancient Debris Bucket | `hephaestus:molten_ancient_debris_bucket` | [Hephaestus Forge](../entries/hephaestus-forge.md) |
+| Molten Ancient Scrap | `createmetalwork:molten_ancient_scrap_block` | [Create: Metalwork](../entries/create-metalwork.md) |
+| Molten Ancient Scrap Bucket | `createmetalwork:molten_ancient_scrap_bucket` | [Create: Metalwork](../entries/create-metalwork.md) |
+| Molten Andesite | `createmetalwork:molten_andesite_block` | [Create: Metalwork](../entries/create-metalwork.md) |
+| Molten Andesite Alloy | `createmetalwork:molten_andesite_alloy_block` | [Create: Metalwork](../entries/create-metalwork.md) |
+| Molten Andesite Alloy Bucket | `createmetalwork:molten_andesite_alloy_bucket` | [Create: Metalwork](../entries/create-metalwork.md) |
+| Molten Andesite Bucket | `createmetalwork:molten_andesite_bucket` | [Create: Metalwork](../entries/create-metalwork.md) |
+| Molten Blaze | `hephaestus:molten_blaze_block` | [Hephaestus Forge](../entries/hephaestus-forge.md) |
+| Molten Blaze Bucket | `hephaestus:molten_blaze_bucket` | [Hephaestus Forge](../entries/hephaestus-forge.md) |
+| Molten Blazegold | `hephaestus:molten_blazegold_block` | [Hephaestus Forge](../entries/hephaestus-forge.md) |
+| Molten Blazegold Bucket | `hephaestus:molten_blazegold_bucket` | [Hephaestus Forge](../entries/hephaestus-forge.md) |
+| Molten Brass | `hephaestus:molten_brass_block` | [Hephaestus Forge](../entries/hephaestus-forge.md) |
+| Molten Brass | `alltheores:molten_brass` | [ATO - All the Ores](../entries/ato.md) |
+| Molten Brass Bucket | `hephaestus:molten_brass_bucket` | [Hephaestus Forge](../entries/hephaestus-forge.md) |
+| Molten Bronze | `alltheores:molten_bronze` | [ATO - All the Ores](../entries/ato.md) |
+| Molten Bronze | `hephaestus:molten_bronze_block` | [Hephaestus Forge](../entries/hephaestus-forge.md) |
+| Molten Bronze Bucket | `hephaestus:molten_bronze_bucket` | [Hephaestus Forge](../entries/hephaestus-forge.md) |
+| Molten Carbon | `hephaestus:molten_carbon_block` | [Hephaestus Forge](../entries/hephaestus-forge.md) |
+| Molten Carbon Bucket | `hephaestus:molten_carbon_bucket` | [Hephaestus Forge](../entries/hephaestus-forge.md) |
+| Molten Certus Quartz | `hephaestus:molten_certus_quartz_block` | [Hephaestus Forge](../entries/hephaestus-forge.md) |
+| Molten Certus Quartz Bucket | `hephaestus:molten_certus_quartz_bucket` | [Hephaestus Forge](../entries/hephaestus-forge.md) |
+| Molten Chromium | `hephaestus:molten_chromium_block` | [Hephaestus Forge](../entries/hephaestus-forge.md) |
+| Molten Chromium Bucket | `hephaestus:molten_chromium_bucket` | [Hephaestus Forge](../entries/hephaestus-forge.md) |
+| Molten Cincinnasite | `createmetalwork:molten_cincinnasite_block` | [Create: Metalwork](../entries/create-metalwork.md) |
+| Molten Cincinnasite Bucket | `createmetalwork:molten_cincinnasite_bucket` | [Create: Metalwork](../entries/create-metalwork.md) |
+| Molten Cobalt | `hephaestus:molten_cobalt_block` | [Hephaestus Forge](../entries/hephaestus-forge.md) |
+| Molten Cobalt Bucket | `hephaestus:molten_cobalt_bucket` | [Hephaestus Forge](../entries/hephaestus-forge.md) |
+| Molten Constantan | `hephaestus:molten_constantan_block` | [Hephaestus Forge](../entries/hephaestus-forge.md) |
+| Molten Constantan | `alltheores:molten_constantan` | [ATO - All the Ores](../entries/ato.md) |
+| Molten Constantan Bucket | `hephaestus:molten_constantan_bucket` | [Hephaestus Forge](../entries/hephaestus-forge.md) |
+| Molten Copper | `hephaestus:molten_copper_block` | [Hephaestus Forge](../entries/hephaestus-forge.md) |
+| Molten Copper | `alltheores:molten_copper` | [ATO - All the Ores](../entries/ato.md) |
+| Molten Copper Bucket | `hephaestus:molten_copper_bucket` | [Hephaestus Forge](../entries/hephaestus-forge.md) |
+| Molten Deepsilver | `createmetalwork:molten_deepsilver_block` | [Create: Metalwork](../entries/create-metalwork.md) |
+| Molten Deepsilver Bucket | `createmetalwork:molten_deepsilver_bucket` | [Create: Metalwork](../entries/create-metalwork.md) |
+| Molten Diamond | `hephaestus:molten_diamond_block` | [Hephaestus Forge](../entries/hephaestus-forge.md) |
+| Molten Diamond Bucket | `hephaestus:molten_diamond_bucket` | [Hephaestus Forge](../entries/hephaestus-forge.md) |
+| Molten Dimensional Shard | `hephaestus:molten_dimensional_shard_block` | [Hephaestus Forge](../entries/hephaestus-forge.md) |
+| Molten Dimensional Shard Bucket | `hephaestus:molten_dimensional_shard_bucket` | [Hephaestus Forge](../entries/hephaestus-forge.md) |
+| Molten Duratium | `hephaestus:molten_duratium_block` | [Hephaestus Forge](../entries/hephaestus-forge.md) |
+| Molten Duratium Bucket | `hephaestus:molten_duratium_bucket` | [Hephaestus Forge](../entries/hephaestus-forge.md) |
+| Molten Eclipse Alloy | `hephaestus:molten_eclipse_alloy_block` | [Hephaestus Forge](../entries/hephaestus-forge.md) |
+| Molten Eclipse Alloy Bucket | `hephaestus:molten_eclipse_alloy_bucket` | [Hephaestus Forge](../entries/hephaestus-forge.md) |
+| Molten Electrum | `alltheores:molten_electrum` | [ATO - All the Ores](../entries/ato.md) |
+| Molten Electrum | `hephaestus:molten_electrum_block` | [Hephaestus Forge](../entries/hephaestus-forge.md) |
+| Molten Electrum Bucket | `hephaestus:molten_electrum_bucket` | [Hephaestus Forge](../entries/hephaestus-forge.md) |
+| Molten Emerald | `hephaestus:molten_emerald_block` | [Hephaestus Forge](../entries/hephaestus-forge.md) |
+| Molten Emerald Bucket | `hephaestus:molten_emerald_bucket` | [Hephaestus Forge](../entries/hephaestus-forge.md) |
+| Molten Ender | `hephaestus:molten_ender_block` | [Hephaestus Forge](../entries/hephaestus-forge.md) |
+| Molten Ender Bucket | `hephaestus:molten_ender_bucket` | [Hephaestus Forge](../entries/hephaestus-forge.md) |
+| Molten Enderium | `alltheores:molten_enderium` | [ATO - All the Ores](../entries/ato.md) |
+| Molten Enderium | `hephaestus:molten_enderium_block` | [Hephaestus Forge](../entries/hephaestus-forge.md) |
+| Molten Enderium Bucket | `hephaestus:molten_enderium_bucket` | [Hephaestus Forge](../entries/hephaestus-forge.md) |
+| Molten Entro | `hephaestus:molten_entro_block` | [Hephaestus Forge](../entries/hephaestus-forge.md) |
+| Molten Entro Bucket | `hephaestus:molten_entro_bucket` | [Hephaestus Forge](../entries/hephaestus-forge.md) |
+| Molten Ferricore | `hephaestus:molten_ferricore_block` | [Hephaestus Forge](../entries/hephaestus-forge.md) |
+| Molten Ferricore Bucket | `hephaestus:molten_ferricore_bucket` | [Hephaestus Forge](../entries/hephaestus-forge.md) |
+| Molten Fire Dragonsteel | `hephaestus:molten_dragonsteel_fire_block` | [Hephaestus Forge](../entries/hephaestus-forge.md) |
+| Molten Fire Dragonsteel Bucket | `hephaestus:molten_dragonsteel_fire_bucket` | [Hephaestus Forge](../entries/hephaestus-forge.md) |
+| Molten Fluix | `hephaestus:molten_fluix_block` | [Hephaestus Forge](../entries/hephaestus-forge.md) |
+| Molten Fluix Bucket | `hephaestus:molten_fluix_bucket` | [Hephaestus Forge](../entries/hephaestus-forge.md) |
+| Molten Fluxite | `hephaestus:molten_fluxite_block` | [Hephaestus Forge](../entries/hephaestus-forge.md) |
+| Molten Fluxite Bucket | `hephaestus:molten_fluxite_bucket` | [Hephaestus Forge](../entries/hephaestus-forge.md) |
+| Molten Garnet | `hephaestus:molten_garnet_block` | [Hephaestus Forge](../entries/hephaestus-forge.md) |
+| Molten Garnet Bucket | `hephaestus:molten_garnet_bucket` | [Hephaestus Forge](../entries/hephaestus-forge.md) |
+| Molten Glass | `hephaestus:molten_glass_block` | [Hephaestus Forge](../entries/hephaestus-forge.md) |
+| Molten Glass Bucket | `hephaestus:molten_glass_bucket` | [Hephaestus Forge](../entries/hephaestus-forge.md) |
+| Molten Glowstone | `hephaestus:molten_glowstone_block` | [Hephaestus Forge](../entries/hephaestus-forge.md) |
+| Molten Glowstone Bucket | `hephaestus:molten_glowstone_bucket` | [Hephaestus Forge](../entries/hephaestus-forge.md) |
+| Molten Gold | `alltheores:molten_gold` | [ATO - All the Ores](../entries/ato.md) |
+| Molten Gold | `hephaestus:molten_gold_block` | [Hephaestus Forge](../entries/hephaestus-forge.md) |
+| Molten Gold Bucket | `hephaestus:molten_gold_bucket` | [Hephaestus Forge](../entries/hephaestus-forge.md) |
+| Molten Golem Steel | `createmetalwork:molten_golem_steel_block` | [Create: Metalwork](../entries/create-metalwork.md) |
+| Molten Golem Steel Bucket | `createmetalwork:molten_golem_steel_bucket` | [Create: Metalwork](../entries/create-metalwork.md) |
+| Molten Heavy Core | `hephaestus:molten_heavy_core_block` | [Hephaestus Forge](../entries/hephaestus-forge.md) |
+| Molten Heavy Core Bucket | `hephaestus:molten_heavy_core_bucket` | [Hephaestus Forge](../entries/hephaestus-forge.md) |
+| Molten Hellforged | `hephaestus:molten_hellforged_block` | [Hephaestus Forge](../entries/hephaestus-forge.md) |
+| Molten Hellforged Bucket | `hephaestus:molten_hellforged_bucket` | [Hephaestus Forge](../entries/hephaestus-forge.md) |
+| Molten Ice Dragonsteel | `hephaestus:molten_dragonsteel_ice_block` | [Hephaestus Forge](../entries/hephaestus-forge.md) |
+| Molten Ice Dragonsteel Bucket | `hephaestus:molten_dragonsteel_ice_bucket` | [Hephaestus Forge](../entries/hephaestus-forge.md) |
+| Molten Invar | `alltheores:molten_invar` | [ATO - All the Ores](../entries/ato.md) |
+| Molten Invar | `hephaestus:molten_invar_block` | [Hephaestus Forge](../entries/hephaestus-forge.md) |
+| Molten Invar Bucket | `hephaestus:molten_invar_bucket` | [Hephaestus Forge](../entries/hephaestus-forge.md) |
+| Molten Iridium | `hephaestus:molten_iridium_block` | [Hephaestus Forge](../entries/hephaestus-forge.md) |
+| Molten Iridium | `alltheores:molten_iridium` | [ATO - All the Ores](../entries/ato.md) |
+| Molten Iridium Bucket | `hephaestus:molten_iridium_bucket` | [Hephaestus Forge](../entries/hephaestus-forge.md) |
+| Molten Iron | `alltheores:molten_iron` | [ATO - All the Ores](../entries/ato.md) |
+| Molten Iron | `hephaestus:molten_iron_block` | [Hephaestus Forge](../entries/hephaestus-forge.md) |
+| Molten Iron Bucket | `hephaestus:molten_iron_bucket` | [Hephaestus Forge](../entries/hephaestus-forge.md) |
+| Molten Lapis | `hephaestus:molten_lapis_block` | [Hephaestus Forge](../entries/hephaestus-forge.md) |
+| Molten Lapis Bucket | `hephaestus:molten_lapis_bucket` | [Hephaestus Forge](../entries/hephaestus-forge.md) |
+| Molten Lead | `alltheores:molten_lead` | [ATO - All the Ores](../entries/ato.md) |
+| Molten Lead | `hephaestus:molten_lead_block` | [Hephaestus Forge](../entries/hephaestus-forge.md) |
+| Molten Lead Bucket | `hephaestus:molten_lead_bucket` | [Hephaestus Forge](../entries/hephaestus-forge.md) |
+| Molten Lightning Dragonsteel | `hephaestus:molten_dragonsteel_lightning_block` | [Hephaestus Forge](../entries/hephaestus-forge.md) |
+| Molten Lightning Dragonsteel Bucket | `hephaestus:molten_dragonsteel_lightning_bucket` | [Hephaestus Forge](../entries/hephaestus-forge.md) |
+| Molten Lithium | `createmetalwork:molten_lithium_block` | [Create: Metalwork](../entries/create-metalwork.md) |
+| Molten Lithium Bucket | `createmetalwork:molten_lithium_bucket` | [Create: Metalwork](../entries/create-metalwork.md) |
+| Molten Lumium | `alltheores:molten_lumium` | [ATO - All the Ores](../entries/ato.md) |
+| Molten Lumium | `hephaestus:molten_lumium_block` | [Hephaestus Forge](../entries/hephaestus-forge.md) |
+| Molten Lumium Bucket | `hephaestus:molten_lumium_bucket` | [Hephaestus Forge](../entries/hephaestus-forge.md) |
+| Molten Magma Cream | `hephaestus:molten_magma_cream_block` | [Hephaestus Forge](../entries/hephaestus-forge.md) |
+| Molten Magma Cream Bucket | `hephaestus:molten_magma_cream_bucket` | [Hephaestus Forge](../entries/hephaestus-forge.md) |
+| Molten Magnetic Alloy | `createmetalwork:molten_magnetic_alloy_block` | [Create: Metalwork](../entries/create-metalwork.md) |
+| Molten Magnetic Alloy Bucket | `createmetalwork:molten_magnetic_alloy_bucket` | [Create: Metalwork](../entries/create-metalwork.md) |
+| Molten Moonstone | `hephaestus:molten_moonstone_block` | [Hephaestus Forge](../entries/hephaestus-forge.md) |
+| Molten Moonstone Bucket | `hephaestus:molten_moonstone_bucket` | [Hephaestus Forge](../entries/hephaestus-forge.md) |
+| Molten Netherite | `hephaestus:molten_netherite_block` | [Hephaestus Forge](../entries/hephaestus-forge.md) |
+| Molten Netherite | `alltheores:molten_netherite` | [ATO - All the Ores](../entries/ato.md) |
+| Molten Netherite Bucket | `hephaestus:molten_netherite_bucket` | [Hephaestus Forge](../entries/hephaestus-forge.md) |
+| Molten Nickel | `alltheores:molten_nickel` | [ATO - All the Ores](../entries/ato.md) |
+| Molten Nickel | `hephaestus:molten_nickel_block` | [Hephaestus Forge](../entries/hephaestus-forge.md) |
+| Molten Nickel Bucket | `hephaestus:molten_nickel_bucket` | [Hephaestus Forge](../entries/hephaestus-forge.md) |
+| Molten Obsidian | `hephaestus:molten_obsidian_block` | [Hephaestus Forge](../entries/hephaestus-forge.md) |
+| Molten Obsidian Bucket | `hephaestus:molten_obsidian_bucket` | [Hephaestus Forge](../entries/hephaestus-forge.md) |
+| Molten Olivine | `hephaestus:molten_olivine_block` | [Hephaestus Forge](../entries/hephaestus-forge.md) |
+| Molten Olivine Bucket | `hephaestus:molten_olivine_bucket` | [Hephaestus Forge](../entries/hephaestus-forge.md) |
+| Molten Onyx | `hephaestus:molten_onyx_block` | [Hephaestus Forge](../entries/hephaestus-forge.md) |
+| Molten Onyx Bucket | `hephaestus:molten_onyx_bucket` | [Hephaestus Forge](../entries/hephaestus-forge.md) |
+| Molten Osmium | `alltheores:molten_osmium` | [ATO - All the Ores](../entries/ato.md) |
+| Molten Osmium | `hephaestus:molten_osmium_block` | [Hephaestus Forge](../entries/hephaestus-forge.md) |
+| Molten Osmium Bucket | `hephaestus:molten_osmium_bucket` | [Hephaestus Forge](../entries/hephaestus-forge.md) |
+| Molten Peridot | `hephaestus:molten_peridot_block` | [Hephaestus Forge](../entries/hephaestus-forge.md) |
+| Molten Peridot Bucket | `hephaestus:molten_peridot_bucket` | [Hephaestus Forge](../entries/hephaestus-forge.md) |
+| Molten Platinum | `alltheores:molten_platinum` | [ATO - All the Ores](../entries/ato.md) |
+| Molten Platinum | `hephaestus:molten_platinum_block` | [Hephaestus Forge](../entries/hephaestus-forge.md) |
+| Molten Platinum Bucket | `hephaestus:molten_platinum_bucket` | [Hephaestus Forge](../entries/hephaestus-forge.md) |
+| Molten Prismarine | `hephaestus:molten_prismarine_block` | [Hephaestus Forge](../entries/hephaestus-forge.md) |
+| Molten Prismarine Bucket | `hephaestus:molten_prismarine_bucket` | [Hephaestus Forge](../entries/hephaestus-forge.md) |
+| Molten Prometheum | `hephaestus:molten_prometheum_block` | [Hephaestus Forge](../entries/hephaestus-forge.md) |
+| Molten Prometheum Bucket | `hephaestus:molten_prometheum_bucket` | [Hephaestus Forge](../entries/hephaestus-forge.md) |
+| Molten Quartz | `hephaestus:molten_quartz_block` | [Hephaestus Forge](../entries/hephaestus-forge.md) |
+| Molten Quartz Bucket | `hephaestus:molten_quartz_bucket` | [Hephaestus Forge](../entries/hephaestus-forge.md) |
+| Molten Redstone | `hephaestus:molten_redstone_block` | [Hephaestus Forge](../entries/hephaestus-forge.md) |
+| Molten Redstone Bucket | `hephaestus:molten_redstone_bucket` | [Hephaestus Forge](../entries/hephaestus-forge.md) |
+| Molten Refined Glowstone | `hephaestus:molten_refined_glowstone_block` | [Hephaestus Forge](../entries/hephaestus-forge.md) |
+| Molten Refined Glowstone Bucket | `hephaestus:molten_refined_glowstone_bucket` | [Hephaestus Forge](../entries/hephaestus-forge.md) |
+| Molten Refined Obsidian | `hephaestus:molten_refined_obsidian_block` | [Hephaestus Forge](../entries/hephaestus-forge.md) |
+| Molten Refined Obsidian Bucket | `hephaestus:molten_refined_obsidian_bucket` | [Hephaestus Forge](../entries/hephaestus-forge.md) |
+| Molten Replica | `hephaestus:molten_replica_block` | [Hephaestus Forge](../entries/hephaestus-forge.md) |
+| Molten Replica Bucket | `hephaestus:molten_replica_bucket` | [Hephaestus Forge](../entries/hephaestus-forge.md) |
+| Molten Ruby | `hephaestus:molten_ruby_block` | [Hephaestus Forge](../entries/hephaestus-forge.md) |
+| Molten Ruby Bucket | `hephaestus:molten_ruby_bucket` | [Hephaestus Forge](../entries/hephaestus-forge.md) |
+| Molten Sapphire | `hephaestus:molten_sapphire_block` | [Hephaestus Forge](../entries/hephaestus-forge.md) |
+| Molten Sapphire Bucket | `hephaestus:molten_sapphire_bucket` | [Hephaestus Forge](../entries/hephaestus-forge.md) |
+| Molten Scorched Stone | `hephaestus:molten_scorched_stone_block` | [Hephaestus Forge](../entries/hephaestus-forge.md) |
+| Molten Scorched Stone Bucket | `hephaestus:molten_scorched_stone_bucket` | [Hephaestus Forge](../entries/hephaestus-forge.md) |
+| Molten Seared Stone | `hephaestus:molten_seared_stone_block` | [Hephaestus Forge](../entries/hephaestus-forge.md) |
+| Molten Seared Stone Bucket | `hephaestus:molten_seared_stone_bucket` | [Hephaestus Forge](../entries/hephaestus-forge.md) |
+| Molten Shulker Shell | `hephaestus:molten_shulker_shell_block` | [Hephaestus Forge](../entries/hephaestus-forge.md) |
+| Molten Shulker Shell Bucket | `hephaestus:molten_shulker_shell_bucket` | [Hephaestus Forge](../entries/hephaestus-forge.md) |
+| Molten Signalum | `alltheores:molten_signalum` | [ATO - All the Ores](../entries/ato.md) |
+| Molten Signalum | `hephaestus:molten_signalum_block` | [Hephaestus Forge](../entries/hephaestus-forge.md) |
+| Molten Signalum Bucket | `hephaestus:molten_signalum_bucket` | [Hephaestus Forge](../entries/hephaestus-forge.md) |
+| Molten Silver | `hephaestus:molten_silver_block` | [Hephaestus Forge](../entries/hephaestus-forge.md) |
+| Molten Silver | `alltheores:molten_silver` | [ATO - All the Ores](../entries/ato.md) |
+| Molten Silver Bucket | `hephaestus:molten_silver_bucket` | [Hephaestus Forge](../entries/hephaestus-forge.md) |
+| Molten Slime | `hephaestus:molten_slime_block` | [Hephaestus Forge](../entries/hephaestus-forge.md) |
+| Molten Slime Bucket | `hephaestus:molten_slime_bucket` | [Hephaestus Forge](../entries/hephaestus-forge.md) |
+| Molten Steel | `hephaestus:molten_steel_block` | [Hephaestus Forge](../entries/hephaestus-forge.md) |
+| Molten Steel | `alltheores:molten_steel` | [ATO - All the Ores](../entries/ato.md) |
+| Molten Steel Bucket | `hephaestus:molten_steel_bucket` | [Hephaestus Forge](../entries/hephaestus-forge.md) |
+| Molten Terminite | `createmetalwork:molten_terminite_block` | [Create: Metalwork](../entries/create-metalwork.md) |
+| Molten Terminite Bucket | `createmetalwork:molten_terminite_bucket` | [Create: Metalwork](../entries/create-metalwork.md) |
+| Molten Thallasium | `createmetalwork:molten_thallasium_block` | [Create: Metalwork](../entries/create-metalwork.md) |
+| Molten Thallasium Bucket | `createmetalwork:molten_thallasium_bucket` | [Create: Metalwork](../entries/create-metalwork.md) |
+| Molten Thermal Springstone | `createmetalwork:molten_thermal_springstone_block` | [Create: Metalwork](../entries/create-metalwork.md) |
+| Molten Thermal Springstone Bucket | `createmetalwork:molten_thermal_springstone_bucket` | [Create: Metalwork](../entries/create-metalwork.md) |
+| Molten Thermonuclear | `mekanism_extras:molten_thermonuclear` | [Mekanism Extras](../entries/mekanism-extras.md) |
+| Molten Tin | `alltheores:molten_tin` | [ATO - All the Ores](../entries/ato.md) |
+| Molten Tin | `hephaestus:molten_tin_block` | [Hephaestus Forge](../entries/hephaestus-forge.md) |
+| Molten Tin Bucket | `hephaestus:molten_tin_bucket` | [Hephaestus Forge](../entries/hephaestus-forge.md) |
+| Molten Titanium | `hephaestus:molten_titanium_block` | [Hephaestus Forge](../entries/hephaestus-forge.md) |
+| Molten Titanium Bucket | `hephaestus:molten_titanium_bucket` | [Hephaestus Forge](../entries/hephaestus-forge.md) |
+| Molten Topaz | `hephaestus:molten_topaz_block` | [Hephaestus Forge](../entries/hephaestus-forge.md) |
+| Molten Topaz Bucket | `hephaestus:molten_topaz_bucket` | [Hephaestus Forge](../entries/hephaestus-forge.md) |
+| Molten Tungsten | `createmetalwork:molten_tungsten_block` | [Create: Metalwork](../entries/create-metalwork.md) |
+| Molten Tungsten Bucket | `createmetalwork:molten_tungsten_bucket` | [Create: Metalwork](../entries/create-metalwork.md) |
+| Molten Unrealium | `createmetalwork:molten_unrealium_block` | [Create: Metalwork](../entries/create-metalwork.md) |
+| Molten Unrealium Bucket | `createmetalwork:molten_unrealium_bucket` | [Create: Metalwork](../entries/create-metalwork.md) |
+| Molten Uranium | `hephaestus:molten_uranium_block` | [Hephaestus Forge](../entries/hephaestus-forge.md) |
+| Molten Uranium | `alltheores:molten_uranium` | [ATO - All the Ores](../entries/ato.md) |
+| Molten Uranium Bucket | `hephaestus:molten_uranium_bucket` | [Hephaestus Forge](../entries/hephaestus-forge.md) |
+| Molten Wax | `hephaestus:molten_wax_block` | [Hephaestus Forge](../entries/hephaestus-forge.md) |
+| Molten Wax Bucket | `hephaestus:molten_wax_bucket` | [Hephaestus Forge](../entries/hephaestus-forge.md) |
+| Molten Wrought Iron | `hephaestus:molten_wrought_iron_block` | [Hephaestus Forge](../entries/hephaestus-forge.md) |
+| Molten Wrought Iron Bucket | `hephaestus:molten_wrought_iron_bucket` | [Hephaestus Forge](../entries/hephaestus-forge.md) |
+| Molten Zinc | `hephaestus:molten_zinc_block` | [Hephaestus Forge](../entries/hephaestus-forge.md) |
+| Molten Zinc | `alltheores:molten_zinc` | [ATO - All the Ores](../entries/ato.md) |
+| Molten Zinc Bucket | `hephaestus:molten_zinc_bucket` | [Hephaestus Forge](../entries/hephaestus-forge.md) |
+| Molybdenum | `chemlib:molybdenum` | [ChemLib](../entries/chemlib.md) |
+| Molybdenum Block | `chemlib:molybdenum_metal_block` | [ChemLib](../entries/chemlib.md) |
+| Molybdenum Dust | `chemlib:molybdenum_dust` | [ChemLib](../entries/chemlib.md) |
+| Molybdenum Ingot | `chemlib:molybdenum_ingot` | [ChemLib](../entries/chemlib.md) |
+| Molybdenum Nugget | `chemlib:molybdenum_nugget` | [ChemLib](../entries/chemlib.md) |
+| Molybdenum Plate | `chemlib:molybdenum_plate` | [ChemLib](../entries/chemlib.md) |
+| Moscovium | `chemlib:moscovium` | [ChemLib](../entries/chemlib.md) |
+| Mossy Glowshroom Crafting Table | `visualworkbench:betterend/mossy_glowshroom_crafting_table` | [Visual Workbench](../entries/visual-workbench.md) |
+| Muffler Upgrade | `modularrouters:muffler_upgrade` | [Modular Routers](../entries/modular-routers.md) |
+| Mullite | `chemlib:mullite` | [ChemLib](../entries/chemlib.md) |
+| Mullite Dust | `chemlib:mullite_dust` | [ChemLib](../entries/chemlib.md) |
+| Multiblock | `createoreexcavation:multiblock` | [Create Ore Excavation](../entries/create-ore-excavation.md) |
+| Multiblock IO | `createoreexcavation:io_block` | [Create Ore Excavation](../entries/create-ore-excavation.md) |
+| Multiblock Rotational Input | `createoreexcavation:kinetic_input` | [Create Ore Excavation](../entries/create-ore-excavation.md) |
+| Mushroom Crafting Table | `visualworkbench:betternether/nether_mushroom_crafting_table` | [Visual Workbench](../entries/visual-workbench.md) |
+| Mushroom Fir Crafting Table | `visualworkbench:betternether/mushroom_fir_crafting_table` | [Visual Workbench](../entries/visual-workbench.md) |
+| Music Disc | `create_connected:music_disc_elevator` | [Create: Connected](../entries/create-connected.md) |
+| Music Disc | `create_connected:music_disc_interlude` | [Create: Connected](../entries/create-connected.md) |
 | MV cables | `modern_industrialization:{cupronickel,electrum}_cable` | [Modern Industrialization](../entries/modern-industrialization.md) |
+| MV EU Cable | `moderndynamics:mv_cable` | [Modern Dynamics](../entries/modern-dynamics.md) |
+| Mycelial Sourcelink Upgrade | `arssophisticatedstoragecompat:mycelial_sourcelink_upgrade` | [Sophisticated Storage: Ars Compat](../entries/sophisticated-storage-ars-compat-sophisticated.md) |
+| Mycelial Sourcelink Upgrade | `arssophisticatedcompat:mycelial_sourcelink_upgrade` | [Sophisticated Backpacks: Ars Compat](../entries/sophisticated-backpacks-ars-compat-sophisticated.md) |
+| Naga Scale | `twilight_spellbooks:naga_scale` | [Spellbooks Of Twilight: Iron's Spells x The Twilight Forest Addon](../entries/spellbooks-of-twilight-irons-spells-x-the-twilight.md) |
+| Naquadah Block | `mekanism_extras:block_naquadah` | [Mekanism Extras](../entries/mekanism-extras.md) |
+| Naquadah Clump | `mekanism_extras:clump_naquadah` | [Mekanism Extras](../entries/mekanism-extras.md) |
+| Naquadah Crystal | `mekanism_extras:crystal_naquadah` | [Mekanism Extras](../entries/mekanism-extras.md) |
+| Naquadah Dust | `mekanism_extras:dust_naquadah` | [Mekanism Extras](../entries/mekanism-extras.md) |
+| Naquadah Hexafluoride | `mekanism_extras:naquadah_hexafluoride` | [Mekanism Extras](../entries/mekanism-extras.md) |
+| Naquadah Hohlraum | `mekanism_extras:naquadah_hohlraum` | [Mekanism Extras](../entries/mekanism-extras.md) |
+| Naquadah Ingot | `mekanism_extras:ingot_naquadah` | [Mekanism Extras](../entries/mekanism-extras.md) |
+| Naquadah Ore | `mekanism_extras:naquadah_ore` | [Mekanism Extras](../entries/mekanism-extras.md) |
+| Naquadah Reactor Casing | `mekanism_extras:naquadah_reactor_casing` | [Mekanism Extras](../entries/mekanism-extras.md) |
+| Naquadah Reactor Controller | `mekanism_extras:naquadah_reactor_controller` | [Mekanism Extras](../entries/mekanism-extras.md) |
+| Naquadah Reactor Logic Adapter | `mekanism_extras:naquadah_reactor_logic_adapter` | [Mekanism Extras](../entries/mekanism-extras.md) |
+| Naquadah Reactor Port | `mekanism_extras:naquadah_reactor_port` | [Mekanism Extras](../entries/mekanism-extras.md) |
+| Naquadah Shard | `mekanism_extras:shard_naquadah` | [Mekanism Extras](../entries/mekanism-extras.md) |
+| Naquadah Uranium Fuel | `mekanism_extras:naquadah_uranium_fuel` | [Mekanism Extras](../entries/mekanism-extras.md) |
+| NBT Filter | `logisticsnetworks:nbt_filter` | [Logistics Networks](../entries/logistics-network.md) |
+| Neodymium | `chemlib:neodymium` | [ChemLib](../entries/chemlib.md) |
+| Neodymium Block | `chemlib:neodymium_metal_block` | [ChemLib](../entries/chemlib.md) |
+| Neodymium Dust | `chemlib:neodymium_dust` | [ChemLib](../entries/chemlib.md) |
+| Neodymium Ingot | `chemlib:neodymium_ingot` | [ChemLib](../entries/chemlib.md) |
+| Neodymium Nugget | `chemlib:neodymium_nugget` | [ChemLib](../entries/chemlib.md) |
+| Neodymium Plate | `chemlib:neodymium_plate` | [ChemLib](../entries/chemlib.md) |
+| Neon | `chemlib:neon` | [ChemLib](../entries/chemlib.md) |
+| Neon Gas Bucket | `chemlib:neon_bucket` | [ChemLib](../entries/chemlib.md) |
+| Neon Lamp | `chemlib:neon_lamp_block` | [ChemLib](../entries/chemlib.md) |
+| Neptunium | `chemlib:neptunium` | [ChemLib](../entries/chemlib.md) |
+| Nether | `rep_ae2_bridge:nether` | [Replication AE2 Bridge](../entries/replication-ae2-bridge.md) |
+| Nether Aluminum Ore | `alltheores:nether_aluminum_ore` | [ATO - All the Ores](../entries/ato.md) |
+| Nether Camouflage | `militarybackpack:nether_camouflage` | [Sophisticated Tactical Backpacks](../entries/sophisticated-tactical-backpacks.md) |
+| Nether Cinnabar Ore | `alltheores:nether_cinnabar_ore` | [ATO - All the Ores](../entries/ato.md) |
+| Nether Fluorite Ore | `alltheores:nether_fluorite_ore` | [ATO - All the Ores](../entries/ato.md) |
+| Nether Iridium Ore | `alltheores:nether_iridium_ore` | [ATO - All the Ores](../entries/ato.md) |
+| Netherite | `mekanism_utilities:netherite` | [Mekanism:Utilities](../entries/mekanism-utilities.md) |
+| Netherite Backpack | `sophisticatedbackpacks:netherite_backpack` | [Sophisticated Backpacks](../entries/sophisticated-backpacks.md) |
+| Netherite Barrel | `sophisticatedstorage:netherite_barrel` | [Sophisticated Storage](../entries/sophisticated-storage.md) |
+| Netherite Chemical Cell (1M B) | `grimstorage:chemical_cell_netherite` | [Grim Storage Industries](../entries/grim-storage-industries.md) |
+| Netherite Chest | `sophisticatedstorage:netherite_chest` | [Sophisticated Storage](../entries/sophisticated-storage.md) |
+| Netherite Clump | `mekanism_utilities:netherite_clump` | [Mekanism:Utilities](../entries/mekanism-utilities.md) |
+| Netherite Coin | `libraryferret:netherite_coins_jtl` | [Library Ferret](../entries/library-ferret.md) |
+| Netherite Crystal | `mekanism_utilities:netherite_crystal` | [Mekanism:Utilities](../entries/mekanism-utilities.md) |
+| Netherite Drill | `createoreexcavation:netherite_drill` | [Create Ore Excavation](../entries/create-ore-excavation.md) |
+| Netherite Dust | `alltheores:netherite_dust` | [ATO - All the Ores](../entries/ato.md) |
+| Netherite Energy Cell (64B FE) | `grimstorage:energy_cell_netherite` | [Grim Storage Industries](../entries/grim-storage-industries.md) |
+| Netherite Experience Cell (2B XP) | `grimstorage:experience_cell_netherite` | [Grim Storage Industries](../entries/grim-storage-industries.md) |
+| Netherite Fluid Cell (1M B) | `grimstorage:fluid_cell_netherite` | [Grim Storage Industries](../entries/grim-storage-industries.md) |
+| Netherite Frame | `chestwright:netherite_frame` | [Chestwright](../entries/chestwright.md) |
+| Netherite Gear | `alltheores:netherite_gear` | [ATO - All the Ores](../entries/ato.md) |
+| Netherite Infused Diamond | `grimstorage:netherite_infused_diamond` | [Grim Storage Industries](../entries/grim-storage-industries.md) |
+| Netherite Ore | `mekanism_utilities:netherite_ore` | [Mekanism:Utilities](../entries/mekanism-utilities.md) |
+| Netherite Plate | `alltheores:netherite_plate` | [ATO - All the Ores](../entries/ato.md) |
+| Netherite Rod | `alltheores:netherite_rod` | [ATO - All the Ores](../entries/ato.md) |
+| Netherite Shard | `mekanism_utilities:netherite_shard` | [Mekanism:Utilities](../entries/mekanism-utilities.md) |
+| Netherite Shulker Box | `sophisticatedstorage:netherite_shulker_box` | [Sophisticated Storage](../entries/sophisticated-storage.md) |
+| Netherite Source Cell (10M) | `grimstorage:source_cell_netherite` | [Grim Storage Industries](../entries/grim-storage-industries.md) |
+| Netherite Storage Cell (64M) | `grimstorage:storage_cell_64m` | [Grim Storage Industries](../entries/grim-storage-industries.md) |
+| Netherite Tank | `sophisticatedstorage:netherite_tank` | [Sophisticated Storage](../entries/sophisticated-storage.md) |
+| Netherite Upgrade | `functionalstorage:netherite_upgrade` | [Functional Storage](../entries/functional-storage.md) |
+| Netherite Upgrade | `logisticsnetworks:netherite_upgrade` | [Logistics Networks](../entries/logistics-network.md) |
+| Netherite Wood Cutter | `stevescarts:module_netherite_wood_cutter` | [StevesCarts2](../entries/creeperhost-presents-steves-carts.md) |
+| Nether Lead Ore | `alltheores:nether_lead_ore` | [ATO - All the Ores](../entries/ato.md) |
+| Nether Matter | `replicatemekanism:nether_matter` | [ReplicateMekanism](../entries/replicatemekanism.md) |
+| Nether Nickel Ore | `alltheores:nether_nickel_ore` | [ATO - All the Ores](../entries/ato.md) |
+| Nether Osmium Ore | `alltheores:nether_osmium_ore` | [ATO - All the Ores](../entries/ato.md) |
+| Nether Peridot Ore | `alltheores:nether_peridot_ore` | [ATO - All the Ores](../entries/ato.md) |
+| Nether Platinum Ore | `alltheores:nether_platinum_ore` | [ATO - All the Ores](../entries/ato.md) |
+| Nether Ruby Ore | `alltheores:nether_ruby_ore` | [ATO - All the Ores](../entries/ato.md) |
+| Nether Sakura Crafting Table | `visualworkbench:betternether/nether_sakura_crafting_table` | [Visual Workbench](../entries/visual-workbench.md) |
+| Nether Salt Ore | `alltheores:nether_salt_ore` | [ATO - All the Ores](../entries/ato.md) |
+| Nether Sapphire Ore | `alltheores:nether_sapphire_ore` | [ATO - All the Ores](../entries/ato.md) |
+| Nether Silver Ore | `alltheores:nether_silver_ore` | [ATO - All the Ores](../entries/ato.md) |
+| Nether Sulfur Ore | `alltheores:nether_sulfur_ore` | [ATO - All the Ores](../entries/ato.md) |
+| Nether Tin Ore | `alltheores:nether_tin_ore` | [ATO - All the Ores](../entries/ato.md) |
+| Nether Uranium Ore | `alltheores:nether_uranium_ore` | [ATO - All the Ores](../entries/ato.md) |
+| Nether Willow Crafting Table | `visualworkbench:betternether/willow_crafting_table` | [Visual Workbench](../entries/visual-workbench.md) |
+| Nether Zinc Ore | `alltheores:nether_zinc_ore` | [ATO - All the Ores](../entries/ato.md) |
+| Network Cable | `xnet:netcable` | [XNet](../entries/xnet.md) |
+| Network Controller | `grimstorage:network_controller` | [Grim Storage Industries](../entries/grim-storage-industries.md) |
+| Network Interface | `grimstorage:network_interface` | [Grim Storage Industries](../entries/grim-storage-industries.md) |
+| Network Upgrade | `logisticsnetworks:network_upgrade` | [Logistics Networks](../entries/logistics-network.md) |
+| Network Wrench | `grimstorage:network_wrench` | [Grim Storage Industries](../entries/grim-storage-industries.md) |
+| Nickel | `chemlib:nickel` | [ChemLib](../entries/chemlib.md) |
+| Nickel Block | `alltheores:nickel_block` | [ATO - All the Ores](../entries/ato.md) |
+| Nickel Block | `chemlib:nickel_metal_block` | [ChemLib](../entries/chemlib.md) |
+| Nickel Carbonate | `chemlib:nickel_carbonate` | [ChemLib](../entries/chemlib.md) |
+| Nickel Carbonate Dust | `chemlib:nickel_carbonate_dust` | [ChemLib](../entries/chemlib.md) |
+| Nickel Chloride | `chemlib:nickel_chloride` | [ChemLib](../entries/chemlib.md) |
+| Nickel Chloride Dust | `chemlib:nickel_chloride_dust` | [ChemLib](../entries/chemlib.md) |
+| Nickel Clump | `alltheores:nickel_clump` | [ATO - All the Ores](../entries/ato.md) |
+| Nickel Crystal | `alltheores:nickel_crystal` | [ATO - All the Ores](../entries/ato.md) |
+| Nickel Dust | `chemlib:nickel_dust` | [ChemLib](../entries/chemlib.md) |
+| Nickel Dust | `alltheores:nickel_dust` | [ATO - All the Ores](../entries/ato.md) |
+| Nickel Gear | `alltheores:nickel_gear` | [ATO - All the Ores](../entries/ato.md) |
+| Nickel Ingot | `alltheores:nickel_ingot` | [ATO - All the Ores](../entries/ato.md) |
+| Nickel Ingot | `chemlib:nickel_ingot` | [ChemLib](../entries/chemlib.md) |
+| Nickel Nitrate | `chemlib:nickel_nitrate` | [ChemLib](../entries/chemlib.md) |
+| Nickel Nitrate Dust | `chemlib:nickel_nitrate_dust` | [ChemLib](../entries/chemlib.md) |
+| Nickel Nugget | `alltheores:nickel_nugget` | [ATO - All the Ores](../entries/ato.md) |
+| Nickel Nugget | `chemlib:nickel_nugget` | [ChemLib](../entries/chemlib.md) |
+| Nickel Ore | `alltheores:nickel_ore` | [ATO - All the Ores](../entries/ato.md) |
+| Nickel Oxide | `chemlib:nickel_oxide` | [ChemLib](../entries/chemlib.md) |
+| Nickel Oxide Dust | `chemlib:nickel_oxide_dust` | [ChemLib](../entries/chemlib.md) |
+| Nickel Plate | `chemlib:nickel_plate` | [ChemLib](../entries/chemlib.md) |
+| Nickel Plate | `alltheores:nickel_plate` | [ATO - All the Ores](../entries/ato.md) |
+| Nickel Rod | `alltheores:nickel_rod` | [ATO - All the Ores](../entries/ato.md) |
+| Nickel Shard | `alltheores:nickel_shard` | [ATO - All the Ores](../entries/ato.md) |
+| Nickel Sulfate | `chemlib:nickel_sulfate` | [ChemLib](../entries/chemlib.md) |
+| Nickel Sulfate Dust | `chemlib:nickel_sulfate_dust` | [ChemLib](../entries/chemlib.md) |
+| Nickel Sulfide | `chemlib:nickel_sulfide` | [ChemLib](../entries/chemlib.md) |
+| Nickel Sulfide Dust | `chemlib:nickel_sulfide_dust` | [ChemLib](../entries/chemlib.md) |
+| Nihonium | `chemlib:nihonium` | [ChemLib](../entries/chemlib.md) |
+| Niobium | `atomicadditions:niobium` | [Mekanism: Atomic Additions](../entries/mekanism-atomic-additions.md) |
+| Niobium | `chemlib:niobium` | [ChemLib](../entries/chemlib.md) |
+| Niobium Block | `chemlib:niobium_metal_block` | [ChemLib](../entries/chemlib.md) |
+| Niobium Dust | `chemlib:niobium_dust` | [ChemLib](../entries/chemlib.md) |
+| Niobium Ingot | `chemlib:niobium_ingot` | [ChemLib](../entries/chemlib.md) |
+| Niobium Nugget | `chemlib:niobium_nugget` | [ChemLib](../entries/chemlib.md) |
+| Niobium Plate | `chemlib:niobium_plate` | [ChemLib](../entries/chemlib.md) |
+| Nitrate | `chemlib:nitrate` | [ChemLib](../entries/chemlib.md) |
+| Nitrate Dust | `chemlib:nitrate_dust` | [ChemLib](../entries/chemlib.md) |
+| Nitric Acid | `chemlib:nitric_acid` | [ChemLib](../entries/chemlib.md) |
+| Nitric Acid Bucket | `chemlib:nitric_acid_bucket` | [ChemLib](../entries/chemlib.md) |
+| Nitric Oxide | `chemlib:nitric_oxide` | [ChemLib](../entries/chemlib.md) |
+| Nitric Oxide Gas Bucket | `chemlib:nitric_oxide_bucket` | [ChemLib](../entries/chemlib.md) |
+| Nitrogen | `chemlib:nitrogen` | [ChemLib](../entries/chemlib.md) |
+| Nitrogen Dioxide | `chemlib:nitrogen_dioxide` | [ChemLib](../entries/chemlib.md) |
+| Nitrogen Dioxide Gas Bucket | `chemlib:nitrogen_dioxide_bucket` | [ChemLib](../entries/chemlib.md) |
+| Nitrogen Gas Bucket | `chemlib:nitrogen_bucket` | [ChemLib](../entries/chemlib.md) |
+| Nobelium | `chemlib:nobelium` | [ChemLib](../entries/chemlib.md) |
+| Nonwoven Fabric | `mekanism_utilities:nonwoven_fabric` | [Mekanism:Utilities](../entries/mekanism-utilities.md) |
+| Note Sequencer | `stevescarts:module_note_sequencer` | [StevesCarts2](../entries/creeperhost-presents-steves-carts.md) |
 | Nuclear hatches | `modern_industrialization:nuclear_{item,fluid}_hatch` | [Modern Industrialization](../entries/modern-industrialization.md) |
-| Nuclear Reactor | (see power table) `modern_industrialization:nuclear_reactor` | [Modern Industrialization](../entries/modern-industrialization.md) |
 | Nuclear Reactor | `modern_industrialization:nuclear_reactor` | [Modern Industrialization](../entries/modern-industrialization.md) |
+| Nuclear Reactor | (see power table) `modern_industrialization:nuclear_reactor` | [Modern Industrialization](../entries/modern-industrialization.md) |
+| Nugget Cast | `hephaestus:nugget_cast` | [Hephaestus Forge](../entries/hephaestus-forge.md) |
+| Nugget Naquadah | `mekanism_extras:nugget_naquadah` | [Mekanism Extras](../entries/mekanism-extras.md) |
+| Nugget of Super Experience | `create_enchantment_industry:super_experience_nugget` | [Create: Enchantment Industry](../entries/create-enchantment-industry.md) |
+| Nutrient Solution | `mekmm:nutrient_solution` | [Mekanism:More Machine](../entries/mekanism-more-machine.md) |
+| Nutritional Paste | `mekmm:nutritional_paste` | [Mekanism:More Machine](../entries/mekanism-more-machine.md) |
+| Oak Cogwheel | `createcasing:oak_cogwheel` | [Create Encased](../entries/create-encased.md) |
+| Oak Drawer (1x1) | `functionalstorage:oak_1` | [Functional Storage](../entries/functional-storage.md) |
+| Oak Drawer (1x2) | `functionalstorage:oak_2` | [Functional Storage](../entries/functional-storage.md) |
+| Oak Drawer (2x2) | `functionalstorage:oak_4` | [Functional Storage](../entries/functional-storage.md) |
+| Oak Large Cogwheel | `createcasing:oak_large_cogwheel` | [Create Encased](../entries/create-encased.md) |
+| Oak Log | `stevescarts:component_oak_log` | [StevesCarts2](../entries/creeperhost-presents-steves-carts.md) |
+| Oak Shaft | `createcasing:oak_shaft` | [Create Encased](../entries/create-encased.md) |
+| Oak Storage Connector | `sophisticatedstorage:oak_storage_connector` | [Sophisticated Storage](../entries/sophisticated-storage.md) |
+| Oak Twig | `stevescarts:component_oak_twig` | [StevesCarts2](../entries/creeperhost-presents-steves-carts.md) |
+| Obsidian Generator Upgrade | `functionalstorage:obsidian_upgrade` | [Functional Storage](../entries/functional-storage.md) |
+| Ocean Camouflage | `militarybackpack:ocean_camouflage` | [Sophisticated Tactical Backpacks](../entries/sophisticated-tactical-backpacks.md) |
+| Oganesson | `chemlib:oganesson` | [ChemLib](../entries/chemlib.md) |
+| Oil Barrel | `createdieselgenerators:oil_barrel` | [Create: Diesel Generators](../entries/create-diesel-generators.md) |
 | Oil Drilling Rig | `modern_industrialization:oil_drilling_rig` | [Modern Industrialization](../entries/modern-industrialization.md) |
+| Oil Scanner | `createdieselgenerators:oil_scanner` | [Create: Diesel Generators](../entries/create-diesel-generators.md) |
+| Ominous Campfire | `create_shimmer:ominous_campfire` | [Create: Shimmer](../entries/create-shimmer.md) |
+| Open Tank | `stevescarts:module_open_sctank` | [StevesCarts2](../entries/creeperhost-presents-steves-carts.md) |
+| Orange Cement | `createdieselgenerators:orange_cement` | [Create: Diesel Generators](../entries/create-diesel-generators.md) |
+| Orange Cement Bucket | `createdieselgenerators:orange_cement_bucket` | [Create: Diesel Generators](../entries/create-diesel-generators.md) |
+| Orange Concrete Encased Fluid Pipe | `createdieselgenerators:orange_concrete_encased_fluid_pipe` | [Create: Diesel Generators](../entries/create-diesel-generators.md) |
+| Orange Dye | `create_dragons_plus:orange_dye` | [Create: Dragons Plus](../entries/create-dragons-plus.md) |
+| Orange Dye Bucket | `create_dragons_plus:orange_dye_bucket` | [Create: Dragons Plus](../entries/create-dragons-plus.md) |
+| Orange Elevator | `elevatorid:elevator_orange` | [ElevatorMod](../entries/openblocks-elevator.md) |
+| Orange Fan Dyeing Catalyst | `create_connected:orange_fan_dyeing_catalyst` | [Create: Connected](../entries/create-connected.md) |
+| Ore Extractor | `stevescarts:module_ore_extractor` | [StevesCarts2](../entries/creeperhost-presents-steves-carts.md) |
+| Ore Vein Atlas | `createoreexcavation:vein_atlas` | [Create Ore Excavation](../entries/create-ore-excavation.md) |
+| Ore Vein Finder | `createoreexcavation:vein_finder` | [Create Ore Excavation](../entries/create-ore-excavation.md) |
+| Organic | `rep_ae2_bridge:organic` | [Replication AE2 Bridge](../entries/replication-ae2-bridge.md) |
+| Organic Matter | `replicatemekanism:organic_matter` | [ReplicateMekanism](../entries/replicatemekanism.md) |
 | Oritech through Create | `lead_leylines:oritech_create/*` | [Datapacks and forced resource packs](../pack/datapacks.md) |
+| Osmium | `chemlib:osmium` | [ChemLib](../entries/chemlib.md) |
+| Osmium Block | `alltheores:osmium_block` | [ATO - All the Ores](../entries/ato.md) |
+| Osmium Block | `chemlib:osmium_metal_block` | [ChemLib](../entries/chemlib.md) |
+| Osmium Clump | `alltheores:osmium_clump` | [ATO - All the Ores](../entries/ato.md) |
+| Osmium Crystal | `alltheores:osmium_crystal` | [ATO - All the Ores](../entries/ato.md) |
+| Osmium Dust | `alltheores:osmium_dust` | [ATO - All the Ores](../entries/ato.md) |
+| Osmium Dust | `chemlib:osmium_dust` | [ChemLib](../entries/chemlib.md) |
+| Osmium Gear | `alltheores:osmium_gear` | [ATO - All the Ores](../entries/ato.md) |
+| Osmium Ingot | `chemlib:osmium_ingot` | [ChemLib](../entries/chemlib.md) |
+| Osmium Ingot | `alltheores:osmium_ingot` | [ATO - All the Ores](../entries/ato.md) |
+| Osmium Nugget | `chemlib:osmium_nugget` | [ChemLib](../entries/chemlib.md) |
+| Osmium Nugget | `alltheores:osmium_nugget` | [ATO - All the Ores](../entries/ato.md) |
+| Osmium Ore | `alltheores:osmium_ore` | [ATO - All the Ores](../entries/ato.md) |
+| Osmium Plate | `alltheores:osmium_plate` | [ATO - All the Ores](../entries/ato.md) |
+| Osmium Plate | `chemlib:osmium_plate` | [ChemLib](../entries/chemlib.md) |
+| Osmium Rod | `alltheores:osmium_rod` | [ATO - All the Ores](../entries/ato.md) |
+| Osmium Shard | `alltheores:osmium_shard` | [ATO - All the Ores](../entries/ato.md) |
+| Other Aluminum Ore | `alltheores:other_aluminum_ore` | [ATO - All the Ores](../entries/ato.md) |
+| Other Cinnabar Ore | `alltheores:other_cinnabar_ore` | [ATO - All the Ores](../entries/ato.md) |
+| Other Fluorite Ore | `alltheores:other_fluorite_ore` | [ATO - All the Ores](../entries/ato.md) |
+| Other Iridium Ore | `alltheores:other_iridium_ore` | [ATO - All the Ores](../entries/ato.md) |
+| Other Lead Ore | `alltheores:other_lead_ore` | [ATO - All the Ores](../entries/ato.md) |
+| Other Nickel Ore | `alltheores:other_nickel_ore` | [ATO - All the Ores](../entries/ato.md) |
+| Other Osmium Ore | `alltheores:other_osmium_ore` | [ATO - All the Ores](../entries/ato.md) |
+| Other Peridot Ore | `alltheores:other_peridot_ore` | [ATO - All the Ores](../entries/ato.md) |
+| Other Platinum Ore | `alltheores:other_platinum_ore` | [ATO - All the Ores](../entries/ato.md) |
+| Other Ruby Ore | `alltheores:other_ruby_ore` | [ATO - All the Ores](../entries/ato.md) |
+| Other Salt Ore | `alltheores:other_salt_ore` | [ATO - All the Ores](../entries/ato.md) |
+| Other Sapphire Ore | `alltheores:other_sapphire_ore` | [ATO - All the Ores](../entries/ato.md) |
+| Other Silver Ore | `alltheores:other_silver_ore` | [ATO - All the Ores](../entries/ato.md) |
+| Other Sulfur Ore | `alltheores:other_sulfur_ore` | [ATO - All the Ores](../entries/ato.md) |
+| Other Tin Ore | `alltheores:other_tin_ore` | [ATO - All the Ores](../entries/ato.md) |
+| Other Uranium Ore | `alltheores:other_uranium_ore` | [ATO - All the Ores](../entries/ato.md) |
+| Other Zinc Ore | `alltheores:other_zinc_ore` | [ATO - All the Ores](../entries/ato.md) |
 | Overdrive Module | `modern_industrialization:overdrive_module` | [Modern Industrialization](../entries/modern-industrialization.md) |
+| Overload Clump | `mekanism_utilities:overload_clump` | [Mekanism:Utilities](../entries/mekanism-utilities.md) |
+| Overload Crystal | `mekanism_utilities:overload_crystal` | [Mekanism:Utilities](../entries/mekanism-utilities.md) |
+| Overload Shard | `mekanism_utilities:overload_shard` | [Mekanism:Utilities](../entries/mekanism-utilities.md) |
+| Overstress Clutch | `create_connected:overstress_clutch` | [Create: Connected](../entries/create-connected.md) |
+| Oxygen | `chemlib:oxygen` | [ChemLib](../entries/chemlib.md) |
+| Oxygen Gas Bucket | `chemlib:oxygen_bucket` | [ChemLib](../entries/chemlib.md) |
+| Packaged Block | `packingtape:packaged_block` | [Packing Tape](../entries/packing-tape.md) |
 | Packer, Unpacker | `modern_industrialization:{steel,electric}_packer`, `modern_industrialization:{steel,electric}_unpacker` | [Modern Industrialization](../entries/modern-industrialization.md) |
+| Packing Tape | `packingtape:tape` | [Packing Tape](../entries/packing-tape.md) |
+| Packing Tape | `sophisticatedstorage:packing_tape` | [Sophisticated Storage](../entries/sophisticated-storage.md) |
+| Paintbrush | `sophisticatedstorage:paintbrush` | [Sophisticated Storage](../entries/sophisticated-storage.md) |
+| Painted Easter Egg | `stevescarts:component_painted_easter_egg` | [StevesCarts2](../entries/creeperhost-presents-steves-carts.md) |
+| Pale Gold Amulet | `createaddition:electrum_amulet` | [Create Crafts & Additions](../entries/createaddition.md) |
+| Palladium | `chemlib:palladium` | [ChemLib](../entries/chemlib.md) |
+| Palladium | `atomicadditions:palladium` | [Mekanism: Atomic Additions](../entries/mekanism-atomic-additions.md) |
+| Palladium Block | `chemlib:palladium_metal_block` | [ChemLib](../entries/chemlib.md) |
+| Palladium Dust | `chemlib:palladium_dust` | [ChemLib](../entries/chemlib.md) |
+| Palladium Ingot | `chemlib:palladium_ingot` | [ChemLib](../entries/chemlib.md) |
+| Palladium Nugget | `chemlib:palladium_nugget` | [ChemLib](../entries/chemlib.md) |
+| Palladium Plate | `chemlib:palladium_plate` | [ChemLib](../entries/chemlib.md) |
+| Palm Crafting Table | `visualworkbench:biomeswevegone/palm_crafting_table` | [Visual Workbench](../entries/visual-workbench.md) |
+| Parallel Gearbox | `create_connected:parallel_gearbox` | [Create: Connected](../entries/create-connected.md) |
+| Pattern | `hephaestus_tools:pattern` | [Hephaestus Tools](../entries/hephaestus-tools.md) |
+| Pattern Setter | `logisticsnetworks:pattern_setter` | [Logistics Networks](../entries/logistics-network.md) |
+| Peat | `create_blaze_burner_fuels:peat` | [Create: Blaze Burner Fuels](../entries/create-blaze-burner-fuels.md) |
+| Peat Bricks | `create_blaze_burner_fuels:peat_bricks` | [Create: Blaze Burner Fuels](../entries/create-blaze-burner-fuels.md) |
+| Peat Brick Slab | `create_blaze_burner_fuels:peat_brick_slab` | [Create: Blaze Burner Fuels](../entries/create-blaze-burner-fuels.md) |
+| Peat Brick Stairs | `create_blaze_burner_fuels:peat_brick_stairs` | [Create: Blaze Burner Fuels](../entries/create-blaze-burner-fuels.md) |
+| Peat Brick Wall | `create_blaze_burner_fuels:peat_brick_wall` | [Create: Blaze Burner Fuels](../entries/create-blaze-burner-fuels.md) |
+| Peat Briquettes | `create_blaze_burner_fuels:peat_briquettes` | [Create: Blaze Burner Fuels](../entries/create-blaze-burner-fuels.md) |
+| Pentane | `chemlib:pentane` | [ChemLib](../entries/chemlib.md) |
+| Pentane Bucket | `chemlib:pentane_bucket` | [ChemLib](../entries/chemlib.md) |
+| Peridot | `alltheores:peridot` | [ATO - All the Ores](../entries/ato.md) |
+| Peridot Block | `alltheores:peridot_block` | [ATO - All the Ores](../entries/ato.md) |
+| Peridot Dust | `alltheores:peridot_dust` | [ATO - All the Ores](../entries/ato.md) |
+| Peridot Ore | `alltheores:peridot_ore` | [ATO - All the Ores](../entries/ato.md) |
+| Periodic Table of the Elements | `chemlib:periodic_table` | [ChemLib](../entries/chemlib.md) |
 | Petrochemicals | `modern_industrialization:{methane,acetylene,ethylene,propene,butadiene,benzene,toluene,ethylbenzene,styrene,styrene_butadiene,vinyl_chloride,caprolactam,acrylic_acid,ethanol,diethyl_ether}` | [Modern Industrialization](../entries/modern-industrialization.md) |
+| Phosphate | `chemlib:phosphate` | [ChemLib](../entries/chemlib.md) |
+| Phosphate Dust | `chemlib:phosphate_dust` | [ChemLib](../entries/chemlib.md) |
+| Phosphoric Acid | `chemlib:phosphoric_acid` | [ChemLib](../entries/chemlib.md) |
+| Phosphoric Acid Dust | `chemlib:phosphoric_acid_dust` | [ChemLib](../entries/chemlib.md) |
+| Phosphorus | `chemlib:phosphorus` | [ChemLib](../entries/chemlib.md) |
+| Phosphorus Dust | `chemlib:phosphorus_dust` | [ChemLib](../entries/chemlib.md) |
+| Pickaxe Head | `hephaestus_tools:pick_head` | [Hephaestus Tools](../entries/hephaestus-tools.md) |
+| Pickaxe Head Cast | `hephaestus_tools:pick_head_cast` | [Hephaestus Tools](../entries/hephaestus-tools.md) |
+| Pickup Delay Augment | `modularrouters:pickup_delay_augment` | [Modular Routers](../entries/modular-routers.md) |
+| Pickup Upgrade | `sophisticatedbackpacks:pickup_upgrade` | [Sophisticated Backpacks](../entries/sophisticated-backpacks.md) |
+| Pickup Upgrade | `sophisticatedstorage:pickup_upgrade` | [Sophisticated Storage](../entries/sophisticated-storage.md) |
+| Piercing Prism Lens | `ars_elemental:piercing_prism_lens` | [Ars Elemental](../entries/ars-elemental.md) |
+| Pine Crafting Table | `visualworkbench:biomeswevegone/pine_crafting_table` | [Visual Workbench](../entries/visual-workbench.md) |
+| Pink Cement | `createdieselgenerators:pink_cement` | [Create: Diesel Generators](../entries/create-diesel-generators.md) |
+| Pink Cement Bucket | `createdieselgenerators:pink_cement_bucket` | [Create: Diesel Generators](../entries/create-diesel-generators.md) |
+| Pink Concrete Encased Fluid Pipe | `createdieselgenerators:pink_concrete_encased_fluid_pipe` | [Create: Diesel Generators](../entries/create-diesel-generators.md) |
+| Pink Dye | `create_dragons_plus:pink_dye` | [Create: Dragons Plus](../entries/create-dragons-plus.md) |
+| Pink Dye Bucket | `create_dragons_plus:pink_dye_bucket` | [Create: Dragons Plus](../entries/create-dragons-plus.md) |
+| Pink Elevator | `elevatorid:elevator_pink` | [ElevatorMod](../entries/openblocks-elevator.md) |
+| Pink Fan Dyeing Catalyst | `create_connected:pink_fan_dyeing_catalyst` | [Create: Connected](../entries/create-connected.md) |
+| Pipe | `stevescarts:component_pipe` | [StevesCarts2](../entries/creeperhost-presents-steves-carts.md) |
 | Pipe block | `modern_industrialization:pipe` | [Modern Industrialization](../entries/modern-industrialization.md) |
 | Pipe casings | `modern_industrialization:*_machine_casing_pipe` | [Modern Industrialization](../entries/modern-industrialization.md) |
+| Pipe Connector | `pipe_connector:pipe_connector` | [Pipe Connector](../entries/pipe-connector.md) |
+| Placer Module | `modularrouters:placer_module` | [Modular Routers](../entries/modular-routers.md) |
+| Planter Range Extender | `stevescarts:module_planter_range_extender` | [StevesCarts2](../entries/creeperhost-presents-steves-carts.md) |
+| Planting Station | `mekmm:planting_station` | [Mekanism:More Machine](../entries/mekanism-more-machine.md) |
+| Plant Oil | `createdieselgenerators:plant_oil` | [Create: Diesel Generators](../entries/create-diesel-generators.md) |
+| Plant Oil Bucket | `createdieselgenerators:plant_oil_bucket` | [Create: Diesel Generators](../entries/create-diesel-generators.md) |
 | Plasma Turbine | `modern_industrialization:plasma_turbine` | [Modern Industrialization](../entries/modern-industrialization.md) |
 | Plastics and rubbers | `modern_industrialization:{polyethylene,polyvinyl_chloride,nylon,acrylic_glue,styrene_butadiene_rubber,synthetic_rubber}` | [Modern Industrialization](../entries/modern-industrialization.md) |
+| Plate Cast | `hephaestus:plate_cast` | [Hephaestus Forge](../entries/hephaestus-forge.md) |
 | Plates | `modern_industrialization:*_plate` | [Modern Industrialization](../entries/modern-industrialization.md) |
+| Platinum | `chemlib:platinum` | [ChemLib](../entries/chemlib.md) |
+| Platinum Block | `alltheores:platinum_block` | [ATO - All the Ores](../entries/ato.md) |
+| Platinum Block | `chemlib:platinum_metal_block` | [ChemLib](../entries/chemlib.md) |
+| Platinum Clump | `alltheores:platinum_clump` | [ATO - All the Ores](../entries/ato.md) |
+| Platinum Crystal | `alltheores:platinum_crystal` | [ATO - All the Ores](../entries/ato.md) |
+| Platinum Dust | `chemlib:platinum_dust` | [ChemLib](../entries/chemlib.md) |
+| Platinum Dust | `alltheores:platinum_dust` | [ATO - All the Ores](../entries/ato.md) |
+| Platinum Gear | `alltheores:platinum_gear` | [ATO - All the Ores](../entries/ato.md) |
+| Platinum Ingot | `chemlib:platinum_ingot` | [ChemLib](../entries/chemlib.md) |
+| Platinum Ingot | `alltheores:platinum_ingot` | [ATO - All the Ores](../entries/ato.md) |
+| Platinum Nugget | `alltheores:platinum_nugget` | [ATO - All the Ores](../entries/ato.md) |
+| Platinum Nugget | `chemlib:platinum_nugget` | [ChemLib](../entries/chemlib.md) |
+| Platinum Ore | `alltheores:platinum_ore` | [ATO - All the Ores](../entries/ato.md) |
+| Platinum Plate | `chemlib:platinum_plate` | [ChemLib](../entries/chemlib.md) |
+| Platinum Plate | `alltheores:platinum_plate` | [ATO - All the Ores](../entries/ato.md) |
+| Platinum Rod | `alltheores:platinum_rod` | [ATO - All the Ores](../entries/ato.md) |
+| Platinum Shard | `alltheores:platinum_shard` | [ATO - All the Ores](../entries/ato.md) |
+| Player Module | `modularrouters:player_module` | [Modular Routers](../entries/modular-routers.md) |
+| Plutonium | `chemlib:plutonium` | [ChemLib](../entries/chemlib.md) |
 | Polarizer | `modern_industrialization:polarizer` | [Modern Industrialization](../entries/modern-industrialization.md) |
+| Polished Sourcestone Button | `ars_additions:polished_sourcestone_button` | [Ars Additions](../entries/ars-additions.md) |
+| Polished Sourcestone Chain | `ars_additions:polished_sourcestone_chain` | [Ars Additions](../entries/ars-additions.md) |
+| Polished Sourcestone Door | `ars_additions:polished_sourcestone_door` | [Ars Additions](../entries/ars-additions.md) |
+| Polished Sourcestone Lantern | `ars_additions:polished_sourcestone_lantern` | [Ars Additions](../entries/ars-additions.md) |
+| Polished Sourcestone Magelight Lantern | `ars_additions:polished_sourcestone_magelight_lantern` | [Ars Additions](../entries/ars-additions.md) |
+| Polished Sourcestone Trapdoor | `ars_additions:polished_sourcestone_trapdoor` | [Ars Additions](../entries/ars-additions.md) |
+| Polished Sourcestone Wall | `ars_additions:polished_sourcestone_wall` | [Ars Additions](../entries/ars-additions.md) |
+| Polonium | `chemlib:polonium` | [ChemLib](../entries/chemlib.md) |
+| Polonium-208 | `mekanism_extras:polonium-208` | [Mekanism Extras](../entries/mekanism-extras.md) |
+| Polonium Block | `chemlib:polonium_metal_block` | [ChemLib](../entries/chemlib.md) |
+| Polonium Containing Solution | `mekanism_extras:polonium_containing_solution` | [Mekanism Extras](../entries/mekanism-extras.md) |
+| Polonium Containing Steam | `mekanism_extras:polonium_containing_steam` | [Mekanism Extras](../entries/mekanism-extras.md) |
+| Polonium Dust | `chemlib:polonium_dust` | [ChemLib](../entries/chemlib.md) |
+| Polonium Ingot | `chemlib:polonium_ingot` | [ChemLib](../entries/chemlib.md) |
+| Polonium Nugget | `chemlib:polonium_nugget` | [ChemLib](../entries/chemlib.md) |
+| Polonium Plate | `chemlib:polonium_plate` | [ChemLib](../entries/chemlib.md) |
+| Polyamide Fiber | `mekanism_utilities:polyamide_fiber` | [Mekanism:Utilities](../entries/mekanism-utilities.md) |
+| Polypropylene | `mekanism_utilities:polypropylene` | [Mekanism:Utilities](../entries/mekanism-utilities.md) |
+| Polyvinyl Chloride | `mekanism_utilities:polyvinyl_chloride` | [Mekanism:Utilities](../entries/mekanism-utilities.md) |
+| Polyvinyl Chloride | `chemlib:polyvinyl_chloride` | [ChemLib](../entries/chemlib.md) |
+| Polyvinyl Chloride Dust | `chemlib:polyvinyl_chloride_dust` | [ChemLib](../entries/chemlib.md) |
+| Polyvinyl Chloride Plate | `chemlib:polyvinyl_chloride_plate` | [ChemLib](../entries/chemlib.md) |
+| Portable Energy Interface | `createaddition:portable_energy_interface` | [Create Crafts & Additions](../entries/createaddition.md) |
+| Portal Belt Funnel | `create_spellbook:portal_belt_funnel` | [Arcane Kinetics](../entries/arcane-kinetics.md) |
+| Portal Funnel | `create_spellbook:portal_funnel` | [Arcane Kinetics](../entries/arcane-kinetics.md) |
+| Potassium | `chemlib:potassium` | [ChemLib](../entries/chemlib.md) |
+| Potassium Block | `chemlib:potassium_metal_block` | [ChemLib](../entries/chemlib.md) |
+| Potassium Carbonate | `chemlib:potassium_carbonate` | [ChemLib](../entries/chemlib.md) |
+| Potassium Carbonate Dust | `chemlib:potassium_carbonate_dust` | [ChemLib](../entries/chemlib.md) |
+| Potassium Chloride | `chemlib:potassium_chloride` | [ChemLib](../entries/chemlib.md) |
+| Potassium Chloride Dust | `chemlib:potassium_chloride_dust` | [ChemLib](../entries/chemlib.md) |
+| Potassium Cyanide | `chemlib:potassium_cyanide` | [ChemLib](../entries/chemlib.md) |
+| Potassium Cyanide Dust | `chemlib:potassium_cyanide_dust` | [ChemLib](../entries/chemlib.md) |
+| Potassium Dichromate | `chemlib:potassium_dichromate` | [ChemLib](../entries/chemlib.md) |
+| Potassium Dust | `chemlib:potassium_dust` | [ChemLib](../entries/chemlib.md) |
+| Potassium Ethyl Xanthate | `chemlib:potassium_ethyl_xanthate` | [ChemLib](../entries/chemlib.md) |
+| Potassium Ethyl Xanthate Dust | `chemlib:potassium_ethyl_xanthate_dust` | [ChemLib](../entries/chemlib.md) |
+| Potassium Hydroxide | `chemlib:potassium_hydroxide` | [ChemLib](../entries/chemlib.md) |
+| Potassium Hydroxide Dust | `chemlib:potassium_hydroxide_dust` | [ChemLib](../entries/chemlib.md) |
+| Potassium Ingot | `chemlib:potassium_ingot` | [ChemLib](../entries/chemlib.md) |
+| Potassium Nitrate | `chemlib:potassium_nitrate` | [ChemLib](../entries/chemlib.md) |
+| Potassium Nitrate Dust | `chemlib:potassium_nitrate_dust` | [ChemLib](../entries/chemlib.md) |
+| Potassium Nugget | `chemlib:potassium_nugget` | [ChemLib](../entries/chemlib.md) |
+| Potassium Oxide | `chemlib:potassium_oxide` | [ChemLib](../entries/chemlib.md) |
+| Potassium Oxide Dust | `chemlib:potassium_oxide_dust` | [ChemLib](../entries/chemlib.md) |
+| Potassium Permanganate | `chemlib:potassium_permanganate` | [ChemLib](../entries/chemlib.md) |
+| Potassium Plate | `chemlib:potassium_plate` | [ChemLib](../entries/chemlib.md) |
+| Potassium Sulfate | `chemlib:potassium_sulfate` | [ChemLib](../entries/chemlib.md) |
+| Potassium Sulfate Dust | `chemlib:potassium_sulfate_dust` | [ChemLib](../entries/chemlib.md) |
+| Potion Jar Upgrade | `arssophisticatedcompat:potion_jar_upgrade` | [Sophisticated Backpacks: Ars Compat](../entries/sophisticated-backpacks-ars-compat-sophisticated.md) |
+| Potion Jar Upgrade | `arssophisticatedstoragecompat:potion_jar_upgrade` | [Sophisticated Storage: Ars Compat](../entries/sophisticated-storage-ars-compat-sophisticated.md) |
+| Potted Sparkflower | `ars_elemental:potted_sparkflower` | [Ars Elemental](../entries/ars-elemental.md) |
+| Potted Yellow Archwood Sapling | `ars_elemental:potted_yellow_archwood_sapling` | [Ars Elemental](../entries/ars-elemental.md) |
+| Powered Engine Shaft | `createdieselgenerators:powered_engine_shaft` | [Create: Diesel Generators](../entries/create-diesel-generators.md) |
+| Power Observer | `stevescarts:module_power_observer` | [StevesCarts2](../entries/creeperhost-presents-steves-carts.md) |
+| Praseodymium | `chemlib:praseodymium` | [ChemLib](../entries/chemlib.md) |
+| Praseodymium Block | `chemlib:praseodymium_metal_block` | [ChemLib](../entries/chemlib.md) |
+| Praseodymium Dust | `chemlib:praseodymium_dust` | [ChemLib](../entries/chemlib.md) |
+| Praseodymium Ingot | `chemlib:praseodymium_ingot` | [ChemLib](../entries/chemlib.md) |
+| Praseodymium Nugget | `chemlib:praseodymium_nugget` | [ChemLib](../entries/chemlib.md) |
+| Praseodymium Plate | `chemlib:praseodymium_plate` | [ChemLib](../entries/chemlib.md) |
+| Precious | `rep_ae2_bridge:precious` | [Replication AE2 Bridge](../entries/replication-ae2-bridge.md) |
+| Precious Matter | `replicatemekanism:precious_matter` | [ReplicateMekanism](../entries/replicatemekanism.md) |
+| Prepared 12 Gauge Bullet Casing | `tacz_c:casefull_12g` | [Timeless and Classics Zero: Creatified](../entries/create-timeless-and-classics-zero-tacz-port.md) |
+| Prepared .22 Winchester Magnum Bullet Casing | `tacz_c:casefull_22wmr` | [Timeless and Classics Zero: Creatified](../entries/create-timeless-and-classics-zero-tacz-port.md) |
+| Prepared .30-06 Springfield Bullet Casing | `tacz_c:casefull_3006` | [Timeless and Classics Zero: Creatified](../entries/create-timeless-and-classics-zero-tacz-port.md) |
+| Prepared .308 Winchester Bullet Casing | `tacz_c:casefull_308` | [Timeless and Classics Zero: Creatified](../entries/create-timeless-and-classics-zero-tacz-port.md) |
+| Prepared .338 Lapua Bullet Casing | `tacz_c:casefull_338` | [Timeless and Classics Zero: Creatified](../entries/create-timeless-and-classics-zero-tacz-port.md) |
+| Prepared .357 Magnum Bullet Casing | `tacz_c:casefull_357mag` | [Timeless and Classics Zero: Creatified](../entries/create-timeless-and-classics-zero-tacz-port.md) |
+| Prepared 45-70 Bullet Casing | `tacz_c:casefull_4570` | [Timeless and Classics Zero: Creatified](../entries/create-timeless-and-classics-zero-tacz-port.md) |
+| Prepared .45 ACP Bullet Casing | `tacz_c:casefull_45acp` | [Timeless and Classics Zero: Creatified](../entries/create-timeless-and-classics-zero-tacz-port.md) |
+| Prepared 4.6mm AP Bullet Casing | `tacz_c:casefull_4630` | [Timeless and Classics Zero: Creatified](../entries/create-timeless-and-classics-zero-tacz-port.md) |
+| Prepared .500 Magnum Bullet Casing | `tacz_c:casefull_500mag` | [Timeless and Classics Zero: Creatified](../entries/create-timeless-and-classics-zero-tacz-port.md) |
+| Prepared .50 AE Bullet Casing | `tacz_c:casefull_50ae` | [Timeless and Classics Zero: Creatified](../entries/create-timeless-and-classics-zero-tacz-port.md) |
+| Prepared .50 BMG Bullet Casing | `tacz_c:casefull_50bmg` | [Timeless and Classics Zero: Creatified](../entries/create-timeless-and-classics-zero-tacz-port.md) |
+| Prepared 5.45x39mm Bullet Casing | `tacz_c:casefull_54539` | [Timeless and Classics Zero: Creatified](../entries/create-timeless-and-classics-zero-tacz-port.md) |
+| Prepared 5.56x45mm Bullet Casing | `tacz_c:casefull_55645` | [Timeless and Classics Zero: Creatified](../entries/create-timeless-and-classics-zero-tacz-port.md) |
+| Prepared 5.7x28mm AP Bullet Casing | `tacz_c:casefull_5728` | [Timeless and Classics Zero: Creatified](../entries/create-timeless-and-classics-zero-tacz-port.md) |
+| Prepared 5.8mm DBP87 Bullet Casing | `tacz_c:casefull_5842` | [Timeless and Classics Zero: Creatified](../entries/create-timeless-and-classics-zero-tacz-port.md) |
+| Prepared 6.8x51mm Fury Bullet Casing | `tacz_c:casefull_6851fury` | [Timeless and Classics Zero: Creatified](../entries/create-timeless-and-classics-zero-tacz-port.md) |
+| Prepared 7.62x25mm Tokarev Bullet Casing | `tacz_c:casefull_76225` | [Timeless and Classics Zero: Creatified](../entries/create-timeless-and-classics-zero-tacz-port.md) |
+| Prepared 7.62x39mm Bullet Casing | `tacz_c:casefull_76239` | [Timeless and Classics Zero: Creatified](../entries/create-timeless-and-classics-zero-tacz-port.md) |
+| Prepared 7.62x54mm Bullet Casing | `tacz_c:casefull_76254` | [Timeless and Classics Zero: Creatified](../entries/create-timeless-and-classics-zero-tacz-port.md) |
+| Prepared 8mm Mauser Bullet Casing | `tacz_c:casefull_792x57` | [Timeless and Classics Zero: Creatified](../entries/create-timeless-and-classics-zero-tacz-port.md) |
+| Prepared 9mm Bullet Casing | `tacz_c:casefull_9mm` | [Timeless and Classics Zero: Creatified](../entries/create-timeless-and-classics-zero-tacz-port.md) |
 | Pressurizer | `modern_industrialization:pressurizer` | [Modern Industrialization](../entries/modern-industrialization.md) |
+| Primer Mix | `tacz_c:primer_mix` | [Timeless and Classics Zero: Creatified](../entries/create-timeless-and-classics-zero-tacz-port.md) |
+| Printer | `create_enchantment_industry:printer` | [Create: Enchantment Industry](../entries/create-enchantment-industry.md) |
+| Prismarine Alloy | `create_aquatic_ambitions:prismarine_alloy` | [Create: Aquatic Ambitions](../entries/create-aquatic-ambitions.md) |
+| Prismarine Alloy Block | `create_aquatic_ambitions:prismarine_alloy_block` | [Create: Aquatic Ambitions](../entries/create-aquatic-ambitions.md) |
+| Prismarine Alloy Rod | `create_aquatic_ambitions:prismarine_alloy_rod` | [Create: Aquatic Ambitions](../entries/create-aquatic-ambitions.md) |
+| Processing Card | `grimstorage:processing_card` | [Grim Storage Industries](../entries/grim-storage-industries.md) |
+| Processing Chorium Ingot | `createcasing:processing_chorium` | [Create Encased](../entries/create-encased.md) |
+| Processing Interface | `grimstorage:processing_interface` | [Grim Storage Industries](../entries/grim-storage-industries.md) |
+| Promethium | `chemlib:promethium` | [ChemLib](../entries/chemlib.md) |
+| Propane | `chemlib:propane` | [ChemLib](../entries/chemlib.md) |
+| Propane Gas Bucket | `chemlib:propane_bucket` | [ChemLib](../entries/chemlib.md) |
+| Propylene | `mekanism_utilities:propylene` | [Mekanism:Utilities](../entries/mekanism-utilities.md) |
+| Protactinium | `chemlib:protactinium` | [ChemLib](../entries/chemlib.md) |
+| Protactinium Block | `chemlib:protactinium_metal_block` | [ChemLib](../entries/chemlib.md) |
+| Protactinium Dust | `chemlib:protactinium_dust` | [ChemLib](../entries/chemlib.md) |
+| Protactinium Ingot | `chemlib:protactinium_ingot` | [ChemLib](../entries/chemlib.md) |
+| Protactinium Nugget | `chemlib:protactinium_nugget` | [ChemLib](../entries/chemlib.md) |
+| Protactinium Plate | `chemlib:protactinium_plate` | [ChemLib](../entries/chemlib.md) |
+| Protein | `chemlib:protein` | [ChemLib](../entries/chemlib.md) |
+| Puller Module Mk1 | `modularrouters:puller_module_1` | [Modular Routers](../entries/modular-routers.md) |
+| Puller Module Mk2 | `modularrouters:puller_module_2` | [Modular Routers](../entries/modular-routers.md) |
+| Puller Upgrade | `functionalstorage:puller_upgrade` | [Functional Storage](../entries/functional-storage.md) |
+| Pumpjack Bearing | `createdieselgenerators:pumpjack_bearing` | [Create: Diesel Generators](../entries/create-diesel-generators.md) |
+| Pumpjack Bearing B | `createdieselgenerators:pumpjack_bearing_b` | [Create: Diesel Generators](../entries/create-diesel-generators.md) |
+| Pumpjack Crank | `createdieselgenerators:pumpjack_crank` | [Create: Diesel Generators](../entries/create-diesel-generators.md) |
+| Pumpjack Head | `createdieselgenerators:pumpjack_head` | [Create: Diesel Generators](../entries/create-diesel-generators.md) |
+| Pumpjack Hole | `createdieselgenerators:pumpjack_hole` | [Create: Diesel Generators](../entries/create-diesel-generators.md) |
+| Pumpkin chariot | `stevescarts:module_pumpkin_chariot` | [StevesCarts2](../entries/creeperhost-presents-steves-carts.md) |
+| Pump Upgrade | `sophisticatedbackpacks:pump_upgrade` | [Sophisticated Backpacks](../entries/sophisticated-backpacks.md) |
+| Pump Upgrade | `sophisticatedstorage:pump_upgrade` | [Sophisticated Storage](../entries/sophisticated-storage.md) |
+| Purple Cement | `createdieselgenerators:purple_cement` | [Create: Diesel Generators](../entries/create-diesel-generators.md) |
+| Purple Cement Bucket | `createdieselgenerators:purple_cement_bucket` | [Create: Diesel Generators](../entries/create-diesel-generators.md) |
+| Purple Concrete Encased Fluid Pipe | `createdieselgenerators:purple_concrete_encased_fluid_pipe` | [Create: Diesel Generators](../entries/create-diesel-generators.md) |
+| Purple Dye | `create_dragons_plus:purple_dye` | [Create: Dragons Plus](../entries/create-dragons-plus.md) |
+| Purple Dye Bucket | `create_dragons_plus:purple_dye_bucket` | [Create: Dragons Plus](../entries/create-dragons-plus.md) |
+| Purple Elevator | `elevatorid:elevator_purple` | [ElevatorMod](../entries/openblocks-elevator.md) |
+| Purple Fan Dyeing Catalyst | `create_connected:purple_fan_dyeing_catalyst` | [Create: Connected](../entries/create-connected.md) |
+| Pusher Upgrade | `functionalstorage:pusher_upgrade` | [Functional Storage](../entries/functional-storage.md) |
+| Pushing Augment | `modularrouters:pushing_augment` | [Modular Routers](../entries/modular-routers.md) |
+| Pyrolysis Machine | `mekanism_utilities:pyrolysis_machine` | [Mekanism:Utilities](../entries/mekanism-utilities.md) |
+| Pythadendron Crafting Table | `visualworkbench:betterend/pythadendron_crafting_table` | [Visual Workbench](../entries/visual-workbench.md) |
+| Quantum | `rep_ae2_bridge:quantum` | [Replication AE2 Bridge](../entries/replication-ae2-bridge.md) |
+| Quantum Link | `grimstorage:quantum_link` | [Grim Storage Industries](../entries/grim-storage-industries.md) |
+| Quantum Matter | `replicatemekanism:quantum_matter` | [ReplicateMekanism](../entries/replicatemekanism.md) |
 | Quantum Tank, Quantum Barrel | `modern_industrialization:quantum_{tank,barrel}` | [Modern Industrialization](../entries/modern-industrialization.md) |
+| Quartz Clump | `mekanism_utilities:quartz_clump` | [Mekanism:Utilities](../entries/mekanism-utilities.md) |
+| Quartz Crystal | `mekanism_utilities:quartz_crystal` | [Mekanism:Utilities](../entries/mekanism-utilities.md) |
+| Quartz Shard | `mekanism_utilities:quartz_shard` | [Mekanism:Utilities](../entries/mekanism-utilities.md) |
+| radiance | `mekanism_extras:radiance` | [Mekanism Extras](../entries/mekanism-extras.md) |
+| Radiance Alloy | `mekanism_extras:alloy_radiance` | [Mekanism Extras](../entries/mekanism-extras.md) |
+| Radiance Dust | `mekanism_extras:dust_radiance` | [Mekanism Extras](../entries/mekanism-extras.md) |
+| Radium | `chemlib:radium` | [ChemLib](../entries/chemlib.md) |
+| Radium Block | `chemlib:radium_metal_block` | [ChemLib](../entries/chemlib.md) |
+| Radium Dust | `chemlib:radium_dust` | [ChemLib](../entries/chemlib.md) |
+| Radium Ingot | `chemlib:radium_ingot` | [ChemLib](../entries/chemlib.md) |
+| Radium Nugget | `chemlib:radium_nugget` | [ChemLib](../entries/chemlib.md) |
+| Radium Plate | `chemlib:radium_plate` | [ChemLib](../entries/chemlib.md) |
+| Radon | `chemlib:radon` | [ChemLib](../entries/chemlib.md) |
+| Radon Gas Bucket | `chemlib:radon_bucket` | [ChemLib](../entries/chemlib.md) |
+| Radon Lamp | `chemlib:radon_lamp_block` | [ChemLib](../entries/chemlib.md) |
+| Railer | `stevescarts:module_railer` | [StevesCarts2](../entries/creeperhost-presents-steves-carts.md) |
+| Rainbow Eucalyptus Crafting Table | `visualworkbench:biomeswevegone/rainbow_eucalyptus_crafting_table` | [Visual Workbench](../entries/visual-workbench.md) |
+| Rainbow Prism Lens [REMOVED] | `ars_elemental:rainbow_prism_lens` | [Ars Elemental](../entries/ars-elemental.md) |
+| Range Down Augment | `modularrouters:range_down_augment` | [Modular Routers](../entries/modular-routers.md) |
+| Range Up Augment | `modularrouters:range_up_augment` | [Modular Routers](../entries/modular-routers.md) |
+| Range Upgrade (Copper) | `smartstock:range_upgrade_copper` | [Smartstock](../entries/smartstock.md) |
+| Range Upgrade (Diamond) | `smartstock:range_upgrade_diamond` | [Smartstock](../entries/smartstock.md) |
+| Range Upgrade (Gold) | `smartstock:range_upgrade_gold` | [Smartstock](../entries/smartstock.md) |
+| Range Upgrade (Netherite) | `smartstock:range_upgrade_netherite` | [Smartstock](../entries/smartstock.md) |
+| Rare Package | `create_dragons_plus:rare_blaze_package` | [Create: Dragons Plus](../entries/create-dragons-plus.md) |
+| Rare Package | `create_dragons_plus:rare_marble_gate_package` | [Create: Dragons Plus](../entries/create-dragons-plus.md) |
+| Raw Aluminum | `alltheores:raw_aluminum` | [ATO - All the Ores](../entries/ato.md) |
+| Raw Aluminum Block | `alltheores:raw_aluminum_block` | [ATO - All the Ores](../entries/ato.md) |
+| Raw Amethyst | `mekanism_utilities:raw_amethyst` | [Mekanism:Utilities](../entries/mekanism-utilities.md) |
+| Raw Amethyst Block | `mekanism_utilities:raw_amethyst_block` | [Mekanism:Utilities](../entries/mekanism-utilities.md) |
+| Raw Astrite | `chestwright:raw_astrite` | [Chestwright](../entries/chestwright.md) |
+| Raw Certus Quartz | `mekanism_utilities:raw_certus_quartz` | [Mekanism:Utilities](../entries/mekanism-utilities.md) |
+| Raw Certus Quartz Block | `mekanism_utilities:raw_certus_quartz_block` | [Mekanism:Utilities](../entries/mekanism-utilities.md) |
+| Raw Coal | `mekanism_utilities:raw_coal` | [Mekanism:Utilities](../entries/mekanism-utilities.md) |
+| Raw Coal Block | `mekanism_utilities:raw_coal_block` | [Mekanism:Utilities](../entries/mekanism-utilities.md) |
+| Raw Cobalt | `hephaestus:raw_cobalt` | [Hephaestus Forge](../entries/hephaestus-forge.md) |
+| Raw Diamond | `mekanism_utilities:raw_diamond` | [Mekanism:Utilities](../entries/mekanism-utilities.md) |
+| Raw Diamond | `createoreexcavation:raw_diamond` | [Create Ore Excavation](../entries/create-ore-excavation.md) |
+| Raw Diamond Block | `mekanism_utilities:raw_diamond_block` | [Mekanism:Utilities](../entries/mekanism-utilities.md) |
+| Raw Emerald | `createoreexcavation:raw_emerald` | [Create Ore Excavation](../entries/create-ore-excavation.md) |
+| Raw Emerald | `mekanism_utilities:raw_emerald` | [Mekanism:Utilities](../entries/mekanism-utilities.md) |
+| Raw Emerald Block | `mekanism_utilities:raw_emerald_block` | [Mekanism:Utilities](../entries/mekanism-utilities.md) |
+| Raw Entro | `mekanism_utilities:raw_entro` | [Mekanism:Utilities](../entries/mekanism-utilities.md) |
+| Raw Entro Block | `mekanism_utilities:raw_entro_block` | [Mekanism:Utilities](../entries/mekanism-utilities.md) |
+| Raw Fluorite | `mekanism_utilities:raw_fluorite` | [Mekanism:Utilities](../entries/mekanism-utilities.md) |
+| Raw Fluorite Block | `mekanism_utilities:raw_fluorite_block` | [Mekanism:Utilities](../entries/mekanism-utilities.md) |
+| Raw Handle | `stevescarts:component_raw_handle` | [StevesCarts2](../entries/creeperhost-presents-steves-carts.md) |
+| Raw Hardener | `stevescarts:component_raw_hardener` | [StevesCarts2](../entries/creeperhost-presents-steves-carts.md) |
+| Raw Iridium | `alltheores:raw_iridium` | [ATO - All the Ores](../entries/ato.md) |
+| Raw Iridium Block | `alltheores:raw_iridium_block` | [ATO - All the Ores](../entries/ato.md) |
+| Raw Knightmetal | `create_shimmer:raw_knightmetal` | [Create: Shimmer](../entries/create-shimmer.md) |
+| Raw Lapis Lazuli | `mekanism_utilities:raw_lapis_lazuli` | [Mekanism:Utilities](../entries/mekanism-utilities.md) |
+| Raw Lapis Lazuli Block | `mekanism_utilities:raw_lapis_lazuli_block` | [Mekanism:Utilities](../entries/mekanism-utilities.md) |
+| Raw Lead | `alltheores:raw_lead` | [ATO - All the Ores](../entries/ato.md) |
+| Raw Lead Block | `alltheores:raw_lead_block` | [ATO - All the Ores](../entries/ato.md) |
+| Raw lead block swap (1 active, 1 dropped) | `mekanism_tfmg_compat:raw_lead_block_{mekanism,tfmg}` | [Mekanism The Factory Must Grow Compatibility](../entries/mekanism-the-factory-must-grow-compatibility.md) |
 | Raw metals | `modern_industrialization:raw_*` | [Modern Industrialization](../entries/modern-industrialization.md) |
+| Raw Naquadah | `mekanism_extras:raw_naquadah` | [Mekanism Extras](../entries/mekanism-extras.md) |
+| Raw Naquadah Block | `mekanism_extras:block_raw_naquadah` | [Mekanism Extras](../entries/mekanism-extras.md) |
+| Raw Netherite | `mekanism_utilities:raw_netherite` | [Mekanism:Utilities](../entries/mekanism-utilities.md) |
+| Raw Netherite Block | `mekanism_utilities:raw_netherite_block` | [Mekanism:Utilities](../entries/mekanism-utilities.md) |
+| Raw Nickel | `alltheores:raw_nickel` | [ATO - All the Ores](../entries/ato.md) |
+| Raw Nickel Block | `alltheores:raw_nickel_block` | [ATO - All the Ores](../entries/ato.md) |
+| Raw Osmium | `alltheores:raw_osmium` | [ATO - All the Ores](../entries/ato.md) |
+| Raw Osmium Block | `alltheores:raw_osmium_block` | [ATO - All the Ores](../entries/ato.md) |
+| Raw Overload | `mekanism_utilities:raw_overload` | [Mekanism:Utilities](../entries/mekanism-utilities.md) |
+| Raw Overload Block | `mekanism_utilities:raw_overload_block` | [Mekanism:Utilities](../entries/mekanism-utilities.md) |
+| Raw Platinum | `alltheores:raw_platinum` | [ATO - All the Ores](../entries/ato.md) |
+| Raw Platinum Block | `alltheores:raw_platinum_block` | [ATO - All the Ores](../entries/ato.md) |
+| Raw Quartz | `mekanism_utilities:raw_quartz` | [Mekanism:Utilities](../entries/mekanism-utilities.md) |
+| Raw Quartz Block | `mekanism_utilities:raw_quartz_block` | [Mekanism:Utilities](../entries/mekanism-utilities.md) |
+| Raw Redstone | `mekanism_utilities:raw_redstone` | [Mekanism:Utilities](../entries/mekanism-utilities.md) |
+| Raw Redstone | `createoreexcavation:raw_redstone` | [Create Ore Excavation](../entries/create-ore-excavation.md) |
+| Raw Redstone Block | `mekanism_utilities:raw_redstone_block` | [Mekanism:Utilities](../entries/mekanism-utilities.md) |
+| Raw Silicon | `mekanism_utilities:raw_silicon` | [Mekanism:Utilities](../entries/mekanism-utilities.md) |
+| Raw Silicon Block | `mekanism_utilities:raw_silicon_block` | [Mekanism:Utilities](../entries/mekanism-utilities.md) |
+| Raw Silver | `alltheores:raw_silver` | [ATO - All the Ores](../entries/ato.md) |
+| Raw Silver Block | `alltheores:raw_silver_block` | [ATO - All the Ores](../entries/ato.md) |
+| Raw Soulite | `grimstorage:raw_soulite` | [Grim Storage Industries](../entries/grim-storage-industries.md) |
+| Raw Steel | `hephaestus:raw_steel` | [Hephaestus Forge](../entries/hephaestus-forge.md) |
+| Raw Tin | `alltheores:raw_tin` | [ATO - All the Ores](../entries/ato.md) |
+| Raw Tin Block | `alltheores:raw_tin_block` | [ATO - All the Ores](../entries/ato.md) |
+| Raw Uranium | `alltheores:raw_uranium` | [ATO - All the Ores](../entries/ato.md) |
+| Raw Uranium Block | `alltheores:raw_uranium_block` | [ATO - All the Ores](../entries/ato.md) |
+| Raw Zinc | `alltheores:raw_zinc` | [ATO - All the Ores](../entries/ato.md) |
+| Raw Zinc Block | `alltheores:raw_zinc_block` | [ATO - All the Ores](../entries/ato.md) |
+| Reactor Casing | `alchemistry:reactor_casing` | [Alchemistry](../entries/alchemistry.md) |
+| Reactor Controller | `create_spellbook:reactor_controller` | [Arcane Kinetics](../entries/arcane-kinetics.md) |
+| Reactor Energy | `alchemistry:reactor_energy` | [Alchemistry](../entries/alchemistry.md) |
+| Reactor Glass | `alchemistry:reactor_glass` | [Alchemistry](../entries/alchemistry.md) |
+| Reactor Input | `alchemistry:reactor_input` | [Alchemistry](../entries/alchemistry.md) |
+| Reactor Mana Interface | `create_spellbook:reactor_mana_interface` | [Arcane Kinetics](../entries/arcane-kinetics.md) |
+| Reactor Output | `alchemistry:reactor_output` | [Alchemistry](../entries/alchemistry.md) |
+| Reactor Output | `create_spellbook:reactor_output` | [Arcane Kinetics](../entries/arcane-kinetics.md) |
+| Reactor Port | `create_spellbook:reactor_port` | [Arcane Kinetics](../entries/arcane-kinetics.md) |
+| Reality Collapser | `replicatemekanism:collapser` | [ReplicateMekanism](../entries/replicatemekanism.md) |
+| Reaper Block | `grimsoul:reaper_block` | [Grim Soul Industries](../entries/grim-soul-industries.md) |
+| Reaper Chemical Pipe | `grimpipes:chemical_pipe` | [Grim Pipe Industries](../entries/grim-pipe-industries.md) |
+| Reaper Energy Cell | `grimsoul:energy_cell` | [Grim Soul Industries](../entries/grim-soul-industries.md) |
+| Reaper Energy Pipe | `grimpipes:energy_pipe` | [Grim Pipe Industries](../entries/grim-pipe-industries.md) |
+| Reaper Fan | `grimsoul:mob_fan` | [Grim Soul Industries](../entries/grim-soul-industries.md) |
+| Reaper Field Guide | `grimpipes:field_guide` | [Grim Pipe Industries](../entries/grim-pipe-industries.md) |
+| Reaper Fluid Pipe | `grimpipes:fluid_pipe` | [Grim Pipe Industries](../entries/grim-pipe-industries.md) |
+| Reaper Generator | `grimsoul:reaper_generator` | [Grim Soul Industries](../entries/grim-soul-industries.md) |
+| Reaper Imprint | `grimpipes:reaper_imprint` | [Grim Pipe Industries](../entries/grim-pipe-industries.md) |
+| Reaper Item Pipe | `grimpipes:item_pipe` | [Grim Pipe Industries](../entries/grim-pipe-industries.md) |
+| Reaper Omni Pipe | `grimpipes:omni_pipe` | [Grim Pipe Industries](../entries/grim-pipe-industries.md) |
+| Reaper Output Crate | `grimsoul:output_crate` | [Grim Soul Industries](../entries/grim-soul-industries.md) |
+| Reaper Pipe | `grimpipes:reaper_pipe` | [Grim Pipe Industries](../entries/grim-pipe-industries.md) |
+| Reaper Spawner | `grimsoul:essence_spawner` | [Grim Soul Industries](../entries/grim-soul-industries.md) |
+| Reaper Tag Filter | `grimpipes:tag_filter` | [Grim Pipe Industries](../entries/grim-pipe-industries.md) |
+| Reaper Virtualization Chamber | `grimsoul:simulation_chamber` | [Grim Soul Industries](../entries/grim-soul-industries.md) |
+| Reaper Wrench | `grimpipes:reaper_wrench` | [Grim Pipe Industries](../entries/grim-pipe-industries.md) |
+| Reaper XP Tank | `grimsoul:xp_tank` | [Grim Soul Industries](../entries/grim-soul-industries.md) |
+| Recaser | `createcasing:recaser` | [Create Encased](../entries/create-encased.md) |
+| Recipe Card | `grimstorage:recipe_card` | [Grim Storage Industries](../entries/grim-storage-industries.md) |
+| Recipe Card | `logisticsnetworks:recipe_card` | [Logistics Networks](../entries/logistics-network.md) |
+| Recycler | `mekmm:recycler` | [Mekanism:More Machine](../entries/mekanism-more-machine.md) |
+| Red Cement | `createdieselgenerators:red_cement` | [Create: Diesel Generators](../entries/create-diesel-generators.md) |
+| Red Cement Bucket | `createdieselgenerators:red_cement_bucket` | [Create: Diesel Generators](../entries/create-diesel-generators.md) |
+| Red Concrete Encased Fluid Pipe | `createdieselgenerators:red_concrete_encased_fluid_pipe` | [Create: Diesel Generators](../entries/create-diesel-generators.md) |
+| Red Connector | `xnet:connector_red` | [XNet](../entries/xnet.md) |
+| Red Dye | `create_dragons_plus:red_dye` | [Create: Dragons Plus](../entries/create-dragons-plus.md) |
+| Red Dye Bucket | `create_dragons_plus:red_dye_bucket` | [Create: Dragons Plus](../entries/create-dragons-plus.md) |
+| Red Elevator | `elevatorid:elevator_red` | [ElevatorMod](../entries/openblocks-elevator.md) |
+| Red Fan Dyeing Catalyst | `create_connected:red_fan_dyeing_catalyst` | [Create: Connected](../entries/create-connected.md) |
+| Red Gift Ribbon | `stevescarts:component_red_gift_ribbon` | [StevesCarts2](../entries/creeperhost-presents-steves-carts.md) |
+| Red Network Cable | `xnet:netcable_red` | [XNet](../entries/xnet.md) |
+| Red Paper | `tacz_c:red_paper` | [Timeless and Classics Zero: Creatified](../entries/create-timeless-and-classics-zero-tacz-port.md) |
+| Red Pigment | `stevescarts:component_red_pigment` | [StevesCarts2](../entries/creeperhost-presents-steves-carts.md) |
+| Redstone Augment | `modularrouters:redstone_augment` | [Modular Routers](../entries/modular-routers.md) |
+| Redstone Clump | `mekanism_utilities:redstone_clump` | [Mekanism:Utilities](../entries/mekanism-utilities.md) |
 | Redstone Control Module | `modern_industrialization:redstone_control_module` | [Modern Industrialization](../entries/modern-industrialization.md) |
+| Redstone Crystal | `mekanism_utilities:redstone_crystal` | [Mekanism:Utilities](../entries/mekanism-utilities.md) |
+| Redstone Emitter | `grimstorage:redstone_emitter` | [Grim Storage Industries](../entries/grim-storage-industries.md) |
+| Redstone Link Wildcard | `create_connected:redstone_link_wildcard` | [Create: Connected](../entries/create-connected.md) |
+| Redstone Proxy | `xnet:redstone_proxy` | [XNet](../entries/xnet.md) |
+| Redstone Proxy (update) | `xnet:redstone_proxy_upd` | [XNet](../entries/xnet.md) |
+| Redstone Relay | `createaddition:redstone_relay` | [Create Crafts & Additions](../entries/createaddition.md) |
+| Redstone Shard | `mekanism_utilities:redstone_shard` | [Mekanism:Utilities](../entries/mekanism-utilities.md) |
+| Redstone Upgrade | `functionalstorage:redstone_upgrade` | [Functional Storage](../entries/functional-storage.md) |
+| Redwood Crafting Table | `visualworkbench:biomeswevegone/redwood_crafting_table` | [Visual Workbench](../entries/visual-workbench.md) |
+| Red Wrapping Paper | `stevescarts:component_red_wrapping_paper` | [StevesCarts2](../entries/creeperhost-presents-steves-carts.md) |
+| Reeds Crafting Table | `visualworkbench:betternether/nether_reed_crafting_table` | [Visual Workbench](../entries/visual-workbench.md) |
+| Refill Upgrade | `sophisticatedbackpacks:refill_upgrade` | [Sophisticated Backpacks](../entries/sophisticated-backpacks.md) |
+| Refined Arcane Fuel | `create_spellbook:refined_arcane_fuel` | [Arcane Kinetics](../entries/arcane-kinetics.md) |
+| Refined Coal Coke | `create_blaze_burner_fuels:refined_coal_coke` | [Create: Blaze Burner Fuels](../entries/create-blaze-burner-fuels.md) |
+| Refined Handle | `stevescarts:component_refined_handle` | [StevesCarts2](../entries/creeperhost-presents-steves-carts.md) |
+| Refined Hardener | `stevescarts:component_refined_hardener` | [StevesCarts2](../entries/creeperhost-presents-steves-carts.md) |
+| Refined Lapis Lazuli | `mekanism_utilities:refined_lapis_lazuli` | [Mekanism:Utilities](../entries/mekanism-utilities.md) |
+| Refined Lapis Lazuli Dust | `mekanism_utilities:refined_lapis_lazuli_dust` | [Mekanism:Utilities](../entries/mekanism-utilities.md) |
+| Refined Radiance Adjustable Chain Gearshift | `createcasing:refined_radiance_adjustable_chain_gearshift` | [Create Encased](../entries/create-encased.md) |
+| Refined Radiance Automatic Clutch | `createcasing:refined_radiance_automatic_clutch` | [Create Encased](../entries/create-encased.md) |
+| Refined Radiance Chain Conveyor | `createcasing:refined_radiance_chain_conveyor` | [Create Encased](../entries/create-encased.md) |
+| Refined Radiance Clutch | `createcasing:refined_radiance_clutch` | [Create Encased](../entries/create-encased.md) |
+| Refined Radiance Configurable Gearbox | `createcasing:refined_radiance_configurable_gearbox` | [Create Encased](../entries/create-encased.md) |
+| Refined Radiance Deployer | `createcasing:refined_radiance_deployer` | [Create Encased](../entries/create-encased.md) |
+| Refined Radiance Depot | `createcasing:refined_radiance_depot` | [Create Encased](../entries/create-encased.md) |
+| Refined Radiance Encased Acacia Cogwheel | `createcasing:refined_radiance_encased_acacia_cogwheel` | [Create Encased](../entries/create-encased.md) |
+| Refined Radiance Encased Acacia Large Cogwheel | `createcasing:refined_radiance_encased_acacia_large_cogwheel` | [Create Encased](../entries/create-encased.md) |
+| Refined Radiance Encased Acacia Shaft | `createcasing:refined_radiance_encased_acacia_shaft` | [Create Encased](../entries/create-encased.md) |
+| Refined Radiance Encased Andesite Cogwheel | `createcasing:refined_radiance_encased_andesite_cogwheel` | [Create Encased](../entries/create-encased.md) |
+| Refined Radiance Encased Andesite Fluid Pipe | `createcasing:refined_radiance_encased_andesite_fluid_pipe` | [Create Encased](../entries/create-encased.md) |
+| Refined Radiance Encased Andesite Large Cogwheel | `createcasing:refined_radiance_encased_andesite_large_cogwheel` | [Create Encased](../entries/create-encased.md) |
+| Refined Radiance Encased Bamboo Cogwheel | `createcasing:refined_radiance_encased_bamboo_cogwheel` | [Create Encased](../entries/create-encased.md) |
+| Refined Radiance Encased Bamboo Large Cogwheel | `createcasing:refined_radiance_encased_bamboo_large_cogwheel` | [Create Encased](../entries/create-encased.md) |
+| Refined Radiance Encased Bamboo Shaft | `createcasing:refined_radiance_encased_bamboo_shaft` | [Create Encased](../entries/create-encased.md) |
+| Refined Radiance Encased Birch Cogwheel | `createcasing:refined_radiance_encased_birch_cogwheel` | [Create Encased](../entries/create-encased.md) |
+| Refined Radiance Encased Birch Large Cogwheel | `createcasing:refined_radiance_encased_birch_large_cogwheel` | [Create Encased](../entries/create-encased.md) |
+| Refined Radiance Encased Birch Shaft | `createcasing:refined_radiance_encased_birch_shaft` | [Create Encased](../entries/create-encased.md) |
+| Refined Radiance Encased Brass Cogwheel | `createcasing:refined_radiance_encased_brass_cogwheel` | [Create Encased](../entries/create-encased.md) |
+| Refined Radiance Encased Brass Fluid Pipe | `createcasing:refined_radiance_encased_brass_fluid_pipe` | [Create Encased](../entries/create-encased.md) |
+| Refined Radiance Encased Brass Large Cogwheel | `createcasing:refined_radiance_encased_brass_large_cogwheel` | [Create Encased](../entries/create-encased.md) |
+| Refined Radiance Encased Brass Shaft | `createcasing:refined_radiance_encased_brass_shaft` | [Create Encased](../entries/create-encased.md) |
+| Refined Radiance Encased Chain Drive | `createcasing:refined_radiance_encased_chain_drive` | [Create Encased](../entries/create-encased.md) |
+| Refined Radiance Encased Cherry Cogwheel | `createcasing:refined_radiance_encased_cherry_cogwheel` | [Create Encased](../entries/create-encased.md) |
+| Refined Radiance Encased Cherry Large Cogwheel | `createcasing:refined_radiance_encased_cherry_large_cogwheel` | [Create Encased](../entries/create-encased.md) |
+| Refined Radiance Encased Cherry Shaft | `createcasing:refined_radiance_encased_cherry_shaft` | [Create Encased](../entries/create-encased.md) |
+| Refined Radiance Encased Cogwheel | `createcasing:refined_radiance_encased_cogwheel` | [Create Encased](../entries/create-encased.md) |
+| Refined Radiance Encased Copper Cogwheel | `createcasing:refined_radiance_encased_copper_cogwheel` | [Create Encased](../entries/create-encased.md) |
+| Refined Radiance Encased Copper Large Cogwheel | `createcasing:refined_radiance_encased_copper_large_cogwheel` | [Create Encased](../entries/create-encased.md) |
+| Refined Radiance Encased Copper Shaft | `createcasing:refined_radiance_encased_copper_shaft` | [Create Encased](../entries/create-encased.md) |
+| Refined Radiance Encased Crimson Cogwheel | `createcasing:refined_radiance_encased_crimson_cogwheel` | [Create Encased](../entries/create-encased.md) |
+| Refined Radiance Encased Crimson Large Cogwheel | `createcasing:refined_radiance_encased_crimson_large_cogwheel` | [Create Encased](../entries/create-encased.md) |
+| Refined Radiance Encased Crimson Shaft | `createcasing:refined_radiance_encased_crimson_shaft` | [Create Encased](../entries/create-encased.md) |
+| Refined Radiance Encased Dark Oak Cogwheel | `createcasing:refined_radiance_encased_dark_oak_cogwheel` | [Create Encased](../entries/create-encased.md) |
+| Refined Radiance Encased Dark Oak Large Cogwheel | `createcasing:refined_radiance_encased_dark_oak_large_cogwheel` | [Create Encased](../entries/create-encased.md) |
+| Refined Radiance Encased Dark Oak Shaft | `createcasing:refined_radiance_encased_dark_oak_shaft` | [Create Encased](../entries/create-encased.md) |
+| Refined Radiance Encased Fan | `createcasing:refined_radiance_encased_fan` | [Create Encased](../entries/create-encased.md) |
+| Refined Radiance Encased Fluid Pipe | `createcasing:refined_radiance_encased_fluid_pipe` | [Create Encased](../entries/create-encased.md) |
+| Refined Radiance Encased Glass Shaft | `createcasing:refined_radiance_encased_glass_shaft` | [Create Encased](../entries/create-encased.md) |
+| Refined Radiance Encased Jungle Cogwheel | `createcasing:refined_radiance_encased_jungle_cogwheel` | [Create Encased](../entries/create-encased.md) |
+| Refined Radiance Encased Jungle Large Cogwheel | `createcasing:refined_radiance_encased_jungle_large_cogwheel` | [Create Encased](../entries/create-encased.md) |
+| Refined Radiance Encased Jungle Shaft | `createcasing:refined_radiance_encased_jungle_shaft` | [Create Encased](../entries/create-encased.md) |
+| Refined Radiance Encased Large Cogwheel | `createcasing:refined_radiance_encased_large_cogwheel` | [Create Encased](../entries/create-encased.md) |
+| Refined Radiance Encased Mangrove Cogwheel | `createcasing:refined_radiance_encased_mangrove_cogwheel` | [Create Encased](../entries/create-encased.md) |
+| Refined Radiance Encased Mangrove Large Cogwheel | `createcasing:refined_radiance_encased_mangrove_large_cogwheel` | [Create Encased](../entries/create-encased.md) |
+| Refined Radiance Encased Mangrove Shaft | `createcasing:refined_radiance_encased_mangrove_shaft` | [Create Encased](../entries/create-encased.md) |
+| Refined Radiance Encased MLDEG Shaft | `createcasing:refined_radiance_encased_mldeg_shaft` | [Create Encased](../entries/create-encased.md) |
+| Refined Radiance Encased Oak Cogwheel | `createcasing:refined_radiance_encased_oak_cogwheel` | [Create Encased](../entries/create-encased.md) |
+| Refined Radiance Encased Oak Large Cogwheel | `createcasing:refined_radiance_encased_oak_large_cogwheel` | [Create Encased](../entries/create-encased.md) |
+| Refined Radiance Encased Oak Shaft | `createcasing:refined_radiance_encased_oak_shaft` | [Create Encased](../entries/create-encased.md) |
+| Refined Radiance Encased Shaft | `createcasing:refined_radiance_encased_shaft` | [Create Encased](../entries/create-encased.md) |
+| Refined Radiance Encased Spruce Shaft | `createcasing:refined_radiance_encased_spruce_shaft` | [Create Encased](../entries/create-encased.md) |
+| Refined Radiance Encased Warped Cogwheel | `createcasing:refined_radiance_encased_warped_cogwheel` | [Create Encased](../entries/create-encased.md) |
+| Refined Radiance Encased Warped Large Cogwheel | `createcasing:refined_radiance_encased_warped_large_cogwheel` | [Create Encased](../entries/create-encased.md) |
+| Refined Radiance Encased Warped Shaft | `createcasing:refined_radiance_encased_warped_shaft` | [Create Encased](../entries/create-encased.md) |
+| Refined Radiance Encased Zinc Cogwheel | `createcasing:refined_radiance_encased_zinc_cogwheel` | [Create Encased](../entries/create-encased.md) |
+| Refined Radiance Encased Zinc Fluid Pipe | `createcasing:refined_radiance_encased_zinc_fluid_pipe` | [Create Encased](../entries/create-encased.md) |
+| Refined Radiance Encased Zinc Large Cogwheel | `createcasing:refined_radiance_encased_zinc_large_cogwheel` | [Create Encased](../entries/create-encased.md) |
+| Refined Radiance Encased Zinc Shaft | `createcasing:refined_radiance_encased_zinc_shaft` | [Create Encased](../entries/create-encased.md) |
+| Refined Radiance Gearbox | `createcasing:refined_radiance_gearbox` | [Create Encased](../entries/create-encased.md) |
+| Refined Radiance Gearshift | `createcasing:refined_radiance_gearshift` | [Create Encased](../entries/create-encased.md) |
+| Refined Radiance Mechanical Drill | `createcasing:refined_radiance_mechanical_drill` | [Create Encased](../entries/create-encased.md) |
+| Refined Radiance Mechanical Harvester | `createcasing:refined_radiance_mechanical_harvester` | [Create Encased](../entries/create-encased.md) |
+| Refined Radiance Mechanical Plough | `createcasing:refined_radiance_mechanical_plough` | [Create Encased](../entries/create-encased.md) |
+| Refined Radiance Mechanical Roller | `createcasing:refined_radiance_mechanical_roller` | [Create Encased](../entries/create-encased.md) |
+| Refined Radiance Mechanical Saw | `createcasing:refined_radiance_mechanical_saw` | [Create Encased](../entries/create-encased.md) |
+| Refined Radiance Mixer | `createcasing:refined_radiance_mixer` | [Create Encased](../entries/create-encased.md) |
+| Refined Radiance Portable Storage Interface | `createcasing:refined_radiance_portable_storage_interface` | [Create Encased](../entries/create-encased.md) |
+| Refined Radiance Press | `createcasing:refined_radiance_press` | [Create Encased](../entries/create-encased.md) |
+| Refined Radiance Sheet | `createcasing:refined_radiance_sheet` | [Create Encased](../entries/create-encased.md) |
+| Regex Filter | `modularrouters:regex_filter` | [Modular Routers](../entries/modular-routers.md) |
+| Regex Filter | `logisticsnetworks:name_filter` | [Logistics Networks](../entries/logistics-network.md) |
+| Regulator Augment | `modularrouters:regulator_augment` | [Modular Routers](../entries/modular-routers.md) |
+| Reinforced Hull | `stevescarts:module_reinforced_hull` | [StevesCarts2](../entries/creeperhost-presents-steves-carts.md) |
+| Reinforced Induction Casing | `mekanism_extras:reinforced_induction_casing` | [Mekanism Extras](../entries/mekanism-extras.md) |
+| Reinforced Induction Port | `mekanism_extras:reinforced_induction_port` | [Mekanism Extras](../entries/mekanism-extras.md) |
+| Reinforced Metal | `stevescarts:component_reinforced_metal` | [StevesCarts2](../entries/creeperhost-presents-steves-carts.md) |
+| Reinforced Metal Block | `stevescarts:reinforced_metal` | [StevesCarts2](../entries/creeperhost-presents-steves-carts.md) |
+| Reinforced Wheels | `stevescarts:component_reinforced_wheels` | [StevesCarts2](../entries/creeperhost-presents-steves-carts.md) |
+| Remote Tile | `chestwright:remote_tile` | [Chestwright](../entries/chestwright.md) |
+| Replica | `replicatemekanism:replica` | [ReplicateMekanism](../entries/replicatemekanism.md) |
+| Replica Alloy | `replicatemekanism:replica_alloy` | [ReplicateMekanism](../entries/replicatemekanism.md) |
+| Replica Control Circuit | `replicatemekanism:replica_control_circuit` | [ReplicateMekanism](../entries/replicatemekanism.md) |
+| Replica Dust | `replicatemekanism:replica_dust` | [ReplicateMekanism](../entries/replicatemekanism.md) |
+| Replica Incomplete Control Circuit | `replicatemekanism:replica_incomplete_control_circuit` | [ReplicateMekanism](../entries/replicatemekanism.md) |
+| Replica Processor | `rep_ae2_bridge:replica_processor` | [Replication AE2 Bridge](../entries/replication-ae2-bridge.md) |
+| Replica Tier Installer | `replicatemekanism:replica_tier_installer` | [ReplicateMekanism](../entries/replicatemekanism.md) |
 | Replication matter hatches | `modern_industrialization:*_matter_{input,output}_hatch` | [Modern Industrialization](../entries/modern-industrialization.md) |
+| Replication Unit | `rep_ae2_bridge:replication_unit` | [Replication AE2 Bridge](../entries/replication-ae2-bridge.md) |
 | Replicator | `modern_industrialization:replicator` | [Modern Industrialization](../entries/modern-industrialization.md) |
+| Replicator | `mekmm:replicator` | [Mekanism:More Machine](../entries/mekanism-more-machine.md) |
+| Replica Upgrade | `replicatemekanism:replica_upgrade` | [ReplicateMekanism](../entries/replicatemekanism.md) |
+| Restless Pipe Upgrade | `grimpipes:restless_upgrade` | [Grim Pipe Industries](../entries/grim-pipe-industries.md) |
+| Restock Upgrade | `sophisticatedbackpacks:restock_upgrade` | [Sophisticated Backpacks](../entries/sophisticated-backpacks.md) |
+| Rhenium | `atomicadditions:rhenium` | [Mekanism: Atomic Additions](../entries/mekanism-atomic-additions.md) |
+| Rhenium | `chemlib:rhenium` | [ChemLib](../entries/chemlib.md) |
+| Rhenium Block | `chemlib:rhenium_metal_block` | [ChemLib](../entries/chemlib.md) |
+| Rhenium Dust | `chemlib:rhenium_dust` | [ChemLib](../entries/chemlib.md) |
+| Rhenium Ingot | `chemlib:rhenium_ingot` | [ChemLib](../entries/chemlib.md) |
+| Rhenium Nugget | `chemlib:rhenium_nugget` | [ChemLib](../entries/chemlib.md) |
+| Rhenium Plate | `chemlib:rhenium_plate` | [ChemLib](../entries/chemlib.md) |
+| Rhodium | `chemlib:rhodium` | [ChemLib](../entries/chemlib.md) |
+| Rhodium Block | `chemlib:rhodium_metal_block` | [ChemLib](../entries/chemlib.md) |
+| Rhodium Dust | `chemlib:rhodium_dust` | [ChemLib](../entries/chemlib.md) |
+| Rhodium Ingot | `chemlib:rhodium_ingot` | [ChemLib](../entries/chemlib.md) |
+| Rhodium Nugget | `chemlib:rhodium_nugget` | [ChemLib](../entries/chemlib.md) |
+| Rhodium Plate | `chemlib:rhodium_plate` | [ChemLib](../entries/chemlib.md) |
+| Rich Naquadah Fuel | `mekanism_extras:rich_naquadah_fuel` | [Mekanism Extras](../entries/mekanism-extras.md) |
+| Rich Uranium Fuel | `mekanism_extras:rich_uranium_fuel` | [Mekanism Extras](../entries/mekanism-extras.md) |
+| Rod Cast | `hephaestus:rod_cast` | [Hephaestus Forge](../entries/hephaestus-forge.md) |
 | Rods, rings, bolts, gears | `modern_industrialization:*_{rod,ring,bolt,gear}` | [Modern Industrialization](../entries/modern-industrialization.md) |
+| Roentgenium | `chemlib:roentgenium` | [ChemLib](../entries/chemlib.md) |
+| Rolling Mill | `createaddition:rolling_mill` | [Create Crafts & Additions](../entries/createaddition.md) |
+| Router | `xnet:router` | [XNet](../entries/xnet.md) |
+| Routing Connector | `xnet:connector_routing` | [XNet](../entries/xnet.md) |
+| Routing Network Cable | `xnet:netcable_routing` | [XNet](../entries/xnet.md) |
+| RPG-7 Rocket Booster Charge | `tacz_c:rpg_booster_charge` | [Timeless and Classics Zero: Creatified](../entries/create-timeless-and-classics-zero-tacz-port.md) |
+| RPG-7 Rocket Sustainer Motor | `tacz_c:rpg_sustainer_motor` | [Timeless and Classics Zero: Creatified](../entries/create-timeless-and-classics-zero-tacz-port.md) |
+| RPG-7 Rocket Warhead | `tacz_c:rpg_warhead` | [Timeless and Classics Zero: Creatified](../entries/create-timeless-and-classics-zero-tacz-port.md) |
+| Rubeus Crafting Table | `visualworkbench:betternether/rubeus_crafting_table` | [Visual Workbench](../entries/visual-workbench.md) |
+| Rubidium | `chemlib:rubidium` | [ChemLib](../entries/chemlib.md) |
+| Rubidium Block | `chemlib:rubidium_metal_block` | [ChemLib](../entries/chemlib.md) |
+| Rubidium Carbonate | `chemlib:rubidium_carbonate` | [ChemLib](../entries/chemlib.md) |
+| Rubidium Carbonate Dust | `chemlib:rubidium_carbonate_dust` | [ChemLib](../entries/chemlib.md) |
+| Rubidium Chloride | `chemlib:rubidium_chloride` | [ChemLib](../entries/chemlib.md) |
+| Rubidium Chloride Dust | `chemlib:rubidium_chloride_dust` | [ChemLib](../entries/chemlib.md) |
+| Rubidium Dust | `chemlib:rubidium_dust` | [ChemLib](../entries/chemlib.md) |
+| Rubidium Hydroxide | `chemlib:rubidium_hydroxide` | [ChemLib](../entries/chemlib.md) |
+| Rubidium Hydroxide Dust | `chemlib:rubidium_hydroxide_dust` | [ChemLib](../entries/chemlib.md) |
+| Rubidium Ingot | `chemlib:rubidium_ingot` | [ChemLib](../entries/chemlib.md) |
+| Rubidium Nitrate | `chemlib:rubidium_nitrate` | [ChemLib](../entries/chemlib.md) |
+| Rubidium Nitrate Dust | `chemlib:rubidium_nitrate_dust` | [ChemLib](../entries/chemlib.md) |
+| Rubidium Nugget | `chemlib:rubidium_nugget` | [ChemLib](../entries/chemlib.md) |
+| Rubidium Oxide | `chemlib:rubidium_oxide` | [ChemLib](../entries/chemlib.md) |
+| Rubidium Oxide Dust | `chemlib:rubidium_oxide_dust` | [ChemLib](../entries/chemlib.md) |
+| Rubidium Plate | `chemlib:rubidium_plate` | [ChemLib](../entries/chemlib.md) |
+| Rubidium Sulfate | `chemlib:rubidium_sulfate` | [ChemLib](../entries/chemlib.md) |
+| Rubidium Sulfate Dust | `chemlib:rubidium_sulfate_dust` | [ChemLib](../entries/chemlib.md) |
+| Ruby | `alltheores:ruby` | [ATO - All the Ores](../entries/ato.md) |
+| Ruby Block | `alltheores:ruby_block` | [ATO - All the Ores](../entries/ato.md) |
+| Ruby Dust | `alltheores:ruby_dust` | [ATO - All the Ores](../entries/ato.md) |
+| Ruby Ore | `alltheores:ruby_ore` | [ATO - All the Ores](../entries/ato.md) |
+| Ruthenium | `chemlib:ruthenium` | [ChemLib](../entries/chemlib.md) |
+| Ruthenium Block | `chemlib:ruthenium_metal_block` | [ChemLib](../entries/chemlib.md) |
+| Ruthenium Dust | `chemlib:ruthenium_dust` | [ChemLib](../entries/chemlib.md) |
+| Ruthenium Ingot | `chemlib:ruthenium_ingot` | [ChemLib](../entries/chemlib.md) |
+| Ruthenium Nugget | `chemlib:ruthenium_nugget` | [ChemLib](../entries/chemlib.md) |
+| Ruthenium Plate | `chemlib:ruthenium_plate` | [ChemLib](../entries/chemlib.md) |
+| Rutherfordium | `chemlib:rutherfordium` | [ChemLib](../entries/chemlib.md) |
+| Sakura Crafting Table | `visualworkbench:biomeswevegone/sakura_crafting_table` | [Visual Workbench](../entries/visual-workbench.md) |
+| Salt | `alltheores:salt` | [ATO - All the Ores](../entries/ato.md) |
+| Salt Block | `alltheores:salt_block` | [ATO - All the Ores](../entries/ato.md) |
+| Salt Ore | `alltheores:salt_ore` | [ATO - All the Ores](../entries/ato.md) |
+| Samarium | `chemlib:samarium` | [ChemLib](../entries/chemlib.md) |
+| Samarium Block | `chemlib:samarium_metal_block` | [ChemLib](../entries/chemlib.md) |
+| Samarium Dust | `chemlib:samarium_dust` | [ChemLib](../entries/chemlib.md) |
+| Samarium Ingot | `chemlib:samarium_ingot` | [ChemLib](../entries/chemlib.md) |
+| Samarium Nugget | `chemlib:samarium_nugget` | [ChemLib](../entries/chemlib.md) |
+| Samarium Plate | `chemlib:samarium_plate` | [ChemLib](../entries/chemlib.md) |
+| Sample Drill | `createoreexcavation:sample_drill` | [Create Ore Excavation](../entries/create-ore-excavation.md) |
+| Sand | `lootr:suspicious_sand` | [Lootr](../entries/lootr.md) |
+| Sapphire | `alltheores:sapphire` | [ATO - All the Ores](../entries/ato.md) |
+| Sapphire Block | `alltheores:sapphire_block` | [ATO - All the Ores](../entries/ato.md) |
+| Sapphire Dust | `alltheores:sapphire_dust` | [ATO - All the Ores](../entries/ato.md) |
+| Sapphire Ore | `alltheores:sapphire_ore` | [ATO - All the Ores](../entries/ato.md) |
+| Saw Blade | `stevescarts:component_saw_blade` | [StevesCarts2](../entries/creeperhost-presents-steves-carts.md) |
+| Sawdust crushing (3) | `mekanism_tfmg_compat:sawdust_crushing_{logs,planks,sticks}` | [Mekanism The Factory Must Grow Compatibility](../entries/mekanism-the-factory-must-grow-compatibility.md) |
+| Scandium | `chemlib:scandium` | [ChemLib](../entries/chemlib.md) |
+| Scandium Block | `chemlib:scandium_metal_block` | [ChemLib](../entries/chemlib.md) |
+| Scandium Dust | `chemlib:scandium_dust` | [ChemLib](../entries/chemlib.md) |
+| Scandium Ingot | `chemlib:scandium_ingot` | [ChemLib](../entries/chemlib.md) |
+| Scandium Nugget | `chemlib:scandium_nugget` | [ChemLib](../entries/chemlib.md) |
+| Scandium Plate | `chemlib:scandium_plate` | [ChemLib](../entries/chemlib.md) |
+| Scroll Printer | `create_spellbook:scroll_printer` | [Arcane Kinetics](../entries/arcane-kinetics.md) |
+| Scryer's Linkage | `ars_controle:scryers_linkage` | [Ars Controle](../entries/ars-controle.md) |
+| Seaborgium | `chemlib:seaborgium` | [ChemLib](../entries/chemlib.md) |
+| Seared Bricks | `hephaestus:seared_bricks` | [Hephaestus Forge](../entries/hephaestus-forge.md) |
+| Seared Brick Slab | `hephaestus:seared_bricks_slab` | [Hephaestus Forge](../entries/hephaestus-forge.md) |
+| Seared Brick Stairs | `hephaestus:seared_bricks_stairs` | [Hephaestus Forge](../entries/hephaestus-forge.md) |
+| Seared Brick Wall | `hephaestus:seared_bricks_wall` | [Hephaestus Forge](../entries/hephaestus-forge.md) |
+| Seared Casting Basin | `hephaestus:seared_basin` | [Hephaestus Forge](../entries/hephaestus-forge.md) |
+| Seared Casting Table | `hephaestus:seared_table` | [Hephaestus Forge](../entries/hephaestus-forge.md) |
+| Seared Chute | `hephaestus:seared_chute` | [Hephaestus Forge](../entries/hephaestus-forge.md) |
+| Seared Cobblestone | `hephaestus:seared_cobble` | [Hephaestus Forge](../entries/hephaestus-forge.md) |
+| Seared Cobblestone Slab | `hephaestus:seared_cobble_slab` | [Hephaestus Forge](../entries/hephaestus-forge.md) |
+| Seared Cobblestone Stairs | `hephaestus:seared_cobble_stairs` | [Hephaestus Forge](../entries/hephaestus-forge.md) |
+| Seared Cobblestone Wall | `hephaestus:seared_cobble_wall` | [Hephaestus Forge](../entries/hephaestus-forge.md) |
+| Seared Creeper | `hephaestus:seared_creeper` | [Hephaestus Forge](../entries/hephaestus-forge.md) |
+| Seared Creeper Slab | `hephaestus:seared_creeper_slab` | [Hephaestus Forge](../entries/hephaestus-forge.md) |
+| Seared Creeper Stairs | `hephaestus:seared_creeper_stairs` | [Hephaestus Forge](../entries/hephaestus-forge.md) |
+| Seared Creeper Wall | `hephaestus:seared_creeper_wall` | [Hephaestus Forge](../entries/hephaestus-forge.md) |
+| Seared Drain | `hephaestus:seared_drain` | [Hephaestus Forge](../entries/hephaestus-forge.md) |
+| Seared Faucet | `hephaestus:seared_faucet` | [Hephaestus Forge](../entries/hephaestus-forge.md) |
+| Seared Fuel Tank | `hephaestus:seared_fuel_tank` | [Hephaestus Forge](../entries/hephaestus-forge.md) |
+| Seared Glass | `hephaestus:seared_glass` | [Hephaestus Forge](../entries/hephaestus-forge.md) |
+| Seared Ingot Tank | `hephaestus:seared_ingot_tank` | [Hephaestus Forge](../entries/hephaestus-forge.md) |
+| Seared Ladder | `hephaestus:seared_ladder` | [Hephaestus Forge](../entries/hephaestus-forge.md) |
+| Seared Lamp | `hephaestus:seared_lamp` | [Hephaestus Forge](../entries/hephaestus-forge.md) |
+| Seared Melter | `hephaestus:seared_melter` | [Hephaestus Forge](../entries/hephaestus-forge.md) |
+| Seared Paver | `hephaestus:seared_paver` | [Hephaestus Forge](../entries/hephaestus-forge.md) |
+| Seared Paver Slab | `hephaestus:seared_paver_slab` | [Hephaestus Forge](../entries/hephaestus-forge.md) |
+| Seared Paver Stairs | `hephaestus:seared_paver_stairs` | [Hephaestus Forge](../entries/hephaestus-forge.md) |
+| Seared Paver Wall | `hephaestus:seared_paver_wall` | [Hephaestus Forge](../entries/hephaestus-forge.md) |
+| Seared Road | `hephaestus:seared_road` | [Hephaestus Forge](../entries/hephaestus-forge.md) |
+| Seared Road Slab | `hephaestus:seared_road_slab` | [Hephaestus Forge](../entries/hephaestus-forge.md) |
+| Seared Road Stairs | `hephaestus:seared_road_stairs` | [Hephaestus Forge](../entries/hephaestus-forge.md) |
+| Seared Road Wall | `hephaestus:seared_road_wall` | [Hephaestus Forge](../entries/hephaestus-forge.md) |
+| Seared Stone | `hephaestus:seared_stone` | [Hephaestus Forge](../entries/hephaestus-forge.md) |
+| Seared Stone Slab | `hephaestus:seared_stone_slab` | [Hephaestus Forge](../entries/hephaestus-forge.md) |
+| Seared Stone Stairs | `hephaestus:seared_stone_stairs` | [Hephaestus Forge](../entries/hephaestus-forge.md) |
+| Seared Stone Wall | `hephaestus:seared_stone_wall` | [Hephaestus Forge](../entries/hephaestus-forge.md) |
+| Seared Tiles | `hephaestus:seared_tile` | [Hephaestus Forge](../entries/hephaestus-forge.md) |
+| Seared Tile Slab | `hephaestus:seared_tile_slab` | [Hephaestus Forge](../entries/hephaestus-forge.md) |
+| Seared Tile Stairs | `hephaestus:seared_tile_stairs` | [Hephaestus Forge](../entries/hephaestus-forge.md) |
+| Seared Tile Wall | `hephaestus:seared_tile_wall` | [Hephaestus Forge](../entries/hephaestus-forge.md) |
+| Seastone & murals | `cataclysm:{azure_seastone,azure_seastone_*,chiseled_azure_seastone,chiseled_azure_seastone_*,polished_azure_seastone,polished_azure_seastone_*,curved_azure_seastone_*}` | [L_Ender's Cataclysm](../entries/lendercataclysm.md) |
+| Seat | `stevescarts:module_seat` | [StevesCarts2](../entries/creeperhost-presents-steves-carts.md) |
+| Security Override Card | `modularrouters:override_card` | [Modular Routers](../entries/modular-routers.md) |
+| Security Upgrade | `modularrouters:security_upgrade` | [Modular Routers](../entries/modular-routers.md) |
+| Seed Oil | `createaddition:seed_oil` | [Create Crafts & Additions](../entries/createaddition.md) |
+| Selenium | `chemlib:selenium` | [ChemLib](../entries/chemlib.md) |
+| Selenium Dust | `chemlib:selenium_dust` | [ChemLib](../entries/chemlib.md) |
+| Sender Module Mk1 | `modularrouters:sender_module_1` | [Modular Routers](../entries/modular-routers.md) |
+| Sender Module Mk2 | `modularrouters:sender_module_2` | [Modular Routers](../entries/modular-routers.md) |
+| Sender Module Mk3 | `modularrouters:sender_module_3` | [Modular Routers](../entries/modular-routers.md) |
+| Sequenced Pulse Generator | `create_connected:sequenced_pulse_generator` | [Create: Connected](../entries/create-connected.md) |
 | Service fluids | `modern_industrialization:{lubricant,cryofluid,molten_redstone,soldering_alloy}` | [Modern Industrialization](../entries/modern-industrialization.md) |
+| Servo Motor | `createaddition:servo_motor` | [Create Crafts & Additions](../entries/createaddition.md) |
 | Shadow Fragment, Shadowed Ingot | `armageddon_mod:{shadow_fragment,shadowed_ingot}` | [Armageddon](../entries/armageddon.md) |
+| Shadow Steel Adjustable Chain Gearshift | `createcasing:shadow_steel_adjustable_chain_gearshift` | [Create Encased](../entries/create-encased.md) |
+| Shadow Steel Automatic Clutch | `createcasing:shadow_steel_automatic_clutch` | [Create Encased](../entries/create-encased.md) |
+| Shadow Steel Chain Conveyor | `createcasing:shadow_steel_chain_conveyor` | [Create Encased](../entries/create-encased.md) |
+| Shadow Steel Clutch | `createcasing:shadow_steel_clutch` | [Create Encased](../entries/create-encased.md) |
+| Shadow Steel Configurable Gearbox | `createcasing:shadow_steel_configurable_gearbox` | [Create Encased](../entries/create-encased.md) |
+| Shadow Steel Deployer | `createcasing:shadow_steel_deployer` | [Create Encased](../entries/create-encased.md) |
+| Shadow Steel Depot | `createcasing:shadow_steel_depot` | [Create Encased](../entries/create-encased.md) |
+| Shadow Steel Encased Acacia Cogwheel | `createcasing:shadow_steel_encased_acacia_cogwheel` | [Create Encased](../entries/create-encased.md) |
+| Shadow Steel Encased Acacia Large Cogwheel | `createcasing:shadow_steel_encased_acacia_large_cogwheel` | [Create Encased](../entries/create-encased.md) |
+| Shadow Steel Encased Acacia Shaft | `createcasing:shadow_steel_encased_acacia_shaft` | [Create Encased](../entries/create-encased.md) |
+| Shadow Steel Encased Andesite Cogwheel | `createcasing:shadow_steel_encased_andesite_cogwheel` | [Create Encased](../entries/create-encased.md) |
+| Shadow Steel Encased Andesite Fluid Pipe | `createcasing:shadow_steel_encased_andesite_fluid_pipe` | [Create Encased](../entries/create-encased.md) |
+| Shadow Steel Encased Andesite Large Cogwheel | `createcasing:shadow_steel_encased_andesite_large_cogwheel` | [Create Encased](../entries/create-encased.md) |
+| Shadow Steel Encased Bamboo Cogwheel | `createcasing:shadow_steel_encased_bamboo_cogwheel` | [Create Encased](../entries/create-encased.md) |
+| Shadow Steel Encased Bamboo Large Cogwheel | `createcasing:shadow_steel_encased_bamboo_large_cogwheel` | [Create Encased](../entries/create-encased.md) |
+| Shadow Steel Encased Bamboo Shaft | `createcasing:shadow_steel_encased_bamboo_shaft` | [Create Encased](../entries/create-encased.md) |
+| Shadow Steel Encased Birch Cogwheel | `createcasing:shadow_steel_encased_birch_cogwheel` | [Create Encased](../entries/create-encased.md) |
+| Shadow Steel Encased Birch Large Cogwheel | `createcasing:shadow_steel_encased_birch_large_cogwheel` | [Create Encased](../entries/create-encased.md) |
+| Shadow Steel Encased Birch Shaft | `createcasing:shadow_steel_encased_birch_shaft` | [Create Encased](../entries/create-encased.md) |
+| Shadow Steel Encased Brass Cogwheel | `createcasing:shadow_steel_encased_brass_cogwheel` | [Create Encased](../entries/create-encased.md) |
+| Shadow Steel Encased Brass Fluid Pipe | `createcasing:shadow_steel_encased_brass_fluid_pipe` | [Create Encased](../entries/create-encased.md) |
+| Shadow Steel Encased Brass Large Cogwheel | `createcasing:shadow_steel_encased_brass_large_cogwheel` | [Create Encased](../entries/create-encased.md) |
+| Shadow Steel Encased Brass Shaft | `createcasing:shadow_steel_encased_brass_shaft` | [Create Encased](../entries/create-encased.md) |
+| Shadow Steel Encased Chain Drive | `createcasing:shadow_steel_encased_chain_drive` | [Create Encased](../entries/create-encased.md) |
+| Shadow Steel Encased Cherry Cogwheel | `createcasing:shadow_steel_encased_cherry_cogwheel` | [Create Encased](../entries/create-encased.md) |
+| Shadow Steel Encased Cherry Large Cogwheel | `createcasing:shadow_steel_encased_cherry_large_cogwheel` | [Create Encased](../entries/create-encased.md) |
+| Shadow Steel Encased Cherry Shaft | `createcasing:shadow_steel_encased_cherry_shaft` | [Create Encased](../entries/create-encased.md) |
+| Shadow Steel Encased Cogwheel | `createcasing:shadow_steel_encased_cogwheel` | [Create Encased](../entries/create-encased.md) |
+| Shadow Steel Encased Copper Cogwheel | `createcasing:shadow_steel_encased_copper_cogwheel` | [Create Encased](../entries/create-encased.md) |
+| Shadow Steel Encased Copper Large Cogwheel | `createcasing:shadow_steel_encased_copper_large_cogwheel` | [Create Encased](../entries/create-encased.md) |
+| Shadow Steel Encased Copper Shaft | `createcasing:shadow_steel_encased_copper_shaft` | [Create Encased](../entries/create-encased.md) |
+| Shadow Steel Encased Crimson Cogwheel | `createcasing:shadow_steel_encased_crimson_cogwheel` | [Create Encased](../entries/create-encased.md) |
+| Shadow Steel Encased Crimson Large Cogwheel | `createcasing:shadow_steel_encased_crimson_large_cogwheel` | [Create Encased](../entries/create-encased.md) |
+| Shadow Steel Encased Crimson Shaft | `createcasing:shadow_steel_encased_crimson_shaft` | [Create Encased](../entries/create-encased.md) |
+| Shadow Steel Encased Dark Oak Cogwheel | `createcasing:shadow_steel_encased_dark_oak_cogwheel` | [Create Encased](../entries/create-encased.md) |
+| Shadow Steel Encased Dark Oak Large Cogwheel | `createcasing:shadow_steel_encased_dark_oak_large_cogwheel` | [Create Encased](../entries/create-encased.md) |
+| Shadow Steel Encased Dark Oak Shaft | `createcasing:shadow_steel_encased_dark_oak_shaft` | [Create Encased](../entries/create-encased.md) |
+| Shadow Steel Encased Fan | `createcasing:shadow_steel_encased_fan` | [Create Encased](../entries/create-encased.md) |
+| Shadow Steel Encased Fluid Pipe | `createcasing:shadow_steel_encased_fluid_pipe` | [Create Encased](../entries/create-encased.md) |
+| Shadow Steel Encased Glass Shaft | `createcasing:shadow_steel_encased_glass_shaft` | [Create Encased](../entries/create-encased.md) |
+| Shadow Steel Encased Jungle Cogwheel | `createcasing:shadow_steel_encased_jungle_cogwheel` | [Create Encased](../entries/create-encased.md) |
+| Shadow Steel Encased Jungle Large Cogwheel | `createcasing:shadow_steel_encased_jungle_large_cogwheel` | [Create Encased](../entries/create-encased.md) |
+| Shadow Steel Encased Jungle Shaft | `createcasing:shadow_steel_encased_jungle_shaft` | [Create Encased](../entries/create-encased.md) |
+| Shadow Steel Encased Large Cogwheel | `createcasing:shadow_steel_encased_large_cogwheel` | [Create Encased](../entries/create-encased.md) |
+| Shadow Steel Encased Mangrove Cogwheel | `createcasing:shadow_steel_encased_mangrove_cogwheel` | [Create Encased](../entries/create-encased.md) |
+| Shadow Steel Encased Mangrove Large Cogwheel | `createcasing:shadow_steel_encased_mangrove_large_cogwheel` | [Create Encased](../entries/create-encased.md) |
+| Shadow Steel Encased Mangrove Shaft | `createcasing:shadow_steel_encased_mangrove_shaft` | [Create Encased](../entries/create-encased.md) |
+| Shadow Steel Encased MLDEG Shaft | `createcasing:shadow_steel_encased_mldeg_shaft` | [Create Encased](../entries/create-encased.md) |
+| Shadow Steel Encased Oak Cogwheel | `createcasing:shadow_steel_encased_oak_cogwheel` | [Create Encased](../entries/create-encased.md) |
+| Shadow Steel Encased Oak Large Cogwheel | `createcasing:shadow_steel_encased_oak_large_cogwheel` | [Create Encased](../entries/create-encased.md) |
+| Shadow Steel Encased Oak Shaft | `createcasing:shadow_steel_encased_oak_shaft` | [Create Encased](../entries/create-encased.md) |
+| Shadow Steel Encased Shaft | `createcasing:shadow_steel_encased_shaft` | [Create Encased](../entries/create-encased.md) |
+| Shadow Steel Encased Spruce Shaft | `createcasing:shadow_steel_encased_spruce_shaft` | [Create Encased](../entries/create-encased.md) |
+| Shadow Steel Encased Warped Cogwheel | `createcasing:shadow_steel_encased_warped_cogwheel` | [Create Encased](../entries/create-encased.md) |
+| Shadow Steel Encased Warped Large Cogwheel | `createcasing:shadow_steel_encased_warped_large_cogwheel` | [Create Encased](../entries/create-encased.md) |
+| Shadow Steel Encased Warped Shaft | `createcasing:shadow_steel_encased_warped_shaft` | [Create Encased](../entries/create-encased.md) |
+| Shadow Steel Encased Zinc Cogwheel | `createcasing:shadow_steel_encased_zinc_cogwheel` | [Create Encased](../entries/create-encased.md) |
+| Shadow Steel Encased Zinc Fluid Pipe | `createcasing:shadow_steel_encased_zinc_fluid_pipe` | [Create Encased](../entries/create-encased.md) |
+| Shadow Steel Encased Zinc Large Cogwheel | `createcasing:shadow_steel_encased_zinc_large_cogwheel` | [Create Encased](../entries/create-encased.md) |
+| Shadow Steel Encased Zinc Shaft | `createcasing:shadow_steel_encased_zinc_shaft` | [Create Encased](../entries/create-encased.md) |
+| Shadow Steel Gearbox | `createcasing:shadow_steel_gearbox` | [Create Encased](../entries/create-encased.md) |
+| Shadow Steel Gearshift | `createcasing:shadow_steel_gearshift` | [Create Encased](../entries/create-encased.md) |
+| Shadow Steel Mechanical Drill | `createcasing:shadow_steel_mechanical_drill` | [Create Encased](../entries/create-encased.md) |
+| Shadow Steel Mechanical Harvester | `createcasing:shadow_steel_mechanical_harvester` | [Create Encased](../entries/create-encased.md) |
+| Shadow Steel Mechanical Plough | `createcasing:shadow_steel_mechanical_plough` | [Create Encased](../entries/create-encased.md) |
+| Shadow Steel Mechanical Roller | `createcasing:shadow_steel_mechanical_roller` | [Create Encased](../entries/create-encased.md) |
+| Shadow Steel Mechanical Saw | `createcasing:shadow_steel_mechanical_saw` | [Create Encased](../entries/create-encased.md) |
+| Shadow Steel Mixer | `createcasing:shadow_steel_mixer` | [Create Encased](../entries/create-encased.md) |
+| Shadow Steel Portable Storage Interface | `createcasing:shadow_steel_portable_storage_interface` | [Create Encased](../entries/create-encased.md) |
+| Shadow Steel Press | `createcasing:shadow_steel_press` | [Create Encased](../entries/create-encased.md) |
+| Shadow Steel Sheet | `createcasing:shadow_steel_sheet` | [Create Encased](../entries/create-encased.md) |
+| Shear Pin | `create_connected:shear_pin` | [Create: Connected](../entries/create-connected.md) |
+| Sheet Metal Panel | `createdieselgenerators:sheet_metal_panel` | [Create: Diesel Generators](../entries/create-diesel-generators.md) |
+| Shimmer | `create_shimmer:shimmer` | [Create: Shimmer](../entries/create-shimmer.md) |
+| Shimmer Axe | `create_shimmer:shimmer_axe` | [Create: Shimmer](../entries/create-shimmer.md) |
+| Shimmer Bucket | `create_shimmer:shimmer_bucket` | [Create: Shimmer](../entries/create-shimmer.md) |
+| Shimmer Crystal | `create_shimmer:shimmer_crystal` | [Create: Shimmer](../entries/create-shimmer.md) |
+| Shimmer Nugget | `create_shimmer:shimmer_nugget` | [Create: Shimmer](../entries/create-shimmer.md) |
+| Shimmer Package | `create_shimmer:shimmer_package` | [Create: Shimmer](../entries/create-shimmer.md) |
+| Shimmer Pickaxe | `create_shimmer:shimmer_pickaxe` | [Create: Shimmer](../entries/create-shimmer.md) |
+| Shimmer Reagent | `create_shimmer:shimmer_reagent` | [Create: Shimmer](../entries/create-shimmer.md) |
+| Shimmer Shovel | `create_shimmer:shimmer_shovel` | [Create: Shimmer](../entries/create-shimmer.md) |
+| Shimmer Sword | `create_shimmer:shimmer_sword` | [Create: Shimmer](../entries/create-shimmer.md) |
+| shining | `mekanism_extras:shining` | [Mekanism Extras](../entries/mekanism-extras.md) |
+| Shining Alloy | `mekanism_extras:alloy_shining` | [Mekanism Extras](../entries/mekanism-extras.md) |
+| Shocked | `createaddition:shocking` | [Create Crafts & Additions](../entries/createaddition.md) |
+| Shooter | `stevescarts:module_shooter` | [StevesCarts2](../entries/creeperhost-presents-steves-carts.md) |
+| Shooting Station | `stevescarts:component_shooting_station` | [StevesCarts2](../entries/creeperhost-presents-steves-carts.md) |
+| Shovel Head | `hephaestus_tools:adze_head` | [Hephaestus Tools](../entries/hephaestus-tools.md) |
+| Shovel Head Cast | `hephaestus_tools:adze_head_cast` | [Hephaestus Tools](../entries/hephaestus-tools.md) |
+| Shrinking Station | `familiarslib:shrinking_station` | [FamiliarsLib](../entries/familiarslib.md) |
+| Shulker Box | `sophisticatedstorage:shulker_box` | [Sophisticated Storage](../entries/sophisticated-storage.md) |
+| Side Chests | `stevescarts:module_side_chests` | [StevesCarts2](../entries/creeperhost-presents-steves-carts.md) |
+| Side Tanks | `stevescarts:module_side_tanks` | [StevesCarts2](../entries/creeperhost-presents-steves-carts.md) |
+| Signalum Block | `alltheores:signalum_block` | [ATO - All the Ores](../entries/ato.md) |
+| Signalum Dust | `alltheores:signalum_dust` | [ATO - All the Ores](../entries/ato.md) |
+| Signalum Gear | `alltheores:signalum_gear` | [ATO - All the Ores](../entries/ato.md) |
+| Signalum Ingot | `alltheores:signalum_ingot` | [ATO - All the Ores](../entries/ato.md) |
+| Signalum Nugget | `alltheores:signalum_nugget` | [ATO - All the Ores](../entries/ato.md) |
+| Signalum Plate | `alltheores:signalum_plate` | [ATO - All the Ores](../entries/ato.md) |
+| Signalum Rod | `alltheores:signalum_rod` | [ATO - All the Ores](../entries/ato.md) |
+| Silicon | `chemlib:silicon` | [ChemLib](../entries/chemlib.md) |
+| Silicon | `mekanism_utilities:silicon` | [Mekanism:Utilities](../entries/mekanism-utilities.md) |
+| Silicon Clump | `mekanism_utilities:silicon_clump` | [Mekanism:Utilities](../entries/mekanism-utilities.md) |
+| Silicon Crystal | `mekanism_utilities:silicon_crystal` | [Mekanism:Utilities](../entries/mekanism-utilities.md) |
+| Silicon Dioxide | `chemlib:silicon_dioxide` | [ChemLib](../entries/chemlib.md) |
+| Silicon Dust | `chemlib:silicon_dust` | [ChemLib](../entries/chemlib.md) |
+| Silicon Dust | `mekanism_utilities:silicon_dust` | [Mekanism:Utilities](../entries/mekanism-utilities.md) |
+| Silicon Shard | `mekanism_utilities:silicon_shard` | [Mekanism:Utilities](../entries/mekanism-utilities.md) |
+| Silver | `chemlib:silver` | [ChemLib](../entries/chemlib.md) |
+| Silver Block | `chemlib:silver_metal_block` | [ChemLib](../entries/chemlib.md) |
+| Silver Block | `alltheores:silver_block` | [ATO - All the Ores](../entries/ato.md) |
+| Silver Clump | `alltheores:silver_clump` | [ATO - All the Ores](../entries/ato.md) |
+| Silver Crystal | `alltheores:silver_crystal` | [ATO - All the Ores](../entries/ato.md) |
+| Silver Dust | `chemlib:silver_dust` | [ChemLib](../entries/chemlib.md) |
+| Silver Dust | `alltheores:silver_dust` | [ATO - All the Ores](../entries/ato.md) |
+| Silver Gear | `alltheores:silver_gear` | [ATO - All the Ores](../entries/ato.md) |
+| Silver Ingot | `alltheores:silver_ingot` | [ATO - All the Ores](../entries/ato.md) |
+| Silver Ingot | `chemlib:silver_ingot` | [ChemLib](../entries/chemlib.md) |
+| Silver Nugget | `chemlib:silver_nugget` | [ChemLib](../entries/chemlib.md) |
+| Silver Nugget | `alltheores:silver_nugget` | [ATO - All the Ores](../entries/ato.md) |
+| Silver Ore | `alltheores:silver_ore` | [ATO - All the Ores](../entries/ato.md) |
+| Silver Plate | `alltheores:silver_plate` | [ATO - All the Ores](../entries/ato.md) |
+| Silver Plate | `chemlib:silver_plate` | [ChemLib](../entries/chemlib.md) |
+| Silver Rod | `alltheores:silver_rod` | [ATO - All the Ores](../entries/ato.md) |
+| Silver Shard | `alltheores:silver_shard` | [ATO - All the Ores](../entries/ato.md) |
+| Simple Compacting Drawer | `functionalstorage:simple_compacting_drawer` | [Functional Storage](../entries/functional-storage.md) |
+| Simple PCB | `stevescarts:component_simple_pcb` | [StevesCarts2](../entries/creeperhost-presents-steves-carts.md) |
+| Singularity Block | `create_spellbook:singularity_block` | [Arcane Kinetics](../entries/arcane-kinetics.md) |
+| Singularity Cell | `grimstorage:singularity_cell` | [Grim Storage Industries](../entries/grim-storage-industries.md) |
+| Singularity Core | `grimstorage:singularity_core` | [Grim Storage Industries](../entries/grim-storage-industries.md) |
+| Singularity QIO Drive | `mekanism_extras:qio_drive_singularity` | [Mekanism Extras](../entries/mekanism-extras.md) |
+| Singularity Tank | `mob_grinding_utils:tank` | [Mob Grinding Utils](../entries/mob-grinding-utils.md) |
+| Singularity Terminal | `grimstorage:singularity_terminal` | [Grim Storage Industries](../entries/grim-storage-industries.md) |
+| Siren Shrine | `ars_elemental:mermaid_rock` | [Ars Elemental](../entries/ars-elemental.md) |
+| Skyris Crafting Table | `visualworkbench:biomeswevegone/skyris_crafting_table` | [Visual Workbench](../entries/visual-workbench.md) |
+| Sleeping Bag | `sophisticatedbackpacks:sleeping_bag` | [Sophisticated Backpacks](../entries/sophisticated-backpacks.md) |
+| Sleeping Bag Preview | `sophisticatedbackpacks:sleeping_bag_preview` | [Sophisticated Backpacks](../entries/sophisticated-backpacks.md) |
+| Sleeping Upgrade | `sophisticatedbackpacks:sleeping_upgrade` | [Sophisticated Backpacks](../entries/sophisticated-backpacks.md) |
+| Slipstream Current Elevator | `ars_elemental:air_upstream` | [Ars Elemental](../entries/ars-elemental.md) |
+| Slot Filter | `logisticsnetworks:slot_filter` | [Logistics Networks](../entries/logistics-network.md) |
 | Small and large heat exchangers | `modern_industrialization:{small,large}_heat_exchanger` | [Modern Industrialization](../entries/modern-industrialization.md) |
+| Small Blade Cast | `hephaestus_tools:small_blade_cast` | [Hephaestus Tools](../entries/hephaestus-tools.md) |
+| Small Bullet Core | `tacz_c:bullet_core` | [Timeless and Classics Zero: Creatified](../entries/create-timeless-and-classics-zero-tacz-port.md) |
+| Small Cartridge Bullet | `tacz_c:bullet` | [Timeless and Classics Zero: Creatified](../entries/create-timeless-and-classics-zero-tacz-port.md) |
+| Small Connector | `createaddition:connector` | [Create Crafts & Additions](../entries/createaddition.md) |
+| Small Connector With Light | `createaddition:small_light_connector` | [Create Crafts & Additions](../entries/createaddition.md) |
+| Small Digital Assembler | `mekanism_utilities:small_digital_assembler` | [Mekanism:Utilities](../entries/mekanism-utilities.md) |
+| Small Digital Reaction Chamber | `mekanism_utilities:small_digital_reaction_chamber` | [Mekanism:Utilities](../entries/mekanism-utilities.md) |
+| Small Seared Bricks | `hephaestus:seared_small_bricks` | [Hephaestus Forge](../entries/hephaestus-forge.md) |
+| Small Seared Brick Slab | `hephaestus:seared_small_bricks_slab` | [Hephaestus Forge](../entries/hephaestus-forge.md) |
+| Small Seared Brick Stairs | `hephaestus:seared_small_bricks_stairs` | [Hephaestus Forge](../entries/hephaestus-forge.md) |
+| Small Seared Brick Wall | `hephaestus:seared_small_bricks_wall` | [Hephaestus Forge](../entries/hephaestus-forge.md) |
+| Smart Arcane Pipe | `create_wizardry:smart_arcane_pipe` | [Create: Wizardry](../entries/create-wizardry.md) |
+| Smart Filter | `ftbfiltersystem:smart_filter` | [FTB Filter System](../entries/ftb-filter-system.md) |
+| Smart Wrench | `rftoolsbase:smartwrench` | [RFTools Base](../entries/rftools-base.md) |
+| Smart Wrench (Select) | `rftoolsbase:smartwrench_select` | [RFTools Base](../entries/rftools-base.md) |
+| Smelter | `stevescarts:module_smelter` | [StevesCarts2](../entries/creeperhost-presents-steves-carts.md) |
+| Smeltery Controller | `hephaestus:smeltery_controller` | [Hephaestus Forge](../entries/hephaestus-forge.md) |
+| Smelting Upgrade | `sophisticatedstorage:smelting_upgrade` | [Sophisticated Storage](../entries/sophisticated-storage.md) |
+| Smelting Upgrade | `sophisticatedbackpacks:smelting_upgrade` | [Sophisticated Backpacks](../entries/sophisticated-backpacks.md) |
+| Smithing Table | `visualworkbench:minecraft/smithing_table` | [Visual Workbench](../entries/visual-workbench.md) |
+| Smithing Template | `create_shimmer:uncrafter_template` | [Create: Shimmer](../entries/create-shimmer.md) |
+| Smithing Template | `create_dragons_plus:blaze_upgrade_smithing_template` | [Create: Dragons Plus](../entries/create-dragons-plus.md) |
+| Smithing Upgrade | `sophisticatedbackpacks:smithing_upgrade` | [Sophisticated Backpacks](../entries/sophisticated-backpacks.md) |
+| Smoking Upgrade | `sophisticatedstorage:smoking_upgrade` | [Sophisticated Storage](../entries/sophisticated-storage.md) |
+| Smoking Upgrade | `sophisticatedbackpacks:smoking_upgrade` | [Sophisticated Backpacks](../entries/sophisticated-backpacks.md) |
+| Snow Camouflage | `militarybackpack:snow_camouflage` | [Sophisticated Tactical Backpacks](../entries/sophisticated-tactical-backpacks.md) |
+| Snow Silver | `twilight_spellbooks:snow_silver` | [Spellbooks Of Twilight: Iron's Spells x The Twilight Forest Addon](../entries/spellbooks-of-twilight-irons-spells-x-the-twilight.md) |
+| Sock | `stevescarts:component_sock` | [StevesCarts2](../entries/creeperhost-presents-steves-carts.md) |
+| Sodium | `chemlib:sodium` | [ChemLib](../entries/chemlib.md) |
+| Sodium Bisulfate | `chemlib:sodium_bisulfate` | [ChemLib](../entries/chemlib.md) |
+| Sodium Bisulfate Dust | `chemlib:sodium_bisulfate_dust` | [ChemLib](../entries/chemlib.md) |
+| Sodium Block | `chemlib:sodium_metal_block` | [ChemLib](../entries/chemlib.md) |
+| Sodium Carbonate | `chemlib:sodium_carbonate` | [ChemLib](../entries/chemlib.md) |
+| Sodium Carbonate Dust | `chemlib:sodium_carbonate_dust` | [ChemLib](../entries/chemlib.md) |
+| Sodium Chloride | `chemlib:sodium_chloride` | [ChemLib](../entries/chemlib.md) |
+| Sodium Chloride Dust | `chemlib:sodium_chloride_dust` | [ChemLib](../entries/chemlib.md) |
+| Sodium Dust | `chemlib:sodium_dust` | [ChemLib](../entries/chemlib.md) |
+| Sodium Hydroxide | `chemlib:sodium_hydroxide` | [ChemLib](../entries/chemlib.md) |
+| Sodium Hydroxide Dust | `chemlib:sodium_hydroxide_dust` | [ChemLib](../entries/chemlib.md) |
+| Sodium Ingot | `chemlib:sodium_ingot` | [ChemLib](../entries/chemlib.md) |
+| Sodium Nitrate | `chemlib:sodium_nitrate` | [ChemLib](../entries/chemlib.md) |
+| Sodium Nitrate Dust | `chemlib:sodium_nitrate_dust` | [ChemLib](../entries/chemlib.md) |
+| Sodium Nugget | `chemlib:sodium_nugget` | [ChemLib](../entries/chemlib.md) |
+| Sodium Oxide | `chemlib:sodium_oxide` | [ChemLib](../entries/chemlib.md) |
+| Sodium Oxide Dust | `chemlib:sodium_oxide_dust` | [ChemLib](../entries/chemlib.md) |
+| Sodium Plate | `chemlib:sodium_plate` | [ChemLib](../entries/chemlib.md) |
+| Sodium Sulfate | `chemlib:sodium_sulfate` | [ChemLib](../entries/chemlib.md) |
+| Sodium Sulfate Dust | `chemlib:sodium_sulfate_dust` | [ChemLib](../entries/chemlib.md) |
+| Solar Engine | `stevescarts:module_solar_engine` | [StevesCarts2](../entries/creeperhost-presents-steves-carts.md) |
+| Solar Heat Generator | `mekmm:solar_heat_generator` | [Mekanism:More Machine](../entries/mekanism-more-machine.md) |
+| Solar Panel | `stevescarts:component_solar_panel_component` | [StevesCarts2](../entries/creeperhost-presents-steves-carts.md) |
+| Solid Dimensional Core | `dimstorage:solid_dim_core` | [DimStorage](../entries/dimstorage.md) |
+| Soul Assembler | `grimstorage:soul_assembler` | [Grim Storage Industries](../entries/grim-storage-industries.md) |
+| Soul Brazier | `ars_elemental:soul_brazier` | [Ars Elemental](../entries/ars-elemental.md) |
+| Soul Cable | `grimstorage:soul_cable` | [Grim Storage Industries](../entries/grim-storage-industries.md) |
+| Soul Drive | `grimstorage:soul_drive` | [Grim Storage Industries](../entries/grim-storage-industries.md) |
+| Soul Forge | `grimsoul:soul_forge` | [Grim Soul Industries](../entries/grim-soul-industries.md) |
+| Soul Forge Casing | `grimsoul:soul_forge_casing` | [Grim Soul Industries](../entries/grim-soul-industries.md) |
+| Soulforged Pipe Upgrade | `grimpipes:soulforged_upgrade` | [Grim Pipe Industries](../entries/grim-pipe-industries.md) |
+| Soul Infuser | `grimstorage:soul_infuser` | [Grim Storage Industries](../entries/grim-storage-industries.md) |
+| Soulite Dust | `grimstorage:soulite_dust` | [Grim Storage Industries](../entries/grim-storage-industries.md) |
+| Soulite Glass | `grimstorage:soulite_glass` | [Grim Storage Industries](../entries/grim-storage-industries.md) |
+| Soulite Ingot | `grimstorage:soulite_ingot` | [Grim Storage Industries](../entries/grim-storage-industries.md) |
+| Soulite Nugget | `grimstorage:soulite_nugget` | [Grim Storage Industries](../entries/grim-storage-industries.md) |
+| Soulite Ore | `grimstorage:soulite_ore` | [Grim Storage Industries](../entries/grim-storage-industries.md) |
+| Soul Link | `grimpipes:soul_link` | [Grim Pipe Industries](../entries/grim-pipe-industries.md) |
+| Soul Magelight Lantern | `ars_additions:soul_magelight_lantern` | [Ars Additions](../entries/ars-additions.md) |
+| Soul Sand Soulite Ore | `grimstorage:soul_sand_soulite_ore` | [Grim Storage Industries](../entries/grim-storage-industries.md) |
+| Soul Terminal | `grimstorage:soul_terminal` | [Grim Storage Industries](../entries/grim-storage-industries.md) |
+| Soul Tether | `grimstorage:soul_tether` | [Grim Storage Industries](../entries/grim-storage-industries.md) |
+| Soul Wrench | `grimstorage:soul_wrench` | [Grim Storage Industries](../entries/grim-storage-industries.md) |
+| Sourcebound Copper Alloy | `ars_arcane_matrix:sourcebound_copper_alloy` | [Ars Arcane Matrix](../entries/ars-arcane-matrix.md) |
+| Sourcebound Copper Alloy Dust | `ars_arcane_matrix:sourcebound_copper_alloy_dust` | [Ars Arcane Matrix](../entries/ars-arcane-matrix.md) |
+| Source Spawner | `ars_additions:source_spawner` | [Ars Additions](../entries/ars-additions.md) |
+| Sourcestone Button | `ars_additions:sourcestone_button` | [Ars Additions](../entries/ars-additions.md) |
+| Sourcestone Chain | `ars_additions:sourcestone_chain` | [Ars Additions](../entries/ars-additions.md) |
+| Sourcestone Door | `ars_additions:sourcestone_door` | [Ars Additions](../entries/ars-additions.md) |
+| Source Stone Furnace | `ars_arcane_matrix:source_stone_furnace` | [Ars Arcane Matrix](../entries/ars-arcane-matrix.md) |
+| Source Stone Generator | `ars_arcane_matrix:source_stone_generator` | [Ars Arcane Matrix](../entries/ars-arcane-matrix.md) |
+| Sourcestone Lantern | `ars_additions:sourcestone_lantern` | [Ars Additions](../entries/ars-additions.md) |
+| Sourcestone Magelight Lantern | `ars_additions:sourcestone_magelight_lantern` | [Ars Additions](../entries/ars-additions.md) |
+| Sourcestone Trapdoor | `ars_additions:sourcestone_trapdoor` | [Ars Additions](../entries/ars-additions.md) |
+| Sourcestone Wall | `ars_additions:sourcestone_wall` | [Ars Additions](../entries/ars-additions.md) |
+| Source Storage Upgrade | `arssophisticatedcompat:source_storage_upgrade` | [Sophisticated Backpacks: Ars Compat](../entries/sophisticated-backpacks-ars-compat-sophisticated.md) |
+| Source Storage Upgrade | `arssophisticatedstoragecompat:source_storage_upgrade` | [Sophisticated Storage: Ars Compat](../entries/sophisticated-storage-ars-compat-sophisticated.md) |
+| Source Vines | `ars_elemental:source_vines` | [Ars Elemental](../entries/ars-elemental.md) |
+| Source Vines Plant | `ars_elemental:source_vines_plant` | [Ars Elemental](../entries/ars-elemental.md) |
 | Sour cuts | `modern_industrialization:sulfuric_{light_fuel,heavy_fuel,naphtha}` | [Modern Industrialization](../entries/modern-industrialization.md) |
+| Sparkflower | `ars_elemental:sparkflower` | [Ars Elemental](../entries/ars-elemental.md) |
+| Spawn Structure Block | `compatapi:spawn_structure_block` | [Compat API](../entries/compat-api.md) |
 | Special casings | `modern_industrialization:{heatproof,frostproof,clean_stainless_steel,solid_titanium,plasma_handling_iridium}_machine_casing`, `modern_industrialization:blastproof_casing`, `modern_industrialization:nuclear_casing` | [Modern Industrialization](../entries/modern-industrialization.md) |
+| spectrum | `mekanism_extras:spectrum` | [Mekanism Extras](../entries/mekanism-extras.md) |
+| Spectrum Alloy | `mekanism_extras:alloy_spectrum` | [Mekanism Extras](../entries/mekanism-extras.md) |
+| Speed Handle | `stevescarts:component_speed_handle` | [StevesCarts2](../entries/creeperhost-presents-steves-carts.md) |
+| Speed Tile | `chestwright:speed_tile` | [Chestwright](../entries/chestwright.md) |
+| Speed Upgrade | `modularrouters:speed_upgrade` | [Modular Routers](../entries/modular-routers.md) |
+| Speed Upgrade | `grimstorage:speed_upgrade` | [Grim Storage Industries](../entries/grim-storage-industries.md) |
+| Spell Mirror | `ars_elemental:spell_mirror` | [Ars Elemental](../entries/ars-elemental.md) |
+| Spell Sensor | `create_spellbook:spell_sensor` | [Arcane Kinetics](../entries/arcane-kinetics.md) |
+| Spiky Shell | `create_aquatic_ambitions:spiky_shell` | [Create: Aquatic Ambitions](../entries/create-aquatic-ambitions.md) |
+| Spirit Crafting Table | `visualworkbench:biomeswevegone/spirit_crafting_table` | [Visual Workbench](../entries/visual-workbench.md) |
 | Spirits of Chaos, Dread, Despair | `armageddon_mod:{spiritof_chaos,spiritof_dread,spirit_of_despair}` | [Armageddon](../entries/armageddon.md) |
+| Spore Blossom (ground) | `ars_elemental:spore_blossom_up` | [Ars Elemental](../entries/ars-elemental.md) |
+| Spout | `createenchantablemachinery:enchantable_spout` | [Create: Enchantable Machinery](../entries/create-enchantable-machinery.md) |
+| Spruce Drawer (1x1) | `functionalstorage:spruce_1` | [Functional Storage](../entries/functional-storage.md) |
+| Spruce Drawer (1x2) | `functionalstorage:spruce_2` | [Functional Storage](../entries/functional-storage.md) |
+| Spruce Drawer (2x2) | `functionalstorage:spruce_4` | [Functional Storage](../entries/functional-storage.md) |
+| Spruce Log | `stevescarts:component_spruce_log` | [StevesCarts2](../entries/creeperhost-presents-steves-carts.md) |
+| Spruce Shaft | `createcasing:spruce_shaft` | [Create Encased](../entries/create-encased.md) |
+| Spruce Storage Connector | `sophisticatedstorage:spruce_storage_connector` | [Sophisticated Storage](../entries/sophisticated-storage.md) |
+| Spruce Twig | `stevescarts:component_spruce_twig` | [StevesCarts2](../entries/creeperhost-presents-steves-carts.md) |
+| Square Seared Bricks | `hephaestus:seared_square_bricks` | [Hephaestus Forge](../entries/hephaestus-forge.md) |
+| Square Seared Brick Slab | `hephaestus:seared_square_bricks_slab` | [Hephaestus Forge](../entries/hephaestus-forge.md) |
+| Square Seared Brick Stairs | `hephaestus:seared_square_bricks_stairs` | [Hephaestus Forge](../entries/hephaestus-forge.md) |
+| Square Seared Brick Wall | `hephaestus:seared_square_bricks_wall` | [Hephaestus Forge](../entries/hephaestus-forge.md) |
+| Stabilized Metal | `stevescarts:component_stabilized_metal` | [StevesCarts2](../entries/creeperhost-presents-steves-carts.md) |
+| Stack Augment | `modularrouters:stack_augment` | [Modular Routers](../entries/modular-routers.md) |
+| Stack Downgrade Tier 1 | `sophisticatedbackpacks:stack_downgrade_tier_1` | [Sophisticated Backpacks](../entries/sophisticated-backpacks.md) |
+| Stack Downgrade Tier 1 | `sophisticatedstorage:stack_downgrade_tier_1` | [Sophisticated Storage](../entries/sophisticated-storage.md) |
+| Stack Downgrade Tier 2 | `sophisticatedstorage:stack_downgrade_tier_2` | [Sophisticated Storage](../entries/sophisticated-storage.md) |
+| Stack Downgrade Tier 2 | `sophisticatedbackpacks:stack_downgrade_tier_2` | [Sophisticated Backpacks](../entries/sophisticated-backpacks.md) |
+| Stack Downgrade Tier 3 | `sophisticatedbackpacks:stack_downgrade_tier_3` | [Sophisticated Backpacks](../entries/sophisticated-backpacks.md) |
+| Stack Downgrade Tier 3 | `sophisticatedstorage:stack_downgrade_tier_3` | [Sophisticated Storage](../entries/sophisticated-storage.md) |
+| Stack Upgrade | `mekanism_extras:upgrade_stack` | [Mekanism Extras](../entries/mekanism-extras.md) |
+| Stack Upgrade | `modularrouters:stack_upgrade` | [Modular Routers](../entries/modular-routers.md) |
+| Stack Upgrade Conversion: Starter Tier to Tier 1 | `sophisticatedbackpacks:stack_upgrade_starter_tier_to_tier_1_conversion` | [Sophisticated Backpacks](../entries/sophisticated-backpacks.md) |
+| Stack Upgrade Conversion: Starter Tier to Tier 2 | `sophisticatedbackpacks:stack_upgrade_starter_tier_to_tier_2_conversion` | [Sophisticated Backpacks](../entries/sophisticated-backpacks.md) |
+| Stack Upgrade Conversion: Starter Tier to Tier 3 | `sophisticatedbackpacks:stack_upgrade_starter_tier_to_tier_3_conversion` | [Sophisticated Backpacks](../entries/sophisticated-backpacks.md) |
+| Stack Upgrade Conversion: Starter Tier to Tier 4 | `sophisticatedbackpacks:stack_upgrade_starter_tier_to_tier_4_conversion` | [Sophisticated Backpacks](../entries/sophisticated-backpacks.md) |
+| Stack Upgrade Conversion: Tier 1 Plus to Tier 2 | `sophisticatedstorage:stack_upgrade_tier_1_plus_to_tier_2_conversion` | [Sophisticated Storage](../entries/sophisticated-storage.md) |
+| Stack Upgrade Conversion: Tier 1 Plus to Tier 3 | `sophisticatedstorage:stack_upgrade_tier_1_plus_to_tier_3_conversion` | [Sophisticated Storage](../entries/sophisticated-storage.md) |
+| Stack Upgrade Conversion: Tier 1 Plus to Tier 4 | `sophisticatedstorage:stack_upgrade_tier_1_plus_to_tier_4_conversion` | [Sophisticated Storage](../entries/sophisticated-storage.md) |
+| Stack Upgrade Conversion: Tier 1 Plus to Tier 5 | `sophisticatedstorage:stack_upgrade_tier_1_plus_to_tier_5_conversion` | [Sophisticated Storage](../entries/sophisticated-storage.md) |
+| Stack Upgrade Conversion: Tier 1 to Tier 1 Plus | `sophisticatedstorage:stack_upgrade_tier_1_to_tier_1_plus_conversion` | [Sophisticated Storage](../entries/sophisticated-storage.md) |
+| Stack Upgrade Conversion: Tier 1 to Tier 2 | `sophisticatedstorage:stack_upgrade_tier_1_to_tier_2_conversion` | [Sophisticated Storage](../entries/sophisticated-storage.md) |
+| Stack Upgrade Conversion: Tier 1 to Tier 2 | `sophisticatedbackpacks:stack_upgrade_tier_1_to_tier_2_conversion` | [Sophisticated Backpacks](../entries/sophisticated-backpacks.md) |
+| Stack Upgrade Conversion: Tier 1 to Tier 3 | `sophisticatedstorage:stack_upgrade_tier_1_to_tier_3_conversion` | [Sophisticated Storage](../entries/sophisticated-storage.md) |
+| Stack Upgrade Conversion: Tier 1 to Tier 3 | `sophisticatedbackpacks:stack_upgrade_tier_1_to_tier_3_conversion` | [Sophisticated Backpacks](../entries/sophisticated-backpacks.md) |
+| Stack Upgrade Conversion: Tier 1 to Tier 4 | `sophisticatedstorage:stack_upgrade_tier_1_to_tier_4_conversion` | [Sophisticated Storage](../entries/sophisticated-storage.md) |
+| Stack Upgrade Conversion: Tier 1 to Tier 4 | `sophisticatedbackpacks:stack_upgrade_tier_1_to_tier_4_conversion` | [Sophisticated Backpacks](../entries/sophisticated-backpacks.md) |
+| Stack Upgrade Conversion: Tier 1 to Tier 5 | `sophisticatedstorage:stack_upgrade_tier_1_to_tier_5_conversion` | [Sophisticated Storage](../entries/sophisticated-storage.md) |
+| Stack Upgrade Conversion: Tier 2 to Tier 3 | `sophisticatedstorage:stack_upgrade_tier_2_to_tier_3_conversion` | [Sophisticated Storage](../entries/sophisticated-storage.md) |
+| Stack Upgrade Conversion: Tier 2 to Tier 3 | `sophisticatedbackpacks:stack_upgrade_tier_2_to_tier_3_conversion` | [Sophisticated Backpacks](../entries/sophisticated-backpacks.md) |
+| Stack Upgrade Conversion: Tier 2 to Tier 4 | `sophisticatedstorage:stack_upgrade_tier_2_to_tier_4_conversion` | [Sophisticated Storage](../entries/sophisticated-storage.md) |
+| Stack Upgrade Conversion: Tier 2 to Tier 4 | `sophisticatedbackpacks:stack_upgrade_tier_2_to_tier_4_conversion` | [Sophisticated Backpacks](../entries/sophisticated-backpacks.md) |
+| Stack Upgrade Conversion: Tier 2 to Tier 5 | `sophisticatedstorage:stack_upgrade_tier_2_to_tier_5_conversion` | [Sophisticated Storage](../entries/sophisticated-storage.md) |
+| Stack Upgrade Conversion: Tier 3 to Tier 4 | `sophisticatedbackpacks:stack_upgrade_tier_3_to_tier_4_conversion` | [Sophisticated Backpacks](../entries/sophisticated-backpacks.md) |
+| Stack Upgrade Conversion: Tier 3 to Tier 4 | `sophisticatedstorage:stack_upgrade_tier_3_to_tier_4_conversion` | [Sophisticated Storage](../entries/sophisticated-storage.md) |
+| Stack Upgrade Conversion: Tier 3 to Tier 5 | `sophisticatedstorage:stack_upgrade_tier_3_to_tier_5_conversion` | [Sophisticated Storage](../entries/sophisticated-storage.md) |
+| Stack Upgrade Conversion: Tier 4 to Tier 5 | `sophisticatedstorage:stack_upgrade_tier_4_to_tier_5_conversion` | [Sophisticated Storage](../entries/sophisticated-storage.md) |
+| Stack Upgrade Omega Tier | `sophisticatedbackpacks:stack_upgrade_omega_tier` | [Sophisticated Backpacks](../entries/sophisticated-backpacks.md) |
+| Stack Upgrade Omega Tier | `sophisticatedstorage:stack_upgrade_omega_tier` | [Sophisticated Storage](../entries/sophisticated-storage.md) |
+| Stack Upgrade Starter Tier | `sophisticatedbackpacks:stack_upgrade_starter_tier` | [Sophisticated Backpacks](../entries/sophisticated-backpacks.md) |
+| Stack Upgrade Tier 1 | `sophisticatedbackpacks:stack_upgrade_tier_1` | [Sophisticated Backpacks](../entries/sophisticated-backpacks.md) |
+| Stack Upgrade Tier 1 | `sophisticatedstorage:stack_upgrade_tier_1` | [Sophisticated Storage](../entries/sophisticated-storage.md) |
+| Stack Upgrade Tier 1 Plus | `sophisticatedstorage:stack_upgrade_tier_1_plus` | [Sophisticated Storage](../entries/sophisticated-storage.md) |
+| Stack Upgrade Tier 2 | `sophisticatedstorage:stack_upgrade_tier_2` | [Sophisticated Storage](../entries/sophisticated-storage.md) |
+| Stack Upgrade Tier 2 | `sophisticatedbackpacks:stack_upgrade_tier_2` | [Sophisticated Backpacks](../entries/sophisticated-backpacks.md) |
+| Stack Upgrade Tier 3 | `sophisticatedbackpacks:stack_upgrade_tier_3` | [Sophisticated Backpacks](../entries/sophisticated-backpacks.md) |
+| Stack Upgrade Tier 3 | `sophisticatedstorage:stack_upgrade_tier_3` | [Sophisticated Storage](../entries/sophisticated-storage.md) |
+| Stack Upgrade Tier 4 | `sophisticatedstorage:stack_upgrade_tier_4` | [Sophisticated Storage](../entries/sophisticated-storage.md) |
+| Stack Upgrade Tier 4 | `sophisticatedbackpacks:stack_upgrade_tier_4` | [Sophisticated Backpacks](../entries/sophisticated-backpacks.md) |
+| Stack Upgrade Tier 5 | `sophisticatedstorage:stack_upgrade_tier_5` | [Sophisticated Storage](../entries/sophisticated-storage.md) |
 | Stainless Steel | `modern_industrialization:stainless_steel_drill` | [Modern Industrialization](../entries/modern-industrialization.md) |
+| Stalagnate Crafting Table | `visualworkbench:betternether/stalagnate_crafting_table` | [Visual Workbench](../entries/visual-workbench.md) |
+| Standard Control Circuit | `mekanism_utilities:standard_control_circuit` | [Mekanism:Utilities](../entries/mekanism-utilities.md) |
+| Standard Hull | `stevescarts:module_standard_hull` | [StevesCarts2](../entries/creeperhost-presents-steves-carts.md) |
+| Standard Universal Storage | `mekanism_utilities:standard_universal_storage` | [Mekanism:Utilities](../entries/mekanism-utilities.md) |
+| Standard Universal Storage Tier Installer | `mekanism_utilities:standard_universal_storage_tier_installer` | [Mekanism:Utilities](../entries/mekanism-utilities.md) |
+| Starbuncle Logistics Hub | `ars_arcane_matrix:starbuncle_logistics_hub` | [Ars Arcane Matrix](../entries/ars-arcane-matrix.md) |
+| Starbuncle Wheel | `ars_creo:starbuncle_wheel` | [Ars Creo](../entries/ars-creo.md) |
+| Starch | `chemlib:starch` | [ChemLib](../entries/chemlib.md) |
+| Starch Dust | `chemlib:starch_dust` | [ChemLib](../entries/chemlib.md) |
+| Stardust Alloy | `mekanism_utilities:stardust_alloy` | [Mekanism:Utilities](../entries/mekanism-utilities.md) |
 | Steam and water cycle | `modern_industrialization:steam`, `modern_industrialization:heavy_water`, `modern_industrialization:heavy_water_steam`, `modern_industrialization:high_pressure_*` | [Modern Industrialization](../entries/modern-industrialization.md) |
 | Steam Blast Furnace | `modern_industrialization:steam_blast_furnace` | [Modern Industrialization](../entries/modern-industrialization.md) |
 | Steam Quarry, Electric Quarry | `modern_industrialization:{steam,electric}_quarry` | [Modern Industrialization](../entries/modern-industrialization.md) |
 | Steam Turbines | `modern_industrialization:{lv,mv,hv}_steam_turbine` | [Modern Industrialization](../entries/modern-industrialization.md) |
 | Steel | `modern_industrialization:steel_drill` | [Modern Industrialization](../entries/modern-industrialization.md) |
+| Steel Block | `alltheores:steel_block` | [ATO - All the Ores](../entries/ato.md) |
+| Steel block (1 dropped) | `mekanism_tfmg_compat:steel_block` | [Mekanism The Factory Must Grow Compatibility](../entries/mekanism-the-factory-must-grow-compatibility.md) |
+| Steel Dust | `alltheores:steel_dust` | [ATO - All the Ores](../entries/ato.md) |
+| Steeleaf | `twilight_spellbooks:steeleaf` | [Spellbooks Of Twilight: Iron's Spells x The Twilight Forest Addon](../entries/spellbooks-of-twilight-irons-spells-x-the-twilight.md) |
+| Steel Gear | `alltheores:steel_gear` | [ATO - All the Ores](../entries/ato.md) |
+| Steel Ingot | `hephaestus:steel_ingot` | [Hephaestus Forge](../entries/hephaestus-forge.md) |
+| Steel Ingot | `alltheores:steel_ingot` | [ATO - All the Ores](../entries/ato.md) |
+| Steel Nugget | `hephaestus:steel_nugget` | [Hephaestus Forge](../entries/hephaestus-forge.md) |
+| Steel Nugget | `alltheores:steel_nugget` | [ATO - All the Ores](../entries/ato.md) |
+| Steel Plate | `alltheores:steel_plate` | [ATO - All the Ores](../entries/ato.md) |
+| Steel Powder | `hephaestus:steel_powder` | [Hephaestus Forge](../entries/hephaestus-forge.md) |
+| Steel Rod | `alltheores:steel_rod` | [ATO - All the Ores](../entries/ato.md) |
 | Steel Upgrade | `modern_industrialization:steel_upgrade` | [Modern Industrialization](../entries/modern-industrialization.md) |
+| Stellar Genesis Chamber | `mekanism_utilities:stellar_genesis_chamber` | [Mekanism:Utilities](../entries/mekanism-utilities.md) |
+| Steve's Arcade | `stevescarts:module_steves_arcade` | [StevesCarts2](../entries/creeperhost-presents-steves-carts.md) |
+| Stick Bundle | `create_blaze_burner_fuels:stick_bundle` | [Create: Blaze Burner Fuels](../entries/create-blaze-burner-fuels.md) |
+| Stock Keeper | `grimstorage:stock_keeper` | [Grim Storage Industries](../entries/grim-storage-industries.md) |
+| Stock Terminal | `smartstock:stock_terminal` | [Smartstock](../entries/smartstock.md) |
+| Stock Tile | `chestwright:stock_tile` | [Chestwright](../entries/chestwright.md) |
+| Stolen Present | `stevescarts:component_stolen_present` | [StevesCarts2](../entries/creeperhost-presents-steves-carts.md) |
+| Stonecutter Upgrade | `sophisticatedstorage:stonecutter_upgrade` | [Sophisticated Storage](../entries/sophisticated-storage.md) |
+| Stonecutter Upgrade | `sophisticatedbackpacks:stonecutter_upgrade` | [Sophisticated Backpacks](../entries/sophisticated-backpacks.md) |
+| Storage Controller | `functionalstorage:storage_controller` | [Functional Storage](../entries/functional-storage.md) |
+| Storage Controller | `sophisticatedstorage:controller` | [Sophisticated Storage](../entries/sophisticated-storage.md) |
+| Storage Grid Directory | `ars_arcane_matrix:storage_grid_directory` | [Ars Arcane Matrix](../entries/ars-arcane-matrix.md) |
+| Storage Hub | `smartstock:storage_hub` | [Smartstock](../entries/smartstock.md) |
+| Storage Input | `sophisticatedstorage:storage_input` | [Sophisticated Storage](../entries/sophisticated-storage.md) |
+| Storage I/O | `sophisticatedstorage:storage_io` | [Sophisticated Storage](../entries/sophisticated-storage.md) |
+| Storage Link | `sophisticatedstorage:storage_link` | [Sophisticated Storage](../entries/sophisticated-storage.md) |
+| Storage Output | `sophisticatedstorage:storage_output` | [Sophisticated Storage](../entries/sophisticated-storage.md) |
+| Storage Tool | `sophisticatedstorage:storage_tool` | [Sophisticated Storage](../entries/sophisticated-storage.md) |
 | Storage Units | `modern_industrialization:{lv,mv,hv,ev,superconductor}_storage_unit` | [Modern Industrialization](../entries/modern-industrialization.md) |
+| Straw | `createaddition:straw` | [Create Crafts & Additions](../entries/createaddition.md) |
+| Stripped Flashing Archwood Log | `ars_elemental:stripped_yellow_archwood_log` | [Ars Elemental](../entries/ars-elemental.md) |
+| Stripped Flashing Archwood Wood | `ars_elemental:stripped_yellow_archwood` | [Ars Elemental](../entries/ars-elemental.md) |
+| Strontium | `chemlib:strontium` | [ChemLib](../entries/chemlib.md) |
+| Strontium Block | `chemlib:strontium_metal_block` | [ChemLib](../entries/chemlib.md) |
+| Strontium Carbonate | `chemlib:strontium_carbonate` | [ChemLib](../entries/chemlib.md) |
+| Strontium Carbonate Dust | `chemlib:strontium_carbonate_dust` | [ChemLib](../entries/chemlib.md) |
+| Strontium Chloride | `chemlib:strontium_chloride` | [ChemLib](../entries/chemlib.md) |
+| Strontium Chloride Dust | `chemlib:strontium_chloride_dust` | [ChemLib](../entries/chemlib.md) |
+| Strontium Dust | `chemlib:strontium_dust` | [ChemLib](../entries/chemlib.md) |
+| Strontium Hydroxide | `chemlib:strontium_hydroxide` | [ChemLib](../entries/chemlib.md) |
+| Strontium Hydroxide Dust | `chemlib:strontium_hydroxide_dust` | [ChemLib](../entries/chemlib.md) |
+| Strontium Ingot | `chemlib:strontium_ingot` | [ChemLib](../entries/chemlib.md) |
+| Strontium Nitrate | `chemlib:strontium_nitrate` | [ChemLib](../entries/chemlib.md) |
+| Strontium Nitrate Dust | `chemlib:strontium_nitrate_dust` | [ChemLib](../entries/chemlib.md) |
+| Strontium Nugget | `chemlib:strontium_nugget` | [ChemLib](../entries/chemlib.md) |
+| Strontium Oxide | `chemlib:strontium_oxide` | [ChemLib](../entries/chemlib.md) |
+| Strontium Oxide Dust | `chemlib:strontium_oxide_dust` | [ChemLib](../entries/chemlib.md) |
+| Strontium Plate | `chemlib:strontium_plate` | [ChemLib](../entries/chemlib.md) |
+| Strontium Sulfate | `chemlib:strontium_sulfate` | [ChemLib](../entries/chemlib.md) |
+| Strontium Sulfate Dust | `chemlib:strontium_sulfate_dust` | [ChemLib](../entries/chemlib.md) |
+| Stuffed Sock | `stevescarts:component_stuffed_sock` | [StevesCarts2](../entries/creeperhost-presents-steves-carts.md) |
+| Sturdy sheet (1) | `mekanism_tfmg_compat:sturdy_sheet` | [Mekanism The Factory Must Grow Compatibility](../entries/mekanism-the-factory-must-grow-compatibility.md) |
+| Submaterial Converter | `mekanism_utilities:submaterial_converter` | [Mekanism:Utilities](../entries/mekanism-utilities.md) |
+| Sucrose | `chemlib:sucrose` | [ChemLib](../entries/chemlib.md) |
+| Sucrose Dust | `chemlib:sucrose_dust` | [ChemLib](../entries/chemlib.md) |
+| Sulfur | `chemlib:sulfur` | [ChemLib](../entries/chemlib.md) |
+| Sulfur | `alltheores:sulfur` | [ATO - All the Ores](../entries/ato.md) |
+| Sulfur Block | `alltheores:sulfur_block` | [ATO - All the Ores](../entries/ato.md) |
+| Sulfur Dioxide | `chemlib:sulfur_dioxide` | [ChemLib](../entries/chemlib.md) |
+| Sulfur Dioxide Gas Bucket | `chemlib:sulfur_dioxide_bucket` | [ChemLib](../entries/chemlib.md) |
+| Sulfur Dust | `chemlib:sulfur_dust` | [ChemLib](../entries/chemlib.md) |
+| Sulfuric Acid | `chemlib:sulfuric_acid` | [ChemLib](../entries/chemlib.md) |
+| Sulfuric Acid Bucket | `chemlib:sulfuric_acid_bucket` | [ChemLib](../entries/chemlib.md) |
+| Sulfur Ore | `alltheores:sulfur_ore` | [ATO - All the Ores](../entries/ato.md) |
+| Sulfur Trioxide | `chemlib:sulfur_trioxide` | [ChemLib](../entries/chemlib.md) |
+| Sulfur Trioxide Bucket | `chemlib:sulfur_trioxide_bucket` | [ChemLib](../entries/chemlib.md) |
 | Superconductor Cable | `modern_industrialization:superconductor_cable` | [Modern Industrialization](../entries/modern-industrialization.md) |
+| Superconductor EU Cable | `moderndynamics:superconductor_cable` | [Modern Dynamics](../entries/modern-dynamics.md) |
+| Super Enchanting Template | `create_enchantment_industry:super_enchanting_template` | [Create: Enchantment Industry](../entries/create-enchantment-industry.md) |
+| Superheated Blaze Core | `create_blaze_burner_fuels:superheated_blaze_core` | [Create: Blaze Burner Fuels](../entries/create-blaze-burner-fuels.md) |
+| Super Packing Tape | `sophisticatedstorage:super_packing_tape` | [Sophisticated Storage](../entries/sophisticated-storage.md) |
+| Supplier Base | `mekanism_utilities:supplier_base` | [Mekanism:Utilities](../entries/mekanism-utilities.md) |
+| Supreme Bin | `mekanism_extras:supreme_bin` | [Mekanism Extras](../entries/mekanism-extras.md) |
+| Supreme Centrifuging Factory | `mekanism_extras:supreme_centrifuging_factory` | [Mekanism Extras](../entries/mekanism-extras.md) |
+| Supreme Chemical Tank | `mekanism_extras:supreme_chemical_tank` | [Mekanism Extras](../entries/mekanism-extras.md) |
+| Supreme Combining Factory | `mekanism_extras:supreme_combining_factory` | [Mekanism Extras](../entries/mekanism-extras.md) |
+| Supreme Compressing Factory | `mekanism_extras:supreme_compressing_factory` | [Mekanism Extras](../entries/mekanism-extras.md) |
+| Supreme Control Circuit | `mekanism_extras:supreme_control_circuit` | [Mekanism Extras](../entries/mekanism-extras.md) |
+| Supreme Crushing Factory | `mekanism_extras:supreme_crushing_factory` | [Mekanism Extras](../entries/mekanism-extras.md) |
+| Supreme Crystallizing Factory | `mekanism_extras:supreme_crystallizing_factory` | [Mekanism Extras](../entries/mekanism-extras.md) |
+| Supreme Dissolving Factory | `mekanism_extras:supreme_dissolving_factory` | [Mekanism Extras](../entries/mekanism-extras.md) |
+| Supreme Energy Cube | `mekanism_extras:supreme_energy_cube` | [Mekanism Extras](../entries/mekanism-extras.md) |
+| Supreme Enriching Factory | `mekanism_extras:supreme_enriching_factory` | [Mekanism Extras](../entries/mekanism-extras.md) |
+| Supreme Fluid Tank | `mekanism_extras:supreme_fluid_tank` | [Mekanism Extras](../entries/mekanism-extras.md) |
+| Supreme Induction Cell | `mekanism_extras:supreme_induction_cell` | [Mekanism Extras](../entries/mekanism-extras.md) |
+| Supreme Induction Provider | `mekanism_extras:supreme_induction_provider` | [Mekanism Extras](../entries/mekanism-extras.md) |
+| Supreme Infusing Factory | `mekanism_extras:supreme_infusing_factory` | [Mekanism Extras](../entries/mekanism-extras.md) |
+| Supreme Injecting Factory | `mekanism_extras:supreme_injecting_factory` | [Mekanism Extras](../entries/mekanism-extras.md) |
+| Supreme Lathe Factory | `mekanism_extras:supreme_lathing_factory` | [Mekanism Extras](../entries/mekanism-extras.md) |
+| Supreme Liquifying Factory | `mekanism_extras:supreme_liquifying_factory` | [Mekanism Extras](../entries/mekanism-extras.md) |
+| Supreme Logistical Transporter | `mekanism_extras:supreme_logistical_transporter` | [Mekanism Extras](../entries/mekanism-extras.md) |
+| Supreme Mechanical Pipe | `mekanism_extras:supreme_mechanical_pipe` | [Mekanism Extras](../entries/mekanism-extras.md) |
+| Supreme Oxidizing Factory | `mekanism_extras:supreme_oxidizing_factory` | [Mekanism Extras](../entries/mekanism-extras.md) |
+| Supreme Painting Factory | `mekanism_extras:supreme_painting_factory` | [Mekanism Extras](../entries/mekanism-extras.md) |
+| Supreme Pigment Extracting Factory | `mekanism_extras:supreme_pigment_extracting_factory` | [Mekanism Extras](../entries/mekanism-extras.md) |
+| Supreme Planting Factory | `mekanism_extras:supreme_planting_factory` | [Mekanism Extras](../entries/mekanism-extras.md) |
+| Supreme Pressing Factory | `mekanism_extras:supreme_pressing_factory` | [Mekanism Extras](../entries/mekanism-extras.md) |
+| Supreme Pressurised Reacting Factory | `mekanism_extras:supreme_pressurised_reacting_factory` | [Mekanism Extras](../entries/mekanism-extras.md) |
+| Supreme Pressurized Tube | `mekanism_extras:supreme_pressurized_tube` | [Mekanism Extras](../entries/mekanism-extras.md) |
+| Supreme Purifying Factory | `mekanism_extras:supreme_purifying_factory` | [Mekanism Extras](../entries/mekanism-extras.md) |
+| Supreme Radioactive Waste Barrel | `mekanism_extras:supreme_radioactive_waste_barrel` | [Mekanism Extras](../entries/mekanism-extras.md) |
+| Supreme Recycling Factory | `mekanism_extras:supreme_recycling_factory` | [Mekanism Extras](../entries/mekanism-extras.md) |
+| Supreme Replicating Factory | `mekanism_extras:supreme_replicating_factory` | [Mekanism Extras](../entries/mekanism-extras.md) |
+| Supreme Rolling Mill Factory | `mekanism_extras:supreme_rolling_mill_factory` | [Mekanism Extras](../entries/mekanism-extras.md) |
+| Supreme Sawing Factory | `mekanism_extras:supreme_sawing_factory` | [Mekanism Extras](../entries/mekanism-extras.md) |
+| Supreme Smelting Factory | `mekanism_utilities:supreme_smelting_factory` | [Mekanism:Utilities](../entries/mekanism-utilities.md) |
+| Supreme Smelting Factory | `mekanism_extras:supreme_smelting_factory` | [Mekanism Extras](../entries/mekanism-extras.md) |
+| Supreme Stamping Factory | `mekanism_extras:supreme_stamping_factory` | [Mekanism Extras](../entries/mekanism-extras.md) |
+| Supreme Thermodynamic Conductor | `mekanism_extras:supreme_thermodynamic_conductor` | [Mekanism Extras](../entries/mekanism-extras.md) |
+| Supreme Tier Installer | `mekanism_extras:supreme_tier_installer` | [Mekanism Extras](../entries/mekanism-extras.md) |
+| Supreme Universal Cable | `mekanism_extras:supreme_universal_cable` | [Mekanism Extras](../entries/mekanism-extras.md) |
+| Supreme Washing Factory | `mekanism_extras:supreme_washing_factory` | [Mekanism Extras](../entries/mekanism-extras.md) |
+| Survival Infinity Upgrade | `sophisticatedbackpacks:survival_infinity_upgrade` | [Sophisticated Backpacks](../entries/sophisticated-backpacks.md) |
+| Survival Infinity Upgrade | `sophisticatedstorage:survival_infinity_upgrade` | [Sophisticated Storage](../entries/sophisticated-storage.md) |
+| Suspicious Rock | `create_aquatic_ambitions:suspicious_rock` | [Create: Aquatic Ambitions](../entries/create-aquatic-ambitions.md) |
+| Sync Upgrade | `modularrouters:sync_upgrade` | [Modular Routers](../entries/modular-routers.md) |
+| Tablet (empty) | `rftoolsbase:tablet` | [RFTools Base](../entries/rftools-base.md) |
+| Tablet (filled) | `rftoolsbase:tablet_filled` | [RFTools Base](../entries/rftools-base.md) |
+| TaCZ Molecular Assembler | `appliedtacz:molecular_assembler` | [AppliedTaCZ](../entries/applied-tacz.md) |
+| Tag Filter | `logisticsnetworks:tag_filter` | [Logistics Networks](../entries/logistics-network.md) |
+| Tag Filter | `modularrouters:tag_filter` | [Modular Routers](../entries/modular-routers.md) |
+| Tally Board | `chestwright:tally_board` | [Chestwright](../entries/chestwright.md) |
+| Tank | `sophisticatedstorage:tank` | [Sophisticated Storage](../entries/sophisticated-storage.md) |
+| Tank Pane | `stevescarts:component_sctank_pane` | [StevesCarts2](../entries/creeperhost-presents-steves-carts.md) |
 | Tanks | `modern_industrialization:{iron,bronze,steel,aluminum,stainless_steel,titanium}_tank` | [Modern Industrialization](../entries/modern-industrialization.md) |
+| Tank Upgrade | `sophisticatedbackpacks:tank_upgrade` | [Sophisticated Backpacks](../entries/sophisticated-backpacks.md) |
+| Tank Valve | `stevescarts:component_sctank_valve` | [StevesCarts2](../entries/creeperhost-presents-steves-carts.md) |
+| Tantalum | `atomicadditions:tantalum` | [Mekanism: Atomic Additions](../entries/mekanism-atomic-additions.md) |
+| Tantalum | `chemlib:tantalum` | [ChemLib](../entries/chemlib.md) |
+| Tantalum Block | `chemlib:tantalum_metal_block` | [ChemLib](../entries/chemlib.md) |
+| Tantalum Dust | `chemlib:tantalum_dust` | [ChemLib](../entries/chemlib.md) |
+| Tantalum Ingot | `chemlib:tantalum_ingot` | [ChemLib](../entries/chemlib.md) |
+| Tantalum Nugget | `chemlib:tantalum_nugget` | [ChemLib](../entries/chemlib.md) |
+| Tantalum Plate | `chemlib:tantalum_plate` | [ChemLib](../entries/chemlib.md) |
+| Technetium | `chemlib:technetium` | [ChemLib](../entries/chemlib.md) |
+| Technology Guide | `rftoolsbase:manual` | [RFTools Base](../entries/rftools-base.md) |
+| Tellurium | `chemlib:tellurium` | [ChemLib](../entries/chemlib.md) |
+| Tellurium Dust | `chemlib:tellurium_dust` | [ChemLib](../entries/chemlib.md) |
+| Template Frame | `modularrouters:template_frame` | [Modular Routers](../entries/modular-routers.md) |
+| Temporal Stability Sensor | `ars_controle:temporal_stability_sensor` | [Ars Controle](../entries/ars-controle.md) |
+| Tenanea Crafting Table | `visualworkbench:betterend/tenanea_crafting_table` | [Visual Workbench](../entries/visual-workbench.md) |
+| Tennessine | `chemlib:tennessine` | [ChemLib](../entries/chemlib.md) |
+| Terbium | `chemlib:terbium` | [ChemLib](../entries/chemlib.md) |
+| Terbium Block | `chemlib:terbium_metal_block` | [ChemLib](../entries/chemlib.md) |
+| Terbium Dust | `chemlib:terbium_dust` | [ChemLib](../entries/chemlib.md) |
+| Terbium Ingot | `chemlib:terbium_ingot` | [ChemLib](../entries/chemlib.md) |
+| Terbium Nugget | `chemlib:terbium_nugget` | [ChemLib](../entries/chemlib.md) |
+| Terbium Plate | `chemlib:terbium_plate` | [ChemLib](../entries/chemlib.md) |
+| Tesla Coil | `createaddition:tesla_coil` | [Create Crafts & Additions](../entries/createaddition.md) |
+| Thallasium Dust | `createmetalwork:thallasium_dust` | [Create: Metalwork](../entries/create-metalwork.md) |
+| Thallium | `chemlib:thallium` | [ChemLib](../entries/chemlib.md) |
+| Thallium Block | `chemlib:thallium_metal_block` | [ChemLib](../entries/chemlib.md) |
+| Thallium Dust | `chemlib:thallium_dust` | [ChemLib](../entries/chemlib.md) |
+| Thallium Ingot | `chemlib:thallium_ingot` | [ChemLib](../entries/chemlib.md) |
+| Thallium Nugget | `chemlib:thallium_nugget` | [ChemLib](../entries/chemlib.md) |
+| Thallium Plate | `chemlib:thallium_plate` | [ChemLib](../entries/chemlib.md) |
+| Thermal Engine | `stevescarts:module_thermal_engine` | [StevesCarts2](../entries/creeperhost-presents-steves-carts.md) |
+| thermonuclear | `mekanism_extras:thermonuclear` | [Mekanism Extras](../entries/mekanism-extras.md) |
+| Thermonuclear Alloy | `mekanism_extras:alloy_thermonuclear` | [Mekanism Extras](../entries/mekanism-extras.md) |
+| Thin Brass Sheet | `tacz_c:thin_brass_sheet` | [Timeless and Classics Zero: Creatified](../entries/create-timeless-and-classics-zero-tacz-port.md) |
+| Thin Copper Sheet | `tacz_c:thin_copper_sheet` | [Timeless and Classics Zero: Creatified](../entries/create-timeless-and-classics-zero-tacz-port.md) |
+| Thorium | `chemlib:thorium` | [ChemLib](../entries/chemlib.md) |
+| Thorium Block | `chemlib:thorium_metal_block` | [ChemLib](../entries/chemlib.md) |
+| Thorium Dust | `chemlib:thorium_dust` | [ChemLib](../entries/chemlib.md) |
+| Thorium Ingot | `chemlib:thorium_ingot` | [ChemLib](../entries/chemlib.md) |
+| Thorium Nugget | `chemlib:thorium_nugget` | [ChemLib](../entries/chemlib.md) |
+| Thorium Plate | `chemlib:thorium_plate` | [ChemLib](../entries/chemlib.md) |
+| Thorn Flour | `create_shimmer:thorn_flour` | [Create: Shimmer](../entries/create-shimmer.md) |
+| Thulium | `chemlib:thulium` | [ChemLib](../entries/chemlib.md) |
+| Thulium Block | `chemlib:thulium_metal_block` | [ChemLib](../entries/chemlib.md) |
+| Thulium Dust | `chemlib:thulium_dust` | [ChemLib](../entries/chemlib.md) |
+| Thulium Ingot | `chemlib:thulium_ingot` | [ChemLib](../entries/chemlib.md) |
+| Thulium Nugget | `chemlib:thulium_nugget` | [ChemLib](../entries/chemlib.md) |
+| Thulium Plate | `chemlib:thulium_plate` | [ChemLib](../entries/chemlib.md) |
+| Ticking Light Block | `azurelib:lightblock` | [AzureLib](../entries/azurelib.md) |
+| Tin | `chemlib:tin` | [ChemLib](../entries/chemlib.md) |
+| Tin Block | `chemlib:tin_metal_block` | [ChemLib](../entries/chemlib.md) |
+| Tin Block | `alltheores:tin_block` | [ATO - All the Ores](../entries/ato.md) |
+| Tin Clump | `alltheores:tin_clump` | [ATO - All the Ores](../entries/ato.md) |
+| Tin Crystal | `alltheores:tin_crystal` | [ATO - All the Ores](../entries/ato.md) |
+| Tin Dust | `alltheores:tin_dust` | [ATO - All the Ores](../entries/ato.md) |
+| Tin Dust | `chemlib:tin_dust` | [ChemLib](../entries/chemlib.md) |
+| Tin Gear | `alltheores:tin_gear` | [ATO - All the Ores](../entries/ato.md) |
+| Tin Ingot | `alltheores:tin_ingot` | [ATO - All the Ores](../entries/ato.md) |
+| Tin Ingot | `chemlib:tin_ingot` | [ChemLib](../entries/chemlib.md) |
 | Tinkerer's Workshop | `armageddon_mod:tinkerer_workshop` | [Armageddon](../entries/armageddon.md) |
+| Tin Nugget | `alltheores:tin_nugget` | [ATO - All the Ores](../entries/ato.md) |
+| Tin Nugget | `chemlib:tin_nugget` | [ChemLib](../entries/chemlib.md) |
+| Tin Ore | `alltheores:tin_ore` | [ATO - All the Ores](../entries/ato.md) |
+| Tin Oxide | `chemlib:tin_oxide` | [ChemLib](../entries/chemlib.md) |
+| Tin Oxide Dust | `chemlib:tin_oxide_dust` | [ChemLib](../entries/chemlib.md) |
+| Tin Plate | `chemlib:tin_plate` | [ChemLib](../entries/chemlib.md) |
+| Tin Plate | `alltheores:tin_plate` | [ATO - All the Ores](../entries/ato.md) |
+| Tin Rod | `alltheores:tin_rod` | [ATO - All the Ores](../entries/ato.md) |
+| Tin Shard | `alltheores:tin_shard` | [ATO - All the Ores](../entries/ato.md) |
+| Tin Sulfate | `chemlib:tin_sulfate` | [ChemLib](../entries/chemlib.md) |
+| Tin Sulfate Dust | `chemlib:tin_sulfate_dust` | [ChemLib](../entries/chemlib.md) |
+| Tinted Clear Glass | `hephaestus:clear_tinted_glass` | [Hephaestus Forge](../entries/hephaestus-forge.md) |
+| Tinted Glass | `mob_grinding_utils:tinted_glass` | [Mob Grinding Utils](../entries/mob-grinding-utils.md) |
+| Tinted Seared Glass | `hephaestus:seared_tinted_glass` | [Hephaestus Forge](../entries/hephaestus-forge.md) |
+| Tiny Coal Engine | `stevescarts:module_tiny_coal_engine` | [StevesCarts2](../entries/creeperhost-presents-steves-carts.md) |
+| Titanium | `chemlib:titanium` | [ChemLib](../entries/chemlib.md) |
 | Titanium | `modern_industrialization:titanium_drill` | [Modern Industrialization](../entries/modern-industrialization.md) |
+| Titanium Block | `chemlib:titanium_metal_block` | [ChemLib](../entries/chemlib.md) |
+| Titanium Dust | `chemlib:titanium_dust` | [ChemLib](../entries/chemlib.md) |
+| Titanium Ingot | `chemlib:titanium_ingot` | [ChemLib](../entries/chemlib.md) |
+| Titanium Nugget | `chemlib:titanium_nugget` | [ChemLib](../entries/chemlib.md) |
+| Titanium Oxide | `chemlib:titanium_oxide` | [ChemLib](../entries/chemlib.md) |
+| Titanium Plate | `chemlib:titanium_plate` | [ChemLib](../entries/chemlib.md) |
+| Tool Swapper Upgrade | `sophisticatedbackpacks:tool_swapper_upgrade` | [Sophisticated Backpacks](../entries/sophisticated-backpacks.md) |
+| Top Chest | `stevescarts:module_top_chest` | [StevesCarts2](../entries/creeperhost-presents-steves-carts.md) |
+| Top Tank | `stevescarts:module_top_sctank` | [StevesCarts2](../entries/creeperhost-presents-steves-carts.md) |
+| Torch Placer | `stevescarts:module_torch_placer` | [StevesCarts2](../entries/creeperhost-presents-steves-carts.md) |
+| Track Layer's Bag | `createdieselgenerators:track_layers_bag` | [Create: Diesel Generators](../entries/create-diesel-generators.md) |
+| Track Remover | `stevescarts:module_track_remover` | [StevesCarts2](../entries/creeperhost-presents-steves-carts.md) |
+| Train Adjustable Chain Gearshift | `createcasing:railway_adjustable_chain_gearshift` | [Create Encased](../entries/create-encased.md) |
+| Train Automatic Clutch | `createcasing:railway_automatic_clutch` | [Create Encased](../entries/create-encased.md) |
+| Train Chain Conveyor | `createcasing:railway_chain_conveyor` | [Create Encased](../entries/create-encased.md) |
+| Train Clutch | `createcasing:railway_clutch` | [Create Encased](../entries/create-encased.md) |
+| Train Configurable Gearbox | `createcasing:railway_configurable_gearbox` | [Create Encased](../entries/create-encased.md) |
+| Train Deployer | `createcasing:railway_deployer` | [Create Encased](../entries/create-encased.md) |
+| Train Depot | `createcasing:railway_depot` | [Create Encased](../entries/create-encased.md) |
+| Train Encased Acacia Cogwheel | `createcasing:railway_encased_acacia_cogwheel` | [Create Encased](../entries/create-encased.md) |
+| Train Encased Acacia Large Cogwheel | `createcasing:railway_encased_acacia_large_cogwheel` | [Create Encased](../entries/create-encased.md) |
+| Train Encased Acacia Shaft | `createcasing:railway_encased_acacia_shaft` | [Create Encased](../entries/create-encased.md) |
+| Train Encased Andesite Cogwheel | `createcasing:railway_encased_andesite_cogwheel` | [Create Encased](../entries/create-encased.md) |
+| Train Encased Andesite Fluid Pipe | `createcasing:railway_encased_andesite_fluid_pipe` | [Create Encased](../entries/create-encased.md) |
+| Train Encased Andesite Large Cogwheel | `createcasing:railway_encased_andesite_large_cogwheel` | [Create Encased](../entries/create-encased.md) |
+| Train Encased Bamboo Cogwheel | `createcasing:railway_encased_bamboo_cogwheel` | [Create Encased](../entries/create-encased.md) |
+| Train Encased Bamboo Large Cogwheel | `createcasing:railway_encased_bamboo_large_cogwheel` | [Create Encased](../entries/create-encased.md) |
+| Train Encased Bamboo Shaft | `createcasing:railway_encased_bamboo_shaft` | [Create Encased](../entries/create-encased.md) |
+| Train Encased Birch Cogwheel | `createcasing:railway_encased_birch_cogwheel` | [Create Encased](../entries/create-encased.md) |
+| Train Encased Birch Large Cogwheel | `createcasing:railway_encased_birch_large_cogwheel` | [Create Encased](../entries/create-encased.md) |
+| Train Encased Birch Shaft | `createcasing:railway_encased_birch_shaft` | [Create Encased](../entries/create-encased.md) |
+| Train Encased Brass Cogwheel | `createcasing:railway_encased_brass_cogwheel` | [Create Encased](../entries/create-encased.md) |
+| Train Encased Brass Fluid Pipe | `createcasing:railway_encased_brass_fluid_pipe` | [Create Encased](../entries/create-encased.md) |
+| Train Encased Brass Large Cogwheel | `createcasing:railway_encased_brass_large_cogwheel` | [Create Encased](../entries/create-encased.md) |
+| Train Encased Brass Shaft | `createcasing:railway_encased_brass_shaft` | [Create Encased](../entries/create-encased.md) |
+| Train Encased Chain Drive | `createcasing:railway_encased_chain_drive` | [Create Encased](../entries/create-encased.md) |
+| Train Encased Cherry Cogwheel | `createcasing:railway_encased_cherry_cogwheel` | [Create Encased](../entries/create-encased.md) |
+| Train Encased Cherry Large Cogwheel | `createcasing:railway_encased_cherry_large_cogwheel` | [Create Encased](../entries/create-encased.md) |
+| Train Encased Cherry Shaft | `createcasing:railway_encased_cherry_shaft` | [Create Encased](../entries/create-encased.md) |
+| Train Encased Cogwheel | `createcasing:railway_encased_cogwheel` | [Create Encased](../entries/create-encased.md) |
+| Train Encased Copper Cogwheel | `createcasing:railway_encased_copper_cogwheel` | [Create Encased](../entries/create-encased.md) |
+| Train Encased Copper Large Cogwheel | `createcasing:railway_encased_copper_large_cogwheel` | [Create Encased](../entries/create-encased.md) |
+| Train Encased Copper Shaft | `createcasing:railway_encased_copper_shaft` | [Create Encased](../entries/create-encased.md) |
+| Train Encased Crimson Cogwheel | `createcasing:railway_encased_crimson_cogwheel` | [Create Encased](../entries/create-encased.md) |
+| Train Encased Crimson Large Cogwheel | `createcasing:railway_encased_crimson_large_cogwheel` | [Create Encased](../entries/create-encased.md) |
+| Train Encased Crimson Shaft | `createcasing:railway_encased_crimson_shaft` | [Create Encased](../entries/create-encased.md) |
+| Train Encased Dark Oak Cogwheel | `createcasing:railway_encased_dark_oak_cogwheel` | [Create Encased](../entries/create-encased.md) |
+| Train Encased Dark Oak Large Cogwheel | `createcasing:railway_encased_dark_oak_large_cogwheel` | [Create Encased](../entries/create-encased.md) |
+| Train Encased Dark Oak Shaft | `createcasing:railway_encased_dark_oak_shaft` | [Create Encased](../entries/create-encased.md) |
+| Train Encased Fan | `createcasing:railway_encased_fan` | [Create Encased](../entries/create-encased.md) |
+| Train Encased Fluid Pipe | `createcasing:railway_encased_fluid_pipe` | [Create Encased](../entries/create-encased.md) |
+| Train Encased Glass Shaft | `createcasing:railway_encased_glass_shaft` | [Create Encased](../entries/create-encased.md) |
+| Train Encased Jungle Cogwheel | `createcasing:railway_encased_jungle_cogwheel` | [Create Encased](../entries/create-encased.md) |
+| Train Encased Jungle Large Cogwheel | `createcasing:railway_encased_jungle_large_cogwheel` | [Create Encased](../entries/create-encased.md) |
+| Train Encased Jungle Shaft | `createcasing:railway_encased_jungle_shaft` | [Create Encased](../entries/create-encased.md) |
+| Train Encased Large Cogwheel | `createcasing:railway_encased_large_cogwheel` | [Create Encased](../entries/create-encased.md) |
+| Train Encased Mangrove Cogwheel | `createcasing:railway_encased_mangrove_cogwheel` | [Create Encased](../entries/create-encased.md) |
+| Train Encased Mangrove Large Cogwheel | `createcasing:railway_encased_mangrove_large_cogwheel` | [Create Encased](../entries/create-encased.md) |
+| Train Encased Mangrove Shaft | `createcasing:railway_encased_mangrove_shaft` | [Create Encased](../entries/create-encased.md) |
+| Train Encased MLDEG Shaft | `createcasing:railway_encased_mldeg_shaft` | [Create Encased](../entries/create-encased.md) |
+| Train Encased Oak Cogwheel | `createcasing:railway_encased_oak_cogwheel` | [Create Encased](../entries/create-encased.md) |
+| Train Encased Oak Large Cogwheel | `createcasing:railway_encased_oak_large_cogwheel` | [Create Encased](../entries/create-encased.md) |
+| Train Encased Oak Shaft | `createcasing:railway_encased_oak_shaft` | [Create Encased](../entries/create-encased.md) |
+| Train Encased Shaft | `createcasing:railway_encased_shaft` | [Create Encased](../entries/create-encased.md) |
+| Train Encased Spruce Shaft | `createcasing:railway_encased_spruce_shaft` | [Create Encased](../entries/create-encased.md) |
+| Train Encased Warped Cogwheel | `createcasing:railway_encased_warped_cogwheel` | [Create Encased](../entries/create-encased.md) |
+| Train Encased Warped Large Cogwheel | `createcasing:railway_encased_warped_large_cogwheel` | [Create Encased](../entries/create-encased.md) |
+| Train Encased Warped Shaft | `createcasing:railway_encased_warped_shaft` | [Create Encased](../entries/create-encased.md) |
+| Train Encased Zinc Cogwheel | `createcasing:railway_encased_zinc_cogwheel` | [Create Encased](../entries/create-encased.md) |
+| Train Encased Zinc Fluid Pipe | `createcasing:railway_encased_zinc_fluid_pipe` | [Create Encased](../entries/create-encased.md) |
+| Train Encased Zinc Large Cogwheel | `createcasing:railway_encased_zinc_large_cogwheel` | [Create Encased](../entries/create-encased.md) |
+| Train Encased Zinc Shaft | `createcasing:railway_encased_zinc_shaft` | [Create Encased](../entries/create-encased.md) |
+| Train Gearbox | `createcasing:railway_gearbox` | [Create Encased](../entries/create-encased.md) |
+| Train Gearshift | `createcasing:railway_gearshift` | [Create Encased](../entries/create-encased.md) |
+| Train Mechanic | `dynamicvillage:train_mechanic` | [Create: Dynamic Village](../entries/dynamic-village.md) |
+| Train Mechanical Drill | `createcasing:railway_mechanical_drill` | [Create Encased](../entries/create-encased.md) |
+| Train Mechanical Harvester | `createcasing:railway_mechanical_harvester` | [Create Encased](../entries/create-encased.md) |
+| Train Mechanical Plough | `createcasing:railway_mechanical_plough` | [Create Encased](../entries/create-encased.md) |
+| Train Mechanical Roller | `createcasing:railway_mechanical_roller` | [Create Encased](../entries/create-encased.md) |
+| Train Mechanical Saw | `createcasing:railway_mechanical_saw` | [Create Encased](../entries/create-encased.md) |
+| Train Mixer | `createcasing:railway_mixer` | [Create Encased](../entries/create-encased.md) |
+| Train Portable Storage Interface | `createcasing:railway_portable_storage_interface` | [Create Encased](../entries/create-encased.md) |
+| Train Press | `createcasing:railway_press` | [Create Encased](../entries/create-encased.md) |
+| Train Vertical Gearbox | `createcasing:vertical_railway_gearbox` | [Create Encased](../entries/create-encased.md) |
 | Transformers | `modern_industrialization:*_transformer` | [Modern Industrialization](../entries/modern-industrialization.md) |
 | Trapped Souls | `armageddon_mod:trapped_souls` | [Armageddon](../entries/armageddon.md) |
 | Trash Can | `modern_industrialization:trash_can` | [Modern Industrialization](../entries/modern-industrialization.md) |
+| Triangle Seared Bricks | `hephaestus:seared_triangle_bricks` | [Hephaestus Forge](../entries/hephaestus-forge.md) |
+| Triangle Seared Brick Slab | `hephaestus:seared_triangle_bricks_slab` | [Hephaestus Forge](../entries/hephaestus-forge.md) |
+| Triangle Seared Brick Stairs | `hephaestus:seared_triangle_bricks_stairs` | [Hephaestus Forge](../entries/hephaestus-forge.md) |
+| Triangle Seared Brick Wall | `hephaestus:seared_triangle_bricks_wall` | [Hephaestus Forge](../entries/hephaestus-forge.md) |
+| Triglyceride | `chemlib:triglyceride` | [ChemLib](../entries/chemlib.md) |
+| Triglyceride Dust | `chemlib:triglyceride_dust` | [ChemLib](../entries/chemlib.md) |
+| Tri-torch | `stevescarts:component_tri_torch` | [StevesCarts2](../entries/creeperhost-presents-steves-carts.md) |
+| Tungsten | `chemlib:tungsten` | [ChemLib](../entries/chemlib.md) |
+| Tungsten Block | `chemlib:tungsten_metal_block` | [ChemLib](../entries/chemlib.md) |
+| Tungsten Dust | `createmetalwork:tungsten_dust` | [Create: Metalwork](../entries/create-metalwork.md) |
+| Tungsten Dust | `chemlib:tungsten_dust` | [ChemLib](../entries/chemlib.md) |
+| Tungsten Ingot | `chemlib:tungsten_ingot` | [ChemLib](../entries/chemlib.md) |
+| Tungsten Nugget | `chemlib:tungsten_nugget` | [ChemLib](../entries/chemlib.md) |
+| Tungsten Plate | `chemlib:tungsten_plate` | [ChemLib](../entries/chemlib.md) |
+| Tweaked Energized Smelter | `mekanism_utilities:tweaked_energized_smelter` | [Mekanism:Utilities](../entries/mekanism-utilities.md) |
+| Ultimate Centrifuging Factory | `mekmm:ultimate_centrifuging_factory` | [Mekanism:More Machine](../entries/mekanism-more-machine.md) |
+| Ultimate Crystallizing Factory | `mekmm:ultimate_crystallizing_factory` | [Mekanism:More Machine](../entries/mekanism-more-machine.md) |
+| Ultimate Dissolving Factory | `mekmm:ultimate_dissolving_factory` | [Mekanism:More Machine](../entries/mekanism-more-machine.md) |
+| Ultimate Imaginator | `replicatemekanism:imaginator_ultimate` | [ReplicateMekanism](../entries/replicatemekanism.md) |
+| Ultimate Lathe Factory | `mekmm:ultimate_lathing_factory` | [Mekanism:More Machine](../entries/mekanism-more-machine.md) |
+| Ultimate Liquifying Factory | `mekmm:ultimate_liquifying_factory` | [Mekanism:More Machine](../entries/mekanism-more-machine.md) |
+| Ultimate Max Chemical Tank | `mekmm:ultimate_max_chemical_tank` | [Mekanism:More Machine](../entries/mekanism-more-machine.md) |
+| Ultimate Mid Chemical Tank | `mekmm:ultimate_mid_chemical_tank` | [Mekanism:More Machine](../entries/mekanism-more-machine.md) |
+| Ultimate Oxidizing Factory | `mekmm:ultimate_oxidizing_factory` | [Mekanism:More Machine](../entries/mekanism-more-machine.md) |
+| Ultimate Painting Factory | `mekmm:ultimate_painting_factory` | [Mekanism:More Machine](../entries/mekanism-more-machine.md) |
+| Ultimate Pigment Extracting Factory | `mekmm:ultimate_pigment_extracting_factory` | [Mekanism:More Machine](../entries/mekanism-more-machine.md) |
+| Ultimate Planting Factory | `mekmm:ultimate_planting_factory` | [Mekanism:More Machine](../entries/mekanism-more-machine.md) |
+| Ultimate Pressing Factory | `mekmm:ultimate_pressing_factory` | [Mekanism:More Machine](../entries/mekanism-more-machine.md) |
+| Ultimate Pressurised Reacting Factory | `mekmm:ultimate_pressurised_reacting_factory` | [Mekanism:More Machine](../entries/mekanism-more-machine.md) |
+| Ultimate Reality Collapser | `replicatemekanism:collapser_ultimate` | [ReplicateMekanism](../entries/replicatemekanism.md) |
+| Ultimate Recycling Factory | `mekmm:ultimate_recycling_factory` | [Mekanism:More Machine](../entries/mekanism-more-machine.md) |
+| Ultimate Replicating Factory | `mekmm:ultimate_replicating_factory` | [Mekanism:More Machine](../entries/mekanism-more-machine.md) |
+| Ultimate Rolling Mill Factory | `mekmm:ultimate_rolling_mill_factory` | [Mekanism:More Machine](../entries/mekanism-more-machine.md) |
+| Ultimate Smelting Factory | `mekanism_utilities:ultimate_smelting_factory` | [Mekanism:Utilities](../entries/mekanism-utilities.md) |
+| Ultimate Stamping Factory | `mekmm:ultimate_stamping_factory` | [Mekanism:More Machine](../entries/mekanism-more-machine.md) |
+| Ultimate Thermal Evaporation Block | `morethermalevaporation:ultimate_thermal_evaporation_block` | [Mekanism: More Thermal Evaporation](../entries/morethermalevaporation.md) |
+| Ultimate Thermal Evaporation Compact | `morethermalevaporation:ultimate_thermal_evaporation_compact` | [Mekanism: More Thermal Evaporation](../entries/morethermalevaporation.md) |
+| Ultimate Thermal Evaporation Controller | `morethermalevaporation:ultimate_thermal_evaporation_controller` | [Mekanism: More Thermal Evaporation](../entries/morethermalevaporation.md) |
+| Ultimate Thermal Evaporation Valve | `morethermalevaporation:ultimate_thermal_evaporation_valve` | [Mekanism: More Thermal Evaporation](../entries/morethermalevaporation.md) |
+| Ultimate Trash Can | `trashcans:ultimate_trash_can` | [Trash Cans](../entries/trash-cans.md) |
+| Ultimate Washing Factory | `mekmm:ultimate_washing_factory` | [Mekanism:More Machine](../entries/mekanism-more-machine.md) |
 | Umbral Sun | `armageddon_mod:umbral_sun` | [Armageddon](../entries/armageddon.md) |
+| Umbrella Tree Crafting Table | `visualworkbench:betterend/umbrella_tree_crafting_table` | [Visual Workbench](../entries/visual-workbench.md) |
+| Uncrimped 12 Gauge Bullet | `tacz_c:unfinished_12g` | [Timeless and Classics Zero: Creatified](../entries/create-timeless-and-classics-zero-tacz-port.md) |
+| Unfinished 12 Gauge Bullet Casing | `tacz_c:unfinished_casefull_12g` | [Timeless and Classics Zero: Creatified](../entries/create-timeless-and-classics-zero-tacz-port.md) |
+| Unfinished 12 Gauge Shell Wad | `tacz_c:unfinished_wad` | [Timeless and Classics Zero: Creatified](../entries/create-timeless-and-classics-zero-tacz-port.md) |
+| Unfinished .22 Winchester Magnum Bullet | `tacz_c:unfinished_22wmr` | [Timeless and Classics Zero: Creatified](../entries/create-timeless-and-classics-zero-tacz-port.md) |
+| Unfinished .30-06 Springfield Bullet | `tacz_c:unfinished_3006` | [Timeless and Classics Zero: Creatified](../entries/create-timeless-and-classics-zero-tacz-port.md) |
+| Unfinished .308 Winchester Bullet | `tacz_c:unfinished_308` | [Timeless and Classics Zero: Creatified](../entries/create-timeless-and-classics-zero-tacz-port.md) |
+| Unfinished .338 Lapua Bullet | `tacz_c:unfinished_338` | [Timeless and Classics Zero: Creatified](../entries/create-timeless-and-classics-zero-tacz-port.md) |
+| Unfinished .357 Magnum Bullet | `tacz_c:unfinished_357mag` | [Timeless and Classics Zero: Creatified](../entries/create-timeless-and-classics-zero-tacz-port.md) |
+| Unfinished 40mm Grenade | `tacz_c:unfinished_40mm` | [Timeless and Classics Zero: Creatified](../entries/create-timeless-and-classics-zero-tacz-port.md) |
+| Unfinished 45-70 Bullet Casing | `tacz_c:unfinished_4570` | [Timeless and Classics Zero: Creatified](../entries/create-timeless-and-classics-zero-tacz-port.md) |
+| Unfinished .45 ACP Bullet | `tacz_c:unfinished_45acp` | [Timeless and Classics Zero: Creatified](../entries/create-timeless-and-classics-zero-tacz-port.md) |
+| Unfinished 4.6mm AP Bullet Casing | `tacz_c:unfinished_4630` | [Timeless and Classics Zero: Creatified](../entries/create-timeless-and-classics-zero-tacz-port.md) |
+| Unfinished .500 Magnum Bullet | `tacz_c:unfinished_500mag` | [Timeless and Classics Zero: Creatified](../entries/create-timeless-and-classics-zero-tacz-port.md) |
+| Unfinished .50 AE Bullet | `tacz_c:unfinished_50ae` | [Timeless and Classics Zero: Creatified](../entries/create-timeless-and-classics-zero-tacz-port.md) |
+| Unfinished .50 BMG Bullet | `tacz_c:unfinished_50bmg` | [Timeless and Classics Zero: Creatified](../entries/create-timeless-and-classics-zero-tacz-port.md) |
+| Unfinished .50 BMG Bullet Casing | `tacz_c:unfinished_case_50bmg` | [Timeless and Classics Zero: Creatified](../entries/create-timeless-and-classics-zero-tacz-port.md) |
+| Unfinished 5.45x39mm Bullet | `tacz_c:unfinished_54539` | [Timeless and Classics Zero: Creatified](../entries/create-timeless-and-classics-zero-tacz-port.md) |
+| Unfinished 5.56x45mm Bullet | `tacz_c:unfinished_55645` | [Timeless and Classics Zero: Creatified](../entries/create-timeless-and-classics-zero-tacz-port.md) |
+| Unfinished 5.7x28mm AP Bullet Casing | `tacz_c:unfinished_5728` | [Timeless and Classics Zero: Creatified](../entries/create-timeless-and-classics-zero-tacz-port.md) |
+| Unfinished 5.8mm DBP87 Bullet | `tacz_c:unfinished_5842` | [Timeless and Classics Zero: Creatified](../entries/create-timeless-and-classics-zero-tacz-port.md) |
+| Unfinished 6.8x51mm Fury Bullet | `tacz_c:unfinished_6851fury` | [Timeless and Classics Zero: Creatified](../entries/create-timeless-and-classics-zero-tacz-port.md) |
+| Unfinished 7.62x25mm Tokarev Bullet | `tacz_c:unfinished_76225` | [Timeless and Classics Zero: Creatified](../entries/create-timeless-and-classics-zero-tacz-port.md) |
+| Unfinished 7.62x39mm Bullet | `tacz_c:unfinished_76239` | [Timeless and Classics Zero: Creatified](../entries/create-timeless-and-classics-zero-tacz-port.md) |
+| Unfinished 7.62x54mm Bullet | `tacz_c:unfinished_76254` | [Timeless and Classics Zero: Creatified](../entries/create-timeless-and-classics-zero-tacz-port.md) |
+| Unfinished 8mm Mauser Bullet | `tacz_c:unfinished_792x57` | [Timeless and Classics Zero: Creatified](../entries/create-timeless-and-classics-zero-tacz-port.md) |
+| Unfinished 9mm Bullet | `tacz_c:unfinished_9mm` | [Timeless and Classics Zero: Creatified](../entries/create-timeless-and-classics-zero-tacz-port.md) |
+| Unfinished Cartridge Primers Cups | `tacz_c:unfinished_primers` | [Timeless and Classics Zero: Creatified](../entries/create-timeless-and-classics-zero-tacz-port.md) |
+| Unfinished Large Cartridge Bullet | `tacz_c:unfinished_large_bullet` | [Timeless and Classics Zero: Creatified](../entries/create-timeless-and-classics-zero-tacz-port.md) |
+| Unfinished RPG-7 Rocket | `tacz_c:unfinished_rpg_rocket` | [Timeless and Classics Zero: Creatified](../entries/create-timeless-and-classics-zero-tacz-port.md) |
+| Universal Assembler | `appliedtacz:tacz_assembler_universal` | [AppliedTaCZ](../entries/applied-tacz.md) |
+| Universal Storage | `mekanism_utilities:universal_storage` | [Mekanism:Utilities](../entries/mekanism-utilities.md) |
+| Unprepared 12 Gauge Base | `tacz_c:case_12g` | [Timeless and Classics Zero: Creatified](../entries/create-timeless-and-classics-zero-tacz-port.md) |
+| Unprepared .22 Winchester Magnum Bullet Casing | `tacz_c:case_22wmr` | [Timeless and Classics Zero: Creatified](../entries/create-timeless-and-classics-zero-tacz-port.md) |
+| Unprepared .30-06 Springfield Bullet Casing | `tacz_c:case_3006` | [Timeless and Classics Zero: Creatified](../entries/create-timeless-and-classics-zero-tacz-port.md) |
+| Unprepared .308 Winchester Bullet Casing | `tacz_c:case_308` | [Timeless and Classics Zero: Creatified](../entries/create-timeless-and-classics-zero-tacz-port.md) |
+| Unprepared .338 Lapua Bullet Casing | `tacz_c:case_338` | [Timeless and Classics Zero: Creatified](../entries/create-timeless-and-classics-zero-tacz-port.md) |
+| Unprepared .357 Magnum Bullet Casing | `tacz_c:case_357mag` | [Timeless and Classics Zero: Creatified](../entries/create-timeless-and-classics-zero-tacz-port.md) |
+| Unprepared 40mm Grenade Booster Charge | `tacz_c:booster_charge_40mm` | [Timeless and Classics Zero: Creatified](../entries/create-timeless-and-classics-zero-tacz-port.md) |
+| Unprepared 45-70 Bullet Casing | `tacz_c:case_4570` | [Timeless and Classics Zero: Creatified](../entries/create-timeless-and-classics-zero-tacz-port.md) |
+| Unprepared .45 ACP Bullet Casing | `tacz_c:case_45acp` | [Timeless and Classics Zero: Creatified](../entries/create-timeless-and-classics-zero-tacz-port.md) |
+| Unprepared 4.6mm AP Bullet Casing | `tacz_c:case_4630` | [Timeless and Classics Zero: Creatified](../entries/create-timeless-and-classics-zero-tacz-port.md) |
+| Unprepared .500 Magnum Bullet Casing | `tacz_c:case_500mag` | [Timeless and Classics Zero: Creatified](../entries/create-timeless-and-classics-zero-tacz-port.md) |
+| Unprepared .50 AE Bullet Casing | `tacz_c:case_50ae` | [Timeless and Classics Zero: Creatified](../entries/create-timeless-and-classics-zero-tacz-port.md) |
+| Unprepared .50 BMG Bullet Casing | `tacz_c:case_50bmg` | [Timeless and Classics Zero: Creatified](../entries/create-timeless-and-classics-zero-tacz-port.md) |
+| Unprepared 5.45x39mm Bullet Casing | `tacz_c:case_54539` | [Timeless and Classics Zero: Creatified](../entries/create-timeless-and-classics-zero-tacz-port.md) |
+| Unprepared 5.56x45mm Bullet Casing | `tacz_c:case_55645` | [Timeless and Classics Zero: Creatified](../entries/create-timeless-and-classics-zero-tacz-port.md) |
+| Unprepared 5.7x28mm AP Bullet Casing | `tacz_c:case_5728` | [Timeless and Classics Zero: Creatified](../entries/create-timeless-and-classics-zero-tacz-port.md) |
+| Unprepared 5.8mm DBP87 Bullet Casing | `tacz_c:case_5842` | [Timeless and Classics Zero: Creatified](../entries/create-timeless-and-classics-zero-tacz-port.md) |
+| Unprepared 6.8x51mm Fury Bullet Casing | `tacz_c:case_6851fury` | [Timeless and Classics Zero: Creatified](../entries/create-timeless-and-classics-zero-tacz-port.md) |
+| Unprepared 7.62x25mm Tokarev Bullet Casing | `tacz_c:case_76225` | [Timeless and Classics Zero: Creatified](../entries/create-timeless-and-classics-zero-tacz-port.md) |
+| Unprepared 7.62x39mm Bullet Casing | `tacz_c:case_76239` | [Timeless and Classics Zero: Creatified](../entries/create-timeless-and-classics-zero-tacz-port.md) |
+| Unprepared 7.62x54mm Bullet Casing | `tacz_c:case_76254` | [Timeless and Classics Zero: Creatified](../entries/create-timeless-and-classics-zero-tacz-port.md) |
+| Unprepared 8mm Mauser Bullet Casing | `tacz_c:case_792x57` | [Timeless and Classics Zero: Creatified](../entries/create-timeless-and-classics-zero-tacz-port.md) |
+| Unprepared 9mm Bullet Casing | `tacz_c:case_9mm` | [Timeless and Classics Zero: Creatified](../entries/create-timeless-and-classics-zero-tacz-port.md) |
+| Unstable Dimensional Gas | `mekmm:unstable_dimensional_gas` | [Mekanism:More Machine](../entries/mekanism-more-machine.md) |
+| Upgrade Base | `sophisticatedstorage:upgrade_base` | [Sophisticated Storage](../entries/sophisticated-storage.md) |
+| Upgrade Base | `sophisticatedbackpacks:upgrade_base` | [Sophisticated Backpacks](../entries/sophisticated-backpacks.md) |
+| Upgrade: Batteries | `stevescarts:upgrade_batteries` | [StevesCarts2](../entries/creeperhost-presents-steves-carts.md) |
+| Upgrade: Cart Crane | `stevescarts:upgrade_cart_crane` | [StevesCarts2](../entries/creeperhost-presents-steves-carts.md) |
+| Upgrade: Cart Deployer | `stevescarts:upgrade_cart_deployer` | [StevesCarts2](../entries/creeperhost-presents-steves-carts.md) |
+| Upgrade: Cart Modifier | `stevescarts:upgrade_cart_modifier` | [StevesCarts2](../entries/creeperhost-presents-steves-carts.md) |
+| Upgrade: CO2 friendly | `stevescarts:upgrade_cotwo_friendly` | [StevesCarts2](../entries/creeperhost-presents-steves-carts.md) |
+| Upgrade: Creative Mode | `stevescarts:upgrade_creative_mode` | [StevesCarts2](../entries/creeperhost-presents-steves-carts.md) |
+| Upgrade: Entropy | `stevescarts:upgrade_entropy` | [StevesCarts2](../entries/creeperhost-presents-steves-carts.md) |
+| Upgrade: Experienced assembler | `stevescarts:upgrade_experienced_assembler` | [StevesCarts2](../entries/creeperhost-presents-steves-carts.md) |
+| Upgrade: Generic engine | `stevescarts:upgrade_generic_engine` | [StevesCarts2](../entries/creeperhost-presents-steves-carts.md) |
+| Upgrade: Industrial espionage | `stevescarts:upgrade_industrial_espionage` | [StevesCarts2](../entries/creeperhost-presents-steves-carts.md) |
+| Upgrade: Manager Bridge | `stevescarts:upgrade_manager_bridge` | [StevesCarts2](../entries/creeperhost-presents-steves-carts.md) |
+| Upgrade: Module input | `stevescarts:upgrade_module_input` | [StevesCarts2](../entries/creeperhost-presents-steves-carts.md) |
+| Upgrade: Module knowledge | `stevescarts:upgrade_module_knowledge` | [StevesCarts2](../entries/creeperhost-presents-steves-carts.md) |
+| Upgrade: New Era | `stevescarts:upgrade_new_era` | [StevesCarts2](../entries/creeperhost-presents-steves-carts.md) |
+| Upgrade: Power Crystal | `stevescarts:upgrade_power_crystal` | [StevesCarts2](../entries/creeperhost-presents-steves-carts.md) |
+| Upgrade: Production line | `stevescarts:upgrade_production_line` | [StevesCarts2](../entries/creeperhost-presents-steves-carts.md) |
+| Upgrade: Quick Demolisher | `stevescarts:upgrade_quick_demolisher` | [StevesCarts2](../entries/creeperhost-presents-steves-carts.md) |
+| Upgrade: Redstone Control | `stevescarts:upgrade_redstone_control` | [StevesCarts2](../entries/creeperhost-presents-steves-carts.md) |
+| Upgrade: Solar Panel | `stevescarts:upgrade_solar_panel` | [StevesCarts2](../entries/creeperhost-presents-steves-carts.md) |
+| Upgrade: Thermal Engine | `stevescarts:upgrade_thermal_engine` | [StevesCarts2](../entries/creeperhost-presents-steves-carts.md) |
+| Uranium | `chemlib:uranium` | [ChemLib](../entries/chemlib.md) |
+| Uranium Block | `chemlib:uranium_metal_block` | [ChemLib](../entries/chemlib.md) |
+| Uranium Block | `alltheores:uranium_block` | [ATO - All the Ores](../entries/ato.md) |
+| Uranium Clump | `alltheores:uranium_clump` | [ATO - All the Ores](../entries/ato.md) |
+| Uranium Crystal | `alltheores:uranium_crystal` | [ATO - All the Ores](../entries/ato.md) |
+| Uranium Dust | `chemlib:uranium_dust` | [ChemLib](../entries/chemlib.md) |
+| Uranium Dust | `alltheores:uranium_dust` | [ATO - All the Ores](../entries/ato.md) |
 | Uranium Fuel Rod | `modern_industrialization:uranium_fuel_rod` | [Modern Industrialization](../entries/modern-industrialization.md) |
+| Uranium Gear | `alltheores:uranium_gear` | [ATO - All the Ores](../entries/ato.md) |
+| Uranium Ingot | `alltheores:uranium_ingot` | [ATO - All the Ores](../entries/ato.md) |
+| Uranium Ingot | `chemlib:uranium_ingot` | [ChemLib](../entries/chemlib.md) |
+| Uranium Nugget | `chemlib:uranium_nugget` | [ChemLib](../entries/chemlib.md) |
+| Uranium Nugget | `alltheores:uranium_nugget` | [ATO - All the Ores](../entries/ato.md) |
+| Uranium Ore | `alltheores:uranium_ore` | [ATO - All the Ores](../entries/ato.md) |
+| Uranium Plate | `chemlib:uranium_plate` | [ChemLib](../entries/chemlib.md) |
+| Uranium Plate | `alltheores:uranium_plate` | [ATO - All the Ores](../entries/ato.md) |
+| Uranium Rod | `alltheores:uranium_rod` | [ATO - All the Ores](../entries/ato.md) |
+| Uranium Shard | `alltheores:uranium_shard` | [ATO - All the Ores](../entries/ato.md) |
+| Urea | `chemlib:urea` | [ChemLib](../entries/chemlib.md) |
+| Urea Dust | `chemlib:urea_dust` | [ChemLib](../entries/chemlib.md) |
+| Urn of Endless Waters | `ars_elemental:everfull_urn` | [Ars Elemental](../entries/ars-elemental.md) |
 | UU Matter | `modern_industrialization:uu_matter` | [Modern Industrialization](../entries/modern-industrialization.md) |
+| UU Matter | `mekmm:uu_matter` | [Mekanism:More Machine](../entries/mekanism-more-machine.md) |
 | Vacuum Freezer | `modern_industrialization:vacuum_freezer` | [Modern Industrialization](../entries/modern-industrialization.md) |
+| Vacuum Module | `modularrouters:vacuum_module` | [Modular Routers](../entries/modular-routers.md) |
+| Vanadium | `chemlib:vanadium` | [ChemLib](../entries/chemlib.md) |
+| Vanadium Block | `chemlib:vanadium_metal_block` | [ChemLib](../entries/chemlib.md) |
+| Vanadium Dust | `chemlib:vanadium_dust` | [ChemLib](../entries/chemlib.md) |
+| Vanadium Ingot | `chemlib:vanadium_ingot` | [ChemLib](../entries/chemlib.md) |
+| Vanadium Nugget | `chemlib:vanadium_nugget` | [ChemLib](../entries/chemlib.md) |
+| Vanadium Plate | `chemlib:vanadium_plate` | [ChemLib](../entries/chemlib.md) |
+| Vertical 6-way Gearbox | `create_connected:vertical_six_way_gearbox` | [Create: Connected](../entries/create-connected.md) |
+| Vertical Brass Gearbox | `create_connected:vertical_brass_gearbox` | [Create: Connected](../entries/create-connected.md) |
+| Vertical Parallel Gearbox | `create_connected:vertical_parallel_gearbox` | [Create: Connected](../entries/create-connected.md) |
+| Vertical Refined Radiance Gearbox | `createcasing:vertical_refined_radiance_gearbox` | [Create Encased](../entries/create-encased.md) |
+| Vertical Shadow Steel Gearbox | `createcasing:vertical_shadow_steel_gearbox` | [Create Encased](../entries/create-encased.md) |
+| Vertical Zinc Gearbox | `createcasing:vertical_zinc_gearbox` | [Create Encased](../entries/create-encased.md) |
+| Vitalic Sourcelink Upgrade | `arssophisticatedcompat:vitalic_sourcelink_upgrade` | [Sophisticated Backpacks: Ars Compat](../entries/sophisticated-backpacks-ars-compat-sophisticated.md) |
+| Vitalic Sourcelink Upgrade | `arssophisticatedstoragecompat:vitalic_sourcelink_upgrade` | [Sophisticated Storage: Ars Compat](../entries/sophisticated-storage-ars-compat-sophisticated.md) |
 | Vitalis Pearl | `armageddon_mod:vitalis_pearl` | [Armageddon](../entries/armageddon.md) |
 | Voiderite | `armageddon_mod:{voiderite_ore,raw_voiderite,voiderite,voiderite_nugget,voiderite_block}` | [Armageddon](../entries/armageddon.md) |
+| Void Filter | `grimstorage:void_filter` | [Grim Storage Industries](../entries/grim-storage-industries.md) |
+| Void Module | `modularrouters:void_module` | [Modular Routers](../entries/modular-routers.md) |
+| Void Upgrade | `sophisticatedbackpacks:void_upgrade` | [Sophisticated Backpacks](../entries/sophisticated-backpacks.md) |
+| Void Upgrade | `sophisticatedstorage:void_upgrade` | [Sophisticated Storage](../entries/sophisticated-storage.md) |
+| Void Upgrade | `functionalstorage:void_upgrade` | [Functional Storage](../entries/functional-storage.md) |
+| Volcanic Sourcelink Upgrade | `arssophisticatedcompat:volcanic_sourcelink_upgrade` | [Sophisticated Backpacks: Ars Compat](../entries/sophisticated-backpacks-ars-compat-sophisticated.md) |
+| Volcanic Sourcelink Upgrade | `arssophisticatedstoragecompat:volcanic_sourcelink_upgrade` | [Sophisticated Storage: Ars Compat](../entries/sophisticated-storage-ars-compat-sophisticated.md) |
+| Warm hat | `stevescarts:component_warm_hat` | [StevesCarts2](../entries/creeperhost-presents-steves-carts.md) |
+| Warped Cogwheel | `createcasing:warped_cogwheel` | [Create Encased](../entries/create-encased.md) |
+| Warped Crafting Table | `visualworkbench:betternether/warped_crafting_table` | [Visual Workbench](../entries/visual-workbench.md) |
+| Warped Drawer (1x1) | `functionalstorage:warped_1` | [Functional Storage](../entries/functional-storage.md) |
+| Warped Drawer (1x2) | `functionalstorage:warped_2` | [Functional Storage](../entries/functional-storage.md) |
+| Warped Drawer (2x2) | `functionalstorage:warped_4` | [Functional Storage](../entries/functional-storage.md) |
+| Warped Large Cogwheel | `createcasing:warped_large_cogwheel` | [Create Encased](../entries/create-encased.md) |
+| Warped Shaft | `createcasing:warped_shaft` | [Create Encased](../entries/create-encased.md) |
+| Warped Storage Connector | `sophisticatedstorage:warped_storage_connector` | [Sophisticated Storage](../entries/sophisticated-storage.md) |
+| Warping Spell Prism | `ars_controle:warping_spell_prism` | [Ars Controle](../entries/ars-controle.md) |
+| Warp Nexus | `ars_additions:warp_nexus` | [Ars Additions](../entries/ars-additions.md) |
+| Warp Scroll Holder | `ars_controle:scroll_holder` | [Ars Controle](../entries/ars-controle.md) |
+| Wart Crafting Table | `visualworkbench:betternether/wart_crafting_table` | [Visual Workbench](../entries/visual-workbench.md) |
+| Water | `chemlib:water` | [ChemLib](../entries/chemlib.md) |
+| Water Drain | `smartstock:water_drain` | [Smartstock](../entries/smartstock.md) |
+| Water Faucet | `smartstock:water_faucet` | [Smartstock](../entries/smartstock.md) |
+| Water Generator Upgrade | `functionalstorage:water_generator_upgrade` | [Functional Storage](../entries/functional-storage.md) |
+| Water Infused Turret | `ars_elemental:water_turret` | [Ars Elemental](../entries/ars-elemental.md) |
 | Water Pump | `modern_industrialization:{bronze,steel,electric}_water_pump` | [Modern Industrialization](../entries/modern-industrialization.md) |
+| Weathered Iron Adjustable Chain Gearshift | `createcasing:weathered_iron_adjustable_chain_gearshift` | [Create Encased](../entries/create-encased.md) |
+| Weathered Iron Automatic Clutch | `createcasing:weathered_iron_automatic_clutch` | [Create Encased](../entries/create-encased.md) |
+| Weathered Iron Chain Conveyor | `createcasing:weathered_iron_chain_conveyor` | [Create Encased](../entries/create-encased.md) |
+| Weathered Iron Clutch | `createcasing:weathered_iron_clutch` | [Create Encased](../entries/create-encased.md) |
+| Weathered Iron Configurable Gearbox | `createcasing:weathered_iron_configurable_gearbox` | [Create Encased](../entries/create-encased.md) |
+| Weathered Iron Deployer | `createcasing:weathered_iron_deployer` | [Create Encased](../entries/create-encased.md) |
+| Weathered Iron Depot | `createcasing:weathered_iron_depot` | [Create Encased](../entries/create-encased.md) |
+| Weathered Iron Encased Acacia Cogwheel | `createcasing:weathered_iron_encased_acacia_cogwheel` | [Create Encased](../entries/create-encased.md) |
+| Weathered Iron Encased Acacia Large Cogwheel | `createcasing:weathered_iron_encased_acacia_large_cogwheel` | [Create Encased](../entries/create-encased.md) |
+| Weathered Iron Encased Acacia Shaft | `createcasing:weathered_iron_encased_acacia_shaft` | [Create Encased](../entries/create-encased.md) |
+| Weathered Iron Encased Andesite Cogwheel | `createcasing:weathered_iron_encased_andesite_cogwheel` | [Create Encased](../entries/create-encased.md) |
+| Weathered Iron Encased Andesite Fluid Pipe | `createcasing:weathered_iron_encased_andesite_fluid_pipe` | [Create Encased](../entries/create-encased.md) |
+| Weathered Iron Encased Andesite Large Cogwheel | `createcasing:weathered_iron_encased_andesite_large_cogwheel` | [Create Encased](../entries/create-encased.md) |
+| Weathered Iron Encased Bamboo Cogwheel | `createcasing:weathered_iron_encased_bamboo_cogwheel` | [Create Encased](../entries/create-encased.md) |
+| Weathered Iron Encased Bamboo Large Cogwheel | `createcasing:weathered_iron_encased_bamboo_large_cogwheel` | [Create Encased](../entries/create-encased.md) |
+| Weathered Iron Encased Bamboo Shaft | `createcasing:weathered_iron_encased_bamboo_shaft` | [Create Encased](../entries/create-encased.md) |
+| Weathered Iron Encased Birch Cogwheel | `createcasing:weathered_iron_encased_birch_cogwheel` | [Create Encased](../entries/create-encased.md) |
+| Weathered Iron Encased Birch Large Cogwheel | `createcasing:weathered_iron_encased_birch_large_cogwheel` | [Create Encased](../entries/create-encased.md) |
+| Weathered Iron Encased Birch Shaft | `createcasing:weathered_iron_encased_birch_shaft` | [Create Encased](../entries/create-encased.md) |
+| Weathered Iron Encased Brass Cogwheel | `createcasing:weathered_iron_encased_brass_cogwheel` | [Create Encased](../entries/create-encased.md) |
+| Weathered Iron Encased Brass Fluid Pipe | `createcasing:weathered_iron_encased_brass_fluid_pipe` | [Create Encased](../entries/create-encased.md) |
+| Weathered Iron Encased Brass Large Cogwheel | `createcasing:weathered_iron_encased_brass_large_cogwheel` | [Create Encased](../entries/create-encased.md) |
+| Weathered Iron Encased Brass Shaft | `createcasing:weathered_iron_encased_brass_shaft` | [Create Encased](../entries/create-encased.md) |
+| Weathered Iron Encased Chain Drive | `createcasing:weathered_iron_encased_chain_drive` | [Create Encased](../entries/create-encased.md) |
+| Weathered Iron Encased Cherry Cogwheel | `createcasing:weathered_iron_encased_cherry_cogwheel` | [Create Encased](../entries/create-encased.md) |
+| Weathered Iron Encased Cherry Large Cogwheel | `createcasing:weathered_iron_encased_cherry_large_cogwheel` | [Create Encased](../entries/create-encased.md) |
+| Weathered Iron Encased Cherry Shaft | `createcasing:weathered_iron_encased_cherry_shaft` | [Create Encased](../entries/create-encased.md) |
+| Weathered Iron Encased Cogwheel | `createcasing:weathered_iron_encased_cogwheel` | [Create Encased](../entries/create-encased.md) |
+| Weathered Iron Encased Copper Cogwheel | `createcasing:weathered_iron_encased_copper_cogwheel` | [Create Encased](../entries/create-encased.md) |
+| Weathered Iron Encased Copper Large Cogwheel | `createcasing:weathered_iron_encased_copper_large_cogwheel` | [Create Encased](../entries/create-encased.md) |
+| Weathered Iron Encased Copper Shaft | `createcasing:weathered_iron_encased_copper_shaft` | [Create Encased](../entries/create-encased.md) |
+| Weathered Iron Encased Crimson Cogwheel | `createcasing:weathered_iron_encased_crimson_cogwheel` | [Create Encased](../entries/create-encased.md) |
+| Weathered Iron Encased Crimson Large Cogwheel | `createcasing:weathered_iron_encased_crimson_large_cogwheel` | [Create Encased](../entries/create-encased.md) |
+| Weathered Iron Encased Crimson Shaft | `createcasing:weathered_iron_encased_crimson_shaft` | [Create Encased](../entries/create-encased.md) |
+| Weathered Iron Encased Dark Oak Cogwheel | `createcasing:weathered_iron_encased_dark_oak_cogwheel` | [Create Encased](../entries/create-encased.md) |
+| Weathered Iron Encased Dark Oak Large Cogwheel | `createcasing:weathered_iron_encased_dark_oak_large_cogwheel` | [Create Encased](../entries/create-encased.md) |
+| Weathered Iron Encased Dark Oak Shaft | `createcasing:weathered_iron_encased_dark_oak_shaft` | [Create Encased](../entries/create-encased.md) |
+| Weathered Iron Encased Fan | `createcasing:weathered_iron_encased_fan` | [Create Encased](../entries/create-encased.md) |
+| Weathered Iron Encased Fluid Pipe | `createcasing:weathered_iron_encased_fluid_pipe` | [Create Encased](../entries/create-encased.md) |
+| Weathered Iron Encased Glass Shaft | `createcasing:weathered_iron_encased_glass_shaft` | [Create Encased](../entries/create-encased.md) |
+| Weathered Iron Encased Jungle Cogwheel | `createcasing:weathered_iron_encased_jungle_cogwheel` | [Create Encased](../entries/create-encased.md) |
+| Weathered Iron Encased Jungle Large Cogwheel | `createcasing:weathered_iron_encased_jungle_large_cogwheel` | [Create Encased](../entries/create-encased.md) |
+| Weathered Iron Encased Jungle Shaft | `createcasing:weathered_iron_encased_jungle_shaft` | [Create Encased](../entries/create-encased.md) |
+| Weathered Iron Encased Large Cogwheel | `createcasing:weathered_iron_encased_large_cogwheel` | [Create Encased](../entries/create-encased.md) |
+| Weathered Iron Encased Mangrove Cogwheel | `createcasing:weathered_iron_encased_mangrove_cogwheel` | [Create Encased](../entries/create-encased.md) |
+| Weathered Iron Encased Mangrove Large Cogwheel | `createcasing:weathered_iron_encased_mangrove_large_cogwheel` | [Create Encased](../entries/create-encased.md) |
+| Weathered Iron Encased Mangrove Shaft | `createcasing:weathered_iron_encased_mangrove_shaft` | [Create Encased](../entries/create-encased.md) |
+| Weathered Iron Encased MLDEG Shaft | `createcasing:weathered_iron_encased_mldeg_shaft` | [Create Encased](../entries/create-encased.md) |
+| Weathered Iron Encased Oak Cogwheel | `createcasing:weathered_iron_encased_oak_cogwheel` | [Create Encased](../entries/create-encased.md) |
+| Weathered Iron Encased Oak Large Cogwheel | `createcasing:weathered_iron_encased_oak_large_cogwheel` | [Create Encased](../entries/create-encased.md) |
+| Weathered Iron Encased Oak Shaft | `createcasing:weathered_iron_encased_oak_shaft` | [Create Encased](../entries/create-encased.md) |
+| Weathered Iron Encased Shaft | `createcasing:weathered_iron_encased_shaft` | [Create Encased](../entries/create-encased.md) |
+| Weathered Iron Encased Spruce Shaft | `createcasing:weathered_iron_encased_spruce_shaft` | [Create Encased](../entries/create-encased.md) |
+| Weathered Iron Encased Warped Cogwheel | `createcasing:weathered_iron_encased_warped_cogwheel` | [Create Encased](../entries/create-encased.md) |
+| Weathered Iron Encased Warped Large Cogwheel | `createcasing:weathered_iron_encased_warped_large_cogwheel` | [Create Encased](../entries/create-encased.md) |
+| Weathered Iron Encased Warped Shaft | `createcasing:weathered_iron_encased_warped_shaft` | [Create Encased](../entries/create-encased.md) |
+| Weathered Iron Encased Zinc Cogwheel | `createcasing:weathered_iron_encased_zinc_cogwheel` | [Create Encased](../entries/create-encased.md) |
+| Weathered Iron Encased Zinc Fluid Pipe | `createcasing:weathered_iron_encased_zinc_fluid_pipe` | [Create Encased](../entries/create-encased.md) |
+| Weathered Iron Encased Zinc Large Cogwheel | `createcasing:weathered_iron_encased_zinc_large_cogwheel` | [Create Encased](../entries/create-encased.md) |
+| Weathered Iron Encased Zinc Shaft | `createcasing:weathered_iron_encased_zinc_shaft` | [Create Encased](../entries/create-encased.md) |
+| Weathered Iron Gearbox | `createcasing:weathered_iron_gearbox` | [Create Encased](../entries/create-encased.md) |
+| Weathered Iron Gearshift | `createcasing:weathered_iron_gearshift` | [Create Encased](../entries/create-encased.md) |
+| Weathered Iron Mechanical Drill | `createcasing:weathered_iron_mechanical_drill` | [Create Encased](../entries/create-encased.md) |
+| Weathered Iron Mechanical Harvester | `createcasing:weathered_iron_mechanical_harvester` | [Create Encased](../entries/create-encased.md) |
+| Weathered Iron Mechanical Plough | `createcasing:weathered_iron_mechanical_plough` | [Create Encased](../entries/create-encased.md) |
+| Weathered Iron Mechanical Roller | `createcasing:weathered_iron_mechanical_roller` | [Create Encased](../entries/create-encased.md) |
+| Weathered Iron Mechanical Saw | `createcasing:weathered_iron_mechanical_saw` | [Create Encased](../entries/create-encased.md) |
+| Weathered Iron Mixer | `createcasing:weathered_iron_mixer` | [Create Encased](../entries/create-encased.md) |
+| Weathered Iron Portable Storage Interface | `createcasing:weathered_iron_portable_storage_interface` | [Create Encased](../entries/create-encased.md) |
+| Weathered Iron Press | `createcasing:weathered_iron_press` | [Create Encased](../entries/create-encased.md) |
+| Weathered Iron Sheet | `createcasing:weathered_iron_sheet` | [Create Encased](../entries/create-encased.md) |
+| Weathered Iron Vertical Gearbox | `createcasing:vertical_weathered_iron_gearbox` | [Create Encased](../entries/create-encased.md) |
+| Wheel | `stevescarts:component_wheel` | [StevesCarts2](../entries/creeperhost-presents-steves-carts.md) |
+| Whispering Pipe Upgrade | `grimpipes:whispering_upgrade` | [Grim Pipe Industries](../entries/grim-pipe-industries.md) |
+| White Cement | `createdieselgenerators:white_cement` | [Create: Diesel Generators](../entries/create-diesel-generators.md) |
+| White Cement Bucket | `createdieselgenerators:white_cement_bucket` | [Create: Diesel Generators](../entries/create-diesel-generators.md) |
+| White Concrete Encased Fluid Pipe | `createdieselgenerators:white_concrete_encased_fluid_pipe` | [Create: Diesel Generators](../entries/create-diesel-generators.md) |
+| White Dye | `create_dragons_plus:white_dye` | [Create: Dragons Plus](../entries/create-dragons-plus.md) |
+| White Dye Bucket | `create_dragons_plus:white_dye_bucket` | [Create: Dragons Plus](../entries/create-dragons-plus.md) |
+| White Elevator | `elevatorid:elevator_white` | [ElevatorMod](../entries/openblocks-elevator.md) |
+| White Fan Dyeing Catalyst | `create_connected:white_fan_dyeing_catalyst` | [Create: Connected](../entries/create-connected.md) |
+| White Mangrove Crafting Table | `visualworkbench:biomeswevegone/white_mangrove_crafting_table` | [Visual Workbench](../entries/visual-workbench.md) |
+| Willow Crafting Table | `visualworkbench:biomeswevegone/willow_crafting_table` | [Visual Workbench](../entries/visual-workbench.md) |
+| Wind Warper Relay | `ars_elemental:air_relay` | [Ars Elemental](../entries/ars-elemental.md) |
+| Wire Cutters | `createdieselgenerators:wire_cutters` | [Create: Diesel Generators](../entries/create-diesel-generators.md) |
+| Wireless Ammo Box | `applied_ammo_box:ammo_box` | [Applied Ammo Box](../entries/tacz-applied-ammo-box.md) |
+| Wireless Charging Station | `mekmm:wireless_charging_station` | [Mekanism:More Machine](../entries/mekanism-more-machine.md) |
+| Wireless Export Bus | `grimstorage:wireless_export_bus` | [Grim Storage Industries](../entries/grim-storage-industries.md) |
+| Wireless Import Bus | `grimstorage:wireless_import_bus` | [Grim Storage Industries](../entries/grim-storage-industries.md) |
+| Wireless Machine Bus | `grimstorage:wireless_machine_bus` | [Grim Storage Industries](../entries/grim-storage-industries.md) |
+| Wireless Router | `xnet:wireless_router` | [XNet](../entries/xnet.md) |
+| Wireless Terminal | `smartstock:wireless_terminal` | [Smartstock](../entries/smartstock.md) |
+| Wireless Terminal | `grimstorage:wireless_terminal` | [Grim Storage Industries](../entries/grim-storage-industries.md) |
+| Wireless Transmission Station | `mekmm:wireless_transmission_station` | [Mekanism:More Machine](../entries/mekanism-more-machine.md) |
 | Wiremill | `modern_industrialization:{steel,electric}_wiremill` | [Modern Industrialization](../entries/modern-industrialization.md) |
 | Wires and fine wires | `modern_industrialization:*_wire` | [Modern Industrialization](../entries/modern-industrialization.md) |
+| Wisewood Cabinet | `farmers_spell:wisewood_cabinet` | [Farmer's Spell 'n Spell Book](../entries/farmers-spell.md) |
+| Witch Hazel Crafting Table | `visualworkbench:biomeswevegone/witch_hazel_crafting_table` | [Visual Workbench](../entries/visual-workbench.md) |
+| Wither Boss Death Muffler | `mob_grinding_utils:wither_muffler` | [Mob Grinding Utils](../entries/mob-grinding-utils.md) |
 | Withered Splintered Bone | `armageddon_mod:withered_splintered_bone` | [Armageddon](../entries/armageddon.md) |
+| Wixie Automatic Stock Request Display | `ars_arcane_matrix:automatic_stock_requester` | [Ars Arcane Matrix](../entries/ars-arcane-matrix.md) |
+| Wixie Crafting Guide | `ars_arcane_matrix:crafting_guide` | [Ars Arcane Matrix](../entries/ars-arcane-matrix.md) |
+| Wixie Order Pedestal | `ars_arcane_matrix:arcane_order_pedestal` | [Ars Arcane Matrix](../entries/ars-arcane-matrix.md) |
+| Wixie Order Terminal | `ars_arcane_matrix:wixie_order_terminal` | [Ars Arcane Matrix](../entries/ars-arcane-matrix.md) |
+| Wixie Pattern Provider | `ars_arcane_matrix:wixie_pattern_provider` | [Ars Arcane Matrix](../entries/ars-arcane-matrix.md) |
+| Wixie's Enchanting Apparatus | `ars_additions:enchanting_wixie_cauldron` | [Ars Additions](../entries/ars-additions.md) |
+| Wood Chip | `createdieselgenerators:wood_chip` | [Create: Diesel Generators](../entries/create-diesel-generators.md) |
+| Wood Cutting Core | `stevescarts:component_wood_cutting_core` | [StevesCarts2](../entries/creeperhost-presents-steves-carts.md) |
+| Wood Dust | `create_blaze_burner_fuels:wood_dust` | [Create: Blaze Burner Fuels](../entries/create-blaze-burner-fuels.md) |
+| Wooden Hull | `stevescarts:module_wooden_hull` | [StevesCarts2](../entries/creeperhost-presents-steves-carts.md) |
+| Wooden Wheels | `stevescarts:component_wooden_wheels` | [StevesCarts2](../entries/creeperhost-presents-steves-carts.md) |
+| Wood Pellets | `create_blaze_burner_fuels:wood_pellets` | [Create: Blaze Burner Fuels](../entries/create-blaze-burner-fuels.md) |
+| Wraithbound Pipe Upgrade | `grimpipes:wraithbound_upgrade` | [Grim Pipe Industries](../entries/grim-pipe-industries.md) |
+| Wrapped Copycat Fence | `create_connected:wrapped_copycat_fence` | [Create: Connected](../entries/create-connected.md) |
+| Wrapped Copycat Fence Gate | `create_connected:wrapped_copycat_fence_gate` | [Create: Connected](../entries/create-connected.md) |
+| Wrapped Copycat Stairs | `create_connected:wrapped_copycat_stairs` | [Create: Connected](../entries/create-connected.md) |
+| Wrapped Copycat Wall | `create_connected:wrapped_copycat_wall` | [Create: Connected](../entries/create-connected.md) |
+| Wrench | `logisticsnetworks:wrench` | [Logistics Networks](../entries/logistics-network.md) |
+| Wrench | `moderndynamics:wrench` | [Modern Dynamics](../entries/modern-dynamics.md) |
+| Wright's Notebook | `chestwright:wright_notebook` | [Chestwright](../entries/chestwright.md) |
+| Xenon | `chemlib:xenon` | [ChemLib](../entries/chemlib.md) |
+| Xenon Gas Bucket | `chemlib:xenon_bucket` | [ChemLib](../entries/chemlib.md) |
+| Xenon Lamp | `chemlib:xenon_lamp_block` | [ChemLib](../entries/chemlib.md) |
+| Xp | `mekanism_utilities:xp` | [Mekanism:Utilities](../entries/mekanism-utilities.md) |
+| Xp Bucket | `mekanism_utilities:xp_bucket` | [Mekanism:Utilities](../entries/mekanism-utilities.md) |
+| Xp Crystal | `mekanism_utilities:xp_crystal` | [Mekanism:Utilities](../entries/mekanism-utilities.md) |
+| XP Drain Singularity Tank | `mob_grinding_utils:tank_sink` | [Mob Grinding Utils](../entries/mob-grinding-utils.md) |
+| XP Mould Blank | `mob_grinding_utils:solid_xp_mould_blank` | [Mob Grinding Utils](../entries/mob-grinding-utils.md) |
+| XP Mould Jelly Baby | `mob_grinding_utils:solid_xp_mould_baby` | [Mob Grinding Utils](../entries/mob-grinding-utils.md) |
+| Xp Tank | `mekanism_utilities:xp_tank` | [Mekanism:Utilities](../entries/mekanism-utilities.md) |
+| XP Tap | `mob_grinding_utils:xp_tap` | [Mob Grinding Utils](../entries/mob-grinding-utils.md) |
+| XP Vacuum Augment | `modularrouters:xp_vacuum_augment` | [Modular Routers](../entries/modular-routers.md) |
+| Yellow Cement | `createdieselgenerators:yellow_cement` | [Create: Diesel Generators](../entries/create-diesel-generators.md) |
+| Yellow Cement Bucket | `createdieselgenerators:yellow_cement_bucket` | [Create: Diesel Generators](../entries/create-diesel-generators.md) |
+| Yellow Concrete Encased Fluid Pipe | `createdieselgenerators:yellow_concrete_encased_fluid_pipe` | [Create: Diesel Generators](../entries/create-diesel-generators.md) |
+| Yellow Connector | `xnet:connector_yellow` | [XNet](../entries/xnet.md) |
+| Yellow Dye | `create_dragons_plus:yellow_dye` | [Create: Dragons Plus](../entries/create-dragons-plus.md) |
+| Yellow Dye Bucket | `create_dragons_plus:yellow_dye_bucket` | [Create: Dragons Plus](../entries/create-dragons-plus.md) |
+| Yellow Elevator | `elevatorid:elevator_yellow` | [ElevatorMod](../entries/openblocks-elevator.md) |
+| Yellow Fan Dyeing Catalyst | `create_connected:yellow_fan_dyeing_catalyst` | [Create: Connected](../entries/create-connected.md) |
+| Yellow Gift Ribbon | `stevescarts:component_yellow_gift_ribbon` | [StevesCarts2](../entries/creeperhost-presents-steves-carts.md) |
+| Yellow Network Cable | `xnet:netcable_yellow` | [XNet](../entries/xnet.md) |
+| Ytterbium | `chemlib:ytterbium` | [ChemLib](../entries/chemlib.md) |
+| Ytterbium Block | `chemlib:ytterbium_metal_block` | [ChemLib](../entries/chemlib.md) |
+| Ytterbium Dust | `chemlib:ytterbium_dust` | [ChemLib](../entries/chemlib.md) |
+| Ytterbium Ingot | `chemlib:ytterbium_ingot` | [ChemLib](../entries/chemlib.md) |
+| Ytterbium Nugget | `chemlib:ytterbium_nugget` | [ChemLib](../entries/chemlib.md) |
+| Ytterbium Plate | `chemlib:ytterbium_plate` | [ChemLib](../entries/chemlib.md) |
+| Yttrium | `chemlib:yttrium` | [ChemLib](../entries/chemlib.md) |
+| Yttrium Block | `chemlib:yttrium_metal_block` | [ChemLib](../entries/chemlib.md) |
+| Yttrium Dust | `chemlib:yttrium_dust` | [ChemLib](../entries/chemlib.md) |
+| Yttrium Ingot | `chemlib:yttrium_ingot` | [ChemLib](../entries/chemlib.md) |
+| Yttrium Nugget | `chemlib:yttrium_nugget` | [ChemLib](../entries/chemlib.md) |
+| Yttrium Plate | `chemlib:yttrium_plate` | [ChemLib](../entries/chemlib.md) |
+| Zelkova Crafting Table | `visualworkbench:biomeswevegone/zelkova_crafting_table` | [Visual Workbench](../entries/visual-workbench.md) |
+| Zinc | `chemlib:zinc` | [ChemLib](../entries/chemlib.md) |
+| Zinc Adjustable Chain Gearshift | `createcasing:zinc_adjustable_chain_gearshift` | [Create Encased](../entries/create-encased.md) |
+| Zinc Automatic Clutch | `createcasing:zinc_automatic_clutch` | [Create Encased](../entries/create-encased.md) |
+| Zinc Block | `chemlib:zinc_metal_block` | [ChemLib](../entries/chemlib.md) |
+| Zinc Block | `alltheores:zinc_block` | [ATO - All the Ores](../entries/ato.md) |
+| Zinc Carbonate | `chemlib:zinc_carbonate` | [ChemLib](../entries/chemlib.md) |
+| Zinc Carbonate Dust | `chemlib:zinc_carbonate_dust` | [ChemLib](../entries/chemlib.md) |
+| Zinc Casing | `createcasing:zinc_casing` | [Create Encased](../entries/create-encased.md) |
+| Zinc Chain Conveyor | `createcasing:zinc_chain_conveyor` | [Create Encased](../entries/create-encased.md) |
+| Zinc Clump | `alltheores:zinc_clump` | [ATO - All the Ores](../entries/ato.md) |
+| Zinc Clutch | `createcasing:zinc_clutch` | [Create Encased](../entries/create-encased.md) |
+| Zinc Cogwheel | `createcasing:zinc_cogwheel` | [Create Encased](../entries/create-encased.md) |
+| Zinc Configurable Gearbox | `createcasing:zinc_configurable_gearbox` | [Create Encased](../entries/create-encased.md) |
+| Zinc Crystal | `alltheores:zinc_crystal` | [ATO - All the Ores](../entries/ato.md) |
+| Zinc Deployer | `createcasing:zinc_deployer` | [Create Encased](../entries/create-encased.md) |
+| Zinc Depot | `createcasing:zinc_depot` | [Create Encased](../entries/create-encased.md) |
+| Zinc Dust | `chemlib:zinc_dust` | [ChemLib](../entries/chemlib.md) |
+| Zinc Dust | `alltheores:zinc_dust` | [ATO - All the Ores](../entries/ato.md) |
+| Zinc Encased Acacia Cogwheel | `createcasing:zinc_encased_acacia_cogwheel` | [Create Encased](../entries/create-encased.md) |
+| Zinc Encased Acacia Large Cogwheel | `createcasing:zinc_encased_acacia_large_cogwheel` | [Create Encased](../entries/create-encased.md) |
+| Zinc Encased Acacia Shaft | `createcasing:zinc_encased_acacia_shaft` | [Create Encased](../entries/create-encased.md) |
+| Zinc Encased Andesite Cogwheel | `createcasing:zinc_encased_andesite_cogwheel` | [Create Encased](../entries/create-encased.md) |
+| Zinc Encased Andesite Fluid Pipe | `createcasing:zinc_encased_andesite_fluid_pipe` | [Create Encased](../entries/create-encased.md) |
+| Zinc Encased Andesite Large Cogwheel | `createcasing:zinc_encased_andesite_large_cogwheel` | [Create Encased](../entries/create-encased.md) |
+| Zinc Encased Bamboo Cogwheel | `createcasing:zinc_encased_bamboo_cogwheel` | [Create Encased](../entries/create-encased.md) |
+| Zinc Encased Bamboo Large Cogwheel | `createcasing:zinc_encased_bamboo_large_cogwheel` | [Create Encased](../entries/create-encased.md) |
+| Zinc Encased Bamboo Shaft | `createcasing:zinc_encased_bamboo_shaft` | [Create Encased](../entries/create-encased.md) |
+| Zinc Encased Birch Cogwheel | `createcasing:zinc_encased_birch_cogwheel` | [Create Encased](../entries/create-encased.md) |
+| Zinc Encased Birch Large Cogwheel | `createcasing:zinc_encased_birch_large_cogwheel` | [Create Encased](../entries/create-encased.md) |
+| Zinc Encased Birch Shaft | `createcasing:zinc_encased_birch_shaft` | [Create Encased](../entries/create-encased.md) |
+| Zinc Encased Brass Cogwheel | `createcasing:zinc_encased_brass_cogwheel` | [Create Encased](../entries/create-encased.md) |
+| Zinc Encased Brass Fluid Pipe | `createcasing:zinc_encased_brass_fluid_pipe` | [Create Encased](../entries/create-encased.md) |
+| Zinc Encased Brass Large Cogwheel | `createcasing:zinc_encased_brass_large_cogwheel` | [Create Encased](../entries/create-encased.md) |
+| Zinc Encased Brass Shaft | `createcasing:zinc_encased_brass_shaft` | [Create Encased](../entries/create-encased.md) |
+| Zinc Encased Chain Drive | `createcasing:zinc_encased_chain_drive` | [Create Encased](../entries/create-encased.md) |
+| Zinc Encased Cherry Cogwheel | `createcasing:zinc_encased_cherry_cogwheel` | [Create Encased](../entries/create-encased.md) |
+| Zinc Encased Cherry Large Cogwheel | `createcasing:zinc_encased_cherry_large_cogwheel` | [Create Encased](../entries/create-encased.md) |
+| Zinc Encased Cherry Shaft | `createcasing:zinc_encased_cherry_shaft` | [Create Encased](../entries/create-encased.md) |
+| Zinc Encased Cogwheel | `createcasing:zinc_encased_cogwheel` | [Create Encased](../entries/create-encased.md) |
+| Zinc Encased Copper Cogwheel | `createcasing:zinc_encased_copper_cogwheel` | [Create Encased](../entries/create-encased.md) |
+| Zinc Encased Copper Large Cogwheel | `createcasing:zinc_encased_copper_large_cogwheel` | [Create Encased](../entries/create-encased.md) |
+| Zinc Encased Copper Shaft | `createcasing:zinc_encased_copper_shaft` | [Create Encased](../entries/create-encased.md) |
+| Zinc Encased Crimson Cogwheel | `createcasing:zinc_encased_crimson_cogwheel` | [Create Encased](../entries/create-encased.md) |
+| Zinc Encased Crimson Large Cogwheel | `createcasing:zinc_encased_crimson_large_cogwheel` | [Create Encased](../entries/create-encased.md) |
+| Zinc Encased Crimson Shaft | `createcasing:zinc_encased_crimson_shaft` | [Create Encased](../entries/create-encased.md) |
+| Zinc Encased Dark Oak Cogwheel | `createcasing:zinc_encased_dark_oak_cogwheel` | [Create Encased](../entries/create-encased.md) |
+| Zinc Encased Dark Oak Large Cogwheel | `createcasing:zinc_encased_dark_oak_large_cogwheel` | [Create Encased](../entries/create-encased.md) |
+| Zinc Encased Dark Oak Shaft | `createcasing:zinc_encased_dark_oak_shaft` | [Create Encased](../entries/create-encased.md) |
+| Zinc Encased Fan | `createcasing:zinc_encased_fan` | [Create Encased](../entries/create-encased.md) |
+| Zinc Encased Fluid Pipe | `createcasing:zinc_encased_fluid_pipe` | [Create Encased](../entries/create-encased.md) |
+| Zinc Encased Glass Shaft | `createcasing:zinc_encased_glass_shaft` | [Create Encased](../entries/create-encased.md) |
+| Zinc Encased Jungle Cogwheel | `createcasing:zinc_encased_jungle_cogwheel` | [Create Encased](../entries/create-encased.md) |
+| Zinc Encased Jungle Large Cogwheel | `createcasing:zinc_encased_jungle_large_cogwheel` | [Create Encased](../entries/create-encased.md) |
+| Zinc Encased Jungle Shaft | `createcasing:zinc_encased_jungle_shaft` | [Create Encased](../entries/create-encased.md) |
+| Zinc Encased Large Cogwheel | `createcasing:zinc_encased_large_cogwheel` | [Create Encased](../entries/create-encased.md) |
+| Zinc Encased Mangrove Cogwheel | `createcasing:zinc_encased_mangrove_cogwheel` | [Create Encased](../entries/create-encased.md) |
+| Zinc Encased Mangrove Large Cogwheel | `createcasing:zinc_encased_mangrove_large_cogwheel` | [Create Encased](../entries/create-encased.md) |
+| Zinc Encased Mangrove Shaft | `createcasing:zinc_encased_mangrove_shaft` | [Create Encased](../entries/create-encased.md) |
+| Zinc Encased MLDEG Shaft | `createcasing:zinc_encased_mldeg_shaft` | [Create Encased](../entries/create-encased.md) |
+| Zinc Encased Oak Cogwheel | `createcasing:zinc_encased_oak_cogwheel` | [Create Encased](../entries/create-encased.md) |
+| Zinc Encased Oak Large Cogwheel | `createcasing:zinc_encased_oak_large_cogwheel` | [Create Encased](../entries/create-encased.md) |
+| Zinc Encased Oak Shaft | `createcasing:zinc_encased_oak_shaft` | [Create Encased](../entries/create-encased.md) |
+| Zinc Encased Shaft | `createcasing:zinc_encased_shaft` | [Create Encased](../entries/create-encased.md) |
+| Zinc Encased Spruce Shaft | `createcasing:zinc_encased_spruce_shaft` | [Create Encased](../entries/create-encased.md) |
+| Zinc Encased Warped Cogwheel | `createcasing:zinc_encased_warped_cogwheel` | [Create Encased](../entries/create-encased.md) |
+| Zinc Encased Warped Large Cogwheel | `createcasing:zinc_encased_warped_large_cogwheel` | [Create Encased](../entries/create-encased.md) |
+| Zinc Encased Warped Shaft | `createcasing:zinc_encased_warped_shaft` | [Create Encased](../entries/create-encased.md) |
+| Zinc Encased Zinc Cogwheel | `createcasing:zinc_encased_zinc_cogwheel` | [Create Encased](../entries/create-encased.md) |
+| Zinc Encased Zinc Fluid Pipe | `createcasing:zinc_encased_zinc_fluid_pipe` | [Create Encased](../entries/create-encased.md) |
+| Zinc Encased Zinc Large Cogwheel | `createcasing:zinc_encased_zinc_large_cogwheel` | [Create Encased](../entries/create-encased.md) |
+| Zinc Encased Zinc Shaft | `createcasing:zinc_encased_zinc_shaft` | [Create Encased](../entries/create-encased.md) |
+| Zinc Fluid Pipe | `createcasing:zinc_fluid_pipe` | [Create Encased](../entries/create-encased.md) |
+| Zinc Fluid Tank | `createcasing:zinc_fluid_tank` | [Create Encased](../entries/create-encased.md) |
+| Zinc Fluid Valve | `createcasing:zinc_fluid_valve` | [Create Encased](../entries/create-encased.md) |
+| Zinc Gear | `alltheores:zinc_gear` | [ATO - All the Ores](../entries/ato.md) |
+| Zinc Gearbox | `createcasing:zinc_gearbox` | [Create Encased](../entries/create-encased.md) |
+| Zinc Gearshift | `createcasing:zinc_gearshift` | [Create Encased](../entries/create-encased.md) |
+| Zinc Glass Fluid Pipe | `createcasing:zinc_glass_fluid_pipe` | [Create Encased](../entries/create-encased.md) |
+| Zinc Hose Pulley | `createcasing:zinc_hose_pulley` | [Create Encased](../entries/create-encased.md) |
+| Zinc Hydroxide | `chemlib:zinc_hydroxide` | [ChemLib](../entries/chemlib.md) |
+| Zinc Hydroxide Dust | `chemlib:zinc_hydroxide_dust` | [ChemLib](../entries/chemlib.md) |
+| Zinc Ingot | `alltheores:zinc_ingot` | [ATO - All the Ores](../entries/ato.md) |
+| Zinc Ingot | `chemlib:zinc_ingot` | [ChemLib](../entries/chemlib.md) |
+| Zinc Item Drain | `createcasing:zinc_item_drain` | [Create Encased](../entries/create-encased.md) |
+| Zinc Large Cogwheel | `createcasing:zinc_large_cogwheel` | [Create Encased](../entries/create-encased.md) |
+| Zinc Mechanical Drill | `createcasing:zinc_mechanical_drill` | [Create Encased](../entries/create-encased.md) |
+| Zinc Mechanical Harvester | `createcasing:zinc_mechanical_harvester` | [Create Encased](../entries/create-encased.md) |
+| Zinc Mechanical Plough | `createcasing:zinc_mechanical_plough` | [Create Encased](../entries/create-encased.md) |
+| Zinc Mechanical Pump | `createcasing:zinc_mechanical_pump` | [Create Encased](../entries/create-encased.md) |
+| Zinc Mechanical Roller | `createcasing:zinc_mechanical_roller` | [Create Encased](../entries/create-encased.md) |
+| Zinc Mechanical Saw | `createcasing:zinc_mechanical_saw` | [Create Encased](../entries/create-encased.md) |
+| Zinc Mixer | `createcasing:zinc_mixer` | [Create Encased](../entries/create-encased.md) |
+| Zinc Nitrate | `chemlib:zinc_nitrate` | [ChemLib](../entries/chemlib.md) |
+| Zinc Nitrate Dust | `chemlib:zinc_nitrate_dust` | [ChemLib](../entries/chemlib.md) |
+| Zinc Nugget | `chemlib:zinc_nugget` | [ChemLib](../entries/chemlib.md) |
+| Zinc Nugget | `alltheores:zinc_nugget` | [ATO - All the Ores](../entries/ato.md) |
+| Zinc Ore | `alltheores:zinc_ore` | [ATO - All the Ores](../entries/ato.md) |
+| Zinc Oxide | `chemlib:zinc_oxide` | [ChemLib](../entries/chemlib.md) |
+| Zinc Oxide Dust | `chemlib:zinc_oxide_dust` | [ChemLib](../entries/chemlib.md) |
+| Zinc Plate | `chemlib:zinc_plate` | [ChemLib](../entries/chemlib.md) |
+| Zinc Plate | `alltheores:zinc_plate` | [ATO - All the Ores](../entries/ato.md) |
+| Zinc Portable Fluid Interface | `createcasing:zinc_portable_fluid_interface` | [Create Encased](../entries/create-encased.md) |
+| Zinc Portable Storage Interface | `createcasing:zinc_portable_storage_interface` | [Create Encased](../entries/create-encased.md) |
+| Zinc Press | `createcasing:zinc_press` | [Create Encased](../entries/create-encased.md) |
+| Zinc Rod | `alltheores:zinc_rod` | [ATO - All the Ores](../entries/ato.md) |
+| Zinc Shaft | `createcasing:zinc_shaft` | [Create Encased](../entries/create-encased.md) |
+| Zinc Shard | `alltheores:zinc_shard` | [ATO - All the Ores](../entries/ato.md) |
+| Zinc Sheet | `createaddition:zinc_sheet` | [Create Crafts & Additions](../entries/createaddition.md) |
+| Zinc Sheet | `createcasing:zinc_sheet` | [Create Encased](../entries/create-encased.md) |
+| Zinc Smart Fluid Pipe | `createcasing:zinc_smart_fluid_pipe` | [Create Encased](../entries/create-encased.md) |
+| Zinc Spout | `createcasing:zinc_spout` | [Create Encased](../entries/create-encased.md) |
+| Zinc Steam Engine | `createcasing:zinc_steam_engine` | [Create Encased](../entries/create-encased.md) |
+| Zinc Steam Whistle | `createcasing:zinc_steam_whistle` | [Create Encased](../entries/create-encased.md) |
+| Zinc Sulfate | `chemlib:zinc_sulfate` | [ChemLib](../entries/chemlib.md) |
+| Zinc Sulfate Dust | `chemlib:zinc_sulfate_dust` | [ChemLib](../entries/chemlib.md) |
+| Zinc Sulfide | `chemlib:zinc_sulfide` | [ChemLib](../entries/chemlib.md) |
+| Zinc Sulfide Dust | `chemlib:zinc_sulfide_dust` | [ChemLib](../entries/chemlib.md) |
+| Zinc Valve Handle | `createcasing:zinc_valve_handle` | [Create Encased](../entries/create-encased.md) |
+| Zirconium | `chemlib:zirconium` | [ChemLib](../entries/chemlib.md) |
+| Zirconium Block | `chemlib:zirconium_metal_block` | [ChemLib](../entries/chemlib.md) |
+| Zirconium Dust | `chemlib:zirconium_dust` | [ChemLib](../entries/chemlib.md) |
+| Zirconium Ingot | `chemlib:zirconium_ingot` | [ChemLib](../entries/chemlib.md) |
+| Zirconium Nugget | `chemlib:zirconium_nugget` | [ChemLib](../entries/chemlib.md) |
+| Zirconium Plate | `chemlib:zirconium_plate` | [ChemLib](../entries/chemlib.md) |

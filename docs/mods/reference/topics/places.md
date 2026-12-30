@@ -2,45 +2,866 @@
 
 # Dimensions, biomes and structures
 
-38 rows from the "Dimensions, biomes and structures" tables. The page has the details.
+859 rows from the "Dimensions, biomes and structures" tables. The page has the details.
 
 | Name | ID | Page |
 |---|---|---|
+| — | `awesomedungeonend:end_pyramid` | [Awesome Dungeon The End edition - Neoforge](../entries/awesome-dungeon-the-end-neoforge.md) |
+| — | `nullscape:rift` | [Nullscape](../entries/nullscape.md) |
+| — | `das:deep_spawner_2` | [Deeper Additional Structures](../entries/deeper-additional-structures.md) |
+| — | `awesomedungeonend:end_castle_evoker` | [Awesome Dungeon The End edition - Neoforge](../entries/awesome-dungeon-the-end-neoforge.md) |
+| — | `das:deep_fortress` | [Deeper Additional Structures](../entries/deeper-additional-structures.md) |
+| — | `das:deep_spawner_3` | [Deeper Additional Structures](../entries/deeper-additional-structures.md) |
+| — | `awesomedungeonend:end_hardcastle` | [Awesome Dungeon The End edition - Neoforge](../entries/awesome-dungeon-the-end-neoforge.md) |
+| — | `tf_dnv:dungeon_hedge` | [Twilight Forest - Dungeons & Villages](../entries/twilight-forest-dungeons-villages.md) |
+| — | `awesomedungeonend:end_pill` | [Awesome Dungeon The End edition - Neoforge](../entries/awesome-dungeon-the-end-neoforge.md) |
+| — | `tf_dnv:twilight_village` | [Twilight Forest - Dungeons & Villages](../entries/twilight-forest-dungeons-villages.md) |
+| — | `das:deep_spawner_1` | [Deeper Additional Structures](../entries/deeper-additional-structures.md) |
+| — | `nullscape:void_barrens` | [Nullscape](../entries/nullscape.md) |
+| — | `nullscape:shadowlands` | [Nullscape](../entries/nullscape.md) |
+| — | `nullscape:dragon_skeleton` | [Nullscape](../entries/nullscape.md) |
+| — | `awesomedungeonend:end_palace` | [Awesome Dungeon The End edition - Neoforge](../entries/awesome-dungeon-the-end-neoforge.md) |
+| — | `nullscape:crystal_peaks` | [Nullscape](../entries/nullscape.md) |
+| Abandoned Oak Palace | `awesomedungeon:abandoned_oak_palace` | [Awesome Dungeon](../entries/awesome-dungeon.md) |
+| Abandoned Spire / Temple / Village | `cataclysm:{abandoned_spire,abandoned_temple,abandoned_village}` | [L_Ender's Cataclysm](../entries/lendercataclysm.md) |
+| Abyss Portal | `kryzenth:abyss_portal` | [kryzenth](../entries/kryzenth.md) |
+| Acropolis | `cataclysm:acropolis` | [L_Ender's Cataclysm](../entries/lendercataclysm.md) |
+| `ae2` (1) | `compatstructures:compats/ae2/ae2_mini_system` | [Compat Structure](../entries/compat-structure.md) |
+| Altars | `betternether:altars` | [betternether-neoforge](../entries/betternether-neoforge.md) |
+| Amethyst Nest | `cataclysm:amethyst_nest` | [L_Ender's Cataclysm](../entries/lendercataclysm.md) |
+| Ancient End Tower | `unusualend:ancient_end_tower` | [unusual-end](../entries/unusual-end.md) |
+| Ancient Factory | `cataclysm:ancient_factory` | [L_Ender's Cataclysm](../entries/lendercataclysm.md) |
+| Ancient Keep | `archaion:ancient_keep` | [archaion](../entries/archaion.md) |
+| Ancient Ruins | `kryzenth:abyss_ruins` | [kryzenth](../entries/kryzenth.md) |
+| Ancient Temple | `ati_structures:ancient_temple` | [ATi Structures](../entries/ati-structures.md) |
+| Ancient Temple | `deeperdarker:ancient_temple` | [deeperdarker](../entries/deeperdarker.md) |
+| Ancient Vessel | `ati_structures:ancient_vessel` | [ATi Structures](../entries/ati-structures.md) |
+| Ancient Vestiges | `mythsandlegends:ancient_vestiges` | [myths-n-legends](../entries/myths-n-legends.md) |
+| Ant Gardens | `spawn:ant_gardens` | [spawn-mod](../entries/spawn-mod.md) |
 | Antimony Ore | `modern_industrialization:antimony_ore`, `modern_industrialization:deepslate_antimony_ore` | [Modern Industrialization](../entries/modern-industrialization.md) |
+| Ant Mount | `spawn:ant_mount` | [spawn-mod](../entries/spawn-mod.md) |
+| Arachnid Dwelling | `ati_structures:arachnid_dwelling` | [ATi Structures](../entries/ati-structures.md) |
+| Arcane Library | `ars_additions:arcane_library` | [Ars Additions](../entries/ars-additions.md) |
+| `ars_nouveau` (8) | `compatstructures:compats/ars_nouveau/{ars_tower,forest_magic,ice_nest,magic_house,mutant_tree,ritual,tree_1,wild_nest}` | [Compat Structure](../entries/compat-structure.md) |
+| `artifacts` (6) | `compatstructures:compats/artifacts/{crimson_campfire,good_house,lost_campfire,meteor,start,warped_campfire}` | [Compat Structure](../entries/compat-structure.md) |
+| `asflors` (1) | `yggdrasil:asflors` | [Yggdrasils](../entries/yggdrasils.md) |
+| Ashen Battlefield | `kryzenth:ashen_battlefield` | [kryzenth](../entries/kryzenth.md) |
+| Ati Stoneworks | `ati_structures:ati_stoneworks` | [ATi Structures](../entries/ati-structures.md) |
+| Aurora Palace | `twilightforest:aurora_palace` | [the-twilight-forest](../entries/the-twilight-forest.md) |
+| Baba Yaga | `companions:companions_babayaga` | [companions-mod](../entries/companions-mod.md) |
+| Badlands/0 | `immersive_gateways:badlands/0` | [Immersive Gateways](../entries/immersive-gateways.md) |
+| Badlands/1 | `immersive_gateways:badlands/1` | [Immersive Gateways](../entries/immersive-gateways.md) |
+| Badlands/2 | `immersive_gateways:badlands/2` | [Immersive Gateways](../entries/immersive-gateways.md) |
 | Bastion Zero | `lead_leylines:bastion_zero` | [Datapacks and forced resource packs](../pack/datapacks.md) |
 | Bauxite Ore | `modern_industrialization:bauxite_ore`, `modern_industrialization:deepslate_bauxite_ore` | [Modern Industrialization](../entries/modern-industrialization.md) |
+| Better Default Jungle Temple | `awesomedungeon:better_default_jungle_temple` | [Awesome Dungeon](../entries/awesome-dungeon.md) |
+| Better Nether Fortress | `betterfortresses:fortress` | [YUNG's Better Nether Fortresses](../entries/yungs-better-nether-fortresses-neoforge.md) |
 | Big Lost City, 13 buildings | `big_lost_city:*` | [Datapacks and forced resource packs](../pack/datapacks.md) |
+| Biome | `regions_unexplored:old_growth_boreal_taiga` | [Regions Unexplored](../entries/regions-unexplored.md) |
+| Biome | `terralith:tropical_jungle` | [Terralith](../entries/terralith.md) |
+| Biome | `terralith:skylands_autumn` | [Terralith](../entries/terralith.md) |
+| Biome | `terralith:volcanic_peaks` | [Terralith](../entries/terralith.md) |
+| Biome | `terralith:highlands` | [Terralith](../entries/terralith.md) |
+| Biome | `terralith:red_oasis` | [Terralith](../entries/terralith.md) |
+| Biome | `terralith:blooming_plateau` | [Terralith](../entries/terralith.md) |
+| Biome | `biomeswevegone:maple_taiga` | [Oh The Biomes We've Gone](../entries/oh-the-biomes-weve-gone.md) |
+| Biome | `regions_unexplored:steppe` | [Regions Unexplored](../entries/regions-unexplored.md) |
+| Biome | `terralith:cave/granite_caves` | [Terralith](../entries/terralith.md) |
+| Biome | `regions_unexplored:redwoods` | [Regions Unexplored](../entries/regions-unexplored.md) |
+| Biome | `biomeswevegone:red_rock_peaks` | [Oh The Biomes We've Gone](../entries/oh-the-biomes-weve-gone.md) |
+| Biome | `regions_unexplored:flower_fields` | [Regions Unexplored](../entries/regions-unexplored.md) |
+| Biome | `biomeswevegone:aspen_boreal` | [Oh The Biomes We've Gone](../entries/oh-the-biomes-weve-gone.md) |
+| Biome | `biomeswevegone:crimson_tundra` | [Oh The Biomes We've Gone](../entries/oh-the-biomes-weve-gone.md) |
+| Biome | `regions_unexplored:pumpkin_fields` | [Regions Unexplored](../entries/regions-unexplored.md) |
+| Biome | `terralith:glacial_chasm` | [Terralith](../entries/terralith.md) |
+| Biome | `terralith:yosemite_cliffs` | [Terralith](../entries/terralith.md) |
+| Biome | `regions_unexplored:sparse_rainforest` | [Regions Unexplored](../entries/regions-unexplored.md) |
+| Biome | `terralith:shield` | [Terralith](../entries/terralith.md) |
+| Biome | `biomeswevegone:coconino_meadow` | [Oh The Biomes We've Gone](../entries/oh-the-biomes-weve-gone.md) |
+| Biome | `biomeswevegone:rainbow_beach` | [Oh The Biomes We've Gone](../entries/oh-the-biomes-weve-gone.md) |
+| Biome | `terralith:lavender_forest` | [Terralith](../entries/terralith.md) |
+| Biome | `regions_unexplored:glistering_meadow` | [Regions Unexplored](../entries/regions-unexplored.md) |
+| Biome | `terralith:gravel_desert` | [Terralith](../entries/terralith.md) |
+| Biome | `regions_unexplored:joshua_desert` | [Regions Unexplored](../entries/regions-unexplored.md) |
+| Biome | `biomeswevegone:redwood_thicket` | [Oh The Biomes We've Gone](../entries/oh-the-biomes-weve-gone.md) |
+| Biome | `terralith:lavender_valley` | [Terralith](../entries/terralith.md) |
+| Biome | `biomeswevegone:atacama_outback` | [Oh The Biomes We've Gone](../entries/oh-the-biomes-weve-gone.md) |
+| Biome | `regions_unexplored:redstone_abyss` | [Regions Unexplored](../entries/regions-unexplored.md) |
+| Biome | `terralith:blooming_valley` | [Terralith](../entries/terralith.md) |
+| Biome | `terralith:sakura_valley` | [Terralith](../entries/terralith.md) |
+| Biome | `biomeswevegone:jacaranda_jungle` | [Oh The Biomes We've Gone](../entries/oh-the-biomes-weve-gone.md) |
+| Biome | `regions_unexplored:magnolia_woodland` | [Regions Unexplored](../entries/regions-unexplored.md) |
+| Biome | `biomeswevegone:skyris_vale` | [Oh The Biomes We've Gone](../entries/oh-the-biomes-weve-gone.md) |
+| Biome | `terralith:cloud_forest` | [Terralith](../entries/terralith.md) |
+| Biome | `regions_unexplored:boreal_taiga` | [Regions Unexplored](../entries/regions-unexplored.md) |
+| Biome | `terralith:temperate_highlands` | [Terralith](../entries/terralith.md) |
+| Biome | `regions_unexplored:chalk_cliffs` | [Regions Unexplored](../entries/regions-unexplored.md) |
+| Biome | `terralith:stony_spires` | [Terralith](../entries/terralith.md) |
+| Biome | `regions_unexplored:old_growth_golden_boreal_taiga` | [Regions Unexplored](../entries/regions-unexplored.md) |
+| Biome | `terralith:frozen_cliffs` | [Terralith](../entries/terralith.md) |
+| Biome | `terralith:hot_shrubland` | [Terralith](../entries/terralith.md) |
+| Biome | `regions_unexplored:golden_boreal_taiga` | [Regions Unexplored](../entries/regions-unexplored.md) |
+| Biome | `terralith:yosemite_lowlands` | [Terralith](../entries/terralith.md) |
+| Biome | `regions_unexplored:towering_cliffs` | [Regions Unexplored](../entries/regions-unexplored.md) |
+| Biome | `terralith:cave/andesite_caves` | [Terralith](../entries/terralith.md) |
+| Biome | `excessive_utilities:the_depths` | [excessive-utilities](../entries/excessive-utilities.md) |
+| Biome | `biomeswevegone:baobab_savanna` | [Oh The Biomes We've Gone](../entries/oh-the-biomes-weve-gone.md) |
+| Biome | `terralith:lush_valley` | [Terralith](../entries/terralith.md) |
+| Biome | `regions_unexplored:maple_forest` | [Regions Unexplored](../entries/regions-unexplored.md) |
+| Biome | `terralith:snowy_badlands` | [Terralith](../entries/terralith.md) |
+| Biome | `biomeswevegone:forgotten_forest` | [Oh The Biomes We've Gone](../entries/oh-the-biomes-weve-gone.md) |
+| Biome | `biomeswevegone:prairie` | [Oh The Biomes We've Gone](../entries/oh-the-biomes-weve-gone.md) |
+| Biome | `regions_unexplored:temperate_grove` | [Regions Unexplored](../entries/regions-unexplored.md) |
+| Biome | `regions_unexplored:bioshroom_caves` | [Regions Unexplored](../entries/regions-unexplored.md) |
+| Biome | `regions_unexplored:saguaro_desert` | [Regions Unexplored](../entries/regions-unexplored.md) |
+| Biome | `terralith:white_mesa` | [Terralith](../entries/terralith.md) |
+| Biome | `terralith:cave/thermal_caves` | [Terralith](../entries/terralith.md) |
+| Biome | `terralith:basalt_cliffs` | [Terralith](../entries/terralith.md) |
+| Biome | `terralith:white_cliffs` | [Terralith](../entries/terralith.md) |
+| Biome | `regions_unexplored:ashen_woodland` | [Regions Unexplored](../entries/regions-unexplored.md) |
+| Biome | `regions_unexplored:rocky_reef` | [Regions Unexplored](../entries/regions-unexplored.md) |
+| Biome | `regions_unexplored:deciduous_forest` | [Regions Unexplored](../entries/regions-unexplored.md) |
+| Biome | `regions_unexplored:grassland` | [Regions Unexplored](../entries/regions-unexplored.md) |
+| Biome | `biomeswevegone:pumpkin_valley` | [Oh The Biomes We've Gone](../entries/oh-the-biomes-weve-gone.md) |
+| Biome | `regions_unexplored:grassy_beach` | [Regions Unexplored](../entries/regions-unexplored.md) |
+| Biome | `biomeswevegone:allium_shrubland` | [Oh The Biomes We've Gone](../entries/oh-the-biomes-weve-gone.md) |
+| Biome | `terralith:bryce_canyon` | [Terralith](../entries/terralith.md) |
+| Biome | `biomeswevegone:white_mangrove_marshes` | [Oh The Biomes We've Gone](../entries/oh-the-biomes-weve-gone.md) |
+| Biome | `terralith:snowy_cherry_grove` | [Terralith](../entries/terralith.md) |
+| Biome | `regions_unexplored:orchard` | [Regions Unexplored](../entries/regions-unexplored.md) |
+| Biome | `regions_unexplored:windswept_maple_forest` | [Regions Unexplored](../entries/regions-unexplored.md) |
+| Biome | `biomeswevegone:eroded_borealis` | [Oh The Biomes We've Gone](../entries/oh-the-biomes-weve-gone.md) |
+| Biome | `terralith:ice_marsh` | [Terralith](../entries/terralith.md) |
+| Biome | `terralith:scarlet_mountains` | [Terralith](../entries/terralith.md) |
+| Biome | `terralith:desert_spires` | [Terralith](../entries/terralith.md) |
+| Biome | `integrated_superheroes:the_void` | [Integrated Superheroes](../entries/integrated-superheroes.md) |
+| Biome | `terralith:shrubland` | [Terralith](../entries/terralith.md) |
+| Biome | `terralith:emerald_peaks` | [Terralith](../entries/terralith.md) |
+| Biome | `biomeswevegone:rose_fields` | [Oh The Biomes We've Gone](../entries/oh-the-biomes-weve-gone.md) |
+| Biome | `regions_unexplored:cold_river` | [Regions Unexplored](../entries/regions-unexplored.md) |
+| Biome | `terralith:lush_desert` | [Terralith](../entries/terralith.md) |
+| Biome | `regions_unexplored:poppy_fields` | [Regions Unexplored](../entries/regions-unexplored.md) |
+| Biome | `terralith:forested_highlands` | [Terralith](../entries/terralith.md) |
+| Biome | `biomeswevegone:bayou` | [Oh The Biomes We've Gone](../entries/oh-the-biomes-weve-gone.md) |
+| Biome | `regions_unexplored:baobab_savanna` | [Regions Unexplored](../entries/regions-unexplored.md) |
+| Biome | `regions_unexplored:pine_taiga` | [Regions Unexplored](../entries/regions-unexplored.md) |
+| Biome | `regions_unexplored:alpha_grove` | [Regions Unexplored](../entries/regions-unexplored.md) |
+| Biome | `terralith:cave/mantle_caves` | [Terralith](../entries/terralith.md) |
+| Biome | `regions_unexplored:hyacinth_deeps` | [Regions Unexplored](../entries/regions-unexplored.md) |
+| Biome | `terralith:shield_clearing` | [Terralith](../entries/terralith.md) |
+| Biome | `biomeswevegone:orchard` | [Oh The Biomes We've Gone](../entries/oh-the-biomes-weve-gone.md) |
+| Biome | `biomeswevegone:cika_woods` | [Oh The Biomes We've Gone](../entries/oh-the-biomes-weve-gone.md) |
+| Biome | `biomeswevegone:lush_stacks` | [Oh The Biomes We've Gone](../entries/oh-the-biomes-weve-gone.md) |
+| Biome | `biomeswevegone:sierra_badlands` | [Oh The Biomes We've Gone](../entries/oh-the-biomes-weve-gone.md) |
+| Biome | `regions_unexplored:sparse_redwoods` | [Regions Unexplored](../entries/regions-unexplored.md) |
+| Biome | `regions_unexplored:frozen_pine_taiga` | [Regions Unexplored](../entries/regions-unexplored.md) |
+| Biome | `regions_unexplored:redstone_caves` | [Regions Unexplored](../entries/regions-unexplored.md) |
+| Biome | `terralith:ashen_savanna` | [Terralith](../entries/terralith.md) |
+| Biome | `terralith:alpha_islands_winter` | [Terralith](../entries/terralith.md) |
+| Biome | `terralith:sakura_grove` | [Terralith](../entries/terralith.md) |
+| Biome | `terralith:cave/deep_caves` | [Terralith](../entries/terralith.md) |
+| Biome | `regions_unexplored:highland_fields` | [Regions Unexplored](../entries/regions-unexplored.md) |
+| Biome | `biomeswevegone:firecracker_chaparral` | [Oh The Biomes We've Gone](../entries/oh-the-biomes-weve-gone.md) |
+| Biome | `biomeswevegone:cypress_swamplands` | [Oh The Biomes We've Gone](../entries/oh-the-biomes-weve-gone.md) |
+| Biome | `biomeswevegone:frosted_taiga` | [Oh The Biomes We've Gone](../entries/oh-the-biomes-weve-gone.md) |
+| Biome | `biomeswevegone:rugged_badlands` | [Oh The Biomes We've Gone](../entries/oh-the-biomes-weve-gone.md) |
+| Biome | `terralith:alpine_highlands` | [Terralith](../entries/terralith.md) |
+| Biome | `terralith:amethyst_canyon` | [Terralith](../entries/terralith.md) |
+| Biome | `biomeswevegone:weeping_witch_forest` | [Oh The Biomes We've Gone](../entries/oh-the-biomes-weve-gone.md) |
+| Biome | `regions_unexplored:wisteria_grove` | [Regions Unexplored](../entries/regions-unexplored.md) |
+| Biome | `regions_unexplored:clover_plains` | [Regions Unexplored](../entries/regions-unexplored.md) |
+| Biome | `terralith:desert_oasis` | [Terralith](../entries/terralith.md) |
+| Biome | `biomeswevegone:pale_bog` | [Oh The Biomes We've Gone](../entries/oh-the-biomes-weve-gone.md) |
+| Biome | `terralith:cave/diorite_caves` | [Terralith](../entries/terralith.md) |
+| Biome | `biomeswevegone:cypress_wetlands` | [Oh The Biomes We've Gone](../entries/oh-the-biomes-weve-gone.md) |
+| Biome | `terralith:moonlight_valley` | [Terralith](../entries/terralith.md) |
+| Biome | `biomeswevegone:basalt_barrera` | [Oh The Biomes We've Gone](../entries/oh-the-biomes-weve-gone.md) |
+| Biome | `terralith:ancient_sands` | [Terralith](../entries/terralith.md) |
+| Biome | `biomeswevegone:canadian_shield` | [Oh The Biomes We've Gone](../entries/oh-the-biomes-weve-gone.md) |
+| Biome | `terralith:jungle_mountains` | [Terralith](../entries/terralith.md) |
+| Biome | `terralith:rocky_jungle` | [Terralith](../entries/terralith.md) |
+| Biome | `terralith:wintry_lowlands` | [Terralith](../entries/terralith.md) |
+| Biome | `regions_unexplored:mountains` | [Regions Unexplored](../entries/regions-unexplored.md) |
+| Biome | `regions_unexplored:rocky_meadow` | [Regions Unexplored](../entries/regions-unexplored.md) |
+| Biome | `biomeswevegone:shattered_glacier` | [Oh The Biomes We've Gone](../entries/oh-the-biomes-weve-gone.md) |
+| Biome | `regions_unexplored:rainforest` | [Regions Unexplored](../entries/regions-unexplored.md) |
+| Biome | `terralith:warped_mesa` | [Terralith](../entries/terralith.md) |
+| Biome | `terralith:skylands_spring` | [Terralith](../entries/terralith.md) |
+| Biome | `regions_unexplored:cold_boreal_taiga` | [Regions Unexplored](../entries/regions-unexplored.md) |
+| Biome | `biomeswevegone:howling_peaks` | [Oh The Biomes We've Gone](../entries/oh-the-biomes-weve-gone.md) |
+| Biome | `terralith:fractured_savanna` | [Terralith](../entries/terralith.md) |
+| Biome | `terralith:siberian_taiga` | [Terralith](../entries/terralith.md) |
+| Biome | `biomeswevegone:crag_gardens` | [Oh The Biomes We've Gone](../entries/oh-the-biomes-weve-gone.md) |
+| Biome | `biomeswevegone:coniferous_forest` | [Oh The Biomes We've Gone](../entries/oh-the-biomes-weve-gone.md) |
+| Biome | `terralith:skylands_summer` | [Terralith](../entries/terralith.md) |
+| Biome | `terralith:cave/frostfire_caves` | [Terralith](../entries/terralith.md) |
+| Biome | `regions_unexplored:marsh` | [Regions Unexplored](../entries/regions-unexplored.md) |
+| Biome | `terralith:rocky_shrubland` | [Terralith](../entries/terralith.md) |
+| Biome | `biomeswevegone:dacite_ridges` | [Oh The Biomes We've Gone](../entries/oh-the-biomes-weve-gone.md) |
+| Biome | `regions_unexplored:cold_deciduous_forest` | [Regions Unexplored](../entries/regions-unexplored.md) |
+| Biome | `regions_unexplored:scorching_caves` | [Regions Unexplored](../entries/regions-unexplored.md) |
+| Biome | `terralith:alpine_grove` | [Terralith](../entries/terralith.md) |
+| Biome | `terralith:cold_shrubland` | [Terralith](../entries/terralith.md) |
+| Biome | `biomeswevegone:amaranth_grassland` | [Oh The Biomes We've Gone](../entries/oh-the-biomes-weve-gone.md) |
+| Biome | `terralith:steppe` | [Terralith](../entries/terralith.md) |
+| Biome | `regions_unexplored:prismachasm` | [Regions Unexplored](../entries/regions-unexplored.md) |
+| Biome | `biomeswevegone:ebony_woods` | [Oh The Biomes We've Gone](../entries/oh-the-biomes-weve-gone.md) |
+| Biome | `terralith:cave/underground_jungle` | [Terralith](../entries/terralith.md) |
+| Biome | `regions_unexplored:silver_birch_forest` | [Regions Unexplored](../entries/regions-unexplored.md) |
+| Biome | `regions_unexplored:infernal_holt` | [Regions Unexplored](../entries/regions-unexplored.md) |
+| Biome | `biomeswevegone:tropical_rainforest` | [Oh The Biomes We've Gone](../entries/oh-the-biomes-weve-gone.md) |
+| Biome | `biomeswevegone:windswept_desert` | [Oh The Biomes We've Gone](../entries/oh-the-biomes-weve-gone.md) |
+| Biome | `regions_unexplored:pine_slopes` | [Regions Unexplored](../entries/regions-unexplored.md) |
+| Biome | `terralith:orchid_swamp` | [Terralith](../entries/terralith.md) |
+| Biome | `terralith:yellowstone` | [Terralith](../entries/terralith.md) |
+| Biome | `regions_unexplored:ancient_delta` | [Regions Unexplored](../entries/regions-unexplored.md) |
+| Biome | `terralith:windswept_spires` | [Terralith](../entries/terralith.md) |
+| Biome | `biomeswevegone:zelkova_forest` | [Oh The Biomes We've Gone](../entries/oh-the-biomes-weve-gone.md) |
+| Biome | `biomeswevegone:araucaria_savanna` | [Oh The Biomes We've Gone](../entries/oh-the-biomes-weve-gone.md) |
+| Biome | `regions_unexplored:willow_forest` | [Regions Unexplored](../entries/regions-unexplored.md) |
+| Biome | `regions_unexplored:eucalyptus_forest` | [Regions Unexplored](../entries/regions-unexplored.md) |
+| Biome | `terralith:gravel_beach` | [Terralith](../entries/terralith.md) |
+| Biome | `terralith:painted_mountains` | [Terralith](../entries/terralith.md) |
+| Biome | `regions_unexplored:icy_heights` | [Regions Unexplored](../entries/regions-unexplored.md) |
+| Biome | `terralith:cave/tuff_caves` | [Terralith](../entries/terralith.md) |
+| Biome | `regions_unexplored:tropical_river` | [Regions Unexplored](../entries/regions-unexplored.md) |
+| Biome | `biomeswevegone:red_rock_valley` | [Oh The Biomes We've Gone](../entries/oh-the-biomes-weve-gone.md) |
+| Biome | `terralith:cave/fungal_caves` | [Terralith](../entries/terralith.md) |
+| Biome | `terralith:birch_taiga` | [Terralith](../entries/terralith.md) |
+| Biome | `terralith:siberian_grove` | [Terralith](../entries/terralith.md) |
+| Biome | `terralith:warm_river` | [Terralith](../entries/terralith.md) |
+| Biome | `regions_unexplored:fen` | [Regions Unexplored](../entries/regions-unexplored.md) |
+| Biome | `regions_unexplored:mycotoxic_undergrowth` | [Regions Unexplored](../entries/regions-unexplored.md) |
+| Biome | `regions_unexplored:old_growth_bayou` | [Regions Unexplored](../entries/regions-unexplored.md) |
+| Biome | `terralith:desert_canyon` | [Terralith](../entries/terralith.md) |
+| Biome | `biomeswevegone:dacite_shore` | [Oh The Biomes We've Gone](../entries/oh-the-biomes-weve-gone.md) |
+| Biome | `terralith:mirage_isles` | [Terralith](../entries/terralith.md) |
+| Biome | `terralith:savanna_slopes` | [Terralith](../entries/terralith.md) |
+| Biome | `biomeswevegone:frosted_coniferous_forest` | [Oh The Biomes We've Gone](../entries/oh-the-biomes-weve-gone.md) |
+| Biome | `terralith:caldera` | [Terralith](../entries/terralith.md) |
+| Biome | `terralith:volcanic_crater` | [Terralith](../entries/terralith.md) |
+| Biome | `regions_unexplored:fungal_fen` | [Regions Unexplored](../entries/regions-unexplored.md) |
+| Biome | `terralith:rocky_mountains` | [Terralith](../entries/terralith.md) |
+| Biome | `regions_unexplored:shrubland` | [Regions Unexplored](../entries/regions-unexplored.md) |
+| Biome | `neovitae:dungeon_void` | [Neo Vitae](../entries/neovitae.md) |
+| Biome | `regions_unexplored:bayou` | [Regions Unexplored](../entries/regions-unexplored.md) |
+| Biome | `terralith:wintry_forest` | [Terralith](../entries/terralith.md) |
+| Biome | `regions_unexplored:gravel_beach` | [Regions Unexplored](../entries/regions-unexplored.md) |
+| Biome | `regions_unexplored:dry_bushland` | [Regions Unexplored](../entries/regions-unexplored.md) |
+| Biome | `biomeswevegone:temperate_grove` | [Oh The Biomes We've Gone](../entries/oh-the-biomes-weve-gone.md) |
+| Biome | `biomeswevegone:dead_sea` | [Oh The Biomes We've Gone](../entries/oh-the-biomes-weve-gone.md) |
+| Biome | `regions_unexplored:prairie` | [Regions Unexplored](../entries/regions-unexplored.md) |
+| Biome | `regions_unexplored:frozen_tundra` | [Regions Unexplored](../entries/regions-unexplored.md) |
+| Biome | `terralith:cave/infested_caves` | [Terralith](../entries/terralith.md) |
+| Biome | `regions_unexplored:old_growth_forest` | [Regions Unexplored](../entries/regions-unexplored.md) |
+| Biome | `regions_unexplored:blackstone_basin` | [Regions Unexplored](../entries/regions-unexplored.md) |
+| Biome | `regions_unexplored:muddy_river` | [Regions Unexplored](../entries/regions-unexplored.md) |
+| Biome | `regions_unexplored:inferno` | [Regions Unexplored](../entries/regions-unexplored.md) |
+| Biome | `regions_unexplored:blackwood_taiga` | [Regions Unexplored](../entries/regions-unexplored.md) |
+| Biome | `terralith:arid_highlands` | [Terralith](../entries/terralith.md) |
+| Biome | `terralith:snowy_shield` | [Terralith](../entries/terralith.md) |
+| Biome | `regions_unexplored:barley_fields` | [Regions Unexplored](../entries/regions-unexplored.md) |
+| Biome | `terralith:granite_cliffs` | [Terralith](../entries/terralith.md) |
+| Biome | `biomeswevegone:black_forest` | [Oh The Biomes We've Gone](../entries/oh-the-biomes-weve-gone.md) |
+| Biome | `terralith:brushland` | [Terralith](../entries/terralith.md) |
+| Biome | `biomeswevegone:mojave_desert` | [Oh The Biomes We've Gone](../entries/oh-the-biomes-weve-gone.md) |
+| Biome | `terralith:haze_mountain` | [Terralith](../entries/terralith.md) |
+| Biome | `regions_unexplored:spires` | [Regions Unexplored](../entries/regions-unexplored.md) |
+| Biome | `regions_unexplored:mauve_hills` | [Regions Unexplored](../entries/regions-unexplored.md) |
+| Biome | `biomeswevegone:ironwood_gour` | [Oh The Biomes We've Gone](../entries/oh-the-biomes-weve-gone.md) |
+| Biome | `regions_unexplored:bamboo_forest` | [Regions Unexplored](../entries/regions-unexplored.md) |
+| Biome | `biomeswevegone:overgrowth_woodlands` | [Oh The Biomes We've Gone](../entries/oh-the-biomes-weve-gone.md) |
+| Biome | `regions_unexplored:arid_mountains` | [Regions Unexplored](../entries/regions-unexplored.md) |
+| Biome | `regions_unexplored:tropics` | [Regions Unexplored](../entries/regions-unexplored.md) |
+| Biome | `terralith:savanna_badlands` | [Terralith](../entries/terralith.md) |
+| Biome | `terralith:skylands_winter` | [Terralith](../entries/terralith.md) |
+| Biome | `terralith:sandstone_valley` | [Terralith](../entries/terralith.md) |
+| Biome | `biomeswevegone:enchanted_tangle` | [Oh The Biomes We've Gone](../entries/oh-the-biomes-weve-gone.md) |
+| Biome | `terralith:amethyst_rainforest` | [Terralith](../entries/terralith.md) |
+| Biome | `regions_unexplored:autumnal_maple_forest` | [Regions Unexplored](../entries/regions-unexplored.md) |
+| Biome | `terralith:moonlight_grove` | [Terralith](../entries/terralith.md) |
+| Biome | `biomeswevegone:sakura_grove` | [Oh The Biomes We've Gone](../entries/oh-the-biomes-weve-gone.md) |
+| Biome | `terralith:valley_clearing` | [Terralith](../entries/terralith.md) |
+| Biome | `terralith:alpha_islands` | [Terralith](../entries/terralith.md) |
+| Biome | `regions_unexplored:outback` | [Regions Unexplored](../entries/regions-unexplored.md) |
+| Biome | `terralith:deep_warm_ocean` | [Terralith](../entries/terralith.md) |
+| Biome | `terralith:snowy_maple_forest` | [Terralith](../entries/terralith.md) |
+| Biome | `biomeswevegone:fragment_jungle` | [Oh The Biomes We've Gone](../entries/oh-the-biomes-weve-gone.md) |
+| Biome | `regions_unexplored:tundra` | [Regions Unexplored](../entries/regions-unexplored.md) |
+| Biome (4) | `mythicupgrades:cold_mythic_caves` | [Mythic Upgrades](../entries/mythic-upgrades.md) |
+| Biome (4) | `mythicupgrades:warm_mythic_caves` | [Mythic Upgrades](../entries/mythic-upgrades.md) |
+| Biome (4) | `mythicupgrades:mythic_barrens` | [Mythic Upgrades](../entries/mythic-upgrades.md) |
+| Biome (4) | `mythicupgrades:mythic_rifts` | [Mythic Upgrades](../entries/mythic-upgrades.md) |
 | Biome regions | `terrablender.toml`: sizes 6 | [Configs](../pack/configs.md) |
+| Biomes | `infinity_gauntlet:{soul_biome,vormir_biome}` | [Infinity Gauntlet Core](../entries/infinity-gauntlet-core.md) |
+| Biomes | `spectrum:{black_langast,crystal_gardens,deep_barrens,deep_dripstone_caves,dragonrot_swamp,howling_spires,noxshroom_forest,razor_edge,the_conservatory}` | [Spectrum](../entries/spectrum.md) |
+| Biomes | `ars_nouveau:{archwood_forest,jar}` | [Ars Nouveau](../entries/ars-nouveau.md) |
+| Biomes (1) | `reinhardtshbm:{crater,crater_inner,crater_outer,dres,dres_canyon,dres_plains,duna,duna_hills,duna_lowlands,duna_plains,duna_polar,duna_polar_hills,eve,eve_mountains,eve_ocean,eve_plains,eve_river,eve_seismic_plains,ike,laythe,laythe_coast}` | [reinhardts-hbm-neoforgeport](../entries/reinhardts-hbm-neoforgeport.md) |
+| Biomes (1) | `eternal_starlight:{crystallized_desert,dark_swamp,ether_river,glimmer_scrubland,grim_shore,icy_sea,lucent_mycelium_isle,lush_shallow_sea,permafrost_peaks,scarlet_forest,shimmer_river,solaris_isles,spiral_kelp_forest,starlight_dense_forest}` | [eternal-starlight](../entries/eternal-starlight.md) |
+| Biomes (1) | `twilightforest:{clearing,dark_forest,dark_forest_center,dense_forest,dense_mushroom_forest,enchanted_forest,final_plateau,fire_swamp,firefly_forest,forest,glacier,highlands,highlands_underground,lake}` | [the-twilight-forest](../entries/the-twilight-forest.md) |
+| Biomes (1) | `theoreticalsciences:{accretion_rim,annihilation_front,antihydrogen_glacier,antiverse,asteroid_belt,black_hole_interior,bloodstream,choir_spires,cloud_meadows,crustal_caverns,false_vacuum_shelf,geodynamo_core,gilded_gardens,graviton_reef,hadal_abyss,hadal_vent_field,hydrothermal_vents,hyperreal_expanse,kraken_mare,lensing_void,living_proof,low_earth_orbit,lymph_node,magma_chambers,mantle_convection_zone,mass_inflation_zone,moduli_wastes}` | [theoretical-sciences](../entries/theoretical-sciences.md) |
+| Biomes (2) | `reinhardtshbm:{laythe_islands,laythe_ocean,laythe_polar,minmus,minmus_basin,minmus_hills,moho,moho_basalt,moho_crag,moho_lava_sea,moho_plateau,mun,orbit,tekto,tekto_forest,tekto_halogen_hills,tekto_polyvinyl_plains,tekto_tetrachloric_river,tekto_vinyl_sands,thatmo}` | [reinhardts-hbm-neoforgeport](../entries/reinhardts-hbm-neoforgeport.md) |
+| Biomes (2) | `twilightforest:{mushroom_forest,oak_savannah,snowy_forest,spooky_forest,stream,swamp,thornlands,underground}` | [the-twilight-forest](../entries/the-twilight-forest.md) |
+| Biomes (2) | `theoreticalsciences:{molecular_cloud_nebula,natural_reactor,neural_cortex,nucleus,ontario_lacus_basin,outflow_spires,overcooked_depths,platonic_realm,plume_field,protoplanetary_disk,pulsar_field,quantum_foam,reheating_fields,sea_of_clouds,selk_crater,shangri_la_dunes,sotra_cryovolcanic_field,spaghettified_reaches,spin_network,subsurface_ocean,the_bulk,tissue,transcendental_expanse,transfinite_strata,tumour,white_hole_interior,xanadu_uplands}` | [theoretical-sciences](../entries/theoretical-sciences.md) |
+| Biomes (2) | `eternal_starlight:{starlight_forest,starlight_permafrost_forest,starlight_taiga,starlit_sea,starlit_sky,the_abyss,torreya_forest,umbral_plains,warm_shore}` | [eternal-starlight](../entries/eternal-starlight.md) |
+| `biomeswevegone` (3) | `compatstructures:compats/biomeswevegone/{colorful_box,colorful_house,oddion_cage}` | [Compat Structure](../entries/compat-structure.md) |
+| Black Ice Glaciers | `netherexp:black_ice_glaciers` | [jadens-nether-expansion](../entries/jadens-nether-expansion.md) |
+| Blazing Archwood Forest | `ars_elemental:blazing_forest` | [Ars Elemental](../entries/ars-elemental.md) |
 | Blood dungeon | `neovitae:dungeon` | [KubeJS scripts](../pack/kubejs-scripts.md) |
+| Blooming Caverns | `deeperdarker:blooming_caverns` | [deeperdarker](../entries/deeperdarker.md) |
+| Blossom Vale | `kryzenth:blossom_vale` | [kryzenth](../entries/kryzenth.md) |
+| Bokoblin Fort | `hyrule_terrors:bokoblin_fort` | [hyrule-terrors](../entries/hyrule-terrors.md) |
+| Bokoblin Fort Tree 1 | `hyrule_terrors:bokoblin_fort_tree_1` | [hyrule-terrors](../entries/hyrule-terrors.md) |
+| Bokoblin Fort Tree 2 | `hyrule_terrors:bokoblin_fort_tree_2` | [hyrule-terrors](../entries/hyrule-terrors.md) |
+| Brigantine | `awesomedungeonocean:brigantine` | [Awesome Dungeon Ocean Edition](../entries/awesome-dungeon-edition-ocean.md) |
+| Bullkin Bastion | `just_in_nether:bullkin_bastion` | [just-in-nether](../entries/just-in-nether.md) |
+| Burning Arena | `cataclysm:burning_arena` | [L_Ender's Cataclysm](../entries/lendercataclysm.md) |
+| Camp | `twilightforest:camp` | [the-twilight-forest](../entries/the-twilight-forest.md) |
+| Cars (10) | `big_lost_city:{car_1,car_10,car_2,car_3,car_4,car_5,car_6,car_7,car_8,car_9}` | [Big Lost City - Apocalyptic Structures!](../entries/big-lost-city.md) |
+| Cascading Archwood Forest | `ars_elemental:cascading_forest` | [Ars Elemental](../entries/ars-elemental.md) |
+| Castillo | `ati_structures:castillo` | [ATi Structures](../entries/ati-structures.md) |
+| Catacomb | `eternalnether:catacomb` | [eternal-nether](../entries/eternal-nether.md) |
 | Catacombs | `irons_spellbooks:catacombs` | [Iron's Lib](../entries/irons-lib.md) |
+| Catalonian Castle | `ati_structures:catalonian_castle` | [ATi Structures](../entries/ati-structures.md) |
+| Cave biome (2) | `yungscavebiomes:frosted_caves` | [YUNG's Cave Biomes (Forge/NeoForge)](../entries/yungs-cave-biomes.md) |
+| Cave biome (2) | `yungscavebiomes:lost_caves` | [YUNG's Cave Biomes (Forge/NeoForge)](../entries/yungs-cave-biomes.md) |
+| Cave Dwelling (Rootwood) | `subterrous:cave_dwelling_rootwood` | [subterrous](../entries/subterrous.md) |
+| Celestial Parthenon | `olympusmythology:celestial_parthenon` | [olympus-mythology](../entries/olympus-mythology.md) |
+| Cerberus Den | `kryzenth:cerberus_den` | [kryzenth](../entries/kryzenth.md) |
+| Chapel | `netherexp:chapel` | [jadens-nether-expansion](../entries/jadens-nether-expansion.md) |
+| Cherry Grove/0 | `immersive_gateways:cherry_grove/0` | [Immersive Gateways](../entries/immersive-gateways.md) |
+| Cherry Grove/1 | `immersive_gateways:cherry_grove/1` | [Immersive Gateways](../entries/immersive-gateways.md) |
+| Cherry Grove/2 | `immersive_gateways:cherry_grove/2` | [Immersive Gateways](../entries/immersive-gateways.md) |
+| Chesed Arena | `fdbosses:chesed_arena` | [Qliphoth Awakening](../entries/qliphoth-awakening.md) |
+| Chorus Cane | `unusualend:chorus_cane` | [unusual-end](../entries/unusual-end.md) |
+| Chronicler House | `mythsandlegends:chronicler_house` | [myths-n-legends](../entries/myths-n-legends.md) |
+| Citadel | `eternalnether:citadel` | [eternal-nether](../entries/eternal-nether.md) |
+| Clown Caravan Plains | `born_in_chaos_v1:clown_caravan_plains` | [born-in-chaos](../entries/born-in-chaos.md) |
+| Clown Caravan Savanna | `born_in_chaos_v1:clown_caravan_savanna` | [born-in-chaos](../entries/born-in-chaos.md) |
+| Clown Caravan Taiga | `born_in_chaos_v1:clown_caravan_taiga` | [born-in-chaos](../entries/born-in-chaos.md) |
+| Cold Island | `spawn:cold_island` | [spawn-mod](../entries/spawn-mod.md) |
+| Cold Portal Ruins | `eternal_starlight:portal_ruins_cold` | [eternal-starlight](../entries/eternal-starlight.md) |
+| Colossus Desert | `kryzenth:colossus_desert` | [kryzenth](../entries/kryzenth.md) |
+| Colossus Lair | `patakos_bosses:colossus_lair` | [patakos-bosses](../entries/patakos-bosses.md) |
+| Common Portal Ruins | `eternal_starlight:portal_ruins_common` | [eternal-starlight](../entries/eternal-starlight.md) |
 | Conservatory | `spectrum:the_conservatory` | [KubeJS scripts](../pack/kubejs-scripts.md) |
+| `create` (13) | `compatstructures:compats/create/{carousel,dark_factory,depot_train,factory_andesite,factory_gold,factory_iron,factory_steam,life_monument,pink1,sawmill,the_well,tool_shelfs,tower_elevator}` | [Compat Structure](../entries/compat-structure.md) |
+| Crystal Forest | `kryzenth:abyss_crystal_forest` | [kryzenth](../entries/kryzenth.md) |
+| Cursed Garden | `eternal_starlight:cursed_garden` | [eternal-starlight](../entries/eternal-starlight.md) |
+| Cursed Pyramid | `cataclysm:cursed_pyramid` | [L_Ender's Cataclysm](../entries/lendercataclysm.md) |
+| Cyclops Cave | `iceandfire:cyclops_cave` | [iceandfire-ce](../entries/iceandfire-ce.md) |
+| Dark Keep | `ati_structures:dark_keep` | [ATi Structures](../entries/ati-structures.md) |
+| Dark Oak Mineshaft | `mmr:dark_oak_mineshaft` | [Moog's Mineshafts Reimagined](../entries/mmr-moogs-mineshafts-reimagined.md) |
+| Dark Oak Mineshaft Underground | `mmr:dark_oak_mineshaft_underground` | [Moog's Mineshafts Reimagined](../entries/mmr-moogs-mineshafts-reimagined.md) |
+| Dark Tower | `ati_structures:dark_tower` | [ATi Structures](../entries/ati-structures.md) |
+| Dark Tower | `twilightforest:dark_tower` | [the-twilight-forest](../entries/the-twilight-forest.md) |
+| Dark Tower | `kryzenth:dark_tower` | [kryzenth](../entries/kryzenth.md) |
+| Dark Tower Forest | `born_in_chaos_v1:dark_tower_forest` | [born-in-chaos](../entries/born-in-chaos.md) |
+| Dark Tower Plain | `born_in_chaos_v1:dark_tower_plain` | [born-in-chaos](../entries/born-in-chaos.md) |
+| Dark Tower Taiga | `born_in_chaos_v1:dark_tower_taiga` | [born-in-chaos](../entries/born-in-chaos.md) |
+| Deco props (14) | `big_lost_city:{deco_1,deco_10,deco_11,deco_12,deco_13,deco_14,deco_2,deco_3,deco_4,deco_5,deco_6,deco_7,deco_8,deco_9}` | [Big Lost City - Apocalyptic Structures!](../entries/big-lost-city.md) |
+| Deep Dark Mineshaft Underground | `mmr:deep_dark_mineshaft_underground` | [Moog's Mineshafts Reimagined](../entries/mmr-moogs-mineshafts-reimagined.md) |
 | Deeper Down | `spectrum:deeper_down` | [KubeJS scripts](../pack/kubejs-scripts.md) |
+| Deeplands | `deeperdarker:deeplands` | [deeperdarker](../entries/deeperdarker.md) |
+| Deepslate Keep | `ati_structures:deepslate_keep` | [ATi Structures](../entries/ati-structures.md) |
+| Deep Warm Ocean | `spawn:deep_warm_ocean` | [spawn-mod](../entries/spawn-mod.md) |
+| Delta Shores | `infernalexp:delta_shores` | [infernal-expansion-redux](../entries/infernal-expansion-redux.md) |
+| Desert/0 | `immersive_gateways:desert/0` | [Immersive Gateways](../entries/immersive-gateways.md) |
+| Desert/1 | `immersive_gateways:desert/1` | [Immersive Gateways](../entries/immersive-gateways.md) |
+| Desert arena (1) | `illager_arena:illager_arena` | [Illager Arena](../entries/illager-arena.md) |
+| Desert Mineshaft | `mmr:desert_mineshaft` | [Moog's Mineshafts Reimagined](../entries/mmr-moogs-mineshafts-reimagined.md) |
+| Desert Mineshaft Underground | `mmr:desert_mineshaft_underground` | [Moog's Mineshafts Reimagined](../entries/mmr-moogs-mineshafts-reimagined.md) |
+| Desert Occupied Village / Site / Temple | `cataclysm:{desert_occupied_village,desert_site,desert_temple}` | [L_Ender's Cataclysm](../entries/lendercataclysm.md) |
+| Desert Outpost | `ati_structures:desert_outpost` | [ATi Structures](../entries/ati-structures.md) |
+| Desert Portal Ruins | `eternal_starlight:portal_ruins_desert` | [eternal-starlight](../entries/eternal-starlight.md) |
+| Desert Temple | `betterdeserttemples:desert_temple` | [YUNG's Better Desert Temples](../entries/yungs-better-desert-temples-neoforge.md) |
+| Desert Temple Husk | `awesomedungeon:desert_temple_husk` | [Awesome Dungeon](../entries/awesome-dungeon.md) |
+| Detached Signal Realm | `molecularmanipulator:detached_signal_realm` | [omnisequence-transfinite](../entries/omnisequence-transfinite.md) |
+| Devils Misfortune | `netherexp:devils_misfortune` | [jadens-nether-expansion](../entries/jadens-nether-expansion.md) |
+| Dimension | `f22raptor:interiors` | [SKY ACES](../entries/fighter-jets-overhaul.md) |
+| Dimension | `neovitae:dungeon` | [Neo Vitae](../entries/neovitae.md) |
+| Dimension | `integrated_superheroes:the_void` | [Integrated Superheroes](../entries/integrated-superheroes.md) |
+| Dimension | `resonant_arcana:void_exile` | [Resonant Arcana - Iron's Spells & Spellbooks Addon](../entries/resonant-arcana.md) |
+| Dimension | `irons_spellbooks:pocket_dimension` | [Iron's Spells 'n Spellbooks](../entries/irons-spells-n-spellbooks.md) |
+| Dimensions | `infinity_gauntlet:{soul_world,vormir_world}` | [Infinity Gauntlet Core](../entries/infinity-gauntlet-core.md) |
+| Dimensions | `theoreticalsciences:{accretion_frontier,antiverse,black_hole_interior,hadal_trench,hyperdimensional_reality,inner_space,living_proof,omnipotency,orbital_station,planetary_interior,platonic_realm,quantum_foam,the_bulk,titan,titan_ocean,transcendental,transfinite_hierarchy,white_hole_interior}` | [theoretical-sciences](../entries/theoretical-sciences.md) |
+| Dimensions | `spectrum:{deeper_down,the_conservatory}` | [Spectrum](../entries/spectrum.md) |
+| Dimensions | `excessive_utilities:{quantum_quarry,quantum_quarry_end,quantum_quarry_nether,the_depths,the_last_millennium}` | [excessive-utilities](../entries/excessive-utilities.md) |
+| Dodo Island | `spawn:dodo_island` | [spawn-mod](../entries/spawn-mod.md) |
+| Dojo | `ati_structures:dojo` | [ATi Structures](../entries/ati-structures.md) |
+| Dragon Tower | `block_factorys_bosses:dragon_tower` | [Bosses' Rise](../entries/bossesrise.md) |
+| Dune Temple | `kryzenth:dune_temple` | [kryzenth](../entries/kryzenth.md) |
+| Dune Temple Mesa | `kryzenth:dune_temple_mesa` | [kryzenth](../entries/kryzenth.md) |
+| Echoing Forest | `deeperdarker:echoing_forest` | [deeperdarker](../entries/deeperdarker.md) |
 | End | `minecraft:the_end` | [KubeJS scripts](../pack/kubejs-scripts.md) |
+| End biomes (1) | `betterend:{amber_land,blossoming_spires,chorus_forest,crystal_mountains,dragon_graveyards,dry_shrubland,dust_wastelands,empty_aurora_cave,empty_end_cave,empty_smaragdant_cave,flower_islets,foggy_mushroomland,glowing_grasslands,ice_starfield}` | [betterend-neoforge](../entries/betterend-neoforge.md) |
+| End biomes (2) | `betterend:{jade_cave,lantern_woods,lush_aurora_cave,lush_smaragdant_cave,megalake,megalake_grove,neon_oasis,painted_mountains,shadow_forest,sulphur_springs,umbra_valley,umbrella_jungle,waterfall_ponds}` | [betterend-neoforge](../entries/betterend-neoforge.md) |
+| End House | `unusualend:end_house` | [unusual-end](../entries/unusual-end.md) |
+| End Laboratory | `alshanex_familiars:end_laboratory` | [alshanexs-familiars](../entries/alshanexs-familiars.md) |
 | End terrain | `betterend/generator.json` | [Configs](../pack/configs.md) |
+| End Warp Ruin | `molecularmanipulator:end_warp_ruin` | [omnisequence-transfinite](../entries/omnisequence-transfinite.md) |
+| `epicfight` (1) | `compatstructures:compats/epicfight/lost_tower` | [Compat Structure](../entries/compat-structure.md) |
+| Exclusives/Pillager Outpost Classic | `towns_and_towers:exclusives/pillager_outpost_classic` | [Towns and Towers](../entries/towns-and-towers.md) |
+| Exclusives/Pillager Outpost Iberian | `towns_and_towers:exclusives/pillager_outpost_iberian` | [Towns and Towers](../entries/towns-and-towers.md) |
+| Exclusives/Pillager Outpost Mediterranean | `towns_and_towers:exclusives/pillager_outpost_mediterranean` | [Towns and Towers](../entries/towns-and-towers.md) |
+| Exclusives/Pillager Outpost Nilotic | `towns_and_towers:exclusives/pillager_outpost_nilotic` | [Towns and Towers](../entries/towns-and-towers.md) |
+| Exclusives/Pillager Outpost Oriental | `towns_and_towers:exclusives/pillager_outpost_oriental` | [Towns and Towers](../entries/towns-and-towers.md) |
+| Exclusives/Pillager Outpost Rustic | `towns_and_towers:exclusives/pillager_outpost_rustic` | [Towns and Towers](../entries/towns-and-towers.md) |
+| Exclusives/Pillager Outpost Swedish | `towns_and_towers:exclusives/pillager_outpost_swedish` | [Towns and Towers](../entries/towns-and-towers.md) |
+| Exclusives/Pillager Outpost Tudor | `towns_and_towers:exclusives/pillager_outpost_tudor` | [Towns and Towers](../entries/towns-and-towers.md) |
+| Exclusives/Village Classic | `towns_and_towers:exclusives/village_classic` | [Towns and Towers](../entries/towns-and-towers.md) |
+| Exclusives/Village Iberian | `towns_and_towers:exclusives/village_iberian` | [Towns and Towers](../entries/towns-and-towers.md) |
+| Exclusives/Village Mediterranean | `towns_and_towers:exclusives/village_mediterranean` | [Towns and Towers](../entries/towns-and-towers.md) |
+| Exclusives/Village Nilotic | `towns_and_towers:exclusives/village_nilotic` | [Towns and Towers](../entries/towns-and-towers.md) |
+| Exclusives/Village Piglin | `towns_and_towers:exclusives/village_piglin` | [Towns and Towers](../entries/towns-and-towers.md) |
+| Exclusives/Village Rustic | `towns_and_towers:exclusives/village_rustic` | [Towns and Towers](../entries/towns-and-towers.md) |
+| Exclusives/Village Swedish | `towns_and_towers:exclusives/village_swedish` | [Towns and Towers](../entries/towns-and-towers.md) |
+| Exclusives/Village Tudor | `towns_and_towers:exclusives/village_tudor` | [Towns and Towers](../entries/towns-and-towers.md) |
+| Exclusives/Village Wandering Trader Camp | `towns_and_towers:exclusives/village_wandering_trader_camp` | [Towns and Towers](../entries/towns-and-towers.md) |
+| Factory | `companions:companions_factory` | [companions-mod](../entries/companions-mod.md) |
+| Fallen Trunk | `twilightforest:fallen_trunk` | [the-twilight-forest](../entries/the-twilight-forest.md) |
+| Farm | `born_in_chaos_v1:farm` | [born-in-chaos](../entries/born-in-chaos.md) |
+| Final Castle | `twilightforest:final_castle` | [the-twilight-forest](../entries/the-twilight-forest.md) |
+| Firecaller Hut | `illagerinvasion:firecaller_hut` | [illager-invasion](../entries/illager-invasion.md) |
+| Fire Dragon Cave | `iceandfire:fire_dragon_cave` | [iceandfire-ce](../entries/iceandfire-ce.md) |
+| Fire Dragon Roost | `iceandfire:fire_dragon_roost` | [iceandfire-ce](../entries/iceandfire-ce.md) |
 | Fire dragon sites | `#iceandfire:structure_gen/fire` | [Datapacks and forced resource packs](../pack/datapacks.md) |
+| Firefly Nest | `unusualend:firefly_nest` | [unusual-end](../entries/unusual-end.md) |
+| Firewell | `born_in_chaos_v1:firewell` | [born-in-chaos](../entries/born-in-chaos.md) |
+| Flashing Archwood Forest | `ars_elemental:flashing_forest` | [Ars Elemental](../entries/ars-elemental.md) |
+| Flourishing Archwood Forest | `ars_elemental:flourishing_forest` | [Ars Elemental](../entries/ars-elemental.md) |
+| Flying End Ship | `unusualend:flying_end_ship` | [unusual-end](../entries/unusual-end.md) |
+| Forest Portal Ruins | `eternal_starlight:portal_ruins_forest` | [eternal-starlight](../entries/eternal-starlight.md) |
+| Fort | `medieval_buildings:fort` | [Medieval Buildings](../entries/medieval-buildings.md) |
+| Fortified Temple | `ati_structures:fortified_temple` | [ATi Structures](../entries/ati-structures.md) |
+| Frigate Large | `awesomedungeonocean:frigate_large` | [Awesome Dungeon Ocean Edition](../entries/awesome-dungeon-edition-ocean.md) |
+| Frigate Medium | `awesomedungeonocean:frigate_medium` | [Awesome Dungeon Ocean Edition](../entries/awesome-dungeon-edition-ocean.md) |
+| Frost Den | `kryzenth:frost_den` | [kryzenth](../entries/kryzenth.md) |
+| Frosted Prison | `cataclysm:frosted_prison` | [L_Ender's Cataclysm](../entries/lendercataclysm.md) |
+| Frostmaw Spawn | `mowziesmobs:frostmaw_spawn` | [Mowzie's Mobs](../entries/mowzies-mobs.md) |
+| Gardens | `betternether:gardens` | [betternether-neoforge](../entries/betternether-neoforge.md) |
+| Gauntlet Arena | `bosses_of_mass_destruction:gauntlet_arena` | [Bosses of Mass Destruction](../entries/bosses-of-mass-destruction-forge.md) |
+| Geburah Arena | `fdbosses:geburah_arena` | [Qliphoth Awakening](../entries/qliphoth-awakening.md) |
+| Ghast Hive | `betternether:ghast_hive` | [betternether-neoforge](../entries/betternether-neoforge.md) |
+| Giant House | `twilightforest:giant_house` | [the-twilight-forest](../entries/the-twilight-forest.md) |
+| `glaosheimr` (1) | `yggdrasil:glaosheimr` | [Yggdrasils](../entries/yggdrasils.md) |
+| Gloopstone Lands | `unusualend:gloopstone_lands` | [unusual-end](../entries/unusual-end.md) |
+| Gloopy Nest | `unusualend:gloopy_nest` | [unusual-end](../entries/unusual-end.md) |
+| Glowstone Canyon | `infernalexp:glowstone_canyon` | [infernal-expansion-redux](../entries/infernal-expansion-redux.md) |
+| Gnome Hut | `ati_structures:gnome_hut` | [ATi Structures](../entries/ati-structures.md) |
+| Golem Forge | `eternal_starlight:golem_forge` | [eternal-starlight](../entries/eternal-starlight.md) |
+| Gorgon Temple | `iceandfire:gorgon_temple` | [iceandfire-ce](../entries/iceandfire-ce.md) |
+| Granite Fort | `ati_structures:granite_fort` | [ATi Structures](../entries/ati-structures.md) |
+| Grave 2003Wise | `born_in_chaos_v1:grave_2003wise` | [born-in-chaos](../entries/born-in-chaos.md) |
+| Grave 2 Dling | `born_in_chaos_v1:grave_2_dling` | [born-in-chaos](../entries/born-in-chaos.md) |
+| Gravecarrionexe | `born_in_chaos_v1:gravecarrionexe` | [born-in-chaos](../entries/born-in-chaos.md) |
+| Grave D 4Rk Devil X | `born_in_chaos_v1:grave_d_4rk_devil_x` | [born-in-chaos](../entries/born-in-chaos.md) |
+| Grave Darktitan | `born_in_chaos_v1:grave_darktitan` | [born-in-chaos](../entries/born-in-chaos.md) |
+| Grave Derivas | `born_in_chaos_v1:grave_derivas` | [born-in-chaos](../entries/born-in-chaos.md) |
+| Grave Euthymia | `born_in_chaos_v1:grave_euthymia` | [born-in-chaos](../entries/born-in-chaos.md) |
+| Grave Feral | `born_in_chaos_v1:grave_feral` | [born-in-chaos](../entries/born-in-chaos.md) |
+| Grave Fubuki Banzai | `born_in_chaos_v1:grave_fubuki_banzai` | [born-in-chaos](../entries/born-in-chaos.md) |
+| Grave Memesus | `born_in_chaos_v1:grave_memesus` | [born-in-chaos](../entries/born-in-chaos.md) |
+| Grave Mike And Rory | `born_in_chaos_v1:grave_mike_and_rory` | [born-in-chaos](../entries/born-in-chaos.md) |
+| Grave Nino 4416 | `born_in_chaos_v1:grave_nino_4416` | [born-in-chaos](../entries/born-in-chaos.md) |
+| Grave Orion | `born_in_chaos_v1:grave_orion` | [born-in-chaos](../entries/born-in-chaos.md) |
+| Grave Petasi | `born_in_chaos_v1:grave_petasi` | [born-in-chaos](../entries/born-in-chaos.md) |
+| Grave Plug | `born_in_chaos_v1:grave_plug` | [born-in-chaos](../entries/born-in-chaos.md) |
+| Grave Rotborne | `born_in_chaos_v1:grave_rotborne` | [born-in-chaos](../entries/born-in-chaos.md) |
+| Grave Somfunambulist | `born_in_chaos_v1:grave_somfunambulist` | [born-in-chaos](../entries/born-in-chaos.md) |
+| Grave Tem 187 | `born_in_chaos_v1:grave_tem_187` | [born-in-chaos](../entries/born-in-chaos.md) |
+| Grave The Gentleman Frog | `born_in_chaos_v1:grave_the_gentleman_frog` | [born-in-chaos](../entries/born-in-chaos.md) |
+| Graveyard | `alshanex_familiars:graveyard` | [alshanexs-familiars](../entries/alshanexs-familiars.md) |
+| Graveyard | `iceandfire:graveyard` | [iceandfire-ce](../entries/iceandfire-ce.md) |
+| Great Fairy Fountain | `hyrule_terrors:great_fairy_fountain` | [hyrule-terrors](../entries/hyrule-terrors.md) |
+| Guardian Ruins | `hyrule_terrors:guardian_ruins` | [hyrule-terrors](../entries/hyrule-terrors.md) |
+| Haunted Ruin | `ati_structures:haunted_ruin` | [ATi Structures](../entries/ati-structures.md) |
 | HBM space, 11 dimensions | `reinhardtshbm:{orbit,mun,minmus,duna,ike,dres,eve,laythe,moho,tekto,thatmo}` | [KubeJS scripts](../pack/kubejs-scripts.md) |
+| Heaven Portal | `infernalexp:heaven_portal` | [infernal-expansion-redux](../entries/infernal-expansion-redux.md) |
+| Hedge Maze | `twilightforest:hedge_maze` | [the-twilight-forest](../entries/the-twilight-forest.md) |
+| Herobrine Stronghold | `ati_structures:herobrine_stronghold` | [ATi Structures](../entries/ati-structures.md) |
+| Hinox Clearing | `hyrule_terrors:hinox_clearing` | [hyrule-terrors](../entries/hyrule-terrors.md) |
+| Hollow Tree | `twilightforest:hollow_tree` | [the-twilight-forest](../entries/the-twilight-forest.md) |
+| House 1 | `medieval_buildings:house_1` | [Medieval Buildings](../entries/medieval-buildings.md) |
+| House 2 | `medieval_buildings:house_2` | [Medieval Buildings](../entries/medieval-buildings.md) |
+| Hunter Campsite | `alshanex_familiars:hunter_campsite` | [alshanexs-familiars](../entries/alshanexs-familiars.md) |
+| Hydra Arena | `kryzenth:hydra_arena` | [kryzenth](../entries/kryzenth.md) |
+| Hydra Cave | `iceandfire:hydra_cave` | [iceandfire-ce](../entries/iceandfire-ce.md) |
+| Hydra Lair | `twilightforest:hydra_lair` | [the-twilight-forest](../entries/the-twilight-forest.md) |
+| Ice/0 | `immersive_gateways:ice/0` | [Immersive Gateways](../entries/immersive-gateways.md) |
+| Ice/1 | `immersive_gateways:ice/1` | [Immersive Gateways](../entries/immersive-gateways.md) |
+| `iceandfire` (13) | `compatstructures:compats/iceandfire/{hunter_fire_dragon,hunter_ice_dragon,hunter_light_dragon,hunter_myrmex,hunter_pixie,large_island,nest_amphithere,nest_fire_dragon,nest_ice_dragon,nest_light_dragon,nest_sea,nexus,part_1}` | [Compat Structure](../entries/compat-structure.md) |
+| Ice Dragon Cave | `iceandfire:ice_dragon_cave` | [iceandfire-ce](../entries/iceandfire-ce.md) |
+| Ice Dragon Roost | `iceandfire:ice_dragon_roost` | [iceandfire-ce](../entries/iceandfire-ce.md) |
 | Ice Spider Den | `irons_spellbooks:ice_spider_den` | [Iron's Lib](../entries/irons-lib.md) |
+| Ice Tribe | `ati_structures:ice_tribe` | [ATi Structures](../entries/ati-structures.md) |
+| Illager Fort | `illagerinvasion:illager_fort` | [illager-invasion](../entries/illager-invasion.md) |
+| Illager Homestead | `ati_structures:illager_homestead` | [ATi Structures](../entries/ati-structures.md) |
+| Illager Tower | `ati_structures:illager_tower` | [ATi Structures](../entries/ati-structures.md) |
+| Illusioner Tower | `illagerinvasion:illusioner_tower` | [illager-invasion](../entries/illager-invasion.md) |
+| Infernal Pumpkin | `born_in_chaos_v1:infernal_pumpkin` | [born-in-chaos](../entries/born-in-chaos.md) |
+| `irons_spellbooks` (5) | `compatstructures:compats/irons_spellbooks/{bamboo_holy,bamboo_magic_tower,fire_mud,only_tower,swamp_village_house_statue}` | [Compat Structure](../entries/compat-structure.md) |
+| Irradiated Land | `createnuclear:irradiated_land` | [createnuclear](../entries/createnuclear.md) |
+| Isles of Bone and Flesh | `kryzenth:abyss_flesh_isles` | [kryzenth](../entries/kryzenth.md) |
+| Jungle/0 | `immersive_gateways:jungle/0` | [Immersive Gateways](../entries/immersive-gateways.md) |
+| Jungle/1 | `immersive_gateways:jungle/1` | [Immersive Gateways](../entries/immersive-gateways.md) |
+| Jungle/2 | `immersive_gateways:jungle/2` | [Immersive Gateways](../entries/immersive-gateways.md) |
+| Jungle Giant Tree | `awesomedungeon:jungle_giant_tree` | [Awesome Dungeon](../entries/awesome-dungeon.md) |
+| Jungle Grotto | `ati_structures:jungle_grotto` | [ATi Structures](../entries/ati-structures.md) |
+| Jungle Mineshaft | `mmr:jungle_mineshaft` | [Moog's Mineshafts Reimagined](../entries/mmr-moogs-mineshafts-reimagined.md) |
+| Jungle Mineshaft Underground | `mmr:jungle_mineshaft_underground` | [Moog's Mineshafts Reimagined](../entries/mmr-moogs-mineshafts-reimagined.md) |
+| Jungle Portal Ruins | `eternal_starlight:portal_ruins_jungle` | [eternal-starlight](../entries/eternal-starlight.md) |
+| Jungle Settlement | `ati_structures:jungle_settlement` | [ATi Structures](../entries/ati-structures.md) |
+| Jungle Temples | `betternether:jungle_temples` | [betternether-neoforge](../entries/betternether-neoforge.md) |
+| `kingdom` (5) | `yggdrasil:{alfheim_tree,asgard,helheim,runic_fracture,vanaheim}` | [Yggdrasils](../entries/yggdrasils.md) |
+| Knight Stronghold | `twilightforest:knight_stronghold` | [the-twilight-forest](../entries/the-twilight-forest.md) |
+| Korok Backpack Camp | `hyrule_terrors:korok_backpack_camp` | [hyrule-terrors](../entries/hyrule-terrors.md) |
+| Korok Flower Ring | `hyrule_terrors:korok_flower_ring` | [hyrule-terrors](../entries/hyrule-terrors.md) |
+| Korok Grove | `hyrule_terrors:korok_grove` | [hyrule-terrors](../entries/hyrule-terrors.md) |
+| Korok Leaf Pile | `hyrule_terrors:korok_leaf_pile` | [hyrule-terrors](../entries/hyrule-terrors.md) |
+| Korok Pinwheel Stump | `hyrule_terrors:korok_pinwheel_stump` | [hyrule-terrors](../entries/hyrule-terrors.md) |
+| Kraken Ship | `block_factorys_bosses:kraken_ship` | [Bosses' Rise](../entries/bossesrise.md) |
 | Kryzenth Abyss | `kryzenth:abyss` | [Datapacks and forced resource packs](../pack/datapacks.md) |
+| Labyrinth | `illagerinvasion:labyrinth` | [illager-invasion](../entries/illager-invasion.md) |
+| Labyrinth | `twilightforest:labyrinth` | [the-twilight-forest](../entries/the-twilight-forest.md) |
+| Large dungeon obelisks (3) | `epic:{ice_obelisk,plains_obelisk,sand_obelisk}` | [Epic Structures: Dungeons](../entries/epic-structures-dungeons.md) |
+| Large dungeons (3) | `epic:{large_dungeon,large_ice_dungeon,large_sand_dungeon}` | [Epic Structures: Dungeons](../entries/epic-structures-dungeons.md) |
+| Large Hollow Hill | `twilightforest:large_hollow_hill` | [the-twilight-forest](../entries/the-twilight-forest.md) |
+| Large Ruined Warp Portal | `ars_additions:ruined_portal_large` | [Ars Additions](../entries/ars-additions.md) |
 | Lead Ore | `modern_industrialization:lead_ore`, `modern_industrialization:deepslate_lead_ore` | [Modern Industrialization](../entries/modern-industrialization.md) |
+| Lich Tower | `twilightforest:lich_tower` | [the-twilight-forest](../entries/the-twilight-forest.md) |
+| Lich Tower | `bosses_of_mass_destruction:lich_tower` | [Bosses of Mass Destruction](../entries/bosses-of-mass-destruction-forge.md) |
+| Lighthouse | `ati_structures:lighthouse` | [ATi Structures](../entries/ati-structures.md) |
+| Lightning Dragon Cave | `iceandfire:lightning_dragon_cave` | [iceandfire-ce](../entries/iceandfire-ce.md) |
+| Lightning Dragon Roost | `iceandfire:lightning_dragon_roost` | [iceandfire-ce](../entries/iceandfire-ce.md) |
 | Lignite Coal Ore | `modern_industrialization:lignite_coal_ore`, `modern_industrialization:deepslate_lignite_coal_ore` | [Modern Industrialization](../entries/modern-industrialization.md) |
 | Lost Caves | `yungscavebiomes:lost_caves` | [Datapacks and forced resource packs](../pack/datapacks.md) |
+| Major structures (32) | `dungeons_arise:{aviary,bandit_towers,bandit_village,ceryneian_hind,coliseum,foundry,greenwood_pub,heavenly_challenger,heavenly_conqueror,heavenly_rider,illager_campsite,illager_corsair,illager_fort,illager_galley,illager_windmill,infested_temple,keep_kayra,kisegi_sanctuary,mechanical_nest,merchant_campsite,mining_complex,monastery,mushroom_house,mushroom_mines,mushroom_village,plague_asylum,scorched_mines,shiraz_palace,small_blimp,thornborn_towers,typhon,undead_pirate_ship}` | [When Dungeons Arise - Forge!](../entries/when-dungeons-arise.md) |
+| Malkuth Arena | `fdbosses:malkuth_arena` | [Qliphoth Awakening](../entries/qliphoth-awakening.md) |
+| Mangrove Swamp/0 | `immersive_gateways:mangrove_swamp/0` | [Immersive Gateways](../entries/immersive-gateways.md) |
+| Mangrove Swamp/1 | `immersive_gateways:mangrove_swamp/1` | [Immersive Gateways](../entries/immersive-gateways.md) |
+| Mangrove Swamp/2 | `immersive_gateways:mangrove_swamp/2` | [Immersive Gateways](../entries/immersive-gateways.md) |
+| Manor | `ati_structures:manor` | [ATi Structures](../entries/ati-structures.md) |
+| Marble Chateau | `ati_structures:marble_chateau` | [ATi Structures](../entries/ati-structures.md) |
+| Mars Sanctuary | `patakos_bosses:marte_sanctuary` | [patakos-bosses](../entries/patakos-bosses.md) |
+| Mausoleum | `iceandfire:mausoleum` | [iceandfire-ce](../entries/iceandfire-ce.md) |
+| Mausoleum | `mythsandlegends:mausoleum` | [myths-n-legends](../entries/myths-n-legends.md) |
+| Medium dungeons (3) | `epic:{medium_ice_dungeon,medium_plains_dungeon,medium_sand_dungeon}` | [Epic Structures: Dungeons](../entries/epic-structures-dungeons.md) |
+| Medium Hollow Hill | `twilightforest:medium_hollow_hill` | [the-twilight-forest](../entries/the-twilight-forest.md) |
+| Mega Fossil | `netherexp:mega_fossil` | [jadens-nether-expansion](../entries/jadens-nether-expansion.md) |
+| Mega Fossil Campsite | `netherexp:mega_fossil_campsite` | [jadens-nether-expansion](../entries/jadens-nether-expansion.md) |
+| Mega Lava Lake | `betternether:mega_lava_lake` | [betternether-neoforge](../entries/betternether-neoforge.md) |
+| Mesa Mineshaft | `mmr:mesa_mineshaft` | [Moog's Mineshafts Reimagined](../entries/mmr-moogs-mineshafts-reimagined.md) |
+| Mesa Mineshaft Underground | `mmr:mesa_mineshaft_underground` | [Moog's Mineshafts Reimagined](../entries/mmr-moogs-mineshafts-reimagined.md) |
+| Meteorite | `ae2:meteorite` | [applied-energistics-2](../entries/applied-energistics-2.md) |
+| Mimic Desert | `towns_and_towers:mimic_desert` | [Towns and Towers](../entries/towns-and-towers.md) |
+| Minerva Sanctuary | `patakos_bosses:minerva_sanctuary` | [patakos-bosses](../entries/patakos-bosses.md) |
+| Mineshaft | `mmr:mineshaft` | [Moog's Mineshafts Reimagined](../entries/mmr-moogs-mineshafts-reimagined.md) |
+| Mineshaft Underground | `mmr:mineshaft_underground` | [Moog's Mineshafts Reimagined](../entries/mmr-moogs-mineshafts-reimagined.md) |
 | Minimalist campsite | `artifacts:underground_minimalist_campsite` | [Artifacts](../entries/artifacts.md) |
+| Minor structures (6) | `dungeons_arise:{abandoned_temple,bathhouse,fishing_hut,jungle_tree_house,lighthouse,wishing_well}` | [When Dungeons Arise - Forge!](../entries/when-dungeons-arise.md) |
+| Mist Sea | `kryzenth:abyss_mist_sea` | [kryzenth](../entries/kryzenth.md) |
+| Monastery | `mowziesmobs:monastery` | [Mowzie's Mobs](../entries/mowzies-mobs.md) |
+| Monastery Tower | `ati_structures:monastery_tower` | [ATi Structures](../entries/ati-structures.md) |
 | Monazite Ore | `modern_industrialization:monazite_ore`, `modern_industrialization:deepslate_monazite_ore` | [Modern Industrialization](../entries/modern-industrialization.md) |
+| Monkey Temple | `companions:companions_monkey_temple` | [companions-mod](../entries/companions-mod.md) |
+| Mosque | `ati_structures:mosque` | [ATi Structures](../entries/ati-structures.md) |
+| Mound Of Hounds | `born_in_chaos_v1:mound_of_hounds` | [born-in-chaos](../entries/born-in-chaos.md) |
+| Mountain/0 | `immersive_gateways:mountain/0` | [Immersive Gateways](../entries/immersive-gateways.md) |
+| Mountain/1 | `immersive_gateways:mountain/1` | [Immersive Gateways](../entries/immersive-gateways.md) |
+| `mowziesmobs` (4) | `compatstructures:compats/mowziesmobs/{camp,garden,naga_nest,peace}` | [Compat Structure](../entries/compat-structure.md) |
+| Mud Tower | `ati_structures:mud_tower` | [ATi Structures](../entries/ati-structures.md) |
+| Mushroom/0 | `immersive_gateways:mushroom/0` | [Immersive Gateways](../entries/immersive-gateways.md) |
+| Mushroom/1 | `immersive_gateways:mushroom/1` | [Immersive Gateways](../entries/immersive-gateways.md) |
+| Mushroom/2 | `immersive_gateways:mushroom/2` | [Immersive Gateways](../entries/immersive-gateways.md) |
+| Mushroom Abandonned | `awesomedungeon:mushroom_abandonned` | [Awesome Dungeon](../entries/awesome-dungeon.md) |
+| Mushroom Mineshaft | `mmr:mushroom_mineshaft` | [Moog's Mineshafts Reimagined](../entries/mmr-moogs-mineshafts-reimagined.md) |
+| Mushroom Mineshaft Underground | `mmr:mushroom_mineshaft_underground` | [Moog's Mineshafts Reimagined](../entries/mmr-moogs-mineshafts-reimagined.md) |
+| Mushroom Tower | `twilightforest:mushroom_tower` | [the-twilight-forest](../entries/the-twilight-forest.md) |
+| Naga Courtyard | `twilightforest:naga_courtyard` | [the-twilight-forest](../entries/the-twilight-forest.md) |
 | Nether | `minecraft:the_nether` | [KubeJS scripts](../pack/kubejs-scripts.md) |
+| Nether biomes (1) | `betternether:{bone_reef,crimson_glowing_woods,crimson_pinewood,flooded_deltas,gloomwood,gravel_desert,magma_land,nether_grasslands,nether_jungle,nether_mushroom_forest,nether_mushroom_forest_edge,nether_swampland,nether_swampland_terraces,old_fungiwoods}` | [betternether-neoforge](../entries/betternether-neoforge.md) |
+| Nether biomes (2) | `betternether:{old_swampland,old_warped_woods,poor_nether_grasslands,soul_plain,sulfuric_bone_reef,upside_down_forest,upside_down_forest_cleared,wart_forest,wart_forest_edge}` | [betternether-neoforge](../entries/betternether-neoforge.md) |
+| Nether City | `betternether:nether_city` | [betternether-neoforge](../entries/betternether-neoforge.md) |
+| `nether_labyrinth` (4) | `yggdrasil:{cubeoid,dokkalfar_ruins,nether_alfheim_tree,runic_labyrinth}` | [Yggdrasils](../entries/yggdrasils.md) |
+| Nether Mineshaft | `mmr:nether_mineshaft` | [Moog's Mineshafts Reimagined](../entries/mmr-moogs-mineshafts-reimagined.md) |
+| Nether Tent | `companions:companions_tent` | [companions-mod](../entries/companions-mod.md) |
+| Nether Trader Mansion | `nethervillagertrader:nether_trader_mansion` | [Nether Villager Trader](../entries/nether-villager-trader.md) |
+| Nexus Tower | `ars_additions:nexus_tower` | [Ars Additions](../entries/ars-additions.md) |
 | Nickel Ore | `modern_industrialization:nickel_ore`, `modern_industrialization:deepslate_nickel_ore` | [Modern Industrialization](../entries/modern-industrialization.md) |
+| Nomadic Camp | `ati_structures:nomadic_camp` | [ATi Structures](../entries/ati-structures.md) |
+| Observation Tower Forest | `born_in_chaos_v1:observation_tower_forest` | [born-in-chaos](../entries/born-in-chaos.md) |
+| Observation Tower Plains | `born_in_chaos_v1:observation_tower_plains` | [born-in-chaos](../entries/born-in-chaos.md) |
+| Obsidilith Arena | `bosses_of_mass_destruction:obsidilith_arena` | [Bosses of Mass Destruction](../entries/bosses-of-mass-destruction-forge.md) |
+| Ocean Cage | `awesomedungeonocean:ocean_cage` | [Awesome Dungeon Ocean Edition](../entries/awesome-dungeon-edition-ocean.md) |
+| Ocean Monument | `betteroceanmonuments:ocean_monument` | [YUNG's Better Ocean Monuments](../entries/yungs-better-ocean-monuments-neoforge.md) |
+| Ocean Quad | `awesomedungeonocean:ocean_quad` | [Awesome Dungeon Ocean Edition](../entries/awesome-dungeon-edition-ocean.md) |
+| Ocean Ruin Pillager | `awesomedungeonocean:ocean_ruin_pillager` | [Awesome Dungeon Ocean Edition](../entries/awesome-dungeon-edition-ocean.md) |
+| Ocean Ruin Vanilla Temple | `awesomedungeonocean:ocean_ruin_vanilla_temple` | [Awesome Dungeon Ocean Edition](../entries/awesome-dungeon-edition-ocean.md) |
+| Ocean Temple Quad | `awesomedungeonocean:ocean_temple_quad` | [Awesome Dungeon Ocean Edition](../entries/awesome-dungeon-edition-ocean.md) |
+| Ocean The Column Temple | `awesomedungeonocean:ocean_the_column_temple` | [Awesome Dungeon Ocean Edition](../entries/awesome-dungeon-edition-ocean.md) |
+| Ocean vessels (5) | `dungeons_arise_seven_seas:{corsair_corvette,pirate_junk,small_yacht,unicorn_galleon,victory_frigate}` | [When Dungeons Arise - Seven Seas](../entries/when-dungeons-arise-seven-seas.md) |
+| Ocean Warn Temple | `awesomedungeonocean:ocean_warn_temple` | [Awesome Dungeon Ocean Edition](../entries/awesome-dungeon-edition-ocean.md) |
+| Octopolis | `spawn:octopolis` | [spawn-mod](../entries/spawn-mod.md) |
+| Old Camp | `mythsandlegends:old_camp` | [myths-n-legends](../entries/myths-n-legends.md) |
+| Old Fort | `ati_structures:old_fort` | [ATi Structures](../entries/ati-structures.md) |
+| Old Home | `ati_structures:old_home` | [ATi Structures](../entries/ati-structures.md) |
+| Old Residence | `ati_structures:old_residence` | [ATi Structures](../entries/ati-structures.md) |
+| Oni Fortress | `kryzenth:oni_fortress` | [kryzenth](../entries/kryzenth.md) |
+| Original Source Marker | `blueprint:original_source_marker` | [Blueprint](../entries/blueprint.md) |
+| Origin Island | `alshanex_familiars:origin_island` | [alshanexs-familiars](../entries/alshanexs-familiars.md) |
+| Other major buildings (4) | `big_lost_city:{ferriswheel,house_1,house_2,house_3}` | [Big Lost City - Apocalyptic Structures!](../entries/big-lost-city.md) |
+| Otherside | `deeperdarker:otherside` | [deeperdarker](../entries/deeperdarker.md) |
 | Otherside | `deeperdarker:otherside` | [KubeJS scripts](../pack/kubejs-scripts.md) |
+| Overcast Columns | `deeperdarker:overcast_columns` | [deeperdarker](../entries/deeperdarker.md) |
+| Overgrown Outpost | `ati_structures:overgrown_outpost` | [ATi Structures](../entries/ati-structures.md) |
+| Pale Island | `kryzenth:pale_grove` | [kryzenth](../entries/kryzenth.md) |
+| Pale Nest | `kryzenth:pale_nest` | [kryzenth](../entries/kryzenth.md) |
+| Pale Ruins | `kryzenth:pale_ruins` | [kryzenth](../entries/kryzenth.md) |
+| Piglin Manor | `eternalnether:piglin_manor` | [eternal-nether](../entries/eternal-nether.md) |
+| Pillager Outpost Badlands | `towns_and_towers:pillager_outpost_badlands` | [Towns and Towers](../entries/towns-and-towers.md) |
+| Pillager Outpost Beach | `towns_and_towers:pillager_outpost_beach` | [Towns and Towers](../entries/towns-and-towers.md) |
+| Pillager Outpost Birch Forest | `towns_and_towers:pillager_outpost_birch_forest` | [Towns and Towers](../entries/towns-and-towers.md) |
+| Pillager Outpost Desert | `towns_and_towers:pillager_outpost_desert` | [Towns and Towers](../entries/towns-and-towers.md) |
+| Pillager Outpost Flower Forest | `towns_and_towers:pillager_outpost_flower_forest` | [Towns and Towers](../entries/towns-and-towers.md) |
+| Pillager Outpost Forest | `towns_and_towers:pillager_outpost_forest` | [Towns and Towers](../entries/towns-and-towers.md) |
+| Pillager Outpost Grove | `towns_and_towers:pillager_outpost_grove` | [Towns and Towers](../entries/towns-and-towers.md) |
+| Pillager Outpost Jungle | `towns_and_towers:pillager_outpost_jungle` | [Towns and Towers](../entries/towns-and-towers.md) |
+| Pillager Outpost Meadow | `towns_and_towers:pillager_outpost_meadow` | [Towns and Towers](../entries/towns-and-towers.md) |
+| Pillager Outpost Mushroom Fields | `towns_and_towers:pillager_outpost_mushroom_fields` | [Towns and Towers](../entries/towns-and-towers.md) |
+| Pillager Outpost Ocean | `towns_and_towers:pillager_outpost_ocean` | [Towns and Towers](../entries/towns-and-towers.md) |
+| Pillager Outpost Old Growth Taiga | `towns_and_towers:pillager_outpost_old_growth_taiga` | [Towns and Towers](../entries/towns-and-towers.md) |
+| Pillager Outpost Savanna | `towns_and_towers:pillager_outpost_savanna` | [Towns and Towers](../entries/towns-and-towers.md) |
+| Pillager Outpost Savanna Plateau | `towns_and_towers:pillager_outpost_savanna_plateau` | [Towns and Towers](../entries/towns-and-towers.md) |
+| Pillager Outpost Snowy Beach | `towns_and_towers:pillager_outpost_snowy_beach` | [Towns and Towers](../entries/towns-and-towers.md) |
+| Pillager Outpost Snowy Plains | `towns_and_towers:pillager_outpost_snowy_plains` | [Towns and Towers](../entries/towns-and-towers.md) |
+| Pillager Outpost Snowy Slopes | `towns_and_towers:pillager_outpost_snowy_slopes` | [Towns and Towers](../entries/towns-and-towers.md) |
+| Pillager Outpost Snowy Taiga | `towns_and_towers:pillager_outpost_snowy_taiga` | [Towns and Towers](../entries/towns-and-towers.md) |
+| Pillager Outpost Sparse Jungle | `towns_and_towers:pillager_outpost_sparse_jungle` | [Towns and Towers](../entries/towns-and-towers.md) |
+| Pillager Outpost Sunflower Plains | `towns_and_towers:pillager_outpost_sunflower_plains` | [Towns and Towers](../entries/towns-and-towers.md) |
+| Pillager Outpost Swamp | `towns_and_towers:pillager_outpost_swamp` | [Towns and Towers](../entries/towns-and-towers.md) |
+| Pillager Outpost Taiga | `towns_and_towers:pillager_outpost_taiga` | [Towns and Towers](../entries/towns-and-towers.md) |
+| Pillager Outpost Wooded Badlands | `towns_and_towers:pillager_outpost_wooded_badlands` | [Towns and Towers](../entries/towns-and-towers.md) |
+| Pillars | `betternether:pillars` | [betternether-neoforge](../entries/betternether-neoforge.md) |
+| Pirate Outpost | `aquamirae:pirate_outpost` | [Aquamirae](../entries/aquamirae.md) |
+| Pirate Shelter | `aquamirae:pirate_shelter` | [Aquamirae](../entries/aquamirae.md) |
+| Pirate Ship | `aquamirae:pirate_ship` | [Aquamirae](../entries/aquamirae.md) |
+| Pixie Village | `iceandfire:pixie_village` | [iceandfire-ce](../entries/iceandfire-ce.md) |
 | Pixie villages | `#iceandfire:structure_gen/pixie_village` | [Datapacks and forced resource packs](../pack/datapacks.md) |
+| Placeholder biome (1) | `terrablender:deferred_placeholder` | [TerraBlender (NeoForge)](../entries/terrablender-neoforge.md) |
+| Plains/0 | `immersive_gateways:plains/0` | [Immersive Gateways](../entries/immersive-gateways.md) |
+| Plains/1 | `immersive_gateways:plains/1` | [Immersive Gateways](../entries/immersive-gateways.md) |
+| Plains/2 | `immersive_gateways:plains/2` | [Immersive Gateways](../entries/immersive-gateways.md) |
+| Pluto Sanctuary | `patakos_bosses:pluton_sanctuary` | [patakos-bosses](../entries/patakos-bosses.md) |
+| Portal Room | `patakos_bosses:portal_room` | [patakos-bosses](../entries/patakos-bosses.md) |
+| Portals | `betternether:portals` | [betternether-neoforge](../entries/betternether-neoforge.md) |
+| Pufferfish Cave | `ati_structures:pufferfish_cave` | [ATi Structures](../entries/ati-structures.md) |
+| Pyramid | `betternether:pyramid` | [betternether-neoforge](../entries/betternether-neoforge.md) |
+| Pyramid | `kryzenth:pyramid` | [kryzenth](../entries/kryzenth.md) |
 | Pyromancer Tower | `irons_spellbooks:pyromancer_tower` | [Iron's Lib](../entries/irons-lib.md) |
+| Quarry | `ati_structures:quarry` | [ATi Structures](../entries/ati-structures.md) |
 | Quarry-only ores | `modern_industrialization:{titanium,platinum,iridium,quartz}_ore` | [Modern Industrialization](../entries/modern-industrialization.md) |
+| Quest Grove | `twilightforest:quest_grove` | [the-twilight-forest](../entries/the-twilight-forest.md) |
+| Quetzal Temple | `kryzenth:quetzal_temple` | [kryzenth](../entries/kryzenth.md) |
+| Redstone Caves | `subterrous:redstone_caves` | [subterrous](../entries/subterrous.md) |
+| Respawn Points | `betternether:respawn_points` | [betternether-neoforge](../entries/betternether-neoforge.md) |
+| Rocky Shore | `spawn:rocky_shore` | [spawn-mod](../entries/spawn-mod.md) |
+| Rootwood Mineshaft | `subterrous:rootwood_mineshaft` | [subterrous](../entries/subterrous.md) |
+| Rootwood Thicket | `subterrous:rootwood_thicket` | [subterrous](../entries/subterrous.md) |
+| Rotten Log | `ati_structures:rotten_log` | [ATi Structures](../entries/ati-structures.md) |
+| Rotting Temple | `ati_structures:rotting_temple` | [ATi Structures](../entries/ati-structures.md) |
+| Rotting Temple Underground | `ati_structures:rotting_temple_underground` | [ATi Structures](../entries/ati-structures.md) |
+| Ruined Castle | `ati_structures:ruined_castle` | [ATi Structures](../entries/ati-structures.md) |
+| Ruined Citadel | `cataclysm:ruined_citadel` | [L_Ender's Cataclysm](../entries/lendercataclysm.md) |
+| Ruined Warp Portal | `ars_additions:ruined_portal` | [Ars Additions](../entries/ars-additions.md) |
 | Ryzer Gen ores | `ryzergen-common.toml` | [Configs](../pack/configs.md) |
 | Salt Ore | `modern_industrialization:salt_ore`, `modern_industrialization:deepslate_salt_ore` | [Modern Industrialization](../entries/modern-industrialization.md) |
+| Sandworm Nest | `block_factorys_bosses:sandworm_nest` | [Bosses' Rise](../entries/bossesrise.md) |
+| Sandy Island | `spawn:sandy_island` | [spawn-mod](../entries/spawn-mod.md) |
+| Scorched Nest | `mythsandlegends:scorched_nest` | [myths-n-legends](../entries/myths-n-legends.md) |
+| Sculk Deposit | `ati_structures:sculk_deposit` | [ATi Structures](../entries/ati-structures.md) |
+| Seagrass Meadow | `spawn:seagrass_meadow` | [spawn-mod](../entries/spawn-mod.md) |
+| Ship | `medieval_buildings:ship` | [Medieval Buildings](../entries/medieval-buildings.md) |
+| Shipping containers (2) | `big_lost_city:{bigshippingcontainer,smallshippingcontainer}` | [Big Lost City - Apocalyptic Structures!](../entries/big-lost-city.md) |
+| Shipwreck | `aquamirae:shipwreck` | [Aquamirae](../entries/aquamirae.md) |
+| Sibling-owned in shared namespace (6) | `epic:{epic_temple,epic_temple_large,epic_temple_ruin,large_igloo,small_igloo,witch_hut}` | [Epic Structures: Dungeons](../entries/epic-structures-dungeons.md) |
+| Silverfish Nest | `ati_structures:silverfish_nest` | [ATi Structures](../entries/ati-structures.md) |
+| Sinking Temple | `ati_structures:sinking_temple` | [ATi Structures](../entries/ati-structures.md) |
+| Siren Island | `iceandfire:siren_island` | [iceandfire-ce](../entries/iceandfire-ce.md) |
+| Skeleton Dungeon | `betterdungeons:skeleton_dungeon` | [YUNG's Better Dungeons](../entries/yungs-better-dungeons-neoforge.md) |
+| Sky villages (2) | `create_sky_village:{highwind_village,skyvillage}` | [Create: Sky Village](../entries/create-sky-village.md) |
+| Small Dungeon | `betterdungeons:small_dungeon` | [YUNG's Better Dungeons](../entries/yungs-better-dungeons-neoforge.md) |
+| Small dungeons (3) | `epic:{small_ice_dungeon,small_plains_dungeon,small_sand_dungeon}` | [Epic Structures: Dungeons](../entries/epic-structures-dungeons.md) |
+| Small Gloopy Ruins | `unusualend:small_gloopy_ruins` | [unusual-end](../entries/unusual-end.md) |
+| Small Hollow Hill | `twilightforest:small_hollow_hill` | [the-twilight-forest](../entries/the-twilight-forest.md) |
+| Small Keep | `ati_structures:small_keep` | [ATi Structures](../entries/ati-structures.md) |
+| Small Nether Dungeon | `betterdungeons:small_nether_dungeon` | [YUNG's Better Dungeons](../entries/yungs-better-dungeons-neoforge.md) |
+| Snowy Mineshaft | `mmr:snowy_mineshaft` | [Moog's Mineshafts Reimagined](../entries/mmr-moogs-mineshafts-reimagined.md) |
+| Snowy Mineshaft Underground | `mmr:snowy_mineshaft_underground` | [Moog's Mineshafts Reimagined](../entries/mmr-moogs-mineshafts-reimagined.md) |
+| Sorcerer Hut | `illagerinvasion:sorcerer_hut` | [illager-invasion](../entries/illager-invasion.md) |
+| Soul Black Smith | `cataclysm:soul_black_smith` | [L_Ender's Cataclysm](../entries/lendercataclysm.md) |
+| Space dimensions | `reinhardtshbm:{dres,duna,eve,ike,laythe,minmus,moho,mun,orbit,tekto,thatmo}` | [reinhardts-hbm-neoforgeport](../entries/reinhardts-hbm-neoforgeport.md) |
+| Spatial Storage | `ae2:spatial_storage` | [applied-energistics-2](../entries/applied-energistics-2.md) |
+| Spawn Altar Ladder | `betternether:spawn_altar_ladder` | [betternether-neoforge](../entries/betternether-neoforge.md) |
+| Spawn landmarks (9) | `big_lost_city:{blackskyscraper,powerplant,redskyscraper,ruindedredskyscraper,ruinedblackskyscraper,ruinedskyscraper,store_1,tallskyscraper,warehouse}` | [Big Lost City - Apocalyptic Structures!](../entries/big-lost-city.md) |
+| Spider Dungeon | `betterdungeons:spider_dungeon` | [YUNG's Better Dungeons](../entries/yungs-better-dungeons-neoforge.md) |
+| Spider Nest | `ati_structures:spider_nest` | [ATi Structures](../entries/ati-structures.md) |
+| Starbuncle Shrine | `ars_elemental:starbuncle_shrine` | [Ars Elemental](../entries/ars-elemental.md) |
+| Starlight | `eternal_starlight:starlight` | [eternal-starlight](../entries/eternal-starlight.md) |
 | Starlight | `eternal_starlight:starlight` | [KubeJS scripts](../pack/kubejs-scripts.md) |
+| Steam House | `ati_structures:steam_house` | [ATi Structures](../entries/ati-structures.md) |
+| Steam Town | `kryzenth:steam_town` | [kryzenth](../entries/kryzenth.md) |
+| `stele` (7) | `yggdrasil:{folkvangr,helblom,lifblom,neogard,proto_fracture,voroblom,zenflors}` | [Yggdrasils](../entries/yggdrasils.md) |
+| Storage House | `ati_structures:storage_house` | [ATi Structures](../entries/ati-structures.md) |
+| Storage Shack | `ati_structures:storage_shack` | [ATi Structures](../entries/ati-structures.md) |
+| Storm Canyon | `kryzenth:storm_canyon` | [kryzenth](../entries/kryzenth.md) |
+| Stranghoul Den | `eternal_starlight:stranghoul_den` | [eternal-starlight](../entries/eternal-starlight.md) |
+| Strawberry Fields | `neapolitan:strawberry_fields` | [Neapolitan](../entries/neapolitan.md) |
+| Stray Ruins | `ati_structures:stray_ruins` | [ATi Structures](../entries/ati-structures.md) |
+| Stronghold | `betterstrongholds:stronghold` | [YUNG's Better Strongholds](../entries/yungs-better-strongholds-neoforge.md) |
+| Structure | `terralith:fortified_village` | [Terralith](../entries/terralith.md) |
+| Structure | `terralith:underground/mining_outpost` | [Terralith](../entries/terralith.md) |
+| Structure | `terralith:mage_tower_summer` | [Terralith](../entries/terralith.md) |
+| Structure | `biomeswevegone:sharpened_rock` | [Oh The Biomes We've Gone](../entries/oh-the-biomes-weve-gone.md) |
+| Structure | `terralith:mage_tower_autumn` | [Terralith](../entries/terralith.md) |
+| Structure | `terralith:igloo` | [Terralith](../entries/terralith.md) |
+| Structure | `terralith:mage_tower_spring` | [Terralith](../entries/terralith.md) |
+| Structure | `terralith:glacial_hut` | [Terralith](../entries/terralith.md) |
+| Structure | `terralith:rubble_jungle` | [Terralith](../entries/terralith.md) |
+| Structure | `biomeswevegone:large_cold_lake` | [Oh The Biomes We've Gone](../entries/oh-the-biomes-weve-gone.md) |
+| Structure | `biomeswevegone:aspen_manor_2` | [Oh The Biomes We've Gone](../entries/oh-the-biomes-weve-gone.md) |
+| Structure | `terralith:mage_complex` | [Terralith](../entries/terralith.md) |
+| Structure | `biomeswevegone:rugged_fossil` | [Oh The Biomes We've Gone](../entries/oh-the-biomes-weve-gone.md) |
+| Structure | `biomeswevegone:village/pumpkin_patch` | [Oh The Biomes We've Gone](../entries/oh-the-biomes-weve-gone.md) |
+| Structure | `biomeswevegone:dripstone_arch` | [Oh The Biomes We've Gone](../entries/oh-the-biomes-weve-gone.md) |
+| Structure | `terralith:underground/old_refinery` | [Terralith](../entries/terralith.md) |
+| Structure | `biomeswevegone:village/swamp` | [Oh The Biomes We've Gone](../entries/oh-the-biomes-weve-gone.md) |
+| Structure | `terralith:mage_tower` | [Terralith](../entries/terralith.md) |
+| Structure | `terralith:underground/sunken_tower` | [Terralith](../entries/terralith.md) |
+| Structure | `biomeswevegone:bog_trial` | [Oh The Biomes We've Gone](../entries/oh-the-biomes-weve-gone.md) |
+| Structure | `excessive_utilities:ancient_city` | [excessive-utilities](../entries/excessive-utilities.md) |
+| Structure | `biomeswevegone:red_rock_arch` | [Oh The Biomes We've Gone](../entries/oh-the-biomes-weve-gone.md) |
+| Structure | `terralith:underground/oak_cabin` | [Terralith](../entries/terralith.md) |
+| Structure | `terralith:underground/witch_hut` | [Terralith](../entries/terralith.md) |
+| Structure | `terralith:desert_outpost` | [Terralith](../entries/terralith.md) |
+| Structure | `terralith:rubble_mesa` | [Terralith](../entries/terralith.md) |
+| Structure | `biomeswevegone:ironwood_gour_plateau` | [Oh The Biomes We've Gone](../entries/oh-the-biomes-weve-gone.md) |
+| Structure | `terralith:rubble_mountain` | [Terralith](../entries/terralith.md) |
+| Structure | `biomeswevegone:village/forgotten` | [Oh The Biomes We've Gone](../entries/oh-the-biomes-weve-gone.md) |
+| Structure | `terralith:mage_tower_winter` | [Terralith](../entries/terralith.md) |
+| Structure | `biomeswevegone:village/skyris` | [Oh The Biomes We've Gone](../entries/oh-the-biomes-weve-gone.md) |
+| Structure | `biomeswevegone:abandoned_prairie_house` | [Oh The Biomes We've Gone](../entries/oh-the-biomes-weve-gone.md) |
+| Structure | `terralith:rubble_taiga` | [Terralith](../entries/terralith.md) |
+| Structure | `terralith:underground_cabin` | [Terralith](../entries/terralith.md) |
+| Structure | `terralith:fortified_desert_village` | [Terralith](../entries/terralith.md) |
+| Structure | `terralith:underground/giant_bee_hive` | [Terralith](../entries/terralith.md) |
+| Structure | `terralith:underground/frosted_dungeon` | [Terralith](../entries/terralith.md) |
+| Structure | `terralith:rubble_forest` | [Terralith](../entries/terralith.md) |
+| Structure | `biomeswevegone:village/red_rock` | [Oh The Biomes We've Gone](../entries/oh-the-biomes-weve-gone.md) |
+| Structure | `biomeswevegone:lush_arch` | [Oh The Biomes We've Gone](../entries/oh-the-biomes-weve-gone.md) |
+| Structure | `terralith:witch_hut` | [Terralith](../entries/terralith.md) |
+| Structure | `biomeswevegone:village/salem` | [Oh The Biomes We've Gone](../entries/oh-the-biomes-weve-gone.md) |
+| Structure | `terralith:valley_lodge` | [Terralith](../entries/terralith.md) |
+| Structure | `terralith:spire` | [Terralith](../entries/terralith.md) |
+| Structure | `terralith:rubble_desert` | [Terralith](../entries/terralith.md) |
+| Structure | `biomeswevegone:prairie_house` | [Oh The Biomes We've Gone](../entries/oh-the-biomes-weve-gone.md) |
+| Structure | `biomeswevegone:aspen_manor_1` | [Oh The Biomes We've Gone](../entries/oh-the-biomes-weve-gone.md) |
+| Structures | `eclipse_arcana:{charnel_choir,containment_site,drowned_rotunda,escapement,event_horizon,event_horizon_end,gilded_ace,great_orrery,high_table,hollow_geode,moonseer_observatory,singing_geode,somnolent_manor,stopped_hour,sublevel_zero,tidecaller_rotunda,unlit_throne,waking_manor,whispering_ossuary}` | [Eclipse Arcana - Iron's Spells Addon](../entries/eclipse-arcana-irons-spells-addon.md) |
+| Structures | `theoreticalsciences:{abandoned_observatory,abandoned_refinery,crashed_satellite,cryolab,deep_borehole,derelict_station,fallout_shelter,lander_wreck,magnetic_anomaly_site,meteorite_crater,oklo_reactor_ruin,pulsar_beacon,survey_benchmark}` | [theoretical-sciences](../entries/theoretical-sciences.md) |
+| Structures | `apotheosis:{tower_leaf,tower_main,tower_sand,tower_spruce}` | [Apotheosis](../entries/apotheosis.md) |
+| Structures | `singulo:{android_lab,culture_facility,final_lab,hangar,meteor_crater,observation_post,orbital_drop_pod,research_building,sunken_reactor}` | [singulo](../entries/singulo.md) |
+| Structures | `spectrum:{city_below,excavation_site,forsaken_cathedral,lizard_den/basal_marble,lizard_den/blackslag,lizard_den/dripstone,lizard_den/shalerite,pedestal_ruins_deepslate,pedestal_ruins_stone,preservation_ruins,undergrowth_manor}` | [Spectrum](../entries/spectrum.md) |
+| Structures | `dungeonnowloading:{labyrinth,temple_of_duality}` | [Dungeon Now Loading Tricky Trials Port](../entries/dungeon-now-loading-1-21-1-port.md) |
+| Structures | `infinity_gauntlet:{collectors_vault,hydra_bunker,milano,odins_vault,power_temple,soul_pit}` | [Infinity Gauntlet Core](../entries/infinity-gauntlet-core.md) |
+| Structures | `irons_spellbooks:{ancient_battleground,catacombs,citadel,evoker_fort,ice_spider_den,impaled_icebreaker,mangrove_hut,mountain_tower,pyromancer_tower}` | [Iron's Spells 'n Spellbooks](../entries/irons-spells-n-spellbooks.md) |
+| Structures | `ars_nouveau:{guardian_wilden_den,hunter_wilden_den,stalker_wilden_den}` | [Ars Nouveau](../entries/ars-nouveau.md) |
+| Structures | `marvel:{hydra_base_classic,hydra_base_mountain,hydra_base_winter,hydra_outpost_classic,hydra_outpost_mountain,hydra_outpost_winter}` | [Marvel Superheroes](../entries/marvel-superheroes.md) |
+| Structures (1) | `betterend:{blossoming_spires_house,blossoming_spires_ruins,chorus_forest_fallen_tree,chorus_forest_ruins,chorus_forest_stump,crashed_ship,end_bridge,end_lake,end_lake_normal,end_lake_rare,end_village,eternal_portal,foggy_mushroomland_fallen_tree,foggy_mushroomland_library}` | [betterend-neoforge](../entries/betterend-neoforge.md) |
+| Structures (1) | `reinhardtshbm:{abandoned_arcticstation,aircraft_carrier,ancient_tomb,beached_patrol,broadcaster_tower,bunker,city,crane,crashed_vertibird,dead_dish_small,desert_atom,desert_shack_1,desert_shack_2,desert_shack_3,dish,dres_rbmk,duna_comms,factory,falloutshelter_house,features}` | [reinhardts-hbm-neoforgeport](../entries/reinhardts-hbm-neoforgeport.md) |
+| Structures (2) | `betterend:{foggy_mushroomland_ruins,foggy_mushroomland_stump,foggy_mushroomland_tree_house,giant_ice_star,giant_mossy_glowshroom,lantern_woods_cabin,lantern_woods_light_1,lantern_woods_log,lantern_woods_ruins,lantern_woods_stump,megalake,megalake_small,mountain,painted_mountain}` | [betterend-neoforge](../entries/betterend-neoforge.md) |
+| Structures (2) | `reinhardtshbm:{forest_post,forestchem,ike_artifact,jungle_dungeon,labolatory,laythe_crashed_vertibird,laythe_nuke_sub,laythe_vertibird,library_dungeon,lighthouse,meteor_dungeon,military_base,minmus_base,moho_base,mun_base,oil_rig,plane1,plane2,radio,ruin1}` | [reinhardts-hbm-neoforgeport](../entries/reinhardts-hbm-neoforgeport.md) |
+| Structures (3) | `betterend:{shadow_forest_fallen_log,shadow_forest_ruins,shadow_forest_small_mansion,shadow_forest_stump,small_island,sulphuric_cave,umbrella_jungle_house_1,umbrella_jungle_house_2,umbrella_jungle_jellyshroom_cluster,umbrella_jungle_ruins}` | [betterend-neoforge](../entries/betterend-neoforge.md) |
+| Structures (3) | `reinhardtshbm:{ruin10,ruin2,ruin3,ruin4,ruin5,ruin6,ruin7,ruin8,ruin9,spaceship,spire,submarine,thatmo2,thatmotest,tower_base,trenches,vertibird,waste_tank,water_pump}` | [reinhardts-hbm-neoforgeport](../entries/reinhardts-hbm-neoforgeport.md) |
 | Structure spacing | `structurify.json`: `global_spacing_and_separation_modifier = 2.0` | [Configs](../pack/configs.md) |
+| Sunken City | `cataclysm:sunken_city` | [L_Ender's Cataclysm](../entries/lendercataclysm.md) |
+| Surface Arch & Spiral | `aquamirae:surface/{arch,spiral}` | [Aquamirae](../entries/aquamirae.md) |
+| Surface structure (1) | `cataclysm_of_chaos:grave_ubee` | [Cataclysm of Chaos](../entries/cataclysm-of-chaos.md) |
+| Swamp/0 | `immersive_gateways:swamp/0` | [Immersive Gateways](../entries/immersive-gateways.md) |
+| Swamp Big Temple | `awesomedungeon:swamp_big_temple` | [Awesome Dungeon](../entries/awesome-dungeon.md) |
+| Swamp Hollow Tree | `twilightforest:swamp_hollow_tree` | [the-twilight-forest](../entries/the-twilight-forest.md) |
+| Tavern | `ati_structures:tavern` | [ATi Structures](../entries/ati-structures.md) |
+| Teddy Tower | `companions:companions_teddytower` | [companions-mod](../entries/companions-mod.md) |
+| Tents (3) | `big_lost_city:{tent_1,tent_2,tent_3}` | [Big Lost City - Apocalyptic Structures!](../entries/big-lost-city.md) |
 | Terralith | `terralith.json` | [Configs](../pack/configs.md) |
+| The Abyss | `kryzenth:abyss` | [kryzenth](../entries/kryzenth.md) |
 | Theoretical Sciences ruins, 13 sets | `theoreticalsciences:{abandoned_observatory,abandoned_refinery,crashed_satellite,cryolab,deep_borehole,derelict_station,fallout_shelter,lander_wreck,magnetic_anomaly_site,meteorite_crater,oklo_reactor_ruin,pulsar_beacon,survey_benchmark}` | [Datapacks and forced resource packs](../pack/datapacks.md) |
 | Theoretical Sciences small sites, 7 | `theoreticalsciences:{anomaly_vault_overworld,bsl4_field_station,buried_tell,dig_site,greenhouse_ruin,library_ruin,observatory_ruin}` | [Datapacks and forced resource packs](../pack/datapacks.md) |
+| The Usine | `awesomedungeon:the_usine` | [Awesome Dungeon](../entries/awesome-dungeon.md) |
+| The Ztower | `awesomedungeon:the_ztower` | [Awesome Dungeon](../entries/awesome-dungeon.md) |
+| Tidal Sanctum | `kryzenth:tidal_sanctum` | [kryzenth](../entries/kryzenth.md) |
+| Tide Pool | `spawn:tide_pool` | [spawn-mod](../entries/spawn-mod.md) |
 | Tin Ore | `modern_industrialization:tin_ore`, `modern_industrialization:deepslate_tin_ore` | [Modern Industrialization](../entries/modern-industrialization.md) |
+| Titan Arena | `kryzenth:titan_arena` | [kryzenth](../entries/kryzenth.md) |
+| Tower | `medieval_buildings:tower` | [Medieval Buildings](../entries/medieval-buildings.md) |
+| Troll Cave | `twilightforest:troll_cave` | [the-twilight-forest](../entries/the-twilight-forest.md) |
+| Tropical Island | `spawn:tropical_island` | [spawn-mod](../entries/spawn-mod.md) |
 | Tungsten Ore | `modern_industrialization:tungsten_ore`, `modern_industrialization:deepslate_tungsten_ore` | [Modern Industrialization](../entries/modern-industrialization.md) |
+| Twilight Forest | `twilightforest:twilight_forest` | [the-twilight-forest](../entries/the-twilight-forest.md) |
 | Twilight Forest | `twilightforest:twilight_forest` | [KubeJS scripts](../pack/kubejs-scripts.md) |
+| `twilightforest` (5) | `compatstructures:compats/twilightforest/{dark_herobrine,enchant_forest,on_trees,portal,tree_tw}` | [Compat Structure](../entries/compat-structure.md) |
+| Twin Singularity Observation Ring | `molecularmanipulator:twin_singularity_observation_ring` | [omnisequence-transfinite](../entries/omnisequence-transfinite.md) |
+| Umbral Wasteland | `mythsandlegends:umbral_wasteland` | [myths-n-legends](../entries/myths-n-legends.md) |
+| Umvuthana Grove | `mowziesmobs:umvuthana_grove` | [Mowzie's Mobs](../entries/mowzies-mobs.md) |
 | Underground campsite | `artifacts:underground_campsite` | [Artifacts](../entries/artifacts.md) |
+| Underground Monument | `ati_structures:underground_monument` | [ATi Structures](../entries/ati-structures.md) |
+| Underwater Dungeon | `ati_structures:underwater_dungeon` | [ATi Structures](../entries/ati-structures.md) |
+| underworld | `kryzenth:underworld` | [kryzenth](../entries/kryzenth.md) |
+| Underworld Arena | `block_factorys_bosses:underworld_arena` | [Bosses' Rise](../entries/bossesrise.md) |
+| Unplaced structures (2) | `dungeons_arise:{giant_mushroom,mining_system}` | [When Dungeons Arise - Forge!](../entries/when-dungeons-arise.md) |
 | Uranium Ore | `modern_industrialization:uranium_ore`, `modern_industrialization:deepslate_uranium_ore` | [Modern Industrialization](../entries/modern-industrialization.md) |
+| Vale Ruins | `kryzenth:vale_ruins` | [kryzenth](../entries/kryzenth.md) |
+| Vampire Outpost | `kryzenth:vampire_outpost` | [kryzenth](../entries/kryzenth.md) |
+| Vampire Tower | `kryzenth:vampire_tower` | [kryzenth](../entries/kryzenth.md) |
+| Vexing Caves | `ars_elemental:vexing_caves` | [Ars Elemental](../entries/ars-elemental.md) |
+| Village Badlands | `towns_and_towers:village_badlands` | [Towns and Towers](../entries/towns-and-towers.md) |
+| Village Beach | `towns_and_towers:village_beach` | [Towns and Towers](../entries/towns-and-towers.md) |
+| Village Birch Forest | `towns_and_towers:village_birch_forest` | [Towns and Towers](../entries/towns-and-towers.md) |
+| Village Flower Forest | `towns_and_towers:village_flower_forest` | [Towns and Towers](../entries/towns-and-towers.md) |
+| Village Forest | `towns_and_towers:village_forest` | [Towns and Towers](../entries/towns-and-towers.md) |
+| Village Grove | `towns_and_towers:village_grove` | [Towns and Towers](../entries/towns-and-towers.md) |
+| Village Jungle | `towns_and_towers:village_jungle` | [Towns and Towers](../entries/towns-and-towers.md) |
+| Village Meadow | `towns_and_towers:village_meadow` | [Towns and Towers](../entries/towns-and-towers.md) |
+| Village Mushroom Fields | `towns_and_towers:village_mushroom_fields` | [Towns and Towers](../entries/towns-and-towers.md) |
+| Village Ocean | `towns_and_towers:village_ocean` | [Towns and Towers](../entries/towns-and-towers.md) |
+| Village Old Growth Taiga | `towns_and_towers:village_old_growth_taiga` | [Towns and Towers](../entries/towns-and-towers.md) |
+| Villager Inn | `ati_structures:villager_inn` | [ATi Structures](../entries/ati-structures.md) |
+| Villager profession | `superbwarfare:armory` | [[SBW] Superb Warfare](../entries/superb-warfare.md) |
+| Villager profession | `irons_jewelry:jeweler` | [Iron's Gems 'n Jewelry](../entries/irons-jewelry.md) |
+| Villager profession | `pointblank:arms_dealer` | [Vic's Point Blank](../entries/vics-point-blank.md) |
+| Villager profession | `ars_nouveau:shady_wizard` | [Ars Nouveau](../entries/ars-nouveau.md) |
+| Village Savanna Plateau | `towns_and_towers:village_savanna_plateau` | [Towns and Towers](../entries/towns-and-towers.md) |
+| Village Snowy Slopes | `towns_and_towers:village_snowy_slopes` | [Towns and Towers](../entries/towns-and-towers.md) |
+| Village Snowy Taiga | `towns_and_towers:village_snowy_taiga` | [Towns and Towers](../entries/towns-and-towers.md) |
+| Village Sparse Jungle | `towns_and_towers:village_sparse_jungle` | [Towns and Towers](../entries/towns-and-towers.md) |
+| Village Sunflower Plains | `towns_and_towers:village_sunflower_plains` | [Towns and Towers](../entries/towns-and-towers.md) |
+| Village Swamp | `towns_and_towers:village_swamp` | [Towns and Towers](../entries/towns-and-towers.md) |
+| Village Wooded Badlands | `towns_and_towers:village_wooded_badlands` | [Towns and Towers](../entries/towns-and-towers.md) |
+| Void Blossom | `bosses_of_mass_destruction:void_blossom` | [Bosses of Mass Destruction](../entries/bosses-of-mass-destruction-forge.md) |
+| Volcanic Island | `spawn:volcanic_island` | [spawn-mod](../entries/spawn-mod.md) |
+| Vulcan Sanctuary | `patakos_bosses:vulcano_sanctuary` | [patakos-bosses](../entries/patakos-bosses.md) |
+| Wanderer Island | `unusualend:wanderer_island` | [unusual-end](../entries/unusual-end.md) |
+| War Camp | `kryzenth:war_camp` | [kryzenth](../entries/kryzenth.md) |
+| Warden Monument | `ati_structures:warden_monument` | [ATi Structures](../entries/ati-structures.md) |
+| Warped Flying End Ship | `unusualend:warped_flying_end_ship` | [unusual-end](../entries/unusual-end.md) |
+| Warped Reef | `unusualend:warped_reef` | [unusual-end](../entries/unusual-end.md) |
+| Warped Station | `unusualend:warped_station` | [unusual-end](../entries/unusual-end.md) |
+| Witch Castle | `awesomedungeon:witch_castle` | [Awesome Dungeon](../entries/awesome-dungeon.md) |
+| Wither Cavern | `ati_structures:wither_cavern` | [ATi Structures](../entries/ati-structures.md) |
+| Wither Keep | `ati_structures:wither_keep` | [ATi Structures](../entries/ati-structures.md) |
+| Woodland Keep | `ati_structures:woodland_keep` | [ATi Structures](../entries/ati-structures.md) |
+| Wreckage Ocean | `towns_and_towers:wreckage_ocean` | [Towns and Towers](../entries/towns-and-towers.md) |
+| Wrought Chamber | `mowziesmobs:wrought_chamber` | [Mowzie's Mobs](../entries/mowzies-mobs.md) |
+| Yeti Cave | `twilightforest:yeti_cave` | [the-twilight-forest](../entries/the-twilight-forest.md) |
+| Yeti Hideout | `block_factorys_bosses:yeti_hideout` | [Bosses' Rise](../entries/bossesrise.md) |
+| Yiga Hideout Arena | `hyrule_terrors:yiga_hideout_arena` | [hyrule-terrors](../entries/hyrule-terrors.md) |
+| Zombie Dungeon | `betterdungeons:zombie_dungeon` | [YUNG's Better Dungeons](../entries/yungs-better-dungeons-neoforge.md) |
