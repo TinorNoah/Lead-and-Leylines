@@ -2,7 +2,7 @@
 
 # Abilities and progression
 
-67 rows from the "Abilities and progression" tables. The page has the details.
+1869 rows from the "Abilities and progression" tables. The page has the details.
 
 | Name | ID | Page |
 |---|---|---|
@@ -15,61 +15,1863 @@
 | 7. EV and nuclear | `modern_industrialization:processing_unit`, `modern_industrialization:highly_advanced_machine_hull` | [Modern Industrialization](../entries/modern-industrialization.md) |
 | 8. Quantum | `modern_industrialization:quantum_circuit`, `modern_industrialization:quantum_machine_hull` | [Modern Industrialization](../entries/modern-industrialization.md) |
 | 9. Singularity | `modern_industrialization:singularity`, `modern_industrialization:quantum_upgrade` | [Modern Industrialization](../entries/modern-industrialization.md) |
+| Abjured | `apothic_compats:curios/attribute/abjured` | [Apothic Compats](../entries/apothic-compats.md) |
+| Abjured | `apothic_compats:armor/attribute/abjured` | [Apothic Compats](../entries/apothic-compats.md) |
+| Abjured | `apothic_compats:armor/attribute/ancient/abjured` | [Apothic Compats](../entries/apothic-compats.md) |
+| Abjured | `apothic_compats:curios/attribute/ancient/abjured` | [Apothic Compats](../entries/apothic-compats.md) |
+| Absolute Zero | `arcane_mag:absolute_zero` | [ArcaneMag](../entries/arcanemag.md) |
+| Abundant | `apothic_compats:gun/multishot` | [Apothic Compats](../entries/apothic-compats.md) |
+| Abundant | `apothic_compats:gun/ancient/multishot` | [Apothic Compats](../entries/apothic-compats.md) |
+| Abyssal Contact | `celestial_enchantments:abyssal_contact` | [Celestial Enchantments](../entries/celestial-enchantments.md) |
+| Abyssal Mark | `cataclysm_nouveau:glyph_abyss_mark` | [Cataclysm & Nouveau](../entries/cataclysm-nouveau.md) |
+| Abyssal / of Abyssal Echoes | `irons_apothic:melee/spell/abyssal_echo` | [Apotheosis x Iron's Spellbooks Compat](../entries/apotheosis-x-irons-spellbooks-compat.md) |
+| Abyssal / of Sunken Depths | `irons_apothic:elemental/school_abyssal/attribute` | [Apotheosis x Iron's Spellbooks Compat](../entries/apotheosis-x-irons-spellbooks-compat.md) |
+| Abyssal Pearl | `kaelos_gems:kaelos/abyssal_pearl_{rare,normal,common}_{common,rare,epic}` | [Kaelo's Gems — Apotheosis Addon](../entries/kaelos-gems-apotheosis-addon.md) |
+| Abyssal Shard | `aquamirae_nouveau:glyph_abyssal_shard` | [Aquamirae & Nouveau](../entries/aquamirae-nouveau.md) |
+| Abyssal Touch | `eternal_starlight:abyssal_touch` | [eternal-starlight](../entries/eternal-starlight.md) |
+| Abyss Blast | `cataclysm_nouveau:glyph_abyss_blast` | [Cataclysm & Nouveau](../entries/cataclysm-nouveau.md) |
+| Abyss Bombardment | `cataclysm_nouveau:glyph_abyss_bombardment` | [Cataclysm & Nouveau](../entries/cataclysm-nouveau.md) |
+| Abyss Bombardment Array | `cataclysm_nouveau:glyph_abyss_bombardment_array` | [Cataclysm & Nouveau](../entries/cataclysm-nouveau.md) |
+| Abyss Fury | `kryzenth:abyss_fury` | [kryzenth](../entries/kryzenth.md) |
+| Abyss Mine | `cataclysm_nouveau:glyph_abyss_mine` | [Cataclysm & Nouveau](../entries/cataclysm-nouveau.md) |
+| Abyss Minefield | `cataclysm_nouveau:glyph_abyss_minefield` | [Cataclysm & Nouveau](../entries/cataclysm-nouveau.md) |
+| Abyss Orb | `cataclysm_nouveau:glyph_abyss_orb` | [Cataclysm & Nouveau](../entries/cataclysm-nouveau.md) |
+| Abyss Orb Array | `cataclysm_nouveau:glyph_abyss_orb_array` | [Cataclysm & Nouveau](../entries/cataclysm-nouveau.md) |
+| Accelerate Growth | `celestial_enchantments:accelerate_growth` | [Celestial Enchantments](../entries/celestial-enchantments.md) |
+| Accursed Rage | `simplycataclysm:accursed_rage` | [Simply Swords: Cataclysm](../entries/simply-swords-cataclysm.md) |
+| Acidic | `apothic_compats:dart_shooter/mob_effect/ancient/acidic` | [Apothic Compats](../entries/apothic-compats.md) |
+| Acidic | `fallen_gems_affixes:staffs/mob_effect/acidic` | [Fallen Gems & Affixes](../entries/fallen-gems-affixes.md) |
+| Acidic | `apothic_compats:gun/mob_effect/ancient/acidic` | [Apothic Compats](../entries/apothic-compats.md) |
+| Acidic | `apothic_compats:staff/ranged/mob_effect/ancient/acidic` | [Apothic Compats](../entries/apothic-compats.md) |
+| Acidic | `apothic_compats:potato_cannon/mob_effect/acidic` | [Apothic Compats](../entries/apothic-compats.md) |
+| Acidic | `apothic_compats:staff/ranged/mob_effect/acidic` | [Apothic Compats](../entries/apothic-compats.md) |
+| Acidic | `apothic_compats:gun/mob_effect/acidic` | [Apothic Compats](../entries/apothic-compats.md) |
+| Acidic | `apothic_compats:dart_shooter/mob_effect/acidic` | [Apothic Compats](../entries/apothic-compats.md) |
+| Acidic | `apothic_compats:potato_cannon/mob_effect/ancient/acidic` | [Apothic Compats](../entries/apothic-compats.md) |
+| Activation Range | `apothic_spawners:req_player_range` | [Apothic Spawners](../entries/apothic-spawners.md) |
+| Adamantine | `apothic_compats:curios/attribute/ancient/adamantine` | [Apothic Compats](../entries/apothic-compats.md) |
+| Adamantine | `apothic_compats:curios/attribute/adamantine` | [Apothic Compats](../entries/apothic-compats.md) |
+| Additional Ammo | `fallen_gems_affixes:additional_ammo` | [Fallen Gems & Affixes](../entries/fallen-gems-affixes.md) |
+| Adept | `apothic_compats:armor/attribute/ancient/adept` | [Apothic Compats](../entries/apothic-compats.md) |
+| Adept | `apothic_compats:curios/attribute/adept` | [Apothic Compats](../entries/apothic-compats.md) |
+| Adept | `apothic_compats:curios/attribute/ancient/adept` | [Apothic Compats](../entries/apothic-compats.md) |
+| Adept | `apothic_compats:armor/attribute/adept` | [Apothic Compats](../entries/apothic-compats.md) |
+| Adept / of Arcane Mastery | `irons_apothic:elemental/school_none/spell_level` | [Apotheosis x Iron's Spellbooks Compat](../entries/apotheosis-x-irons-spellbooks-compat.md) |
+| Adrenaline-Filled | `fallen_gems_affixes:shield/mob_effect/adrenaline` | [Fallen Gems & Affixes](../entries/fallen-gems-affixes.md) |
+| Adrenaline Rage | `simplymore:rage` | [Simply More](../entries/simply-more.md) |
+| Aegis Stone | `kaelos_gems:kaelos/aegis_{rare,normal,common}_{common,rare,epic}` | [Kaelo's Gems — Apotheosis Addon](../entries/kaelos-gems-apotheosis-addon.md) |
+| Aeromancer's / of Boundless Skies | `irons_apothic:elemental/school_wind/aeromancer` | [Apotheosis x Iron's Spellbooks Compat](../entries/apotheosis-x-irons-spellbooks-compat.md) |
+| Affixes (1) | `apotheosis:{armor/attribute/adamantine,armor/attribute/aquatic,armor/attribute/blessed,armor/attribute/elastic,armor/attribute/fireproof,armor/attribute/fortunate,armor/attribute/gravitational,armor/attribute/ironforged,armor/attribute/oxygenated,armor/attribute/spiritual,armor/attribute/stalwart,armor/attribute/steel_touched,armor/attribute/timekeeping,armor/attribute/unbound,armor/attribute/windswept,armor/attribute/winged,armor/dmg_reduction/blast_forged,armor/dmg_reduction/blockading,armor/dmg_reduction/deflective,armor/dmg_reduction/feathery,armor/dmg_reduction/grounded,armor/dmg_reduction/runed,armor/mob_effect/blinding,armor/mob_effect/bolstering,armor/mob_effect/bursting,armor/mob_effect/nimble,armor/mob_effect/revitalizing,boots/ability/steadfast,boots/ability/surefooted,boots/ability/unhurried,breaker/ability/enlightened,breaker/ability/sandforming,breaker/ability/stoneforming,breaker/ability/supermassive,breaker/attribute/destructive,breaker/attribute/experienced,breaker/attribute/lengthy,breaker/attribute/submerged,breaker/effect/omnetic,breaker/effect/radial,breaker/enchantment/prosperous,breaker/mob_effect/spelunkers,breaker/mob_effect/swift,generic/attribute/lucky,generic/telepathic,melee/attribute/berserking,melee/attribute/forceful,melee/attribute/giant_slaying}` | [Apotheosis](../entries/apotheosis.md) |
+| Affixes (2) | `apotheosis:{melee/attribute/glacial,melee/attribute/graceful,melee/attribute/infernal,melee/attribute/intricate,melee/attribute/lacerating,melee/attribute/lengthy,melee/attribute/murderous,melee/attribute/piercing,melee/attribute/vampiric,melee/attribute/violent,melee/cleaving,melee/executing,melee/festive,melee/mob_effect/bloodletting,melee/mob_effect/caustic,melee/mob_effect/elusive,melee/mob_effect/omniscient,melee/mob_effect/sophisticated,melee/mob_effect/weakening,melee/thunderstruck,ranged/attribute/agile,ranged/attribute/elven,ranged/attribute/streamlined,ranged/attribute/windswept,ranged/enchantment/prosperous,ranged/magical,ranged/mob_effect/acidic,ranged/mob_effect/blighted,ranged/mob_effect/deathbound,ranged/mob_effect/ensnaring,ranged/mob_effect/fleeting,ranged/mob_effect/grievous,ranged/mob_effect/ivy_laced,ranged/mob_effect/shulkers,ranged/spectral,shears/effect/gardening,shears/effect/leafforming,shield/attribute/ironforged,shield/attribute/stalwart,shield/attribute/steel_touched,shield/catalyzing,shield/mob_effect/devilish,shield/mob_effect/galvanizing,shield/mob_effect/reinforcing,shield/mob_effect/venomous,shield/mob_effect/withering,shield/psychic,shield/retreating}` | [Apotheosis](../entries/apotheosis.md) |
+| Affixes (3) | `apotheosis:{weapon/attribute/nullifying,weapon/attribute/runebreaking,weapon/attribute/shredding}` | [Apotheosis](../entries/apotheosis.md) |
+| Agile | `apothic_compats:potato_cannon/attribute/ancient/agile` | [Apothic Compats](../entries/apothic-compats.md) |
+| Agile | `apothic_compats:dart_shooter/attribute/agile` | [Apothic Compats](../entries/apothic-compats.md) |
+| Agile | `apothic_compats:dart_shooter/attribute/ancient/agile` | [Apothic Compats](../entries/apothic-compats.md) |
+| Agile | `apothic_compats:potato_cannon/attribute/agile` | [Apothic Compats](../entries/apothic-compats.md) |
+| Agile | `apothic_compats:staff/ranged/attribute/ancient/agile` | [Apothic Compats](../entries/apothic-compats.md) |
+| Agile | `apothic_compats:staff/ranged/attribute/agile` | [Apothic Compats](../entries/apothic-compats.md) |
+| Airbending / of Guru Laghima | `irons_apothic:shield/spell/airbending` | [Apotheosis x Iron's Spellbooks Compat](../entries/apotheosis-x-irons-spellbooks-compat.md) |
 | Air Intake | `modern_industrialization:air_intake` | [Modern Industrialization](../entries/modern-industrialization.md) |
+| Alchemist's Vein | `kaelos_gems:kaelos/alchemists_vein_{rare,normal,common}_{common,rare,epic}` | [Kaelo's Gems — Apotheosis Addon](../entries/kaelos-gems-apotheosis-addon.md) |
+| All Gun/Attribute/Adrenalinic | `apotheosis_modern_ragnarok:all_gun/attribute/adrenalinic` | [Apotheosis Modern Ragnarok: Zero](../entries/apotheosis-modern-ragnarok.md) |
+| All Gun/Attribute/Large Capacity | `apotheosis_modern_ragnarok:all_gun/attribute/large_capacity` | [Apotheosis Modern Ragnarok: Zero](../entries/apotheosis-modern-ragnarok.md) |
+| All Gun/Attribute/Lightweight | `apotheosis_modern_ragnarok:all_gun/attribute/lightweight` | [Apotheosis Modern Ragnarok: Zero](../entries/apotheosis-modern-ragnarok.md) |
+| All Gun/Attribute/Mundane | `apotheosis_modern_ragnarok:all_gun/attribute/mundane` | [Apotheosis Modern Ragnarok: Zero](../entries/apotheosis-modern-ragnarok.md) |
+| All Gun/Attribute/Tungstenic | `apotheosis_modern_ragnarok:all_gun/attribute/tungstenic` | [Apotheosis Modern Ragnarok: Zero](../entries/apotheosis-modern-ragnarok.md) |
+| All Gun/Mob Effect/Eldritch | `apotheosis_modern_ragnarok:all_gun/mob_effect/eldritch` | [Apotheosis Modern Ragnarok: Zero](../entries/apotheosis-modern-ragnarok.md) |
+| All Gun/Mob Effect/Studious | `apotheosis_modern_ragnarok:all_gun/mob_effect/studious` | [Apotheosis Modern Ragnarok: Zero](../entries/apotheosis-modern-ragnarok.md) |
+| All Gun/Special/Armor Squash | `apotheosis_modern_ragnarok:all_gun/special/armor_squash` | [Apotheosis Modern Ragnarok: Zero](../entries/apotheosis-modern-ragnarok.md) |
+| All Gun/Special/Background Reload | `apotheosis_modern_ragnarok:all_gun/special/background_reload` | [Apotheosis Modern Ragnarok: Zero](../entries/apotheosis-modern-ragnarok.md) |
+| All Gun/Special/Frugality | `apotheosis_modern_ragnarok:all_gun/special/frugality` | [Apotheosis Modern Ragnarok: Zero](../entries/apotheosis-modern-ragnarok.md) |
+| All Gun/Special/Head Explode | `apotheosis_modern_ragnarok:all_gun/special/head_explode` | [Apotheosis Modern Ragnarok: Zero](../entries/apotheosis-modern-ragnarok.md) |
+| All Gun/Special/Magical Shot | `apotheosis_modern_ragnarok:all_gun/special/magical_shot` | [Apotheosis Modern Ragnarok: Zero](../entries/apotheosis-modern-ragnarok.md) |
 | Alloy sandwiches | `modern_industrialization:mixed_ingot_blastproof`, `modern_industrialization:mixed_plate_nuclear` | [Modern Industrialization](../entries/modern-industrialization.md) |
 | Amaterasu | `armageddon_mod:amaterasu` | [Armageddon](../entries/armageddon.md) |
+| Amethyst Cluster | `cataclysm_nouveau:glyph_amethyst_cluster` | [Cataclysm & Nouveau](../entries/cataclysm-nouveau.md) |
+| Ammo Retention | `arcane_mag:ammo_retention` | [ArcaneMag](../entries/arcanemag.md) |
+| Ample | `apothic_compats:staff/ranged/attribute/ancient/ample` | [Apothic Compats](../entries/apothic-compats.md) |
+| Ample | `apothic_compats:staff/ranged/attribute/ample` | [Apothic Compats](../entries/apothic-compats.md) |
+| Anchor Plunge | `cataclysm_nouveau:glyph_anchor_leap` | [Cataclysm & Nouveau](../entries/cataclysm-nouveau.md) |
+| Anchor Whirl | `cataclysm_nouveau:glyph_anchor_spin` | [Cataclysm & Nouveau](../entries/cataclysm-nouveau.md) |
+| Ancient Codex Entry | `ars_additions:ancient_codex_entry` | [Ars Additions](../entries/ars-additions.md) |
+| Ancient Knowledge | `apothic_attributes:knowledge` | [Apothic Attributes](../entries/apothic-attributes.md) |
+| Antidotes (1) | `netherexp:{absorption,awkward,darkness,decay,fire_resistance,haste,hunger,invisibility,leaping,levitation,mining_fatigue,poison,regeneration,resistance}` | [jadens-nether-expansion](../entries/jadens-nether-expansion.md) |
+| Antidotes (2) | `netherexp:{slow_falling,slowness,strength,swiftness,trial_traps,water_breathing,weakness}` | [jadens-nether-expansion](../entries/jadens-nether-expansion.md) |
+| Anti-Virulence | `apothic_compats:melee/mob_effect/anti_virulence` | [Apothic Compats](../entries/apothic-compats.md) |
+| Anti-Virulence | `apothic_compats:melee/mob_effect/ancient/anti_virulence` | [Apothic Compats](../entries/apothic-compats.md) |
+| Aptrgangr Smash | `cataclysm_nouveau:glyph_aptrgangr_smash` | [Cataclysm & Nouveau](../entries/cataclysm-nouveau.md) |
+| Aquatic | `apothic_compats:curios/attribute/aquatic` | [Apothic Compats](../entries/apothic-compats.md) |
+| Aquatic | `apothic_compats:curios/attribute/ancient/aquatic` | [Apothic Compats](../entries/apothic-compats.md) |
+| Arcane Core | `arcane_mag:arcane_aim` | [ArcaneMag](../entries/arcanemag.md) |
+| Arcane Drill | `create_spellbook:arcane_drill` | [Arcane Kinetics](../entries/arcane-kinetics.md) |
+| Arcane Efficiency | `twilightmortisbows:arcane_efficiency` | [Epic Fight × Twilight Forest Compat](../entries/epic-fight-twilight-forest-compat.md) |
+| Arcane Focus | `arcane_mag:arcane_focus` | [ArcaneMag](../entries/arcanemag.md) |
+| Arcane Frenzy | `arcane_mag:arcane_frenzy` | [ArcaneMag](../entries/arcanemag.md) |
+| Arcane / of the Archmage | `irons_apothic:elemental/school_none/attribute` | [Apotheosis x Iron's Spellbooks Compat](../entries/apotheosis-x-irons-spellbooks-compat.md) |
+| Arcane Press | `create_spellbook:arcane_press` | [Arcane Kinetics](../entries/arcane-kinetics.md) |
+| Arcane Quiver | `twilightmortisbows:arcane_quiver` | [Epic Fight × Twilight Forest Compat](../entries/epic-fight-twilight-forest-compat.md) |
+| Arcane Recovery | `unusualend:arcane_recovery` | [unusual-end](../entries/unusual-end.md) |
+| Arcanist Blessing | `sauce:mana_cost_down` | [Ars Elemancy](../entries/ars-elemancy.md) |
+| Archon's Focus | `kaelos_gems:kaelos/archon_focus_{rare,normal,common}_{common,rare,epic}` | [Kaelo's Gems — Apotheosis Addon](../entries/kaelos-gems-apotheosis-addon.md) |
+| Arctic | `apothic_compats:gun/spell/ancient/blizzard` | [Apothic Compats](../entries/apothic-compats.md) |
+| Arctic | `apothic_compats:gun/spell/blizzard` | [Apothic Compats](../entries/apothic-compats.md) |
 | Arithmetic Logic Unit, Memory Management Unit, RAM | `modern_industrialization:{arithmetic_logic_unit,memory_management_unit,random_access_memory}` | [Modern Industrialization](../entries/modern-industrialization.md) |
+| Armor Break | `archaion:armor_break` | [archaion](../entries/archaion.md) |
+| Armor Burst | `aquamirae_nouveau:glyph_armor_burst` | [Aquamirae & Nouveau](../entries/aquamirae-nouveau.md) |
+| Armor Penetration | `celestial_core:armor_penetration` | [Celestial Core](../entries/celestial-core.md) |
 | Armor Pierce | `irons_lib:armor_pierce` | [Iron's Lib](../entries/irons-lib.md) |
+| Armor Pierce | `apothic_attributes:armor_pierce` | [Apothic Attributes](../entries/apothic-attributes.md) |
+| Armor Piercing Proof | `bulletarmorenchant:armor_piercing_proof` | [Bullet Armor Enchant](../entries/tacz-bullet-proof-enchant.md) |
+| Armor Shatter | `aquamirae_nouveau:glyph_armor_shatter` | [Aquamirae & Nouveau](../entries/aquamirae-nouveau.md) |
+| Armor Shred | `apothic_attributes:armor_shred` | [Apothic Attributes](../entries/apothic-attributes.md) |
+| Armour Crunch | `simplymore:armor_crunch` | [Simply More](../entries/simply-more.md) |
+| Arrow Damage | `apothic_attributes:arrow_damage` | [Apothic Attributes](../entries/apothic-attributes.md) |
+| Arrow Damage | `celestial_core:arrow_damage` | [Celestial Core](../entries/celestial-core.md) |
 | Arrow Damage | `irons_lib:arrow_damage` | [Iron's Lib](../entries/irons-lib.md) |
+| Arrow Knock Back | `celestial_core:arrow_knock` | [Celestial Core](../entries/celestial-core.md) |
+| Arrow of Traction | `celestial_enchantments:arrow_of_traction` | [Celestial Enchantments](../entries/celestial-enchantments.md) |
+| Arrow Rain | `twilightmortisbows:tri_bow_arrow_rain` | [Epic Fight × Twilight Forest Compat](../entries/epic-fight-twilight-forest-compat.md) |
+| Arrow Speed | `celestial_core:arrow_speed` | [Celestial Core](../entries/celestial-core.md) |
+| Arrow Storm | `celestial_enchantments:arrow_storm` | [Celestial Enchantments](../entries/celestial-enchantments.md) |
+| Arrow Velocity | `apothic_attributes:arrow_velocity` | [Apothic Attributes](../entries/apothic-attributes.md) |
 | Ascent | `apotheosis:progression/ascent` | [Datapacks and forced resource packs](../pack/datapacks.md) |
+| Ashen Breath | `cataclysm_nouveau:glyph_ashen_breath` | [Cataclysm & Nouveau](../entries/cataclysm-nouveau.md) |
+| Astral | `apothic_compats:gun/spell/ancient/starfall` | [Apothic Compats](../entries/apothic-compats.md) |
+| Astral | `apothic_compats:gun/spell/starfall` | [Apothic Compats](../entries/apothic-compats.md) |
+| Aurora Missile | `twilight_spellbooks:aurora_missile` | [Spellbooks Of Twilight: Iron's Spells x The Twilight Forest Addon](../entries/spellbooks-of-twilight-irons-spells-x-the-twilight.md) |
+| Auto Release | `arcane_mag:auto_release` | [ArcaneMag](../entries/arcanemag.md) |
+| Avalanche | `twilight_spellbooks:avalanche` | [Spellbooks Of Twilight: Iron's Spells x The Twilight Forest Addon](../entries/spellbooks-of-twilight-irons-spells-x-the-twilight.md) |
+| Axe Barrage | `twilightmortisbows:axe_barrage` | [Epic Fight × Twilight Forest Compat](../entries/epic-fight-twilight-forest-compat.md) |
+| Backstab | `lrtactical:backstab` | [LesRaisins Tactical Equipments](../entries/lr-tactical-1-21-1.md) |
+| Bad Feeling | `born_in_chaos_v1:bad_feeling` | [born-in-chaos](../entries/born-in-chaos.md) |
+| Ballistic | `apothic_compats:gun/spell/ancient/missile` | [Apothic Compats](../entries/apothic-compats.md) |
+| Ballistic | `apothic_compats:gun/spell/missile` | [Apothic Compats](../entries/apothic-compats.md) |
+| Barbed attack | `born_in_chaos_v1:barbedattack` | [born-in-chaos](../entries/born-in-chaos.md) |
+| Bardic / of Melodious Harmony | `irons_apothic:elemental/school_sound/bardic` | [Apotheosis x Iron's Spellbooks Compat](../entries/apotheosis-x-irons-spellbooks-compat.md) |
+| Bastion's Wrath | `twilightmortisbows:bastions_wrath` | [Epic Fight × Twilight Forest Compat](../entries/epic-fight-twilight-forest-compat.md) |
+| Battering | `subterrous:battering` | [subterrous](../entries/subterrous.md) |
+| Beenergizing | `apothic_compats:melee/mob_effect/beenergized` | [Apothic Compats](../entries/apothic-compats.md) |
+| Beenergizing | `apothic_compats:melee/mob_effect/ancient/beenergized` | [Apothic Compats](../entries/apothic-compats.md) |
+| Benevolence | `unusualend:benevolence` | [unusual-end](../entries/unusual-end.md) |
+| Berserker Cross Slash | `cataclysm_nouveau:glyph_berserker_cross_slash` | [Cataclysm & Nouveau](../entries/cataclysm-nouveau.md) |
+| Berserker Sword Dance | `cataclysm_nouveau:glyph_berserker_sword_dance` | [Cataclysm & Nouveau](../entries/cataclysm-nouveau.md) |
+| Berserker Whirl | `cataclysm_nouveau:glyph_berserker_spin` | [Cataclysm & Nouveau](../entries/cataclysm-nouveau.md) |
+| Berserking | `apothic_compats:curios/attribute/berserking` | [Apothic Compats](../entries/apothic-compats.md) |
+| Berserking | `apothic_compats:scythe/attribute/berserking` | [Apothic Compats](../entries/apothic-compats.md) |
+| Berserking | `apothic_compats:staff/melee/attribute/ancient/berserking` | [Apothic Compats](../entries/apothic-compats.md) |
+| Berserking | `apothic_compats:curios/attribute/ancient/berserking` | [Apothic Compats](../entries/apothic-compats.md) |
+| Berserking | `apothic_compats:scythe/attribute/ancient/berserking` | [Apothic Compats](../entries/apothic-compats.md) |
+| Berserking | `fallen_gems_affixes:armor/mob_effect/berserk` | [Fallen Gems & Affixes](../entries/fallen-gems-affixes.md) |
+| Berserking | `apothic_compats:staff/melee/attribute/berserking` | [Apothic Compats](../entries/apothic-compats.md) |
+| Bioluminescent / of Luciferase | `irons_apothic:elemental/school_radiance/mana_cost` | [Apotheosis x Iron's Spellbooks Compat](../entries/apotheosis-x-irons-spellbooks-compat.md) |
+| Black Coffin | `grandsigil:black_coffin` | [Apex Arcana — Iron's Spells 'n Spellbooks Addon](../entries/apex-arcana-irons-spells-n-spellbooks-addon.md) |
+| Blackreach / of Glowing Caves | `irons_apothic:elemental/school_radiance/attribute` | [Apotheosis x Iron's Spellbooks Compat](../entries/apotheosis-x-irons-spellbooks-compat.md) |
+| Blade Dancer's / of Arcane Strikes | `irons_apothic:elemental/school_spellblade/blade_dancer` | [Apotheosis x Iron's Spellbooks Compat](../entries/apotheosis-x-irons-spellbooks-compat.md) |
+| Blade Dancer's / of Effortless Swordsmanship | `irons_apothic:elemental/school_spellblade/mana_cost` | [Apotheosis x Iron's Spellbooks Compat](../entries/apotheosis-x-irons-spellbooks-compat.md) |
+| Blasted | `apothic_compats:melee/mob_effect/blasting` | [Apothic Compats](../entries/apothic-compats.md) |
+| Blasted | `apothic_compats:melee/mob_effect/ancient/blasting` | [Apothic Compats](../entries/apothic-compats.md) |
+| Blaze Infusion | `create_spellbook:blaze_infusion` | [Arcane Kinetics](../entries/arcane-kinetics.md) |
+| Blazing Bone | `cataclysm_nouveau:glyph_blazing_bone` | [Cataclysm & Nouveau](../entries/cataclysm-nouveau.md) |
+| Blazing Brand | `simplycataclysm:blazing_brand` | [Simply Swords: Cataclysm](../entries/simply-swords-cataclysm.md) |
+| Bleed | `twilightmortisbows:bleed` | [Epic Fight × Twilight Forest Compat](../entries/epic-fight-twilight-forest-compat.md) |
+| Bleeding | `apothic_attributes:bleeding` | [Apothic Attributes](../entries/apothic-attributes.md) |
+| Bleeding | `kryzenth:bleeding` | [kryzenth](../entries/kryzenth.md) |
 | Bleeding | `armageddon_mod:bleeding` | [Armageddon](../entries/armageddon.md) |
+| Blessed | `apothic_compats:curios/attribute/blessed` | [Apothic Compats](../entries/apothic-compats.md) |
+| Blessed | `apothic_compats:curios/attribute/ancient/blessed` | [Apothic Compats](../entries/apothic-compats.md) |
+| Blessed / of Divine Grace | `irons_apothic:elemental/school_holy/mana_cost` | [Apotheosis x Iron's Spellbooks Compat](../entries/apotheosis-x-irons-spellbooks-compat.md) |
+| Blessed / of Divine Protection | `irons_apothic:magic_weapons/spell/blessed` | [Apotheosis x Iron's Spellbooks Compat](../entries/apotheosis-x-irons-spellbooks-compat.md) |
+| Blessing | `simplymore:blessing` | [Simply More](../entries/simply-more.md) |
+| Blighted | `apothic_compats:gun/mob_effect/blighted` | [Apothic Compats](../entries/apothic-compats.md) |
+| Blighted | `apothic_compats:potato_cannon/mob_effect/ancient/blighted` | [Apothic Compats](../entries/apothic-compats.md) |
+| Blighted | `apothic_compats:dart_shooter/mob_effect/ancient/blighted` | [Apothic Compats](../entries/apothic-compats.md) |
+| Blighted | `apothic_compats:gun/mob_effect/ancient/blighted` | [Apothic Compats](../entries/apothic-compats.md) |
+| Blighted | `apothic_compats:potato_cannon/mob_effect/blighted` | [Apothic Compats](../entries/apothic-compats.md) |
+| Blighted | `apothic_compats:dart_shooter/mob_effect/blighted` | [Apothic Compats](../entries/apothic-compats.md) |
+| Blinded | `lrtactical:blinded` | [LesRaisins Tactical Equipments](../entries/lr-tactical-1-21-1.md) |
+| Blink Strike | `twilightmortisbows:blink_strike` | [Epic Fight × Twilight Forest Compat](../entries/epic-fight-twilight-forest-compat.md) |
+| Block Break | `born_in_chaos_v1:block_break` | [born-in-chaos](../entries/born-in-chaos.md) |
+| Bloodfletch | `kaelos_gems:kaelos/bloodfletch_{rare,normal,common}_{common,rare,epic}` | [Kaelo's Gems — Apotheosis Addon](../entries/kaelos-gems-apotheosis-addon.md) |
+| Blood Imbued Bullet | `arcane_mag:blood_imbued_bullet` | [ArcaneMag](../entries/arcanemag.md) |
+| Blood Marked | `arcane_mag:blood_marked` | [ArcaneMag](../entries/arcanemag.md) |
+| Blood Oath | `blood_oath` | [Kaelo's Gems — Apotheosis Addon](../entries/kaelos-gems-apotheosis-addon.md) |
+| Bloodstone | `kaelos_gems:kaelos/bloodstone_{rare,normal,common}_{common,rare,epic}` | [Kaelo's Gems — Apotheosis Addon](../entries/kaelos-gems-apotheosis-addon.md) |
+| Bloody / of Cut Throats | `irons_apothic:melee/spell/blood_slash` | [Apotheosis x Iron's Spellbooks Compat](../entries/apotheosis-x-irons-spellbooks-compat.md) |
+| Bloom | `simplymore:bloom` | [Simply More](../entries/simply-more.md) |
+| Bolok's Fury | `unusualend:boloks_fury` | [unusual-end](../entries/unusual-end.md) |
+| Bolok's Head | `unusualend:boloks_head` | [unusual-end](../entries/unusual-end.md) |
+| Bolok's Wings | `unusualend:boloks_wings` | [unusual-end](../entries/unusual-end.md) |
+| Bolstering | `fallen_gems_affixes:staffs/mob_effect/bolstering` | [Fallen Gems & Affixes](../entries/fallen-gems-affixes.md) |
+| Bolt Action/Attribute/Cold Damage | `apotheosis_modern_ragnarok:bolt_action/attribute/cold_damage` | [Apotheosis Modern Ragnarok: Zero](../entries/apotheosis-modern-ragnarok.md) |
+| Bolt Action/Attribute/Crit Chance | `apotheosis_modern_ragnarok:bolt_action/attribute/crit_chance` | [Apotheosis Modern Ragnarok: Zero](../entries/apotheosis-modern-ragnarok.md) |
+| Bolt Action/Attribute/Crit Damage | `apotheosis_modern_ragnarok:bolt_action/attribute/crit_damage` | [Apotheosis Modern Ragnarok: Zero](../entries/apotheosis-modern-ragnarok.md) |
+| Bolt Action/Attribute/Fire Damage | `apotheosis_modern_ragnarok:bolt_action/attribute/fire_damage` | [Apotheosis Modern Ragnarok: Zero](../entries/apotheosis-modern-ragnarok.md) |
+| Bolt Action/Attribute/Life Steal X | `apotheosis_modern_ragnarok:bolt_action/attribute/life_steal_x` | [Apotheosis Modern Ragnarok: Zero](../entries/apotheosis-modern-ragnarok.md) |
+| Bolt Action/Mob Effect/Bleeding | `apotheosis_modern_ragnarok:bolt_action/mob_effect/bleeding` | [Apotheosis Modern Ragnarok: Zero](../entries/apotheosis-modern-ragnarok.md) |
+| Bolt Action/Mob Effect/Grievous | `apotheosis_modern_ragnarok:bolt_action/mob_effect/grievous` | [Apotheosis Modern Ragnarok: Zero](../entries/apotheosis-modern-ragnarok.md) |
+| Bolt Action/Mob Effect/Sundering | `apotheosis_modern_ragnarok:bolt_action/mob_effect/sundering` | [Apotheosis Modern Ragnarok: Zero](../entries/apotheosis-modern-ragnarok.md) |
+| Bolt Strike | `cataclysm_nouveau:glyph_bolt_strike` | [Cataclysm & Nouveau](../entries/cataclysm-nouveau.md) |
+| Bonding | `unusualend:bonding` | [unusual-end](../entries/unusual-end.md) |
+| Bone Barrier | `born_in_chaos_v1:bone_barrier` | [born-in-chaos](../entries/born-in-chaos.md) |
+| Bone Chilling | `born_in_chaos_v1:bone_chilling` | [born-in-chaos](../entries/born-in-chaos.md) |
+| Bone Fracture | `cataclysm_nouveau:glyph_bone_fracture` | [Cataclysm & Nouveau](../entries/cataclysm-nouveau.md) |
+| Bone Fracture | `born_in_chaos_v1:bone_fracture` | [born-in-chaos](../entries/born-in-chaos.md) |
+| Bone Storm | `cataclysm_nouveau:glyph_bone_storm` | [Cataclysm & Nouveau](../entries/cataclysm-nouveau.md) |
+| Born in Shadow | `celestial_enchantments:born_in_shadow` | [Celestial Enchantments](../entries/celestial-enchantments.md) |
+| Brace | `arcane_mag:brace` | [ArcaneMag](../entries/arcanemag.md) |
+| Brain Freeze | `create_cola_factory:brain_freeze` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Brass Exoskeleton | `create_spellbook:brass_exoskeleton` | [Arcane Kinetics](../entries/arcane-kinetics.md) |
+| Brass Exoskeleton (effect) | `create_spellbook:brass_exoskeleton` | [Arcane Kinetics](../entries/arcane-kinetics.md) |
+| Breach Linked | `unusualend:breach_linked` | [unusual-end](../entries/unusual-end.md) |
+| Breezy / of Effortless Gales | `irons_apothic:elemental/school_wind/mana_cost` | [Apotheosis x Iron's Spellbooks Compat](../entries/apotheosis-x-irons-spellbooks-compat.md) |
+| Brining Aura | `farmers_spell:preserve_circle_aoe` | [Farmer's Spell 'n Spell Book](../entries/farmers-spell.md) |
+| Brining Ward | `farmers_spell:preserve_circle` | [Farmer's Spell 'n Spell Book](../entries/farmers-spell.md) |
+| Brittle | `apothic_compats:melee/mob_effect/ancient/brittle` | [Apothic Compats](../entries/apothic-compats.md) |
+| Brittle | `eternal_starlight:brittle` | [eternal-starlight](../entries/eternal-starlight.md) |
+| Brittle | `apothic_compats:melee/mob_effect/brittle` | [Apothic Compats](../entries/apothic-compats.md) |
+| Brutish / of Forceful Magics | `irons_apothic:magic_weapons/attribute/brutish` | [Apotheosis x Iron's Spellbooks Compat](../entries/apotheosis-x-irons-spellbooks-compat.md) |
 | Builder Stone | `armageddon_mod:builder_stone` | [KubeJS scripts](../pack/kubejs-scripts.md) |
+| Bullet Damage | `fallen_gems_affixes:bullet_damage` | [Fallen Gems & Affixes](../entries/fallen-gems-affixes.md) |
+| Bullet Proof | `bulletarmorenchant:bullet_proof` | [Bullet Armor Enchant](../entries/tacz-bullet-proof-enchant.md) |
+| Burning | `apothic_compats:gun/spell/ancient/firebolt` | [Apothic Compats](../entries/apothic-compats.md) |
+| Burning | `apothic_spawners:burning` | [Apothic Spawners](../entries/apothic-spawners.md) |
+| Burning | `apothic_compats:gun/spell/firebolt` | [Apothic Compats](../entries/apothic-compats.md) |
+| Burning | `fallen_gems_affixes:armor/mob_effect/burning_thorns` | [Fallen Gems & Affixes](../entries/fallen-gems-affixes.md) |
+| Burning Pillars | `twilightmortisbows:burning_pillars` | [Epic Fight × Twilight Forest Compat](../entries/epic-fight-twilight-forest-compat.md) |
+| Burping | `create_cola_factory:burping` | [Create: Cola Factory - Flavor Workshop](../entries/create-cola-factory-flavor-workshop.md) |
+| Bursting | `fallen_gems_affixes:staffs/mob_effect/bursting` | [Fallen Gems & Affixes](../entries/fallen-gems-affixes.md) |
+| Bursting / of Radiant Energy | `irons_apothic:armor/spell/energy_burst` | [Apotheosis x Iron's Spellbooks Compat](../entries/apotheosis-x-irons-spellbooks-compat.md) |
+| Bursting Vitality | `apothic_attributes:vitality` | [Apothic Attributes](../entries/apothic-attributes.md) |
+| Butcher's Fury Slash | `farmers_spell:chaos_slash` | [Farmer's Spell 'n Spell Book](../entries/farmers-spell.md) |
+| Caffeinated | `fallen_gems_affixes:armor/mob_effect/caffeinated` | [Fallen Gems & Affixes](../entries/fallen-gems-affixes.md) |
+| Calibrated / of Mechanical Efficiency | `irons_apothic:elemental/school_technomancy/mana_cost` | [Apotheosis x Iron's Spellbooks Compat](../entries/apotheosis-x-irons-spellbooks-compat.md) |
+| Capacious | `apothic_compats:staff/ranged/attribute/capacious` | [Apothic Compats](../entries/apothic-compats.md) |
+| Capacious | `apothic_compats:staff/ranged/attribute/ancient/capacious` | [Apothic Compats](../entries/apothic-compats.md) |
+| Capturing | `apothic_spawners:capturing` | [Apothic Spawners](../entries/apothic-spawners.md) |
+| Carian Phalanx Projectile | `ars_elemental:phalanx_projectile` | [Ars Elemental](../entries/ars-elemental.md) |
+| Carminite Pull | `twilight_spellbooks:carminite_pull` | [Spellbooks Of Twilight: Iron's Spells x The Twilight Forest Addon](../entries/spellbooks-of-twilight-irons-spells-x-the-twilight.md) |
+| Carousel | `supplementaries:carousel` | [Supplementaries](../entries/supplementaries.md) |
+| Catalysis | `deeperdarker:catalysis` | [deeperdarker](../entries/deeperdarker.md) |
+| Caustic | `apothic_compats:staff/melee/mob_effect/ancient/bloodletting` | [Apothic Compats](../entries/apothic-compats.md) |
+| Caustic | `apothic_compats:scythe/mob_effect/ancient/caustic` | [Apothic Compats](../entries/apothic-compats.md) |
+| Caustic | `apothic_compats:scythe/mob_effect/caustic` | [Apothic Compats](../entries/apothic-compats.md) |
+| Caustic | `apothic_compats:scythe/mob_effect/ancient/bloodletting` | [Apothic Compats](../entries/apothic-compats.md) |
+| Caustic | `apothic_compats:staff/melee/mob_effect/ancient/caustic` | [Apothic Compats](../entries/apothic-compats.md) |
+| Caustic | `apothic_compats:staff/melee/mob_effect/bloodletting` | [Apothic Compats](../entries/apothic-compats.md) |
+| Caustic | `apothic_compats:staff/melee/mob_effect/caustic` | [Apothic Compats](../entries/apothic-compats.md) |
+| Caustic | `fallen_gems_affixes:staffs/mob_effect/bloodletting` | [Fallen Gems & Affixes](../entries/fallen-gems-affixes.md) |
+| Caustic | `apothic_compats:scythe/mob_effect/bloodletting` | [Apothic Compats](../entries/apothic-compats.md) |
+| Celestial Shelter | `celestial_enchantments:celestial_shelter` | [Celestial Enchantments](../entries/celestial-enchantments.md) |
+| Ceraunus | `cataclysm_nouveau:glyph_ceraunus` | [Cataclysm & Nouveau](../entries/cataclysm-nouveau.md) |
+| Chaos Slash | `farmers_spell:chaos_slash` | [Farmer's Spell 'n Spell Book](../entries/farmers-spell.md) |
 | Chaos State | `armageddon_mod:chaos_state` | [Armageddon](../entries/armageddon.md) |
+| Charged / of Scattering Sparks | `irons_apothic:elemental/school_lightning/attribute` | [Apotheosis x Iron's Spellbooks Compat](../entries/apotheosis-x-irons-spellbooks-compat.md) |
+| Charge Stacks | `arcane_mag:charge_stacks` | [ArcaneMag](../entries/arcanemag.md) |
+| Chemicals | `mekanismgenerators:{deuterium,fusion_fuel,tritium}` | [mekanism-generators](../entries/mekanism-generators.md) |
+| Chemicals | `mekanismelements:{americium,ammonia,ammonium_nitrate,ammonium_nitrate_solution,aqua_regia,beryllium,bromine,californium,compressed_air,curium,dissolved_spent_nuclear_waste,helium,hydrogen_cyanide,iodine,methane,netherite_acid,nitric_acid,nitric_oxide,nitrogen,nitrogen_dioxide,potassium_chloride,potassium_cyanide,potassium_hydroxide,potassium_iodide,seawater,strontium,superheated_helium,xenon,yttrium}` | [mekanism-elements](../entries/mekanism-elements.md) |
+| Chemicals (1) | `mekanism:{antimatter,aqua,bio,black,blue,brine,brown,carbon,chlorine,clean_copper,clean_gold,clean_iron,clean_lead,clean_osmium,clean_tin,clean_uranium,cyan,dark_red,diamond,dirty_copper,dirty_gold,dirty_iron,dirty_lead,dirty_osmium,dirty_tin,dirty_uranium,empty,ethene,fissile_fuel,fungi,gold,gray,green}` | [mekanism](../entries/mekanism.md) |
+| Chemicals (2) | `mekanism:{hydrofluoric_acid,hydrogen,hydrogen_chloride,light_blue,light_gray,lime,lithium,magenta,nuclear_waste,orange,osmium,oxygen,pink,plutonium,polonium,purple,red,redstone,refined_obsidian,sodium,spent_nuclear_waste,steam,sulfur_dioxide,sulfur_trioxide,sulfuric_acid,superheated_sodium,tin,uranium_hexafluoride,uranium_oxide,water_vapor,white,yellow}` | [mekanism](../entries/mekanism.md) |
+| Chemical X | `mutantmonsters:chemical_x` | [mutant-monsters](../entries/mutant-monsters.md) |
+| Chesed Darken | `fdbosses:chesed_darken` | [Qliphoth Awakening](../entries/qliphoth-awakening.md) |
+| Chesed Gaze | `fdbosses:chesed_gaze` | [Qliphoth Awakening](../entries/qliphoth-awakening.md) |
+| Child of the Celestial | `kryzenth:celestial_child` | [kryzenth](../entries/kryzenth.md) |
+| Chill | `simplymore:chill` | [Simply More](../entries/simply-more.md) |
+| Chill Aura | `twilightforest:chill_aura` | [the-twilight-forest](../entries/the-twilight-forest.md) |
+| Chimera Fang | `kaelos_gems:kaelos/chimera_fang_{rare,normal,common}_{common,rare,epic}` | [Kaelo's Gems — Apotheosis Addon](../entries/kaelos-gems-apotheosis-addon.md) |
+| Chthonic / of the Void Below | `irons_apothic:elemental/school_abyssal/chthonic` | [Apotheosis x Iron's Spellbooks Compat](../entries/apotheosis-x-irons-spellbooks-compat.md) |
 | Circuit boards | `modern_industrialization:{analog,electronic,digital,quantum}_circuit_board`, `modern_industrialization:processing_unit_board` | [Modern Industrialization](../entries/modern-industrialization.md) |
 | Circuits | `modern_industrialization:{analog,electronic,digital,quantum}_circuit`, `modern_industrialization:processing_unit` | [Modern Industrialization](../entries/modern-industrialization.md) |
+| Cleansed | `farmers_spell:cleanse` | [Farmer's Spell 'n Spell Book](../entries/farmers-spell.md) |
+| Cleaving | `apothic_compats:scythe/ancient/cleaving` | [Apothic Compats](../entries/apothic-compats.md) |
+| Cleaving | `apothic_compats:scythe/cleaving` | [Apothic Compats](../entries/apothic-compats.md) |
+| Cleaving | `apothic_compats:staff/ancient/cleaving` | [Apothic Compats](../entries/apothic-compats.md) |
+| Cleaving | `apothic_compats:staff/cleaving` | [Apothic Compats](../entries/apothic-compats.md) |
+| Cleric's / of Unwavering Purity | `irons_apothic:elemental/school_holy/clerics` | [Apotheosis x Iron's Spellbooks Compat](../entries/apotheosis-x-irons-spellbooks-compat.md) |
+| Clever / of Quick Thinking | `irons_apothic:elemental/school_evocation/mana_cost` | [Apotheosis x Iron's Spellbooks Compat](../entries/apotheosis-x-irons-spellbooks-compat.md) |
+| Cluster Awareness | `celestial_enchantments:cluster_awareness` | [Celestial Enchantments](../entries/celestial-enchantments.md) |
+| Codex Entry | `ars_additions:codex_entry` | [Ars Additions](../entries/ars-additions.md) |
+| Cold Damage | `apothic_attributes:cold_damage` | [Apothic Attributes](../entries/apothic-attributes.md) |
+| Comet Burst | `bomd_nouveau:glyph_comet_burst` | [BOMD & Nouveau](../entries/bomd-nouveau.md) |
+| Concussive | `subterrous:concussive` | [subterrous](../entries/subterrous.md) |
+| Conductive / of Electric Flow | `irons_apothic:elemental/school_lightning/mana_cost` | [Apotheosis x Iron's Spellbooks Compat](../entries/apotheosis-x-irons-spellbooks-compat.md) |
+| Conjurer's / of Summoning | `irons_apothic:elemental/school_evocation/conjurer` | [Apotheosis x Iron's Spellbooks Compat](../entries/apotheosis-x-irons-spellbooks-compat.md) |
+| Constraints Shield | `celestial_enchantments:constraints_shield` | [Celestial Enchantments](../entries/celestial-enchantments.md) |
+| Constricted | `simplymore:constricted` | [Simply More](../entries/simply-more.md) |
+| Contingency Spell | `sauce:contingency` | [Ars Elemancy](../entries/ars-elemancy.md) |
+| Cooldown Reduction | `apothic_attributes:cooldown_reduction` | [Apothic Attributes](../entries/apothic-attributes.md) |
 | Cooling Cell | `modern_industrialization:cooling_cell` | [Modern Industrialization](../entries/modern-industrialization.md) |
+| Core/Amr/Magnum | `apotheosis_modern_ragnarok:core/amr/magnum` | [Apotheosis Modern Ragnarok: Zero](../entries/apotheosis-modern-ragnarok.md) |
+| Cornelia's Vortex | `aquamirae_nouveau:glyph_cornelia_vortex` | [Aquamirae & Nouveau](../entries/aquamirae-nouveau.md) |
+| Cornelia's Vortex | `aquamirae_nouveau:cornelia_vortex` | [Aquamirae & Nouveau](../entries/aquamirae-nouveau.md) |
+| Corruption | `dap:corruption` | [Destiny X TACZ NeoForged](../entries/destiny-x-tacz.md) |
+| Corruption | `celestial_enchantments:corruption` | [Celestial Enchantments](../entries/celestial-enchantments.md) |
+| Corruption Body | `celestial_enchantments:corruption_body` | [Celestial Enchantments](../entries/celestial-enchantments.md) |
+| Corrupt Scholar | `celestial_enchantments:corrupt_scholar` | [Celestial Enchantments](../entries/celestial-enchantments.md) |
+| Coruscating | `apothic_compats:gun/spell/firecracker` | [Apothic Compats](../entries/apothic-compats.md) |
+| Coruscating | `apothic_compats:gun/spell/ancient/firecracker` | [Apothic Compats](../entries/apothic-compats.md) |
 | Cosmic school | `hazentouvelib:cosmic` | [HazentouveLib](../entries/hazentouvelib.md) |
 | Cosmic Sickness | `armageddon_mod:cosmic_sickness` | [Armageddon](../entries/armageddon.md) |
+| Counterforce | `netherexp:counterforce` | [jadens-nether-expansion](../entries/jadens-nether-expansion.md) |
+| Crackling / of Static Cleaving | `irons_apothic:melee/spell/static_cleave` | [Apotheosis x Iron's Spellbooks Compat](../entries/apotheosis-x-irons-spellbooks-compat.md) |
+| Creeping | `apothic_compats:gun/spell/chain_creeper` | [Apothic Compats](../entries/apothic-compats.md) |
+| Creeping | `apothic_compats:gun/spell/ancient/chain_creeper` | [Apothic Compats](../entries/apothic-compats.md) |
+| Crimson Threads | `grandsigil:crimson_threads` | [Apex Arcana — Iron's Spells 'n Spellbooks Addon](../entries/apex-arcana-irons-spells-n-spellbooks-addon.md) |
+| Crippled Claw | `farmers_spell:claw_break` | [Farmer's Spell 'n Spell Book](../entries/farmers-spell.md) |
+| Crit Chance | `apothic_attributes:crit_chance` | [Apothic Attributes](../entries/apothic-attributes.md) |
+| Crit Damage | `apothic_attributes:crit_damage` | [Apothic Attributes](../entries/apothic-attributes.md) |
+| Crit Damage | `celestial_core:crit_damage` | [Celestial Core](../entries/celestial-core.md) |
 | Critical Damage | `irons_lib:crit_damage` | [Iron's Lib](../entries/irons-lib.md) |
+| Crit Rate | `celestial_core:crit_rate` | [Celestial Core](../entries/celestial-core.md) |
+| Crossfire | `gunsmithlib:crossfire` | [GunsmithLib](../entries/gunsmith-lib.md) |
+| Crushing / of the Continents | `irons_apothic:elemental/school_nature/attribute` | [Apotheosis x Iron's Spellbooks Compat](../entries/apotheosis-x-irons-spellbooks-compat.md) |
+| Crushing Wheel | `create_spellbook:crushing_wheel` | [Arcane Kinetics](../entries/arcane-kinetics.md) |
+| Cryomancer's / of True Ice | `irons_apothic:elemental/school_ice/cryomancers` | [Apotheosis x Iron's Spellbooks Compat](../entries/apotheosis-x-irons-spellbooks-compat.md) |
+| Crystal Infection | `eternal_starlight:crystal_infection` | [eternal-starlight](../entries/eternal-starlight.md) |
+| Crystalline Legacy | `kryzenth:crystalline_legacy` | [kryzenth](../entries/kryzenth.md) |
+| Crystalline / of Frost Efficiency | `irons_apothic:elemental/school_ice/mana_cost` | [Apotheosis x Iron's Spellbooks Compat](../entries/apotheosis-x-irons-spellbooks-compat.md) |
+| Crystallization | `unusualend:crystallization` | [unusual-end](../entries/unusual-end.md) |
+| Crystallized | `apothic_compats:melee/mob_effect/crystallized` | [Apothic Compats](../entries/apothic-compats.md) |
+| Crystallized | `apothic_compats:melee/mob_effect/ancient/crystallized` | [Apothic Compats](../entries/apothic-compats.md) |
+| Cultic / of Profane Conservation | `irons_apothic:elemental/school_ritual/mana_cost` | [Apotheosis x Iron's Spellbooks Compat](../entries/apotheosis-x-irons-spellbooks-compat.md) |
+| Cures of Corrosion | `celestial_enchantments:cures_of_corrosion` | [Celestial Enchantments](../entries/celestial-enchantments.md) |
+| Current HP Damage | `apothic_attributes:current_hp_damage` | [Apothic Attributes](../entries/apothic-attributes.md) |
+| Curse | `simplymore:curse` | [Simply More](../entries/simply-more.md) |
+| Cursed Mark | `born_in_chaos_v1:cursed_mark` | [born-in-chaos](../entries/born-in-chaos.md) |
+| Cursed Rage | `cataclysm_nouveau:glyph_cursed_rage` | [Cataclysm & Nouveau](../entries/cataclysm-nouveau.md) |
+| Cursed Rage | `cataclysm_nouveau:cursed_rage` | [Cataclysm & Nouveau](../entries/cataclysm-nouveau.md) |
+| Cursed Sandstorm | `cataclysm_nouveau:glyph_cursed_sandstorm` | [Cataclysm & Nouveau](../entries/cataclysm-nouveau.md) |
+| Curse of Gravity | `celestial_enchantments:curse_of_gravity` | [Celestial Enchantments](../entries/celestial-enchantments.md) |
+| Curse of Illiteracy | `celestial_enchantments:curse_of_illiteracy` | [Celestial Enchantments](../entries/celestial-enchantments.md) |
+| Curse of the Boat | `born_in_chaos_v1:curseofthe_boat` | [born-in-chaos](../entries/born-in-chaos.md) |
+| Curse of Weakness | `celestial_enchantments:curse_of_weakness` | [Celestial Enchantments](../entries/celestial-enchantments.md) |
+| Curse of Withering | `celestial_enchantments:curse_of_withering` | [Celestial Enchantments](../entries/celestial-enchantments.md) |
+| Cyclone Slow | `twilightmortisbows:iron_cyclone_slow` | [Epic Fight × Twilight Forest Compat](../entries/epic-fight-twilight-forest-compat.md) |
+| Cyclonic / of Tempest's Breath | `irons_apothic:elemental/school_aero/mana_cost` | [Apotheosis x Iron's Spellbooks Compat](../entries/apotheosis-x-irons-spellbooks-compat.md) |
+| Daggered | `twilightmortisbows:daggered` | [Epic Fight × Twilight Forest Compat](../entries/epic-fight-twilight-forest-compat.md) |
+| Dark-Edged / of the Edge of Night | `irons_apothic:melee/spell/nights_edge_strike` | [Apotheosis x Iron's Spellbooks Compat](../entries/apotheosis-x-irons-spellbooks-compat.md) |
+| Dark Splash | `born_in_chaos_v1:dark_splash` | [born-in-chaos](../entries/born-in-chaos.md) |
+| Dark Ward | `born_in_chaos_v1:dark_ward` | [born-in-chaos](../entries/born-in-chaos.md) |
+| Dashing / of the Burning Vortex | `irons_apothic:armor/spell/flamedash` | [Apotheosis x Iron's Spellbooks Compat](../entries/apotheosis-x-irons-spellbooks-compat.md) |
+| Dawn Sigil | `kaelos_gems:kaelos/dawn_sigil_{rare,normal,common}_{common,rare,epic}` | [Kaelo's Gems — Apotheosis Addon](../entries/kaelos-gems-apotheosis-addon.md) |
+| Dazzled | `simplymore:dazzled` | [Simply More](../entries/simply-more.md) |
+| Deadeye | `twilightmortisbows:deadeye` | [Epic Fight × Twilight Forest Compat](../entries/epic-fight-twilight-forest-compat.md) |
+| Deafened | `lrtactical:deafened` | [LesRaisins Tactical Equipments](../entries/lr-tactical-1-21-1.md) |
+| Death Blade | `celestial_enchantments:death_blade` | [Celestial Enchantments](../entries/celestial-enchantments.md) |
+| Deathbound | `apothic_compats:potato_cannon/mob_effect/deathbound` | [Apothic Compats](../entries/apothic-compats.md) |
+| Deathbound | `apothic_compats:dart_shooter/mob_effect/deathbound` | [Apothic Compats](../entries/apothic-compats.md) |
+| Deathbound | `apothic_compats:gun/mob_effect/deathbound` | [Apothic Compats](../entries/apothic-compats.md) |
+| Deathbound | `apothic_compats:gun/mob_effect/ancient/deathbound` | [Apothic Compats](../entries/apothic-compats.md) |
+| Deathbound | `apothic_compats:potato_cannon/mob_effect/ancient/deathbound` | [Apothic Compats](../entries/apothic-compats.md) |
+| Deathbound | `apothic_compats:dart_shooter/mob_effect/ancient/deathbound` | [Apothic Compats](../entries/apothic-compats.md) |
+| Death Hatred | `celestial_enchantments:death_hatred` | [Celestial Enchantments](../entries/celestial-enchantments.md) |
+| Death Laser | `cataclysm_nouveau:glyph_death_laser` | [Cataclysm & Nouveau](../entries/cataclysm-nouveau.md) |
+| Death Pact | `celestial_enchantments:death_pact` | [Celestial Enchantments](../entries/celestial-enchantments.md) |
+| Decaying / of Death's Whisper | `irons_apothic:elemental/school_necro/mana_cost` | [Apotheosis x Iron's Spellbooks Compat](../entries/apotheosis-x-irons-spellbooks-compat.md) |
+| Depetrification | `iceandfire:depetrification` | [iceandfire-ce](../entries/iceandfire-ce.md) |
+| Depletion | `create_wizardry:mana_depletion` | [Create: Wizardry](../entries/create-wizardry.md) |
+| Depths | `depths` | [Kaelo's Gems — Apotheosis Addon](../entries/kaelos-gems-apotheosis-addon.md) |
+| Depths-touched / of Abyssal Channeling | `irons_apothic:elemental/school_abyssal/mana_cost` | [Apotheosis x Iron's Spellbooks Compat](../entries/apotheosis-x-irons-spellbooks-compat.md) |
+| Desert Stele | `cataclysm_nouveau:glyph_desert_stele` | [Cataclysm & Nouveau](../entries/cataclysm-nouveau.md) |
+| Desert Stele Array | `cataclysm_nouveau:glyph_desert_stele_array` | [Cataclysm & Nouveau](../entries/cataclysm-nouveau.md) |
+| Destroy Resonance | `celestial_enchantments:destroy_resonance` | [Celestial Enchantments](../entries/celestial-enchantments.md) |
+| Destructed | `celestial_enchantments:destructed` | [Celestial Enchantments](../entries/celestial-enchantments.md) |
+| Destruction | `twilightforest:destruction` | [the-twilight-forest](../entries/the-twilight-forest.md) |
+| Destruction Crack | `celestial_enchantments:destruction_crack` | [Celestial Enchantments](../entries/celestial-enchantments.md) |
+| Destruction Curse | `celestial_enchantments:destruction_curse` | [Celestial Enchantments](../entries/celestial-enchantments.md) |
+| Destructive | `apothic_compats:curios/attribute/ancient/destructive` | [Apothic Compats](../entries/apothic-compats.md) |
+| Destructive | `apothic_compats:curios/attribute/destructive` | [Apothic Compats](../entries/apothic-compats.md) |
+| Detection | `ars_elemental:ritual_detection` | [Ars Elemental](../entries/ars-elemental.md) |
+| Detonation | `born_in_chaos_v1:detonation` | [born-in-chaos](../entries/born-in-chaos.md) |
+| Devious / of Trickery | `irons_apothic:elemental/school_evocation/attribute` | [Apotheosis x Iron's Spellbooks Compat](../entries/apotheosis-x-irons-spellbooks-compat.md) |
+| Devouring Ray | `twilightmortisbows:devouring_ray` | [Epic Fight × Twilight Forest Compat](../entries/epic-fight-twilight-forest-compat.md) |
+| Dimensional Rift | `cataclysm_nouveau:glyph_dimensional_rift` | [Cataclysm & Nouveau](../entries/cataclysm-nouveau.md) |
+| Dimensional Slash | `twilightmortisbows:dimensional_slash` | [Epic Fight × Twilight Forest Compat](../entries/epic-fight-twilight-forest-compat.md) |
+| Dimension Cut | `grandsigil:dimension_cut` | [Apex Arcana — Iron's Spells 'n Spellbooks Addon](../entries/apex-arcana-irons-spells-n-spellbooks-addon.md) |
+| Dimension Explorer | `celestial_enchantments:dimension_explorer` | [Celestial Enchantments](../entries/celestial-enchantments.md) |
 | Diode, Transistor | `modern_industrialization:{diode,transistor}` | [Modern Industrialization](../entries/modern-industrialization.md) |
+| Disarming | `infernalexp:disarming` | [infernal-expansion-redux](../entries/infernal-expansion-redux.md) |
+| Disruption | `unusualend:disruption` | [unusual-end](../entries/unusual-end.md) |
+| Divine Projection | `celestial_enchantments:divine_projection` | [Celestial Enchantments](../entries/celestial-enchantments.md) |
 | Dodge Chance | `irons_lib:dodge_chance` | [Iron's Lib](../entries/irons-lib.md) |
+| Dodge Chance | `apothic_attributes:dodge_chance` | [Apothic Attributes](../entries/apothic-attributes.md) |
+| Dog Truce | `born_in_chaos_v1:dogtruce` | [born-in-chaos](../entries/born-in-chaos.md) |
+| Dolphin Assimilation | `celestial_enchantments:dolphin_assimilation` | [Celestial Enchantments](../entries/celestial-enchantments.md) |
+| Double Arrow | `p1nero_bow:double_arrow` | [P1nero's Epic Bow](../entries/p1neros-epic-bow.md) |
+| Dragging Curse | `celestial_enchantments:dragging_curse` | [Celestial Enchantments](../entries/celestial-enchantments.md) |
+| Draping / of Jade Reflections | `irons_apothic:shield/spell/drapes_of_reflection` | [Apotheosis x Iron's Spellbooks Compat](../entries/apotheosis-x-irons-spellbooks-compat.md) |
+| Draw Speed | `apothic_attributes:draw_speed` | [Apothic Attributes](../entries/apothic-attributes.md) |
+| Dream Catcher | `eternal_starlight:dream_catcher` | [eternal-starlight](../entries/eternal-starlight.md) |
+| Druid Bolt | `twilight_spellbooks:druid_bolt` | [Spellbooks Of Twilight: Iron's Spells x The Twilight Forest Addon](../entries/spellbooks-of-twilight-irons-spells-x-the-twilight.md) |
+| Druidic Mending | `farmers_spell:druid_heal` | [Farmer's Spell 'n Spell Book](../entries/farmers-spell.md) |
+| Dry Mana Frenzy | `arcane_mag:dry_mana_frenzy` | [ArcaneMag](../entries/arcanemag.md) |
+| Dual Wielding | `twilightmortisbows:dual_wielding` | [Epic Fight × Twilight Forest Compat](../entries/epic-fight-twilight-forest-compat.md) |
+| Dynamic innate school | `additional_attributes:innate_school/<ns>/<id>` | [Additional Attributes](../entries/additional-attributes.md) |
+| Dynamic innate spell | `additional_attributes:innate_spell/<ns>/<id>` | [Additional Attributes](../entries/additional-attributes.md) |
+| Dynamic school level | `additional_attributes:school/<ns>/<id>` | [Additional Attributes](../entries/additional-attributes.md) |
+| Dynamic spell level | `additional_attributes:spell/<ns>/<id>` | [Additional Attributes](../entries/additional-attributes.md) |
+| Earthbreaker | `cataclysm_nouveau:glyph_fissure` | [Cataclysm & Nouveau](../entries/cataclysm-nouveau.md) |
+| Earthdive | `bomd_nouveau:glyph_earthdive` | [BOMD & Nouveau](../entries/bomd-nouveau.md) |
+| Earth Spike | `ars_elemental:dripstone_spike` | [Ars Elemental](../entries/ars-elemental.md) |
+| Echo Effect | `celestial_enchantments:echo_effect` | [Celestial Enchantments](../entries/celestial-enchantments.md) |
+| Echoing | `apothic_spawners:echoing` | [Apothic Spawners](../entries/apothic-spawners.md) |
+| Echoing / of Spectral Echoes | `irons_apothic:magic_weapons/spell/echoing` | [Apotheosis x Iron's Spellbooks Compat](../entries/apotheosis-x-irons-spellbooks-compat.md) |
+| Eclipse | `mowziesmobs:eclipsed` | [Mowzie's Mobs](../entries/mowzies-mobs.md) |
+| Eel Roar | `aquamirae_nouveau:eel_roar` | [Aquamirae & Nouveau](../entries/aquamirae-nouveau.md) |
+| Eel Roar | `aquamirae_nouveau:glyph_eel_roar` | [Aquamirae & Nouveau](../entries/aquamirae-nouveau.md) |
+| effect.simplymore.mimicry_happening | `simplymore:mimicry_happening` | [Simply More](../entries/simply-more.md) |
+| Efficient / of Arcane Conservation | `irons_apothic:elemental/school_none/mana_cost` | [Apotheosis x Iron's Spellbooks Compat](../entries/apotheosis-x-irons-spellbooks-compat.md) |
+| Ejection Overload | `create_spellbook:ejection_overload` | [Arcane Kinetics](../entries/arcane-kinetics.md) |
+| Ejection Overload (effect) | `create_spellbook:ejection_overload` | [Arcane Kinetics](../entries/arcane-kinetics.md) |
+| Eldritch / of Sinister Horrors | `irons_apothic:elemental/school_eldritch/attribute` | [Apotheosis x Iron's Spellbooks Compat](../entries/apotheosis-x-irons-spellbooks-compat.md) |
+| Electric Spark | `cataclysm_nouveau:glyph_spark` | [Cataclysm & Nouveau](../entries/cataclysm-nouveau.md) |
+| Electrifying | `apothic_compats:gun/spell/lightning_lance` | [Apothic Compats](../entries/apothic-compats.md) |
+| Electrifying | `apothic_compats:gun/spell/ancient/lightning_lance` | [Apothic Compats](../entries/apothic-compats.md) |
+| Electrocuting | `apothic_compats:gun/spell/ancient/chain_lightning` | [Apothic Compats](../entries/apothic-compats.md) |
+| Electrocuting | `apothic_compats:gun/spell/chain_lightning` | [Apothic Compats](../entries/apothic-compats.md) |
+| Electrocuting / of Reactive Shocks | `irons_apothic:armor/spell/ball_lightning` | [Apotheosis x Iron's Spellbooks Compat](../entries/apotheosis-x-irons-spellbooks-compat.md) |
+| Electromancer's / of the Shaman | `irons_apothic:elemental/school_lightning/electromancers` | [Apotheosis x Iron's Spellbooks Compat](../entries/apotheosis-x-irons-spellbooks-compat.md) |
+| Electroshock | `companions:electroshock` | [companions-mod](../entries/companions-mod.md) |
+| Elemental / of Convergence | `irons_apothic:elemental/school_geo/attribute` | [Apotheosis x Iron's Spellbooks Compat](../entries/apotheosis-x-irons-spellbooks-compat.md) |
+| Elusive | `fallen_gems_affixes:staffs/mob_effect/elusive` | [Fallen Gems & Affixes](../entries/fallen-gems-affixes.md) |
+| Elusive | `apothic_compats:staff/melee/mob_effect/elusive` | [Apothic Compats](../entries/apothic-compats.md) |
+| Elusive | `apothic_compats:scythe/mob_effect/ancient/elusive` | [Apothic Compats](../entries/apothic-compats.md) |
+| Elusive | `apothic_compats:scythe/mob_effect/elusive` | [Apothic Compats](../entries/apothic-compats.md) |
+| Elusive | `apothic_compats:staff/melee/mob_effect/ancient/elusive` | [Apothic Compats](../entries/apothic-compats.md) |
+| Elusive / of Swift Winds | `irons_apothic:magic_weapons/mob_effect/elusive` | [Apotheosis x Iron's Spellbooks Compat](../entries/apotheosis-x-irons-spellbooks-compat.md) |
+| Elven | `apothic_compats:dart_shooter/attribute/elven` | [Apothic Compats](../entries/apothic-compats.md) |
+| Elven | `apothic_compats:potato_cannon/attribute/elven` | [Apothic Compats](../entries/apothic-compats.md) |
+| Elven | `apothic_compats:dart_shooter/attribute/ancient/elven` | [Apothic Compats](../entries/apothic-compats.md) |
+| Elven | `apothic_compats:potato_cannon/attribute/ancient/elven` | [Apothic Compats](../entries/apothic-compats.md) |
+| Elytra Flight | `apothic_attributes:elytra_flight` | [Apothic Attributes](../entries/apothic-attributes.md) |
+| Emberheart | `kaelos_gems:kaelos/emberheart_{rare,normal,common}_{common,rare,epic}` | [Kaelo's Gems — Apotheosis Addon](../entries/kaelos-gems-apotheosis-addon.md) |
 | Emerald Totem | `armageddon_mod:emerald_totem` | [KubeJS scripts](../pack/kubejs-scripts.md) |
+| Emergency Protector | `apotheosis_modern_ragnarok:emergency_protector` | [Apotheosis Modern Ragnarok: Zero](../entries/apotheosis-modern-ragnarok.md) |
+| Enchanted Ingredient | `farmers_spell:magical_ingredient` | [Farmer's Spell 'n Spell Book](../entries/farmers-spell.md) |
+| Enchantment | `wom:invigoration` | [Weapons of Miracles - epic fight](../entries/weapons-of-miracles-epicfight.md) |
+| Enchantment | `botanypots:idle_hands` | [Botany Pots](../entries/botany-pots.md) |
+| Enchantment | `forbidden_arcanus:soul_looting` | [Forbidden and Arcanus](../entries/forbidden-arcanus.md) |
+| Enchantment | `farmersdelight:{backstabbing}` | [Farmer's Delight](../entries/farmers-delight.md) |
+| Enchantment (2) | `patakos_enchantments:leaping` | [Patako's Enchantments](../entries/patakos-enchantments.md) |
+| Enchantment (2) | `patakos_enchantments:magma_walker` | [Patako's Enchantments](../entries/patakos-enchantments.md) |
+| Enchantments | `excessive_utilities:{bladerang,boomereaperang,burnerang,kaboomerang,zoomerang}` | [excessive-utilities](../entries/excessive-utilities.md) |
+| Enchantments | `create:{capacity,potato_recovery}` | [create](../entries/create.md) |
+| Enchantments | `spectrum:{big_catch,clovers_favor,disarming,exuberance,first_strike,foundry,improved_critical,indestructible,inertia,inexorable,inventory_insertion,pest_control,razing,resonance,serendipity_reel,sniping,steadfast,tight_grip,treasure_hunter,voiding}` | [Spectrum](../entries/spectrum.md) |
+| Enchantments | `er_animations:{bloody,dark,destined_death,fiery,frenzy,frosty,gravity,holy,lightning,magic,poisonous,rally,refined,sharp,shirking,simple,velvet}` | [Epic Fight:BK's Armaments](../entries/epic-fight-bks-armaments.md) |
+| Enchantments | `dungeons_arise:{discharge,ensnaring,lolths_curse,purification,voltaic_shot}` | [When Dungeons Arise - Forge!](../entries/when-dungeons-arise.md) |
+| Enchantments | `hazennstuff:{arcane_affinity,blood_attunement,cinderkissed,cosmic_attunement,eldritch_attunement,ender_attunement,evocation_attunement,fire_attunement,holy_attunement,hydro_attunement,ice_attunement,lightning_attunement,nature_attunement,occult_attunement,radiance_attunement,shadow_attunement,technomancy_attunement}` | [Hazen 'N Stuff](../entries/hazen-n-stuff.md) |
+| Enchantments | `ars_nouveau:{mana_boost,mana_regen,reactive}` | [Ars Nouveau](../entries/ars-nouveau.md) |
+| Enchantments | `dungeonnowloading:{amplification,arc_shot,break_protection,durable,gigantism,nullification,overworked,pack_blessing,pulse_shot,reckless,sacrifice}` | [Dungeon Now Loading Tricky Trials Port](../entries/dungeon-now-loading-1-21-1-port.md) |
+| Enchantments | `apothic_enchanting:{berserkers_fury,boon_of_the_earth,chainsaw,chromatic,crescendo_of_bolts,endless_quiver,growth_serum,icy_thorns,infusion,knowledge_of_the_ages,life_mending,miners_fervor,natures_blessing,rebounding,reflective_defenses,scavenger,shield_bash,stable_footing,tempting,worker_exploitation}` | [Apothic Enchanting](../entries/apothic-enchanting.md) |
+| Enchantments (1) | `kryzenth:{abyssal_fury,abyssal_vigor,arcane_power,arcane_ward,armor_breaker,berserker,bloodthirst,clarity,cleave,deep_tide,dune_strider,earthquake,executioner,explosive_arrow}` | [kryzenth](../entries/kryzenth.md) |
+| Enchantments (2) | `kryzenth:{final_reaping,frost_arrow,frost_fangs,frost_ward,frostbite,giant_slayer,hellfire,hunters_mark,iaijutsu,iron_will,kryzenth_touch,leaping,lunar_howl,magnetism}` | [kryzenth](../entries/kryzenth.md) |
+| Enchantments (3) | `kryzenth:{moonlight_mending,night_eye,phantom_step,precise_strike,prospector,quick_gears,retribution,riposte,second_wind,shadow_blade,soul_harvest,spreading_venom,stomp,stone_heart}` | [kryzenth](../entries/kryzenth.md) |
+| Enchantments (4) | `kryzenth:{storm_strike,swiftness,total_eclipse,uppercut,venom_edge,vitality,void_arrow,wild_moon,will_o_wisp,wisdom}` | [kryzenth](../entries/kryzenth.md) |
+| Enderference | `ars_elemental:enderference` | [Ars Elemental](../entries/ars-elemental.md) |
 | Ender Fire | `hazentouvelib:ender_fire` | [HazentouveLib](../entries/hazentouvelib.md) |
+| Ender Imbued Bullet | `arcane_mag:ender_imbued_bullet` | [ArcaneMag](../entries/arcanemag.md) |
+| Ender Infection | `unusualend:ender_infection` | [unusual-end](../entries/unusual-end.md) |
+| End Veil | `betterend:end_veil` | [betterend-neoforge](../entries/betterend-neoforge.md) |
+| Energized | `fdbosses:chesed_energized` | [Qliphoth Awakening](../entries/qliphoth-awakening.md) |
+| Enfeebled Laceration | `celestial_artifacts:enfeebled_laceration` | [Celestial Artifacts](../entries/celestial-artifacts.md) |
+| Ensnaring | `apothic_compats:staff/ranged/mob_effect/ancient/ensnaring` | [Apothic Compats](../entries/apothic-compats.md) |
+| Ensnaring | `apothic_compats:dart_shooter/mob_effect/ancient/ensnaring` | [Apothic Compats](../entries/apothic-compats.md) |
+| Ensnaring | `apothic_compats:staff/ranged/mob_effect/ensnaring` | [Apothic Compats](../entries/apothic-compats.md) |
+| Ensnaring | `apothic_compats:gun/mob_effect/ancient/ensnaring` | [Apothic Compats](../entries/apothic-compats.md) |
+| Ensnaring | `apothic_compats:dart_shooter/mob_effect/ensnaring` | [Apothic Compats](../entries/apothic-compats.md) |
+| Ensnaring | `apothic_compats:potato_cannon/mob_effect/ancient/ensnaring` | [Apothic Compats](../entries/apothic-compats.md) |
+| Ensnaring | `fallen_gems_affixes:staffs/mob_effect/ensnaring` | [Fallen Gems & Affixes](../entries/fallen-gems-affixes.md) |
+| Ensnaring | `apothic_compats:potato_cannon/mob_effect/ensnaring` | [Apothic Compats](../entries/apothic-compats.md) |
+| Ensnaring | `apothic_compats:gun/mob_effect/ensnaring` | [Apothic Compats](../entries/apothic-compats.md) |
+| Enthralled | `ars_elemental:enthralled` | [Ars Elemental](../entries/ars-elemental.md) |
+| Envenomed | `ars_elemental:venom` | [Ars Elemental](../entries/ars-elemental.md) |
+| Equilibrium's / of Mirrored Souls | `irons_apothic:elemental/school_symmetry/equilibrium` | [Apotheosis x Iron's Spellbooks Compat](../entries/apotheosis-x-irons-spellbooks-compat.md) |
+| Eternal Flame | `eternal_flame` | [Kaelo's Gems — Apotheosis Addon](../entries/kaelos-gems-apotheosis-addon.md) |
+| Eternal Warden | `warden` | [Kaelo's Gems — Apotheosis Addon](../entries/kaelos-gems-apotheosis-addon.md) |
+| Eternity | `eternity` | [Kaelo's Gems — Apotheosis Addon](../entries/kaelos-gems-apotheosis-addon.md) |
+| Evasive / of Emergency Escape | `irons_apothic:armor/spell/evasive` | [Apotheosis x Iron's Spellbooks Compat](../entries/apotheosis-x-irons-spellbooks-compat.md) |
+| Everlasting | `unusualend:everlasting` | [unusual-end](../entries/unusual-end.md) |
+| Everstone | `kaelos_gems:kaelos/everstone_{rare,normal,common}_{common,rare,epic}` | [Kaelo's Gems — Apotheosis Addon](../entries/kaelos-gems-apotheosis-addon.md) |
+| Eviscerating / of Sanguine Claws | `irons_apothic:melee/spell/sanguinite_evisceration` | [Apotheosis x Iron's Spellbooks Compat](../entries/apotheosis-x-irons-spellbooks-compat.md) |
+| Evocation Imbued Bullet | `arcane_mag:evocation_imbued_bullet` | [ArcaneMag](../entries/arcanemag.md) |
+| Example Advanced TP Spell | `aces_spell_utils:example_advanced_tp` | [Ace's Spell Utils](../entries/aces-spell-utils.md) |
+| Example Extended Spell | `aces_spell_utils:example_advanced_spells` | [Ace's Spell Utils](../entries/aces-spell-utils.md) |
+| Exanimated Fireball | `twilight_spellbooks:exanimated_fireball` | [Spellbooks Of Twilight: Iron's Spells x The Twilight Forest Addon](../entries/spellbooks-of-twilight-irons-spells-x-the-twilight.md) |
+| Exanimated Flame | `twilight_spellbooks:exanimated` | [Spellbooks Of Twilight: Iron's Spells x The Twilight Forest Addon](../entries/spellbooks-of-twilight-irons-spells-x-the-twilight.md) |
+| Exanimated Ray | `twilight_spellbooks:exanimated_ray` | [Spellbooks Of Twilight: Iron's Spells x The Twilight Forest Addon](../entries/spellbooks-of-twilight-irons-spells-x-the-twilight.md) |
+| Exanimated Step | `twilight_spellbooks:exanimated_step` | [Spellbooks Of Twilight: Iron's Spells x The Twilight Forest Addon](../entries/spellbooks-of-twilight-irons-spells-x-the-twilight.md) |
+| Exanimated Trident | `twilight_spellbooks:exanimated_trident` | [Spellbooks Of Twilight: Iron's Spells x The Twilight Forest Addon](../entries/spellbooks-of-twilight-irons-spells-x-the-twilight.md) |
+| Exanimating Burn | `twilight_spellbooks:ominous_burn` | [Spellbooks Of Twilight: Iron's Spells x The Twilight Forest Addon](../entries/spellbooks-of-twilight-irons-spells-x-the-twilight.md) |
+| Executing | `apothic_compats:staff/executing` | [Apothic Compats](../entries/apothic-compats.md) |
+| Executing | `apothic_compats:scythe/executing` | [Apothic Compats](../entries/apothic-compats.md) |
+| Executing | `apothic_compats:scythe/ancient/executing` | [Apothic Compats](../entries/apothic-compats.md) |
+| Executing | `apothic_compats:staff/ancient/executing` | [Apothic Compats](../entries/apothic-compats.md) |
+| Executioner's Eye | `kaelos_gems:kaelos/executioner_{rare,normal,common}_{common,rare,epic}` | [Kaelo's Gems — Apotheosis Addon](../entries/kaelos-gems-apotheosis-addon.md) |
+| Expeditious | `apothic_compats:gun/attribute/expeditious` | [Apothic Compats](../entries/apothic-compats.md) |
+| Expeditious | `apothic_compats:gun/attribute/ancient/expeditious` | [Apothic Compats](../entries/apothic-compats.md) |
+| Experience Container | `born_in_chaos_v1:experience_container` | [born-in-chaos](../entries/born-in-chaos.md) |
+| Experienced | `apothic_compats:gun/attribute/ancient/experienced` | [Apothic Compats](../entries/apothic-compats.md) |
+| Experienced | `apothic_compats:curios/attribute/ancient/experienced` | [Apothic Compats](../entries/apothic-compats.md) |
+| Experienced | `apothic_compats:curios/attribute/experienced` | [Apothic Compats](../entries/apothic-compats.md) |
+| Experienced | `apothic_compats:gun/attribute/experienced` | [Apothic Compats](../entries/apothic-compats.md) |
+| Experience Gained | `apothic_attributes:experience_gained` | [Apothic Attributes](../entries/apothic-attributes.md) |
 | Experience Gained | `irons_lib:experience_gained` | [Iron's Lib](../entries/irons-lib.md) |
+| Experience Prospector | `celestial_enchantments:experience_prospector` | [Celestial Enchantments](../entries/celestial-enchantments.md) |
+| Explosive Arrow | `celestial_enchantments:explosive_arrow` | [Celestial Enchantments](../entries/celestial-enchantments.md) |
+| Explosive Halberd | `celestial_enchantments:explosive_halberd` | [Celestial Enchantments](../entries/celestial-enchantments.md) |
+| Explosive Proof | `bulletarmorenchant:explosive_proof` | [Bullet Armor Enchant](../entries/tacz-bullet-proof-enchant.md) |
+| Eyes in the Shadows | `celestial_enchantments:eyes_in_the_shadows` | [Celestial Enchantments](../entries/celestial-enchantments.md) |
+| Falling Ice Spike | `ars_elemental:conjured_ice_spike` | [Ars Elemental](../entries/ars-elemental.md) |
+| Falling Spike | `ars_elemental:conjured_dripstone` | [Ars Elemental](../entries/ars-elemental.md) |
+| Fan Smelting | `create_spellbook:fan_smelting` | [Arcane Kinetics](../entries/arcane-kinetics.md) |
+| Fatal Blow | `celestial_enchantments:fatal_blow` | [Celestial Enchantments](../entries/celestial-enchantments.md) |
+| Fear Curse | `celestial_core:fear_curse` | [Celestial Core](../entries/celestial-core.md) |
+| Fearless | `eternal_starlight:fearless` | [eternal-starlight](../entries/eternal-starlight.md) |
+| Feast of the Dead | `twilightmortisbows:feast_of_the_dead` | [Epic Fight × Twilight Forest Compat](../entries/epic-fight-twilight-forest-compat.md) |
+| Featherweight | `apothic_compats:melee/mob_effect/ancient/featherweight` | [Apothic Compats](../entries/apothic-compats.md) |
+| Featherweight | `apothic_compats:melee/mob_effect/featherweight` | [Apothic Compats](../entries/apothic-compats.md) |
+| Fertile | `eternal_starlight:fertile` | [eternal-starlight](../entries/eternal-starlight.md) |
+| Festive | `apothic_compats:scythe/ancient/festive` | [Apothic Compats](../entries/apothic-compats.md) |
+| Festive | `apothic_compats:gun/festive` | [Apothic Compats](../entries/apothic-compats.md) |
+| Festive | `apothic_compats:scythe/festive` | [Apothic Compats](../entries/apothic-compats.md) |
+| Festive | `apothic_compats:gun/ancient/festive` | [Apothic Compats](../entries/apothic-compats.md) |
+| Festive | `apothic_compats:staff/festive` | [Apothic Compats](../entries/apothic-compats.md) |
+| Festive | `apothic_compats:staff/ancient/festive` | [Apothic Compats](../entries/apothic-compats.md) |
+| Festive / of Partying | `irons_apothic:festive` | [Apotheosis x Iron's Spellbooks Compat](../entries/apotheosis-x-irons-spellbooks-compat.md) |
+| Fierce Slash | `celestial_enchantments:fierce_slash` | [Celestial Enchantments](../entries/celestial-enchantments.md) |
 | Fiery Wither Skull | `armageddon_mod:fiery_wither_skull` | [KubeJS scripts](../pack/kubejs-scripts.md) |
+| Fire Bette Spit | `twilight_spellbooks:fire_bettle_spit` | [Spellbooks Of Twilight: Iron's Spells x The Twilight Forest Addon](../entries/spellbooks-of-twilight-irons-spells-x-the-twilight.md) |
+| Fire Damage | `apothic_attributes:fire_damage` | [Apothic Attributes](../entries/apothic-attributes.md) |
+| Fire Dragonstone | `kaelos_gems:kaelos/fire_dragonstone_{rare,normal,common}_{common,rare,epic}` | [Kaelo's Gems — Apotheosis Addon](../entries/kaelos-gems-apotheosis-addon.md) |
+| Fire Frenzy | `arcane_mag:fire_frenzy` | [ArcaneMag](../entries/arcanemag.md) |
+| Fire Imbued Bullet | `arcane_mag:fire_imbued_bullet` | [ArcaneMag](../entries/arcanemag.md) |
+| Fire Mark | `companions:fire_mark` | [companions-mod](../entries/companions-mod.md) |
+| Fireproof | `apothic_compats:curios/attribute/ancient/fireproof` | [Apothic Compats](../entries/apothic-compats.md) |
+| Fireproof | `apothic_compats:curios/attribute/fireproof` | [Apothic Compats](../entries/apothic-compats.md) |
+| Fireproof Boots | `celestial_enchantments:fireproof_boots` | [Celestial Enchantments](../entries/celestial-enchantments.md) |
+| Fire Rate | `fallen_gems_affixes:fire_rate` | [Fallen Gems & Affixes](../entries/fallen-gems-affixes.md) |
+| Fire React | `twilightforest:fire_react` | [the-twilight-forest](../entries/the-twilight-forest.md) |
+| Fire Wave | `bomd_nouveau:glyph_fire_wave` | [BOMD & Nouveau](../entries/bomd-nouveau.md) |
+| Fish Breath | `born_in_chaos_v1:fish_breath` | [born-in-chaos](../entries/born-in-chaos.md) |
+| Fishing Luck | `additional_attributes:fishing_luck` | [Additional Attributes](../entries/additional-attributes.md) |
+| Fishing Lure | `additional_attributes:fishing_lure` | [Additional Attributes](../entries/additional-attributes.md) |
+| Flame Jet | `cataclysm_nouveau:glyph_flame_jet` | [Cataclysm & Nouveau](../entries/cataclysm-nouveau.md) |
+| Flame Rings | `cataclysm_nouveau:glyph_flame_ring` | [Cataclysm & Nouveau](../entries/cataclysm-nouveau.md) |
+| Flame Strike | `celestial_enchantments:flame_strike` | [Celestial Enchantments](../entries/celestial-enchantments.md) |
+| Flame Strike | `cataclysm_nouveau:glyph_ignis_flame_strike` | [Cataclysm & Nouveau](../entries/cataclysm-nouveau.md) |
+| Flaming | `apothic_compats:gun/spell/fire_arrow` | [Apothic Compats](../entries/apothic-compats.md) |
+| Flaming | `apothic_compats:gun/spell/ancient/fire_arrow` | [Apothic Compats](../entries/apothic-compats.md) |
+| Flaming Detonation | `apothic_attributes:detonation` | [Apothic Attributes](../entries/apothic-attributes.md) |
+| Flaming / of Burning Impact | `irons_apothic:ranged/spell/fire_arrow` | [Apotheosis x Iron's Spellbooks Compat](../entries/apotheosis-x-irons-spellbooks-compat.md) |
+| Flaming / of Firey Strikes | `irons_apothic:melee/spell/flaming_strike` | [Apotheosis x Iron's Spellbooks Compat](../entries/apotheosis-x-irons-spellbooks-compat.md) |
+| Flammable | `lrtactical:flammable` | [LesRaisins Tactical Equipments](../entries/lr-tactical-1-21-1.md) |
+| Flammable | `supplementaries:flammable` | [Supplementaries](../entries/supplementaries.md) |
+| Flammable | `eternal_starlight:flammable` | [eternal-starlight](../entries/eternal-starlight.md) |
+| Flare Bomb | `cataclysm_nouveau:glyph_flare_bomb` | [Cataclysm & Nouveau](../entries/cataclysm-nouveau.md) |
+| Flash Lightning | `ars_elemental:flash_lightning` | [Ars Elemental](../entries/ars-elemental.md) |
+| Fleeting | `apothic_compats:gun/mob_effect/ancient/fleeting` | [Apothic Compats](../entries/apothic-compats.md) |
+| Fleeting | `apothic_compats:gun/mob_effect/fleeting` | [Apothic Compats](../entries/apothic-compats.md) |
+| Fleeting | `apothic_compats:potato_cannon/mob_effect/ancient/fleeting` | [Apothic Compats](../entries/apothic-compats.md) |
+| Fleeting | `apothic_compats:dart_shooter/mob_effect/ancient/fleeting` | [Apothic Compats](../entries/apothic-compats.md) |
+| Fleeting | `apothic_compats:staff/ranged/mob_effect/fleeting` | [Apothic Compats](../entries/apothic-compats.md) |
+| Fleeting | `apothic_compats:staff/ranged/mob_effect/ancient/fleeting` | [Apothic Compats](../entries/apothic-compats.md) |
+| Fleeting | `apothic_compats:potato_cannon/mob_effect/fleeting` | [Apothic Compats](../entries/apothic-compats.md) |
+| Fleeting | `apothic_compats:dart_shooter/mob_effect/fleeting` | [Apothic Compats](../entries/apothic-compats.md) |
+| Fleet of Foot | `celestial_enchantments:fleet_of_foot` | [Celestial Enchantments](../entries/celestial-enchantments.md) |
+| Flesh Awakening | `kryzenth:flesh_awakening` | [kryzenth](../entries/kryzenth.md) |
+| Flying | `apothic_attributes:flying` | [Apothic Attributes](../entries/apothic-attributes.md) |
+| Focus Up | `twilightmortisbows:focus_up` | [Epic Fight × Twilight Forest Compat](../entries/epic-fight-twilight-forest-compat.md) |
+| Forced March | `arcane_mag:forced_march` | [ArcaneMag](../entries/arcanemag.md) |
+| Forced March | `arcane_mag:forced_march_mobility` | [ArcaneMag](../entries/arcanemag.md) |
+| Forceful | `apothic_compats:scythe/attribute/ancient/forceful` | [Apothic Compats](../entries/apothic-compats.md) |
+| Forceful | `apothic_compats:staff/melee/attribute/ancient/forceful` | [Apothic Compats](../entries/apothic-compats.md) |
+| Forceful | `apothic_compats:scythe/attribute/forceful` | [Apothic Compats](../entries/apothic-compats.md) |
+| Forceful | `apothic_compats:staff/melee/attribute/forceful` | [Apothic Compats](../entries/apothic-compats.md) |
+| Forsaken Fang (not loaded) | `kaelos_gems:kaelos/forsaken_fang_{rare,normal,common}_{common,rare,epic}` | [Kaelo's Gems — Apotheosis Addon](../entries/kaelos-gems-apotheosis-addon.md) |
+| For The People | `arcane_mag:for_the_people` | [ArcaneMag](../entries/arcanemag.md) |
+| Fortified | `apothic_compats:gun/spell/fortify` | [Apothic Compats](../entries/apothic-compats.md) |
+| Fortified | `apothic_compats:gun/spell/ancient/fortify` | [Apothic Compats](../entries/apothic-compats.md) |
+| Fortifying / of the Paladin | `irons_apothic:shield/spell/fortifying` | [Apotheosis x Iron's Spellbooks Compat](../entries/apotheosis-x-irons-spellbooks-compat.md) |
+| Fortifying / of Warding | `irons_apothic:magic_weapons/mob_effect/fortifying` | [Apotheosis x Iron's Spellbooks Compat](../entries/apotheosis-x-irons-spellbooks-compat.md) |
+| Fortifying Shields | `twilight_spellbooks:fortifying_shields` | [Spellbooks Of Twilight: Iron's Spells x The Twilight Forest Addon](../entries/spellbooks-of-twilight-irons-spells-x-the-twilight.md) |
+| Fossilized / of Effortless Landscaping | `irons_apothic:elemental/school_geo/mana_cost` | [Apotheosis x Iron's Spellbooks Compat](../entries/apotheosis-x-irons-spellbooks-compat.md) |
+| Fragility | `mowziesmobs:fragility` | [Mowzie's Mobs](../entries/mowzies-mobs.md) |
+| Freezing | `apotheosis_modern_ragnarok:freeze` | [Apotheosis Modern Ragnarok: Zero](../entries/apotheosis-modern-ragnarok.md) |
+| Freezing | `apothic_compats:melee/mob_effect/freezing` | [Apothic Compats](../entries/apothic-compats.md) |
+| Freezing | `apothic_compats:melee/mob_effect/ancient/freezing` | [Apothic Compats](../entries/apothic-compats.md) |
+| Frenzy Feast | `arcane_mag:kuang_yan` | [ArcaneMag](../entries/arcanemag.md) |
 | Frontier | `apotheosis:progression/frontier` | [Datapacks and forced resource packs](../pack/datapacks.md) |
+| Frost Beam | `twilight_arcana:frost_beam` | [Twilight Arcana - Twilight Forest x Iron's Spells](../entries/twilight-arcana.md) |
+| Frostbite / of Frozen Steps | `irons_apothic:melee/spell/frostbite` | [Apotheosis x Iron's Spellbooks Compat](../entries/apotheosis-x-irons-spellbooks-compat.md) |
+| Frosted | `apothic_compats:melee/mob_effect/frosted` | [Apothic Compats](../entries/apothic-compats.md) |
+| Frosted | `apothic_compats:melee/mob_effect/ancient/frosted` | [Apothic Compats](../entries/apothic-compats.md) |
+| Frosted | `twilightforest:frosted` | [the-twilight-forest](../entries/the-twilight-forest.md) |
+| Frost Imbued Bullet | `arcane_mag:frost_imbued_bullet` | [ArcaneMag](../entries/arcanemag.md) |
+| Frost Patch | `twilight_arcana:frost_patch` | [Twilight Arcana - Twilight Forest x Iron's Spells](../entries/twilight-arcana.md) |
+| Frost Resistance | `hyrule_terrors:frost_resistance` | [hyrule-terrors](../entries/hyrule-terrors.md) |
+| Frost Thorns | `celestial_enchantments:frost_thorns` | [Celestial Enchantments](../entries/celestial-enchantments.md) |
+| Frostveil | `farmers_spell:frost_shield` | [Farmer's Spell 'n Spell Book](../entries/farmers-spell.md) |
+| Frozen | `iceandfire:frozen` | [iceandfire-ce](../entries/iceandfire-ce.md) |
+| Frozen | `mowziesmobs:frozen` | [Mowzie's Mobs](../entries/mowzies-mobs.md) |
+| Frozen | `ars_elemental:frozen` | [Ars Elemental](../entries/ars-elemental.md) |
+| Frying Pan | `farmers_spell:pan` | [Farmer's Spell 'n Spell Book](../entries/farmers-spell.md) |
+| Full Armor Set Bonus | `twilightmortisbows:full_armor_set_bonus` | [Epic Fight × Twilight Forest Compat](../entries/epic-fight-twilight-forest-compat.md) |
+| Full Bloom | `grandsigil:full_bloom` | [Apex Arcana — Iron's Spells 'n Spellbooks Addon](../entries/apex-arcana-irons-spells-n-spellbooks-addon.md) |
+| Fury of the Depths | `aquamirae_nouveau:glyph_fury_of_the_depths` | [Aquamirae & Nouveau](../entries/aquamirae-nouveau.md) |
+| Gale Caller's / of Stormy Skies | `irons_apothic:elemental/school_aero/gale_caller` | [Apotheosis x Iron's Spellbooks Compat](../entries/apotheosis-x-irons-spellbooks-compat.md) |
+| Gale Needle | `kaelos_gems:kaelos/gale_needle_{rare,normal,common}_{common,rare,epic}` | [Kaelo's Gems — Apotheosis Addon](../entries/kaelos-gems-apotheosis-addon.md) |
+| Gates of Heaven | `grandsigil:heaven_gate` | [Apex Arcana — Iron's Spells 'n Spellbooks Addon](../entries/apex-arcana-irons-spells-n-spellbooks-addon.md) |
+| Gathering | `eternal_starlight:gathering` | [eternal-starlight](../entries/eternal-starlight.md) |
+| Gauntlet Laser | `bomd_nouveau:glyph_gauntlet_laser` | [BOMD & Nouveau](../entries/bomd-nouveau.md) |
+| Gaze of Terror | `born_in_chaos_v1:gaze_of_terror` | [born-in-chaos](../entries/born-in-chaos.md) |
+| Gear Missile | `create_spellbook:gear_missile` | [Arcane Kinetics](../entries/arcane-kinetics.md) |
+| Gem of Conveyance | `apokinetics:conveyance` | [Create: Apokinetics](../entries/apokinetics.md) |
+| Gem of Equilibrium | `apokinetics:equilibrium` | [Create: Apokinetics](../entries/apokinetics.md) |
+| Gem of Extension | `apokinetics:extension` | [Create: Apokinetics](../entries/apokinetics.md) |
+| Gem of Flowing | `apokinetics:flowing` | [Create: Apokinetics](../entries/apokinetics.md) |
+| Gem of Frostwork | `apokinetics:frostwork` | [Create: Apokinetics](../entries/apokinetics.md) |
+| Gem of Ignition | `apokinetics:ignition` | [Create: Apokinetics](../entries/apokinetics.md) |
+| Gem of Impact | `apokinetics:impact` | [Create: Apokinetics](../entries/apokinetics.md) |
+| Gem of Momentum | `apokinetics:momentum` | [Create: Apokinetics](../entries/apokinetics.md) |
+| Gem of Precision | `apokinetics:precision` | [Create: Apokinetics](../entries/apokinetics.md) |
+| Gem of Rupture | `apokinetics:rupture` | [Create: Apokinetics](../entries/apokinetics.md) |
+| Gem of Velocity | `apokinetics:velocity` | [Create: Apokinetics](../entries/apokinetics.md) |
+| Gem of Yielding | `apokinetics:yielding` | [Create: Apokinetics](../entries/apokinetics.md) |
+| Gem powers | `simplyswords:{active_defence,banehead_swarm,berserk,dancing_blades,dragon_maw,echo,empty_power,evocation,faultline,float,freeze,frost_ward,goat_stampede,greater_float,greater_imbued,greater_momentum,greater_pincushion,greater_shielding,greater_slow,greater_stoneskin,greater_swiftness,greater_trailblaze,greater_weaken,greater_zephyr,imbued,immolation,momentum,necromantic_arsenal,nullification,onslaught,pincushion,radiance,runic_slash,shielding,slow,sniffer_slam,stoneskin,stormlash,swiftness,throwing,trailblaze,unstable,verdant_trail,ward,weaken,wildfire,wing_buffet,wolf_pack,zephyr}` | [Simply Swords [Fabric & Forge]](../entries/simply-swords.md) |
+| Gems | `apotheosis:{core/ballast,core/brawlers,core/breach,core/combatant,core/guardian,core/lightning,core/lunar,core/samurai,core/slipstream,core/solar,core/splendor,core/tyrannical,core/warlord,overworld/earth,overworld/royalty,overworld/verdant_ruin,the_end/endersurge,the_end/mageslayer,the_nether/blood_lord,the_nether/inferno,the_nether/molten_breach,twilight/forest,twilight/queen}` | [Apotheosis](../entries/apotheosis.md) |
+| General Spell Level | `additional_attributes:spell_general` | [Additional Attributes](../entries/additional-attributes.md) |
+| Geomancer's / of Earthcalling | `irons_apothic:elemental/school_geo/geomancers` | [Apotheosis x Iron's Spellbooks Compat](../entries/apotheosis-x-irons-spellbooks-compat.md) |
+| Geomancy | `mowziesmobs:geomancy` | [Mowzie's Mobs](../entries/mowzies-mobs.md) |
+| Geyser | `ars_elemental:geyser` | [Ars Elemental](../entries/ars-elemental.md) |
+| Ghast protection | `nethervillagertrader:ghasteffect` | [Nether Villager Trader](../entries/nether-villager-trader.md) |
+| Ghost Health | `apothic_attributes:ghost_health` | [Apothic Attributes](../entries/apothic-attributes.md) |
+| Ghoststone | `kaelos_gems:kaelos/ghoststone_{rare,normal,common}_{common,rare,epic}` | [Kaelo's Gems — Apotheosis Addon](../entries/kaelos-gems-apotheosis-addon.md) |
+| Giant Slaying | `apothic_compats:scythe/attribute/ancient/giant_slaying` | [Apothic Compats](../entries/apothic-compats.md) |
+| Giant Slaying | `apothic_compats:scythe/attribute/giant_slaying` | [Apothic Compats](../entries/apothic-compats.md) |
+| Giant Slaying | `apothic_compats:staff/melee/attribute/ancient/giant_slaying` | [Apothic Compats](../entries/apothic-compats.md) |
+| Giant Slaying | `apothic_compats:staff/melee/attribute/giant_slaying` | [Apothic Compats](../entries/apothic-compats.md) |
+| Gift of Thunder God | `celestial_enchantments:gift_of_thunder_god` | [Celestial Enchantments](../entries/celestial-enchantments.md) |
+| Glacial | `apothic_compats:scythe/attribute/ancient/glacial` | [Apothic Compats](../entries/apothic-compats.md) |
+| Glacial | `apothic_compats:scythe/attribute/glacial` | [Apothic Compats](../entries/apothic-compats.md) |
+| Glacial / of Eternal Freezing | `irons_apothic:elemental/school_ice/attribute` | [Apotheosis x Iron's Spellbooks Compat](../entries/apotheosis-x-irons-spellbooks-compat.md) |
+| Glacial / of the Tundra | `irons_apothic:shield/spell/tundra_terrain` | [Apotheosis x Iron's Spellbooks Compat](../entries/apotheosis-x-irons-spellbooks-compat.md) |
+| Glacial Sowing | `eternal_starlight:glacial_sowing` | [eternal-starlight](../entries/eternal-starlight.md) |
+| Gloompurge Domain | `arcane_mag:gloompurge` | [ArcaneMag](../entries/arcanemag.md) |
+| Gluttony (school) | `farmers_spell:gluttony` | [Farmer's Spell 'n Spell Book](../entries/farmers-spell.md) |
+| Glyph of Acceleration | `ars_arcane_matrix:glyph_acceleration` | [Ars Arcane Matrix](../entries/ars-arcane-matrix.md) |
+| Glyph of Acid Ball | `mowzies_nouveau:glyph_acid_ball` | [Mowzie & Nouveau](../entries/mowzie-nouveau.md) |
+| Glyph of Acid Splash | `mowzies_nouveau:glyph_acid_splash` | [Mowzie & Nouveau](../entries/mowzie-nouveau.md) |
+| Glyph of Arc Projectile | `ars_elemental:glyph_arc_projectile` | [Ars Elemental](../entries/ars-elemental.md) |
+| Glyph of Boulder Lift | `mowzies_nouveau:glyph_boulder_lift` | [Mowzie & Nouveau](../entries/mowzie-nouveau.md) |
+| Glyph of Bubble Shield | `ars_elemental:glyph_bubble_shield` | [Ars Elemental](../entries/ars-elemental.md) |
+| Glyph of Capture | `ars_arcane_matrix:glyph_capture` | [Ars Arcane Matrix](../entries/ars-arcane-matrix.md) |
+| Glyph of Carian Phalanx | `ars_elemental:glyph_carian_phalanx` | [Ars Elemental](../entries/ars-elemental.md) |
+| Glyph of Cauterize | `ars_elemental:glyph_cauterize` | [Ars Elemental](../entries/ars-elemental.md) |
+| Glyph of Cavitate | `ars_elemental:glyph_cavitate` | [Ars Elemental](../entries/ars-elemental.md) |
+| Glyph of Chaining | `toomanyglyphs:glyph_chaining` | [Not Enough Glyphs](../entries/not-enough-glyphs.md) |
+| Glyph of Charm | `ars_elemental:glyph_charm` | [Ars Elemental](../entries/ars-elemental.md) |
+| Glyph of Conflagrate | `ars_elemental:glyph_conflagrate` | [Ars Elemental](../entries/ars-elemental.md) |
+| Glyph of Conjure Terrain | `ars_elemental:glyph_conjure_terrain` | [Ars Elemental](../entries/ars-elemental.md) |
+| Glyph of Contingency: Blink | `not_enough_glyphs:glyph_contingency_blink` | [Not Enough Glyphs](../entries/not-enough-glyphs.md) |
+| Glyph of Contingency: Death | `not_enough_glyphs:glyph_contingency_death` | [Not Enough Glyphs](../entries/not-enough-glyphs.md) |
+| Glyph of Contingency: Expire | `not_enough_glyphs:glyph_contingency_time` | [Not Enough Glyphs](../entries/not-enough-glyphs.md) |
+| Glyph of Contingency: Fall | `not_enough_glyphs:glyph_contingency_fall` | [Not Enough Glyphs](../entries/not-enough-glyphs.md) |
+| Glyph of Contingency: Fire | `not_enough_glyphs:glyph_contingency_fire` | [Not Enough Glyphs](../entries/not-enough-glyphs.md) |
+| Glyph of Contingency: Healing | `not_enough_glyphs:glyph_contingency_heal` | [Not Enough Glyphs](../entries/not-enough-glyphs.md) |
+| Glyph of Contingency: Health | `not_enough_glyphs:glyph_contingency_health` | [Not Enough Glyphs](../entries/not-enough-glyphs.md) |
+| Glyph of Create Geyser | `ars_elemental:glyph_geyser` | [Ars Elemental](../entries/ars-elemental.md) |
+| Glyph of Crescent Moon Curse | `mowzies_nouveau:glyph_paw_crescent` | [Mowzie & Nouveau](../entries/mowzie-nouveau.md) |
+| Glyph of Discharge | `ars_elemental:glyph_discharge` | [Ars Elemental](../entries/ars-elemental.md) |
+| Glyph of Echoing Trail | `not_enough_glyphs:glyph_trail` | [Not Enough Glyphs](../entries/not-enough-glyphs.md) |
+| Glyph of Envenom | `ars_elemental:glyph_envenom` | [Ars Elemental](../entries/ars-elemental.md) |
+| Glyph of Feed | `not_enough_glyphs:glyph_feed` | [Not Enough Glyphs](../entries/not-enough-glyphs.md) |
+| Glyph of Filter: Above | `ars_controle:glyph_filter_above` | [Ars Controle](../entries/ars-controle.md) |
+| Glyph of Filter:Aerial | `ars_elemental:glyph_aerial_filter` | [Ars Elemental](../entries/ars-elemental.md) |
+| Glyph of Filter: Animal | `toomanyglyphs:glyph_filter_animal` | [Not Enough Glyphs](../entries/not-enough-glyphs.md) |
+| Glyph of Filter:Aquatic | `ars_elemental:glyph_aquatic_filter` | [Ars Elemental](../entries/ars-elemental.md) |
+| Glyph of Filter: Baby | `toomanyglyphs:glyph_filter_is_baby` | [Not Enough Glyphs](../entries/not-enough-glyphs.md) |
+| Glyph of Filter: Below | `ars_controle:glyph_filter_below` | [Ars Controle](../entries/ars-controle.md) |
+| Glyph of Filter: Block | `toomanyglyphs:glyph_filter_block` | [Not Enough Glyphs](../entries/not-enough-glyphs.md) |
+| Glyph of Filter: Dark | `not_enough_glyphs:glyph_filter_dark` | [Not Enough Glyphs](../entries/not-enough-glyphs.md) |
+| Glyph of Filter: Entity | `toomanyglyphs:glyph_filter_entity` | [Not Enough Glyphs](../entries/not-enough-glyphs.md) |
+| Glyph of Filter:Fiery | `ars_elemental:glyph_fiery_filter` | [Ars Elemental](../entries/ars-elemental.md) |
+| Glyph of Filter:Insect | `ars_elemental:glyph_insect_filter` | [Ars Elemental](../entries/ars-elemental.md) |
+| Glyph of Filter: Item | `toomanyglyphs:glyph_filter_item` | [Not Enough Glyphs](../entries/not-enough-glyphs.md) |
+| Glyph of Filter: Level | `ars_controle:glyph_filter_level` | [Ars Controle](../entries/ars-controle.md) |
+| Glyph of Filter: Light | `not_enough_glyphs:glyph_filter_light` | [Not Enough Glyphs](../entries/not-enough-glyphs.md) |
+| Glyph of Filter: Living | `toomanyglyphs:glyph_filter_living` | [Not Enough Glyphs](../entries/not-enough-glyphs.md) |
+| Glyph of Filter: Mature | `toomanyglyphs:glyph_filter_is_mature` | [Not Enough Glyphs](../entries/not-enough-glyphs.md) |
+| Glyph of Filter: Monster | `toomanyglyphs:glyph_filter_monster` | [Not Enough Glyphs](../entries/not-enough-glyphs.md) |
+| Glyph of Filter: NOT | `ars_controle:glyph_filter_not` | [Ars Controle](../entries/ars-controle.md) |
+| Glyph of Filter:Not Aerial | `ars_elemental:glyph_not_aerial_filter` | [Ars Elemental](../entries/ars-elemental.md) |
+| Glyph of Filter:Not Aquatic | `ars_elemental:glyph_not_aquatic_filter` | [Ars Elemental](../entries/ars-elemental.md) |
+| Glyph of Filter:Not Fiery | `ars_elemental:glyph_not_fiery_filter` | [Ars Elemental](../entries/ars-elemental.md) |
+| Glyph of Filter:Not Insect | `ars_elemental:glyph_not_insect_filter` | [Ars Elemental](../entries/ars-elemental.md) |
+| Glyph of Filter: Not Monster | `toomanyglyphs:glyph_filter_living_not_monster` | [Not Enough Glyphs](../entries/not-enough-glyphs.md) |
+| Glyph of Filter: Not Player | `toomanyglyphs:glyph_filter_living_not_player` | [Not Enough Glyphs](../entries/not-enough-glyphs.md) |
+| Glyph of Filter: Not Self | `ars_trinkets:glyph_filter_not_self` | [Not Enough Glyphs](../entries/not-enough-glyphs.md) |
+| Glyph of Filter:Not Summon | `ars_elemental:glyph_not_summon_filter` | [Ars Elemental](../entries/ars-elemental.md) |
+| Glyph of Filter:Not Undead | `ars_elemental:glyph_not_undead_filter` | [Ars Elemental](../entries/ars-elemental.md) |
+| Glyph of Filter: OR | `ars_controle:glyph_filter_or` | [Ars Controle](../entries/ars-controle.md) |
+| Glyph of Filter: Player | `toomanyglyphs:glyph_filter_player` | [Not Enough Glyphs](../entries/not-enough-glyphs.md) |
+| Glyph of Filter: Random | `ars_controle:glyph_filter_random` | [Ars Controle](../entries/ars-controle.md) |
+| Glyph of Filter: Self | `ars_trinkets:glyph_filter_self` | [Not Enough Glyphs](../entries/not-enough-glyphs.md) |
+| Glyph of Filter:Summon | `ars_elemental:glyph_summon_filter` | [Ars Elemental](../entries/ars-elemental.md) |
+| Glyph of Filter:Undead | `ars_elemental:glyph_undead_filter` | [Ars Elemental](../entries/ars-elemental.md) |
+| Glyph of Filter: XNOR | `ars_controle:glyph_filter_xnor` | [Ars Controle](../entries/ars-controle.md) |
+| Glyph of Filter: XOR | `ars_controle:glyph_filter_xor` | [Ars Controle](../entries/ars-controle.md) |
+| Glyph of Flatten | `arsomega:glyph_flatten` | [Not Enough Glyphs](../entries/not-enough-glyphs.md) |
+| Glyph of Full Moon Curse | `mowzies_nouveau:glyph_paw_full` | [Mowzie & Nouveau](../entries/mowzie-nouveau.md) |
+| Glyph of Geomantic Mass | `mowzies_nouveau:glyph_geomantic_mass` | [Mowzie & Nouveau](../entries/mowzie-nouveau.md) |
+| Glyph of Gibbous Moon Curse | `mowzies_nouveau:glyph_paw_gibbous` | [Mowzie & Nouveau](../entries/mowzie-nouveau.md) |
+| Glyph of Half Moon Curse | `mowzies_nouveau:glyph_paw_half` | [Mowzie & Nouveau](../entries/mowzie-nouveau.md) |
+| Glyph of Homing Projectile | `ars_elemental:glyph_homing_projectile` | [Ars Elemental](../entries/ars-elemental.md) |
+| Glyph of Ice Ball | `mowzies_nouveau:glyph_ice_ball` | [Mowzie & Nouveau](../entries/mowzie-nouveau.md) |
+| Glyph of Ice Breath | `mowzies_nouveau:glyph_ice_breath` | [Mowzie & Nouveau](../entries/mowzie-nouveau.md) |
+| Glyph of Life Link | `ars_elemental:glyph_life_link` | [Ars Elemental](../entries/ars-elemental.md) |
+| Glyph of Mark | `ars_additions:glyph_mark` | [Ars Additions](../entries/ars-additions.md) |
+| Glyph of Missile | `arsomega:glyph_missile` | [Not Enough Glyphs](../entries/not-enough-glyphs.md) |
+| Glyph of Mist Cloud | `ars_elemental:glyph_mist` | [Ars Elemental](../entries/ars-elemental.md) |
+| Glyph of Momentum | `not_enough_glyphs:glyph_momentum` | [Not Enough Glyphs](../entries/not-enough-glyphs.md) |
+| Glyph of New Moon Curse | `mowzies_nouveau:glyph_paw_new` | [Mowzie & Nouveau](../entries/mowzie-nouveau.md) |
+| Glyph of Nullify Defense | `ars_elemental:glyph_nullify_defense` | [Ars Elemental](../entries/ars-elemental.md) |
+| Glyph of Overhead | `arsomega:glyph_overhead` | [Not Enough Glyphs](../entries/not-enough-glyphs.md) |
+| Glyph of Oxidize | `ars_elemental:glyph_oxidize` | [Ars Elemental](../entries/ars-elemental.md) |
+| Glyph of Phantom Grasp | `ars_elemental:glyph_phantom_grasp` | [Ars Elemental](../entries/ars-elemental.md) |
+| Glyph of Pillar Rise | `mowzies_nouveau:glyph_pillar_rise` | [Mowzie & Nouveau](../entries/mowzie-nouveau.md) |
+| Glyph of Plow | `not_enough_glyphs:glyph_plow` | [Not Enough Glyphs](../entries/not-enough-glyphs.md) |
+| Glyph of Poison Spores | `ars_elemental:glyph_poison_spores` | [Ars Elemental](../entries/ars-elemental.md) |
+| Glyph of Power | `kaelos_gems:kaelos/glyph_of_power_{rare,normal,common}_{common,rare,epic}` | [Kaelo's Gems — Apotheosis Addon](../entries/kaelos-gems-apotheosis-addon.md) |
+| Glyph of Precise Delay | `ars_controle:glyph_precise_delay` | [Ars Controle](../entries/ars-controle.md) |
+| Glyph of Propagate Arc | `ars_elemental:glyph_propagator_arc` | [Ars Elemental](../entries/ars-elemental.md) |
+| Glyph of Propagate Homing | `ars_elemental:glyph_propagator_homing` | [Ars Elemental](../entries/ars-elemental.md) |
+| Glyph of Propagate Missile | `arsomega:glyph_propagate_missile` | [Not Enough Glyphs](../entries/not-enough-glyphs.md) |
+| Glyph of Propagate Overhead | `arsomega:glyph_propagate_overhead` | [Not Enough Glyphs](../entries/not-enough-glyphs.md) |
+| Glyph of Propagate Plane | `not_enough_glyphs:glyph_propagate_plane` | [Not Enough Glyphs](../entries/not-enough-glyphs.md) |
+| Glyph of Propagate Projectile | `arsomega:glyph_propagate_projectile` | [Not Enough Glyphs](../entries/not-enough-glyphs.md) |
+| Glyph of Propagate Self | `arsomega:glyph_propagate_self` | [Not Enough Glyphs](../entries/not-enough-glyphs.md) |
+| Glyph of Propagate Underfoot | `arsomega:glyph_propagate_underfoot` | [Not Enough Glyphs](../entries/not-enough-glyphs.md) |
+| Glyph of Rage | `ars_elemental:glyph_rage` | [Ars Elemental](../entries/ars-elemental.md) |
+| Glyph of Ray | `toomanyglyphs:glyph_ray` | [Not Enough Glyphs](../entries/not-enough-glyphs.md) |
+| Glyph of Recall | `ars_additions:glyph_recall` | [Ars Additions](../entries/ars-additions.md) |
+| Glyph of Redirect Placement | `toomanyglyphs:glyph_reverse_direction` | [Not Enough Glyphs](../entries/not-enough-glyphs.md) |
+| Glyph of Resize | `ars_scalaes:glyph_resize` | [Not Enough Glyphs](../entries/not-enough-glyphs.md) |
+| Glyph of Retaliate | `ars_additions:glyph_retaliate` | [Ars Additions](../entries/ars-additions.md) |
+| Glyph of Ride | `not_enough_glyphs:glyph_ride` | [Not Enough Glyphs](../entries/not-enough-glyphs.md) |
+| Glyph of Rock Sling | `mowzies_nouveau:glyph_rock_sling` | [Mowzie & Nouveau](../entries/mowzie-nouveau.md) |
+| Glyph of Sliding | `ars_elemental:glyph_slip_feet` | [Ars Elemental](../entries/ars-elemental.md) |
+| Glyph of Solar Beam | `mowzies_nouveau:glyph_solar_beam` | [Mowzie & Nouveau](../entries/mowzie-nouveau.md) |
+| Glyph of Solar Flare | `mowzies_nouveau:glyph_solar_flare` | [Mowzie & Nouveau](../entries/mowzie-nouveau.md) |
+| Glyph of Spark | `ars_elemental:glyph_spark` | [Ars Elemental](../entries/ars-elemental.md) |
+| Glyph of Spike | `ars_elemental:glyph_spike` | [Ars Elemental](../entries/ars-elemental.md) |
+| Glyph of Summon Bee | `ars_elemental:glyph_summon_bee` | [Ars Elemental](../entries/ars-elemental.md) |
+| Glyph of Summon Slime | `ars_elemental:glyph_summon_slime` | [Ars Elemental](../entries/ars-elemental.md) |
+| Glyph of Sunstrike | `mowzies_nouveau:glyph_sunstrike` | [Mowzie & Nouveau](../entries/mowzie-nouveau.md) |
+| Glyph of Supernova | `mowzies_nouveau:glyph_supernova` | [Mowzie & Nouveau](../entries/mowzie-nouveau.md) |
+| Glyph of Tunnel | `mowzies_nouveau:glyph_tunnel` | [Mowzie & Nouveau](../entries/mowzie-nouveau.md) |
+| Glyph of Water Jet | `ars_elemental:glyph_water_jet` | [Ars Elemental](../entries/ars-elemental.md) |
+| Glyph of Watery Grave | `ars_elemental:glyph_watery_grave` | [Ars Elemental](../entries/ars-elemental.md) |
 | Golden Apple Sickness | `armageddon_mod:golden_apple_sickness` | [Armageddon](../entries/armageddon.md) |
+| Goodberry | `farmers_spell:goodberry` | [Farmer's Spell 'n Spell Book](../entries/farmers-spell.md) |
+| Gooey | `apothic_compats:ranged/mob_effect/gooey` | [Apothic Compats](../entries/apothic-compats.md) |
+| Gooey | `apothic_compats:ranged/mob_effect/ancient/gooey` | [Apothic Compats](../entries/apothic-compats.md) |
+| Gorgon Eye | `kaelos_gems:kaelos/gorgon_eye_{rare,normal,common}_{common,rare,epic}` | [Kaelo's Gems — Apotheosis Addon](../entries/kaelos-gems-apotheosis-addon.md) |
+| Graceful | `apothic_compats:staff/melee/attribute/ancient/graceful` | [Apothic Compats](../entries/apothic-compats.md) |
+| Graceful | `apothic_compats:scythe/attribute/graceful` | [Apothic Compats](../entries/apothic-compats.md) |
+| Graceful | `apothic_compats:curios/attribute/ancient/graceful` | [Apothic Compats](../entries/apothic-compats.md) |
+| Graceful | `apothic_compats:curios/attribute/graceful` | [Apothic Compats](../entries/apothic-compats.md) |
+| Graceful | `apothic_compats:scythe/attribute/ancient/graceful` | [Apothic Compats](../entries/apothic-compats.md) |
+| Graceful | `apothic_compats:staff/melee/attribute/graceful` | [Apothic Compats](../entries/apothic-compats.md) |
+| Grand Sigil | `grandsigil:grand_sigil` | [Apex Arcana — Iron's Spells 'n Spellbooks Addon](../entries/apex-arcana-irons-spells-n-spellbooks-addon.md) |
+| Grasping | `simplymore:grasping` | [Simply More](../entries/simply-more.md) |
+| Grave Sigil | `kaelos_gems:kaelos/grave_sigil_{rare,normal,common}_{common,rare,epic}` | [Kaelo's Gems — Apotheosis Addon](../entries/kaelos-gems-apotheosis-addon.md) |
+| Gravitational | `apothic_compats:curios/attribute/ancient/gravitational` | [Apothic Compats](../entries/apothic-compats.md) |
+| Gravitational | `apothic_compats:curios/attribute/gravitational` | [Apothic Compats](../entries/apothic-compats.md) |
+| Gravitational Modulating Additional Unit | `gmut:gravitational_modulating_additional_unit` | [Gravitational Modulating Additional Unit](../entries/gravitational-modulating-additional-unit.md) |
+| Gravity Punch | `cataclysm_nouveau:glyph_gravity_punch` | [Cataclysm & Nouveau](../entries/cataclysm-nouveau.md) |
+| Gravity Well | `ars_elemental:linger_magnet` | [Ars Elemental](../entries/ars-elemental.md) |
+| Green Fire | `kryzenth:green_fire` | [kryzenth](../entries/kryzenth.md) |
+| Grievous | `apothic_compats:potato_cannon/mob_effect/ancient/grievous` | [Apothic Compats](../entries/apothic-compats.md) |
+| Grievous | `apothic_compats:gun/mob_effect/ancient/grievous` | [Apothic Compats](../entries/apothic-compats.md) |
+| Grievous | `apothic_compats:dart_shooter/mob_effect/grievous` | [Apothic Compats](../entries/apothic-compats.md) |
+| Grievous | `apothic_compats:gun/mob_effect/grievous` | [Apothic Compats](../entries/apothic-compats.md) |
+| Grievous | `apothic_compats:dart_shooter/mob_effect/ancient/grievous` | [Apothic Compats](../entries/apothic-compats.md) |
+| Grievous | `apothic_compats:staff/ranged/mob_effect/grievous` | [Apothic Compats](../entries/apothic-compats.md) |
+| Grievous | `apothic_compats:staff/ranged/mob_effect/ancient/grievous` | [Apothic Compats](../entries/apothic-compats.md) |
+| Grievous | `fallen_gems_affixes:staffs/mob_effect/grievous` | [Fallen Gems & Affixes](../entries/fallen-gems-affixes.md) |
+| Grievous | `apothic_compats:potato_cannon/mob_effect/grievous` | [Apothic Compats](../entries/apothic-compats.md) |
+| Grievous Wounds | `apothic_attributes:grievous` | [Apothic Attributes](../entries/apothic-attributes.md) |
+| Grip of the Void | `grandsigil:voidgrip` | [Apex Arcana — Iron's Spells 'n Spellbooks Addon](../entries/apex-arcana-irons-spells-n-spellbooks-addon.md) |
+| Ground Quake | `cataclysm_nouveau:glyph_ground_quake` | [Cataclysm & Nouveau](../entries/cataclysm-nouveau.md) |
+| Ground Slam | `twilight_arcana:ground_slam` | [Twilight Arcana - Twilight Forest x Iron's Spells](../entries/twilight-arcana.md) |
+| Growing | `not_enough_glyphs:grow` | [Not Enough Glyphs](../entries/not-enough-glyphs.md) |
+| Guardian Aerial Slam | `cataclysm_nouveau:glyph_guardian_air_strike` | [Cataclysm & Nouveau](../entries/cataclysm-nouveau.md) |
+| Guardian Blink Strike | `cataclysm_nouveau:glyph_guardian_blink` | [Cataclysm & Nouveau](../entries/cataclysm-nouveau.md) |
+| Guardian Bullet | `cataclysm_nouveau:glyph_guardian_bullet` | [Cataclysm & Nouveau](../entries/cataclysm-nouveau.md) |
+| Guardian Rocket Punch | `cataclysm_nouveau:glyph_guardian_rocket_punch` | [Cataclysm & Nouveau](../entries/cataclysm-nouveau.md) |
+| Guardian Stomp | `cataclysm_nouveau:glyph_guardian_stomp` | [Cataclysm & Nouveau](../entries/cataclysm-nouveau.md) |
+| Guardian Uppercut Combo | `cataclysm_nouveau:glyph_guardian_uppercut` | [Cataclysm & Nouveau](../entries/cataclysm-nouveau.md) |
+| Guard Recovery | `twilightmortisbows:guard_recovery` | [Epic Fight × Twilight Forest Compat](../entries/epic-fight-twilight-forest-compat.md) |
+| Guidance Amplify | `arcane_mag:guidance_amplify` | [ArcaneMag](../entries/arcanemag.md) |
+| Guiding Bolt | `apothic_compats:gun/spell/guiding_bolt` | [Apothic Compats](../entries/apothic-compats.md) |
+| Guiding Bolt | `apothic_compats:gun/spell/ancient/guiding_bolt` | [Apothic Compats](../entries/apothic-compats.md) |
+| Gun/Ability/Executing | `apothic_pointblank:gun/ability/executing` | [Apothic Point Blank](../entries/apotheosis-x-point-blank-compat.md) |
+| Gun/Attribute/Brutal | `apothic_pointblank:gun/attribute/brutal` | [Apothic Point Blank](../entries/apotheosis-x-point-blank-compat.md) |
+| Gun/Attribute/Buckshot | `apothic_pointblank:gun/attribute/buckshot` | [Apothic Point Blank](../entries/apotheosis-x-point-blank-compat.md) |
+| Gun/Attribute/Cryogenic | `apothic_pointblank:gun/attribute/cryogenic` | [Apothic Point Blank](../entries/apotheosis-x-point-blank-compat.md) |
+| Gun/Attribute/Cryogenic Heavy | `apothic_pointblank:gun/attribute/cryogenic_heavy` | [Apothic Point Blank](../entries/apotheosis-x-point-blank-compat.md) |
+| Gun/Attribute/Cryogenic Light | `apothic_pointblank:gun/attribute/cryogenic_light` | [Apothic Point Blank](../entries/apotheosis-x-point-blank-compat.md) |
+| Gun/Attribute/Deadly | `apothic_pointblank:gun/attribute/deadly` | [Apothic Point Blank](../entries/apotheosis-x-point-blank-compat.md) |
+| Gun/Attribute/Deadly Heavy | `apothic_pointblank:gun/attribute/deadly_heavy` | [Apothic Point Blank](../entries/apotheosis-x-point-blank-compat.md) |
+| Gun/Attribute/Deadly Light | `apothic_pointblank:gun/attribute/deadly_light` | [Apothic Point Blank](../entries/apotheosis-x-point-blank-compat.md) |
+| Gun/Attribute/Echoing | `apothic_pointblank:gun/attribute/echoing` | [Apothic Point Blank](../entries/apotheosis-x-point-blank-compat.md) |
+| Gun/Attribute/Exploding | `apothic_pointblank:gun/attribute/exploding` | [Apothic Point Blank](../entries/apotheosis-x-point-blank-compat.md) |
+| Gun/Attribute/Incendiary | `apothic_pointblank:gun/attribute/incendiary` | [Apothic Point Blank](../entries/apotheosis-x-point-blank-compat.md) |
+| Gun/Attribute/Incendiary Heavy | `apothic_pointblank:gun/attribute/incendiary_heavy` | [Apothic Point Blank](../entries/apotheosis-x-point-blank-compat.md) |
+| Gun/Attribute/Incendiary Light | `apothic_pointblank:gun/attribute/incendiary_light` | [Apothic Point Blank](../entries/apotheosis-x-point-blank-compat.md) |
+| Gun/Attribute/Overcharged | `apothic_pointblank:gun/attribute/overcharged` | [Apothic Point Blank](../entries/apotheosis-x-point-blank-compat.md) |
+| Gun/Attribute/Piercing | `apothic_pointblank:gun/attribute/piercing` | [Apothic Point Blank](../entries/apotheosis-x-point-blank-compat.md) |
+| Gun/Attribute/Precise | `apothic_pointblank:gun/attribute/precise` | [Apothic Point Blank](../entries/apotheosis-x-point-blank-compat.md) |
+| Gun/Attribute/Rapidfire | `apothic_pointblank:gun/attribute/rapidfire` | [Apothic Point Blank](../entries/apotheosis-x-point-blank-compat.md) |
+| Gun/Attribute/Speedloading | `apothic_pointblank:gun/attribute/speedloading` | [Apothic Point Blank](../entries/apotheosis-x-point-blank-compat.md) |
+| Gun/Attribute/Vampiric | `apothic_pointblank:gun/attribute/vampiric` | [Apothic Point Blank](../entries/apotheosis-x-point-blank-compat.md) |
+| Gun Enhance | `arcane_mag:gun_enhance` | [ArcaneMag](../entries/arcanemag.md) |
+| Gun/Mob Effect/Acidic | `apothic_pointblank:gun/mob_effect/acidic` | [Apothic Point Blank](../entries/apotheosis-x-point-blank-compat.md) |
+| Gun/Mob Effect/Blighted | `apothic_pointblank:gun/mob_effect/blighted` | [Apothic Point Blank](../entries/apotheosis-x-point-blank-compat.md) |
+| Gun/Mob Effect/Deathbound | `apothic_pointblank:gun/mob_effect/deathbound` | [Apothic Point Blank](../entries/apotheosis-x-point-blank-compat.md) |
+| Gun/Mob Effect/Ensnaring | `apothic_pointblank:gun/mob_effect/ensnaring` | [Apothic Point Blank](../entries/apotheosis-x-point-blank-compat.md) |
+| Gun/Mob Effect/Fleeting | `apothic_pointblank:gun/mob_effect/fleeting` | [Apothic Point Blank](../entries/apotheosis-x-point-blank-compat.md) |
+| Gun/Mob Effect/Grievous | `apothic_pointblank:gun/mob_effect/grievous` | [Apothic Point Blank](../entries/apotheosis-x-point-blank-compat.md) |
+| Gun/Mob Effect/Ivy Laced | `apothic_pointblank:gun/mob_effect/ivy_laced` | [Apothic Point Blank](../entries/apotheosis-x-point-blank-compat.md) |
+| Gun/Mob Effect/Shulkers | `apothic_pointblank:gun/mob_effect/shulkers` | [Apothic Point Blank](../entries/apotheosis-x-point-blank-compat.md) |
+| Gun perks | `superbwarfare:{ap_bullet,aqua_bullet,backpack_linked_magazine,battle_of_wits,beast_bullet,blade_bullet,brain_storm,cast_no_shadows,cupid_arrow,desperado,eager_edge,fair_means,field_doctor,firefly,fourth_times_charm,gutshot_straight,he_bullet,head_seeker,heal_clip,high_impact_reserves,incendiary_bullet,intelligent_chip,jhp_bullet,kill_clip,killing_tally,longer_wire,magnificent_howl,micro_missile,monster_hunter,one_two_punch,phase_penetrating_bullet,phosphorus_flame_bullet,poisonous_bullet,powerful_attraction,powerful_cooler,regeneration,riot_bullet,silver_bullet,subsistence,target_lock,turbo_charger,volt_overload,vorpal_weapon}` | [[SBW] Superb Warfare](../entries/superb-warfare.md) |
+| Gusting / of Wind Cuts | `irons_apothic:ranged/spell/wind_blade` | [Apotheosis x Iron's Spellbooks Compat](../entries/apotheosis-x-irons-spellbooks-compat.md) |
+| Halberd Cleave | `cataclysm_nouveau:glyph_halberd_cleave` | [Cataclysm & Nouveau](../entries/cataclysm-nouveau.md) |
+| Hand of Thief | `celestial_enchantments:hand_of_thief` | [Celestial Enchantments](../entries/celestial-enchantments.md) |
+| Harbinger Charge | `cataclysm_nouveau:glyph_harbinger_charge` | [Cataclysm & Nouveau](../entries/cataclysm-nouveau.md) |
+| Harmonic / of the Gateless Gate | `irons_apothic:elemental/school_spirit/harmonic` | [Apotheosis x Iron's Spellbooks Compat](../entries/apotheosis-x-irons-spellbooks-compat.md) |
+| Harvesting | `additional_attributes:harvest` | [Additional Attributes](../entries/additional-attributes.md) |
+| Hasturian / of Disfigured Abominations | `irons_apothic:elemental/school_eldritch/hasturian` | [Apotheosis x Iron's Spellbooks Compat](../entries/apotheosis-x-irons-spellbooks-compat.md) |
+| Have a Nice Dream | `celestial_enchantments:have_a_nice_dream` | [Celestial Enchantments](../entries/celestial-enchantments.md) |
+| Headsman | `headsman` | [Kaelo's Gems — Apotheosis Addon](../entries/kaelos-gems-apotheosis-addon.md) |
+| Healing Received | `apothic_attributes:healing_received` | [Apothic Attributes](../entries/apothic-attributes.md) |
 | Healing Received | `irons_lib:healing_received` | [Iron's Lib](../entries/irons-lib.md) |
+| Health Burst | `aquamirae_nouveau:glyph_health_burst` | [Aquamirae & Nouveau](../entries/aquamirae-nouveau.md) |
 | Heat exchangers (item) | `modern_industrialization:{small,large}_heat_exchanger` | [Modern Industrialization](../entries/modern-industrialization.md) |
+| Heavenly | `apothic_compats:gun/spell/sunbeam` | [Apothic Compats](../entries/apothic-compats.md) |
+| Heavenly | `apothic_compats:gun/spell/ancient/sunbeam` | [Apothic Compats](../entries/apothic-compats.md) |
+| Heavenly / of Divine Judgment | `irons_apothic:melee/spell/divine_smite` | [Apotheosis x Iron's Spellbooks Compat](../entries/apotheosis-x-irons-spellbooks-compat.md) |
+| Heavenly / of Sol Invictus | `irons_apothic:ranged/spell/sunbeam` | [Apotheosis x Iron's Spellbooks Compat](../entries/apotheosis-x-irons-spellbooks-compat.md) |
+| Heaviness | `unusualend:heaviness` | [unusual-end](../entries/unusual-end.md) |
+| Heavy Bolts | `twilightmortisbows:heavy_bolts` | [Epic Fight × Twilight Forest Compat](../entries/epic-fight-twilight-forest-compat.md) |
+| Heavy / of Force | `irons_apothic:melee/spell/stomp` | [Apotheosis x Iron's Spellbooks Compat](../entries/apotheosis-x-irons-spellbooks-compat.md) |
+| Hemmoraging | `fallen_gems_affixes:sword/mob_effect/bleeding` | [Fallen Gems & Affixes](../entries/fallen-gems-affixes.md) |
 | Hemorrhage | `armageddon_mod:hemorrhage` | [Armageddon](../entries/armageddon.md) |
+| Hephaestus Forge rituals | `forbidden_arcanus:{boss_catcher,draco_arcanus_boots,draco_arcanus_chestplate,draco_arcanus_helmet,draco_arcanus_leggings,eternal_stella,ferrognetic_mixture,quantum_catcher,quantum_injector,sea_prism,smelter_prism,soul_binding_crystal,terrastomp_prism,tyr_boots,tyr_chestplate,tyr_helmet,tyr_leggings,upgrade_tier_2,upgrade_tier_3,upgrade_tier_4,upgrade_tier_5,whirlwind_prism}` | [Forbidden and Arcanus](../entries/forbidden-arcanus.md) |
+| Hex | `simplymore:hex` | [Simply More](../entries/simply-more.md) |
 | Hexed | `hazentouvelib:hexed` | [HazentouveLib](../entries/hazentouvelib.md) |
+| Hidden | `celestial_core:hidden` | [Celestial Core](../entries/celestial-core.md) |
+| Hidden Blade | `celestial_enchantments:hidden_blade` | [Celestial Enchantments](../entries/celestial-enchantments.md) |
+| Hiding | `apothic_compats:melee/mob_effect/hidden` | [Apothic Compats](../entries/apothic-compats.md) |
+| Hiding | `apothic_compats:melee/mob_effect/ancient/hidden` | [Apothic Compats](../entries/apothic-compats.md) |
+| Hive-Protected | `apothic_compats:melee/mob_effect/ancient/hive_protected` | [Apothic Compats](../entries/apothic-compats.md) |
+| Hive-Protected | `apothic_compats:melee/mob_effect/hive_protected` | [Apothic Compats](../entries/apothic-compats.md) |
+| Holy Imbued Bullet | `arcane_mag:holy_imbued_bullet` | [ArcaneMag](../entries/arcanemag.md) |
+| Holy Prayer | `celestial_enchantments:holy_prayer` | [Celestial Enchantments](../entries/celestial-enchantments.md) |
+| Holy Shield | `celestial_enchantments:holy_shield` | [Celestial Enchantments](../entries/celestial-enchantments.md) |
+| Homing | `eternal_starlight:homing` | [eternal-starlight](../entries/eternal-starlight.md) |
+| Homing Missile | `cataclysm_nouveau:glyph_homing_missile` | [Cataclysm & Nouveau](../entries/cataclysm-nouveau.md) |
+| Howitzer Volley | `cataclysm_nouveau:glyph_howitzer_volley` | [Cataclysm & Nouveau](../entries/cataclysm-nouveau.md) |
+| Hullbreaker's Lure (not loaded) | `kaelos_gems:kaelos/hullbreaker_lure_{rare,normal,common}_{common,rare,epic}` | [Kaelo's Gems — Apotheosis Addon](../entries/kaelos-gems-apotheosis-addon.md) |
+| Hunter's Mark | `kaelos_gems:kaelos/huntmark_{rare,normal,common}_{common,rare,epic}` | [Kaelo's Gems — Apotheosis Addon](../entries/kaelos-gems-apotheosis-addon.md) |
+| Hydra Breath | `twilight_arcana:hydra_breath` | [Twilight Arcana - Twilight Forest x Iron's Spells](../entries/twilight-arcana.md) |
+| Hydra Fang | `kaelos_gems:kaelos/hydra_fang_{rare,normal,common}_{common,rare,epic}` | [Kaelo's Gems — Apotheosis Addon](../entries/kaelos-gems-apotheosis-addon.md) |
+| Hydra Fire | `twilight_spellbooks:hydra_fire` | [Spellbooks Of Twilight: Iron's Spells x The Twilight Forest Addon](../entries/spellbooks-of-twilight-irons-spells-x-the-twilight.md) |
+| Hydra Mortar Shot | `twilight_spellbooks:hydra_mortar` | [Spellbooks Of Twilight: Iron's Spells x The Twilight Forest Addon](../entries/spellbooks-of-twilight-irons-spells-x-the-twilight.md) |
+| Hydra Revenge | `twilight_spellbooks:hydra_revenge` | [Spellbooks Of Twilight: Iron's Spells x The Twilight Forest Addon](../entries/spellbooks-of-twilight-irons-spells-x-the-twilight.md) |
+| Hydro (`aces_spell_utils:hydro`) | `aces_spell_utils:hydro` | [Ace's Spell Utils](../entries/aces-spell-utils.md) |
+| Hydromancer's / of Sweeping Floods | `irons_apothic:elemental/school_hydro/hydromancer` | [Apotheosis x Iron's Spellbooks Compat](../entries/apotheosis-x-irons-spellbooks-compat.md) |
+| Hymn of Order | `ars_elemental:hymn_of_order` | [Ars Elemental](../entries/ars-elemental.md) |
+| Hyper Armor | `epicfight_poise:hyper_armor` | [Epic Fight: BK's Poise & Stance](../entries/epic-fight-bks-poise-stance.md) |
+| Ice Age | `grandsigil:ice_age` | [Apex Arcana — Iron's Spells 'n Spellbooks Addon](../entries/apex-arcana-irons-spells-n-spellbooks-addon.md) |
+| Ice Barrier | `born_in_chaos_v1:ice_barrier` | [born-in-chaos](../entries/born-in-chaos.md) |
+| Ice Bomb | `twilight_spellbooks:ice_bomb` | [Spellbooks Of Twilight: Iron's Spells x The Twilight Forest Addon](../entries/spellbooks-of-twilight-irons-spells-x-the-twilight.md) |
+| Ice Bomb | `twilight_arcana:ice_bomb` | [Twilight Arcana - Twilight Forest x Iron's Spells](../entries/twilight-arcana.md) |
+| Iced | `apothic_compats:gun/spell/ancient/icicle` | [Apothic Compats](../entries/apothic-compats.md) |
+| Iced | `apothic_compats:gun/spell/icicle` | [Apothic Compats](../entries/apothic-compats.md) |
+| Ice Spike | `ars_elemental:ice_spike` | [Ars Elemental](../entries/ars-elemental.md) |
+| Icy / of Frozen Arrows | `irons_apothic:ranged/spell/ice_arrow` | [Apotheosis x Iron's Spellbooks Compat](../entries/apotheosis-x-irons-spellbooks-compat.md) |
+| Ignis Abyss Fireball | `cataclysm_nouveau:glyph_ignis_abyss_fireball` | [Cataclysm & Nouveau](../entries/cataclysm-nouveau.md) |
+| Ignis Blade Fireballs | `cataclysm_nouveau:glyph_ignis_blade_fireballs` | [Cataclysm & Nouveau](../entries/cataclysm-nouveau.md) |
+| Ignis Earth Shudders | `cataclysm_nouveau:glyph_ignis_earth_shudders` | [Cataclysm & Nouveau](../entries/cataclysm-nouveau.md) |
+| Ignis Ember | `kaelos_gems:kaelos/ignis_ember_{rare,normal,common}_{common,rare,epic}` | [Kaelo's Gems — Apotheosis Addon](../entries/kaelos-gems-apotheosis-addon.md) |
+| Ignis Fireball | `cataclysm_nouveau:glyph_ignis_fireball` | [Cataclysm & Nouveau](../entries/cataclysm-nouveau.md) |
+| Ignis Five-Fireball Array | `cataclysm_nouveau:glyph_ignis_fireball_array` | [Cataclysm & Nouveau](../entries/cataclysm-nouveau.md) |
+| Ignis Leaping Smash | `cataclysm_nouveau:glyph_ignis_air_smash` | [Cataclysm & Nouveau](../entries/cataclysm-nouveau.md) |
+| Ignis Reinforced Leaping Smash | `cataclysm_nouveau:glyph_ignis_reinforced_smash` | [Cataclysm & Nouveau](../entries/cataclysm-nouveau.md) |
+| Ignis Sword Dance | `cataclysm_nouveau:glyph_ignis_sword_combo` | [Cataclysm & Nouveau](../entries/cataclysm-nouveau.md) |
+| Ignis Ultimate Flame Slash | `cataclysm_nouveau:glyph_ignis_ultimate` | [Cataclysm & Nouveau](../entries/cataclysm-nouveau.md) |
+| Ignores Conditions | `apothic_spawners:ignore_conditions` | [Apothic Spawners](../entries/apothic-spawners.md) |
+| Ignores Light | `apothic_spawners:ignore_light` | [Apothic Spawners](../entries/apothic-spawners.md) |
+| Ignores Players | `apothic_spawners:ignore_players` | [Apothic Spawners](../entries/apothic-spawners.md) |
+| Illuminating | `infernalexp:illuminating` | [infernal-expansion-redux](../entries/infernal-expansion-redux.md) |
+| Imbued - Blood | `arcane_mag:imbued_blood` | [ArcaneMag](../entries/arcanemag.md) |
+| Imbued - Eldritch | `arcane_mag:imbued_eldritch` | [ArcaneMag](../entries/arcanemag.md) |
+| Imbued - Ender | `arcane_mag:imbued_ender` | [ArcaneMag](../entries/arcanemag.md) |
+| Imbued - Evocation | `arcane_mag:imbued_evocation` | [ArcaneMag](../entries/arcanemag.md) |
+| Imbued - Fire | `arcane_mag:imbued_fire` | [ArcaneMag](../entries/arcanemag.md) |
+| Imbued - Holy | `arcane_mag:imbued_holy` | [ArcaneMag](../entries/arcanemag.md) |
+| Imbued - Ice | `arcane_mag:imbued_ice` | [ArcaneMag](../entries/arcanemag.md) |
+| Imbued - Lightning | `arcane_mag:imbued_lightning` | [ArcaneMag](../entries/arcanemag.md) |
+| Imbued - Nature | `arcane_mag:imbued_nature` | [ArcaneMag](../entries/arcanemag.md) |
+| Implicit Fatigue | `simplymore:implicit_mining_fatigue` | [Simply More](../entries/simply-more.md) |
+| Implicit Stun | `simplymore:implicit_stun` | [Simply More](../entries/simply-more.md) |
+| Incendiary Proof | `bulletarmorenchant:incendiary_proof` | [Bullet Armor Enchant](../entries/tacz-bullet-proof-enchant.md) |
+| Inebriated | `apothic_compats:armor/mob_effect/ancient/inebriation` | [Apothic Compats](../entries/apothic-compats.md) |
+| Inebriated | `apothic_compats:armor/mob_effect/inebriation` | [Apothic Compats](../entries/apothic-compats.md) |
+| Inexhaustible | `parcool:inexhaustible` | [ParCool! ~ Minecraft Parkour ~](../entries/parcool.md) |
+| Infernal | `apothic_compats:scythe/attribute/infernal` | [Apothic Compats](../entries/apothic-compats.md) |
+| Infernal | `apothic_compats:scythe/attribute/ancient/infernal` | [Apothic Compats](../entries/apothic-compats.md) |
+| Infernal Call | `twilightmortisbows:knightmetal_berserker_call` | [Epic Fight × Twilight Forest Compat](../entries/epic-fight-twilight-forest-compat.md) |
+| Infernal Flame | `born_in_chaos_v1:infernal_flame` | [born-in-chaos](../entries/born-in-chaos.md) |
+| Infernal / of Branded Strikes | `irons_apothic:melee/spell/infernal_strike` | [Apotheosis x Iron's Spellbooks Compat](../entries/apotheosis-x-irons-spellbooks-compat.md) |
+| Infernal / of Screaming Hellfire | `irons_apothic:elemental/school_fire/attribute` | [Apotheosis x Iron's Spellbooks Compat](../entries/apotheosis-x-irons-spellbooks-compat.md) |
+| Infestation of Flies | `born_in_chaos_v1:infestationof_flies` | [born-in-chaos](../entries/born-in-chaos.md) |
+| Initial Health | `apothic_spawners:initial_health` | [Apothic Spawners](../entries/apothic-spawners.md) |
+| Insanity | `simplymore:insanity` | [Simply More](../entries/simply-more.md) |
+| Insect Protection | `born_in_chaos_v1:insect_protection` | [born-in-chaos](../entries/born-in-chaos.md) |
+| Inspiring / of Valor | `irons_apothic:magic_weapons/mob_effect/inspiring` | [Apotheosis x Iron's Spellbooks Compat](../entries/apotheosis-x-irons-spellbooks-compat.md) |
+| Integral | `apothic_compats:armor/attribute/ancient/ward_integrity` | [Apothic Compats](../entries/apothic-compats.md) |
+| Integral | `apothic_compats:armor/attribute/ward_integrity` | [Apothic Compats](../entries/apothic-compats.md) |
+| Interpolated Source Effect | `ars_elemental:lerp` | [Ars Elemental](../entries/ars-elemental.md) |
+| Intoxication | `born_in_chaos_v1:intoxication` | [born-in-chaos](../entries/born-in-chaos.md) |
+| Intricate | `apothic_compats:staff/attribute/ancient/intricate` | [Apothic Compats](../entries/apothic-compats.md) |
+| Intricate | `apothic_compats:dart_shooter/attribute/ancient/intricate` | [Apothic Compats](../entries/apothic-compats.md) |
+| Intricate | `apothic_compats:gun/attribute/ancient/intricate` | [Apothic Compats](../entries/apothic-compats.md) |
+| Intricate | `apothic_compats:gun/attribute/intricate` | [Apothic Compats](../entries/apothic-compats.md) |
+| Intricate | `apothic_compats:staff/attribute/intricate` | [Apothic Compats](../entries/apothic-compats.md) |
+| Intricate | `apothic_compats:scythe/attribute/ancient/intricate` | [Apothic Compats](../entries/apothic-compats.md) |
+| Intricate | `apothic_compats:scythe/attribute/intricate` | [Apothic Compats](../entries/apothic-compats.md) |
+| Intricate | `apothic_compats:dart_shooter/attribute/intricate` | [Apothic Compats](../entries/apothic-compats.md) |
+| Intricate | `apothic_compats:potato_cannon/attribute/ancient/intricate` | [Apothic Compats](../entries/apothic-compats.md) |
+| Intricate | `apothic_compats:curios/attribute/intricate` | [Apothic Compats](../entries/apothic-compats.md) |
+| Intricate | `apothic_compats:potato_cannon/attribute/intricate` | [Apothic Compats](../entries/apothic-compats.md) |
+| Intricate | `apothic_compats:curios/attribute/ancient/intricate` | [Apothic Compats](../entries/apothic-compats.md) |
+| Intricate / of Critical Thinking | `irons_apothic:magic_weapons/attribute/intricate` | [Apotheosis x Iron's Spellbooks Compat](../entries/apotheosis-x-irons-spellbooks-compat.md) |
+| Invigorating / of Vitality | `irons_apothic:magic_weapons/mob_effect/invigorating` | [Apotheosis x Iron's Spellbooks Compat](../entries/apotheosis-x-irons-spellbooks-compat.md) |
+| Invisibility of Hades | `olympusmythology:invisibility_of_hades` | [olympus-mythology](../entries/olympus-mythology.md) |
+| Iron Cyclone | `twilightmortisbows:iron_cyclone` | [Epic Fight × Twilight Forest Compat](../entries/epic-fight-twilight-forest-compat.md) |
+| Ironforged | `apothic_compats:curios/attribute/ironforged` | [Apothic Compats](../entries/apothic-compats.md) |
+| Ironforged | `apothic_compats:curios/attribute/ancient/ironforged` | [Apothic Compats](../entries/apothic-compats.md) |
 | Iron Remote | `armageddon_mod:iron_remote` | [KubeJS scripts](../pack/kubejs-scripts.md) |
+| `irons_apothic:spellbook` | `apotheosis:uncommon` | [Apotheosis x Iron's Spellbooks Compat](../entries/apotheosis-x-irons-spellbooks-compat.md) |
+| `irons_apothic:spellbook` | `apotheosis:rare` | [Apotheosis x Iron's Spellbooks Compat](../entries/apotheosis-x-irons-spellbooks-compat.md) |
+| `irons_apothic:spellbook` | `apotheosis:common` | [Apotheosis x Iron's Spellbooks Compat](../entries/apotheosis-x-irons-spellbooks-compat.md) |
+| `irons_apothic:spellbook` | `apotheosis:mythic` | [Apotheosis x Iron's Spellbooks Compat](../entries/apotheosis-x-irons-spellbooks-compat.md) |
+| `irons_apothic:spellbook` | `apotheosis:epic` | [Apotheosis x Iron's Spellbooks Compat](../entries/apotheosis-x-irons-spellbooks-compat.md) |
+| `irons_apothic:staff` | `apotheosis:uncommon` | [Apotheosis x Iron's Spellbooks Compat](../entries/apotheosis-x-irons-spellbooks-compat.md) |
+| `irons_apothic:staff` | `apotheosis:common` | [Apotheosis x Iron's Spellbooks Compat](../entries/apotheosis-x-irons-spellbooks-compat.md) |
+| `irons_apothic:staff` | `apotheosis:mythic` | [Apotheosis x Iron's Spellbooks Compat](../entries/apotheosis-x-irons-spellbooks-compat.md) |
+| `irons_apothic:staff` | `apotheosis:rare` | [Apotheosis x Iron's Spellbooks Compat](../entries/apotheosis-x-irons-spellbooks-compat.md) |
+| `irons_apothic:staff` | `apotheosis:epic` | [Apotheosis x Iron's Spellbooks Compat](../entries/apotheosis-x-irons-spellbooks-compat.md) |
+| Iron's Spells | `alshanex_familiars:{end_mayhem,fire_fist,ice_age,ice_chamber,megido,summon_shadows,switcheroo}` | [alshanexs-familiars](../entries/alshanexs-familiars.md) |
+| Ironwood Ordinance | `twilightmortisbows:ironwood_regierung` | [Epic Fight × Twilight Forest Compat](../entries/epic-fight-twilight-forest-compat.md) |
+| Ivy Laced | `fallen_gems_affixes:staffs/mob_effect/ivy_laced` | [Fallen Gems & Affixes](../entries/fallen-gems-affixes.md) |
+| Ivy Laced | `apothic_compats:dart_shooter/mob_effect/ivy_laced` | [Apothic Compats](../entries/apothic-compats.md) |
+| Ivy Laced | `apothic_compats:staff/ranged/mob_effect/ivy_laced` | [Apothic Compats](../entries/apothic-compats.md) |
+| Ivy Laced | `apothic_compats:dart_shooter/mob_effect/ancient/ivy_laced` | [Apothic Compats](../entries/apothic-compats.md) |
+| Ivy Laced | `apothic_compats:gun/mob_effect/ancient/ivy_laced` | [Apothic Compats](../entries/apothic-compats.md) |
+| Ivy Laced | `apothic_compats:potato_cannon/mob_effect/ancient/ivy_laced` | [Apothic Compats](../entries/apothic-compats.md) |
+| Ivy Laced | `apothic_compats:gun/mob_effect/ivy_laced` | [Apothic Compats](../entries/apothic-compats.md) |
+| Ivy Laced | `apothic_compats:staff/ranged/mob_effect/ancient/ivy_laced` | [Apothic Compats](../entries/apothic-compats.md) |
+| Ivy Laced | `apothic_compats:potato_cannon/mob_effect/ivy_laced` | [Apothic Compats](../entries/apothic-compats.md) |
+| Jamming Waves | `arcane_mag:jamming_waves` | [ArcaneMag](../entries/arcanemag.md) |
+| jaw attack | `born_in_chaos_v1:jawattack` | [born-in-chaos](../entries/born-in-chaos.md) |
+| Jet Eruption | `twilight_spellbooks:jet_eruption` | [Spellbooks Of Twilight: Iron's Spells x The Twilight Forest Addon](../entries/spellbooks-of-twilight-irons-spells-x-the-twilight.md) |
+| Jewelry materials | `hazennstuff:{archery_rune,chlorophyte,dreadsteel,eldritch_rune,hallowed,health_rune,melee_rune,permafrost_shard,rose_gold,solar_core,steel,volt_core,zenalite}` | [Hazen 'N Stuff](../entries/hazen-n-stuff.md) |
+| Jewelry materials | `irons_jewelry:{allthemodium,amethyst,brass,bronze,copper,diamond,emerald,example,garnet,gold,iron,lapis,moonstone,netherite,onyx,peridot,platinum,ruby,sapphire,silver,topaz,unobtainium,vibranium}` | [Iron's Gems 'n Jewelry](../entries/irons-jewelry.md) |
+| Jewelry materials | `irons_spellbooks:{arcane,divine_pearl,mithril,pyrium,rune_arcane,rune_blood,rune_cooldown,rune_ender,rune_evocation,rune_fire,rune_holy,rune_ice,rune_lightning,rune_nature,rune_protection}` | [Iron's Spells 'n Spellbooks](../entries/irons-spells-n-spellbooks.md) |
+| Jewelry pattern | `irons_spellbooks:rune_inscribed_ring` | [Iron's Spells 'n Spellbooks](../entries/irons-spells-n-spellbooks.md) |
+| Jewelry patterns | `irons_jewelry:{amulet_of_protection,bane_ring,barbed_band,gemset_ring,haggler_ring,improved_gemset_ring,piglin_signet_ring,rhinestone_amulet,sharpshooter_loop,simple_amulet,simple_band,simple_chain,stalwart_ring,superior_gemset_ring,tearstone_ring}` | [Iron's Gems 'n Jewelry](../entries/irons-jewelry.md) |
+| Joust | `unusualend:joust` | [unusual-end](../entries/unusual-end.md) |
+| Juggernaut | `bulletarmorenchant:juggernaut` | [Bullet Armor Enchant](../entries/tacz-bullet-proof-enchant.md) |
+| `kaelos_gems:boss/abyssal_pearl_0` | `cataclysm:entities/the_leviathan` | [Kaelo's Gems — Apotheosis Addon](../entries/kaelos-gems-apotheosis-addon.md) |
+| `kaelos_gems:boss/chimera_fang_0` | `ars_nouveau:entities/wilden_boss` | [Kaelo's Gems — Apotheosis Addon](../entries/kaelos-gems-apotheosis-addon.md) |
+| `kaelos_gems:boss/fire_dragonstone_0` | `iceandfire:entities/dragon/fire_dragon_male` | [Kaelo's Gems — Apotheosis Addon](../entries/kaelos-gems-apotheosis-addon.md) |
+| `kaelos_gems:boss/fire_dragonstone_1` | `iceandfire:entities/dragon/fire_dragon_female` | [Kaelo's Gems — Apotheosis Addon](../entries/kaelos-gems-apotheosis-addon.md) |
+| `kaelos_gems:boss/forsaken_fang_0` | `alexscaves:entities/forsaken` | [Kaelo's Gems — Apotheosis Addon](../entries/kaelos-gems-apotheosis-addon.md) |
+| `kaelos_gems:boss/gorgon_eye_0` | `iceandfire:entities/gorgon` | [Kaelo's Gems — Apotheosis Addon](../entries/kaelos-gems-apotheosis-addon.md) |
+| `kaelos_gems:boss/hullbreaker_lure_0` | `alexscaves:entities/hullbreaker` | [Kaelo's Gems — Apotheosis Addon](../entries/kaelos-gems-apotheosis-addon.md) |
+| `kaelos_gems:boss/hydra_fang_0` | `twilightforest:entities/hydra` | [Kaelo's Gems — Apotheosis Addon](../entries/kaelos-gems-apotheosis-addon.md) |
+| `kaelos_gems:boss/ignis_ember_0` | `cataclysm:entities/ignis` | [Kaelo's Gems — Apotheosis Addon](../entries/kaelos-gems-apotheosis-addon.md) |
+| `kaelos_gems:boss/lightning_dragonstone_0` | `iceandfire:entities/dragon/lightning_dragon_male` | [Kaelo's Gems — Apotheosis Addon](../entries/kaelos-gems-apotheosis-addon.md) |
+| `kaelos_gems:boss/lightning_dragonstone_1` | `iceandfire:entities/dragon/lightning_dragon_female` | [Kaelo's Gems — Apotheosis Addon](../entries/kaelos-gems-apotheosis-addon.md) |
+| `kaelos_gems:boss/luxtructosaurus_scale_0` | `alexscaves:entities/luxtructosaurus` | [Kaelo's Gems — Apotheosis Addon](../entries/kaelos-gems-apotheosis-addon.md) |
+| `kaelos_gems:boss/minotaur_horn_0` | `twilightforest:entities/minoshroom` | [Kaelo's Gems — Apotheosis Addon](../entries/kaelos-gems-apotheosis-addon.md) |
+| `kaelos_gems:boss/naga_scale_0` | `twilightforest:entities/naga` | [Kaelo's Gems — Apotheosis Addon](../entries/kaelos-gems-apotheosis-addon.md) |
+| `kaelos_gems:boss/phylactery_shard_0` | `twilightforest:entities/lich` | [Kaelo's Gems — Apotheosis Addon](../entries/kaelos-gems-apotheosis-addon.md) |
+| `kaelos_gems:boss/remnant_hourglass_0` | `cataclysm:entities/ancient_remnant` | [Kaelo's Gems — Apotheosis Addon](../entries/kaelos-gems-apotheosis-addon.md) |
+| `kaelos_gems:boss/sculptor_chisel_0` | `mowziesmobs:entities/sculptor` | [Kaelo's Gems — Apotheosis Addon](../entries/kaelos-gems-apotheosis-addon.md) |
+| `kaelos_gems:boss/sky_naga_venom_0` | `mowziesmobs:entities/naga` | [Kaelo's Gems — Apotheosis Addon](../entries/kaelos-gems-apotheosis-addon.md) |
+| `kaelos_gems:boss/storm_eye_0` | `cataclysm:entities/scylla` | [Kaelo's Gems — Apotheosis Addon](../entries/kaelos-gems-apotheosis-addon.md) |
+| `kaelos_gems:boss/sun_mask_shard_0` | `mowziesmobs:entities/umvuthi` | [Kaelo's Gems — Apotheosis Addon](../entries/kaelos-gems-apotheosis-addon.md) |
+| `kaelos_gems:boss/wrought_rivet_0` | `mowziesmobs:entities/ferrous_wroughtnaut` | [Kaelo's Gems — Apotheosis Addon](../entries/kaelos-gems-apotheosis-addon.md) |
+| Keep Scroll | `additional_attributes:keep_scroll` | [Additional Attributes](../entries/additional-attributes.md) |
 | Key of Doom | `armageddon_mod:the_key_of_doom` | [KubeJS scripts](../pack/kubejs-scripts.md) |
+| Kick Reduction | `fallen_gems_affixes:kick_reduction` | [Fallen Gems & Affixes](../entries/fallen-gems-affixes.md) |
+| Kindling / of Effortless Flames | `irons_apothic:elemental/school_fire/mana_cost` | [Apotheosis x Iron's Spellbooks Compat](../entries/apotheosis-x-irons-spellbooks-compat.md) |
+| Knight Slash | `celestial_enchantments:knight_slash` | [Celestial Enchantments](../entries/celestial-enchantments.md) |
+| Knowledge Scholar | `celestial_enchantments:knowledge_scholar` | [Celestial Enchantments](../entries/celestial-enchantments.md) |
+| Lacerating | `apothic_compats:scythe/attribute/lacerating` | [Apothic Compats](../entries/apothic-compats.md) |
+| Lacerating | `apothic_compats:curios/attribute/ancient/lacerating` | [Apothic Compats](../entries/apothic-compats.md) |
+| Lacerating | `apothic_compats:staff/attribute/lacerating` | [Apothic Compats](../entries/apothic-compats.md) |
+| Lacerating | `apothic_compats:staff/attribute/ancient/lacerating` | [Apothic Compats](../entries/apothic-compats.md) |
+| Lacerating | `apothic_compats:curios/attribute/lacerating` | [Apothic Compats](../entries/apothic-compats.md) |
+| Lacerating | `apothic_compats:dart_shooter/attribute/lacerating` | [Apothic Compats](../entries/apothic-compats.md) |
+| Lacerating | `apothic_compats:potato_cannon/attribute/lacerating` | [Apothic Compats](../entries/apothic-compats.md) |
+| Lacerating | `apothic_compats:scythe/attribute/ancient/lacerating` | [Apothic Compats](../entries/apothic-compats.md) |
+| Lacerating | `apothic_compats:potato_cannon/attribute/ancient/lacerating` | [Apothic Compats](../entries/apothic-compats.md) |
+| Lacerating | `apothic_compats:gun/attribute/ancient/lacerating` | [Apothic Compats](../entries/apothic-compats.md) |
+| Lacerating | `apothic_compats:dart_shooter/attribute/ancient/lacerating` | [Apothic Compats](../entries/apothic-compats.md) |
+| Lacerating | `apothic_compats:gun/attribute/lacerating` | [Apothic Compats](../entries/apothic-compats.md) |
+| Laser Bolt | `cataclysm_nouveau:glyph_laser_bolt` | [Cataclysm & Nouveau](../entries/cataclysm-nouveau.md) |
+| Lashing | `infernalexp:lashing` | [infernal-expansion-redux](../entries/infernal-expansion-redux.md) |
+| Last Stand | `apotheosis_modern_ragnarok:last_stand` | [Apotheosis Modern Ragnarok: Zero](../entries/apotheosis-modern-ragnarok.md) |
+| Lava Absorption | `cataclysm_nouveau:glyph_lava_absorption` | [Cataclysm & Nouveau](../entries/cataclysm-nouveau.md) |
+| Lava Bomb | `cataclysm_nouveau:glyph_lava_bomb` | [Cataclysm & Nouveau](../entries/cataclysm-nouveau.md) |
+| Lava Geyser | `ars_elemental:lava_geyser` | [Ars Elemental](../entries/ars-elemental.md) |
+| Lava Walking | `cataclysm_nouveau:lava_walking` | [Cataclysm & Nouveau](../entries/cataclysm-nouveau.md) |
+| Lava Walking | `cataclysm_nouveau:glyph_lava_walking` | [Cataclysm & Nouveau](../entries/cataclysm-nouveau.md) |
+| Leaf Cutting | `celestial_enchantments:leaf_cutting` | [Celestial Enchantments](../entries/celestial-enchantments.md) |
+| Leaping | `infernalexp:leaping` | [infernal-expansion-redux](../entries/infernal-expansion-redux.md) |
+| Leechstone | `kaelos_gems:kaelos/leechstone_{rare,normal,common}_{common,rare,epic}` | [Kaelo's Gems — Apotheosis Addon](../entries/kaelos-gems-apotheosis-addon.md) |
+| Lengthy | `apothic_compats:scythe/attribute/lengthy` | [Apothic Compats](../entries/apothic-compats.md) |
+| Lengthy | `apothic_compats:scythe/attribute/ancient/lengthy` | [Apothic Compats](../entries/apothic-compats.md) |
+| Leopard Assimilation | `celestial_enchantments:leopard_assimilation` | [Celestial Enchantments](../entries/celestial-enchantments.md) |
+| Lichbound / of Eternal Decay | `irons_apothic:elemental/school_necro/attribute` | [Apotheosis x Iron's Spellbooks Compat](../entries/apotheosis-x-irons-spellbooks-compat.md) |
+| Lich Comet | `bomd_nouveau:glyph_lich_comet` | [BOMD & Nouveau](../entries/bomd-nouveau.md) |
+| Lich Missile | `bomd_nouveau:glyph_lich_missile` | [BOMD & Nouveau](../entries/bomd-nouveau.md) |
+| Lich's / of the Phylactery | `irons_apothic:elemental/school_necro/lich` | [Apotheosis x Iron's Spellbooks Compat](../entries/apotheosis-x-irons-spellbooks-compat.md) |
+| Liechtenauer | `twilightmortisbows:longsword_defense` | [Epic Fight × Twilight Forest Compat](../entries/epic-fight-twilight-forest-compat.md) |
+| Lifedrain Strike | `twilightmortisbows:lifedrain_burst` | [Epic Fight × Twilight Forest Compat](../entries/epic-fight-twilight-forest-compat.md) |
+| Life Linked | `ars_elemental:life_link` | [Ars Elemental](../entries/ars-elemental.md) |
+| Life Sacrifice | `twilight_spellbooks:life_sacrifice` | [Spellbooks Of Twilight: Iron's Spells x The Twilight Forest Addon](../entries/spellbooks-of-twilight-irons-spells-x-the-twilight.md) |
+| Life Shield | `celestial_enchantments:life_shield` | [Celestial Enchantments](../entries/celestial-enchantments.md) |
+| Life Steal | `apothic_attributes:life_steal` | [Apothic Attributes](../entries/apothic-attributes.md) |
+| Lifesteal | `born_in_chaos_v1:lifesteal` | [born-in-chaos](../entries/born-in-chaos.md) |
+| Lifewell | `kaelos_gems:kaelos/lifewell_{rare,normal,common}_{common,rare,epic}` | [Kaelo's Gems — Apotheosis Addon](../entries/kaelos-gems-apotheosis-addon.md) |
+| Light Armor Killer | `celestial_enchantments:light_armor_killer` | [Celestial Enchantments](../entries/celestial-enchantments.md) |
+| Lightning Arrow | `celestial_enchantments:lightning_arrow` | [Celestial Enchantments](../entries/celestial-enchantments.md) |
+| Lightning Dragonstone | `kaelos_gems:kaelos/lightning_dragonstone_{rare,normal,common}_{common,rare,epic}` | [Kaelo's Gems — Apotheosis Addon](../entries/kaelos-gems-apotheosis-addon.md) |
+| Lightning Field | `cataclysm_nouveau:glyph_lightning_field` | [Cataclysm & Nouveau](../entries/cataclysm-nouveau.md) |
+| Lightning Imbued Bullet | `arcane_mag:lightning_imbued_bullet` | [ArcaneMag](../entries/arcanemag.md) |
+| Lightning Rows | `cataclysm_nouveau:glyph_lightning_row` | [Cataclysm & Nouveau](../entries/cataclysm-nouveau.md) |
+| Lightning Spear | `cataclysm_nouveau:glyph_lightning_spear` | [Cataclysm & Nouveau](../entries/cataclysm-nouveau.md) |
+| Lightning Storm | `cataclysm_nouveau:glyph_lightning_storm` | [Cataclysm & Nouveau](../entries/cataclysm-nouveau.md) |
+| Lightning Stun | `olympusmythology:lightning_stun` | [olympus-mythology](../entries/olympus-mythology.md) |
+| Light Roll | `epicfight_poise:light_roll` | [Epic Fight: BK's Poise & Stance](../entries/epic-fight-bks-poise-stance.md) |
+| Lightweight | `simplymore:lightweight` | [Simply More](../entries/simply-more.md) |
+| Lightweight / of Noble Truths | `irons_apothic:elemental/school_spirit/mana_cost` | [Apotheosis x Iron's Spellbooks Compat](../entries/apotheosis-x-irons-spellbooks-compat.md) |
 | Lignite Coal, Coke | `modern_industrialization:{lignite_coal,coke}` | [Modern Industrialization](../entries/modern-industrialization.md) |
+| Lionfish Spike | `cataclysm_nouveau:glyph_lionfish_spike` | [Cataclysm & Nouveau](../entries/cataclysm-nouveau.md) |
+| Liquid Nitrogen Cannon | `arcane_mag:liquid_nitrogen_cannon` | [ArcaneMag](../entries/arcanemag.md) |
+| Living Bomb | `born_in_chaos_v1:living_bomb` | [born-in-chaos](../entries/born-in-chaos.md) |
+| Living Cocoon | `born_in_chaos_v1:living_cocoon` | [born-in-chaos](../entries/born-in-chaos.md) |
+| Living Cocoon | `born_in_chaos_v1:living_cocoon_player_side` | [born-in-chaos](../entries/born-in-chaos.md) |
+| Longshot | `netherexp:longshot` | [jadens-nether-expansion](../entries/jadens-nether-expansion.md) |
+| Longsight | `kaelos_gems:kaelos/longsight_{rare,normal,common}_{common,rare,epic}` | [Kaelo's Gems — Apotheosis Addon](../entries/kaelos-gems-apotheosis-addon.md) |
+| Looting | `additional_attributes:looting` | [Additional Attributes](../entries/additional-attributes.md) |
+| Lost Codex Entry | `ars_additions:lost_codex_entry` | [Ars Additions](../entries/ars-additions.md) |
+| Lost Items | `born_in_chaos_v1:lost_items` | [born-in-chaos](../entries/born-in-chaos.md) |
+| Lucky | `apothic_compats:curios/attribute/ancient/lucky` | [Apothic Compats](../entries/apothic-compats.md) |
+| Lucky | `apothic_compats:curios/attribute/lucky` | [Apothic Compats](../entries/apothic-compats.md) |
+| Luminous | `infernalexp:luminous` | [infernal-expansion-redux](../entries/infernal-expansion-redux.md) |
+| Luxtructosaurus Scale (not loaded) | `kaelos_gems:kaelos/luxtructosaurus_scale_{rare,normal,common}_{common,rare,epic}` | [Kaelo's Gems — Apotheosis Addon](../entries/kaelos-gems-apotheosis-addon.md) |
 | Machine casings and hulls | `modern_industrialization:{bronze,steel,advanced,turbo,highly_advanced,quantum}_machine_casing`, `modern_industrialization:{basic,advanced,turbo,highly_advanced,quantum}_machine_hull` | [Modern Industrialization](../entries/modern-industrialization.md) |
+| Madness Rain | `simplymore:tidebreaker_rain` | [Simply More](../entries/simply-more.md) |
+| Mage-Killing | `apothic_compats:staff/melee/attribute/magekilling` | [Apothic Compats](../entries/apothic-compats.md) |
+| Mage-Killing | `apothic_compats:staff/melee/attribute/ancient/magekilling` | [Apothic Compats](../entries/apothic-compats.md) |
+| Magical | `apothic_compats:gun/ancient/magical` | [Apothic Compats](../entries/apothic-compats.md) |
+| Magical | `apothic_compats:potato_cannon/ancient/magical` | [Apothic Compats](../entries/apothic-compats.md) |
+| Magical | `apothic_compats:dart_shooter/magical` | [Apothic Compats](../entries/apothic-compats.md) |
+| Magical | `apothic_compats:dart_shooter/ancient/magical` | [Apothic Compats](../entries/apothic-compats.md) |
+| Magical | `apothic_compats:gun/magical` | [Apothic Compats](../entries/apothic-compats.md) |
+| Magical | `apothic_compats:potato_cannon/magical` | [Apothic Compats](../entries/apothic-compats.md) |
+| Magic Blade | `celestial_enchantments:magic_blade` | [Celestial Enchantments](../entries/celestial-enchantments.md) |
+| Magic Burn | `ars_elemental:hellfire` | [Ars Elemental](../entries/ars-elemental.md) |
+| Magic Depletion | `born_in_chaos_v1:magic_depletion` | [born-in-chaos](../entries/born-in-chaos.md) |
 | Magnetic parts | `modern_industrialization:{steel,stainless_steel}_rod_magnetic`, `modern_industrialization:cupronickel_wire_magnetic` | [Modern Industrialization](../entries/modern-industrialization.md) |
 | Magnetism | `artifacts:magnetism` | [Artifacts](../entries/artifacts.md) |
+| Maledictus Aerial Smash | `cataclysm_nouveau:glyph_maledictus_aerial_smash` | [Cataclysm & Nouveau](../entries/cataclysm-nouveau.md) |
+| Maledictus Melee Combo | `cataclysm_nouveau:glyph_maledictus_melee_combo` | [Cataclysm & Nouveau](../entries/cataclysm-nouveau.md) |
+| Maledictus Rush | `cataclysm_nouveau:glyph_maledictus_rush` | [Cataclysm & Nouveau](../entries/cataclysm-nouveau.md) |
+| Maledictus Shockwave | `cataclysm_nouveau:glyph_maledictus_shockwave` | [Cataclysm & Nouveau](../entries/cataclysm-nouveau.md) |
+| Maledictus Twin Spin | `cataclysm_nouveau:glyph_maledictus_spin_slashes` | [Cataclysm & Nouveau](../entries/cataclysm-nouveau.md) |
+| Maledictus Uppercut | `cataclysm_nouveau:glyph_maledictus_uppercut` | [Cataclysm & Nouveau](../entries/cataclysm-nouveau.md) |
+| Malevolent | `apothic_compats:armor/attribute/ancient/malevolent` | [Apothic Compats](../entries/apothic-compats.md) |
+| Malevolent | `apothic_compats:armor/attribute/malevolent` | [Apothic Compats](../entries/apothic-compats.md) |
+| Mana Bloom | `twilightmortisbows:mana_bloom` | [Epic Fight × Twilight Forest Compat](../entries/epic-fight-twilight-forest-compat.md) |
+| Mana Hawk Eye | `arcane_mag:mana_hawk_eye` | [ArcaneMag](../entries/arcanemag.md) |
+| Manaheart | `kaelos_gems:kaelos/manaheart_{rare,normal,common}_{common,rare,epic}` | [Kaelo's Gems — Apotheosis Addon](../entries/kaelos-gems-apotheosis-addon.md) |
+| Mana Magazine | `arcane_mag:mana_magazine` | [ArcaneMag](../entries/arcanemag.md) |
+| Mana Mending | `golemmagicka:mana_mending` | [Golem Magicka](../entries/golem-magicka.md) |
+| Mana-Regenerating | `apothic_compats:melee/mob_effect/mana_regen` | [Apothic Compats](../entries/apothic-compats.md) |
+| Mana-Regenerating | `apothic_compats:melee/mob_effect/ancient/mana_regen` | [Apothic Compats](../entries/apothic-compats.md) |
+| Mana-Regenerating | `apothic_compats:ranged/mob_effect/mana_regen` | [Apothic Compats](../entries/apothic-compats.md) |
+| Mana-Regenerating | `apothic_compats:ranged/mob_effect/ancient/mana_regen` | [Apothic Compats](../entries/apothic-compats.md) |
+| Mana Shield | `ars_elemental:mana_shield` | [Ars Elemental](../entries/ars-elemental.md) |
+| Mana-Spring / of Magical Reserves | `irons_apothic:magic_weapons/attribute/capacity` | [Apotheosis x Iron's Spellbooks Compat](../entries/apotheosis-x-irons-spellbooks-compat.md) |
+| Mana-Touched | `apothic_compats:armor/attribute/mana` | [Apothic Compats](../entries/apothic-compats.md) |
+| Mana-Touched | `apothic_compats:armor/attribute/ancient/mana` | [Apothic Compats](../entries/apothic-compats.md) |
+| Mana-Touched | `apothic_compats:curios/attribute/ancient/mana` | [Apothic Compats](../entries/apothic-compats.md) |
+| Mana-Touched | `apothic_compats:curios/attribute/mana` | [Apothic Compats](../entries/apothic-compats.md) |
+| Mantra of Sundering | `arcane_mag:jing_ting_jue` | [ArcaneMag](../entries/arcanemag.md) |
+| Marked (effect) | `ars_additions:marked` | [Ars Additions](../entries/ars-additions.md) |
+| Mark of a Coward | `fdbosses:coward` | [Qliphoth Awakening](../entries/qliphoth-awakening.md) |
+| Mark of a Knight | `fdbosses:knight` | [Qliphoth Awakening](../entries/qliphoth-awakening.md) |
+| Matter types (`matter`) | `replication:{earth,empty,ender,living,metallic,nether,organic,precious,quantum}` | [replication](../entries/replication.md) |
+| Max Entities | `apothic_spawners:max_nearby_entities` | [Apothic Spawners](../entries/apothic-spawners.md) |
+| Max Health Damage | `fallen_gems_affixes:max_health_damage` | [Fallen Gems & Affixes](../entries/fallen-gems-affixes.md) |
+| Max Spawn Delay | `apothic_spawners:max_delay` | [Apothic Spawners](../entries/apothic-spawners.md) |
+| Maze Rose | `aquamirae_nouveau:glyph_maze_rose` | [Aquamirae & Nouveau](../entries/aquamirae-nouveau.md) |
+| Mechanic | `create_spellbook:mechanic` | [Arcane Kinetics](../entries/arcane-kinetics.md) |
+| Mechanical Master | `create_spellbook:mechanical_master` | [Arcane Kinetics](../entries/arcane-kinetics.md) |
+| Mechanical Master (effect) | `create_spellbook:mechanical_master` | [Arcane Kinetics](../entries/arcane-kinetics.md) |
+| Mechanical (school) | `create_spellbook:mechanical` | [Arcane Kinetics](../entries/arcane-kinetics.md) |
+| Mechanic (effect) | `create_spellbook:mechanic` | [Arcane Kinetics](../entries/arcane-kinetics.md) |
+| MekaSuit modules | `mekanismgenerators:{geothermal_generator_unit,solar_recharging_unit}` | [mekanism-generators](../entries/mekanism-generators.md) |
+| Melodic / of Harmonic Resonance | `irons_apothic:elemental/school_sound/mana_cost` | [Apotheosis x Iron's Spellbooks Compat](../entries/apotheosis-x-irons-spellbooks-compat.md) |
 | Mining Speed | `irons_lib:mining_speed` | [Iron's Lib](../entries/irons-lib.md) |
+| Mining Speed | `apothic_attributes:mining_speed` | [Apothic Attributes](../entries/apothic-attributes.md) |
+| Minion Summon | `born_in_chaos_v1:minion_summon` | [born-in-chaos](../entries/born-in-chaos.md) |
+| Minotaur Horn | `kaelos_gems:kaelos/minotaur_horn_{rare,normal,common}_{common,rare,epic}` | [Kaelo's Gems — Apotheosis Addon](../entries/kaelos-gems-apotheosis-addon.md) |
+| Minotaur Lunge | `twilight_spellbooks:minotaur_lunge` | [Spellbooks Of Twilight: Iron's Spells x The Twilight Forest Addon](../entries/spellbooks-of-twilight-irons-spells-x-the-twilight.md) |
+| Min Spawn Delay | `apothic_spawners:min_delay` | [Apothic Spawners](../entries/apothic-spawners.md) |
+| Mirrored / of Balanced Flow | `irons_apothic:elemental/school_symmetry/mana_cost` | [Apotheosis x Iron's Spellbooks Compat](../entries/apotheosis-x-irons-spellbooks-compat.md) |
+| Misfortune Blade | `celestial_enchantments:misfortune_blade` | [Celestial Enchantments](../entries/celestial-enchantments.md) |
+| Missile projectile | `not_enough_glyphs:missile` | [Not Enough Glyphs](../entries/not-enough-glyphs.md) |
+| Missile Salvo | `cataclysm_nouveau:glyph_missile_salvo` | [Cataclysm & Nouveau](../entries/cataclysm-nouveau.md) |
+| Mist | `ars_elemental:mist` | [Ars Elemental](../entries/ars-elemental.md) |
+| Mist Cloud | `ars_elemental:mist_cloud` | [Ars Elemental](../entries/ars-elemental.md) |
+| Misty Step | `simplymore:mistified` | [Simply More](../entries/simply-more.md) |
+| Mob effect | `dungeonnowloading:vertex_transmission` | [Dungeon Now Loading Tricky Trials Port](../entries/dungeon-now-loading-1-21-1-port.md) |
+| Mob effect | `eclipticseasons:heat_stroke` | [Ecliptic Seasons](../entries/ecliptic-seasons.md) |
+| Mob effect | `forbidden_arcanus:spectral_vision` | [Forbidden and Arcanus](../entries/forbidden-arcanus.md) |
+| Mob effect | `marvel:icing` | [Marvel Superheroes](../entries/marvel-superheroes.md) |
+| Mob effects | `irons_spellbooks:{abyssal_shroud,airborne,angel_wings,antigravity,ascension,blight,burning_dash,charged,chilled,echoing_strikes,evasion,fall_damage_immunity,fortify,frostbite,gluttony,guided,hastened,heartstop,immolate,instant_mana,oakskin,planar_sight,polar_bear_timer,raise_dead_timer,rend,sacrificial_mark,slowed,soul_burn,spider_aspect,summon_horse_timer,summon_swords_timer,thunderstorm,true_invisibility,vex_timer,vigor,volt_strike}` | [Iron's Spells 'n Spellbooks](../entries/irons-spells-n-spellbooks.md) |
+| Mob effects | `er_animations:{bleed_wound,burn,cursed,death_wound,destined_death,vulnerable}` | [Epic Fight:BK's Armaments](../entries/epic-fight-bks-armaments.md) |
+| Mob effects | `anthology:{contracted,dilated,inverted}` | [Anthology: Time & Space API](../entries/anthology.md) |
+| Mob effects | `superbwarfare:{burn,phosphorus_fire,shock,strike_protection,trauma}` | [[SBW] Superb Warfare](../entries/superb-warfare.md) |
+| Mob effects | `resonant_arcana:{arcane_edge,battle_tempo,cadence,covenant_grace,deafened,dragon_wings,encore_rest,fortune_talisman,glacial_guard,hammer_song,hunt_mark,hunting_song,petrified,phantom_formation,primal_instinct,royal_encore,seraph_flight,seraph_grace,stellar_attunement,thunderbrand,void_empowerment,warcry}` | [Resonant Arcana - Iron's Spells & Spellbooks Addon](../entries/resonant-arcana.md) |
+| Mob effects | `eclipse_arcana:{asleep,bloodlust,brittle,crystallized,daydream,desynced,diamond_skin,dream_shrunk,drowsy,eclipsed,encased,ethereal,excited,feral,focused,heavy,house_cut,hysteria,ionized,kindred,lucid,lucky_streak,maglev,meltdown,misdealt,moonlit,moonstruck,quickened,refracting,restless_dead,severed,silvered,soaked,spirit,split,stacked_deck,terrified,time_frozen,time_slowed,veiled,void_magnet,water_walking}` | [Eclipse Arcana - Iron's Spells Addon](../entries/eclipse-arcana-irons-spells-addon.md) |
+| Mob effects | `integrated_superheroes:{jammed,soul_severed}` | [Integrated Superheroes](../entries/integrated-superheroes.md) |
+| Mob effects | `simplyswords:{astral_shift,battle_fatigue,bleed,blood_plague,bloodwake_frenzy,corrupted_wound,echo,elemental_vortex,fatal_flicker,ferocity,fire_vortex,flameseed,freeze,frenzy,frost_vortex,gloam_exposure,gloam_grasp,immolation,implicit_haste,ion_paralysis,magislam,magistorm,onslaught,pain,resilience,ribboncleave,ribbonwrath,shadow_dance,smouldering,soul_tether,spore_swarm,storm,sundered_armor,void_assault,voidcloak,ward,wax_encased,wildfire}` | [Simply Swords [Fabric & Forge]](../entries/simply-swords.md) |
+| Mob effects | `epicfight:{instability,stun_immunity}` | [Epic Fight](../entries/epic-fight-mod.md) |
+| Mob effects | `neovitae:{anima_severance,blessed_sacrifice,bounce,firefuse,flight,gravity,grounded,hard_cloak,heavy_heart,obsidian_cloak,passivity,plantleech,sacrificiallamb,soft_fall,soulfray,soulsnare,spectral_sight,suspended}` | [Neo Vitae](../entries/neovitae.md) |
+| Mob effects | `infinity_gauntlet:{infinity_stone_decay,mind_infection,power_coating,power_infection,reality_infection,soul_infection,space_infection,time_infection,time_stop}` | [Infinity Gauntlet Core](../entries/infinity-gauntlet-core.md) |
+| Mob effects | `hazennstuff:{archer_set_bonus,awakening,chaos_state,dead_king_soul_state,dryads_blessing,electrocuted,fireblossom_ruler,fireblossom_warrior,flame_kissed,gluttonous_hunger,harmonized,ichor,infested,mage_set_bonus,mana_sickness,moonkissed,revive_cooldown,spores,summoner_set_bonus,swordmaster_set_bonus,tyrants_grace,tyros_soul_state}` | [Hazen 'N Stuff](../entries/hazen-n-stuff.md) |
+| Mob effects | `farmersdelight:{comfort,nourishment}` | [Farmer's Delight](../entries/farmers-delight.md) |
+| Mob effects | `spectrum:{another_roll,ascension,calming,deadly_poison,density,divinity,effect_prolonging,eternal_slumber,fatal_slumber,frenzy,immunity,lava_gliding,life_drain,lightweight,magic_annulation,nourishing,projectile_rebound,scarred,somnolence,stiffness,swiftness,toughness,vulnerability}` | [Spectrum](../entries/spectrum.md) |
+| Mob effects | `marvellegacy:{bleed_effect,webbed_effect}` | [Marvel Legacy](../entries/marvel-legacy.md) |
+| Mob effects | `ars_nouveau:{blasting,bounce,flight,freezing,glide,gravity,hex,immolate,looting,magic_find,mana_regen,recovery,scrying,shielding,shocked,snared,soaked,spell_damage,summoning_sickness}` | [Ars Nouveau](../entries/ars-nouveau.md) |
+| Modifiers (1) | `modulargolems:{add_slot,add_slot_diamond,add_slot_netherite,ancient_remnant_charge,ancient_remnant_desert_stele,ancient_remnant_leap,ancient_remnant_reformation,ancient_remnant_sandstorm,ancient_remnant_stomp,armor_penetration,armor_up,bell,big_rig_charge,carminite,cauldron,choco_body,coating,damage_cap,damage_up,dynamic_reduction}` | [modulargolems](../entries/modulargolems.md) |
+| Modifiers (2) | `modulargolems:{emerald,emergency_escape,ender_guardian_hug,ender_guardian_rocket_punch,ender_guardian_teleport_slam,ender_guardian_void_rune,ender_sight,explosion_resistant,fiery,fire_dragon_breath,fire_dragon_charge,fire_dragonsteel_attack,fire_immune,float,guardian_rescue,harbinger_charge,harbinger_death_beam,harbinger_force_field,harbinger_howitzer,harbinger_missile}` | [modulargolems](../entries/modulargolems.md) |
+| Modifiers (3) | `modulargolems:{harbinger_wither_missile,ice_dragon_breath,ice_dragon_charge,ice_dragonsteel_armor,ice_dragonsteel_attack,ignis_attack,ignis_charge,ignis_counter,ignis_fireball,ignis_jump,immunity,leviathan_blast_portal,lightning_dragon_breath,lightning_dragon_charge,lightning_dragonsteel_attack,magic_immune,magic_resistant,maledictus_arrow,maledictus_attack,maledictus_charge}` | [modulargolems](../entries/modulargolems.md) |
+| Modifiers (4) | `modulargolems:{maledictus_earthquake,maledictus_halberd_fan,mechanical_engine,mechanical_force,mechanical_mobility,naga,netherite_monstrosity_earthquake,pickup,pickup_mending,pickup_no_destroy,player_immune,projectile_reject,push,recycle,regeneration_up,ridding_speed_up,scylla_anchor_slam,scylla_lightning,scylla_lightning_storm,scylla_line_lightning}` | [modulargolems](../entries/modulargolems.md) |
+| Modifiers (5) | `modulargolems:{scylla_spin_charge,scylla_water_bolt,scylla_wave,size_up,slow,sonic_boom,speed_up,swim,talented,tf_damage,tf_healing,thorn,thunder_immune,toughness_up,weak,wither,wroughtnaut}` | [modulargolems](../entries/modulargolems.md) |
+| Modules | `mekanism:{attack_amplification_unit,blasting_unit,charge_distribution_unit,color_modulation_unit,dosimeter_unit,electrolytic_breathing_unit,elytra_unit,energy_unit,excavation_escalation_unit,farming_unit,fortune_unit,frost_walker_unit,geiger_unit,gravitational_modulating_unit,gyroscopic_stabilization_unit,hydraulic_propulsion_unit,hydrostatic_repulsor_unit,inhalation_purification_unit,jetpack_unit,laser_dissipation_unit,locomotive_boosting_unit,magnetic_attraction_unit,motorized_servo_unit,nutritional_injection_unit,radiation_shielding_unit,shearing_unit,silk_touch_unit,soul_surfer_unit,teleportation_unit,vein_mining_unit,vision_enhancement_unit}` | [mekanism](../entries/mekanism.md) |
+| Monstrous | `cataclysm_nouveau:glyph_monstrous` | [Cataclysm & Nouveau](../entries/cataclysm-nouveau.md) |
+| Monstrous Quake | `cataclysm_nouveau:glyph_earthquake` | [Cataclysm & Nouveau](../entries/cataclysm-nouveau.md) |
+| Moon Blessing | `celestial_enchantments:moon_blessing` | [Celestial Enchantments](../entries/celestial-enchantments.md) |
+| Moon Child | `kryzenth:moon_child` | [kryzenth](../entries/kryzenth.md) |
+| Moon Power | `celestial_enchantments:moon_power` | [Celestial Enchantments](../entries/celestial-enchantments.md) |
+| Moon's Curse | `mowziesmobs:moons_curse` | [Mowzie's Mobs](../entries/mowzies-mobs.md) |
+| Mortis Echo | `twilightmortisbows:mortis_echo` | [Epic Fight × Twilight Forest Compat](../entries/epic-fight-twilight-forest-compat.md) |
+| Mortis Innate | `p1nero_bow:mortis_innate` | [P1nero's Epic Bow](../entries/p1neros-epic-bow.md) |
+| Mortis Sarabande | `twilightmortisbows:blinding_flash` | [Epic Fight × Twilight Forest Compat](../entries/epic-fight-twilight-forest-compat.md) |
+| Mosquito Swarm | `twilight_spellbooks:mosquito_swarm` | [Spellbooks Of Twilight: Iron's Spells x The Twilight Forest Addon](../entries/spellbooks-of-twilight-irons-spells-x-the-twilight.md) |
 | Motors | `modern_industrialization:{motor,large_motor,advanced_motor,large_advanced_motor}` | [Modern Industrialization](../entries/modern-industrialization.md) |
 | Moving parts | `modern_industrialization:{piston,conveyor,robot_arm}` | [Modern Industrialization](../entries/modern-industrialization.md) |
+| Multi Trigger | `arcane_mag:multi_trigger` | [ArcaneMag](../entries/arcanemag.md) |
+| Murderous | `apothic_compats:gun/attribute/murderous` | [Apothic Compats](../entries/apothic-compats.md) |
+| Murderous | `apothic_compats:scythe/attribute/ancient/murderous` | [Apothic Compats](../entries/apothic-compats.md) |
+| Murderous | `apothic_compats:staff/melee/attribute/ancient/murderous` | [Apothic Compats](../entries/apothic-compats.md) |
+| Murderous | `apothic_compats:scythe/attribute/murderous` | [Apothic Compats](../entries/apothic-compats.md) |
+| Murderous | `apothic_compats:gun/attribute/ancient/murderous` | [Apothic Compats](../entries/apothic-compats.md) |
+| Murderous | `apothic_compats:curios/attribute/murderous` | [Apothic Compats](../entries/apothic-compats.md) |
+| Murderous | `apothic_compats:staff/melee/attribute/murderous` | [Apothic Compats](../entries/apothic-compats.md) |
+| Murderous | `apothic_compats:curios/attribute/ancient/murderous` | [Apothic Compats](../entries/apothic-compats.md) |
+| Mushin | `twilightmortisbows:mushin` | [Epic Fight × Twilight Forest Compat](../entries/epic-fight-twilight-forest-compat.md) |
+| Mycelial / of Fungal Growth | `irons_apothic:elemental/school_radiance/mycelial` | [Apotheosis x Iron's Spellbooks Compat](../entries/apotheosis-x-irons-spellbooks-compat.md) |
+| Myiasis | `born_in_chaos_v1:myiasis` | [born-in-chaos](../entries/born-in-chaos.md) |
+| Mystic | `apothic_compats:staff/melee/attribute/mystic` | [Apothic Compats](../entries/apothic-compats.md) |
+| Mystic | `apothic_compats:curios/attribute/mystic` | [Apothic Compats](../entries/apothic-compats.md) |
+| Mystic | `apothic_compats:curios/attribute/ancient/mystic` | [Apothic Compats](../entries/apothic-compats.md) |
+| Mystic | `apothic_compats:staff/melee/attribute/ancient/mystic` | [Apothic Compats](../entries/apothic-compats.md) |
+| Naga Scale | `kaelos_gems:kaelos/naga_scale_{rare,normal,common}_{common,rare,epic}` | [Kaelo's Gems — Apotheosis Addon](../entries/kaelos-gems-apotheosis-addon.md) |
+| Nature Imbued Bullet | `arcane_mag:nature_imbued_bullet` | [ArcaneMag](../entries/arcanemag.md) |
+| Necromancer's / of Unwilling Resurrection | `irons_apothic:elemental/school_blood/necromancers` | [Apotheosis x Iron's Spellbooks Compat](../entries/apotheosis-x-irons-spellbooks-compat.md) |
+| Nephrite / of Jade Strikes | `irons_apothic:melee/spell/nephrite_slash` | [Apotheosis x Iron's Spellbooks Compat](../entries/apotheosis-x-irons-spellbooks-compat.md) |
+| Nether Stage flag | `celestial_core:nether_stage` | [Celestial Core](../entries/celestial-core.md) |
+| Never-ending | `apothic_compats:gun/ancient/infinite` | [Apothic Compats](../entries/apothic-compats.md) |
+| Never-ending | `apothic_compats:gun/infinite` | [Apothic Compats](../entries/apothic-compats.md) |
+| Nitrogen Marked | `arcane_mag:liquid_nitrogen_marked` | [ArcaneMag](../entries/arcanemag.md) |
+| No AI | `apothic_spawners:no_ai` | [Apothic Spawners](../entries/apothic-spawners.md) |
+| Non Bolt Action/Attribute/Crit Chance | `apotheosis_modern_ragnarok:non_bolt_action/attribute/crit_chance` | [Apotheosis Modern Ragnarok: Zero](../entries/apotheosis-modern-ragnarok.md) |
+| Non Bolt Action/Attribute/Crit Damage | `apotheosis_modern_ragnarok:non_bolt_action/attribute/crit_damage` | [Apotheosis Modern Ragnarok: Zero](../entries/apotheosis-modern-ragnarok.md) |
+| Non Bolt Action/Attribute/Life Steal | `apotheosis_modern_ragnarok:non_bolt_action/attribute/life_steal` | [Apotheosis Modern Ragnarok: Zero](../entries/apotheosis-modern-ragnarok.md) |
+| Non Bolt Action/Mob Effect/Bleeding | `apotheosis_modern_ragnarok:non_bolt_action/mob_effect/bleeding` | [Apotheosis Modern Ragnarok: Zero](../entries/apotheosis-modern-ragnarok.md) |
+| Non Bolt Action/Mob Effect/Grievous | `apotheosis_modern_ragnarok:non_bolt_action/mob_effect/grievous` | [Apotheosis Modern Ragnarok: Zero](../entries/apotheosis-modern-ragnarok.md) |
+| Non Bolt Action/Mob Effect/Sundering | `apotheosis_modern_ragnarok:non_bolt_action/mob_effect/sundering` | [Apotheosis Modern Ragnarok: Zero](../entries/apotheosis-modern-ragnarok.md) |
+| Null | `null` | [Kaelo's Gems — Apotheosis Addon](../entries/kaelos-gems-apotheosis-addon.md) |
+| Nullifying | `apothic_compats:curios/attribute/ancient/nullifying` | [Apothic Compats](../entries/apothic-compats.md) |
+| Nullifying | `apothic_compats:gun/attribute/ancient/nullifying` | [Apothic Compats](../entries/apothic-compats.md) |
+| Nullifying | `apothic_compats:scythe/attribute/ancient/nullifying` | [Apothic Compats](../entries/apothic-compats.md) |
+| Nullifying | `apothic_compats:scythe/attribute/nullifying` | [Apothic Compats](../entries/apothic-compats.md) |
+| Nullifying | `apothic_compats:staff/attribute/nullifying` | [Apothic Compats](../entries/apothic-compats.md) |
+| Nullifying | `apothic_compats:dart_shooter/attribute/ancient/nullifying` | [Apothic Compats](../entries/apothic-compats.md) |
+| Nullifying | `apothic_compats:potato_cannon/attribute/nullifying` | [Apothic Compats](../entries/apothic-compats.md) |
+| Nullifying | `apothic_compats:dart_shooter/attribute/nullifying` | [Apothic Compats](../entries/apothic-compats.md) |
+| Nullifying | `apothic_compats:gun/attribute/nullifying` | [Apothic Compats](../entries/apothic-compats.md) |
+| Nullifying | `apothic_compats:potato_cannon/attribute/ancient/nullifying` | [Apothic Compats](../entries/apothic-compats.md) |
+| Nullifying | `apothic_compats:staff/attribute/ancient/nullifying` | [Apothic Compats](../entries/apothic-compats.md) |
+| Nullifying | `apothic_compats:curios/attribute/nullifying` | [Apothic Compats](../entries/apothic-compats.md) |
+| Nullstone | `kaelos_gems:kaelos/nullstone_{rare,normal,common}_{common,rare,epic}` | [Kaelo's Gems — Apotheosis Addon](../entries/kaelos-gems-apotheosis-addon.md) |
+| Numbness | `eternal_starlight:numbness` | [eternal-starlight](../entries/eternal-starlight.md) |
+| Oakskinned / of Natural Armor | `irons_apothic:magic_weapons/spell/oakskinned` | [Apotheosis x Iron's Spellbooks Compat](../entries/apotheosis-x-irons-spellbooks-compat.md) |
+| Oak-Skinned / of Oaken Skin | `irons_apothic:armor/spell/oakskinned` | [Apotheosis x Iron's Spellbooks Compat](../entries/apotheosis-x-irons-spellbooks-compat.md) |
+| Obliviating / of the ender Tome | `irons_apothic:magic_weapons/mob_effect/obliviating` | [Apotheosis x Iron's Spellbooks Compat](../entries/apotheosis-x-irons-spellbooks-compat.md) |
+| Oblivion | `eternal_starlight:oblivion` | [eternal-starlight](../entries/eternal-starlight.md) |
+| Obsession | `born_in_chaos_v1:obsession` | [born-in-chaos](../entries/born-in-chaos.md) |
+| Obsidian Breaker | `betternether:obsidian_breaker` | [betternether-neoforge](../entries/betternether-neoforge.md) |
+| Obsidian Burst | `bomd_nouveau:glyph_obsidian_burst` | [BOMD & Nouveau](../entries/bomd-nouveau.md) |
+| Obsidian Spikes | `bomd_nouveau:glyph_obsidian_spikes` | [BOMD & Nouveau](../entries/bomd-nouveau.md) |
+| Occult | `aces_spell_utils:ritual` | [Ace's Spell Utils](../entries/aces-spell-utils.md) |
+| Off Balance | `twilightmortisbows:off_balance` | [Epic Fight × Twilight Forest Compat](../entries/epic-fight-twilight-forest-compat.md) |
+| Omniscient | `apothic_compats:staff/melee/mob_effect/omniscient` | [Apothic Compats](../entries/apothic-compats.md) |
+| Omniscient | `apothic_compats:scythe/mob_effect/omniscient` | [Apothic Compats](../entries/apothic-compats.md) |
+| Omniscient | `apothic_compats:staff/melee/mob_effect/ancient/omniscient` | [Apothic Compats](../entries/apothic-compats.md) |
+| Omniscient | `apothic_compats:scythe/mob_effect/ancient/omniscient` | [Apothic Compats](../entries/apothic-compats.md) |
 | Op Amp and logic gates | `modern_industrialization:{op_amp,and_gate,or_gate,not_gate}` | [Modern Industrialization](../entries/modern-industrialization.md) |
+| Orbital Beam | `twilightmortisbows:orbit_charge_beam` | [Epic Fight × Twilight Forest Compat](../entries/epic-fight-twilight-forest-compat.md) |
+| Origin of Life | `celestial_enchantments:origin_of_life` | [Celestial Enchantments](../entries/celestial-enchantments.md) |
+| Overdrive | `arcane_mag:charge_overdrive` | [ArcaneMag](../entries/arcanemag.md) |
+| Overeating Curse | `celestial_enchantments:overeating_curse` | [Celestial Enchantments](../entries/celestial-enchantments.md) |
+| Overencumbered | `supplementaries:overencumbered` | [Supplementaries](../entries/supplementaries.md) |
+| Overflow | `arcane_mag:overflow` | [ArcaneMag](../entries/arcanemag.md) |
+| Overheal | `apothic_attributes:overheal` | [Apothic Attributes](../entries/apothic-attributes.md) |
+| Overheat | `eternal_starlight:overheat` | [eternal-starlight](../entries/eternal-starlight.md) |
+| Overly Heavy Weapon | `born_in_chaos_v1:overly_heavy_weapon` | [born-in-chaos](../entries/born-in-chaos.md) |
+| Oxygenated | `apothic_compats:curios/attribute/oxygenated` | [Apothic Compats](../entries/apothic-compats.md) |
+| Oxygenated | `apothic_compats:curios/attribute/ancient/oxygenated` | [Apothic Compats](../entries/apothic-compats.md) |
 | Packer templates | `modern_industrialization:packer_{block,double_ingot}_template` | [Modern Industrialization](../entries/modern-industrialization.md) |
+| Pact of Pluto | `patakos_bosses:pluto_pact` | [patakos-bosses](../entries/patakos-bosses.md) |
+| Paralyzing | `apothic_compats:melee/mob_effect/paralyzed` | [Apothic Compats](../entries/apothic-compats.md) |
+| Paralyzing | `apothic_compats:melee/mob_effect/ancient/paralyzed` | [Apothic Compats](../entries/apothic-compats.md) |
+| Parting Wish | `celestial_enchantments:parting_wish` | [Celestial Enchantments](../entries/celestial-enchantments.md) |
+| Passive Charging | `arcane_mag:charge_passive` | [ArcaneMag](../entries/arcanemag.md) |
+| Pastel upgrades | `spectrum:{always_active,always_inactive,inverted,lamp,light,rate,sensor,strong_filter,strong_speed,strong_stack,trigger,weak_filter,weak_speed,weak_stack}` | [Spectrum](../entries/spectrum.md) |
+| Pellet Burst | `arcane_mag:pellet_burst` | [ArcaneMag](../entries/arcanemag.md) |
+| Percieving | `fallen_gems_affixes:armor/mob_effect/perception` | [Fallen Gems & Affixes](../entries/fallen-gems-affixes.md) |
+| Perfect Blocking | `apotheosis_modern_ragnarok:perfect_block` | [Apotheosis Modern Ragnarok: Zero](../entries/apotheosis-modern-ragnarok.md) |
+| Petal Blade | `bomd_nouveau:glyph_petal_blade` | [BOMD & Nouveau](../entries/bomd-nouveau.md) |
+| Petrified | `mythsandlegends:petrified` | [myths-n-legends](../entries/myths-n-legends.md) |
+| Phantom | `companions:phantom` | [companions-mod](../entries/companions-mod.md) |
+| Phantom Aerial Volley | `cataclysm_nouveau:glyph_phantom_aerial_volley` | [Cataclysm & Nouveau](../entries/cataclysm-nouveau.md) |
+| Phantom Arrow | `cataclysm_nouveau:glyph_phantom_arrow` | [Cataclysm & Nouveau](../entries/cataclysm-nouveau.md) |
+| Phantom Blade | `twilight_arcana:phantom_blade` | [Twilight Arcana - Twilight Forest x Iron's Spells](../entries/twilight-arcana.md) |
+| Phantom Blades | `twilight_arcana:phantom_blades` | [Twilight Arcana - Twilight Forest x Iron's Spells](../entries/twilight-arcana.md) |
+| Phantom Chamber | `twilightmortisbows:phantom_chamber` | [Epic Fight × Twilight Forest Compat](../entries/epic-fight-twilight-forest-compat.md) |
+| Phantom Halberd | `cataclysm_nouveau:glyph_phantom_halberd` | [Cataclysm & Nouveau](../entries/cataclysm-nouveau.md) |
+| Phantom Rings | `cataclysm_nouveau:glyph_phantom_rings` | [Cataclysm & Nouveau](../entries/cataclysm-nouveau.md) |
+| Phantom Shields | `twilight_arcana:phantom_shields` | [Twilight Arcana - Twilight Forest x Iron's Spells](../entries/twilight-arcana.md) |
+| Phantom Spiral | `cataclysm_nouveau:glyph_phantom_spiral` | [Cataclysm & Nouveau](../entries/cataclysm-nouveau.md) |
+| Phasing / of Void Efficiency | `irons_apothic:elemental/school_ender/mana_cost` | [Apotheosis x Iron's Spellbooks Compat](../entries/apotheosis-x-irons-spellbooks-compat.md) |
+| Phoenix | `grandsigil:phoenix` | [Apex Arcana — Iron's Spells 'n Spellbooks Addon](../entries/apex-arcana-irons-spells-n-spellbooks-addon.md) |
+| Photo Dynamic | `celestial_enchantments:photo_dynamic` | [Celestial Enchantments](../entries/celestial-enchantments.md) |
+| Photosynthesis | `celestial_enchantments:photosynthesis` | [Celestial Enchantments](../entries/celestial-enchantments.md) |
+| Phylactery Shard | `kaelos_gems:kaelos/phylactery_shard_{rare,normal,common}_{common,rare,epic}` | [Kaelo's Gems — Apotheosis Addon](../entries/kaelos-gems-apotheosis-addon.md) |
+| Piercing | `apothic_compats:staff/attribute/piercing` | [Apothic Compats](../entries/apothic-compats.md) |
+| Piercing | `apothic_compats:gun/attribute/piercing` | [Apothic Compats](../entries/apothic-compats.md) |
+| Piercing | `apothic_compats:scythe/attribute/piercing` | [Apothic Compats](../entries/apothic-compats.md) |
+| Piercing | `apothic_compats:potato_cannon/attribute/ancient/piercing` | [Apothic Compats](../entries/apothic-compats.md) |
+| Piercing | `apothic_compats:gun/attribute/ancient/piercing` | [Apothic Compats](../entries/apothic-compats.md) |
+| Piercing | `apothic_compats:staff/attribute/ancient/piercing` | [Apothic Compats](../entries/apothic-compats.md) |
+| Piercing | `apothic_compats:potato_cannon/attribute/piercing` | [Apothic Compats](../entries/apothic-compats.md) |
+| Piercing | `apothic_compats:dart_shooter/attribute/ancient/piercing` | [Apothic Compats](../entries/apothic-compats.md) |
+| Piercing | `apothic_compats:scythe/attribute/ancient/piercing` | [Apothic Compats](../entries/apothic-compats.md) |
+| Piercing | `apothic_compats:dart_shooter/attribute/piercing` | [Apothic Compats](../entries/apothic-compats.md) |
+| Piercing | `apothic_compats:curios/attribute/piercing` | [Apothic Compats](../entries/apothic-compats.md) |
+| Piercing | `apothic_compats:curios/attribute/ancient/piercing` | [Apothic Compats](../entries/apothic-compats.md) |
+| Piercing Force | `twilightmortisbows:piercing_force` | [Epic Fight × Twilight Forest Compat](../entries/epic-fight-twilight-forest-compat.md) |
 | Pinnacle | `apotheosis:progression/pinnacle` | [Datapacks and forced resource packs](../pack/datapacks.md) |
+| Piston Launch | `create_spellbook:piston_launch` | [Arcane Kinetics](../entries/arcane-kinetics.md) |
+| Plaguebound | `twilightmortisbows:plaguebound` | [Epic Fight × Twilight Forest Compat](../entries/epic-fight-twilight-forest-compat.md) |
+| Poisoning | `eternal_starlight:poisoning` | [eternal-starlight](../entries/eternal-starlight.md) |
+| Poison Resistance | `mowziesmobs:poison_resist` | [Mowzie's Mobs](../entries/mowzies-mobs.md) |
+| Potato projectiles | `create:{apple,baked_potato,beetroot,blaze_cake,cake,carrot,chocolate_berry,chorus_fruit,enchanted_golden_apple,fallback,fish,glistering_melon,glow_berry,golden_apple,golden_carrot,honeyed_apple,melon_block,melon_slice,poison_potato,potato,pufferfish,pumpkin_block,pumpkin_pie,suspicious_stew,sweet_berry}` | [create](../entries/create.md) |
+| Potion Affinity | `celestial_enchantments:potion_affinity` | [Celestial Enchantments](../entries/celestial-enchantments.md) |
+| Powerless Curse | `celestial_enchantments:powerless_curse` | [Celestial Enchantments](../entries/celestial-enchantments.md) |
+| Power Saw | `create_spellbook:power_saw` | [Arcane Kinetics](../entries/arcane-kinetics.md) |
+| Precision | `eternal_starlight:precision` | [eternal-starlight](../entries/eternal-starlight.md) |
+| Predator's Desire | `born_in_chaos_v1:predators_desire` | [born-in-chaos](../entries/born-in-chaos.md) |
+| Press Barrage | `create_spellbook:press_barrage` | [Arcane Kinetics](../entries/arcane-kinetics.md) |
+| Priest's Glare | `cataclysm_nouveau:glyph_priest_glare` | [Cataclysm & Nouveau](../entries/cataclysm-nouveau.md) |
+| Profane / of Forbidden Rites | `irons_apothic:elemental/school_ritual/attribute` | [Apotheosis x Iron's Spellbooks Compat](../entries/apotheosis-x-irons-spellbooks-compat.md) |
+| Projectile Damage | `apothic_attributes:projectile_damage` | [Apothic Attributes](../entries/apothic-attributes.md) |
 | Projectile Damage | `irons_lib:projectile_damage` | [Iron's Lib](../entries/irons-lib.md) |
+| Projectile Speed | `fallen_gems_affixes:projectile_speed` | [Fallen Gems & Affixes](../entries/fallen-gems-affixes.md) |
+| Projecting / of Projection | `irons_apothic:shield/spell/projecting` | [Apotheosis x Iron's Spellbooks Compat](../entries/apotheosis-x-irons-spellbooks-compat.md) |
+| Projection Magic | `apotheosis_modern_ragnarok:projection_magic` | [Apotheosis Modern Ragnarok: Zero](../entries/apotheosis-modern-ragnarok.md) |
+| Prospector's Eye | `kaelos_gems:kaelos/prospector_{rare,normal,common}_{common,rare,epic}` | [Kaelo's Gems — Apotheosis Addon](../entries/kaelos-gems-apotheosis-addon.md) |
+| Prosperous | `apothic_compats:dart_shooter/enchantment/ancient/prosperous` | [Apothic Compats](../entries/apothic-compats.md) |
+| Prosperous | `apothic_compats:staff/ranged/enchantment/ancient/prosperous` | [Apothic Compats](../entries/apothic-compats.md) |
+| Prosperous | `apothic_compats:staff/ranged/enchantment/prosperous` | [Apothic Compats](../entries/apothic-compats.md) |
+| Prosperous | `apothic_compats:dart_shooter/enchantment/prosperous` | [Apothic Compats](../entries/apothic-compats.md) |
+| Protection Pierce | `apothic_attributes:prot_pierce` | [Apothic Attributes](../entries/apothic-attributes.md) |
+| Protection Shred | `apothic_attributes:prot_shred` | [Apothic Attributes](../entries/apothic-attributes.md) |
+| Protective / of Shielding | `irons_apothic:magic_weapons/mob_effect/protective` | [Apotheosis x Iron's Spellbooks Compat](../entries/apotheosis-x-irons-spellbooks-compat.md) |
+| Pulse Charge | `simplycataclysm:pulse_charge` | [Simply Swords: Cataclysm](../entries/simply-swords-cataclysm.md) |
+| Pulse Cooldown | `simplycataclysm:pulse_cooldown` | [Simply Swords: Cataclysm](../entries/simply-swords-cataclysm.md) |
 | Pumps | `modern_industrialization:{pump,large_pump,advanced_pump,large_advanced_pump}` | [Modern Industrialization](../entries/modern-industrialization.md) |
+| Pure Body | `celestial_enchantments:pure_body` | [Celestial Enchantments](../entries/celestial-enchantments.md) |
+| Pyre Sigil | `kaelos_gems:kaelos/pyre_sigil_{rare,normal,common}_{common,rare,epic}` | [Kaelo's Gems — Apotheosis Addon](../entries/kaelos-gems-apotheosis-addon.md) |
+| Pyromancer's / of Insanity | `irons_apothic:elemental/school_fire/pyromancers` | [Apotheosis x Iron's Spellbooks Compat](../entries/apotheosis-x-irons-spellbooks-compat.md) |
 | Qubit | `modern_industrialization:qubit` | [Modern Industrialization](../entries/modern-industrialization.md) |
+| Quenched Blade | `celestial_enchantments:quenched_blade` | [Celestial Enchantments](../entries/celestial-enchantments.md) |
+| Quickdraw | `twilightmortisbows:quickdraw` | [Epic Fight × Twilight Forest Compat](../entries/epic-fight-twilight-forest-compat.md) |
+| Quick Step Puncture | `celestial_enchantments:quick_step_puncture` | [Celestial Enchantments](../entries/celestial-enchantments.md) |
+| Rabbit Agility | `born_in_chaos_v1:rabbit_agility` | [born-in-chaos](../entries/born-in-chaos.md) |
+| Rabbit Assimilation | `celestial_enchantments:rabbit_assimilation` | [Celestial Enchantments](../entries/celestial-enchantments.md) |
 | Radiance school | `hazentouvelib:radiance` | [HazentouveLib](../entries/hazentouvelib.md) |
+| Radiation Poisoning | `create_new_age:radiation_poisoning` | [create-new-age](../entries/create-new-age.md) |
+| Rage | `sauce:rage` | [Ars Elemancy](../entries/ars-elemancy.md) |
+| Rain and Dew Grace | `celestial_enchantments:rain_and_dew_grace` | [Celestial Enchantments](../entries/celestial-enchantments.md) |
+| Raise Hell | `apothic_compats:gun/spell/ancient/raise_hell` | [Apothic Compats](../entries/apothic-compats.md) |
+| Raise Hell | `apothic_compats:gun/spell/raise_hell` | [Apothic Compats](../entries/apothic-compats.md) |
+| Rampage | `born_in_chaos_v1:rampant_rampage` | [born-in-chaos](../entries/born-in-chaos.md) |
+| Rampage | `born_in_chaos_v1:strong_rampage` | [born-in-chaos](../entries/born-in-chaos.md) |
+| Rampage | `born_in_chaos_v1:light_rampage` | [born-in-chaos](../entries/born-in-chaos.md) |
+| Rampage | `born_in_chaos_v1:medium_rampage` | [born-in-chaos](../entries/born-in-chaos.md) |
+| Rampage | `born_in_chaos_v1:furious_rampage` | [born-in-chaos](../entries/born-in-chaos.md) |
+| Rapid Fire | `twilightmortisbows:rapid_fire` | [Epic Fight × Twilight Forest Compat](../entries/epic-fight-twilight-forest-compat.md) |
+| Rapid Fire/Attribute/Cold Damage | `apotheosis_modern_ragnarok:rapid_fire/attribute/cold_damage` | [Apotheosis Modern Ragnarok: Zero](../entries/apotheosis-modern-ragnarok.md) |
+| Rapid Fire/Attribute/Fire Damage | `apotheosis_modern_ragnarok:rapid_fire/attribute/fire_damage` | [Apotheosis Modern Ragnarok: Zero](../entries/apotheosis-modern-ragnarok.md) |
+| Ravenous | `simplymore:ravenous` | [Simply More](../entries/simply-more.md) |
+| Reactive Block | `celestial_enchantments:reactive_block` | [Celestial Enchantments](../entries/celestial-enchantments.md) |
+| Reaping | `apothic_compats:armor/attribute/ancient/scythe_proficiency` | [Apothic Compats](../entries/apothic-compats.md) |
+| Reaping | `apothic_compats:curios/attribute/scythe_proficiency` | [Apothic Compats](../entries/apothic-compats.md) |
+| Reaping | `apothic_compats:armor/attribute/scythe_proficiency` | [Apothic Compats](../entries/apothic-compats.md) |
+| Reaping | `apothic_compats:curios/attribute/ancient/scythe_proficiency` | [Apothic Compats](../entries/apothic-compats.md) |
+| Reckoning | `grandsigil:reckoning` | [Apex Arcana — Iron's Spells 'n Spellbooks Addon](../entries/apex-arcana-irons-spells-n-spellbooks-addon.md) |
+| Reclaimed | `apothic_compats:potato_cannon/enchantment/ancient/reclaimed` | [Apothic Compats](../entries/apothic-compats.md) |
+| Reclaimed | `apothic_compats:potato_cannon/enchantment/reclaimed` | [Apothic Compats](../entries/apothic-compats.md) |
+| Recoil | `netherexp:recoil` | [jadens-nether-expansion](../entries/jadens-nether-expansion.md) |
+| Recoiled | `apothic_compats:gun/attribute/ancient/recoiled` | [Apothic Compats](../entries/apothic-compats.md) |
+| Recoiled | `apothic_compats:gun/attribute/recoiled` | [Apothic Compats](../entries/apothic-compats.md) |
+| Red Fever | `subterrous:red_fever` | [subterrous](../entries/subterrous.md) |
+| Redstone Control | `apothic_spawners:redstone_control` | [Apothic Spawners](../entries/apothic-spawners.md) |
+| Reflector | `reflector` | [Kaelo's Gems — Apotheosis Addon](../entries/kaelos-gems-apotheosis-addon.md) |
+| Regenerative | `apothic_compats:curios/attribute/regenerative` | [Apothic Compats](../entries/apothic-compats.md) |
+| Regenerative | `apothic_compats:curios/attribute/ancient/regenerative` | [Apothic Compats](../entries/apothic-compats.md) |
+| Reinforced Blade | `celestial_core:reinforced_blade` | [Celestial Core](../entries/celestial-core.md) |
+| Reinforced Guard | `twilightmortisbows:reinforced_guard` | [Epic Fight × Twilight Forest Compat](../entries/epic-fight-twilight-forest-compat.md) |
+| Rejuvenating / of Healing Surge | `irons_apothic:magic_weapons/spell/rejuvenating` | [Apotheosis x Iron's Spellbooks Compat](../entries/apotheosis-x-irons-spellbooks-compat.md) |
+| Relentless Combo | `twilightmortisbows:relentless_combo` | [Epic Fight × Twilight Forest Compat](../entries/epic-fight-twilight-forest-compat.md) |
+| Reload Speed | `fallen_gems_affixes:reload_speed` | [Fallen Gems & Affixes](../entries/fallen-gems-affixes.md) |
+| Remnant Charge | `cataclysm_nouveau:glyph_remnant_charge` | [Cataclysm & Nouveau](../entries/cataclysm-nouveau.md) |
+| Remnant Shockwave | `cataclysm_nouveau:glyph_remnant_stomp` | [Cataclysm & Nouveau](../entries/cataclysm-nouveau.md) |
+| Remnant's Hourglass | `kaelos_gems:kaelos/remnant_hourglass_{rare,normal,common}_{common,rare,epic}` | [Kaelo's Gems — Apotheosis Addon](../entries/kaelos-gems-apotheosis-addon.md) |
+| Remnant Tail Sweep | `cataclysm_nouveau:glyph_remnant_tail_sweep` | [Cataclysm & Nouveau](../entries/cataclysm-nouveau.md) |
+| Remnant Triple Quake | `cataclysm_nouveau:glyph_remnant_triple_quake` | [Cataclysm & Nouveau](../entries/cataclysm-nouveau.md) |
+| Renewal | `twilightforest:renewal` | [the-twilight-forest](../entries/the-twilight-forest.md) |
+| Repelled | `ars_elemental:repel` | [Ars Elemental](../entries/ars-elemental.md) |
+| Repelling / of Air Bursts | `irons_apothic:shield/spell/airblast` | [Apotheosis x Iron's Spellbooks Compat](../entries/apotheosis-x-irons-spellbooks-compat.md) |
+| Repulsion | `ars_elemental:ritual_repulsion` | [Ars Elemental](../entries/ars-elemental.md) |
+| Research (1) | `theoreticalsciences:{abiogenesis,abstract_algebra,accelerator_physics,accretion_physics,acids_and_bases,acoustic_resonance,action_potential,adaptive_immunity,ads_cft,aerodynamics,affinity_maturation,alcubierre_metric,algorithms,alkahest,analog_gravity,ancient_dna,annihilation_power,anomalous_leakage,anomalous_phenomena,anomaly_resolution,anomaly_scaling,antiatom_chemistry,antibodies,antimatter,antimatter_propulsion,archaeometallurgy,aromatic_substitution,aromaticity,artificial_intelligence,assembly_lines,asteroid_taxonomy,asymmetric_synthesis,asymptotic_safety,autocatalysis,axiom_theory,baryon_asymmetry,bayesian_inference,beyond_the_omega,bifurcations,big_bang_cosmology}` | [theoretical-sciences](../entries/theoretical-sciences.md) |
+| Research (10) | `theoreticalsciences:{regeneration,regression,reheating,reliability_engineering,remote_sensing,research_synthesis,resonant_circuits,respiration,reticular_chemistry,rocket_equation,rocketry,rotating_habitats,sample_return,satellite_orbits,search_for_others,seismology,self_replication,semiclassical_gravity,semiconductor_doping,set_theory,shortest_paths,simulation_hypothesis,singularity_physics,slime_moulds,soil_science,solar_magnetism,solubility,space_elevator,space_radiation,space_solar_power,space_weather,special_relativity,spectroscopy,stability,standard_model,state_estimation,statistical_mechanics,statistics,steady_state,stellar_astrophysics}` | [theoretical-sciences](../entries/theoretical-sciences.md) |
+| Research (11) | `theoreticalsciences:{stellar_engineering,stellar_engines,stellar_evolution,stellar_transcendence,stem_cells,stereochemistry,sterile_technique,stochastic_kinetics,stochastic_processes,string_theory,structural_mechanics,subsurface_ocean,sulfur_recovery,superacid_chemistry,superconducting_logic,superconductivity,superconductivity_theory,superintelligence,supersymmetry,supramolecular_chemistry,symbiosis_parasitism,synaptic_plasticity,syngas_chemistry,synthetic_biology,tachyonics,targeted_therapy,telescope_optics,temporal_mechanics,the_rekindling,the_sundering,theory_of_everything,thermochemical_cycles,thermodynamics_of_information,tidal_heating,tidal_physics,titan,titan_lakes,tolerance,topological_defects,topology}` | [theoretical-sciences](../entries/theoretical-sciences.md) |
+| Research (12) | `theoreticalsciences:{topology_optimisation,transcription,transfer_orbits,transfinite_hierarchy,transfinite_mathematics,translation,transuranic_synthesis,traversable_wormholes,tree_of_life,tribology,turing_patterns,unruh_effect,vacuum_decay,vacuum_energy_storage,vacuum_stability,viruses,volcanology,white_holes,xenobiology}` | [theoretical-sciences](../entries/theoretical-sciences.md) |
+| Research (2) | `theoreticalsciences:{big_crunch,big_rip,binary_mergers,biomineralisation,black_hole_era,black_hole_interior,black_hole_thermodynamics,brane_cosmology,brownian_motion,buffer_chemistry,calculus,calorimetry,cardinality,cartography,casimir_effect,category_theory,causal_set_theory,causality_violation,cellular_automata,ceramics,chaos_theory,chelation,chemical_bonding,chemical_equilibrium,chromatography,chronobiology,chronodynamics,circulation,climatology,clonal_evolution,combinatorics,comets,compact_stars,compactification,complex_analysis,complexity_theory,component_tiers,composite_materials,compressible_flow,computability}` | [theoretical-sciences](../entries/theoretical-sciences.md) |
+| Research (3) | `theoreticalsciences:{conceptual_singularities,conformal_cyclic_cosmology,conquered_alpha_omega,conservation_science,constructions,contact_process,containment_protocols,control_engineering,control_theory,cooperativity,coordinates,coordination_chemistry,corrosion_science,cosmic_eschatology,cosmic_inflation,cosmic_microwave_background,cosmic_web,cosmogenesis,cpt_symmetry,creep_and_superalloys,cryogenic_survival,cryogenics,cryptography,crystal_growth_physics,crystal_indexing,crystallography,curved_geometry,cyclotron_physics,dark_energy,dark_sector,de_extinction,decay_chains,deep_drilling,dendrochronology,directed_evolution,distributions,dyson_sphere,dyson_swarm,ecology,eigenvalues}` | [theoretical-sciences](../entries/theoretical-sciences.md) |
+| Research (4) | `theoreticalsciences:{electric_propulsion,electrochemistry,electrodynamics,electromagnetic_induction,electroplating,entangled_logistics,entanglement_links,enzyme_inhibition,enzyme_kinetics,epidemic_dynamics,equivalence_principle,er_epr,ergodic_theory,error_correction,euclidean_geometry,euler_characteristic,euler_formula,euler_number,eulers_identity,evolutionary_games,excitable_membranes,exoplanetology,exotic_chemistry,extreme_value_theory,extremophiles,fast_transients,feedback,femtoengineering,fermentation,ferromagnetism,fibre_optics,field_engineering,fixed_points,fluid_catalytic_cracking,fluid_dynamics,food_science,formal_logic,fourier_series,fractional_distillation,fracture_mechanics}` | [theoretical-sciences](../entries/theoretical-sciences.md) |
+| Research (5) | `theoreticalsciences:{frame_dragging,friedmann_cosmology,fusion_ignition,galactic_dynamics,galvanic_cells,game_theory,gamma_ray_bursts,gene_circuits,general_intelligence,general_relativity,genetic_drift,genomics,geodesics,geodesy,geometric_optics,geometric_topology,geomorphology,glaciology,grand_unification,graph_theory,gravitational_lensing,gravitational_redshift,gravitational_time_dilation,gravitational_waves,ground_penetrating_radar,group_theory,habitability,hawking_radiation,heat_death,heavy_oil_upgrading,heterogeneous_catalysis,holographic_principle,horizon_simulation,hydrology,hydroprocessing,hyperdimensional_geometry,hyperdimensional_reality,immune_evasion,immune_memory,immunisation}` | [theoretical-sciences](../entries/theoretical-sciences.md) |
+| Research (6) | `theoreticalsciences:{incompleteness,information_channels,information_paradox,information_theory,infrared_spectroscopy,innate_immunity,inner_space,integers_rationals,integrated_information,interstellar_medium,invasion_fronts,island_biogeography,island_of_stability,isochron_dating,isotope_provenance,isotope_separation,kilonovae,knot_theory,laser_physics,leptogenesis,lie_groups,limits_of_computation,linear_algebra,linguistics,loop_quantum_gravity,luminescence_dating,lysogeny,m_theory,magnetars,magnetic_confinement,magnetic_monopoles,magnetic_storage,magnetohydrodynamics,magnetospheres,magnetostatics,manifolds_curvature,mantle_geodynamics,markov_chains,mass_manipulation,mass_spectrometry}` | [theoretical-sciences](../entries/theoretical-sciences.md) |
+| Research (7) | `theoreticalsciences:{matrioshka_brain,measure_problem,medical_imaging,membrane_potential,membranes,metabolism,metamaterials,metamorphism,meteoritics,meteorology,microbiology,microgravity_processing,mirror_life,mirror_metallurgy,modular_arithmetic,molecular_biology,molecular_machines,monte_carlo_methods,morphogenesis,multiverse,mycology,nanochemistry,nanotechnology,nash_equilibrium,nebular_chemistry,nebular_gases,networks,neurobiology,neutrino_physics,neutron_interferometry,nmr_spectroscopy,nuclear_astrophysics,nuclear_binding_energy,nuclear_fission,nuclear_isomers,nuclear_thermal_propulsion,nucleosynthesis,number_systems,number_theory,numerical_methods}` | [theoretical-sciences](../entries/theoretical-sciences.md) |
+| Research (8) | `theoreticalsciences:{observational_astronomy,ocean_waves,oceanography,omnilex,oncogenesis,optimisation,orbital_debris,orbital_mechanics,organic_synthesis,oscillating_reactions,osmosis,ostwald_process,oxygen_transport,page_curve,panspermia,paradox_engineering,particle_physics,pathological_objects,penrose_process,permutations,petrochemistry,petroleum_geology,pharmacokinetics,pharmacology,phase_diagrams,photochemistry,photogrammetry,photosynthesis,physiology,pi_constant,planet_formation,planetary_geology,plant_breeding,plant_hormones,plant_physiology,plasma_diagnostics,plasma_metallurgy,plate_tectonics,platonic_realm,pleroma}` | [theoretical-sciences](../entries/theoretical-sciences.md) |
+| Research (9) | `theoreticalsciences:{poincare_recurrence,polymer_chemistry,polymer_physics,population_genetics,precision_lithography,predator_prey,primes,primordial_nucleosynthesis,probability_theory,probiotics,projective_geometry,proof_by_induction,protein_folding,proton_decay,psionics,psychophysics,quantum_biology,quantum_chemistry,quantum_computing,quantum_cosmology,quantum_entanglement,quantum_field_theory,quantum_foam,quantum_foundations,quantum_gravity,quantum_hall_effect,quantum_zeno_effect,quasicrystals,radiation_pressure,radio_astronomy,radioactivity,radiochemistry,radiometric_dating,ramscoops,rates_as_equations,reaction_diffusion,reaction_kinetics,real_analysis,reality_breach,refrigeration_cycles}` | [theoretical-sciences](../entries/theoretical-sciences.md) |
+| Resilience of the Depths | `aquamirae_nouveau:glyph_resilience_of_the_depths` | [Aquamirae & Nouveau](../entries/aquamirae-nouveau.md) |
 | Resilient | `armageddon_mod:resilient` | [Armageddon](../entries/armageddon.md) |
 | Resistor, Capacitor, Inductor | `modern_industrialization:{resistor,capacitor,inductor}` | [Modern Industrialization](../entries/modern-industrialization.md) |
 | Resonance | `armageddon_mod:resonance` | [Armageddon](../entries/armageddon.md) |
+| Resonance | `betterend:resonance` | [betterend-neoforge](../entries/betterend-neoforge.md) |
+| Resonant / of Deafening Notes | `irons_apothic:ranged/spell/clamor_note` | [Apotheosis x Iron's Spellbooks Compat](../entries/apotheosis-x-irons-spellbooks-compat.md) |
+| Respiration | `additional_attributes:respiration` | [Additional Attributes](../entries/additional-attributes.md) |
+| Restorative / of Arcane Flow | `irons_apothic:magic_weapons/attribute/restorative` | [Apotheosis x Iron's Spellbooks Compat](../entries/apotheosis-x-irons-spellbooks-compat.md) |
+| Revenge | `celestial_enchantments:revenge` | [Celestial Enchantments](../entries/celestial-enchantments.md) |
+| Reverberation | `deeperdarker:reverberation` | [deeperdarker](../entries/deeperdarker.md) |
+| Revitalizing | `fallen_gems_affixes:staffs/mob_effect/revitalizing` | [Fallen Gems & Affixes](../entries/fallen-gems-affixes.md) |
+| Rimeheart | `kaelos_gems:kaelos/rimeheart_{rare,normal,common}_{common,rare,epic}` | [Kaelo's Gems — Apotheosis Addon](../entries/kaelos-gems-apotheosis-addon.md) |
+| Rime Sigil | `kaelos_gems:kaelos/rime_sigil_{rare,normal,common}_{common,rare,epic}` | [Kaelo's Gems — Apotheosis Addon](../entries/kaelos-gems-apotheosis-addon.md) |
+| Riptide Warhead | `apotheosis_modern_ragnarok:riptide_warhead` | [Apotheosis Modern Ragnarok: Zero](../entries/apotheosis-modern-ragnarok.md) |
+| Ritualist's / of Dark Sacrifices | `irons_apothic:elemental/school_ritual/ritualist` | [Apotheosis x Iron's Spellbooks Compat](../entries/apotheosis-x-irons-spellbooks-compat.md) |
+| Rituals | `neovitae:{armour_evolve,butchering,celerity,condor,containment,crystallum_fractura,deus_armour_evolve,deus_celerity,deus_crystallum_fractura,deus_enchanted_vitae,deus_felling,deus_green_grove,deus_magnetism,deus_meteor,deus_placer,deus_torment_nexus,deus_well_of_suffering,downgrade,enchanted_vitae,expulsion,feathered_knife,felling,forsaken_soul,full_stomach,green_grove,grounding,harvest,hellforging,lava,magnetism,meteor,penance,phantom_bridge,placer,pump,regeneration,shepherd,simple_dungeon,speed,sphere,standard_dungeon,suppression,torment_nexus,upgrade_remove,water,well_of_suffering,yawning_void,zephyr}` | [Neo Vitae](../entries/neovitae.md) |
+| Rooted | `apothic_compats:gun/spell/ancient/root` | [Apothic Compats](../entries/apothic-compats.md) |
+| Rooted | `apothic_compats:gun/spell/root` | [Apothic Compats](../entries/apothic-compats.md) |
+| Rooted / of Natural Harmony | `irons_apothic:elemental/school_nature/mana_cost` | [Apotheosis x Iron's Spellbooks Compat](../entries/apotheosis-x-irons-spellbooks-compat.md) |
+| Rotten Curse | `celestial_core:rotten_curse` | [Celestial Core](../entries/celestial-core.md) |
+| Rotten Stink | `born_in_chaos_v1:rotten_smell` | [born-in-chaos](../entries/born-in-chaos.md) |
 | Rubber Sheet, Wood Pulp | `modern_industrialization:{rubber_sheet,wood_pulp}` | [Modern Industrialization](../entries/modern-industrialization.md) |
+| Rubys' Fire | `betternether:ruby_fire` | [betternether-neoforge](../entries/betternether-neoforge.md) |
+| Ruin Slam | `twilightmortisbows:pickaxe_ruin_slam` | [Epic Fight × Twilight Forest Compat](../entries/epic-fight-twilight-forest-compat.md) |
+| Runebreaking | `apothic_compats:scythe/attribute/runebreaking` | [Apothic Compats](../entries/apothic-compats.md) |
+| Runebreaking | `apothic_compats:curios/attribute/runebreaking` | [Apothic Compats](../entries/apothic-compats.md) |
+| Runebreaking | `apothic_compats:scythe/attribute/ancient/runebreaking` | [Apothic Compats](../entries/apothic-compats.md) |
+| Runebreaking | `apothic_compats:potato_cannon/attribute/ancient/runebreaking` | [Apothic Compats](../entries/apothic-compats.md) |
+| Runebreaking | `apothic_compats:staff/attribute/ancient/runebreaking` | [Apothic Compats](../entries/apothic-compats.md) |
+| Runebreaking | `apothic_compats:staff/attribute/runebreaking` | [Apothic Compats](../entries/apothic-compats.md) |
+| Runebreaking | `apothic_compats:dart_shooter/attribute/runebreaking` | [Apothic Compats](../entries/apothic-compats.md) |
+| Runebreaking | `apothic_compats:gun/attribute/ancient/runebreaking` | [Apothic Compats](../entries/apothic-compats.md) |
+| Runebreaking | `apothic_compats:potato_cannon/attribute/runebreaking` | [Apothic Compats](../entries/apothic-compats.md) |
+| Runebreaking | `apothic_compats:gun/attribute/runebreaking` | [Apothic Compats](../entries/apothic-compats.md) |
+| Runebreaking | `apothic_compats:dart_shooter/attribute/ancient/runebreaking` | [Apothic Compats](../entries/apothic-compats.md) |
+| Runebreaking | `apothic_compats:curios/attribute/ancient/runebreaking` | [Apothic Compats](../entries/apothic-compats.md) |
+| Runeward | `kaelos_gems:kaelos/runeward_{rare,normal,common}_{common,rare,epic}` | [Kaelo's Gems — Apotheosis Addon](../entries/kaelos-gems-apotheosis-addon.md) |
+| Rust | `ars_elemental:rust` | [Ars Elemental](../entries/ars-elemental.md) |
+| Sacred / of the Eternal Heavens | `irons_apothic:elemental/school_holy/attribute` | [Apotheosis x Iron's Spellbooks Compat](../entries/apotheosis-x-irons-spellbooks-compat.md) |
+| Sacrifice | `born_in_chaos_v1:sacrifice` | [born-in-chaos](../entries/born-in-chaos.md) |
+| Sanctified Butter | `farmers_spell:butter_projectile` | [Farmer's Spell 'n Spell Book](../entries/farmers-spell.md) |
+| Sanctified Coating | `farmers_spell:holy_spirit_oil` | [Farmer's Spell 'n Spell Book](../entries/farmers-spell.md) |
+| Sanctified / of Hallowed Edges | `irons_apothic:melee/spell/hallow_slash` | [Apotheosis x Iron's Spellbooks Compat](../entries/apotheosis-x-irons-spellbooks-compat.md) |
+| Sandstorm Ring | `cataclysm_nouveau:glyph_sandstorm_ring` | [Cataclysm & Nouveau](../entries/cataclysm-nouveau.md) |
+| Satanic | `fallen_gems_affixes:staffs/mob_effect/satanic` | [Fallen Gems & Affixes](../entries/fallen-gems-affixes.md) |
+| Scattering | `apothic_compats:gun/spell/ancient/volley` | [Apothic Compats](../entries/apothic-compats.md) |
+| Scattering | `apothic_compats:gun/spell/volley` | [Apothic Compats](../entries/apothic-compats.md) |
+| Scattering / of Scattering Shots | `irons_apothic:ranged/spell/volley` | [Apotheosis x Iron's Spellbooks Compat](../entries/apotheosis-x-irons-spellbooks-compat.md) |
+| Scorched | `apothic_compats:gun/spell/ancient/scorch` | [Apothic Compats](../entries/apothic-compats.md) |
+| Scorched | `apothic_compats:gun/spell/scorch` | [Apothic Compats](../entries/apothic-compats.md) |
+| Scorching | `apotheosis_modern_ragnarok:fire_dot` | [Apotheosis Modern Ragnarok: Zero](../entries/apotheosis-modern-ragnarok.md) |
+| Scorching Shield | `celestial_enchantments:scorching_shield` | [Celestial Enchantments](../entries/celestial-enchantments.md) |
+| Sculk Affinity | `deeperdarker:sculk_affinity` | [deeperdarker](../entries/deeperdarker.md) |
+| Sculk Omen | `deeperdarker:sculk_omen` | [deeperdarker](../entries/deeperdarker.md) |
+| Sculk Smite | `deeperdarker:sculk_smite` | [deeperdarker](../entries/deeperdarker.md) |
+| Sculky | `apothic_compats:breaker/mob_effect/ancient/sculky` | [Apothic Compats](../entries/apothic-compats.md) |
+| Sculky | `apothic_compats:breaker/mob_effect/sculky` | [Apothic Compats](../entries/apothic-compats.md) |
+| Sculptor's Chisel | `kaelos_gems:kaelos/sculptor_chisel_{rare,normal,common}_{common,rare,epic}` | [Kaelo's Gems — Apotheosis Addon](../entries/kaelos-gems-apotheosis-addon.md) |
+| Scyphoid Sting | `aquamirae_nouveau:glyph_scyphoid_sting` | [Aquamirae & Nouveau](../entries/aquamirae-nouveau.md) |
+| Seal Coat | `farmers_spell:seal_coat` | [Farmer's Spell 'n Spell Book](../entries/farmers-spell.md) |
+| Sealing Grease | `farmers_spell:seal_oil` | [Farmer's Spell 'n Spell Book](../entries/farmers-spell.md) |
+| Sentient upgrades (1) | `neovitae:{aquatic_agility,arrow_protect,battle_hungry,crippled_arm,curios_socket,deus_sanguinis,dig_slowdown,digging,elytra,exp/aquatic_agility,exp/arrow_protect,exp/digging,exp/experienced,exp/fall_protect,exp/fire_resist,exp/gills,exp/health,exp/jump,exp/knockback_resist,exp/lava_strider,exp/melee_damage,exp/physical_protect,exp/poison_resist,exp/repair,exp/self_sacrifice,exp/speed,exp/sprint_attack,experienced,fall_protect,fire_resist,gilded,gills,health,hollow_hunger,jump,knockback_resist,lava_strider,luck,melee_damage,melee_decrease,netherite_protect,physical_protect,poison_resist,poisoned_blood,quenched,repair,self_sacrifice,slow_heal,speed,speed_decrease}` | [Neo Vitae](../entries/neovitae.md) |
+| Sentient upgrades (2) | `neovitae:{sprint_attack,storm_trooper,swim_decrease,unbounded_flight}` | [Neo Vitae](../entries/neovitae.md) |
+| Septic / of Toxic Cleaving | `irons_apothic:melee/spell/infection_slash` | [Apotheosis x Iron's Spellbooks Compat](../entries/apotheosis-x-irons-spellbooks-compat.md) |
+| Serenity | `unusualend:serenity` | [unusual-end](../entries/unusual-end.md) |
+| Serpent Charge | `twilight_arcana:serpent_charge` | [Twilight Arcana - Twilight Forest x Iron's Spells](../entries/twilight-arcana.md) |
+| Shadow Reload | `arcane_mag:shadow_reload` | [ArcaneMag](../entries/arcanemag.md) |
 | Shadow school | `hazentouvelib:shadow` | [HazentouveLib](../entries/hazentouvelib.md) |
+| Shadow Touch | `celestial_enchantments:shadow_touch` | [Celestial Enchantments](../entries/celestial-enchantments.md) |
+| Shadowy / of Dark Veils | `irons_apothic:elemental/school_shadow/attribute` | [Apotheosis x Iron's Spellbooks Compat](../entries/apotheosis-x-irons-spellbooks-compat.md) |
+| Sharp Arrow | `celestial_enchantments:sharp_arrow` | [Celestial Enchantments](../entries/celestial-enchantments.md) |
+| Sharp Halberd Tip | `celestial_enchantments:sharp_halberd_tip` | [Celestial Enchantments](../entries/celestial-enchantments.md) |
+| Shielding / of Reactive Defense | `irons_apothic:armor/spell/shielding` | [Apotheosis x Iron's Spellbooks Compat](../entries/apotheosis-x-irons-spellbooks-compat.md) |
+| Shocked | `fdbosses:shocked` | [Qliphoth Awakening](../entries/qliphoth-awakening.md) |
+| Shocked | `twilightmortisbows:shocked` | [Epic Fight × Twilight Forest Compat](../entries/epic-fight-twilight-forest-compat.md) |
+| Shocking | `apothic_compats:melee/mob_effect/ancient/shocking` | [Apothic Compats](../entries/apothic-compats.md) |
+| Shocking | `apothic_compats:melee/mob_effect/shocking` | [Apothic Compats](../entries/apothic-compats.md) |
+| Shock Resistance | `hyrule_terrors:shock_resistance` | [hyrule-terrors](../entries/hyrule-terrors.md) |
+| Shotgun/Attribute/Cold Damage | `apotheosis_modern_ragnarok:shotgun/attribute/cold_damage` | [Apotheosis Modern Ragnarok: Zero](../entries/apotheosis-modern-ragnarok.md) |
+| Shotgun/Attribute/Fire Damage | `apotheosis_modern_ragnarok:shotgun/attribute/fire_damage` | [Apotheosis Modern Ragnarok: Zero](../entries/apotheosis-modern-ragnarok.md) |
+| Shoulder Check | `cataclysm_nouveau:glyph_shoulder_check` | [Cataclysm & Nouveau](../entries/cataclysm-nouveau.md) |
+| Shredding | `apothic_compats:scythe/attribute/shredding` | [Apothic Compats](../entries/apothic-compats.md) |
+| Shredding | `apothic_compats:curios/attribute/ancient/shredding` | [Apothic Compats](../entries/apothic-compats.md) |
+| Shredding | `apothic_compats:dart_shooter/attribute/ancient/shredding` | [Apothic Compats](../entries/apothic-compats.md) |
+| Shredding | `apothic_compats:scythe/attribute/ancient/shredding` | [Apothic Compats](../entries/apothic-compats.md) |
+| Shredding | `apothic_compats:dart_shooter/attribute/shredding` | [Apothic Compats](../entries/apothic-compats.md) |
+| Shredding | `apothic_compats:curios/attribute/shredding` | [Apothic Compats](../entries/apothic-compats.md) |
+| Shredding | `apothic_compats:staff/attribute/ancient/shredding` | [Apothic Compats](../entries/apothic-compats.md) |
+| Shredding | `apothic_compats:gun/attribute/shredding` | [Apothic Compats](../entries/apothic-compats.md) |
+| Shredding | `apothic_compats:potato_cannon/attribute/shredding` | [Apothic Compats](../entries/apothic-compats.md) |
+| Shredding | `apothic_compats:gun/attribute/ancient/shredding` | [Apothic Compats](../entries/apothic-compats.md) |
+| Shredding | `apothic_compats:potato_cannon/attribute/ancient/shredding` | [Apothic Compats](../entries/apothic-compats.md) |
+| Shredding | `apothic_compats:staff/attribute/shredding` | [Apothic Compats](../entries/apothic-compats.md) |
+| Shrinking | `not_enough_glyphs:shrink` | [Not Enough Glyphs](../entries/not-enough-glyphs.md) |
+| Shulk-Touched | `apothic_compats:staff/ranged/mob_effect/ancient/shulkers` | [Apothic Compats](../entries/apothic-compats.md) |
+| Shulk-Touched | `apothic_compats:potato_cannon/mob_effect/ancient/shulkers` | [Apothic Compats](../entries/apothic-compats.md) |
+| Shulk-Touched | `apothic_compats:gun/mob_effect/shulkers` | [Apothic Compats](../entries/apothic-compats.md) |
+| Shulk-Touched | `apothic_compats:staff/ranged/mob_effect/shulkers` | [Apothic Compats](../entries/apothic-compats.md) |
+| Shulk-Touched | `apothic_compats:gun/mob_effect/ancient/shulkers` | [Apothic Compats](../entries/apothic-compats.md) |
+| Shulk-Touched | `apothic_compats:dart_shooter/mob_effect/ancient/shulkers` | [Apothic Compats](../entries/apothic-compats.md) |
+| Shulk-Touched | `apothic_compats:dart_shooter/mob_effect/shulkers` | [Apothic Compats](../entries/apothic-compats.md) |
+| Shulk-Touched | `apothic_compats:potato_cannon/mob_effect/shulkers` | [Apothic Compats](../entries/apothic-compats.md) |
+| Silent | `apothic_spawners:silent` | [Apothic Spawners](../entries/apothic-spawners.md) |
+| Silent | `celestial_core:silent` | [Celestial Core](../entries/celestial-core.md) |
 | Silicon stages | `modern_industrialization:monocrystalline_silicon`, `modern_industrialization:silicon_wafer`, `modern_industrialization:silicon_{n,p}_doped_plate` | [Modern Industrialization](../entries/modern-industrialization.md) |
+| Sinner | `fdbosses:sinner` | [Qliphoth Awakening](../entries/qliphoth-awakening.md) |
+| Siphoning Bite | `aquamirae_nouveau:glyph_eel_bite` | [Aquamirae & Nouveau](../entries/aquamirae-nouveau.md) |
+| Siphoning / of Blood Conservation | `irons_apothic:elemental/school_blood/mana_cost` | [Apotheosis x Iron's Spellbooks Compat](../entries/apotheosis-x-irons-spellbooks-compat.md) |
+| Siphon Lock | `create_wizardry:siphon_lock` | [Create: Wizardry](../entries/create-wizardry.md) |
+| Siren Charm | `iceandfire:siren_charm` | [iceandfire-ce](../entries/iceandfire-ce.md) |
+| Skewer Reversal | `twilightmortisbows:skewer_reversal` | [Epic Fight × Twilight Forest Compat](../entries/epic-fight-twilight-forest-compat.md) |
+| Skills | `epicfight:{adaptive_skin,adrenaline_fiend,battojutsu,battojutsu_passive,berserker,blade_rush,bonebreaker,catharsis,combo_attacks,dancing_edge,death_harvest,demolition_leap,emergency_escape,empty,endurance,everlasting_allegiance,eviscerate,forbidden_strength,grasping_spire,guard,heartpiercer,hypervitality,impact_guard,knockdown_wakeup,liechtenauer,meteor_slam,parrying,phantom_ascent,relentless_combo,revelation,roll,rushing_tempo,sharp_stab,stamina_pillager,steel_whirlwind,step,sweeping_edge,swordmaster,technician,the_guillotine,tsunami,vengeance,wrathful_lighting}` | [Epic Fight](../entries/epic-fight-mod.md) |
+| Skills | `er_animations:{claymore_thrust,colossal_thrust,greataxe_heavy,greatsword_heavy,katana_thrust,sword_thrust,tachi_heavy}` | [Epic Fight:BK's Armaments](../entries/epic-fight-bks-armaments.md) |
+| Skills (1) | `bks_weapon_arts:{alabaster_lords_pull,ancient_lightning_spear,angels_wings,black_flame_tornado,blade_of_death,blinkbolt_long_hafted_axe,blinkbolt_twinaxe,bloodblade_dance,bloodboon_ritual,bloodhound_finesse,bloody_slash,carian_grandeur,carian_piercer,carian_sovereignty,champions_charge,charge_1,corpse_piler,corpse_wax_cutter,crucible_wings,cursed_blood_slice,dancers_grace,darkness,death_flare,demonic_flare,destined_death,devonias_vortex,divine_beast_frost_stomp,divine_beast_frost_stomp_early_release,divine_beast_frost_stomp_variant2,double_slash,dragonwound_slash,dynast_finesse,elemental_slash,elemental_strike,elfriedes_blackflame,ember_1,ember_2,ember_3,eochaids_dancing_blade,eruption,establish_order,falling_bolt_1,flame_of_the_redmanes,flame_spear,flaming_strike,flower_dragonbolt,frenzyflame_thrust,ghostflame_ignition,giant_hunt,glintstone_pebble}` | [Epic Fight:BK's Weapon Skills](../entries/epic-fight-bks-weapon-skills.md) |
+| Skills (1) | `wom:{adrenaline,agony_plunge,all_eyes_on_me,all_eyes_on_you,aqua_maneuvre,arrow_tenacity,avatar_of_might,back_and_forth,bull_charge,buster_parade,charybdis,counter_attack,critical_knowledge,dancing_blade,demon_mark_passive,demonic_ascension,dodge_master,dopamine,ender_blast,ender_fusion,ender_obscuris,ender_step,evil_tachi_passive,flash_mutilation,heart_shield,herrscher_passive,inner_growth,latent_retribution,lethal_focus,lunar_echo_passive,lunar_eclipse,lunatic_vivacity,manipulator,meditation,mindset,napoleon_passive,natural_sprinter,orbital_beam,pain_anticipation,perfect_bulwark,plunder_perdition,precise_roll,proximity_exploiter,punishment_kick,rechargement,regierung,ruine_passive,sakura_state}` | [Weapons of Miracles - epic fight](../entries/weapons-of-miracles-epicfight.md) |
+| Skills (2) | `wom:{satsujin_passive,shadow_step,shooting_style,shulker_cloak,solar_arcano,solar_passive,soul_protection,spider_techniques,time_travel,torment_passive,true_berserk,unbreakable,unbreakable_passive,vampirize,vengeful_parry,voodoo_magic}` | [Weapons of Miracles - epic fight](../entries/weapons-of-miracles-epicfight.md) |
+| Skills (2) | `bks_weapon_arts:{gold_breaker,golden_land,gravitas,ground_slam,hoarfrost_stomp,horn_calling_storm,i_command_thee_kneel,impaling_thrust,lightning_slash,lightspeed_slash,lightspeed_slash_early_release,lions_claw,loretta_slash,magma_guillotine,magma_shower,messmer_assault,miquellas_ring_of_light,mists_of_eternal_sleep,moon_and_fire_stance,muleta,nebula,needle_piercer,night_and_flame_stance,oath_of_vengeance,onzes_line_of_stars,ordoviss_vortex,overhead_stance,palm_blast,perseverance_1,piercing_fang,poisonous_mist,prayerful_strike,prelates_charge,promised_consort,queens_black_flame,reduvia_blood_blade,regal_beastclaw,repeating_thrust,revengers_blade,rolling_sparks,rominas_purification,sacred_blade,sacred_light_and_flame,sacred_lothric_light,savage_claws,scattershot_throw,solitary_moon_slash,spinning_gravity_thrust,spinning_slash,square_off}` | [Epic Fight:BK's Weapon Skills](../entries/epic-fight-bks-weapon-skills.md) |
+| Skills (3) | `bks_weapon_arts:{starcaller_cry,stomp_wave_of_cinders,storm_assault,storm_blade,storm_stomp,stormcaller,sword_dance,takers_flames,the_poison_flower_blooms_twice,thunderbolt,thundercloud_form,thundercloud_form_early_release,tremendous_phalanx,vacuum_slash,vortex,wall_of_sparks,waterfowl_dance,wave_of_destruction,wave_of_gold,way_of_crucible,weed_cutter,white_light_charge,wild_strikes,wind_wheel,wing_stance,witching_hour_slash,wolf_assault}` | [Epic Fight:BK's Weapon Skills](../entries/epic-fight-bks-weapon-skills.md) |
+| Skybreak | `grandsigil:skybreak` | [Apex Arcana — Iron's Spells 'n Spellbooks Addon](../entries/apex-arcana-irons-spells-n-spellbooks-addon.md) |
+| Sky Naga Venom | `kaelos_gems:kaelos/sky_naga_venom_{rare,normal,common}_{common,rare,epic}` | [Kaelo's Gems — Apotheosis Addon](../entries/kaelos-gems-apotheosis-addon.md) |
+| Slippery Feet | `ars_elemental:slip_feet` | [Ars Elemental](../entries/ars-elemental.md) |
+| Smoke-Quenched Golden Plate | `farmers_spell:golden_armor` | [Farmer's Spell 'n Spell Book](../entries/farmers-spell.md) |
+| Smothering / of the Overwhelming Fog | `irons_apothic:magic_weapons/mob_effect/smothering` | [Apotheosis x Iron's Spellbooks Compat](../entries/apotheosis-x-irons-spellbooks-compat.md) |
+| Smouldering Fire | `arcane_mag:smouldering_fire` | [ArcaneMag](../entries/arcanemag.md) |
+| Snared | `apothic_compats:melee/mob_effect/ancient/snaring` | [Apothic Compats](../entries/apothic-compats.md) |
+| Snared | `apothic_compats:melee/mob_effect/snaring` | [Apothic Compats](../entries/apothic-compats.md) |
+| Snow Storm | `born_in_chaos_v1:snow_storm` | [born-in-chaos](../entries/born-in-chaos.md) |
 | Solar Sear | `armageddon_mod:solar_sear` | [Armageddon](../entries/armageddon.md) |
+| Solid Armor | `celestial_enchantments:solid_armor` | [Celestial Enchantments](../entries/celestial-enchantments.md) |
+| Sonorous / of Echoing Waves | `irons_apothic:elemental/school_sound/attribute` | [Apotheosis x Iron's Spellbooks Compat](../entries/apotheosis-x-irons-spellbooks-compat.md) |
+| Sophisticated | `apothic_compats:scythe/mob_effect/ancient/sophisticated` | [Apothic Compats](../entries/apothic-compats.md) |
+| Sophisticated | `fallen_gems_affixes:staffs/mob_effect/sophisticated` | [Fallen Gems & Affixes](../entries/fallen-gems-affixes.md) |
+| Sophisticated | `apothic_compats:scythe/mob_effect/sophisticated` | [Apothic Compats](../entries/apothic-compats.md) |
+| Sophisticated | `apothic_compats:staff/melee/mob_effect/sophisticated` | [Apothic Compats](../entries/apothic-compats.md) |
+| Sophisticated | `apothic_compats:staff/melee/mob_effect/ancient/sophisticated` | [Apothic Compats](../entries/apothic-compats.md) |
+| Sophisticated / of Elevated Wisdom | `irons_apothic:magic_weapons/mob_effect/sophisticated` | [Apotheosis x Iron's Spellbooks Compat](../entries/apotheosis-x-irons-spellbooks-compat.md) |
+| Soul Burst | `cataclysm_nouveau:glyph_soul_burst` | [Cataclysm & Nouveau](../entries/cataclysm-nouveau.md) |
+| Soul Fire Aspect | `minecraft:soul_fire_aspect` | [Soul fire'd](../entries/soul-fire-d.md) |
+| Soul Flame | `minecraft:soul_flame` | [Soul fire'd](../entries/soul-fire-d.md) |
+| Soul Health | `simplymore:soul_health` | [Simply More](../entries/simply-more.md) |
+| Soul Projection | `arcane_mag:soul_projection` | [ArcaneMag](../entries/arcanemag.md) |
+| Soul Reservoir | `twilightmortisbows:soul_reservoir` | [Epic Fight × Twilight Forest Compat](../entries/epic-fight-twilight-forest-compat.md) |
+| Soul Shatter | `celestial_core:soul_shatter` | [Celestial Core](../entries/celestial-core.md) |
+| Soul Snatcher | `eternal_starlight:soul_snatcher` | [eternal-starlight](../entries/eternal-starlight.md) |
+| Soul Stratification | `born_in_chaos_v1:soul_stratification` | [born-in-chaos](../entries/born-in-chaos.md) |
+| Source Heart | `kaelos_gems:kaelos/source_heart_{rare,normal,common}_{common,rare,epic}` | [Kaelo's Gems — Apotheosis Addon](../entries/kaelos-gems-apotheosis-addon.md) |
+| Spawn Count | `apothic_spawners:spawn_count` | [Apothic Spawners](../entries/apothic-spawners.md) |
+| Spawn Range | `apothic_spawners:spawn_range` | [Apothic Spawners](../entries/apothic-spawners.md) |
+| Special days (8) | `eclipticseasons:{chinese_valentines_day,christmas,easter,flower_festival,mid_autumn,new_year,spring_festival,spring_outing}` | [Ecliptic Seasons](../entries/ecliptic-seasons.md) |
+| Spectral / of Wreathed Souls | `irons_apothic:melee/spell/vile_slash` | [Apotheosis x Iron's Spellbooks Compat](../entries/apotheosis-x-irons-spellbooks-compat.md) |
+| Spectral Stride | `unusualend:spectral_stride` | [unusual-end](../entries/unusual-end.md) |
+| Spell (6) | `cataclysm_spellbosses:summon_harbinger` | [Cataclysm: SpellBosses](../entries/cataclysm-spellbosses.md) |
+| Spell (6) | `cataclysm_spellbosses:summon_ignis` | [Cataclysm: SpellBosses](../entries/cataclysm-spellbosses.md) |
+| Spell (6) | `cataclysm_spellbosses:summon_scylla` | [Cataclysm: SpellBosses](../entries/cataclysm-spellbosses.md) |
+| Spell (6) | `cataclysm_spellbosses:summon_leviathan` | [Cataclysm: SpellBosses](../entries/cataclysm-spellbosses.md) |
+| Spell (6) | `cataclysm_spellbosses:summon_maledictus` | [Cataclysm: SpellBosses](../entries/cataclysm-spellbosses.md) |
+| Spell (6) | `cataclysm_spellbosses:flame_stun` | [Cataclysm: SpellBosses](../entries/cataclysm-spellbosses.md) |
+| Spell Abyssal Shard | `aquamirae_nouveau:spell_abyssal_shard` | [Aquamirae & Nouveau](../entries/aquamirae-nouveau.md) |
+| Spell Acid Ball | `mowzies_nouveau:acid_ball` | [Mowzie & Nouveau](../entries/mowzie-nouveau.md) |
+| Spell Acid Splash | `mowzies_nouveau:acid_splash` | [Mowzie & Nouveau](../entries/mowzie-nouveau.md) |
+| Spell Affinity | `sauce:spell_crit_up` | [Ars Elemancy](../entries/ars-elemancy.md) |
+| Spell Boulder | `mowzies_nouveau:boulder` | [Mowzie & Nouveau](../entries/mowzie-nouveau.md) |
+| Spell-Damaged | `apothic_compats:curios/attribute/spell_damaged` | [Apothic Compats](../entries/apothic-compats.md) |
+| Spell-Damaged | `apothic_compats:curios/attribute/ancient/spell_damaged` | [Apothic Compats](../entries/apothic-compats.md) |
+| Spell Echo | `twilightmortisbows:spell_echo` | [Epic Fight × Twilight Forest Compat](../entries/epic-fight-twilight-forest-compat.md) |
+| Spellforged / of Imbued Steel | `irons_apothic:elemental/school_spellblade/attribute` | [Apotheosis x Iron's Spellbooks Compat](../entries/apotheosis-x-irons-spellbooks-compat.md) |
+| Spell Ice Ball | `mowzies_nouveau:ice_ball` | [Mowzie & Nouveau](../entries/mowzie-nouveau.md) |
+| Spell Ice Breath | `mowzies_nouveau:ice_breath` | [Mowzie & Nouveau](../entries/mowzie-nouveau.md) |
+| Spell Maze Rose | `aquamirae_nouveau:spell_maze_rose` | [Aquamirae & Nouveau](../entries/aquamirae-nouveau.md) |
+| Spell Paw Burst | `mowzies_nouveau:paw_burst` | [Mowzie & Nouveau](../entries/mowzie-nouveau.md) |
+| Spell Pillar | `mowzies_nouveau:pillar` | [Mowzie & Nouveau](../entries/mowzie-nouveau.md) |
+| Spell Resonance | `arcane_mag:spell_resonance` | [ArcaneMag](../entries/arcanemag.md) |
+| Spell Rock Sling | `mowzies_nouveau:rock_sling` | [Mowzie & Nouveau](../entries/mowzie-nouveau.md) |
+| Spells | `hazennstuff:{arcane_cards,bone_bolt,call_forth_terraprisma,cinderous_step,cosmic_bolt,counterspell_spider_lily,dazzling_obliteration,death_sentence,endraconic_meteor,energy_burst,evercomet_barrage,fiery_dagger,golden_shower,hailstorm,horn_shell,hydrobullet,ice_arrow,ionic_slash,moonkissed,nights_edge_strike,parry,prismatic_shift,razorblade_typhoon,scorching_slash,shadow_reaver,shard_sword,shooting_star,soul_flame_bolt,soul_flaming_strike,soul_seekers,spectral_axe,syringe_barrage,terraprismic_barrage,thorn_chakram,trident_jetstream,umbrashift_barrage,violent_regurgitation,water_bolt}` | [Hazen 'N Stuff](../entries/hazen-n-stuff.md) |
+| Spells (1) | `resonant_arcana:{absolute_glaciation,absolute_zero,absolution,amethyst_nova,angel_scream,arc_ricochet,arcane_creation,arcane_devastator,arcane_edge,arcane_hand,arcane_repulse,arcane_step,arcane_strike,arcane_volley,ashen_rebirth,astral_apocalypse,astral_comet,battle_tempo,blessing_of_vigor,blood_block,blood_explode,blood_lance,blood_needles,blood_price,blood_reap,blood_rend,blood_spark,blood_stun,blood_wave,bramble_ring,bulwark_chant,capture,celestial_shower,chain_lightning,choir_of_the_lost,cinder_cleave,cinder_fuse,cinder_step,confuse,consecration,corrosive_rain,crimson_apotheosis,crimson_eclipse,crimson_harvest,crimson_reversal,crimson_tether,cryo_lance,crystal_barrage,dark_wave,dawn_ward}` | [Resonant Arcana - Iron's Spells & Spellbooks Addon](../entries/resonant-arcana.md) |
+| Spells (1) | `bks_weapon_arts:{alabaster_lords_pull,ancient_lightning_spear,angels_wings,black_flame_tornado,blade_of_death,blinkbolt_long_hafted_axe,blinkbolt_twinaxe,bloodblade_dance,bloodboon_ritual,bloodhound_finesse,bloody_slash,carian_grandeur,carian_piercer,carian_sovereignty,champions_charge,charge_1,colossus_slayer,corpse_piler,corpse_wax_cutter,crucible_wings,cursed_blood_slice,dancers_grace,darkness,death_flare,demonic_flare,destined_death,devonias_vortex,divine_beast_frost_stomp,divine_beast_frost_stomp_early_release,divine_beast_frost_stomp_variant2,double_slash,dragonwound_slash,dynast_finesse,elemental_slash,elemental_strike,elfriedes_blackflame,ember_1,ember_2,ember_3,eochaids_dancing_blade,epicfight.dancing_edge,epicfight.grasping_spire,epicfight.heartpiercer,epicfight.sharp_stab,epicfight.sweeping_edge,epicfight.the_guillotine,epicfight.wrathful_lighting,eruption,establish_order,falling_bolt_1}` | [Epic Fight:BK's Weapon Skills](../entries/epic-fight-bks-weapon-skills.md) |
+| Spells (1) | `irons_spellbooks:{abyssal_shroud,acid_orb,acupuncture,angel_wing,arcane_shackle,arrow_volley,ascension,ball_lightning,black_hole,blaze_storm,blessing_of_life,blight,blizzard,blood_needles,blood_slash,blood_step,burning_dash,chain_creeper,chain_lightning,charge,cleanse,cloud_of_regeneration,cone_of_cold,counterspell,devour,divine_smite,dragon_breath,earthquake,echoing_strikes,eldritch_blast,electrocute,evasion,fang_strike,fang_swirl,fang_ward,fire_arrow,fire_breath,fireball,firebolt,firecracker,firefly_swarm,flaming_barrage,flaming_strike,fortify,frost_step,frostbite,frostwave,gluttony}` | [Iron's Spells 'n Spellbooks](../entries/irons-spells-n-spellbooks.md) |
+| Spells (1) | `eclipse_arcana:{abyssal_grasp,ace_in_the_hole,antimatter,armory_of_ages,as_it_was,atom_splitter,atomic,aurora_veil,banishment,black_sun,black_tide,blood_moon,borrowed_blows,bubble_barrier,caltrops,card_toss,chain_reaction,collapsing_star,cosmic_ray,court_cards,covalent_bond,crescent_dance,crescent_edge,critical_landing,crushing_depths,crushing_weight,crystal_bloom,crystal_wall,daydream,daydream_decoy,dead_mans_hand,dead_zone,deal_the_blade,diamond_dust,diamond_skin,dismantle,doomsday_clock,double_exposure,dream_eater,dream_legion,dreamcatcher,dreamwalk,drown,drowsy_bolt,eclipse,electron_shell,entropy_field,ethereal_form,event_horizon,excited_state}` | [Eclipse Arcana - Iron's Spells Addon](../entries/eclipse-arcana-irons-spells-addon.md) |
+| Spells (2) | `resonant_arcana:{doom,doom_beam,dragon_breath,dragon_primordial_inferno,dragons_guard,dragons_pyre,dread_effigy,dusk_cleave,echo_bolt,echo_decoy,echo_ward,ember_veil,eternal_winter,event_horizon,eventide_horizon,evokers_edict,explosion,final_judgement,fire_comet,fire_twister,fireball,flame_shock_wave,flame_thrower,flame_wave,folded_passage,force_pull,force_push,frost_needle,frozen_aegis,funeral_bell,glacial_counter,glacial_prison,glacial_rupture,glacier_step,gorgon_gaze,gravity_bolt,gravity_choke,gravity_stamp,gravity_well,hailstorm,heavens_covenant,heavens_thunder,helvar_final_edict,helvars_fracture,helvars_rift,helvars_swordfall,i_am_atomic,ice_serpent,ice_spike_eruption,ignite}` | [Resonant Arcana - Iron's Spells & Spellbooks Addon](../entries/resonant-arcana.md) |
+| Spells (2) | `bks_weapon_arts:{flame_of_the_redmanes,flame_spear,flaming_strike,flower_dragonbolt,frenzyflame_thrust,ghostflame_ignition,giant_hunt,glintstone_pebble,gold_breaker,golden_land,gravitas,ground_slam,hoarfrost_stomp,horn_calling_storm,i_command_thee_kneel,impaling_thrust,katana_stance,lightning_slash,lightspeed_slash,lightspeed_slash_early_release,lions_claw,loretta_slash,magma_guillotine,magma_shower,messmer_assault,miquellas_ring_of_light,mists_of_eternal_sleep,moon_and_fire_stance,moonknight_stance,muleta,nebula,needle_piercer,night_and_flame_stance,oath_of_vengeance,onzes_line_of_stars,ordoviss_vortex,overhead_stance,palm_blast,perseverance_1,piercing_fang,poisonous_mist,prayerful_strike,prelates_charge,promised_consort,queens_black_flame,reduvia_blood_blade,regal_beastclaw,repeating_thrust,revengers_blade,rolling_sparks}` | [Epic Fight:BK's Weapon Skills](../entries/epic-fight-bks-weapon-skills.md) |
+| Spells (2) | `eclipse_arcana:{fan_of_cards,fast_forward,feral_moon,fever_dream,fifty_two_pickup,flood,focusing_lattice,fusion,fusion_core,gem_spikes,geode_prison,geode_sense,grand_convergence,gravity_well,ground_zero,half_life_beacon,harvest_souls,haunt,healing_rain,hoofprint_rewind,hourglass_nova,house_cut,house_of_cards,howl,ionize,jokers_gambit,kaleidoscope,kindred_spirits,last_rites,leviathan,lucid_dream,lucky_draw,lullaby,lunar_cycle,lunar_lance,maelstrom,maglev,marked_card,mass_hysteria,meltdown,mend_time,mirror_image,misdeal,moonbeam,moonfall,moonhounds,moonlit_charge,moonsight,moonwell,neutron_scatter}` | [Eclipse Arcana - Iron's Spells Addon](../entries/eclipse-arcana-irons-spells-addon.md) |
+| Spells (2) | `irons_spellbooks:{gravity_fissure,greater_heal,guiding_bolt,gust,haste,heal,healing_circle,heartstop,heat_surge,ice_block,ice_spikes,ice_tomb,icicle,invisibility,lightning_bolt,lightning_lance,lob_creeper,magic_arrow,magic_missile,magma_bomb,oakskin,planar_sight,pocket_dimension,poison_arrow,poison_breath,poison_splash,portal,raise_dead,raise_hell,ray_of_frost,ray_of_siphoning,recall,root,sacrifice,scapegoat,scorch,sculk_tentacles,shadow_slash,shield,shockwave,slow,snowball,sonic_boom,spectral_hammer,spider_aspect,starfall,stomp,summon_ender_chest}` | [Iron's Spells 'n Spellbooks](../entries/irons-spells-n-spellbooks.md) |
+| Spells (3) | `eclipse_arcana:{night_terrors,night_veil,nightmare,null_step,nullify,oblivion_rift,past_self,phase_shift,prism_beam,prismatic_lance,prophetic_dream,quantum_tunnel,quicken,reapers_run,reaping_scythe,refraction,requiem,resonance,restless_dead,rewind,rolling_breaker,royal_flush,scrying_shard,severance,shard_barrage,shard_volley,shardbreaker,shatterflow,shatterpoint,shuffle,silver_tide,silvered_blade,singularity,skyfall_snatch,sleepwalk,sleepwalkers_blade,sleight_of_hand,slumber_cloud,snapback,soul_edge,soul_extraction,soul_siphon,soul_spark,soulstorm,spectral_chains,spirit_torrent,spirit_ward,splash,stacked_deck,starwalk}` | [Eclipse Arcana - Iron's Spells Addon](../entries/eclipse-arcana-irons-spells-addon.md) |
+| Spells (3) | `irons_spellbooks:{summon_horse,summon_polar_bear,summon_swords,summon_vex,sunbeam,telekinesis,teleport,throw,thunderstorm,touch_dig,volt_strike,wall_of_fire,wisp,wither_skull,wololo}` | [Iron's Spells 'n Spellbooks](../entries/irons-spells-n-spellbooks.md) |
+| Spells (3) | `resonant_arcana:{judgement_ray,kraken_world_drown,krakens_grasp,krakens_undertow,krakens_wrath,last_stand,launch,leap,lightning,luminous_dart,martyrs_aegis,memory_fracture,mending_light,miasma_field,mirror_ice,music_bastion,music_bell,music_bolero,music_canon,music_counterpoint,music_dies_irae,music_encore,music_faultline,music_fervor,music_glissando,music_highland_call,music_hunt,music_lullaby,music_ode,music_parry,music_quickstep,music_requiem,music_sanctum,music_staccato,music_symphony,music_tempest,music_vigil,music_wellspring,music_work_song,musou_shinsetsu,mycelial_relay,night_bloom,nightfall,oathbreaker_chains,orbit_exchange,orbital_blades,orbital_ray,phantom_formation,phoenix_rush,pilgrim_step}` | [Resonant Arcana - Iron's Spells & Spellbooks Addon](../entries/resonant-arcana.md) |
+| Spells (3) | `bks_weapon_arts:{rominas_purification,sacred_blade,sacred_light_and_flame,sacred_lothric_light,savage_claws,scattershot_throw,solitary_moon_slash,spinning_gravity_thrust,spinning_slash,square_off,stance,starcaller_cry,stomp,stomp_wave_of_cinders,storm_assault,storm_blade,storm_stomp,stormcaller,sword_dance,takers_flames,the_poison_flower_blooms_twice,thunderbolt,thundercloud_form,thundercloud_form_early_release,tremendous_phalanx,vacuum_slash,vortex,wall_of_sparks,waterfowl_dance,wave_of_destruction,wave_of_gold,way_of_crucible,weed_cutter,white_light_charge,wild_strikes,wind_wheel,wing_stance,witching_hour_slash,wolf_assault}` | [Epic Fight:BK's Weapon Skills](../entries/epic-fight-bks-weapon-skills.md) |
+| Spells (4) | `resonant_arcana:{planet_befall,poison_spark,poison_wave,preserver_of_fortune,prismatic_ruin,radiant_sweep,renewal_hymn,resonant_guard,rho_aias,rift_blink,rift_collision,rift_draw,rime_nova,rime_thrust,sanctuary,sandworm_world_devourer,sandworms_eruption,sandworms_quicksand,sanguine_drain,sanguine_pact,sculk_wave,sekai_no_hakaisha,seraph_ascendant,seraphic_descent,shadow_bolt,shadow_cage,shatter,shrieking_pulse,singularity,smite,solar_cataclysm,solar_supernova,sonic_scream,soul_ascendancy,soul_aura,soul_cannon,soul_prison,soul_requiem,soul_seeker,soul_siphon,soulblast,spark,spatial_shear,spell_prism,spellbreaker,spore_totem,static_shock,stellar_andromeda,stellar_antigravity,stellar_aries}` | [Resonant Arcana - Iron's Spells & Spellbooks Addon](../entries/resonant-arcana.md) |
+| Spells (4) | `eclipse_arcana:{stasis,stutter,sundial,supernova,surf,sweet_dreams,temporal_shard,the_sundering,tidal_wave,tidewalker,time_bomb,time_dilation,time_stop,top_deck,transmutation,tsunami,undertow_strikes,unwritten_hour,void_bolt,void_magnet,wailing_banshee,water_bolt,water_jet,water_whip,weight_of_ages,whirlpool,wild_deal,wild_draw,wormhole,zero_gravity,zero_hour}` | [Eclipse Arcana - Iron's Spells Addon](../entries/eclipse-arcana-irons-spells-addon.md) |
+| Spells (5) | `resonant_arcana:{stellar_cancer,stellar_eclipse,stellar_gemini,stellar_leo,stellar_libra,stellar_meteor_dive,stellar_nebula,stellar_north_star,stellar_orion,stellar_pisces,stellar_pleiades,stellar_pulsar,stellar_sagittarius,stellar_scorpio,stellar_starfall,stellar_taurus,stellar_virgo,storm_call,storm_rail,storm_step,stun,tempest_spear,thorn_lash,thunder_bolt,thunder_of_the_heavens,thunder_pulse,thunder_wave,thunderbrand,thunderclap,toxic_molt,umbral_step,veil_of_night,venom_bolt,verdant_awakening,viper_fangs,void_coronation,void_domain,void_exile,wardens_judgement,warscream,whiteout_hunt,winds_grand_ode,wisp_lantern,withering_hex,world_pyre,worldroot_catastrophe,yeti_world_heart,yetis_glacial_wall}` | [Resonant Arcana - Iron's Spells & Spellbooks Addon](../entries/resonant-arcana.md) |
+| Spell schools | `eclipse_arcana:{atomic,card,chrono,convergence,crystal,divergence,dream,lunar,soul,void,water}` | [Eclipse Arcana - Iron's Spells Addon](../entries/eclipse-arcana-irons-spells-addon.md) |
+| Spell schools | `irons_spellbooks:{blood,eldritch,ender,evocation,fire,holy,ice,lightning,nature}` | [Iron's Spells 'n Spellbooks](../entries/irons-spells-n-spellbooks.md) |
+| Spell schools | `resonant_arcana:{dragon,gravity,helvar,kraken,music,sandworm,shadow,soul,stellar,venom,yeti}` | [Resonant Arcana - Iron's Spells & Spellbooks Addon](../entries/resonant-arcana.md) |
+| Spell Solar Beam | `mowzies_nouveau:solar_beam` | [Mowzie & Nouveau](../entries/mowzie-nouveau.md) |
+| Spell Solar Flare | `mowzies_nouveau:solar_flare` | [Mowzie & Nouveau](../entries/mowzie-nouveau.md) |
+| Spell Sunstrike | `mowzies_nouveau:sunstrike` | [Mowzie & Nouveau](../entries/mowzie-nouveau.md) |
+| Spell Supernova | `mowzies_nouveau:supernova` | [Mowzie & Nouveau](../entries/mowzie-nouveau.md) |
+| Spell Supernova Charge | `mowzies_nouveau:supernova_charge` | [Mowzie & Nouveau](../entries/mowzie-nouveau.md) |
+| Spell Terrible Chakram | `aquamirae_nouveau:spell_terrible_chakram` | [Aquamirae & Nouveau](../entries/aquamirae-nouveau.md) |
+| Spell Tunnel | `mowzies_nouveau:tunnel` | [Mowzie & Nouveau](../entries/mowzie-nouveau.md) |
+| Spell-weaved / of Spellweaving | `irons_apothic:imbued/hurt` | [Apotheosis x Iron's Spellbooks Compat](../entries/apotheosis-x-irons-spellbooks-compat.md) |
+| Spell-weaved / of Spellweaving | `irons_apothic:imbued/spell_damage` | [Apotheosis x Iron's Spellbooks Compat](../entries/apotheosis-x-irons-spellbooks-compat.md) |
+| Spell-weaved / of Spellweaving | `irons_apothic:imbued/projectile_hit` | [Apotheosis x Iron's Spellbooks Compat](../entries/apotheosis-x-irons-spellbooks-compat.md) |
+| Spell-weaved / of Spellweaving | `irons_apothic:imbued/melee_hit` | [Apotheosis x Iron's Spellbooks Compat](../entries/apotheosis-x-irons-spellbooks-compat.md) |
+| Spell-weaved / of Spellweaving | `irons_apothic:imbued/shield_block` | [Apotheosis x Iron's Spellbooks Compat](../entries/apotheosis-x-irons-spellbooks-compat.md) |
+| Spellweave (enchantment) | `ars_additions:spellweave` | [Ars Additions](../entries/ars-additions.md) |
+| Spirit Suppression | `mythsandlegends:spirit_suppression` | [myths-n-legends](../entries/myths-n-legends.md) |
+| Spiritual | `apothic_compats:curios/attribute/spiritual` | [Apothic Compats](../entries/apothic-compats.md) |
+| Spiritual | `apothic_compats:curios/attribute/ancient/spiritual` | [Apothic Compats](../entries/apothic-compats.md) |
+| Spiritual / of the Blue Cliff | `irons_apothic:elemental/school_spirit/attribute` | [Apotheosis x Iron's Spellbooks Compat](../entries/apotheosis-x-irons-spellbooks-compat.md) |
+| Splitting / of Spirit Shuriken | `irons_apothic:ranged/spell/splitting_shuriken` | [Apotheosis x Iron's Spellbooks Compat](../entries/apotheosis-x-irons-spellbooks-compat.md) |
+| Spore Ball | `bomd_nouveau:glyph_spore_ball` | [BOMD & Nouveau](../entries/bomd-nouveau.md) |
+| Spore Burst | `bomd_nouveau:glyph_spore_burst` | [BOMD & Nouveau](../entries/bomd-nouveau.md) |
+| Sporesight | `kryzenth:sporesight` | [kryzenth](../entries/kryzenth.md) |
+| Spread Reduction | `fallen_gems_affixes:spread_reduction` | [Fallen Gems & Affixes](../entries/fallen-gems-affixes.md) |
+| Stability | `apotheosis_modern_ragnarok:stability` | [Apotheosis Modern Ragnarok: Zero](../entries/apotheosis-modern-ragnarok.md) |
+| Stalker | `stalker` | [Kaelo's Gems — Apotheosis Addon](../entries/kaelos-gems-apotheosis-addon.md) |
+| Stalwart | `apothic_compats:curios/attribute/ancient/stalwart` | [Apothic Compats](../entries/apothic-compats.md) |
+| Stalwart | `apothic_compats:curios/attribute/stalwart` | [Apothic Compats](../entries/apothic-compats.md) |
+| Starfire | `eternal_starlight:starfire` | [eternal-starlight](../entries/eternal-starlight.md) |
+| Starlight | `simplymore:starlight` | [Simply More](../entries/simply-more.md) |
+| Stasis | `supplementaries:stasis` | [Supplementaries](../entries/supplementaries.md) |
+| Static Charged | `ars_elemental:static_charged` | [Ars Elemental](../entries/ars-elemental.md) |
+| Status effect | `tfmg:{hellfire}` | [create-industry](../entries/create-industry.md) |
+| Status effect | `alshanex_familiars:end_mayhem` | [alshanexs-familiars](../entries/alshanexs-familiars.md) |
+| Status effect (1) | `cataclysm_spellbosses:stun` | [Cataclysm: SpellBosses](../entries/cataclysm-spellbosses.md) |
+| Status effect (13) | `mythicupgrades:ice_bomb` | [Mythic Upgrades](../entries/mythic-upgrades.md) |
+| Status effect (13) | `mythicupgrades:static_field` | [Mythic Upgrades](../entries/mythic-upgrades.md) |
+| Status effect (13) | `mythicupgrades:jade_aura` | [Mythic Upgrades](../entries/mythic-upgrades.md) |
+| Status effect (13) | `mythicupgrades:charged` | [Mythic Upgrades](../entries/mythic-upgrades.md) |
+| Status effect (13) | `mythicupgrades:blood_thirst` | [Mythic Upgrades](../entries/mythic-upgrades.md) |
+| Status effect (13) | `mythicupgrades:miasma` | [Mythic Upgrades](../entries/mythic-upgrades.md) |
+| Status effect (13) | `mythicupgrades:freeze` | [Mythic Upgrades](../entries/mythic-upgrades.md) |
+| Status effect (13) | `mythicupgrades:arcane_aura` | [Mythic Upgrades](../entries/mythic-upgrades.md) |
+| Status effect (13) | `mythicupgrades:necoium_share` | [Mythic Upgrades](../entries/mythic-upgrades.md) |
+| Status effect (13) | `mythicupgrades:ice_shield` | [Mythic Upgrades](../entries/mythic-upgrades.md) |
+| Status effect (13) | `mythicupgrades:topaz_reaction` | [Mythic Upgrades](../entries/mythic-upgrades.md) |
+| Status effect (13) | `mythicupgrades:damage_deflection` | [Mythic Upgrades](../entries/mythic-upgrades.md) |
+| Status effect (13) | `mythicupgrades:lethal_incubation` | [Mythic Upgrades](../entries/mythic-upgrades.md) |
+| Status effect (2) | `yungscavebiomes:buffeted` | [YUNG's Cave Biomes (Forge/NeoForge)](../entries/yungs-cave-biomes.md) |
+| Status effect (2) | `yungscavebiomes:frost` | [YUNG's Cave Biomes (Forge/NeoForge)](../entries/yungs-cave-biomes.md) |
+| Status effects | `modulargolems:{maledictus_rage,mechanical_force,mechanical_mobility}` | [modulargolems](../entries/modulargolems.md) |
+| Status effects | `theoreticalsciences:{contradiction,decoherence,dimensional_bleed,dissolution,fracture,frame_drag,grey_goo,hollowing,imperfection,infinite_regress,inflammation,information_loss,law_flux,limit,lithostatic_pressure,magnetized,metastasis,mirror_plague,mirrored,nanite_infection,radiation_sickness,reality_destabilisation,rewind,seismic_vertigo,spaghettification,temporal_dissonance,time_dilation,vacuum_decay,variance,ward_overload,well_fed}` | [theoretical-sciences](../entries/theoretical-sciences.md) |
+| Status effects | `reinhardtshbm:{bang,death,lead_poisoning,mutation,phosphorus_burn,potion_sickness,radaway,radx,stability,taint}` | [reinhardts-hbm-neoforgeport](../entries/reinhardts-hbm-neoforgeport.md) |
+| Status effects | `grandsigil:{bound,transfixed}` | [Apex Arcana — Iron's Spells 'n Spellbooks Addon](../entries/apex-arcana-irons-spells-n-spellbooks-addon.md) |
+| Status effects | `createnuclear:{iodine,radiation}` | [createnuclear](../entries/createnuclear.md) |
+| Status effects | `mekanismelements:{radiation_resistance,sensory_paralysis}` | [mekanism-elements](../entries/mekanism-elements.md) |
+| Status effects | `excessive_utilities:{doom,gravity,greek_fire,love,oily,purging,relapse,second_chance}` | [excessive-utilities](../entries/excessive-utilities.md) |
+| Status effects (1) | `netherexp:{absorption_immunity,betrayed,darkness_immunity,fire_resistance_immunity,haste_immunity,hunger_immunity,infested_immunity,invisibility_immunity,jump_boost_immunity,levitation_immunity,luck_immunity,mining_fatigue_immunity,oozing_deterrent,poison_immunity,regeneration_immunity}` | [jadens-nether-expansion](../entries/jadens-nether-expansion.md) |
+| Status effects (2) | `netherexp:{resistance_immunity,slow_falling_immunity,slowness_immunity,soul_speed,speed_immunity,strength_immunity,unluck_immunity,water_breathing_immunity,weakness_immunity,weaving_deterrent,wind_charged_deterrent,wither_immunity}` | [jadens-nether-expansion](../entries/jadens-nether-expansion.md) |
+| Sticky | `eternal_starlight:sticky` | [eternal-starlight](../entries/eternal-starlight.md) |
+| Stimulating Surge | `born_in_chaos_v1:stimulatingsurge` | [born-in-chaos](../entries/born-in-chaos.md) |
+| Stimulation | `born_in_chaos_v1:stimulation` | [born-in-chaos](../entries/born-in-chaos.md) |
+| Stone Persistence | `born_in_chaos_v1:stone_persistence` | [born-in-chaos](../entries/born-in-chaos.md) |
+| Storm | `storm` | [Kaelo's Gems — Apotheosis Addon](../entries/kaelos-gems-apotheosis-addon.md) |
+| Stormburst | `cataclysm_nouveau:glyph_storm_burst` | [Cataclysm & Nouveau](../entries/cataclysm-nouveau.md) |
+| Storm Eye | `kaelos_gems:kaelos/storm_eye_{rare,normal,common}_{common,rare,epic}` | [Kaelo's Gems — Apotheosis Addon](../entries/kaelos-gems-apotheosis-addon.md) |
+| Storm Serpents | `cataclysm_nouveau:glyph_storm_serpent` | [Cataclysm & Nouveau](../entries/cataclysm-nouveau.md) |
+| Stormy / of Tempestuous Squalls | `irons_apothic:elemental/school_aero/attribute` | [Apotheosis x Iron's Spellbooks Compat](../entries/apotheosis-x-irons-spellbooks-compat.md) |
+| Stranglehold | `born_in_chaos_v1:stranglehold` | [born-in-chaos](../entries/born-in-chaos.md) |
+| Streaming / of Liquid Channeling | `irons_apothic:elemental/school_hydro/mana_cost` | [Apotheosis x Iron's Spellbooks Compat](../entries/apotheosis-x-irons-spellbooks-compat.md) |
+| Streamlined | `apothic_compats:dart_shooter/attribute/streamlined` | [Apothic Compats](../entries/apothic-compats.md) |
+| Streamlined | `apothic_compats:dart_shooter/attribute/ancient/streamlined` | [Apothic Compats](../entries/apothic-compats.md) |
+| Stress Drive | `create_spellbook:stress_drive` | [Arcane Kinetics](../entries/arcane-kinetics.md) |
+| Stuffed | `not_enough_glyphs:stuffed` | [Not Enough Glyphs](../entries/not-enough-glyphs.md) |
+| Stun | `born_in_chaos_v1:stun` | [born-in-chaos](../entries/born-in-chaos.md) |
 | Stun | `armageddon_mod:stun` | [Armageddon](../entries/armageddon.md) |
+| Stunned | `simplymore:stun` | [Simply More](../entries/simply-more.md) |
+| Stunning Strike | `born_in_chaos_v1:stunning_strike` | [born-in-chaos](../entries/born-in-chaos.md) |
+| Submerged | `apothic_compats:curios/attribute/ancient/submerged` | [Apothic Compats](../entries/apothic-compats.md) |
+| Submerged | `apothic_compats:curios/attribute/submerged` | [Apothic Compats](../entries/apothic-compats.md) |
+| Suit presets | `marvel:{iron_man_mark_11,iron_man_mark_15,iron_man_mark_17,iron_man_mark_19,iron_man_mark_20,iron_man_mark_21,iron_man_mark_22,iron_man_mark_23,iron_man_mark_24,iron_man_mark_25,iron_man_mark_28,iron_man_mark_30,iron_man_mark_33,iron_man_mark_35,iron_man_mark_37,iron_man_mark_38,iron_man_mark_39,iron_man_mark_42,iron_man_mark_43,iron_patriot,war_machine_mark_2}` | [Marvel Superheroes](../entries/marvel-superheroes.md) |
 | Summit | `apotheosis:progression/summit` | [Datapacks and forced resource packs](../pack/datapacks.md) |
+| Summon Carminite Golem | `twilight_spellbooks:summon_carminite_golem` | [Spellbooks Of Twilight: Iron's Spells x The Twilight Forest Addon](../entries/spellbooks-of-twilight-irons-spells-x-the-twilight.md) |
+| Summon Death Library | `twilight_spellbooks:summon_death_library` | [Spellbooks Of Twilight: Iron's Spells x The Twilight Forest Addon](../entries/spellbooks-of-twilight-irons-spells-x-the-twilight.md) |
+| Summon Loyal Zombie | `twilight_spellbooks:summon_loyal_zombie` | [Spellbooks Of Twilight: Iron's Spells x The Twilight Forest Addon](../entries/spellbooks-of-twilight-irons-spells-x-the-twilight.md) |
+| Summon Minotaur Herd | `twilight_spellbooks:summon_minotaurs` | [Spellbooks Of Twilight: Iron's Spells x The Twilight Forest Addon](../entries/spellbooks-of-twilight-irons-spells-x-the-twilight.md) |
+| Summon Winter Wolves | `twilight_spellbooks:summon_winter_wolves` | [Spellbooks Of Twilight: Iron's Spells x The Twilight Forest Addon](../entries/spellbooks-of-twilight-irons-spells-x-the-twilight.md) |
+| Sun Blessing | `celestial_enchantments:sun_blessing` | [Celestial Enchantments](../entries/celestial-enchantments.md) |
+| Sunblock | `mowziesmobs:sunblock` | [Mowzie's Mobs](../entries/mowzies-mobs.md) |
 | Sunburn | `armageddon_mod:sunburn` | [Armageddon](../entries/armageddon.md) |
+| Sunderblade | `arcane_mag:jing_ting_charge` | [ArcaneMag](../entries/arcanemag.md) |
+| Sundering | `apothic_attributes:sundering` | [Apothic Attributes](../entries/apothic-attributes.md) |
+| Sunfall | `grandsigil:sunfall` | [Apex Arcana — Iron's Spells 'n Spellbooks Addon](../entries/apex-arcana-irons-spells-n-spellbooks-addon.md) |
+| Sun Mask Shard | `kaelos_gems:kaelos/sun_mask_shard_{rare,normal,common}_{common,rare,epic}` | [Kaelo's Gems — Apotheosis Addon](../entries/kaelos-gems-apotheosis-addon.md) |
+| Sun's Blessing | `mowziesmobs:suns_blessing` | [Mowzie's Mobs](../entries/mowzies-mobs.md) |
+| Supersonic | `apothic_compats:gun/spell/shockwave` | [Apothic Compats](../entries/apothic-compats.md) |
+| Supersonic | `apothic_compats:gun/spell/ancient/shockwave` | [Apothic Compats](../entries/apothic-compats.md) |
+| Suppressed | `celestial_enchantments:suppressed` | [Celestial Enchantments](../entries/celestial-enchantments.md) |
+| Suppression Blade | `celestial_enchantments:suppression_blade` | [Celestial Enchantments](../entries/celestial-enchantments.md) |
+| Survival Instinct | `apotheosis_modern_ragnarok:survival_instinct` | [Apotheosis Modern Ragnarok: Zero](../entries/apotheosis-modern-ragnarok.md) |
+| Sweet Madness | `born_in_chaos_v1:sweet_madness` | [born-in-chaos](../entries/born-in-chaos.md) |
+| Swift | `fallen_gems_affixes:staffs/mob_effect/swift` | [Fallen Gems & Affixes](../entries/fallen-gems-affixes.md) |
+| Swift Lash | `eternal_starlight:swift_lash` | [eternal-starlight](../entries/eternal-starlight.md) |
+| Swiftstep | `kaelos_gems:kaelos/swiftstep_{rare,normal,common}_{common,rare,epic}` | [Kaelo's Gems — Apotheosis Addon](../entries/kaelos-gems-apotheosis-addon.md) |
+| Swift Strikes | `unusualend:swift_strikes` | [unusual-end](../entries/unusual-end.md) |
+| Symmetrical / of Perfect Balance | `irons_apothic:elemental/school_symmetry/attribute` | [Apotheosis x Iron's Spellbooks Compat](../entries/apotheosis-x-irons-spellbooks-compat.md) |
+| Tablet of Arcane Permanence | `ars_additions:ritual_chunk_loading` | [Ars Additions](../entries/ars-additions.md) |
+| Tablet of Attraction | `ars_elemental:ritual_attraction` | [Ars Elemental](../entries/ars-elemental.md) |
+| Tablet of Conjure Island: Archwood Forest | `ars_elemental:ritual_archwood_forest` | [Ars Elemental](../entries/ars-elemental.md) |
+| Tablet of Deep Excavation | `ars_arcane_matrix:chunk_excavation` | [Ars Arcane Matrix](../entries/ars-arcane-matrix.md) |
+| Tablet of Fast Squirrels | `ars_elemental:ritual_squirrels` | [Ars Elemental](../entries/ars-elemental.md) |
+| Tablet of Forestation - Archwood | `ars_elemental:ritual_archwood_forestation` | [Ars Elemental](../entries/ars-elemental.md) |
+| Tablet of Forgotten Call | `ars_arcane_matrix:rare_creature_summoning` | [Ars Arcane Matrix](../entries/ars-arcane-matrix.md) |
+| Tablet of Locate Structure | `ars_additions:ritual_locate_structure` | [Ars Additions](../entries/ars-additions.md) |
+| Tablet of Pollination | `ars_elemental:ritual_pollination` | [Ars Elemental](../entries/ars-elemental.md) |
+| Tablet of Zapping | `ars_elemental:ritual_tesla_coil` | [Ars Elemental](../entries/ars-elemental.md) |
+| Tactical Dash | `arcane_mag:tactical_dash` | [ArcaneMag](../entries/arcanemag.md) |
+| Tearing | `eternal_starlight:tearing` | [eternal-starlight](../entries/eternal-starlight.md) |
+| Tear Rain | `twilight_arcana:tear_rain` | [Twilight Arcana - Twilight Forest x Iron's Spells](../entries/twilight-arcana.md) |
+| Teary | `eternal_starlight:teary` | [eternal-starlight](../entries/eternal-starlight.md) |
+| Technocrat's / of Industrial Sorcery | `irons_apothic:elemental/school_technomancy/technocrat` | [Apotheosis x Iron's Spellbooks Compat](../entries/apotheosis-x-irons-spellbooks-compat.md) |
+| Technomancy (`aces_spell_utils:technomancy`) | `aces_spell_utils:technomancy` | [Ace's Spell Utils](../entries/aces-spell-utils.md) |
+| Technomantic / of Mechanical Mastery | `irons_apothic:elemental/school_technomancy/attribute` | [Apotheosis x Iron's Spellbooks Compat](../entries/apotheosis-x-irons-spellbooks-compat.md) |
+| Telepathic | `apothic_compats:gun/ancient/telepathic` | [Apothic Compats](../entries/apothic-compats.md) |
+| Telepathic | `apothic_compats:gun/telepathic` | [Apothic Compats](../entries/apothic-compats.md) |
+| Telepathic / of Space and Time | `irons_apothic:telepathic` | [Apotheosis x Iron's Spellbooks Compat](../entries/apotheosis-x-irons-spellbooks-compat.md) |
+| Tempest Shard | `kaelos_gems:kaelos/tempest_{rare,normal,common}_{common,rare,epic}` | [Kaelo's Gems — Apotheosis Addon](../entries/kaelos-gems-apotheosis-addon.md) |
+| Terraformer's / of High Mountains | `irons_apothic:elemental/school_nature/terraformer` | [Apotheosis x Iron's Spellbooks Compat](../entries/apotheosis-x-irons-spellbooks-compat.md) |
+| Terrible Chakram | `aquamirae_nouveau:glyph_terrible_chakram` | [Aquamirae & Nouveau](../entries/aquamirae-nouveau.md) |
+| Terrifying Presence | `born_in_chaos_v1:terrifying_presence` | [born-in-chaos](../entries/born-in-chaos.md) |
+| The Colosseum | `grandsigil:colosseum` | [Apex Arcana — Iron's Spells 'n Spellbooks Addon](../entries/apex-arcana-irons-spells-n-spellbooks-addon.md) |
+| The Gaze | `grandsigil:the_gaze` | [Apex Arcana — Iron's Spells 'n Spellbooks Addon](../entries/apex-arcana-irons-spells-n-spellbooks-addon.md) |
+| The Source of Sin | `celestial_enchantments:the_source_of_sin` | [Celestial Enchantments](../entries/celestial-enchantments.md) |
+| The Stilled World | `grandsigil:stilled_world` | [Apex Arcana — Iron's Spells 'n Spellbooks Addon](../entries/apex-arcana-irons-spells-n-spellbooks-addon.md) |
+| Thousand Blades | `grandsigil:thousand_blades` | [Apex Arcana — Iron's Spells 'n Spellbooks Addon](../entries/apex-arcana-irons-spells-n-spellbooks-addon.md) |
+| Thread of Reach | `ars_additions:thread_reach` | [Ars Additions](../entries/ars-additions.md) |
+| Thundercloud | `cataclysm_nouveau:glyph_thunder_cloud` | [Cataclysm & Nouveau](../entries/cataclysm-nouveau.md) |
+| Thunder Dragon | `grandsigil:thunder_dragon` | [Apex Arcana — Iron's Spells 'n Spellbooks Addon](../entries/apex-arcana-irons-spells-n-spellbooks-addon.md) |
+| Thunderous / of Chain Lightning | `irons_apothic:magic_weapons/spell/thunderous` | [Apotheosis x Iron's Spellbooks Compat](../entries/apotheosis-x-irons-spellbooks-compat.md) |
+| Thunder Stream | `arcane_mag:thunder_stream` | [ArcaneMag](../entries/arcanemag.md) |
+| Thunderstrike Combo | `cataclysm_nouveau:glyph_thunder_combo` | [Cataclysm & Nouveau](../entries/cataclysm-nouveau.md) |
+| Thunderstruck | `apothic_compats:scythe/ancient/thunderstruck` | [Apothic Compats](../entries/apothic-compats.md) |
+| Thunderstruck | `apothic_compats:staff/ancient/thunderstruck` | [Apothic Compats](../entries/apothic-compats.md) |
+| Thunderstruck | `apothic_compats:scythe/thunderstruck` | [Apothic Compats](../entries/apothic-compats.md) |
+| Thunderstruck | `apothic_compats:staff/thunderstruck` | [Apothic Compats](../entries/apothic-compats.md) |
+| Tidal / of Surging Currents | `irons_apothic:elemental/school_hydro/attribute` | [Apotheosis x Iron's Spellbooks Compat](../entries/apotheosis-x-irons-spellbooks-compat.md) |
+| Tidal / of Trident Volleys | `irons_apothic:ranged/spell/water_trident` | [Apotheosis x Iron's Spellbooks Compat](../entries/apotheosis-x-irons-spellbooks-compat.md) |
+| Tidal Tentacle | `cataclysm_nouveau:glyph_tidal_tentacle` | [Cataclysm & Nouveau](../entries/cataclysm-nouveau.md) |
+| Tide's Blessing | `twilightmortisbows:tides_blessing` | [Epic Fight × Twilight Forest Compat](../entries/epic-fight-twilight-forest-compat.md) |
 | Titan's Insigna | `armageddon_mod:titan_insigna` | [KubeJS scripts](../pack/kubejs-scripts.md) |
+| Too Heavy Gear | `epicfight_poise:too_heavy_gear` | [Epic Fight: BK's Poise & Stance](../entries/epic-fight-bks-poise-stance.md) |
+| Tornado Tempest | `twilightmortisbows:peacock_tempest` | [Epic Fight × Twilight Forest Compat](../entries/epic-fight-twilight-forest-compat.md) |
+| Toughness Penetration | `celestial_core:toughness_penetration` | [Celestial Core](../entries/celestial-core.md) |
+| Tracing | `eternal_starlight:tracing` | [eternal-starlight](../entries/eternal-starlight.md) |
+| Trailing projectile | `not_enough_glyphs:trail` | [Not Enough Glyphs](../entries/not-enough-glyphs.md) |
+| Trauma Absorption | `celestial_enchantments:trauma_absorption` | [Celestial Enchantments](../entries/celestial-enchantments.md) |
+| Travellers modifiers (1) | `twilightforest:{agile_ranger,all_night_goggles,aquatic_agility,arrow_magnetism,auto_repair,double_jump,efficient_eater,gradual_glide,haste,high_jump,item_display,perfect_dodge,red_thread_vision,side_step}` | [the-twilight-forest](../entries/the-twilight-forest.md) |
+| Travellers modifiers (2) | `twilightforest:{slimy_soles,stealth,step_up,straight_ahead,swap_hotbar,swap_hotbar_ability,swift_swim,unrestrained,water_walk,zoom}` | [the-twilight-forest](../entries/the-twilight-forest.md) |
+| Trident's Curse | `twilightmortisbows:tridents_curse` | [Epic Fight × Twilight Forest Compat](../entries/epic-fight-twilight-forest-compat.md) |
+| Triple Abyss Blast | `cataclysm_nouveau:glyph_abyss_triple_blast` | [Cataclysm & Nouveau](../entries/cataclysm-nouveau.md) |
+| Turtle Assimilation | `celestial_enchantments:turtle_assimilation` | [Celestial Enchantments](../entries/celestial-enchantments.md) |
+| Twilight | `twilight_arcana:twilight` | [Twilight Arcana - Twilight Forest x Iron's Spells](../entries/twilight-arcana.md) |
+| Twilight Beam | `twilightmortisbows:twilight_beam` | [Epic Fight × Twilight Forest Compat](../entries/epic-fight-twilight-forest-compat.md) |
+| Twilight Bolt | `twilightmortisbows:twilight_bolt` | [Epic Fight × Twilight Forest Compat](../entries/epic-fight-twilight-forest-compat.md) |
+| Twilight Bolt | `twilight_spellbooks:twilight_bolt` | [Spellbooks Of Twilight: Iron's Spells x The Twilight Forest Addon](../entries/spellbooks-of-twilight-irons-spells-x-the-twilight.md) |
+| Tyrant Form | `apotheosis_modern_ragnarok:tyranny` | [Apotheosis Modern Ragnarok: Zero](../entries/apotheosis-modern-ragnarok.md) |
+| Ubiquitous | `farmers_spell:phantom_loot` | [Farmer's Spell 'n Spell Book](../entries/farmers-spell.md) |
+| Umbral / of Shadow Weaving | `irons_apothic:elemental/school_shadow/mana_cost` | [Apotheosis x Iron's Spellbooks Compat](../entries/apotheosis-x-irons-spellbooks-compat.md) |
 | Uncooked Steel Dust | `modern_industrialization:uncooked_steel_dust` | [Modern Industrialization](../entries/modern-industrialization.md) |
+| Undead / of the Skeleton King | `irons_apothic:elemental/school_blood/attribute` | [Apotheosis x Iron's Spellbooks Compat](../entries/apotheosis-x-irons-spellbooks-compat.md) |
+| Undead Summonundead | `born_in_chaos_v1:undead_summonun` | [born-in-chaos](../entries/born-in-chaos.md) |
+| Unity With Darkness | `born_in_chaos_v1:unity_with_darkness` | [born-in-chaos](../entries/born-in-chaos.md) |
+| Unstable Blade | `celestial_enchantments:unstable_blade` | [Celestial Enchantments](../entries/celestial-enchantments.md) |
+| Unstable Charge | `arcane_mag:unstable_charge` | [ArcaneMag](../entries/arcanemag.md) |
+| Unyielding | `celestial_core:unyielding` | [Celestial Core](../entries/celestial-core.md) |
+| Upward Pick | `celestial_enchantments:upward_pick` | [Celestial Enchantments](../entries/celestial-enchantments.md) |
+| Ur-Ghast Tears | `twilight_arcana:ur_ghast_tears` | [Twilight Arcana - Twilight Forest x Iron's Spells](../entries/twilight-arcana.md) |
+| Vampire Slash | `celestial_enchantments:vampire_slash` | [Celestial Enchantments](../entries/celestial-enchantments.md) |
+| Vampiric | `apothic_compats:staff/melee/attribute/vampiric` | [Apothic Compats](../entries/apothic-compats.md) |
+| Vampiric | `apothic_compats:curios/attribute/ancient/vampiric` | [Apothic Compats](../entries/apothic-compats.md) |
+| Vampiric | `apothic_compats:staff/melee/attribute/ancient/vampiric` | [Apothic Compats](../entries/apothic-compats.md) |
+| Vampiric | `apothic_compats:scythe/attribute/vampiric` | [Apothic Compats](../entries/apothic-compats.md) |
+| Vampiric | `apothic_compats:curios/attribute/vampiric` | [Apothic Compats](../entries/apothic-compats.md) |
+| Vampiric | `apothic_compats:scythe/attribute/ancient/vampiric` | [Apothic Compats](../entries/apothic-compats.md) |
+| Vampiric / of Bloodletting | `irons_apothic:magic_weapons/attribute/vampiric` | [Apotheosis x Iron's Spellbooks Compat](../entries/apotheosis-x-irons-spellbooks-compat.md) |
+| Vampiric Touch | `born_in_chaos_v1:vampiric_touch` | [born-in-chaos](../entries/born-in-chaos.md) |
+| Vandalous | `apothic_compats:scythe/attribute/ancient/vandalous` | [Apothic Compats](../entries/apothic-compats.md) |
+| Vandalous | `apothic_compats:staff/melee/attribute/vandalous` | [Apothic Compats](../entries/apothic-compats.md) |
+| Vandalous | `apothic_compats:curios/attribute/ancient/vandalous` | [Apothic Compats](../entries/apothic-compats.md) |
+| Vandalous | `apothic_compats:staff/melee/attribute/ancient/vandalous` | [Apothic Compats](../entries/apothic-compats.md) |
+| Vandalous | `apothic_compats:curios/attribute/vandalous` | [Apothic Compats](../entries/apothic-compats.md) |
+| Vandalous | `apothic_compats:scythe/attribute/vandalous` | [Apothic Compats](../entries/apothic-compats.md) |
+| Venom | `simplymore:venom` | [Simply More](../entries/simply-more.md) |
+| Venomous | `fallen_gems_affixes:shield/mob_effect/venom` | [Fallen Gems & Affixes](../entries/fallen-gems-affixes.md) |
+| Venomous | `apothic_compats:gun/spell/ancient/poison_arrow` | [Apothic Compats](../entries/apothic-compats.md) |
+| Venomous | `apothic_compats:gun/spell/poison_arrow` | [Apothic Compats](../entries/apothic-compats.md) |
+| Venomous / of Poisoned Volleys | `irons_apothic:ranged/spell/poison_arrow` | [Apotheosis x Iron's Spellbooks Compat](../entries/apotheosis-x-irons-spellbooks-compat.md) |
+| Verdant Form | `apotheosis_modern_ragnarok:verdant_ruin` | [Apotheosis Modern Ragnarok: Zero](../entries/apotheosis-modern-ragnarok.md) |
+| Vigorous / of Mental Agility | `irons_apothic:magic_weapons/attribute/vigorous` | [Apotheosis x Iron's Spellbooks Compat](../entries/apotheosis-x-irons-spellbooks-compat.md) |
+| Violent | `apothic_compats:staff/melee/attribute/ancient/violent` | [Apothic Compats](../entries/apothic-compats.md) |
+| Violent | `apothic_compats:gun/attribute/violent` | [Apothic Compats](../entries/apothic-compats.md) |
+| Violent | `apothic_compats:scythe/attribute/violent` | [Apothic Compats](../entries/apothic-compats.md) |
+| Violent | `apothic_compats:scythe/attribute/ancient/violent` | [Apothic Compats](../entries/apothic-compats.md) |
+| Violent | `celestial_core:violent` | [Celestial Core](../entries/celestial-core.md) |
+| Violent | `apothic_compats:staff/melee/attribute/violent` | [Apothic Compats](../entries/apothic-compats.md) |
+| Violent | `apothic_compats:gun/attribute/ancient/violent` | [Apothic Compats](../entries/apothic-compats.md) |
+| Virulence | `apothic_compats:melee/mob_effect/ancient/virulence` | [Apothic Compats](../entries/apothic-compats.md) |
+| Virulence | `apothic_compats:ranged/mob_effect/ancient/virulence` | [Apothic Compats](../entries/apothic-compats.md) |
+| Virulence | `apothic_compats:melee/mob_effect/virulence` | [Apothic Compats](../entries/apothic-compats.md) |
+| Virulence | `apothic_compats:ranged/mob_effect/virulence` | [Apothic Compats](../entries/apothic-compats.md) |
+| Visceral / of Vein Ripping | `irons_apothic:melee/spell/vein_ripper` | [Apotheosis x Iron's Spellbooks Compat](../entries/apotheosis-x-irons-spellbooks-compat.md) |
+| Vital Siphon | `twilightmortisbows:vital_siphon` | [Epic Fight × Twilight Forest Compat](../entries/epic-fight-twilight-forest-compat.md) |
+| Voidborne / of Esoteric Secrets | `irons_apothic:elemental/school_ender/attribute` | [Apotheosis x Iron's Spellbooks Compat](../entries/apotheosis-x-irons-spellbooks-compat.md) |
+| Void Chain | `celestial_enchantments:void_chain` | [Celestial Enchantments](../entries/celestial-enchantments.md) |
 | Void Flame | `armageddon_mod:void_flame` | [Armageddon](../entries/armageddon.md) |
+| Void Howitzer | `cataclysm_nouveau:glyph_void_howitzer` | [Cataclysm & Nouveau](../entries/cataclysm-nouveau.md) |
+| Void Lash | `twilightmortisbows:void_lash` | [Epic Fight × Twilight Forest Compat](../entries/epic-fight-twilight-forest-compat.md) |
+| Void Protection | `celestial_enchantments:void_protection` | [Celestial Enchantments](../entries/celestial-enchantments.md) |
+| Void Rune | `cataclysm_nouveau:glyph_void_rune` | [Cataclysm & Nouveau](../entries/cataclysm-nouveau.md) |
+| Void Scatter Arrow | `cataclysm_nouveau:glyph_void_scatter_arrow` | [Cataclysm & Nouveau](../entries/cataclysm-nouveau.md) |
+| Void Seer's / of Forbidden Power | `irons_apothic:elemental/school_ender/void_seers` | [Apotheosis x Iron's Spellbooks Compat](../entries/apotheosis-x-irons-spellbooks-compat.md) |
+| Void-touched | `apothic_compats:gun/spell/magic_arrow` | [Apothic Compats](../entries/apothic-compats.md) |
+| Void-touched | `apothic_compats:gun/spell/ancient/magic_arrow` | [Apothic Compats](../entries/apothic-compats.md) |
+| Void-touched / of Ender Marks | `irons_apothic:ranged/spell/magic_arrow` | [Apotheosis x Iron's Spellbooks Compat](../entries/apotheosis-x-irons-spellbooks-compat.md) |
+| Void Vortex | `cataclysm_nouveau:glyph_void_vortex` | [Cataclysm & Nouveau](../entries/cataclysm-nouveau.md) |
+| Volatile / of Wild Magics | `irons_apothic:magic_weapons/attribute/volatile` | [Apotheosis x Iron's Spellbooks Compat](../entries/apotheosis-x-irons-spellbooks-compat.md) |
+| Volley | `netherexp:volley` | [jadens-nether-expansion](../entries/jadens-nether-expansion.md) |
+| Voltaic Pulse | `kryzenth:voltaic_pulse` | [kryzenth](../entries/kryzenth.md) |
+| Volume | `deeperdarker:volume` | [deeperdarker](../entries/deeperdarker.md) |
+| Voodoo | `companions:voodoo` | [companions-mod](../entries/companions-mod.md) |
+| Vulnerability | `arcane_mag:vulnerability` | [ArcaneMag](../entries/arcanemag.md) |
 | Wanderer's Fallen Shard | `armageddon_mod:wanderers_fallen_shard` | [KubeJS scripts](../pack/kubejs-scripts.md) |
+| Warded | `apothic_compats:armor/attribute/ward_capacity` | [Apothic Compats](../entries/apothic-compats.md) |
+| Warded | `apothic_compats:armor/attribute/ancient/ward_capacity` | [Apothic Compats](../entries/apothic-compats.md) |
+| Warded Evil | `simplymore:grotesque_ward` | [Simply More](../entries/simply-more.md) |
+| Ward Pulse | `twilightmortisbows:ward_pulse` | [Epic Fight × Twilight Forest Compat](../entries/epic-fight-twilight-forest-compat.md) |
+| Ward Seal | `kaelos_gems:kaelos/ward_seal_{rare,normal,common}_{common,rare,epic}` | [Kaelo's Gems — Apotheosis Addon](../entries/kaelos-gems-apotheosis-addon.md) |
+| Wardstone | `kaelos_gems:kaelos/wardstone_{rare,normal,common}_{common,rare,epic}` | [Kaelo's Gems — Apotheosis Addon](../entries/kaelos-gems-apotheosis-addon.md) |
+| Warlock's / of Binding Pacts | `irons_apothic:elemental/school_shadow/warlocks` | [Apotheosis x Iron's Spellbooks Compat](../entries/apotheosis-x-irons-spellbooks-compat.md) |
+| Warped | `infernalexp:warped` | [infernal-expansion-redux](../entries/infernal-expansion-redux.md) |
+| Warped Tenacity | `unusualend:warped_tenacity` | [unusual-end](../entries/unusual-end.md) |
+| Water Jet Origin | `ars_elemental:water_jet` | [Ars Elemental](../entries/ars-elemental.md) |
+| Water Spear | `cataclysm_nouveau:glyph_water_spear` | [Cataclysm & Nouveau](../entries/cataclysm-nouveau.md) |
+| Water Walking | `cataclysm_nouveau:glyph_water_walking` | [Cataclysm & Nouveau](../entries/cataclysm-nouveau.md) |
+| Water Walking | `cataclysm_nouveau:water_walking` | [Cataclysm & Nouveau](../entries/cataclysm-nouveau.md) |
+| Watery Grave | `ars_elemental:watery_grave` | [Ars Elemental](../entries/ars-elemental.md) |
+| Wave | `cataclysm_nouveau:glyph_wave` | [Cataclysm & Nouveau](../entries/cataclysm-nouveau.md) |
+| Weakening | `apothic_compats:scythe/mob_effect/weakening` | [Apothic Compats](../entries/apothic-compats.md) |
+| Weakening | `fallen_gems_affixes:staffs/mob_effect/weakening` | [Fallen Gems & Affixes](../entries/fallen-gems-affixes.md) |
+| Weakening | `apothic_compats:staff/melee/mob_effect/weakening` | [Apothic Compats](../entries/apothic-compats.md) |
+| Weakening | `apothic_compats:scythe/mob_effect/ancient/weakening` | [Apothic Compats](../entries/apothic-compats.md) |
+| Weakening | `apothic_compats:staff/melee/mob_effect/ancient/weakening` | [Apothic Compats](../entries/apothic-compats.md) |
+| Whimsy | `supplementaries:whimsy` | [Supplementaries](../entries/supplementaries.md) |
+| Whirling Axe Blade | `cataclysm_nouveau:glyph_axe_blade` | [Cataclysm & Nouveau](../entries/cataclysm-nouveau.md) |
+| Whispering / of Eldritch Hoarding | `irons_apothic:elemental/school_eldritch/mana_cost` | [Apotheosis x Iron's Spellbooks Compat](../entries/apotheosis-x-irons-spellbooks-compat.md) |
+| White Altar Bloom | `farmers_spell:white_case_bloom` | [Farmer's Spell 'n Spell Book](../entries/farmers-spell.md) |
+| Wicked Apple | `farmers_spell:bad_apple` | [Farmer's Spell 'n Spell Book](../entries/farmers-spell.md) |
+| Windswept | `apothic_compats:gun/attribute/windswept` | [Apothic Compats](../entries/apothic-compats.md) |
+| Windswept | `apothic_compats:dart_shooter/attribute/windswept` | [Apothic Compats](../entries/apothic-compats.md) |
+| Windswept | `apothic_compats:staff/ranged/attribute/windswept` | [Apothic Compats](../entries/apothic-compats.md) |
+| Windswept | `apothic_compats:curios/attribute/windswept` | [Apothic Compats](../entries/apothic-compats.md) |
+| Windswept | `apothic_compats:potato_cannon/attribute/ancient/windswept` | [Apothic Compats](../entries/apothic-compats.md) |
+| Windswept | `apothic_compats:dart_shooter/attribute/ancient/windswept` | [Apothic Compats](../entries/apothic-compats.md) |
+| Windswept | `apothic_compats:gun/attribute/ancient/windswept` | [Apothic Compats](../entries/apothic-compats.md) |
+| Windswept | `apothic_compats:staff/ranged/attribute/ancient/windswept` | [Apothic Compats](../entries/apothic-compats.md) |
+| Windswept | `apothic_compats:potato_cannon/attribute/windswept` | [Apothic Compats](../entries/apothic-compats.md) |
+| Windswept | `apothic_compats:curios/attribute/ancient/windswept` | [Apothic Compats](../entries/apothic-compats.md) |
+| Winter Oath | `winter_oath` | [Kaelo's Gems — Apotheosis Addon](../entries/kaelos-gems-apotheosis-addon.md) |
+| Wisdom of Minerva | `patakos_bosses:minerva_wisdom` | [patakos-bosses](../entries/patakos-bosses.md) |
+| Wither Howitzer | `cataclysm_nouveau:glyph_wither_howitzer` | [Cataclysm & Nouveau](../entries/cataclysm-nouveau.md) |
+| Withering Blade | `celestial_enchantments:withering_blade` | [Celestial Enchantments](../entries/celestial-enchantments.md) |
+| Withering Fate | `simplymore:withering_fate` | [Simply More](../entries/simply-more.md) |
+| Withering / of Reactive Withering | `irons_apothic:armor/spell/wither_skull` | [Apotheosis x Iron's Spellbooks Compat](../entries/apotheosis-x-irons-spellbooks-compat.md) |
+| Wither Missile | `cataclysm_nouveau:glyph_wither_missile` | [Cataclysm & Nouveau](../entries/cataclysm-nouveau.md) |
+| Wither Resistance | `born_in_chaos_v1:wither_resistance` | [born-in-chaos](../entries/born-in-chaos.md) |
+| Wither Smoke | `cataclysm_nouveau:glyph_wither_smoke` | [Cataclysm & Nouveau](../entries/cataclysm-nouveau.md) |
+| Wizarding | `apothic_compats:staff/melee/attribute/wizarding` | [Apothic Compats](../entries/apothic-compats.md) |
+| Wizarding | `apothic_compats:staff/melee/attribute/ancient/wizarding` | [Apothic Compats](../entries/apothic-compats.md) |
+| Words of Wisdom | `celestial_enchantments:words_of_wisdom` | [Celestial Enchantments](../entries/celestial-enchantments.md) |
+| World Tree | `grandsigil:world_tree` | [Apex Arcana — Iron's Spells 'n Spellbooks Addon](../entries/apex-arcana-irons-spells-n-spellbooks-addon.md) |
+| Wounded | `simplymore:wounded` | [Simply More](../entries/simply-more.md) |
+| Wraith | `wraith` | [Kaelo's Gems — Apotheosis Addon](../entries/kaelos-gems-apotheosis-addon.md) |
+| Wrought Rivet | `kaelos_gems:kaelos/wrought_rivet_{rare,normal,common}_{common,rare,epic}` | [Kaelo's Gems — Apotheosis Addon](../entries/kaelos-gems-apotheosis-addon.md) |
+| Yinglong Intercept Support (In Development) | `arcane_mag:lizhi_yan` | [ArcaneMag](../entries/arcanemag.md) |
+| Youthful | `apothic_spawners:youthful` | [Apothic Spawners](../entries/apothic-spawners.md) |
+| Zephyrous / of Howling Gales | `irons_apothic:elemental/school_wind/attribute` | [Apotheosis x Iron's Spellbooks Compat](../entries/apotheosis-x-irons-spellbooks-compat.md) |

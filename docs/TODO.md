@@ -4,6 +4,8 @@ The single list of open work. Details live in the linked docs — this file is t
 
 ## Needs your input (blocking)
 
+- [ ] **The story cannot be finished in survival** — two hard blocks: the Elvenite Paladin needs the End, which opens only after it dies (P1), and `oritech:black_hole_block` cannot be obtained (P2). Proof, and 16 smaller problems, in the [connection check](mods/reference/CONNECTIONS.md).
+- [ ] **Finish four mod reference pages** — Konkrete, Melody, FancyMenu, and Drippy Loading Screen need their jars, which `scripts/update_prism.py` downloads. See [HANDOFF.md](mods/reference/HANDOFF.md).
 - [ ] **Balance-tuning values + placement** — 6 mods from the phase 3 follow-up (Oritech energy ~2–4×, MI FE:EU 10→16, Create Enchantment Industry 30→50/60→100, Apotheosis `miners_fervor` 5→1, Just Dire Things time-wand 100→750 RF, Curios offset skipped). Oritech and MI interact through FE, so decide those two together. Placement is part of the same decision: server-balance items belong in `defaultconfigs/`, which does not exist yet.
 - [ ] **R2: want server-operator policy in the pack at all?** (Ultimine permissions, spawn rules, machine tick speeds.) If no, document *why* there is no `defaultconfigs/` so the absence reads as a decision. Overlaps the placement question above — answer once.
 - [ ] **R1: permission for a scratch packwiz test** — does `side` work on non-mod index entries? Decides whether the 5 client-only configs in the server zip get a manifest fix or a `pack_artifacts.py` filter.

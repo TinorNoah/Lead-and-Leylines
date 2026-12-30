@@ -2,8 +2,1164 @@
 
 # Weapons and vehicles
 
-0 rows from the "Weapons and vehicles" tables. The page has the details.
+1157 rows from the "Weapons and vehicles" tables. The page has the details.
 
 | Name | ID | Page |
 |---|---|---|
-
+| 10mmAUTO | `tacz:10mm` | [Classics Reborn (TaCZ)](../entries/tacz-classics-reborn.md) |
+| 10mm Bullet | `ronmc:10mm` | [Weapons and Tactics (TaCZ)](../entries/tacz-weapons-and-tactics.md) |
+| 12.7x55mm  [Entity Eraser bullet] | `ccrp:127x55_entity_eraser` | [Classics Reborn (TaCZ)](../entries/tacz-classics-reborn.md) |
+| 12.7x55mm Subsonic | `ccrp:127x55` | [Classics Reborn (TaCZ)](../entries/tacz-classics-reborn.md) |
+| 12GA Brake | `ronmc:12ga_brake` | [Weapons and Tactics (TaCZ)](../entries/tacz-weapons-and-tactics.md) |
+| 19.5x55mm HE Rocket | `ccrp:195x55` | [Classics Reborn (TaCZ)](../entries/tacz-classics-reborn.md) |
+| .227 Sig Fury | `elitex:sig_fury_ammo` | [Elite X Quality Guns](../entries/elite-x-quality-guns.md) |
+| 2x Green Dot Sight | `elitex:2x_green_dot_sight` | [Elite X Quality Guns](../entries/elite-x-quality-guns.md) |
+| .300 Winchester Magnum | `ccrp:300wm` | [Classics Reborn (TaCZ)](../entries/tacz-classics-reborn.md) |
+| 357 Magnum | `ronmc:357_magnum` | [Weapons and Tactics (TaCZ)](../entries/tacz-weapons-and-tactics.md) |
+| .357 Snubnose | `ronmc:357_snub` | [Weapons and Tactics (TaCZ)](../entries/tacz-weapons-and-tactics.md) |
+| .40S&W | `ccrp:40sw` | [Classics Reborn (TaCZ)](../entries/tacz-classics-reborn.md) |
+| .44 Magnum | `ccrp:44mag` | [Classics Reborn (TaCZ)](../entries/tacz-classics-reborn.md) |
+| .45-70 Gov't | `pointblank:pbext_4570govt` | [Point Blank Official Extension: Extended Edition](../entries/point-blank-official-point-blank-extended-edition.md) |
+| 4.7x43mm Caseless | `ccrp:47x43caseless` | [Classics Reborn (TaCZ)](../entries/tacz-classics-reborn.md) |
+| 509 | `ronmc:509` | [Weapons and Tactics (TaCZ)](../entries/tacz-weapons-and-tactics.md) |
+| 5.45x39mm 7N39 | `ccrp:545x39_7n39` | [Classics Reborn (TaCZ)](../entries/tacz-classics-reborn.md) |
+| 5.45x39mm 7N40 | `ccrp:545x39_7n40` | [Classics Reborn (TaCZ)](../entries/tacz-classics-reborn.md) |
+| 5.45x39mm BP | `ccrp:545x39_bp` | [Classics Reborn (TaCZ)](../entries/tacz-classics-reborn.md) |
+| 5.45x39mm multi-warhead cartridge | `ccrp:545x39_beans` | [Classics Reborn (TaCZ)](../entries/tacz-classics-reborn.md) |
+| 5.45x39mm PS | `ccrp:545x39_ps` | [Classics Reborn (TaCZ)](../entries/tacz-classics-reborn.md) |
+| 5.56x45mm M855A1 EPR | `ccrp:556x45_m855a1` | [Classics Reborn (TaCZ)](../entries/tacz-classics-reborn.md) |
+| 5.56x45mm M855A2-F IA | `ccrp:556x45_m855a2_f` | [Classics Reborn (TaCZ)](../entries/tacz-classics-reborn.md) |
+| 5.56x45mm M855 FMJ | `ccrp:556x45_m855` | [Classics Reborn (TaCZ)](../entries/tacz-classics-reborn.md) |
+| 5.56x45mm M995 AP | `ccrp:556x45_m995` | [Classics Reborn (TaCZ)](../entries/tacz-classics-reborn.md) |
+| 5.56x45mm SOST | `ccrp:556x45_sost` | [Classics Reborn (TaCZ)](../entries/tacz-classics-reborn.md) |
+| 5.56x45mm Training Bullet | `ronmc:train_556x45` | [Weapons and Tactics (TaCZ)](../entries/tacz-weapons-and-tactics.md) |
+| 57Center | AR57 | `ccrp:ar57` | [Classics Reborn (TaCZ)](../entries/tacz-classics-reborn.md) |
+| 57 USG | `ronmc:57usg` | [Weapons and Tactics (TaCZ)](../entries/tacz-weapons-and-tactics.md) |
+| 5.8x42mm DBX95 | `ccrp:58x42_dbx95` | [Classics Reborn (TaCZ)](../entries/tacz-classics-reborn.md) |
+| 5.8x42mm DPB191 | `ccrp:58x42_dpb191` | [Classics Reborn (TaCZ)](../entries/tacz-classics-reborn.md) |
+| 5.8x42mm DVC12 | `ccrp:58x42_dvc12` | [Classics Reborn (TaCZ)](../entries/tacz-classics-reborn.md) |
+| 5.8x42mm DVX12 | `ccrp:58x42_dvx12` | [Classics Reborn (TaCZ)](../entries/tacz-classics-reborn.md) |
+| 590M Shotgun | `ronmc:590m` | [Weapons and Tactics (TaCZ)](../entries/tacz-weapons-and-tactics.md) |
+| 6.5 Creedmoor | `ronmc:65x48` | [Weapons and Tactics (TaCZ)](../entries/tacz-weapons-and-tactics.md) |
+| 6.5x48mm Creedmoor | `ccrp:65cm` | [Classics Reborn (TaCZ)](../entries/tacz-classics-reborn.md) |
+| .68 Pepperball | `ronmc:68pepperball` | [Weapons and Tactics (TaCZ)](../entries/tacz-weapons-and-tactics.md) |
+| 6.8x51mm TVCM | `ccrp:68x51tvcm` | [Classics Reborn (TaCZ)](../entries/tacz-classics-reborn.md) |
+| 7.62x51 Bullet | `ronmc:762x51` | [Weapons and Tactics (TaCZ)](../entries/tacz-weapons-and-tactics.md) |
+| 7.62x51mm M61 | `ccrp:762x51_m61` | [Classics Reborn (TaCZ)](../entries/tacz-classics-reborn.md) |
+| 7.62x51mm M80 | `ccrp:762x51_m80` | [Classics Reborn (TaCZ)](../entries/tacz-classics-reborn.md) |
+| 7.62x51mm M948 SLAP | `ccrp:762x51_m948_slap` | [Classics Reborn (TaCZ)](../entries/tacz-classics-reborn.md) |
+| 7.62x51mm M993 | `ccrp:762x51_m993` | [Classics Reborn (TaCZ)](../entries/tacz-classics-reborn.md) |
+| 7.63x25mm Mauser | `tacz:763mauser` | [Classics Reborn (TaCZ)](../entries/tacz-classics-reborn.md) |
+| 870 CQB | `ronmc:870cqb` | [Weapons and Tactics (TaCZ)](../entries/tacz-weapons-and-tactics.md) |
+| 9mm Training Bullet | `ronmc:train_9mm` | [Weapons and Tactics (TaCZ)](../entries/tacz-weapons-and-tactics.md) |
+| 9x39mm | `pointblank:pbext_9x39mm` | [Point Blank Official Extension: Extended Edition](../entries/point-blank-official-point-blank-extended-edition.md) |
+| 9x39mm Subsonic rifle ammunition | `tacz:9x39` | [Classics Reborn (TaCZ)](../entries/tacz-classics-reborn.md) |
+| A-22B Chao | `pointblank:cp2077_kang_tao_a22b_chao` | [Cyberpunk 2077 Guns for Vic's Point Blank](../entries/cyberpunk-2077-guns-for-vics-point-blank.md) |
+| AAC | Honey Badger | `ccrp:aac_honeybadger` | [Classics Reborn (TaCZ)](../entries/tacz-classics-reborn.md) |
+| Add-Vantage | `pointblank:cp2077_addvantage` | [Cyberpunk 2077 Guns for Vic's Point Blank](../entries/cyberpunk-2077-guns-for-vics-point-blank.md) |
+| Add-Vantage (Black) | `pointblank:cp2077_addvantage_black` | [Cyberpunk 2077 Guns for Vic's Point Blank](../entries/cyberpunk-2077-guns-for-vics-point-blank.md) |
+| Advanced NBC Filter | `tacz_tactical_breaching:advanced_nbc_filter` | [TaCZ Tactical Breaching](../entries/tacz-tactical-breaching.md) |
+| Agaou | `pointblank:cp2077_tomahawk_agaou` | [Cyberpunk 2077 Guns for Vic's Point Blank](../entries/cyberpunk-2077-guns-for-vics-point-blank.md) |
+| AI&CAMG | AWM  ["Elysium"Permanent magnet acceleration kit] | `ccrp:ai_awm_elysium` | [Classics Reborn (TaCZ)](../entries/tacz-classics-reborn.md) |
+| Air Blade | `celestial_invoker:air_blade` | [Celestial Core](../entries/celestial-core.md) |
+| AI&Remington | AICS R700 | `ccrp:aics_m700` | [Classics Reborn (TaCZ)](../entries/tacz-classics-reborn.md) |
+| AK-47 | `csplus:ak47` | [CS+ Gun Pack (TaCZ)](../entries/tacz-cs.md) |
+| AK47 | `elitex:ak47` | [Elite X Quality Guns](../entries/elite-x-quality-guns.md) |
+| AK-47 | `mcs2:cs_ak` | [MCS2 Gunpack (TaCZ)](../entries/tacz-mcs2-gunpack.md) |
+| AK47 | `daffas_arsenal:ak47` | [Daffa's Arsenal (TaCZ)](../entries/tacz-addons-daffas-arsenal.md) |
+| AK47 | Abyssal Apparition | `mcs2:cs_ak_abyssal_apparition` | [MCS2 Gunpack (TaCZ)](../entries/tacz-mcs2-gunpack.md) |
+| AK47 | Asiimov | `mcs2:cs_ak_asiimov` | [MCS2 Gunpack (TaCZ)](../entries/tacz-mcs2-gunpack.md) |
+| AK-47 (CS:GO) | `csplus:ak47_csgo` | [CS+ Gun Pack (TaCZ)](../entries/tacz-cs.md) |
+| AK47 | Elite Build | `mcs2:cs_ak_elite_build` | [MCS2 Gunpack (TaCZ)](../entries/tacz-mcs2-gunpack.md) |
+| AK-47 | Fire Serpent | `mcs2:cs_ak_fire_serpent` | [MCS2 Gunpack (TaCZ)](../entries/tacz-mcs2-gunpack.md) |
+| AK47 | Green Laminate | `mcs2:cs_ak_green_laminate` | [MCS2 Gunpack (TaCZ)](../entries/tacz-mcs2-gunpack.md) |
+| AK47-Hero's Miracle | `ccrp:ak47_spent_bullet` | [Classics Reborn (TaCZ)](../entries/tacz-classics-reborn.md) |
+| AK47 Special  (Signature) | `daffas_arsenal:ak472nd` | [Daffa's Arsenal (TaCZ)](../entries/tacz-addons-daffas-arsenal.md) |
+| AK47 | Vulcan | `mcs2:cs_ak_vulcan` | [MCS2 Gunpack (TaCZ)](../entries/tacz-mcs2-gunpack.md) |
+| AKM | `pointblank:pbext_akm` | [Point Blank Official Extension: Extended Edition](../entries/point-blank-official-point-blank-extended-edition.md) |
+| AKM-74S | `pointblank:pbext_akm74s` | [Point Blank Official Extension: Extended Edition](../entries/point-blank-official-point-blank-extended-edition.md) |
+| AKMN Dust Cover | `ccrp:ak_dust_cover` | [Classics Reborn (TaCZ)](../entries/tacz-classics-reborn.md) |
+| AKS-74U | `daffas_arsenal:aks74u` | [Daffa's Arsenal (TaCZ)](../entries/tacz-addons-daffas-arsenal.md) |
+| AKS-74U | `pointblank:pbext_aks74u` | [Point Blank Official Extension: Extended Edition](../entries/point-blank-official-point-blank-extended-edition.md) |
+| AK Tactical | `daffas_arsenal:aksopmod` | [Daffa's Arsenal (TaCZ)](../entries/tacz-addons-daffas-arsenal.md) |
+| Akx105 | `elitex:akx105` | [Elite X Quality Guns](../entries/elite-x-quality-guns.md) |
+| AM-17 SBR | `ccrp:am17` | [Classics Reborn (TaCZ)](../entries/tacz-classics-reborn.md) |
+| Ambition | `pointblank:cp2077_arasaka_jkex2_kenshin_spy` | [Cyberpunk 2077 Guns for Vic's Point Blank](../entries/cyberpunk-2077-guns-for-vics-point-blank.md) |
+| Amnesty | `pointblank:cp2077_malorian_arms_overture_cassidy` | [Cyberpunk 2077 Guns for Vic's Point Blank](../entries/cyberpunk-2077-guns-for-vics-point-blank.md) |
+| AN94 | `elitex:an94` | [Elite X Quality Guns](../entries/elite-x-quality-guns.md) |
+| Angled grip | `elitex:angled_grip` | [Elite X Quality Guns](../entries/elite-x-quality-guns.md) |
+| Angled Grip | `ronmc:angled_grip` | [Weapons and Tactics (TaCZ)](../entries/tacz-weapons-and-tactics.md) |
+| APC9 | `daffas_arsenal:apacoba9` | [Daffa's Arsenal (TaCZ)](../entries/tacz-addons-daffas-arsenal.md) |
+| APC 9K Integrated silencer | `ccrp:muzzle_apc_9k_silencer` | [Classics Reborn (TaCZ)](../entries/tacz-classics-reborn.md) |
+| APC9K Pro G | `ccrp:apc_9k_pro_g` | [Classics Reborn (TaCZ)](../entries/tacz-classics-reborn.md) |
+| APC9 SD | `daffas_arsenal:apacoba9_sup` | [Daffa's Arsenal (TaCZ)](../entries/tacz-addons-daffas-arsenal.md) |
+| Apparition | `pointblank:cp2077_arasaka_jkex2_kenshin_frank` | [Cyberpunk 2077 Guns for Vic's Point Blank](../entries/cyberpunk-2077-guns-for-vics-point-blank.md) |
+| AP Rocket | `cbc_at:ap_rocket_item` | [Create Big Cannons: Advanced Technologies](../entries/create-big-cannons-advanced-technologies.md) |
+| Arcane Staff | `arcane_mag:arcane_staff` | [ArcaneMag](../entries/arcanemag.md) |
+| Archangel | `pointblank:cp2077_malorian_arms_overture_kerry` | [Cyberpunk 2077 Guns for Vic's Point Blank](../entries/cyberpunk-2077-guns-for-vics-point-blank.md) |
+| ARIP | Sculpture of AstralLin | `ccrp:sculpture` | [Classics Reborn (TaCZ)](../entries/tacz-classics-reborn.md) |
+| Armor Piercing (AP) Heavy Autocannon Round | `cbc_at:ha_ap_item` | [Create Big Cannons: Advanced Technologies](../entries/create-big-cannons-advanced-technologies.md) |
+| Armor Piercing Discarding Sabot (APDS) Autocannon Round | `cbc_at:apds_item` | [Create Big Cannons: Advanced Technologies](../entries/create-big-cannons-advanced-technologies.md) |
+| Armor Piercing Discarding Sabot (APDS) Heavy Autocannon Round | `cbc_at:ha_apds_item` | [Create Big Cannons: Advanced Technologies](../entries/create-big-cannons-advanced-technologies.md) |
+| Armor Piercing Discarding Sabot Fin Stabilised (APDSFS) Autocannon Round | `cbc_at:apdsfs_item` | [Create Big Cannons: Advanced Technologies](../entries/create-big-cannons-advanced-technologies.md) |
+| Armor Piercing Discarding Sabot Fin Stabilized (APDSFS) Heavy Autocannon Round | `cbc_at:ha_apdsfs_item` | [Create Big Cannons: Advanced Technologies](../entries/create-big-cannons-advanced-technologies.md) |
+| Armor Tactical |  QBZ-191  XuanYuan Kit | `ccrp:type_192` | [Classics Reborn (TaCZ)](../entries/tacz-classics-reborn.md) |
+| A.R.M.S&CAMG | M4 SIR Systems | `ccrp:m4_ss` | [Classics Reborn (TaCZ)](../entries/tacz-classics-reborn.md) |
+| ARN-180 | `ronmc:arn` | [Weapons and Tactics (TaCZ)](../entries/tacz-weapons-and-tactics.md) |
+| ARP9 | `daffas_arsenal:harpa9` | [Daffa's Arsenal (TaCZ)](../entries/tacz-addons-daffas-arsenal.md) |
+| AR Raygun Supreme 9000 | `pointblank:cp2077_militech_ar_lexington` | [Cyberpunk 2077 Guns for Vic's Point Blank](../entries/cyberpunk-2077-guns-for-vics-point-blank.md) |
+| Arsenal | AF2011 | `ccrp:af2011` | [Classics Reborn (TaCZ)](../entries/tacz-classics-reborn.md) |
+| ARWC | `ronmc:arwc` | [Weapons and Tactics (TaCZ)](../entries/tacz-weapons-and-tactics.md) |
+| AS Val | `pointblank:pbext_asval` | [Point Blank Official Extension: Extended Edition](../entries/point-blank-official-point-blank-extended-edition.md) |
+| AS VAL MOD.4 Suppressor Cap | `ccrp:muzzle_silencer_mod4` | [Classics Reborn (TaCZ)](../entries/tacz-classics-reborn.md) |
+| Autocannon Muzzle Brake Cast Mould | `cbc_at:autocannon_muzzle_brake_mould` | [Create Big Cannons: Advanced Technologies](../entries/create-big-cannons-advanced-technologies.md) |
+| Autocannon Suppressor Cast Mould | `cbc_at:autocannon_silencer_mould` | [Create Big Cannons: Advanced Technologies](../entries/create-big-cannons-advanced-technologies.md) |
+| AUXUR Scope | `daffas_arsenal:scope_auxur` | [Daffa's Arsenal (TaCZ)](../entries/tacz-addons-daffas-arsenal.md) |
+| AWP | `mcs2:cs_awp` | [MCS2 Gunpack (TaCZ)](../entries/tacz-mcs2-gunpack.md) |
+| AWP | `csplus:awp` | [CS+ Gun Pack (TaCZ)](../entries/tacz-cs.md) |
+| AWP 4x Zoomer | `mcs2:awp_scope_black` | [MCS2 Gunpack (TaCZ)](../entries/tacz-mcs2-gunpack.md) |
+| AWP 4x Zoomer | `mcs2:awp_scope` | [MCS2 Gunpack (TaCZ)](../entries/tacz-mcs2-gunpack.md) |
+| AWP 4x Zoomer | `mcs2:awp_scope_dragon_lore` | [MCS2 Gunpack (TaCZ)](../entries/tacz-mcs2-gunpack.md) |
+| AWP | Dragon Lore | `mcs2:cs_awp_dragon_lore` | [MCS2 Gunpack (TaCZ)](../entries/tacz-mcs2-gunpack.md) |
+| AWP | Fade | `mcs2:cs_awp_fade` | [MCS2 Gunpack (TaCZ)](../entries/tacz-mcs2-gunpack.md) |
+| B1301 | `ronmc:b1301` | [Weapons and Tactics (TaCZ)](../entries/tacz-weapons-and-tactics.md) |
+| B1301 "Entryman" | `ronmc:entryman` | [Weapons and Tactics (TaCZ)](../entries/tacz-weapons-and-tactics.md) |
+| B5 Systems | Precision Stock | `ccrp:stock_b5_precision_stock` | [Classics Reborn (TaCZ)](../entries/tacz-classics-reborn.md) |
+| B5 Systems | Precision Stock-Sand | `ccrp:stock_b5_precision_stock_sand` | [Classics Reborn (TaCZ)](../entries/tacz-classics-reborn.md) |
+| B92X | `ronmc:b92x` | [Weapons and Tactics (TaCZ)](../entries/tacz-weapons-and-tactics.md) |
+| BADAG 9x39mm | `daffas_arsenal:939` | [Daffa's Arsenal (TaCZ)](../entries/tacz-addons-daffas-arsenal.md) |
+| Bald Eagle | `pointblank:cp2077_techtronika_metel_kurt` | [Cyberpunk 2077 Guns for Vic's Point Blank](../entries/cyberpunk-2077-guns-for-vics-point-blank.md) |
+| Basic Filter | `tacz_tactical_breaching:basic_filter` | [TaCZ Tactical Breaching](../entries/tacz-tactical-breaching.md) |
+| Bean Bag | `ronmc:bean_bag` | [Weapons and Tactics (TaCZ)](../entries/tacz-weapons-and-tactics.md) |
+| Beanbag Shotgun | `ronmc:beanbag_shot` | [Weapons and Tactics (TaCZ)](../entries/tacz-weapons-and-tactics.md) |
+| BelOMO | PSO-1 4x24 scope | `ccrp:scope_pso_1` | [Classics Reborn (TaCZ)](../entries/tacz-classics-reborn.md) |
+| Benelli | M4 Super90 & CAMG "Megalodon" Kit | `ccrp:camg_m1014` | [Classics Reborn (TaCZ)](../entries/tacz-classics-reborn.md) |
+| Benelli Super nova | `elitex:benelli_super` | [Elite X Quality Guns](../entries/elite-x-quality-guns.md) |
+| Blank Heart | `arcane_mag:blank_heart` | [ArcaneMag](../entries/arcanemag.md) |
+| Blue Folding Hanger | `daffas_arsenal:southeastmomssecretweapon2` | [Daffa's Arsenal (TaCZ)](../entries/tacz-addons-daffas-arsenal.md) |
+| Boat | `blueprint:boat` | [Blueprint](../entries/blueprint.md) |
+| Boat with Chest | `blueprint:chest_boat` | [Blueprint](../entries/blueprint.md) |
+| Boreal Bow | `twilight_spellbooks:boreal_bow` | [Spellbooks Of Twilight: Iron's Spells x The Twilight Forest Addon](../entries/spellbooks-of-twilight-irons-spells-x-the-twilight.md) |
+| Boreal Staff | `twilight_spellbooks:boreal_staff` | [Spellbooks Of Twilight: Iron's Spells x The Twilight Forest Addon](../entries/spellbooks-of-twilight-irons-spells-x-the-twilight.md) |
+| Borzaya | `pointblank:cp2077_techtronika_spt32_grad_borzaya` | [Cyberpunk 2077 Guns for Vic's Point Blank](../entries/cyberpunk-2077-guns-for-vics-point-blank.md) |
+| Breach Shotgun | `ronmc:shorty` | [Weapons and Tactics (TaCZ)](../entries/tacz-weapons-and-tactics.md) |
+| Breakthrough | `pointblank:cp2077_tsunami_nekomata_breakthrough` | [Cyberpunk 2077 Guns for Vic's Point Blank](../entries/cyberpunk-2077-guns-for-vics-point-blank.md) |
+| Bronze Autocannon Muzzle Brake | `cbc_at:bronze_autocannon_muzzle_brake` | [Create Big Cannons: Advanced Technologies](../entries/create-big-cannons-advanced-technologies.md) |
+| Bronze Autocannon Suppressor | `cbc_at:bronze_autocannon_silencer` | [Create Big Cannons: Advanced Technologies](../entries/create-big-cannons-advanced-technologies.md) |
+| Bronze Fume Extractor | `cbc_at:bronze_fume_extractor` | [Create Big Cannons: Advanced Technologies](../entries/create-big-cannons-advanced-technologies.md) |
+| Bronze Heavy Autocannon Barrel | `cbc_at:bronze_heavy_autocannon_barrel` | [Create Big Cannons: Advanced Technologies](../entries/create-big-cannons-advanced-technologies.md) |
+| Bronze Heavy Autocannon Breech | `cbc_at:bronze_heavy_autocannon_breech` | [Create Big Cannons: Advanced Technologies](../entries/create-big-cannons-advanced-technologies.md) |
+| Bronze Heavy Autocannon Manual Breech | `cbc_at:bronze_heavy_autocannon_qfbreech` | [Create Big Cannons: Advanced Technologies](../entries/create-big-cannons-advanced-technologies.md) |
+| Bronze Heavy Autocannon Muzzle Brake | `cbc_at:bronze_heavy_autocannon_muzzle_brake` | [Create Big Cannons: Advanced Technologies](../entries/create-big-cannons-advanced-technologies.md) |
+| Bronze Heavy Autocannon Recoil Spring | `cbc_at:bronze_heavy_autocannon_recoil_spring` | [Create Big Cannons: Advanced Technologies](../entries/create-big-cannons-advanced-technologies.md) |
+| Bronze Heavy Autocannon Suppressor | `cbc_at:bronze_heavy_autocannon_silencer` | [Create Big Cannons: Advanced Technologies](../entries/create-big-cannons-advanced-technologies.md) |
+| Bronze Muzzle Brake | `cbc_at:bronze_muzzle_brake` | [Create Big Cannons: Advanced Technologies](../entries/create-big-cannons-advanced-technologies.md) |
+| Bronze Rifled Barrel | `cbc_at:bronze_rifled_barrel` | [Create Big Cannons: Advanced Technologies](../entries/create-big-cannons-advanced-technologies.md) |
+| Bronze Rocket Pod | `cbc_at:bronze_rocket_pod_rail` | [Create Big Cannons: Advanced Technologies](../entries/create-big-cannons-advanced-technologies.md) |
+| Bronze Rocket Pod Breech | `cbc_at:bronze_rocket_pod_breech` | [Create Big Cannons: Advanced Technologies](../entries/create-big-cannons-advanced-technologies.md) |
+| Bronze Suppressor | `cbc_at:bronze_silencer` | [Create Big Cannons: Advanced Technologies](../entries/create-big-cannons-advanced-technologies.md) |
+| Bronze Twin Autocannon Barrel | `cbc_at:bronze_twin_autocannon_barrel` | [Create Big Cannons: Advanced Technologies](../entries/create-big-cannons-advanced-technologies.md) |
+| Bronze Twin Autocannon Breech | `cbc_at:bronze_twin_autocannon_breech` | [Create Big Cannons: Advanced Technologies](../entries/create-big-cannons-advanced-technologies.md) |
+| Bronze Twin Autocannon Muzzle Brake | `cbc_at:bronze_twin_autocannon_muzzle_brake` | [Create Big Cannons: Advanced Technologies](../entries/create-big-cannons-advanced-technologies.md) |
+| Bronze Twin Autocannon Recoil Spring | `cbc_at:bronze_twin_autocannon_recoil_spring` | [Create Big Cannons: Advanced Technologies](../entries/create-big-cannons-advanced-technologies.md) |
+| Bronze Twin Autocannon Suppressor | `cbc_at:bronze_twin_autocannon_silencer` | [Create Big Cannons: Advanced Technologies](../entries/create-big-cannons-advanced-technologies.md) |
+| Bronze Vertical Twin Autocannon Barrel | `cbc_at:bronze_vert_twin_autocannon_barrel` | [Create Big Cannons: Advanced Technologies](../entries/create-big-cannons-advanced-technologies.md) |
+| Bronze Vertical Twin Autocannon Breech | `cbc_at:bronze_vert_twin_autocannon_breech` | [Create Big Cannons: Advanced Technologies](../entries/create-big-cannons-advanced-technologies.md) |
+| Bronze Vertical Twin Autocannon Muzzle Brake | `cbc_at:bronze_vert_twin_autocannon_muzzle_brake` | [Create Big Cannons: Advanced Technologies](../entries/create-big-cannons-advanced-technologies.md) |
+| Bronze Vertical Twin Autocannon Recoil Spring | `cbc_at:bronze_vert_twin_autocannon_recoil_spring` | [Create Big Cannons: Advanced Technologies](../entries/create-big-cannons-advanced-technologies.md) |
+| Bronze Vertical Twin Autocannon Suppressor | `cbc_at:bronze_vert_twin_autocannon_silencer` | [Create Big Cannons: Advanced Technologies](../entries/create-big-cannons-advanced-technologies.md) |
+| Brownells&SRU | BRN-180[SARB-15 Bullpup Chassis] | `ccrp:brn_180_bullpup` | [Classics Reborn (TaCZ)](../entries/tacz-classics-reborn.md) |
+| B&T | Rotex-V Combat Silencer | `ccrp:muzzle_rotex5c` | [Classics Reborn (TaCZ)](../entries/tacz-classics-reborn.md) |
+| Built Up Nethersteel Rifled Barrel | `cbc_at:built_up_nethersteel_rifled_barrel` | [Create Big Cannons: Advanced Technologies](../entries/create-big-cannons-advanced-technologies.md) |
+| Built Up Nethersteel Suppressor | `cbc_at:built_up_nethersteel_silencer` | [Create Big Cannons: Advanced Technologies](../entries/create-big-cannons-advanced-technologies.md) |
+| Built Up Steel Rifled Barrel | `cbc_at:built_up_steel_rifled_barrel` | [Create Big Cannons: Advanced Technologies](../entries/create-big-cannons-advanced-technologies.md) |
+| Built Up Steel Suppressor | `cbc_at:built_up_steel_silencer` | [Create Big Cannons: Advanced Technologies](../entries/create-big-cannons-advanced-technologies.md) |
+| Byakko | `pointblank:cp2077_katana_wakako` | [Cyberpunk 2077 Guns for Vic's Point Blank](../entries/cyberpunk-2077-guns-for-vics-point-blank.md) |
+| CAMG&ARIP | Dexterous | `ccrp:camg_dexterous` | [Classics Reborn (TaCZ)](../entries/tacz-classics-reborn.md) |
+| CAMG | AUGA3 Wild Hunt Kit | `ccrp:aug_camg_kit` | [Classics Reborn (TaCZ)](../entries/tacz-classics-reborn.md) |
+| CAMG | Cheetah40 | `ccrp:camg_cheetah40` | [Classics Reborn (TaCZ)](../entries/tacz-classics-reborn.md) |
+| CAMG | Crow and Egret | `ccrp:crow_and_egret` | [Classics Reborn (TaCZ)](../entries/tacz-classics-reborn.md) |
+| CAMG | Hollow Red Dot | `ccrp:sight_camg_frameless` | [Classics Reborn (TaCZ)](../entries/tacz-classics-reborn.md) |
+| CAMG | Krait Battle Rifle | `ccrp:camg_krait` | [Classics Reborn (TaCZ)](../entries/tacz-classics-reborn.md) |
+| CAMG | M4 SOPMOD II | `ccrp:camg_m4_sopmod2` | [Classics Reborn (TaCZ)](../entries/tacz-classics-reborn.md) |
+| CAMG | MK18 | `ccrp:camg_mk18` | [Classics Reborn (TaCZ)](../entries/tacz-classics-reborn.md) |
+| CAMG | Requiem | `ccrp:requiem` | [Classics Reborn (TaCZ)](../entries/tacz-classics-reborn.md) |
+| CAMG | "Rhadamanthys"gas pressure regulator | `ccrp:muzzle_elysium_silencer` | [Classics Reborn (TaCZ)](../entries/tacz-classics-reborn.md) |
+| CAM Group | Rättvisa V308 | `ccrp:v308` | [Classics Reborn (TaCZ)](../entries/tacz-classics-reborn.md) |
+| CAMG | Samurai's Edge | `ccrp:samurai_edge` | [Classics Reborn (TaCZ)](../entries/tacz-classics-reborn.md) |
+| CAMG | [Silence Meteor] | `ccrp:silence_meteor` | [Classics Reborn (TaCZ)](../entries/tacz-classics-reborn.md) |
+| CAMG&Steyr | AUGA3-S | `ccrp:aug_a3s` | [Classics Reborn (TaCZ)](../entries/tacz-classics-reborn.md) |
+| Canted offset sights | `ronmc:canted` | [Weapons and Tactics (TaCZ)](../entries/tacz-weapons-and-tactics.md) |
+| Carmen | `pointblank:cp2077_darra_da8_umbra_paco` | [Cyberpunk 2077 Guns for Vic's Point Blank](../entries/cyberpunk-2077-guns-for-vics-point-blank.md) |
+| Carnage | `pointblank:cp2077_budget_arms_carnage` | [Cyberpunk 2077 Guns for Vic's Point Blank](../entries/cyberpunk-2077-guns-for-vics-point-blank.md) |
+| Carry Handle | `ronmc:m4_carry` | [Weapons and Tactics (TaCZ)](../entries/tacz-weapons-and-tactics.md) |
+| Caseless AP Shell | `cbc_at:armor_piercing_shell_caseless` | [Create Big Cannons: Advanced Technologies](../entries/create-big-cannons-advanced-technologies.md) |
+| Caseless AP Shot | `cbc_at:armor_piercing_caseless` | [Create Big Cannons: Advanced Technologies](../entries/create-big-cannons-advanced-technologies.md) |
+| Caseless Cluster Munition | `cbc_at:cluster_caseless` | [Create Big Cannons: Advanced Technologies](../entries/create-big-cannons-advanced-technologies.md) |
+| Caseless Fluid Shell | `cbc_at:fluid_shell_caseless` | [Create Big Cannons: Advanced Technologies](../entries/create-big-cannons-advanced-technologies.md) |
+| Caseless Grapeshot | `cbc_at:grapeshot_caseless` | [Create Big Cannons: Advanced Technologies](../entries/create-big-cannons-advanced-technologies.md) |
+| Caseless HE Shell | `cbc_at:high_explosive_caseless` | [Create Big Cannons: Advanced Technologies](../entries/create-big-cannons-advanced-technologies.md) |
+| Caseless Smoke Shell | `cbc_at:smoke_caseless` | [Create Big Cannons: Advanced Technologies](../entries/create-big-cannons-advanced-technologies.md) |
+| Caseless Solid Shot | `cbc_at:solid_caseless` | [Create Big Cannons: Advanced Technologies](../entries/create-big-cannons-advanced-technologies.md) |
+| Caselesss Shrapnel Shell | `cbc_at:shrapnel_caseless` | [Create Big Cannons: Advanced Technologies](../entries/create-big-cannons-advanced-technologies.md) |
+| Cast Iron Autocannon Muzzle Brake | `cbc_at:cast_iron_autocannon_muzzle_brake` | [Create Big Cannons: Advanced Technologies](../entries/create-big-cannons-advanced-technologies.md) |
+| Cast Iron Autocannon Suppressor | `cbc_at:cast_iron_autocannon_silencer` | [Create Big Cannons: Advanced Technologies](../entries/create-big-cannons-advanced-technologies.md) |
+| Cast Iron Fume Extractor | `cbc_at:cast_iron_fume_extractor` | [Create Big Cannons: Advanced Technologies](../entries/create-big-cannons-advanced-technologies.md) |
+| Cast Iron Heavy Autocannon Barrel | `cbc_at:cast_iron_heavy_autocannon_barrel` | [Create Big Cannons: Advanced Technologies](../entries/create-big-cannons-advanced-technologies.md) |
+| Cast Iron Heavy Autocannon Breech | `cbc_at:cast_iron_heavy_autocannon_breech` | [Create Big Cannons: Advanced Technologies](../entries/create-big-cannons-advanced-technologies.md) |
+| Cast Iron Heavy Autocannon Manual Breech | `cbc_at:cast_iron_heavy_autocannon_qfbreech` | [Create Big Cannons: Advanced Technologies](../entries/create-big-cannons-advanced-technologies.md) |
+| Cast Iron Heavy Autocannon Muzzle Brake | `cbc_at:cast_iron_heavy_autocannon_muzzle_brake` | [Create Big Cannons: Advanced Technologies](../entries/create-big-cannons-advanced-technologies.md) |
+| Cast Iron Heavy Autocannon Recoil Spring | `cbc_at:cast_iron_heavy_autocannon_recoil_spring` | [Create Big Cannons: Advanced Technologies](../entries/create-big-cannons-advanced-technologies.md) |
+| Cast Iron Heavy Autocannon Suppressor | `cbc_at:cast_iron_heavy_autocannon_silencer` | [Create Big Cannons: Advanced Technologies](../entries/create-big-cannons-advanced-technologies.md) |
+| Cast Iron Muzzle Brake | `cbc_at:cast_iron_muzzle_brake` | [Create Big Cannons: Advanced Technologies](../entries/create-big-cannons-advanced-technologies.md) |
+| Cast Iron Rifled Barrel | `cbc_at:cast_iron_rifled_barrel` | [Create Big Cannons: Advanced Technologies](../entries/create-big-cannons-advanced-technologies.md) |
+| Cast Iron Rocket Pod | `cbc_at:cast_iron_rocket_pod_rail` | [Create Big Cannons: Advanced Technologies](../entries/create-big-cannons-advanced-technologies.md) |
+| Cast Iron Rocket Pod Breech | `cbc_at:cast_iron_rocket_pod_breech` | [Create Big Cannons: Advanced Technologies](../entries/create-big-cannons-advanced-technologies.md) |
+| Cast Iron Suppressor | `cbc_at:cast_iron_silencer` | [Create Big Cannons: Advanced Technologies](../entries/create-big-cannons-advanced-technologies.md) |
+| Cast Iron Twin Autocannon Barrel | `cbc_at:cast_iron_twin_autocannon_barrel` | [Create Big Cannons: Advanced Technologies](../entries/create-big-cannons-advanced-technologies.md) |
+| Cast Iron Twin Autocannon Breech | `cbc_at:cast_iron_twin_autocannon_breech` | [Create Big Cannons: Advanced Technologies](../entries/create-big-cannons-advanced-technologies.md) |
+| Cast Iron Twin Autocannon Muzzle Brake | `cbc_at:cast_iron_twin_autocannon_muzzle_brake` | [Create Big Cannons: Advanced Technologies](../entries/create-big-cannons-advanced-technologies.md) |
+| Cast Iron Twin Autocannon Recoil Spring | `cbc_at:cast_iron_twin_autocannon_recoil_spring` | [Create Big Cannons: Advanced Technologies](../entries/create-big-cannons-advanced-technologies.md) |
+| Cast Iron Twin Autocannon Suppressor | `cbc_at:cast_iron_twin_autocannon_silencer` | [Create Big Cannons: Advanced Technologies](../entries/create-big-cannons-advanced-technologies.md) |
+| Cast Iron Vertical Twin Autocannon Barrel | `cbc_at:cast_iron_vert_twin_autocannon_barrel` | [Create Big Cannons: Advanced Technologies](../entries/create-big-cannons-advanced-technologies.md) |
+| Cast Iron Vertical Twin Autocannon Breech | `cbc_at:cast_iron_vert_twin_autocannon_breech` | [Create Big Cannons: Advanced Technologies](../entries/create-big-cannons-advanced-technologies.md) |
+| Cast Iron Vertical Twin Autocannon Muzzle Brake | `cbc_at:cast_iron_vert_twin_autocannon_muzzle_brake` | [Create Big Cannons: Advanced Technologies](../entries/create-big-cannons-advanced-technologies.md) |
+| Cast Iron Vertical Twin Autocannon Recoil Spring | `cbc_at:cast_iron_vert_twin_autocannon_recoil_spring` | [Create Big Cannons: Advanced Technologies](../entries/create-big-cannons-advanced-technologies.md) |
+| Cast Iron Vertical Twin Autocannon Suppressor | `cbc_at:cast_iron_vert_twin_autocannon_silencer` | [Create Big Cannons: Advanced Technologies](../entries/create-big-cannons-advanced-technologies.md) |
+| Catahoula | `pointblank:cp2077_ha_4grit_catahoula` | [Cyberpunk 2077 Guns for Vic's Point Blank](../entries/cyberpunk-2077-guns-for-vics-point-blank.md) |
+| ccrp.attachment.oem_silencer.name | `ccrp:oem_silencer` | [Classics Reborn (TaCZ)](../entries/tacz-classics-reborn.md) |
+| ccrp.attachment.stock_191_default.name | `ccrp:stock_191_default` | [Classics Reborn (TaCZ)](../entries/tacz-classics-reborn.md) |
+| Cerberus Behavioral Component | `pointblank:cp2077_cerberus_behavioral_system` | [Cyberpunk 2077 Guns for Vic's Point Blank](../entries/cyberpunk-2077-guns-for-vics-point-blank.md) |
+| CGNL | NL545 GP | `ccrp:nl545` | [Classics Reborn (TaCZ)](../entries/tacz-classics-reborn.md) |
+| Chaos | `pointblank:cp2077_arasaka_jkex2_kenshin_royce` | [Cyberpunk 2077 Guns for Vic's Point Blank](../entries/cyberpunk-2077-guns-for-vics-point-blank.md) |
+| Charged AP Shell | `cbc_at:armor_piercing_shell_cartridge` | [Create Big Cannons: Advanced Technologies](../entries/create-big-cannons-advanced-technologies.md) |
+| Charged AP Shot | `cbc_at:armor_piercing_cartridge` | [Create Big Cannons: Advanced Technologies](../entries/create-big-cannons-advanced-technologies.md) |
+| Charged Cluster Munition | `cbc_at:cluster_cartridge` | [Create Big Cannons: Advanced Technologies](../entries/create-big-cannons-advanced-technologies.md) |
+| Charged Fluid Shell | `cbc_at:fluid_shell_cartridge` | [Create Big Cannons: Advanced Technologies](../entries/create-big-cannons-advanced-technologies.md) |
+| Charged Grapeshot | `cbc_at:grapeshot_cartridge` | [Create Big Cannons: Advanced Technologies](../entries/create-big-cannons-advanced-technologies.md) |
+| Charged HE Shell | `cbc_at:high_explosive_cartridge` | [Create Big Cannons: Advanced Technologies](../entries/create-big-cannons-advanced-technologies.md) |
+| Charged Shrapnel Shell | `cbc_at:shrapnel_cartridge` | [Create Big Cannons: Advanced Technologies](../entries/create-big-cannons-advanced-technologies.md) |
+| Charged Smoke Shell | `cbc_at:smoke_cartridge` | [Create Big Cannons: Advanced Technologies](../entries/create-big-cannons-advanced-technologies.md) |
+| Charged Solid Shot | `cbc_at:solid_cartridge` | [Create Big Cannons: Advanced Technologies](../entries/create-big-cannons-advanced-technologies.md) |
+| Cheetah | `pointblank:cp2077_ca_unity_angelica` | [Cyberpunk 2077 Guns for Vic's Point Blank](../entries/cyberpunk-2077-guns-for-vics-point-blank.md) |
+| Chimera Core | `pointblank:cp2077_chimera_core` | [Cyberpunk 2077 Guns for Vic's Point Blank](../entries/cyberpunk-2077-guns-for-vics-point-blank.md) |
+| Chinook | `pointblank:cp2077_tsunami_kyubi_chinook` | [Cyberpunk 2077 Guns for Vic's Point Blank](../entries/cyberpunk-2077-guns-for-vics-point-blank.md) |
+| Cima-Arms Modification Work Bench | `ccrp:workbench` | [Classics Reborn (TaCZ)](../entries/tacz-classics-reborn.md) |
+| ClearVue Mk.8 | `pointblank:cp2077_clearvue_mk8` | [Cyberpunk 2077 Guns for Vic's Point Blank](../entries/cyberpunk-2077-guns-for-vics-point-blank.md) |
+| Cluster Munition | `cbc_at:cluster` | [Create Big Cannons: Advanced Technologies](../entries/create-big-cannons-advanced-technologies.md) |
+| CMMG | MK47 DISSENT | `ccrp:mk47_dissent` | [Classics Reborn (TaCZ)](../entries/tacz-classics-reborn.md) |
+| Colt | CAR-15 | `ccrp:car_15` | [Classics Reborn (TaCZ)](../entries/tacz-classics-reborn.md) |
+| Colt M1911A1 | `elitex:colt_m1911x1` | [Elite X Quality Guns](../entries/elite-x-quality-guns.md) |
+| Colt M1911A1 From Black ops 1 | `elitex:bo1_1911` | [Elite X Quality Guns](../entries/elite-x-quality-guns.md) |
+| Colt | M231 FPW | `ccrp:m231` | [Classics Reborn (TaCZ)](../entries/tacz-classics-reborn.md) |
+| Colt | M4A1 Block2 FSP | `ccrp:m4_sopmod2_fsp` | [Classics Reborn (TaCZ)](../entries/tacz-classics-reborn.md) |
+| Colt Python | `pointblank:hl_coltpython` | [Point Blank Official Extension: Half-Life Pack](../entries/point-blank-official-extension-half-life-pack.md) |
+| Colt Python Laser Sight | `pointblank:hl_pythonlaser` | [Point Blank Official Extension: Half-Life Pack](../entries/point-blank-official-extension-half-life-pack.md) |
+| Colt | RO635 SMG | `ccrp:ro635` | [Classics Reborn (TaCZ)](../entries/tacz-classics-reborn.md) |
+| Combat Grip | `ronmc:combat_grip` | [Weapons and Tactics (TaCZ)](../entries/tacz-weapons-and-tactics.md) |
+| Compensator | `elitex:compensator` | [Elite X Quality Guns](../entries/elite-x-quality-guns.md) |
+| Comrade's Hammer | `pointblank:cp2077_techtronika_rt46_burya_comrade` | [Cyberpunk 2077 Guns for Vic's Point Blank](../entries/cyberpunk-2077-guns-for-vics-point-blank.md) |
+| Coronation | `pointblank:cp2077_techtronika_rt46_burya_king` | [Cyberpunk 2077 Guns for Vic's Point Blank](../entries/cyberpunk-2077-guns-for-vics-point-blank.md) |
+| CQO Kanone MINI Mk.72 | `pointblank:cp2077_cqo_kanone_mini_mk72` | [Cyberpunk 2077 Guns for Vic's Point Blank](../entries/cyberpunk-2077-guns-for-vics-point-blank.md) |
+| Crash | `pointblank:cp2077_malorian_arms_overture_river` | [Cyberpunk 2077 Guns for Vic's Point Blank](../entries/cyberpunk-2077-guns-for-vics-point-blank.md) |
+| Creative Heavy Autocannon Ammo Container | `cbc_at:creative_heavy_autocannon_ammo_box` | [Create Big Cannons: Advanced Technologies](../entries/create-big-cannons-advanced-technologies.md) |
+| Creative Icon | `elitex:creative_icon` | [Elite X Quality Guns](../entries/elite-x-quality-guns.md) |
+| Crimestopper | `pointblank:cp2077_tsunami_kappa_george` | [Cyberpunk 2077 Guns for Vic's Point Blank](../entries/cyberpunk-2077-guns-for-vics-point-blank.md) |
+| Crowbar | `pointblank:hl_crowbar` | [Point Blank Official Extension: Half-Life Pack](../entries/point-blank-official-extension-half-life-pack.md) |
+| CS/LR 42 SBR | `ccrp:cs_lr_42` | [Classics Reborn (TaCZ)](../entries/tacz-classics-reborn.md) |
+| CS/LR 43 SBR | `ccrp:cs_lr_43` | [Classics Reborn (TaCZ)](../entries/tacz-classics-reborn.md) |
+| CS/LR 44 DMR | `ccrp:cs_lr_44` | [Classics Reborn (TaCZ)](../entries/tacz-classics-reborn.md) |
+| csplus.attachment.awp_scope | `csplus:awp_scope` | [CS+ Gun Pack (TaCZ)](../entries/tacz-cs.md) |
+| Custom Laser | `ronmc:custom_laser` | [Weapons and Tactics (TaCZ)](../entries/tacz-weapons-and-tactics.md) |
+| D5 Copperhead | `pointblank:cp2077_nokota_d5_copperhead` | [Cyberpunk 2077 Guns for Vic's Point Blank](../entries/cyberpunk-2077-guns-for-vics-point-blank.md) |
+| D5 Sidewinder | `pointblank:cp2077_nokota_d5_sidewinder` | [Cyberpunk 2077 Guns for Vic's Point Blank](../entries/cyberpunk-2077-guns-for-vics-point-blank.md) |
+| DA8 Umbra | `pointblank:cp2077_darra_da8_umbra` | [Cyberpunk 2077 Guns for Vic's Point Blank](../entries/cyberpunk-2077-guns-for-vics-point-blank.md) |
+| DA8 Umbra x-MOD2 | `pointblank:cp2077_darra_da8_umbra_xmod2` | [Cyberpunk 2077 Guns for Vic's Point Blank](../entries/cyberpunk-2077-guns-for-vics-point-blank.md) |
+| Daffa's 8x Scope | `daffas_arsenal:scope_wawan2000` | [Daffa's Arsenal (TaCZ)](../entries/tacz-addons-daffas-arsenal.md) |
+| daffas_arsenal.attachment.laser_only.name | `daffas_arsenal:laser_only` | [Daffa's Arsenal (TaCZ)](../entries/tacz-addons-daffas-arsenal.md) |
+| daffas_arsenal.attachment.muzzle_silencer_bandage.name | `daffas_arsenal:muzzle_silencer_bandage` | [Daffa's Arsenal (TaCZ)](../entries/tacz-addons-daffas-arsenal.md) |
+| daffas_arsenal.attachment.reflect_digi_daw_2nd.name | `daffas_arsenal:reflect_digi_daw_2nd` | [Daffa's Arsenal (TaCZ)](../entries/tacz-addons-daffas-arsenal.md) |
+| daffas_arsenal.attachment.scope_g36.name | `daffas_arsenal:scope_g36` | [Daffa's Arsenal (TaCZ)](../entries/tacz-addons-daffas-arsenal.md) |
+| Daffa's Phone Battery | `daffas_arsenal:elektrikal` | [Daffa's Arsenal (TaCZ)](../entries/tacz-addons-daffas-arsenal.md) |
+| Daffa's Water | `daffas_arsenal:water` | [Daffa's Arsenal (TaCZ)](../entries/tacz-addons-daffas-arsenal.md) |
+| Daniel Defense | DD M4A1 | `ccrp:ddm4a1` | [Classics Reborn (TaCZ)](../entries/tacz-classics-reborn.md) |
+| Daniel Defense | DDM4 PDW | `ccrp:ddm4_pdw` | [Classics Reborn (TaCZ)](../entries/tacz-classics-reborn.md) |
+| Daniel Defense | DDM4 V7 | `ccrp:ddm4` | [Classics Reborn (TaCZ)](../entries/tacz-classics-reborn.md) |
+| Daniel Defense | DDM4 V7 Pro | `ccrp:ddm4_v7_pro` | [Classics Reborn (TaCZ)](../entries/tacz-classics-reborn.md) |
+| Daniel Defense | DD Stock | `ccrp:stock_dd_stock` | [Classics Reborn (TaCZ)](../entries/tacz-classics-reborn.md) |
+| DB-2 Satara | `pointblank:cp2077_rostovic_db2_satara` | [Cyberpunk 2077 Guns for Vic's Point Blank](../entries/cyberpunk-2077-guns-for-vics-point-blank.md) |
+| DB-2 Testera | `pointblank:cp2077_rostovic_db2_testera` | [Cyberpunk 2077 Guns for Vic's Point Blank](../entries/cyberpunk-2077-guns-for-vics-point-blank.md) |
+| DB-4 Igla | `pointblank:cp2077_rostovic_db4_igla` | [Cyberpunk 2077 Guns for Vic's Point Blank](../entries/cyberpunk-2077-guns-for-vics-point-blank.md) |
+| DB-4 Palica | `pointblank:cp2077_rostovic_db4_palica` | [Cyberpunk 2077 Guns for Vic's Point Blank](../entries/cyberpunk-2077-guns-for-vics-point-blank.md) |
+| Deagle Silencer | `ccrp:muzzle_deagle_long_barrel` | [Classics Reborn (TaCZ)](../entries/tacz-classics-reborn.md) |
+| Death and Taxes | `pointblank:cp2077_tsunami_nue_maiko` | [Cyberpunk 2077 Guns for Vic's Point Blank](../entries/cyberpunk-2077-guns-for-vics-point-blank.md) |
+| Decoded Cerberus Behavioral Component | `pointblank:cp2077_cerberus_behavioral_system_decoded` | [Cyberpunk 2077 Guns for Vic's Point Blank](../entries/cyberpunk-2077-guns-for-vics-point-blank.md) |
+| destiny.ammo.ammo_heavy.name | `destiny:ammo_heavy` | [Destiny Gun Pack (TaCZ)](../entries/tacz-destiny-gun-pack.md) |
+| destiny.ammo.ammo_primary.name | `destiny:ammo_primary` | [Destiny Gun Pack (TaCZ)](../entries/tacz-destiny-gun-pack.md) |
+| destiny.ammo.ammo_special.name | `destiny:ammo_special` | [Destiny Gun Pack (TaCZ)](../entries/tacz-destiny-gun-pack.md) |
+| destiny.ammo.exotic_engram.name | `destiny:exotic_engram` | [Destiny Gun Pack (TaCZ)](../entries/tacz-destiny-gun-pack.md) |
+| destiny.ammo.legendary_engram.name | `destiny:legendary_engram` | [Destiny Gun Pack (TaCZ)](../entries/tacz-destiny-gun-pack.md) |
+| destiny.attachment.450_rpm.name | `destiny:450_rpm` | [Destiny Gun Pack (TaCZ)](../entries/tacz-destiny-gun-pack.md) |
+| destiny.attachment.900_rpm.name | `destiny:900_rpm` | [Destiny Gun Pack (TaCZ)](../entries/tacz-destiny-gun-pack.md) |
+| destiny.attachment.bad_juju_perk.name | `destiny:bad_juju_perk` | [Destiny Gun Pack (TaCZ)](../entries/tacz-destiny-gun-pack.md) |
+| destiny.attachment.be_the_danger.name | `destiny:be_the_danger` | [Destiny Gun Pack (TaCZ)](../entries/tacz-destiny-gun-pack.md) |
+| destiny.attachment.black_hole.name | `destiny:black_hole` | [Destiny Gun Pack (TaCZ)](../entries/tacz-destiny-gun-pack.md) |
+| destiny.attachment.broadside.name | `destiny:broadside` | [Destiny Gun Pack (TaCZ)](../entries/tacz-destiny-gun-pack.md) |
+| destiny.attachment.cloudstrike_perk.name | `destiny:cloudstrike_perk` | [Destiny Gun Pack (TaCZ)](../entries/tacz-destiny-gun-pack.md) |
+| destiny.attachment.corruption.name | `destiny:corruption` | [Destiny Gun Pack (TaCZ)](../entries/tacz-destiny-gun-pack.md) |
+| destiny.attachment.crowd_control.name | `destiny:crowd_control` | [Destiny Gun Pack (TaCZ)](../entries/tacz-destiny-gun-pack.md) |
+| destiny.attachment.cursebringer.name | `destiny:cursebringer` | [Destiny Gun Pack (TaCZ)](../entries/tacz-destiny-gun-pack.md) |
+| destiny.attachment.dead_man_perk.name | `destiny:dead_man_perk` | [Destiny Gun Pack (TaCZ)](../entries/tacz-destiny-gun-pack.md) |
+| destiny.attachment.desperado.name | `destiny:desperado` | [Destiny Gun Pack (TaCZ)](../entries/tacz-destiny-gun-pack.md) |
+| destiny.attachment.devourer.name | `destiny:devourer` | [Destiny Gun Pack (TaCZ)](../entries/tacz-destiny-gun-pack.md) |
+| destiny.attachment.dornroschen.name | `destiny:dornroschen` | [Destiny Gun Pack (TaCZ)](../entries/tacz-destiny-gun-pack.md) |
+| destiny.attachment.dual_speed.name | `destiny:dual_speed` | [Destiny Gun Pack (TaCZ)](../entries/tacz-destiny-gun-pack.md) |
+| destiny.attachment.dynamite.name | `destiny:dynamite` | [Destiny Gun Pack (TaCZ)](../entries/tacz-destiny-gun-pack.md) |
+| destiny.attachment.explosive_payload.name | `destiny:explosive_payload` | [Destiny Gun Pack (TaCZ)](../entries/tacz-destiny-gun-pack.md) |
+| destiny.attachment.fabian_strategy_perk.name | `destiny:fabian_strategy_perk` | [Destiny Gun Pack (TaCZ)](../entries/tacz-destiny-gun-pack.md) |
+| destiny.attachment.fan_fire.name | `destiny:fan_fire` | [Destiny Gun Pack (TaCZ)](../entries/tacz-destiny-gun-pack.md) |
+| destiny.attachment.feeding_frenzy.name | `destiny:feeding_frenzy` | [Destiny Gun Pack (TaCZ)](../entries/tacz-destiny-gun-pack.md) |
+| destiny.attachment.firefly.name | `destiny:firefly` | [Destiny Gun Pack (TaCZ)](../entries/tacz-destiny-gun-pack.md) |
+| destiny.attachment.first_curse_perk.name | `destiny:first_curse_perk` | [Destiny Gun Pack (TaCZ)](../entries/tacz-destiny-gun-pack.md) |
+| destiny.attachment.hard_light_perk.name | `destiny:hard_light_perk` | [Destiny Gun Pack (TaCZ)](../entries/tacz-destiny-gun-pack.md) |
+| destiny.attachment.hawkmoon_lucky_perk.name | `destiny:hawkmoon_lucky_perk` | [Destiny Gun Pack (TaCZ)](../entries/tacz-destiny-gun-pack.md) |
+| destiny.attachment.hawkmoon_para_perk.name | `destiny:hawkmoon_para_perk` | [Destiny Gun Pack (TaCZ)](../entries/tacz-destiny-gun-pack.md) |
+| destiny.attachment.invective_perk.name | `destiny:invective_perk` | [Destiny Gun Pack (TaCZ)](../entries/tacz-destiny-gun-pack.md) |
+| destiny.attachment.inverse_relationship.name | `destiny:inverse_relationship` | [Destiny Gun Pack (TaCZ)](../entries/tacz-destiny-gun-pack.md) |
+| destiny.attachment.jade_rabbit_perk.name | `destiny:jade_rabbit_perk` | [Destiny Gun Pack (TaCZ)](../entries/tacz-destiny-gun-pack.md) |
+| destiny.attachment.legend_acrius_perk.name | `destiny:legend_acrius_perk` | [Destiny Gun Pack (TaCZ)](../entries/tacz-destiny-gun-pack.md) |
+| destiny.attachment.life_support.name | `destiny:life_support` | [Destiny Gun Pack (TaCZ)](../entries/tacz-destiny-gun-pack.md) |
+| destiny.attachment.lord_wolves_perk.name | `destiny:lord_wolves_perk` | [Destiny Gun Pack (TaCZ)](../entries/tacz-destiny-gun-pack.md) |
+| destiny.attachment.malice_perk.name | `destiny:malice_perk` | [Destiny Gun Pack (TaCZ)](../entries/tacz-destiny-gun-pack.md) |
+| destiny.attachment.markov_chain.name | `destiny:markov_chain` | [Destiny Gun Pack (TaCZ)](../entries/tacz-destiny-gun-pack.md) |
+| destiny.attachment.master.name | `destiny:master` | [Destiny Gun Pack (TaCZ)](../entries/tacz-destiny-gun-pack.md) |
+| destiny.attachment.master_of_arms.name | `destiny:master_of_arms` | [Destiny Gun Pack (TaCZ)](../entries/tacz-destiny-gun-pack.md) |
+| destiny.attachment.memento_mori.name | `destiny:memento_mori` | [Destiny Gun Pack (TaCZ)](../entries/tacz-destiny-gun-pack.md) |
+| destiny.attachment.micro_missile.name | `destiny:micro_missile` | [Destiny Gun Pack (TaCZ)](../entries/tacz-destiny-gun-pack.md) |
+| destiny.attachment.mida_perk.name | `destiny:mida_perk` | [Destiny Gun Pack (TaCZ)](../entries/tacz-destiny-gun-pack.md) |
+| destiny.attachment.montecarlo_method.name | `destiny:montecarlo_method` | [Destiny Gun Pack (TaCZ)](../entries/tacz-destiny-gun-pack.md) |
+| destiny.attachment.mulligan.name | `destiny:mulligan` | [Destiny Gun Pack (TaCZ)](../entries/tacz-destiny-gun-pack.md) |
+| destiny.attachment.no_backpack.name | `destiny:no_backpack` | [Destiny Gun Pack (TaCZ)](../entries/tacz-destiny-gun-pack.md) |
+| destiny.attachment.outlaw.name | `destiny:outlaw` | [Destiny Gun Pack (TaCZ)](../entries/tacz-destiny-gun-pack.md) |
+| destiny.attachment.precision_slug.name | `destiny:precision_slug` | [Destiny Gun Pack (TaCZ)](../entries/tacz-destiny-gun-pack.md) |
+| destiny.attachment.rampage.name | `destiny:rampage` | [Destiny Gun Pack (TaCZ)](../entries/tacz-destiny-gun-pack.md) |
+| destiny.attachment.red_death_bayonet.name | `destiny:red_death_bayonet` | [Destiny Gun Pack (TaCZ)](../entries/tacz-destiny-gun-pack.md) |
+| destiny.attachment.red_death_perk.name | `destiny:red_death_perk` | [Destiny Gun Pack (TaCZ)](../entries/tacz-destiny-gun-pack.md) |
+| destiny.attachment.remote_perk.name | `destiny:remote_perk` | [Destiny Gun Pack (TaCZ)](../entries/tacz-destiny-gun-pack.md) |
+| destiny.attachment.right_choice.name | `destiny:right_choice` | [Destiny Gun Pack (TaCZ)](../entries/tacz-destiny-gun-pack.md) |
+| destiny.attachment.scope_bxr_battler.name | `destiny:scope_bxr_battler` | [Destiny Gun Pack (TaCZ)](../entries/tacz-destiny-gun-pack.md) |
+| destiny.attachment.scope_chaperone.name | `destiny:scope_chaperone` | [Destiny Gun Pack (TaCZ)](../entries/tacz-destiny-gun-pack.md) |
+| destiny.attachment.scope_cloudstrike.name | `destiny:scope_cloudstrike` | [Destiny Gun Pack (TaCZ)](../entries/tacz-destiny-gun-pack.md) |
+| destiny.attachment.scope_gjallarhorn.name | `destiny:scope_gjallarhorn` | [Destiny Gun Pack (TaCZ)](../entries/tacz-destiny-gun-pack.md) |
+| destiny.attachment.scope_ice_breaker.name | `destiny:scope_ice_breaker` | [Destiny Gun Pack (TaCZ)](../entries/tacz-destiny-gun-pack.md) |
+| destiny.attachment.scope_khvostov.name | `destiny:scope_khvostov` | [Destiny Gun Pack (TaCZ)](../entries/tacz-destiny-gun-pack.md) |
+| destiny.attachment.scope_mida_multi.name | `destiny:scope_mida_multi` | [Destiny Gun Pack (TaCZ)](../entries/tacz-destiny-gun-pack.md) |
+| destiny.attachment.scope_remote.name | `destiny:scope_remote` | [Destiny Gun Pack (TaCZ)](../entries/tacz-destiny-gun-pack.md) |
+| destiny.attachment.scope_truth.name | `destiny:scope_truth` | [Destiny Gun Pack (TaCZ)](../entries/tacz-destiny-gun-pack.md) |
+| destiny.attachment.scope_vex_mytho.name | `destiny:scope_vex_mytho` | [Destiny Gun Pack (TaCZ)](../entries/tacz-destiny-gun-pack.md) |
+| destiny.attachment.scope_whisper.name | `destiny:scope_whisper` | [Destiny Gun Pack (TaCZ)](../entries/tacz-destiny-gun-pack.md) |
+| destiny.attachment.scope_zen_meteor.name | `destiny:scope_zen_meteor` | [Destiny Gun Pack (TaCZ)](../entries/tacz-destiny-gun-pack.md) |
+| destiny.attachment.spinning_up.name | `destiny:spinning_up` | [Destiny Gun Pack (TaCZ)](../entries/tacz-destiny-gun-pack.md) |
+| destiny.attachment.suros_legacy.name | `destiny:suros_legacy` | [Destiny Gun Pack (TaCZ)](../entries/tacz-destiny-gun-pack.md) |
+| destiny.attachment.thunderer.name | `destiny:thunderer` | [Destiny Gun Pack (TaCZ)](../entries/tacz-destiny-gun-pack.md) |
+| destiny.attachment.thunderlord_perk.name | `destiny:thunderlord_perk` | [Destiny Gun Pack (TaCZ)](../entries/tacz-destiny-gun-pack.md) |
+| destiny.attachment.tlaloc_perk.name | `destiny:tlaloc_perk` | [Destiny Gun Pack (TaCZ)](../entries/tacz-destiny-gun-pack.md) |
+| destiny.attachment.tommy_perk.name | `destiny:tommy_perk` | [Destiny Gun Pack (TaCZ)](../entries/tacz-destiny-gun-pack.md) |
+| destiny.attachment.triple_tap.name | `destiny:triple_tap` | [Destiny Gun Pack (TaCZ)](../entries/tacz-destiny-gun-pack.md) |
+| destiny.attachment.truth_perk.name | `destiny:truth_perk` | [Destiny Gun Pack (TaCZ)](../entries/tacz-destiny-gun-pack.md) |
+| destiny.attachment.unrepentant.name | `destiny:unrepentant` | [Destiny Gun Pack (TaCZ)](../entries/tacz-destiny-gun-pack.md) |
+| destiny.attachment.vex_perk_2.name | `destiny:vex_perk_2` | [Destiny Gun Pack (TaCZ)](../entries/tacz-destiny-gun-pack.md) |
+| destiny.attachment.vex_perk.name | `destiny:vex_perk` | [Destiny Gun Pack (TaCZ)](../entries/tacz-destiny-gun-pack.md) |
+| destiny.attachment.white_nail.name | `destiny:white_nail` | [Destiny Gun Pack (TaCZ)](../entries/tacz-destiny-gun-pack.md) |
+| destiny.attachment.witherhoard_perk.name | `destiny:witherhoard_perk` | [Destiny Gun Pack (TaCZ)](../entries/tacz-destiny-gun-pack.md) |
+| destiny.attachment.wolfpack_rounds.name | `destiny:wolfpack_rounds` | [Destiny Gun Pack (TaCZ)](../entries/tacz-destiny-gun-pack.md) |
+| destiny.attachment.zhalo_perk.name | `destiny:zhalo_perk` | [Destiny Gun Pack (TaCZ)](../entries/tacz-destiny-gun-pack.md) |
+| destiny.block.destiny_workbench.name | `destiny:destiny_workbench` | [Destiny Gun Pack (TaCZ)](../entries/tacz-destiny-gun-pack.md) |
+| destiny.gun.4th_horseman.name | `destiny:4th_horseman` | [Destiny Gun Pack (TaCZ)](../entries/tacz-destiny-gun-pack.md) |
+| destiny.gun.ace_of_spades.name | `destiny:ace_of_spades` | [Destiny Gun Pack (TaCZ)](../entries/tacz-destiny-gun-pack.md) |
+| destiny.gun.arc_logic.name | `destiny:arc_logic` | [Destiny Gun Pack (TaCZ)](../entries/tacz-destiny-gun-pack.md) |
+| destiny.gun.bad_juju.name | `destiny:bad_juju` | [Destiny Gun Pack (TaCZ)](../entries/tacz-destiny-gun-pack.md) |
+| destiny.gun.boltcaster.name | `destiny:sword/boltcaster` | [Destiny Gun Pack (TaCZ)](../entries/tacz-destiny-gun-pack.md) |
+| destiny.gun.bxr_battler.name | `destiny:bxr_battler` | [Destiny Gun Pack (TaCZ)](../entries/tacz-destiny-gun-pack.md) |
+| destiny.gun.chaperone.name | `destiny:chaperone` | [Destiny Gun Pack (TaCZ)](../entries/tacz-destiny-gun-pack.md) |
+| destiny.gun.cloudstrike.name | `destiny:cloudstrike` | [Destiny Gun Pack (TaCZ)](../entries/tacz-destiny-gun-pack.md) |
+| destiny.gun.darkdrinker.name | `destiny:sword/darkdrinker` | [Destiny Gun Pack (TaCZ)](../entries/tacz-destiny-gun-pack.md) |
+| destiny.gun.dead_man.name | `destiny:dead_man` | [Destiny Gun Pack (TaCZ)](../entries/tacz-destiny-gun-pack.md) |
+| destiny.gun.dreadfang.name | `destiny:sword/dreadfang` | [Destiny Gun Pack (TaCZ)](../entries/tacz-destiny-gun-pack.md) |
+| destiny.gun.eyasluna.name | `destiny:eyasluna` | [Destiny Gun Pack (TaCZ)](../entries/tacz-destiny-gun-pack.md) |
+| destiny.gun.fabian_strategy.name | `destiny:fabian_strategy` | [Destiny Gun Pack (TaCZ)](../entries/tacz-destiny-gun-pack.md) |
+| destiny.gun.fatebringer.name | `destiny:fatebringer` | [Destiny Gun Pack (TaCZ)](../entries/tacz-destiny-gun-pack.md) |
+| destiny.gun.first_curse.name | `destiny:first_curse` | [Destiny Gun Pack (TaCZ)](../entries/tacz-destiny-gun-pack.md) |
+| destiny.gun.gjallarhorn.name | `destiny:gjallarhorn` | [Destiny Gun Pack (TaCZ)](../entries/tacz-destiny-gun-pack.md) |
+| destiny.gun.graviton_lance.name | `destiny:graviton_lance` | [Destiny Gun Pack (TaCZ)](../entries/tacz-destiny-gun-pack.md) |
+| destiny.gun.hammerhead.name | `destiny:hammerhead` | [Destiny Gun Pack (TaCZ)](../entries/tacz-destiny-gun-pack.md) |
+| destiny.gun.hard_light.name | `destiny:hard_light` | [Destiny Gun Pack (TaCZ)](../entries/tacz-destiny-gun-pack.md) |
+| destiny.gun.hawkmoon.name | `destiny:hawkmoon` | [Destiny Gun Pack (TaCZ)](../entries/tacz-destiny-gun-pack.md) |
+| destiny.gun.ice_breaker.name | `destiny:ice_breaker` | [Destiny Gun Pack (TaCZ)](../entries/tacz-destiny-gun-pack.md) |
+| destiny.gun.invective.name | `destiny:invective` | [Destiny Gun Pack (TaCZ)](../entries/tacz-destiny-gun-pack.md) |
+| destiny.gun.jade_rabbit.name | `destiny:jade_rabbit` | [Destiny Gun Pack (TaCZ)](../entries/tacz-destiny-gun-pack.md) |
+| destiny.gun.khvostov.name | `destiny:khvostov` | [Destiny Gun Pack (TaCZ)](../entries/tacz-destiny-gun-pack.md) |
+| destiny.gun.last_word.name | `destiny:last_word` | [Destiny Gun Pack (TaCZ)](../entries/tacz-destiny-gun-pack.md) |
+| destiny.gun.legend_of_acrius.name | `destiny:legend_of_acrius` | [Destiny Gun Pack (TaCZ)](../entries/tacz-destiny-gun-pack.md) |
+| destiny.gun.lord_of_wolves.name | `destiny:lord_of_wolves` | [Destiny Gun Pack (TaCZ)](../entries/tacz-destiny-gun-pack.md) |
+| destiny.gun.mida_multi.name | `destiny:mida_multi` | [Destiny Gun Pack (TaCZ)](../entries/tacz-destiny-gun-pack.md) |
+| destiny.gun.midnight_coup.name | `destiny:midnight_coup` | [Destiny Gun Pack (TaCZ)](../entries/tacz-destiny-gun-pack.md) |
+| destiny.gun.montecarlo_gold.name | `destiny:montecarlo_gold` | [Destiny Gun Pack (TaCZ)](../entries/tacz-destiny-gun-pack.md) |
+| destiny.gun.montecarlo.name | `destiny:montecarlo` | [Destiny Gun Pack (TaCZ)](../entries/tacz-destiny-gun-pack.md) |
+| destiny.gun.mountain_top.name | `destiny:mountain_top` | [Destiny Gun Pack (TaCZ)](../entries/tacz-destiny-gun-pack.md) |
+| destiny.gun.necrochasm.name | `destiny:necrochasm` | [Destiny Gun Pack (TaCZ)](../entries/tacz-destiny-gun-pack.md) |
+| destiny.gun.no_land_beyond.name | `destiny:no_land_beyond` | [Destiny Gun Pack (TaCZ)](../entries/tacz-destiny-gun-pack.md) |
+| destiny.gun.origin_story.name | `destiny:origin_story` | [Destiny Gun Pack (TaCZ)](../entries/tacz-destiny-gun-pack.md) |
+| destiny.gun.outbreak_prime.name | `destiny:outbreak_prime` | [Destiny Gun Pack (TaCZ)](../entries/tacz-destiny-gun-pack.md) |
+| destiny.gun.razelighter.name | `destiny:sword/razelighter` | [Destiny Gun Pack (TaCZ)](../entries/tacz-destiny-gun-pack.md) |
+| destiny.gun.recluse.name | `destiny:recluse` | [Destiny Gun Pack (TaCZ)](../entries/tacz-destiny-gun-pack.md) |
+| destiny.gun.red_death.name | `destiny:red_death` | [Destiny Gun Pack (TaCZ)](../entries/tacz-destiny-gun-pack.md) |
+| destiny.gun.remote.name | `destiny:remote` | [Destiny Gun Pack (TaCZ)](../entries/tacz-destiny-gun-pack.md) |
+| destiny.gun.sleeper_simulant.name | `destiny:sleeper_simulant` | [Destiny Gun Pack (TaCZ)](../entries/tacz-destiny-gun-pack.md) |
+| destiny.gun.stolen_will.name | `destiny:stolen_will` | [Destiny Gun Pack (TaCZ)](../entries/tacz-destiny-gun-pack.md) |
+| destiny.gun.suros_regime.name | `destiny:suros_regime` | [Destiny Gun Pack (TaCZ)](../entries/tacz-destiny-gun-pack.md) |
+| destiny.gun.thorn.name | `destiny:thorn` | [Destiny Gun Pack (TaCZ)](../entries/tacz-destiny-gun-pack.md) |
+| destiny.gun.thunderlord.name | `destiny:thunderlord` | [Destiny Gun Pack (TaCZ)](../entries/tacz-destiny-gun-pack.md) |
+| destiny.gun.tlaloc.name | `destiny:tlaloc` | [Destiny Gun Pack (TaCZ)](../entries/tacz-destiny-gun-pack.md) |
+| destiny.gun.tommy_matchbook.name | `destiny:tommy_matchbook` | [Destiny Gun Pack (TaCZ)](../entries/tacz-destiny-gun-pack.md) |
+| destiny.gun.touch_of_malice.name | `destiny:touch_of_malice` | [Destiny Gun Pack (TaCZ)](../entries/tacz-destiny-gun-pack.md) |
+| destiny.gun.trespasser.name | `destiny:trespasser` | [Destiny Gun Pack (TaCZ)](../entries/tacz-destiny-gun-pack.md) |
+| destiny.gun.truth.name | `destiny:truth` | [Destiny Gun Pack (TaCZ)](../entries/tacz-destiny-gun-pack.md) |
+| destiny.gun.vex_mytho.name | `destiny:vex_mytho` | [Destiny Gun Pack (TaCZ)](../entries/tacz-destiny-gun-pack.md) |
+| destiny.gun.whisper.name | `destiny:whisper` | [Destiny Gun Pack (TaCZ)](../entries/tacz-destiny-gun-pack.md) |
+| destiny.gun.witherhoard.name | `destiny:witherhoard` | [Destiny Gun Pack (TaCZ)](../entries/tacz-destiny-gun-pack.md) |
+| destiny.gun.zen_meteor.name | `destiny:zen_meteor` | [Destiny Gun Pack (TaCZ)](../entries/tacz-destiny-gun-pack.md) |
+| destiny.gun.zhalo.name | `destiny:zhalo` | [Destiny Gun Pack (TaCZ)](../entries/tacz-destiny-gun-pack.md) |
+| Detonator | `lrtactical:detonator` | [LesRaisins Tactical Equipments](../entries/lr-tactical-1-21-1.md) |
+| Detonics | Combat Master 1911 | `ccrp:chisato_m1911` | [Classics Reborn (TaCZ)](../entries/tacz-classics-reborn.md) |
+| Dezerter | `pointblank:cp2077_rostovic_db2_testera_leon` | [Cyberpunk 2077 Guns for Vic's Point Blank](../entries/cyberpunk-2077-guns-for-vics-point-blank.md) |
+| Dеgtyaryovа | A-545 | `ccrp:a545` | [Classics Reborn (TaCZ)](../entries/tacz-classics-reborn.md) |
+| DigiDAW Laser | `daffas_arsenal:laser_regular` | [Daffa's Arsenal (TaCZ)](../entries/tacz-addons-daffas-arsenal.md) |
+| DigiDAW Mini | `daffas_arsenal:reflect_digi_daw` | [Daffa's Arsenal (TaCZ)](../entries/tacz-addons-daffas-arsenal.md) |
+| DigiDAW Red Dot | `daffas_arsenal:reflect_redot` | [Daffa's Arsenal (TaCZ)](../entries/tacz-addons-daffas-arsenal.md) |
+| Divided We Stand | `pointblank:cp2077_nokota_d5_sidewinder_dws` | [Cyberpunk 2077 Guns for Vic's Point Blank](../entries/cyberpunk-2077-guns-for-vics-point-blank.md) |
+| DM4PDW | `ronmc:dm4` | [Weapons and Tactics (TaCZ)](../entries/tacz-weapons-and-tactics.md) |
+| Doom Doom | `pointblank:cp2077_darra_dr5_nova_doomdoom` | [Cyberpunk 2077 Guns for Vic's Point Blank](../entries/cyberpunk-2077-guns-for-vics-point-blank.md) |
+| DR-12 Quasar | `pointblank:cp2077_darra_dr12_quasar` | [Cyberpunk 2077 Guns for Vic's Point Blank](../entries/cyberpunk-2077-guns-for-vics-point-blank.md) |
+| DR-5 Nova | `pointblank:cp2077_darra_dr5_nova` | [Cyberpunk 2077 Guns for Vic's Point Blank](../entries/cyberpunk-2077-guns-for-vics-point-blank.md) |
+| DSA | B.R.S Heavy Stock | `ccrp:stock_sa58_heavy` | [Classics Reborn (TaCZ)](../entries/tacz-classics-reborn.md) |
+| DSA | SA58 | `ccrp:dsa_sa58` | [Classics Reborn (TaCZ)](../entries/tacz-classics-reborn.md) |
+| Dual Heavy Raging Bulls | `elitex:dual_hr` | [Elite X Quality Guns](../entries/elite-x-quality-guns.md) |
+| Dual MAC10 | `daffas_arsenal:uji` | [Daffa's Arsenal (TaCZ)](../entries/tacz-addons-daffas-arsenal.md) |
+| Dying Night | `pointblank:cp2077_militech_m10af_lexington_wilson` | [Cyberpunk 2077 Guns for Vic's Point Blank](../entries/cyberpunk-2077-guns-for-vics-point-blank.md) |
+| E255 Percipient | `pointblank:cp2077_e255_percipient` | [Cyberpunk 2077 Guns for Vic's Point Blank](../entries/cyberpunk-2077-guns-for-vics-point-blank.md) |
+| E255 Percipient (Neon Blue) | `pointblank:cp2077_e255_percipient_blue` | [Cyberpunk 2077 Guns for Vic's Point Blank](../entries/cyberpunk-2077-guns-for-vics-point-blank.md) |
+| E305 Prospecta | `pointblank:cp2077_e305_prospecta` | [Cyberpunk 2077 Guns for Vic's Point Blank](../entries/cyberpunk-2077-guns-for-vics-point-blank.md) |
+| Electric Staff's Ammo | `elitex:origin_electric_staff_ammo` | [Elite X Quality Guns](../entries/elite-x-quality-guns.md) |
+| Elitebench | `elitex:elitebench` | [Elite X Quality Guns](../entries/elite-x-quality-guns.md) |
+| Elite Berg 800 Shotgun | `elitex:eb800` | [Elite X Quality Guns](../entries/elite-x-quality-guns.md) |
+| Elite Reflex Sight | `elitex:elite_reflex_sight` | [Elite X Quality Guns](../entries/elite-x-quality-guns.md) |
+| Elite Suppressor | `elitex:elite_smg_suppressor` | [Elite X Quality Guns](../entries/elite-x-quality-guns.md) |
+| elitex.attachment.g11_scope.name | `elitex:g11_scope` | [Elite X Quality Guns](../entries/elite-x-quality-guns.md) |
+| elitex.attachment.inter_m200_scope.name | `elitex:inter_m200_scope` | [Elite X Quality Guns](../entries/elite-x-quality-guns.md) |
+| elitex.attachment.psg1_scope.name | `elitex:psg1_scope` | [Elite X Quality Guns](../entries/elite-x-quality-guns.md) |
+| elitex.attachment.sassy_dmr_scope.name | `elitex:sassy_dmr_scope` | [Elite X Quality Guns](../entries/elite-x-quality-guns.md) |
+| Empty Heavy Autocannon Cartridge | `cbc_at:heavy_autocannon_empty_cartridge` | [Create Big Cannons: Advanced Technologies](../entries/create-big-cannons-advanced-technologies.md) |
+| entity.cbc_at.apdsfs_projectile | `cbc_at:apdsfs_projectile` | [Create Big Cannons: Advanced Technologies](../entries/create-big-cannons-advanced-technologies.md) |
+| entity.cbc_at.apds_projectile | `cbc_at:apds_projectile` | [Create Big Cannons: Advanced Technologies](../entries/create-big-cannons-advanced-technologies.md) |
+| entity.cbc_at.ap_rocket | `cbc_at:ap_rocket` | [Create Big Cannons: Advanced Technologies](../entries/create-big-cannons-advanced-technologies.md) |
+| entity.cbc_at.cluster_projectile | `cbc_at:cluster_projectile` | [Create Big Cannons: Advanced Technologies](../entries/create-big-cannons-advanced-technologies.md) |
+| entity.cbc_at.flak_rocket | `cbc_at:flak_rocket` | [Create Big Cannons: Advanced Technologies](../entries/create-big-cannons-advanced-technologies.md) |
+| entity.cbc_at.ha_apdsfs_projectile | `cbc_at:ha_apdsfs_projectile` | [Create Big Cannons: Advanced Technologies](../entries/create-big-cannons-advanced-technologies.md) |
+| entity.cbc_at.ha_apds_projectile | `cbc_at:ha_apds_projectile` | [Create Big Cannons: Advanced Technologies](../entries/create-big-cannons-advanced-technologies.md) |
+| entity.cbc_at.ha_ap_projectile | `cbc_at:ha_ap_projectile` | [Create Big Cannons: Advanced Technologies](../entries/create-big-cannons-advanced-technologies.md) |
+| entity.cbc_at.ha_heat_copper_ray | `cbc_at:ha_heat_copper_ray` | [Create Big Cannons: Advanced Technologies](../entries/create-big-cannons-advanced-technologies.md) |
+| entity.cbc_at.ha_heat_projectile | `cbc_at:ha_heat_projectile` | [Create Big Cannons: Advanced Technologies](../entries/create-big-cannons-advanced-technologies.md) |
+| entity.cbc_at.ha_hef_projectile | `cbc_at:ha_hef_projectile` | [Create Big Cannons: Advanced Technologies](../entries/create-big-cannons-advanced-technologies.md) |
+| entity.cbc_at.ha_he_projectile | `cbc_at:ha_he_projectile` | [Create Big Cannons: Advanced Technologies](../entries/create-big-cannons-advanced-technologies.md) |
+| entity.cbc_at.ha_smoke_projectile | `cbc_at:ha_smoke_projectile` | [Create Big Cannons: Advanced Technologies](../entries/create-big-cannons-advanced-technologies.md) |
+| entity.cbc_at.hei_projectile | `cbc_at:hei_projectile` | [Create Big Cannons: Advanced Technologies](../entries/create-big-cannons-advanced-technologies.md) |
+| entity.cbc_at.hei_rocket | `cbc_at:hei_rocket` | [Create Big Cannons: Advanced Technologies](../entries/create-big-cannons-advanced-technologies.md) |
+| entity.cbc_at.he_projectile | `cbc_at:he_projectile` | [Create Big Cannons: Advanced Technologies](../entries/create-big-cannons-advanced-technologies.md) |
+| entity.cbc_at.he_rocket | `cbc_at:he_rocket` | [Create Big Cannons: Advanced Technologies](../entries/create-big-cannons-advanced-technologies.md) |
+| entity.cbc_at.medium_ap_rocket | `cbc_at:medium_ap_rocket` | [Create Big Cannons: Advanced Technologies](../entries/create-big-cannons-advanced-technologies.md) |
+| entity.cbc_at.medium_heat_rocket | `cbc_at:medium_heat_rocket` | [Create Big Cannons: Advanced Technologies](../entries/create-big-cannons-advanced-technologies.md) |
+| entity.cbc_at.medium_hef_rocket | `cbc_at:medium_hef_rocket` | [Create Big Cannons: Advanced Technologies](../entries/create-big-cannons-advanced-technologies.md) |
+| entity.cbc_at.medium_he_rocket | `cbc_at:medium_he_rocket` | [Create Big Cannons: Advanced Technologies](../entries/create-big-cannons-advanced-technologies.md) |
+| EOTech | OGL Laser | `ccrp:laser_eotech_ogl` | [Classics Reborn (TaCZ)](../entries/tacz-classics-reborn.md) |
+| Errata | `pointblank:cp2077_katana_e3` | [Cyberpunk 2077 Guns for Vic's Point Blank](../entries/cyberpunk-2077-guns-for-vics-point-blank.md) |
+| F90 | `ronmc:f90` | [Weapons and Tactics (TaCZ)](../entries/tacz-weapons-and-tactics.md) |
+| FAB Defense | GL Core Buttstock | `ccrp:stock_fab_gl_core` | [Classics Reborn (TaCZ)](../entries/tacz-classics-reborn.md) |
+| FAB Defense | GL Core Buttstock TAN | `ccrp:stock_fab_gl_core_fde` | [Classics Reborn (TaCZ)](../entries/tacz-classics-reborn.md) |
+| Fang | `pointblank:cp2077_fang` | [Cyberpunk 2077 Guns for Vic's Point Blank](../entries/cyberpunk-2077-guns-for-vics-point-blank.md) |
+| FH Scar 18 | `elitex:fh_scar18` | [Elite X Quality Guns](../entries/elite-x-quality-guns.md) |
+| FH Scar 19 | `elitex:fs_scar19` | [Elite X Quality Guns](../entries/elite-x-quality-guns.md) |
+| Fightlite | SCR Raider | `ccrp:fightlite_scr_hg` | [Classics Reborn (TaCZ)](../entries/tacz-classics-reborn.md) |
+| Firecracker | `pointblank:cp2077_chimera_firecracker` | [Cyberpunk 2077 Guns for Vic's Point Blank](../entries/cyberpunk-2077-guns-for-vics-point-blank.md) |
+| Fire Staff's Ammo | `elitex:origin_fire_staff_ammo` | [Elite X Quality Guns](../entries/elite-x-quality-guns.md) |
+| Five-SeveN | `pointblank:ggo_fiveseven` | [Point Blank Official Extension: Gun Gale Pack](../entries/point-blank-official-gun-gale-pack.md) |
+| Flak Rocket | `cbc_at:flak_rocket_item` | [Create Big Cannons: Advanced Technologies](../entries/create-big-cannons-advanced-technologies.md) |
+| Flashbang Grenade | `tacz_tactical_breaching:flashbang_grenade` | [TaCZ Tactical Breaching](../entries/tacz-tactical-breaching.md) |
+| Flash Shield | `lrtactical:flash_shield` | [LesRaisins Tactical Equipments](../entries/lr-tactical-1-21-1.md) |
+| FN Herstal&Tangodown | SCAR-16S | `ccrp:scar_16s` | [Classics Reborn (TaCZ)](../entries/tacz-classics-reborn.md) |
+| FN | MK17 Mod0 Battle Rifle | `ccrp:mk17` | [Classics Reborn (TaCZ)](../entries/tacz-classics-reborn.md) |
+| FN P90 | EFFEN90 Rail Kit | `ccrp:p90_effen_90` | [Classics Reborn (TaCZ)](../entries/tacz-classics-reborn.md) |
+| FN P90 | PAW Extension Kit | `ccrp:p90_paw` | [Classics Reborn (TaCZ)](../entries/tacz-classics-reborn.md) |
+| FN P90 | Shroud Reaper System | `ccrp:p90_shround_s` | [Classics Reborn (TaCZ)](../entries/tacz-classics-reborn.md) |
+| FN | SCAR-16 Ariana | `ccrp:scar16_ariana` | [Classics Reborn (TaCZ)](../entries/tacz-classics-reborn.md) |
+| FN | SCAR-17 Armarise | `ccrp:scar17_armarise` | [Classics Reborn (TaCZ)](../entries/tacz-classics-reborn.md) |
+| FN | SCAR SC | `ccrp:scar_sc` | [Classics Reborn (TaCZ)](../entries/tacz-classics-reborn.md) |
+| FN | SCAR SC Stock (Extend) | `ccrp:stock_scar_sc_extend` | [Classics Reborn (TaCZ)](../entries/tacz-classics-reborn.md) |
+| FN | SCAR SC Stock (Fold) | `ccrp:stock_scar_sc` | [Classics Reborn (TaCZ)](../entries/tacz-classics-reborn.md) |
+| FN & X-Product | SCAR X-17S DMR | `ccrp:scar_17s` | [Classics Reborn (TaCZ)](../entries/tacz-classics-reborn.md) |
+| Focus | `pointblank:cp2077_chimera_focus` | [Cyberpunk 2077 Guns for Vic's Point Blank](../entries/cyberpunk-2077-guns-for-vics-point-blank.md) |
+| FORT | VantVM with OTS-33 pistol | `ccrp:shield_ots33` | [Classics Reborn (TaCZ)](../entries/tacz-classics-reborn.md) |
+| Foxhound | `pointblank:cp2077_tsunami_nekomata_foxhound` | [Cyberpunk 2077 Guns for Vic's Point Blank](../entries/cyberpunk-2077-guns-for-vics-point-blank.md) |
+| FP9C G19 | `ronmc:fp9c_g19` | [Weapons and Tactics (TaCZ)](../entries/tacz-weapons-and-tactics.md) |
+| Frag Grenade | `tacz_tactical_breaching:frag_grenade` | [TaCZ Tactical Breaching](../entries/tacz-tactical-breaching.md) |
+| Frangible Slug | `ronmc:slug` | [Weapons and Tactics (TaCZ)](../entries/tacz-weapons-and-tactics.md) |
+| French Famas F1 | `elitex:famas_f1` | [Elite X Quality Guns](../entries/elite-x-quality-guns.md) |
+| FS 5.7×28mm | `elitex:five_seven_ammo` | [Elite X Quality Guns](../entries/elite-x-quality-guns.md) |
+| FS Five Seven | `elitex:five_seven` | [Elite X Quality Guns](../entries/elite-x-quality-guns.md) |
+| Fuel Dispenser | `tfmg_aircraft_fuel:fuel_dispenser` | [TFMG Aircraft Fuel](../entries/create-tfmg-x-sbw.md) |
+| Fume Extractor Cast Mould | `cbc_at:fume_extractor_cast_mould` | [Create Big Cannons: Advanced Technologies](../entries/create-big-cannons-advanced-technologies.md) |
+| G18-C | `ronmc:glock_18c` | [Weapons and Tactics (TaCZ)](../entries/tacz-weapons-and-tactics.md) |
+| G19 | `ronmc:glock_19` | [Weapons and Tactics (TaCZ)](../entries/tacz-weapons-and-tactics.md) |
+| G36 | `daffas_arsenal:g36` | [Daffa's Arsenal (TaCZ)](../entries/tacz-addons-daffas-arsenal.md) |
+| G36C | `ronmc:g36c` | [Weapons and Tactics (TaCZ)](../entries/tacz-weapons-and-tactics.md) |
+| G36C | `daffas_arsenal:g36c` | [Daffa's Arsenal (TaCZ)](../entries/tacz-addons-daffas-arsenal.md) |
+| G36C with Foregrip | `daffas_arsenal:g36c_commando` | [Daffa's Arsenal (TaCZ)](../entries/tacz-addons-daffas-arsenal.md) |
+| G36 Optic | `daffas_arsenal:scope_g362` | [Daffa's Arsenal (TaCZ)](../entries/tacz-addons-daffas-arsenal.md) |
+| G3A3 | `ronmc:g3a3` | [Weapons and Tactics (TaCZ)](../entries/tacz-weapons-and-tactics.md) |
+| G-58 Dian | `pointblank:cp2077_kang_tao_g58_dian` | [Cyberpunk 2077 Guns for Vic's Point Blank](../entries/cyberpunk-2077-guns-for-vics-point-blank.md) |
+| G67 | `elitex:g11` | [Elite X Quality Guns](../entries/elite-x-quality-guns.md) |
+| GA416 | `ronmc:ga416` | [Weapons and Tactics (TaCZ)](../entries/tacz-weapons-and-tactics.md) |
+| GA51 | `ronmc:ga51` | [Weapons and Tactics (TaCZ)](../entries/tacz-weapons-and-tactics.md) |
+| Gaki | `pointblank:cp2077_gaki` | [Cyberpunk 2077 Guns for Vic's Point Blank](../entries/cyberpunk-2077-guns-for-vics-point-blank.md) |
+| Gaki (Red) | `pointblank:cp2077_gaki_red` | [Cyberpunk 2077 Guns for Vic's Point Blank](../entries/cyberpunk-2077-guns-for-vics-point-blank.md) |
+| Gandeng SI-A Suppressor | `daffas_arsenal:muzzle_silencer_heknah` | [Daffa's Arsenal (TaCZ)](../entries/tacz-addons-daffas-arsenal.md) |
+| Gas Mask | `tacz_tactical_breaching:gas_mask` | [TaCZ Tactical Breaching](../entries/tacz-tactical-breaching.md) |
+| GBRS | Hydra Laser Sight Kit | `ccrp:sight_gbrs_ogl_viper` | [Classics Reborn (TaCZ)](../entries/tacz-classics-reborn.md) |
+| Geissele&Colt | M4 URG-I | `ccrp:m4_urgi` | [Classics Reborn (TaCZ)](../entries/tacz-classics-reborn.md) |
+| Geissele&Colt | M4 URG-I [10.5-inch configuration] | `ccrp:m4_urgi_10` | [Classics Reborn (TaCZ)](../entries/tacz-classics-reborn.md) |
+| Geissele&HK | HK416A5 SMR FDE | `ccrp:geissele_hk416a5_smr_fde` | [Classics Reborn (TaCZ)](../entries/tacz-classics-reborn.md) |
+| Geissele | Super Duty | `ccrp:geissele_superduty` | [Classics Reborn (TaCZ)](../entries/tacz-classics-reborn.md) |
+| GEN-12 SBS | `ronmc:gen12` | [Weapons and Tactics (TaCZ)](../entries/tacz-weapons-and-tactics.md) |
+| Generic Arrow | `celestial_invoker:generic_arrow` | [Celestial Core](../entries/celestial-core.md) |
+| Genjiroh | `pointblank:cp2077_arasaka_hjke11_yukimura_genjiroh` | [Cyberpunk 2077 Guns for Vic's Point Blank](../entries/cyberpunk-2077-guns-for-vics-point-blank.md) |
+| Giga Shell Block | `gunsmithlib:giga_ammo_block` | [GunsmithLib](../entries/gunsmith-lib.md) |
+| Glock17 | BLOCK | `ccrp:block_17` | [Classics Reborn (TaCZ)](../entries/tacz-classics-reborn.md) |
+| Glock-18 | `csplus:glock18` | [CS+ Gun Pack (TaCZ)](../entries/tacz-cs.md) |
+| Glock-18 | `mcs2:cs_glock` | [MCS2 Gunpack (TaCZ)](../entries/tacz-mcs2-gunpack.md) |
+| Glock-18 | Bunsen Burner | `mcs2:cs_glock_bunsen_burner` | [MCS2 Gunpack (TaCZ)](../entries/tacz-mcs2-gunpack.md) |
+| Glock-18 | Candy Apple | `mcs2:cs_glock_candy_apple` | [MCS2 Gunpack (TaCZ)](../entries/tacz-mcs2-gunpack.md) |
+| Glock-18 | Dragon Tattoo | `mcs2:cs_glock_dragon_tattoo` | [MCS2 Gunpack (TaCZ)](../entries/tacz-mcs2-gunpack.md) |
+| Glock-18 | High Beam | `mcs2:cs_glock_high_beam` | [MCS2 Gunpack (TaCZ)](../entries/tacz-mcs2-gunpack.md) |
+| Glock-18 | Moonrise | `mcs2:cs_glock_moonrise` | [MCS2 Gunpack (TaCZ)](../entries/tacz-mcs2-gunpack.md) |
+| Glock-18 | Reactor | `mcs2:cs_glock_reactor` | [MCS2 Gunpack (TaCZ)](../entries/tacz-mcs2-gunpack.md) |
+| Glock 40 Problem Solver | `elitex:glock40` | [Elite X Quality Guns](../entries/elite-x-quality-guns.md) |
+| Glock 40 Regular Problem Solver | `elitex:glock40_normal` | [Elite X Quality Guns](../entries/elite-x-quality-guns.md) |
+| Glock | G20 gen5 mos | `ccrp:glock20gen5mos` | [Classics Reborn (TaCZ)](../entries/tacz-classics-reborn.md) |
+| Glock | G40 gen5 mos | `ccrp:glock40gen5mos` | [Classics Reborn (TaCZ)](../entries/tacz-classics-reborn.md) |
+| Green Folding Hanger | `daffas_arsenal:southeastmomssecretweapon3` | [Daffa's Arsenal (TaCZ)](../entries/tacz-addons-daffas-arsenal.md) |
+| Gris-Gris | `pointblank:cp2077_darra_dr12_quasar_baron` | [Cyberpunk 2077 Guns for Vic's Point Blank](../entries/cyberpunk-2077-guns-for-vics-point-blank.md) |
+| Gun Locker | `ronmc:gun_locker` | [Weapons and Tactics (TaCZ)](../entries/tacz-weapons-and-tactics.md) |
+| Gun Metal Block | `gunsmithlib:gun_steel_block` | [GunsmithLib](../entries/gunsmith-lib.md) |
+| GUNTUR 40mm | `daffas_arsenal:daffas_40mm` | [Daffa's Arsenal (TaCZ)](../entries/tacz-addons-daffas-arsenal.md) |
+| GUNTUR .45 ACP | `daffas_arsenal:acp45` | [Daffa's Arsenal (TaCZ)](../entries/tacz-addons-daffas-arsenal.md) |
+| GUNTUR .500 Magnum | `daffas_arsenal:500` | [Daffa's Arsenal (TaCZ)](../entries/tacz-addons-daffas-arsenal.md) |
+| GUNTUR Flechette | `daffas_arsenal:daffas_flechette` | [Daffa's Arsenal (TaCZ)](../entries/tacz-addons-daffas-arsenal.md) |
+| Guts | `pointblank:cp2077_budget_arms_carnage_guts` | [Cyberpunk 2077 Guns for Vic's Point Blank](../entries/cyberpunk-2077-guns-for-vics-point-blank.md) |
+| HA-4 Grit | `pointblank:cp2077_ha_4grit` | [Cyberpunk 2077 Guns for Vic's Point Blank](../entries/cyberpunk-2077-guns-for-vics-point-blank.md) |
+| HAENEL | CR300 | `ccrp:cr300` | [Classics Reborn (TaCZ)](../entries/tacz-classics-reborn.md) |
+| HAENEL | MK556 | `ccrp:mk556` | [Classics Reborn (TaCZ)](../entries/tacz-classics-reborn.md) |
+| HAENEL Stock | `ccrp:stock_haenel` | [Classics Reborn (TaCZ)](../entries/tacz-classics-reborn.md) |
+| HAENEL Stock TAN | `ccrp:stock_haenel_sand` | [Classics Reborn (TaCZ)](../entries/tacz-classics-reborn.md) |
+| HAK Skill | `daffas_arsenal:knife_skill` | [Daffa's Arsenal (TaCZ)](../entries/tacz-addons-daffas-arsenal.md) |
+| Handcuff Key | `tacz_tactical_breaching:handcuff_key` | [TaCZ Tactical Breaching](../entries/tacz-tactical-breaching.md) |
+| Handcuffs | `tacz_tactical_breaching:handcuffs` | [TaCZ Tactical Breaching](../entries/tacz-tactical-breaching.md) |
+| Handl Defense | SCAR47 | `ccrp:scar_47` | [Classics Reborn (TaCZ)](../entries/tacz-classics-reborn.md) |
+| Hawk | `pointblank:cp2077_tsunami_kyubi_myers` | [Cyberpunk 2077 Guns for Vic's Point Blank](../entries/cyberpunk-2077-guns-for-vics-point-blank.md) |
+| Heavy Autocannon Ammo Container | `cbc_at:heavy_autocannon_ammo_box` | [Create Big Cannons: Advanced Technologies](../entries/create-big-cannons-advanced-technologies.md) |
+| Heavy Autocannon Barrel Cast Mould | `cbc_at:heavy_autocannon_barrel_mould` | [Create Big Cannons: Advanced Technologies](../entries/create-big-cannons-advanced-technologies.md) |
+| Heavy Autocannon Breech Cast Mould | `cbc_at:heavy_autocannon_breech_mould` | [Create Big Cannons: Advanced Technologies](../entries/create-big-cannons-advanced-technologies.md) |
+| Heavy Autocannon Cartridge | `cbc_at:heavy_autocannon_cartridge` | [Create Big Cannons: Advanced Technologies](../entries/create-big-cannons-advanced-technologies.md) |
+| Heavy Autocannon Manual Breech Cast Mould | `cbc_at:heavy_autocannon_qfbreech_mould` | [Create Big Cannons: Advanced Technologies](../entries/create-big-cannons-advanced-technologies.md) |
+| Heavy Autocannon Muzzle Brake Cast Mould | `cbc_at:heavy_autocannon_muzzle_brake_mould` | [Create Big Cannons: Advanced Technologies](../entries/create-big-cannons-advanced-technologies.md) |
+| Heavy Autocannon Recoil Spring Cast Mould | `cbc_at:heavy_autocannon_recoil_spring_mould` | [Create Big Cannons: Advanced Technologies](../entries/create-big-cannons-advanced-technologies.md) |
+| Heavy Autocannon Suppressor Cast Mould | `cbc_at:heavy_autocannon_silencer_mould` | [Create Big Cannons: Advanced Technologies](../entries/create-big-cannons-advanced-technologies.md) |
+| HEI Rocket | `cbc_at:hei_rocket_item` | [Create Big Cannons: Advanced Technologies](../entries/create-big-cannons-advanced-technologies.md) |
+| HEL | E4A Silencer | `ccrp:muzzle_silencer_hel_e4a` | [Classics Reborn (TaCZ)](../entries/tacz-classics-reborn.md) |
+| Hera Arms | CQR Buttstock Gen1 | `ccrp:stock_cqr_gen1` | [Classics Reborn (TaCZ)](../entries/tacz-classics-reborn.md) |
+| Hera Arms | CQR Buttstock Gen2 | `ccrp:stock_hera_cqr_gen2` | [Classics Reborn (TaCZ)](../entries/tacz-classics-reborn.md) |
+| Hera Arms | CQR Grip Gen1 | `ccrp:grip_cqr` | [Classics Reborn (TaCZ)](../entries/tacz-classics-reborn.md) |
+| Hercules 3AX | `pointblank:cp2077_militech_hercules_3ax` | [Cyberpunk 2077 Guns for Vic's Point Blank](../entries/cyberpunk-2077-guns-for-vics-point-blank.md) |
+| Her Majesty | `pointblank:cp2077_ca_unity_iconic` | [Cyberpunk 2077 Guns for Vic's Point Blank](../entries/cyberpunk-2077-guns-for-vics-point-blank.md) |
+| HE Rocket | `cbc_at:he_rocket_item` | [Create Big Cannons: Advanced Technologies](../entries/create-big-cannons-advanced-technologies.md) |
+| HG Rail | `pointblank:ggo_pistolrail` | [Point Blank Official Extension: Gun Gale Pack](../entries/point-blank-official-gun-gale-pack.md) |
+| High Explosive Anti Tank (HEAT) Heavy Autocannon Round | `cbc_at:ha_heat_item` | [Create Big Cannons: Advanced Technologies](../entries/create-big-cannons-advanced-technologies.md) |
+| High Explosive Fragmentation (HE-F) Heavy Autocannon Round | `cbc_at:ha_hef_item` | [Create Big Cannons: Advanced Technologies](../entries/create-big-cannons-advanced-technologies.md) |
+| High Explosive (HE) Autocannon Round | `cbc_at:he_item` | [Create Big Cannons: Advanced Technologies](../entries/create-big-cannons-advanced-technologies.md) |
+| High Explosive (HE) Heavy Autocannon Round | `cbc_at:ha_he_item` | [Create Big Cannons: Advanced Technologies](../entries/create-big-cannons-advanced-technologies.md) |
+| High Explosive Incendiary (HE-I) Autocannon Round | `cbc_at:hei_item` | [Create Big Cannons: Advanced Technologies](../entries/create-big-cannons-advanced-technologies.md) |
+| HJKE-11 Yukimura | `pointblank:cp2077_arasaka_hjke11_yukimura` | [Cyberpunk 2077 Guns for Vic's Point Blank](../entries/cyberpunk-2077-guns-for-vics-point-blank.md) |
+| HJSH-18 Masamune | `pointblank:cp2077_arasaka_hjsh18_masamune` | [Cyberpunk 2077 Guns for Vic's Point Blank](../entries/cyberpunk-2077-guns-for-vics-point-blank.md) |
+| HK416 | `daffas_arsenal:hk416` | [Daffa's Arsenal (TaCZ)](../entries/tacz-addons-daffas-arsenal.md) |
+| HK416C | `ccrp:hk416c` | [Classics Reborn (TaCZ)](../entries/tacz-classics-reborn.md) |
+| HK416 SD | `daffas_arsenal:hk416_sup` | [Daffa's Arsenal (TaCZ)](../entries/tacz-addons-daffas-arsenal.md) |
+| HK417 | `daffas_arsenal:hk417` | [Daffa's Arsenal (TaCZ)](../entries/tacz-addons-daffas-arsenal.md) |
+| HK45 | `daffas_arsenal:hk45` | [Daffa's Arsenal (TaCZ)](../entries/tacz-addons-daffas-arsenal.md) |
+| HK45 Tactical | `daffas_arsenal:hk45_sup` | [Daffa's Arsenal (TaCZ)](../entries/tacz-addons-daffas-arsenal.md) |
+| HK&CAM Group | MP7A3 Stinger Kit | `ccrp:mp7a3` | [Classics Reborn (TaCZ)](../entries/tacz-classics-reborn.md) |
+| HK | E1 Heavy Buttstock | `ccrp:stock_hk_e1` | [Classics Reborn (TaCZ)](../entries/tacz-classics-reborn.md) |
+| HK | G28 Marksman Rifle | `ccrp:hk_g28` | [Classics Reborn (TaCZ)](../entries/tacz-classics-reborn.md) |
+| HK | G28 Patrol Marksman Rifle | `ccrp:hk_g28_patrol` | [Classics Reborn (TaCZ)](../entries/tacz-classics-reborn.md) |
+| HK | G95A1 | `ccrp:g95a1` | [Classics Reborn (TaCZ)](../entries/tacz-classics-reborn.md) |
+| HK | HK21 | `ccrp:hk21` | [Classics Reborn (TaCZ)](../entries/tacz-classics-reborn.md) |
+| HK | HK416 | `ccrp:hk416` | [Classics Reborn (TaCZ)](../entries/tacz-classics-reborn.md) |
+| HK | HK416A8 | `ccrp:hk416a8` | [Classics Reborn (TaCZ)](../entries/tacz-classics-reborn.md) |
+| HK | HK417 | `ccrp:hk417` | [Classics Reborn (TaCZ)](../entries/tacz-classics-reborn.md) |
+| HK | HK433 | `ccrp:hk433` | [Classics Reborn (TaCZ)](../entries/tacz-classics-reborn.md) |
+| HK | MG36 | `ccrp:mg36` | [Classics Reborn (TaCZ)](../entries/tacz-classics-reborn.md) |
+| HK | MP5K | `ccrp:mp5k` | [Classics Reborn (TaCZ)](../entries/tacz-classics-reborn.md) |
+| HK | MP5K PDW | `ccrp:mp5k_pdw` | [Classics Reborn (TaCZ)](../entries/tacz-classics-reborn.md) |
+| HPO Kanone MAX Mk.77 | `pointblank:cp2077_hpo_kanone_max_mk77` | [Cyberpunk 2077 Guns for Vic's Point Blank](../entries/cyberpunk-2077-guns-for-vics-point-blank.md) |
+| HPO Kanone MAX Mk.77 (Tan) | `pointblank:cp2077_hpo_kanone_max_mk77_tan` | [Cyberpunk 2077 Guns for Vic's Point Blank](../entries/cyberpunk-2077-guns-for-vics-point-blank.md) |
+| HS510C / Carryhandle | `ronmc:g36_carry` | [Weapons and Tactics (TaCZ)](../entries/tacz-weapons-and-tactics.md) |
+| Hybrid Sights | `elitex:hybrid_sight` | [Elite X Quality Guns](../entries/elite-x-quality-guns.md) |
+| Hyper Armor-Piercing Ammo | `ccrp:ammo_mod_hap` | [Classics Reborn (TaCZ)](../entries/tacz-classics-reborn.md) |
+| Hypercritical | `pointblank:cp2077_rostovic_kolac_mike` | [Cyberpunk 2077 Guns for Vic's Point Blank](../entries/cyberpunk-2077-guns-for-vics-point-blank.md) |
+| Ice Staff's Ammo | `elitex:origin_ice_staff_ammo` | [Elite X Quality Guns](../entries/elite-x-quality-guns.md) |
+| IMI&CAMG | Desert Eagle Nightingale | `ccrp:deagle_nightingale` | [Classics Reborn (TaCZ)](../entries/tacz-classics-reborn.md) |
+| IMI | Desert Eagle XIX | `ccrp:deagle_xix` | [Classics Reborn (TaCZ)](../entries/tacz-classics-reborn.md) |
+| IMI | X95 | `ccrp:x95r` | [Classics Reborn (TaCZ)](../entries/tacz-classics-reborn.md) |
+| IMI | X95 SMG | `ccrp:x95_smg` | [Classics Reborn (TaCZ)](../entries/tacz-classics-reborn.md) |
+| Integrated Flashlight | `ronmc:mp5a2_grip` | [Weapons and Tactics (TaCZ)](../entries/tacz-weapons-and-tactics.md) |
+| Intervention Sniper M200 | `elitex:inter_m200` | [Elite X Quality Guns](../entries/elite-x-quality-guns.md) |
+| item.gunsmithlib.durability_enchant_probe_1211 | `gunsmithlib:durability_enchant_probe_1211` | [GunsmithLib](../entries/gunsmith-lib.md) |
+| item.lrtactical.consumable | `lrtactical:consumable` | [LesRaisins Tactical Equipments](../entries/lr-tactical-1-21-1.md) |
+| item.lrtactical.melee | `lrtactical:melee` | [LesRaisins Tactical Equipments](../entries/lr-tactical-1-21-1.md) |
+| item.lrtactical.throwable | `lrtactical:throwable` | [LesRaisins Tactical Equipments](../entries/lr-tactical-1-21-1.md) |
+| Izanagi Object | `apotheosis_modern_ragnarok:izanagi_object` | [Apotheosis Modern Ragnarok: Zero](../entries/apotheosis-modern-ragnarok.md) |
+| Izhmash | AK103 | `ccrp:ak103` | [Classics Reborn (TaCZ)](../entries/tacz-classics-reborn.md) |
+| Izhmash | AK12 [2012 Early Experimental Model] | `ccrp:ak12_2012` | [Classics Reborn (TaCZ)](../entries/tacz-classics-reborn.md) |
+| Izhmash | AK12 [2014 Model] | `ccrp:ak12_2014` | [Classics Reborn (TaCZ)](../entries/tacz-classics-reborn.md) |
+| Izhmash | AK74 | `ccrp:ak74` | [Classics Reborn (TaCZ)](../entries/tacz-classics-reborn.md) |
+| Izhmash | AK74M | `ccrp:ak74m` | [Classics Reborn (TaCZ)](../entries/tacz-classics-reborn.md) |
+| Izhmash | KM-AK74M | `ccrp:km_ak74m` | [Classics Reborn (TaCZ)](../entries/tacz-classics-reborn.md) |
+| Izhmash | RPK203 | `ccrp:rpk_203` | [Classics Reborn (TaCZ)](../entries/tacz-classics-reborn.md) |
+| Izhmash | RPK74M | `ccrp:rpk74m` | [Classics Reborn (TaCZ)](../entries/tacz-classics-reborn.md) |
+| JKE-X2 Kenshin | `pointblank:cp2077_arasaka_jkex2_kenshin` | [Cyberpunk 2077 Guns for Vic's Point Blank](../entries/cyberpunk-2077-guns-for-vics-point-blank.md) |
+| JRX Viper 2011 | `elitex:jrx` | [Elite X Quality Guns](../entries/elite-x-quality-guns.md) |
+| KAC | KS-1 | `ccrp:kac_ks_1` | [Classics Reborn (TaCZ)](../entries/tacz-classics-reborn.md) |
+| KAC | M110A3 | `ccrp:m110a3` | [Classics Reborn (TaCZ)](../entries/tacz-classics-reborn.md) |
+| KAC | M110 OEM Suppressor | `ccrp:muzzle_m110_silencer` | [Classics Reborn (TaCZ)](../entries/tacz-classics-reborn.md) |
+| KAC | M110 SASS | `ccrp:m110` | [Classics Reborn (TaCZ)](../entries/tacz-classics-reborn.md) |
+| KAC |QDC Suppressor | `ccrp:muzzle_kac_qdc` | [Classics Reborn (TaCZ)](../entries/tacz-classics-reborn.md) |
+| KAC |QDC Suppressor (Without Heat Shield) | `ccrp:muzzle_kac_qdc_nake` | [Classics Reborn (TaCZ)](../entries/tacz-classics-reborn.md) |
+| KAC | SR25 OEM Suppressor | `ccrp:muzzle_sr25_silencer` | [Classics Reborn (TaCZ)](../entries/tacz-classics-reborn.md) |
+| KAC | SR25 SR | `ccrp:sr25` | [Classics Reborn (TaCZ)](../entries/tacz-classics-reborn.md) |
+| Kagemitsu G4 | `pointblank:ggo_kagemitsu` | [Point Blank Official Extension: Gun Gale Pack](../entries/point-blank-official-gun-gale-pack.md) |
+| Kalashnikov | AK12M | `ccrp:ak12m` | [Classics Reborn (TaCZ)](../entries/tacz-classics-reborn.md) |
+| Kalashnikov | AK15M | `ccrp:ak15m` | [Classics Reborn (TaCZ)](../entries/tacz-classics-reborn.md) |
+| Kalashnikov | AKMN | `ccrp:akmn` | [Classics Reborn (TaCZ)](../entries/tacz-classics-reborn.md) |
+| Kalashnikov | AKS-74U | `ccrp:aks74u` | [Classics Reborn (TaCZ)](../entries/tacz-classics-reborn.md) |
+| Kalashnikov | RPK16 LMG | `ccrp:rpk16` | [Classics Reborn (TaCZ)](../entries/tacz-classics-reborn.md) |
+| Kanetsugu | `pointblank:cp2077_kanetsugu` | [Cyberpunk 2077 Guns for Vic's Point Blank](../entries/cyberpunk-2077-guns-for-vics-point-blank.md) |
+| Kappa | `pointblank:cp2077_tsunami_kappa` | [Cyberpunk 2077 Guns for Vic's Point Blank](../entries/cyberpunk-2077-guns-for-vics-point-blank.md) |
+| Kappa x-MOD2 | `pointblank:cp2077_tsunami_kappa_xmod2` | [Cyberpunk 2077 Guns for Vic's Point Blank](../entries/cyberpunk-2077-guns-for-vics-point-blank.md) |
+| Kar98k's Ammo | `elitex:kar98k_ammo` | [Elite X Quality Guns](../entries/elite-x-quality-guns.md) |
+| Karabiner 98k | `elitex:kar98k` | [Elite X Quality Guns](../entries/elite-x-quality-guns.md) |
+| Katana | `pointblank:cp2077_katana` | [Cyberpunk 2077 Guns for Vic's Point Blank](../entries/cyberpunk-2077-guns-for-vics-point-blank.md) |
+| KelTec | P50 | `ccrp:keltec_p50` | [Classics Reborn (TaCZ)](../entries/tacz-classics-reborn.md) |
+| Knife | `mcs2:t_knife` | [MCS2 Gunpack (TaCZ)](../entries/tacz-mcs2-gunpack.md) |
+| Knife | `mcs2:ct_knife` | [MCS2 Gunpack (TaCZ)](../entries/tacz-mcs2-gunpack.md) |
+| Knightmetal Staff | `twilight_spellbooks:knightmetal_staff` | [Spellbooks Of Twilight: Iron's Spells x The Twilight Forest Addon](../entries/spellbooks-of-twilight-irons-spells-x-the-twilight.md) |
+| Kobra Sight | `elitex:kobra_sight` | [Elite X Quality Guns](../entries/elite-x-quality-guns.md) |
+| Kolac | `pointblank:cp2077_rostovic_kolac` | [Cyberpunk 2077 Guns for Vic's Point Blank](../entries/cyberpunk-2077-guns-for-vics-point-blank.md) |
+| Kongou | `pointblank:cp2077_ca_liberty_yori` | [Cyberpunk 2077 Guns for Vic's Point Blank](../entries/cyberpunk-2077-guns-for-vics-point-blank.md) |
+| Kriss Vector | `elitex:vector45acp` | [Elite X Quality Guns](../entries/elite-x-quality-guns.md) |
+| KRISS | Vector 10mm | `ccrp:vector10` | [Classics Reborn (TaCZ)](../entries/tacz-classics-reborn.md) |
+| Kyubi | `pointblank:cp2077_tsunami_kyubi` | [Cyberpunk 2077 Guns for Vic's Point Blank](../entries/cyberpunk-2077-guns-for-vics-point-blank.md) |
+| Kyubi x-MOD2 | `pointblank:cp2077_tsunami_kyubi_xmod2` | [Cyberpunk 2077 Guns for Vic's Point Blank](../entries/cyberpunk-2077-guns-for-vics-point-blank.md) |
+| L3 AN/PEQ-15 Laser | `ccrp:laser_peq15` | [Classics Reborn (TaCZ)](../entries/tacz-classics-reborn.md) |
+| La Chingona Dorada | `pointblank:cp2077_tsunami_nue_jackie` | [Cyberpunk 2077 Guns for Vic's Point Blank](../entries/cyberpunk-2077-guns-for-vics-point-blank.md) |
+| Laika | `pointblank:cp2077_techtronika_rt46_burya_laika` | [Cyberpunk 2077 Guns for Vic's Point Blank](../entries/cyberpunk-2077-guns-for-vics-point-blank.md) |
+| Laser Pointer | `ronmc:laser_pointer` | [Weapons and Tactics (TaCZ)](../entries/tacz-weapons-and-tactics.md) |
+| [LAST WAR] | `ccrp:lastwar` | [Classics Reborn (TaCZ)](../entries/tacz-classics-reborn.md) |
+| Lee Enfield | `elitex:lee` | [Elite X Quality Guns](../entries/elite-x-quality-guns.md) |
+| Liberty | `pointblank:cp2077_ca_liberty` | [Cyberpunk 2077 Guns for Vic's Point Blank](../entries/cyberpunk-2077-guns-for-vics-point-blank.md) |
+| Lich Greatsword | `twilight_spellbooks:lich_greatsword` | [Spellbooks Of Twilight: Iron's Spells x The Twilight Forest Addon](../entries/spellbooks-of-twilight-irons-spells-x-the-twilight.md) |
+| Lithgow Arms | F90 Carbine | `ccrp:f90` | [Classics Reborn (TaCZ)](../entries/tacz-classics-reborn.md) |
+| Lithgow Arms | F90 MBR | `ccrp:f90_mbr` | [Classics Reborn (TaCZ)](../entries/tacz-classics-reborn.md) |
+| Lizzie | `pointblank:cp2077_militech_m76e_omaha_suzie` | [Cyberpunk 2077 Guns for Vic's Point Blank](../entries/cyberpunk-2077-guns-for-vics-point-blank.md) |
+| LMT | M203 Grenade Launcher | `ccrp:lmt_m203` | [Classics Reborn (TaCZ)](../entries/tacz-classics-reborn.md) |
+| LVAR | `ronmc:lvar` | [Weapons and Tactics (TaCZ)](../entries/tacz-weapons-and-tactics.md) |
+| M100 Sassy DMR | `elitex:sassy_dmr` | [Elite X Quality Guns](../entries/elite-x-quality-guns.md) |
+| M100 Sassy DMR's Suppressor | `elitex:sassy_suppressor` | [Elite X Quality Guns](../entries/elite-x-quality-guns.md) |
+| M1014 | `ronmc:m1014` | [Weapons and Tactics (TaCZ)](../entries/tacz-weapons-and-tactics.md) |
+| M-10AF Lexington | `pointblank:cp2077_militech_m10af_lexington` | [Cyberpunk 2077 Guns for Vic's Point Blank](../entries/cyberpunk-2077-guns-for-vics-point-blank.md) |
+| M-10AF Lexington x-MOD2 | `pointblank:cp2077_militech_m10af_lexington_xmod2` | [Cyberpunk 2077 Guns for Vic's Point Blank](../entries/cyberpunk-2077-guns-for-vics-point-blank.md) |
+| M11 Compact | `ronmc:m11` | [Weapons and Tactics (TaCZ)](../entries/tacz-weapons-and-tactics.md) |
+| M14A1 bipod | `ccrp:m14_bipod` | [Classics Reborn (TaCZ)](../entries/tacz-classics-reborn.md) |
+| M14 Cheek Support | `ccrp:m14_cheek_support` | [Classics Reborn (TaCZ)](../entries/tacz-classics-reborn.md) |
+| M14S-16 | `ronmc:m14` | [Weapons and Tactics (TaCZ)](../entries/tacz-weapons-and-tactics.md) |
+| M16A4 | `elitex:m16` | [Elite X Quality Guns](../entries/elite-x-quality-guns.md) |
+| M-179e Achilles | `pointblank:cp2077_militech_m179_achilles` | [Cyberpunk 2077 Guns for Vic's Point Blank](../entries/cyberpunk-2077-guns-for-vics-point-blank.md) |
+| M-179e Achilles x-MOD2 | `pointblank:cp2077_militech_m179_achilles_xmod2` | [Cyberpunk 2077 Guns for Vic's Point Blank](../entries/cyberpunk-2077-guns-for-vics-point-blank.md) |
+| M1887 | `daffas_arsenal:sgputer` | [Daffa's Arsenal (TaCZ)](../entries/tacz-addons-daffas-arsenal.md) |
+| M1887 (Short) | `daffas_arsenal:sgputer2` | [Daffa's Arsenal (TaCZ)](../entries/tacz-addons-daffas-arsenal.md) |
+| M1 garand | `elitex:m1_garand` | [Elite X Quality Guns](../entries/elite-x-quality-guns.md) |
+| M203 Underbarrel Grenade Launcher | `ccrp:weapon_m203` | [Classics Reborn (TaCZ)](../entries/tacz-classics-reborn.md) |
+| M2067 Defender | `pointblank:cp2077_ca_m2067_defender` | [Cyberpunk 2077 Guns for Vic's Point Blank](../entries/cyberpunk-2077-guns-for-vics-point-blank.md) |
+| M249 Saw | `elitex:m249x` | [Elite X Quality Guns](../entries/elite-x-quality-guns.md) |
+| M249 | STANAG Feed | `ccrp:m249_saw` | [Classics Reborn (TaCZ)](../entries/tacz-classics-reborn.md) |
+| M251s Ajax | `pointblank:cp2077_militech_m251s_ajax` | [Cyberpunk 2077 Guns for Vic's Point Blank](../entries/cyberpunk-2077-guns-for-vics-point-blank.md) |
+| M27 IAR | `ccrp:m27_iar` | [Classics Reborn (TaCZ)](../entries/tacz-classics-reborn.md) |
+| M2 Aimpoint (Low) | `daffas_arsenal:scope_m2ampon2` | [Daffa's Arsenal (TaCZ)](../entries/tacz-addons-daffas-arsenal.md) |
+| M2 Aimpoint (Tall) | `daffas_arsenal:scope_m2ampon` | [Daffa's Arsenal (TaCZ)](../entries/tacz-addons-daffas-arsenal.md) |
+| M32A1 Grenade Launcher | `ronmc:m32a1` | [Weapons and Tactics (TaCZ)](../entries/tacz-weapons-and-tactics.md) |
+| M32A1 HE (High Explosive) | `ronmc:m32a1_he` | [Weapons and Tactics (TaCZ)](../entries/tacz-weapons-and-tactics.md) |
+| M38 SPR | `ccrp:m38_spr` | [Classics Reborn (TaCZ)](../entries/tacz-classics-reborn.md) |
+| M39 EMR | `ccrp:m39_emr` | [Classics Reborn (TaCZ)](../entries/tacz-classics-reborn.md) |
+| M45A1 | `ronmc:m45a1` | [Weapons and Tactics (TaCZ)](../entries/tacz-weapons-and-tactics.md) |
+| M4A1 Classic | `elitex:m4a1_classic` | [Elite X Quality Guns](../entries/elite-x-quality-guns.md) |
+| M4A1-S | `mcs2:cs_m4a1s` | [MCS2 Gunpack (TaCZ)](../entries/tacz-mcs2-gunpack.md) |
+| M4A1-S | Atomic Alloy | `mcs2:cs_m4a1s_atomic_alloy` | [MCS2 Gunpack (TaCZ)](../entries/tacz-mcs2-gunpack.md) |
+| M4A1-S | Blue Phosphor | `mcs2:cs_m4a1s_blue_phosphor` | [MCS2 Gunpack (TaCZ)](../entries/tacz-mcs2-gunpack.md) |
+| M4A1-S | Chantico's Fire | `mcs2:cs_m4a1s_chantico_fire` | [MCS2 Gunpack (TaCZ)](../entries/tacz-mcs2-gunpack.md) |
+| M4A1-S | Emphorosaur-S | `mcs2:cs_m4a1s_emphorosaur_s` | [MCS2 Gunpack (TaCZ)](../entries/tacz-mcs2-gunpack.md) |
+| M4A1-S | Hot Rod | `mcs2:cs_m4a1s_hot_rod` | [MCS2 Gunpack (TaCZ)](../entries/tacz-mcs2-gunpack.md) |
+| M4A1-S | Knight | `mcs2:cs_m4a1s_knight` | [MCS2 Gunpack (TaCZ)](../entries/tacz-mcs2-gunpack.md) |
+| M4A1-S | Nitro | `mcs2:cs_m4a1s_nitro` | [MCS2 Gunpack (TaCZ)](../entries/tacz-mcs2-gunpack.md) |
+| M4A1-S | Printstream | `mcs2:cs_m4a1s_printstream` | [MCS2 Gunpack (TaCZ)](../entries/tacz-mcs2-gunpack.md) |
+| M4A1-S silencer | `mcs2:m4a1s_silencer_hot_rod` | [MCS2 Gunpack (TaCZ)](../entries/tacz-mcs2-gunpack.md) |
+| M4A1-S silencer | `mcs2:m4a1s_silencer_blue_phosphor` | [MCS2 Gunpack (TaCZ)](../entries/tacz-mcs2-gunpack.md) |
+| M4A1-S silencer | `mcs2:m4a1s_silencer_atomic_alloy` | [MCS2 Gunpack (TaCZ)](../entries/tacz-mcs2-gunpack.md) |
+| M4A1-S silencer | `mcs2:m4a1s_silencer_emphorosaur_s` | [MCS2 Gunpack (TaCZ)](../entries/tacz-mcs2-gunpack.md) |
+| M4A1-S silencer | `mcs2:m4a1s_silencer_chantico_fire` | [MCS2 Gunpack (TaCZ)](../entries/tacz-mcs2-gunpack.md) |
+| M4A1-S silencer | `mcs2:m4a1s_silencer_printstream` | [MCS2 Gunpack (TaCZ)](../entries/tacz-mcs2-gunpack.md) |
+| M4A1-S silencer | `mcs2:m4a1s_silencer` | [MCS2 Gunpack (TaCZ)](../entries/tacz-mcs2-gunpack.md) |
+| M4 Sop Mod Block II | `elitex:m4_sopmod` | [Elite X Quality Guns](../entries/elite-x-quality-guns.md) |
+| M-76e Omaha | `pointblank:cp2077_militech_m76e_omaha` | [Cyberpunk 2077 Guns for Vic's Point Blank](../entries/cyberpunk-2077-guns-for-vics-point-blank.md) |
+| M79 | `daffas_arsenal:m79` | [Daffa's Arsenal (TaCZ)](../entries/tacz-addons-daffas-arsenal.md) |
+| M79 (Short) | `daffas_arsenal:m79sohrt` | [Daffa's Arsenal (TaCZ)](../entries/tacz-addons-daffas-arsenal.md) |
+| M7A1 | `ccrp:sig277` | [Classics Reborn (TaCZ)](../entries/tacz-classics-reborn.md) |
+| MA70 HB | `pointblank:cp2077_ma_ma70_hb` | [Cyberpunk 2077 Guns for Vic's Point Blank](../entries/cyberpunk-2077-guns-for-vics-point-blank.md) |
+| MA70 HB x-MOD2 | `pointblank:cp2077_ma_ma70_hb_xmod2` | [Cyberpunk 2077 Guns for Vic's Point Blank](../entries/cyberpunk-2077-guns-for-vics-point-blank.md) |
+| MAC10 | `daffas_arsenal:makten_single` | [Daffa's Arsenal (TaCZ)](../entries/tacz-addons-daffas-arsenal.md) |
+| MAC-10 | `csplus:mac10` | [CS+ Gun Pack (TaCZ)](../entries/tacz-cs.md) |
+| MAC10 Extended Stock | `daffas_arsenal:makten_stock` | [Daffa's Arsenal (TaCZ)](../entries/tacz-addons-daffas-arsenal.md) |
+| MAC10 Tactical | `daffas_arsenal:makten_single_taktis` | [Daffa's Arsenal (TaCZ)](../entries/tacz-addons-daffas-arsenal.md) |
+| Machine Gun 338 | `daffas_arsenal:mg338` | [Daffa's Arsenal (TaCZ)](../entries/tacz-addons-daffas-arsenal.md) |
+| Magic Carpet (entity) | `ars_additions:magic_carpet` | [Ars Additions](../entries/ars-additions.md) |
+| Magic Carpet (item) | `ars_additions:magic_carpet` | [Ars Additions](../entries/ars-additions.md) |
+| Magpul CTR stock Tan | `ronmc:stock_tactical_tan` | [Weapons and Tactics (TaCZ)](../entries/tacz-weapons-and-tactics.md) |
+| Malorian Arms 3516 | `pointblank:cp2077_malorian_arms_3516` | [Cyberpunk 2077 Guns for Vic's Point Blank](../entries/cyberpunk-2077-guns-for-vics-point-blank.md) |
+| Malyuk | `pointblank:pbext_malyuk` | [Point Blank Official Extension: Extended Edition](../entries/point-blank-official-point-blank-extended-edition.md) |
+| Mancinella | `pointblank:cp2077_darra_dr5_nova_hitman` | [Cyberpunk 2077 Guns for Vic's Point Blank](../entries/cyberpunk-2077-guns-for-vics-point-blank.md) |
+| Marksman/DMRs Ammo | `elitex:dmr_rifles_ammo` | [Elite X Quality Guns](../entries/elite-x-quality-guns.md) |
+| Marlin | Model 1895 | `ccrp:marlin_1895` | [Classics Reborn (TaCZ)](../entries/tacz-classics-reborn.md) |
+| Maze Butcher | `twilight_spellbooks:maze_butcher` | [Spellbooks Of Twilight: Iron's Spells x The Twilight Forest Addon](../entries/spellbooks-of-twilight-irons-spells-x-the-twilight.md) |
+| MCX | `ronmc:mcx` | [Weapons and Tactics (TaCZ)](../entries/tacz-weapons-and-tactics.md) |
+| Medium AP Rocket | `cbc_at:medium_ap_rocket_item` | [Create Big Cannons: Advanced Technologies](../entries/create-big-cannons-advanced-technologies.md) |
+| Medium HEAT Rocket | `cbc_at:medium_heat_rocket_item` | [Create Big Cannons: Advanced Technologies](../entries/create-big-cannons-advanced-technologies.md) |
+| Medium HEF Rocket | `cbc_at:medium_hef_rocket_item` | [Create Big Cannons: Advanced Technologies](../entries/create-big-cannons-advanced-technologies.md) |
+| Medium HE Rocket | `cbc_at:medium_he_rocket_item` | [Create Big Cannons: Advanced Technologies](../entries/create-big-cannons-advanced-technologies.md) |
+| Melee Weapon | `mcs2:melee_weapon` | [MCS2 Gunpack (TaCZ)](../entries/tacz-mcs2-gunpack.md) |
+| Metel | `pointblank:cp2077_techtronika_metel` | [Cyberpunk 2077 Guns for Vic's Point Blank](../entries/cyberpunk-2077-guns-for-vics-point-blank.md) |
+| MG3 | `daffas_arsenal:migraine3` | [Daffa's Arsenal (TaCZ)](../entries/tacz-addons-daffas-arsenal.md) |
+| MG3 Heavy Buffer | `daffas_arsenal:mgup2` | [Daffa's Arsenal (TaCZ)](../entries/tacz-addons-daffas-arsenal.md) |
+| MG3 Rapid Cycle | `daffas_arsenal:mgup1` | [Daffa's Arsenal (TaCZ)](../entries/tacz-addons-daffas-arsenal.md) |
+| MGL Sight | `ccrp:sight_mgl_scope` | [Classics Reborn (TaCZ)](../entries/tacz-classics-reborn.md) |
+| Mgr338 | `elitex:mgr338` | [Elite X Quality Guns](../entries/elite-x-quality-guns.md) |
+| Migita | `pointblank:ggo_migita` | [Point Blank Official Extension: Gun Gale Pack](../entries/point-blank-official-gun-gale-pack.md) |
+| Military Filter | `tacz_tactical_breaching:military_filter` | [TaCZ Tactical Breaching](../entries/tacz-tactical-breaching.md) |
+| Mithril Chakram | `mana_sub_zero:mithril_chakram` | [Mana Sub-Zero](../entries/mana-sub-zero.md) |
+| MK16 | `ronmc:mk16` | [Weapons and Tactics (TaCZ)](../entries/tacz-weapons-and-tactics.md) |
+| MK17 | `ronmc:mk17` | [Weapons and Tactics (TaCZ)](../entries/tacz-weapons-and-tactics.md) |
+| MK18 | `ronmc:mk18` | [Weapons and Tactics (TaCZ)](../entries/tacz-weapons-and-tactics.md) |
+| Mk2 Carbine | `pointblank:pbext_mk2` | [Point Blank Official Extension: Extended Edition](../entries/point-blank-official-point-blank-extended-edition.md) |
+| Mk.2x Grandstand | `pointblank:cp2077_mk2x_grandstand` | [Cyberpunk 2077 Guns for Vic's Point Blank](../entries/cyberpunk-2077-guns-for-vics-point-blank.md) |
+| Mk.31 HMG | `pointblank:cp2077_militech_mk31_hmg` | [Cyberpunk 2077 Guns for Vic's Point Blank](../entries/cyberpunk-2077-guns-for-vics-point-blank.md) |
+| MK-V | `ronmc:mkv` | [Weapons and Tactics (TaCZ)](../entries/tacz-weapons-and-tactics.md) |
+| Moron Labe | `pointblank:cp2077_militech_m251s_ajax_moron` | [Cyberpunk 2077 Guns for Vic's Point Blank](../entries/cyberpunk-2077-guns-for-vics-point-blank.md) |
+| Mox | `pointblank:cp2077_budget_arms_carnage_judy` | [Cyberpunk 2077 Guns for Vic's Point Blank](../entries/cyberpunk-2077-guns-for-vics-point-blank.md) |
+| MP5 | `pointblank:hl_mp5` | [Point Blank Official Extension: Half-Life Pack](../entries/point-blank-official-extension-half-life-pack.md) |
+| MP5/10mm | `ronmc:mp5_10mm` | [Weapons and Tactics (TaCZ)](../entries/tacz-weapons-and-tactics.md) |
+| MP5A2 | `ronmc:mp5a2` | [Weapons and Tactics (TaCZ)](../entries/tacz-weapons-and-tactics.md) |
+| MP5A3 | `ronmc:mp5a3` | [Weapons and Tactics (TaCZ)](../entries/tacz-weapons-and-tactics.md) |
+| Mp5 Classic | `elitex:mp5_classic` | [Elite X Quality Guns](../entries/elite-x-quality-guns.md) |
+| MP5K | `daffas_arsenal:mp5k` | [Daffa's Arsenal (TaCZ)](../entries/tacz-addons-daffas-arsenal.md) |
+| MP5SD6 | `ronmc:mp5sd6` | [Weapons and Tactics (TaCZ)](../entries/tacz-weapons-and-tactics.md) |
+| MP5SD Silenced SMG | `ccrp:mp5_sd` | [Classics Reborn (TaCZ)](../entries/tacz-classics-reborn.md) |
+| MP7 | `ronmc:mp7` | [Weapons and Tactics (TaCZ)](../entries/tacz-weapons-and-tactics.md) |
+| MP7 | `pointblank:hl_mp7` | [Point Blank Official Extension: Half-Life Pack](../entries/point-blank-official-extension-half-life-pack.md) |
+| MP9 | `ronmc:mp9` | [Weapons and Tactics (TaCZ)](../entries/tacz-weapons-and-tactics.md) |
+| MP9 | `csplus:mp9` | [CS+ Gun Pack (TaCZ)](../entries/tacz-cs.md) |
+| MP9 | Thunder | `ccrp:mp9_thunder` | [Classics Reborn (TaCZ)](../entries/tacz-classics-reborn.md) |
+| MPX | `ronmc:mpx` | [Weapons and Tactics (TaCZ)](../entries/tacz-weapons-and-tactics.md) |
+| MSH-41 | `ccrp:msh41` | [Classics Reborn (TaCZ)](../entries/tacz-classics-reborn.md) |
+| Mustang and Sally | `elitex:mustang_and_sally` | [Elite X Quality Guns](../entries/elite-x-quality-guns.md) |
+| Muzzle Brake Cast Mould | `cbc_at:muzzle_brake_cast_mould` | [Create Big Cannons: Advanced Technologies](../entries/create-big-cannons-advanced-technologies.md) |
+| N4 | `daffas_arsenal:nova` | [Daffa's Arsenal (TaCZ)](../entries/tacz-addons-daffas-arsenal.md) |
+| N6 | `daffas_arsenal:nova6` | [Daffa's Arsenal (TaCZ)](../entries/tacz-addons-daffas-arsenal.md) |
+| N9 | `daffas_arsenal:nova9` | [Daffa's Arsenal (TaCZ)](../entries/tacz-addons-daffas-arsenal.md) |
+| NDI Osprey | `pointblank:cp2077_nokota_ndi_osprey` | [Cyberpunk 2077 Guns for Vic's Point Blank](../entries/cyberpunk-2077-guns-for-vics-point-blank.md) |
+| Nekomata | `pointblank:cp2077_tsunami_nekomata` | [Cyberpunk 2077 Guns for Vic's Point Blank](../entries/cyberpunk-2077-guns-for-vics-point-blank.md) |
+| Nethersteel Fume Extractor | `cbc_at:nethersteel_fume_extractor` | [Create Big Cannons: Advanced Technologies](../entries/create-big-cannons-advanced-technologies.md) |
+| Nethersteel Muzzle Brake | `cbc_at:nethersteel_muzzle_brake` | [Create Big Cannons: Advanced Technologies](../entries/create-big-cannons-advanced-technologies.md) |
+| Nethersteel Rifled Barrel | `cbc_at:nethersteel_rifled_barrel` | [Create Big Cannons: Advanced Technologies](../entries/create-big-cannons-advanced-technologies.md) |
+| Nethersteel Suppressor | `cbc_at:nethersteel_silencer` | [Create Big Cannons: Advanced Technologies](../entries/create-big-cannons-advanced-technologies.md) |
+| None Scroll | `arcane_mag:scroll_smouldering_fire` | [ArcaneMag](../entries/arcanemag.md) |
+| None Scroll | `arcane_mag:scroll_thunder_stream` | [ArcaneMag](../entries/arcanemag.md) |
+| None Scroll | `arcane_mag:scroll_jing_ting_jue` | [ArcaneMag](../entries/arcanemag.md) |
+| None Scroll | `arcane_mag:scroll_arcane_aim` | [ArcaneMag](../entries/arcanemag.md) |
+| None Scroll | `arcane_mag:scroll_jamming_waves` | [ArcaneMag](../entries/arcanemag.md) |
+| None Scroll | `arcane_mag:scroll_lightning_imbued` | [ArcaneMag](../entries/arcanemag.md) |
+| None Scroll | `arcane_mag:scroll_forced_march` | [ArcaneMag](../entries/arcanemag.md) |
+| None Scroll | `arcane_mag:scroll_liquid_nitrogen_cannon` | [ArcaneMag](../entries/arcanemag.md) |
+| Norinco | M16A3 | `ccrp:m16a3` | [Classics Reborn (TaCZ)](../entries/tacz-classics-reborn.md) |
+| Norinco | M305A | `ccrp:m305a` | [Classics Reborn (TaCZ)](../entries/tacz-classics-reborn.md) |
+| Norinco | Type 19 Suppressor | `ccrp:muzzle_silencer_192` | [Classics Reborn (TaCZ)](../entries/tacz-classics-reborn.md) |
+| Norinco | Type 19 Vertical Grip | `ccrp:grip_192` | [Classics Reborn (TaCZ)](../entries/tacz-classics-reborn.md) |
+| Norinco | Type56-B [AKMSU Clone] | `ccrp:type56b_akmsu` | [Classics Reborn (TaCZ)](../entries/tacz-classics-reborn.md) |
+| Norinco | Type97 Gen2 | `ccrp:type_97_gen2` | [Classics Reborn (TaCZ)](../entries/tacz-classics-reborn.md) |
+| Nowaki | `pointblank:cp2077_arasaka_nowaki` | [Cyberpunk 2077 Guns for Vic's Point Blank](../entries/cyberpunk-2077-guns-for-vics-point-blank.md) |
+| NSWC-CRANE | MK13 Mod5 | `ccrp:mk13_mod5` | [Classics Reborn (TaCZ)](../entries/tacz-classics-reborn.md) |
+| NSWC | Mk.18 Mod 0 CQBR | `ccrp:m4_cqbr` | [Classics Reborn (TaCZ)](../entries/tacz-classics-reborn.md) |
+| Nue | `pointblank:cp2077_tsunami_nue` | [Cyberpunk 2077 Guns for Vic's Point Blank](../entries/cyberpunk-2077-guns-for-vics-point-blank.md) |
+| Nue Compensator | `pointblank:cp2077_nue_compensator` | [Cyberpunk 2077 Guns for Vic's Point Blank](../entries/cyberpunk-2077-guns-for-vics-point-blank.md) |
+| O'Five | `pointblank:cp2077_techtronika_spt32_grad_buck` | [Cyberpunk 2077 Guns for Vic's Point Blank](../entries/cyberpunk-2077-guns-for-vics-point-blank.md) |
+| Ogou | `pointblank:cp2077_kang_tao_a22b_chao_ogou` | [Cyberpunk 2077 Guns for Vic's Point Blank](../entries/cyberpunk-2077-guns-for-vics-point-blank.md) |
+| Ol' Reliable | `pointblank:cp2077_malorian_arms_overture_dante` | [Cyberpunk 2077 Guns for Vic's Point Blank](../entries/cyberpunk-2077-guns-for-vics-point-blank.md) |
+| Omega Sight | `pointblank:hl_omegasight` | [Point Blank Official Extension: Half-Life Pack](../entries/point-blank-official-extension-half-life-pack.md) |
+| Order | `pointblank:cp2077_rostovic_db2_satara_brick` | [Cyberpunk 2077 Guns for Vic's Point Blank](../entries/cyberpunk-2077-guns-for-vics-point-blank.md) |
+| Origins Electric Staff | `elitex:origin_electric_staff` | [Elite X Quality Guns](../entries/elite-x-quality-guns.md) |
+| Origins Fire Staff | `elitex:origin_fire_staff` | [Elite X Quality Guns](../entries/elite-x-quality-guns.md) |
+| Origins Ice Staff | `elitex:origin_ice_staff` | [Elite X Quality Guns](../entries/elite-x-quality-guns.md) |
+| Origins Wind Staff | `elitex:origin_wind_staff` | [Elite X Quality Guns](../entries/elite-x-quality-guns.md) |
+| OS-1 GimletEye | `pointblank:cp2077_os1_gimleteye` | [Cyberpunk 2077 Guns for Vic's Point Blank](../entries/cyberpunk-2077-guns-for-vics-point-blank.md) |
+| OTs-14 | `daffas_arsenal:gerosa` | [Daffa's Arsenal (TaCZ)](../entries/tacz-addons-daffas-arsenal.md) |
+| Overclocker | `pointblank:cp2077_chimera_overclocker` | [Cyberpunk 2077 Guns for Vic's Point Blank](../entries/cyberpunk-2077-guns-for-vics-point-blank.md) |
+| Overture | `pointblank:cp2077_malorian_arms_overture` | [Cyberpunk 2077 Guns for Vic's Point Blank](../entries/cyberpunk-2077-guns-for-vics-point-blank.md) |
+| Overwatch | `pointblank:cp2077_techtronika_spt32_grad_panam` | [Cyberpunk 2077 Guns for Vic's Point Blank](../entries/cyberpunk-2077-guns-for-vics-point-blank.md) |
+| Overwatch Pulse Rifle | `pointblank:hl_pulserifle` | [Point Blank Official Extension: Half-Life Pack](../entries/point-blank-official-extension-half-life-pack.md) |
+| P250 | `csplus:p250` | [CS+ Gun Pack (TaCZ)](../entries/tacz-cs.md) |
+| P762 | `daffas_arsenal:pego762` | [Daffa's Arsenal (TaCZ)](../entries/tacz-addons-daffas-arsenal.md) |
+| P90 | `ronmc:p90` | [Weapons and Tactics (TaCZ)](../entries/tacz-weapons-and-tactics.md) |
+| P90 | `daffas_arsenal:pego` | [Daffa's Arsenal (TaCZ)](../entries/tacz-addons-daffas-arsenal.md) |
+| P90 MC | `daffas_arsenal:pegomc` | [Daffa's Arsenal (TaCZ)](../entries/tacz-addons-daffas-arsenal.md) |
+| P90 TN | `daffas_arsenal:pegont` | [Daffa's Arsenal (TaCZ)](../entries/tacz-addons-daffas-arsenal.md) |
+| P90 TN MC | `daffas_arsenal:pegontmc` | [Daffa's Arsenal (TaCZ)](../entries/tacz-addons-daffas-arsenal.md) |
+| P99 | `daffas_arsenal:p99_nohak` | [Daffa's Arsenal (TaCZ)](../entries/tacz-addons-daffas-arsenal.md) |
+| P99 And HAK | `daffas_arsenal:p99_hak` | [Daffa's Arsenal (TaCZ)](../entries/tacz-addons-daffas-arsenal.md) |
+| Pariah | `pointblank:cp2077_militech_ticon_reed` | [Cyberpunk 2077 Guns for Vic's Point Blank](../entries/cyberpunk-2077-guns-for-vics-point-blank.md) |
+| P-Chan | `pointblank:ggo_pchan` | [Point Blank Official Extension: Gun Gale Pack](../entries/point-blank-official-gun-gale-pack.md) |
+| PEQ15 Laser | `ronmc:laser_peq15` | [Weapons and Tactics (TaCZ)](../entries/tacz-weapons-and-tactics.md) |
+| PGM Ultima Ratio Hecate II | `pointblank:ggo_hecate` | [Point Blank Official Extension: Gun Gale Pack](../entries/point-blank-official-gun-gale-pack.md) |
+| Pistol Suppressor | `elitex:pistol_suppressor` | [Elite X Quality Guns](../entries/elite-x-quality-guns.md) |
+| Pit Bull | `pointblank:cp2077_militech_m251s_ajax_barghest` | [Cyberpunk 2077 Guns for Vic's Point Blank](../entries/cyberpunk-2077-guns-for-vics-point-blank.md) |
+| PKM | `pointblank:pbext_pkm` | [Point Blank Official Extension: Extended Edition](../entries/point-blank-official-point-blank-extended-edition.md) |
+| PKP | `pointblank:pbext_pkp` | [Point Blank Official Extension: Extended Edition](../entries/point-blank-official-point-blank-extended-edition.md) |
+| Plan B | `pointblank:cp2077_ca_liberty_dex` | [Cyberpunk 2077 Guns for Vic's Point Blank](../entries/cyberpunk-2077-guns-for-vics-point-blank.md) |
+| Prejudice | `pointblank:cp2077_arasaka_hjsh18_masamune_rogue` | [Cyberpunk 2077 Guns for Vic's Point Blank](../entries/cyberpunk-2077-guns-for-vics-point-blank.md) |
+| Pride | `pointblank:cp2077_ca_liberty_rogue` | [Cyberpunk 2077 Guns for Vic's Point Blank](../entries/cyberpunk-2077-guns-for-vics-point-blank.md) |
+| Project   Erebus    Cynosure | `pointblank:cp2077_project_cynosure_erebus` | [Cyberpunk 2077 Guns for Vic's Point Blank](../entries/cyberpunk-2077-guns-for-vics-point-blank.md) |
+| PSA | AK556 | `ccrp:psa_ak556` | [Classics Reborn (TaCZ)](../entries/tacz-classics-reborn.md) |
+| Psalm 11:6 | `pointblank:cp2077_nokota_d5_copperhead_psalm` | [Cyberpunk 2077 Guns for Vic's Point Blank](../entries/cyberpunk-2077-guns-for-vics-point-blank.md) |
+| PSG-1 Semi Auto Sniper | `elitex:psg1` | [Elite X Quality Guns](../entries/elite-x-quality-guns.md) |
+| PXFR 40 | `elitex:mp7r` | [Elite X Quality Guns](../entries/elite-x-quality-guns.md) |
+| Pyrium Chakram | `mana_sub_zero:pyrium_chakram` | [Mana Sub-Zero](../entries/mana-sub-zero.md) |
+| QBU-191 DMR | `ccrp:qbu_191` | [Classics Reborn (TaCZ)](../entries/tacz-classics-reborn.md) |
+| QJB95-1 LMG | Longbow Kit | `ccrp:type_95_longbow` | [Classics Reborn (TaCZ)](../entries/tacz-classics-reborn.md) |
+| Q LLC | Honey Badger | `ccrp:honeybadger` | [Classics Reborn (TaCZ)](../entries/tacz-classics-reborn.md) |
+| Raging Bull | `elitex:trs_bull` | [Elite X Quality Guns](../entries/elite-x-quality-guns.md) |
+| Raging Bull .500 | `daffas_arsenal:taurus` | [Daffa's Arsenal (TaCZ)](../entries/tacz-addons-daffas-arsenal.md) |
+| Raging Bull's .454 Casull | `elitex:trs_bull_ammo` | [Elite X Quality Guns](../entries/elite-x-quality-guns.md) |
+| Raider x P320 | `ronmc:raider` | [Weapons and Tactics (TaCZ)](../entries/tacz-weapons-and-tactics.md) |
+| Raiju | `pointblank:cp2077_arasaka_senkoh_lx_proto` | [Cyberpunk 2077 Guns for Vic's Point Blank](../entries/cyberpunk-2077-guns-for-vics-point-blank.md) |
+| Rasetsu | `pointblank:cp2077_tsunami_rasetsu` | [Cyberpunk 2077 Guns for Vic's Point Blank](../entries/cyberpunk-2077-guns-for-vics-point-blank.md) |
+| Rasetsu Integrated Suppressor System | `pointblank:cp2077_tsunami_rasetsu_suppressor` | [Cyberpunk 2077 Guns for Vic's Point Blank](../entries/cyberpunk-2077-guns-for-vics-point-blank.md) |
+| Ray Gun | `elitex:raygun_bo6` | [Elite X Quality Guns](../entries/elite-x-quality-guns.md) |
+| Ray Gun Mark II | `elitex:ray_gun_mk2` | [Elite X Quality Guns](../entries/elite-x-quality-guns.md) |
+| Ray Gun mkII's Ammo | `elitex:ray_gun_mk2_ammo` | [Elite X Quality Guns](../entries/elite-x-quality-guns.md) |
+| Ray Gun's Ammo | `elitex:raygun_ammo` | [Elite X Quality Guns](../entries/elite-x-quality-guns.md) |
+| Razor Leaf | `twilight_spellbooks:steeleaf_staff` | [Spellbooks Of Twilight: Iron's Spells x The Twilight Forest Addon](../entries/spellbooks-of-twilight-irons-spells-x-the-twilight.md) |
+| Rebar | `pointblank:hl_rebar` | [Point Blank Official Extension: Half-Life Pack](../entries/point-blank-official-extension-half-life-pack.md) |
+| Red Folding Hanger | `daffas_arsenal:southeastmomssecretweapon` | [Daffa's Arsenal (TaCZ)](../entries/tacz-addons-daffas-arsenal.md) |
+| Resistance Crossbow | `pointblank:hl_resistancecrossbow` | [Point Blank Official Extension: Half-Life Pack](../entries/point-blank-official-extension-half-life-pack.md) |
+| Resistance Scope | `pointblank:hl_resistancescope` | [Point Blank Official Extension: Half-Life Pack](../entries/point-blank-official-extension-half-life-pack.md) |
+| Rifled Barrel Cast Mould | `cbc_at:rifled_barrel_cast_mould` | [Create Big Cannons: Advanced Technologies](../entries/create-big-cannons-advanced-technologies.md) |
+| Rifle Dynamics | RD704 | `ccrp:rd704` | [Classics Reborn (TaCZ)](../entries/tacz-classics-reborn.md) |
+| Rifles Ammo | `elitex:rifles_ammo` | [Elite X Quality Guns](../entries/elite-x-quality-guns.md) |
+| Riskit | `pointblank:cp2077_tsunami_nue_bree` | [Cyberpunk 2077 Guns for Vic's Point Blank](../entries/cyberpunk-2077-guns-for-vics-point-blank.md) |
+| RMR DOT | `ronmc:rmr_dot` | [Weapons and Tactics (TaCZ)](../entries/tacz-weapons-and-tactics.md) |
+| Ro635 v3 | `elitex:ro635v3` | [Elite X Quality Guns](../entries/elite-x-quality-guns.md) |
+| Rocket Pod Breech Cast Mould | `cbc_at:rocket_pod_breech_mould` | [Create Big Cannons: Advanced Technologies](../entries/create-big-cannons-advanced-technologies.md) |
+| Rocket Pod Cast Mould | `cbc_at:rocket_pod_rail_mould` | [Create Big Cannons: Advanced Technologies](../entries/create-big-cannons-advanced-technologies.md) |
+| ronmc.attachment.fp9c_g19.name | `ronmc:fp9c_g19` | [Weapons and Tactics (TaCZ)](../entries/tacz-weapons-and-tactics.md) |
+| ronmc.attachment.train_g19.name | `ronmc:train_g19` | [Weapons and Tactics (TaCZ)](../entries/tacz-weapons-and-tactics.md) |
+| ronmc.attachment.train_mk18.name | `ronmc:train_mk18` | [Weapons and Tactics (TaCZ)](../entries/tacz-weapons-and-tactics.md) |
+| RoN Test Flashlight 1 | `ronmc:flashlight_1` | [Weapons and Tactics (TaCZ)](../entries/tacz-weapons-and-tactics.md) |
+| RoN Test Flashlight 2 | `ronmc:flashlight_2` | [Weapons and Tactics (TaCZ)](../entries/tacz-weapons-and-tactics.md) |
+| RoN Test Laser | `ronmc:tac_laser` | [Weapons and Tactics (TaCZ)](../entries/tacz-weapons-and-tactics.md) |
+| Rook | `pointblank:cp2077_militech_m10af_lexington_rook` | [Cyberpunk 2077 Guns for Vic's Point Blank](../entries/cyberpunk-2077-guns-for-vics-point-blank.md) |
+| Rosco | `pointblank:cp2077_malorian_arms_overture_dodger` | [Cyberpunk 2077 Guns for Vic's Point Blank](../entries/cyberpunk-2077-guns-for-vics-point-blank.md) |
+| RPD | `daffas_arsenal:rpd` | [Daffa's Arsenal (TaCZ)](../entries/tacz-addons-daffas-arsenal.md) |
+| RT-46 Burya | `pointblank:cp2077_techtronika_rt46_burya` | [Cyberpunk 2077 Guns for Vic's Point Blank](../entries/cyberpunk-2077-guns-for-vics-point-blank.md) |
+| RTWC-6.5 | `ronmc:rtwc` | [Weapons and Tactics (TaCZ)](../entries/tacz-weapons-and-tactics.md) |
+| S2011-P | `ronmc:sti_2011` | [Weapons and Tactics (TaCZ)](../entries/tacz-weapons-and-tactics.md) |
+| SA-58 OSW | `ronmc:sa58` | [Weapons and Tactics (TaCZ)](../entries/tacz-weapons-and-tactics.md) |
+| Saddam Hussain's    Golden AK | `elitex:golden_ak` | [Elite X Quality Guns](../entries/elite-x-quality-guns.md) |
+| SAI | GRY [16-inch configuration] | `ccrp:sai_gry` | [Classics Reborn (TaCZ)](../entries/tacz-classics-reborn.md) |
+| SAI | GRY LITE Black | `ccrp:sai_gry_lite_black` | [Classics Reborn (TaCZ)](../entries/tacz-classics-reborn.md) |
+| SAI | "Jail Break" Muzzle kit | `ccrp:muzzle_jail_break` | [Classics Reborn (TaCZ)](../entries/tacz-classics-reborn.md) |
+| Samula3 | `daffas_arsenal:samula3` | [Daffa's Arsenal (TaCZ)](../entries/tacz-addons-daffas-arsenal.md) |
+| Samurai's Edge Laser | `ccrp:laser_samurai_edge` | [Classics Reborn (TaCZ)](../entries/tacz-classics-reborn.md) |
+| Samurai's Edge Silencer | `ccrp:muzzle_silencer_samurai_edge` | [Classics Reborn (TaCZ)](../entries/tacz-classics-reborn.md) |
+| Satori | `pointblank:cp2077_katana_saburo` | [Cyberpunk 2077 Guns for Vic's Point Blank](../entries/cyberpunk-2077-guns-for-vics-point-blank.md) |
+| SCAR-H CQC | `daffas_arsenal:scarhahaha` | [Daffa's Arsenal (TaCZ)](../entries/tacz-addons-daffas-arsenal.md) |
+| SCAR-L | `daffas_arsenal:scarlalala` | [Daffa's Arsenal (TaCZ)](../entries/tacz-addons-daffas-arsenal.md) |
+| Schmidt & Bender | 3-20x50 PM II Scope | `ccrp:scope_g28` | [Classics Reborn (TaCZ)](../entries/tacz-classics-reborn.md) |
+| Scorch | `pointblank:cp2077_militech_ticon_gwent` | [Cyberpunk 2077 Guns for Vic's Point Blank](../entries/cyberpunk-2077-guns-for-vics-point-blank.md) |
+| Sculpture of CdrSimon | `ccrp:cdrsimon_sculpture` | [Classics Reborn (TaCZ)](../entries/tacz-classics-reborn.md) |
+| SDI |  "Mjölnir" MK18 SA-ASR | `ccrp:mk18_mjolnir` | [Classics Reborn (TaCZ)](../entries/tacz-classics-reborn.md) |
+| Senkoh LX | `pointblank:cp2077_arasaka_senkoh_lx` | [Cyberpunk 2077 Guns for Vic's Point Blank](../entries/cyberpunk-2077-guns-for-vics-point-blank.md) |
+| Seraph | `pointblank:cp2077_ca_liberty_padre` | [Cyberpunk 2077 Guns for Vic's Point Blank](../entries/cyberpunk-2077-guns-for-vics-point-blank.md) |
+| SG550 | `daffas_arsenal:sg550` | [Daffa's Arsenal (TaCZ)](../entries/tacz-addons-daffas-arsenal.md) |
+| SG552 | `daffas_arsenal:sg552` | [Daffa's Arsenal (TaCZ)](../entries/tacz-addons-daffas-arsenal.md) |
+| Sharpshooter | `pointblank:cp2077_chimera_sharpshooter` | [Cyberpunk 2077 Guns for Vic's Point Blank](../entries/cyberpunk-2077-guns-for-vics-point-blank.md) |
+| Shotgun Suppressor | `elitex:shotgun_suppressor` | [Elite X Quality Guns](../entries/elite-x-quality-guns.md) |
+| Side Angle Grip | `ronmc:side_angle_grip` | [Weapons and Tactics (TaCZ)](../entries/tacz-weapons-and-tactics.md) |
+| Sig MCX Spear | `elitex:mcs_spear` | [Elite X Quality Guns](../entries/elite-x-quality-guns.md) |
+| SIG | MPX | `ccrp:mpx` | [Classics Reborn (TaCZ)](../entries/tacz-classics-reborn.md) |
+| SIG Sauer | MCX Virtus [Patrol] | `ccrp:mcx_virtus_patrol` | [Classics Reborn (TaCZ)](../entries/tacz-classics-reborn.md) |
+| SIG Sauer | Romeo 8T | `ccrp:sight_romeo_8t` | [Classics Reborn (TaCZ)](../entries/tacz-classics-reborn.md) |
+| SIG Spear | "TombStone" Lever Action Kit | `ccrp:mcx_spear_tombstone` | [Classics Reborn (TaCZ)](../entries/tacz-classics-reborn.md) |
+| Sirius-2 | `pointblank:ggo_sirius2` | [Point Blank Official Extension: Gun Gale Pack](../entries/point-blank-official-gun-gale-pack.md) |
+| Sirius-2 Suppressor | `pointblank:ggo_sirius2silencer` | [Point Blank Official Extension: Gun Gale Pack](../entries/point-blank-official-gun-gale-pack.md) |
+| Skeleton grip | `elitex:skeleton_grip` | [Elite X Quality Guns](../entries/elite-x-quality-guns.md) |
+| (Skin) Hypercritical Red | `pointblank:cp2077_hypercritical_red_skin` | [Cyberpunk 2077 Guns for Vic's Point Blank](../entries/cyberpunk-2077-guns-for-vics-point-blank.md) |
+| Skippy | `pointblank:cp2077_arasaka_hjke11_yukimura_skippy` | [Cyberpunk 2077 Guns for Vic's Point Blank](../entries/cyberpunk-2077-guns-for-vics-point-blank.md) |
+| SL8 | `daffas_arsenal:sl8` | [Daffa's Arsenal (TaCZ)](../entries/tacz-addons-daffas-arsenal.md) |
+| Slaught-O-Matic | `pointblank:cp2077_budget_arms_slaughtomatic` | [Cyberpunk 2077 Guns for Vic's Point Blank](../entries/cyberpunk-2077-guns-for-vics-point-blank.md) |
+| SLR47 | `ronmc:slr` | [Weapons and Tactics (TaCZ)](../entries/tacz-weapons-and-tactics.md) |
+| Smithing Table(LRT) | `lrtactical:smith_table` | [LesRaisins Tactical Equipments](../entries/lr-tactical-1-21-1.md) |
+| Smoke Heavy Autocannon Round | `cbc_at:ha_smoke_item` | [Create Big Cannons: Advanced Technologies](../entries/create-big-cannons-advanced-technologies.md) |
+| Snub Nose .500 | `daffas_arsenal:taurus2` | [Daffa's Arsenal (TaCZ)](../entries/tacz-addons-daffas-arsenal.md) |
+| SO-21 Saika | `pointblank:cp2077_so21_saika` | [Cyberpunk 2077 Guns for Vic's Point Blank](../entries/cyberpunk-2077-guns-for-vics-point-blank.md) |
+| SOCOM&HK | HK416 CQB SOPMOD | `ccrp:hk416_sopmod` | [Classics Reborn (TaCZ)](../entries/tacz-classics-reborn.md) |
+| SOLGW | MK1 | `ccrp:solgw_mk1` | [Classics Reborn (TaCZ)](../entries/tacz-classics-reborn.md) |
+| Sovereign | `pointblank:cp2077_rostovic_db4_igla_sovereign` | [Cyberpunk 2077 Guns for Vic's Point Blank](../entries/cyberpunk-2077-guns-for-vics-point-blank.md) |
+| Sparky | `pointblank:cp2077_techtronika_spt32_grad_sparky` | [Cyberpunk 2077 Guns for Vic's Point Blank](../entries/cyberpunk-2077-guns-for-vics-point-blank.md) |
+| Spas 12 | `elitex:spaz12` | [Elite X Quality Guns](../entries/elite-x-quality-guns.md) |
+| SPAS-12 | `pointblank:hl_spas12` | [Point Blank Official Extension: Half-Life Pack](../entries/point-blank-official-extension-half-life-pack.md) |
+| SPAS-15 | `daffas_arsenal:spasi15` | [Daffa's Arsenal (TaCZ)](../entries/tacz-addons-daffas-arsenal.md) |
+| SPC9 | `ronmc:spc` | [Weapons and Tactics (TaCZ)](../entries/tacz-weapons-and-tactics.md) |
+| Sp Operator 1911 45acp | `elitex:op1911` | [Elite X Quality Guns](../entries/elite-x-quality-guns.md) |
+| Spread Choke | `ronmc:spread_choke` | [Weapons and Tactics (TaCZ)](../entries/tacz-weapons-and-tactics.md) |
+| Sprinfeld M1911 9mm | `elitex:springfield_m1911` | [Elite X Quality Guns](../entries/elite-x-quality-guns.md) |
+| Springfield 1903 Bolt action | `elitex:sp_m1903` | [Elite X Quality Guns](../entries/elite-x-quality-guns.md) |
+| SpringField | Hellion | `ccrp:springfield_hellion` | [Classics Reborn (TaCZ)](../entries/tacz-classics-reborn.md) |
+| Springfield | M14A1 | `ccrp:m14_hbar` | [Classics Reborn (TaCZ)](../entries/tacz-classics-reborn.md) |
+| SpringField | Model 1873 Tube-Mag (Experimental) | `ccrp:springfield1873_tube_mag` | [Classics Reborn (TaCZ)](../entries/tacz-classics-reborn.md) |
+| Springfield's Ammo | `elitex:sp_ammo` | [Elite X Quality Guns](../entries/elite-x-quality-guns.md) |
+| SPT32 Grad | `pointblank:cp2077_techtronika_spt32_grad` | [Cyberpunk 2077 Guns for Vic's Point Blank](../entries/cyberpunk-2077-guns-for-vics-point-blank.md) |
+| SR-16 | `ronmc:sr16` | [Weapons and Tactics (TaCZ)](../entries/tacz-weapons-and-tactics.md) |
+| SR-3M | `ccrp:sr_3m` | [Classics Reborn (TaCZ)](../entries/tacz-classics-reborn.md) |
+| SR-3M 9x39 Silencer | `ccrp:muzzle_sr_3m_silencer` | [Classics Reborn (TaCZ)](../entries/tacz-classics-reborn.md) |
+| SRO DOT | `ronmc:sro_dot` | [Weapons and Tactics (TaCZ)](../entries/tacz-weapons-and-tactics.md) |
+| SRZ Modernized 2011 | `elitex:srz_2011` | [Elite X Quality Guns](../entries/elite-x-quality-guns.md) |
+| SS1-R5 | `daffas_arsenal:ss1_v5` | [Daffa's Arsenal (TaCZ)](../entries/tacz-addons-daffas-arsenal.md) |
+| SS1-V2 | `daffas_arsenal:ss1_v2` | [Daffa's Arsenal (TaCZ)](../entries/tacz-addons-daffas-arsenal.md) |
+| SS1-V5 Gold | `daffas_arsenal:ss1_v5g` | [Daffa's Arsenal (TaCZ)](../entries/tacz-addons-daffas-arsenal.md) |
+| SSG69 | `daffas_arsenal:ssg69` | [Daffa's Arsenal (TaCZ)](../entries/tacz-addons-daffas-arsenal.md) |
+| SSG69 Scope | `daffas_arsenal:scope_ssg69` | [Daffa's Arsenal (TaCZ)](../entries/tacz-addons-daffas-arsenal.md) |
+| SSG69 Special  (Signature) | `daffas_arsenal:ssg69s` | [Daffa's Arsenal (TaCZ)](../entries/tacz-addons-daffas-arsenal.md) |
+| Stark | SE-5 Express Foregrip | `ccrp:grip_se5_black` | [Classics Reborn (TaCZ)](../entries/tacz-classics-reborn.md) |
+| Stark | SE-5 Express Foregrip TAN | `ccrp:grip_se5_fde` | [Classics Reborn (TaCZ)](../entries/tacz-classics-reborn.md) |
+| Steel Autocannon Muzzle Brake | `cbc_at:steel_autocannon_muzzle_brake` | [Create Big Cannons: Advanced Technologies](../entries/create-big-cannons-advanced-technologies.md) |
+| Steel Autocannon Suppressor | `cbc_at:steel_autocannon_silencer` | [Create Big Cannons: Advanced Technologies](../entries/create-big-cannons-advanced-technologies.md) |
+| Steel Fume Extractor | `cbc_at:steel_fume_extractor` | [Create Big Cannons: Advanced Technologies](../entries/create-big-cannons-advanced-technologies.md) |
+| Steel Heavy Autocannon Barrel | `cbc_at:steel_heavy_autocannon_barrel` | [Create Big Cannons: Advanced Technologies](../entries/create-big-cannons-advanced-technologies.md) |
+| Steel Heavy Autocannon Breech | `cbc_at:steel_heavy_autocannon_breech` | [Create Big Cannons: Advanced Technologies](../entries/create-big-cannons-advanced-technologies.md) |
+| Steel Heavy Autocannon Manual Breech | `cbc_at:steel_heavy_autocannon_qfbreech` | [Create Big Cannons: Advanced Technologies](../entries/create-big-cannons-advanced-technologies.md) |
+| Steel Heavy Autocannon Muzzle Brake | `cbc_at:steel_heavy_autocannon_muzzle_brake` | [Create Big Cannons: Advanced Technologies](../entries/create-big-cannons-advanced-technologies.md) |
+| Steel Heavy Autocannon Recoil Spring | `cbc_at:steel_heavy_autocannon_recoil_spring` | [Create Big Cannons: Advanced Technologies](../entries/create-big-cannons-advanced-technologies.md) |
+| Steel Heavy Autocannon Suppressor | `cbc_at:steel_heavy_autocannon_silencer` | [Create Big Cannons: Advanced Technologies](../entries/create-big-cannons-advanced-technologies.md) |
+| Steel Muzzle Brake | `cbc_at:steel_muzzle_brake` | [Create Big Cannons: Advanced Technologies](../entries/create-big-cannons-advanced-technologies.md) |
+| Steel Rifled Barrel | `cbc_at:steel_rifled_barrel` | [Create Big Cannons: Advanced Technologies](../entries/create-big-cannons-advanced-technologies.md) |
+| Steel Rocket Pod | `cbc_at:steel_rocket_pod_rail` | [Create Big Cannons: Advanced Technologies](../entries/create-big-cannons-advanced-technologies.md) |
+| Steel Rocket Pod Breech | `cbc_at:steel_rocket_pod_breech` | [Create Big Cannons: Advanced Technologies](../entries/create-big-cannons-advanced-technologies.md) |
+| Steel Suppressor | `cbc_at:steel_silencer` | [Create Big Cannons: Advanced Technologies](../entries/create-big-cannons-advanced-technologies.md) |
+| Steel Twin Autocannon Barrel | `cbc_at:steel_twin_autocannon_barrel` | [Create Big Cannons: Advanced Technologies](../entries/create-big-cannons-advanced-technologies.md) |
+| Steel Twin Autocannon Breech | `cbc_at:steel_twin_autocannon_breech` | [Create Big Cannons: Advanced Technologies](../entries/create-big-cannons-advanced-technologies.md) |
+| Steel Twin Autocannon Muzzle Brake | `cbc_at:steel_twin_autocannon_muzzle_brake` | [Create Big Cannons: Advanced Technologies](../entries/create-big-cannons-advanced-technologies.md) |
+| Steel Twin Autocannon Recoil Spring | `cbc_at:steel_twin_autocannon_recoil_spring` | [Create Big Cannons: Advanced Technologies](../entries/create-big-cannons-advanced-technologies.md) |
+| Steel Twin Autocannon Suppressor | `cbc_at:steel_twin_autocannon_silencer` | [Create Big Cannons: Advanced Technologies](../entries/create-big-cannons-advanced-technologies.md) |
+| Steel Vertical Twin Autocannon Barrel | `cbc_at:steel_vert_twin_autocannon_barrel` | [Create Big Cannons: Advanced Technologies](../entries/create-big-cannons-advanced-technologies.md) |
+| Steel Vertical Twin Autocannon Breech | `cbc_at:steel_vert_twin_autocannon_breech` | [Create Big Cannons: Advanced Technologies](../entries/create-big-cannons-advanced-technologies.md) |
+| Steel Vertical Twin Autocannon Muzzle Brake | `cbc_at:steel_vert_twin_autocannon_muzzle_brake` | [Create Big Cannons: Advanced Technologies](../entries/create-big-cannons-advanced-technologies.md) |
+| Steel Vertical Twin Autocannon Recoil Spring | `cbc_at:steel_vert_twin_autocannon_recoil_spring` | [Create Big Cannons: Advanced Technologies](../entries/create-big-cannons-advanced-technologies.md) |
+| Steel Vertical Twin Autocannon Suppressor | `cbc_at:steel_vert_twin_autocannon_silencer` | [Create Big Cannons: Advanced Technologies](../entries/create-big-cannons-advanced-technologies.md) |
+| Steyr ACR | `daffas_arsenal:auxur` | [Daffa's Arsenal (TaCZ)](../entries/tacz-addons-daffas-arsenal.md) |
+| Steyr | AUG A3 | `ccrp:aug_a3` | [Classics Reborn (TaCZ)](../entries/tacz-classics-reborn.md) |
+| Steyr | AUGA3 DMR | `ccrp:aug_a3_dmr` | [Classics Reborn (TaCZ)](../entries/tacz-classics-reborn.md) |
+| Steyr | AUG A3 M1 | Vltor Kit | `ccrp:aug_a3_m1_vltor` | [Classics Reborn (TaCZ)](../entries/tacz-classics-reborn.md) |
+| Steyr | AUGA3 M2 | `ccrp:aug_a3_m2kit` | [Classics Reborn (TaCZ)](../entries/tacz-classics-reborn.md) |
+| Steyr | AUG HBAR | `ccrp:aug_hbar` | [Classics Reborn (TaCZ)](../entries/tacz-classics-reborn.md) |
+| Steyr | AUG Para | `ccrp:aug_para` | [Classics Reborn (TaCZ)](../entries/tacz-classics-reborn.md) |
+| Supernova | `ronmc:supernova` | [Weapons and Tactics (TaCZ)](../entries/tacz-weapons-and-tactics.md) |
+| Suppressor Cast Mould | `cbc_at:silencer_cast_mould` | [Create Big Cannons: Advanced Technologies](../entries/create-big-cannons-advanced-technologies.md) |
+| TacFire | MZ1202 Compensator | `ccrp:muzzle_tacfire_mz1202` | [Classics Reborn (TaCZ)](../entries/tacz-classics-reborn.md) |
+| Tactical Magazine | `tacz_tactical_breaching:dropped_magazine` | [TaCZ Tactical Breaching](../entries/tacz-tactical-breaching.md) |
+| Tactical Strobe Flashlight [Shield] | `ccrp:flash` | [Classics Reborn (TaCZ)](../entries/tacz-classics-reborn.md) |
+| TAC | Timeless 50L | `ccrp:timeless_50` | [Classics Reborn (TaCZ)](../entries/tacz-classics-reborn.md) |
+| TACZ Refit | `tacz_refit:prefab_tab_icon` | [TACZ Refit](../entries/tacz-refit.md) |
+| Taigan | `pointblank:cp2077_techtronika_metel_taigan` | [Cyberpunk 2077 Guns for Vic's Point Blank](../entries/cyberpunk-2077-guns-for-vics-point-blank.md) |
+| Tamayura | `pointblank:cp2077_arasaka_tamayura` | [Cyberpunk 2077 Guns for Vic's Point Blank](../entries/cyberpunk-2077-guns-for-vics-point-blank.md) |
+| Taran Tactical | MPX | `ccrp:tti_mpx` | [Classics Reborn (TaCZ)](../entries/tacz-classics-reborn.md) |
+| Taran Tactical | TR1 | `ccrp:tti_tr1` | [Classics Reborn (TaCZ)](../entries/tacz-classics-reborn.md) |
+| Tau Cannon | `pointblank:hl_taucannon` | [Point Blank Official Extension: Half-Life Pack](../entries/point-blank-official-extension-half-life-pack.md) |
+| TEC-9 | `csplus:tec9` | [CS+ Gun Pack (TaCZ)](../entries/tacz-cs.md) |
+| Thunder Cell | `ccrp:thunder_cell` | [Classics Reborn (TaCZ)](../entries/tacz-classics-reborn.md) |
+| Ticon | `pointblank:cp2077_militech_ticon` | [Cyberpunk 2077 Guns for Vic's Point Blank](../entries/cyberpunk-2077-guns-for-vics-point-blank.md) |
+| TLE 1911 | `ronmc:m1911` | [Weapons and Tactics (TaCZ)](../entries/tacz-weapons-and-tactics.md) |
+| Tomahawk | `pointblank:cp2077_tomahawk` | [Cyberpunk 2077 Guns for Vic's Point Blank](../entries/cyberpunk-2077-guns-for-vics-point-blank.md) |
+| TOZ | OTs-14 2A | `ccrp:ots_14_2a` | [Classics Reborn (TaCZ)](../entries/tacz-classics-reborn.md) |
+| Training G19 | `ronmc:train_g19` | [Weapons and Tactics (TaCZ)](../entries/tacz-weapons-and-tactics.md) |
+| Training MK18 | `ronmc:train_mk18` | [Weapons and Tactics (TaCZ)](../entries/tacz-weapons-and-tactics.md) |
+| Troy | M14 MCS Chasis | `ccrp:troy_m14_sass` | [Classics Reborn (TaCZ)](../entries/tacz-classics-reborn.md) |
+| TRPL | `ronmc:trpl` | [Weapons and Tactics (TaCZ)](../entries/tacz-weapons-and-tactics.md) |
+| TsNIITochMash | AS VAL | `ccrp:as_val` | [Classics Reborn (TaCZ)](../entries/tacz-classics-reborn.md) |
+| TsNIITochMash&CAMG | AS VAL MOD.4 | `ccrp:as_val_mod4` | [Classics Reborn (TaCZ)](../entries/tacz-classics-reborn.md) |
+| TsNIITochMash | VSS Vintorez | `ccrp:vss` | [Classics Reborn (TaCZ)](../entries/tacz-classics-reborn.md) |
+| Twin Autocannon Barrel Cast Mould | `cbc_at:twin_autocannon_barrel_mould` | [Create Big Cannons: Advanced Technologies](../entries/create-big-cannons-advanced-technologies.md) |
+| Twin Autocannon Breech Cast Mould | `cbc_at:twin_autocannon_breech_mould` | [Create Big Cannons: Advanced Technologies](../entries/create-big-cannons-advanced-technologies.md) |
+| Twin Autocannon Muzzle Brake Cast Mould | `cbc_at:twin_autocannon_muzzle_brake_mould` | [Create Big Cannons: Advanced Technologies](../entries/create-big-cannons-advanced-technologies.md) |
+| Twin Autocannon Recoil Spring Cast Mould | `cbc_at:twin_autocannon_recoil_spring_mould` | [Create Big Cannons: Advanced Technologies](../entries/create-big-cannons-advanced-technologies.md) |
+| Twin Autocannon Suppressor Cast Mould | `cbc_at:twin_autocannon_silencer_mould` | [Create Big Cannons: Advanced Technologies](../entries/create-big-cannons-advanced-technologies.md) |
+| Type 19 High-Speed Gas Adjustment | `ccrp:stock_192_gasknob` | [Classics Reborn (TaCZ)](../entries/tacz-classics-reborn.md) |
+| Type 2067 | `pointblank:cp2077_type_2067` | [Cyberpunk 2077 Guns for Vic's Point Blank](../entries/cyberpunk-2077-guns-for-vics-point-blank.md) |
+| Ultimate Scepter | `twilight_spellbooks:ultimate_scepter` | [Spellbooks Of Twilight: Iron's Spells x The Twilight Forest Addon](../entries/spellbooks-of-twilight-irons-spells-x-the-twilight.md) |
+| UMP45 | `ronmc:ump45` | [Weapons and Tactics (TaCZ)](../entries/tacz-weapons-and-tactics.md) |
+| UMP9 | `ronmc:ump9` | [Weapons and Tactics (TaCZ)](../entries/tacz-weapons-and-tactics.md) |
+| Unbored Bronze Autocannon Muzzle Brake | `cbc_at:unbored_bronze_autocannon_muzzle_brake` | [Create Big Cannons: Advanced Technologies](../entries/create-big-cannons-advanced-technologies.md) |
+| Unbored Bronze Autocannon Suppressor | `cbc_at:unbored_bronze_autocannon_silencer` | [Create Big Cannons: Advanced Technologies](../entries/create-big-cannons-advanced-technologies.md) |
+| Unbored Bronze Fume Extractor | `cbc_at:unbored_bronze_fume_extractor` | [Create Big Cannons: Advanced Technologies](../entries/create-big-cannons-advanced-technologies.md) |
+| Unbored Bronze Heavy Autocannon Barrel | `cbc_at:unbored_bronze_heavy_autocannon_barrel` | [Create Big Cannons: Advanced Technologies](../entries/create-big-cannons-advanced-technologies.md) |
+| Unbored Bronze Heavy Autocannon Breech | `cbc_at:unbored_bronze_heavy_autocannon_breech` | [Create Big Cannons: Advanced Technologies](../entries/create-big-cannons-advanced-technologies.md) |
+| Unbored Bronze Heavy Autocannon Manual Breech | `cbc_at:unbored_bronze_heavy_autocannon_qfbreech` | [Create Big Cannons: Advanced Technologies](../entries/create-big-cannons-advanced-technologies.md) |
+| Unbored Bronze Heavy Autocannon Muzzle Brake | `cbc_at:unbored_bronze_heavy_autocannon_muzzle_brake` | [Create Big Cannons: Advanced Technologies](../entries/create-big-cannons-advanced-technologies.md) |
+| Unbored Bronze Heavy Autocannon Recoil Spring | `cbc_at:unbored_bronze_heavy_autocannon_recoil_spring` | [Create Big Cannons: Advanced Technologies](../entries/create-big-cannons-advanced-technologies.md) |
+| Unbored Bronze Heavy Autocannon Suppressor | `cbc_at:unbored_bronze_heavy_autocannon_silencer` | [Create Big Cannons: Advanced Technologies](../entries/create-big-cannons-advanced-technologies.md) |
+| Unbored Bronze Muzzle Brake | `cbc_at:unbored_bronze_muzzle_brake` | [Create Big Cannons: Advanced Technologies](../entries/create-big-cannons-advanced-technologies.md) |
+| Unbored Bronze Rifled Barrel | `cbc_at:unbored_bronze_rifled_barrel` | [Create Big Cannons: Advanced Technologies](../entries/create-big-cannons-advanced-technologies.md) |
+| Unbored Bronze Rocket Pod | `cbc_at:unbored_bronze_rocket_pod_rail` | [Create Big Cannons: Advanced Technologies](../entries/create-big-cannons-advanced-technologies.md) |
+| Unbored Bronze Rocket Pod Breech | `cbc_at:unbored_bronze_rocket_pod_breech` | [Create Big Cannons: Advanced Technologies](../entries/create-big-cannons-advanced-technologies.md) |
+| Unbored Bronze Suppressor | `cbc_at:unbored_bronze_silencer` | [Create Big Cannons: Advanced Technologies](../entries/create-big-cannons-advanced-technologies.md) |
+| Unbored Bronze Twin Autocannon Barrel | `cbc_at:unbored_bronze_twin_autocannon_barrel` | [Create Big Cannons: Advanced Technologies](../entries/create-big-cannons-advanced-technologies.md) |
+| Unbored Bronze Twin Autocannon Breech | `cbc_at:unbored_bronze_twin_autocannon_breech` | [Create Big Cannons: Advanced Technologies](../entries/create-big-cannons-advanced-technologies.md) |
+| Unbored Bronze Twin Autocannon Muzzle Brake | `cbc_at:unbored_bronze_twin_autocannon_muzzle_brake` | [Create Big Cannons: Advanced Technologies](../entries/create-big-cannons-advanced-technologies.md) |
+| Unbored Bronze Twin Autocannon Recoil Spring | `cbc_at:unbored_bronze_twin_autocannon_recoil_spring` | [Create Big Cannons: Advanced Technologies](../entries/create-big-cannons-advanced-technologies.md) |
+| Unbored Bronze Twin Autocannon Suppressor | `cbc_at:unbored_bronze_twin_autocannon_silencer` | [Create Big Cannons: Advanced Technologies](../entries/create-big-cannons-advanced-technologies.md) |
+| Unbored Bronze Vertical Twin Autocannon Barrel | `cbc_at:unbored_bronze_vert_twin_autocannon_barrel` | [Create Big Cannons: Advanced Technologies](../entries/create-big-cannons-advanced-technologies.md) |
+| Unbored Bronze Vertical Twin Autocannon Breech | `cbc_at:unbored_bronze_vert_twin_autocannon_breech` | [Create Big Cannons: Advanced Technologies](../entries/create-big-cannons-advanced-technologies.md) |
+| Unbored Bronze Vertical Twin Autocannon Muzzle Brake | `cbc_at:unbored_bronze_vert_twin_autocannon_muzzle_brake` | [Create Big Cannons: Advanced Technologies](../entries/create-big-cannons-advanced-technologies.md) |
+| Unbored Bronze Vertical Twin Autocannon Recoil Spring | `cbc_at:unbored_bronze_vert_twin_autocannon_recoil_spring` | [Create Big Cannons: Advanced Technologies](../entries/create-big-cannons-advanced-technologies.md) |
+| Unbored Bronze Vertical Twin Autocannon Suppressor | `cbc_at:unbored_bronze_vert_twin_autocannon_silencer` | [Create Big Cannons: Advanced Technologies](../entries/create-big-cannons-advanced-technologies.md) |
+| Unbored Cast Iron Autocannon Muzzle Brake | `cbc_at:unbored_cast_iron_autocannon_muzzle_brake` | [Create Big Cannons: Advanced Technologies](../entries/create-big-cannons-advanced-technologies.md) |
+| Unbored Cast Iron Autocannon Suppressor | `cbc_at:unbored_cast_iron_autocannon_silencer` | [Create Big Cannons: Advanced Technologies](../entries/create-big-cannons-advanced-technologies.md) |
+| Unbored Cast Iron Fume Extractor | `cbc_at:unbored_cast_iron_fume_extractor` | [Create Big Cannons: Advanced Technologies](../entries/create-big-cannons-advanced-technologies.md) |
+| Unbored Cast Iron Heavy Autocannon Barrel | `cbc_at:unbored_cast_iron_heavy_autocannon_barrel` | [Create Big Cannons: Advanced Technologies](../entries/create-big-cannons-advanced-technologies.md) |
+| Unbored Cast Iron Heavy Autocannon Breech | `cbc_at:unbored_cast_iron_heavy_autocannon_breech` | [Create Big Cannons: Advanced Technologies](../entries/create-big-cannons-advanced-technologies.md) |
+| Unbored Cast Iron Heavy Autocannon Manual Breech | `cbc_at:unbored_cast_iron_heavy_autocannon_qfbreech` | [Create Big Cannons: Advanced Technologies](../entries/create-big-cannons-advanced-technologies.md) |
+| Unbored Cast Iron Heavy Autocannon Muzzle Brake | `cbc_at:unbored_cast_iron_heavy_autocannon_muzzle_brake` | [Create Big Cannons: Advanced Technologies](../entries/create-big-cannons-advanced-technologies.md) |
+| Unbored Cast Iron Heavy Autocannon Recoil Spring | `cbc_at:unbored_cast_iron_heavy_autocannon_recoil_spring` | [Create Big Cannons: Advanced Technologies](../entries/create-big-cannons-advanced-technologies.md) |
+| Unbored Cast Iron Heavy Autocannon Suppressor | `cbc_at:unbored_cast_iron_heavy_autocannon_silencer` | [Create Big Cannons: Advanced Technologies](../entries/create-big-cannons-advanced-technologies.md) |
+| Unbored Cast Iron Muzzle Brake | `cbc_at:unbored_cast_iron_muzzle_brake` | [Create Big Cannons: Advanced Technologies](../entries/create-big-cannons-advanced-technologies.md) |
+| Unbored Cast Iron Rifled Barrel | `cbc_at:unbored_cast_iron_rifled_barrel` | [Create Big Cannons: Advanced Technologies](../entries/create-big-cannons-advanced-technologies.md) |
+| Unbored Cast Iron Rocket Pod | `cbc_at:unbored_cast_iron_rocket_pod_rail` | [Create Big Cannons: Advanced Technologies](../entries/create-big-cannons-advanced-technologies.md) |
+| Unbored Cast Iron Rocket Pod Breech | `cbc_at:unbored_cast_iron_rocket_pod_breech` | [Create Big Cannons: Advanced Technologies](../entries/create-big-cannons-advanced-technologies.md) |
+| Unbored Cast Iron Suppressor | `cbc_at:unbored_cast_iron_silencer` | [Create Big Cannons: Advanced Technologies](../entries/create-big-cannons-advanced-technologies.md) |
+| Unbored Cast Iron Twin Autocannon Barrel | `cbc_at:unbored_cast_iron_twin_autocannon_barrel` | [Create Big Cannons: Advanced Technologies](../entries/create-big-cannons-advanced-technologies.md) |
+| Unbored Cast Iron Twin Autocannon Breech | `cbc_at:unbored_cast_iron_twin_autocannon_breech` | [Create Big Cannons: Advanced Technologies](../entries/create-big-cannons-advanced-technologies.md) |
+| Unbored Cast Iron Twin Autocannon Muzzle Brake | `cbc_at:unbored_cast_iron_twin_autocannon_muzzle_brake` | [Create Big Cannons: Advanced Technologies](../entries/create-big-cannons-advanced-technologies.md) |
+| Unbored Cast Iron Twin Autocannon Recoil Spring | `cbc_at:unbored_cast_iron_twin_autocannon_recoil_spring` | [Create Big Cannons: Advanced Technologies](../entries/create-big-cannons-advanced-technologies.md) |
+| Unbored Cast Iron Twin Autocannon Suppressor | `cbc_at:unbored_cast_iron_twin_autocannon_silencer` | [Create Big Cannons: Advanced Technologies](../entries/create-big-cannons-advanced-technologies.md) |
+| Unbored Cast Iron Vertical Twin Autocannon Barrel | `cbc_at:unbored_cast_iron_vert_twin_autocannon_barrel` | [Create Big Cannons: Advanced Technologies](../entries/create-big-cannons-advanced-technologies.md) |
+| Unbored Cast Iron Vertical Twin Autocannon Breech | `cbc_at:unbored_cast_iron_vert_twin_autocannon_breech` | [Create Big Cannons: Advanced Technologies](../entries/create-big-cannons-advanced-technologies.md) |
+| Unbored Cast Iron Vertical Twin Autocannon Muzzle Brake | `cbc_at:unbored_cast_iron_vert_twin_autocannon_muzzle_brake` | [Create Big Cannons: Advanced Technologies](../entries/create-big-cannons-advanced-technologies.md) |
+| Unbored Cast Iron Vertical Twin Autocannon Recoil Spring | `cbc_at:unbored_cast_iron_vert_twin_autocannon_recoil_spring` | [Create Big Cannons: Advanced Technologies](../entries/create-big-cannons-advanced-technologies.md) |
+| Unbored Cast Iron Vertical Twin Autocannon Suppressor | `cbc_at:unbored_cast_iron_vert_twin_autocannon_silencer` | [Create Big Cannons: Advanced Technologies](../entries/create-big-cannons-advanced-technologies.md) |
+| Unbored Nethersteel Fume Extractor | `cbc_at:unbored_nethersteel_fume_extractor` | [Create Big Cannons: Advanced Technologies](../entries/create-big-cannons-advanced-technologies.md) |
+| Unbored Nethersteel Muzzle Brake | `cbc_at:unbored_nethersteel_muzzle_brake` | [Create Big Cannons: Advanced Technologies](../entries/create-big-cannons-advanced-technologies.md) |
+| Unbored Nethersteel Rifled Barrel | `cbc_at:unbored_nethersteel_rifled_barrel` | [Create Big Cannons: Advanced Technologies](../entries/create-big-cannons-advanced-technologies.md) |
+| Unbored Nethersteel Suppressor | `cbc_at:unbored_nethersteel_silencer` | [Create Big Cannons: Advanced Technologies](../entries/create-big-cannons-advanced-technologies.md) |
+| Unbored Steel Autocannon Muzzle Brake | `cbc_at:unbored_steel_autocannon_muzzle_brake` | [Create Big Cannons: Advanced Technologies](../entries/create-big-cannons-advanced-technologies.md) |
+| Unbored Steel Autocannon Suppressor | `cbc_at:unbored_steel_autocannon_silencer` | [Create Big Cannons: Advanced Technologies](../entries/create-big-cannons-advanced-technologies.md) |
+| Unbored Steel Fume Extractor | `cbc_at:unbored_steel_fume_extractor` | [Create Big Cannons: Advanced Technologies](../entries/create-big-cannons-advanced-technologies.md) |
+| Unbored Steel Heavy Autocannon Barrel | `cbc_at:unbored_steel_heavy_autocannon_barrel` | [Create Big Cannons: Advanced Technologies](../entries/create-big-cannons-advanced-technologies.md) |
+| Unbored Steel Heavy Autocannon Breech | `cbc_at:unbored_steel_heavy_autocannon_breech` | [Create Big Cannons: Advanced Technologies](../entries/create-big-cannons-advanced-technologies.md) |
+| Unbored Steel Heavy Autocannon Manual Breech | `cbc_at:unbored_steel_heavy_autocannon_qfbreech` | [Create Big Cannons: Advanced Technologies](../entries/create-big-cannons-advanced-technologies.md) |
+| Unbored Steel Heavy Autocannon Muzzle Brake | `cbc_at:unbored_steel_heavy_autocannon_muzzle_brake` | [Create Big Cannons: Advanced Technologies](../entries/create-big-cannons-advanced-technologies.md) |
+| Unbored Steel Heavy Autocannon Recoil Spring | `cbc_at:unbored_steel_heavy_autocannon_recoil_spring` | [Create Big Cannons: Advanced Technologies](../entries/create-big-cannons-advanced-technologies.md) |
+| Unbored Steel Heavy Autocannon Suppressor | `cbc_at:unbored_steel_heavy_autocannon_silencer` | [Create Big Cannons: Advanced Technologies](../entries/create-big-cannons-advanced-technologies.md) |
+| Unbored Steel Muzzle Brake | `cbc_at:unbored_steel_muzzle_brake` | [Create Big Cannons: Advanced Technologies](../entries/create-big-cannons-advanced-technologies.md) |
+| Unbored Steel Rifled Barrel | `cbc_at:unbored_steel_rifled_barrel` | [Create Big Cannons: Advanced Technologies](../entries/create-big-cannons-advanced-technologies.md) |
+| Unbored Steel Rocket Pod | `cbc_at:unbored_steel_rocket_pod_rail` | [Create Big Cannons: Advanced Technologies](../entries/create-big-cannons-advanced-technologies.md) |
+| Unbored Steel Rocket Pod Breech | `cbc_at:unbored_steel_rocket_pod_breech` | [Create Big Cannons: Advanced Technologies](../entries/create-big-cannons-advanced-technologies.md) |
+| Unbored Steel Suppressor | `cbc_at:unbored_steel_silencer` | [Create Big Cannons: Advanced Technologies](../entries/create-big-cannons-advanced-technologies.md) |
+| Unbored Steel Twin Autocannon Barrel | `cbc_at:unbored_steel_twin_autocannon_barrel` | [Create Big Cannons: Advanced Technologies](../entries/create-big-cannons-advanced-technologies.md) |
+| Unbored Steel Twin Autocannon Breech | `cbc_at:unbored_steel_twin_autocannon_breech` | [Create Big Cannons: Advanced Technologies](../entries/create-big-cannons-advanced-technologies.md) |
+| Unbored Steel Twin Autocannon Muzzle Brake | `cbc_at:unbored_steel_twin_autocannon_muzzle_brake` | [Create Big Cannons: Advanced Technologies](../entries/create-big-cannons-advanced-technologies.md) |
+| Unbored Steel Twin Autocannon Recoil Spring | `cbc_at:unbored_steel_twin_autocannon_recoil_spring` | [Create Big Cannons: Advanced Technologies](../entries/create-big-cannons-advanced-technologies.md) |
+| Unbored Steel Twin Autocannon Suppressor | `cbc_at:unbored_steel_twin_autocannon_silencer` | [Create Big Cannons: Advanced Technologies](../entries/create-big-cannons-advanced-technologies.md) |
+| Unbored Steel Vertical Twin Autocannon Barrel | `cbc_at:unbored_steel_vert_twin_autocannon_barrel` | [Create Big Cannons: Advanced Technologies](../entries/create-big-cannons-advanced-technologies.md) |
+| Unbored Steel Vertical Twin Autocannon Breech | `cbc_at:unbored_steel_vert_twin_autocannon_breech` | [Create Big Cannons: Advanced Technologies](../entries/create-big-cannons-advanced-technologies.md) |
+| Unbored Steel Vertical Twin Autocannon Muzzle Brake | `cbc_at:unbored_steel_vert_twin_autocannon_muzzle_brake` | [Create Big Cannons: Advanced Technologies](../entries/create-big-cannons-advanced-technologies.md) |
+| Unbored Steel Vertical Twin Autocannon Recoil Spring | `cbc_at:unbored_steel_vert_twin_autocannon_recoil_spring` | [Create Big Cannons: Advanced Technologies](../entries/create-big-cannons-advanced-technologies.md) |
+| Unbored Steel Vertical Twin Autocannon Suppressor | `cbc_at:unbored_steel_vert_twin_autocannon_silencer` | [Create Big Cannons: Advanced Technologies](../entries/create-big-cannons-advanced-technologies.md) |
+| Unity | `pointblank:cp2077_ca_unity` | [Cyberpunk 2077 Guns for Vic's Point Blank](../entries/cyberpunk-2077-guns-for-vics-point-blank.md) |
+| USP45 | `ronmc:usp45` | [Weapons and Tactics (TaCZ)](../entries/tacz-weapons-and-tactics.md) |
+| USP Match | `pointblank:hl_uspmatch` | [Point Blank Official Extension: Half-Life Pack](../entries/point-blank-official-extension-half-life-pack.md) |
+| USP-S | `mcs2:cs_usp` | [MCS2 Gunpack (TaCZ)](../entries/tacz-mcs2-gunpack.md) |
+| USP-S | `csplus:usp` | [CS+ Gun Pack (TaCZ)](../entries/tacz-cs.md) |
+| USP-S | Printstream | `mcs2:cs_usp_printstream` | [MCS2 Gunpack (TaCZ)](../entries/tacz-mcs2-gunpack.md) |
+| USP-S | Royal Blue | `mcs2:cs_usp_royal_blue` | [MCS2 Gunpack (TaCZ)](../entries/tacz-mcs2-gunpack.md) |
+| USP-S Silencer | `mcs2:usp_silencer` | [MCS2 Gunpack (TaCZ)](../entries/tacz-mcs2-gunpack.md) |
+| USP-S Silencer | `mcs2:usp_silencer_printstream` | [MCS2 Gunpack (TaCZ)](../entries/tacz-mcs2-gunpack.md) |
+| USP-S Silencer | `mcs2:usp_silencer_whiteout` | [MCS2 Gunpack (TaCZ)](../entries/tacz-mcs2-gunpack.md) |
+| USP-S Silencer | `mcs2:usp_silencer_stainless` | [MCS2 Gunpack (TaCZ)](../entries/tacz-mcs2-gunpack.md) |
+| USP-S Silencer | `csplus:usp_silencer` | [CS+ Gun Pack (TaCZ)](../entries/tacz-cs.md) |
+| USP-S Silencer | `mcs2:usp_silencer_royal_blue` | [MCS2 Gunpack (TaCZ)](../entries/tacz-mcs2-gunpack.md) |
+| USP-S | Stainless | `mcs2:cs_usp_stainless` | [MCS2 Gunpack (TaCZ)](../entries/tacz-mcs2-gunpack.md) |
+| USP-S | Whiteout | `mcs2:cs_usp_whiteout` | [MCS2 Gunpack (TaCZ)](../entries/tacz-mcs2-gunpack.md) |
+| UZI | .45 | `ccrp:uzi45` | [Classics Reborn (TaCZ)](../entries/tacz-classics-reborn.md) |
+| VECTOR-45 | `ronmc:vector` | [Weapons and Tactics (TaCZ)](../entries/tacz-weapons-and-tactics.md) |
+| Vehicles, turrets & munitions (`entity-other`) | `f22raptor:{a10_warthog,a6m_zero,ah64_apache,aircraft_factory_line,arleigh_burke,av8b_harrier,b2_spirit,bf109,c130_hercules,cannon_round,ch47_chinook,ciws,command_console,e2_hawkeye,ejection_seat,eurofighter_typhoon,f14_tomcat,f15e_strike_eagle,f16_fighting_falcon,f18_super_hornet,f22_raptor,f2_viper_zero,f35_lightning,f35b_lightning,flare,fuel_truck,gato_submarine,heavy_hangar_line,i201_submarine,j20_dragon,jas39_gripen,kc135_tanker,mig29_fulcrum,mirage_2000,missile,mq9_reaper,munitions_loader,nimitz_carrier,p51_mustang,patriot_launcher,radar_antenna,rafale,ship_radar,shipyard_line,spitfire,sr71_blackbird,su27_flanker,su30_sm,su57_felon,supply_crate,t_class_submarine,type_vii_uboat,uh60_black_hawk,v22_osprey,warbird_workshop_line,yak3}` | [SKY ACES](../entries/fighter-jets-overhaul.md) |
+| Vertical Twin Autocannon Barrel Cast Mould | `cbc_at:vert_twin_autocannon_barrel_mould` | [Create Big Cannons: Advanced Technologies](../entries/create-big-cannons-advanced-technologies.md) |
+| Vertical Twin Autocannon Breech Cast Mould | `cbc_at:vert_twin_autocannon_breech_mould` | [Create Big Cannons: Advanced Technologies](../entries/create-big-cannons-advanced-technologies.md) |
+| Vertical Twin Autocannon Muzzle Brake Cast Mould | `cbc_at:vert_twin_autocannon_muzzle_brake_mould` | [Create Big Cannons: Advanced Technologies](../entries/create-big-cannons-advanced-technologies.md) |
+| Vertical Twin Autocannon Recoil Spring Cast Mould | `cbc_at:vert_twin_autocannon_recoil_spring_mould` | [Create Big Cannons: Advanced Technologies](../entries/create-big-cannons-advanced-technologies.md) |
+| Vertical Twin Autocannon Suppressor Cast Mould | `cbc_at:vert_twin_autocannon_silencer_mould` | [Create Big Cannons: Advanced Technologies](../entries/create-big-cannons-advanced-technologies.md) |
+| Vortex | XM-157 scope | `ccrp:scope_xm157_black` | [Classics Reborn (TaCZ)](../entries/tacz-classics-reborn.md) |
+| Vortex | XM-157 scope | `ccrp:scope_xm157` | [Classics Reborn (TaCZ)](../entries/tacz-classics-reborn.md) |
+| VPL-25 | `ronmc:vpl` | [Weapons and Tactics (TaCZ)](../entries/tacz-weapons-and-tactics.md) |
+| VSS Vintorez Kit | `pointblank:pbext_vintorezkit` | [Point Blank Official Extension: Extended Edition](../entries/point-blank-official-point-blank-extended-edition.md) |
+| WA2000 Type1 | `daffas_arsenal:wawan2000` | [Daffa's Arsenal (TaCZ)](../entries/tacz-addons-daffas-arsenal.md) |
+| WA2000 Type2 | `daffas_arsenal:wawan20002` | [Daffa's Arsenal (TaCZ)](../entries/tacz-addons-daffas-arsenal.md) |
+| Walther P99 | `ronmc:p99` | [Weapons and Tactics (TaCZ)](../entries/tacz-weapons-and-tactics.md) |
+| Warhammer Technology | M4 BOLTER | `ccrp:m4_bolter` | [Classics Reborn (TaCZ)](../entries/tacz-classics-reborn.md) |
+| Welrod | `daffas_arsenal:welrod` | [Daffa's Arsenal (TaCZ)](../entries/tacz-addons-daffas-arsenal.md) |
+| Widow Maker | `pointblank:cp2077_militech_m179_achilles_nash` | [Cyberpunk 2077 Guns for Vic's Point Blank](../entries/cyberpunk-2077-guns-for-vics-point-blank.md) |
+| Wild Dog | `pointblank:cp2077_ca_m2067_defender_kurt` | [Cyberpunk 2077 Guns for Vic's Point Blank](../entries/cyberpunk-2077-guns-for-vics-point-blank.md) |
+| Winchester | M1887 | `ccrp:m1887_long` | [Classics Reborn (TaCZ)](../entries/tacz-classics-reborn.md) |
+| Wind Staff's Ammo | `elitex:origin_wind_staff_ammo` | [Elite X Quality Guns](../entries/elite-x-quality-guns.md) |
+| Wonder Waffe | `elitex:wonder_waffle` | [Elite X Quality Guns](../entries/elite-x-quality-guns.md) |
+| Wonder Waffe's Ammo | `elitex:waffe_ammo` | [Elite X Quality Guns](../entries/elite-x-quality-guns.md) |
+| Wrought Iron Rocket Rail | `cbc_at:wrought_iron_medium_rocket_rail` | [Create Big Cannons: Advanced Technologies](../entries/create-big-cannons-advanced-technologies.md) |
+| Wrought Iron Rocket Rail End | `cbc_at:wrought_iron_medium_rocket_rail_breech` | [Create Big Cannons: Advanced Technologies](../entries/create-big-cannons-advanced-technologies.md) |
+| XC-10 Cetus | `pointblank:cp2077_xc_10_cetus` | [Cyberpunk 2077 Guns for Vic's Point Blank](../entries/cyberpunk-2077-guns-for-vics-point-blank.md) |
+| XC-10 Strix | `pointblank:cp2077_xc_10_strix` | [Cyberpunk 2077 Guns for Vic's Point Blank](../entries/cyberpunk-2077-guns-for-vics-point-blank.md) |
+| Yinglong | `pointblank:cp2077_kang_tao_g58_dian_yinglong` | [Cyberpunk 2077 Guns for Vic's Point Blank](../entries/cyberpunk-2077-guns-for-vics-point-blank.md) |
+| Zenit | AK103 ["Kochevnik" Bullpup Kit] | `ccrp:zenit_nomad_ak103` | [Classics Reborn (TaCZ)](../entries/tacz-classics-reborn.md) |
+| Zenit | AK104 | `ccrp:zenit_ak104` | [Classics Reborn (TaCZ)](../entries/tacz-classics-reborn.md) |
+| Zenit | AK105 | `ccrp:zenit_ak105` | [Classics Reborn (TaCZ)](../entries/tacz-classics-reborn.md) |
+| Zenit | DTK-1 | `ccrp:muzzle_dtk_1` | [Classics Reborn (TaCZ)](../entries/tacz-classics-reborn.md) |

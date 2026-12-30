@@ -199,3 +199,66 @@ Prove every problem from the code or the final data. Do not fix the pack, sugges
 7. Report to the owner: totals by type, uncertain points, pack bugs, and changed files.
 
 Then stop. Leave this file and `QUEUE.txt` in place until the owner says the work is finished.
+
+## Current status and findings (2026-12-30)
+
+### Queue and verification totals
+
+- **All `715` entries in [QUEUE.txt](QUEUE.txt) have pages.** `python3 scripts/mod_reference.py claim` prints `nothing left to claim`.
+- **`python3 scripts/mod_reference.py index`:** `indexed 715 pages, 23182 topic rows`.
+- **`python3 scripts/mod_reference.py check`:** `entries: 711, pack pages: 4, stamped: 711, named ids: 66121, explained ids: 66121` (`0` bad pages, `0` stale builds, `0` broken links, `0` override changed). Exit code is `1` solely because of the `4` missing-jar client mods below.
+- **`python3 scripts/test_mod_reference.py`:** passes (`exit 0`).
+- **By status (`715` total):** `verified`: `711`, `partial`: `4`.
+- **By kind:** `content`: `251`, `addon`: `124`, `library`: `118`, `integration`: `84`, `client`: `44`, `performance`: `42`, `fix`: `17`, `resource-pack`: `17`, `gun-pack`: `10`, `pack`: `4`, `shader`: `3`, `datapack`: `1`.
+
+### Only remaining `check` blocker (`4` partial, unstamped client mods)
+
+These four client mods have no local jar in `.cache/mod-files/` or the local Prism instance, so their pages are left `status = "partial"` and unstamped:
+
+- `mods/konkrete.pw.toml` ([konkrete](entries/konkrete.md))
+- `mods/melody.pw.toml` ([melody](entries/melody.md))
+- `mods/fancymenu.pw.toml` ([fancymenu](entries/fancymenu.md) — documents the 14 existing files under `pack/config/fancymenu/`)
+- `mods/drippy-loading-screen.pw.toml` ([drippy-loading-screen](entries/drippy-loading-screen.md))
+
+Run `python scripts/update_prism.py` to download them, then inspect each jar's metadata/mixins/code, set `status = "verified"`, clear `gaps`, and stamp them.
+
+### Pack bugs and cross-mod problems
+
+Full proofs (files, classes, and recipes) live in [CONNECTIONS.md](CONNECTIONS.md).
+
+- **P1 (deadlock):** Act I Ch 4 Elvenite Paladin vs the End dimension lock.
+- **P2 (hard block):** `oritech:black_hole_block` is unobtainable for Act I Ch 5 / Act III Ch 8.
+- **P3 (exploit):** Integrated Superheroes Storm Command Block survival privilege escalation.
+- **P4–P7 (bypasses):** combat/firearm/magic/armor bypasses outside `armageddon_gear_tags.js` (P4); `darkloot` Overworld mob drops bypassing early iron/diamond scarcity (P5); unlisted modded dimensions bypassing `dimension_locks_and_collisions.js` (P6); `ArmageddonMachineToolLockMixin` letting fake players bypass tool locks (P7).
+- **P8–P12 (scaling, multiplayer, and entity loss):** Hardmode scaling non-Armageddon bosses by `2.5×` HP and `2×` damage (P8); double Nether lock desync ejecting teammates at identical coordinates (P9); boss despawn on player death and Gateway finale consumption / Form-1 / `<summoner>` issues (P10); personal-only Watch Station checks blocking late-joining teammates (P11); `incontrol/spawn.json` able to delete tamed Ice & Lightning dragons within 1,500 blocks of spawn (P12).
+- **P13–P15, P18 (clashes, defaults, and cohesion):** direct vanilla loot, structure, and biome-spawn overrides clashing across mods (P13); unprotected base-destruction and chunk-loading defaults (P14); unused progression item, misleading lore, and post-story reward (P15); 63 of the first 122 main mods unreferenced by quests, KubeJS, or story datapacks (P18).
+
+### Mod-level anomalies and doc/config drifts (P16–P17)
+
+- **Packaging, side, and manifest anomalies:**
+  - `invasive-optimizations`: declares `side = "both"` with `SERVER`-only required dependencies.
+  - `sophisticated-jei-index`: declares `side = "client"` despite shipping server recipe-transfer packet mixins.
+  - `sophisticated-tactical-backpacks`: declares stale `survivorsdelight` dependencies.
+  - `too-fast`: uses mixed-case `[[dependencies.TooFast]]`.
+  - `simple-conveyor-belts`: retains placeholder license/author (`Insert License Here` / `Me!`).
+  - `tacz-weapons-and-tactics`: `gunpack.meta.json` sets `"namespace": "Ready or Not"` while assets and lang live under `assets/ronmc/`.
+  - `modonomicon`: misplaced `data/modonomicon/blocks/bedrock.json` (instead of `tags/block/`), empty `patchouli` integration stub (with an unreplaced placeholder `versionRange`), and `MANIFEST.MF` `1.110.0` vs TOML `1.124.0`.
+- **Stale docs and config headers:**
+  - `docs/mods/performance.md`: `byepregen`, `asyncparticles`, `entityculling`, `geckolibbetterfps`, `particlerain`, `sodium`, `sodium-extra`, `subtle-effects`, `complementary`, `structure-layout-optimizer`.
+  - `docs/mods/utility.md`: `almostunified`, `check-engine`, `seasonhud`, `Waystones`.
+  - `docs/mods/rules.md`: Apotheosis `8.9.0` vs `8.9.1`, Simply Swords rule.
+  - `docs/mods/deferred.md`: `Apothic Category Compat` listed removed vs installed `2.1.0`.
+  - `docs/mods/worldgen.md`: `Epic-Villages`, `create_sky_village`, `big_lost_city_spawn.js`.
+  - `docs/mods/content.md`: `Ecliptic Seasons`.
+  - Stale config headers: `c2me.toml`, `modernfix-mixins.properties`, `alltheleaks.json`.
+  - `docs/audit/audit.md:225` (Spark listed missing) and `docs/audit_atm-10_phase1.md:100` (Iris listed with no config).
+
+### Status of "When every page exists" checklist
+
+1. **Finish `partial` pages:** blocked on running `python scripts/update_prism.py` for `konkrete`, `melody`, `fancymenu`, and `drippy-loading-screen`.
+2. **Second reading:** open for most content pages (only `lionfish-api` and `mowzies-cataclysm` so far).
+3. **Update [CONNECTIONS.md](CONNECTIONS.md):** updated with the TaCZ/Point Blank, Simply weapon, storage/transport, structure/loot, and chemistry/unification bridges plus the P16–P17 findings above. Deep sub-recipe trees and an end-to-end progression walk across entries 123–715 remain open.
+4. **Live `export` and `data` refresh:** awaits owner confirmation that the game is closed (boots a temporary server for ~5 minutes and exercises the untested villager-trade fix in `scripts/reference_dump.js`).
+5. **`index`, `check`, and `test_mod_reference.py`:** done; only the 4 missing-jar client mods prevent `check` from exiting `0`.
+6. **Maintenance smoke test (add/update/remove on a temp copy):** not run yet.
+7. **Owner report:** delivered (totals, pack bugs, uncertain points, and changed/untracked files).

@@ -2,43 +2,485 @@
 
 # Bosses, raids and events
 
-36 rows from the "Bosses, raids and events" tables. The page has the details.
+478 rows from the "Bosses, raids and events" tables. The page has the details.
 
 | Name | ID | Page |
 |---|---|---|
+| Aerwhale | `apothic_compats:aether/aerwhale` | [Apothic Compats](../entries/apothic-compats.md) |
+| Alpha Yeti | `twilightforest:alpha_yeti` | [the-twilight-forest](../entries/the-twilight-forest.md) |
+| Amarok | `mythsandlegends:amarok` | [myths-n-legends](../entries/myths-n-legends.md) |
+| Amethyst Crab | `apothic_compats:cataclysm/amethyst_crab` | [Apothic Compats](../entries/apothic-compats.md) |
+| Ancient Remnant | `cataclysm:ancient_remnant` | [L_Ender's Cataclysm](../entries/lendercataclysm.md) |
+| Anubis, Lord of the Dead | `kryzenth:anubis` | [kryzenth](../entries/kryzenth.md) |
+| Apothic Invaders | `apotheosis:{overworld/bogged,overworld/bogged_in_wet,overworld/breeze,overworld/enderman,overworld/husk,overworld/husk_in_dry,overworld/skeleton,overworld/stray,overworld/stray_in_cold,overworld/vindicator,overworld/wolf,overworld/zombie,the_end/enderman,the_end/endermite,the_end/evoker,the_end/phantom,the_end/shulker,the_nether/blaze,the_nether/piglin,the_nether/piglin_brute,the_nether/wither_skeleton,the_nether/zoglin,the_nether/zombified_piglin,twilight/carminite_golem,twilight/goblin_knight,twilight/helmet_crab,twilight/kobold,twilight/redcap,twilight/redcap_sapper,twilight/skeleton,twilight/skeleton_druid}` | [Apotheosis](../entries/apotheosis.md) |
 | Arion, mounted | `armageddon_mod:arion_tyrantofthe_emerald_wrath_ravager` | [Armageddon](../entries/armageddon.md) |
 | Arion, on foot | `armageddon_mod:arion_tyrant_of_the_emerald_wrath_soldat` | [Armageddon](../entries/armageddon.md) |
+| Ashlord, The Infernal Dragon | `block_factorys_bosses:infernal_dragon` | [Bosses' Rise](../entries/bossesrise.md) |
+| Astral Golem | `eternal_starlight:astral_golem` | [eternal-starlight](../entries/eternal-starlight.md) |
+| Astral Golem | `apothic_compats:eternal_starlight/astral_golem` | [Apothic Compats](../entries/apothic-compats.md) |
+| Astral Golem (Ancient) | `apothic_compats:eternal_starlight/ancient/astral_golem` | [Apothic Compats](../entries/apothic-compats.md) |
+| Bake-kujira | `kryzenth:bake_kujira` | [kryzenth](../entries/kryzenth.md) |
+| Baron Zemo | `marvel:baron_zemo` | [Marvel Superheroes](../entries/marvel-superheroes.md) |
+| Basic gateway (19) | `gatewaysgalore:basic/wither_skeleton` | [More Gateways](../entries/more-gateways.md) |
+| Basic gateway (19) | `gatewaysgalore:basic/stray` | [More Gateways](../entries/more-gateways.md) |
+| Basic gateway (19) | `gatewaysgalore:basic/guardian` | [More Gateways](../entries/more-gateways.md) |
+| Basic gateway (19) | `gatewaysgalore:basic/husk` | [More Gateways](../entries/more-gateways.md) |
+| Basic gateway (19) | `gatewaysgalore:basic/spider` | [More Gateways](../entries/more-gateways.md) |
+| Basic gateway (19) | `gatewaysgalore:basic/bogged` | [More Gateways](../entries/more-gateways.md) |
+| Basic gateway (19) | `gatewaysgalore:basic/pillager` | [More Gateways](../entries/more-gateways.md) |
+| Basic gateway (19) | `gatewaysgalore:basic/phantom` | [More Gateways](../entries/more-gateways.md) |
+| Basic gateway (19) | `gatewaysgalore:basic/witch` | [More Gateways](../entries/more-gateways.md) |
+| Basic gateway (19) | `gatewaysgalore:basic/zombified_piglin` | [More Gateways](../entries/more-gateways.md) |
+| Basic gateway (19) | `gatewaysgalore:basic/magma_cube` | [More Gateways](../entries/more-gateways.md) |
+| Basic gateway (19) | `gatewaysgalore:basic/skeleton` | [More Gateways](../entries/more-gateways.md) |
+| Basic gateway (19) | `gatewaysgalore:basic/breeze` | [More Gateways](../entries/more-gateways.md) |
+| Basic gateway (19) | `gatewaysgalore:basic/creeper` | [More Gateways](../entries/more-gateways.md) |
+| Basic gateway (19) | `gatewaysgalore:basic/hoglin` | [More Gateways](../entries/more-gateways.md) |
+| Basic gateway (19) | `gatewaysgalore:basic/cave_spider` | [More Gateways](../entries/more-gateways.md) |
+| Basic gateway (19) | `gatewaysgalore:basic/zombie` | [More Gateways](../entries/more-gateways.md) |
+| Basic gateway (19) | `gatewaysgalore:basic/drowned` | [More Gateways](../entries/more-gateways.md) |
+| Basic gateway (19) | `gatewaysgalore:basic/vindicator` | [More Gateways](../entries/more-gateways.md) |
+| Basilisk | `kryzenth:basilisk` | [kryzenth](../entries/kryzenth.md) |
+| Bee | `apothic_compats:the_bumblezone/bee` | [Apothic Compats](../entries/apothic-compats.md) |
+| Beehemoth | `apothic_compats:the_bumblezone/beehemoth` | [Apothic Compats](../entries/apothic-compats.md) |
+| Beehemoth (Ancient) | `apothic_compats:the_bumblezone/ancient/beehemoth` | [Apothic Compats](../entries/apothic-compats.md) |
+| Blaze | `apothic_compats:allthemodium/blaze` | [Apothic Compats](../entries/apothic-compats.md) |
+| Blaze (Ancient) | `apothic_compats:allthemodium/ancient/blaze` | [Apothic Compats](../entries/apothic-compats.md) |
+| Blaze (Basic) | `gateways:basic/blaze` | [gateways-to-eternity](../entries/gateways-to-eternity.md) |
+| Blaze (Endless) | `gateways:endless/blaze` | [gateways-to-eternity](../entries/gateways-to-eternity.md) |
 | Bloody | `armageddon_mod:the_blood_keeper` | [Armageddon](../entries/armageddon.md) |
+| Bloody Gadfly | `apothic_compats:born_in_chaos_v1/bloody_gladfly` | [Apothic Compats](../entries/apothic-compats.md) |
+| Boarwarf | `apothic_compats:eternal_starlight/boarwarf` | [Apothic Compats](../entries/apothic-compats.md) |
+| Boitatá | `kryzenth:boitata` | [kryzenth](../entries/kryzenth.md) |
+| Bone Imp | `apothic_compats:born_in_chaos_v1/bone_imp` | [Apothic Compats](../entries/apothic-compats.md) |
+| Bonescaller | `apothic_compats:born_in_chaos_v1/bonescaller` | [Apothic Compats](../entries/apothic-compats.md) |
+| Bone Vulture | `kryzenth:bone_vulture` | [kryzenth](../entries/kryzenth.md) |
 | Boss Spawner | `easy_npc:boss_spawner` | [Easy NPC: Core](../entries/easy-npc-core.md) |
+| Brainiac | `apothic_compats:alexscaves/brainiac` | [Apothic Compats](../entries/apothic-compats.md) |
+| Brainiac (Ancient) | `apothic_compats:alexscaves/ancient/brainiac` | [Apothic Compats](../entries/apothic-compats.md) |
 | Bringer of Doom | `armageddon_mod:bringer_of_doom` | [Armageddon](../entries/armageddon.md) |
 | Bringer of Doom, second form | `armageddon_mod:bringer_of_doom_p_2` | [Armageddon](../entries/armageddon.md) |
+| Brute | `apothic_compats:undergarden/brute` | [Apothic Compats](../entries/apothic-compats.md) |
+| Brute (Ancient) | `apothic_compats:undergarden/ancient/brute` | [Apothic Compats](../entries/apothic-compats.md) |
+| Bunfungus | `apothic_compats:alexsmobs/bunfungus` | [Apothic Compats](../entries/apothic-compats.md) |
+| Bunfungus (Ancient) | `apothic_compats:alexsmobs/ancient/bunfungus` | [Apothic Compats](../entries/apothic-compats.md) |
 | Calamitous | `armageddon_mod:the_cataclysm_keeper` | [Armageddon](../entries/armageddon.md) |
+| Caniac | `apothic_compats:alexscaves/caniac` | [Apothic Compats](../entries/apothic-compats.md) |
+| Caniac (Ancient) | `apothic_compats:alexscaves/ancient/caniac` | [Apothic Compats](../entries/apothic-compats.md) |
+| Carminite Golem (Ancient) | `apothic_compats:twilightforest/ancient/carminite_golem` | [Apothic Compats](../entries/apothic-compats.md) |
+| Celestial Whale | `kryzenth:celestial_whale` | [kryzenth](../entries/kryzenth.md) |
+| Cerberus | `kryzenth:cerberus` | [kryzenth](../entries/kryzenth.md) |
+| Charon, the Ferryman | `kryzenth:charon` | [kryzenth](../entries/kryzenth.md) |
+| Chesed | `fdbosses:chesed` | [Qliphoth Awakening](../entries/qliphoth-awakening.md) |
+| Citadel Keeper | `irons_spellbooks:citadel_keeper` | [Iron's Spells 'n Spellbooks](../entries/irons-spells-n-spellbooks.md) |
+| Cockatrice | `apothic_compats:aether/cockatrice` | [Apothic Compats](../entries/apothic-compats.md) |
+| Cockatrice (Ancient) | `apothic_compats:aether/ancient/cockatrice` | [Apothic Compats](../entries/apothic-compats.md) |
+| Cogwork Construct | `mythsandlegends:cogwork_construct` | [myths-n-legends](../entries/myths-n-legends.md) |
+| Colossus Worm | `kryzenth:colossus_worm` | [kryzenth](../entries/kryzenth.md) |
 | Convergence Breach | `lead_leylines:convergence_breach` | [KubeJS scripts](../pack/kubejs-scripts.md) |
+| Coral Golem | `apothic_compats:cataclysm/coral_golem` | [Apothic Compats](../entries/apothic-compats.md) |
+| Coralssus | `apothic_compats:cataclysm/coralssus` | [Apothic Compats](../entries/apothic-compats.md) |
+| Coralssus (Ancient) | `apothic_compats:cataclysm/ancient/coralssus` | [Apothic Compats](../entries/apothic-compats.md) |
+| Corrodent | `apothic_compats:alexscaves/corrodent` | [Apothic Compats](../entries/apothic-compats.md) |
+| Cosmaw | `apothic_compats:alexsmobs/cosmaw` | [Apothic Compats](../entries/apothic-compats.md) |
+| Creteor | `apothic_compats:eternal_starlight/creteor` | [Apothic Compats](../entries/apothic-compats.md) |
+| Creteor (Ancient) | `apothic_compats:eternal_starlight/ancient/creteor` | [Apothic Compats](../entries/apothic-compats.md) |
+| Crimson Dragon | `kryzenth:zhulong_drake` | [kryzenth](../entries/kryzenth.md) |
+| Crimson Mosquito | `apothic_compats:alexsmobs/crimson_mosquito` | [Apothic Compats](../entries/apothic-compats.md) |
+| Crimson Shogun | `kryzenth:crimson_shogun` | [kryzenth](../entries/kryzenth.md) |
+| Crystal Colossus | `patakos_bosses:crystal_colossus` | [patakos-bosses](../entries/patakos-bosses.md) |
+| Crystal Monarch | `kryzenth:crystal_monarch` | [kryzenth](../entries/kryzenth.md) |
+| Crystal Shard | `patakos_bosses:crystal_shard` | [patakos-bosses](../entries/patakos-bosses.md) |
+| Crystal Spike | `patakos_bosses:crystal_spike` | [patakos-bosses](../entries/patakos-bosses.md) |
+| Cyclops | `iceandfire:cyclops` | [iceandfire-ce](../entries/iceandfire-ce.md) |
+| Dark Vortex | `apothic_compats:born_in_chaos_v1/dark_vortex` | [Apothic Compats](../entries/apothic-compats.md) |
+| Dead King | `irons_spellbooks:dead_king` | [Iron's Spells 'n Spellbooks](../entries/irons-spells-n-spellbooks.md) |
+| Dead King Corpse | `irons_spellbooks:dead_king_corpse` | [Iron's Spells 'n Spellbooks](../entries/irons-spells-n-spellbooks.md) |
+| Deepling | `apothic_compats:cataclysm/deepling` | [Apothic Compats](../entries/apothic-compats.md) |
+| Deepling Angler | `apothic_compats:cataclysm/deepling_angler` | [Apothic Compats](../entries/apothic-compats.md) |
+| Deepling Brute | `apothic_compats:cataclysm/deepling_brute` | [Apothic Compats](../entries/apothic-compats.md) |
+| Deepling Brute (Ancient) | `apothic_compats:cataclysm/ancient/deepling_brute` | [Apothic Compats](../entries/apothic-compats.md) |
+| Deepling Priest | `apothic_compats:cataclysm/deepling_priest` | [Apothic Compats](../entries/apothic-compats.md) |
+| Deepling Warlock | `apothic_compats:cataclysm/deepling_warlock` | [Apothic Compats](../entries/apothic-compats.md) |
+| Deepling Warlock (Ancient) | `apothic_compats:cataclysm/ancient/deepling_warlock` | [Apothic Compats](../entries/apothic-compats.md) |
+| Deep One | `apothic_compats:alexscaves/deep_one` | [Apothic Compats](../entries/apothic-compats.md) |
+| Deep One Knight | `apothic_compats:alexscaves/deep_one_knight` | [Apothic Compats](../entries/apothic-compats.md) |
+| Deep One Knight (Ancient) | `apothic_compats:alexscaves/ancient/deep_one_knight` | [Apothic Compats](../entries/apothic-compats.md) |
+| Deep One Mage | `apothic_compats:alexscaves/deep_one_mage` | [Apothic Compats](../entries/apothic-compats.md) |
+| Deep One Mage (Ancient) | `apothic_compats:alexscaves/ancient/deep_one_mage` | [Apothic Compats](../entries/apothic-compats.md) |
 | Default Spawner | `easy_npc:default_spawner` | [Easy NPC: Core](../entries/easy-npc-core.md) |
 | Diamond, all enchanted gear, and the Nether | `armageddon_mod:the_diamond_keeper`, `armageddon_mod:overworld_conqueror` | [Armageddon](../entries/armageddon.md) |
+| Dire Hound Leader | `apothic_compats:born_in_chaos_v1/dire_hound_leader` | [Apothic Compats](../entries/apothic-compats.md) |
+| Dire Hound Leader | `born_in_chaos_v1:dire_hound_leader` | [born-in-chaos](../entries/born-in-chaos.md) |
+| Dire Hound Leader (Ancient) | `apothic_compats:born_in_chaos_v1/ancient/dire_hound_leader` | [Apothic Compats](../entries/apothic-compats.md) |
+| Door Knight | `apothic_compats:born_in_chaos_v1/door_knight` | [Apothic Compats](../entries/apothic-compats.md) |
+| Draugr | `apothic_compats:cataclysm/draugr` | [Apothic Compats](../entries/apothic-compats.md) |
+| Draugr (Ancient) | `apothic_compats:cataclysm/ancient/draugr` | [Apothic Compats](../entries/apothic-compats.md) |
+| Dread Hound | `apothic_compats:born_in_chaos_v1/dread_hound` | [Apothic Compats](../entries/apothic-compats.md) |
+| Dread Lich | `iceandfire:dread_lich` | [iceandfire-ce](../entries/iceandfire-ce.md) |
+| Dreadnought | `kryzenth:dreadnought` | [kryzenth](../entries/kryzenth.md) |
+| Dropbear | `apothic_compats:alexsmobs/dropbear` | [Apothic Compats](../entries/apothic-compats.md) |
+| Dropbear (Ancient) | `apothic_compats:alexsmobs/ancient/dropbear` | [Apothic Compats](../entries/apothic-compats.md) |
+| Dunemaw | `kryzenth:dunemaw` | [kryzenth](../entries/kryzenth.md) |
+| Dweller | `apothic_compats:undergarden/dweller` | [Apothic Compats](../entries/apothic-compats.md) |
+| Eclipse Hart | `eclipse_arcana:eclipse_hart` | [Eclipse Arcana - Iron's Spells Addon](../entries/eclipse-arcana-irons-spells-addon.md) |
+| Elder Leshy | `kryzenth:elder_leshy` | [kryzenth](../entries/kryzenth.md) |
 | Eldorath the Ancient Builder | `armageddon_mod:eldoraththe_ancient_builder` | [Armageddon](../entries/armageddon.md) |
+| Elite Draugr | `apothic_compats:cataclysm/elite_draugr` | [Apothic Compats](../entries/apothic-compats.md) |
+| Elite Draugr (Ancient) | `apothic_compats:cataclysm/ancient/elite_draugr` | [Apothic Compats](../entries/apothic-compats.md) |
 | Elvenite | `armageddon_mod:the_elvenite_keeper` | [Armageddon](../entries/armageddon.md) |
 | Emerald | `armageddon_mod:the_emerald_keeper` | [Armageddon](../entries/armageddon.md) |
+| Emerald Grove | `gateways:emerald_grove` | [gateways-to-eternity](../entries/gateways-to-eternity.md) |
+| EnderBlob Queen [In Dev] | `unusualend:enderblob_queen` | [unusual-end](../entries/unusual-end.md) |
+| Ender Golem | `apothic_compats:cataclysm/ender_golem` | [Apothic Compats](../entries/apothic-compats.md) |
+| Ender Guardian | `cataclysm:ender_guardian` | [L_Ender's Cataclysm](../entries/lendercataclysm.md) |
+| Enderiophage | `apothic_compats:alexsmobs/enderiophage` | [Apothic Compats](../entries/apothic-compats.md) |
+| Enderiophage (Ancient) | `apothic_compats:alexsmobs/ancient/enderiophage` | [Apothic Compats](../entries/apothic-compats.md) |
+| Enderman | `apothic_compats:allthemodium/enderman` | [Apothic Compats](../entries/apothic-compats.md) |
+| Enderman (Ancient) | `apothic_compats:allthemodium/ancient/enderman` | [Apothic Compats](../entries/apothic-compats.md) |
+| Enderman (Basic) | `gateways:basic/enderman` | [gateways-to-eternity](../entries/gateways-to-eternity.md) |
+| Endermaptera | `apothic_compats:cataclysm/endermaptera` | [Apothic Compats](../entries/apothic-compats.md) |
+| Endermaptera (Ancient) | `apothic_compats:cataclysm/ancient/endermaptera` | [Apothic Compats](../entries/apothic-compats.md) |
+| Ender Trapper | `unusualend:endstone_trapper` | [unusual-end](../entries/unusual-end.md) |
+| Endless Gateway | `gateways:endless_gateway` | [gateways-to-eternity](../entries/gateways-to-eternity.md) |
+| Endless gateway (10) | `gatewaysgalore:endless/spider` | [More Gateways](../entries/more-gateways.md) |
+| Endless gateway (10) | `gatewaysgalore:endless/wither_skeleton` | [More Gateways](../entries/more-gateways.md) |
+| Endless gateway (10) | `gatewaysgalore:endless/horde` | [More Gateways](../entries/more-gateways.md) |
+| Endless gateway (10) | `gatewaysgalore:endless/phantom` | [More Gateways](../entries/more-gateways.md) |
+| Endless gateway (10) | `gatewaysgalore:endless/magma_cube` | [More Gateways](../entries/more-gateways.md) |
+| Endless gateway (10) | `gatewaysgalore:endless/creeper` | [More Gateways](../entries/more-gateways.md) |
+| Endless gateway (10) | `gatewaysgalore:endless/skeleton` | [More Gateways](../entries/more-gateways.md) |
+| Endless gateway (10) | `gatewaysgalore:endless/breeze` | [More Gateways](../entries/more-gateways.md) |
+| Endless gateway (10) | `gatewaysgalore:endless/pillager` | [More Gateways](../entries/more-gateways.md) |
+| Endless gateway (10) | `gatewaysgalore:endless/zombie` | [More Gateways](../entries/more-gateways.md) |
+| Endstone Golem | `unusualend:endstone_golem` | [unusual-end](../entries/unusual-end.md) |
+| Energy Crystal | `patakos_bosses:energy_crystal` | [patakos-bosses](../entries/patakos-bosses.md) |
+| Evoker | `apothic_compats:allthemodium/evoker` | [Apothic Compats](../entries/apothic-compats.md) |
+| Evoker (Ancient) | `apothic_compats:allthemodium/ancient/evoker` | [Apothic Compats](../entries/apothic-compats.md) |
+| Exanimated Twilight Lich | `twilight_spellbooks:ominous_lich` | [Spellbooks Of Twilight: Iron's Spells x The Twilight Forest Addon](../entries/spellbooks-of-twilight-irons-spells-x-the-twilight.md) |
+| Fallen Chaos Knight | `apothic_compats:born_in_chaos_v1/fallen_chaos_knight` | [Apothic Compats](../entries/apothic-compats.md) |
+| Fallen Chaos Knight (Ancient) | `apothic_compats:born_in_chaos_v1/ancient/fallen_chaos_knight` | [Apothic Compats](../entries/apothic-compats.md) |
+| Ferrouslime | `apothic_compats:alexscaves/ferrouslime` | [Apothic Compats](../entries/apothic-compats.md) |
+| Ferrous Wroughtnaut | `mowziesmobs:ferrous_wroughtnaut` | [Mowzie's Mobs](../entries/mowzies-mobs.md) |
+| Fire Dragon | `iceandfire:fire_dragon` | [iceandfire-ce](../entries/iceandfire-ce.md) |
+| Fire Minion | `apothic_compats:aether/fire_minion` | [Apothic Compats](../entries/apothic-compats.md) |
+| Fire Minion (Ancient) | `apothic_compats:aether/ancient/fire_minion` | [Apothic Compats](../entries/apothic-compats.md) |
+| Flesh Abomination | `kryzenth:flesh_mother` | [kryzenth](../entries/kryzenth.md) |
+| Flesh Mother | `kryzenth:primordial_mother` | [kryzenth](../entries/kryzenth.md) |
+| Forgotten | `apothic_compats:undergarden/forgotten` | [Apothic Compats](../entries/apothic-compats.md) |
+| Forgotten (Ancient) | `apothic_compats:undergarden/ancient/forgotten` | [Apothic Compats](../entries/apothic-compats.md) |
+| Forgotten Guardian | `apothic_compats:undergarden/forgotten_guardian` | [Apothic Compats](../entries/apothic-compats.md) |
+| Forgotten Guardian (Ancient) | `apothic_compats:undergarden/ancient/forgotten_guardian` | [Apothic Compats](../entries/apothic-compats.md) |
+| Forgotten King | `kryzenth:forgotten_king` | [kryzenth](../entries/kryzenth.md) |
+| Forsaken (Ancient) | `apothic_compats:alexscaves/ancient/forsaken` | [Apothic Compats](../entries/apothic-compats.md) |
+| Freeze | `apothic_compats:eternal_starlight/freeze` | [Apothic Compats](../entries/apothic-compats.md) |
+| Frostmaw | `mowziesmobs:frostmaw` | [Mowzie's Mobs](../entries/mowzies-mobs.md) |
+| Froststalker | `apothic_compats:alexsmobs/froststalker` | [Apothic Compats](../entries/apothic-compats.md) |
+| Frost Wendigo | `patakos_bosses:frost_wendigo` | [patakos-bosses](../entries/patakos-bosses.md) |
+| Fulgrath, the Thunderwolf | `kryzenth:fulgrath` | [kryzenth](../entries/kryzenth.md) |
+| Gammaroach | `apothic_compats:alexscaves/gammaroach` | [Apothic Compats](../entries/apothic-compats.md) |
+| Gammaroach | `apothic_compats:alexscaves/gossamer` | [Apothic Compats](../entries/apothic-compats.md) |
+| Gashadokuro | `kryzenth:gashadokuro` | [kryzenth](../entries/kryzenth.md) |
+| Gateway entity | `apotheosis:tiered_gateway` | [Apotheosis](../entries/apotheosis.md) |
+| Gateways | `apotheosis:{endless_invader,tiered/ascent,tiered/frontier,tiered/pinnacle,tiered/summit}` | [Apotheosis](../entries/apotheosis.md) |
 | Gauntlet of Rupture | `lead_leylines:gauntlet_of_rupture` | [KubeJS scripts](../pack/kubejs-scripts.md) |
+| Geburah | `fdbosses:geburah` | [Qliphoth Awakening](../entries/qliphoth-awakening.md) |
+| Geode Heart | `eclipse_arcana:geode_heart` | [Eclipse Arcana - Iron's Spells Addon](../entries/eclipse-arcana-irons-spells-addon.md) |
+| Ghost of Captain Cornelia | `aquamirae:captain_cornelia` | [Aquamirae](../entries/aquamirae.md) |
 | Gold | `armageddon_mod:the_gold_keeper` | [Armageddon](../entries/armageddon.md) |
+| Gorgon | `iceandfire:gorgon` | [iceandfire-ce](../entries/iceandfire-ce.md) |
+| Gorilla | `apothic_compats:alexsmobs/gorilla` | [Apothic Compats](../entries/apothic-compats.md) |
+| Gorvathar | `kryzenth:gorvathar` | [kryzenth](../entries/kryzenth.md) |
+| Grizzly Bear | `apothic_compats:alexsmobs/grizzly_bear` | [Apothic Compats](../entries/apothic-compats.md) |
+| Grizzly Bear (Ancient) | `apothic_compats:alexsmobs/ancient/grizzly_bear` | [Apothic Compats](../entries/apothic-compats.md) |
+| Grottoceratops | `apothic_compats:alexscaves/grottoceratops` | [Apothic Compats](../entries/apothic-compats.md) |
 | Group Spawner | `easy_npc:group_spawner` | [Easy NPC: Core](../entries/easy-npc-core.md) |
+| Guardian Sphinx | `kryzenth:sphinx` | [kryzenth](../entries/kryzenth.md) |
+| Guardian Stalker | `hyrule_terrors:guardian_stalker` | [hyrule-terrors](../entries/hyrule-terrors.md) |
+| Gummy Bear | `apothic_compats:alexscaves/gummy_bear` | [Apothic Compats](../entries/apothic-compats.md) |
+| Gunslinger | `apothic_compats:irons_artifice/gunslinger` | [Apothic Compats](../entries/apothic-compats.md) |
+| Gunslinger (Ancient) | `apothic_compats:irons_artifice/ancient/gunslinger` | [Apothic Compats](../entries/apothic-compats.md) |
+| Guster | `apothic_compats:alexsmobs/guster` | [Apothic Compats](../entries/apothic-compats.md) |
+| Guster (Ancient) | `apothic_compats:alexsmobs/ancient/guster` | [Apothic Compats](../entries/apothic-compats.md) |
 | Helionite | `armageddon_mod:the_sun_keeper` | [Armageddon](../entries/armageddon.md) |
+| Hellish Fortress | `gateways:hellish_fortress` | [gateways-to-eternity](../entries/gateways-to-eternity.md) |
+| Helmet Crab (Ancient) | `apothic_compats:twilightforest/ancient/helmet_crab` | [Apothic Compats](../entries/apothic-compats.md) |
+| Helvar, the Underworld Knight | `block_factorys_bosses:underworld_knight` | [Bosses' Rise](../entries/bossesrise.md) |
+| Hero/Villain Variant | `integrated_superheroes:variant` | [Integrated Superheroes](../entries/integrated-superheroes.md) |
+| Hinox | `hyrule_terrors:hinox` | [hyrule-terrors](../entries/hyrule-terrors.md) |
+| Hollow Sentinel | `patakos_bosses:hollow_sentinel` | [patakos-bosses](../entries/patakos-bosses.md) |
+| Hrímgnýr | `kryzenth:hrimgnyr` | [kryzenth](../entries/kryzenth.md) |
+| Husk | `apothic_compats:allthemodium/husk` | [Apothic Compats](../entries/apothic-compats.md) |
+| Husk (Ancient) | `apothic_compats:allthemodium/ancient/husk` | [Apothic Compats](../entries/apothic-compats.md) |
+| Hydra | `iceandfire:hydra` | [iceandfire-ce](../entries/iceandfire-ce.md) |
+| Hydra | `twilightforest:hydra` | [the-twilight-forest](../entries/the-twilight-forest.md) |
+| Hydra Respawn Pedestal | `tfbr:respawn_hydra` | [Twilight Forest Bosses Resurrection](../entries/tw-resurrection.md) |
+| Ice Dragon | `iceandfire:ice_dragon` | [iceandfire-ce](../entries/iceandfire-ce.md) |
+| Ice Drake | `kryzenth:ice_drake` | [kryzenth](../entries/kryzenth.md) |
+| Iceologer | `apothic_compats:friendsandfoes/iceologer` | [Apothic Compats](../entries/apothic-compats.md) |
+| Iceologer (Ancient) | `apothic_compats:friendsandfoes/ancient/iceologer` | [Apothic Compats](../entries/apothic-compats.md) |
+| Ignis | `cataclysm:ignis` | [L_Ender's Cataclysm](../entries/lendercataclysm.md) |
+| Ignited Berserker | `apothic_compats:cataclysm/berserker` | [Apothic Compats](../entries/apothic-compats.md) |
+| Ignited Berserker (Ancient) | `apothic_compats:cataclysm/ancient/berserker` | [Apothic Compats](../entries/apothic-compats.md) |
+| Ignited Revenant | `apothic_compats:cataclysm/revenant` | [Apothic Compats](../entries/apothic-compats.md) |
+| Illificer | `apothic_compats:irons_artifice/illificer` | [Apothic Compats](../entries/apothic-compats.md) |
+| Illificer (Ancient) | `apothic_compats:irons_artifice/ancient/illificer` | [Apothic Compats](../entries/apothic-compats.md) |
+| Illusioner | `apothic_compats:friendsandfoes/illusioner` | [Apothic Compats](../entries/apothic-compats.md) |
+| Illusioner (Ancient) | `apothic_compats:friendsandfoes/ancient/illusioner` | [Apothic Compats](../entries/apothic-compats.md) |
+| Indigo Shogun | `kryzenth:indigo_shogun` | [kryzenth](../entries/kryzenth.md) |
+| Invoker | `illagerinvasion:invoker` | [illager-invasion](../entries/illager-invasion.md) |
 | Iron | `armageddon_mod:the_iron_keeper` | [Armageddon](../entries/armageddon.md) |
+| Ironhorn | `kryzenth:ironhorn` | [kryzenth](../entries/kryzenth.md) |
+| Knight Phantom | `twilightforest:knight_phantom` | [the-twilight-forest](../entries/the-twilight-forest.md) |
+| Koboleton | `apothic_compats:cataclysm/koboleton` | [Apothic Compats](../entries/apothic-compats.md) |
+| Koboleton (Ancient) | `apothic_compats:cataclysm/ancient/koboleton` | [Apothic Compats](../entries/apothic-compats.md) |
+| Kraken | `kryzenth:kraken` | [kryzenth](../entries/kryzenth.md) |
+| Krampus | `born_in_chaos_v1:krampus` | [born-in-chaos](../entries/born-in-chaos.md) |
+| Krampus (Ancient) | `apothic_compats:born_in_chaos_v1/ancient/krampus` | [Apothic Compats](../entries/apothic-compats.md) |
+| Krampus Henchman | `apothic_compats:born_in_chaos_v1/krampus_henchman` | [Apothic Compats](../entries/apothic-compats.md) |
+| Kryzthar, the Abyssal Eye | `kryzenth:kryzthar` | [kryzenth](../entries/kryzenth.md) |
+| Last of Deepslate | `archaion:last_of_deepslate` | [archaion](../entries/archaion.md) |
+| Leviathan | `kryzenth:leviathan` | [kryzenth](../entries/kryzenth.md) |
+| Lich Respawn Pedestal | `tfbr:respawn_lich` | [Twilight Forest Bosses Resurrection](../entries/tw-resurrection.md) |
+| Licowitch | `apothic_compats:alexscaves/licowitch` | [Apothic Compats](../entries/apothic-compats.md) |
+| Licowitch (Ancient) | `apothic_compats:alexscaves/ancient/licowitch` | [Apothic Compats](../entries/apothic-compats.md) |
+| Lifestealer | `born_in_chaos_v1:lifestealer` | [born-in-chaos](../entries/born-in-chaos.md) |
+| Lifestealer | `apothic_compats:born_in_chaos_v1/lifestealer` | [Apothic Compats](../entries/apothic-compats.md) |
+| Lifestealer (Ancient) | `apothic_compats:born_in_chaos_v1/ancient/lifestealer` | [Apothic Compats](../entries/apothic-compats.md) |
+| Lifestealer (true form) | `born_in_chaos_v1:lifestealer_true_form` | [born-in-chaos](../entries/born-in-chaos.md) |
+| Lightning Dragon | `iceandfire:lightning_dragon` | [iceandfire-ce](../entries/iceandfire-ce.md) |
+| Lonestar Skeleton | `apothic_compats:eternal_starlight/lonestar_skeleton` | [Apothic Compats](../entries/apothic-compats.md) |
+| Lonestar Skeleton (Ancient) | `apothic_compats:eternal_starlight/ancient/lonestar_skeleton` | [Apothic Compats](../entries/apothic-compats.md) |
+| Lord Pumpkinhead (dismounted) | `born_in_chaos_v1:lord_pumpkinhead_withouta_horse` | [born-in-chaos](../entries/born-in-chaos.md) |
+| Lord Pumpkinhead (head) | `born_in_chaos_v1:lord_pumpkinhead_head` | [born-in-chaos](../entries/born-in-chaos.md) |
+| Lord Pumpkinhead (mounted) | `born_in_chaos_v1:lord_pumpkinhead` | [born-in-chaos](../entries/born-in-chaos.md) |
+| Lord's Felsteed | `born_in_chaos_v1:lords_felsteed` | [born-in-chaos](../entries/born-in-chaos.md) |
+| Lord The Headless | `born_in_chaos_v1:lord_the_headless` | [born-in-chaos](../entries/born-in-chaos.md) |
+| Lower Goblin Knight (Ancient) | `apothic_compats:twilightforest/ancient/goblin_knight` | [Apothic Compats](../entries/apothic-compats.md) |
+| Lunar Monstrosity | `eternal_starlight:lunar_monstrosity` | [eternal-starlight](../entries/eternal-starlight.md) |
+| Magnetron | `apothic_compats:alexscaves/magnetron` | [Apothic Compats](../entries/apothic-compats.md) |
+| Magnetron (Ancient) | `apothic_compats:alexscaves/ancient/magnetron` | [Apothic Compats](../entries/apothic-compats.md) |
+| Maledictus | `cataclysm:maledictus` | [L_Ender's Cataclysm](../entries/lendercataclysm.md) |
+| Malkuth | `fdbosses:malkuth` | [Qliphoth Awakening](../entries/qliphoth-awakening.md) |
+| Mangrove Hydra | `kryzenth:hydra` | [kryzenth](../entries/kryzenth.md) |
+| Master Kohga | `hyrule_terrors:master_kohga` | [hyrule-terrors](../entries/hyrule-terrors.md) |
+| Maze Mother | `aquamirae:maze_mother` | [Aquamirae](../entries/aquamirae.md) |
+| Minoshroom | `twilightforest:minoshroom` | [the-twilight-forest](../entries/the-twilight-forest.md) |
+| Missionary | `born_in_chaos_v1:missioner` | [born-in-chaos](../entries/born-in-chaos.md) |
+| Missionary (raider) | `born_in_chaos_v1:missionary_raider` | [born-in-chaos](../entries/born-in-chaos.md) |
+| Missioner | `apothic_compats:born_in_chaos_v1/missionary` | [Apothic Compats](../entries/apothic-compats.md) |
+| Missioner (Ancient) | `apothic_compats:born_in_chaos_v1/ancient/missionary` | [Apothic Compats](../entries/apothic-compats.md) |
+| Mist Elder | `kryzenth:mist_elder` | [kryzenth](../entries/kryzenth.md) |
+| Monstrosity (`§kLivingNightmare`) | `spectrum:monstrosity` | [Spectrum](../entries/spectrum.md) |
+| Mother Spider | `apothic_compats:born_in_chaos_v1/mother_spider` | [Apothic Compats](../entries/apothic-compats.md) |
+| Murmur | `apothic_compats:alexsmobs/murmur` | [Apothic Compats](../entries/apothic-compats.md) |
+| Murmur (Ancient) | `apothic_compats:alexsmobs/ancient/murmur` | [Apothic Compats](../entries/apothic-compats.md) |
+| Mutant Creeper | `mutantmonsters:mutant_creeper` | [mutant-monsters](../entries/mutant-monsters.md) |
+| Mutant Enderman | `mutantmonsters:mutant_enderman` | [mutant-monsters](../entries/mutant-monsters.md) |
+| Mutant Skeleton | `mutantmonsters:mutant_skeleton` | [mutant-monsters](../entries/mutant-monsters.md) |
+| Mutant Zombie | `mutantmonsters:mutant_zombie` | [mutant-monsters](../entries/mutant-monsters.md) |
+| Naga | `apothic_compats:mowziesmobs/naga` | [Apothic Compats](../entries/apothic-compats.md) |
+| Naga | `twilightforest:naga` | [the-twilight-forest](../entries/the-twilight-forest.md) |
+| Naga (Ancient) | `apothic_compats:mowziesmobs/ancient/naga` | [Apothic Compats](../entries/apothic-compats.md) |
+| Naga Respawn Pedestal | `tfbr:respawn_naga` | [Twilight Forest Bosses Resurrection](../entries/tw-resurrection.md) |
+| Nargoyle | `apothic_compats:undergarden/nargoyle` | [Apothic Compats](../entries/apothic-compats.md) |
+| Nargoyle (Ancient) | `apothic_compats:undergarden/ancient/nargoyle` | [Apothic Compats](../entries/apothic-compats.md) |
+| Nerakyss, The Kraken | `block_factorys_bosses:kraken` | [Bosses' Rise](../entries/bossesrise.md) |
+| Nether Gauntlet | `bosses_of_mass_destruction:gauntlet` | [Bosses of Mass Destruction](../entries/bosses-of-mass-destruction-forge.md) |
 | Netherite | `armageddon_mod:the_netherite_keeper` | [Armageddon](../entries/armageddon.md) |
+| Netherite Ministrosity | `apothic_compats:cataclysm/ministrosity` | [Apothic Compats](../entries/apothic-compats.md) |
+| Netherite Monstrosity | `cataclysm:netherite_monstrosity` | [L_Ender's Cataclysm](../entries/lendercataclysm.md) |
+| Netzach *(WIP)* | `fdbosses:netzach` | [Qliphoth Awakening](../entries/qliphoth-awakening.md) |
+| Níðhöggr | `kryzenth:nidhoggr` | [kryzenth](../entries/kryzenth.md) |
+| Níðhöggr Drake | `kryzenth:nidhoggr_drake` | [kryzenth](../entries/kryzenth.md) |
+| Nightfall Spider | `apothic_compats:eternal_starlight/nightfall_spider` | [Apothic Compats](../entries/apothic-compats.md) |
+| Night Lich | `bosses_of_mass_destruction:lich` | [Bosses of Mass Destruction](../entries/bosses-of-mass-destruction-forge.md) |
+| Nightmare Stalker | `born_in_chaos_v1:nightmare_stalker` | [born-in-chaos](../entries/born-in-chaos.md) |
+| Nine-Tailed Kitsune | `kryzenth:nine_tailed_kitsune` | [kryzenth](../entries/kryzenth.md) |
+| Normal Gateway | `gateways:normal_gateway` | [gateways-to-eternity](../entries/gateways-to-eternity.md) |
 | Nyxaris, the Veil of Oblivion | `armageddon_mod:nyxaris_the_veil_of_oblivion` | [Armageddon](../entries/armageddon.md) |
+| Obsidilith | `bosses_of_mass_destruction:obsidilith` | [Bosses of Mass Destruction](../entries/bosses-of-mass-destruction-forge.md) |
+| Omecuaime | `mythsandlegends:omecuaime` | [myths-n-legends](../entries/myths-n-legends.md) |
+| Oni Warlord | `kryzenth:oni_warlord` | [kryzenth](../entries/kryzenth.md) |
+| Ossuary Matron | `eclipse_arcana:ossuary_matron` | [Eclipse Arcana - Iron's Spells Addon](../entries/eclipse-arcana-irons-spells-addon.md) |
+| Otherside | `deeperdarker:otherside` | [Apothic Compats](../entries/apothic-compats.md) |
+| Overworldian Nights | `gateways:overworldian_nights` | [gateways-to-eternity](../entries/gateways-to-eternity.md) |
+| Permafrost | `eternal_starlight:permafrost` | [eternal-starlight](../entries/eternal-starlight.md) |
+| Phantom | `apothic_compats:allthemodium/phantom` | [Apothic Compats](../entries/apothic-compats.md) |
+| Phantom (Ancient) | `apothic_compats:allthemodium/ancient/phantom` | [Apothic Compats](../entries/apothic-compats.md) |
+| Piglin | `apothic_compats:allthemodium/piglin` | [Apothic Compats](../entries/apothic-compats.md) |
+| Piglin (Ancient) | `apothic_compats:allthemodium/ancient/piglin` | [Apothic Compats](../entries/apothic-compats.md) |
+| Piglin Brute | `apothic_compats:allthemodium/piglin_brute` | [Apothic Compats](../entries/apothic-compats.md) |
+| Piglin Brute (Ancient) | `apothic_compats:allthemodium/ancient/piglin_brute` | [Apothic Compats](../entries/apothic-compats.md) |
+| Portal Guardian | `kryzenth:portal_guardian` | [kryzenth](../entries/kryzenth.md) |
+| Possessed Armor Inquisitor | `mythsandlegends:possessed_armor_inquisitor` | [myths-n-legends](../entries/myths-n-legends.md) |
+| Primordial Meteor | `kryzenth:primordial_meteor` | [kryzenth](../entries/kryzenth.md) |
+| Projectile | `patakos_bosses:missile` | [patakos-bosses](../entries/patakos-bosses.md) |
+| Pumpkin Spirit | `apothic_compats:born_in_chaos_v1/pumpkin_spirit` | [Apothic Compats](../entries/apothic-compats.md) |
+| Questing Ram | `twilightforest:quest_ram` | [the-twilight-forest](../entries/the-twilight-forest.md) |
+| Quetzalcoatl | `kryzenth:quetzalcoatl` | [kryzenth](../entries/kryzenth.md) |
+| Red Skull | `marvel:red_skull` | [Marvel Superheroes](../entries/marvel-superheroes.md) |
+| Rocky Roller | `apothic_compats:alexsmobs/rocky_roller` | [Apothic Compats](../entries/apothic-compats.md) |
+| Rotbeast | `apothic_compats:undergarden/rotbeast` | [Apothic Compats](../entries/apothic-compats.md) |
+| Rotbeast (Ancient) | `apothic_compats:undergarden/ancient/rotbeast` | [Apothic Compats](../entries/apothic-compats.md) |
+| Rotwalker | `apothic_compats:undergarden/rotwalker` | [Apothic Compats](../entries/apothic-compats.md) |
+| Rotwalker (Ancient) | `apothic_compats:undergarden/ancient/rotwalker` | [Apothic Compats](../entries/apothic-compats.md) |
+| Royal Draugr | `apothic_compats:cataclysm/royal_draugr` | [Apothic Compats](../entries/apothic-compats.md) |
 | Sanghor, Lord of Blood | `armageddon_mod:sanghor_lord_of_blood` | [Armageddon](../entries/armageddon.md) |
 | Sanghor, second form | `armageddon_mod:sanghor_lord_of_bloodp_2` | [Armageddon](../entries/armageddon.md) |
+| Sanguivore, the Blood Beast | `kryzenth:sanguivore` | [kryzenth](../entries/kryzenth.md) |
+| Scylla | `cataclysm:scylla` | [L_Ender's Cataclysm](../entries/lendercataclysm.md) |
+| Sentry | `apothic_compats:aether/sentry` | [Apothic Compats](../entries/apothic-compats.md) |
+| Shade of Hades | `kryzenth:hades_shade` | [kryzenth](../entries/kryzenth.md) |
 | Shadow | `armageddon_mod:the_shadow_keeper` | [Armageddon](../entries/armageddon.md) |
+| Shattered | `apothic_compats:deeperdarker/shattered` | [Apothic Compats](../entries/apothic-compats.md) |
+| Shattered (Ancient) | `apothic_compats:deeperdarker/ancient/shattered` | [Apothic Compats](../entries/apothic-compats.md) |
+| Shipbreaker event | `aquamirae:shipbreaker` (event) | [Aquamirae](../entries/aquamirae.md) |
+| Shriek Worm | `apothic_compats:deeperdarker/shriek_worm` | [Apothic Compats](../entries/apothic-compats.md) |
+| Shriek Worm | `deeperdarker:shriek_worm` | [deeperdarker](../entries/deeperdarker.md) |
+| Shriek Worm (Ancient) | `apothic_compats:deeperdarker/ancient/shriek_worm` | [Apothic Compats](../entries/apothic-compats.md) |
 | Single Spawner | `easy_npc:single_spawner` | [Easy NPC: Core](../entries/easy-npc-core.md) |
+| Sirok, The Sandworm | `block_factorys_bosses:sandworm` | [Bosses' Rise](../entries/bossesrise.md) |
+| Sir Pumpkinhead | `born_in_chaos_v1:sir_pumpkinhead` | [born-in-chaos](../entries/born-in-chaos.md) |
+| Sir Pumpkinhead | `apothic_compats:born_in_chaos_v1/sir_pumpkinhead` | [Apothic Compats](../entries/apothic-compats.md) |
+| Skeleton | `apothic_compats:allthemodium/skeleton` | [Apothic Compats](../entries/apothic-compats.md) |
+| Skeleton (Ancient) | `apothic_compats:allthemodium/ancient/skeleton` | [Apothic Compats](../entries/apothic-compats.md) |
+| Skeleton Druid (Ancient) | `apothic_compats:twilightforest/ancient/skeleton_druid` | [Apothic Compats](../entries/apothic-compats.md) |
+| Skeleton Thrasher | `apothic_compats:born_in_chaos_v1/skeleton_thrasher` | [Apothic Compats](../entries/apothic-compats.md) |
+| Skor, The Yeti | `block_factorys_bosses:yeti` | [Bosses' Rise](../entries/bossesrise.md) |
+| Skreecher | `apothic_compats:alexsmobs/skreecher` | [Apothic Compats](../entries/apothic-compats.md) |
+| Slime (Basic) | `gateways:basic/slime` | [gateways-to-eternity](../entries/gateways-to-eternity.md) |
+| Snow Queen | `twilightforest:snow_queen` | [the-twilight-forest](../entries/the-twilight-forest.md) |
+| Snow Queen Respawn Pedestal | `tfbr:respawn_snow_queen` | [Twilight Forest Bosses Resurrection](../entries/tw-resurrection.md) |
+| Solar Creeper | `eternal_starlight:solar_creeper` | [eternal-starlight](../entries/eternal-starlight.md) |
+| Somnambulist | `eclipse_arcana:somnambulist` | [Eclipse Arcana - Iron's Spells Addon](../entries/eclipse-arcana-irons-spells-addon.md) |
+| Specimen Zero | `eclipse_arcana:specimen_zero` | [Eclipse Arcana - Iron's Spells Addon](../entries/eclipse-arcana-irons-spells-addon.md) |
+| Sploogie | `apothic_compats:undergarden/sploogie` | [Apothic Compats](../entries/apothic-compats.md) |
+| Stalactite Colossus | `kryzenth:stalactite_colossus` | [kryzenth](../entries/kryzenth.md) |
+| Stalker | `deeperdarker:stalker` | [deeperdarker](../entries/deeperdarker.md) |
+| Stalker | `apothic_compats:deeperdarker/stalker` | [Apothic Compats](../entries/apothic-compats.md) |
+| Stalker (Ancient) | `apothic_compats:deeperdarker/ancient/stalker` | [Apothic Compats](../entries/apothic-compats.md) |
+| Starlight | `eternal_starlight:starlight` | [Apothic Compats](../entries/apothic-compats.md) |
+| Starlight Golem | `eternal_starlight:starlight_golem` | [eternal-starlight](../entries/eternal-starlight.md) |
+| Steam Golem | `kryzenth:steam_golem` | [kryzenth](../entries/kryzenth.md) |
+| Steam Mech | `kryzenth:steam_mech` | [kryzenth](../entries/kryzenth.md) |
+| Stoneborn | `apothic_compats:undergarden/stoneborn` | [Apothic Compats](../entries/apothic-compats.md) |
+| Straddler | `apothic_compats:alexsmobs/straddler` | [Apothic Compats](../entries/apothic-compats.md) |
+| Supreme Bonescaller | `apothic_compats:born_in_chaos_v1/supreme_bonescaller` | [Apothic Compats](../entries/apothic-compats.md) |
+| Supreme Bonescaller (Ancient) | `apothic_compats:born_in_chaos_v1/ancient/supreme_bonescaller` | [Apothic Compats](../entries/apothic-compats.md) |
+| Sylvarok | `kryzenth:sylvarok` | [kryzenth](../entries/kryzenth.md) |
+| Tangled | `apothic_compats:eternal_starlight/tangled` | [Apothic Compats](../entries/apothic-compats.md) |
+| Tangled (Ancient) | `apothic_compats:eternal_starlight/ancient/tangled` | [Apothic Compats](../entries/apothic-compats.md) |
+| Tarantula Hawk | `apothic_compats:alexsmobs/tarantula_hawk` | [Apothic Compats](../entries/apothic-compats.md) |
+| Teletor | `apothic_compats:alexscaves/teletor` | [Apothic Compats](../entries/apothic-compats.md) |
+| Teletor (Ancient) | `apothic_compats:alexscaves/ancient/teletor` | [Apothic Compats](../entries/apothic-compats.md) |
+| Terracotta Bandit | `patakos_bosses:terracotta_bandit` | [patakos-bosses](../entries/patakos-bosses.md) |
+| Thanatos, Death | `kryzenth:thanatos` | [kryzenth](../entries/kryzenth.md) |
+| The Aether | `aether:the_aether` | [Apothic Compats](../entries/apothic-compats.md) |
+| The Black Charro | `mythsandlegends:black_charro` | [myths-n-legends](../entries/myths-n-legends.md) |
+| The Bumblezone | `the_bumblezone:the_bumblezone` | [Apothic Compats](../entries/apothic-compats.md) |
 | The Chaos, Second Calamity | `armageddon_mod:the_chaos` | [Armageddon](../entries/armageddon.md) |
+| The Clockwright | `eclipse_arcana:the_clockwright` | [Eclipse Arcana - Iron's Spells Addon](../entries/eclipse-arcana-irons-spells-addon.md) |
 | The Discord, Fourth Calamity | `armageddon_mod:the_discord` | [Armageddon](../entries/armageddon.md) |
 | The Elvenite Paladin | `armageddon_mod:the_elvenite_paladin` | [Armageddon](../entries/armageddon.md) |
 | The Famine, First Calamity | `armageddon_mod:the_famine` | [Armageddon](../entries/armageddon.md) |
+| The Gatekeeper | `eternal_starlight:the_gatekeeper` | [eternal-starlight](../entries/eternal-starlight.md) |
 | The Goblin Lord | `armageddon_mod:the_gobelin_lord` | [Armageddon](../entries/armageddon.md) |
+| The Harbinger | `cataclysm:the_harbinger` | [L_Ender's Cataclysm](../entries/lendercataclysm.md) |
+| The House | `eclipse_arcana:the_house` | [Eclipse Arcana - Iron's Spells Addon](../entries/eclipse-arcana-irons-spells-addon.md) |
 | The Iron Colossus | `armageddon_mod:the_iron_colossus` | [Armageddon](../entries/armageddon.md) |
+| The Leviathan | `cataclysm:the_leviathan` | [L_Ender's Cataclysm](../entries/lendercataclysm.md) |
+| Themed gateway (17) | `gatewaysgalore:withers_court` | [More Gateways](../entries/more-gateways.md) |
+| Themed gateway (17) | `gatewaysgalore:witch_coven` | [More Gateways](../entries/more-gateways.md) |
+| Themed gateway (17) | `gatewaysgalore:forgotten_crypt` | [More Gateways](../entries/more-gateways.md) |
+| Themed gateway (17) | `gatewaysgalore:desert_tomb` | [More Gateways](../entries/more-gateways.md) |
+| Themed gateway (17) | `gatewaysgalore:trial_chambers` | [More Gateways](../entries/more-gateways.md) |
+| Themed gateway (17) | `gatewaysgalore:phantom_skies` | [More Gateways](../entries/more-gateways.md) |
+| Themed gateway (17) | `gatewaysgalore:illager_raid` | [More Gateways](../entries/more-gateways.md) |
+| Themed gateway (17) | `gatewaysgalore:magma_depths` | [More Gateways](../entries/more-gateways.md) |
+| Themed gateway (17) | `gatewaysgalore:nether_bastion` | [More Gateways](../entries/more-gateways.md) |
+| Themed gateway (17) | `gatewaysgalore:end_citadel` | [More Gateways](../entries/more-gateways.md) |
+| Themed gateway (17) | `gatewaysgalore:creeper_carnival` | [More Gateways](../entries/more-gateways.md) |
+| Themed gateway (17) | `gatewaysgalore:frozen_wastes` | [More Gateways](../entries/more-gateways.md) |
+| Themed gateway (17) | `gatewaysgalore:pandemonium` | [More Gateways](../entries/more-gateways.md) |
+| Themed gateway (17) | `gatewaysgalore:champions_gauntlet` | [More Gateways](../entries/more-gateways.md) |
+| Themed gateway (17) | `gatewaysgalore:sunken_temple` | [More Gateways](../entries/more-gateways.md) |
+| Themed gateway (17) | `gatewaysgalore:deep_dark` | [More Gateways](../entries/more-gateways.md) |
+| Themed gateway (17) | `gatewaysgalore:spider_nest` | [More Gateways](../entries/more-gateways.md) |
+| The Other | `allthemodium:the_other` | [Apothic Compats](../entries/apothic-compats.md) |
+| The Prowler | `apothic_compats:cataclysm/prowler` | [Apothic Compats](../entries/apothic-compats.md) |
+| The Watcher | `apothic_compats:cataclysm/watcher` | [Apothic Compats](../entries/apothic-compats.md) |
+| The Watcher (Ancient) | `apothic_compats:cataclysm/ancient/watcher` | [Apothic Compats](../entries/apothic-compats.md) |
+| Thirst Walker | `apothic_compats:eternal_starlight/thirst_walker` | [Apothic Compats](../entries/apothic-compats.md) |
+| Thirst Walker (Ancient) | `apothic_compats:eternal_starlight/ancient/thirst_walker` | [Apothic Compats](../entries/apothic-compats.md) |
+| Tidal Kraken | `kryzenth:tidal_kraken` | [kryzenth](../entries/kryzenth.md) |
+| Tidecaller | `eclipse_arcana:tidecaller` | [Eclipse Arcana - Iron's Spells Addon](../entries/eclipse-arcana-irons-spells-addon.md) |
+| Tongbi, the Sculptor | `mowziesmobs:sculptor` | [Mowzie's Mobs](../entries/mowzies-mobs.md) |
+| Tremorsaurus | `apothic_compats:alexscaves/tremorsaurus` | [Apothic Compats](../entries/apothic-compats.md) |
+| Tremorsaurus (Ancient) | `apothic_compats:alexscaves/ancient/tremorsaurus` | [Apothic Compats](../entries/apothic-compats.md) |
+| Tremorzilla (Ancient) | `apothic_compats:alexscaves/ancient/tremorzilla` | [Apothic Compats](../entries/apothic-compats.md) |
+| Tuskhorn | `kryzenth:tuskhorn` | [kryzenth](../entries/kryzenth.md) |
+| Twilight Lich | `twilightforest:lich` | [the-twilight-forest](../entries/the-twilight-forest.md) |
+| Tyros (Fire Boss) | `irons_spellbooks:fire_boss` | [Iron's Spells 'n Spellbooks](../entries/irons-spells-n-spellbooks.md) |
+| Umvuthana | `apothic_compats:mowziesmobs/umvuthana` | [Apothic Compats](../entries/apothic-compats.md) |
+| Umvuthana Crane | `apothic_compats:mowziesmobs/umvuthana_crane` | [Apothic Compats](../entries/apothic-compats.md) |
+| Umvuthana Raptor | `apothic_compats:mowziesmobs/umvuthana_raptor` | [Apothic Compats](../entries/apothic-compats.md) |
+| Umvuthana Raptor (Ancient) | `apothic_compats:mowziesmobs/ancient/umvuthana_raptor` | [Apothic Compats](../entries/apothic-compats.md) |
+| Umvuthi, the Sunbird | `mowziesmobs:umvuthi` | [Mowzie's Mobs](../entries/mowzies-mobs.md) |
+| Undergarden | `undergarden:undergarden` | [Apothic Compats](../entries/apothic-compats.md) |
+| Underzealot | `apothic_compats:alexscaves/underzealot` | [Apothic Compats](../entries/apothic-compats.md) |
+| Unlit Sovereign | `eclipse_arcana:unlit_sovereign` | [Eclipse Arcana - Iron's Spells Addon](../entries/eclipse-arcana-irons-spells-addon.md) |
+| Ur-Ghast | `twilightforest:ur_ghast` | [the-twilight-forest](../entries/the-twilight-forest.md) |
+| Ur-Ghast Pedestal | `tfbr:respawn_ur_ghast` | [Twilight Forest Bosses Resurrection](../entries/tw-resurrection.md) |
 | Vaedric, the Fallen Wanderer | `armageddon_mod:vaedricthe_fallen_wanderer` | [Armageddon](../entries/armageddon.md) |
+| Valkyrie | `apothic_compats:aether/valkyrie` | [Apothic Compats](../entries/apothic-compats.md) |
+| Valkyrie (Ancient) | `apothic_compats:aether/ancient/valkyrie` | [Apothic Compats](../entries/apothic-compats.md) |
+| Vallumraptor | `apothic_compats:alexscaves/vallumraptor` | [Apothic Compats](../entries/apothic-compats.md) |
+| Vallumraptor (Ancient) | `apothic_compats:alexscaves/ancient/vallumraptor` | [Apothic Compats](../entries/apothic-compats.md) |
+| Veyrath, the Storm Comet | `kryzenth:veyrath` | [kryzenth](../entries/kryzenth.md) |
+| Vindicator | `apothic_compats:allthemodium/vindicator` | [Apothic Compats](../entries/apothic-compats.md) |
+| Vindicator (Ancient) | `apothic_compats:allthemodium/ancient/vindicator` | [Apothic Compats](../entries/apothic-compats.md) |
+| Void Blossom | `bosses_of_mass_destruction:void_blossom` | [Bosses of Mass Destruction](../entries/bosses-of-mass-destruction-forge.md) |
 | Voiderite | `armageddon_mod:the_voiderite_keeper` | [Armageddon](../entries/armageddon.md) |
+| Void Titan | `kryzenth:void_titan` | [kryzenth](../entries/kryzenth.md) |
+| Warborn Aegis | `mythsandlegends:warborn_aegis` | [myths-n-legends](../entries/myths-n-legends.md) |
+| Warped Mosco | `apothic_compats:alexsmobs/warped_mosco` | [Apothic Compats](../entries/apothic-compats.md) |
+| Warped Mosco (Ancient) | `apothic_compats:alexsmobs/ancient/warped_mosco` | [Apothic Compats](../entries/apothic-compats.md) |
+| Watcher | `apothic_compats:alexscaves/watcher` | [Apothic Compats](../entries/apothic-compats.md) |
+| Watcher (Ancient) | `apothic_compats:alexscaves/ancient/watcher` | [Apothic Compats](../entries/apothic-compats.md) |
+| Wheat Knight | `patakos_bosses:wheat_knight` | [patakos-bosses](../entries/patakos-bosses.md) |
+| White Wendigo | `kryzenth:white_wendigo` | [kryzenth](../entries/kryzenth.md) |
+| Wilden Chimera | `ars_nouveau:wilden_boss` | [Ars Nouveau](../entries/ars-nouveau.md) |
+| Wilden Guardian | `apothic_compats:ars_nouveau/defender` | [Apothic Compats](../entries/apothic-compats.md) |
+| Wilden Guardian (Ancient) | `apothic_compats:ars_nouveau/ancient/defender` | [Apothic Compats](../entries/apothic-compats.md) |
+| Wilden Hunter | `apothic_compats:ars_nouveau/hunter` | [Apothic Compats](../entries/apothic-compats.md) |
+| Wilden Hunter (Ancient) | `apothic_compats:ars_nouveau/ancient/hunter` | [Apothic Compats](../entries/apothic-compats.md) |
+| Wilden Stalker | `apothic_compats:ars_nouveau/stalker` | [Apothic Compats](../entries/apothic-compats.md) |
+| Wilden Stalker (Ancient) | `apothic_compats:ars_nouveau/ancient/stalker` | [Apothic Compats](../entries/apothic-compats.md) |
+| Wildfire | `apothic_compats:friendsandfoes/wildfire` | [Apothic Compats](../entries/apothic-compats.md) |
+| Wildfire (Ancient) | `apothic_compats:friendsandfoes/ancient/wildfire` | [Apothic Compats](../entries/apothic-compats.md) |
+| Winter Soldier | `marvel:winter_soldier` | [Marvel Superheroes](../entries/marvel-superheroes.md) |
+| Witch | `apothic_compats:allthemodium/witch` | [Apothic Compats](../entries/apothic-compats.md) |
+| Witch (Ancient) | `apothic_compats:allthemodium/ancient/witch` | [Apothic Compats](../entries/apothic-compats.md) |
+| Wither Skeleton | `apothic_compats:allthemodium/wither_skeleton` | [Apothic Compats](../entries/apothic-compats.md) |
+| Wither Skeleton (Ancient) | `apothic_compats:allthemodium/ancient/wither_skeleton` | [Apothic Compats](../entries/apothic-compats.md) |
+| Wither Storm | `integrated_superheroes:witherstorm` | [Integrated Superheroes](../entries/integrated-superheroes.md) |
 | World Spawner | `easy_npc:world_spawner` | [Easy NPC: Core](../entries/easy-npc-core.md) |
+| Ymir, the Father of Frost | `kryzenth:ymir` | [kryzenth](../entries/kryzenth.md) |
+| Ysh'Tharoth, the Star Devourer | `kryzenth:star_devourer` | [kryzenth](../entries/kryzenth.md) |
+| Zephyr | `apothic_compats:aether/zephyr` | [Apothic Compats](../entries/apothic-compats.md) |
+| Zephyr (Ancient) | `apothic_compats:aether/ancient/zephyr` | [Apothic Compats](../entries/apothic-compats.md) |
 | Zero-Point Purge | `lead_leylines:zero_point_purge` | [KubeJS scripts](../pack/kubejs-scripts.md) |
+| Zhulong, the Crimson Dragon | `kryzenth:zhulong` | [kryzenth](../entries/kryzenth.md) |
+| Zoglin | `apothic_compats:allthemodium/zoglin` | [Apothic Compats](../entries/apothic-compats.md) |
+| Zoglin (Ancient) | `apothic_compats:allthemodium/ancient/zoglin` | [Apothic Compats](../entries/apothic-compats.md) |
+| Zombie | `apothic_compats:allthemodium/zombie` | [Apothic Compats](../entries/apothic-compats.md) |
+| Zombie (Ancient) | `apothic_compats:allthemodium/ancient/zombie` | [Apothic Compats](../entries/apothic-compats.md) |
+| Zombie Bruiser | `apothic_compats:born_in_chaos_v1/zombie_bruiser` | [Apothic Compats](../entries/apothic-compats.md) |
+| Zombie Bruiser (Ancient) | `apothic_compats:born_in_chaos_v1/ancient/zombie_bruiser` | [Apothic Compats](../entries/apothic-compats.md) |
+| Zombie Clown | `apothic_compats:born_in_chaos_v1/zombie_clown` | [Apothic Compats](../entries/apothic-compats.md) |
+| Zombie Lumberjack | `apothic_compats:born_in_chaos_v1/zombie_lumberjack` | [Apothic Compats](../entries/apothic-compats.md) |
+| Zombified Piglin | `apothic_compats:allthemodium/zombified_piglin` | [Apothic Compats](../entries/apothic-compats.md) |
+| Zombified Piglin (Ancient) | `apothic_compats:allthemodium/ancient/zombified_piglin` | [Apothic Compats](../entries/apothic-compats.md) |
 | Zoranth, Newborn of the Zenith | `armageddon_mod:zoranth_newborn_of_the_zenith` | [Armageddon](../entries/armageddon.md) |
 | Zoranth, the Forgotten One | `armageddon_mod:zoranththe_forgotten_one` | [Armageddon](../entries/armageddon.md) |
