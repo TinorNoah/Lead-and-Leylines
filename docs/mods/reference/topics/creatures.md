@@ -2,7 +2,7 @@
 
 # Creatures and NPCs
 
-876 rows from the "Creatures and NPCs" tables. The page has the details.
+877 rows from the "Creatures and NPCs" tables. The page has the details.
 
 | Name | ID | Page |
 |---|---|---|
@@ -647,6 +647,7 @@
 | pumpkin staff projectile | `born_in_chaos_v1:pumpkin_staff_projectile` | [born-in-chaos](../entries/born-in-chaos.md) |
 | Pupfish | `sealife:pupfish` | [Sea Life](../entries/sea-life.md) |
 | Qilin | `kryzenth:qilin_spirit` | [kryzenth](../entries/kryzenth.md) |
+| Questing Ram | `twilightforest:quest_ram` | [the-twilight-forest](../entries/the-twilight-forest.md) |
 | Raijin | `kryzenth:raijin_spirit` | [kryzenth](../entries/kryzenth.md) |
 | Raiju | `kryzenth:raiju_spirit` | [kryzenth](../entries/kryzenth.md) |
 | Raw bodies (32) | `easy_npc:{allay,bogged,cat,chicken,creeper,drowned,enderman,evoker,fox,ghast,horse,husk,illusioner,iron_golem,pig,piglin,piglin_brute,pillager,skeleton,slime,spider,stray,vex,villager,vindicator,wandering_trader,witch,wither_skeleton,wolf,zombie,zombie_villager,zombified_piglin}_raw` | [Easy NPC: Core](../entries/easy-npc-core.md) |

@@ -30,7 +30,10 @@
 .ref-search:has(:placeholder-shown) .ref-clear { display: none; }
 .ref-search .isl-btn { width: 120px; justify-content: center; }
 [data-mode="leyline"] .ref-search .isl-btn { height: 58px; }
-.ref-examples { display: flex; flex-wrap: wrap; gap: 4px 16px; margin-top: 20px; font-size: 15px; }
+.ref-note { color: var(--ink-muted); font-size: 15px; margin-bottom: 14px; }
+.ref-record .ref-meta { overflow-wrap: anywhere; }
+.ref-examples a[aria-current] { color: var(--accent-text); text-decoration-thickness: 3px; }
+.ref-examples { max-width: min(700px, 60%); display: flex; flex-wrap: wrap; gap: 4px 16px; margin-top: 20px; font-size: 15px; }
 .ref-examples a, .ref-back a, .ref-foot a, .ref-more, .ref-formats a, .ref-agents, .ref-pages a, .ref-toolbar a { display: inline-flex; align-items: center; gap: 7px; font-weight: 600; }
 .ref-examples a, .ref a:not(.ref-row, .ref-side nav a):hover { text-decoration: underline; text-underline-offset: 4px; }
 .ref-examples a:hover { text-decoration-thickness: 2px; }
@@ -139,7 +142,7 @@
   .ref-clear { right: 88px; height: 50px; }
   .ref-search .isl-btn { min-height: 44px; width: 82px; padding: 0; font-size: 16px; }
   [data-mode="leyline"] .ref-search .isl-btn { height: 50px; }
-  .ref-examples { font-size: 14px; gap: 8px 12px; }
+  .ref-examples { max-width: 100%; font-size: 14px; gap: 8px 12px; }
   .ref-tabs { gap: 18px; }
   .ref-tabs a { gap: 5px; font-size: 16px; }
   .ref-tabs .ref-agents { font-size: 14px; }

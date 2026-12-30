@@ -2,7 +2,7 @@
 
 # Bosses, raids and events
 
-478 rows from the "Bosses, raids and events" tables. The page has the details.
+477 rows from the "Bosses, raids and events" tables. The page has the details.
 
 | Name | ID | Page |
 |---|---|---|
@@ -317,7 +317,6 @@
 | Primordial Meteor | `kryzenth:primordial_meteor` | [kryzenth](../entries/kryzenth.md) |
 | Projectile | `patakos_bosses:missile` | [patakos-bosses](../entries/patakos-bosses.md) |
 | Pumpkin Spirit | `apothic_compats:born_in_chaos_v1/pumpkin_spirit` | [Apothic Compats](../entries/apothic-compats.md) |
-| Questing Ram | `twilightforest:quest_ram` | [the-twilight-forest](../entries/the-twilight-forest.md) |
 | Quetzalcoatl | `kryzenth:quetzalcoatl` | [kryzenth](../entries/kryzenth.md) |
 | Red Skull | `marvel:red_skull` | [Marvel Superheroes](../entries/marvel-superheroes.md) |
 | Rocky Roller | `apothic_compats:alexsmobs/rocky_roller` | [Apothic Compats](../entries/apothic-compats.md) |

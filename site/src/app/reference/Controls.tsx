@@ -48,7 +48,7 @@ export function SearchBox({ filters }: { filters: Filters }) {
       <label>
         <Search aria-hidden />
         <input type="search" name="q" ref={input} defaultValue={filters.q} maxLength={queryLimit}
-          autoComplete="off" aria-label="Search the reference" placeholder="Mod, item or ID"
+          autoComplete="off" aria-label="Search the reference" placeholder="Mod, category or ID"
           onChange={event => {
             const q = event.currentTarget.value;
             clearTimeout(timer.current);

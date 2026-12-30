@@ -32,3 +32,26 @@ export function kindLabel(kind: string) {
 }
 
 export const queryLimit = 160;
+
+export const collections = [
+  ["dimension", "Dimensions"], ["boss", "Bosses"], ["structure", "Structures"],
+  ["weapon", "Weapons"], ["enchantment", "Enchantments"], ["biome", "Biomes"],
+  ["spell", "Spells"], ["gun", "Guns"], ["entity", "Mobs"], ["effect", "Effects"],
+  ["ritual", "Rituals"], ["gem", "Gems"], ["affix", "Affixes"], ["skill", "Skills"],
+  ["item", "Items"], ["block", "Blocks"], ["gateway", "Gateways"],
+];
+
+export function collectionQuery(text: string) {
+  const term = text.toLowerCase().trim().replace(/^(?:(?:list|show|find)(?: me)? )?(?:all )?(?:the )?/, "")
+    .replace(/ in (?:this |the )?(?:mod)?pack$/, "");
+  for (const [kind, label] of collections) {
+    const plural = label.toLowerCase();
+    if (term === kind || term === plural) return { kind, term: "" };
+    if (term.endsWith(" " + plural)) return { kind, term: term.slice(0, -plural.length - 1) };
+    if (term.startsWith(plural + " in ")) return { kind, term: term.slice(plural.length + 4) };
+  }
+}
+
+export function recordLabel(id: string) {
+  return id.slice(id.indexOf(":") + 1).replace(/[_/]+/g, " ").replace(/\b[a-z]/g, c => c.toUpperCase());
+}

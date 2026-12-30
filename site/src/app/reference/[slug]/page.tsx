@@ -83,6 +83,8 @@ export default async function Guide({ params, searchParams }: Props) {
             <div className="ref-notice" key={index}>
               <strong>{data.name || data.id}</strong> · {kindLabel(data.kind)}
               {data.name && <p><code>{data.id}</code></p>}
+              {data.basis && <p>{kindLabel(data.group)} · {data.basis}</p>}
+              {data.encounter && <p>{data.encounter}</p>}
               {data.stats && <p>{data.stats}</p>}
               <p><b>How to get it</b> {data.obtain || "No source recorded. It may still be available in play."}</p>
               {data.usedIn && <p><b>Used in</b> {data.usedIn}</p>}

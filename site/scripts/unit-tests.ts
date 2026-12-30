@@ -37,6 +37,7 @@ import {
 import type { EnrichedMod, ReleaseCacheSnapshot } from "../src/lib/types.ts";
 import { reference, searchReference } from "../src/lib/reference.server.ts";
 import { renderSection } from "../src/lib/referenceMarkdown.ts";
+import { GET as searchApi } from "../src/app/api/reference/route.ts";
 import { GET as readGuide } from "../src/app/api/reference/[slug]/route.ts";
 import { extractReleaseTag, verifyGitHubSignature } from "../src/lib/webhook.ts";
 
@@ -633,6 +634,23 @@ async function testReference() {
     .some(g => g.slug === "modern-industrialization" && g.url.endsWith("#resources-machines-and-logistics")));
   assert.equal(search("kind=pack").total, pages.filter(p => p.meta.kind === "pack").length);
   assert.equal(search("view=ids").total, pages.reduce((n, p) => n + p.records.length, 0));
+  for (const kind of ["dimension", "structure", "enchantment", "biome", "spell"]) {
+    const list = search("q=list+all+" + kind + "s");
+    assert.equal(list.total, pages.reduce((n, p) => n + p.records.filter(r => r.data.kind === kind).length, 0));
+    assert.ok(list.total && list.records.every(row => row.kind === kind && row.label));
+  }
+  const bosses = search("q=Twilight+Forest+bosses");
+  assert.ok(bosses.records.every(row => row.slug === "the-twilight-forest"));
+  assert.match(bosses.records.find(row => row.id === "twilightforest:hydra")!.encounter, /Hydra Lair/);
+  assert.equal(search("kind=boss&q=patakos_bosses:missile").total, 0);
+  assert.equal(search("view=guides&q=bosses").view, "guides");
+  const weapons = await searchApi(new Request("http://localhost/?kind=weapons&compact=1&limit=500")).json();
+  assert.equal(weapons.records.length, 500);
+  assert.ok(weapons.records.some((r: { kind: string }) => r.kind === "gun"));
+  assert.ok(weapons.records.every((r: { basis: string }) => r.basis && !("stats" in r)));
+  assert.ok(search("kind=gun&q=pointblank:ak47").records.some(r => r.id === "pointblank:ak47"));
+  assert.equal(search("kind=weapon&q=pointblank:acog").total, 0);
+  assert.equal(search("kind=weapon&limit=500").limit, 50);
   const scoped = "view=ids&mod=create&kind=item&limit=1";
   assert.notEqual(search(scoped).records[0].id, search(scoped + "&page=2").records[0].id);
   assert.equal(search("q=unfindable-nonexistent-123").total, 0);
