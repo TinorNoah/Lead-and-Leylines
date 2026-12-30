@@ -1,11 +1,11 @@
 "use client";
 
 import dynamic from "next/dynamic";
-import { useRouter } from "next/navigation";
-import { useEffect, useMemo, useState } from "react";
+import { useMemo } from "react";
 
 import { FaqCreditsSection } from "@/components/home/FaqCreditsSection";
 import { IslandHome } from "@/components/home/IslandHome";
+import { SiteOverlays } from "@/components/SiteOverlays";
 import { openReleaseTimeline } from "@/lib/easterEggs";
 import type { AvailableMediaMap } from "@/lib/mediaSlots";
 import { useModePreference } from "@/lib/preferences";
@@ -22,16 +22,6 @@ const ScreenshotGallerySection = dynamic(
   { ssr: false, loading: () => <div className="cv-section min-h-[340px]" aria-hidden="true" /> },
 );
 
-const ReleaseTimeline = dynamic(
-  () => import("@/components/ReleaseTimeline").then((m) => m.ReleaseTimeline),
-  { ssr: false },
-);
-
-const EasterEggOverlay = dynamic(
-  () => import("@/components/EasterEggOverlay").then((m) => m.EasterEggOverlay),
-  { ssr: false },
-);
-
 type Props = {
   pack: PackInfo;
   mods: EnrichedMod[];
@@ -41,21 +31,9 @@ type Props = {
 };
 
 export function HomeShowcase({ pack, mods, official, prerelease, availableMedia }: Props) {
-  const router = useRouter();
   const [mode] = useModePreference();
-  const [timelineMounted, setTimelineMounted] = useState(false);
-  const [timelineOpen, setTimelineOpen] = useState(false);
   const modsByFile = useMemo(() => new Map(mods.map((m) => [m.file, m])), [mods]);
   const release = [official, prerelease].find((r) => r?.version === pack.version) ?? null;
-
-  useEffect(() => {
-    const handler = () => {
-      setTimelineMounted(true);
-      setTimelineOpen(true);
-    };
-    window.addEventListener("ll-open-timeline", handler);
-    return () => window.removeEventListener("ll-open-timeline", handler);
-  }, []);
 
   return (
     <>
@@ -92,15 +70,7 @@ export function HomeShowcase({ pack, mods, official, prerelease, availableMedia 
           <FaqCreditsSection />
         </div>
 
-        {timelineMounted ? (
-          <ReleaseTimeline
-            open={timelineOpen}
-            onOpenChange={setTimelineOpen}
-            modsByFile={modsByFile}
-            onSelectMod={(mod) => router.push(`/mods?mod=${encodeURIComponent(mod.file)}`)}
-          />
-        ) : null}
-        <EasterEggOverlay />
+        <SiteOverlays modsByFile={modsByFile} />
       </div>
     </>
   );

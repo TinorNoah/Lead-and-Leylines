@@ -1,5 +1,6 @@
 "use client";
 
+import Link from "next/link";
 import * as DialogPrimitive from "@radix-ui/react-dialog";
 import { ChevronLeft, ChevronRight, X } from "lucide-react";
 import { useEffect, useLayoutEffect, useRef, useState } from "react";
@@ -21,6 +22,7 @@ export type ModConnections = {
 
 type Props = {
   mod: EnrichedMod;
+  hasGuide: boolean;
   meta: ModCardMeta | null;
   originRect?: { left: number; top: number; width: number; height: number } | null;
   returnFocusEl?: HTMLElement | null;
@@ -80,6 +82,7 @@ function LinkedMods({ title, mods, onSelect }: { title: string; mods: EnrichedMo
 
 export function ModDetailDrawer({
   mod,
+  hasGuide,
   meta,
   originRect,
   returnFocusEl = null,
@@ -218,6 +221,11 @@ export function ModDetailDrawer({
               </div>
 
               <div className="sheet-actions">
+                {hasGuide && (
+                  <Link className="isl-btn" href={`/reference/${mod.file.replace(/\.pw\.toml$/, "")}`}>
+                    Read guide
+                  </Link>
+                )}
                 {mod.storeUrl ? (
                   <a className="isl-btn" href={mod.storeUrl} target="_blank" rel="noreferrer">
                     Open on {store}

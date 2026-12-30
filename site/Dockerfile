@@ -7,6 +7,10 @@ FROM oven/bun:${BUN_VERSION} AS deps
 WORKDIR /app
 COPY site/package.json site/bun.lock ./
 RUN bun install --frozen-lockfile
+COPY site/scripts/build-reference.ts ./scripts/
+COPY site/src/lib/format.ts ./src/lib/
+COPY docs/ /docs/
+RUN bun run index:reference
 
 # Next build on Linux arm64 under `bun --bun` can segfault after a successful
 # compile; use real Node for the builder stage.
@@ -14,6 +18,7 @@ FROM node:${NODE_VERSION}-bookworm-slim AS builder
 WORKDIR /app
 COPY --from=deps /app/node_modules ./node_modules
 COPY site/ ./
+COPY --from=deps /app/seed/reference.json ./seed/reference.json
 COPY docs/installed/catalog.json ./seed/catalog.json
 ENV NEXT_TELEMETRY_DISABLED=1
 ENV SEED_CATALOG_PATH=/app/seed/catalog.json

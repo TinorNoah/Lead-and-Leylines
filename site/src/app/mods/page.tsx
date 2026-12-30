@@ -5,6 +5,7 @@ import { CatalogBrowser, type InitialQueryParams } from "@/components/CatalogBro
 import { SiteFooter } from "@/components/SiteFooter";
 import { SiteHeader } from "@/components/SiteHeader";
 import { getReleaseSnapshot } from "@/lib/catalog";
+import { reference } from "@/lib/reference.server";
 
 export const revalidate = 600;
 
@@ -28,6 +29,7 @@ export default async function ModsPage({ searchParams }: PageProps) {
   await connection();
   const [snapshot, resolvedParams] = await Promise.all([getReleaseSnapshot(), searchParams]);
 
+  const guides = new Set(reference().pages.map(p => p.meta.file));
   const initialQueryParams: InitialQueryParams = {
     q: firstParam(resolvedParams.q),
     category: firstParam(resolvedParams.category),
@@ -54,6 +56,7 @@ export default async function ModsPage({ searchParams }: PageProps) {
       <main id="main-content" tabIndex={-1} className="flex-1 outline-none">
         <CatalogBrowser
           mods={snapshot.mods}
+          missingGuides={snapshot.mods.filter(mod => !guides.has(mod.file)).map(mod => mod.file)}
           categories={snapshot.categories}
           tagVocabulary={snapshot.tags}
           initialQueryParams={initialQueryParams}
