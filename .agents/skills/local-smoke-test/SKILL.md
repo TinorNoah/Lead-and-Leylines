@@ -27,7 +27,7 @@ The benchmark adds a report and an index row under `docs/smoke-runs/`. Commit th
 ## What it cannot show
 
 - Client problems: rendering, screens, JEI, keybinds, client Mixins (including those in `leylines_patches`). Sync with `python3 scripts/update_prism.py` and boot the game. `scripts/client_boot_bench.py` times client startup.
-- Joining: no player ever logs in, and protocol bots are rejected ([join-test README](../../../scripts/join-test/README.md)). Only a real client can check first-join behavior and quests.
+- Joining: no player ever logs in, and vanilla-protocol bots are rejected by NeoForge negotiation. Only a real client can check first-join behavior and quests.
 - Existing worlds: every run starts a new world.
 
 Report which of these the change still needs.
