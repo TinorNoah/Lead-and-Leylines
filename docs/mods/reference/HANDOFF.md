@@ -204,23 +204,7 @@ Then stop. Leave this file and `QUEUE.txt` in place until the owner says the wor
 
 ### Queue and verification totals
 
-- **All `715` entries in [QUEUE.txt](QUEUE.txt) have pages.** `python3 scripts/mod_reference.py claim` prints `nothing left to claim`.
-- **`python3 scripts/mod_reference.py index`:** `indexed 715 pages, 23182 topic rows`.
-- **`python3 scripts/mod_reference.py check`:** `entries: 711, pack pages: 4, stamped: 711, named ids: 66121, explained ids: 66121` (`0` bad pages, `0` stale builds, `0` broken links, `0` override changed). Exit code is `1` solely because of the `4` missing-jar client mods below.
-- **`python3 scripts/test_mod_reference.py`:** passes (`exit 0`).
-- **By status (`715` total):** `verified`: `711`, `partial`: `4`.
-- **By kind:** `content`: `251`, `addon`: `124`, `library`: `118`, `integration`: `84`, `client`: `44`, `performance`: `42`, `fix`: `17`, `resource-pack`: `17`, `gun-pack`: `10`, `pack`: `4`, `shader`: `3`, `datapack`: `1`.
-
-### Only remaining `check` blocker (`4` partial, unstamped client mods)
-
-These four client mods have no local jar in `.cache/mod-files/` or the local Prism instance, so their pages are left `status = "partial"` and unstamped:
-
-- `mods/konkrete.pw.toml` ([konkrete](entries/konkrete.md))
-- `mods/melody.pw.toml` ([melody](entries/melody.md))
-- `mods/fancymenu.pw.toml` ([fancymenu](entries/fancymenu.md) — documents the 14 existing files under `pack/config/fancymenu/`)
-- `mods/drippy-loading-screen.pw.toml` ([drippy-loading-screen](entries/drippy-loading-screen.md))
-
-Run `python scripts/update_prism.py` to download them, then inspect each jar's metadata/mixins/code, set `status = "verified"`, clear `gaps`, and stamp them.
+All 715 guides were verified and stamped, including Konkrete, Melody, FancyMenu and Drippy Loading Screen. The reference check covered 66,121 named IDs. In-game checks remain separate. See [Search the mod reference](SEARCH.md) for lookups and run `python3 scripts/mod_reference.py check` for current totals.
 
 ### Pack bugs and cross-mod problems
 
@@ -255,10 +239,10 @@ Full proofs (files, classes, and recipes) live in [CONNECTIONS.md](CONNECTIONS.m
 
 ### Status of "When every page exists" checklist
 
-1. **Finish `partial` pages:** blocked on running `python scripts/update_prism.py` for `konkrete`, `melody`, `fancymenu`, and `drippy-loading-screen`.
+1. **Finish partial pages** — all four remaining client archives checked.
 2. **Second reading:** open for most content pages (only `lionfish-api` and `mowzies-cataclysm` so far).
 3. **Update [CONNECTIONS.md](CONNECTIONS.md):** updated with the TaCZ/Point Blank, Simply weapon, storage/transport, structure/loot, and chemistry/unification bridges plus the P16–P17 findings above. Deep sub-recipe trees and an end-to-end progression walk across entries 123–715 remain open.
 4. **Live `export` and `data` refresh:** awaits owner confirmation that the game is closed (boots a temporary server for ~5 minutes and exercises the untested villager-trade fix in `scripts/reference_dump.js`).
-5. **`index`, `check`, and `test_mod_reference.py`:** done; only the 4 missing-jar client mods prevent `check` from exiting `0`.
+5. **Index and reference checks** — passed.
 6. **Maintenance smoke test (add/update/remove on a temp copy):** not run yet.
 7. **Owner report:** delivered (totals, pack bugs, uncertain points, and changed/untracked files).

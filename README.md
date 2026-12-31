@@ -67,7 +67,7 @@ See [CONTRIBUTING.md](CONTRIBUTING.md) for packwiz, adding mods, the Prism + `pa
 
 Installed mods: [docs/mods/manifest.md](docs/mods/manifest.md). Performance decisions: [docs/mods/performance.md](docs/mods/performance.md). QoL: [docs/mods/utility.md](docs/mods/utility.md). Config notes: [docs/mods/configs.md](docs/mods/configs.md).
 
-Agent conventions: [AGENTS.md](AGENTS.md).
+See [AGENTS.md](AGENTS.md) for agent conventions and [Search the mod reference](docs/mods/reference/SEARCH.md) for API and offline lookups.
 
 Short version:
 

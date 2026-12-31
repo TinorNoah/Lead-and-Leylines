@@ -4,6 +4,8 @@ What every installed mod, addon, library, gun pack, datapack, resource pack, and
 
 ## Look something up
 
+[Search the mod reference](SEARCH.md) has copyable examples for the live API and offline lookups.
+
 | You have | Go to |
 |---|---|
 | A mod | [INDEX.md](INDEX.md), or `entries/<packwiz file name>.md` |
