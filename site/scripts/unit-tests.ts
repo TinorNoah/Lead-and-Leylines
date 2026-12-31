@@ -644,6 +644,24 @@ async function testReference() {
   assert.match(bosses.records.find(row => row.id === "twilightforest:hydra")!.encounter, /Hydra Lair/);
   assert.equal(search("kind=boss&q=patakos_bosses:missile").total, 0);
   assert.equal(search("view=guides&q=bosses").view, "guides");
+  const project = (query: string) => searchApi(new Request("http://localhost/?" + query));
+  const countOnly = await project("kind=weapon&fields=count").json();
+  assert.equal(countOnly.total, search("kind=weapon").total);
+  assert.deepEqual(Object.keys(countOnly).sort(), ["total", "version", "view"]);
+  const names = await project("q=Twilight+Forest+bosses&fields=label&limit=500").json();
+  assert.deepEqual(names.rows, bosses.records.map(r => r.label));
+  const slim = await project("q=steam+boiler&fields=api,slug&page=2").json();
+  const full = search("q=steam+boiler&limit=5&page=2");
+  assert.equal(slim.pages, full.pages);
+  assert.deepEqual(slim.rows, full.guides.map(g => [g.api, g.slug]));
+  assert.equal((await project("kind=weapon&fields=id&limit=500").json()).rows.length, 500);
+  assert.equal((await project("kind=weapon&fields=stats&limit=500&compact=1").json()).rows.length, 50);
+  const source = await project("view=ids&q=create:precision_mechanism&fields=obtain&limit=1").json();
+  assert.match(source.rows[0], /sequenced_assembly/);
+  assert.deepEqual((await project("kind=boss&q=unknown-12345&fields=id").json()).rows, []);
+  for (const invalid of ["", "slug,slug", "count,id", "constructor", "snippet"]) {
+    assert.equal(project("kind=boss&fields=" + invalid).status, 400);
+  }
   const weapons = await searchApi(new Request("http://localhost/?kind=weapons&compact=1&limit=500")).json();
   assert.equal(weapons.records.length, 500);
   assert.ok(weapons.records.some((r: { kind: string }) => r.kind === "gun"));

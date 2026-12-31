@@ -101,6 +101,10 @@ Without the webhook, the site checks GitHub Releases in the background on `CACHE
 | Route | Purpose |
 |---|---|
 | `GET /llms.txt` | Agent discovery and example queries |
+| `GET /api/reference?kind=boss&fields=count` | Total matches without rows |
+| `GET /api/reference?kind=dimension&fields=label&limit=500` | Names only |
+| `GET /api/reference?q=steam+boiler&fields=slug,section,api` | Ranked guide sections with retrieval links |
+| `GET /api/reference?view=ids&q=create%3Aprecision_mechanism&fields=obtain&limit=1` | Source of the top match |
 | `GET /api/reference?kind=dimension&compact=1&limit=500` | Short lists of IDs, labels, owners and evidence. Compact ID pages accept up to 500 records |
 | `GET /api/reference?q=steam+boiler` | Ranked guides, section snippets, links and exact ID matches |
 | `GET /api/reference?view=ids&mod=create&kind=item` | Named records with stats, sources and uses |
@@ -112,3 +116,7 @@ Without the webhook, the site checks GitHub Releases in the background on `CACHE
 | `POST /api/revalidate` | GitHub `release` webhook |
 
 Search accepts `q` (up to 160 characters), `page` (one-based), `limit` (1–50), `mod` (guide slug), `kind` and, for guides, `topic`. The response lists valid kinds and topics. Use the result’s `api` link for retrieval and `url` for a human-readable citation. Source paths are relative to `docs/mods/reference/`.
+
+For agent queries, `fields` takes priority over `compact`. Use `count` alone or comma-separated columns. One column returns a flat `rows` array. Multiple columns return arrays in the requested order. Missing properties are null. Use `total`, `page` and `pages` to check coverage. The default with fields is five rows. ID queries selecting only `id,label,slug,kind,basis` accept up to 500. Other projections accept 50.
+
+Both views support `slug,title,kind,url,api`. Guide fields also include `section,snippet,status,checked,recordCount`. ID fields also include `id,label,basis,stats,encounter,obtain,usedIn`. Use `view=ids` for item queries and `view=guides` to force guide results. Unknown or duplicate fields return HTTP 400 with the allowed columns for the selected view.
